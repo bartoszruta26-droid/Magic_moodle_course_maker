@@ -475,6 +475,148 @@ Nie wystarczy zapisać „odruchy asymetryczne”. Należy wskazać:
 
 Przykład: „Odruch kolanowy: prawa kończyna 1, lewa 2 według skali NINDS; różnica powtarzalna przy porównywalnym ułożeniu. Wymaga korelacji z siłą mięśnia czworogłowego, czuciem i objawami korzeniowymi”.
 
+
+#### 8.2.1. ↔️ Warsztat porównywania par odruchów: kierunek asymetrii, brak wyniku i utrata informacji w sumie
+
+**Czas pracy:** 75–90 minut. **Forma:** wyłącznie czytanie gotowych fikcyjnych zapisów, porządkowanie par w tabeli i proste obliczenia bez jednostek fizjologicznych. Nie wykonujemy żadnych prób odruchowych, nie używamy młotka neurologicznego na uczestnikach, nie prowokujemy klonusu, nie rozciągamy kończyn i nie wykorzystujemy nagrań pacjentów. Oceny w tabeli są wymyślone oraz już przypisane do określonych skal; ćwiczenie nie polega na nadawaniu stopni na podstawie rzeczywistej odpowiedzi. Celem jest jakość dokumentacji i rozumienia danych, nie diagnoza neurologiczna.
+
+##### 🎯 Cele kształcenia
+
+Uczestnik odróżnia stopień odruchu od jego amplitudy fizycznej, potrafi dobrać właściwe pary zapisów dla lewej i prawej strony, opisuje kierunek różnicy bez przeliczania stopni na procenty. Rozpoznaje, że rozkład kategorii i rozmieszczenie różnic są odrębnymi informacjami. Potrafi policzyć liczbę zgodnych i niezgodnych par przy zachowaniu właściwego mianownika; odróżnia brak wyniku od udokumentowanego stopnia 0. Wyjaśnia, dlaczego zmiana skali lub warunków ogranicza porównanie. Uczestnik tworzy neutralny opis wzorca bez przypisywania etiologii i bez zastępowania profesjonalnej oceny wynikiem sumarycznym.
+
+##### 📚 Dlaczego porównujemy odpowiadające sobie odruchy?
+
+Odruch na rozciąganie mięśnia zależy od funkcjonowania receptorów czuciowych, przewodzenia informacji obwodowej, połączeń w obrębie rdzenia, neuronów ruchowych i kontroli zstępującej. W rzeczywistej ocenie istotne są także warunki badania i cechy organizmu. Obecność, brak lub nasilenie odpowiedzi nie należy do jednej prostej miary siły mięśnia. To informacja wymagająca powiązania z innymi elementami: siłą, czuciem, napięciem, funkcjonowaniem i przebiegiem zmian. Nie oznacza identyfikacji konkretnego uszkodzenia wyłącznie z jednego stopnia.
+
+W kontekście edukacyjnym porównanie stron pozwala zachować informację o rozmieszczeniu obserwacji w organizmie. Odruch kolanowy z prawej strony zestawiamy z odpowiadającym mu odruchem z lewej strony, a nie z odruchem skokowym. Nawet przy znajomości zakresu punktacji porównanie dwóch różnych odruchów odpowiada innemu pytaniu niż porównanie stron. Zgodność kategorii nie jest równoznaczna z identycznym wychyleniem kończyny lub identycznym przebiegiem reakcji mięśnia. Skala porządkowa upraszcza obserwację poprzez przypisanie do kategorii. Dwie różniące się fizycznie odpowiedzi mogą mieścić się w tej samej kategorii.
+
+W 1993 r. opisano skalę NINDS odruchów miotatycznych. Badanie pierwotne Litvan i współautorów z 1996 r. wykazało, że zgodność takich ocen można badać, lecz nie należy traktować punktacji jako absolutnie wolnej od zależności między osobami badającymi. Wyniki tej pracy dotyczą określonej populacji i warunków; nie są dowodem, że każdy zapis w praktyce ma identyczną wiarygodność. Przy interpretacji należy zachować metadane. Podręcznik Clinical Methods podkreśla znaczenie porównania odruchów wraz z innymi obserwacjami. Stanford Medicine 25 dodatkowo pokazuje przykład odrębnej konwencji plusowej, w której szczegółowy opis klonusu ma znaczenie dla kategorii. Nie mieszamy jej automatycznie ze skalą NINDS.
+
+W warsztacie metadane podaje autor. Jeśli zapis zawiera „warunek A”, oznacza to tylko, że autor modelu określił porównywalny kontekst kart. Warunek A nie jest instrukcją ustawienia ciała ani rodzaju bodźca. Oznaczenie „warunek nieustalony” nie mówi o jakości odpowiedzi osoby, lecz o ograniczonej dostępności informacji.
+
+##### 🔎 Jednostka obserwacji i jednostka porównania
+
+| Pojęcie | Przykład w ćwiczeniu | Co zachować |
+|---|---|---|
+| Obserwacja | prawy odruch kolanowy, kategoria 2 | czas, skala, warunek |
+| Para | prawy i lewy odruch kolanowy | dopasowanie rodzaju odruchu |
+| Kierunek różnicy | wyższa kategoria po prawej niż po lewej | oryginalne strony |
+| Zgodność kategorii | oba zapisy mają kategorię 2 | brak dowodu identyczności amplitud |
+| Para niepełna | prawa strona oceniona, lewa nieocenialna | przyczyna, jeśli została udokumentowana |
+| Para nieporównywalna | różne skale lub niezgodne warunki | oba oryginalne zapisy i ograniczenie |
+
+Cechę „różnica” zapisujemy tylko wtedy, gdy dane są porównywalne. W fikcyjnym modelu wolno powiedzieć, że 3 jest wyższą kategorią niż 2, ale nie określać wartości w milimetrach, procentach siły czy fizycznej wielkości zmiany. Nie sumujemy stopni dla potrzeb rozpoznania. Prosta suma wykorzystana później w kontrprzykładzie jest wyłącznie demonstracją matematyczną utraty rozmieszczenia informacji, a nie zalecanym wskaźnikiem klinicznym.
+
+##### 🗺️ Diagram kontroli par
+
+```mermaid
+flowchart TD
+A["Zestaw zapisów odruchów"] --> B["Sprawdź nazwę odruchu, stronę i skalę"]
+B --> C{"Obie strony ocenione w porównywalnych warunkach?"}
+C -->|nie| D["Oznacz parę jako nieporównywalną"]
+C -->|tak| E["Zapisz oba stopnie osobno"]
+E --> F{"Kategorie równe?"}
+F -->|tak| G["Zgodność kategorii, nie amplitud"]
+F -->|nie| H["Opisz kierunek różnicy bez procentów"]
+G --> I["Osobno zapisz klonus i kontekst"]
+H --> I
+D --> I
+I --> J["Przekaż wzorzec z ograniczeniami"]
+```
+
+**Tekst alternatywny:** sprawdzamy nazwę odruchu, obie strony i nazwę skali. Ustalamy, czy oba wyniki istnieją w porównywalnym kontekście. Jeżeli nie, opisujemy parę jako nieporównywalną lub niepełną. Jeżeli tak, zachowujemy obie kategorie, a w razie różnicy zapisujemy jej kierunek. Zgodność kategorii nie jest dowodem identycznej amplitudy. Dane o klonusie, jakości i ograniczeniach pozostają w oddzielnych polach. Przekazujemy wzorzec z kontekstem, nie przypisujemy etiologii.
+
+##### 🧩 Przykład rozwiązany krok po kroku
+
+Fikcyjny arkusz R-01 zawiera sześć planowanych par. Wszystkie wartości zostały określone dla celów arytmetycznych. „A” i „B” to wyłącznie abstrakcyjne kody warunków źródłowych. Przy zapisach porównywalnych autor modelu stwierdził zgodność warunków i skali po obu stronach.
+
+| Rodzaj odruchu | Prawa | Lewa | Skala | Warunek P / L |
+|---|---:|---:|---|---|
+| odruch ścięgna mięśnia dwugłowego | 2 | 2 | NINDS | A / A |
+| odruch ścięgna mięśnia trójgłowego | 1 | 2 | NINDS | A / A |
+| odruch ramienno-promieniowy | 3 | 2 | NINDS | A / A |
+| odruch kolanowy | 4 | 4 | NINDS | A / A |
+| odruch skokowy | 2 | NT | NINDS | A / brak oceny |
+| dodatkowa para H | 1 | 2 | NINDS | A / B |
+
+**Krok 1 — kompletność.** Plan obejmuje sześć par. Cztery pierwsze są kompletne i porównywalne według opisu ćwiczenia. Piąta ma tylko jeden stopień liczbowy, drugi zapis wskazuje nieocenialność. W szóstej znajdują się dwie liczby, lecz warunki są odmienne i nie potwierdzono porównywalności. Dostępność dwóch kategorii w tabeli sama nie wystarcza do traktowania ich jako wiarygodnej pary.
+
+**Krok 2 — zgodność.** Wśród czterech porównywalnych par dwie mają identyczne kategorie (mięsień dwugłowy oraz odruch kolanowy). Dwie są niezgodne. Udział par zgodnych wyłącznie w porównywalnym zbiorze wynosi 2/4=50%, udział niezgodnych także 2/4=50%. Można osobno opisać kompletność porównania jako 4/6≈66,7% planowanych par. Nie wolno podać 2/6 jako odsetka zgodnych wśród porównywalnych, ponieważ dodalibyśmy do mianownika niepełne i nieporównywalne wiersze.
+
+**Krok 3 — kierunek asymetrii.** Dla odruchu trójgłowego kategoria po prawej jest niższa, dla ramienno-promieniowego wyższa. Są to dwa różne kierunki różnic. Nie piszemy ogólnie „prawa strona jest słabsza”. Takie zdanie zarówno pomija różny kierunek dwóch wyników, jak i błędnie utożsamia kategorie odruchów z siłą mięśni. Nie przeliczamy 1 względem 2 na „50% odruchu” ani 3 względem 2 na „50% wzrostu amplitudy”. Punktacja nie ma konstrukcji skali ilorazowej.
+
+**Krok 4 — klonus.** W odruchu kolanowym obie kategorie wynoszą 4 NINDS. Załóżmy, że w dodatkowym fikcyjnym opisie prawej strony zapisano obecność klonusu, a opis drugiej strony zawiera „klonus nieocenialny”. Zgodność kategorii 4/4 nie pozwala zastąpić obu dodatkowych wpisów słowem „symetrycznie”. Nie wolno dopisać klonusu po lewej tylko z powodu stopnia 4 ani uznać, że go nie ma. W skali NINDS kategoria wzmożonej odpowiedzi nie wymaga automatycznego występowania klonusu. Wariant Stanford Medicine 25 używa kategorii plusowych z odmiennym znaczeniem, co uzasadnia zachowanie oryginalnej skali.
+
+**Krok 5 — braki i warunki.** NT przy odruchu skokowym nie jest zerem. Nie obliczamy różnicy 2–0, nie tworzymy pary „silniejszej po prawej”. Dodatkowa para H również nie wchodzi do porównania pomimo dwóch danych liczbowych. Odnotowujemy ich wartości, ale zastrzegamy nieporównywalność deklarowanych warunków. Żadna z tych sytuacji nie jest automatycznie powodem oskarżania osoby badanej o brak współpracy.
+
+**Wzorcowa nota:** „Fikcyjny R-01, NINDS. Cztery z sześciu planowanych par ocenione w porównywalnych warunkach: 2 zgodne kategorie, 2 różne; odruch trójgłowy prawa 1/lewa 2, ramienno-promieniowy prawa 3/lewa 2. Kolanowy prawa 4/lewa 4; opis klonusu prawa obecny, lewa nieocenialny. Skokowy prawa 2, lewa NT; para H 1/2, odmienne warunki. Nie ustalono mechanizmu ani rozpoznania”. Notatka zachowuje wszystkie ważne różnice i nie nadaje liczbom dodatkowego znaczenia.
+
+##### 📊 Ta sama suma, inny wzorzec — kontrprzykład matematyczny
+
+Rozważmy dwie odrębne fikcyjne tabele z trzema parami w skali NINDS.
+
+| Para | Zestaw K, P/L | Zestaw L, P/L |
+|---|---|---|
+| A | 2 / 2 | 1 / 3 |
+| B | 2 / 2 | 3 / 1 |
+| C | 2 / 2 | 2 / 2 |
+
+W zestawie K po zsumowaniu sześciu liczb otrzymamy 12. W L suma również wyniesie 12: 1+3+3+1+2+2=12. W obu przypadkach suma strony prawej wynosi 6 i lewej 6. Nawet osobne sumy dla każdej strony nie ujawniają, że w drugim zestawie dwie pary mają odmienny kierunek różnic. W K wszystkie trzy pary są zgodne, w L tylko jedna. Przykład pokazuje, że agregacja może ukryć wzorzec, a znoszenie różnic nie oznacza braku różnic. Nie proponujemy żadnej sumy jako wyniku klinicznego — służy wyłącznie wykazaniu utraty informacji.
+
+Rozkład kategorii również wymaga zachowania par, jeżeli pytanie dotyczy asymetrii. Zbiór punktów bez opisów strony i rodzaju odruchu można policzyć, ale nie pozwoli odtworzyć przestrzennego rozmieszczenia. Dlatego nie wolno w arkuszu sortować osobno kolumny prawej i lewej przed ich porównaniem. Zachowanie identyfikatora pary jest częścią kontroli jakości. Gdy karta ma nieczytelny identyfikator, nawet komplet dwóch kategorii nie gwarantuje prawidłowego dopasowania.
+
+##### 🧭 Porównanie różnych skal i błędna konwersja
+
+Załóżmy, że wcześniejszy fikcyjny raport zawiera odruch kolanowy 4 NINDS, a kolejny 4+ w konwencji Stanford Medicine 25. Nie można uznać, że odpowiedź jest niezmieniona, ponieważ oba wpisy mają podobną liczbę. W opisanym systemie plusowym 4+ wiąże się z klonusem nieutrwalonym, natomiast stopień 4 NINDS może występować przy wzmożonej odpowiedzi bez udokumentowanego klonusu. Jeżeli poprzedni raport nie podaje klonusu, nie uzupełniamy go na podstawie nowszego. Zapisujemy nazwę skali i dodatkowe cechy osobno.
+
+Podobnie 0 w skali stopniowania jest odrębną kategorią od pustego pola albo oznaczenia NT. W rzeczywistej ocenie warunki stwierdzenia nieobecnej odpowiedzi wynikają z właściwej metody oraz kompetencji badającego. W tym kursie student jedynie odczytuje opis. Brak danych nie stanowi podstawy do prowokowania dodatkowych reakcji. Jeśli konieczne jest uzupełnienie rzeczywistego badania, decyzja należy do właściwych osób z zespołu.
+
+##### ♿ Dostępność, bezpieczeństwo i etyka
+
+Etykiety „prawa” i „lewa” powinny być napisane wprost, nie tylko pokazane za pomocą kolorów czy położenia symboli. Tabela musi pozwolić odczytać nazwę odruchu razem z kategorią i skalą. Uczestnik korzystający z wersji tekstowej może wykonać całe ćwiczenie bez grafiki i sprzętu. Nie wymaga się od niego pokazywania własnego ciała, odtwarzania objawów ani ujawniania stanu zdrowia.
+
+W rzeczywistej opiece specjalistycznej nowa zmiana neurologiczna wymaga odpowiedniej oceny, a nagłe lub narastające niepokojące objawy pilnej pomocy. Nie odkładamy jej w celu uzupełnienia tabeli odruchów ani rozstrzygania niejasnej kategoryzacji. Nie wykonujemy w warunkach kursu prób u osób z urazem, bólem czy podejrzeniem choroby, nie naruszamy granic i zgody. Interpretacja modelowych danych nie stanowi podstawy do leczenia ani podejmowania decyzji o lokalizacji uszkodzenia.
+
+##### ✍️ Zadania samodzielne
+
+1. W arkuszu są cztery porównywalne pary NINDS: P/L=2/2, 1/3, 3/1 oraz 2/2. Oblicz liczbę i odsetek par zgodnych, opisz kierunek pozostałych różnic. Wyjaśnij, dlaczego suma dla strony prawej i lewej nie opisuje rozmieszczenia różnic.
+2. Pięć planowanych par ma następujące statusy: dwie zgodne, jedna różna, jedna niepełna i jedna nieporównywalna. Podaj udział par zgodnych wśród porównywalnych oraz kompletność porównania wśród planowanych. Wskaż stosowane mianowniki.
+3. Na pierwszej karcie widnieje 4 NINDS i brak zapisu klonusu; na drugiej 4+ według konwencji Stanford Medicine 25. Czy są to kategorie automatycznie wymienne? Napisz dwa zdania do notatki bez odtwarzania brakującej informacji.
+4. W fikcyjnym zapisie odruchu skokowego prawa strona ma stopień 0, a lewa status NT. Jakie informacje można przekazać i czego nie wolno wywnioskować z tej pary?
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. **2 pkt:** 2/4=50% par zgodnych, w drugiej parze kategoria P niższa, w trzeciej P wyższa. Punkt za liczby i kierunki, drugi za zauważenie, że obie sumy stron są równe 8 mimo różnic między wierszami.
+2. **2 pkt:** zgodność 2/3≈66,7% wśród porównywalnych, kompletność 3/5=60% planowanych. Po jednym punkcie za każdy opisany mianownik i wynik. Braki nie są zgodnościami ani niezgodnościami w tym ćwiczeniu.
+3. **2 pkt:** „Wcześniejszy zapis 4 NINDS, klonus nieudokumentowany. Późniejszy 4+ w odrębnej konwencji plusowej, wymagającej interpretacji według właściwej skali; nie ustalono zmiany między zapisami.” Punkt za rozróżnienie skal, drugi za brak odtwarzania wcześniejszego klonusu.
+4. **2 pkt:** „Prawa: kategoria 0 wg skali źródłowej; lewa: NT, domena nieocenialna. Brak podstaw do porównania kategorii stron”. Punkt za zachowanie obu statusów, drugi za brak wniosku o symetrii, etiologii i sile mięśni.
+
+Ocena odnosi się do umiejętności analizy fikcyjnej dokumentacji, nie do zdrowia i nie do uprawnień klinicznych. 7–8 pkt: poprawne rozróżnienia, 5–6 pkt: ponowna analiza wybranych metadanych i mianowników, 0–4 pkt: przejście przykładu z nauczycielem.
+
+##### 📖 Słownik i podsumowanie
+
+- **Skala porządkowa:** skala kategorii posiadających określony porządek, bez założenia jednakowych odległości biologicznych.
+- **Para porównywalna:** dwa wyniki odpowiadającego odruchu, z każdej strony, w odpowiednio porównywalnym kontekście.
+- **Asymetria kategorii:** rozbieżność stopni w parze, nie pomiar różnicy amplitud.
+- **Rozmieszczenie wzorca:** informacja o tym, których miejsc, stron i rodzajów odruchów dotyczą poszczególne wartości.
+- **NT:** nieocenialny element, odmienny od liczbowego stopnia 0.
+
+Najważniejsza umiejętność to zachowanie oryginalnej struktury danych. Taka sama suma albo taki sam stopień po obu stronach nie daje pełnego opisu odpowiedzi. Porównujemy właściwe pary, zachowujemy kontekst i oddzielamy brak zapisu od wyniku, którego znaczenie zostało ustalone w źródłowej metodzie.
+
+##### 🌐 Źródła i materiały uzupełniające
+
+**Nauka i instytucje:** [NINDS Myotatic Reflex Scale, 1993](https://www.neurology.org/doi/10.1212/WNL.43.12.2723), publikacja źródłowa; Litvan i wsp. [Reliability of the NINDS Myotatic Reflex Scale, 1996](https://pubmed.ncbi.nlm.nih.gov/8857728/), badanie pierwotne; [NINDS Common Data Elements – Myotatic Reflex Scale](https://cde-fe.ninds.nih.gov/ninds/noc-report/F1786/NINDS%20Myotatic%20Reflex%20Scale), źródło dokumentacyjne; [Stanford Medicine 25: Deep Tendon Reflexes](https://stanfordmedicine25.stanford.edu/the25/tendon.html), przykład innej konwencji plusowej; [Clinical Methods: Deep Tendon Reflexes](https://www.ncbi.nlm.nih.gov/books/NBK396/), podręcznik w NCBI. Nie są to podstawy do sumowania punktacji w tym warsztacie.
+
+**Media instytucjonalne:** adresy i dostępne opisy sprawdzono 25.12.2026 bez odtwarzania lub pobierania nagrań. Materiały służą wyłącznie porównaniu nazewnictwa i kontekstu nauczania; nie odtwarzamy pokazywanych technik.
+
+- 🇺🇸 Stanford Medicine 25, [Deep Tendon Reflexes](https://www.youtube.com/watch?v=0sqCIzuotWo), 2014, angielski film uczelniany.
+- 🇨🇦 UBC Medicine, [Neurology: General Screening Exam](https://www.youtube.com/watch?v=_iCdCL4pwMs), 2022, angielski materiał dotyczący miejsca odruchów w szerszej ocenie neurologicznej.
+- 🇨🇦 Schulich School of Medicine and Dentistry, Western University, [Neurology: Upper Deep Tendon Reflex Exam Sitting](https://ir.lib.uwo.ca/neuro_reflexes/1/), angielski materiał uczelniany, data nieustalona; link bez kopiowania nagrania.
+- 🇨🇿 Svět Fyzioterapie, [Vyšetřovací testy](https://www.svetfyzioterapie.cz/online-kurz/vysetrovaci-testy?lang=cs), opis czeskojęzycznego zbioru edukacyjnego obejmującego odruchy miotatyczne; data nieustalona, bez logowania i bez pobierania.
+
+Pozostałych regionów w tym przebiegu nie dodawano, jeśli nie znaleziono wystarczająco pewnych materiałów. Linki nie są instrukcją wykonywania badania ani podstawą samodzielnych rozpoznań.
+
+
 ### 8.3. Asymetria bez innych objawów
 
 Niewielka różnica jednego stopnia bez innych odchyleń może być trudna do interpretacji. Należy sprawdzić powtarzalność i warunki. Nie wolno przypisywać jej automatycznie uszkodzeniu korzenia lub nerwu.
