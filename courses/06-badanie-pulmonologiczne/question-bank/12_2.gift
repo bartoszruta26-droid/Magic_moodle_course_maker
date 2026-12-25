@@ -1,0 +1,71 @@
+::PULM_12_02_01::Co oznacza zgodność rozkładów kategorii w dwóch terminach {
+=Zgodność liczebności kategorii niekoniecznie tych samych kart#Marginesy nie ujawniają przejść
+~Każda karta ma tę samą kategorię#Potrzeba sparowanych danych
+~Wszystkie osoby poprawiły stan zdrowia#Model nie mierzy zdrowia
+}
+
+::PULM_12_02_02::W macierzy przejść co oznacza przekątna {
+=Karty z tą samą kategorią w obu terminach#Przekątna zawiera niezmienione przypisania
+~Tylko wzrost kategorii#To komórki poza przekątną
+~Wszystkie braki danych#U należy raportować osobno
+}
+
+::PULM_12_02_03::W zbiorze ośmiu kart sześć par jest kompletnych. Jakie pokrycie {
+=75 procent#Dzielimy 6 przez 8
+~100 procent#Nie wszystkie pary są znane
+~50 procent#Nie odpowiada podanemu mianownikowi
+}
+
+::PULM_12_02_04::Trzy zmienione karty w sześciu parach. Jaki udział {
+=50 procent#Dzielimy 3 przez 6
+~37,5 procent#To udział znanych zmian w całym zbiorze ośmiu kart
+~75 procent#To pokrycie par z całego P
+}
+
+::PULM_12_02_05::Wśród sześciu par trzy bez zmiany, dwie w górę i jedna w dół. Ile zmienionych {
+=Trzy#Sumujemy dwa kierunki
+~Dwie#Pomijamy karty z kierunkiem w dół
+~Sześć#Trzy karty są bez zmiany
+}
+
+::PULM_12_02_06::Co oznacza U w modelu {
+=Kategorię nieustaloną#Brak danych nie jest najniższym poziomem
+~Kategorię L#Nie wolno dopisywać wartości
+~Potwierdzenie braku zmiany#Nie ma podstawy do porównania
+}
+
+::PULM_12_02_07::Symbol źródłowy s nie zmienia się, ale v1 przypisuje M i v2 H. Co się zmieniło {
+=Przypisanie według reguły#Źródło jest takie samo
+~Potwierdzony stan zdrowia#Brak takiego pomiaru
+~Liczba kart#Nadal rozpatrujemy tę samą kartę
+}
+
+::PULM_12_02_08::Dwa różne symbole źródłowe mapują się do L. Co wynika {
+=Kategoria może ukryć zmianę informacji źródłowej#Grupowanie traci część szczegółów
+~Symbole są identyczne#W danych są różne
+~Koniecznie istnieje błąd urządzenia#Model tego nie rozstrzyga
+}
+
+::PULM_12_02_09::Dodano jedną wcześniej niepełną parę bez zmiany do sześciu par z trzema zmianami. Jaki udział zmian {
+=3 przez 7#Mianownik wzrósł, licznik nie
+~4 przez 7#Nowa para nie ma zmiany
+~3 przez 6#Mianownik nie jest już aktualny
+}
+
+::PULM_12_02_10::Czy kolejność L M H gwarantuje równe odległości kategorii {
+=Nie, potrzeba odrębnego uzasadnienia interwału#Porządek to nie równy odstęp
+~Tak, ponieważ można nadać numery#Numer nie tworzy własności ilościowej
+~Tak, każda jest klinicznym progiem#To symbole abstrakcyjne
+}
+
+::PULM_12_02_11::Dlaczego nie dodajemy punktów z niepowiązanych narzędzi {
+=Brak uzasadnionej wspólnej miary#Różne konstrukty i jednostki nie mają automatycznie wspólnej skali
+~Sumowanie zawsze daje diagnozę#Nie ma takiej podstawy
+~Każdy wynik zależy tylko od liczby znaków#Znaczenie wynika z definicji narzędzia
+}
+
+::PULM_12_02_12::Co robić przy rzeczywistej ciężkiej nagłej duszności i niepełnej klasyfikacji {
+=Nie opóźniać pilnej pomocy przez uzupełnianie tabeli#Bezpieczeństwo ma pierwszeństwo
+~Czekać na komplet wszystkich skal#Może opóźnić niezbędną pomoc
+~Wybrać diagnozę z modelowej macierzy#Model nie nadaje kompetencji klinicznych
+}

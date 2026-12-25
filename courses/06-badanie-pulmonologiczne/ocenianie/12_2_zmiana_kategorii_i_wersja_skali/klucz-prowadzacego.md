@@ -1,0 +1,24 @@
+# 12.2 — klucz prowadzącego i rubryka: macierz przejść i wersje
+
+Powiązanie: [zadanie uczestnika](zadanie-uczestnika.md), [lekcja 12.2](../../12_2_klasyfikacje_i_skale_kliniczne.md), [bank pytań GIFT](../../question-bank/12_2.gift). Klucz przeznaczony dla prowadzącego. Wszystkie symbole są modelowe, żaden nie odpowiada rzeczywistemu stopniowi choroby czy wskazaniu do działania. 
+
+## Rozwiązania i punktacja
+
+- **2 pkt:** Zadanie 1. W t0 wszystkie osiem kart: L=2, M=2, H=3, U=1. W t1: L=3, M=2, H=2, U=1. W każdym terminie siedem znanych, lecz nie są to te same siedem kart. W porównywalnych A–F rozkład w obu terminach L=2, M=2, H=2. Jeden punkt za rozkłady i U, drugi za porównanie par ze zrozumieniem mianowników 7 i 6. U nie wolno przypisać do L.
+- **2 pkt:** Zadanie 2. Macierz (wiersze t0, kolumny t1): L→L=1, L→M=1, L→H=0; M→L=0, M→M=1, M→H=1; H→L=1, H→M=0, H→H=1. Trzy na sześć bez zmiany (50%), dwie w górę (33,33%), jedna w dół (16,67%). Trzy zmienione (50%), pokrycie 6/8=75%. Jeden punkt za prawidłowe komórki, drugi za udziały i właściwy wniosek: marginesy równe nie dowodzą identyczności kart.
+- **2 pkt:** Zadanie 3. J: źródło s takie samo, przypisanie M→H zmienia się zgodnie z dwiema wersjami. K: źródło t→u się zmienia, przypisanie L→L pozostaje takie samo w obu wersjach; brak zmiany kategorii nie jest dowodem braku zmiany informacji źródłowej. L: pozorna zmiana M→H jest widoczna, ale przyczyna i porównywalność nieustalone. Przyznaj jeden punkt za poprawne J/K, drugi za L i wyjaśnienie, że żadnej karty nie łączymy automatycznie ze zbiorem v1 bez sprawdzenia zakresu i definicji. Nie chodzi o wskazanie skutku klinicznego.
+- **2 pkt:** Zadanie 4. Dodajemy jeden wpis H→H dla G, zatem przekątna rośnie z 3 do 4, kierunki pozostają dwa w górę i jeden w dół. Udział zmienionych 3/7≈42,86% zamiast 3/6=50%, pokrycie 7/8=87,5%. Jeden punkt za liczby i mianowniki; drugi za wyjaśnienie, że pojawiła się informacja o dotychczas nierozstrzygniętej parze, nie potwierdzono żadnego nowego przejścia kategorii. Zachowujemy raport v1 i v2 z datą korekty.
+- **2 pkt:** Zadanie 5. Jeden punkt za uzasadnienie, że kolejność kategorii nie gwarantuje równych odległości ani interpretacji stosunku różnic. Drugi punkt za odmowę sumowania niepowiązanych narzędzi i wyjaśnienie, że wnioskowanie kliniczne wymaga odpowiednich, właściwie pozyskanych i zinterpretowanych danych oraz kompetencji. Zmienna liczbowa może mieć znaczenie ilościowe, ale nie przez sam fakt zapisania numeru.
+- **2 pkt:** Zadanie 6. Jeden punkt za poprawny, kompletny raport, drugi za wskazanie braków, wersji i ograniczeń wraz z priorytetem pilnej pomocy przy rzeczywistym zagrożeniu. Nie przyznawać pełnej punktacji przy samym procentowym opisie bez mianownika.
+
+### Przykład raportu
+
+„Osiem kart zawiera po siedem znanych przypisań w każdym terminie, lecz tylko sześć tworzy kompletne pary A–F według v1. W tych parach rozkład obu terminów wynosi po dwa L, M i H. Mimo zgodności marginesów trzy karty zmieniły kategorię: dwie w górę i jedna w dół. W pierwszej wersji udział zmian to 3/6, przy pokryciu 6/8. Po potwierdzeniu H→H dla G udział zmian wynosi 3/7, pokrycie 7/8; nie przybyło zmienionych kart. H nadal jest niekompletna. Karta J pokazuje zmianę klasyfikacji bez zmiany symbolu źródłowego; nie dołączamy jej do porównań v1. Nie rozpoznajemy zmiany klinicznej na podstawie umownych kategorii. W rzeczywistej sytuacji ciężkiej nagłej duszności priorytetem jest pilna pomoc, a nie domykanie tabeli”.
+
+## Błędy typowe i omówienie
+
+Częstym błędem jest porównanie rozkładu wśród siedmiu znanych zapisów z rozkładem sześciu par bez zauważenia, że zbiór obserwacji jest inny. Polecamy prowadzącemu zaznaczyć karty G i H jako różne przyczyny niepełności. Nie karzemy uczestnika za poprawne użycie innego sposobu przedstawienia tabeli, o ile zachowuje identyfikatory, raportuje mianowniki i jawnie definiuje kierunek kategorii. Kolejny częsty błąd to uznanie spadku odsetka zmienionych kart po dodaniu G za poprawę sytuacji. To zmiana wiedzy o zbiorze i mianownika. Jeżeli ktoś uważa, że 3 minus 1 jest dwa razy większą zmianą niż 2 minus 1, prosimy o wskazanie podstawy interwałowej, której model celowo nie daje. 
+
+Próg dydaktyczny proponowany 9/12, po korekcie błędów krytycznych. Nie wolno przypisywać samodzielnego rozpoznania, wykonywać rzeczywistych badań, używać prawdziwych danych pacjenta ani opóźniać pilnej pomocy. W razie błędu krytycznego poprawa wymagana niezależnie od punktów. Bank GIFT zawiera 12 niezależnych pytań pojęciowych, po jednej prawidłowej i dwóch mylących odpowiedziach z informacją zwrotną. Statyczna weryfikacja formatu nie stanowi próby importu ani walidacji klinicznej.
+
+Źródła w zadaniu uczestnika: WHO (klasyfikacje i mapowanie), FDA (kategorie odpowiedzi), Pacjent.gov.pl (pilna pomoc). Recenzja właściwego specjalisty i próba importu pozostają do wykonania przez uprawnionego prowadzącego.
