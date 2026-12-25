@@ -4023,7 +4023,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 ## Moduł 14. Kapłaństwo z Bożego nadania
 
 ### Rozdział 69. Kapłaństwo z Bożego ustanowienia
-- Plik: `69_00_kaplanstwo_z_bozego_ustanowienia.md`
+- Plik: [69_00_kaplanstwo_z_bozego_ustanowienia.md](69_00_kaplanstwo_z_bozego_ustanowienia.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 69.1. Boże źródło kapłaństwa
 - Plik: `69_01_boze_zrodlo_kaplanstwa.md`
