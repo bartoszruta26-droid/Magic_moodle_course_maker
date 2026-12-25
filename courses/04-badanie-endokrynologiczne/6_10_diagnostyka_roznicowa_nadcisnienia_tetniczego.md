@@ -921,6 +921,122 @@ Najbezpieczniejszy model diagnostyczny składa się z pięciu kroków:
 
 Najważniejszą zasadą jest unikanie dwóch skrajności: zaniechania diagnostyki wtórnej u pacjenta z wyraźnymi przesłankami oraz wykonywania nieselektywnego zestawu kosztownych badań u każdego pacjenta z podwyższonym ciśnieniem.
 
+## 31.1. 🧩 Warsztat: pora zegarowa, rzeczywisty sen i średnia z odczytów
+
+### Cel i przygotowanie
+
+Uczestnik potrafi odróżnić przedział godzin zdefiniowany przez zegar od przedziału snu określonego na podstawie fikcyjnego dziennika. Potrafi policzyć oddzielnie średnią z dostępnych obserwacji, średnią z podgrup oraz abstrakcyjną średnią ważoną czasem, wyjaśniając, dlaczego te wartości nie muszą odpowiadać na to samo pytanie. Umie zapisać nieustalony status obserwacji i sformułować pytanie do osoby uprawnionej do interpretacji ABPM.
+
+Czas pracy: 65–85 minut. Materiały: papier, ołówek, kalkulator opcjonalny. Wszystkie godziny, liczby i relacje są wymyślone. Punkty modelowe nie są wartościami ciśnienia w mmHg, nie odpowiadają progom nadciśnienia, nie stanowią wyniku ABPM i nie mogą służyć do diagnozy. Nie wykonujemy pomiarów na uczestnikach, nie zmieniamy snu, aktywności, leków ani parametrów urządzeń. Ćwiczenie polega wyłącznie na analizie zapisanych kart.
+
+### 📚 Teoria: przedział raportu i przedział fizjologiczny
+
+W całodobowym monitorowaniu ciśnienia tętniczego można uzyskać informacje o przebiegu wartości w określonym okresie obserwacji. Znaczenie mają jakość pomiarów, ich rozmieszczenie w czasie i informacje o okolicznościach. Wytyczne ESC z 2024 r. opisują potrzebę oceny wartości surowych i uwzględnienia rzeczywistej aktywności oraz snu. Zalecenia Włoskiego Towarzystwa Nadciśnienia dotyczące ABPM podkreślają znaczenie ustalania rzeczywistych godzin snu na podstawie dostępnych odpowiednich danych, m.in. dziennika. Nie należy jednak zastępować specjalistycznej interpretacji własnym przeliczeniem kart.
+
+Zapis „noc” może mieć dwa różne znaczenia. W jednym raporcie oznacza wcześniej wyznaczony przedział godzin, w drugim odczyty odnoszące się do rzeczywistego snu. Osoba pracująca zmianowo, osoba mająca nieregularne godziny odpoczynku lub osoba budząca się wielokrotnie w nocy może nie wpisywać się w zwykłe założenie o godzinach snu. Sam zegar potwierdza jedynie położenie zdarzenia na osi czasu, nie stan fizjologiczny człowieka.
+
+Następna kwestia dotyczy średniej. Jeżeli w jednej części obserwacji zarejestrowano kilkakrotnie więcej wartości niż w drugiej, średnia wszystkich wartości przypisuje większą wagę tej części, która ma więcej odczytów. Średnia dwóch osobnych średnich z jednakową wagą odpowiada na inne pytanie. W abstrakcyjnym modelu, w którym wartość jest przypisana całemu zdefiniowanemu przedziałowi czasu, można ją także ważyć długością tego przedziału. Nie wolno jednak przenosić takiej metody na punktowe odczyty bez założeń o czasie między nimi i bez znajomości właściwego algorytmu raportu.
+
+Rozdzielamy więc trzy pojęcia: liczba obserwacji, liczba obserwowanych periodów i łączny czas. Sześć odczytów może pochodzić z jednej godziny albo z sześciu godzin. Samo podanie liczby nie mówi o pokryciu w czasie. Jeśli jedna część okna została pominięta, nie dopisujemy jej odczytu na podstawie innej części bez odpowiedniego uzasadnienia. Rzetelny opis zawiera zarówno wartości, jak i licznik, mianownik, źródło oraz regułę przeliczenia.
+
+### 🧮 Przykład rozwiązany: pora zegarowa a relacja o śnie
+
+W fikcyjnej karcie P przedstawiono sześć punktowych odczytów modelowego znacznika. Umownie przedział zegarowy Z obejmuje czas od 22.00 do 6.00 następnego dnia. Zapis o śnie jest osobnym źródłem. Dla potrzeb ćwiczenia statusy ustalono jednoznacznie.
+
+| Godzina | Punkty modelowe | W przedziale Z | Według dziennika |
+|---|---:|---|---|
+| 21.00 | 20 | nie | czuwanie |
+| 23.00 | 30 | tak | czuwanie |
+| 01.00 | 10 | tak | sen |
+| 03.00 | 10 | tak | sen |
+| 05.00 | 20 | tak | czuwanie |
+| 07.00 | 10 | nie | sen |
+
+W przedziale zegarowym Z znajdują się cztery wartości: 30, 10, 10 i 20, czyli średnia (30 + 10 + 10 + 20)/4 = 17,5 punktu. Według dziennika trzy wartości są przypisane do snu: 10, 10 i 10, więc średnia wynosi 10 punktów. Trzy wartości czuwania to 20, 30 i 20, średnia 70/3 ≈ 23,33 punktu. Są to obliczenia dla dwóch różnych sposobów grupowania, a nie dwa niezależne pomiary tego samego stanu.
+
+W tym modelu wartość z 07.00 nie należy do Z, ale jest związana ze snem według dostarczonego źródła. Wartość z 23.00 należy do Z, lecz odpowiada czuwaniu. Przykład pokazuje, że odmienne wyniki mogą powstać wyłącznie z odmiennej reguły przypisania odczytów. Nie wiemy, czy zmiana przypisania oznacza właściwą metodę konkretnego raportu klinicznego. Do tego potrzebna byłaby wiedza o protokole i danych źródłowych.
+
+### 📊 Przykład drugi: liczba zapisów jako waga
+
+Zbiór A sześciu zapisów ma wartości 10, 10, 10, 10, 30, 30. Cztery wartości po 10 przypisano kategorii pierwszej, a dwie po 30 drugiej. Średnia wszystkich odczytów to (4 × 10 + 2 × 30)/6 = 100/6 ≈ 16,67 punktu. Jeżeli weźmiemy zwykłą średnią dwóch średnich kategorii, otrzymamy (10 + 30)/2 = 20 punktów. Pierwszy rachunek przypisuje kategorii pierwszej wagę 4/6, a drugiej 2/6. Drugi przypisuje obu kategoriom wagę 1/2.
+
+Żadna z tych liczb nie jest błędna jako rachunek matematyczny. Błędem byłoby natomiast zapisać, że odpowiadają na to samo pytanie. Średnia wszystkich odczytów opisuje zestaw zapisanych liczb; równoważona średnia kategorii nadaje każdej kategorii takie samo znaczenie bez względu na liczbę odczytów.
+
+W odrębnym modelu wartości 10 i 30 reprezentują stałe wartości całych przedziałów o długościach odpowiednio 2 i 6 godzin. Średnia ważona czasem w tym modelu wynosi (2 × 10 + 6 × 30)/8 = 25 punktów. Współczynniki 2/8 i 6/8 odnoszą się do długości dwóch zdefiniowanych odcinków. To nie jest przeliczenie właściwego ABPM; nie zakładamy, że pojedynczy odczyt zachowuje wartość przez kilka godzin.
+
+### 🔎 Przykład trzeci: brak statusu nie jest stanem czuwania
+
+Fikcyjna karta B zawiera odczyty 12, 16, 22, 30. Pierwszy i drugi przypisano do snu, trzeci do czuwania, a status ostatniego jest nieustalony. Średnia dwóch wartości snu wynosi 14; jedyna wartość czuwania wynosi 22. Wszystkie cztery wartości mają średnią (12 + 16 + 22 + 30)/4 = 20. Nie ma podstaw do dopisania wartości 30 do zbioru czuwania ani do zbioru snu.
+
+Możemy rozważyć dwa odrębne hipotetyczne scenariusze. Gdyby 30 należało do snu, średnia snu wyniosłaby 58/3 ≈ 19,33. Gdyby należało do czuwania, średnia czuwania wyniosłaby 26. Różne przypisania mogą zmieniać średnie, ale nie są nowymi obserwacjami. Rzetelna notatka brzmi: „Z czterech wartości trzy mają ustalony status, jedna nieustalony. Średnie podgrup obejmują odpowiednio dwa i jeden zapis; brak ustalenia czwartego statusu ogranicza interpretację”. Jeżeli mamy potrzeby organizacyjne dotyczące uzupełnienia danych, należy skierować pytanie do właściwej osoby, nie wymyślać wartości.
+
+~~~mermaid
+flowchart TD
+ A["Fikcyjne odczyty i oś czasu"] --> B["Sprawdź źródło i regułę podziału"]
+ B --> C{"Czy stan obserwacji jest znany?"}
+ C -->|Tak| D["Przypisz do właściwej kategorii"]
+ C -->|Nie| E["Zachowaj status nieustalony"]
+ D --> F["Policz wskazane średnie z mianownikami"]
+ E --> G["Zapisz ograniczenia zakresu"]
+ F --> G
+ G --> H["Przekaż pytanie właściwemu specjaliście"]
+~~~
+
+Alternatywa tekstowa: sprawdź regułę podziału i źródło stanu każdej obserwacji. Przypisz tylko dane o potwierdzonym znaczeniu, pozostaw pozostałe jako nieustalone. Oblicz określoną średnią i podaj mianownik. Następnie zapisz ograniczenia i pytanie do odpowiednio uprawnionej osoby.
+
+### 📝 Powiązanie z różnicowaniem endokrynologicznym
+
+Profil czasowy ciśnienia, historia leków i inne informacje kliniczne mogą uczestniczyć w rozumowaniu o różnych przyczynach nadciśnienia. Jednak pojedyncza średnia lub zmiana przypisania odczytów nie dowodzą pierwotnego aldosteronizmu, choroby tarczycy, zaburzeń snu ani innego rozpoznania. Wytyczne Endocrine Society z 2025 r. opisują swoistą ocenę podejrzenia pierwotnego aldosteronizmu, która jest odrębną kwestią od matematycznej analizy godzin. Nie wolno używać wyniku tego warsztatu jako kryterium przesiewowego lub wskazania do badań hormonalnych.
+
+W fikcyjnym przypadku ktoś chce porównać dwie średnie raportowane jako „nocne”, lecz pierwsza obejmuje sztywne przedziały zegarowe, a druga odwołuje się do dziennika snu. Właściwe pytanie brzmi: „Czy oba wyniki obejmują ten sam rodzaj przedziału i zostały wyliczone według porównywalnej reguły?”. Dodatkowo należy ustalić jakość oraz dostępność danych. Nie proponujemy zmiany leku, sposobu pomiaru ani powtarzania badań bez oceny specjalistycznej.
+
+W nagłym bezpośrednim zagrożeniu zdrowia lub życia, np. przy nagłych ciężkich objawach z zaburzeniami świadomości, pilna pomoc ma pierwszeństwo. W Polsce służą do jej wezwania numery 112 lub 999. Nie czeka się na wyszukanie dokumentacji, obliczenie średniej ani zakończenie warsztatu.
+
+### ✍️ Praca własna
+
+1. Umowny przedział nocny Z zaczyna się o 22.00 i kończy o 6.00. Karta: 21.00 — 40, czuwanie; 23.00 — 30, sen; 01.00 — 20, sen; 03.00 — 50, czuwanie; 05.00 — 40, czuwanie; 07.00 — 20, sen. Oblicz średnią Z, średnią snu i średnią czuwania. Podaj, dlaczego wyniki różnią się.
+2. Model ma sześć zapisów po 20 w jednej kategorii i dwa zapisy po 40 w drugiej. Oblicz średnią ośmiu zapisów i prostą średnią dwóch kategorii. Osobny model ma stałą wartość 20 przez 1 godzinę oraz 40 przez 3 godziny; oblicz średnią ważoną czasem. Wyjaśnij różne mianowniki.
+3. Karta: 16 i 20 przypisane do snu, 24 do czuwania, 32 o nieustalonym statusie. Oblicz średnie znanych kategorii i wszystkich zapisów. Rozważ hipotetyczne przypisanie wartości 32 raz do snu i raz do czuwania. Wskaż, która informacja nadal nie jest potwierdzona.
+4. Fikcyjna notatka przedstawia różne raporty oznaczone jako „nocne”, ale nie podaje godzin, reguły podziału ani zakresu braków. Pada też informacja o ciężkich nagłych objawach. Podaj priorytet właściwej pomocy, dwa pytania o metadane oraz krótkie zdanie zachowujące granicę rozumowania.
+
+### ✅ Klucz i uzasadnienie
+
+1. Z: (30 + 20 + 50 + 40)/4 = 35. Sen: (30 + 20 + 20)/3 ≈ 23,33. Czuwanie: (40 + 50 + 40)/3 ≈ 43,33. Różne reguły grupują inne odczyty. Nie jest to przykład zmiany ciśnienia ani podstawy rozpoznania.
+2. Średnia odczytów: (6 × 20 + 2 × 40)/8 = 25. Średnia kategorii: (20 + 40)/2 = 30. Model ważony czasem: (1 × 20 + 3 × 40)/4 = 35. Odpowiednie mianowniki to osiem obserwacji, dwie kategorie oraz cztery godziny. Nie zamieniamy tych miar.
+3. Sen: (16 + 20)/2 = 18, czuwanie: 24, wszystkie (16 + 20 + 24 + 32)/4 = 23. Hipotetyczny sen z 32: 68/3 ≈ 22,67; hipotetyczne czuwanie z 32: 28. Nie ustalono, do której kategorii należy 32. Scenariusze nie są nowymi faktami.
+4. Priorytet właściwej pomocy ratunkowej, przy bezpośrednim zagrożeniu w Polsce 112/999. Pytania: „Czy przedziały zdefiniowano zegarowo czy według snu?” oraz „Ile odczytów obejmują, jak odnotowano braki?”. Notatka: „Zakres i reguła obliczeń nieustalone; nie można samodzielnie przypisać różnicy przyczynie hormonalnej”.
+
+### 📋 Rubryka warsztatu — 12 punktów
+
+| Zadanie | Punkt 1 | Punkt 2 | Punkt 3 |
+|---|---|---|---|
+| 1 | średnia zegarowa | średnie snu i czuwania | wyjaśnienie zakresu |
+| 2 | średnia odczytów | średnia kategorii i czasu | poprawne mianowniki |
+| 3 | trzy średnie | obie hipotezy przypisania | zachowanie niewiadomej |
+| 4 | priorytet pomocy | dwa pytania | brak diagnozy lub zmiany leczenia |
+
+Proponowany próg 10/12 oraz brak błędu krytycznego w bezpieczeństwie. Jest to autorska rubryka formatywna, nie walidowany egzamin kompetencji klinicznych. Przy błędach krytycznych należy omówić i powtórzyć ćwiczenie papierowe. Wyniki nie sumują się automatycznie z wcześniejszymi testami.
+
+### 💬 Słownik
+
+- Przedział zegarowy: wybrany zestaw godzin bez automatycznej informacji o stanie snu.
+- Przedział snu: okres ustalany na podstawie odpowiednich danych o rzeczywistym śnie.
+- Średnia z obserwacji: suma odczytów podzielona przez liczbę uwzględnionych odczytów.
+- Średnia ważona czasem: modelowe podsumowanie wartości z wagami odpowiadającymi zdefiniowanym długościom przedziałów.
+- Status nieustalony: brak odpowiedniego potwierdzenia kategorii, odrębny od wyniku ujemnego.
+
+### 🌍 Źródła i materiały edukacyjne
+
+- [ESC, 2024 Guidelines for Elevated Blood Pressure and Hypertension](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/elevated-blood-pressure-and-hypertension/), oficjalna strona wytycznych i korekty z 2025 roku; kontekst jakości i interpretacji pomiarów.
+- [Italian Society of Hypertension, Standards for 24-hour ABPM, 2024](https://link.springer.com/article/10.1007/s40292-024-00670-0), zalecenia dotyczące danych o rzeczywistym śnie i raportowania.
+- [Endocrine Society, Primary Aldosteronism, 2025](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2) — odrębna specjalistyczna diagnostyka, niezależna od autorskiego modelu.
+- [Pacjent.gov.pl — pogotowie](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polska informacja publiczna o numerach alarmowych.
+- Wielka Brytania: [UCLH NHS Foundation Trust, 24-hour ambulatory blood pressure and heart rate monitor](https://www.uclh.nhs.uk/patients-and-visitors/patient-information-pages/24-hour-ambulatory-blood-pressure-and-heart-rate-monitor), anglojęzyczny materiał informacyjny z około 2025 r. dotyczący celu badania i dziennika; nie odtwarzamy procedur.
+- Europa: [ESC, Elevated blood pressure and hypertension — kolekcja edukacyjna](https://www.escardio.org/education/content-collections/focus/elevated-blood-pressure-hypertension), anglojęzyczny zasób edukacyjny wyjaśniający kontekst wytycznych 2024; daty poszczególnych materiałów należy odczytać na stronie.
+- Australia: [HeartWest, 24Hr Ambulatory Blood Pressure Monitor](https://www.youtube.com/watch?v=cvHY1gYTgAw), anglojęzyczny film informacyjny placówki z około 2016 r., służy wyłącznie zaznajomieniu z językiem opisu celu monitorowania, nie nauce wykonania.
+
+Adresy i dostępne opisy sprawdzono 25.12.2026. Nie zweryfikowano odpowiednich materiałów społecznościowych o konkretnym modelu po polsku, czesku, słowacku, rosyjsku czy chińsku; nie dodajemy przypadkowych odsyłaczy. Nie pobierano i nie kopiowano filmów. Opracowanie jest autorskim ćwiczeniem metodologicznym wymagającym niezależnej recenzji endokrynologicznej i kardiologicznej.
+
 ## 32. Wiarygodne źródła i piśmiennictwo
 
 1. McEvoy JW, McCarthy CP, Bruno RM i wsp. **2024 ESC Guidelines for the management of elevated blood pressure and hypertension.** European Heart Journal. 2024;45(38):3912–4018. DOI: [10.1093/eurheartj/ehae178](https://doi.org/10.1093/eurheartj/ehae178). Oficjalny tekst: https://academic.oup.com/eurheartj/article/45/38/3912/7741010
