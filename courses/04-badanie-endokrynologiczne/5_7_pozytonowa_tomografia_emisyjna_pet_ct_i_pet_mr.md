@@ -411,6 +411,103 @@ PET/MR może zatem dostarczyć informacji komplementarnych. Nie należy jednak z
 - różnice w protokołach i standaryzacji;
 - ograniczenia w ocenie niektórych zmian płucnych i zwapnień w porównaniu z TK.
 
+#### 9.3.1. 🧩 Warsztat: korekcja osłabienia PET, rekonstrukcje AC i NAC oraz mapa współczynników
+
+**Cel:** rozwinąć krótkie wskazanie ograniczeń PET/MR z poprzedniego punktu. Uczestnik odróżni dane emisyjne od mapy osłabienia, obraz z korekcją od obrazu bez tej korekcji, a różnicę rekonstrukcji od nowego niezależnego pomiaru biologicznego. Zrozumie, dlaczego identyczna seria emisyjna może dać odmienne obrazy po zastosowaniu innej mapy oraz dlaczego nie wolno wnioskować o chorobie na podstawie samej jasności punktu. Wyjaśni, jak napisać ostrożną notatkę o niekompletnej dokumentacji.
+
+**Organizacja i bezpieczeństwo:** 60 minut analizy całkowicie fikcyjnych tabel. Każdy punkt obrazu zastępuje symboliczna karta lub kratka z liczbą, niezwiązana z prawdziwym obrazem medycznym. Nie używamy radioznaczników, aparatury PET, MR, TK ani materiałów radioaktywnych, nie wykonujemy pomiarów i nie modyfikujemy parametrów rzeczywistej rekonstrukcji. Nie uczymy postępowania z urządzeniem ani kwalifikacji do badania czy leczenia. Wszystkie wartości, obszary i wskaźniki matematyczne są umowne; żaden nie jest SUV, współczynnikiem tkankowym, normą, dawką ani progiem klinicznym.
+
+##### 📚 Dlaczego PET potrzebuje informacji o osłabieniu?
+
+PET rejestruje zdarzenia związane z anihilacją pozytonów pochodzących od radioznacznika. Fotony przemieszczające się przez ciało mogą ulegać oddziaływaniom z materią. Nie wszystkie zdarzenia, które odpowiadają temu samemu rozkładowi radioznacznika, mają takie samo prawdopodobieństwo zarejestrowania. Wpływ tkanki na przechodzenie promieniowania jest jednym ze zjawisk, które rekonstrukcja musi uwzględniać, jeżeli chcemy uzyskać wiarygodny obraz ilościowy. Osłabienie sygnału nie oznacza, że w miejscu osłabienia znajduje się mniej radioznacznika. Dotyczy ono drogi fotonów i warunków rejestracji, a nie wyłącznie miejsca emisji.
+
+Korekcja osłabienia (attenuation correction, AC) wykorzystuje informacje o właściwościach osłabiających poszczególnych obszarów. Takie informacje są reprezentowane przez mapę współczynników osłabienia, potocznie nazywaną mapą μ. Obraz PET z korekcją (AC-PET) nie jest po prostu zdjęciem o mocniejszych kolorach. Powstaje w procesie rekonstrukcji, w którym wykorzystano dodatkowy model. Z kolei określenie NAC-PET oznacza rekonstrukcję bez korekcji osłabienia, a niekoniecznie obraz surowych zdarzeń bez jakiegokolwiek przetworzenia. Mogą być w nim uwzględniane inne elementy rekonstrukcji. Rozróżnienie jest ważne, ponieważ nie należy traktować NAC jako doskonałej, bezpośredniej fotografii prawdziwego rozkładu aktywności.
+
+W PET/TK mapa osłabienia może być uzyskana na podstawie danych TK, po odpowiednim uwzględnieniu odmiennych właściwości energetycznych pomiaru. W PET/MR sytuacja jest bardziej złożona. Intensywność sygnału MR jest związana między innymi z właściwościami magnetycznymi i relaksacyjnymi tkanek, a nie z bezpośrednim pomiarem osłabienia fotonów anihilacyjnych. Przykładowo kość korowa i powietrze mogą dawać mało sygnału w typowych obrazach MR, choć ich wpływ na osłabienie promieniowania jest zupełnie inny. Metody szacowania mapy w PET/MR korzystają z odrębnych modeli i podejść; ich ograniczenia zależą od zastosowanej techniki, wersji i warunków. Nie wolno przenosić tej ogólnej informacji na ocenę konkretnej instalacji bez jej dokumentacji.
+
+Międzynarodowy konsensus EANM, SNMMI i ISMRM dotyczący PET/MR w onkologii (2023) opisuje znaczenie odrębnej oceny obrazu emisyjnego, rekonstrukcji z korekcją i bez niej oraz mapy osłabienia. Wytyczne EANM dotyczące obrazowania nowotworów z użyciem FDG-PET/TK, wersja 3.0, również uwzględniają znaczenie tych odmiennych reprezentacji. Korzystamy z tych dokumentów do zrozumienia granic interpretacji, a nie do wykonywania badań lub decydowania o modyfikacji ich parametrów.
+
+##### 🔎 Trzy reprezentacje, trzy różne funkcje
+
+| Reprezentacja | Co przedstawia w uproszczeniu | Czego nie należy z niej automatycznie wnioskować |
+|---|---|---|
+| AC-PET | Rekonstrukcję emisji z uwzględnieniem mapy osłabienia | Każde wyróżniające się ognisko musi być nowotworem |
+| NAC-PET | Rekonstrukcję bez korekcji osłabienia | Każde niewidoczne ognisko oznacza brak wychwytu |
+| Mapa μ | Model przestrzennego osłabienia fotonów | Jasny obszar to intensywny wychwyt znacznika |
+| Obraz MR lub TK | Wybrane informacje anatomiczne i fizyczne | Każdy obraz anatomiczny ma ten sam zakres i przeznaczenie |
+
+Jeżeli rekonstrukcje AC i NAC pochodzą z jednego zbioru emisji, nie stanowią dwóch niezależnych badań biologicznych. Zmiana wyglądu może odzwierciedlać użycie odmiennych informacji w rekonstrukcji. Odczytanie obu obrazów jako dwóch osobnych potwierdzeń tej samej hipotezy nadawałoby zbyt dużą wagę danym współdzielonym. Podobnie powtórny eksport mapy nie jest powtórnym badaniem.
+
+Jednocześnie nie wolno przyjąć uproszczenia odwrotnego: każda różnica między AC i NAC to z pewnością artefakt, więc ognisko jest nieistotne. Korekcja może uwidocznić obszar, który w rekonstrukcji bez korekcji nie jest wyraźny. Różnice wymagają uwzględnienia jakości, współrejestracji obrazów, umiejscowienia i charakterystyki tkanek. Z samej niezgodności obrazów nie wyprowadza się wniosku o przyczynie biologicznej. Wniosek kliniczny należy do odpowiednio przygotowanego zespołu.
+
+##### ✏️ Papierowa analogia: ta sama emisja, inna osłona
+
+Wymyślmy dwa symboliczne pola A i B, każde z sygnałem źródłowym równym 100 umownych żetonów. W modelu część żetonów staje się niewidoczna podczas przejścia przez osłonę. Ustalmy wyłącznie na papierze, że dla A widocznych jest 50, a dla B 80. Współczynniki przepuszczalności są tutaj arbitralne: 0,5 i 0,8. Następnie tworzymy kartę pomocniczą K z tymi dwiema liczbami i drugą kartę L, która błędnie przypisuje polu A wartość 0,8.
+
+| Pole | Sygnał widoczny | K: umowna przepuszczalność | L: alternatywna wartość | Umowny wynik przy K | Umowny wynik przy L |
+|---|---:|---:|---:|---:|---:|
+| A | 50 | 0,5 | 0,8 | 100 | 62,5 |
+| B | 80 | 0,8 | 0,8 | 100 | 100 |
+
+W tym uproszczonym modelu dzielimy widoczny sygnał przez wartość z karty. Obliczenie w A dla K jest równe 50/0,5 = 100. Dla L otrzymujemy 50/0,8 = 62,5. Model pokazuje, że odmienne założenie o osłonie zmienia wynik nawet wtedy, gdy wejściowa liczba jest identyczna. Nie wykonujemy takiego dzielenia na rzeczywistych danych PET. Rekonstrukcja PET wykorzystuje zależności przestrzenne i dane statystyczne wielu zdarzeń, a mapa μ nie jest prostym zestawem lokalnych przepuszczalności przypisanych każdemu pikselowi obrazu. Analogii nie wolno stosować jako wzoru do ręcznej korekcji obrazów medycznych.
+
+Jeżeli natomiast dla pola B zastosujemy umowną kartę z wartością 0,4 zamiast 0,8, otrzymamy 80/0,4 = 200. Wynik będzie większy, mimo niezmienionego sygnału wejściowego. Te dwa przykłady pokazują, że błędny model może wprowadzić różnicę skierowaną w różne strony. W rzeczywistej rekonstrukcji wpływ błędu nie musi ograniczać się do tego samego lokalnego punktu, ponieważ fotony przemieszczają się przez wiele obszarów.
+
+##### 🧮 Przykład dokumentacyjny: trzy karty jednego zdarzenia
+
+Fikcyjna karta obrazu X ma identyfikator emisji E1, obszar Q i umowną wartość NAC 24. Karta Y powstała także z E1 i ma wartość AC 48 z mapą M1. Karta Z pochodzi również z E1 i zawiera umowną wartość AC 36 z mapą M2. Nie ma informacji, która mapa lepiej opisuje sytuację. Karta Z została wygenerowana później niż karta Y, lecz moment emisji E1 jest wspólny.
+
+Procentowa różnica pomiędzy kartami Y i Z względem Y wynosi 100 × (36 − 48)/48 = −25%. Jest to względna różnica dwóch modelowych rekonstrukcji, a nie zmiana stężenia radioznacznika w czasie. Nowsza data eksportu nie świadczy o późniejszym pomiarze biologicznym. Porównanie pomiędzy NAC 24 i AC 48 również nie stanowi pomiaru odpowiedzi na leczenie; dotyczy dwóch reprezentacji jednego wejścia.
+
+Poprawna notatka brzmi: „Karty X, Y i Z opisują tę samą serię emisyjną E1. Dwie wersje AC różnią się umowną wartością Q o 25% względem Y, przy odmiennych mapach. Brak danych pozwalających ustalić jakość map lub przełożyć różnicę na zmianę biologiczną”. Nie wymagamy od kursanta rozstrzygnięcia, której mapy należy użyć w praktyce. To odrębne zadanie zespołu odpowiedzialnego za jakość i interpretację badania.
+
+##### 🗺️ Diagram pochodzenia danych
+
+```mermaid
+flowchart TD
+ A["Jedna seria danych emisyjnych"] --> B["Rekonstrukcja NAC"]
+ A --> C["Rekonstrukcja AC"]
+ D["Mapa osłabienia z TK lub MR"] --> C
+ B --> E["Karty porównawcze"]
+ C --> E
+ D --> E
+ E --> F{"Czy dane i pochodzenie są kompletne?"}
+ F -->|Nie| G["Zapisz ograniczenie"]
+ F -->|Tak| H["Opisz różnice obrazowe bez rozpoznania"]
+ G --> I["Przekaż pytanie do oceny specjalistycznej"]
+ H --> I
+```
+
+Alternatywa tekstowa: z jednej serii emisyjnej mogą powstać rekonstrukcje NAC oraz AC; na rekonstrukcję AC wpływa mapa osłabienia. Wszystkie trzy reprezentacje można opisać na kartach porównawczych. Jeżeli pochodzenie lub kompletność nie są znane, zapisujemy ograniczenie. Jeżeli są znane, opisujemy różnicę bez czynienia z niej rozpoznania. Pytanie dotyczące jakości i znaczenia wyniku może zostać przekazane specjaliście. Diagram nie jest instrukcją obsługi aparatury ani algorytmem diagnostycznym.
+
+##### 📝 Ćwiczenia na kartach
+
+1. **Oblicz kierunek różnicy.** W papierowym modelu pole T ma 40 widocznych żetonów. Mapa umowna K ma 0,4, a L ma 0,5. Wyznacz wyniki w modelu, a następnie względną różnicę L wobec K. Czy zmiana dowodzi, że zmieniło się wejście?
+2. **Odróżnij dwa rodzaje informacji.** W karcie U widoczne jest wyróżnione pole w mapie osłabienia, ale nie dołączono obrazu emisyjnego. Kolega uznaje to za „wysoki wychwyt”. Wyjaśnij błąd i sformułuj notatkę o tym, czego brakuje.
+3. **Nie licz duplikatów.** Karta V1 opisana jest jako AC-E2-M1, V2 jako NAC-E2, V3 jako ponowny eksport AC-E2-M1, a V4 jako niezależna emisja E3. Ile różnych identyfikatorów emisji występuje? Czy V3 jest niezależnym potwierdzeniem V1? Czy można bez innych danych stwierdzić, że E2 i E3 są porównywalne?
+4. **Brak a zero.** Pole W jest wymienione w dokumencie jako nieudostępnione w rekonstrukcji NAC, przy czym w AC wpisano wartość umowną 30. Czy można obliczyć procent wzrostu od zera? Jak zapisać ten brak?
+5. **Konflikt opisu.** W fikcyjnym zestawie opisano słabszy sygnał AC w pobliżu miejsca, dla którego dokumentacja wskazuje niepewność mapy MR. Nie ma informacji o pełnym obrazie NAC. Napisz dwa zdania oddzielające obserwację od interpretacji. Nie używaj nazw chorób i nie proponuj powtórnego badania lub zmiany leczenia.
+
+##### ✅ Klucz odpowiedzi
+
+1. Umowny wynik K to 100, a L to 80. Różnica L względem K wynosi −20%. Wejściowa liczba pozostaje 40. Jest to mechanizm naszej analogii, nie gotowa korekcja PET.
+2. Mapa osłabienia nie jest mapą wychwytu. Poprawna notatka: „Udostępniono jedynie mapę osłabienia. Nie ma obrazu emisyjnego pozwalającego opisać rozkład sygnału znacznika”.
+3. Występują dwa identyfikatory emisji: E2 i E3. V3 jest kopią tej samej reprezentacji co V1. V2 to inna rekonstrukcja E2. E3 reprezentuje odrębny identyfikator, ale do oceny porównywalności trzeba znać kontekst, metodę, przeznaczenie i zakres dokumentacji.
+4. Nie znamy wartości NAC, a więc różnica jest nieobliczalna. Nawet przy rzeczywiście zapisanej wartości zero typowa zmiana procentowa od zera byłaby niezdefiniowana. „W NAC obszar W nieudostępniony, w AC wartość 30 w jednostkach umownych; brak podstaw do porównania”.
+5. Przykład: „W rekonstrukcji AC opisano słabszy sygnał w obszarze z niepewną mapą osłabienia. Nie udostępniono pełnej rekonstrukcji NAC, dlatego nie rozstrzygamy przyczyny obserwacji”. Opisuje to informację źródłową bez fałszywej pewności.
+
+**Rubryka (10 punktów, dydaktyczna):** po dwa punkty za ćwiczenie. Jeden punkt za poprawne obliczenie lub rozpoznanie pochodzenia/braku danych; drugi za uzasadnienie i zachowanie granic. Błąd polegający na przypisaniu diagnozy na podstawie rekonstrukcji lub na proponowaniu samodzielnej korekcji prawdziwego obrazu wymaga poprawy niezależnie od sumy. Dopuszczamy rozwiązania ustne i tekstowe; nie wymaga się odczytu kolorów.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+**Źródła zawodowe:** EANM/SNMMI/ISMRM, [International consensus recommendation for PET/MRI in oncology, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10547645/), angielski, uzasadnia rozdzielenie AC, NAC i mapy osłabienia. EANM, [FDG PET/CT procedure guidelines for tumour imaging, wersja 3.0](https://www.sciencedirect.com/science/article/pii/S3051292125000065), angielski, znaczenie niezależnego opisu rekonstrukcji i artefaktów. Nie wykorzystujemy podanych tam ustawień ani kryteriów kwalifikacji.
+
+**Badania międzynarodowe:** [MRI-guided attenuation correction in whole-body PET/MR, 2013](https://pubmed.ncbi.nlm.nih.gov/23264064/), badanie skutków uwzględniania kości, angielski; [Optimizing MR-based attenuation correction in hybrid PET/MR, 2025](https://pubmed.ncbi.nlm.nih.gov/39912939/), badanie z udziałem ośrodka z Szanghaju w Chinach, angielski, metody porównania map; wśród afiliacji figuruje producent aparatury, zatem wyniki odnosimy do badanego układu i uwzględniamy potencjalny konflikt interesów, nie traktując jako uniwersalnej walidacji.
+
+**Media:** [UQx Bioimg101x – Attenuation Correction](https://www.youtube.com/watch?v=FS7Q2pUoI8M), angielskojęzyczny materiał University of Queensland, Australia, indeksowany jako publikacja z 2014 r.; w opisie wymieniono mapę osłabienia opartą na TK. [Ivo Rausch – A PET MRI phantom study using MRI based attenuation correction](https://www.youtube.com/watch?v=aybDFgK2J6o), angielskojęzyczne wystąpienie opisane jako EANM 2020, przydatne do rozpoznania roli modelu fantomowego. [Techniki Obrazowania Medycznego – PET](https://www.youtube.com/watch?v=UHhJwv8vvb0), polskojęzyczny wykład indeksowany jako materiał z 2020 r.; opis wskazuje na podstawy obrazowania PET, ale autor nie został jednoznacznie ustalony z dostępnych metadanych. Korzystamy jedynie w celu porównania języka pojęć, nie jako źródło twierdzeń zawodowych. Sprawdzono indeksowane adresy i opisy 25.12.2026, nie odtworzono filmów w całości. Nie znaleziono w tym przebiegu wystarczająco zweryfikowanych tematycznych materiałów społecznościowych czeskich, słowackich, rosyjskich i chińskojęzycznych; nie uzupełniamy listy domysłami.
+
+**Wniosek:** mapa osłabienia, obraz AC i obraz NAC przekazują odmienne, częściowo zależne informacje. Reprezentacja nie jest automatycznie osobnym pomiarem biologicznym. Zachowanie identyfikatora pochodzenia i jawne opisanie braków pozwala uniknąć fałszywych wniosków.
+
 ## 10. Ocena choroby przerzutowej i rozkładu zmian
 
 ### 10.1. Ocena całego ciała
