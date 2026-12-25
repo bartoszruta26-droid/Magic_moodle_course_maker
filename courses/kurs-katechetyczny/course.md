@@ -5227,7 +5227,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.12. Rozróżnienie prawa cywilnego i kanonicznego
 - Plik: `90_12_rozroznienie_prawa_cywilnego_i_kanonicznego.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_12_rozroznienie_prawa_cywilnego_i_kanonicznego.md)
 
 ### Rozdział 91. Obrzęd zawarcia małżeństwa
 - Plik: `91_00_obrzed_zawarcia_malzenstwa.md`
