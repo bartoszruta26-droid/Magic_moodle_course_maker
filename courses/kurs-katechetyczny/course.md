@@ -4557,7 +4557,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 82.1. Małżeństwo jako przymierze
 - Plik: `82_01_malzenstwo_jako_przymierze.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (571 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](82_01_malzenstwo_jako_przymierze.md)
 
 #### 82.2. Jedność i nierozerwalność
 - Plik: `82_02_jednosc_i_nierozerwalnosc.md`
