@@ -52,6 +52,108 @@ Alternatywa tekstowa: najpierw reaguj na nagłe zagrożenie, jeśli występuje. 
 - **CDC Yellow Book 2026**, rozdziały dla profesjonalistów [1,2], język angielski. W ćwiczeniu odczytaj elementy wywiadu bez przenoszenia amerykańskich reguł organizacyjnych do Polski. Są to opracowania instytucjonalne, a nie nagranie badania ani lokalne wytyczne prawne.
 - **GIS, informacje dla podróżujących** [3], język polski. Materiał urzędowy przydatny do zaplanowania, jak osoba zgłosi przebytą podróż w razie objawów. Komunikat dla podróżnych nie zastępuje konsultacji klinicznej ani aktualnej informacji o danym miejscu.
 
+
+## 2.9.7. 🕒 Warsztat pogłębiony: kolejność wydarzeń przy zmianie strefy czasu i niepewnej dacie
+
+**Cel:** uczestnik potrafi zestawić dwa zdarzenia opisane w różnych strefach czasu, zachować zakres niepewnej daty i rozróżnić czas zaistnienia zdarzenia od czasu odnotowania go w dokumentacji. Umie powiedzieć, kiedy można określić kolejność, a kiedy jej nie ustalono. Przewidywany czas: 45–60 minut. Potrzebujesz kartki, ołówka oraz przedstawionych poniżej fikcyjnych danych. Nie korzystamy z rzeczywistych dokumentów podróżnych, danych lokalizacyjnych, historii chorób ani urządzeń medycznych. Nie obliczamy prawdopodobieństwa konkretnej choroby, nie ustalamy okresu wylęgania i nie wykonujemy procedur klinicznych.
+
+### 📚 Dlaczego sama data w kalendarzu nie wystarcza?
+
+Rozmowa o przebytej podróży może zawierać wiele poprawnych informacji, które trudno ze sobą zestawić. Osoba mogła zapamiętać godzinę w miejscu wyjazdu, godzinę według zegarka ustawionego zgodnie z krajem pochodzenia albo moment zapisania informacji w telefonie. Jeżeli nie odróżnimy tych podstaw czasu, możemy błędnie wnioskować, że pewne wydarzenie nastąpiło przed innym. Nawet dokładne godziny nie zapewniają poprawności interpretacji, jeżeli brak informacji, do jakiej strefy się odnoszą.
+
+W CDC Yellow Book 2026 zwraca się uwagę na przebieg podróży i czas pojawienia się objawów w odniesieniu do istotnych zdarzeń oraz powrotu [6,7]. Jest to cenne źródło organizacji wywiadu, nie algorytm rozpoznawania przyczyn choroby przez uczestnika kursu. GIS w informacji dla podróżujących zachęca osoby z niepokojącymi objawami po powrocie do zgłoszenia przebytej podróży lekarzowi [8]. W tym warsztacie skupiamy się wyłącznie na uporządkowaniu czasu i jego niepewności, aby przekaz był czytelny dla odpowiednio wykwalifikowanego zespołu.
+
+Oznaczmy wspólną podstawę czasu przez H. Dla każdej fikcyjnej lokalizacji podano stały offset, czyli różnicę między godziną lokalną a wspólnym zegarem H. Przyjmujemy, że offset jest znany i nie zmienia się w trakcie doby modelowej. Jeżeli lokalizacja A ma offset +2 godziny, lokalizację B ustawiono na -3 godziny, a wspólna godzina H to 12:00, miejscowe zegary wskazują odpowiednio 14:00 i 09:00. Nie oznacza to, że dwa wydarzenia miały miejsce w różnych chwilach. Pokazują tę samą chwilę na różnych zegarach.
+
+Aby przeliczyć miejscową godzinę na H, odejmujemy zapisany offset: czas H = czas lokalny minus offset. Odejmowanie wartości ujemnej oznacza dodawanie. Jeśli wynik przekracza północ, należy zmienić datę modelową o jeden dzień. Jeżeli offset nie jest znany, nie powinniśmy wyznaczać godziny H bez dodatkowych informacji. Nie zakładamy automatycznie, że urządzenie rzeczywiste było ustawione na strefę miejsca pobytu. Strefa kraju może też obejmować więcej niż jeden offset, który zależy między innymi od daty i miejscowych reguł. Dlatego rzeczywisty zapis powinien wskazywać źródło i podstawę czasu, zamiast polegać na pamięci o tym, jaka jest typowa różnica godzin w danym regionie.
+
+### 🧭 Cztery typy czasu w dokumentacji
+
+| Rodzaj | Pytanie do wywiadu | Czego nie utożsamiać |
+| --- | --- | --- |
+| Czas wystąpienia | Kiedy zdarzenie rzeczywiście miało miejsce według dostępnych danych? | Moment wystąpienia nie musi być momentem zapisania. |
+| Czas zauważenia | Kiedy osoba lub świadek zauważyli zmianę? | Zauważenie nie zawsze wskazuje pierwszy możliwy początek. |
+| Czas rejestracji | Kiedy informację wpisano albo przesłano? | Czas wiadomości nie potwierdza czasu jej przedmiotu. |
+| Czas odniesienia | Według jakiego zegara, strefy i daty podano godzinę? | Identyczna godzina lokalna nie oznacza identycznej chwili. |
+
+W realnej sytuacji można uzyskać dalsze informacje od osoby i właściwego zespołu tylko w zakresie potrzebnym dla opieki. W ćwiczeniu posługujemy się wyłącznie wymyślonymi kartami. Nie przeglądamy prawdziwych poczt, zdjęć, lokalizacji telefonu ani danych innych osób po to, aby rozstrzygnąć szkoleniowy przykład. Nie wymagamy zapisania dokładnej godziny, jeżeli osoba nie ma takiej wiedzy. Przy nagłym pogorszeniu stanu zdrowia pierwszeństwo ma odpowiednia pomoc, bez odkładania jej na dokończenie osi czasu; w Polsce w bezpośrednim zagrożeniu życia wzywamy pomoc pod 112 albo 999 [4].
+
+### 🔎 Przykład rozwiązany krok po kroku
+
+Fikcyjny dzień 12 oznacza dwunastą dobę ćwiczenia, nie datę rzeczywistego wyjazdu. Otrzymaliśmy trzy papierowe zapisy:
+
+| Karta | Zdarzenie opisane w materiale | Dzień i godzina lokalna | Offset wobec H |
+| --- | --- | --- | --- |
+| A | Pierwsza rozmowa o objawie | 12, 01:10 | +2 |
+| B | Odbiór powiadomienia o opóźnieniu podróży | 11, 20:40 | -3 |
+| C | Przybycie do miejsca pobytu | 12, 00:30 | +2 |
+
+A: odejmujemy dwie godziny od 01:10 i otrzymujemy 23:10 dnia 11 według H. B: odejmujemy -3 godziny, czyli dodajemy trzy godziny, otrzymując 23:40 dnia 11 według H. C: odejmujemy dwie godziny od 00:30, uzyskując 22:30 dnia 11 według H. Kolejność na wspólnej osi: **C o 22:30, A o 23:10, B o 23:40**. Czas przybycia poprzedza rozmowę o 40 minut, a powiadomienie następuje 30 minut po rozmowie.
+
+Gdyby ktoś zestawił jedynie kalendarz lokalny, mógłby wywnioskować, że B wystąpiło najwcześniej, ponieważ przypada na dzień 11, a A i C na dzień 12. To błędne zestawienie dwóch zegarów. Dodatkowo fakt, że powiadomienie o opóźnieniu odczytano po rozmowie, nie mówi jeszcze, kiedy opóźnienie rzeczywiście powstało. Karta A informuje o pierwszej zarejestrowanej rozmowie o objawie, a niekoniecznie o początku samego objawu. Są to dwa osobne ograniczenia: podstawa czasu i rodzaj zdarzenia.
+
+Właściwy przekaz może brzmieć: „Według wspólnego zegara H przybycie zapisano o 22:30, rozmowę o objawie o 23:10, odbiór powiadomienia o 23:40 dnia 11. Nie znamy rzeczywistego momentu początku objawu ani powstania opóźnienia”. Przydatność takiego przekazu wynika z zachowania treści źródłowej przy jednoczesnym uporządkowaniu dostępnych chwil.
+
+### ⏳ Niepewna chwila: zakres zamiast wymyślonej godziny
+
+Wyobraź sobie teraz, że w następnym papierowym przykładzie osoba pamięta pierwsze wystąpienie objawu jako „między 18:00 a 21:00”, a czas przybycia do ośrodka określono między 20:00 i 22:00. Obie informacje pochodzą z tego samego zegara H. Przedziały częściowo się pokrywają. Nie można z nich wywnioskować jednoznacznego kierunku: objaw mógł wystąpić przed przybyciem, np. o 19:00 wobec 21:00, ale mógł też wystąpić później, np. o 21:00 wobec 20:00. Nie wiadomo, czy oba momenty przypadały na tę samą chwilę.
+
+Aby opisać pewną kolejność dwóch zakresów, można skorzystać z prostej reguły logicznej. Jeżeli najpóźniejszy dopuszczalny moment pierwszego zdarzenia jest wcześniejszy niż najwcześniejszy dopuszczalny moment drugiego, pierwsze na pewno poprzedza drugie w tym modelu. Jeśli zakresy się przecinają albo stykają, trzeba zachować brak rozstrzygnięcia co do ścisłej kolejności, chyba że inne wiarygodne informacje ją określają. Nie wymyślamy midpointu, czyli środka zakresu, który miałby pełnić rolę rzeczywistej daty.
+
+Jeżeli znamy tylko dzień wystąpienia i brak godziny, możemy zapisać ten dzień jako podaną dokładność. Nie wpisujemy godziny 00:00 jako faktu. W szczególności do obliczenia długości odstępu nie należy odejmować od siebie dat, jakby oznaczały dokładne chwile. Oś czasu powinna zachować informację jakościową: „między tymi godzinami”, „około tej daty”, „brak podstawy czasu”, „nie ustalono”, a osobno jasno wskazać, które godziny były rzeczywiście znane.
+
+```mermaid
+flowchart TD
+ A["Odczytaj rodzaj zdarzenia i zapis źródłowy"] --> B{"Znana data i podstawa zegara?"}
+ B -->|"Nie"| C["Zachowaj brak; poproś o potrzebne wyjaśnienie"]
+ B -->|"Tak"| D["Przelicz na wspólną podstawę czasu"]
+ D --> E{"Godzina dokładna czy przedział?"}
+ E -->|"Godzina"| F["Zachowaj datę i chwilę H"]
+ E -->|"Przedział"| G["Przelicz oba krańce przedziału"]
+ F --> H["Porównaj dostępne zapisy"]
+ G --> H
+ H --> I["Opisz pewną kolejność lub brak rozstrzygnięcia"]
+ C --> J["Przekaż źródło i ograniczenie"]
+ I --> J
+```
+
+**Opis alternatywny:** sprawdź, czego dotyczy zapis i czy znasz datę oraz podstawę zegara. Jeżeli masz dokładną godzinę, przelicz ją wraz z datą; jeżeli zakres, przelicz oba jego końce. Następnie ustal tylko taką kolejność, którą wspierają dane. Braki pozostaw widoczne i przekaż je wraz z informacją o źródle.
+
+### ✍️ Praktyka samodzielna na papierowych kartach
+
+1. **Zmiana daty w przeliczeniu.** Fikcyjna karta M zawiera powrót w dniu 15 o 00:20 przy offsecie +3. Karta N zawiera wpis o pierwszym zauważeniu objawu w dniu 14 o 19:50 przy offsecie -2. Przelicz oba czasy na H i określ, ile minut dzieli zapisy. Czy godzina zauważenia objawu potwierdza jego początek?
+2. **Zakresy rozłączne.** Fikcyjne zdarzenie P wpisano między 09:10 a 09:50 według H. Zdarzenie Q wpisano między 10:15 a 10:40 według H tego samego dnia. Ustal bezwzględną kolejność i najmniejszy oraz największy możliwy odstęp między nimi w minutach.
+3. **Zakresy nakładające się.** Zdarzenie R w lokalnym czasie +2 opisano w dniu 8 między 11:00 a 12:30. Zdarzenie S w H tego samego dnia między 10:00 a 11:00. Przelicz R, podaj dwa dopuszczalne zestawy chwil, z których wynikają przeciwne kolejności, oraz opisz niepewność.
+4. **Brak podstawy czasu.** W skróconej kopii podano: „kontakt zgłoszony o 16:00 dnia 20”, bez strefy zegara. Inny dokument potwierdza konsultację o 15:30 dnia 20 w H. Napisz, jaka informacja jest brakująca w pierwszej kopii, co można przekazać i czego nie wnioskujesz. Nie utożsamiaj czasu zgłoszenia z czasem faktycznego kontaktu.
+
+### ✅ Odpowiedzi z uzasadnieniem
+
+1. M: 21:20 dnia 14 w H. N: 21:50 dnia 14 w H. Zatem zapis powrotu poprzedza zapis zauważenia objawu o 30 minut. Nie ustalono jego rzeczywistego początku. Nie wyciągamy wniosku o przyczynie zdarzenia z samego odstępu.
+2. P musi poprzedzać Q, ponieważ najpóźniejsze 09:50 jest wcześniejsze od 10:15. Minimalny odstęp to 25 minut (10:15 minus 09:50), maksymalny to 90 minut (10:40 minus 09:10). W scenariuszu nie znamy rzeczywistej różnicy, a jedynie jej granice logiczne.
+3. R po przeliczeniu: 09:00–10:30 dnia 8 według H. S: 10:00–11:00. Przykład R przed S: R 09:30, S 10:30. Przykład S przed R: S 10:00, R 10:30. Zakresy się nakładają, więc bez dalszych informacji nie ustalono ścisłej kolejności. Nie wybieramy losowo jednego wariantu.
+4. Brakuje podstawy zegara dla zgłoszenia, więc nie możemy wyznaczyć odpowiadającej chwili H. Należy zachować zapis 16:00 z jego ograniczeniem, odróżnić moment zgłoszenia od rzeczywistego kontaktu i poprosić odpowiedzialnego rozmówcę o wyjaśnienie, skąd pochodzi godzina. Nie wolno przyjąć, że różnica wynosi 30 minut ani że kontakt wystąpił po konsultacji.
+
+### 📊 Kryteria samooceny (12 punktów)
+
+Przyznaj po dwa punkty za: właściwe przeliczenie offsetu; zachowanie daty przy przekroczeniu północy; rozróżnienie rzeczywistego czasu zdarzenia, zauważenia i rejestracji; poprawne rozpoznanie zakresów rozłącznych i nakładających się wraz z odstępem; zachowanie braku podstawy czasu bez imputacji; bezpieczne i neutralne przekazanie ograniczeń. Jeden punkt otrzymuje odpowiedź częściowo poprawna, zero brak danego elementu. Próba rozpoznawania choroby na podstawie tych kart, przypisania odpowiedzialności osobom albo odkładania pilnej pomocy wymaga korekty bez względu na punktację.
+
+### 📖 Słownik
+
+**Offset:** różnica między czasem lokalnym a wybraną wspólną podstawą. **Chwila:** konkretny punkt na osi czasu. **Przedział:** zbiór możliwych chwil w określonym zakresie, bez twierdzenia, że zdarzenie nastąpiło w jego środku. **Czas rejestracji:** chwila utworzenia lub przekazania informacji, odrębna od jej przedmiotu. **Niepewność:** jawne ograniczenie wiedzy, które należy zachować w dokumentacji. **Porównywalność:** możliwość odniesienia zapisów do tej samej podstawy i odpowiedniego typu zdarzenia.
+
+Oś czasu nie stanowi testu medycznego. Jej zadaniem jest zachowanie znaczenia danych i umożliwienie właściwemu zespołowi zadania następnego pytania. Nie rozstrzygamy choroby na podstawie trasy ani odstępu czasu, a granice organizacyjne i pilność oceny ustala odpowiedni specjalista.
+
+### 🌍 Źródła i materiały uzupełniające
+
+6. CDC Yellow Book, edycja 2026, [Post-Travel Evaluation of the Ill Traveler](https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-evaluation-of-the-ill-traveler.html). Oficjalne opracowanie dla specjalistów, zbieranie historii wyjazdu i czasu objawów.
+7. CDC Yellow Book, edycja 2026, [Post-Travel Respiratory Infections](https://www.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-respiratory-infections.html). Znaczenie szczegółów podróży w ocenie osób z objawami oddechowymi bez automatycznego wiązania choroby z podróżą.
+8. Główny Inspektorat Sanitarny. [Informacje dla podróżujących](https://www.gov.pl/web/gis/informacje-dla-podrozujacych). Polski komunikat urzędowy o potrzebie poinformowania lekarza o przebytej podróży.
+9. MedStar Georgetown Department of Medicine, USA, język angielski, 2022 r., [Opening the Travel Floodgates: Care for the Ill Returned Traveler in 2022](https://www.youtube.com/watch?v=EdQrOF-3lf0). Wykład dla profesjonalistów; analiza samego tytułu i opisu w odniesieniu do zakresu wywiadu. Nie przenosimy zaleceń klinicznych dotyczących innych krajów do scenariusza papierowego.
+10. CDC, USA, angielski, 2023 r., [CDC Yellow Book 2024: Your Trusted Travel Medicine Resource](https://www.youtube.com/watch?v=y5P4fAanGuI). Materiał objaśniający przeznaczenie źródła dla profesjonalistów; dotyczy starszej edycji, a w pracy z treścią merytoryczną pierwszeństwo ma aktualna wersja Yellow Book 2026 [6,7]. Służy ocenie pochodzenia informacji, nie zastępuje konsultacji.
+11. CDC, wersja portugalskojęzyczna Yellow Book, [Avaliação pós-viagem / Post-Travel Evaluation](https://portugues.cdc.gov/yellow-book/hcp/post-travel-evaluation/post-travel-evaluation-of-the-ill-traveler.html). Oficjalny tekst regionalny przydatny do porównania terminologii; nie jest odrębnym dowodem klinicznym od angielskiego wydania. 
+
+Źródła i publiczne metadane odnośników sprawdzono 25 grudnia 2026 r.; nie analizowano pełnej ścieżki nagrań. Porównywalnych, zweryfikowanych materiałów społecznościowych czeskich, słowackich, rosyjskojęzycznych ani chińskojęzycznych nie dodano w tym przebiegu. Wszystkie karty i obliczenia czasowe są autorskie, a strefy i daty modelowe nie odpowiadają rzeczywistym podróżom. Nie wykonywano importu ani renderowania diagramu w żywym Moodle.
+
 **Dalej:** [2.10. Ocena funkcjonowania i jakości życia](2_10_ocena_funkcjonowania_i_jakosci_zycia.md).
 
 ## Bibliografia (Vancouver)
