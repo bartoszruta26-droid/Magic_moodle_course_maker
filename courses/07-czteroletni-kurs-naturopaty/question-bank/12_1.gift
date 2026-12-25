@@ -1,0 +1,71 @@
+::NATU_12_01_01::Dodatnia pozycja w papierowym panelu oznacza? {
+=znak w jednej pozycji#Nie stanowi rozpoznania.
+~potwierdzoną alergię kliniczną#Wymagałaby niezależnej oceny.
+~jedną odrębną osobę#Jedna osoba może mieć wiele znaków.
+}
+
+::NATU_12_01_02::W każdej pełnej tabeli M i N liczba pozycji wynosi? {
+=24#Sześć kart razy cztery pozycje.
+~6#To liczba kart.
+~8#To liczba dodatnich znaków.
+}
+
+::NATU_12_01_03::Udział dodatnich pozycji w M wynosi? {
+=8 z 24 czyli około 33,3 procent#Licznik i mianownik dotyczą pozycji.
+~2 z 6 jako udział pozycji#To udział kart z P.
+~8 z 6#Jednostki analizy są różne.
+}
+
+::NATU_12_01_04::Liczba kart z co najmniej jednym P w N wynosi? {
+=6#Każda karta ma P.
+~8#To liczba dodatnich pozycji.
+~2#To liczba takich kart w M.
+}
+
+::NATU_12_01_05::Liczba P w każdej kolumnie obu tabel wynosi? {
+=2#Sumy kolumn są identyczne.
+~4#To liczba kolumn.
+~6#To liczba kart.
+}
+
+::NATU_12_01_06::Przy trzech niezależnych zdarzeniach o prawdopodobieństwie 0,1 co najmniej jeden znak ma prawdopodobieństwo? {
+=0,271#Jeden minus 0,9 do potęgi trzeciej.
+~0,3#Prosta suma zawyża wynik.
+~0,1#Tak jest przy całkowitej zgodności znaków.
+}
+
+::NATU_12_01_07::W kopii N-v2 znak B oznacza? {
+=brak danych#Nie wstawiamy O ani P bez źródła.
+~wynik niedodatni#Brak to nie wynik.
+~nowe badanie#To utrata informacji w kopii.
+}
+
+::NATU_12_01_08::Znane dodatnie pozycje N-v2 to? {
+=7 z 23#Jedna dodatnia pozycja jest utracona w kopii.
+~8 z 24#To pełna wersja N.
+~7 z 24 jako udział znanych#Mianownik znanych pozycji to 23.
+}
+
+::NATU_12_01_09::Liczba kart z co najmniej jednym P w niepełnej N-v2 mieści się w zakresie? {
+=5 do 6#O N6 brakuje istotnej informacji.
+~7 do 8#To zakres liczby P.
+~0 do 6#Pięć kart na pewno zawiera P.
+}
+
+::NATU_12_01_10::W pełnej N brak opisanej oceny klinicznej dotyczy ilu dodatnich pozycji? {
+=6#Dwie inne pozycje mają ocenę.
+~8#Dwie mają ocenę.
+~1#To liczba jednoznacznie potwierdzona.
+}
+
+::NATU_12_01_11::Potwierdzenie oceny klinicznej dla N1A pozwala? {
+=opisać wyłącznie wskazaną pozycję#Nie rozstrzyga N1B.
+~uznać wszystkie P za alergie#Znaczenie tych pozycji pozostaje nieznane.
+~zalecić zmianę diety uczestnika#Model nie daje takiej podstawy.
+}
+
+::NATU_12_01_12::Przy rzeczywistych ciężkich nagłych objawach należy? {
+=uzyskać natychmiastową pomoc#Nie czeka się na panel.
+~poczekać na uzupełnienie kopii#Opóźniałoby to właściwą pomoc.
+~wykonać prowokację dla potwierdzenia#Nie wolno tego robić.
+}
