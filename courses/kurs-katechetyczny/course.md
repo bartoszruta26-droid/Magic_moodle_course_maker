@@ -2613,7 +2613,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.7. Psalm responsoryjny
 - Plik: `46_07_psalm_responsoryjny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (560 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](46_07_psalm_responsoryjny.md)
 
 #### 46.8. Drugie czytanie
 - Plik: `46_08_drugie_czytanie.md`
