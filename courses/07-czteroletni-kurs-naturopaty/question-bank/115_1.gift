@@ -1,0 +1,71 @@
+::NAT115_1_Q01::Która karta opisuje model zdolności w ujednoliconym kontekście? {
+=A#Raport A dotyczy standaryzowanego zestawu.
+~B#B dotyczy zwykłej biblioteki.
+~E#E odnotowuje odwołanie wydarzenia.
+}
+
+::NAT115_1_Q02::Co oznacza wykonanie w ujęciu ICF? {
+=Rzeczywiste działanie w danym otoczeniu#Kontekst współtworzy warunki działania.
+~Samą diagnozę choroby#Diagnoza nie zastępuje opisu funkcjonowania.
+~Wartość człowieka#Nie jest miarą godności.
+}
+
+::NAT115_1_Q03::Jaki odsetek poprawnych spośród dostępnych pól ma karta B? {
+=50 procent#Dwa poprawne z czterech dostępnych.
+~40 procent#40 procent dotyczy pięciu planowanych.
+~80 procent#80 procent dotyczy A i C.
+}
+
+::NAT115_1_Q04::Ile pól niedostępnych ma B? {
+=Jedno#X ma wartość jeden.
+~Dwa#Dwa pola to niepoprawne próby.
+~Zero#Nie wszystkie pola były widoczne.
+}
+
+::NAT115_1_Q05::Co może być ułatwieniem w C? {
+=Czytelna wersja elektroniczna#Karta wskazuje dostępność informacji.
+~Przypisana choroba#Nie ma rozpoznania choroby.
+~Odwołanie spotkania E#Odwołanie uniemożliwia udział.
+}
+
+::NAT115_1_Q06::Co wynika ze wzrostu liczby ukończonych pól między B i C? {
+=Zarejestrowano różnicę w odmiennych warunkach#Konkretny zakres wniosku wymaga kontekstu.
+~Udowodniono wyleczenie#Nie mierzono stanu choroby.
+~Ustalono jedyną przyczynę zmiany#Nie kontrolowano wszystkich warunków.
+}
+
+::NAT115_1_Q07::Co zrobić z notatką D? {
+=Ustalić źródło, zestaw i kryterium#Metadane nie zostały potwierdzone.
+~Wpisać pięć poprawnych#Nie wiadomo, co znaczy komplet.
+~Przypisać brak zdolności#Brak informacji nie jest wynikiem.
+}
+
+::NAT115_1_Q08::Co potwierdza E? {
+=Odwołanie spotkania przez organizatora#Rejestr dotyczy zdarzenia organizacyjnego.
+~Odmowę K#Nie podano decyzji K.
+~Brak zdolności K#Nie oceniono zdolności.
+}
+
+::NAT115_1_Q09::Jaki odsetek poprawnych z dostępnych obliczyć przy zeru dostępnych polach? {
+=Nieobliczalny#Nie można dzielić przez zero.
+~Zero procent#Brak okazji nie jest próbą zakończoną błędem.
+~Sto procent#Nie uzyskano wyniku poprawności.
+}
+
+::NAT115_1_Q10::Która forma pytania respektuje preferencje K? {
+=Które spotkania chcesz wybierać i jaki kanał informacji jest wygodny?#Pozostawia decyzję i nie sugeruje braku chęci.
+~Dlaczego nie chcesz uczestniczyć?#Zakłada niepotwierdzoną odmowę.
+~Czy zgodzisz się na mój wybór jako jedyny?#Narzuca decyzję autora.
+}
+
+::NAT115_1_Q11::Czy można na potrzeby zadania odebrać potrzebne wsparcie osobie? {
+=Nie, zadanie wykorzystuje gotowe fikcyjne karty#Nie przeprowadza się prób z osobami.
+~Tak, bez wsparcia każdy wynik jest prawdziwszy#Nie usprawiedliwia to ryzyka.
+~Tak, jeżeli prowadzący chce porównać czasy#Czas nie uzasadnia odebrania wsparcia.
+}
+
+::NAT115_1_Q12::Czy wynik 4 z 5 pól oznacza 80 procent sprawności według ICF? {
+=Nie, to umowny wynik papierowego zadania#Nie jest skalą kliniczną ani formalnym kwalifikatorem.
+~Tak, zawsze#Mianownik dotyczy tylko pól.
+~Tak, gdy raport ma słowo standardowy#Nazwa nie wystarcza do ustalenia metody.
+}
