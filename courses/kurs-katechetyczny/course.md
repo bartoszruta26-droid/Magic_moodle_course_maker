@@ -1603,7 +1603,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.9. Udział ochrzczonych w powszechnym kapłaństwie wiernych
 - Plik: `27_09_udzial_ochrzczonych_w_powszechnym_kaplanstwie_wiernych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_09_udzial_ochrzczonych_w_powszechnym_kaplanstwie_wiernych.md)
 
 #### 27.10. Chrzest a godność dziecka Bożego
 - Plik: `27_10_chrzest_a_godnosc_dziecka_bozego.md`
