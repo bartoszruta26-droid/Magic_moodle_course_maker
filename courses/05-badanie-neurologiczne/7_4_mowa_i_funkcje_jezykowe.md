@@ -520,6 +520,103 @@ W razie błędu można – w badaniu jakościowym – zastosować stopniowane ws
 
 Należy zapisać, czy odpowiedź pojawiła się samodzielnie, po wskazówce, czy dopiero po modelu. Nie wolno traktować poprawy po podpowiedzi jako samodzielnie prawidłowego wyniku.
 
+#### 8.4.1. 🗣️ Pierwsza odpowiedź, podobieństwo znaczeniowe i autokorekta w zapisie nazywania
+
+**Cele.** Uczestnik odróżnia nieadekwatną nazwę z tej samej kategorii znaczeniowej od odmiennej formy wyrazu i od opisu funkcjonalnego; potrafi zachować pierwszą odpowiedź, końcowy zapis oraz informację o tym, czy między nimi pojawiła się pomoc zewnętrzna. Rozpoznaje niejednoznaczność transkrypcji i ustala właściwe mianowniki prostych podsumowań. Nie rozpoznaje rodzaju afazji, nie ustala lokalizacji uszkodzenia ani nie ocenia prawdziwych osób. Wszystkie przykłady to samodzielnie wymyślone transkrypcje, które nie pochodzą z narzędzi testowych, prawdziwych nagrań lub dokumentacji pacjenta.
+
+##### 🧠 Od pojęcia do wypowiedzianej nazwy
+
+Nazywanie pozornie znanego przedmiotu wymaga współdziałania szeregu procesów: rozpoznania bodźca i jego znaczenia, dostępu do informacji leksykalnej, zorganizowania formy językowej oraz jej wykonania w dostępnej modalności. Nie są to niezależne, pojedyncze guziki, których stan można rozpoznać z jednego błędu. System językowy jest współzależną siecią obejmującą przetwarzanie informacji wejściowych, aktualizowanie odpowiedniej nazwy i kontrolę odpowiedzi. Każdy etap może zależeć od warunków zadania, znajomości materiału, uwagi, percepcji, sprawności wykonawczej i sposobu komunikowania się.
+
+W literaturze neurolingwistycznej parafazja semantyczna odnosi się do błędu, w którym odpowiedź ma związek znaczeniowy z oczekiwaną nazwą; parafazje związane z formą mogą odzwierciedlać podobieństwo fonologiczne, jednak ich mechanizm nie zawsze jest jednoznaczny. Odróżnienie tych opisów od zaburzeń wykonawczych wymaga szerszej oceny. Badanie modelowania zależności między semantyką, fonologią a trafnością nazywania (PMID 38970815, 2024) wykazało współzależność przetwarzania znaczeniowego i fonologicznego oraz ich związek z profilem błędów. Wyniki grupowe nie dają reguły pozwalającej bezpośrednio przypisać każdy pojedynczy błąd do jednej struktury mózgowej.
+
+Słowa mogą mieć relacje znaczeniowe o różnym charakterze: należeć do tej samej kategorii, opisywać część i całość, pełnić zbliżoną funkcję albo występować w podobnym kontekście. „Gruszka” zamiast „śliwka” to inna nazwa owocu, więc na poziomie opisu odpowiedź jest znaczeniowo powiązana z celem. Z kolei wymyślone „ślifka” w stosunku do „śliwka” sugeruje podobieństwo formy w zapisie. W rzeczywistej mowie nie można jednak na podstawie samej ortografii transkrypcji przypisać błędu mechanizmowi fonologicznemu: mogło dojść do zniekształcenia wykonawczego, niepewnego odsłuchu albo błędu zapisującego. Dlatego w naszym formularzu zapisujemy „odpowiedź podobna formalnie w transkrypcji”, a nie rozpoznanie parafazji fonemicznej u człowieka.
+
+Osobną kategorią jest opis funkcji. Jeżeli oczekiwana nazwa brzmi „parasol”, a odpowiedź „to, co chroni przed deszczem”, mamy odnotowany sposób komunikowania znaczenia bez podania docelowej nazwy. W zadaniu nazywania według z góry określonej reguły może to być odpowiedź niedocelowa, ale nie jest pozbawiona treści. W komunikacji funkcjonalnej cel rozmowy może zostać osiągnięty bez użycia jednego konkretnego słowa. Tych wymiarów nie wolno utożsamiać. Osoba opisująca przedmiot może przekazać bardzo wartościową informację, nawet jeśli formalnie nie wybrała nazwy przewidzianej w zadaniu.
+
+##### 📝 Wybór odpowiedzi a zmiana odpowiedzi
+
+Prowadzący przygotowuje transkrypcje, w których zapisano kolejność wypowiedzi i źródło ich zmiany. Pierwsza odpowiedź, samodzielna korekta i odpowiedź po dodatkowej informacji stanowią trzy różne zdarzenia. Wymiana niedocelowego słowa na docelowe nie dowodzi, dlaczego doszło do zmiany. Autokorekta może wskazywać, że osoba zareagowała na własną wypowiedź, ale nie przesądza o sprawności wszystkich procesów rozumienia, monitorowania czy pamięci. Badanie nad czasem wykrywania i korygowania błędów nazywania (PMID 28624680) pokazuje złożone zależności między charakterem błędu a czasem korekty. Inna praca (PMID 7555004) analizowała między innymi zachowania związane z monitorowaniem wypowiedzi, bez jednoznacznego powiązania wszystkich form korekty z rozumieniem słuchowym. 
+
+Odpowiedź uzyskana po pomocy zewnętrznej powinna pozostać oznaczona jako taka. Nie porównujemy jej bezpośrednio z samodzielną pierwszą odpowiedzią i nie traktujemy jej jako dowodu zmiany stanu neurologicznego. W ćwiczeniu nie udzielamy żadnych faktycznych wskazówek innym osobom ani nie odtwarzamy procedur badania czy terapii. Prowadzący dostarcza jedynie zapis, że w modelu pojawiła się określona pomoc, bez jej treści. Na tym etapie interesuje nas jakość odczytu dokumentacji.
+
+Ważna jest również forma języka. Polski ma bogatą fleksję; odmiana przez przypadki, zdrobnienia czy regionalne określenia mogą pozostawać dopuszczalnymi odpowiedziami zależnie od sformułowanego celu. Na przykład „kubeczek” może być właściwą nazwą, jeżeli zadanie dopuszcza warianty leksykalne, natomiast inaczej może wyglądać formalne liczenie w określonym protokole. Nie ocenia się poprawności takiego wariantu na podstawie samego dopasowania znaków w tekście. ASHA podkreśla uwzględnianie wielu języków używanych przez osobę oraz różnic w ich znajomości, a w razie potrzeby konsultację z odpowiednim specjalistą językowym. W modelu zapisujemy język zadania i język odpowiedzi; nie nazywamy obcojęzycznego odpowiednika błędem bez uzasadnienia wynikającego z celu i warunków zadania.
+
+##### 🔎 Papierowa pracownia klasyfikacji
+
+Przygotuj karty zawierające osiem wyłącznie hipotetycznych obserwacji. Celem jest odczyt danych, nie wykonanie prób. Litery K, Z, F, O i N w tabeli to szkolne skróty: K – odpowiedź zgodna z przyjętym celem, Z – inna odpowiedź znaczeniowo powiązana, F – odpowiedź podobna formalnie, O – opis funkcji, N – jawnie odnotowany brak odpowiedzi. Znak X oznacza brak dokumentacji lub nieustalone warunki. Kategorie nie są skalą ciężkości zaburzenia i nie odpowiadają kryteriom żadnego standaryzowanego testu.
+
+| Karta | Cel umowny | Pierwszy zapis | Dalszy zapis i informacja o zmianie |
+|---|---|---|---|
+| A | śliwka | „gruszka” | „śliwka”; zapisano samodzielną korektę |
+| B | śliwka | „ślifka” | „śliwka”; odnotowano dodatkową informację z zewnątrz |
+| C | parasol | „chroni przed deszczem” | nie odnotowano zmiany, zapis końcowy to opis funkcji |
+| D | kieszeń | „kieszeń” | ta sama odpowiedź, bez zmiany |
+| E | latarka | odnotowano brak odpowiedzi | brak odpowiedzi również w zapisie końcowym |
+| F | kubek | „kubeczek” | model z definicji dopuszcza zdrobnienie |
+| G | latarka | brak transkrypcji | plik z zapisem niedostępny |
+| H | klucz | „kl...” | „klucz”; brak informacji, czy wystąpiła pomoc |
+
+Przykład A klasyfikujemy jako Z w pierwszej kolumnie i K na końcu, z jawnie podaną samodzielną korektą. B klasyfikujemy jako F i K, z pomocą zewnętrzną. Wykazujemy inną relację pierwszego słowa do celu i inne źródło zmiany. C to O; zachowanie treści funkcjonalnej odnotowano, lecz nie podano docelowej nazwy. D i F od początku mają K według reguły modelu. E to N i N, ponieważ zapis potwierdza brak odpowiedzi; G to X, ponieważ w ogóle brakuje zapisu. H posiada niepełną pierwszą wypowiedź, dlatego nie przypisujemy jej mechanizmu F ani kategorii K. Końcowy zapis jest dostępny i zgodny z celem, lecz źródło poprawy nieustalone.
+
+```mermaid
+flowchart TD
+ A[Fikcyjna transkrypcja z określonym celem] --> B{Czy zapis odpowiedzi jest dostępny?}
+ B -->|Nie| C[Brak oceny, nie błąd]
+ B -->|Tak| D[Zapisz pierwszą odpowiedź]
+ D --> E[Określ relację znaczenia i formy]
+ E --> F{Czy odnotowano zmianę odpowiedzi?}
+ F -->|Tak| G[Zapisz końcową treść i źródło zmiany]
+ F -->|Nie| H[Zachowaj pierwszy zapis]
+ G --> I[Policz pierwsze i końcowe wyniki osobno]
+ H --> I
+ C --> J[Odnotuj wspólny mianownik i ograniczenia]
+ I --> J
+ J --> K[Opis dydaktyczny bez diagnozy]
+```
+
+**Alternatywa tekstowa:** odczytaj cel oraz dostępność pierwszego zapisu. Jeżeli go brakuje, oznacz brak oceny; w pozostałych przypadkach odnotuj pierwszą wypowiedź i jej relację do celu. Jeżeli zapisano zmianę, zachowaj odpowiedź końcową i dostępne informacje o źródle zmiany. Policz odrębnie pierwsze i końcowe wyniki, określając mianownik i ograniczenia. Nie diagnozuj na podstawie ćwiczenia.
+
+##### 📊 Przykład rozwiązany: te same karty, różne mianowniki
+
+Dla A–F dostępne są dostatecznie pełne dane o pierwszej i końcowej odpowiedzi zgodnie z regułą modelu. Pierwsze odpowiedzi zgodne z celem to 2/6 (D i F); końcowe odpowiedzi zgodne to 4/6 (A, B, D i F). Różnica wynosi dwa rekordy, lecz nie są to dwie samodzielne autokorekty. Tylko A zawiera potwierdzoną samodzielną zmianę, a B zmianę po pomocy. Wśród czterech pierwszych niedocelowych lub jawnie nieudzielonych odpowiedzi A, B, C i E odnotowano jedną samodzielną korektę (1/4) i jedną korektę po dodatkowej informacji (1/4). Zapis ten jest szkolną charakterystyką kart, nie wskaźnikiem sprawności klinicznej.
+
+Jeżeli prowadzący pyta o wszystkie dostępne końcowe zapisy A–H, wówczas H ma końcową nazwę zgodną, więc 5/7 dostępnych końcowych odpowiedzi jest zgodnych z modelem. G pozostaje bez danych. Jednak tego wyniku nie można odejmować od 2/6, aby uzyskać zmianę u tej samej grupy kart: różne są mianowniki. Zestawienie sparowane A–F pozwala porównać opis dwóch etapów w sześciu kartach, zaś zestawienie A–F i H opisuje dostępny zakres końcowy siedmiu kart. Nie przypisujemy H samodzielności, a G nie traktujemy jak N. Wszystkie niepełne dane ujmujemy w krótkiej notatce o zakresie dostępności.
+
+##### 🧩 Ćwiczenia i klucz
+
+**1.** W fikcyjnej karcie cel to „rower”, pierwsza odpowiedź „motocykl”, następnie „rower” po zapisanej pomocy. Rozdziel relację znaczeniową pierwszego słowa, końcową zgodność oraz źródło zmiany.
+
+**2.** W innym modelu 10 kart ma kompletny zapis. Pięć odpowiedzi początkowych jest zgodnych z celem. Na końcu osiem odpowiedzi jest zgodnych, w tym pięć poprzednio zgodnych, jeden przypadek potwierdzonej samodzielnej korekty i dwa po pomocy. Oblicz odsetek początkowy i końcowy. Jaki udział pięciu początkowo niezgodnych kart poprawił się samodzielnie?
+
+**3.** W karcie J zapisano jedynie fragment „lata...”, a końcowa rubryka zawiera nazwę „latarka”. Nie ma metadanych o tym, czy odpowiedź została dokończona samodzielnie. Wyjaśnij, dlaczego nie wolno wpisać potwierdzonej autokorekty. 
+
+**4.** Popraw komentarz: „Ta osoba podała opis zamiast nazwy, więc nie rozumie pojęcia”. Uwzględnij dostępny rodzaj informacji i granice jednoznacznego wniosku.
+
+**Klucz:** 1 – Z jako opis związku znaczeniowego, K w zapisie końcowym, pomoc zewnętrzna; nie potwierdzono samodzielnej korekty. 2 – 5/10 = 50%, 8/10 = 80%, samodzielna korekta 1/5 = 20% wśród początkowo niezgodnych; 30 punktów procentowych różnicy opisuje zgodność końcową, nie niezależną poprawę wszystkich. 3 – końcowa zgodność jest dostępna, źródło zmiany nieustalone; fragment nie identyfikuje mechanizmu. 4 – opis funkcjonalny może przekazywać część znaczenia, choć brak docelowej nazwy; nie jest to wystarczająca podstawa do oceny rozumienia pojęcia ani rozpoznania.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Charakter odpowiedzi | Znaczenie, forma i opis odrębnie | Częściowy opis | Utożsamione |
+| Kolejność i pomoc | Pierwszy/końcowy zapis i źródło zmiany | Jedna niewiadoma pominięta | Dopisana samodzielność |
+| Mianowniki | Sparowane dane odrębne od dostępnych | Jeden błąd rachunku | Brak uznany za błąd |
+| Ograniczenia | Opis bez diagnozy/szacunek osoby | Niepełna uwaga | Rozpoznanie z 1 wypowiedzi |
+
+Maksimum 8 pkt; wniosek o diagnozie lub wykonywanie realnych prób wymaga korekty niezależnie od punktacji. W przypadku rzeczywistego nagłego zaburzenia mowy lub języka priorytetem jest pilna pomoc medyczna, nie prowadzenie prób kursowych ani analiza spontanicznych wypowiedzi.
+
+##### 📚 Źródła i materiały uzupełniające
+
+- ASHA, [Aphasia – Practice Portal](https://www.asha.org/practice-portal/clinical-topics/aphasia/), angielski, oficjalne informacje o wielowymiarowej ocenie języka i kontekście wielojęzycznym.
+- [The relationship between semantics, phonology, and naming performance in aphasia](https://pubmed.ncbi.nlm.nih.gov/38970815/), 2024, badanie modelowania zależności.
+- [The timing of spontaneous detection and repair of naming errors in aphasia](https://pubmed.ncbi.nlm.nih.gov/28624680/), 2017, badanie autokorekty.
+- Nickels i Howard, [Phonological errors in aphasic naming: comprehension, monitoring and lexicality](https://pubmed.ncbi.nlm.nih.gov/7555004/), 1995, klasyczna praca badawcza.
+- Rutkiewicz-Hanczewska M., [Neurobiologia nazywania. O anomii proprialnej i apelatywnej](https://press.amu.edu.pl/pl/neurobiologia-nazywania-o-anomii-proprialnej-i-apelatywnej-4082.html), Wydawnictwo Naukowe UAM, 2016, polska monografia badawcza o błędach nazywania.
+- Brie Stark, C-STAR Lecture Series, [From a single word to many words: analyzing connected speech in aphasia](https://www.youtube.com/watch?v=pVJnI7X2MNo), wykład 14.02.2019, University of South Carolina, angielski; porównanie kontekstu pojedynczych słów i wypowiedzi.
+- Maya Henry, C-STAR Lecture Series, [Finding words: speech-language intervention in primary progressive aphasia](https://www.youtube.com/watch?v=s9Ob5pWWx50), wykład 27.02.2020, University of South Carolina, angielski; pomocniczy materiał o zróżnicowaniu komunikacji, nie instrukcja prowadzenia terapii.
+
+Dostęp 25.12.2026; opisy nagrań sprawdzone, filmów nie odtwarzano. Nie dołączono innych regionów bez potwierdzonych zasobów tematycznych. Słownik: odpowiedź docelowa – zgodna z regułą modelu; opis funkcji – wyrażenie znaczenia bez konkretnej nazwy; autokorekta – udokumentowana własna zmiana wypowiedzi; odpowiedź po pomocy – inna kategoria warunków niż samodzielna odpowiedź; nieustalone – brak podstawy do przypisania. **Wniosek:** zachowanie treści odpowiedzi i warunków jej powstania pozwala mówić o komunikacji bez nadawania osobie nieuzasadnionej etykiety diagnostycznej.
+
+
 ### Krok 5. Powtarzanie
 
 Próby powinny obejmować materiał o różnym stopniu trudności:
