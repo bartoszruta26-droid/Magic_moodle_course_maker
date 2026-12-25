@@ -1546,7 +1546,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.1. Chrzest jako pierwszy sakrament inicjacji chrześcijańskiej
 - Plik: `27_01_chrzest_jako_pierwszy_sakrament_inicjacji_chrzescijanskiej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (484 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](27_01_chrzest_jako_pierwszy_sakrament_inicjacji_chrzescijanskiej.md)
 
 #### 27.2. Nowe narodzenie z wody i Ducha Świętego
 - Plik: `27_02_nowe_narodzenie_z_wody_i_ducha_swietego.md`
