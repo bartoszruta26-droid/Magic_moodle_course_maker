@@ -66,6 +66,87 @@ Siła mięśniowa to zdolność układu nerwowo-mięśniowego do wytworzenia nap
 
 Pojęcia te są powiązane, ale nie są zamienne. Pacjent może mieć zachowaną maksymalną siłę w pojedynczym skurczu, a jednocześnie ograniczoną wytrzymałość lub szybkość. Może też uzyskać niski wynik manualny z powodu bólu albo mechanicznego ograniczenia stawu, mimo że sam mięsień nie jest pierwotnie osłabiony.
 
+#### 2.2.1. 📏 Siła, praca i moc: kiedy równe liczby opisują inne wielkości?
+
+**Cel:** uczestnik potrafi odróżnić wartość siły od pracy mechanicznej i mocy, rozpoznaje wpływ kierunku oraz czasu, a także odróżnia brak pracy zewnętrznej od braku kosztu energetycznego. Umie zapisać ograniczenia raportu, nie przypisując kategorii medycznej na podstawie prostego działania arytmetycznego. Czas przewidziany: 75–90 minut. Praktyka wyłącznie na papierowych tabelach i fikcyjnych modelach punktowych. Nie wykonujemy prób siłowych, ćwiczeń na ciele, pomiarów, podnoszenia przedmiotów, stymulacji ani testów męczliwości. Nie dobieramy obciążeń, nie stawiamy rozpoznań, nie prowadzi się rehabilitacji na podstawie tych kart.
+
+##### A. Teoria: co oznaczają jednostki?
+
+Siła jest wielkością fizyczną mającą zarówno wartość, jak i kierunek. W układzie SI jej jednostką jest niuton, N. W języku klinicznym „siła mięśniowa” może oznaczać zdolność do wytworzenia siły w określonym działaniu, natomiast wynik badania manualnego bywa wyrażony kategorią porządkową. Kategorii nie należy utożsamiać z liczbą niutonów. Wynik oparty na obserwacji może być użyteczny bez tego, aby każdej kategorii odpowiadała dokładnie określona wartość siły. W dokumentacji istotne jest zatem wskazanie metody oceny i rodzaju wyniku. Sama liczba 4 w skali porządkowej i liczba 4 N nie reprezentują tego samego pomiaru ani nie mogą być używane jako dane zamienne.
+
+Praca mechaniczna opisuje energię przekazywaną przez działanie siły wzdłuż przemieszczenia. W najprostszym modelu punktu, przy stałej sile, praca jest iloczynem wartości siły, wartości przemieszczenia oraz cosinusa kąta między nimi: W = F · s · cos(α). Jednostką jest dżul, J, równy N·m. W tym wzorze znak W ma sens tylko przy zachowaniu informacji o kierunku przemieszczenia i wskazaniu siły, której pracę opisujemy. Nie jest to uniwersalny opis całego ruchu ciała; wzór dotyczy określonej siły i prostego modelu. Rzeczywiste ruchy obejmują między innymi zmienność geometrii, udział wielu struktur oraz różne źródła i odbiorniki energii. W kursie nie wykorzystujemy arytmetycznego przykładu do wyliczania sił wewnętrznych ani parametrów terapii.
+
+Jeżeli w modelu punkt pozostaje nieruchomy, jego przemieszczenie wynosi zero. W tak opisanym zakresie praca danej siły wynosi zero, choć sama siła może być różna od zera. Jeżeli przemieszczenie jest prostopadłe do kierunku siły, praca tej siły również wynosi zero, mimo ruchu punktu. Jeżeli siła i przemieszczenie mają wspólny kierunek i zwrot, praca jest dodatnia, a przy kierunkach przeciwnych ujemna. Znak nie stanowi oceny jakości ani kategorii klinicznej, lecz wynika z definicji iloczynu skalarnego. Zmienna siła wymaga innego opisu niż proste mnożenie jej pojedynczej wartości przez cały dystans, więc nie wykonywalibyśmy takiego rachunku bez odpowiednich informacji.
+
+Moc mechaniczna to tempo przekazywania energii poprzez wykonywanie pracy. Średnia moc w określonym przedziale czasu wynosi P = W/Δt, przy czym Δt musi być dodatnie i odpowiadać temu samemu przedziałowi, którego dotyczy praca. W układzie SI jednostką mocy jest wat, W, równy J/s. Symbol W pojawia się zarówno jako zwyczajowe oznaczenie wielkości pracy we wzorach, jak i skrót jednostki wat. Rozróżnienie wynika z kontekstu: W we wzorze pracy nie jest jednostką, a 4 W na wydruku mocy oznacza cztery waty. Zachowanie jednostki i definicji kolumny zapobiega pomyłkom. Dwa identyczne wyniki pracy nie implikują identycznej mocy, jeśli czas jest różny. Dwie identyczne moce średnie nie muszą oznaczać równego chwilowego przebiegu.
+
+Związek pomiędzy pracą mechaniczną a metabolizmem jest szczególnie ważny w ocenie ruchu. Mięśnie zużywają energię także w warunkach, w których nie dochodzi do widocznego przemieszczenia zewnętrznego. Prace dotyczące metabolizmu podczas czynności izometrycznej potwierdzają, że utrzymywanie siły może mieć koszt metaboliczny. Brak pracy zewnętrznej w określonym modelu nie pozwala obliczyć zużycia ATP, a wartość pracy zewnętrznej nie stanowi samodzielnego pomiaru poziomu zmęczenia. Z drugiej strony dodatnia moc mechaniczna nie jest miarą całkowitej energetyki organizmu. W neurologii ocena siły, wytrzymałości, koordynacji i udziału osoby w zadaniach pozostaje wielowymiarowa, a raport powinien zachować ten podział.
+
+##### B. Fikcyjna tabela dokumentów, bez działań fizycznych
+
+Na papierze zaprojektowano sześć umownych wpisów opisujących punkt matematyczny. Liczby wyrażone w jednostkach SI są arbitralnymi wartościami szkolnymi, nie wartościami dotyczącymi człowieka, jego kończyny, sprzętu medycznego ani intensywności ćwiczeń. Przyjmujemy tylko stałą siłę i przemieszczenia opisane w tabeli. Nie odtwarzamy sytuacji fizycznie.
+
+| Karta | Siła F | Przemieszczenie s | Kąt α | Czas Δt |
+|---|---:|---:|---:|---:|
+| A | 6 N | 2 m | 0° | 3 s |
+| B | 6 N | 2 m | 0° | 6 s |
+| C | 6 N | 0 m | nie dotyczy | 3 s |
+| D | 6 N | 2 m | 90° | 3 s |
+| E | 6 N | 2 m | 180° | 3 s |
+| F | 6 N | 2 m | 0° | brak |
+
+Rozpocznij od A. Praca = 6 · 2 = 12 J, średnia moc = 12/3 = 4 W. W B praca jest identyczna, ale czas dwa razy dłuższy, więc moc średnia = 12/6 = 2 W. Dwie wartości 12 J nie reprezentują tego samego tempa pracy. Karta C opisuje punkt nieruchomy, więc praca i średnia moc tej siły są równe zero w podanym oknie; nie potrzebujemy przyjmować kąta dla nieistniejącego kierunku przesunięcia. Karta D opisuje siłę prostopadłą do przesunięcia, praca i moc tej siły również wynoszą zero. Przyczyny obu zer w modelu są różne, dlatego zachowujemy metadane. Karta E daje −12 J, a moc średnia wynosi −4 W: znak wynika z przeciwnych zwrotów siły i przesunięcia. Dla F znamy pracę 12 J, ale nie znamy czasu. Nie można obliczyć mocy. Nie wolno zastąpić czasu zerem ani czasem poprzedniej karty.
+
+Wszystkie wpisy mają to samo F, ale odmienne wartości pracy, mocy lub statusu dokumentacji. Sama siła nie wystarcza do uzupełnienia pozostałych kolumn. Dodatkowo porównanie C i D pokazuje, że zerowa praca nie odpowiada jednemu, jednoznacznemu wzorcowi. W obu przypadkach nie znamy w ogóle kosztu metabolizmu, ponieważ model dotyczy abstrakcyjnego punktu matematycznego, a nie żywej tkanki. Możemy jedynie na podstawie niezależnej wiedzy fizjologicznej wyjaśnić, że utrzymanie siły przez mięsień nie musi oznaczać zerowego kosztu energetycznego.
+
+**Mermaid – zakres powiązań w modelu:**
+
+```mermaid
+flowchart TD
+A["Dokument modelu punktowego"] --> B["Sila: wartosc i kierunek"]
+A --> C["Przemieszczenie: wartosc i kierunek"]
+A --> D["Czas: okno odniesienia"]
+B --> E["Praca: zgodna skladowa sily razy droga"]
+C --> E
+E --> F["Moc srednia: praca przez czas"]
+D --> F
+E --> G["Praca zewnetrzna nie jest kosztem metabolicznym"]
+F --> H["Opisuj jednostki i granice modelu"]
+```
+
+**Tekst równoważny:** dokument modelu określa siłę, przemieszczenie i czas. Siła wraz z odpowiednią składową wzdłuż przesunięcia wyznacza pracę w przyjętym uproszczeniu. Praca i czas pozwalają obliczyć moc średnią. Praca zewnętrzna nie określa samodzielnie kosztu metabolicznego, więc raport musi zachować jednostki i ograniczenia.
+
+##### C. Dwa okna czasu i granice uśredniania
+
+Na karcie G zapisano dwa przedziały: w pierwszym praca 8 J w 2 s, w drugim 4 J w 4 s. Średnie moce częściowe wynoszą 4 W i 1 W. Jeżeli chcemy obliczyć średnią dla obu następujących po sobie, niepokrywających się przedziałów, sumujemy prace i czasy: 12 J/6 s = 2 W. Średnia arytmetyczna dwóch mocy częściowych, 2,5 W, nie jest poprawną średnią po czasie, ponieważ przedziały mają różne długości. Możemy użyć średniej ważonej czasami, ale nie prostej średniej bez uzasadnienia. Ta zasada jest ogólna i przydatna przy odczytywaniu podsumowań.
+
+Jeśli kolejny dokument H przedstawia 12 J oraz 6 s, średnia moc również wynosi 2 W. Nie wynika z tego, że H ma ten sam przebieg co G. H mógł mieć inną strukturę czasową, a bez odrębnych danych nie potwierdzimy równości chwilowej mocy ani maksymalnej wartości. Jeżeli dokumenty dotyczą zachodzących na siebie okien, nie sumujemy ich bez sprawdzenia zakresu, gdyż część pracy mogłaby zostać policzona dwukrotnie. Powtórzenie tego samego wyniku w dwóch plikach także nie tworzy dwóch zdarzeń. W modelu uczymy się identyfikowania danych zagregowanych, a nie dokonywania oceny neurologicznej z liczby watów.
+
+##### D. Dokumentowanie i samodzielne zadania
+
+Przygotuj pustą tabelę raportu: identyfikator obiektu, przedział czasu, źródło opisu, rodzaj wielkości, jednostka, wartość, podstawa obliczenia, kierunek, status jakości i ograniczenie. Oddziel surowe liczby od wyników obliczonych. Niewypełnione pole oznacz jako brak, nie jako wartość zero. Jeżeli dokument zawiera tylko kategorię porządkową, opisz ją z nazwą skali, nie przeliczaj na jednostki fizyczne.
+
+1. Dla abstrakcyjnego punktu zapisano F = 4 N, s = 3 m, α = 0°, t = 2 s. Oblicz pracę i moc średnią. Następna karta ma te same dane poza czasem wynoszącym 4 s. Porównaj obie moce.
+2. Dwie karty mają pracę zero. Pierwsza opisuje brak przemieszczenia, druga przemieszczenie prostopadłe do siły. Czy oznaczają tę samą geometrię? Czy pozwalają określić koszt energetyczny organizmu?
+3. Karta podaje F = 5 N i s = 2 m, ale kierunek siły nie został zapisany. Czy możemy obliczyć pracę jako 10 J? Wskaż brakującą informację.
+4. Dwa niepokrywające się przedziały opisano pracą 6 J w 3 s i 10 J w 2 s. Oblicz średnią moc dla każdego oraz dla obu łącznie. Porównaj ze średnią arytmetyczną mocy.
+5. Kolega utożsamia zapis „ocena 4 w skali porządkowej” z „siła 4 N”. Ułóż dwa zdania do korekty wyjaśniające różnicę typu wielkości. Nie przypisuj kategorii do rzeczywistej osoby.
+
+**Klucz:** 1. 12 J, 6 W; druga karta 12 J i 3 W. 2. Geometria jest różna; brak danych o metabolizmie, a zerowa praca zewnętrzna nie dowodzi zerowego kosztu metabolicznego. 3. Brak informacji o kącie lub odpowiedniej składowej siły, więc wynik 10 J nie jest ustalony. 4. 2 W i 5 W; 16 J/5 s = 3,2 W, natomiast średnia arytmetyczna 3,5 W. 5. Skala porządkowa to kategoria według określonych kryteriów; niuton jest jednostką fizycznej siły. Nie ma podanej zwalidowanej transformacji pomiędzy nimi.
+
+**Rubryka (10 pkt):** po dwa punkty za zadanie, jeden za poprawny rezultat lub rozróżnienie, drugi za uzasadnienie oraz zachowanie granic zakresu. Nie premiujemy wniosków o stanie zdrowia, poziomie zmęczenia czy zalecanych obciążeniach na podstawie kart. 
+
+##### E. 📚 Źródła i odsyłacze
+
+- [OpenStax University Physics, §7.1 Work](https://openstax.org/books/university-physics-volume-1/pages/7-1-work) i [§7.4 Power](https://openstax.org/books/university-physics-volume-1/pages/7-4-power) – podręcznik akademicki, USA, angielski; definicje pracy, kierunku i mocy.
+- [NIST – Joule](https://www.nist.gov/glossary-term/26261) – instytucjonalna terminologia jednostki energii i pracy, angielski.
+- [Metabolic costs of isometric force generation and maintenance of human skeletal muscle](https://pubmed.ncbi.nlm.nih.gov/11788378/) – pierwotna publikacja naukowa 2002; dowód pojęciowej odrębności kosztu metabolicznego od pracy zewnętrznej, bez odtwarzania protokołu.
+- [Zintegrowana Platforma Edukacyjna – pakiet lekcji fizyki: praca, moc, energia mechaniczna](https://zpe.gov.pl/pobierz/R1KJT0zfK03zy) – polskie materiały edukacyjne; terminologia fizyczna, nie ćwiczenia medyczne.
+- 🎬 [Pi-stacja – Praca #2, Energia mechaniczna](https://www.youtube.com/watch?v=pwL-2bYOVyc) – Pi-stacja / Katalyst Education, Polska, polski, ok. 2022 r.; publiczny tytuł i opis wskazują omówienie jednostek oraz związków pracy, energii i mocy. Sprawdzono indeks, nie odtwarzano wideo ani nie weryfikowano licencji na reprodukcję; nie kopiujemy fragmentów materiału.
+
+Źródła zweryfikowano 25 grudnia 2026 r. Przed zastosowaniem w dydaktyce klinicznej wymagana jest recenzja odpowiedniego specjalisty; lekcja nie nadaje uprawnień do badania neurologicznego.
+
+
 ### 2.3. Osłabienie, niedowład i porażenie
 
 - **Osłabienie mięśniowe** – zmniejszona zdolność wytworzenia siły w porównaniu z oczekiwanym poziomem lub z wcześniejszym stanem pacjenta.
