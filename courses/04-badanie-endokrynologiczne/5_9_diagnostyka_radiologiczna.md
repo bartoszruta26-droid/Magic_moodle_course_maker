@@ -381,6 +381,92 @@ W ocenie złamań kręgów często stosuje się wizualną metodę półilościow
 
 W praktyce ocena nie może opierać się wyłącznie na pomiarze wysokości. Należy ocenić kształt, płytki graniczne, ciągłość kory i wykluczyć inne przyczyny deformacji. Sama morfometria bez oceny wzrokowej może prowadzić do błędnej klasyfikacji. Zasady raportowania i kryteria interpretacji powinny odpowiadać aktualnym standardom radiologicznym.
 
+#### 8.4.1. 📐 Morfometria i ocena półilościowa: od geometrycznego skrótu do wiarygodnego raportu
+
+**Cel praktyczny:** uczestnik potrafi odróżnić opis proporcji trzech wysokości obiektu od specjalistycznej oceny morfologii; zachowuje poziom anatomiczny i status ocenialności, a w dokumentacji rozróżnia stopień zmiany, typ deformacji, pewność opisu i czas obserwacji. Warsztat trwa 75–90 minut. Pracujemy na fikcyjnych figurach, tabelach i kopertach zawierających opisy, bez zdjęć ludzi. Żaden wynik liczbowy z ćwiczeń nie jest klinicznym kryterium złamania, nie przypisujemy stopni Genanta osobom, nie wykonujemy ekspozycji ani pomiarów dotyczących rzeczywistych badań. 
+
+##### A. Teoria: co jest niesione przez liczbę, a co zostaje utracone?
+
+Radiologiczna ocena trzonów kręgów może obejmować zarys, proporcje, ciągłość struktur kostnych oraz cechy płytek granicznych. Morfometria dostarcza liczbowego opisu geometrycznego, zwykle opartego na wybranych wymiarach lub relacjach wymiarów. Ocena wizualna bierze pod uwagę szerszy obraz. Metoda półilościowa Genanta korzysta z opisanych kryteriów morfologicznych i stopni nasilenia deformacji, lecz nie jest prostym kalkulatorem, do którego wystarczy wpisać trzy liczby. Odpowiednie zastosowanie wymaga doświadczenia w interpretacji obrazu oraz rozróżnienia zmian o innym pochodzeniu.
+
+W oficjalnych stanowiskach International Society for Clinical Densitometry dotyczących dorosłych, dostępnych w aktualizacji z 2023 roku, rozpoznawanie złamań przy pomocy densytometrycznego obrazowania kręgów VFA opiera się na ocenie wizualnej, uwzględniającej stopień nasilenia. Ocena półilościowa Genanta stanowi wskazaną metodę kliniczną tego rodzaju interpretacji. Sam pomiar morfometryczny nie jest zalecany jako jedyna podstawa rozpoznania. Można wykorzystać wymiary, aby uzupełnić ocenę nasilenia; nie zastępują one zawodowego osądu. Słowackie krajowe wytyczne 2025 oraz zalecenia Polskiego Towarzystwa Reumatologicznego 2026 również omawiają ocenę deformacji i zastosowanie metody Genanta. Zakres poszczególnych zaleceń nie jest automatycznie wymienny, a kurs nie nadaje uprawnień do opisywania badań.
+
+Ważne jest rozróżnienie **typu geometrycznego** od **stopnia nasilenia**. Przykładowo jeden opis może informować o relatywnym skróceniu obszaru przedniego, inny o skróceniu obszaru środkowego albo o zmianie wysokości całego obiektu. Nie są to trzy następne stopnie jednej skali; są różnymi wzorcami proporcji. Dwa podobne wzorce mogą otrzymać różną ocenę nasilenia. Odmienny wzorzec nie oznacza automatycznie cięższej zmiany. Do opisu medycznego dochodzi rozpoznanie charakteru zmiany, możliwe alternatywne wyjaśnienia i kontekst badań. Wymiary nie mówią samodzielnie, czy zmiana powstała wskutek urazu, choroby metabolicznej, wariantu rozwojowego lub innego procesu.
+
+W tym rozdziale wprowadzamy również **ocenialność**. Nie każdy poziom, który mieści się w nominalnym zakresie badania, musi być czytelny. Utrata widoczności granicy, nakładanie struktur, niepełne pole widzenia albo niedostateczna jakość mogą ograniczyć ocenę. „Poziom nieocenialny” jest inną informacją niż „poziom oceniony, bez opisanej cechy”. Nie wolno zamienić braku widoczności na wartość stopnia zero ani wnioskować, że cały odcinek jest prawidłowy, gdy część pozostała nieoceniona. Równie ważne jest odróżnienie poziomu w ogóle niewłączonego do obrazu od poziomu obecnego, lecz nieczytelnego. Oba ograniczenia należy przenieść do dokumentacji.
+
+##### B. Papierowy model trzech wysokości
+
+Wyobraź sobie figury P, Q i R wykonane na kratkowanym papierze. Każda ma trzy abstrakcyjne odcinki oznaczone A, M i B. Są to symbole matematyczne, nie rzeczywiste wymiary kręgów i nie punkty pomiarowe na obrazie medycznym. Dla figury P zapisano (6,9,12), dla Q (12,6,12), dla R (6,6,6). Wszystkie odcinki wyrażamy w umownych kratkach.
+
+Porównując A i B, otrzymujemy dla P proporcję 6/12, czyli 1/2. Dla Q wynosi ona 12/12, czyli 1. Dla R także 6/6, czyli 1. Proporcja M/B wynosi dla P 9/12, czyli 3/4, dla Q 6/12, czyli 1/2, a dla R 6/6, czyli 1. Obliczenia dla Q i R pokazują, że wskaźnik A/B równy jeden nie gwarantuje jednakowego kształtu: środkowy odcinek może mieć inną relację. Nawet dodanie wskaźnika M/B nie zachowuje informacji o skali. Figura R oraz figura S o wymiarach (12,12,12) mają identyczne proporcje, choć ich rozmiary są różne. Nie można odzyskać wszystkich wymiarów z samych proporcji bez informacji o skali lub o przynajmniej jednej wartości.
+
+Jeżeli każdy odcinek P zostanie pomnożony przez dwa, uzyskamy figurę P2 (12,18,24). Obydwie proporcje pozostaną takie same. Taka matematyczna niezmienniczość nie dowodzi stabilności ani progresji rzeczywistego stanu biologicznego. Oznacza jedynie, że proporcja opisuje inną cechę niż bezwzględny rozmiar. W nauczaniu obrazowania warto zachowywać obie informacje, wraz z opisem źródła i ograniczeniami. Nie stosujemy tutaj klinicznych wartości granicznych i nie próbujemy przenosić stosunków z figur na stopnie deformacji trzonów kręgów.
+
+Dodajmy do figury P umowną etykietę „wyraźna granica”, a do P3 o tych samych wymiarach etykietę „fragment granicy niewidoczny”. Liczby są identyczne, ale możliwość interpretacji różni się. Prawidłowość arytmetyczna nie eliminuje niepewności jakościowej. Nie jest wystarczającym sprawdzianem zgodności zapytać wyłącznie, czy obaj czytelnicy uzyskali A/B = 1/2. Trzeba wiedzieć, czy opisywali tę samą figurę, widzieli tę samą granicę i korzystali z porównywalnego zakresu dokumentacji.
+
+##### C. 🗂️ Rozwiązany przykład: liczba poziomów ocenionych i liczba opisanych cech
+
+Prowadzący rozdaje dwie karty dokumentacyjne X i Y. Każda ma wydrukowane cztery abstrakcyjne poziomy L, K, J, H. Nie są to oznaczenia rzeczywistych segmentów kręgosłupa. W fikcyjnym modelu „znak” oznacza dowolną cechę rozpoznaną przez autora karty. Nie oznacza złamania ani ryzyka.
+
+| Poziom | Karta X, t1 | Karta Y, t2 | Status porównania |
+|---|---|---|---|
+| L | oceniony; znak obecny | oceniony; znak obecny | porównywalny w modelu |
+| K | oceniony; znak nieobecny | oceniony; znak obecny | różny opis |
+| J | nieocenialny; część granicy niewidoczna | oceniony; znak obecny | brak porównywalnego t1 |
+| H | oceniony; znak nieobecny | poza zakresem obrazu | brak porównywalnego t2 |
+
+W t1 mamy trzy ocenione poziomy i jeden znak, w t2 trzy ocenione poziomy i trzy znaki. Jeśli użyjemy mianownika nominalnego 4, wyniki to 1/4 oraz 3/4. Jeżeli pytamy o udział znaków wśród poziomów rzeczywiście ocenionych, stosunki wynoszą 1/3 i 3/3. Są to inne pytania: pierwsze liczy potwierdzone znaki względem wszystkich zaplanowanych poziomów, drugie względem ocenionych. W żadnym z nich brakujące pola nie stają się negatywne. Należy także wskazać, że mianownik podzbioru ocenionego zawiera różne poziomy w obu kartach. Porównanie globalnych udziałów nie opisuje automatycznie zmian w tych samych elementach.
+
+Wspólne poziomy ocenione w obu kartach to L i K. W t1 jeden z dwóch miał znak, a w t2 dwa z dwóch. Potwierdzono nowy opis znaku na K względem poprzedniego zapisu, natomiast L miał znak w obu kartach. Dla J mamy pierwszy czytelny opis znaku, nie dowód, że pojawił się po t1. Dla H brak t2 uniemożliwia stwierdzenie, czy opis się utrzymał. Łączna liczba poziomów wspólnych wynosi dwa; sprawozdanie ogranicza wnioski do zakresu, który naprawdę da się porównać. W dydaktycznym przekazie można napisać: „Zmianę opisu dokumentuje K; J opisano po raz pierwszy w czytelnym materiale; dla H nie ma porównywalnego zapisu końcowego. Nie ustalono pełnej zmiany wszystkich planowanych poziomów”.
+
+Właściwe określenie poziomu jest warunkiem porównania. Jeżeli starszy raport nie zawiera identyfikatora, nie dobieramy odpowiednika na podstawie podobnej wartości lub kształtu. W rzeczywistej opiece należy zweryfikować dokumentację przez właściwego specjalistę. Analogicznie data opisu nie musi być datą powstania zmiany. Przy analizie zdarzeń zachowujemy daty wykonania badania, odczytania i ewentualnej korekty osobno. Kopia wyniku nie jest nowym badaniem, a aktualizacja opisu nie przesądza o zmianie biologicznej.
+
+**Mermaid – wnioskowanie z dokumentacji, nie algorytm diagnozy:**
+
+```mermaid
+flowchart TD
+A["Dokument: poziom i metoda"] --> B["Czy obraz jest ocenialny?"]
+B -->|Nie| C["Zapisz ograniczenie; nie wpisuj zera"]
+B -->|Tak| D["Oddziel geometrie od opisu morfologii"]
+D --> E["Ocena specjalistyczna: cecha, stopien, niepewnosc"]
+E --> F["Porownuj tylko te same poziomy i zgodne dokumenty"]
+C --> F
+F --> G["Raportuj zmiane albo brak mozliwosci porownania"]
+```
+
+**Tekst równoważny:** odczytaj poziom i metodę; jeśli dokument nie pozwala na ocenę, zachowaj ograniczenie, bez wpisywania zera. Jeśli można go ocenić, oddziel proporcje od opisu morfologii oraz stopnia i niepewności oceny specjalistycznej. Porównuj wyłącznie odpowiadające sobie poziomy i zgodne dokumenty. Zapisz obserwowaną różnicę albo przyczynę braku możliwości porównania.
+
+##### D. Dokumentowanie: struktura robocza
+
+Uczestnik przygotowuje papierowy formularz składający się z pól: źródło dokumentu, identyfikator poziomu, data badania, wersja opisu, zasięg obrazowania, status ocenialności, informacja o geometrii zapisana przez autora, cecha morfologiczna podana przez specjalistę, stopień z raportu wraz z nazwą skali, niepewność i ograniczenie porównania. Niewypełnione pole oznaczamy jako brak informacji. Stopień podany w istniejącym raporcie pozostaje zapisem cytowanej oceny, a nie stopniem przyznanym przez uczestnika kursu. Nie odtwarzamy rzeczywistego obrazu ani nie prosimy uczestników o udostępnianie własnych badań.
+
+W przypadku różnic między źródłami nie przepisujemy ich do jednego pola w taki sposób, aby usunąć rozbieżność. Najpierw należy wskazać, które twierdzenie pochodzi od którego autora i czy dotyczy identycznego poziomu. W ten sposób inny czytelnik może odtworzyć ścieżkę informacji. Podkreślamy również, że stopnie półilościowe są kategoriami porządkowymi, a nie równymi odległościami matematycznymi. Nie wolno interpretować zmiany kategorii jako określonej liczby utraconych jednostek wysokości ani traktować sumy stopni jako bezpośredniej miary stanu całego szkieletu bez zdefiniowania i walidacji takiego wskaźnika.
+
+##### E. Zadania samodzielne
+
+1. Dla figur U (4,8,12) i V (8,16,24) podaj obie proporcje A/B i M/B. Wskaż jedną zachowaną oraz jedną utraconą informację po zamianie wymiarów na proporcje.
+2. Figura W ma wartości (5,?,10), a Z (5,0,10) w modelu geometrycznym. Które proporcje można obliczyć? Wyjaśnij różnicę między brakiem odcinka w opisie a potwierdzoną zerową wartością abstrakcyjnego odcinka.
+3. Na karcie t1 oceniono poziomy A i B; A miał znak, B nie. W t2 A nieocenialny, B bez znaku, C po raz pierwszy oceniony ze znakiem. Podaj wspólny mianownik oraz wskaż, czy można stwierdzić zanik znaku na A i nowy znak w sensie czasowym na C.
+4. Dwaj autorzy opisali tę samą figurę i nadali ten sam stopień abstrakcyjnej skali, lecz pierwszy zapisał „granica widoczna”, a drugi „część granicy niewidoczna”. Czy równość stopnia zapewnia zgodność informacji o jakości? Zaproponuj zdanie zachowujące oba zapisy.
+5. Dokument D1 powstał w poniedziałek, D2 jest czwartkową korektą opisu tego samego obrazu. Czy stanowi to dwa dowody obserwowanej zmiany w czasie? Rozdziel datę dokumentu od daty obserwacji.
+
+**Klucz:** 1. U i V: 1/3 oraz 2/3; zachowane relacje, utracony rozmiar. 2. A/B w obu 1/2; M/B dla W nieznane, dla Z w modelu 0; zero nie zastępuje braku danych. 3. Wspólny oceniony B, mianownik 1; A ma nieznany status końcowy, C pierwszy udokumentowany opis, nie dowód momentu pojawienia się. 4. Stopień zgodny, ocenialność różna; np. „Obaj autorzy podali tę samą kategorię, ale rozbieżnie ocenili widoczność granicy; nie uzgodniono warunków oceny”. 5. Jeden obraz i dwie wersje dokumentacji, bez drugiej obserwacji nie ma dowodu zmiany w czasie.
+
+**Rubryka: 10 pkt**, po dwa za każde zadanie: jeden za poprawny wynik lub status, drugi za uzasadnienie i ograniczenie. Prowadzący zwraca uwagę na zachowanie nieocenialności i właściwy mianownik. Przypisanie rzeczywistym osobom klinicznego stopnia na podstawie tych ćwiczeń jest poza zakresem. Celem jest kompetencja odczytu i komunikowania informacji, nie wykonywanie diagnostyki.
+
+##### F. 📚 Zweryfikowane odsyłacze
+
+- [ISCD – Official Adult Positions 2023](https://iscd.org/official-positions-2023/) – stanowiska międzynarodowe, angielski; sekcja VFA, ocena wizualna i ograniczenia morfometrii.
+- [Genant i wsp. 1993, Vertebral fracture assessment using a semiquantitative technique](https://pubmed.ncbi.nlm.nih.gov/8237484/) – oryginalna publikacja, angielski; badanie zgodności ocen i porównania z morfometrią.
+- [Polish Society for Rheumatology, rekomendacje osteoporozy 2026](https://reu.termedia.pl/Diagnosis-and-treatment-of-osteoporosis-2026-recommendations-of-the-Polish-Society%2C224406%2C0%2C1.html) – polskie towarzystwo, publikacja anglojęzyczna; kontekst zastosowania VFA i Genanta.
+- [National guidelines for diagnosis and treatment of osteoporosis in Slovakia, 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12050228/) – krajowe wytyczne słowackie, angielski; porównanie terminologiczne deformacji oraz zakresu oceny.
+- [International Osteoporosis Foundation – Assessing vertebral fractures](https://www.osteoporosis.foundation/health-professionals/fragility-fractures/assessing-vertebral-fractures) – angielski, kontekst różnych metod i ich ograniczeń.
+- 🎬 [IOF – Radiological Assessment of Vertebral Fractures](https://www.youtube.com/watch?v=KTgWn3Vo1ss) – kanał International Osteoporosis Foundation, publiczny materiał z ok. 2021 roku, język angielski według tytułu; może służyć do dyskusji terminologicznej prowadzonej przez specjalistę. Potwierdzono publicznie indeksowany tytuł i autora; nie odtwarzano materiału, nie weryfikowano licencji na reprodukcję. Nie kopiujemy zdjęć, kadrów czy nagrania.
+
+Źródła sprawdzono 25 grudnia 2026 r. Przed wykorzystaniem materiału w dydaktyce klinicznej wymagana jest weryfikacja odpowiedniego specjalisty. Warsztat dotyczy wyłącznie dokumentów syntetycznych.
+
+
 ### 8.5. Złamanie świeże czy przebyte?
 
 RTG może wykazać deformację, ale często nie pozwala pewnie określić jej wieku. Cechy ostrego złamania mogą obejmować świeżą linię złamania, zagęszczenie podchrzęstne i zmianę ustawienia, lecz ich obecność zależy od czasu i mechanizmu urazu. MRI może uwidocznić obrzęk szpiku i pomóc odróżnić złamanie świeże od przewlekłego. TK może dokładniej ocenić korę i morfologię, zwłaszcza przy podejrzeniu uszkodzenia tylnej ściany trzonu.
