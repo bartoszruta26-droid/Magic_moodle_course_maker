@@ -2484,7 +2484,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 42.8. Modlitwa nad kandydatami
 - Plik: `42_08_modlitwa_nad_kandydatami.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](42_08_modlitwa_nad_kandydatami.md)
 
 #### 42.9. Namaszczenie krzyżmem
 - Plik: `42_09_namaszczenie_krzyzmem.md`
