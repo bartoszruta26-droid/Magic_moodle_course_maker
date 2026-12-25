@@ -1645,7 +1645,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.2. Znaczenie rodziny jako pierwszego środowiska religijnego
 - Plik: `28_02_znaczenie_rodziny_jako_pierwszego_srodowiska_religijnego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](28_02_znaczenie_rodziny_jako_pierwszego_srodowiska_religijnego.md)
 
 #### 28.3. Prawo i obowiązek rodziców do wychowania dziecka
 - Plik: `28_03_prawo_i_obowiazek_rodzicow_do_wychowania_dziecka.md`
