@@ -6274,7 +6274,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 112.9. Procedury bezpieczeństwa
 - Plik: `112_09_procedury_bezpieczenstwa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](112_09_procedury_bezpieczenstwa.md)
 
 ### Rozdział 113. Materiały dla uczestników
 - Plik: `113_00_materialy_dla_uczestnikow.md`
