@@ -501,8 +501,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (solidarność i plan wsparcia)
 
 #### 8.11. Ochrona dziecka przed instrumentalnym traktowaniem
-- Plik: `08_11_ochrona_dziecka_przed_instrumentalnym_traktowaniem.md`
-- Status: do opracowania
+- Plik: [08_11_ochrona_dziecka_przed_instrumentalnym_traktowaniem.md](08_11_ochrona_dziecka_przed_instrumentalnym_traktowaniem.md)
+- Status: opracowanie praktyczne do recenzji (ochrona dziecka i granice odpowiedzialności)
 
 #### 8.12. Wspólne i indywidualne prawa małżonków
 - Plik: `08_12_wspolne_i_indywidualne_prawa_malzonkow.md`
