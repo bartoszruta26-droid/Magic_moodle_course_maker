@@ -87,3 +87,163 @@ Karta pracy: identyfikator fikcyjny, chronologia, pytanie kliniczne, tabele wyni
 4. AHRQ. Diagnostic Safety: Current State and related findings. https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html
 
 Dostęp: 24.12.2026. Do recenzji klinicznej i walidacji importu Moodle.
+
+
+## 10. 🧩 Pracownia integracji dowodów: dwa zgodne wyniki nie zawsze są dwoma niezależnymi potwierdzeniami
+
+**Czas pracy: 55–75 minut.** Uzupełnienie rozdziału 5.10 poświęconego porządkowaniu raportów oraz ocenie rozbieżności. Zajęcia dotyczą jakości rozumowania probabilistycznego i dokumentowania zależności między wynikami. Wszystkie grupy, karty wyników, liczby i wskaźniki wykorzystane w obliczeniach są fikcyjne. Test A i test B nie reprezentują żadnego rzeczywistego badania laboratoryjnego, obrazowego ani czynnościowego. Litera H oznacza umowny stan szkoleniowy, nie nazwę choroby. Wartości nie są danymi epidemiologicznymi, progami przesiewu, kryteriami rozpoznania ani wskazaniami do leczenia. Wystarczą papierowe kartki lub kalkulator; nie wykonujemy pomiarów u uczestników, nie zlecamy badań i nie oceniamy rzeczywistych pacjentów.
+
+### 10.1. 🎯 Cel dydaktyczny
+
+Po zakończeniu pracowni uczestnik potrafi:
+
+- odróżnić dwa dokumenty opisujące to samo źródło danych od dwóch odrębnych obserwacji;
+- wyjaśnić znaczenie prawdopodobieństwa przedtestowego i potestowego oraz sposób określenia dodatniego ilorazu wiarygodności;
+- policzyć, jaka część fikcyjnej grupy z dodatnim wynikiem posiada umowny stan H, bez mylenia tego odsetka z czułością testu;
+- odróżnić zależność wyników od ich warunkowej niezależności, wykorzystując model dwóch grup, w których stan odniesienia jest znany;
+- porównać dwie serie testów mających identyczne charakterystyki pojedyncze, lecz inne charakterystyki wspólnego wzorca wyników;
+- sporządzić notatkę, która wskazuje, jakie informacje wnosi drugi wynik, czego o nim nie wiadomo i czego nie można wywnioskować z samej zgodności raportów.
+
+### 10.2. 📚 Fundament teoretyczny: skąd pochodzi informacja w diagnostyce pulmonologicznej?
+
+W praktyce pulmonologicznej dostępne raporty mogą dotyczyć różnych właściwości układu oddechowego: mechaniki oddychania, objętości płuc, transportu gazów i budowy narządów. Standard interpretacyjny ERS/ATS [1] rozróżnia interpretację parametrów względem odniesienia, klasyfikację fizjologiczną oraz szersze integrowanie ich z danymi klinicznymi. Prawidłowo wykonane badanie nie stanowi samoistnego rozpoznania. Również duża liczba dokumentów nie gwarantuje dużej liczby niezależnych informacji.
+
+Pierwsza sytuacja to **powielenie dokumentu**. Ten sam raport spirometrii może być widoczny w systemie pracowni, karcie konsultacji i wydruku. Trzy wystąpienia tego raportu zachowują jedno źródło pomiaru. Jeżeli konsultant przepisuje wartość z raportu, dodaje własną interpretację tylko wtedy, gdy rzeczywiście ją formułuje. Samo przepisanie liczby nie tworzy drugiego pomiaru.
+
+Druga sytuacja to **powtórzenie tej samej metody**. Dwa oznaczenia mogą być wykonane niezależnie jako czynności techniczne, ale ich wyniki nadal mogą zależeć od wspólnych właściwości badanego układu, procedury czy ograniczeń metody. Powtarzalność pomiaru jest przydatną informacją o jego jakości, lecz nie należy automatycznie przypisywać kolejnemu odczytowi pełnej niezależności diagnostycznej.
+
+Trzecia sytuacja to **dwa różne rodzaje badania**. Na przykład w jednym raporcie opisano właściwość mechaniki oddychania, a w innym właściwość gazowymiany. Te dane mogą wnosić różne informacje, ale nie muszą odpowiadać niezależnym losowaniom względem określonej choroby. Wspólne mechanizmy biologiczne lub stopień zaawansowania procesu mogą oddziaływać na oba wyniki. Zależności między wynikami nie ustala się wyłącznie na podstawie nazw badań lub różnicy urządzeń.
+
+W metodologii testów diagnostycznych rozpatruje się prawdopodobieństwo stanu docelowego przed uzyskaniem wyniku oraz po jego uwzględnieniu. AHRQ [2] przedstawia takie rozumowanie jako istotny element bezpieczeństwa diagnostycznego. Aktualne wielotowarzystwowe wytyczne dotyczące zatorowości płucnej z 2026 r. [3] pokazują znaczenie interpretowania badań w kontekście wstępnej oceny prawdopodobieństwa klinicznego i kompletnej strategii diagnostycznej. Nie przenosimy z tych wytycznych progów ani algorytmów do naszego modelu; przedstawiamy jedynie zasadę, że wartość informacji zależy od kontekstu.
+
+### 10.3. 🔎 Podstawy arytmetyczne na umownym stanie H
+
+Dla modelu z dwoma możliwymi stanami przyjmujemy:
+
+- H: stan szkoleniowy występuje,
+- bez H: stan szkoleniowy nie występuje,
+- A+ i A−: dodatni oraz ujemny wynik umownego testu A,
+- B+ i B−: analogiczne wyniki testu B.
+
+**Czułość** oznacza część osób należących do grupy H, u których test jest dodatni. **Swoistość** dotyczy części grupy bez H, u której test jest ujemny. Dodatni iloraz wiarygodności (LR+) porównuje częstość dodatniego wyniku w grupie H z częstością tego samego wyniku w grupie bez H. Nie jest to prawdopodobieństwo, że konkretna osoba z dodatnim wynikiem należy do grupy H.
+
+Rozróżnienie jest bardzo ważne, ponieważ częstości wyników przy znanym stanie odniesienia oraz częstość stanu H po poznaniu wyniku mają różne mianowniki. Zapis prawdopodobieństwa warunkowego P(A+|H) oznacza prawdopodobieństwo A+ wśród przypadków, w których H występuje. P(H|A+) oznacza prawdopodobieństwo H wśród przypadków z A+. Pionowa kreska w tych zapisach oznacza „pod warunkiem”. Zmiana kolejności nie jest dozwolona bez dodatkowego rachunku.
+
+Na kartach szkoleniowych możemy liczyć bezpośrednio całkowite liczby osób w grupach, bez szacowania ich w realnym procesie diagnostycznym. Później, gdy odnosimy sposób rachunku do zmienionej proporcji grup, pomocna będzie **szansa (odds)**, tj. stosunek liczby przypadków H do przypadków bez H. Przy prawdopodobieństwie p szansa wynosi p/(1−p). Jeśli szansa wyrażona jako liczba wynosi s, odpowiadające prawdopodobieństwo to s/(1+s).
+
+Wzór używany w naszym dwustanowym modelu:
+
+**Szansa po wyniku = szansa przed wynikiem × iloraz wiarygodności obserwowanego wyniku.**
+
+Dla sekwencji dwóch dodatnich testów właściwy łączny iloraz wiarygodności to P(A+ i B+|H) / P(A+ i B+|bez H). Rozkładając ten wzór, otrzymujemy pierwszy LR dla A+, a następnie drugi LR dotyczący B+, ale obliczony **wśród wyników A+**. Nie zawsze wolno wstawić w to miejsce bezwarunkowej względem A+ charakterystyki testu B. Tylko przy odpowiednich założeniach niezależności warunkowej w obu grupach H i bez H iloczyn pojedynczych LR dla aktualnej obserwacji odpowiada temu łącznemu LR.
+
+Zależność warunkowa jest opisanym w badaniach metodologicznych problemem przy ocenie sekwencji badań diagnostycznych [4,5]. W tej lekcji nie próbujemy jej oszacować w praktyce klinicznej; konstruujemy dwa przejrzyste modele, których założenia są znane od początku.
+
+### 10.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował fikcyjny zbiór 200 kart. Osoby umowne zostały podzielone na dwie równe grupy: 100 kart H i 100 kart bez H. Do każdej karty przypisano wynik testu A. W obu grupach znamy stan odniesienia, co jest sztucznym założeniem pracowni.
+
+| Stan odniesienia | A+ | A− | Razem |
+| --- | ---: | ---: | ---: |
+| H | 80 | 20 | 100 |
+| Bez H | 20 | 80 | 100 |
+
+W tym modelu czułość A wynosi 80/100 = 80%, a swoistość 80/100 = 80%. Dodatni LR wynosi (80/100)/(20/100) = 4. Przed testem H obejmowało 100 z 200 kart, czyli 50%. Po wybraniu wszystkich kart A+ pozostaje 80 kart H i 20 kart bez H. Odsetek H w podgrupie A+ to 80/(80+20) = 80%. Liczby czułości i wartości predykcyjnej dodatniej w tym wariancie przypadkowo są jednakowe, ale ich mianowniki są odrębne.
+
+Teraz prowadzący dodaje test B według dwóch alternatywnych reguł. W każdej regule pojedynczy test B ma także czułość 80% i swoistość 80%. Zmienia się wyłącznie układ wspólnych odpowiedzi.
+
+**Wariant 1: całkowite powielenie informacji.** B przypisano dokładnie taki wynik, jaki wcześniej przypisano A na danej karcie. Jest to model graniczny, odpowiadający kopiowaniu znaku A, nie samodzielnemu testowi.
+
+| Stan odniesienia | A+ B+ | A+ B− | A− B+ | A− B− |
+| --- | ---: | ---: | ---: | ---: |
+| H | 80 | 0 | 0 | 20 |
+| Bez H | 20 | 0 | 0 | 80 |
+
+Wspólny dodatni wzorzec obejmuje 80 kart H i 20 kart bez H. Odsetek H nadal wynosi 80%. Łączny LR dla A+ i B+ to 0,80/0,20 = 4. Gdy obserwujemy B+ wśród A+, częstość tej obserwacji wynosi 100% w obu grupach. Jej warunkowy LR wynosi 1: dodatkowy znak nie dostarcza nowej informacji w tym modelu.
+
+**Wariant 2: warunkowa niezależność w modelu.** Wynik B przydzielono w każdej z grup stanu odniesienia tak, że jego częstość jest taka sama także w podgrupach wyznaczonych przez A. Na przykład w grupie H spośród 80 kart A+ dokładnie 64 otrzymują B+, a z 20 kart A− dokładnie 16 otrzymuje B+. Analogiczny mechanizm obowiązuje w grupie bez H.
+
+| Stan odniesienia | A+ B+ | A+ B− | A− B+ | A− B− |
+| --- | ---: | ---: | ---: | ---: |
+| H | 64 | 16 | 16 | 4 |
+| Bez H | 4 | 16 | 16 | 64 |
+
+W grupie H mamy 64 + 16 = 80 wyników B+, a w grupie bez H mamy 4 + 16 = 20 wyników B+. Czułość i swoistość B pozostają takie same jak w pierwszym wariancie. Tym razem wspólny wzorzec dodatni obejmuje 64 karty H i cztery bez H. Odsetek H = 64/68 ≈ 94,1%. Łączny LR wynosi (64/100)/(4/100) = 16.
+
+Wyniki 80% i około 94,1% pokazują, że nawet przy tych samych pojedynczych charakterystykach testów ich połączenie może wnosić inną informację. W pierwszej tabeli błędne przemnożenie 4 × 4 spowodowałoby zawyżenie ilości informacji. W drugiej tabeli mnożenie odpowiada faktycznej konstrukcji modelu. Nie wybieramy mnożenia dlatego, że oba wyniki są dodatnie, lecz dlatego, że struktura danych spełnia określone założenie.
+
+```mermaid
+flowchart TD
+A["Dwie karty diagnostyczne"] --> B["Sprawdź pochodzenie, jakość i pytanie"]
+B --> C{"Czy druga karta opisuje to samo źródło?"}
+C -->|Tak| D["Nie licz ponownie tego samego wyniku"]
+C -->|Nie| E{"Czy znana jest łączna charakterystyka?"}
+E -->|Nie| F["Nie obliczaj ilorazu łącznego przez założenie"]
+E -->|Tak| G["Porównaj częstości wzorca w obu grupach"]
+D --> H["Zapisz ograniczenia i dane niezależnie"]
+F --> H
+G --> H
+H --> I["Nie formułuj rozpoznania z modelu"]
+```
+
+**Tekst alternatywny:** sprawdzamy, czy dokumenty dotyczą właściwego materiału i czy drugi dokument rzeczywiście pochodzi z nowego pomiaru. Jeżeli źródło jest to samo, nie traktujemy kopii jako odrębnego potwierdzenia. Jeżeli źródła są różne, ustalamy, czy znamy łączną charakterystykę wyników. Gdy jej nie znamy, nie przypisujemy danym sztucznego ilorazu wiarygodności przez założenie niezależności. Zapisujemy ograniczenia i dane w czytelnej postaci. Diagram nie prowadzi do rozpoznania choroby ani samodzielnego doboru kolejnego badania.
+
+### 10.5. 🧩 Scenariusze integracji dokumentów
+
+**Scenariusz A: różne raporty obrazowe.** Fikcyjna karta transportowa informuje, że stary obraz TK został ponownie opisany przez innego lekarza, a do zestawu dołączono aktualizację opisu. Liczba dokumentów wzrosła z jednego do dwóch, ale nie powstała druga akwizycja obrazów. Nowy opis może wnieść niezależną opinię interpretacyjną, lecz należy odróżnić ją od wykonania nowego badania. W notatce zapisz datę pozyskania obrazu i datę opisu oraz jego wersję. Nie przedstawiaj dwóch opisów jako dwóch niezależnych pomiarów rozmiaru zmiany w innym czasie.
+
+**Scenariusz B: badania odnoszące się do różnych funkcji oddechowych.** W papierowym modelu uczestnik otrzymuje opis mechaniki oddychania i opis transportu gazów. Oba zawierają umowne odstępstwo od odniesienia. To nie znaczy automatycznie, że każdy z nich ma znaną charakterystykę dodatniego testu dla tej samej choroby. Można je rozpatrywać jako informacje komplementarne, ale do wykonania probabilistycznego rachunku trzeba mieć zdefiniowany wspólny stan docelowy i właściwe dane, których nie dostarczono. Stosowanie pojedynczych LR wymagałoby także sprawdzenia ich warunkowej zależności.
+
+**Scenariusz C: inna proporcja grup.** Rozważ wcześniejszy model, w którym pojedynczy LR+ wynosi cztery. Jeżeli początkowo H występuje w jednej piątej kart, szansa przed wynikiem wynosi 1:4, czyli 0,25. Po jednym A+ szansa = 0,25 × 4 = 1, czyli prawdopodobieństwo 50%. Jeżeli drugi wynik jest kopią pierwszego, posterior pozostaje 50%. Jeżeli łączny LR odpowiada konstrukcji drugiego wariantu (16), szansa końcowa = 0,25 × 16 = 4, czyli 80%. W każdym przypadku ta sama charakterystyka testu daje różne wyniki zależnie od początkowej proporcji modeli oraz sposobu powiązania testów. W realnej opiece prawdopodobieństwo wstępne nie jest dowolną liczbą z tabeli, a szacunek wymaga właściwych danych i kompetencji.
+
+### 10.6. ✍️ Praca własna
+
+Rozwiąż zadania przed przeczytaniem klucza. Każde ma charakter czysto szkoleniowy i dotyczy wyłącznie fikcyjnego stanu H.
+
+1. W grupie 100 kart H test X jest dodatni na 60 kartach. W grupie 100 kart bez H jest dodatni na 30 kartach. Oblicz LR+ oraz odsetek kart H w grupie wszystkich X+, przy równych początkowych liczebnościach. Zapisz, które prawdopodobieństwo warunkowe liczyłeś w każdym przypadku.
+2. Druga karta Y została utworzona przez skopiowanie dokładnego wyniku X dla każdego przypadku. Ile wyniesie odsetek H wśród kart X+ i Y+? Wyjaśnij, dlaczego nie wolno przemnożyć LR wynoszącego dwa samodzielnie przez dwa.
+3. Dwa testy w nowym modelu mają takie same marginesy jak X w zadaniu 1 i są warunkowo niezależne w każdej grupie. Oblicz, ile wyników wspólnie dodatnich oczekujemy w każdej grupie 100 kart, oraz odsetek H wśród wspólnie dodatnich. Porównaj to z zadaniem 2.
+4. W wydruku wyniku B+ znajduje się stwierdzenie „dwa dodatnie wyniki dowodzą, że przypadek H występuje z pewnością”. Brak informacji o tym, czego dotyczą testy i jaka jest ich zależność. Popraw zapis tak, aby jasno wskazywał zaobserwowany fakt i brakujące dane.
+5. Przygotuj na papierze tabelę źródeł z trzema fikcyjnymi wynikami: (i) pomiar czynnościowy, (ii) przepisanie wartości z tego pomiaru w notatce, (iii) wynik niezależnego pomiaru innej właściwości, bez znanych charakterystyk testu. Wskaż, które wpisy są oparte na tym samym pomiarze. Wyjaśnij, czy sama odrębność trzeciego pomiaru pozwala obliczyć nowy łączny LR.
+
+### 10.7. ✅ Odpowiedzi i uzasadnienie
+
+1. LR+ = (60/100)/(30/100) = 2. Wśród 90 kart X+ jest 60 H, czyli odsetek H wynosi 60/90 ≈ 66,7%. Pierwszy rachunek porównuje P(X+|H) i P(X+|bez H); drugi dotyczy P(H|X+) w danym modelu.
+2. Skopiowany wynik niczego nie dodaje. Grupa X+ i Y+ to te same 90 kart, zatem odsetek pozostaje około 66,7%. Łączny LR pozostaje dwa, bo drugi dodatni znak jest pewny przy pierwszym dodatnim znaku niezależnie od grupy stanu odniesienia.
+3. Dla H wspólnie dodatnich jest 0,6 × 0,6 × 100 = 36 kart. Dla grupy bez H jest 0,3 × 0,3 × 100 = 9 kart. Odsetek H wynosi 36/(36+9) = 80%. Łączny LR to 0,36/0,09 = 4. Wynik jest inny niż w zadaniu 2, ponieważ umowny model rzeczywiście narzuca niezależność warunkową.
+4. Przykład: „W dwóch pozycjach raportu podano wyniki dodatnie. Nie ustalono, czy obydwa dotyczą tego samego stanu docelowego ani czy są zależne, a także nie podano odpowiednich charakterystyk ani prawdopodobieństwa wstępnego. Nie można obliczyć łącznego wniosku probabilistycznego ani stwierdzić pewności występowania H”.
+5. Pierwszy i drugi wpis odnoszą się do jednego zdarzenia pomiarowego; notatka może zawierać dodatkowy komentarz, lecz sam przepisany pomiar nie jest nowym wynikiem. Trzeci wpis stanowi inną obserwację, ale jego odrębność nie dowodzi niezależności warunkowej ani nie zapewnia danych do obliczenia łącznego LR.
+
+**Rubryka formacyjna (10 punktów):** zadanie 1 – 2 pkt za obliczenia i rozróżnienie warunków; zadanie 2 – 2 pkt za identyfikację kopii i zachowanie wartości; zadanie 3 – 2 pkt za obliczenie liczebności i wyjaśnienie założenia; zadanie 4 – 2 pkt za rzetelny opis i wskazanie braków; zadanie 5 – 2 pkt za przypisanie źródeł i niewnioskowanie o niezależności jedynie na podstawie odrębności. Jeśli kursant mnoży LR bez sprawdzania modelu, ponownie rozwiązuje obie tabele z części 10.4. Jeżeli myli odsetek H wśród wyników dodatnich z czułością, wraca do części 10.3.
+
+### 10.8. 📌 Słownik
+
+- **Stan docelowy:** zdefiniowany stan, względem którego ocenia się wyniki badania.
+- **Prawdopodobieństwo przedtestowe:** opis prawdopodobieństwa stanu przed uwzględnieniem wyniku danej obserwacji.
+- **Prawdopodobieństwo potestowe:** prawdopodobieństwo po uwzględnieniu określonego wyniku lub wzorca wyników.
+- **Szansa (odds):** stosunek prawdopodobieństwa zdarzenia do prawdopodobieństwa jego niewystąpienia.
+- **LR:** iloraz częstości danego wyniku w grupie ze stanem docelowym i w grupie bez tego stanu.
+- **Niezależność warunkowa:** w tym modelu własność dwóch wyników rozpatrywana osobno w każdej grupie stanu odniesienia; sama odrębność metod jej nie zapewnia.
+- **Źródło danych:** konkretna obserwacja, dokument źródłowy, obraz lub zdarzenie pomiarowe, do którego odnosi się wpis.
+
+### 10.9. 🌍 Źródła i materiały uzupełniające
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Nie odtwarzano materiałów wideo. Publikacje kliniczne uzasadniają ogólne zasady kontekstu i jakości interpretacji; nie odtwarzamy z nich wartości progowych czy indywidualnych strategii postępowania.
+
+1. [ERS/ATS – Technical standard on interpretive strategies for routine lung function tests (2022)](https://publications.ersnet.org/content/erj/60/1/2101499/), angielski, oficjalny standard towarzystw. Rozróżnienie klasyfikacji pomiaru, fizjologii i szerszego kontekstu klinicznego.
+2. [AHRQ – Probability and the Diagnostic Pathway (2022)](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/probabilistic-thinking3.html), USA, angielski, materiał urzędowy o bezpieczeństwie diagnostycznym i roli prawdopodobieństwa.
+3. [AHA/ACC i współpracujące towarzystwa – Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults (2026)](https://www.jacc.org/doi/full/10.1016/j.jacc.2025.11.005), USA, angielski, aktualne wytyczne wielotowarzystwowe. Pokazują powiązanie różnych informacji z oceną wstępną; nie stosujemy ich algorytmów do fikcyjnego H.
+4. [A review of methods for the analysis of diagnostic tests performed in sequence (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11370044/), angielski, otwarta publikacja metodologiczna. Wyjaśnia znaczenie zależności warunkowej w sekwencjach badań.
+5. [The effect of conditional dependence on the evaluation of diagnostic tests (1985)](https://pubmed.ncbi.nlm.nih.gov/3830260/), angielski, praca metodologiczna. Ilustruje ryzyko niepoprawnego założenia niezależności; nie stanowi źródła współczesnych progów pulmonologicznych.
+6. [Pro EBP, Akademia Wychowania Fizycznego – likelihood ratio, wskaźnik wiarygodności](https://pro-ebp.awf-bp.edu.pl/glosariusz/likelihood-ratio-wskaznik-wiarygodnosci/), Polska, polski, glosariusz projektu edukacyjnego (data odczytu powyżej). Pomaga powiązać polską nazwę z angielskim skrótem LR.
+7. [Guangzhou Medical University – 诊断试验评价](https://ggwsxy.gzhmu.edu.cn/8sj.pdf#page=31), Chiny, chiński, slajdy dydaktyczne (data wydania niepotwierdzona). Przydatne do porównania nazewnictwa czułości i dodatniego LR.
+8. [Peking University – 常见诊断试验准确性研究中样本量估算类型分析](https://ir.pku.edu.cn/handle/20.500.11897/669724), Chiny, chiński, publikacja w repozytorium naukowym około 2023 r. Opis metodologii oceny dokładności diagnostycznej; nie przenosimy parametrów na rzeczywiste choroby.
+9. [Indiana University, Ruth Lilly Medical Library – EBM: Special Topics](https://medlibrary.iu.edu/classes-and-tutorials/tutorials-and-helpsheets/special-topics/ebm/index.html), USA, angielski, instytucjonalne materiały dydaktyczne i filmy o prawdopodobieństwie wstępnym, czułości, swoistości i LR. Data odczytu powyżej.
+10. [Likelihood Ratios and The Probability of Diagnosis (YouTube, około 2020 r.)](https://www.youtube.com/watch?v=LIDIw3ZAI2I), angielski, film dydaktyczny. Opisuje podstawy rozumowania bayesowskiego i zmianę prawdopodobieństwa po teście. To pomoc do samodzielnej nauki rachunku, nie źródło zlecania badań; filmu nie odtwarzano.
+
+**Zadanie medialne:** zestaw definicję LR w polskim glosariuszu i angielskim materiale bibliotecznym. Następnie zapisz, czy oglądany materiał odróżnia prawdopodobieństwo przedtestowe od wartości predykcyjnej. Jeśli prezentuje łączenie kilku wyników, ustal czy jawnie wskazuje założenia tego rachunku; nie dopisuj ich za autora. Nie wykorzystuj zasięgów publikacji jako miernika wiarygodności i nie kopiuj chronionych nagrań. Inne regiony pozostawiono do kolejnej lekcji, gdy potwierdzone zostaną materiały o adekwatnym zakresie.
+
+### 10.10. 💡 Podsumowanie praktyczne
+
+Porządkowanie wyników diagnostycznych wymaga przede wszystkim ustalenia, co zostało rzeczywiście zaobserwowane, skąd pochodzi informacja i czy drugi wynik wnosi nową wiedzę. Kopia dokumentu, druga ocena tego samego obrazu, powtórzenie pomiaru oraz inny rodzaj badania to odrębne sytuacje. Znajomość czułości i swoistości pojedynczych testów nie oznacza jeszcze znajomości ich wspólnego zachowania. Poprawne rachunki na kartach szkoleniowych pomagają zrozumieć ryzyko wielokrotnego liczenia tej samej informacji. W rzeczywistej opiece wnioskowanie wymaga wiarygodnych danych i oceny wykwalifikowanego zespołu. Nie uzupełniaj wątpliwości niezweryfikowanym szacunkiem, nie opóźniaj właściwego przekazania informacji w sytuacji ciężkiego pogorszenia i nie formułuj rozpoznania z ćwiczenia arytmetycznego.
+
