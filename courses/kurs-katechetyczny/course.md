@@ -5159,7 +5159,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 92.8. Pomoc psychologiczna
 - Plik: `92_08_pomoc_psychologiczna.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](92_08_pomoc_psychologiczna.md)
 
 #### 92.9. Poradnictwo rodzinne
 - Plik: `92_09_poradnictwo_rodzinne.md`
