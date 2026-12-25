@@ -438,8 +438,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (577 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.14. Godność ludzi innych narodowości i wyznań
-- Plik: `07_14_godnosc_ludzi_innych_narodowosci_i_wyznan.md`
-- Status: do opracowania
+- Plik: [07_14_godnosc_ludzi_innych_narodowosci_i_wyznan.md](07_14_godnosc_ludzi_innych_narodowosci_i_wyznan.md)
+- Status: opracowanie praktyczne do recenzji (577 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.15. Prawa człowieka w encyklice Pacem in terris Jana XXIII oraz w nauczaniu Jana Pawła II
 - Plik: `07_15_prawa_czlowieka_w_encyklice_pacem_in_terris_jana_xxiii_oraz_w_nauczaniu_jana_pawla_ii.md`
