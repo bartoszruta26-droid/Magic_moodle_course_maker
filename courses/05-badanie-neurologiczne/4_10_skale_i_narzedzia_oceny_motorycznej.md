@@ -565,6 +565,116 @@ Współczynnik korelacji wewnątrzklasowej (ICC) jest stosowany do oceny rzeteln
 
 Dla kategorii porządkowych, takich jak MRC lub MAS, można stosować współczynniki kappa, w tym ważoną kappę, która uwzględnia odległość między kategoriami. Należy podać sposób ważenia i liczbę kategorii. Zwykła zgodność procentowa nie uwzględnia zgodności przypadkowej.
 
+#### 10.3.1. 📋 Warsztat ważonej zgodności: zgodne kategorie, bliskie rozbieżności i marginesy tabeli
+
+**Cel:** rozwinąć krótkie wprowadzenie do współczynników zgodności poprzez praktyczny odczyt dwóch papierowych tabel. Uczestnik odróżnia zgodność dokładną od zgodności ważonej, potrafi wskazać znaczenie rozkładów brzegowych oraz wyjaśnić, dlaczego jeden współczynnik nie zastępuje pełnego opisu wyników oceniających. Rozumie, że brak pary nie jest odmienną oceną, a przypisanie kolejnych liczb kategoriom nie czyni z nich automatycznie skali ilorazowej.
+
+🛡️ **Zakres bezpieczeństwa:** wszystkie liczby odnoszą się do fikcyjnego katalogu bibliotek, a kategorie A, B i C opisują wyłącznie porządek oznaczeń papierowych formularzy. Nie są punktami MRC, MAS, MDS-UPDRS ani żadnej innej istniejącej skali motorycznej. Nie wykonujemy badań, nie pobudzamy, nie poruszamy ani nie obciążamy ciała uczestników. Nie reprodukujemy chronionych formularzy, nie nadajemy punktacji rzeczywistemu choremu i nie podejmujemy decyzji diagnostycznych lub terapeutycznych. Zmiana stanu neurologicznego w rzeczywistej sytuacji wymaga odpowiedniej fachowej oceny, a nagłe zagrożenie życia natychmiastowej pomocy.
+
+##### A. Po co nam pełna tabela zgodności?
+
+Kiedy dwie osoby opisują ten sam obiekt, mogą przypisać mu tę samą lub odmienną kategorię. W neurologii skale motoryczne pomagają porządkować obserwacje, ale wymagają znajomości konstruktu, warunków pomiaru, właściwej wersji i kwalifikacji oceniających. Wyliczenie miary zgodności dla dwóch zestawów ocen nie pozwala automatycznie stwierdzić, która z tych osób ma rację. Zgodność jest innym zagadnieniem od trafności względem niezależnego punktu odniesienia. Dwaj oceniający mogą zgodnie przypisać wszystkim obiektom tę samą niewłaściwą kategorię. W takim przypadku zgodność sama w sobie nie jest dowodem poprawności.
+
+Współczynnik kappa Cohena został zaproponowany jako sposób opisu zgodności pomiędzy klasyfikacjami z uwzględnieniem oczekiwanej zgodności przy ich rozkładach brzegowych. Ważona wersja, opisana przez Cohena w 1968 r., pozwala zróżnicować znaczenie rozbieżności. Jeśli kategorie są uporządkowane, badacz może ustalić, jakie wagi przypisze ich zgodności i rozbieżnościom. Wybór ten powinien wynikać z określonego pytania i właściwości narzędzia, a nie z poszukiwania największego współczynnika po obejrzeniu wyników.
+
+W tym zadaniu zapisujemy kategorie A, B, C. Są to kolejno pierwszy, drugi i trzeci rodzaj etykiety, przypisywane do książek przez dwóch fikcyjnych bibliotekarzy X i Y. Ustalamy umowną regułę, że identyczna kategoria ma wagę zgodności 1, sąsiednia wagę 0,5, a dwie skrajne 0. To autorska konwencja zadania. Nie jest regułą oceny ruchu, nie przypisuje stopniom klinicznym konkretnej odległości biologicznej i nie uprawnia do zmieniania istniejących skal.
+
+##### B. Pierwszy przykład rozwiązany
+
+Dziesięć książek K1–K10 sklasyfikowano niezależnie przez X i Y. Każdy wiersz odpowiada kategorii przypisanej przez X, a kolumna kategorii według Y. Wartości wewnętrzne to liczby tych samych książek sklasyfikowanych w określony sposób.
+
+| X wobec Y | A | B | C | Razem X |
+|---|---:|---:|---:|---:|
+| A | 2 | 1 | 0 | 3 |
+| B | 1 | 2 | 1 | 4 |
+| C | 0 | 1 | 2 | 3 |
+| Razem Y | 3 | 4 | 3 | 10 |
+
+Na przekątnej znajduje się sześć książek z identycznym przypisaniem, więc zgodność dokładna wynosi 6/10, czyli 60 procent. Pozostałe cztery książki mają wyłącznie rozbieżności sąsiednie. Przy wybranej konwencji wag obserwowana zgodność ważona wynosi (6×1 + 4×0,5)/10 = 0,8. Nie oznacza to, że 80 procent książek otrzymało tę samą kategorię. Oznacza, że w umownej skali ważonego podobieństwa średnia waga przypisana parom wynosi 0,8.
+
+Kolejny krok uwzględnia zgodność oczekiwaną z rozkładów brzegowych. W wierszach i kolumnach udziały wynoszą 0,3 dla A, 0,4 dla B i 0,3 dla C. W modelu oczekiwanym dla niezależnych przypisań o tych rozkładach brzegowych udział pary A/A wynosi 0,3×0,3, czyli 0,09. Tak samo C/C, a dla B/B jest to 0,4×0,4, czyli 0,16. Oczekiwana zgodność dokładna wynosi 0,34. Nie oznacza to, że 34 procent rzeczywistych decyzji zapadło „przypadkiem”; jest to wartość odniesienia wynikająca z matematycznej konstrukcji współczynnika.
+
+Nieważona kappa obliczona w tym przykładzie wynosi (0,60−0,34)/(1−0,34), około 0,394. Dla zgodności ważonej stosujemy tę samą regułę wag również do tabeli oczekiwanej. Łączny oczekiwany udział par sąsiednich wynosi 0,48, par skrajnych 0,18, a dokładnych 0,34. Oczekiwana zgodność ważona wynosi więc 0,34 + 0,5×0,48 = 0,58. Ważona kappa to (0,80−0,58)/(1−0,58), około 0,524.
+
+Każdy z czterech wyników odpowiada na nieco inne pytanie. Surowa zgodność mówi, jaki ułamek obiektów otrzymał identyczne oznaczenie; zgodność ważona uwzględnia własną konwencję bliskości; obie kappy zestawiają zgodność z odpowiednimi oczekiwanymi wartościami rozkładów brzegowych. Żaden wynik nie jest oceną neurologiczną ani samodzielnym dowodem trafności.
+
+##### C. Drugi przykład: ta sama zgodność dokładna, inne rozbieżności i marginesy
+
+| X wobec Y | A | B | C | Razem X |
+|---|---:|---:|---:|---:|
+| A | 2 | 0 | 2 | 4 |
+| B | 0 | 2 | 0 | 2 |
+| C | 2 | 0 | 2 | 4 |
+| Razem Y | 4 | 2 | 4 | 10 |
+
+Tu także sześć książek ma identyczną kategorię, czyli zgodność dokładna wynosi 60 procent. Jednak cztery pozostałe przypisania różnią się o dwie kategorie, a w wybranej konwencji ich waga to 0. Obserwowana zgodność ważona wynosi 0,6. Udziały kategorii są inne niż w pierwszej tabeli: 0,4, 0,2, 0,4. Oczekiwana zgodność dokładna to 0,16+0,04+0,16 = 0,36; odpowiednia nieważona kappa wynosi (0,60−0,36)/(1−0,36) = 0,375.
+
+Oczekiwane prawdopodobieństwo par sąsiednich wynosi 0,32, a skrajnych 0,32. Zgodność oczekiwana z wagami wynosi 0,36+0,5×0,32 = 0,52. Ważona kappa to (0,60−0,52)/(1−0,52), około 0,167. W porównaniu z pierwszą tabelą zmienił się typ rozbieżności, a także rozkłady używania kategorii. Dlatego nie wolno wyjaśniać całej różnicy współczynników tylko jedną z tych cech. Pełne tabele pozwalają dostrzec, że w drugim przypadku nie ma rozbieżności sąsiednich, a w pierwszym nie ma rozbieżności skrajnych.
+
+Równie ważny jest znak rozbieżności. W tabeli drugiej X przypisuje A, gdy Y przypisuje C, dwukrotnie, a odwrotną konfigurację również dwukrotnie. Sama średnia różnica numerów przypisanych kategoriom mogłaby w takim przypadku wynosić zero. Nie wynika z niej zgodność każdej pary. Zliczenie konkretnych komórek ujawnia rozbieżności z obu stron. W warunkach klinicznych znaczenie i sposób interpretacji każdej rozbieżności zależą od narzędzia, udokumentowanych warunków i oceny specjalistycznej.
+
+##### D. Gdy oczekiwana zgodność wynosi jeden albo brakuje pary
+
+Jeżeli X i Y wszystkim pięciu kartom przypiszą A, zgodność dokładna wyniesie 100 procent. Jednak udziały A w obu rozkładach są równe jeden, więc oczekiwana zgodność wynosi również jeden. Mianownik kapp zarówno nieważonej, jak i ważonej według naszej konwencji jest zerowy. Współczynnika nie można wyznaczyć. Nie należy podstawiać zera ani jedynki, tylko opisać pełną tabelę i brak zmienności kategorii. W dużym raporcie sama wysoka zgodność surowa może zasłonić fakt, że prawie wszystkie obiekty należą do jednego pola.
+
+Inny problem występuje, jeśli Y nie ocenił K8, ale X nadał mu kategorię B. Nie mamy pary. Nie wpisujemy automatycznie A jako zastępstwa brakującego wyniku. Nie uznajemy też nieobserwowanego Y za rozbieżność X i Y. Przy analizie dostępnych par trzeba podać ich liczbę i sprawdzić, czy brakujące rekordy mogą ograniczać wniosek. Jeżeli w kolejnej wersji otrzymamy wiarygodny wpis dla K8, aktualizacja może zmienić licznik, mianownik oraz marginesy tabeli. Nie jest to dowód, że w rzeczywistym procesie obserwacja danego obiektu zmieniła się.
+
+~~~mermaid
+flowchart TD
+ A["Ustal kategorie, obiekty i konwencję wag"] --> B["Sprawdź tożsamość obu ocen każdego obiektu"]
+ B --> C{"Czy obie oceny są dostępne?"}
+ C -->|Nie| D["Oznacz brak pary"]
+ C -->|Tak| E["Zbuduj tabelę i marginesy"]
+ E --> F["Policz zgodność dokładną i ważoną"]
+ F --> G["Sprawdź oczekiwaną zgodność"]
+ G --> H{"Czy mianownik jest dodatni?"}
+ H -->|Nie| I["Współczynnik nieokreślony"]
+ H -->|Tak| J["Podaj kappę i zastosowane wagi"]
+ D --> K["Zapisz zakres, nie oceniaj klinicznie"]
+ I --> K
+ J --> K
+~~~
+
+Alternatywa tekstowa: wybieramy kategorie i wagi, sprawdzamy tożsamość oraz kompletność par, budujemy tabelę i marginesy. Obliczamy zgodność dokładną i ważoną oraz odpowiednią wartość oczekiwaną. Jeżeli mianownik jest zerowy, odnotowujemy brak możliwości wyznaczenia współczynnika. Zawsze zachowujemy zakres i ograniczenia, bez wniosków klinicznych.
+
+##### E. ✍️ Pracownia indywidualna
+
+1. W zestawie U jest osiem kompletnych par: cztery zgodne dokładnie, dwie sąsiednie i dwie skrajne. Oblicz zgodność dokładną i ważoną przy szkolnych wagach. Czy wartość ważona jest liczbą dokładnie zgodnych obiektów?
+2. Marginesy umownej tabeli V po obu stronach są równe: A=0,5, B=0,3, C=0,2. Oblicz oczekiwaną zgodność dokładną oraz ważoną przy wagach 1, 0,5, 0. Dla obserwowanych wartości 0,7 i 0,8 wylicz odpowiednie kappy.
+3. Dwa katalogi mają równe zgodności dokładne, ale jeden ma rozbieżności sąsiednie, drugi skrajne. Czy wniesienie do tabeli wag może je rozróżnić? Jakie dwie dodatkowe informacje należy podać obok kapp ważonych?
+4. Oceniający X ma wpisy A dla czterech kart. Y ma A dla trzech tych samych kart i brak wpisu dla czwartej. Wyznacz liczbę pełnych par i zgodność dokładną w tych parach. Dlaczego kappa jest w tym przykładzie nieokreślona? Jak opisać brakujący wpis bez przypisywania przyczyny?
+
+##### F. ✅ Klucz i rubryka formacyjna
+
+1. Dokładna 4/8 = 0,5; ważona (4+1)/8 = 0,625. Wartość ważona uwzględnia dwa sąsiednie przypisania i nie oznacza 62,5 procent dokładnie zgodnych książek.
+2. Oczekiwana dokładna to 0,25+0,09+0,04=0,38. Oczekiwane pary sąsiednie: 2×0,5×0,3+2×0,3×0,2=0,42. Oczekiwana ważona: 0,38+0,5×0,42=0,59. Kappa nieważona: (0,7−0,38)/0,62≈0,516. Ważona: (0,8−0,59)/0,41≈0,512.
+3. Tak, wagi mogą odróżnić typy rozbieżności, ale ich interpretacja zależy także od rozkładów brzegowych. Podajemy schemat wag i tabelę liczebności, w tym marginesy, a także liczbę porównywanych par i statusy braków. Nie oczekujemy wyznaczania uniwersalnej granicy „dobrego” współczynnika.
+4. Trzy pełne pary i zgodność dokładna 3/3=1. Oczekiwana zgodność również 1, więc mianownik wynosi zero. Czwarta karta: brak oceny Y. Nie wpisujemy automatycznie A i nie nazywamy tego rozbieżnością.
+
+| Kryterium | Punkty |
+|---|---:|
+| Zgodność dokładna i ważona U | 0–2 |
+| Oczekiwana zgodność V | 0–2 |
+| Dwie poprawne kappy | 0–2 |
+| Interpretacja wag i rozkładów | 0–2 |
+| Brak pary i mianownik zerowy | 0–2 |
+| Granice modelu i bezpieczeństwo | 0–2 |
+
+Maksymalnie 12 pkt. Błędy bezpieczeństwa wymagają poprawy niezależnie od punktacji; nie wyznaczamy progu klinicznego na podstawie tych kart. Rubryka służy ćwiczeniu formacyjnemu, nie potwierdza uprawnień do badania neurologicznego.
+
+##### G. 🌍 Źródła i słownik
+
+- Cohen J., [Weighted kappa: nominal scale agreement with provision for scaled disagreement or partial credit](https://pubmed.ncbi.nlm.nih.gov/19673146/), 1968, USA, angielski: oryginalna praca metodologiczna.
+- [Summary measures of agreement and association between many raters’ ordinal classifications](https://pmc.ncbi.nlm.nih.gov/articles/PMC5687310/), 2017, angielski: porównanie konwencji wag i interpretacji.
+- [Analysis of the Weighted Kappa and Its Maximum with Markov Moves](https://link.springer.com/article/10.1007/s11336-022-09844-y), 2022, angielski: praca metodologiczna dotycząca miar zgodności.
+- NIH/NINDS, [Statistics Lecture Series: Reliability Analysis](https://videocast.nih.gov/watch/a61cfa56-2eb3-11f1-82c0-124f0a52e769), USA, angielski, 2026: wykład metodyczny o rzetelności i kappa; sprawdzono opis, nie odtwarzano nagrania.
+- AMARI, [Diagnostic Validation – webinar recordings](https://amari-africa.org/diagnostic-validation), Afryka, angielski: edukacyjne nagrania o zgodności i trafności wraz z odsyłaczami YouTube; sprawdzono opis, nie odtwarzano nagrań.
+- COSMIN, [Measurement instruments](https://www.cosmin.nl/), Niderlandy, angielski: metodologia oceny właściwości pomiarowych i zasoby edukacyjne.
+
+**Margines tabeli:** suma kategorii według jednego oceniającego. **Zgodność dokładna:** proporcja identycznych przypisań. **Zgodność ważona:** średnia przypisanych wag zgodności. **Kappa:** opis zgodności odniesionej do oczekiwanej zgodności przy rozkładach brzegowych. **Brak pary:** sytuacja, gdy nie można zestawić obu ocen tej samej jednostki.
+
+Dostęp 25.12.2026. Wideo nie jest reprodukowane, nie potwierdzono licencji i nie zastępuje recenzowanej metodologii. Nie dodano przypadkowych materiałów z pozostałych regionów. Wszystkie dane, wagi i przykłady są autorskimi modelami papierowymi. Przed wykorzystaniem rozdziału niezbędna pozostaje niezależna recenzja neurologiczna, statystyczna i dydaktyczna.
+
 ### 10.4. Standardowy błąd pomiaru (SEM)
 
 SEM opisuje typowy błąd pojedynczego wyniku w jednostkach oryginalnej skali. W klasycznym modelu teorii testów można oszacować go jako:
