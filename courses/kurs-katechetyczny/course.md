@@ -1182,7 +1182,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.7. Wzajemna komplementarność trzech tradycji
 - Plik: `19_07_wzajemna_komplementarnosc_trzech_tradycji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_07_wzajemna_komplementarnosc_trzech_tradycji.md)
 
 #### 19.8. Liturgia rodzinna i symboliczne praktyki wspólnotowe
 - Plik: `19_08_liturgia_rodzinna_i_symboliczne_praktyki_wspolnotowe.md`
