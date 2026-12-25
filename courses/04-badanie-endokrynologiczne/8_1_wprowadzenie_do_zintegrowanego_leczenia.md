@@ -69,8 +69,59 @@ W rozmowie ujawniają się czasem trzy różne braki: czego osoba **nie pamięta
 
 Wybierz kartę E, F, G lub H. Uzupełnij cztery pola: fakt udokumentowany, informacja z relacji, nierozstrzygnięte pytanie i dowód, po którym da się zamknąć wpis. Jeżeli nie ma podstawy do przypisania odpowiedzialności, zapisz, kogo należy o nią zapytać. Nie wpisuj miernika klinicznego bez planu zespołu. Wszystkie dane w [karcie przeglądu CSV](materialy/8_1_karta_przegladu.csv) są syntetyczne. Alternatywa tekstowa: E to konflikt relacji i dat, F to niepotwierdzona nazwa preparatu, G to spadek liczby dojazdów przy odroczonej kontroli, a H to wpis mówiący o wznowieniu kontaktu bez potwierdzenia po stronie odbiorcy.
 
+## 8.1.7. Warsztat wspólnego podejmowania decyzji: porównywalne informacje o korzyściach i ryzyku
+
+**Założenia:** wszystkie liczby są sztucznymi danymi do nauki komunikacji, nie wynikami badań nad żadnym lekiem, zabiegiem lub chorobą endokrynologiczną. Uczestnik nie wylicza ryzyka pacjenta na podstawie tych kart i nie dokonuje wyboru terapii. Celem jest odczytanie informacji dostarczonej przez właściwy zespół kliniczny oraz rozpoznanie, czy można ją uczciwie porównać.
+
+### 8.1.7.1. Pięć warunków porównania
+
+NICE NG197 (§1.4) zaleca konkretne, zrozumiałe liczby, w szczególności częstości naturalne, wspólny mianownik oraz określony okres obserwacji. Pomoc decyzyjna powinna umożliwiać rozpatrzenie korzyści i szkód bez jednostronnego przedstawiania danych. Standardy NICE dla pomocy decyzyjnych [4] doprecyzowują wymóg prezentowania ryzyka bezwzględnego i porównywalnych formatów. Zanim uczestnik przekaże liczbę, sprawdza:
+
+1. **Zdarzenie:** czy oba wyniki opisują to samo, np. określony objaw, a nie w jednym wypadku objaw, w drugim wynik laboratoryjny?
+2. **Populację:** czy porównywane grupy są właściwie opisane i czy dane mają związek z sytuacją osoby?
+3. **Okres:** czy dotyczą tego samego czasu? Nie przeliczaj wyniku rocznego na miesięczny przez proste dzielenie, jeżeli przebieg ryzyka jest nieznany.
+4. **Mianownik:** przedstaw wyniki w tym samym formacie, np. na 100 osób.
+5. **Niepewność:** jeśli raport nie umożliwia porównania, odnotuj, czego brakuje. Wartość z badania nie jest automatycznie spersonalizowanym prawdopodobieństwem.
+
+### 8.1.7.2. Stacja obliczeniowa (20 minut)
+
+Fikcyjna karta zespołu zawiera dane A i B dla identycznego zdefiniowanego zdarzenia w hipotetycznych porównywalnych grupach w ciągu 12 miesięcy. Dla A zdarzenie wystąpiło u 20 z 200 osób, dla B u 12 z 200.
+
+| Wielkość | A | B | Poprawny wniosek dydaktyczny |
+|---|---:|---:|---|
+| Liczba zdarzeń | 20 | 12 | 8 mniej w grupie B przy tym samym liczebnie mianowniku |
+| Częstość na 100 osób | 10 | 6 | 4 mniej na 100 |
+| Odsetek bez zdarzenia | 90% | 94% | Obie strony opisu, nie wyłącznie korzystna |
+| Różnica bezwzględna B − A | — | −4 p.p. | Nie „4% mniej” bez doprecyzowania jednostki |
+| Względna różnica względem A | — | −40% | 4/10 = 0,4; nie zastępuje różnicy bezwzględnej |
+
+Jeśli podano tylko „40% mniej”, trzeba poprosić o wyjściową częstość. W przypadku innego sztucznego przykładu: spadek z 2 do 1 na 1000 oznacza 50% względnie, lecz tylko 1 zdarzenie mniej na 1000 osób. Te przykłady nie dowodzą przewagi konkretnego postępowania. Do oceny klinicznej potrzebne są m.in. projekt badania, precyzja, charakter zdarzenia, bezpieczeństwo i preferencje osoby.
+
+### 8.1.7.3. Stacja odczytu rozbieżności (20 minut)
+
+| Karta | Dane wejściowe | Klucz odpowiedzi |
+|---|---|---|
+| R1 | Zdarzenie X: 15/150 wobec 6/100 w tym samym okresie i porównywalnych grupach | 10/100 wobec 6/100; różnica −4 p.p. |
+| R2 | 4/100 w trzy miesiące wobec 9/100 w rok | Brak wspólnego okresu; nie orzekaj, która opcja wiąże się z mniejszym ryzykiem. |
+| R3 | 30/100 oznacza poprawę laboratoryjną, 50/100 deklaruje poprawę funkcjonowania | Inne zdarzenia; nie porównuj bezpośrednio obu wartości. |
+| R4 | W jednej grupie ryzyko nieznane, w drugiej 5/100 | Nieznane nie oznacza zera. Poproś o uzupełnienie źródła. |
+| R5 | Zdarzenie niepożądane: 3/100 wobec 8/100, korzyść opisana w osobnym raporcie | Różnica 5 p.p. dotyczy szkody, nie zastępuje pełnego bilansu korzyści i ryzyka. |
+| R6 | W dokumencie zapisano wyłącznie „rzadko” | Poproś o definicję, liczbowy mianownik i okres, jeśli dane są dostępne. Nie wymyślaj wartości. |
+
+### 8.1.7.4. Stacja teach-back i zapis decyzji (25 minut)
+
+Jedna osoba opisuje syntetyczny przykład A–B, druga w fikcyjnej roli uczestnika rozmowy odtwarza znaczenie liczb. W razie pomyłki prowadzący zmienia sposób wyjaśnienia, nie ocenia inteligencji osoby. Metoda teach-back według AHRQ [5] służy sprawdzeniu jakości komunikacji.
+
+Przykładowe pytanie: „Jak rozumiesz różnicę między 10 a 6 zdarzeniami na 100 osób w ciągu roku? Czego nadal nie wiemy o zastosowaniu tych danych do twojej sytuacji?”. W notatce zapisz osobno: źródło danych, interpretowane zdarzenie, horyzont czasowy, pytania osoby, brakujące informacje oraz kto z właściwego zespołu ma wyjaśnić pozostałe wątpliwości. Nie zapisuj „pacjent zaakceptował terapię”, jeżeli jedynie zrozumiał liczby. Nie ustalaj terminu kontroli klinicznej bez uzgodnienia z zespołem.
+
+### 8.1.7.5. Ocena i błędy krytyczne
+
+Przyznaj 0–2 punkty za poprawne mianowniki, okres, różnicę bezwzględną, określenie zdarzenia, właściwe wskazanie niepewności i komunikację teach-back (maks. 12). Zaliczenie 10/12. Błędy krytyczne: przedstawianie danych fikcyjnych jako danych klinicznych, wyliczenie indywidualnego ryzyka bez podstawy, zalecenie samodzielnej zmiany leczenia lub pominięcie nieporównywalnych okresów. Błąd krytyczny wymaga ponownego ćwiczenia. Materiał pozostaje do niezależnej recenzji klinicznej i testu importu Moodle.
+
 ## Piśmiennictwo (Vancouver)
 
 1. National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NG56 [Internet; cyt. 4 gru 2026]. [Zalecenia dotyczące obciążenia i planu](https://www.nice.org.uk/guidance/ng56/chapter/recommendations).
 2. National Institute for Health and Care Excellence. Shared decision making. NG197 [Internet; cyt. 4 gru 2026]. [Omówienie opcji, sprawdzenie zrozumienia i przegląd planu](https://www.nice.org.uk/guidance/NG197/chapter/recommendations).
 3. National Institute for Health and Care Excellence. Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes. NG5 [Internet; cyt. 4 gru 2026]. [Uzgodnienie wykazu i przegląd leków, §§1.3–1.4](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations).
+4. National Institute for Health and Care Excellence. Standards framework for shared-decision-making support tools: Content and process standards for patient decision aids [Internet; cyt. 25 gru 2026]. [Prezentacja porównywalnych danych](https://www.nice.org.uk/corporate/ecd8/chapter/content-and-process-standards-for-patient-decision-aids).
+5. Agency for Healthcare Research and Quality. The SHARE Approach: Using the Teach-Back Technique [Internet; cyt. 25 gru 2026]. [Przewodnik](https://www.ahrq.gov/sites/default/files/wysiwyg/sdm/share-approach/share-teachback-guide.pdf).
