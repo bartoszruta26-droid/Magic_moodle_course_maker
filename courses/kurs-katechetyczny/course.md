@@ -754,8 +754,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 12.7. Dobroczynność i zorganizowana pomoc społeczna
-- Plik: `12_07_dobroczynnosc_i_zorganizowana_pomoc_spoleczna.md`
-- Status: do opracowania
+- Plik: [12_07_dobroczynnosc_i_zorganizowana_pomoc_spoleczna.md](12_07_dobroczynnosc_i_zorganizowana_pomoc_spoleczna.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 12.8. Wolontariat, filantropia i działalność misyjna
 - Plik: `12_08_wolontariat_filantropia_i_dzialalnosc_misyjna.md`
