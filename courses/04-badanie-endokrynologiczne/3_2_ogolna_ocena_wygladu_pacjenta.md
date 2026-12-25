@@ -1168,3 +1168,153 @@ Najważniejsze zasady:
 5. W scenariuszach klinicznych należy wymagać odróżnienia obserwacji od rozpoznania.
 6. Prowadzący powinien aktualizować progi i procedury zgodnie z bieżącymi zaleceniami, zakresem kompetencji i lokalnymi standardami.
 7. Materiał nie zastępuje szkolenia praktycznego, nadzoru klinicznego ani konsultacji lekarskiej.
+
+
+## 28. 📏 Pracownia porównywania antropometrii: ten sam wskaźnik nie oznacza tych samych wymiarów
+
+**Czas pracy: 50–70 minut.** Uzupełnienie punktów 6.5–6.8 i 17 dotyczących obwodów talii, bioder, stosunku obwodu do wzrostu oraz sposobu zapisu wyników. Pracownia jest przeznaczona do nauki odczytywania i porównywania dokumentacji, nie do oceniania wyglądu, masy ciała ani zdrowia uczestników. Pracujemy na figurach geometrycznych i fikcyjnych liczbach. Nie mierzymy ciała innej osoby, nie wykonujemy zdjęć ciała, nie wymagamy rozbierania się, nie stosujemy jakiejkolwiek diety, aktywności czy terapii. Wszystkie liczby z kart są wymyślone i służą wyłącznie ilustracji rachunku. Nie stanowią progów ani rozpoznania chorób.
+
+### 28.1. 🎯 Cele kształcenia
+
+Po wykonaniu zajęć uczestnik powinien potrafić:
+
+- wyjaśnić, dlaczego obwód mierzony na różnych wysokościach jednego tułowia może dawać różne wyniki bez zmiany jego budowy;
+- rozróżnić pomiar obwodu talii, obwodu bioder, wskaźnik WHR oraz wskaźnik WHtR;
+- obliczyć oba ilorazy na gotowych danych, zachowując spójne jednostki i odrębne wartości licznika i mianownika;
+- pokazać, że identyczna wartość WHR może odpowiadać różnym obwodom, a zmiana ilorazu może być skutkiem zmiany jednego lub obu składników;
+- sporządzić neutralną notatkę, która odróżnia pomiary porównywalne od odmiennych protokołów, niepełnych danych i odmiennego zaokrąglenia;
+- wskazać, czego nie można wnioskować o składzie ciała, stanie zdrowia i rozpoznaniu choroby na podstawie samych wymiarów lub wyglądu osoby.
+
+### 28.2. 📚 Fundament teoretyczny: wymiar ciała, protokół i interpretacja
+
+W ogólnym badaniu endokrynologicznym pomiary antropometryczne mogą pomagać w opisie budowy ciała i zmian obserwowanych w czasie. Obwód talii oraz stosunki obwodów mają zastosowania w ocenie ryzyka zdrowotnego, ale nie są bezpośrednimi pomiarami składu tkankowego ani samodzielnymi testami pozwalającymi rozpoznać określone zaburzenie hormonalne. W raporcie WHO [1] i stanowisku IAS/ICCR [3] podkreślono znaczenie metod pomiarowych i uwzględniania kontekstu. NICE [2] omawia stosunek obwodu talii do wzrostu jako praktyczną informację uzupełniającą inne wymiary w odpowiednio określonej grupie. Zajęcia nie polegają na przypisywaniu uczestnikom kategorii ryzyka.
+
+W praktyce termin „obwód talii” zawsze powinien mieć określone znaczenie operacyjne. Jeżeli dwie pracownie używają innych punktów orientacyjnych, ich wyniki liczbowe mogą się różnić. W piśmiennictwie opisuje się m.in. protokoły oparte na położeniu względem żeber i grzebienia biodrowego oraz inne miejsca pomiarowe [1,3,4]. Żadne ogólne określenie „pomiar talii” nie gwarantuje, że dane z różnych dokumentów mają tę samą definicję. Nie przedstawiamy jednej metody jako uniwersalnej dla wszystkich zastosowań. W tej lekcji pracujemy jedynie z gotowymi kartami oznaczonymi protokołem A lub B.
+
+Zależność od miejsca pomiaru można wyjaśnić przez prostą geometrię. Wyobraź sobie stos krążków o różnych średnicach. Obwód położony na wysokości jednego krążka może być inny niż obwód krążka sąsiedniego. Nie potrzeba żadnej zmiany rozmiarów krążków, aby otrzymać różne wyniki. Podobnie w dokumentacji antropometrycznej obecność dwóch różnych liczb może mieć związek z odmiennym położeniem płaszczyzny pomiaru. Nie da się jednak z samej różnicy ustalić, czy zmieniła się metoda, czy wymiar ciała, ani czy obie przyczyny wystąpiły równocześnie.
+
+Badania porównujące lokalizacje pomiaru obwodu talii dokumentowały różnice między miejscami pomiarowymi [4]. To uzasadnia zachowywanie tej informacji w kolejnych zapisach. Nie oznacza, że pomiar przeprowadzony w jednym z opisanych miejsc jest z założenia prawdziwy, a w innym nieprawdziwy. Ważne jest, do jakiej wielkości odnosi się pomiar, czy użyta metoda jest odpowiednia do celu i jakiej metody wymaga interpretacja.
+
+| Wielkość | Definicja w pracowni | Ograniczenie interpretacji |
+| --- | --- | --- |
+| T | Obwód talii w cm zgodnie z opisanym protokołem | Zależy od miejsca i warunków pomiaru. |
+| B | Obwód bioder w cm zgodnie z opisanym protokołem | Wyraża obwód, nie masę określonej tkanki. |
+| W | Wzrost w cm zgodnie z właściwą metodą | Różnica pomiarów może wymagać sprawdzenia warunków, nie tylko odczytania liczby. |
+| WHR | T/B | Nie mówi, jakie były bezwzględne wartości T i B, jeżeli podano tylko iloraz. |
+| WHtR | T/W | Nie pozwala odtworzyć samodzielnie obwodu talii przy nieznanym wzroście. |
+
+Jeżeli wskaźnik wzrósł, przyczyną matematyczną może być wzrost licznika, spadek mianownika albo równoczesna zmiana obu. Jeżeli wskaźnik się nie zmienił, obydwa składniki mogły zmienić się proporcjonalnie. To podstawowa właściwość ilorazów, niezależna od interpretacji fizjologicznej. WHR i WHtR różnią się mianownikiem. Nie należy traktować ich zamiennie, nawet jeśli w jakimś przypadku oba mają przypadkowo podobną wartość liczbową.
+
+### 28.3. 🔬 Pracownia geometryczna: ten sam model, odmienne miejsce
+
+Narysuj schematyczny przedmiot złożony z pięciu poziomów. Nie jest to rysunek ludzkiej sylwetki. Możesz wykorzystać pięć prostych prostokątów o różnej szerokości i podpisać je literami L1–L5. Obok każdego wpisz umowny obwód kartonowego modelu w jednostkach szkoleniowych JG. Wszystkie odczyty podano z góry; nie mierzymy ciała uczestników.
+
+| Poziom | Umowny obwód modelu |
+| --- | ---: |
+| L1 | 75 JG |
+| L2 | 82 JG |
+| L3 | 88 JG |
+| L4 | 92 JG |
+| L5 | 100 JG |
+
+Protokół A przewiduje w modelu zapis poziomu L2. Protokół B przewiduje zapis poziomu L4. Osoba X stosuje A i wpisuje 82 JG. Osoba Y stosuje B i wpisuje 92 JG. Różnica wynosi 10 JG, mimo że obie osoby odnoszą się do tego samego geometrycznego przedmiotu. Ani X, ani Y nie musi być w błędzie, jeśli dokumentują różne poziomy zgodnie z własnym protokołem. Błąd powstaje, jeżeli dokumentacja usuwa informację o poziomie i przedstawia różnicę jako zmianę w czasie.
+
+Następnie prowadzący podaje kartę Z z liczbą 86 JG, ale nie wiadomo, którego poziomu dotyczy i czy model był taki sam. Czy można założyć, że Z jest pomiarem L2 albo L4 z błędem? Nie. Brakuje danych o miejscu i przedmiocie pomiaru. Uczestnik powinien zapisać „nie ustalono poziomu” zamiast próbować przypisać go według podobieństwa wyniku.
+
+W rzeczywistych dokumentach należy odpowiednio zachować informacje wymagane w danym protokole, w tym warunki wykonania i ograniczenia. Ocena antropometryczna musi uwzględniać podmiotowość osoby i jej preferencje. Jeżeli nie wyraziła zgody albo pomiar jest niedostępny, zapisujemy zgodnie z faktami „pomiar nieuzyskany”, bez przypisywania zerowego obwodu, bez wymuszania czynności i bez wnioskowania o stanie zdrowia na podstawie odmowy.
+
+### 28.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący daje uczestnikowi sześć fikcyjnych kart z gotowymi wymiarami. Wszystkie wartości wyrażono w cm; chodzi o arytmetykę, nie o kliniczną klasyfikację. Wartości podane na kartach nie są rzeczywistymi danymi pacjentów.
+
+| Karta | Talia T | Biodra B | Wzrost W | Protokół talii | WHR | WHtR |
+| --- | ---: | ---: | ---: | --- | ---: | ---: |
+| A | 80 | 100 | 160 | A | 0,80 | 0,50 |
+| B | 88 | 110 | 176 | A | 0,80 | 0,50 |
+| C | 80 | 96 | 160 | A | 0,8333… | 0,50 |
+| D | 84 | 100 | 160 | A | 0,84 | 0,525 |
+| E | 84 | 105 | 160 | A | 0,80 | 0,525 |
+| F | 84 | 100 | 160 | B | 0,84 | 0,525 |
+
+**Karty A i B:** W A stosunek T/B wynosi 80/100 = 0,80, natomiast w B 88/110 = 0,80. T/W również ma w obu wartość 0,50. Wymiary różnią się, ale zostały proporcjonalnie zwiększone: T, B i W w B są po 1,1 razy większe niż w A. Nie wynika z tego, że obie figury mają takie same wymiary, kształt czy skład tkankowy. To dowód, że iloraz nie odtwarza informacji o wszystkich swoich składnikach.
+
+**Karty A i C:** licznik obu ilorazów pozostaje równy 80 cm. W C zmienia się wyłącznie mianownik WHR, czyli obwód bioder. Iloraz wzrasta z 0,80 do około 0,833. WHtR pozostaje niezmieniony. Gdy kursant zapisze „wzrost WHR dowodzi zwiększenia obwodu talii”, w tym modelu poda nieprawdę. Talia została podana jako ta sama. Matematyczna przyczyna wzrostu WHR jest tu inna: zmniejszyła się liczba w mianowniku.
+
+**Karty A i E:** obwód talii wynosi 84 zamiast 80, obwód bioder 105 zamiast 100. WHR pozostaje 0,80, ponieważ oba składniki zwiększyły się proporcjonalnie o 5%. WHtR zmienia się z 0,50 na 0,525, gdyż wzrost w modelu pozostaje taki sam. Na podstawie WHR nie można powiedzieć, że wymiary obwodowe pozostały stałe, ani przypisać tej zmianie określonego zdarzenia fizjologicznego.
+
+**Karty D i F:** wszystkie liczby są takie same, ale w dokumentacji wskazano różny protokół talii. Zapisujemy zgodność wartości liczbowej, a nie potwierdzoną zgodność samej wielkości mierzonej. Odwrotna sytuacja jest również możliwa: przy nieporównywalnym protokole różna liczba może wynikać z położenia płaszczyzny. Nie wolno dowolnie korygować wyników, jeżeli nie znamy rzeczywistej relacji metod dla ocenianego przypadku.
+
+```mermaid
+flowchart TD
+A["Dwie karty antropometryczne"] --> B["Sprawdź pochodzenie, datę i protokół"]
+B --> C{"Czy miejsce i warunki są porównywalne?"}
+C -->|Nie lub brak danych| D["Oznacz ograniczenie; nie przypisuj zmiany biologicznej"]
+C -->|Tak| E["Zapisz osobno talię, biodra i wzrost"]
+E --> F["Oblicz WHR lub WHtR z tymi samymi jednostkami"]
+F --> G["Sprawdź zmianę licznika i mianownika"]
+D --> H["Opis pomiaru, nie rozpoznanie"]
+G --> H
+```
+
+**Tekst alternatywny:** sprawdzamy pochodzenie kart, daty i opis protokołu, a następnie porównywalność miejsca i warunków. Jeżeli jest nieustalona, dokumentujemy ograniczenie. W przypadku danych o ustalonej porównywalności zapisujemy osobno obwód talii, bioder i wzrost. Obliczamy odpowiedni stosunek bez mieszania jednostek. Interpretując jego zmianę, sprawdzamy osobno licznik i mianownik. Końcowy zapis opisuje pomiary i ich ograniczenia; nie rozpoznaje choroby.
+
+### 28.5. 🧩 Scenariusze dokumentacyjne
+
+**Scenariusz 1: jednostka z innego wydruku.** Kursant otrzymuje kartę T = 82 cm i W = 1,64 m, po czym dzieli 82 przez 1,64 i zapisuje WHtR = 50. To wynik obliczenia liczbowego, w którym pomieszano jednostki. Po przeliczeniu 1,64 m = 164 cm prawidłowy wynik arytmetyczny to 82/164 = 0,50. W razie braku jednostki nie zakładamy jej na podstawie liczby; najpierw identyfikujemy etykietę z dokumentu.
+
+**Scenariusz 2: skrót zamiast odczytu.** Z karty A usunięto wartości obwodów i pozostawiono WHR 0,80. Prowadzący pokazuje drugą kartę z WHR 0,80 i prosi o wyznaczenie zmiany talii w centymetrach. Nie ma rozwiązania jednoznacznego. Wiele par wymiarów daje ten sam iloraz, co pokazują A, B i E. Trzeba zachować wartości źródłowe. W dokumentacji prawdziwego procesu może być również ważne, kiedy uzyskano każdy składnik i czy oba dotyczą tej samej oceny. Nie zastępujemy brakującego licznika oszacowaniem na podstawie wyglądu.
+
+**Scenariusz 3: zaokrąglenie przed porównaniem.** Dwa wymyślone wskaźniki mają wartości 0,804 oraz 0,796. Po zaokrągleniu do dwóch miejsc dziesiętnych oba wynoszą 0,80. To zgodne wartości po prezentacji, ale nie są identycznymi wartościami przed zaokrągleniem. Nie wynika z tego także, że różnica przed zaokrągleniem ma istotne znaczenie zdrowotne. Należy odróżnić precyzję zapisu od niepewności pomiaru. Większa liczba miejsc dziesiętnych w obliczonym ilorazie nie poprawia automatycznie jakości danych wejściowych.
+
+**Scenariusz 4: brak zgody i dokumentacja bez wartościowania.** W karcie spotkania zapisano, że osoba nie zgodziła się na pomiar obwodu i poprosiła o przejście do innego tematu. Prowadzący pozostawia „T – pomiar nieuzyskany, nie wyrażono zgody”. Nie wpisuje arbitralnej wartości, oceny charakteru osoby ani przewidywania jej stanu zdrowia. W rzeczywistej rozmowie przydatność pomiaru, jego zasadność i potrzebę dalszych ustaleń rozważa właściwy personel wspólnie z osobą. W tej pracowni nie próbujemy jej przekonywać do czynności, której nie wybrała.
+
+### 28.6. ✍️ Praca własna
+
+1. Karta X zawiera T = 72 cm, B = 90 cm, W = 144 cm; karta Y: T = 80 cm, B = 100 cm, W = 160 cm. Oblicz WHR i WHtR dla obu kart. Czy ich jednakowe wartości dowodzą identyczności obwodów? Uzasadnij.
+2. W dwóch fikcyjnych pomiarach T ma wartość 90 cm. W pierwszym B = 120 cm, w drugim B = 100 cm. Oblicz oba WHR. Co matematycznie zmieniło iloraz? Czy można przyjąć na podstawie samego wskaźnika, że wzrosła talia?
+3. Karta pierwsza podaje T = 84 cm oraz B = 105 cm, zgodnie z protokołem A. Na karcie drugiej podano T = 90 cm oraz B = 105 cm, zgodnie z protokołem B. Oblicz ilorazy i różnicę liczbową WHR. Wyjaśnij, dlaczego nie wolno utożsamić jej z biologiczną zmianą proporcji.
+4. Prowadzący pokazuje kartę „WHtR 0,50”, lecz nie podaje T ani W. Przygotuj dwie różne poprawne pary tych składników, używając tej samej jednostki. Czy można ustalić jedną wartość obwodu talii na podstawie samego ilorazu?
+5. Popraw notatkę: „WHR wzrósł; pacjent zdecydowanie zwiększył tkankę tłuszczową brzucha”. W modelu zapisano T = 80 cm w obu ocenach, B zmniejszono z 100 do 96 cm, a definicję i warunki pomiaru przyjęto jako porównywalne. Opisz różnicę liczbową, nie przypisuj przyczyny zmiany bioder ani rozpoznania.
+
+### 28.7. ✅ Odpowiedzi i uzasadnienia
+
+1. X: WHR = 72/90 = 0,80, WHtR = 72/144 = 0,50. Y: 80/100 = 0,80, 80/160 = 0,50. Składniki są różne, mimo równych ilorazów. Nie można z równości proporcji ustalić bezwzględnych wymiarów.
+2. WHR pierwsze = 90/120 = 0,75, drugie = 90/100 = 0,90. Wzrost ilorazu wynika z mniejszego mianownika przy niezmienionym liczniku. Nie uprawnia do stwierdzenia wzrostu talii.
+3. WHR pierwsze = 84/105 = 0,80, drugie = 90/105 ≈ 0,8571; różnica wynosi około 0,0571. Liczby obliczono prawidłowo, ale protokoły talii są różne. Nie ustalono porównywalności mierzonego wymiaru, więc biologiczny wniosek jest nieuprawniony.
+4. Przykładowe pary: T = 80 cm i W = 160 cm albo T = 86 cm i W = 172 cm. Obie dają 0,50. Bez jednej z wartości składowych nie można wybrać jednej poprawnej wartości drugiej.
+5. Przykład prawidłowego zapisu: „W modelu obwód talii pozostał równy 80 cm, a obwód bioder zmienił się z 100 do 96 cm. WHR wzrósł z 0,80 do około 0,833. Zmiana ilorazu wynikała arytmetycznie ze zmiany mianownika. Nie ustalono przyczyny tej zmiany ani składu tkanek”. Taki zapis pozostawia wniosek biologiczny do oceny uprawnionego zespołu.
+
+**Rubryka formacyjna (10 punktów):** zadanie 1 – 2 pkt za oba zestawy obliczeń i wniosek; zadanie 2 – 2 pkt za wyniki i identyfikację mianownika; zadanie 3 – 2 pkt za poprawny iloraz i ograniczenie porównania; zadanie 4 – 2 pkt za dwie prawidłowe pary oraz uzasadnienie niejednoznaczności; zadanie 5 – 2 pkt za neutralny zapis zawierający liczby i niewnioskowanie o stanie tkankowym. Jeżeli uczestnik traktuje iloraz jako dokładną wielkość obwodu, wraca do części 28.4. Jeżeli automatycznie porównuje liczby z odmiennych protokołów, ponownie wykonuje ćwiczenie w części 28.3.
+
+### 28.8. 📌 Słownik
+
+- **Antropometria:** pomiary wymiarów ciała opisane zgodnie z określoną metodą.
+- **Protokół pomiarowy:** ustalona definicja wielkości i warunki, w których wykonuje się pomiar.
+- **Licznik:** wielkość umieszczona nad kreską ułamkową.
+- **Mianownik:** wielkość, przez którą dzielimy licznik.
+- **WHR:** stosunek obwodu talii do obwodu bioder.
+- **WHtR:** stosunek obwodu talii do wzrostu.
+- **Porównywalność:** własność zestawu obserwacji pozwalająca ocenić, czy porównujemy tę samą wielkość i podobne warunki bez ukrytej zmiany definicji.
+- **Wartość nieuzyskana:** element dokumentacji, dla którego brak pomiaru nie może zostać zastąpiony arbitralną liczbą.
+
+### 28.9. 🌍 Źródła i materiały uzupełniające
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Przydatność materiałów wideo zweryfikowano z opisów; nie odtwarzano nagrań. Odsyłacze służą nauce terminologii i zasad dokumentacji, nie zachęcaniu do pomiarów ciała czy samodzielnego klasyfikowania siebie na podstawie progów.
+
+1. [WHO – Waist circumference and waist-hip ratio: report of a WHO expert consultation (2011)](https://www.who.int/publications/i/item/9789241501491), międzynarodowy, angielski, raport ekspercki. Omawia metody pomiarowe i ograniczenia interpretacji w różnych populacjach.
+2. [NICE NG246 – Identifying and assessing overweight, obesity and central adiposity](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity), Wielka Brytania, angielski, wytyczne 2025 z aktualizacjami. Wartość dydaktyczna: znaczenie właściwego kontekstu WHtR, podejście respektujące preferencje osoby.
+3. [IAS/ICCR – Waist circumference as a vital sign in clinical practice (2020)](https://www.nature.com/articles/s41574-019-0310-7), angielski, międzynarodowe stanowisko ekspertów. Porównuje różne protokoły pomiaru i podkreśla potrzebę konsekwentnego stosowania wybranego.
+4. [Mason i Katzmarzyk – Variability in waist circumference measurements according to anatomic measurement site (2009)](https://pubmed.ncbi.nlm.nih.gov/19343017/), angielski, pierwotna praca badawcza. Podkreśla różnice pomiędzy miejscami pomiaru; nie używamy jej danych do korygowania wyników konkretnej osoby.
+5. [NFZ – przewodnik warsztatowy, pomiar obwodu talii jako wskaźnik ryzyka metabolicznego](https://centrumwiedzy.nfz.gov.pl/pobierz/137553%2Cprzewodnik-warsztatowy#page=68), Polska, polski, materiał edukacyjny instytucji publicznej, data odczytu powyżej. Pomaga rozpoznać sposób dokumentowania pomiaru.
+6. [Uniwersytet Karola – Měření obvodu pasu a boků při vyšetřování v antropologii a klinické praxi (2002)](https://nomos.is.cuni.cz/publication/443885), Czechy, czeski, rekord publikacji naukowej. Wskazuje na potrzebę zachowania zgodności miejsca pomiaru; nie jest aktualną wytyczną kliniczną.
+7. [Státní zdravotní ústav – manual EHES 2025](https://szu.gov.cz/wp-content/uploads/2026/12/manual_EHES_2025.pdf#page=18), Czechy, czeski, podręcznik monitorowania zdrowia. Wartość dydaktyczna: przykład zapisu ograniczeń i nieuzyskanego pomiaru. Data odczytu powyżej.
+8. [National Health Commission, Chiny – 人群健康监测人体测量方法 (2013)](https://www.nhc.gov.cn/ewebeditor/uploadfile/2013/08/20130808141055922.pdf#page=3), chiński, dokument metodyczny monitorowania antropometrii. Umożliwia porównanie terminologii obwodu talii i bioder w innym systemie; nie przenosimy historycznych wartości granicznych.
+9. [NHS – How to measure your waist (YouTube, około 2024 r.)](https://www.youtube.com/watch?v=dwk8sVCKuio), Wielka Brytania, angielski, instytucjonalny materiał wideo. Opis materiału dotyczy pomiaru talii i ilorazu talii do wzrostu. Oceniając film z punktu widzenia pracowni, zwróć uwagę na opis metody, nie na porównywanie własnej sylwetki.
+10. [Brighton and Sussex Medical School, SPICES – How to measure your waist (YouTube, około 2020 r.)](https://www.youtube.com/watch?v=RMbUP3jqlN4), Wielka Brytania, materiał związany z projektem badawczym. Język samego nagrania niepotwierdzony; opis wskazuje przykład demonstracji metodologicznej.
+
+**Zadanie medialne:** zestaw opis pomiaru z polskiego przewodnika i czeskiego podręcznika. Wypisz dwie informacje, które powinny znaleźć się w zapisie o warunkach pomiaru. Następnie zapoznaj się z jednym filmem instytucjonalnym na potrzeby rozpoznania sposobu dokumentacji, bez wykonywania pomiarów u siebie lub innych. Odpowiedz, co pozwala porównać liczby pomiędzy różnymi raportami. Nie stosuj odszukanych wartości granicznych do samooceny. Inne regiony pozostawiono do kolejnych lekcji, gdy potwierdzone zostaną adekwatne materiały. Nie kopiuj ilustracji ani nagrań bez odpowiednich praw.
+
+### 28.10. 💡 Podsumowanie praktyczne
+
+Porównując wymiary antropometryczne, przechowuj wartości źródłowe i ich jednostki, daty i warunki pomiarów oraz definicję protokołu. WHR i WHtR są złożonymi wskaźnikami matematycznymi. Ich podobieństwo lub różnica nie pozwala automatycznie wnioskować o wszystkich wymiarach, przyczynach zmiany czy składzie ciała. Zadbaj o porównywalność, zanim nadasz zmianie znaczenie biologiczne. W dokumentacji stosuj neutralny język, zachowuj zgodę i preferencje osoby oraz nie przekształcaj rachunkowego wyniku w rozpoznanie choroby.
+
