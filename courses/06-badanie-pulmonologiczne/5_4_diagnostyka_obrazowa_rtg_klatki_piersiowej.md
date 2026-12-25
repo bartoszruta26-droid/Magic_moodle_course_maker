@@ -220,3 +220,110 @@ Stan sprawdzenia publicznych opisów: 25.12.2026. Odsyłacze służą edukacji o
 12. Słowacja, ÚVZ SR, [Programy a projekty úradov verejného zdravotníctva 2024](https://www.uvzsr.sk/documents/d/uvz/pap-na-rok-2024-a-dalsie-roky-pdf#page=47) (SK, dokument programowy): kontekst jakości i ochrony radiologicznej; nie instrukcja techniczna.
 
 Przebieg: 15 min na teorię, 15 min na przykład P/Q, 25 min na M, 15 min na N/O, 25 min na ćwiczenia i 10 min na omówienie. Prowadzący sprawdza poprawność założeń przede wszystkim wtedy, gdy wszystkie rachunki wyglądają poprawnie, ale uczestnik wyciąga z nich zbyt szeroki wniosek.
+
+
+---
+
+## 9. 🧾 Pracownia języka opisu: wersja wyniku a jego rzeczywiste przekazanie
+
+**Uzupełnienie punktów 3 i 6, 90 minut.** Materiał do recenzji radiologa, pulmonologa i specjalisty bezpieczeństwa pacjenta. Poprzednia pracownia dotyczyła geometrii obrazu; tutaj interesuje nas inny problem: jak zachować informacje o tym samym badaniu, kiedy jego opis jest rozwijany lub korygowany, oraz jak nie pomylić udostępnienia dokumentu z zamknięciem sprawy. Wszystkie karty i oznaczenia są fikcyjne. Nie oglądamy radiogramów, nie wykonujemy ekspozycji, nie oceniamy rzeczywistych dokumentów ani nie zmieniamy leczenia.
+
+### 9.1. Cele i pojęcia robocze
+
+Uczestnik odróżnia czas badania od czasu sporządzenia i przekazania opisu, rozpoznaje trzy odrębne rodzaje zmian tekstu, odtwarza historię wersji bez podwójnego liczenia badań, zachowuje zakres negacji oraz przypisuje potwierdzenie odbioru do odpowiedniego dokumentu. Potrafi wyjaśnić osobie pytającej, dlaczego samo pojawienie się nowego pliku w katalogu nie oznacza nowego badania lub pogorszenia stanu zdrowia.
+
+W radiologii powstaje dokument będący specjalistyczną interpretacją. W standardzie edukacyjnym ACR dotyczącym komunikacji wyników [A] wyróżnia się między innymi raport wstępny i końcowy oraz komunikację niestandardową. Wytyczne ESR o raportowaniu [B] podkreślają znaczenie kontekstu klinicznego i czytelnego zakończenia raportu, natomiast osobny dokument ESR [C] dotyczy ważnych, nieoczekiwanych informacji, dla których rutynowe przesłanie dokumentu może być niewystarczające. Nie są to przepisy prawa polskiego ani automatyczna instrukcja działania dla uczestnika kursu. Organizacja rzeczywistej komunikacji zależy od bezpiecznej procedury placówki i odpowiedzialności zawodowej.
+
+W badaniu RTG od chwili uzyskania obrazu do sporządzenia opisu mogą pojawić się informacje o wcześniejszych badaniach, pytaniu klinicznym lub jakości danych. Mogą mieć znaczenie dla interpretacji. Wstępny tekst nie musi zawierać całej późniejszej wiedzy. Tekst końcowy również może wymagać uzupełnienia. To, że przybyło informacji, nie oznacza, że w tym czasie w organizmie osoby badanej zaszła udokumentowana zmiana. Była to przede wszystkim zmiana stanu wiedzy o zdarzeniu.
+
+| Pojęcie | Znaczenie w modelu | Czego nie dowodzi |
+|---|---|---|
+| Badanie | Zdarzenie opisane jednym identyfikatorem i datą | Że istnieje tylko jeden dokument |
+| Wersja dokumentu | Stan treści zapisany w określonym czasie | Że wykonano nową ekspozycję |
+| Korekta | Jawnie opisana zmiana błędnego zapisu | Że poprzedni zapis nigdy nie istniał |
+| Uzupełnienie | Dodanie informacji, np. o porównaniu | Że wszystkie wcześniejsze wnioski są nieaktualne |
+| Potwierdzenie odbioru | Dowód zapoznania się z określonym komunikatem w modelu | Że wykonano związane z nim działanie |
+| Rozpatrzenie | Osobny zapis dalszej czynności odpowiedzialnej osoby | Że nastąpił określony wynik zdrowotny |
+
+Nazwy statusów, identyfikatory oraz sposób prowadzenia historii używane w tej pracowni są projektowym słownikiem dydaktycznym. Nie twierdzimy, że są obowiązkowymi wartościami wspólnymi dla wszystkich systemów dokumentacji. W placówce należy rozumieć rzeczywiste znaczenie lokalnych oznaczeń. Nie należy samodzielnie zmieniać treści raportu radiologicznego, nawet jeśli pomyłka wydaje się oczywista.
+
+### 9.2. Co dokładnie neguje zdanie?
+
+Rozważmy cztery zdania o abstrakcyjnym obszarze K. Nie oznacza on rzeczywistego narządu ani żadnej patologii.
+
+1. W dostępnym zakresie nie opisano cechy X.
+2. Ze względu na ograniczoną ocenę obszaru K nie można rozstrzygnąć obecności X.
+3. Nie stwierdzono zmiany cechy X względem wskazanego opisu poprzedniego.
+4. Brak dokumentu porównawczego dotyczącego X.
+
+Pierwsze mówi o określonym zakresie dostępnej informacji, drugie o ograniczeniu, trzecie o porównaniu, czwarte o dostępności dokumentu. Zamiana wszystkich czterech na jedno słowo „prawidłowo” utraciłaby odpowiednio informację o zakresie, niepewności, punkcie odniesienia i braku danych. Równie nieuzasadnione byłoby zamienienie drugiego zdania na stwierdzenie obecności cechy. Niemożność rozstrzygnięcia pozostaje niemożnością rozstrzygnięcia.
+
+Podobnie wyrażenie „nowo opisane” należy czytać w kontekście tego, co autor raportu porównał. Może oznaczać, że poprzedni raport danej cechy nie wymieniał, że wcześniej nie widziano dokumentacji, albo że autor stwierdził zmianę w określonej parze porównawczej. Ostatnie znaczenie nie wynika z samych dwóch dat publikacji. Należy zachować treść raportu oraz jego ograniczenia, nie dodając wyjaśnienia przyczynowego od siebie.
+
+Przydatny jest podział na trzy warstwy: **treść źródła**, **stan dostępu do informacji**, **wniosek o zmianie wymaga osobnego uzasadnienia**. Własne streszczenie powinno wskazywać, z której wersji pochodzi informacja. Nie przypisujemy autorowi raportu większej pewności, niż wynika z jego wypowiedzi. RadiologyInfo [D] przedstawia przystępny opis różnic między częścią poświęconą obserwacjom i częścią zawierającą podsumowanie interpretacji. Obie są ważne, lecz nie wolno dowolnie łączyć zdań z różnych wersji, by uzyskać nową diagnozę.
+
+### 9.3. Rozwiązany przykład: cztery pliki, dwa badania
+
+Fikcyjna pracownia dostaje zestaw czterech kartek; dwa zdarzenia są oznaczone R1 i R2, zaś znaczniki X i Y są całkowicie abstrakcyjne. Godziny służą wyłącznie porządkowaniu danych i nie są zalecanymi limitami czasu w rzeczywistej opiece.
+
+| Karta | Zdarzenie | Wersja i czas opisu | Treść dydaktyczna | Stan przekazania |
+|---|---|---|---|---|
+| a | R1, dzień A | V1, 09:00 | Nie można ocenić pola K | Odbiór V1 potwierdzony |
+| b | R1, dzień A | V2, 09:40 | Dodano informację o dostępnym porównaniu, X nadal nierozstrzygnięte | Wysłano, brak potwierdzenia |
+| c | R1, dzień A | V3, 10:15 | Poprawiono oznaczenie pola z K na L; X nadal nierozstrzygnięte | Wysłano, brak potwierdzenia |
+| d | R2, dzień B | V1, 11:10 | Y opisano w zakresie dostępnym w R2 | Odbiór potwierdzony |
+
+**Rozwiązanie krok po kroku.** Są dwa różne zdarzenia, choć dostępne są cztery dokumenty. Dla R1 występują trzy wersje, w tym uzupełnienie i jawna korekta oznaczenia obszaru. Nie ma podstawy do przeliczenia różnicy pomiędzy V1 a V3 na zmianę cechy X. Czas publikacji V3 jest późniejszy o 75 minut od V1, ale ten odstęp mierzy jedynie różnicę między zapisami. Nie oznacza ani czasu trwania ekspozycji, ani okresu pogorszenia stanu zdrowia. R2 ma osobny identyfikator; różne znaczniki X i Y nie tworzą porównywalnej skali.
+
+W modelu sprawdzamy dwa mianowniki. Z czterech wersji dwie mają potwierdzony odbiór: 2/4 = 50%. Z dwóch najnowszych wersji (R1-V3 oraz R2-V1) potwierdzony odbiór ma jedna: 1/2 = 50%. Identyczny procent jest tu przypadkowy. Po otrzymaniu potwierdzenia R1-V2 pierwszy wskaźnik rośnie do 3/4 = 75%, a drugi pozostaje na poziomie 1/2 = 50%, ponieważ V2 nie jest najnowszą wersją. Dopiero potwierdzenie R1-V3 zmienia drugi wskaźnik na 2/2 = 100%. Żaden z tych procentów nie mierzy jakości zdjęć, trafności ocen medycznych ani poprawy zdrowia.
+
+Jest też różnica pomiędzy dokumentem i działaniem. Nawet potwierdzenie wszystkich aktualnych wersji nie dowodzi, że odpowiednie osoby rozpatrzyły informacje i odnotowały wynik swojego rozpatrzenia. W tym modelu obecność dwóch potwierdzeń, przy jednym zapisie dalszego rozpatrzenia, daje 1/2 zapisanych rozpatrzeń, nie informację o jakiejkolwiek chorobie. Lepsze jest nazwanie dokładnego braku niż użycie etykiety „sprawa załatwiona”.
+
+### 9.4. 🗺️ Diagram i karta przekazania
+
+```mermaid
+flowchart TD
+ A["Jedno badanie: identyfikator i data"] --> B["Opis wstepny"]
+ B --> C["Opis koncowy"]
+ C --> D["Uzupelnienie lub korekta"]
+ D --> E{"Czy zmieniono znaczenie?"}
+ E -->|Nie| F["Zachowaj historie i zakres"]
+ E -->|Tak lub niejasne| G["Przekaz do odpowiedzialnej osoby"]
+ G --> H["Potwierdzenie odbioru dotyczace wersji"]
+ H --> I["Osobny zapis dalszego rozpatrzenia"]
+ F --> I
+```
+
+Alternatywa tekstowa: jedno zdarzenie może mieć następujące po sobie dokumenty. Po zmianie treści zachowuje się historię. Istotna lub niejasna zmiana wymaga przekazania odpowiedzialnej osobie; potwierdzenie odbioru odnosi się do konkretnej wersji; rozpatrzenie jest odrębnym etapem. Diagram nie określa klinicznych kryteriów pilności i nie zastępuje miejscowych procedur. Jeżeli w rzeczywistości ktoś doświadcza nagłych ciężkich objawów, priorytetem jest natychmiastowa pomoc, a nie odtwarzanie historii dokumentów.
+
+Na papierowej karcie kursant zapisuje pięć pól: identyfikator zdarzenia, dokładne odniesienie do wersji, typ zmiany, niepewność pozostającą w treści i aktualny stan odbioru. Przy braku potwierdzenia wpisuje „nieudokumentowane”, nie „odmowa odbioru”. Przy dwóch sprzecznych kartach bez wiarygodnej historii nie wybiera dokumentu na podstawie bardziej atrakcyjnego wyglądu; oznacza stan wymagający wyjaśnienia. W prawdziwej placówce osoby uprawnione przekazują informacje właściwym odbiorcom zgodnie z ochroną danych i lokalną procedurą.
+
+Dostęp pacjenta do dokumentacji jest czym innym niż możliwość samodzielnej interpretacji medycznej. Polska informacja urzędowa Pacjent.gov.pl [E] wskazuje, że jeśli nie widać określonych dokumentów na IKP, można wyjaśnić ich dostępność w placówce. Materiał RPP [F] opisuje prawo do dokumentacji. Nie wynika z niego, że kursant uzyskuje automatycznie dostęp do wyników innych osób ani że każda wersja występuje jako oddzielny dokument w IKP. W warsztacie nie pobieramy żadnego rzeczywistego wyniku ani nie używamy danych osobowych.
+
+### 9.5. ✍️ Samodzielne ćwiczenia i klucz (12 pkt)
+
+**M. Rozpoznanie rodzaju zdarzenia.** Teczka zawiera T1-V1, T1-V2, T2-V1 i T2-V2. Dwie drugie wersje mają zmienione słownictwo, ale nie stwierdzono nowej ekspozycji. Podaj liczbę badań i liczbę wersji; wyjaśnij dlaczego różnią się te liczby.
+
+**N. Zakres wniosku.** Karta zawiera zapis „nie oceniono pola Z”, druga „nie opisano zmiany pola Z wobec P”. Wyjaśnij różnicę oraz napisz jedno zdanie, które zachowuje niepewność pierwszego zapisu. Nie zmieniaj go w opis stanu zdrowia.
+
+**O. Próba kontroli kompletności.** Z pięciu fikcyjnych zdarzeń wszystkie mają opis V2, ale tylko trzy mają udokumentowany odbiór V2. Dwa pozostałe mają potwierdzenie V1. Oblicz odsetek aktualnych wersji z potwierdzeniem; wyjaśnij, dlaczego potwierdzenie wcześniejszego dokumentu nie zmieni wyniku.
+
+**P. Komunikacja i bezpieczeństwo.** W zestawie testowym autor oznaczył korektę jako istotną, najnowsza wersja nie ma potwierdzenia, a dodatkowa karta sugeruje nagłe ciężkie objawy. Zaznacz, co musi mieć pierwszeństwo, jak nazwać stan dokumentów i czego kursant nie może sam rozstrzygnąć.
+
+**Klucz:** M: dwa zdarzenia, cztery wersje; zmiana opisu to nie nowe wykonanie badania. N: pierwsze stwierdza brak oceny; drugie odnosi się do określonego porównania; „W tym dokumencie zakres oceny pola Z pozostaje nieustalony” jest bezpiecznym streszczeniem, choć lepiej zachować dosłowną treść. O: 3/5 = 60%, nie 100%; potwierdzenia V1 nie ustanawiają odbioru V2. P: priorytet natychmiastowej fachowej pomocy, nie opóźniać jej w oczekiwaniu na pliki; zapisać „korekta oznaczona jako istotna, odbiór aktualnej wersji nieudokumentowany”; nie ustalać rozpoznania ani leczenia.
+
+W każdym zadaniu po jednym punkcie za odczyt danych, poprawne uzasadnienie oraz zachowanie ograniczeń. Maksymalnie 12 pkt, proponowany cel samokontroli 10/12. Nie jest to nowy bank egzaminacyjny ani zmiana progu z punktu 7. Pomylenie tożsamości zdarzenia, samodzielna interpretacja medyczna lub odkładanie profesjonalnej pomocy wymaga ponownego omówienia przypadku. W razie trudności instruktor proponuje inne karty papierowe z nowymi identyfikatorami, bez sprawdzania prywatnej dokumentacji uczestników.
+
+### 9.6. 🌍 Źródła i materiały uzupełniające
+
+Zweryfikowane publiczne strony, dostęp 25.12.2026. A–C to dokumenty zawodowych towarzystw radiologicznych; materiały dla pacjentów objaśniają pojęcia, ale nie stanowią instrukcji diagnostycznych. Europejskie dokumenty B i C pochodzą z 2011 r.; należy stosować je jako źródła zasad komunikacji, nie jako aktualne lokalne procedury.
+
+- [A] American College of Radiology (USA), Practice Parameter for Communication of Diagnostic Imaging Findings, sekcje o raportach i komunikacji niestandardowej: https://gravitas.acr.org/PPTS/GetDocumentView?docId=74
+- [B] European Society of Radiology, Good practice for radiological reporting: https://pmc.ncbi.nlm.nih.gov/articles/PMC3259387/
+- [C] European Society of Radiology, ESR guidelines for the communication of urgent and unexpected findings: https://link.springer.com/article/10.1007/s13244-011-0135-y
+- [D] ACR/RSNA, How to Read Your Chest X-ray Report (USA), materiał edukacyjny: https://www.radiologyinfo.org/en/info/article-chest-xray-report
+- [E] Pacjent.gov.pl, Poznaj elektroniczną dokumentację medyczną (Polska): https://pacjent.gov.pl/poznaj-elektroniczna-dokumentacje-medyczna
+- [F] Rzecznik Praw Pacjenta, Prawo do dokumentacji medycznej (Polska): https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej
+- 🎬 RadiologyInfo.org, Understanding Your Chest X-ray Report, publiczny materiał filmowy oraz wersja dostępna w galerii instytucjonalnej: https://www.youtube.com/watch?v=IlHrfMp3HW4 oraz https://www.radiologyinfo.org/en/gallery/video/752 . Zweryfikowano tytuł i powiązanie tematyczne w opisie galerii, nie pełne odtworzenie filmu. W razie braku dostępu równoważna aktywność polega na przeczytaniu materiału D i wskazaniu różnicy między opisem obserwacji a podsumowaniem. Film służy wyłącznie edukacji o dokumentacji, nie odtwarzamy procedur pokazanych w materiałach. Nie ustalono licencji na kopiowanie.
+
+**Otwarta bramka jakości:** ćwiczenia papierowe, źródła i arytmetyka są sprawdzalne statycznie. Wymagana jest recenzja specjalisty przed nauczaniem i osobna próba importu do Moodle; nie wykonano takiego importu.
