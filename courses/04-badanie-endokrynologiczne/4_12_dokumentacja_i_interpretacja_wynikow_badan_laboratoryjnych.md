@@ -519,6 +519,83 @@ gdzie:
 
 W praktyce należy korzystać z odpowiednich, aktualnych danych biologicznej zmienności i specyfikacji jakości analitycznej. Dla analitów o rozkładzie lognormalnym stosuje się podejście uwzględniające asymetrię. RCV nie jest progiem diagnostycznym ani samodzielnym kryterium zmiany leczenia. Europejska Federacja Medycyny Laboratoryjnej udostępnia bazę jakościowo ocenionych danych biologicznej zmienności; wydanie z 2026 r. obejmuje tysiące zbiorów danych [5].
 
+#### 10.3.1. 📊 Symetria na skali logarytmicznej a niesymetryczne zmiany procentowe – papierowy model RCV
+
+**Cel:** rozumieć, dlaczego górna i dolna granica zmiany w modelu ilorazowym nie muszą mieć tej samej wartości bezwzględnej w procentach. Rozdzielać zmianę względem wcześniejszej wartości, odwrotność stosunku, symetrię statystyczną, niepewność modelu i znaczenie kliniczne. Podrozdział rozwija krótką wzmiankę o asymetrii w 10.3, a nie zastępuje części o delta check. Wszystkie wartości, jednostki i granice w przykładach są matematyczną konstrukcją dydaktyczną bez przypisania do rzeczywistych hormonów, osób, materiałów lub metod. Nie są progami klinicznymi. Nie wykorzystujemy wyników własnych ani cudzych, nie pobieramy materiału, nie wykonujemy testów, nie proponujemy leczenia i nie podejmujemy indywidualnych decyzji. Przy rzeczywistych wątpliwościach wynik powinien ocenić odpowiedni specjalista; sytuacji pilnych nie wolno opóźniać przez rachunki. Zajęcia wymagają wyłącznie kartki, ołówka oraz podstawowego kalkulatora.
+
+##### 🧠 Dwie skale opisujące tę samą parę
+
+Wynik hormonalny może zmieniać się wskutek rozmaitych składników zmienności. Wartość zmiany referencyjnej (reference change value, RCV) jest narzędziem analizy porównania seryjnego, przy określonych założeniach o rozkładzie i zmienności. Wcześniejsza część rozdziału przytacza uproszczoną konstrukcję dla modelu symetrycznego. Nie oznacza to, że każdy analit zachowuje się symetrycznie na skali pierwotnej. Badania metodologiczne wskazują różnice pomiędzy modelami normalnym i lognormalnym oraz ograniczenia znaczenia praktycznego dla niektórych wielkości. W niniejszym ćwiczeniu nie wybieramy modelu dla konkretnego parametru medycznego. Pokazujemy jedną własność elementarnej arytmetyki ilorazów, która pomaga zrozumieć terminologię stosowaną w laboratorium.
+
+Różnica bezwzględna x2 − x1 ma jednostkę wyników. Procent zmiany to 100 × (x2/x1 − 1), o ile x1 jest dodatnią wartością odpowiednią do tego rodzaju porównania. Iloraz jest bezwymiarowy pod warunkiem zgodności rodzaju wielkości i jednostek. Logarytm naturalny ilorazu jest określony wyłącznie dla dodatniego ilorazu, lecz w warsztacie wymagamy obu dodatnich wartości, gdyż wybrany model opisuje wielkość dodatnią. Dwie wartości zapisane w różnych jednostkach lub uzyskane w nieporównywalnych okolicznościach nie stają się porównywalne dlatego, że potrafimy je podzielić. Porównanie poprzedzamy sprawdzeniem, czy pytanie, źródło, identyfikator symulowanej serii i zakres zapisu są spójne.
+
+Na skali logarytmu naturalnego log(x2/x1) jest równy log(x2) − log(x1), o ile każda z tych wartości jest rozpatrywana przez odniesienie do tej samej jednostki. Po zamianie kolejności wartości znak logarytmu ulega odwróceniu. Na skali procentowej zamiana kolejności nie działa w ten sam sposób, ponieważ mianownikiem staje się druga wartość. Wzrost 50 → 100 oznacza wzrost o 100%, zaś spadek 100 → 50 to spadek o 50%, mimo że te dwa ruchy są wzajemną odwrotnością. Na skali logarytmicznej wartości wynoszą odpowiednio log(2) i −log(2). Różnice te są arytmetyczne, nie są szczególną właściwością konkretnego hormonu.
+
+##### 📐 Granice w fikcyjnym modelu ilorazowym
+
+Wyobraź sobie model dwóch obserwacji dodatniej wielkości W, w którym logarytm ilorazu przy założeniu stabilnego procesu jest opisany rozkładem symetrycznym wokół zera. W tej konstrukcji składniki zmienności mogą być rozpatrywane na skali logarytmicznej; ich łączenie wymaga odpowiednich założeń o niezależności, porównywalności i sposobie ich oszacowania. Nie wyznaczamy tu rzeczywistych CV. Przyjmujemy umowną granicę h = log(1,25), czyli około 0,223. To arbitralna stała na potrzeby nauki arytmetyki, nie wartość dla określonej metody, analitu ani prawdopodobieństwa klinicznego.
+
+Symetryczny przedział dla log(x2/x1) wynosi od −h do +h. Przekształcenie wykładnicze jest monotoniczne, więc granicom odpowiadają ilorazy exp(−h) i exp(h), czyli 0,8 oraz 1,25. Odpowiadające im procenty zmiany wynoszą −20% oraz +25%. Dolna i górna granica są wzajemnymi odwrotnościami na skali ilorazu, lecz nie mają takiej samej wartości procentowej. Zauważmy również, że 0,8 × 1,25 = 1. Jeżeli po ruchu o czynnik 1,25 nastąpi ruch o czynnik 0,8, matematyczna wartość wraca do początkowej. Nie można dodawać +25% i −20% jako zmian względem tej samej podstawy, bo druga zmiana korzysta już z innego mianownika. Zmiany procentowe w kolejnych krokach nie sumują się ogólnie w prosty sposób.
+
+Jeżeli ktoś przepisze tylko „RCV 25%” oraz użyje tej samej liczby po obu stronach, zmienia model. Dolna granica odpowiadałaby wtedy czynnikowi 0,75, a nie odwrotności 1,25. Iloczyn 0,75 × 1,25 wynosi 0,9375, a nie 1. Symetria w procentach i symetria w logarytmach to różne konstrukcje. Nie wynika z tego, że model logarytmiczny jest zawsze lepszy. Wybór rozkładu, siła i źródło zmienności, zakres pomiarów, warunki obserwacji oraz uzasadnienie przyjętej granicy wymagają specjalistycznej weryfikacji. Niektóre rzeczywiste wielkości mogą nie spełniać założeń prostego modelu.
+
+```mermaid
+flowchart TD
+A[Dwie fikcyjne wartości X1 i X2] --> B{Dodatnie i porównywalne}
+B -->|Nie| C[Nie licz log ilorazu]
+B -->|Tak| D[Iloraz X2 przez X1]
+D --> E[Logarytm ilorazu]
+E --> F[Symetria modelu na skali log]
+F --> G[Powrót do niesymetrycznych procentów]
+G --> H[Opis modelu bez decyzji klinicznej]
+C --> H
+```
+
+**Tekstowy odpowiednik:** rozpoznaj dwie dodatnie porównywalne liczby w fikcyjnej karcie. Jeśli warunek nie jest spełniony, nie obliczaj logarytmu ilorazu. W przeciwnym razie oblicz iloraz i jego logarytm; symetryczny przedział na skali logarytmicznej po przekształceniu wykładniczym daje wzajemnie odwrotne czynniki, które odpowiadają niesymetrycznym procentom. Końcowy zapis pozostaje opisem modelu, nie decyzją kliniczną.
+
+##### 🧩 Rozwiązany przykład
+
+Wszystkie rekordy z poniższej tabeli są niezależnymi scenariuszami papierowymi. Wartości w jednostkach J nie reprezentują stężeń. Stosujemy wyłącznie fikcyjny przedział ilorazowy [0,8; 1,25], a wyrażenie „poza” oznacza ściśle mniejsze niż dolna lub większe niż górna granica. Dokładna równość z granicą jest „na granicy” i nie oznacza ściśle poza. W rzeczywistej praktyce reguły zależą od protokołu, precyzji i użytego modelu; tej umowy nie stosujemy do wyników pacjentów.
+
+| Karta | x1 | x2 | Iloraz x2/x1 | Procent zmiany | Zależność od modelu |
+|---|---:|---:|---:|---:|---|
+| A | 100 | 125 | 1,25 | +25% | górna granica |
+| B | 125 | 100 | 0,8 | −20% | dolna granica |
+| C | 100 | 77 | 0,77 | −23% | poniżej dolnej |
+| D | 100 | 123 | 1,23 | +23% | wewnątrz |
+| E | 100 | 100 | 1 | 0% | wewnątrz |
+| F | 0 | 10 | nieokreślony | nieokreślony | nie można obliczyć |
+
+W A i B zamiana kolejności odwraca kierunek, lecz zachowuje symetrię logarytmiczną. W C zmiana procentowa ma wartość bezwzględną mniejszą niż 25%, a mimo to jest poza umownym przedziałem. To pokazuje, dlaczego stosowanie wspólnej granicy ±25% dałoby inny opis tej karty. W D zmiana ma tę samą wartość bezwzględną co C, lecz znajduje się wewnątrz; znak i mianownik są istotne. W E równe liczby kierują do arytmetycznego wniosku „brak różnicy w zapisach”, nie do wniosku o braku zmian biologicznych. W F nie definiujemy wartości procentowej ani logarytmu. Nie zastępujemy zera małą liczbą, ponieważ byłoby to zmienianie danych wejściowych i modelu. Również symbol „poniżej granicy oznaczalności” nie jest dokładną wartością zero, a raport z nieznanym mianownikiem nie wystarcza do ilorazu.
+
+##### 📝 Ćwiczenia
+
+1. W modelu o górnym czynniku 1,6 oblicz odpowiadający mu dolny czynnik przy symetrii logarytmicznej oraz obie procentowe granice. Sprawdź iloczyn czynników.
+2. Dla par 80 → 100 i 100 → 80 oblicz ilorazy, procenty i wyjaśnij relację logarytmów.
+3. Umowny raport X ma x1 = 50 J, x2 = 39 J. Użyj podanego fikcyjnego przedziału [0,8; 1,25], opisz arytmetykę bez wniosku klinicznego. Następnie oblicz dla x1 = 50 J, x2 = 61,5 J. Czy wyniki o podobnej bezwzględnej zmianie procentowej muszą znaleźć się po tej samej stronie?
+4. Karta P zawiera x1 „< 4 J”, x2 „7 J”. Karta Q zawiera x1 „brak raportu”, x2 „7 J”. Wyjaśnij, dlaczego nie wolno przypisać obu tej samej dokładnej liczby ilorazu. Jak zachować oba wpisy bez zgadywania?
+5. W karcie R widnieją dwie różne etykiety metod. Każda zawiera dodatnią liczbę i tę samą jednostkę, lecz informacji o porównywalności metod brak. Czy wystarczy sama arytmetyka do wniosku o przekroczeniu RCV? Podaj brakujące założenie, bez proponowania procedury laboratoryjnej.
+6. Przygotuj krótkie sprostowanie fikcyjnego nagłówka „RCV równe 25% w obie strony – wynik rozstrzyga chorobę”. Użyj poprawnych dwóch granic, wspomnij o założeniu rozkładu, źródle parametrów i granicach interpretacji.
+
+##### ✅ Klucz i rubryka
+
+1. Dolny czynnik 1/1,6 = 0,625; granice −37,5% i +60%. Iloczyn 0,625 × 1,6 = 1. Model nie jest normą biologiczną.
+2. Ilorazy 1,25 oraz 0,8, procenty +25% i −20%. Logarytmy są przeciwne, gdyż jedno porównanie jest odwrotnością drugiego.
+3. 39/50 = 0,78, czyli −22%, poniżej dolnej granicy umownego modelu. 61,5/50 = 1,23, czyli +23%, wewnątrz fikcyjnego przedziału. Podobny moduł procentu nie jest równoważny tej samej relacji do niesymetrycznych granic.
+4. W P wcześniejszy zapis to nierówność, a nie konkretna wartość; w Q wcześniejszej wartości nie podano wcale. Nie przypisujemy dokładnej liczby, nie podstawiamy granicy ani zera. Zachowujemy oryginalną nierówność i brak jako różne stany informacji.
+5. Rachunek jest formalnie możliwy na liczbach, lecz nie ustalono przesłanki porównywalności. RCV odwołuje się do rodzaju miary, zmienności i warunków; wspólna jednostka nie zastępuje tych informacji. Nie stwierdzamy przekroczenia klinicznego.
+6. „W umownym logarytmicznym modelu z czynnikiem górnym 1,25 granice wynoszą −20% oraz +25%. Wymaga to założonej symetrii logarytmicznej; rzeczywiste wartości zmiany zależą od odpowiednio scharakteryzowanych danych o zmienności. Sam rachunek nie rozstrzyga choroby, nie stanowi zalecenia i nie jest uniwersalną miarą kliniczną.”
+
+Rubryka: 12 punktów, po dwa na każde zadanie. Jeden za poprawny rachunek lub identyfikację stanu danych, drugi za sformułowanie ograniczenia. Warunek bezpieczeństwa: żadnych rzeczywistych wyników lub indywidualnych zaleceń. Przy próbie takiego zastosowania prowadzący zatrzymuje ćwiczenie i przywraca wyłącznie modele abstrakcyjne. Wartości mogą być podane słownie lub w tabeli; kalkulator i tekstowy opis diagramu są równoważne. Celem jest odróżnienie transformacji matematycznej od dowodu klinicznego.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+- European Federation of Clinical Chemistry and Laboratory Medicine, [Biological Variation Database – Background and Methodology](https://biologicalvariation.eu/background), Europa, angielski, sprawdzono 25.12.2026. Instytucjonalny opis źródeł zmienności, jakości badań i metadanych.
+- [Biological Variation: The Effect of Different Distributions on Estimated Within-Person Variation and Reference Change Values](https://pubmed.ncbi.nlm.nih.gov/27001492/), 2016, angielski, badanie metodologiczne z symulacjami. Podstawa odrębności modeli rozkładów, nie zalecenie do klinicznego wykorzystania fikcyjnych granic.
+- Association for Diagnostics & Laboratory Medicine, USA, Danni Li, [Biological Variation](https://www.youtube.com/watch?v=wE5Xg73GW70), 26.01.2016, angielski, publiczna prezentacja edukacyjna. Przydatna do porównania terminologii zmienności. Zweryfikowano autora, datę i publiczny opis, nie odtwarzano nagrania ani nie oceniano pełnej treści i licencji; nie kopiujemy mediów. Inne regionalne materiały bez zweryfikowanego dopasowania pominięto.
+
+**Zasada:** symetria logarytmiczna oznacza odwrotność czynników, nie przeciwne procenty tej samej wielkości. Przekroczenie umownej granicy matematycznej nie rozstrzyga diagnozy, a pozostanie wewnątrz nie dowodzi braku zmiany.
+
 ### 10.4. Delta check
 
 Delta check to porównanie bieżącego wyniku z wcześniejszym wynikiem tej samej osoby w określonym przedziale czasu. Znaczna różnica może wskazywać na rzeczywistą zmianę kliniczną, ale również na pomylenie próbki, błąd pobrania, interferencję lub zmianę metody. Delta check jest narzędziem bezpieczeństwa i kontroli jakości, nie automatycznym rozpoznaniem.
