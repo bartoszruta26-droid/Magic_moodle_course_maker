@@ -5488,7 +5488,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.5. Ochrona osób zależnych
 - Plik: `99_05_ochrona_osob_zaleznych.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_05_ochrona_osob_zaleznych.md)
 
 #### 99.6. Superwizja i konsultacje
 - Plik: `99_06_superwizja_i_konsultacje.md`
