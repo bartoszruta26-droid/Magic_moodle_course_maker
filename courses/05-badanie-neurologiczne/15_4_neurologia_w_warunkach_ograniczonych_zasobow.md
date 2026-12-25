@@ -796,6 +796,118 @@ Przydatne wskaźniki obejmują:
 
 Raporty międzynarodowe mogą opierać się na danych samoopisowych państw, różnych definicjach usług i niepełnym udziale krajów. Dane o liczbie urządzeń nie pokazują, czy są one sprawne, dostępne dla pacjenta i obsługiwane przez kompetentny personel. Dane o liczbie specjalistów nie pokazują ich rozmieszczenia, obciążenia ani czasu oczekiwania. Dlatego analiza zasobów wymaga wielu źródeł i jawnego opisu niepewności.
 
+
+### 17.5. 🧩 Pełny warsztat: dostępność elementów a ich jednoczesna gotowość
+
+#### Cel i granice zajęcia
+
+Po 80 minutach uczestnik rozróżnia liczebność zasobów, osobne pokrycie czasowe każdego elementu i wspólne pokrycie wszystkich elementów potrzebnych do wykonania zadania. Potrafi wyjaśnić, dlaczego wysokie wskaźniki dostępności obliczone osobno nie gwarantują możliwości realizacji całego procesu w konkretnym momencie. Wskazuje brak informacji odrębnie od niewystępowania zasobu i proponuje uczciwy zapis dla planujących rozwój usług. Wcześniejsze podrozdziały 17.2–17.4 przedstawiają wskaźniki organizacyjne oraz ograniczenia danych. Niniejszy przykład uczy praktycznie, dlaczego przy tych samych osobnych wskaźnikach wspólna gotowość może się różnić.
+
+Praca odbywa się na papierowym modelu przygotowania nieklinicznych pakietów edukacyjnych. Trzy zasoby to puste wzory kartek, papierowe instrukcje i fikcyjna osoba sprawdzająca kompletność. Nie korzystamy z rzeczywistych danych placówek ani osób, nie planujemy triage, kolejności przyjmowania chorych, transportu medycznego, obsługi aparatury lub leków. Nie oceniamy potrzeb klinicznych na podstawie symulacji. Model nie wyznacza norm zatrudnienia, dostępności sprzętu ani zalecanych czasów rozpoczęcia świadczeń. Rzeczywista nagła potrzeba medyczna nie może czekać na obliczenie wskaźnika; organizacja właściwej pomocy ma pierwszeństwo. Wyniki ćwiczenia dotyczą wyłącznie papierowych zadań i nie są dowodem skuteczności systemu opieki.
+
+#### 📚 Teoria: co rozumiemy przez dostępność i gotowość?
+
+WHO w metodologii Service Availability and Readiness Assessment (SARA) rozróżnia fizyczną obecność pewnej infrastruktury lub usług i gotowość do ich realizacji z odpowiednimi zasobami [5]. Harmonized Health Facility Assessment (HHFA) rozwija ocenę dostępności oraz możliwości dostarczania usług z odpowiednią jakością [6]. Narzędzia systemowe mają dostarczać informacji o lukach i kierunkach poprawy. Nie są indywidualnym narzędziem kwalifikowania pacjenta do leczenia. W szczególności dostępność, gotowość, wykorzystanie świadczeń i jakość nie są synonimami.
+
+Wyobraźmy sobie pracownię oferującą przygotowywanie papierowych materiałów. Może istnieć odpowiednia liczba wzorów, ale zabraknąć instrukcji w aktualnej wersji. Może być instrukcja i wzory, natomiast nie ma osoby mogącej je sprawdzić. Taki problem nie wynika z liczby posiadanych elementów, lecz z ich współwystępowania w określonym czasie. Liczba zasobów w spisie i liczba okresów, w których rzeczywiście były dostępne, także są różnymi cechami. Pięć nieużywanych kartek nie zwiększa automatycznie liczby ukończonych pakietów, jeśli brakuje jednego koniecznego elementu.
+
+W modelu A oznacza dostęp do wzorów, B dostęp do instrukcji, C dostęp do sprawdzenia. Oceniamy pięć umownych okien, oznaczonych literami i, ii, iii, iv, v. Są to neutralne jednostki dydaktyczne, bez odpowiednika w godzinach pracy placówki. Warunkiem gotowości papierowego procesu w danym oknie jest łączne spełnienie A, B i C. Dla każdej rubryki wpisujemy tak, nie albo brak danych. Przyjęty warunek jest regułą ćwiczenia, nie oficjalnym wskaźnikiem WHO lub wymaganiem klinicznym.
+
+Osobna dostępność A to liczba okien, w których A jest potwierdzone. Osobna dostępność B i C jest obliczana analogicznie. Wspólna gotowość wymaga jednoczesnego potwierdzenia wszystkich trzech. W języku zbiorów jest przecięciem A, B i C. Jest to inna wielkość niż ich unia, czyli okresy, w których choć jeden element występuje. Gdy plan wymaga wszystkich trzech, unia nie wystarcza do wykonania zadania. Zsumowanie liczby wystąpień i podzielenie przez trzy daje średnią osobnych liczebności, nie liczbę kompletnych okien.
+
+Przykład: A jest dostępne w oknach i, ii i iii, B w iii, iv i v, C w i, ii i iv. Każdy element ma trzy potwierdzone okna, czyli 3/5 = 60%. Wspólne przecięcie A i B obejmuje tylko iii, ale C nie jest wtedy dostępne. Wspólne przecięcie wszystkich trzech jest puste. Mimo że każdy zasób występuje przez większość okien, w żadnym nie ma kompletu. Pojedyncze 60% nie oddaje tego problemu. Jeżeli A, B i C występują w tych samych trzech oknach i, ii, iii, osobne wskaźniki pozostają po 60%, a wspólna gotowość wynosi również 60%. To organizacja dostępności decyduje o różnicy w modelu.
+
+#### 📝 Brak potwierdzenia a brak zasobu
+
+W tabeli mogą znajdować się nieznane wartości. Wpis „?” oznacza brak wiarygodnej informacji dla danego okna, a nie wartość „nie”. Jeżeli A i B są potwierdzone, a C nieznane, nie możemy uznać kompletnej gotowości za potwierdzoną. Nie możemy też powiedzieć, że komplet zdecydowanie nie istniał. W modelu, w którym „?” może oznaczać dowolny z dwóch stanów, okno jest możliwe do skompletowania, ale niepotwierdzone.
+
+Jeżeli A ma wartość „nie”, B i C są nieznane, okno nie spełnia przyjętego warunku wspólnej gotowości. Nawet potwierdzenie B oraz C nie zmienia braku A. Z drugiej strony, przy trzech wartościach „tak” warunek dostępności jest spełniony. Wciąż nie oznacza to wykonania zadania ani pomyślnego rezultatu. Gotowość w papierowym ćwiczeniu nie jest liczbą zrealizowanych usług, a tym bardziej wyników zdrowotnych. Te cechy trzeba sprawdzić osobno.
+
+| A | B | C | Status warunku w modelu |
+|---|---|---|---|
+| Tak | Tak | Tak | Potwierdzony komplet |
+| Tak | Tak | ? | Możliwy, niepotwierdzony |
+| Nie | Tak | ? | Niekompletny z powodu A |
+| ? | ? | ? | Brak rozstrzygnięcia |
+| Tak | Nie | Tak | Niekompletny z powodu B |
+
+Granice logiczne dla całej tablicy otrzymujemy, licząc pewne komplety i możliwe komplety. Minimum to liczba potwierdzonych kompletnych okien. Maksimum to liczba okien bez stwierdzonego „nie”, w tym wszystkie potwierdzone. Przy takim modelowym założeniu każde nieznane pole może być tak lub nie; nie przypisujemy prawdopodobieństwa konkretnej możliwości. To nie jest statystyczny przedział ufności ani ocena niepełności w konkretnym rzeczywistym systemie świadczeń. Jest to sposób jawnego opisania granic informacji.
+
+#### 🗺️ Diagram interpretacji
+
+~~~mermaid
+flowchart TD
+ A["Nazwij modelowy proces i zakres czasu"] --> B["Sprawdź potrzebne elementy w każdym oknie"]
+ B --> C{"Czy każdy element ma stan tak?"}
+ C -->|Tak| D["Potwierdzony komplet"]
+ C -->|Nie| E{"Czy co najmniej jeden ma stan nie?"}
+ E -->|Tak| F["Stwierdzona niekompletność"]
+ E -->|Nie| G["Możliwy komplet, brak potwierdzenia"]
+ D --> H["Policz minimum i maksimum"]
+ F --> H
+ G --> H
+ H --> I["Oddziel gotowość od wykonania i jakości"]
+~~~
+
+Alternatywa tekstowa: najpierw definiujemy proces, elementy i zakres czasu. W każdym oknie sprawdzamy, czy wszystkie warunki potwierdzono, czy co najmniej jeden jest niespełniony, czy występują wyłącznie niewiadome bez potwierdzonego braku. Następnie liczymy potwierdzone i możliwe komplety, osobno opisując niewiadome. Gotowości nie utożsamiamy z wykonaniem ani jakością. Schemat nie organizuje opieki nad osobami i nie określa decyzji klinicznych.
+
+#### ✍️ Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował sześć neutralnych okien pracowni. W każdym wymagana jest dostępność trzech elementów. Dla czytelności zapisano ich umowne nazwy, nie dane placówki.
+
+| Okno | Wzór A | Instrukcja B | Sprawdzenie C | Wspólny komplet |
+|---|---|---|---|---|
+| i | Tak | Tak | Tak | ? |
+| ii | Tak | Tak | Nie | ? |
+| iii | Nie | Tak | Tak | ? |
+| iv | Tak | ? | Tak | ? |
+| v | Tak | Nie | Tak | ? |
+| vi | ? | Tak | Tak | ? |
+
+Krok 1. Osobne liczby potwierdzonych obecności: A występuje w i, ii, iv, v, czyli czterokrotnie, B w i, ii, iii, vi, czyli czterokrotnie, C w i, iii, iv, v, vi, czyli pięciokrotnie. Każdą liczbę odnosimy do sześciu zaplanowanych okien i wskazujemy nieznane elementy. A ma cztery potwierdzone obecności i jedną niewiadomą, B cztery i jedną niewiadomą, C pięć i żadnej niewiadomej. Nie obliczamy pięciu pewnych obecności A ani B.
+
+Krok 2. Pewny komplet występuje tylko w i. Okna ii, iii i v mają przynajmniej jedno „nie”, więc nie spełniają warunku. Okna iv i vi mają jeden nieustalony element, zaś pozostałe są potwierdzone. Są możliwymi kompletami, nie pewnymi. Minimum wspólnej gotowości to jedno okno, czyli 1/6 ≈ 16,7%. Maksimum przy tym modelowym założeniu to trzy okna, czyli 3/6 = 50%. Nie wiemy, gdzie w obrębie tych granic znajduje się rzeczywista wartość tablicy.
+
+Krok 3. Pojawia się informacja, że B w iv było „tak”, a A w vi „nie”. Po udokumentowaniu pochodzenia tych danych minimum i maksimum pokrywają się: pełne okna i oraz iv, czyli 2/6 = 33,3%. Nowe dane zmieniają zakres niepewności, a nie przeszłą rzeczywistość. Jeśli porównujemy raporty wydane przed i po uzupełnieniu, zaznaczamy, że aktualizacja dotyczyła informacji o tych samych oknach. Nie ogłaszamy z tego powodu wzrostu dostępności w czasie.
+
+Krok 4. Fikcyjna osoba koordynująca proponuje przynieść więcej wzorów A do okna ii. Nie rozwiązuje to braku C w tym oknie. Przed zmianą organizacyjną należałoby ustalić brakujący element i sprawdzić, czy można go zgodnie z przyjętymi zasadami zapewnić. Priorytetem jest rzetelne rozpoznanie bariery, nie poprawienie jednego wybranego wskaźnika dla prezentacji. W rzeczywistej opiece takie zmiany należą do osób odpowiedzialnych za jakość, bezpieczeństwo i zasoby; nie wykorzystujemy papierowego modelu do decyzji o przyjęciu konkretnej osoby.
+
+Krok 5. Krótki przekaz: „W pierwotnej tablicy potwierdzono jedno z sześciu kompletnych okien; dwa kolejne pozostawały możliwe, niepotwierdzone. Po aktualizacji potwierdzono dwa komplety. Nie ustalono liczby pakietów wykonanych w tych oknach ani ich jakości. Trzy elementy należy nadal raportować osobno.” Uczestnik nie zaokrągla nieznanych danych w sposób sztucznie zwiększający gotowość.
+
+#### 🧑‍🏫 Zadania samodzielne
+
+1. Cztery okna: A dostępne w 1,2,3; B w 2,3,4; C w 1,3,4. Oblicz osobne wskaźniki i wspólny komplet. Wyjaśnij różnicę między unią i przecięciem.
+2. Pięć okien o statusach A/B/C: tak/tak/tak; tak/?/tak; nie/tak/?; ?/?/tak; tak/nie/tak. Wyznacz potwierdzony i maksymalny możliwy zakres kompletności. Czy maksymalny wynik jest dowodem faktycznej liczby kompletnych okien?
+3. Dwa modelowe raporty mają identyczne osobne wskaźniki dostępności, lecz w pierwszym każde potwierdzone okno dotyczy tego samego zestawu zasobów, a w drugim zasoby występują w różnych oknach. Wskaż, jakiego dodatkowego zestawienia potrzeba i dlaczego nie wolno wnioskować o równości możliwości wykonania.
+4. Starszy raport placówki jest opisany jako kompletny, ale nowa fikcyjna relacja dotyczy nagłego poważnego pogorszenia neurologicznego i braku informacji o zasobach. Kolega chce najpierw policzyć wskaźnik. Wyjaśnij, dlaczego taki wskaźnik nie jest kryterium czekania i dlaczego w rzeczywistym stanie alarmowym należy uruchomić odpowiednią pilną pomoc. Nie proponuj diagnostyki, leczenia ani transportu.
+
+#### ✅ Klucz odpowiedzi i rubryka formacyjna
+
+1. Każdy element ma 3/4 = 75%. Wspólny komplet obejmuje tylko okno 3, czyli 1/4 = 25%. Unia obejmuje wszystkie cztery okna, lecz nie gwarantuje obecności wszystkich elementów.
+2. Potwierdzony komplet jest jeden z pięciu, 20%. Możliwe, lecz niepotwierdzone są okna 2 i 4. Maksimum to trzy z pięciu, 60%. Okna 3 i 5 wykluczają komplet z powodu znanego „nie”. Maksimum jest granicą logiczną, nie faktycznie zaobserwowanym wynikiem.
+3. Potrzeba tabeli współwystępowania elementów w tym samym oknie i z tym samym odniesieniem. Osobne wskaźniki nie kodują układu przecięć. Nawet wspólna gotowość nie potwierdza jeszcze wykonania i jakości, dlatego tę informację również należy zebrać oddzielnie w odpowiednim systemie organizacyjnym.
+4. Raport opisuje zasoby, nie stan człowieka i nie indywidualną pilność. W rzeczywistej sytuacji nagłego zagrożenia natychmiastowa pomoc, w Polsce 112/999, w placówce lokalna ścieżka; nie czekać na obliczenie wskaźnika. Brak danych o zasobach nie uzasadnia fałszywego uspokojenia ani opóźnienia.
+
+| Kryterium | Punkty |
+|---|---:|
+| Osobna dostępność, przecięcie i unia | 0–3 |
+| Granice modelowych kompletów i status braku | 0–3 |
+| Zakres informacji i odrębność wykonania/jakości | 0–3 |
+| Bezpieczeństwo oraz granice użycia wskaźnika | 0–3 |
+
+Trzy punkty oznaczają kompletną poprawną odpowiedź z uzasadnieniem; dwa – odpowiedź poprawną z drobnym brakiem; jeden – częściowe rozpoznanie; zero – brak prawidłowej odpowiedzi. Błąd krytyczny to opóźnianie pomocy dla obliczeń lub użycie modelu do podejmowania decyzji klinicznych. Wymaga powtórki niezależnie od punktów. Ocena jest formacyjna, nie zmienia konfiguracji Moodle.
+
+#### 🌐 Źródła i materiały wielojęzyczne
+
+- [5] WHO, [Service availability and readiness assessment (SARA)](https://www.who.int/data/data-collection-tools/service-availability-and-readiness-assessment-%28sara%29), międzynarodowe, angielski, metodologia systemowa. Model okien jest autorski, nie reprodukuje indeksu SARA.
+- [6] WHO, [Harmonized Health Facility Assessment – Introduction](https://www.who.int/data/data-collection-tools/harmonized-health-facility-assessment/introduction), międzynarodowe, angielski, metodologia oceny dostępności i zdolności placówek.
+- [7] WHO, [IGAP 2022–2031 implementation toolkit](https://www.who.int/publications/i/item/9789240096356), 8.07.2024, angielski, kontekst równości dostępu oraz planowania usług neurologicznych.
+- [8] NZIP, [Dostupnost zdravotní péče](https://www.nzip.cz/rejstrikovy-pojem/188), Czechy, czeski, portal publiczny objaśniający różne wymiary dostępności; nie przenosimy czeskich regulacji do Polski.
+- [9] ILAE, WFN i IBE, [Where are we after one year of IGAP?](https://www.youtube.com/watch?v=juVxlazTASA), międzynarodowe, angielski, webinar z 14.07.2023 opublikowany na kanale International League Against Epilepsy. Przykład współpracy instytucjonalnej, nie dowód zrealizowania wszystkich celów.
+- [10] KEMRI-Wellcome Trust, [Epilepsy Pathway Innovation in Africa – Stories of resilience](https://www.youtube.com/watch?v=qegnJQijN54), Kenia, angielski, film projektu z 9.04.2026. Przykład działań z udziałem organizacji i osób żyjących z chorobą, opis projektu nie zastępuje niezależnej oceny skuteczności.
+
+Wyniki źródłowe i opisy odnośników sprawdzono 25.12.2026; nie odtworzono filmów i nie kopiowano treści. Brak w tym przebiegu dostatecznie sprawdzonych tematycznych źródeł słowackich, rosyjskojęzycznych, chińskich i z obu Ameryk/Oceanii; pominięto je. Żaden materiał nie jest instrukcją samodzielnego organizowania świadczeń klinicznych. Najważniejsza umiejętność to jawne określenie mianownika, zgodnego zakresu oraz granic informacji, bez utożsamiania posiadania zasobu z dostępem człowieka do odpowiedniej pomocy.
+
 ## 18. Diagnostyka różnicowa i typowe błędy w warunkach ograniczonych zasobów
 
 ### 18.1. Błędy systemowe i kliniczne
