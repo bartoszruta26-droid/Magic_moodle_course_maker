@@ -3765,7 +3765,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.14. Współpraca duchownego z personelem medycznym
 - Plik: `63_14_wspolpraca_duchownego_z_personelem_medycznym.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_14_wspolpraca_duchownego_z_personelem_medycznym.md)
 
 #### 63.15. Granice kompetencji duszpasterza
 - Plik: `63_15_granice_kompetencji_duszpasterza.md`
