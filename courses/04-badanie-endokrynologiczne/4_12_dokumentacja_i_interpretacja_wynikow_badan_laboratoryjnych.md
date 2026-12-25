@@ -523,6 +523,131 @@ W praktyce należy korzystać z odpowiednich, aktualnych danych biologicznej zmi
 
 Delta check to porównanie bieżącego wyniku z wcześniejszym wynikiem tej samej osoby w określonym przedziale czasu. Znaczna różnica może wskazywać na rzeczywistą zmianę kliniczną, ale również na pomylenie próbki, błąd pobrania, interferencję lub zmianę metody. Delta check jest narzędziem bezpieczeństwa i kontroli jakości, nie automatycznym rozpoznaniem.
 
+#### 10.4.1. 📊 Warsztat delta check: zmiana bezwzględna, względna, okno czasu i nieocenialna para wyników
+
+**Cele i czas:** po 75–90 minutach uczestnik rozróżnia kontrolę delty od wartości zmiany referencyjnej (RCV), przedziału referencyjnego i progu krytycznego. Potrafi wyjaśnić znaczenie różnicy i procentu oraz to, od której wartości liczony jest procent. Umie rozpoznać sytuację, w której program nie powinien traktować dwóch rekordów jako porównywalnej pary. Odróżnia alert od potwierdzonego błędu, a brak alertu od pewności prawidłowego wyniku. Potrafi przygotować krótkie zgłoszenie do właściwego laboratorium bez samodzielnej autoryzacji lub interpretacji klinicznej.
+
+Wszystkie osoby, wartości, jednostki i reguły w tym ćwiczeniu są fikcyjne. Używamy papieru i kalkulatora. Nie pobieramy ani nie analizujemy rzeczywistych próbek, nie modyfikujemy systemu laboratoryjnego, nie wyznaczamy rzeczywistych limitów dla hormonów, nie projektujemy automatycznej autoryzacji ani nie podejmujemy decyzji o leczeniu. Przy nagłym zagrożeniu zdrowia lub życia właściwa fachowa pomoc ma pierwszeństwo, niezależnie od statusu kontroli delty.
+
+##### 1. Co właściwie mierzy delta check?
+
+Wynik laboratoryjny opisuje oznaczenie określonego analitu w konkretnym materiale, określoną metodą i w danych warunkach. Porównanie dwóch wyników tej samej osoby może zwrócić uwagę na niespodziewaną zmianę. Delta check jest narzędziem weryfikacji jakości, wykorzystywanym przez laboratoria do sprawdzania różnic między kolejnymi wynikami w odniesieniu do lokalnie ustalonych reguł. Standard CLSI EP33, wydanie drugie z 2023 r., przedstawia podejście do wyboru reguł, ustalania limitów, postępowania z alertami oraz oceny skuteczności systemu. W tym warsztacie korzystamy z publicznego opisu standardu, nie odtwarzamy płatnej treści i nie ustalamy limitów dla prawdziwego laboratorium.
+
+Różnica może powstać z wielu przyczyn. Jedną z nich jest rzeczywista zmiana stężenia u człowieka; inne to zmiana czasu pobrania, materiału, metody, interferencja, problem z tożsamością próbki, błąd w danych lub odmienny kontekst kliniczny. W niektórych oznaczeniach hormonalnych występuje rytm dobowy, wydzielanie pulsacyjne lub zmienność zależna od etapu życia i innych okoliczności. Nie ma jednej uniwersalnej granicy delty dla wszystkich hormonów. Przekroczenie przyjętego limitu nie jest dowodem pomylenia próbki, a brak przekroczenia nie dowodzi, że próbka na pewno należy do wskazanej osoby.
+
+To rozróżnienie jest niezwykle ważne w edukacji. Uczestnik nie powinien mówić „wynik jest zły, bo różnica jest duża”, lecz „w fikcyjnym modelu różnica przekracza wskazany limit reguły; trzeba sprawdzić, czy porównywane dane są zgodne i czy właściwa osoba dokonała weryfikacji”. Takie sformułowanie jest bardziej precyzyjne, nie obarcza z góry laboratorium ani pacjenta i zachowuje granice kompetencji.
+
+##### 2. Cztery różne kryteria
+
+| Kryterium | Pytanie, na które odpowiada | Czego sam fakt nie rozstrzyga |
+|---|---|---|
+| Przedział referencyjny | Jak wynik odnosi się do określonej populacji referencyjnej i metody? | Czy doszło do niespodziewanej zmiany w czasie |
+| RCV | Czy zmiana wykracza poza to, czego oczekuje się przy określonych założeniach zmienności biologicznej i analitycznej? | Czy wystąpiła pomyłka próbki lub konkretna choroba |
+| Delta check | Czy różnica spełnia lokalnie przyjęty warunek weryfikacji? | Jaka jest ostateczna przyczyna zmiany |
+| Wynik krytyczny | Czy według właściwej procedury wynik wymaga pilnego przekazania ze względu na zagrożenie? | Czy zmiana względem poprzedniej wartości była duża |
+
+Pojęcia te mogą dotyczyć tego samego wyniku, ale nie są równoważne. Wynik może mieścić się w przedziale referencyjnym, a mimo to wzbudzać pytanie ze względu na porównanie z wcześniejszym pomiarem. Wynik krytyczny może nie wywołać alertu delty, jeżeli poprzedni był podobny. Nie wolno wtedy wyciągać wniosku, że nie ma potrzeby pilnej reakcji. Właściwe reguły komunikowania wyników krytycznych obowiązują niezależnie od kontroli różnicy.
+
+RCV uwzględnia określony model zmienności biologicznej wewnątrzosobniczej i analitycznej. Dane EFLM mogą wspierać rozważania o zmienności, przy odpowiedniej ocenie jakości danych i kontekstu. Delta check jest szerszą rodziną reguł operacyjnych; w zależności od laboratorium mogą być one oparte na różnicach, proporcjach, zmianach w czasie lub innych informacjach. Nie należy utożsamiać wszystkich progów delta check z jednym wzorem RCV. Wprowadzanie takich reguł wymaga walidacji przez laboratorium. W polskich warunkach czynności laboratoryjne, jakość, interpretacja i autoryzacja podlegają odpowiednim przepisom, w tym rozporządzeniu Ministra Zdrowia z 30 czerwca 2025 r. w sprawie standardów jakości dla laboratoriów.
+
+##### 3. 🧮 Trzy obliczenia, trzy pytania
+
+Dwie szkolne wartości oznaczmy x₀ (poprzednia) i x₁ (bieżąca). Obie są w tych samych abstrakcyjnych jednostkach A.
+
+Różnica z kierunkiem: Δ = x₁ − x₀. Dodatnia oznacza wzrost wartości liczbowej, ujemna spadek. Wielkość bezwzględna różnicy to |Δ|.
+
+Zmiana względna względem poprzedniej wartości: 100 × (x₁ − x₀) / x₀. Obliczenie to w szkolnym modelu jest dopuszczalne dla dodatniej, określonej liczbowo wartości x₀ w tej samej skali. Gdy wartość początkowa wynosi zero lub nie jest dokładnie znana, wzór nie daje prawidłowego wyniku procentowego; nie zastępujemy mianownika dowolną liczbą.
+
+Zmiana na jednostkę czasu: (x₁ − x₀) / (t₁ − t₀), przy poprawnie ustalonym i dodatnim odstępie czasu. To średnia różnica przypadająca na jednostkę czasu, nie dowód, że przebieg był liniowy lub że obserwowany trend utrzyma się w przyszłości.
+
+| Poprzedni wynik A | Bieżący wynik A | Δ | Zmiana względem x₀ |
+|---:|---:|---:|---:|
+| 20 | 30 | +10 | +50% |
+| 100 | 110 | +10 | +10% |
+| 30 | 20 | −10 | −33,3% |
+| 0 | 10 | +10 | Nieokreślona dla tego wzoru |
+
+Pierwsze dwa wiersze mają identyczną różnicę w jednostkach, lecz różny procent. Pierwszy i trzeci przedstawiają tę samą odległość pomiędzy wartościami, ale przeciwny kierunek i nieidentyczną wartość procentową, ponieważ zmienił się mianownik. Nie wolno twierdzić, że wzrost o 50% i następny spadek o 50% automatycznie sprowadzają wynik do poziomu początkowego. Wzrost 20 → 30 wynosi 50%, a powrót 30 → 20 jest spadkiem o około 33,3%. Ma to zastosowanie w nauce odczytu trendów, ale nie oznacza interpretacji klinicznej tych wielkości.
+
+Gdy raport zawiera tekst „<5 A”, wartość jest ograniczona z góry, nie stanowi dokładnej liczby 5 ani 0. Dlatego nie wolno w miejsce znaku ograniczenia automatycznie wprowadzać 5 i obliczać dokładnego procentu. Podobnie raport „powyżej zakresu” nie jest dokładnym stężeniem równym granicy metody. W zależności od reguł systemu takie przypadki mogą wymagać odrębnego rozpatrzenia. Kursant zapisuje rodzaj ograniczenia, a nie dopisuje cyfry.
+
+##### 4. 🗂️ Przykład rozwiązany: kiedy reguły nie wolno zastosować
+
+Fikcyjna pracownia edukacyjna ustaliła warunki modelu D. Kryterium: dwa wyniki tego samego analitu, od tego samego fikcyjnego pacjenta, z dwóch rzeczywistych w scenariuszu pobrań, w tej samej umownej jednostce i metodzie, o zweryfikowanym statusie, w oknie najwyżej 7 dni. Reguła szkoleniowa D zgłasza alert wyłącznie wtedy, gdy |Δ| > 10 A. To całkowicie wymyślona granica, nie odpowiadająca żadnemu rzeczywistemu parametrowi. Nie używać jej do pracy klinicznej.
+
+| Para | Poprzedni rekord | Bieżący rekord | Czas między pobraniami | Status w modelu |
+|---|---|---|---|---|
+| P1 | 20 A, metoda M | 31 A, metoda M | 3 dni, osobne pobrania | Porównywalne; alert |
+| P2 | 20 A, metoda M | 30 A, metoda M | 3 dni, osobne pobrania | Porównywalne; brak alertu |
+| P3 | 20 A, metoda M | 31 A, metoda N | 3 dni, osobne pobrania | Brak potwierdzonej porównywalności |
+| P4 | 20 A, metoda M | 31 A, metoda M | 11 dni, osobne pobrania | Poza oknem reguły |
+| P5 | brak historycznej wartości | 31 A, metoda M | nieznany | Nieocenialne |
+| P6 | 20 A, metoda M | 31 A, metoda M | Ten sam materiał, korekta raportu | To nie para nowych pobrań |
+
+**Krok 1 — oddziel porównywalność od obliczenia.** P1 i P2 spełniają warunki szkolnego modelu. Δ w P1 wynosi +11, a w P2 +10. Warunek zapisano jako „większa niż 10”, nie „większa lub równa 10”. P1 uruchamia alert, P2 nie. To wynik zastosowania jawnej reguły, a nie dowód zdarzenia klinicznego.
+
+**Krok 2 — nie traktuj niewłaściwych danych jako wartości porównywalnych.** W P3 jednostki są takie same, lecz metoda różna. Zmiana metody może być istotna dla porównania; nie ma w karcie potwierdzonej zgodności metody M i N. Wolno zauważyć różnicę samych liczb, ale nie wolno traktować jej automatycznie jako delty spełniającej warunki D. W P4 liczby pasują, jednak odstęp między pobraniami przekracza okno tej reguły. Ograniczenie do określonego okna nie znaczy, że 11-dniowy trend nie ma żadnego znaczenia klinicznego; po prostu szkolnej kontroli D nie należy do niego przypisywać.
+
+**Krok 3 — brak historii i korekty to odrębne sytuacje.** P5 niewykonalne obliczenie, bo nie mamy wartości początkowej. Nie wprowadzamy zera. P6 to korekta jednego raportu odnosząca się do tego samego materiału; nie opisuje dwóch pomiarów fizjologicznych po tygodniu. Należy ustalić aktualny raport i jego status, a nie tworzyć ze zmiany wersji wyniku trend biologiczny.
+
+**Krok 4 — poprawny przekaz.** „W parze P1 delta +11 A spełnia warunek szkolnego alertu. Przyczyny nie ustalono. P2 nie spełnia tego warunku. P3, P4 i P5 nieocenialne według reguły D z odmiennych powodów. P6 dotyczy korekty tego samego materiału”. Nie odczytujemy alertu jako rozpoznania. W rzeczywistej sytuacji właściwy diagnosta i zespół kliniczny prowadzą ocenę według ustalonych miejscowo zasad.
+
+```mermaid
+flowchart TD
+ A[Bieżący raport i poprzedni wynik] --> B{Ta sama osoba, analit i zgodne metadane?}
+ B -->|Nie| C[Nie obliczaj porównywalnej delty]
+ B -->|Tak| D{Historia w oknie reguły?}
+ D -->|Nie| E[Reguła nieocenialna]
+ D -->|Tak| F[Odczytaj obliczenie i warunek alertu]
+ F --> G{Alert wystąpił?}
+ G -->|Tak| H[Przekaz do uprawnionego laboratorium]
+ G -->|Nie| I[Brak alertu nie potwierdza pełnej jakości]
+ C --> H
+ E --> H
+ H --> J[Dokumentuj status i ograniczenia]
+```
+
+**Tekst alternatywny:** zacznij od aktualnego i wcześniejszego raportu. Sprawdź zgodność osoby, analitu, jednostki, metody i statusu materiału. Jeżeli nie są zgodne, nie stosuj automatycznie delty. Sprawdź przedział czasu. Dla pary uprawnionej do porównania odczytaj obliczenie i warunek alertu. Alert wymaga przekazania do właściwego laboratorium; jego brak nie jest potwierdzeniem pełnej jakości. Jeżeli nie ma danych do porównania, odnotuj ograniczenie zamiast oznaczać wynik jako prawidłowy.
+
+##### 5. Alert a rzeczywisty błąd
+
+Wyobraźmy sobie 20 szkolnych par, dla których fikcyjny niezależny audyt ustalił obecność lub brak problemu z tożsamością próbki. Alerty pojawiły się w 6 parach. W 2 spośród nich audyt potwierdził taki problem. W pozostałych 4 alertowanych parach nie potwierdził go. W 14 parach bez alertu wystąpił jeszcze jeden potwierdzony problem. W tym modelu łączna liczba potwierdzonych problemów wynosi 3. Alert wychwycił 2/3, a 1/3 nie. Z 6 alertów tylko 2 są zgodne z tym konkretnym, wąsko zdefiniowanym kryterium audytu. Nie oznacza to, że pozostałe alerty są bezużyteczne — mogły wskazywać na rzeczywistą zmianę kliniczną lub inny rodzaj niezgodności — ale tu audyt dotyczył wyłącznie tożsamości próbki.
+
+Badania nad skutecznością delta check wskazują, że wyniki zależą od populacji, testu i reguły, a błędne alerty mogą również zwiększać nakład pracy. Przykładowe badanie zespołu z Chin z 2022 r. dotyczyło porównania metod wykrywania pomyłek w danych hematologicznych; nie jest dowodem skuteczności tej samej metody w endokrynologii. Międzynarodowe rozwiązania laboratoryjne wymagają lokalnej oceny przydatności. W naszym warsztacie nie tworzymy ani nie wdrażamy algorytmu, lecz uczymy się poprawnie czytać status reguły i rozumieć ograniczenia takiej kontroli.
+
+##### 6. ✍️ Zadania
+
+1. **Różne mianowniki:** pary 40 → 60 A i 80 → 100 A. Oblicz delty i procenty względem wartości początkowej. Wyjaśnij różnicę.
+2. **Warunek nierówności:** reguła D w fikcyjnej karcie brzmi |Δ| > 10 A; wartości 15 → 25 A oraz 25 → 14 A. Określ kierunek, wielkość i status obu par, przy spełnionych pozostałych warunkach.
+3. **Niepełna wartość:** poprzedni raport „<8 A”, bieżący 16 A. Uczestnik zapisuje dokładną zmianę +100%. Wskaż błąd i sposób odnotowania ograniczenia.
+4. **Czas a wersja:** pierwszy wynik 20 A, skorygowany 35 A w raporcie z innej godziny dotyczący tego samego materiału. Czy można obliczyć tempo zmiany biologicznej z godzin wydania raportu? Porównaj to z dwiema oddzielnymi próbkami.
+5. **Alerty:** w hipotetycznych 12 ocenialnych parach alertowano cztery. Niezależny audyt potwierdził problem tożsamości w jednej alertowanej i jednej niealertowanej parze. Ile znanych problemów nie zasygnalizowano? Dlaczego alert nie potwierdza błędu?
+6. **Krytyczny wynik:** karta fikcyjnego laboratorium oznacza bieżący wynik jako krytyczny, a delta nie przekracza progu. Jak przekazać tę informację i czego nie wnioskować? Bez ustalania progu lub leczenia.
+
+##### 7. ✅ Klucz i rubryka
+
+1. Obie delty +20 A; pierwsza +50%, druga +25%. Mianowniki różne. 
+2. 15 → 25: +10, |Δ| = 10, brak alertu. 25 → 14: −11, |Δ| = 11, alert. Warunek jest ścisły, nie zależy od kierunku w tej fikcyjnej regule.
+3. „<8” nie oznacza dokładnie 8; brak określonej liczbowo wartości do obliczenia podanego procentu. Zaznaczyć ograniczenie i odrębnie przekazać raport.
+4. Nie. Dwie godziny wydania dotyczą wersji jednego materiału, nie dwóch chwil pobrania. Przy oddzielnych próbkach należy ustalić czasy pobrań i porównywalność.
+5. Jednego znanego problemu nie zasygnalizowano. Alert może wskazywać inną przyczynę zmiany; niezależna weryfikacja jest potrzebna do oceny rodzaju problemu.
+6. Wynik krytyczny przekazać niezwłocznie zgodnie z właściwą procedurą; brak alertu delty nie oznacza braku zagrożenia ani nie powinien opóźniać pomocy. Uczestnik nie wybiera terapii.
+
+Po 2 pkt na zadanie (1 za prawidłowy wynik/rozróżnienie, 1 za uzasadnienie i ograniczenie). Razem 12 pkt, proponowany próg ćwiczeniowy 9/12 po poprawieniu błędów krytycznych. Są nimi m.in. potraktowanie braku historii jako zera, dopisanie wartości z raportu ograniczonego, uznanie braku alertu delty za dowód bezpieczeństwa wyniku krytycznego, samodzielna autoryzacja lub zmiana terapii. Prowadzący wskazuje konkretne pole wymagające rozróżnienia i proponuje analogiczną kartę do kolejnej próby. Punktacja nie nadaje kompetencji laboratoryjnych.
+
+##### 8. 📚 Słownik i źródła
+
+**Delta:** różnica z określonym kierunkiem. **Delta check:** narzędzie jakości porównujące kolejne wyniki tej samej osoby według ustalonego kryterium. **Okno czasu:** dopuszczalny w danej regule odstęp pomiędzy zdarzeniami pomiarowymi. **Alert:** informacja o spełnieniu określonego warunku; sam nie rozpoznaje przyczyny. **RCV:** wartość zmiany rozpatrywana przy określonych założeniach zmienności analitycznej i biologicznej. **Nieocenialne:** reguły nie zastosowano prawidłowo z powodu ograniczeń danych; nie jest synonimem wyniku ujemnego.
+
+- [CLSI EP33, Use of Delta Checks in the Medical Laboratory, wyd. 2, 2023](https://clsi.org/shop/standards/ep33/), publiczny opis standardu, zasady wyboru i oceny reguł.
+- [Rozporządzenie Ministra Zdrowia z 30.06.2025 w sprawie standardów jakości dla laboratoriów](https://eli.gov.pl/eli/DU/2025/961/ogl), polskie podstawy jakości i autoryzacji; weryfikować obowiązujące brzmienie przed zastosowaniem.
+- [Croatian Society of Medical Biochemistry and Laboratory Medicine, krajowe rekomendacje autowalidacji](https://hrcak.srce.hr/clanak/486919), Chorwacja, specjalistyczny materiał o ograniczeniach czasu i porównywalności delta check; nie jest polską instrukcją wdrożeniową.
+- [A highly accurate delta check method using deep learning for detection of sample mix-up in the clinical laboratory, 2022](https://pubmed.ncbi.nlm.nih.gov/34963042/), pierwotne badanie laboratoriów hematologicznych w Chinach, przykładowe ograniczenia uogólnienia na inne anality.
+- [EFLM, EuroLabNews wrzesień–październik 2026](https://www.eflm.eu/upload/docs/2026-Sep-Oct-EuroLabNews.pdf#page=9), europejskie omówienie danych zmienności biologicznej i ich wykorzystania; materiał instytucjonalny, nie uniwersalny próg.
+- [WHO: Why quality management matters in health laboratories?, YouTube](https://www.youtube.com/watch?v=WqBsVYxbuag), angielski film Światowej Organizacji Zdrowia, 2.03.2017, ogólny kontekst jakości i odpowiedzialności systemowej. Opis i autor zweryfikowani, odtworzenie i prawa do kopiowania niepotwierdzone. Nie jest instrukcją wykonywania delta check.
+
+Źródła sprawdzono 25.12.2026. Przed wykorzystaniem materiału konieczna jest niezależna recenzja diagnosty laboratoryjnego i edukatora. Nie zastępuje on lokalnych procedur, walidacji ani klinicznej interpretacji.
+
 ### 10.5. Przykłady interpretacji trendu
 
 | Sytuacja | Możliwa interpretacja | Co sprawdzić |
