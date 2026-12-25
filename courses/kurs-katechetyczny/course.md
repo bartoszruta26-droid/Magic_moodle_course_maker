@@ -4349,7 +4349,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.11. Rozbieżności pomiędzy nauczaniem Kościoła Domowego a oficjalną doktryną katolicką
 - Plik: `74_11_rozbieznosci_pomiedzy_nauczaniem_kosciola_domowego_a_oficjalna_doktryna_katolicka.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](74_11_rozbieznosci_pomiedzy_nauczaniem_kosciola_domowego_a_oficjalna_doktryna_katolicka.md)
 
 ### Rozdział 75. Powierzenie urzędu biskupa diecezjalnego
 - Plik: `75_00_powierzenie_urzedu_biskupa_diecezjalnego.md`
