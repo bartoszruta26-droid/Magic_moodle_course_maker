@@ -5377,7 +5377,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.8. Przygotowanie celebracji
 - Plik: `93_08_przygotowanie_celebracji.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](93_08_przygotowanie_celebracji.md)
 
 #### 93.9. Plan rozwoju małżeństwa
 - Plik: `93_09_plan_rozwoju_malzenstwa.md`
