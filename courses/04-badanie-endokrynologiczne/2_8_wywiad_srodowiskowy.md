@@ -511,6 +511,96 @@ Jeżeli pacjent mieszka w pobliżu zakładu przemysłowego, składowiska, kopaln
 
 Występowanie podobnych objawów u kilku osób może uzasadniać zgłoszenie podejrzenia problemu środowiskowego właściwym instytucjom, ale nie dowodzi wspólnej przyczyny. Należy zachować ostrożność w komunikacji i nie rozpowszechniać niepotwierdzonych informacji o skażeniu.
 
+#### 11.4.1. 🗺️ Warsztat wywiadu: zgodność miejsca, czasu i rodzaju danych z mapy środowiskowej
+
+**Czas pracy: 105 minut.** Materiał wyłącznie na papierowych modelach. Nie mapujemy rzeczywistych adresów uczestników, nie wykorzystujemy pomiarów osobistych, nie wykonujemy badań środowiskowych i nie posługujemy się substancjami chemicznymi. Nie analizujemy rzeczywistego narażenia ani nie wyliczamy indywidualnej dawki, ryzyka czy rozpoznania. Symbole, wartości i jednostki odnoszą się do fikcyjnej mapy dostępności papierowych kart. W razie rzeczywistego nagłego zagrożenia pierwszeństwo ma wezwanie odpowiedniej pomocy, a nie uzupełnianie formularza.
+
+**Cele:** umiejętność odróżnienia danych punktowych stacji od opisu obszaru, odróżnienie momentu obserwacji od aktualności prezentacji, sprawdzenie rodzaju danych i zakresu czasowego względem relacji osoby, jawne opisanie braku dopasowania oraz zachowanie prywatności. Uczestnik potrafi wskazać, dlaczego samo określenie miejsca zamieszkania i odczyt publicznego indeksu nie stanowią dowodu indywidualnego narażenia.
+
+##### 1. Teoria: od publicznej informacji do ograniczonego kontekstu relacji
+
+Wywiad środowiskowy może uwzględniać historię okolic zamieszkania, charakter zajęć i zmiany w otoczeniu. Materiały amerykańskiej ATSDR [A] pokazują, jak uporządkowanie informacji środowiskowych i zawodowych wspiera identyfikację zagadnień, które mogą wymagać dalszej profesjonalnej oceny. Nie należy jednak zastępować relacji osoby danymi publicznego rejestru ani uważać każdego potencjalnego czynnika w otoczeniu za potwierdzone narażenie konkretnego człowieka. Opisujemy pochodzenie informacji, a nie wnioski o stanie organizmu.
+
+Przykładem są publiczne serwisy monitoringu jakości powietrza. Polska instytucja GIOŚ udostępnia bieżące informacje z określonych stacji, ich metadane oraz archiwalne zestawienia [B, C]. Czeski ČHMÚ wskazuje, że mapowane wartości mogą różnić się od wyniku konkretnej stacji, między innymi ze względu na sposób opracowania mapy [D]. Globalna baza WHO, w aktualizacji V8 z czerwca 2026 r., opisuje dane roczne reprezentujące średnie dla miast lub miejscowości i wyraźnie wskazuje ograniczenia porównywalności [E]. Odbiorca powinien więc najpierw ustalić, czy ogląda zapis jednej stacji, modelowaną mapę, zbiorcze zestawienie czy indeks, a także jaki zakres czasowy reprezentuje dana liczba. Nie wolno ich traktować jako wymiennych.
+
+Cztery odrębne pojęcia to punkt, obszar, czas i osoba. Punkt oznacza miejsce, którego dotyczy obserwacja źródłowa. Obszar to zasięg reprezentacji szacowanej lub zsumowanej według określonej metody. Czas informuje o okresie, do którego odnosi się wartość, a nie tylko o dacie publikacji. Osoba może w tym okresie przebywać w różnych miejscach. Nawet potwierdzone odpowiadanie miejsca i czasu nie jest jeszcze dowodem indywidualnej ilości narażenia. Model szkoleniowy sprawdza jedynie logiczne dopasowanie oznaczeń w dokumentach, bez wnioskowania o odpowiedzi biologicznej.
+
+W wywiadzie należy unikać pytań sugerujących odpowiedź i niepotrzebnie szczegółowych danych identyfikacyjnych. Jeżeli potrzebny jest zakres ogólny, można w fikcyjnym formularzu posłużyć się neutralną strefą P lub Q i przedziałem dat. W realnej opiece zastosowanie odpowiednich danych powinno być uzasadnione celem wywiadu i realizowane przez osobę posiadającą właściwe kompetencje oraz zgodnie z zasadami ochrony informacji. Nie przenosimy rzeczywistego adresu do zewnętrznych aplikacji w toku tego ćwiczenia.
+
+##### 2. 🔎 Przykład rozwiązany: mapka z trzema rodzajami wpisów
+
+Wyobraź sobie fikcyjne centrum wystawiennicze z dwiema strefami P i Q. Jego tablica wskazuje dostępność papierowych kart w abstrakcyjnych jednostkach K, bez związku z powietrzem, zdrowiem lub stężeniem substancji. Trzy okresy A, B i C są odrębnymi częściami kalendarza. W modelu dostępne są zapis punktu wewnątrz P i Q oraz obszarowe podsumowanie całego centrum.
+
+| Zapis | Rodzaj informacji | Strefa | Okres źródłowy | Wartość K |
+|---|---|---|---|---:|
+| M1 | punktowy | P | A | 12 |
+| M2 | punktowy | Q | A | 20 |
+| M3 | punktowy | P | B | 12 |
+| M4 | punktowy | Q | B | brak |
+| M5 | podsumowanie obszarowe | P i Q łącznie | A i B łącznie | 16 |
+| M6 | punktowy | Q | C | 20 |
+
+Karta fikcyjnego uczestnika gry podaje, że przebywał kolejno w P w okresie A, w Q w okresie B i w Q w okresie C. Zadanie nie polega na obliczeniu indywidualnej liczby zgromadzonych kart, ale na odnalezieniu wpisów zgodnych w trzech kryteriach: punktowy rodzaj źródła, określona strefa, ten sam okres. To jawnie zdefiniowana reguła ćwiczenia; w rzeczywistych wywiadach rodzaj potrzebnych informacji zależy od celu i dowodów, a nie od automatycznej decyzji na podstawie modelu.
+
+Dla P/A pasuje M1, dla Q/B brak odpowiedniej liczby w M4, dla Q/C pasuje M6. M2 opisuje Q, ale okres A, nie B; M3 opisuje B, ale strefę P, nie Q. Wpis M5 nie jest bezpośrednim zastępstwem dla M4, ponieważ ma większy zakres przestrzenny oraz czasowy i inny rodzaj informacji. Dla dwóch z trzech pozycji harmonogramu odnaleziono zgodny zapis źródłowy, czyli 66,7%. Jest to kompletność dopasowania dokumentów; nie odsetek okresu rzeczywistego narażenia. Żadna wartość na tablicy nie została zdefiniowana jako ilość przypisana konkretnemu uczestnikowi.
+
+Następnie wydano aktualizację mapy z dopiskiem „ostatnio odświeżono w okresie C”. Nie oznacza to, że M1, M2 i M3 zaczęły dotyczyć C. Ich metadane źródłowe pozostają niezmienione. M5 nadal jest podsumowaniem A i B. Data aktualizacji interfejsu nie może zastąpić daty pomiaru lub okresu, którego dotyczy. Jeżeli na ćwiczeniu posługujemy się dwoma zapisami o identycznej wartości K, np. M2 i M6, nie wolno wnioskować, że są to kopie jednego zdarzenia. W tym przypadku mają odrębne okresy, a zgodność wartości jest tylko zgodnością liczb.
+
+```mermaid
+flowchart TD
+    W["Fikcyjna relacja o miejscu i czasie"] --> D["Dopasowanie metadanych"]
+    Z["Źródło: punkt, obszar lub indeks"] --> D
+    T["Okres źródłowy"] --> D
+    P["Data publikacji osobno"] --> D
+    D --> S{"Czy zakres jest zgodny?"}
+    S -->|Tak| K["Zapis kontekstu środowiskowego"]
+    S -->|Nie lub brak| U["Oznacz ograniczenie"]
+    K --> N["Nie wyprowadzaj indywidualnego narażenia"]
+    U --> N
+```
+
+**Alternatywa tekstowa:** zestawiamy relację o miejscu i czasie z rodzajem źródła oraz jego okresem. Datę publikacji zapisujemy oddzielnie. Przy zgodności można udokumentować kontekst, przy braku zgodności wskazać ograniczenie. Nawet zgodny wpis nie jest dowodem indywidualnego narażenia ani rozpoznania.
+
+##### 3. 📋 Samodzielna praca: dwa różne harmonogramy
+
+Fikcyjna tabela całkiem innego centrum zawiera cztery wpisy punktowe: P/A = 9, P/B = 9, Q/A = 15, Q/B nieustalone. Dodatkowo opublikowano zestawienie całego centrum dla obu okresów o wartości 12, bez informacji o rozkładzie w strefach. Dwa kartoniki opisują odpowiednio harmonogram R: P/A i Q/B; oraz harmonogram S: Q/A i P/B.
+
+1. Wskaż dopasowane wpisy źródłowe dla obu harmonogramów i policz kompletność.
+2. Oceń twierdzenie, że ponieważ na mapie ogólnej znajduje się 12, obie osoby zgromadziły taką samą liczbę kart.
+3. Wyjaśnij, dlaczego liczba 12 nie pozwala zastąpić brakującego Q/B, nawet jeśli dwa znane wpisy P są równe.
+4. Zapisz notatkę o ograniczeniach porównania R i S, nie wymyślając brakującej liczby ani danych o osobach.
+
+**Klucz:** dla R jest jeden dopasowany wpis spośród dwóch, czyli 50%; dla S dwa z dwóch, czyli 100%. Podsumowanie obszarowe dotyczy innego zakresu. Nie przedstawia wyniku żadnego z modelowych uczestników ani nie umożliwia obliczenia brakującego Q/B bez dodatkowego uzasadnienia sposobu agregacji. Poprawna notatka: „Harmonogramy mają odmienne pokrycie dokumentacją punktową; brak wartości dla Q/B. Dostępne zestawienie obszarowe nie zastępuje brakującego wpisu. Nie ustalono indywidualnej liczby kart”. Nie wyliczamy różnicy rzekomej dawki, bo model nie dostarcza jej definicji.
+
+##### 4. Ćwiczenie z aktualizacji informacji
+
+Do dokumentów poprzedniego zadania dopisano wartość Q/B = 18, uzyskaną z wcześniej nieudostępnionego zapisu punktowego dotyczącego okresu B. Data udostępnienia to C. Podaj nową kompletność dla R i S i wyjaśnij, czy zmieniła się historia obecności w strefach.
+
+**Klucz:** oba harmonogramy mają teraz dwa dopasowane wpisy z dwóch. Kompletność R poprawiła się z 50% do 100%; kompletność S pozostaje bez zmiany. To uzupełnienie danych o wcześniejszym okresie B, a nie przesunięcie obecności na okres C. Zachowujemy osobno czas źródłowy oraz czas udostępnienia. Nie jest to dowód zmiany rzeczywistego narażenia ani stanu zdrowia.
+
+##### 5. Ćwiczenie rozmowy i rubryka
+
+Dorosły uczestnik wciela się w osobę czytającą fikcyjną mapę i mówi: „W mojej strefie na tablicy nie było danych, zatem wszystko było w porządku”. Odpowiedź powinna okazać zrozumienie, wskazać brak informacji, nie sugerować zagrożenia bez dowodów i nie uznawać strefy za bezpieczną tylko z powodu braku wpisu. Druga osoba odpowiada: „Brak wpisu oznacza, że nie mamy odpowiedniej obserwacji w tym zestawieniu; nie rozstrzyga to rzeczywistej sytuacji. Możemy zanotować, czego jeszcze nie ustalono, i przekazać kontekst właściwemu specjaliście”. Nie prowadzimy realnego wywiadu medycznego.
+
+- 3 pkt: zgodne dopasowanie miejsca, czasu i rodzaju źródła.
+- 3 pkt: poprawne obliczenia kompletności oraz mianowników.
+- 2 pkt: uzasadnienie, dlaczego podsumowanie nie zastępuje brakującej obserwacji punktowej.
+- 2 pkt: prawidłowe rozróżnienie daty udostępnienia i okresu źródłowego.
+- 2 pkt: język niestygmatyzujący, zachowanie prywatności i brak nieuprawnionej diagnozy.
+
+Suma 12 punktów, próg lokalnego ćwiczenia 8 pkt. Nie jest to potwierdzenie kompetencji do rzeczywistej oceny ekspozycji. W razie podania diagnozy, wyliczenia dawki lub sugerowania odroczenia pilnej pomocy należy ponownie omówić granice zadania.
+
+##### 6. 🌍 Źródła i materiały medialne
+
+- [A] ATSDR/CDC, Taking an Exposure History, USA, angielski: https://www.atsdr.cdc.gov/environmental-medicine/hcp/csemtakinganexposurehistory/ .
+- [B] GIOŚ, Polska, bieżące dane pomiarowe: https://powietrze.gios.gov.pl/pjp/current .
+- [C] GIOŚ, bank danych pomiarowych: https://powietrze.gios.gov.pl/pjp/archives?lang=pl . Przykład rozróżnienia danych archiwalnych i bieżących.
+- [D] Český hydrometeorologický ústav, Czechy, metodologia map i stacji, czeski: https://www.chmi.cz/namerena-data/data-z-mericich-stanic/aktualni-mapy-kvality-ovzdusi-cr .
+- [E] WHO Ambient Air Quality Database, globalne zestawienie, V8, 30 czerwca 2026, angielski: https://www.who.int/data/gho/data/themes/air-pollution/who-air-quality-database . Kontekst rocznych średnich i ograniczeń porównywalności.
+- [F] European Environment Agency, oficjalny YouTube, „EEA AskAnExpert – monitoring air pollution on the ground and in the air”, angielski: https://www.youtube.com/watch?v=ovqY28RC6QE . Sprawdzono publiczny tytuł i autorstwo; nie odtwarzano materiału, nie kopiowano treści ani nie potwierdzano licencji.
+
+Dostęp zweryfikowano 25 grudnia 2026 r. Porównaj opisy dwóch instytucjonalnych portali według okresu i zakresu przestrzennego danych, bez wprowadzania prawdziwych adresów i bez pobierania danych osób. Przed wykorzystaniem materiału w dydaktyce klinicznej wymagana jest niezależna recenzja specjalisty.
+
 ## 12. Ekspozycja na światło w porze nocnej i praca zmianowa
 
 ### 12.1. Rytm dobowy
