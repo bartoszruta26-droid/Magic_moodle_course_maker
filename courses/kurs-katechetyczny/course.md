@@ -2756,7 +2756,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.20. Doksologia końcowa
 - Plik: `46_20_doksologia_koncowa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_20_doksologia_koncowa.md)
 
 #### 46.21. Modlitwa Pańska
 - Plik: `46_21_modlitwa_panska.md`
