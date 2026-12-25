@@ -4726,7 +4726,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 83.1. Miłość jako postawa i decyzja
 - Plik: `83_01_milosc_jako_postawa_i_decyzja.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](83_01_milosc_jako_postawa_i_decyzja.md)
 
 #### 83.2. Przyjaźń małżeńska
 - Plik: `83_02_przyjazn_malzenska.md`
