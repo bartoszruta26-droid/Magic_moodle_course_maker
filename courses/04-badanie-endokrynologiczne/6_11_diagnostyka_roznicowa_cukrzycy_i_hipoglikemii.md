@@ -281,6 +281,90 @@ W typie 3c może dochodzić do utraty nie tylko komórek beta, ale również kom
 
 Proponowane kryteria Ewalda i Bretzela obejmują obecność niewydolności zewnątrzwydzielniczej trzustki, nieprawidłowości w obrazowaniu trzustki oraz brak autoprzeciwciał cukrzycy typu 1. Nie są to jednak uniwersalne kryteria bez ograniczeń; rozpoznanie powinno uwzględniać całokształt danych, ponieważ insulinooporność i cukrzyca typu 2 mogą współistnieć.
 
+#### 8.2.1. 🗓️ Cukrzyca trzustkowa: następstwo czasowe, stan wyjściowy i przypisanie przyczyny
+
+**Cel:** uczestnik potrafi odróżnić cukrzycę opisaną po zdarzeniu dotyczącym trzustki od przypisania jej przyczyny; rozpoznaje brak danych wyjściowych, zachowuje datę pierwszego potwierdzenia i moment dokumentacji, porównuje udziały w poprawnie zdefiniowanych zbiorach oraz formułuje pytanie do specjalisty bez samodzielnego rozpoznawania przyczyny. Czas przewidziany 80 minut. Wyłącznie fikcyjne karty dokumentacyjne i symbole administracyjne; bez wartości glikemii, progów, badań diagnostycznych, preparatów, dawek i metod leczenia. Zadanie nie służy obliczaniu ryzyka klinicznego lub kwalifikacji do jakichkolwiek procedur.
+
+##### A. Teoria: dwa zjawiska a związek przyczynowy
+
+Trzustka pełni funkcję zewnątrzwydzielniczą i wewnątrzwydzielniczą. Część zewnątrzwydzielnicza uczestniczy w procesach trawiennych, natomiast komórki wysp trzustkowych wytwarzają substancje regulujące metabolizm, między innymi insulinę i glukagon. Zaburzenia dotyczące jednego obszaru nie muszą odzwierciedlać dokładnie tego samego stopnia i rodzaju zaburzeń w drugim. W pewnych chorobach trzustki oba zjawiska współwystępują, ale ocena relacji pomiędzy nimi wymaga uwzględnienia mechanizmu, czasu i indywidualnego kontekstu.
+
+Stanowiska American Diabetes Association dotyczące klasyfikacji z 2026 r. oraz opublikowana w grudniu 2026 r. aktualizacja na 2027 r. omawiają cukrzycę trzustkową jako szerszą kategorię związaną z różnymi mechanizmami i chorobami trzustki. Określenie „cukrzyca typu 3c” spotyka się w literaturze, lecz sama kolejność pojawienia się wpisów nie wystarcza do ustalenia tego typu. Współwystępowanie cukrzycy i choroby trzustki jest ustaleniem o obecności dwóch zjawisk, podczas gdy przypisanie etiologii stanowi odrębne ustalenie medyczne. Oceniając dokumentację, nie przekształcamy pierwszej informacji w drugą tylko dlatego, że oba wpisy dotyczą tego samego okresu.
+
+Związek czasowy może przebiegać w różne strony: zaburzenia metaboliczne mogą być udokumentowane przed zdarzeniem trzustkowym, podczas niego lub później. Moment pierwszego rozpoznanego zaburzenia zależy także od wcześniejszej wykrywalności oraz intensywności obserwacji. Brak dokumentacji sprzed zdarzenia nie dowodzi, że wcześniej stan był prawidłowy. Wyrażenie „nowo rozpoznana cukrzyca” oznacza, że rozpoznanie pojawiło się w określonym okresie; nie wynika z niego automatycznie, że proces biologiczny zaczął się właśnie wtedy. Rozpoznawanie cukrzycy i przypisywanie jej etiologii jest zadaniem lekarza na podstawie właściwie dobranych danych. Kursant nie wyznacza rodzaju badania ani harmonogramu opieki.
+
+W badaniach nad występowaniem cukrzycy po ostrym zapaleniu trzustki istotne jest zdefiniowanie, kto należy do analizowanego zbioru. Autorzy wieloośrodkowego prospektywnego badania opublikowanego w 2023 r. odróżniali osoby z wcześniej rozpoznaną cukrzycą od osób uwzględnianych w analizie nowych rozpoznań. Niezależnie od wartości uzyskanych w takim badaniu, odpowiedź na pytanie o częstość nowo rozpoznanego stanu zależy od warunków włączenia, kompletności danych i czasu obserwacji. Populacja o nieznanym stanie wyjściowym nie jest automatycznie populacją udokumentowanie wolną od tego stanu.
+
+W podręcznikowej analizie różnicowej warto zachować kilka konkurencyjnych opisów: wcześniejszy stan, nowa obserwacja po zdarzeniu, przemijający wpis, niepełna dokumentacja lub odmienny mechanizm. Mogą być niejednoznaczne, a czasem występują wspólnie. Nie są to kategorie do samodzielnego przydzielania ludziom. W ćwiczeniu posłużą wyłącznie do nauki epistemicznej ostrożności: jak wyjaśnić, że znane jest wystąpienie dwóch wpisów, ale nie jest ustalona przyczyna jednego zjawiska przez drugie.
+
+##### B. Fikcyjne archiwum trzech dat
+
+Wyobraź sobie archiwum umownych obiektów oznaczonych literami. Każdy obiekt może mieć wpis P, odpowiadający abstrakcyjnemu zdarzeniu źródłowemu, oraz G, odpowiadający drugiemu abstrakcyjnemu zdarzeniu lub stanowi. Nie są to wyniki glikemii, daty choroby ani rozpoznania osób. „G+” oznacza potwierdzony wpis w danym oknie papierowym, „G−” oznacza stwierdzony brak w ocenionym zakresie, a „G?” informuje o braku tej dokumentacji. W modelu dodatnie wpisy nie są klinicznymi kryteriami. P jest wspólnym momentem otwarcia nowego okresu dokumentacji.
+
+| Obiekt | Okno przed P | W oknie P | Okno po P | Uwaga źródłowa |
+|---|---|---|---|---|
+| A | G+ | G+ | G+ | wcześniejszy zapis dostępny |
+| B | G− | G? | G+ | pierwszy dodatni zapis w ostatnim oknie |
+| C | G? | G+ | G+ | brak dokumentacji początkowej |
+| D | G− | G+ | G− | dodatni wpis w środkowym oknie |
+| E | G− | G? | G? | brak końcowej oceny |
+| F | G− | G− | G− | komplet ocen |
+| G | G? | G? | G+ | pierwsze potwierdzenie na końcu |
+| H | G? | G? | G− | brak wcześniejszego stanu |
+
+Zaczynamy od dwóch odrębnych pytań. Po pierwsze, ile obiektów ma potwierdzony dodatni stan na końcu obserwacji? W tabeli są to A, B, C i G, czyli cztery. Stan końcowy jest znany dla siedmiu obiektów, gdyż E ma ostatni znak zapytania. Udział potwierdzonych dodatnich zapisów wśród wszystkich ośmiu wynosi 4/8; wśród siedmiu z ocenionym końcem 4/7. Oba ułamki opisują ten sam licznik, ale mają inne mianowniki. Żaden nie jest automatycznie odpowiedzią na pytanie o nowe zdarzenie po P.
+
+Po drugie, ile obiektów ma udokumentowaną zmianę pomiędzy ujemnym stanem wyjściowym a dodatnim końcowym? Ujemny stan wyjściowy mają B, D, E i F. Spośród nich trzy (B, D, F) mają znany stan końcowy, a dodatni końcowy tylko B. W modelu liczba potwierdzonych takich zmian wynosi jeden. Udział 1/4 wśród wszystkich z ujemnym stanem początkowym liczy potwierdzone zmiany względem całej podgrupy. Udział 1/3 wśród tych z ocenionym końcem odpowiada innemu pytaniu. Dodatkowy obiekt E może być dodatni lub ujemny na końcu; przy założeniu tych dwóch wyczerpujących kategorii, bez dopisywania mu wartości, logiczny zakres liczby dodatnich stanów wynosi od jednego do dwóch w grupie czterech. Nie jest to prognoza lub estymator kliniczny.
+
+A miał G+ już przed P, więc nie należy do grupy wyjściowo ujemnej. C i G mają brak stanu wyjściowego: G+ po P jest obserwacją końcową, lecz nie dowodzi zmiany z ujemnego na dodatni. D miał G+ w oknie P, ale w końcowym oknie G−. Jeśli badacz zmieni definicję zdarzenia na „choć jeden dodatni wpis podczas lub po P”, licznik będzie inny, ponieważ D znajdzie się wśród przypadków potwierdzonych obok B. Nie wolno zamieniać tych definicji bez wyjaśnienia. Nawet w administracyjnym przykładzie B nie jest dowodem, że P wywołał G: znamy kolejność wpisów, nie mechanizm.
+
+**Mermaid – porządkowanie dokumentacji:**
+
+```mermaid
+flowchart TD
+A["Zapis choroby trzustki P"] --> C["Ustal chronologie i zrodla"]
+B["Zapis zaburzen glikemii G"] --> C
+C --> D["Rozdziel pierwszy zapis i poczatek stanu"]
+D --> E{"Czy status przed P jest udokumentowany?"}
+E -->|Nie| F["Pozostaw nieznany stan wyjsciowy"]
+E -->|Tak| G["Zachowaj status i zakres obserwacji"]
+F --> H["Nastepstwo czasowe nie przesadza przyczyny"]
+G --> H
+H --> I["Przekaz dokumentacje do specjalisty"]
+```
+
+**Tekst równoważny:** odczytaj odrębnie zapis choroby trzustki P i zapisy dotyczące glikemii G. Zachowaj źródła i rozdziel pierwsze potwierdzenie od początku stanu. Jeśli nie ma opisu przed P, pozostaw stan wyjściowy jako nieznany. Jeśli stan opisano, zachowaj zakres i czas dokumentacji. Następstwo czasowe nie przesądza związku przyczynowego; przekazanie należy skierować do właściwego specjalisty.
+
+##### C. Wersje i niejednorodne okresy obserwacji
+
+Nie każdy zapis z datą po P dotyczy stanu zaobserwowanego po P. W fikcyjnym modelu archiwista może wprowadzić do systemu w późniejszym dniu kopię dokumentu sprzed P. Jeżeli pierwotna data obserwacji jest znana i wcześniejsza niż P, nie należy rejestrować jej jako nowego zdarzenia po P. W odwrotnej sytuacji dokument późniejszy może zawierać retrospektywną relację o wcześniejszym zdarzeniu, lecz nie ma dostępnego pierwotnego potwierdzenia. Wtedy zapis źródłowy i status potwierdzenia muszą pozostać odrębnymi polami.
+
+Na formularzu audytu należy rozdzielić: identyfikator dokumentu, obiekt, okno odniesienia, datę obserwacji, datę sporządzenia i udostępnienia, treść, status potwierdzenia, źródło poprzedniego zapisu, ewentualną definicję zdarzenia końcowego i zakres braków. W porównaniu grup nie zmieniaj mianownika w zależności od tego, jakie wnioski chcesz uzyskać. Jeżeli część obiektów ma dłuższą obserwację, ich szanse uzyskania wpisu mogą być inne. Proste udziały z różnych okresów wymagają opisania zakresu, a nie interpretowania ich jako porównywalnego ryzyka. 
+
+Dokument przekazywany specjaliście powinien oddzielać ustalenie od pytania. Na przykład: „W modelowej karcie G nie ma stanu wyjściowego, pierwszy dodatni wpis datowany jest po P. Chronologia jest udokumentowana tylko w części okna; nie ustalono początku stanu ani przyczyny”. W realnej opiece taką wątpliwość ocenia odpowiednio kompetentny zespół. Nie rozpoczynamy ani nie przerywamy leczenia, nie kwalifikujemy do badań na podstawie warsztatu.
+
+##### D. Zadania samodzielne
+
+1. Obiekt X miał G+ przed P, a Y G? przed P; oba mają G+ po P. Wyjaśnij różnicę stanu wyjściowego i czy któryś automatycznie dowodzi nowej zmiany po P.
+2. Sześć obiektów miało G− przed P. Trzy mają G+ po P, dwa G−, a jeden G?. Oblicz udział potwierdzonych zmian w całej podgrupie i wśród ocenionych końców. Podaj logiczny zakres liczby zmian w modelu.
+3. Z ma G− przed P, G+ podczas P, G− na końcu. Jak zmieni się status Z w zależności od tego, czy pytamy o dowolny dodatni wpis, czy o dodatni stan końcowy?
+4. Dokument po P zawiera kopię wcześniejszego dodatniego wpisu z datą obserwacji przed P. Czy należy liczyć go jako nowe zdarzenie po P? Co wymaga zachowania w archiwum?
+5. Ułóż dwa zdania do specjalisty dla obiektu z G? przed P i G+ po P. Oddziel obserwację, ograniczenie, przyczynę nieustaloną i pytanie o zakres wcześniejszych danych.
+
+**Klucz:** 1. X ma wcześniejszy dodatni stan, Y stan nieustalony; żaden nie dowodzi nowej zmiany z ujemnego stanu po P. 2. 3/6 i 3/5, zakres 3–4 przy dwóch możliwych rozstrzygnięciach ostatniego braku. 3. Z spełnia opis dowolnego dodatniego wpisu, nie dodatniego stanu końcowego. 4. Nie; należy zachować obie daty i relację kopii do źródłowej obserwacji. 5. „G+ udokumentowano po P, stan wcześniejszy pozostaje nieznany. Nie ustalono początku ani przyczyny; czy jest dostępny wcześniejszy zakres dokumentacji?” 
+
+**Rubryka (10 pkt):** po dwa punkty za każde zadanie, za poprawny rezultat i uzasadnienie. Nie premiujemy samodzielnego rozpoznania choroby, przypisania przyczyny, ani sugestii leczenia. Celem jest kompetencja dokumentacyjna.
+
+##### E. 📚 Źródła i materiały uzupełniające
+
+- [ADA 2026 – Diagnosis and Classification of Diabetes](https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes) oraz [ADA 2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) – oficjalne stanowiska anglojęzyczne, nomenklatura cukrzycy trzustkowej. Aktualizacja 2027 dostępna w grudniu 2026.
+- [Incident diabetes following acute pancreatitis in a multicenter prospective observational cohort](https://pubmed.ncbi.nlm.nih.gov/37839923/) – badanie pierwotne 2023, angielski; znaczenie kwalifikacji zbioru i obserwacji w czasie.
+- [Trajectories of glycaemia following acute pancreatitis](https://pubmed.ncbi.nlm.nih.gov/32494905/) – prospektywne badanie pierwotne 2020, angielski; rozróżnienie trajektorii i okresów obserwacji.
+- 🎬 [Stanford Health Library – Type 3c Diabetes](https://www.youtube.com/watch?v=mHGj59hPcEc) – Marilyn Tan, MD i Leah Groppo, RD, USA, angielski, ok. 2022 r.; publiczna edukacja o funkcjach trzustki i nazewnictwie. Sprawdzono indeksowany tytuł, autorów i opis, nie odtwarzano materiału ani nie potwierdzono licencji na reprodukcję. Nie wykorzystujemy części terapeutycznej i nie kopiujemy fragmentów nagrania.
+
+Źródła zweryfikowano 25 grudnia 2026 r.; przed wykorzystaniem w nauczaniu klinicznym konieczna jest recenzja odpowiedniego specjalisty.
+
+
 ### 8.3. Cukrzyca a rak trzustki
 
 Nowo rozpoznana cukrzyca u osoby starszej, zwłaszcza z niezamierzoną utratą masy ciała, bólem brzucha, żółtaczką lub szybkim pogorszeniem stanu ogólnego, wymaga oceny klinicznej pod kątem choroby trzustki. Nie oznacza to, że każda nowa cukrzyca jest objawem raka. Wskazaniem do diagnostyki obrazowej są dodatkowe przesłanki kliniczne, a nie sama hiperglikemia.
