@@ -438,6 +438,115 @@ W materiale do nauki odczytuj te dowody osobno. Sam czas nie potwierdza powrotu 
 **Źródło:** Holland AE, Spruit MA, Troosters T, Puhan MA, Pepin V, Saey D, et al. An official European Respiratory Society/American Thoracic Society technical standard: field walking tests in chronic respiratory disease. Eur Respir J. 2014;44(6):1428–46. [doi:10.1183/09031936.00150314](https://doi.org/10.1183/09031936.00150314), część o przygotowaniu do próby. Odczyt: 10 XII 2026. Standard dotyczy dorosłych z przewlekłą chorobą układu oddechowego, nie zastępuje lokalnej procedury.
 
 
+### 4.7.3.26. 📈 Szczytowy wynik zależy od długości i położenia okna uśredniania
+
+**Czas:** 105 minut. Poziom: moduł 4, zajęcia teoretyczno-praktyczne. Materiały: papierowa seria ośmiu ponumerowanych kart, kalkulator i arkusz pochodzenia wyniku. Nie wykonujemy badań wysiłkowych, prób marszu, pomiarów poboru tlenu, ćwiczeń prowokujących objawy ani obsługi urządzeń. Wszystkie liczby Q są umowne, w jednostkach J, i nie odpowiadają rzeczywistemu VO₂, VO₂peak, VO₂max, RER, mocy, saturacji ani progowi wysiłku. Czas modelu T nie jest sekundą ani minutą. Ćwiczenie uczy interpretacji metryki opracowania danych i nie jest instrukcją prowadzenia CPET.
+
+#### A. Cele i teoria
+
+Uczestnik odróżnia najwyższą pojedynczą wartość od najwyższej średniej uzyskanej w ustalonej grupie kolejnych danych. Potrafi wyjaśnić różnicę między oknami rozłącznymi a przesuwanymi, obliczyć wynik dla obu sposobów przeszukiwania tej samej fikcyjnej serii, rozpoznać wpływ przesunięcia granic okien, a także podać ograniczenie wyniku w razie luki. Uczy się rozpoznawać sytuację, w której zmiana wyniku raportowanego wynika tylko z innego sposobu opracowania istniejącej serii, nie z nowej obserwacji. Potrafi odnotować brak definicji szczytowej miary i skierować pytanie do odpowiedzialnego zespołu bez samodzielnej interpretacji klinicznej.
+
+W spiroergometrii dane o poborze tlenu i wydalaniu dwutlenku węgla mogą wykazywać zmienność w kolejnych odczytach. Wyniki raportowane w dokumentacji uzyskuje się z określonego sposobu analizy, a niekoniecznie poprzez wybranie jednej największej liczby. Stanowisko ERS dotyczące standaryzacji CPET w przewlekłych chorobach płuc jest wymienione już w bibliografii rozdziału. Badania dotyczące opracowania danych wskazują, że sposób uśredniania może wpływać na wartość raportowanego szczytowego poboru tlenu. Badanie z 2017 r. wykazało wpływ różnych interwałów na VO₂peak w określonych, porównywanych próbach [A]. Analiza osób z niewydolnością serca wykazała także zależność raportowanej wartości od przyjętej długości uśredniania [B]. Nowsze badanie przedoperacyjnego CPET zestawiało odmienne metody uśredniania stacjonarnego i przesuwanego [C]. Nie są to podstawy do wyboru uniwersalnego sposobu dla każdej populacji, aparatu i pytania klinicznego.
+
+Znaczenie ma dokładne ustalenie, czy okno odnosi się do czasu, liczby oddechów (jeżeli metoda używa takiej definicji) czy innego rodzaju obserwacji. Równa liczba obserwacji nie musi odpowiadać równej długości czasu, jeżeli odstępy rejestracji są zmienne. Uśrednienie liczb zapisanych dla równych okresów jest odmiennym zadaniem od uśrednienia wartości odpowiadających różnym okresom. Nasza seria składa się wyłącznie z kart dla równych odcinków T. To jawne, sztuczne założenie pozwala wykonać prosty rachunek bez odwoływania się do rzeczywistej fizjologii, urządzeń i metod klinicznych.
+
+#### B. Model szkoleniowy — ta sama seria, dwa położenia okien
+
+Prowadzący przekazuje osiem kart Q1–Q8, każda reprezentuje tę samą długość odcinka T. Zdefiniowano trzy odmienne wyniki w grze: M1, największa pojedyncza wartość; M2R, największa średnia z dwóch sąsiednich kart przy podziale serii na cztery rozłączne pary zaczynające się od Q1; M2P, największa średnia z dwóch sąsiednich kart przy przesuwaniu pary o jedną kartę, bez pomijania żadnej pozycji.
+
+| Karta | Q1 | Q2 | Q3 | Q4 | Q5 | Q6 | Q7 | Q8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Q [J] | 2 | 4 | 4 | 10 | 10 | 4 | 4 | 2 |
+
+Najwyższa pojedyncza wartość M1 wynosi 10 J. Rozłączne pary Q1/Q2, Q3/Q4, Q5/Q6 i Q7/Q8 dają średnie 3, 7, 7 i 3 J. M2R = 7 J, a maksimum występuje w dwóch rozłącznych parach. Zapisujemy obie pary, jeżeli wynik jest remisowy; nie wybieramy arbitralnie jednej z nich jako „prawdziwego punktu szczytu”.
+
+Przesuwane pary dają siedem średnich:
+
+| Para | Średnia Q [J] |
+|---|---:|
+| Q1–Q2 | 3 |
+| Q2–Q3 | 4 |
+| Q3–Q4 | 7 |
+| Q4–Q5 | 10 |
+| Q5–Q6 | 7 |
+| Q6–Q7 | 4 |
+| Q7–Q8 | 3 |
+
+M2P = 10 J dla pary Q4–Q5. Wartość ta równa się M1 w tej szczególnej serii, ponieważ dwie sąsiednie karty mają wartość 10. W innych seriach M1 może być większe niż M2P. Jednocześnie oba wyniki M2R oraz M2P wynikają z tej samej długości okna (dwie karty). Różnią się jedynie zestawem dozwolonych położeń. Nie ma więc sprzeczności arytmetycznej, jeśli jeden raport zawiera 7, drugi 10. Bez sprawdzenia definicji nie wolno ustalić, który raport mówi o tej samej wielkości. W tym modelu zmianie nie uległy żadne źródłowe wartości.
+
+Prowadzący układa kartoniki na stole, a uczestnik zaznacza każdą parę nawiasem. Następnie pozostawia kartoniki nieruchomo i zmienia jedynie położenie nawiasu. Celem jest zobaczenie, że zmiana zakresu analizy nie musi oznaczać zmiany danych ani wynikającego z nich rzeczywistego stanu. Nie wykonujemy tej czynności na sygnale osoby badanej lub rzeczywistym raporcie klinicznym.
+
+#### C. Długość okna i krótkotrwała wysoka wartość
+
+Rozważmy serię P = (3, 3, 12, 3, 3, 3). Najwyższa pojedyncza wartość wynosi 12. Najwyższa średnia z dwóch sąsiednich kart wynosi (12+3)/2 = 7,5. Najwyższa średnia z trzech sąsiednich kart to (3+12+3)/3 = 6. W trzech kolejnych raportach tej samej serii można więc otrzymać 12, 7,5 lub 6, zależnie od zdefiniowanego wyniku szkoleniowego. Wyniki nie opisują trzech różnych momentów pomiaru ani nie pozwalają ustalić, dlaczego na jednej karcie wystąpiło 12.
+
+W drugiej serii R = (6, 6, 6, 6, 6, 6) wszystkie te miary wynoszą 6. W ten sposób uzyskujemy przykład niedyskryminujący: jeżeli ktoś porówna sposoby uśredniania wyłącznie na R, może błędnie uznać, że długość okna nie ma znaczenia. P pokazuje przeciwnie. W rzeczywistej analizie sygnału nie można diagnozować na podstawie różnic uzyskanych z takiego modelu. Również duża pojedyncza wartość nie musi być artefaktem tylko dlatego, że średnia jest mniejsza: interpretacja wiarygodności danych wymaga odpowiednich informacji i metody.
+
+Prowadzący pyta, czy w dowolnej serii wydłużenie okna zawsze prowadzi do ściśle niższego maksimum. P wykazuje spadek, R wykazuje brak zmiany. Nie dowodzi to reguły monotoniczności dla wszelkich długości i zasad przesuwania, bo zestawy dozwolonych okien mogą się różnić. W naszej pracowni wyciągamy tylko wnioski dla konkretnych opisanych modeli. Nie dobieramy długości okna po zobaczeniu oczekiwanego wyniku w celu „poprawienia” raportu. Jeżeli porównujemy fikcyjne serie w czasie, najpierw ustalamy wspólną, zdefiniowaną metodę, a następnie uczciwie pokazujemy brak porównywalności, jeśli tej metody nie można ustalić.
+
+#### D. Brak danych, ważność położenia i porównywalność
+
+Wersja S-v1 ma następującą serię dla sześciu odcinków T: (4, 6, U, 10, 4, 2). U jest brakującym odczytem w miejscu Q3. Dla par przesuwanych dopuszczamy jedynie kompletne okna zawierające dwie sąsiednie pozycje, nie dwie dowolne dostępne wartości. Zatem Q1/Q2 daje 5, Q2/Q3 i Q3/Q4 pozostają niedostępne, Q4/Q5 daje 7, Q5/Q6 daje 3. Maksimum z kompletnych okien wynosi 7, a ich pokrycie 3/5 = 60%. Pokrycie samych pozycji wynosi 5/6 = około 83,33%. To odrębne mianowniki. Nie wolno usunąć U i potraktować Q2 oraz Q4 jako sąsiadujących czasowo. Taki zabieg dałby średnią 8 J dla niesąsiednich kart, niezgodną z ustalonym pytaniem.
+
+Karta S-v2 uzupełnia U jako 12, z tego samego okresu. Powstałe dodatkowe średnie to (6+12)/2 = 9 i (12+10)/2 = 11. Maksimum wynosi teraz 11 i pokrycie okien 5/5 = 100%. Nie dodano nowego okresu ani nie wykonano ponownego pomiaru. Zmiana liczby z 7 do 11 jest skutkiem uzupełnienia zakresu informacji. Wcześniejsza wartość 7 była maksimum wyłącznie wśród trzech kompletnych okien. Jeżeli brakujący wynik byłby inny, pełne maksimum mogłoby być inne. Bez jego znajomości nie znamy pełnego maksimum.
+
+W rzeczywistej dokumentacji usuwanie, uzupełnianie lub uśrednianie odczytów wymaga zdefiniowanej metody i kontroli jakości. Nie wolno stosować zasady gry do danych klinicznych. Jeżeli dostępny raport ma jedynie słowo „peak”, należy ustalić dokładną miarę, jednostkę, zakres fazy próby, okres lub liczbę obserwacji uwzględnioną w opracowaniu oraz wersję raportu. Nie oblicza się samodzielnie alternatywnej wartości na podstawie przypadkowego zdjęcia kilku odczytów.
+
+#### E. 🗂️ Dokumentacja i diagram
+
+Karta audytu zawiera nazwę miary, jej jednostkę, identyfikator serii, definicję okna, położenie dozwolonych okien, kompletność, datę i wersję oraz informację, czy wynik jest maksimum pojedynczych odczytów czy maksimum średnich. Oddzielnie zapisuje powód zakończenia próby z dokumentu, bez domyślania się go z liczby. Jeśli opis nie pozwala ustalić metody, nazwij brak i zwróć się do odpowiedzialnego zespołu. Jeżeli występuje rzeczywiste nagłe pogorszenie lub inny stan alarmowy, pomoc medyczna ma pierwszeństwo przed kompletowaniem metryki. Nie wywołujemy objawów dla weryfikacji raportu.
+
+```mermaid
+flowchart TD
+    A["Ustal nazwe miary i wersje serii"] --> B["Sprawdz dlugosc i polozenie okna"]
+    B --> C["Zidentyfikuj dozwolone pelne okna"]
+    C --> D{"Czy wszystkie dozwolone okna sa kompletne?"}
+    D -->|Tak| E["Podaj maksimum wedlug reguly gry"]
+    D -->|Nie| F["Podaj maksimum znanych okien i pokrycie"]
+    E --> G["Nazwij ograniczenia i remis"]
+    F --> G
+    G --> H["Porownaj tylko zgodne definicje"]
+```
+
+**Tekst alternatywny:** sprawdź nazwę miary i wersję serii, następnie długość oraz położenie okna. Ustal dozwolone okna i ich kompletność. Przy pełnych danych podaj maksimum według reguły, przy brakach podaj maksimum znanych okien i pokrycie. Opisz remis lub inne ograniczenia, porównuj tylko zgodne definicje. Diagram nie jest instrukcją opracowania klinicznego CPET.
+
+#### F. ✍️ Ćwiczenia (35 minut)
+
+1. **Okna rozłączne i przesuwane (3 pkt).** Seria (2, 4, 10, 10, 4, 2) ma sześć kart. Wyznacz M1, maksimum rozłącznych par od Q1 oraz maksimum par przesuwanych. Teraz w drugiej serii (2, 10, 10, 4, 4, 2) wykonaj te same trzy obliczenia. Wyjaśnij rolę położenia granic.
+
+2. **Długość (2 pkt).** Seria (2, 10, 2, 2, 2). Podaj maksimum pojedyncze, maksimum średnich z dwóch kart i maksimum średnich z trzech kart. Wyjaśnij, dlaczego nie wolno uznać ich za trzy niezależne wyniki.
+
+3. **Luki (3 pkt).** Seria (6, U, 10, 2, 4). Wskaż wszystkie kompletne pary przesuwane i ich średnie, pokrycie okien oraz maksymalną znaną wartość. Po uzupełnieniu U = 12 podaj pełne maksimum. Czy powstała nowa seria obserwacji?
+
+4. **Remis (2 pkt).** Seria (8, 8, 2, 8, 8). Wskaż wszystkie pary o maksymalnej średniej w przesuwanych oknach. Czy raport zawierający jedynie wartość maksymalną dowodzi jej położenia w czasie?
+
+5. **Raport (2 pkt).** Jedno podsumowanie opisuje „peak”, drugie „największa średnia z wyznaczonego okna”. Brakuje długości, położenia i jednostek. Napisz dwa zdania o ograniczeniu porównania i właściwym pytaniu dokumentacyjnym. Nie formułuj rozpoznania ani propozycji powtórzenia wysiłku.
+
+#### G. Klucz i rubryka 12 pkt
+
+- **1 (3 pkt):** pierwsza seria M1 = 10, okna rozłączne 3/10/3 i maksimum 10, przesuwane również maksimum 10 (1 pkt); druga M1 = 10, rozłączne 6/7/3 i maksimum 7, przesuwane maksimum 10 (1 pkt); przesunięcie wysokich wartości względem granic zmienia rezultat rozłączny (1 pkt).
+- **2 (2 pkt):** odpowiednio 10, 6, 14/3 ≈ 4,67 (1 pkt); są to trzy opracowania tej samej serii (1 pkt).
+- **3 (3 pkt):** kompletne Q3/Q4 = 6 i Q4/Q5 = 3; pokrycie 2/4 = 50%, maksimum znane 6 (1 pkt za kompletne pary i 1 pkt za pokrycie z maksimum); po uzupełnieniu Q2 = 12 największa średnia wynosi 11 dla Q2/Q3, jest to uzupełnienie okresu, nie nowe badanie (1 pkt).
+- **4 (2 pkt):** Q1/Q2 i Q4/Q5 mają średnią 8 (1 pkt); jedna liczba maksymalna nie rozstrzyga, w której parze wystąpiła (1 pkt).
+- **5 (2 pkt):** wymienia brak jednostki oraz co najmniej jednej cechy definicji okna (1 pkt); formułuje pytanie o metrykę i zapis źródłowy bez diagnozy albo instrukcji wysiłku (1 pkt).
+
+Próg dodatkowej pracowni proponuje się na 9/12 przy zachowaniu bezpieczeństwa. Jest to ćwiczenie edukacyjne, nie miara uprawnień klinicznych. Dopuszczamy rozwiązanie ustne, tabelę pisaną albo karty dotykowe. W przypadku próby zastosowania papierowej metody do rzeczywistego wyniku należy powtórzyć część o granicach modelu.
+
+#### H. 🔗 Materiały publiczne i międzynarodowe
+
+- A. [The Gas Sampling Interval Effect on V̇O₂peak Is Independent of Exercise Protocol](https://pubmed.ncbi.nlm.nih.gov/28419026/), EN, 2017 — badanie wpływu interwału w określonych protokołach.
+- B. [Effect of duration of data averaging interval on reported peak VO₂ in patients with heart failure](https://pubmed.ncbi.nlm.nih.gov/25665970/), EN, 2015 — badanie w określonej populacji klinicznej.
+- C. [Influence of different data-averaging methods on mean values of selected variables derived from preoperative cardiopulmonary exercise testing](https://pubmed.ncbi.nlm.nih.gov/36928094/), EN, 2023 — porównanie metod opracowania danych.
+- D. AOTMiT, [Przegląd wytycznych rehabilitacji niewydolności serca](https://www.aotm.gov.pl/wp-content/uploads/2023/01/BIBLIO4.pdf#page=14), PL, 2023 — kontekst profesjonalnego zastosowania prób czynnościowych.
+- E. NZIP, [spiroergometrie](https://www.nzip.cz/rejstrikovy-pojem/1158), CS — terminologia badania czynnościowego, nie samodzielna procedura.
+- F. Univerzitná nemocnica Bratislava, [Oddelenie telovýchovného lekárstva](https://www.unb.sk/oddelenie-telovychovneho-lekarstva/), SK — przykład instytucjonalnego zastosowania spiroergometrii.
+- G. Ministerstwo Zdrowia Federacji Rosyjskiej, [zalecenia kliniczne nr 401_2](https://cr.minzdrav.gov.ru/view-cr/401_2), RU, 2024 — kontekst profesjonalnego kwalifikowania i oceny w określonej populacji, nie protokół do przeniesienia.
+- H. NHC, [dokument dotyczący wskaźników kontroli jakości](https://www.nhc.gov.cn/yzygj/c100068/202302/5d9f7e4ef1d8472fa9ac6d19140dfb83/files/1733999837319_35389.pdf#page=20), ZH, 2023 — przykład organizacyjnego kontekstu CPET.
+- I. Leeds Teaching Hospitals NHS Trust, [Cardio-pulmonary Exercise Testing](https://www.leedsth.nhs.uk/patients/resources/cardio-pulmonary-exercise-testing-cpx-2/), EN, 2025 — materiał dla osób kierowanych na badanie.
+- J. [Cardio Pulmonary Exercise Testing (CPET)](https://www.youtube.com/watch?v=JYvVfxgwHnE), EN, YouTube, 2023 — opcjonalny przykład opisu wizyty; sprawdzono publiczny opis, nie odtwarzano materiału ani chronionej muzyki.
+
+Datę sprawdzenia odnośników i opisów zapisano jako 25.12.2026. Wyników badań przeprowadzonych w jednej populacji nie przenosi się automatycznie na inne grupy i aparaturę. Autorski model Q nie jest odtworzeniem metody badawczej ani instrukcją kliniczną. Materiał wymaga niezależnej recenzji pulmonologicznej i dydaktycznej.
+
 ## 4.7.4. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Six Minute Walk Test](https://www.youtube.com/watch?v=2_Ygy-3xv7s), Maidstone and Tunbridge Wells NHS Trust, YouTube, 14 IX 2022. Sprawdzono stronę publikacji i [opis badania na stronie szpitala](https://www.mtw.nhs.uk/service-details/service/respiratory-lung-care-82/) 6 XII 2026. Tytuł i strona szpitala są po angielsku; nie sprawdzono języka ścieżki audio, odtwarzania, napisów ani licencji do ponownego użycia. Materiał pochodzi od brytyjskiego świadczeniodawcy i ma kontekst informacji dla pacjentów, nie stanowi instrukcji wykonania badania w polskiej placówce. Link nie jest dowodem, że zarejestrowano każde pole potrzebne do porównania raportów.
