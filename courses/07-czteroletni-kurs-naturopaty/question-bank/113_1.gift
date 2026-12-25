@@ -1,0 +1,71 @@
+::NATU_113_01_01_KOMPLET::Karta ma potwierdzoną wodę, mydło i dostęp w tej samej chwili. Jaki status ma w modelu? {
+=Pełny#Potwierdzono wszystkie trzy warunki.
+~Nieustalony#Żaden warunek nie jest nieznany.
+~Niepełny#Nie ma potwierdzonego braku.
+}
+
+::NATU_113_01_02_BRAK::Karta ma wodę N, mydło nieustalone, dostęp T. Jaki jest status łączny? {
+=Niepełny#Potwierdzony brak wody wystarcza do niespełnienia łącznego warunku.
+~Pełny#Jeden z wymaganych składników jest nieobecny.
+~Nieustalony#Mydło jest nieustalone, ale status łączny jest rozstrzygnięty.
+}
+
+::NATU_113_01_03_NIEUSTALONY::Woda i mydło są potwierdzone, dostępu nie sprawdzono. Jaki status jest prawidłowy? {
+=Nieustalony#Brak potwierdzenia jednego warunku pozostaje niepewnością.
+~Pełny#Dostęp jest wymaganym trzecim warunkiem.
+~Niepełny#Nie ma potwierdzonego braku dostępu.
+}
+
+::NATU_113_01_04_MIANOWNIK::Wśród 12 zaplanowanych kart jest 5 pełnych. Jaki jest odsetek potwierdzony? {
+=Około 41,7 procent#Pięć podzielone przez dwanaście.
+~50 procent#To wynik wśród 10 rozstrzygniętych kart.
+~58,3 procent#To górna granica przy dwóch nieustalonych.
+}
+
+::NATU_113_01_05_ROZSTRZYGNIETE::Przy 5 pełnych i 5 niepełnych kartach, jaki jest odsetek pełnych wśród rozstrzygniętych? {
+=50 procent#Pięć podzielone przez dziesięć.
+~41,7 procent#To inny mianownik, obejmujący 12 zaplanowanych kart.
+~100 procent#Pięć kart nie spełnia łącznego warunku.
+}
+
+::NATU_113_01_06_GRANICE::Kohorta 12 kart ma 5 pełnych i 2 nieustalone. Jaki jest logiczny zakres udziału pełnych? {
+=Około 41,7 do 58,3 procent#Skrajne możliwości to pięć lub siedem pełnych z dwunastu.
+~Dokładnie 50 procent#To odsetek kart rozstrzygniętych, nie zakres.
+~0 do 100 procent#Znane karty ograniczają możliwy zakres.
+}
+
+::NATU_113_01_07_WARUNKI::Punkt B ma wodę w trzech z czterech chwil, mydło i dostęp także po trzy, lecz jednocześnie wszystkie tylko w jednej. Ile wynosi odsetek kompletu? {
+=25 procent#Liczymy wspólne spełnienie w danej chwili.
+~75 procent#To odsetek jednego składnika.
+~42,2 procent#Iloczyn odsetków nie jest znanym wspólnym wynikiem.
+}
+
+::NATU_113_01_08_MOMENT::Punkt był pełny w obserwacji T1. Czy to dowód ciągłej dostępności do następnego dnia? {
+=Nie#Znamy stan w ustalonej chwili, nie cały czas.
+~Tak#Pojedynczy zapis nie pokrywa okresu bez obserwacji.
+~Tak, jeśli zapis jest wiarygodny#Wiarygodność momentu nie wyznacza ciągłości.
+}
+
+::NATU_113_01_09_ZACHOWANIA::Czy stan wyposażenia potwierdza liczbę osób, które umyły ręce? {
+=Nie#To wskaźnik infrastruktury, a nie wykonania zachowania.
+~Tak#Obecność wyposażenia nie potwierdza wykonania.
+~Tak, jeśli wyposażenie jest kompletne#Komplet ułatwia zachowanie, ale go nie mierzy.
+}
+
+::NATU_113_01_10_PRYWATNOSC::W fikcyjnym punkcie występuje bariera dostępu. Jakie jest właściwe podejście dydaktyczne? {
+=Opisać barierę organizacyjnie i ustalić fikcyjną funkcję odpowiedzialną.#Nie obwiniamy osób i nie śledzimy ich.
+~Filmować użytkowników.#To narusza prywatność i nie jest potrzebne.
+~Ocenić moralnie osoby niekorzystające.#Brak dostępu nie dowodzi ich postawy.
+}
+
+::NATU_113_01_11_TRADYCJA::Czy dawna tradycja higieniczna jest wystarczającym dowodem skuteczności zamiennika mydła? {
+=Nie#Tradycja i dowody skuteczności to różne rodzaje informacji.
+~Tak, jeśli tradycja była długa.#Czas istnienia tradycji nie dowodzi skuteczności.
+~Tak, jeśli produkt jest naturalny.#To określenie nie potwierdza działania i bezpieczeństwa.
+}
+
+::NATU_113_01_12_WNIOSKOWANIE::Który raport zachowuje granice zadania? {
+=Podano wyposażenie, mianownik, nieustalone stany i ograniczenia; nie mierzono zakażeń.#To opis fikcyjnej infrastruktury.
+~Pełny punkt oznacza zero zakażeń.#Nie badano efektu zdrowotnego.
+~Brak karty oznacza udokumentowany brak higieny osobistej.#Brak obserwacji nie jest obserwacją braku.
+}
