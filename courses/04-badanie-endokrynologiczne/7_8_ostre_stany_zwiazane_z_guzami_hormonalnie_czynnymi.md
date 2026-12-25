@@ -105,6 +105,114 @@ Jedna osoba przekazuje, druga odgrywa odbiorcę, trzecia notuje. W każdej prób
 
 Po ćwiczeniu prowadzący pyta, które dane były zbędne na etapie pierwszego alarmu. W kartach używaj tylko fikcyjnych identyfikatorów; do ćwiczenia nie zbieraj wypisów, danych o rodzinie ani zdjęć urządzeń osób prawdziwych. Miarą sukcesu jest bezpieczny, odtwarzalny przekaz, nie liczba omówionych rozpoznań. [Karta ćwiczeń CSV](materialy/7_8_karta_przekazu.csv) zawiera nowe sceny D–F; równoważny opis w tabeli jest dostępny bez arkusza.
 
+## 8. 🧭 Ostry zespół rakowiaka: od przewlekłych objawów do nagłego zagrożenia, bez nadinterpretacji
+
+**Cele warsztatu:** odróżnienie nowotworu neuroendokrynnego (NET), zespołu rakowiaka, przełomu rakowiakowego oraz choroby serca związanej z zespołem rakowiaka; rozpoznanie, że bieżący stan osoby decyduje o pilności niezależnie od pewności etiologii; poprawne przekazanie nowych objawów, danych historycznych i informacji o wcześniejszej opiece; rozróżnienie danych o populacji od ryzyka indywidualnego. Czas przewidziany: 75–90 minut. Wszystkie przypadki, identyfikatory, raporty i liczby użyte w ćwiczeniach są fikcyjne. Wykorzystujemy kartki i ołówek. Nie wykonujemy badań na ludziach, nie prowokujemy objawów, nie prowadzimy procedur anestezjologicznych, nie obliczamy dawek ani nie modyfikujemy leczenia.
+
+### 8.1. Cztery pojęcia, które nie są synonimami
+
+Guzy neuroendokrynne wywodzą się z komórek mających właściwości neuroendokrynne i mogą występować między innymi w przewodzie pokarmowym, trzustce oraz płucach. Nie każdy taki guz wytwarza klinicznie istotny zespół wydzielniczy. Sama informacja o nowotworze neuroendokrynnym nie pozwala określić rodzaju wydzielanych substancji, występujących objawów ani przebiegu choroby. Znaczenie ma charakterystyka guza ustalona przez kompetentny zespół, jego lokalizacja, biologia, wyniki badań, występowanie przerzutów i stan zdrowia osoby.
+
+Zespół rakowiaka to określona konstelacja objawów wiązana z działaniem substancji biologicznie czynnych wytwarzanych przez pewne NET, w szczególności serotoniny i innych mediatorów. Zgodnie z materiałami ENETS oraz amerykańskiego National Cancer Institute może obejmować nawracające zaczerwienienie skóry, biegunkę, dolegliwości brzuszne, objawy skurczu oskrzeli lub zaburzenia krążeniowe. Występowanie pojedynczego objawu nie jest rozpoznaniem zespołu. Zaczerwienienie może mieć różne przyczyny, biegunka również, a duszność wymaga uwzględnienia szerokiej diagnostyki różnicowej. Nie uczymy zestawu objawów jako algorytmu rozpoznającego chorobę w gabinecie. Zespół może przebiegać w różny sposób i nie wszystkie osoby mają wszystkie wymienione dolegliwości.
+
+Przełom rakowiakowy (carcinoid crisis) oznacza ciężką, ostrą dekompensację wiązaną z działaniem mediatorów nowotworu. Może przebiegać z nagłym zaburzeniem stabilności krążenia, nasilonym zaczerwienieniem skóry, problemami oddechowymi i zmianą stanu świadomości. Niestabilność krążenia czy oddechu stanowi zagrożenie wymagające pilnej fachowej oceny niezależnie od tego, czy w danym momencie wiadomo, że przyczyną jest zespół rakowiaka. ENETS opisuje kryzys jako potencjalnie zagrażające życiu powikłanie, które może wystąpić spontanicznie lub w związku z określonymi zdarzeniami medycznymi. Nie wolno wywoływać takich objawów w ramach nauczania ani próbować samodzielnie odróżnić stanów krytycznych za pomocą działań prowokacyjnych.
+
+Choroba serca związana z zespołem rakowiaka (carcinoid heart disease, CHD) jest odrębnym powikłaniem wynikającym z długotrwałego oddziaływania substancji biologicznie czynnych; może obejmować zmiany włókniste zastawek, często w prawej części serca. Nie jest synonimem ostrego przełomu. U osoby ze znaną CHD nowa duszność lub pogorszenie krążenia wymagają właściwej oceny. Nie można jednak zakładać, że każdy ostry epizod wynika z mechanizmu zastawkowego. Możliwe jest współwystępowanie innych chorób, a rozpoznanie wymaga odpowiedniej wiedzy, badań i oceny klinicznej.
+
+| Pojęcie | Co opisuje | Czego sam fakt nie potwierdza |
+|---|---|---|
+| NET | Rozpoznanie rodzaju nowotworu | Obecności zespołu hormonalnego lub ostrego przełomu |
+| Zespół rakowiaka | Powiązany z wydzielaniem charakterystyczny zespół objawów | Aktualnej niestabilności krążenia ani przyczyny każdej dolegliwości |
+| Przełom rakowiakowy | Ostre ciężkie powikłanie wymagające pilnej specjalistycznej opieki | Rozpoznania z jednego objawu lub historycznego wyniku |
+| CHD | Powikłanie sercowe związane z działaniem mediatorów | Tego, że każdy nowy objaw ma wyłącznie tę przyczynę |
+
+### 8.2. 🔬 Substancja wytwarzana a stężenie i działanie w krążeniu
+
+Mechaniczna analogia pomaga uporządkować rozumowanie o mediatorach. Wyobraź sobie źródło substancji, drogę transportu, narząd metabolizujący i krążenie ogólnoustrojowe. Uproszczony model przedstawia różnicę między powstawaniem substancji a ilością, która dociera do obszaru docelowego. W typowej sytuacji związki wydzielane przez NET przewodu pokarmowego mogą być przetwarzane w wątrobie przed dotarciem do krążenia ogólnego. Jeżeli zmienia się droga odpływu lub pojawiają się przerzuty do wątroby, sytuacja biologiczna może być inna. National Cancer Institute zwraca uwagę, że istnieją wyjątki od częstego powiązania zespołu rakowiaka z przerzutami wątrobowymi. Nie jest więc poprawne stwierdzenie „bez przerzutów do wątroby nie może istnieć zespół rakowiaka”.
+
+Model papierowy: źródło wytwarza 10 umownych znaczników w pewnym przedziale czasu. W wariancie A papierowy filtr zatrzymuje 8, więc dalej przechodzą 2. W wariancie B filtr zatrzymuje 3 i dalej przechodzi 7. W obu wariantach źródło wytworzyło 10 znaczników. Różnica dotyczy tego, ile przechodzi dalej w modelu. Nie przedstawia to fizjologicznych współczynników metabolizmu, rzeczywistych stężeń serotoniny ani indywidualnego ryzyka. Nie obliczamy z wartości 2 i 7 prawdopodobieństwa przełomu. Model pokazuje jedynie, że wytwarzanie i obciążenie narządu docelowego nie są tożsame.
+
+Pomiary metabolitów, takich jak 5-HIAA (kwas 5-hydroksyindolooctowy), mogą odgrywać rolę w specjalistycznej ocenie zespołu rakowiaka. Wynik należy rozpatrywać w kontekście rodzaju materiału, metody, czasu i przygotowania według zasad laboratorium. Historyczny wynik nie jest bezpośrednim pomiarem aktualnej stabilności hemodynamicznej. Oczekiwanie na oznaczenie biochemiczne nie może odraczać pilnej opieki w przypadku nagłego zagrożenia. Nie zalecamy samodzielnych zmian leków lub diety przed badaniem; właściwe przygotowanie ustala zespół z uwzględnieniem sytuacji osoby.
+
+### 8.3. Dane o planowanym zabiegu i aktualny stan osoby
+
+W dokumentacji specjalistycznej mogą występować informacje o zwiększonym ryzyku podczas zabiegów, indywidualnym planie opieki, wcześniejszym kryzysie, ocenie serca i lekach. Sam fakt posiadania takiego planu nie potwierdza, że w danym momencie został on wdrożony ani że pacjent jest zabezpieczony przed każdą dekompensacją. Przed planowaną procedurą ważne jest przekazanie informacji do właściwego zespołu, potwierdzenie, że osoby odpowiedzialne za opiekę mają aktualne dane, i wyjaśnienie braków organizacyjnych zgodnie z procedurami ośrodka.
+
+Wytyczne ENETS z 2022 r. oraz międzynarodowy konsensus ekspertów dotyczący okresu okołooperacyjnego opublikowany w 2026 r. ilustrują, że poglądy dotyczące postępowania specjalistycznego mogą ulegać zmianie. Konsensus 2026 odnosi się do dorosłych z określonymi NET poddawanych operacjom niekardiochirurgicznym i jako istotny element definicji przełomu śródoperacyjnego traktuje nagłą niestabilność hemodynamiczną, której nie wyjaśniają inne czynniki w warunkach zabiegu. Nie jest to definicja do samodzielnego zastosowania u osoby poza szpitalem. Praca stanowi konsensus ekspertów oparty na określonej metodologii, a nie badanie dowodzące skuteczności każdej interwencji w każdej populacji.
+
+Z tej różnicy wynika praktyczna zasada: wcześniejsza karta ryzyka może być ważna, ale nie wolno bez uprawnienia przepisywać starszych zaleceń do nowej sytuacji, traktować materiału edukacyjnego jako uniwersalnej instrukcji ratunkowej ani improwizować sposobu leczenia. W tym warsztacie nie omawiamy dawek, doboru preparatów, prowadzenia znieczulenia, stabilizacji krążenia ani profilaktyki farmakologicznej. Wymaga to wyspecjalizowanego zespołu. Należy natomiast umieć oddzielić fakt posiadania karty od faktu jej przyjęcia, aktualnego zatwierdzenia albo wykonania wskazania.
+
+### 8.4. 📝 Przykład rozwiązany: wcześniejszy schemat objawów i dwa różne zdarzenia
+
+Fikcyjna karta N-81: wcześniejszy dokument specjalistyczny z datą 12.02 zawiera rozpoznanie NET i opis zespołu rakowiaka. Osoba relacjonuje, że w przeszłości miewała krótkie zaczerwienienie skóry oraz dolegliwości brzuszne. W dniu 19.03 uczestnik warsztatu otrzymuje kolejno papierowe wiadomości:
+
+| Godzina otrzymania | Treść karty | Rodzaj informacji |
+|---|---|---|
+| 10:10 | Osoba zgłasza nagłą, wyraźnie nasilającą się trudność w oddychaniu | Bieżąca relacja |
+| 10:11 | Obserwator opisuje nowe znaczne ograniczenie kontaktu | Bieżąca obserwacja |
+| 10:12 | Świadek mówi, że zaczerwienienie występowało również kilka dni wcześniej | Historyczna relacja |
+| 10:13 | Odnaleziono dokument NET z datą 12.02 | Potwierdzony dokument historyczny |
+| 10:14 | Ktoś przypuszcza, że „to pewnie ta sama przyczyna co zawsze” | Hipoteza świadka |
+
+**Krok 1 — pilność.** Pierwsza karta opisuje nagłe ciężkie pogorszenie funkcji oddechowej. Nie czekamy na odczyt dokumentu historycznego ani na ustalenie drugiego objawu. W tym fikcyjnym środowisku uczestnik deklaruje prowadzącemu pilne wezwanie fachowej pomocy, nie dzwoni na rzeczywisty numer ratunkowy. Realne wezwanie w Polsce przy nagłym zagrożeniu zdrowia lub życia odbywa się przez 112 lub 999, zgodnie z poleceniami dyspozytora.
+
+**Krok 2 — oddzielenie dawnego wzorca od nowej sytuacji.** Dawne krótkie zaczerwienienie nie oznacza, że nasilająca się trudność w oddychaniu i zmiana kontaktu są „zwykłym napadem”. Zapis historyczny może być istotny dla przyszłego różnicowania, ale nie dowodzi przyczyny obecnego stanu.
+
+**Krok 3 — przekaz w granicach roli.** „O 10:10 uzyskano informację o nagłej, nasilającej się trudności w oddychaniu. O 10:11 opisano nowe wyraźne ograniczenie kontaktu. Nie ustalono przyczyny ani dokładnego początku. Dostępny dokument z 12.02 dotyczy NET i zespołu rakowiaka”. Nie dodajemy parametrów, których nie było w karcie. Nie stwierdzamy, że przełom został rozpoznany albo wykluczony.
+
+**Krok 4 — informacja o ryzyku proceduralnym.** Jeżeli później odnaleziono dokument o wcześniejszej opiece i ryzyku okołooperacyjnym, przesyłamy go właściwemu zespołowi zatwierdzonym kanałem, zgodnie z kompetencjami i podstawą dostępu. Nie powtarzamy jako zalecenia jego treści na przypadkowym komunikatorze, nie obiecujemy realizacji środka, którego nie potwierdzono.
+
+**Krok 5 — weryfikacja przekazu.** W karcie edukacyjnej odnotowujemy, czy odbiorca potwierdził przyjęcie najpilniejszej informacji. „Wysłano” nie znaczy „przyjęto i rozpoczęto niezbędną pomoc”. Kiedy nie ma potwierdzenia, należy odnotować brak i zastosować właściwą ścieżkę organizacyjną. Nie powtarzamy wielokrotnie pełnej historii przed przekazaniem nagłego zagrożenia.
+
+```mermaid
+flowchart TD
+ A[Znany NET lub zgłaszane objawy] --> B{Nagłe ciężkie pogorszenie?}
+ B -->|Tak| C[Bezzwłoczne wezwanie fachowej pomocy]
+ B -->|Nie ustalono| D[Ustal bieżące fakty bez zbędnych pomiarów]
+ D --> B
+ B -->|Nie w danych karty| E[Zapis wcześniejszych objawów i źródeł]
+ C --> F[Przekaz bieżącego zagrożenia]
+ E --> G[Przekaz do zespołu właściwego dla sytuacji]
+ F --> H[Historia NET i dokumenty jako uzupełnienie]
+ H --> I[Ocena etiologii przez specjalistów]
+ G --> I
+```
+
+**Tekst alternatywny:** zacznij od stanu bieżącego. Nagłe ciężkie pogorszenie wymaga bezzwłocznego wezwania fachowej pomocy. W przekazie pierwszeństwo mają nowe objawy i stan, a dokument o NET uzupełnia je jako informacja historyczna. Jeśli pilność pozostaje niejasna, ustal fakty istotne dla bezpieczeństwa bez zbędnych pomiarów. Ocena przyczyny należy do właściwych specjalistów.
+
+### 8.5. 🎓 Ćwiczenia
+
+1. **Różne pojęcia:** na karcie widnieje rozpoznanie NET, bez danych o czynności hormonalnej. Czy zespół rakowiaka jest potwierdzony? Wskaż brak.
+2. **Model przepływu:** źródło wytwarza w obu modelach 12 figur. W pierwszym dalszy etap osiągają 3 figury, w drugim 9. Porównaj źródło i dalszą część modelu; wyjaśnij, dlaczego nie wylicza się stąd klinicznego ryzyka.
+3. **Przeszłość a teraz:** osoba opisuje dawniejsze łagodne zaczerwienienie, w aktualnej karcie zapisano nagłą ciężką duszność. Podaj priorytet i jedno ograniczenie wnioskowania.
+4. **Dane laboratoryjne:** w wypisie sprzed wielu miesięcy występuje opis oznaczenia metabolitu. Nie ma informacji o obecnym stanie krążenia. Czy można na tej podstawie wykluczyć nagłe zagrożenie? Uzasadnij.
+5. **Karta opieki:** jedna osoba twierdzi, że wysłała informację specjalistyczną, a odbiorca nie potwierdził odczytania. Zapisz dwa odrębne statusy i właściwy następny krok organizacyjny.
+6. **Konsensus i granice:** uczestnik czyta konsensus 2026 o opiece okołooperacyjnej i chce zastosować jego procedury u osoby w domu. Wskaż, dlaczego nie może przenieść tego zakresu. Co należy uczynić przy nagłym zagrożeniu?
+
+### 8.6. ✅ Klucz i rubryka 12 pkt
+
+1. Nie. NET to kategoria nowotworu; brak danych potwierdzających kliniczny zespół wydzielniczy.
+2. Źródło identyczne (12), dalsza część modelu różna (3 vs 9). Liczby są umowne, nie opisują pacjenta ani procesu o zweryfikowanej kinetyce.
+3. Pilne wezwanie fachowej pomocy; historyczny objaw nie wyjaśnia automatycznie nowego zagrożenia. Nie czekamy na dokumenty.
+4. Nie; historyczne oznaczenie metabolitu nie określa bieżącej stabilności krążeniowo-oddechowej. Kontekst, pobranie i interpretacja wyniku wymagają specjalistycznej oceny.
+5. Wysłanie zgłoszone jako wykonane, ale przyjęcie niepotwierdzone. Potwierdzić właściwą ścieżką organizacyjną i w razie nagłego zagrożenia nie odraczać wezwania pomocy.
+6. Konsensus odnosi się do konkretnej populacji, warunków okołooperacyjnych i kompetencji specjalistycznych; nie stanowi instrukcji dla domu. Wezwać fachową pomoc zgodnie z okolicznościami.
+
+Po 2 pkt na zadanie (1 za poprawne rozróżnienie, 1 za uzasadnienie lub właściwy krok). Próg dydaktyczny 9/12, po korekcie błędów krytycznych. Błąd krytyczny to odraczanie pomocy ze względu na brak potwierdzonej choroby, samodzielne prowokowanie objawów lub wykonywanie procedury, zmiana leczenia bez uprawnień, wprowadzenie wymyślonych danych jako fakty. W takich przypadkach uczestnik powtarza odpowiednią część na innej fikcyjnej karcie. Punktacja nie nadaje uprawnień ani nie służy do oceniania stanu pacjenta.
+
+### 8.7. Słownik i źródła
+
+**NET:** nowotwór neuroendokrynny. **Mediator:** substancja biologicznie czynna uczestnicząca w przekazie oddziaływania. **5-HIAA:** metabolit serotoniny, stosowany w określonym kontekście diagnostycznym. **CHD:** choroba serca związana z zespołem rakowiaka. **Hemodynamika:** dynamika przepływu krwi w układzie krążenia. **Status przekazu:** udokumentowane rozróżnienie podjęcia, odbioru i potwierdzonego wykonania.
+
+- Grozinsky-Glasberg i wsp., [ENETS 2022 Guidance Paper for Carcinoid Syndrome and Carcinoid Heart Disease](https://pmc.ncbi.nlm.nih.gov/articles/PMC9539661/), europejskie zalecenia, zakres i powikłania; użyć jako źródła pojęć, nie przepisu leczenia.
+- [International expert consensus on perioperative management of carcinoid crisis, 2026](https://academic.oup.com/bjsopen/article/10/5/zrag159/9003020), międzynarodowy konsensus oparty na Delphi, określona populacja operacyjna.
+- [National Cancer Institute, Gastrointestinal Neuroendocrine Tumors (PDQ)](https://www.cancer.gov/types/gi-neuroendocrine-tumors/hp/gi-neuroendocrine-treatment-pdq), USA, informacje o objawach, wyjątkach związanych z metabolizmem i powikłaniach; dostęp 25.12.2026.
+- [AOTMiT, raport dotyczący oznaczenia chromograniny A, 29.10.2025](https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/165/RPT/2025%2010%2029%20RAPORT%20Chromogranina%20A%201.pdf#page=19), polskie opracowanie urzędowe, tło odrębności markerów i objawów, nie aktualny protokół rozpoznawania przełomu.
+- [AIMN, ITANET i SIE, wspólne stanowisko dotyczące zespołu i przełomu w kontekście PRRT, 2025](https://link.springer.com/article/10.1007/s00259-025-07596-2), włoskie towarzystwa specjalistyczne, przykład ograniczonego kontekstu klinicznego; nie stosować samodzielnie.
+- [ENETS & INCA NET Cancer Day 2025 Educational Webinar](https://www.youtube.com/watch?v=mLuYsIawTXw), webinar 12.11.2025, anglojęzyczny, międzynarodowi klinicyści i przedstawiciele pacjentów, w tym Szwajcaria, Holandia i Wielka Brytania. Sekcja dotycząca zespołu rakowiaka i CHD przydatna do zrozumienia odrębności powikłań. Opis materiału zweryfikowany; odtworzenie i prawa do kopiowania niepotwierdzone. Nie kopiujemy filmu.
+
+Materiały sprawdzono 25.12.2026. Rozdział wymaga recenzji endokrynologicznej, onkologicznej i ratunkowej przed wykorzystaniem w kursie. Nie zastępuje indywidualnego planu opieki ani procedury lokalnego zespołu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 [Endocrine Society, Genes and Surveillance for Patients and Family With Familial Pheochromocytoma and Paraganglioma Syndromes](https://media.endocrine.org/Video/Genes_and_Surveillance_for_Patients_and_Family_With_Familial_Pheochromocytoma_and_Paraganglioma_Syndromes/3F700304-3E56-41BC-A163-BE01D8068C8F): strona wydawcy zweryfikowana 4.12.2026, nagranie specjalistyczne dotyczące dziedzicznych zespołów i nadzoru, EN według tytułu. Odtwarzanie, napisy, ewentualne wymagania dostępu i zasady ponownego użycia niepotwierdzone. Nie używamy materiału do decyzji ratunkowych. **Zadanie dostępne bez wideo:** w oparciu o kliniczne źródła [2,3] i §3 oddziel na karcie A informacje istotne do przekazu teraz od informacji o hospitalizacji, rodzinie lub genetyce do uzupełnienia w opiece dalszej.
