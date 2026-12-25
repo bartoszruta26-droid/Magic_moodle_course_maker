@@ -1,0 +1,78 @@
+# 6.9. 🧩 Zadanie oceniane: ekspresja tkankowa, sygnał biochemiczny i zespół czynnościowy
+
+**Powiązanie:** rozdział [6.9 Diagnostyka różnicowa guzów neuroendokrynnych](../../6_9_diagnostyka_roznicowa_guzow_neuroendokrynnych.md), zwłaszcza 2.3 i 6.1–6.3; bank [6_9.gift](../../question-bank/6_9.gift). Czas 65–75 minut. Punkty za zadanie otwarte: 20; bank: 12 odrębnych pytań po jednym punkcie. Wszystkie przypadki, obiekty i symbole są fikcyjne. Nie opisują żadnej osoby, guza, rzeczywistej wartości analitu ani procedury. Pracuj wyłącznie na kartach papierowych. Nie rozpoznawaj choroby, nie proponuj badań, leczenia, przygotowania, pobrania ani biopsji. W rzeczywistej sytuacji zagrożenia pierwszeństwo ma odpowiednia profesjonalna pomoc.
+
+## 1. Teoria, którą należy zastosować
+
+Nowotwory neuroendokrynne mogą mieć cechy różnicowania neuroendokrynnego i wytwarzać różne substancje sygnałowe. Należy jednak odróżnić ekspresję konkretnej substancji w badanej tkance od jej udokumentowanego występowania w krążeniu i od klinicznego zespołu czynnościowego. Te pojęcia nie są równoważne. Wytyczne ENETS z 2023 r. dla czynnościowych zespołów związanych z NET trzustki akcentują potrzebę powiązania obrazu klinicznego z odpowiednimi danymi biochemicznymi. Odrębne wytyczne ENETS dotyczące nieczynnych hormonalnie NET trzustki wskazują, że sama ekspresja hormonalna stwierdzana metodą immunohistochemiczną nie ustanawia czynnościowego zespołu klinicznego. Nie oznacza to, że można samodzielnie ustalić czynność guza tylko przez mechaniczne zestawienie dwóch symboli. Oceny wymagają kontekst, adekwatność danych, ich jakość i możliwe alternatywne wyjaśnienia.
+
+W warsztacie każda karta składa się z trzech osi: T, B i S. T oznacza informację o ekspresji wybranego symbolicznego znacznika w obiekcie tkankowym; B oznacza opis sygnału biochemicznego, S oznacza zapis zespołu cech w modelowym opisie. Znak plus oznacza „stwierdzono cechę zgodnie z regułą tej karty”, minus „w ocenionym zakresie jej nie stwierdzono”, znak zapytania „brak danych lub ocenialności”. Nie są to wyniki konkretnego testu laboratoryjnego. Nie ma progów ani wartości normatywnych, a trzy znaki nie stanowią algorytmu rozpoznania. Oceniane jest zachowanie znaczenia i zakresu zapisu.
+
+Brak dokumentu o S nie dowodzi braku cech S. Wynik ujemny T opisuje określony obiekt i warunki jego oceny, nie wszystkie obszary ani momenty. Wynik dodatni B nie stwierdza automatycznie tożsamości źródła i nie pozwala oddzielić różnych możliwych mechanizmów. Jeżeli dokumenty dotyczą odmiennych obiektów lub czasów, nie łączymy ich w pojedynczą kartę bez wskazania ograniczenia. Dodatkowo odróżniamy status treści raportu od tego, czy dokument zawiera niezależną obserwację. Powtórzenie tekstu na dwóch stronach nie jest dwiema obserwacjami.
+
+```mermaid
+flowchart TD
+A["Dokumentacja fikcyjna"] --> B["T: ekspresja tkankowa"]
+A --> C["B: opis biochemiczny"]
+A --> D["S: opis objawow"]
+B --> E["Zapisz zakres: obiekt, czas, status"]
+C --> E
+D --> E
+E --> F{"Czy wszystkie osie udokumentowano?"}
+F -->|Nie| G["Zachowaj brak i niepewnosc"]
+F -->|Tak| H["Opisz relacje; nie rozpoznawaj samodzielnie"]
+G --> I["Przekaz pytanie do specjalisty"]
+H --> I
+```
+
+**Tekst równoważny:** odczytaj osobno T, B i S. Dla każdej osi zachowaj obiekt, czas i status. Gdy brakuje osi, zaznacz brak zamiast dopowiadać wartość. Gdy wszystkie trzy udokumentowano, opisz ich relacje i ograniczenia bez samodzielnej diagnozy. Wątpliwość komunikuj właściwemu specjaliście.
+
+## 2. Przykład rozwiązany, niezwiązany z zadaniem ocenianym
+
+Karta X ma T+, B?, S−. Dokument oznaczono jako t1. Jest w nim potwierdzona ekspresja symbolicznego znacznika i brak cech S w udokumentowanym zakresie; nie ma raportu B. Nie można opisać B jako ujemnego ani rozpoznać czynnościowego lub nieczynnościowego guza. W t2 karta Y zawiera T? B+ S+, lecz jej obiekt oznaczono jako Z. Nie można twierdzić, że stan X zmienił się pomiędzy t1 i t2; dotyczy to różnych obiektów. Nawet przy równych oznaczeniach czasu obecność dwóch dodatnich osi nie zastępowałaby fachowej oceny.
+
+Jeżeli na dwóch kartach z takim samym identyfikatorem obiektu i okna znajdują się T+ oraz B−, ich rozbieżność nie musi oznaczać błędu: opisują inne wielkości. Właściwe pytanie dotyczy zakresu poszczególnych raportów. W modelu liczbowym trzy dokumenty T mogą pochodzić od dwóch odczytów, jeśli jeden jest kopią. Liczba dokumentów nie jest mianownikiem liczby badanych obiektów.
+
+## 3. Materiał do oceny
+
+| Obiekt i czas | T | B | S | Uwagi |
+|---|---|---|---|---|
+| A, t1 | + | − | − | wszystkie osie opisane |
+| A, t2 | ? | + | + | T nie oceniano ponownie |
+| B, t1 | + | + | ? | opis S nieudostępniony |
+| C, t1 | − | + | + | osie dotyczą tego samego obiektu i czasu |
+| D, t1 | + | ? | − | raport B nie istnieje w zestawie |
+| E, t1 | − | − | − | wszystkie osie opisane |
+| F, t1 | ? | − | + | T nieocenialne |
+| F, t2 | + | ? | + | B nie badano w tym oknie |
+
+W zadaniach odnosimy się do tych zapisów wyłącznie jako do kart modelu. Żaden znak nie jest kryterium klinicznym.
+
+### Zadanie 1. Odczyt osobnych osi (4 pkt)
+
+Porównaj A w t1 z B w t1. Podaj jedną wspólną obserwację, jedną różnicę w B, jedną różnicę statusu S. Następnie wyjaśnij, dlaczego ekspresja T nie określa czynnościowego zespołu. Napisz pełnym zdaniem, nie zastępując znaków etykietą choroby.
+
+### Zadanie 2. Mianowniki i brakujące dane (4 pkt)
+
+Weź sześć obiektów A–F w t1. Oblicz liczbę kart z T+ pośród wszystkich sześciu i pośród kart z ocenionym T. Oblicz również udział S+ wyłącznie wśród kart z ocenionym S. Podaj osobno liczby brakujących osi T i S. Wyjaśnij, dlaczego każdy udział odpowiada innemu zakresowi informacji.
+
+### Zadanie 3. Zmiana w czasie (4 pkt)
+
+Porównaj A t1 i A t2. Wymień, które osie mają udokumentowane różne opisy, a dla której nie można stwierdzić zmiany. Porównaj F t1 i F t2: wskaż, w której osi znak dodatni pojawia się po raz pierwszy w czytelnym materiale i dlaczego nie dowodzi początku występowania cechy. Nie interpretuj tych obserwacji jako progresji ani rozpoznania.
+
+### Zadanie 4. Powielony dokument, różne źródło (4 pkt)
+
+Prowadzący dokłada trzy kartki: kopię opisu A t1, wydruk B t1 z poprawioną pisownią bez nowego odczytu oraz raport dla obiektu G, t1, T+, B?, S?. Podaj nową liczbę dokumentów oraz unikatowych par obiekt–czas. Podaj liczbę obiektów w t1. Uzasadnij, dlaczego nie wolno połączyć T+ nowego obiektu G z B+ obiektu C dla utworzenia jednego rozpoznania.
+
+### Zadanie 5. Komunikat do specjalisty (4 pkt)
+
+Wybierz kartę C t1 i kartę D t1. Zredaguj dwa krótkie komunikaty w formacie: obserwacja, ograniczenie, pytanie o zakres interpretacji. Zapis C powinien wyraźnie odróżniać informację ujemną T od dodatnich opisów B i S. Zapis D powinien pozostawiać B jako brak, nie jako ujemny. Nie nazywaj chorób ani nie proponuj działań medycznych. Wyraźnie wskaż, że są to karty szkoleniowe, a nie rzeczywiste przypadki.
+
+## 4. Źródła i edukacja międzynarodowa
+
+- [ENETS 2023 – zespoły czynnościowe NET trzustki](https://onlinelibrary.wiley.com/doi/10.1111/jne.13318) – angielski, oficjalne europejskie stanowisko ekspertów, rozróżnienie danych klinicznych i biochemicznych od ekspresji.
+- [ENETS 2023 – nieczynne hormonalnie NET trzustki](https://onlinelibrary.wiley.com/doi/full/10.1111/jne.13343) – angielski, europejskie stanowisko; ekspresja nie oznacza sama zespołu czynnościowego.
+- 🎬 [Hormones, Functional/Nonfunctional Tumor, and Carcinoid Syndrome](https://www.youtube.com/watch?v=as-4xPC6amI) – Joe Dillon, MD, University of Iowa, USA, angielski, ok. 2019 r.; materiał edukacyjny o odróżnianiu pojęć. Sprawdzono publiczny tytuł, autora i opis indeksowany, nie odtwarzano wideo ani nie potwierdzono licencji na reprodukcję. Nie zastępuje źródeł klinicznych.
+- [NETRF – NETWise Episode 6](https://netrf.org/podcast/episode-6-managing-symptoms-of-nets/) – USA, angielski, kontekst wiedzy pacjentów i opiekunów; wskazany wyłącznie jako odsyłacz do materiału edukacyjnego, nie wytyczna.
+
+Przed wykorzystaniem w nauczaniu klinicznym potrzebna jest recenzja specjalisty. Źródła sprawdzono 25 grudnia 2026 r.
