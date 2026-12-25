@@ -1148,7 +1148,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.2. Miłość, wierność i troska o cierpiących
 - Plik: `19_02_milosc_wiernosc_i_troska_o_cierpiacych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_02_milosc_wiernosc_i_troska_o_cierpiacych.md)
 
 #### 19.3. Obrządek Pawłowy — interpretacja źródłowa
 - Plik: `19_03_obrzadek_pawlowy_interpretacja_zrodlowa.md`
