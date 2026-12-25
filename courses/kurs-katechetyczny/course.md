@@ -4264,7 +4264,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.6. Święcenia biskupie
 - Plik: `74_06_swiecenia_biskupie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](74_06_swiecenia_biskupie.md)
 
 #### 74.7. Mandat Biskupa Rzymu
 - Plik: `74_07_mandat_biskupa_rzymu.md`
