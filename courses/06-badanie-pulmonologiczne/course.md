@@ -382,6 +382,8 @@
 
 ## Moduł 7. Najważniejsze grupy chorób pulmonologicznych
 ### 7.1. Choroby obturacyjne dróg oddechowych
+
+- [Rozbudowany warsztat różnicowania obturacji, dokumentacji i edukacji](7_1_choroby_obturacyjne_drog_oddechowych.md) · [Bank GIFT, 5 pytań](question-bank/7_1.gift)
 - Astma i fenotypy astmy
 - POChP i przewlekłe zapalenie oskrzeli
 - Rozstrzenie oskrzeli
