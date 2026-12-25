@@ -1,0 +1,71 @@
+::PULM_12_10_prog::Karta ma 10 punktów na 12 i protokół potwierdza brak błędu krytycznego. Co wynika w modelu lekcji? {
+=Próg dydaktyczny osiągnięty w tej scence#Warunek sumy i bramki spełniony
+~Automatyczne uprawnienia kliniczne#Symulacja nie daje uprawnień
+~Nie osiągnięto progu#Modelowy próg to 10
+}
+
+::PULM_12_10_blad::Karta ma 10 punktów na 12 i potwierdzony błąd krytyczny. Co zrobić? {
+=Wymagane omówienie i korekta, bez zaliczenia tej próby#Próg nie zastępuje niezależnej bramki
+~Zaliczyć ze względu na sumę#Suma nie usuwa błędu krytycznego
+~Usunąć wzmiankę o błędzie#Trzeba zachować historię obserwacji
+}
+
+::PULM_12_10_brak::Jednej stacji nie obserwowano z powodu przerwy organizacyjnej. Jaki wpis jest właściwy? {
+=Nie obserwowano, wynik stacji niedostępny#Brak oceny nie jest wynikiem liczbowym
+~Zero punktów jako za błąd#Zero w rubryce to ocena obserwowanego błędnego wykonania
+~Dwa punkty bez obserwacji#Brak dowodu poprawnego wykonania
+}
+
+::PULM_12_10_suma::Pięć ocen wynosi po 2, jedna ocena nieznana. Jak opisać wynik? {
+=10 znanych punktów, możliwa suma 10 do 12, wynik końcowy nieustalony#Nie przypisano punktów brakującej stacji
+~Zawsze dokładnie 10 na 12#Brakujący obszar nie został oceniony
+~Zawsze 12 na 12#Nie można przypisać maksymalnej oceny bez dowodu
+}
+
+::PULM_12_10_status::Status błędu krytycznego jest nieznany. Co to oznacza? {
+=Nie ustalono, czy wystąpiło zachowanie krytyczne#Brak poznania nie potwierdza braku błędu
+~Potwierdzono brak błędu#To odmienny status
+~Potwierdzono błąd#Tego również nie można wywnioskować
+}
+
+::PULM_12_10_dwa_arkusze::Dwie pełne karty mają identyczne 10 punktów, jedna z błędem krytycznym, druga bez. Co rozstrzyga? {
+=Niezależna bramka bezpieczeństwa zmienia decyzję dydaktyczną#Agregat nie zastępuje statusu błędu
+~Identyczna suma zawsze daje tę samą decyzję#Obowiązuje dodatkowy warunek
+~Wyłącznie średnia arytmetyczna punktów#Nie zachowuje informacji krytycznej
+}
+
+::PULM_12_10_obserwator::Drugi obserwator nie słyszał cytowanej wypowiedzi pierwszego obserwatora. Co można stwierdzić? {
+=Druga notatka niezależnie nie potwierdza wypowiedzi#Brak słyszenia nie potwierdza ani nie obala cytatu
+~Oba zapisy potwierdzają cytat#Drugi obserwator go nie słyszał
+~Pierwszy cytat na pewno jest fałszywy#Brakuje podstaw do takiego wniosku
+}
+
+::PULM_12_10_rozbieznosc::Dwaj obserwatorzy mają rozbieżne zapisy o zdarzeniu. Czy średnia ocen rozstrzyga źródło rozbieżności? {
+=Nie, trzeba sprawdzić pochodzenie i kompletność obserwacji#Uśrednienie nie uzupełnia brakującego dowodu
+~Tak, zawsze wystarczy średnia#Suma nie wyjaśnia jakości źródła
+~Należy wybrać najwyższą ocenę bez sprawdzenia#To ignoruje sprzeczne informacje
+}
+
+::PULM_12_10_feedback::Która informacja zwrotna opiera się na obserwowalnym zachowaniu? {
+=Nie wskazano odbiorcy przekazu, przećwiczmy to w następnej scence#Opis konkretnej czynności i następnego kroku
+~Jesteś chaotyczny#To etykieta osoby
+~Nie nadajesz się do pracy#Nie wynika z pojedynczej scenki
+}
+
+::PULM_12_10_powtorzenie::Pierwsza próba zawierała błąd krytyczny, druga poprawna osiągnęła próg. Jak zachować zapis? {
+=Osobno zapisać status obu prób i wynik drugiej obserwacji#Historia pozostaje widoczna
+~Nadpisać pierwszą jako od początku zaliczoną#To usuwa istotną informację
+~Usunąć drugą próbę#Trzeba zachować także wynik korekty
+}
+
+::PULM_12_10_kompetencje::Próg osiągnięto w bezpiecznej symulacji na fikcyjnych danych. Co wynika? {
+=Opanowanie określonych kryteriów w tej scence#Nie jest to certyfikat uprawnień zawodowych
+~Pełne uprawnienia kliniczne#Symulacja nie nadaje ich automatycznie
+~Pewność właściwego działania przy każdym zagrożeniu#Jedna scenka nie pozwala na taki wniosek
+}
+
+::PULM_12_10_pilnosc::W trakcie szkolenia dochodzi do rzeczywistego bezpośredniego zagrożenia życia. Co ma priorytet? {
+=Natychmiastowa pomoc ratunkowa, w Polsce 112 lub 999#Nie opóźnia się jej dla celów oceny
+~Dokończenie arkusza stacji#To odwraca priorytety
+~Ustalenie sumy punktów przed wezwaniem pomocy#Ocena musi poczekać
+}
