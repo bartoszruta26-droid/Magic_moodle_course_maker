@@ -1574,7 +1574,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.5. Odpuszczenie grzechów w nauczaniu katolickim
 - Plik: `27_05_odpuszczenie_grzechow_w_nauczaniu_katolickim.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_05_odpuszczenie_grzechow_w_nauczaniu_katolickim.md)
 
 #### 27.6. Grzech pierworodny i jego znaczenie teologiczne
 - Plik: `27_06_grzech_pierworodny_i_jego_znaczenie_teologiczne.md`
