@@ -1,0 +1,71 @@
+::NATU_07_01_01::Co zachowuje rzut F w modelu z zadania? {
+=Współrzędne X i Z#Widok F nie pokazuje Y
+~Współrzędne Y i Z#Wróć do definicji i przykładu z zadania.
+~Wszystkie trzy współrzędne#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_02::Co zachowuje rzut S? {
+=Współrzędne Y i Z#Widok boczny S pomija X
+~Współrzędne X i Y#Wróć do definicji i przykładu z zadania.
+~Jedynie X#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_03::Która płaszczyzna dzieli przestrzeń na część przednią i tylną? {
+=Czołowa#Płaszczyzna czołowa oddziela przód i tył
+~Poprzeczna#Wróć do definicji i przykładu z zadania.
+~Strzałkowa#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_04::Punkty o jednakowym X i Z lecz różnym Y w widoku F? {
+=Mogą się pokrywać w rzucie mimo różnych pozycji#Rzut traci trzeci wymiar
+~Są zawsze jednym punktem#Wróć do definicji i przykładu z zadania.
+~Mają identyczne Y#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_05::Które punkty należą do idealnego przekroju na poziomie Z równym 5? {
+=Punkty o Z równym 5#Przekrój wybiera określoną płaszczyznę
+~Wszystkie punkty niezależnie od Z#Wróć do definicji i przykładu z zadania.
+~Wyłącznie punkty o X równym 5#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_06::Brak punktu na jednym przekroju oznacza w modelu? {
+=Że punkt może być poza tą płaszczyzną#Brak widoczności nie dowodzi usunięcia
+~Że punkt na pewno usunięto#Wróć do definicji i przykładu z zadania.
+~Że model jest nieprawidłowy#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_07::Która informacja jest konieczna przed połączeniem dwóch rzutów? {
+=Wspólny obiekt wersja oraz układ osi#Pochodzenie widoków należy potwierdzić
+~Wyłącznie taka sama liczba współrzędnej#Wróć do definicji i przykładu z zadania.
+~Wyłącznie taki sam kolor symbolu#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_08::F pokazuje punkt o X równym 2 i Z równym 7. Czego nie znasz? {
+=Współrzędnej Y#Brakujący wymiar pozostaje nieznany
+~Współrzędnej X#Wróć do definicji i przykładu z zadania.
+~Współrzędnej Z#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_09::Jeżeli Y dodatnie oznacza przód to punkt o Y równym 6 leży względem punktu o Y równym 1? {
+=Bardziej przednio#Kierunek wynika z jawnej definicji osi
+~Bardziej tylnie#Wróć do definicji i przykładu z zadania.
+~W tym samym położeniu w osi Y#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_10::Jaki jest zakres jednostki U w zadaniu? {
+=Umowna jednostka abstrakcyjnego modelu#Nie przenosimy jednostki na człowieka
+~Centymetr w rzeczywistym ciele#Wróć do definicji i przykładu z zadania.
+~Głębokość zabiegowa#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_11::W razie braku oznaczenia wersji drugiego widoku należy? {
+=Poprosić o potwierdzenie zgodności danych#Niepełnych danych nie uzupełniamy domysłem
+~Przyjąć najnowszą datę bez sprawdzenia#Wróć do definicji i przykładu z zadania.
+~Połączyć symbole o tej samej nazwie#Sprawdź zakres informacji dostępnej w modelu.
+}
+
+::NATU_07_01_12::Czy papierowy model przestrzenny uprawnia do wyboru punktu zabiegu? {
+=Nie służy wyłącznie nauce orientacji#Wynik dydaktyczny nie jest kwalifikacją kliniczną
+~Tak jeśli widoki są dwa#Wróć do definicji i przykładu z zadania.
+~Tak jeśli odpowiedź jest poprawna#Sprawdź zakres informacji dostępnej w modelu.
+}
