@@ -2256,7 +2256,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.13. Charyzmaty w Kościele Domowym
 - Plik: `38_13_charyzmaty_w_kosciele_domowym.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_13_charyzmaty_w_kosciele_domowym.md)
 
 #### 38.14. Rozeznawanie darów bez przypisywania sobie nieomylności
 - Plik: `38_14_rozeznawanie_darow_bez_przypisywania_sobie_nieomylnosci.md`
