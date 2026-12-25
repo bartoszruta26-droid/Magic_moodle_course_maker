@@ -4705,7 +4705,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 82.10. Porównanie Księgi XIII z KKK
 - Plik: `82_10_porownanie_ksiegi_xiii_z_kkk.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](82_10_porownanie_ksiegi_xiii_z_kkk.md)
 
 ### Rozdział 83. Miłość, przyjaźń i dojrzałość emocjonalna
 - Plik: `83_00_milosc_przyjazn_i_dojrzalosc_emocjonalna.md`
