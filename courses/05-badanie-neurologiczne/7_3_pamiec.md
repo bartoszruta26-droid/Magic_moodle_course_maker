@@ -523,6 +523,150 @@ Należy zwrócić uwagę, czy pacjent odróżnia:
 
 **Konfabulacja** to niezamierzone wytwarzanie fałszywych lub zniekształconych relacji, często w celu wypełnienia luk pamięciowych. Nie jest tym samym co świadome kłamstwo. Może występować w zespole Korsakowa i niektórych zaburzeniach czołowych, ale nie jest objawem koniecznym ani swoistym.
 
+#### 6.11.1. 🧠 Warsztat: pamięć treści, przypisywanie źródła i uczciwe dokumentowanie niepewności
+
+**Czas pracy:** 75–90 minut. **Forma:** analiza fikcyjnych zapisów na papierze, indywidualnie lub w parach. Nie badamy uczestników, bliskich ani pacjentów; nie wywołujemy fałszywych wspomnień i nie wykorzystujemy osobistych historii. Wszystkie odpowiedzi oraz zdarzenia są wymyślone przez autora. Zestaw nie jest testem neuropsychologicznym ani narzędziem przesiewowym; nie ma norm, punktów odcięcia, czułości klinicznej ani zastosowania diagnostycznego.
+
+##### 🎯 Cele szczegółowe
+
+Po ukończeniu pracy uczestnik rozróżnia rozpoznanie elementu od trafnego wskazania okoliczności jego poznania; oblicza oddzielne odsetki dla trafień, błędnych rozpoznań i trafnego przypisania źródła; rozpoznaje wpływ brakujących odpowiedzi oraz dostępności informacji; odróżnia zapis wypowiedzi od potwierdzenia faktu; potrafi sformułować neutralną notatkę bez oskarżeń i bez przypisywania mechanizmu neurologicznego na podstawie pojedynczej pomyłki. Łączy tę umiejętność z wiedzą o kodowaniu, wydobywaniu i funkcjach wykonawczych z wcześniejszych podrozdziałów.
+
+##### 📚 Dlaczego znajomość treści nie jest znajomością jej pochodzenia?
+
+Gdy czytam słowo „kompas”, mogę pamiętać jego znaczenie, zauważyć, że widziałem je chwilę wcześniej, a jednak nie wiedzieć, czy pojawiło się w opisie wystawy, czy w wiadomości od znajomego. Znajomość znaczenia należy do innej sfery niż pamięć konkretnego epizodu. Poczucie znajomości również nie jest równoznaczne z przypomnieniem okoliczności nabycia informacji. Osoba może przywołać prawdziwą treść, lecz błędnie przypisać ją określonej rozmowie. Może również prawidłowo rozpoznać, że czegoś nie wie, chociaż sama treść jest jej dobrze znana.
+
+Model monitorowania źródła Johnson, Hashtroudi i Lindsay (1993) opisuje ocenę pochodzenia reprezentacji pamięciowych jako proces wykorzystujący cechy zapamiętanego doświadczenia. W tym ujęciu wrażenie, że obiekt jest znajomy, to tylko jedna z przesłanek; znaczenie mogą mieć także szczegóły otoczenia, charakter informacji, skojarzenia oraz ślady własnych operacji poznawczych. Ich dostępność jest zmienna. Należy odróżniać informację, którą ktoś spostrzegł, od informacji, którą sam wywnioskował, a także od informacji pochodzącej od innej osoby. Ocena pochodzenia może być trafna nawet bez bardzo szczegółowego obrazu sytuacji; wyjątkowa żywość obrazu nie stanowi jednak dowodu historycznej prawdziwości.
+
+W oryginalnym badaniu Lindsay i Johnson z 1991 r. opisano warunki, w których zabieg wspierający rozpoznanie elementów nie wspierał jednakowo rozpoznania ich źródła. Nie oznacza to, że każda dobra pamięć treści pociąga za sobą gorszą pamięć kontekstu. Pokazuje raczej, dlaczego obu pytań nie należy traktować jako jednego wyniku. Nie wolno też przenosić wielkości efektu eksperymentalnego na konkretnego pacjenta ani stosować laboratoryjnych proporcji jako norm klinicznych.
+
+W sieciowym modelu pamięci istotny jest udział struktur przyśrodkowego płata skroniowego w reprezentowaniu powiązanych informacji epizodycznych, natomiast procesy kierowania poszukiwaniem informacji, oceny jej adekwatności i kontroli odpowiedzi wiążą się również z szerszymi sieciami, w tym z obszarami przedczołowymi. Nie jest to prosty układ „jedna pomyłka oznacza jeden uszkodzony obszar”. Zaburzenie odbioru bodźca, niejednoznaczność kontekstu, późniejsze podobne wydarzenie i wymagania językowe zadania mogą zmieniać jakość relacji bez konieczności przyjmowania konkretnej etiologii. Rozdział 2 omawia ten sieciowy charakter dokładniej.
+
+W pracy klinicznej samo stwierdzenie rozbieżności nie wystarcza do nazwania wypowiedzi konfabulacją. Słuchacz może źle zrozumieć pytanie, osoba może użyć skrótu myślowego, relacja świadka może być niedokładna, dokumentacja może zawierać błąd. Nawet rozbieżność z dobrze udokumentowanym zdarzeniem nie ujawnia intencji osoby mówiącej. Uczmy się odnotowywać fakt rozbieżności bez kwalifikowania czyjejś uczciwości. W realnej opiece złożone trudności poznawcze wymagają oceny przez odpowiednio przygotowany zespół; NICE NG97 i wytyczne DETeCD-ADRD podkreślają znaczenie szerszego obrazu, w tym zmian funkcjonowania i wiarygodnych informacji dodatkowych.
+
+##### 🔎 Trzy poziomy danych
+
+| Pytanie | Jednostka obserwacji | Możliwe odpowiedzi | Czego sam zapis nie rozstrzyga |
+|---|---|---|---|
+| Czy element był w zbiorze? | pojedynczy element | był, nie był, nie wiem | dlaczego odpowiadający go rozpoznał |
+| Gdzie był przedstawiony? | element i jego pochodzenie | A, B, nie wiem | mechanizmu neurobiologicznego pomyłki |
+| Jak pewna była odpowiedź? | zadeklarowana pewność | duża, mała, nieokreślona | czy deklaracja jest prawdziwa |
+
+Rozdzielenie poziomów zapobiega traktowaniu pewności jako dodatkowego trafienia. Można na przykład błędnie odpowiedzieć „B” z dużą pewnością, a prawidłowo „A” z małą. Deklarowana pewność nie jest dowodem trafności odpowiedzi, ale też nie powinno się jej automatycznie uznawać za nieistotną: jest osobną informacją wymagającą odpowiedniego kontekstu.
+
+Dla zajęć z kartami przyjmujemy cztery konwencje: liczba elementów starych jest znana z karty wzorcowej; liczba elementów nowych także; „nie wiem” jest osobną kategorią, nie tym samym co brak odpowiedzi, oraz nieprawidłowa odpowiedź; źródło oceniamy na elementach starych rozpoznanych jako stare, zaś odpowiedzi „nie wiem” dotyczące źródła pozostają w mianowniku. Brak danych, na przykład nieczytelny zapis techniczny, wymaga odrębnej adnotacji. Uczestnik nie może sam uzupełnić go zgodnie z oczekiwaniem.
+
+##### 🗺️ Diagram decyzyjny
+
+```mermaid
+flowchart TD
+A["Zapis fikcyjnego zdarzenia"] --> B["Czy rozpoznano element?"]
+B -->|tak| C["Czy przypisano właściwe źródło?"]
+B -->|nie lub nie wiem| D["Oddziel brak rozpoznania od braku danych"]
+C -->|tak| E["Trafne rozpoznanie i źródło"]
+C -->|nie| F["Trafne rozpoznanie, błędna atrybucja"]
+C -->|nie wiem| G["Trafne rozpoznanie, źródło nieustalone"]
+D --> H["Opis ograniczeń i mianowników"]
+E --> H
+F --> H
+G --> H
+```
+
+**Alternatywa tekstowa:** po zestawieniu opisu z fikcyjnym kluczem sprawdzamy rozpoznanie elementu; następnie, wyłącznie w odpowiedniej grupie starych rozpoznanych elementów, rozpatrujemy prawidłowe, błędne lub nieustalone przypisanie źródła. Odpowiedzi o elementach nowych rozpatrujemy osobno, aby nie pomylić przypisania źródła nowego elementu z trafieniem. Na końcu opisujemy mianowniki i brakujące dane. Diagram jest modelem analityka arkusza, a nie algorytmem diagnostycznym.
+
+##### 🧩 Przykład rozwiązany krok po kroku
+
+Prowadzący daje dwa wydruki z całkowicie fikcyjnego archiwum bibliotecznego. Wariant A oznacza kartę wystawy przyrodniczej, wariant B kartę wystawy technicznej, a N pozycję nieobecną na obu kartach. Litery nie oznaczają osoby, choroby ani miejsca w mózgu. Zestaw celowo składa się z neutralnych, niepowiązanych z traumą przedmiotów. Kody i odpowiedzi są gotowe do analizy: nikt na zajęciach nie zapamiętuje materiału ani nie jest oceniany pod względem własnej pamięci.
+
+| Element | Klucz archiwum | Fikcyjna odpowiedź X o obecności | Fikcyjne źródło X | Pewność X |
+|---|---|---|---|---|
+| kompas | A | był | B | duża |
+| lampa | B | był | B | duża |
+| muszla | A | był | A | mała |
+| dzwonek | B | był | nie wiem | mała |
+| mapa | A | był | A | duża |
+| koło | B | był | A | duża |
+| szyszka | A | nie był | — | mała |
+| klamra | B | był | B | duża |
+| kubek | N | nie był | — | duża |
+| notes | N | był | A | duża |
+| pudełko | N | nie wiem | — | nieokreślona |
+| klucz | N | nie był | — | mała |
+
+**Krok 1 — liczebności.** Wzorzec zawiera osiem pozycji starych (cztery A, cztery B) i cztery nowe. Odpowiedź o obecności jest dostępna dla wszystkich dwunastu pozycji. „Nie wiem” przy pudełku nie jest brakującym wierszem; widzimy, że odpowiedź została zapisana. W pozycji oznaczonej myślnikiem pytanie o źródło nie ma zastosowania, ponieważ nie ma twierdzenia, że element został uprzednio przedstawiony.
+
+**Krok 2 — trafienia do starych elementów.** Siedem z ośmiu starych elementów opisano jako obecne. Liczba trafień wynosi więc 7, a ich odsetek 7/8 × 100% = 87,5%. Szyszka jest jedynym starym elementem określonym jako nieobecny. Jest to wyłącznie wynik modelu arkusza, nie pomiar osoby.
+
+**Krok 3 — reakcje na elementy nowe.** Notes sklasyfikowano jako stary; zatem błędne rozpoznanie dotyczy 1/4 = 25% elementów nowych. Kubek i klucz poprawnie odrzucono (2/4 = 50%), przy pudełku odnotowano niepewność (1/4 = 25%). Suma trzech odsetków daje 100% i pozwala wykryć błąd w tabeli. Nie wolno podać 75% prawidłowych odrzuceń przez dołączenie odpowiedzi „nie wiem” do odpowiedzi „nie był”.
+
+**Krok 4 — przypisanie źródła.** Wśród siedmiu starych rozpoznanych elementów cztery mają zgodne źródło: lampa, muszla, mapa, klamra. Dwa mają źródło błędne: kompas i koło. Jeden pozostaje bez ustalonego źródła: dzwonek. Odpowiednio otrzymujemy 4/7 = 57,1%, 2/7 = 28,6%, 1/7 = 14,3% (po zaokrągleniu). Użycie mianownika ośmiu pozycji zamiast siedmiu odpowiadałoby innemu pytaniu: jaki odsetek wszystkich starych elementów jednocześnie rozpoznano i właściwie przypisano? Odpowiedź 4/8 = 50% jest matematycznie poprawna, lecz nie wolno utożsamiać jej z 57,1%.
+
+**Krok 5 — pewność.** Kompas i koło zostały błędnie przypisane przy dużej deklarowanej pewności, a muszla prawidłowo przy małej. Nie jest to wystarczająca liczba obserwacji do estymacji statystycznej zależności między pewnością a trafnością. Pozwala jednak sfalsyfikować zdanie „w tej tabeli wszystkie odpowiedzi o dużej pewności są prawidłowe”. Jest to różnica między wykazaniem kontrprzykładu a ustaleniem ogólnej reguły.
+
+**Wzorcowa notatka:** „Fikcyjny zapis X: 7/8 elementów starych rozpoznanych; 1/4 elementów nowych rozpoznany błędnie, 2/4 poprawnie odrzucone, 1/4 odpowiedź niepewna. Wśród siedmiu trafień do starych elementów 4 przypisania źródła zgodne z wzorcem, 2 niezgodne i 1 nieustalone. Dwie niezgodne atrybucje zapisano z dużą pewnością. Dane nie określają przyczyny rozbieżności.”
+
+##### 📝 Dokumentacja i neutralny język: scenariusz zespołowy
+
+W drugim fikcyjnym przypadku pracownik archiwum zapisuje, że informacja o przesunięciu wystawy dotarła w poniedziałek. Drugi pracownik, który nie był obecny w poniedziałek, zapamiętał tę samą informację jako przekazaną we wtorek. W segregatorze znajduje się wydruk wiadomości z datą poniedziałkową; nie wiadomo jednak, kiedy poszczególni pracownicy ją odczytali. Obie relacje mogą być zgodne z różnymi zdarzeniami: wysłaniem informacji, jej przeczytaniem lub omówieniem przez kolejną osobę. Sam dokument nie dowodzi, że drugi pracownik nie otrzymał informacji we wtorek.
+
+Dobra notatka zawiera identyfikator fikcyjnego źródła, moment zapisu, opis twierdzenia w neutralnym brzmieniu, zakres potwierdzenia i zakres niepewności. Nie usuwa pierwotnego wpisu dlatego, że później znaleziono dodatkowy dokument. Nie łączy różnych źródeł tak, by powstała pozorna zgodność. Jeżeli potrzebna jest korekta, pozostawia czytelną informację o tym, czego dotyczy korekta. W zespole każdy może odczytać zapis i odtworzyć sposób dojścia do wniosku.
+
+W rzeczywistej opiece szczególnie ważna jest zgoda i odpowiednie ograniczenie dostępu do informacji od innych osób. Nie każda osoba bliska jest niezależnym lub kompletnym źródłem wiedzy, a pacjent ma prawo do godności i udziału w rozmowie. Nie wolno wykorzystywać dydaktycznych kart do sprawdzania wiarygodności świadka, decydowania o samodzielności, rozpoznania otępienia ani oceny zdolności do wyrażania zgody. Jeżeli faktyczna sytuacja obejmuje nagłą niepokojącą zmianę poznawczą, nie prowadzi się amatorskiego testowania jako alternatywy dla pilnej oceny medycznej. Zasady bezpieczeństwa pozostają zgodne z rozdziałem 10.
+
+##### ♿ Dostępność arkusza i kontrola jakości
+
+Na każdym wydruku obok litery A lub B powinien widnieć tekst wyjaśniający, którą kartę oznacza symbol; kolor może stanowić dodatkową wskazówkę, lecz nie zastępuje oznaczenia tekstowego. Tabela ma nagłówki umożliwiające odczyt z czytnikiem ekranu. Można korzystać z wersji tekstowej i kalkulatora, ponieważ oceniana jest analiza danych, a nie tempo rachunku, zdolność słyszenia instrukcji czy sprawność wzrokowa. Nie odtwarzamy trudnych warunków sensorycznych przez zakrywanie oczu, zagłuszanie czy indukowanie zmęczenia. Jeżeli w fikcyjnym arkuszu warunki są nieznane, zaznaczamy niepewność zamiast dopisywać przyczynę.
+
+Gdy dwóch analityków uzyska inny wynik, najpierw porównują zestaw wierszy w mianowniku, następnie kodowanie odpowiedzi, a dopiero później rachunek. Zaokrąglają dopiero końcowy iloraz; w raporcie pozostawiają liczby całkowite. Przykład 4/7 i 4/8 uczy, że różnica może wynikać z definicji, a nie ze złego liczenia. Jest to praktyczna zasada kontroli jakości także przy interpretowaniu opublikowanych badań pamięci, gdzie wyniki warunkowe mogą zależeć od selekcji prób.
+
+##### ✍️ Zadania samodzielne
+
+**Zadanie 1.** Fikcyjny arkusz Y zawiera dziesięć starych oraz sześć nowych elementów. Osiem starych rozpoznano. Wśród tych ośmiu pięć źródeł przypisano prawidłowo, dwa błędnie, jedno oznaczono jako „nie wiem”. Dwa z sześciu nowych rozpoznano błędnie, trzy odrzucono prawidłowo, przy jednym zapisano „nie wiem”. Oblicz odsetek trafień, odsetek błędnych rozpoznań wśród nowych oraz odsetek poprawnego przypisania źródła warunkowo i względem wszystkich starych pozycji. Podaj mianowniki.
+
+**Zadanie 2.** W osobnym arkuszu Z jest osiem starych elementów. Sześć rozpoznano, a na dwóch wierszach uszkodzenie wydruku uniemożliwia odczyt odpowiedzi. Wśród sześciu rozpoznanych trzy mają prawidłowe źródło, dwa mają źródło błędne, jeden ma wyraźnie zapisaną odpowiedź „nie wiem”. Wyjaśnij, dlaczego w raporcie nie można opisać tych dwóch uszkodzonych wierszy jako dwóch nierozpoznanych elementów. Podaj, jaki wynik jest bezpośrednio obserwowalny, i zakres możliwej liczby trafień w całym zbiorze.
+
+**Zadanie 3.** Dwie fikcyjne notatki opisują ten sam przedmiot. Pierwsza: „A twierdzi, że przeczytał opis w przewodniku; nie zna daty”. Druga: „W przewodniku znajduje się opis przedmiotu”. Napisz dwa zdania oddzielające zgodność treści od potwierdzenia pochodzenia wspomnienia. Dodatkowo wymień jeden neutralny sposób zaznaczenia niepewności bez nacisku na osobę mówiącą.
+
+**Zadanie 4.** Recenzent napisał: „Jeżeli wynik rozpoznania wynosi 90%, a wynik źródła 50%, mamy dowód uszkodzenia płata czołowego”. Oceń to rozumowanie, wskazując co najmniej trzy informacje, których brakuje, oraz jeden powód, dla którego uproszczona lokalizacja jest nieuzasadniona. Zachowaj różnicę między wynikiem symulacji a wynikiem standaryzowanego badania.
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. **2 punkty:** trafienia 8/10 = 80%, błędne rozpoznania 2/6 = 33,3%; warunkowa trafność źródła 5/8 = 62,5%, wspólna trafność rozpoznania i źródła 5/10 = 50%. Punkt za dwa pierwsze ilorazy, drugi za oba wyniki źródła z opisem różnych mianowników. Odpowiedź niepewna jest jawna i nie powiększa liczby prawidłowych odrzuceń.
+2. **2 punkty:** sześć trafień na sześć odczytanych odpowiedzi dotyczących starych pozycji, czyli 100% w obserwowalnym podzbiorze; w pełnym zbiorze od sześciu do ośmiu trafień na osiem, czyli zakres 75–100%. Poprawne przypisanie źródła 3/6 wśród znanych trafień. Jeden punkt za rozpoznanie brakujących danych, drugi za prawidłowy zakres i warunkowość.
+3. **2 punkty:** „Treść relacji jest zgodna z opisem znajdującym się w przewodniku. Dostępny dokument nie potwierdza, że właśnie z niego A uzyskał informację ani kiedy to nastąpiło.” Przykład notatki: „Źródło według relacji; data nieustalona”. Punkt za rozgraniczenie faktów, drugi za neutralny zapis.
+4. **2 punkty:** sam procent bez rodzaju zadania, liczby pozycji, zasad liczenia, danych o dostępności bodźców i kontekstu nie wystarcza. Nawet poprawnie policzone wyniki nie identyfikują jednoznacznie lokalizacji, gdyż pamięć i kontrola odpowiedzi zależą od rozproszonych sieci i warunków zadania. Punkt za trzy brakujące informacje, drugi za uzasadnienie ograniczeń interpretacyjnych.
+
+**Ocena dotyczy pracy z tabelą, nie sprawności poznawczej uczestnika:** 7–8 pkt świadczy o bardzo dobrym opanowaniu rozróżnień, 5–6 o potrzebie doprecyzowania wybranych mianowników, 0–4 o potrzebie ponownej pracy z przykładem. Udzielamy informacji zwrotnej o konkretnym błędzie, nie o „pamięci” uczącego się.
+
+##### 📖 Słownik i podsumowanie
+
+- **Pamięć elementu:** informacja o tym, czy dana treść była wcześniej dostępna w określonym zestawie.
+- **Atrybucja źródła:** przypisanie treści do okoliczności jej poznania, nie gwarancja prawdziwości.
+- **Trafienie:** poprawne rozpoznanie pozycji należącej do zbioru starych.
+- **Fałszywe rozpoznanie:** uznanie nowej pozycji za starą.
+- **Wynik warunkowy:** iloraz odnoszący się tylko do grupy spełniającej określony warunek.
+- **Brak danych:** brak możliwej do odczytu obserwacji, odmienny od zapisanej niepewności.
+- **Pewność deklarowana:** subiektywna ocena odpowiedzi, niezależna w zapisie od weryfikacji trafności.
+
+Najistotniejsza umiejętność to dokumentowanie tego, co wiemy z konkretnego zapisu, bez dopisywania tego, czego zapis nie dowodzi. Pamięć treści, kontekstu i pewność nie są zamienne. Rzetelny opis podaje mianownik, odróżnia brak danych od odpowiedzi niepewnej i nie przypisuje intencji. Taki opis pozwala połączyć wiedzę neuropsychologiczną z odpowiedzialną komunikacją.
+
+##### 🌐 Źródła i materiały uzupełniające
+
+**Nauka i zalecenia zawodowe:** poniższe źródła są podstawą koncepcji i granic interpretacji, a nie walidacją autorskiego arkusza.
+
+1. Johnson MK, Hashtroudi S, Lindsay DS. *Source monitoring*. Psychological Bulletin, 1993;114:3–28. [Rekord NLM/PubMed](https://pubmed.ncbi.nlm.nih.gov/8346328/). Model teoretyczny.
+2. Lindsay DS, Johnson MK. Badanie rozpoznania i monitorowania źródła, 1991. [Publikacja w archiwum zespołu Yale](https://memlab.yale.edu/sites/default/files/files/1991_Lindsay_Johnson_BulPsychSoc.pdf). Empiryczne uzasadnienie oddzielnego rozpatrywania wyników.
+3. NICE, NG97, *Dementia: assessment, management and support for people living with dementia and their carers*, 2018. [Pełna wytyczna](https://www.nice.org.uk/guidance/ng97/documents/full-guideline-updated). Kontekst diagnostyczny, nie normy ćwiczenia.
+4. Alzheimer's Association, wytyczne DETeCD-ADRD dla opieki podstawowej, publikacja 2024/2025. [Pełny tekst w PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC12173843/). Wywiad, informacja dodatkowa i ocena funkcjonowania.
+
+**Media edukacyjne** (weryfikacja dostępnego opisu i adresu 25.12.2026, bez odtwarzania lub pobierania nagrań; materiały służą porównaniu terminów i sposobów wyjaśniania, nie stanowią wytycznych klinicznych):
+
+- 🇵🇱 Radio Naukowe, prof. Tomasz Maruszewski, Uniwersytet SWPS, odcinek 54 z 2021 r., po polsku: [rozmowa o pamięci i fałszywych wspomnieniach na YouTube](https://www.youtube.com/watch?v=NLqW9a21XAE). Zwróć uwagę na różnicę między doświadczeniem a relacją.
+- 🇨🇿 ČT edu, Česká televize, język czeski, data niepodana w opisie: [Co jsou tzv. falešné vzpomínky?](https://edu.ceskatelevize.cz/video/16373-co-jsou-tzv-falesne-vzpominky). Porównaj znaczenie terminu, nie przenoś popularnego przykładu na rozpoznanie kliniczne.
+- 🇷🇺 Waleria A. Gerszkowicz, wykład związany z Uniwersytetem Petersburskim z 2020 r., po rosyjsku: [Исследования ложных воспоминаний в когнитивной психологии](https://www.youtube.com/watch?v=p4ZHg9dR0kw). Opis badań i modeli z psychologii poznawczej.
+- 🇺🇸 Daniel Schacter, Harvard University, wykład z 2012 r., po angielsku: [The Seven Sins of Memory: An Update](https://www.youtube.com/watch?v=On7WOsY8omU). Materiał dotyczący m.in. błędnej atrybucji.
+
+W tym przebiegu nie dodano niesprawdzonych materiałów z pozostałych regionów; dostępność innych wersji językowych można zweryfikować w kolejnych lekcjach. Powyższy zestaw obejmuje świadomie wybrane źródła, bez kopiowania nagrań i bez przypisywania materiałom popularyzatorskim rangi dowodu medycznego.
+
 ### 6.12. Etap dwunasty: odniesienie do funkcjonowania
 
 Na końcu należy powiązać wyniki z realnym życiem:
