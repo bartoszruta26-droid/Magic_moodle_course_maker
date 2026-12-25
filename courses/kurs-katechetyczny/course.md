@@ -4232,7 +4232,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.4. Diakonat
 - Plik: `74_04_diakonat.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (542 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](74_04_diakonat.md)
 
 #### 74.5. Prezbiterat
 - Plik: `74_05_prezbiterat.md`
