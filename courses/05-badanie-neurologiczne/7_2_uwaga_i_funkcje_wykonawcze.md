@@ -480,6 +480,103 @@ Należy oceniać:
 - zdolność samodzielnej korekty;
 - spadek tempa po przełączeniu.
 
+#### 7.6.1. 🧩 Warsztat: lokalny koszt zmiany reguły a koszt bloku mieszanego
+
+**Cel:** uczestnik potrafi odróżnić wynik wykonania czynności przy jednej regule, wynik powtórzenia tej reguły w bloku mieszanym oraz wynik zmiany reguły w tym samym bloku. Oblicza dwa odrębne kontrasty, sprawdza poprawność ich mianowników przy porównaniach oraz nie przypisuje jednej różnicy pojedynczej funkcji poznawczej. Czas: około 80 minut. Materiały: papierowe zestawienia wyników fikcyjnej redakcji, kalkulator, kartka do notowania. Nie wykonujemy testów poznawczych na uczestnikach, nie mierzymy czasu ich reakcji, nie odtwarzamy zastrzeżonych narzędzi neuropsychologicznych i nie ustalamy norm, progów ani diagnoz. Wszystkie liczby odnoszą się do fikcyjnego automatu archiwizującego dokumenty. Nie opisują żadnej osoby.
+
+##### A. 📚 Dlaczego istnieją dwa rodzaje kontrastów?
+
+W badaniach nad funkcjami wykonawczymi zmiana reguły i utrzymywanie gotowości do jej zmiany bywają analizowane jako odrębne zagadnienia. Uwaga naprzemienna nie jest równoznaczna z robieniem dwóch zadań jednocześnie. W pierwszym przypadku istotne jest przechodzenie między wymaganiami jednego i drugiego zadania, w drugim natomiast nakładanie się zadań lub ich równoczesna realizacja. Równie ważne jest rozróżnienie między ogólnymi warunkami bloku mieszanych zadań a konkretnym przejściem, w którym rzeczywiście zmienia się reguła.
+
+W badaniach psychologii poznawczej przyjęto m.in. porównanie trzech kategorii: prób w bloku jednej reguły, prób powtórzenia zadania w bloku mieszanym oraz prób zmiany zadania w tym samym bloku. Rubin i Meiran (2005) opisują zjawisko różnicy między wykonaniem prób powtórzenia w bloku mieszanym a próbami w bloku z jednym zadaniem, określane jako *mixing cost* [A]. Lokalne porównanie wykonania przejść ze zmianą i bez zmiany zadania w bloku mieszanym określa się jako *switch cost* [B]. Oba kontrasty są pojęciowo odrębne, a ich wielkość zależy m.in. od cech zadania, warunków pomiaru i sposobu analizy.
+
+Nie oznacza to, że każdy z tych kontrastów odpowiada jednej izolowanej funkcji lub określonemu miejscu w mózgu. Funkcje wykonawcze są złożone, a wyniki zależą także od rozumienia wymagań, przetwarzania informacji, pamięci roboczej, zmęczenia i warunków otoczenia. W publikacjach bada się rozmaite mechanizmy, w tym interferencję między regułami, podtrzymywanie wymagań, przygotowanie do zmiany i kontrolę odpowiedzi. Samo stwierdzenie różnicy dwóch wyników nie pozwala określić, który mechanizm był jej przyczyną.
+
+Dydaktyczny kontrast będziemy omawiać na danych fikcyjnego automatu archiwizującego dokumenty. Automat nie jest modelem neurobiologicznym ani aplikacją do oceny ludzi. Nie wykorzystamy żadnych rzeczywistych materiałów testowych; pracujemy wyłącznie na gotowych tabelach abstrakcyjnych czasów procesów.
+
+##### B. Trzy warunki jednego zadania
+
+Biblioteka ma dwa rodzaje katalogowania papierowych dokumentów: klasyfikację według działu A i klasyfikację według działu B. Nauczyciel przygotował fikcyjne raporty pracy automatu. Żadne zadanie nie jest wykonywane podczas kursu, tylko opisane za pomocą gotowych danych. 
+
+Oznaczenia: P to blok zawierający wyłącznie jeden typ zadań, R to powtórzenie poprzedniego typu zadania w bloku mieszanym, S to przejście na drugi typ w tym samym bloku mieszanym. Wszystkie średnie czasy wyrażono w jednostkach umownych, nie w sekundach reakcji człowieka. W tabeli przyjęto, że zadania określonej kategorii mają porównywalną podstawową trudność. W rzeczywistości należy to dopiero wykazać.
+
+| Model | P: jednolity blok | R: powtórzenie w bloku mieszanym | S: zmiana w bloku mieszanym |
+|---|---:|---:|---:|
+| X | 10 | 14 | 18 |
+| Y | 10 | 16 | 18 |
+| Z | 12 | 12 | 18 |
+
+Koszt bloku mieszanego, oznaczany M, definiujemy w tym przykładzie jako R − P. Lokalny koszt zmiany L to S − R. Porównanie całkowite D = S − P. Dla X: M = 14 − 10 = 4, L = 18 − 14 = 4, D = 18 − 10 = 8. Dla Y: M = 16 − 10 = 6, L = 18 − 16 = 2, D = 8. Dla Z: M = 12 − 12 = 0, L = 18 − 12 = 6, D = 6.
+
+Widać, że X i Y mają dokładnie taki sam czas S i taki sam kontrast D, ale inny podział różnicy na dwie składowe. Z ma identyczny czas S, lecz nieidentyczną wartość P. Porównania bazujące tylko na średniej w warunku zmiany nie rozstrzygają więc, który katalog charakteryzuje się większą różnicą przy zmianie reguły w porównaniu z jej powtórzeniem. Wartość M = 0 w Z mówi, że dwie określone średnie w tym modelu są równe. Nie jest to dowód, że w jakimkolwiek rzeczywistym badaniu nie istnieje koszt utrzymywania gotowości do zmiany.
+
+Choć arytmetycznie D = M + L, tożsamość ta nie dowodzi istnienia dwóch w pełni niezależnych mechanizmów biologicznych. Wynika jedynie z dodania (R − P) + (S − R) = S − P przy wspólnej wartości R. Jeżeli użyto w jednym ułamku R z jednego zbioru, a w drugim R z innego zbioru albo inaczej zdefiniowano wynik, takie rozłożenie nie jest uzasadnione. Uczymy się czytać konstrukcję miary, a nie odgadywać funkcjonowanie mózgu na podstawie odejmowania liczb.
+
+##### C. Względna różnica wymaga jawnego mianownika
+
+Można zapytać o różnice w jednostkach absolutnych lub o odsetki względem odpowiedniego odniesienia. Dla modelu X względna różnica M/P = 4/10 = 40%. Natomiast względny lokalny koszt zmiany L/R = 4/14 ≈ 28,57%. Obie różnice bezwzględne mają tę samą wartość 4, ale różnią się podstawą procentu.
+
+Całkowita względna różnica D/P wynosi 8/10 = 80%. Nie należy dodawać 40% i 28,57% i uznawać tej sumy za całkowitą względną różnicę. Gdyby chciano wyrazić oba składniki względem jednakowej podstawy P, wyniosłyby po 40% i ich suma wyniosłaby 80%. To inna definicja drugiego względnego kontrastu niż L/R. Obydwie podstawy mogą mieć matematyczny sens, lecz powinny być jawne. 
+
+Nie stosujemy tych wartości jako klinicznych progów. W badaniach naukowych trzeba ustalić odpowiedni sposób analizy, a w praktyce klinicznej wynik odnosi się do zwalidowanego narzędzia i kontekstu badania, zamiast dowolnie zmieniać sposób liczenia.
+
+##### D. 🗂️ Błąd selekcji zachowanych wyników
+
+W drugiej fikcyjnej pracowni otrzymano podobne średnie czasy, ale inne pokrycie. Z dwudziestu papierowych zadań w każdym warunku do obliczenia średniej trafiały tylko zadania z jednoznacznym potwierdzeniem poprawnego rezultatu. Brak zapisu czasu i nieprawidłowy wynik to dwa odrębne stany.
+
+| Warunek | Planowana liczba | Potwierdzony poprawny wynik z czasem | Niepoprawny wynik | Brak zapisu | Średnia dla pełnych, poprawnych wyników |
+|---|---:|---:|---:|---:|---:|
+| R | 20 | 18 | 2 | 0 | 10 |
+| S | 20 | 10 | 2 | 8 | 10 |
+
+W obu warunkach średnia wśród potwierdzonych poprawnych zadań wynosi 10, ale różnią się liczebności i pokrycie. Udział zadań z poprawnym wynikiem i czasem w planie wynosi 18/20 = 90% w R oraz 10/20 = 50% w S. Nie możemy uznać, że cała realizacja obu warunków wyglądała tak samo, ponieważ nie ma informacji o ośmiu zadaniach S. Nie należy również przyjmować, że wszystkie brakujące wyniki były niepoprawne ani że były poprawne. Innym błędem byłoby wstawienie brakującego czasu jako zera i ogłoszenie szybszego wykonania.
+
+W badaniach i edukacji różnice szybkości mogą współwystępować z różnicą dokładności, co wymaga odrębnego opisu. Model archiwum przedstawia cząstkowy raport, w którym średnia czasu odnosi się tylko do jednej kategorii zadań. Nie jest to reguła normowania wyników neuropsychologicznych. Nie ustalamy punktów odcięcia, nie tworzymy własnych skal diagnostycznych, a niepełnych pomiarów nie zastępujemy domysłem.
+
+##### E. 🗺️ Diagram lektury trzech kontrastów
+
+~~~mermaid
+flowchart TD
+    A["Ustal znaczenie P, R i S"] --> B["Sprawdź porównywalność zakresów i liczebności"]
+    B --> C{"Czy dostępne są trzy odpowiednie wyniki?"}
+    C -->|Tak| D["Policz M = R minus P oraz L = S minus R"]
+    C -->|Nie| E["Oznacz brakujące porównania"]
+    D --> F["Sprawdź definicję procentu i kompletność danych"]
+    E --> F
+    F --> G["Opisz różnice bez przypisywania mechanizmu"]
+~~~
+
+**Alternatywa tekstowa:** poznaj definicje trzech warunków i sprawdź, czy odnoszą się do porównywalnych zadań. Przy pełnej podstawie oblicz dwa kontrasty, zachowując znane braki. Sprawdź sposób liczenia procentów i udział zachowanych obserwacji. Zapisz zakres wniosku, nie przedstawiaj go jako dowodu określonego uszkodzenia lub przyczyny zaburzeń. Diagram dotyczy lektury fikcyjnych danych, a nie prowadzenia badania neuropsychologicznego.
+
+W realnej opiece nie należy interpretować wyników osoby poza instrukcją właściwego narzędzia ani prowadzić samodzielnych prób dla wykluczenia ostrego stanu. Przy trudnościach komunikacyjnych, zmęczeniu i niechęci do udziału respektujemy potrzeby oraz autonomię osoby. Nowe nagłe zaburzenia wymagają odpowiedniej oceny, a przy zagrożeniu zdrowia lub życia potrzebna jest natychmiastowa pomoc, bez oczekiwania na obliczenia i wypełnienie formularza. W Polsce dostępne są numery 112 i 999 [D].
+
+##### F. ✍️ Praca własna
+
+1. Katalog A: P = 8, R = 11, S = 15. Oblicz M, L i D. Następnie zapisz każdy mianownik, jeśli chcesz podać względną różnicę M/P, L/R oraz D/P. Wyjaśnij, dlaczego te wartości nie są wynikami klinicznymi.
+2. Katalog B: P = 8, R = 14, S = 15. Porównaj M, L i D z katalogiem A. Czy identyczny D dowodzi identycznego układu kontrastów etapowych? Wskaż konkretną różnicę.
+3. Katalog C: P = 12, R = brak, S = 17. Oblicz kontrasty możliwe bez R, wskaż te, których nie ustalimy. Zaproponuj zdanie ograniczające interpretację do dostępnych obserwacji. Nie wpisuj średniej P i S jako brakującej wartości R.
+4. Redaktor pokazuje dwa warunki R oraz S, oba ze średnią 10 z poprawnych wyników. W R poprawnych wyników z czasem było 18 z 20, w S było ich 8 z 20, a pozostałe karty nie mają informacji. Oblicz pokrycie pełnych poprawnych wpisów w obu warunkach i wyjaśnij, dlaczego nie wolno twierdzić, że wszystkie zadania wykonano identycznie. Wskaż dodatkowe informacje, które byłyby potrzebne do porównania.
+
+##### G. ✅ Klucz i rubryka
+
+1. M = 11 − 8 = 3, L = 15 − 11 = 4, D = 7. Względnie: 3/8 = 37,5%, 4/11 ≈ 36,36%, 7/8 = 87,5%. Są to czasy fikcyjnych procesów, nie normy ani wyniki poznawcze człowieka.
+2. B: M = 6, L = 1, D = 7. W A i B identyczny kontrast całkowity, ale różny rozkład składowych. Nie można z D ustalić jednej składowej.
+3. D = 17 − 12 = 5. M i L pozostają nieznane. „Średnia S jest o pięć jednostek wyższa niż P; brak odpowiedniej wartości R, dlatego dwóch odrębnych kontrastów nie ustalono”. 
+4. R = 90%, S = 40%. Średnie opisują podzbiory odpowiednio 18 i 8 zadań. Nie znamy statusów lub czasów pozostałych obserwacji, a porównanie całego zbioru wymagałoby odpowiedniej kompletności, definicji wyników i analizy braków. 
+
+Rubryka: 12 pkt, po 3 za każde zadanie. Zadanie 1 po 1 za kontrasty, mianowniki i ograniczenie. Zadanie 2 po 1 za oba nowe kontrasty, D i interpretację porównania. Zadanie 3 po 1 za D, rozpoznanie brakujących kontrastów i komunikat. Zadanie 4 po 1 za każdy udział oraz ograniczenie i dodatkowe informacje. Próg formatywny 9/12, po poprawie istotnych błędów; nie jest to potwierdzenie kompetencji diagnostycznych.
+
+##### H. 🌍 Źródła i słownik
+
+**Koszt bloku mieszanego**: różnica między powtórzeniem zadania w bloku mieszanym i wykonaniem odpowiedniego zadania w bloku jednolitym. **Lokalny koszt zmiany**: różnica między zmianą i powtórzeniem zadania w tym samym bloku mieszanym. **Kontrast całkowity**: różnica pomiędzy wskazanymi skrajnymi warunkami. **Pokrycie danych**: udział zaplanowanych obserwacji, dla których mamy określony rodzaj kompletnej informacji.
+
+A. Rubin O., Meiran N., 2005, [On the origins of the task mixing cost in the cuing task-switching paradigm](https://pubmed.ncbi.nlm.nih.gov/16393058/), angielska praca doświadczalna dotycząca odrębnego kontrastu bloku mieszanego.
+B. [Mixing costs and switch costs when switching stimulus dimensions in serial predictions](https://pmc.ncbi.nlm.nih.gov/articles/PMC2367385/), 2008, angielska publikacja źródłowa omawiająca dwa rodzaje porównań.
+C. Tobias Egner, Duke University, 11.09.2024, [Principles of Cognitive Control over Task Focus and Task Switching](https://www.youtube.com/watch?v=E2f8546x22g), angielski wykład udostępniony przez British Association for Cognitive Neuroscience, pomocny do dyskusji o stabilności i elastyczności kontroli poznawczej. Nie stanowi instrukcji badania.
+D. Pacjent.gov.pl, Polska, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski materiał urzędowy o dostępie do pomocy w nagłym zagrożeniu.
+
+Sprawdzono adresy i opisy 25.12.2026. Nie potwierdzono trafnych otwartych wykładów czeskich, słowackich, rosyjskojęzycznych lub chińskich dotyczących dokładnie zastosowanego rozróżnienia, dlatego nie wpisano przypadkowych adresów. Nie pobierano i nie kopiowano nagrań.
+
 ### 7.7. Krok 7 – pamięć robocza
 
 Badanie może obejmować:
