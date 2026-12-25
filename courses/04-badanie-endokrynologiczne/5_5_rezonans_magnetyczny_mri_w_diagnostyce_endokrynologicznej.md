@@ -517,6 +517,96 @@ W gruczolakach bogatych w lipid często obserwuje się spadek sygnału w opposed
 
 Ocena może być jakościowa – przez porównanie sygnału w tej samej zmianie – lub ilościowa, np. z wykorzystaniem wskaźnika utraty sygnału. Wartości zależą od aparatu, pola magnetycznego, parametrów sekwencji, sposobu pomiaru ROI i obecności artefaktów. Nie należy przenosić progów ilościowych między pracowniami bez walidacji.
 
+#### 10.3.1. 🧩 Warsztat: utrata sygnału, znak fazy i wieloznaczność udziału wody oraz tłuszczu
+
+**Cel:** rozwinąć krótki punkt o ilościowej ocenie przesunięcia chemicznego. Uczestnik odróżni umowne sumowanie oraz znoszenie składowych, wartość bezwzględną sygnału od informacji o jego fazie, a wskaźnik utraty sygnału od frakcji protonowej tłuszczu PDFF. Rozpozna, że dwie różne mieszaniny składowych mogą dać identyczną parę wartości z obrazów amplitudowych, i wyjaśni, dlaczego mniejsza jasność nie jest bezpośrednim pomiarem składu tkanki.
+
+**Granice i organizacja:** 60 minut analizy wymyślonych kart i prostych działań arytmetycznych. Nie wykorzystujemy rzeczywistych zdjęć MR, nie obsługujemy aparatury, nie dobieramy sekwencji ani czasów echa, nie wprowadzamy osób lub przedmiotów do środowiska MR. Nie diagnozujemy zmian nadnerczy, nie ustalamy progów łagodności ani nie kwalifikujemy do terapii. Wszystkie wartości W i F to punkty sygnału z papierowego modelu, a nie rzeczywiste ilości wody lub tłuszczu. Żaden procent w zadaniach nie jest normą, progiem klinicznym lub pomiarem PDFF.
+
+##### 📚 Od różnicy fizycznej do interpretacji obrazu
+
+Przesunięcie chemiczne w MRI wiąże się z tym, że protony w wodzie i lipidach mają nieco odmienne częstotliwości rezonansu. W konsekwencji sygnały reprezentujące składniki mogą mieć różne względne fazy w różnych chwilach. Jeżeli ich wektory są zgodne, składowe się sumują; jeżeli są przeciwnie skierowane, dochodzi do częściowego lub całkowitego znoszenia. Na obrazie opartego na amplitudzie sygnału zwykle nie widzimy wprost znaku tej różnicy. To podstawowy powód, dla którego prosty odczyt dwóch wartości intensywności nie zawsze pozwala ustalić wzajemną dominację sygnałów.
+
+Obraz in-phase (IP) opisuje w uproszczeniu sytuację zgodności składowych, natomiast opposed-phase (OP) sytuację przeciwnej fazy. W rzeczywistej fizyce sygnał jest złożony i zależy również od innych właściwości, między innymi ważenia T1, zaniku T2*, złożoności widma tłuszczu, niejednorodności pola i szumu. Pojęcia IP i OP nie są też synonimami obrazów „woda” i „tłuszcz”. Obrazy rekonstrukowane w celu rozdzielenia składowych mogą wykorzystywać dodatkowe informacje i specjalistyczne modele. Nie rekonstruujemy ich na podstawie dwóch liczb z raportu.
+
+Utrata sygnału w OP może świadczyć o współobecności składowych w obrębie obserwowanego elementu obrazu. W endokrynologii przesunięcie chemiczne ma znaczenie między innymi w charakterystyce niektórych zmian nadnerczy. Oficjalne wytyczne ESE/ENSAT z 2023 roku opisują ten rodzaj obrazowania i zależność między utratą sygnału oraz lipidami wewnątrzkomórkowymi, ale także ograniczenia oceny. Nie każda zmiana ma jednakowe właściwości, a brak utraty sygnału nie przesądza o przyczynie zmiany. W tym warsztacie nie klasyfikujemy zmian jako łagodnych lub złośliwych. Uczymy się rozpoznawać rodzaj informacji.
+
+PDFF (proton density fat fraction) jest miarą frakcji sygnału z mobilnych protonów lipidowych w odniesieniu do całkowitej gęstości odpowiednich mobilnych protonów, określaną z uwzględnieniem wpływu czynników zakłócających zgodnie z konkretną metodą. Nie jest prostym odsetkiem masy tłuszczu ani odsetkiem komórek zawierających krople lipidowe. Nie należy utożsamiać jej z dowolnym wskaźnikiem utraty sygnału. Badania fantomowe opisujące ograniczenia prostych technik dwóch punktów oraz artykuł Koreańskiego Towarzystwa Radiologii Jamy Brzusznej z 2022 r. pomagają zrozumieć, dlaczego metoda amplitudowa ma wieloznaczny zakres. Nie czerpiemy z tych prac parametrów do obsługi aparatu.
+
+##### ✏️ Model strzałek i żetonów
+
+Wyobraź sobie dwa rodzaje żetonów: W oraz F. Każdy rodzaj składa się z nieujemnej liczby punktów. W sytuacji zgodnej orientacji dodajemy oba wyniki: I = W+F. W sytuacji przeciwnej orientacji jeden składnik odejmujemy od drugiego: D = W−F. Jeśli karta raportuje wyłącznie amplitudę różnicy, zapis O = |W−F| nie zachowuje znaku. To świadomie uproszczona analogia wektorowa, nie wzór do wyznaczania parametrów obrazu klinicznego.
+
+| Karta | W | F | I, suma | D, różnica ze znakiem | O, amplituda różnicy |
+|---|---:|---:|---:|---:|---:|
+| A | 8 | 2 | 10 | +6 | 6 |
+| B | 2 | 8 | 10 | −6 | 6 |
+| C | 5 | 5 | 10 | 0 | 0 |
+| D | 10 | 0 | 10 | +10 | 10 |
+| E | 0 | 10 | 10 | −10 | 10 |
+
+W A i B suma I wynosi 10, a amplituda O wynosi 6. Chociaż dominują przeciwne składniki, dwie odczytywane wielkości są identyczne. Gdyby kursant dysponował wyłącznie I oraz O, nie odróżniłby tych możliwości. Znak D rozstrzyga dominację w obrębie naszego uproszczonego modelu. Nie oznacza to, że pojedynczy znak w rzeczywistym obrazie zawsze rozstrzyga ilość tłuszczu: w rzeczywistym sygnale informacje fazowe podlegają wpływowi innych zjawisk, a ich właściwe wykorzystanie wymaga zweryfikowanej metody.
+
+W C amplituda różnicy wynosi zero, mimo że obie składowe są obecne i każda ma po pięć punktów. To nie jest brak wszystkich składowych, lecz ich zniesienie w przyjętym modelu. W D i E amplituda O pozostaje równa sumie I, mimo przeciwnego rodzaju dominującej składowej. Brak spadku amplitudy nie wystarcza zatem, aby wnioskować o nieobecności jednego konkretnego składnika, jeśli nie wiemy, jaki rodzaj informacji zawiera karta. Nie utożsamiamy modelowych kart z konkretną tkanką, anatomią lub rozpoznaniem.
+
+##### 🧮 Przykład rozwiązany: wskaźnik utraty a zawartość składowej
+
+W modelu przyjmujemy opisowy wskaźnik utraty amplitudy U = 100 × (I−O)/I, dla dodatniego I. Dla A i B otrzymujemy U = 100 × (10−6)/10 = 40%. W A udział F względem sumy punktów wynosi 2/10 = 20%, natomiast w B 8/10 = 80%. Wskaźnik utraty jest identyczny mimo odmiennego udziału jednej składowej. U nie jest równy udziałowi F. Dla C U wynosi 100%, ale udział F to połowa sumy, nie całość. Dla D i E U wynosi 0%, podczas gdy odpowiedni udział F wynosi 0% i 100%. Procent utraty sygnału nie jest procentem tłuszczu.
+
+Jeśli znamy I = 12 i amplitudę O = 4, możemy w modelu rozważyć dwie możliwości. Pierwsza ma W = 8, F = 4, druga W = 4, F = 8. Obie spełniają warunek sumy 12 i wartości bezwzględnej różnicy 4. Gdy znamy również znak D, możemy algebraicznie rozróżnić, która z tych dwóch kart odpowiada opisowi. To ćwiczenie pokazuje utratę informacji przy rejestrowaniu wyłącznie wartości bezwzględnej. Nie wyznaczamy z niego rzeczywistych map woda–tłuszcz ani składu nadnerczy.
+
+W fikcyjnym zestawie raportów K opisano I = 15, O = 9 i brak informacji fazowej. Wiemy, że modelowy wskaźnik utraty wynosi 40%, lecz nie wiadomo, która z par składowych jest większa. Notatka może brzmieć: „Dostarczono dwie wartości amplitudowe; wskaźnik utraty obliczony według jawnej definicji wynosi 40% w jednostkach modelu. Brak informacji o znaku uniemożliwia odróżnienie dominacji W od F. Nie zidentyfikowano też rodzaju rzeczywistego oszacowania składu”. W tym zadaniu nie interpretujemy wyniku jako PDFF.
+
+##### 🔎 Zakres, jednostka i porównywalność
+
+Obszar pomiaru (ROI) może w rzeczywistych analizach obejmować różne struktury, a odczyt intensywności zależy od metody, wyskalowania, rekonstrukcji i jakości obrazu. Porównanie dwóch liczb ma sens tylko wtedy, gdy definicje, obszar i pochodzenie są porównywalne. Jeżeli w raporcie obok jednej liczby wpisano „signal intensity index”, a obok drugiej „PDFF”, nie porównujemy ich prostym odejmowaniem. Wskaźnik utraty amplitudy i zdefiniowana miara frakcji protonowej to odmienny typ informacji, nawet jeśli oba wyniki zapisano w procentach.
+
+Podobnie jasność na dwóch obrazach poglądowych może być zależna od sposobu wyświetlania. W modelu porównujemy same jawnie zdefiniowane liczby, a nie wygląd dwóch zrzutów ekranu. Nie wolno zastępować wartości nieudostępnionej zerem tylko dlatego, że na zdjęciu okolica wydaje się ciemna. W przypadku rzeczywistego raportu interpretację jakości i zgodności badań pozostawiamy specjalistycznemu zespołowi.
+
+##### 🗺️ Diagram analizy papierowych kart
+
+```mermaid
+flowchart TD
+ A["Papierowy model dwóch składowych W i F"] --> B["Suma W + F"]
+ A --> C["Wartość bezwzględna różnicy W - F"]
+ B --> D["Dwa zapisane sygnały"]
+ C --> D
+ D --> E{"Czy zachowano znak lub informację fazową?"}
+ E -->|Nie| F["Dwie możliwe dominacje składowych"]
+ E -->|Tak| G["Znak rozróżnia modele w ćwiczeniu"]
+ F --> H["Nie utożsamiaj wskaźnika z PDFF"]
+ G --> H
+ H --> I["Opis bez rozpoznania"]
+```
+
+Alternatywa tekstowa: z dwóch składowych W i F tworzymy sumę i wartość bezwzględną różnicy. Rozważamy, czy zachowano znak różnicy lub informację fazową. Jeśli nie, istnieją w modelu dwie możliwe dominacje składowych. Jeśli znak jest znany, rozróżniamy je jedynie w modelu. Nie utożsamiamy wskaźnika utraty z PDFF i nie dokonujemy rozpoznania. Diagram nie stanowi instrukcji rekonstrukcji ani obsługi aparatu.
+
+##### 📝 Ćwiczenia
+
+1. **Dwie kompozycje.** Karta F ma W = 9, F = 3, karta G ma W = 3, F = 9. Oblicz sumę, różnicę ze znakiem, amplitudę różnicy, wskaźnik U i udział F. Które wielkości różnią karty?
+2. **Zniesienie.** Karta H ma W = 7, F = 7. Oblicz I, D, O, U oraz udział F. Czy O = 0 oznacza zerową zawartość obu składników?
+3. **Brak fazy.** W karcie J podano I = 20, O = 8. Podaj dwie dopuszczalne kombinacje W i F oraz wskaźnik U. Wyjaśnij, dlaczego nie wolno wybrać jednej kombinacji bez informacji o znaku.
+4. **Różne definicje.** W karcie K podano „wskaźnik utraty sygnału 20%”, w karcie L „PDFF 20%”. Zapisz, dlaczego równość liczb nie potwierdza równości wielkości. Podaj, czego należałoby dowiedzieć się z dokumentacji.
+5. **Raport bez rozpoznania.** Zamień zdanie „brak utraty sygnału dowodzi, że zmiana nie ma lipidów i jest złośliwa” na opis ograniczony do danych. Użyj przykładu D/E i wskaż, że model nie reprezentuje konkretnej zmiany klinicznej.
+
+##### ✅ Klucz i rubryka
+
+1. W F i G I = 12, O = 6, U = 50%. D odpowiednio +6 i −6. Udziały F odpowiednio 25% i 75%. Różnica dotyczy znaku i składu modelu, a nie odczytów amplitudowych.
+2. I = 14, D = 0, O = 0, U = 100%, udział F = 50%. O = 0 jest skutkiem zniesienia równych punktów.
+3. Dwie możliwości: W = 14 i F = 6 lub odwrotnie. U = 60%. Wartość bezwzględna nie zachowuje znaku i nie rozstrzyga między nimi.
+4. Wskaźnik utraty jest stosunkiem opisanych amplitud, PDFF określoną miarą frakcji sygnału protonowego z uwzględnieniem założeń metody. Równe procenty odnoszą się do innych definicji. Potrzebne są informacje o rodzaju miary, metodzie, jednostce, ROI i pochodzeniu danych.
+5. „Na podstawie dostępnych obrazów nie opisano spadku rejestrowanej amplitudy. W papierowej analogii różne składowe mogą dawać taki sam wynik; model nie rozstrzyga składu rzeczywistej tkanki ani charakteru zmiany”. Brak wniosku klinicznego jest celowy.
+
+**Rubryka (10 punktów dydaktycznych):** po dwa punkty za ćwiczenie, jeden za poprawny rachunek lub klasyfikację, drugi za uzasadnienie i zachowanie ograniczeń. Odpowiedź próbująca wyznaczać parametry aparatu, samodzielnie mierzyć PDFF lub orzekać o chorobie wymaga poprawy niezależnie od punktów. Dopuszczamy formę ustną i tekstową, a diagram nie jest konieczny do wykonania zadania.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+**Zawodowe i naukowe:** [ESE/ENSAT, 2023, adrenal incidentalomas guideline](https://academic.oup.com/ejendo/article/189/1/G1/7198474), angielski: rola i ograniczenia przesunięcia chemicznego w kontekście nadnerczy. [T1 Independent, T2* Corrected MRI, 2009, badanie fantomowe](https://pmc.ncbi.nlm.nih.gov/articles/PMC3205952/), angielski, wieloznaczność prostej techniki amplitudowej. [Kim i wsp., 2022, Korean Journal of Abdominal Radiology](https://www.e-kjar.org/upload/pdf/kjar-2022-00143.pdf), angielski z koreańskim streszczeniem, różnica między miarą sygnałową i PDFF. [Park i wsp., 2022](https://pubmed.ncbi.nlm.nih.gov/36447414/), koreańskie badanie porównawcze pomiarów PDFF i histologii wątroby; zakres wątrobowy nie jest przenoszony na nadnercza.
+
+**Media:** [Michael Lipton, Introducing MRI: Chemical Shift](https://www.youtube.com/watch?v=pCk7diYF8Og), angielski, indeksowany jako wykład z 2014 r., autor związany według opisu z Albert Einstein College of Medicine; [IndianRadiologist – MRI Artifacts](https://www.youtube.com/watch?v=vziEEfUxkjA), angielski, materiał indeksowany jako publikacja 2020 r., w opisie wymieniono Srijitę Ghosh, Mitushę Vermę i Sanjeeva Maniego, także kontekst promocyjny wydarzenia. Oba materiały służą porównaniu terminów, nie uczymy się na nich ustawień aparatu. Sprawdzono indeksowane adresy i opisy 25.12.2026; filmów nie odtwarzano w całości. Nie znaleziono sprawdzonych tematycznie filmów polsko-, czesko-, słowacko-, rosyjsko- ani chińskojęzycznych; pominięto je.
+
+**Wniosek:** utrata sygnału, udział modelowej składowej i właściwie zmierzona frakcja protonowa tłuszczu nie są tożsamymi wielkościami. W dokumentacji należy zachować definicje i pochodzenie, nie odgadywać biologicznych przyczyn z dwóch liczb.
+
 ### 10.4. DWI, ADC i sekwencje tłuszczowe jako uzupełnienie
 
 W ocenie zmian endokrynnych należy łączyć kilka niezależnych cech: sygnał T1/T2, chemiczne przesunięcie, dyfuzję, wzmocnienie i morfologię. Żadna pojedyncza sekwencja nie stanowi uniwersalnego testu łagodności lub złośliwości.
