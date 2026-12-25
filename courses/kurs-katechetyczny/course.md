@@ -5154,7 +5154,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.17. Praktyka katechetyczna, hospitacja, portfolio i egzamin kompetencyjny
 - Plik: `93_17_praktyka_katechetyczna_hospitacja_portfolio_i_egzamin_kompetencyjny.md`
-- Status: do opracowania — ścieżka formacyjna: katechety.
+- Status: opracowanie praktyczne (702 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: katechety. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](93_17_praktyka_katechetyczna_hospitacja_portfolio_i_egzamin_kompetencyjny.md)
 
 
 ## Tom 9
