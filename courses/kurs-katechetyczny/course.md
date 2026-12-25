@@ -3974,7 +3974,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 70.1. Duch Święty — Dawca łaski
 - Plik: `70_01_duch_swiety_dawca_laski.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (567 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](70_01_duch_swiety_dawca_laski.md)
 
 #### 70.2. Natchnienie
 - Plik: `70_02_natchnienie.md`
