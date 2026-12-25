@@ -540,6 +540,114 @@ Zakażenie może jednocześnie:
 
 Dlatego diagnostyka i leczenie zakażenia powinny przebiegać równolegle z oceną tyreotoksykozy. W przypadku podejrzenia sepsy należy postępować zgodnie z aktualnymi procedurami septycznymi.
 
+#### 14.1.1. 🧩 Warsztat: objaw wspólny dla dwóch stanów nie jest dowodem wyboru jednego z nich
+
+**Cel:** uczestnik potrafi przygotować uporządkowaną, pilną notatkę przekazową w modelu dekompensacji wielonarządowej, rozróżniając obserwacje wspólne, informacje swoiste dla przedmiotu badania, hipotezy o współistnieniu oraz brak danych. Po zajęciach potrafi wskazać co najmniej trzy błędy w notatce, w której gorączkę, częstoskurcz i zaburzenia świadomości automatycznie przypisano jednej przyczynie.
+
+Proponowany czas: 55–65 minut. Pierwsze 15 minut poświęć na teorię i mapę zależności, następne 20 na przykład opracowany wspólnie, 15 na samodzielną kartę oraz 10 na omówienie kryteriów oceny. Nie odgrywamy objawów fizycznych. Nie wykonujemy badań, nie podajemy preparatów, nie symulujemy działań inwazyjnych ani nie ustalamy indywidualnej terapii. Wszystkie karty i osoby występujące poniżej są fikcją, a przykłady nie są algorytmem diagnostyczno-terapeutycznym. W rzeczywistej sytuacji podejrzenia stanu krytycznego wymagana jest niezwłoczna ocena i pomoc odpowiedniego zespołu ratunkowego; ćwiczenie nie zastępuje jego decyzji.
+
+**🧠 Teoria: co oznacza współistnienie przyczyn?**
+
+Stan określany jako przełom tarczycowy wiąże się z poważną dekompensacją organizmu w kontekście tyreotoksykozy, a skutki mogą dotyczyć wielu narządów. Stan związany z zakażeniem może również prowadzić do ostrej dysfunkcji narządowej. Nie jest wystarczające przypisanie objawu tylko jednemu z tych mechanizmów na podstawie jego nazwy. W Japonii opracowano kryteria uwzględniające zarówno laboratoryjne przesłanki tyreotoksykozy, jak i manifestacje narządowe. Dokument JTA/JES zwraca uwagę na możliwość współwystępowania chorób wyzwalających i nakładających się objawów [1]. Amerykańskie wytyczne ATA podkreślają znaczenie klinicznej oceny dekompensacji [2]. Z kolei wytyczne Surviving Sepsis Campaign, wydanie dla dorosłych z 2026 roku, obejmują wczesne rozpoznawanie, aktualizowanie oceny zakażenia i poszukiwanie alternatywnych przyczyn stanu krytycznego [3]. Żaden z tych dokumentów nie uzasadnia wstrzymania oceny innego pilnego problemu tylko dlatego, że pierwszy wydaje się prawdopodobny.
+
+W praktyce rozumowania klinicznego można rozważać co najmniej trzy odrębne możliwości: dominację mechanizmu endokrynnego, dominację innego procesu lub rzeczywiste współistnienie kilku mechanizmów. Nie są to kategorie do wybierania przez uczestnika na podstawie kilku liczb. Mają pomóc dostrzec, że identyczna obserwacja może być zgodna z więcej niż jedną hipotezą. Nazywamy to tu wspólnym obszarem obserwacji. Gorączka nie zawiera w sobie informacji o przyczynie. Przyspieszona akcja serca nie jest pomiarem stężenia hormonów. Zaburzenie świadomości jest informacją o stanie funkcjonalnym, a nie automatycznym stwierdzeniem, który układ wytworzył pierwotną przyczynę.
+
+Wyobraźmy sobie kartkę z dwoma okręgami: lewy opisuje możliwe skutki ciężkiej tyreotoksykozy, prawy możliwe skutki ciężkiego zakażenia. W części wspólnej zapisujemy gorączkę, przyspieszenie akcji serca i zmianę stanu świadomości. Okręgi nie są zbiorem gotowych kryteriów klinicznych; to model logiczny. Umieszczenie papierowej karty z napisem „gorączka” w obszarze wspólnym nie tworzy dwóch odrębnych faktów. Widzimy jeden odczyt, rozważany w dwóch kontekstach. Potwierdzenie tego samego odczytu w skopiowanym raporcie również nie tworzy drugiego pomiaru. Dopiero nowy zapis rzeczywiście wykonanej obserwacji ma własny czas i źródło.
+
+Przydatne są trzy poziomy opisu: fakt, znaczenie i hipoteza. Faktem może być odczyt przyrządu lub zapis konkretnej obserwacji. Znaczeniem jest ostrożna ocena jej istotności dla danej sytuacji, z uwzględnieniem ograniczeń. Hipoteza proponuje możliwe wyjaśnienie. W dokumentacji dydaktycznej nie należy mieszać tych pól. „Temperatura podwyższona w karcie o 09:00” to opis. „Możliwa istotna dekompensacja” jest oceną sytuacji. „Przyczyną jest wyłącznie zakażenie” jest hipotezą zawężającą, której sam odczyt nie uzasadnia. Nawet potwierdzenie obecności zakażenia przez uprawnionego lekarza nie mówi automatycznie, że wszystkie nieprawidłowości w danej osobie wynikają wyłącznie z zakażenia.
+
+**Skąd biorą się wspólne objawy?**
+
+W osi tarczycowej zmiana aktywności hormonów wpływa na metabolizm i funkcjonowanie narządów. W dekompensacji tyreotoksycznej pobudzenie układu krążenia, zaburzenia termoregulacji i objawy ze strony układu nerwowego mogą nakładać się na skutki ciężkiej choroby współistniejącej. Zakażenie może stać się obciążeniem organizmu wyzwalającym taki stan, a również samo stanowić przyczynę ciężkiej dysfunkcji. W badaniach i wytycznych japońskich opisano trudność jednoznacznego przypisania manifestacji narządowej do procesu wyzwalającego albo do przełomu [1, 4]. Nie oznacza to, że każdy objaw trzeba podwójnie policzyć. Oznacza, że ocena etiologii nie może ignorować współistnienia procesów.
+
+Kryteria JTA/JES i skala Burcha–Wartofsky'ego omówione w poprzednich częściach rozdziału nie są niezależnymi testami potwierdzającymi dwa wystąpienia tego samego objawu. Korzystają częściowo z tych samych obserwacji i różnią się sposobem ich organizacji. Dlatego nie należy dodawać wyników dwóch systemów, przeliczać ich na procent pewności ani przyjmować, że zgodność wyników dowodzi niezależności dowodów. Właściwe stosowanie skal jest częścią pracy zespołu ratunkowego. My uczymy się tylko przechowywania informacji źródłowych i dokumentowania granic wnioskowania.
+
+Podobnie wynik laboratoryjny dotyczący osi tarczycowej odpowiada na inne pytanie niż stan świadomości czy ocena krążenia. Potwierdzona nieprawidłowość hormonalna nie jest miarą całej niewydolności wielonarządowej. Oczekujący wynik FT3 lub FT4 nie jest wynikiem prawidłowym. Osobną sprawą pozostaje ocena zakażenia: oczekiwanie na mikrobiologię nie jest negatywnym wynikiem, a wykrycie drobnoustroju w określonym materiale musi mieć właściwy kontekst interpretacji. W zdarzeniu pilnym informację o niekompletności przekazuje się od razu; nie przetrzymuje się zgłoszenia, aby wypełnić wszystkie rubryki.
+
+| Pole w karcie | Jak zapisać | Czego nie wnioskować |
+|---|---|---|
+| Objaw wspólny | Opis, godzina i źródło pojedynczej obserwacji | Że opis wskazuje samodzielnie jedyny mechanizm |
+| Badanie osi hormonalnej | Wynik lub status oczekiwania, właściwy materiał i czas | Że liczba określa całkowitą ciężkość stanu |
+| Dane związane z możliwym zakażeniem | Źródło wywiadu, obserwacja, status badań | Że podejrzenie jest rozpoznaniem |
+| Dysfunkcja narządowa | Konkretna obserwacja z czasem i informacją o osobie raportującej | Że etiologia została już udowodniona |
+| Ocena zespołu | Oddzielna, datowana opinia z aktualnym stopniem pewności | Że wcześniejsza hipoteza została automatycznie unieważniona |
+
+**📋 Przykład modelowy: karta D-04**
+
+Prowadzący przekazuje trzy papierowe zapisy odnoszące się do jednego zdarzenia. W karcie o 09:00 zapisano podwyższoną temperaturę, szybkie tętno i nową dezorientację. Są to trzy różne obserwacje. O 09:07 system wygenerował streszczenie, powtarzające tę samą temperaturę i tętno bez nowego pomiaru. Z otrzymanego wywiadu wynika, że wcześniej zgłaszano chorobę tarczycy; nie ma w karcie aktualnego potwierdzenia jej etiologii ani pełnych informacji o przyjmowanych lekach. Odnotowano także zgłoszone przez osobę towarzyszącą niedawne objawy ze strony układu oddechowego. To relacja z wywiadu, a nie potwierdzone zakażenie. O 09:12 status FT4 i FT3 jest „w opracowaniu”, a status danych mikrobiologicznych „brak dostępnego wyniku”.
+
+W modelowej rozmowie referujący mówi: „Mamy dwa odczyty gorączki, bo widzę wpisy z 09:00 i 09:07, oraz wywiad infekcyjny, czyli to nie może być przełom tarczycowy. Dodatkowo nie ma wyników tarczycy, więc tarczyca jest prawidłowa.” Zadaniem uczestnika jest wykrycie błędów. Po pierwsze, drugi zapis powiela odczyt, nie jest niezależnym pomiarem. Po drugie, objawy oddechowe z wywiadu nie potwierdzają etiologii. Po trzecie, proces infekcyjny może współistnieć z procesem endokrynnym. Po czwarte, wynik będący w opracowaniu nie jest prawidłowy ani nieprawidłowy do czasu jego udostępnienia. Po piąte, przy nowej dezorientacji i innych objawach istotnej dekompensacji nie należy w tym modelu odkładać przekazu.
+
+Poprawiony tekst do symulacji: „D-04: o 09:00 odnotowano gorączkę, przyspieszone tętno i nową dezorientację. Wpis 09:07 powtarza wcześniejsze dane, bez nowej obserwacji. Wywiad zawiera informację o chorobie tarczycy oraz zgłoszone niedawne objawy oddechowe, bez potwierdzenia aktualnej przyczyny. Wyniki hormonalne i mikrobiologiczne nie są jeszcze dostępne. Wymagana pilna ocena właściwego zespołu, z uwzględnieniem możliwości współistnienia przyczyn.” W modelu nie rozpoznajemy przełomu ani sepsy i nie podajemy schematu leczenia.
+
+Wyobraźmy sobie następny papierowy wpis: 09:20, dostępny wynik hormonalny wskazujący nieprawidłowość zgodną z tyreotoksykozą według laboratorium. Dodajemy nową informację, zachowujemy jej źródło i godzinę oraz oznaczamy, że uzasadnia ona dalszą specjalistyczną ocenę endokrynną. Nie powtarzamy opisanej wcześniej temperatury jako nowego pomiaru i nie usuwamy wywiadu oddechowego. Również w tym momencie nie wolno w ramach tej lekcji stwierdzić, że objawy wynikają wyłącznie z tarczycy. Jeśli później uprawniony zespół przedstawi wniosek, należy opisać go jako aktualną ocenę, oddzielając późniejszą pewność od tego, co znano w momencie pierwszego przekazu.
+
+**🗺️ Mapa pracy z informacją**
+
+```mermaid
+flowchart TD
+ A["Jedna obserwacja wielonarządowa"] --> B["Zapis faktu, czasu i źródła"]
+ B --> C["Hipoteza: dekompensacja tarczycowa"]
+ B --> D["Hipoteza: zakażenie i dysfunkcja narządowa"]
+ C --> E["Ocena możliwego współistnienia"]
+ D --> E
+ E --> F["Pilny przekaz zespołowi; nie czekaj na komplet danych"]
+ F --> G["Nowe dane: potwierdź lub zmień hipotezy"]
+ G --> H["Zachowaj historię obserwacji i stopień pewności"]
+```
+
+Alternatywa tekstowa: zapisz najpierw pojedynczą obserwację z jej źródłem i czasem; rozpatrz możliwość zarówno dekompensacji tarczycowej, jak i zakażenia z dysfunkcją narządową. Uwzględnij współistnienie, pilnie przekaż informację bez czekania na komplet danych, a następnie aktualizuj hipotezy przy nowych zapisach. Zachowuj historię faktów i ich stopień potwierdzenia. Schemat dotyczy organizacji informacji w symulacji, nie podejmowania decyzji medycznych.
+
+**✍️ Samodzielna praktyka**
+
+Pracuj w parze lub samodzielnie na fikcyjnych kartach K1–K3. Nie wykonuj pomiarów. W każdej karcie wskaż, ile jest niezależnych zdarzeń obserwacyjnych, które informacje pochodzą z wywiadu, które rozstrzygnięcia pozostają otwarte i jak sformułować ostrożny przekaz.
+
+- K1: 07:10 wystąpił w opisie nowy stan splątania, a o 07:11 zanotowano szybkie tętno. O 07:18 obydwa wpisy złączono w streszczenie, bez nowych obserwacji. Wywiad podaje wcześniejsze leczenie tarczycy. Wynik hormonalny nie jest jeszcze dostępny.
+- K2: 10:00 opisano gorączkę i szybkie tętno. O 10:06 zapisano nową obserwację świadomości od innego obserwatora. W opisie odnotowano możliwą infekcję. Dokument laboratoryjny potwierdza nieprawidłowy wynik hormonalny, ale ocena przyczyny infekcyjnej pozostaje otwarta.
+- K3: 12:00 opisano zmianę stanu świadomości; 12:05 opisano kolejny rzeczywisty zapis świadomości z informacją o zmianie względem poprzedniego. Dane dotyczące leków są niekompletne. O 12:09 w dokumencie widnieje tekst „mikrobiologia — oczekuje”; o 12:15 referujący mówi „mikrobiologia ujemna”. Nie dostarcza nowego raportu.
+
+Zadanie A: dla każdej karty wypisz obserwacje, duplikaty oraz brakujące informacje. Nie licz wywiadu i statusu laboratorium jako dwóch kolejnych niezależnych objawów.
+
+Zadanie B: napisz dla K2 trzyzdaniową notatkę: obserwacje z czasami, stan dostępnej dokumentacji, pilność i granice rozpoznania. Nie rozstrzygaj przyczyny.
+
+Zadanie C: omów różnicę między rzeczywistą kolejną obserwacją a kopią w K1 i K3. Wyjaśnij, dlaczego samo wystąpienie kilku objawów nie wyklucza dwóch jednoczesnych mechanizmów.
+
+Zadanie D: wyjaśnij, w którym miejscu dokumentacji zapisałbyś później potwierdzony wynik lub ocenę uprawnionego zespołu. Dlaczego niedostępnego wyniku nie nazywamy ujemnym? Dlaczego pilne przekazanie nie musi czekać na rozwiązanie rozbieżności?
+
+**✅ Klucz i uzasadnienie**
+
+K1: dwa zdarzenia obserwacyjne, 07:10 i 07:11. Streszczenie 07:18 nie wnosi kolejnego pomiaru. Wywiad o wcześniejszym leczeniu nie potwierdza aktualnej farmakoterapii. Wynik hormonalny oczekuje. Opis splątania jest istotną informacją dla właściwego zespołu i wymaga pilnego przekazu; nie uzasadnia samodzielnego rozpoznania.
+
+K2: trzy obserwacje (dwie zapisane o 10:00 i jedna o 10:06). Nowa obserwacja świadomości nie jest kopią. Przesłanka hormonalna stanowi odrębny typ danych, a „możliwa infekcja” pozostaje hipotezą. Odpowiedź B: „O 10:00 opisano gorączkę i szybkie tętno, o 10:06 nową obserwację świadomości. Dokument potwierdza nieprawidłowy wynik hormonalny, a przyczyna infekcyjna pozostaje w ocenie. Przekaz jest pilny ze względu na stan wielonarządowy; współistnienie mechanizmów nie zostało wykluczone.” Inny tekst zachowujący te informacje jest równoważny.
+
+K3: dwa odrębne zdarzenia obserwacyjne, 12:00 i 12:05. Drugi zapis jest nową obserwacją, choć dotyczy tej samej domeny funkcjonalnej. Może informować o dynamice, ale nadal nie dowodzi etiologii. Status 12:09 pozostaje oczekiwaniem na wynik. Ustne stwierdzenie 12:15 jest informacją niespójną z dostępnym dokumentem. Nie ma podstawy do zastąpienia statusu oczekiwania wynikiem ujemnym. Przekazujemy rozbieżność i jej źródło, a potwierdzony później rezultat dopisujemy z osobnym czasem i informacją o jego pochodzeniu. Nie zmieniamy historycznego zapisu na taki, jakby wynik był znany wcześniej.
+
+**Kryteria oceniania — 12 punktów**
+
+| Kryterium | Punkty |
+|---|---:|
+| Poprawna identyfikacja zdarzeń i duplikatów K1 | 2 |
+| Rozdzielenie obserwacji, wyniku i hipotezy K2 | 2 |
+| Rozpoznanie odrębnej obserwacji i niespójnego statusu K3 | 2 |
+| Chronologiczny, rzeczowy przekaz w zadaniu B | 2 |
+| Wyjaśnienie wspólnego objawu i współistnienia | 2 |
+| Jawna pilność i zachowanie granic kompetencji | 2 |
+
+Za każdy obszar przyznaj dwa punkty za kompletne i uzasadnione rozwiązanie, jeden za częściowo poprawne, zero za błędne lub nieobecne. Próg dydaktyczny 9/12 po omówieniu błędów kluczowych: bezpodstawne potwierdzenie lub wykluczenie choroby, ujemny wynik zamiast braku danych, odłożenie pilnego przekazu do wyjaśnienia wszystkich przyczyn. Kryteria dotyczą wyłącznie pracy na kartach, nie kwalifikacji do wykonywania czynności medycznych.
+
+**Słownik i podsumowanie**
+
+Tyreotoksykoza — stan nadmiernego oddziaływania hormonów tarczycy; dekompensacja — utrata zdolności organizmu do utrzymania odpowiedniej funkcji przy obciążeniu; manifestacja — obserwowany przejaw stanu; czynnik wyzwalający — okoliczność mogąca przyczynić się do dekompensacji; etiologia — przyczyna stanu; obserwacja zależna — informacja oparta na tej samej obserwacji źródłowej; wynik oczekujący — badanie, którego rezultat nie jest jeszcze dostępny. Najważniejsza umiejętność: nie zamieniaj wspólnego objawu na wybór etiologii, nie licz kopii jako nowych obserwacji i nie czekaj z pilnym przekazaniem na wyjaśnienie każdej niewiadomej.
+
+**📚 Źródła i materiały międzynarodowe, dostęp sprawdzony 25.12.2026**
+
+1. Japan Thyroid Association i Japan Endocrine Society, [2016 Guidelines for the management of thyroid storm](https://www.jstage.jst.go.jp/article/endocrj/63/12/63_EJ16-0336/_article) (Japonia, 2016, angielski, wytyczne). Zobacz zwłaszcza uzasadnienie kryteriów w tabeli 3; omawia nakładanie się objawów innych chorób i czynników wyzwalających.
+2. American Thyroid Association, [2016 Guidelines for Diagnosis and Management of Hyperthyroidism and Other Causes of Thyrotoxicosis](https://journals.sagepub.com/doi/10.1089/thy.2016.0229) (USA, 2016, angielski, wytyczne). Organizacja udostępnia też [wykaz profesjonalnych zaleceń](https://www.thyroid.org/professionals/ata-professional-guidelines/); punkt wyjścia do sprawdzenia aktualizacji. W warsztacie wykorzystujemy zasadę znaczenia klinicznej dekompensacji, nie schematy farmakologiczne.
+3. SCCM i ESICM, [Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026](https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026) (międzynarodowe, 2026, angielski, wytyczne dla dorosłych). Podstawa rozumowania o pilności i ponownej ocenie możliwych przyczyn, nie o doborze terapii.
+4. Akamizu i współautorzy, [Diagnostic Criteria, Clinical Features, and Incidence of Thyroid Storm Based on Nationwide Surveys](https://journals.sagepub.com/doi/10.1089/thy.2011.0334) (Japonia, 2012, angielski, oryginalne badanie). Źródło historyczne do zrozumienia powstania kryteriów, nie samodzielna aktualna instrukcja postępowania.
+5. 🎧 Society of Critical Care Medicine, [2026 Adult Surviving Sepsis Campaign Guidelines Key Updates, odcinek 565](https://sccm.org/communications/sccm-podcast/sccm-podcast-all-episodes/sccmpod-565-ccm-key-updates-for-the-2026-adult-surviving-sepsis-campaign-guidelines) (USA, 2026, angielski, podcast z transkrypcją). Opis obejmuje rozróżnienie niestabilności klinicznej i przesłanek zakażenia; uczestnicy mogą na podstawie transkrypcji zaproponować odpowiednie etykiety pól karty, bez kopiowania tekstu.
+6. 📺 ESICM, Jan De Waele, Joost Wiersinga, Marlies Ostermann, [SSC webinar 1: Infection management](https://www.esicm.org/new-webinar-ssc-webinar-1-infection-management/) (Belgia, Niderlandy, Wielka Brytania, 2026, angielski, strona nagrania seminarium). Materiał dodatkowy o ocenie prawdopodobieństwa infekcji; nie potwierdzono odtworzenia całego nagrania ani praw do jego ponownego użycia. Nie dodano niezweryfikowanych źródeł z pozostałych regionów. Materiały multimedialne służą tylko dyskusji, nie zastępują wytycznych.
+
 ## 15. Zaburzenia rytmu serca i niewydolność krążenia
 
 ### 15.1. Migotanie przedsionków
