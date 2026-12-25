@@ -1581,7 +1581,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.6. Grzech pierworodny i jego znaczenie teologiczne
 - Plik: `27_06_grzech_pierworodny_i_jego_znaczenie_teologiczne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_06_grzech_pierworodny_i_jego_znaczenie_teologiczne.md)
 
 #### 27.7. Charakter sakramentalny chrztu
 - Plik: `27_07_charakter_sakramentalny_chrztu.md`
