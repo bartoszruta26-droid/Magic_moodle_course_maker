@@ -5782,7 +5782,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.3. Celebracja misterium chrześcijańskiego
 - Plik: `108_03_celebracja_misterium_chrzescijanskiego.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (489 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](108_03_celebracja_misterium_chrzescijanskiego.md)
 
 #### 108.4. Życie w Chrystusie
 - Plik: `108_04_zycie_w_chrystusie.md`
