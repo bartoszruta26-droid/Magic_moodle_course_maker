@@ -1,0 +1,71 @@
+::PULM_5_05_01::Długość w modelu kostek ma jednostkę? {
+=U#Jeden wymiar.
+~U kwadrat#To jednostka pola.
+~U sześcian#To jednostka objętości.
+}
+
+::PULM_5_05_02::Wartość 2 cm kwadrat odpowiada? {
+=200 mm kwadrat#Mnożnik długości podnosimy do kwadratu.
+~20 mm kwadrat#To błędne użycie przelicznika długości.
+~2 mm kwadrat#Nie zmieniono jednostki poprawnie.
+}
+
+::PULM_5_05_03::Dwa zgodne przekroje papierowych brył? {
+=nie muszą oznaczać tej samej objętości#Nie znamy wszystkich warstw.
+~zawsze mają tę samą objętość#Przykład K temu przeczy.
+~potwierdzają stan płuc#Model nie ma danych medycznych.
+}
+
+::PULM_5_05_04::Pełna objętość M1 to? {
+=12 U sześcian#Dwa plus cztery plus cztery plus dwa.
+~7 U sześcian#To liczba znanych kostek w M2.
+~10 U sześcian#To objętość M3.
+}
+
+::PULM_5_05_05::Symbol B w warstwie M2 oznacza? {
+=brak informacji#Nie podstawiamy zera.
+~zero kostek#Brak nie jest zerem.
+~sześć kostek#To tylko górne ograniczenie.
+}
+
+::PULM_5_05_06::Logiczny zakres objętości M2 to? {
+=7 do 19 U sześcian#Dwie nieznane warstwy po najwyżej sześć.
+~7 U sześcian dokładnie#To tylko dolna granica.
+~12 do 19 U sześcian#Dolna granica wynosi siedem.
+}
+
+::PULM_5_05_07::M3 opisuje? {
+=uzupełnienie tej samej chwili T1#Wersja to nie nowy czas.
+~nowe zdarzenie T2#Nie ma danych T2.
+~inny obiekt#Identyfikator M pozostaje.
+}
+
+::PULM_5_05_08::Zmiana pełnej objętości M1 do M3 wynosi? {
+=minus 2 U sześcian#Dziesięć minus dwanaście.
+~plus 3 U sześcian#To nie porównanie pełnych objętości.
+~minus 5 U sześcian#To inna wartość niż różnica pełnych modeli.
+}
+
+::PULM_5_05_09::Para P porównywalna w czasie według modelu to? {
+=P1 i P3#Miejsce a i orientacja p są wspólne.
+~P1 i P2#Różne miejsca, ten sam czas.
+~P3 i P4#Ten sam czas, różne orientacje.
+}
+
+::PULM_5_05_10::Różnica lokalna P3 minus P1 wynosi? {
+=minus 5 mm#Piętnaście minus dwadzieścia.
+~plus 5 mm#Odwrócono kolejność.
+~minus 5 cm#Nieprawidłowa jednostka.
+}
+
+::PULM_5_05_11::P5 nie ma informacji o? {
+=orientacji#Pole zawiera znak zapytania.
+~wartości odległości#Wpisano 18 mm.
+~chwili obserwacji#Podano T1.
+}
+
+::PULM_5_05_12::Spadek lokalnej odległości w modelu o 25 procent dowodzi? {
+=tylko zmiany tej odległości#Nie określa objętości ani rozpoznania.
+~spadku rzeczywistej objętości o 25 procent#Brak danych klinicznych.
+~że konsultacja jest zbędna#Nie można tak wnioskować.
+}
