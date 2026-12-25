@@ -1,0 +1,71 @@
+::NATU_27_01_01::Czym jest długość unii przedziałów {
+=Łącznym czasem objętym co najmniej jednym przedziałem#Każdy punkt liczymy raz
+~Sumą długości wszystkich wpisów#Nakładanie mogłoby zostać policzone dwukrotnie
+~Liczbą identyfikatorów zdarzeń#Zdarzenie i czas są innymi jednostkami
+}
+
+::NATU_27_01_02::Ile trwa unia przedziałów od 1 do 5 oraz od 3 do 7 {
+=6 jednostek#Obejmuje czas od 1 do 7
+~8 jednostek#To suma wpisów
+~2 jednostki#To długość przecięcia
+}
+
+::NATU_27_01_03::Okno planowane 20 jednostek a rozstrzygnięte 17. Jakie pokrycie {
+=85 procent#Dzielimy 17 przez 20
+~17 procent#Brak właściwego mianownika
+~100 procent#Trzy jednostki są nierozstrzygnięte
+}
+
+::NATU_27_01_04::Znane X obejmuje 8 jednostek w R długości 17. Co opisuje 8 przez 17 {
+=Udział X w czasie rozstrzygniętym#Mianownik R jest jawny
+~Pełny udział X w P długości 20#To inny mianownik
+~Liczbę osobnych zdarzeń#To odsetek czasu
+}
+
+::NATU_27_01_05::X ma długość 8 w P długości 20, luka ma 3. Jaka jest granica udziału X {
+=Od 40 do 55 procent#Luka może dodać najwyżej trzy jednostki
+~Od 0 do 40 procent#Znane X już obejmuje osiem jednostek
+~Dokładnie 55 procent#Nie znamy stanu luki
+}
+
+::NATU_27_01_06::X ma długość 8, Y ma 6, część wspólna 4. Ile ma unia {
+=10 jednostek#Odejmujemy podwójnie liczony wspólny czas
+~14 jednostek#To suma bez korekty
+~4 jednostki#To przecięcie nie unia
+}
+
+::NATU_27_01_07::X ma 8, Y ma 6, wspólny czas 4. Ile obejmuje tylko Y {
+=2 jednostki#Od długości Y odejmujemy część wspólną
+~6 jednostek#Nie odjęto części wspólnej
+~4 jednostki#To długość wspólnej części
+}
+
+::NATU_27_01_08::Dwa źródła mają wspólny identyfikator E11, trzecie E12. Ile potwierdzonych E {
+=Dwa#Rozróżniamy identyfikatory od wpisów
+~Trzy#To liczba wpisów
+~Jeden#E12 jest odrębny
+}
+
+::NATU_27_01_09::Po uzupełnieniu luki jako nieobjętej X długość X pozostaje 8, R rośnie z 17 do 20. Co się zmienia {
+=Udział X w R maleje bez zmiany długości X#Zmienił się mianownik
+~Liczba X zwiększa się do 20#R nie jest długością X
+~Nowe zdarzenie jest potwierdzone#Uzupełniono wyłącznie nieobecność etykiety
+}
+
+::NATU_27_01_10::Dwie karty mają identyczny znany udział X w P, ale różne R. Jaki wniosek jest prawidłowy {
+=Trzeba opisać kompletność obu kart#Identyczny znany udział może ukrywać różne luki
+~Obie osoby mają identyczny stan zdrowia#Model nie dostarcza diagnozy
+~Wszystkie luki oznaczają brak X#Nie wolno tego zakładać
+}
+
+::NATU_27_01_11::Co dowodzi współwystępowanie X i Y w tym modelu {
+=Że etykiety obejmują wspólną część osi#Nie rozstrzyga mechanizmu
+~Że X powoduje Y#Z samej zgodności czasowej to nie wynika
+~Że oba wpisy mają identyczne źródło#Źródła trzeba ustalić osobno
+}
+
+::NATU_27_01_12::W rzeczywistej sytuacji występuje ciężka nagła duszność i brak części historii. Co jest najważniejsze {
+=Nie opóźniać pilnej pomocy przez uzupełnianie danych#Bezpieczeństwo ma pierwszeństwo
+~Dokończyć wszystkie obliczenia#Może opóźnić niezbędną pomoc
+~Rozpoznać przyczynę z długości przedziałów#Model nie pozwala diagnozować
+}
