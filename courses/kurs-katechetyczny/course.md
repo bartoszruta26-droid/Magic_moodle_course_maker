@@ -5887,7 +5887,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.8. Eucharystia 1322–1419
 - Plik: `108_08_eucharystia_1322_1419.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](108_08_eucharystia_1322_1419.md)
 
 #### 108.9. Pokuta 1422–1498
 - Plik: `108_09_pokuta_1422_1498.md`
