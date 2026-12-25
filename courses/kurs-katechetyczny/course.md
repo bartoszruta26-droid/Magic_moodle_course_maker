@@ -2456,7 +2456,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 43.15. Posługa eucharystyczna ustanowionego akolity i granice kompetencji
 - Plik: `43_15_posluga_eucharystyczna_ustanowionego_akolity_i_granice_kompetencji.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+- Status: opracowanie praktyczne (661 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta księgi – akolity. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](43_15_posluga_eucharystyczna_ustanowionego_akolity_i_granice_kompetencji.md)
 
 
 #### 43.16. Warsztaty liturgiczne, praktyka nadzorowana i ocena gotowości akolity
