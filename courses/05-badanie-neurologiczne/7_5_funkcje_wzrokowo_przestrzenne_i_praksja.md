@@ -313,6 +313,116 @@ Zaniedbywanie można opisywać według kilku osi:
 | Ruchowo-intencjonalne | Mniejsza inicjacja ruchów w kierunku strony zaniedbywanej |
 | Reprezentacyjne | Pomijanie strony wyobrażonej sceny lub mapy |
 
+#### 5.11.1. 🧭 Strona przestrzeni a strona obiektu — papierowa analiza dwóch układów odniesienia
+
+**Cel:** uczestnik potrafi odróżnić pomijanie całych obiektów po jednej stronie umownej przestrzeni od niepełnego opracowania części pojedynczego obiektu. Prawidłowo dobiera mianownik do liczby pominięć, zachowuje informację o nierozpoznanych obiektach i opisuje ograniczenia pojedynczego rodzaju zadania. Czas przewidywany: 55–70 minut. Materiały: przygotowane tabele, kartka i ołówek lub dostępny zapis tekstowy.
+
+**Bezpieczeństwo:** wszystkie dane są autorskimi konstrukcjami papierowymi. Nie przedstawiają wyników badania osoby. Nie wykonujemy testu pola widzenia, prób przewlekłego odwracania głowy, terapii, ćwiczeń chodu ani klinicznego testu pomijania; nie oceniamy innych uczestników, nie ograniczamy im widzenia czy dostępu do urządzeń. Tabele zawierają fikcyjne odpowiedzi zdefiniowane przez autora, nie normy ani kryteria rozpoznania. Materiał nie zastępuje walidowanego badania neuropsychologicznego i nie stanowi podstawy samodzielnych rozpoznań, lokalizacji uszkodzenia ani zaleceń rehabilitacyjnych.
+
+##### A. Dwa sposoby określenia tej samej strony
+
+Jedną z trudności przy opisywaniu uwagi przestrzennej jest to, że określenia „lewo” i „prawo” zmieniają znaczenie w zależności od układu odniesienia. Możemy mówić o lewej stronie osoby obserwującej scenę, lewej stronie określonej kartki, lewej części pojedynczego przedmiotu albo położeniu w przestrzeni względem ustalonego punktu. Jeżeli nie wskazano układu odniesienia, nie jest jasne, której relacji dotyczy opis.
+
+W rozumieniu klinicznym zaniedbywanie przestrzenne może odnosić się do trudności orientowania uwagi względem własnego położenia (wymiar egocentryczny), ale też do opracowania określonej strony poszczególnych obiektów (wymiar allocentryczny). Terminy te opisują różne aspekty obserwacji, a nie dwie zawsze odrębne choroby. W zależności od zadania i rodzaju bodźców można obserwować różne wzorce trudności; mogą one także współwystępować.
+
+Badanie Demeyere i współautorów z 2019 r. dotyczące różnic pomiędzy egocentrycznym i allocentrycznym pomijaniem po udarze wykazało, że w badanej grupie oba rodzaje trudności mogą występować rozłącznie. Nie daje to podstaw do przyjęcia, iż w każdej osobie jeden wzorzec oznacza uszkodzenie jednego konkretnego obszaru. Organizacja przestrzennej uwagi angażuje sieci neuronalne, a rzeczywisty wynik zależy również od widzenia, wymagań ruchowych i poznawczych oraz czasu od wystąpienia zaburzenia.
+
+W niniejszym modelu lewa i prawa strona sceny są określone względem osi papierowej planszy, a wszystkie obiekty są ustawione w tej samej orientacji. Nie przechodzimy od razu z osi planszy do osi ciała rzeczywistej osoby. Zanim opis sceny mógłby stanowić informację o egocentrycznej relacji do obserwatora, należałoby znać także jego pozycję i orientację względem tej sceny. W modelu koncentrujemy się na logice zapisu dwóch układów, nie na badaniu zaburzenia.
+
+##### B. Dlaczego liczba pominiętych obiektów i ich części odpowiada na różne pytania?
+
+Wyobraź sobie sześć umownych obiektów, każdy z identyfikatorem i dwiema opisanymi komórkami: L oznacza lewą część tego obiektu, P jego prawą część. Każdy obiekt może leżeć po lewej lub prawej stronie planszy. Można nie odnotować obiektu w ogóle, odnotować go i pominąć jedną część albo odnotować obie części. Brak zapisu całego obiektu nie pozwala ustalić, czy jego lewa część została osobno rozważona. Nie można zatem w obliczeniu błędów dotyczących rozpoznanych obiektów automatycznie przypisać temu obiektowi dwóch błędów częściowych.
+
+W modelu stosujemy dwa osobne zestawy miar. Pierwszy dotyczy pominięć całych obiektów w każdej części sceny. Mianownikiem jest liczba obiektów znajdujących się w tej części planszy. Drugi dotyczy nieodnotowanych części wśród obiektów, których rozpoznanie zostało osobno potwierdzone. Mianownikiem jest liczba takich obiektów z odpowiednio zdefiniowanymi częściami, a nie liczba wszystkich obiektów na planszy.
+
+Tak dobrane mianowniki nie stanowią klinicznego algorytmu punktowania żadnego istniejącego testu. To operacyjna definicja tej symulacji. Jeżeli prowadzący rzeczywiste badanie posługuje się zwalidowanym narzędziem, należy zachować jego instrukcje, reguły dotyczące błędów i normy. W zaleceniach European Academy of Neurology z 2022 r. dotyczących szybkiego przesiewu po udarze podkreślano, że pojedyncza próba nie wystarcza do wykluczenia pomijania. Różne formy zadań zależą od różnych umiejętności. W wytycznych ESO dotyczących zaburzeń widzenia po udarze z 2025 r. wskazywano także na potrzebę współpracy odpowiednich specjalistów.
+
+Rozróżnienie układów odniesienia ma znaczenie w codziennym funkcjonowaniu. Trudność zauważenia przedmiotów po jednej stronie otoczenia może wyglądać inaczej niż trudność uwzględnienia lewej części poszczególnych przedmiotów również wtedy, gdy są po prawej stronie otoczenia. Sam opis jednego błędu nie rozstrzyga o źródle problemu. W szczególności nie utożsamiamy wyniku papierowego zadania z ubytkiem pola widzenia, nie wykluczamy deficytów sensorycznych i ruchowych ani nie oceniamy ryzyka podczas rzeczywistej mobilności.
+
+##### C. 🗺️ Diagram organizacji opisu
+
+```mermaid
+flowchart TD
+A["Zdefiniuj położenie obiektu w scenie"] --> B["Strona sceny: lewa albo prawa"]
+A --> C["Część obiektu: lewa albo prawa"]
+B --> D["Policz pominięcia całych obiektów"]
+C --> E["Policz pominięcia części rozpoznanych obiektów"]
+D --> F["Zachowaj osobne mianowniki"]
+E --> F
+F --> G["Zapisz wzorzec oraz ograniczenia"]
+G --> H["Nie nadawaj rozpoznania z modelu"]
+```
+
+**Tekst alternatywny:** zacznij od definicji położenia obiektu w scenie i orientacji samego obiektu. Licz pominięcia całych obiektów osobno w lewej i prawej części planszy. W drugim zapisie licz pominięte części tylko tych obiektów, które zostały w modelu rozpoznane i mają odpowiedni zapis. Zachowaj osobne mianowniki, opisz braki i ograniczenia. Nie zamieniaj wyniku symulacji na rozpoznanie u osoby.
+
+##### D. 🧮 Rozwiązany przykład — trzy modele tej samej planszy
+
+Plansza P zawiera sześć dwuczęściowych obiektów, trzy po lewej stronie sceny i trzy po prawej. Umowne wyniki A i B są dwoma zestawami liczb przygotowanymi przez autora. Zapis LP oznacza odnotowanie obu części rozpoznanego obiektu, P oznacza potwierdzone rozpoznanie obiektu z odnotowaną prawą częścią i pominiętą lewą, natomiast X oznacza pominięcie całego obiektu. Wszystkie obiekty mają tę samą orientację.
+
+| Identyfikator | Strona sceny | Model A | Model B |
+|---|---|---|---|
+| O1 | lewa | X | P |
+| O2 | lewa | X | LP |
+| O3 | lewa | LP | P |
+| O4 | prawa | LP | P |
+| O5 | prawa | LP | LP |
+| O6 | prawa | LP | P |
+
+Krok 1. Oblicz liczbę całkowitych pominięć w modelu A. Po lewej pominięto O1 i O2, a więc 2/3. Po prawej nie pominięto żadnego obiektu, czyli 0/3. Łącznie odnotowano cztery obiekty. To opis asymetrii na planszy.
+
+Krok 2. W A cztery rozpoznane obiekty O3, O4, O5, O6 mają zapis obu części. Wśród nich pominięte lewe części: 0/4, prawe części: 0/4. Brak pominięć części w rozpoznanych obiektach nie dowodzi, że części O1 i O2 zostały również uwzględnione; oba te obiekty nie zostały odnotowane. Nie udzielamy więc odpowiedzi „0/6” na pytanie o części rozpoznanych obiektów.
+
+Krok 3. W B nie pominięto żadnego obiektu, odpowiednio 0/3 i 0/3 po każdej stronie sceny. Wśród sześciu rozpoznanych obiektów cztery mają pominiętą lewą część, czyli 4/6. Prawa część została odnotowana we wszystkich, więc 0/6 pominięć. Częściowe pominięcia występują w obu połowach planszy.
+
+Krok 4. Porównaj liczbę odnotowanych części. W A rozpoznano cztery obiekty i odnotowano po dwie części, czyli osiem. W B rozpoznano sześć obiektów, cztery po jednej części i dwa po dwie części, również osiem. Wynik zbiorczy jest zatem identyczny. Gdyby notatka zawierała jedynie „8 odnotowanych części z 12 możliwych”, różnica wzorców pozostałaby ukryta.
+
+Krok 5. Zapisz: „A: więcej pominięć całych obiektów po lewej stronie planszy, brak udokumentowanych pominięć stron rozpoznanych obiektów. B: wszystkie obiekty odnotowane, częściej pominięta lewa część poszczególnych obiektów. Oba modele dają tę samą sumę odnotowanych części, lecz różnią się rozkładem. Wnioski dotyczą wyłącznie fikcyjnych danych i przyjętych układów odniesienia”. Nie wpisujemy żadnego rozpoznania ani etykiety strony uszkodzenia.
+
+##### E. 📄 Dane niepełne, różna liczebność i granice porównania
+
+Dwie plansze z różną liczbą obiektów po stronach nie mają tych samych mianowników. Jeżeli w jednej scenie po lewej znajduje się osiem obiektów, a po prawej cztery, liczba dwóch pominięć po każdej stronie odpowiada udziałom 2/8 i 2/4. Nie oznacza to automatycznie tego samego stopnia trudności w obu częściach. Z kolei przy tej samej liczbie pominięć względne udziały mogą zależeć od projektu planszy, rozmieszczenia i złożoności obiektów. Udziały nie zastępują oceny porównywalności warunków.
+
+Rozważ kartę C. W sześciu zaplanowanych pozycjach występowały trzy obiekty z lewej i trzy z prawej. Dla lewej pierwsza i druga pozycja zawierają X i LP, przy trzeciej brakuje zapisu. Dla prawej wpisano LP, P i X. Można powiedzieć, że wśród dwóch udokumentowanych pozycji po lewej pominięto jeden cały obiekt, a trzecia ma nieustalony status. Zapis „1/2 udokumentowanych, 1 brak z 3 zaplanowanych” jest bardziej precyzyjny niż samo „1/3 pominięć”. W modelu nie wiemy, czy pozycja bez zapisu była odnotowana, pominięta lub w ogóle dostępna.
+
+Wśród rozpoznanych i opisanych obiektów mamy trzy pozycje: LP po lewej, LP i P po prawej. Jedna lewa część została pominięta, czyli 1/3. Prawych części nie pominięto w tych zapisach. Jednocześnie całkowity brak informacji o trzeciej pozycji po lewej pozostaje oddzielnym ograniczeniem. Nie wolno dodawać brakującej pozycji do mianownika części rozpoznanych obiektów ani deklarować jej poprawnego opracowania.
+
+Zadania wzrokowe mogą także wymagać wskazania ręką, czytania, zrozumienia polecenia lub utrzymania uwagi. Zmiana formatu, widoczności materiału lub wsparcia podczas kolejnej obserwacji może wpłynąć na rezultat. Nie wyciągaj wniosków o zmianie stanu neurologicznego z samego wyniku, gdy różnią się te warunki. NICE NG236 zwraca uwagę na potrzebę uwzględniania wpływu trudności wzrokowo-uwagowych na funkcjonalne czynności, co uzasadnia dokumentowanie źródła i zakresu obserwacji zamiast sprowadzania jej do jednej liczby.
+
+##### F. ✍️ Praca samodzielna na fikcyjnych kartach
+
+1. **Dwa układy.** Plansza D ma po cztery obiekty na każdej stronie. Po lewej zapis X, P, LP, LP. Po prawej P, LP, LP, LP. Oblicz wskaźnik pominięcia całych obiektów osobno dla obu stron oraz udział pominiętych lewych części wśród rozpoznanych obiektów. Czy częściowe pominięcia występują po obu stronach sceny?
+2. **Brak nie jest błędem.** Plansza E zawiera pięć obiektów. Zapis X, LP, ?, P, LP. Określ liczbę potwierdzonych całkowitych pominięć, rozpoznanych obiektów, pozycji nieudokumentowanych oraz udział pominiętych lewych części wśród rozpoznanych obiektów.
+3. **Równe sumy.** W F rozpoznano trzy z sześciu obiektów, wszystkie trzy z oboma opisanymi fragmentami; w G rozpoznano sześć, każdy z odnotowaną tylko prawą częścią. Porównaj sumę odnotowanych części i dwa rodzaje wzorców. Nie próbuj interpretować ich klinicznie.
+4. **Notatka metodyczna.** W notatce H zapisano „pomija lewo”, ale nie podano położenia obiektów, ich orientacji, liczby rozpoznanych obiektów ani rodzaju zadania. Napisz trzyzdaniowy komentarz: co jest nieustalone, dlaczego ważny jest układ odniesienia i czego nie można wykluczyć na podstawie takiego zapisu. Nie proponuj przeprowadzania rzeczywistych prób.
+
+##### G. ✅ Klucz odpowiedzi i rubryka
+
+1. D: całe obiekty po lewej 1/4, po prawej 0/4. Rozpoznano siedem obiektów, dwa P po jednym w każdej połowie sceny. Udział pominiętych lewych części 2/7. Prawych części nie pominięto w rozpoznanych zapisach. Oba układy należy opisać osobno.
+2. E: jedna X, trzy rozpoznane obiekty (LP, P, LP), jeden brak. Wśród trzech rozpoznanych obiektów pominięto jedną lewą część: 1/3. Nie jest to 1/5; dwie inne pozycje nie mają potwierdzonego odrębnego zapisu części rozpoznanego obiektu. Znak zapytania nie jest ani błędem, ani wynikiem prawidłowym.
+3. F: odnotowano sześć części, pominięto trzy całe obiekty z sześciu. Pośród trzech rozpoznanych nie ma udokumentowanego pominięcia części. G: odnotowano również sześć części, nie pominięto żadnego całego obiektu, ale wszystkie sześć lewych części zostało pominiętych. Identyczny łączny wynik maskuje różnicę w dwóch miarach.
+4. Wzorcowy komentarz: „Nie znamy definicji strony, orientacji obiektów, zakresu zadania ani mianowników. Lewa strona sceny i lewa część obiektu to inne relacje, a zapis nie ustala której dotyczył wynik. Nie można rozstrzygnąć obecności zaniedbywania, ubytku pola widzenia ani innych czynników wpływających na wykonanie”.
+
+| Kryterium | Punkty |
+|---|---:|
+| D — osobne mianowniki, dwa układy odniesienia | 0–2 |
+| E — zachowanie statusu braku i wykazanych pominięć | 0–2 |
+| F/G — równa suma, różne wzorce | 0–2 |
+| H — komunikat z ograniczeniem i bez rozpoznania | 0–2 |
+
+Za komplet przyznaj 2 punkty, za częściowo poprawne z zachowaniem bezpieczeństwa 1 i za brak lub zasadniczy błąd 0. Wynik 7–8 wskazuje opanowanie celu ćwiczenia, 5–6 wymaga informacji zwrotnej, niższy ponownego ćwiczenia. Przypisanie rozpoznania na podstawie papierowej tabeli wymaga korekty niezależnie od punktacji. To autorska rubryka dydaktyczna, nie kliniczny test ani ocena Moodle.
+
+##### H. 📚 Słownik i źródła
+
+**Układ egocentryczny** — relacja położenia względem obserwatora, w modelu zastąpionego osią sceny. **Układ allocentryczny** — relacja części w orientacji danego obiektu. **Pominięcie całego obiektu** — brak jego odnotowania w modelu. **Pominięcie części** — brak odnotowanej części przy potwierdzonym rozpoznaniu obiektu. **Mianownik warunkowy** — liczba pozycji spełniających określony warunek. **Brak zapisu** — niewystarczająca informacja, odmienna od udokumentowanego pominięcia. Zapamiętaj: jeden łączny wynik nie opisuje rozkładu błędów; położenie obiektu i jego części to inne relacje; brak nie jest wynikiem.
+
+- [European Academy of Neurology, Rapid screening for neglect following stroke](https://pmc.ncbi.nlm.nih.gov/articles/PMC9544365/), 2022, angielski: ograniczenia pojedynczej próby; [ESO guideline on visual impairment in stroke](https://pmc.ncbi.nlm.nih.gov/articles/PMC12098360/), 2025, angielski: aktualne ramy współpracy specjalistycznej. [NICE NG236, Stroke rehabilitation in adults](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations), 2023, Wielka Brytania, angielski: znaczenie funkcjonalnych obserwacji.
+- [Demeyere i współautorzy, Ego- and allocentric visuospatial neglect: Dissociations, prevalence, and laterality in acute stroke](https://pubmed.ncbi.nlm.nih.gov/30896236/), 2019, angielski, badanie pierwotne: odrębność wzorców w badanej populacji. Nie kopiujemy użytej komercyjnej lub standaryzowanej próby.
+- [Włodzisław Duch, UMK — Wstęp do kognitywistyki, neuropsychologia](https://www.is.umk.pl/~wduch/Wyklady/Kog/26-neuropsycho.htm), Polska, polski, wykład o układach przestrzennych, data wydania materiału niepotwierdzona; [Uniwersytet Karola, Centrální nervový systém 2](https://anatomie.lf2.cuni.cz/vseobecne-lekarstvi/prubezne-testy-okruhy/centralni-nervovy-system-2), Czechy, czeski, dydaktyczne materiały anatomii; źródła terminologii, nie algorytmy kliniczne.
+- [Kessler Foundation, Recognizing Spatial Neglect](https://kesslerfoundation.org/media/recognizing-spatial-neglect), USA, 2024, angielski, film instytucjonalny: znaczenie rozpoznawania trudności; [Alberta Health Services, Calgary Stroke Program, Managing Unilateral Spatial Neglect after Stroke](https://www.youtube.com/watch?v=3ZWW1pQRwcQ), Kanada, około 2020, angielski, film dla osób i opiekunów: różnorodność sytuacji funkcjonalnych. Wykorzystać wyłącznie opis zagadnienia, nie wykonywać przedstawianych działań. [University of Oxford, Translational Neuropsychology — Spatial and Executive (in)Attention](https://www.demeyerelab.org/research/attention/), Wielka Brytania, angielski, program badań oraz publikacje, rozwinięcie pojęcia wzorców uwagi.
+
+Sprawdzono adresy i dostępne opisy 25.12.2026, nagrań nie odtwarzano. Tematycznie równoważnych otwartych nagrań rosyjskojęzycznych, chińskojęzycznych i słowackich w tym przebiegu nie potwierdzono; nie wskazujemy zgadywanych odnośników. Żadne arkusze standaryzowanych testów, zdjęcia czy dane kliniczne nie zostały skopiowane.
+
+
 ### 5.12. Anozognozja i zaburzenia świadomości deficytu
 
 Anozognozja oznacza ograniczoną lub nieadekwatną świadomość własnego zaburzenia. Może współistnieć z zaniedbywaniem stronnym, niedowładem, zaburzeniami poznawczymi i uszkodzeniem prawej półkuli. Nie należy utożsamiać jej z celowym zaprzeczaniem ani brakiem motywacji.
