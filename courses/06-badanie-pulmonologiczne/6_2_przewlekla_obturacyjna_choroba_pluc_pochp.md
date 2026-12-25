@@ -55,6 +55,97 @@ W aktualnej klasyfikacji E obejmuje co najmniej jedno umiarkowane lub ciężkie 
 
 Współistniejąca niewydolność serca, niedokrwistość, zaburzenia snu, osłabienie mięśni lub lęk mogą wpływać na tolerancję wysiłku. Zadanie: przygotuj listę danych do konsultacji, nie rozpoznając tych chorób samodzielnie. Wskaż, jak brak jednej informacji wpływa na pewność klasyfikacji.
 
+
+### 3.1. Warsztat: odrębne domeny informacji mMRC i CAT/CAAT, zgodność bez wymuszania równoważności
+
+📚 **Cel praktyczny:** uczestnik potrafi odróżnić narzędzie opisujące przede wszystkim ograniczenia związane z dusznością od narzędzia obejmującego szerszy wpływ choroby dróg oddechowych na stan zdrowia. Potrafi zachować nazwę narzędzia, wersję, okres oraz źródło oceny i obliczyć zgodność dwóch odrębnych opisów w fikcyjnym modelu. Rozdziela brak oceny od braku objawów i nie przelicza różnych skal według przypadkowego mnożnika. Uzupełniamy pracownię B w części dotyczącej objawów, nie historię zaostrzeń. Wszystkie karty są abstrakcyjne, bez rzeczywistych punktacji mMRC lub CAAT i bez progów klinicznych. Nie przeprowadzamy kwestionariuszy na rzeczywistych osobach, nie kwalifikujemy do grup GOLD, nie dobieramy terapii, nie wykonujemy prób funkcjonalnych. Przy rzeczywistym zagrożeniu zdrowia natychmiastowa kompetentna pomoc ma pierwszeństwo przed uzupełnianiem dokumentów.
+
+#### A. Teoria: co chcemy opisać, zanim porównamy wyniki
+
+Pierwszym pytaniem dotyczącym narzędzia oceny jest pytanie o konstrukt, czyli cechę lub zjawisko, które ma przedstawiać. W POChP istnieją różne domeny informacji: opis objawów, zdolność funkcjonowania, doświadczenie osoby, wyniki badań czynnościowych, historia zdarzeń zdrowotnych oraz kontekst współchorobowości. Informacje te są powiązane, ale nie są tą samą wielkością. Każde narzędzie skupia się na określonej części tego obrazu. Jeżeli dwa narzędzia mają inne konstrukty, nie wystarczy fakt, że oba bywają określane słowami „ocena objawów”. Trzeba wiedzieć, jakie pytanie postawiono, w jakich warunkach i na podstawie czyjej relacji.
+
+Skala mMRC koncentruje się na ograniczeniach wynikających z duszności w kontekście aktywności. CAAT, znany wcześniej jako CAT, opisuje szerszy wpływ choroby dróg oddechowych na doświadczany stan zdrowia. Uwzględnia nie tylko duszność, lecz także inne aspekty samopoczucia i funkcjonowania. Nie kopiujemy pytań, odpowiedzi ani pełnego formularza chronionego narzędzia. GOLD 2027 [1] wskazuje równoważność CAT i CAAT w zakresie wyników tych instrumentów, natomiast zwraca uwagę, że prosty wskaźnik duszności mMRC nie odpowiada wprost wielowymiarowej ocenie objawów. Tak więc równoważność CAT–CAAT nie stanowi uzasadnienia zamiany mMRC na CAAT ani odwrotnie. Przy historycznych zapisach należy zachować identyfikację zastosowanej wersji i warunków pozyskania danych.
+
+Istotny jest też kontekst walidacji. Badania nad właściwościami psychometrycznymi CAAT [5] wykazały dużą spójność z CAT w określonym zbiorze uczestników. W badaniach nad różnicami CAT i mMRC [6, 7] odnotowano natomiast niejednakową klasyfikację części ocen. Badanie POPE prowadzone w Europie Środkowej i Wschodniej uwzględniało także różnice pomiędzy uczestniczącymi krajami [6]. Nie oznacza to, że jeden instrument jest zawsze prawdziwy, a drugi błędny. Mogą reprezentować odmienne aspekty obciążenia, a rozbieżność jest informacją do rozpatrzenia, nie błędem automatycznie usuwanym przez przepisanie kategorii. Nie wykorzystujemy dawnych kryteriów grupowania z tych badań do aktualnych decyzji klinicznych. Dane z literatury są tu wyłącznie dowodem potrzeby rozróżniania domen i źródeł.
+
+Podobnie ocena przeszkód w wykonywaniu aktywności może mieć różne przyczyny. Osoba może opisywać ograniczenie, które wynika z poziomu dostępności otoczenia, wcześniejszego stanu, innych problemów zdrowotnych lub własnego doświadczenia. Uczestnik nie dokonuje rozpoznania przyczyny na podstawie kart kwestionariusza. Zapis o małym ograniczeniu w jednej domenie nie dowodzi jego małego zakresu w drugiej. Nie możemy też na podstawie stabilnej relacji o duszności wnioskować, że stan czynnościowy płuc nie zmienił się. Pomiar spirometryczny jest inną informacją. Prawidłowa komunikacja zachowuje wszystkie dostępne źródła i ograniczenia, zamiast sprowadzać złożony obraz do jednego określenia.
+
+#### B. Zgodność kategorii jako problem dwóch źródeł
+
+Rozróżniamy trzy zjawiska matematyczne. Korelacja dotyczy współwystępowania zmian dwóch zmiennych, zgodność dotyczy tego, w jakim stopniu wartości lub kategorie odpowiadają sobie według ustalonego kryterium, natomiast równoważność instrumentów wymaga adekwatnej podstawy metodologicznej dotyczącej pomiaru tego samego konstruktu. Dwa instrumenty mogą silnie współzmieniać się w grupie, mimo że ich pojedyncze wyniki nie są wymienne. Nawet zgodność bardzo dużej części kategorii nie rozstrzyga, czy instrumenty są wzajemnie zastępowalne. Zgodność jest cechą określonego porównania, w zadanym zbiorze, przy określonych definicjach. Nie należy mylić jej z czułością diagnostyczną, trafnością kliniczną albo prawdopodobieństwem choroby.
+
+Przykład czysto geometryczny: dwie osie A i B opisują odmienne pojęcia. Jeśli wszystkim wartościom A przypiszemy B = A + 10, porządek wartości będzie identyczny, ale wartości na obu osiach różne. W tym modelu znamy transformację, jednak sama obserwacja korelacji nie dowodzi, że transformacja jest właściwa dla innych danych. W ocenie objawów nie mamy prawa zakładać, że różne narzędzia są takimi prostymi skalami. Nie wyprowadzamy przelicznika mMRC–CAAT z kilku raportów ani z porównania rozkładów. Zachowujemy osobno obie miary i stosujemy informacje o ich zakresie zgodnie z formalnymi źródłami, a nie z naszą papierową analogią.
+
+W dalszym ćwiczeniu zastosujemy umowne kody X i Y. Pierwsza karta D oznacza abstrakcyjny opis jednej wąskiej domeny, druga H abstrakcyjny opis szerszej domeny. Kategoria A lub B jest dowolną fikcyjną etykietą, bez stopnia klinicznego i bez odpowiednika punktacji mMRC/CAAT. Kody nadano wprost w materiale wejściowym; nie wyznaczamy ich z kwestionariuszy ani nie ustalamy progów. BD oznacza brak danych. Możemy sprawdzić, czy etykiety A i B są jednakowe na dwóch kartach dla celów tego modelu. Jeżeli nie są, raportujemy rozbieżność. Nie rozstrzygamy, czy jedna z kart jest bardziej prawdziwa. Przyczyną rozbieżności może być inny zakres konstruktu, warunki ujęcia lub odrębna perspektywa, ale sam wynik tabeli tego nie dowodzi.
+
+Zanim zestawimy dwie karty, określamy jednostkę analizy. W ćwiczeniu jest nią para kart jednego fikcyjnego identyfikatora i jednego okresu R. Nie łączymy D z okresu R i H z wcześniejszego okresu tylko dlatego, że oba dokumenty mają ten sam identyfikator. Nie wstawiamy dwóch kopii jednego zapisu jako dwóch obserwacji. Nie można też uzyskać kompletnej pary przez przeniesienie kategorii z dokumentu innego typu, ponieważ brak jednej domeny nie jest uzupełniany stanem drugiej. W praktyce porównywanie zdrowotnych narzędzi wymaga również kontroli właściwej wersji, języka, sposobu pozyskania danych i adekwatnego kontekstu. My pokazujemy ten problem na niewielkim zbiorze kart, bez dostępu do danych medycznych.
+
+```mermaid
+flowchart TD
+ A["Karty dwoch narzedzi"] --> B["Sprawdz narzedzie, wersje, zakres i czas"]
+ B --> C["Odczytaj domene dusznosci"]
+ B --> D["Odczytaj ogolny raport wplywu"]
+ C --> E["Polacz tylko dopasowane pary"]
+ D --> E
+ E --> F["Policz zgodnosc umownych etykiet"]
+ F --> G["Nazwij rozbieznosci i braki"]
+ G --> H["Zachowaj oba zrodla bez diagnozy"]
+```
+
+**Tekstowy wariant:** zidentyfikuj zakres obu instrumentów, ich kontekst, wersję i czas. Łącz jedynie karty tego samego identyfikatora i okresu. Oblicz zgodność etykiet tylko wśród kompletnych par, rozdziel rodzaje rozbieżności i nazwij braki. Pozostaw oba źródła dostępne, nie wydawaj rozpoznania ani decyzji terapeutycznej.
+
+#### C. Rozwiązany przykład: kolekcja symbolicznych kart „Dwie perspektywy”
+
+🧩 W okresie R istnieje osiem planowanych par. Poniższe dane nie są wynikami narzędzi klinicznych, nie odnoszą się do zdrowia i nie reprezentują osób. Każda karta zawiera wyłącznie wcześniej przypisaną etykietę. Współrzędne w tabeli opisują fikcyjne materiały; BD to brak opisanej kategorii, a nie wynik A lub B. Dla celów porównania obie etykiety muszą być przypisane w tym samym R.
+
+| Identyfikator | Etykieta D | Etykieta H | Metadane |
+|---|---|---|---|
+| P1 | A | A | zgodny okres R |
+| P2 | A | B | zgodny okres R |
+| P3 | B | A | zgodny okres R |
+| P4 | B | B | zgodny okres R |
+| P5 | B | B | zgodny okres R |
+| P6 | A | BD | brak H |
+| P7 | BD | B | brak D |
+| P8 | A | B | H pochodzi z okresu wcześniejszego |
+
+Dostęp do D mamy dla siedmiu z ośmiu identyfikatorów; do H w odpowiednim okresie sześciu z ośmiu. W P8 istnieje karta H, lecz jej etykieta nie należy do R. To brak właściwego odniesienia, nie brak całego dokumentu w archiwum. Kompletne pary w R to P1–P5. Pokrycie analizowalnych par wynosi 5/8. Macierz zgodności powstaje wyłącznie z tych pięciu par:
+
+| D względem H | H=A | H=B | Suma |
+|---|---:|---:|---:|
+| D=A | 1 | 1 | 2 |
+| D=B | 1 | 2 | 3 |
+| Suma | 2 | 3 | 5 |
+
+Zgodność umownych etykiet A/A i B/B występuje w P1, P4 i P5, a więc 3/5 kompletnych par. W dwóch pozostałych parach są rozbieżności (2/5), po jednej w każdą stronę. Dla całego planowanego zbioru osiem identyfikatorów można opisać: trzy zgodne, dwie rozbieżne, trzy nieporównywalne. Nie wolno raportować 3/8 jako odsetka zgodności *wśród kompletnych par*. Nieporównywalność jest osobnym stanem i nie powinna zostać doliczona do liczby rozbieżnych par. Równa suma kolumn i wierszy A i B nie sprawia, że poszczególne karty mają identyczne etykiety. Widzimy to w macierzy: marginesy D i H są takie same (2 A, 3 B), ale tylko trzy z pięciu par są zgodne.
+
+Wyobraźmy sobie następnie, że otrzymano poprawną kartę H dla P8 z okresu R, z etykietą A. Zachowujemy wcześniejszą kartę H=B jako historię innego okresu; nie przepisujemy jej do R. Nowe pokrycie kompletnych par wynosi 6/8. Zgodność ma 4/6 par; rozbieżność 2/6. Liczba zgodnych par wzrosła z trzech do czterech dzięki uzupełnieniu informacji, a nie dlatego, że jakieś narzędzie zmieniło swoje właściwości lub stan kliniczny uległ poprawie. Mianownik kompletnych par również się zmienił. To przykład wpływu dostępności źródła na wskaźnik obliczany wyłącznie z kompletnych przypadków. Nie można na jego podstawie wnioskować o trendzie fizjologicznym.
+
+Poprawna notatka brzmi: „W okresie R osiem identyfikatorów miało przewidziane obie karty; po uzupełnieniu H dla P8 dostępne jest sześć porównywalnych par. Cztery mają zgodne kody, dwie różne. Dwie pozostałe nie mają wszystkich wymaganych danych. Opis D oraz opis H pozostają odrębnymi informacjami”. Nieprawidłowa jest natomiast notatka „cztery zdrowe, dwie chore”, ponieważ arbitralne etykiety modelu nie zawierają informacji klinicznych, a nawet zgodność realnych narzędzi nie dawałaby takiego uprawnienia. W realnej dokumentacji zachowuje się pochodzenie oceny i jej zakres, nie wydaje rozpoznania z etykiet ani porównywalności dokumentów.
+
+#### D. Samodzielna praktyka, pytania i klucz
+
+**Ćwiczenie 1.** Otrzymujesz sześć identyfikatorów K1–K6 w R. K1: D=A, H=A; K2: D=B, H=A; K3: D=B, H=A; K4: D=A, H=B; K5: D=B, H=B; K6: D=BD, H=A. Zbuduj macierz dwóch etykiet dla kompletnych par, podaj pokrycie i udział zgodnych. Jakie są dwa różne rodzaje rozbieżności i ile każdej z nich występuje? Czy suma samych etykiet dowodzi zgodności pojedynczych par? Nie klasyfikuj kategorii jako wartości zdrowia.
+
+**Ćwiczenie 2.** Autor dostarczył kartę D dla K6. W pierwszej wersji nie podaje okresu; w późniejszym uzupełnieniu potwierdza jednoznacznie R i etykietę A. Opisz różnicę między samym istnieniem karty a jej przydatnością dla pary R. Oblicz ponownie pokrycie i zgodność po potwierdzonym uzupełnieniu. Zachowaj historię obu stanów wiedzy i nie twierdź, że dokument stanowi nowe zdarzenie kliniczne.
+
+**Ćwiczenie 3.** W fikcyjnej rozmowie współpracownik mówi: „Jeżeli opis duszności jest dostępny, pozostałą część kwestionariusza można wyliczyć z niego przez dopisanie poziomu objawów”. Sformułuj odpowiedź wskazującą odrębność domen, brak uzasadnionego przelicznika oraz różnicę między równoważnością CAT/CAAT a relacją mMRC/CAAT. Dodaj neutralne pytanie o rodzaj zastosowanego narzędzia i zgodność okresu. Nie wypytuj rzeczywistych osób o stan zdrowia i nie proponuj terapii.
+
+**Klucz:** 1. Kompletne pary to K1–K5; pokrycie 5/6. D=A/H=A: 1; D=A/H=B: 1; D=B/H=A: 2; D=B/H=B: 1. Zgodne 2/5, rozbieżne 3/5. Marginesy nie dowodzą zgodności par. 2. Do czasu potwierdzenia nie ma kompletnej pary w R; po uzupełnieniu pokrycie 6/6, zgodność 3/6, trzy pozostałe pary rozbieżne. Zmieniła się dostępność opisu, nie udowodniono zmiany zdrowotnej. 3. Odpowiedź powinna wymienić dwa różne konstrukty, brak podstaw do imputacji pozostałych odpowiedzi z jednej domeny oraz równoważność CAT/CAAT w świetle wskazanego źródła GOLD, która nie dotyczy mMRC. Przykładowe pytanie: „Jakiego narzędzia i wersji dotyczy zapis oraz czy obydwa raporty odnoszą się do tego samego okresu?”. Nie stawiamy diagnozy z rozbieżności.
+
+**Rubryka (12 pkt):** 0–2 za rozumienie konstruktu i odrębności domen; 0–2 za właściwe parowanie identyfikatorów i okresu; 0–2 za macierz i oba kierunki rozbieżności; 0–2 za mianowniki zgodności i pokrycia; 0–2 za obsługę uzupełnienia i historii; 0–2 za neutralny przekaz oraz granice kompetencji. Dwa punkty oznaczają pełną poprawność z uzasadnieniem, jeden częściową, zero błąd lub brak odpowiedzi. Samodzielne kwalifikowanie rzeczywistej osoby do terapii, dopisywanie brakujących medycznych odpowiedzi, reprodukowanie kwestionariuszy bez uprawnienia lub ujawnianie danych wymaga przerwania i korekty ćwiczenia niezależnie od punktacji.
+
+#### E. Źródła i materiały uzupełniające
+
+- GOLD 2027 v1.1 [1], część o odrębnych narzędziach oceny objawów, [strona z omówieniem CAAT i mMRC](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=54), angielski. Podstawowe źródło rozróżnienia konstruktu; nie kopiujemy chronionej treści formularza ani progów.
+- [5] [Chronic Airways Assessment Test: psychometric properties in patients with asthma and/or COPD](https://pubmed.ncbi.nlm.nih.gov/37031164/), 2023, angielski, badanie pierwotne danych NOVELTY. Ocena właściwości psychometrycznych instrumentu; nie uzasadnia automatycznego przeliczenia innych skal.
+- [6] [Determinants of CAT scores in a population of patients with COPD in central and Eastern Europe: The POPE study](https://pubmed.ncbi.nlm.nih.gov/30961941/), 2019, angielski, regionalne badanie pierwotne. Zróżnicowanie ocen oraz porównanie narzędzi; nie aktualne kryteria kliniczne.
+- [7] [How to Utilize CAT and mMRC Scores to Assess Symptom Status of Patients with COPD in Clinical Practice?](https://pubmed.ncbi.nlm.nih.gov/35735170/), 2022, angielski, badanie przekrojowe z Turcji. Przykład odrębności i rozbieżności ocen.
+- [8] [Wytyczne konsultantów krajowych dotyczące POChP w opiece koordynowanej](https://koordynowana.nfz.gov.pl/wp-content/uploads/2024/02/Wytyczne-konsultantow-krajowych-dot.-POCHP-w-opiece-koordynowanej.pdf), Polska, polski, 16.02.2024. Kontekst współpracy i opieki; materiał wcześniejszy niż aktualna wersja GOLD, bez przenoszenia dawnej klasyfikacji.
+- 🎥 [The COPD PCG App: COPD Assessment Test (CAT)](https://www.youtube.com/watch?v=xyi2vesN444), publiczne wideo edukacyjne około 2020 r., angielski tytuł i opis; jego kontekst organizacyjny potwierdza [publiczny wpis COPD Foundation na COPD360social dotyczący materiałów edukacyjnych PCG](https://www.copdfoundation.org/COPD360social/Community/Questions-and-Answers/Have-you-seen-the-new-exercise-and-how-to-videos-in-the-PCG-app.aspx). Cel: dyskusja, dlaczego narzędzie służące rozmowie o doświadczeniu nie zastępuje innych domen. Materiał historyczny, nie źródło aktualnej klasyfikacji. Zweryfikowano metadane publiczne, nie oglądano nagrania, nie potwierdzono języka ścieżki audio i praw ponownego wykorzystania; nie kopiujemy, nie instalujemy aplikacji, nie wprowadzamy danych.
+
+**Wniosek praktyczny:** odrębność mMRC i CAT/CAAT pozostaje ważna zarówno przy zgodności, jak przy rozbieżności zapisów. Uporządkowanie danych ma wspierać zrozumienie relacji osoby, nie zastępować specjalistycznej oceny.
+
 ## 4. Pracownia C. Gazometria, leczenie i rehabilitacja
 
 Fikcyjny raport gazometryczny zawiera pH 7,30, PaCO2 60 mmHg, PaO2 55 mmHg, HCO3− zapisane jako 29 mmol/l oraz informację „warunki pobrania nieznane”. Nie wolno potraktować tych danych jako samodzielnej podstawy do wyboru przepływu tlenu ani ustawień wentylacji. Obniżone pH przy wysokim PaCO2 wymaga pilnej oceny w odpowiednim kontekście klinicznym. Nie ustalaj przewlekłości zaburzenia bez danych wcześniejszych. Sprawdź, czy to materiał tętniczy, czas pobrania, podawanie tlenu i warunki transportu próbki. W symulacji przekazuje się raport wykwalifikowanemu lekarzowi.
