@@ -4385,7 +4385,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 75.2. Powierzenie diecezji
 - Plik: `75_02_powierzenie_diecezji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](75_02_powierzenie_diecezji.md)
 
 #### 75.3. Kanoniczne objęcie urzędu
 - Plik: `75_03_kanoniczne_objecie_urzedu.md`
