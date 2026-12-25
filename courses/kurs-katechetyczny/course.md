@@ -2663,7 +2663,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.12. Wyznanie wiary
 - Plik: `46_12_wyznanie_wiary.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_12_wyznanie_wiary.md)
 
 #### 46.13. Modlitwa powszechna
 - Plik: `46_13_modlitwa_powszechna.md`
