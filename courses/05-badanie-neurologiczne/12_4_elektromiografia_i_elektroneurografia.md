@@ -340,6 +340,105 @@ Blok przewodzenia oznacza nieproporcjonalne zmniejszenie odpowiedzi mięśniowej
 
 Kryteria bloku i dyspersji są zależne od nerwu, segmentu, sposobu pomiaru i wytycznych. W kryteriach EAN/PNS dla CIDP stosuje się określone progi i warunki, których nie wolno automatycznie przenosić na każdy nerw i każde wskazanie. Szczególnie ostrożnie interpretuje się odcinki typowych miejsc ucisku, takich jak łokieć i głowa strzałki.
 
+#### 6.6.1. 🧩 Warsztat: jak synchronizacja składowych zmienia amplitudę, pole i czas CMAP
+
+**Cel:** rozwinąć umiejętność czytania gotowych zapisów elektrodiagnostycznych. Po lekcji uczestnik wyjaśni, dlaczego mniejsza amplituda nie musi odpowiadać proporcjonalnej utracie włókien; rozróżni pomiar szczytu, pola i czasu, obliczy względną zmianę każdego parametru w fikcyjnej karcie, a następnie napisze ograniczony do danych komentarz. Jest to rozszerzenie zwięzłego opisu dyspersji z punktu 6.6.
+
+**Organizacja i bezpieczeństwo:** 60 minut, kartka w kratkę, ołówek, kalkulator albo rachunki pisemne. Nie stosujemy aparatury, elektrod, igieł, stymulacji, rzeczywistych zapisów pacjentów ani żadnego działania na ciele uczestnika. Wszystkie liczby, oznaczenia i wykresy poniżej są stworzone od początku na potrzeby zajęć. Nie są normami ani przykładami spełnienia kryteriów diagnostycznych. Materiał nie nadaje uprawnień do wykonania lub interpretacji klinicznej NCS/EMG. Uczymy się rozumienia dokumentacji przygotowanej przez uprawnionego specjalistę.
+
+##### 📚 Dlaczego CMAP nie jest prostym licznikiem aksonów?
+
+Złożony potencjał czynnościowy mięśnia (CMAP) jest zapisem będącym wynikiem sumowania elektrycznych składowych związanych z pobudzeniem włókien mięśniowych. Każda składowa rozciąga się w czasie, ma własny kształt i może mieć odcinki dodatnie oraz ujemne. Rejestrowany sygnał zależy nie tylko od liczby aktywnych jednostek, lecz także od względnego czasu pojawienia się poszczególnych odpowiedzi, ich wielkości i sposobu rejestracji. Nie można z jednego odczytu amplitudy wyprowadzić liczby zachowanych aksonów. Składowe nie muszą reprezentować identycznych jednostek ruchowych, a reorganizacja unerwienia może dodatkowo zmieniać ten stosunek.
+
+Wyobraź sobie dwa rysunki przedstawiające identyczne krzywe. Kiedy narysujemy je na wspólnej osi czasu bez przesunięcia, największe wychylenia pojawiają się w tym samym momencie i sumują się. Gdy przesuniemy jedną krzywą, jej ujemny odcinek może wypaść w chwili dodatniego odcinka pierwszej krzywej. Suma algebraiczna będzie wtedy mniejsza. To zjawisko nazywamy znoszeniem faz. Gdy przebiegi są rozłożone w czasie, ich wspólny sygnał może być szerszy i niższy niż w sytuacji dobrej synchronizacji. Zmieniliśmy jedynie wzajemne położenie rysunków, nie ich liczbę.
+
+Dyspersja czasowa oznacza różnicowanie czasu dotarcia poszczególnych składowych odpowiedzi. Jest zatem pojęciem związanym z czasem i kształtem. Blok przewodzenia w znaczeniu fizjologicznym odnosi się do niewystąpienia skutecznego przekazania części impulsów w określonym odcinku. To nie są dwa synonimy; mogą jednak współwystępować lub dawać częściowo podobny obraz pomiarowy. Sam niższy szczyt nie jest wystarczającym dowodem żadnego z tych mechanizmów. Problem wygląda pozornie prosto tylko wtedy, gdy zapomina się o złożonej naturze odpowiedzi.
+
+Standardy ilościowej oceny EMG i neurografii IFCN (Stålberg i współautorzy, 2019) opisują różne cechy krzywych oraz znaczenie ujednoliconych definicji. Wytyczne EAN/PNS z 2021 roku dotyczące CIDP pokazują również, że amplituda i czas trwania są odrębnymi elementami oceny; ich wykorzystanie zależy od kontekstu, badanej struktury, metody i innych danych. Nie przenosimy określonych tam warunków do tego ćwiczenia i nie uczymy się na pamięć samodzielnych progów rozpoznania.
+
+##### 🔎 Trzy wielkości i trzy różne pytania
+
+| Wielkość | Pytanie, na które odpowiada | Czego sama nie wyjaśnia |
+|---|---|---|
+| Amplituda | Jak duże jest określone wychylenie krzywej? | Ile dokładnie aksonów przewodziło impuls |
+| Pole | Jak duża jest powierzchnia wybranego fragmentu krzywej względem linii odniesienia? | Jaki mechanizm biologiczny ukształtował każdą składową |
+| Czas trwania | Jak długo rozciąga się zdefiniowany fragment odpowiedzi? | Czy wszystkie jednostki są aktywne i jaka jest przyczyna różnicy |
+
+W raporcie klinicznym amplituda może oznaczać odległość od poziomu bazowego do określonego szczytu lub inną zdefiniowaną wielkość, przykładowo różnicę między skrajnymi wychyleniami. Nie są to zamienne definicje. Pole również może odnosić się do wybranej fazy albo do inaczej zdefiniowanego fragmentu zapisu. Czas trwania powinien mieć określony początek i koniec. Jeśli dokumentacja nie zawiera definicji, nie uzupełniamy jej własnym założeniem. Odczyt w jednostkach mV nie staje się równoważny odczytowi w mV·ms tylko dlatego, że oba parametry są związane z tym samym sygnałem.
+
+Warto zauważyć także różnicę między latencją a czasem trwania. Latencja opisuje odstęp między umownym zdarzeniem odniesienia a określoną cechą odpowiedzi. Czas trwania odnosi się do rozpiętości samego wybranego przebiegu. Dwie krzywe mogą rozpoczynać się w różnych chwilach i trwać równie długo. Mogą też rozpoczynać się jednocześnie, lecz mieć inną szerokość. Przesunięcie całego przebiegu nie musi zmieniać amplitudy, podczas gdy przesunięcie jego poszczególnych składowych może zmienić obraz sumaryczny.
+
+##### ✏️ Model papierowych impulsów
+
+Przyjmijmy pięć równych przedziałów czasu nazwanych t1–t5. Jednostki pionowe są umownymi punktami sygnału, nie miliwoltami. Każda składowa ma wartość −2 w pierwszym aktywnym przedziale oraz +1 w następnym. Poza nimi ma wartość zero. Dodajemy składowe w tej samej kolumnie, zachowując znaki. Wszystkie dane podano w tabeli, zatem nie trzeba niczego mierzyć w rzeczywistości.
+
+| Karta | Składowa | t1 | t2 | t3 | t4 | t5 |
+|---|---|---:|---:|---:|---:|---:|
+| A | Pierwsza | −2 | +1 | 0 | 0 | 0 |
+| A | Druga | −2 | +1 | 0 | 0 | 0 |
+| A | Suma | −4 | +2 | 0 | 0 | 0 |
+| B | Pierwsza | −2 | +1 | 0 | 0 | 0 |
+| B | Druga | 0 | −2 | +1 | 0 | 0 |
+| B | Suma | −2 | −1 | +1 | 0 | 0 |
+| C | Pierwsza | −2 | +1 | 0 | 0 | 0 |
+| C | Druga nieobecna w modelu | 0 | 0 | 0 | 0 | 0 |
+| C | Suma | −2 | +1 | 0 | 0 | 0 |
+
+W modelu amplituda ujemna oznacza bezwzględną wartość najniższej sumy, pole ujemne jest sumą wartości bezwzględnych wyłącznie ujemnych kolumn pomnożoną przez jednostkowy przedział czasu. Dydaktyczny czas ujemny stanowi liczbę kolejnych ujemnych kolumn rozpoczynających odpowiedź. To dyskretna ilustracja matematyczna, nie standard kliniczny.
+
+W A otrzymujemy amplitudę 4, pole 4 i czas ujemny 1. W B amplituda wynosi 2, pole 3, czas ujemny 2. W C amplituda wynosi 2, pole 2 i czas ujemny 1. Karty B oraz C mają dokładnie ten sam szczyt, mimo że powstały inaczej: B zawiera dwie składowe przesunięte względem siebie, C tylko jedną. Zatem nie wolno wywnioskować z samego szczytu, która sytuacja wystąpiła. Pole w B również maleje, chociaż żadnej składowej nie usunięto. Ten przykład obala uproszczenie, że pomiar pola jest całkowicie niezależny od znoszenia faz. W prawdziwych zapisach kształty mogą być znacznie bardziej zróżnicowane i taka prosta rekonstrukcja nie jest możliwa.
+
+##### 🧮 Przykład rozwiązany: porównanie dwóch opisów
+
+W anonimowej fikcyjnej karcie X opis zapisano jako: odpowiedź D, amplituda ujemna 8 jednostek umownych, pole ujemne 24 jednostki pola, czas ujemny 3 jednostki czasu; odpowiedź P, analogicznie 6, 22 i 5. Karta potwierdza wspólne definicje pomiarów, ale nie zawiera krzywych źródłowych.
+
+Procentowy spadek amplitudy względem D to 100 × (8 − 6)/8 = 25%. Spadek pola wynosi 100 × (24 − 22)/24, czyli około 8,3%. Wzrost czasu wynosi 100 × (5 − 3)/3, czyli około 66,7%. Wszystkie trzy różnice odpowiadają tej samej parze kart, lecz odnoszą się do innych parametrów. Używamy odpowiedzi D jako jawnego mianownika każdego porównania. Jeżeli wartość wyjściowa wynosi zero albo jest nieznana, zwykła względna zmiana nie jest określona. Nie zastępujemy jej samowolnie wartością 100%.
+
+Przykładowy komentarz uczestnika: „W fikcyjnej parze kart z jednolitymi definicjami odpowiedź P ma mniejszy szczyt i pole oraz dłuższy czas trwania niż odpowiedź D. Zmiany względne wynoszą odpowiednio −25%, około −8,3% oraz +66,7%. Nie udostępniono pełnego przebiegu, dlatego na podstawie tych liczb nie można ocenić jakości rzeczywistej rejestracji, liczby przewodzących włókien ani przypisać konkretnego mechanizmu”. Taki opis jest użyteczny bez nadawania mu statusu wniosku lekarskiego.
+
+Nie należy porównywać tych prostych liczb z kryteriami chorób. W realnej dokumentacji specjalista bierze pod uwagę między innymi poprawność sygnału, zgodność definicji, rozkład zmian, warunki badania, zapis źródłowy, właściwe normy i całość informacji klinicznej. Uczestnik kursu nie ustala tych warunków samodzielnie ani nie zmienia aparatury.
+
+##### 🗺️ Diagram decyzji dotyczącej czytelności opisu
+
+```mermaid
+flowchart TD
+ A["Dwie karty sygnału"] --> B{"Ta sama definicja amplitudy i czasu?"}
+ B -->|Nie lub brak| C["Zatrzymaj porównanie i opisz brak"]
+ B -->|Tak| D["Porównaj szczyt, pole i czas osobno"]
+ D --> E["Sprawdź możliwość rozproszenia i znoszenia faz"]
+ E --> F["Opisz różnicę oraz ograniczenia; bez rozpoznania"]
+```
+
+Alternatywa tekstowa: najpierw identyfikujemy dwie karty. Sprawdzamy wspólne definicje amplitudy i czasu; jeśli nie są znane, zapisujemy brak i wstrzymujemy obliczenie. Jeżeli są wspólne, porównujemy szczyt, pole i czas niezależnie. Następnie opisujemy możliwość wpływu rozproszenia czasowego i znoszenia faz, a na końcu formułujemy ograniczony komentarz bez przypisywania rozpoznania. Kolor nie jest konieczny do zrozumienia diagramu.
+
+##### 📝 Ćwiczenia samodzielne
+
+1. **Odtwórz rozproszenie.** Na nowej kartce przepisz dwie składowe karty A z poprzedniej tabeli, po czym przesuń drugą o dwa przedziały w prawo. Wypisz sumę dla t1–t5. Podaj amplitudę ujemną, pole wszystkich ujemnych kolumn i długość pierwszego nieprzerwanego ujemnego fragmentu. Wyjaśnij, dlaczego czas zajmowany przez cały przebieg i długość pierwszej ujemnej części nie są tym samym.
+2. **Porównaj mianowniki.** W karcie Y amplituda D wynosi 10, P wynosi 7, pole D wynosi 30, P wynosi 21, a czas D wynosi 4 i P wynosi 4,5. Wszystkie jednostki są umowne i definicje jednakowe. Oblicz względne zmiany. Czy identyczny procent spadku amplitudy i pola dowodzi utraty 30% jednostek? Napisz uzasadnienie.
+3. **Zidentyfikuj konflikt definicji.** W karcie Z odczytano amplitudę D równą 8 od linii odniesienia do ujemnego szczytu oraz P równą 6 między dwoma skrajnymi wychyleniami. Pole P pozostawiono puste. Kolega proponuje obliczyć spadek o 25% i wpisać brak pola jako zero. Wskaż oba błędy oraz sformułuj notatkę o nieporównywalności dokumentacji.
+4. **Przeciwstawne opisy.** Dwie fikcyjne pary mają odczyty amplitud 12 i 9. W pierwszej szerokość odpowiedzi zmienia się z 4 na 8 przy niewielkiej zmianie pola. W drugiej szerokość jest nieudokumentowana, a pole maleje. Czy w obu sytuacjach można przyjąć ten sam mechanizm? Podaj, czego brakuje, i opisz, jakie twierdzenie można bezpiecznie zapisać.
+5. **Negocjowanie języka.** Przekształć zdanie „ubyło jedna czwarta aksonów” w neutralny opis wyniku z kart X. Odróżnij zmierzoną cechę od interpretacji i dopisz informację o potrzebie dokumentacji źródłowej.
+
+##### ✅ Klucz odpowiedzi i uzasadnienie
+
+1. Suma to −2, +1, −2, +1, 0. Amplituda ujemna 2, pole wszystkich ujemnych kolumn 4, pierwszy nieprzerwany ujemny fragment 1. Rozpiętość całej modelowej odpowiedzi obejmuje cztery przedziały. Pole pierwszej fazy ujemnej wynosiłoby 2; to inna definicja niż suma wszystkich ujemnych kolumn. Podanie definicji jest istotniejsze od samej liczby.
+2. Amplituda i pole zmniejszyły się o 30%, czas wzrósł o 12,5%. Matematyczna zgodność dwóch zmian nie identyfikuje mechanizmu. Nie wiemy, w jakim stopniu działa synchronizacja, kształt składowych lub sposób dokumentacji.
+3. Nieporównywalne definicje oznaczają, że nie ma podstawy do wspólnego procentu. Brak pola nie oznacza zera. Poprawna notatka: „Amplitudy zapisano według odmiennych definicji. Pole dla odpowiedzi P nie zostało podane; porównanie tych parametrów wymaga jednolitego opisu źródłowego”.
+4. Obie pary mają względny spadek amplitudy o 25%, jeżeli definicje są wspólne. Pierwszą charakteryzuje także poszerzenie odpowiedzi, drugi przypadek ma brak informacji o szerokości. Nie utożsamiamy danych z mechanizmem ani nie zakładamy, że dwie pary odpowiadają temu samemu stanowi. Pole i czas należy rozpatrywać oddzielnie.
+5. „Amplituda ujemnego szczytu w umownej parze X jest o 25% mniejsza w P niż D; dane nie pozwalają wyprowadzić liczby włókien. Pełen zapis nie został udostępniony”. Dopisanie tego ograniczenia nie jest porażką w obliczeniu, lecz elementem wiarygodnego raportowania.
+
+**Rubryka (10 punktów, wyłącznie dydaktyczna):** po 2 punkty za każde ćwiczenie. Jeden punkt przysługuje za poprawne wskazanie liczb lub konfliktu, drugi za uzasadnienie z jawną definicją i ograniczeniem wniosku. Uczestnik, który mimo poprawnego rachunku ogłasza rozpoznanie, określa liczbę utraconych aksonów bez danych lub proponuje wykonanie rzeczywistego badania w ramach ćwiczenia, poprawia odpowiedź przed zaliczeniem części dotyczącej bezpieczeństwa. Prowadzący może przyjąć odpowiedź ustną albo pisaną. Nie wymaga użycia koloru, sprawności manualnej ani wykonywania ruchów przez uczestnika.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+**Źródła zawodowe:** Stålberg E. i wsp., 2019, międzynarodowy konsensus IFCN o ujednolicaniu pomiarów neurografii i EMG, język angielski: [PubMed](https://pubmed.ncbi.nlm.nih.gov/31213353/). Van den Bergh P. i wsp., 2021, wytyczne EAN/PNS, druga rewizja, język angielski: [European Journal of Neurology](https://doi.org/10.1111/ene.14959). Są to podstawy rozróżnienia parametrów i warunkowości interpretacji, nie zestaw instrukcji dla kursanta.
+
+**Materiały regionalne:** czesko-słowackie czasopismo neurologiczne, artykuł z 2018 r. o przewlekłej zapalnej poliradikuloneuropatii demielinizacyjnej: [tekst czeski](https://www.csnn.eu/en/journals/czech-and-slovak-neurology-and-neurosurgery/2018-3-8/chronic-inflammatory-demyelinating-polyradiculoneuropathy-63684?hl=cs). Pozwala porównać regionalne terminy *časová disperze* i *kondukční blok*; starsze kryteria nie zastępują późniejszej rewizji EAN/PNS. Brazylijska Akademia Neurologii, rekomendacje dotyczące CIDP: [SciELO, wersja angielska](https://www.scielo.br/j/anp/a/RbJy4XxvZnGbXKB5V5FcyRm/?lang=en). Materiał pokazuje sposób uwzględnienia różnych parametrów w regionalnym dokumencie zawodowym.
+
+**Edukacyjne media społecznościowe:** WUSTL Learn Surgery, R. C. Bucelli i A. Yee, 21.12.2021, anglojęzyczny wykład [An Overview of Nerve Conduction Studies and Electromyography](https://www.youtube.com/watch?v=XTQp66Fcf34), opis zawiera osobną część o CMAP oraz bloku przewodzenia. Medicine Classroom, Bhupendra Shah, 28.04.2021, film anglojęzyczny [Nerve conduction study of GBS](https://www.youtube.com/watch?v=76Jt6d7WWl8), przydatny do porównania słownictwa dyspersji i bloku, nie do rozpoznawania GBS. Europejskie Centrum Chirurgii Ręki, Henryka Eliasz według opisu, 12.02.2019, polskojęzyczny film informacyjny [Badanie EMG](https://www.youtube.com/watch?v=gaNYki43FKo); ma charakter również promocyjny i służy wyłącznie porównaniu języka komunikacji. Sprawdzono indeksowane opisy i adresy 25.12.2026, nie dokonano pełnego odsłuchu ani oceny wszystkich wypowiedzi. Nie znaleziono w tym przebiegu dostatecznie sprawdzonych tematycznych źródeł chińskich i rosyjskojęzycznych; nie wpisujemy niesprawdzonych adresów. Nie wykonujemy pokazanych czynności.
+
+**Wniosek do zapamiętania:** szczyt jest cechą sumarycznego przebiegu, nie licznikiem elementów biologicznych. Zachowanie definicji, jednostek, mianownika i braków danych stanowi warunek rzetelnej komunikacji.
+
 ---
 
 ## 7. Badanie przewodnictwa czuciowego – procedura i interpretacja
