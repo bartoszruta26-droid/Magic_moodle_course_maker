@@ -1244,3 +1244,103 @@ Wytyczne mogą być aktualizowane, a zakresy referencyjne i algorytmy różnią 
 ---
 
 **Zastrzeżenie dydaktyczne:** Rozdział służy nauczaniu zasad rozumowania klinicznego. Nie stanowi indywidualnego zalecenia diagnostycznego ani terapeutycznego. Decyzje o badaniach, rozpoznaniu, hospitalizacji i leczeniu podejmuje uprawniony personel medyczny z uwzględnieniem stanu pacjenta, aktualnych wytycznych i lokalnych procedur.
+
+
+## 31. 📐 DXA — powierzchnia rzutu, masa mineralna i gęstość objętościowa: pracownia modelu geometrycznego
+
+**Czas:** 75–90 minut. Niniejsze ćwiczenie uzupełnia punkt 15.2 i rozróżnienie między parametrami obrazu a własnościami kości opisane w rozdziale. Wszystkie dane poniżej dotyczą wymyślonych prostopadłościanów wykonanych z jednorodnego materiału umownego. Nie przedstawiają rzeczywistych badań, parametrów pacjenta ani zakresów klinicznych. Nie wykonujemy badań obrazowych, nie obliczamy prawdopodobieństwa złamania, nie wskazujemy rozpoznania ani leczenia. Pracownia pozwala sprawdzić, czy student poprawnie rozpoznaje mianownik oraz zakres informacji pomiarowej.
+
+### 31.1. Cele kształcenia
+
+Po wykonaniu zadań uczestnik potrafi:
+
+- odróżnić zawartość mineralną kości (BMC) od powierzchniowej gęstości mineralnej (aBMD), uwzględniając właściwe jednostki;
+- omówić, na poziomie modelu klasycznego, jak na iloraz masy i powierzchni wpływa geometria badanego obiektu;
+- wyjaśnić, dlaczego gęstość objętościowa nie wynika z samej masy i pola rzutu, jeśli brakuje informacji o objętości;
+- wykazać na fikcyjnych liczbach, że podobne ilorazy mogą mieć inne przyczyny geometryczne;
+- oddzielić wartość wskaźnika, jakość pomiaru, porównywalność dokumentów i interpretację kliniczną;
+- opracować krótką notatkę określającą, co można i czego nie można wywnioskować z umownego raportu.
+
+### 31.2. Co mierzy iloraz?
+
+W materiałach Międzynarodowej Agencji Energii Atomowej (IAEA) dotyczących dwuenergetycznej absorpcjometrii rentgenowskiej rozróżnia się masę mineralną kości wyrażaną w gramach (BMC), pole rzutu kości i powierzchniową gęstość mineralną (aBMD). W pojęciu powierzchniowego wskaźnika masa odnoszona jest do powierzchni, nie do objętości. W jednostkach fizycznych aBMD ma więc postać g/cm², natomiast gęstość objętościowa odnosiłaby masę do objętości w g/cm³.
+
+W rzeczywistej metodzie DXA obiekt trójwymiarowy reprezentowany jest przez dane projekcyjne, a wyznaczenie wartości wymaga odpowiedniego systemu pomiaru, analizy i kontroli jakości. Nie próbujemy odtwarzać takiego systemu. W szczególności nie przekładamy prostego modelu idealnego prostopadłościanu na indywidualne kości, których skład, struktura i kształt są znacznie bardziej złożone. Używamy jedynie geometrii do wyjaśnienia, dlaczego różne wielkości matematyczne powinny mieć różne nazwy.
+
+| Symbol | Wielkość w modelu | Jednostka modelowa | Informacja |
+|---|---|---|---|
+| M | Masa umownego materiału | uM | Ilość materiału w całej bryle |
+| A | Pole rzutu bryły | uL² | Iloczyn dwóch wymiarów widocznych w wybranym rzucie |
+| V | Objętość bryły | uL³ | Iloczyn trzech wymiarów |
+| P | M/A | uM/uL² | Iloraz masy i powierzchni |
+| G | M/V | uM/uL³ | Masa na jednostkę objętości |
+
+Jednostki uM i uL są umowne i nie stanowią wartości w gramach lub centymetrach. Stosujemy je świadomie, aby wynik rachunku nie mógł być pomylony z wynikiem pomiaru klinicznego. W dokumentacji dydaktycznej używamy symboli P i G zamiast klinicznych nazw liczbowych, lecz wyjaśniamy związek samej struktury ilorazu z różnicą między aBMD i gęstością objętościową.
+
+Dla jednorodnego prostopadłościanu o przekroju A oraz grubości h, objętość wynosi V = A × h. Jeżeli masa M = G × V, to P = M/A = G × h. W tej wyidealizowanej geometrii widzimy więc, że zarówno zmiana gęstości objętościowej, jak i zmiana wymiaru h mogą wpłynąć na iloraz powierzchniowy. Jest to zależność matematyczna w obrębie zdefiniowanego modelu, a nie wzór do wyznaczania własności rzeczywistej tkanki kostnej.
+
+### 31.3. Rozwiązany przykład — fikcyjne bryły A, B i C
+
+Przyjmijmy obiekty o długości i szerokości 2 uL oraz różnych grubościach. Przekrój podstawy ma zawsze pole 4 uL². Masa, powierzchnia i objętość odnoszą się do całej bryły; nie ma żadnych utraconych fragmentów.
+
+| Bryła | Pole rzutu A | Grubość h | Objętość V | Masa M |
+|---|---:|---:|---:|---:|
+| A | 4 | 1 | 4 | 12 |
+| B | 4 | 2 | 8 | 24 |
+| C | 4 | 2 | 8 | 12 |
+
+**Krok 1 — iloraz powierzchniowy.** Dla A: P = 12/4 = 3. Dla B: P = 24/4 = 6. Dla C: P = 12/4 = 3. B ma większy wskaźnik P niż A, a A i C mają ten sam wskaźnik.
+
+**Krok 2 — iloraz objętościowy.** Dla A: G = 12/4 = 3. Dla B: G = 24/8 = 3. Dla C: G = 12/8 = 1,5. A i B mają identyczne G, mimo różnego P. A i C mają identyczne P, mimo różnego G.
+
+**Krok 3 — rozpoznanie kontrprzykładu.** Zdanie, że większy iloraz powierzchniowy zawsze oznacza większą gęstość objętościową, jest w tym modelu fałszywe: wystarczy porównać A i B. Zdanie, że jednakowe ilorazy powierzchniowe dowodzą jednakowej gęstości objętościowej, również jest nieprawdziwe: A i C stanowią kontrprzykład.
+
+**Krok 4 — brak danych.** Wyobraźmy sobie kartę D, na której widnieją jedynie A = 4 i M = 12. Można obliczyć P = 3, ale bez V ani h nie można ustalić G. Nie zakładamy, że D ma grubość 1 lub 2 tylko dlatego, że poznaliśmy wcześniej podobne bryły. Wpisujemy „brak danych do obliczenia gęstości objętościowej w modelu”.
+
+**Krok 5 — zmiana rzutowania.** W czysto geometrycznym modelu, jeśli jednolita bryła A jest oglądana z innego umownego kierunku, pole widoczne w rzucie może być inne. Nie zmieniliśmy wtedy masy ani objętości obiektu; zmieniła się powierzchnia, do której odnoszona jest masa. W medycynie definicje obszaru analizy, geometria pomiaru i ocena techniczna są znacznie bardziej złożone. Nie wykorzystujemy tej obserwacji do poprawiania faktycznych raportów ani do instruowania wykonawców badania.
+
+### 31.4. Od modelu do krytycznego odczytu dokumentu
+
+W odniesieniu do rzeczywistego DXA sens kliniczny aBMD nie polega na tym, że jest to bezpośrednia gęstość objętościowa. Wskaźnik ma odrębne właściwości i zastosowania, ustalane w odpowiednich badaniach oraz stanowiskach specjalistycznych. Rozróżnienie wielkości nie oznacza zatem, że jedna jest użyteczna, a druga nie. Oznacza, że wnioski powinny uwzględniać model pomiaru i pytanie, na które dany parametr odpowiada.
+
+W stanowiskach pediatrycznych International Society for Clinical Densitometry podkreślono znaczenie rozwoju i wielkości kości, odpowiednich zbiorów referencyjnych, porównywalności badań oraz określonej interpretacji u dzieci z małym wzrostem lub opóźnieniem wzrastania. Informacja ta nie stanowi polecenia obliczenia korekty ani zastosowania dorosłych zakresów do dzieci. Ma pomóc uczestnikowi zrozumieć, dlaczego nie wolno interpretować samej liczby poza kontekstem. Z rzeczywistymi danymi pracuje uprawniony specjalista, który uwzględnia pełne informacje i aktualne wytyczne.
+
+Model nie odzwierciedla ponadto tkanki korowej, beleczkowej, mineralizacji organicznej macierzy, rozkładu obciążenia i innych aspektów znaczenia biomechanicznego. Są to przykłady własności spoza naszego opisu. Wniosek o różnicy masy, powierzchni lub objętości nie jest automatycznie wnioskiem o rozpoznaniu choroby. Nawet przy dwóch rzeczywistych liczbach uzyskanych z odpowiednio wykonanych pomiarów, ich techniczna równość lub różnica nie zamyka interpretacji.
+
+W ramach rozdziału 6.5 ważne jest zwłaszcza, aby nie utożsamiać niskiej lub wysokiej wartości jednego wskaźnika z określoną przyczyną zaburzenia mineralizacji. Uczestnik uczy się opisać braki danych, a nie wybierać rozpoznania na podstawie tego warsztatu. Nie ma tu schematu decyzji o zleceniu DXA, zmianie leczenia czy dawkowaniu.
+
+### 31.5. 🗺️ Diagram logiczny — zakres dostępnej informacji
+
+~~~mermaid
+flowchart TD
+ A["Odczytaj etykietę parametru oraz jednostkę"] --> B["Ustal, czy mianownik to pole czy objętość"]
+ B --> C["Oblicz tylko iloraz w modelu, jeśli dane są dostępne"]
+ C --> D["Sprawdź, czy obszar i definicje są porównywalne"]
+ D --> E["Zapisz braki bez domyślania brakującej geometrii"]
+ E --> F["Nie zmieniaj znaczenia parametru i nie rozpoznawaj choroby"]
+~~~
+
+**Alternatywa tekstowa:** Odczytać nazwę i jednostki, rozpoznać mianownik, obliczyć wyłącznie określony iloraz modelowy, porównać definicje obszaru i odnotować nieznane wartości. Zgłoszenie braku informacji nie oznacza wyniku nieprawidłowego. W rzeczywistej dokumentacji interpretację przekazuje się wykwalifikowanemu personelowi.
+
+### 31.6. ✍️ Praca własna z kluczem
+
+1. Fikcyjna bryła ma M = 18, A = 6, V = 9. Oblicz P i G oraz podaj jednostki umowne.
+2. Druga bryła ma M = 36, A = 6, V = 18. Porównaj z bryłą z zadania 1. Który wskaźnik jest równy, a który różny?
+3. Karta E zawiera jedynie M = 18 i P = 3. Oblicz pole A. Wskaż, czy można obliczyć V.
+4. Dwie karty mają wartość 5. Na pierwszej zapisano uM/uL², na drugiej uM/uL³. Wytłumacz, dlaczego nie należy interpretować tej zgodności liczbowej jako równości wielkości.
+5. Fikcyjny opis głosi: „Bryła zwiększyła P, zatem na pewno wzrosła G”. Zbuduj kontrprzykład z idealnego modelu oraz wyjaśnij różnicę między możliwością i koniecznością logiczną.
+6. Przygotuj dwuzdaniowy raport dla prowadzącego o karcie, która podaje M i A bez V. Użyj neutralnej informacji o brakujących danych; nie dodawaj diagnozy ani rekomendacji.
+
+**Klucz:** 1. P = 18/6 = 3 uM/uL²; G = 18/9 = 2 uM/uL³. 2. P = 6, G = 2; G pozostaje identyczne, P się różni. 3. A = 18/3 = 6 uL²; brak danych o V. 4. Są to różne wymiary fizyczne; identyczna liczba nie gwarantuje identycznej wielkości. 5. Przy niezmienionym G i A, podwojenie h podwaja P; wzrost P nie wymusza wzrostu G. 6. Przykład: „Karta podaje masę materiału oraz pole rzutu, co umożliwia obliczenie ilorazu powierzchniowego. Objętości nie podano, dlatego nie obliczono gęstości objętościowej”.
+
+**Rubryka informacji zwrotnej:** każde zadanie 0–2 pkt, maksymalnie 12. 0 — błędne utożsamienie parametrów lub brak odpowiedzi, 1 — poprawny wynik bez jednostki lub wyjaśnienia, 2 — poprawny wynik z jednostką i granicą interpretacji. Dla zadań tekstowych drugi punkt wymaga nazwania brakującej informacji. Punktacja pozostaje wewnętrzną informacją zwrotną w warsztacie i nie zmienia oceniania modułu.
+
+### 31.7. 🌍 Źródła i materiały uzupełniające
+
+- IAEA, [Dual Energy X Ray Absorptiometry for Bone Mineral Density and Body Composition Assessment, Human Health Series No. 15](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1479_web.pdf). Źródło instytucjonalne, wykorzystano jedynie definicje wielkości i jednostek, nie protokoły pomiarowe.
+- ISCD, [Official Pediatric Positions](https://iscd.org/learn/official-positions/pediatric-positions/), oficjalne stanowisko specjalistyczne, kontekst wielkości kości i porównywalności; nie wykorzystano progów klinicznych.
+- Sievänen H., [A physical model for dual-energy X-ray absorptiometry-derived bone mineral density](https://pubmed.ncbi.nlm.nih.gov/10803674/), Investigative Radiology 2000, DOI 10.1097/00004424-200005000-00007. Praca pierwotna o zależności gęstości i wielkości od wskaźnika, nie źródło progów leczniczych.
+- [AOTMiT, opinia z archiwum PZH](https://profibaza.pzh.gov.pl/sites/default/files/pliki/Archiwum/AOTMiT/Opinie/2019/OP-0172-2019.pdf) — polski kontekst instytucjonalny historycznego dokumentu, nie aktualna instrukcja postępowania.
+- International Menopause Society, [Understanding bone densitometry, YouTube, 2021](https://www.youtube.com/watch?v=KIciEsyHKYg), oraz Sociedade Brasileira de Endocrinologia e Metabologia, [Bone densitometry by DXA, YouTube, 25.02.2026](https://www.youtube.com/watch?v=iQmBgJzM1aA) — zweryfikowane publiczne metadane edukacyjnych materiałów międzynarodowych i brazylijskich. Nie odtwarzano nagrań, nie weryfikowano ich pełnej treści ani praw do kopiowania; nie są konieczne do rozwiązania zadań i nie zastępują źródeł pierwotnych.
+
+Publiczne linki oraz ich temat sprawdzono 25 grudnia 2026 r. W tym zestawie potwierdzono publikacje polskie, międzynarodowe anglojęzyczne oraz brazylijski materiał medialny. Nie przypisujemy zweryfikowanej dostępności materiałom w językach rosyjskim, czeskim, słowackim i chińskim, których nie potwierdzono w tej kwerendzie. Wymagana niezależna recenzja specjalistyczna i próba importu Moodle. Materiał nie służy obliczaniu rzeczywistego wyniku ani prowadzeniu badań.
