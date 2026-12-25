@@ -4619,7 +4619,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 82.5. Zgoda małżeńska
 - Plik: `82_05_zgoda_malzenska.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](82_05_zgoda_malzenska.md)
 
 #### 82.6. Łaska sakramentalna
 - Plik: `82_06_laska_sakramentalna.md`
