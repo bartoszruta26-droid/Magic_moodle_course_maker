@@ -1611,7 +1611,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.10. Chrzest a godność dziecka Bożego
 - Plik: `27_10_chrzest_a_godnosc_dziecka_bozego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_10_chrzest_a_godnosc_dziecka_bozego.md)
 
 #### 27.11. Chrzest a wolność i odpowiedzialność moralna
 - Plik: `27_11_chrzest_a_wolnosc_i_odpowiedzialnosc_moralna.md`
