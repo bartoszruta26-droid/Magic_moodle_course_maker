@@ -2187,7 +2187,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.6. Charyzmat rozeznawania
 - Plik: `38_06_charyzmat_rozeznawania.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_06_charyzmat_rozeznawania.md)
 
 #### 38.7. Charyzmat przewodzenia
 - Plik: `38_07_charyzmat_przewodzenia.md`
