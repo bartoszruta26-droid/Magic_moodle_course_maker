@@ -428,8 +428,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (649 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.12. Prawa kobiet i mężczyzn w życiu rodzinnym
-- Plik: `07_12_prawa_kobiet_i_mezczyzn_w_zyciu_rodzinnym.md`
-- Status: do opracowania
+- Plik: [07_12_prawa_kobiet_i_mezczyzn_w_zyciu_rodzinnym.md](07_12_prawa_kobiet_i_mezczyzn_w_zyciu_rodzinnym.md)
+- Status: opracowanie praktyczne do recenzji (611 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.13. Ochrona osób zależnych od opiekunów i przełożonych
 - Plik: `07_13_ochrona_osob_zaleznych_od_opiekunow_i_przelozonych.md`
