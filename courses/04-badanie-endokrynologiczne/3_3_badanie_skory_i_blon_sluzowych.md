@@ -209,6 +209,89 @@ Opis morfologiczny pozwala przekazać innemu członkowi zespołu, co dokładnie 
 | Blizna | Tkanka powstała w procesie gojenia |
 | Lichenifikacja | Pogrubienie i uwydatnienie rysunku skóry po przewlekłym drażnieniu |
 
+#### 7.3.1. 🧩 Cechy morfologiczne współwystępujące w tym samym polu – liczba obszarów, etykiety i historia
+
+**Cel:** rozróżnić pojedynczą jednostkę obserwacji od kilku cech przypisanych tej jednostce, zmianę powierzchni od postaci wykwitu oraz aktualny stan od jego chronologii. Rozdział rozwija tabelę wykwitów wtórnych i przygotowuje do dokładnego opisu w 7.4. Pracujemy wyłącznie na sztucznych kartach oznaczonych literami i umownych etykietach. Nie oglądamy skóry żadnej osoby, nie używamy jej fotografii, nie dotykamy zmian, nie sprawdzamy powierzchni, nie wywołujemy objawów ani nie wykonujemy manewrów. Nie rozpoznajemy chorób ani nie proponujemy postępowania, zabiegu, preparatu lub leczenia. W realnej sytuacji dolegliwości wymagają profesjonalnej oceny, a przy poważnych objawach uzyskanie pomocy ma pierwszeństwo przed ćwiczeniem. Materiał nie nadaje uprawnień klinicznych.
+
+##### 📚 Postać, powierzchnia i czas to różne pytania
+
+Morfologia jest opisem postaci i struktury zmiany. W tabelach 7.2–7.3 znajdują się terminy wykorzystywane do jej przedstawienia. Międzynarodowa Liga Towarzystw Dermatologicznych (ILDS) opracowała zrewidowany słownik pojęć dla ułatwienia komunikacji między specjalistami. Wśród różnych wymiarów opisu występują postać, powierzchnia, barwa, konfiguracja i rozmieszczenie. Ujednolicenie tych terminów jest przydatne, ale nie oznacza, że każdy termin sam stanowi rozpoznanie choroby lub wyjaśnienie jej przyczyny. To szczególnie ważne w kontekście endokrynologicznym: cechy skóry mogą być powiązane z wpływem hormonów, warunkami miejscowymi i wieloma innymi czynnikami, więc opis nie może zastępować specjalistycznej interpretacji.
+
+W opisie konkretnej zmiany może wystąpić równocześnie postać podstawowa i element powierzchniowy. Na przykład terminy „grudka” i „łuska” nie muszą oznaczać dwóch rozłącznych zmian: pierwsze pojęcie odnosi się do postaci, drugie do elementu powierzchniowego. Z tego samego powodu kilka cech jednego obszaru nie musi reprezentować kilku niezależnych jednostek obserwacji. Zapis o łusce wraz z inną cechą nie jest automatycznie rozpoznaniem, że określony wykwit doprowadził do jej powstania. Wykwity wtórne bywają związane z ewolucją zmian, czynnikami środowiskowymi lub innymi procesami, jednak przynależność do kategorii terminologicznej „wtórny” nie dostarcza sama w sobie daty, mechanizmu ani dowodu konkretnego poprzedzającego wykwitu.
+
+Pojedynczy aktualny opis jest obserwacją w określonym czasie. Odtworzenie historii wymaga wiarygodnych zapisów odnoszących się do tego samego miejsca i porównywalnego zakresu. Jeżeli takie zapisy są dostępne, można udokumentować różnicę cech między momentami. Jeśli dostępne są jedynie relacje o wcześniejszym wyglądzie, oznaczamy je jako relacje, a nie jako własną obserwację. Jeżeli nie znamy poprzedniego wyglądu, nie wolno konstruować go wstecz z terminu morfologicznego. Nawet przy dwóch zapisach obserwacyjnych znajomość kolejności nie ustanawia przyczyny zmiany, dokładnego momentu jej powstania ani tego, co działo się między zapisami.
+
+Dane pochodzące z opisu tekstowego mogą nie zawierać informacji, które wymagałyby osobnego rodzaju obserwacji. Nie dopisujemy cech dotykowych, głębokości, składu materiału powierzchniowego ani właściwości biologicznych wyłącznie na podstawie liter na karcie. Poszanowanie ograniczeń jest elementem rzetelnej dokumentacji, nie ułomnością osoby opisującej. Jeżeli osoba nie wyraziła zgody na określony zakres rzeczywistej oceny, szanuje się to bez nacisku; pełność ćwiczenia nigdy nie uzasadnia naruszania prywatności.
+
+##### 🔢 Jednostki i wielokrotne etykietowanie
+
+Aby przećwiczyć pojęcia bez obrazów klinicznych, wyobraź sobie sześć wyznaczonych pól A–F. Każde ma osobny numer; pola są celowo zdefiniowanymi jednostkami papierowego zadania, a nie naturalnie odrębnymi zmianami na skórze. Znacznik X oznacza cechę w jednej dziedzinie opisu, znacznik Y cechę powierzchni, Z odrębną cechę. Nie odpowiadają one konkretnym typom wykwitów ani chorobom. W każdym polu można oznaczyć zero, jedną lub więcej cech. Każde pole posiada ponadto status obserwowalności: znane w danym zakresie, nieustalone w danym zakresie lub nieobjęte kartą. Status może być różny dla poszczególnych dziedzin opisu.
+
+Liczba pól z X to liczba jednostek, którym przypisano cechę X, a liczba z Y oznacza analogiczny licznik. Jeżeli trzy pola mają X i dwa Y, nie wynika z tego, że pięć różnych pól ma którąkolwiek z cech. Współwystępowanie w jednym polu może zmniejszać liczbę różnych jednostek objętych oznaczeniem. W celu przejrzystego liczenia używamy operacji sumy i przecięcia zbiorów: liczba pól z przynajmniej jedną z dwóch cech jest sumą liczebności X i Y pomniejszoną o liczbę pól z obiema, o ile zakres i status informacji są kompletne. To arytmetyka etykiet, nie sposób obliczania zasięgu choroby skóry.
+
+Ważne jest odróżnienie współwystępujących cech od dwóch odrębnych obszarów o podobnych cechach. Dwa znaczniki X w dwóch różnych polach nie są tym samym co dwa wiersze z X dotyczącym jednego pola, jeśli drugi wiersz stanowi powtórzenie zapisu. Również znacznik X w karcie bieżącej i znacznik Y w karcie wcześniejszej nie dowodzą jednoczesności cech. Aby ustalić przecięcie, potrzebna jest zgodność jednostki, czasu i definicji kategorii. Zakresy obserwacji obu cech mogą być też niepełne. W takim przypadku można opisać potwierdzone współwystępowanie w znanych jednostkach bez przypisywania zera całemu zakresowi. Nie zakładamy niezależności cech ani tego, że brak odnotowania oznacza brak cechy.
+
+```mermaid
+flowchart TD
+A[Fikcyjna karta obszaru i znaczniki] --> B[Identyfikuj pole osobno od etykiet]
+B --> C{Czy pole i czas są wspólne}
+C -->|Tak| D[Zapisz współwystępujące cechy bez dublowania pola]
+C -->|Nie wiadomo| E[Zachowaj nieustaloną relację]
+D --> F{Czy istnieją porównywalne karty czasowe}
+F -->|Tak| G[Opisz różnicę zapisów bez przyczyny]
+F -->|Nie| H[Nie odtwarzaj historii z pojedynczego widoku]
+E --> H
+G --> I[Neutralna dokumentacja]
+H --> I
+```
+
+**Tekstowy odpowiednik:** wyodrębnij pola i ich etykiety, ustal czy oznaczenia dotyczą wspólnego pola oraz czasu. Współwystępujące cechy zapisz osobno bez podwójnego liczenia jednostki. Gdy relacja jest nieustalona, zachowaj brak. Dopiero porównywalne karty czasowe pozwalają opisać różnicę zapisów; nie przyczynę ani pełny przebieg. Na końcu utwórz neutralną notatkę.
+
+##### 🧩 Rozwiązany przykład
+
+| Pole | X | Y | Z |
+|---|---|---|---|
+| A | tak | tak | nie |
+| B | tak | nie | tak |
+| C | nie | tak | nie |
+| D | tak | nie | nie |
+| E | nie | nie | tak |
+| F | nie | nie | nie |
+
+Karta P obejmuje kompletne informacje o wszystkich polach. X odnotowano w A, B i D, czyli w trzech polach. Y odnotowano w A i C, czyli w dwóch. Obie cechy dotyczą A, jednego wspólnego pola. Liczba pól z X lub Y wynosi 3 + 2 − 1 = 4: A, B, C, D. Pięć oznaczeń w kolumnach X i Y nie oznacza pięciu pól. Z występuje w B i E, więc po uwzględnieniu Z mamy pięć różnych pól ze znacznikiem spośród sześciu: A–E. B ma cechy X i Z równocześnie, ale pozostaje pojedynczą jednostką. Nie obliczamy biologicznej powierzchni: wszystkie pola mają ustalone identyfikatory, których liczba nie jest miarą powierzchni ciała ani wielkości wykwitu.
+
+Karta Q zawiera te same wpisy co P z wyjątkiem pola A w kolumnie Y, które zmieniono na „nieustalone”, oraz całego pola F, którego nie objęto kartą. X potwierdzono w A, B, D. Y potwierdzono wyłącznie w C; w dostępnych danych nie potwierdzono wspólnego występowania X i Y, ale nie oznacza to jego braku w całym zakresie. Cztery pola A–D na pewno mają X lub Y. W A obecność X wystarcza do ustalenia wartości logicznej „przynajmniej jedna z cech”, mimo braku Y. W F nie ma informacji o żadnej cesze, więc łączna liczba wszystkich sześciu pól z X lub Y może wynosić cztery lub pięć. Nieustalona Y w A może zwiększyć liczbę potwierdzonych współwystąpień po uzupełnieniu informacji, ale nie zwiększa liczby pól z przynajmniej jedną cechą, ponieważ X już występuje w A. To przykład granicy logicznej w papierowym zadaniu, a nie oceny klinicznej.
+
+Karta P2 dotyczy tej samej abstrakcyjnej mapy w chwili t=4 i w A wpisano już X=nie, Y=tak. Karta P1 w t=1 miała A: X=tak, Y=tak. Można stwierdzić, że X i Y odnotowano razem w t=1, a w t=4 odnotowano Y przy braku X. Nie można ustalić, czy X przekształciła się w Y, bo Y odnotowano już wcześniej. Nie wiemy, czy X znikała i wracała między kartami, a także nie przypisujemy przyczyny. W realnej dokumentacji przy nieporównywalnych źródłach nawet różnica opisów wymagałaby dodatkowej oceny specjalisty. Wniosek modelowy brzmi „w tych dwóch chwilach odmienny status X, Y odnotowane w obu”, nic więcej.
+
+##### ✍️ Ćwiczenia
+
+1. Cztery pola G–J: G ma X i Y, H ma X, I ma Y, J nie ma obu. Ile pól ma X, ile Y, ile obie, ile przynajmniej jedną? Podaj też liczbę znaczników w tych dwóch kolumnach.
+2. Dwa pola K i L mają X=tak. W K Y=nieustalone, w L Y=nie. Podaj potwierdzoną liczbę pól z co najmniej jedną cechą oraz granice liczby z obiema. Uzasadnij.
+3. Dwa wiersze z symbolem M i tym samym czasem zawierają X. Drugi wiersz jest potwierdzoną kopią pierwszego. W osobnym polu N jest Y. Ile różnych pól zapisano, a ile wpisów? Dlaczego nie można z sumy wierszy wnioskować o wielkości zmian?
+4. W t=2 karta O zawiera Y=tak, X=nieustalone; nie ma wcześniejszej karty. Napisz dwa zdania oddzielające obserwację od nieznanej historii.
+5. W tej samej umownej mapie karta t=1: R ma X=tak, Y=nie; karta t=5: R ma X=nie, Y=tak. Co można zapisać? Czy uzasadnione jest zdanie „X spowodowała Y”?
+6. Przygotuj neutralne podsumowanie P i Q z rozwiązania. Podaj liczbę potwierdzonych jednostek z X lub Y, zakres nieobserwowany i przyczynę, dla której nie stwierdzasz pełnej liczby współwystąpień w Q.
+
+##### ✅ Klucz i rubryka
+
+1. X w 2 polach, Y w 2, przecięcie 1 (G), przynajmniej jedna cecha w 3 (G–I), 4 oznaczenia. J jest ocenione i bez obu; nie oznacza to braku cech spoza naszego zakresu.
+2. Dwa pola z przynajmniej jedną cechą. Potwierdzone współwystąpienie zero, możliwe współwystąpienie od 0 do 1. K wchodzi do sumy niezależnie od brakującego Y, a L ma Y=nie.
+3. Trzy wiersze, ale dwa różne pola M i N. Powtórzenie jednego zapisu nie tworzy drugiego pola. Liczba wierszy nie jest liczbą struktur ani miarą powierzchni.
+4. „W t=2 odnotowano Y, status X jest nieustalony. Brak danych o wcześniejszej postaci i kolejności zmian.” Nie dopisywać poprzedniego wykwitu, nie klasyfikować przyczyny.
+5. „W t=1 odnotowano X bez Y, w t=5 Y bez X, dla tego samego pola.” Zmiana zapisów nie dowodzi przyczyny ani ciągłego przebiegu między chwilami. Nie można twierdzić, że X spowodowała Y.
+6. P: cztery pola X lub Y, jedno z obiema. Q: cztery potwierdzone pola X lub Y, F nieobjęte; Y w A nieustalone, więc współwystępowania nie można podać jako pełnej ustalonej liczby. Możliwa suma pól X lub Y to 4–5, bez oceny zasięgu biologicznego.
+
+Rubryka: 12 punktów, po jednym za wynik i poprawne uzasadnienie każdego zadania. Warunkiem jest zachowanie prywatności i ograniczeń modelu. Jeśli uczestnik zacznie przywoływać zdjęcia własnej lub cudzej skóry, wskazywać rozpoznania lub proponować manewry, prowadzący zatrzymuje ćwiczenie i przywraca papierowe karty. Nie wymagamy kolorowych znaczników, tekstowe etykiety zachowują pełną informację. Oceniana jest poprawność rozdzielenia pól i cech, nie szybkość liczenia ani rozpoznawanie wyglądu ciała.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+- International League of Dermatological Societies, [Glossary for Dermatology Terms](https://www.ilds.org/what-we-do/project-and-programme/glossary-for-dermatology-terms/), zrewidowany konsensus 2016, międzynarodowe źródło ujednolicania terminów; wersje [angielska](https://www.ilds.org/resource/glossary-for-dermatology-terms-english/), [rosyjska](https://www.ilds.org/resource/glossary-for-dermatology-terms-russian/) i [chińska](https://www.ilds.org/resource/glossary-for-dermatology-terms-chinese/). To przekłady tego samego źródła, nie trzy niezależne dowody. Sprawdzono publiczne strony słownika, nie pobierano obrazów.
+- DermNet, Nowa Zelandia, [Terminology in dermatology](https://dermnetnz.org/topics/terminology), angielski, zasób edukacyjny do porównania pojęć, nie podstawy rozpoznawania przyczyn. Odsyłacz może zawierać zdjęcia kliniczne, które nie są częścią niniejszego ćwiczenia.
+- Медвуза, [Primary and secondary skin lesions](https://www.youtube.com/watch?v=ZuDNRjNl4cs), 10.10.2021, rosyjskojęzyczny publiczny materiał edukacyjny z promocją kursów. Wyłącznie przykład nazewnictwa w opisie filmu; nie jest źródłem wytycznych ani dowodem klinicznym. Zidentyfikowano autora, datę i publiczny opis z tematami; nie odtwarzano materiału, nie oceniano pełnej treści ani licencji. Nie kopiujemy zdjęć ani nagrań. Podstawą terminologii pozostaje słownik ILDS. Innych mediów bez sprawdzonej jakości nie dodano.
+
+**Zasada:** liczba etykiet różni się od liczby jednostek obserwacji. Współwystępowanie nie oznacza kolejności, a kolejność nie dowodzi przyczyny. Nie rekonstruujemy nieudokumentowanej historii zmian na podstawie pojedynczego opisu.
+
 ### 7.4. Minimalny zestaw danych o zmianie
 
 Każdą istotną zmianę należy opisać według następującego schematu:
