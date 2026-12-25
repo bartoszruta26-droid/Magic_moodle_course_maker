@@ -311,7 +311,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.7. Powszechne kapłaństwo wiernych
 - Plik: `05_07_powszechne_kaplanstwo_wiernych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_07_powszechne_kaplanstwo_wiernych.md)
 
 #### 5.8. Kapłaństwo służebne i hierarchiczne
 - Plik: `05_08_kaplanstwo_sluzebne_i_hierarchiczne.md`
