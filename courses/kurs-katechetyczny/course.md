@@ -5844,7 +5844,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.6. Chrzest 1213–1284
 - Plik: `108_06_chrzest_1213_1284.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](108_06_chrzest_1213_1284.md)
 
 #### 108.7. Bierzmowanie 1285–1321
 - Plik: `108_07_bierzmowanie_1285_1321.md`
