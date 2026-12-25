@@ -1027,3 +1027,116 @@ Najważniejsze jest połączenie trzech perspektyw:
 - **laboratoryjnej** – materiał, metoda, zakres referencyjny, jakość i interferencje.
 
 Prawidłowo wykonane oznaczenie nie gwarantuje prawidłowej interpretacji. Jakość diagnostyki zależy od całego procesu – od sformułowania pytania klinicznego, przez przygotowanie pacjenta i próbki, po krytyczną ocenę wyniku oraz bezpieczną komunikację z osobą odpowiedzialną za opiekę.
+
+
+## 28. 🧩 Pełny warsztat osi somatotropowej: chwilowy sygnał GH a odpowiedź IGF-1
+
+### Cele i organizacja
+
+W dotychczasowym rozdziale oś somatotropowa pojawia się w tabelach i krótkich pytaniach, ale nie ma odrębnego objaśnienia jej dynamiki ani pełnego przykładu z rozwiązaniem. Ten warsztat wypełnia tę lukę. Po 80 minutach uczestnik rozróżnia hormon uwalniany w sposób pulsacyjny od zależnego od niego wskaźnika o odmiennej dynamice. Umie wskazać, dlaczego identyczna pojedyncza obserwacja nie gwarantuje identycznego przebiegu, dlaczego identyczna suma bodźca nie musi oznaczać identycznej odpowiedzi w danym momencie i co może, a czego nie może wyjaśnić model papierowy. Zachowuje także informację o metodzie, jednostce, zakresie odniesienia i kontekście wyniku laboratoryjnego.
+
+Wykorzystujemy wyłącznie fikcyjne karty X i Y oraz punkty P. Nie opisują prawdziwych stężeń, nie odpowiadają godzinom, nie zawierają klinicznych progów. Nie wolno ich przeliczać na jednostki GH lub IGF-1. Nie wykonujemy badań krwi, prób dynamicznych, nie podajemy glukozy ani leków, nie zmieniamy sposobu żywienia lub snu uczestników i nie zbieramy danych zdrowotnych. Wyjaśnienie rozbieżności prawdziwego wyniku należy do odpowiednio wykwalifikowanego zespołu. Zaliczenie nie potwierdza kompetencji diagnostycznych ani do prowadzenia terapii.
+
+### 📚 Teoria: sygnał, odpowiedź i zależności osi
+
+Hormon wzrostu (GH, somatotropina) powstaje w przedniej części przysadki mózgowej. Jego wydzielanie podlega złożonej regulacji, m.in. sygnałom podwzgórza i sprzężeniom zwrotnym. W obwodowych tkankach, w tym w wątrobie, GH wpływa na powstawanie insulinopodobnego czynnika wzrostu 1 (IGF-1). Obie wielkości są powiązane, ale nie są tą samą substancją ani tym samym pomiarem. Przegląd dotyczący regulacji GH opublikowany przez Endocrine Society podkreśla pulsacyjny charakter jego stężenia oraz znaczenie sprzężeń zwrotnych [1]. Oznacza to, że pojedyncza obserwacja chwilowa nie opisuje automatycznie całego przebiegu wydzielania.
+
+IGF-1 odzwierciedla inny aspekt funkcjonowania osi i jest mniej podatny na krótkotrwałe skoki niż pojedynczy wynik GH. Nie jest jednak prostą średnią arytmetyczną GH ani bezpośrednią miarą całkowitej ilości wydzielonego hormonu wzrostu. Odpowiedź tkanek, wiązanie z białkami, uwarunkowania fizjologiczne i metody pomiarowe mają znaczenie dla interpretacji. Wytyczne Endocrine Society [2] oraz nowszy konsensus dotyczący akromegalii [3] przedstawiają różne role markerów i potrzebę zestawiania danych z kontekstem klinicznym. Sposób postępowania nie wynika z jednego skrótu „GH” w dokumentacji. Nie przytaczamy progów ani instrukcji prób, ponieważ warsztat nie służy rozpoznawaniu akromegalii lub niedoboru hormonu wzrostu.
+
+W wielu obszarach fizjologii ważne jest rozróżnienie sygnału i odpowiedzi. Sygnał może zmienić się szybko, podczas gdy odpowiedź zależna od poprzednich stanów zachowuje część informacji z wcześniejszych chwil. Wyobraźmy sobie kartkę na tablicy, na której w każdym umownym kroku zapisuje się nowy punkt Y. Wartość Y zależy od poprzedniego wpisu oraz bieżącego X. Nawet przy równych obecnych X dwa układy mogą zachować odmienną historię Y. Odwrotnie, równe Y nie pozwala zawsze ustalić, jaka sekwencja X je poprzedzała.
+
+Model jest dydaktyczny, nie jest przybliżonym klinicznym równaniem GH–IGF-1. W prawdziwych układach biologicznych regulacja obejmuje wiele zmiennych i nie wynika ze znanej z góry liniowej reguły. Również w modelu nie wolno utożsamiać sumy wartości obserwowanych stężeń z ilością wydzieloną: do oceny tej drugiej potrzebne byłyby dodatkowe informacje o procesie powstawania, dystrybucji i usuwania substancji. Uczymy się rozpoznawać ograniczenie obserwacji, a nie odtwarzać wydzielanie u osoby.
+
+### 🧮 Papierowy układ z pamięcią: definicja i warunki
+
+Niech X oznacza bieżącą liczbę punktów na karcie, a Y stan odrębnego rejestru. W każdym fikcyjnym kroku według definicji zadania zachowujemy połowę poprzedniego stanu Y i dodajemy połowę obecnego X. Zapisujemy:
+
+Y nowe = (Y poprzednie + X bieżące) / 2.
+
+Początek modelu: Y0 = 0 P. To umowne założenie o pustym rejestrze, nie wartość fizjologiczna i nie wartość prawdziwego markera w chwili początkowej. Każdy krok ma ten sam abstrakcyjny rozmiar. Nie wyznaczamy na jego podstawie odstępów oznaczeń laboratoryjnych. Uczestnik może wykonać wszystkie rachunki za pomocą papieru. Wartość Y po danym kroku zależy od wcześniejszych wpisów poprzez Y poprzednie; to nazywamy w tym warsztacie pamięcią modelu.
+
+Przykład: X wynosi kolejno 0, 8, 0, 0 P. Y1 = (0 + 0)/2 = 0. Y2 = (0 + 8)/2 = 4. Y3 = (4 + 0)/2 = 2. Y4 = (2 + 0)/2 = 1. Stan tego rejestru nadal jest dodatni mimo zerowej wartości X w ostatniej karcie. Nie jest to dowód, że w ostatniej chwili X był dodatni. Poprzedni bodziec wpływa na stan, ponieważ taką zależność ustanowiono w definicji modelu.
+
+Gdyby dla tego przykładu stan początkowy Y0 wynosił 4, wyniki wynosiłyby 2, 5, 2,5 i 1,25. Ten sam ciąg X i inne Y0 dają odmienne odpowiedzi. Nie możemy więc wyznaczyć Y, nie znając stanu początkowego i założeń modelu. Jest to ważna przestroga przy przenoszeniu wniosków z wykresu do opisu złożonych zjawisk: nawet idealna znajomość części informacji nie zastępuje brakujących warunków.
+
+### 🗺️ Diagram granic interpretacji
+
+~~~mermaid
+flowchart TD
+ A["Odczytaj, jaką wielkość podano"] --> B["Zachowaj metodę, czas i odniesienie"]
+ B --> C{"Czy mamy ciąg obserwacji w modelu?"}
+ C -->|Nie| D["Nie odtwarzaj niewidocznego przebiegu"]
+ C -->|Tak| E["Sprawdź stan początkowy i regułę"]
+ E --> F{"Czy wszystkie dane są znane?"}
+ F -->|Nie| D
+ F -->|Tak| G["Oblicz odpowiedź modelową"]
+ D --> H["Zapisz zakres niepewności"]
+ G --> H
+ H --> I["Nie wyciągaj indywidualnej diagnozy"]
+~~~
+
+Alternatywa tekstowa: najpierw identyfikuje się mierzoną wielkość i zachowuje metadane. Jeżeli nie ma pełnego ciągu, nie odtwarza się niewidocznej historii. W pełnym modelu sprawdza się stan początkowy, regułę i kompletność kart, a potem wykonuje obliczenia. Zarówno przy obliczalności, jak i braku informacji trzeba opisać granicę wniosku. Model nie jest algorytmem diagnozy.
+
+### ✍️ Przykład rozwiązany: trzy przebiegi tej samej sumy
+
+| Krok | X_A | Y_A | X_B | Y_B | X_C | Y_C |
+|---|---:|---:|---:|---:|---:|---:|
+| 0 | – | 0 | – | 0 | – | 0 |
+| 1 | 8 | 4 | 0 | 0 | 4 | 2 |
+| 2 | 0 | 2 | 0 | 0 | 4 | 3 |
+| 3 | 0 | 1 | 8 | 4 | 0 | 1,5 |
+| 4 | 0 | 0,5 | 0 | 2 | 0 | 0,75 |
+
+Krok 1. W każdym szeregu suma X wynosi 8 P, a średnia czterech X to 2 P. W ostatnim kroku X wynosi 0 we wszystkich trzech zestawach. Nie oznacza to identycznego przebiegu: bodziec A pojawił się wcześnie, B później, C został podzielony pomiędzy dwa kolejne kroki.
+
+Krok 2. Obliczamy Y zgodnie z regułą. Dla B pierwsze dwie karty nie zmieniają stanu początkowego, więc Y1 = 0 i Y2 = 0. W kroku trzecim Y3 = (0+8)/2 = 4, w czwartym Y4 = (4+0)/2 = 2. Dla A wcześniejszy szczyt stopniowo zmniejsza stan rejestru, stąd Y4 = 0,5. Dla C dwa następujące po sobie wpisy X = 4 dają Y1 = 2 i Y2 = 3. Późniejsze zera prowadzą do 1,5 i 0,75.
+
+Krok 3. Ostatnie Y to 0,5, 2 i 0,75 P. Mimo tej samej sumy X i tego samego X końcowego odpowiedzi są różne. Przyczyną różnicy jest kolejność wpisów zgodnie z ustanowioną w modelu regułą. Nie wyprowadzamy stąd czasu biologicznej odpowiedzi IGF-1. Z prawdziwej pojedynczej obserwacji nie możemy odtworzyć analogicznych czterech wpisów GH.
+
+Krok 4. Maksymalny Y w A i B wynosi 4 P, lecz występuje w innych krokach. W C maksimum wynosi 3 P. Taki sam maksymalny wynik w A i B nie mówi, kiedy wystąpił i jaka była późniejsza odpowiedź. Zapis „maksimum 4” wymaga więc podania zakresu obserwacji i czasu wystąpienia, aby był przydatny do porównania.
+
+Krok 5. Prowadzący ukrywa trzy pierwsze karty X w każdym szeregu, pozostawiając tylko ostatnią. Uczestnik nie może odtworzyć historii wyłącznie z ostatniego zera. Nawet dodatkowe Y4 nie pozwala w ogólności wyznaczyć wszystkich wcześniejszych wartości, ponieważ więcej niż jeden ciąg może wytworzyć ten sam wynik rejestru. W tym celu należałoby znać dodatkowe założenia albo dane. Nie zastępujemy ich domysłem.
+
+### 🧾 Praktyczny model dokumentowania
+
+Dwie fikcyjne notatki L1 i L2 zawierają liczbę 12. W L1 opisano pole X, metodę M1 i moment 3. W L2 opisano pole Y, metodę M2 i moment 3. Wspólny numer kroku i równa liczba nie czynią tych wyników oznaczeniem tej samej wielkości. Dodatkowo w L2 nie podano warunków i zakresu odniesienia. Uczestnik powinien zachować tę różnicę w rejestrze, zamiast wpisywać „dwa identyczne wyniki”. W prawdziwym raporcie GH i IGF-1 mają odrębne właściwości, metody i zakresy odniesienia. Badania porównujące metody IGF-1 wykazują ograniczenia zgodności klasyfikacji nawet przy odniesieniu do wspólnych danych normatywnych [4]. Nie stosujemy prostego przelicznika między metodami.
+
+Warto zapisać osobno tożsamość analitu, przypisaną jednostkę, moment obserwacji, metodę, aktualny zakres odniesienia i nieustalone elementy. W szczególności nie odnosimy wartości IGF-1 do zakresu z przypadkowej grupy wiekowej. Wpływ wieku i warunków klinicznych na interpretację stanowi część wskazań specjalistycznych [2–3]. Osoba ucząca się powinna przekazać rozbieżność do wyjaśnienia, nie polecać samodzielnej zmiany leczenia ani podejmowania próby diagnostycznej.
+
+### 🧑‍🏫 Zadania samodzielne
+
+1. Oblicz Y dla X = 2, 6, 0, 0 przy Y0 = 0. Podaj sumę X, maksymalne Y oraz ostatnie Y. Porównaj z ciągiem X_A. Czy te same sumy gwarantują takie samo maksimum i zakończenie?
+2. Oblicz Y dla X = 0, 4, 0 przy Y0 = 0 i przy Y0 = 8. Omów różnicę bez przypisywania stanowi początkowemu przyczyny klinicznej.
+3. W nowej tabeli X1 = 4 P, X2 = brak, X3 = 0 P, Y0 = 0. Czy można obliczyć Y3 zgodnie z regułą bez dodatkowych założeń? Napisz, które dane są znane, i pokaż, dlaczego wstawienie zera byłoby nieuprawnione.
+4. Fikcyjna notatka porównuje wynik X w chwili 1 z wynikiem Y w chwili 4 i nazywa ich równość „dowodem stabilności osi”. Oceń wniosek. Wymień informacje wymagające ustalenia w rzeczywistym raporcie i uzasadnij, dlaczego pojedynczy GH nie odpowiada automatycznie na pytanie o IGF-1.
+
+### ✅ Klucz odpowiedzi i ocena formacyjna
+
+1. Y1 = 1; Y2 = 3,5; Y3 = 1,75; Y4 = 0,875 P. Suma X wynosi 8 P. Maksymalne Y to 3,5 P, końcowe 0,875. Ciąg A ma tę samą sumę, ale maksimum 4 i koniec 0,5 P. Różnice wynikają z kolejności w modelu.
+2. Przy Y0 = 0 wartości Y wynoszą 0, 2 i 1. Przy Y0 = 8: 4, 4 i 2. Ciąg X jest identyczny. Nie wolno utożsamiać Y0 z rzeczywistym stanem zdrowia, ponieważ to zadeklarowany warunek papierowy.
+3. Y1 = 2 P. Y2 zależy od nieznanego X2, a Y3 od Y2. Bez brakującej karty nie wyznaczamy jednoznacznego Y3. Wstawienie zera tworzyłoby nową obserwację, której nie było; można ją rozpatrywać wyłącznie jako jawne hipotetyczne założenie, nie rezultat.
+4. Wyniki dotyczą innych wielkości, momentów i być może metod. Równość liczby nie dowodzi stabilności układu ani równości sygnału i odpowiedzi. Zachowujemy analit, jednostkę, moment, metodę, zakres odniesienia i kontekst. Pulsacyjna obserwacja GH nie jest bezpośrednim oznaczeniem IGF-1. Prawdziwy wynik wymaga oceny profesjonalnej.
+
+| Kryterium | Punkty |
+|---|---:|
+| Prawidłowe rachunki i interpretacja sumy oraz maksimum | 0–3 |
+| Znaczenie stanu początkowego | 0–3 |
+| Rozpoznanie brakujących danych i odmowa sztucznego uzupełnienia | 0–3 |
+| Granice modelu i dokumentacja różnych analitów | 0–3 |
+
+Trzy punkty oznaczają kompletną poprawną odpowiedź z uzasadnieniem; dwa – odpowiedź poprawną z drobnym brakiem; jeden – rozpoznanie zagadnienia bez pełnego rozwiązania; zero – brak poprawnego rozpoznania. Błąd krytyczny to zastosowanie modelu do decyzji o leczeniu lub wykonywaniu rzeczywistej próby na osobie. Wymaga powtórki zasad bezpieczeństwa niezależnie od punktów. Ocena jest formacyjna, nie zmienia konfiguracji Moodle.
+
+### 🌐 Źródła i materiały wielojęzyczne
+
+1. Endocrine Society, [Negative Feedback Loops and Hormonal Factors That Regulate GH Secretion](https://www.endocrine.org/journals/endocrinology/negative-feedback-loops-and-hormonal-factors-that-regulate-gh-secretion), przegląd naukowy, angielski, 2025. Kontekst pulsacyjności i sprzężeń zwrotnych.
+2. Katznelson L i wsp., [Acromegaly: An Endocrine Society Clinical Practice Guideline](https://academic.oup.com/jcem/article/99/11/3933/2836347), 2014, angielski, wytyczne historyczne czytane wraz z nowszym konsensusem.
+3. [Consensus on criteria for acromegaly diagnosis and remission](https://pubmed.ncbi.nlm.nih.gov/37923946/), międzynarodowy konsensus, 2024, angielski; znaczenie rodzaju oznaczenia i kontekstu klinicznego.
+4. [Classification of Patients With GH Disorders May Vary According to the IGF-I Assay](https://academic.oup.com/jcem/article/102/8/2844/3819477), 2017, angielski, badanie porównawcze metod.
+5. Ministerialny portal [Choroby Rzadkie – Akromegalia](https://chorobyrzadkie.gov.pl/pl/choroby-rzadkie/963), Polska, polski interfejs i angielski opis Orphanet; źródło nazewnictwa, nie rozszerzona wytyczna.
+6. The Pituitary Foundation, [Online event: Acromegaly with Dr Rob Murray](https://www.youtube.com/watch?v=-dT0sChsdcI), Wielka Brytania, angielski, nagranie edukacyjne z 19.11.2024. Uczestnik identyfikuje temat, autora i adresata materiału; nie przekształca wykładu w instrukcję leczenia.
+
+Źródła i opisy odnośników sprawdzono w dostępnych wynikach 25.12.2026. Nie odtworzono filmu ani nie kopiowano treści. Źródła [1–4] wspierają kontekst naukowy, [5–6] edukację terminologiczną. Brak w tym przebiegu zweryfikowanych bezpośrednio związanych materiałów czeskich, słowackich, rosyjskojęzycznych, chińskich, afrykańskich i z Oceanii; nie zastępowano ich przypadkowymi adresami.
+
+### 📌 Słownik
+
+Pulsacyjność: zmienność sygnału obejmująca okresowe wzrosty i spadki. Stan początkowy: warunek określający punkt startowy modelu. Pamięć modelu: zależność bieżącej wartości od wcześniejszego stanu. Maksimum obserwowane: największa wartość w dostępnych kartach, niekoniecznie prawdziwy szczyt poza obserwacją. Metoda oznaczenia: sposób uzyskania wyniku dla danego analitu. Zakres odniesienia: poziom porównania wymagający określonej populacji i metodologii. Najważniejsza zasada: wyjaśniaj, co wynik rzeczywiście przedstawia, a nie uzupełniaj nieznaną historię ani nie przypisuj rozpoznania człowiekowi.
