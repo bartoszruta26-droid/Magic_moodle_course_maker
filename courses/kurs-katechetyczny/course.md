@@ -534,8 +534,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `09_00_prawa_osobowe_i_odpowiedzialnosc_moralna.md`
 
 #### 9.1. Pojęcie osoby w personalizmie chrześcijańskim
-- Plik: `09_01_pojecie_osoby_w_personalizmie_chrzescijanskim.md`
-- Status: do opracowania
+- Plik: [09_01_pojecie_osoby_w_personalizmie_chrzescijanskim.md](09_01_pojecie_osoby_w_personalizmie_chrzescijanskim.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 9.2. Podmiotowość i zdolność do podejmowania decyzji
 - Plik: `09_02_podmiotowosc_i_zdolnosc_do_podejmowania_decyzji.md`
