@@ -5681,6 +5681,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ### Rozdział 106. Ocena postępów uczestnika
 - Plik: `106_00_ocena_postepow_uczestnika.md`
+- Status: opracowanie praktyczne (1696 słów, 4 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](106_00_ocena_postepow_uczestnika.md)
 
 #### 106.1. Diagnoza początkowa
 - Plik: `106_01_diagnoza_poczatkowa.md`
