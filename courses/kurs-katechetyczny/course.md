@@ -2474,7 +2474,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 42.7. Odnowienie przyrzeczeń chrzcielnych
 - Plik: `42_07_odnowienie_przyrzeczen_chrzcielnych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](42_07_odnowienie_przyrzeczen_chrzcielnych.md)
 
 #### 42.8. Modlitwa nad kandydatami
 - Plik: `42_08_modlitwa_nad_kandydatami.md`
