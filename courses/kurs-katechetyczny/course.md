@@ -3344,7 +3344,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.9. Kary kanoniczne i ich znaczenie
 - Plik: `58_09_kary_kanoniczne_i_ich_znaczenie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (591 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_09_kary_kanoniczne_i_ich_znaczenie.md)
 
 #### 58.10. Odpusty
 - Plik: `58_10_odpusty.md`
