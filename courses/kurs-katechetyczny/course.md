@@ -4868,7 +4868,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 83.9. Wzajemne wsparcie
 - Plik: `83_09_wzajemne_wsparcie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](83_09_wzajemne_wsparcie.md)
 
 #### 83.10. Rozpoznawanie zachowań przemocowych
 - Plik: `83_10_rozpoznawanie_zachowan_przemocowych.md`
