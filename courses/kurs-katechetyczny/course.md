@@ -5117,7 +5117,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.6. Małżeństwa mieszane
 - Plik: `90_06_malzenstwa_mieszane.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_06_malzenstwa_mieszane.md)
 
 #### 90.7. Różnica religii
 - Plik: `90_07_roznica_religii.md`
