@@ -5801,7 +5801,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.4. Życie w Chrystusie
 - Plik: `108_04_zycie_w_chrystusie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (561 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](108_04_zycie_w_chrystusie.md)
 
 #### 108.5. Modlitwa chrześcijańska
 - Plik: `108_05_modlitwa_chrzescijanska.md`
