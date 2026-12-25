@@ -1,0 +1,71 @@
+::PULM_5_3_01_zakres::Co oznacza pole poza zakresem raportu? {
+=Raport go nie obejmuje#Nie wiadomo, jaki byłby wynik tego pola
+~Pole ujemne#Brak zakresu nie oznacza wyniku ujemnego
+~Pole dodatnie#Nie ma podstaw do takiego wniosku
+}
+
+::PULM_5_3_02_nieoznaczalne::Czy nieoznaczalne pole jest ujemne? {
+=Nie, nie ma rozstrzygniętego wyniku#Zachowujemy odrębny status
+~Tak, zawsze#Nieoznaczalność nie jest wynikiem ujemnym
+~Tak, jeśli raport jest końcowy#Status dokumentu nie zmienia statusu pola
+}
+
+::PULM_5_3_03_suma::R ma 5 pól, S 4, wspólne 3. Ile odrębnych pól obejmują? {
+=6#Dodajemy 5 i 4 i odejmujemy 3
+~9#Trzy pola policzono dwukrotnie
+~3#To liczba pól wspólnych
+}
+
+::PULM_5_3_04_rozstrzygniete::Raport ma pięć pól, jedno nieoznaczalne. Ile rozstrzygniętych? {
+=4#Odejmujemy jedno nieoznaczalne
+~5#Nie wszystkie pola rozstrzygnięto
+~1#To liczba nieoznaczalnych
+}
+
+::PULM_5_3_05_kopia::Czy kopia pola jest nową niezależną obserwacją? {
+=Nie#Ma ten sam materiał informacyjny
+~Tak, jeśli później ją wydano#Czas kopii nie oznacza nowej obserwacji
+~Tak, jeśli zapisano ją na innym formularzu#Inny formularz nie dowodzi niezależności
+}
+
+::PULM_5_3_06_odsetki::Dwa dodatnie pola z czterech rozstrzygniętych. Jaki udział? {
+=50 procent#Dzielimy dwa przez cztery
+~25 procent#To udział jednego z czterech
+~75 procent#To udział trzech z czterech
+}
+
+::PULM_5_3_07_identycznosc::Czy taki sam odsetek dodatnich pól dowodzi identyczności kart? {
+=Nie#Karty mogą mieć inne zakresy i identyfikatory
+~Tak, zawsze#Suma nie zachowuje tożsamości pól
+~Tak, gdy liczebność jest taka sama#Liczebność nie dowodzi zgodności pól
+}
+
+::PULM_5_3_08_pokrycie::Raport obejmuje 12 z 20 potencjalnych pól. Jakie pokrycie zakresu? {
+=60 procent#Dzielimy dwanaście przez dwadzieścia
+~75 procent#To inny wskaźnik w przykładzie
+~33 procent#To inny mianownik
+}
+
+::PULM_5_3_09_dodatnie::Trzy dodatnie, sześć ujemnych, trzy nieoznaczalne. Jaki udział dodatni wśród rozstrzygniętych? {
+=Trzy z dziewięciu#Nieoznaczalne nie są rozstrzygnięte
+~Trzy z dwunastu#To udział w całym zakresie raportu
+~Trzy z sześciu#Pominięto dodatnie w mianowniku
+}
+
+::PULM_5_3_10_zmiana::Pole było nieoznaczalne, później rozstrzygnięte dodatnie. Co wiadomo? {
+=Zmienił się status zapisu#Nie wiemy, z jakiego powodu
+~Potwierdzono nową chorobę#Model nie pozwala diagnozować
+~Pierwszy raport był ujemny#Nieoznaczalny nie jest ujemny
+}
+
+::PULM_5_3_11_identyfikator::Notatka wtórna ma inny identyfikator niż oryginał. Co zrobić? {
+=Zgłosić rozbieżność do właściwej weryfikacji#Nie przypisujemy wyniku przez domysł
+~Wybrać podobnie brzmiący identyfikator#Nie jest potwierdzony
+~Przepisać wtórny raport jako oryginał#Utracono by pochodzenie informacji
+}
+
+::PULM_5_3_12_pilnosc::Fikcyjne ciężkie nagłe zaburzenia oddychania i świadomości. Co ma pierwszeństwo? {
+=Właściwa pomoc ratunkowa#Nie trzeba czekać na raport
+~Uzupełnienie pól#Nie ma pierwszeństwa w zagrożeniu
+~Samodzielna zmiana leczenia#Nie należy do zadania
+}
