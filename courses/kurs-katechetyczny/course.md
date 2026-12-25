@@ -3084,7 +3084,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.7. Przebaczenie i przywrócenie wspólnoty
 - Plik: `52_07_przebaczenie_i_przywrocenie_wspolnoty.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_07_przebaczenie_i_przywrocenie_wspolnoty.md)
 
 #### 52.8. Ustanowienie posługi pojednania
 - Plik: `52_08_ustanowienie_poslugi_pojednania.md`
