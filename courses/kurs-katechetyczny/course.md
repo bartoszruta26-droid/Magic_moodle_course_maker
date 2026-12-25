@@ -3139,7 +3139,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 53.1. Definicja grzechu w Katechizmie
 - Plik: `53_01_definicja_grzechu_w_katechizmie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](53_01_definicja_grzechu_w_katechizmie.md)
 
 #### 53.2. Grzech osobisty i społeczny
 - Plik: `53_02_grzech_osobisty_i_spoleczny.md`
