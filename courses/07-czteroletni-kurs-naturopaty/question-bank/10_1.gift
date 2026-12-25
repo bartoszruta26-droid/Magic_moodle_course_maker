@@ -1,0 +1,71 @@
+::NATU_10_01_01::Odstęp planowany dla czterech pozycji na sekundę wynosi? {
+=0,25 s#Odwrotność częstotliwości planu.
+~4 s#To liczba pozycji na sekundę, nie odstęp.
+~2 s#To długość okna w modelu.
+}
+
+::NATU_10_01_02::W oknie od 0 do 2 s bez prawego końca przy czterech pozycjach na sekundę plan obejmuje? {
+=8 pozycji#Dwa razy cztery.
+~9 pozycji#Prawy koniec nie należy do okna.
+~6 pozycji#To liczba zachowanych wartości X v1.
+}
+
+::NATU_10_01_03::Odległość między pierwszą i ostatnią planowaną pozycją X wynosi? {
+=1,75 s#Ostatnia chwila ma indeks 7.
+~2 s#To długość okna.
+~0,25 s#To pojedynczy odstęp.
+}
+
+::NATU_10_01_04::Symbol B oznacza? {
+=brak zachowanej wartości#Nie znamy wartości w tej pozycji.
+~obserwację równą zero#Zero jest odrębną liczbą.
+~dowód przerwania funkcji biologicznej#Model nie ma takiego znaczenia.
+}
+
+::NATU_10_01_05::Pokrycie X v1 wynosi? {
+=6 z 8, czyli 75 procent#Dwie pozycje są niedostępne.
+~5 z 8#Zero także jest obserwacją.
+~8 z 8#Plan nie jest tym samym co zapis.
+}
+
+::NATU_10_01_06::Średnia zachowanych X v1 wynosi? {
+=4 U#Suma 24 dzielona przez 6.
+~3 U#To wynik po zastąpieniu luk zerami.
+~8 U#To pojedyncza największa wartość.
+}
+
+::NATU_10_01_07::Pozycja 3 X jest? {
+=zachowanym zerem#Wiersz zawiera liczbę.
+~brakiem B#Oznaczenia różnią się znaczeniem.
+~przesuniętym indeksem 2#Nie zmieniamy oryginalnej osi.
+}
+
+::NATU_10_01_08::Które chwile tworzą zachowane pary X i Y w v1? {
+=0 s, 1 s i 1,5 s#W 0,5 s brakuje X.
+~0 s, 0,25 s i 0,75 s#Indeksy nie mają wspólnych czasów.
+~wszystkie osiem chwil X#Y ma cztery planowane chwile.
+}
+
+::NATU_10_01_09::Średnia różnica X minus Y dla zachowanych par v1 wynosi? {
+=2 U#Różnice 1, 2 i 3 dają średnią 2.
+~3 U#To największa różnica w tym zestawie.
+~0 U#Wartości w parach nie są identyczne.
+}
+
+::NATU_10_01_10::Wersja v2 zmienia? {
+=tylko opis jednostki#Wartości i czasy pozostają bez zmian.
+~czas uzyskania każdej próbki#Brak takiej informacji.
+~liczbę niezależnych zapisów#To ten sam identyfikator L.
+}
+
+::NATU_10_01_11::Pokrycie X v3 wynosi? {
+=7 z 8, czyli 87,5 procent#Odzyskano jedną z dwóch luk.
+~8 z 8#Indeks 2 nadal pozostaje nieznany.
+~6 z 8#To pokrycie v1.
+}
+
+::NATU_10_01_12::Z usunięcia pustych wierszy można wnioskować? {
+=o zmianie eksportu, ale nie o poprawie zdrowia#Wersja zapisu nie jest wynikiem klinicznym.
+~o poprawie rytmu biologicznego#Brak podstaw do takiego wniosku.
+~o przyczynie wszystkich luk#Przyczyny nie podano w scenariuszu.
+}
