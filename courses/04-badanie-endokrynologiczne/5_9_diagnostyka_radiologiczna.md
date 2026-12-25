@@ -1002,6 +1002,159 @@ Poniższe źródła stanowią podstawę do dalszej nauki. Artykuły przeglądowe
 - Kryteria VFA, oceny wieku kostnego i doboru obrazowania należy stosować w populacji, dla której zostały opracowane.
 - W przypadku rozbieżności między obrazem a stanem klinicznym należy ponownie ocenić jakość badania i rozważyć konsultację radiologiczną lub metodę uzupełniającą.
 
+
+
+## 23. 📐 Pracownia geometrii radiogramu: rozmiar projekcji i rozmiar struktury nie są tą samą wielkością
+
+**Czas pracy: 50–70 minut.** Uzupełnienie punktów 2.3 o projekcjach oraz 11.5 o czynnikach technicznych i artefaktach. W endokrynologii obrazy radiograficzne mogą dostarczać informacji o cechach kostnych i następstwach chorób metabolicznych. W tej lekcji uczymy się jednak wyłącznie czytać warunki porównania fikcyjnych wymiarów projekcyjnych. Nie wykonujemy badań, nie korzystamy z promieniowania jonizującego, aparatury diagnostycznej, obrazów pacjentów ani parametrów ekspozycji. Wszystkie liczby odnoszą się do geometrycznych plansz na papierze. Nie są wielkościami radiologicznymi pacjenta, wartościami referencyjnymi ani progami rozpoznania. Do ćwiczenia wystarczą ołówek, linijka, kartka i prosty kalkulator.
+
+### 23.1. 🎯 Cel dydaktyczny
+
+Po wykonaniu pracowni uczestnik potrafi:
+
+- wyjaśnić różnicę między rzeczywistą długością przedmiotu w modelu, długością jego projekcji na płaszczyźnie obrazu oraz rozmiarem wyświetlanym na ekranie;
+- obliczyć współczynnik powiększenia geometrycznego z podobnych trójkątów na gotowej papierowej planszy;
+- wykazać na fikcyjnych przykładach, że niezmienny obiekt może mieć różny rozmiar rzutu, a dwa różne obiekty mogą mieć identyczny rzut;
+- odróżnić odstęp pikseli detektora od odstępu pikseli skorygowanego względem przyjętej płaszczyzny lub wzorca;
+- rozpoznać, kiedy zastosowanie skali powiązanej z inną płaszczyzną może prowadzić do błędnego oszacowania wymiaru;
+- sporządzić krótką notatkę o ograniczeniach porównania dwóch obrazów, bez przypisywania różnicy automatycznemu wzrostowi, złamaniu lub innej zmianie biologicznej.
+
+### 23.2. 📚 Fundament teoretyczny: przeniesienie obiektu przestrzennego na płaszczyznę
+
+Radiogram konwencjonalny powstaje w procesie obrazowania projekcyjnego. Trójwymiarowa struktura zostaje opisana przy użyciu dwuwymiarowej reprezentacji. W uproszczonej geometrii rozbieżne linie wychodzą z jednego punktu i przecinają płaszczyznę rejestracji obrazu. Wielkość rzutu może zależeć od odległości obiektu od tego punktu, odległości płaszczyzny rejestracji od punktu, ułożenia obiektu i innych właściwości geometrycznych. Podręcznik IAEA [1] opisuje zarówno powiększenie, jak i zniekształcenia wynikające z rzutowania. Na potrzeby tej pracowni analizujemy tylko kilka prostych sytuacji, a nie działanie aparatu rentgenowskiego.
+
+Żeby zrozumieć problem, wystarczy narysować podobne trójkąty. Jeżeli odcinek o określonej długości znajduje się blisko wierzchołka trójkąta, linie przechodzące przez jego końce po przedłużeniu do dalszej płaszczyzny rozsuną się bardziej. Dłuższy rzut nie wynika wtedy ze zmiany samego odcinka. Wyjaśnia to, dlaczego bez sprawdzenia porównywalności projekcji nie należy utożsamiać większego wymiaru widocznego na radiogramie ze zmianą rozmiaru rzeczywistej struktury.
+
+Rozróżniamy trzy długości:
+
+| Nazwa wielkości | Co mierzy w modelu? | Czego nie rozstrzyga? |
+| --- | --- | --- |
+| Długość przedmiotu L | Długość przyjętej figury przestrzennej w modelu geometrycznym | Nie mówi, jak będzie wyglądał jej rzut. |
+| Długość rzutu R | Odległość przeciwległych krańców rzutu w płaszczyźnie obrazu | Nie musi być równa L. |
+| Długość prezentacji | Rozmiar graficzny, na przykład na kartce lub monitorze | Może zależeć od skalowania wyświetlania. |
+| Odstęp pikseli | Fizyczna odległość między środkami kolejnych elementów określona dla konkretnej płaszczyzny i danych | Samo istnienie liczby nie dowodzi właściwego odniesienia do dowolnej struktury. |
+
+W analizie kości, np. przy porównywaniu wymiarów widocznych na zdjęciach, ważna jest znajomość ograniczeń orientacji obrazu i kalibracji. Dwie wartości zapisane w milimetrach mogą mieć różne odniesienie fizyczne: jedna może reprezentować wymiar w płaszczyźnie detektora, druga wymiar skorygowany dla określonej płaszczyzny obiektu. Nie jest to różnica jednostek, lecz różnica definicji wielkości. W rzeczywistej diagnostyce pomiary i ich interpretację wykonuje uprawniony personel na właściwych danych i przy sprawdzonej kalibracji.
+
+Standard DICOM [2] rozróżnia między innymi atrybut Pixel Spacing (0028,0030) i Imager Pixel Spacing (0018,1164). Pierwszy dotyczy odstępu odpowiadającego określonej reprezentacji fizycznej obrazu pacjenta, a drugi odstępu w płaszczyźnie rejestratora. Różnica pomiędzy nimi może odpowiadać korekcji efektu geometrycznego bądź kalibracji z użyciem wzorca. Znaczenie dokładnego pola zależy od kontekstu obiektu DICOM i dodatkowej informacji o kalibracji. Jeżeli informacji nie ma, nie należy zgadywać, jaka korekcja została wykonana.
+
+Nawet jeżeli obraz został skalibrowany względem konkretnego obiektu odniesienia, nie wynika automatycznie, że wszystkie struktury przestrzenne znajdują się w płaszczyźnie tego obiektu. Standard DICOM [2] wskazuje, że określone metody kalibracji odwzorowują obszary o odpowiadającej głębokości i lokalizacji geometrycznej. Badania nad kalibracją radiogramów [3,4] opisują konsekwencje niezgodności wzorca i właściwej płaszczyzny. Pracownia nie przedstawia sposobów umieszczania znaczników w badaniu człowieka. Uczy rozpoznawać, dlaczego fakt widoczności wzorca nie wystarcza do zapewnienia poprawności każdego pomiaru.
+
+### 23.3. 🔬 Pracownia na papierze: podobieństwo trójkątów
+
+Na kartce narysuj punkt S oraz trzy równoległe pionowe linie. Pierwszą umieść w odległości 4 cm od punktu, drugą 5 cm, trzecią 10 cm w prawo. Wszystkie długości odnoszą się wyłącznie do kartki. Użyj dwóch figur reprezentujących odcinki modelowe: odcinka o długości 2 cm na linii odległej o 5 cm od S oraz drugiego identycznego odcinka na linii odległej o 4 cm. Dla obu ustaw środek na tej samej poziomej osi względem punktu S.
+
+Przedłuż ołówkiem linie łączące punkt S z oboma końcami pierwszego odcinka aż do trzeciej pionowej linii. Zaznacz miejsca przecięcia. Analogicznie zrób dla drugiego odcinka. Zauważ, że uzyskasz dwa różne rozstawy punktów, mimo że oba odcinki wyjściowe mają długość 2 cm.
+
+Dla tego uproszczonego układu stosunek długości rzutu do długości odcinka odpowiada stosunkowi odległości płaszczyzny rzutu od punktu S do odległości odcinka od punktu S:
+
+**M = d_obrazu / d_obiektu**, a **R = L × M**.
+
+W tym wzorze obiekt jest równoległy do płaszczyzny rzutu, a d_obrazu i d_obiektu są odległościami w układzie narysowanym na kartce. Wzór nie jest instrukcją kalibrowania urządzenia, ustawiania pacjenta, wybierania parametrów aparatury ani określania ekspozycji. Jego zastosowanie ograniczamy do podobnych trójkątów, których wszystkie założenia kontrolujemy.
+
+Pierwszy odcinek ma M = 10/5 = 2. Jego rzut ma długość 2 × 2 = 4 cm. Drugi ma M = 10/4 = 2,5, więc rzut wynosi 5 cm. Różnica rzutów to 1 cm. Nie istnieje różnica rzeczywistych długości odcinków. To wyłącznie powiększenie geometryczne.
+
+Możliwe jest również zjawisko odwrotne: dwa różne odcinki mogą mieć ten sam rzut. Odcinek 2 cm z M = 2 daje rzut 4 cm. Odcinek 1,6 cm z M = 2,5 również daje 4 cm. Jeśli widzimy jedynie rzut, nie możemy ustalić oryginalnego wymiaru bez informacji o geometrii. Nawet przy znajomości powiększenia płaskiego modelu odcinek ustawiony skośnie względem płaszczyzny stanowi inne zagadnienie: skrócenie projekcyjne może zmienić widoczny wymiar. Nie próbujemy odtwarzać kąta z pojedynczego pomiaru.
+
+### 23.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący przekazuje sześć kart zawierających wyłącznie liczby szkoleniowe. Wszystkie odległości wyrażono w jednostkach geometrycznych JG, które nie odpowiadają odległościom stosowanym w radiologii. Płaszczyzna rejestracji znajduje się w odległości 100 JG od umownego punktu S. Założono płaskie odcinki równoległe do płaszczyzny rejestracji.
+
+| Karta | L – długość przedmiotu JG | Odległość przedmiotu od S JG | M | R – długość rzutu JG |
+| --- | ---: | ---: | ---: | ---: |
+| A | 20 | 80 | 1,25 | 25 |
+| B | 20 | 50 | 2 | 40 |
+| C | 32 | 80 | 1,25 | 40 |
+| D | 24 | 80 | 1,25 | 30 |
+| E | nie podano | nie podano | nie ustalono | 40 |
+| F | 12 | 40 | 2,5 | 30 |
+
+Dla A M = 100/80 = 1,25, a R = 20 × 1,25 = 25 JG. Dla B M = 100/50 = 2 i R = 40 JG. Obie figury mają wyjściową długość 20 JG. Różnica rzutu wynosi 15 JG, czyli w stosunku do A rzut zwiększył się o 60%. Wymiary figur nie zmieniły się wcale. Obliczenie procentowej różnicy projekcji jest poprawne, ale nie opisuje wzrostu przedmiotu.
+
+B i C mają oba rzut równy 40 JG. Przy znanej geometrii potrafimy wykazać, że figury mają odmienne długości 20 i 32 JG. Jeśli dostępne byłyby wyłącznie karty z rzutami 40 JG, nie można byłoby policzyć ich rzeczywistych długości. Karta E celowo pozostawia obie kluczowe informacje niewiadome. Nie wolno przypisać jej wartości L z B lub C tylko dlatego, że rzut ma tę samą długość.
+
+D i F pokazują kolejną parę: rzut 30 JG odpowiada obiektom 24 i 12 JG. Nie oznacza to, że jedna liczba jest błędna. Odmienna geometria pozwala uzyskać identyczną liczbę odczytaną w płaszczyźnie rzutu. Wspólny jednostkowy zapis JG nie jest dowodem wspólnego odniesienia geometrycznego.
+
+```mermaid
+flowchart TD
+A["Dwie karty obrazu projekcyjnego"] --> B["Sprawdź projekcję i pochodzenie"]
+B --> C["Rozpoznaj jednostkę: piksele, detektor czy obiekt"]
+C --> D{"Czy znana jest kalibracja dla właściwej płaszczyzny?"}
+D -->|Nie| E["Zapisz zakres niepewności bez zgadywania"]
+D -->|Tak| F["W modelu sprawdź stosunek obrazu do obiektu"]
+F --> G{"Czy płaszczyzny i warunki są porównywalne?"}
+G -->|Nie| E
+G -->|Tak| H["Opisz różnicę w modelu"]
+E --> I["Nie formułuj rozpoznania z rozmiaru projekcji"]
+H --> I
+```
+
+**Tekst alternatywny:** przy dwóch raportach projekcyjnych najpierw sprawdza się, skąd pochodzą, w jakiej projekcji je przedstawiono i czy wartość oznacza liczbę pikseli, wymiar w płaszczyźnie detektora czy skorygowany wymiar obiektu. Jeżeli nie znamy kalibracji dla właściwego położenia struktury, zapisujemy tę niepewność. Jeżeli modelowa płaszczyzna jest znana i porównywalna, można obliczyć różnicę w modelu geometrycznym. Żaden wynik z tego diagramu nie jest podstawą rozpoznania choroby.
+
+### 23.5. 🧩 Scenariusze odczytu metadanych i skali
+
+**Scenariusz A: skala detektora i skala obiektu.** Na fikcyjnej karcie zapisano, że między dwiema zaznaczonymi pozycjami w obrazie jest 50 odstępów pikseli. W modelu odstęp w płaszczyźnie rejestracji wynosi 0,4 JG na piksel, natomiast odstęp przypisany skorygowanemu obrazowi obiektu w założonej płaszczyźnie wynosi 0,2 JG na piksel. Pierwsza interpretacja daje 50 × 0,4 = 20 JG w płaszczyźnie rejestracji. Druga daje 50 × 0,2 = 10 JG w przypisanej płaszczyźnie obiektu. To nie są dwa różne pomiary tego samego wymiaru pojęciowego. Liczby odnoszą się do odrębnych skal. Jeżeli w dokumentacji widnieje 20 JG, ale nie wiadomo, której z nich użyto, nie zastępujemy jej samodzielnie liczbą 10 JG.
+
+**Scenariusz B: odniesienie w innej płaszczyźnie.** W papierowym modelu przedmiot P ma długość 20 JG, a wzorzec K długość 10 JG. P znajduje się w płaszczyźnie o współczynniku M = 2, natomiast K w płaszczyźnie o M = 1,25. Rzut P wynosi 40 JG, rzut K wynosi 12,5 JG. Jeśli kursant przyjmie, że współczynnik K = 1,25 obowiązuje także P, obliczy dla P długość 40/1,25 = 32 JG. Faktyczna modelowa długość wynosiła 20 JG. Różnica wynika wyłącznie z zastosowania skali wzorca w niewłaściwej płaszczyźnie. Prawdziwy obraz kliniczny może być jeszcze bardziej złożony; nie poprawiamy go tym szkoleniowym rachunkiem.
+
+**Scenariusz C: powiększenie prezentacji.** Przed uczestnikiem leżą wydruki tej samej papierowej mapy, jeden w rozmiarze pierwotnym, drugi powiększony dwukrotnie przez kopiarkę. Na drugim wydruku wszystkie kreski są dwukrotnie dłuższe. To zmiana prezentacji, a nie nowa akwizycja ani zmiana geometrii pierwotnego modelu. Odmienna wielkość wydruku nie dostarcza nowej obserwacji biologicznej. W dokumentacji cyfrowej analogicznie należy rozróżnić skalę wyświetlania i fizyczne odniesienie danych źródłowych.
+
+**Scenariusz D: zmiana kąta.** Dwie karty dotyczą tej samej figury i tej samej odległości od punktu S, lecz druga przedstawia figurę ustawioną skośnie. Współczynnik powiększenia dla płaskiego, równoległego do detektora odcinka nie opisuje pełnego przypadku figury obróconej. Różnicę długości rzutu odnotowujemy wraz ze zmianą ułożenia. Nie przypisujemy jej rzeczywistej deformacji.
+
+W ogólnej interpretacji radiologicznej dotyczącej zmian kostnych cechy projekcyjne, jakość obrazu, kompletność zakresu i wiarygodność pomiaru pozostają ważnym kontekstem. Standard ACR–AAPM–SIIM–SPR [5] przedstawia kwestie jakości cyfrowej radiografii, danych i kwalifikacji zawodowych. Nie podejmujemy decyzji o powtarzaniu obrazu jedynie dlatego, że w modelu nie znamy właściwej skali. Uzasadnienie dalszej diagnostyki z uwzględnieniem korzyści i ryzyka należy do zespołu medycznego.
+
+### 23.6. ✍️ Praca własna
+
+Rozwiązuj wyłącznie na kartach z jednostkami JG, nie na rzeczywistych radiogramach.
+
+1. W modelu płaszczyzna rzutu znajduje się w odległości 100 JG od S. Odcinek o rzeczywistej długości 15 JG umieszczono kolejno w odległości 75 i 50 JG od S. Oblicz M i R dla obu położeń. Czy odmienność rzutów oznacza zmianę długości odcinka?
+2. Karta K podaje rzut 30 JG i M = 1,5, karta L podaje ten sam rzut i M = 2. Wyznacz długości modelowych obiektów. Uzasadnij, dlaczego identyczna długość rzutu nie wystarcza do opisania identycznego obiektu.
+3. Dwa znaczniki odniesienia mają w modelu rzeczywiste długości 10 JG. Jeden daje rzut 15 JG, drugi 20 JG. Obiekt właściwy ma rzut 30 JG. Jeżeli nie wiesz, w której z dwóch płaszczyzn znajduje się obiekt, jakie dwie długości można otrzymać przy użyciu tych skal? Którą można uznać za pewną?
+4. Otrzymano 60 odstępów pikseli z informacją „0,5 JG na piksel w detektorze”. Nie podano kalibracji w płaszczyźnie obiektu. Oblicz wymiar w detektorze i wyjaśnij, dlaczego nie można uznać go automatycznie za wymiar obiektu.
+5. Popraw notatkę: „Rzut pierwszej figury wynosił 25 JG, drugiej 40 JG, co dowodzi zwiększenia struktury o 60%”. W dokumentach wiadomo tylko, że figury zobrazowano w dwóch konfiguracjach, których geometrii nie ustalono. Przedstaw różnicę liczbową i ograniczenia, nie rozpoznając zmiany strukturalnej ani choroby.
+
+### 23.7. ✅ Odpowiedzi i uzasadnienia
+
+1. M1 = 100/75 = 4/3, a R1 = 15 × 4/3 = 20 JG. M2 = 100/50 = 2, a R2 = 15 × 2 = 30 JG. Odmienna długość rzutu wynika z modelowej zmiany geometrii przy stałej długości odcinka.
+2. K: L = 30/1,5 = 20 JG. L: L = 30/2 = 15 JG. Obiekty mają różne rozmiary, pomimo identycznego rzutu, ponieważ odpowiadają im odmienne współczynniki powiększenia.
+3. Pierwszy wzorzec ma M = 15/10 = 1,5, drugi M = 20/10 = 2. Dla rzutu 30 JG modelowo otrzymalibyśmy 20 albo 15 JG. Żadna wartość nie jest pewna bez potwierdzenia, że obiekt znajduje się w odpowiadającej płaszczyźnie wzorca.
+4. Odległość w płaszczyźnie detektora wynosi 60 × 0,5 = 30 JG. Nie podano odniesienia dla płaszczyzny obiektu, dlatego rzeczywista długość w modelu nie jest ustalona.
+5. Przykład: „Długości rzutów wynoszą 25 i 40 JG. Różnica wynosi 15 JG, czyli 60% względem pierwszego rzutu. Nie ustalono porównywalności geometrii, ułożenia i kalibracji. Różnica nie dowodzi zmiany rzeczywistej długości struktury”.
+
+**Rubryka formacyjna (10 punktów):** zadanie 1 – 2 pkt za współczynniki, rzuty i uzasadnienie; zadanie 2 – 2 pkt za oba rozmiary i wniosek; zadanie 3 – 2 pkt za dwa rachunki i niepewność płaszczyzny; zadanie 4 – 2 pkt za poprawny odczyt wielkości i odróżnienie skali; zadanie 5 – 2 pkt za neutralny zapis i ograniczenie biologicznego wniosku. Jeżeli kursant utożsamia rozmiar rzutu z rozmiarem obiektu, wraca do części 23.3. Jeśli wybiera dowolny współczynnik wzorca, ponownie rozwiązuje scenariusz B.
+
+### 23.8. 📌 Słownik
+
+- **Projekcja:** przedstawienie obiektu przestrzennego w określonej płaszczyźnie.
+- **Powiększenie geometryczne:** stosunek wielkości rzutu do wielkości obiektu w określonym modelu geometrycznym.
+- **Płaszczyzna detektora:** płaszczyzna, w której rejestrowany jest obraz; w pracowni zastąpiona umowną linią na papierze.
+- **Pixel Spacing / Imager Pixel Spacing:** atrybuty DICOM dotyczące fizycznej skali pikseli, o których znaczeniu trzeba wnioskować z kontekstu i danych o kalibracji.
+- **Wzorzec kalibracyjny:** obiekt odniesienia o znanym wymiarze, służący do określenia skali w odpowiednich warunkach.
+- **Skrócenie projekcyjne:** zmiana widocznego wymiaru wynikająca z orientacji obiektu względem płaszczyzny rzutu.
+- **Skala prezentacji:** wielkość graficzna obrazu wyświetlonego lub wydrukowanego, odrębna od jego fizycznej kalibracji.
+
+### 23.9. 🌍 Źródła i materiały uzupełniające
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Przydatność materiałów wideo oceniono z opisów; nie odtwarzano nagrań. Z prac klinicznych wykorzystujemy wyłącznie koncepcję ograniczeń geometrycznych i jakości obrazu, nie procedury przygotowania pacjenta lub wykonywania ekspozycji.
+
+1. [IAEA, Diagnostic Radiology Physics: A Handbook for Teachers and Students (2014), rozdział o radiografii projekcyjnej](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1564webNew-74666420.pdf#page=148), międzynarodowy, angielski, podręcznik fizyki medycznej. Wyjaśnia powiększenie i zniekształcenia projekcyjne.
+2. [DICOM PS3.3, Basic Pixel Spacing Calibration Macro](https://dicom.nema.org/Medical/dicom/current/output/chtml/part03/sect_10.7.html), międzynarodowy, angielski, aktualna dokumentacja standardu, data odczytu powyżej. Służy do sprawdzania definicji skali, płaszczyzny i warunków kalibracji.
+3. [Calibration Markers for Digital Templating in Total Hip Arthroplasty (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4500467/), angielski, otwarta praca badawcza. Zawiera opis zależności rzutu od położenia obiektu, pomocny przy zrozumieniu błędu skali w różnych płaszczyznach.
+4. [Is it Important to Know Where to Place the Spherical Marker for Hip Replacement Digital Planning? (2020)](https://www.scielo.br/j/rbort/a/dZ53xHfDSQNbDNYCx55K5Zt/?lang=en&lang=en), Brazylia, angielski, badanie nad kalibracją w obrazowaniu ortopedycznym. Pokazuje, dlaczego wzorzec i badana struktura wymagają zgodnego odniesienia.
+5. [ACR–AAPM–SIIM–SPR Practice Parameter for Digital Radiography](https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=135&ReleaseId=2#page=2), USA, angielski, dokument zawodowy dostępny w dniu odczytu. Wartość dydaktyczna: znaczenie zapewnienia jakości, prawidłowej interpretacji danych cyfrowych i kwalifikacji personelu.
+6. [Prawo atomowe, tekst ogłoszony w Dz.U. 2024 poz. 1277](https://eli.gov.pl/api/acts/DU/2024/1277/text.html), Polska, polski, źródło urzędowe. Fragmenty dotyczące uzasadniania i optymalizacji ekspozycji pokazują, dlaczego badanie rzeczywiste wymaga odrębnej zasadności; przed użyciem zawodowym sprawdza się najnowszy stan prawny.
+7. [RTG záření a přístroje – materiały radiologieplzen.eu](https://radiologieplzen.eu/wp-content/uploads/rtg_a_pristroje_RAS1.pdf#page=92), Czechy, czeski, slajdy edukacyjne około 2011 r.; data wydania i autor przybliżone lub niepotwierdzone. Pokazują model podobnych trójkątów w powiększeniu projekcyjnym; dydaktycznie potwierdzamy go w [1].
+8. [Uniwersytet Preszowski – rádiológia](https://unipo.sk/public/media/12887/r%C3%A1diol%C3%B3gia.pdf#page=5), Słowacja, słowacki, materiał akademicki około 2010 r. Wspiera naukę terminologii obrazowania projekcyjnego; nie jest aktualną instrukcją obsługi aparatury.
+9. [Yangtze University – program przedmiotu 医学影像技术专业教学大纲汇总](https://med.yangtzeu.edu.cn/__local/5/A8/3C/987F4F1BEFC98F1E44EB206DF3E_A36A2478_1CCAAB.pdf#page=134), Chiny, chiński, karta programu edukacji radiologicznej około 2022 r. Ilustruje, że geometria projekcji i ocena jakości obrazu są odrębnymi kompetencjami kształconymi zawodowo; to program, nie pełne źródło fizyki.
+10. [Yale Radiology and Biomedical Imaging – Introduction to Radiology: Conventional Radiography (YouTube, około 2018 r.)](https://www.youtube.com/watch?v=tW2SjlMGj0Q), USA, angielski, wykład instytucjonalny. Oficjalna [strona Yale School of Medicine](https://medicine.yale.edu/media-player/introduction-to-radiology-conventional-radiology/) potwierdza materiał edukacyjny. Wartość dla lekcji: zrozumienie, że obraz konwencjonalny zależy od projekcji; film nie jest instrukcją dla nieuprawnionego wykonawcy badań.
+
+**Zadanie medialne:** porównaj terminologię geometryczną z podręcznika IAEA i slajdów czeskich lub słowackich. Zapisz, które informacje odnoszą się do płaszczyzny rejestracji, a które do przedmiotu. W wykładzie Yale zaobserwuj, czy omawiana projekcja jest traktowana jako część informacji potrzebnej do interpretowania obrazu. Nie kopiuj ilustracji, nie przygotowuj aparatów i nie wykonuj zdjęć na potrzeby zadania. Inne regiony pozostawiono do kolejnych lekcji, gdy potwierdzone zostaną materiały o adekwatnym zakresie.
+
+### 23.10. 💡 Podsumowanie praktyczne
+
+Porównując wymiar z dwóch obrazów radiologicznych, trzeba odróżnić długość rzeczywistej struktury, długość jej rzutu i rozmiar prezentacji. Sprawdź jednostkę i fizyczne odniesienie do właściwej płaszczyzny oraz zachowaj informacje o geometrii, ułożeniu i jakości. Wzorzec kalibracyjny pomaga tylko w określonych warunkach; nie pozwala samoczynnie skorygować dowolnej części obrazu. Różnicę w wymiarze można uczciwie opisać wraz z wątpliwością, nawet jeśli nie pozwala ona określić rzeczywistej zmiany biologicznej. Profesjonalna ocena obrazu wymaga kwalifikacji i pełnego kontekstu; papierowy model uczy właściwych pytań, a nie podejmowania decyzji medycznej.
+
+
 ---
 
 **Zastrzeżenie edukacyjne:** treść służy nauczaniu zasad diagnostyki radiologicznej w endokrynologii. Nie stanowi indywidualnej porady medycznej, opisu badania ani samodzielnej podstawy do rozpoznania lub leczenia. Ostateczna interpretacja wymaga odpowiednich kwalifikacji, pełnej dokumentacji i uwzględnienia aktualnych wytycznych.
