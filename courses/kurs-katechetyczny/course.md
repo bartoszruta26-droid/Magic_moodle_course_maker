@@ -5957,7 +5957,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.8. Księga XIV — błogosławieństwa
 - Plik: `111_08_ksiega_xiv_blogoslawienstwa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (593 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_08_ksiega_xiv_blogoslawienstwa.md)
 
 #### 111.9. Księga XCIX — spektrum cnót i wad
 - Plik: `111_09_ksiega_xcix_spektrum_cnot_i_wad.md`
