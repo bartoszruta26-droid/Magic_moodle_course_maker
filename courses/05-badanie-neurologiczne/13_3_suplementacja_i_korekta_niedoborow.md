@@ -540,7 +540,7 @@ Poniższa tabela przedstawia wybrane górne poziomy tolerowanego spożycia dla d
 | Składnik | Wartość referencyjna EFSA dla dorosłych | Zakres i zastrzeżenie |
 |---|---:|---|
 | Witamina D | 100 µg/dobę (4000 IU) | Łączne spożycie ze wszystkich źródeł; nie jest dawką terapeutyczną |
-| Witamina B6 | 12,5 mg/dobę | EFSA obniżyła UL w 2023 r.; nadmiar może powodować neuropatię |
+| Witamina B6 | 12 mg/dobę | EFSA obniżyła UL w 2023 r.; nadmiar może powodować neuropatię |
 | Kwas foliowy | 1000 µg/dobę | Dotyczy określonych form folianów dodawanych do żywności i suplementów; nie jest limitem naturalnych folianów w zwykłej żywności |
 | Magnez | 250 mg/dobę (SCF 2001) | Dotyczy łatwo dysocjujących soli z suplementów i źródeł dodanych, nie magnezu naturalnie obecnego w żywności |
 | Żelazo | 40 mg/dobę – bezpieczny poziom spożycia | EFSA określa go jako safe level, a nie klasyczny UL; nie jest to dawka leczenia niedokrwistości |
@@ -601,7 +601,118 @@ Tabela jest przeglądem sygnałów do weryfikacji, a nie kompletnym katalogiem i
 
 Witamina B6 występuje w wielu preparatach wieloskładnikowych, kompleksach „na nerwy”, produktach energetycznych i suplementach magnezowych. Przewlekła nadmierna podaż może powodować neuropatię czuciową, zaburzenia czucia wibracji, ataksję czuciową i parestezje. Objawy mogą przypominać neuropatię niedoborową lub idiopatyczną.
 
-EFSA w opinii naukowej z 2023 r. ustaliła UL dla dorosłych na 12,5 mg/dobę, uwzględniając ryzyko neuropatii obwodowej. Przypadki działań niepożądanych opisywano również przy ekspozycji niższej niż wcześniejsze progi. Nie należy zatem traktować wysokiej zawartości B6 jako zalety preparatu. Przy neuropatii trzeba sprawdzić wszystkie etykiety, zsumować dawkę i ustalić czas stosowania.
+EFSA w opinii naukowej z 2023 r. ustaliła UL dla dorosłych na 12 mg/dobę, uwzględniając ryzyko neuropatii obwodowej. Przypadki działań niepożądanych opisywano również przy ekspozycji niższej niż wcześniejsze progi. Nie należy zatem traktować wysokiej zawartości B6 jako zalety preparatu. Przy neuropatii trzeba sprawdzić wszystkie etykiety, zsumować dawkę i ustalić czas stosowania.
+
+#### 12.3.1. 🗂️ Warsztat bezpieczeństwa B6: źródło produktu, wpis na liście i niezależne zdarzenie
+
+**Cel:** rozwinąć krótki podrozdział o witaminie B6 i ryzyku neuropatii poprzez praktyczne porządkowanie informacji. Uczestnik potrafi odróżniać nazwę handlową od listy składników, informację o posiadaniu produktu od udokumentowanego użycia, kopię dokumentu od niezależnego wpisu oraz brak informacji od potwierdzonego braku składnika. Wyjaśnia, dlaczego kompletność źródeł i zgodny zakres czasu są ważne przed ewentualną interpretacją przez specjalistę.
+
+🛡️ **Zakres bezpieczeństwa:** wszystkie liczby odnoszą się do fikcyjnych naklejek w bibliotece szkoleniowej. Nie przedstawiają ilości suplementów, dawek, przeliczeń rzeczywistych składników, limitów przyjmowania ani prognozy toksyczności. Nie otwieramy ani nie przygotowujemy preparatów, nie podajemy ich uczestnikom i nie przeprowadzamy rzeczywistej oceny neurologicznej. Nie zalecamy rozpoczynania ani modyfikowania stosowania suplementów lub leków. W razie wystąpienia rzeczywistych nowych niepokojących objawów konieczna jest ocena przez właściwy zespół; nagłe zagrożenie życia wymaga natychmiastowej pomocy.
+
+##### A. Dlaczego nazwa na przodzie opakowania nie wystarcza?
+
+Witamina B6 bierze udział w procesach metabolicznych, lecz nadmierna podaż może wiązać się z uszkodzeniem nerwów obwodowych. EFSA w swojej opinii z 2023 r. uznała neuropatię obwodową za kluczowe działanie niepożądane uwzględniane w ocenie górnego tolerowanego poziomu spożycia. Taki poziom jest pojęciem oceny bezpieczeństwa populacyjnego, nie indywidualnym celem suplementacji, progiem rozpoznania ani gwarancją, że poniżej niego nie wystąpi problem. Właściwe pytanie powinno być formułowane w kontekście całokształtu źródeł informacji.
+
+Australijska Therapeutic Goods Administration zwraca uwagę, że B6 może znajdować się w rozmaitych preparatach wieloskładnikowych, których główna nazwa nie zawsze wskazuje ten składnik. W raporcie klinicznym należy więc mieć świadomość, że informacja o jednym preparacie nie rozstrzyga o wszystkich źródłach. TGA publikuje również odrębne komunikaty o zmianach zasad regulacyjnych w Australii. Nie są one automatycznie regułami obowiązującymi w Polsce. Data publikacji komunikatu i data planowanego wejścia w życie zmiany mogą być różne. Nie stosujemy ich jako samodzielnych instrukcji dotyczących dostępności lub dawkowania.
+
+Na potrzeby ćwiczenia odróżnimy trzy rzeczy. Pierwszą jest **źródło**: np. karta katalogowa książki wraz z jej symboliczną etykietą. Drugą jest **dokument**: spis, fotografia, notatka albo kopia pochodząca z tego źródła. Trzecią jest **zdarzenie**, które rejestr ma opisywać. Dokument może być kopią jednego zdarzenia albo odrębnym zapisem innego zdarzenia. W prawdziwej dokumentacji zdjęcie etykiety, paragon czy lista w aplikacji nie pozwalają automatycznie potwierdzić faktu i czasu stosowania. Taką informację trzeba zebrać i zweryfikować w odpowiednim kontekście, a nie odtwarzać na podstawie domysłów.
+
+| Kategoria | Pytanie organizacyjne | Czego sam zapis nie rozstrzyga? |
+|---|---|---|
+| Nazwa | Czy wiadomo, którego źródła dotyczy wpis? | Jaki jest jego pełny skład |
+| Opis / etykieta | Czy to aktualna wersja informacji? | Czy i kiedy rzeczywiście doszło do użycia |
+| Zdarzenie | Czy jest niezależnie rozpoznawalne i potwierdzone? | Czy późniejsze objawy mają z nim związek przyczynowy |
+| Kopia | Czy przedstawia wcześniejszy dokument? | Czy powstało kolejne zdarzenie |
+| Brak danych | Czy pole pozostało nierozstrzygnięte? | Czy cecha rzeczywiście nie występowała |
+
+Wszystkie dalsze przykłady odnoszą się tylko do papierowych książek, a nie do preparatów lub badań.
+
+##### B. Rozwiązany przykład: trzy dokumenty nie zawsze oznaczają trzy źródła
+
+Czytelnia organizuje fikcyjny spis książek z symbolicznymi naklejkami X. Nazwy książek są umowne: Atlas, Kompas i Mapa. Naklejki nie są składnikami biologicznymi i nie reprezentują żadnych ilości substancji. Każda książka ma identyfikator źródłowy, natomiast zapisy w rejestrze mają własne numery.
+
+| Wpis | Źródło i wersja | Informacja | Pochodzenie |
+|---|---|---|---|
+| D1 | Atlas A, v1 | naklejka X obecna | zdjęcie strony A |
+| D2 | Atlas A, v1 | naklejka X obecna | kopia zdjęcia D1 |
+| D3 | Kompas B, v1 | naklejka X obecna | niezależnie odczytana etykieta B |
+| D4 | Mapa C, v1 | nie da się odczytać statusu X | niepełna etykieta C |
+| D5 | Atlas A, v2 | informacja o zmianie oznaczenia | nowe wydanie, status X nieustalony |
+
+Pierwsze pytanie: ile zapisów potwierdza obecność symbolu X? D1, D2 i D3, czyli trzy. Drugie: ile odrębnych źródeł w tym zestawieniu ma potwierdzony znak X w ustalonej wersji? Atlas A v1 i Kompas B v1, czyli dwa. D2 jest kopią D1, a nie nowym źródłem. D4 i D5 są niepełne. Nie wolno przypisywać Atlasowi A v2 informacji z v1, ponieważ nowa wersja może różnić się od poprzedniej. Nie rozstrzygamy, czy naklejka została usunięta, dodana albo nadal jest – tej informacji brak.
+
+Trzecie pytanie: czy można policzyć liczbę niezależnych zdarzeń użycia naklejki X? Nie na podstawie tej tabeli. Dostaliśmy opis źródeł i dokumentów, ale nie opis zdarzeń. Gdyby kursant bez dalszej weryfikacji potraktował każdy wiersz jako zdarzenie, podwoiłby D1 przez D2 i przypisałby nowe działanie także niepełnym wpisom D4 oraz D5. W realnej dokumentacji podobny błąd może zniekształcić listę preparatów: kopie zdjęć nie są odrębnymi produktami, lecz identyczne nazwy również nie gwarantują, że mamy te same opakowania lub wersje etykiety.
+
+W szkolnym katalogu wystarczy dopisać poprawne informacje o identyfikatorze, wersji i pochodzeniu wpisu. Nie ignorujemy wcześniejszych pozycji, lecz rozdzielamy ich role. Dokumenty D1 i D2 można zachować, zaznaczając ich zależność źródłową. Wniosek opieramy na dwóch potwierdzonych odrębnych źródłach, a nie trzech widocznych wierszach. Kopia może być przydatna w uzgodnionym dostępie do informacji, ale nie stanowi dodatkowego niezależnego dowodu.
+
+##### C. Niezależne zdarzenia na osi kolejności
+
+Otrzymujemy osobny, papierowy rejestr fikcyjnych chwil T1, T2, T3. Nie jest to oś dawkowania ani czas stosowania produktu. Każdy symbol E identyfikuje odnotowaną akcję katalogowania książki.
+
+| Wpis | ID zdarzenia | Źródło | Chwila | Status |
+|---|---|---|---|---|
+| S1 | E1 | Atlas A v1 | T1 | potwierdzone |
+| S2 | E1 | Atlas A v1 | T1 | kopia S1 |
+| S3 | E2 | Atlas A v1 | T2 | potwierdzone |
+| S4 | E3 | Kompas B v1 | T2 | potwierdzone |
+| S5 | E4 | Mapa C v1 | T2 | źródło potwierdzone, czynność nieustalona |
+| S6 | E2 | Atlas A v1 | T3 | wpisano uzupełnienie wcześniejszej akcji E2 |
+
+W rejestrze znajdują się sześć wpisów, cztery różne identyfikatory zdarzeń i trzy zdarzenia potwierdzone. E4 pozostaje nieustalone co do wykonania. S6 nie jest nowym zdarzeniem w T3, tylko późniejszym uzupełnieniem odnotowanej czynności z T2. Jeżeli w badanym oknie pedagogicznym T2 interesują nas wyłącznie potwierdzone zdarzenia, liczymy dwa: E2 i E3. Jeżeli interesują nas wszystkie dokumenty w T2, liczymy S3, S4 i S5, czyli trzy. Są to dwa różne pytania, z dwiema różnymi odpowiedziami.
+
+Nie nadajemy tym liczbom znaczenia w zakresie ekspozycji czy bezpieczeństwa biologicznego. Uczymy się jedynie rzetelnej identyfikacji czynności. Rzeczywista ocena ekspozycji wymaga odrębnych informacji o źródłach, sposobie ich użycia, chronologii i innych okolicznościach. Nie wolno wyciągać wniosku, że trzy potwierdzone wpisy oznaczają trzy stosowania rzeczywistego preparatu ani że jedno źródło jest mniej lub bardziej szkodliwe od drugiego.
+
+~~~mermaid
+flowchart TD
+ A["Ustal identyfikator źródła i wersję"] --> B["Sprawdź pochodzenie dokumentu"]
+ B --> C{"Czy wpis jest kopią?"}
+ C -->|Tak| D["Zachowaj powiązanie z oryginałem"]
+ C -->|Nie| E["Zapisz odrębne źródło lub wersję"]
+ D --> F["Oddzielnie sprawdź tożsamość zdarzenia"]
+ E --> F
+ F --> G["Zapisz potwierdzenie, datę i brak danych"]
+ G --> H["Przekaż zakres informacji bez wniosków klinicznych"]
+~~~
+
+Alternatywa tekstowa: identyfikujemy źródło i wersję, sprawdzamy pochodzenie dokumentu oraz ewentualne kopiowanie. Następnie osobno identyfikujemy zdarzenie i status potwierdzenia. W raporcie rozróżniamy odrębne źródła, dokumenty, zdarzenia i brakujące informacje. Nie wyprowadzamy z tego modelu rozpoznania lub decyzji zdrowotnych.
+
+##### D. ✍️ Pracownia indywidualna
+
+1. W zestawie P1–P5 wpisy P1 i P2 są dwiema kopiami tego samego zdjęcia Katalogu F v1, P3 opisuje oddzielnie Katalog G v1, P4 jest aktualizacją F v2 bez czytelnej informacji o naklejce X, P5 opisuje G v1 z tego samego źródła co P3. Policz odrębne identyfikatory źródeł, wersje źródeł i liczbę niezależnych opisów potwierdzonych w F v1 i G v1. Dlaczego nie można automatycznie dopisać X w F v2?
+2. Z papierowego spisu wynika, że zapisy Q1 i Q2 odnoszą się do zdarzenia Z1 w chwili T1, Q3 do Z2 w T2, Q4 do nieustalonego Z3 w T2, a Q5 w T3 uzupełnia Z2. Ile jest wpisów, różnych zdarzeń i potwierdzonych zdarzeń? Ile potwierdzonych zdarzeń należy przypisać do T2, a ile do T3?
+3. Karta R ma jednoznaczny identyfikator i status etykiety X, ale brak czasu zdarzenia. Karta S zawiera czas czynności, lecz nieustaloną wersję źródła. Wyjaśnij, czego nie można obliczyć lub porównać, nie podstawiając wartości domyślnych. Zapisz jedno konkretne pytanie uzupełniające dla każdej karty.
+4. Popraw wypowiedź „mam cztery zdjęcia, więc na pewno były cztery użycia i znam pełne źródła”. Opisz identyfikatory, kopie, wersje i status zdarzeń. Dodaj jedno zdanie, które powstrzyma przeniesienie takiego rozumowania do rzeczywistych objawów neurologicznych.
+
+##### E. ✅ Klucz i rubryka formacyjna
+
+1. Są dwa identyfikatory źródeł F i G, trzy wersje F v1, F v2 i G v1. Dwa niezależne opisy dla F v1 i G v1; P2 i P5 nie dodają nowych niezależnych danych o składzie. F v2 pozostaje nierozstrzygnięta.
+2. Pięć wpisów, trzy identyfikatory zdarzeń, dwa potwierdzone zdarzenia Z1 i Z2. Do T2 przypisujemy jedno potwierdzone Z2; T3 nie dodaje zdarzenia, tylko uzupełnia wcześniejsze. Z3 nie jest automatycznie nieobecne.
+3. Dla R nie znamy okresu zdarzenia, więc nie możemy go przypisać do tego samego czasu co inne wpisy. Dla S nie wiemy, której wersji źródła dotyczy. Pytania: „Jaki moment rzeczywistej czynności udokumentowano?” i „Czy można potwierdzić wersję źródłową, której dotyczył wpis?”. Akceptujemy równoważne pytania bez sugerowania odpowiedzi.
+4. Poprawny komunikat może brzmieć: „Cztery fotografie mogą przedstawiać kopie tej samej informacji albo różne źródła. Sprawdzamy identyfikator i wersję, osobno potwierdzamy zdarzenia oraz ich czas. Brak danych pozostawiamy nierozstrzygnięty. Same fotografie nie ustalają przyczyny rzeczywistych objawów; ocena należy do zespołu specjalistycznego”.
+
+| Kryterium | Punkty |
+|---|---:|
+| Liczba źródeł i ich wersji | 0–2 |
+| Rozpoznanie kopii i niezależnych opisów | 0–2 |
+| Liczba wpisów, identyfikatorów i potwierdzonych zdarzeń | 0–2 |
+| Daty i pytania uzupełniające | 0–2 |
+| Neutralna informacja bez wniosków klinicznych | 0–2 |
+| Bezpieczeństwo oraz rozróżnienie opisu od użycia | 0–2 |
+
+Maksymalnie 12 pkt. Błędy bezpieczeństwa wymagają poprawy niezależnie od sumy. Rubryka służy ćwiczeniu formacyjnemu, nie stanowi banku egzaminacyjnego ani uprawnienia do prowadzenia suplementacji.
+
+##### F. 🌍 Źródła i słownik
+
+- EFSA, [Scientific opinion on the tolerable upper intake level for vitamin B6](https://efsa.onlinelibrary.wiley.com/doi/full/10.2903/j.efsa.2023.8006), 2023, Europa, angielski: ocena neuropatii i poziomu bezpieczeństwa populacyjnego. Uwaga redakcyjna: ostateczna wartość w opinii została zaokrąglona do 12 mg/dobę dla dorosłych, nie 12,5; nie jest to dawka leczenia ani indywidualny próg rozpoznania.
+- TGA, [Peripheral neuropathy with supplementary vitamin B6](https://www.tga.gov.au/news/safety-updates/peripheral-neuropathy-supplementary-vitamin-b6-pyridoxine), 2022, Australia, angielski: znaczenie wielu źródeł i aktualnej dokumentacji.
+- TGA, [Medicines containing vitamin B6](https://www.tga.gov.au/news/safety-updates/medicines-containing-vitamin-b6-pyridoxine-pyridoxal-or-pyridoxamine), 2026, Australia, angielski: aktualizacje informacji bezpieczeństwa, zakres czasowy i jurysdykcja.
+- NIH Office of Dietary Supplements, [Vitamin B6 – Consumer](https://ods.od.nih.gov/factsheets/vitaminb6-consumer/), USA, angielski: informacja edukacyjna o składniku.
+- NIH ODS, [Recursos en español](https://ods.od.nih.gov/HealthInformation/RecursosEnEspanol/), USA, hiszpański: wielojęzyczne zasoby instytucjonalne.
+- NIH Office of Dietary Supplements, [Thinking About Taking a Dietary Supplement?](https://www.youtube.com/watch?v=bj8FK63nFio), USA, angielski: krótkie wideo o szukaniu wiarygodnych źródeł; sprawdzono jego metadane, bez odtwarzania lub kopiowania.
+
+**Źródło:** jednostka, której dotyczy informacja. **Kopia:** dokument zależny od wcześniejszego źródła. **Zdarzenie:** jednostkowa odnotowana czynność o własnym identyfikatorze i chwili. **Wersja:** rozróżnialna postać opisu. **Brak danych:** informacja nieustalona, nie automatycznie zaprzeczenie.
+
+Źródła sprawdzono 25 grudnia 2026 r. Nagranie stanowi odsyłacz edukacyjny, nie dowód kliniczny; licencje reprodukcji nie zostały potwierdzone. Nie dodano przypadkowych odnośników z pozostałych regionów. Materiał wymaga niezależnej recenzji klinicznej i dydaktycznej przed użyciem.
 
 ### 12.4. Procedura sprawdzania interakcji
 
