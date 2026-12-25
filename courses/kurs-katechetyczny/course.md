@@ -2206,7 +2206,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.8. Charyzmat modlitwy i wstawiennictwa
 - Plik: `38_08_charyzmat_modlitwy_i_wstawiennictwa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_08_charyzmat_modlitwy_i_wstawiennictwa.md)
 
 #### 38.9. Charyzmaty nadzwyczajne i zasady ich oceny
 - Plik: `38_09_charyzmaty_nadzwyczajne_i_zasady_ich_oceny.md`
