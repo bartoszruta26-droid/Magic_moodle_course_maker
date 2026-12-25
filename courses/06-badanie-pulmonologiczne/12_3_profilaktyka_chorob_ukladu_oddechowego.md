@@ -71,3 +71,125 @@ Karta: czynnik ryzyka | źródło danych | cel | działanie | osoba odpowiedzial
 6. CDC. Preventing spread of respiratory viruses when you're sick. 2025. [CDC](https://www.cdc.gov/respiratory-viruses/prevention/precautions-when-sick.html).
 
 Niezależna recenzja kliniczna i próbny import Moodle pozostają do wykonania.
+
+
+## 10. 🌫️ Pracownia informacji środowiskowej: indeks ogólny i niepełny zestaw danych
+
+### 10.1. Cel i organizacja
+
+Po ukończeniu pracowni uczestnik potrafi odróżnić surowe stężenie pojedynczego zanieczyszczenia od kategorii indeksu jakości powietrza, ustalić pochodzenie publikowanego wskaźnika oraz wskazać, kiedy brak danych o jednej składowej nie pozwala interpretować całości jako potwierdzonej. Potrafi wyjaśnić charakter indeksu jako informacji populacyjnej, a nie osobistego pomiaru dawki czy rozpoznania choroby. Wprowadzenie rozwija stację III rozdziału 12.3, koncentrując się na czytaniu komunikatów i ich ograniczeniach.
+
+Przewidywany czas: 50–60 minut. Materiały: papier, ołówek i poniższe fikcyjne tabele. Pracownia nie wymaga pobierania próbek, używania czujników, rzeczywistych danych o miejscu zamieszkania ani ekspozycji uczestników. Nie prowadzimy ćwiczeń w zanieczyszczonym środowisku, nie dobieramy ochrony dróg oddechowych, nie ustalamy indywidualnych ograniczeń aktywności i nie przypisujemy objawów konkretnym substancjom. Model składa się wyłącznie z abstrakcyjnych etykiet.
+
+### 10.2. Dlaczego mapa nie jest osobistym wynikiem pomiarowym?
+
+Publiczne serwisy jakości powietrza przedstawiają przede wszystkim dane związane ze stacjami pomiarowymi, określonymi godzinami i zanieczyszczeniami. Mogą również przedstawiać prognozy i wartości modelowane dla innych obszarów. Na portalu GIOŚ można znaleźć bieżące wyniki stężeń i Polski indeks jakości powietrza, oparty na określonych danych jednogodzinnych. Portal zwraca uwagę, że publikowane bieżące wyniki nie zostały jeszcze ostatecznie zweryfikowane i mogą ulec zmianie [7–8]. Europejska Agencja Środowiska (EEA) prowadzi odrębny Europejski indeks jakości powietrza, obejmujący dane ze stacji oraz warstwy oparte na modelowaniu i prognozowaniu [9].
+
+Nie zakładamy, że kategorie jednego indeksu są automatycznie wymienne z kategoriami drugiego. Każdy serwis ma własne zasady przypisywania kategorii i prezentowania braków. Szczególne znaczenie ma identyfikacja zanieczyszczenia, okresu uśredniania, statusu źródła oraz tego, czy oglądana informacja dotyczy stacji, prognozy czy warstwy modelowej. Jeżeli dwie mapy wskazują różne kategorie, nie muszą sobie przeczyć. Mogą dotyczyć różnych godzin, miejsc, rodzajów źródeł albo metod obliczeń.
+
+Polski indeks ogólny uwzględnia zasady agregowania indeksów poszczególnych zanieczyszczeń i sytuację związaną z zanieczyszczeniem dominującym dla województwa. GIOŚ wyjaśnia również okoliczności, w których indeks nie jest określany i na mapie pojawia się oznaczenie szare [8]. Oznaczenie braku nie jest więc potwierdzeniem dobrego stanu powietrza. Nie można też przypisać formalnej kategorii indeksu wyłącznie na podstawie intuicyjnego porównania dwóch surowych wartości odnoszących się do różnych substancji.
+
+Warto zauważyć różnicę między stężeniem a etykietą kategorii. Stężenie ma określoną jednostkę i dotyczy konkretnego analitu. Kategoria indeksu wynika z reguł klasyfikacyjnych, uwzględniających m.in. odpowiednie progi i okres. Kategorie można porządkować zgodnie z legendą danego indeksu, lecz nie należy traktować ich jak równych jednostek fizycznych. Kategorię wyższą o jeden stopień nie można bez dodatkowych podstaw nazwać dwukrotnym wzrostem stężenia. Nie należy też obliczać średniej arytmetycznej z kolorów mapy ani przypisywać jej znaczenia klinicznego.
+
+Informacja o otoczeniu może wspierać rozmowę profilaktyczną. Nie podaje jednak rzeczywistej indywidualnej dawki, na którą wpływają między innymi czas i miejsce przebywania, warunki wewnątrz pomieszczeń oraz cechy czynności danej osoby. W ćwiczeniu nie próbujemy oszacować osobistego narażenia. Punktem nauki jest wiarygodne wskazanie zakresu publicznego komunikatu, zanim zacznie się go interpretować.
+
+### 10.3. 📏 Autorski model trzech składowych
+
+Aby przećwiczyć powyższe rozróżnienia, użyjemy tylko trzech symbolicznych składowych X, Y, Z. Nie odpowiadają one rzeczywistym substancjom, nie mają jednostki stężenia i nie reprezentują oficjalnych metod polskich ani europejskich. Dla każdej składowej definiujemy trzy umowne kategorie: A – najniższa kategoria modelu, B – pośrednia, C – najwyższa. N oznacza, że informacji nie uzyskano; nie należy do uporządkowanego szeregu A–C.
+
+Umowa modelu jest następująca:
+
+- jeśli wszystkie trzy składowe są dostępne, całemu zestawowi przypisujemy najwyższą spośród kategorii A, B i C;
+- jeśli jednej lub więcej składowych brakuje, oficjalny wynik w naszym modelu ma status N;
+- dodatkowo można wskazać najwyższą kategorię wśród znanych składowych, lecz wyraźnie oznaczoną jako wynik cząstkowy;
+- można podać logiczny zakres możliwego maksimum po uzupełnieniu brakujących kategorii, zakładając, że brakujące pola mogłyby przyjąć dowolne A, B lub C.
+
+To autorska reguła zadania, nie implementacja rzeczywistego indeksu GIOŚ albo EEA. Nie ma zastosowania do oceny powietrza w danym miejscu. Uczestnik nie może stosować jej do surowych wartości z map publicznych ani samodzielnie tworzyć ostrzeżenia zdrowotnego.
+
+Dlaczego wymagamy kompletności, skoro czasem najwyższa znana kategoria już wynosi C? W takim przypadku można logicznie ustalić, że przyszłe maksimum również wynosiłoby C, gdyby brak był dowolną kategorią A–C. Nadal istnieje jednak brak informacji o konkretnej składowej. Zgodnie z umową modelu pełny publikowany wynik pozostaje N. Jest to bardzo ważne rozróżnienie między możliwością wyznaczenia wartości matematycznej przy ustalonych założeniach a formalnym statusem kompletności. System może wymagać pełnego zbioru danych do autoryzacji informacji nawet wtedy, gdy jeden wynik dałby się wywnioskować pośrednio.
+
+### 10.4. Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował cztery papierowe zestawy:
+
+| Karta | X | Y | Z |
+|---|---|---|---|
+| K1 | A | B | A |
+| K2 | A | C | A |
+| K3 | B | N | A |
+| K4 | C | N | N |
+
+Krok pierwszy: sprawdź liczbę dostępnych składowych. K1 i K2 mają trzy z trzech. K3 ma dwie z trzech, czyli pokrycie 2/3 (około 67%). K4 ma jedną z trzech, czyli 1/3 (około 33%). Pokrycie mówi tylko, ile umownych pól jest dostępnych. Nie stanowi miary dokładności czujnika, jakości powietrza czy ochrony zdrowia.
+
+Krok drugi: dla kart kompletnych wybierz najwyższą kategorię. K1 daje B; K2 daje C. Widzimy, że dwie niskie kategorie nie muszą obniżać wyniku całego zestawu, jeśli inna składowa przyjmuje najwyższą wartość. Nie uśredniamy A, C i A.
+
+Krok trzeci: dla niepełnych kart oddziel wynik modelu od wniosku matematycznego. K3 ma formalne N. Najwyższa znana kategoria to B. Jeżeli brakujące Y przyjmie A albo B, maksimum po uzupełnieniu będzie B; jeśli przyjmie C, maksimum będzie C. Zakres możliwego maksimum to B–C. K4 ma formalne N, lecz najwyższa znana kategoria to już C. Dowolne uzupełnienie dwóch braków symbolami A–C pozostawiłoby maksimum C. Nie oznacza to, że oba brakujące pola są znane, ani że indeks został opublikowany.
+
+Krok czwarty: sporządź raport: „W dwóch kompletnych kartach uzyskano kategorie B i C. Dwie kolejne karty nie spełniają umownego wymogu kompletności. W K3 znane maksimum jest B, możliwe B albo C; w K4 znane maksimum C nie rozstrzyga wartości dwóch pozostałych pól”. Nie ma tu zalecenia dla mieszkańców albo osoby z chorobą płuc. Wszystkie wnioski odnoszą się do fikcyjnego zbioru.
+
+Krok piąty: porównaj źródła. Załóżmy, że K1 została uzyskana z modelowej stacji S, a K2 z modelowej prognozy na jutro w obszarze T. Ich wyniki różnią się, ale nie opisują tej samej lokalizacji, godziny i rodzaju informacji. Nie możemy uznać różnicy za dowód błędu prognozy, pogorszenia powietrza w obrębie jednej stacji ani osobistego narażenia. Przed porównaniem musimy zachować oznaczenie źródła, miejsca, okresu i metody.
+
+~~~mermaid
+flowchart TD
+ A[Określ źródło, miejsce i okres] --> B[Sprawdź metodę i znaczenie kategorii]
+ B --> C{Kompletny zestaw w modelu}
+ C -->|Tak| D[Wyznacz najwyższą kategorię]
+ C -->|Nie| E[Oznacz brak formalnego wyniku]
+ E --> F[Podaj znane maksimum i możliwy zakres]
+ D --> G[Raportuj w granicach źródła]
+ F --> G
+ G --> H[Nie utożsamiaj indeksu z osobistym pomiarem]
+~~~
+
+Opis alternatywny: ustal źródło i regułę, sprawdź kompletność. W kompletnym abstrakcyjnym modelu wybierz najwyższą kategorię. W niepełnym zaznacz brak formalnego wyniku, znane maksimum i możliwy zakres. Nie przenoś wyniku na osobiste narażenie.
+
+### 10.5. 📝 Praca samodzielna
+
+1. Karty L1–L3 zawierają odpowiednio A/A/A, C/B/A i A/B/B. Oblicz pokrycie oraz najwyższą kategorię dla każdej. Wyjaśnij, dlaczego dwie składowe o niższej kategorii w L2 nie przesądzają o obniżeniu wyniku według reguły modelu. Nie licz średniej z liter.
+
+2. Karty M1–M3 zawierają odpowiednio N/A/A, B/N/B i N/C/N. Zapisz formalny wynik modelu, znane maksimum, zakres możliwego maksimum i liczbę znanych pól. Wyjaśnij różnicę między pełnym wynikiem a matematycznym maksimum możliwym przy przyjętych założeniach.
+
+3. Fikcyjna mapa R przedstawia aktualnie wyświetlaną kategorię B dla modelowej stacji P w godzinie h1, a mapa S kategorię C dla przewidywanego stanu w innej modelowej lokalizacji Q w godzinie h2. Autor notatki napisał: „Na obu mapach jakość powietrza zmierzono w tej samej chwili, a druga mapa dowodzi większego narażenia danej osoby”. Wskaż co najmniej trzy nieuprawnione założenia. Napisz poprawiony komentarz, w którym pozostawisz rozróżnienie pomiaru i prognozy, miejsca i czasu.
+
+4. Otrzymujesz modelowy zestaw N1, w którym wyświetlono kategorię A, ale nie zapisano definicji, wersji metody ani listy składowych. Zestaw N2 ma kategorię A według naszej kompletnej reguły X/Y/Z. Czy równość liter jest wystarczająca do potwierdzenia równości składowych? Wymień minimalne informacje potrzebne do porównania źródeł. Napisz także, dlaczego w rzeczywistym nagłym zagrożeniu zdrowia lub życia pomoc ratunkowa ma pierwszeństwo przed dalszym odczytywaniem map.
+
+### 10.6. ✅ Klucz i rubryka
+
+**1.** Wszystkie trzy karty są kompletne (3/3). L1 daje A, L2 C, L3 B. Reguła wybiera najwyższą kategorię, dlatego niższe symbole nie obniżają wyniku L2. Nie obliczamy średniej liter ani nie przypisujemy jej jednostki stężenia.
+
+**2.** Każda karta ma formalny status N. M1: najwyższa znana A, zakres A–C, 2/3 pól. M2: najwyższa znana B, zakres B–C, 2/3 pól. M3: najwyższa znana C, możliwe maksimum wyłącznie C, 1/3 pól. Wynik kompletny i możliwe maksimum są różnymi informacjami. Nawet przy M3 nie są znane dwa z trzech pól.
+
+**3.** S to prognoza, R dotyczy modelowej stacji; miejsca są odmienne, godziny są odmienne, brak osobistego pomiaru. Przykład raportu: „R opisuje wskazanie stacji P w czasie h1, S przewidywaną kategorię dla Q w czasie h2. Nie rozstrzygamy osobistej ekspozycji ani błędu metody na podstawie samej różnicy liter”. W modelu nie zalecamy konkretnych zachowań osobie.
+
+**4.** Równość kategorii nie dowodzi równości składowych ani zgodności procedur. Potrzebne są co najmniej nazwa i wersja metody, źródło danych, identyfikator miejsca, okres, zakres składowych i ich dostępność. W rzeczywistej sytuacji bezpośredniego zagrożenia życia lub zdrowia należy pilnie uzyskać pomoc ratunkową, w Polsce numery 112 lub 999 [12]. Mapa nie jest testem medycznym i nie może opóźniać pomocy.
+
+Rubryka (po 0, 1 lub 2 pkt, maksymalnie 12):
+
+| Kryterium | 2 pkt |
+|---|---|
+| Kategorie | Poprawny wynik modeli kompletnych bez uśredniania liter. |
+| Braki | Odróżnia status formalny i matematyczny zakres. |
+| Pokrycie | Poprawnie rozpoznaje mianownik liczby dostępnych składowych. |
+| Źródła | Rozdziela pomiar, prognozę, miejsce i czas. |
+| Wniosek | Nie przypisuje indeksu osobistemu narażeniu i nie miesza metod. |
+| Bezpieczeństwo | Zachowuje fikcyjny zakres i pierwszeństwo pomocy. |
+
+Przyznaj 1 punkt za częściowy rezultat lub brak uzasadnienia, 0 za brak albo zasadniczy błąd. Próg 9/12. Uczestnik powinien powtórzyć błędne obliczenie na kartach, nie w rzeczywistym środowisku. Przypisywanie indywidualnej diagnozy lub opóźnianie pomocy wymaga korekty niezależnie od oceny.
+
+### 10.7. 🌍 Źródła i materiały uzupełniające
+
+[7] Główny Inspektorat Ochrony Środowiska, [Bieżące dane pomiarowe](https://powietrze.gios.gov.pl/pjp/current?lang=pl), polski portal publiczny, aktualizowany. Informacja o charakterze danych stacyjnych, indeksach cząstkowych, godzinach i okresach uśredniania.
+
+[8] GIOŚ, [Informacje zdrowotne i indeks jakości powietrza](https://powietrze.gios.gov.pl/pjp/content/health_informations?lang=pl), polski zasób publiczny. Objaśnienie znaczenia indeksu ogólnego oraz przyczyn braku wskazania. Nie korzystamy z własnego, fikcyjnego modelu w miejsce tego dokumentu.
+
+[9] European Environment Agency, [European Air Quality Index](https://airindex.eea.europa.eu/AQI/), europejski portal publiczny, język angielski. Podstawa odróżnienia danych stacyjnych od informacji modelowej i prognozowanej.
+
+[10] GIOŚ, [Aplikacja Jakość powietrza w Polsce](https://powietrze.gios.gov.pl/pjp/content/mobile_app), polski materiał edukacyjny instytucji o sposobach wyświetlania danych i prognoz; dostępność i funkcje mogą się zmieniać.
+
+[11] Czech Hydrometeorological Institute, [Červenec 2024 – Počasí, voda a ovzduší v Česku](https://www.youtube.com/watch?v=9VHAly30oHs), czeskojęzyczny film instytucjonalnego kanału, lipiec 2024 jako okres raportu. Przydatny do dyskusji o różnicy między raportem miesięcznym a bieżącym komunikatem, w innym kontekście krajowym.
+
+[12] Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski portal publiczny, informacja o stanach zagrożenia życia i zdrowia.
+
+Strony i indeksowane opisy sprawdzono 25 grudnia 2026. Nagranie nie zostało odtworzone w całości. Nie potwierdzono trafnych linków rosyjskojęzycznych, chińskich, słowackich i pozostałych regionów w tym podejściu. Nie wprowadzano niezweryfikowanych adresów.
+
+Podsumowanie: kategoria indeksu jest wynikiem zdefiniowanej metody, a jej brak to osobna informacja. Przed porównaniem komunikatów trzeba ustalić źródło, miejsce, czas, rodzaj danych i zakres składowych. Żaden wynik z publicznej mapy nie zastępuje indywidualnej oceny zdrowotnej.
