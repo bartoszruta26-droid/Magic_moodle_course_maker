@@ -4862,7 +4862,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 89.3. Triarchia Rodu w autorskim kodeksie
 - Plik: `89_03_triarchia_rodu_w_autorskim_kodeksie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (625 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](89_03_triarchia_rodu_w_autorskim_kodeksie.md)
 
 #### 89.4. Modlitwa małżonków
 - Plik: `89_04_modlitwa_malzonkow.md`
