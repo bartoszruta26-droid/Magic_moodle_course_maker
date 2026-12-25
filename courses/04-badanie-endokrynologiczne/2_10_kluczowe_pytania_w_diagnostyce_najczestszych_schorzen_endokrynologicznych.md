@@ -544,6 +544,148 @@ Najważniejsze jest tempo wzrastania, a nie pojedynczy pomiar wzrostu. Należy u
 
 U dorosłych niedobór GH może występować w kontekście wieloosiowej niewydolności przysadki, po operacji lub radioterapii okolicy przysadki albo po określonych uszkodzeniach podwzgórzowo-przysadkowych. Zmęczenie, przyrost tkanki tłuszczowej i obniżona wydolność są nieswoiste.
 
+
+#### 8.2a. 📈 Wywiad o wzrastaniu dziecka: wysokość w danym wieku, tempo w przedziale czasu oraz pochodzenie danych
+
+##### 🎯 Cele i przebieg warsztatu
+
+Rozdział uzupełnia część 8.2 poświęconą wywiadowi w przypadku podejrzenia niedoboru hormonu wzrostu. Uczymy się porządkować historię wzrastania, rozumieć dwa odrębne pojęcia: osiągniętą wysokość ciała i tempo jej zmiany, oraz odczytywać sens siatek centylowych bez automatycznego przypisywania rozpoznania. Czas przewidziany na zajęcia: około 80–90 minut. Wystarczą papier, kalkulator i przygotowane przez nauczyciela karty. Nie przeprowadzamy rzeczywistych badań ani pomiarów dzieci, nie oceniamy rzeczywistych dokumentacji, nie używamy osobistych danych uczniów i nie zalecamy żadnych interwencji hormonalnych, żywieniowych albo diagnostycznych. Wszystkie osoby i liczby w ćwiczeniach są fikcyjne. W rzeczywistej opiece interpretacja tempa wzrastania należy do pediatry lub właściwego specjalisty.
+
+Po zajęciach osoba ucząca się:
+
+- rozróżnia pomiar wysokości ciała, pozycję centylową, przyrost w określonym przedziale i przeciętne tempo wzrastania;
+- rozumie, dlaczego wysokość ciała widoczna w dokumencie nie daje automatycznie informacji o historii wzrastania;
+- potrafi obliczyć różnicę i tempo przy znanym odstępie czasu, wraz z wyjaśnieniem, czego takie uśrednienie nie dowodzi;
+- zachowuje w wywiadzie źródło, datę, rodzaj pomiaru, jednostkę, wiek oraz informację o warunkach i odmiennym układzie odniesienia;
+- odróżnia relację rodzinną o wzrastaniu i dojrzewaniu od potwierdzonych danych medycznych;
+- przygotowuje neutralny zapis do dalszej oceny bez samodzielnego rozpoznania przyczyny.
+
+##### 🧠 Dlaczego wzrastanie wymaga opisu etapów życia?
+
+Wzrastanie człowieka nie ma przez całe dzieciństwo identycznej prędkości. Rozwój obejmuje różne etapy, w których zmieniają się czynniki biologiczne, funkcjonalne i środowiskowe. Znaczenie mają między innymi uwarunkowania genetyczne, odżywienie, stan ogólny, choroby przewlekłe, hormony tarczycy, działanie hormonu wzrostu i IGF-1 oraz dojrzewanie płciowe. Jedna wartość wysokości ciała nie rozróżnia wpływu tych wszystkich czynników. Nie pozwala też ustalić, czy obserwowane wzrastanie przebiegało jednostajnie, czy nastąpiła niedawno istotna zmiana.
+
+Growth Hormone Research Society w stanowisku dotyczącym niskorosłości z 2019 roku [W1] przedstawia znaczenie łączenia danych o osiągniętej wysokości z dynamiką wzrastania oraz rodzinnym kontekstem. Z kolei Pediatric Endocrine Society [W2] omawia użyteczność wcześniejszych danych wzrostowych przy przekazaniu sprawy do specjalisty. Wywiad nie jest tu jedynie wstępem do badań hormonalnych: dobrze uporządkowana historia pomaga określić właściwe pytanie do oceny klinicznej i rozpoznać, czy wcześniejsze informacje w ogóle są porównywalne.
+
+Pomyślmy o dwóch fikcyjnych dzieciach, których ostatnia odnotowana wysokość była identyczna. U pierwszego dostępne są wcześniejsze wyniki pokazujące stopniowy przyrost, u drugiego brak jakichkolwiek wcześniejszych danych. Nie można twierdzić, że dzieci wzrastały tak samo. Nawet przy dwóch kompletnych seriach o jednakowej wartości końcowej można obserwować odmienne przyrosty. Wzrost jako stan w danym momencie nie zastępuje dynamiki. Jest to ważne także dlatego, że słowa „dziecko jest niskie” i „dziecko rośnie wolniej” opisują różne obserwacje. Pierwsze wymaga określenia stosowanego odniesienia, drugie wymaga odpowiedniej historii czasowej.
+
+W wywiadzie należy unikać komentarzy wartościujących wygląd dziecka. Przekazywanie danych o wzroście służy opiece, a nie porównywaniu osiągnięć lub ocenie dziecka przez otoczenie. Informacja, że rówieśnicy są wyżsi, może być doświadczeniem ważnym dla samopoczucia dziecka, lecz nie stanowi pomiaru medycznego. Pytamy o znaczenie problemu, nie przypisując winy rodzicom ani nie obiecując określonej wysokości w przyszłości.
+
+##### 🗂️ Dokumentacja: każda liczba powinna mieć swoją historię
+
+Przebieg wzrastania rekonstruuje się na podstawie różnych źródeł. W praktyce są to między innymi wcześniejsze wpisy w książeczce zdrowia, karty badań profilaktycznych, dokumentacja specjalistyczna oraz relacja rodzica lub opiekuna. Różne źródła mogą mieć różną precyzję, zakres i sposób pomiaru. W zajęciach nie wykorzystujemy realnych dokumentów, tylko ich fikcyjne odpowiedniki.
+
+| Rodzaj informacji | Jak ją zachować w pracy z kartą? | Czego nie należy dopisywać? |
+|---|---|---|
+| Data pomiaru | Data z oryginalnego zapisu; jeżeli przybliżona, wyraźnie opisana. | Dokładnego dnia na podstawie samego wieku podanego w pełnych latach. |
+| Wysokość lub długość ciała | Rodzaj pomiaru, liczba i jednostka dokładnie z raportu. | Własnej zmiany długości ciała w wysokość bez podstawy. |
+| Wiek | Wiek z dokumentu, ustalony wobec momentu badania. | Aktualnego wieku jako wieku w chwili pomiaru. |
+| Warunki i metoda | Informacja o sposobie pomiaru i wiarygodności, jeśli dostępna. | Założenia, że pomiary były standaryzowane tylko dlatego, że zapisano centymetry. |
+| Pozycja centylowa | Wartość wraz z nazwą i wersją odpowiednich danych odniesienia. | Założenia, że wszystkie dostępne wykresy korzystały z tej samej populacji. |
+| Kontekst rodzinny | Źródło zgłaszanych danych i ewentualne ograniczenia. | Potwierdzonego pomiaru wzrostu rodziców z samej relacji. |
+
+Wcześniejszy wynik mógł dotyczyć długości ciała mierzonej w innym ułożeniu niż kolejny pomiar wysokości. Różnica metod ma znaczenie zwłaszcza w pierwszych latach życia. WHO rozróżnia standardy wzrastania dla małych dzieci i dane referencyjne dla starszych grup [W3]. Nie próbujemy ujednolicać danych doraźnym dodaniem stałej liczby centymetrów, jeśli nie wiemy, jaki sposób raportowania zastosowano. W ćwiczeniu oznaczamy nieporównywalność lub potrzebę weryfikacji metody. 
+
+Dokument z wartością 125 cm może być rezultatem przeprowadzonego pomiaru, przybliżeniem zapisanym z relacji lub wartością skopiowaną z wcześniejszego dokumentu. Bez sprawdzenia źródła nie rozpoznajemy, do której kategorii należy. Jeśli w relacji zapisano „około 125 cm wiosną”, nie zamieniamy tego na wpis „125,0 cm, 1 kwietnia”. Dodanie zera po przecinku lub konkretnej daty może pozornie zwiększyć dokładność, choć nie pojawiła się nowa informacja.
+
+Innym problemem są dwa dokumenty zawierające ten sam wynik, co może oznaczać, że oba powielają wcześniejszy pomiar. Dwie kopie tego samego wyniku nie są automatycznie dwoma niezależnymi pomiarami. Do analizy zmiany potrzebujemy rzeczywistych punktów odnoszących się do odrębnych terminów. Gdy nie potwierdzono, czy wpis jest nową obserwacją, pozostawiamy go jako źródło niezweryfikowane, nie dodając fikcyjnego przyrostu albo przyspieszenia.
+
+##### 📊 Siatki centylowe: pozycja względem odniesienia, a nie procent „prawidłowego wzrostu”
+
+Centyl opisuje, gdzie dana cecha znajduje się w określonym rozkładzie danych odniesienia. Jeżeli pomiar leży na 25. centylu odpowiedniej siatki wysokości, opisuje to pozycję względem populacji odniesienia dla właściwego wieku i określonej grupy, a nie procent osiągniętej wysokości docelowej. 25. centyl nie oznacza 25% prawidłowej wysokości, 25% aktywności hormonu wzrostu ani 25% ryzyka choroby. Podobnie przesunięcie pomiędzy pozycjami centylowymi nie daje automatycznie różnicy w centymetrach.
+
+Dane odniesienia nie są dowolnie zamienne. WHO wyjaśnia różnice pomiędzy standardem 0–5 lat i danymi referencyjnymi 5–19 lat [W3]. Polskie publikacje przedstawiają m.in. dane referencyjne dla wieku szkolnego (OLAF) [W4] oraz wieku przedszkolnego (OLA) [W5]. Podstawą tych opracowań były określone badania populacyjne i metody statystyczne. Populacje, definicje wieku i sposoby modelowania mogą mieć znaczenie dla interpretacji. Istotna jest więc nazwa właściwego układu odniesienia. Publikacja poświęcona zgodności wybranych polskich układów odniesienia [W6] pokazuje, że sposób wyboru siatki może wpływać na wynik w pobliżu określonych granic, nawet przy identycznej wysokości.
+
+Nie przepisujemy autentycznych siatek centylowych do kursu i nie zalecamy ich domowej interpretacji. W przykładach wszystkie centyle zostały umownie przypisane przez nauczyciela, a nie obliczone z oficjalnych danych. Gdyby w rzeczywistym raporcie przedstawiono tylko wartość centyla bez nazwy układu odniesienia, należałoby zachować jego pochodzenie jako nieustalone. Dwie liczby centylowe z różnych siatek nie stanowią automatycznej dynamiki wzrastania.
+
+SDS (standard deviation score) jest innym sposobem wyrażania pozycji w rozkładzie. Dokładne obliczenia zależą od danych i modelu odniesienia, np. metod wykorzystywanych do opisu nienormalności rozkładu. Nie należy samodzielnie zamieniać centyla na SDS poprzez proste dzielenie przez dziesięć. Kurs nie podaje kalkulatora klinicznego i nie pozwala obliczać rzeczywistych wartości SDS dzieci. W modelu uczymy się tylko różnicy między wysokością, jej przyrostem a pozycją względem wybranej grupy odniesienia.
+
+##### 🧮 Przykład rozwiązany: trzy przedziały czasowe
+
+Nauczyciel przygotował fikcyjną kartę G28:
+
+| Termin | Wiek zapisany na karcie | Wysokość | Źródło i warunek edukacyjny |
+|---|---|---:|---|
+| A | 8 lat, 0 miesięcy | 120,0 cm | Fikcyjna karta pomiarowa, metoda porównywalna |
+| B | 8 lat, 4 miesiące | 122,0 cm | Fikcyjna karta pomiarowa, metoda porównywalna |
+| C | 9 lat, 0 miesięcy | 126,0 cm | Fikcyjna karta pomiarowa, metoda porównywalna |
+| D | 9 lat, 3 miesiące | około 127 cm | Przybliżona relacja opiekuna, metoda nieznana |
+
+W zadaniu odcinki czasu wyrażono w pełnych miesiącach i potwierdzono ich dokładność dla A, B i C. To założenie modelu; w praktyce przy dostępnych dokładnych datach specjalista może uwzględniać rzeczywisty odstęp pomiarów. Nie wolno przenosić sztucznych uproszczeń na realne dane.
+
+Krok 1. Przyrost A→B wynosi 122,0–120,0 = 2,0 cm w 4 miesiące. Ekstrapolowane średnie tempo w skali roku to 2,0 × 12/4 = 6,0 cm/rok.
+
+Krok 2. Przyrost B→C wynosi 126,0–122,0 = 4,0 cm w 8 miesięcy. Średnie tempo przeliczone na rok: 4,0 × 12/8 = 6,0 cm/rok. Dwa różne przyrosty bezwzględne mają tu identyczne średnie tempo, ponieważ drugi przedział był dwa razy dłuższy.
+
+Krok 3. Przyrost A→C to 6,0 cm w 12 miesięcy, średnio 6,0 cm/rok. Nie znaczy to, że w każdym miesiącu następował równy przyrost, ponieważ pomiary nie są dostępne dla wszystkich miesięcy. Nie jest to też prognoza wysokości za kolejny rok. Roczne przeliczenie krótkiego odcinka jest wyłącznie matematycznym wyrażeniem zaobserwowanego tempa w uporządkowanych jednostkach.
+
+Krok 4. D zawiera przybliżenie z relacji. Zachowujemy je w historii jako zgłoszoną informację, nie tworzymy pozornie dokładnego tempa C→D. Nie jest równoważne dokładnemu pomiarowi wykonanemu metodą potwierdzonej porównywalności. Jeżeli nauczyciel usunie część metadanych z A, B lub C, trzeba ponownie ocenić możliwość obliczenia i nie wyciągać automatycznego wniosku z dotychczasowych wyników.
+
+**Drugi przykład:** karta H28 obejmuje 2 cm w 3 miesiące i 3 cm w 9 miesięcy. Przeliczenia wynoszą odpowiednio 8 cm/rok oraz 4 cm/rok. Nie obliczamy zwykłej średniej 6 cm/rok jako tempa całego roku, ponieważ przedziały mają różną długość. Całkowity przyrost wynosi 5 cm w 12 miesięcy, więc przeciętne tempo dla całego okresu to 5 cm/rok. Można je również uzyskać przez ważenie odcinkowych temp ich długościami. Nie wyjaśnia to przyczyny różnicy, nie rozstrzyga też, czy odcinki odzwierciedlają rzeczywistą zmianę dynamiki, ponieważ jakość i kontekst pomiarów są osobnymi pytaniami.
+
+Model papierowy: nanieś na poziomą oś A, B i C z odstępami 4 i 8 miesięcy. Na pionowej osi oznacz wartości 120, 122 i 126. Połącz punkty prostymi jako umowną ilustrację średnich zmian w odcinkach. Nie oznacza to, że przebieg pomiędzy pomiarami był naprawdę liniowy; odcinki są tylko sposobem czytelnego przedstawienia zaobserwowanych danych. Na tej samej osi wpisz D wraz ze znakiem zapytania. Nie łącz D nieprzerwaną linią z wcześniejszymi punktami. Model nie jest siatką centylową ani wartościami referencyjnymi.
+
+```mermaid
+flowchart TD
+ A["Wywiad o wzrastaniu dziecka – karta fikcyjna"] --> B["Źródło, data, typ pomiaru i jednostki"]
+ B --> C{"Czy dwa pomiary można zestawić?"}
+ C -->|"Nie"| D["Zachowaj różnice i brak danych"]
+ C -->|"Tak"| E["Oblicz przyrost i rzeczywisty odstęp"]
+ E --> F["Jeśli potrzebne, przelicz tempo w modelu"]
+ D --> G["Zapisz kontekst rodzinny i rozwojowy"]
+ F --> G
+ G --> H["Rozróżnij centyl od tempa wzrastania"]
+ H --> I["Przekaż dokumentację uprawnionemu zespołowi"]
+```
+
+Alternatywa tekstowa: zachowaj źródło, datę, typ pomiaru i jednostki; ustal, czy pomiary można zestawić; jeśli tak, oblicz przyrost i odstęp, a jeśli nie, oznacz braki. Uwzględnij opis rodzinny i rozwojowy, odróżnij centyl od tempa wzrastania oraz przekaż informację uprawnionemu zespołowi. Schemat nie jest algorytmem zlecania badań ani leczenia.
+
+##### 👪 Wywiad rodzinny i rozwojowy: czego nie podpowiada rachunek
+
+Rodzinne wzorce wzrastania mogą być istotne w kontekście wysokości dziecka i jego rozwoju [W1,W2]. Ważne jest, aby nie obliczać z relacji automatycznego indywidualnego rokowania. Rodzic może mówić o dawnym własnym wzroście, własnym tempie dojrzewania lub wysokości drugiego rodzica, ale stopień pewności tych danych może być zróżnicowany. Prowadzący nie musi gromadzić wszystkich informacji o dalszej rodzinie i nie powinien utrwalać prywatnych danych niezwiązanych z celem rozmowy. W zadaniu posługujemy się wyłącznie literowymi identyfikatorami, bez danych rzeczywistych.
+
+W fikcyjnej karcie dziecka warto zatem zapisać osobno cztery grupy informacji:
+
+- historia wczesnego rozwoju, wcześniejszego wzrastania i stan znanych dokumentów;
+- czas zgłaszanych zmian, przebieg chorób współistniejących i stosowane terapie podane w relacji;
+- kontekst rodzinny, dojrzewanie i czynniki środowiskowe, bez nieuzasadnionej pewności;
+- informacje o obecnych dolegliwościach, ich nasileniu oraz tego, co uznano za pilne w profesjonalnym planie opieki.
+
+Przykład neutralnej rozmowy: „Czy pamiętają Państwo, w jakim okresie po raz pierwszy zauważyli różnicę w przebiegu wzrastania? Czy mamy wcześniejsze zapisane wyniki z datami?”. Zamiast pytania sugerującego „czy dziecko przestało rosnąć z powodu choroby hormonalnej?” pytamy „Jakie zmiany widoczne są w zapisach i co działo się w tamtym okresie?”. Nie przyjmujemy, że przyczyna wynika z chronologicznego związku dwóch zdarzeń.
+
+Wytyczne Pediatric Endocrine Society dotyczące kierowania dzieci z podejrzeniem niskorosłości [W2] podkreślają specjalne znaczenie współwystępujących problemów, takich jak bóle głowy lub zmiany widzenia, w sytuacji zaburzeń wzrastania. W rzeczywistym, nagłym zagrożeniu zdrowia lub życia nie czeka się na ukończenie siatki ani obliczenie przyrostu, tylko korzysta z właściwej pomocy. W planowej rozmowie nie dokonujemy samodzielnej kwalifikacji badań hormonalnych i nie sugerujemy leczenia w celu zwiększenia wysokości ciała.
+
+##### ✍️ Praktyka samodzielna i klucz
+
+1. Karta P1: 118 cm w chwili A i 121 cm sześć miesięcy później. Oblicz przyrost i przeliczone średnie tempo roczne. Czy z tego wynika wzrost za rok?
+2. Karta P2: 1 cm przyrostu w 3 miesiące oraz 6 cm w 9 miesięcy. Oblicz oba tempa roczne i tempo całego dwunastomiesięcznego okresu.
+3. Dwa dokumenty z fikcyjnym P3 podają tę samą wysokość 140 cm, ale drugi jest kopią pierwszego bez nowego pomiaru. Czy można obliczyć tempo 0 cm/rok?
+4. Raport P4: 25. centyl wg siatki X, późniejsze odnotowanie 15. centyla wg siatki Y. Nie podano wysokości. Co da się zachować i czego nie ustalimy?
+5. Raport P5: „około 130 cm wiosną”, źródło relacja; drugi 132,1 cm w październiku, pomiar z dokumentu. Czy potrzebne są dodatkowe dane do wyznaczenia dokładnego tempa? Wypisz co najmniej trzy informacje.
+6. Przygotuj krótkie neutralne podsumowanie karty G28, zachowując obliczenia A→C i ograniczenie D. Dodaj jedno niesugerujące pytanie o wcześniejsze udokumentowane wyniki.
+
+Klucz: (1) 3 cm w 6 miesięcy, 6 cm/rok w przeliczeniu; nie prognozuje przyszłości. (2) 1×12/3 = 4 cm/rok; 6×12/9 = 8 cm/rok; cały okres 7 cm/rok, nie średnia 6 z dwóch liczb. (3) Nie, powtórzenie dokumentu nie stanowi odrębnego punktu czasowego. (4) Zachować pozycje i nazwy siatek, nie obliczać różnicy w centymetrach ani wniosku o przyczynie zmiany, nie zakładać zgodnych układów odniesienia. (5) Dokładniejsze daty, porównywalność metod, jednostki i rzeczywista precyzja pierwszej relacji; oznaczyć ograniczenia. (6) „G28: trzy porównywalne w modelu punkty A–C, przyrost 6 cm w 12 miesięcy; D przybliżona relacja, bez potwierdzonej metody; interpretacja kliniczna nieustalona. Czy dostępne są wcześniejsze karty z datami pomiarów?”. 
+
+Rubryka: 0–2 pkt za zachowanie źródła i czasu, 0–2 za obliczenia, 0–2 za rozumienie centyla i układu odniesienia, 0–2 za neutralny zapis oraz 0–2 za zachowanie granic i bezpieczeństwa. Zaliczenie 8/10. Krytycznym błędem jest rozpoznanie niedoboru hormonu wzrostu na podstawie sztucznych liczb, proponowanie samodzielnej terapii lub poszukiwanie realnych danych dzieci do ćwiczenia. Po błędzie należy ponownie przeprowadzić symulację z kartą G28.
+
+##### 🌍 Źródła i materiały wielojęzyczne
+
+- W1. [Growth Hormone Research Society — International Perspective on Short Stature in Children (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6979443/) — stanowisko kliniczne, znaczenie dynamiki i kontekstu rodzinnego.
+- W2. [Pediatric Endocrine Society — Child with Suspected Short Stature](https://pedsendo.org/clinical-resource/child-with-suspected-short-stature/) — uporządkowanie wcześniejszych danych i granice pilności.
+- W3. [WHO — Child growth standards](https://www.who.int/news-room/questions-and-answers/item/child-growth-standards) — odrębność standardów i danych referencyjnych według wieku.
+- W4. 🇵🇱 [Polish 2010 growth references for school-aged children and adolescents](https://pmc.ncbi.nlm.nih.gov/articles/PMC3078309/) — badanie populacyjne OLAF.
+- W5. 🇵🇱 [Polish 2012 growth references for preschool children](https://pubmed.ncbi.nlm.nih.gov/23371392/) — badanie OLA.
+- W6. 🇵🇱 [Assessment of the Internal Consistency of Two Polish References](https://czasopisma.uni.lodz.pl/ar/article/view/27349) — znaczenie wyboru układu odniesienia w porównaniach.
+- W7. 🇨🇿 [Státní zdravotní ústav — Růstové grafy ke stažení](https://szu.gov.cz/publikace-szu/data/hodnoceni-rustu-a-vyvoje/rustove-grafy-ke-stazeni/) — czeskie informacje instytucjonalne, bez kopiowania chronionych wykresów.
+- W8. 🇸🇰 [Univerzita Komenského, Uvod do pediatrie](https://www.fmed.uniba.sk/fileadmin/lf/sluzby/akademicka_kniznica/PDF/Elektronicke_knihy_LF_UK/Uvod_do_pediatrie_-_nemedicinske_smery_01.pdf#page=10) — przykład dawnego słowackiego słownictwa; nie traktować starszych wartości jako aktualnych klinicznych zaleceń.
+- W9. 🇷🇺 [Russian National Research Medical University — ocena rozwoju fizycznego dzieci i młodzieży](https://rsmu.ru/fileadmin/templates/DOC/Faculties/PF/Dept_pdb/pdb/Ocenka_fizicheskogo_razvitija_detei_i_podrostkov.pdf#page=40) — rosyjskojęzyczny materiał o oznaczaniu wieku i rodzaju cechy; nie kopiować tabel.
+- W10. 🇨🇳 [Long-term trends and urban–rural disparities in the physical growth of children and adolescents in China](https://www.sciencedirect.com/science/article/pii/S235246422300175X) — pierwotna analiza wielu badań, przykład zależności danych populacyjnych od kontekstu.
+- W11. 🇪🇺 [ESPE webinar: Recognising growth failure in children](https://www.eurospe.org/event/espe-connect-webinar-recognising-growth-failure-in-children-from-early-detection-to-timely-referral/) — program szkolenia towarzystwa specjalistycznego dotyczący dynamiki, siatek i terminowości konsultacji.
+- W12. 🇳🇴 [University of Oslo: Using a growth chart, materiały wideo](https://studmed.uio.no/elaring/fag/barnesykdommer/using-a-growth-chart/index.shtml) — materiał instytucjonalny; prowadzący może wybrać fragmenty dotyczące odczytu wykresów, bez odtwarzania badań u dzieci.
+- W13. 🇺🇸 [University of Wisconsin–Madison, Growth Disorders — moduł edukacyjny i wykład](https://www.pediatrics.wisc.edu/education/hope-curriculum/modules/growth-disorders/) — teoria wykładowa; wymagana weryfikacja treści, aktualności i dostępu do napisów.
+
+Adresy i dostępne opisy sprawdzono 25.12.2026. Pełne nagrania nie zostały obejrzane, więc nie przypisuje się im twierdzeń ani sygnatur czasowych. Żaden materiał nie zastępuje konsultacji i oceny klinicznej. Wymagana recenzja endokrynologa dziecięcego oraz próba importu w uprawnionym środowisku testowym Moodle.
+
+
 ---
 
 ## 9. Wywiad w zaburzeniach miesiączkowania i zespole policystycznych jajników (PCOS)
