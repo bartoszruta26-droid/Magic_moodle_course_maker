@@ -448,6 +448,111 @@ VUS nie powinien być traktowany jak rozpoznanie choroby ani samodzielna podstaw
 
 Przed badaniem należy omówić cel, zakres, możliwe wyniki, ograniczenia, konsekwencje dla krewnych, możliwość wyników przypadkowych i zasady ochrony danych. Po uzyskaniu wyniku interpretacja powinna uwzględniać fenotyp, rodowód, sposób dziedziczenia i klasyfikację wariantu. W razie wskazań pacjent powinien zostać skierowany do poradni genetycznej.
 
+### 🧬 Warsztat 1.5.12.A. Klasyfikacja wariantu a jego związek z pytaniem klinicznym — zakres, źródła i niepewność
+
+**Cel:** po zakończeniu uczestnik potrafi oddzielić identyfikację zmiany, ocenę jej znaczenia, związek z określonym fenotypem i pytanie o indywidualne postępowanie. Potrafi zbudować rejestr pochodzenia dowodów, odróżnić powtórzenie informacji od niezależnych obserwacji oraz wyjaśnić niepewność zrozumiałym językiem. Przewidziany czas 60 minut. Wszystkie dane w pracowni to wymyślone znaki na papierze, nie sekwencje DNA, nie rzeczywiste warianty, nie rodowody pacjentów i nie wyniki badań. Nie wykonujemy badań, nie przesyłamy danych genetycznych do narzędzi internetowych i nie kwalifikujemy do terapii ani badań krewnych.
+
+#### 1. Cztery poziomy pytania
+
+W endokrynologii badania molekularne mogą być przydatne, kiedy pytanie dotyczy dziedzicznej predyspozycji, mechanizmu zaburzenia lub charakterystyki tkanki. Sam fakt, że metoda potrafi wykryć zmianę w materiale, nie przesądza, czy ta zmiana ma znaczenie dla określonej choroby. W laboratorium specjalista opisuje wykrywaną zmianę pod względem jednoznaczności jej identyfikacji i znaczenia. Uczestnik kursu powinien rozumieć strukturę tej informacji, ale nie powinien samodzielnie dokonywać klinicznej klasyfikacji.
+
+Rozróżniamy cztery zdania o coraz szerszym zakresie. Pierwsze: w badanym materiale zidentyfikowano wariant. Drugie: zbiór dostępnych dowodów umożliwia określoną klasyfikację tego wariantu. Trzecie: klasyfikacja odnosi się do określonego związku genu z chorobą i sposobu dziedziczenia. Czwarte: w odniesieniu do konkretnej osoby, jej obrazu klinicznego i danych rodzinnych zespół kliniczny interpretuje znaczenie wyniku dla dalszej opieki. W praktyce każde z tych zdań ma odrębne warunki prawdziwości. Nawet solidna odpowiedź na pierwsze trzy pytania nie zastępuje indywidualnej oceny ostatniego.
+
+Konsensus ACMG i AMP z 2015 r. ustanawia ramy oceny wariantów sekwencji dla dziedzicznych zaburzeń o odpowiednim charakterze i wskazuje, że wariant o niepewnym znaczeniu nie powinien być podstawą decyzji klinicznych. Ramy nie są uniwersalnym przelicznikiem dla wszelkich wyników somatycznych, poligenicznych lub farmakogenomicznych. Istnieją bardziej szczegółowe specyfikacje i inne standardy dla różnych rodzajów wariantów. Dla ucznia najważniejsze jest ustalenie, czego dotyczy dana klasyfikacja i czy raport w ogóle daje podstawę do rozważanego pytania; nie stosujemy kryteriów ACMG jako listy punktów do samodzielnego wyliczenia rozpoznania.
+
+#### 2. Dowód, publikacja, rekord i obserwacja
+
+W pracowni przyjmujemy abstrakcyjny znak X oraz umowną cechę C, niezwiązaną z żadną istniejącą chorobą. Wyobraźmy sobie trzy karty, na których zapisano, że X i C wystąpiły razem. W pierwszej karcie źródłem jest konkretna obserwacja O1, w drugiej przepisano O1 z tabeli, a w trzeciej podano niezależną obserwację O2. Mamy trzy rekordy, lecz tylko dwa źródłowe zdarzenia. Gdy raport z podsumowaniem dołącza czwartą wzmiankę, nie przybywa kolejna obserwacja. Wartość merytoryczna podsumowania może być inna, ale nie daje ono automatycznie nowego pomiaru.
+
+Podobne zagadnienie pojawia się przy współwystępowaniu wariantu i cechy w rodzinie. Zjawisko współsegregacji dostarcza pewnego rodzaju informacji, jednak krewni nie są niezależnymi losowaniami z populacji. Interpretacja zależy między innymi od powiązania genu z określoną chorobą, modelu dziedziczenia, wieku wystąpienia objawów, penetracji i zróżnicowania obrazu klinicznego. ClinGen opisuje te ograniczenia w dokumentach dotyczących oceny dowodów. W tej lekcji nie liczymy siły dowodu genetycznego, ilorazu wiarygodności, prawdopodobieństwa choroby ani kategorii klinicznej. Uczymy się jedynie kontrolować, czy zapis o źródle właściwie uwzględnia zależności.
+
+Penetracja to pojęcie odnoszące się do tego, u jakiej części osób posiadających określony genotyp ujawnia się dany fenotyp, w określonym kontekście. Ekspresywność opisuje zróżnicowanie sposobu manifestowania cechy. Brak rozpoznanej cechy w momencie obserwacji nie musi oznaczać, że nigdy się nie ujawni; nie jest również dowodem, że dany wariant jest nieistotny. Zapis „nie oceniono cechy” jest jeszcze innym stanem niż „cechy nie odnotowano podczas określonej oceny”. Dlatego w modelu wykorzystujemy trzy stany dla każdej cechy, a nie tylko dwa.
+
+| Poziom | Przykład komunikatu na karcie | Czego sam zapis nie rozstrzyga |
+|---|---|---|
+| Identyfikacja | Znak X widoczny | Znaczenia biologicznego |
+| Klasyfikacja | Wersja K opisuje X jako niepewny | Przyszłej klasyfikacji |
+| Związek | Opis dotyczy cechy C | Znaczenia dla innej cechy D |
+| Kontekst | Karta wymienia określone okoliczności | Indywidualnego rozpoznania |
+| Dalsze postępowanie | Zapisano pytanie do odpowiedniego zespołu | Zgody lub wykonania faktycznej czynności |
+
+#### 3. 🔎 Przykład rozwiązany: mapowanie dowodów bez klasyfikowania wariantu
+
+Materiał papierowy składa się z siedmiu kart. Plus oznacza wyłącznie obecność umownego znaku lub cechy na ilustracji, minus jej nieobecność podczas opisanej obserwacji, a znak zapytania stan nieustalony. Za każdą kartą z oznaczeniem kopii kryje się to samo zdarzenie źródłowe. Grupa R albo S wskazuje wspólne pochodzenie kart. Nie jest to rzeczywista rodzina, a jedynie oznaczenie zależności.
+
+| Rekord | Źródło obserwacji | Grupa | X | C | Uwagi |
+|---|---|---|---|---|---|
+| K1 | O1 | R | + | + | zapis pierwotny |
+| K2 | O1 | R | + | + | kopia K1 |
+| K3 | O2 | R | + | + | odrębna obserwacja, ta sama grupa |
+| K4 | O3 | S | + | − | zapis pierwotny |
+| K5 | O4 | S | − | + | zapis pierwotny |
+| K6 | O5 | T | + | ? | brak oceny C |
+| K7 | O3 | S | + | − | omówienie K4 |
+
+Pierwszy krok: identyfikujemy pięć odrębnych obserwacji O1–O5, siedem rekordów i trzy grupy R, S, T. Nie są to trzy niezależne badania. Drugi krok: pełne pary X i C występują w O1, O2, O3 i O4, czyli w czterech z pięciu obserwacji. Trzeci krok: obie cechy są jawnie obecne w O1 i O2, czyli w dwóch z czterech kompletnych par. Obie obserwacje należą do R. Czwarty krok: odnotowujemy, że nie znamy C w O5; nie wolno wypełnić luki minusem. Piąty krok: wnioskujemy wyłącznie o sposobie zapisu — dwie kompletne współobecności w jednej grupie i jeden brak danych. Liczby nie odpowiadają penetracji żadnego genu, nie stwierdzają zależności przyczynowej i nie określają kategorii wariantu.
+
+Błędne policzenie wszystkich siedmiu rekordów dałoby sześć pełnych par i trzy współobecności, czyli 3/6. Ten iloraz przypadkowo jest identyczny z 2/4. Równość liczbowych odpowiedzi nie oznacza poprawności metody: mianowniki i jednostki analizy są inne. Liczby 4 i 6 nie opisują tej samej ilości informacji. Podobnie udział grup z określonym wzorcem nie zastępuje udziału obserwacji. W przykładzie grupa S zawiera rozbieżne wzorce, a grupa T jest niepełna. Nie klasyfikujemy jej zatem jako grupy z nieobecną cechą.
+
+~~~mermaid
+flowchart TD
+ A["Rekord opisuje znak X i cechę C"] --> B["Sprawdź identyfikator obserwacji"]
+ B --> C{"Kopia czy odrębna obserwacja?"}
+ C -->|"Kopia"| D["Połącz z pochodzeniem źródłowym"]
+ C -->|"Odrębna"| E["Zapisz osobny identyfikator"]
+ D --> F["Zachowaj informację o grupie"]
+ E --> F
+ F --> G{"Oba pola ustalone?"}
+ G -->|"Nie"| H["Zapisz brak i jego zakres"]
+ G -->|"Tak"| I["Opisz wzorzec kompletnych par"]
+ H --> J["Podsumuj zakres bez klasyfikacji"]
+ I --> J
+~~~
+
+**Alternatywa tekstowa:** najpierw sprawdź pochodzenie i powielenia, potem przypisanie do grup, kompletność obu pól i zakres końcowego opisu. Nie przypisuj kategorii genetycznej na podstawie tych kart.
+
+#### 4. Aktualizacja informacji nie jest zmianą materiału biologicznego
+
+Wyobraźmy sobie dwie wersje raportu dotyczące tej samej karty X. Wersja 1 ma datę wcześniejszą i opisuje materiał jako „dane niewystarczające”. Wersja 2 uwzględnia nowsze informacje i opisuje poszerzony zakres przeglądu, ale nadal utrzymuje niepewność. Nie można z niej wywnioskować, że znak X zmienił się pomiędzy datami. Możliwe jest również, że nowa klasyfikacja ma inne znaczenie w związku z cechą D, a nie C. Raport powinien jasno wskazywać, czego dotyczy aktualizacja.
+
+Niepewność VUS nie jest ani wynikiem ujemnym wykluczającym chorobę, ani rozpoznaniem, które należy traktować jako potwierdzone. Prowadzący powinien uczyć uczestnika mówić: „Dostępna interpretacja nie przesądza o przyczynowym znaczeniu tej zmiany dla zadanego pytania”. Unikamy stwierdzeń „gen jest zły”, „na pewno odziedziczysz chorobę” oraz „wszystko jest w porządku, bo wynik jest niepewny”. NHS Genomics Education Programme udostępnia materiały wspomagające rozmowę o tej kategorii niepewności. Nie należy obiecywać, że każdy raport zostanie automatycznie zaktualizowany ani przypisywać innym osobom wyników bez ich zgody.
+
+#### 5. ✏️ Samodzielna praktyka na nowych kartach
+
+**A. Odróżnij źródła.** Teczka zawiera sześć zapisów: A1 z O8 (+,+) grupa U; A2 z O8 (+,+) kopia; A3 z O9 (+,−) grupa U; A4 z O10 (−,+) grupa V; A5 z O11 (+,?) grupa W; A6 z O10 (−,+) kopia. Podaj liczbę kart, unikalnych obserwacji, grup, pełnych par i par współobecnych wśród pełnych. Podpisz mianowniki. Czy U to dwie niezależne grupy?
+
+**B. Zmiana zakresu.** Karta B1 opisuje znak X i cechę C. B2 jest nowszym dokumentem dotyczącym znaku X i cechy D. Oba mają wspólny identyfikator znaku, ale nie ten sam kontekst. Podaj dwa warunki konieczne do uczciwego porównania raportów i zapisz, dlaczego samo porównanie chronologiczne nie potwierdza zmiany klasyfikacji.
+
+**C. Brak a negatywna obserwacja.** Trzy niezależne karty dotyczą umownej pary X,C: (+,+), (+,?), (−,+). Podaj liczbę kompletnych par i liczbę współobecności wśród tych par. Wyjaśnij różnicę między brakiem oceny C a jego negatywnym wynikiem. Wskaż jedną możliwą logiczną sytuację po uzupełnieniu brakującego pola, bez zgadywania, która jest prawdziwa.
+
+**D. Komunikacja.** Fikcyjna osoba pyta, czy wynik określony jako VUS dowodzi, że jej krewni wymagają badania lub konkretnego leczenia. Zapisz odpowiedź w trzech zdaniach, informując o kategorii niepewności, granicy wnioskowania oraz właściwym odbiorcy pytań. Nie proponuj badań, czynności, zabiegów ani decyzji dotyczących krewnych.
+
+#### 6. Klucz odpowiedzi i rubryka
+
+**A.** Sześć kart, cztery unikalne obserwacje O8–O11, trzy grupy U,V,W. Pełne pary: trzy z czterech; współobecność jedna z trzech pełnych. U jest jedną grupą z dwiema odrębnymi obserwacjami, nie dwiema grupami. **B.** Należy potwierdzić, czy porównywane interpretacje dotyczą tego samego identyfikatora zmiany oraz tego samego pytania, związku, warunków i wersji standardu. Dodatkowo trzeba zweryfikować status wersji i źródło dokumentu. Rok wydania nie zastępuje zgodności zakresu. **C.** Dwie pełne pary, jedna współobecność wśród dwóch. Brakujące pole może po uzupełnieniu stać się plusem albo minusem; nie wiemy, która możliwość jest prawdziwa. Nie jest to przedział klinicznego ryzyka. **D.** „VUS opisuje obecny brak wystarczających dowodów do rozstrzygnięcia znaczenia zmiany. Sam wynik nie potwierdza choroby ani nie uzasadnia automatycznego leczenia czy badania krewnych. Właściwym odbiorcą szczegółowych pytań jest kompetentny zespół genetyki klinicznej i lekarz prowadzący.”
+
+| Kryterium | Maksimum |
+|---|---:|
+| A: liczby kart, źródeł i grup; kompletność i mianownik | 3 |
+| B: zgodność identyfikatora, kontekstu i wersji | 3 |
+| C: rachunki, brak vs wynik ujemny, ograniczenia | 3 |
+| D: neutralna komunikacja, brak nieuprawnionych zaleceń i właściwa konsultacja | 3 |
+
+Maksymalnie 12 pkt, proponowane zaliczenie 9 pkt. Krytycznym błędem jest potraktowanie VUS jako samodzielnego rozpoznania lub podstawy decyzji o leczeniu albo badaniu innych osób. Wtedy potrzebna jest poprawa odpowiedzi niezależnie od punktów. Próg jest wyłącznie dydaktyczny.
+
+#### 7. 🌍 Źródła i słownik do warsztatu
+
+- [ACMG/AMP, konsensus 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/) — USA, angielski, publikacja oryginalna; podstawowe ramy znaczenia wariantów.
+- [ClinGen, dokument kuracji wariantów 2022](https://www.clinicalgenome.org/site/assets/files/7438/variant_curation_sop_v3_2_oct_2022.pdf) — USA, angielski; zasady rozpatrywania współsegregacji i ograniczeń; dokument historyczny, aktualne specyfikacje należy sprawdzić przed praktyką.
+- [NHS Genomics Education Programme, VUS](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/variant-of-uncertain-significance-vus/) — Wielka Brytania, angielski; komunikacja niepewności.
+- [Polski portal Choroby Rzadkie, metody diagnostyki genetycznej](https://chorobyrzadkie.gov.pl/pl/edukacja/metody-stosowane-w-diagnostyce-genetycznej-chorob-dziedzicznych) — Polska, polski; odróżnienie zakresu metod.
+- 🎬 [GenomeConnect, Variant Classification](https://www.youtube.com/watch?v=7mnFnoEBOW8) — USA, angielski, około 2022; edukacyjny opis klasyfikacji. Zamiast filmu można przeczytać jego opis. 
+- [NHS, pomoc wizualna o VUS](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/visual-communication-aid-variants-of-uncertain-significance-vus/) — europejski materiał instytucjonalny, angielski, uzupełnienie rozmowy. Materiały społecznościowe nie są wytycznymi.
+
+Dostępność linków sprawdzona w wynikach wyszukiwania 25.12.2026, film nie był kopiowany. Nie dodano niezweryfikowanych materiałów z pozostałych regionów.
+
+**Słownik:** rekord — pojedynczy wpis; obserwacja źródłowa — zdarzenie, z którego pochodzi zapis; kopia — ponowne przedstawienie tej samej informacji; grupa — kategoria wspólnego pochodzenia; kompletna para — dwa ustalone pola w tym samym rekordzie źródłowym; VUS — wariant o nieustalonym obecnie znaczeniu klinicznym; fenotyp — obserwowalne właściwości w określonym kontekście. Podsumowanie: wiarygodna komunikacja wymaga właściwego zakresu, jawnego pochodzenia danych i zachowania niepewności; nie zastępuje specjalistycznej interpretacji.
+
 ## 1.5.13. Biopsja i badania patomorfologiczne
 
 Biopsja polega na pobraniu komórek lub fragmentu tkanki do oceny cytologicznej albo histopatologicznej. W endokrynologii najczęściej omawia się biopsję aspiracyjną cienkoigłową (BAC/FNA) guzka tarczycy, ale materiał tkankowy może być pobierany również w innych, ściśle określonych wskazaniach.
