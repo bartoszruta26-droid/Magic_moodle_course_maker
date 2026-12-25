@@ -3549,7 +3549,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.2. Księga Hioba i problem cierpienia niewinnych
 - Plik: `60_02_ksiega_hioba_i_problem_cierpienia_niewinnych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](60_02_ksiega_hioba_i_problem_cierpienia_niewinnych.md)
 
 #### 60.3. Psalmiczna modlitwa człowieka chorego
 - Plik: `60_03_psalmiczna_modlitwa_czlowieka_chorego.md`
