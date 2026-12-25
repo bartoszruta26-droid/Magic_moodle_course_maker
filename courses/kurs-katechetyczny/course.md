@@ -6042,7 +6042,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 109.3. Laborem exercens
 - Plik: `109_03_laborem_exercens.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](109_03_laborem_exercens.md)
 
 #### 109.4. Slavorum apostoli
 - Plik: `109_04_slavorum_apostoli.md`
