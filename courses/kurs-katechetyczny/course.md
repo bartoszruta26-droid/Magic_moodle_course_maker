@@ -316,7 +316,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.8. Kapłaństwo służebne i hierarchiczne
 - Plik: `05_08_kaplanstwo_sluzebne_i_hierarchiczne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_08_kaplanstwo_sluzebne_i_hierarchiczne.md)
 
 #### 5.9. Świeccy i ich misja apostolska
 - Plik: `05_09_swieccy_i_ich_misja_apostolska.md`
