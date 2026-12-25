@@ -448,3 +448,117 @@ Maksymalnie 12 pkt. Błędy bezpieczeństwa wymagają poprawy niezależnie od pu
 - American Thoracic Society, [Research and Clinical Advances in LAM](https://site.thoracic.org/assemblies/to/journal-club/research-and-clinical-advances-in-lymphangioleiomyomatosis-lam-a-rare-neoplastic-disease-of-women), USA, angielski, webinar: materiał towarzystwa o pracach badawczych.
 
 Źródła sprawdzono 25 grudnia 2026 r. Wideo są odsyłaczami, nie zastępują pierwotnych źródeł naukowych. Nie potwierdzono licencji na ich reprodukcję i nie dodano niesprawdzonych materiałów z pozostałych regionów. Wymagana recenzja kliniczna i dydaktyczna przed użyciem kursu.
+
+
+---
+
+## 7.10.4. 🧩 Płucna histiocytoza z komórek Langerhansa (PLCH): zakres zjawiska a zakres nazwy i kodu
+
+### 1. Cel i granice zajęć
+
+Rozdział rozwija krótką kartę D z pracowni B. Jego przedmiotem jest odróżnienie liczby opisywanych ognisk, liczby zajętych układów według dokumentacji specjalistycznej oraz liczby rekordów zawierających nazwę choroby. Uczestnik uczy się również rozpoznawać aktualne i historyczne oznaczenia w systemie nomenklatury chorób rzadkich, zachowywać datę źródła i nie utożsamiać zmiany kodu z pojawieniem się nowego zachorowania.
+
+Przewidziano 90–105 minut na teorię, pracownię papierową, własne zadania i omówienie. Wszystkie karty stanowią fikcję. Nie przedstawiają zdjęć HRCT, wizerunków ludzi, wyników laboratoryjnych, patomorfologii ani materiału genetycznego. Nie przeprowadza się badań inwazyjnych i nieinwazyjnych, nie pobiera się materiału, nie zleca obrazowania, nie kwalifikuje do działań klinicznych, nie oblicza osobistego ryzyka i nie proponuje leczenia. W prawdziwej sytuacji nagłej ciężkiej duszności, bólu w klatce piersiowej lub innym bezpośrednim zagrożeniu pomoc ratunkowa ma pierwszeństwo przed kompletowaniem dokumentów.
+
+### 2. Kontekst biologiczny i terminologia
+
+Histiocytoza z komórek Langerhansa (LCH) jest rzadką jednostką, której rozumienie biologiczne ulegało zmianom. Współczesny konsensus dotyczący LCH dorosłych autorstwa Goyala i wsp. (Blood, 2022) [A] wskazuje na jej klonalny charakter i znaczenie zmian w szlaku MAPK. Płucna postać LCH (PLCH) może występować jako choroba ograniczona do płuc albo w ramach zajęcia wielu układów. Orphanet [B] opisuje śródmiąższowe zmiany płuc, których charakter może obejmować komponent zapalny, torbielowaty i włóknisty. Związek PLCH z ekspozycją na dym opisano w literaturze, jednak nie stanowi on samodzielnego rozpoznania ani wyjaśnienia każdego indywidualnego przypadku.
+
+Należy rozdzielić trzy pojęcia: rodzaj procesu biologicznego, miejsce jego manifestacji i opis zakresu w zatwierdzonej ocenie specjalistycznej. Rozpoznanie histologiczne nie odpowiada samo na wszystkie pytania dotyczące zakresu narządowego, a opis zmian płucnych nie jest samodzielnym potwierdzeniem procesu histiocytozy. Podobnie nazwanie mechanizmu molekularnego nie dowodzi jego występowania u konkretnego człowieka i nie daje podstaw do zalecenia terapii. W tym rozdziale analizujemy relacje pomiędzy zapisami, nie wykorzystujemy cech radiologicznych jako listy diagnostycznej.
+
+W tabeli 2 konsensusu z 2022 r. [A] rozróżniono dla dorosłych m.in. LCH jednoogniskową, LCH wieloogniskową w jednym układzie, izolowaną postać płucną oraz LCH wieloukładową. Autorzy wyróżniają izolowaną postać płucną jako szczególną kategorię, a zajęcie płuc połączone z zajęciem pozapłucnym włączają do kategorii wieloukładowej. Z samej liczby wielu opisów zmian w obu płucach nie wynika zajęcie kilku narządów lub układów.
+
+| Pojęcie konsensusu dla dorosłych | Zakres znaczeniowy | Czego nie rozstrzyga nazwa |
+|---|---|---|
+| Jednoogniskowa LCH | Jedno ognisko chorobowe | Wszystkich następstw dla funkcji narządu |
+| Izolowana postać płucna | Zajęcie płuc bez potwierdzonego zajęcia pozapłucnego w odpowiednio określonym zakresie | Ciężkości objawów |
+| Wieloogniskowa w jednym układzie | Wiele ognisk w obrębie jednego układu, z uwzględnieniem odrębności izolowanej postaci płucnej w tej klasyfikacji | Wystąpienia zmian w innym układzie |
+| Wieloukładowa | Zajęcie co najmniej dwóch narządów lub układów według konsensusu | Identycznego przebiegu u każdej osoby |
+
+Tabela służy wyłącznie lekturze źródła, nie samodzielnej klasyfikacji klinicznej. Określenie „izolowana” nie wynika z tego, że w skróconej kartotece istnieje wyłącznie jeden dokument. Ocenę zakresu i ewentualne postępowanie ustala właściwy zespół kliniczny. Nie przenosimy kryteriów populacji dorosłych na dzieci. Konsensus chiński z 2025 r. [C] również jest skierowany do specjalistów i uwzględnia krajowy kontekst opieki, a nie kompetencje słuchacza kursu.
+
+### 3. Nomenklatura: nazwa, kod, wersja
+
+Dokument o chorobie rzadkiej często zawiera kod klasyfikacyjny. Ma on pomóc zidentyfikować pojęcie w określonym systemie. Kod nie jest dowodem na spełnienie kryteriów medycznych. Systemy mogą zmieniać nazwy i strukturę kategorii w odpowiedzi na rozwój wiedzy oraz zapotrzebowanie związane z rejestracją chorób. Dwa podobne terminy nie muszą oznaczać dokładnie tej samej kategorii.
+
+W publicznym Orphanet odczytanym 25.12.2026 istnieją pojęcia ORPHA:389 (Langerhans cell histiocytosis) i ORPHA:687733 (Pulmonary Langerhans cell histiocytosis, podtyp zaburzenia). W angielskim wykazie tego ostatniego figurują również synonimy odnoszące się do izolowanej postaci płucnej [B, D]. Orphanet posiada też historyczny wpis ORPHA:99874, Adult pulmonary Langerhans cell histiocytosis, oznaczony jako wycofany z nomenklatury i odsyłający do LCH [E]. Na podstawie samego przypominającego się terminu lub podobnego opisu nie wolno uznać, że kod 99874 jest prostym automatycznym odpowiednikiem 687733 w każdej dawnej kartotece. Potrzeba właściwej informacji o odwzorowaniu, w tym zakresie i dacie zmiany.
+
+Ta różnica jest praktyczna: gdy osoba przynosi starszy tekst z dawnej klasyfikacji, nie traktujemy go jak nowego rozpoznania wyłącznie dlatego, że nowszy słownik używa innego numeru. Nie poprawiamy dokumentacji klinicznej na własną rękę. W pracowni zapisujemy wyłącznie to, co odczytaliśmy z kart, chroniąc historię źródła.
+
+| Warstwa | Przykład bez danych osobowych | Możliwy błąd |
+|---|---|---|
+| Termin | Nazwa podtypu choroby | Liczenie synonimów jako osobnych chorób |
+| Kod | ORPHA:numer | Porównanie numerów bez ustalenia słownika |
+| Wersja lub data odczytu | Stan publicznego źródła w danym dniu | Przypisanie nowego kodu dawnemu dokumentowi bez sprawdzenia zakresu |
+| Identyfikator dokumentu | Papierowa karta K1 | Założenie, że każda kopia oznacza osobne zdarzenie |
+| Ocena zakresu | Treść potwierdzona przez specjalistę | Wnioskowanie o stanie narządu z pustego pola |
+
+### 4. 📋 Rozwiązany przykład: trzy liczniki
+
+Modelowe archiwum zawiera pięć kartek o fikcyjnym zadaniu Z. Symbole α, β, γ to umowne koszyki porządkowania dokumentów, bez związku z rzeczywistymi narządami. Symbole A, B, C to obiekty papierowe, nie zmiany w ciele człowieka.
+
+| Karta | Identyfikator obiektu | Koszyk | Rodzaj zapisu |
+|---|---|---|---|
+| 1 | A | α | Zapis początkowy |
+| 2 | B | α | Zapis innego obiektu |
+| 3 | A | α | Kopia karty 1 |
+| 4 | C | β | Zapis innego obiektu |
+| 5 | C | β | Wersja z poprawioną nazwą |
+
+Mamy pięć dokumentów, trzy unikalne obiekty, dwa koszyki z potwierdzonymi wpisami. Dwa obiekty A i B współdzielą koszyk α. Nie wolno uznać ich za jeden obiekt, ale też nie wolno uznać ich za dwa koszyki. Karty 4 i 5 dotyczą wciąż obiektu C; druga wersja nie zwiększa liczby obiektów.
+
+Równolegle instruktor przygotował przegląd czterech możliwych koszyków w modelu. W α i β występuje potwierdzony wpis. Dla γ karta wyraźnie mówi, że w jej zakresie nie potwierdzono żadnego obiektu. Dla δ nie ma w ogóle dokumentu. Kompletność określonych statusów wynosi 3/4 = 75%. Potwierdzone obiekty znajdują się w 2/4 koszyków, czyli 50%. Po odczycie niewiadomego koszyka liczba koszyków z potwierdzonym wpisem może pozostać równa 2 lub wzrosnąć do 3; proste granice wynoszą 50–75%. Nie jest to statystyczny przedział ufności ani ocena klinicznej wieloukładowości. Nie określamy, ile rzeczywistych narządów należy rozpatrywać.
+
+W dalszym ciągu ćwiczenia karta 5 otrzymuje nowy kod słownikowy zamiast starego, z adnotacją „wyłącznie zmiana nazwy”. Liczba dokumentów, obiektów i koszyków pozostaje bez zmian. Gdy adnotacji nie ma, nie przypisujemy automatycznie nowego kodu do starego. Zgłaszamy brak informacji o zakresie zmiany. W rzeczywistej opiece takie wyjaśnienie należy do właściwych osób odpowiedzialnych za dokumentację.
+
+### 5. 🗺️ Diagram i karta przekazania
+
+```mermaid
+flowchart TD
+ A["Dokument i zakres jego tresci"] --> B["Odrębnie ID zdarzenia i kod slownika"]
+ B --> C["Licz opisy i obiekty osobno"]
+ C --> D["Zachowaj grupy i niewiadome"]
+ D --> E{"Czy zmieniono tylko nazwe lub kod?"}
+ E -->|Tak| F["Nie licz nowego zdarzenia"]
+ E -->|Niejasne| G["Zglos do wyjasnienia"]
+ E -->|Nowa informacja| H["Zapisz zakres i zrodlo"]
+ F --> I["Nie klasyfikuj choroby na podstawie modelu"]
+ G --> I
+ H --> I
+```
+
+Alternatywa tekstowa: najpierw identyfikujemy dokument i jego zakres, oddzielając kod od identyfikatora zdarzenia. Liczymy dokumenty i unikalne obiekty osobno. Zachowujemy informację o grupach oraz o brakach. Jawna zmiana samej nazwy nie jest nowym zdarzeniem. Niejasne różnice wymagają wyjaśnienia; nowe informacje oznaczamy wraz z ich źródłem i zakresem. Diagram nie służy rozpoznawaniu LCH ani ocenie rzeczywistego zakresu choroby.
+
+Przykładowa karta przekazania składa się z daty i identyfikatora źródła, cytowanego oznaczenia, nazwy słownika, zakresu treści, brakujących informacji i sformułowania pytania do osoby uprawnionej. Przy realnym opisie klinicznym stosuje się właściwe zasady dostępu do dokumentacji i ochrony danych. Kursant nie dopisuje rezultatu badania, którego nie wykonano, ani nie uznaje wybranej przez siebie nazwy za obowiązującą klasyfikację przypadku.
+
+### 6. ✍️ Ćwiczenia
+
+**A.** W zestawie jest siedem kart: A1, A2, A3, B1, C1, C2, D1. Litera to ID obiektu, cyfra – wersja dokumentu. A i B należą do grupy K, C i D do grupy L. Podaj liczbę dokumentów, obiektów i grup. Uzasadnij różnicę.
+
+**B.** W pięciu grupach trzy mają potwierdzone wpisy, jedna udokumentowany brak wpisów w określonym zakresie, jedna nieznany stan. Oblicz kompletność statusu i granice liczby grup z potwierdzonym wpisem po wyjaśnieniu braku. Nie przenoś wyniku na ciało człowieka.
+
+**C.** W starszym fikcyjnym raporcie widnieje ORPHA:99874, w nowszym wykazie pojęć ORPHA:687733. Kursant chce uznać dwa kody za dwa zachorowania lub automatycznie przepisać nowy kod do dowolnego starszego raportu. Jakie dwa błędy dostrzegasz?
+
+**D.** Karta dokumentacji pokazuje opis zmian płuc, ale nie ma potwierdzonej informacji o zakresie pozapłucnym. Inna karta modelowa wskazuje nagłą ciężką duszność. Wyjaśnij priorytet i poprawny zapis nieznanego zakresu, bez rozpoznawania przyczyny.
+
+### 7. ✅ Klucz i rubryka
+
+A: siedem dokumentów, cztery obiekty, dwie grupy. Litery identyfikują odrębne obiekty, cyfry aktualizacje ich zapisów. B: 4/5 = 80% kompletności statusu; od 3 do 4 grup z wpisem, 60–80%. Nieznana grupa nie jest ujemnym wynikiem. C: dwa kody nie dowodzą dwóch zdarzeń; zmiana nomenklatury nie pozwala samodzielnie przesądzić dokładnego odwzorowania kodów i zakresu. D: natychmiastowa fachowa pomoc przed pracą z dokumentami, nieznany zakres określić jako nieudokumentowany, nie „wykluczony”. Nie przypisujemy przyczyny objawu ani wskazań terapeutycznych.
+
+Po jednym punkcie za odczyt, obliczenie lub uzasadnienie oraz zachowanie granic w każdym zadaniu. Maksymalnie 12 pkt, proponowana samokontrola 10/12. Nie zmieniono kryterium z §7 rozdziału głównego ani banku egzaminacyjnego. Nieuprawnione rozpoznanie, uznanie braku za wynik ujemny lub opóźnienie fachowej pomocy wymagają ponownego omówienia fikcyjnej karty.
+
+### 8. 🌍 Źródła i materiały uzupełniające
+
+Zweryfikowane 25.12.2026.
+
+- [A] Goyal G i wsp. International expert consensus recommendations for the diagnosis and treatment of Langerhans cell histiocytosis in adults. Blood 2022, tabela 2: https://pmc.ncbi.nlm.nih.gov/articles/PMC11022927/
+- [B] Orphanet, PLCH ORPHA:687733: https://www.orpha.net/en/disease/detail/687733?mode=name&name=PLCH
+- [C] Chinese expert consensus on the diagnosis and treatment of adult LCH, 2025 (abstrakt, Chiny): https://pubmed.ncbi.nlm.nih.gov/40623897/
+- [D] Orphanet, klasyfikacja rzadkich chorób oddechowych, LCH i podtypy: https://www.orpha.net/en/disease/classification/sibling/162655?entry=97287&mode=name&orphaCode=389&plus=1&search=Orphanet+classification+of+rare+endocrine+diseases
+- [E] Orphanet, wycofany wpis historyczny ORPHA:99874: https://www.orpha.net/en/disease/detail/99874
+- PL 🇵🇱 Orphanet, aktualny wpis w języku polskim: https://www.orpha.net/pl/disease/detail/687733?mode=name&search=
+- CZ 🇨🇿 Orphanet, czeska nazwa i identyfikator (opis odsyła do wersji angielskiej): https://www.orpha.net/cs/disease/detail/687733
+- USA: National Cancer Institute, LCH Treatment PDQ, kontekst kliniczny dla personelu: https://www.cancer.gov/types/langerhans/hp/langerhans-treatment-pdq . Nie jest instrukcją dla uczestnika kursu.
+- 🎬 Histiocytosis Association, webinar „Pulmonary Langerhans cell histiocytosis: Gathering Patients' Views”, 21.01.2025: https://www.youtube.com/watch?v=OFCBcRJCg2k . Zweryfikowany nadawca, tytuł i data wydarzenia w opisie filmu; nie pełne odtworzenie i nie potwierdzenie praw do kopiowania. Materiał służy refleksji nad perspektywą osób żyjących z chorobą, nie ustalaniu klasyfikacji lub leczenia. Alternatywa tekstowa: lektura [B] oraz wskazanie dwóch różnic pomiędzy opisem choroby i pytaniem o potrzeby konkretnej osoby.
+
+Recenzja pulmonologa i specjalisty chorób histiocytowych, aktualizacja nomenklatury w przyszłości oraz próba importu Moodle pozostają otwarte. Nie wykonywano badań klinicznych ani rzeczywistego kodowania dokumentacji.
