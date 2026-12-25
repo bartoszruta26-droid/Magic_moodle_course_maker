@@ -1,0 +1,71 @@
+::NATU_111_1_01_Mianownik::W archiwum Q sześć czerwonych kart znajduje się wśród dwustu. Jaki jest odsetek? {
+=3%#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~6%#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~1,5%#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_02_Roznica::A ma 30%, B ma 15%. Jaka jest różnica A minus B? {
+=15 punktów procentowych#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~100 punktów procentowych#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~2 punkty procentowe#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_03_Iloraz::A ma 3%, B ma 1,5%. Jaki jest iloraz A do B? {
+=2#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~1,5#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~0,5#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_04_Bazowa::Dwa archiwa mają równy iloraz częstości. Co może być różne? {
+=Różnica bezwzględna#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~Zawsze identyczna różnica#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~Zawsze identyczna częstość B#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_05_Dopelnienie::A ma 20% czerwonych kart, B ma 10%. Jaki jest iloraz dla kart bez czerwonej naklejki przy kompletnych danych? {
+=80 podzielone przez 90#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~90 podzielone przez 80#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~1 podzielone przez 2#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_06_Zero::A ma 8%, a B ma 0% w kompletnym zbiorze. Jaki jest status ilorazu? {
+=Nieokreślony z powodu zerowego mianownika#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~Równy 8#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~Równy zero#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_07_Znane::Cztery czerwone karty wśród czterdziestu o znanym statusie. Jaki jest odsetek wśród znanych? {
+=10%#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~8%#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~4%#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_08_Granice::Cztery czerwone karty, trzydzieści sześć pozostałych i dziesięć nieznanych. Jaki jest zakres wśród pięćdziesięciu? {
+=8% do 28%#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~10% do 10%#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~0% do 8%#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_09_Brak::Co oznacza brak dokumentacji o niekorzystnych zdarzeniach? {
+=Nie znamy ich częstości na podstawie raportu#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~Zdarzenia nie wystąpiły#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~Zdarzenia dotyczyły każdej karty#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_10_Zakres::Raport opisuje wyłącznie naklejki bez definicji ich znaczenia. Co można stwierdzić? {
+=Częstość oznaczenia w opisanych grupach#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~Skuteczność kliniczną#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~Bezpieczeństwo programu#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_11_Wzgledna::Wzrost z 15% do 30% oznacza jaką względną zmianę względem niższego odsetka? {
+=100%#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~15%#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~30%#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_111_1_12_Bezpieczenstwo::Czy papierowe zadanie pozwala zalecić odstawienie terapii? {
+=Nie, nie stanowi dowodu klinicznego ani uprawnienia#Poprawnie. Zachowaj dokładną definicję i zakres danych.
+~Tak, jeśli iloraz wynosi dwa#Sprawdź mianownik, definicję oraz ograniczenia informacji.
+~Tak, gdy nie opisano szkód#Wróć do odpowiedniego papierowego przykładu.
+}
