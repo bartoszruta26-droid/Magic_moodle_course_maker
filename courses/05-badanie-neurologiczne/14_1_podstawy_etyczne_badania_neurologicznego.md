@@ -395,6 +395,111 @@ W neurologii szczególne znaczenie mają informacje o padaczce, zaburzeniach poz
 
 Informacje powinny być udostępniane tylko osobom uprawnionym i w zakresie niezbędnym do konkretnego celu. Członek zespołu opiekującego się pacjentem może potrzebować określonych danych, ale nie oznacza to prawa do przeglądania całej dokumentacji bez związku z wykonywanymi zadaniami. Pracownik techniczny lub administracyjny może uzyskać dostęp wyłącznie w granicach upoważnienia i niezbędności.
 
+#### 9.3.1. 🔐 Warsztat: cel, zakres i odbiorca — minimalizacja bez utraty istotnej informacji
+
+**Cel dydaktyczny:** uczestnik potrafi odróżnić uprawnienie do określonej operacji od technicznej możliwości wykonania jej, ustalić faktycznie potrzebny zakres informacji w umownym ćwiczeniu oraz rozpoznać, kiedy jedna wspólna wiadomość zawierałaby więcej danych, niż potrzebuje każdy z jej odbiorców. W rezultacie przygotowuje neutralną notatkę o niejasnym zakresie, zamiast uznawać nieznany status za udzielone upoważnienie.
+
+Materiał dotyczy etycznego rozumowania organizacyjnego. Nie jest procedurą udostępniania rzeczywistej dokumentacji medycznej ani poradą prawną dla konkretnej placówki. Wszelkie przykłady to papierowe karty fikcyjnej wystawy. Nie używamy danych osobowych, nazwisk pacjentów, rozpoznań, dokumentów medycznych, prawdziwych systemów informatycznych ani urządzeń. Nie wysyłamy niczego do rzeczywistych odbiorców. Prawidłowe rozwiązanie zadania nie uprawnia do samodzielnego rozstrzygania wątpliwości prawnych.
+
+##### 🧠 Podstawy: trzy pytania, których nie można połączyć
+
+Pierwszym pytaniem jest **cel**: dlaczego dana operacja ma zostać wykonana? Drugim jest **uprawnienie**: kto, na jakiej podstawie i w jakiej roli może tę operację wykonać? Trzecim jest **zakres**: które elementy informacji są potrzebne do konkretnego, uzasadnionego celu i kto ma je otrzymać? Żadne z tych pytań nie zastępuje pozostałych. Osoba może mieć uzasadnioną potrzebę określonych danych, ale nie mieć odpowiedniego uprawnienia. Może również mieć pewien zakres uprawnień, ale nie potrzebować wszystkich dostępnych informacji w ramach bieżącego zadania.
+
+W rozporządzeniu 2016/679, zwanym RODO, art. 5 ust. 1 lit. b i c określa odpowiednio zasady ograniczenia celu oraz minimalizacji danych. Art. 9 odnosi się do szczególnych kategorii danych osobowych, do których należą informacje dotyczące zdrowia. Podstawa przetwarzania wymaga odrębnej oceny, m.in. odpowiednich przesłanek art. 6 i, gdy ma zastosowanie, art. 9 [A]. Samo rozpoznanie ograniczenia celu nie rozstrzyga legalności każdego konkretnego ujawnienia. Upoważnienie, zgoda, prawo do informacji i prawo dostępu do dokumentacji są pojęciami związanymi z odrębnymi ramami prawnymi; nie wolno używać ich zamiennie.
+
+W opiece zdrowotnej niezbędny zakres informacji nie zawsze oznacza minimalną liczbę wyrazów. Przekaz może być krótki, ale pozbawiony kluczowego kontekstu, daty albo statusu oceny. Etycznym celem jest odpowiednio chroniona, rzetelna i wystarczająca informacja, a nie mechanicznie najkrótszy dokument. Minimalizacja nie pozwala samowolnie usuwać elementów dokumentacji wymaganych przepisami ani ograniczać prawa pacjenta do dostępu. Sytuacje zagrożenia życia również podlegają odrębnym regulacjom i zasadom postępowania; nie stosujemy papierowych ćwiczeń w miejsce uzyskania niezwłocznej pomocy.
+
+Rzecznik Praw Pacjenta podkreśla potrzebę ochrony informacji związanych z pacjentem oraz znaczenie uprawnień do uzyskania dokumentacji [B,C]. W sytuacji rzeczywistej ustalenie odpowiedniej podstawy, zakresu i sposobu udostępnienia należy do właściwych osób działających zgodnie z prawem i procedurami danego podmiotu. W razie wątpliwości należy skorzystać z właściwej konsultacji, np. z osobą odpowiedzialną za dokumentację lub ochronę danych, bez ujawniania informacji przypadkowym odbiorcom.
+
+| Pojęcie | Pytanie na papierowej karcie | Czego nie dowodzi odpowiedź |
+|---|---|---|
+| Dostępność | Czy kartę można znaleźć lub odczytać? | Nie dowodzi uprawnienia do jej udostępnienia. |
+| Uprawnienie | Czy określona rola ma potwierdzony zakres operacji? | Nie dowodzi bieżącej potrzeby każdego pola. |
+| Potrzeba | Jakie informacje służą określonemu celowi? | Nie ustanawia podstawy ani uprawnienia. |
+| Odbiorca | Kto uzyska treść po wykonaniu operacji? | Sama znajomość adresu nie dowodzi właściwego zakresu. |
+| Wersja | Który dokument lub zakres jest aktualny? | Nie dowodzi automatycznie zgodności starszej kopii. |
+
+##### 📚 Przykład rozwiązany: trzy teczki dla organizatorów wystawy
+
+Fikcyjna karta wystawy posiada sześć oznaczonych pól A–F. Pola nie zawierają danych osób i nie odwzorowują medycznego formularza. W modelu odróżniamy dwa zbiory: P, czyli pola potrzebne do danej czynności, oraz U, czyli pola, których odczyt przez daną rolę został potwierdzony w umownym regulaminie ćwiczenia. Ten regulamin jest wymyślony wyłącznie na potrzeby zajęć.
+
+| Pole | Umowna zawartość |
+|---|---|
+| A | Numer sali na planie |
+| B | Wykaz ilustracji |
+| C | Termin przygotowania ekspozycji |
+| D | Projekt etykiety sali |
+| E | Liczba drukowanych afiszy |
+| F | Kolor koperty archiwum |
+
+| Rola fikcyjna | P: pola potrzebne | U: pola z potwierdzonym prawem odczytu |
+|---|---|---|
+| R1 | A, B | A, B, C |
+| R2 | B, D | B, D, E |
+| R3 | C, E, F | C, E; F nieustalone |
+
+W pierwszej kolejności rozpatrujemy role osobno. R1 potrzebuje potwierdzonych pól A i B, natomiast dodatkowe uprawnienie do C nie tworzy bieżącej potrzeby tego pola. R2 potrzebuje B i D. Pole E jest wprawdzie dostępne w przypisanej roli, ale nie należy do celu zadania R2. R3 potrzebuje C, E i F; potwierdzono uprawnienie tylko do C i E, a status F pozostaje nieustalony. Nie wolno z tego wyciągać wniosku, że F jest zakazane na zawsze, ani że jest automatycznie dozwolone. Należy odnotować brak potwierdzenia, a decyzję o zakresie przekazać właściwej roli.
+
+Wykonanie ćwiczenia nie polega na ograniczeniu kart wszystkich ról do tej samej wspólnej liczby pól. Zbiory różnią się znaczeniem, a dwa pola mogą stanowić wystarczający zakres dla jednego zadania, lecz nie dla innego. Zapis „R1: A, B — potrzeba i uprawnienie potwierdzone; R2: B, D — potrzeba i uprawnienie potwierdzone; R3: C, E — potrzeba i uprawnienie potwierdzone, F — wymaga wyjaśnienia” wskazuje dokładny zakres. Nie wyciąga się z niego wniosku o uprawnionych rolach w rzeczywistej placówce.
+
+Następnie organizator chce przygotować jedną wspólną kartę dla R1 i R2, obejmującą obie potrzeby. Suma zbiorów P1 i P2 to A, B, D. Jednak A nie należy do potwierdzonego zakresu R2, a D nie należy do potwierdzonego zakresu R1. Jeśli oba zespoły otrzymają pełną treść tej wspólnej karty, każdy otrzyma pole, którego nie ma w swoim zakresie. To, że wszyscy odbiorcy są znani i mają pewne uprawnienia, nie oznacza, że każdy ma uprawnienie do całej wspólnej treści.
+
+Zbiór wspólny dla potwierdzonych potrzeb R1 i R2 obejmuje tylko B. Wspólna treść ograniczona do B nie ujawnia dodatkowych pól, ale nie spełnia pełnych potrzeb obu odbiorców. Zatem sama minimalizacja do części wspólnej może także spowodować utratę informacji potrzebnej do ustalonego celu. W papierowym modelu osobne karty A, B oraz B, D pozwalają zachować zakres obu ról. Gdy plan przewiduje dodatkową treść dla danej roli, należy rozpatrywać ją względem określonego celu i potwierdzonych warunków. Nie jest to instrukcja wysyłania dokumentacji medycznej; chodzi o zrozumienie struktury informacji.
+
+##### 🧩 Przykład drugi: nieznany status a aktualna wersja
+
+W archiwum znajdują się dwa historyczne formularze: V1 i V2. V1 opisuje zadanie R1 z polami A i B. V2 przedstawia nowy zakres B, D; należy jeszcze ustalić, czy wersja ta weszła w życie. Osoba prowadząca nie ma informacji o jej zatwierdzeniu ani dacie obowiązywania. Sam fakt, że V2 wydrukowano później, nie dowodzi, iż zastąpiła V1. Może to być projekt, wydruk próbny albo aktualizacja oczekująca na potwierdzenie. Nie wolno również przyjąć, że dawne uprawnienia pozostają zawsze aktualne tylko dlatego, że istnieje ich kopia.
+
+Przykładowy wpis: „Dostępny formularz V2 zawiera inny zakres niż V1, bez potwierdzonego statusu obowiązywania. Potrzeba odczytu B i D jest zapisana w projekcie. Zakres aktualnego uprawnienia dla D pozostaje nieustalony. Należy uzyskać potwierdzenie od odpowiedzialnej osoby”. Nie dopisujemy, że R1 naruszyła regulamin, ponieważ nie ma informacji, że wykonano jakąkolwiek operację.
+
+Warto dodać do teczki trzy odrębne pola: data utworzenia dokumentu, status potwierdzenia i zakres, którego dotyczy. Informacje te są potrzebne do porównania wersji w ćwiczeniu. W rzeczywistej opiece należy dodatkowo uwzględnić lokalne procedury, przepisy o dokumentacji oraz prawa pacjenta, które mogą narzucać inne elementy i reguły przechowywania. Nie zastępujemy ich autorskim formularzem.
+
+##### 🗺️ Diagram analizy papierowego zakresu
+
+~~~mermaid
+flowchart TD
+    A["Określ cel umownego zadania"] --> B["Ustal potrzebne pola"]
+    B --> C["Ustal potwierdzoną rolę, zakres i wersję"]
+    C --> D{"Czy każde potrzebne pole ma potwierdzony status?"}
+    D -->|"Nie lub nie wiadomo"| E["Zapisz konkretną lukę i skieruj pytanie"]
+    D -->|"Tak"| F["Sprawdź zakres dla każdego odbiorcy"]
+    F --> G{"Czy wspólna karta zawiera wyłącznie potrzebne pola?"}
+    G -->|"Nie"| H["Rozpatrz odrębne zakresy kart"]
+    G -->|"Tak"| I["Opisz uzasadniony zakres"]
+~~~
+
+Alternatywa tekstowa: po określeniu celu ustal potrzebne pola, rolę, potwierdzony zakres i aktualność wersji. Brak potwierdzenia zapisz zamiast zgadywać. Sprawdź każdy zakres osobno, zanim uznasz wspólną kartę za odpowiednią. Jeżeli karta zawiera niepotrzebne pola dla części odbiorców, przeanalizuj odrębne zakresy. Powyższy schemat dotyczy jedynie modelu ćwiczeniowego i nie wyznacza procedur ujawniania rzeczywistych informacji.
+
+##### ✍️ Zadania indywidualne
+
+**Zadanie 1.** Role P i Q w papierowym archiwum mają odpowiednio potrzeby A, C, D oraz C, E. Uprawnienie P obejmuje A, C, D, F, a Q obejmuje C, E. Wyznacz potrzebne i potwierdzone pola dla każdej roli, część wspólną oraz sumę ich potrzeb. Wyjaśnij, dlaczego przesłanie całej sumy każdemu odbiorcy przekracza przypisany zakres przynajmniej jednej roli.
+
+**Zadanie 2.** Rola S potrzebuje B, D i F, a dostarczona karta uprawnień jednoznacznie wymienia tylko B i F. Regulamin ćwiczenia pozostawia status D otwarty. Zapisz, które pola mają potwierdzony status, a w którym miejscu wymagana jest dodatkowa informacja. Nie używaj określenia „zakazane” dla pola nieustalonego.
+
+**Zadanie 3.** Dwa formularze mają identyczny tytuł. Pierwszy został zatwierdzony w dniu 2 i wymienia A, B. Drugi wydrukowano w dniu 5 i wymienia C, D, ale nie ma daty ani statusu zatwierdzenia. Przygotuj trzyzdaniową notatkę. Wyjaśnij różnicę między późniejszą datą wydruku i potwierdzonym wejściem w życie. Nie przesądzaj, że wykonano ujawnienie.
+
+**Zadanie 4.** Dla ról M i N potrzeby obejmują odpowiednio A, B, C oraz B, C, D. Wspólna karta zawiera tylko B. Czy ograniczono ją do potrzeby wspólnej? Czy jest wystarczająca? Zidentyfikuj brakujące pola w obu zakresach. Zaznacz, że nawet prawidłowe ustalenie potrzeb nic nie mówi o uprawnieniu do konkretnej operacji, jeśli nie podano odpowiednich potwierdzeń.
+
+##### ✅ Klucz i rubryka
+
+1. Potrzebne i potwierdzone pola P to A, C, D; Q to C, E. Część wspólna to C. Suma to A, C, D, E. P nie ma potwierdzonego uprawnienia do E, Q nie ma do A i D. Pole F, choć potwierdzone dla P, nie należy do potrzeby.
+2. B i F są potwierdzone i potrzebne. Status D wymaga wyjaśnienia; nie można dopisywać do zakresu potwierdzonego ani formułować zakazu, którego karta nie przewiduje. Dokumentacja powinna wskazać lukę bez fałszywego twierdzenia.
+3. „Formularz pierwszy ma potwierdzenie zatwierdzenia z dnia 2. Drugi jest późniejszym wydrukiem o innym zakresie, lecz nie potwierdzono jego obowiązywania. Potrzebna jest informacja o obowiązującej wersji i nie ma danych o wykonaniu operacji”.
+4. B należy do wspólnych potrzeb, ale część wspólna jest większa: B i C. Brakuje A i C dla M oraz C i D dla N. Samo określenie potrzeby nie ustanawia uprawnienia do przekazania któregokolwiek pola.
+
+Maksymalnie 12 punktów: po trzy za zakresy indywidualne i wspólne, odróżnienie nieustalonego statusu, zachowanie historii wersji, kompletność potrzeb i rozróżnienie uprawnień. Dwa punkty oznaczają zasadniczo poprawne rozwiązanie z drobnym brakiem, jeden częściowe zrozumienie, zero brak realizacji. Nie jest to skala oceny prawnej, lecz rubryka dydaktyczna. Nieuprawnione ujawnianie rzeczywistych danych stanowi błąd krytyczny niezależnie od wyniku punktowego. Powtórkę wykonuje się wyłącznie z nowymi kartami fikcyjnymi.
+
+##### Źródła i materiały uzupełniające
+
+- [A] UE, [Rozporządzenie (UE) 2016/679, wersja EN–PL](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32016R0679), art. 5, 6 i 9.
+- [B] Rzecznik Praw Pacjenta, Polska, [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji).
+- [C] Rzecznik Praw Pacjenta, [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej); nie utożsamiać minimalizacji z ograniczaniem tych praw.
+- Europejska Rada Ochrony Danych, UE, [Data protection basics](https://www.edpb.europa.eu/sme/learn-the-basics/data-protection-basics_en), materiał dotyczący ogólnych zasad, nie procedury klinicznej.
+- Europejski Inspektor Ochrony Danych (EDPS), UE, [Data Protection ExPLAINed #4 — Individual Data Protection Rights and Special Categories](https://www.youtube.com/watch?v=uQeKVE05IgU), 8.05.2024, angielskojęzyczny materiał edukacyjny o prawach i szczególnych kategoriach danych.
+- EDPS, [Data Protection ExPLAINed #1 — Lawfulness, Accountability and Confidentiality](https://www.youtube.com/watch?v=Eq_Wn06nWaQ), 8.05.2024, angielskojęzyczny materiał społecznościowy. Służy omówieniu odrębności legalności i poufności.
+
+Adresy i publiczne opisy sprawdzono 25.12.2026. Nie odtwarzano całych nagrań, nie kopiowano ich i nie potwierdzano praw do ich osadzania. Materiały wideo nie stanowią wykładni prawa. Zastosowanie do rzeczywistej opieki wymaga aktualnej weryfikacji prawnej i właściwej konsultacji. Render Mermaid po imporcie do Moodle pozostaje niepotwierdzony.
+
 ### 9.4. Rodzina i osoby bliskie
 
 Bliskość rodzinna nie jest automatycznym upoważnieniem do otrzymywania wszystkich informacji o stanie zdrowia dorosłego pacjenta. Należy ustalić, jakie informacje pacjent chce przekazać, komu i w jakim zakresie. W razie braku możliwości uzyskania stanowiska pacjenta trzeba stosować odpowiednie przepisy, a nie przyjmować, że każda osoba przedstawiająca się jako krewny jest uprawniona do uzyskania danych.
