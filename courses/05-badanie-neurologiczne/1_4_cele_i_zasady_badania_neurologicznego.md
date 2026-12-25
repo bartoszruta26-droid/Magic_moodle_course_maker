@@ -980,6 +980,110 @@ Poniższe źródła służą do dalszego pogłębiania wiedzy. Wytyczne należy 
 
 ---
 
+
+## 23. 🧭 Warsztat pogłębiony: co było wiadomo w chwili oceny, a co dopiero później?
+
+**Cel:** uczestnik potrafi odróżnić czas zaistnienia zdarzenia od czasu uzyskania wiadomości o nim, uporządkować zapisy według tego, co było dostępne na kolejnych etapach oceny, oraz przygotować krótką aktualizację bez przypisywania wcześniejszemu obserwatorowi wiedzy, której wówczas nie posiadał. Czas przewidywany: 45–60 minut. Materiały: papier, ołówek i fikcyjne karty dokumentów. Nie wykonujemy badań neurologicznych na uczestnikach, nie odtwarzamy objawów ani manewrów, nie wydajemy decyzji medycznych. Wszystkie osoby, zdarzenia, godziny i zapisy są fikcyjne.
+
+### 📚 Teoria: perspektywa w czasie i rzetelność rozumowania
+
+Gdy czytamy kompletną dokumentację po zakończeniu opieki, dysponujemy często wynikami i informacjami, których zespół nie znał w momencie pierwszego wywiadu. Łatwo wówczas uznać, że późniejszy wniosek był oczywisty od samego początku. Taka interpretacja zaciera różnicę między tym, co rzeczywiście można było ustalić na wcześniejszym etapie, a tym, co stało się wiadomo dopiero dzięki kolejnym zdarzeniom albo nowym informacjom.
+
+AHRQ w materiałach dotyczących poprawy bezpieczeństwa rozpoznawania, między innymi w opracowaniu Calibrate Dx [12], zwraca uwagę na ocenę rozumowania na tle informacji dostępnych w danej chwili, a nie tylko późniejszego wyniku. Nie oznacza to, że każdą wcześniejszą decyzję należy z góry uznać za właściwą. Należy odróżnić wiadomość jeszcze niedostępną od takiej, która była dostępna i mogła wymagać odpowiedniego uwzględnienia. Ustalenie tego w rzeczywistej opiece należy do właściwych zespołów, działających na podstawie obowiązujących procedur i kompetencji. Nasze ćwiczenie uczy wyłącznie czytania papierowych zapisów.
+
+Rozdział 1.4 przedstawia cele, bezpieczeństwo, dobranie zakresu i uczciwą niepewność jako podstawy badania neurologicznego. Pogłębiamy te zasady przez analizę zmian dostępności danych. Nie jest to ćwiczenie z ustalania etiologii. Będziemy jedynie nazywać to, co zapisano, kolejność informacji, pochodzenie wiadomości oraz zakres nieustalonego kontekstu. Stan osoby może się zmieniać i nowe objawy mogą wymagać ponownej oceny pilności nawet wtedy, gdy wcześniejsza informacja nie sugerowała takiej potrzeby.
+
+Warto odróżnić cztery informacje czasowe:
+
+| Pole | Co opisuje | Przykładowa pomyłka |
+| --- | --- | --- |
+| Czas zdarzenia | Moment, w którym dane zdarzenie miało miejsce według źródła | Utożsamianie czasu sporządzenia notatki z chwilą zdarzenia |
+| Czas rejestracji | Moment wpisania informacji do dokumentu | Założenie, że każda wcześniejsza osoba już ją znała |
+| Czas udostępnienia | Moment, od którego informacja mogła być dostępna konkretnemu odbiorcy | Traktowanie dostępności dokumentu w jednym miejscu jako dowodu dostępu w innym |
+| Czas potwierdzonego zapoznania | Chwila, w której istnieje podstawa do stwierdzenia, że odbiorca poznał określoną treść | Utożsamienie samego przesłania z przeczytaniem lub zrozumieniem |
+
+Przy pomocy tych pól można określić, czy wiadomość była dostępna, jeszcze niedostępna, przeczytana, czy też jej status nie został ustalony. Nie wolno z samego braku potwierdzenia odczytu wyciągnąć wniosku, że odbiorca na pewno nic nie wiedział. Informacja mogła zostać przekazana innym kanałem, którego nie uwzględniono w kopii. Z kolei stwierdzenie, że wiadomość była dostępna, nie jest dowodem, że została przeczytana. Rozróżnienie to pomaga prawidłowo formułować pytania do właściwego zespołu, bez nieuzasadnionych oskarżeń albo automatycznego usprawiedliwiania działań.
+
+### 🧩 Model: trzy koperty i kolejne pytania
+
+Przygotuj trzy kartki reprezentujące kolejne fikcyjne etapy. W kopercie pierwszej zapisz informację A: „o 09:00 osoba podała trudność w wykonywaniu pewnej czynności; brak danych o jej dokładnym początku”. Koperta druga zawiera informację B: „o 09:20 pojawiła się notatka świadka; zauważona przez świadka zmiana nastąpiła według jego relacji około 08:40”. Koperta trzecia zawiera informację C: „o 10:00 właściwa osoba odczytała dodatkowy zapis dotyczący okoliczności tej czynności”.
+
+Otwarcie pierwszej koperty reprezentuje stan wiedzy o 09:00. Nie dopisuj do niej informacji z drugiej i trzeciej. Po otwarciu drugiej koperty zwróć uwagę, że relacja opisuje wydarzenie z około 08:40, choć stała się dostępna o 09:20. Zdarzenie jest wcześniejsze niż rozmowa, ale wiadomość o nim jest późniejsza. Po otwarciu trzeciej koperty należy zaktualizować pytanie i dotychczasowe podsumowanie, zachowując pochodzenie i kolejność informacji.
+
+To ćwiczenie nie wymaga odgrywania osoby z objawami ani weryfikowania jej sprawności. Używamy kart, aby odróżnić czas zdarzenia, wiadomości i decyzji. Nie przypisujemy nikomu rozpoznania z opisu. W rzeczywistej sytuacji nowe nagłe zaburzenia mowy lub inne objawy sugerujące udar wymagają pilnej reakcji [1,13]. W Polsce należy niezwłocznie wezwać pomoc pod 112 albo 999 przy podejrzeniu udaru; nie odkładać wezwania na czas wyjaśniania chronologii lub uzupełniania formularzy.
+
+### 🔎 Przykład rozwiązany krok po kroku
+
+Otrzymujemy trzy fikcyjne dokumenty dotyczące zadania oznaczonego Z. Od początku nie znamy żadnej klinicznej przyczyny trudności; celem jest wyłącznie poprawne odczytanie kart.
+
+| Dokument | Zdarzenie | Wpis | Udostępnienie obserwatorowi X | Potwierdzenie zapoznania X |
+| --- | --- | --- | --- | --- |
+| A | 08:55 – rozmowa o trudnościach | 09:00 | 09:00 | 09:05 |
+| B | Około 08:40 – relacja świadka o zauważeniu zmiany | 09:18 | 09:20 | 09:24 |
+| C | 09:10 – zapis dotyczący warunków zadania | 09:12 | 09:12 | brak |
+
+Odczytaj najpierw, co było dostępne w chwili modelowego przekazania o 09:08. A zostało udostępnione o 09:00 i potwierdzono zapoznanie o 09:05. B zostało udostępnione dopiero o 09:20, C o 09:12. W ramach trzech dokumentów tylko A było wtedy dostępne. Nie można uznać, że X znał treść B tylko dlatego, że B opisuje wydarzenie wcześniejsze od A.
+
+Przy przekazaniu o 09:15 dostępne są dokumenty A i C. Odczyt A jest potwierdzony. C jest dostępne, ale brak potwierdzenia odczytu; nie wiadomo, czy X rzeczywiście poznał jego treść. B nadal nie zostało udostępnione. Przy przekazaniu o 09:25 wszystkie trzy dokumenty są dostępne, odczyt A i B potwierdzono, odczyt C wciąż pozostaje nieustalony.
+
+Prawidłowy opis zmiany między 09:08 a 09:25: „Do informacji z rozmowy A dołączyła relacja świadka B, w której wskazano wcześniejszy moment zauważenia trudności. Dostępny stał się także dokument C dotyczący warunków zadania, lecz brak potwierdzenia zapoznania w udostępnionej kopii. Nie ustalono z tego rzeczywistego początku ani przyczyny trudności”. Taki komunikat aktualizuje stan wiedzy i nie twierdzi, że wcześniejsza osoba dysponowała późniejszymi zapisami.
+
+Nie przepisujemy godzin wstecz do starszego dokumentu, żeby pozornie wszystkie formularze się zgadzały. Można wskazać datę i źródło nowej informacji w odrębnym aktualizującym wpisie. Właściwa osoba w realnej opiece stosuje do tego obowiązujące zasady dokumentacji.
+
+```mermaid
+flowchart TD
+ A["Ustal rozpatrywany moment i odbiorcę"] --> B["Sprawdź czas zdarzenia, wpisu i udostępnienia"]
+ B --> C{"Dokument dostępny w tamtym momencie?"}
+ C -->|"Nie"| D["Nie przypisuj treści wcześniejszemu odbiorcy"]
+ C -->|"Nie ustalono"| E["Zachowaj brak informacji o dostępności"]
+ C -->|"Tak"| F{"Potwierdzenie zapoznania?"}
+ F -->|"Tak"| G["Odnotuj potwierdzoną treść w tamtym momencie"]
+ F -->|"Brak"| H["Dostępny, ale odczyt nieustalony"]
+ D --> I["Zaktualizuj opis i zachowaj wcześniejsze wersje"]
+ E --> I
+ G --> I
+ H --> I
+ I --> J["Przekaż nowe informacje bez opóźniania pilnej pomocy"]
+```
+
+**Opis alternatywny:** zacznij od wskazania konkretnego momentu i odbiorcy. Sprawdź nie tylko czas zdarzenia, ale też zapis i dostęp dokumentu. Jeśli dokument nie był dostępny, unikaj przypisywania jego treści wcześniejszemu etapowi. Jeśli był dostępny, rozróżnij potwierdzony odczyt od nieustalonego. Aktualizuj podsumowanie z zachowaniem historii; w sytuacji pilnej nie czekaj na uzupełnienie osi czasu.
+
+### ✍️ Praktyka samodzielna na fikcyjnych danych
+
+1. **Wcześniejsze zdarzenie, późniejsza wiadomość.** Zapis L dotyczy wydarzenia z 08:00, został wpisany o 09:00 i udostępniony obserwatorowi Y o 09:10, odczyt potwierdzono o 09:15. Zapis M dotyczy zdarzenia z 08:30, wpisano go i udostępniono o 08:35, odczyt potwierdzono o 08:36. Który dokument mógł być wykorzystany przez Y w rozmowie o 08:45? Czy można twierdzić, że znał L z samego wcześniejszego czasu zdarzenia?
+2. **Informacja dostępna, ale niepotwierdzona.** Zapis N udostępniono o 10:10, odczyt nieustalony. Zapis O udostępniono o 10:20, odczyt potwierdzono o 10:22. Rozmowa odbyła się o 10:15. Ustal status obu kart w chwili rozmowy i napisz jedno zdanie, które nie przypisuje Y ani wiedzy, ani jej braku bez podstaw.
+3. **Zmiana podsumowania bez zacierania historii.** W zapisie P o 11:00 podano, że moment zauważenia trudności nie jest znany. O 11:30 udostępniono dodatkową relację świadka, który moment określił jako około 10:45; odczyt potwierdzono o 11:35. Napisz aktualizację o 11:40. Czy należy zmienić pierwotny zapis o 11:00, tak jakby informacja była znana już wtedy?
+4. **Nowe sygnały alarmowe.** Fikcyjna karta Q o 12:00 nie opisuje żadnego nowego objawu; w 12:10 pojawia się informacja o nagłym osłabieniu kończyny i niewyraźnej mowie. Kolejny dokument z potwierdzeniem okoliczności będzie dostępny dopiero o 12:30. Wskaż, co stanowi właściwy priorytet organizacyjny w tej scenie, bez prowadzenia prób i bez ustalania rozpoznania. Napisz komunikat o dwóch zdaniach.
+
+### ✅ Odpowiedzi modelowe i uzasadnienie
+
+1. M był dostępny przed 08:45, a jego odczyt potwierdzono o 08:36. L nie był wtedy dostępny drogą opisaną w zadaniu. Wcześniejszy czas wydarzenia L nie świadczy o wcześniejszej wiedzy o nim. Nie można jednak rozstrzygać, że Y nie uzyskał żadnej informacji innym kanałem, którego nie opisano.
+2. N był dostępny, ale brak potwierdzenia zapoznania. O udostępniono po rozmowie, więc nie należał do dostępnych dokumentów w 10:15. Krótki wpis: „N dostępny o 10:10, odczyt nieustalony; O udostępniony dopiero o 10:20. Z kopii protokołu nie rozstrzygamy, jaka treść N była wtedy znana Y”.
+3. Aktualizacja: „O 11:40 po zapoznaniu się z dodatkową relacją odnotowano, że świadek zauważył trudność według własnej relacji około 10:45. Informację udostępniono o 11:30, odczyt potwierdzono 11:35. To nie jest pewne ustalenie pierwszej chwili wystąpienia objawu”. Zachowujemy zapis pierwotny, ponieważ odpowiadał innemu stanowi informacji. Nie przenosimy wiedzy późniejszej wstecz.
+4. Najpierw potrzebna jest natychmiastowa reakcja właściwego zespołu lub wezwanie pomocy, bez czekania na dokument o 12:30. W rzeczywistej sytuacji podejrzenia udaru poza placówką należy niezwłocznie dzwonić pod 112 albo 999. Modelowy komunikat: „Nowa informacja o nagłym osłabieniu kończyny i niewyraźnej mowie wymaga natychmiastowej fachowej oceny. Dodatkowe dokumenty są w trakcie uzyskiwania i nie mogą opóźniać pomocy”.
+
+### 📊 Kryteria samooceny (12 punktów)
+
+Przyznaj po 2 punkty za: rozróżnienie zdarzenia, wpisu, dostępności i potwierdzonego odczytu; poprawne wskazanie dokumentu dostępnego we właściwej chwili; zachowanie nieustalonego statusu odczytu; poprawną aktualizację z zachowaniem wcześniejszej informacji; neutralną komunikację bez przypisywania nieznanej wiedzy i intencji; zaznaczenie priorytetu pomocy bez ryzykownej propozycji procedury. Jeden punkt oznacza odpowiedź częściową, zero brak danego elementu. Opóźnianie koniecznej pomocy, proponowanie samodzielnego rozpoznania lub ukrywania wcześniejszej notatki wymaga korekty przed dalszą nauką niezależnie od sumy punktów.
+
+### 📖 Słownik
+
+**Perspektywa retrospektywna** oznacza czytanie zdarzeń z późniejszą wiedzą. **Dostępność informacji** opisuje możliwość korzystania z niej przez danego odbiorcę; nie przesądza odczytu. **Potwierdzony odczyt** jest dowodem zapoznania się z wiadomością, ale nie zawsze dowodem pełnego zrozumienia. **Aktualizacja** w tym ćwiczeniu oznacza dodanie późniejszej informacji z jej pochodzeniem i czasem bez podmieniania wcześniejszej wiedzy.
+
+Rozumowanie kliniczne pozostaje procesem, który może wymagać zmiany, gdy pojawią się nowe dane. Rzetelny opis tego, czego w danym momencie nie ustalono, umożliwia poprawę przekazania informacji oraz bezpieczne reagowanie na nowe okoliczności. Nie jest dowodem braku staranności ani rozstrzygnięciem o odpowiedzialności konkretnej osoby.
+
+### 🌍 Źródła i materiały uzupełniające
+
+12. Agency for Healthcare Research and Quality, USA. [Calibrate Dx: A Resource to Improve Diagnostic Decisions](https://www.ahrq.gov/sites/default/files/publications2/files/calibrate-dx-guide.pdf), 2022. Materiał do uczenia się z przebiegu decyzji diagnostycznych; stosujemy zasadę rozróżnienia danych w czasie, nie wykonujemy audytów realnej opieki.
+13. Portal pacjent.gov.pl. [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar). Oficjalna informacja polska o nagłych objawach i konieczności wezwania pomocy. 
+14. AHRQ. [Types of Evidence Used to Assess Diagnosis](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-terminology4.html). Materiał metodologiczny, wskazuje odrębne rodzaje informacji i ich ograniczenia przy ocenie procesu.
+15. UCSF School of Medicine, Denise Connor, USA, język angielski, 13 grudnia 2017 r. [Clinical Reasoning Review: Problem Representation](https://www.youtube.com/watch?v=ApSNehBFQak). Opis nagrania dotyczy ewolucji przedstawienia problemu w trakcie spotkania; potraktuj jako zaproszenie do rozmowy o aktualizacji informacji, nie instrukcję diagnostyczną.
+16. UCSF School of Medicine, Denise Connor, USA, język angielski, 13 grudnia 2017 r. [Clinical Reasoning Review: Diagnostic Schema](https://www.youtube.com/watch?v=cbbj8eo6niQ). Wykład edukacyjny pomocny dla refleksji nad strukturą pytań; nie zastępuje źródeł klinicznych, oceny specjalistycznej ani aktualnej wiedzy.
+
+Źródła i publiczne metadane odnośników sprawdzono 25 grudnia 2026 r. Nie oceniano pełnej ścieżki filmowej i nie znaleziono w tym przebiegu porównywalnych, zweryfikowanych materiałów społecznościowych polskich, czeskich, słowackich, rosyjskojęzycznych ani chińskojęzycznych; niesprawdzone odnośniki pominięto. Wszystkie godziny, karty, diagram i rubryka są autorskie. Nie wykonywano importu ani renderowania Mermaid w żywym Moodle.
+
+---
+
 ## Podsumowanie rozdziału
 
 Cele badania neurologicznego można ująć w jednym ciągu: **rozpoznać zagrożenie → opisać problem → określić wzorzec → zlokalizować zaburzenie → rozważyć mechanizm i etiologię → ocenić ciężkość i funkcjonowanie → dobrać dalsze postępowanie → udokumentować i przekazać wnioski**.
