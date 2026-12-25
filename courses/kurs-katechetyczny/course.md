@@ -272,7 +272,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.13. Współczesne znaczenie chrystologii dla katechezy sakramentalnej
 - Plik: `04_13_wspolczesne_znaczenie_chrystologii_dla_katechezy_sakramentalnej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](04_13_wspolczesne_znaczenie_chrystologii_dla_katechezy_sakramentalnej.md)
 
 ### Rozdział 5. Eklezjologia — nauka o Kościele
 - Plik: `05_00_eklezjologia_nauka_o_kosciele.md`
