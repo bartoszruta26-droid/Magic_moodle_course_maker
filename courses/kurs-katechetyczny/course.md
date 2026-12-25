@@ -5745,6 +5745,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ### Rozdział 107. Biblia — teksty do nauczania sakramentalnego
 - Plik: `107_00_biblia_teksty_do_nauczania_sakramentalnego.md`
+- Status: opracowanie praktyczne (1421 słów, 4 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_00_biblia_teksty_do_nauczania_sakramentalnego.md)
 
 #### 107.1. Stworzenie i przymierza
 - Plik: `107_01_stworzenie_i_przymierza.md`
