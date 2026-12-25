@@ -913,6 +913,97 @@ MRI nie rozstrzyga samodzielnie o czynności hormonalnej. Zmiana widoczna w obra
 
 Formalna perymetria jest wskazana, gdy zmiana przylega do nerwów wzrokowych lub skrzyżowania, uciska je albo występują objawy wzrokowe. Nowy ubytek pola widzenia, pogorszenie ostrości lub zaburzenia ruchomości gałek ocznych wymagają pilnej oceny. Badanie orientacyjne nie może zastąpić konsultacji okulistycznej lub neurookulistycznej.
 
+#### 17.4.1. 👁️ Warsztat: pole widzenia, strona oka i orientacja raportu
+
+**Cel i granice.** Uczestnik odróżnia ostrość widzenia od zakresu pola widzenia, pole skroniowe od nosowego oraz stronę oka od strony przestrzeni widzianej. Potrafi przeczytać uproszczone, fikcyjne opisy orientacji dwóch pól jednoocznych, rozpoznać brakujący identyfikator oka i odróżnić wynik niepotwierdzony od wyniku prawidłowego. Umie przekazać niezależne dane o obrazie przysadki, funkcji wzroku i jakości dokumentacji właściwemu zespołowi. To rozwinięcie krótkiego zagadnienia z rozdziału 17.4 oraz związku objawów masy z obrazowaniem w części 14.
+
+Warsztat odbywa się wyłącznie na papierowych modelach. Nie wykonujemy perymetrii, badania orientacyjnego pola widzenia, zakrywania oczu, testowania refleksów wzrokowych, badania źrenic, prób odczytywania sygnałów przez uczestników ani pomiarów ostrości. Wszystkie karty i obszary przestrzeni są symboliczne, nie są prawdziwymi raportami okulistycznymi. Nie zastępują rozpoznania, oceny klinicznej, interpretacji MRI, kwalifikowania do zabiegu lub leczenia. W realnej opiece nowe istotne zaburzenie wzroku i nagłe pogorszenie wymagają odpowiedniej pilnej oceny; w razie zagrożenia życia wezwanie pomocy ma pierwszeństwo. Nie opóźnia się jej dla porządkowania raportu. 
+
+##### 1. Anatomia drogi wzrokowej i znaczenie w endokrynologii
+
+Przysadka znajduje się w obrębie siodła tureckiego. W jej sąsiedztwie przebiega skrzyżowanie nerwów wzrokowych. Zmiany zajmujące przestrzeń siodła i okolicy okołosiodłowej mogą wpływać na struktury wzrokowe, zależnie między innymi od lokalizacji i kierunku wzrostu oraz właściwości samej zmiany. Wyniki badań hormonalnych dotyczą funkcji osi endokrynnych, natomiast obserwacja anatomicznej relacji ze skrzyżowaniem dotyczy położenia struktur. Ocena okulistyczna i neurookulistyczna odpowiadają na inne pytania: jakie funkcje są zachowane lub zaburzone, jaka jest wiarygodność pomiaru, jakie jest znaczenie tych zmian w kontekście obrazu klinicznego. 
+
+W uproszczonej anatomii bodźce z lewej połowy przestrzeni padają na nosową połowę siatkówki lewego oka oraz skroniową połowę siatkówki prawego oka. Odwrotnie, bodźce z prawej połowy przestrzeni padają na nosową połowę siatkówki prawego oka oraz skroniową połowę siatkówki lewego oka. Aksony komórek zwojowych siatkówki nosowej ulegają skrzyżowaniu w skrzyżowaniu nerwów wzrokowych; odpowiadające włókna połowy skroniowej pozostają po tej samej stronie. Za skrzyżowaniem prawa droga wzrokowa przenosi przede wszystkim informację o lewym polu obu oczu, a lewa droga wzrokowa o prawym polu. Jest to schemat edukacyjny, pomija szczegóły włókien, dalszych połączeń i funkcji wzrokowych.
+
+Najważniejsza pułapka językowa: **skroniowe pole widzenia odpowiada nosowej połowie siatkówki**. Nie mówimy, że skroniowe pole widzenia jest skroniową siatkówką. Strona przestrzeni, strona oka, część siatkówki i strona drogi wzrokowej za skrzyżowaniem to cztery różne opisy. Ubytek po skroniowej stronie pola lewego oka i po skroniowej stronie pola prawego oka dotyczy przeciwnych stron przestrzeni; wzorzec tego rodzaju nazywa się dwuskroniowym. Wzorzec jednoimienny dotyczy odpowiadającej strony przestrzeni obu oczu, a więc jednej połowy skroniowej i jednej nosowej. Pojęcia są opisami anatomii i rodzaju spostrzeżonego deficytu, nie automatycznym rozpoznaniem jego przyczyny. 
+
+Pituitary Society w międzynarodowym konsensusie z 2025 r. [W1] przedstawia znaczenie wielospecjalistycznej oceny zmian przysadki, w tym funkcji wzroku, uwzględniając dolegliwości i relację ze strukturami wzrokowymi. Nie jest to podstawa do ustalania odstępów badań i decyzji operacyjnych w ramach warsztatu. Badanie pierwotne [W2] dotyczące zaburzeń pól w guzach przysadki pokazuje, że sposób oceny może mieć znaczenie dla uwidocznienia subtelnych zmian. Sam brak zgłaszanego problemu nie zastępuje odpowiedniej profesjonalnej oceny. Również prawidłowy pojedynczy wynik ostrości nie jest pełną oceną pola. Nie podejmujemy prób wykrywania takich zaburzeń w warunkach domowych i nie obliczamy prawdopodobieństwa konkretnej zmiany chorobowej.
+
+```mermaid
+flowchart TD
+ A[Lewe pole widzenia obu oczu] --> B[Siatkowka nosowa oka lewego]
+ A --> C[Siatkowka skroniowa oka prawego]
+ B --> D[Skrzyzowanie wlokien nosowych]
+ C --> E[Przebieg bez skrzyzowania]
+ D --> F[Prawa droga wzrokowa za skrzyzowaniem]
+ E --> F
+ G[Prawe pole widzenia obu oczu] --> H[Siatkowka nosowa oka prawego]
+ G --> I[Siatkowka skroniowa oka lewego]
+ H --> J[Skrzyzowanie wlokien nosowych]
+ I --> K[Przebieg bez skrzyzowania]
+ J --> L[Lewa droga wzrokowa za skrzyzowaniem]
+ K --> L
+```
+
+**Opis tekstowy:** lewe pole obu oczu odwzorowuje się na nosowej siatkówce lewego oka i skroniowej siatkówce prawego. Włókna nosowe ulegają skrzyżowaniu, skroniowe nie; razem przekazują informację prawą drogą wzrokową za skrzyżowaniem. Analogicznie, prawe pole obu oczu odpowiada nosowej siatkówce prawego oka i skroniowej siatkówce lewego. Po skrzyżowaniu odpowiednich włókien nosowych informacja przebiega lewą drogą. Schemat nie pokazuje badania, obrazu siatkówki czy zmiany przysadki; jest modelem zależności przestrzennych.
+
+##### 2. Karta raportu: najpierw metadane
+
+Formalny raport pola widzenia może zawierać oznaczenie oka, typ badania, zastosowany program, datę, różne mapy i wskaźniki jakości lub uwagi osoby opisującej. W ćwiczeniu nie odczytujemy rzeczywistych wartości takich wskaźników. Nie nadajemy własnych progów wiarygodności i nie interpretujemy kolorów dowolnego wydruku. W szczególności nie każdy ciemny symbol na mapie oznacza identyczne zaburzenie: jego znaczenie zależy od legendy i rodzaju mapy. Przy porównaniu wyników znaczenie mogą mieć także różnice zakresu testu, dostępność informacji, zmiana urządzenia, warunki badania, jakość wykonania lub sposób prezentacji. Ograniczenia raportu opisuje właściwy specjalista; nie zastępujemy ich własnym testem.
+
+Przyjęte tu symbole L i P oznaczają oko lewe i prawe *osoby modelowej*, nie lewą lub prawą stronę kartki oglądanej przez kursanta. S oznacza pole skroniowe danego oka, N pole nosowe. Symbol X oznacza umownie oznaczony obszar w fikcyjnej karcie, a symbol OK obszar bez oznaczenia X w tym konkretnie zdefiniowanym modelu; nie są to jednostki lub kategorie kliniczne. Znak „?” oznacza brak danych. Legenda w tabeli jest jedyną podstawą interpretacji tych symboli. Jeżeli ktoś przeniósł mapę do prezentacji i odwrócił ją w poziomie, musimy wiedzieć, czy zachowano oznaczenia. Nigdy nie domniemamy strony oka z położenia panelu na kartce, nazwy pliku lub kolejności wierszy.
+
+| Pole modelu | Strona przestrzeni względem osoby | Część siatkówki |
+|---|---|---|
+| L-S | lewa | nosowa lewego oka |
+| L-N | prawa | skroniowa lewego oka |
+| P-N | lewa | skroniowa prawego oka |
+| P-S | prawa | nosowa prawego oka |
+
+W prawdziwych badaniach pole widzenia jest złożone, posiada częściowo nakładające się obszary obuoczne i zmienne granice. Powyższa tabela rozdziela wyłącznie umowne połowy każdego pola dla wyjaśnienia relacji anatomicznej. Nie jest mapą do odczytu wyników klinicznych czy wykonywania testów. 
+
+##### 3. 📋 Przykład rozwiązany, karta A
+
+Historia A01 dotyczy jednego fikcyjnego zdarzenia dokumentacyjnego. W raporcie O-L widnieje symbol X w części skroniowej oka lewego i OK w nosowej. W O-P widnieje X w skroniowej części oka prawego i OK w nosowej. Obie karty mają jednoznaczne oznaczenia oka, wspólną legendę, a autor potwierdził przydatność danych w modelu. Równolegle karta obrazu I informuje jedynie, że w opisie zmiany okolicy siodła wspomniano sąsiedztwo skrzyżowania. Karta hormonalna H pozostaje oczekująca. Nie znamy klinicznego stanu osoby, ostrości wzroku, faktycznej lokalizacji, przyczyny lub wyniku konsultacji.
+
+Krok 1: opis wzorca w modelu to L-S oraz P-S. Skroniowe pola są zewnętrznymi połowami przypisanymi danemu oku. Krok 2: zgodnie z tabelą odpowiadają nosowym połowom obu siatkówek, których włókna ulegają skrzyżowaniu. Jest to dydaktyczna zgodność wzorca z częścią drogi wzrokowej, nie rozpoznanie ucisku skrzyżowania. Krok 3: opis obrazu I to informacja strukturalna, a O-L i O-P to odrębne informacje funkcjonalne. H oczekuje, nie jest prawidłowy ani nieprawidłowy. Krok 4: przekazanie do zespołu może brzmieć: „A01: w fikcyjnych, oznaczonych kartach O-L i O-P symbol X dotyczy obu części skroniowych. Opis I wspomina sąsiedztwo skrzyżowania, status H jest oczekujący. Proszę o fachową ocenę spójności źródeł. Nie potwierdzono ostrości ani przyczyny obserwacji”. 
+
+Dlaczego nie stwierdzamy „obraz udowadnia ucisk i dlatego wynik wzroku jest zaburzony”? Sam model sugeruje związek anatomiczny, ale brak dalszych danych, a rzeczywisty charakter zmian, ich lokalizacja oraz współistniejące problemy wymagają oceny specjalistycznej. Nie przypisujemy typu wydzielania guza na podstawie pól widzenia ani nie uznajemy oczekującego profilu hormonalnego za prawidłowy. Zmiany nadsiodłowe mogą mieć różne przyczyny i nie każdy wzorzec dwuskroniowy oznacza zmianę przysadki. Z drugiej strony brak klasycznego wzorca nie wyklucza choroby okolicy skrzyżowania. 
+
+##### 4. ✍️ Praca własna: B, C i D
+
+| Zestaw | Karta lewego oka L | Karta prawego oka P | Metadane |
+|---|---|---|---|
+| B | L-S X; L-N OK | P-N X; P-S OK | symbole i identyfikatory potwierdzone |
+| C | L-S X; L-N OK | ? | drugi wydruk ma wątpliwy identyfikator oka |
+| D | ? | P-S X; P-N OK | dla lewego oka brak potwierdzonego wyniku |
+
+1. Opisz, którą stronę przestrzeni oznaczają symbole X w B. Podaj odpowiadające części siatkówki. Czy wzorzec B jest opisem dwóch skroniowych pól, czy wspólnej strony przestrzeni? Odpowiedź uzasadnij tabelą. Nie próbuj lokalizować indywidualnej zmiany chorobowej.
+2. Dla C autor prezentacji twierdzi, że drugi wydruk „wygląda jak prawe oko”, ponieważ jest po prawej stronie kartki. Czy możesz potwierdzić wzorzec obuoczny? Jakiego wyjaśnienia wymaga raport? Czy brak oznaczenia oznacza, że w drugim oku nie ma problemu?
+3. D opisuje tylko prawe oko, bez potwierdzenia karty lewego. Czy można nadać wzorzec dwuskroniowy? Jak zapisać ten status w informacji przekazowej? Jakie dane poza mapą byłyby istotne dla zespołu? Wskaż jedynie kategorie informacji, nie plan badań.
+4. Dodatkowa karta E przedstawia dwie wersje tej samej mapy P: E-v1 i E-v2, jawnie oznaczone jako tłumaczenie legendy bez nowego badania. Czy dwie wersje stanowią dwa niezależne pomiary lub dowód utrzymywania się zmiany? Odpowiedź powinna rozdzielić identyfikator zdarzenia, wersję i status. 
+5. Fikcyjna karta F zawiera informację „nowe istotne pogorszenie wzroku” oraz „raport oczekujący”. Wskaż wyłącznie zasadę organizacyjną dotyczącą pilnej oceny i bezpieczeństwa. Nie wykonuj weryfikacji wzroku, nie czekaj na kartę w celu opracowania decyzji klinicznej i nie opisuj rzeczywistych procedur ratunkowych.
+
+##### 5. Klucz oraz rubryka
+
+1. B: L-S oznacza lewą stronę przestrzeni i nosową siatkówkę lewego oka; P-N oznacza również lewą stronę przestrzeni i skroniową siatkówkę prawego oka. Model przedstawia wspólną stronę przestrzeni, a nie dwie części skroniowe. Na poziomie anatomii informacja o lewej przestrzeni przebiega wspólną prawą drogą wzrokową za skrzyżowaniem. To nie jest rozpoznanie indywidualnej zmiany.
+2. C: L jest oznaczone zgodnie z legendą. Drugi wydruk ma niejasny identyfikator. Nie potwierdzamy wzorca obuocznego ani prawidłowego pola drugiego oka. Pytanie do autora: „Którego oka dotyczy wydruk i czy zachowano orientację mapy oraz jej legendę?”. Nie zmieniamy metadanych na podstawie ułożenia paneli. 
+3. D: dla P symbol X dotyczy pola skroniowego; dla L brak potwierdzenia. Nie da się nadać wzorca dwuskroniowego. Można wskazać daty, informacje zgłoszone przez osobę, opis obrazu, jakość i status dokumentów oraz informację, czego brakuje. Właściwy zespół ocenia ich spójność. 
+4. E: dwie wersje jednego zdarzenia, nie dwa pomiary. Zachowujemy źródło, identyfikator zdarzenia i powiązanie wersji. Równa lub różna prezentacja nie dowodzi stabilności ani pogorszenia funkcji w czasie. 
+5. F: zgłoszone nowe istotne pogorszenie należy przekazać do właściwej pilnej oceny, nie opóźniając jej z powodu oczekującej mapy. W modelu zapisujemy czas i źródło informacji oraz status pomocy; nie rozpoznajemy przyczyny ani nie dobieramy leczenia.
+
+Rubryka (12 pkt): 0–2 za sześć kryteriów — rozróżnienie strony oka i przestrzeni, powiązanie pola z częścią siatkówki, właściwe opisanie wzorca, identyfikacja brakującej metadanej i niewiadomego wyniku, rozpoznanie wersji vs nowego zdarzenia, bezpieczne przekazanie bez decyzji klinicznej. 2 pkt pełna poprawna odpowiedź wraz z uzasadnieniem, 1 pkt częściowa, 0 błędna lub brak. Przykładowy szkoleniowy próg 10/12, po recenzji prowadzącego, nie kryterium kliniczne. Krytyczne błędy: wywoływanie lub testowanie objawów na prawdziwych osobach, przypisywanie rozpoznania, zmiany leczenia lub opóźnianie pomocy, wprowadzanie danych osobowych. Wymagają omówienia niezależnie od punktacji.
+
+##### 6. 📚 Uzupełniające źródła i materiały międzynarodowe
+
+- [W1] Pituitary Society, międzynarodowy konsensus *Pituitary incidentaloma*, 2025, angielski: https://www.nature.com/articles/s41574-025-01134-8 — znaczenie odrębnej oceny funkcji wzroku w kontekście zmiany anatomicznej; nie przenosimy zaleceń harmonogramów ani terapii do ćwiczenia.
+- [W2] Fujimoto N, Saeki N, Miyauchi O, Adachi-Usami E, Japonia, badanie pierwotne *Criteria for early detection of temporal hemianopia in asymptomatic pituitary tumor*, 2002, angielski: https://pubmed.ncbi.nlm.nih.gov/12439668/ — przykład znaczenia odrębnych metod oceny, bez odtwarzania protokołu.
+- [W3] Gedik S. i wsp., praca pierwotna dotycząca pól widzenia i guzów przysadki, 2007, angielski, badanie z Baskent University: https://pubmed.ncbi.nlm.nih.gov/17768464/ — rozróżnianie cech funkcjonalnych, nie algorytm diagnozy.
+- [W4] Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu, Polska, polski, „Guzy przysadki mózgowej”, aktualizacja strony 12.12.2017: https://neurochirurgia.ump.edu.pl/guzy-przysadki-mozgowej — kontekst sąsiedztwa anatomicznego i objawów wzrokowych; nie jest aktualną wytyczną decyzji medycznych.
+- [W5] Mayo Clinic, USA, 28.11.2022, prof. Jamie Van Gompel, MD, angielskojęzyczny podcast wideo „Understanding pituitary tumors”: https://www.youtube.com/watch?v=bK7YwXcyd6M — z opisu materiału rozpoznaj odrębność zaburzeń hormonalnych i efektu masy oraz rolę zespołu. Sprawdzono publiczny tytuł, nadawcę, datę, autora i opis; nie odtworzono nagrania i nie sprawdzono praw do jego reprodukcji. Nie kopiujemy materiału ani nie wykorzystujemy opisu terapii jako instrukcji. Inne niezweryfikowane materiały regionalne pominięto.
+
+Stan weryfikacji 25.12.2026. Teoria oparta na opublikowanych źródłach; tabele, schemat, symbole, ćwiczenia i rubryka są modelem autorskim do niezależnej recenzji endokrynologicznej, neurookulistycznej i dydaktycznej.
+
 ---
 
 ## 18. Najczęstsze błędy diagnostyczne
