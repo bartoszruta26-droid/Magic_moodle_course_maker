@@ -471,8 +471,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (540 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.5. Rodowód, pokrewieństwo i powinowactwo
-- Plik: `08_05_rodowod_pokrewienstwo_i_powinowactwo.md`
-- Status: do opracowania
+- Plik: [08_05_rodowod_pokrewienstwo_i_powinowactwo.md](08_05_rodowod_pokrewienstwo_i_powinowactwo.md)
+- Status: opracowanie praktyczne do recenzji (498 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.6. Tożsamość rodzinna i przekaz dziedzictwa
 - Plik: `08_06_tozsamosc_rodzinna_i_przekaz_dziedzictwa.md`
