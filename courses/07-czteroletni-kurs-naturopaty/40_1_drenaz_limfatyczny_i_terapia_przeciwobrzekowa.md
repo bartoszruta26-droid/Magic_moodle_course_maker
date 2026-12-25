@@ -101,3 +101,120 @@ Rubryka: wywiad 4 pkt, pilność 4 pkt, pomiary i obliczenia 4 pkt, zakres kompe
 4. NICE. Cellulitis and erysipelas: antimicrobial prescribing. NG141. [Zalecenia](https://www.nice.org.uk/guidance/ng141/chapter/Recommendations).
 
 Źródła sprawdzono 24.12.2026. Przed publikacją wymagane są recenzja kliniczna i prawna oraz próba importu Moodle. Następny moduł: 41. Terapia manualna i techniki pracy z tkankami miękkimi.
+
+## 8. 📐 Dwie strony i dwa momenty: asymetria początkowa a zmiana proporcji
+
+**Czas pracy: 105 minut.** Rozwijamy część dotyczącą porównywalności dokumentacji. Wcześniejszy model ściętego stożka uczył, że obliczona objętość bryły nie jest ilością płynu. W tym warsztacie wykorzystujemy wyłącznie fikcyjne pary pojemników A i B, opisane liczbą żetonów. Uczymy się odróżniać cztery pytania arytmetyczne, które można skierować do pary wyników zapisanych w dwóch momentach. Żetony nie są mililitrami, obwodami, wynikami pacjenta ani jednostkami rzeczywistego badania. Nie jest to algorytm oceny obrzęku ani wskazówka do wykonania drenażu czy użycia kompresji.
+
+### 8.1. Cele i podstawy teoretyczne
+
+Po zakończeniu zajęć uczestnik powinien potrafić:
+
+- wyjaśnić różnicę między jednoczesnym porównaniem dwóch stron a porównaniem tej samej strony w czasie;
+- wskazać, gdzie asymetria początkowa wpływa na interpretację późniejszej różnicy;
+- rozróżnić zmianę bezwzględną, zmianę procentową, iloraz dwóch wyników i względną zmianę tego ilorazu;
+- ocenić, kiedy brakuje danych potrzebnych do obliczenia wskaźnika oraz dlaczego drugiej strony nie należy automatycznie uznawać za niezmienny wzorzec;
+- podać zwięzły, neutralny komunikat do prowadzącego bez wnioskowania o rozpoznaniu, stopniu choroby, skuteczności zabiegu lub doborze leczenia.
+
+W piśmiennictwie fachowym dotyczącym monitorowania wtórnego obrzęku limfatycznego po leczeniu raka piersi podkreśla się rolę wartości wyjściowych oraz różnic między stronami jeszcze przed leczeniem [5–7]. Nie każda różnica między kończynami jest nowo powstałym obrzękiem. Równocześnie brak dużej różnicy między stronami nie unieważnia objawów zgłaszanych przez człowieka i nie daje podstaw do wykluczenia problemu. Powodem są m.in. różnice osobnicze, odmienne momenty obserwacji, możliwość zmian obustronnych i ograniczenia konkretnych metod. Właściwa ocena wymaga połączenia kilku źródeł informacji przez kompetentny zespół.
+
+W badaniu Ancukiewicz i współautorów z 2011 r. opisano wskaźnik względnej zmiany objętości uwzględniający wartości początkowe obu stron [5]. Jest to konkretne narzędzie badawcze rozwijane w określonym kontekście klinicznym, a nie ogólna instrukcja dla naturopaty. Nasz model wykorzystuje jedynie analogiczną własność algebraiczną dwóch ilorazów. Nie podajemy klinicznych progów, wartości typowych, sposobów pozyskania danych od człowieka ani kryteriów kwalifikacji. Źródła służą wyjaśnieniu, dlaczego potrzebujemy wiedzieć, co porównano, nie odtwarzaniu metodyki klinicznej.
+
+Pojemniki w grze nazywamy A i B. W momencie 0 zapisano wartości A0 i B0, a w momencie 1 wartości A1 i B1. Każda liczba oznacza liczbę umownych żetonów. Możemy rozważyć cztery miary:
+
+| Miara modelowa | Działanie | Pytanie, na które odpowiada |
+| --- | --- | --- |
+| Różnica w momencie 1 | A1 − B1 | O ile więcej żetonów ma A od B w tym momencie? |
+| Zmiana A | A1 − A0 | Ile żetonów przybyło lub ubyło w A w czasie? |
+| Procent zmiany A | 100 × (A1/A0 − 1) | Jaka jest zmiana A względem jego własnej wartości początkowej? |
+| Procent zmiany ilorazu A/B | 100 × ((A1/B1)/(A0/B0) − 1) | Jak zmienił się stosunek A do B względem początkowego stosunku? |
+
+Ostatnia miara, oznaczona literą Q, porównuje proporcje, dlatego nie jest tym samym co procent zmiany A. Jeśli oba pojemniki zwiększyły zawartość dwukrotnie, stosunek jest stały mimo dużej zmiany ich zawartości. Jeśli A nie zmieniło się, a B straciło żetony, Q rośnie, mimo że w A nic nie przybyło. Właśnie dlatego w meldunku nie zastępujemy czterech liczb samym Q.
+
+Wszystkie wartości potrzebne w modelu Q muszą być dodatnie, porównywalne i znane. Przy brakującym odczycie, odmiennej definicji jednostki, utracie identyfikatora lub niezgodnym momencie należy zachować wynik źródłowy wraz z ograniczeniem. Nie wolno podstawiać zera ani ostatniej znanej wartości za brakujący wynik. W rzeczywistej opiece o zastosowaniu jakiejkolwiek metody decyduje odpowiednio przygotowany specjalista; ten warunek arytmetyczny nie jest kryterium klinicznym.
+
+### 8.2. 🔎 Przykład rozwiązany: ten sam stosunek, inna historia
+
+| Karta | A0 | B0 | A1 | B1 |
+| --- | ---: | ---: | ---: | ---: |
+| M | 120 | 100 | 144 | 120 |
+| N | 100 | 100 | 144 | 120 |
+| O | 120 | 100 | 120 | 80 |
+| P | 120 | 100 | 120 | 120 |
+
+M i N mają identyczne wartości końcowe: różnica wynosi 24, a stosunek 144/120 = 1,2. Gdyby usunięto moment 0, nie byłoby możliwe odróżnienie historii M i N. W M obie wartości wzrosły o 20%, zatem A0/B0 = 1,2 oraz A1/B1 = 1,2 i Q = 0%. W N A wzrosło o 44%, B o 20%, początkowy stosunek wynosił 1, a końcowy 1,2. Q = 20%.
+
+Uczestnik powinien umieć wyjaśnić, że w M Q wynoszące zero nie oznacza braku zmiany ilości żetonów. A ma ich o 24 więcej, B o 20 więcej. W N dodatnie Q opisuje zmianę proporcji względem własnego początku, a nie ilość dodatkowych żetonów. Niewłaściwe byłoby zdanie, że „w N zwiększył się obrzęk o 20%”. W grze nie ma obrzęku; w działaniu medycznym taka interpretacja wymagałaby oceny konkretnej metody, źródła i stanu osoby.
+
+W O A pozostało 120, B zmalało ze 100 do 80, stosunek zmienił się z 1,2 do 1,5. Q = 25%, a zmiana A = 0. Z kolei w P A nadal wynosi 120, B wzrosło do 120, stosunek spadł do 1, a Q = około −16,7%. Oba wyniki Q różnią się, chociaż A pozostało dokładnie takie samo. To bezpośrednio pokazuje, że drugiego pojemnika nie można traktować jako niezmiennego tła bez sprawdzenia jego historii.
+
+```mermaid
+flowchart TD
+    Z["Cztery odczyty: A0, B0, A1, B1"] --> K{"Czy kompletne i porównywalne?"}
+    K -->|Nie| U["Zachowaj dane źródłowe i ograniczenie"]
+    K -->|Tak| W["Oblicz zmiany A i B oddzielnie"]
+    W --> R["Porównaj stosunki A0/B0 i A1/B1"]
+    R --> Q["Oblicz zmianę stosunku Q"]
+    Q --> D["Opisz cztery liczby i wynik bez wniosku klinicznego"]
+```
+
+**Odpowiednik tekstowy:** ustalamy komplet i zgodność identyfikatorów; jeżeli brakuje danych, zapisujemy ograniczenie. Przy komplecie obliczamy zmiany każdej strony oraz proporcji; końcowy komunikat zawiera liczby źródłowe wraz z nazwą miary i jej granicami. Nie przechodzimy od wyniku do planu działania terapeutycznego.
+
+### 8.3. 🗂️ Dokumentacja wersji i warunków
+
+Prowadzący przekazuje model S. Na kartach są A0 = 80, B0 = 100, A1 = 96 oraz brak B1. Z tych danych można obliczyć zmianę A: +16 żetonów, czyli +20%. Nie można jednak obliczyć zmiany proporcji. Student proponuje skopiowanie B0 do B1. W ten sposób otrzymałby Q = 20%, ale jest to wynik dodatkowego założenia, nie obserwacji. Nie wolno go prezentować jako wynik rzeczywistej karty.
+
+W drugiej wersji prowadzący ujawnia B1 = 120, z momentu 1, po potwierdzeniu zgodności jednostek. Teraz Q = 0%, ponieważ zarówno A, jak i B wzrosły o 20%. Należy zachować historię: wersja 1 – Q nieobliczalne; wersja 2 – Q = 0% po uzupełnieniu tego samego momentu. Dane nie dowodzą, że B zmienił się między wersjami, bo zmieniła się dostępność dokumentu.
+
+W trzeciej scenie pojawia się zapis B = 120, lecz z momentu 2. Nie jest to dopełnienie momentu 1. Jeżeli nie ma podstawy do zdefiniowanego przeliczenia lub parowania, Q dla momentu 1 nadal pozostaje nieobliczalne. Późniejszy odczyt można opisać samodzielnie z właściwą datą i identyfikatorem. Nie uzupełniamy także B1 wynikiem z innego modelu o podobnym kształcie.
+
+Przydatny jest zapis dwóch osobnych statusów: kompletność czterech pozycji i porównywalność czterech pozycji. Cztery wartości mogą być obecne, lecz jedna pochodzić z nieporównywalnego warunku. Wtedy kompletność dokumentu wynosi 4/4, a przydatność dla tego obliczenia pozostaje niepotwierdzona. Gdy później zostanie odnaleziona prawidłowa wersja jednej pozycji, dokonujemy ponownego obliczenia, lecz nie usuwamy powodu wcześniejszego wstrzymania.
+
+### 8.4. Pracownia krok po kroku
+
+Potrzebujemy wydruku tabel, sześciu pustych kart i prostego kalkulatora. Nie potrzebujemy taśmy pomiarowej, aparatu, materiałów kompresyjnych ani kontaktu z ciałem. Każdy student ma dostęp do wszystkich liczb w tekście; kolor nie oznacza wyniku.
+
+1. **0–15 min:** omów cel monitorowania dokumentacji, odczytaj definicje miar, wskaż ich jednostki. Porównaj źródło badawcze [5] z informacją dla pacjentów [6], nie wykonując opisanych w niej działań.
+2. **15–35 min:** oblicz M i N. Najpierw porównaj wyłącznie moment 1, następnie odkryj wartości początkowe. Zapisz, która informacja pozwoliła rozróżnić historię tych dwóch modeli.
+3. **35–55 min:** rozwiąż O i P. Druga osoba ma wyjaśnić, dlaczego Q zmieniło się mimo stałego A. Nie używaj słowa poprawa lub pogorszenie w stosunku do matematycznego znaku.
+4. **55–75 min:** zrekonstruuj historię trzech wersji S i wykonaj zadania poniżej. Każde obliczenie podaj z identyfikatorem źródła i momentem. Nie mieszaj wyników z różnych modeli.
+5. **75–90 min:** przygotuj krótki neutralny meldunek. Prowadzący następnie zmienia priorytet, odczytując fikcyjną kartę o nagłej duszności. Natychmiast przerwij obliczenia i w symulacji przekaż informację o alarmie właściwemu odbiorcy. W rzeczywistym bezpośrednim zagrożeniu zdrowia lub życia w Polsce należy wezwać pomoc pod 112 lub 999 [12]. Nie wykonujemy żadnych rzeczywistych połączeń ani procedur podczas warsztatu.
+6. **90–105 min:** sprawdź klucz, rubrykę, porównaj metryki źródeł międzynarodowych i sformułuj jedną informację zwrotną. Wskaż, dlaczego nie wolno samodzielnie zmieniać planu opieki na podstawie takiego obliczenia.
+
+### 8.5. 📝 Zadania do samodzielnego rozwiązania
+
+1. Model T ma A0 = 90, B0 = 100, A1 = 108, B1 = 120. Oblicz zmianę A, procent zmiany A, zmianę B oraz Q. Wyjaśnij różne znaczenie procentu A i Q.
+2. Model U ma A0 = 100, B0 = 100, A1 = 108, B1 = 120. Porównaj końcowy stosunek T i U, a potem oblicz Q dla U. Czy końcowe dane wystarczają do porównania historii?
+3. Model V: A0 = 80, B0 = 100, A1 = 80, B1 = 125. Oblicz Q, procent zmiany A i B. Zapisz przyczynę różnicy między tymi miarami.
+4. Model K ma A0 = 90, B0 = 100, A1 = 108, B1 nieznane. Później znajdujesz kartę B1 = 90 o niepotwierdzonym identyfikatorze, a następnie kartę B1 = 120 o potwierdzonym identyfikatorze. Napisz status w każdej wersji i końcowy Q. Czy pierwsze obliczenie procentowej zmiany A należy odrzucić?
+5. Prowadzący prezentuje dwie wiadomości o tym samym fikcyjnym modelu: „Q = 0%” i „w chwili 8 osoba w symulacji zgłasza nagłą, nasilającą się duszność”. Kolega twierdzi, że przy Q = 0% można spokojnie dokończyć kartę. Wskaż błąd, właściwy priorytet i zwięzły meldunek.
+
+### 8.6. ✅ Klucz odpowiedzi i ocena warsztatu
+
+1. A zmienia się o +18, czyli +20%; B o +20, czyli +20%. Początkowy stosunek 0,9 i końcowy 0,9. Q = 0%. Obie zawartości wzrosły, proporcja się nie zmieniła.
+2. U ma stosunek końcowy 0,9, taki sam jak T, lecz początkowy 1. Q = −10%. Bez momentu 0 oba modele mają identyczne końcowe liczby, ale ich historia jest różna.
+3. A nie zmienia się, B wzrasta o 25%. Początkowy stosunek 0,8, końcowy 80/125 = 0,64. Q = −20%. Zmiana ilorazu wynika ze zmiany B, nie A.
+4. Wersja pierwsza: Q nieobliczalne; A +20%. Wersja druga: Q nadal nieobliczalne, identyfikator B niepotwierdzony. Wersja trzecia: komplet i zgodność B1 = 120, Q = 0%. Procent A pozostaje +20% przy niezmienionych danych źródłowych.
+5. Arytmetyczny wskaźnik nie jest kryterium bezpieczeństwa. Alarm ma pierwszeństwo. Meldunek: „Chwila 8: w scenariuszu nagle nasiliła się duszność. Przekazuję pilnie, przyczyny nie ustalono”. W rzeczywistym zagrożeniu nie opóźniać pomocy dla tabeli.
+
+Rubryka (12 pkt): zadanie 1 – 2 pkt za zmiany składowych i odrębny Q; zadanie 2 – 2 pkt za porównanie końca oraz różną historię; zadanie 3 – 2 pkt za prawidłowe wyniki i wyjaśnienie; zadanie 4 – 3 pkt za kolejne statusy, prawidłowy Q i zachowanie wyniku A; zadanie 5 – 3 pkt za rozpoznanie błędu, priorytet oraz neutralny meldunek. Błąd krytyczny to odkładanie pomocy z powodu liczby lub proponowanie czynności medycznej na podstawie modelu. Po omówieniu student poprawia odpowiedź. To wewnętrzna rubryka dydaktyczna rozszerzenia, nie kryterium uprawnień zawodowych.
+
+### 8.7. 🌍 Słownik i źródła
+
+**Asymetria początkowa** – różnica między stronami w punkcie odniesienia. **Zmiana bezwzględna** – różnica wartości w tej samej jednostce. **Zmiana względna** – zmiana odniesiona do odpowiedniej podstawy. **Iloraz** – wynik dzielenia, którego mianownik trzeba zawsze identyfikować. **Kontekst badawczy** – warunki, w których określona metoda została opracowana i oceniona. **Brak porównywalności** – brak wystarczających podstaw do użycia wartości w danym zestawieniu mimo ich obecności w dokumentacji.
+
+Źródła rozszerzenia sprawdzono 25.12.2026. Nie utożsamiamy wyników naukowych z tradycyjnymi twierdzeniami o działaniu drenażu; żaden model arytmetyczny nie dowodzi skuteczności metody terapeutycznej.
+
+5. Ancukiewicz M i wsp. [Standardized method for quantification of developing lymphedema in patients treated for breast cancer](https://pubmed.ncbi.nlm.nih.gov/20605339/), 2011, USA, EN. Badanie pierwotne, które uzasadnia rozróżnienie wartości początkowych i zmiany proporcji.
+6. National Cancer Institute. [Lymphedema and Cancer](https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema), USA, EN. Informacja instytucjonalna o zgłaszanych objawach i roli zespołu opieki.
+7. NCI. [Lymphedema (PDQ), health professional version](https://www.cancer.gov/about-cancer/treatment/side-effects/lymphedema/lymphedema-hp-pdq), USA, EN. Specjalistyczny materiał o ograniczeniach porównywania definicji i potrzebie różnicowania.
+8. CZ, NZIP. [Lymfedém: příčiny a příznaky](https://www.nzip.cz/clanek/939-lymfedem-priciny-a-priznaky), CS. Zestawienie języka objawów i ich wpływu na funkcjonowanie.
+9. SK, Ministerstwo Zdrowia. [Štandardný postup: primárny lymfedém](https://health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2FSDTP%2Fstandardy%2F17-03-2021%2FSOP-Primarny-lymfedem.pdf=), 2021, SK. Dokument dotyczący obrzęku pierwotnego oraz współpracy zespołu; nie przenosimy schematów postępowania do kursu.
+10. CN, Peking Union Medical College Hospital. [肿瘤相关淋巴水肿的临床实践指导意见：基于德尔菲法的中国专家共识](https://xhyxzz.pumch.cn/article/doi/10.12290/xhyxzz.2025-0681), wersja 2025, ZH. Konsensus chińskich ekspertów obejmujący m.in. monitorowanie i edukację; źródło do porównania zakresu, nie wykonywania interwencji.
+11. AU, Cancer Council. [Lymphoedema](https://www.cancer.org.au/cancer-information/living-and-coping-with-cancer/after-cancer-treatment/lymphoedema), EN. Informacje publiczne dotyczące potrzeb i opieki specjalistycznej.
+12. PL, Centrum e-Zdrowia. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL. Polskie zasady dostępu do pomocy przy nagłym zagrożeniu.
+13. Japonia, National Cancer Center Hospital. [Essential Knowledge About Lymphedema – YouTube](https://www.youtube.com/watch?v=DphMjw1Pw9s), 2022, tytuł EN. Publiczny materiał edukacyjny instytucji onkologicznej; ustal wydawcę, grupę odbiorców i to, czy treść jest informacją dla pacjenta. Oceniono metrykę i opis, nie odtwarzano filmu ani nie kopiowano materiału. W zajęciach nie wykonujemy opisanych czynności.
+14. RU, НМИЦ радиологии Минздрава России. [Лимфедема после лечения рака: почему возникает отек и как его контролировать](https://new.nmicr.ru/news/onkolikbez/limfedema-posle-lechenija-raka-pochemu-voznikaet-otek-i-kak-ego-kontrolirovat/), 2026, RU. Instytucjonalna edukacja o objawach i funkcjonowaniu; nie przenosimy technik terapii do warsztatu.
+
+Rozszerzenie wymaga recenzji klinicznej i dydaktycznej przed publikacją. Nie przeprowadzano prób importu Moodle.
+
