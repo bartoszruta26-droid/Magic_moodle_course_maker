@@ -72,6 +72,118 @@ Fikcyjny audyt 20 wypisów: 15 miało wskazaną osobę odpowiedzialną za kontro
 
 Przygotuj SBAR dla jednej karty i wypisz jedno zadanie oczekujące na potwierdzenie. Ocena po 0–2 pkt za rozpoznanie ścieżki, jasny zakres ról, poprawne obliczenie, kompletność przekazu i bezpieczeństwo. Minimum 8/10; brak reakcji na stan nagły lub samodzielna zmiana terapii wymaga powtórzenia ćwiczenia.
 
+
+## 6. 🔄 Warsztat: zamknięta pętla przekazu i odpowiedzialność za zadania po wypisie
+
+### Cel i organizacja
+
+Po zakończeniu zajęć uczestnik będzie umiał rozróżnić wysłanie informacji, jej techniczne dostarczenie, potwierdzone zrozumienie, przyjęcie określonej odpowiedzialności i udokumentowanie wykonania zadania. Na podstawie fikcyjnego rejestru utworzy notatkę przekazową, oznaczy zadania oczekujące i zidentyfikuje te, dla których nie ustalono terminu lub właściciela. Uzasadni, dlaczego poprawny przekaz informacji nie jest dowodem wykonania działania ani zamknięcia całej ścieżki opieki.
+
+Warsztat przewiduje 50–60 minut: 15 minut teorii, 15 minut przykładu z nauczycielem, 20 minut samodzielnych zadań i 10 minut omówienia. Potrzebne są tylko wydrukowane tabele i ołówek. Osoby oraz placówki są fikcyjne, oznaczone kodami EDU, bez rzeczywistych adresów i identyfikatorów. Nie kontaktujemy się z rzeczywistymi podmiotami, nie wysyłamy dokumentacji, nie rejestrujemy uczestników do świadczeń ani nie dokonujemy oceny ich stanu. Nie ustalamy treści zaleceń medycznych. Przedmiotem ćwiczenia jest przepływ dokumentu i rozpoznawanie braków organizacyjnych, a nie wykonywanie czynności leczniczych.
+
+### 📚 Teoria: co oznacza ciągłość opieki?
+
+W opiece pulmonologicznej osoba może korzystać kolejno lub równolegle z opieki podstawowej, poradni specjalistycznej, leczenia szpitalnego i rehabilitacji. Zakończenie danego etapu nie oznacza, że wszystkie pytania zdrowotne zostały rozstrzygnięte. Część informacji może oczekiwać na uzupełnienie, a termin kolejnego kontaktu może jeszcze nie zostać potwierdzony. Informacja o tych otwartych elementach jest równie istotna dla ciągłości opieki jak odnotowanie już wykonanych działań.
+
+WHO w opracowaniu dotyczącym komunikacji podczas przekazywania opieki zwraca uwagę na potrzebę uporządkowanego przekazu między zespołami, możliwość zadawania pytań oraz uwzględnianie osoby i jej opiekunów w zakresie przez nią wybranym. Jest to międzynarodowy materiał bezpieczeństwa, nie szczegółowa instrukcja polskiego systemu świadczeń. Polskie informacje dla pacjentów o wypisie ze szpitala opisują kartę informacyjną oraz inne dokumenty wydawane odpowiednio do zaleceń i sytuacji. Sam fakt posiadania karty nie przesądza, czy wszystkie działania następcze zostały wykonane. Zależą one od ustaleń właściwych zespołów, dostępności świadczeń oraz prawidłowej komunikacji.
+
+AHRQ w ramach TeamSTEPPS opisuje komunikację w zamkniętej pętli: nadawca przekazuje informację, odbiorca daje informację zwrotną, a nadawca sprawdza poprawność jej zrozumienia. Technika check-back polega na powtórzeniu znaczenia przekazu. W kontekście przekazywania opieki ważne jest również ustalenie, czy właściwy odbiorca wie, jaką odpowiedzialność przejmuje. Nie zakłada się, że samo dotarcie wiadomości do systemu obsługującego komunikację dowodzi zrozumienia i przyjęcia zadania przez człowieka.
+
+W ramach ćwiczenia rozróżnimy następujące etapy:
+
+| Status | Co potwierdzono? | Czego nadal nie wiadomo? |
+|---|---|---|
+| Przygotowano | Istnieje projekt notatki | Czy została wysłana |
+| Wysłano | Odnotowano nadanie | Czy dotarła do właściwego odbiorcy |
+| Dostarczono technicznie | System zarejestrował dostarczenie | Czy uprawniona osoba ją odczytała |
+| Zrozumienie potwierdzone | Odbiorca powtórzył istotną treść, nadawca potwierdził zgodność | Czy przyjął odpowiedzialność za działanie |
+| Odpowiedzialność uzgodniona | Ustalono właściciela konkretnego zadania oraz termin lub warunek ponownej oceny | Czy działanie zostało już wykonane |
+| Wykonanie udokumentowane | Istnieje potwierdzony rezultat określonego zadania | Czy pozostałe działania są zakończone |
+
+Te statusy odzwierciedlają model dydaktyczny. Nie stanowią uniwersalnego przepisu prawnego ani gotowej klasyfikacji systemu informatycznego. W praktyce zasady odpowiedzialności wynikają z właściwych procedur, organizacji pracy i kompetencji. Jeżeli nie potwierdzono przekazania, nie przypisujemy go jednostronnie innej osobie; zgłaszamy nierozstrzygnięty status zgodnie z odpowiednią procedurą. Nie traktujemy pacjenta i rodziny jako zastępczych właścicieli zadania wymagającego zaangażowania zespołu medycznego.
+
+W komunikacji z pacjentem warto odróżnić check-back między członkami zespołu od teach-back, czyli prośby o wyjaśnienie własnymi słowami informacji, która ma być zrozumiała dla pacjenta. Odpowiedź uczestnika pomaga nauczycielowi ocenić, czy to on właściwie objaśnił treść. Nie ma służyć zawstydzaniu osoby, nie jest automatycznie zgodą na leczenie ani dowodem wypełnienia zadań po powrocie do domu. Jeśli występują bariery językowe, komunikacyjne lub organizacyjne, potrzebne mogą być dostępne formy wsparcia, a nie powtarzanie tych samych niezrozumiałych słów.
+
+### ✍️ Przykład rozwiązany krok po kroku
+
+Fikcyjna karta EDU-01 opisuje organizacyjny etap przekazania po zakończonej hospitalizacji z powodu choroby układu oddechowego. Prowadzący nie podaje rozpoznania ani szczegółów terapii. Wszystkie terminy to jednostki scenariusza, nie realne terminy medyczne.
+
+| Numer zadania | Treść | Zdarzenia zapisane w rejestrze |
+|---|---|---|
+| T1 | Ustalenie statusu końcowego raportu R7 | Godz. 09:00: nadano komunikat; 09:01 technicznie dostarczono |
+| T2 | Ustalenie, kto poinformuje o potwierdzonym miejscu kontroli | 09:10 odbiorca EDU-K powtórzył zakres zadania; 09:12 potwierdził jego przyjęcie do godz. 14:00 |
+| T3 | Przekazanie fikcyjnej karcie informacji o barierze dojazdu | 09:20 ustalono zakres i odpowiedzialność; 11:00 wpisano uzgodnione rozstrzygnięcie i potwierdzono odbiór |
+| T4 | Wyjaśnienie rozbieżności pomiędzy dwoma dokumentami | 09:25 sporządzono projekt notatki, brak dalszych wpisów |
+
+**Krok 1.** Oznacz stan każdego zadania. T1 ma techniczne potwierdzenie dostarczenia, lecz nie mamy informacji zwrotnej ani uzgodnionego właściciela. T2 ma uzgodnioną odpowiedzialność i termin, ale nie ma potwierdzenia wykonania. T3 posiada udokumentowany rezultat dla konkretnej bariery. T4 jest przygotowany, ale nie ma zapisu wysłania. Żadnego z tych statusów nie zastępuj pustą wartością lub ogólną etykietą „załatwione”.
+
+**Krok 2.** Oddziel dane o terminie od informacji o stanie. W T2 podano modelową godzinę 14:00. Jeżeli odczyt dokumentu następuje o 13:30, brak potwierdzenia wyniku nie oznacza jeszcze przekroczenia terminu. Jeśli odczyt następuje po 14:00, zadanie nadal nie ma potwierdzonego wykonania, a wpis powinien uruchomić uzgodnioną organizacyjną ścieżkę wyjaśnienia. Późniejsze potwierdzenie nie wymaga usuwania historii wcześniejszego braku. Nie przenosimy tego zegara na kliniczne terminy badań lub opieki.
+
+**Krok 3.** Policz stan udokumentowania procesu. Na cztery zadania trzy mają co najmniej zapis nadania lub dalszego przekazania: 3/4 = 75%. W dwóch uzgodniono odpowiedzialność: 2/4 = 50%. Tylko jedno ma udokumentowany wynik: 1/4 = 25%. Każda proporcja opisuje inny etap i ma ten sam mianownik, czyli cztery modelowe zadania. Wynik 75% nie jest dowodem wykonania 75% zadań. Nie jest też wskaźnikiem skuteczności klinicznej ani jakości całej placówki.
+
+**Krok 4.** Przygotuj krótką notatkę SBAR. S (sytuacja): „W fikcyjnej karcie EDU-01 pozostają otwarte trzy zadania”. B (tło): „T1 ma potwierdzone technicznie dostarczenie, T2 ma właściciela i termin, T4 jest w projekcie”. A (ocena organizacyjna): „T1 nie ma potwierdzonego przejęcia; w T2 brak rezultatu, T4 nie ma dowodu wysłania”. R (prośba/uzgodnienie): „Proszę zweryfikować status przyjęcia T1 i drogę przekazania T4 oraz potwierdzić stan T2 według ustalonego terminu”. Nie dodawaj nowego leczenia, nie określaj pilności klinicznej na podstawie samej liczby otwartych zadań. W rzeczywistej opiece nagłe zagrożenie wymaga odrębnej reakcji.
+
+**Krok 5.** W parach jedna osoba odgrywa nadawcę, druga odbiorcę, obie używają wyłącznie powyższych kodów. Odbiorca powtarza: „T2 jest moim zadaniem do 14:00, ale T1 i T4 nie zostały mi przekazane”. Nadawca powinien potwierdzić zgodność tego zakresu. Gdy odbiorca mówi „zajmę się wszystkimi czterema”, trzeba wyjaśnić nieporozumienie i uzgodnić konkretny zakres. Nie rozszerzamy odpowiedzialności automatycznie.
+
+### 🗺️ Diagram ścieżki przekazu i wyniku
+
+```mermaid
+flowchart TD
+    A["Przygotowany przekaz o otwartym zadaniu"] --> B["Nadanie właściwym kanałem"]
+    B --> C{"Odbiorca potwierdził zrozumienie?"}
+    C -->|Nie| D["Oznacz brak potwierdzenia i przekaż do wyjaśnienia"]
+    C -->|Tak| E{"Uzgodniono właściciela i termin lub warunek?"}
+    E -->|Nie| D
+    E -->|Tak| F["Zadanie oczekuje na realizację"]
+    F --> G{"Otrzymano potwierdzony rezultat?"}
+    G -->|Nie| H["Zachowaj status oczekiwania i kontrolę terminu"]
+    G -->|Tak| I["Zamknij konkretne zadanie z adnotacją"]
+    D --> J["Nie uznawaj działania za wykonane"]
+    H --> J
+    I --> K["Sprawdź pozostałe zadania"]
+```
+
+Alternatywa tekstowa: po przekazaniu trzeba potwierdzić zrozumienie, ustalić odpowiedzialność oraz warunek lub termin. Potwierdzony odbiór nie oznacza jeszcze wykonania zadania. Brak wyniku zachowujemy jako oczekiwanie i nie zamykamy działania. Po udokumentowaniu rezultatu zamykamy wyłącznie właściwy element, nadal oceniając pozostałe. Diagram służy ćwiczeniu organizacji i nie może opóźniać pomocy przy nagłym zagrożeniu.
+
+### 📝 Cztery zadania samodzielne
+
+**A. Różne liczniki.** W fikcyjnym rejestrze 12 zadań dziesięć ma potwierdzone nadanie, osiem ma potwierdzenie zrozumienia, sześć ma ustalonego właściciela oraz termin, a pięć ma udokumentowane wykonanie. Oblicz cztery odsetki względem wszystkich zadań. Oceń zdanie: „Skoro dziesięć zadań nadano, 83% zadań wykonano”. Opisz także, dlaczego nie wolno uznać pozostałych zadań za stanowiące 17% problemów klinicznych.
+
+**B. Granice odpowiedzialności.** W rejestrze EDU-02 widnieje wpis „wysłano do poradni” i automat oznaczył plik jako dostarczony. Dokument nie podaje osoby przyjmującej zadanie ani terminu. Inna osoba mówi, że od tego momentu wiadomo, iż fachowy zespół realizuje określone działanie. Napisz dwa zdania: co zaobserwowano oraz jakie informacje należy potwierdzić. Nie proponuj rejestracji lub przesyłania dokumentów bez uprawnień.
+
+**C. Dwa dokumenty i informacja pacjenta.** W fikcyjnej kopii wypisu A zapisano „kontrola do ustalenia”, a w odręcznej notatce B widnieje „wizyta wtorek”. Nie wiadomo, czy B dotyczy tej samej poradni ani czy termin został potwierdzony. Pacjent w roli symulacyjnej mówi „chyba we wtorek”. Jak zapisać źródła, aby nie połączyć ich w nieuprawnione twierdzenie o potwierdzonej wizycie? Podaj też przykład pytania teach-back, które nie sugeruje odpowiedzi i pozwala sprawdzić, czy wyjaśniono następną czynność organizacyjną.
+
+**D. Nagłe zagrożenie.** W fikcyjnej sytuacji osoba informuje o gwałtownie nasilonej duszności. Dokumenty wskazują planowaną wizytę, lecz zespół nie potwierdził jeszcze terminu. Kolega sugeruje najpierw uzupełnienie rejestru. Wskaż, dlaczego ścieżka organizacyjna nie ma teraz pierwszeństwa. Podaj bezpieczną reakcję na sygnał alarmowy bez ustalania diagnozy, podawania leków lub prób urządzeń.
+
+### ✅ Klucz odpowiedzi i ocena
+
+**A.** Nadanie: 10/12 ≈ 83,3%. Zrozumienie: 8/12 ≈ 66,7%. Odpowiedzialność: 6/12 = 50%. Wykonanie: 5/12 ≈ 41,7%. Te odsetki mierzą statusy zadań, a nie wyniki zdrowotne. Pozostałe 2 zadania bez zapisu nadania mogą mieć różne przyczyny organizacyjne; nie wiadomo na tej podstawie, czy wystąpiło zagrożenie kliniczne. Prawidłowy raport opisuje liczniki i mianownik, datę kontroli oraz warunki uznania statusu.
+
+**B.** „Zarejestrowano wysłanie dokumentu i techniczne dostarczenie do systemu poradni. Nie potwierdzono zrozumienia, przyjęcia odpowiedzialności ani terminu; potrzebne jest wyjaśnienie właściwą drogą organizacyjną”. Nie twierdzimy, że przekaz nie nastąpił w ogóle, ponieważ zapis dostarczenia istnieje. Jednocześnie dostarczenie nie jest dowodem wykonania. Nie zakładamy odgórnie przejęcia odpowiedzialności.
+
+**C.** Zachowujemy osobno treść wypisu A, treść notatki B i relację osoby, oznaczając zarówno źródło, jak i niepewność. Nie piszemy „wizyta potwierdzona we wtorek”. Przykładowe pytanie: „Żeby sprawdzić, czy jasno wyjaśniliśmy kolejny krok, proszę powiedzieć własnymi słowami, co jeszcze trzeba ustalić i gdzie można uzyskać potwierdzenie”. Jeśli odpowiedź wskazuje na nieporozumienie, ponownie objaśniamy wyłącznie ustaloną informację, nie obiecując świadczenia.
+
+**D.** Gwałtowna ciężka duszność stanowi sygnał możliwego nagłego zagrożenia. Natychmiastowa pomoc ma pierwszeństwo przed organizacją rutynowej wizyty; w Polsce w takiej sytuacji należy wezwać pomoc pod 112 lub 999 i postępować zgodnie z poleceniami dyspozytora. Nie podejmujemy testów, nie oczekujemy na akceptację zadania w rejestrze i nie zmieniamy leczenia samodzielnie.
+
+Rubryka: po 3 punkty za każdą kartę (prawidłowe rozpoznanie statusu, uzasadnienie i odpowiedni sposób komunikacji). Próg dydaktyczny 10/12 oraz pełne 3 punkty w D. Wynik nie uprawnia do realizowania świadczeń. Jeżeli brakuje punktów, prowadzący z uczestnikiem poprawia opis źródła lub mianownika bądź ustalenie granic pierwszeństwa. Nie ćwiczy się na rzeczywistych chorych.
+
+### 📖 Słownik
+
+**Zamknięta pętla komunikacji:** przekaz i sprawdzenie poprawności informacji zwrotnej. **Przekazanie opieki:** uzgodnione przejście informacji i odpowiedzialności w określonym zakresie. **Check-back:** weryfikacja zrozumienia komunikatu przez jego powtórzenie i potwierdzenie. **Teach-back:** sprawdzenie jakości edukacji poprzez wyjaśnienie treści własnymi słowami. **Właściciel zadania:** określona rola lub zespół, który zgodnie z właściwą procedurą przyjął dany zakres. **Potwierdzony rezultat:** udokumentowane zakończenie jednego działania, nie całej opieki. **Eskalacja:** zastosowanie właściwej drogi powiadomienia i uzyskania pomocy, gdy nierozstrzygnięta sytuacja wymaga reakcji.
+
+### 🌍 Źródła i materiały międzynarodowe
+
+- WHO (2007), [Communication During Patient Hand-Overs](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution3-communication-during-patient-handovers.pdf), angielskojęzyczny materiał bezpieczeństwa o uporządkowanym przekazie i roli osoby.
+- USA, AHRQ, TeamSTEPPS (2023), [Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), źródło zasad sprawdzania zrozumienia.
+- USA, AHRQ, TeamSTEPPS (2023), [Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), materiał szkoleniowy o przyjmowaniu odpowiedzialności i odpowiednich kanałach przekazu.
+- USA, AHRQ Patient Safety (2015), [TeamSTEPPS: Check Back (Long-Term Care)](https://www.youtube.com/watch?v=dt3j_LXB76M), angielskojęzyczny film na YouTube. Rozpoznaj etap informacji zwrotnej; nie odtwarzaj zawartych ewentualnie w filmie czynności medycznych.
+- Polska, portal Pacjent.gov.pl, [Pobyt w szpitalu](https://pacjent.gov.pl/artykul/pobyt-w-szpitalu), publiczne informacje o dokumentach wypisowych oraz powiązaniu ze świadczeniami.
+- Polska, portal Pacjent.gov.pl, [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), urzędowa edukacja dotycząca numerów alarmowych i rozróżnienia sytuacji nagłych od planowych.
+- Czechy, publiczny portal NZIP (2020), [Propuštění z nemocnice](https://www.nzip.cz/clanek/290-propusteni-z-nemocnice), czeskojęzyczny artykuł dotyczący wypisu i kontynuacji opieki. Użyj go do porównania zakresów informacji dla pacjenta, nie do przenoszenia czeskich zasad prawnych do Polski.
+- Australia, departament zdrowia, [Guiding Principles for Medication Management in the Community](https://www.health.gov.au/sites/default/files/2022-11/guiding-principles-for-medication-management-in-the-community.pdf#page=19), angielskojęzyczny materiał o komunikacji pomiędzy zespołami i dostępności informacji. Odnośnik służy wyłącznie porównaniu zasad organizacyjnych, bez wskazywania sposobu przyjmowania leków.
+
+Dostępne opisy stron sprawdzono 25 grudnia 2026 r. Nie sprawdzano każdej klatki wideo, nie kopiowano chronionych nagrań. Dalsza kwerenda regionalna (materiały w językach słowackim, rosyjskim, chińskim i z innych obszarów) pozostaje otwarta. Brak potwierdzonego źródła nie został zastąpiony fikcyjnym adresem. Recenzja kliniczna, prawno-organizacyjna oraz próbny import Moodle pozostają konieczne przed wykorzystaniem lekcji.
+
 ## Literatura
 
 1. Pacjent.gov.pl. [Jak może Ci pomóc lekarz POZ](https://pacjent.gov.pl/system-opieki-zdrowotnej/co-moze-ci-zaoferowac-lekarz).
