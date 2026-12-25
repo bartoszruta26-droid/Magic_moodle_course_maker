@@ -561,6 +561,138 @@ Makroprolaktyna jest dużą formą immunoreaktywnej prolaktyny, często o ograni
 
 W niektórych testach kanapkowych bardzo wysokie stężenie analitu może spowodować fałszywie niski wynik. Klasycznym przykładem jest możliwy efekt haka w oznaczeniu prolaktyny przy bardzo dużym guzie przysadki. Gdy obraz kliniczny lub radiologiczny nie pasuje do stężenia, należy rozważyć weryfikację po rozcieńczeniu próbki zgodnie z procedurą laboratorium.
 
+#### 12.3.1. 🪝 Warsztat analityczny: efekt haka, krzywa sygnału i prawidłowe odczytanie wyniku zweryfikowanego
+
+**Czas pracy: 75–90 minut.** Materiały: papier, ołówek, kalkulator, kolorowe znaczniki lub wycięte figury. Uczestnik wyjaśni, dlaczego w niektórych immunoanalizach bardzo wysokie stężenie analitu może paradoksalnie wytwarzać słaby sygnał; odróżni fałszywie mały wynik od zwykłego przekroczenia zakresu i od innych interferencji; porówna dane już zweryfikowane przez fikcyjne laboratorium; uniknie podwójnego przeliczenia współczynnika; przygotuje bezpieczne przekazanie niezgodności. Wszystkie liczby, modele, zakresy i wyniki są całkowicie wymyślone. Nie są instrukcją rozcieńczania materiału, nie opisują rzeczywistej platformy i nie wyznaczają progów klinicznych. Nie pobieramy ani nie preparujemy próbek, nie korzystamy z analizatorów i nie podejmujemy decyzji o leczeniu.
+
+##### 1. Dlaczego zależność między stężeniem a sygnałem ma granice?
+
+W oznaczeniu typu sandwich, czyli dwumiejscowej immunoanalizie kanapkowej, cząsteczka badanego analitu może połączyć dwa elementy układu rozpoznawania: przeciwciało wychwytujące i przeciwciało wykrywające. Sposób związania znacznika z analitem umożliwia powstanie sygnału, który analizator przelicza na stężenie przy użyciu zależności kalibracyjnej charakterystycznej dla metody. Nie należy jednak utożsamiać stężenia z sygnałem bez uwzględnienia zakresu poprawnego działania testu. Immunoanaliza to układ o ograniczonej ilości reagentów, a nie licznik, który bezwarunkowo dodaje po jednym sygnale do każdej cząsteczki.
+
+W niektórych konstrukcjach testu, przy wyjątkowo dużym nadmiarze analitu, obydwa rodzaje przeciwciał mogą związać oddzielne cząsteczki analitu. Zmniejsza się wtedy liczba prawidłowo utworzonych kompleksów łączących oba ramiona reakcji. W rezultacie sygnał związany z kompleksem może być niewspółmiernie niski w stosunku do rzeczywistego stężenia. Jeśli próbkę oceni się według zwykłej części krzywej, wynik może pozornie odpowiadać małemu stężeniu. Zjawisko nazywa się efektem wysokiej dawki, efektem haka lub po angielsku high-dose hook effect.
+
+To nie oznacza, że w każdym oznaczeniu dwumiejscowym efekt pojawia się przy tej samej wartości. Nie oznacza nawet, że każda metoda jest w praktyce w takim samym stopniu podatna. Współczesne rozwiązania konstrukcyjne testów, rozdzielenie etapów reakcji i inne środki przewidziane przez producentów mogą zmniejszać podatność. Przedział pomiarowy i granice deklarowanej ochrony przed efektem wysokiej dawki są cechami konkretnej metody. Nie wolno ich uogólniać na podstawie pojedynczego artykułu o innym analizatorze.
+
+Wieloośrodkowe badanie oznaczeń prolaktyny opublikowane w 2022 r. wykazało, że zjawisko nadal może wystąpić w części współczesnych testów. Badacze porównali 14 zestawów używanych w 16 laboratoriach; w jednym badanym oznaczeniu uzyskano wyraźnie zaniżony wynik w materiale bez rozcieńczenia. To ważne praktyczne ostrzeżenie, lecz nie należy z jednego materiału i tej grupy zestawów wyliczać częstości efektu wśród wszystkich pacjentów lub urządzeń.
+
+##### 2. 🎨 Model papierowy: trzy sytuacje o różnych liczbach kompleksów
+
+Na kartce narysuj cztery kwadraty oznaczające miejsca wychwytu oraz cztery trójkąty oznaczające elementy wykrywania. Koła będą oznaczać cząsteczki analitu. Nie przedstawiają rzeczywistych molekuł w skali ani sposobu, w jaki należy wykonywać test; pokazują jedynie możliwość powstania kompletnego układu.
+
+Model A: umieść jedno koło pomiędzy jednym kwadratem i jednym trójkątem. Policz jeden kompletny układ. Model B: narysuj cztery koła, po jednym pomiędzy każdą parą. Policz cztery kompletne układy. Model C: narysuj osiem kół; cztery obok kwadratów i cztery obok trójkątów, każde osobno. W tej szczególnie uproszczonej konfiguracji nie ma kompletnej pary pomimo większej liczby kół.
+
+| Model | Liczba figur analitu | Kompletne układy w narysowanej konfiguracji | Wniosek |
+|---|---:|---:|---|
+| A | 1 | 1 | Mały sygnał może wynikać z małego stężenia |
+| B | 4 | 4 | Więcej kompletnych układów może oznaczać większy sygnał |
+| C | 8 | 0 | Nadmiar analitu może ograniczyć tworzenie kompletnych układów |
+
+W rzeczywistej reakcji zawsze mamy do czynienia z rozkładami prawdopodobieństwa wiązania, powinowactwem, czasem reakcji, warunkami fizykochemicznymi i specyficzną konstrukcją testu. Nie interpretujemy modelu C jako dowodu, że przy ośmiu cząsteczkach rzeczywisty sygnał zawsze jest zerowy. Na tym polega użyteczność modelu: izolujemy zależność logiczną — części układu mogą być zajęte, nie tworząc kompletnej struktury, którą metoda wykrywa.
+
+##### 3. 📈 Gdy jeden sygnał pasuje do dwóch obszarów krzywej
+
+Poniższa tabela jest szkolną krzywą bez jednostek klinicznych, nie kalibracją analizatora. Stężenie w modelu wyrażono jako umowne jednostki A, sygnał jako umowne jednostki S.
+
+| Stężenie A | Sygnał S |
+|---:|---:|
+| 0 | 0 |
+| 10 | 10 |
+| 30 | 30 |
+| 60 | 60 |
+| 100 | 100 |
+| 200 | 94 |
+| 500 | 60 |
+| 1000 | 30 |
+
+W zakresie od 0 do 100 A rosnący sygnał odpowiada rosnącemu stężeniu. W wyższej hipotetycznej części zakresu sygnał maleje. Jeśli odczytano S = 30, tabela zawiera dwie wartości: 30 A i 1000 A. Sam sygnał nie rozstrzyga, która sytuacja wystąpiła. Odczyt zgodny z częścią rosnącą nie gwarantuje prawidłowego wyniku dla próbki poza jej zakresem. Dwa różne mechanizmy generują ten sam sygnał. Uczestnik powinien umieć narysować wykres punktowy, zaznaczyć obie możliwości i wytłumaczyć je własnymi słowami bez rozpoznawania choroby.
+
+W przeciwieństwie do efektu haka zwykłe przekroczenie górnej granicy zakresu pomiarowego może skutkować informacją typu „powyżej zakresu” lub komunikatem systemowym. Taki zapis uczciwie informuje, że stężenie nie zostało określone liczbowo w odpowiednim przedziale. W przypadku efektu haka sygnał może znajdować się pozornie wewnątrz zakresu, więc z samego komunikatu nie zawsze wynika problem. Rozróżnienie jest kluczowe. W obu sytuacjach sposób weryfikacji ustala odpowiednie laboratorium według instrukcji metody oraz własnych zwalidowanych procedur.
+
+##### 4. Przykład rozwiązany: odrębne pola wyniku, nie dwie różne próbki
+
+W poniższym fikcyjnym raporcie analit P reprezentuje umowną prolaktynę, ale wartości wyrażono w abstrakcyjnych jednostkach A. Nie są to dane rzeczywistych chorych ani możliwe do zastosowania poziomy kliniczne. Załóżmy, że pracownia szkolna zdefiniowała zakres wiarygodnego odczytu modelu 5–100 A i przekazała wykonane przez siebie obliczenia. Uczestnik nie projektuje ani nie wykonuje rozcieńczeń; jedynie czyta gotową tabelę.
+
+| Wersja | Materiał źródłowy | Współczynnik użyty przez model | Odczyt dla rozcieńczonego materiału | Wartość odniesiona do materiału pierwotnego | Status |
+|---|---|---:|---:|---:|---|
+| R0 | P-41, godz. 09:00 | 1 | 30 A | 30 A | Wstępny, niezgodność |
+| R1 | Ten sam P-41 | 20 | 48 A | 960 A | Oceniany |
+| R2 | Ten sam P-41 | 40 | 24 A | 960 A | Oceniany |
+| R3 | Ten sam P-41 | Nie dotyczy | Nie dotyczy | 960 A | Zweryfikowany w modelu, zastępuje R0 |
+
+**Krok 1.** Oznaczenia R0–R3 opisują kolejne etapy pracy z tym samym materiałem P-41, a nie cztery pobrania. Godzina pobrania pozostaje ta sama. Nie tworzymy szeregu czasowego zmian stężenia u człowieka na podstawie kolejnych godzin odczytu analizatora.
+
+**Krok 2.** W R1 pomnożenie dydaktycznego odczytu 48 przez współczynnik 20 daje 960. W R2 analogiczna operacja 24 × 40 daje 960. Są to obliczenia kontrolne na już podanych danych, nie instrukcja przygotowania rozcieńczenia. Wartości w polu odnoszącym się do materiału pierwotnego są już przeliczone. Gdy raport R3 zawiera 960 A, nie mnożymy go po raz drugi przez 40.
+
+**Krok 3.** Dwa zgodne odczyty po uwzględnieniu współczynnika stanowią w modelu argument za spójnością przeliczenia, ale nie są niezależnymi wynikami dwóch osób ani dowodem braku wszystkich interferencji w rzeczywistym teście. To, czy dane pozwalają zatwierdzić wynik, zależy od walidacji metody, zachowania próbki, zakresu i kryteriów jakości. W tym przykładzie status R3 nadała fikcyjna pracownia; uczestnik nie nadaje go sam.
+
+**Krok 4.** Wartość 30 A była znacznie niższa od wartości zweryfikowanej 960 A. Taki kierunek rozbieżności jest zgodny z modelem efektu haka, lecz sama rozbieżność nie wyznacza rodzaju guza, jego cech ani etiologii klinicznej. Należy odnotować korektę raportu zgodnie z zasadami placówki i przekazać wynik właściwej osobie. Nie wolno zachować wersji R0 jako równorzędnego aktualnego wyniku ani wyliczać średniej z 30 i 960. R3 zastępuje wcześniejszy wynik tylko dlatego, że zostało to jawnie potwierdzone w raporcie.
+
+W praktyce międzynarodowy konsensus Pituitary Society z 2023 r. wskazuje, że efekt haka jest dziś rzadki, jednak należy o nim pamiętać, gdy obraz kliniczny i biochemiczny przy podejrzeniu dużej zmiany wydzielającej prolaktynę są niezgodne. Uczestnik kursu nie stosuje tej rekomendacji jako samodzielnego algorytmu rozpoznania: jego rolą jest zauważenie znaczącej niespójności oraz przekazanie odpowiednich informacji laboratorium i lekarzowi.
+
+##### 5. Różnice względem innych interferencji
+
+| Zjawisko | Typowy problem | Pytanie do właściwego laboratorium |
+|---|---|---|
+| Efekt wysokiej dawki | Możliwy zbyt mały sygnał przy bardzo dużej ilości analitu w podatnym teście | Czy rozważono podatność tej metody na efekt wysokiej dawki? |
+| Makroprolaktyna | Wykrycie immunoreaktywnej formy o odmiennej aktywności biologicznej, co może podwyższać oznaczenie całkowite | Czy ocena form prolaktyny była potrzebna i jak podano wynik? |
+| Przeciwciała interferujące | Wynik może być nieprawidłowo wysoki lub niski, zależnie od mechanizmu | Czy istnieją przesłanki do sprawdzenia interferencji przeciwciał? |
+| Biotyna | Kierunek wpływu zależy od konstrukcji oznaczenia | Czy ta metoda może być podatna, a informacja o suplementach została przekazana? |
+| Przekroczenie zakresu | Brak wiarygodnego wyniku liczbowego w zadeklarowanym przedziale | Co oznacza status zakresu i czy wydano nowy raport? |
+
+Nie da się bezpiecznie odróżniać wszystkich interferencji wyłącznie na podstawie kierunku zmiany liczby. Nie zalecamy samodzielnego zaprzestawania przyjmowania leków ani suplementów i nie wybieramy metody laboratoryjnej bez odpowiednich kompetencji. Współpraca wymaga przekazania terminu pobrania, materiału, jednostki, wersji wyniku, informacji o możliwych zakłóceniach oraz charakteru niezgodności. Brak danych o metodzie należy zaznaczyć, a nie uzupełniać domysłem.
+
+~~~mermaid
+flowchart TD
+ A[Wynik wstępny i kontekst] --> B{Niezgodność z innymi danymi?}
+ B -->|Tak| C[Kontakt z uprawnionym laboratorium]
+ B -->|Nie| D[Zwykła ocena jakości i kontekstu]
+ C --> E[Metoda, zakres, próbka i status wyniku]
+ E --> F{Weryfikacja analityczna zakończona?}
+ F -->|Nie| G[Wynik niepotwierdzony]
+ F -->|Tak| H[Odczytaj wartość, jednostkę i status korekty]
+ H --> I[Przekaz do zespołu klinicznego]
+ G --> I
+ D --> I
+~~~
+
+**Tekst alternatywny:** sprawdź wynik wraz z kontekstem. Gdy odnotowano niespójność, przekaż pytanie do uprawnionego laboratorium. Ustal metodę, zakres, próbkę i status raportu. Jeśli weryfikacja nadal trwa, nie przedstawiaj wyniku jako ostatecznego. Po jej zakończeniu odczytaj wartości, jednostki i informację o zastąpieniu poprzedniej wersji, przekazując wynik zespołowi klinicznemu. Nie opóźniaj pilnej pomocy w sytuacji zagrożenia życia z powodu oczekiwania na kontrolę analityczną.
+
+##### 6. ✍️ Ćwiczenia
+
+1. **Dwa sygnały, jedna liczba.** W krzywej szkolnej S = 60 odpowiada 60 A i 500 A. Wyjaśnij, dlaczego sam odczyt nie rozróżnia obu sytuacji. Co zmieniłoby się w modelu, gdyby rozpatrywano tylko część rosnącą?
+2. **Podwójne przeliczenie.** Raport opisuje odczyt 35 A w modelu po uwzględnieniu współczynnika 10, a w polu „wynik odniesiony do pierwotnego materiału” podaje 350 A. Osoba proponuje pomnożyć 350 ponownie przez 10. Ustal błąd i właściwe pole do odczytu.
+3. **Nieporównywalne wyniki.** Dwa dokumenty z różnych laboratoriów mają tę samą wartość liczbową, lecz inne jednostki i metody. Nie podano współczynnika ani podstawy porównania. Czy zgodność liczby wyklucza interferencję? Uzasadnij.
+4. **Pełna informacja o zakresie.** Na karcie A zapisano „powyżej zakresu pomiarowego”, bez wartości liczbowej. Na karcie B jest wartość 12 A, jednak opisano niespójność z innymi danymi. Dlaczego A nie należy wpisywać jako zero, a B nie należy automatycznie uznawać za miarodajny wynik?
+5. **Status raportu.** P-44: R1 — 12 A, wstępny; R2 — 480 A, kontrola trwa; R3 — 470 A, zatwierdzony, zastępuje R1. Jak zapisać aktualny wynik oraz co zrobić z R2? Czy to trzy pomiary czasu fizjologicznego?
+6. **Granice kompetencji.** Karta opisuje rozbieżność obrazu i stężenia; nieznana osoba proponuje natychmiast zmienić leczenie na podstawie pierwszego odczytu. Napisz neutralną odpowiedź i podaj informacje, które powinny trafić do lekarza/laboratorium, bez ustalania terapii.
+
+##### 7. ✅ Klucz i rubryka
+
+1. Pełna krzywa ma odcinek wzrostu i odcinek spadku. S = 60 nie określa jednoznacznie A; w części rosnącej byłaby jedna wartość 60 A, lecz tylko pod warunkiem, że próbka rzeczywiście należy do tego zakresu. 
+2. 35 × 10 = 350 A. Pole 350 A już uwzględnia współczynnik. Ponowne mnożenie dałoby 3500 A i zawyżyłoby wynik dziesięciokrotnie. 
+3. Nie. Równość dwóch liczb bez zgodności jednostek, metod, materiałów i statusu nie świadczy o porównywalności lub braku interferencji.
+4. A opisuje ograniczenie zakresu, a nie brak analitu. B ma status niespójności; wartość w zakresie liczbowym nie potwierdza jeszcze jakości. Właściwe laboratorium rozstrzyga proces weryfikacji.
+5. Aktualna wartość na R3 to 470 A; R2 trzeba odnotować jako etap kontroli, nie samodzielnie zatwierdzać ani uśredniać. O ile dotyczą jednego materiału, nie stanowią trzech zmian biologicznych. 
+6. „Przekażmy niespójność do właściwego lekarza i laboratorium; pierwszy odczyt może wymagać sprawdzenia i nie wystarcza do samodzielnej zmiany leczenia”. Dane: status, jednostka, metoda jeśli znana, próbka, terminy i kontekst niezgodności.
+
+Po 2 pkt na zadanie: 1 pkt za prawidłowe rozpoznanie sytuacji i 1 pkt za uzasadnienie ograniczenia albo poprawne obliczenie. Maksimum 12 pkt; proponowany próg ćwiczeniowy 9/12, po poprawieniu błędów krytycznych. Krytyczne błędy: zamiana niezweryfikowanego wyniku na rozpoznanie, wielokrotne przeliczanie już skorygowanej liczby, traktowanie materiału jako nowych pobrań bez danych, samodzielne wykonywanie procedury lub zmiana terapii. Prowadzący stosuje informację zwrotną odnoszącą się do konkretnego pola tabeli, a nie wyłącznie do sumy punktów.
+
+##### 8. Słownik
+
+**Analit:** substancja będąca przedmiotem oznaczenia. **Sygnał:** odpowiedź układu detekcyjnego, przeliczana według metody. **Zakres pomiarowy:** przedział, w którym metoda spełnia określone wymagania jakości. **Efekt haka:** spadek sygnału przy bardzo wysokich stężeniach w podatnym oznaczeniu. **Wynik przeliczony:** wartość, która już uwzględnia współczynnik dla materiału pierwotnego. **Status raportu:** informacja o etapie zatwierdzania lub zastąpieniu poprzedniego wyniku. 
+
+##### 9. 📚 Bibliografia i międzynarodowe materiały do dalszej nauki
+
+- Petersenn i wsp., [Pituitary Society international Consensus Statement, 2023](https://www.nature.com/articles/s41574-023-00886-5), aktualny punkt odniesienia do rozpoznawania niespójności w oznaczeniach prolaktyny; materiał anglojęzyczny, konsensus międzynarodowy.
+- [Endocrine Society, Diagnosis and Treatment of Hyperprolactinemia, 2011](https://academic.oup.com/jcem/article/96/2/273/2709487), zalecenie 1.3, źródło historyczne zestawiane z nowszym konsensusem.
+- [Prolactin immunoassay: does the high-dose hook effect still exist?, 2022](https://pubmed.ncbi.nlm.nih.gov/35793045/), pierwotne badanie porównawcze zestawów we Francji, ograniczenia uogólniania wyników.
+- Cozzi i wsp., [AME/ICCE – Position statement for clinical practice: prolactin-secreting tumors, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8859924/), międzynarodowe zalecenie R6 dotyczące niezgodności danych.
+- [Warszawski Uniwersytet Medyczny, Hiperprolaktynemia](https://endogin.wum.edu.pl/sites/endogin.wum.edu.pl/files/2025-07/hiperprolaktynemia.pdf#page=14), polski materiał dydaktyczny, slajd o rozbieżnościach; data publikacji nieustalona, dostęp 25.12.2026.
+- [Dansk Endokrinologisk Selskab, Hyperprolaktinæmi](https://endocrinology.dk/nbv/hypofyse-og-binyresygdomme/hyperprolaktinaemi/), duńskie zalecenia opisujące pułapki diagnostyczne, dostęp 25.12.2026; porównaj terminologię, nie przenoś procedur do innej placówki.
+- [Dr S. Danalakshmi, Interferences in Immunoassay, SFCC 2023, YouTube](https://www.youtube.com/watch?v=Rb9I1E4vJbI), angielski wykład z Indii, około 2023 r., kanał związany z producentem Mindray; materiał społecznościowy ułatwia rozpoznanie tematu interferencji, ma kontekst komercyjny i nie jest wytyczną. Sprawdzono stronę i opis; odtworzenie i prawa do kopiowania niepotwierdzone.
+
+Źródła zweryfikowano 25.12.2026. Lekcja ma charakter dydaktyczny i wymaga niezależnej recenzji klinicznej oraz technicznej przed udostępnieniem w kursie. Nie zastępuje instrukcji urządzeń, procedury laboratorium, interpretacji lekarza ani indywidualnej oceny zdrowotnej.
+
 ### 12.4. Reakcje krzyżowe i metabolity
 
 Podobne strukturalnie steroidy, metabolity i leki mogą reagować z przeciwciałem testu. Znaczenie jest szczególnie duże, gdy oczekiwane stężenia analitu są niskie lub gdy pacjent przyjmuje preparat o podobnej strukturze.
