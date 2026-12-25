@@ -1,0 +1,71 @@
+::PULM_06_05_01_DODATNI::Co oznacza dodatni wynik badania przesiewowego w zdefiniowanym programie? {
+=Sygnał wymagający oceny według kontekstu#Nie jest samodzielnym rozpoznaniem.
+~Potwierdzoną chorobę#Badanie przesiewowe i rozpoznanie są różnymi etapami.
+~Nadrozpoznanie#Nie można tego ustalić z pojedynczego wyniku.
+}
+
+::PULM_06_05_02_FALSZYWY::Czym różni się fałszywie dodatni wynik od nadrozpoznania? {
+=Fałszywie dodatni ma odniesienie bez badanej choroby, nadrozpoznanie dotyczy choroby rzeczywiście istniejącej bez spodziewanego ujawnienia klinicznego bez przesiewu#To odmienne konstrukcje.
+~Są synonimami#Nadrozpoznanie nie jest jedynie błędem klasyfikacji.
+~Nadrozpoznanie oznacza dowolny wynik oczekujący#Brak weryfikacji nie jest ustaloną kategorią.
+}
+
+::PULM_06_05_03_BRAK::Wśród 15 dodatnich pięć nie ma wyniku odniesienia. Jak je zaklasyfikować? {
+=Nieustalone#Nie można dopisać statusu bez danych.
+~Fałszywie dodatnie#Nie wykazano braku choroby.
+~Prawdziwie dodatnie#Nie potwierdzono choroby.
+}
+
+::PULM_06_05_04_UDZIAL::W wymyślonym modelu zaproszono 80 jednostek, 60 uczestniczy. Ile wynosi udział? {
+=75 proc.#60 podzielone przez 80.
+~60 proc.#Liczba 60 nie jest odsetkiem bez mianownika.
+~25 proc.#To odsetek nieuczestniczących.
+}
+
+::PULM_06_05_05_ZWERYF::Spośród 20 dodatnich wyników zweryfikowano 12, z czego 9 fałszywie dodatnich. Jaki udział wśród zweryfikowanych dodatnich mają te 9? {
+=75 proc.#Mianownik 12, nie 20.
+~45 proc.#9 z 20 to udział znanych przypadków w całym zbiorze dodatnich, nie w zweryfikowanych.
+~60 proc.#To udział wszystkich zweryfikowanych wśród 20.
+}
+
+::PULM_06_05_06_SWOISTOSC::Brak wyników odniesienia wszystkich ujemnych. Czy można obliczyć swoistość z liczby fałszywych dodatnich? {
+=Nie, nie znamy pełnej liczby osób bez choroby#Potrzebny jest pełny odpowiedni mianownik.
+~Tak, dzieląc przez liczbę zaproszonych#To inny mianownik.
+~Tak, uznając wszystkich ujemnych za prawdziwie ujemnych#To nieuzasadnione podstawienie.
+}
+
+::PULM_06_05_07_CZAS::Model ma rozpoznanie w roku 4 lub 2, koniec życia w roku 7 w obu alternatywach. Co się zmieniło? {
+=Czas od rozpoznania z 3 do 5 lat, długość życia od wspólnej daty bez zmiany#To model wyprzedzenia diagnozy.
+~Długość życia wzrosła o dwa lata#Data końca życia nie zmieniła się.
+~Udział zgonów spadł o połowę#Nie są to dwie niezależne kohorty.
+}
+
+::PULM_06_05_08_KOHORTA::W dwóch kohortach po 100 jednostek odnotowano 15 i 10 rozpoznań oraz po 4 zgony z badanego powodu. Co opisuje model? {
+=Różnica rozpoznań, taki sam udział zgonów 4 proc. w danym okresie#Nie dowodzi to identyczności ryzyka w świecie rzeczywistym.
+~Dokładnie pięć przypadków nadrozpoznania#Nadwyżka rozpoznań nie wystarcza do tego wniosku.
+~Więcej rozpoznań dowodzi spadku śmiertelności#Liczba zgonów i mianowniki są identyczne.
+}
+
+::PULM_06_05_09_NADWYZKA::Który element jest potrzebny do rzeczywistej oceny nadrozpoznania w badaniu populacyjnym? {
+=Porównywalne grupy, kryteria i odpowiednia obserwacja#Same rozpoznania nie rozstrzygają mechanizmu różnicy.
+~Jedna dodatnia karta i jej rozmiar#Nie przesądza naturalnego przebiegu choroby.
+~Wyłącznie liczba uczestniczących#Nie ustala efektów zdrowotnych.
+}
+
+::PULM_06_05_10_PRZEZYCIE::Dlaczego dłuższe przeżycie od rozpoznania w grupie przesiewowej nie jest samo w sobie dowodem wydłużenia życia? {
+=Wcześniejsza data rozpoznania może wydłużyć liczony od niej okres#Należy rozważyć odmienny punkt odniesienia.
+~Wcześniejsze rozpoznanie zawsze jest nieskuteczne#To nie wynika z błędu wyprzedzenia.
+~Każdy wynik dodatni jest nieprawdziwy#Wyniki dodatnie mogą być prawdziwe.
+}
+
+::PULM_06_05_11_OBJAW::Czy oczekiwanie na przesiew uzasadnia odłożenie pilnej oceny nowych groźnych objawów? {
+=Nie#Ocena objawowa jest odrębnym problemem, nie opóźniaj pomocy.
+~Tak, jeśli osoba jest zapisana do programu#Wpis do programu nie zastępuje pilnej oceny.
+~Tak, zawsze aż do wyniku#Nie wolno odraczać pomocy z tego powodu.
+}
+
+::PULM_06_05_12_KOPIA::W modelu ta sama jednostka ma dwa identyczne wpisy po eksporcie. Jak liczyć jednostki w mianowniku kohorty? {
+=Jeden raz po potwierdzeniu tożsamości#Dwa wpisy nie tworzą dwóch osób.
+~Dwa razy#To zawyża mianownik.
+~Usunąć jednostkę w całości#Wierna kopia nie usuwa pierwotnej obserwacji.
+}
