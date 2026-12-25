@@ -224,6 +224,151 @@ Nadmiar jodu może wywołać nadczynność u osób z autonomiczną tkanką tarcz
 
 Rozróżnienie bywa trudne. Wymaga uwzględnienia wywiadu, badań hormonalnych, przeciwciał, USG Doppler, przebiegu klinicznego i konsultacji specjalistycznej. Nie należy samodzielnie odstawiać amiodaronu bez uzgodnienia z lekarzem prowadzącym, ponieważ lek może być niezbędny dla kontroli groźnych zaburzeń rytmu.
 
+#### 4.7.1. 🧭 Warsztat różnicowania: wpływ amiodaronu i jodu na wyniki, synteza a destrukcja
+
+**Cel operacyjny:** uczestnik potrafi przygotować uporządkowane zestawienie dowodów przemawiających za różnymi mechanizmami tyreotoksykozy w fikcyjnej karcie osoby przyjmującej amiodaron, oddzielić wpływ leku na oznaczenia od rzeczywistej dysfunkcji gruczołu i wskazać, gdy dane nie pozwalają rozróżnić mechanizmu. Nie ustala rozpoznania ani leczenia.
+
+**Czas pracy:** 65–75 minut. Materiały: wydruk tabel, kartki i ołówek, kalkulator opcjonalny, dostęp do otwartych publikacji. Wszystkie historie, wyniki i etykiety są fikcyjne. Nie przyjmujemy ani nie odstawiamy amiodaronu, suplementów jodu czy innych preparatów, nie podajemy kontrastu, nie wykonujemy scyntygrafii, nie pobieramy materiału biologicznego ani nie przeprowadzamy manewrów. Wszystkie dane obrazowe są gotowymi tekstowymi opisami przygotowanymi do ćwiczenia. Lekcja ma charakter edukacyjny, nie uprawnia do zmian farmakoterapii. W przypadku rzeczywistego ostrego zagrożenia życia należy niezwłocznie wezwać wykwalifikowaną pomoc; w Polsce numery 112 lub 999 [AIT-7].
+
+##### 📚 A. Jedno stężenie, kilka mechanizmów
+
+Tyroksyna (T4) i trijodotyronina (T3) wpływają na funkcjonowanie wielu narządów, w tym serca i układu nerwowego. Tarczyca wykorzystuje jod w syntezie hormonów, a gotowe związki magazynuje w obrębie pęcherzyków w postaci związanej z tyreoglobuliną. Dlatego zwiększone stężenie hormonów we krwi może wynikać zarówno z przyspieszonej syntezy, jak i z uwalniania wcześniej wytworzonych zasobów. Nadczynność tarczycy odnosi się do zwiększonej produkcji i wydzielania przez gruczoł; tyreotoksykoza jest pojęciem szerszym, obejmującym nadmierny wpływ hormonów tarczycy niezależnie od ich źródła.
+
+Amiodaron jest lekiem przeciwarytmicznym, zawierającym jod. Oddziałuje też na enzymy uczestniczące w przekształceniach hormonów tarczycy. Wzorzec badań może zmieniać się nawet u osoby bez rzeczywistej dysfunkcji tarczycy. Przykładowo może nastąpić przejściowy wzrost TSH i zmniejszenie stężenia T3 wskutek wpływu leku na gospodarkę hormonami. W trakcie długotrwałego stosowania bywa obserwowane wyższe FT4 i stosunkowo niższe FT3. Z tego względu pojedyncza informacja o podwyższonym FT4 nie wystarcza do rozpoznania tyreotoksykozy [AIT-1, AIT-2, AIT-3]. Uczestnik powinien zachować razem TSH, FT4 i FT3, metodę oraz termin badania względem terapii, a nie interpretować wybrany parametr bez kontekstu.
+
+Działanie leku prowadzi do kilku odrębnych pytań. Czy doszło jedynie do przewidywanej zmiany obrazu laboratoryjnego? Czy wystąpiła niedoczynność tarczycy związana z amiodaronem (AIH)? Czy istnieją dane wskazujące na tyreotoksykozę (AIT)? Czy nieprawidłowości mają inną przyczynę, np. chorobę niezależną od leku, wpływ ostrej choroby ogólnoustrojowej lub interferencję oznaczenia? Każde pytanie wymaga innych informacji. Wartość TSH może pomagać rozróżniać wzorce, ale nie zawsze wystarcza do określenia etiologii.
+
+Jeżeli zespół kliniczny rozważa AIT, dwa zasadnicze mechanizmy to:
+
+- **AIT typu 1:** wzrost syntezy hormonów związany z nadmiarem jodu, zwykle w gruczole z wcześniejszą chorobą, np. autonomią guzkową lub utajoną chorobą Gravesa-Basedowa.
+- **AIT typu 2:** proces destrukcyjny, w którym uszkodzenie komórek tarczycy prowadzi do uwalniania wcześniej zgromadzonych hormonów. Często wcześniej nie stwierdzano istotnych zmian struktury gruczołu.
+- **Mechanizm mieszany lub nieokreślony:** jednoczesne nakładanie się procesów bądź brak wystarczających danych pozwalających je rozdzielić. Nie jest to błąd uczestnika, jeśli informacja nie jest rozstrzygająca — uczciwe odnotowanie niepewności stanowi część profesjonalnej analizy.
+
+To rozróżnienie opisują wytyczne European Thyroid Association z 2018 r. i kompendium European Heart Rhythm Association z 2025 r. [AIT-1, AIT-2]. Są to mechanizmy, nie trzy gotowe diagnozy przyporządkowywane na podstawie pojedynczego objawu. Różne mechanizmy mogą wymagać różnych decyzji specjalistycznych; nie omawiamy ich farmakologicznego prowadzenia ani dawkowania.
+
+##### 🧪 B. Model zasobu i dopływu, tylko na kartce
+
+Narysuj dwa prostokąty podpisane „zasób gruczołu” i „przedział krwi”. Umieść dowolną liczbę papierowych żetonów w pierwszym prostokącie i przy każdym umownym kroku przenoś po jednym do drugiego. Następnie odłóż część żetonów z krwi do pola „usunięcie”. Nie przypisujemy żetonom żadnej jednostki medycznej. Model pozwala jedynie pokazać, że stan zasobu, szybkość uwalniania i szybkość usuwania są różnymi pojęciami.
+
+| Wariant modelu | Nowe żetony do zasobu | Żetony z zasobu do krwi | Żetony usunięte z krwi | Zmiana liczby żetonów we krwi |
+| --- | ---: | ---: | ---: | ---: |
+| Stan odniesienia | 2 | 2 | 2 | 0 |
+| S: zwiększona synteza | 5 | 5 | 2 | +3 |
+| D: uwalnianie zasobu | 0 | 5 | 2 | +3 |
+
+W obu wariantach S i D liczba żetonów w przedziale krwi zwiększa się o trzy. Jednocześnie zasób modelowy w S nie zmienia się, a w D spada o pięć. Na kartce otrzymaliśmy zatem identyczny wzrost obserwowanej wielkości z dwóch zupełnie różnych mechanizmów. Jeśli na początku zasób wynosił 10, to po jednym kroku w S nadal wynosi 10, w D wynosi 5. Zauważ, że samo porównanie wyniku krwi nie pozwalało rozpoznać, czy doszło do dopływu nowego produktu, czy ubytku magazynu. W ludzkim organizmie dochodzą sprzężenia zwrotne, zmienne stężenia i konwersja hormonów, zatem model nie ma wartości ilościowego przewidywania badań klinicznych.
+
+To samo dotyczy porównania dwóch osób: podobny FT4 nie oznacza identycznej etiologii, tempa wydzielania ani stopnia zagrożenia. Model nie jest algorytmem oceny dawki leku, stężenia jodu ani rokowania. Służy wyłącznie zrozumieniu różnych dróg prowadzących do podobnego wyniku.
+
+##### 🔎 C. Macierz danych różnicujących
+
+W praktyce specjalistycznej znaczenie mają wcześniejsze informacje o tarczycy, wyniki badań laboratoryjnych i charakter opisu obrazowego. Do analizy używamy macierzy dowodów. W każdej kolumnie uczestnik wpisuje źródło, datę, znaczenie i ograniczenie. Nie liczymy punktów za cechy, ponieważ nie istnieje w tym ćwiczeniu zwalidowana skala rozpoznawania typów AIT. Nie tworzymy prawdopodobieństw procentowych z liczby posiadanych obserwacji.
+
+| Informacja z karty | Przykładowe znaczenie | Ograniczenie |
+| --- | --- | --- |
+| TSH, FT4, FT3 | Opis wzorca hormonalnego i jego ewolucji | Same stężenia nie rozróżniają niezawodnie typu 1 i 2 |
+| Wcześniejszy opis wola guzkowego | Wspiera hipotezę wcześniejszej choroby tarczycy | Obecność guzków nie dowodzi ich autonomii ani przyczyny dzisiejszego wyniku |
+| TRAb | Wynik może wspierać hipotezę stymulacji receptora TSH | Ujemny nie wyklucza wszystkich postaci zwiększonej syntezy; dodatni wymaga kontekstu metody |
+| Przeciwciała anty-TPO | Informacja o tle autoimmunologicznym | Nie zastępują TRAb i nie rozstrzygają typu tyreotoksykozy |
+| Doppler w opisie obrazowym | Wzmożone unaczynienie może wspierać hipotezę syntezy; brak hiperunaczynienia sprzyja hipotezie destrukcyjnej | Jakość badania, operator i obraz mieszany ograniczają wniosek |
+| Niski wychwyt znacznika | Informacja o wyniku badania czynnościowego | Przy ekspozycji na jod nie stanowi jednoznacznego dowodu destrukcji |
+| Data użycia kontrastu | Istotny kontekst diagnostyczny dla wartości hormonów i wychwytu | Następstwo czasowe nie przesądza o przyczynowości |
+| Pogorszenie krążenia | Priorytet zgłoszenia i oceny klinicznej | Nie wyznacza mechanizmu tyreotoksykozy na podstawie samego objawu |
+
+**Pułapka niskiego wychwytu:** przy znacznym obciążeniu jodem wynik badania izotopowego może być ograniczony nawet w przypadku mechanizmu związanego ze zwiększoną syntezą. ETA w wytycznych dotyczących jodowych środków kontrastowych z 2021 r. opisuje utrzymujący się przez pewien czas wpływ kontrastu na wychwyt izotopu [AIT-4]. Dlatego zapis „wychwyt niski” i zapis „mechanizm destrukcyjny potwierdzony” nie są równoważne. Podobnie prawidłowy opis struktury tarczycy nie zastępuje oceny jej funkcji, a obraz zwiększonego unaczynienia może wspierać, lecz nie gwarantuje rozpoznania. Nie interpretujemy obrazów samodzielnie ani nie instruujemy, kiedy wykonywać scyntygrafię. Decyzja o doborze oraz terminie badań pozostaje w kompetencji personelu uprawnionego.
+
+##### 📅 D. Zapis chronologii — odróżnij przyczynę od zdarzenia wcześniejszego
+
+Wydruk dokumentacji często zawiera daty wykonania badania, autoryzacji wyniku, wizyty oraz przepisania wcześniejszych danych. Wszystkie są ważne, lecz opisują różne zdarzenia. W tym warsztacie budujemy oś z czterech rodzajów punktów:
+
+1. wcześniejsze dane o gruczole i wyniki wyjściowe;
+2. udokumentowany początek lub zakończenie stosowania leku, jeśli wpis występuje;
+3. inne ekspozycje, np. potwierdzone użycie środka kontrastowego;
+4. faktyczny czas pobrania próbki, opisu obrazowego i zgłoszenia objawów.
+
+Jeżeli dokument stwierdza „w lutym”, nie wpisujemy arbitralnie 1 lutego. Jeśli wcześniejszy zapis nie zawiera metody albo wartości liczbowej, nie odtwarzamy jej z późniejszego wykresu. Jeżeli w dokumentacji widnieje data zakończenia terapii amiodaronem, nie oznacza ona natychmiastowego ustąpienia jego działania: lek i metabolity mogą utrzymywać się w organizmie, a zaburzenia mogą wystąpić także po odstawieniu [AIT-1, AIT-2]. Nie oznacza to z kolei, że każde późniejsze zaburzenie jest wywołane tym lekiem.
+
+Zapis o podejrzeniu działania niepożądanego wymaga wyraźnego rozróżnienia faktu zażywania leku i hipotezy o jego związku z obserwacją. Nie należy samodzielnie sugerować odstawienia ani interpretować tego jako sytuacji nieważnej dla kardiologa. Źródła ETA i EHRA podkreślają konieczność wspólnej oceny specjalistycznej ze względu na stan układu krążenia. Bezpieczna dokumentacja podaje zmianę i ograniczenia, a decyzje pozostawia zespołowi.
+
+```mermaid
+flowchart TD
+ A["Odczytaj zgłoszenie i stan osoby"] --> B{"Nagłe pogorszenie krążenia lub świadomości?"}
+ B -->|Tak| C["Pilne zgłoszenie; bez czekania na typ AIT"]
+ B -->|Nie podano| D["Odtwórz oś ekspozycji i wyniki wyjściowe"]
+ D --> E["Oddziel TSH, FT4, FT3 od danych o etiologii"]
+ E --> F["Oceń dane o strukturze, TRAb i Dopplerze"]
+ F --> G["Sprawdź wpływ jodu na interpretację wychwytu"]
+ G --> H["Hipotezy: synteza, destrukcja, mieszana lub inna"]
+ H --> I["Przekaż różnice i niepewność zespołowi"]
+ C --> I
+ I --> J["Bez samodzielnych zmian leczenia"]
+```
+
+**Tekst alternatywny:** zacznij od informacji o stanie osoby. Jeżeli wystąpiło nagłe pogorszenie krążenia lub świadomości, pilne zgłoszenie poprzedza klasyfikację typu AIT. Jeżeli pogorszenia nie podano, uporządkuj chronologię oraz wyniki hormonalne i oddziel je od danych o przyczynie. Sprawdź informacje o strukturze, przeciwciałach, Dopplerze i ekspozycji na jod, która może ograniczać znaczenie wychwytu. Zestaw hipotezy o syntezie, destrukcji, mechanizmie mieszanym albo innych przyczynach, a następnie przekaż fakty i niepewność zespołowi. Nie podejmuj samodzielnych zmian leczenia. Brak wiadomości o nagłym pogorszeniu nie potwierdza stabilności.
+
+##### 🧩 E. Pięć przykładów rozwiązanych
+
+**A1 — inny wzorzec laboratoryjny, nieznana etiologia.** Fikcyjna karta zawiera po rozpoczęciu przyjmowania amiodaronu względnie wyższe FT4 i niższe FT3 względem wcześniejszej wartości, a TSH opisano jako pozostające w zakresie właściwym dla raportu. Brak opisu nowych objawów. Wniosek: wzorzec może mieć związek z wpływem leku na przemiany hormonów; jednak karta nie zawiera pełnej oceny i nie pozwala rozpoznać AIT ani potwierdzić stanu zdrowia. Należy odnotować termin, zakresy, kontekst oraz przekazać dane zespołowi.
+
+**A2 — znane guzki i wzmożone unaczynienie.** Karta zawiera wcześniejszy opis wola guzkowego, późniejszy wzorzec zahamowanego TSH i podwyższonego FT4 oraz nowy opis wzmożonego unaczynienia. Dane wspierają rozważenie nadmiernej syntezy, ale nie potwierdzają autonomii danego guzka. Brak danych o TRAb pozostaje brakiem, nie wynikiem ujemnym. Zapisujemy hipotezę jako możliwość wymagającą oceny, bez przydziału terapii.
+
+**A3 — brak hiperunaczynienia.** W starej notatce brak udokumentowanych zmian struktury, obecnie wzorzec sugeruje tyreotoksykozę, opis nie stwierdza wzmożonego unaczynienia, a TRAb przedstawiono jako ujemne. Dane sprzyjają hipotezie destrukcyjnej, ale nie stanowią dowodu wykluczającego każdy inny mechanizm. „Brak udokumentowanych zmian” nie jest równoznaczny z pewnością, że dawne badanie w ogóle wykonano.
+
+**A4 — niski wychwyt po ekspozycji na jod.** W fikcyjnej dokumentacji są guzki, obniżone TSH, podwyższone FT4, stary zapis o użyciu kontrastu, aktualny opis niskiego wychwytu. Nie wolno zamknąć różnicowania stwierdzeniem „niski wychwyt świadczy o typie 2”. Kontekst jodu może ograniczać to badanie jako źródło informacji różnicującej. Jeżeli brak precyzyjnej daty kontrastu, oznaczamy ją jako nieustaloną.
+
+**A5 — nowy problem krążeniowy.** W starszym raporcie pozostawiono niejednoznaczny typ AIT; obecnie fikcyjna osoba zgłasza nagły ból w klatce piersiowej i wyraźnie pogarsza się kontakt. Bezpieczna reakcja to pilne przekazanie nowej zmiany zgodnie z procedurą symulacji, a w rzeczywistym zagrożeniu wezwanie wykwalifikowanej pomocy. Nie czekamy na ustalenie typu, nie przerywamy z własnej inicjatywy podawania leków i nie przypisujemy bólu konkretnej przyczynie.
+
+##### 📝 F. Samodzielne zadania i komunikacja
+
+Pracuj w parze. Jedna osoba czyta fikcyjne karty, druga przyjmuje przekazanie do zespołu. Użyj pól: „fakt / źródło i czas / hipoteza / ograniczenie / pytanie”. Nie przedstawiaj hipotezy jako ustalenia.
+
+| Karta | Dane do odczytu | Twoje zadanie |
+| --- | --- | --- |
+| Z1 | W modelu zasób 12; nowa synteza 3, uwolnienie 5, usunięcie z krwi 2 | Oblicz zmianę zasobu i liczby żetonów we krwi |
+| Z2 | TSH w zakresie raportu, FT4 nieco powyżej, brak FT3, data rozpoczęcia leku nieustalona | Wskaż dwa ograniczenia wnioskowania |
+| Z3 | Guzki w starej karcie, aktualne wzmożone unaczynienie i ujemne TRAb | Czy ujemne TRAb wyklucza zwiększoną syntezę? |
+| Z4 | Niski wychwyt, kontrast wpisany sześć tygodni wcześniej, brak opisu Dopplera | Czy rozstrzygnięto mechanizm destrukcyjny? |
+| Z5 | Dokument z 5.05 podaje wynik pobrania z 1.05; wywiad wspomina ekspozycję „w maju” | Czy można ustalić kolejność ekspozycji i pobrania? |
+| Z6 | Obecnie szybko narasta duszność i występuje nowe pogorszenie świadomości; wcześniejszy opis mechanizmu jest mieszany | Przygotuj jednozdaniowe pilne zgłoszenie |
+
+W dodatkowej rozmowie fikcyjna osoba pyta: „Skoro amiodaron może być przyczyną, czy mam go sama przerwać?”. Uczestnik odpowiada jasno, że lek może być istotny w leczeniu zaburzeń rytmu, więc nie należy samodzielnie go odstawiać ani zmieniać dawki. Zależność wymaga konsultacji zespołu prowadzącego; nie należy czekać na zwykłą konsultację w przypadku nagłego zagrożenia.
+
+##### ✅ G. Klucz i rubryka
+
+1. Z1: zasób 12+3−5=10, zmiana −2; przedział krwi +5−2=+3. Dwa różne mechanizmy mogą dać ten sam wzrost w krwi, a liczby opisują tylko zabawkowy model.
+2. Z2: brak FT3 i daty początku terapii ogranicza interpretację. Izolowana nieprawidłowość FT4 nie rozstrzyga tyreotoksykozy; dodatkowo kontekst metody i stanu klinicznego jest nieznany.
+3. Z3: nie. Ujemne TRAb nie wyklucza autonomii guzkowej. Dane wspierają rozważenie syntezy, lecz wymagają szerszej oceny.
+4. Z4: nie. Wcześniejszy kontrast wpływa na interpretację wychwytu, brak Dopplera to brak informacji, nie stwierdzenie prawidłowego unaczynienia.
+5. Z5: nie. Datę pobrania znamy, a data ekspozycji obejmuje miesiąc, więc jej kolejność względem pobrania pozostaje nieustalona. Data publikacji wyniku nie jest datą pobrania.
+6. Z6: przykładowo „Aktualnie narasta duszność i pojawiło się pogorszenie świadomości; wcześniejszy opis mechanizmu jest nierozstrzygający, zgłaszam stan pilnie”. W rzeczywistym nagłym zagrożeniu wezwanie pomocy nie może czekać na wynik.
+
+**Rubryka (12 pkt):** 2 pkt na kartę, po jednym za właściwe rozstrzygnięcie zadania i za uzasadnienie. Proponowane zaliczenie kursowe 10/12. Błędem krytycznym jest opóźnienie pilnego zgłoszenia w Z6, traktowanie kart jako rozpoznania klinicznego lub zalecenie samodzielnej zmiany leczenia. Wymaga omówienia i ponownej próby niezależnie od sumy punktów. Ocena nie jest potwierdzeniem zawodowej samodzielności.
+
+##### 🌍 H. Bibliografia i międzynarodowe materiały dodatkowe
+
+- **[AIT-1] European Thyroid Association**, Bartalena i wsp., [2018 ETA Guidelines for the Management of Amiodarone-Associated Thyroid Dysfunction](https://pubmed.ncbi.nlm.nih.gov/29594056/), ang., Europa; [publikacja pełnotekstowa w PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5869486/). Źródło podstawowych mechanizmów, wpływu leku na wyniki i konieczności oceny między specjalnościami.
+- **[AIT-2] EHRA / ESC**, [Practical compendium of antiarrhythmic drugs (2025)](https://pubmed.ncbi.nlm.nih.gov/40159403/), ang., Europa; [pełnotekstowa wersja](https://pmc.ncbi.nlm.nih.gov/articles/PMC12367031/). Wykorzystano dział dotyczący dysfunkcji tarczycy; czytać w kontekście łączącym endokrynologię i kardiologię.
+- **[AIT-3] American Thyroid Association**, [wytyczne dotyczące tyreotoksykozy (2016)](https://journals.sagepub.com/doi/full/10.1089/thy.2016.0229), ang., USA. Przydatne do porównania znaczenia danych o przyczynie i decyzji podejmowanych przez zespół.
+- **[AIT-4] European Thyroid Association**, [Guidelines for the Management of Iodine-Based Contrast Media-Induced Thyroid Dysfunction (2021)](https://pmc.ncbi.nlm.nih.gov/articles/PMC8314764/), ang., Europa. Odczytać fragment dotyczący interpretacji badań izotopowych po ekspozycji na kontrast.
+- **[AIT-5] Polskie Towarzystwo Endokrynologiczne**, [Amiodaron i tarczyca](https://www.ptendo.org.pl/publikacje/11-amiodaron-i-tarczyca.html), pol., materiał kształcenia ustawicznego, historyczne opracowanie z ok. 2017 r. Porównać terminologię z nowszym kompendium EHRA; nie traktować starszych opisów jako samodzielnych zaleceń leczenia.
+- **[AIT-6] Státní ústav pro kontrolu léčiv**, [Nežádoucí účinky léčiv 3–4/2018](https://sukl.gov.cz/wp-content/uploads/2025/02/Nezadouci_ucinky_3-4_2018.pdf#page=2), czeski, Czechy, biuletyn regulatora. Służy do nauki rozpoznawania kontekstu farmakowigilancji i słownictwa; zalecenia historyczne nie zastępują aktualnych standardów ani Charakterystyki Produktu Leczniczego.
+- **[AIT-7] Ministerstwo Zdrowia**, [Pierwsza pomoc](https://www.gov.pl/web/zdrowie/pierwsza-pomoc), polski, strona urzędowa, aktualizacja 13.06.2025. Wykorzystano informację o powiadamianiu wykwalifikowanych służb.
+- **[AIT-8] Dr Tracy Tylee (Medmastery)**, [How amiodarone affects thyroid function](https://www.medmastery.com/magazine/how-amiodarone-affects-thyroid-function), 14.03.2018, ang., wykład z dostępnym opisem i tekstem edukacyjnym; [wersja YouTube](https://www.youtube.com/watch?v=d1pSXnWWE48). Prowadząca jest związana z University of Washington; platforma komercyjna promuje kursy, dlatego wykład jest pomocą w rozróżnianiu wpływu leku na wyniki, a nie nadrzędnym źródłem rekomendacji. Zestawić z AIT-1/2.
+
+Dostępność odnośników i treść otwartych fragmentów sprawdzono 25.12.2026 w zakresie dostępnym w źródłach i indeksie wyszukiwarki; odczyt PMC w niektórych przypadkach miał ograniczenia, dlatego wskazano również oficjalne rekordy PubMed. Nie potwierdzono odtwarzania YouTube, licencji do ponownego publikowania ani zawartości za płatnym dostępem. Nie pobierano filmów. Inne regiony uzupełnimy w kolejnych lekcjach wyłącznie po zweryfikowaniu odpowiednich materiałów. Przed wykorzystaniem klinicznym sprawdzić aktualną wersję wytycznych oraz lokalne zasady.
+
+##### 🔑 I. Słownik i podsumowanie
+
+- **AIT:** tyreotoksykoza związana z amiodaronem.
+- **AIH:** niedoczynność tarczycy związana z amiodaronem.
+- **Destrukcja:** uszkodzenie tkanki, które może powodować uwolnienie wcześniej zgromadzonych hormonów.
+- **TRAb:** przeciwciała przeciw receptorowi TSH; inna informacja niż anty-TPO.
+- **Autonomia:** w tym kontekście produkcja hormonów przez obszary tarczycy w sposób nieadekwatnie niezależny od prawidłowej kontroli.
+- **Wychwyt znacznika:** wynik badania czynnościowego zależny od właściwości tkanki i okoliczności badania, również wcześniejszego obciążenia jodem.
+- **Hipoteza etiologiczna:** rozważane wyjaśnienie mechanizmu, które nie stanowi jeszcze ustalonego rozpoznania.
+
+**Zapamiętaj:** wzrost stężenia hormonów nie odpowiada automatycznie wzrostowi syntezy. Leki mogą wpływać na wyniki badań przez kilka mechanizmów, a niski wychwyt nie rozstrzyga przyczyny po obciążeniu jodem. Najważniejsze jest uporządkowanie dowodów, ich granic i chronologii, pilne przekazanie pogorszenia oraz powstrzymanie się od samodzielnej ingerencji w leczenie.
+
 ## 5. Zapalenia tarczycy
 
 ### 5.1. Podostre zapalenie de Quervaina
