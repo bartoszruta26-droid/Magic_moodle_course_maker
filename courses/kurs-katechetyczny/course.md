@@ -2421,7 +2421,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 42.2. Chrzest jako warunek uprzedni
 - Plik: `42_02_chrzest_jako_warunek_uprzedni.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](42_02_chrzest_jako_warunek_uprzedni.md)
 
 #### 42.3. Przygotowanie duchowe i katechetyczne
 - Plik: `42_03_przygotowanie_duchowe_i_katechetyczne.md`
