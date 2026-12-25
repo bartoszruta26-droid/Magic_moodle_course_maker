@@ -5726,7 +5726,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.8. Teksty o małżeństwie
 - Plik: `107_08_teksty_o_malzenstwie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (554 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_08_teksty_o_malzenstwie.md)
 
 #### 107.9. Teksty o sprawiedliwości i miłości
 - Plik: `107_09_teksty_o_sprawiedliwosci_i_milosci.md`
