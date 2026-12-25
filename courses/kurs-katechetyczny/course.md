@@ -5080,7 +5080,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.4. Wady zgody
 - Plik: `90_04_wady_zgody.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_04_wady_zgody.md)
 
 #### 90.5. Forma kanoniczna
 - Plik: `90_05_forma_kanoniczna.md`
