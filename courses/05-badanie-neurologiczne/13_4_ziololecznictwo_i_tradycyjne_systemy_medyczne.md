@@ -778,6 +778,110 @@ Jeżeli dostępne są dokumenty producenta, warto sprawdzić:
 
 Certyfikat jakości powinien dotyczyć konkretnej partii. Ogólny dokument reklamowy, certyfikat sklepu lub znak graficzny nie zastępuje analizy produktu.
 
+#### 13.5.1. 📁 Warsztat: zakres poświadczenia — partia, rodzaj obiektu, wersja i pole dokumentu
+
+**Cel:** uczestnik potrafi odróżnić dokument dotyczący określonej partii od ogólnego dokumentu organizacyjnego, rozpoznać, czy kilka zakresów można zestawić bez podwójnego liczenia, oraz wskazać pola pozostające bez potwierdzonego źródła. Nie stwierdza jakości ani bezpieczeństwa całego produktu na podstawie pojedynczej karty, której zakres nie odpowiada pytaniu. Formułuje neutralne pytanie do osoby właściwej do oceny dokumentacji.
+
+Wszystkie przykłady dotyczą papierowych kart archiwum ilustracji. Symbole P, Q, A–F są abstrakcyjne i nie odnoszą się do roślin, substancji, produktów, zanieczyszczeń ani oznaczeń laboratoryjnych. Nie wykonujemy badań lub kontroli jakości, nie przygotowujemy preparatów, nie oceniamy rzeczywistych certyfikatów, nie wyznaczamy norm, limitów ani warunków przyjęcia produktu. Nie wykonujemy czynności na osobie. W razie rzeczywistego nagłego zagrożenia należy niezwłocznie wezwać odpowiednią pomoc, w Polsce 112 lub 999; nie czekać na znalezienie dokumentu jakościowego. Rzeczywista ocena bezpieczeństwa, przydatności i interakcji należy do osób uprawnionych.
+
+##### 🧠 Poświadczenie ma określone granice
+
+W poprzedniej części wprowadzono pojęcie certyfikatu analizy i znaczenie powiązania dokumentu z partią produktu. Wytyczne EMA dla jakości roślinnych produktów leczniczych odnoszą się do zdefiniowanego surowca, preparatu i produktu, a nie do dowolnej rzeczy noszącej podobną nazwę handlową. W dokumentacji jakości istotne jest rozróżnienie rodzaju obiektu, jego tożsamości i właściwego zakresu [A,B]. Dokument o jednym składniku nie jest automatycznie dokumentem całej mieszaniny, a informacja o określonej partii nie dowodzi tego samego wyniku dla innych partii.
+
+Należy rozróżnić ogólną informację o systemie zapewnienia jakości, certyfikat odnoszący się do określonego zakresu oraz rzeczywisty zapis określonego wyniku. Nie oznaczają one tego samego, nawet jeżeli wszystkie zawierają słowa „jakość”, „certyfikat” albo logo znanej instytucji. Ponadto ocena zgodności jakości nie jest automatycznym dowodem skuteczności klinicznej w konkretnym wskazaniu. W Polsce GIS podkreśla, że suplementy diety należą do kategorii żywności i nie zastępują leczenia [C]. Dokument jakości produktu nie zmienia jego statusu prawnego ani nie uzasadnia przypisywania działania leczniczego.
+
+| Właściwość | Pytanie do dokumentu | Czego nie rozstrzyga |
+|---|---|---|
+| Tożsamość obiektu | Jakiego produktu, składnika lub partii dotyczy? | Czy można przenieść informację na inny obiekt o podobnej nazwie. |
+| Zakres deklaracji | Które pola i jaka wersja zostały opisane? | Czy opis obejmuje wszystkie możliwe zagadnienia jakości i bezpieczeństwa. |
+| Status informacji | Czy pole jest potwierdzone, nieustalone, czy poza zakresem? | Brak wpisu nie jest potwierdzonym brakiem zagrożenia. |
+| Aktualność | Czy znamy zakres dat i wersję dokumentu? | Późniejszy wydruk nie musi zastępować wcześniejszego źródła. |
+| Znaczenie kliniczne | Czy istnieją odpowiednie dowody dotyczące zastosowania? | Nie wynika z samego certyfikatu lub liczby udokumentowanych pól. |
+
+W tym ćwiczeniu nie zatwierdzamy jakości żadnego prawdziwego produktu. Wykonujemy jedynie analizę pokrycia zakresu fikcyjnych dokumentów. Możemy wskazać, które informacje mają odrębne źródło opisujące właściwy obiekt, ale nie podejmujemy decyzji o przydatności medycznej ani o spełnieniu rzeczywistych norm.
+
+##### 📚 Przykład rozwiązany: trzy karty tej samej partii katalogowej
+
+Biblioteka zamówiła papierowe zestawy ilustracji z oznaczeniem „Kolekcja P”. Dwie odrębne partie mają oznaczenia P1 i P2. Organizator utworzył sześć abstrakcyjnych pól dokumentacyjnych A, B, C, D, E oraz F. Każde dotyczy innej umownej właściwości katalogowej. Pola nie mają żadnego klinicznego lub fizykochemicznego znaczenia.
+
+| Dokument | Obiekt | Wersja | Jawnie wymienione pola |
+|---|---|---|---|
+| D1 | Kolekcja P, partia P1 | V1 | A, B, C |
+| D2 | Kolekcja P, partia P1 | V1 | C, D |
+| D3 | Kolekcja P, partia P2 | V1 | A, E, F |
+| D4 | Ogólny opis organizatora | brak | A, F |
+| D5 | Kolekcja P, partia P1 | V2, projekt | E, F |
+
+Chcemy ustalić wyłącznie zakres potwierdzonych dokumentów dotyczących partii P1 w V1. D1 obejmuje trzy pola, D2 dwa, przy czym C występuje w obu. Łącznie zakres pól wynosi 3 + 2 − 1 = 4, czyli A, B, C i D. Nie wynosi pięć, ponieważ podwójne wymienienie pola C nie rozszerza zakresu o nowe zagadnienie. Nie oznacza to także, że każde z czterech pól zawiera wniosek o spełnieniu wymagania. W modelu rozpoznajemy tylko zakres dokumentu.
+
+D3 obejmuje A, E i F, ale dotyczy P2. Zatem nie uzupełnia brakujących pól E i F dla P1. Wspólna nazwa „Kolekcja P” nie oznacza identycznej partii. D4 opisuje organizatora, nie określa partii i nie stanowi dokumentu P1. D5 jest projektem o innej wersji; sam fakt, że zawiera oznaczenie P1, nie potwierdza jego obowiązywania i porównywalności z V1. Nie wolno wypełniać brakujących pól w pierwszym zestawie przez automatyczne kopiowanie ich z projektu.
+
+Możemy więc przedstawić pokrycie dokumentacyjne P1 V1 jako 4/6 wymaganych umownie pól. To udział pól objętych potwierdzonym zakresem dokumentów, nie prawdopodobieństwo bezpieczeństwa produktu i nie odsetek spełnienia warunków klinicznych. Rzetelna notatka brzmi: „D1 i D2 dotyczą P1 V1 i obejmują łącznie A, B, C i D. Dokument D3 dotyczy P2, D4 nie określa partii, D5 pozostaje projektem V2. Nie potwierdzono zakresu E i F dla P1 V1”. W dokumencie nie przypisujemy organizatorowi fałszerstwa czy zaniedbania, ponieważ nie ma informacji o przyczynie braków. Wskazujemy potrzebę wyjaśnienia.
+
+##### 🔎 Drugi przykład: dokument istnieje, lecz jego pola mają różny status
+
+Przyjmijmy nowy model, w którym dla konkretnej partii R1 istnieje dokument o sześciu polach. Istnienie dokumentu nie oznacza, że wszystkie pola mają ten sam status.
+
+| Pole | Status zapisany w umownym dokumencie |
+|---|---|
+| A | Potwierdzony wpis w ustalonym zakresie |
+| B | Potwierdzony wpis w ustalonym zakresie |
+| C | Poza zadeklarowanym zakresem dokumentu |
+| D | Wartość nieustalona, zaznaczono ją jawnie |
+| E | Brak jakiejkolwiek adnotacji |
+| F | Dwa niezgodne zapisy, oba dotyczą tej samej partii i wersji |
+
+W tym modelu obecność dokumentu pozwala ustalić formalny status dla pięciu pól (A, B, C, D i F). Pole E nie zawiera żadnej adnotacji. Tylko dwa pola mają jednoznacznie potwierdzony wpis w ustalonym zakresie. Pole C ma jawne ograniczenie zakresu, D jawnie nieustalony status, a F rozbieżność wymagającą odpowiedniej oceny. Te kategorie należy zachować odrębnie. Nie traktujemy ich jako jednolitego „braku zgodności”, ponieważ opisują odmienne powody braku potwierdzenia. W szczególności rozbieżność F nie uprawnia do wyboru brzmienia, które jest wygodniejsze dla producenta lub odbiorcy.
+
+Wynik „pięć z sześciu ma jakiś status” nie jest równoznaczny z wynikiem „pięć z sześciu właściwości jest potwierdzonych”. Pierwszy opis może być właściwy przy kontroli kompletności pola statusu, ale nie stanowi oceny jakości produktu. Drugi wymagałby dodatkowych danych i odpowiedniego standardu. W tym ćwiczeniu nie bada się spełnienia rzeczywistych wymagań jakościowych; liczby pokazują, dlaczego jeden ogólny wskaźnik może mieszać poziomy opisu.
+
+##### 🗺️ Diagram analizy papierowego zakresu
+
+~~~mermaid
+flowchart TD
+    A["Ustal umowny obiekt, partię i wersję"] --> B["Sprawdź zakres i status każdego dokumentu"]
+    B --> C{"Czy dotyczy tego samego obiektu i potwierdzonej wersji?"}
+    C -->|"Nie lub nie wiadomo"| D["Oznacz ograniczenie, nie przenoś wpisu"]
+    C -->|"Tak"| E["Przypisz udokumentowane pola"]
+    E --> F["Policz unikalne pola, nie kopie"]
+    F --> G["Zachowaj status: potwierdzone, brak, poza zakresem lub rozbieżność"]
+    D --> G
+    G --> H["Przekaż pytanie do właściwej osoby bez oceny klinicznej"]
+~~~
+
+Alternatywa tekstowa: ustal konkretny obiekt, partię i wersję. Sprawdź każdy dokument względem tych danych. Jeżeli nie są zgodne lub status jest nieznany, nie przenoś informacji między obiektami. Dla zgodnego zakresu przypisz unikalne pola i zachowaj ich odrębne statusy. Nie utożsamiaj pokrycia dokumentacji z potwierdzeniem bezpieczeństwa lub skuteczności. Poniższe zadania dotyczą wyłącznie papierowego modelu.
+
+##### ✍️ Cztery zadania indywidualne
+
+**Zadanie 1.** Dla fikcyjnej partii S1, wersji V1, dokument L obejmuje A, B, D; dokument M obejmuje B, D, E. Dokument N dla S2 V1 obejmuje C i F. Dokument O dotyczy ogólnie producenta i nie określa partii. Wyznacz część wspólną L/M i unikalny zakres pól S1 V1. Podaj udział wśród sześciu umownie wymaganych pól. Wyjaśnij, dlaczego nie wolno włączyć N i O do brakujących pól tej konkretnej partii.
+
+**Zadanie 2.** Dokument dla partii T1 wymienia wszystkie sześć umownych pól. A i B mają potwierdzone wpisy; C jest jawnie poza zakresem, D oznaczono jako nierozstrzygnięte, E pozostawiono puste, F zawiera niezgodne wpisy z tej samej wersji. Podaj liczbę jednoznacznie potwierdzonych pól i odrębnie występujące statusy pozostałych. Wyjaśnij, dlaczego obecność sześciu rubryk nie oznacza potwierdzenia sześciu właściwości.
+
+**Zadanie 3.** D1 dla partii W1 V1 ma A, B, C. D2 dla tej samej partii jest dokumentem V2 obejmującym C, D, E, ale nie ma potwierdzenia obowiązywania V2. Co można odnotować jako zakres V1? Które pola pojawiają się w projekcie innej wersji? Napisz neutralne pytanie o status, nie zastępując samodzielnie wcześniejszego dokumentu nowym.
+
+**Zadanie 4.** Autor fikcyjnej broszury pisze: „Posiadamy wystawiony dokument dla partii P2 i ogólny certyfikat firmy. To dowodzi, że każda partia P ma komplet potwierdzeń, więc produkt leczy choroby”. Przygotuj trzy lub cztery neutralne zdania. Oddziel tożsamość partii, zakres dokumentu i znaczenie dowodu klinicznego. Wskaż potrzebę odrębnej odpowiedniej weryfikacji. Nie doradzaj zakupu lub stosowania jakiegokolwiek produktu i nie dodawaj porad dotyczących leczenia.
+
+##### ✅ Klucz i informacja zwrotna
+
+1. Część wspólna L i M to B, D, czyli dwa pola. Suma unikalnych pól obejmuje A, B, D i E — cztery z sześciu. C i F pojawiają się dla innej partii, dlatego nie uzupełniają potwierdzonego zakresu S1. Dokument O nie określa partii; nie ustalono zgodności jego zakresu z S1.
+2. Dwa pola mają jednoznacznie potwierdzone wpisy: A i B. C: poza zakresem; D: jawnie nierozstrzygnięte; E: brak adnotacji; F: rozbieżność. Obecność rubryki nie jest potwierdzeniem jej wyniku. Nie wybieramy własnego rozstrzygnięcia rozbieżności.
+3. Dla V1 potwierdzony zakres to A, B i C. V2 obejmuje C, D i E, lecz brak potwierdzenia obowiązywania. „Czy dokument V2 jest obowiązującą wersją dla partii W1 oraz które pola ma zastępować?”. Nie łączymy automatycznie zakresów dwóch wersji.
+4. Przykład: „Dostępny dokument dotyczy P2, a ogólny certyfikat firmy nie potwierdza zakresu innych partii. Kompletność i znaczenie informacji wymagają odrębnego sprawdzenia dla właściwej partii, wersji i kategorii produktu. Dokumentacja jakościowa nie dowodzi skuteczności leczenia chorób. Twierdzenie kliniczne wymaga odrębnych odpowiednich dowodów i oceny przez właściwego specjalistę”.
+
+##### 📋 Rubryka
+
+Po trzy punkty za poprawne wyznaczenie unikalnego zakresu właściwej partii, odróżnienie rozbieżnych statusów, rozpoznanie znaczenia niepotwierdzonej wersji oraz neutralny komunikat bez obietnic medycznych. Maksimum 12 punktów. Trzy punkty oznaczają pełną odpowiedź z uzasadnieniem, dwa drobną nieścisłość, jeden częściowe zrozumienie, zero brak realizacji. Wynik nie potwierdza kompetencji do oceny laboratoryjnej, wytwarzania produktów, dopuszczania ich do obrotu ani leczenia. Błędem krytycznym jest proponowanie samodzielnych procedur lub dawek, rekomendacja zastąpienia leczenia, obietnica skuteczności na podstawie certyfikatu lub opóźnienie pilnej pomocy. Wymaga to powtórzenia ćwiczenia w bezpiecznym papierowym zakresie.
+
+##### Źródła uzupełniające
+
+- [A] EMA, UE, [Quality of herbal medicinal products/traditional herbal medicinal products](https://www.ema.europa.eu/en/scientific-guidelines/quality-herbal-medicinal-products-traditional-herbal-medicinal-products), wersja 3 opublikowana w 2022 r.; ramy jakości konkretnych produktów.
+- [B] EMA, [Guideline on specifications for herbal substances, preparations and medicinal products](https://www.ema.europa.eu/system/files/documents/scientific-guideline/guideline_on_specifications_of_herbal_mp_en.pdf), wersja 3, 2022; pojęciowo rozdziela zakres i wymagania jakościowe. Nie wykonujemy opisanych tam czynności.
+- [C] GIS, Polska, [Suplementy diety to nie leki](https://www.gov.pl/web/gis/suplementy-diety-to-nie-leki), materiał urzędowy o odrębności kategorii i bezpieczeństwie konsumenta.
+- United Nations, międzynarodowy kanał publiczny, [WHO Highlights the Role of Traditional Medicine in Global Health Systems](https://www.youtube.com/watch?v=5ASRtgkVOxc), 17.12.2025, materiał związany ze szczytem WHO w Indiach o standardach, badaniach i metodach oceny.
+- WHO, [Director-General message at the Launch of the Traditional Medicine Global Library in India](https://www.youtube.com/watch?v=ihZqOBdVbTY), opublikowano 6.01.2026, materiał o dostępie do wiedzy; dostępność publikacji w zbiorze nie jest dowodem skuteczności każdej opisywanej metody.
+
+Publiczne adresy i opisy sprawdzono 25.12.2026. Nie odtwarzano w całości nagrań, nie kopiowano ich i nie potwierdzano praw do osadzania. Materiały społecznościowe są pomocą w rozmowie o źródłach, nie wytycznymi klinicznymi. Podrozdział wymaga właściwej recenzji, a render Mermaid po imporcie do Moodle pozostaje niepotwierdzony.
+
 ### 13.6. Ograniczenia certyfikacji
 
 Certyfikat GMP lub system zarządzania jakością nie dowodzi skuteczności klinicznej. Certyfikat analizy nie dowodzi, że preparat leczy chorobę neurologiczną. Rejestracja produktu w określonej kategorii prawnej nie oznacza automatycznie, że ma on wskazanie do leczenia choroby Parkinsona, padaczki lub otępienia.
