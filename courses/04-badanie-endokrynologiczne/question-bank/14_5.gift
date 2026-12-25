@@ -1,0 +1,71 @@
+::ENDO_14_5_os::A2 ma widok O i X 5, Y 14. Jaki jest wymiar U? {
+=14#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~5#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~19#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_maks::A1 U 14 i V 4, A2 U 14 i V 5. Jaka jest zmiana maksimum? {
+=0#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~1#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~14#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_pole::Pole A1 wynosi 56, A2 70. Jaka względna różnica pola? {
+=25 procent#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~14 procent#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~50 procent#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_jednostka::W jakiej jednostce wyrażamy pole prostokąta z bokami w u? {
+=u kwadratowe#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~u#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~u sześcienne#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_rowne::B1 ma boki 8 i 6, B2 12 i 4. Jakie są pola? {
+=Oba 48#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~Oba 14#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~48 i 16#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_ksztalt::Czy identyczne pole gwarantuje identyczny kształt prostokąta? {
+=Nie#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~Tak zawsze#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~Tak przy dowolnych osiach#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_mapowanie::C2 ma X 10 i Y 5 przy nieznanym mapowaniu. Czy znamy dokładną oś U? {
+=Nie, może mieć 10 albo 5#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~Tak, zawsze 10#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~Tak, zawsze 5#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_brak::D2 ma U 7 i V nieustalone. Czy znamy dokładne pole? {
+=Nie#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~Tak, 0#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~Tak, 7#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_obiekt::D3 ma inny identyfikator niż D2. Czy zastępuje brak D2? {
+=Nie, opisuje inny obiekt#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~Tak, ma podobny wymiar#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~Tak, jest pełniejszy#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_objetosc::Czy oba boki papierowego prostokąta określają objętość? {
+=Nie, model jest płaski#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~Tak, wystarczy pole#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~Tak, wystarczy maksimum#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_wniosek::Co można rzetelnie stwierdzić o Q? {
+=Pole modelu zmieniło się, maksimum nie#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~Udowodniono wzrost choroby#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~Wskazana jest procedura#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
+
+::ENDO_14_5_kompetencje::Kto rozpatruje rzeczywiste pytanie o diagnostykę obrazową? {
+=Właściwy zespół kliniczny i specjalista radiolog#Poprawnie: odpowiedź zachowuje zakres modelu i danych.
+~Uczestnik na podstawie prostokąta#Sprawdź jednostkę, zakres i granicę wnioskowania.
+~Dowolny obserwator tabeli#Sprawdź jednostkę, zakres i granicę wnioskowania.
+}
