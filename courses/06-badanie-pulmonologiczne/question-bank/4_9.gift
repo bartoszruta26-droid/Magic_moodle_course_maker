@@ -1,0 +1,71 @@
+::PULM_4_9_JAKOSC_20261225_01::Co odróżnia MIP od SNIP? {
+=To różne metody pomiaru ciśnienia wdechowego.#Metody są uzupełniające i nie należy stosować ich zamiennie.
+~MIP i SNIP zawsze opisują identyczny pomiar.#Wspólny charakter pomiaru ciśnienia nie czyni ich identycznymi.
+~SNIP jest miarą maksymalnego ciśnienia wydechowego.#SNIP dotyczy ciśnienia wdechowego.
+}
+
+::PULM_4_9_JAKOSC_20261225_02::W fikcyjnej karcie pomiaru zaakceptowano wartości 68, 70 i 74, a 96 odrzucono technicznie. Który zestaw służy obliczeniu rozstępu zaakceptowanych prób? {
+~68, 70, 74 i 96.#Wartość odrzucona nie należy do zaakceptowanego zbioru.
+=68, 70 i 74.#Prawidłowo zachowano zadany status każdej próby.
+~Wyłącznie 96.#Najwyższy zapis może być odrzucony.
+}
+
+::PULM_4_9_JAKOSC_20261225_03::W modelu A zapisano 68, 70 i 74 jako zaakceptowane. Rozstęp względny to różnica skrajnych wartości podzielona przez największą i pomnożona przez 100 procent. Jaki jest wynik? {
+=8,11 procent.#Sześć podzielone przez 74 i pomnożone przez 100 daje około 8,11.
+~10,81 procent.#Sprawdź różnicę skrajnych wartości oraz mianownik.
+~6 procent.#Sześć to rozstęp bezwzględny, nie względny.
+}
+
+::PULM_4_9_JAKOSC_20261225_04::W modelowej serii nieoceniona próba ma wyższy wynik od zaakceptowanych. Który opis jest poprawny? {
+~Należy automatycznie ją zaakceptować.#Wysokość liczby nie jest kryterium akceptowalności.
+=Należy zapisać ją jako nieocenioną i nie używać w obliczeniu zaakceptowanej serii.#Brak oceny jest odrębnym statusem.
+~Należy określić ją jako technicznie odrzuconą nawet bez informacji o odrzuceniu.#Nieocenione i odrzucone nie są identycznymi statusami.
+}
+
+::PULM_4_9_JAKOSC_20261225_05::W modelu wynik surowy wynosi 72, a wartość należna 90. Jaki osiągnięto odsetek wartości należnej? {
+~90 procent.#Wartość należna jest mianownikiem, a nie odsetkiem.
+~72 procent.#72 to wartość surowa.
+=80 procent.#72 podzielone przez 90 daje 0,8.
+}
+
+::PULM_4_9_JAKOSC_20261225_06::W modelu wynik surowy 72 nie zmienił się. Procent wartości należnej spadł z 80 do 72 po zmianie równania odniesienia. Co można potwierdzić? {
+=Spadek o osiem punktów procentowych bez zmiany wyniku surowego.#Mianownik odsetka uległ zmianie.
+~Dokładnie o osiem procent zmniejszyła się siła konkretnego mięśnia.#Odsetek odniesienia nie jest bezpośrednim pomiarem osłabienia mięśnia.
+~Wzrost wyniku surowego o osiem jednostek.#Wynik surowy pozostał identyczny.
+}
+
+::PULM_4_9_JAKOSC_20261225_07::W fikcyjnej karcie wynik 72 jest powyżej podanej dolnej granicy 68. Co wynika z porównania? {
+~Każda osoba z wynikiem 72 ma prawidłowe oddychanie.#Granica modelu nie dowodzi stanu zdrowia.
+=Wartość znajduje się powyżej granicy w tym modelu, bez rozstrzygania diagnostycznego.#Jest to poprawna relacja dwóch liczb, a nie diagnoza.
+~Wynik znajduje się poniżej 68.#72 jest większe od 68.
+}
+
+::PULM_4_9_JAKOSC_20261225_08::Dwa zapisane wyniki MIP dotyczą odpowiednio wartości utrzymanej i szczytowej. Co należy zrobić przed oceną trendu? {
+~Zawsze użyć różnicy i opisać poprawę.#Różne parametry nie pozwalają automatycznie ocenić zmiany.
+~Uznawać wartość utrzymaną za niepowtarzalną.#Rodzaj parametru nie stanowi dowodu jakości.
+=Sprawdzić definicję parametru oraz porównywalność metody.#Trzeba zachować metadane i ograniczenia.
+}
+
+::PULM_4_9_JAKOSC_20261225_09::W fikcyjnym raporcie SNIP brak informacji o jakości próby. Jak to udokumentować? {
+=Zapisać brak oceny jakości w dokumencie.#Brak zapisu nie jest decyzją dotyczącą jakości.
+~Uznać próbę za zaakceptowaną.#Nie ma potwierdzenia akceptowalności.
+~Uznać próbę za odrzuconą.#Nie ma też potwierdzenia odrzucenia.
+}
+
+::PULM_4_9_JAKOSC_20261225_10::Która informacja o zakresie badania jest ważna w odczycie modelowych raportów ciśnień oddechowych? {
+~Tylko największa wartość.#Pojedyncza liczba nie opisuje metody ani ważności danych.
+=Metoda, rodzaj parametru, jednostka, jakość i odniesienie.#Te cechy pozwalają rozpoznać ograniczenia porównania.
+~Tylko mniejsza z dwóch liczb.#Wybieranie liczby bez kontekstu jest mylące.
+}
+
+::PULM_4_9_JAKOSC_20261225_11::W scenariuszu papierowym wystąpiła gwałtowna ciężka duszność i nowa dezorientacja. Co ma pierwszeństwo? {
+~Dokończenie planowej próby ciśnieniowej.#Planowej próby nie należy kontynuować w celu uzyskania wyniku.
+~Obliczenie średniej z wcześniejszych wyników.#Obliczenia nie mogą opóźniać pomocy.
+=Natychmiastowa pomoc ratunkowa w sytuacji zagrożenia życia lub zdrowia.#W Polsce w nagłym zagrożeniu dzwoni się pod 112 albo 999.
+}
+
+::PULM_4_9_JAKOSC_20261225_12::Czy kompletna i podobna liczbowo seria modelowych prób dowodzi prawidłowego funkcjonowania oddechowego konkretnej osoby? {
+=Nie, dokumentuje wyłącznie określone cechy danych w zadanym modelu.#Wynik, jakość i interpretacja kliniczna pozostają odrębne.
+~Tak, każda powtarzalna seria rozstrzyga diagnozę.#Powtarzalność nie zastępuje odpowiedniej oceny klinicznej.
+~Tak, pod warunkiem że wszystkie wartości są dodatnie.#Znak zależy od konwencji raportowania.
+}
