@@ -1155,7 +1155,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.3. Obrządek Pawłowy — interpretacja źródłowa
 - Plik: `19_03_obrzadek_pawlowy_interpretacja_zrodlowa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_03_obrzadek_pawlowy_interpretacja_zrodlowa.md)
 
 #### 19.4. Nauczanie, misja i budowanie wspólnoty
 - Plik: `19_04_nauczanie_misja_i_budowanie_wspolnoty.md`
