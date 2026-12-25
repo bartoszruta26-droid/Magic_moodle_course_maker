@@ -2812,7 +2812,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.25. Modlitwa po Komunii
 - Plik: `46_25_modlitwa_po_komunii.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_25_modlitwa_po_komunii.md)
 
 #### 46.26. Obrzędy zakończenia i rozesłanie
 - Plik: `46_26_obrzedy_zakonczenia_i_rozeslanie.md`
