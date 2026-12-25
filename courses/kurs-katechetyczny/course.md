@@ -2443,7 +2443,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 42.4. Wiek bierzmowania w prawie Kościoła łacińskiego
 - Plik: `42_04_wiek_bierzmowania_w_prawie_kosciola_lacinskiego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](42_04_wiek_bierzmowania_w_prawie_kosciola_lacinskiego.md)
 
 #### 42.5. Świadek bierzmowania
 - Plik: `42_05_swiadek_bierzmowania.md`
