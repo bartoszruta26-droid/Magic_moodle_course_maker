@@ -5280,7 +5280,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 98.2. Modlitwa i nadzieja
 - Plik: `98_02_modlitwa_i_nadzieja.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (606 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](98_02_modlitwa_i_nadzieja.md)
 
 #### 98.3. Współpraca z opiekunami
 - Plik: `98_03_wspolpraca_z_opiekunami.md`
