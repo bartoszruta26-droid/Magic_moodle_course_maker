@@ -3413,7 +3413,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.2. Rozpoznawanie dobra i zła w codziennym życiu
 - Plik: `59_02_rozpoznawanie_dobra_i_zla_w_codziennym_zyciu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](59_02_rozpoznawanie_dobra_i_zla_w_codziennym_zyciu.md)
 
 #### 59.3. Analiza konfliktów rodzinnych
 - Plik: `59_03_analiza_konfliktow_rodzinnych.md`
