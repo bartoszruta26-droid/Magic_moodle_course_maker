@@ -744,7 +744,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 12.5. Państwo a prawa rodziny
 - Plik: `12_05_panstwo_a_prawa_rodziny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](12_05_panstwo_a_prawa_rodziny.md)
 
 #### 12.6. Społeczeństwo obywatelskie i organizacje pozarządowe
 - Plik: `12_06_spoleczenstwo_obywatelskie_i_organizacje_pozarzadowe.md`
