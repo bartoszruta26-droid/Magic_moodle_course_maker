@@ -3474,7 +3474,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.7. Opracowanie planu naprawy szkód
 - Plik: `59_07_opracowanie_planu_naprawy_szkod.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](59_07_opracowanie_planu_naprawy_szkod.md)
 
 #### 59.8. Modlitwa o pojednanie
 - Plik: `59_08_modlitwa_o_pojednanie.md`
