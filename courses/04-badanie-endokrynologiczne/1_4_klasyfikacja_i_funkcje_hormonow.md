@@ -385,6 +385,97 @@ Leki przeciwzapalne z grupy niesteroidowych leków przeciwzapalnych (NLPZ) hamuj
 
 Nie należy wnioskować, że zahamowanie syntezy jednego mediatora zawsze wywoła ten sam efekt w każdym narządzie. Wpływ zależy od rodzaju enzymu, tkanki, receptorów, równowagi pomiędzy różnymi prostanoidami i stanu klinicznego.
 
+#### 1.4.22.1. 🧬 Jeden mediator lipidowy, kilka receptorów: od PGE₂ do odpowiedzi tkanki
+
+**Cele:** uczestnik potrafi rozpoznać, że przynależność do klasy chemicznej nie określa pojedynczego efektu biologicznego, odróżnia stężenie mediatora od dostępności receptorów oraz zmianę jednego wtórnego przekaźnika od skutku narządowego. Porównuje cztery główne podtypy receptora prostaglandyny E, a w fikcyjnym modelu rozpoznaje sytuację, w której przeciwnie ukierunkowane odpowiedzi dają sumę zero pomimo aktywności poszczególnych dróg. Uczy się także oceniać granice dowodu pochodzącego z badań molekularnych i zwierzęcych.
+
+> ⚠️ Pracujemy na karcie papierowej z umownymi jednostkami i nazwami torów. Nie wykonujemy eksperymentów na komórkach, ludziach ani zwierzętach; nie zmieniamy składu diety, ekspozycji, stosowania leków, metod leczenia ani warunków fizjologicznych. Nie obliczamy rzeczywistych stężeń, dawek lub powinowactwa leków, nie proponujemy modulacji receptorów. Przykład nie służy wyznaczeniu ryzyka zdrowotnego ani rozpoznaniu choroby. W rzeczywistej opiece wnioskowanie kliniczne wymaga odpowiedniej oceny i kwalifikacji.
+
+##### A. Substrat, ligand, receptor i kontekst odpowiedzi
+
+PGE₂ jest prostaglandyną, a więc mediatorem lipidowym należącym do prostanoidów. W klasycznym ujęciu substrat lipidowy uwalniany z fosfolipidów błonowych może być przekształcany przez enzymy szlaku cyklooksygenazy (COX), a następnie przez odpowiednie syntazy do różnych prostanoidów. Nie wszystkie produkty tej grupy są tożsame chemicznie lub funkcjonalnie. PGE₂ to jeden spośród mediatorów, którego działanie bywa miejscowe i krótkotrwałe. Jest to powód, dla którego należy rozróżniać sposób powstawania lipidowych mediatorów i sposób działania typowych hormonów wydzielanych do krwi, nie przeciwstawiając ich w sposób absolutny.
+
+Ligand to cząsteczka mogąca oddziaływać z odpowiednią strukturą wiążącą, a receptor uczestniczy w rozpoznawaniu sygnału i uruchamianiu jego następstw w komórce. Sam fakt obecności mediatora nie ustala rodzaju ani wielkości odpowiedzi. Jeżeli jedna cząsteczka oddziałuje z różnymi podtypami receptorów, może prowadzić do uruchomienia odmiennych szlaków sygnałowych. W obrębie jednej komórki mogą występować różne typy i ilości receptorów, a ich dostępność nie musi pokrywać się z poziomem ekspresji genu. W otoczeniu biologicznym sygnał zależy także od dostępności enzymów, białek pośredniczących, struktury tkanki oraz równolegle działających mediatorów.
+
+Podstawowe podtypy receptora prostaglandyny E określane są jako EP1, EP2, EP3 i EP4. Należą do rodziny receptorów sprzężonych z białkami G (GPCR). Aktualnie dostępna baza IUPHAR/BPS Guide to Pharmacology zestawia nomenklaturę, dane o ligandach, szlakach sygnalizacji i różnicach między gatunkami dla poszczególnych podtypów [E1]. Typowe powiązania można przedstawić w postaci uproszczonej mapy: EP1 jest kojarzony głównie z torami opartymi na sygnalizacji wapniowej, EP2 i EP4 z sygnalizacją za pośrednictwem cAMP, a EP3 przeważnie z hamowaniem cyklazy adenylanowej poprzez Gi/o. Nie są to niezmienne reguły wszystkich komórek. EP3 występuje w wariantach, a EP4 może uczestniczyć również w innych drogach przekazywania sygnału. Należy odróżnić typowy mechanizm podawany w tabeli od kompletnej wiedzy o konkretnej odpowiedzi.
+
+| Podtyp | Gen człowieka | Uproszczony kierunek sygnalizacji | Czego z tabeli nie wiemy |
+|---|---|---|---|
+| EP1 | PTGER1 | Tor powiązany z Gq/11 i sygnalizacją wapniową | Dokładnego skutku narządowego |
+| EP2 | PTGER2 | Typowo Gs, aktywacja cyklazy adenylanowej | Wielkości odpowiedzi w dowolnej tkance |
+| EP3 | PTGER3 | Typowo Gi/o, hamowanie cyklazy adenylanowej; zależność od izoformy | Że każdy wariant działa tak samo |
+| EP4 | PTGER4 | Typowo Gs i tor cAMP; możliwe dodatkowe drogi | Że jeden sygnał opisuje wszystkie skutki |
+
+cAMP (cykliczny adenozynomonofosforan) to wtórny przekaźnik, którego ilość i rozmieszczenie w komórce zależą od syntezy, rozkładu i organizacji wewnątrzkomórkowej. Jego wzrost nie jest jednoznaczny ze wzrostem wszystkich funkcji komórki. Analogicznie zmniejszenie cAMP nie jest równoznaczne z całkowitym zahamowaniem czynności tkanki. Wzrost sygnału wapniowego i zmiana cAMP są różnymi obserwacjami. Nie można dodawać ich wartości bez zdefiniowanego modelu oraz wspólnej skali. Nawet przy równoczesnej obecności obu sygnałów reakcja narządowa wymaga odrębnej obserwacji.
+
+##### B. 🔍 Co potwierdzają badania molekularne, a czego nie rozstrzygają?
+
+W historycznym badaniu Ushikubi i współautorów z Uniwersytetu w Kioto (1998) różnice odpowiedzi gorączkowej oceniano w modelach myszy pozbawionych określonych podtypów receptorów prostaglandyny E. Wynik wskazał znaczenie EP3 w badanej odpowiedzi [E2]. Późniejsze badanie Lazarus i współautorów (2007) przypisało ważną rolę receptorom EP3 w określonym obszarze przedwzrokowym mózgu myszy [E3]. To przykłady, w których informacja na poziomie lokalizacji receptora pomaga zawęzić wniosek o mechanizmie odpowiedzi konkretnego modelu. Nie przedstawiamy metod wytwarzania tych modeli, nie przeprowadzamy manipulacji, a jedynie czytamy opublikowane abstrakty badań.
+
+Takie badanie może dostarczyć dowodu o znaczeniu określonego elementu mechanizmu w danym modelu. Nie ustala automatycznie, że receptor odpowiada za każde zjawisko związane z prostaglandyną w całym organizmie każdego gatunku. Nie jest też wystarczającym źródłem do podjęcia leczenia człowieka. Trzeba odróżnić konieczność elementu dla przebiegu badanego procesu od wystarczalności: jeśli brak receptora znosił określoną odpowiedź w zdefiniowanym badaniu, nie oznacza to, że sama obecność receptora wystarcza do wywołania tego procesu we wszystkich warunkach. Mogą być niezbędne inne ogniwa, np. odpowiedni ligand, drogi pośredniczące i określona organizacja komórek.
+
+Istotny przykład odmienności kontekstu stanowi praca o roli EP3 w przetwarzaniu sygnałów nocyceptywnych opublikowana w 2013 r. [E4]. Autorzy opisują w badanych układach przeciwstawne elementy odpowiedzi zależne od receptorów EP. Na potrzeby kursu skupiamy się wyłącznie na wniosku metodologicznym: wyizolowany efekt jednej drogi nie jest pełnym opisem funkcji wszystkich receptorów w każdym środowisku. Nie wprowadzamy wniosków o doborze preparatów, nie ekstrapolujemy parametrów z modelu laboratoryjnego na człowieka. W tabeli ćwiczeniowej wyraźnie zaznaczamy, czy mowa o sygnale komórkowym, czy o efekcie tkankowym. Różne poziomy obserwacji nie powinny być traktowane zamiennie.
+
+```mermaid
+flowchart TD
+ A["Kwas arachidonowy z lipidów błonowych"] --> B["Pochodne szlaku COX"]
+ B --> C["PGE2: jeden mediator"]
+ C --> D["EP1: typowo tor wapniowy"]
+ C --> E["EP2 i EP4: typowo tor cAMP"]
+ C --> F["EP3: typowo obniżenie sygnału cAMP"]
+ D --> G["Odpowiedź komórki zależna od kontekstu"]
+ E --> G
+ F --> G
+ G --> H["Efekt tkankowy wymaga odrębnych danych"]
+```
+
+**Tekst alternatywny:** lipidy błonowe dostarczają substratu dla przemian prowadzących do prostanoidów; PGE₂ może sygnalizować przez różne podtypy receptorów. W uproszczeniu EP1 wiąże się z torem wapniowym, EP2 i EP4 z torem cAMP, a EP3 typowo z obniżeniem sygnału cAMP. Ukierunkowanie zależy od kontekstu i nie opisuje wszystkich dróg. Odpowiedź komórki nie wyznacza samodzielnie skutku tkankowego, którego dotyczą dodatkowe dane. Schemat jest mapą pojęć, nie kompletnym zapisem szlaku chemicznego ani modelem farmakologicznym.
+
+##### C. 🗂️ Pracownia kart: wspólna skala i odrębne osie
+
+Przygotuj trzy kartki oznaczone A, B i C, ołówek oraz tabelę poniżej. Każda kartka modeluje fikcyjną komórkę z takim samym symbolem obecności ligandu L. Prowadzący z góry przypisał wartości torów U i V, które odnoszą się do jednego umownego wskaźnika C. Osobno podał wartości Q, odnoszące się do niezależnego wskaźnika K. Tabela nie jest modelem kinetyki receptora, a liczby nie odpowiadają rzeczywistemu cAMP, stężeniu jonów, zajętości receptora, powinowactwu lub wskazaniu leczenia. Litery nie są skrótami dawek. Wiersze można porównać, bo ich zakres i reguły narzucono na potrzeby przykładu matematycznego.
+
+| Fikcyjna karta | Ligand L | Wkład U do C (jednostki umowne) | Wkład V do C (jednostki umowne) | Wskaźnik K (inna skala) |
+|---|---|---:|---:|---:|
+| A | obecny | +8 | −2 | 4 |
+| B | obecny | +5 | −5 | 7 |
+| C | obecny | +2 | −6 | 3 |
+| D | obecny | +5 | brak danych | 6 |
+
+W tym zadaniu model C jest zdefiniowany jako U + V, a każdy wkład jest oznaczeniem na tej samej fikcyjnej skali. Nie obliczamy naturalnych procesów biochemicznych, dla których taka prosta addytywność nie została ustalona. Wskaźnik K nie wchodzi do równania; nie opisuje tej samej wielkości. Brak danych nie jest ani zerem, ani składową ujemną. Nie ustalamy składu rzeczywistych komórek na podstawie umownych wartości.
+
+##### D. Rozwiązanie z wyjaśnieniem
+
+W karcie A suma +8 i −2 daje +6 jednostek umownych wskaźnika C, w B +5 i −5 daje zero, a w C +2 i −6 daje −4. We wszystkich trzech kartach odnotowano obecność ligandu, a więc informacja o jego obecności nie wystarcza do określenia znaku sumarycznego wskaźnika w modelu. Karta B jest najważniejszym przykładem: oba fikcyjne tory mają wartości różne od zera, natomiast ich suma jest zerowa. Nie oznacza to braku aktywności obu torów. Nie oznacza to również, że wskaźnik K jest zerowy: w B ma oddzielną wartość 7 na swojej własnej skali. Jeżeli ktoś doda 0 + 7 i ogłosi wynik 7 „aktywności całej komórki”, myli przedmioty pomiaru. Takiej wielkości zadanie nie definiuje.
+
+Dla karty D brakuje wartości V. Nie można z dostępnego +5 wyznaczyć C. Dopełnienie brakującej wartości zerem byłoby nowym założeniem, nie odczytem wyniku. Na czterech kartach trzy mają oba składniki potrzebne do wykonania umownej sumy, czyli pokrycie wynosi 3/4 = 75%. Wśród trzech kompletnych przypadków jeden ma sumę zero; odsetek kart z wynikiem zero w tej grupie wynosi 1/3, około 33,3%. Odsetek nie odnosi się do prawdziwych komórek lub osób. Nie można włączyć karty D do grupy wyników o znanej wartości. Wyniki służą wyłącznie sprawdzeniu poprawności rachunku w papierowym zadaniu.
+
+Jeżeli nauczyciel prosi o neutralne zdanie podsumowujące, można zapisać: „Przy jednakowym symbolu obecności ligandu wartości C w kompletnych kartach mają znaki dodatni, zerowy i ujemny. Suma zerowa w B wynika z przeciwnych wkładów na wspólnej skali; K jest odrębnym wskaźnikiem. D nie pozwala obliczyć C”. W zdaniu nie ma nazwy choroby, określenia stanu zapalnego ani prognozy. Właściwe pytanie do dalszego studium teorii: jakie odrębne obserwacje należałoby znać, aby opisać kontekst tkanki? Możliwe odpowiedzi pojęciowe to lokalizacja, rodzaj komórki, stan i czas sygnalizacji oraz osobny pomiar funkcji. Nie proponujemy wykonywania tych badań, nie planujemy doświadczeń biologicznych.
+
+##### E. 🎓 Zadania samodzielne, klucz i rubryka
+
+1. W fikcyjnym modelu X suma dwóch torów wynosi 0, oba składniki wynoszą odpowiednio +3 i −3. Czy można powiedzieć, że w modelu nie było żadnej odpowiedzi? Uzasadnij.
+2. Model Y ma wartość C równą −2 i wartość K równą 9. Które działanie arytmetyczne jest dopuszczalne w zadaniu? Co oznacza brak jednej wspólnej skali?
+3. W pięciu kartach cztery mają wszystkie dane potrzebne do policzenia C, a w jednej brak jednego ze składników. W dwóch z czterech kompletnych kart suma wynosi zero. Oblicz pokrycie i odsetek zer wśród kompletnych kart.
+4. Zdanie: „EP3 uczestniczył w odpowiedzi gorączkowej w badanym modelu myszy, dlatego każdy efekt PGE₂ u człowieka zależy wyłącznie od EP3”. Przygotuj krótszy, rzetelny wniosek przy zachowaniu modelu i zakresu odpowiedzi.
+5. Uzupełnij tabelę pojęć: mediator lipidowy, receptor, wtórny przekaźnik i efekt tkankowy. Przypisz do każdego pojęcia jedno pytanie opisowe, nie medyczne zalecenie.
+
+**Klucz:** 1. Nie. Dwa składniki są aktywne w uproszczonym modelu, ich suma jest zerowa. 2. C i K należy zachować odrębnie; w zadaniu nie definiujemy ich sumy ani ilorazu jako efektu. 3. Pokrycie 4/5 = 80%, udział zer wśród kompletnych 2/4 = 50%. Nie są to miary zdrowia. 4. „W opublikowanym badaniu określonego modelu myszy EP3 miał znaczenie dla badanej odpowiedzi gorączkowej. Uogólnienie na wszystkie odpowiedzi PGE₂ u ludzi nie wynika z tego dowodu”. 5. Mediator — jaka klasa cząsteczki? Receptor — jaki podtyp? Przekaźnik — jaki poziom sygnalizacji? Efekt — jaką funkcję rzeczywiście obserwowano?
+
+Rubryka (12 pkt): rozróżnienie czterech pojęć 2, wskazanie podtypów i ograniczeń uproszczonej mapy 2, prawidłowe sumy na wspólnej skali 2, rozpoznanie braku danych i właściwych mianowników 2, ograniczenie wnioskowania z badań zwierzęcych 2, bezpieczna neutralna interpretacja 2. Błędy krytyczne: traktowanie liczb umownych jako wartości klinicznych, proponowanie samodzielnej modulacji receptorów, eksperymentowania lub farmakoterapii. Zadanie pozostaje wyłącznie papierowe.
+
+**Słownik:** prostanoid — mediator lipidowy należący do określonej grupy pochodnych; podtyp receptora — odrębna forma w obrębie zdefiniowanej rodziny; cAMP — wtórny przekaźnik; izoforma — wariant produktu molekularnego; konieczność — znaczenie elementu dla przebiegu zdefiniowanego procesu; wystarczalność — zdolność elementu lub układu do wywołania określonego procesu w opisanych warunkach.
+
+##### F. 🌍 Źródła i materiały dydaktyczne
+
+- [E1] IUPHAR/BPS Guide to Pharmacology, [EP1](https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?familyId=58&objectId=340), [EP2](https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?familyId=58&objectId=341), [EP3](https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?familyId=58&objectId=342), [EP4](https://www.guidetopharmacology.org/GRAC/ObjectDisplayForward?familyId=58&objectId=343). Międzynarodowa baza nomenklatury i danych farmakologicznych, ang., odczyt 25.12.2026. Używamy części o receptorach i sygnalizacji, nie tabel substancji lub dawkowania.
+- [E2] Ushikubi F. i współautorzy, 1998, [Nature, doi:10.1038/26233](https://www.nature.com/articles/26233), Japonia, ang., pierwotne badanie modelu myszy. Analiza publicznego abstraktu, zakres i gatunek.
+- [E3] Lazarus M. i współautorzy, 2007, [Nature Neuroscience, PMID 17676060](https://pubmed.ncbi.nlm.nih.gov/17676060/), ang., pierwotne badanie lokalizacji receptora w modelu myszy. Odczyt abstraktu bez dostępu płatnego.
+- [E4] [Neuronal prostaglandin E2 receptor subtype EP3 mediates antinociception during inflammation, 2013](https://pmc.ncbi.nlm.nih.gov/articles/PMC3746931/), ang., badanie pierwotne różnych poziomów sygnalizacji. Uczymy się wyłącznie znaczenia kontekstu i granic ekstrapolacji.
+- [M1] Universitat Politècnica de València, E. Jantus Lewintre, 2024, [Eicosanoides — strona materiału wideo](https://www.upv.es/visor/media/1e47e2c0-48db-11ef-96f7-a5ca13f0eb32/v) oraz [wersja YouTube UPV](https://www.youtube.com/watch?v=NSHGS6_Ay1E), Hiszpania, hiszp., krótki materiał biochemiczno-dydaktyczny dotyczący budowy i funkcji eikozanoidów. Porównaj temat wykładu z podziałem pojęć z zadania. Nie jest źródłem rekomendacji farmakoterapii.
+
+Źródła i publiczne opisy sprawdzono 25.12.2026. Film nie był w całości odtwarzany; praw do kopiowania nie potwierdzono. Odwołujemy się do materiału przez link, nie kopiujemy fragmentów ani nie odtwarzamy procedur badawczych. Przed wykorzystaniem w kształceniu klinicznym wymagana jest niezależna recenzja specjalisty.
+
 ---
 
 ## 7. Porównanie głównych klas chemicznych hormonów
