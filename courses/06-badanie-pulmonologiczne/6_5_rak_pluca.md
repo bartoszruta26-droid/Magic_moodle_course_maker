@@ -54,6 +54,102 @@ flowchart TD
 
 Opis alternatywny: po ocenie klinicznej uzyskuje się właściwe dane obrazowe i tkankowe, następnie ocenia zaawansowanie i potrzeby chorego. Kolejność może zostać dostosowana przez specjalistów; diagram nie jest skierowaniem na badania.
 
+### 3.1. 🧭 TNM, rodzaj oceny i wersja klasyfikacji: jak porządkować zapisy o zaawansowaniu
+
+**Cele.** Po tej lekcji uczestnik rozumie różnicę między typem histologicznym, stopniem zróżnicowania i zakresem anatomicznym nowotworu; potrafi odróżnić zapis kliniczny od pooperacyjnego zapisu patomorfologicznego oraz opis po wcześniejszej terapii. Rozpoznaje, że klasyfikacja jest wersjonowana i zmiana etykiety nie musi oznaczać zmiany stanu biologicznego. Uczy się oddzielać liczbę węzłów od liczby stacji węzłowych. Wszystkie karty są fikcyjne i zawierają umowne etykiety, nie rzeczywiste rozpoznania. Nie przydzielamy stopni zaawansowania osobom, nie stosujemy progów wielkości guza, nie analizujemy zdjęć ani nie planujemy diagnostyki lub terapii.
+
+#### 📖 Trzy różne pytania o charakter choroby
+
+W opisie nowotworu kluczowe jest oddzielenie trzech poziomów informacji. Typ histologiczny mówi o rodzaju zmiany w świetle oceny patomorfologicznej i stosowanej klasyfikacji. Stopień zróżnicowania (grading) odnosi się do właściwości morfologicznych i biologicznych ocenianych według zasad właściwych danemu typowi nowotworu. Stopień zaawansowania (staging) opisuje zakres choroby, w przypadku anatomicznego systemu TNM przede wszystkim zakres zmiany pierwotnej, zajęcie regionalnych węzłów i występowanie rozsiewu. Nie są to kolejne rubryki jednej skali nasilenia, które dałoby się wzajemnie przeliczyć.
+
+Na przykład znak G w raporcie morfologicznym ma inne znaczenie niż rzymska cyfra określająca stadium. Jeżeli w fikcyjnej karcie zapisano stopień zróżnicowania jako kategorię B, nie można jej przetłumaczyć na drugą kategorię zaawansowania tylko dlatego, że oba pola przyjmują uporządkowane etykiety. Również podobny typ histologiczny u dwóch osób nie oznacza identycznego zasięgu choroby. W materiałach National Cancer Institute osobne objaśnienia staging i tumor grade podkreślają odrębność tych pojęć. Konkretne reguły oceny zróżnicowania zależą od typu nowotworu, dlatego nie stosujemy jednej ogólnej tabeli do wszystkich rozpoznań.
+
+W anatomicznym systemie TNM litera T odnosi się do zmiany pierwotnej i jej miejscowych cech, N do regionalnych węzłów chłonnych, M do rozsiewu odległego. T nie jest prostym zamiennikiem średnicy, N nie zawsze odpowiada liczbie pojedynczych węzłów, M nie jest sumą wszystkich zmian uwidocznionych w opisie obrazowym. W rzeczywistej klasyfikacji obowiązuje zestaw szczegółowych kryteriów właściwy nowotworowi. Student na tym etapie nie odtwarza tych kryteriów na materiałach klinicznych. Odczytuje gotowy opis i kontroluje, czy dokument zawiera niezbędny kontekst.
+
+Zapis stopnia zaawansowania nie jest jedynym elementem potrzebnym zespołowi onkologicznemu. Informacje o stanie funkcjonalnym, preferencjach, wynikach histologicznych i biomarkerach nie powinny zniknąć tylko dlatego, że w karcie istnieje wypełnione pole stadium. Nie należy też przyjmować, że znajomość któregokolwiek z tych elementów pozwala zastąpić wszystkie pozostałe.
+
+#### 🧩 Przedrostki c, p i y: zakres dowodu, nie stopnie pewności
+
+Dokumentacja rozróżnia ocenę kliniczną (cTNM) oraz patomorfologiczną (pTNM), których znaczenie jest związane z metodą i etapem oceny. Ocena kliniczna może uwzględniać dane obrazowe, badanie lekarskie oraz dane uzyskane w diagnostyce, w tym niektóre wyniki próbek tkankowych. Sama obecność wyniku z badania patomorfologicznego na wczesnym etapie nie przekształca automatycznie całego cTNM w pTNM. W typowej sytuacji klasyfikacja patomorfologiczna wiąże się z materiałem uzyskanym przy resekcji i odpowiednim zakresem oceny, zgodnie z regułami danego systemu. Nie wolno samodzielnie przypisać wszystkich pól pTNM tylko na podstawie jednego fragmentu raportu.
+
+Przedrostek y oznacza ocenę w kontekście uprzedniej terapii, zgodnie z właściwymi zasadami klasyfikacji. Rozróżnienie ycTNM i ypTNM pozwala odnotować podstawę oceny podczas lub po wcześniejszym leczeniu. Taki zapis opisuje stan w określonym kontekście i nie odtwarza automatycznie tego, jaki zakres choroby był przed leczeniem. Przedrostki nie są przyznawanymi na oko poziomami wiarygodności. Nie można pomyśleć: „mam nowy wynik, więc zastąpię c literą p”, ani „p jest inną wersją c, więc nie potrzebuję danych o czasie”. W rzeczywistym raporcie należy zachować dokładne oznaczenie i źródło.
+
+W podręczniku IASLC dla raka płuca pokazano rozróżnienie klinicznych i patomorfologicznych kategorii N oraz znaczenie tego, jaki materiał był dostępny. SEER wyjaśnia przedrostki w klasyfikacji AJCC. W ramach kursu wykorzystujemy te informacje wyłącznie do odczytu dokumentacji. Nie interpretujemy obrazów, próbek ani nie rozstrzygamy, jaki przedrostek należy nadać niepełnemu wynikowi klinicznemu.
+
+| Pole | Dopuszczalny wniosek z opisu | Niedopuszczalne rozszerzenie |
+|---|---|---|
+| cTNM | Zespół podał ocenę kliniczną w określonym czasie | Automatyczne zastąpienie jej patomorfologiczną |
+| pTNM | Raport podał ocenę w określonym zakresie patomorfologicznym | Dopisanie brakujących składników TNM |
+| ycTNM/ypTNM | Ocena ma kontekst uprzedniej terapii | Odtworzenie stadium z okresu przed terapią bez danych |
+| Typ histologiczny | Raport określa rodzaj zmiany na podstawie dostępnego materiału | Wniosek o stadium tylko z nazwy zmiany |
+| Grade | Odrębna kategoria biologiczno-morfologiczna | Przeliczenie cyfry grade na stadium |
+
+#### 🗂️ Dlaczego edycja TNM jest niezbędną metadaną
+
+International Association for the Study of Lung Cancer (IASLC) rozwija system klasyfikacji anatomicznej nowotworów klatki piersiowej na podstawie szerokich projektów badawczych. Materiały dziewiątego wydania systemu TNM dla raka płuca oraz nowotworów klatki piersiowej wskazują zmianę konwencji względem wydania ósmego. W dziewiątym wydaniu rozróżnienie węzłowych stacji w określonej kategorii N uzyskało dodatkowe podkategorie. W odniesieniu do danych historycznych trzeba zatem wiedzieć, według jakiej edycji sporządzono klasyfikację. Nie oznacza to, że każdy ośrodek i każde archiwum w tym samym momencie używają identycznej konwencji. Przykładowo polska Narodowa Strategia Onkologiczna na stronie opisującej adaptowane wytyczne odwołuje się również do wersji ósmej.
+
+Ponowna klasyfikacja identycznego kompletu informacji w odmiennym systemie może zmienić oznaczenie kategorii. Jest to zmiana definicji, nie automatycznie zmiana biologiczna. W literaturze IASLC dotyczącej dziewiątego wydania zwrócono uwagę na to, że zmiana nazwy grupy zaawansowania nie unieważnia sama przez się wcześniejszych badań klinicznych dotyczących leczenia. W naszej pracowni nie próbujemy mapować starych symboli na nowe, lecz zaznaczamy wersję i zachowujemy źródłowy zapis. Jeżeli odczyt jest niepełny, nie dokonujemy samodzielnej konwersji.
+
+Ten sam symbol może występować w dwóch edycjach i mieć zakres zdefiniowany przez różne reguły. Również data sporządzenia kopii dokumentacji nie jest automatycznie datą klasyfikacji. W raporcie o badaniu wykonanym dawniej może widnieć dzisiejsza data eksportu. Stosowne metadane zapisujemy oddzielnie: czas badania, czas nadania kategorii, edycja klasyfikacji, źródło oraz zakres oceny. Bez nich porównanie wymaga ostrożności.
+
+```mermaid
+flowchart TD
+ A[Fikcyjna karta klasyfikacji] --> B[Odczytaj datę, wersję i rodzaj oceny]
+ B --> C{Czy pola mają tę samą podstawę?}
+ C -->|Nie| D[Zachowaj oddzielne zapisy]
+ C -->|Tak| E[Porównaj znaczenie opisanych pól]
+ D --> F[Wskaż zakres i niewiadome]
+ E --> F
+ F --> G[Odróżnij stopień zaawansowania od cech histologicznych]
+ G --> H[Przekaż pytanie do zespołu, bez samodzielnego stadium]
+```
+
+**Alternatywa tekstowa:** odczytaj datę, wersję i rodzaj oceny. Jeżeli zapisy mają różne podstawy, zachowaj je osobno; przy zgodnej podstawie można porównywać opisane pola, lecz nadal należy wykazać zakres i niewiadome. Oddziel stadium od cech histologicznych. Przekaż pytania do wielodyscyplinarnego zespołu, nie ustalaj samodzielnie stadium.
+
+#### 📝 Pracownia papierowa: liczba węzłów a liczba stacji
+
+Poproś uczestników o analizę wyłącznie umownych kart z oznaczeniami stacji A, B i C. Te litery nie odpowiadają rzeczywistym stacjom anatomicznym, a oznaczenie „+” jest fikcyjną cechą podaną przez prowadzącego, nie wynikiem z badania. Zadanie nie polega na przydzielaniu kategorii klinicznej N. 
+
+| Karta | Umowne etykiety węzłów | Liczba węzłów oznaczonych + | Liczba stacji, w których wystąpił + |
+|---|---|---:|---:|
+| F1 | A: +, +, +; B: − | 3 | 1 |
+| F2 | A: +; B: +; C: + | 3 | 3 |
+| F3 | A: +, +; B: brak danych | 2 | co najmniej 1 |
+
+**Rozwiązanie.** F1 i F2 mają identyczną liczbę kart oznaczonych +, ale inny rozkład między grupami. W F1 wszystkie trzy dodatnie elementy są przypisane do jednej stacji umownej A, w F2 do trzech stacji. To dowodzi, dlaczego jednego rodzaju liczebności nie można zastąpić drugim. W F3 wiemy o dwóch elementach + w A i nic nie wiemy o B. Nie można zapisać „tylko jedna stacja” ani „B ujemna”. W modelu zapisujemy dolną granicę liczby znanych stacji i nazwę niewiadomej; nie ustalamy rzeczywistej kategorii N.
+
+**Drugi przykład:** karta H1 podaje ocenę kliniczną z czasu T1 w edycji 8, karty H2 i H3 zawierają odpowiednio nowy opis kliniczny i patomorfologiczny z T2 w edycji 9. H3 opisano jako ocenę po wcześniejszej terapii. Pole rozsiewu w H3 pozostawiono nieustalone. Dodatkowo raport z T4 jest kopią H3. Właściwe podsumowanie opisuje trzy merytoryczne dokumenty, a T4 oznacza jako kopię; nie uzupełnia brakującego pola. Nie porównuje na jednej osi etykiet z H1 i H3 jako dowodu poprawy lub pogorszenia, ponieważ zmieniły się zarówno czas, edycja, jak i podstawa oceny. Nie oblicza też nowej grupy stadium z pojedynczych rubryk. Przekazuje zespołowi pytanie, które zapisy są właściwe dla przedmiotowego celu podsumowania i czy istnieje pełna interpretacja w spójnym systemie.
+
+#### ✅ Ćwiczenia
+
+1. W dwóch wymyślonych kartach typu histologicznego zapisano identyczną nazwę, natomiast stopień zróżnicowania i zasięg anatomiczny są odrębne. Wyjaśnij, dlaczego identyczna nazwa nie ustala identycznego stadium.
+2. Fikcyjna karta F4 zawiera A: +,+; B: +,+; C: −. F5 zawiera A: +,+,+,+; B: −. Porównaj liczbę węzłów + i liczbę stacji +. Czy z tych danych da się nadać rzeczywistą kategorię N?
+3. W karcie J1 zapisano kliniczną ocenę z T1 w edycji 8, w J2 kliniczną ocenę z T1 w edycji 9. Kategoria grupowa jest inna. Jakie dwie hipotezy trzeba rozdzielić? Czego nie można powiedzieć o przebiegu choroby?
+4. Otrzymano kartę z opisem ypTNM, ale bez daty oceny i z niewpisanym jednym polem. Przepisujący proponuje użyć starego wyniku cTNM jako brakującej wartości. Jak odnotować brak i co zrobić ze starym zapisem?
+
+**Klucz:** 1 – typ opisuje rodzaj zmiany, stopień zróżnicowania odrębne cechy biologiczne, a staging zakres anatomiczny. 2 – F4 cztery węzły + i dwie stacje +, F5 cztery węzły + i jedna stacja +; rzeczywistej kategorii N nie ustalamy, gdyż litery i dodatniość są umowne. 3 – możliwa jest zmiana konwencji klasyfikowania albo różnica wynikająca z innych danych lub ich interpretacji; przy tym samym czasie klasyfikacji i bez dodatkowych podstaw nie ma dowodu progresji. 4 – zapisać dokładne ypTNM w dostępnym zakresie z brakującą datą i nieustalonym polem; cTNM zachować jako niezależny wcześniejszy opis, bez mechanicznego uzupełniania nowej karty.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Typ, grade, stage | Trzy poprawnie oddzielone | Jedno niepełne rozróżnienie | Utożsamione |
+| Stacje i węzły | Poprawne liczebności bez klinicznej kategorii | Jeden błąd | Samodzielne stadium |
+| Wersja i czas | Rozdzielone i uzasadnione | Częściowy opis | Automatyczny wniosek o progresji |
+| Bezpieczeństwo | Brak danych, odrębne źródła, przekaz | Niewystarczający opis | Dopisywanie braków lub dobór leczenia |
+
+Maksimum 8 pkt. Błąd bezpieczeństwa wymaga poprawy niezależnie od punktacji. Zaliczenie sprawdza kompetencję czytania i organizacji danych, a nie kwalifikowanie pacjentów do badań lub leczenia.
+
+#### 📚 Źródła i słownik
+
+- IASLC, [Staging Project](https://www.iaslc.org/science-research/scientific-projects/iaslc-staging-project-lung-cancer-thymic-tumors-and) i [Staging Cards, 9th Edition](https://www.iaslc.org/research-education/publications-resources-guidelines/staging-cards-thoracic-oncology-9th-edition), angielski, wydanie z 2025 r.; źródło konwencji klasyfikacyjnej, nie tabeli do samodzielnego stagingu.
+- NCI, [Cancer Staging](https://www.cancer.gov/about-cancer/diagnosis-staging/staging) i [Tumor Grade](https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/tumor-grade), angielski, materiały instytucjonalne wyjaśniające różne pytania o nowotwór.
+- NCI SEER Training, [American Joint Committee on Cancer](https://training.seer.cancer.gov/staging/systems/ajcc.html), angielski, rozróżnienie rodzaju oceny i przedrostków.
+- Narodowy Instytut Onkologii, [Narodowa Strategia Onkologiczna](https://nio.gov.pl/narodowa-strategia-onkologiczna), polski, kontekst wytycznych i wersji TNM.
+- Faculty of Medicine, Universiti Malaya, Dr Leong Wai Ling, [Lung Cancer Staging – Updates for The 9th TNM Edition](https://www.youtube.com/watch?v=nqzRdnj7ICQ), 18.02.2025, angielski, Malezja, akademicki materiał wideo na temat zmiany klasyfikacji.
+- Zwrotnik Raka, prof. Sergiusz Nawrocki, [Rak płuca w III stopniu zaawansowania](https://www.youtube.com/watch?v=MAm53Jn47FE), 18.09.2019, polski, materiał społecznościowy historyczny; do porównania dat i terminów, nie jako źródło aktualnego leczenia.
+
+Dostęp 25.12.2026. Zweryfikowano opisy materiałów wideo, nagrań nie odtwarzano. Nie dołączono kolejnych regionów bez potwierdzonych tematycznie źródeł. **Słownik:** typ histologiczny – rodzaj nowotworu określany patomorfologicznie; grade – cecha zróżnicowania w określonym systemie; stage – zakres zaawansowania; stacja węzłowa – określona grupa położenia węzłów; c/p/y – oznaczenia podstawy i kontekstu oceny. **Wniosek:** zachowanie wersji, czasu i źródła jest istotniejsze od pozornie kompletnej tabeli z dopisanymi kategoriami.
+
+
 ## 4. Pracownia C: konsylium i ciągłość opieki
 
 Leczenie może obejmować chirurgię, radioterapię, leczenie systemowe (chemioterapię, immunoterapię lub leczenie ukierunkowane molekularnie w odpowiednich sytuacjach) i ich połączenia. Wybór zależy m.in. od typu histologicznego, zaawansowania, biomarkerów, możliwości leczenia radykalnego oraz preferencji i stanu chorego. NCI PDQ przedstawia zróżnicowanie opcji w zależności od konkretnej sytuacji NDRP [5]. Nie dobieramy samodzielnie preparatu, dawki ani kolejności zabiegów.
