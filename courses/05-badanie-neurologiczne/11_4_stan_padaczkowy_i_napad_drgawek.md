@@ -1201,3 +1201,119 @@ Nie należy:
 Właściwe postępowanie w napadzie i stanie padaczkowym łączy szybkość działania z dokładnością obserwacji. Każda minuta ma znaczenie, ale pośpiech nie usprawiedliwia pomijania bezpieczeństwa, dokumentacji ani poszukiwania przyczyny. Pacjent pozostaje osobą wymagającą ochrony, szacunku i rzetelnej opieki niezależnie od tego, czy napad jest padaczkowy, czynnościowy, metaboliczny czy wynika z innej choroby.
 
 Najważniejsze jest rozpoznanie zagrożenia, ochrona życia i zdrowia, szybkie wdrożenie właściwego postępowania oraz uczciwe określenie tego, co wiadomo, czego jeszcze nie wiadomo i jakie działania są konieczne dalej.
+
+
+## 29. 🕒 Pracownia dokumentacji zdarzenia: co zaobserwowano, a co dopiero wnioskujemy?
+
+### 29.1. Cel i granice praktyki
+
+Po ukończeniu pracowni uczestnik potrafi odróżnić czas zaobserwowania określonej cechy od czasu jej rzeczywistego wystąpienia, ustalić zakres relacji dwóch źródeł oraz wyraźnie zaznaczyć luki i rozbieżności w dokumentacji. Umie przekazać informację, że początek, koniec lub ciągłość zdarzenia pozostają nieustalone, zamiast tworzyć pozornie pewną chronologię. Potrafi zachować pierwszeństwo pilnej pomocy w sytuacji rzeczywistego zagrożenia.
+
+Przewidywany czas: 50–60 minut. Materiały: papier, ołówek i poniższe fikcyjne tabele. Praca dotyczy wyłącznie abstrakcyjnych znaczników pojawiających się podczas umownych taktów. Nie są to napady ani objawy ludzi. Nie odgrywamy drgawek, utraty kontaktu, omdlenia lub zaburzeń świadomości, nie wykonujemy stymulacji, badań, nagrań uczestników ani czynności medycznych. Nie udzielamy instrukcji farmakoterapii. Zadanie rozszerza część dokumentacyjną rozdziału, nie zastępuje postępowania ratunkowego.
+
+### 29.2. Dlaczego zakres obserwacji ma znaczenie?
+
+Podczas oceny zdarzeń napadowych znaczenie ma między innymi dokładny opis okoliczności i przebiegu, dostępne relacje świadków oraz chronologia. W NICE NG217 wskazano na przydatność relacji świadków i dostępnych materiałów wideo jako elementu wspierającego ocenę [23]. Wspieranie oceny nie oznacza samodzielnego rozpoznawania przyczyny przez świadka. Klasyfikacja kliniczna wymaga szerszych danych i odpowiednich kompetencji. W sytuacji stanu padaczkowego czas ma szczególne znaczenie, o czym przypomina materiał International League Against Epilepsy [24]. Uczestnik powinien jednak przede wszystkim uczciwie przekazać, które momenty rzeczywiście zaobserwowano, które pochodzą z relacji osób trzecich, a których nie udało się ustalić.
+
+Początek obserwacji i początek zdarzenia nie są tą samą informacją. Jeżeli świadek przybył, gdy określone zachowanie już trwało, może opisać moment pierwszej własnej obserwacji, ale nie musi znać momentu, w którym zachowanie się rozpoczęło. Podobnie odejście świadka lub zasłonięcie widoku nie pozwala ustalić momentu zakończenia. To, że nie ma kolejnego wpisu, nie jest dowodem ustania objawów.
+
+Należy rozdzielić samą widoczność określonej cechy od stwierdzenia, co działo się w organizmie. W kontekście neurologicznym brak widocznych ruchów nie wyklucza napadu, a powrót określonego zachowania nie zawsze jest równoznaczny z pełnym powrotem do stanu wyjściowego. Opisane w rozdziale różne manifestacje zdarzeń i ograniczenia obserwacji mają znaczenie dla dalszej oceny. W tej lekcji nie próbujemy rozstrzygać ich charakteru. Świadek może powiedzieć, czego był świadkiem, a interpretacja należy do odpowiedniego personelu.
+
+Różnice między relacjami nie muszą oznaczać, że ktoś mówi nieprawdę. Dwie osoby mogły obserwować zdarzenie z innych miejsc, w różnym czasie, przy różnej możliwości usłyszenia informacji lub niewłaściwej synchronizacji zegarów. Pierwsza mogła widzieć wyłącznie fragment, druga całą inną część. Zapis „świadek nie widział określonej cechy” wymaga zaznaczenia, czy w ogóle obserwował dany przedział. Nie należy nazywać relacji ujemną tylko dlatego, że źródło nie dostarczyło informacji.
+
+W rzeczywistej sytuacji zagrożenia priorytetem jest uzyskanie właściwej pomocy. Nie wolno opóźniać wezwania pomocy dla sporządzenia dokładniejszego zapisu lub nagrania. Nie prowadzimy poszukiwania materiałów na telefonach osób postronnych bez odpowiednich podstaw ani nie zachęcamy do rejestrowania człowieka zamiast udzielenia pomocy. Poniższe tabele pozwalają przećwiczyć pojęcia bez odtwarzania zdarzeń klinicznych i bez wykorzystywania realnych danych.
+
+### 29.3. 📋 Autorski rejestr dwóch źródeł
+
+Prowadzący modeluje wyświetlanie geometrycznego znacznika w szeregu ośmiu kolejnych taktów, oznaczonych W1–W8. Jest to abstrakcyjny znak na kartce, nie ciało człowieka. Każdy takt obejmuje cały przedział jednostkowy o długości 1 t. Symbole nadawane przez prowadzącego:
+
+- P: cały takt objęty obserwacją, znacznik obecny;
+- Z: cały takt objęty obserwacją, znacznik nieobecny;
+- N: brak informacji pozwalających ustalić obecność znacznika przez cały takt;
+- R: dwie dostępne relacje są sprzeczne przy uzgodnionym zakresie; wymagają wyjaśnienia.
+
+P, Z i N są wpisami źródłowymi. R powstaje dopiero w raporcie zestawiającym źródła. Nie są to oznaczenia napadu, świadomości ani parametrów życiowych. W prawdziwych obserwacjach często mamy do czynienia z odczytami punktowymi, a nie pełnym taktem o stałej charakterystyce. Wtedy nie wolno przenosić automatycznie tych samych założeń o ciągłości.
+
+Źródła nazwano A i B. Przyjmujemy, że oba obserwują ten sam model i te same ponumerowane takty, a ich osie czasu są porównywalne. Jeżeli nie ma takiego potwierdzenia, nie nakładamy ich bez zastrzeżenia. Źródło A może potwierdzić P przy N w B; nie oznacza to uzyskania dwóch zgodnych relacji. Jeżeli oba źródła wskazują P, mamy dwa zgodne zapisy o jednym takcie, nie dwa osobne takty. Jeżeli A wskazuje P, a B wskazuje Z dla tego samego taktu, zapisujemy konflikt R i nie wybieramy samodzielnie jednej wersji. N nie jest konfliktem z P ani z Z, ale nie jest też niezależnym potwierdzeniem.
+
+### 29.4. Przykład rozwiązany krok po kroku
+
+| Źródło | W1 | W2 | W3 | W4 | W5 | W6 | W7 | W8 |
+|---|---|---|---|---|---|---|---|---|
+| A | N | P | P | N | N | Z | N | N |
+| B | N | N | P | P | N | Z | Z | N |
+
+Krok pierwszy: określ pokrycie źródeł. A opisuje trzy takty: W2, W3 i W6. B opisuje cztery: W3, W4, W6 i W7. Wspólne obserwacje dotyczą W3 i W6, czyli dwóch taktów. Razem co najmniej jedno źródło obejmuje pięć różnych taktów: W2, W3, W4, W6, W7. Suma liczb dostępnych wpisów wynosi siedem, ale pokrycie zbioru to pięć taktów z ośmiu, a nie siedem z ośmiu. Różnica wynika z dwukrotnego opisania W3 i W6.
+
+Krok drugi: zachowaj statusy. W2, W3 i W4 mają udokumentowane P. W6 i W7 mają udokumentowane Z. W1, W5 i W8 mają N. Nie ma sprzecznych relacji w pokrywających się przedziałach. W szczególności nie wypowiadamy się o W5, mimo że późniejszy W6 ma Z. Zapisujemy nieznaną charakterystykę W5 zamiast przypisywać mu wartość Z.
+
+Krok trzeci: odróżnij czas obserwacji od początku i końca. Modelowy znacznik na pewno był obecny w W2–W4, czyli w trzech kolejnych pełnych taktach. Nie znamy W1, a zatem nie możemy stwierdzić, że pierwszy udokumentowany W2 był chwilą rzeczywistego początku. Nie znamy W5, a zatem nie możemy stwierdzić, że koniec przypadł dokładnie na granicę W4 i W5. Wiemy jedynie, że w późniejszym W6 znacznik był nieobecny według obu źródeł. W8 pozostaje poza zbiorem obserwacji. Nie można z tych danych rozstrzygnąć, ile razy znacznik pojawił się w całym ośmiotaktowym oknie.
+
+Krok czwarty: napisz raport bez fałszywej precyzji. „Dwa źródła łącznie opisują pięć spośród ośmiu taktów. W2–W4 mają udokumentowaną obecność znacznika, W6–W7 udokumentowaną nieobecność. Nie uzyskano informacji z W1, W5 i W8; rzeczywisty początek oraz koniec nie są ustalone. Dwie wspólne obserwacje są zgodne”. Taki opis nie przypisuje cech zdrowotnych człowiekowi. Gdyby tabelę potraktować jako rzeczywisty zapis neurologiczny, konieczne byłyby całkowicie inne dane, ocena kliniczna i odpowiednie standardy bezpieczeństwa.
+
+Krok piąty: sprawdź, czy w modelu wykorzystaliśmy wszystkie informacje bez dublowania. W3 i W6 pojawiły się w obu źródłach, ale każdy takt policzono raz w pokryciu końcowym. Można dodatkowo wskazać dwa zgodne wpisy źródłowe dla każdego z tych taktów. Jest to oddzielna miara pochodzenia, a nie wydłużenie czasu zdarzenia.
+
+~~~mermaid
+flowchart TD
+ A[Określ źródła i zakres czasu] --> B{Porównywalne osie obserwacji}
+ B -->|Nie| C[Zapisz zakresy oddzielnie]
+ B -->|Tak| D[Porównaj każdy takt]
+ D --> E{Oba źródła zgodne lub tylko jedno dostępne}
+ E -->|Tak| F[Zachowaj status i pochodzenie]
+ E -->|Nie| G[Zapisz konflikt lub brak informacji]
+ F --> H[Opisz pokrycie i nieustalone granice]
+ G --> H
+ C --> H
+ H --> I[Przekaż bez dopowiadania]
+~~~
+
+Opis alternatywny: najpierw sprawdź zakres obserwacji. Jeśli osie czasu są nieporównywalne, zachowaj osobne zapisy. W zgodnym modelu porównaj takty, oznacz zgodność, pojedyncze źródło, konflikt lub brak. Następnie opisz wyłącznie udokumentowane przedziały oraz granice, których nie ustalono.
+
+### 29.5. 📝 Praca samodzielna
+
+1. W modelu K źródło A ma statusy P, P, N, Z, N, N, P, N. Źródło B ma N, P, P, Z, Z, N, N, N. Policz pokrycie każdego źródła, liczbę wspólnych taktów i pokrycie po połączeniu. Wypisz takty P, Z, N w końcowym zestawie. Wyjaśnij, czy W6 z N może dowodzić nieobecności znacznika.
+
+2. W modelu L źródło A ma W2=P, W3=P, W4=N. Źródło B ma W2=N, W3=Z, W4=Z. W pozostałych taktach nie uzyskano żadnej informacji. Zapisz status każdego z trzech wskazanych taktów. Czy konflikt w W3 można rozstrzygnąć na podstawie wyników W2 i W4? Zaproponuj neutralne pytanie do odpowiedzialnego źródła, nie wybierając jednej relacji.
+
+3. W modelu M pierwszy świadek odczytał wyłącznie pojedyncze punkty w chwilach t1 oraz t3 i w obu widział znacznik. Drugi świadek w chwili t2 nie prowadził obserwacji. Czy można powiedzieć, że znacznik był obecny nieprzerwanie od t1 do t3? Podaj dwa abstrakcyjne przebiegi zgodne z tymi trzema informacjami. Nie stosuj zasad pełnotaktowej tabeli do chwilowych odczytów.
+
+4. Model N zawiera wpis „pierwsza obserwacja P w W3” oraz „ostatnia obserwacja P w W6”, brak zapisu z pozostałych taktów. Autor raportu napisał, że zdarzenie rozpoczęło się na początku W3, nieprzerwanie trwało do W6 oraz wtedy się zakończyło. Popraw raport w dwóch zdaniach, pozostawiając nieustalony przebieg między obserwacjami i rzeczywiste granice. Na koniec wyjaśnij, dlaczego w rzeczywistym stanie nagłego zagrożenia pomoc ratunkowa ma pierwszeństwo przed mierzeniem, nagrywaniem lub porządkowaniem historii.
+
+### 29.6. ✅ Klucz i rubryka
+
+**1.** A obejmuje cztery takty: W1, W2, W4, W7. B również cztery: W2, W3, W4, W5. Wspólne są W2 i W4. Łącznie sześć z ośmiu taktów, czyli 75%. P: W1, W2, W3, W7; Z: W4, W5; N: W6, W8. W6 nie jest obserwacją ujemną, lecz brakiem danych.
+
+**2.** W2=P według A, N w B; W3=R, gdyż A wskazuje P, B wskazuje Z; W4=Z według B, N w A. Nie rozstrzygamy konfliktu na podstawie dwóch sąsiednich taktów. Przykładowe pytanie: „Czy oba źródła opisywały dokładnie ten sam okres modelu i miały dostęp do tego samego znacznika?”. Różnica nie dowodzi fałszywej relacji jednej osoby.
+
+**3.** Pierwszy możliwy przebieg ma obecność znacznika przez cały czas od t1 do t3. Drugi ma obecność w obu wskazanych chwilach, ale między nimi znacznik znika i ponownie się pojawia. Oba są zgodne z punktowymi zapisami. Nieznana chwila t2 nie rozstrzyga, który przebieg zaszedł. Ciągłość nie jest potwierdzona.
+
+**4.** Przykład: „Znacznik zaobserwowano po raz pierwszy w dostępnym zapisie W3 oraz po raz ostatni w W6. Rzeczywisty początek, koniec i ciągłość pomiędzy obserwacjami pozostają nieustalone”. W realnym bezpośrednim zagrożeniu zdrowia lub życia pomoc ratunkowa ma pierwszeństwo, w Polsce numery 112 albo 999 [27]. Dokumentację przekazuje się w zakresie dostępnych informacji, bez opóźniania pomocy dla uzyskania pełnych danych.
+
+Rubryka (po 0, 1 lub 2 pkt; maksimum 12):
+
+| Kryterium | 2 pkt |
+|---|---|
+| Pokrycie | Poprawny zakres obu źródeł i bez dublowania taktów. |
+| Status | Prawidłowo rozróżnia P, Z, N i R. |
+| Pochodzenie | Nie przypisuje relacji drugiemu źródłu. |
+| Ciągłość | Rozdziela pełne przedziały i punktowe obserwacje. |
+| Raport | Zachowuje nieustalone granice i neutralne doprecyzowanie. |
+| Bezpieczeństwo | Nie diagnozuje i nie opóźnia pilnej pomocy. |
+
+Przyznaj 1 punkt za częściowy rezultat albo poprawny wniosek bez uzasadnienia, 0 za zasadniczy błąd lub brak odpowiedzi. Próg 9/12. Po pomyłce uczestnik poprawia zapis modelu, nie próbuje odgrywać zdarzenia neurologicznego. Naruszenie bezpieczeństwa lub prywatności wymaga korekty niezależnie od punktacji.
+
+### 29.7. 🌍 Źródła i materiały uzupełniające
+
+[23] NICE, [Diagnosis and assessment of epilepsy](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy), NG217, 2022 z późniejszymi aktualizacjami, anglojęzyczne zalecenia o roli wywiadu i relacji świadków w ocenie specjalistycznej.
+
+[24] International League Against Epilepsy, [Time is Brain: Treating status epilepticus](https://www.ilae.org/journals/epigraph/epigraph-vol-20-issue-2-fall-2018/time-is-brain-treating-status-epilepticus), materiał edukacyjny z 2018 r., angielski. Podkreśla znaczenie czasu w stanie zagrożenia; nie odtwarzamy zawartych tam protokołów leczenia.
+
+[25] Akademia NFZ, dr n. med. Agnieszka Meller, [Jak pomóc osobie, która ma napad padaczki?](https://www.youtube.com/watch?v=hyXnjBaNFsQ), polski film edukacyjny około 2023 według indeksu. Do omówienia roli świadka i rozpoznawania potrzeby pomocy, nie do odgrywania czynności w niniejszym zadaniu.
+
+[26] Narodowy Fundusz Zdrowia, [Jak reagować na atak epilepsji?](https://pacjent.gov.pl/jak-reagowac-na-atak-epilepsji), polski materiał publiczny z odnośnikiem do filmu eksperckiego.
+
+[27] Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski portal publiczny o pomocy w stanach zagrożenia życia i zdrowia.
+
+Strony i indeksowane opisy sprawdzono 25 grudnia 2026. Nagranie nie zostało odtworzone w całości. Nie potwierdzono trafnych linków rosyjskojęzycznych, czeskich, słowackich, chińskich i pozostałych regionów w tym podejściu, zatem nie dodano niesprawdzonych adresów.
+
+Podsumowanie: zakres obserwacji nie jest automatycznie zakresem zdarzenia. Wspólne fragmenty należy policzyć bez dublowania, luki i konflikty zachować, a nieustalonych granic nie przedstawiać jako dokładnych. Bezpieczeństwo i uzyskanie właściwej pomocy pozostają ważniejsze niż kompletność zapisu.
