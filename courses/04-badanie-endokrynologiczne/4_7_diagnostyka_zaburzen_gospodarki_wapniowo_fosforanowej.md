@@ -303,6 +303,153 @@ BALP jest markerem aktywności osteoblastów i tworzenia kości. Może być zwi�
 
 Wynik należy interpretować w odniesieniu do wieku, płci, ciąży, funkcji nerek i metody oznaczenia.
 
+#### 🧪 7.2.1. Warsztat: BALP jako pomiar określonej izoformy i problem porównywalności
+
+**Cel:** uczestnik potrafi odróżnić ALP całkowitą, kostną fosfatazę alkaliczną raportowaną w jednostkach aktywności, BALP raportowaną w jednostkach masy oraz procentowy udział frakcji. Po odczytaniu dwóch fikcyjnych raportów umie wskazać, czy porównanie liczb jest uzasadnione, i zapisać ograniczenia bez rozpoznawania choroby, zalecania badania lub leczenia konkretnej osobie.
+
+W rozdziale pracujemy na papierowych modelach raportów (symboliczne identyfikatory M1–M8). Nie pobieramy materiału, nie wykonujemy reakcji laboratoryjnych, nie modyfikujemy leków i nie przeprowadzamy rzeczywistych badań. Wszystkie wartości, przedziały i proporcje w ćwiczeniach są autorskimi liczbami dydaktycznymi, a nie normami laboratoryjnymi, wartościami granicznymi dla CKD-MBD lub progami postępowania.
+
+##### 🧠 Po co rozróżniać ALP całkowitą i BALP?
+
+Fosfataza alkaliczna nie jest pojedynczym, występującym wyłącznie w kości białkiem. W krążeniu znajdują się różne postaci ALP; ważne źródła to kość i wątroba, a udział innych frakcji zależy także od okoliczności biologicznych. W osteoblastach kostna postać fosfatazy alkalicznej uczestniczy w procesach związanych z mineralizacją macierzy. Jest jednym z biochemicznych wskaźników aktywności kościotwórczej, ale jej oznaczenie nie mierzy wprost ilości nowo powstałego minerału ani objętości kości w określonym miejscu.
+
+Podwyższenie ALP całkowitej może zatem być informacją o łącznym sygnale kilku frakcji, bez ustalenia ich udziałów. Z kolei BALP jest bardziej ukierunkowanym oznaczeniem dotyczącym kostnej izoformy, ale również ma ograniczenia związane z metodą, populacją i stanem organizmu. W analizie należy oddzielić to, **co raportowano**, od tego, **z jakiej tkanki może pochodzić sygnał** i od pytania, **jaką przyczynę ma ten sygnał**.
+
+Konsensus ESCEO–IOF–IFCC z 2025 r. omawia zastosowania i ograniczenia markerów obrotu kostnego oraz rozróżnia m.in. wskaźniki referencyjne używane przy prawidłowej funkcji nerek od markerów badanych w przewlekłej chorobie nerek [BALP-1]. Konsensus europejski z 2026 r., zainicjowany przez grupę ERA CKD-MBD, zwraca uwagę na brak pełnego ujednolicenia oznaczeń BALP, sposób raportowania i reakcję krzyżową z izoformami wątrobowymi [BALP-2]. Są to podstawy do nauki krytycznego odczytu, nie podstawy do samodzielnego doboru terapii.
+
+##### 🧾 Cztery pola, których nie wolno zamieniać
+
+| Typ raportu | Przykładowa jednostka | Co opisuje | Czego sam nie rozstrzyga |
+|---|---|---|---|
+| ALP całkowita | U/L | Aktywność katalityczną ALP całkowitej w raporcie danej metody | Udział sygnału pochodzącego z kości |
+| BALP, raport aktywności | U/L | Wynik kostnej frakcji, wyrażony jako aktywność według określonego oznaczenia | Masę tego białka w µg/L ani dynamikę z innej metody |
+| BALP, raport masowy | µg/L lub równoważne ng/mL | Wynik wyrażony na skali stężenia masowego danego systemu analitycznego | Aktywność w U/L, wytrzymałość lub masę mineralną kości |
+| Udział frakcji | % całkowitej aktywności według oznaczenia frakcji | Relację frakcji do wartości odniesienia określonej przez metodę | Niezależnie zmierzone stężenie masowe BALP |
+
+W tabeli termin „raport masowy” odnosi się do sposobu wyrażenia wyniku. Nie oznacza automatycznie, że urządzenie dokonuje bezpośrednio bezwzględnego pomiaru masy białka. Konsensus europejski opisuje przykłady systemów, w których sygnał enzymatyczny przeliczany jest na jednostki masowe przez kalibrację swoistą dla danego oznaczenia [BALP-2]. Taka kalibracja ma znaczenie dla porównywalności wyników. Nie wolno tworzyć własnego przelicznika U/L → µg/L na podstawie jednej pary wyników ani zakładać, że dowolny kalkulator jednostek go dostarczy.
+
+Przeliczenie µg/L na ng/mL jest natomiast czystą zmianą zapisu tej samej wielkości: 1 µg to 1000 ng, a 1 L to 1000 mL. Zatem 1 µg/L = 1 ng/mL. Nawet przy równoważności jednostek nie należy automatycznie łączyć wyników z różnych oznaczeń: wymagana jest informacja o metodzie, kalibracji, materiale i porównywalności.
+
+##### 🔬 Wzrost sygnału a reakcja krzyżowa
+
+Różne postaci tkankowo nieswoistej ALP mają podobieństwa strukturalne. Na ich rozróżnianie wpływa m.in. zróżnicowanie glikozylacji. W niektórych oznaczeniach przeciwciało używane do identyfikacji kostnej postaci może również częściowo reagować z postacią wątrobową. Gdy w próbce występuje zwiększony sygnał wątrobowy, oznaczenie BALP może zawierać dodatkowy wkład pochodzący z tej reakcji. W katalogu Mayo Clinic Laboratories wskazano takie ograniczenie dla jednej konkretnej metody [BALP-3].
+
+Nie jest to stwierdzenie, że każdy podwyższony wynik BALP u osoby z problemami wątroby na pewno jest fałszywy. Również prawidłowa inna liczba w panelu wątrobowym nie dowodzi braku interferencji. Aby zrozumieć rozbieżność, potrzebne są informacje z laboratorium oraz właściwy kontekst. Uczymy się zapisywać możliwość zakłócenia, a nie samodzielnie odejmować od wyniku wyliczoną „część wątrobową”. Podana przez producenta reakcja krzyżowa dotyczy warunków jego walidacji; nie jest osobistym współczynnikiem korekcyjnym.
+
+**Bezpieczny model kart:** narysuj trzy prostokąty. Pierwszy oznacza sygnał związany z kostną postacią ALP, drugi nieznany dodatkowy wkład z innej izoformy, a trzeci odczyt raportowany przez system. Połącz pierwsze dwa z trzecim. Nie wpisuj wzoru klinicznego na sumę — to model pojęciowy, w którym wskazujemy możliwość udziału dwóch źródeł sygnału. Jeśli znamy tylko liczbę w trzecim polu, nie wystarcza ona do odtworzenia wartości dwóch poprzednich. Uczeń może zaproponować pytanie do laboratorium: czy zastosowana metoda ma opisaną reakcję krzyżową z izoformą wątrobową i jakie są ograniczenia jej interpretacji w danej sytuacji?
+
+##### 🧭 Schemat odczytu dwóch raportów
+
+```mermaid
+flowchart TD
+A["Odczytaj pełną nazwę i kod oznaczenia"] --> B{"ALP całkowita czy kostna BALP?"}
+B -->|Niejasne| C["Wyjaśnij rodzaj wyniku z laboratorium"]
+B -->|Ustalone| D{"Jednostka i metoda zgodne z porównywanym raportem?"}
+D -->|Nie lub brak danych| C
+D -->|Tak| E["Sprawdź zakres i kontekst obu raportów"]
+E --> F{"Możliwa interferencja lub zmiana warunków?"}
+F -->|Tak lub nie wiadomo| G["Zapisz ograniczenie; przekaż pytanie do oceny"]
+F -->|Brak danych o takiej zmianie| H["Opisz różnicę w porównywalnych jednostkach"]
+H --> I["Nie przypisuj wyniku rozpoznaniu ani wytrzymałości kości"]
+G --> I
+```
+
+**Tekst alternatywny:** sprawdź nazwę i kod oznaczenia: ALP całkowita czy kostna BALP. Gdy nazwa jest niejasna albo zmieniły się jednostka lub metoda, zatrzymaj porównywanie i wskaż pytanie do laboratorium. Po potwierdzeniu zgodności sprawdź, czy porównywany jest właściwy rodzaj materiału i zakres oraz czy wystąpiły zmiany kontekstu lub możliwe zakłócenia. Ich brak w karcie oznacza tylko brak dostępnej informacji, a nie przeprowadzoną niezależnie weryfikację. W razie porównywalności opisz różnicę w odpowiednich jednostkach. Nie utożsamiaj jej z rozpoznaniem, poprawą wytrzymałości kości czy odpowiedzią na leczenie. W sytuacji zgłoszonego bezpośredniego zagrożenia zdrowotnego właściwe postępowanie ma pierwszeństwo przed porównywaniem raportów.
+
+##### 🦴 Przewlekła choroba nerek: dlaczego „mniej zależna od nerek” nie znaczy „niezależna od kontekstu”?
+
+W wytycznych KDIGO CKD-MBD z 2017 r. w odpowiednio określonych stadiach przewlekłej choroby nerek wysokie lub niskie wyniki PTH bądź kostnej ALP mogą dostarczać informacji o obrocie kostnym [BALP-4]. Wytyczne zwracają także uwagę na potrzebę informowania o metodzie oznaczenia i jej zmianach. To zalecenie dotyczy konkretnego kontekstu klinicznego i nie oznacza, że dowolna wielkość ALP może zastąpić ocenę kości.
+
+Konsensus z 2025 r. [BALP-1] i nowsze europejskie opracowanie z 2026 r. [BALP-2] rozróżniają markery, których interpretacja jest silniej zależna od zatrzymywania produktów w związku z upośledzeniem funkcji nerek, od markerów takich jak BALP, które nie wykazują takiej akumulacji z powodu ograniczonej eliminacji nerkowej. Ułatwia to ich wykorzystanie w określonych sytuacjach, ale nie eliminuje innych wpływów. Sama PChN może powodować złożone zmiany metabolizmu kostnego i mineralnego. Oznaczenie mniejszej zależności od klirensu nie usuwa również ograniczeń analitycznych i znaczenia wieku, płci, czynników fizjologicznych czy historii urazów.
+
+Należy rozdzielić trzy odrębne pytania:
+
+- **Czy marker jest mniej podatny na akumulację wynikającą z ograniczonej eliminacji?** To pytanie o właściwości biologiczne mierzonej wielkości.
+- **Czy dwa raporty są analitycznie porównywalne?** To pytanie o nazwę analitu, metodę, kalibrację, materiał i jednostkę.
+- **Co dzieje się z kością?** To pytanie kliniczne, które wymaga uwzględnienia szerszych danych, celu oceny i odpowiednich kompetencji.
+
+Wysoka BALP może współwystępować z różnymi mechanizmami dotyczącymi obrotu i mineralizacji. Nie jest prostym dowodem, że mineralizacja zakończyła się prawidłowo. Wartość uznana za niską w określonym systemie pomiarowym nie przesądza samodzielnie o histologii kości. Nie przedstawiamy uczestnikowi odcięć rozpoznawania typów zaburzeń na podstawie jednej liczby. Badania gęstości mineralnej kości, histomorfometryczne oceny tkanki i oznaczenia markerów w krążeniu odnoszą się do innych aspektów biologii i wymagają poprawnie dobranego zastosowania.
+
+##### 🧮 Przykłady rozwiązane krok po kroku (fikcyjne)
+
+**M1–M2: ta sama jednostka literowa nie oznacza tej samej wielkości.**
+
+| Raport | Oznaczenie | Wynik | Metoda zadeklarowana |
+|---|---|---:|---|
+| M1 | ALP całkowita | 96 U/L | aktywność całkowita, system A |
+| M2 | BALP | 38 U/L | odrębne oznaczenie frakcji, system B |
+
+Nie wyliczamy udziału procentowego BALP jako 38/96. Oba raporty mają U/L, lecz powstały w różnych systemach pomiarowych i nie wiadomo, czy laboratorium zatwierdziło porównywanie obu aktywności w ten sposób. Sam wynik dzielenia jest liczbą z kalkulatora, nie potwierdzonym udziałem frakcji. Pytanie do laboratorium: czy w konkretnym oznaczeniu udział frakcji jest raportowany, a jeśli tak, z jakim mianownikiem i jaką metodą?
+
+**M3: kiedy udział frakcji ma właściwy mianownik?** Na jednej fikcyjnej karcie laboratorium modelowe jawnie zdefiniowało całkowitą aktywność jako 100 umownych U/L i podało udział kostnej frakcji 40% z tego samego, potwierdzonego pomiaru frakcyjnego. Czyste działanie arytmetyczne 0,40 × 100 = 40 umownych U/L dotyczy wyłącznie przyjętego modelu. Nie mówi, że niezależne oznaczenie immunochemiczne BALP da 40 U/L, i nie oznacza 40 µg/L. Wartość procentowa opisuje tę konkretną relację wyniku, nie udział masy kości w organizmie.
+
+**M4–M5: ta sama wielkość, lecz inny zapis jednostki.**
+
+| Raport | Oznaczenie | Wynik | Warunki |
+|---|---|---:|---|
+| M4 | BALP | 12 µg/L | system C, surowica |
+| M5 | BALP | 15 ng/mL | ten sam system C, surowica, porównywalność potwierdzona w modelu |
+
+W modelu 12 µg/L odpowiada 12 ng/mL. Różnica arytmetyczna wynosi 3 ng/mL = 3 µg/L; względem poprzedniej wartości to 25% (3/12 × 100%). Nie znamy zmienności biologicznej, niepewności i klinicznego celu porównania. Nawet potwierdzona porównywalność nie pozwala nazwać różnicy skutkiem konkretnego procesu patologicznego, postępu choroby albo leczenia.
+
+**M6–M7: zmiana metody, brak ciągłości.** Raport M6 podaje 20 µg/L w systemie D, M7 podaje 20 U/L w systemie E. Jednakowa liczba „20” nie jest dowodem stabilności. Zaznaczamy nieporównywalność bez informacji od laboratorium i bez właściwej walidacji. Badania porównawcze wielometodowe wykazały, że nawet przy tej samej jednostce wyniki BALP mogą różnić się między oznaczeniami [BALP-8].
+
+**M8: niewiadoma dotycząca wątroby.** Karta zawiera BALP w µg/L i zgłoszenie „ALP całkowita zmieniła się od poprzedniego oznaczenia; brak pozostałych danych wątrobowych”. Nie znamy przyczyny zmiany, stopnia reakcji krzyżowej metody ani klinicznego kontekstu. Zamiast przypisać zmianę kości, zapisujemy możliwość nieporównywalności i brak niezbędnych informacji. Właściwa osoba może zdefiniować dalsze pytania laboratoryjne stosownie do sytuacji. Nie zlecamy ani nie odraczamy oceny klinicznej w oparciu o model.
+
+##### 📝 Warsztat samodzielny: ocena jakości raportu (formatywna)
+
+Czas: 35 minut, kartki M1–M8, długopis i kalkulator. Przez 5 minut rozpoznaj nazwy elementów raportu. Przez 10 minut wskaż, które jednostki można przeliczyć a których nie, i oblicz jedną różnicę. Przez następne 10 minut rozpoznaj dwa możliwe źródła nieporównywalności oraz przygotuj pytania do laboratorium. W ostatnich 10 minutach wykonaj neutralny opis fikcyjnej sytuacji. Nie przeprowadza się badań ani rzeczywistej komunikacji z placówkami.
+
+**Zadania:**
+
+1. Raport A podaje ALP 84 U/L, raport B BALP 18 µg/L. Oblicz albo uzasadnij, dlaczego nie wolno obliczyć procentowego udziału kostnej aktywności.
+2. Dwa porównywalne w modelu raporty BALP podają 16 µg/L i 12 ng/mL. Oblicz różnicę bezwzględną i procentową względem pierwszej wartości. Co oznacza ten rachunek?
+3. Dwa oznaczenia używają µg/L, lecz w drugim raporcie zmieniła się platforma analityczna. Czy spadek liczby sam w sobie dowodzi spadku aktywności tworzenia kości?
+4. Osoba odczytuje opis o BALP w przewlekłej chorobie nerek i wnioskuje, że czynność nerek oraz inne dane przestały mieć znaczenie. Wskaż błąd.
+5. Przy retrospektywnym odczycie widnieje zmiana ALP całkowitej oraz wzmianka o zwiększeniu sygnału pochodzenia wątrobowego. Czy wolno automatycznie skorygować liczbowo BALP według jednego współczynnika?
+
+**Klucz:** (1) Nie; aktywność i stężenie masowe to różne wielkości. (2) 12 µg/L − 16 µg/L = −4 µg/L; −4/16 × 100% = −25%. Wyłącznie opis modelowej zmiany liczbowej, bez wnioskowania o istotności klinicznej. (3) Nie; potrzebna ocena porównywalności metod i okoliczności. (4) Brak akumulacji w związku z eliminacją nerkową nie usuwa biologicznych wpływów PChN, innych czynników oraz ograniczeń metody. (5) Nie; reakcja krzyżowa i szczególne okoliczności wymagają właściwej oceny, a nie uniwersalnej korekty.
+
+| Kryterium samooceny | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Nazwa analitu | ALP i BALP zamienione | Część nazw rozpoznana | Całkowita, frakcja, udział rozróżnione |
+| Jednostka i rachunek | Nieuprawnione przeliczenie | Rachunek niepełny | Poprawny rachunek albo powstrzymanie od niego |
+| Metoda i niepewność | Założona zgodność | Wątpliwość zauważona | Wskazany brak i konkretne pytanie do laboratorium |
+| Kontekst biologiczny | Sam wynik oznacza chorobę | Kontekst niepełny | Rozróżnienie eliminacji, obrotu i mineralizacji |
+| Dokumentacja | Diagnoza lub zalecenie indywidualne | Opis nieprecyzyjny | Nazwa, jednostka, źródło, ograniczenie, właściwa rola |
+
+Wynik 8–10 punktów pozwala przejść do następnego ćwiczenia z raportami, nie do samodzielnej interpretacji medycznej. Wniosek oparty na nieuprawnionym przeliczeniu aktywności na masę lub zawierający rekomendację leczenia wymaga poprawy niezależnie od punktacji.
+
+##### 📚 Mini-słownik i podsumowanie
+
+*BALP/BAP* — oznaczenie ukierunkowane na kostną postać fosfatazy alkalicznej; sprawdzaj metodę i jednostkę. *Aktywność katalityczna* — wielkość odnosząca się do zdolności katalizowania określonej reakcji, nie synonim masy białka. *Stężenie masowe* — masa na jednostkę objętości w skali użytej przez system. *Reakcja krzyżowa* — odpowiedź testu na inną postać lub substancję podobną do oznaczanej. *Porównywalność* — potwierdzona możliwość odniesienia pomiarów do wspólnego znaczenia metrologicznego. *Udział frakcji* — stosunek z jasno określonym mianownikiem.
+
+Najważniejsza zasada: jednostka nie zastępuje metody, metoda nie zastępuje kontekstu, a marker nie zastępuje właściwej oceny klinicznej.
+
+##### 🌍 Źródła i materiały międzynarodowe do warsztatu
+
+- BALP-1: ESCEO, IOF, IFCC, [Update on the role of bone turnover markers in the diagnosis and management of osteoporosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12064614/), angielski, 2025, konsensus i tabela wielkości/jednostek.
+- BALP-2: Haarhaus i wsp., europejski konsensus ERA/EUROD z udziałem IOF, EFLM i ESPN, [Bone turnover markers in the management of CKD-associated osteoporosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC13314378/), angielski, 2026, zwłaszcza część o metodach BALP i reakcji krzyżowej.
+- BALP-3: Mayo Clinic Laboratories, [Bone Alkaline Phosphatase, Serum](https://www.mayocliniclabs.com/test-catalog/Overview/82985), angielski, dostęp 25.12.2026; przykład ograniczeń konkretnego oznaczenia, nie uniwersalnej charakterystyki wszystkich testów.
+- BALP-4: KDIGO, [2017 CKD-MBD guideline update](https://kdigo.org/wp-content/uploads/2017/02/KDIGO_CKD_MBD_Guideline_r6.pdf), angielski, 2017; rekomendacje 3.1.6 i 3.2.3.
+- BALP-5: Zalecenia rozpoznawania i leczenia osteoporozy w Polsce, [Endokrynologia Polska 2023](https://journals.viamedica.pl/endokrynologia_polska/article/download/EP.a2023.0012/70804), polski, 2023; kontekst oceny różnych danych, a nie samodzielnego markera.
+- BALP-6: Polskie Towarzystwo Reumatologiczne, [Diagnosis and treatment of osteoporosis: 2026 recommendations](https://pmc.ncbi.nlm.nih.gov/articles/PMC13871436/), angielski, 2026; tło oceny masy kostnej i markerów.
+- BALP-7: IOF–IFCC, [International survey of global laboratory practices for bone status indices](https://www.degruyterbrill.com/document/doi/10.1515/cclm-2026-0941/html), angielski, 2026; różnorodność metod i zakresów raportowania.
+- BALP-8: [Inter-method variability in bone alkaline phosphatase measurement](https://pubmed.ncbi.nlm.nih.gov/24743048/), angielski, 2014, badanie porównawcze sześciu metod; nie odtwarzamy z niego przelicznika dla innych oznaczeń.
+
+**Materiały dodatkowe:**
+
+- 🇵🇱 Dr Ilona Dziemianko, [Markery obrotu kostnego w osteoporozie i PChN – webinar](https://www.youtube.com/watch?v=m7lnGpwt7ho), 14.05.2026. [Organizator: Euroimmun Polska](https://www.euroimmun.pl/webinar-markery-obrotu-kostnego-w-osteoporozie-i-przewleklej-chorobie-nerek-nowe-rekomendacje/); opis polski i angielski, język odtwarzania niepotwierdzony. Jest to edukacja organizowana przez producenta komercyjnego, więc informacje o metodach porównuj z niezależnym konsensusem.
+- 🇨🇿 Czeski resort zdrowia, DASTA, [Alkalická fosfatáza kostní](https://ciselniky.dasta.mzcr.cz/hypertext/202511/hypertext/_KOMP_202503012241ALPBONE.htm), czeski, wersja z 2025, opis słownikowy oznaczenia; nie przenoś podanych tam jednostek na inne metody.
+- 🇸🇰 Uniwersytet Komeńskiego w Bratysławie, [Vyšetrovacie metódy v osteológii](https://www.fmed.uniba.sk/fileadmin/lf/sluzby/akademicka_kniznica/PDF/Elektronicke_knihy_LF_UK/Vysetrovacie_metody_v_osteologii.pdf#page=42), słowacki, dostęp 25.12.2026; starszy materiał akademicki o markerach, porównaj z konsensusami 2025–2026.
+- 🇷🇺 Uczelnia im. Pirogowa, [opracowanie akademickie dotyczące markerów metabolizmu kości](https://rsmu.ru/fileadmin/templates/DOC/Disser/21.2.058.03/d_Nikitina_KI.pdf#page=37), rosyjski, dostęp 25.12.2026; porównanie terminologii, nie źródło lokalnych norm.
+- 🇨🇳 Dalian Medical University Journal, [Badanie markerów metabolizmu kostnego w grupach młodych kobiet](https://journal.dmu.edu.cn/article/doi/10.11724/jdmu.2013.03.22), chiński/angielski opis, 2013, praca pierwotna. Ćwiczenie krytyczne: cechy grupy i ograniczenia przenoszenia rezultatów na inne populacje, bez stosowania jej progów.
+- 🌐 IOF, [The role of bone turnover markers in osteoporosis diagnosis and management](https://www.osteoporosis.foundation/educational-hub/videos/role-bone-turnover-markers-osteoporosis-diagnosis-and-management), angielski, 2025, wykład związany z konsensusem; zespół międzynarodowy.
+- 🌏 IOF, Dato Lee Joon-Kiong, [Bone markers in Asia Pacific – webinar](https://www.osteoporosis.foundation/educational-hub/videos/use-bone-markers-osteoporosis-therapy-monitoring-asia-pacific) / [YouTube](https://www.youtube.com/watch?v=jTKZtd4-sY4), angielski, 2019/2020, starszy przykład regionalnego kształcenia; aktualność weryfikuj z nowszymi konsensusami.
+- 🇺🇸 NIAMS, [Bone Mineral Density Tests](https://www.niams.nih.gov/health-topics/bone-mineral-density-tests-what-numbers-mean), angielski, dostęp 25.12.2026; porównanie celu densytometrii z celem oznaczeń biochemicznych.
+
+**Zadanie krytyczne:** wybierz jeden film i jeden dokument konsensusowy. Wskaż, czy mówią o ALP całkowitej, BALP, innych BTM czy o gęstości mineralnej, oraz czy podane jednostki są aktywnością, masą czy inną wielkością. Jeżeli wykład nie określa metody, zanotuj brak; nie odtwarzaj progu samodzielnie. Jeśli materiał wideo jest niedostępny, użyj dwóch tekstów. Adresy i opisy zweryfikowano bibliograficznie 25.12.2026; pełne odtwarzanie, napisy i prawa do kopiowania filmów nie zostały potwierdzone. Nagrania i źródła komercyjne nie zastępują pierwotnych rekomendacji i nie służą samodzielnej diagnozie ani modyfikacji leczenia.
+
 ## 8. Kalcytonina
 
 Kalcytonina jest przede wszystkim markerem komórek C tarczycy i raka rdzeniastego tarczycy (MTC). Jej oznaczenie można rozważyć w odpowiednich sytuacjach, np.:
