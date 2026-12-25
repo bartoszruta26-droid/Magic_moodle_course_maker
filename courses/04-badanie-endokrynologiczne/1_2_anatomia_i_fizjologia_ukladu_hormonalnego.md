@@ -715,6 +715,77 @@ Nerki są narządami filtrującymi, regulującymi objętość i skład płynów 
 
 Przewlekła choroba nerek może zmieniać gospodarkę wapniowo-fosforanową, stężenie PTH, aktywnej witaminy D, erytropoetyny i wielu innych mediatorów. Zaburzenia hormonalne mogą więc być zarówno przyczyną, jak i następstwem chorób nerek.
 
+#### 1.2.64a. 🩸 Nerka jako narząd hormonalny: od dostępności tlenu do sygnału erytropoetyny
+
+**Cel:** wyjaśnić, w jaki sposób określone komórki nerki łączą dostępność tlenu z regulacją wytwarzania erytrocytów. Uczestnik rozróżni lokalny sygnał tlenowy od saturacji, stężenia hemoglobiny i ilości tlenu dostarczanego tkance; zrozumie rolę HIF i EPO oraz opóźnienie odpowiedzi szpiku. Na zakończenie potrafi odczytać prosty papierowy model regulacji bez automatycznego przypisywania przyczyn choroby.
+
+**Bezpieczeństwo:** wszystkie dane liczbowe i jednostki są fikcyjne. Nie ograniczamy dostępności tlenu, nie wykonujemy prób oddechowych, wysiłkowych ani laboratoryjnych, nie pobieramy materiału, nie stosujemy urządzeń, leków ani suplementów. Nie oceniamy rzeczywistych wartości morfologii, saturacji czy funkcji nerek. Nie rozpoznajemy niedokrwistości ani jej przyczyny. Ćwiczenie dotyczy fizjologii i zależności matematycznych na papierze.
+
+**Nerka nie jest tylko filtrem.** Nerki regulują objętość płynów, skład elektrolitów oraz równowagę kwasowo-zasadową, ale również wytwarzają lub aktywują mediatory konieczne do współpracy różnych układów. Renina uczestniczy w regulacji krążenia, kalcytriol w gospodarce mineralnej, a erytropoetyna (EPO) przekazuje informację o potrzebie regulacji wytwarzania czerwonych krwinek. Te trzy funkcje współistnieją, lecz nie należy traktować ich jako jednego mechanizmu. W szczególności liczba jednostek EPO nie jest miarą szybkości filtracji kłębuszkowej. Zaburzenie jednej funkcji nerki nie oznacza identycznej zmiany wszystkich jej mediatorów.
+
+W dorosłym organizmie nerki są głównym źródłem EPO, a w życiu płodowym istotną rolę odgrywa wątroba. W nerce wytwarzanie EPO wiąże się z określonymi komórkami śródmiąższowymi o cechach fibroblastów, zwłaszcza w korze i okolicach rdzenia zewnętrznego. Badania komórkowe i tkankowe identyfikują powiązanie tego procesu z czynnikiem transkrypcyjnym HIF-2, nie dowodzą natomiast, że wszystkie komórki nerki wytwarzają EPO w takim samym stopniu [1, 2]. Odrębność funkcji komórek jest ważna w nauce anatomii: narząd może jako całość uczestniczyć w regulacji hormonalnej dzięki wyspecjalizowanym populacjom komórkowym.
+
+**Czujnik tlenu nie jest pulsoksymetrem.** Komórka reaguje na warunki lokalnego środowiska, obejmujące dostępność tlenu potrzebnego do procesów metabolicznych. Ilość tlenu dostarczanego tkankom zależy między innymi od zawartości tlenu we krwi i przepływu. Zawartość tlenu związana jest z ilością hemoglobiny i stopniem jej wysycenia; istnieje także komponent tlenu rozpuszczonego. Dostarczenie nie jest tym samym co zużycie: tkanka może zmieniać zapotrzebowanie, a lokalna dystrybucja przepływu nie musi być jednorodna. Dlatego nie wolno utożsamiać wysycenia hemoglobiny odczytywanego na obwodzie z lokalnym ciśnieniem parcjalnym tlenu w komórkach śródmiąższowych nerki. Pomiar jednej z tych cech nie dostarcza automatycznie pozostałych.
+
+W dydaktyce rozdzielamy ilość nośnika, odsetek zajętych miejsc wiązania, tempo dostarczania i zapotrzebowanie. Dwa układy mogą mieć ten sam odsetek wysycenia, ale różną ilość nośnika. Dwa układy mogą mieć tę samą zawartość tlenu, lecz różny przepływ. Zmiana którejkolwiek wielkości może wpływać na dostarczanie tlenu, jednak nie jest to wystarczająca informacja do obliczenia rzeczywistego stężenia EPO. W dalszej części wykorzystamy tę zasadę w całkowicie abstrakcyjnym modelu, bez jednostek fizjologicznych i bez przenoszenia rachunku na ludzi.
+
+**HIF: regulacja stabilności białka i ekspresji genów.** Nazwa HIF (hypoxia-inducible factor) odnosi się do rodziny czynników transkrypcyjnych uczestniczących w adaptacji komórek do zmian dostępności tlenu. W warunkach wystarczającej dostępności tlenu określone enzymy modyfikują podjednostki HIF-α poprzez hydroksylację. Białko VHL uczestniczy w rozpoznawaniu odpowiednio zmodyfikowanych podjednostek, co umożliwia ich skierowanie do degradacji. Gdy dostępność tlenu zmniejsza się, stabilność podjednostek może wzrosnąć. HIF współdziała z podjednostką HIF-β i wpływa na ekspresję genów zależnych od kontekstu komórkowego. Mechanizm ten został uhonorowany Nagrodą Nobla w 2019 r. [3].
+
+Nie należy mechanicznie utożsamiać HIF-1 z HIF-2. Oba należą do mechanizmów odpowiedzi na tlen, lecz ich role zależą od typu komórki i regulowanych genów. W badaniach nad wytwarzaniem EPO przez nerki szczególnie istotny jest HIF-2 [1, 2]. W jednym badaniu komórek pochodzenia nerkowego wykazano zależność ekspresji EPO od aktywności HIF-2 [1]. Jest to informacja o konkretnym układzie badawczym, nie instrukcja wpływania na tę regulację w ludzkim organizmie. Sygnał HIF ma wiele funkcji; różne tkanki mogą odpowiadać na zmiany dostępności tlenu poprzez różne zestawy genów. Nie każda zmiana aktywności HIF oznacza wzrost EPO w jednakowej skali.
+
+EPO jako hormon dociera do szpiku i wspiera przeżycie oraz dojrzewanie odpowiednich komórek prekursorowych szeregu erytroidalnego. Nie tworzy dojrzałych erytrocytów natychmiast po pojawieniu się sygnału. Czas potrzebny na odpowiedź biologiczną zależy od wielu etapów procesu. Dostępność żelaza i innych substratów, stan szpiku oraz czynniki towarzyszące mogą ograniczać reakcję. Wzrost sygnału hormonalnego i wzrost liczby dojrzałych krwinek są więc odmiennymi zdarzeniami. Dydaktycznie opisujemy ujemne sprzężenie zwrotne: zmiana lokalnej dostępności tlenu może wpływać na ekspresję EPO, a odpowiedź erytropoetyczna może z czasem wpłynąć na zdolność krwi do przenoszenia tlenu. Nie jest to jednak natychmiastowa i bezwarunkowa pętla.
+
+```mermaid
+flowchart TD
+A["Dostępność tlenu lokalnie w nerce"] --> B["Regulacja stabilności HIF"]
+B --> C["Regulacja ekspresji EPO"]
+C --> D["Sygnał hormonalny dociera do szpiku"]
+D --> E["Erytropoeza z opóźnieniem i ograniczeniami"]
+E --> F["Zmiana zdolności transportu tlenu"]
+F --> A
+G["Przepływ i zapotrzebowanie tkanki"] --> A
+H["Dostępność substratów i stan szpiku"] --> E
+```
+
+Alternatywa tekstowa: lokalna dostępność tlenu wiąże się z regulacją stabilności HIF, a HIF z ekspresją EPO. Hormonalny sygnał dociera do szpiku, gdzie odpowiedź jest opóźniona i zależy od warunków. Zmiana zdolności krwi do przenoszenia tlenu może następnie wpływać na lokalne warunki, które zależą również od przepływu i zapotrzebowania. Schemat nie określa ilościowego wyniku ani prawidłowej wartości dla osoby.
+
+**🔎 Przykład rozwiązany: model czterech abstrakcyjnych układów.** W karcie występuje umowna liczba miejsc nośnika N, zajęta część f i umowny mnożnik przepływu Q. Definiujemy wskaźnik zajętości W=N×f, a wskaźnik przenoszenia P=W×Q. Nie są to równania zawartości tlenu we krwi ani klinicznego transportu tlenowego. Pomijają wiele składników, nie zawierają jednostek fizjologicznych, nie służą ocenie saturacji, wydolności czy leczenia.
+
+| Układ | N | f | Q | W | P |
+|---|---:|---:|---:|---|---|
+| A | 100 | 0,80 | 2 | do obliczenia | do obliczenia |
+| B | 50 | 0,80 | 2 | do obliczenia | do obliczenia |
+| C | 100 | 0,80 | 1 | do obliczenia | do obliczenia |
+| D | 50 | 0,80 | 4 | do obliczenia | do obliczenia |
+
+A: W=80, P=160. B: W=40, P=80. C: W=80, P=80. D: W=40, P=160. Wszystkie układy mają identyczną zajętą część f. A i B nie mają jednak tej samej ilości zajętych miejsc. B i C mają tę samą wielkość P, choć ich nośnik i mnożnik Q są różne. A i D mają tę samą wielkość P, lecz nie taką samą wartość W. W żadnym z tych modeli nie podano zapotrzebowania tkanki ani lokalnej dystrybucji. Nie można zatem wnioskować, że układy o równym P wygenerują takie same sygnały EPO. Nie podano nawet modelu ilościowego wiążącego P z EPO.
+
+Druga karta przedstawia wyłącznie fikcyjne dane z etapów procesu: w chwili T0 sygnał S=2 i liczba dojrzałych elementów K=20; w T1 S=6 i K=20; w T2 S=4 i K=22. Nie określono czasu pomiędzy etapami. Obserwacja: sygnał zwiększył się między T0 a T1 bez równoczesnej zmiany liczby dojrzałych elementów, K zwiększyło się dopiero między T1 a T2. To ilustracja rozdzielenia sygnału i odpowiedzi. Nie dowodzi przyczyny zmiany K, nie wyznacza biologicznego opóźnienia u człowieka i nie daje podstaw do określenia dawki ani wskazań leczniczych.
+
+**📝 Praktyka samodzielna (40 minut).** Użyj wyłącznie powyższych definicji modelowych, ołówka i kalkulatora. Dla każdej odpowiedzi zapisz ograniczenie wnioskowania.
+
+1. Dla E: N=80, f=0,75, Q=2; dla F: N=40, f=0,75, Q=2. Oblicz W i P. Czy jednakowy odsetek zajętych miejsc oznacza jednakową ich liczbę?
+2. G ma N=60, f=0,50, Q=3; H ma N=60, f=0,75, Q=2. Oblicz P i W. Wskaż jedną różnicę między modelami przy takiej samej wartości P.
+3. Dwa układy mają P=90, lecz tylko jeden zawiera informację o zapotrzebowaniu. Czy można porównać dokładną lokalną dostępność i sygnał EPO? Napisz, jakiej informacji nadal nie mamy.
+4. W fikcyjnej karcie zapisano S=3, K=10 w T0 i S=9, K=10 w T1. Czy brak zmiany K dowodzi, że nie zmienił się sygnał? Czy dowodzi całkowitego braku przyszłej reakcji?
+5. Uzupełnij łańcuch pojęć: lokalne warunki tlenowe, HIF, ekspresja genu EPO, EPO jako sygnał hormonalny, odpowiedź prekursorów erytroidalnych. Wskaż, na którym etapie działa hormon, a nie czynnik transkrypcyjny wewnątrz komórki.
+6. Zmień zdanie „saturacja wyznacza stężenie EPO i szybkość filtracji nerek” na ostrożny opis zależności, zawierający dwa ograniczenia.
+
+**✅ Klucz i rubryka.** E: W=60, P=120; F: W=30, P=60. Ten sam udział nie oznacza tej samej liczby zajętych miejsc. G: W=30, P=90; H: W=45, P=90. Różne f i Q przy równej wartości P. Zadanie 3: nie. Brak danych o lokalnych warunkach i zapotrzebowaniu obu układów, a także zależności biologicznej między wskaźnikiem a EPO. Zadanie 4: S zmienił się, K w tych dwóch chwilach nie; nie wiadomo, co wydarzy się później. Zadanie 5: regulacja HIF wpływa na ekspresję genu EPO, a wytworzona EPO przekazuje sygnał do prekursorów szpiku; są to różne poziomy regulacji. Zadanie 6: „Stopień wysycenia hemoglobiny jest jedną z informacji o transporcie tlenu. Nie ustala warunków lokalnych w nerce ani stężenia EPO czy wielkości filtracji”. Przyjmij równoważne sformułowania.
+
+Każde zadanie: 0–2 punkty, jeden za rachunek lub poprawność pojęcia oraz jeden za ograniczenie wniosku. Łącznie 12 punktów. Przypisanie diagnozy, wyznaczanie leczenia lub proponowanie próby hipoksji wymaga poprawy niezależnie od punktacji. Prowadzący ocenia wyłącznie pracę z modelem.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [Oxygen-regulated expression of the erythropoietin gene in the human renal cell line REPC, 2011](https://pubmed.ncbi.nlm.nih.gov/21406725/) — badanie ekspresji EPO i roli HIF-2.
+2. [Badanie HIF-2α i komórek śródmiąższowych nerki, 2010](https://pubmed.ncbi.nlm.nih.gov/20016470/) — przykład anatomicznego powiązania populacji komórkowej z ekspresją EPO.
+3. [Nobel Prize in Physiology or Medicine 2019, informacje naukowe](https://www.nobelprize.org/uploads/2019/10/advanced-medicineprize2019.pdf) — materiał instytucjonalny o odkryciu mechanizmu adaptacji do tlenu.
+4. 🇵🇱 [Wydział Biologii Uniwersytetu Warszawskiego, spotkanie naukowe z Peterem Ratcliffe’em](https://www.biol.uw.edu.pl/sir-peter-j-ratcliffe-laureat-nagrody-nobla-w-dziedzinie-medycyny-lub-fizjologii-przyjezdza-do-warszawy/) oraz [Wojskowy Instytut Medyczny, film z audiodeskrypcją o znaczeniu badań nad hipoksją](https://www.youtube.com/watch?v=O5Hbotg6Yc0).
+5. 🇪🇺 [Wykład noblowski Petera Ratcliffe’a o komórkowych mechanizmach odczuwania tlenu](https://www.youtube.com/watch?v=-Q0OGLCzKEE) — anglojęzyczny materiał edukacyjny. Sprawdzono opisy materiałów, nie oglądano pełnych filmów. Nie kopiujemy slajdów, dźwięku ani nagrań. Nie wykonujemy metod prezentowanych w pracach badawczych.
+
+**Zapamiętaj:** lokalny sygnał tlenowy, ekspresja EPO, stężenie hormonu, odpowiedź szpiku i transport tlenu są powiązane, ale nie są tą samą wielkością. Dobre wyjaśnienie fizjologiczne zachowuje wszystkie te rozróżnienia.
+
+
 ### 1.2.65. Serce
 
 Kardiomiocyty przedsionków i komory wydzielają peptydy natriuretyczne, przede wszystkim ANP i BNP. Ich uwalnianie nasila się między innymi w odpowiedzi na rozciąganie ścian serca. Peptydy te sprzyjają wydalaniu sodu i wody, rozszerzeniu naczyń oraz hamowaniu układu renina–angiotensyna–aldosteron.
