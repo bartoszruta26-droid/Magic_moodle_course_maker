@@ -3987,7 +3987,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 70.2. Natchnienie
 - Plik: `70_02_natchnienie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (580 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](70_02_natchnienie.md)
 
 #### 70.3. Uświęcenie przez natchnienie
 - Plik: `70_03_uswiecenie_przez_natchnienie.md`
