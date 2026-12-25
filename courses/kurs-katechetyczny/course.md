@@ -5408,7 +5408,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.1. Rozwój życia modlitewnego
 - Plik: `99_01_rozwoj_zycia_modlitewnego.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_01_rozwoj_zycia_modlitewnego.md)
 
 #### 99.2. Rozeznawanie owoców powołania
 - Plik: `99_02_rozeznawanie_owocow_powolania.md`
