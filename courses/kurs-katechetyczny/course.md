@@ -6023,7 +6023,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 109.2. Dives in misericordia
 - Plik: `109_02_dives_in_misericordia.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](109_02_dives_in_misericordia.md)
 
 #### 109.3. Laborem exercens
 - Plik: `109_03_laborem_exercens.md`
