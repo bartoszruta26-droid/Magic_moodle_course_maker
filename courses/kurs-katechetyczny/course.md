@@ -2697,7 +2697,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.15. Modlitwa eucharystyczna
 - Plik: `46_15_modlitwa_eucharystyczna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_15_modlitwa_eucharystyczna.md)
 
 #### 46.16. Prefacja i aklamacja Sanctus
 - Plik: `46_16_prefacja_i_aklamacja_sanctus.md`
