@@ -2654,7 +2654,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.11. Homilia
 - Plik: `46_11_homilia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_11_homilia.md)
 
 #### 46.12. Wyznanie wiary
 - Plik: `46_12_wyznanie_wiary.md`
