@@ -1,0 +1,83 @@
+::ENDO14_4_01::L2 jest podzbiorem wszystkich odczytów L. Jak ustalić rozłączną kategorię L1?
+{
+=Odjąć L2 od L #L1 obejmuje część L poza L2.
+~Dodać L2 do L #Sprawdź definicję kategorii i wspólny mianownik.
+~Użyć liczby R #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_02::W karcie A L wynosi 10, w tym L2 wynosi 3. Ile wynosi L1?
+{
+=7 #10 minus 3 daje 7.
+~13 #Sprawdź definicję kategorii i wspólny mianownik.
+~3 #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_03::Karta B ma 60 ważnych pól ze 100 planowanych. Ile wynosi pokrycie?
+{
+=60 procent #Pokrycie odnosi się do wszystkich planowanych pól.
+~100 procent #Sprawdź definicję kategorii i wspólny mianownik.
+~40 procent #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_04::W B odnotowano R równe 42 przy N równym 60. Jaki jest udział R w ważnych odczytach?
+{
+=70 procent #42/60 razy 100 daje 70.
+~42 procent #Sprawdź definicję kategorii i wspólny mianownik.
+~60 procent #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_05::A ma 70 odczytów R ze 100, B 42 z 60. Co można powiedzieć?
+{
+=Udział w ważnych odczytach jest równy, liczby są różne #Równość odsetków nie dowodzi równości liczebności.
+~Pokrycie obu raportów jest zawsze identyczne #Sprawdź definicję kategorii i wspólny mianownik.
+~Liczba odczytów R jest identyczna #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_06::W C kategoria L wynosi 12, a jej podzbiór L2 wynosi 15. Co należy zrobić?
+{
+=Oznaczyć niespójny podział #Podzbiór nie może mieć większej liczebności od całości.
+~Przyjąć L1 równe minus 3 jako liczbę odczytów #Sprawdź definicję kategorii i wspólny mianownik.
+~Automatycznie zamienić L i L2 #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_07::D zawiera H2 z innej sesji. Czy wolno odtworzyć pełny bieżący rozkład?
+{
+=Nie, brakuje zgodnego podzbioru #Źródło danych musi być zgodne, nie tylko arytmetyka.
+~Tak, ponieważ liczba H2 jest mniejsza niż H #Sprawdź definicję kategorii i wspólny mianownik.
+~Tak, zawsze można zsumować różne sesje #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_08::W B brakuje 40 odczytów. Którą klasę przypisać brakującym polom?
+{
+=Żadnej, oznaczyć brak danych #Nieobserwowany wynik nie jest przypisany do klasy.
+~R, bo to najczęstsza klasa #Sprawdź definicję kategorii i wspólny mianownik.
+~L, ponieważ nie ma wartości #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_09::Jaką sumę powinno dać pięć rozłącznych kategorii ważnych odczytów?
+{
+=N, liczbę ważnych odczytów #Rozłączne kategorie dzielą zbiór bez nakładania.
+~N plus L2 plus H2 #Sprawdź definicję kategorii i wspólny mianownik.
+~Zawsze 100 niezależnie od N #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_10::Kiedy procent odczytów w klasie można w tym modelu utożsamić z procentem ważnych pól czasu?
+{
+=Gdy wszystkie ważne pola mają jednakową długość i jeden ważny odczyt #Model równych pól pozwala na takie arytmetyczne odniesienie.
+~Zawsze, niezależnie od rejestracji #Sprawdź definicję kategorii i wspólny mianownik.
+~Tylko gdy wszystkie odczyty są w R #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_11::Czy sam odsetek R upoważnia do zmiany leczenia?
+{
+=Nie, potrzebny jest właściwy kontekst kliniczny i specjalistyczna ocena #Ćwiczenie opisuje fikcyjne dane, nie decyzje terapeutyczne.
+~Tak, gdy wynosi 70 procent #Sprawdź definicję kategorii i wspólny mianownik.
+~Tak, jeśli raport jest kolorowy #Powróć do granic obserwacji oraz interpretacji.
+}
+
+::ENDO14_4_12::Po co zachowywać pokrycie i odsetki osobno w raporcie?
+{
+=Opisują różne aspekty obserwacji i mają różne podstawy #Kompletność obserwacji i rozkład ważnych odczytów to różne informacje.
+~Są zawsze tym samym wskaźnikiem #Sprawdź definicję kategorii i wspólny mianownik.
+~Pokrycie pozwala domyślić się wszystkich braków #Powróć do granic obserwacji oraz interpretacji.
+}
