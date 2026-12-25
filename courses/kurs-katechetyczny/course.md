@@ -5061,7 +5061,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 92.3. Problemy finansowe
 - Plik: `92_03_problemy_finansowe.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (661 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](92_03_problemy_finansowe.md)
 
 #### 92.4. Choroba i niepełnosprawność
 - Plik: `92_04_choroba_i_niepelnosprawnosc.md`
