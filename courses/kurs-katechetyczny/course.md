@@ -6130,7 +6130,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 109.7. Sollicitudo rei socialis
 - Plik: `109_07_sollicitudo_rei_socialis.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](109_07_sollicitudo_rei_socialis.md)
 
 #### 109.8. Redemptoris missio
 - Plik: `109_08_redemptoris_missio.md`
