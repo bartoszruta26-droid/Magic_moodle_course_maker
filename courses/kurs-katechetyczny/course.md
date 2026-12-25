@@ -3735,7 +3735,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.12. Opieka paliatywna
 - Plik: `63_12_opieka_paliatywna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_12_opieka_paliatywna.md)
 
 #### 63.13. Hospicjum i wsparcie rodziny
 - Plik: `63_13_hospicjum_i_wsparcie_rodziny.md`
