@@ -516,6 +516,119 @@ Panel powinien być dobrany przez patomorfologa do pytania klinicznego. Żaden p
 
 Indeks Ki-67 powinien być oceniany w obszarze największej aktywności proliferacyjnej („hot spot”), przy odpowiedniej liczbie ocenionych komórek i prawidłowej technice. W raporcie warto podać konkretną wartość procentową, a nie wyłącznie kategorię G. Przy wartości bliskiej granicy kategorii należy szczególnie starannie ocenić materiał i zgodność z liczbą mitoz.
 
+
+#### 9.3.1. 🔬 Pracownia Ki-67: zakres obserwacji, heterogenność i rozróżnienie grade od stage
+
+**Czas pracy: 90 minut.** Materiały: papier, wydruk fikcyjnych raportów i kalkulator. Pracujemy wyłącznie na autorskich danych liczbowych i schematach, bez prawdziwych materiałów tkankowych, obrazów histopatologicznych, wykonywania barwień, pobierania próbek i innych procedur klinicznych. Nie uczymy samodzielnego rozpoznawania nowotworów na podstawie preparatu. Zadaniem kursanta jest analiza znaczenia i granic informacji dokumentacyjnej; rozpoznanie, klasyfikacja oraz decyzje terapeutyczne należą do kompetentnego zespołu.
+
+**Efekty:** po pracy uczestnik wyjaśni biologiczne znaczenie indeksu proliferacyjnego; odróżni jego licznik od mianownika oraz określi zakres ocenionego materiału; zrozumie różnicę między wynikiem z określonego obszaru a średnią z wielu obszarów; nie utożsami wysokiego Ki-67 z rozpoznaniem NEC ani stopniem zaawansowania; przygotuje rzetelne zestawienie fikcyjnych danych bez przypisywania im rozpoznania klinicznego i bez sugerowania procedury inwazyjnej.
+
+**1. Co opisuje indeks Ki-67?**
+
+Ki-67 jest białkiem związanym z aktywnością cyklu komórkowego. Indeks znakowania Ki-67 w materiale nowotworowym wyraża udział ocenianych komórek nowotworowych, których jądra zostały sklasyfikowane jako dodatnie według określonej metody. Nie jest liczbą nowych komórek powstających w jednostce czasu. Nie wskazuje bezpośrednio, ile godzin trwa podział pojedynczej komórki, ani nie stanowi pomiaru tempa zmiany objętości guza na obrazowaniu. Związek między aktywnością proliferacyjną a przebiegiem choroby jest istotny, lecz nie jest prostym przelicznikiem.
+
+W liczniku indeksu uwzględnia się dodatnie oznaczenia w zdefiniowanej populacji komórek nowotworowych, natomiast w mianowniku liczbę ocenionych komórek tej populacji. W dokumentacji dydaktycznej obie wartości są podane wprost, tak aby nie trzeba było rozpoznawać komórek. W rzeczywistej patomorfologii prawidłowe wyodrębnienie populacji jest zadaniem specjalisty. Tkanka może zawierać różne typy komórek, a niektóre z nich mogą wykazywać aktywność proliferacyjną niezależnie od nowotworu. Dlatego nie wolno po prostu przyjąć liczby wszystkich jąder widocznych w obrazie jako mianownika komórek nowotworowych. Nie wykonujemy takiej identyfikacji na zajęciach.
+
+Wysoka częstość oznaczenia wskazuje na większy udział dodatnich komórek w określonym obszarze; nie mówi samodzielnie o czynności hormonalnej. Guz może być dobrze zróżnicowany histologicznie i mieć wysoką proliferację, a informacja o zespole hormonalnym wymaga osobnego materiału kliniczno-biochemicznego. Podobnie nie da się ustalić przerzutów lub naciekania na podstawie samego wskaźnika. Rozumienie poszczególnych osi klasyfikacji chroni przed przekształceniem jednego parametru w pełne rozpoznanie.
+
+**2. Cztery niezależne pytania, które trzeba odróżniać.**
+
+W dokumentacji dotyczącej NEN można napotkać określenia różnicowania, stopnia histologicznego, anatomicznego zaawansowania i czynności hormonalnej. Są powiązane klinicznie, lecz nie są synonimami.
+
+| Pytanie | Rodzaj informacji | Czego nie rozstrzyga samo? |
+| --- | --- | --- |
+| Jak wygląda i do jakiej rodziny należy nowotwór? | Zróżnicowanie i morfologia, z uwzględnieniem odpowiednich badań dodatkowych | Nie ustala samo zasięgu choroby ani zespołu hormonalnego |
+| Jaka jest opisana aktywność proliferacyjna? | Grade w kontekście odpowiedniego systemu i parametrów | Nie określa samo różnicowania NEC ani stage |
+| Jaki jest zasięg choroby? | Stage; informacje anatomiczne według właściwej klasyfikacji | Nie zastępuje wskaźników proliferacji |
+| Czy występuje zespół kliniczny zależny od wydzielania? | Czynność hormonalna; dane objawowe i biochemiczne | Nie jest automatycznie pochodną Ki-67 ani stopnia zaawansowania |
+
+W protokole College of American Pathologists (CAP) dotyczącym dobrze zróżnicowanych guzów neuroendokrynnych trzustki, wersja 5.0.1.0, zakres raportowania różni się od protokołu dla słabo zróżnicowanego raka neuroendokrynnego trzustki. W ramach dobrze zróżnicowanych GEP-NET stosuje się określone kategorie proliferacji. Granice użyte w sekcji 3.1 tego rozdziału nie są jednak uniwersalne dla wszystkich nowotworów neuroendokrynnych i wszystkich lokalizacji. Nie przenosimy automatycznie kategorii GEP-NET na guzy płuca ani inne narządy; konieczny pozostaje kontekst klasyfikacji. [CAP: protokół trzustkowy 5.0.1.0](https://www.cap.org/wp-content/uploads/protocols/Panc.Endo_5.0.1.0.REL_CAPCP.pdf?download=true).
+
+**Pamiętaj:** wysoki Ki-67 nie pozwala zastąpić oceny zróżnicowania. NET G3 oraz słabo zróżnicowany NEC są odrębnymi kategoriami, a morfologia, inne dane patologiczne i kontekst określają klasyfikację. G1 nie oznacza z kolei automatycznie braku zmian przerzutowych. Dlatego zapis „grade 1” nie jest potwierdzeniem stage I, nawet jeśli oba określenia zawierają liczbę jeden.
+
+**3. 🔢 Model papierowy: licznik, mianownik oraz zakres próbki.**
+
+W ćwiczeniu oznaczamy liczbę komórek sklasyfikowanych jako dodatnie symbolem P, a wszystkie ocenione w zdefiniowanej populacji symbolem N. Wskaźnik modelowy I = P / N × 100%. Przykładowo 25 z 500 odpowiada 5%. Są to wyłącznie obliczenia z gotowych, fikcyjnych kart, nie kryteria wyboru materiału ani technika laboratoryjna.
+
+Dwa raporty mogą podać 5%, ale jeden zawierać wartości 25/500, drugi 50/1000. Udział jest ten sam, bezwzględna liczba ocenionych komórek różna. Ocenienie większej liczby komórek może poprawić precyzję oszacowania w odpowiednich warunkach, ale samo nie przesądza o reprezentatywności dla całego guza. Jedna próbka może obejmować inny fragment niż druga, komórki w obszarze mogą być przestrzennie skupione, a proces biologiczny może być niejednorodny. Nie wolno więc wprost traktować liczby komórek jako liczby całkowicie niezależnych obserwacji.
+
+Spójrz na poniższy model. Każda karta już zawiera liczby. Żaden uczestnik nie dokonuje wyboru rzeczywistych obszarów, komórek ani procedury pobrania. Pole „charakter obszaru” zostało fikcyjnie opisane jako informacja pochodząca od specjalisty.
+
+| Karta | Identyfikator zmiany i obszaru | Data modelowa | Dodatnie P | Ocenione N | Informacja o charakterze obszaru |
+| --- | --- | --- | ---: | ---: | --- |
+| A | EDU-01, obszar X | dzień 0 | 10 | 500 | obszar mniej aktywny w modelu |
+| B | EDU-01, obszar Y | dzień 0 | 80 | 500 | opisany jako obszar największej aktywności w materiale |
+| C | EDU-02, obszar Z | dzień 60 | 180 | 900 | inna lokalizacja, sposób doboru nieopisany |
+| D | EDU-02, obszar Z | dzień 60 | 20 | 100 | karta pomocnicza, niepotwierdzona niezależność od C |
+| E | EDU-03, obszar nieopisany | dzień 60 | brak | brak | podano jedynie „Ki-67 4%” |
+
+**Rozwiązanie przykładowe:** A ma 10/500 × 100% = 2%; B ma 80/500 × 100% = 16%. Obie wartości odnoszą się do jednego identyfikatora zmiany i jednego dnia, ale do różnych fragmentów materiału. Różnica wynosi 14 punktów procentowych. Nie opisuje dynamiki w czasie, ponieważ oba obszary mają tę samą datę. W modelu pokazuje znaczenie przestrzennego zakresu obserwacji.
+
+Średnia arytmetyczna A i B wynosi 9%: (2 + 16)/2. Połączenie liczników i mianowników również daje 9%, czyli 90/1000. Tutaj obie wartości są takie same, ponieważ mianowniki są równe. Ta średnia nie jest równoznaczna z opisem obszaru największej proliferacji ani z oficjalnie ustalonym Ki-67. Protokoły patomorfologiczne określają, jak interpretować wskaźnik pochodzący z odpowiednio ocenianego obszaru. Nigdy nie zastępujemy zgłoszonego wyniku średnią przygotowaną na zajęciach.
+
+C daje 180/900 × 100% = 20%. D daje 20/100 × 100% = 20%. Nie można jednak dodać danych C i D, ponieważ nie ma potwierdzenia, że dotyczą odrębnych grup komórek. Mimo że łączny iloraz byłby w tym przykładzie taki sam, sumowanie mogłoby sztucznie zwiększyć liczbę ocenionych komórek. W innym przypadku powtórzenie części danych mogłoby także zmienić samą wartość ilorazu. Należy zachować C i D jako odrębne zapisy o niepotwierdzonej niezależności, nie raportować 1000 jako pewnego wspólnego mianownika.
+
+E zawiera odczyt procentowy bez liczb źródłowych i opisu obszaru. To pozwala wiernie przytoczyć wynik zgłoszony, ale nie odtworzyć rachunku i nie potwierdzić jego porównywalności z innymi kartami. Brak P i N nie znaczy, że oceniono zero komórek. Nie wyliczamy mianownika z wartości 4%, ponieważ istnieje wiele kombinacji licznika i mianownika dających ten sam wynik.
+
+**4. Heterogenność nie jest tym samym co potwierdzona progresja.**
+
+Badania materiałów z różnych obszarów GEP-NEN pokazują, że wskaźniki proliferacji mogą różnić się między guzem pierwotnym a zmianami w innych lokalizacjach. Zjawisko opisywano także w obrębie pojedynczych zmian. Przykładowo w pracy z Southampton (2017), opartej na materiałach od 16 osób z PanNET, oceniano różnice Ki-67 między lokalizacjami. W innym badaniu z Wuhan (2020) porównano pary materiału od 35 osób, wykazując niejednorodność Ki-67 u części badanych. Badanie z Japonii opublikowane w 2021 r. również opisywało zmienność wskaźnika między zmianą pierwotną a przerzutami wątrobowymi. Są to badania określonych kohort, nie dowód, że u każdej osoby taka różnica wystąpi, i nie są samodzielnym uzasadnieniem do pobrania kolejnej próbki. [Southampton](https://pubmed.ncbi.nlm.nih.gov/28984786/), [Wuhan](https://pubmed.ncbi.nlm.nih.gov/32917216/), [Tokio](https://pubmed.ncbi.nlm.nih.gov/33543658/).
+
+W naszej tabeli B i C różnią się zarówno LOKALIZACJĄ, jak i CZASEM. Ponadto brakuje informacji o sposobie określenia obszaru C. Arytmetyczna różnica wynosi +4 punkty procentowe. Nie jest to wystarczający dowód, że określony guz zmienił aktywność w ciągu 60 dni. Aby rozdzielić zmiany czasowe od przestrzennych, potrzebne byłoby zbadanie porównywalności dokumentacji i materiału przez odpowiednich specjalistów. Nie wolno zamienić tej luki informacyjnej w polecenie wykonania procedury. Ścieżka dalszej oceny zależy od kontekstu klinicznego i decyzji zespołu.
+
+Podobnie w przypadku różnic między indeksem proliferacji i liczbą mitoz nie należy bez sprawdzenia zamieniać jednego parametru w drugi. Indeks jest odsetkiem określonej populacji, liczba mitoz jest odniesiona do powierzchni obrazu zgodnie z odpowiednim protokołem. Oba parametry mogą współtworzyć kategorię histologiczną, ale nie są tą samą jednostką. Nie przeliczamy procentu na „mitozy/mm²” domyślną proporcją.
+
+**5. 🧭 Schemat rzetelnego przekazu dokumentacji (bez niezależnej klasyfikacji).**
+
+```mermaid
+flowchart TD
+ A["Dwa opisy Ki-67"] --> B["Sprawdź ID zmiany, materiał i datę"]
+ B --> C["Oddziel licznik, mianownik i obszar"]
+ C --> D{"Czy obszary są porównywalne?"}
+ D -->|Nie lub brak danych| E["Opisz różnicę i ograniczenie"]
+ D -->|Tak| F["Porównaj liczby i niepewność"]
+ E --> G["Zachowaj zróżnicowanie, grade i stage osobno"]
+ F --> G
+ G --> H["Przekaż dokumentację, nie rozpoznawaj ani nie zalecaj terapii"]
+```
+
+Alternatywa tekstowa: sprawdź identyfikator zmiany, rodzaj materiału i datę. Oddziel licznik, mianownik i zakres obszaru. Jeżeli porównywalność obszarów nie jest potwierdzona, opisz różnicę i ograniczenie; w przeciwnym razie opisz liczby z uwzględnieniem niepewności. Zawsze zachowaj zróżnicowanie, grade i stage jako odrębne informacje. Przekaż dokumentację właściwemu zespołowi bez samodzielnego rozpoznania, zlecenia procedury lub zalecenia leczenia.
+
+Opis modelowy do konsultacji: „W dniu 0 dla EDU-01 odnotowano odrębne obszary X (obliczone 2%) i Y (16%, obszar określony w karcie jako najbardziej aktywny). Średnia obszarów jest jedynie ćwiczeniem arytmetycznym, nie oceną specjalistyczną. EDU-02 w dniu 60 zawiera wynik C 20% bez potwierdzenia porównywalnego zakresu oraz dodatkową kartę D o nieustalonej niezależności. EDU-03 ma raportowane 4% bez licznika i mianownika. Nie potwierdzono dynamiki biologicznej, stadium ani rodzaju nowotworu na podstawie modelowych liczb”. Taki dokument pomaga wychwycić luki bez zastępowania raportu patomorfologa.
+
+**6. Samodzielna praktyka.**
+
+Przeznacz 20 minut na odpowiedzi i 10 minut na omówienie z kluczem. Nie posługujemy się prawdziwymi raportami ani zdjęciami.
+
+1. W dwóch fikcyjnych kartach podano 12/600 oraz 30/1500. Oblicz oba wskaźniki i wyjaśnij, dlaczego identyczna wartość procentowa nie oznacza identycznego mianownika ani zakresu materiału.
+2. Obszar X: 5/100, obszar Y: 40/1000. Oblicz oba ilorazy, średnią arytmetyczną procentów oraz iloraz sum 45/1100. Wyjaśnij, dlaczego wyniki są różne i nie zastępują raportu o wybranym obszarze.
+3. Dwa raporty dla jednego materiału noszą ten sam numer próbki, datę i oznaczenie obszaru, ale jeden jest wersją skorygowaną. Czy wolno liczyć je jako dwie niezależne próbki? Jak oznaczyć je w dokumentacji?
+4. Fikcyjna karta zawiera wyłącznie „Ki-67 30%”. Czy możesz uznać ją za rozpoznanie NEC? Jakich dwóch innych rodzajów informacji potrzebuje specjalistyczna ocena?
+5. Raport A dotyczy zmiany pierwotnej z dnia 0, C innej lokalizacji z dnia 60. Czy różnica liczb dowodzi przyrostu Ki-67 w ciągu 60 dni w obrębie jednego guza? Wyjaśnij, co jest jednocześnie zmienione.
+6. Osoba proponuje „skoro Ki-67 jest niskie, nie ma przerzutów”. Popraw to zdanie i wskaż, który rodzaj danych jest potrzebny do określenia rozległości choroby.
+
+Klucz:
+1. Oba wyniki to 2%; różne mianowniki i brak informacji o obszarach nie pozwalają uznać ich za równoważne dowody dla całego guza.
+2. X = 5%, Y = 4%, średnia = 4,5%, iloraz sum ≈ 4,09%. Średnia nadaje obu procentom równe wagi, iloraz sum zależy od liczby ocenionych jednostek w każdym obszarze. Żaden wynik nie zastępuje specjalistycznego opisu.
+3. Nie. Zachować historię wersji, wskazać aktualny raport i nie mnożyć liczby niezależnych prób.
+4. Nie. Potrzeba m.in. morfologii/zróżnicowania i właściwego kontekstu patologicznego (w tym klasyfikacji lokalizacji i innych parametrów).
+5. Nie. Zmieniły się zarówno miejsce obserwacji, jak i czas, dodatkowo porównywalność obszarów nie została potwierdzona.
+6. „Ki-67 opisuje proliferację w ocenianym materiale, nie anatomiczny zasięg choroby”. Do oceny stage służy odrębna dokumentacja anatomiczna i specjalistyczna integracja danych.
+
+**Rubryka (12 pkt):** 2 pkt za każde prawidłowo uzasadnione zadanie. Pełne punkty wymagają rachunku z odpowiednim mianownikiem, rozpoznania zakresu obserwacji i wersji dokumentu, odróżnienia grade/morfologii/stage oraz zachowania kompetencji. Jeśli uczestnik obliczy poprawny procent, ale na tej podstawie przypisze rozpoznanie lub zaproponuje procedurę, odpowiedź wymaga poprawy. Nie ocenia się zdolności rozpoznawania mikroskopowego.
+
+**7. 📚 Zweryfikowane odnośniki i media (25.12.2026).**
+
+- USA, College of American Pathologists, angielski: [protokół PanNET v5.0.1.0](https://www.cap.org/wp-content/uploads/protocols/Panc.Endo_5.0.1.0.REL_CAPCP.pdf?download=true), część F Histologic Grade. Przykład zakresu formalnego raportowania; nie instrukcja wykonania preparatu. [Aktualny katalog protokołów CAP](https://www.cap.org/protocols-and-guidelines/cancer-protocols/current-cancer-protocols/) pozwala sprawdzać wersje. Odrębne wytyczne GEP-NET i Ki-67 widnieją w wykazie CAP jako [opracowywane](https://www.cap.org/protocols-and-guidelines/cap-guidelines/upcoming-cap-guidelines/); projektu konsultacyjnego nie traktujemy jako ostatecznej normy.
+- Polska, Polska Sieć Guzów Neuroendokrynnych, 2022, polskie zalecenia z angielskim tytułem/abstraktem: [aktualizacja zaleceń GEP-NEN](https://pubmed.ncbi.nlm.nih.gov/36059171/). Warto odnieść terminologię do nowszych dokumentów i nie przypisywać tej publikacji uprawnień kursanta.
+- Wielka Brytania 2017, Chiny 2020 i Japonia 2021, angielski: trzy badania pierwotne podane w części o heterogenności. Są ilustracją możliwych rozbieżności w materiale, a nie uniwersalnym przelicznikiem ryzyka; zweryfikowano dostępne abstrakty.
+- USA, Neuroendocrine Tumor Research Foundation, angielski: [NET Grade & Stage](https://netrf.org/for-patients/net-grade-stage/) to materiał dla osób uczących się terminologii (data publikacji nieustalona); [NETWise Episode 2 – Imaging, Testing, and Building a Care Team](https://www.youtube.com/watch?v=a09VdkfJ8aM), 2020, ma formę podcastu wideo. [Instytucjonalny opis odcinka](https://netrf.org/podcast/episode-2-imaging-testing-and-building-a-care-team/) potwierdza zakres obejmujący Ki-67 i rolę patomorfologii. Zadanie po odsłuchaniu lub lekturze opisu: wskaż trzy odrębne rodzaje informacji diagnostycznej, nie interpretuj prywatnych danych.
+- Europa, ENETS, angielski: [materiał edukacyjny webinaru ENETS–NANETS z 2025 r.](https://www.enets.org/webinar/webinar42.html?file=files%2Fenets%2Fcustomer%2FWebinars%2FMASTER+PDFs%2FMASTER_28AUG25.pdf&fileKey=acee78a475618c97d4b7fdc45be67e85#page=22) rozróżnia NET G3 i NEC w kontekście zespołowym. Materiał specjalistyczny uzupełniający teorię, nie ćwiczymy na jego przypadkach i nie kopiujemy obrazów ani zaleceń terapeutycznych.
+
+Sprawdzono publicznie dostępne opisy i dokumenty, nie odtwarzanie nagrań ani prawa do dalszej dystrybucji. Materiały społecznościowe mają jedynie charakter uzupełnienia dydaktycznego. Nie dodano niepotwierdzonych filmów w innych językach. Przy braku dostępu słuchacz pracuje na tabeli i źródłach instytucjonalnych.
+
+**Wniosek:** indeks Ki-67 jest wartościową informacją o określonej populacji komórek, ale jego interpretację ograniczają zakres materiału, niejednorodność guza oraz różnice metod i lokalizacji. Najcenniejsza kompetencja na tym etapie kształcenia to umiejętność wiernego przekazania liczby razem z jej kontekstem i granicami, bez uproszczenia klasyfikacji.
+
 ### 9.4. Badania molekularne
 
 Badania molekularne nie są obowiązkowe w każdym NEN. Mogą być pomocne w:
