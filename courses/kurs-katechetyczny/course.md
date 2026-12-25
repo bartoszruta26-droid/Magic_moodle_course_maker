@@ -5678,7 +5678,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 100.4. Odpowiedzialne rodzicielstwo
 - Plik: `100_04_odpowiedzialne_rodzicielstwo.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](100_04_odpowiedzialne_rodzicielstwo.md)
 
 #### 100.5. Gospodarowanie dobrami
 - Plik: `100_05_gospodarowanie_dobrami.md`
