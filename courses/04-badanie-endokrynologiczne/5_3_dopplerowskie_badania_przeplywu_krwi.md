@@ -395,6 +395,131 @@ Wskaźnik kostka–ramię (ABI) jest ilorazem ciśnienia skurczowego na poziomie
 
 W zaleceniach IWGDF u osób z cukrzycą i owrzodzeniem lub zgorzelą rekomenduje się łączenie fal Dopplera tętnic stopy z ABI i TBI. Żaden pojedynczy test nie wyklucza całkowicie choroby tętnic obwodowych. Wartości ABI około 0,9–1,3, TBI co najmniej 0,70 i fale dwu- lub trójfazowe zmniejszają prawdopodobieństwo PAD, lecz nie eliminują go w każdym przypadku.
 
+#### 10.3.1. 🧮 Warsztat: ABI zależy od sposobu wyboru licznika, a nie tylko od ciśnienia
+
+**Cel:** po zakończeniu zajęć uczestnik umie odtworzyć ABI z danych źródłowych dla każdej kończyny według dwóch jawnie wskazanych konwencji, wyjaśnić przyczynę rozbieżności oraz odróżnić zmianę protokołu od zmiany stanu biologicznego. Zajęcia trwają około 60 minut: 15 minut teorii, 20 minut analizy przykładu, 15 minut samodzielnych obliczeń i 10 minut omówienia.
+
+> Pracujemy wyłącznie na wymyślonych kartach pomiarów oraz kalkulatorze. Nie zakładamy nikomu mankietów, nie używamy głowicy ultradźwiękowej, nie dobieramy leczenia ani nie oceniamy rzeczywistych kończyn. Liczby służą wyłącznie pokazaniu działania wzoru; nie stanowią norm dla samodzielnego badania. Decyzje o diagnostyce, technice i dalszym postępowaniu podejmuje właściwy zespół kliniczny.
+
+**Dlaczego dwa opisy mogą różnić się mimo tych samych liczb?**
+
+Wspólnym elementem definicji ABI jest stosunek ciśnienia skurczowego tętnicy w okolicy kostki do ciśnienia skurczowego tętnicy ramiennej. Jest to iloraz bez jednostki, ponieważ zarówno licznik, jak i mianownik mają tę samą jednostkę, zazwyczaj mmHg. Wskaźnik nie jest ciśnieniem, a wartość 0,8 nie jest stwierdzeniem, że do stopy dociera 80 procent krwi. Ciśnienie i przepływ są powiązane fizjologicznie, ale nie są tą samą wielkością. Przepływ objętościowy nie wynika jednoznacznie z dwóch odczytów ciśnienia. Również odżywienie tkanek zależy od więcej niż jednego składnika układu krążenia.
+
+Na karcie możemy mieć dwa odczyty dla tej samej stopy, ponieważ opis dotyczy ciśnienia w dwóch różnych tętnicach: grzbietowej stopy (DP) oraz piszczelowej tylnej (PT). Nie są to dwa pomiary jednej i tej samej wielkości. Naczynia mają różne przebiegi anatomiczne i warunki hemodynamiczne. Nierówność wartości nie jest wobec tego automatycznie błędem dokumentacji. Jednocześnie nie uprawnia do rozpoznania przyczyny różnicy. W cukrzycy znaczenie ma możliwość niejednorodnego zajęcia tętnic podudzia, a także nieściśliwości naczyń utrudniającej interpretację odczytów.
+
+W wytycznych ACC/AHA z 2024 r. dotyczącym choroby tętnic obwodowych ABI każdej strony w spoczynku wykorzystuje większą z dwóch wartości kostkowych oraz większą z dwóch wartości ramiennych [1]. Międzynarodowe wytyczne IWGDF, ESVS i SVS z 2023 r. dla osób z cukrzycą, w kontekście rozpoznawania PAD, omawiają wybór mniejszej z dwóch wartości kostkowych [2, 3]. Nie jest to dowolne szukanie wygodniejszego wyniku. Autorzy przyjmują różne sposoby zachowania informacji o rozbieżności między tętnicami. Dokument IWGDF przedstawia powód, dla którego mniejszy odczyt może być szczególnie informacyjny przy chorobie poniżej kolana obejmującej tylko część naczyń. W tej lekcji oznaczymy konwencje dydaktycznie jako MAX i MIN. Są to etykiety warsztatowe, a nie obowiązujące nazwy kodów klinicznych.
+
+Oba ilorazy mają wspólny mianownik. Dla wzorcowej kompletnej karty nie zastępujemy go średnią między ramionami, nie używamy ciśnienia z ramienia po stronie analizowanej kończyny tylko dlatego, że leży po tej samej stronie. Dodatkowe szczególne sytuacje kliniczne i techniczne wymagają ustalonego protokołu i nie będą w tym ćwiczeniu rozstrzygane. Nie wolno wybierać między konwencjami na podstawie tego, która liczba wydaje się bardziej korzystna dla opisywanej osoby. Najpierw ustala się pytanie, źródło standardu i kompletność danych, dopiero potem wykonuje rachunek.
+
+| Element | Konwencja MAX | Konwencja MIN |
+|---|---|---|
+| Licznik dla strony lewej | Większe z lewych DP i PT | Mniejsze z lewych DP i PT |
+| Licznik dla strony prawej | Większe z prawych DP i PT | Mniejsze z prawych DP i PT |
+| Mianownik obu stron | Większe ciśnienie ramienne | Większe ciśnienie ramienne |
+| Źródło przykładu | ACC/AHA 2024 [1] | IWGDF 2023 [2][3] |
+| Znaczenie wyniku | Metoda zadeklarowana w określonym kontekście | Metoda zadeklarowana w określonym kontekście |
+| Czego nie dowodzi | Ilości krwi w całej kończynie | Przyczyny różnicy ciśnień |
+
+Warto zauważyć zależność matematyczną: przy dodatnim wspólnym mianowniku MAX nie może dawać mniejszego ilorazu niż MIN dla tej samej strony i tej samej pary ważnych odczytów. Różnica tych dwóch ilorazów jest równa różnicy ciśnień kostkowych podzielonej przez mianownik. Jeśli wartości kostkowe są identyczne, obie metody dają identyczną liczbę. Jeżeli różnią się znacznie, wybór konwencji nabiera znaczenia. To jest twierdzenie o arytmetyce tych dwóch formuł, nie o stanie zdrowia. Nawet przy równych wskaźnikach w dokumentacji trzeba znać metodę. Przypadkowa zgodność wyniku przy jednej karcie nie pozwala założyć zgodności protokołów w kolejnych badaniach.
+
+**📋 Przykład rozwiązany krok po kroku: karta P-01, dwa raporty**
+
+Prowadzący przygotował model sześciu odczytów w jednej fikcyjnej karcie. Wszystkie wartości uznano w modelu za dostępne i wiarygodne. Dodatkowe informacje o kształcie fal i pomiarze palucha nie zostały przekazane. Nie zakładamy, że wykonano prawdziwe badania.
+
+| Miejsce | Ciśnienie modelowe w mmHg |
+|---|---:|
+| Ramię lewe | 120 |
+| Ramię prawe | 125 |
+| DP lewa | 100 |
+| PT lewa | 120 |
+| DP prawa | 110 |
+| PT prawa | 110 |
+
+Najpierw wybieramy wspólny mianownik. Spośród 120 i 125 większa liczba wynosi 125. Nie wykorzystujemy średniej 122,5. Następnie dla lewej strony MAX wybiera 120, a MIN wybiera 100. Wyniki to odpowiednio 120/125 = 0,96 oraz 100/125 = 0,80. Dla prawej strony oba odczyty mają wartość 110. Oba ilorazy wynoszą 110/125 = 0,88. Różnica na lewej stronie wynosi 0,16 jednostki bezwymiarowej. Nie jest to spadek o 16 punktów procentowych przepływu. Licznik zmienił się z 120 na 100 wyłącznie przez przełączenie sposobu jego wyboru.
+
+Pierwszy system przygotował raport A: lewy ABI 0,96, prawy 0,88, metoda MAX. Drugi system przygotował raport B: lewy ABI 0,80, prawy 0,88, metoda MIN. Raporty mogą być poprawne rachunkowo w swoich konwencjach, chociaż lewa liczba nie jest taka sama. Data, identyfikator karty i zapis surowych wartości są wspólne. Nie istnieje w tym przypadku drugi zestaw pomiarów. Stwierdzenie „lewy ABI pogorszył się” byłoby nieuprawnione, bo opis porównuje dwa opracowania jednego zestawu danych, nie dwa zdarzenia. Wartość prawa nie zmieniła się tylko dlatego, że oba liczniki były równe. Nie oznacza to, że dwa raporty korzystały z tego samego protokołu.
+
+Uczestnik powinien potrafić przygotować krótką notatkę przekazową: „P-01: wspólny mianownik 125 mmHg. Dla lewej strony wynik MAX 0,96 oraz MIN 0,80; dla prawej strony oba 0,88. Różnica po lewej wynika z wyboru jednej z dwóch tętnic w tej samej karcie. Brak danych o falach i TBI. Nie jest to porównanie czasowe ani ocena przepływu objętościowego.” Taki zapis umożliwia odbiorcy odtworzenie rachunku i nie przekracza zakresu danych. Nie dodaje też nieistniejącej klasyfikacji ryzyka.
+
+**🔍 Trzy sytuacje, w których nie wystarczy porównać dwóch ABI**
+
+1. Zmiana protokołu: dwa raporty z różnych okresów mogą mieć różne reguły wyboru licznika. Jeżeli są dostępne ważne wartości składowe, porównanie arytmetyczne według jednej umówionej konwencji jest możliwe, ale dokumentacja powinna zachować oba oryginalne wyniki. Przeliczenia retrospektywnego nie przedstawia się jako ponownego pomiaru.
+2. Zmiana mianownika: nawet przy niezmienionym odczycie kostkowym iloraz może się zmienić, kiedy zmieni się ciśnienie ramienne. Zapis dwóch składowych pozwala wychwycić ten fakt. Nie wyjaśnia jednak, dlaczego zmieniło się ciśnienie ramienne ani czy rzeczywista perfuzja pozostała niezmienna.
+3. Brak ważnego odczytu: pole puste, „nieoznaczalne” i „nie wykonano” to różne stany dokumentacyjne. Nie zastępujemy żadnego z nich liczbą zero. Odczytu nieściśliwej tętnicy nie traktujemy jak zwykłego pomiaru wiarygodnego ciśnienia. W karcie warsztatowej wstrzymujemy wyliczenie kompletnej formuły, jeśli brakuje wymaganej informacji; ewentualny rzeczywisty protokół zastępczy należy do przeszkolonego zespołu.
+
+W szczególności u osób z cukrzycą i chorobą nerek interpretacja ABI może być ograniczona przez sztywność i zwapnienie naczyń. W wytycznych ACC/AHA wyniki wysokie stanowią osobną kategorię, a nie najlepszy możliwy stan kończyny [1]. Wytyczne IWGDF podkreślają ograniczenia pojedynczego testu oraz znaczenie łączenia go z innymi danymi fizjologicznymi [2]. Nie utożsamiajmy odmiennych progów podanych przez różne towarzystwa: odnoszą się do określonych definicji, populacji i zadań klinicznych. Zespół musi znać podstawę interpretacji, nie zaś samą liczbę.
+
+TBI wykorzystuje odczyt ciśnienia na paluchu, a nie ciśnienie na kostce. Nie obliczymy go z samego ABI, nawet jeżeli znamy ciśnienie ramienne. Jest to dodatkowa obserwacja z innego miejsca. Zapis fali Dopplerowskiej opisuje aspekt czasowy przepływu; jego klasyfikacja wymaga odpowiedniej jakości i miejsca zapisu. Brak opisu fali w raporcie nie jest dowodem jej nieobecności. Również zapis „nieściśliwa” dotyczy ograniczenia techniczno-fizjologicznego określonej metody, nie jest synonimem niedrożności. W warsztacie każdą z tych informacji zapisujemy osobno, zamiast sprowadzać różne obserwacje do wspólnej liczby.
+
+**🗺️ Diagram ścieżki kontroli danych (nie ścieżka rozpoznawania choroby)**
+
+```mermaid
+flowchart TD
+ A["Karta: strona, data, ciśnienia i status jakości"] --> B{"Pełne dane według wybranej metody?"}
+ B -->|Nie| C["Zapisz ograniczenie; nie wstawiaj zera"]
+ B -->|Tak| D["Wybierz jawnie regułę MAX lub MIN dla kostki"]
+ D --> E["Wybierz najwyższe udokumentowane ciśnienie ramienne"]
+ E --> F["Oblicz osobno ABI każdej strony"]
+ F --> G["Zestaw z metodą, surowymi danymi i pozostałymi informacjami"]
+ G --> H["Przekaż porównanie i jego granice; nie stawiaj rozpoznania"]
+```
+
+Alternatywa tekstowa: najpierw sprawdź stronę, datę, wymagane pola i status jakości kart. Jeśli brakuje wymaganych danych, udokumentuj ograniczenie, nie podstawiając zera. Przy kompletnych danych wybierz jawnie MAX lub MIN, następnie wspólny większy odczyt ramienny. Oblicz wyniki osobno dla stron. Zestaw je z metodą, surowymi wartościami i dodatkowymi informacjami. Przekaż wynik obliczeń wraz z granicami porównania.
+
+**✍️ Samodzielna praktyka: trzy karty i notatka porównawcza**
+
+Wszystkie liczby poniżej są stworzone na potrzeby zajęć. Czas na pracę 15 minut; użyj kartki lub arkusza, bez rzeczywistych badań. Zachowaj dokładną postać ułamka przed zaokrągleniem do dwóch miejsc dziesiętnych.
+
+| Karta | Ramię L/P | DP L | PT L | DP P | PT P | Uwagi |
+|---|---|---:|---:|---:|---:|---:|---|
+| K-1 | 118/120 | 84 | 108 | 96 | 102 | Kompletna karta modelowa |
+| K-2 | 130/135 | 84 | 108 | 96 | 102 | Inna data; te same odczyty kostkowe |
+| K-3 | 120/124 | 105 | brak ważnego odczytu | 112 | 112 | Brak opisu fal i pomiaru na paluchu |
+
+A. Oblicz cztery ilorazy K-1: MAX i MIN dla obu stron. Zapisz wspólny mianownik i uzasadnij wybór każdego licznika.
+
+B. Oblicz cztery ilorazy K-2. Porównaj z K-1 bez przypisywania przyczyn klinicznych. Czy większa różnica w opublikowanych wskaźnikach może wystąpić, jeśli dodatkowo zmieniono konwencję z MAX na MIN? Wyjaśnij na przykładzie strony lewej.
+
+C. W K-3 wskaż, które obliczenia są możliwe w pełnym modelu, a których nie należy wykonywać bez dodatkowej informacji. Czy można obliczyć TBI z dostępnych pól? Uzasadnij odpowiedź. Użyj zwrotu „brak danych do kompletnego obliczenia”, nie stwierdzenia „brak przepływu”.
+
+D. Oceniający przekazuje tylko dwie liczby: 0,90 i 0,70. Wymień sześć informacji, które chciałbyś znać przed porównaniem tych raportów. Napisz dwa zdania o granicach interpretacji, które nie stanowią rozpoznania ani zalecenia terapeutycznego.
+
+**✅ Klucz i uzasadnienie**
+
+A. Dla K-1 mianownik to 120 mmHg. Lewa strona MAX: 108/120 = 0,90; MIN: 84/120 = 0,70. Prawa MAX: 102/120 = 0,85; MIN: 96/120 = 0,80. Wybór licznika odnosi się do dwóch tętnic tej samej strony. Nie wolno tworzyć jednego globalnego licznika jako największego ciśnienia z obu stóp.
+
+B. Dla K-2 mianownik wynosi 135 mmHg. Lewa MAX: 108/135 = 0,80; MIN: 84/135 ≈ 0,62. Prawa MAX: 102/135 ≈ 0,76; MIN: 96/135 ≈ 0,71. Przy ustalonych licznikach większy mianownik obniża wszystkie ilorazy. Przejście od K-1 MAX 0,90 do K-2 MIN około 0,62 łączy dwa efekty: zmianę mierzonej składowej ramiennej i zmianę konwencji licznika. Rozdzielając efekty, możemy porównać najpierw MAX 0,90 z MAX 0,80, a następnie MAX 0,80 z MIN około 0,62 na tej samej karcie K-2. Nie przypisujemy tych różnic konkretnemu procesowi chorobowemu ani poprawie lub pogorszeniu stanu tkanek.
+
+C. Mianownik wynosi 124 mmHg. Prawa strona w obu konwencjach daje 112/124 ≈ 0,90. W lewej stronie nie wiemy, jaki byłby ważny odczyt PT. W niniejszym kompletnym modelu zatem nie wyznaczamy ani MAX, ani MIN. Liczba 105 nie musi być największą ani najmniejszą z wymaganej pary. Nie obliczymy również TBI, bo nie mamy odczytu ciśnienia na paluchu. Nie wolno wypełniać tego pola wartością kostkową. Stan dokumentacji lewej strony wymaga wyjaśnienia, a także odrębnego zapisu niedostępnych fal i TBI.
+
+D. Przykładowe sześć informacji: identyfikator i data każdego badania, strona, wartości obu ciśnień ramiennych, oba odczyty kostkowe, metoda wyboru licznika oraz status ważności odczytów i warunków porównania. Można dodatkowo wskazać protokół populacyjny, zapis fal, TBI i cel badania. Przykładowa odpowiedź: „Same dwie liczby nie pozwalają stwierdzić, czy porównujemy tę samą kończynę, sposób obliczenia i warunki. Do przekazania różnicy potrzebne są wartości składowe i potwierdzona porównywalność; nie jest to wystarczająca podstawa rozpoznania ani oceny ukrwienia tkanek.”
+
+**Kryteria oceny (12 punktów)**
+
+| Obszar | Maksimum |
+|---|---:|
+| Właściwy wspólny mianownik K-1 i K-2 | 2 |
+| Cztery poprawne wartości K-1 z etykietami | 2 |
+| Cztery poprawne wartości K-2 z etykietami | 2 |
+| Rozdzielenie różnicy mianownika od zmiany konwencji | 2 |
+| Poprawna obsługa braku danych K-3 i TBI | 2 |
+| Bezpieczna, odtwarzalna notatka, bez wnioskowania ponad dane | 2 |
+
+W każdym obszarze dwa punkty oznaczają kompletne rozwiązanie z uzasadnieniem, jeden punkt częściowo poprawne rozwiązanie, zero brak lub błędną zasadę. Sugerowane zaliczenie dydaktyczne: 9/12, po omówieniu błędów dotyczących zastępowania braków zerem lub nieuprawnionego wnioskowania klinicznego. Ocena nie jest potwierdzeniem kompetencji do wykonywania badania.
+
+**Słownik i podsumowanie**
+
+ABI — iloraz kostka–ramię; TBI — iloraz paluch–ramię; DP i PT — odpowiednio tętnica grzbietowa stopy i piszczelowa tylna; PAD — choroba tętnic obwodowych. Nieściśliwość — właściwość utrudniająca uzyskanie wiarygodnego odczytu w danej metodzie. Porównywalność — zgodność definicji, strony i istotnych warunków, umożliwiająca sensowne zestawienie obserwacji. Mianownik — dolna część ilorazu, której zmiana może wpłynąć na wynik niezależnie od licznika. Zapamiętaj: zachowanie danych źródłowych jest ważniejsze niż dopasowanie samych wskaźników; wynik bez metody jest niepełny, a brak danych nie jest zerem.
+
+**📚 Źródła i materiały międzynarodowe (sprawdzenie adresów 25.12.2026)**
+
+1. ACC/AHA i współpracujące towarzystwa (USA), [2024 Guideline for Management of Lower Extremity Peripheral Artery Disease, §3.1](https://pmc.ncbi.nlm.nih.gov/articles/pmid/38743805/) (2024, angielski, wytyczne dostępne w PMC). Podstawa konwencji MAX oraz ograniczeń interpretacji; przeczytaj część o badaniach fizjologicznych, bez wykonywania procedur.
+2. IWGDF, ESVS, SVS (międzynarodowe, Europa/Ameryka Północna/Australia), [Intersocietal PAD guideline](https://iwgdfguidelines.org/pad-guideline-2023/) oraz [tekst, część uzasadnienia diagnostycznego](https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-2023-05-PAD-Guideline.pdf#page=17) (2023, angielski, wytyczne). Podstawa konwencji MIN i ograniczeń pojedynczego testu. Według strony organizacji następna aktualizacja zapowiadana była na 2027 r.; przed zastosowaniem klinicznym należy sprawdzić aktualną wersję.
+3. IWGDF, [Practical Guidelines, dodatek o obliczaniu ABI dla osób z cukrzycą](https://iwgdfguidelines.org/wp-content/uploads/2023/07/IWGDF-Guidelines-2023.pdf#page=30) (2023, angielski, materiał towarzystwa). W tym warsztacie korzystamy wyłącznie z opisu wyboru licznika, nie instrukcji pomiarowej.
+4. Česká diabetologická společnost ČLS JEP (Czechy), [Doporučený postup pro prevenci, diagnostiku a terapii onemocnění nohou souvisejících s diabetem](https://www.diab.cz/wp-content/uploads/2025/04/doporuceny-postup-sdn-rev-020325.pdf#page=7) (wersja udostępniona w 2025, czeski, standard zawodowy). Fragment dotyczący oceny angiopatii pozwala osadzić ABI i TBI w regionalnym kontekście, nie dowodzi identyczności protokołu z ACC/AHA.
+5. Polskie Towarzystwo Diabetologiczne, [Zalecenia PTD — stanowisko 2026](https://ptdiab.pl/zalecenia-ptd) (2026, polski i angielski, wykaz aktualnych dokumentów). Punkt wejścia do polskich zaleceń i terminologii; nie służy tutaj jako źródło konkretnej reguły wyboru licznika.
+6. 📺 Prof. Robert Fitridge, [IWGDF/SVS/ESVS PAD Guidelines](https://www.youtube.com/watch?v=4zWslV8I8mE) (18.12.2023, angielski, wykład na YouTube opublikowany przez jaapvannetten). Autor prezentacji współpracuje w grupie IWGDF. Metadane potwierdzają temat prezentacji. Materiał do dyskusji o odmiennym kontekście wytycznych: uczestnik może wskazać, jakie pytanie musi rozstrzygać standard, a następnie sprawdzić je w dokumencie [2]. Nie potwierdzono odtworzenia całego filmu ani praw do ponownego wykorzystania; podajemy jedynie link. Żadne materiały społecznościowe nie zastępują dokumentów towarzystw. Nie dodano rosyjskojęzycznych, chińskich ani innych niezweryfikowanych zasobów tylko po to, aby zwiększyć liczbę linków.
+
 ### 10.4. Kiedy pilnie skierować pacjenta?
 
 Pilnej oceny naczyniowej wymagają m.in.:
