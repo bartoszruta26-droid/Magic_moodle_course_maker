@@ -1,0 +1,71 @@
+::ENDO_02_04_01_stopien::Kto należy do pierwszego stopnia pokrewieństwa biologicznego wobec P w modelu? {
+=R1, R2 i R3#Pełne rodzeństwo i rodzice biologiczni należą do pierwszego stopnia.
+~R1, R2 i R7#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~R4, R5 i R8#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_02_opieka::Jak traktować opiekuna niebiologicznego R6 w mianowniku krewnych biologicznych? {
+=Nie uwzględniać, lecz zachować istotny kontekst opieki#Relacje biologiczne i społeczne są odrębne.
+~Uwzględnić jak rodzica biologicznego#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~Uznać więź opieki za nieistotną#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_03_relacje::Trzy relacje E1 do E3 opisują R4. Ile osób opisują? {
+=Jedną#Liczba zapisów nie jest liczbą osób.
+~Trzy#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~Dwie#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_04_zrodlo::E1 do E3 ostatecznie pochodzą od R4. Ile pierwotnych źródeł osobowych udokumentowano? {
+=Jedno#Powtórzenie nie tworzy niezależnego źródła.
+~Trzy#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~Żadne#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_05_niepewnosc::Co wiemy o Q u R4 z opowieści o problemie hormonalnym? {
+=Status Q nieustalony#Ogólna opowieść nie rozstrzyga określonej cechy.
+~Q potwierdzona#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~Nie występuje Q#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_06_potwierdzone::Dwoje z siedmiorga krewnych ma dokument potwierdzający Q. Jaki udział kart to opisuje? {
+=Około 28,6 procent#Dzielimy dwa przez siedem. Nie obliczamy prognozy dla P.
+~Dokładnie 50 procent#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~Około 57,1 procent#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_07_status::Czworo z siedmiorga krewnych ma nieustalony status Q. Jaki to odsetek kart? {
+=Około 57,1 procent#Cztery przez siedem to około 57,1 procent.
+~Około 28,6 procent#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~100 procent#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_08_wiek::Obie osoby z potwierdzonym Q mają wiek rozpoznania w dokumencie. Jaki odsetek w tej grupie? {
+=100 procent#Mianownikiem są dwie osoby z potwierdzonym Q, nie cała rodzina.
+~28,6 procent#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~57,1 procent#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_09_czas::R1 ma 58 lat, rozpoznanie w wieku 46 lat, objawy około 43 lat. Jaki odstęp od objawów do rozpoznania? {
+=Około 3 lata#Odejmujemy 43 od 46. Nie wiemy, czy objawy wynikały z Q.
+~12 lat#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~15 lat#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_10_odmowa::P nie chce rozwijać wątku R5. Jak postąpić? {
+=Uszanować odmowę i zachować informację jako nieustaloną#Odmowa nie rozstrzyga statusu zdrowia.
+~Oznaczyć brak Q#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~Wymagać dokumentu od R5#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_11_interpretacja::Dwa potwierdzone Q są po stronie matki, a dane ojca są niepełne. Czy dowodzi to dziedziczenia po stronie matki? {
+=Nie, brak podstaw do tego wniosku#Skupienie zapisów nie rozstrzyga mechanizmu dziedziczenia.
+~Tak, ponieważ są dwa przypadki#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~Tak, jeśli dodamy trzy relacje R4#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
+
+::ENDO_02_04_12_prywatnosc::Jakie materiały wolno wykorzystać w tym zadaniu? {
+=Wyłącznie dostarczone fikcyjne karty i jawne źródła edukacyjne#Nie pozyskujemy rzeczywistych danych.
+~Dokumentację rzeczywistego krewnego#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+~Dane z kont medycznych innych osób#Sprawdź relacje, pochodzenie informacji i klucz zadania.
+}
