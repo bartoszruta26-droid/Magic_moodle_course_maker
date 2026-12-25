@@ -1,0 +1,71 @@
+::ENDO_06_08_01_suma::Jak obliczamy T z trzech rozłącznych i kompletnych kategorii modelu? {
+=Dodajemy F, A i S#Wszystkie są składnikami tej samej puli
+~Dodajemy F i B#B oznacza białko
+~Bierzemy tylko największy składnik#To nie jest suma
+}
+
+::ENDO_06_08_02_udzial::F wynosi 6 Z, T 60 Z. Jaki udział? {
+=10 procent#6 podzielone przez 60 razy 100
+~6 procent#To liczba żetonów, nie procent
+~60 procent#To wielkość mianownika
+}
+
+::ENDO_06_08_03_mianownik::A i B mają F równe 6, T odpowiednio 60 i 120. Co się zmienia? {
+=Udział maleje, ilość F nie#Zmienia się mianownik
+~Ilość F maleje#Licznik pozostaje ten sam
+~Oba udziały są równe#Mianowniki różne
+}
+
+::ENDO_06_08_04_rowna_suma::A i C mają T równe 60, F odpowiednio 6 i 12. Co wynika? {
+=F i udział rosną dwukrotnie#Mianownik jest taki sam
+~T wzrasta dwukrotnie#Sumy są równe
+~F jest jednakowe#Liczby źródłowe różnią się
+}
+
+::ENDO_06_08_05_bilans::D ma T 100, F 5, A 35. Ile wynosi S? {
+=60 Z, obliczone#Odejmujemy znane części
+~60 Z, zmierzone niezależnie#To wynik odejmowania nie niezależny pomiar
+~40 Z#To suma F i A
+}
+
+::ENDO_06_08_06_bialko::Czy ilość białka B jest równa kategorii S? {
+=Nie#Białko nie jest ilością hormonu z nim związanego
+~Tak#To różne wielkości
+~Zawsze połowę S#Nie ma takiej relacji w modelu
+}
+
+::ENDO_06_08_07_brak::Karta E ma nieznane S i T. Co zapisać jako T? {
+=Nieustalone#Nie znamy pełnej sumy
+~40 Z#To tylko znane części
+~60 Z#Nie można doliczać B do hormonu
+}
+
+::ENDO_06_08_08_zero::F i T są zerowe w pustej karcie. Jaki udział F? {
+=Nieokreślony#Dzielenie przez zero nie jest możliwe
+~Zero procent#Brak dodatniego mianownika
+~Sto procent#Brak dodatniego mianownika
+}
+
+::ENDO_06_08_09_obliczenie::F_opis w raporcie P pochodzi z modelu wejść T B i albumina. Co to jest? {
+=Wynik obliczony#Dziedziczy informację wejściową
+~Niezależny pomiar F#Nie taki jest status
+~Osobna obserwacja kliniczna#Model nie ocenia objawów
+}
+
+::ENDO_06_08_10_kopia::Raport Q kopiuje F_opis z P. Ile nowych niezależnych oznaczeń F przybyło? {
+=Zero#Kopia nie jest nowym oznaczeniem
+~Jedno#Nowy dokument nie oznacza nowego pomiaru
+~Dwa#Liczba reprezentacji nie jest liczbą pomiarów
+}
+
+::ENDO_06_08_11_metoda::Raport R ma tę samą liczbę, lecz brak metody i okna. Co wiadomo? {
+=Porównywalności nie ustalono#Równość liczb nie wystarcza
+~Potwierdzono niezależny wiarygodny pomiar#Brak metadanych
+~Udowodniono fałszywy wynik#Nie ma podstaw
+}
+
+::ENDO_06_08_12_granica::Czego nie dowodzi model żetonów? {
+=Rozpoznania choroby ani potrzeby terapii#Uczymy się arytmetyki i dokumentacji
+~Sumy kompletnych kategorii#Można ją obliczyć
+~Udziału przy dodatniej pełnej sumie#To rachunek modelowy
+}
