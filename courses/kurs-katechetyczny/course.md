@@ -506,8 +506,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (ochrona dziecka i granice odpowiedzialności)
 
 #### 8.12. Wspólne i indywidualne prawa małżonków
-- Plik: `08_12_wspolne_i_indywidualne_prawa_malzonkow.md`
-- Status: do opracowania
+- Plik: [08_12_wspolne_i_indywidualne_prawa_malzonkow.md](08_12_wspolne_i_indywidualne_prawa_malzonkow.md)
+- Status: opracowanie praktyczne do recenzji (wzajemność, autonomia i wspólne decyzje)
 
 #### 8.13. Granice władzy rodzicielskiej i obowiązek ochrony dobra dziecka
 - Plik: `08_13_granice_wladzy_rodzicielskiej_i_obowiazek_ochrony_dobra_dziecka.md`
