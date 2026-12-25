@@ -4013,7 +4013,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 70.4. Rozeznawanie
 - Plik: `70_04_rozeznawanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (549 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](70_04_rozeznawanie.md)
 
 #### 70.5. Przyjęcie powołania
 - Plik: `70_05_przyjecie_powolania.md`
