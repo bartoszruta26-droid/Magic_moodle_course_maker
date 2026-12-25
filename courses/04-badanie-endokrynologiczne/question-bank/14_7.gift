@@ -1,0 +1,71 @@
+::ENDO_14_07_01::Co oznacza U w modelu? {
+=Informacja nieznana#Nie jest potwierdzeniem ani odmową.
+~Zgoda#Brakuje jej potwierdzenia.
+~Odmowa#Odmowę oznacza N.
+}
+
+::ENDO_14_07_02::Co oznacza W? {
+=Warunek jeszcze niepotwierdzony#Nie jest bezwarunkowym T.
+~Zawsze gotowość#Potrzeba potwierdzenia warunku.
+~Brak istnienia zadania#W opisuje status warunkowy.
+}
+
+::ENDO_14_07_03::Kiedy opcja należy do wspólnego zbioru R S P? {
+=Gdy wszystkie trzy role potwierdziły tę samą opcję#Taką regułę przyjęto w grze.
+~Gdy dwie role potwierdziły różne opcje#Nie jest to wspólne uzgodnienie.
+~Gdy jedna rola wysłała informację#Wysłanie nie jest kompletem potwierdzeń.
+}
+
+::ENDO_14_07_04::R potwierdza A B, S potwierdza B C, P potwierdza B D. Co jest wspólne? {
+=B#B należy do trzech zbiorów.
+~A#Tylko R potwierdza A.
+~C#C nie występuje w R i P.
+}
+
+::ENDO_14_07_05::Każda para ról ma inną wspólną opcję. Co wiemy o całym zespole? {
+=Trzeba osobno sprawdzić część wspólną wszystkich ról#Zgodność parami może nie wystarczyć.
+~Zawsze jest jednomyślność#Istnieje kontrprzykład.
+~Zawsze każda opcja jest potwierdzona#Nie wynika to z danych.
+}
+
+::ENDO_14_07_06::W dziewięciu komórkach sześć to T, lecz każdy wiersz ma N. Ile opcji jest kompletnych? {
+=Zero#Każdy wariant ma niezgodność jednej roli.
+~Sześć#To liczba komórek T.
+~Dwie#Nie wolno dzielić liczby T bez sprawdzenia wierszy.
+}
+
+::ENDO_14_07_07::Co oznacza komplet T w jednym wierszu? {
+=Wspólną akceptację tej opcji w granicach modelu#Nie dowodzi wykonania czynności.
+~Wykonanie zabiegu#Nie opisano żadnego zabiegu.
+~Uprawnienie kliniczne#Kurs nie nadaje uprawnień.
+}
+
+::ENDO_14_07_08::R i S potwierdzają A-v2, P tylko A-v1. Jak oznaczyć P dla v2? {
+=U#Brak potwierdzenia aktualnej wersji.
+~T#Dawna zgoda jest na inny zakres.
+~N#Nie podano wyraźnej odmowy.
+}
+
+::ENDO_14_07_09::Osoba wycofuje wybór wcześniej potwierdzonego wariantu. Co zrobić z zapisem? {
+=Zachować historię i aktualną zmianę#Nie traktujemy dawnego wyboru jako nadal ważnego.
+~Usunąć fakt zmiany#Historia powinna pozostać czytelna.
+~Narzucić dawny wariant#Narusza autonomię.
+}
+
+::ENDO_14_07_10::Po potwierdzeniu warunku W staje się T. Co się zmieniło? {
+=Status uzgodnienia#Nie stanowi dowodu wykonania.
+~Stan kliniczny osoby#Nie mamy takiej informacji.
+~Liczba wykonanych zabiegów#Nie opisano zabiegów.
+}
+
+::ENDO_14_07_11::Co jest najważniejsze przy fikcyjnym ciężkim nagłym objawie i pogorszeniu? {
+=Uzyskanie właściwej pilnej pomocy#Nie odkładamy jej do uzupełnienia arkusza.
+~Czekanie na wszystkie T#Dokumentacja nie powinna opóźniać pomocy.
+~Samodzielna zmiana leczenia#To poza zakresem.
+}
+
+::ENDO_14_07_12::Jak zgłosić rozbieżność bez wydawania rozpoznania? {
+=Nazwać brakujące potwierdzenie i pytanie do właściwej roli#To rzetelne przekazanie ograniczenia.
+~Uznać nieznany wpis za zgodę#Brak danych nie jest zgodą.
+~Rozstrzygnąć problem kliniczny samodzielnie#Nie wynika to z kompetencji modelu.
+}
