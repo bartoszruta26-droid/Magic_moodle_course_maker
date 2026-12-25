@@ -720,7 +720,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 12.1. Rodzina jako podstawowa komórka społeczeństwa
 - Plik: `12_01_rodzina_jako_podstawowa_komorka_spoleczenstwa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](12_01_rodzina_jako_podstawowa_komorka_spoleczenstwa.md)
 
 #### 12.2. Wychowawcza rola rodziców
 - Plik: `12_02_wychowawcza_rola_rodzicow.md`
