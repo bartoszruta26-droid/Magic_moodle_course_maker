@@ -6226,7 +6226,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 112.7. Bibliografia
 - Plik: `112_07_bibliografia.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](112_07_bibliografia.md)
 
 #### 112.8. Materiały multimedialne
 - Plik: `112_08_materialy_multimedialne.md`
