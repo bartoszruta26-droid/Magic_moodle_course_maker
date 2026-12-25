@@ -3591,7 +3591,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.5. Miłosierny Samarytanin
 - Plik: `60_05_milosierny_samarytanin.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](60_05_milosierny_samarytanin.md)
 
 #### 60.6. Troska Apostołów o chorych
 - Plik: `60_06_troska_apostolow_o_chorych.md`
