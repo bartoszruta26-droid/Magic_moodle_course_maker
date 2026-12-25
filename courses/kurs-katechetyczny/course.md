@@ -5059,7 +5059,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.3. Przeszkody zrywające
 - Plik: `90_03_przeszkody_zrywajace.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_03_przeszkody_zrywajace.md)
 
 #### 90.4. Wady zgody
 - Plik: `90_04_wady_zgody.md`
