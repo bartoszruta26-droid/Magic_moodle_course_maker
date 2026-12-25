@@ -2675,7 +2675,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.13. Modlitwa powszechna
 - Plik: `46_13_modlitwa_powszechna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_13_modlitwa_powszechna.md)
 
 #### 46.14. Przygotowanie darów
 - Plik: `46_14_przygotowanie_darow.md`
