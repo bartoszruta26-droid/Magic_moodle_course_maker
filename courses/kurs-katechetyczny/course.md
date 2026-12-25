@@ -5280,7 +5280,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.3. Uzgodnienie obowiązków
 - Plik: `93_03_uzgodnienie_obowiazkow.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](93_03_uzgodnienie_obowiazkow.md)
 
 #### 93.4. Rozmowa o rodzicielstwie
 - Plik: `93_04_rozmowa_o_rodzicielstwie.md`
