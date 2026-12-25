@@ -332,6 +332,112 @@ Siatki centylowe przedstawiają rozkład cechy w określonej populacji referency
 
 W pierwszych dwóch latach życia stosuje się pomiar długości w pozycji leżącej, a następnie wzrostu w pozycji stojącej. Zmiana techniki i siatki może powodować pozorną zmianę klasyfikacji. Należy stosować standardy przyjęte w danym kraju i placówce.
 
+#### 5.2.1. 📏 Warsztat odniesienia: ten sam wynik surowy, inny centyl i inny z-score
+
+**Cele:** nauczyć się odróżniać wynik surowy od jego pozycji w rozkładzie odniesienia, odległość standaryzowaną od liczby rekordów poniżej wartości oraz zmianę wynikającą z obserwacji od zmiany wynikającej ze zmiany grupy referencyjnej. Ćwiczenie rozwija krótki wstęp o centylach i z-score, bez stosowania siatek do rzeczywistych dzieci. Uczestnik potrafi wskazać wersję tabeli, porównać dwa umowne indeksy i wyjaśnić znaczenie niepełnych danych.
+
+🛡️ **Bezpieczeństwo:** wszystkie liczby opisują punkty na papierowych kartkach z fikcyjnego katalogu, nie wysokość, masę ciała, BMI, stężenie hormonu, wiek dziecka ani wartości referencyjne używane w klinice. Nie wykonujemy żadnych pomiarów antropometrycznych na ludziach, nie oceniamy wzrastania rzeczywistych uczestników i nie ustalamy rozpoznań, terapii ani zaleceń żywieniowych. Przy rzeczywistych pytaniach o rozwój potrzebna jest odpowiednia ocena specjalisty, która uwzględnia całość informacji. Model nie jest kalkulatorem klinicznym.
+
+##### A. Pozycja w rozkładzie jest relacją
+
+Siatka centylowa pokazuje, jak określona cecha rozkłada się w grupie odniesienia. Centyl opisuje miejsce odczytu względem tego rozkładu. Nie jest procentem zdrowia, procentem prawidłowości, stopniem realizacji planu ani miarą wartości osoby. Z-score ma znaczenie standaryzowane: w prostym symetrycznym rozkładzie można go rozumieć jako odchylenie wyniku od średniej odniesione do odchylenia standardowego. W rzeczywistych siatkach rozkłady mogą być asymetryczne, a metody obliczania z-score wymagają odpowiednich parametrów określonych przez autorów siatki. Prosty wzór szkolny nie jest wobec tego uniwersalnym sposobem przeliczenia danych pediatrycznych.
+
+WHO udostępnia standardy wzrastania dla wczesnego dzieciństwa oraz odrębne dane odniesienia dla starszych dzieci i młodzieży. Dokumentacja WHO opisuje sposób tworzenia rozkładów i odczytu wskaźników w odpowiednim kontekście. CDC udostępnia własne siatki o określonym zakresie populacji i metodologii, a publikacje polskiego projektu OLAF przedstawiają odniesienia opracowane na podstawie danych polskiej populacji i metodą LMS. Są to przykłady, dlaczego samo słowo „centyl” nie pozwala ustalić, z jakiej populacji, wersji i definicji wynik pochodzi.
+
+W ćwiczeniu nie wykorzystujemy tabel WHO, CDC ani OLAF. Tworzymy własne zestawy papierowych kart, w których rozkład ma określone arbitralne parametry. Ich celem jest wyjaśnienie podstaw statystycznych. Jeżeli w dokumentacji podano tylko „odczyt centylowy”, bez wskazania odniesienia, porównanie dwóch wyników wymaga ostrożności. Nie należy dopisywać nazwy siatki na podstawie przypuszczeń. To, że dwie siatki dotyczą zbliżonej grupy, nie rozstrzyga o identyczności ich parametrów.
+
+##### B. Pierwsze zadanie rozwiązane: średnia i rozrzut
+
+W czytelni X książki ocenia się według liczby umownych punktów na papierowej karcie. Dwie kolekcje R i S mają różne średnie odniesienia i różny rozrzut. Kolekcje są hipotetyczne, a na potrzeby przykładu zakładamy, że użycie standardowego ilorazu różnicy przez odchylenie standardowe jest prawidłową definicją szkolnego z.
+
+| Kolekcja | Średnia odniesienia | Odchylenie standardowe | Odczyt X |
+|---|---:|---:|---:|
+| R | 20 | 4 | 24 |
+| S | 22 | 4 | 24 |
+| T | 20 | 8 | 24 |
+
+W kolekcji R z wynosi (24−20)/4 = 1. W S (24−22)/4 = 0,5. W T (24−20)/8 = 0,5. Wynik surowy wszędzie jest równy 24. Jednak jego odległość od przeciętnej wyrażona w jednostkach rozrzutu jest odmienna. Zmiana średniej odniesienia lub rozrzutu wpływa na standaryzowany wynik bez konieczności zmiany wartości obserwowanej.
+
+S i T mają ten sam standaryzowany wynik 0,5, lecz różnią się przyczyną. W S odczyt leży bliżej średniej w jednostkach surowych, natomiast w T ta sama różnica surowa co R jest odniesiona do większego rozrzutu. Nie można z samego z stwierdzić, jaki był wynik surowy, jeśli nie zna się parametrów odniesienia. Jeżeli średnia wynosi 20, odchylenie 4 i z=1, surowy wynik 24 można odtworzyć w modelu. Jeśli brakuje średniej lub rozrzutu, odwrotne obliczenie nie jest jednoznaczne.
+
+Zwróćmy uwagę, że wszystkie te liczby są matematyczne, a nie medyczne. Nie przypisujemy im interpretacji „za mało”, „za dużo”, „prawidłowo”, „nieprawidłowo”. Nie są nawet wartościami jednego rodzaju pomiaru fizycznego. Ich rola polega na pokazaniu relacji między wynikiem i grupą odniesienia.
+
+##### C. Centyl empiryczny a odległość standaryzowana
+
+W drugim przykładzie używamy wyłącznie małych, fikcyjnych list. Dla uproszczenia definiujemy udział rekordów o wyniku nie większym od X jako liczbę takich rekordów podzieloną przez liczbę rekordów w całej liście. Jest to umowna empiryczna pozycja wiersza w tabeli, nie algorytm siatek wzrastania. Różne metody estymacji centyli mogą względnie odmiennie uwzględniać remisy i interpolację, dlatego konwencja musi być jawna.
+
+| Lista | Wyniki kart uporządkowane | Odczyt analizowany |
+|---|---|---:|
+| A | 1, 2, 3, 4, 5 | 4 |
+| B | 1, 3, 4, 4, 5 | 4 |
+| C | 1, 2, 3, 5, 6 | 4 |
+
+W A cztery z pięciu wartości są nie większe niż 4, udział wynosi 80 procent. W B również cztery z pięciu, w tym dwie równe 4. W C są to trzy z pięciu, czyli 60 procent. Jednakowa wartość surowa daje różne pozycje w dwóch listach, a w A i B taka sama pozycja nie oznacza identycznego rozkładu. W B dwa rekordy mają tę samą wartość graniczną, w A tylko jeden. Jeśli zamiast przyjętej reguły użyjemy ścisłej nierówności – zliczymy wartości mniejsze niż 4 – dla A uzyskamy 3/5, dla B 2/5, dla C 3/5. Różnica wynika ze sposobu uwzględnienia remisu. Nie jest zmianą żadnego zapisu na kartkach.
+
+W rozkładzie normalnym istnieje matematyczna relacja pomiędzy standaryzowanym z i pozycją centylową. W realnych siatkach rozkład może wymagać transformacji lub innej metody. Nie wolno używać empirycznego udziału z naszych pięciu kartek w miejsce obliczeń z odpowiedniej referencji. Tym bardziej nie interpolujemy pomiędzy rzeczywistymi siatkami na podstawie własnej intuicji. Każda siatka ma określone zastosowanie i zakres interpretacji.
+
+##### D. Zmiana czasu obserwacji czy zmiana odniesienia?
+
+W fikcyjnym katalogu obserwujemy jeden obiekt K. W terminie T1 jego X wynosi 26, a w T2 X wynosi 28. Równocześnie wprowadzono nowsze odniesienie.
+
+| Zapis | Wynik surowy X | Przyjęta średnia | Odchylenie standardowe |
+|---|---:|---:|---:|
+| T1, odniesienie V1 | 26 | 20 | 3 |
+| T2, odniesienie V2 | 28 | 25 | 3 |
+
+Z w T1 wynosi 2, a w T2 1. Surowy wynik wzrósł o dwa punkty, ale standaryzowana odległość od średniej zmniejszyła się o jedną jednostkę. Czy można powiedzieć, że obiekt pogorszył się? Nie. Nie nadaliśmy w ogóle wartościom kierunku pożądanego, a ponadto zmieniło się odniesienie. Osobę czytającą dokumentację powinno interesować, czy obie wartości standaryzowane opisano względem porównywalnego układu. Dla T2 przy sztucznym odniesieniu V1 z wyniósłby około 2,67. To ilustracja, jak wybór odniesienia zmienia arytmetyczny wynik. Nie oznacza, że w rzeczywistych siatkach prawidłowe jest używanie starszego układu dla wszystkich późniejszych obserwacji. Wzrost dzieci rozpatruje się względem właściwego odniesienia dla wieku, rodzaju pomiaru i innych warunków.
+
+Jeśli w T2 nie wpisano nazwy siatki lub wersji, należy pozostawić wynik standaryzowany jako niezweryfikowany co do podstawy odniesienia. Nie zastępujemy braku danych zerem. Nie obliczamy tempa wzrastania z dwóch nieporównywalnych zapisów. W tym warsztacie potrafimy jedynie wskazać typ potrzebnej informacji i rzetelnie opisać granicę wniosku.
+
+~~~mermaid
+flowchart TD
+ A["Ustal znaczenie wyniku surowego X"] --> B["Sprawdź populację, definicję i wersję odniesienia"]
+ B --> C{"Czy parametry modelu są znane?"}
+ C -->|Nie| D["Oznacz brak podstawy porównania"]
+ C -->|Tak| E["Oblicz odległość według reguły szkolnej"]
+ E --> F["Oddziel wynik surowy od standaryzowanego"]
+ D --> G["Nie formułuj nieuzasadnionej oceny"]
+ F --> G
+~~~
+
+Alternatywa tekstowa: identyfikujemy wynik i odniesienie; sprawdzamy, czy parametry modelu są dostępne oraz porównywalne. Jeżeli brakuje informacji, odnotowujemy ograniczenie. Jeżeli są znane, obliczamy odległość w jednostkach rozrzutu i nie mylimy jej z wartością surową. Schemat nie stanowi procedury oceny wzrastania dziecka.
+
+##### E. ✍️ Pracownia indywidualna
+
+1. Dla fikcyjnego odczytu 30 i trzech tabel o parametrach (średnia, odchylenie) odpowiednio (24,3), (28,4), (24,6) oblicz z. Wskaż, czy ta sama liczba surowa daje identyczny wynik standaryzowany. Wskaż, w którym przypadku ten sam dystans od średniej jest wyrażony przez inną liczbę jednostek.
+2. Dwie listy mają zapisane punkty: D = 2,4,4,7,9; E = 1,3,4,6,8. Dla X równego 4 oblicz udział wyników nie większych od X, a potem udział wyników mniejszych od X. Dlaczego przy zmianie konwencji wyniki się zmieniają?
+3. Karta P w terminie T1 ma surowe X=16, średnią 10 i odchylenie 2; w T2 X=18, średnią 15 i odchylenie 3. Oblicz oba z i surową zmianę X. Czy wniosek o skutku rzeczywistej interwencji jest możliwy na podstawie tej tabeli? Uzasadnij.
+4. Redaktor otrzymał zapis „z=1” bez nazwy odniesienia, bez wyniku surowego i bez informacji o sposobie obliczenia. Napisz dwa pytania uzupełniające i krótką notatkę, która nie utożsamia centyla z procentem prawidłowości. Nie formułuj indywidualnej oceny dziecka.
+
+##### F. ✅ Klucz i rubryka formacyjna
+
+1. Wyniki to odpowiednio 2, 0,5 oraz 1. W pierwszej i trzeciej tabeli dystans od średniej wynosi 6 punktów, ale odchylenia standardowe wynoszą 3 i 6. Wynik standaryzowany różni się mimo identycznego dystansu surowego.
+2. D w regule nie większe ma 3/5, E także 3/5. W regule ściśle mniejsze D ma 1/5, E 2/5. Różnica wynika z liczby remisów na poziomie X. Nie zmieniliśmy danych.
+3. Z w T1 wynosi 3, w T2 wynosi 1; surowy X wzrósł o 2. Zmieniło się też odniesienie, więc z nie opisuje samej surowej zmiany. Nie ma informacji o działaniu interwencyjnym ani o realnych osobach.
+4. Pytania: „Jakiego układu odniesienia i wersji użyto?” oraz „Jaki był wynik surowy i metoda standaryzacji?”. Poprawna notatka brzmi np. „Zapis 1 jest niepełny bez wskazania podstawy odniesienia. Pozycja centylowa opisuje rozkład odniesienia, nie procent zdrowia ani ocenę osoby”.
+
+| Kryterium | Punkty |
+|---|---:|
+| Trzy poprawne wyniki z w ćwiczeniu 1 | 0–2 |
+| Wyjaśnienie średniej i rozrzutu | 0–2 |
+| Cztery udziały, remisy i konwencja | 0–2 |
+| Wyniki T1/T2 i surowa zmiana | 0–2 |
+| Pytania uzupełniające i neutralna notatka | 0–2 |
+| Granice modelu i bezpieczeństwo | 0–2 |
+
+Maksymalnie 12 pkt. Błędy bezpieczeństwa wymagają poprawy niezależnie od punktacji. Ta rubryka jest formacyjną informacją zwrotną, a nie uprawnieniem do wykonywania pomiarów lub interpretacji klinicznej.
+
+##### G. 🌍 Źródła i słownik
+
+- **Wynik surowy:** zaobserwowana wartość przed odniesieniem do tabeli. **Centyl:** pozycja względem rozkładu referencyjnego. **Z-score:** standaryzowana miara położenia. **LMS:** rodzina metod modelowania rozkładu i jego parametrów, stosowana między innymi w opracowaniach siatek pediatrycznych. **Konwencja remisu:** reguła przypisywania pozycji wynikom równym.
+- WHO, [Child Growth Standards](https://www.who.int/tools/child-growth-standards/), angielski: zakres standardów i danych referencyjnych, nie narzędzie do samodzielnej interpretacji na zajęciach.
+- CDC, [Growth Charts: What to know](https://www.cdc.gov/growthcharts/information-for-healthcare-professionals.htm), USA, angielski: pojęcia centyla, z-score i dobór odniesienia.
+- Kułaga i współautorzy, [Polish 2010 growth references for school-aged children and adolescents](https://pmc.ncbi.nlm.nih.gov/articles/PMC3078309/), Polska, 2011, angielski: pierwotna publikacja projektu OLAF i kontekst metody LMS.
+- Instytut „Pomnik–Centrum Zdrowia Dziecka”, [Aplikacja ANTEK – informacja o badaniach OLA/OLAF](https://www.czd.pl/aktualnosci/aplikacja-antek-do-monitorowania-rozwoju-dziecka), Polska, polski: instytucjonalny opis źródeł siatek, nie zalecenie używania aplikacji przez kursanta.
+- Puls Medycyny, [Oblicza medycyny – rozmowa z prof. Mieczysławem Szaleckim](https://www.youtube.com/watch?v=dBq01ePJQZg), Polska, polski: edukacyjny wywiad ekspercki o znaczeniu monitorowania wzrastania. Sprawdzono metadane; nie odtwarzano materiału. Film nie zastępuje źródeł metodologicznych ani oceny specjalistycznej.
+
+Dostęp 25.12.2026. Multimedia stanowią odsyłacze, nie materiał do reprodukcji; licencje odtwarzania i kopiowania nie zostały potwierdzone. Nie dodano przypadkowych odnośników z innych regionów. Żadne liczby modelu nie pochodzą ze standardów WHO, CDC lub OLAF. Materiał wymaga niezależnej recenzji przed użyciem w kursie.
+
 ### 5.3. Hormony i czynniki wpływające na wzrastanie
 
 | Czynnik | Rola w rozwoju | Możliwe znaczenie kliniczne |
