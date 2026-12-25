@@ -855,3 +855,140 @@ Diagnostyka obrazowa jest niezbędnym, ale selektywnym elementem postępowania e
 Najważniejszą umiejętnością nie jest wskazanie „najbardziej zaawansowanego” badania, lecz wybór badania, które w danej sytuacji wniesie użyteczną informację przy akceptowalnym ryzyku. Szczególnej ostrożności wymagają ciąża, dzieci, pacjenci z niewydolnością nerek, implantami i wcześniejszymi reakcjami na kontrast, a także osoby z przypadkowymi zmianami w nadnerczach i przysadce.
 
 W dalszych rozdziałach modułu zostaną szczegółowo omówione poszczególne techniki i ich zastosowania w diagnostyce tarczycy, przytarczyc, nadnerczy, przysadki, gonad oraz układu kostnego. Rozdział 5.1 stanowi podstawę do zrozumienia, dlaczego konkretna metoda została wybrana, jakie pytanie może rozstrzygnąć i czego nie wolno z jej wyniku wywnioskować.
+
+## 26. 🧭 Warsztat praktyczny: czy poprzednie obrazowanie odpowiada na nowe pytanie?
+
+**Czas pracy: 90 minut.** Materiał uzupełnia rozdziały o wyborze metody, ograniczeniach technicznych oraz przygotowaniu informacji klinicznej. Pracujemy na syntetycznych formularzach i modelach geometrycznych. Nie korzystamy z obrazów pacjentów, nie wydajemy skierowań, nie ustawiamy parametrów aparatów, nie rozstrzygamy kwalifikacji do badania ani nie interpretujemy obrazów klinicznie. Naszym zadaniem jest uporządkowanie informacji dla uprawnionego lekarza oraz unikanie przedwczesnych wniosków.
+
+### 26.1. 🎯 Cel i plan zajęć
+
+Uczestnik potrafi wziąć dwie karty opisujące wcześniej wykonane obrazowanie i sprawdzić, czy rzeczywiście dotyczą tego samego pytania, co obecne skierowanie. Rozpoznaje różnicę między dostępnością raportu, dostępnością materiału obrazowego i możliwością miarodajnej oceny danego zagadnienia. Uczy się nie utożsamiać dokumentu oznaczonego nazwą narządu z pełną oceną wszystkich jego cech oraz nie uznawać podobnej nazwy badania za dowód jego powtórzenia bez uzasadnienia.
+
+Przebieg: 15 minut wprowadzenia, 20 minut pracy z modelem fikcyjnej przestrzeni, 20 minut analizy rozwiązanych kart, 20 minut samodzielnych zadań, 15 minut omówienia i sprawdzenia zrozumienia. Przygotuj papier milimetrowy, trzy przezroczyste prostokąty z papieru lub folii, cztery karty dokumentów, ołówek i tabelę. Nie potrzeba żadnego sprzętu medycznego.
+
+### 26.2. 📖 Teoria: badanie, raport i odpowiedź na pytanie to nie to samo
+
+W endokrynologii obraz może dostarczyć informacji anatomicznej, czynnościowej lub mieszanej. Przykładowo opis strukturalny nie jest równoznaczny z pomiarem wydzielania hormonów. Badanie wykonane z innego powodu może zawierać przypadkową obserwację gruczołu, a mimo to nie mieć odpowiedniego zakresu do rozwiązania nowego pytania. Gdy w aktualnej dokumentacji zmienił się cel diagnostyczny, uprawniony zespół ocenia, czy wcześniejsze materiały da się wykorzystać, czy konieczna jest nowa ocena. Sam pracownik porządkujący dokumentację nie decyduje o powtórzeniu ani odwołaniu procedury.
+
+Ważne są trzy odrębne osie jakości informacji:
+
+1. **Dostępność:** czy wiemy, że badanie istnieje, czy mamy tylko jego tytuł, opis, czy również obrazy udostępnione w sposób zgodny z regułami placówki?
+2. **Adekwatność:** czy przedmiot i cel badania pokrywają się z aktualnym pytaniem, a materiał zawiera informację potrzebną do jego oceny? Obszar widoczny na brzegu obrazu nie musi być oceniony z taką samą dokładnością jak główny przedmiot badania.
+3. **Aktualność i porównywalność:** czy czas, kontekst kliniczny, metoda i zakres pozwalają specjalistom porównać informacje? Nie ma jednego okresu ważności wspólnego dla wszystkich badań obrazowych.
+
+IAEA opisuje zasadę uzasadniania ekspozycji medycznej i potrzebę korzystania z dostępnej historii obrazowania, kiedy jest to odpowiednie. FDA podkreśla znaczenie zasadności skierowania oraz sprawdzenia wcześniejszych badań, aby ograniczyć niepotrzebne powtórzenia. Te zasady nie upoważniają kursanta do samodzielnego rezygnowania z badania ani do opóźniania pilnej oceny. Nie istnieje automatyczna reguła „to samo badanie w ciągu ostatnich miesięcy = nie powtarzać”.
+
+| Zapis na karcie | Co można stwierdzić | Czego nie można stwierdzić |
+|---|---|---|
+| „Badanie wykonane” | Zarejestrowano zdarzenie | Czy było diagnostyczne dla obecnego pytania |
+| „Dostępny raport, brak obrazów” | Można przekazać treść raportu | Że przeprowadzono ponowną ocenę obrazów |
+| „Obszar widoczny częściowo” | Opisano ograniczenie zakresu | Że całą strukturę oceniono jako prawidłową |
+| „Nie stwierdzono cechy X” | W podanym kontekście zgłoszono brak cechy X | Że wykluczono wszystkie inne cechy lub choroby |
+| „Ocena X niemożliwa” | Odnotowano ograniczenie interpretacji | Że X nie występuje |
+| „Brak porównania” | Porównanie nie zostało wykonane lub opisane | Że od poprzedniego badania nie zaszła zmiana |
+
+Każdy z tych statusów może współistnieć z innymi. Dobrze przygotowana dokumentacja pomaga lekarzowi zidentyfikować, które informacje pochodzą z wcześniejszego badania, a których nadal brakuje. Raport przeczytany przez uczestnika nie zastępuje konsultacji jego treści. Jeżeli raport zawiera nowe, potencjalnie pilne ustalenia lub osoba doświadcza ciężkich nowych objawów, nie należy zatrzymywać ścieżki pomocy w celu dokończenia formularza.
+
+### 26.3. 📐 Model papierowy: obszar objęty badaniem
+
+Na kartce narysuj prostokąt o szerokości 12 kratek i wysokości 8 kratek. Wewnątrz narysuj fikcyjny obszar A: prostokąt od kolumny 2 do 5 i od wiersza 2 do 5 (4 na 4 kratki, czyli 16). Obok narysuj obszar B od kolumny 8 do 10 i od wiersza 3 do 6 (3 na 4 kratki, czyli 12). Są to wyłącznie figury geometryczne; nie reprezentują anatomii, dawki promieniowania, obrazu diagnostycznego ani rzeczywistej rozdzielczości.
+
+Połóż trzy arkusze z zaznaczoną przezroczystą częścią:
+
+- Arkusz I obejmuje kolumny 1–9 i wszystkie wiersze.
+- Arkusz II obejmuje kolumny 7–12 i wszystkie wiersze.
+- Arkusz III obejmuje cały prostokąt, lecz ma zakryty obszar A.
+
+W arkuszu I obszar A widoczny jest w całości; z B mieszczą się tylko dwie z trzech kolumn, czyli 8/12 kratek (66,7%). Arkusz II obejmuje cały B, ale nie obejmuje A. Arkusz III ma pełny zakres prostokąta, jednak A jest zasłonięty. W tym modelu obecność zakresu nie oznacza dostępności czytelnej informacji. To samo rozróżnienie przydaje się podczas czytania rzeczywistych raportów, gdy z powodu ruchu, artefaktów lub rodzaju protokołu badanie nie dostarcza odpowiedzi na wszystkie pytania.
+
+Spróbuj zbudować dwuwierszową tabelę „zakres” i „możliwość oceny”. Dla arkusza III nie opisuj obszaru A jako pustego, lecz jako zasłonięty. Liczby w tej makiecie mierzą powierzchnię figur, nie czułość badania, stopień uchwycenia zmiany ani prawdopodobieństwo choroby. W rzeczywistej radiologii możliwość oceny powinna zostać określona przez kompetentnego specjalistę.
+
+### 26.4. 🧾 Przypadek rozwiązany: wcześniejsze dokumenty w endokrynologii
+
+Fikcyjna karta P ma trzy dokumenty. W konsultacji zapisano pytanie Q dotyczące możliwości dokładnej oceny określonej struktury okolicy przysadki. Starszy raport X to MRI mózgowia z ogólnym celem neurologicznym; na karcie napisano wyłącznie, że „okolicę siodła uwzględniono w polu widzenia”. Nie ma informacji o dedykowanym protokole i brak udostępnionych obrazów. Raport Y opisuje wcześniejsze badanie ukierunkowane na tę okolicę; jego pełne obrazy są dostępne, ale nie ma potwierdzenia aktualnej oceny przez radiologa. Dokument Z przedstawia fikcyjną tabelę oznaczeń hormonalnych. Żaden dokument nie zawiera rzeczywistych wartości.
+
+**Krok 1:** zachowujemy oddzielne zapisy X, Y, Z. Nie nazywamy ich trzema badaniami obrazowymi, ponieważ Z nie jest obrazem.  
+**Krok 2:** przy X odnotowujemy istnienie raportu, częściową informację o zakresie i brak danych o protokole. To nie jest udokumentowana odpowiedź na Q.  
+**Krok 3:** przy Y odnotowujemy dostępność właściwie ukierunkowanego materiału, pamiętając, że jego aktualna użyteczność wymaga fachowej oceny.  
+**Krok 4:** przy Z zapisujemy wyłącznie rodzaj danych; fakt istnienia tabeli nie pozwala interpretować czynności gruczołu bez pełnego kontekstu.  
+**Krok 5:** przekazujemy krótką notatkę z pytaniem, czy materiały są wystarczające do odpowiedzi na Q. Nie rekomendujemy nowego MRI, nie odwołujemy badania i nie wyciągamy wniosków o obecności guza.
+
+Właściwa notatka brzmi: „Dostępne są raport ogólnego MRI X bez informacji o dedykowanym protokole, dokument Y wraz z materiałem obrazowym oraz tabela Z. Proszę o ocenę, czy dokumenty X i Y odpowiadają na obecne pytanie Q. Nie wprowadzano rozstrzygnięcia klinicznego.” Jeśli prowadzący w roli specjalisty odpowie jedynie „Y received”, nie zamieniamy tego na „Y wystarcza do rozpoznania”. Przekazanie materiału i ocena jego użyteczności to odrębne zdarzenia.
+
+### 26.5. 🔄 Schemat porządkowania dokumentacji
+
+```mermaid
+flowchart TD
+ A["Nowe pytanie kliniczne"] --> B["Spisz wcześniejsze badania i zakres"]
+ B --> C{"Czy materiał jest dostępny?"}
+ C -->|Nie| D["Oznacz brak, poproś o weryfikację"]
+ C -->|Tak| E{"Czy zakres i warunki odpowiadają pytaniu?"}
+ E -->|Nie lub nieznane| F["Zapisz ograniczenie"]
+ E -->|Tak| G["Przekaż do oceny specjalisty"]
+ D --> G
+ F --> G
+ G --> H["Decyzja należy do uprawnionego zespołu"]
+```
+
+**Tekstowa alternatywa:** zapisz nowe pytanie i wszystkie znane uprzednie badania. Sprawdź dostęp dokumentów i ich opisany zakres, a w razie braku oznacz niepewność. Nie wypełniaj brakujących informacji z pamięci. Wszystkie istotne informacje przekaż osobie uprawnionej do decyzji.
+
+W komunikacji z osobą badaną zapytaj, czy dysponuje poprzednimi opisami lub obrazami i jak w zgodny z zasadami placówki sposób mogą zostać udostępnione. Nie prosimy o przesłanie całej historii medycznej na publiczny czat ani o login do cudzej dokumentacji. Wyjaśniamy, że wcześniejsze badanie może pomóc, ale nie zawsze rozwiązuje nowe pytanie. Jeśli osoba ma jedynie zdjęcie wydruku lub niepełną dokumentację, wpiszemy to jako ograniczenie zamiast twierdzić, że udostępniła pełną serię.
+
+### 26.6. 🧪 Zadania samodzielne
+
+**Karta A:** opis USG tarczycy z ukierunkowaniem na strukturę, pełny raport, nieudostępniony zapis obrazowy. Aktualne pytanie dotyczy czynności hormonalnej.  
+**Karta B:** raport TK jamy brzusznej wykonany w innym celu, wzmianka o nadnerczu; brak informacji o fazie kontrastowej w przekazanym fragmencie. Aktualne pytanie dotyczy charakterystyki opisywanej zmiany w konkretnym protokole.  
+**Karta C:** dostępny raport dedykowanego badania przysadki. Nowa karta kliniczna wspomina zmianę sytuacji, ale nie zawiera jej szczegółów. Aktualna konsultacja nie potwierdziła wykorzystania poprzednich obrazów.  
+**Karta D:** badanie ma status „zatwierdzono raport”, a osoba informuje, że nie może otworzyć pliku. Zespół nie otrzymał potwierdzenia odbioru.
+
+W parach wykonaj cztery zadania:
+
+1. Dla każdej karty określ, co jest dostępne i które pytanie pozostaje otwarte. Odróżnij brak informacji od negatywnego wyniku.
+2. Dla karty A wyjaśnij różnicę pomiędzy pytaniem anatomicznym i czynnościowym w maksymalnie trzech zdaniach, nie dobierając badania.
+3. Dla karty B i C przygotuj dwie neutralne notatki dla osoby uprawnionej. Nie używaj określenia „badanie na pewno powtórzyć” ani „niepotrzebne”.
+4. Dla D zaproponuj właściwe rozwiązanie organizacyjne, z zachowaniem bezpieczeństwa danych, i wyjaśnij, dlaczego dostarczenie wyniku nie jest równoważne z zatwierdzeniem raportu.
+
+### 26.7. ✅ Odpowiedzi i rubryka
+
+**A:** opis struktury może informować o cechach widocznych w USG, ale nie wyznacza samodzielnie czynności hormonalnej. Pytanie o funkcję wymaga oceny przez właściwego specjalistę i odpowiedniego zestawienia danych. Raport istnieje, materiały obrazowe nie zostały udostępnione.  
+**B:** wzmianka i niepełny raport nie potwierdzają odpowiedzi na pytanie o charakterystykę w określonym protokole. Przykładowa notatka: „W raporcie TK wymieniono nadnercze; nie ma potwierdzenia fazy w przekazanym fragmencie. Proszę ocenić dostępność pełnego raportu i użyteczność dotychczasowych danych.” Nie wnioskujemy o wyniku na podstawie fazy, której nie znamy.  
+**C:** badanie ukierunkowane jest potencjalnie istotne, ale zmieniony kontekst może wpłynąć na jego przydatność. Notatka: „Dostępny opis poprzedniego badania ukierunkowanego; aktualna karta sygnalizuje zmianę sytuacji bez szczegółów. Proszę o ocenę razem z aktualnym kontekstem.” Nie ustalamy okresu ważności raportu.  
+**D:** raport jest zatwierdzony, ale istnieje bariera w dostępie. Odpowiedzialny zespół powinien sprawdzić właściwy dostępny kanał i przekazać informację, nie ujawniając jej publicznie. Brak potwierdzenia odbioru to stan organizacyjny.
+
+| Kryterium | Punkty |
+|---|---:|
+| Cztery poprawnie oznaczone statusy dostępności | 4 |
+| Rozróżnienie pytania anatomicznego i czynnościowego | 2 |
+| Dwie neutralne notatki bez decyzji klinicznych | 2 |
+| Rozwiązanie D z ochroną danych i rozróżnieniem statusów | 2 |
+
+Za zaliczenie nie uznawaj samodzielnego odwołania, zarządzenia badania czy uznania braku opisu za wynik prawidłowy. W omówieniu odwołaj się do konkretnego zdania, które przekracza zakres dostępnej informacji, i poproś o jego poprawienie.
+
+### 26.8. 🌍 Materiały międzynarodowe i multimedialne
+
+Sprawdzono publiczny opis stron, nie odtwarzano nagrań. Porównujemy sposoby wyjaśnienia celów obrazowania i dostępności dokumentacji, nie przenosimy instrukcji przygotowania lub krajowych regulacji.
+
+| Region i autor | Materiał, data, język | Zadanie |
+|---|---|---|
+| Polska, WSS nr 3 w Rybniku | [Jak przygotować się do TK, USG, MR?](https://szpital.rybnik.pl/pacjent/informacje-dla-pacjentow/przygotowanie-do-badan/jak-przygotowac-sie-do-tk), 2026, PL, strona pacjencka | Odszukaj informację o wcześniejszych wynikach; przygotowanie zależy od lokalnych instrukcji. |
+| Słowacja, Peter Čižmár | [Podcast o badaniu MRI](https://www.youtube.com/watch?v=VM8_aVSod1g), 2026, SK, YouTube | Z opisu zidentyfikuj obawy uczestnika i zaproponuj neutralne pytanie o dostępność. Nie kopiuj instrukcji technicznych. |
+| Europa, EuroSafe Imaging/IAEA | [Radiation protection of patients](https://www.youtube.com/watch?v=ChZ0FP0MsuM), 2021, EN, YouTube | Przypomnij zasadę uzasadnienia i odpowiedzialność uprawnionego zespołu. |
+| Chiny, NHSA / CCTV | [Ogólnokrajowa chmura obrazowania – materiał medialny](https://www.nhsa.gov.cn/art/2025/12/20/art_14_19103.html), 20.12.2025, ZH | Rozróżnij możliwość udostępnienia materiału od automatycznej rezygnacji z dalszej oceny. |
+| Rosyjski, IAEA | [Normy ochrony i bezpieczeństwa, wersja rosyjska](https://gnssn.iaea.org/CSN/relevant_documents/IAEA_Documents/Shared%20Documents/Safety%20Requirements/Russian/GSR%20Part%203.pdf), dokument RU | Wyszukaj pojęcie uzasadnienia, nie stosuj dokumentu jako krajowej procedury. |
+| Globalny, IAEA | [Medical imaging: The right test at the right time](https://www.youtube.com/watch?v=0USC0C6qG9w), 2018, EN, YouTube | Wyjaśnij, dlaczego rodzaj badania zależy od konkretnego pytania i ryzyka. |
+| USA, ACR/RSNA | [All About Your Radiology Report](https://www.radiologyinfo.org/info/all-about-your-radiology-report), EN, strona edukacyjna, brak stałej daty | Wskaż funkcje części „technika”, „porównanie”, „ustalenia” i „wnioski”. |
+
+Dodatkowy materiał czeski można uzupełnić po znalezieniu konkretnego zweryfikowanego zasobu instytucjonalnego. Popularność filmu nie zastępuje recenzji ani aktualnej wiedzy fachowej. Źródła kliniczne i techniczne mają inny status niż komunikat prasowy, a lokalne zalecenia przygotowawcze mogą się różnić.
+
+### 26.9. 📚 Podsumowanie i bibliografia
+
+Trzy pytania końcowe: Co faktycznie otrzymaliśmy? Jakie pytanie ten materiał miał rozstrzygać? Co może potwierdzić tylko osoba uprawniona? **Zakres** to obszar lub zagadnienie uwzględnione w badaniu; **adekwatność** oznacza dopasowanie informacji do konkretnego pytania; **porównywalność** odnosi się do warunków, w których zestawienie może być wiarygodne; **uzasadnienie** to fachowa ocena korzyści i ryzyka, a nie mechaniczny zakaz powtarzania. **Brak oceny** nie oznacza wyniku ujemnego.
+
+Źródła merytoryczne, dostęp 25.12.2026:
+
+- IAEA, [Radiation Protection and Safety in Medical Uses of Ionizing Radiation, SSG-46](https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf), 2018, część dotycząca uzasadnienia i wcześniejszych badań.
+- ACR, [Practice Parameter for Communication of Diagnostic Imaging Findings](https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=74), dokument dotyczący informacji klinicznych i raportowania.
+- FDA, [Medical X-ray Imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/medical-x-ray-imaging), informacje o zasadności skierowań i historii obrazowania.
+- ESR, [Good practice for radiological reporting](https://link.springer.com/article/10.1007/s13244-011-0066-7), 2011; materiał wprowadzający dotyczący struktury opisu, nie najnowsza wytyczna dla wszystkich modalności.
+
+Materiał wymaga recenzji radiologiczno-endokrynologicznej oraz technicznego sprawdzenia w importerze Moodle. Wszystkie ćwiczenia są fikcyjne i nie nadają kompetencji zawodowych.
