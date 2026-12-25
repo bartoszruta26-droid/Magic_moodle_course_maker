@@ -5939,7 +5939,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.7. Księga XIII — sakramenty
 - Plik: `111_07_ksiega_xiii_sakramenty.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (681 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_07_ksiega_xiii_sakramenty.md)
 
 #### 111.8. Księga XIV — błogosławieństwa
 - Plik: `111_08_ksiega_xiv_blogoslawienstwa.md`
