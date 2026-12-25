@@ -102,6 +102,110 @@ Karta symulacji obejmuje identyfikator, datę, rozpoznanie z dokumentacji, zgło
 
 Ocena (20 pkt): poprawne rozróżnienie źródła i wypowiedzi pacjenta (4), uporządkowanie planu bez zmiany terapii (4), rachunek i ocena warunków dzienniczka (4), właściwa reakcja na pogorszenie (4), respektowanie zgody i współpracy (4). Proponowany próg 16/20. Samodzielna zmiana leków, tlenoterapii lub opóźnienie pilnej pomocy stanowią błąd krytyczny i wymagają powtórzenia stacji.
 
+## 7. 🗂️ Warsztat ciągłości: tożsamość elementu planu, zmieniona pozycja i status do wyjaśnienia
+
+### Cel i granice
+
+Po warsztacie słuchacz potrafi odróżnić różnicę w dwóch listach od rzeczywiście uzgodnionej zmiany planu; zidentyfikować pozycje obecne w obu wykazach, znajdujące się wyłącznie w jednym oraz posiadające sprzeczny lub nieustalony status. Rozumie, dlaczego identyczna liczba pozycji nie potwierdza ich identycznego składu, a posiadanie przedmiotu nie potwierdza aktualności jego zastosowania. Potrafi przygotować neutralne pytanie do osoby odpowiedzialnej za weryfikację dokumentów, bez samodzielnego uzupełniania instrukcji.
+
+W rozdziale 2 wprowadzono kartę uzgodnionego planu oddechowego. Poniższe uzupełnienie rozwija szczególny problem przechodzenia pomiędzy miejscami opieki, kiedy dokumenty mogą mieć odmienne pochodzenie, zakres lub status. Uczymy się wyłącznie porównywania papierowych kart fikcyjnego klubu wystawowego. Litery nie odpowiadają lekom, substancjom ani inhalatorom. Nie wykonuje się inhalacji, nie używa sprzętu medycznego, nie wyznacza dawek, częstości, terminów lub sposobu przyjmowania produktów. Rzeczywista ocena i wyjaśnienie zaleceń należą do kompetentnego zespołu. W razie nagłego zagrożenia życia należy niezwłocznie wezwać pomoc, w Polsce 112 lub 999; nie czekać na porównanie dokumentów.
+
+### 🧠 Trzy odrębne listy informacji
+
+WHO w raporcie dotyczącym bezpieczeństwa lekowego podczas przejść między miejscami opieki wskazuje, że rozbieżności dokumentacyjne wymagają uporządkowanych działań, poprawy dostępności informacji oraz współpracy personelu i pacjenta [5]. Zalecenia GOLD 2027 i GINA 2026 podkreślają znaczenie indywidualnie dobranych urządzeń oraz profesjonalnego instruktażu [1,2]. Nie oznacza to, że osoba wspierająca może samodzielnie ustalić, które leczenie jest aktualne, gdy informacje się różnią. Rola organizacyjna polega na uporządkowaniu źródeł i przekazaniu pytania właściwemu lekarzowi, farmaceucie lub innemu uprawnionemu członkowi zespołu.
+
+Dla celów dydaktycznych wyróżnijmy trzy typy dokumentów. Pierwszy opisuje wcześniej zapisany plan. Drugi zawiera późniejszy dokument o określonym zakresie i statusie. Trzeci dotyczy tego, jakie przedmioty znajdują się fizycznie w fikcyjnej teczce. Każdy może wnosić inną informację. Wykaz wcześniejszy nie jest automatycznie aktualny, późniejszy wydruk nie musi być potwierdzonym planem, a fizyczna obecność przedmiotu nie ustanawia konieczności jego użycia.
+
+| Typ informacji | Pytanie do karty | Niedopuszczalny skrót rozumowania |
+|---|---|---|
+| Wcześniejszy wykaz | Co opisano w poprzednim okresie? | Uznanie, że wszystko pozostaje aktualne. |
+| Aktualizacja lub projekt | Czy dokument zatwierdzono i jaki ma zakres? | Przyjęcie, że późniejsza data wydruku zastępuje każde wcześniejsze ustalenie. |
+| Obecność przedmiotu | Co rzeczywiście znajduje się w teczce? | Uznanie fizycznej obecności za polecenie zastosowania. |
+| Deklaracja osoby | Co osoba rzeczywiście powiedziała o swoim działaniu? | Zastępowanie wypowiedzi domyślną decyzją kliniczną. |
+| Wyjaśnienie przez właściwą rolę | Co i w jakim zakresie potwierdzono? | Uznawanie potwierdzenia odbioru pytania za potwierdzenie rozbieżności. |
+
+Porównując dwa wykazy nie wystarczy odnaleźć tę samą nazwę. Ważna jest tożsamość opisywanego elementu, aktualna wersja, zakres pozycji i rola autora. Dwie pozycje mogą mieć podobne nazwy, ale oznaczać różne przedmioty. Jeden symbol może występować w obu dokumentach, lecz mieć odmienny status. Zapis „brak pozycji w aktualizacji” również ma inne znaczenie niż zapis „pozycja wycofana”. Trzeba wiedzieć, czy aktualizacja jest kompletna, czy zawiera tylko wybrane zmiany. Przy wątpliwościach nie wolno samodzielnie rekonstruować planu przez dowolne łączenie list.
+
+### 📚 Przykład rozwiązany: katalog wyposażenia wystawy
+
+Fikcyjny klub przygotowuje zestaw materiałów do wystawy. Wcześniejszy dokument V1 będący pełnym wykazem obejmuje A, B, C i D. Na późniejszej kartce V2 widnieją A, C, E i F; kartka ma status projektu i nie określa, czy miała zastąpić cały wykaz, czy dotyczyć tylko innych elementów. W teczce obecne są A, B i E, a karta obecności pozostałych przedmiotów jest nieuzupełniona.
+
+| Symbol | V1 — pełny wykaz wcześniejszy | V2 — projekt o nieznanym zakresie | Zapis obecności |
+|---|---|---|---|
+| A | wymieniony | wymieniony | obecny |
+| B | wymieniony | niewymieniony | obecny |
+| C | wymieniony | wymieniony | nieustalony |
+| D | wymieniony | niewymieniony | nieustalony |
+| E | niewymieniony | wymieniony | obecny |
+| F | niewymieniony | wymieniony | nieustalony |
+
+Pierwszy wykaz ma cztery pozycje, podobnie drugi. Nie są to identyczne cztery pozycje. Ich część wspólna obejmuje A i C. Wyłącznie w V1 występują B i D. Wyłącznie w V2 występują E i F. Suma unikalnych symboli wynosi 4 + 4 − 2 = 6. To nie jest liczba elementów obowiązującego planu. Jest to liczba różnych symboli widocznych w dwóch dokumentach.
+
+Można również określić liczbę rozbieżności w rozumieniu członkostwa w zbiorze. Cztery symbole (B, D, E, F) występują tylko w jednym z dwóch wykazów. Tych czterech różnic nie wolno przedstawiać jako czterech potwierdzonych zmian. W V2 brakuje potwierdzenia zakresu i statusu. Może to być projekt pełnego zastąpienia wykazu, częściowej aktualizacji albo robocze zestawienie przygotowane w innym celu. Na podstawie scenariusza nie da się ustalić, która z tych możliwości jest prawdziwa. Nie przypisujemy też przyczyny wystąpienia B na wcześniejszej liście lub E na późniejszej.
+
+W teczce potwierdzono obecność A, B i E. Nie oznacza to, że wszystkie te pozycje mają być użyte, ani że pozostałych rzeczy na pewno nie ma. Przy C, D i F wpis pozostaje nieustalony. Dokument obecności odpowiada na pytanie o fizyczną dostępność w umownym modelu, a nie o obowiązywanie projektu.
+
+Przykładowy zapis: „V1 i V2 zawierają po cztery symbole, z czego dwa są wspólne. B i D występują wyłącznie w V1; E i F wyłącznie w V2. V2 ma niepotwierdzony zakres oraz status projektu. Potwierdzono obecność A, B, E w teczce. Potrzebne jest ustalenie aktualnego wykazu i znaczenia pozycji niewymienionych u osoby odpowiedzialnej”. Taka notatka precyzyjnie pokazuje różnicę, nie tworząc nowego regulaminu wystawy.
+
+### 🔎 Drugi przykład: pełne zastąpienie a poprawka częściowa
+
+W fikcyjnym klubie pojawia się dokument V3 identyczny pod względem widocznych liter jak V2: A, C, E, F. Tym razem scenariusz przewiduje dwa odmienne typy metadanych. W wariancie P zapis wyraźnie mówi, że V3 jest potwierdzonym pełnym zastąpieniem wcześniejszego wykazu. W wariancie Q zapis mówi, że V3 jest potwierdzoną poprawką odnoszącą się wyłącznie do wskazanych pozycji i nie zawiera informacji o pozostałych.
+
+W wariancie P wiadomo, jaki jest kompletny nowy zbiór: A, C, E, F. W umownym modelu B i D nie należą do nowego pełnego wykazu. W wariancie Q można rozpoznać, które pozycje objęto poprawką, ale nie otrzymujemy kompletnej nowej listy. Nie wolno uznać samych pominięć za potwierdzony status B lub D, ponieważ zakres dokumentu nie obejmuje wszystkich pozycji. Jeśli chcemy przedstawić ostateczny katalog, należy rozumieć pełne zasady obowiązywania i wyjaśnić znaczenie nieobjętych pozycji w tym fikcyjnym systemie.
+
+Dwa dokumenty z identycznym ciągiem liter mogą więc oznaczać inne rodzaje operacji organizacyjnej. To nie kwestia arytmetyki, tylko semantyki dokumentu. W rzeczywistej opiece szczególnie istotne jest odróżnienie uzgodnionej zmiany, niezamierzonej rozbieżności oraz nieustalonego statusu. Rozbieżność należy pozostawić do właściwego profesjonalnego wyjaśnienia. Nie wolno na tej podstawie samodzielnie kontynuować, odstawić, zamieniać lub modyfikować produktów czy zaleceń.
+
+### 🗺️ Diagram analizy papierowych wykazów
+
+~~~mermaid
+flowchart TD
+    A["Ustal tożsamość i okres dokumentów"] --> B["Sprawdź wersję, status oraz pełny lub częściowy zakres"]
+    B --> C["Porównaj wspólne i różniące się pozycje"]
+    C --> D{"Czy rozbieżność ma potwierdzone znaczenie?"}
+    D -->|"Nie"| E["Zapisz konkretną lukę lub sprzeczność"]
+    D -->|"Tak"| F["Zachowaj źródło potwierdzenia"]
+    E --> G["Przekaż pytanie właściwej osobie"]
+    F --> G
+    G --> H["Nie utożsamiaj przekazania pytania z jego rozstrzygnięciem"]
+~~~
+
+Alternatywa tekstowa: najpierw ustal dokumenty, ich wersję, status i zakres. Wypisz pozycje wspólne oraz różniące się. Jeżeli znaczenie rozbieżności nie jest ustalone, zapisz ją bez dobierania rozwiązania; jeżeli jest potwierdzone, zachowaj źródło potwierdzenia. Przekazanie pytania nie jest równoznaczne z uzyskaniem odpowiedzi. Jest to schemat edukacyjny porządkowania papierowych informacji, nie ścieżka zmiany leczenia ani instrukcja postępowania klinicznego.
+
+### ✍️ Cztery zadania indywidualne
+
+**Zadanie A — dwa zbiory o tej samej liczebności.** V1 zawiera P, Q, R, S, T. V2 zawiera Q, R, U, W, X, lecz jego status pozostaje nieznany. Podaj liczebność obu wykazów, część wspólną, sumę unikalnych symboli i symbole znajdujące się tylko w jednej liście. Wyjaśnij różnicę między wykazaną niezgodnością członkostwa w zbiorze a potwierdzoną zmianą planu.
+
+**Zadanie B — obecność w teczce.** W modelu A potwierdzono obecność P, Q oraz U. R ma status „nie sprawdzono”, S „nieobecny”, pozostałych nie opisano. Napisz, które trzy przedmioty mają potwierdzoną obecność, który ma potwierdzony brak i które pozostają nieustalone. Nie wnioskuj o aktualnym wykazie z samej obecności. Nie utożsamiaj „nie sprawdzono” z „nieobecny”.
+
+**Zadanie C — zakres poprawki.** Wcześniejszy pełny wykaz obejmuje K, L i M. Późniejszy projekt o niepotwierdzonym statusie wymienia L i N. Napisz dwie możliwe interpretacje zakresu dokumentu: pełne zastąpienie po ewentualnym zatwierdzeniu albo częściowa zmiana. Następnie uzasadnij, dlaczego bez ustalenia zakresu i statusu nie można zapisać, że K i M wykreślono. Nie ustalaj samodzielnie ostatecznego katalogu.
+
+**Zadanie D — komunikat.** Autor notatki do organizatora napisał: „Na nowszym wykazie jest mniej rzeczy, więc wszystkie brakujące należy usunąć, a obecne w teczce zaliczyć do planu”. Zastąp tę wypowiedź trzema lub czterema neutralnymi zdaniami. Zaznacz różnicę między zakresem listy, obecnością przedmiotu i potwierdzoną instrukcją, wskaż braki, a na końcu sformułuj pytanie do osoby odpowiedzialnej. Nie sugeruj zastosowania praktyki w odniesieniu do rzeczywistej opieki.
+
+### ✅ Klucz i informacja zwrotna
+
+A: obie listy mają po pięć elementów. Część wspólna to Q i R, liczebność 2. Suma unikalnych symboli ma 5 + 5 − 2 = 8 elementów. Wyłącznie w V1: P, S, T. Wyłącznie w V2: U, W, X. Ich obecność w tylko jednej liście świadczy o różnicy zakresu wykazów; status V2 nie pozwala ustalić, które zmiany są potwierdzone.
+
+B: P, Q i U są potwierdzone jako obecne; S jest potwierdzony jako nieobecny. R, T, W, X pozostają nieustalone. W modelu zadania wszystkie osiem symboli pochodzi z porównanych wykazów; obecność przedmiotów nie ustala statusu planu.
+
+C: jeżeli późniejszy dokument zostałby potwierdzony jako pełne zastąpienie, jego zakres wynosiłby L i N. Jeżeli jest poprawką częściową, może dotyczyć wyłącznie wskazanych pozycji, a pozostałe nie są w nim rozstrzygane. W tym scenariuszu projekt nie ma potwierdzonego statusu, a z pominięcia K i M nie wynika samoistna decyzja o ich wykreśleniu.
+
+D: „Nowszy wykaz ma inny zakres, ale nie ustalono, czy jest potwierdzonym pełnym planem. Obecność przedmiotów w teczce nie stanowi potwierdzenia ich aktualnego ujęcia. Status niewymienionych pozycji pozostaje do wyjaśnienia. Który dokument obowiązuje oraz czy jest pełnym wykazem lub częściową poprawką?”. Dopuszczalne jest odrębne pytanie o konkretny symbol przy zachowaniu tego samego zakresu informacji.
+
+### 📋 Rubryka
+
+Po trzy punkty za poprawne wyznaczenie części wspólnej i sumy zbiorów, za odróżnienie obecności od nieobecności i nieustalonego statusu, za rozróżnienie pełnego zastąpienia i częściowej poprawki, oraz za neutralną notatkę z właściwym pytaniem. Maksimum 12 punktów. Trzy punkty oznaczają kompletność i uzasadnienie, dwa drobną nieścisłość, jeden częściowe zrozumienie, zero brak realizacji. Wynik jest informacją o wykonaniu papierowego zadania, nie uprawnieniem do modyfikowania opieki. W przypadku sugerowania rzeczywistych zmian terapii lub opóźniania pomocy prowadzący zatrzymuje ćwiczenie, wyjaśnia granice roli i kieruje na ponowną ocenę organizacyjną.
+
+### Źródła dodatkowe do rozdziału 7
+
+5. WHO, [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), 20.06.2019, międzynarodowy raport techniczny o znaczeniu informacji, odpowiedzialności i współpracy podczas przejść między miejscami opieki.
+6. GOLD, [Global Strategy 2027 v1.1](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=85), międzynarodowe zalecenia dotyczące m.in. odpowiedniego profesjonalnego instruktażu i indywidualizacji; bez stosowania schematów terapeutycznych.
+7. GINA, [Strategy Report 2026](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=118), międzynarodowe zalecenia, część edukacyjna i znaczenie partnerstwa; nie jest to podstawa uczniowskiego doboru leków.
+8. WHO, globalny kanał edukacyjny, [Medication Without Harm](https://www.youtube.com/watch?v=MWUM7LIXDeA), 6.10.2017, angielskojęzyczny materiał kampanii bezpieczeństwa.
+9. WHO, [Medication Without Harm (with voice over)](https://www.youtube.com/watch?v=DkwKdl7cC68), 19.09.2022, wariant z narracją, materiał o współodpowiedzialności za bezpieczeństwo; nie zastępuje konsultacji.
+10. Pacjent.gov.pl, Polska, [POChP — zawalcz o swoje płuca](https://pacjent.gov.pl/pochp-zawalcz-o-swoje-pluca), źródło publicznej edukacji wskazane także w podstawowej lekcji.
+
+Adresy i publiczne opisy sprawdzono 25.12.2026. Nagrania nie zostały odtworzone w całości ani skopiowane. Nie potwierdzono praw do ich osadzania. Materiały społecznościowe służą krytycznej lekturze, nie nauczaniu techniki urządzeń lub ustalaniu terapii. Recenzja pulmonologiczna i dydaktyczna oraz render diagramu po imporcie do Moodle pozostają niepotwierdzone.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD. 2027 report, v1.1. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
