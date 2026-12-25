@@ -1,0 +1,83 @@
+::ENDO6_5_01::Który wzór odpowiada CCCR?
+{
+=Iloraz UCa/SCa pomnożony przez SCr/UCr #CCCR jest ilorazem klirensów, wykorzystuje cztery składowe.
+~Iloraz UCa/UCr bez danych surowicy #Sprawdź pochodzenie danych, wzór i jednostki.
+~Suma UCa i SCa #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_02::Dlaczego jednostki powinny być zgodne w parze tej samej substancji?
+{
+=Aby iloraz był bezwymiarowy i porównywalny #Skale liczbowe muszą odpowiadać tym samym jednostkom przed dzieleniem.
+~Aby wynik był zawsze równy zero #Sprawdź pochodzenie danych, wzór i jednostki.
+~Aby wapń i kreatynina były tą samą substancją #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_03::Karta A ma UCa 6, SCa 3, SCr 2 i UCr 120, w zgodnych jednostkach. Wynik CCCR to:
+{
+=1/30 czyli około 0,0333 #Dwa ilorazy to 2 oraz 1/60.
+~2 #Sprawdź pochodzenie danych, wzór i jednostki.
+~20 #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_04::A i B mają odmienne składniki, ale jednakowy CCCR. Co z tego wynika?
+{
+=Jednakowe są iloczyny dwóch ilorazów #Równość wyniku pochodnego nie potwierdza równości składowych.
+~Wszystkie stężenia muszą być jednakowe #Sprawdź pochodzenie danych, wzór i jednostki.
+~Rozpoznanie obu osób jest takie samo #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_05::W C nie podano UCr. Co zrobić?
+{
+=Oznaczyć brak i nie liczyć kompletnego wskaźnika #Brak danych nie jest konkretnym odczytem.
+~Użyć zera jako mianownika #Sprawdź pochodzenie danych, wzór i jednostki.
+~Przepisać UCr z karty A #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_06::W D SCr pochodzi z innej sesji. Czy można przedstawić rachunek jako aktualny CCCR sesji D?
+{
+=Nie, brakuje zgodnej pary #Wynik musi mieć udokumentowane pochodzenie ze zgodnego zestawu.
+~Tak, ponieważ liczba jest dodatnia #Sprawdź pochodzenie danych, wzór i jednostki.
+~Tak, jeśli wynik wygląda znajomo #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_07::W fikcyjnym modelu 1000 mJCr/L odpowiada 1 JCr/L. Jak zapisać 2000 mJCr/L w JCr/L?
+{
+=2 JCr/L #Przeliczamy modelową jednostkę mili przez podzielenie przez 1000.
+~2000 JCr/L #Sprawdź pochodzenie danych, wzór i jednostki.
+~0,002 JCr/L #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_08::W E błędnie podstawiono 2000 zamiast 2, bez konwersji. Jak zmienił się rachunek?
+{
+=Jest tysiąckrotnie większy #SCr znajduje się w liczniku tego ilorazu.
+~Nie zmienił się #Sprawdź pochodzenie danych, wzór i jednostki.
+~Jest tysiąckrotnie mniejszy #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_09::Czy CCCR jest samym stężeniem wapnia w moczu?
+{
+=Nie, jest bezwymiarowym stosunkiem klirensów #Stężenie, ilość i iloraz klirensów to odrębne wielkości.
+~Tak, jest ilością wydalonego wapnia #Sprawdź pochodzenie danych, wzór i jednostki.
+~Tak, jest stężeniem surowicy #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_10::Czy poprawny CCCR stanowi samodzielne rozpoznanie FHH lub PHPT?
+{
+=Nie, wyniki mogą się nakładać i wymagają kontekstu #Wytyczne podkreślają ograniczenia interpretacji pojedynczego wskaźnika.
+~Tak, zawsze #Sprawdź pochodzenie danych, wzór i jednostki.
+~Tak, jeśli obliczono bez kalkulatora #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_11::Które informacje należy zachować obok wyniku?
+{
+=Składowe, jednostki, materiał, sesję i ograniczenia #Odtwarzalność rachunku zależy od danych źródłowych.
+~Tylko zaokrąglony wynik #Sprawdź pochodzenie danych, wzór i jednostki.
+~Wyłącznie domniemaną przyczynę #Powróć do granic rachunku oraz interpretacji.
+}
+
+::ENDO6_5_12::Jaką funkcję ma wykład ESE w tym zadaniu?
+{
+=Edukacyjną, w odniesieniu do formalnych dokumentów #Materiał edukacyjny nie jest samodzielnym rozpoznaniem ani uprawnieniem.
+~Nadaje uprawnienia do wykonywania badań #Sprawdź pochodzenie danych, wzór i jednostki.
+~Zastępuje ocenę indywidualnej osoby #Powróć do granic rachunku oraz interpretacji.
+}
