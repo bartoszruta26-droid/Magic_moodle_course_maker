@@ -72,3 +72,136 @@ Na odbiór barwy wpływają oświetlenie, zabarwienie skóry i to, czy oceniamy 
 5. National Health Service. [Blue or grey skin or lips (cyanosis)](https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/) [Internet; cyt. 4 gru 2026]. Oficjalna informacja publiczna z Wielkiej Brytanii, EN. Do omówienia widoczności barwy przy różnych odcieniach skóry; nie przenosimy numerów ani organizacji ścieżki NHS do Polski.
 
 Materiały są tekstowe; nie kopiowano grafik ani nagrań. Niezależna recenzja kliniczna i sprawdzenie lekcji w Moodle pozostają otwarte.
+## 5. 🧭 Widoczny rysunek żylny, ciągłość i kierunek przepływu
+
+**Czas pracy: 105 minut.** Uzupełniamy zapowiedziany na początku lekcji, dotychczas nierozwinięty temat krążenia obocznego. Przedmiotem warsztatu jest rozróżnienie opisu powierzchni klatki piersiowej od wniosku o drodze odpływu krwi. Materiał nie jest instrukcją badania żył ani rozpoznawania przyczyny ich widoczności. Pracujemy na tekstowych kartach abstrakcyjnych sieci, które nie przedstawiają żadnej osoby, fotografii, anatomii w skali ani wartości klinicznych. Nie wykonujemy ucisku naczyń, prób oddechowych, badań obrazowych, manipulacji ciałem ani samodzielnych pomiarów. 
+
+### 5.1. Cele i teoria: cztery poziomy informacji
+
+Po zajęciach uczestnik potrafi:
+
+- wytłumaczyć znaczenie pojęcia drogi obocznej odpływu i dlaczego widoczna linia nie wystarcza do jej potwierdzenia;
+- oddzielić zakres widoczności, geometrię kształtu, udokumentowaną ciągłość oraz informację o kierunku przepływu;
+- odczytać dwa różne modele ukrytych połączeń dające ten sam rysunek powierzchni;
+- obliczyć mianownik porównania fragmentów na kompletnych oraz częściowych kartach;
+- przekazać obserwację bez przypisywania mechanizmu, a w fikcyjnej sytuacji alarmowej bez opóźniania wezwania pomocy.
+
+Żyła główna górna uczestniczy w powrocie krwi z górnej części ciała do prawego przedsionka. Przy zaburzeniu odpływu w określonych warunkach mogą rozwijać się drogi oboczne. Ich przebieg, rozwój i znaczenie zależą od rzeczywistych stosunków anatomicznych i hemodynamicznych. W piśmiennictwie specjalistycznym dotyczącym zespołu żyły głównej górnej opisuje się m.in. uwidocznienie żył ściany klatki piersiowej oraz współistnienie obrzęku okolicy twarzy i szyi czy dolegliwości oddechowych [6–8]. Rysunek żylny jest jednak obserwacją powierzchni, nie kompletnym obrazem naczyń. Nie przypisujemy na jego podstawie rozpoznania ani wykluczenia zespołu, stopnia niedrożności, jej lokalizacji lub przyczyny. Nie określamy również kierunku przepływu według kierunku, w którym nachylona jest widoczna linia.
+
+Rozróżniamy cztery zdania, których nie wolno stosować zamiennie:
+
+| Poziom | Przykład zdania o fikcyjnej karcie | Czego nadal nie wiadomo |
+| --- | --- | --- |
+| Widoczność | Na polu A widoczne są dwa fragmenty. | Czy istnieją inne, niewidoczne fragmenty? |
+| Geometria | Fragmenty zbliżają się do punktu B. | Czy mają wspólne połączenie? |
+| Topologia | Na pełnym, abstrakcyjnym modelu A ma połączenie z B. | Czy w tym połączeniu występuje ruch i w którą stronę? |
+| Kierunek | Odrębna karta modelu zawiera strzałkę A → B. | Jaka jest wielkość ruchu, przyczyna i warunki jego obserwacji? |
+
+W badaniu rzeczywistym połączenia i przepływ są zagadnieniami kompetentnej oceny klinicznej, a wskazania oraz dobór badań należą do uprawnionego zespołu. Nasz papierowy model nie imituje badania dopplerowskiego ani żadnej metody obrazowania. Podkreśla tylko logiczne ograniczenie jednego rodzaju informacji. Dlatego nie wolno uzupełniać brakujących strzałek wyobrażoną drogą krwi. 
+
+### 5.2. 🔍 Przykład rozwiązany: identyczny rysunek, różna sieć
+
+Prowadzący przygotowuje sześć prostych kart papierowych. Na jednej stronie jest przedstawienie powierzchni: trzy pola A, B i C. W każdym występuje widoczny odcinek. Pole B wygląda na miejsce, w którym linie zbiegają się blisko siebie. Na odwrocie, dostępnym dopiero przy omówieniu, jest pełny abstrakcyjny graf. Karty opisują dwa niezależne, fikcyjne światy P oraz Q. Nie są uproszczonymi schematami poszczególnych żył człowieka.
+
+| Element dostępny obserwatorowi | P | Q |
+| --- | --- | --- |
+| Odcinek od A do brzegu pola B | widoczny | widoczny |
+| Odcinek od C do brzegu pola B | widoczny | widoczny |
+| Wnętrze pola B | zasłonięte | zasłonięte |
+| Informacja o ruchu | brak | brak |
+| Liczba widocznych odcinków | 2 | 2 |
+
+W pełnym modelu P pierwszy fragment ma połączenie z drugim przez węzeł B. W modelu Q fragment kończący się przy B prowadzi do ukrytego punktu D, a drugi do odrębnego punktu E. W obu przypadkach powierzchnia wygląda tak samo, bo pozostałe fragmenty są zasłonięte. Nie można z niej rozstrzygnąć, czy od A do C istnieje połączenie. Nie można też przypisać modelowi P kierunku A → C. Pełny graf P można opatrzyć strzałką A → C, strzałką C → A lub informacją o braku ruchu: warstwa geometrii pozostanie taka sama. Są to możliwe warianty umownego zadania, a nie twierdzenia o tym, że wszystkie są fizjologicznie równoważne.
+
+```mermaid
+flowchart TD
+    V["Wspólna powierzchnia: dwa fragmenty, pole B zasłonięte"] --> P["Model P: A połączone przez B z C"]
+    V --> Q["Model Q: A kończy się w D, C w E"]
+    P --> P1["Kierunek w modelu nadal niepodany"]
+    Q --> Q1["Brak potwierdzenia wspólnej drogi"]
+    P1 --> O["Opisz widoczne fragmenty, ograniczenie, granice wniosku"]
+    Q1 --> O
+```
+
+**Odpowiednik tekstowy:** wspólny widok może mieć co najmniej dwa różne pełne wyjaśnienia. P łączy A i C, natomiast Q nie. Żaden widok nie zawiera informacji o kierunku. Wniosek obserwatora ma pozostać wspólny obu światom, a więc opisywać dwa widoczne fragmenty i zasłonięte pole. 
+
+Prawidłowy zapis przed odkryciem modelu brzmi: „Dwa fragmenty liniowe w polach A i C dochodzą do granicy nieocenionego pola B; ciągłości między nimi i kierunku ruchu nie ustalono”. Niepoprawny zapis brzmi: „Potwierdzono połączenie A z C i odpływ do C”. Nawet jeśli później karta P okaże się prawdziwa w grze, wcześniejszy wniosek pozostawał nieuzasadniony na podstawie dostępnych danych. Trafienie odpowiedzi przez zgadywanie nie jest właściwą metodą dokumentacji.
+
+### 5.3. 📋 Porównanie widoczności a zmiana stanu
+
+W drugim przykładzie prowadzący podaje dwa opisy tego samego fikcyjnego modelu. Jest sześć ponumerowanych pól: A–F. Kod **W** oznacza widoczny fragment, **N** oznacza pole ocenialne, na którym fragmentu nie opisano, a **U** pole nieocenialne. W odniesieniu do karty papierowej N mówi tylko o danym widoku, nie o rzeczywistej nieobecności naczynia.
+
+| Pole | Widok T1 | Widok T2 |
+| --- | --- | --- |
+| A | W | W |
+| B | W | W |
+| C | N | N |
+| D | N | U |
+| E | U | W |
+| F | U | W |
+
+W T1 ocenialne są cztery z sześciu pól, a w T2 pięć z sześciu. Liczba pól z fragmentem wynosi odpowiednio 2 i 4. Odsetek pól z fragmentem wśród ocenialnych wynosi 2/4 = 50% oraz 4/5 = 80%. Jednak wspólny zakres ocenialny obejmuje tylko A, B i C. W nim oba widoki zawierają 2/3 pól z fragmentem. Zatem nie wolno twierdzić, że liczba zmienionych fragmentów wzrosła o dwa: E i F były wcześniej nieocenialne. Nie można też twierdzić, że cały model pozostaje niezmienny, ponieważ wspólne porównanie nie obejmuje D–F. 
+
+Rozróżniamy więc liczbę fragmentów zapisanych w obecnym materiale od liczby fragmentów, których pojawienie się udokumentowano w porównywalnym zakresie. Sam wynik 80% opisuje jedynie kartę. Nie jest wskaźnikiem medycznym, nie ma progu alarmowego i nie może służyć do klasyfikacji widoczności żył u pacjenta.
+
+Prowadzący odkrywa dodatkową kartę T1-v2: E było ocenialne bez widocznego fragmentu, natomiast F nadal U. Jest to korekta dokumentacji wcześniejszego momentu, nie nowa obserwacja T3. Ponownie liczymy T1: pięć pól ocenialnych, 2/5 = 40%. Wspólne pola z T2 to A, B, C i E. T1 ma 2/4 widoczne, T2 ma 3/4. Jedna różnica dotyczy E, przy umownej zgodności warunków porównania. Nadal nie wiadomo, czy różnica w materiale wynika ze zmiany samego modelu, warunków oglądania lub innego ograniczenia. Aby nadać jej znaczenie, trzeba najpierw ustalić jakość porównywalności, a w praktyce klinicznej pozostawić interpretację właściwej osobie.
+
+### 5.4. Warsztat krok po kroku
+
+**Materiały:** wydrukowane powyższe tabele, kartki z literami A–F, trzy oddzielne arkusze „widok”, „pełny model” i „meldunek”, długopis oraz kartka zasłaniająca część modelu. Nie potrzeba żadnego sprzętu medycznego. Osoby pracują na papierze, nie odgrywają objawów.
+
+1. **0–15 min:** odczytaj cele, słownik i cztery poziomy informacji. Każdy student zapisuje własnymi słowami różnicę między widocznością, ciągłością i kierunkiem. 
+2. **15–35 min:** rozwiąż P i Q w parze, nie zaglądając do opisu ukrytych połączeń. Zapisz tylko twierdzenia prawdziwe w obu światach. Po ujawnieniu pełnych kart podkreśl innym znakiem te informacje, których wcześniej nie dało się znać.
+3. **35–55 min:** policz wyniki T1 i T2. Obok każdej liczby dopisz zakres oraz mianownik. Nie zapisuj U jako N. Odczytaj T1-v2 dopiero po wykonaniu pierwszego porównania i zachowaj pierwotną wersję obliczeń obok skorygowanej.
+4. **55–75 min:** wykonaj zadania samodzielne, a następnie wymień kartę z drugą osobą. Odbiorca wskazuje, które zdania są obserwacjami, które informacją z innej karty, które obliczeniem, a które nieuzasadnionym wnioskiem.
+5. **75–90 min:** przećwicz neutralny meldunek i kartę priorytetu. Prowadzący opisuje w tekście fikcyjne nagłe pogorszenie oddechu i kontaktu. Zadanie dotyczące sieci zostaje przerwane; student zgłasza samą zmianę oraz czas właściwemu symulowanemu odbiorcy. W sytuacji rzeczywistego bezpośredniego zagrożenia w Polsce właściwe numery to 112 lub 999 [3]. Nie wykonujemy rzeczywistego połączenia na zajęciach.
+6. **90–105 min:** sprawdź klucz i rubrykę, popraw jedno nieuzasadnione zdanie, porównaj źródła z różnych krajów. Zakończ krótkim podsumowaniem, czego nadal nie można stwierdzić.
+
+W ćwiczeniu meldunek ma zakres: identyfikator karty, moment i źródło, widoczna cecha oraz ograniczenie, istotna zmiana i status przekazania. Nie zawiera danych osobowych, zdjęć, przypuszczalnej diagnozy ani zaleceń terapii. Gdy opis dotyczy alarmu, pierwszym zdaniem jest informacja o nagłej zmianie. Odbiorca potwierdza w symulacji jej przyjęcie. W rzeczywistej sytuacji nie należy opóźniać pomocy dla dokończenia tabeli, ustalenia przyczyny lub nauczenia się nazwy naczynia.
+
+### 5.5. 📝 Zadania do samodzielnego rozwiązania
+
+1. Na karcie R widoczne są dwa fragmenty przy granicy pola, którego wnętrze pozostaje zasłonięte. Student napisał „żyły połączone, przepływ kieruje się ku dołowi”. Wypisz dwie osobne luki w uzasadnieniu i podaj poprawne zdanie.
+2. Pełny graf papierowy R1 zawiera połączenie A–B–C, a R2 A–B–D oraz C–E. Odczyt powierzchni w obu kartach pokazuje jedynie A i C. Czy wspólny widok dowodzi drogi między A i C? Co by zmieniło udostępnienie pełnej karty R1 bez strzałek?
+3. Karta K1 ma W, W, N, U, N, U, a karta K2 W, N, N, W, U, W (kolejno A–F). Oblicz pokrycie ocenialne każdej karty i odsetek W wśród ocenialnych. Wyznacz wspólny zakres i liczbę W w tym zakresie. Podaj, które widoczne różnice są porównywalne.
+4. W K1 wersja v2 wyjaśnia pole F jako N. Oblicz pokrycie i odsetek W w nowej wersji. Czy wolno nazwać tę różnicę wynikiem trzeciego oglądania? Jak zmienia się wspólne porównanie z K2?
+5. Prowadzący przekazuje tekst: „nowe, nagłe pogorszenie oddychania, osoba ma trudność z wypowiedzeniem zdania; chwila 7 w symulacji”. Kolega prosi o dokończenie identyfikacji linii. Zapisz priorytet, krótki meldunek i to, czego nadal nie wiadomo. Nie wykonuj rzeczywistych działań medycznych.
+
+### 5.6. ✅ Klucz i rubryka
+
+1. Widoczne zbliżenie nie przesądza o połączeniu, a geometria nie dostarcza kierunku. Poprawnie: „Dwa fragmenty na granicy nieocenionego obszaru; ciągłość i kierunek nieustalone”.
+2. Nie. R1 ma połączenie A z C, R2 nie. Ujawnienie pełnego R1 potwierdza połączenie wyłącznie w tym modelu, ale strzałki nie są podane. Nie wolno ich dopisać.
+3. K1: 4/6 = 66,7% pokrycia, 2/4 = 50% W. K2: 5/6 = 83,3% pokrycia, 3/5 = 60% W. Wspólne A, B, C: 2/3 W i 1/3 W. B jest jedynym polem z porównywalną różnicą opisu W → N; D i F były wcześniej U, E obecnie U. Wnioski nie dotyczą rzeczywistych naczyń.
+4. K1-v2: 5/6 = 83,3% pokrycia, 2/5 = 40% W; korekta wcześniejszego dokumentu, nie nowe oglądanie. Wspólne A, B, C, F: 2/4 i 2/4 W. B zmienia opis W → N, F N → W. Identyczny łączny odsetek nie znosi dwóch różnic na poziomie pól.
+5. Natychmiast przerwać analizę i przekazać alarm właściwą ścieżką. Meldunek: „Chwila 7: nagłe pogorszenie oddychania i trudność wypowiedzenia zdania; przyczyny nie ustalono. Przekazuję pilnie”. Nie czekać na identyfikację linii. Nie ustalono przyczyny ani stanu naczyń.
+
+| Element oceny | Punkty |
+| --- | ---: |
+| Zadanie 1: obie luki i poprawny opis | 2 |
+| Zadanie 2: dwa modele i brak kierunku | 2 |
+| Zadanie 3: pokrycie, oba mianowniki, wspólne pola oraz różnica B | 3 |
+| Zadanie 4: właściwa wersja, przeliczenie i dwie różnice mimo równego wyniku | 3 |
+| Zadanie 5: priorytet oraz meldunek bez diagnozy | 2 |
+| **Razem** | **12** |
+
+W ocenie częściowej zadania 3 i 4 przyznaj po jednym punkcie za każdy z trzech wskazanych składników. W zadaniach 1, 2 i 5 po jednym za każdą wskazaną kompetencję. Wymaga poprawy każdy meldunek opóźniający pomoc lub przypisujący diagnozę, niezależnie od punktów za obliczenia. Informacja zwrotna ma wskazywać konkretny fragment zapisu i proponować jego bezpieczniejszą wersję. Nie oceniamy wyglądu człowieka ani wykonania badania.
+
+### 5.7. Słownik i źródła rozszerzenia 🌍
+
+**Topologia modelu** – układ połączeń między punktami, niezależnie od sposobu narysowania. **Droga oboczna** – alternatywna droga przepływu krwi; jej rzeczywiste znaczenie nie wynika z papierowej ilustracji. **Obserwacja powierzchniowa** – opis tego, co dostępne w określonych warunkach oglądania. **Nieocenialne** – brak dostatecznego widoku, a nie potwierdzony brak cechy. **Wspólny zakres** – pola ocenialne w obu porównywanych kartach. **Korekta** – poprawienie zapisu źródłowego, nie automatycznie nowa obserwacja.
+
+Materiały sprawdzono 25 grudnia 2026 r. Linki międzynarodowe służą porównaniu języka i zakresu informacji. Materiał specjalistyczny nie jest przepisem dla kursanta, źródło edukacji publicznej nie zastępuje wytycznych klinicznych, a obcej organizacji ratownictwa nie przenosimy do Polski. Nie kopiowano obrazów lub nagrań.
+
+6. [Advanced imaging and management of superior vena cava syndrome](https://journals.sagepub.com/doi/full/10.1177/1358863X251346737), 2025, EN, czasopismo Vascular Medicine. Literatura specjalistyczna: widoczność żył a ocena głębokich dróg odpływu.
+7. [Contemporary management of superior vena cava syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC13098589/), 2026, EN, PubMed Central. Materiał dla nauczyciela dotyczący zróżnicowanego obrazu zespołu; nie korzystamy z opisów interwencji.
+8. Chinese Society of Clinical Oncology, [materiał o 上腔静脉综合征](https://www.csco.org.cn/cn/ncontent.aspx?oid=8415), 2017, ZH. Materiał historyczny towarzystwa klinicznego: słownictwo dotyczące dróg obocznych; aktualną ocenę pozostawia się zespołowi.
+9. Polska, Akademia NFZ, [Pomoc medyczna w nocy, w weekend i święta](https://akademia.nfz.gov.pl/artykuly/pomoc-medyczna-w-nocy-w-weekend-i-w-swieta/), PL. Instytucjonalne rozróżnienie pomocy planowej i sytuacji nagłej.
+10. Czechy, NZIP, [Dušnost](https://www.nzip.cz/rejstrikovy-pojem/65), CS. Odnajdź definicję odczucia duszności; odróżnij ją od widocznego znaku.
+11. Słowacja, VšZP, [Ťažké dýchanie](https://www.vszp.sk/tazke-dychanie/), SK. Zwróć uwagę, że sytuacja nagła ma inny priorytet niż planowe wyjaśnianie.
+12. Rosyjskojęzyczny portal MSD, [Обследование органов сердечно-сосудистой системы](https://www.msdmanuals.com/ru/professional/нарушения-сердечно-сосудистой-системы/подходы-к-пациенту-с-сердечно-сосудистым-заболеванием/обследование-органов-сердечно-сосудистой-системы), RU. Uzupełniające słownictwo fachowe o układzie żylnym; nie jest źródłem do ćwiczenia technik badania.
+13. Australia, Healthdirect, [Shortness of breath](https://www.healthdirect.gov.au/symptoms/shortness-of-breath), EN. Informacja dla ludności o potrzebie niezwłocznej pomocy przy poważnych objawach.
+14. NHS, [Shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/), EN. Porównaj komunikat o trudnościach w mówieniu z neutralnym meldunkiem alarmowym.
+15. NHS, [Tips for breathlessness – YouTube](https://www.youtube.com/watch?v=_YFIUYdyt14), publikacja 2020, EN. Oficjalny materiał społecznościowy zidentyfikowany według publicznej metryki. Zadanie medialne: odróżnij temat filmu dotyczącego łagodzenia duszności od informacji o nagłym zagrożeniu w źródle 14. Nie odtwarzano ani nie kopiowano materiału, nie wykonujemy pokazanych ćwiczeń; porównujemy wyłącznie tytuł, wydawcę, opis i ograniczenia zastosowania.
+
+**Kontrola przed zakończeniem:** czy umiesz opisać widoczny fragment, powiedzieć, czego nie oceniono, nie dopisać strzałki i zachować priorytet bezpieczeństwa? Jeśli tak, kompetencja dotyczy rzetelnej obserwacji i komunikacji, nie ustalania choroby. Materiał wymaga niezależnej recenzji klinicznej przed stosowaniem w szkoleniu, a import i renderowanie w Moodle nie zostały sprawdzone.
+
