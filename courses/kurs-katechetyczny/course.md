@@ -2110,7 +2110,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.8. Relacja darów Ducha do cnót kardynalnych
 - Plik: `37_08_relacja_darow_ducha_do_cnot_kardynalnych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (547 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](37_08_relacja_darow_ducha_do_cnot_kardynalnych.md)
 
 #### 37.9. Relacja darów Ducha do cnót teologalnych
 - Plik: `37_09_relacja_darow_ducha_do_cnot_teologalnych.md`
