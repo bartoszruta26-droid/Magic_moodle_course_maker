@@ -1515,7 +1515,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.9. Chrzest w nauczaniu Apostołów
 - Plik: `26_09_chrzest_w_nauczaniu_apostolow.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (582 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](26_09_chrzest_w_nauczaniu_apostolow.md)
 
 #### 26.10. Praktyka chrztu w Kościele pierwotnym
 - Plik: `26_10_praktyka_chrztu_w_kosciele_pierwotnym.md`
