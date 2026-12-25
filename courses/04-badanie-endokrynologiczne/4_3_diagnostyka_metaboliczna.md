@@ -1155,6 +1155,102 @@ W wybranych grupach pacjentów z podejrzeniem MASLD stosuje się nieinwazyjne al
 
 Wynik pośredni lub wysoki może wymagać dalszej oceny, na przykład elastografii lub konsultacji specjalistycznej. Nie należy wyciągać wniosków o zaawansowaniu włóknienia wyłącznie na podstawie ALT.
 
+#### 9.4.1. 🧮 Pracownia: wynik złożony nie jest bezpośrednim pomiarem włóknienia
+
+**Czas:** 105 minut. **Forma:** teoria i analiza papierowych kart algebraicznych, wyłącznie na danych sztucznych. W pracowni nie wykonuje się oznaczeń laboratoryjnych, nie używa kalkulatora klinicznego i nie oblicza ryzyka dla siebie ani innych uczestników. Przykładowa funkcja Q jest autorskim modelem matematycznym bez jednostek medycznych, progów klinicznych lub znaczenia diagnostycznego. Nie służy obliczaniu rzeczywistego FIB-4.
+
+##### Cel i teoria
+
+Uczestnik potrafi odróżnić wynik oznaczenia od wyniku obliczanego na podstawie kilku danych, rozpoznać wpływ pojedynczego składnika na wartość funkcji, przedstawić dwa odmienne zestawy wejściowe skutkujące identycznym wynikiem złożonym oraz określić sytuacje, kiedy nie ma podstaw do odtworzenia wiarygodnego wyniku złożonego. Rozumie również różnicę między zmianą odczytu, zmianą cechy demograficznej, zmianą metody i zmianą stanu tkanki.
+
+W endokrynologii ocena czynników metabolicznych często łączy informacje o różnych układach organizmu. W diagnostyce stłuszczeniowej choroby wątroby związanej z dysfunkcją metaboliczną (MASLD) ważny jest między innymi problem współistnienia włóknienia. Nie oznacza to, że każdy parametr opisujący aktywność aminotransferaz mierzy objętość tkanki włóknistej, ani że ilość tłuszczu i stopień włóknienia to jedna wielkość. ALT i AST to wyniki aktywności enzymów, które należy interpretować w odpowiednim kontekście biologicznym. Liczba płytek krwi stanowi odrębny parametr hematologiczny, a wiek jest informacją o czasie życia, nie wynikiem oznaczenia enzymatycznego. FIB-4 łączy te dane w jeden model, którego zastosowania i ograniczenia określają wytyczne [W1–W3].
+
+Wytyczne EASL–EASD–EASO z 2024 r. [W1] przedstawiają wieloetapowe podejście do oceny ryzyka włóknienia w określonych grupach klinicznych. Różne metody nieinwazyjne dostarczają informacji o różnych właściwościach lub procesach. Wynik obliczany z danych krwi nie jest obrazem mikroskopowym tkanki. Wynik elastografii opisuje inną właściwość, a jego interpretacja również zależy od kontekstu i ograniczeń pomiaru. Nie wyprowadzamy stopnia włóknienia ani przyczyny zaburzeń z jednego wskaźnika. W rzeczywistej opiece o zastosowaniu modelu, doborze dalszych badań i interpretacji decyduje kompetentny zespół zgodnie z bieżącymi zaleceniami. Opisywane poniżej liczby dotyczą wyłącznie symbolicznych żetonów, nie wartości laboratoryjnych.
+
+Należy rozdzielić trzy pojęcia: poprawność obliczenia oznacza, że zastosowano zdefiniowaną funkcję do odpowiednich danych; wiarygodność danych wejściowych wymaga rozpoznania ich źródła, jednostek, czasu i możliwych zakłóceń; trafność interpretacji wymaga wiedzy, do jakiej populacji i celu odnosi się model. Nawet rachunek wykonany bezbłędnie nie naprawi niepasujących danych wejściowych. Nawet wiarygodne dane i poprawny rachunek nie pozwolą automatycznie rozszerzyć modelu na wszystkie osoby lub przyczyny choroby.
+
+##### Model Q: cztery niezależnie opisane składniki
+
+Każda karta gry zawiera cztery dodatnie liczby A, B, C i D. A i B tworzą licznik, C oraz pierwiastek z D tworzą mianownik. Dodatkowo dokumentacja ma identyfikator zdarzenia i wersję. Funkcja dydaktyczna ma postać:
+
+**Q = (A × B) / (C × √D)**
+
+Wszystkie liczby są bezwymiarowymi, małymi znakami liczbowymi w grze, a nie wiekiem, stężeniem, aktywnością enzymów ani liczbą komórek krwi. Pracownia pokazuje jedynie ogólną strukturę zależności iloczynu i ilorazu wieloskładnikowego. Nie ustalamy progów Q. Uczestnik nie przypisuje liter rzeczywistym badaniom; obliczone Q nie jest możliwe do interpretacji jako medyczna skala. W modelu obowiązuje reguła: wszystkie cztery liczby muszą być dodatnie, przypisane do właściwego zdarzenia i dostępne.
+
+| Karta | A | B | C | D | Q |
+|---|---:|---:|---:|---:|---:|
+| M1 | 6 | 4 | 2 | 4 | ? |
+| M2 | 9 | 4 | 2 | 4 | ? |
+| M3 | 6 | 8 | 4 | 4 | ? |
+| M4 | 6 | 4 | 2 | 16 | ? |
+| M5 | 6 | 4 | 1 | 4 | ? |
+
+**Przykład rozwiązany krok po kroku.** M1: licznik 6×4 = 24, mianownik 2×2 = 4, Q=6. M2: licznik 36, mianownik 4, Q=9. Jedynie A wzrosło z 6 do 9, a wartość Q wzrosła z 6 do 9, o 50%. Matematyczny wzrost wyniku jest bezpośrednio związany ze zmianą tego składnika przy pozostałych niezmienionych danych. Nie jest dowodem zmiany żadnej tkanki. M3: licznik 48, mianownik 8, Q=6, identycznie jak M1 mimo podwojenia B i C. Zatem nie można z równości wyników wywnioskować równości wszystkich składników. M4: licznik 24, mianownik 2×4 = 8, Q=3. Czterokrotny wzrost D skutkuje dwukrotnym wzrostem jego pierwiastka, więc wynik Q maleje o połowę, przy pozostałych składnikach niezmienionych. M5: licznik 24, mianownik 1×2 = 2, Q=12. Zmniejszenie C o połowę zwiększyło Q dwukrotnie. Nie można stosować jednakowej reguły „zmiana o 50% każdej liczby oznacza zmianę Q o 50%”, gdy w modelu są zarówno mnożenie, dzielenie, jak i pierwiastek.
+
+Wyobraźmy sobie, że czytelnik widzi tylko niższą wartość Q w M4 i pisze: „wszystkie parametry uległy obniżeniu”. W tabeli widać dokładnie coś przeciwnego: jedyny zmieniony składnik wzrósł. Inny czytelnik widzi M1 oraz M3 i pisze: „żadna właściwość nie uległa zmianie”. Tymczasem zmieniły się dwa wejścia. Model jest wieloznaczny w kierunku odwrotnym: z jednego Q bez dodatkowych informacji nie można wyznaczyć jednoznacznego zestawu A, B, C i D. W realnej interpretacji wskaźnika złożonego należy odróżnić tę własność matematyczną od zmiany biologicznej. Zachowanie samego wyniku końcowego powoduje utratę informacji o jego składowych.
+
+##### Ta sama skala, lecz nie to samo zdarzenie
+
+Druga paczka dydaktyczna dotyczy jednego abstrakcyjnego obiektu J oraz dwóch zdarzeń E01 i E02. Dopuszczono w modelu obliczenie tylko wtedy, gdy wszystkie cztery wartości dotyczą tego samego zdarzenia i mają wersję zatwierdzoną na karcie. Taka reguła jest celowo uproszczona; nie jest medycznym protokołem dopuszczalnych odstępów czasowych pomiędzy oznaczeniami.
+
+| Dokument | ID zdarzenia | Wersja | A | B | C | D |
+|---|---|---|---:|---:|---:|---:|
+| J1 | E01 | v1 | 6 | 4 | 2 | 4 |
+| J2 | E02 | v1 | 9 | 4 | U | 4 |
+| J3 | E01 | v2 | 6 | 4 | 3 | 4 |
+| J4 | E02 | v2 | 9 | 4 | 2 | 4 |
+
+U oznacza brak składnika. Najpierw dostępne są J1 i J2. Q dla E01 v1 wynosi 6. Dla E02 v1 Q jest **nieobliczalne**, gdyż brakuje C. Podstawienie C=2 ze zdarzenia E01 pozwoliłoby otrzymać wynik liczbowy 9, lecz nie byłby to zatwierdzony wynik dla E02. Nie wolno też podstawiać zera ani średniej z dawnych kart. U nie jest ani zerem, ani uprawnieniem do uzupełnienia danych.
+
+Po otrzymaniu J3 okazuje się, że v2 dla E01 koryguje C z 2 do 3. Zdarzenie pozostaje to samo; nie ma nowej obserwacji w czasie. Q dla E01 v2 wynosi 24/(3×2)=4. Różnica −2 jest zmianą wyniku po korekcie źródła, nie dowodem zmiany obiektu między dwiema chwilami. Trzeba zachować historię wersji, aby nie porównać skorygowanego wyniku ze starym jako dwóch niezależnych odczytów. Kiedy nadchodzi J4, zawiera dotąd brakujące zatwierdzone C dla E02. Q dla E02 v2 wynosi 9. Teraz istnieją dwa wyniki dla odrębnych zdarzeń: E01 v2 = 4 i E02 v2 = 9. Różnica +5 opisuje zmianę funkcji Q dla zatwierdzonych zestawów. Samo jej istnienie nie daje odpowiedzi, dlaczego dane się różnią i czy zmieniła się cecha, której oceną zainteresowany jest odbiorca.
+
+Analogicznie w rzeczywistej dokumentacji FIB-4 może zależeć od aktualnego wieku, aktywności AST i ALT oraz liczby płytek. Zmiana wieku lub zakłócenie składowej niezwiązane z włóknieniem może wpłynąć na obliczony wynik. W źródłach AASLD, EASL i współczesnym konsensusie australijskim [W1–W3] wskazano ograniczenia modelu związane między innymi z wiekiem i warunkami klinicznymi. Nie wnioskujemy o rzeczywistym stopniu włóknienia z samej zmiany wskaźnika, szczególnie gdy nie znamy warunków pomiaru i oceny klinicznej. Nie wyznaczamy zadań diagnostycznych ani terminów kolejnych badań samodzielnie.
+
+```mermaid
+flowchart TD
+  A["Cztery składniki wyniku złożonego"] --> B["Sprawdź ID zdarzenia, wersję, jednostkę"]
+  B --> C{"Czy wszystkie dane pasują i są dostępne?"}
+  C -->|Nie| D["Oznacz brak lub konflikt; nie uzupełniaj przez domysł"]
+  C -->|Tak| E["Odczytaj zatwierdzony wynik lub oblicz model papierowy"]
+  E --> F["Porównaj także składniki i historię zmian"]
+  F --> G["Oddziel zmianę rachunku od zmiany biologicznej"]
+  G --> H["Przekaż ograniczenia do kompetentnego zespołu"]
+```
+
+**Alternatywa tekstowa:** sprawdzić tożsamość zdarzenia, wersję i jednostki czterech składników. Jeśli dane nie są kompletne lub dopasowane, zachować brak lub konflikt. Jeśli pasują, odczytać zatwierdzony wynik (w pracowni: obliczyć abstrakcyjny Q), porównać jego składniki i wersje, nie utożsamiać zmiany rachunku ze zmianą biologiczną. Przekazywać ograniczenia do kompetentnego zespołu. Schemat nie stanowi algorytmu klinicznego.
+
+##### Ćwiczenia i klucz
+
+Przewidziano 15 minut teorii, 25 minut modelu M, 20 minut analizy wersji J, 20 minut zadań indywidualnych, 15 minut wspólnego omówienia i 10 minut informacji zwrotnej. Zajęcia można ukończyć z samą tabelą i opisem tekstowym.
+
+1. Nowa karta N1: A=8, B=3, C=2, D=9. Oblicz Q. Zmień tylko A na 12 i porównaj względną zmianę Q. Co można powiedzieć o pozostałych składnikach?
+2. Karta N2 ma A=8, B=6, C=4, D=9. Porównaj Q z N1. Udowodnij na liczbach, że wynik nie identyfikuje wszystkich wejść.
+3. Dla N1 zmniejsz w hipotetycznej kopii D z 9 na 1. Oblicz Q, następnie wyjaśnij różnicę między działaniem pierwiastka i samego dzielenia przez D.
+4. W fikcyjnym dokumencie K dla E03 z wersji v1 brakuje B, lecz wcześniejszy E02 zawiera B=3. Podaj status wyniku dla E03. Wersja v2 opisuje komplet A=8, B=6, C=2, D=9. Oblicz Q i wyjaśnij, dlaczego aktualizacja nie stanowi nowego zdarzenia.
+5. Przygotuj dwuzdaniowy komunikat dla czytelnika, który widzi większą liczbę w złożonym wskaźniku laboratoryjnym i uważa, że wątroba na pewno bardziej się zwłókniała. Oddziel model od wyniku badania tkanki oraz zapewnij odpowiednią granicę kompetencji, nie udzielając porady indywidualnej.
+
+**Klucz:** 1. N1: 24/6=4; po zmianie A: 36/6=6, wzrost o 50%. Pozostałe wartości są z założenia gry stałe. 2. N2: 48/(4×3)=4, tak samo jak N1 mimo podwojonej wartości B i C. Nie można z równości Q wnioskować o równości wejść. 3. 24/(2×1)=12; wzrost trzykrotny, ponieważ pierwiastek z 9 wynosi 3, a z 1 wynosi 1; nie wzrost dziewięciokrotny. 4. E03 v1 nieobliczalne. E03 v2: 48/(2×3)=8; przybyła informacja o tym samym zdarzeniu, nie nowy pomiar innego zdarzenia. 5. „Wskaźnik złożony zależy od kilku danych i od zakresu zastosowania modelu; jego zmiana sama nie dowodzi progresji włóknienia. Potrzebna jest ocena właściwego zespołu w kontekście całej dokumentacji, nie interpretacja wyłącznie jednej liczby.”
+
+**Rubryka (12 pkt):** 0–2 za teorię różnicy między wynikiem złożonym i pomiarem, 0–2 za przeliczenie N1, 0–2 za porównanie N1/N2, 0–2 za działanie pierwiastka, 0–2 za poprawne powiązanie zdarzenia, wersji i braku, 0–2 za bezpieczną komunikację oraz granice wnioskowania. Dwa punkty — poprawność z uzasadnieniem; jeden — częściowa poprawność; zero — istotny błąd. Próg dydaktyczny 10/12, bez utożsamienia modeli Q z kliniczną oceną lub samodzielnego rozpoznania jako błędu krytycznego. Żadna wartość liczbowa w tej pracowni nie jest celem leczenia ani sugestią kwalifikacji do badania.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+Sprawdzono adresy i dostępne opisy 25.12.2026. Poszczególne wytyczne odnoszą się do określonych populacji i jurysdykcji, w tym do różnych przyczyn choroby wątroby. Korzystamy z nich do rozpoznania pojęć i ograniczeń, nie zestawiając ich progów w jeden uniwersalny algorytm.
+
+- W1. [EASL–EASD–EASO Clinical Practice Guidelines on MASLD (2024)](https://pmc.ncbi.nlm.nih.gov/articles/PMC11299976/) (Europa, EN); zależność interpretacji od kontekstu i wieloetapowa ocena.
+- W2. [AASLD – Why are non-invasive risk scores such as FIB-4 used in clinical practice?](https://www.aasld.org/liver-fellow-network/core-series/why-series/why-are-non-invasive-risk-scores-such-fib-4-used) (USA, EN, 2022); przeznaczenie i ograniczenia modelu.
+- W3. [Assessment of metabolic dysfunction-associated fatty liver disease in primary care: a consensus statement summary](https://pmc.ncbi.nlm.nih.gov/articles/PMC12399053/) (Australia, EN, 2025); zależność od wieku oraz zakłóceń wejść.
+- W4. [Polskie Towarzystwo Leczenia Otyłości – wytyczne 2024, s. 31](https://ptlo.org.pl/resources/data/forms/aktualnosci/258/ws_ptlo_otylosc_2024_final.pdf#page=31) (PL); zastosowanie wyniku złożonego w opiece specjalistycznej.
+- W5. [Česká hepatologická společnost – doplnění doporučeného postupu FIB-4](https://www.ces-hep.cz/file/745/doplneni-dop-postupu-fib-4-schvaleno-05-12-2023.pdf#page=1) (Czechy, CS, dokument zatwierdzony 05.12.2023); rozpoznawanie składowych.
+- W6. [SSVPL – Kompendium mediciny, NAFLD, s. 5](https://ssvpl.sk/wp-content/uploads/2023/01/Kompendium-mediciny_2022_extra.pdf#page=5) (Słowacja, SK, 2022); kontekst starszego dokumentu i różnice terminologii.
+- W7. [Rosyjski rejestr klinicznych zaleceń – choroba wątroby związana z alkoholem](https://cr.minzdrav.gov.ru/view-cr/711_3) (RU, 2025); analiza nazwy i ograniczeń modelu w odmiennej etiologii, bez przenoszenia wskazań.
+- W8. [Chinese Society of Hepatology – Guidelines, version 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC12677420/) (Chiny, ZH/EN); kontekst terminologii i odrębnego opracowania.
+- W9. [Canadian Association for the Study of the Liver – clinical practice guidance](https://pmc.ncbi.nlm.nih.gov/articles/PMC13661159/) (Kanada, EN, 2026); różnice w interpretacji modelu zależnie od kontekstu.
+- 🎬 W10. [EASL MASLD Academy – Module 1: the basics of MASLD](https://www.youtube.com/watch?v=jd9fkn3_9hQ) (Europa, EN, 2026); zweryfikowano publiczny opis programu i kanał instytucjonalny, nie odtwarzano materiału. Fakultatywnie porównać pytanie dotyczące testów nieinwazyjnych w opisie filmu z W1. Nie kopiować filmu ani transkryptu; ćwiczenie zaliczalne na podstawie samych tekstów.
+
+**Mini-słownik:** parametr wejściowy — składnik modelu; wskaźnik złożony — funkcja wielu danych; mianownik — dzielnik w ilorazie; pierwiastek — operacja nieliniowa; wersja dokumentu — zapis historii informacji o zdarzeniu; U — informacja nieznana. Materiał wymaga recenzji klinicznej i dydaktycznej; bez zastosowania medycznego i importu do Moodle.
+
+
 ## 10. Kwas moczowy
 
 ### 10.1. Fizjologia i znaczenie
