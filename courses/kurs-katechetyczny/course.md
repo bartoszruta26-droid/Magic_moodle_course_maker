@@ -5468,7 +5468,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.4. Odpowiedzialność duszpasterska
 - Plik: `99_04_odpowiedzialnosc_duszpasterska.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_04_odpowiedzialnosc_duszpasterska.md)
 
 #### 99.5. Ochrona osób zależnych
 - Plik: `99_05_ochrona_osob_zaleznych.md`
