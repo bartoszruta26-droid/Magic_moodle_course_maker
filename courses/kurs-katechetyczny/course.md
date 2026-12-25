@@ -2310,7 +2310,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.2. Powołanie do świętości
 - Plik: `41_02_powolanie_do_swietosci.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (509 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](41_02_powolanie_do_swietosci.md)
 
 #### 41.3. Powołanie do małżeństwa
 - Plik: `41_03_powolanie_do_malzenstwa.md`
