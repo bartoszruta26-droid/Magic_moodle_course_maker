@@ -3869,7 +3869,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 67.17. Godność, zgoda, poufność, higiena i bezpieczeństwo odwiedzin
 - Plik: `67_17_godnosc_zgoda_poufnosc_higiena_i_bezpieczenstwo_odwiedzin.md`
-- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+- Status: opracowanie praktyczne (676 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](67_17_godnosc_zgoda_poufnosc_higiena_i_bezpieczenstwo_odwiedzin.md)
 
 
 #### 67.18. Warsztaty posługi chorym, praktyka nadzorowana i ocena kompetencji
