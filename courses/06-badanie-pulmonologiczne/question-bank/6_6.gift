@@ -1,0 +1,71 @@
+::PULM_06_06_01_FUNKCJA::Co opisuje laboratoryjne oznaczenie D-dimerów? {
+=Informację związaną z produktami degradacji usieciowanej fibryny.#Sam wynik nie lokalizuje zatoru.
+~Bezpośredni obraz tętnic płucnych.#Oznaczenie nie jest obrazowaniem.
+~Dokładną objętość materiału zatorowego.#Nie jest miarą objętości zatoru.
+}
+
+::PULM_06_06_02_MG_UG::Karta pokazuje 0,76 mg/L FEU. Jaki to zapis w µg/L? {
+=760 µg/L FEU.#Mnożymy przez tysiąc i zachowujemy FEU.
+~0,76 µg/L FEU.#Pominięto zmianę przedrostka.
+~760 µg/L DDU.#Nie wolno zmieniać typu jednostki.
+}
+
+::PULM_06_06_03_NG::Jak zapisać 760 µg/L FEU w ng/mL? {
+=760 ng/mL FEU.#Zmiany przedrostka i objętości równoważą się.
+~0,760 ng/mL FEU.#Nieprawidłowa konwersja.
+~760 ng/mL DDU.#Zmienił się typ bez podstawy.
+}
+
+::PULM_06_06_04_TYP::Karta B ma FEU, karta C DDU, a liczby są równe. Co z tego wynika? {
+=Równe liczby przy różnych rodzajach odniesienia, nie potwierdzono równoważności.#Typ jednostki ma znaczenie.
+~To na pewno identyczne oznaczenia.#Równa liczba nie wystarcza.
+~Można pominąć typ, bo to ta sama wielkość.#Zniknęła ważna informacja.
+}
+
+::PULM_06_06_05_BRAK::Karta D zawiera 0,76 mg/L bez FEU lub DDU. Jaki jest właściwy zapis po zmianie prefiksu? {
+=760 µg/L, typ odniesienia nieustalony.#Zachowujemy brak.
+~760 µg/L FEU z domysłu.#Brak podstaw.
+~760 µg/L DDU z domysłu.#Brak podstaw.
+}
+
+::PULM_06_06_06_NIEROWNOSC::Wartość E to <0,13 mg/L FEU. Jak ją zapisać w µg/L? {
+=<130 µg/L FEU.#Mnożenie przez dodatnią liczbę zachowuje nierówność.
+~130 µg/L FEU.#Usunięto znak i stworzono fałszywą dokładność.
+~>130 µg/L FEU.#Nieprawidłowo odwrócono znak.
+}
+
+::PULM_06_06_07_NIEZERO::Czy zapis poniżej określonej wartości oznacza dokładnie zero? {
+=Nie, określa ograniczenie, a nie dokładne zero.#Nie trzeba zgadywać wartości.
+~Tak, każda nierówność znaczy zero.#Fałszywa precyzja.
+~Tak, jeśli jednostka to FEU.#Typ jednostki nie ustala rzeczywistej wartości.
+}
+
+::PULM_06_06_08_KOPIA::A i B mają ten sam identyfikator oznaczenia, B jest kopią. Ile oznaczeń dokumentują? {
+=Jedno.#Kopia nie jest nowym oznaczeniem.
+~Dwa niezależne oznaczenia.#Pominięto pochodzenie.
+~Zero oznaczeń.#Istnieje raport źródłowy.
+}
+
+::PULM_06_06_09_METODA::A i F podano w FEU, ale użyto różnych metod. Co należy zachować? {
+=Obydwie wartości i nazwy metod oraz ograniczenie porównania.#Jednostka nie rozstrzyga zgodności.
+~Tylko większą wartość.#Usunięto dane i ich pochodzenie.
+~Jedną średnią bez oznaczenia metody.#Utracono różnice analityczne.
+}
+
+::PULM_06_06_10_ARYTMETYKA::A wynosi 0,76 mg/L FEU, F 0,91 mg/L FEU. Jaka jest różnica liczb? {
+=0,15 mg/L FEU, bez dowodu zmiany biologicznej.#Arytmetyka nie usuwa ograniczenia metody.
+~15 mg/L FEU.#Nieprawidłowy rachunek.
+~0,15 mg/L DDU.#Nie wolno zmieniać typu jednostki.
+}
+
+::PULM_06_06_11_KONTEKST::Czy sam wynik D-dimerów zawiera pełną informację o prawdopodobieństwie zatorowości? {
+=Nie, wymaga szerszego kontekstu i zwalidowanego procesu.#Nie wyznaczamy go z papierowych danych.
+~Tak, bez względu na metodę.#Metoda i kontekst są istotne.
+~Tak, jeśli skopiowano wynik do wypisu.#Kopia nie rozstrzyga ryzyka.
+}
+
+::PULM_06_06_12_NOTATKA::Który zapis rzetelnie porządkuje kartę B? {
+=P-01: 760 µg/L FEU, M1, kopia A.#Zachowano typ, metodę i pochodzenie.
+~760 bez jednostki i metody.#Utracono ważne informacje.
+~Nowe oznaczenie P-01 klasyfikuje chorobę.#To kopia, nie podstawowa ocena kliniczna.
+}
