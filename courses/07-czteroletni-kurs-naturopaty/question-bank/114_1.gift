@@ -1,0 +1,71 @@
+::NATU_114_1_01_Dwa_zegary::Czas wykrycia zmieniono z dnia 8 na dzień 3, Z pozostaje w dniu 20. O ile zmienił się odstęp od wykrycia do Z? {
+=Wydłużył się o 5 dni#Poprawnie, zmieniono wyłącznie początek.
+~Wydłużył się o 7 dni#Różnica dat wykrycia to 5.
+~Nie zmienił się#Czas do Z od wspólnego początku się nie zmienił, ale odstęp od wykrycia tak.
+}
+
+::NATU_114_1_02_Staly_koniec::Gdy Z przypada w dniu 20 w obu wariantach, różnica czasu do Z od dnia 0 wynosi {
+=Zero#Końcowe daty są identyczne.
+~Pięć dni#To różnica dat wykrycia w zadaniu A.
+~Dwadzieścia dni#To wartość czasu w każdym wariancie, nie różnica.
+}
+
+::NATU_114_1_03_Rozklad::W zadaniu B wcześniejsze W o 3 dni i późniejsze Z o 4 dni dają różnicę odstępu {
+=7 dni#Obie składowe się dodają.
+~1 dzień#W tym kierunku zmiany się dodają, nie odejmują.
+~12 dni#To pierwotny odstęp w K.
+}
+
+::NATU_114_1_04_Wspolny_start::Której informacji potrzeba, aby odróżnić przesunięcie początku od przesunięcia Z? {
+=Odrębnych dat W i Z względem wspólnego początku#Wtedy można rozdzielić składowe.
+~Jedynie różnicy odstępów#Nie pozwala rozdzielić składowych.
+~Samej liczby wykrytych kopert#Nie opisuje dat Z.
+}
+
+::NATU_114_1_05_Mianownik_P::W P jest 10 zdarzeń Z wśród 100 wszystkich kopert. Odsetek Z w pełnym zbiorze to {
+=10 procent#Licznik 10, mianownik 100.
+~50 procent#To odsetek wśród wykrytych W.
+~20 procent#To udział wykrytych W w P.
+}
+
+::NATU_114_1_06_Mianownik_Q::W Q jest 10 zdarzeń Z wśród 40 kopert z W. Odsetek Z wśród wykrytych W to {
+=25 procent#Odpowiedni mianownik wynosi 40.
+~10 procent#To odsetek Z w pełnym zbiorze.
+~40 procent#To udział wykrytych W w pełnym zbiorze.
+}
+
+::NATU_114_1_07_Rowny_licznik::Identyczny licznik przy podwojonym mianowniku oznacza {
+=Dwukrotnie mniejszy iloraz#Nie oznacza zmniejszenia liczby zdarzeń.
+~Dwukrotnie większy licznik#Licznik pozostaje ten sam.
+~Automatycznie lepszy wynik zdrowotny#Papierowy iloraz nie jest dowodem klinicznym.
+}
+
+::NATU_114_1_08_Brak::Czas Z ma status nieznany. Jak go zapisać? {
+=Nieznany, bez podstawiania zera#Brak danych nie jest datą.
+~Zero#To nadanie nieobserwowanej wartości.
+~Czas W#W i Z to odrębne zdarzenia.
+}
+
+::NATU_114_1_09_Lead_time::Błąd czasu wyprzedzenia rozpoznania może wystąpić, gdy {
+=Wcześniejsza data rozpoznania wydłuża liczony odstęp bez zmiany końcowego zdarzenia#To istota omawianej pułapki.
+~Każdy wynik przesiewu jest nieprawidłowy#Błąd nie dotyczy w ten sposób poprawności testu.
+~Program zawsze zmienia wynik końcowy#Samo przesunięcie początku tego nie dowodzi.
+}
+
+::NATU_114_1_10_Nadrozpoznawalnosc::Większa liczba wykrytych znaczników w fikcyjnym modelu {
+=Nie wystarcza do rozpoznania nadrozpoznawalności#Potrzeba odpowiedniego znaczenia i dowodów.
+~Dowodzi nadrozpoznawalności każdego przypadku#Brak danych do takiego wniosku.
+~Dowodzi zerowej liczby szkód#Liczba wykryć nie mierzy wszystkich szkód.
+}
+
+::NATU_114_1_11_Korzyści_szkody::Ocena rzeczywistego programu przesiewowego powinna uwzględnić {
+=Odpowiedni wynik końcowy, populację, korzyści i szkody#Sam wskaźnik wykrycia nie wystarcza.
+~Wyłącznie liczbę wykryć#To zbyt wąski zakres.
+~Wyłącznie dłuższy odstęp od wykrycia#Może on wynikać z wcześniejszego początku.
+}
+
+::NATU_114_1_12_Zakres_roli::Jak zareagować na nowe niepokojące objawy w oczekiwaniu na przesiew? {
+=Nie odraczać odpowiedniej oceny klinicznej z powodu terminu przesiewu#Przesiew nie zastępuje oceny objawów.
+~Zawsze czekać na przesiew#To może opóźnić potrzebną pomoc.
+~Samodzielnie zmienić leczenie#Wykracza poza rolę kursanta.
+}
