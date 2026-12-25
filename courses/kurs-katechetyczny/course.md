@@ -1588,7 +1588,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.7. Charakter sakramentalny chrztu
 - Plik: `27_07_charakter_sakramentalny_chrztu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_07_charakter_sakramentalny_chrztu.md)
 
 #### 27.8. Niezatarty znak przynależności do Chrystusa
 - Plik: `27_08_niezatarty_znak_przynaleznosci_do_chrystusa.md`
