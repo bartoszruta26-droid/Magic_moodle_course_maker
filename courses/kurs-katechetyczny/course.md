@@ -2634,7 +2634,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.9. Aklamacja przed Ewangelią
 - Plik: `46_09_aklamacja_przed_ewangelia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (555 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](46_09_aklamacja_przed_ewangelia.md)
 
 #### 46.10. Ewangelia
 - Plik: `46_10_ewangelia.md`
