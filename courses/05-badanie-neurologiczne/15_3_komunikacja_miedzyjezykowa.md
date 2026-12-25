@@ -351,6 +351,109 @@ Tłumaczenie powinno zachowywać sens, osobę, czas, negację, stopień pewnośc
 
 Jeśli tłumacz nie zna odpowiednika terminu, powinien zgłosić problem. Personel może wtedy wyjaśnić pojęcie prostym językiem, użyć rysunku lub opisu funkcjonalnego i poprosić o ponowne przekazanie treści. Nie należy wymuszać pozornej jednoznaczności.
 
+#### 🌐 7.4.A. Pracownia zachowania znaczenia: zakres negacji, niepewność i kolejność zdarzeń w przekładzie
+
+**Cel:** uczestnik potrafi wskazać w wypowiedzi osobę mówiącą, źródło informacji, przedział czasowy, liczbę zdarzeń, zakres przeczenia i stopień pewności. Potrafi wykryć, że tłumaczenie zmienia znaczenie bez dodawania własnej interpretacji, oraz sformułować neutralną prośbę o wyjaśnienie. Czas przewidziany: około 60 minut. Ćwiczenie opiera się wyłącznie na oryginalnych, fikcyjnych komunikatach polskich i angielskich dotyczących papierowych symboli, terminów i wiadomości. Nie przeprowadzamy rzeczywistego wywiadu medycznego, testu mowy, badań pamięci, badania neurologicznego ani kwalifikacji do leczenia. Nie zbieramy danych osób i nie przesyłamy dokumentacji do tłumaczy automatycznych. Nie odtwarzamy rzeczywistych formularzy ani chronionych materiałów testowych.
+
+##### 1. Przekład to nie tylko znalezienie odpowiednika słowa
+
+W komunikacji międzyjęzykowej znaczenie zależy od powiązania słów w zdaniu oraz kontekstu. Szczególnie istotne w dokumentacji neurologicznej są relacje czasowe, osoba będąca źródłem informacji, zakres negacji i określenia dotyczące pewności. Pomyłka w którymkolwiek z tych elementów może zmienić odpowiedź na inne pytanie, niż to faktycznie zadane. Można na przykład poprawnie przetłumaczyć słowo „nie”, a mimo to odwrócić sens przez przypisanie przeczenia niewłaściwemu czasownikowi.
+
+Współpraca z kompetentnymi tłumaczami jest ważna w przekazywaniu informacji klinicznych. ASHA opisuje zasady współpracy logopedów i innych specjalistów z tłumaczami, w tym znaczenie odpowiedniego przygotowania, kompetencji językowych i rozmowy o trudnościach przekładowych. NHS England w ramach poprawy usług tłumaczeniowych zwraca uwagę na bezpieczeństwo i poufność, w tym ograniczenia narzędzi automatycznych oraz tłumaczeń nieformalnych. Są to materiały instytucjonalne dotyczące określonych systemów opieki, a nie źródła polskich obowiązków prawnych. Polski Nawigator Pacjenta Rzecznika Praw Pacjenta zawiera informacje dla osób obcojęzycznych. W konkretnym miejscu pracy należy ustalić dostępne sposoby wsparcia zgodnie z aktualnymi przepisami i lokalną organizacją.
+
+Uczestnik kursu nie powinien na podstawie znajomości dwóch języków uznawać się za tłumacza klinicznego gotowego do samodzielnej pracy. Nie ocenia również zdolności językowej pacjenta na podstawie pojedynczej błędnie przetłumaczonej wypowiedzi. W naszej pracowni ćwiczymy analizę znaczenia, nie sprawność kliniczną. W przypadku rzeczywistej niejasności należy wskazać problem właściwemu zespołowi i zapewnić adekwatne wsparcie. W realnej sytuacji możliwego nagłego zagrożenia medycznego działania nie powinny być odkładane dla przeprowadzenia ćwiczenia lub uzyskania idealnej notatki.
+
+##### 2. Zakres negacji i określenia ilościowe
+
+Porównajmy wypowiedzi dotyczące sześciu papierowych kart. „Nie wszystkie karty zostały odczytane” informuje, że nie osiągnięto stanu odczytania wszystkich sześciu kart. Nie oznacza automatycznie, że odczytano konkretną liczbę kart. „Żadna z kart nie została odczytana” oznacza, że liczba odczytanych kart wynosi zero. Przetłumaczenie pierwszego zdania jako *None of the cards were read* przekształca ograniczony opis w dokładne twierdzenie o zerze.
+
+Podobna różnica istnieje między „nie potwierdzono odczytania żadnej karty” i „potwierdzono, że żadna karta nie została odczytana”. W pierwszym przypadku brak potwierdzenia może wynikać z tego, że nie uzyskano odpowiedzi. W drugim ustalono negatywny stan. W notatce można odzwierciedlić to przez *Reading has not been confirmed for any card* oraz *It has been confirmed that none of the cards were read*. Choć oba zdania zawierają przeczenie, odmiennie dotyczą stanu wiedzy.
+
+| Zdanie w języku polskim | Przekład roboczy | Czego nie rozstrzyga |
+|---|---|---|
+| Nie wszystkie trzy wiadomości dotarły | Not all three messages arrived | Dokładnej liczby, która dotarła |
+| Nie potwierdzono dotarcia | Receipt has not been confirmed | Czy wiadomość rzeczywiście dotarła |
+| Sądzi, że otrzymała dwie kopie | She thinks she received two copies | Czy liczba została zweryfikowana |
+| Prawdopodobnie przed południem | Probably before noon | Dokładnej godziny |
+| Od wtorku nie było kolejnej wiadomości | There has been no further message since Tuesday | Zdarzeń przed wtorkiem |
+| Nie pamięta, czy przeczytał kartę | He cannot remember whether he read the card | Czy karta rzeczywiście została przeczytana |
+
+Wyrażenia „nigdy”, „jeszcze nie”, „żadna” i „nie wszystkie” nie są zamienne. W rozmowie należy zachować również to, czy przeczenie dotyczy zdarzenia, pamięci o nim, potwierdzenia lub przekazania informacji. Uczestnik nie powinien uznawać złożonego opisu za prostą odpowiedź tak lub nie, jeżeli prowadziłoby to do zmiany sensu. Jeżeli w języku docelowym zdanie dopuszcza kilka znaczeń, poprawnym działaniem jest jawne wskazanie niejasności i prośba o doprecyzowanie, a nie wybieranie przybliżonej wersji.
+
+##### 3. 🔎 Przykład rozwiązany: oś czasu bez domysłów
+
+Fikcyjna karta szkoleniowa mówi: „W środę rano wydrukowano trzy prostokątne karty. Pierwszą kartę otrzymałam po południu, ale nie jestem pewna, czy otrzymałam także drugą. W czwartek widziałam tylko dwie karty. Koleżanka powiedziała, że trzecia kartka została wysłana wcześniej.” Jest to opis komunikacji organizacyjnej, nie stan zdrowia.
+
+Tłumaczenie robocze: *Three rectangular cards were printed on Wednesday morning. I received the first card in the afternoon, but I am not sure whether I also received the second one. On Thursday I saw only two cards. A colleague said the third card had been sent earlier.*
+
+W tej wypowiedzi mamy pięć zdarzeń o różnej naturze. Wydruk to informacja o przygotowaniu materiału. Odbiór pierwszej karty jest relacją osoby mówiącej, nie niezależnym dowodem odbioru z rejestru. Odbiór drugiej pozostaje niepewny. Zobaczenie dwóch kart w czwartek nie oznacza, że były to dokładnie pierwsza i druga, nie potwierdza też, że odbiorca przeczytał ich treść. Wysłanie trzeciej pochodzi z wypowiedzi koleżanki i ma nieprecyzyjny czas. Nie wolno zmieniać zdania końcowego na *I received the third card on Wednesday* — byłoby to dodanie osoby, zdarzenia i czasu, których nie ustalono.
+
+| Element | Źródło | Zakres czasu | Co można zapisać |
+|---|---|---|---|
+| Wydruk 3 kart | treść wypowiedzi | środa rano | relacja o wydruku |
+| Odbiór pierwszej | osoba mówiąca | środa po południu | zgłoszony odbiór |
+| Odbiór drugiej | osoba mówiąca | środa, czas niepewny | nieustalony |
+| Widzenie 2 kart | osoba mówiąca | czwartek | zgłoszone zobaczenie dwóch |
+| Wysłanie trzeciej | koleżanka, przytoczona przez rozmówczynię | wcześniej, bez dokładnej daty | relacja pośrednia |
+
+Jeśli potrzebujemy ustalić konkretną kolejność, zadajemy neutralne pytania: *When did your colleague say it had been sent?* lub *Do you mean that you received the card, or that someone told you it had been sent?* Nie zadajemy pytania sugerującego odpowiedź: *So you received the third card on Wednesday, correct?* Nie przypisujemy też niepewności zaburzeniu pamięci. Przekład ma odzwierciedlać treść, nie sugestię osoby tłumaczącej.
+
+~~~mermaid
+flowchart TD
+ A["Wypowiedź w języku źródłowym"] --> B["Osoba, źródło, czas, ilość"]
+ B --> C["Sprawdź zakres negacji i pewność"]
+ C --> D{"Znaczenie jednoznaczne?"}
+ D -->|"Nie"| E["Nazwij niejasność i poproś o wyjaśnienie"]
+ D -->|"Tak"| F["Przekaż sens bez dodawania faktów"]
+ E --> G["Zapisz zakres nieustalony"]
+ F --> H["Zweryfikuj zachowanie znaczenia"]
+ G --> H
+ H --> I["Udokumentuj źródło i ograniczenia"]
+~~~
+
+**Alternatywa tekstowa:** odczytaj źródło, osobę, czas i ilość; sprawdź, co jest zaprzeczone oraz czy autor jest pewny; w razie niejasności przerwij własną interpretację i poproś o wyjaśnienie. Zapisz zakres informacji oraz istniejące ograniczenia.
+
+##### 4. Zachowanie znaczenia a dosłowność
+
+W niektórych językach określenia czasu lub przeczenia mają inną budowę gramatyczną. Celem nie jest zawsze identyczna liczba słów. Ważne, by zachować znaczenie i nie dodawać informacji. Jeżeli jeden rozmówca powiedział „widziałem kartę”, a drugi użył określenia bliskiego „zapoznałem się z kartą”, w przekładzie nie należy automatycznie zastępować obu zdań jednym określeniem. Zobaczenie i przeczytanie to różne czynności. Również wypowiedź „mam wrażenie, że otrzymałem wiadomość” wymaga zachowania określenia niepewności, nawet jeśli tłumaczenie dosłowne brzmiałoby mniej naturalnie.
+
+Zrozumienie treści w języku docelowym, zgodność przekładu ze źródłem i możliwość wyrażenia własnej odpowiedzi to trzy osobne zagadnienia. Uczestnicy mogą dokonać porównania kontrolnego na wymyślonych zdaniach, ale sama zgodność tłumaczenia zwrotnego nie dowodzi prawidłowej interpretacji złożonego komunikatu. Nie służy również ustalaniu trafności testu neurologicznego. W rzeczywistej komunikacji wymagane jest odpowiednie wsparcie językowe, poszanowanie preferencji oraz bezpieczne przetwarzanie informacji.
+
+##### 5. ✏️ Zadania samodzielne
+
+**A.** W ćwiczeniu przygotowano pięć kart. Porównaj zdania: „Nie wszystkie zostały przeczytane”; „Żadna nie została przeczytana”; „Nie potwierdzono, że którąś przeczytano”. Zapisz po jednym angielskim odpowiedniku i dla każdego wskaż, czy można ustalić rzeczywistą liczbę przeczytanych kart.
+
+**B.** Karta zawiera relację „W piątek wysłano wiadomość, ale nie pamiętam, czy otrzymałem ją przed sobotą”. Błędne tłumaczenie brzmi *I received the message on Friday*. Wskaż trzy elementy zmiany znaczenia i napisz poprawione tłumaczenie. Ułóż jedno neutralne pytanie o zakres czasu lub status odbioru.
+
+**C.** W trzech kolejnych fikcyjnych wypowiedziach podano informacje: O1 „Otrzymałam jedną kartę”; O2 „Ktoś powiedział mi, że wysłał drugą”; O3 „Nie wiem, czy druga dotarła”. Zbuduj tabelę zawierającą zdarzenie, źródło i stan pewności. Podaj, ile wypowiedzi potwierdza odbiór według relacji osoby, a ile dotyczy wysłania lub nieustalonego odbioru. Nie licz ich jako trzech odebranych kart.
+
+**D.** W trakcie fikcyjnej rozmowy tłumacz sygnalizuje, że nie jest pewien znaczenia słowa dotyczącego kolejności. Przygotuj trzyzdaniową odpowiedź osoby prowadzącej rozmowę: poproś o wyjaśnienie, nazwij brak pewności i wskaż, że nie będziesz dopisywać własnej interpretacji. Uzasadnij, dlaczego na potrzeby nauki wykorzystujemy wyłącznie fikcyjne zdania, nie prawdziwy wywiad.
+
+##### 6. Klucz i rubryka
+
+**A.** *Not all five cards were read* — możliwe 0–4 odczytane; *None of the cards were read* — zero; *It has not been confirmed that any card was read* — brak potwierdzenia, możliwe 0–5, bez rozstrzygania. Te granice są logiczne jedynie dla fikcyjnego zbioru pięciu kart. **B.** Błędne tłumaczenie zamienia wysłanie na odbiór, przypisuje piątek do odbioru i usuwa niepewność. Poprawnie: *The message was sent on Friday, but I cannot remember whether I received it before Saturday.* Pytanie: *Do you remember when you received the message, or is that still uncertain?* **C.** O1 — zgłoszony odbiór jednej karty, relacja bezpośrednia; O2 — zgłoszone wysłanie drugiej przez inną osobę, relacja pośrednia; O3 — odbiór drugiej nieustalony. Jedna wypowiedź o odbiorze, jedna o wysłaniu, jedna o niewiadomym odbiorze. **D.** „Dziękuję za wskazanie niejasności. Proszę wyjaśnić znaczenie z osobą mówiącą i przekazać je ponownie, zachowując ewentualną niepewność. Dopóki to nie nastąpi, nie przypiszemy wypowiedzi z góry określonej kolejności.” Fikcyjne karty chronią prywatność i nie wymagają czynności klinicznych.
+
+| Kryterium | Pkt |
+|---|---:|
+| A: trzy znaczenia i poprawne zakresy | 3 |
+| B: trzy różnice, przekład i neutralne pytanie | 3 |
+| C: źródła, status i właściwa jednostka | 3 |
+| D: komunikacja, granica interpretacji i prywatność | 3 |
+
+Maksimum 12 pkt, proponowany próg 9 pkt. Błąd krytyczny to dodanie niepotwierdzonego zdarzenia klinicznego, kwalifikacja do czynności medycznej na podstawie modelu lub rzeczywiste wykorzystanie danych bez właściwych podstaw. Wtedy potrzebna jest poprawa niezależnie od punktów. Próg jest dydaktyczny.
+
+##### 7. 🌍 Źródła i materiały
+
+- [ASHA: Collaborating With Interpreters, Transliterators, and Translators](https://www.asha.org/practice-portal/professional-issues/collaborating-with-interpreters/) — USA, angielski; współpraca językowa i granice kompetencji.
+- [NHS England: Improvement framework for community language translation and interpreting services](https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/) — Wielka Brytania, angielski; bezpieczeństwo i poufność.
+- [Rzecznik Praw Pacjenta: Pacjent obcojęzyczny](https://nawigatorpacjenta.rpp.gov.pl/nawigator/system-ochrony-zdrowia-w-polsce/pacjent-obcojezyczny/) — Polska, polski; informacja instytucjonalna.
+- 🎬 [Western Sydney Health: Working with Interpreters in the Healthcare Setting](https://www.youtube.com/watch?v=GmNGX0EWpfY) — Australia, angielski, 25.07.2016; edukacyjny przykład współpracy, nie instrukcja badania.
+- [NHS Cheshire and Merseyside: BSL — 6 Steps](https://www.youtube.com/watch?v=rZca9_YyCe0) — Wielka Brytania, brytyjski język migowy i opis angielski, 10.07.2026; materiał o potrzebach komunikacyjnych, można wykorzystać jego pisemny opis.
+
+Linki potwierdzono w wynikach wyszukiwania 25.12.2026; nagrań nie kopiowano ani nie transkrybowano. Pozostałe regiony pominięto z powodu braku odpowiedniego zweryfikowanego materiału dla tego warsztatu.
+
+**Słownik:** zakres negacji — część zdania, której dotyczy przeczenie; kwantyfikator — wyrażenie określające ilość lub rozległość; relacja bezpośrednia — wypowiedź osoby o jej własnym doświadczeniu; relacja pośrednia — przytoczenie cudzej informacji; nieustalone — brak podstawy do rozstrzygnięcia stanu; adaptacja — dostosowanie materiału do odbiorcy bez niejawnej zmiany jego celu. Wniosek: odpowiedzialny przekład zachowuje znaczenie i jawnie sygnalizuje niepewność, nie zaś pozorną jednoznaczność zdania.
+
 ### 7.5. Pytania otwarte i doprecyzowujące
 
 W wywiadzie neurologicznym warto rozpoczynać od pytania otwartego, a następnie doprecyzować:
