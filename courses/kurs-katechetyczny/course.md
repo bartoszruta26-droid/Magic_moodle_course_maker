@@ -5764,7 +5764,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.10. Zasady interpretacji biblijnej
 - Plik: `107_10_zasady_interpretacji_biblijnej.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (519 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_10_zasady_interpretacji_biblijnej.md)
 
 ### Rozdział 108. Katechizm Kościoła Katolickiego
 - Plik: `108_00_katechizm_kosciola_katolickiego.md`
