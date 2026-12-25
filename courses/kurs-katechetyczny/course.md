@@ -1659,7 +1659,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.4. Wychowanie do wiary przez świadectwo życia
 - Plik: `28_04_wychowanie_do_wiary_przez_swiadectwo_zycia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](28_04_wychowanie_do_wiary_przez_swiadectwo_zycia.md)
 
 #### 28.5. Budowanie więzi emocjonalnej rodzic–dziecko
 - Plik: `28_05_budowanie_wiezi_emocjonalnej_rodzic_dziecko.md`
