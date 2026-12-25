@@ -1652,7 +1652,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.3. Prawo i obowiązek rodziców do wychowania dziecka
 - Plik: `28_03_prawo_i_obowiazek_rodzicow_do_wychowania_dziecka.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](28_03_prawo_i_obowiazek_rodzicow_do_wychowania_dziecka.md)
 
 #### 28.4. Wychowanie do wiary przez świadectwo życia
 - Plik: `28_04_wychowanie_do_wiary_przez_swiadectwo_zycia.md`
