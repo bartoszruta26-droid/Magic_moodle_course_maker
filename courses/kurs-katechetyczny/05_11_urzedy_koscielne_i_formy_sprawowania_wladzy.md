@@ -124,6 +124,62 @@ Opracuj dwustronicową kartę analizy dowolnego fikcyjnego przypadku z sekcji 5.
 
 Proponowany cel ćwiczenia: 16/20 punktów. Błędne przypisanie uprawnień z samej deklaracji osobistej oraz pominięcie bezpieczeństwa wymagają poprawy niezależnie od punktacji. Zapisz własne pytanie do teologa lub kanonisty. Nie traktuj zaliczenia ćwiczenia jako przygotowania do wykonywania realnych czynności prawnych bez kwalifikacji.
 
+## 8. Pracownia E. Głos doradczy, zgoda i odpowiedzialność
+
+W organizacji kościelnej mogą występować różne formy udziału w podejmowaniu decyzji. Nie można z faktu członkostwa w radzie, zespołowej rozmowy czy podpisania protokołu wywodzić automatycznie prawa do samodzielnego stanowienia norm. Kan. 127 CIC odróżnia przypadki, w których prawo wymaga zgody, od przypadków, w których wymaga zasięgnięcia rady. Ustalenie skutku braku zgody albo wysłuchania zależy od tego, czy chodzi o kolegium lub grupę, czy o wskazane osoby indywidualnie, oraz od właściwego przepisu [8]. W ćwiczeniu nie rozstrzygamy ważności rzeczywistego aktu ani nie zastępujemy kanonisty.
+
+### Karta fikcyjna 1: opinia rady
+
+Zespół ma rozpatrzyć fikcyjny projekt przeznaczenia pomieszczenia na zajęcia dla młodzieży. Prowadzący informuje, że przyjęta jedynie na potrzeby zadania instrukcja wymaga uprzedniego wysłuchania określonych osób. Jedna osoba myli to z wymogiem jednomyślnej zgody. Uczestnicy identyfikują błąd. Właściwe pytanie dotyczy charakteru wymogu, podstawy prawnej i tego, czy opinie zostały rzeczywiście przedstawione. Nie udzielamy na tej podstawie zgody na korzystanie z budynku, nie podpisujemy żadnych aktów i nie przypisujemy fikcyjnej instrukcji statusu prawa.
+
+### Karta fikcyjna 2: wymagane potwierdzenie
+
+W drugim scenariuszu przyjęta do ćwiczenia instrukcja przewiduje, że dokonanie określonej czynności wymaga zgody wskazanego podmiotu. W notatce zapisano jedynie, że podmiot otrzymał prośbę. Przypomnienie o różnicy między odebraniem informacji a wyrażeniem zgody jest ważne także poza pracą kościelną. Uczestnik nie może uznać milczenia za zgodę bez właściwej podstawy. Karta powinna zawierać stan sprawy, brakujące dane oraz następny krok.
+
+| Zapis | Co rzeczywiście potwierdza | Czego nadal nie wiadomo |
+|---|---|---|
+| „Zaproszono na posiedzenie” | Wysłano zaproszenie | Czy posiedzenie się odbyło |
+| „Odbyła się rozmowa” | Osoby uczestniczyły w ustaleniu | Czy spełniono określony wymóg prawa |
+| „Przedstawiono opinię” | Opinia została wyrażona | Czy wymagana jest także zgoda |
+| „Przekazano prośbę o zgodę” | Zainicjowano czynność | Czy zgoda została faktycznie wyrażona |
+| „Decyzja zakomunikowana” | Istnieje relacja o przekazie | Jaka jest właściwa podstawa i forma aktu |
+
+**Zadanie dla obserwatora:** wskaż moment pomylenia stanów. Zapisz, jaką informację można potwierdzić i kto rzeczywiście może wyjaśnić pozostałą kwestię. Rozróżnienie nie ma służyć tworzeniu niepotrzebnych barier organizacyjnych, lecz prawdzie i poszanowaniu praw osób zainteresowanych.
+
+## 9. Pracownia F. Posługa świeckich i aktualny stan prawa
+
+Kan. 228 CIC opisuje możliwość dopuszczenia odpowiednio przygotowanych osób świeckich do urzędów i funkcji, które według prawa mogą pełnić. Ważnym przypadkiem rozwoju normy jest *Spiritus Domini*, motu proprio Franciszka z 10 stycznia 2021 roku, które zmieniło kan. 230 §1, dopuszczając osoby świeckie obu płci spełniające określone wymagania do ustanowionych posług lektora i akolity [9]. Dokument rozróżnia posługi oparte na chrzcie od posługi otrzymywanej przez sakrament święceń. Nie jest podstawą do automatycznego uznania każdej osoby za ustanowionego lektora lub akolitę.
+
+Uczestnik otrzymuje fikcyjną kopię dawnej notatki z informacją, że jeden z tych zakresów jest zastrzeżony wyłącznie dla mężczyzn. Ma odnaleźć aktualną normę, porównać daty i sposób zmiany przepisu, a następnie poprawić treść informacji. Nie rozstrzygamy kwalifikacji konkretnej osoby ani nie celebrujemy obrzędu ustanowienia. Prowadzący może zadać pytanie, czy poprawna znajomość treści kanonu oznacza spełnienie indywidualnych wymagań. Odpowiedź: nie, w rzeczywistej sprawie trzeba ustalić właściwe normy i dokumenty.
+
+| Pojęcie | Co może stanowić dowód w fikcyjnym przykładzie |
+|---|---|
+| Udział w życiu wspólnoty | Faktycznie wykonywana działalność |
+| Powierzona czynność | Wiarygodna informacja o zakresie i zasadach zadania |
+| Posługa ustanowiona | Podstawa i spełnienie wymagań przewidzianych prawem |
+| Święcenia | Odrębny sakrament i właściwe potwierdzenie |
+| Władza związana z urzędem | Powierzenie i właściwy zakres kompetencji |
+
+**Źródło polskojęzyczne:** [Franciszek, Spiritus Domini](https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210110_spiritus-domini.html). Przeczytaj uzasadnienie zmiany i nową postać kanonu. Porównaj znaczenie rozwoju posług z wcześniej omawianą różnicą między kapłaństwem chrzcielnym i służebnym. Nie interpretuj dokumentu jako stwierdzenia, że wszyscy ochrzczeni pełnią każdy urząd w ten sam sposób.
+
+## 10. Pracownia G. Charyzmat i kompetencja w komunikacji publicznej
+
+W fikcyjnym przypadku osoba organizuje pomoc charytatywną, a w relacji medialnej określa się jako „zwierzchnik całej wspólnoty”. Zespół ma przygotować korektę, która nie obraża osoby ani nie sugeruje, że wolontariat jest bez znaczenia. Pierwsze zdanie uznaje rzeczywiste, potwierdzone działania. Drugie rozróżnia je od tytułu urzędu. Trzecie wskazuje potrzebę zweryfikowania dokumentu przez właściwą instytucję. Nie publikujemy oskarżeń, nie przyznajemy samodzielnie urzędu i nie podejmujemy korespondencji z realnymi instytucjami w ramach ćwiczenia.
+
+Przykładowa wersja: „Wspomniana osoba organizuje uzgodnioną pomoc. Nie dysponujemy podstawą do potwierdzenia szerszego zakresu władzy. Użyjmy w komunikacie nazwy zadania, które rzeczywiście wykonuje”. Odróżnienie wartości posługi od kompetencji chroni także osobę, która pomaga. Kan. 220–221 wskazują znaczenie dobrego imienia, prywatności i ochrony praw [7]. Nie traktujemy weryfikacji tytułu jako powodu do publikowania danych osobistych, które nie są konieczne.
+
+W kolejnym ćwiczeniu porównaj deklarację osoby, dokument rzeczywiście pochodzący od kompetentnej władzy oraz prywatny komentarz do dokumentu. Oznacz źródło, datę, zakres, wątpliwości i to, czego nie wolno wnioskować. Jeśli dokument został przedstawiony wyłącznie jako obraz bez potwierdzonego pochodzenia, nie należy poświadczać jego autentyczności. Krytyka nie polega na ocenie życia duchowego osoby i nie może prowadzić do poniżania.
+
+## 11. Sprawdzian praktyczny
+
+[Bank sześciu pytań GIFT](question-bank/05_11.gift) pozwala przećwiczyć rozróżnianie posługi, urzędu, delegacji, wymaganej zgody i rady, ochrony praw oraz granic kompetencji. Pytania odnoszą się do fikcyjnych przypadków i nie przyznają uprawnień kanonicznych. Docelowy H5P powinien zawierać każdorazowo tekst pytania, trzy odpowiedzi, informację zwrotną oraz możliwość obsługi klawiaturą.
+
+Zadanie dodatkowe: wybierz dwa fikcyjne przypadki z sekcji 8–10. Przygotuj krótką notatkę, która zawiera potwierdzony fakt, odrębną niewiadomą, źródło właściwej normy i następne działanie. Obserwator wskazuje jedno miejsce, w którym użyto zbyt mocnego stwierdzenia. Krytyczne błędy: poświadczenie niepotwierdzonego urzędu, wywodzenie jurysdykcji z samego tytułu oraz przymusowe ujawnianie danych lub pomijanie bezpieczeństwa. Wymagają omówienia niezależnie od punktacji.
+
+### Przegląd źródeł przed podaniem konkretnej normy
+
+Prowadzący wybiera jeden przepis wspomniany w ćwiczeniu i poprosi grupę o wskazanie jego daty, rodzaju dokumentu, zakresu oraz języka. Jeśli korzystano z tłumaczenia, należy odróżnić jego treść od oryginalnego tekstu normatywnego. Nie twierdzimy, że sama strona informacyjna potwierdza objęcie urzędu przez daną osobę. Przy pytaniach o Kościoły wschodnie uczestnik wskazuje potrzebę ustalenia właściwego kodeksu i prawa szczególnego. Do następnych zajęć przygotuj jedno pytanie dla kanonisty oraz jedno pytanie dla osoby odpowiedzialnej za ochronę uczestników spotkania. Rozdziel problem interpretacji prawa od oceny bezpieczeństwa.
+
 ## Źródła
 
 1. Sobór Watykański II. *Lumen gentium*, nr 18–27. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html
@@ -134,4 +190,7 @@ Proponowany cel ćwiczenia: 16/20 punktów. Błędne przypisanie uprawnień z sa
 6. CIC, kan. 35–93. https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann35-93_en.html
 7. CIC, kan. 208–329. https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html
 
-Dostęp do źródeł: 25.12.2026. Diagram zapisany jako Mermaid z opisem tekstowym; nie testowano renderowania w Moodle. Projekt H5P i dalsze pogłębienie do uzupełnienia w następnej iteracji; nie utworzono ani nie importowano pakietu.
+8. CIC, kan. 124–128. https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann124-128_en.html
+9. Franciszek. Spiritus Domini, 10.01.2021. https://www.vatican.va/content/francesco/pl/motu_proprio/documents/papa-francesco-motu-proprio-20210110_spiritus-domini.html
+
+Dostęp do źródeł: 25–26.12.2026. Diagram zapisany jako Mermaid z opisem tekstowym; nie testowano renderowania w Moodle. Bank GIFT gotowy do recenzji; H5P binarny i próba importu nadal otwarte.
