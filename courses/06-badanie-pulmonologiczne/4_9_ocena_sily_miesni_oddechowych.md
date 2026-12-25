@@ -97,3 +97,125 @@ Ocena ćwiczenia: 20 pkt, po 4 za rozpoznanie metody, kompletność metryki, obl
 3. National Institute for Health and Care Excellence. Motor neurone disease: assessment and management. NG42. Recommendations, respiratory function [Internet; dostęp 2026-12-23]. https://www.nice.org.uk/guidance/ng42/chapter/Recommendations
 
 **Przed publikacją:** niezależna weryfikacja kliniczna, zgodność z lokalną procedurą aparatury i grupą badaną, kontrola redakcyjna, renderowanie diagramu i import Moodle. To materiał do czytania raportów, nie instrukcja wykonania maksymalnych prób na pacjentach.
+
+
+## 8. 📊 Pracownia sygnału: najwyższa wartość, czas łączny i nieprzerwany odcinek
+
+### 8.1. Cel i granice praktyki
+
+Uczestnik po zajęciach potrafi odróżnić trzy sposoby opisywania fikcyjnego przebiegu zależnego od czasu: najwyższy zaobserwowany poziom, łączny czas pozostawania na określonym poziomie oraz długość najdłuższego nieprzerwanego odcinka. Umie też określić, czy brak fragmentu zapisu uniemożliwia obliczenie danej wielkości. Jest to rozszerzenie stacji II poświęconej różnicy między wartością szczytową a utrzymaną, nie instrukcja przeprowadzania badań mięśni oddechowych.
+
+Przewidywany czas: 55 minut. Wystarczą papier i ołówek. Nie używamy manometrów, ustników, trenażerów oddechowych ani aplikacji do medycznego pomiaru. Nie wykonujemy żadnych prób ciśnieniowych, wstrzymywania oddechu ani wysiłku. Wszystkie przebiegi są matematycznymi konstruktami. Ich jednostki to umowne jednostki poziomu (u) i takt modelu (t), nie jednostki ciśnienia ani sekundy. Takie oznaczenia celowo oddzielają zadanie od wartości klinicznych i ustawień aparatury.
+
+### 8.2. Dlaczego definicja parametru jest ważna
+
+W ocenie mięśni oddechowych poszczególne metody dostarczają różnych informacji. Stanowisko ERS dotyczące badania mięśni oddechowych podkreśla potrzebę rozróżnienia rodzaju raportowanego ciśnienia, warunków pomiaru oraz kontekstu klinicznego [4]. Wartość szczytowa i wartość utrzymana nie są zamienne. Nawet przy dwóch pozornie podobnych wynikach liczbowych musimy sprawdzić, jaki parametr zapisano i jak zdefiniowano jego wyznaczenie. Uczestnik ćwiczy wyłącznie czytanie i analizę abstrakcyjnych raportów. W realnych badaniach to właściwie przygotowana pracownia odpowiada za metodę i ocenę jakości.
+
+Wyobraź sobie na kartce przebieg, który na krótko osiąga dużą wysokość, po czym spada. Drugi przebieg osiąga niższą wysokość, lecz dłużej pozostaje na podobnym poziomie. Porównanie najwyższych punktów daje przewagę pierwszemu przebiegowi. Porównanie długości odcinków prowadzi do innego wniosku. Oba wyniki mogą być poprawne, ponieważ odpowiadają na inne pytania. Nie jest uprawnione zastąpienie jednego drugim tylko dlatego, że oba powstały z tego samego rysunku.
+
+Istotny jest też sposób określenia czasu. Można pytać, ile czasu łącznie wykres znajdował się nad wybraną linią, zliczając różne odcinki. Można również pytać o najdłuższy pojedynczy odcinek bez przerwy. Są to osobne wielkości. Dwa odcinki po trzy takty rozdzielone spadkiem poziomu dają łącznie sześć taktów, ale nie jeden sześciotaktowy fragment. Na raportach klinicznych definicję każdego parametru wyznacza konkretne narzędzie i standard. Nasza linia modelowa nie jest progiem medycznym, nie służy wyznaczaniu jakości próby i nie pozwala wnioskować o wytrzymałości mięśni.
+
+Warto zauważyć różnicę między rzeczywistą ciągłością sygnału i sposobem jego zapisu. Gdy tabela zawiera pojedyncze odczyty punktowe, nie znamy automatycznie przebiegu pomiędzy nimi. Linie łączące punkty na wykresie mogą ułatwiać wizualizację, lecz ich znaczenie zależy od konwencji. W pracowni unikamy tego problemu, jawnie definiując każdy wiersz jako opis całego taktu, o stałej wartości. Dzięki temu możemy liczyć długości odcinków. Gdyby wiersze były tylko chwilowymi odczytami, te same obliczenia nie dowodziłyby ciągłości między odczytami.
+
+### 8.3. 📐 Definicje na potrzeby modelu
+
+Zbiór tabel przedstawia osiem jednostkowych taktów od 0 do 8. Każdy takt obejmuje przedział od wskazanego początku do początku następnego taktu, bez podwójnego zaliczenia granicy. Przykładowy zapis 0–1 oznacza cały pierwszotaktowy przedział modelu. Poziom jest w każdym przedziale stały i podany w jednostkach u. Linia porównawcza wynosi 5 u; do grupy spełniającej warunek zaliczamy poziomy większe lub równe 5 u. To umowa szkoleniowa, nie wartość referencyjna dla fizjologii.
+
+Definiujemy cztery informacje:
+
+- P: najwyższy poziom w znanym zapisie, wyrażony w u;
+- T: suma długości wszystkich taktów spełniających warunek modelowy, wyrażona w t;
+- C: długość najdłuższego ciągłego bloku spełniającego warunek, wyrażona w t;
+- K: liczba znanych taktów podzielona przez liczbę taktów, które zapis miał obejmować.
+
+P może być podane jako maksimum znanych danych również wtedy, gdy część zapisu nie jest dostępna, ale nie można go wtedy nazwać maksimum pełnego przebiegu. T sumuje rozłączne fragmenty, natomiast C wymaga sprawdzenia sąsiedztwa. K opisuje kompletność, nie siłę ani jakość kliniczną. Zależność C mniejsze lub równe T jest kontrolą arytmetyczną przy pełnym zapisie; oba wyniki mierzymy w tych samych jednostkach. Nie można dodawać P do T ani T do K. Jedna liczba dotyczy wysokości, druga czasu, trzecia proporcji.
+
+Jeżeli nie ma ani jednego taktu spełniającego warunek i dostępne są wszystkie takty, T i C wynoszą zero. Jeżeli nie ma żadnego dostępnego taktu, nie wolno podawać zera jako wyniku dla całego przebiegu. Taka tabela nie jest znanym przebiegiem o poziomie zerowym.
+
+### 8.4. Przykład rozwiązany krok po kroku
+
+| Takt | A, u | B, u | C, u |
+|---|---:|---:|---:|
+| 0–1 | 1 | 1 | 1 |
+| 1–2 | 9 | 6 | 7 |
+| 2–3 | 1 | 6 | brak |
+| 3–4 | 7 | 6 | 7 |
+| 4–5 | 7 | 6 | 2 |
+| 5–6 | 7 | 1 | 7 |
+| 6–7 | 1 | 1 | 7 |
+| 7–8 | 1 | 1 | 1 |
+
+Najpierw odczytaj wartości najwyższe. A osiąga 9 u, B 6 u, C co najmniej 7 u wśród dostępnych taktów. W C brak jednego przedziału, więc pełnego maksimum nie ustalono. Jeżeli ktoś zapisze po prostu P=7 dla C bez adnotacji, czytelnik może mylnie przyjąć, że wszystkie takty zostały sprawdzone.
+
+Drugi krok: policz T. W A mamy jeden takt 1–2 oraz blok trzech taktów 3–6. Łącznie 4 t. W B cztery następujące po sobie takty od 1 do 5, również 4 t. W C potwierdzone cztery takty spełniają warunek: 1–2, 3–4, 5–6 i 6–7. Nieznany takt 2–3 może spełniać warunek albo nie. Dla całego C możliwe T mieszczą się między 4 a 5 t.
+
+Trzeci krok: oblicz C, nazywane dalej długością bloku, aby odróżnić tę miarę od nazwy trzeciej karty. A ma najdłuższy nieprzerwany blok 3 t, B ma blok 4 t. W trzeciej karcie bezspornie istnieje blok 5–7 o długości 2 t. Nieznany takt 2–3 może połączyć 1–2 i 3–4; wtedy powstałby blok 3 t. W przeciwnym razie najdłuższy blok pozostaje 2 t. Brak danych nie jest ani potwierdzonym spadkiem poniżej linii, ani potwierdzonym utrzymaniem.
+
+Czwarty krok: podaj kompletność. A i B mają 8/8 taktów, czyli 100%. Trzecia karta ma 7/8, czyli 87,5%. Przedział logiczny 4–5 t dla T i 2–3 t dla bloku nie jest przedziałem ufności ani opisem niepewności czujnika. Wynika wyłącznie z możliwych dwóch statusów brakującego taktu. Nie mamy też podstaw do określenia wartości klinicznej tak małego i sztucznego zbioru.
+
+Wniosek modelowy brzmi: „A i B mają równy łączny czas spełniania warunku, ale B dłuższy blok ciągły pomimo niższego maksimum. W trzeciej karcie brak taktu zmienia pewność wyniku, dlatego podano wartości potwierdzone i możliwe granice”. Ten raport opisuje matematyczne przebiegi, a nie osoby czy ich sprawność.
+
+~~~mermaid
+flowchart TD
+ A[Określ definicję pola i jednostkę] --> B{Każdy wiersz obejmuje pełny takt}
+ B -->|Nie| C[Nie wnioskuj o ciągłości]
+ B -->|Tak| D[Zaznacz znane spełnione takty]
+ D --> E[Policz sumę osobnych bloków]
+ D --> F[Wyznacz najdłuższy blok]
+ E --> G{Brakuje taktów}
+ F --> G
+ G -->|Tak| H[Podaj potwierdzone wartości i zakres]
+ G -->|Nie| I[Podaj pełny wynik]
+ C --> J[Opis ograniczeń]
+ H --> J
+ I --> J
+~~~
+
+Opis alternatywny: sprawdź, czy każdy wpis reprezentuje cały takt, czy jedynie chwilę. Dla pełnych przedziałów określ sumę długości oraz najdłuższy blok. Przy brakach podaj wyłącznie wnioski potwierdzone i granice możliwe; przy punktowych odczytach nie wyznaczaj ciągłości bez dodatkowych założeń.
+
+### 8.5. 📝 Praktyka własna
+
+1. Na kartce wypisz kolejne poziomy dwóch pełnych sześciotaktowych modeli: D = 7, 7, 2, 7, 7, 2; E = 6, 6, 6, 6, 2, 2. Oblicz P, T i C dla obu. Porównaj maksima, sumy i bloki. Czy można powiedzieć, że jeden wykres jest większy pod każdym względem? Zapisz jednostki przy każdym wyniku.
+
+2. Dla modelu F podano poziomy 5, brak, 5, 1, 5, 5. Przypomnij sobie, że warunek obejmuje równość z umowną linią 5. Oblicz pokrycie K, potwierdzony T i jego logiczne granice. Oblicz najdłuższy potwierdzony blok i możliwy najdłuższy blok. Wyjaśnij różnicę między twierdzeniem „brakujący takt jest niski” i „nie wiemy, jaki jest”.
+
+3. W modelu G otrzymano wyłącznie odczyty w chwilach 0, 1, 2 i 3, wszystkie równe 6 u. Brakuje informacji o sposobie zmiany sygnału pomiędzy chwilami. Wymień dwa jakościowo różne przebiegi, które mogły dać te same odczyty. Uzasadnij, dlaczego na podstawie tych czterech punktów nie można zastosować tabelarycznego obliczenia nieprzerwanego bloku. Nie projektuj pomiaru medycznego ani urządzenia; chodzi o ograniczenia matematycznego opisu.
+
+4. Dwa fikcyjne raporty opisują ten sam przebieg. Pierwszy podaje P 8 u; drugi podaje C 3 t. Autor komentarza napisał „spadek o 5 jednostek”. Popraw to zdanie i wskaż, dlaczego różnicy nie można obliczyć. Do raportu dodaj trzy pola metadanych pomagające wyjaśnić znaczenie wyniku (na przykład rodzaj parametru, jednostka, zakres danych). Na koniec wyjaśnij, dlaczego w rzeczywistym stanie nagłego ciężkiego pogorszenia uzyskanie pomocy ma pierwszeństwo przed dokończeniem raportu.
+
+### 8.6. ✅ Klucz
+
+**1.** D: P=7 u, T=4 t, C=2 t. E: P=6 u, T=4 t, C=4 t. Wyższe maksimum D nie oznacza dłuższego bloku. T jest równe, a długość najdłuższego bloku różni się. Nie istnieje jeden wynik, który można nazwać przewagą pod każdym względem.
+
+**2.** F ma 5/6 znanych taktów (około 83%). Cztery takty potwierdzone jako spełniające warunek. T wynosi logicznie 4–5 t. Ostatnie dwa takty tworzą potwierdzony blok 2 t; pierwszy i trzeci mogą połączyć się, jeżeli brakujący drugi takt spełnia warunek, tworząc blok 3 t. Najdłuższy blok należy do zakresu 2–3 t. Nieznany takt może być niższy, równy lub wyższy od linii; niczego nie dopisujemy.
+
+**3.** Pierwszy możliwy przebieg ma stałą wysokość 6 u i rzeczywiście pozostaje powyżej linii. Drugi osiąga 6 u w każdej zapisanej chwili, lecz pomiędzy chwilami schodzi poniżej linii. Oba są zgodne z czterema punktami; tabela punktowa nie pozwala rozstrzygnąć między nimi. Uczestnik może narysować oba przebiegi na papierze.
+
+**4.** Poprawny komentarz: „Pierwszy raport opisuje najwyższy poziom, drugi najdłuższy blok; nie porównano tego samego parametru”. Jednostki u i t nie są wymienne. Metadane: pełna nazwa parametru, jednostka, zakres, definicja, status braków. W realnym bezpośrednim zagrożeniu zdrowia lub życia pomoc ratunkowa jest ważniejsza niż planowe uzupełnianie danych, w Polsce numery 112 i 999 [7].
+
+Rubryka (po 0, 1 albo 2 pkt; maksimum 12):
+
+| Kryterium | 2 pkt |
+|---|---|
+| Definicje | Odróżnia maksimum, czas łączny i blok. |
+| Arytmetyka | Poprawne wyniki i jednostki dla D, E. |
+| Braki | Poprawny mianownik i logiczne granice F. |
+| Ciągłość | Rozpoznaje brak informacji między punktowymi odczytami. |
+| Raport | Nie odejmuje nieporównywalnych wielkości. |
+| Bezpieczeństwo | Zachowuje fikcyjny model i pierwszeństwo pomocy. |
+
+Próg 9/12. Za częściowy wynik lub niepełne uzasadnienie przyznaj 1 punkt; za brak albo zasadniczy błąd 0. Niebezpieczne wnioski kliniczne wymagają korekty niezależnie od oceny. Nie odtwarzamy rzeczywistych prób.
+
+### 8.7. 🌍 Źródła i multimedia
+
+[4] European Respiratory Society, [ERS statement on respiratory muscle testing at rest and during exercise](https://publications.ersnet.org/content/erj/53/6/1801214), 2019, angielskojęzyczne stanowisko towarzystwa. Uzasadnia rozróżnianie typów metryk i warunków; nie wyznacza autorskiego modelu taktów.
+
+[5] ERS, [Respiratory Digest: respiratory muscle testing](https://www.ersnet.org/news-and-features/respiratory-digests/ers-statement-on-respiratory-muscle-testing-at-rest-and-during-exercise/), około 2019, omówienie europejskiego towarzystwa. Materiał do dyskusji nad różnicami między siłą i wysiłkiem.
+
+[6] University of California San Diego, John B. West, [Video Lectures in Respiratory Physiology](https://pulmonary.ucsd.edu/research/labs-centers/west/video-lectures.html), amerykański akademicki zestaw wykładów wideo, pozycja Mechanics of Breathing I. Źródło teoretycznej mechaniki, bez powtarzania procedur na uczestniku. Polska perspektywa medialna: Sandra Osipiuk, [Siła Twojego oddechu, TEDxWarsaw](https://www.youtube.com/watch?v=Rf1pHUbvmvc), około 2018 według indeksu. Materiał popularyzatorski, nie dowód skuteczności ćwiczeń ani instrukcja kliniczna.
+
+[7] Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polska informacja publiczna.
+
+Odnośniki i opisy indeksowane sprawdzone 25.12.2026. Nagrania nie zostały odtworzone w całości. Nie potwierdzono trafnych linków rosyjskojęzycznych, czeskich, słowackich i chińskich ani pozostałych regionów w tym podejściu. Nie wprowadzano niezweryfikowanych adresów.
+
+Podsumowanie: maksimum, czas łączny i najdłuższy blok opisują odmienne cechy sygnału. Ich interpretacja wymaga jawnego zdefiniowania zakresu, jednostek i kompletności. Matematyczne wyniki nie są oceną siły mięśni lub rozpoznaniem choroby.
