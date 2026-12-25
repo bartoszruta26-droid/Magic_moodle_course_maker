@@ -4763,7 +4763,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 83.3. Dojrzałość emocjonalna
 - Plik: `83_03_dojrzalosc_emocjonalna.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](83_03_dojrzalosc_emocjonalna.md)
 
 #### 83.4. Rozpoznawanie potrzeb
 - Plik: `83_04_rozpoznawanie_potrzeb.md`
