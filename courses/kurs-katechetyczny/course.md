@@ -3637,7 +3637,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.5. Funkcjonowanie społeczne
 - Plik: `63_05_funkcjonowanie_spoleczne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_05_funkcjonowanie_spoleczne.md)
 
 #### 63.6. Funkcjonowanie rodzinne
 - Plik: `63_06_funkcjonowanie_rodzinne.md`
