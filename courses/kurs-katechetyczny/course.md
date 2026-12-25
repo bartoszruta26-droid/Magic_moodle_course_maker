@@ -5240,7 +5240,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.1. Warsztat komunikacji
 - Plik: `93_01_warsztat_komunikacji.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](93_01_warsztat_komunikacji.md)
 
 #### 93.2. Plan budżetu rodzinnego
 - Plik: `93_02_plan_budzetu_rodzinnego.md`
