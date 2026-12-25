@@ -3071,7 +3071,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.6. Spotkanie z Zacheuszem
 - Plik: `52_06_spotkanie_z_zacheuszem.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_06_spotkanie_z_zacheuszem.md)
 
 #### 52.7. Przebaczenie i przywrócenie wspólnoty
 - Plik: `52_07_przebaczenie_i_przywrocenie_wspolnoty.md`
