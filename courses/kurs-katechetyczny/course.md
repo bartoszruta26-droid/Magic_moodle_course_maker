@@ -3436,7 +3436,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.4. Odróżnianie dumy od pychy
 - Plik: `59_04_odroznianie_dumy_od_pychy.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](59_04_odroznianie_dumy_od_pychy.md)
 
 #### 59.5. Odróżnianie stanowczości od gniewu wadliwego
 - Plik: `59_05_odroznianie_stanowczosci_od_gniewu_wadliwego.md`
