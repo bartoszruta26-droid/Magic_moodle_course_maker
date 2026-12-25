@@ -3564,7 +3564,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.3. Psalmiczna modlitwa człowieka chorego
 - Plik: `60_03_psalmiczna_modlitwa_czlowieka_chorego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](60_03_psalmiczna_modlitwa_czlowieka_chorego.md)
 
 #### 60.4. Uzdrowienia dokonywane przez Syna Bożego
 - Plik: `60_04_uzdrowienia_dokonywane_przez_syna_bozego.md`
