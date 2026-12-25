@@ -2464,7 +2464,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 42.6. Wybór imienia patronalnego
 - Plik: `42_06_wybor_imienia_patronalnego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](42_06_wybor_imienia_patronalnego.md)
 
 #### 42.7. Odnowienie przyrzeczeń chrzcielnych
 - Plik: `42_07_odnowienie_przyrzeczen_chrzcielnych.md`
