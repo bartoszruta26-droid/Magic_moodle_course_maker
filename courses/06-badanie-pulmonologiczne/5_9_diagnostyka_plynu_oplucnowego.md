@@ -99,3 +99,134 @@ Ocena po 0–2 pkt za poprawność danych, rachunki, rozdzielenie klasyfikacji o
 4. Is it meaningful to use biochemical parameters to discriminate between transudative and exudative pleural effusions? Badanie porównawcze, 2002. https://pubmed.ncbi.nlm.nih.gov/12426248/
 
 Dostęp: 24.12.2026. Wymagana recenzja kliniczna, weryfikacja lokalnych procedur i próba importu Moodle.
+
+
+## 5.9.1. 🔬 Cytologia płynu opłucnowego: pięć kategorii, przydatność materiału i granice wyniku ujemnego
+
+### Zakres warsztatu i efekty kształcenia
+
+Rozdział uzupełnia krótkie wprowadzenie do cytologii z części 4 i stanowiska B. Dotyczy wyłącznie czytania istniejących raportów, rozumienia języka patomorfologii i przygotowywania precyzyjnego przekazu. Wszystkie identyfikatory, raporty i liczby w zadaniach są sztuczne. Nie oglądamy prawdziwych materiałów biologicznych, nie pobieramy próbek, nie wykonujemy barwień, nie klasyfikujemy preparatów mikroskopowych i nie podejmujemy indywidualnych decyzji diagnostycznych ani terapeutycznych. Zajęcia mogą odbyć się w domu przy kartce papieru lub w Moodle, bez uczestnictwa pacjentów.
+
+Po około 75 minutach uczestnik powinien potrafić:
+
+- wyjaśnić różnicę między cytologią a oceną biochemiczną oraz histopatologiczną;
+- rozpoznać pięć nazw kategorii międzynarodowego systemu raportowania płynów jam surowiczych, bez samodzielnego przypisywania ich na podstawie wyglądu komórek;
+- odróżnić brak wykrycia komórek złośliwych w ocenionym materiale od nieprzydatności próbki i od wyniku, którego jeszcze nie wydano;
+- wskazać, dlaczego czułość testu nie określa bezpośrednio prawdopodobieństwa choroby przy wyniku ujemnym;
+- włączyć raport do fikcyjnej dokumentacji, nie usuwając komentarza o ograniczeniach ani nie zamieniając podejrzenia w potwierdzenie rozpoznania;
+- rozpoznać, kiedy przekaz powinien pozostać opisowy, a jego interpretacja należy do specjalisty.
+
+### 🧠 Od jamy opłucnej do raportu: co naprawdę ocenia się w cytologii?
+
+Opłucna jest błoną surowiczą. W warunkach prawidłowych obie jej blaszki pozostają rozdzielone cienką warstwą płynu. W chorobie ilość płynu może wzrastać, a jego skład biologiczny się zmieniać. W płynie mogą znajdować się między innymi komórki mezotelialne, makrofagi, limfocyty, neutrofile, krwinki czerwone oraz inne elementy. Skład zależy od wielu procesów i nie stanowi prostego odbicia wielkości patologicznej zmiany. Zidentyfikowanie rodzaju komórek, ocena ich budowy, rozmieszczenia oraz kontekstu to zadania wyspecjalizowanego laboratorium.
+
+Cytologia bada komórki obecne w dostępnym materiale. Histopatologia może dodatkowo oceniać architekturę tkanki i jej relacje przestrzenne. W cytologii nie wszystkie relacje są zachowane: komórka oddzielona od tkanki nie pokazuje automatycznie, gdzie w organizmie powstała ani czy nacieka sąsiednie struktury. Patomorfolog może korzystać z metod uzupełniających opisanych w raporcie, ale sama dostępność takich metod nie jest jeszcze dowodem, że je wykonano w danej próbce. Rozpoznanie rodzaju nowotworu, jego umiejscowienia i stadium wymaga osobnego uzasadnienia przez zespół kliniczny.
+
+W opisach laboratorium spotyka się termin **cytoblok** (ang. *cell block*). Jest to jedna z postaci przygotowanego materiału, w której możliwa bywa ocena dodatkowych cech komórek. Uczestnik ma rozumieć informację, że materiał do tej oceny istnieje albo jest niedostępny, a nie wykonywać jego przygotowania. Jeżeli raport podaje, że badanie pomocnicze jest ograniczone, nie należy interpretować tej adnotacji jako wyniku ujemnego. Brak wyniku immunocytochemii nie jest wynikiem immunocytochemii o wartości zero.
+
+Wytyczne BTS z 2023 roku ujmują cytologię jako jedno z początkowych badań w określonym kontekście podejrzenia wtórnego nowotworowego zajęcia opłucnej. Wskazują, że ujemny rezultat może wymagać dalszej specjalistycznej oceny, a przydatność metody zależy od rodzaju nowotworu [5]. Nie jest to zalecenie samodzielnego doboru kolejnego badania. Naszym zadaniem jest uchwycenie, czego raport nie rozstrzyga.
+
+Cytologia odpowiada na inne pytanie niż kryteria Lighta. Kryteria te opisują biochemiczne właściwości płynu w odniesieniu do danych surowicy; nie identyfikują jego przyczyny. Można więc mieć dostępną klasyfikację biochemiczną i nieinformatywną cytologię, albo raport cytologiczny, dla którego brak danych do klasyfikacji Lighta. Jedno nie zastępuje drugiego. To samo dotyczy obrazowania i badań mikrobiologicznych. W edukacji ważne jest zapisanie wszystkich dostępnych informacji, ale nie mechaniczne nadanie większego znaczenia raportowi tylko dlatego, że ma dłuższą treść lub więcej wyników liczbowych.
+
+### 📋 Pięć kategorii TIS i pojęcie przydatności
+
+The International System for Reporting Serous Fluid Cytopathology (TIS) został opracowany jako uporządkowany sposób opisywania cytologii płynów jam surowiczych [6]. Dotyczy nie tylko opłucnej, lecz także innych jam. Nie jest uniwersalną pięciostopniową skalą ciężkości choroby, nie jest też klasyfikacją kliniczną stadiów nowotworowych. Kategorie mówią o tym, co oceniający może wiarygodnie stwierdzić na podstawie konkretnego materiału. Polskie odpowiedniki poniżej są tłumaczeniem dydaktycznym; w dokumentacji zachowuje się oryginalną nazwę i skrót.
+
+| Skrót | Polska nazwa dydaktyczna | Co wynika z kategorii | Czego kategoria nie uprawnia twierdzić |
+|---|---|---|---|
+| ND | Niediagnostyczny | Materiał nie pozwala na miarodajną ocenę w danym zakresie. | Że badanie wykluczyło nowotwór. |
+| NFM | Ujemny pod względem złośliwości | W ocenionym materiale wynik nie wskazuje na obecność komórek złośliwych. | Że u badanej osoby nie ma żadnego nowotworu. |
+| AUS | Atypia o nieokreślonym znaczeniu | Niektóre cechy wymagają ostrożnej oceny, lecz aktualne podstawy nie pozwalają na bardziej rozstrzygającą kategorię. | Że stwierdzono złośliwość, albo że atypia na pewno jest łagodna. |
+| SFM | Podejrzenie złośliwości | Oceniający stwierdził cechy budzące istotne podejrzenie, bez wystarczających podstaw do kategorii rozstrzygającej. | Że można bez zmian przepisać jako potwierdzony nowotwór. |
+| MAL | Złośliwy | Patomorfolog stwierdził cechy złośliwości w ocenionym materiale. | Że sam skrót określa typ, miejsce pierwotne, stadium i leczenie. |
+
+Przydatność diagnostyczna zależy od tego, jakie pytanie postawiono i co zawiera dostępna próbka. W raporcie można spotkać opis niewielkiej liczby komórek, znacznej degeneracji, przewagi krwi, trudności w ocenie albo niedostatecznego materiału do badania uzupełniającego. Niektóre ograniczenia dotyczą całości badania, inne tylko określonej analizy dodatkowej. Ważne jest zatem wskazanie zakresu ograniczenia. Adnotacja o niewystarczającym materiale do jednego badania pomocniczego nie zmienia automatycznie kategorii końcowej cytologii na ND; decyzja o tej kategorii należy do autora raportu.
+
+Równie istotny jest status dokumentu. Raport niepodpisany, oczekujący na badania dodatkowe lub wersja wstępna nie są równoznaczne z ostatecznym wynikiem NFM. Jeżeli użytkownik programu widzi tylko puste pole kategorii, należy odróżnić brak informacji od rozstrzygnięcia. W sprawozdaniu nie wpisujemy za laboratorium kategorii wywnioskowanej z krótkiego opisu, na przykład na podstawie samego słowa „reaktywny”. Różne jednostki mogą stosować odmienny system raportowania, a lokalna terminologia powinna zostać zachowana i objaśniona przez specjalistę.
+
+Ważna uwaga językowa: „nie stwierdzono komórek nowotworowych w ocenionym materiale” to zdanie inne niż „nie stwierdzono nowotworu”. Pierwsze wskazuje, do jakiej obserwacji odnosi się rezultat. Drugie może nieuprawnienie poszerzyć zakres wniosku. Gdy ktoś usuwa słowa ograniczające z raportu, może wprowadzić błąd mimo przepisania tej samej kategorii.
+
+### 🗂️ Model papierowy: trzy poziomy informacji
+
+Narysuj prostokąt symbolizujący próbkę, drugi symbolizujący to, co znajduje się w przygotowanym materiale, i trzeci symbolizujący treść raportu. Przygotuj sześć papierowych kart: trzy z literą A, dwie z literą B i jedną z literą C. Litery nie przedstawiają rzeczywistych rodzajów komórek, a ich wygląd nie służy rozpoznawaniu chorób. Jedyna zasada modelu: nauczyciel, a nie uczestnik, podaje gotowy wynik odczytu. Przenieś trzy karty do drugiego prostokąta. Zapisz, które litery są widoczne w ograniczonym zestawie. Następnie zrób listę liter pozostających w pierwszym prostokącie.
+
+Jeżeli w oglądanym zestawie nie ma C, uczestnik może powiedzieć, że litery C nie zaobserwowano w oglądanych kartach. Nie może na tej podstawie wykluczyć jej obecności w całym zestawie, którego części nie obejrzał. W drugiej rundzie nauczyciel przekazuje pustą kopertę z opisem „brak kart możliwych do oceny”. Nie można jej oznaczyć jako równoważnej z zestawem trzech ocenionych kart bez litery C. Oba wyniki mogą być potocznie opisane jako „nie widać C”, lecz przesłanki są odmienne. To właśnie różnica, którą w pracowni cytologii pomaga przekazać właściwa kategoria raportu.
+
+Model nie odzwierciedla rzeczywistych częstości komórek w opłucnej, metod preparatyki ani zasad reprezentatywności klinicznej. Daje jednak intuicyjną odpowiedź, dlaczego istnienie i przydatność materiału są częścią wyniku. Nie wolno przenosić liczby papierowych kart na kryteria przydatności próbki biologicznej.
+
+```mermaid
+flowchart TD
+ A["Raport cytologii z oznaczonym materiałem"] --> B["Przepisz kategorię oraz uwagi o jakości"]
+ B --> C{"Materiał oceniony jako diagnostyczny?"}
+ C -->|"Nie"| D["ND: wynik nie rozstrzyga pytania"]
+ C -->|"Tak"| E["Zachowaj kategorię NFM, AUS, SFM albo MAL"]
+ C -->|"Nie wiadomo"| F["Brak jawnej oceny przydatności"]
+ D --> G["Przekaż dokument i ograniczenie"]
+ E --> G
+ F --> G
+ G --> H["Ocena przez zespół kliniczny i patomorfologa"]
+```
+
+Alternatywa tekstowa dla czytników ekranu: rozpocznij od raportu ze wskazanym materiałem, zachowaj kategorię i komentarz o jakości, rozróżnij ND, wynik diagnostyczny i brak informacji, następnie przekaż warunki oraz ograniczenia właściwemu zespołowi. Schemat jest mapą dokumentowania, nie algorytmem decyzji o pobraniu lub leczeniu.
+
+### 📊 Przykład rozwiązany: czułość a ryzyko wśród osób z ujemną cytologią
+
+W badaniach klinicznych czułość cytologii jest uzależniona od wielu czynników, w tym od rodzaju nowotworu i materiału. Przykładowo brytyjskie prospektywne badanie pacjentów z nierozpoznanym jednostronnym płynem opłucnowym wykazało różne wartości czułości dla różnych rozpoznań pierwotnych [7]. Czułość nie jest jedną uniwersalną stałą, która automatycznie obowiązuje dla wszystkich laboratoriów i osób. Wynik jednej publikacji należy odnosić do badanej populacji, definicji przypadku, metody oraz sposobu potwierdzenia rozpoznania.
+
+Przećwiczmy matematykę na sztucznym teście U, który ma tylko dwa wyniki. Litera P oznacza obecność hipotetycznej cechy potwierdzonej odrębną metodą przez nauczyciela. Nie jest to model rzeczywistych odsetków cytologii, nie używamy publikowanych oszacowań jako danych ćwiczenia. Niediagnostyczne wyniki zostały w tym prostym modelu celowo wyłączone. Nauczyciel przygotował dwie tabele po sto kart.
+
+| Grupa | P i U dodatni | P i U ujemny | Brak P i U dodatni | Brak P i U ujemny |
+|---|---:|---:|---:|---:|
+| A | 12 | 8 | 8 | 72 |
+| B | 36 | 24 | 4 | 36 |
+
+W grupie A cecha P występuje na 20 kartach, a w B na 60. Czułość U wynosi w obu grupach 60%, ponieważ 12/20 i 36/60 mają identyczną wartość. Swoistość wynosi 90%, ponieważ 72/80 i 36/40 także dają ten sam iloraz.
+
+Obliczamy teraz odsetek kart z P wśród wszystkich kart z ujemnym wynikiem U. W A mamy 8 kart z P i 72 bez P: 8/80 = 10%. W B mamy 24 z P i 36 bez P: 24/60 = 40%. Mimo identycznej czułości i swoistości odsetek P w podzbiorze ujemnych kart jest odmienny. Jeżeli ktoś mówi, że „ujemny wynik zawsze ogranicza ryzyko do 10%”, bez wskazania grupy, błędnie przenosi rezultat z A na B.
+
+Kolejny błąd: nazwanie wszystkich ujemnych kart fałszywie ujemnymi. W A wynik fałszywie ujemny ma osiem kart z P, a nie osiemdziesiąt. W B ma go dwadzieścia cztery, a nie sześćdziesiąt. Nazwa „fałszywie ujemny” wymaga wiedzy z niezależnego punktu odniesienia. Nie wystarczy sam raport, żeby ją zastosować do osoby.
+
+Nie należy przy tym utożsamiać pięciu kategorii TIS z dwiema kategoriami testu U. TIS opisuje także nieokreśloność i stopień rozstrzygnięcia oceny morfologicznej. W rzeczywistym badaniu sposób grupowania tych kategorii musi być określony w metodologii, gdyż wybranie innych reguł może zmienić obliczone miary. W naszej symulacji niediagnostyczna karta nie staje się kartą ujemną tylko po to, aby łatwiej obliczyć procent.
+
+### 📝 Przykład dokumentacyjny: trzy fikcyjne raporty
+
+Raport Q17-A: materiał prawostronny, kategoria ND, autor wskazuje niewystarczającą liczbę ocenialnych elementów. Status końcowy. Raport Q17-B: materiał lewostronny, kategoria NFM, opis zawiera adnotację ograniczającą ocenę jednego badania dodatkowego. Status końcowy. Raport Q17-C: materiał prawostronny z innego identyfikatora, kategoria SFM, wersja wstępna z zachowaną informacją o oczekiwanym opisie uzupełniającym.
+
+W modelowym przekazie każde zdanie zawiera odrębne oznaczenie próbki, kategorię raportowaną i jego status. Q17-A nie daje rozstrzygnięcia cytologicznego. Q17-B ma kategorię ujemną pod względem złośliwości, z ograniczeniem badania dodatkowego; nie można dopisywać wyniku tego badania. Q17-C zawiera podejrzenie, a nie potwierdzenie; wymaga zachowania statusu wersji wstępnej. Nie zestawiamy ich jako jednej wspólnej próbki. Różne strony i identyfikatory nie są równoważnymi materiałami. Nie obliczamy średniej z ND, NFM i SFM, ponieważ kategorie nie są liczbami.
+
+Czytelny przekaz do specjalisty: „Q17-C, cytologia płynu prawej opłucnej, raport wstępny SFM; opis uzupełniający oczekiwany, na tym etapie brak końcowej oceny. Nie utożsamiono z Q17-A”. W Moodle jest to ćwiczenie tekstowe, nie prawdziwy proces przekazywania dokumentacji. W rzeczywistej sytuacji klinicznej specjaliści ustalają zakres pilności i dalsze postępowanie, biorąc pod uwagę pełny stan zdrowia.
+
+### ✍️ Ćwiczenia samodzielne
+
+1. Na kartach X1, X2 i X3 występują odpowiednio ND, NFM i puste pole, ponieważ system nie odebrał raportu. Napisz trzy różne zdania oddające stan wiedzy. Czy każdą kartę można wliczyć do wyniku ujemnego?
+2. Karta X4 ma kategorię AUS i opis zmian reaktywnych w części materiału; karta X5 kategorię SFM. Napisz, co wolno zachować jako informację i czego nie wolno dopisać. Czy skróty tworzą skalę procentową?
+3. Grupy C i D liczą po 100 fikcyjnych kart. W C: 10 P ma dodatni test, 10 P ujemny, 8 bez P dodatni, 72 bez P ujemny. W D: 30 P ma dodatni test, 30 P ujemny, 4 bez P dodatni, 36 bez P ujemny. Oblicz czułość, swoistość i odsetek P wśród ujemnych wyników.
+4. Raport X6 jest końcowy, MAL, ale nie określa pierwotnego miejsca pochodzenia zmiany. Wybierz właściwy przekaz spośród dwóch: (a) „potwierdzono pierwotny nowotwór płuca”; (b) „raport zawiera kategorię MAL, miejsce pierwotne nieokreślone”. Uzasadnij.
+5. Znajdź w [5] fragment dotyczący wyniku ujemnego w kontekście podejrzenia wtórnego zajęcia opłucnej. Zapisz jego sens własnymi słowami i oddziel od własnej interpretacji.
+6. Przygotuj kartę wynikową z polami: raport, materiał, lokalizacja, status, kategoria w brzmieniu oryginalnym, ograniczenie, informacja wymagająca doprecyzowania, źródło dokumentu. Wypełnij ją dla Q17-B.
+
+### ✅ Klucz odpowiedzi i ocena
+
+1. X1 niediagnostyczny; X2 oceniony ujemnie w zakresie złośliwości; X3 nie otrzymano wyniku. Tylko X2 zawiera kategorię NFM. Żadna nie stanowi automatycznego wykluczenia nowotworu.
+2. Zachować AUS i SFM wraz z opisami; obie kategorie nie są potwierdzeniem złośliwości. Nie mają umownej wartości procentowej przypisanej każdej osobie.
+3. C: czułość 10/20 = 50%; swoistość 72/80 = 90%; P wśród ujemnych 10/82 ≈ 12,20%. D: czułość 30/60 = 50%; swoistość 36/40 = 90%; P wśród ujemnych 30/66 ≈ 45,45%. Wartości są wyłącznie matematycznym modelem.
+4. Odpowiedź b. Kategoria dotyczy ocenionego materiału i nie daje automatycznej informacji o miejscu pochodzenia.
+5. W określonej sytuacji wynik cytologii ujemny nie zamyka samodzielnie procesu diagnostycznego. Źródło omawia postępowanie specjalistyczne, nie daje uprawnienia do zlecania badań uczestnikowi kursu.
+6. Q17-B; płyn opłucnowy, strona lewa; końcowy; NFM; ograniczenie badania dodatkowego; nie przypisywać mu wartości ujemnej; źródło fikcyjny raport Q17-B.
+
+Rubryka: 0–2 pkt za rozróżnienie ND, NFM i braku raportu, 0–2 za zachowanie niepewności AUS/SFM oraz zakresu MAL, 0–2 za obliczenia, 0–2 za kartę i identyfikatory, 0–2 za poprawne źródło oraz bezpieczną komunikację. Próg 8/10. Błąd krytyczny to samodzielne rozpoznanie choroby, utożsamienie ND z wykluczeniem nowotworu albo rekomendowanie inwazyjnej procedury. Wymaga powrotu do zadania o granicach wyniku.
+
+### 🌍 Źródła kliniczne i materiały wielojęzyczne
+
+5. [British Thoracic Society, Guideline for pleural disease (2023)](https://thorax.bmj.com/content/early/2023/08/08/thorax-2023-220304) — źródło kliniczne do przeczytania zaleceń i ich kontekstu.
+6. [The international system for reporting serous fluid cytopathology—diagnostic categories and clinical management](https://pubmed.ncbi.nlm.nih.gov/32620534/) — opis systemu TIS; nomenklatura. 
+7. [Investigating unilateral pleural effusions: the role of cytology](https://publications.ersnet.org/content/erj/52/5/1801254) — badanie prospektywne; przykład zależności czułości od grupy.
+8. 🇵🇱 [UMW, Standardy postępowania w patomorfologii — cytologia](https://www.umw.edu.pl/sites/default/files/pato.cyto/files/Standardy_postepowania_w_patomorfologii__cytologia%281%29.pdf) — polskie słownictwo profesjonalne; nie odtwarzać procedur.
+9. 🇨🇿 [Fakultní Thomayerova nemocnice — laboratorium cytologii pulmonologicznej](https://www.ftn.cz/laborator-pneumologicke-cytologie-1283/) — porównaj opis zakresu kompetencji i systemu jakości.
+10. 🇸🇰 [Fakultná nemocnica Trnava — Ústav patológie](https://fntt.sk/oddelenia/ustav-patologie/) — porównaj nazwy badań i materiałów.
+11. 🇨🇳 [Chiński konsensus ekspertów dotyczący cytopatologii płynów jam surowiczych](https://pubmed.ncbi.nlm.nih.gov/32486529/) oraz [badanie retrospektywne z Szanghaju](https://pubmed.ncbi.nlm.nih.gov/34019334/) — porównaj znaczenie standaryzacji i przydatności, nie przenoś częstości kategorii na inne populacje.
+12. 🇷🇺 [Uniwersytecka klinika MGU, dział diagnostyki laboratoryjnej](https://mc.msu.ru/departments/laboratornaya-diagnostika/) — rosyjskie nazewnictwo cytologii płynu opłucnowego; strona informacyjna, nie źródło zaleceń.
+13. 🇪🇺 [ERS: panel o nowotworach opłucnej](https://www.ersnet.org/events/panel-discussion-on-pleural-malignancies/) — program edukacyjny specjalistów.
+14. 🇦🇺 [TAPS 2024, Understanding Pleural Cytology Reports — YouTube](https://www.youtube.com/watch?v=M1zoAO59NFg) — odnaleziony materiał szkoleniowy, którego opis wskazuje na temat rozdziału. Przed wykorzystaniem prowadzący powinien zweryfikować pełne nagranie, dostępność napisów i aktualność. Nie odtwarzać na zajęciach fragmentów dotyczących wykonywania procedur.
+
+Sprawdzono adresy i dostępne opisy 25.12.2026. Nagrania nie zostały obejrzane, więc nie przypisuje się im twierdzeń klinicznych ani znaczników czasu. Materiały różnią się językiem i zakresem. Porównanie słownictwa nie dowodzi równoważności procedur. Wymagana recenzja specjalisty oraz próba importu w odrębnym, uprawnionym środowisku testowym Moodle.
