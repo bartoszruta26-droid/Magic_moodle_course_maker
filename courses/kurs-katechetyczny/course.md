@@ -1943,7 +1943,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.13. Chrzest w porządku wewnętrznym Kościoła Domowego
 - Plik: `32_13_chrzest_w_porzadku_wewnetrznym_kosciola_domowego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_13_chrzest_w_porzadku_wewnetrznym_kosciola_domowego.md)
 
 #### 32.14. Porównanie norm KPK z Księgą XIII
 - Plik: `32_14_porownanie_norm_kpk_z_ksiega_xiii.md`
