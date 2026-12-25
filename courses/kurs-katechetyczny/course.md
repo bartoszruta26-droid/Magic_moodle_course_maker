@@ -6047,7 +6047,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.12. Rejestr rozbieżności i wersji źródeł
 - Plik: `111_12_rejestr_rozbieznosci_i_wersji_zrodel.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](111_12_rejestr_rozbieznosci_i_wersji_zrodel.md)
 
 ## Moduł 20. Aneksy
 
