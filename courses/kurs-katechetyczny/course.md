@@ -4650,7 +4650,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 82.7. Wierność i wzajemna służba
 - Plik: `82_07_wiernosc_i_wzajemna_sluzba.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](82_07_wiernosc_i_wzajemna_sluzba.md)
 
 #### 82.8. Małżeństwo jako droga świętości
 - Plik: `82_08_malzenstwo_jako_droga_swietosci.md`
