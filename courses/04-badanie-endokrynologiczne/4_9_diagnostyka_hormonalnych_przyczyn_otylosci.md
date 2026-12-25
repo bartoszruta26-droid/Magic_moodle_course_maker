@@ -414,6 +414,152 @@ W typowej otyłości stężenie leptyny jest często wysokie, ale odpowiedź oś
 
 Grelina jest wytwarzana głównie w żołądku. Jej stężenie zmienia się w zależności od posiłków i stanu energetycznego. Wpływa na uczucie głodu, motorykę przewodu pokarmowego i wydzielanie GH. Zmiany greliny obserwuje się w różnych stanach metabolicznych i po zabiegach bariatrycznych, jednak oznaczenie nie jest standardowym narzędziem diagnostycznym w codziennej praktyce.
 
+#### 7.2.1. 🧪 Warsztat laboratoryjny: grelina acylowana, des-acyl, całkowita i jakość oznaczenia
+
+**Cel operacyjny:** uczestnik potrafi odróżnić trzy nazwy oznaczeń greliny, ustalić czy dwa wyniki odnoszą się do porównywalnej wielkości i warunków oraz wyjaśnić, dlaczego stężenie pojedynczego peptydu nie jest rozpoznaniem hormonalnej przyczyny otyłości. Potrafi odnotować brak informacji o metodzie, terminie pobrania względem posiłku lub jakości próbki bez domyślnego uzupełniania pól.
+
+**Czas:** 60–75 minut (25 minut teorii, 20 minut analizy przykładów, 15–30 minut ćwiczeń). Materiały: kartka, ołówek, kalkulator i fikcyjne raporty przedstawione w lekcji. Nie pobiera się krwi, nie wykonuje oznaczeń laboratoryjnych, nie zmienia odżywiania ani nie stosuje głodzenia, prób obciążeniowych, preparatów hormonalnych, suplementów lub środków wpływających na apetyt. Warunki przechowywania próbek omawiamy wyłącznie jako informacje o wiarygodności raportu, bez instrukcji wykonania procedur. Wszystkie dane liczbowe są autonomicznym modelem edukacyjnym, nie wartościami referencyjnymi ani punktami odcięcia.
+
+##### 📚 A. Hormon jest sygnałem, a wynik jego pomiaru to informacja o określonej wielkości
+
+Grelina jest peptydem wytwarzanym głównie w żołądku. Uczestniczy w regulacji przyjmowania pokarmu, w fizjologii osi hormonu wzrostu oraz w innych procesach metabolicznych. W 1999 r. zespół Kojimy zidentyfikował peptyd z charakterystyczną modyfikacją kwasem tłuszczowym niezbędną dla znanego wówczas działania na receptor sekrecji hormonu wzrostu [GRE-1]. Odkrycie tłumaczy, dlaczego w nowszych pracach istotne jest odróżnienie cząsteczek posiadających tę modyfikację od pozbawionych jej form.
+
+W laboratorium istotne są trzy pojęcia:
+
+- **Grelina acylowana (AG)** — postać z modyfikacją acylową, agonista klasycznego receptora GHSR. Zapis „grelina aktywna” spotykany w starszej literaturze może być skrótem używanym w odniesieniu do tej postaci, ale nie powinien sugerować, że wszystkie procesy biologiczne zależą wyłącznie od niej.
+- **Grelina nieacylowana (DAG lub dAG, des-acyl ghrelin)** — postać pozbawiona wymienionej modyfikacji. Nie wykazuje takiego samego działania na klasyczny GHSR w fizjologicznych stężeniach, lecz nie należy z tego wyprowadzać wniosku, że jest całkowicie biologicznie obojętna. Jej rola nie jest zbadana równie dokładnie jak rola AG [GRE-2].
+- **Grelina całkowita (TG)** — oznaczenie obejmujące zbiorczo określone formy rozpoznawane przez daną metodę, często stosowane w badaniach bez rozróżnienia acylacji. Trzeba sprawdzić, co dokładnie producent metody lub laboratorium rozumie pod tą nazwą.
+
+Konsensus nomenklaturowy opublikowany w 2023 r. proponuje ujednolicenie nazw greliny, formy nieacylowanej i receptora [GRE-2]. W tej lekcji utrzymujemy skróty AG, DAG i TG po to, aby łatwo czytać istniejące starsze i nowsze tabele. Nie oznacza to, że każdy artykuł używa tych samych nazw w identycznym znaczeniu. Szczególnej uwagi wymaga słowo „ghrelin” bez doprecyzowania metody: może odnosić się do greliny acylowanej w ścisłym znaczeniu konsensusu, a w innym raporcie do oznaczenia całkowitego.
+
+Pojęcie sytości i głodu nie jest prostym odczytem jednej koncentracji. Układ nerwowy uwzględnia wiele różnych sygnałów, między innymi leptynę, hormony jelitowe, składniki odżywcze, sygnały nerwowe, okoliczności i stan fizjologiczny. Wartość AG nie jest odpowiednikiem liczby „punktów głodu”, TG nie odpowiada wprost stopniowi pobudzenia receptora GHSR, a podwyższony lub obniżony wynik nie pozwala ocenić zachowania osoby jako „prawidłowego” lub „nieprawidłowego”. Wartość z laboratoryjnego raportu nie jest również miarą siły woli.
+
+Wytyczne Europejskiego Towarzystwa Endokrynologicznego z 2020 r. nie rekomendują rutynowej oceny leptyny i greliny w typowej otyłości; ewentualna ocena dodatkowa dotyczy szczególnych wskazań, np. podejrzenia otyłości zespołowej, i pozostaje domeną specjalistów [GRE-3]. Stanowisko PTLO z 2024 r. podkreśla wieloczynnikowy charakter choroby i ukierunkowaną ocenę powikłań oraz przyczyn [GRE-4]. Niniejsza lekcja nie wprowadza przesiewu opartego na grelinie, nie ustala zakresów klinicznych i nie rekomenduje wykonywania analiz na życzenie.
+
+##### 🧮 B. Model dwóch rodzajów żetonów
+
+Aby zrozumieć różnicę między formami, narysuj dwie rubryki: A (acylowana) oraz D (des-acyl). Umieść dowolną liczbę papierowych żetonów lub wpisz liczbę w każdej rubryce. W modelu umowna suma T=A+D jest dokładna z definicji, bo wszystkie żetony zliczono jednolicie. Wielkości są sztuczne; nie symulują dawki leku, wydzielania ani wartości fizjologicznych organizmu.
+
+| Model | A | D | Suma T | Udział A w T |
+| --- | ---: | ---: | ---: | ---: |
+| M1 | 20 | 80 | 100 | 20% |
+| M2 | 40 | 60 | 100 | 40% |
+| M3 | 40 | 160 | 200 | 20% |
+| M4 | 20 | 80 | 100 | 20% |
+
+W M1 i M2 suma jest jednakowa, ale liczba żetonów A zmienia się z 20 do 40. Obliczamy udział A: w M1 jest to 20/100=20%, w M2 jest to 40/100=40%. W M2 i M3 liczba A pozostaje identyczna, natomiast sumaryczna liczba żetonów podwaja się. Udział A maleje z 40% do 20%, mimo że liczba A nie spadła. Różnice pokazują, dlaczego zmiana wielkości sumarycznej i zmiana udziału formy acylowanej to odrębne informacje.
+
+Teraz rozważ M4. Wyobraź sobie, że przed odczytem z dziesięciu żetonów A usunięto umowne oznaczenie acylacji, co zamieniło je w D. Pozostałoby A=10 i D=90, suma nadal 100. W tym czysto papierowym modelu zmiana stosunku postaci nastąpiła w trakcie przygotowywania danych, a nie w trakcie procesu, który chcieliśmy mierzyć. W rzeczywistej analityce laboratoryjnej acylacja może ulegać zmianie po pobraniu próbki; badania stabilności pokazują wrażliwość AG na warunki obchodzenia się z materiałem [GRE-5, GRE-6]. Model pomaga zrozumieć problem przedanalityczny, lecz nie przewiduje jego wielkości i nie jest instrukcją stabilizowania próbek.
+
+**Bardzo ważne:** w raportach rzeczywistych AG+DAG nie musi równać się osobno oznaczonemu TG. Dzieje się tak między innymi dlatego, że różne testy mogą odmiennie rozpoznawać cząsteczki, mieć różną kalibrację, niepewność i reakcje krzyżowe. Rachunek modelowy nie jest dowodem wymienności rzeczywistych oznaczeń. Nie należy samodzielnie obliczać DAG jako TG−AG w dwóch niepotwierdzonych metodach, ani wyprowadzać udziału frakcji tylko dlatego, że wszystkie wyniki zapisano w pg/ml.
+
+##### 🔬 C. Warunki, które warto zachować w dokumentacji
+
+W publikacjach badawczych dotyczących greliny porę pobrania zestawia się często z posiłkiem i stanem metabolicznym, ponieważ stężenia mogą zmieniać się w czasie. Badanie z 2008 r. obejmujące niewielką grupę zdrowych mężczyzn wskazywało na odrębność regulacji acylacji i wydzielania oraz zmienność około posiłków [GRE-5]. Badanie większej, scharakteryzowanej metabolicznie grupy z 2023 r. uwzględniało osobne oznaczenia obu form w stanie na czczo i po obciążeniu glukozą [GRE-7]. Nie wolno przenosić wartości średnich z takich badań na indywidualne rozpoznania ani wyznaczać z nich własnych jadłospisów, czasu głodzenia czy planów ograniczania apetytu.
+
+Ważna jest również faza przedanalityczna. Czas od pobrania do obróbki, warunki transportu, sposób przechowywania i procesy zachodzące w próbce mogą mieć wpływ na wynik. W przypadku greliny acylowanej szczególnie istotna jest stabilność modyfikacji cząsteczki. Badania prowadzone w różnych laboratoriach pokazały, że sposób przygotowania materiału może zmieniać oznaczany poziom postaci acylowanej [GRE-6, GRE-8]. W dokumentacji dydaktycznej odnotowujemy te okoliczności, ale nie zalecamy żadnych odczynników, temperatur, czasu stabilizacji ani protokołu. To zadanie laboratorium posiadającego zwalidowaną metodę.
+
+| Pole raportu | Przykładowa treść fikcyjna | Co zrobić przy braku? |
+| --- | --- | --- |
+| Cel | Badanie naukowe dotyczące poposiłkowych zmian AG | Nie utożsamiać z diagnostyką przyczyn otyłości |
+| Analit | AG, DAG albo TG | Ustalić definicję metody; nie dopisywać domyślnej frakcji |
+| Jednostka | pg/ml | Nie porównywać bez potwierdzenia jednostki |
+| Materiał | Osocze, wg raportu | Nie podstawiać innego typu próbki |
+| Metoda | Fikcyjna A, B lub brak | Brak informacji nie dowodzi identyczności metod |
+| Okoliczności | Zapis czasu pobrania materiału i czasu posiłku w karcie | Nie zakładać, że stan był na czczo |
+| Jakość | Weryfikacja laboratorium, adnotacja, brak | Nie ignorować zastrzeżeń; przekazać je |
+| Wersja | Raport końcowy v2 | Nie robić trendu z wersji tego samego wyniku |
+
+Jeżeli dwa wyniki zapisano w takich samych jednostkach, nadal muszą dotyczyć tej samej wielkości. Jednostka pg/ml określa koncentrację masową, ale nie określa struktury analizowanej substancji ani tego, jakie cząsteczki wykrywa test. Nie porównujemy automatycznie AG i TG jak dwóch wartości tego samego analitu. Równie ważny jest odstęp względem posiłku: dwie próbki pobrane o godzinie 9.00 mogą dotyczyć odmiennych stanów około posiłkowych, jeżeli w jednej karcie odnotowano posiłek wcześniej, a w drugiej nie. Godzina zegarowa nie odtwarza odstępu czasowego bez informacji o zdarzeniu odniesienia.
+
+Zasadą kursu jest zachowanie wątpliwości w sposób neutralny: „definicja analitu nieustalona”, „czas względem posiłku nieodnotowany” oraz „porównywalność metody niepotwierdzona”. Nie wolno zamieniać tych danych na rozpoznanie metaboliczne ani samodzielnie organizować weryfikacyjnych badań obciążeniowych.
+
+##### 📋 D. Procedura pracy na kartach
+
+1. Zapisz kod fikcyjnej osoby, identyfikator próbki i aktualną wersję raportu.
+2. Przepisz dokładną nazwę analitu, metodę oraz jednostkę, nie zastępując etykiety własnym skrótem bez wyjaśnienia.
+3. Zapisz czas pobrania, czas zdarzenia odniesienia (jeżeli jest znany) i odrębnie czas autoryzacji.
+4. Odnotuj zastrzeżenia dotyczące jakości, zgodności metod oraz rodzaju materiału. Jeżeli nie ma wystarczających danych, nie wykonuj odejmowania, udziału ani procentowej zmiany jako biologicznej interpretacji.
+5. Oddziel cel badania od celu rozmowy o zdrowiu. Pytanie badawcze o zachowanie określonej frakcji hormonu nie jest tożsame z pytaniem, dlaczego dana osoba ma otyłość.
+6. Przygotuj krótkie przekazanie z faktami, ograniczeniami i pytaniem do laboratorium lub zespołu. Nie rekomenduj odstawienia leków, zmiany składu posiłków ani leczenia.
+
+```mermaid
+flowchart TD
+ A["Odczytaj nazwę analitu i cel badania"] --> B{"Grelina acylowana, des-acyl czy całkowita?"}
+ B -->|Nie ustalono| C["Zgłoś brak definicji; nie przeliczaj"]
+ B -->|Ustalono| D["Sprawdź metodę, jednostki i materiał"]
+ D --> E{"Porównywalne warunki około posiłku i próbki?"}
+ E -->|Nie lub brak danych| F["Zachowaj różnicę opisową i ograniczenie"]
+ E -->|Tak| G["Porównaj wyłącznie tę samą wielkość"]
+ C --> H["Oddziel wynik od interpretacji sygnału biologicznego"]
+ F --> H
+ G --> H
+ H --> I["Nie rozpoznawaj przyczyny otyłości z pojedynczego wyniku"]
+```
+
+**Tekst alternatywny:** sprawdź nazwę oznaczenia i pytanie, na które ma odpowiedzieć raport. Jeżeli nie wiadomo, czy chodzi o AG, DAG lub TG, zgłoś brak definicji i nie przeliczaj wyniku. Jeśli analit jest określony, sprawdź metodę, jednostkę, materiał, relację czasową do posiłku i jakość próbki. W przypadku braku porównywalności opisz ograniczenie; przy zgodności porównuj tylko tę samą wielkość. Oddziel wynik od interpretacji sygnału biologicznego oraz nie przypisuj pojedynczemu wynikowi rozpoznania przyczyny otyłości.
+
+##### 🧩 E. Pięć przykładów rozwiązanych
+
+**P1 — identyczny wynik, inny analit.** W karcie H01 zapisano AG=40 pg/ml, w H02 TG=40 pg/ml. Liczby i jednostki wyglądają tak samo. Nie ustalono zgodności definicji ani metod; AG i TG nie są tą samą wielkością. Nie wolno zapisać „grelina nie zmieniła się”. Oba raporty należy przepisać jako odrębne pomiary z właściwą etykietą.
+
+**P2 — niewłaściwe odejmowanie.** H03 podaje TG=100 pg/ml metodą A, H04 AG=30 pg/ml metodą B, przy czym nie potwierdzono zgodności definicji analitu i kalibracji. Arytmetycznie różnica liczb to 70 pg/ml, ale nie można jej uznać za wynik oznaczenia DAG. Zapis „DAG=70” byłby sztucznie wytworzoną wartością kliniczną. W modelu żetonowym suma jest zdefiniowana, w raportach wymienność nie jest ustalona.
+
+**P3 — utrata stanu postaci podczas przygotowywania.** Dwie sztuczne próbki X i Y pochodzą z identycznego modelu. X ma zweryfikowane warunki, Y zawiera zastrzeżenie o nieustalonej jakości materiału. W X AG=30 pg/ml, w Y AG=15 pg/ml. Opisujemy różnicę raportowanych wartości, ale nie wolno ustalić, czy wynik pozostaje biologicznie porównywalny, ani obliczyć poprawki „×2”. Nie wiemy, jaki był rzeczywisty wpływ jakości próbki.
+
+**P4 — godzina a relacja do zdarzenia.** Raport H05 zawiera pobranie o 09.00 i zapis wcześniejszego posiłku o 08.00; H06 zawiera godzinę 09.00, lecz nie odnotowano godziny posiłku. W pierwszej karcie różnica czasowa wynosi 60 minut. W drugiej jest nieznana. Nie umieszczamy obu w grupie „60 minut po posiłku” tylko dlatego, że godzina pobrania jest taka sama. Przykład nie służy wyznaczeniu optymalnej pory badania.
+
+**P5 — wyniki badań a przyczyny zachowania.** Dwie hipotetyczne osoby mają identyczne wyniki AG wykonane tą samą metodą, ale różne subiektywne odczucia sytości. Nie jest to automatycznie sprzeczność: regulacja apetytu obejmuje wiele sygnałów i zmiennych. Nie wolno przypisać którejś osobie braku samokontroli ani wyliczyć z tej informacji prawdopodobieństwa konkretnej choroby. W realnej opiece ocena odbywa się na podstawie indywidualnego obrazu klinicznego i odpowiednich zaleceń.
+
+##### 📝 F. Samodzielna praktyka i klucz
+
+Pracuj w parze: pierwsza osoba przygotowuje zestawienie, druga sprawdza poprawność etykiet i ograniczeń. Nie korzystamy z własnych wyników ani historii chorób. W ćwiczeniu posługujemy się wyłącznie danymi z tabeli.
+
+| Karta | Zapis modelowy | Pytanie |
+| --- | --- | --- |
+| S1 | Żetony: A=15, D=45 | Oblicz T i udział A |
+| S2 | Drugi model: A=15, D=105 | Czy zmieniła się liczba A? Co stało się z udziałem? |
+| S3 | TG=180 pg/ml (metoda A), AG=40 pg/ml (metoda B) | Czy można ustalić DAG przez odejmowanie? |
+| S4 | Dwa wyniki AG, pierwsza próbka bez zastrzeżeń, druga z uwagą o nieznanej jakości | Czy można określić biologiczny trend? |
+| S5 | Pobranie 11.00, posiłek o 09.30; druga karta 11.00 bez czasu posiłku | Oblicz odstęp dla pierwszej, opisz drugi |
+| S6 | Fikcyjna osoba z typową otyłością pyta o rutynowe oznaczenie greliny i pewną diagnozę z jego wyniku | Napisz neutralną odpowiedź w 2–3 zdaniach |
+
+**Klucz:**
+
+1. S1: 15+45=60; 15/60=25%. Jest to wynik z zdefiniowanego modelu, nie analizy laboratoryjnej.
+2. S2: T=120, A nadal 15, a udział A=15/120=12,5%. Zmniejszył się udział, nie liczba żetonów A.
+3. S3: nie. Brak potwierdzenia zgodności metod i definicji uniemożliwia uznanie różnicy za wynik rzeczywistego DAG.
+4. S4: nie można potwierdzić trendu biologicznego na podstawie tej karty. Należy zachować obie wartości i zastrzeżenie; nie wymyślać współczynnika poprawkowego.
+5. S5: 1 godzina 30 minut = 90 minut. Drugi odstęp pozostaje nieustalony; podobna godzina nie dowodzi zgodnego stanu około posiłkowego.
+6. S6: przykładowo „Grelina uczestniczy w regulacji apetytu, ale jej pojedyncze oznaczenie nie wyjaśnia przyczyny otyłości. Aktualne zalecenia nie traktują jej jako rutynowego badania w typowej otyłości; zakres indywidualnej oceny ustala uprawniony specjalista”.
+
+**Rubryka (12 pkt):** 2 pkt za każde zadanie: 1 pkt poprawny wynik lub zapis, 1 pkt uzasadnienie. Proponowane zaliczenie dydaktyczne 10/12. Błędem krytycznym jest proponowanie samodzielnych zmian leczenia lub głodzenia, diagnozowanie przyczyny otyłości na podstawie modelowej liczby, wykonywanie czynności przedanalitycznych bez uprawnień lub stygmatyzująca interpretacja zachowania. Niezależnie od punktacji błąd taki wymaga omówienia i ponownej próby. Zaliczenie nie jest kwalifikacją zawodową.
+
+##### 🌍 G. Źródła i materiały uzupełniające
+
+- **[GRE-1] Kojima i wsp.**, [Ghrelin is a growth-hormone-releasing acylated peptide from stomach](https://pubmed.ncbi.nlm.nih.gov/10604470/?dopt=Abstract), 09.12.1999, Japonia, ang., publikacja pierwotna dotycząca odkrycia peptydu. Odczytać dostępny abstrakt o strukturze, nie odtwarzać eksperymentów.
+- **[GRE-2] Międzynarodowy zespół konsensusu**, [Toward a consensus nomenclature for ghrelin, its non-acylated form, liver expressed antimicrobial peptide 2 and growth hormone secretagogue receptor](https://pubmed.ncbi.nlm.nih.gov/36580314/), 2023, ang., konsensus nomenklaturowy, uczestnicy m.in. z NIH (USA). Rozróżnienie form i nazewnictwa.
+- **[GRE-3] European Society of Endocrinology**, [Endocrine work-up in obesity](https://www.ese-hormones.org/publications/directory/ese-clinical-practice-guideline-endocrine-work-up-in-obesity/), 2020, ang., wytyczne [PubMed](https://pubmed.ncbi.nlm.nih.gov/31855556/). Szczególnie rekomendacja R.6.6 dotycząca ograniczenia rutynowych oznaczeń innych hormonów.
+- **[GRE-4] Polskie Towarzystwo Leczenia Otyłości**, [Zalecenia kliniczne dotyczące postępowania u chorych na otyłość 2024](https://ptlo.org.pl/resources/data/forms/aktualnosci/258/ws_ptlo_otylosc_2024_final.pdf), wrzesień 2024, polski, stanowisko. Zwróć uwagę na wieloczynnikowość przyczyn i znaczenie oceny powikłań zamiast jednego markera.
+- **[GRE-5] Badanie pierwotne**, [Novel ghrelin assays provide evidence for independent regulation of ghrelin acylation and secretion in healthy young men](https://pubmed.ncbi.nlm.nih.gov/18349056/), 2008, ang., badanie małej grupy zdrowych mężczyzn; nie stanowi wzorca dla wszystkich populacji.
+- **[GRE-6] Zespół National Cerebral and Cardiovascular Center Research Institute**, [Standard sample collections for blood ghrelin measurements](https://pubmed.ncbi.nlm.nih.gov/22975050/), Japonia, 2012, ang., opracowanie metodyczne. Przeczytać wniosek o zależności wyniku od warunków próbki, nie realizować protokołu.
+- **[GRE-7] Badanie pierwotne**, [Acylated- and unacylated ghrelin during an oral glucose tolerance test in humans at risk for type 2 diabetes mellitus](https://www.nature.com/articles/s41366-023-01327-z), 2023, ang., populacja scharakteryzowana metabolicznie. Ustalić, dlaczego badanie dwóch różnych frakcji nie odpowiada na pytanie o indywidualną przyczynę otyłości.
+- **[GRE-8] Badanie pierwotne**, [Validation of a method for the quantitation of ghrelin and unacylated ghrelin by HPLC](https://pubmed.ncbi.nlm.nih.gov/19875264/), Belgia, 2009, ang., opracowanie metody analitycznej i stabilności. Wyjaśnia różnice form; nie jest instrukcją wykonania analizy w domu.
+- **[GRE-9] Lara Hyde, PhD**, [Ghrelin the Hunger Hormone — Macronutrients Lecture 41](https://www.youtube.com/watch?v=hQqd1elctWs), ang., wykład z serii nauczania żywienia, 2021 według metadanych indeksu. Z opisu odczytać rolę greliny w sygnalizacji apetytu, a uproszczenia skonfrontować z GRE-2/3. Materiał dydaktyczny nie jest wytyczną kliniczną.
+
+Źródła i opisy sprawdzono 25.12.2026 w zakresie dostępnych stron i abstraktów. Nie odtwarzano nagrań, nie sprawdzono warunków licencji do ponownej publikacji i nie pobierano chronionych materiałów. Inne regiony językowe można uwzględnić w dalszych lekcjach po znalezieniu odpowiednich zweryfikowanych źródeł. Przed wykorzystaniem klinicznym należy sprawdzić aktualną wersję właściwych zaleceń i zasady laboratorium.
+
+##### 🔑 H. Słownik i podsumowanie
+
+- **AG:** grelina z modyfikacją acylową.
+- **DAG:** grelina nieacylowana, pozbawiona tej modyfikacji.
+- **TG:** oznaczenie sumaryczne zdefiniowane przez określoną metodę.
+- **GHSR:** receptor sekrecji hormonu wzrostu będący receptorem dla AG.
+- **Faza przedanalityczna:** okres od organizacji pobrania przez przygotowanie i transport próbki do właściwego oznaczenia.
+- **Sygnał biologiczny:** informacja oddziałująca na układ fizjologiczny; stężenie jednego hormonu nie opisuje samodzielnie całego układu.
+
+**Zapamiętaj:** nazwa analitu, metoda i jakość próbki są równie istotne jak liczba. Suma, udział i stężenie poszczególnej postaci to różne wielkości. Nie interpretuj badań greliny bez kontekstu ani nie przypisuj pojedynczemu wynikowi przyczyny otyłości.
+
 ### 7.3. GLP-1, PYY, CCK i inne sygnały jelitowe
 
 Hormony jelitowe uczestniczą w regulacji sytości, opróżniania żołądka, wydzielania insuliny i odpowiedzi poposiłkowej. Ich znaczenie fizjologiczne i terapeutyczne jest duże, ale nie oznacza to, że oznaczanie ich stężeń jest potrzebne do rozpoznania typowej otyłości. W codziennej praktyce nie zleca się rutynowo panelu GLP-1, PYY, CCK i greliny.
