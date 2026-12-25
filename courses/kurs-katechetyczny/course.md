@@ -4419,7 +4419,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 75.4. Opieka nad wiernymi diecezji
 - Plik: `75_04_opieka_nad_wiernymi_diecezji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](75_04_opieka_nad_wiernymi_diecezji.md)
 
 #### 75.5. Jurysdykcja
 - Plik: `75_05_jurysdykcja.md`
