@@ -2286,7 +2286,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.2. Uczciwość w życiu prywatnym
 - Plik: `39_02_uczciwosc_w_zyciu_prywatnym.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](39_02_uczciwosc_w_zyciu_prywatnym.md)
 
 #### 39.3. Odpowiedzialność za słowa i czyny
 - Plik: `39_03_odpowiedzialnosc_za_slowa_i_czyny.md`
