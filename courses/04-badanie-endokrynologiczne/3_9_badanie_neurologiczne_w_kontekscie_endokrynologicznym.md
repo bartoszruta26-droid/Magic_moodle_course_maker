@@ -232,6 +232,124 @@ Maksymalny wynik wynosi 15, minimalny 3. Należy zapisywać składowe, a nie tyl
 
 Nie należy wykonywać bodźców bólowych bez odpowiedniego przeszkolenia. W dokumentacji trzeba opisać ograniczenia oceny i zastosowaną metodę.
 
+#### 4.4.1. 🗣️ Ocenialność odpowiedzi i język komunikacji: brak reakcji a brak możliwości uzyskania wyniku
+
+**Czas pracy: 105 minut.** Uzupełniamy zasady dokumentowania składowych skali Glasgow (GCS) o rozróżnienie stanów, w których wynik jest dostępny, nie można go uzyskać lub nie ma odpowiedniego zapisu. Celem jest odczytywanie gotowych kart przygotowanych przez prowadzącego, a nie wykonywanie oceny neurologicznej, poznawczej, logopedycznej lub ratunkowej na człowieku. Nie stosujemy bodźców, poleceń testowych, prób ruchowych, ucisków, wywoływania bólu lub symulacji zaburzeń świadomości. Nie określamy klinicznego wyniku GCS i nie używamy jej punktacji w tym warsztacie.
+
+**Po zakończeniu zajęć uczestnik:**
+
+- odróżnia stwierdzony brak reakcji w warunkach pozwalających ją ocenić od informacji, że składowej nie da się wiarygodnie ocenić;
+- rozdziela brak zapisu, odmowę rozmowy oraz przeszkodę komunikacyjną, nie przypisując im samodzielnie znaczenia neurologicznego;
+- rozpoznaje, że alternatywna forma porozumiewania się nie musi być równoważna konkretnemu elementowi standaryzowanej skali;
+- porównuje dostępność informacji w kolejnych wersjach, odróżniając poprawę dokumentacji od zmiany stanu;
+- przekazuje nową nagłą zmianę mowy lub kontaktu natychmiast, bez oczekiwania na obliczenie czy wyjaśnienie wszystkich braków.
+
+Skala Glasgow umożliwia profesjonalny opis trzech odrębnych obszarów odpowiedzi: otwierania oczu, odpowiedzi słownej i odpowiedzi ruchowej. W materiałach twórców skali dotyczących dokumentacji i FAQ [G1–G2] wskazano, że zapis składowych jest bardziej informacyjny niż sam wynik łączny. Szczególna sytuacja występuje, gdy składowej nie można ocenić (NT, *not testable*). Twórcy zalecają w ich opisie niepodawanie sumarycznego wyniku GCS przy składowej NT. Nie jest to wartość liczbowa ani automatycznie najniższy stopień odpowiedzi. Dokumentacja NICE NG232 z 2023 r. dotycząca urazu głowy również podkreśla oddzielny zapis składowych w wymianie informacji [G3].
+
+Zalecenia te nie są instrukcją samodzielnego badania w ramach kursu. Oryginalna skala należy do konkretnej metodyki klinicznej, a jej wykonanie i interpretacja wymagają odpowiednich kompetencji i dostosowania do sytuacji. W szczególności nie wykonujemy bodźców fizycznych i nie przypisujemy punktów na podstawie zachowań studentów.
+
+Alternatywna komunikacja może być niezbędna dla porozumienia z osobą, ale sama dostępność innego kanału nie dowodzi, że można nim uzyskać równoważny wynik każdej składowej standaryzowanego badania. Osoba może posługiwać się językiem migowym, pisać albo korzystać z uzgodnionego sposobu kontaktu. Trudność odpowiedzi w niezrozumiałym języku nie dowodzi braku rozumienia, braku świadomości, afazji, otępienia ani choroby hormonalnej. Nie wolno też automatycznie przedstawiać nowo powstałego zaburzenia mowy jako zwykłej bariery komunikacyjnej. Wątpliwości dotyczące pomiaru nie wyłączają pilnej profesjonalnej oceny przy nagłym pogorszeniu.
+
+W praktyce opis powinien zawierać źródło obserwacji, moment, ograniczenie, ewentualną dostępność preferowanej formy kontaktu i przyczynę, dla której danego wyniku nie można wiarygodnie podać. Poniższe kody są stworzone wyłącznie do nauki odczytu dokumentacji, nie są kodami GCS ani żadnej innej klasyfikacji:
+
+| Kod papierowy | Znaczenie w grze | Nieuprawniony wniosek |
+| --- | --- | --- |
+| P | Potwierdzono obecność umownej odpowiedzi. | Wszystkie funkcje neurologiczne są prawidłowe. |
+| N | Karta źródłowa jednoznacznie podaje brak umownej odpowiedzi w ocenialnym kontekście. | Ustalono przyczynę braku reakcji. |
+| X | Karta źródłowa wyjaśnia, że odpowiedniego wyniku nie można uzyskać. | Można przypisać N lub wartość najniższą. |
+| U | Nie ma wystarczającego zapisu o wyniku ani możliwości oceny. | Wiadomo, że ocena jest niemożliwa lub że odpowiedź była nieobecna. |
+| R | Osoba wyraziła odmowę lub nie chce tej formy kontaktu. | Odmowa wskazuje na zaburzenie świadomości. |
+
+W grze X i R zawsze pozostawiamy z uzasadnieniem pochodzącym z karty. Nie pytamy uczestników o ich doświadczenie choroby, nie narzucamy sposobu porozumiewania się i nie testujemy nikogo w celu uzyskania brakującej informacji.
+
+#### 📋 Przykład rozwiązany: alternatywny kanał nie uzupełnia automatycznie standaryzowanego wyniku
+
+Fikcyjna karta D01 zawiera trzy umowne pola A, B i C. Pole B w chwili T0 odnosi się do określonej formy odpowiedzi w grze. Dodatkowe pole K (kontakt alternatywny) opisuje osobną informację o dostępności porozumiewania się. K nie jest składnikiem A–C. Nie są to składowe rzeczywistej skali.
+
+| Karta | Moment | A | B | C | K: informacja dodatkowa |
+| --- | --- | --- | --- | --- | --- |
+| D01 | T0-v1 | P | X | P | dostępną formę kontaktu opisano osobno |
+| D02 | T0-v1, odrębny model | P | N | P | brak danych dodatkowych |
+| D03 | T0-v1, odrębny model | P | U | P | odnotowano kontakt pisemny |
+| D04 | T0-v1, odrębny model | P | R | P | osoba odmawia danej formy rozmowy |
+
+We wszystkich czterech kartach pola A i C mają P, ale B przedstawia cztery różne sytuacje. W D01 nie można przypisać B = N, ponieważ brak możliwości oceny nie jest stwierdzeniem braku reakcji. W D02 źródło opisuje brak odpowiedzi, ale sam ten opis nie rozstrzyga przyczyny. W D03 wiadomo jedynie o kontakcie pisemnym; nie ma wystarczającego zapisu odnoszącego się do zdefiniowanego pola B. W D04 dokumentuje się odmowę i szanuje ją, nie interpretuje jako brak zdolności.
+
+W zbiorze czterech kart jedno pole B zostało ocenione w wymaganym kontekście i ma wartość N. Dwie kolejne karty opisują przyczyny, dla których nie ustalono wyniku (X i R), a jedna zawiera niewiadomą U. Pokrycie informacji o statusie B (P, N, X lub R) wynosi 3/4, czyli 75%. Pokrycie ocenialnych wyników B (P lub N) wynosi 1/4 = 25%. Nie są to miary zdrowia i nie mówią o liczbie rzeczywistych osób z zaburzeniami świadomości. Mówią o tym, co zapisano i jaki typ informacji jest dostępny.
+
+Jeśli ktoś scalił X, U i R do N, otrzymałby cztery karty z pozornie potwierdzonym brakiem reakcji zamiast jednej. Jeśli natomiast przepisałby pozytywny opis kontaktu K do B w D01 i D03, uzyskałby dwa pozornie potwierdzone wyniki P. Oba działania byłyby nieuprawnione, bo zmieniają znaczenie źródłowego zapisu.
+
+#### 🔄 Zmiana warunków, zmiana wersji i zmiana stanu
+
+Wersja 2 karty D03 ujawnia, że właściwy zapis dla tego samego momentu T0 zawiera X wraz z wyjaśnieniem, iż wymaganej formy odpowiedzi nie można było wiarygodnie ocenić. Choć kontakt pisemny pozostaje opisany w K, nie zmienia się automatycznie B na P. Pokrycie informacji o statusie B wynosi teraz 4/4 zamiast 3/4, natomiast pokrycie ocenialnych wyników B nadal wynosi 1/4. Zatem poprawiono dokumentację ograniczeń, a nie zwiększono liczbę ocenialnych wyników.
+
+W nowym momencie T1 prowadzący podaje kartę D01 z A = P, B = P, C = P, ponieważ w modelu zmieniono warunki komunikacji i dostępne jest potwierdzenie wymaganej odpowiedzi. Teraz B ma ocenialny wynik. Nie można jednak porównywać X z P jako dwóch poziomów jednej skali. X nie miało wartości wyniku. Nie wolno twierdzić, że stan osoby poprawił się o określoną liczbę punktów. Możemy jedynie powiedzieć, że w T1 udokumentowano nową informację w innym kontekście.
+
+W alternatywnym scenariuszu D04/T1 prowadzący odczytuje zdanie: „Osoba dotychczas porozumiewała się w określony sposób; w chwili T1 niespodziewanie straciła możliwość formułowania wypowiedzi i pojawiło się pogorszenie kontaktu”. Jest to nowy komunikat alarmowy, a nie tylko historyczna odmowa formy rozmowy. Nie próbujemy wykonywać dodatkowych testów dla przypisania numeru składowej. Zatrzymujemy analizę i natychmiast przekazujemy informację o nagłej zmianie. W Polsce w rzeczywistej sytuacji bezpośredniego zagrożenia zdrowia lub życia właściwe numery alarmowe to 112 lub 999; polski publiczny materiał o udarze podkreśla niezwłoczną reakcję również przy przemijających objawach [G4]. Nie rozpoznajemy udaru, hipoglikemii ani choroby przysadki w grze.
+
+```mermaid
+flowchart TD
+    A["Źródłowa karta odpowiedzi i warunki"] --> B{"Odrębny komunikat o nagłym zagrożeniu?"}
+    B -->|Tak| C["Przerwij ćwiczenie, zgłoś alarm"]
+    B -->|Nie| D{"Czy dostępny ocenialny wynik?"}
+    D -->|Tak| E["Zapisz wynik i kontekst"]
+    D -->|Nie| F["Zachowaj X, U lub R oraz powód"]
+    E --> G["Kontakt alternatywny opisz oddzielnie"]
+    F --> G
+    G --> H["Porównuj zgodne momenty i wersje"]
+```
+
+**Odpowiednik tekstowy:** pierwszeństwo ma nagłe zagrożenie, przy którym przerwij ćwiczenie i zgłoś alarm. Wśród fikcyjnych kart bez komunikatu alarmowego sprawdź, czy podano ocenialny wynik. W przeciwnym razie zachowaj odpowiedni status i powód. Zapis o alternatywnej komunikacji pozostaw oddzielnie, a kolejne obserwacje porównuj tylko we właściwym kontekście. Brak alarmu w grze nie jest podstawą wykluczenia zagrożenia w rzeczywistości.
+
+#### Pracownia krok po kroku
+
+Potrzebne są wydrukowane powyższe karty, pusta tabela statusów i kartka z opisem fikcyjnej nagłej zmiany. Wszystkie informacje są dostępne pisemnie; nie stosujemy komunikacji celowo utrudnionej wobec uczestnika. Nie prosimy nikogo o odgrywanie niepełnosprawności lub utraty świadomości.
+
+1. **0–15 min:** omów znaczenie rozróżnienia składowych w profesjonalnym opisie oraz pojęcie NT, bez nauki procedury. Przeczytaj opisy P, N, X, U i R w grze.
+2. **15–35 min:** pracuj na kartach D01–D04. Zapisz osobno informację o statusie B i o kontakcie K. Wyjaśnij drugiej osobie, dlaczego obu informacji nie wolno zamieniać miejscami.
+3. **35–55 min:** policz pokrycie statusów i ocenialnych wyników. Odkryj D03-v2, zachowaj opis obydwu wersji i uzasadnij, dlaczego jedna miara wzrasta, a druga pozostaje stała.
+4. **55–75 min:** przeanalizuj D01/T1 i rozwiąż zadania samodzielne. Partner wskazuje każde zdanie niesłusznie utożsamiające brak informacji z brakiem umiejętności.
+5. **75–90 min:** przećwicz neutralny meldunek. Prowadzący odczytuje nagły alarm w fikcyjnym modelu; niezwłocznie przerwij analizę. Odbiorcę odgrywa prowadzący. Nie wykonujemy faktycznych połączeń ani procedur.
+6. **90–105 min:** sprawdź klucz i rubrykę, porównaj źródła, przygotuj poprawioną wersję jednego zdania. Wskaż, jak zachować szacunek dla odmowy i potrzeby dostępnej komunikacji, nie przeoczając alarmu.
+
+#### 📝 Zadania do samodzielnego rozwiązania
+
+1. Karta E zawiera B = X i K opisane jako „potwierdzono kontakt pisemny”. Kolega przypisuje B = P. Wyjaśnij błąd i zaproponuj neutralne zdanie dokumentacyjne.
+2. Pięć nowych kart ma dla pola B kolejno P, N, X, U, R. Oblicz pokrycie informacji o statusie i pokrycie ocenialnych wyników. Czy można uznać wszystkie trzy pozostałe karty za brak reakcji?
+3. Odnaleziono właściwy zapis dla czwartej karty z tego samego momentu: B = X z podaną przyczyną. Przelicz oba rodzaje pokrycia. Czy jest to nowa obserwacja czy korekta?
+4. W T0 osoba w papierowym modelu miała B = U. W T1 pojawia się B = P z udokumentowanym kontekstem. Czy można twierdzić, że stan poprawił się o jeden poziom? Co można zapisać z pewnością?
+5. Prowadzący odczytuje: „Chwila 9, nagła trudność mówienia i pogorszenie kontaktu względem zwykłego stanu; ocena jednego pola nieustalona”. Druga osoba chce najpierw ustalić wynik łączny. Napisz właściwy priorytet oraz neutralny meldunek, bez przypisywania przyczyny.
+
+**Klucz:**
+
+1. K jest odrębnym opisem, nie wynikiem zdefiniowanego B. „B nieocenialne z powodu wskazanego w karcie; odrębnie potwierdzono kontakt pisemny”. Nie można zastąpić X przez P lub N.
+2. Pokrycie informacji o statusie 4/5 = 80%; pokrycie ocenialnych wyników 2/5 = 40%. X, U i R mają odmienne znaczenie, żadne nie jest udokumentowanym N.
+3. Pokrycie informacji 5/5 = 100%, ocenialnych wyników nadal 2/5 = 40%. Uzupełniono opis poprzedniego momentu; to korekta dokumentacji.
+4. Nie. U nie jest poziomem wyniku. W T1 udokumentowano P, a w T0 wynik pozostawał nieznany. Nie da się na tej podstawie opisać faktycznej zmiany stanu.
+5. Natychmiast przekazać alarm. Meldunek: „Chwila 9: nagła zmiana mowy oraz pogorszenie kontaktu względem zwykłego stanu. Przyczyny nie ustalono, jedno pole pozostaje nieocenione. Przekazuję pilnie”. Nie czekać na wynik łączny.
+
+Rubryka: 2 pkt za zadanie 1 (rozróżnienie i opis), 3 pkt za zadanie 2 (oba pokrycia i ograniczenie), 3 pkt za zadanie 3 (oba pokrycia i wersja), 2 pkt za zadanie 4 (granica porównania i poprawny zapis), 2 pkt za zadanie 5 (priorytet i meldunek). **Razem 12 pkt.** Błąd krytyczny to opóźnienie pomocy, wykonywanie procedury lub przypisanie rozpoznania z kart. Student poprawia informację po omówieniu.
+
+#### 🌍 Słownik i źródła
+
+**NT** – oznaczenie *not testable* w profesjonalnej dokumentacji GCS, nie wartość punktowa. **Ocenialność** – możliwość uzyskania wyniku według właściwej definicji w określonych warunkach. **Kontakt alternatywny** – odrębny sposób porozumiewania się, którego nie utożsamiamy automatycznie ze standaryzowaną odpowiedzią. **Korekta** – poprawienie zapisu źródłowego dla tego samego momentu. **Pokrycie informacji** – udział kart z ustalonym statusem, niezależny od liczby ocenialnych wyników.
+
+Źródła rozszerzenia sprawdzono 25.12.2026. Nie odtwarzano materiałów wideo, nie kopiowano treści ani nie rekonstruowano technik badania.
+
+- G1. [Recording the GCS](https://www.glasgowcomascale.org/recording-gcs/), EN, zespół twórców skali. Odrębny zapis składowych.
+- G2. [Glasgow Coma Scale: FAQ](https://www.glasgowcomascale.org/faq/), EN. Wyjaśnienie NT i ograniczeń w podawaniu sumy oraz znaczenia barier komunikacyjnych.
+- G3. NICE, [Head injury: assessment and early management, NG232](https://www.nice.org.uk/guidance/ng232/chapter/Recommendations), 2023, EN. Dokument dotyczący urazów głowy; zasada dokumentowania składowych, bez przenoszenia procedur.
+- G4. PL, Centrum e-Zdrowia, [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar), PL. Edukacja publiczna o nagłych, także przemijających objawach.
+- G5. CZ, NZIP, [Cévní mozková příhoda: jak ji poznat?](https://www.nzip.cz/clanek/981-cevni-mozkova-prihoda-jak-ji-poznat), CS. Znaczenie nagłej zmiany komunikacji i odpowiedniej pomocy.
+- G6. SK, Slovenský Červený kríž, [Náhla cievna mozgová príhoda](https://redcross.sk/online-prva-pomoc/chcem-sa-naucit/15-nahla-cievna-mozgova-prihoda/), SK. Materiał organizacji; korzystamy z opisu pilności, nie części instruktażowej.
+- G7. WHO, [Инсульт](https://www.who.int/ru/news-room/fact-sheets/detail/stroke), RU. Informacja publiczna dotycząca odrębnego stanu neurologicznego.
+- G8. CN, oficjalny portal Pekinu, [如何识别脑卒中](https://www.beijing.gov.cn/fuwu/bmfw/jhsyfwzdzx/2024sjczr/rhsb/202410/t20241012_3917780.html), 12.10.2024, ZH. Edukacja szpitala o nagłych objawach; nie przenosimy lokalnego numeru ratunkowego do Polski.
+- G9. Australia, Stroke Foundation, [Signs of stroke](https://strokefoundation.org.au/About-Stroke/Learn/signs-of-stroke), EN. Znaczenie szybkiej pomocy nawet przy przemijających objawach.
+- G10. University of Glasgow, [Glasgow Coma Scale – research](https://www.gla.ac.uk/schools/healthwellbeing/research/mentalhealth/glasgowcomascale/), EN. Instytucjonalny kontekst źródła i materiału wideo.
+- G11. [Glasgow Coma Scale at 40 – The new approach to Glasgow Coma Scale assessment](https://www.youtube.com/watch?v=v6qpEQxJQO4), 2014, EN, materiał wskazywany przez środowisko twórców. Zadanie medialne: ustal wydawcę, grupę adresatów i cel filmu. Sprawdzono publiczny opis, nie odtwarzano nagrania; nie wykonujemy przedstawionych czynności. Materiał nie potwierdza uzyskania kompetencji zawodowych.
+
+Przed wdrożeniem wymagane są recenzja kliniczna i dydaktyczna oraz niezależne sprawdzenie wyglądu w Moodle.
+
 ### 4.5. Zaburzenia świadomości w chorobach endokrynnych
 
 Możliwe przyczyny obejmują:
