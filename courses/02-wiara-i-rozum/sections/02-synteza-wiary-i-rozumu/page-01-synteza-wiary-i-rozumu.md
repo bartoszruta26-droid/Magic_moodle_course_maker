@@ -154,3 +154,7 @@ Rubryka formacyjna (0–2 pkt za kryterium): lokalizacja źródła, rzetelne odt
 3. Jan Paweł II. *Fides et ratio*. 14 września 1998; nr 43–44, 53. [Watykan, tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
 
 Źródła sprawdzono 23 grudnia 2026 r. Warsztaty, dialog, karta i diagram stanowią autorskie materiały dydaktyczne. Tekst wymaga niezależnego przeglądu merytorycznego i kontroli wyświetlania w Moodle przed publikacją.
+
+## Dalsze pogłębienie
+
+- [Strona 05: prawo naturalne, rozum praktyczny i zastosowanie zasad](page-05-tomasz-prawo-naturalne-i-rozum-praktyczny.md).
