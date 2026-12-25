@@ -1,0 +1,71 @@
+::PULM_11_04_01::Co oznacza B w modelu? {
+=Całkowitą liczbę żetonów w cyklu#B obejmuje obie części.
+~Wyłącznie część użyteczną#To oznacza A.
+~Ciśnienie CO2#Model nie odzwierciedla rzeczywistego ciśnienia.
+}
+
+::PULM_11_04_02::Co oznacza A w modelu? {
+=Różnicę B i D#To część użyteczna.
+~Sumę B i D#D zawiera się w B.
+~Wyłącznie część niewykorzystaną#To oznacza D.
+}
+
+::PULM_11_04_03::B wynosi 10, D wynosi 2. Ile wynosi A? {
+=8#Odejmujemy 2 od 10.
+~12#Nie dodajemy D.
+~2#To wartość D.
+}
+
+::PULM_11_04_04::Pięć jednakowych cykli B równe 10 i D równe 2 daje całkowite A {
+=40#Pięć razy osiem.
+~50#To całkowite B.
+~10#To całkowite D.
+}
+
+::PULM_11_04_05::Dziesięć cykli B równe 5 i D równe 2 daje całkowite A {
+=30#Dziesięć razy trzy.
+~50#To całkowite B.
+~20#To całkowite D.
+}
+
+::PULM_11_04_06::Co oznacza jednakowa suma B w dwóch modelach? {
+=Nie gwarantuje jednakowej sumy A#Suma D może być różna.
+~Zawsze jednakową A#Nie musi tak być.
+~Zawsze jednakowe D#Nie wynika to z sumy B.
+}
+
+::PULM_11_04_07::Przy B równym 8 i D równym 2 udział D wynosi {
+=25 procent#Dwa podzielone przez osiem.
+~50 procent#Nie jest to połowa.
+~2 procent#Licznik nie jest odsetkiem.
+}
+
+::PULM_11_04_08::Cykle z B równym 4 i 12 mają oba D równe 2. Proporcja sum wynosi {
+=25 procent#Cztery z szesnastu.
+~33,33 procent#To średnia indywidualnych proporcji.
+~50 procent#To udział pierwszego cyklu.
+}
+
+::PULM_11_04_09::B jest równe 7, D równe 9. Jak odczytać kartę? {
+=Niespójna według reguły gry#D przekracza B.
+~Uznać D za 7 bez wyjaśnienia#Nie poprawiamy arbitralnie.
+~Przyjąć prawidłowe ujemne A#To narusza regułę.
+}
+
+::PULM_11_04_10::B i D są równe zero. Udział D {
+=Jest nieokreślony#Nie dzielimy przez zero.
+~Wynosi 100 procent#Brak dodatniego mianownika.
+~Zawsze wynosi 0 procent#Zero ilości nie jest określonym ilorazem.
+}
+
+::PULM_11_04_11::Co potwierdza uzupełnienie brakującej liczby tego samego cyklu? {
+=Większą kompletność dokumentacji#Nie jest to nowe zdarzenie.
+~Poprawę zdrowia#Brak danych klinicznych.
+~Dodatkowy cykl#Okres nie uległ zmianie.
+}
+
+::PULM_11_04_12::W fikcyjnej karcie występuje ciężka nagła duszność i trudność świadomości. Co ma pierwszeństwo? {
+=Natychmiastowa właściwa pomoc#Nie czekamy na kolejne dane.
+~Próba wstrzymywania oddechu#Niebezpieczne i niedopuszczalne.
+~Samodzielna regulacja ustawień PAP#Poza zakresem i nieuzasadnione.
+}
