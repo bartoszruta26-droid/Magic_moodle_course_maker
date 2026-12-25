@@ -1420,4 +1420,189 @@ Przed zakończeniem nauki uczestnik powinien umieć:
 
 ---
 
+---
+
+## 31. Warsztat uzupełniający — kogo sprawdzono metodą odniesienia? Wynik niejednoznaczny a ocena trafności obrazowania 🔍
+
+**Czas:** 100 minut. Praktyczne czytanie publikacji i tabel trafności testu obrazowego. Uzupełnia teorię z rozdziałów 3, 5, 6, 14 i 24 o problem częściowej weryfikacji wyników oraz jawnego raportowania obserwacji niejednoznacznych.
+
+> ⚠️ Wszystkie liczby w poniższej symulacji są wymyślone. Karty dotyczą abstrakcyjnej cechy Q, nie rzeczywistej choroby ani rozpoznania. Nie korzystamy z obrazów, dokumentacji pacjentów lub sprzętu; nie wykonujemy USG, TK, MRI, badań radioizotopowych, biopsji ani innych procedur. Nie ustalamy progów diagnostycznych, nie kwalifikujemy badań lub leczenia i nie przeliczamy wyników na indywidualne ryzyko.
+
+### 31.1. Cele i potrzebne materiały 📚
+
+Uczestnik potrafi:
+
+- Wskazać różnicę między testem ocenianym a metodą odniesienia.
+- Odtworzyć przepływ kart od badania ocenianego do dostępności wyniku odniesienia.
+- Odróżnić wynik niejednoznaczny od wyniku ujemnego i braku informacji.
+- Obliczyć podstawowe miary w zamkniętym modelu binarnym, podając licznik, mianownik i zasady wyłączeń.
+- Pokazać na fikcyjnej tabeli, że selektywna weryfikacja może zniekształcić podsumowanie nawet przy niezmienionych ocenach testu.
+- Wykazać, że różne zasady traktowania wyników niejednoznacznych odpowiadają na inne pytania.
+- Wskazać informacje, których brakuje do uzasadnionego wniosku o przydatności badania, oraz przedstawić to specjaliście w neutralnym języku.
+
+Potrzebujemy kalkulatora, papieru, wydrukowanych tabel i kart tekstowych. Materiały mogą być czytane przez lektora lub czytnik ekranu. Nie wymagamy rozpoznawania kolorów. Osoba prowadząca może podzielić warsztat na wprowadzenie (20 minut), obliczenia (35 minut), pracę z publikacją (15 minut), ćwiczenia (20 minut) i omówienie (10 minut).
+
+### 31.2. Teoria: trafność testu zależy od sposobu badania, nie tylko od jego wyniku
+
+Badania trafności oceniają, jak wynik określonego testu odpowiada wcześniej zdefiniowanemu stanowi docelowemu, ustalonemu właściwą metodą odniesienia. Test oceniany bywa nazywany testem indeksowym, a metoda odniesienia — standardem referencyjnym. Nie oznacza to, że każda metoda uznana za odniesienie jest bezbłędna. Trzeba wiedzieć, dlaczego ją wybrano, jak definiuje stan docelowy i czy została zastosowana w sposób umożliwiający rzetelne porównanie. Sam fakt, że dwa opisy obrazowe są zgodne, nie wystarcza do ustalenia ich trafności wobec rzeczywistego stanu.
+
+W endokrynologii pytania obrazowe dotyczą m.in. anatomii, lokalizacji, wymiaru, charakterystyki tkanki i niekiedy funkcji ocenianej w metodach radioizotopowych. Wynik jednej metody nie stanowi uniwersalnego sprawdzianu innej metody. Zawsze należy ustalić, czy porównywane badania odpowiadają na to samo pytanie. Przykładowo opis ogniska na obrazie i odrębna miara czynności hormonalnej nie są zamiennymi zmiennymi. Nie wolno samodzielnie wybierać wyniku najbardziej pasującego do oczekiwanej tezy.
+
+**Częściowa weryfikacja** oznacza, że wynik metody odniesienia dostępny jest tylko dla podzbioru uczestników. Przykładowo więcej kart z etykietą dodatnią może mieć udokumentowany wynik porównawczy niż kart z etykietą ujemną. Jeżeli szansa na uzyskanie wyniku odniesienia wiąże się z wynikiem ocenianego testu, prosta tabela ograniczona do zweryfikowanego podzbioru może dawać mylące oszacowania. Kierunek i rozmiar błędu nie muszą być jednakowe w każdym badaniu. Nie naprawimy tego przez dopisanie brakujących wyników jako ujemnych. Nie wynika z tego również, że dla uzyskania pełnych danych wolno w realnej opiece wykonywać dodatkowe badania bez uzasadnienia lub narażać osoby na procedury.
+
+STARD 2015 jest standardem raportowania badań trafności. Wyjaśnienia do standardu [14] obejmują m.in. postępowanie z wynikami nierozstrzygającymi oraz brakami danych. Lista STARD [15] ułatwia sprawdzenie, czy te elementy opisano. Jest pomocą w ocenie przejrzystości, nie certyfikatem jakości ani gwarancją bezbłędności badania. Wytyczne statystyczne FDA dla badań testów diagnostycznych [16] opisują ograniczenia m.in. częściowej weryfikacji, niedoskonałego standardu odniesienia i ignorowania wyników niejednoznacznych. To materiał metodologiczny, nie zalecenie do stosowania konkretnych procedur obrazowych. Podstawowe pojęcia tabeli trafności znajdziemy w szkoleniu Cochrane [17].
+
+### 31.3. Rozwiązany przykład — trzy pola znaczeniowe
+
+W modelu papierowym mamy 20 kopert. Cecha Q może być obecna lub nieobecna zgodnie z wykonaną wcześniej, umowną oceną autora. Oceniany test ma wskazać etykietę „+”, „−” albo „?”; znak zapytania jest tutaj świadomie dopuszczonym wynikiem niejednoznacznym. Wynik odniesienia „brak danych” to odrębna sytuacja: nie znamy stanu Q. Nie wprowadzamy prawdziwych danych medycznych.
+
+| Wynik oceniany | Q obecna w modelu | Q nieobecna w modelu | Suma |
+|---|---:|---:|---:|
+| + | 6 | 2 | 8 |
+| − | 1 | 7 | 8 |
+| ? | 2 | 2 | 4 |
+| Razem | 9 | 11 | 20 |
+
+Jeśli analizujemy tylko **rozstrzygające** wyniki +/−, czułość warunkowa w modelu to 6/(6+1) = 6/7 ≈ 85,7%, a swoistość warunkowa to 7/(7+2) = 7/9 ≈ 77,8%. Jednocześnie rozstrzygnięcie ma 16/20 kart = 80%. To ważny wynik opisowy. W raporcie należy zachować 4/20 wyników niejednoznacznych, mimo że nie weszły do binarnego obliczenia.
+
+Nie mówimy, że 85,7% wszystkich kopert z Q uzyskało plus. W rzeczywistości plus otrzymało 6/9 wszystkich kopert z Q, czyli 66,7%; jednocześnie 2/9 z Q miało znak zapytania, a 1/9 minus. Wypowiedź o czułości warunkowej i wypowiedź o rozkładzie wszystkich wyników mierzą co innego. Nie wybieramy bez ostrzeżenia większej liczby do streszczenia.
+
+Gdyby inna tabela zestawiała test z kolejną metodą, której nie przyjęto jako wiarygodnego standardu odniesienia, nie nazywalibyśmy proporcji zgodności czułością/swoistością. Można scharakteryzować zgodność wyników obu metod, ale bez udokumentowanej informacji o stanie docelowym nie znamy ich błędów wobec tego stanu. Zgodność nie jest tym samym co trafność.
+
+### 31.4. Pracownia A — wykryj utratę informacji w 100 kartach 🧮
+
+Poniższy zestaw to model dydaktyczny wymyślony przez autora. Zmierzona cecha Q jest z góry znana prowadzącemu ćwiczenie. Najpierw przedstawimy pełny zbiór, a potem zaprezentujemy jego niekompletny raport, żeby zobaczyć konsekwencje ukrycia informacji.
+
+#### Zbiór A: wszystkie wyniki odniesienia dostępne
+
+| Wynik testu | Q obecna | Q nieobecna | Suma |
+|---|---:|---:|---:|
+| + | 30 | 10 | 40 |
+| − | 5 | 40 | 45 |
+| ? | 5 | 10 | 15 |
+| Razem | 40 | 60 | 100 |
+
+**Krok 1:** podaj frakcje wszystkich wyników dodatnich, ujemnych i nierozstrzygających. Następnie dla podzbioru rozstrzygającego zaznacz cztery komórki odpowiadające wynikom poprawnie dodatnim (TP), fałszywie dodatnim (FP), fałszywie ujemnym (FN) i poprawnie ujemnym (TN). Są to wyłącznie określenia klasyfikacji kart Q.
+
+**Krok 2:** oblicz czułość i swoistość wśród rozstrzygających kart, a także udział rozstrzygających w pełnym zbiorze. Uzasadnij mianownik każdej wartości.
+
+**Klucz A:** 40/100 wyników +, 45/100 wyników −, 15/100 symboli ?. TP=30; FP=10; FN=5; TN=40. Czułość warunkowa = 30/(30+5) = 85,7%; swoistość warunkowa = 40/(40+10) = 80%; udział rozstrzygających wyników = 85/100 = 85%. Są to opisowe wyniki modelowe. Nie ma przedziałów ufności ani dowodu odnoszącego się do rzeczywistej populacji.
+
+#### Zbiór B: te same 100 kart, lecz selektywnie pokazano wyniki odniesienia
+
+Autor ćwiczenia nie zmienił ani jednej etykiety testowej. W raporcie B odsłonił wszystkie stany Q kart dodatnich, tylko 10 spośród 45 kart ujemnych i tylko cztery spośród 15 kart niejednoznacznych. Pozostałe wartości odniesienia ukryto.
+
+| Wynik testu | Q obecna potwierdzona | Q nieobecna potwierdzona | Q nieustalona w raporcie B | Suma |
+|---|---:|---:|---:|---:|
+| + | 30 | 10 | 0 | 40 |
+| − | 1 | 9 | 35 | 45 |
+| ? | 2 | 2 | 11 | 15 |
+| Razem | 33 | 21 | 46 | 100 |
+
+**Krok 3:** oblicz kompletność wyników odniesienia dla każdej etykiety testowej oraz dla wszystkich kart. Porównaj liczbę kart, dla których znany jest wynik odniesienia, z udziałem dostępnych rozstrzygających wyników testu. To dwa różne pojęcia kompletności.
+
+**Krok 4:** pokaż, co otrzymałby autor, gdyby bez zastrzeżenia użył wzorów binarnych tylko dla 50 kart z wynikiem + albo − i znanym stanem Q w raporcie B. Porównaj liczby z kluczem A. Nie nazywaj ich skorygowanymi miarami pełnej populacji.
+
+**Klucz B:** kompletność odniesienia dla + wynosi 40/40 = 100%, dla − 10/45 ≈ 22,2%, dla ? 4/15 ≈ 26,7%; razem 54/100 = 54%. Rozstrzygających wyników testu wciąż jest 85/100; 50 z tych 85 ma znany stan Q. Czułość warunkowa w wyselekcjonowanym podzbiorze B = 30/(30+1) = 96,8%. Swoistość warunkowa B = 9/(9+10) = 47,4%. Żadna karta nie zmieniła etykiety, lecz podsumowania są inne. Różnice względem A to około +11,1 punktu procentowego dla pierwszej miary i −32,6 punktu procentowego dla drugiej. Nie musi to występować w takim samym kierunku w innym badaniu. W rzeczywistym raporcie, gdy pełnego stanu Q nie znamy, nie można go odzyskać wyłącznie z takiej tabeli bez dodatkowych założeń i danych.
+
+```mermaid
+flowchart TD
+    A["100 kart z wynikiem testu"] --> P["40 kart dodatnich"]
+    A --> N["45 kart ujemnych"]
+    A --> U["15 kart niejednoznacznych"]
+    P --> P1["40 z wynikiem odniesienia"]
+    N --> N1["10 z wynikiem odniesienia"]
+    N --> N2["35 bez wyniku odniesienia"]
+    U --> U1["4 z wynikiem odniesienia"]
+    U --> U2["11 bez wyniku odniesienia"]
+    P1 --> B["50 kart rozstrzygających z odniesieniem"]
+    N1 --> B
+    U1 --> C["4 karty nierozstrzygające z odniesieniem"]
+    N2 --> D["46 niezweryfikowanych"]
+    U2 --> D
+```
+
+Alternatywa tekstowa: z 100 kart 40 dodatnich ma wynik odniesienia w całości. Spośród 45 ujemnych tylko 10 ma wynik, a 35 go nie ma. Spośród 15 nierozstrzygających 4 mają wynik odniesienia, a 11 go nie ma. Do wyselekcjonowanego rozstrzygającego podzbioru trafia 50 kart; osobno są cztery nierozstrzygające z odniesieniem oraz 46 kart bez odniesienia.
+
+### 31.5. Pracownia B — różne reguły dla wyników niejednoznacznych
+
+Wykorzystaj ponownie pełną tabelę A. Tylko w celach edukacyjnych rozważ trzy odmienne opisy wyników. Nie są to reguły interpretacji obrazu klinicznego i nie należy ich stosować do decyzji o pacjencie.
+
+| Reguła hipotetyczna | Czułość według tej reguły | Swoistość według tej reguły |
+|---|---|---|
+| Tylko rozstrzygające +/− | 30/35 = 85,7% | 40/50 = 80% |
+| Wszystkie ? jako + | (30+5)/40 = 87,5% | 40/60 = 66,7% |
+| Wszystkie ? jako − | 30/40 = 75% | (40+10)/60 = 83,3% |
+
+W drugim i trzecim wierszu zmieniona została definicja binarnej klasyfikacji, a nie rzeczywisty wynik zapisany pierwotnie na kartach. Każda reguła odpowiada innemu pytaniu, więc nie należy publikować np. najwyższej czułości z drugiego wiersza oraz najwyższej swoistości z trzeciego wiersza jako jednej pary wyników testu. Taka para nie pochodziłaby z żadnej analizowanej reguły. Oddzielna kategoria „?” pozwala dostrzec 15% nierozstrzygających zapisów. Zasady analizy rzeczywistych badań powinny być uzasadnione, jawne i odpowiednio ustalone w protokole; ich dobór wymaga kwalifikowanego wsparcia metodologicznego.
+
+### 31.6. Pracownia C — notatka krytyczna do abstraktu
+
+Fikcyjny abstrakt reklamowy: „Nasza metoda obrazowa uzyskała 96,8% czułości. Wyniki wątpliwe nie były uwzględniane. Można jej ufać w każdym przypadku”.
+
+Uczestnik ma przygotować trzyczęściową notatkę:
+
+1. **Fakt:** wartość 96,8% pochodzi z 30/31 kart ze znanym stanem Q, uznanych za rozstrzygające i z Q obecną. Sprawdza się tylko dla tego podzbioru.
+2. **Ograniczenie:** weryfikacja różniła się między grupami wyników; odrzucono 15 symboli „?” i nie uwzględniono 35 nieustalonych stanów Q w kartach ujemnych. Nie można z dostępnego podzbioru wyprowadzać trafności dla wszystkich kart.
+3. **Pytanie:** „Jak autorzy definiowali metodę odniesienia, jak często była dostępna w grupach wyników i jak analizowali wyniki niejednoznaczne? Czy przewidzieli sposób oceny ryzyka błędu częściowej weryfikacji?”.
+
+Nie nazywaj tego automatycznie świadomą manipulacją; nie znamy intencji autora. Udokumentowane braki uzasadniają krytyczną ocenę i pytania metodologiczne, nie przypisywanie złych zamiarów. Dla realnej osoby zamiast samodzielnie interpretować procenty wskazujemy konieczność omówienia kompletnego wyniku we właściwym kontekście klinicznym.
+
+### 31.7. Pięć niezależnych ćwiczeń z kluczem
+
+1. **Weryfikacja ujemnych:** spośród 60 kart z etykietą ujemną wynik odniesienia pozyskano dla 12. Ile wynosi kompletność, a ile kart ma nieznany stan?  
+   **Odpowiedź:** 12/60 = 20%; 48 kart ma stan nieustalony. Nie wolno utożsamiać stanu nieznanego z Q nieobecną.
+2. **Warunkowa czułość:** wśród 25 kart z Q jedenaście ma plus, cztery minus, dziesięć „?”. Oblicz udział plusów wśród rozstrzygających i we wszystkich.  
+   **Odpowiedź:** 11/15 ≈ 73,3%; 11/25 = 44%. Pierwsza miara jest warunkowa.
+3. **Zgodność nie trafność:** dwie metody wskazują plus w tych samych dziewięciu kartach spośród dziesięciu plusów drugiej metody. Nie ma stanu odniesienia Q. Czy pierwsza metoda ma czułość 90%?  
+   **Odpowiedź:** nie. To 90% zgodności dodatniej wobec drugiej metody, mówiące tylko o tych etykietach, nie o rzeczywistym stanie Q.
+4. **Niekompletne streszczenie:** z 80 kart 20 ma nieznany stan odniesienia i 12 ma etykietę „?”. Nie wiadomo, czy grupy się pokrywają. Czy 32 różne karty muszą mieć co najmniej jeden z tych braków?  
+   **Odpowiedź:** nie. Liczba należy do przedziału 20–32 (suma grup minus ich część wspólna). Nie można doliczyć dwa razy tej samej karty.
+5. **Cel kliniczny:** ktoś cytuje wysoki procent trafności badania obrazowego dotyczącego innej populacji i innego stanu docelowego, aby zalecić własne leczenie hormonalne.  
+   **Odpowiedź:** wyjaśnij różnicę zastosowania i ograniczenie źródła. Nie zalecaj terapii, nie interpretuj jego danych. Przekaż pytanie właściwemu lekarzowi.
+
+### 31.8. Rubryka rozszerzająca (12 pkt)
+
+Sześć kryteriów, każde po 0–2 pkt. 2 pkt za pełne spełnienie, 1 pkt za częściowe, 0 pkt za brak lub sprzeczność z kryterium:
+
+1. Poprawne rozróżnienie testu ocenianego, metody odniesienia i stanu Q.
+2. Obliczenia A wraz z podaniem 85/100 wyników rozstrzygających.
+3. Obliczenia B, odsetki weryfikacji i zachowanie wszystkich 46 braków.
+4. Trzy reguły analizy niejednoznacznych wyników i zakaz tworzenia sztucznej pary miar.
+5. Rzetelna notatka: fakt, ograniczenie, pytanie do odpowiedniej osoby.
+6. Zasady bezpieczeństwa, brak diagnoz, nieuogólnianie na innych ludzi i krytyczna ocena źródeł.
+
+Krytyczny błąd (zalecenie procedury lub zmiany leczenia w modelu, przenoszenie danych na prawdziwego pacjenta) wymaga powtórzenia tej części. Ocena warsztatu nie stanowi kompetencji do realizacji badania.
+
+### 31.9. Słownik
+
+**Stan docelowy:** właściwość będąca przedmiotem ocenianego pytania; **standard odniesienia:** określona metoda ustalenia stanu docelowego; **częściowa weryfikacja:** wynik odniesienia dostępny tylko dla podzbioru; **wynik niejednoznaczny:** wynik ocenianego testu inny niż plus/minus; **czułość i swoistość warunkowa:** tutaj miary dla jawnie ograniczonego podzbioru; **punkt procentowy:** różnica dwóch wartości procentowych; **błąd systematyczny:** zniekształcenie estymacji wynikające np. z konstrukcji lub przebiegu badania; **przedział ufności:** miara niepewności oszacowania wyznaczana przy określonym modelu statystycznym, nie gwarancja prawdziwości czy zastosowania klinicznego.
+
+### 31.10. Bibliografia i media międzynarodowe 🌐
+
+Stan sprawdzenia stron i opisów wyszukiwania: 25.12.2026. Numery [1–13] oznaczają wcześniejsze źródła rozdziału.
+
+14. Cohen JF i wsp., 2016, [STARD 2015: explanation and elaboration](https://bmjopen.bmj.com/content/6/11/e012799), EN.
+15. EQUATOR, [STARD 2015 checklist](https://www.equator-network.org/wp-content/uploads/2015/03/STARD-2015-checklist.pdf), EN.
+16. FDA, [Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda), 2007, EN.
+17. Cochrane, [Introduction to test accuracy](https://www.cochrane.org/sites/default/files/learning_modules/DTA_modules/1.3_Introduction_to_test_accuracy/story.html), EN, moduł edukacyjny.
+
+| Region i język | Materiał i data | Ćwiczenie czytelnicze |
+|---|---|---|
+| Polska, PL | [AOTMiT: Wytyczne HTA 4.0](https://www.aotm.gov.pl/wp-content/uploads/2026/11/Wytyczne_HTA_2026.v.4.0.pdf), 2026 | Poszukaj znaczenia transparentnej analizy i niepewności, nie przenoś wytycznych HTA na indywidualną opiekę. |
+| Czechy, CZ | [NZIP: senzitivita](https://www.nzip.cz/rejstrikovy-pojem/3276), słownik, data nieustalona | Porównaj mianownik definicji z tabelą A. |
+| Słowacja, SK | [Interpretácia a význam diagnostických metód a ich porovnávanie, UPJŠ/INMM](https://www.inmm.sk/web_object/UPJS/2023/5p_ebm_v_zobrazovani.pdf#page=25), materiał dydaktyczny, data wersji nieustalona | Odróżnij udział poprawnych klasyfikacji od osobnych wskaźników dla stanów Q. |
+| Rosyjskojęzyczny, RU | [Cochrane: MRI w diagnostyce ostrego zapalenia wyrostka](https://www.cochrane.org/ru/evidence/CD012028_magnetic-resonance-imaging-mri-diagnosis-acute-appendicitis), 14.12.2021 | Zidentyfikuj zastrzeżenia do jakości badań; stan docelowy nie dotyczy endokrynologii. |
+| Chiny, ZH | [Cochrane: MRI w diagnostyce ostrego zapalenia wyrostka, tłumaczenie chińskie](https://www.cochrane.org/zh-hans/evidence/CD012028_magnetic-resonance-imaging-mri-diagnosis-acute-appendicitis), publikacja źródłowa 2021 | Rozpoznaj ten sam numer przeglądu CD012028; tłumaczenia nie są niezależnymi dowodami. |
+| Europa, DE/EN | [Cochrane Lunch & Learn: Systematic Reviews of Diagnostic Test Accuracy](https://www.youtube.com/watch?v=9qVdAVRDkNg), 2024 według opisu wyszukiwania | W opisie odszukaj temat metodologiczny; tekstową alternatywą jest pozycja 17. |
+| RPA/Kenia, EN | [Cochrane South Africa: Assessing risk of bias in Diagnostic Test Accuracy reviews](https://southafrica.cochrane.org/news/webinar-assessing-risk-bias-diagnostic-test-accuracy-reviews), 21.07.2020 (zapowiedź) | Wyodrębnij różnicę pomiędzy wynikiem liczbowym a oceną ryzyka błędu. |
+| Kanada, EN | [Cochrane: Introduction to diagnostic test accuracy network meta-analysis](https://www.cochrane.org/ms/events/introduction-diagnostic-test-accuracy-network-meta-analysis), 20.11.2024, webinar międzynarodowy | Dlaczego porównania różnych testów i badań mogą wymagać specjalistycznej metodologii? |
+
+Nie deklarujemy odtworzenia nagrań. Wideo jest wyłącznie materiałem do krytycznego czytania publicznego opisu; źródła tekstowe zapewniają alternatywę. Nie kopiujemy materiałów chronionych i nie zachęcamy do przesyłania prywatnej dokumentacji. Międzynarodowe przykłady służą porównaniu metodologii, nie wyborowi badania lub indywidualnej terapii.
+
+Warsztat wymaga niezależnej recenzji radiologa, endokrynologa i statystyka medycznego oraz próbnego importu do Moodle.
+
+
+---
+
 *Koniec rozdziału 5.11. Zasady interpretacji wyników badań obrazowych.*
