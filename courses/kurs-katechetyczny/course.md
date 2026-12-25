@@ -3957,7 +3957,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 69.8. Księgi V, XII i XIII
 - Plik: `69_08_ksiegi_v_xii_i_xiii.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (646 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](69_08_ksiegi_v_xii_i_xiii.md)
 
 ### Rozdział 70. Natchnienie i uświęcenie Duchem Świętym
 - Plik: `70_00_natchnienie_i_uswiecenie_duchem_swietym.md`
