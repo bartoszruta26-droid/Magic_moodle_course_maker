@@ -1108,7 +1108,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.6. Świeca i ogień — światło, prawda i powołanie
 - Plik: `18_06_swieca_i_ogien_swiatlo_prawda_i_powolanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](18_06_swieca_i_ogien_swiatlo_prawda_i_powolanie.md)
 
 #### 18.7. Ziemia — stworzenie, zakorzenienie i odpowiedzialność
 - Plik: `18_07_ziemia_stworzenie_zakorzenienie_i_odpowiedzialnosc.md`
