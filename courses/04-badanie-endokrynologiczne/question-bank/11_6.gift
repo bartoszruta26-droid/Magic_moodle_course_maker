@@ -1,0 +1,71 @@
+::ENDO_11_6_01_pokrycie::Model rozstrzyga 80 ze 100 kart. Jakie pokrycie? {
+=80 procent#Dzielimy liczbę rozstrzygniętych przez wszystkie
+~20 procent#To udział nierozstrzygniętych
+~100 procent#Nie wszystkie karty rozstrzygnięto
+}
+
+::ENDO_11_6_02_warunkowa::72 poprawne z 80 rozstrzygniętych. Jaka poprawność warunkowa? {
+=90 procent#Mianownikiem są rozstrzygnięte
+~72 procent#To udział wszystkich przy stu kartach
+~80 procent#To pokrycie przy stu kartach
+}
+
+::ENDO_11_6_03_calosc::72 poprawne ze stu wszystkich kart. Jaki udział całkowity? {
+=72 procent#Mianownikiem są wszystkie karty
+~90 procent#To poprawność warunkowa przy 80 rozstrzygniętych
+~80 procent#To liczba rozstrzygniętych w przykładzie
+}
+
+::ENDO_11_6_04_nierozstrzygniecie::Czy brak rozstrzygnięcia oznacza wynik ujemny? {
+=Nie, to odrębna kategoria#Nie znamy klasyfikacji
+~Tak, zawsze#Nieuzasadnione przypisanie wartości
+~Tak, jeżeli brakuje danych#Brak danych nie jest wynikiem ujemnym
+}
+
+::ENDO_11_6_05_zero::Nie rozstrzygnięto żadnego rekordu. Jaka poprawność warunkowa? {
+=Niezdefiniowana#Mianownik wynosi zero
+~Zero procent#Nie było ocenianych rozstrzygnięć
+~Sto procent#Nie ma danych do obliczenia
+}
+
+::ENDO_11_6_06_bledy::108 poprawnych ze 120 rozstrzygniętych. Ile błędnych? {
+=12#Odejmujemy 108 od 120
+~42#To różnica między całym zbiorem 150 i poprawnymi
+~30#To nierozstrzygnięte przy 150 kartach
+}
+
+::ENDO_11_6_07_pary::Oba modele poprawne w 6 kartach, tylko A w 3, tylko B w 1. Ile poprawnych ma A? {
+=9#Dodaj sześć i trzy
+~7#To poprawne B
+~10#To liczba kart z co najmniej jednym poprawnym modelem
+}
+
+::ENDO_11_6_08_rozne::Tylko A poprawny w 3 kartach, tylko B w 1. Ile różniących się pod względem poprawności kart? {
+=4#Dodaj obie rozłączne kategorie
+~2#To różnica liczby poprawnych rozstrzygnięć
+~3#Pominięto karty poprawne tylko dla B
+}
+
+::ENDO_11_6_09_laczne::U ma 80 rozstrzygniętych ze 100, V 10 z 20. Jakie łączne pokrycie? {
+=75 procent#Dziewięćdziesiąt ze stu dwudziestu
+~65 procent#To średnia dwóch odsetków bez ważenia
+~90 procent#To liczba rozstrzygniętych, nie udział
+}
+
+::ENDO_11_6_10_zbiory::Dwa zestawy mają po 90 procent poprawności warunkowej, lecz inne pokrycie. Co wynika? {
+=Jedna miara nie przesądza o drugiej#Obie mają inne mianowniki
+~Pokrycie musi być równe#Nie wynika z poprawności warunkowej
+~Modele są klinicznie równoważne#Brak podstaw do takiego wniosku
+}
+
+::ENDO_11_6_11_prywatnosc::Czy wolno przesłać prawdziwą kartę pacjenta do niezatwierdzonego systemu na potrzeby zadania? {
+=Nie, używamy wyłącznie fikcyjnych danych#Zadanie nie uzasadnia ujawniania dokumentacji
+~Tak, jeśli model ma wysoki wynik#Wynik nie upoważnia do ujawnienia danych
+~Tak, jeśli brakuje odpowiedzi#Brak rozstrzygnięcia nie daje zgody
+}
+
+::ENDO_11_6_12_pilnosc::Nagłe ciężkie objawy i zaburzenia świadomości. Co ma pierwszeństwo? {
+=Właściwa pomoc ratunkowa#Nie czekamy na system AI
+~Wynik modelu#Nie opóźnia się pilnej pomocy
+~Uzupełnienie karty#Dokumentacja nie ma pierwszeństwa w zagrożeniu
+}
