@@ -393,6 +393,99 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 **Ćwiczenie:** uzupełnij [kartę wersji odniesienia GLI (CSV)](materialy/4_6_karta_wersji_odniesienia_gli.csv). Oddziel nazwę pomiaru, wersję równania, jego udokumentowany zakres oraz wartość zmierzoną. Nie przeliczaj wyniku, nie interpoluj poza zakresem i nie rozpoznawaj choroby na podstawie samych przykładów.
 
 
+
+#### 4.6.3.9.1. Warsztat: procent wartości należnej nie określa samodzielnie położenia w rozkładzie
+
+**Czas pracy: 45–60 minut.** Materiały: papier, długopis i wydruk tabel. Uczestnik odróżnia pomiar od punktu odniesienia, odległość od tego punktu od zmienności populacyjnej oraz przedstawione w raporcie położenie w rozkładzie od rozpoznania klinicznego. Wszystkie liczby w zadaniach są wynikiem wymyślonego modelu statystycznego bez jednostki klinicznej, struktury wieku, płci, wzrostu czy współczynników GLI. Nie stosujemy ich do wyników DLCO pacjentów, nie przeliczamy wartości należnych dla osób i nie wykonujemy żadnych badań czynnościowych. To ćwiczenie z lektury już przygotowanych raportów i rozumienia informacji statystycznej.
+
+##### 1. Trzy różne pytania o tę samą liczbę
+
+Raport zdolności dyfuzyjnej może zawierać wiele wielkości opisujących ten sam test. Jedna liczba przedstawia wartość uzyskaną w badaniu w odpowiedniej jednostce; druga opisuje wartość odniesienia wyliczoną na podstawie właściwego modelu; kolejne mogą określać relację wyniku do wartości odniesienia lub jego położenie w rozkładzie referencyjnym. Powtarzanie wartości w kilku kolumnach nie oznacza, że wszystkie te liczby opisują to samo. Każda odpowiada na odrębne pytanie.
+
+Procent wartości należnej przedstawia iloraz wartości zmierzonej i odpowiedniej wartości należnej, pomnożony przez sto. Jest czytelny arytmetycznie, lecz sam nie mówi, jak szeroki jest rozkład wartości obserwowanych w populacji odniesienia. Dwie wartości równe 80% mogą mieć odmienne położenie względem rozkładu, jeśli zmienność referencyjna jest inna. Nie wynika z tego, że 80% jest progiem klinicznym. Standard interpretacyjny ERS/ATS z 2022 r. nie zaleca stosowania stałego progu 80% wartości należnej jako uniwersalnej definicji granicy zakresu odniesienia. Zwraca uwagę na położenie w rozkładzie oraz na potrzebę właściwego kontekstu klinicznego.
+
+Współczynnik z, czyli z-score, ma w tym kontekście wyrażać położenie wyniku względem odpowiedniego rozkładu odniesienia. W uproszczonym symetrycznym modelu o znanej średniej i odchyleniu standardowym można rozumieć go jako odległość od środka rozkładu wyrażoną w odchyleniach standardowych. W rzeczywistych modelach statystycznych sposób jego wyznaczenia może jednak uwzględniać zmienność zależną od parametrów populacyjnych oraz asymetrię. Skorygowane równania odniesienia GLI dla transferu CO (2020) mają elementy opisujące medianę M, zmienność wokół mediany S oraz skośność L. Nie wolno więc zastępować ich prostym obliczeniem z fikcyjnego rozkładu normalnego.
+
+Granica zakresu odniesienia oznacza pozycję statystyczną, nie bezwzględną granicę między zdrowiem a chorobą. Percentyl wskazuje pozycję w rozkładzie odniesienia. Wartość na piątym percentylu ma inne znaczenie niż pięć procent wartości należnej. To szczególnie ważna różnica: pierwsze pojęcie odnosi się do uporządkowania wartości w rozkładzie, a drugie do ilorazu względem punktu odniesienia. Nie wolno interpretować żadnego z tych wskaźników jako prawdopodobieństwa konkretnej choroby. Standard ERS/ATS, w części dotyczącej dolnego i górnego limitu wartości prawidłowych, wyraźnie wskazuje, że nawet wyniki w zakresie obserwowanym u zdrowej populacji nie wykluczają wystąpienia zaburzeń w każdym przypadku, a wyniki poza nim nie stanowią samodzielnego rozpoznania.
+
+| Pole | Co opisuje | Typowa pomyłka |
+|---|---|---|
+| Wynik zmierzony | wielkość podaną w określonej jednostce | pomylenie z wartością należną |
+| Wartość należna | modelowy punkt odniesienia | uznanie jej za cel terapii dla każdej osoby |
+| Procent należnej | iloraz względem modelowego odniesienia | utożsamienie z percentylem |
+| z-score | położenie w rozkładzie odniesienia | użycie prostego wzoru w niewłaściwym modelu |
+| Percentyl | pozycję względem rozkładu | traktowanie jako prawdopodobieństwo zdrowia |
+| Jakość pomiaru | ograniczenia i warunki uzyskania wyniku | uznanie dobrego z-score za potwierdzenie jakości |
+
+##### 2. Przykład rozwiązany: ten sam procent, odmienne rozkłady 📊
+
+Wymyślmy dwa rodzaje abstrakcyjnych znaczników wielkości X, opisanych na kartach A i B. Nie są to parametry płuc ani wartości kliniczne. Dla obu kart przyjęto w symetrycznym modelu średnią 100 jednostek umownych. Rozkład A jest węższy, a B szerszy. Przyjmujemy, że oba są normalne i mają dodatnie, znane odchylenia standardowe. W tym modelu średnia jest równa medianie, co nie musi zachodzić w modelach rzeczywistych.
+
+| Karta | Pojedynczy zapis X | Środek modelu | Odchylenie standardowe |
+|---|---:|---:|---:|
+| A | 80 | 100 | 10 |
+| B | 80 | 100 | 20 |
+
+Pierwsze obliczenie dotyczy procentowej relacji do środka. Dla obu kart 80/100 × 100% = 80%. Odległość bezwzględna wynosi −20 jednostek umownych względem środka rozkładu. Jednak po przeliczeniu tej odległości na jednostki odchylenia standardowego otrzymujemy dla A: (80 − 100)/10 = −2, a dla B: (80 − 100)/20 = −1. W modelu A zapis jest oddalony od środka o dwa odchylenia standardowe, w B o jedno. Procent względem środka był identyczny. Jest to wystarczający matematyczny kontrprzykład dla twierdzenia, że sam procent należnej wystarcza do ustalenia położenia w dowolnym rozkładzie.
+
+Równie dobrze możemy odwrócić przykład. Ustalmy, że obie karty mają z = −1. W modelu A odpowiada to umownej wartości 90, czyli 90% środka. W modelu B odpowiada to umownej wartości 80, czyli 80% środka. Identycznemu położeniu wyrażonemu jako odchylenie standardowe odpowiadają różne wartości i różne procenty. Nie są to dwa pomiary jednej osoby i nie należy doszukiwać się w tej różnicy działania choroby. W modelu pokazano jedynie, że równoważne położenia statystyczne nie muszą odpowiadać tym samym liczbom.
+
+Jeżeli znamy tylko informację „80%” i nie znamy pełnej charakterystyki modelu, nie możemy wiarygodnie podać z-score. Podobnie jeżeli znamy wyłącznie z-score, ale nie znamy modelu odniesienia, nie możemy odtworzyć wartości zmierzonej w jednostkach klinicznych. Brak danych nie upoważnia do wybierania domyślnego odchylenia standardowego, do stosowania równań z innej dziedziny ani do ponownego korygowania pomiaru.
+
+##### 3. Wersja modelu a rzeczywista zmiana wielkości
+
+To rozróżnienie jest przydatne także w sytuacji, kiedy dwie wersje raportu prezentują tę samą obserwację przy użyciu różnych modeli odniesienia. W publicznej korekcie GLI 2020 dotyczącej równań transferu CO autorzy opisali wykrycie nieprawidłowości w danych jednego ośrodka i ponowną analizę oraz zaktualizowane równania. Z człowieka czytającego wynik nie czyni to administratora tych równań. Należy natomiast zachować informację, którą wersję zastosowano, i nie traktować dwóch podsumowań odnoszących się do tego samego pomiaru jako dwóch niezależnych zdarzeń.
+
+W czysto algebraicznej karcie P podano umowną wartość X = 72. W wersji R1 środkiem odniesienia jest 90, zatem 72/90 = 80%. W wersji R2 środkiem odniesienia jest 80, zatem 72/80 = 90%. W obu wersjach ta sama obserwacja ma tę samą wartość bezwzględną 72. Wskaźnik względem środka wzrósł o 10 punktów procentowych, ponieważ zmienił się mianownik. Nie nastąpił wzrost mierzonej wielkości. Jeżeli nie znamy charakterystyki rozkładów R1 i R2, nie wyznaczamy z-score ani ich różnicy.
+
+Przy dwóch odrębnych obserwacjach, które mają odmienne wartości surowe oraz odmienne odniesienia, problem jest bardziej złożony. Można zachować wszystkie dane, ale nie można przypisać całej różnicy procentów wyłącznie zmianie wielkości mierzonej. Aby móc mówić o zmianach w czasie, potrzebne jest wyjaśnienie takich czynników jak źródło zapisu, właściwy punkt odniesienia, wersja modelu oraz jakość i porównywalność obserwacji. Kurs nie upoważnia do rozstrzygania ich klinicznego znaczenia na podstawie pojedynczych liczb.
+
+Warto dodać przykład dotyczący raportu, w którym użyto określenia „zakres prawidłowy”, lecz nie podano identyfikacji modelu. Jest to opis dokonany w pracowni, a nie wystarczająca informacja do samodzielnej rekonstrukcji algorytmu. Odpowiedzialne postępowanie dokumentacyjne polega na zachowaniu oryginalnego sformułowania, informacji o źródle oraz wyraźnym oznaczeniu nieznanych elementów, zamiast wytwarzania pozornie dokładnych danych.
+
+##### 4. Percentyl nie jest prawdopodobieństwem rozpoznania
+
+W hipotetycznej populacji składającej się ze stu papierowych kart porządkujemy liczby rosnąco. Załóżmy, że w modelu nie ma remisów. Jeśli umowny wynik znajduje się poniżej 90 kart i powyżej 10, to jego pozycja jest niska względem tego zestawu. W zależności od konwencji określania rang liczbowych i sposobu przypisania badanego wyniku do rozkładu, szczegółowe wartości percentyla mogą się różnić. Nie ma tu informacji o stanie zdrowia autorów kart, ponieważ wszystkie karty są fikcyjne. Zatem nie można obliczyć prawdopodobieństwa choroby, trafności testu ani skuteczności leczenia.
+
+Również w rzeczywistych rozkładach referencyjnych, budowanych na odpowiednio dobranych grupach, percentyl odnosi się do właściwości rozkładu, nie do samodzielnej oceny przyczyny objawu. Literatura ERS/ATS podkreśla potrzebę uwzględniania biologicznej zmienności i niepewności wyniku. Nie wolno zastępować specjalistycznej interpretacji wybraną liczbą ani przesuwać granic zakresu odniesienia na podstawie utworzonych do celów dydaktycznych kart. W razie nagłego zagrożenia wezwanie odpowiedniej pomocy jest ważniejsze niż analiza wartości statystycznych.
+
+~~~mermaid
+flowchart TD
+ A["Dwie karty wyniku"] --> B["Sprawdź wartość zmierzoną i jednostkę"]
+ B --> C["Sprawdź wersję odniesienia i rodzaj wskaźnika"]
+ C --> D{"Czy porównujemy tę samą miarę?"}
+ D -- "Nie" --> E["Zapisz miary odrębnie"]
+ D -- "Tak" --> F{"Czy odniesienia są zgodne?"}
+ F -- "Nie lub brak" --> G["Opisz różnicę odniesień"]
+ F -- "Tak" --> H["Porównanie arytmetyczne z zastrzeżeniem"]
+ E --> I["Nie formułuj rozpoznania"]
+ G --> I
+ H --> I
+~~~
+
+**Alternatywa tekstowa:** Odczytujemy z dwóch kart wartość i jednostkę, następnie wersję odniesienia oraz typ wskaźnika. Gdy wskaźniki są różne, zachowujemy je odrębnie. Przy takim samym wskaźniku sprawdzamy zgodność modeli odniesienia. Jeśli różnią się lub brakuje informacji, opisujemy ograniczenie. Gdy są zgodne, można wykonać odpowiednie porównanie czysto arytmetyczne, nie rozpoznanie kliniczne.
+
+##### 5. Zadania samodzielne, klucz i rubryka 🧩
+
+**A. Odległość a rozrzut.** W modelu symetrycznym X = 60, obie karty mają środek 80. Odchylenia standardowe to odpowiednio 10 i 20. Oblicz procent środka i oba z-score, wyjaśniając ich rozbieżność.
+
+**B. Dwa odniesienia.** W dwóch wersjach karty tej samej obserwacji X = 54, punkt odniesienia zmieniono z 60 na 72. Oblicz oba procenty i różnicę w punktach procentowych. Czy zmierzona wielkość uległa zmianie?
+
+**C. Brak informacji.** W nowej fikcyjnej karcie zapisano jedynie „75%”. Wskaż trzy elementy konieczne do wyjaśnienia, zanim ktokolwiek będzie porównywał ją z inną kartą. Nie podawaj brakującego z-score.
+
+**D. Wniosek statystyczny.** Fikcyjna notatka brzmi „Pięć procent wartości należnej jest tym samym co piąty percentyl, dlatego można podać prawdopodobieństwo choroby”. Wskaż dwa błędy i zaproponuj właściwe sformułowanie.
+
+**Klucz:** A (3 pkt): 60/80 = 75% w obu kartach, z A = −2, z B = −1; różni się rozrzut. B (3 pkt): 90% i 75%; −15 punktów procentowych; X pozostało 54. C (3 pkt): pełna nazwa i definicja wskaźnika, źródło/wersja odniesienia, wartość bezwzględna wraz z jednostką i kontekstem jakości; bez dodatkowej informacji z-score jest nieznany. D (3 pkt): percentyl to pozycja w rozkładzie, procent należnej to iloraz; żadne nie jest samodzielnym prawdopodobieństwem rozpoznania. Poprawiona notatka powinna nazwać oba odmienne typy informacji i wskazać granicę wniosku. Punktacja 12 jest odrębną samokontrolą, nie modyfikuje wcześniejszych ocen.
+
+##### 6. Źródła i materiały wielojęzyczne 🌐
+
+- [ERS/ATS, Technical standard on interpretive strategies for routine lung function tests, 2022](https://publications.ersnet.org/content/erj/60/1/2101499), w szczególności część dotycząca odniesień i limitów. Pierwotne stanowisko towarzystw, nie algorytm samodzielnego rozpoznawania.
+- [GLI, korekta równań transferu CO, 2020](https://publications.ersnet.org/content/erj/56/4/1750010). Pierwotny komunikat autorów dotyczący wersji równań oraz M, S i L.
+- Polska: [WUM, prowadzone badania pneumonologiczne](https://pneumonologia.wum.edu.pl/prowadzone-badania) — opis zakresu badań ośrodka, nie źródło algorytmu GLI.
+- Słowacja: [Oddelenie funkčnej diagnostiky, Nemocnica Považská Bystrica](https://www.nemocnicapb.sk/zdravotna-starostlivost/spolocne-vysetrovacie-a-liecebne-zlozky/oddelenie-funkcnej-diagnostiky.html?page_id=1339) — omówienie rodzajów badań, nie podręcznik wykonywania testów.
+- USA, platforma społecznościowa: [American Lung Association, Understanding Pulmonary Function Tests](https://www.youtube.com/watch?v=7W-5vPsDSDk), materiał edukacyjny o odczytywaniu informacji, w tym z-score. Zweryfikowano metadane i opis. Nie zakładamy obejrzenia pełnego nagrania ani nie dopasowujemy leczenia w warsztacie. Alternatywa tekstowa: porównaj w tabeli modelu A/B procent od środka i z-score, następnie wyjaśnij różnicę słownie.
+
+Dostęp 25.12.2026. Materiał do recenzji pulmonologicznej i statystycznej. Wszystkie obliczenia są abstrakcyjne i nie są wyznaczeniem wartości referencyjnych DLCO ani instrukcją wykonywania badania.
+
 <a id="dlco-cisnienie-z-czasu-badania"></a>
 
 ### 4.6.3.10. Ciśnienie z czasu pomiaru i status korekty DLCO
