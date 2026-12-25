@@ -524,6 +524,104 @@ Jeżeli pobranie odbywa się poza laboratorium, należy stosować wyłącznie pr
 | Żywotność | Odsetek żywych plemników | Szczególnie przydatna przy obniżonej ruchliwości |
 | Komórki okrągłe | Leukocyty i niedojrzałe komórki germinalne | Wymagają różnicowania, gdy są podwyższone |
 
+#### 14.3.1. 📊 Ruchliwość całkowita i postępowa, koncentracja oraz liczba w seminogramie
+
+**Cele.** Uczestnik odróżnia koncentrację plemników od modelowej liczby całkowitej, udział ruchliwych od udziału ruchliwych postępowo oraz żywotność od ruchu. Potrafi wskazać właściwe mianowniki procentów, odczytać definicję pochodnej wielkości TMSC lub TPMC oraz zachować niekompletność danych. Wykonuje proste rachunki na kartach papierowych. Ćwiczenie nie dotyczy pobierania lub badania nasienia, obsługi aparatury, mikroskopii, oceny materiału biologicznego, klasyfikacji płodności ani kwalifikowania do metod wspomaganego rozrodu. Żadne dane nie pochodzą od rzeczywistych osób.
+
+##### 🧠 Trzy odrębne osie informacji
+
+Seminogram opisuje określone właściwości materiału w warunkach danego badania. Koncentracja jest wielkością odnoszoną do jednostki objętości. Liczba całkowita odnosi się do objętości, której dotyczy raport. Odsetek ruchliwych jest wymiarem jakościowym wyrażonym liczbowo jako udział określonej kategorii względem zbioru ocenianych elementów. Jedna z tych wielkości nie zastępuje automatycznie pozostałych. Na przykład dwie próbki o takiej samej koncentracji mogą mieć różną liczbę całkowitą z powodu różnic objętości, zaś ten sam procent ruchliwości nie oznacza identycznej liczby ruchliwych, jeśli różne są liczby całkowite.
+
+Odpowiedź na pytanie o ruchliwość zależy od definicji kategorii. W podręczniku WHO z 2021 r. opisano m.in. kategorie ruchliwości postępowej szybkiej i wolnej, niepostępowej oraz braku ruchu. Podsumowania raportowe mogą operować zagregowanym udziałem postępowym PR, niepostępowym NP i nieruchomym IM. Ich zapis nie jest oceną rzeczywistej zdolności rozrodczej osoby. Nie należy samodzielnie odtwarzać sposobu klasyfikacji ruchu, stosować progów prędkości ani oceniać obrazów. W kursie posługujemy się gotowymi procentami z modelowych kart.
+
+Jeżeli PR oznacza odsetek plemników z ruchem postępowym, a NP z ruchem niepostępowym, w standardowym ujęciu ruchliwość całkowita TM odpowiada PR + NP, z tym samym mianownikiem. IM dopełnia te kategorie do wszystkich ocenionych plemników przy wyczerpującym podziale. Nie wolno dodawać PR do zgłoszonej TM, ponieważ PR jest już w niej zawarta. Jeśli raport przedstawia „procent postępowych wśród ruchliwych”, to zastosowano inny mianownik niż w definicji PR odnoszonej do wszystkich ocenianych. Ta informacja może opisywać rozkład wewnątrz podgrupy, ale wymaga zachowania własnej etykiety i jawnego przeliczenia tylko wtedy, gdy podgrupy rzeczywiście pochodzą z jednego wspólnego modelu. 
+
+Ruchliwość nie jest tym samym co żywotność. Plemnik może być żywy, ale nieruchomy. Odsetek nieruchomych nie oznacza zatem automatycznie odsetka martwych. Żywotność ocenia się odrębnymi metodami, o których sposobie stosowania i interpretacji decyduje właściwe laboratorium. Brak podanej żywotności nie pozwala obliczyć jej przez odjęcie PR od 100%, a brak ruchliwości nie oznacza automatycznie braku żywotności. Nawet przy dostępie do obu wyników, jeśli pochodzą z odrębnych pomiarów, nie można tworzyć szczegółowego skrzyżowania kategorii dla pojedynczych komórek bez danych o takiej wspólnej klasyfikacji.
+
+##### 📖 Źródła i ograniczenie pochodnych wskaźników
+
+WHO w szóstym wydaniu podręcznika laboratoryjnego z 2021 r. podkreśla ustandaryzowane metody i jakość wyników w celu poprawy porównywalności między laboratoriami. Wytyczne European Association of Urology w zakresie niepłodności męskiej wskazują znaczenie całkowitej liczby plemników w kontekście objętości i koncentracji oraz potrzebę całościowej oceny andrologicznej. W badaniach populacyjnych używa się także złożonych miar, takich jak liczba całkowita ruchliwych plemników (TMC/TMSC) i liczba plemników o ruchu postępowym (TPMC). Zapis skrótowy wymaga szczególnej uwagi, ponieważ różni autorzy mogą definiować „ruchliwe” inaczej, a wynik może odnosić się do określonego materiału i etapu analizy. Nie przyjmujemy uniwersalnej definicji na podstawie samego akronimu.
+
+Badania dotyczące danych referencyjnych WHO oraz zmian w ich rozkładzie (PMID 33528873 i 34964554) opisują wartości populacyjne i odmienne składowe seminogramu. Badanie kohortowe PMID 34097024 analizuje zależność między parametrami nasienia a czasem do uzyskania ciąży w określonej grupie. Są to zagadnienia populacyjne z warunkami badania, a nie automatyczne przewidywania dla każdego człowieka. Odróżnienie wartości referencyjnej od progu określającego postępowanie kliniczne ma zasadnicze znaczenie; w tej lekcji nie podajemy liczbowych progów, nie oceniamy „normy”, nie obliczamy prawdopodobieństwa zapłodnienia oraz nie przypisujemy indywidualnie kategorii płodności lub niepłodności.
+
+W praktyce dokumentacyjnej istotne jest również zachowanie godności. Nie powinno się określać osoby jako „nieprawidłowej” na podstawie pojedynczej wielkości ani wyciągać ocen dotyczących wartości partnera. Praca z informacją o płodności dotyczy danych wrażliwych; na zajęciach nie prosimy uczestników o opowiadanie o zdrowiu reprodukcyjnym, wypełnianie kart danymi własnymi ani ocenianie innych osób. 
+
+##### 📐 Model obliczeniowy
+
+W tej pracowni przyjmujemy trzy jawne definicje, wyłącznie w celu szkolnego rachunku. Nie oznaczają one automatycznej metody laboratoryjnej.
+
+- N = V × C, gdzie V jest opisaną objętością w ml, C koncentracją w mln/ml, a N pochodną liczbą w milionach odnoszoną do tej modelowej objętości.
+- M = N × TM/100, gdzie TM to całkowity odsetek ruchliwości w modelu. M jest umowną liczbą elementów z ruchem postępowym lub niepostępowym w odniesieniu do całej opisanej liczby.
+- P = N × PR/100, gdzie PR jest odsetkiem postępowych liczonym względem wszystkich ocenianych. P odpowiada odrębnej podgrupie, zawartej w M.
+
+Obie pochodne liczby M i P mają jednostkę N, tj. miliony na uzgodnioną objętość odniesienia, nie mln/ml i nie procent. Jeżeli raport dotyczy tylko części materiału albo innego etapu oceny, określenie jednostki „miliony” bez precyzyjnego wskazania objętości i zakresu jest niedostateczne. Rachunki mają sens tylko przy zgodności wszystkich składowych z jedną opisaną próbką i warunkami. Jeżeli V i C pochodzą z różnych dokumentów, bez dowodu ich zgodności nie tworzymy N. Podobnie PR z innego dnia nie zastępuje brakującego PR w aktualnej karcie. 
+
+W uproszczonym modelu procenty zaokrąglono i zastosowano łatwe liczby. W rzeczywistej dokumentacji niewielkie różnice sum odsetków mogą mieć związek z zaokrągleniem lub regułami sprawozdawania, dlatego nie „poprawiamy” ich samodzielnie do oczekiwanego wyniku. Istotna niezgodność oznacza konieczność wyjaśnienia legendy i jakości danych, nie dowolnego przepisania jednej rubryki.
+
+```mermaid
+flowchart TD
+ A[Fikcyjny seminogram] --> B{Czy wszystkie pola dotyczą tej samej próbki?}
+ B -->|Nie| C[Wskaźnik złożony nieustalony]
+ B -->|Tak| D[Odczytaj objętość i koncentrację]
+ D --> E[Oblicz modelową liczbę całkowitą]
+ E --> F{Czy ruchliwość i mianownik są określone?}
+ F -->|Nie| G[Nie obliczaj odpowiedniej składowej]
+ F -->|Tak| H[Odróżnij postępową, niepostępową i całkowitą]
+ H --> I[Oblicz modelową liczbę odpowiedniej kategorii]
+ G --> J[Dokumentuj zakres i niewiadome]
+ I --> J
+ C --> J
+ J --> K[Bez orzekania o płodności]
+```
+
+**Alternatywa tekstowa:** zacznij od identyfikacji próbki i warunków raportu. Przy zgodnych V i C oblicz modelową liczbę całkowitą. Jeżeli udział ruchliwości i jego mianownik są znane, odróżnij PR, NP i TM i oblicz odpowiednią podgrupę. Brak lub niejednoznaczność oznacz jako nieustalone. Wyniki opisują rachunek w modelu, nie płodność.
+
+##### 📝 Rozwiązany przykład
+
+| Karta | V, ml | C, mln/ml | PR, proc. | NP, proc. | IM, proc. |
+|---|---:|---:|---:|---:|---:|
+| A | 2 | 40 | 30 | 20 | 50 |
+| B | 4 | 20 | 20 | 30 | 50 |
+| C | 2 | 40 | brak | 20 | brak |
+| D | 3 | 30 | 25 | 15 | 60 |
+
+Karta A: N = 2 × 40 = 80 mln; TM = 30 + 20 = 50%; M = 80 × 0,5 = 40 mln, P = 80 × 0,3 = 24 mln. Karta B: N = 4 × 20 = 80 mln; TM = 20 + 30 = 50%; M = 40 mln, P = 16 mln. Karty A i B mają odmienną koncentrację i objętość, identyczną liczbę N i identyczny M, ale odmienny P. Nie wolno stwierdzić, że identyczna całkowita ruchliwość oznacza identyczną strukturę kategorii.
+
+Karta C: N = 80 mln. Ponieważ PR, IM i TM brakuje, nie znamy M i P. Dostępny NP nie wystarcza do wyznaczenia tych wielkości. Można obliczyć 80 × 0,20 = 16 mln jako modelową liczbę kategorii NP, jednak nie jest to liczba wszystkich ruchliwych ani postępowych. Karta D: N = 90 mln, TM = 40%, M = 36 mln, P = 22,5 mln. Przecinek dziesiętny w milionach nie opisuje ułamka pojedynczej komórki; odpowiada jednostce zagregowanej i dokładności danych modelu. Nie przedstawiamy tych liczb z większą precyzją niż uzasadniona informacja wejściowa.
+
+W wariancie dodatkowym karta E zawiera TM = 50% wszystkich oraz informację, że 60% ruchliwych ma ruch postępowy. Przy wspólnym zbiorze udział postępowych wśród wszystkich wynosi 0,5 × 0,6 = 0,3, czyli 30%. Nie dodajemy 50 + 60. W karcie E2 brakuje wyraźnego określenia, czy podano 60% wszystkich, czy 60% ruchliwych. Wynik PR trzeba pozostawić nieustalony. Jeżeli przy TM=50% i przyjęciu 60% wszystkich pojawiłaby się sprzeczność, jest ona sygnałem do wyjaśnienia definicji, nie pretekstem do wyboru bardziej korzystnej wartości.
+
+##### ✅ Ćwiczenia
+
+1. Karta fikcyjna: V=3 ml, C=20 mln/ml, PR=40%, NP=10%, IM=50%. Oblicz N, TM, M i P oraz podaj jednostki.
+2. Dwie karty mają N=100 mln i TM=60%; jedna ma PR=20%, druga PR=50%. Porównaj M i P. Dlaczego same M nie opisują całej struktury?
+3. Karta J zawiera objętość i koncentrację z T1, TM z T2, PR brak. Które pochodne wielkości można uzasadnić? Czy duplikat raportu z T1 daje dodatkową niezależną obserwację?
+4. Popraw zdanie „60% nieruchomych oznacza 60% martwych, a 30% ruchliwych postępowo oznacza 30% szansy na ciążę”. Wskaż dwa odrębne błędy.
+
+**Klucz:** 1 – N=60 mln w opisanej objętości, TM=50%, M=30 mln, P=24 mln. 2 – M w obu wynosi 60 mln, P 20 i 50 mln; różna struktura podgrup mimo identycznego M. 3 – N można obliczyć z zgodnych danych T1, nie M ani P, bo brak zgodnego udziału. Kopia nie oznacza nowego materiału. 4 – nieruchomy może być żywy, żywotność jest odrębną miarą; odsetek komórek nie jest prawdopodobieństwem ciąży u danej osoby. Przekaz powinien zachować neutralny opis jednostki i zakres danych.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Definicje | N, TM, PR/NP/IM i żywotność rozdzielone | Jedno rozróżnienie niepełne | Utożsamianie |
+| Rachunek | Poprawne wzory i jednostki | Błąd drobny | Podwójne zliczenie PR |
+| Mianownik i pochodzenie | Spójny zestaw, zachowane niewiadome | Niepełny opis | Łączenie różnych próbek |
+| Komunikacja | Bez diagnoz/prognoz, neutralna | Ograniczenia niepełne | Indywidualna ocena płodności |
+
+Maksimum 8 pkt; odpowiedź niebezpieczna lub naruszająca prywatność wymaga korekty niezależnie od punktacji.
+
+##### 📚 Źródła i materiały uzupełniające
+
+- WHO, [WHO laboratory manual for the examination and processing of human semen, 6th ed](https://www.who.int/publications/i/item/9789240030787), 27.07.2021, angielski, oficjalny podręcznik; w kursie wykorzystywane jedynie pojęcia i nazwy kategorii.
+- EAU, [Male Infertility](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility), oficjalna wytyczna, stan 25.12.2026; znaczenie całościowej oceny i jakości danych.
+- [Distribution of semen examination results 2020](https://pubmed.ncbi.nlm.nih.gov/33528873/), 2021, badanie rozkładów referencyjnych.
+- [An evaluation of changes over time in the semen parameters data used for the WHO semen analysis reference ranges](https://pubmed.ncbi.nlm.nih.gov/34964554/), 2021/2022, analiza populacyjna.
+- [Semen parameter thresholds and time-to-conception in subfertile couples: how high is high enough?](https://pubmed.ncbi.nlm.nih.gov/34097024/), 2021, badanie kohortowe; służy wyłącznie omówieniu odrębności efektu populacyjnego od prognozy indywidualnej.
+- WHO, [Launch of the new manual](https://www.who.int/publications-detail-redirect/9789240030787), strona zawiera webinar z 20.07.2021; angielski, oficjalne przedstawienie aktualizacji.
+- Ciencia al día, Mónica Vazquez-Levin, [Manual OMS 6ta Edición – A talk from the experts](https://www.youtube.com/watch?v=emUBdCV2ixo), 20.06.2022, angielski z napisami hiszpańskimi; materiał społecznościowy z udziałem Mario Festina, Christophera Barratta i Elisabetty Baldi. Wykorzystanie ograniczone do terminologii raportu.
+
+Dostęp 25.12.2026; sprawdzono opisy materiałów, bez odtwarzania i bez powielania nagrań. Innych regionów nie dołączono bez potwierdzonych tematycznie źródeł. **Słownik:** C – koncentracja; V – objętość; N – liczba całkowita w określonej objętości; PR/NP/IM – kategorie ruchliwości; TM – ruchliwość całkowita; M/P – jawnie zdefiniowane pochodne liczby modelowe. **Wniosek:** nawet poprawnie obliczony iloczyn nie jest niezależnym pomiarem ani indywidualnym prawdopodobieństwem ciąży.
+
+
 ### 14.4. Dolne granice referencyjne WHO
 
 W szóstej edycji podręcznika WHO z 2021 r. przedstawiono dolne granice referencyjne odpowiadające w przybliżeniu 5. percentylowi w populacji mężczyzn, których partnerki uzyskały ciążę w określonym czasie. Przykładowe wartości to:
