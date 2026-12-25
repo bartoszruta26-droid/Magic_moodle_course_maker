@@ -1627,7 +1627,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.12. Chrzest, wiara i przynależność do wspólnoty Kościoła
 - Plik: `27_12_chrzest_wiara_i_przynaleznosc_do_wspolnoty_kosciola.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_12_chrzest_wiara_i_przynaleznosc_do_wspolnoty_kosciola.md)
 
 ### Rozdział 28. Przygotowanie rodziców do chrztu dziecka
 - Plik: `28_00_przygotowanie_rodzicow_do_chrztu_dziecka.md`
