@@ -3151,7 +3151,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 53.2. Grzech osobisty i społeczny
 - Plik: `53_02_grzech_osobisty_i_spoleczny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](53_02_grzech_osobisty_i_spoleczny.md)
 
 #### 53.3. Grzech śmiertelny i powszedni
 - Plik: `53_03_grzech_smiertelny_i_powszedni.md`
