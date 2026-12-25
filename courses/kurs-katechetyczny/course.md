@@ -3812,7 +3812,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 64.1. Świętość życia ludzkiego
 - Plik: `64_01_swietosc_zycia_ludzkiego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](64_01_swietosc_zycia_ludzkiego.md)
 
 #### 64.2. Godność osoby umierającej
 - Plik: `64_02_godnosc_osoby_umierajacej.md`
