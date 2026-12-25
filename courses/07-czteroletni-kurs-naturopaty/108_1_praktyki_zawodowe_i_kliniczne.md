@@ -90,3 +90,115 @@ Ocena obejmuje po 0–4 punkty za: rozpoznanie granic, bezpieczeństwo stanowisk
 4. Rzecznik Praw Pacjenta. *Prawa pacjenta*. [Nawigator](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/).
 
 Źródła sprawdzono 24.12.2026. Recenzja organizacyjna i prawna oraz próba importu Moodle pozostają otwarte.
+
+
+## 7. Warsztat pogłębiający: obserwacja, brak okazji i informacja zwrotna 📋
+
+**Czas pracy: 90 minut.** Uczestnik odróżnia niepoprawne wykonanie zadania od braku okazji do wykonania oraz braku wystarczającej obserwacji. Potrafi sporządzić rzetelną kartę, udzielić informacji zwrotnej o konkretnym zachowaniu, zaplanować powtórną próbę i odnotować warunki jej oceny. Żaden przypadek nie dotyczy rzeczywistej osoby korzystającej z opieki. Nie wprowadzamy procedur medycznych, nie używamy urządzeń i nie tworzymy świadectw praktyk klinicznych.
+
+### 7.1. Rzetelna ocena wymaga okazji i obserwacji
+
+W praktyce dydaktycznej samo przedstawienie zadania nie mówi, czy osoba miała rzeczywistą możliwość jego wykonania. Aby ocenić umiejętność, potrzebujemy warunków odpowiadających wcześniej ustalonemu celowi i zachowania, które rzeczywiście można zobaczyć lub utrwalić zgodnie z zasadami ochrony danych. Jeśli zadanie było niedostępne, a prowadzący wpisał automatycznie zero, karta nie mierzy tego, czego miała dotyczyć. Jeśli z kolei prowadzący wpisał pełne punkty, bo nie zauważył błędu podczas nieobserwowanej części zadania, może powstać fałszywe wrażenie potwierdzenia kompetencji.
+
+W standardach International Nursing Association for Clinical Simulation and Learning (INACSL) punktem wyjścia dla symulacji są mierzalne cele powiązane z oczekiwanymi zachowaniami. Wymaga się także zaplanowanego omówienia i uwzględnienia etycznego postępowania wszystkich uczestników. Metoda jest ważna także w ćwiczeniach bez zaawansowanego wyposażenia: umiejętność przekazania informacji można obserwować podczas prostego zadania na kartkach. Nie wynika z tego, że samodzielna lekcja odpowiada standardom akredytacji albo że na jej podstawie można wykonywać zawód.
+
+Agency for Healthcare Research and Quality (AHRQ) w programie TeamSTEPPS opisuje omówienie po zadaniu (debrief) jako sposobność do rekonstrukcji przebiegu, rozpoznania przyczyn, omówienia działań, które się udały, i zaplanowania poprawy. Informacja zwrotna powinna odnosić się do obserwowalnych zachowań. Ocena osobowości uczestnika, spekulacja o jego intencjach czy publiczne zawstydzanie nie stanowią rzetelnej informacji o osiągnięciu celu.
+
+### 7.2. Model statusów obserwacji
+
+Proponowana dla warsztatu karta rozróżnia cztery wartości. Nie jest to urzędowy formularz dokumentacji medycznej ani oficjalna skala walidacji.
+
+| Kod | Znaczenie | Przykład na papierowej stacji |
+|---|---|---|
+| P | Poprawnie zaobserwowano zachowanie | Uczestnik nazwał jednostkę w przekazie i odbiorca ją potwierdził. |
+| N | Zaobserwowano wykonanie niezgodne z kryterium | Uczestnik podał inną jednostkę mimo obecności prawidłowej w kartce. |
+| BO | Brak odpowiedniej okazji | Scenariusz nie zawierał pytania umożliwiającego sprawdzenie danego celu. |
+| BN | Brak wystarczającej obserwacji | Scenariusz zawierał pytanie, ale obserwator nie słyszał odpowiedzi i nie ma wytworu. |
+
+Sytuacje BO i BN nie są tożsame. W pierwszej problem dotyczy konstrukcji zadania lub warunków jego realizacji; w drugiej możliwe, że zachowanie nastąpiło, lecz brakuje dowodu. N również opisuje coś innego: kryterium było możliwe do zastosowania i istnieje obserwacja niezgodności. Wiedząc o tym, można zaplanować właściwy następny krok zamiast kierować wszystkich uczestników na ten sam rodzaj powtórki.
+
+W ocenie szczególnie istotnych wymagań bezpieczeństwa BN i BO nie mogą zostać automatycznie zastąpione P ani potraktowane jako potwierdzenie umiejętności. Jeżeli kryterium nie zostało sprawdzone, wynik pozostaje niekompletny. Jednocześnie nie wolno z samego braku obserwacji wnioskować, że uczestnik nie potrafi wykonać zadania. Takie podejście oddziela wymaganie bezpieczeństwa od niesprawiedliwego przypisywania braku kompetencji.
+
+### 7.3. Jak odróżnić zapis faktu od interpretacji
+
+W fikcyjnej karcie zapisano: „Kursant jest nieuważny”. Prowadzący może tak opisać ogólne wrażenie, ale nie wiadomo, na czym je oparł. Lepszym zapisem jest: „W przekazie o dokumencie S-18 uczestnik podał datę, nazwę zadania i odbiorcę; nie wymienił jednostki mimo jej dostępności w raporcie”. Ten opis można skonfrontować z wyznaczonym kryterium. Pozwala udzielić konkretnej odpowiedzi: brak jednostki utrudnia odbiorcy właściwe rozpoznanie raportu; warto powtórzyć przekaz z czterema ustalonymi polami.
+
+Rozróżniamy trzy stopnie opisu:
+
+1. **Obserwacja:** uczestnik nie podał jednostki w pierwszej wypowiedzi.
+2. **Interpretacja:** brak jednostki nie spełnia wcześniej ustalonego kryterium kompletnego przekazu.
+3. **Propozycja dydaktyczna:** powtórzyć przekaz korzystając z karty, potem na nowym przykładzie wypróbować go bez podpowiedzi.
+
+Ważne jest ustalenie, czy podpowiedź w ogóle była dopuszczona. Podczas nauki z pomocą prowadzącego może być naturalnym elementem ćwiczenia. Podczas prób sprawdzających samodzielność podpowiedź zmienia jednak warunki. Dlatego w raporcie zapisujemy zarówno efekt, jak i poziom wsparcia. Kursant może nauczyć się poprawnie wykonywać krok, nie udowadniając jeszcze samodzielności w innych warunkach.
+
+Tak samo należy traktować tradycyjne opowieści o doświadczeniu opiekuna. Można je omówić z szacunkiem, ale reputacja lub długość pracy nie stanowią samodzielnego dowodu poprawnego wykonania konkretnego działania. W praktyce edukacyjnej źródło oceny powinno być jawne i związane z celem zadania.
+
+### 7.4. Przykład rozwiązany: porównanie czterech kart
+
+Fikcyjna stacja M-04 dotyczy wyłącznie przekazania informacji o szkoleniowym dokumencie. Cel: podać kod raportu, jednostkę, brakującą informację oraz ustalić osobę, która może sprawdzić dokument. Nie ma materiału biologicznego, osoby chorej ani polecenia interpretacji medycznej.
+
+| Kryterium | Uczestnik A | Uczestnik B | Uczestnik C | Uczestnik D |
+|---|---|---|---|---|
+| Kod raportu | P | P | P | P |
+| Jednostka | P | N | BN | P |
+| Nazwanie braku | P | P | P | BO |
+| Wskazanie właściwej osoby | P | P | P | P |
+
+W przypadku A cztery zachowania zaobserwowano poprawnie. W B obserwator potwierdził podanie niewłaściwej jednostki. W C kierownik stacji odszedł w trakcie wypowiedzi; jednostka mogła zostać przekazana poprawnie, ale nie ma dowodu. W D przez nieuwagę użyto wariantu raportu, w którym nie było brakującej informacji, choć właśnie ten element miał być oceniany. Na podstawie uproszczonego wyniku 3/4 B, C i D mogliby otrzymać identyczne zalecenie. Jest to jednak mylące.
+
+W B potrzebna jest informacja o błędnym przypisaniu jednostki i ponowna próba na porównywalnym zadaniu. W C należy zapewnić pełną obserwację przy powtórce. W D organizator musi dostarczyć właściwy scenariusz, a nie żądać wskazania nieistniejącego braku. Uczestnik A spełnił cele tej stacji, lecz wynik nie dowodzi wszystkich umiejętności zawodowych ani umiejętności działania wobec rzeczywistego pacjenta.
+
+### 7.5. 🧭 Schemat decyzji dydaktycznej
+
+```mermaid
+flowchart TD
+    A["Cel i karta stanowiska"] --> B{"Była odpowiednia okazja?"}
+    B -->|Nie| C["BO: zmień zadanie lub warunki"]
+    B -->|Tak| D{"Zachowanie wystarczająco zaobserwowane?"}
+    D -->|Nie| E["BN: zapewnij obserwację powtórki"]
+    D -->|Tak| F{"Kryterium spełnione?"}
+    F -->|Tak| G["P: udokumentuj zakres"]
+    F -->|Nie| H["N: konkretna informacja zwrotna"]
+    C --> I["Zaplanowana powtórka"]
+    E --> I
+    H --> I
+```
+
+**Opis tekstowy:** ustal cel i możliwość wykonania zadania. Brak okazji wymaga zmiany warunków. Brak wystarczającej obserwacji wymaga powtórki z wiarygodnym zapisem. Dopiero przy dostępnej obserwacji ocenia się poprawność i dokumentuje wynik. Jeśli wystąpiła niezgodność, zaplanuj ukierunkowaną informację zwrotną. Diagram nie dotyczy decyzji klinicznych ani uprawnień do pracy.
+
+### 7.6. Krótka rozmowa po symulacji
+
+W szkoleniowym omówieniu można posłużyć się czterema etapami. Najpierw uczestnik opisuje własny obraz sytuacji, następnie prowadzący rekonstruuje dostępne obserwacje, wskazuje mocne strony i elementy do poprawy, a na końcu obie osoby uzgadniają kolejne działanie wraz z warunkiem sprawdzenia. Ważna jest możliwość zakwestionowania niepełnej obserwacji, bez konieczności przyjmowania błędnej oceny pod presją.
+
+| Etap | Przykładowe sformułowanie |
+|---|---|
+| Odtworzenie | „Jak rozumiałeś zadanie przed rozpoczęciem przekazu?” |
+| Konkret | „Usłyszałem kod dokumentu i jednostkę, nie usłyszałem nazwania brakującego pola”. |
+| Analiza | „Jeśli brak pola nie został wskazany, odbiorca może nie wiedzieć, co sprawdzić”. |
+| Ustalenie | „W nowym wariancie sprawdzimy komplet czterech pól. Zaplanujmy pełną obserwację”. |
+
+Zauważ, że sformułowanie „nie usłyszałem” wymaga jeszcze ustalenia, czy obserwacja była pełna. Jeśli nie, nie może automatycznie prowadzić do statusu N. Równie istotne jest odnotowanie poprawnego zauważenia i zgłoszenia błędu, zamiast uznawania ostrożności za niewydolność. Uczestnik powinien zgłaszać wątpliwości bez obawy o publiczne upokorzenie. Jeśli w zadaniu zostaje naruszona zasada bezpieczeństwa, ćwiczenie zatrzymuje prowadzący i omawia problem, niezależnie od punktacji.
+
+### 7.7. 📝 Sześć ćwiczeń z kluczem
+
+1. **Brak okazji:** prowadzący chce sprawdzić odróżnianie dwóch oznaczeń, ale wszystkie kartki zawierają tylko jedno. Nazwij właściwy status i warunek powtórki.
+2. **Brak obserwacji:** Twoja karta nie zawiera wyniku trzeciego kryterium, ponieważ obserwator nie był obecny. Wskaż, czy można wpisać zero lub pełną ocenę.
+3. **Niezgodność:** uczestnik zamienił kod A-15 na A-51, co zostało zapisane w rozmowie szkoleniowej. Ułóż informację zwrotną dotyczącą zachowania, nie osoby.
+4. **Wsparcie:** dwie osoby poprawnie wykonały czynność, ale jedną wyposażono w pełną wskazówkę, a drugą nie. Jak zachować oba wyniki, nie ogłaszając identycznego poziomu samodzielności?
+5. **Omówienie:** w grupie jedna osoba wskazała niezgodność w scenariuszu, zanim inni wykonali zadanie. Zaproponuj dwie neutralne wypowiedzi prowadzącego i jedną poprawkę organizacyjną.
+6. **Granica wniosku:** fikcyjny kursant uzyskał cztery P w przykładowej stacji i chce wpisać do portfolio „zaliczona praktyka kliniczna”. Zaproponuj rzetelny opis.
+
+**Klucz:** 1. BO; powtórka z dwoma właściwie opisanymi oznaczeniami. 2. BN; brak dowodu, nie wolno przypisać automatycznej liczby jako rozstrzygnięcia wykonania. Powtórka z obserwatorem. 3. „Kod podany w przekazie A-51 różnił się od kodu w dokumencie A-15; powtórzymy zadanie z kontrolą zgodności zapisu”. 4. Zachowujemy oba wyniki i rodzaj wsparcia; kolejna próba może mieć jednakowe warunki, jeżeli oceniamy samodzielność. 5. „Dziękuję za zwrócenie uwagi”, „Sprawdźmy scenariusz przed kolejną próbą”; przed rozpoczęciem drugi prowadzący sprawdza kompletność kart. 6. „Poprawnie wykonano cztery kryteria fikcyjnej symulacji dokumentacyjnej”; bez realnej praktyki klinicznej ani potwierdzenia kwalifikacji.
+
+Rubryka formacyjna 12 pkt: po 0–2 za każde zadanie. Dwa punkty oznaczają poprawny status lub wniosek oraz działanie korygujące związane z warunkiem; jeden punkt oznacza odpowiedź częściową; zero błąd lub fałszywe przypisanie uprawnień. Dodatkowy warsztat nie zmienia formalnej rubryki kursu.
+
+### 📚 Źródła i materiały pogłębienia
+
+5. INACSL, [Healthcare Simulation Standards of Best Practice](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice), w szczególności mierzalne cele, omówienie oraz ocena wyników. Opracowanie towarzystwa specjalistycznego dotyczące symulacji, nie akredytacja kursu.
+6. AHRQ, [Reviewing the Team's Performance: Debrief](https://www.ahrq.gov/teamstepps-program/curriculum/team/tools/debrief.html) i [Formative Feedback](https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/feedback.html). Amerykańskie urzędowe materiały o współpracy i informacji zwrotnej.
+7. Masaryk University, Brno, Czechy: [Adult learning and Basic Course of Debriefing](https://kfr.med.muni.cz/aktualne/kalendar-akci/1586803u-abcd20261210interni). Opis profesjonalnej edukacji prowadzących symulację, przykład regionalny; nie jest ofertą uzyskania uprawnień w ramach naszej lekcji.
+8. AHRQ, USA: [Additional Videos for TeamSTEPPS 3.0](https://www.ahrq.gov/teamstepps-program/resources/additional/index.html), zwłaszcza materiały „Feedback (Long-Term Care)” i „Good Teamwork in Office-Based Care”. Odnośniki służą wyłącznie analizie komunikacji i omówienia, nie odtwarzaniu czynności klinicznych.
+
+Weryfikacja dostępnych opisów 25.12.2026. Multimedia tylko jako odnośniki, bez kopiowania materiałów i bez zweryfikowanego odsłuchu lub napisów. Nie uzupełniano brakujących materiałów w innych językach linkami o nieustalonym pochodzeniu.
+
+**Wniosek praktyczny:** dobrze prowadzona dokumentacja wykazuje to, co faktycznie zaobserwowano. Ograniczenia obserwacji nie powinny zmieniać się w pozorne dowody ani w ocenę wartości osoby. Bezpieczeństwo wymaga uczciwych warunków uczenia i powtórnego sprawdzenia niepotwierdzonych kryteriów.
