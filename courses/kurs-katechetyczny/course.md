@@ -3402,7 +3402,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.1. Praktyczny rachunek sumienia
 - Plik: `59_01_praktyczny_rachunek_sumienia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (517 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](59_01_praktyczny_rachunek_sumienia.md)
 
 #### 59.2. Rozpoznawanie dobra i zła w codziennym życiu
 - Plik: `59_02_rozpoznawanie_dobra_i_zla_w_codziennym_zyciu.md`
