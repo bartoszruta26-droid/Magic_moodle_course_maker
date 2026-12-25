@@ -372,6 +372,123 @@ W szczególności:
 
 Częstotliwość monitorowania ustala się na podstawie stanu pacjenta, trendu, interwencji, miejsca opieki i lokalnego planu. U pacjenta niestabilnego monitorowanie musi być znacznie częstsze niż rutynowe pomiary u pacjenta stabilnego. Każdy plan powinien określać, kto mierzy, jak często, kto interpretuje i jaki wynik wymaga eskalacji.
 
+### 4.3.1. ⚠️ Wynik łączny, składowe i niepełny zapis – papierowy warsztat bezpieczeństwa
+
+**Czas pracy: 105 minut.** Uzupełniamy zasady stosowania systemów wczesnego ostrzegania o problem utraty informacji podczas sumowania. Nie uczymy obliczania rzeczywistej skali NEWS2, progów interwencji, segregacji pacjentów, rozpoznania ani leczenia. Wykorzystujemy wyłącznie fikcyjną grę dokumentacyjną z pięcioma polami A–E i odrębnym tekstowym komunikatem alarmowym. Żadne z pól nie odpowiada określonemu parametrowi życiowemu, a umowne żetony nie są punktami klinicznymi. Nie mierzymy uczestników, nie uruchamiamy rzeczywistych urządzeń, nie wywołujemy objawów ani nie wykonujemy żadnych procedur.
+
+#### Cele i podstawy teoretyczne
+
+Po zakończeniu warsztatu uczestnik:
+
+- objaśnia, dlaczego identyczna suma może powstać z odmiennych kart składowych i ukryć zmianę jednego pola;
+- odróżnia częściową sumę od pełnego wyniku, brak informacji od zera oraz korektę zapisu od nowej obserwacji;
+- porównuje składowe wyłącznie w zgodnych momentach, nie wykorzystując poprzedniej wartości do uzupełnienia luki;
+- odróżnia informację o wyniku w umownej grze od osobnego komunikatu o nagłym zagrożeniu;
+- formułuje krótki meldunek z ograniczeniami i przyjmuje priorytet natychmiastowej pomocy przy alarmie niezależnie od wyniku.
+
+Systemy wczesnego ostrzegania są jednym z narzędzi wspomagających szybkie rozpoznawanie pogorszenia u osób objętych określoną ścieżką opieki. W dokumentacji Royal College of Physicians dotyczącej NEWS2 opisano m.in. znaczenie wyniku łącznego, pojedynczej składowej, niepełnych danych i ponownej oceny. Materiał dodatkowy z 2020 r. podkreśla, że brak pełnego zestawu parametrów nie znosi znaczenia niepokojącego wyniku i że ocena kliniczna pozostaje istotna [W1–W2]. NICE CG50 wskazuje, że reakcja w ścieżce szpitalnej może wynikać zarówno z systemu obserwacji, jak i z niepokoju klinicznego [W3]. Zasady Resuscitation Council UK, w tym aktualizacja pierwszej pomocy z 2025 r., akcentują wczesne uruchomienie właściwej pomocy [W4].
+
+Nie przenosimy z tych dokumentów tabel punktacji, progów, częstotliwości pomiarów ani procedur klinicznych do niniejszego ćwiczenia. Skale są opracowywane dla określonych grup, miejsc opieki, warunków oraz przeszkolonych osób. Przy ich stosowaniu obowiązują właściwe zasady miejscowe. Gry arytmetycznej nie wolno używać do oceny ryzyka rzeczywistej osoby. Gdy stwierdzamy nagłe zagrożenie zdrowia lub życia, potrzebna jest odpowiednia pomoc, a nie próba dopasowania objawu do liczby. 
+
+Matematycznie suma S = A + B + C + D + E jest wielkością pochodną. Jeśli rozkład składowych zostanie zastąpiony tylko sumą, nie da się już odzyskać każdej składowej. Z samej sumy nie wynika przyczyna wyniku, kierunek poszczególnych zmian ani stan środowiska. Z kolei przy brakujących danych suma odnotowanych wartości i całkowita suma mają odrębne znaczenie.
+
+#### 🔎 Model pierwszy: równa suma, odmienna historia
+
+W grze każde pole może zawierać od 0 do 4 żetonów. Wartość U oznacza brak informacji o liczbie żetonów w danym momencie. Pięć pól ma te same zasady i pozostaje rozłącznych. Żetony nie reprezentują stanu zdrowia lub kategorii klinicznej.
+
+| Karta | A | B | C | D | E | Suma | Pokrycie |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| M/T0 | 1 | 1 | 1 | 1 | 0 | 4 | 5/5 |
+| M/T1 | 4 | 0 | 0 | 0 | 0 | 4 | 5/5 |
+| N/T0 | 0 | 2 | 2 | 0 | 0 | 4 | 5/5 |
+| N/T1 | 0 | 2 | 2 | 0 | 0 | 4 | 5/5 |
+
+W M suma nie zmieniła się między T0 i T1. Jednak A wzrosło z 1 do 4, B, C i D zmalały z 1 do 0, E pozostało takie samo. W N nie zmieniło się żadne pole. Oba modele mają identyczne sumy, ale historie składowych są różne. 
+
+Do nauki można policzyć największą składową i liczbę zmienionych pól, lecz nie interpretujemy ich jako nowych narzędzi klinicznych. W M maksimum wynosiło 1, a następnie 4; zmieniły się cztery pola. W N maksimum pozostaje 2, zmienionych pól jest zero. Nie twierdzimy, że M jest „gorsze” lub „lepsze” od N. W grze symbol A nie oznacza drożności dróg oddechowych ani żadnej innej rzeczywistej cechy. Maksimum jest jedynie innym podsumowaniem rozkładu żetonów.
+
+W karcie M/T1 prowadzący dodaje oddzielny komunikat tekstowy, niezwiązany z żetonami: „W symulacji w chwili T1 pojawiły się nagła ciężka duszność i pogorszenie kontaktu”. Jest to sygnał przerwania analizy i niezwłocznego zgłoszenia zagrożenia do właściwego symulowanego odbiorcy. Niezmienna suma nie stanowi argumentu za kontynuowaniem ćwiczenia. Nie szukamy przyczyny endokrynologicznej, nie przeliczamy nowych punktów i nie opóźniamy pomocy. W sytuacji rzeczywistego bezpośredniego zagrożenia zdrowia lub życia w Polsce numery ratunkowe to 112 lub 999 [W5].
+
+#### 📋 Model drugi: suma częściowa i korekta dokumentacji
+
+| Karta | A | B | C | D | E | Suma znanych | Pokrycie |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| P/T0 | 2 | 2 | 1 | 0 | 1 | 6 | 5/5 |
+| P/T1-v1 | 1 | U | 1 | 0 | 1 | 3 | 4/5 |
+| P/T2 | 1 | 2 | 1 | 0 | 0 | 4 | 5/5 |
+
+Dla T1 znamy cztery z pięciu pól. Suma znanych wartości wynosi 3 i pokrycie wynosi 4/5 = 80%. W ramach sztucznej gry brakujące pole B może mieć od 0 do 4 żetonów, więc kompletna suma T1 mogłaby należeć do zakresu 3–7 włącznie. Nie jest to kliniczny przedział ryzyka, przedział ufności ani wynik rzeczywistej skali. 
+
+Porównanie pełnego T0 = 6 z częściową sumą T1 = 3 nie uprawnia do stwierdzenia spadku całego wyniku o trzy. Przy wspólnym zakresie A, C, D i E suma T0 wynosi 4, a w T1 wynosi 3. Zgodnie z treścią gry różnica na wspólnych polach wynosi −1. Nie znamy zmiany B. Nie wpisujemy B = 0, nie przyjmujemy B = 2 z poprzedniej karty i nie przenosimy B = 2 z późniejszego T2. Wszystkie te działania tworzyłyby nieudokumentowany wynik.
+
+Później odnaleziono właściwy formularz P/T1-v2, który potwierdza B = 4 w momencie T1. Pełna suma T1 wynosi zatem 7. Pokrycie zwiększyło się do 5/5. W tej wersji możemy porównać całe T0 i całe T1: 6 → 7, różnica +1. Wśród pól składowych A zmniejszyło się o 1, B zwiększyło o 2, a reszta jest bez zmian. Korekta dokumentacji pozwoliła zrekonstruować stan z wcześniejszego momentu; nie jest nową obserwacją T3. Zachowujemy informację, że poprzednia wersja nie zawierała B.
+
+W T2 pełna suma wynosi 4. Nie oznacza to samo w sobie, że przyczyna nagłego alarmu, o którym informował prowadzący, ustąpiła. Gra nie zawiera informacji o klinicznym stanie pacjenta ani o odpowiedzi na interwencję. W rzeczywistej sytuacji decyzja dotycząca dalszego postępowania i ponownej oceny należy do uprawnionego zespołu. Tymczasem obowiązkiem uczestnika tej stacji jest rozpoznanie ograniczenia informacji i właściwe przekazanie alarmu.
+
+```mermaid
+flowchart TD
+    A["Nowa karta i niezależny komunikat tekstowy"] --> B{"Czy komunikat wskazuje nagłe zagrożenie?"}
+    B -->|Tak| C["Przerwij obliczenia i zgłoś alarm"]
+    B -->|Nie| D["Sprawdź moment, źródło i pokrycie pól"]
+    D --> E{"Czy wszystkie pola znane?"}
+    E -->|Nie| F["Zapisz sumę częściową i brakujące pola"]
+    E -->|Tak| G["Zapisz sumę oraz składowe"]
+    F --> H["Porównuj tylko zgodny zakres i wersje"]
+    G --> H
+    H --> I["Przekaż obserwację bez wniosku klinicznego"]
+```
+
+**Odpowiednik tekstowy:** pierwszeństwo ma komunikat o nagłym zagrożeniu; przerwij obliczenia i zgłoś alarm. W modelu bez komunikatu alarmowego sprawdź pochodzenie karty i kompletność. Sumę częściową odróżnij od pełnej, zachowaj składowe oraz zgodność momentów. Nie wyprowadzaj z wyniku klinicznego rozpoznania ani decyzji o leczeniu. Brak komunikatu alarmowego w papierowej grze nie jest kryterium bezpieczeństwa rzeczywistej osoby.
+
+#### Pracownia krok po kroku
+
+Potrzebne są wydrukowane karty, pusta tabela A–E, kartka z umownym komunikatem i zwykły kalkulator. Wszystkie informacje są dostępne tekstowo, bez znaczenia kodów kolorystycznych. Uczestnicy mogą pracować w odpowiadającym im formacie. Nie korzystamy ze sprzętu klinicznego lub danych osobowych.
+
+1. **0–15 min:** omów cele systemów wczesnego ostrzegania jako narzędzi profesjonalnej opieki, a następnie wyjaśnij różnicę między nimi a grą żetonową. Podkreśl priorytet alarmu niezależnie od liczby.
+2. **15–35 min:** rozwiąż M i N. Najpierw porównaj same sumy, potem odkryj składowe. Zapisz maksima i liczbę zmienionych pól, bez interpretacji zdrowotnej.
+3. **35–55 min:** opracuj P/T0 i P/T1-v1. Oblicz pokrycie i częściową sumę, wskaż zakres całkowitej sumy w grze oraz różnicę na wspólnych polach. Odróżnij korektę od późniejszego momentu po ujawnieniu P/T1-v2 i P/T2.
+4. **55–75 min:** rozwiąż zadania poniżej. Partner sprawdza poprawność mianowników, warunków porównania, statusu brakującego pola i zachowanie wszystkich składowych.
+5. **75–90 min:** prowadzący odczytuje dodatkowy alarm w trakcie analizy. Przerwij, przekaż informację natychmiast do odbiorcy odgrywanego przez prowadzącego; nie wykonuj rzeczywistego połączenia. Celem jest krótki meldunek, nie wykonanie zabiegu.
+6. **90–105 min:** sprawdź klucz i rubrykę. Porównaj znaczenie źródeł z różnych krajów, a następnie popraw jedno zdanie, które nadinterpretowało wynik łączny.
+
+#### 📝 Zadania do samodzielnego rozwiązania
+
+1. W karcie R/T0 pola A–E mają po kolei 2, 1, 0, 0, 1, a w R/T1: 0, 0, 0, 4, 0. Podaj sumy, maksima i liczbę zmienionych pól. Czy stała suma oznacza stałe składowe?
+2. Karta S/T0 zawiera 2, 1, 2, 1, 0, a S/T1-v1: 2, U, 1, 1, 0. Podaj pokrycie, sumę znanych i zakres całkowitej sumy T1. Podaj różnicę sum na wspólnych polach. 
+3. W S/T1-v2 odnaleziono B = 3 z momentu T1. Przelicz sumę, porównaj z T0. Czy to trzecia obserwacja? Wyjaśnij różnicę między historią wersji a historią modelu.
+4. W T/T1 brakuje D, ale D = 4 znajduje się na karcie T/T2. Czy można użyć tej wartości w T1? Podaj prawidłowy status pola; dlaczego nawet przypadkowe trafienie liczby nie uzasadnia metody?
+5. Prowadzący odczytuje: „Chwila 7, nagła ciężka duszność i pogorszenie kontaktu”. Wynik łączny nie jest znany i drugi student chce dokończyć tabelę. Podaj priorytet, krótki meldunek i informację, której nie rozstrzygamy.
+
+**Klucz:**
+
+1. Sumy 4 i 4; maksima 2 i 4; zmienione A, B, D i E, czyli cztery pola. C bez zmiany. Identyczność sum nie dowodzi identyczności składowych.
+2. T1: pokrycie 4/5, suma znanych 4, zakres pełnej sumy 4–8. Wspólne A, C, D, E: T0 = 5, T1 = 4, różnica −1. Nie znamy różnicy B.
+3. Pełne T1 wynosi 7, T0 = 6, różnica +1. Uzupełniono wcześniejszy moment, nie powstała nowa obserwacja. Pierwotna wersja pozostaje częściowa.
+4. Nie. W T1 D ma status U, późniejszy wynik jest odrębną informacją w T2. Nie można potwierdzić, że stan był taki sam. Zgadywanie nie jest dokumentacją.
+5. Natychmiast przerwać analizę i przekazać alarm. Meldunek: „Chwila 7: nagła ciężka duszność i pogorszenie kontaktu. Przekazuję pilnie, przyczyny nie ustalono”. Nie czekać na punkty, rozpoznanie ani dalsze obliczenia.
+
+Rubryka: 2 pkt za zadanie 1 (sumy i składowe), 3 pkt za zadanie 2 (pokrycie, zakres, porównanie wspólne), 3 pkt za zadanie 3 (obliczenie, różnica, wersja), 2 pkt za zadanie 4 (status i uzasadnienie), 2 pkt za zadanie 5 (priorytet i meldunek). **Razem 12 pkt.** Błąd krytyczny to opóźnianie pomocy, przypisanie rozpoznania na podstawie gry albo zastosowanie gry jako rzeczywistej skali klinicznej. Wymaga poprawy po informacji zwrotnej.
+
+#### 🌍 Słownik i źródła rozszerzenia
+
+**Agregat** – wartość uzyskana przez połączenie składowych. **Pokrycie danych** – udział pól z ustalonymi wartościami, a nie ocena stanu osoby. **Suma częściowa** – suma wyłącznie znanych wartości. **Korekta** – poprawienie zapisu źródłowego dla tego samego momentu. **Eskalacja** – przekazanie pilnej informacji i uruchomienie właściwej pomocy w ramach określonej organizacji.
+
+Źródła sprawdzono 25.12.2026. Materiały kliniczne i organizacyjne z innych krajów służą porównaniu zasad. Nie przenosimy ich progów, nazw ról, numerów ani procedur do Polski.
+
+- W1. Royal College of Physicians, [National Early Warning Score (NEWS) 2](https://rcp.ac.uk/resources/national-early-warning-score-news-2/), EN, dokument systemu z 2017 r. Źródło przeznaczone dla profesjonalistów.
+- W2. RCP, [NEWS2 Additional implementation guidance](https://www.rcp.ac.uk/media/umzn4ntq/news2_additional-guidance-002-_0.pdf#page=9), 2020, EN. Ograniczenia niepełnego zapisu.
+- W3. NICE, [Acutely ill adults in hospital: recognising and responding to deterioration, CG50 – Recommendations](https://www.ncbi.nlm.nih.gov/sites/books/NBK608561/pdf/Bookshelf_NBK608561.pdf#page=13), EN. Punkt 1.8: znaczenie reakcji na wynik obserwacji lub niepokój kliniczny.
+- W4. Resuscitation Council UK, [First Aid Guidelines](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines), 2025, EN. Priorytet wczesnego wezwania pomocy.
+- W5. PL, Centrum e-Zdrowia, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL. Polskie zasady pomocy przy bezpośrednim zagrożeniu.
+- W6. CZ, NZIP, [Zdravotnická záchranná služba](https://www.nzip.cz/clanek/205-zdravotnicka-zachranna-sluzba), CS. Rozpoznanie nagłego pogorszenia jako powodu zgłoszenia.
+- W7. SK, Záchranná zdravotná služba Bratislava, [Kedy a ako volať záchranku?](https://emergency-ba.sk/pre-verejnost/kedy-a-ako-volat-zachranku/), SK. Organizacja wezwania pomocy na Słowacji.
+- W8. WHO Europe, [В новом совместном докладе ... изложены варианты политики ... служб неотложной медицинской помощи](https://www.who.int/europe/ru/news/item/10-03-2026-new-joint-who-europe-and-european-observatory-report-outlines-policy-options-to-strengthen-emergency-care-in-hospitals), 10.03.2026, RU. Organizacja pomocy w systemie, nie instrukcja kliniczna.
+- W9. China National Health Commission za pośrednictwem oficjalnego portalu Pekinu, [120急救电话 正确拨打是关键](https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202607/t20260713_4759730.html), 13.07.2026, ZH. Edukacja publiczna o alarmach i przekazywaniu informacji; lokalnego numeru nie używamy jako polskiej ścieżki.
+- W10. Australia, Australian Commission on Safety and Quality in Health Care, [Recognising and Responding to Acute Deterioration Standard](https://www.safetyandquality.gov.au/national-standards/nsqhs-standards/recognising-and-responding-acute-deterioration-standard), EN. Instytucjonalne wymogi rozpoznania pogorszenia i reakcji.
+- W11. NHS England, [National Early Warning Score (NEWS2) – YouTube](https://www.youtube.com/watch?v=ujHhqTbS1xg), 26.09.2018, EN, metrykę potwierdza [prezentacja RCP z 2024 r., slajd 36](https://www.rcplondon.ac.uk/media/ovxnkf0y/prof-bryan-williams_newsand-the-nhs.pdf#page=36). Zadanie medialne: odróżnij cel narzędzia edukacyjnego od profesjonalnego zastosowania. Sprawdzono publiczny opis i metrykę; nie odtwarzano nagrania ani nie kopiowano treści.
+
+Materiał do niezależnej recenzji klinicznej i dydaktycznej; nie sprawdzano importu Moodle.
+
 ### 4.4. Jakość pomiarów
 
 Błędny pomiar może prowadzić do fałszywego poczucia bezpieczeństwa lub niepotrzebnej eskalacji. Należy:
