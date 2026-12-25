@@ -694,6 +694,105 @@ Należy sprawdzić, czy wpis nie zawiera niejednoznacznych skrótów, błędów 
 
 Podmiot może monitorować jakość dokumentacji poprzez audyt losowych wpisów, ocenę kompletności, analizę opóźnień, liczbę korekt, błędy identyfikacji i zgodność zapisów z procedurami. Audyt powinien służyć poprawie systemu, a nie jedynie wyszukiwaniu winnych. Wyniki powinny prowadzić do konkretnych działań: aktualizacji formularza, szkolenia, zmiany procesu lub poprawy ergonomii systemu.
 
+#### 📋 16.6.A. Audyt kompletności: odsetek poprawnych pól a odsetek wpisów bez braków
+
+**Cel dydaktyczny:** uczestnik potrafi zdefiniować jednostkę audytu, odróżnić kompletność pól od kompletności całego wpisu, rozpoznać pola warunkowo wymagane, obliczyć wskaźnik na właściwym mianowniku i zaplanować uczciwe powtórzenie oceny po zmianie formularza. Czas orientacyjny 60 minut. Ćwiczenie dotyczy pustych papierowych metryk oznaczonych literami i nie wykorzystuje dokumentacji rzeczywistych pacjentów, danych zdrowotnych, numerów identyfikacyjnych, obrazów lub systemów klinicznych. Nie ustalamy zakresu obowiązków prawnych danej placówki ani nie udzielamy porad. Fikcyjne reguły służą wyłącznie nauce metodologii.
+
+##### 1. Dwie różne miary odpowiadają na dwa różne pytania
+
+W badaniu neurologicznym informacje przekazywane w zapisie mogą dotyczyć między innymi zakresu badania, czasu powstania obserwacji, źródła, ograniczeń i wniosków. Odpowiedzialne dokumentowanie musi uwzględniać rzeczywiste warunki, w których zaistniała obserwacja. W sytuacji nagłej bezpieczeństwo osoby ma pierwszeństwo przed uzupełnianiem formularzy. Brak danych nie dowodzi, że danego zjawiska nie było, a obecność tekstu w dokumencie nie dowodzi, że opisana czynność została wykonana poprawnie. Audyt jakości może wskazać luki w zapisie, ale nie powinien automatycznie przypisywać ich przyczyny pojedynczej osobie.
+
+W raportach o jakości danych WHO zwraca uwagę na kompletność, terminowość i zgodność informacji. Kompletność jest wieloznaczna: może dotyczyć liczby oczekiwanych raportów, które faktycznie są dostępne, albo poszczególnych wymaganych pól w raportach. Wytyczne brytyjskiego HQIP dotyczące audytów klinicznych podkreślają znaczenie zdefiniowania zakresu i sposobu zbierania danych oraz udokumentowania metody potrzebnego do późniejszego powtórzenia oceny. Materiały te wspierają rozumienie metodologii, nie określają konkretnych polskich wymogów dla danego rodzaju dokumentacji.
+
+W naszej pracowni użyjemy dwóch miar. Pierwsza to udział spełnionych wymagań wśród wszystkich ocenialnych i mających zastosowanie pól. Druga to udział wpisów, w których wszystkie właściwe pola oceniono pozytywnie. Miary nie są zamienne. Możliwe jest, że w zespole dziesięciu zapisów brakuje jednego pola w każdym dokumencie, a pozostałe są kompletne. Wysoki odsetek prawidłowych pól może wtedy współistnieć z niskim odsetkiem całkowicie kompletnych dokumentów. Możliwe jest także, że wszystkie braki skupiają się w jednym dokumencie, a pozostałe są kompletne. W obu sytuacjach suma braków może być taka sama, lecz ich rozmieszczenie i typ potrzebnej reakcji organizacyjnej są odmienne.
+
+Przed rozpoczęciem zadania ustalamy znaczenie słów. Kompletne pole oznacza, że w fikcyjnym formularzu znajduje się wymagany, czytelny zapis o określonej treści. Nie oznacza automatycznie, że jest prawdziwy. Poprawność merytoryczną i zgodność ze źródłem należałoby w audycie rzeczywistym rozpatrzeć osobno. Pole zapisane jako „nie oceniono” może być kompletnym zapisem stanu, jeśli wymaganiem było podanie statusu, ale nie jest kompletne, jeśli wymaganiem był rzeczywisty wynik oceny. Właśnie dlatego kryterium trzeba zdefiniować przed przeglądem, a nie już po zobaczeniu tabeli.
+
+##### 2. 🔎 Papierowy przykład dwóch rozkładów
+
+Cztery karty mają po cztery wymagane metryki A – czas zapisu, B – kontekst, C – status obserwacji oraz D – pochodzenie informacji. To wyłącznie umowne nazwy pól. W tabeli plus oznacza spełnienie naszej lokalnej reguły dydaktycznej, minus potwierdzony brak wymaganego wpisu. Nie przedstawiamy żadnych rzeczywistych informacji medycznych. Rozpatrzmy dwa zbiory o identycznej liczbie pól.
+
+| Karta | Zbiór I: A B C D | Zbiór II: A B C D |
+|---|---|---|
+| K1 | − + + + | − − − − |
+| K2 | + − + + | + + + + |
+| K3 | + + − + | + + + + |
+| K4 | + + + − | + + + + |
+
+W obu zbiorach łącznie mamy 16 wymaganych pól, 12 plusów i cztery minusy. Kompletność pól wynosi 12/16, czyli 75 procent. W zbiorze I nie ma ani jednej karty z czterema plusami: wskaźnik kompletnych wpisów wynosi 0/4. W zbiorze II trzy karty są w pełni kompletne: 3/4, czyli 75 procent. Nie wolno oznaczać obu liczb tym samym skrótem bez wyjaśnienia, jak je policzono.
+
+Rozkład według metryk także niesie dodatkową informację. W zbiorze I każda z czterech kolumn ma po jednym minusie; w zbiorze II również każda kolumna ma dokładnie jeden minus. Zwykłe zestawienie kolumn zatem nie pozwala odróżnić skupienia braków w jednym wpisie od rozproszenia ich po czterech wpisach. Aby rozróżnić te warianty, trzeba zachować anonimowy wiersz odpowiadający jednemu dokumentowi lub jego bezpieczny zagregowany odpowiednik. W prawdziwym audycie szczegółowość danych i dostęp dobiera się zgodnie z uprawnieniami i zasadą minimalizacji; nie potrzebujemy publicznie udostępnianej tabeli ze szczegółami osób.
+
+Nie ma podstaw do automatycznego wyboru przyczyny obserwowanego rozkładu. Zbiór II może sugerować potrzebę sprawdzenia źródła jednego wpisu, ale nie wiemy, czy problemem był formularz, przerwanie pracy, brak możliwości odtworzenia danych lub inne okoliczności. Zbiór I może być wskazówką do sprawdzenia organizacji procesu, jednak również nie przesądza o przyczynach. Wnioski o działaniach powinny wynikać z dodatkowej weryfikacji, a nie z samych procentów.
+
+##### 3. Pola warunkowe i wpisy niedostępne
+
+Dodajemy do ćwiczenia piąte pole E. Jest wymagane tylko wtedy, gdy karta zawiera znacznik W. Gdy wiadomo, że W nie występuje, E ma status N — nie dotyczy. Gdy nie znamy statusu W, nie umiemy określić zastosowania E i zapisujemy znak zapytania. Nie dopisujemy automatycznie minusa ani plusa. Gdy dokument źródłowy jest niedostępny, również oznaczamy nieweryfikowalność. W tym ćwiczeniu nie jest to potwierdzony brak wymaganej treści.
+
+| Karta | A | B | C | D | E | Status W |
+|---|---|---|---|---|---|---|
+| K5 | + | + | + | + | N | nie |
+| K6 | + | + | + | + | − | tak |
+| K7 | + | + | + | + | + | tak |
+| K8 | + | + | + | + | ? | nieustalony |
+
+W 16 podstawowych polach wszystkie wymagania są spełnione. Dwa dodatkowe pola mają ustalone zastosowanie i ocenę: E w K6 i K7. Jedno z nich jest spełnione. Wskaźnik pól wśród ustalonych, mających zastosowanie wynosi 17/18, około 94,4 procent. E w K5 nie dotyczy, E w K8 jest nieustalone, oba stany trzeba ujawnić osobno. Prawidłowo kompletne wpisy K5 i K7 to dwa z czterech planowanych wpisów. K6 jest niekompletny, K8 ma status nieustalony. Wśród trzech wpisów dających się rozstrzygnąć odsetek wynosi 2/3, a w całym zbiorze po wyjaśnieniu K8 logicznie mógłby wynieść 2/4 albo 3/4. Ta prosta granica nie jest przedziałem ufności, tylko opisem możliwości po ustaleniu jednego niewiadomego stanu w ćwiczeniu. Nie ukrywa problemu brakującego pola.
+
+Jeżeli po zmianie formularza E staje się obowiązkowe dla wszystkich kart, nie można wprost porównać 17/18 z nowym odsetkiem, nie informując o zmianie kryterium. W powtórnym audycie można opisać porównywalne wspólne pola A–D oraz osobno późniejsze rozszerzenie. Rzeczywista poprawa jakości dokumentu nie wynika z samego zwiększenia liczby kolumn, zredukowania wymagań lub usunięcia niepełnych dokumentów z rejestru.
+
+~~~mermaid
+flowchart TD
+ A["Ustal jednostkę, zakres i kryterium"] --> B["Sprawdź wymagane pola"]
+ B --> C{"Pole ma zastosowanie?"}
+ C -->|"Nie"| D["N: poza mianownikiem, ujawnij"]
+ C -->|"Nieustalone"| E["Stan nieustalony, ujawnij"]
+ C -->|"Tak"| F{"Dowód spełnienia dostępny?"}
+ F -->|"Tak"| G["Oceń plus lub minus"]
+ F -->|"Niepewne"| E
+ G --> H["Policz pola i kompletne wpisy osobno"]
+ D --> H
+ E --> H
+ H --> I["Zaplanuj sprawdzalną poprawę i powtórz ocenę"]
+~~~
+
+**Alternatywa tekstowa:** zdefiniuj pola, oznacz zastosowanie warunkowe, sprawdź dostępność i ocenialność, policz dwa różne wskaźniki i ujawnij braki. Sprawdź ponownie, czy metody są porównywalne.
+
+##### 4. ✏️ Samodzielna praktyka
+
+**A.** W pięciu kartach po cztery wymagane pola zapisano odpowiednio 4, 3, 3, 4 i 2 plusy. Oblicz kompletność pól i kompletnych wpisów. Czy można z tego ustalić, której metryki brakuje najczęściej? Uzasadnij.
+
+**B.** W innym zbiorze pięciu kart odnotowano 4, 4, 4, 4 i 0 plusów. Oblicz oba wskaźniki. Porównaj z A oraz określ, czy suma braków zmieniła się. Zaproponuj jedno pytanie organizacyjne, nie przypisując przyczyny pracownikom.
+
+**C.** Cztery karty mają kompletne pola A i B. Pole C jest wymagane przy znaczniku W. Dla kart zapisano kolejno: W tak i C plus; W tak i C minus; W nie i C nie dotyczy; W nieustalony i C nieustalone. Podaj licznik i mianownik pól ocenialnych, liczbę kompletnych wpisów, liczbę wpisów niekompletnych i liczbę wpisów nierozstrzygniętych. Czy brak W jest równoznaczny ze stanem W nie?
+
+**D.** W fikcyjnym zespole po wprowadzeniu nowej metryki raportowano „poprawa jakości z 80 do 90 procent”, lecz pierwszy wskaźnik dotyczył pól, drugi kompletnych wpisów, a niektóre dokumenty pominięto z powodu niedostępności. Zapisz krótki neutralny komentarz wyjaśniający, dlaczego te wartości nie są bezpośrednio porównywalne. Zaproponuj sposób powtórnej oceny przy wspólnej definicji, bez dostępu do realnych danych. W razie rzeczywistego nagłego pogorszenia dokumentowanie nie powinno opóźniać pilnej pomocy medycznej.
+
+##### 5. Klucz i rubryka
+
+**A.** 16/20 = 80 procent pól, 2/5 = 40 procent wpisów. Same sumy wierszy nie pozwalają zidentyfikować najbardziej brakującej kolumny. **B.** 16/20 = 80 procent pól, 4/5 = 80 procent wpisów; liczba braków nadal wynosi cztery. Pytanie organizacyjne: czy w obu podzbiorach przyczyna niedostępności metryki była taka sama, a źródło dokumentów dostępne na tych samych zasadach? **C.** Osiem podstawowych plusów, dwa dodatkowe ocenialne pola, jedno spełnione: 9/10. Dwa kompletne wpisy, jeden niekompletny, jeden nierozstrzygnięty. Braku znacznika nie utożsamiamy z jego potwierdzoną nieobecnością. Udział kompletności wśród rozstrzygniętych wpisów wynosi 2/3; wśród wszystkich planowanych mamy 2/4 potwierdzone z jednym nieustalonym. **D.** Przykład: „Raport zestawia dwie miary o innych mianownikach i innym zakresie, a liczba pominiętych dokumentów nie została opisana. Nie można z tych wartości wyprowadzić poprawy. Należy ustalić wspólny zakres pól, mianowniki, sposób próbkowania i status niedostępnych kart, po czym powtórzyć oba obliczenia i raportować brak osobno.”
+
+| Kryterium | Pkt |
+|---|---:|
+| A: właściwe dwa mianowniki, rachunek, ograniczenie | 3 |
+| B: rachunek i rozkład, neutralne pytanie organizacyjne | 3 |
+| C: warunkowość, ocena i nierozstrzygnięty status | 3 |
+| D: porównywalność, plan i bezpieczeństwo | 3 |
+
+Maksimum 12 pkt, proponowane zaliczenie 9 pkt. Krytyczny błąd polega na rekomendowaniu usunięcia lub fałszowania braków, dostępu do nieuprawnionych danych albo odkładania pilnej pomocy do zakończenia dokumentowania. Wymaga poprawy niezależnie od punktów. Próg jest wyłącznie edukacyjny.
+
+##### 6. 🌍 Materiały i słownik
+
+- [WHO: Data quality assurance, module 2](https://www.who.int/publications/i/item/9789240047389) — źródło międzynarodowe, angielski, 2023; rozróżnienie wymiarów jakości.
+- [WHO: Analysis and Use of Health Facility Data](https://www.who.int/docs/default-source/documents/ddi/facilityanalysisguidance-integratedhealthsservices.pdf) — angielski, 2019; kompletność formularzy i elementów danych.
+- [HQIP: Best Practice in Clinical Audit](https://www.hqip.org.uk/wp-content/uploads/2020/05/FINAL-Best-Practice-in-Clinical-Audit-2020.pdf) — Wielka Brytania, angielski, 2020; dobór kryteriów i powtórzenie metody.
+- [Rzecznik Praw Pacjenta: elektroniczna dokumentacja a bezpieczeństwo](https://www.gov.pl/web/rpp/elektroniczna-dokumentacja-medyczna-moze-zwiekszyc-bezpieczenstwo-pacjenta) — Polska, polski; informacja instytucjonalna o ciągłości opieki, nie konkretna interpretacja prawna ćwiczenia.
+- 🎬 [Royal College of Pathologists: Clinical audit, getting it right for quality improvement](https://www.youtube.com/watch?v=cv15OSWdbaQ) — Wielka Brytania, angielski, 28.05.2019; wykład Dr Jumoke Sule o audycie i zmianie.
+- [NELFT NHS: Clinical Audit at NELFT](https://www.youtube.com/watch?v=DnUf_Ie7c2E) — Wielka Brytania, angielski, 25.07.2022; materiał organizacyjny. Nagranie można zastąpić opisem i źródłami pisanymi.
+
+Linki potwierdzono w wynikach wyszukiwania 25.12.2026. Nagrania nie zostały pobrane ani kopiowane; pozostałych regionów nie uzupełniano niezweryfikowanymi adresami.
+
+**Słownik:** jednostka audytu — to, co jest liczone jako jeden element; mianownik — liczba elementów objętych określoną miarą; pole warunkowe — pole wymagane tylko przy określonym stanie; brak — stan wymagający osobnego odnotowania; wskaźnik kompletnych wpisów — udział dokumentów z kompletem wymaganych i ocenialnych pól zgodnie z ustalonym kryterium. Wniosek: podanie procentu bez jednostki, zakresu i statusu braków nie wystarcza do rzetelnej oceny jakości.
+
 ---
 
 ## 17. Przykłady praktyczne
