@@ -2170,7 +2170,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.4. Charyzmat służby
 - Plik: `38_04_charyzmat_sluzby.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_04_charyzmat_sluzby.md)
 
 #### 38.5. Charyzmat miłosierdzia
 - Plik: `38_05_charyzmat_milosierdzia.md`
