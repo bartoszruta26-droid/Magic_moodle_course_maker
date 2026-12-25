@@ -4219,7 +4219,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.3. Modlitwa konsekracyjna
 - Plik: `74_03_modlitwa_konsekracyjna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (545 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](74_03_modlitwa_konsekracyjna.md)
 
 #### 74.4. Diakonat
 - Plik: `74_04_diakonat.md`
