@@ -1866,7 +1866,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.4. Możliwość udzielenia chrztu przez inną osobę w sytuacji konieczności
 - Plik: `32_04_mozliwosc_udzielenia_chrztu_przez_inna_osobe_w_sytuacji_koniecznosci.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_04_mozliwosc_udzielenia_chrztu_przez_inna_osobe_w_sytuacji_koniecznosci.md)
 
 #### 32.5. Chrzest dziecka i chrzest osoby dorosłej
 - Plik: `32_05_chrzest_dziecka_i_chrzest_osoby_doroslej.md`
