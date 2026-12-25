@@ -1,0 +1,71 @@
+::PULM_06_08_01_UNIA::W fikcyjnej kohorcie A ma 4 osoby, B ma 4 osoby, oba składniki wystąpiły u 2 osób. Ile osób ma przynajmniej jedno zdarzenie? {
+=6#Odejmujemy dwie wspólne osoby od sumy ośmiu.
+~8#Ta suma podwójnie liczy osoby wspólne.
+~2#To liczba osób z oboma składnikami.
+}
+
+::PULM_06_08_02_SKLADNIKI::Jeśli dwie osoby mają A i B, ile zapisów składników dotyczących tych dwóch osób jest możliwych przy jednokrotnym liczeniu każdego składnika? {
+=4#Każda z dwóch osób wnosi po dwa składniki.
+~2#To liczba osób, nie składników.
+~1#Nie ma podstaw do liczenia całego zbioru jako jednej osoby.
+}
+
+::PULM_06_08_03_MIANOWNIK::W 12 kartach potwierdzono 6 zdarzeń. Jaki jest odsetek potwierdzony w całej kohorcie? {
+=50 procent#Sześć podzielone przez dwanaście.
+~60 procent#To wynik przy mianowniku 10.
+~66,7 procent#To górna logiczna granica, jeśli dwie karty nieustalone miały zdarzenia.
+}
+
+::PULM_06_08_04_ROZSTRZYGNIETE::Przy 6 zdarzeniach i 4 potwierdzonych brakach, jaki jest odsetek wśród rozstrzygniętych kart? {
+=60 procent#Wśród dziesięciu rozstrzygniętych kart sześć ma zdarzenie.
+~50 procent#To odsetek potwierdzony przy mianowniku dwanaście.
+~40 procent#To udział potwierdzonych braków w dziesięciu kartach.
+}
+
+::PULM_06_08_05_GRANICE::Kohorta ma 12 kart, 6 potwierdzonych zdarzeń i 2 nieustalone statusy. Jaki jest opisowy zakres logiczny udziału zdarzeń? {
+=50 do około 66,7 procent#Dolna granica liczy sześć zdarzeń, górna warunkowo osiem.
+~0 do 100 procent#Potwierdzone zdarzenia i braki ograniczają możliwy zakres.
+~Dokładnie 60 procent#To odsetek wśród rozstrzygniętych, nie zakres całej kohorty.
+}
+
+::PULM_06_08_06_PIERWSZE::W karcie A wystąpiło w dniu 6, B w dniu 9. Który dzień jest pierwszym zdarzeniem punktu A lub B? {
+=Dzień 6#Pierwszym zdarzeniem jest wcześniejszy składnik.
+~Dzień 9#Drugie zdarzenie nie zastępuje wcześniejszego.
+~Dzień 15#Nie sumujemy czasów wystąpienia składników.
+}
+
+::PULM_06_08_07_BRAK_A::Brak pomiaru A, ale B potwierdzono w dniu 3. Jaki jest status fikcyjnego punktu A lub B? {
+=Zdarzenie potwierdzone#Wystarcza jeden potwierdzony składnik.
+~Brak zdarzenia#Potwierdzone B przeczy temu wnioskowi.
+~A wynosi zero#Brak pomiaru nie jest wartością liczbową.
+}
+
+::PULM_06_08_08_KONIEC::Karta bez potwierdzonych zdarzeń ma ostatni kontakt w dniu 7, a okno kończy się dnia 12. Co można zapisać? {
+=Status do dnia 12 nieustalony#Nie znamy późniejszego okresu.
+~Potwierdzony brak zdarzeń do dnia 12#Nie ma obserwacji obejmującej całe okno.
+~Pewne zdarzenie w dniu 8#Brak danych nie potwierdza konkretnego zdarzenia.
+}
+
+::PULM_06_08_09_POKRYCIE::W 12 kartach status końcowy ustalono dla 10. Jaki udział kart ma ustalony status? {
+=Około 83,3 procent#Dziesięć podzielone przez dwanaście.
+~100 procent#Dwa statusy pozostają nieustalone.
+~60 procent#To odsetek zdarzeń w rozstrzygniętych kartach w innym pytaniu.
+}
+
+::PULM_06_08_10_PUNKTY::Raport R1 opisuje zmianę FVC, R2 opisuje A lub B. Czy oba wyniki są automatycznie zamienne? {
+=Nie#Odpowiadają na odmienne pytania i mogą mieć odmienne mianowniki.
+~Tak, jeśli mają tę samą kohortę#Wspólna populacja nie utożsamia definicji punktu końcowego.
+~Tak, jeśli liczby są podobne#Zbieżność wartości nie potwierdza tożsamości definicji.
+}
+
+::PULM_06_08_11_CZAS::Czy logiczny zakres 50 do 66,7 procent z prostego licznika jest krzywą przeżycia? {
+=Nie#Zakres opisuje skrajne możliwości brakujących statusów, nie analizę czasu do zdarzenia.
+~Tak#Brakuje metodologii i informacji o czasie obserwacji.
+~Tak, jeśli zakres ma dwie granice#Dwie granice nie tworzą krzywej przeżycia.
+}
+
+::PULM_06_08_12_INTERPRETACJA::Które zdanie jest prawidłowe w raporcie tego ćwiczenia? {
+=Odnotowano odsetek potwierdzonych zdarzeń i nieustalone statusy; nie rozstrzygano skuteczności terapii.#To opis ograniczony do fikcyjnych danych.
+~Wszystkie osoby bez końcowego pomiaru wyleczono.#Brak wyniku nie pozwala wnioskować o zdrowiu.
+~Punkt złożony dowodzi działania konkretnego leku.#Model nie pozwala ustalić skuteczności leczenia.
+}
