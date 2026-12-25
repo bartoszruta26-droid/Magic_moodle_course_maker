@@ -3706,7 +3706,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.10. Choroby terminalne
 - Plik: `63_10_choroby_terminalne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_10_choroby_terminalne.md)
 
 #### 63.11. Ból i cierpienie
 - Plik: `63_11_bol_i_cierpienie.md`
