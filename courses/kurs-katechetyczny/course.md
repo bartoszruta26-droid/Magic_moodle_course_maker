@@ -5824,7 +5824,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.5. Modlitwa chrześcijańska
 - Plik: `108_05_modlitwa_chrzescijanska.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (515 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](108_05_modlitwa_chrzescijanska.md)
 
 #### 108.6. Chrzest 1213–1284
 - Plik: `108_06_chrzest_1213_1284.md`
