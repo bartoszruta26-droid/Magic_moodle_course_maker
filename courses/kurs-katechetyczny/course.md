@@ -3826,7 +3826,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 64.2. Godność osoby umierającej
 - Plik: `64_02_godnosc_osoby_umierajacej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](64_02_godnosc_osoby_umierajacej.md)
 
 #### 64.3. Terapia proporcjonalna i nieproporcjonalna
 - Plik: `64_03_terapia_proporcjonalna_i_nieproporcjonalna.md`
