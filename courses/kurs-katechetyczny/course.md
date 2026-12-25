@@ -5103,7 +5103,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.14. Metodyka katechezy sakramentalnej i opracowywanie konspektów
 - Plik: `93_14_metodyka_katechezy_sakramentalnej_i_opracowywanie_konspektow.md`
-- Status: do opracowania — ścieżka formacyjna: katechety.
+- Status: opracowanie praktyczne (594 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: katechety. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](93_14_metodyka_katechezy_sakramentalnej_i_opracowywanie_konspektow.md)
 
 
 #### 93.15. Ochrona małoletnich, etyka, granice kompetencji i współpraca duszpasterska
