@@ -1141,7 +1141,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.1. Obrządek Marii Magdaleny — interpretacja źródłowa
 - Plik: `19_01_obrzadek_marii_magdaleny_interpretacja_zrodlowa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_01_obrzadek_marii_magdaleny_interpretacja_zrodlowa.md)
 
 #### 19.2. Miłość, wierność i troska o cierpiących
 - Plik: `19_02_milosc_wiernosc_i_troska_o_cierpiacych.md`
