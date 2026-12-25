@@ -5321,7 +5321,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.5. Rozmowa o wartościach i wierze
 - Plik: `93_05_rozmowa_o_wartosciach_i_wierze.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](93_05_rozmowa_o_wartosciach_i_wierze.md)
 
 #### 93.6. Analiza sytuacji konfliktowych
 - Plik: `93_06_analiza_sytuacji_konfliktowych.md`
