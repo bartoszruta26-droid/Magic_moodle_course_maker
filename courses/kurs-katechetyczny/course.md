@@ -1132,7 +1132,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.10. Analiza Ksiąg IVa i XIV Kościoła Domowego
 - Plik: `18_10_analiza_ksiag_iva_i_xiv_kosciola_domowego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji (brak pełnego tekstu IVa)
+- [Materiał praktyczny](18_10_analiza_ksiag_iva_i_xiv_kosciola_domowego.md)
 
 ### Rozdział 19. Trzy tradycje obrzędowe Kościoła Domowego
 - Plik: `19_00_trzy_tradycje_obrzedowe_kosciola_domowego.md`
