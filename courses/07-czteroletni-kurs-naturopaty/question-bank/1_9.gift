@@ -1,0 +1,71 @@
+::NAT_01_09_DEC_01::Fikcyjny test wykazał zgodność 18 z 20 powtórzeń. Co opisuje ten odsetek? {
+=90% zgodności w tych próbach.#Powtarzalność nie dowodzi trafności klinicznej.
+~90% skuteczności leczenia.#Nie badano skutków leczenia.
+~90% czułości dla choroby.#Brak danych o stanie klinicznym i metodzie odniesienia.
+}
+
+::NAT_01_09_DEC_02::W jednej grupie wykazano związek biomarkera z wynikiem, ale nie oceniono decyzji na jego podstawie. Czego nie wykazano? {
+=Użyteczności klinicznej na podstawie tych danych.#Związek nie dowodzi poprawy decyzji.
+~Możliwości zarejestrowania jakiejkolwiek cechy.#Opis dotyczy już pomiaru biomarkera.
+~Definitywnego braku przyszłej użyteczności.#Niepewność nie oznacza definitywnego wykluczenia.
+}
+
+::NAT_01_09_DEC_03::Ryzyko wyjściowe fikcyjnego zdarzenia wynosi 5 na 100, a stosunek ryzyka 2. Jakie jest ryzyko wynikające z założonego modelu? {
+=10 na 100.#Pięć razy dwa daje dziesięć.
+~7 na 100.#Stosunek ryzyka nie jest liczbą, którą dodaje się do ryzyka.
+~2 na 100.#Dwa jest stosunkiem, nie ryzykiem bezwzględnym.
+}
+
+::NAT_01_09_DEC_04::W modelu ryzyko rośnie z 12 na 100 do 18 na 100. Jaka jest bezwzględna różnica? {
+=6 punktów procentowych.#Osiemnaście minus dwanaście.
+~50 punktów procentowych.#Pięćdziesiąt procent to względny wzrost względem podstawy.
+~18 punktów procentowych.#To wartość końcowa, nie różnica.
+}
+
+::NAT_01_09_DEC_05::Model oceniono w jednej populacji. Co jest potrzebne, by rzetelnie ocenić jego zastosowanie w odmiennej populacji? {
+=Odpowiednie dane o trafności i niezależnej walidacji dla nowego kontekstu.#Reprezentatywności nie gwarantuje sama liczba danych.
+~Tylko zwiększenie liczby cyfr w raporcie.#Dokładność zapisu nie usuwa problemu przenoszenia.
+~Założenie, że podobny wiek zapewnia identyczną trafność.#Wiek nie rozstrzyga wszystkich różnic populacji.
+}
+
+::NAT_01_09_DEC_06::Wynik ujemny dotyczy trzech określonych cech. Który opis jest zgodny z zakresem informacji? {
+=Nie wykazano oznaczanych cech w zakresie zastosowanej metody.#Nie oznacza wykluczenia innych cech lub wszystkich zagrożeń.
+~Wykluczono wszystkie przyczyny dziedziczne.#Zakres testu jest węższy.
+~Nie ma potrzeby dalszej opieki.#Nie wynika to z ograniczonego wyniku.
+}
+
+::NAT_01_09_DEC_07::Materiał reklamowy wskazuje wielopokoleniową tradycję jako podstawę twierdzenia o skuteczności klinicznej. Co sprawdzić? {
+=Jakość badań nad konkretną metodą, populacją, korzyściami i szkodami.#Tradycja ma znaczenie kulturowe, lecz nie zastępuje badań.
+~Wyłącznie liczbę osób podających tę informację dalej.#Popularność nie dowodzi skuteczności.
+~Czy język reklamy brzmi naukowo.#Styl nie jest dowodem.
+}
+
+::NAT_01_09_DEC_08::Osoba chce zmienić leczenie po otrzymaniu konsumenckiego wyniku genetycznego. Jaka odpowiedź w granicach warsztatu jest właściwa? {
+=Wyjaśnić ograniczenia wyniku i skierować sprawę do właściwego specjalisty bez samodzielnej zmiany.#Bezpieczne przekazanie nie zastępuje oceny klinicznej.
+~Ustalić zmianę dawki na podstawie reklamy.#Brakuje wymaganej oceny i uprawnień.
+~Zastąpić leczenie tradycyjnym preparatem.#Użyteczność i ryzyko nie zostały ocenione.
+}
+
+::NAT_01_09_DEC_09::Dwie osoby wybierają różne formy wyjaśnienia tego samego wyniku. Co stanowi personalizację organizacyjną? {
+=Zapewnienie preferowanej dostępnej formy informacji.#Personalizacja nie musi wymagać dodatkowego testu.
+~Nakazanie dodatkowej analizy genetycznej obu osobom.#Nie uzasadniono takiego badania.
+~Użycie odmiennego rozpoznania dla każdej osoby.#Preferencja formy nie ustala diagnozy.
+}
+
+::NAT_01_09_DEC_10::Uczestnik korzysta z raportu zawierającego nazwę biomarkera, ale nie podano populacji ani decyzji, której ma dotyczyć. Co powinien zrobić? {
+=Nazwać brak kontekstu i zweryfikować pełny opis przed formułowaniem wniosków.#Kontekst jest częścią uzasadnienia użycia.
+~Uznać każdy pomiar biomarkera za równoważny.#Znaczenie zależy od zastosowania.
+~Uzupełnić brak na podstawie przypuszczeń.#Nie wymyślamy danych.
+}
+
+::NAT_01_09_DEC_11::Prowadzący chce sprawdzić, czy dobrze wyjaśnił osobie ograniczony wynik. Jak zastosować teach-back? {
+=Poprosić osobę o opisanie własnymi słowami sensu wyjaśnienia i doprecyzować niezrozumiały fragment.#Celem jest sprawdzenie komunikacji.
+~Ocenić znajomość medycznych terminów bez wyjaśnienia.#To nie mierzy jakości komunikatu.
+~Zadać pytanie sugerujące oczekiwaną odpowiedź.#Taka odpowiedź nie wskazuje samodzielnego zrozumienia.
+}
+
+::NAT_01_09_DEC_12::Do zadania edukacyjnego proponuje się załączenie prawdziwego raportu rodzinnego z wynikami genetycznymi. Co wybrać? {
+=Zastąpić go przygotowanym raportem fikcyjnym.#Do oceny umiejętności nie potrzeba prywatnych danych.
+~Wgrać raport do dowolnej usługi zewnętrznej.#Brak uzasadnienia i zgody na udostępnienie.
+~Usunąć tylko imię i załączyć pozostałe dane rodzinne.#Usunięcie imienia nie zapewnia ochrony prywatności.
+}
