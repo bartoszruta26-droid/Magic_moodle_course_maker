@@ -1057,7 +1057,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.12. Nabożeństwa i sakramentalia
 - Plik: `17_12_nabozenstwa_i_sakramentalia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (580 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](17_12_nabozenstwa_i_sakramentalia.md)
 
 #### 17.13. Modlitwa domowa a celebracja sakramentu
 - Plik: `17_13_modlitwa_domowa_a_celebracja_sakramentu.md`
