@@ -1,0 +1,71 @@
+::ENDO_06_07_01_status::Co oznacza E w warsztacie? {
+=Zdarzenie o nieustalonym początku#Nie jest potwierdzonym początkiem
+~Brak krwawienia#To nie jest etykieta nieobecności
+~Potwierdzony początek#Tę rolę ma P
+}
+
+::ENDO_06_07_02_odstep::Potwierdzone kolejne początki dni 5 i 32. Jaki odstęp? {
+=27 dni#Różnica numerów początków
+~28 dni#Nie liczymy wspólnego dnia dwukrotnie
+~32 dni#Numer dnia nie jest długością odstępu
+}
+
+::ENDO_06_07_03_trwanie::Pełny epizod od dnia 5 do 9 włącznie trwa {
+=5 dni#Oba końce zaliczone
+~4 dni#To różnica samych numerów
+~9 dni#Numer końca nie jest trwaniem
+}
+
+::ENDO_06_07_04_brak::Co wynika z X? {
+=Brak materiału o danym dniu#Nie przesądza zdarzenia
+~Potwierdzony brak krwawienia#Nie wolno utożsamiać
+~Potwierdzona obecność krwawienia#Brak danych nie jest obserwacją
+}
+
+::ENDO_06_07_05_kartaB::Dlaczego nie liczymy w B 91 minus 32 jako pełnego odstępu? {
+=Po drodze istnieje E i luka w obserwacji#Nie potwierdzono sąsiedztwa początków
+~Ponieważ liczba 59 jest za duża#Nie stosujemy progu klinicznego
+~Ponieważ data 91 jest nieparzysta#Parzystość nie ma znaczenia
+}
+
+::ENDO_06_07_06_mianownik::Ile pełnych odstępów ma karta A? {
+=3#Cztery początki określają trzy pary
+~4#Liczba początków to nie liczba par
+~100#To rozmiar okna w dniach
+}
+
+::ENDO_06_07_07_otwarte::Co oznacza brak następnego początku do końca okna? {
+=Odstęp otwarty#Nie jest zakończonym odstępem
+~Zakończony odstęp#Nie znamy końca
+~Brak przyszłego krwawienia#Nie można przewidywać
+}
+
+::ENDO_06_07_08_kartaD::Koniec epizodu D nieznany po dniu 75, początek 72 potwierdzony. Czy odstęp od 35 można policzyć? {
+=Tak, 37 dni#Potwierdzone są kolejne początki
+~Nie, brak końca epizodu#Koniec nie jest potrzebny do tej różnicy
+~Tak, 40 dni#Nie używamy końca okna
+}
+
+::ENDO_06_07_09_zapis::Co można rzetelnie zapisać o E 60–65 w B? {
+=Sześć dni widocznych, początek nieznany#Nie ustalamy całkowitego trwania
+~Pełne sześć dni#Początek niepotwierdzony
+~Brak zdarzenia#Istnieje zapis zdarzenia
+}
+
+::ENDO_06_07_10_wplyw::Czy trzy dni krwawienia pozwalają wyliczyć objętość? {
+=Nie#Czas i ilość są odrębnymi cechami
+~Tak, bez dodatkowych danych#Nie ma takiej podstawy
+~Tak, jeśli wpłynęło na aktywność#Wpływ nie jest pomiarem objętości
+}
+
+::ENDO_06_07_11_granica::Czego nie dowodzi sam regularny zapis początków? {
+=Owulacji ani przyczyny#Kalendarz to obserwacja historii
+~Daty wpisów#Daty mogą być wprost zanotowane
+~Różnicy dwóch potwierdzonych dat#To rachunek możliwy na kartach
+}
+
+::ENDO_06_07_12_poufnosc::Jakie dane należy użyć w ocenianym zadaniu? {
+=Wyłącznie fikcyjne karty#Szanujemy prywatność
+~Własny kalendarz uczestnika#Nie jest wymagany ani dopuszczony
+~Historie innych osób#Nie zbieramy danych rzeczywistych
+}
