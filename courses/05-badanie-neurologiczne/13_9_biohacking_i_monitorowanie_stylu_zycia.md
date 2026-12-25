@@ -1103,3 +1103,118 @@ Najpierw określić problem i cel funkcjonalny, następnie wybrać bezpieczną, 
 - Cochrane – przeglądy interwencji poznawczych: https://www.cochrane.org/
 
 **Uwaga dydaktyczna:** przed wykorzystaniem materiału w praktyce należy sprawdzić aktualność wytycznych, lokalne procedury, wskazania urządzeń i kompetencje zawodowe. Technologie rozwijają się szybko, a wynik nowego urządzenia wymaga niezależnej walidacji, zanim zostanie wykorzystany do podejmowania decyzji klinicznych.
+
+
+## 24. 📈 Pracownia wykresu konsumenckiego: nakładające się okna a niezależne obserwacje
+
+### 24.1. Cel i organizacja
+
+Po ukończeniu pracowni uczestnik potrafi odróżnić pojedynczą obserwację od wskaźnika podsumowanego z kilku obserwacji, ustalić stopień współdzielenia danych między kolejnymi punktami wykresu, porównać okna rozłączne i nakładające się oraz zgłosić ograniczenia związane z brakiem danych, wersją algorytmu lub zmianą definicji. Umie też wyjaśnić, dlaczego gładka krzywa na ekranie nie jest niezależnym potwierdzeniem poprawy stanu neurologicznego.
+
+Czas pracy: 50–60 minut. Materiały: papier, ołówek i poniższe fikcyjne tabele. Praca nie wymaga zegarka, opaski, aplikacji medycznej ani pomiarów snu, aktywności czy rytmu serca. Nie korzystamy z własnych danych uczestników i nie modyfikujemy zachowań dotyczących snu, diety, leczenia ani aktywności. Liczby są abstrakcyjnymi wynikami modelu U, w jednostkach umownych. Nie są punktami konkretnego producenta, wskaźnikiem medycznym ani kryterium leczenia.
+
+### 24.2. Co naprawdę mówi punkt na wykresie?
+
+Urządzenie konsumenckie może wyświetlać zarówno szacunkowe informacje odnoszące się do jednego określonego zdarzenia, jak i złożone wskaźniki opisujące dłuższy okres. Wiele urządzeń korzysta z algorytmów, których pełna definicja nie jest znana użytkownikowi. AASM zwraca uwagę na ograniczenia technologii konsumenckich dotyczących snu, w tym konieczność walidacji i interpretacji w odpowiednim kontekście [26–27]. Późniejsze opracowanie AASM opisuje rozwój tych metod oraz ich zróżnicowane możliwości. Nie można automatycznie uznać każdej aplikacji za narzędzie diagnostyczne ani przeciwnie, z góry założyć, że żadne urządzenie nigdy nie będzie mogło mieć zastosowania klinicznego. Liczą się konkretne wskazania, dane walidacyjne, populacja i metoda.
+
+Punkt wykresu może stanowić średnią z określonej liczby dni, medianę, sumę lub wynik ważony. Jeżeli aplikacja wyświetla tylko nazwę wskaźnika, bez definicji, nie można samodzielnie ustalić, który wariant zastosowano. W tej lekcji używamy wyłącznie jawnie zdefiniowanego, prostego przykładu średniej arytmetycznej. Nie próbujemy odtwarzać algorytmów komercyjnych, nie tworzymy kodu urządzenia ani nie ustalamy progów mających informować o zdrowiu.
+
+Zjawisko nakładania się okien obserwacji jest łatwe do zrozumienia na papierze. Pierwsze okno może zawierać trzy kolejne karty, drugie również trzy, ale przesunięte o jedną pozycję. W takim przypadku dwie karty wykorzystano ponownie. Nie oznacza to, że powstała kopia całego wyniku: jedna karta wypadła i jedna nowa pojawiła się w obliczeniu. Jednak kolejne punkty nie stanowią trzech całkowicie nowych obserwacji. Są częściowo oparte na tym samym materiale.
+
+Ma to praktyczne znaczenie wtedy, gdy ktoś prezentuje wykres z kilkoma kolejnymi punktami wzrostu jako dowód takiej samej liczby niezależnych popraw. Jeżeli każdy punkt jest średnią z nakładającego się okna, jedna zmiana wartości źródłowej może wpływać na kilka sąsiednich punktów. Nie wolno więc utożsamiać liczby zmian na wykresie z liczbą nowych zdarzeń biologicznych. Nie oznacza to, że wykres jest błędny. Średnia ruchoma może ułatwiać wizualizację, lecz trzeba wiedzieć, co opisuje oraz jakie dane powtarzają się w obliczeniach. Jeżeli prezentowana aplikacja nie ujawnia sposobu agregacji, należy zachować niepewność, zamiast domyślać się odpowiedniej metody.
+
+### 24.3. 📏 Autorski model trzech kart
+
+Zdefiniujmy umowną serię sześciu kart P1–P6, z których każda opisuje jedną fikcyjną obserwację U. Przyjmujemy, że wszystkie kompletne wartości są w tych samych jednostkach, a wersja obliczenia jest stała. Do utworzenia pojedynczego punktu wykresu B bierzemy trzy kolejne karty i obliczamy ich średnią. Kolejne okno przesuwamy o jedną kartę. W modelu punkty wyświetlamy według identyfikatora ostatniej karty w oknie.
+
+| Punkt | Karty użyte w obliczeniu | Liczba kart |
+|---|---|---:|
+| B3 | P1, P2, P3 | 3 |
+| B4 | P2, P3, P4 | 3 |
+| B5 | P3, P4, P5 | 3 |
+| B6 | P4, P5, P6 | 3 |
+
+Zwróć uwagę, że punkty B3 i B4 mają dwie wspólne karty: P2 i P3. Punkty B3 i B5 mają jedną wspólną kartę P3. Punkty B3 i B6 nie współdzielą kart. Formalnie można policzyć stosunek wspólnych kart do liczby kart w jednym oknie, np. 2/3 w pierwszym porównaniu. Nie jest to automatyczny współczynnik korelacji między wynikami. Nawet rozłączne okna nie dowodzą niezależności biologicznej, ponieważ pomiary tej samej osoby w różnych dniach mogą być powiązane. W tym modelu określamy wyłącznie współdzielenie źródeł.
+
+Jeżeli mamy cztery punkty wykresu i każdy powstał z trzech kart, liczba użyć karty wynosi 12. Liczba różnych kart wynosi jednak sześć. Zapis 12 nie jest wynikiem pomiarów niezależnych, tylko sumą członkostw w oknach. Można to sprawdzić, zapisując przy każdej karcie, ile razy została wykorzystana: P1 raz, P2 dwa razy, P3 trzy razy, P4 trzy razy, P5 dwa razy, P6 raz. Suma liczb użyć wynosi 12. To jeden z powodów, dla których proste uśrednianie czterech punktów nie musi dawać tej samej wartości co średnia sześciu źródłowych obserwacji. Środkowe karty pojawiają się w większej liczbie okien niż karty skrajne.
+
+### 24.4. Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował serię fikcyjnych wartości:
+
+| Karta | P1 | P2 | P3 | P4 | P5 | P6 |
+|---|---:|---:|---:|---:|---:|---:|
+| U | 4 | 4 | 10 | 4 | 4 | 4 |
+
+Krok pierwszy: oblicz punkty wykresu. B3=(4+4+10)/3=6 u. B4=(4+10+4)/3=6 u. B5=(10+4+4)/3=6 u. B6=(4+4+4)/3=4 u. Na wykresie widać trzy kolejne podwyższone punkty względem ostatniego. W surowej tabeli tylko karta P3 ma wartość 10 u, wszystkie pozostałe mają 4 u. Ta pojedyncza odmienna wartość znajduje się w trzech nakładających się oknach. Nie możemy powiedzieć, że w trzech osobnych okresach pojawiły się trzy takie same wysokie obserwacje.
+
+Krok drugi: policz prostą średnią źródłową. Suma wartości to 30 u podzielone przez sześć, czyli 5 u. Średnia punktów wykresu to (6+6+6+4)/4=5,5 u. Obie liczby są arytmetycznie poprawne, ale odpowiadają różnym zbiorom i różnym wagom. Różnica nie jest błędem zaokrąglenia. Jeżeli autor chciał opisać średnią sześciu obserwacji, nie powinien zastępować jej średnią czterech już zagregowanych punktów.
+
+Krok trzeci: oblicz okna rozłączne. P1–P3 dają 6 u, P4–P6 dają 4 u. W tym konkretnym przypadku oba okna mają po trzy różne karty, więc średnia dwóch wartości rozłącznych wynosi 5 u, tyle samo co średnia sześciu obserwacji. Nie oznacza to, że istnieją dwie niezależne klinicznie obserwacje. Oznacza tylko brak powtórnego użycia tej samej karty pomiędzy tymi dwoma obliczeniami.
+
+Krok czwarty: rozważ zmianę dostępności. Jeżeli P3 jest dla nas nieznana, to zgodnie z regułą kompletności modelu nie możemy podać B3, B4 ani B5. B6 nadal może wynosić 4 u. Brak jednej karty wpłynął na trzy punkty. Nie jest to brak trzech odrębnych obserwacji. Jeśli inne oprogramowanie obliczałoby średnią z dostępnych dwóch kart, otrzymane punkty opisywałyby inną definicję i miałyby inny mianownik. Nie wolno porównywać tych wyników, jakby wszystkie pochodziły z trzech kompletnych obserwacji, bez wyraźnej informacji o zmianie.
+
+Raport wzorcowy: „W modelu punkt opisuje średnią z trzech kolejnych kart; trzy kolejne wartości 6 u współdzielą kartę P3. Średnia punktów wynosi 5,5 u, średnia wszystkich różnych kart 5 u. Przy braku P3 trzy wyniki są nieustalone według przyjętej reguły”. To opis matematyczny bez przypisywania przyczyn klinicznych.
+
+~~~mermaid
+flowchart TD
+ A[Określ wersję i definicję punktu] --> B[Wypisz karty należące do okna]
+ B --> C{Kompletne dane}
+ C -->|Nie| D[Zaznacz brak i regułę mianownika]
+ C -->|Tak| E[Oblicz średnią modelową]
+ E --> F[Sprawdź współdzielenie kart]
+ D --> F
+ F --> G[Odróżnij punkty od różnych obserwacji]
+ G --> H[Opisz zakres i ograniczenia wykresu]
+~~~
+
+Opis alternatywny: sprawdź wersję i definicję okna, wypisz jego źródła, określ kompletność oraz regułę mianownika. Oblicz punkty zgodnie z podanymi zasadami i ustal zakres współdzielenia kart, zanim sformułujesz opis trendu.
+
+### 24.5. 📝 Praca samodzielna
+
+1. Dla sześciu kart A1–A6 wartości wynoszą 9, 3, 3, 3, 3, 9. Oblicz cztery średnie z trzech kolejnych kart, średnią wszystkich sześciu źródłowych obserwacji oraz średnią czterech punktów. Wyjaśnij różnicę między tymi dwiema ostatnimi liczbami, zwracając uwagę na karty skrajne.
+
+2. Zestaw C obejmuje okna C1 = D1, D2, D3, C2 = D3, D4, D5, C3 = D5, D6, D7. Dla każdej pary wypisz wspólne karty i oblicz ich udział względem liczby kart w pojedynczym oknie. Podaj liczbę różnych kart oraz liczbę ich użyć. Czy brak wspólnych kart C1 i C3 dowodzi niezależności zdrowotnej pomiarów?
+
+3. Dwa wyświetlenia wyników A1 i A2 w modelu dotyczą tych samych kart 2, 4, 6. A1 obliczono jako średnią trzech kart, A2 jako średnią ostatnich dwóch po zmianie wersji. Oblicz oba wyniki. Czy różnica oznacza nowy pomiar lub poprawę zdrowotną? Napisz raport w dwóch zdaniach, zachowując obie definicje bez wybierania jednej jako klinicznie słusznej.
+
+4. W fikcyjnym modelu X1–X4 mają wartości 5, brak, 8, 2. Trzykartowe okno X1–X3 i X2–X4 zawierają ten sam brak. Według wersji A wymagamy trzech dostępnych kart, według wersji B dzielimy sumę przez liczbę dostępnych kart pod warunkiem, że jest ich co najmniej dwie. Podaj wyniki dla obu wersji i mianowniki. Zakończ neutralnym komentarzem wyjaśniającym, dlaczego nie wolno uznać braku za zero. Wskaż też, co ma pierwszeństwo, jeżeli w rzeczywistości osoba doświadcza nagłego stanu zagrożenia życia lub zdrowia.
+
+### 24.6. ✅ Klucz i rubryka
+
+**1.** Cztery średnie: 5, 3, 3, 5 u. Średnia sześciu różnych obserwacji: 30/6=5 u. Średnia punktów: 16/4=4 u. Skrajne karty z wartościami 9 u występują w pojedynczych oknach, natomiast karty środkowe o wartości 3 u pojawiają się wielokrotnie. Wyniki opisują odmienne sposoby ważenia danych.
+
+**2.** C1 i C2 współdzielą D3, więc udział 1/3; C2 i C3 współdzielą D5, udział 1/3. C1 i C3 nie mają wspólnych kart, udział 0/3. Razem siedem różnych kart oraz dziewięć użyć. Brak wspólnych kart dowodzi tylko rozłączności źródeł w tym modelu, a nie niezależności biologicznej.
+
+**3.** A1=(2+4+6)/3=4 u, A2=(4+6)/2=5 u. Nie pojawiły się nowe karty; zmieniła się reguła agregacji. Raport: „Wersja A1 uśrednia trzy karty, A2 dwie ostatnie. Różnica wynika z definicji modelowego wskaźnika; nie potwierdza zmiany zdrowotnej”. W rzeczywistym raporcie wersję narzędzia należy potwierdzić, a nie domyślać się jej z różnicy liczb.
+
+**4.** W wersji A oba punkty nieustalone, ponieważ dostępne są tylko po dwie karty z trzech. W wersji B dla pierwszego okna (5+8)/2=6,5 u, dla drugiego (8+2)/2=5 u. Brak nie jest zerem. Uzupełnienie go zerem wprowadziłoby fikcyjną obserwację i zmieniło mianownik. W realnym bezpośrednim zagrożeniu zdrowia lub życia pomoc ratunkowa ma pierwszeństwo przed interpretacją aplikacji lub dokończeniem arkusza, w Polsce numery 112 albo 999 [30].
+
+Rubryka: 0 pkt brak albo zasadniczy błąd, 1 pkt częściowa odpowiedź albo poprawny rezultat bez uzasadnienia, 2 pkt poprawny rezultat i wyjaśnienie. Maksimum 12 pkt.
+
+| Kryterium | 2 pkt |
+|---|---|
+| Definicje | Odróżnia pojedyncze źródło i punkt zagregowany. |
+| Arytmetyka | Poprawne wyniki oraz wyjaśnienie wag skrajnych kart. |
+| Współdzielenie | Poprawnie rozróżnia karty i użycia oraz ogranicza wniosek. |
+| Wersja | Rozpoznaje zmianę definicji bez nowego pomiaru. |
+| Braki | Poprawne mianowniki i brak wymyślania danych. |
+| Bezpieczeństwo | Nie diagnozuje ani nie zaleca modyfikacji leczenia. |
+
+Próg 9/12. Po błędzie uczestnik ponownie przelicza karty i opisuje zakres wyniku. Nie wykonuje pomiarów na sobie. Wnioskowanie kliniczne z modelu i opóźnianie pomocy wymagają korekty niezależnie od punktacji.
+
+### 24.7. 🌍 Źródła i materiały uzupełniające
+
+[26] American Academy of Sleep Medicine, [Consumer Sleep Technology: Position Statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC5940440/), 2018, anglojęzyczne stanowisko o ograniczeniach konsumenckich technologii snu i potrzebie walidacji.
+
+[27] American Academy of Sleep Medicine, [Evaluating consumer and clinical sleep technologies: an update](https://pmc.ncbi.nlm.nih.gov/articles/PMC8636367/), 2021, anglojęzyczne opracowanie o zróżnicowanych możliwościach i ograniczeniach technologii snu.
+
+[28] Dr Wojciech Kuczyński, [Sen i długowieczność](https://dziendobrydlugowiecznosc.pl/podcast/sen-dlugowiecznosc-kuczynski), polski podcast, około 2025 według indeksu. Przydatny do dyskusji o różnicy pomiędzy diagnostyką i konsumenckim szacowaniem snu; nie instrukcja postępowania dla osoby.
+
+[29] Mateusz Majchrzak, [Sposób na lepszy sen](https://www.youtube.com/watch?v=_tdaXnWBvdI), polski film/podcast Reset około 2022 według indeksu; opis zawiera temat zaufania do zegarków mierzących sen. Materiał popularyzatorski, nie podstawa algorytmu i nie zalecenie samodzielnych eksperymentów.
+
+[30] Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski portal publiczny.
+
+Strony i indeksowane opisy sprawdzono 25 grudnia 2026, nagrań nie odtwarzano w całości. Nie potwierdzono trafnych linków rosyjskojęzycznych, czeskich, słowackich, chińskich i pozostałych regionów w tym podejściu. Nie zastępujemy ich niesprawdzonymi adresami.
+
+Podsumowanie: nakładające się okna nie tworzą nowych niezależnych danych przy każdym punkcie. Przed interpretacją wykresu trzeba ustalić jego definicję i pochodzenie, a przy zmianie algorytmu lub brakach zachować uczciwy zakres niepewności. Samomonitorowanie ma wspierać rozmowę i funkcjonowanie, nie zastępować oceny zdrowia.
