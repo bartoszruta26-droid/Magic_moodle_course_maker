@@ -2144,7 +2144,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.1. Definicja charyzmatu
 - Plik: `38_01_definicja_charyzmatu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_01_definicja_charyzmatu.md)
 
 #### 38.2. Charyzmaty w listach świętego Pawła
 - Plik: `38_02_charyzmaty_w_listach_swietego_pawla.md`
