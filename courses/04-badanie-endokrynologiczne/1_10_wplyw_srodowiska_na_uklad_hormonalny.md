@@ -1427,3 +1427,131 @@ Wpływ środowiska na układ hormonalny należy analizować w sposób wielowymia
 Dobra praktyka kliniczna łączy ostrożność z proporcjonalnością: nie bagatelizuje potwierdzonych zagrożeń, lecz także nie przypisuje choroby każdej ekspozycji. Chroni szczególnie osoby w okresach wrażliwych rozwojowo, wspiera eliminację rzeczywistych źródeł narażenia, korzysta ze zwalidowanych metod i jasno komunikuje niepewność.
 
 **Najważniejsza zasada:** diagnozuje się pacjenta, a nie samą obecność substancji w środowisku. Ekspozycję należy dokumentować, skutki oceniać na podstawie dowodów, a działania dobierać do konkretnego ryzyka i kompetencji zespołu.
+
+
+---
+
+## 28. 🔎 Pracownia biomonitoringu: wynik poniżej granicy wykrywalności nie jest zerem
+
+**Czas:** 105 minut. **Forma:** teoria, papierowe raporty, interpretacja zakresu informacji i obliczenia bez materiału biologicznego. Stacja rozwija zagadnienia z rozdziałów 14 i 17, w szczególności kontrolę porównywalności opisu narażenia środowiskowego. Wszystkie wartości, jednostki U, symbole i granice dotyczą fikcyjnego modelu nieznanej cechy, a nie rzeczywistych substancji chemicznych. Nie pobieramy próbek, nie tworzymy ani nie modyfikujemy metod laboratoryjnych, nie wyznaczamy dawki lub progu bezpieczeństwa i nie zalecamy badań, produktów czy leczenia konkretnej osobie.
+
+### 28.1. Cele szczegółowe i organizacja
+
+Po zakończeniu uczestnik potrafi:
+
+- odróżnić wynik liczbowy, raport z kwalifikatorem „poniżej granicy wykrywalności”, „brak danych” oraz „wynik nieważny”;
+- rozróżnić granicę wykrywalności od granicy oznaczalności i od wartości odnoszonej do ryzyka zdrowotnego;
+- wykazać na modelu, że odsetki wykrytych wartości mogą się zmienić wskutek zmiany granicy raportowania;
+- podać zakres możliwych wartości średniej w prostym modelu z danymi ograniczonymi z jednej strony;
+- rozpoznać ograniczenia uporządkowania wyników i zachować oryginalny kwalifikator;
+- dobrać właściwe słowa do rozmowy z osobą zaniepokojoną raportem oraz wskazać kompetentnego adresata pytania.
+
+Przygotuj trzy kartki A4, zestaw kart A–F, kalkulator lub arkusz tekstowy. Liczby zapisano słownie i symbolami, więc nie wymaga się odczytu kolorów ani kontaktu z urządzeniem medycznym. Prowadzący nie korzysta z raportów rzeczywistych osób, nie pyta o ich ekspozycje ani przyjmowane środki. Harmonogram: 20 minut teorii, 25 minut przykładu z rozwiązaniem, 15 minut drugiej koperty, 30 minut zadań samodzielnych, 15 minut dyskusji i informacji zwrotnej.
+
+### 28.2. Teoria — granica informacji a granica bezpieczeństwa
+
+Biomonitoring człowieka pozwala specjalistom uzyskać informacje o narażeniu na określone substancje lub powiązane z nimi markery w odpowiednich materiałach biologicznych. WHO opisuje biomonitoring jako narzędzie przydatne w ocenie narażenia z różnych źródeł oraz w epidemiologii środowiskowej [27]. Health Canada i CDC podkreślają znaczenie kontekstu: samo zidentyfikowanie substancji w organizmie nie stanowi dowodu, że spowodowała chorobę lub ma określony wpływ na gospodarkę hormonalną danej osoby [28,29]. Z kolei brak wykrycia w danym badaniu nie dowodzi, że substancja nigdy nie była obecna w środowisku lub organizmie.
+
+Granica wykrywalności (LOD, limit of detection) odnosi się do zdolności określonej metody do rozróżnienia bardzo małego sygnału od braku sygnału według przyjętych kryteriów. Granica oznaczalności (LOQ, limit of quantification) odnosi się do możliwości uzyskania wartości liczbowej z odpowiednią jakością w określonym zakresie. Konkretne definicje i kryteria są zależne od metody. Nie należy traktować ich jako zamiennych z poziomem orientacyjnym stosowanym w ocenie ryzyka lub z progiem klinicznym. Informacja „poniżej LOD” opisuje ograniczenie wyniku analitycznego, a nie decyzję dotyczącą zdrowia.
+
+Przykład: laboratorium opisuje cechę X jako „< 3” w określonej jednostce. Taki zapis przekazuje inną informację niż liczba 0. Nie mówi także, że dokładna wartość wynosi 1,5, 2,9 czy 3. W rzeczywistości granica wykrywalności jest związana z właściwościami metody i nie daje absolutnej gwarancji, że rzeczywista wartość mieści się w prostym przedziale matematycznym. Na potrzeby ćwiczenia **przyjmujemy dodatkowe, idealizujące założenie**, że nieujemna wartość modelowa opisana jako „< L” mieści się od zera włącznie do L wyłącznie. Dzięki temu możemy badać, jakie wnioski wynikają z częściowej informacji, nie symulując rzeczywistej niepewności laboratoryjnej.
+
+Dane poniżej progu raportowania bywają nazywane danymi lewostronnie cenzurowanymi. Nie jest to cenzura treści w potocznym znaczeniu; chodzi o ograniczony zakres obserwacji. Publikacje CDC dotyczące National Exposure Report wyjaśniają między innymi, że granice LOD mogą różnić się między okresami i poszczególnymi wynikami, a sposób opracowania zbioru może ograniczać możliwość podania statystyk [30]. Dokumentacja EPA dotycząca danych środowiskowych również odróżnia wyniki nieoznaczone liczbowo od wyników z innymi problemami jakości i zaleca zachowanie opisu kwalifikatora [31]. Praca statystyczna na takich danych wymaga odpowiedniej metody, nie arbitralnego uzupełniania braków.
+
+| Zapis modelowy | Informacja | Czego nie wolno dopowiedzieć |
+|---|---|---|
+| 4 U | Podano wartość liczbową | Że ustalono stan zdrowia albo źródło narażenia |
+| < 2 U | Wynik poniżej granicy raportowania w modelu | Że stwierdzono dokładnie 0 lub 1 U |
+| Brak danych | Nie podano wyniku ani granicy | Że wynik był niewykrywalny |
+| Wynik nieważny | Wskazano problem uniemożliwiający wykorzystanie wyniku zgodnie z przeznaczeniem | Że wartość jest niska albo wysoka |
+| 0 U | W modelu zapisano zero zgodnie z jego regułą | Że każdy rzeczywisty wynik zerowy potwierdza całkowity brak ekspozycji |
+
+W prawdziwym raporcie kluczowe jest znaczenie konkretnego kwalifikatora użytego przez pracownię. Nie każda adnotacja „ND” ma identyczną definicję. Nie rekonstruujemy jej z pamięci albo materiału reklamowego; sprawdzamy legendę, wersję, jednostkę, metodę i zakres odpowiedzialności.
+
+### 28.3. Rozwiązany przykład — zmiana granicy i identyczny rozkład wartości
+
+Prowadzący tworzy dwie koperty X oraz Y z tymi samymi sześcioma fikcyjnymi wartościami. Wartości ukryte podaje tu tylko dla celów nauki — w rzeczywistej sytuacji nie znamy wartości niedostępnych metodzie.
+
+| Karta | Ukryta liczba U w modelu | Raport X, granica 3 U | Raport Y, granica 1 U |
+|---|---:|---|---|
+| A | 0,5 | < 3 | < 1 |
+| B | 1,5 | < 3 | 1,5 |
+| C | 2,5 | < 3 | 2,5 |
+| D | 3,5 | 3,5 | 3,5 |
+| E | 4,0 | 4,0 | 4,0 |
+| F | 6,0 | 6,0 | 6,0 |
+
+**Krok 1 — nie myl granicy z obserwacją.** W X trzy karty zawierają wartość liczbową, trzy wartość ograniczoną. Udział raportów liczbowych wynosi 3/6 = 50%. W Y pięć kart ma wartość liczbową, jedna ograniczoną; udział wynosi 5/6 = 83,3%. Różnica to 33,3 punktu procentowego.
+
+**Krok 2 — wskaż, co się zmieniło.** Ukryte wartości kart nie zmieniły się zgodnie z założeniem modelu. Różnica udziału raportów liczbowych wynika z niższej granicy raportowania. Nie oznacza zwiększenia liczby wartości niezerowych, zwiększenia narażenia ani pogorszenia zdrowia. W rzeczywistym raporcie nie znamy z góry stabilności wartości; wniosek jest prawdziwy tu dlatego, że prowadzący jawnie podał niezmienne karty.
+
+**Krok 3 — ujednolicenie warunku opisowego w modelu.** Dla obu kopert możemy policzyć, ile kart ma wartość co najmniej 3 U. W X wartości D, E i F spełniają warunek, a pozostałe są opisane jako < 3. W Y te same trzy karty spełniają warunek. W obu przypadkach udział wynosi 50%. To przykład porównania względem tej samej umownej granicy, nie metoda wyznaczania normy. W realnej analizie sam wybór wspólnej granicy nie gwarantuje porównywalności metod, grup ani okresów.
+
+**Krok 4 — prezentacja.** „Model X: trzy raporty liczbowe na sześć przy granicy 3 U. Model Y: pięć na sześć przy granicy 1 U. Dla tej samej umownej wartości granicznej 3 U oba modele mają trzy karty o wartości co najmniej 3 U. Nie wykazano zmiany wartości ukrytych”. To zdanie zawiera licznik, mianownik, zastosowany warunek oraz granicę wniosku.
+
+### 28.4. Druga koperta — ograniczona informacja o średniej
+
+Raport Z zawiera cztery karty: A = 4 U, B = < 2 U, C = 8 U, D = < 6 U. Wartości B i D są nieznane, lecz w uproszczonym modelu nieujemne i mniejsze od podanych granic. Suma znanych dwóch wartości liczbowych wynosi 12 U. Najmniejsza możliwa suma wszystkich czterech kart to 12 U, przy założeniu B = D = 0. Suma jest mniejsza od 20 U, gdyż B < 2 i D < 6. Średnia arytmetyczna czterech kart jest więc co najmniej 3 U, a mniejsza niż 5 U. To zakres matematycznie możliwych wartości w sztucznie zdefiniowanym modelu; nie jest to oszacowanie laboratoryjne, przedział ufności ani ocena skutków zdrowotnych.
+
+Gdyby ktoś wpisał 0 za każdy kwalifikator <, uzyskałby dokładnie 3 U, a przy wpisaniu połowy granicy uzyskałby (4 + 1 + 8 + 3)/4 = 4 U. Obliczenie drugiego wariantu nie zmienia faktu, że rzeczywiste wartości B i D nie zostały podane. Zsumowanie samych znanych wartości i podzielenie przez dwa, zamiast cztery, daje 6 U, ale to średnia jedynie dwóch wartości raportowanych liczbowo. Nie jest średnią całego zbioru.
+
+W literaturze istnieją różne podejścia do danych lewostronnie cenzurowanych, w tym określanie zakresów, modelowanie i konwencje zastępowania wartości. Ich właściwość zależy od celu, udziału ograniczonych obserwacji, zbioru i przyjętych założeń [30,31]. Tutaj nie wybieramy metody na podstawie tego, która liczba wydaje się lepsza. Uczymy się zachowywać oryginalny zapis. Jeżeli w raporcie pojawi się „brak danych” zamiast kwalifikatora < L, nie ma podstaw do ustalenia górnej granicy tej wartości na podstawie samej tabeli. Nie używamy wobec niej przedstawionego rachunku zakresu.
+
+### 28.5. 🧭 Komunikacja i bezpieczeństwo
+
+W rozmowie o danych środowiskowych należy unikać wzbudzania niepotrzebnego lęku i jednocześnie nie bagatelizować zgłoszonego zagrożenia. Informację o aktualnym wyniku rozdzielamy od informacji o historii ekspozycji. W razie pytań o znaczenie biologiczne, metodę, populację odniesienia lub ryzyko odsyłamy do odpowiedzialnego laboratorium i uprawnionego klinicysty. Nie obiecujemy, że wynik niewykrywalny wyklucza zaburzenie hormonalne, ani nie uznajemy wykrywalnej wartości za wystarczającą podstawę do zakwalifikowania osoby do jakichkolwiek metod „detoksykacji”.
+
+Jeżeli osoba sygnalizuje realne zagrożenie ostre, w pierwszej kolejności właściwa pomoc medyczna — zakończenie arkusza statystycznego ani kontrola kwalifikatora nie mogą jej opóźniać. W sytuacji ćwiczeniowej rozważamy jedynie treść fikcyjnej karty.
+
+```mermaid
+flowchart TD
+ A["Odczytaj wartość, kwalifikator i jednostkę"] --> B{"Czy wynik jest ważny i dostępny?"}
+ B -->|Nie| C["Zapisz brak lub problem jakości"]
+ B -->|Tak| D{"Liczba czy kwalifikator granicy?"}
+ D -->|Liczba| E["Zapisz wartość oraz warunki"]
+ D -->|Kwalifikator| F["Zachowaj znak i wartość granicy"]
+ E --> G["Sprawdź porównywalność zakresów i okresu"]
+ F --> G
+ C --> H["Przekaż obserwację i ograniczenie"]
+ G --> H
+```
+
+**Alternatywa tekstowa:** odczytaj jednostkę, wartość i kwalifikator. Jeżeli wynik jest brakujący albo nieważny, odnotuj właściwy status. Jeżeli raport daje wartość liczbową, zachowaj ją wraz z warunkami; gdy zawiera znak < i określoną granicę, zachowaj oba elementy. Przed porównaniem sprawdź zakres informacji i opis metody. Nie przeliczaj wyniku na rozpoznanie ani indywidualną decyzję zdrowotną.
+
+### 28.6. Zadania samodzielne
+
+1. **Zmiana granicy (3 pkt).** Pięć niezmienionych wartości modelowych [0,5; 1,5; 2,5; 3,5; 5]. Koperta P raportuje liczbowo od 3 U włącznie, Q od 1 U włącznie. Podaj oba udziały raportów liczbowych i udział co najmniej 3 U w obu. Wyjaśnij różnicę.
+2. **Zakres (2 pkt).** Cztery karty [2, < 4, 6, < 8]. Oblicz dolną granicę średniej arytmetycznej i górną granicę wyłączoną, zakładając idealizowany model nieujemny.
+3. **Niepełna informacja (2 pkt).** Karta A jest < 2, karta B < 6, karta C ma „brak danych”. Czy A jest na pewno mniejsza niż B? Podaj dwa hipotetyczne zestawy A i B zgodne z raportami i określ, czy możemy wyznaczyć górną granicę C.
+4. **Dwa progi (2 pkt).** Fikcyjna karta zawiera LOQ = 5 U oraz LOD = 2 U, ale brak jakiegokolwiek poziomu odnoszącego się do ryzyka. Wyjaśnij różnicę obu pojęć i dlaczego nie wolno nazwać 2 U progiem bezpieczeństwa.
+5. **Raport popularny (3 pkt).** Zdanie „Wykryto chemikalia u większej liczby osób, więc środowisko stało się groźniejsze” nie zawiera opisu metody. Przygotuj trzyzdaniową odpowiedź: czego nie wynika z danych, jakie informacje należy sprawdzić i kto oceni znaczenie wyniku. Nie podawaj zaleceń klinicznych.
+
+### 28.7. Klucz oraz rubryka 12-punktowa
+
+1. P dwie karty liczbowe z pięciu, 40%; Q cztery z pięciu, 80%. Co najmniej 3 U w obu dwie z pięciu, 40%. Zmiana granicy zwiększyła liczbę dostępnych wartości liczbowych bez zmiany modelowych wartości.
+2. Znana suma 8 U, nieznane wartości od 0 do mniej niż 4 i 8; suma od 8 do mniej niż 20. Średnia od 2 U do mniej niż 5 U. To zakres modelowy, nie wynik estymacji.
+3. Nie. A=1,5, B=1 daje A większe od B; A=0,5, B=5 daje A mniejsze od B. Obie pary zgodne z granicami. Dla C nie podano kwalifikatora ani granicy, zatem górna granica nie wynika z karty.
+4. LOD opisuje zdolność wykrycia, LOQ możliwość wiarygodnego raportowania ilości według kryteriów danej metody. Żaden próg nie jest automatycznie wartością zdrowotną. Wniosek o ryzyku wymaga odrębnych danych i specjalistycznej oceny.
+5. „Większa liczba wyników wykrywalnych nie przesądza o wzroście narażenia ani występowaniu szkody. Trzeba sprawdzić zakres populacji, okres, jednostkę, metodę, LOD i zasady raportowania. Znaczenie zdrowotne ocenia właściwy zespół kliniczny i środowiskowy, bez wnioskowania o osobie z samego odsetka”.
+
+**Rubryka:** 1 — 3 pkt (dwa udziały, wspólny warunek, wniosek); 2 — 2 pkt (obie granice); 3 — 2 pkt (kontrprzykład i brak danych); 4 — 2 pkt (pojęcia oraz odróżnienie progu zdrowotnego); 5 — 3 pkt (ograniczenie, warunki, adresat). Maksimum 12 pkt. Błędy krytyczne: samodzielna interpretacja medyczna na podstawie modelu, oferowanie leczenia, użycie rzeczywistych danych lub opóźnianie pomocy przy zagrożeniu. Wymagają omówienia i ponownej odpowiedzi niezależnie od punktacji.
+
+### 28.8. 🌍 Słownik i źródła
+
+**LOD:** granica wykrywalności według kryteriów metody. **LOQ:** granica ilościowego oznaczania według kryteriów metody. **Kwalifikator:** oznaczenie zakresu lub statusu wyniku. **Dane lewostronnie cenzurowane:** informacje ograniczone przez dolną granicę raportowania. **Pokrycie klasyfikacją:** udział wyników dostępnych według określonej reguły. **Wspólna granica porównawcza:** jednakowy warunek zliczania w określonych danych, nie wartość medyczna. **Biomarker narażenia:** mierzalna cecha wykorzystywana do oceny ekspozycji przez właściwy zespół.
+
+27. WHO Europe, [Human biomonitoring. Basics: educational course](https://www.who.int/europe/publications/i/item/9789289060097), EN, 2023; zakres biomonitoringu i jego rola w edukacji.
+28. Health Canada, [Uses of human biomonitoring data in risk assessment](https://www.canada.ca/en/health-canada/services/chemical-substances/fact-sheets/human-biomonitoring-data-risk-assessment.html), EN, 2025 według metadanych.
+29. CDC, [Biomonitoring: Population Exposures](https://www.cdc.gov/environmental-health-tracking/php/data-research/biomonitoring.html), EN, 2024; ograniczenia wnioskowania o zdrowiu na podstawie wykrycia.
+30. CDC, [Limit of Detection — National Exposure Report](https://www.cdc.gov/environmental-exposure-report/php/about-the-data/limit-of-detection.html), EN, 2026; zmiany LOD i informacja o kwalifikatorach.
+31. EPA, [Detection Limits Best Practices Guide](https://www.epa.gov/system/files/documents/2025-09/wqxdetectionlimitsbestpracticesguide_final.pdf), EN, 2025; dokumentowanie danych ograniczonych, w odniesieniu do danych środowiskowych, a nie do klinicznej procedury.
+32. Polska, [URPL — substancje zaburzające działanie układu hormonalnego](https://www.gov.pl/web/urpl/substancje-zaburzajace-dzialanie-ukladu-hormonalnego-ed), PL, odczyt 25.12.2026; zakres regulacyjny, odmienny od progu metody.
+33. Czechy, [SZÚ — Biologické monitorování a biologické expoziční testy](https://szu.gov.cz/odborna-centra-a-pracoviste/centrum-hygieny-prace-a-pracovniho-lekarstvi/oddeleni-pro-hodnoceni-expozice-chemickym-latkam-na-pracovisti/biologicke-monitorovani-a-biologicke-expozicni-testy/), CS, odczyt 25.12.2026; terminologia profesjonalnej oceny narażenia.
+34. Słowacja, [ÚVZ SR — materiały konferencyjne dotyczące biomonitoringu](https://www.uvzsr.sk/documents/d/uvz/zbornik_sd_41-pdf#page=10), SK, 2024 według metadanych; kontekst zdrowia publicznego.
+35. WHO Europe, [Биомониторинг человека — резюме для лиц, принимающих решения](https://www.who.int/europe/ru/publications/i/item/WHO-EURO-2023-7574-47341-69480), RU, 25.05.2023.
+36. WHO/UNEP, [新证据表明激素干扰化学品暴露或始于出生前](https://www.who.int/zh/news/item/17-11-2026-evidence-mounts-that-exposure-to-hormone-disrupting-chemicals-starts-before-birth--unep-who-report), ZH, 17.11.2026; komunikat o aktualizacji raportu EDC, nie instrukcja interpretacji pojedynczych wyników.
+37. CDC, [Section 1: What is biomonitoring? — YouTube](https://www.youtube.com/watch?v=6jgCsYEiVNA), EN, 2020 według metadanych, oficjalny kanał CDC. Sprawdzono publiczny tytuł, nadawcę i opis; nie odtwarzano materiału. Zadanie: wskaż cel edukacyjny przekazu oraz czego nie można wywnioskować z samego opisu.
+
+**Dyskusja:** zestaw źródło o granicach metody, źródło o zagrożeniach populacyjnych oraz materiał dla ogółu odbiorców. Opisz różne pytania, na które odpowiadają. Nie zestawiaj bezspornie różnych populacji i metod ani nie przedstawiaj wersji językowych tych samych dokumentów jako niezależnych dowodów.
+
+**Status:** autorski rozdział do niezależnej recenzji endokrynologa, toksykologa i specjalisty badań środowiskowych. Źródła odczytano 25.12.2026. Bez badań i materiału biologicznego, bez porady indywidualnej i bez importu Moodle.
