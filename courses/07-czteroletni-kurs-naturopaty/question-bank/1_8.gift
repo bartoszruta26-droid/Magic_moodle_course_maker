@@ -1,0 +1,71 @@
+::NAT_01_08_KAL_01::Przed kluczem uczestnik zadeklarował 80% pewności w 10 zadaniach, uzyskał 8 poprawnych. Co wynika z tej próby? {
+=Zaobserwowano zgodność deklaracji z trafnością 80% w tym zbiorze.#Mała próba nie dowodzi stabilnej kalibracji.
+~Udowodniono bezbłędność uczestnika.#Dwie odpowiedzi były błędne.
+~Uczestnik ma 80% szans rozpoznania każdej choroby.#Ćwiczenie nie dotyczy rozpoznawania prawdziwych chorób.
+}
+
+::NAT_01_08_KAL_02::W grupie pięciu pytań z deklaracją 80% poprawne były trzy. Jaka jest różnica pewność minus trafność? {
+=+20 punktów procentowych.#Trafność 3/5 wynosi 60%.
+~-20 punktów procentowych.#Znak jest odwrócony.
+~80 punktów procentowych.#To deklarowana pewność, nie różnica.
+}
+
+::NAT_01_08_KAL_03::Deklaracja wynosi 60%, a poprawnych odpowiedzi osiem z dziesięciu. Jaki jest opisowy wynik? {
+=Pewność jest o 20 punktów procentowych niższa od obserwowanej trafności.#80% trafności minus 60% pewności.
+~Pewność jest o 20 punktów procentowych wyższa.#Kierunek różnicy jest przeciwny.
+~Trafność to 60%.#Trafność wynika z klucza, nie z deklaracji.
+}
+
+::NAT_01_08_KAL_04::Dwie równoliczne kategorie mają odpowiednio pewność 70% i 90%, a trafność 90% i 70%. Co wynika z ogólnych średnich? {
+=Obie średnie to 80%, lecz kategorie mają przeciwne różnice.#Zgodność średnich nie potwierdza zgodności kategorii.
+~Każda kategoria jest idealnie skalibrowana.#Poszczególne wartości różnią się.
+~Średnia trafność wynosi 90%.#Równoliczne kategorie uśrednia się do 80%.
+}
+
+::NAT_01_08_KAL_05::W kategorii czterech odpowiedzi deklarowano 50% pewności i trzy okazały się trafne. Co można powiedzieć? {
+=Trafność wynosi 75%, a różnica ma charakter opisowy w tej małej próbie.#Cztery pytania nie ustalają trwałej tendencji.
+~Na pewno wszystkie późniejsze odpowiedzi też będą poprawne.#Brak takich danych.
+~Zadania dowodzą braku kompetencji w każdej dziedzinie.#Ocena dotyczy wyłącznie małej próby.
+}
+
+::NAT_01_08_KAL_06::Wśród 20 zadań osiem poprawnych, dwa błędne, dziesięć nieocenionych. Jaki odsetek poprawnych stwierdzono wśród ocenionych? {
+=80%, osiem z dziesięciu.#Mianownik ograniczono do ocenionej części.
+~40%, osiem z dwudziestu.#To odsetek potwierdzonych dobrych odpowiedzi wśród całego zbioru, nie wśród ocenionych.
+~100%.#Dwie ocenione odpowiedzi były błędne.
+}
+
+::NAT_01_08_KAL_07::Dane z poprzedniego pytania: 8 poprawnych, 2 błędne, 10 nieocenionych, 20 łącznie. Jaki jest skrajny zakres możliwej trafności? {
+=40 do 90%.#Minimum 8/20, maksimum 18/20.
+~80 do 100%.#Takie granice pomijają nieocenione.
+~Dokładnie 40%.#Zakładałoby to błędność wszystkich nieocenionych.
+}
+
+::NAT_01_08_KAL_08::Pierwotna deklaracja 90% została zapisana przed ujawnieniem błędnej odpowiedzi. Po kluczu osoba deklaruje 40%. Co należy zachować? {
+=Obie deklaracje z oznaczeniem czasu i funkcji.#Pierwszą wykorzystuje się dla pierwotnej kalibracji, drugą jako refleksję.
+~Tylko 40%, żeby poprawić dawny wynik.#To nadpisuje informację sprzed klucza.
+~Tylko 90%, bez informacji o uczeniu.#Można zachować refleksję oddzielnie.
+}
+
+::NAT_01_08_KAL_09::Dwa zestawy dały tę samą trafność, lecz jeden zadano po podaniu odpowiedzi do identycznych pytań. Co wymaga ostrożności? {
+=Porównanie, bo warunki i znajomość klucza były różne.#Nie można utożsamiać efektu pamięci z transferem.
+~Nic, ta sama liczba dowodzi tej samej kompetencji.#Warunki oceny są istotne.
+~Należy wyłączyć z oceny wszystkie nowe zadania.#Nowe zadania mogą sprawdzać transfer.
+}
+
+::NAT_01_08_KAL_10::Osoba uzyskuje wysoką trafność w syntetycznych zadaniach. Jaki wniosek jest uzasadniony? {
+=Wykazała sprawdzaną umiejętność w warunkach ćwiczenia.#Nie nadaje to automatycznie uprawnień klinicznych.
+~Może samodzielnie diagnozować dowolne choroby.#Ocena szkoleniowa nie nadaje takich kompetencji.
+~Jej wszystkie intuicje są prawdziwe.#Nie wynika to z tych danych.
+}
+
+::NAT_01_08_KAL_11::Prowadzący chce poprawić kalibrację po informacji zwrotnej. Który projekt zadania jest właściwy? {
+=Nowy porównywalny zestaw, deklaracje przed niezależną oceną.#Pozwala sprawdzić wykorzystanie informacji, a nie pamięć samego klucza.
+~Ten sam klucz otwarty podczas całego pomiaru.#Wynik nie oznacza samodzielnego wykonania.
+~Dopisywanie deklaracji na podstawie końcowych punktów.#Uniemożliwia ocenę pierwotnej pewności.
+}
+
+::NAT_01_08_KAL_12::Film opublikowany przez wiarygodną instytucję opisuje rozumowanie kliniczne. Czy sam film potwierdza poprawność naszych fikcyjnych odpowiedzi? {
+=Nie, do tego potrzebny jest odrębny klucz i dane o wykonaniu.#Film może wspierać naukę, ale nie jest wynikiem pomiaru.
+~Tak, autorytet instytucji zastępuje ocenę.#Autorytet nie potwierdza konkretnych odpowiedzi.
+~Tak, popularność nagrania dowodzi trafności.#Odsłony nie są wynikiem zadania.
+}
