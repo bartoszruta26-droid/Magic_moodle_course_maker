@@ -2337,7 +2337,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.5. Powołanie do życia konsekrowanego
 - Plik: `41_05_powolanie_do_zycia_konsekrowanego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](41_05_powolanie_do_zycia_konsekrowanego.md)
 
 #### 41.6. Powołanie do życia świeckiego i apostolstwa
 - Plik: `41_06_powolanie_do_zycia_swieckiego_i_apostolstwa.md`
