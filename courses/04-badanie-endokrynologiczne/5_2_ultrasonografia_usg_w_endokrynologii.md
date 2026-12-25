@@ -247,6 +247,96 @@ Znaczna hipoechogeniczność części litej jest jedną z cech zwiększających 
 
 Kształt ocenia się w przekroju poprzecznym. Zmiana o wymiarze przednio-tylnym większym niż poprzeczny, określana jako „wyższa niż szersza” (taller-than-wide), jest cechą podejrzaną. Należy mierzyć w płaszczyźnie właściwej do oceny, ponieważ skośny przekrój może sztucznie zmienić proporcje.
 
+#### 6.3.1. 📐 Warsztat geometrii: orientacja osi i niejednoznaczność przekroju
+
+**Czas:** 105 minut. Warsztat papierowy dla uczestników dorosłych. Wszystkie obiekty, wymiary, współrzędne, identyfikatory oraz karty są fikcyjne. Nie przedstawiają narządów, obrazów pacjentów ani parametrów klinicznych. Ćwiczenie nie uczy wykonywania USG, interpretowania określonej zmiany ani przypisywania kategorii klinicznego ryzyka. Wyłącznie geometria, metadane oraz odpowiedzialny przekaz.
+
+**Cele:** uczestnik rozumie różnicę między wymiarem uporządkowanym według wielkości a wymiarem przypisanym do osi; rozróżnia obrót obrazu od zmiany orientacji obiektu; przy porównaniu dokumentów kontroluje tożsamość obiektu, płaszczyznę i konwencję osi; oblicza proste ilorazy na abstrakcyjnych danych oraz umie wyjaśnić, kiedy ich porównanie byłoby błędem.
+
+##### Teoria: kształt wymaga układu odniesienia
+
+Opis morfologii to nie tylko lista liczb. Kształt może zależeć od płaszczyzny, w której obserwowano obiekt, a interpretacja cech kierunkowych wymaga zachowania określonej konwencji nazewniczej. Europejskie zalecenia ETA z 2023 r. oraz zasoby ACR TI-RADS pokazują, że opisy ultrasonograficzne posługują się zdefiniowanymi cechami i jednolitą terminologią [A, B]. Systemy różnią się zakresem oraz regułami; nie należy przenosić nazwy cechy lub kategorii z jednego systemu do drugiego bez sprawdzenia definicji. Współczesny raport nie może sprowadzać się do komentarza, że coś wygląda „dłużej” albo „wyżej”, ponieważ te określenia mogą być zależne od sposobu prezentacji.
+
+W matematycznym modelu przedmiot ma trzy wyróżnione, prostopadłe osie X, Y i Z. Przy każdym zapisie zachowujemy oznaczenie osi. Jeżeli ktoś uporządkuje trzy długości malejąco, uzyska rozmiar największy, środkowy i najmniejszy, ale straci wiadomość, która długość odnosi się do X, Y lub Z. Taka utrata danych ma charakter nieodwracalny bez dodatkowego źródła. Nie pomoże dokładniejsze przeliczenie ilorazu czy dopisanie dodatkowego miejsca po przecinku.
+
+Nie utożsamiamy płaszczyzny przekroju z widokiem projekcyjnym. Przekrój opisuje tę część modelowego obiektu, która przecina daną płaszczyznę; projekcja przedstawia odwzorowanie jego elementów na inną powierzchnię. Dwie różne płaszczyzny mogą dać różne przekroje tego samego obiektu. Nie jest to automatycznie dowód zmiany obiektu w czasie. Na potrzeby warsztatu omawiamy wyidealizowane prostokątne karty o zadanych bokach; nie uczymy dobierania płaszczyzny realnego badania.
+
+Układ współrzędnych na ekranie jest kolejnym, odrębnym poziomem. Zależnie od prezentacji ekran może zostać obrócony lub przedstawiony z innym oznaczeniem kierunków. Obrót o ćwierć pełnego obrotu zamienia położenie poziome i pionowe na kartce, ale nie powoduje fizycznego obrotu dokumentowanego obiektu. Jeżeli metadane zachowano, możemy przypisać odczytane długości pierwotnym osiom. Jeśli ich nie ma, ostrożnie opisujemy niewiadomą. Standard DICOM pokazuje, jak ważne jest związanie informacji obrazowej z metadanymi [C]; sam fakt obecności etykiety nie gwarantuje jednak prawdziwości jej treści.
+
+##### 🧩 Przykład rozwiązany: ten sam komplet długości
+
+Na lekcji posługujemy się wyłącznie kartami modeli P i Q. Długości wyrażono w umownych jednostkach j, niezwiązanych z centymetrami czy danymi medycznymi.
+
+| Model | X (j) | Y (j) | Z (j) | Uporządkowane długości | Y/X w płaszczyźnie XY |
+|---|---:|---:|---:|---|---:|
+| P | 8 | 12 | 16 | 16, 12, 8 | 1,50 |
+| Q | 12 | 8 | 16 | 16, 12, 8 | 0,67 |
+
+Oba modele mają największą długość 16 j, a iloczyn trzech długości w obu przypadkach wynosi 1536 j³. Uporządkowane zestawy są identyczne. Mimo to iloraz Y/X dla P to 12/8 = 1,5, podczas gdy dla Q wynosi 8/12 = 2/3. W abstrakcyjnym modelu są to dwie różne charakterystyki kierunkowe, choć przedmioty mają identyczne rozmiary w sensie uporządkowanej listy. Nie należy potraktować otrzymanych ilorazów jako kryteriów diagnostycznych; są tylko działaniami na liczbach szkoleniowych.
+
+Teraz sporządź dwa widoki karty P, pierwszy z osią X poziomo, drugi z osią Y poziomo. W pierwszym szerokość zapisu wynosi 8 j, a wysokość 12 j. Po obrocie ekranu szerokość wynosi 12 j, a wysokość 8 j. Iloraz samej wysokości ekranu do szerokości ekranu zmienił się z 1,5 na 2/3. Natomiast iloraz Y/X przypisany do modelu nadal wynosi 1,5. Poprawne przywrócenie znaczenia osi wymaga potwierdzenia orientacji, a nie domyślenia się, co było na oryginalnym obrazie.
+
+Trzecia karta podaje długości 8 j i 16 j w płaszczyźnie XZ. Iloraz Z/X jest równy 2. Błędem byłoby zestawienie go z ilorazem Y/X i uznanie różnicy za zmianę tego samego parametru. Porównujemy dwa odrębne stosunki kierunkowe. Nawet przy hipotetycznej pewności, że wszystkie karty odnoszą się do modelu P, informacje o kształcie muszą być oznaczone rodzajem płaszczyzny i odpowiednimi wymiarami.
+
+```mermaid
+flowchart TD
+    A["Karta obiektu: identyfikator"] --> B["Płaszczyzna XY lub XZ"]
+    B --> C["Oznaczenia osi modelu"]
+    C --> D["Orientacja ekranu"]
+    D --> E{"Czy przypisanie jest ustalone?"}
+    E -->|Tak| F["Porównaj tę samą parę osi"]
+    E -->|Nie| G["Zapisz niepewność"]
+    F --> H["Opis liczbowy z kontekstem"]
+    G --> H
+```
+
+**Alternatywa tekstowa:** po ustaleniu tożsamości obiektu sprawdź płaszczyznę, znaczenie osi i orientację prezentacji. Jeżeli przypisanie długości do osi jest potwierdzone, porównuj tylko parę o takim samym znaczeniu; w przeciwnym razie zaznacz brak danych. Rezultatem jest opis z kontekstem, nie decyzja kliniczna.
+
+##### 📋 Ćwiczenie w parach: karta częściowa
+
+Przygotuj trzy kartoniki. Na A znajduje się zapis R, płaszczyzna XY, X=6 j i Y=9 j. Na B znajduje się ten sam identyfikator R, płaszczyzna XY, a wartości na ekranie opisano jako pozioma 9 j i pionowa 6 j. Na C znajduje się identyfikator R, płaszczyzna XZ, X=6 j, Z=9 j. Na B celowo usunięto oznaczenia kierunków.
+
+1. Oblicz iloraz Y/X dla A oraz Z/X dla C. Czy jednakowa liczba wystarcza do uznania, że oba zapisy dotyczą tej samej cechy?
+2. Określ dwie możliwe interpretacje kierunkowe zapisu B, zakładając, że osie ekranu są dokładnie równoległe do dwóch wielkości modelowych. Nie przypisuj dodatkowych możliwości obrotów skośnych, ponieważ nie ma ich w zadaniu.
+3. Zredaguj krótką notatkę o nieporównywalności A i B, z zaznaczeniem, której informacji brakuje.
+4. Wyjaśnij, dlaczego samo potwierdzenie wspólnego identyfikatora R nie rozwiązuje problemu.
+
+**Klucz:** A daje 9/6 = 1,5, C także 1,5. Pierwszy iloraz odnosi jednak Y do X, drugi Z do X. B może przedstawiać X=9 j, Y=6 j albo X=6 j, Y=9 j. Odpowiednie ilorazy Y/X wynoszą 2/3 albo 1,5. Poprawny komunikat: „Obie karty wskazują model R i płaszczyznę XY, ale brak orientacji ekranu w karcie B uniemożliwia jednoznaczne przypisanie długości do osi. Porównanie charakterystyki kierunkowej pozostaje nierozstrzygnięte”. Wspólny identyfikator pomaga ustalić tożsamość modelu, lecz nie dostarcza brakującej informacji o konwencji prezentacji.
+
+##### Ćwiczenie 2: zakres wynikający z niejednoznaczności
+
+Na karcie nowego obiektu S widnieją trzy uporządkowane długości: 4 j, 6 j i 10 j. Nie wiadomo, do których osi się odnoszą. Zapisz wszystkie sześć potencjalnych przypisań do osi X, Y i Z, a następnie oblicz zestaw możliwych wartości Y/X. Załóż, że wszystkie trzy długości są różne, żadna nie jest zerowa i każda odpowiada jednej osi.
+
+Rozwiązanie: stosunki to 6/4, 10/4, 4/6, 10/6, 4/10 i 6/10. Najmniejszy wynosi 0,4, największy 2,5. Nie jest to ciągły zakres fizycznie możliwych wartości, tylko sześć możliwości w skończonym modelu przypisań. Średnia wartości nie byłaby właściwym zastępstwem nieznanej orientacji. Jeżeli karta korekty ustala X=4 j, możliwe pozostają Y=6 lub 10 j. Zestaw ogranicza się do 1,5 i 2,5. To zmiana wiedzy o danych, nie zmiana obiektu.
+
+##### Ćwiczenie 3: dwie osie a trzeci wymiar
+
+Dwa fikcyjne modele T i U mają po 8 j w osi X oraz 12 j w osi Y. Wymiar Z dla T wynosi 4 j, dla U jest nieznany. Ktoś napisał, że oba modele mają identyczny kształt przestrzenny, ponieważ ich ilorazy Y/X są jednakowe. Zadanie polega na wskazaniu luki logicznej, a nie na zgadywaniu wartości Z.
+
+Klucz: oba modele mają identyczne podane wymiary w XY, lecz wymiar Z może być inny. Same wartości maksymalnych rozpiętości nie wystarczyłyby również do ustalenia pełnego konturu trójwymiarowego: różne bryły mogą mieć te same rozpiętości. Wnioskowanie ogranicza się do danych rzeczywiście opisanych, a nie do wszystkich cech obiektu. Nie należy też uznać nieznanej długości za zero.
+
+##### Rubryka i refleksja
+
+- 3 pkt: poprawne obliczenia oraz rozpoznanie osi w przykładzie podstawowym.
+- 3 pkt: właściwe rozróżnienie współrzędnych ekranu od osi modelu i odrębności płaszczyzn.
+- 2 pkt: wymienienie dwóch przypisań karty B i poprawny komunikat o brakującej orientacji.
+- 2 pkt: podanie sześciu możliwości oraz dwóch możliwości po korekcie w ćwiczeniu 2.
+- 2 pkt: poprawne uzasadnienie niepełności w ćwiczeniu 3 oraz zachowanie granic zastosowania.
+
+Suma 12 punktów. Próg zaliczenia na potrzeby warsztatu wynosi 8 punktów; uczestnik, który mimo brakujących metadanych sformułował rozpoznanie kliniczne, wraca do części o ograniczeniach interpretacyjnych. Ocena dotyczy rozumowania i dokumentacji na papierze, nie kompetencji do wykonywania realnych badań.
+
+##### 📚 Lektura i media z różnych krajów
+
+- [A] European Thyroid Association, Clinical Practice Guidelines for thyroid nodule management, 2023, angielski: https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/ . Kontekst definiowania cech w opisie.
+- [B] American College of Radiology, oficjalne zasoby TI-RADS, USA, angielski: https://www.acr.org/clinical-resources/clinical-tools-and-reference/reporting-and-data-systems/ti-rads . Terminologia i standaryzacja; nie przenosić reguł do modelu szkoleniowego.
+- [C] DICOM, PS3.3, wydanie 2017b, moduł US Region Calibration, angielski: https://dicom.nema.org/MEDICAL/dicom/2017b/output/chtml/part03/sect_C.8.5.5.html . Dokumentacja związku współrzędnych obrazu i przestrzeni fizycznej.
+- [D] Polska, rekomendacje towarzystw naukowych i Narodowej Strategii Onkologicznej, aktualizacja 2022, opis bibliograficzny: https://pubmed.ncbi.nlm.nih.gov/35593680/ . Przykład lokalnej adaptacji rekomendacji; przy pracy klinicznej sprawdzić aktualną wersję.
+- [E] Chinese Medical Association, chińskie wytyczne C-TIRADS z 2020 r., chiński: https://gpedu.yiigle.com/uploads/guide_html/2020%E7%94%B2%E7%8A%B6%E8%85%BA%E7%BB%93%E8%8A%82%E8%B6%85%E5%A3%B0%E6%81%B6%E6%80%A7%E5%8D%B1%E9%99%A9%E5%88%86%E5%B1%82%E4%B8%AD%E5%9B%BD%E6%8C%87%E5%8D%97%EF%BC%9AC-TIRADS%20-%20%E4%B8%AD%E5%8D%8E%E8%B6%85%E5%A3%B0%E5%BD%B1%E5%83%8F%E5%AD%A6%E6%9D%82%E5%BF%97.html . Przykład odrębnego słownika regionalnego.
+- [F] EUthyroid, europejski projekt badawczy, angielski: https://www.euthyroid.eu/euthyroid1-training/ . Kontekst standaryzacji badań populacyjnych; opis jasno ogranicza zastosowanie certyfikacji do badań epidemiologicznych.
+- [G] EUthyroid, materiał wideo na Vimeo wskazany w oficjalnym przewodniku projektu: https://vimeo.com/168037156 . Znaleziono i sprawdzono odnośnik w pierwotnym przewodniku https://www.euthyroid.eu/training-guide/EUthyroid%20-%20Thyroid%20Ultrasound%20Guidelines.pdf ; nie odtwarzano nagrania ani nie stwierdzono licencji na jego kopiowanie.
+
+Materiały sprawdzono 25 grudnia 2026 r. Zadanie medialne: porównaj cel dwóch instytucjonalnych dokumentów lub opisów materiałów, wskaż ich autora, język, grupę odbiorców i rok, bez przepisywania tabel punktacji czy instrukcji zabiegu. Wszystkie modele geometryczne tego warsztatu są autorskie; przed wykorzystaniem medycznym materiał wymaga niezależnej recenzji klinicznej.
+
 ### 6.4. Granice
 
 Granice mogą być:
