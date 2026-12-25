@@ -1,0 +1,83 @@
+::PULM112_Q01::Która informacja najlepiej opisuje stan wyjściowy?
+{
+=Konkretny wcześniejszy okres, czynność, warunki i wsparcie#Pozwala odnieść aktualne informacje do rzeczywistego punktu odniesienia.
+~Sam wiek metrykalny#Nie określa indywidualnego funkcjonowania.
+~Tylko dzisiejsza sytuacja#Nie opisuje wcześniejszego stanu.
+}
+
+::PULM112_Q02::W A czynność wykonano wcześniej i teraz z taką samą pomocą przy opakowaniach. Co wynika z karty?
+{
+=Udokumentowano podobne wykonanie tej czynności w opisanych warunkach#Nie uogólniamy na cały stan zdrowia.
+~Potwierdzono brak wszystkich chorób#Karta nie obejmuje rozpoznania.
+~Pojawiło się nowe ograniczenie tej czynności#Nie odnotowano zmiany zakresu wsparcia.
+}
+
+::PULM112_Q03::Która karta opisuje nową zmianę i nagłą ciężką duszność?
+{
+=B#Zmianie zakresu wsparcia towarzyszy wyraźny alarm.
+~A#Wsparcie w konkretnej czynności pozostało takie samo.
+~E#Nie było obserwacji możliwości spaceru.
+}
+
+::PULM112_Q04::W C osoba nie odczytała instrukcji bez wcześniej używanych okularów. Co można ustalić?
+{
+=Warunki różnią się, brak porównywalnej obserwacji#Nie rozpoznajemy nowego zaburzenia poznawczego.
+~Na pewno wystąpiło otępienie#To niepotwierdzone rozpoznanie.
+~Na pewno wszystkie funkcje są zachowane#Brak danych nie jest dowodem zachowania funkcji.
+}
+
+::PULM112_Q05::W E zamknięto korytarz, spacer nie odbył się. Który zapis jest właściwy?
+{
+=Spacer nie odbył się, zdolność wykonania nieobserwowana#Odnotowano barierę środowiska.
+~Osoba nie jest zdolna chodzić#Brak podstaw do takiego wniosku.
+~Osoba jest w pełni mobilna#Także nie ma potwierdzenia.
+}
+
+::PULM112_Q06::W D bliski opisuje nowe trudności z utrzymaniem uwagi. Co zrobić z informacją?
+{
+=Zachować źródło i czas oraz pilnie przekazać zespołowi#Nowa zmiana wymaga profesjonalnej oceny.
+~Pominąć ze względu na wiek#Wiek nie uzasadnia ignorowania zmiany.
+~Rozpoznać przyczynę płucną#Karta nie ustala etiologii.
+}
+
+::PULM112_Q07::Karta B zawiera nagłą ciężką duszność. Jaki priorytet?
+{
+=Natychmiast przekazać alarm zgodnie z procedurą#Bezpieczeństwo ma pierwszeństwo.
+~Najpierw formularz kruchości#To mogłoby opóźnić pomoc.
+~Najpierw próbę chodzenia#Nie wolno potwierdzać alarmu próbą wysiłkową.
+}
+
+::PULM112_Q08::Brak wcześniejszych danych o spacerze oznacza co?
+{
+=Nieustalony stan wyjściowy#Nie zakładamy ani sprawności, ani niesprawności.
+~Długotrwałą niezdolność spacerowania#Nie potwierdzono tego.
+~Stan w pełni prawidłowy#Brak danych nie oznacza prawidłowości.
+}
+
+::PULM112_Q09::Która informacja stanowi barierę środowiskową w kartach?
+{
+=Zamknięty korytarz#Dotyczy dostępności drogi, nie automatycznie zdolności osoby.
+~Sam wiek osoby#Wiek nie jest opisaną przeszkodą w otoczeniu.
+~Wszystkie przewlekłe choroby bez szczegółów#Nie opisuje określonej bariery środowiska.
+}
+
+::PULM112_Q10::Czy kartę B można traktować jako narzędzie klinicznej oceny kruchości?
+{
+=Nie, to fikcyjna dokumentacja z alarmem#Nie nadajemy punktacji klinicznej i nie opóźniamy pomocy.
+~Tak, na podstawie wieku i potrzeby pomocy#Nie jest to prawidłowe narzędzie oceny.
+~Tak, po wykonaniu testu ruchowego#Próby fizyczne są wykluczone.
+}
+
+::PULM112_Q11::Który zapis zachowuje pochodzenie informacji?
+{
+=Bliski zgłasza zmianę uwagi od kilku godzin#Wskazuje źródło i ramę czasową.
+~Potwierdzono określoną chorobę mózgu#Nie ma wyniku diagnostycznego.
+~Osoba jest zbyt stara na wywiad#To stygmatyzujące uogólnienie.
+}
+
+::PULM112_Q12::Co ocenia pakiet dydaktyczny?
+{
+=Analizę fikcyjnej dokumentacji i bezpieczny przekaz#Nie nadaje uprawnień medycznych.
+~Umiejętność samodzielnego rozpoznania choroby#Nie jest to cel zadania.
+~Umiejętność doboru terapii oddechowej#Zadanie wyklucza decyzje terapeutyczne.
+}
