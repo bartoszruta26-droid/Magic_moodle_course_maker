@@ -4971,7 +4971,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 89.10. Porównanie norm wewnętrznych i prawa kanonicznego
 - Plik: `89_10_porownanie_norm_wewnetrznych_i_prawa_kanonicznego.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](89_10_porownanie_norm_wewnetrznych_i_prawa_kanonicznego.md)
 
 ### Rozdział 90. Sakrament małżeństwa w prawie kanonicznym
 - Plik: `90_00_sakrament_malzenstwa_w_prawie_kanonicznym.md`
