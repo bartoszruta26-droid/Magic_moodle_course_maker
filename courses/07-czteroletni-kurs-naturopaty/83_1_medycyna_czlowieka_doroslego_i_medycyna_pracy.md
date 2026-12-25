@@ -87,3 +87,96 @@ Cel, fikcyjne zadanie, zgłoszenie osoby, chronologia, obserwacja, brakujące da
 6. WHO. Occupational hazards in the health sector. https://www.who.int/tools/occupational-hazards-in-health-sector/
 
 Dostęp 24.12.2026. Przed zastosowaniem materiału konieczne: niezależna recenzja, aktualizacja prawna i próba importu Moodle.
+
+
+## 10. 📊 Liczba zdarzeń, czas pracy i możliwość zgłoszenia — pracownia rzetelnej analizy organizacyjnej
+
+**Czas:** 90 minut. Uzupełnienie punktów 5–8; wyłącznie papierowy warsztat analizy zbiorczych, całkowicie fikcyjnych danych. Nazwy oddziałów, okresy, liczby i opisy nie dotyczą żadnego rzeczywistego pracodawcy ani osoby. Nie oceniamy rzeczywistych stanowisk pracy, nie wykonujemy pomiarów narażenia, nie ustalamy wypadku przy pracy, nie orzekamy o zdrowiu pracownika ani nie przygotowujemy dokumentacji dla urzędu. Celem jest odróżnienie liczby odnotowanych zdarzeń od liczby godzin i osób, których dotyczą, oraz od rzeczywistej jakości systemu zgłaszania.
+
+### 10.1. Cele kształcenia
+
+Uczestnik rozróżnia licznik, mianownik i jednostkę obserwacji w zbiorczym zestawieniu organizacyjnym. Rozpoznaje, kiedy dwa wskaźniki obliczone na podstawie tych samych liczb odpowiadają na odmienne pytania. Potrafi wyjaśnić znaczenie niepełnych zgłoszeń i zmiany zasad rejestracji, zaproponować neutralny komentarz zamiast rankingu pracowników, a także nauczyć się odróżniać wynik zbiorczego zestawienia od właściwej oceny ryzyka zawodowego. Wszystkie obliczenia są wykonywane dla ćwiczenia, bez stosowania norm prawnych lub klinicznych. Nikt nie musi ujawniać, czy miał wypadek, był niezdolny do pracy lub korzystał z opieki zdrowotnej.
+
+### 10.2. Dlaczego same liczby zdarzeń bywają mylące
+
+W tabeli opisującej funkcjonowanie dwóch zespołów można zobaczyć, że w jednym odnotowano więcej zdarzeń niż w drugim. Nie musi to od razu oznaczać, że pierwsze środowisko jest bardziej ryzykowne. Zespół mógł wykonać więcej pracy, mógł być liczniejszy, mógł obejmować inne rodzaje zadań albo mieć sprawniejszy i łatwiej dostępny system zgłoszeń. Możliwe jest również współwystępowanie kilku czynników. Nie rozstrzygamy ich na podstawie jednego zestawienia.
+
+W metodologii publicznych statystyk pracy występują różne podstawy obliczania wskaźników. Polski GUS w zeszycie metodologicznym Wypadki przy pracy opisuje wskaźnik odnoszony do liczby poszkodowanych na tysiąc pracujących oraz określa sposób wyznaczania liczby pracujących dla danego badania. Międzynarodowa Organizacja Pracy przedstawia rozróżnienia między częstością zdarzeń według godzin pracy a wskaźnikami odniesionymi do liczby pracowników. Amerykańskie Bureau of Labor Statistics wykorzystuje w określonym systemie statystyki wskaźnik oparty na przepracowanych godzinach oraz zdefiniowanych kategoriach rejestrowanych przypadków.
+
+Te systemy nie są zamienne. Różnią się celem, definicjami przypadków, mianownikiem, okresem i niekiedy populacją objętą rejestracją. Przykładowo korygowanie jedynie mnożnika z tysiąca na sto tysięcy nie zapewni porównywalności, jeśli jedna tabela odnosi się do osób poszkodowanych, a druga do liczby zdarzeń w jednostce czasu. Dlatego w naszym warsztacie stosujemy własne, umowne nazewnictwo i wyłącznie fikcyjne liczby. Nie obliczamy wskaźników do celów urzędowych. Uczymy się natomiast zauważać, co dokładnie jest dzielone przez co.
+
+| Pojęcie | Co może znaczyć w ćwiczeniu? | Jaki jest błąd interpretacyjny? |
+|---|---|---|
+| Liczba zapisów | Wszystkie wiersze z kart zdarzeń | Uznanie kilku kopii jednego zdarzenia za kilka zdarzeń |
+| Liczba zdarzeń | Odrębne rekordy zdarzeń spełniające przyjętą definicję | Uznanie liczby zdarzeń za liczbę różnych osób |
+| Liczba osób | Osoby należące do określonej grupy | Pominięcie różnic czasu lub rodzaju zadań |
+| Godziny pracy | Łączny czas pracy grupy w danym okresie | Utożsamienie czasu pracy z czasem konkretnego narażenia |
+| Godziny czynności | Czas wykonywania wybranej, zdefiniowanej czynności | Przeniesienie wyniku z jednego rodzaju zadania na całą organizację |
+| Brak zapisu | Nie znaleziono odpowiedniego rekordu | Wnioskowanie, że żadne zdarzenie nie zaszło |
+
+Przykład różnicy jednostek obserwacji jest prosty: jeśli o jednym zdarzeniu sporządzono trzy notatki w trzech systemach, istnieją trzy zapisy. Po potwierdzeniu tożsamości zdarzenia można mówić o jednym zdarzeniu. Jeżeli w innym przypadku powstały trzy niezależne rekordy dotyczące różnych okresów lub sytuacji, nie wolno ich automatycznie scalić tylko dlatego, że mają podobne opisy.
+
+### 10.3. Rozwiązany przykład — fikcyjny zakład „Pracownia kartonowa”
+
+Zespoły Alfa i Beta wykonują wyłącznie umowne zadania organizacyjne w symulacji. W arkuszu zdefiniowano kategorię Z jako zdarzenie organizacyjne spełniające szkoleniowe kryterium: odrębne, zgłoszone i potwierdzone zdarzenie, które spowodowało konieczność wyjaśnienia przerwania toku pracy. Z nie oznacza rozpoznania choroby, urazu, wypadku w rozumieniu prawa ani udokumentowanego narażenia. Nie ma informacji o stanie zdrowia żadnej osoby.
+
+| Zespół, okres | Osoby w umownej grupie | Godziny pracy | Rekordy Z | Godziny zadania X |
+|---|---:|---:|---:|---:|
+| Alfa, okres 1 | 20 | 2 000 | 4 | 900 |
+| Beta, okres 1 | 30 | 4 000 | 6 | 1 800 |
+| Alfa, okres 2 | 20 | 2 000 | 8 | 900 |
+
+**Krok 1 — liczby bezwzględne.** W pierwszym okresie Beta miała 6 rekordów Z, Alfa 4. To mówi, ile zdarzeń odnotowano. Nie rozstrzyga, czy czas pracy i zakres czynności były porównywalne.
+
+**Krok 2 — wskaźnik względem czasu pracy.** Wyłącznie dla tej pracowni przyjmujemy umowny mnożnik 1 000 godzin. Obliczamy W = Z / H × 1000, gdzie H oznacza godziny pracy odpowiedniej grupy i okresu. Dla Alfa w okresie 1 otrzymujemy 4/2000 × 1000 = 2, natomiast dla Beta 6/4000 × 1000 = 1,5. W tej definicji Alfa ma więcej odnotowanych rekordów Z na jednostkę czasu pracy, pomimo mniejszej liczby bezwzględnej. Nie jest to kliniczny lub urzędowy wskaźnik wypadkowości.
+
+**Krok 3 — wskaźnik względem liczby osób.** Dla wyjaśnienia różnicy przyjmujemy drugi umowny mnożnik, 100 osób. Alfa: 4/20 × 100 = 20 zdarzeń na 100 osób; Beta: 6/30 × 100 = 20 zdarzeń na 100 osób. Oba wyniki są takie same, lecz nie należy z tego wnioskować, że udział osób dotkniętych zdarzeniami wynosi 20%. Licznik stanowi liczba zdarzeń, nie liczba różnych osób.
+
+**Krok 4 — niezgodny mianownik.** Uczestnik proponuje obliczyć 4/900 i 6/1800, odnosząc wszystkie rekordy Z do godzin zadania X. Nie można tego zrobić z opisanych danych, ponieważ Z obejmuje zdarzenia z wszystkich zadań. Nie ustalono, ile z nich dotyczyło zadania X. Potrzeba osobnego licznika zgodnego z mianownikiem. Nie obliczamy brakującej liczby z proporcji godzin, bo nie mamy założenia, że zdarzenia rozkładały się proporcjonalnie.
+
+**Krok 5 — zmiana w czasie.** W okresie 2 Alfa zaczęła stosować prostszy formularz zgłoszenia, dostępny także w godzinach popołudniowych. Liczba rekordów Z wzrosła z 4 do 8 przy tej samej liczbie godzin. Wskaźnik względem czasu wynosi 4 na 1000 godzin. Jednak tej różnicy nie można samodzielnie przypisać zmianie ryzyka. Równie dobrze mogła wzrosnąć dostępność zgłaszania i kompletność danych, albo zmieniły się inne warunki. Potrzebne jest porównanie definicji oraz sposobu rejestrowania zdarzeń przed zmianą i po niej.
+
+**Przykładowa notatka:** „W okresie 1 Alfa odnotowała 2 rekordy Z na 1000 godzin pracy, Beta 1,5. Miary odnoszone do liczby osób dają wartości równe. Nie ustalono liczby zdarzeń związanych z zadaniem X. W okresie 2 wzrósł wskaźnik Alfa, ale równolegle zmieniono dostępność kanału zgłoszeń. Zestawienie nie pozwala określić rzeczywistego ryzyka ani przyczyn wzrostu”.
+
+### 10.4. Czego nie rozstrzyga nawet poprawny wskaźnik
+
+W organizacji pracy potrzebna jest właściwa ocena ryzyka obejmująca różne rodzaje zagrożeń, ich kontekst oraz działania zapobiegawcze. EU-OSHA w materiałach dotyczących oceny ryzyka i roli pracowników podkreśla potrzebę uwzględnienia rzeczywistych warunków pracy, udziału pracowników, dokumentacji i ponownej oceny zastosowanych środków. Same zbiorcze liczby mogą wskazywać pytanie do dalszego zbadania, lecz nie zastępują kompetentnej oceny. Nie tworzymy w ćwiczeniu rankingu bezpieczeństwa osób, nie premiujemy braku zgłoszeń, nie sugerujemy pracownikom ukrywania informacji w celu obniżenia wskaźnika.
+
+Warto szczególnie rozpoznać sytuację, kiedy godziny wykazywane w raporcie pochodzą z planu, a nie z rzeczywistego wykonania. Jeśli dokument określa mianownik jako czas zaplanowany, tak go nazywamy. Urlop, nieobecność lub inne zadanie mogą spowodować różnicę między planem a wykonaniem. Jeżeli dwa zespoły stosują odmienny sposób liczenia, nie budujemy wspólnych wskaźników bez uprzedniego ujednolicenia definicji. W zestawieniu zbiorczym należy również unikać identyfikowania poszczególnych osób na podstawie rzadkich zdarzeń, a przy pracy na danych rzeczywistych zapewnić ochronę prywatności zgodnie z wymaganym zakresem.
+
+### 10.5. 🗺️ Diagram rzetelnego zestawienia
+
+~~~mermaid
+flowchart TD
+ A["Ustal pytanie, kategorię zdarzeń i okres"] --> B["Sprawdź, czy rekordy są odrębne"]
+ B --> C["Wybierz zgodny mianownik oraz jego jednostkę"]
+ C --> D["Oblicz fikcyjny wskaźnik z opisanym mnożnikiem"]
+ D --> E["Sprawdź zmiany zgłaszania i brakujące dane"]
+ E --> F["Nie zmieniaj statystyki w diagnozę lub orzeczenie"]
+ F --> G["Zapisz ograniczony wniosek do dyskusji"]
+~~~
+
+**Alternatywa tekstowa:** Zdefiniować licznik, okres i jednostkę; odróżnić rekordy od zdarzeń; wybrać mianownik odpowiadający licznikowi; obliczyć wskaźnik wyłącznie w modelu; odnotować zmianę dostępności zgłoszeń. Na końcu sformułować wniosek o danych, nie o stanie zdrowia osób ani formalnej ocenie ryzyka.
+
+### 10.6. ✍️ Ćwiczenia, klucz i rubryka
+
+1. Grupa A odnotowała 5 fikcyjnych Z w 2 500 godzinach, grupa B 6 w 4 000. Oblicz W na 1000 godzin. Porównaj liczby bezwzględne i wskaźniki.  
+2. Grupa C liczy 25 osób i zarejestrowano 5 zdarzeń Z. Oblicz liczbę zdarzeń na 100 osób i wskaż, dlaczego nie jest to odsetek osób, których dotyczyły zdarzenia.  
+3. Na karcie zadania Y wpisano 800 godzin, lecz licznik 7 oznacza wszystkie Z ze wszystkich zadań. Wyjaśnij brak uniemożliwiający obliczenie wskaźnika Y.  
+4. Zespół poprawił dostęp do kanału zgłaszania; następnie liczba rejestrowanych zdarzeń wzrosła. Podaj dwie konkurencyjne interpretacje i informację, której potrzebujesz do dalszej oceny.  
+5. Trzy wiersze tabeli zawierają ten sam umowny identyfikator zdarzenia, a dwa pozostałe inne. Rozdziel liczbę wierszy i potencjalną liczbę odrębnych zdarzeń; wskaż, co trzeba zweryfikować.  
+6. Napisz dwa zdania do fikcyjnego raportu zakładu, wyraźnie ograniczając wniosek do analizowanych danych. Zaproponuj jedno pytanie do kompetentnego zespołu BHP, bez oceny zdrowia pracowników.
+
+**Klucz:** 1. A = 5/2500 × 1000 = 2, B = 6/4000 × 1000 = 1,5; B ma większą liczbę bezwzględną, lecz mniejszy wskaźnik na jednostkę czasu. 2. 5/25 × 100 = 20 zdarzeń na 100 osób, nie 20% osób; osoba może być związana z więcej niż jednym zdarzeniem. 3. Brakuje liczby zdarzeń dotyczących wyłącznie Y. 4. Wzrost może wynikać z poprawy zgłaszania albo z faktycznej zmiany warunków; trzeba porównać definicję i kompletność danych, okresy i organizację zadań. 5. Pięć wierszy, potencjalnie trzy odrębne zdarzenia; najpierw ustalić zgodność identyfikatorów oraz poprawność powiązań. 6. Przykład: „Wzrosła częstość zarejestrowanych zdarzeń Z na 1000 godzin, równolegle zmieniono sposób raportowania. Czy zespół BHP może zweryfikować porównywalność okresów i definicji?”. Nie rozpoznajemy przyczyny ani nie orzekamy o pracownikach.
+
+Za każde zadanie 0–2 punkty, razem 12. 0 — błędne utożsamienie liczników lub brak odpowiedzi, 1 — poprawny wynik bez uzasadnienia albo brak jednostki, 2 — poprawny wynik z uzasadnieniem i oznaczeniem granic danych. Dla odpowiedzi tekstowych oceniamy neutralność oraz rozpoznanie właściwych kompetencji. Rubryka jest informacją zwrotną w dodatkowej pracowni i nie zmienia wcześniejszych zasad oceniania.
+
+### 10.7. 🌍 Źródła i materiały uzupełniające
+
+- GUS, [Zeszyt metodologiczny Wypadki przy pracy](https://stat.gov.pl/files/gfx/portalinformacyjny/pl/defaultaktualnosci/5818/12/1/1/zeszyt__metodologiczny-wypadki_przy_pracy.pdf). Polska metodologia statystyczna; w warsztacie nie używamy jej do prawnej klasyfikacji zdarzeń.
+- ILO, [Questions & Answers dotyczące statystyk](https://www.ilo.org/resource/questions-answers) oraz [pakiet szkoleniowy OSH — definicje miar](https://www.ilo.org/sites/default/files/wcmsp5/groups/public/%40ed_protect/%40protrav/%40safework/documents/instructionalmaterial/wcms_215449.pdf). Różnice definicji i mianowników, nie instrukcja urzędowa dla Polski.
+- U.S. Bureau of Labor Statistics, [How To Compute Your Firm's Incidence Rate](https://www.bls.gov/iif/overview/compute-nonfatal-incidence-rates.htm). Odmienny system statystyki USA; nie kopiujemy jego progów i definicji prawnych.
+- EU-OSHA OiRA [CZ: role i obowiązki](https://oira.osha.europa.eu/cs/roles-and-responsibilities) i [SK: cel oceny ryzyka](https://oira.osha.europa.eu/sk/purpose-risk-assessment). Materiały instytucjonalne o znaczeniu informacji i udziału pracowników, nie zastępują oceny właściwej dla realnego stanowiska.
+- [EU-OSHA, The Online interactive Risk Assessment project on film, YouTube](https://www.youtube.com/watch?v=WGOGNSsUQno), [ETUCE, prezentacja OiRA dla szkolnictwa wyższego, YouTube, 2024](https://www.youtube.com/watch?v=n6ALkwFVods). Zweryfikowane metadane publicznego materiału społecznościowego, bez odtwarzania i bez potwierdzenia licencji na reprodukcję; tekstowe źródła wystarczają do rozwiązania ćwiczeń.
+
+Dostępność publicznych linków i ich temat zweryfikowano 25 grudnia 2026 r. W tym zestawie potwierdzono publikacje PL/CZ/SK/EN oraz instytucje międzynarodowe i amerykańskie. Materiałów rosyjskich i chińskich nie potwierdzono w tej kwerendzie. Przed wykorzystaniem na zajęciach wymagane są przegląd merytoryczny, prawny i próba importu Moodle. Warsztat nie upoważnia do wykonywania badań, oceny bezpieczeństwa stanowisk ani podejmowania decyzji o zdolności do pracy.
