@@ -753,6 +753,95 @@ Zmiana wyniku może wynikać z rzeczywistej poprawy, ale także z uczenia się t
 
 Efekt podłogi występuje, gdy pacjent ma tak duże ograniczenie, że test nie pozwala odróżnić stopnia ciężkości. Efekt sufitu pojawia się, gdy test jest zbyt łatwy dla pacjenta i nie ujawnia subtelnych deficytów. W takich sytuacjach trzeba dobrać inne narzędzie lub uzupełnić wynik jakościowym opisem.
 
+#### 📏 15.5.A. Pracownia granic skali: ten sam wynik nie zawsze oznacza ten sam stan lub przebieg
+
+**Cele:** uczestnik potrafi wskazać minimum i maksimum narzędzia, odróżnić osiągnięcie krańca skali od rzeczywistej granicy funkcji, obliczyć udział skrajnych wyników z właściwym mianownikiem, rozpoznać ograniczenie porównania w czasie oraz zaproponować neutralny sposób opisu. Czas przewidziany: około 55 minut. Pracujemy na fikcyjnych liczbach i papierowych paskach, nie na ruchach własnej ręki ani kończyn pacjentów. Nie wykonujemy żadnej rzeczywistej próby neurologicznej, nie stosujemy przyrządów do pomiaru siły, nie odtwarzamy chronionych formularzy ani reguł klinicznych. Model nie jest skalą kliniczną i nie służy do określania uprawnień, rozpoznania, rokowania lub kwalifikowania do rehabilitacji.
+
+##### Skąd bierze się ograniczenie pomiaru?
+
+W badaniu funkcjonalnym kończyny górnej ten sam wynik dwóch osób może oznaczać, że narzędzie nie odróżnia ich w badanym zakresie. Nie dowodzi jednak, że obie osoby mają identyczne możliwości, uczestniczą w tych samych aktywnościach lub potrzebują identycznego wsparcia. Warto rozpatrzyć, jakie zadanie narzędzie reprezentuje, jakie właściwości mają jego kategorie i w jakich warunkach zebrano informacje. Wybór odpowiedniej metody wymaga oceny treści, trafności, powtarzalności, błędu pomiaru i zdolności wykrywania zmian, w tym w populacji i kontekście konkretnego zastosowania.
+
+Jeżeli narzędzie ma skończony zakres możliwych wyników, pewne różnice mogą zostać ukryte przy jego krańcach. Statystyczne pojęcia efektu podłogi lub sufitu często opisują nagromadzenie wyników blisko minimum albo maksimum, a w szczególności na skraju narzędzia. Należy odróżnić tę własność rozkładu w grupie od stwierdzenia, że pojedyncza osoba otrzymała wynik skrajny. Ten drugi fakt może być wskazówką do ostrożniejszej interpretacji i określenia zakresu, lecz sam nie udowadnia jakości lub braku jakości narzędzia.
+
+W publikacji Terwee i współpracowników z 2007 r. rozpatrywano efekty podłogi i sufitu wraz z innymi właściwościami kwestionariuszy. Współczesne materiały COSMIN rozróżniają m.in. trafność treści, powtarzalność, błąd pomiaru i responsywność, czyli zdolność narzędzia do odzwierciedlania zmian w badanej właściwości. Nie należy przenosić automatycznie pojedynczego procentowego kryterium z pracy dotyczącej określonej klasy instrumentów na dowolną próbę neurologiczną. W naszym modelu żadna wartość procentowa nie jest progiem klinicznym.
+
+Dodatkowo wynik opisujący wykonanie zadania w określonym środowisku nie wyczerpuje informacji o codziennym funkcjonowaniu. WHO w klasyfikacji ICF porządkuje informacje o funkcjach i strukturach ciała, aktywności, uczestniczeniu i czynnikach środowiskowych. To uzasadnia zadawanie różnych pytań, zamiast mnożenia prób wyłącznie dlatego, że wynik osiągnął maksimum. W razie rzeczywistej potrzeby klinicznej zespół dobiera odpowiednio zwalidowane narzędzie w granicach kompetencji i przy uwzględnieniu celów oraz preferencji osoby. Nie należy samodzielnie przedłużać ani zmieniać standaryzowanego testu tylko po to, aby pozbyć się efektu sufitu.
+
+##### 🔎 Model papierowy dwóch zakresów
+
+Na kartce rysujemy dwie osie: A od 0 do 10 i B od 0 do 20. Nie mają jednostek medycznych. Dla dowolnej fikcyjnej liczby ukrytej x od 0 do 20 model A pokazywałby mniejszą z liczb x i 10, a model B odczytywałby x. W zapisie A(x) = min(x,10). To świadomie uproszczona reguła arytmetyczna, a nie rzeczywisty model ludzkiej funkcji, normy ani skali neurologicznej. W odczycie modelu znamy obie reguły i wartości źródłowe. W praktyce klinicznej nie dostajemy uniwersalnej ukrytej liczby opisującej wszystkie funkcje osoby.
+
+| Karta | Ukryta liczba x | Wyjście A | Wyjście B |
+|---|---:|---:|---:|
+| P | 7 | 7 | 7 |
+| Q | 10 | 10 | 10 |
+| R | 13 | 10 | 13 |
+| S | 18 | 10 | 18 |
+| T | 20 | 10 | 20 |
+
+Karta P nie osiąga górnego krańca żadnego z modeli. Karta Q ma wynik A równy 10 i jest to dokładnie jej ukryta liczba. Karty R, S i T także mają wynik A równy 10, chociaż ich liczby źródłowe są odmienne. Gdy obserwator ma tylko A, nie może odróżnić Q, R, S i T. Może rzetelnie zapisać „wynik A osiągnął maksymalną kategorię”, a nie „wartość źródłowa wynosi dokładnie 10”. Z samego A nie wolno obliczać ukrytej różnicy między R i S. W tym przykładzie B ma szerszy zakres modelowy, lecz nie wynika stąd, że narzędzie o większej liczbie dopuszczalnych punktów jest zawsze lepsze. Inna skala może mierzyć inną właściwość, mieć inne obciążenie i inne błędy.
+
+Wprowadźmy teraz model D od 0 do 10, z dolnym ograniczeniem: D(x) = max(0,x−5) dla x od 0 do 15. Karty o wartości 0, 2 i 5 wszystkie mają D równe 0. Wynik zerowy sam nie odróżnia tych kart. Jeśli x zmieni się z 2 do 4, wynik D pozostanie 0, choć wartość źródłowa wzrosła o dwa. Jeśli x zmieni się z 4 do 7, wynik D zmieni się z 0 do 2, choć źródłowa różnica wynosi trzy. Model pokazuje, że ograniczenie zakresu może ukryć część zmiany, a nie wyłącznie całkowitą różnicę. Nie jest to opis rzeczywistego niedowładu ani przewidywanie wyniku rehabilitacyjnego.
+
+~~~mermaid
+flowchart TD
+ A["Wynik z oznaczeniem skali i wersji"] --> B{"Jest wartość i znany zakres?"}
+ B -->|"Nie"| C["Zapisz brak lub nieporównywalność"]
+ B -->|"Tak"| D{"Wynik na krańcu skali?"}
+ D -->|"Tak"| E["Nazwij ograniczenie rozróżniania"]
+ D -->|"Nie"| F["Odczytaj wartość w zakresie"]
+ E --> G["Sprawdź porównywalność i cel"]
+ F --> G
+ G --> H["Opis wyniku z granicami wnioskowania"]
+~~~
+
+**Alternatywa tekstowa:** po sprawdzeniu identyfikatora narzędzia i jego zakresu odróżnij wynik skrajny od brakującego; odnotuj możliwe ograniczenie rozróżniania i sprawdź, czy porównywane obserwacje odpowiadają temu samemu pytaniu.
+
+##### Dwa momenty oraz mianownik
+
+W drugim przykładzie cztery karty mają pary ukrytych liczb: U 8→12, V 13→18, W 10→7, Z 4→6. Zapis A wskazuje odpowiednio 8→10, 10→10, 10→7 i 4→6. Obserwator A dostrzega zmianę +2, 0, −3 i +2, mimo że dla V różnica źródłowa wynosi +5. Równość wyniku V nie jest fałszywą informacją o wyniku skali, ale może prowadzić do fałszywego wniosku, jeżeli utożsamimy ją z brakiem wszelkiej zmiany. Odczyt V powinien brzmieć: „A osiągnęło maksimum w obu momentach; narzędzie nie odróżniło wartości powyżej granicy”. Nie przypisujemy wartości źródłowej osobie na podstawie realnej skali.
+
+Pojawia się też pytanie o częstość wyników skrajnych. W rejestrze ośmiu papierowych kart zapisano wartości A: 0, 2, 10, 10, brak, 6, 10, brak. Sześć kart zawiera ustaloną wartość. Minimum jest w jednej z sześciu, maksimum w trzech z sześciu, a brak danych występuje w dwóch z ośmiu. Właściwe odsetki to odpowiednio około 16,7 procent ustalonych wyników na podłodze, 50 procent ustalonych wyników na suficie i 25 procent brakujących kart. Można dodatkowo podać trzy maksima z ośmiu planowanych kart, czyli 37,5 procent potwierdzonych maksimów w całym rejestrze, ale trzeba jawnie ujawnić, że dwa pola są nieustalone.
+
+Gdyby dla dwóch braków później pojawiły się poprawne wartości, liczba maksimów w całym rejestrze mogłaby w modelu pozostać 3 albo wynieść 4 lub 5. Granice logiczne dla wszystkich ośmiu kart wynoszą więc 37,5–62,5 procent. Nie jest to przedział ufności ani ocena rzeczywistej próby klinicznej, lecz zakres arytmetyczny dla przewidzianego skończonego zbioru. Nie jest również uprawnione odrzucenie kart skrajnych w celu sztucznego poprawienia rozkładu. Uczestnik powinien zachować rzeczywisty zapis oraz opisać metodę postępowania z brakiem danych.
+
+##### ✏️ Zadania samodzielne
+
+**A. Granice modelu.** Dla modelu A i kart o liczbach źródłowych 6, 10, 11, 17 podaj cztery wartości wyjściowe. Wskaż parę różnych kart o tym samym wyniku. Czy wynik A=10 oznacza dokładnie x=10? Wyjaśnij ograniczenie jednym zdaniem.
+
+**B. Zmiany w czasie.** Fikcyjne karty J i K mają ukryte liczby 9→14 oraz 15→19. Podaj wyjścia A w obu momentach, różnice wyjścia i różnice źródłowe. Który zapis pozwala stwierdzić jedynie brak zmiany odczytu? Zapisz krótki wniosek bez odniesienia do człowieka.
+
+**C. Mianowniki i brak.** W siedmiu kartach wartości A to: 0, 0, 3, 10, brak, 10, 8. Oblicz udział wyników minimalnych i maksymalnych wśród kompletnych oraz udział braków wśród planowanych. Podaj skrajne możliwe odsetki maksimów w całej siódemce po uzupełnieniu brakującego pola. Nie traktuj uzyskanych wartości jako klinicznych progów.
+
+**D. Komunikacja i bezpieczeństwo.** Fikcyjna karta raportu zawiera zdanie „W obu obserwacjach wynik był maksymalny, zatem nie ma ograniczeń funkcjonalnych”. Zastąp je trzema zdaniami opisującymi zakres, porównywalność i potrzebę dopasowania dalszej informacji do pytania. Nie wybieraj rzeczywistego testu dla osoby i nie sugeruj wykonania dodatkowego manewru. Jeśli fikcyjna informacja dotyczyłaby nagłego deficytu neurologicznego, priorytetem jest pilna pomoc medyczna, nie kolejne pomiary.
+
+##### Klucz i kryteria
+
+**A.** Wyniki 6, 10, 10, 10. Przykładowa para 11 i 17 ma jednakowe wyjście 10. A=10 oznacza w tym modelu x co najmniej 10 i najwyżej 20, ponieważ tak zdefiniowano zakres, a nie dokładnie 10. **B.** J: 9→10, różnica odczytu +1, źródłowa +5. K: 10→10, różnica odczytu 0, źródłowa +4. Możemy przyjąć, że zapis modelu A dla K nie wykazuje zmiany; nie możemy z tego wyprowadzić braku zmiany x. **C.** Sześć pełnych kart; minimum 2/6 i maksimum 2/6, oba około 33,3 procent. Brak 1/7, około 14,3 procent. Maksima po uzupełnieniu 2/7 lub 3/7, czyli około 28,6–42,9 procent. **D.** „W obu obserwacjach narzędzie wykazało górny kraniec swojego zakresu. Nie daje to podstaw do wykluczenia ograniczeń w innym zadaniu lub środowisku ani zmiany powyżej zakresu. W razie potrzeby należy ustalić cel i zakres dodatkowej informacji z właściwym zespołem, uwzględniając preferencje osoby.” Dopuszczalne równoważne odpowiedzi.
+
+| Kryterium | Pkt |
+|---|---:|
+| A: odczyt, przykład równości i poprawne ograniczenie | 3 |
+| B: dwie różnice odczytu, źródłowe i interpretacja | 3 |
+| C: właściwe liczniki, mianowniki, brak i granice | 3 |
+| D: komunikacja zakresu, brak nadinterpretacji i bezpieczeństwo | 3 |
+
+Maksimum 12 pkt; proponowany próg 9 pkt. Błąd zakwalifikowania rzeczywistej osoby na podstawie modelu lub nakłanianie do czynności klinicznej wymaga poprawy niezależnie od punktów. Próg jest wyłącznie dydaktyczny.
+
+##### 🌍 Źródła i słownik do warsztatu
+
+- [Terwee i wsp., 2007, Quality criteria were proposed for measurement properties of health status questionnaires](https://pubmed.ncbi.nlm.nih.gov/17161752/) — Holandia, angielski; oryginalna praca metodologiczna o różnych właściwościach pomiaru.
+- [COSMIN](https://www.cosmin.nl/) — Holandia, angielski; zasady wyboru i oceny narzędzi. Warto odróżnić ocenę właściwości pomiarowej od wyliczenia wyniku pojedynczej karty.
+- [EULAR: słownik metodologiczny](https://oml.eular.org/glossary/) — Europa, angielski; odróżnienie responsywności od interpretacji zmiany.
+- [WHO: ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health) — źródło międzynarodowe, angielski; klasyfikacja funkcjonowania i kontekstu.
+- [Centrum e-Zdrowia: polskie wydanie ICF](https://www.cez.gov.pl/fileadmin/user_upload/Wytyczne/statystyka/icf_polish_version_56a8f7984213a.pdf) — Polska, polski; pojęcia i zakres, nie protokół badania.
+- [NICE NG236: Stroke rehabilitation in adults](https://www.nice.org.uk/guidance/ng236) — Wielka Brytania, angielski, 2023; wytyczne pokazujące potrzebę wielowymiarowej oceny.
+- 🎬 [COSMIN: conducting a systematic review of outcome measurement instruments](https://www.youtube.com/watch?v=C3RFCilfCxU) — Holandia, angielski, około 2024; edukacyjny film o wyborze narzędzi. Można skorzystać z opisu zamiast nagrania; nie jest instrukcją kliniczną.
+
+Linki sprawdzono w wynikach wyszukiwania 25.12.2026, filmu nie kopiowano. Nie dodano materiałów z regionów, dla których nie potwierdzono trafnego otwartego źródła.
+
+**Słownik:** zakres — zbiór dopuszczalnych wyników; minimum i maksimum — krańce skali; efekt podłogi i sufitu — ograniczenia rozróżniania związane z nagromadzeniem wyników skrajnych; brak — stan wymagający osobnego odnotowania; responsywność — zdolność odzwierciedlania zmian badanego konstruktu. Zasada końcowa: raportuj, co narzędzie faktycznie rozróżniło, i jasno nazwij to, czego nie pozwalało ocenić.
+
 ### 15.6. Ograniczenia wynikające ze współchorobowości
 
 Ból stawów, neuropatia, artroza, zaburzenia widzenia, afazja, otępienie, depresja, zmęczenie i zaburzenia słuchu mogą wpływać na wynik. Nie należy automatycznie interpretować niższego wyniku jako pogorszenia uszkodzenia neurologicznego.
