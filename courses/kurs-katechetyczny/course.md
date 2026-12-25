@@ -3692,7 +3692,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.9. Choroby psychiczne i opieka duchowa
 - Plik: `63_09_choroby_psychiczne_i_opieka_duchowa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_09_choroby_psychiczne_i_opieka_duchowa.md)
 
 #### 63.10. Choroby terminalne
 - Plik: `63_10_choroby_terminalne.md`
