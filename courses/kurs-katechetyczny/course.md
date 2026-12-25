@@ -3614,7 +3614,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.3. Dobrostan emocjonalny
 - Plik: `63_03_dobrostan_emocjonalny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (539 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](63_03_dobrostan_emocjonalny.md)
 
 #### 63.4. Duchowy wymiar zdrowia
 - Plik: `63_04_duchowy_wymiar_zdrowia.md`
