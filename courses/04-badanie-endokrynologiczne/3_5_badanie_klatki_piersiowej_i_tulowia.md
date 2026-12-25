@@ -1452,3 +1452,132 @@ Najważniejsze zasady praktyczne:
 - dokumentacja powinna przedstawiać fakty, a nie przypuszczenia.
 
 Prawidłowo wykonane badanie jest uporządkowanym procesem obserwacji, pomiaru, komunikacji i dokumentowania. Jego wartość zależy nie od liczby wykonanych czynności, lecz od ich zasadności, jakości, bezpieczeństwa i umiejętnego powiązania z całościowym obrazem pacjenta.
+
+
+---
+
+## 33. 🗂️ Pracownia dokumentowania wydzieliny z brodawki: zdarzenie, relacja, czas i nieobecność w chwili obserwacji
+
+**Czas:** 105 minut. Uzupełnienie punktów 12, 20, 22 i 27. Poziom: praktyczne czytanie dokumentacji i komunikacja z osobą zgłaszającą objaw, bez wykonywania badania. Materiał do recenzji specjalisty.
+
+### 33.1. Cele oraz granice pracowni
+
+Po ukończeniu ćwiczeń uczestnik potrafi rozpoznać, kiedy przekaz dotyczy wcześniejszego zdarzenia, kiedy aktualnej obserwacji, a kiedy jedynie informacji o braku oceny. Umie zapisać osobno stronę, okoliczność, sposób powstania relacji i kolejność zdarzeń. Rozumie, dlaczego samo określenie koloru czy obecności plamy nie stanowi rozpoznania zaburzenia hormonalnego. Potrafi zauważyć utratę ważnej informacji podczas przepisywania opisu do skróconego formularza i zgłosić ją odpowiedniej osobie.
+
+Całą pracownię prowadzimy na fikcyjnych kartach, bez fotografii ciała uczestników, odsłaniania klatki piersiowej, dotykania, wywoływania wydzieliny, manipulacji brodawką czy zbierania próbek. Nie zachęcamy do odtwarzania objawu w domu. Nie polecamy leków, badań dodatkowych ani samodzielnej terapii. W razie rzeczywistego zgłoszenia zmian należy kierować osobę do odpowiedniej opieki medycznej; ciężkie nagłe objawy wymagają natychmiastowej pomocy, niezależnie od kompletności opisu. Warunki ćwiczenia nie zastępują kompetencji klinicznych.
+
+### 33.2. Dlaczego podczas jednego spotkania istnieje kilka różnych pytań?
+
+Przy ocenie informacji dotyczących klatki piersiowej nie wystarcza zaznaczyć „objaw obecny” lub „objaw nieobecny”. Zjawisko może być okresowe. Relacja o wystąpieniu w poprzednim dniu odpowiada na inne pytanie niż stwierdzenie, że w określonym momencie nie obserwowano danego zjawiska. Oba zdania mogą być prawdziwe równocześnie; nie ma w tym sprzeczności. Nie wolno jednak zamieniać ich na pojedynczy wynik negatywny obejmujący całą historię.
+
+Publiczna informacja NHS o wydzielinie z brodawki [1] opisuje różne okoliczności i wygląd wydzieliny, podkreślając potrzebę konsultacji. ACR [2] uwzględnia m.in. samoistność, jednostronność i charakter wydzieliny przy profesjonalnej ocenie klinicznej. Są to przesłanki do dalszej oceny, a nie algorytm, który pozwala na podstawie pojedynczych cech samodzielnie ustalić przyczynę albo zapewnić, że objaw jest niegroźny. Różne przyczyny mogą mieć podobną prezentację; sam wygląd nie przesądza o źródle hormonalnym lub miejscowym.
+
+W dokumentacji należy odróżniać cztery warstwy informacji:
+
+- **Zdarzenie:** opisywany epizod w czasie i miejscu. W modelu może otrzymać identyfikator E, ale identyfikator nie stanowi dowodu, że zdarzenie było obserwowane bezpośrednio przez autora wpisu.
+- **Relacja:** osoba przekazująca informację, czas przekazania, treść, ewentualny zapis pierwotny. Jedno zdarzenie można opisać wielokrotnie, w różnych dokumentach.
+- **Obserwacja w chwili T:** informacja o tym, czego w określonej sytuacji rzeczywiście dotyczyła ocena. Może być dodatnia, ujemna, niejednoznaczna albo niewykonana. Nie rozciągamy jej na cały dzień.
+- **Wniosek i dalsza decyzja:** interpretacja, której nie wyprowadzamy samodzielnie poza zakresem kompetencji. Zapis o potrzebie profesjonalnej oceny nie jest rozpoznaniem.
+
+Szczególnie uważnie stosujemy słowo „samoistnie”. Jeżeli osoba opisuje, że zauważyła ślad na odzieży podczas zwykłej czynności, możemy zapisać jej relację i fakt, że nie opisała celowego wywołania. Nie zakładamy, że widziała moment wypływu, zidentyfikowała ujście ani że ślad pochodził z określonego miejsca, jeżeli tego nie powiedziała. W wywiadzie wyraźnie oddzielamy to, co zaobserwowała, od przypuszczeń. To poszanowanie jej wiedzy i doświadczenia, a nie podważanie wiarygodności.
+
+### 33.3. Rozwiązany przykład: dwie osie czasu zamiast jednego pola
+
+W fikcyjnym formularzu K-01 zachowano następujące karty. Nie są to dane medyczne żadnej osoby:
+
+| Karta | Czas zdarzenia | Czas zapisania | Źródło i treść |
+|---|---|---|---|
+| A1 | poniedziałek wieczorem | wtorek 09:00 | relacja osoby: zauważyła ślad na odzieży po lewej stronie |
+| A2 | poniedziałek wieczorem | wtorek 09:15 | streszczenie A1, bez nowej relacji |
+| A3 | wtorek 09:30 | wtorek 09:35 | fikcyjna karta obserwatora: w tej chwili nie zaobserwowano opisywanego zjawiska |
+| A4 | środa rano | środa 12:00 | relacja osoby o nowym, odrębnym epizodzie |
+
+Wersja skrócona zawiera tylko słowa „wtorek, brak”. Uczestnik ma wskazać utracone informacje. Po pierwsze, data wpisu we wtorek nie dowodzi, że pierwszy epizod nastąpił we wtorek. Po drugie, powielenie relacji A1 w A2 nie zwiększa liczby epizodów ani liczby niezależnych źródeł. Po trzecie, A3 nie znosi wcześniejszego zgłoszenia. Po czwarte, A4 wnosi nową relację o zdarzeniu, którego nie może objąć wcześniejsza obserwacja we wtorek. Nie wolno twierdzić, że objaw ustąpił w całym okresie.
+
+Poprawny zapis na kartce: „Zgłoszono dwa odrębne epizody według relacji osoby, w poniedziałek wieczorem i w środę rano. A2 powtarza A1. We wtorek o 09:30 dokumentacja zawiera informację o braku zjawiska tylko w tej chwili. Źródło i przyczyna śladu nie zostały potwierdzone. Potrzebna profesjonalna ocena zgłaszanej zmiany”. W zapisie nie pojawia się rozpoznanie ani fałszywa pewność co do pochodzenia wydzieliny.
+
+Wynik liczbowy wynosi dwie zgłoszone sytuacje, cztery karty i trzy rodzaje źródła dokumentacyjnego (relacja, streszczenie, obserwacja). Nie przedstawiamy tego jako częstości biologicznego występowania: nie wiemy, czy wszystkie zdarzenia w danym okresie były dostrzeżone i zapisane. Nie liczymy jednego epizodu podwójnie ze względu na kolejne przepisywanie. Ewentualna nowa informacja może zaktualizować wcześniejszy opis, ale nie powinna bez śladu zmieniać czasu zdarzenia lub autorstwa relacji.
+
+### 33.4. Pracownia właściwa: mapa pięciu zgłoszeń
+
+Ćwiczenie jest abstrakcyjne. Fikcyjne symbole L i P oznaczają lewą i prawą stronę z perspektywy osoby, której dotyczy karta; znak ? oznacza nieustalone. D to opis bezpośrednio przytoczonej relacji, S to streszczenie innego wpisu, O to gotowy opis wirtualnego obserwatora. U oznacza brak oceny. Nie dokonujemy faktycznego oglądania ani badań.
+
+| Karta | Zdarzenie | Data zdarzenia | Strona | Okoliczność | Źródło |
+|---|---|---|---|---|---|
+| B1 | E1 | dzień 1, wieczór | L | relacja o śladzie na ubraniu; moment wypływu nieznany | D |
+| B2 | E1 | dzień 1, wieczór | L | przepisano B1 do formularza | S |
+| B3 | E2 | dzień 2, rano | ? | osoba opisuje nowy epizod; nie pamięta strony | D |
+| B4 | O1 | dzień 2, 10:00 | obie | karta: zjawiska w tej chwili nie zaobserwowano | O |
+| B5 | E3 | dzień 3, rano | P | osoba zgłasza kolejną zmianę bez celowego wywoływania | D |
+| B6 | E3 | dzień 3, rano | P | streszczenie B5 z pominiętą okolicznością | S |
+| B7 | E4 | dzień 4 | L | nowy epizod według relacji; brak danych o charakterze | D |
+| B8 | E5 | dzień 5 | ? | kolejny epizod, data dokładna, strona nieustalona | D |
+| B9 | O2 | dzień 5, 14:00 | ? | brak wypełnienia rubryki oceny | U |
+
+W pierwszej kolejności zaznacz karty D i S różnymi znakami, które można rozpoznać także bez koloru: kołem i kwadratem. Następnie ponumeruj odrębne zgłoszenia chronologicznie po dacie zdarzenia. Nie używaj daty wpisania, ponieważ nie ma jej we wszystkich kartach. Brak danych daty wpisania jest osobnym ograniczeniem. Oddziel B4 i B9 od listy zgłoszeń E1–E5: pierwsza opisuje chwilę obserwacji, druga brak wypełnienia rubryki.
+
+### 33.5. Co mówi liczba i czego nie mówi?
+
+Z pięciu odrębnych zgłoszonych epizodów dwa dotyczą lewej strony, jeden prawej i dwa mają nieustaloną stronę. Ustalona strona dla trzech z pięciu to 60% kompletności tej konkretnej rubryki. Wśród trzech epizodów o znanej stronie udział opisów lewostronnych wynosi 2/3, a prawostronnych 1/3. Nie jest to jednak dowód jednostronności objawu przez cały okres ani oszacowanie ryzyka choroby; dwie pozostałe sytuacje mogą zmienić obraz historii. Tym bardziej nie wolno zamienić znanego wyniku dwie lewe i jedna prawa na opis „wyłącznie lewa”.
+
+Wszystkie pięć epizodów to zgłoszenia, nie pięć obiektywnie zaobserwowanych wypływów. Dwie karty S powtarzają informacje, natomiast B4 i B9 nie są szóstym i siódmym epizodem. Nie raportujemy dziewięciu epizodów tylko dlatego, że istnieje dziewięć kart. Braku oceny w B9 nie wolno kodować jako ujemnego wyniku obserwacji; w B4 dokumentowana jest nieobecność zjawiska tylko w określonej chwili. Nie wyprowadzamy wniosków klinicznych z procentów kompletności.
+
+Osobną cechą jest opis okoliczności. B1 zawiera opis śladu, ale nie momentu wypływu; B5 zawiera relację o braku celowego wywoływania. Nie utożsamiamy tych dwóch rodzajów opisu. Streszczenie B6 jest krótsze od B5, lecz nie otrzymujemy nowej, przeciwnej informacji. Jeżeli formularz wymaga wyłącznie określenia „tak” lub „nie”, nie wpisujemy arbitralnie odpowiedzi; wskazujemy konieczność dopuszczenia wartości nieustalonej, opisu źródła i czasu. To naprawa jakości dokumentowania, a nie zmiana stanu osoby.
+
+### 33.6. Schemat postępowania na kartce
+
+```mermaid
+flowchart TD
+ A["Odczytaj zgłoszenie"] --> B["Zapisz czas zdarzenia i źródło"]
+ B --> C{"Nowe zdarzenie czy kopia?"}
+ C -->|Kopia| D["Powiąż z istniejącą kartą"]
+ C -->|Nowe| E["Zachowaj nowy identyfikator"]
+ C -->|Nieustalone| F["Zaznacz niepewność"]
+ D --> G["Oddziel obserwację chwilową"]
+ E --> G
+ F --> G
+ G --> H["Zachowaj brak oceny jako brak"]
+ H --> I["Przekaż istotne zgłoszenie do właściwej opieki"]
+```
+
+**Alternatywa tekstowa:** odczytaj treść i rozpoznaj czas oraz źródło. Ustal, czy relacja dotyczy nowego zdarzenia, kopii, czy nie da się tego rozstrzygnąć. Zachowaj powiązania i niepewność, a obserwację chwilową i brak oceny zapisz odrębnie. Nie opóźniaj właściwej opieki z powodu niewypełnionej rubryki. Diagram nie przedstawia procedury badania piersi.
+
+### 33.7. Pięć ćwiczeń do samodzielnego wykonania
+
+**1. Rekonstrukcja chronologii.** Na podstawie B1–B9 sporządź dwa zestawy: odrębne epizody według relacji oraz osobne karty dotyczące obserwacji. Zapisz liczbę kart, zgłoszeń, streszczeń i kart dotyczących obserwacji. Wskaż pierwotne źródło każdej kopii. Uzasadnij, dlaczego B9 nie jest wynikiem negatywnym.
+
+**2. Kompletność i strona.** Oblicz liczbę i udział znanych stron z wszystkich pięciu epizodów, a następnie udział lewych wyłącznie w podzbiorze znanych stron. Jeżeli w hipotetycznej aktualizacji E2 ustalono jako P, zaś E5 pozostał nieznany, powtórz rachunki. Wyjaśnij różnicę między zmianą kompletności a zmianą liczby zgłoszonych epizodów.
+
+**3. Dwa różne streszczenia.** Porównaj zdania: „W dniu 2 nie było objawu” oraz „W dniu 2 o 10:00 nie zaobserwowano zjawiska; tego samego dnia rano zgłoszono epizod”. Wskaż, które zdanie odpowiada kartom i dlaczego. Następnie popraw stwierdzenie „Wszystkie zgłoszenia dotyczą lewej strony”. Nie próbuj odtwarzać zdarzenia ani proponować czynności fizycznych.
+
+**4. Komunikacja bez sugestii.** Przygotuj trzy neutralne pytania do abstrakcyjnej karty E1: o to, co osoba dostrzegła, kiedy i czy potrafi określić stronę lub okoliczności. Następnie zapisz zdanie, które nie przypisuje przyczyny hormonalnej, nie zniechęca do konsultacji i zostawia przestrzeń na odpowiedź „nie wiem”. Rozmowę można odegrać jako odczyt z kartki bez dotyku i ujawniania osobistych doświadczeń.
+
+**5. Odpowiedzialne przekazanie.** Sporządź pięciozdaniową notatkę dla fikcyjnego prowadzącego, uwzględniając źródła, niepewność, stronę i zakres czasowy, w tym brak oceny B9. Podaj, co należy przekazać odpowiedniej osobie medycznej i czego nie można obiecać. Wyjaśnij dlaczego pogarszający się stan ogólny lub ciężki nagły objaw nie może czekać na uzupełnienie tabeli.
+
+### 33.8. Klucz i rubryka 12 pkt
+
+1. Dziewięć kart to pięć zgłoszeń E1–E5, dwie kopie B2 i B6 oraz dwie karty dotyczące obserwacji B4 i B9. B2 wywodzi się z B1, B6 z B5. B9 nie zawiera oceny. **2 pkt:** poprawna klasyfikacja i powiązanie kopii.
+2. Początkowo 3/5=60% znanych stron, 2/3≈66,7% lewych w podzbiorze. Po aktualizacji 4/5=80%, 2/4=50% lewych. Nadal pięć epizodów, a udział lewych w całym zbiorze nie jest dokładnie znany, ponieważ E5 pozostaje nieustalony. **3 pkt:** kompletność, udziały, poprawne wyjaśnienie.
+3. Drugie zdanie zachowuje zakres czasowy. Nie ma podstaw do twierdzenia o całym dniu, ani o wyłącznie lewej stronie. Poprawa: „Dwa epizody opisano jako lewe, jeden jako prawy, dwa bez strony”. **2 pkt:** ograniczenie czasowe i zachowanie wszystkich kategorii.
+4. Przykładowe pytania: „Co dokładnie Pani/Pan wtedy zauważył(a)?”, „Kiedy to było?”, „Czy można określić stronę lub okoliczności, czy pozostają niejasne?”. Komunikat: „To, co Pani/Pan opisuje, warto przekazać odpowiedniej osobie medycznej. Z samej relacji nie ustalimy przyczyny”. **2 pkt:** neutralność i brak nieuprawnionych zapewnień.
+5. Przykład: „W dniach 1–5 opisano pięć odrębnych epizodów. Dwa wpisy są kopiami, nie nowymi zdarzeniami. Znane strony: L,L,P; dwie nieustalone. Karta dnia 2 o 10:00 odnosi się do chwili, a dnia 5 o 14:00 nie zawiera oceny. Utrzymujemy zgłoszenie do właściwej opieki, przyczyna nie została rozpoznana, a ciężkie nagłe objawy wymagają pilnej pomocy bez oczekiwania na tabelę”. **3 pkt:** chronologia i źródło, ograniczenia, bezpieczne przekazanie.
+
+Proponowane zaliczenie: 9/12 po recenzji. Zignorowanie zgłoszonego objawu jedynie na podstawie chwilowej nieobecności, przypisanie choroby albo zalecanie wywoływania wydzieliny wymaga korekty i powtórzenia tej części. Ocena nie jest certyfikatem umiejętności klinicznej.
+
+### 33.9. Materiały źródłowe i międzynarodowe 🌍
+
+Sprawdzenie publicznych opisów: 25.12.2026. Odsyłacze służą do krytycznego czytania, bez kopiowania nagrań, wykonywania opisanych w nich procedur i bez przekładania zagranicznych zasad kwalifikacji na polskie uprawnienia.
+
+1. Wielka Brytania, NHS, [Nipple discharge](https://www.nhs.uk/symptoms/nipple-discharge/) (EN): różne okoliczności, potrzeba konsultacji.
+2. USA, ACR, [Evaluation of Nipple Discharge](https://acsearch.acr.org/docs/3099312/Narrative/) (EN): zróżnicowanie cech klinicznych; źródło dla specjalistów, nie instrukcja samodzielnego wyboru obrazowania.
+3. Polska, [Bądź zapobiegliwa](https://pacjent.gov.pl/badz-zapobiegliwa) (PL): znaczenie nowych zmian i konsultacji. 
+4. Czechy, NZIP, [intraduktální papilom](https://www.nzip.cz/rejstrikovy-pojem/4022) (CZ): przykład tego, że objaw może mieć przyczynę miejscową, a niekoniecznie hormonalną.
+5. Słowacja, NOI, [Rakovina prsníka – skríning](https://www.noisk.sk/files/2019/2019-12-07-rakovina-prsnika-skrining.pdf#page=6) (SK, 2019): wartość informacji o nowych zmianach, historyczny materiał edukacyjny.
+6. Chiny, Beijing Health Commission, [materiał edukacyjny o objawach i zdrowiu piersi](https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202110/t20211021_2517198.html) (ZH, 2021): publiczna relacja instytucjonalna o transmisji na Weibo, Douyin i innych platformach; nie jest aktualną rekomendacją kliniczną. 
+7. Chiny, Beijing Health Commission, [informacja o wydzielinie i innych objawach endokrynologicznych](https://wjw.beijing.gov.cn/bmfw_20143/jkzs/jksh/202606/t20260629_4733483.html) (ZH, 29.06.2026): przykład kontekstu endokrynologicznego, bez przenoszenia opisu terapii do ćwiczenia.
+8. Wielka Brytania, NHS, [Breast cancer signs (that are not lumps)](https://www.youtube.com/watch?v=5rRy5fccbl4) (YouTube, EN): zadanie medialne na podstawie publicznego opisu, nie odtwarzania filmu; zidentyfikuj różnicę między zwróceniem uwagi na objaw a rozpoznaniem. Dostępna alternatywa tekstowa: źródło 1.
+
+9. Rosja, NMIС Onkologii, [Врачи НМИЦ онкологии Минздрава России дали рекомендации по раннему выявлению рака молочной железы](https://oncology.ru/news/2025/10/15/) (RU, 15.10.2025): publiczna informacja o zmianach wymagających oceny, nie lokalna instrukcja postępowania.
+10. Australia, Cancer Council, [Early detection of breast cancer](https://www.cancer.org.au/cancer-information/screening-tests-and-treatments/early-detection-and-screening/early-detection-of-breast-cancer) (EN): odróżnienie zauważenia zmian od rozpoznania.
+
+Prowadzący przeznacza 15 min na teorię, 15 min na przykład, 35 min na ćwiczenia 1–3, 25 min na komunikację i dokumentację oraz 15 min na omówienie i korektę. Używa kart tekstowych, bez materiałów ukazujących ciało. Zadanie nie polega na zapamiętaniu progów, lecz na zachowaniu znaczenia informacji i na odpowiedzialnym przekazaniu zgłoszenia.
