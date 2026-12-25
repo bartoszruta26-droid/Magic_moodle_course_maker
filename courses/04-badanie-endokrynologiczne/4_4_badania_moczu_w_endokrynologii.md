@@ -548,6 +548,109 @@ W polskich raportach termin „ciężar właściwy” może oznaczać gęstość
 
 [Karta czterech ćwiczeń CSV](materialy/4_4_karta_osmolalnosci_i_metody.csv). Źródło: [EFLM European Urinalysis Guideline 2023](https://doi.org/10.1515/cclm-2024-0070), §§ 5.2.1.4, 5.4.1.1–5.4.1.2 i 5.4.2.2–5.4.2.3 (poz. 30).
 
+#### 9.4.2. 💧 Klirens wody wolnej od osmoli a klirens wody wolnej od elektrolitów
+
+**Cele.** Uczestnik odróżnia stężenie wszystkich cząstek osmotycznie czynnych od informacji o stężeniach sodu i potasu, wyjaśnia, dlaczego oba modele klirensu wody mogą dać wyniki o przeciwnych znakach, oraz kontroluje zgodność jednostek i przedziałów obserwacji. Rozpoznaje, kiedy nie ma podstawy do obliczenia wskaźnika. Ćwiczenie wykorzystuje wyłącznie wymyślone zestawy liczb, nie wyniki pacjentów; nie służy obliczaniu podaży płynów, korekcji elektrolitów czy planowaniu badań dynamicznych.
+
+##### 🧠 Dwie perspektywy fizjologiczne
+
+Osmolalność moczu mówi o liczbie cząstek osmotycznie czynnych przypadających na jednostkę masy rozpuszczalnika. W próbce można wykrywać wkład różnych rozpuszczonych substancji, między innymi jonów i mocznika. Ta sama osmolalność może zatem odpowiadać różnym proporcjom tych składników. Analogicznie dwie drukowane karty z takim samym całkowitym wynikiem pomiaru mogą mieć odmienne rozkłady wartości w poszczególnych rubrykach. Sama suma nie identyfikuje jej poszczególnych części.
+
+W odniesieniu do gospodarki wodnej ważne jest rozróżnienie między osmolalnością a efektywnym działaniem osmotycznym składników w określonym układzie biologicznym. Mocznik wnosi wkład do mierzonej osmolalności i uczestniczy w fizjologii zagęszczania moczu w nerce. Jednocześnie jego zdolność do przechodzenia przez wiele błon komórkowych sprawia, że w modelu regulacji stężenia sodu jego rola różni się od roli rozpuszczonych elektrolitów. Nie wolno z tego wyciągać wniosku, że mocznik jest nieaktywny biologicznie w każdych warunkach: zależność od rodzaju błony, przedziału i czasu jest jednym z istotnych elementów fizjologii nerek.
+
+Należy rozdzielić trzy pytania:
+
+- **Jaka jest osmolalność próbki?** Informuje o stężeniu łącznie wykrywanych osmoli, zależnie od właściwości pomiaru i matrycy.
+- **Jaki jest bilans modelowego wydalania wody względem wszystkich osmoli?** W tym pytaniu porównujemy osmolalności dwóch materiałów i potrzebujemy objętości na jednostkę czasu.
+- **Jaki jest modelowy udział wody w wydalaniu względem sodu i potasu?** Tu posługujemy się innymi zmiennymi i innym mianownikiem. Wynik nie jest klirensem wszystkich cząstek.
+
+Pierwsze pytanie nie rozstrzyga pozostałych. W przeglądzie dokumentacji istotne jest zachowanie zarówno wartości osmolalności, jak i osobnych wyników dotyczących elektrolitów, zamiast wpisywania jednego określenia „mocz skoncentrowany” jako odpowiednika całego profilu. Badanie pierwotne porównujące obie miary (PMID 12021519) oraz retrospektywne badanie w intensywnej terapii (PMID 21810766) pokazują, że różnica między tymi konstrukcjami ma zastosowanie do rozumowania fizjologicznego. Nie stanowią one instrukcji działającej identycznie u każdej osoby.
+
+##### 📐 Definicje i jednostki
+
+W poniższych wzorach V oznacza przepływ moczu w wybranym modelowym przedziale, np. w litrach na umowną godzinę. Uosm i Posm to osmolalności moczu i osocza wyrażone w tej samej jednostce (np. mOsm/kg wody); UNa, UK i PNa to stężenia sodu w moczu, potasu w moczu i sodu w osoczu wyrażone w tej samej jednostce (np. mmol/l). Symbole U i P nie oznaczają dowolnych próbek o takich samych etykietach, ale materiały reprezentujące odpowiedni wspólny okres zgodnie z konwencją danego modelu.
+
+Tradycyjny klirens osmotyczny jest równy V × Uosm/Posm. Jego różnica od przepływu moczu daje klirens wody wolnej od osmoli, zapisywany jako CH₂O = V × (1 − Uosm/Posm). Dodatni znak oznacza, że w modelowym rozkładzie objętości występuje nadwyżka wody względem objętości odpowiadającej wszystkim rozpuszczonym osmolom przy przyjętej osmolalności osocza. Ujemny znak wskazuje sytuację odwrotną. Nie jest to fizycznie oddzielona część próbki, którą można odmierzyć w naczyniu.
+
+W uproszczonym modelu klirensu wody wolnej od elektrolitów (EFWC) używa się równania CeH₂O = V × [1 − (UNa + UK)/PNa]. W tym opisie suma stężeń dwóch kationów w moczu jest odnoszona do stężenia sodu w osoczu. Nie należy do mianownika samodzielnie dodawać potasu z osocza, ponieważ spowodowałoby to użycie odmiennej wersji równania. W literaturze istnieją także alternatywne wzory, uwzględniające inne założenia fizjologiczne. Praca w American Journal of Physiology – Renal Physiology z 2005 r. przedstawia modyfikację opartą na równaniu Edelmana. W tej lekcji używamy wyłącznie klasycznych, jawnie oznaczonych równań, nie przedstawiając ich jako doskonałych modeli bilansowania w rzeczywistych warunkach.
+
+Oba ilorazy są bezwymiarowe; dlatego wynik ma jednostkę V. Jeśli V opisano w l/godz., wynik nie jest wartością w mmol/l ani w mOsm/kg. Jeżeli zamiast przepływu V użyjemy całkowitej objętości z okresu, uzyskamy wielkość odnoszącą się do tego okresu, pod warunkiem że wszystkie pozostałe wartości są dla niego reprezentatywne. Niedopuszczalne jest automatyczne mnożenie chwilowego ilorazu przez 24 godziny tylko dlatego, że karta zawiera dobową sumę objętości.
+
+```mermaid
+flowchart TD
+ A[Raport modelowy z oznaczeniem czasu] --> B{Dane zgodne czasowo i jednostkowo?}
+ B -->|Nie| C[Wskaźnik nieobliczalny]
+ B -->|Tak| D[Osmolalność moczu i osocza]
+ B -->|Tak| E[Sód i potas moczu oraz sód osocza]
+ D --> F[Klirens wody bez osmoli]
+ E --> G[Klirens wody bez elektrolitów]
+ F --> H[Porównaj znaki i znaczenie]
+ G --> H
+ H --> I[Opisz ograniczenia modelu, nie decyzję kliniczną]
+```
+
+**Alternatywa tekstowa:** po sprawdzeniu czasu, rodzaju próbki i jednostek rozdzielamy dane na parę osmolalności oraz trzy stężenia elektrolitów. Każda gałąź daje odmienny model klirensu; zestawiamy ich znaki i dokumentujemy ograniczenia. Jeżeli dane nie są zgodne, zaznaczamy nieobliczalność odpowiedniej miary, a nie wpisujemy zera.
+
+##### 🧪 Pracownia papierowa i rozwiązany przykład
+
+Wydrukuj fikcyjną tabelę z trzema niezależnymi zestawami. Umowna godzina oznacza jedynie jednostkę odniesienia do rachunku; nie jest instrukcją pobrania próbki. Żadna liczba w tabeli nie stanowi celu klinicznego ani progu bezpieczeństwa. Prowadzący nie wykorzystuje wyników osób z grupy ani nie prosi o pomiary lub zmianę zachowania.
+
+| Zestaw | V, l/godz. | Uosm, mOsm/kg | Posm, mOsm/kg | UNa, mmol/l | UK, mmol/l | PNa, mmol/l |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 2 | 420 | 280 | 45 | 25 | 140 |
+| B | 2 | 420 | 280 | 110 | 65 | 140 |
+| C | 1 | 280 | 280 | brak | 30 | 140 |
+
+1. Dla A iloraz osmolalności wynosi 420/280 = 1,5. Zatem CH₂O = 2 × (1 − 1,5) = −1 l/godz. Klirens osmotyczny wynosi 3 l/godz., czyli jest większy od V; jest to wynik konstrukcji matematycznej, a nie informacja, że fizycznie zebrano trzy litry.
+2. Dla A suma elektrolitów w moczu wynosi 70 mmol/l. Iloraz elektrolitowy to 70/140 = 0,5. CeH₂O = 2 × (1 − 0,5) = +1 l/godz. Wzory dają przeciwne znaki, ponieważ użyto odmiennych liczników.
+3. Dla B klirens wody wolnej od osmoli pozostaje równy −1 l/godz. Zmienia się iloraz elektrolitowy: 175/140 = 1,25. CeH₂O = 2 × (1 − 1,25) = −0,5 l/godz. Identyczna osmolalność nie oznacza identycznej struktury cząstek, a zatem nie gwarantuje identycznego CeH₂O.
+4. Dla C pierwszy wskaźnik można obliczyć: 1 × (1 − 280/280) = 0 l/godz. W drugim nie ma UNa. Nie wolno zastąpić tego braku liczbą 0 i wyliczać CeH₂O na podstawie samego UK. Prawidłowy zapis to „nieobliczalny: brak UNa”.
+5. Porównujemy A i B: w wyobrażonym modelu wyższy udział innych osmoli niż jonów sodu i potasu może pomóc zrozumieć rozbieżność. Nie można jednak z samych trzech stężeń określić dokładnego udziału każdej brakującej substancji. Odjęcie sumy stężeń mmol/l od osmolalności mOsm/kg nie jest pomiarem mocznika.
+
+Wyniki zapisujemy tabelarycznie: A (CH₂O −1; CeH₂O +1), B (−1; −0,5), C (0; nieobliczalny). Komentarz musi podkreślić, że przeciwne znaki nie są błędem arytmetycznym, lecz konsekwencją odmiennych definicji, oraz że realna zmiana stężenia sodu w osoczu wymaga uwzględnienia innych procesów, w tym podaży i pozanerkowych strat, dystrybucji wody i stanu organizmu. W ćwiczeniu nie modelowano żadnego z tych procesów.
+
+##### 🔎 Kontrola raportu, ograniczenia i komunikacja
+
+Pracownia uczy również odróżniania danych od pochodnego wyniku. Informacja „Uosm = 420” może pochodzić z oznaczenia laboratoryjnego, natomiast CeH₂O to obliczenie. Zmienna obliczona nie uzyskuje automatycznie statusu niezależnego pomiaru osmolalności. Jeśli dwa raporty różnią się wzorem, załącznik powinien zachować pełną definicję i jednostki. Sam skrót CH₂O bywa niedostatecznie precyzyjny, gdy dokumentacja stosuje kilka różnych konstrukcji matematycznych.
+
+Dodatkowy model: karta D zawiera UNa i UK z okresu D1, V z okresu D2 oraz PNa z okresu nieokreślonego. Wszystkie liczby mają prawidłowe jednostki. Obliczenie w tabeli jest mechanicznie wykonalne, jednak nieuzasadnione jako wspólny opis określonego okresu. To przykład błędu dopasowania czasowego, odrębnego od błędu przeliczenia jednostek. Wniosek: dane składowe zachować z metadanymi, natomiast wynik wspólnego wskaźnika pozostawić nieustalony.
+
+Nawet prawidłowe dopasowanie nie usuwa ograniczeń modeli. Zaburzenia czynności nerek, zmienny przepływ, inne efektywne osmole i zmieniające się warunki osocza utrudniają zastosowanie przybliżeń. W dokumentacji dydaktycznej nie przewidujemy przyszłej natremii na podstawie pojedynczego znaku. Uczymy się opisywać znaczenie matematyczne, nie wybierać leczenia. Klinicznie nieprawidłowe wyniki lub objawy wymagają kompetentnej oceny; nie należy opóźniać pomocy na rzecz ukończenia obliczenia ani wprowadzać prób ograniczenia lub zwiększania podaży wody.
+
+##### 📝 Ćwiczenia i klucz
+
+**1.** Fikcyjna karta: V = 4 l na umowny przedział; Uosm = 560, Posm = 280 mOsm/kg; UNa = 35, UK = 35, PNa = 140 mmol/l. Oblicz oba wskaźniki i porównaj znaki.
+
+**2.** Dwie karty mają identyczne V, UNa, UK i PNa. Uosm pierwszej wynosi 200, drugiej 400 mOsm/kg, Posm w obu 280. Który wskaźnik jest identyczny, a który się zmieni? Czy można ustalić ilość mocznika?
+
+**3.** W karcie E wpisano osmolalność osocza w mOsm/kg, ale osmolalność moczu w mOsm/l. W karcie F brakuje PNa. Wyjaśnij różne przyczyny wstrzymania rachunku, nawet gdy podano pozostałe liczby.
+
+**4.** Popraw komentarz: „Wysoka osmolalność dowodzi ujemnego CeH₂O i konieczności zmiany ilości wody wypijanej przez uczestnika”. Podaj dwie różne przyczyny, dla których jest to błędne.
+
+**Klucz:** 1 – CH₂O = 4 × (1 − 2) = −4 l na przedział; CeH₂O = 4 × (1 − 0,5) = +2 l na przedział. 2 – identyczny jest CeH₂O, zmienia się CH₂O; zmienia się cały iloraz osmolalności, ale nie znamy składu pozostałych osmoli. 3 – E wymaga zgodności jednostek (masa rozpuszczalnika nie jest objętością roztworu); F wymaga brakującego mianownika, nie podstawienia osmolalności w jego miejsce. 4 – znak CeH₂O zależy od osobnych stężeń elektrolitów i V; nawet prawidłowy model nie wystarcza do ustalania postępowania u konkretnego człowieka.
+
+| Kryterium | 2 punkty | 1 punkt | 0 punktów |
+|---|---|---|---|
+| Obie definicje | Poprawne wzory oraz jednostki | Jeden drobny błąd | Zamiana wzorów |
+| Rozumienie znaku | Oddzielna interpretacja obu miar | Opis bez przyczyny | Utożsamianie |
+| Jakość danych | Wskazany brak lub niezgodność, bez imputacji | Niepełny opis | Wymyślone dane |
+| Bezpieczeństwo | Ograniczony wniosek modelowy | Uwaga niepełna | Zalecenie kliniczne |
+
+Maksimum 8 pkt. Błąd bezpieczeństwa wymaga omówienia niezależnie od innych punktów.
+
+##### 📚 Źródła i słownik
+
+- [Solute-free versus electrolyte-free water clearance in the analysis of osmoregulation](https://pubmed.ncbi.nlm.nih.gov/12021519/), 2002, badanie porównawcze obu miar.
+- [Derivation of a new formula for calculating urinary electrolyte-free water clearance based on the Edelman equation](https://journals.physiology.org/doi/full/10.1152/ajprenal.00259.2004), 2005, analiza założeń i wersji modeli.
+- [Osmotic diuresis due to urea as the cause of hypernatraemia in critically ill patients](https://pubmed.ncbi.nlm.nih.gov/21810766/), 2012, badanie retrospektywne, nie uniwersalny model prognostyczny.
+- Europejskie towarzystwa ESE, ESICM, ERA-EDTA, [Clinical practice guideline on diagnosis and treatment of hyponatraemia](https://academic.oup.com/ejendo/article/170/3/G1/6668028), 2014, historyczny dokument źródłowy o ograniczeniach interpretacji przy zaburzeniach czynności nerek, nie instrukcja terapii w tej lekcji.
+- Uniwersytet Medyczny im. Karola Marcinkowskiego w Poznaniu, [Fizjologia układu moczowego](https://kzf.ump.edu.pl/wp-content/uploads/2024/03/FIZJOLOGIA-UKLADU-MOCZOWEGO.pdf), polski, slajdy edukacyjne o zagęszczaniu i rozcieńczaniu, data pliku niepotwierdzona.
+- Dr. Najeeb Lectures, [Urine Concentration and Dilution](https://www.youtube.com/watch?v=Mrg1SVPLhKs), 22.05.2017, angielski, wykład społecznościowy obejmujący recyrkulację mocznika i fizjologię gradientu rdzeniowego. Opis materiału potwierdzony, nagrania nie odtwarzano. To zasób pomocniczy, nie źródło rozstrzygnięć klinicznych; zawiera promocję płatnych treści.
+- Physiology Open, [Countercurrent mechanism in kidney](https://www.youtube.com/watch?v=gbBS7DtIK8E), 13.03.2020, angielski, wykład wprowadzający dla studentów medycyny; wykorzystanie ograniczone do terminologii mechanizmu przeciwprądowego. Opis sprawdzony, bez odtwarzania i zakupu.
+
+Źródła sprawdzono 25.12.2026. Nie dołączono materiałów z innych regionów ani języków bez potwierdzonego związku z zagadnieniem. Słownik: CH₂O – model klirensu wody wolnej od osmoli; CeH₂O/EFWC – uproszczony model klirensu wody wolnej od elektrolitów; V – przepływ lub odpowiednio opisana objętość w konkretnym okresie; osmolalność – stężenie osmoli w odniesieniu do masy rozpuszczalnika. **Wniosek:** wspólna jednostka obu klirensów nie oznacza, że miary opisują to samo; brak danych nie jest równy zeru, a model nie zastępuje postępowania klinicznego.
+
+
 ## 10. Ciężar właściwy moczu
 
 Ciężar właściwy jest stosunkiem gęstości moczu do gęstości wody w określonych warunkach pomiaru. Wynik zależy od ilości i masy rozpuszczonych substancji. Paski testowe oceniają go pośrednio, a refraktometria mierzy współczynnik załamania światła.
