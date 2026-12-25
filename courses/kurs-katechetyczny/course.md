@@ -2950,7 +2950,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 51.15. Posługa lektora podczas liturgii i poza nią – granice kompetencji
 - Plik: `51_15_posluga_lektora_podczas_liturgii_i_poza_nia_granice_kompetencji.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+- Status: opracowanie praktyczne (555 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta słowa – lektora. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](51_15_posluga_lektora_podczas_liturgii_i_poza_nia_granice_kompetencji.md)
 
 
 #### 51.16. Warsztaty proklamacji, praktyka nadzorowana i ocena gotowości lektora
