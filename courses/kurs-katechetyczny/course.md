@@ -6003,7 +6003,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
 
 ### Rozdział 111. Kodeks Kościoła Domowego i Królestwa Niebieskiego — konkordancja autorska
-- Plik: `111_00_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_konkordancja_autorska.md`
+- Plik: [111_00_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_konkordancja_autorska.md](111_00_kodeks_kosciola_domowego_i_krolestwa_niebieskiego_konkordancja_autorska.md)
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
 
 #### 111.1. Preambuła i normy ogólne
 - Plik: `111_01_preambula_i_normy_ogolne.md`
