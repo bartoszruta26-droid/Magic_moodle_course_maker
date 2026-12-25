@@ -1,0 +1,71 @@
+::NATU_110_1_01_Materialy::W zadaniu A ile odrębnych dostępnych materiałów umożliwia ocenę? {
+=Trzy#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Sześć#Sprawdź matrycę kryteriów i jej statusy.
+~Cztery#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_02_Pokrycie::Ile kryteriów A można faktycznie ocenić według tabeli? {
+=Cztery z sześciu#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Sześć z sześciu#Sprawdź matrycę kryteriów i jej statusy.
+~Trzy z sześciu#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_03_Spelnienie::Ile ocenialnych kryteriów A jest spełnionych? {
+=Trzy z czterech#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Cztery z sześciu#Sprawdź matrycę kryteriów i jej statusy.
+~Sześć z sześciu#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_04_Powtorzenie::B oceniono w M1 i M2. Ile różnych kryteriów oznacza B? {
+=Jedno#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Dwa#Sprawdź matrycę kryteriów i jej statusy.
+~Zero#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_05_Kopia::Czy kopia M1 zwiększa liczbę odrębnych dowodów w modelu? {
+=Nie, powtarza materiał M1#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Tak, zawsze#Sprawdź matrycę kryteriów i jej statusy.
+~Tak, jeśli jest nowsza#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_06_Nieocenialne::E ma dowód bez dostępu do pliku. Jaki jest status? {
+=Nieocenialne#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Potwierdzone niespełnienie#Sprawdź matrycę kryteriów i jej statusy.
+~Potwierdzone spełnienie#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_07_Brak::F nie ma adekwatnego materiału. Co stwierdzisz? {
+=Brak udokumentowanego potwierdzenia#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Potwierdzone spełnienie#Sprawdź matrycę kryteriów i jej statusy.
+~Obecność materiału reklamowego wystarczy#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_08_Wersja::Czy dawna ocena J3 potwierdza nowe dodatkowe wymaganie bez innych danych? {
+=Nie, potrzebne jest potwierdzenie zakresu#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Tak, jeśli nazwa jest identyczna#Sprawdź matrycę kryteriów i jej statusy.
+~Tak, jeśli dokument jest starszy#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_09_Obowiazkowe::J4 jest warunkiem obowiązkowym, lecz brak zapisu. Co można potwierdzić? {
+=Nie ustalono spełnienia warunku#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Warunek jest spełniony#Sprawdź matrycę kryteriów i jej statusy.
+~Warunek można pominąć bez wyjaśnienia#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_10_Format::Czego wymaga równoważny format oceny? {
+=Tej samej niezbędnej informacji i kryterium#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Podania rozwiązania#Sprawdź matrycę kryteriów i jej statusy.
+~Obniżenia wymagania#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_11_Informacja::Co opisuje ocena wewnętrzna tego zadania? {
+=Zakres faktycznie ocenionych efektów papierowego ćwiczenia#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Państwowe uprawnienia medyczne#Sprawdź matrycę kryteriów i jej statusy.
+~Wszystkie kwalifikacje zawodowe#Wróć do właściwego papierowego przykładu.
+}
+
+::NATU_110_1_12_Dowod::Czy istnienie materiału pokrywającego kryterium dowodzi spełnienia? {
+=Nie, materiał trzeba ocenić według kryterium#Poprawnie. Rozróżnij zakres dowodu i wynik oceny.
+~Tak, zawsze#Sprawdź matrycę kryteriów i jej statusy.
+~Tak, jeśli istnieje kopia#Wróć do właściwego papierowego przykładu.
+}
