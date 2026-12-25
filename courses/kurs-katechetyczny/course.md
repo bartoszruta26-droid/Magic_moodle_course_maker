@@ -1935,7 +1935,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.12. Dokumentowanie chrztu
 - Plik: `32_12_dokumentowanie_chrztu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_12_dokumentowanie_chrztu.md)
 
 #### 32.13. Chrzest w porządku wewnętrznym Kościoła Domowego
 - Plik: `32_13_chrzest_w_porzadku_wewnetrznym_kosciola_domowego.md`
