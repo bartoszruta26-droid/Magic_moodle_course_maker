@@ -5931,7 +5931,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.10. Namaszczenie 1499–1532
 - Plik: `108_10_namaszczenie_1499_1532.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](108_10_namaszczenie_1499_1532.md)
 
 #### 108.11. Katolicka nauka o święceniach 1536–1600 w zestawieniu z autorskim ujęciem kapłaństwa
 - Plik: `108_11_katolicka_nauka_o_swieceniach_1536_1600_w_zestawieniu_z_autorskim_ujeciem_kaplanstwa.md`
