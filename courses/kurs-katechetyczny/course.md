@@ -4257,7 +4257,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 72.2. Natchnienie i uświęcenie
 - Plik: `72_02_natchnienie_i_uswiecenie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](72_02_natchnienie_i_uswiecenie.md)
 
 #### 72.3. Przyjęcie tytułu w porządku Kościoła Domowego
 - Plik: `72_03_przyjecie_tytulu_w_porzadku_kosciola_domowego.md`
