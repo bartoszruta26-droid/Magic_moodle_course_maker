@@ -1,0 +1,71 @@
+::PULM_2_8_01_razem::A i B zawsze występują razem. Co można stwierdzić? {
+=Nie ma danych do ich rozdzielnego porównania#Brak odrębnych obserwacji
+~A jest jedyną przyczyną#Tabela nie pozwala ustalić przyczyny
+~B jest jedyną przyczyną#Tabela nie pozwala ustalić przyczyny
+}
+
+::PULM_2_8_02_mianownik::W kategorii nie obserwowano żadnego okna. Jaki jest udział znacznika? {
+=Nie da się obliczyć#Mianownik wynosi zero
+~Zero procent#Brak okien nie oznacza zera dodatnich w obserwowanej grupie
+~Sto procent#Nie ma obserwacji
+}
+
+::PULM_2_8_03_roznica::W dwóch grupach udziały wynoszą 75 procent i 25 procent. Jaka jest różnica? {
+=50 punktów procentowych#Odejmujemy odsetki
+~50 procent względnie#Względna różnica wymaga odniesienia do wartości wyjściowej
+~100 punktów procentowych#To nie jest suma udziałów
+}
+
+::PULM_2_8_04_udzial::S odnotowano w 2 z 4 okien. Jaki jest udział? {
+=50 procent#Dwa podzielone przez cztery
+~25 procent#To udział jednego z czterech
+~75 procent#To udział trzech z czterech
+}
+
+::PULM_2_8_05_porownanie::Tylko A ma udział 50 procent, bez obu 25 procent. Jaka jest różnica? {
+=25 punktów procentowych#Odejmij 25 od 50
+~50 punktów procentowych#To wartość udziału tylko A
+~75 punktów procentowych#Nie dodaje się odsetków
+}
+
+::PULM_2_8_06_przyczyna::Czy cztery kategorie A i B wystarczą do przypisania przyczyny S? {
+=Nie, umożliwiają opisowe porównania#Inne warunki i dobór okresów mogą się różnić
+~Tak, zawsze#Nie znamy wszystkich okoliczności
+~Tak, jeśli różnica jest dodatnia#Kierunek różnicy nie rozstrzyga mechanizmu
+}
+
+::PULM_2_8_07_braki::Dwa dodatnie, jeden ujemny i jeden nieznany wynik. Jaki jest udział wśród znanych? {
+=Dwa z trzech#Nieznany wynik nie należy do znanych
+~Dwa z czterech#To mianownik całego zestawu
+~Trzy z czterech#Nieznany wynik nie jest dodatni
+}
+
+::PULM_2_8_08_granica::Dwa dodatnie, jeden ujemny i jeden nieznany wynik z czterech okien. Jaki jest możliwy zakres udziału? {
+=50 do 75 procent#Rozważamy oba możliwe statusy nieznanego pola
+~25 do 50 procent#Licznik dodatni wynosi co najmniej dwa
+~75 do 100 procent#Jeden wynik jest jednoznacznie ujemny
+}
+
+::PULM_2_8_09_nieznane::Czy można zastąpić nieznany status brakiem S jako fakt? {
+=Nie, to dodatkowe założenie#Nie uzyskano obserwacji w tym oknie
+~Tak, zawsze#Brak danych nie jest wynikiem ujemnym
+~Tak, aby uzupełnić tabelę#Kompletność formularza nie uzasadnia domysłu
+}
+
+::PULM_2_8_10_chronologia::Nowa pozycja widnieje w wykazie leków, lecz nie znamy rzeczywistego początku. Co zapisujesz? {
+=Początek stosowania nieustalony#Wykaz i faktyczne stosowanie to osobne informacje
+~Rozpoczęto w dniu wydruku#Data wydruku nie dowodzi rozpoczęcia
+~Lek spowodował objaw#Nie znamy przyczyny
+}
+
+::PULM_2_8_11_pytanie::Które pytanie nie sugeruje przyczyny? {
+=Co zauważono najpierw, a co później?#Pozwala ustalić kolejność bez sugestii
+~Czy nowy produkt spowodował kaszel?#Sugeruje przyczynę
+~Czy praca na pewno była powodem?#Sugeruje jedną interpretację
+}
+
+::PULM_2_8_12_pilnosc::Fikcyjna ciężka nagła duszność z zaburzeniami świadomości. Co ma pierwszeństwo? {
+=Właściwa pomoc ratunkowa#Nie opóźnia się pomocy w zagrożeniu
+~Uzupełnienie osi czasu#Wywiad nie ma pierwszeństwa w zagrożeniu
+~Samodzielna zmiana leczenia#To nie należy do zadania
+}
