@@ -45,7 +45,7 @@ W przypadku braku źródła poprawne rozstrzygnięcie to „jeszcze niezweryfiko
 
 ### Przykład rozwiązania
 
-W fikcyjnym materiale zaobserwowano zmiany częstości wariantu genu u mikroorganizmów. Jest to dane empiryczne odnoszące się do konkretnego doświadczenia. Interpretacja mechanizmu wymaga informacji o warunkach, populacji i alternatywnych wyjaśnieniach. Jeżeli autor artykułu prasowego dopisał wniosek o niemożliwości istnienia Boga, nie jest to wynik samego doświadczenia. W poprawionej wersji oddzielamy badanie zmienności organizmów od poglądu filozoficznego publicysty.
+W fikcyjnym materiale zaobserwowano zmiany częstości wariantu genu u mikroorganizmów. Są to dane empiryczne odnoszące się do konkretnego doświadczenia. Interpretacja mechanizmu wymaga informacji o warunkach, populacji i alternatywnych wyjaśnieniach. Jeżeli autor artykułu prasowego dopisał wniosek o niemożliwości istnienia Boga, nie jest to wynik samego doświadczenia. W poprawionej wersji oddzielamy badanie zmienności organizmów od poglądu filozoficznego publicysty.
 
 ## 4. Warsztat B. Ewolucja biologiczna: modele, dane i rozumowanie
 
@@ -128,6 +128,69 @@ Wybierz jeden fragment Fides et ratio 34 lub Gaudium et spes 36 i jeden z dwóch
 7. Czy poprawne przedstawienie cudzej argumentacji wymaga poparcia jej? **Nie**.
 8. Czy osobisty światopogląd uczestnika jest kryterium zaliczenia? **Nie**; ocena dotyczy kompetencji intelektualnych.
 
+
+## 9. Warsztat E. Dwie konkurencyjne interpretacje zmiany w populacji
+
+Użyj czterech kompletów karteczek i dwóch kopert. W tej symulacji pojedyncza karta reprezentuje jeden wariant dziedziczny, a nie osobnika o pełnym genotypie. Zespoły zaczynają z identycznym udziałem A i B, lecz losują niezależnie. Nie próbujemy odtworzyć prawdziwego gatunku ani przewidzieć jego przyszłości. Celem jest sprawdzenie, czego nie wolno wnioskować z pojedynczego wyniku.
+
+| Próba fikcyjna | A / suma w pokoleniu 0 | A / suma w pokoleniu 1 | Zmiana udziału A |
+|---|---:|---:|---:|
+| P | 10/40 | 15/50 | +5 p.p. |
+| Q | 10/40 | 6/20 | +5 p.p. |
+| R | 10/40 | 20/100 | −5 p.p. |
+| S | 10/40 | 4/10 | +15 p.p. |
+
+Najpierw zakryj ostatnią kolumnę. Policz odsetki, następnie zapisz różnice. Wyjaśnij partnerowi, dlaczego wzrost liczby kart A w próbie R oznacza spadek udziału A. Porównaj P i Q: jeden zespół uzyskał więcej kart A, drugi mniej, lecz względny udział wzrósł tak samo. To ćwiczenie uczy poprawnego wskazywania mianownika, a nie identyfikowania przyczyn na podstawie samych proporcji. Jeżeli w kolejnym doświadczeniu zmienimy warunki losowania, należy zapisać tę zmianę przed odczytem wyniku.
+
+Prowadzący prosi o zaprojektowanie porównania, w którym jedna grupa ma jednakowe prawdopodobieństwo wylosowania każdej karty, a w drugiej określony wariant częściej trafia do kolejnego zestawu. Każdy zespół przygotowuje wcześniej przewidywanie, wykonuje sześć powtórzeń, zapisuje również wyniki niezgodne z oczekiwaniem. Zmiana reguły w połowie doświadczenia bez odnotowania mogłaby wytworzyć pozornie przekonujący rezultat. Porównaj rozrzut i kierunek zmian; pamiętaj, że bez większej liczby powtórzeń nie rozstrzygamy statystycznie żadnej hipotezy. Nie traktujemy kart jako dowodu, że jeden mechanizm wyjaśnia każdy przypadek ewolucji.
+
+**Materiał polskojęzyczny:** [Zintegrowana Platforma Edukacyjna – Populacja jako podstawowa jednostka ewolucji](https://zpe.gov.pl/a/populacja-jako-podstawowa-jednostka-ewolucji/D2VMBNLGG). Odszukaj opis efektu założyciela i wąskiego gardła; narysuj odręcznie różnicę między nimi. Uzasadnij, jakie informacje dotyczą pochodzenia nowej populacji, a jakie jej liczebności. To odsyłacz do publicznego materiału, nie kopia; warunków redystrybucji ilustracji nie potwierdzono.
+
+## 10. Warsztat F. Odczytywanie mapy mikrofalowego nieba
+
+**Grafika źródłowa:** [WMAP 2012 — mapa całego nieba](https://commons.wikimedia.org/wiki/File:WMAP_2012.png). Autor: NASA / WMAP Science Team, dziewięć lat danych, publikacja obrazu 2012. Domena publiczna w USA według karty pliku i zasad NASA; odsyłacz do oryginału, bez kopiowania bajtów. Źródło i oznaczenie praw sprawdzono 25.12.2026.
+
+**Opis alternatywny grafiki:** owalna projekcja pełnego nieba zawiera wiele niewielkich obszarów oznaczonych różnymi barwami. Kolory reprezentują względne odchylenia temperatury promieniowania po przetworzeniu obserwacji, a nie barwy widzialnego światła. Obraz nie przedstawia kuli wszechświata oglądanej z zewnątrz.
+
+Przed otwarciem mapy odczytaj jej podpis w języku angielskim. Ustal, kto odpowiada za dane i jaki zakres temperatur wskazano. Nie wolno interpretować czerwieni jako dowodu ognia ani niebieskiego jako dowodu obecności wody. Na karcie źródła wskazano zakres około ±200 mikrokelwinów. Jeżeli dwie fikcyjne wartości odchylenia wynoszą −80 i +120 mikrokelwinów, ich różnica to 200 mikrokelwinów, czyli 0,0002 K. Obliczenie pozwala zrozumieć małą skalę różnic. Nie jest ono odczytem konkretnych pikseli i nie stanowi niezależnej analizy naukowej mapy.
+
+**Wizualizacja wideo:** [NASA Scientific Visualization Studio – WMAP Hard at Work](https://science.nasa.gov/svs/wmap-hard-at-work/), 2007, animacja Dana Berry. Język strony angielski, animacja przedstawia pracę obracającego się obserwatorium i przejście do zebranych danych. Otwórz wersję u wydawcy; odróżnij przedstawienie urządzenia od uzyskanego pomiaru. Zasady NASA SVS przewidują public domain dla wizualizacji, o ile nie zaznaczono wyjątku. Nie kopiujemy filmu ani jego ewentualnej ścieżki audio; nie sprawdzono odtwarzania na urządzeniu ani w Moodle.
+
+W grupach sporządź dwa szkice: urządzenie mierzące promieniowanie na niebie i mapę otrzymaną po opracowaniu pomiarów. Każdy szkic ma zawierać trzy etykiety, strzałkę opisującą przebieg informacji i komentarz o jednym ograniczeniu. Osoba niewidoma może podyktować kolejność kroków partnerowi, korzystając z opisu alternatywnego. Nie oceniaj zdolności rozróżniania kolorów.
+
+| Element źródła | Co zapisać w arkuszu |
+|---|---|
+| Obserwacja | Instrument, mierzona wielkość, okres zbierania danych |
+| Opracowanie | Usuwanie sygnałów zakłócających, projekcja mapy, umowna skala barw |
+| Interpretacja | Pytanie badawcze, zależność wniosku od modelu |
+| Granica | Brak uprawnienia do utożsamienia obrazu z bezpośrednim pomiarem aktu stworzenia |
+
+## 11. Warsztat G. Sześć przypadków do recenzji koleżeńskiej
+
+Uczestnik losuje kartę i w ciągu trzech minut sporządza argument, który można uczciwie ocenić. Kolega z zespołu wskazuje jedną rzecz uzasadnioną i jedną wymagającą poprawy. Wersja końcowa nie może być tylko złagodzoną wersją nagłówka; musi podać zakres wniosku. Rozwiązania poniżej są wzorcami rozumowania, a nie obowiązkowymi deklaracjami.
+
+1. **Dwa podręczniki podają inne oszacowania wieku wszechświata.** Najpierw porównaj datę publikacji, źródło danych oraz niepewność oszacowań. Starsza liczba może odzwierciedlać wcześniejszą wiedzę, nie dowodzi fałszowania danych. Zapisz, jaka obserwacja lub model uległ zmianie.
+2. **Ktoś publikuje obraz mapy nieba z dopiskiem „fotografia chwili stworzenia”.** Zweryfikuj źródło obrazu, opisz powstanie przetworzonej mapy i oddziel od pomiaru znaczenie pojęcia stworzenia. Zaproponuj podpis wskazujący rzeczywisty przedmiot ilustracji.
+3. **Uczestnik twierdzi, że mutacja zawsze służy przyszłym potrzebom organizmu.** Zaproponuj pytanie o warunki środowiskowe, czas pojawienia się wariantu i obserwację sukcesu reprodukcyjnego. Rozróżnij mechanizm powstawania zmienności od późniejszych efektów doboru.
+4. **Dyskusja o godności osoby zamienia się w spór o cechy biologiczne.** Uznaj informacje o biologii za istotne dla opisu człowieka, lecz zapytaj, jakie założenie normatywne ma prowadzić do oceny wartości osoby. Nie klasyfikuj godności na podstawie sprawności ani zdrowia.
+5. **Autor filmu powołuje się na sławę uczonego jako wystarczające potwierdzenie tezy metafizycznej.** Odszukaj argument źródłowy, rozdziel kompetencję, świadectwo i dowód. Autorytet może pomóc zlokalizować wartościowe źródło, lecz nie zastępuje analizy uzasadnienia.
+6. **Koleżanka nie rozumie tekstu francuskiego i czuje presję, by potwierdzić jego wymowę.** Skorzystaj z dostępnej transkrypcji i tłumaczenia; zaznacz niepewne fragmenty. Dopuść odpowiedź warunkową i nie wymagaj zgody światopoglądowej. Udzielenie uczciwej odpowiedzi wymaga realnego dostępu do źródła.
+
+Na zakończenie każda para zapisuje pierwotną wypowiedź, nową wersję i uzasadnienie zmiany. Recenzent sprawdza poprawność odwołania, zgodność wniosku z danymi i szacunek wobec innego stanowiska. Prowadzący wykorzystuje kartę jako dowód osiągnięcia celów, nie jako narzędzie oceny przekonań religijnych.
+
+## 12. Protokół końcowy: czy argument jest gotowy do przedstawienia?
+
+Przygotuj trzyminutowe wystąpienie z jednym slajdem lub równoważnym opisem tekstowym. Zacznij od precyzyjnego pytania. Wskaż jedną obserwację, jej interpretację oraz odrębne pytanie filozoficzne. Uczestnik może wybrać ewolucję albo kosmologię. Zaplanuj odpowiedź na zarzut, który rzeczywiście dotyczy tezy. Jeżeli zarzut wskazuje lukę w rozumowaniu, popraw tezę zamiast kreować pozorny kontrargument. W sprawozdaniu podaj też, co mogłoby skłonić cię do zmiany poglądu dotyczącego konkretnego twierdzenia empirycznego.
+
+- [ ] Opis danych zawiera właściwy mianownik albo jednostkę.
+- [ ] Podpis ilustracji nie przypisuje jej funkcji, której nie ma.
+- [ ] Źródło można otworzyć lub wskazano dostępny zamiennik.
+- [ ] Wniosek filozoficzny ma jawne przesłanki i nie jest podany jako odczyt instrumentu.
+- [ ] Odpowiedź na zarzut odpowiada rzeczywistemu stanowisku rozmówcy.
+- [ ] Przedstawione wnioski uwzględniają granice modelu i zakres źródeł.
+
+Porównaj wynik z wcześniejszym [sprawdzianem H5P](h5p-01/instructions.md). Ustal, które rozróżnienia są jeszcze niepewne i powtórz odpowiednią stację, a nie wszystkie zadania naraz. Istniejący pakiet H5P nie został w tej rozbudowie zmieniony; nie przypisujemy mu dodatkowych pytań. Nowe stacje można wykonać także bez internetu, korzystając z zapisanych tu fikcyjnych danych i opisu grafiki.
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. Encyklika; 14 IX 1998, nr 34 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -135,4 +198,9 @@ Wybierz jeden fragment Fides et ratio 34 lub Gaudium et spes 36 i jeden z dwóch
 3. National Academy of Sciences, Institute of Medicine. Science, Evolution, and Creationism. Washington (DC): National Academies Press; 2008 [Internet; dostęp 2026-12-23]. https://www.nationalacademies.org/publications/11876
 4. National Aeronautics and Space Administration. Big Bang and the Evolution of the Universe [Internet; dostęp 2026-12-23]. https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/
 
-**Kontrola redakcyjna:** diagram zapisano jako kod z równoważną treścią tekstową, quiz jako pytania z kluczem (nie H5P ani GIFT). Nie potwierdzono renderowania, importu Moodle ani niezależnej recenzji. Zasoby multimedialne wymagają osobnego sprawdzenia praw i dostępności; nie obiecuje się ich bez weryfikacji.
+5. Zintegrowana Platforma Edukacyjna. Populacja jako podstawowa jednostka ewolucji [Internet; dostęp 2026-12-25]. https://zpe.gov.pl/a/populacja-jako-podstawowa-jednostka-ewolucji/D2VMBNLGG
+6. NASA / WMAP Science Team. WMAP 2012 [grafika, domena publiczna USA; dostęp 2026-12-25]. https://commons.wikimedia.org/wiki/File:WMAP_2012.png
+7. NASA Scientific Visualization Studio. WMAP Hard at Work; 2007 [wizualizacja; dostęp 2026-12-25]. https://science.nasa.gov/svs/wmap-hard-at-work/
+8. NASA Scientific Visualization Studio. FAQ [zasady ponownego użycia; dostęp 2026-12-25]. https://science.nasa.gov/svs/svs-faq/
+
+**Kontrola redakcyjna:** diagram zapisano jako kod z równoważną treścią tekstową, quiz tekstowy z kluczem oraz odsyłacz do istniejącego pakietu H5P. Nie potwierdzono renderowania, importu Moodle ani niezależnej recenzji. Odsyłacze graficzne i filmowe zweryfikowano na stronach źródłowych; odtwarzanie i import pozostają do sprawdzenia.
