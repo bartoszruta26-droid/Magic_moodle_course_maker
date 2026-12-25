@@ -1,0 +1,71 @@
+::PULM_12_9_01_Zakres obecności:: Osoba towarzysząca ma zgodę na obecność w planowej rozmowie, lecz nie potwierdzono jej prawa do całej dokumentacji. Co zrobić? {
+=Sprawdzić odrębne uprawnienie do dokumentacji#Obecność nie zastępuje dostępu do kopii.
+~Wydać całą dokumentację#Zgoda dotyczy obecności.
+~Odmówić każdej pomocy organizacyjnej#Można wyjaśnić tryb uzyskania dostępu.
+}
+
+::PULM_12_9_02_Rozszerzenie żądania:: Upoważnienie obejmuje raport z dnia D. Odbiorca prosi również o starsze raporty. Co wynika z karty? {
+=Dalszy zakres wymaga sprawdzenia#Upoważnienie opisuje jeden raport.
+~Starsze raporty są automatycznie dostępne#Nie potwierdzono tego zakresu.
+~Upoważnienie jest przez to nieważne#Dodatkowe żądanie nie unieważnia wcześniejszego.
+}
+
+::PULM_12_9_03_Prawo pacjenta:: Pacjent prawidłowo wnioskuje o własne dwa raporty. Co oznacza minimalizacja? {
+=Ustalić poprawny zakres i zapewnić realizację prawa#Minimalizacja nie znosi prawa dostępu.
+~Wydać tylko ogólne streszczenie#Nie można dowolnie zastąpić kopii.
+~Odmówić, bo dane są zdrowotne#Szczególna ochrona nie znosi uprawnienia.
+}
+
+::PULM_12_9_04_Błędny załącznik:: W zestawie raportów jest plik oznaczony innym fikcyjnym identyfikatorem. Jaka jest właściwa reakcja? {
+=Wstrzymać błędny zestaw i zgłosić rozbieżność#Trzeba zweryfikować zestaw.
+~Wysłać razem, bo odbiorca sam sprawdzi#Grozi ujawnieniem cudzych danych.
+~Usunąć plik bez śladu#Nie należy niszczyć dokumentacji.
+}
+
+::PULM_12_9_05_Poczekalnia:: Do wywołania pacjenta wystarcza neutralny identyfikator. Który wariant ogranicza nadmiar danych? {
+=Użyć identyfikatora i omówić wyniki prywatnie#Cel wywołania nie wymaga danych zdrowotnych.
+~Czytać pełny wynik na głos#Osoby postronne mogą go usłyszeć.
+~Zrezygnować z możliwości zadawania pytań#Prywatność nie wyklucza informacji.
+}
+
+::PULM_12_9_06_Milczenie:: Pacjent nie protestuje, gdy pracownik mówi o jego wyniku przy innych osobach. Co można wywnioskować? {
+=Brak protestu nie potwierdza zgody na ujawnienie#Nie należy przypisywać milczeniu automatycznej decyzji.
+~Wynik można ogłosić publicznie#Nie ma takiej podstawy.
+~Pacjent nie ma prawa do prywatności#Prawo nie zależy od protestu.
+}
+
+::PULM_12_9_07_Komunikacja:: Dorosła osoba woli pisemne pytania i wolniejsze tempo. Nie ma informacji o ograniczeniu jej zdolności decydowania. Co zrobić? {
+=Zwrócić się do niej w dostępnym formacie#Wspieramy samodzielny udział.
+~Decyzję przekazać osobie towarzyszącej#Preferencja nie tworzy zastępstwa.
+~Pominąć jej pytania#To narusza cel komunikacji.
+}
+
+::PULM_12_9_08_Podstawa danych:: Które stwierdzenie o danych zdrowotnych jest poprawne? {
+=RODO przewiduje różne przesłanki i warunki ich przetwarzania#Zgoda nie jest jedyną przesłanką.
+~Zgoda na badanie zawsze obejmuje publikację#Cel publikacji jest odrębny.
+~Każdy pracownik ma dostęp do wszystkich danych#Dostęp zależy od podstawy i zakresu.
+}
+
+::PULM_12_9_09_Zdarzenie nieustalone:: Wykryto błędną etykietę koperty. Nie wiadomo, czy ją przekazano. Jak zapisać ten fakt? {
+=Rozbieżność potwierdzona, wydanie nieustalone#Nie dopisuj faktów.
+~Potwierdzono ujawnienie#Karta tego nie wykazuje.
+~Na pewno nie ujawniono#Brak dowodu nie rozstrzyga zdarzenia.
+}
+
+::PULM_12_9_10_Odpowiedzialność:: Kto rozstrzyga obowiązki zgłoszeniowe rzeczywistego zdarzenia ochrony danych? {
+=Administrator lub właściwy zespół zgodnie z prawem#Uczestnik przekazuje fakty.
+~Dowolny uczestnik kursu#Nie ma takiej kompetencji.
+~Nikt, jeśli brak skargi#Skarga nie jest jedynym kryterium.
+}
+
+::PULM_12_9_11_Planowe pytanie:: Osoba pyta rejestrację o medyczne bezpieczeństwo odłożenia badania. Co jest właściwe? {
+=Skierować pytanie do uprawnionej osoby#Rejestracja nie ocenia wskazań.
+~Zapewnić bez analizy, że zawsze można odłożyć#To nieuprawniona decyzja.
+~Zakazać pytań#Pacjent ma prawo do informacji.
+}
+
+::PULM_12_9_12_Nagłe zagrożenie:: Na oddzielnej karcie osoba nagle straciła przytomność. Co jest priorytetem? {
+=Natychmiast wezwać fachową pomoc#Formalna rozmowa nie może jej opóźniać.
+~Najpierw zakończyć audyt dokumentacji#To niebezpieczne opóźnienie.
+~Czekać na zgodę osoby postronnej#Nie wolno opóźniać wezwania pomocy.
+}
