@@ -5730,7 +5730,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 100.7. Pomoc rodzinom
 - Plik: `100_07_pomoc_rodzinom.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rozbudowa w toku; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](100_07_pomoc_rodzinom.md)
 
 #### 100.8. Rocznice i tradycje
 - Plik: `100_08_rocznice_i_tradycje.md`
