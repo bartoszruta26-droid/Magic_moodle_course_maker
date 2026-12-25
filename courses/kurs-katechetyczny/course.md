@@ -5746,7 +5746,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.9. Teksty o sprawiedliwości i miłości
 - Plik: `107_09_teksty_o_sprawiedliwosci_i_milosci.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (567 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_09_teksty_o_sprawiedliwosci_i_milosci.md)
 
 #### 107.10. Zasady interpretacji biblijnej
 - Plik: `107_10_zasady_interpretacji_biblijnej.md`
