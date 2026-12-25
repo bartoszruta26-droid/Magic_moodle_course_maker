@@ -1,0 +1,71 @@
+::NATU_118_01_01::Co oznacza 3 ukończone aktywności z 4 uzgodnionych? {
+=Udział ukończonych aktywności 75 procent#Jednostką są aktywności a nie wynik kliniczny
+~Poprawę zdrowia o 75 procent#Wróć do definicji i przykładu z zadania.
+~Realizację każdego celu#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_02::Jeżeli jedna aktywność jest powiązana z dwoma celami to w liczbie aktywności liczymy ją? {
+=Jeden raz#Rozróżniamy aktywność od powiązań
+~Dwa razy#Wróć do definicji i przykładu z zadania.
+~Tyle razy ile osób uczestniczyło#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_03::Gdy dwa ukończone działania dotyczą jednego celu to w pokryciu celów liczymy ten cel? {
+=Jeden raz#Pokrycie dotyczy unikalnych celów
+~Dwa razy#Wróć do definicji i przykładu z zadania.
+~Tylko gdy działanie zajęło mało czasu#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_04::Czego dowodzi powiązanie aktywności z celem? {
+=Zapisanego związku w planie#Plan nie jest dowodem rezultatu
+~Osiągnięcia celu#Wróć do definicji i przykładu z zadania.
+~Skutecznego leczenia#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_05::Brak potwierdzenia rezultatu oznacza? {
+=Nieustalony status w dokumentacji#Brak informacji należy zachować jako brak
+~Definitywne niepowodzenie osoby#Wróć do definicji i przykładu z zadania.
+~Automatyczne osiągnięcie celu#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_06::Propozycję rodziny której osoba nie zaakceptowała zapisujemy? {
+=Jako propozycję a nie własny cel osoby#Własny cel wymaga respektowania decyzji osoby
+~Jako obowiązkowy cel osoby#Wróć do definicji i przykładu z zadania.
+~Jako ukończoną aktywność#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_07::Po zmianie uzgodnionego celu należy? {
+=Zachować historię i oznaczyć nową wersję#Wersje pozwalają zrozumieć zakres danych
+~Nadpisać wszystkie stare wyniki#Wróć do definicji i przykładu z zadania.
+~Przypisać dawny rezultat nowemu celowi#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_08::Jeżeli osoba odmawia aktywności prowadzący powinien? {
+=Uszanować decyzję i zaoferować możliwość wyboru#Autonomia nie jest miarą zaliczenia programu
+~Wymusić wykonanie dla zachowania wskaźnika#Wróć do definicji i przykładu z zadania.
+~Uznawać odmowę za objaw choroby#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_09::Jeżeli osoba prosi o dostępną formę tekstową? {
+=Rozważyć udostępnienie informacji w tej formie#Dostęp do informacji nie jest zgodą na terapię
+~Wymagać jedynej formy przekazu#Wróć do definicji i przykładu z zadania.
+~Przypisać zgodę na wszystkie działania#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_10::Jak należy traktować arkusz modelowy z zadania? {
+=Jako autorską pomoc dydaktyczną#Kurs nie zastępuje profesjonalnej oceny
+~Jako zwalidowaną skalę psychologiczną#Wróć do definicji i przykładu z zadania.
+~Jako dokument kliniczny#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_11::Przy bezpośrednim zagrożeniu życia w fikcyjnym scenariuszu pierwszeństwo ma? {
+=Właściwa pilna pomoc#Obliczenia nie mogą opóźniać pomocy
+~Ukończenie harmonogramu#Wróć do definicji i przykładu z zadania.
+~Obliczenie udziału aktywności#Sprawdź zakres informacji oraz granice roli.
+}
+
+::NATU_118_01_12::Czego nie nadaje ukończenie pakietu 118.1? {
+=Uprawnień do psychoterapii ani terapii zajęciowej#Zaliczenie dydaktyczne nie jest kwalifikacją zawodową
+~Umiejętności odróżniania danych#Wróć do definicji i przykładu z zadania.
+~Wiedzy o własnych celach w modelu#Sprawdź zakres informacji oraz granice roli.
+}
