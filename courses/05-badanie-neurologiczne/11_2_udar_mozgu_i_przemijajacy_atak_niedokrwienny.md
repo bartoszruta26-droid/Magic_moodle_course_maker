@@ -81,6 +81,106 @@ Nie należy używać określenia „mikroudar” w sposób sugerujący, że TIA 
 - **Udar o nieznanym czasie początku:** zdarzenie, w którym nie można wiarygodnie ustalić chwili wystąpienia objawów; nie oznacza automatycznie braku możliwości leczenia.
 - **Udar po przebudzeniu (wake-up stroke):** deficyt zauważony po przebudzeniu; do kwalifikacji czasowej i obrazowej stosuje się określone kryteria, a nie samą godzinę pobudki.
 
+#### 1.4.1. 🧩 Otwarcie drogi, dostępność obszaru i rezultat końcowy — trzy odrębne informacje
+
+**Cel warsztatu:** odróżnienie opisu drożności pojedynczego połączenia, stanu docelowego obszaru oraz późniejszego rezultatu funkcjonalnego; poprawne zapisanie zakresu każdego wniosku, jego mianownika i brakujących informacji. Nie uczymy wykonywania zabiegów, oceny obrazów medycznych ani wyboru sposobu leczenia. Wszystkie przykłady liczbowe dotyczą fikcyjnego papierowego planu biblioteki. Nie odpowiadają skali medycznej, progom kwalifikacji ani przewidywanym rezultatom u człowieka.
+
+W poprzedniej części wprowadzono pojęcia rekanalizacji i reperfuzji. Są ze sobą powiązane, ale nie są synonimami. Rekanalizacja dotyczy przywrócenia drożności wcześniej zamkniętego naczynia. Reperfuzja dotyczy przywrócenia przepływu do obszaru zaopatrywanego przez układ naczyniowy. Odrębnie ocenia się rezultat kliniczny oraz funkcjonowanie osoby. Nie należy traktować każdego opisu sukcesu technicznego jako potwierdzenia pełnego ustąpienia następstw choroby. W badaniach klinicznych rozróżnienie tych rodzajów punktów końcowych jest ważne, ponieważ odpowiadają na odmienne pytania [A–C].
+
+W rzeczywistej opiece dobór badań i interpretacja wyniku należą wyłącznie do uprawnionego zespołu. Zagadnienie nie służy do samodzielnego przewidywania rokowania ani do wykluczania udaru. Przy podejrzeniu udaru albo nagłego przemijającego deficytu neurologicznego w Polsce należy niezwłocznie wezwać pomoc 112 lub 999; nie czekać na uzupełnienie tabeli, ustąpienie objawów ani uzyskanie wyniku. Papierowy warsztat wykonuje się wyłącznie na zajęciach.
+
+##### Teoria: obiekt, zakres i zdarzenie
+
+W języku potocznym ktoś może powiedzieć, że problem został rozwiązany, gdy otwarto drogę do celu. W rzeczywistości otwarta droga jest właściwością połączenia. Możliwość dotarcia do poszczególnych miejsc jest właściwością całej sieci. Faktyczne skorzystanie z zasobu jest z kolei zdarzeniem wymagającym odrębnego potwierdzenia. Dobry raport nie łączy tych trzech spraw pod jednym słowem „sukces”, jeśli nie zdefiniowano jego znaczenia.
+
+| Rodzaj informacji | Jednostka opisu w warsztacie | Pytanie do raportu |
+|---|---|---|
+| Stan połączenia | Określona krawędź planu | Czy to właśnie połączenie ma potwierdzony status? |
+| Dostępność docelowa | Zbiór miejsc objętych planem | Do ilu wymaganych miejsc prowadzi oznaczona droga? |
+| Rezultat końcowy | Potwierdzony wynik niezależnego zadania | Czy ukończenie rzeczywiście zostało zaobserwowane? |
+| Brak danych | Pole dokumentu | Której obserwacji nie ma, zamiast zakładać jej wynik? |
+
+W literaturze dotyczącej udaru badano, w jaki sposób wskaźniki przywrócenia drożności i przepływu wiążą się z wynikami klinicznymi. Przykładowo analizy EPITHET i IMS III wykorzystywały odrębne definicje związane z drożnością i przywróceniem przepływu [A,B]. W 2026 r. opublikowano również konsensus ekspercki dotyczący pojęcia zaburzonej reperfuzji mikrokrążenia mimo przywrócenia drożności na poziomie makronaczyniowym; publikacja wskazuje potrzebę dalszego ujednolicania metod oceny [C]. Nie są to argumenty za samodzielnym wykonywaniem badań przez kursanta. Pomagają natomiast zrozumieć, dlaczego jeden wpis nie zastępuje wszystkich innych informacji.
+
+Zasada ogólna obowiązująca przy analizie dokumentu brzmi: najpierw ustal, co opisano, dopiero potem rozważ, czego nie można z niego wywnioskować. Nie zastępuj nieznanego stanu późniejszego rezultatu potwierdzeniem wcześniejszego zdarzenia. W zapisie medycznym szczególnie ważna jest data, identyfikator dokumentu, autor, ujęty obszar i określenie wersji zastosowanej skali. Poniższe modele nie przedstawiają żadnej rzeczywistej skali.
+
+##### 📚 Przykład rozwiązany: plan pięciu pomieszczeń
+
+Biblioteka zamawia pięć kart katalogowych dla sal A, B, C, D i E. Kartę można przekazać oznaczoną linią na papierowym planie, zaczynając od pola START. Na planie znajdują się dwie różne ścieżki do części sal. Nie jest to plan anatomiczny ani diagram fizjologiczny, a jedynie abstrakcyjna ilustracja rozróżnienia zakresów.
+
+~~~mermaid
+flowchart LR
+    S["START"] --> X["Węzeł X"]
+    S --> Y["Węzeł Y"]
+    X --> A["Sala A"]
+    X --> B["Sala B"]
+    Y --> B
+    Y --> C["Sala C"]
+    Y --> D["Sala D"]
+    D --> E["Sala E"]
+~~~
+
+Alternatywa tekstowa: od pola START istnieją dwie potencjalne drogi do węzłów X i Y. Od X linie prowadzą do A i B, od Y do B, C oraz D. Od D prowadzi dodatkowa linia do E. Sala B jest osiągalna dwiema drogami, ale w zestawie celów występuje tylko raz. Diagram pokazuje potencjalne połączenia, nie potwierdzone zdarzenia; ich konkretne statusy zawiera tabela.
+
+| Karta | Potwierdzone dostępne połączenia | Potwierdzona liczba dostępnych sal | Potwierdzone wykonanie zadania |
+|---|---|---:|---|
+| P | START–X, X–A, X–B | 2 | nieznane |
+| Q | START–Y, Y–B, Y–C, Y–D, D–E | 4 | nieznane |
+| R | Wszystkie linie na planie | 5 | zakończono |
+| S | Wszystkie linie na planie | 5 | nie zakończono |
+| T | START–X, X–A, X–B; pozostałe nieopisane | co najmniej 2, co najwyżej 5 | nieznane |
+
+Karty P i Q dotyczą dwóch różnych dostępnych połączeń wejściowych. Gdyby porównanie ograniczono do informacji, że otwarte jest jedno wejście, obie karty byłyby równoważne pod tym jednym względem. Nie byłyby jednak równoważne pod względem zakresu dostępnych miejsc. W P dostępna jest jedna droga do dwóch sal: A i B. W Q dostępna droga obejmuje B, C, D i E. Jeśli mianownikiem jest pięć wcześniej ustalonych wymaganych sal, zakres dostępności wynosi odpowiednio 2/5 i 4/5. Nie są to dane medyczne ani procenty reperfuzji.
+
+Karta R i karta S mają identyczną liczbę dostępnych sal. Różnią się niezależnym statusem wykonania zadania. Zrealizowanie dostępu do wszystkich miejsc było w tym przykładzie warunkiem sprzyjającym końcowemu rezultatowi, ale nie było równoznaczne z jego wystąpieniem. Nie przesądzamy, dlaczego zadanie S nie zostało zakończone. Mogło wystąpić opóźnienie organizacyjne, brak materiałów, zmiana celu lub inna nieopisana okoliczność. Uczestnik nie dopisuje fikcyjnej przyczyny do dokumentu.
+
+Karta T wymaga szczególnej uwagi. Wiemy, że sala A i B są osiągalne, ale nie mamy informacji o innych liniach. Nie wolno określić dostępności jako dokładnie dwóch sal, ponieważ pozostałe mogą być dostępne. Zakres zgodny z informacją wynosi od 2 do 5 sal. To logiczne granice wynikające z brakujących pól, a nie statystyczny przedział ufności.
+
+Przykładowy wpis organizacyjny: „Dla karty T potwierdzono dostępność A i B. Status drogi Y i połączenia D–E jest nieudokumentowany. Pełny zakres dostępności pięciu sal pozostaje nieustalony. Nie ma informacji o wykonaniu zadania”. Nie użyto słowa „niepowodzenie”, ponieważ nie udokumentowano takiego zdarzenia.
+
+##### Mianowniki, pokrywanie się zbiorów i proporcje
+
+Jeśli w dwóch odrębnych raportach potwierdzono dostęp przez X i Y, nie dodajemy automatycznie liczby sal dostępnych przez obie drogi. Dwa zbiory mają wspólną salę B. Liczba unikalnych dostępnych miejsc to 2 + 4 − 1 = 5, a nie sześć. Bez tego kroku w podsumowaniu mogłoby pojawić się więcej osiągniętych miejsc niż przewidziano w zadaniu. Takie przekroczenie nie jest szczególnym sukcesem, lecz sygnałem błędu mianownika albo podwójnego liczenia.
+
+Jeżeli jakiś raport obejmuje tylko sale A, B i C, a drugi wszystkie pięć, proporcje odnoszące się do tych raportów mają różne mianowniki. W pierwszym odsetek dwóch dostępnych sal wynosi 2/3, a w drugim 2/5. Te same dwie sale mogą stanowić inną część różnie określonej całości. Przed zestawieniem proporcji zawsze należy określić, czy zakres docelowy jest ten sam. Zmiana zakresu nie oznacza sama w sobie zmiany stanu.
+
+W raporcie klinicznym wskaźnik opisany za pomocą nazwy skali musi pozostać przypisany do tej skali i jej kontekstu. Model biblioteczny nie pozwala obliczyć rzeczywistej skali, przewidywać skuteczności zabiegu ani ustalać rokowania. Pytanie o zakres zezwala na rzetelną komunikację, nie na zastąpienie zespołu neurointerwencyjnego.
+
+##### ✍️ Cztery zadania indywidualne
+
+**Zadanie 1.** Korzystając z papierowego planu, przyjmij potwierdzony dostęp START–Y, Y–B, Y–C i Y–D. Linia D–E jest niedostępna zgodnie z podanym statusem. Droga przez X jest niedostępna. Wymień dostępne cele, podaj licznik i mianownik. Wyjaśnij różnicę między dostępnością węzła Y a dostępnością sal.
+
+**Zadanie 2.** W następnej karcie potwierdzono START–X, X–A i X–B. Droga START–Y nie została opisana. Pozostałe linie z Y oraz D–E są na planie dostępne. Podaj minimalną i maksymalną możliwą liczbę osiągalnych sal. Napisz jedno zdanie, które nie utożsamia braku wpisu z niedostępnością.
+
+**Zadanie 3.** Dwa raporty mówią: pierwsza grupa ma dostęp do A, B i C, druga do B, C i D. Potwierdź wielkość przecięcia oraz sumy zbiorów, następnie zapisz odsetek wszystkich pięciu wymaganych sal, które obejmuje przynajmniej jeden raport. Wyjaśnij, jak zmieniłaby się interpretacja, gdyby raporty dotyczyły dwóch różnych bibliotek i nie miały wspólnego systemu identyfikacji sal.
+
+**Zadanie 4.** Dwa kompletne opisy planów mają potwierdzoną dostępność wszystkich miejsc. Na jednym widnieje wpis o wykonaniu zadania, na drugim miejsce na ten wpis jest puste. Przygotuj trzyzdaniowe przekazanie dla prowadzącego zajęcia. Wskaż podobieństwo zakresu dostępności, różny stan wiedzy o końcowym rezultacie i potrzebną neutralną informację uzupełniającą. Nie dopisuj własnego wyjaśnienia, które nie wynika z kart.
+
+##### ✅ Klucz odpowiedzi
+
+1. Dostępne są B, C oraz D, zatem 3/5. E jest nieosiągalna przez podaną drogę, ponieważ dalsza linia jest niedostępna; A nie jest osiągalna z Y. Potwierdzona dostępność węzła Y nie oznacza automatycznie dostępu do każdej sali.
+2. Co najmniej 2, najwyżej 5. „A i B są potwierdzone jako dostępne; dostępność pozostałych sal jest nieustalona przez brak statusu START–Y”. Nie wolno zapisać dokładnie 2 ani 5 bez dodatkowego potwierdzenia.
+3. Przecięcie obejmuje B i C, czyli dwa cele. Suma zbiorów obejmuje A, B, C i D, czyli cztery z pięciu wymaganych sal. Licznik powstaje zgodnie z regułą 3 + 3 − 2 = 4. Przy dwóch różnych bibliotekach te same litery nie muszą oznaczać tego samego obiektu; suma i przecięcie nie mają wspólnego mianownika bez ustalenia tożsamości.
+4. Przykładowy wpis: „Obie karty potwierdzają dostępność pięciu wymaganych sal. Na pierwszej karcie potwierdzono ukończenie zadania, na drugiej status ukończenia pozostaje nieznany. Potrzebne jest potwierdzenie niezależnego wyniku dla drugiej karty”. Nie zapisujemy, że drugie zadanie nie zostało wykonane.
+
+##### 📋 Rubryka i informacja zwrotna
+
+Każde kryterium oceniane jest od 0 do 3 punktów: poprawne rozróżnienie węzła i zbioru miejsc; poprawne granice przy brakującej informacji; poprawne rozpoznanie przecięcia i wspólnego zakresu; neutralne przekazanie bez utożsamienia dostępności z końcowym rezultatem. Łącznie 12 punktów. Trzy punkty oznaczają kompletność i poprawne uzasadnienie, dwa drobną nieścisłość, jeden uchwycenie jedynie fragmentu pojęcia, zero brak realizacji. Wynik jest informacją o rozumieniu modelu. Nie jest kwalifikacją do pracy klinicznej ani do wykonywania procedur udarowych.
+
+W razie błędu w liczeniu uczestnik ponownie zaznacza unikalne litery różnych sal. W razie pomylenia stanu nieznanego z niedostępnością porównuje karty T i P. W razie przypisania przyczyny końcowemu wynikowi wraca do zapisów R i S. W żadnym wariancie nie uzupełniamy brakującej informacji przez badanie prawdziwej osoby lub działanie na sprzęcie medycznym.
+
+##### Źródła i materiały uzupełniające
+
+- [A] EPITHET, [Assessing reperfusion and recanalization as markers of clinical outcomes](https://pubmed.ncbi.nlm.nih.gov/19478228/), 2009, badanie rozróżniające punkty końcowe według określonych definicji badawczych.
+- [B] IMS III, [Recanalization and Angiographic Reperfusion Are Both Associated with a Favorable Clinical Outcome](https://pubmed.ncbi.nlm.nih.gov/27781039/), 2016, analiza wskaźników w wybranej populacji badawczej; nie stanowi indywidualnej prognozy.
+- [C] [Cerebral No-Reflow after Thrombectomy: International Delphi Consensus on Definition and Imaging Assessment](https://pubmed.ncbi.nlm.nih.gov/42861924/), 2026, konsensus ekspertów; definicje i metody wymagające dalszego ujednolicania.
+- Sekcja Chorób Naczyniowych PTN, Polska, [Organizacja leczenia udaru mózgu 2026](https://udar.edu.pl/wytyczne/organizacja-leczenia/), oficjalna ścieżka organizacyjna.
+- American Stroke Association, USA, [TIA i konieczność pilnej oceny](https://www.stroke.org/en/about-stroke/types-of-stroke/tia-transient-ischemic-attack), materiał edukacyjny.
+- World Health Organization, globalny kanał edukacyjny, [Every minute counts in a stroke](https://www.youtube.com/watch?v=CAsDsJE3Dc4), 2026, krótki materiał społecznościowy o pilnym wezwaniu pomocy; sprawdzony opis, bez odtwarzania filmu.
+- World Stroke Organization, globalna kampania, [Every Minute Counts](https://www.youtube.com/watch?v=BGC34BLWSao), materiał 2025 według metadanych wyszukiwania, perspektywa osób z doświadczeniem udaru. Rozmowa o znaczeniu rzeczywistych rezultatów i wskazaniu potrzeb, nie źródło progów medycznych.
+
+Sprawdzono publicznie dostępne opisy i adresy 25.12.2026. Nie kopiowano treści filmów ani nie potwierdzano praw do ich osadzania. Materiały społecznościowe są uzupełnieniem edukacji, nie zamiennikiem wytycznych. Diagram zawiera alternatywę tekstową; nie zweryfikowano renderowania w Moodle. Podrozdział wymaga recenzji specjalisty przed zastosowaniem w dydaktyce klinicznej.
+
 ### 1.5. Klasyfikacja etiologiczna
 
 Udar niedokrwienny może mieć różne mechanizmy:
