@@ -2216,7 +2216,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.9. Charyzmaty nadzwyczajne i zasady ich oceny
 - Plik: `38_09_charyzmaty_nadzwyczajne_i_zasady_ich_oceny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_09_charyzmaty_nadzwyczajne_i_zasady_ich_oceny.md)
 
 #### 38.10. Charyzmat a odpowiedzialność za drugiego człowieka
 - Plik: `38_10_charyzmat_a_odpowiedzialnosc_za_drugiego_czlowieka.md`
