@@ -96,3 +96,95 @@ Kryteria zaliczenia 0–2 pkt w sześciu polach: komunikacja i zgoda, przygotowa
 5. National Institute for Health and Care Excellence. Oral health for adults in care homes. NG48 [Internet]. https://www.nice.org.uk/guidance/ng48/chapter/Recommendations
 
 Źródła sprawdzono 24.12.2026. **Status:** praktyczny materiał do niezależnej recenzji pielęgniarskiej i medycznej, sprawdzenia lokalnych procedur oraz próbnego importu Moodle.
+
+## 7. 🧩 Pracownia C — identyfikacja indywidualnych przyborów i ciągłość informacji przy zmianie opiekuna
+
+**Czas pracy: 75–90 minut.** Uzupełnienie warsztatu o problem organizacyjny: jak odróżnić typ przyboru, konkretny przedmiot, jego przypisanie do osoby i potwierdzony stan gotowości do użycia. Pracujemy wyłącznie na kartach z literami, pustych papierowych pudełkach i fikcyjnej liście wyposażenia, bez rzeczywistych przyborów osobistych, kontaktu z jamą ustną, przenoszenia osób, dezynfekcji, wykonywania zabiegów ani oceny klinicznej. Nie należy samodzielnie znakować, naprawiać ani modyfikować protez lub innych wyrobów medycznych. W rzeczywistej opiece obowiązują zalecenia odpowiedzialnego personelu oraz zasady producenta i placówki.
+
+### 7.1. Przedmiot określonego rodzaju nie jest automatycznie przedmiotem danej osoby
+
+W pielęgnacji człowieka ważne są nie tylko cechy wyposażenia i jego dostępność, lecz także to, czy dany przedmiot jest właściwy dla osoby, której ma służyć. Dwie szczoteczki mogą być jednakowe pod względem koloru, modelu i wielkości, a mimo to należeć do różnych osób. Podobieństwo typu nie dowodzi tożsamości przedmiotu. W poprzedniej części rozdziału omówiono rozdzielenie materiałów czystych i użytych oraz potrzeby związane z higieną jamy ustnej. Teraz rozdzielamy także informację o identyfikacji, ponieważ wygląd i miejsce położenia nie wystarczają do przypisania przedmiotu.
+
+NICE NG48 [5] przedstawia opiekę nad higieną jamy ustnej mieszkańców domów opieki w odniesieniu do ich indywidualnych potrzeb i uzgodnionego planu. Materiały szkoleniowe NHS [6] podkreślają znaczenie indywidualnych, oznaczonych przyborów. W praktyce organizacyjnej może więc być istotne zachowanie wiarygodnego przypisania rzeczy osobistych. Osobną kwestią pozostają zasady zapobiegania zakażeniom i postępowania z wyposażeniem używanym przez wiele osób, opisane m.in. przez CDC [7]. Nie wolno przenosić zasad dotyczących sprzętu wielorazowego na dowolny przedmiot osobisty albo próbować samodzielnie zmieniać sposobu jego użytkowania. Decyzję o rzeczywistym wyposażeniu i jego stanie pozostawiamy odpowiedzialnym osobom.
+
+Nasze ćwiczenie nie polega na ocenie, czy konkretna rzecz nadaje się do zastosowania na pacjencie. Karta symulacyjna może mieć oznaczenie stanu „potwierdzony”, które zostało wcześniej nadane przez fikcyjnego pracownika uprawnionego do tej oceny. Zadaniem kursanta jest odczytanie i przekazanie tej informacji, a nie jej wytworzenie na podstawie wyglądu papierowego przedmiotu. W szczególności nie utożsamiamy jego czysto wyglądającej powierzchni z oceną bezpieczeństwa biologicznego.
+
+### 7.2. Cztery pola opisowe, których nie wolno zlewać
+
+Przyjmijmy następujący autorski model karty wyposażenia:
+
+| Pole | Znaczenie w pracy papierowej |
+|---|---|
+| Typ | Ogólna kategoria przedmiotu, np. przybór osobisty. |
+| Identyfikator egzemplarza | Litera i liczba, np. S-01, dotyczące konkretnej karty przedmiotu. |
+| Przypisanie | Kod fikcyjnej osoby lub stan „nieustalone”. |
+| Status | Informacja przekazana w karcie: dostępny, brak potwierdzenia, wycofany, stan do sprawdzenia. |
+
+Każde pole odpowiada na osobne pytanie. Przykładowo status „dostępny” nie mówi jeszcze, dla kogo przeznaczono przedmiot. Przypisanie „osoba A” nie gwarantuje aktualnej gotowości. Typ „przybór osobisty” nie pozwala zastąpić tego konkretnego przedmiotu egzemplarzem o identycznym wyglądzie przypisanym innej osobie. Jeżeli w dokumentacji zabrakło identyfikatora egzemplarza, nie wolno tworzyć go na podstawie przypuszczenia.
+
+Warto też odróżniać wyposażenie od pojemnika, w którym je przechowuje się. Pudełko oznaczone A może być właściwym pudełkiem osoby A, ale jeśli inny pracownik sygnalizuje możliwą zamianę zawartości, oznaczenie pudełka nie rozstrzyga tożsamości znajdującego się w nim przedmiotu. W ćwiczeniu nie otwieramy rzeczywistych pojemników i nie dokonujemy oceny ich zawartości, tylko czytamy przygotowane wcześniej karty. Nie wolno dopisywać, że przedmiot został zweryfikowany, jeśli potwierdzono jedynie etykietę pudełka.
+
+### 7.3. 📝 Przykład rozwiązany: fikcyjny wykaz zmiany dyżuru
+
+Instruktor przygotowuje sześć kart. Wszystkie kody są wymyślone. Karty opisują sytuację, której nie rozstrzygamy poprzez próbowanie przyborów, dotykanie, mierzenie lub eksperymentowanie na ludziach.
+
+| Karta | Typ i egzemplarz | Pojemnik | Przypisanie z wykazu | Status przekazany przez fikcyjnego odpowiedzialnego pracownika |
+|---|---|---|---|---|
+| A | osobisty S-01 | P-01 | osoba X | potwierdzony |
+| B | osobisty S-02 | P-02 | osoba Y | potwierdzony |
+| C | osobisty S-03 | P-03 | nieustalone | stan niezweryfikowany |
+| D | osobisty S-04 | P-04 oznaczony X | osoba Y w poprzednim wykazie | możliwa zamiana, do wyjaśnienia |
+| E | osobisty S-05 | P-05 | osoba Z | brak potwierdzenia gotowości |
+| F | osobisty S-06 | brak obecnej informacji | osoba X w wykazie porannym | nie ustalono miejsca |
+
+Karta A przedstawia informację zgodną w dostępnych polach modelu. Kursant zapisuje jej status jako przekazany, nie jako własną ocenę przedmiotu. Karta B również jest opisana spójnie, ale dotyczy innej osoby. Nie wolno jej traktować jako rezerwy dla X, mimo wspólnego typu przyboru. Karta C nie ma potwierdzonego przypisania ani stanu; nie używamy jej w fikcyjnej pracy, tylko wskazujemy potrzebę weryfikacji. Karta D zawiera rozbieżność: oznaczenie pojemnika nie odpowiada dotychczasowemu przypisaniu egzemplarza. Udokumentować oba źródła, nie wybierać arbitralnie jednego z nich. Karta E opisuje przypisanie, lecz nie potwierdza stanu gotowości. Karta F nie pozwala stwierdzić, czy przedmiot został zgubiony, przeniesiony, wycofany albo znajduje się w miejscu niedostępnym dla autora karty. Brak wiadomości o miejscu nie jest tym samym co brak rzeczy.
+
+W tym przykładzie przygotowanie całego zestawu może wyglądać na kompletne, ponieważ istnieje sześć pozycji w wykazie. Faktycznie jednak tylko dwie pozycje zawierają spójne informacje wraz z przekazanym statusem potwierdzenia. Liczba pozycji w rejestrze nie oznacza liczby gotowych przyborów dla konkretnej osoby. Jeżeli dokument dotyczył X, to nawet potwierdzona karta B nie wchodzi automatycznie do jego wyposażenia. Opracowanie rzetelnej listy wymaga zarówno znaczenia statusu, jak i właściwego przypisania.
+
+### 7.4. Diagram pracy z kartami wyposażenia
+
+```mermaid
+flowchart TD
+  A["Karta wyposażenia"] --> B["Oddziel typ i identyfikator egzemplarza"]
+  B --> C{"Czy przypisanie jest potwierdzone?"}
+  C -->|Nie lub sprzeczne| D["Wstrzymaj modelowe wykorzystanie i przekaż rozbieżność"]
+  C -->|Tak| E{"Czy status gotowości przekazano jednoznacznie?"}
+  E -->|Nie| D
+  E -->|Tak| F["Odnotuj status ze źródła bez samodzielnej oceny"]
+  D --> G["Uzgodnienie przez odpowiedzialną osobę"]
+  F --> H["Przekaz i zachowanie prywatności"]
+  G --> H
+```
+
+**Alternatywa tekstowa:** najpierw ustal rodzaj i identyfikator konkretnej karty. Sprawdź, czy podano potwierdzone przypisanie, potem czy przekazano status gotowości. Jeżeli którekolwiek pole pozostaje niepewne, nie wykorzystuj karty jako potwierdzenia i przekaż rozbieżność odpowiedzialnej osobie. Zachowuj tylko informacje potrzebne do bezpiecznego przekazu. Wszystkie czynności w tym schemacie dotyczą dokumentu ćwiczeniowego.
+
+### 7.5. Przekaz bez obwiniania i ujawniania prywatnych danych
+
+Przykład krótkiego zapisu o karcie D: „Egzemplarz S-04 figuruje w poprzednim wykazie jako przypisany Y; pojemnik P-04 oznaczono X. Status: możliwa zamiana, wymaga wyjaśnienia przez odpowiedzialną osobę. Zadanie oparte na tym egzemplarzu pozostawiono niepotwierdzone.” Nie wpisujemy, że konkretny członek zespołu dokonał zamiany, ponieważ karta tego nie dowodzi. Nie przesądzamy także, czy rzeczywiście doszło do użycia przedmiotu. Nie jest dopuszczalne dodanie diagnozy, przewidywania zakażenia czy oceny skuteczności pielęgnacji na tej podstawie.
+
+W odniesieniu do prywatności korzystamy z fikcyjnych kodów, bez pełnych imion i nazwisk, dat urodzenia, numerów telefonów i innych danych prawdziwych osób. W realnej placówce zasady identyfikacji muszą być zgodne z przyjętymi procedurami, w tym z zabezpieczeniem informacji i prawidłowym rozpoznaniem osoby korzystającej z opieki. Wskazówki WHO dotyczące identyfikacji pacjenta [8] nie są przepisem, który pozwala dowolnie umieszczać dane osobowe na widocznych przedmiotach. Omawiamy jedynie cel: unikanie pomyłek i zachowanie odpowiedzialności za prawidłowość przypisania.
+
+### 7.6. ✍️ Praca własna z kluczem
+
+1. W dwóch pojemnikach treningowych są opisane jednakowe typy przedmiotów: K-11 i K-12. Pierwszy przypisano A, drugi B. Czy wspólny typ oznacza wspólne przypisanie? Uzasadnij.
+2. Pojemnik P-07 oznaczono A, ale karta konkretnego egzemplarza wskazuje B. Jakie dwa fakty należy przekazać i czego nie można przesądzić?
+3. Wykaz zawiera cztery wpisy. Jeden spójny i potwierdzony dla X, drugi potwierdzony dla Y, trzeci bez przypisania i czwarty z brakiem statusu. Ile kart potwierdza gotowość dla X w modelu?
+4. Fikcyjna osoba zgłasza brak indywidualnego przyboru. Pracownik ma wolny przedmiot przypisany innej osobie. Czy może potraktować go jako automatyczną rezerwę? Jak zapisać ten brak?
+5. Karta S-06 nie zawiera informacji o aktualnym położeniu. Uczestnik chce opisać ją słowami „przedmiot zgubiono”. Popraw wpis.
+6. W fikcyjnym opisie osoba nagle ma poważne trudności z oddychaniem, a wykaz przyborów jest niepełny. Czy należy najpierw ukończyć audyt? Wyjaśnij priorytet.
+
+**Klucz:** 1. Nie; identyczny typ nie oznacza tożsamości ani właściciela. 2. Przekazać oznaczenie pojemnika i zapis przypisania egzemplarza jako rozbieżność; nie przesądzać właściwej zawartości ani przyczyny. 3. Jedna karta. Pozostałe nie potwierdzają gotowości dla X, nawet jeśli dotyczą identycznego typu. 4. Nie; oznaczyć brak potrzebnego indywidualnego wyposażenia i przekazać go odpowiedzialnej osobie. 5. „Aktualnego położenia S-06 nie ustalono na podstawie otrzymanej karty”; nie wiadomo, czy rzeczywiście zaginął. 6. Nie; w realnej sytuacji zagrożenia życia należy niezwłocznie wezwać właściwą pomoc. Nie opóźniać jej dla czynności organizacyjnej.
+
+**Rubryka formacyjna 12 punktów:** po 0–2 za każde zadanie. Pełne 2 pkt za właściwe rozróżnienie wraz z uzasadnieniem, 1 za odpowiedź częściową, 0 za błąd zasadniczy. Odpowiedź dopuszczająca używanie cudzych niezweryfikowanych rzeczy albo odkładanie pilnej pomocy wymaga korekty przed zaliczeniem ćwiczenia. Rubryka rozszerzenia nie modyfikuje wcześniejszych ocen Moodle.
+
+### 7.7. 🌍 Źródła i materiały uzupełniające
+
+6. [Public Health England / NHS — Oral Health Training for Adults in Care Homes, materiał szkoleniowy (EN)](https://humberandnorthyorkshire.icb.nhs.uk/wp-content/uploads/2026/05/Oral-Health-Training-for-Adults-in-Care-Homes-PHE-Presentation.pdf), część dotycząca indywidualnych przyborów, bez odtwarzania procedur.
+7. [CDC — Core Infection Prevention and Control Practices](https://www.cdc.gov/infection-control/hcp/core-practices/), źródło urzędowe o bezpieczeństwie organizacji opieki.
+8. [WHO — Patient Identification](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf), 2007, źródło o celu właściwej identyfikacji pacjenta. Nie utożsamiać identyfikacji osoby i oznakowania przedmiotu.
+9. [Pacjent.gov.pl — Higiena jamy ustnej u seniora (PL)](https://pacjent.gov.pl/aktualnosc/higiena-jamy-ustnej-u-seniora), materiał edukacyjny o znaczeniu higieny i konsultacji.
+10. [NZIP — ústní hygiena (CZ)](https://www.nzip.cz/rejstrikovy-pojem/5263), czeski słownik medyczny.
+11. [WHO — ochrona zdrowia jamy ustnej (RU)](https://www.who.int/ru/news-room/fact-sheets/detail/oral-health) i [wersja chińskojęzyczna (ZH)](https://www.who.int/zh/news-room/fact-sheets/detail/oral-health), materiały o zdrowiu publicznym, nie instrukcje pielęgnacji.
+12. [NHS England — Oral and general health animation (YouTube)](https://www.youtube.com/watch?v=Ge9WGTp5y3o), materiał społecznościowy o związku zdrowia jamy ustnej i ogólnego. Do krytycznego odczytania opisu edukacyjnego.
+
+Linki i publiczne opisy sprawdzono 25.12.2026 bez odtwarzania filmu i bez kopiowania materiału audiowizualnego. Nie potwierdzono słowackojęzycznej publikacji o identyfikacji indywidualnych przyborów; nie zastępujemy jej niezweryfikowaną informacją. Praktyka oparta jest na oficjalnych zasadach jakości opieki, a przedstawiony model organizacyjny nie jest tradycyjną metodą terapeutyczną i nie przypisuje przyborom dodatkowych właściwości leczniczych.
