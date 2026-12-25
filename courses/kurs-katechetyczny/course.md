@@ -1882,7 +1882,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.6. Zasady przygotowania katechumena
 - Plik: `32_06_zasady_przygotowania_katechumena.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_06_zasady_przygotowania_katechumena.md)
 
 #### 32.7. Zgoda rodziców w przypadku chrztu dziecka
 - Plik: `32_07_zgoda_rodzicow_w_przypadku_chrztu_dziecka.md`
