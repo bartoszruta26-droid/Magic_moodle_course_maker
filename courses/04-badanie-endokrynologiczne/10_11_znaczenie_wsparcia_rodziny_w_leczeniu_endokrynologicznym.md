@@ -32,6 +32,94 @@ Przypadek: nastolatek z cukrzycą typu 1, rodzic i opiekun szkolny mają różne
 
 Modelowy opiekun przeznacza w tygodniu 7 godzin na dojazdy, 5 godzin na organizowanie wizyt i 9 godzin na wsparcie codzienne: razem 21 godzin. Po uzgodnionym przeniesieniu 3 godzin dojazdów i 2 godzin organizacji na inną osobę, pozostaje 16 godzin, czyli o 5 godzin mniej (ok. 23,8% pierwotnego wymiaru). To wskaźnik organizacyjny, nie test wypalenia ani pomiar zdrowia. Sprawdź, czy osoba przejmująca zadanie faktycznie wyraziła zgodę i ma kompetencje. Zaproponuj dobrowolny odpoczynek, wolontariat lub wsparcie socjalne dostępne lokalnie, bez obietnic finansowania.
 
+### 5.1. 🤝 Warsztat: nakład pracy opiekunów i pokrycie wspólnych zadań
+
+**Czas pracy: 105 minut.** Uczestnicy korzystają wyłącznie z kart fikcyjnej redakcji rodzinnego albumu. Nie planujemy leczenia, nadzoru klinicznego ani rzeczywistej opieki, nie zbieramy danych rodzin i nie kontaktujemy się z osobami z zewnątrz. Wszystkie godziny, identyfikatory oraz kategorie odnoszą się do umownych zadań organizacyjnych przy albumie. Nie reprezentują wymaganego poziomu opieki, dawkowania, norm odpoczynku ani wskaźników wypalenia. W rzeczywistej sytuacji nagłego zagrożenia należy niezwłocznie uruchomić fachową pomoc, bez oczekiwania na analizę grafiku.
+
+**Cele:** po zajęciach uczestnik rozróżnia czas zegarowy objęty działaniami od sumy czasu poszczególnych osób, odróżnia czynność wymaganą od dobrowolnego lub nadmiarowego wsparcia, potrafi wskazać niepotwierdzoną dostępność i brak pokrycia zadania. Uczy się pytać o własne potrzeby i granice opiekuna oraz o preferencje odbiorcy wsparcia, bez obwiniania kogokolwiek.
+
+#### 1. Teoria: wspólne zadanie nie musi oznaczać jednego nakładu pracy
+
+Wsparcie rodzinne może obejmować rozmaite działania organizacyjne, komunikacyjne i emocjonalne. To, że kilka osób chciałoby uczestniczyć w pomocy, nie oznacza jeszcze, że wszystkie będą mogły zrobić to we wszystkich uzgodnionych okresach albo że każda forma pomocy jest pożądana przez osobę korzystającą ze wsparcia. NICE w wytycznych NG150 dotyczących dorosłych opiekunów [A] podkreśla potrzebę rozpoznania sytuacji opiekuna w jego własnym kontekście i niezakładania z góry jego gotowości do podjęcia określonych zadań. WHO w materiałach ICOPE również zwraca uwagę na potrzeby osób zapewniających nieodpłatną opiekę [B]. Źródła te należą do określonych systemów i kontekstów opieki; nie zastępują właściwych decyzji klinicznych ani lokalnych przepisów.
+
+W prostym planie jedna rubryka może nazywać się „czas pomocy”, ale w rzeczywistości istnieje kilka odmiennych wielkości. Pierwszą jest łączny nakład czasu wszystkich uczestników. Drugą jest liczba godzin kalendarzowych, w których wykonano co najmniej jedno działanie. Trzecią jest pokrycie określonych zadań, czyli ile wymaganych elementów rzeczywiście zrealizowano. Jeżeli dwoje ludzi pracuje przez tę samą godzinę, każda osoba poświęca godzinę, razem więc nakład wynosi dwie osobogodziny; pokrycie kalendarzowe wynosi tylko jedną godzinę. Jeśli zadanie wymaga współpracy obojga, obie osoby mogą być potrzebne. Nie traktujemy równoczesnej obecności jako z definicji niepotrzebnego dublowania pracy.
+
+W zadaniu papierowym z góry określono cztery godzinne okna redakcji albumu oraz jedną prostą czynność w każdym z nich. Zadania nie są medyczne i żadna osoba nie jest zależna od wykonania albumu. Liczymy tylko te okna, w których zadanie rzeczywiście wykonano. Uczestnicy nie oceniają wartości ludzi na podstawie liczby ich godzin ani nie nakładają obowiązków na osobę, która nie wyraziła gotowości. W realnej opiece znaczenie zwolnienia z konkretnego zadania, obecności zapasowej lub współdziałania zależy od kontekstu i indywidualnych potrzeb, czego nie zastąpi organizacyjny arkusz.
+
+#### 2. 📅 Rozwiązany przykład: dwie osoby i cztery okna
+
+Osoby oznaczone A i B współtworzą fikcyjny album. W każdym z czterech godzinnych okien W1–W4 jest do wykonania jedna czynność związana z układaniem stron. Symbol X oznacza osobę, która w modelu rzeczywiście wykonywała uzgodnione zadanie przez całe okno, a kreska oznacza brak takiej aktywności. Nie ma informacji, że każda czynność wymaga dwóch osób. Jeżeli oboje uczestniczą w tym samym oknie i czynność została wykonana, pokrycie tego okna nadal liczymy raz. Karta pokazuje dwa alternatywne warianty, a nie rzeczywistą zmianę planu rodzinnego.
+
+| Okno | Wariant P: A | P: B | Wykonano czynność P | Wariant Q: A | Q: B | Wykonano czynność Q |
+|---|---|---|---|---|---|---|
+| W1 | X | X | tak | X | – | tak |
+| W2 | X | X | tak | X | – | tak |
+| W3 | – | – | nie | – | X | tak |
+| W4 | – | – | nie | – | X | tak |
+
+W wariancie P każda osoba poświęca dwie godziny; sumaryczny nakład to cztery osobogodziny. W wariancie Q każda osoba również poświęca dwie godziny, a nakład pozostaje równy czterem osobogodzinom. Różni się pokrycie zadań: P ma dwa z czterech wykonanych okien (50%), Q cztery z czterech (100%). P obejmuje dwie godziny wspólnej aktywności, Q cztery godziny rozłożone kolejno. Wniosek wynika z założonej definicji zadania, a nie z uniwersalnej przewagi pracy pojedynczej nad równoczesną. Gdyby niektóre czynności przy albumie wymagały obu osób naraz, należałoby uwzględnić inne warunki pokrycia. 
+
+W taki sposób można pokazać, że identyczna liczba osobogodzin nie dowodzi identycznego zrealizowania celu. Jednocześnie cztery godziny pokrycia w Q nie dowodzą, że członkowie rodziny są bardziej wypoczęci, że odbiorca wsparcia woli ten wariant ani że każdy uzgodniony element pomocy został wykonany na pożądanym poziomie jakości. Nakład czasu, wykonanie celu technologicznie prostego i subiektywna ocena wsparcia są odrębnymi informacjami. W fikcyjnym modelu nie znamy żadnego z ostatnich dwóch wymiarów poza samym oznaczeniem wykonania zadania.
+
+Wariant P nie powinien być nazywany „nieudolnym” ani „zmarnowanym czasem”. Może odzwierciedlać preferencję wspólnego tworzenia albumu i być wartościowy dla obu osób niezależnie od liczby ukończonych zadań. Jeśli celem jest wspólne spędzanie czasu, a nie pokrycie wszystkich okien, zdefiniowany wcześniej wskaźnik nie odpowiada pełnemu znaczeniu tego celu.
+
+```mermaid
+flowchart TD
+    G["Cel i preferencje osób"] --> W["Zdefiniowane zadania w oknach"]
+    A["Nakład osoby A"] --> H["Suma osobogodzin"]
+    B["Nakład osoby B"] --> H
+    A --> R["Okna z rzeczywistym wykonaniem"]
+    B --> R
+    W --> R
+    H --> O["Osobne rubryki dokumentacji"]
+    R --> O
+    G --> O
+    U["Brak potwierdzenia lub odmowa"] --> O
+```
+
+**Alternatywa tekstowa:** po ustaleniu celu definiujemy zadania i ich okna. Sumujemy czas każdej osoby osobno, natomiast rzeczywiście wykonane okna liczymy zgodnie z wymaganiami zadania. Obie wielkości oraz preferencje i niewiadome zapisujemy w oddzielnych rubrykach.
+
+#### 3. 📝 Praca samodzielna: zmiana wymagań
+
+W kolejnym zadaniu fikcyjna redakcja określa trzy okna po jednej godzinie. W1 i W3 mogą być wykonywane przez jedną uzgodnioną osobę; W2 wymaga równoczesnego udziału dwóch osób, ponieważ w modelu są dwie osobne role przy układaniu kartek. Plan R zakłada A w W1 i W2 oraz B w W3. Plan S zakłada A w W2, B w W2 i B w W3. Załóżmy, że wszystkie wskazane osoby faktycznie realizują swoje uzgodnione role.
+
+1. Oblicz liczbę osobogodzin planu R i S. Wskaż, czy są jednakowe.
+2. Oblicz, ile okien ma prawidłowe pokrycie wymaganej liczby ról.
+3. Porównaj znaczenie nakładu A i B, nie oceniając stanu psychicznego żadnej osoby.
+4. Zaproponuj neutralne pytanie, które należy zadać przed rozważeniem jakiejkolwiek zmiany zadań.
+
+**Klucz:** R: trzy osobogodziny (A=2, B=1); S: także trzy (A=1, B=2). W R wykonano wymaganie W1 i W3; W2 nie ma drugiej roli. W S spełniono W2 i W3; W1 pozostaje bez obsady. Oba warianty mają pokrycie dwa z trzech, czyli około 66,7%, lecz pozostawiają różne zadanie bez odpowiedniego wsparcia. Właściwe pytanie dotyczy preferencji oraz dostępności, na przykład: „Czy obecny podział pasuje do waszych możliwości i czy któreś zadanie wolicie realizować wspólnie?”. Nie należy uważać przejęcia zadania za automatycznie uzgodnione.
+
+#### 4. Ćwiczenie: dostępność warunkowa i korekta dokumentacji
+
+Wariant S uzupełniono o propozycję udziału osoby C w W1. Nie wiadomo jeszcze, czy C przyjmie tę rolę. Ile wynosi potwierdzone pokrycie? A ile wyniosłoby, gdyby C zgodnie z ustaleniem rzeczywiście wykonała zadanie? W kolejnym kroku okazuje się, że nie ma zgody C na udział. Uczestnik powinien zachować tę decyzję bez obwiniania i nie wpisywać wykonania.
+
+**Klucz:** potwierdzone pokrycie pozostaje 2/3. Przy rzeczywistym wykonaniu W1 przez C byłoby 3/3 oraz cztery osobogodziny całkowitego nakładu. Sama propozycja nie tworzy ani osobogodziny wykonanej, ani pokrytego okna. W przypadku odmowy odnotowujemy, że proponowana rola nie została przyjęta. Odmowa nie jest oceną moralną osoby, nie przesądza również o jej przyszłej dostępności.
+
+#### 5. Rubryka i informacja zwrotna
+
+- 3 pkt: poprawne rozróżnienie osobogodzin od pokrycia okien i obliczenia rozwiązanych wariantów.
+- 3 pkt: uwzględnienie zróżnicowanych wymagań liczby ról w pracy własnej.
+- 2 pkt: odróżnienie dostępności warunkowej od rzeczywistego wykonania.
+- 2 pkt: podanie neutralnego pytania o potrzeby własne opiekuna i odbiorcy wsparcia.
+- 2 pkt: zachowanie zakresu ćwiczenia i brak wyprowadzania diagnozy, uprawnień lub decyzji klinicznych.
+
+Razem 12 punktów, lokalny próg zaliczenia 8 pkt. Przy propozycji narzucenia pomocy, przekazywania informacji bez odpowiedniego upoważnienia lub zastąpienia profesjonalnej opieki harmonogramem wymagana jest korekta rozumowania. To ćwiczenie nie określa normy opieki rodzinnej ani wypoczynku.
+
+#### Słownik oraz pytanie kontrolne
+
+**Osobogodzina** to godzina pracy jednej osoby, a nie godzina kalendarzowa całej grupy. **Pokrycie zadania** oznacza spełnienie jawnie określonych wymagań dla danego okna. **Współdziałanie** może być potrzebnym elementem zadania lub dobrowolnym celem samym w sobie. **Rezerwa** jest propozycją dodatkowej dostępności, dopóki rzeczywista gotowość nie została potwierdzona. **Preferencja** jest informacją o wyborze osoby, nie nakazem dla innego członka rodziny. Pytanie kontrolne: czy zwiększenie liczby osobogodzin zawsze zwiększy pokrycie? Nie, jeśli dodatkowy czas dotyczy już wykonanego okna lub nie spełnia odmiennego wymagania zadania. Wniosek nie ocenia jakości relacji.
+
+#### 6. 🌍 Źródła i materiały medialne
+
+- [A] NICE, Supporting adult carers, NG150, Wielka Brytania, angielski: https://www.nice.org.uk/guidance/ng150/resources/supporting-adult-carers-pdf-66141833564869 . Kontekst gotowości, potrzeb i współdzielonych zadań opiekunów.
+- [B] WHO, ICOPE, podręcznik zintegrowanej opieki nad osobami starszymi, angielski: https://iris.who.int/bitstream/handle/10665/380175/9789240103726-eng.pdf . Kontekst wsparcia opiekunów; nie zastępuje wytycznych dotyczących określonej choroby.
+- [C] Polska, Mazowiecki Urząd Wojewódzki, informacja o programie „Opieka wytchnieniowa” dla JST, edycja 2026: https://www.gov.pl/web/uw-mazowiecki/nabor-wnioskow-w-ramach-programu-resortowego-ministra-rodziny-pracy-i-polityki-spolecznej-opieka-wytchnieniowa-dla-jednostek-samorzadu-terytorialnego--edycja-2026 . Przykład konkretnego programu administracyjnego, nie obietnica bieżących świadczeń ani kwalifikacji.
+- [D] WHO, iSupport, globalny program edukacyjny dla opiekunów osób z demencją: https://www.who.int/teams/mental-health-and-substance-use/treatment-care/isupport . Przykład podkreślenia potrzeb opiekunów w odrębnym kontekście klinicznym.
+- [E] WHO, oficjalny YouTube, „Supporting dementia carers: care about those who care for others”, międzynarodowy materiał z 2020 r.: https://www.youtube.com/watch?v=k7x8Zqy6FAQ . Zweryfikowany publiczny opis i nadawca; nie odtwarzano materiału, nie kopiowano treści ani nie potwierdzano licencji.
+
+Dostęp zweryfikowano 25 grudnia 2026 r. W ramach zadania medialnego zestaw deklarowane cele dwóch materiałów instytucjonalnych i wskaż, w którym uwzględniono potrzeby opiekuna, nie zakładając identyczności kontekstu chorobowego. Przed wykorzystaniem rozdziału w dydaktyce klinicznej wymagana jest niezależna recenzja specjalisty.
+
 ## 6. Stacja IV: wspólne cele i komunikacja
 
 Fikcyjna rodzina chce poprawić regularność konsultacji. Uczestnik proponuje cel: przygotowanie pytań przed następną wizytą oraz uzgodnienie transportu z wybraną osobą. Zamiast monitorować pacjenta bez przerwy, ustal kontakt zgodnie z jego preferencją. Jeśli z czterech planowych konsultacji odbyły się trzy, wskaźnik realizacji wynosi 75%. Jedna pominięta wizyta nie świadczy o winie pacjenta; może wynikać z niedostępności świadczeń, kosztu lub pogorszenia zdrowia. Dalszy plan uwzględnia rzeczywistą przyczynę.
