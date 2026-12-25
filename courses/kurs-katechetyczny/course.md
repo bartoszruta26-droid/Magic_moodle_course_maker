@@ -496,8 +496,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (odpowiedzialność i podstawy prawa spadkowego)
 
 #### 8.10. Rodzina wielopokoleniowa i solidarność międzypokoleniowa
-- Plik: `08_10_rodzina_wielopokoleniowa_i_solidarnosc_miedzypokoleniowa.md`
-- Status: do opracowania
+- Plik: [08_10_rodzina_wielopokoleniowa_i_solidarnosc_miedzypokoleniowa.md](08_10_rodzina_wielopokoleniowa_i_solidarnosc_miedzypokoleniowa.md)
+- Status: opracowanie praktyczne do recenzji (solidarność i plan wsparcia)
 
 #### 8.11. Ochrona dziecka przed instrumentalnym traktowaniem
 - Plik: `08_11_ochrona_dziecka_przed_instrumentalnym_traktowaniem.md`
