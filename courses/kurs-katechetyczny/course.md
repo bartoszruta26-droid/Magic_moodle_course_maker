@@ -3367,7 +3367,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.11. Granice kompetencji duchownego
 - Plik: `58_11_granice_kompetencji_duchownego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (542 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_11_granice_kompetencji_duchownego.md)
 
 #### 58.12. Spowiedź i pojednanie w Księdze XIII Kościoła Domowego
 - Plik: `58_12_spowiedz_i_pojednanie_w_ksiedze_xiii_kosciola_domowego.md`
