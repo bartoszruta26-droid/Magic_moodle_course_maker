@@ -3174,7 +3174,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 53.4. Materia poważna, świadomość i dobrowolność
 - Plik: `53_04_materia_powazna_swiadomosc_i_dobrowolnosc.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](53_04_materia_powazna_swiadomosc_i_dobrowolnosc.md)
 
 #### 53.5. Pokusa a świadoma decyzja
 - Plik: `53_05_pokusa_a_swiadoma_decyzja.md`
