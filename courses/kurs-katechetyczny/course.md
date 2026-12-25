@@ -4094,7 +4094,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.3. Uświęcenie
 - Plik: `71_03_uswiecenie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](71_03_uswiecenie.md)
 
 #### 71.4. Przyjęcie posługi szafarza świętego
 - Plik: `71_04_przyjecie_poslugi_szafarza_swietego.md`
