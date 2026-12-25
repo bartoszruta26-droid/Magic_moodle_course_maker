@@ -443,8 +443,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (577 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.15. Prawa człowieka w encyklice Pacem in terris Jana XXIII oraz w nauczaniu Jana Pawła II
-- Plik: `07_15_prawa_czlowieka_w_encyklice_pacem_in_terris_jana_xxiii_oraz_w_nauczaniu_jana_pawla_ii.md`
-- Status: do opracowania
+- Plik: [07_15_prawa_czlowieka_w_encyklice_pacem_in_terris_jana_xxiii_oraz_w_nauczaniu_jana_pawla_ii.md](07_15_prawa_czlowieka_w_encyklice_pacem_in_terris_jana_xxiii_oraz_w_nauczaniu_jana_pawla_ii.md)
+- Status: opracowanie praktyczne do recenzji (706 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 ### Rozdział 8. Prawa rodowe i rodzinne
 - Plik: `08_00_prawa_rodowe_i_rodzinne.md`
