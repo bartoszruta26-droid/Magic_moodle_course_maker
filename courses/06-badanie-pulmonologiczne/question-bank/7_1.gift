@@ -1,0 +1,31 @@
+$CATEGORY: $course$/Pulmonologia/7.1/Praktyka
+
+::7.1 K01 Iloraz::Raport po leku zawiera FEV1 1,86 l i FVC 2,70 l. Oblicz iloraz. {
+=0,689#Prawidłowo. 1,86 / 2,70 wynosi około 0,689.
+~0,708#Użyj dwóch wartości z tego samego etapu.
+~1,452#Odwrócono kolejność wartości.
+}
+
+::7.1 K02 Brak wyniku::Raport zawiera 0,69 przed lekiem i nie zawiera danych po leku. Co wpiszesz? {
+~Potwierdzono POChP#Nie. Potrzebny jest wynik po leku i kontekst kliniczny.
+=Brak wyniku po leku, nie potwierdzono kryterium#Prawidłowo. Nie zastępuj nieznanego wyniku przypuszczeniem.
+~Wykluczono astmę#Pojedynczy iloraz nie wyklucza astmy.
+}
+
+::7.1 K03 Zmienność::Objawy świstów są epizodyczne, ale pojedynczy raport jest prawidłowy. Co wynika? {
+~Wykluczono astmę#Pojedynczy prawidłowy wynik nie wyklucza zmiennego przebiegu.
+=Należy rozważyć zmienność i skierować dane do oceny#Prawidłowo, wymagane dalsze dane kliniczne.
+~Potwierdzono rozstrzenia oskrzeli#Brakuje podstawy klinicznej i obrazowej.
+}
+
+::7.1 K04 Rozstrzenia::W opisie TK podejrzewa się trwałe poszerzenie oskrzeli. Co trzeba uzupełnić? {
+=Objawy, nawracające infekcje i ocenę przyczyn#Prawidłowo. ERS łączy obraz ze zgodnymi objawami.
+~Wyłącznie kolor plwociny#Kolor nie identyfikuje choroby ani drobnoustroju.
+~Jedynie procent FEV1 należnego#Spirometria nie zastępuje oceny klinicznej.
+}
+
+::7.1 K05 Alarm::Osoba z nagłą ciężką dusznością ma nowe splątanie. Jaki priorytet? {
+~Porównać wcześniejsze raporty#Analiza dokumentacji nie może opóźniać pomocy.
+=Uzyskać natychmiastową pomoc ratunkową#Prawidłowo, najpierw bezpieczeństwo.
+~Samodzielnie zmienić leczenie#Nie podejmuj decyzji terapeutycznych poza kompetencjami.
+}
