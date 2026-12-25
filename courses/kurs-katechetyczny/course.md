@@ -1910,7 +1910,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.9. Chrzest warunkowy i wątpliwość co do wcześniejszego chrztu
 - Plik: `32_09_chrzest_warunkowy_i_watpliwosc_co_do_wczesniejszego_chrztu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_09_chrzest_warunkowy_i_watpliwosc_co_do_wczesniejszego_chrztu.md)
 
 #### 32.10. Jednorazowość sakramentu chrztu
 - Plik: `32_10_jednorazowosc_sakramentu_chrztu.md`
