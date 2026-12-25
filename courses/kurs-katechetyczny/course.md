@@ -2961,7 +2961,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 51.16. Warsztaty proklamacji, praktyka nadzorowana i ocena gotowości lektora
 - Plik: `51_16_warsztaty_proklamacji_praktyka_nadzorowana_i_ocena_gotowosci_lektora.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta słowa – lektora.
+- Status: opracowanie praktyczne (581 słów, 3 stacje, 6 przypadków) — ścieżka formacyjna: ministranta słowa – lektora. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](51_16_warsztaty_proklamacji_praktyka_nadzorowana_i_ocena_gotowosci_lektora.md)
 
 
 ## Tom 5
