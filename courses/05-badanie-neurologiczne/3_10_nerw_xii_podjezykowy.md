@@ -1161,3 +1161,102 @@ Uczestnik zalicza część praktyczną, jeżeli:
 7. Ocena języka nie jest samodzielnym testem bezpieczeństwa połykania.
 8. Dokumentacja musi wskazywać stronę, kierunek odchylenia, trofikę, siłę, artykulację, objawy towarzyszące i ograniczenia badania.
 
+
+
+## 29. 🗣️ Warsztat pogłębiony: rozpoznanie słów, zrozumienie komunikatu i funkcjonalny udział
+
+**Czas:** 60–75 minut. Materiał rozszerza część o związku czynności nerwu XII z mową, lecz ogranicza się do odczytu fikcyjnych danych i opisów. Nie wykonujemy badania jamy ustnej, prób połykania, testów wysiłkowych, nagrywania głosu, prowokowania zmiany objawów ani ćwiczeń terapeutycznych. Nie imitujemy mowy rzeczywistych osób z zaburzeniami komunikacji. Wszystkie karty mają postać zapisu tekstowego, a liczby są wymyślone. Nagłe zaburzenia mowy mogą oznaczać pilny stan zdrowotny; w razie rzeczywistego nagłego zagrożenia w Polsce należy wezwać pomoc 112 lub 999 [29]. Żadna analiza wyników nie może opóźniać pomocy.
+
+### 29.1. Cele i pytanie przewodnie
+
+Uczestnik odróżnia stopień rozpoznania pojedynczych słów od zrozumienia treści przekazu, łatwości słuchania i możliwości uczestnictwa w komunikacji. Potrafi wyjaśnić znaczenie kontekstu, dostępu do wskazówek i rodzaju zadania. Oblicza fikcyjne odsetki wyłącznie po wskazaniu odpowiedniego mianownika. Nie przelicza wyniku jednego rodzaju pomiaru na drugi bez uzasadnienia i nie wyprowadza z niego rozpoznania przyczyny zaburzeń mowy ani lokalizacji uszkodzenia.
+
+Pytanie przewodnie brzmi: czy rozpoznanie 8 z 10 słów oznacza, że słuchacz zrozumiał 80% całego komunikatu? Niekoniecznie. Można rozpoznać większość słów, ale przeoczyć przeczenie, nazwę miejsca albo inną informację kluczową. Można też nie rozpoznać kilku słów, a mimo to odczytać zasadniczy komunikat dzięki jego kontekstowi. Obie sytuacje są możliwe, ponieważ jednostka liczenia słów i jednostka znaczenia przekazu nie są identyczne.
+
+### 29.2. Teoria: różne poziomy komunikacji
+
+W rozdziale omówiono związek ruchów języka z artykulacją. Jednak czynność nerwu podjęzykowego nie stanowi jedynego składnika mowy. Produkcja mowy wymaga koordynacji wielu układów, a skuteczne porozumienie obejmuje również język, odbiorcę, kontekst oraz dostępne formy wsparcia. Zaburzenia motorycznej realizacji mowy nie mogą być automatycznie utożsamiane z trudnością rozumienia języka ani z brakiem zdolności decyzyjnej. Mogą współwystępować różne zaburzenia, dlatego ich ocenę prowadzą odpowiednio przygotowani specjaliści.
+
+American Speech-Language-Hearing Association w portalu *Dysarthria in Adults* rozróżnia między miarą zrozumiałości mowy (intelligibility), stopniem rozumienia przekazu z wykorzystaniem dodatkowych wskazówek (comprehensibility) oraz efektywnością komunikacji [30]. Terminologia polska bywa różna; dla potrzeb warsztatu używamy etykiet „rozpoznanie słów” i „zrozumienie komunikatu z kontekstem”, żeby nie mieszać jednostek rachunku, a nie ustanawiać nowych terminów klinicznych. Wskaźniki liczbowe w podanych zadaniach nie są walidowanymi testami ani skalami oceny.
+
+Badania źródłowe pokazują, że sposób pozyskania materiału językowego i dostęp słuchacza do kontekstu mogą wpływać na wynik. W badaniu *The influence of speaker and listener variables on intelligibility of dysarthric speech* (2014) porównano m.in. słowa występujące osobno, w zdaniach i słowa wyodrębnione ze zdań [31]. Odnotowane zależności wskazują, że nie zawsze można utożsamić warunki produkcji mowy i odbioru kontekstu. Inne badanie porównujące transkrypcję i odpowiedzi na pytania o treść u osób z dyzartrią [32] uzasadnia potrzebę oddzielnego rozpatrywania obu miar. Nie przenosimy wyników tych publikacji bezpośrednio na konkretnego uczestnika ani na rozpoznanie dysfunkcji nerwu XII. W warsztacie wykorzystujemy zasadę metodyczną: zauważ, czego dotyczy wynik i jak został uzyskany.
+
+WHO w ramach ICF odnosi funkcjonowanie do aktywności, uczestnictwa i warunków środowiskowych [33]. Udział w rozmowie nie jest wyłącznie odpowiednikiem liczby poprawnie rozpoznanych słów. Osoba może posługiwać się inną formą porozumiewania, mieć możliwość wyboru tematu, potrzebować dodatkowego czasu lub preferować zadanie pisemne. Nie można oceniać jej godności ani kompetencji społecznych przez dostosowanie do jednego kanału komunikacji.
+
+### 29.3. Rozwiązany przykład: dwie osie wyniku
+
+Fikcyjna karta R przedstawia raport z zadania na papierze. Pierwsze pole to liczba dokładnie rozpoznanych jednostek słownych w sztucznym modelu; drugie to prawidłowe rozpoznanie czterech elementów treści: miejsca, dnia, godziny i informacji, czy wydarzenie potwierdzono. Nie pracujemy na rzeczywistym zapisie mowy. Liczby już podano, więc nie ma potrzeby zachęcania kogokolwiek do wykonywania prób.
+
+| Karta | Jednostki słowne rozpoznane / podane | Elementy treści poprawnie odczytane / wymagane | Warunki |
+|---|---:|---:|---|
+| A | 8/10 | 2/4 | Nie podano tematu komunikatu |
+| B | 8/10 | 4/4 | Podano temat i schemat czterech pól |
+| C | 9/10 | 3/4 | Podano temat, nie podano schematu |
+| D | 5/10 | 4/4 | Podano temat i oznaczono wartości pól osobno |
+
+W pierwszej kolumnie wynik A i B jest równy 80%. W drugiej A odpowiada 50%, B 100%. Możemy stwierdzić, że w opisie tego syntetycznego zadania dwie miary mają różną treść. Nie wolno uznać, że liczba wszystkich dobrze rozpoznanych słów jest miarą wszystkich informacji przekazanych odbiorcy. D pokazuje inny układ, w którym jednostki słowne rozpoznano w 50%, ale odpowiedzi na pytania o cztery pola były prawidłowe.
+
+Porównanie A i B nie dostarcza jeszcze dowodu, że jedna konkretna wskazówka przyczyniła się do zmiany zrozumienia. Różnią się co najmniej dwa warunki, a karty opisują hipotetyczne sytuacje. Nie znamy także typu materiału, indywidualnych kompetencji odbiorców i tego, czy chodziło o te same słowa, w tej samej kolejności. Wynik może zależeć od zakresu tematu, prawdopodobieństwa konkretnej treści, znajomości terminów, dostępności wskazówek lub innych parametrów. Żaden z tych odsetków nie jest odsetkiem sprawności nerwu.
+
+### 29.4. Znaczenie przeczenia i innej informacji istotnej
+
+W drugim przykładzie występują trzy sztuczne karty komunikatów:
+
+- Karta P zawiera informację „Spotkanie nie zostało potwierdzone”. W modelu rozpoznano cztery inne słowa z dłuższego opisu, ale nie odnotowano przeczenia. Odbiorca uznał spotkanie za potwierdzone.
+- Karta Q zawiera informację o miejscu i czasie, a nieustalony fragment opisuje tylko dekorację sali. Odbiorca prawidłowo przekazał miejsce i czas, choć nie rozpoznał jednego słowa.
+- Karta R zawiera dwa podobne numery sal. Odbiorca rozpoznał wyłącznie kategorię „sala”, bez właściwego numeru.
+
+Te przykłady pokazują, że słowa nie zawsze mają identyczne znaczenie dla celu komunikatu. Nie uczymy się na tej podstawie ważenia słów w klinicznych testach: przy obliczaniu odsetka dokładnie rozpoznanych jednostek nie należy zmieniać z góry przyjętego kryterium dlatego, że wynik wydaje się mało korzystny. Jeśli pytanie dotyczy funkcjonalnej treści, potrzebna jest osobna miara i osobny zapis. Brak kluczowej informacji nie powinien być maskowany wysoką wartością w innym polu. W praktycznym porozumieniu można naprawić niepewność, lecz tu rozważamy wyłącznie fikcyjne karty, nie ćwiczymy oceny rzeczywistego pacjenta.
+
+### 29.5. Porównywalność: różne mianowniki i brak odpowiedzi
+
+W jednej karcie opisano wynik 6 rozpoznanych słów z 8, a w drugiej 9 z 12. Obie proporcje wynoszą 75%, choć niewątpliwa liczba poprawnych odpowiedzi różni się. Jeżeli pytanie dotyczy liczby prawidłowo rozpoznanych jednostek, 9 jest większe od 6. Jeśli dotyczy odsetka, oba wyniki są równe. Nie dowodzi to jednak identycznego poziomu funkcjonowania, ponieważ materiał, zakres informacji i warunki mogą być inne.
+
+W jeszcze innym raporcie oznaczono dziesięć jednostek, z czego sześć rozpoznano prawidłowo, dwie rozpoznano nieprawidłowo, a dwie miały brak zapisu. Dla ośmiu ocenionych jednostek można podać 6/8 = 75%. W całym zestawie sześć jednostek na dziesięć ma potwierdzony prawidłowy zapis, czyli 60%. Nie wolno opisywać tych dwóch wielkości jako tego samego wyniku ani uznać brakujących za poprawnie lub niepoprawnie rozpoznane. Obie informacje można zaraportować tylko z odpowiednimi nazwami i mianownikami. Jeżeli dana miara kliniczna określa sposób postępowania z brakiem odpowiedzi, należy stosować jej zasady, a nie powyższy umowny sposób obliczenia.
+
+### 29.6. 🧭 Schemat odczytu fikcyjnego raportu
+
+~~~mermaid
+flowchart TD
+ A["Ustal jednostkę i cel opisu"] --> B["Sprawdź licznik i mianownik"]
+ B --> C["Oddziel słowa od elementów treści"]
+ C --> D["Zapisz kontekst, odbiorcę i braki"]
+ D --> E{"Czy porównywane pola opisują to samo?"}
+ E -->|"Tak, w porównywalnych warunkach"| F["Ostrożne porównanie wyniku"]
+ E -->|"Nie lub nie wiadomo"| G["Nie zamieniaj jednej miary na drugą"]
+ F --> H["Przekaż granice opisu"]
+ G --> H
+~~~
+
+**Opis alternatywny:** sprawdź jednostkę, cel i zakres raportu. Oddziel rozpoznane słowa od zrozumienia treści, zapisz warunki, sposób porozumiewania i nieocenione pola. Porównuj wyłącznie miary o tym samym znaczeniu w właściwym kontekście. Nie wnioskuj o przyczynie zaburzeń ani zdolności osoby z samego odsetka.
+
+### 29.7. 📝 Ćwiczenia
+
+1. Karta E1: 12 z 15 jednostek słownych rozpoznano prawidłowo; odczytano 2 z 5 kluczowych elementów treści. Oblicz oba odsetki. Czy 80% jest także wynikiem zrozumienia treści?
+2. E2: w dwóch kartach liczba poprawnych słów wynosi 5/10 i 10/20. Porównaj liczby i proporcje, wymień brakującą informację o warunkach.
+3. E3: z dwunastu jednostek siedem oceniono poprawnie, dwie niepoprawnie, trzy nie miały zapisu. Podaj odsetek poprawnych w ocenionych oraz odsetek wszystkich z potwierdzonym prawidłowym zapisem, z właściwymi mianownikami.
+4. E4: odbiorca rozpoznał dziewięć z dziesięciu słów, ale jedyne nierozpoznane słowo negowało komunikat. Napisz, dlaczego potrzebny jest odrębny zapis kluczowej treści.
+5. E5: dwa raporty dotyczą różnego kontekstu i sposobu odpowiedzi. Jeden opisuje rozpoznanie słów, drugi łatwość zrozumienia według odczucia odbiorcy. Organizator chce uśrednić liczby. Czy jest to uzasadnione?
+6. E6: fikcyjny raport przypisuje osobie brak zdolności do podejmowania decyzji na podstawie niskiej zrozumiałości mowy. Sformułuj poprawny neutralny zapis i jego ograniczenie.
+
+### 29.8. Klucz oraz rubryka
+
+1. 12/15 = 80%; 2/5 = 40%. Drugi wynik dotyczy odrębnych jednostek treści i nie jest równy 80%.
+2. Liczby 5 i 10 są różne, udział w obu przypadkach 50%. Potrzebne informacje o materiale, warunkach, odbiorcy i zakresie pomiaru.
+3. 7/9 ≈ 77,8% ocenionych; 7/12 ≈ 58,3% wszystkich z potwierdzeniem. Trzy braki zachowujemy jako nieustalone.
+4. Odsetek słów nie informuje, czy poprawnie odczytano kluczową informację przeczącą; nie twierdzić, że cały przekaz zrozumiano.
+5. Nie. Miary mają różne znaczenie; należy zapisać osobne wyniki i ich kontekst zamiast tworzyć wspólną średnią.
+6. „W opisie występuje ograniczona zrozumiałość mowy w określonym zadaniu; nie oceniono zdolności do konkretnej decyzji ani komunikowania jej w alternatywnej formie”. Właściwa ocena wymaga kompetencji i wsparcia komunikacji, nie pojedynczej liczby.
+
+**Rubryka (12 pkt):** 1 pkt w każdym zadaniu za rachunek lub identyfikację odrębnego pola, 1 pkt za uzasadnienie i zachowanie granicy wniosku. Przy zadaniu 4 i 6 uzasadnienie dotyczące bezpieczeństwa i autonomii jest obowiązkowe. Nie nagradzamy klinicznej diagnozy z kart ani wykonywania rzeczywistych prób.
+
+### 29.9. 🌍 Źródła i materiały medialne
+
+29. [Pacjent.gov.pl – Udar? Reaguj szybko](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko), Polska, informacja o nagłych zaburzeniach mowy i właściwych numerach alarmowych.
+30. [ASHA – Dysarthria in Adults](https://www.asha.org/Practice-Portal/Clinical-Topics/Dysarthria-in-Adults/), definicje miar, kontekst komunikacji, kompetencje zawodowe; USA.
+31. [The influence of speaker and listener variables on intelligibility of dysarthric speech, 2014](https://pubmed.ncbi.nlm.nih.gov/25113966/), źródłowe badanie kontekstu i rozpoznawania słów.
+32. [The Relationship Between Listener Comprehension and Intelligibility Scores for Speakers With Dysarthria, 2008](https://pubs.asha.org/doi/10.1044/1092-4388%282008/040%29), badanie różnych miar odbioru przekazu.
+33. [WHO – International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), ramy funkcjonowania, uczestnictwa i środowiska.
+34. [NZIP – Dysartrie](https://www.nzip.cz/rejstrikovy-pojem/5069), czeski portal informacji zdrowotnej; [Cambridge University Hospitals – Dysarthria](https://www.cuh.nhs.uk/patient-information/dysarthria/), Wielka Brytania, z odnośnikiem do wideo My Stroke Guide – Dysarthria: difficulty with speaking; [NHS – Dysarthria](https://www.nhs.uk/conditions/dysarthria/), materiały publiczne o ograniczeniach mowy i znaczeniu specjalistycznej oceny. Nie potwierdzono trafnych odrębnych filmów społecznościowych SK/RU/ZH poświęconych właśnie rozróżnieniu obu mierników; nie wpisano przypadkowych odnośników. Odczyt opisów 25.12.2026, odtwarzania i przydatności klinicznej nie testowano.
+
+**Podsumowanie:** zapis o mowie wymaga rozróżnienia tego, co rozpoznano, co zrozumiano, w jakim kontekście i do czego miara się odnosi. Nie jest samodzielnym osądem kontroli języka, przyczyny objawu ani kompetencji osoby. Materiał podlega niezależnej recenzji klinicznej i dydaktycznej; brak testu importu Moodle.
