@@ -500,6 +500,118 @@ Schemat jest poglądowy. Nie służy do wyliczania ciśnienia ani przewidywania 
 
 ---
 
+#### 7.5.A. 📐 Warsztat nieliniowości: wartość wskaźnika a nachylenie jego krzywej
+
+**Cel:** rozwinąć krótki schemat podatności śródczaszkowej z poprzedniego podrozdziału. Uczestnik potrafi odróżniać współrzędną punktu od nachylenia odcinka, średnią zmianę od lokalnej zmiany, przybliżony model od wyniku obserwacji oraz wniosek teoretyczny od klinicznego. Ćwiczenie odbywa się na papierze, z tabelami umownych wartości X i Y. Nie wykorzystujemy modeli głowy, elementów sprężonych, prób mechanicznych na osobach ani żadnych manewrów zwiększających ciśnienie. Wartości nie są objętością, ciśnieniem, czasem niedokrwienia ani miarą rezerwy rzeczywistego człowieka.
+
+🛡️ **Granice bezpieczeństwa:** nie mierzymy ani nie wyliczamy rzeczywistego ciśnienia śródczaszkowego, nie przewidujemy przebiegu choroby i nie podejmujemy decyzji o leczeniu. Przy nagłych objawach neurologicznych, silnym nagłym bólu głowy, zaburzeniach świadomości lub podejrzeniu ostrego udaru trzeba niezwłocznie wezwać fachową pomoc; w Polsce 112 lub 999. Nie wolno odkładać tego na czas wykonania obliczeń lub innych ćwiczeń kursowych. Monitoring i decyzje specjalistyczne należą do uprawnionego zespołu.
+
+##### A. Co opisuje krzywa, a czego nie opisuje
+
+Doktryna Monro–Kelliego stanowi jeden z podstawowych sposobów konceptualizacji relacji między objętością zawartości czaszki a ciśnieniem śródczaszkowym. W poprzednim podrozdziale przedstawiono poglądowy przebieg nieliniowej zależności. Istotą dydaktyczną jest to, że wzrost jednej wielkości nie zawsze wiąże się z takim samym wzrostem drugiej: stosunek przyrostów może zależeć od miejsca na krzywej, zupełnie niezależnie od tego, czy wartości początkowe wyglądają podobnie. W biologii na tę zależność nakładają się liczne procesy i indywidualne warunki, których papierowy wykres nie odtwarza.
+
+Wspólne wytyczne ESO/EANS z 2025 r. oraz AHA/ASA z 2022 r. dotyczące samoistnego krwotoku śródmózgowego omawiają ocenę w kontekście całego obrazu klinicznego i stanu dowodów. Nie są instrukcją dla osoby uczącej się samodzielnego wyznaczenia ciśnienia, przewidywania zagrożenia lub kwalifikowania do monitorowania. W szczególności nie istnieje reguła, która pozwalałaby przeliczyć odczyt szkolnej krzywej na wartości kliniczne. Nasze przykłady celowo różnią się od wielkości i jednostek fizjologicznych.
+
+W matematyce współrzędna Y w określonym punkcie nie jest tym samym co nachylenie odcinka. Pierwsza opisuje położenie punktu na wykresie, drugie mówi, o ile zmieniła się Y na jednostkową zmianę X, w wybranym zakresie. Jeżeli funkcja nie jest liniowa, nachylenie zależy od wybranych punktów. Możemy opisywać nachylenie odcinka przecinającego krzywą w dwóch punktach, ale nie jest ono automatycznie pochodną w jednym punkcie. Do wyznaczenia pochodnej potrzebna byłaby odpowiednia znajomość funkcji lub jej dokładne lokalne przybliżenie.
+
+##### B. Model szkolnych znaków
+
+W fikcyjnym katalogu X oznacza indeks kolejnej karty, a Y liczbę symboliczną przypisaną tej karcie przez redakcję. Nie ma związku z żadnym pomiarem fizycznym. Wszystkie jednostki są umowne. Porównujemy katalogi A i B, które mają ten sam pierwszy i ostatni zapis.
+
+| Indeks X | Katalog A | Katalog B |
+|---:|---:|---:|
+| 0 | 10 | 10 |
+| 1 | 11 | 14 |
+| 2 | 13 | 18 |
+| 3 | 18 | 22 |
+| 4 | 26 | 26 |
+
+W katalogu A zmiany pomiędzy kolejnymi indeksami wynoszą 1, 2, 5 i 8. W katalogu B każda kolejna zmiana wynosi 4. Oba wykresy mają tę samą różnicę między skrajnymi punktami: Y na końcu minus Y na początku to 16. Dzieląc przez różnicę X równą czterem, otrzymujemy średnie nachylenie 4. Nie oznacza to identycznego zachowania w każdym odcinku. B ma w tej tabeli stałe nachylenie, podczas gdy w A kolejne przyrosty zmieniają się.
+
+Porównanie końców może zatem ukrywać różnicę w układzie punktów pośrednich. Ktoś, kto dostał jedynie pierwszą i ostatnią kartę, nie może na ich podstawie stwierdzić, jaki był zapis w X równym 2. W A wynosi on 13, w B 18. Jeżeli nie zna żadnych punktów między skrajnymi, istnieje wiele kolejnych katalogów zgodnych z tymi dwiema obserwacjami. Z tego powodu nie wolno zamieniać linii narysowanej na papierze w pewny opis nieobserwowanych danych.
+
+| Pytanie | A | B | Uzasadnienie |
+|---|---:|---:|---|
+| Jaki jest końcowy zapis Y? | 26 | 26 | Odczyt tego samego indeksu |
+| Jaka jest zmiana Y od X=0 do X=4? | 16 | 16 | Różnica wartości skrajnych |
+| Jakie jest średnie nachylenie tego odcinka? | 4 | 4 | Zmiana Y podzielona przez zmianę X |
+| Jaki jest ostatni przyrost na jednostkę X? | 8 | 4 | Odcinek od 3 do 4, nie cała tabela |
+| Jaki jest pierwszy przyrost? | 1 | 4 | Odcinek od 0 do 1 |
+
+Gdyby ten model miał jedynie wyjaśnić znaczenie słowa „nieliniowy”, w zupełności wystarczyłoby porównanie dwóch kolejnych ilorazów. Nie musimy dopasowywać równania wykładniczego ani podatności biologicznej. W szczególności katalog A nie jest symulacją krzywej śródczaszkowej: jego liczby i kształt są arbitralnie przyjętym językiem dydaktycznym. Mówią tylko, że ta sama średnia może powstać z odmiennych lokalnych odcinków.
+
+##### C. Nierówne odległości indeksów
+
+| X | Model C |
+|---:|---:|
+| 0 | 7 |
+| 2 | 11 |
+| 5 | 17 |
+| 6 | 21 |
+
+Rozważmy model C. Przyrost Y w kolejnych odcinkach wynosi 4, 6 i 4. Gdyby porównano same przyrosty, można by uznać drugi odcinek za bardziej stromy niż trzeci. Tymczasem drugi ma długość X równą trzem, trzeci równą jednemu. Nachylenia wynoszą odpowiednio 2, 2 i 4. Ostatni odcinek jest więc najbardziej stromy spośród tych trzech, chociaż jego przyrost Y nie jest największy.
+
+Wniosek: należy zawsze dzielić przez rzeczywistą długość odcinka. Równe bezwzględne przyrosty nie oznaczają równych nachyleń. Jeżeli zainteresuje nas średnie nachylenie od indeksu 0 do indeksu 6, trzeba podzielić 21 minus 7 przez 6. Wynik wynosi 14/6, około 2,33. Prosta średnia trzech nachyleń 2, 2, 4 wynosi 8/3, około 2,67. Te liczby odpowiadają dwóm różnym pytaniom: pierwsza opisuje zmianę na jednostkę całego zakresu, druga traktuje trzy nierówne odcinki jako trzy równoprawne jednostki uśredniania.
+
+Jeśli chcielibyśmy odtworzyć średnie nachylenie całego zakresu za pomocą poszczególnych odcinków, konieczne byłoby ważenie ich długościami. Nie potrzebujemy do tego obliczeń klinicznych ani nowych informacji fizjologicznych. Jest to zwykła właściwość arytmetyczna różnic między punktami, którą można sprawdzić na papierze.
+
+##### D. Niewidoczny punkt i dwa indeksy o tej samej wartości
+
+W kolejnej kopercie indeks X=2 odczytano z dwóch kart: pierwsza zawiera Y=14, druga Y=17. Nie wolno natychmiast wyliczyć nachylenia, ponieważ różnica indeksów wynosi zero. Może być to druga wersja zapisu, korekta, inny katalog albo niezgodność, której przyczyny jeszcze nie ustalono. Najpierw należy sprawdzić tożsamość obiektu i definicję osi. Dzielenie przez zero nie jest sposobem rozpoznania gwałtownej zmiany, a wynik nie daje żadnej informacji klinicznej.
+
+Rozpatrzmy także sytuację, w której dysponujemy tylko X=1 z Y=11 i X=3 z Y=18. Dla całego odcinka obliczymy przyrost siedem oraz nachylenie 3,5. Nie znamy jednak wartości w X=2. Jeśli redaktor chce poprowadzić prostą między dostępnymi punktami, przybliżona wartość środkowa wyniesie 14,5. Jest to interpolacja liniowa, nie obserwacja. Rzeczywista kartka mogłaby mieć wartość 13, jak w katalogu A, albo 14,5, albo inną wartość. Samo obliczenie nie dostarcza brakującego pomiaru.
+
+~~~mermaid
+flowchart TD
+ A["Ustal znaczenie osi X i Y"] --> B["Sprawdź tożsamość zapisu"]
+ B --> C{"Czy oba punkty są dostępne?"}
+ C -->|Nie| D["Oznacz brak, nie wpisuj zera"]
+ C -->|Tak| E{"Czy różnica X jest dodatnia?"}
+ E -->|Nie| F["Wyjaśnij identyczne indeksy lub kolejność"]
+ E -->|Tak| G["Oblicz różnicę Y i nachylenie"]
+ G --> H["Oddziel odcinek lokalny od całego zakresu"]
+ H --> I["Nie przenoś modelu do decyzji klinicznej"]
+~~~
+
+Alternatywa tekstowa: sprawdzamy definicję osi i dane dwóch punktów, w szczególności ich tożsamość i różnicę indeksów. Jeśli któregoś punktu brakuje lub odstęp wynosi zero, nie wyliczamy nachylenia dla takiego odcinka. Przy dwóch prawidłowych punktach obliczamy różnicę i nachylenie, a potem opisujemy zakres wniosku. Diagram nie przedstawia oceny osoby chorej.
+
+##### E. ✍️ Ćwiczenia
+
+1. Katalog D ma przy indeksach 0,1,2,3 wartości 4,5,9,13, a katalog E wartości 4,7,10,13. Oblicz zmianę całkowitą i nachylenie średnie obu katalogów. Porównaj pierwszy i ostatni odcinek. Czy wyniki potwierdzają identyczność wszystkich punktów?
+2. Katalog F ma X kolejno 0,3,4 i Y odpowiednio 6,12,15. Oblicz przyrosty i nachylenia odcinków. Który przyrost jest większy, a który odcinek bardziej stromy?
+3. Katalog G ma w X=0 zapis 9, w X=1 brak, w X=2 zapis 15. Wyznacz nachylenie całego odcinka. Jaką wartość przypisałaby modelowa interpolacja w X=1? Czy można ją wpisać jako odczyt z archiwum?
+4. Popraw komunikat: „dwa katalogi mają równe końcowe Y, więc w całym zakresie zachowywały się jednakowo, a odczyt wystarcza do wyznaczenia kolejnego punktu”. Podaj co najmniej trzy ograniczenia. Napisz jedno zdanie wyjaśniające, dlaczego papierowy wykres nie pozwala interpretować przypadku neurologicznego.
+
+##### F. ✅ Klucz i rubryka formacyjna
+
+1. D i E mają zmianę 9 i średnie nachylenie 3. Pierwsze odcinki to 1 oraz 3, ostatnie 4 i 3. Tabele różnią się w punktach pośrednich. Równe wartości skrajne nie dowodzą identyczności.
+2. Przyrosty F wynoszą 6 i 3. Pierwsze nachylenie to 2, drugie 3. Większy przyrost wystąpił w pierwszym odcinku, większe nachylenie w drugim. Jednostki pozostają modelowe.
+3. Zmiana wynosi 6, nachylenie 3. Interpolacja daje 12, lecz jest założeniem matematycznym. Wpis z X=1 pozostaje nieznany. Nie uzupełniamy go jako faktu.
+4. Równe końce nie mówią o punktach pośrednich, lokalnym nachyleniu ani przyszłym przebiegu. Do porównania potrzebne są zgodne definicje osi, pełne dane i wyjaśnienie braków. Papierowe liczby nie opisują ciśnienia śródczaszkowego ani stanu konkretnej osoby.
+
+| Kryterium | Punkty |
+|---|---:|
+| Zmiana całkowita i nachylenie w D/E | 0–2 |
+| Różnice lokalne D/E | 0–2 |
+| Dwa przyrosty i nachylenia F | 0–2 |
+| Interpolacja i odróżnienie jej od obserwacji | 0–2 |
+| Neutralne sformułowanie ograniczeń | 0–2 |
+| Bezpieczeństwo i nieprzenoszenie modelu do kliniki | 0–2 |
+
+Maksymalnie 12 pkt. Błędy bezpieczeństwa wymagają poprawy niezależnie od sumy, a samo wykonanie zadania nie jest potwierdzeniem uprawnień klinicznych.
+
+##### G. 🌍 Źródła i słownik
+
+**Nachylenie odcinka:** iloraz różnic Y i X dla dwóch punktów. **Nieliniowość:** cecha zależności, której nie opisuje jedna prosta w całym analizowanym zakresie. **Interpolacja:** modelowe oszacowanie wartości pomiędzy obserwacjami. **Nieporównywalność:** brak odpowiednich warunków do zestawienia zapisów, np. przy różnych definicjach osi.
+
+- ESO/EANS, [Guideline on stroke due to spontaneous intracerebral haemorrhage](https://pmc.ncbi.nlm.nih.gov/articles/PMC12098356/), 2025, angielski: kontekst opieki specjalistycznej i oceny dowodów.
+- AHA/ASA, [Guideline for management of spontaneous intracerebral hemorrhage](https://www.ahajournals.org/doi/10.1161/STR.0000000000000407), 2022, USA, angielski: kontekst neurologii ratunkowej, nie instrukcja dla kursanta.
+- NFZ, [Objawy udaru mózgu – jak je rozpoznać?](https://akademia.nfz.gov.pl/artykuly/objawy-udaru-mozgu-jak-je-rozpoznac/), Polska, polski: pilne wezwanie pomocy.
+- FNUSA-ICRC, [Čas je mozek](https://www.fnusa.cz/za-ucinnou-pomoci-s-cevni-mozkovou-prihodou-pacienti-musi-prijet-vcas-projekt-fnusa-icrc-se-zapojuje-do-kampane-cas-je-mozek/), Czechy, czeski: informacja o kampanii edukacji publicznej.
+- World Stroke Organization, [Stroke Spotter Videos](https://www.world-stroke.org/world-stroke-day-campaign/spot-stroke/videos), angielski, materiał społecznościowy z udziałem specjalistów z różnych krajów: rozpoznawanie sygnałów alarmowych. Zweryfikowano stronę i opisy, bez odtwarzania lub kopiowania nagrań.
+
+Odczyt źródeł: 25.12.2026. Multimedia stanowią odsyłacze edukacyjne, nie materiał do reprodukcji ani samodzielnej kwalifikacji klinicznej. Pozostałe regiony pominięto, gdy nie znaleziono odpowiednio dopasowanych, sprawdzonych źródeł. Przed wykorzystaniem rozdziału niezbędna pozostaje recenzja neurologiczna i dydaktyczna.
+
 ## 8. Zespoły wgłobienia i objawy alarmowe
 
 ### 8.1. Wgłobienie pod sierp mózgu
