@@ -392,6 +392,86 @@ W metodzie dwuznacznikowej porównuje się obrazowanie 99mTc-sestamibi z obrazem
 
 Pozostała aktywność może ułatwić identyfikację ogniska pochodzącego z przytarczyc. Metoda wymaga precyzyjnego dopasowania obrazów i nie eliminuje wszystkich źródeł błędu.
 
+#### 6.4.1. 🧩 Dwie fazy, dwa znaczniki i obraz różnicowy: co oznacza pozostały sygnał?
+
+**Cel:** zrozumieć różnicę między porównaniem dwóch chwil obrazowania jednym znacznikiem a porównaniem sygnałów dwóch radiofarmaceutyków. Uczestnik potrafi wyjaśnić znaczenie normalizacji i zgodności przestrzennej, obliczyć różnicę fikcyjnych map liczbowych i rozpoznać, kiedy pozostały sygnał jest niejednoznaczny. Potrafi również opisać, dlaczego samo odejmowanie obrazów nie rozpoznaje rodzaju tkanki.
+
+**Granice i bezpieczeństwo:** rozdział przedstawia pojęcia oraz ćwiczenie rachunkowe na dwuwymiarowych, całkowicie wymyślonych mapach. Nie zawiera danych obrazowych pacjentów. Nie pracujemy z radiofarmaceutykami, nie wykonujemy ekspozycji na promieniowanie, nie ustawiamy aparatury, nie przetwarzamy rzeczywistych badań ani nie dobieramy klinicznych parametrów. Nie ustalamy rozpoznania, wskazań do operacji lub dalszych badań. Żadna wartość liczbowa ćwiczenia nie jest parametrem medycznym, aktywnością promieniotwórczą, dawką, progiem lokalizacji ani instrukcją postępowania.
+
+**Dwa rodzaje dodatkowej informacji.** Obrazowanie scyntygraficzne wykorzystuje sygnał związany z rozmieszczeniem odpowiedniego znacznika. Rozmieszczenie zależy od biologii związku, właściwości tkanek, czasu, zjawisk fizycznych i warunków pomiaru. Obraz nie przedstawia bezpośrednio całkowitej czynności narządu ani rodzaju histologicznego każdej jasnej struktury. Znaczenie ma przede wszystkim to, jaki znacznik został wykorzystany i na jakie pytanie odpowiada badanie.
+
+W metodzie dwufazowej z sestamibi porównuje się dane z różnych chwil odnoszących się do tego samego radiofarmaceutyku. W tym przypadku dodatkową informacją jest zmienność rozmieszczenia w czasie, na przykład różnice w utrzymywaniu się znacznika. Nie chodzi o odtworzenie odrębnej mapy tarczycy za pomocą drugiego związku. Natomiast metoda dwuznacznikowa wykorzystuje sygnał dwóch różnych radiofarmaceutyków, z których jeden może dostarczyć informacji o tkance tarczycowej. Dodatkową informacją jest zatem odmienność mechanizmu rozmieszczenia znacznika. Pojęcia „faza” i „znacznik” nie są zamienne. Badanie może mieć kombinację obu rodzajów informacji, dlatego nie wolno wnioskować o zastosowanej metodzie wyłącznie na podstawie liczby obrazów.
+
+Radiofarmaceutyki mogą zawierać ten sam radionuklid, ale odmienne związki chemiczne. Nazwa „dwuznacznikowa” wskazuje więc na dwa znaczniki, niekoniecznie dwa różne izotopy. Sestamibi jest przykładem związku, którego gromadzenie wiąże się między innymi z właściwościami mitochondriów oraz stanem komórki; jego obecność nie jest swoista wyłącznie dla przytarczyc. Znaczniki związane z obrazowaniem tarczycy odzwierciedlają inne procesy, lecz ich sygnał również zależy od stanu i warunków. W wytycznych EANM z 2021 r. opisano obie rodziny zastosowań, możliwości oraz ograniczenia [1]. Kursant przyjmuje te informacje jako wyjaśnienie koncepcji, nie jako protokół badania.
+
+**Odejmowanie jest działaniem na danych, a nie fizycznym oddzieleniem narządów.** W uproszczonym obrazie różnicowym odejmuje się odpowiednio przekształconą mapę odniesienia od innej mapy. Jeżeli oba obrazy przedstawiają pewien wspólny składnik, jego wpływ może ulec zmniejszeniu w wyniku operacji. Jednak żadna operacja arytmetyczna nie gwarantuje, że wszystkie pozostałe wartości mają wyłącznie jedno pochodzenie biologiczne. Tkanka może w obu mapach dawać nieproporcjonalne sygnały, a tło może być różne. Wymagania dotyczące porównania obrazów i dokumentowania techniki opisują wytyczne profesjonalne [1, 2].
+
+W analizie rozróżniamy trzy niezależne warstwy zgodności. Po pierwsze, zgodność **znaczenia**: co każda mapa reprezentuje? Na przykład zmiana w czasie nie jest mapą drugiego znacznika. Po drugie, zgodność **skali**: czy konkretne liczby można zestawić po właściwym przekształceniu? Jaskrawość obrazu na ekranie jest cechą prezentacji, a nie sama w sobie wiarygodną wielkością liczbową. Po trzecie, zgodność **przestrzenna**: czy pola, które odejmujemy, reprezentują odpowiadające sobie miejsca? Jeżeli jedna mapa jest przesunięta, różnica może wskazywać dwa sąsiednie obszary o przeciwnych znakach, nawet gdy pierwotna zawartość obu map jest identyczna.
+
+Istotny jest także szum. W dwóch niezależnie uzyskanych danych występują odchylenia pomiarowe. Różnica może kumulować część niepewności. Wartość pozostała po odejmowaniu nie musi być silnym sygnałem, a brak wyraźnej pozostałości nie dowodzi nieobecności tkanki. W badaniach porównawczych obrazowania przytarczyc omawia się różne osiągi zależnie od technik i cech badanych populacji [3, 4]. Nie należy przenosić ich wprost do dowolnego materiału i nie wolno traktować naszego modelu jako testu trafności tych technik.
+
+**🔎 Przykład rozwiązany: mapy papierowe A i B.** Są to dwie tablice o sześciu polach; etykiety L1, L2, L3, R1, R2, R3 oznaczają tylko współrzędne na kartce, nie części ciała. A reprezentuje większą umowną mapę, B mapę składnika odniesienia. Przez założenie zadania wartości są zgodne przestrzennie. Współczynnik k=2, narzucony przez prowadzącego, jest liczbą z gry arytmetycznej, nie metodą kalibracji obrazów medycznych. W rzeczywistej pracowni nie dobiera się go na podstawie tej lekcji.
+
+| Pole | A | B | Różnica A − 2 × B |
+|---|---:|---:|---:|
+| L1 | 12 | 6 | 0 |
+| L2 | 20 | 10 | 0 |
+| L3 | 10 | 5 | 0 |
+| R1 | 8 | 4 | 0 |
+| R2 | 18 | 5 | 8 |
+| R3 | 6 | 3 | 0 |
+
+Krok 1. Sprawdź etykiety pól. Ponieważ w ćwiczeniu zapewniono zgodność, można porównywać odpowiednie wiersze. Zauważ, że B zawiera mniejsze liczby z przyjętej skali odniesienia. Różnica nie jest po prostu A−B.
+
+Krok 2. Zastosuj podaną umowną skalę: dla L2 różnica wynosi 20−2×10=0, a dla R2 18−2×5=8. Pozostałe wartości wynoszą zero. Zapis „w R2 pozostała wartość 8 w umownej mapie” jest poprawnym opisem wyniku działania. Zapis „R2 jest przytarczycą” nie jest uprawniony: etykieta nie ma związku z anatomią, a różnica nie opisuje swoistego biomarkera.
+
+Krok 3. Prowadzący prezentuje drugą kartę kontrolną, w której zamiast k=2 widnieje k=1. Nie zmieniono oryginalnych map. Wtedy różnica dla L2 wynosi 20−10=10, a dla R2 18−5=13. Pozostałe pola również mają dodatnie wartości. Sam obraz różnicowy zależy więc od wartości k. Nie wolno przypisać zmianie obrazu różnicowego biologicznej zmiany w A lub B, skoro obydwie mapy pozostały identyczne. W tym eksperymencie nie wybieramy optymalnego współczynnika, tylko wskazujemy konsekwencję narzuconych działań.
+
+Krok 4. Przykład przestrzenny. Weź krótszą mapę P=(0, 8, 0) i identyczną mapę Q=(0, 8, 0). Przy zgodności etykiet wszystkie różnice są zerowe. Na drugiej kartce przedstawiono fikcyjną kopię Q′=(0, 0, 8), w której wartość 8 została przesunięta do sąsiedniego pola. Jeśli pomylić współrzędne i zestawić P z Q′ tak, jakby były zgodne, różnica P−Q′ wyniesie (0, 8, −8). Powstały dwie pozorne reszty o przeciwnych znakach mimo identycznego pierwowzoru. Nie oznaczają powstania i zaniku dwóch struktur biologicznych.
+
+Krok 5. Zapis końcowy: „Pozostałość zależy od zgodności skali i odwzorowania. W pierwszych mapach przy narzuconym k=2 wartość niezerowa występuje w R2. Przy zmienionym k różnice pojawiają się w innych polach, bez zmian danych wejściowych. Przesunięcie kopii generuje parę przeciwnych reszt. Nie ustalono biologicznego pochodzenia żadnej pozostałości”. 
+
+**Schemat pracy z modelem:**
+
+```mermaid
+flowchart TD
+A["Dwie papierowe mapy liczb"] --> B["Sprawdź co reprezentują i ich układ"]
+B --> C{"Czy pola odpowiadają sobie?"}
+C -->|Nie| D["Oznacz niezgodność, nie odejmuj"]
+C -->|Tak| E["Zastosuj wyłącznie umowną skalę ćwiczenia"]
+E --> F["Oblicz podpisane różnice pól"]
+F --> G["Sprawdź zależność od skali i przesunięcia"]
+D --> H["Opis ograniczeń bez rozpoznania"]
+G --> H
+```
+
+Alternatywa tekstowa: ustal znaczenie obu map, ich współrzędne i założenie skali. Jeśli współrzędne nie odpowiadają sobie, opisz błąd zamiast tworzyć wiarygodną pozornie różnicę. Jeśli są zgodne, oblicz wyłącznie umowną różnicę. Zapisz zależność od założeń i ograniczenia, bez rozpoznania.
+
+**📝 Samodzielna praktyka (40 minut).** Zespoły pracują na wydrukowanych liczbach. Jedna osoba opisuje mapy, druga wykonuje rachunek, trzecia sprawdza poprawność wniosku. Zmieniajcie role, lecz nie zmieniajcie parametrów żadnego urządzenia medycznego. Nie używajcie realnych obrazów.
+
+1. Dwie fikcyjne serie oznaczono nazwą jednego znacznika, lecz mają dwa różne momenty. Druga para ma dwie różne nazwy radiofarmaceutyków. Wyjaśnij różnicę rodzajów informacji. Czy cztery pliki zawsze oznaczają cztery niezależne znaczniki?
+2. Papierowe mapy A=(9, 15, 20), B=(3, 5, 6), k=3 przekazany w zadaniu. Oblicz A−kB. Czy niezerowa wartość identyfikuje pochodzenie tkankowe?
+3. Powtórz zadanie 2 z narzuconym k=2. Wskaż zmienione wartości. Czy zmiana była w mapach wejściowych, czy w założeniu działania?
+4. P=(5, 0, 0), Q=(5, 0, 0). Drugi wydruk Q′=(0, 5, 0) pokazuje przesuniętą kopię. Wylicz P−Q oraz pozorną różnicę P−Q′. Co może oznaczać para przeciwnych znaków w modelu?
+5. Raport modelowy ma A dla pola R1 = 9, a B dla R1 oznaczono „brak danych”. Czy wolno automatycznie przyjąć B=0 i zgłosić resztę 9? Napisz bezpieczny opis tego pola.
+6. Zmień zdanie „brak reszty w mapie różnicowej wyklucza obecność nieprawidłowej tkanki” na wypowiedź, która zachowa wynik obliczenia bez przypisywania rozpoznania. Wymień dwa warunki wpływające na wiarygodność różnicy.
+
+**✅ Klucz i rubryka.** Zadanie 1: jedna substancja w różnych chwilach dostarcza informacji o zmienności czasowej; dwa związki o odmiennym rozmieszczeniu mogą dać inną informację. Liczba plików nie określa liczby znaczników. Zadanie 2: (0, 0, 2); liczba 2 jest tylko wynikiem umownego działania. Zadanie 3: (3, 5, 8), wszystkie trzy wartości różnią się od poprzednich. Mapy wejściowe pozostały te same, zmieniła się narzucona skala. Zadanie 4: (0, 0, 0), a po błędnym zestawieniu (5, −5, 0); przeciwne reszty ilustrują efekt przesunięcia reprezentacji, nie zmiany tkankowej. Zadanie 5: nie. Brak danych odniesienia nie daje wyliczalnej różnicy. Zadanie 6: „W polu nie stwierdzono niezerowej wartości w ramach tego umownego przekształcenia. Nie rozstrzygnięto obecności tkanki”. Przykładowe warunki to poprawność skali obu map, zgodność współrzędnych, kompletność danych i niepewność pomiarowa.
+
+Ocena: 0–12 punktów, po jednym za właściwe obliczenie lub rozróżnienie metody oraz po jednym za uzasadnienie ograniczenia w każdym zadaniu. W zadaniu 4 przyznaj punkt za rachunek i za nazwanie źródła artefaktu. W zadaniu 6 wymagaj poprawionego zdania i dwóch warunków. Jeżeli uczestnik przypisuje stan kliniczny na podstawie liczb z modelu albo próbuje przenosić współczynniki na rzeczywiste obrazy, należy poprawić pracę przed zaliczeniem; nie ocenia się zdolności zawodowych do samodzielnego prowadzenia badań.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [European Association of Nuclear Medicine, wytyczne obrazowania przytarczyc, 2021](https://pmc.ncbi.nlm.nih.gov/articles/PMC8263421/) — rozróżnienie faz i znaczników, różne ograniczenia interpretacji. Nie jest instrukcją ćwiczenia na osobach.
+2. [SNM, Practice Guideline for Parathyroid Scintigraphy 4.0, 2012](https://snmmi.org/common/Uploaded%20files/Web/Clinical%20Practice/Procedure%20Standards/2011/Parathyroid_Scintigraphy_V4_0_FINAL.pdf) — historyczny dokument profesjonalny dotyczący porównywania map i technicznego opisu.
+3. [Badanie porównawcze obrazowania odejmowanego SPECT/CT i planarnego, 2013](https://pubmed.ncbi.nlm.nih.gov/24152647/) — przykład różnic między rodzajami obrazowania w określonej populacji.
+4. [Włoskie badanie porównawcze metody dwufazowej i odejmowania, 2019](https://pubmed.ncbi.nlm.nih.gov/30600433/) — przypomnienie o ograniczeniach obu metod.
+
+🇵🇱 [Politechnika Wrocławska, podcast „Zdrowo Rozgadani” o medycynie nuklearnej](https://www.youtube.com/watch?v=7pKttj9eITQ) oraz [NUKLEOMED, wideo o scyntygrafii z napisami angielskimi i rosyjskimi](https://www.youtube.com/watch?v=aoBakl970ys) — materiały do nauki słownictwa związanego z medycyną nuklearną i komunikacją o badaniu, nie wytyczne. Nie obejrzano pełnych filmów, sprawdzono ich opisy. Nie kopiujemy slajdów, dźwięku ani nagrań, nie powtarzamy prezentowanych czynności. Materiały innych języków mogą pomóc zrozumieć pojęcia tracer i subtraction, lecz zasady techniczne należy czerpać z aktualnych źródeł towarzystw naukowych oraz kompetentnych ośrodków.
+
+**Zapamiętaj:** reszta w obrazie różnicowym jest wynikiem działania określonego warunkami porównania. Jej znak i wielkość nie są samodzielną diagnozą. W dokumentacji zawsze zachowuj odrębność znacznika, fazy, danych wejściowych, mapy przekształconej i ograniczeń.
+
+
 ### 6.5. SPECT/CT w lokalizacji przytarczyc
 
 SPECT/CT łączy informację czynnościową z lokalizacją anatomiczną. Szczególne znaczenie ma ocena obszaru od podstawy czaszki do okolicy podstawy serca, ponieważ nadczynna tkanka może być położona ektopowo, na przykład w śródpiersiu, w obrębie grasicy lub wzdłuż drogi zstępowania przytarczyc.
