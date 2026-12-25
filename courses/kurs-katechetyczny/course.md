@@ -252,7 +252,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.9. Męka, śmierć i zmartwychwstanie Chrystusa
 - Plik: `04_09_meka_smierc_i_zmartwychwstanie_chrystusa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](04_09_meka_smierc_i_zmartwychwstanie_chrystusa.md)
 
 #### 4.10. Wniebowstąpienie i zesłanie Ducha Świętego
 - Plik: `04_10_wniebowstapienie_i_zeslanie_ducha_swietego.md`
