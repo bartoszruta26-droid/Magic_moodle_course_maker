@@ -1013,4 +1013,117 @@ Najważniejsze zasady:
 
 ---
 
+
+## 26. 🧩 Warsztat: wykrycie sygnału, odpowiedź bez sygnału i niepewność zapisu
+
+**Cel:** uczestnik potrafi sporządzić czteropolową tabelę odpowiedzi z gotowego fikcyjnego dziennika, obliczyć proporcję trafień i odpowiedzi dodatnich bez sygnału, zachować braki oraz wyjaśnić, dlaczego żaden z tych wskaźników nie stanowi samodzielnej diagnozy neurologicznej. Przeznacz 45–60 minut na analizę papierowych kart. Wszystkie wartości, symbole i sytuacje są wymyślone. Nie wykonujemy badań dotyku na uczestnikach, nie ograniczamy niczyjego widzenia, nie używamy narzędzi, substancji ani stymulacji fizycznej. Karty są jedynie bezpiecznym modelem logicznym, a nie zatwierdzonym protokołem klinicznym.
+
+### 🎯 Dlaczego potrzebna jest więcej niż jedna liczba?
+
+W opisie czucia dotyku łatwo utożsamić liczbę odpowiedzi „tak” z liczbą wykrytych bodźców. Takie uproszczenie pomija co najmniej dwie odrębne informacje: czy bodziec rzeczywiście należał do kategorii obecnych w danym zapisie oraz jak osoba odpowiedziała. W rozdziale 11.2 omówiono znaczenie rozróżnienia bodźca i jego braku. Rozwiniemy tę zasadę przez obliczenia na syntetycznych kartach, bez wnioskowania o osobach rzeczywistych.
+
+W psychofizyce teoria detekcji sygnału odróżnia możliwość rozróżniania sygnału od szumu i kryterium odpowiedzi, czyli sposób decydowania o zgłoszeniu sygnału w warunkach niepewności. Badania eksperymentalne dotyczące percepcji dotykowej uwzględniają oba rodzaje informacji [13,14]. Nie należy jednak przekładać ich bezpośrednio na prostą próbę przesiewową wykonywaną w gabinecie. W eksperymentach istnieją własne warunki, zweryfikowany sprzęt, procedury analizy danych i założenia statystyczne. Nasz warsztat nie uczy wykonywania tych badań, nie stosuje ich do rozpoznawania jakichkolwiek chorób i nie korzysta z danych rzeczywistych osób.
+
+Przyjęcie kryterium odpowiedzi jest pojęciem opisowym, a nie sądem o intencjach. Osoba może szczerze zgłaszać wrażenie, także gdy źródło konkretnego odczucia nie zostało ustalone. Wynik może zawierać trudności komunikacyjne, pomyłki przyporządkowania odpowiedzi do numeru zapisu, odmienne interpretacje polecenia albo rzeczywistą niepewność. Nie można z pojedynczej odpowiedzi wyciągać wniosku o mówieniu nieprawdy. Jeśli nie znamy rzeczywistego statusu sygnału, nie mamy także podstaw do technicznego zakwalifikowania odpowiedzi do jednej z czterech kategorii.
+
+### 📚 Tabela podstawowa: cztery połączenia dwóch cech
+
+Użyj dwóch niezależnych pól każdej fikcyjnej karty: statusu sygnału S (obecny albo nieobecny) i udokumentowanej odpowiedzi O (tak albo nie). Słowo „sygnał” oznacza w tym modelu wyłącznie symbol na kartce, którego status jest znany z fikcyjnego klucza. Kategorii technicznych nie rozumiemy jako diagnozy ani oceny człowieka.
+
+| Status sygnału | Odpowiedź „tak” | Odpowiedź „nie” |
+| --- | --- | --- |
+| Obecny | T: trafienie | P: pominięcie |
+| Nieobecny | A: odpowiedź dodatnia bez sygnału (technicznie fałszywy alarm) | R: prawidłowe odrzucenie |
+
+W języku statystyki nazwa „fałszywy alarm” oznacza połączenie z góry znanych warunków modelu i odpowiedzi, a nie przypisanie rozmówcy oszustwa. W komunikacji z pacjentem lepiej mówić neutralnie o odpowiedzi zgłoszonej w warunkach, które w raporcie oznaczono jako brak bodźca. W razie niespójności wpisów należy poprosić odpowiedzialnego autora dokumentu o wyjaśnienie i nie narzucać interpretacji.
+
+W modelu możemy obliczyć udział trafień wśród kart z sygnałem i udział odpowiedzi dodatnich wśród kart bez sygnału:
+
+- udział trafień = T / (T + P);
+- udział odpowiedzi dodatnich bez sygnału = A / (A + R);
+- ogólny udział zgodności = (T + R) / (T + P + A + R).
+
+Dwa pierwsze ilorazy mają odrębne mianowniki. Aby przekształcić ułamek na procent, mnożymy go przez sto. Jeżeli jedna grupa kart jest pusta, odpowiadający jej wskaźnik jest nieokreślony. Nie podstawiamy wtedy zera. Jeżeli część kart posiada nieznany status, wykazujemy ją oddzielnie i nie włączamy do tabeli czteropolowej. Informacja o brakach stanowi ważny element wyniku. Nie używamy tych ilorazów jako miary czucia konkretnej osoby, nie wyznaczamy progu klinicznego i nie stosujemy ich jako zamiennika formularzy ISNCSCI [15].
+
+Ogólna zgodność w szczególności zależy od proporcji kart z sygnałem i bez sygnału. Wyobraź sobie dziesięć kart, z których dziewięć oznaczono jako zawierające sygnał. Jeżeli na wszystkich zapisano „tak”, zgodność wyniesie dziewięć dziesiątych, mimo że odpowiedzi nie rozróżniają żadnej z dwóch kategorii. Dlatego podanie samej zgodności może stworzyć mylące wrażenie skutecznego różnicowania. Podobny błąd pojawia się, gdy ktoś prezentuje wysoki udział trafień, ale pomija liczbę odpowiedzi dodatnich bez sygnału.
+
+```mermaid
+flowchart TD
+ A["Odczytaj status sygnału i odpowiedź z karty"] --> B{"Oba pola są znane?"}
+ B -->|"Nie"| C["Zachowaj brak lub niepewność osobno"]
+ B -->|"Tak"| D{"Sygnał obecny?"}
+ D -->|"Tak"| E{"Odpowiedź tak?"}
+ D -->|"Nie"| F{"Odpowiedź tak?"}
+ E -->|"Tak"| G["T: trafienie"]
+ E -->|"Nie"| H["P: pominięcie"]
+ F -->|"Tak"| I["A: odpowiedź dodatnia bez sygnału"]
+ F -->|"Nie"| J["R: prawidłowe odrzucenie"]
+ G --> K["Podaj oddzielne mianowniki"]
+ H --> K
+ I --> K
+ J --> K
+ C --> K
+ K --> L["Opis wyniku z ograniczeniami"]
+```
+
+**Opis alternatywny:** zacznij od sprawdzenia, czy znana jest obecność sygnału i odpowiedź. Brak danych wyłącz z czteropolowej tabeli i ujawnij oddzielnie. Pełne wpisy pogrupuj w cztery kategorie. Każdy wskaźnik oblicz w odniesieniu do właściwego zbioru; nie pozwól, aby ogólna zgodność zastąpiła informację o dwóch grupach kart.
+
+### 🔎 Przykład rozwiązany krok po kroku
+
+Wyobraź sobie fikcyjny dziennik A i B, w których jest po dwadzieścia kompletnych wpisów.
+
+| Dziennik | T | P | A | R |
+| --- | ---: | ---: | ---: | ---: |
+| A | 8 | 2 | 4 | 6 |
+| B | 8 | 2 | 1 | 9 |
+
+1. Sprawdź mianowniki. W dzienniku A i B zapisano po dziesięć kart z sygnałem i dziesięć kart bez sygnału. Łączna liczba pełnych wpisów w obu dziennikach wynosi dwadzieścia.
+2. Udział trafień A wynosi 8/10 = 80%, tak samo w B. Sama ta wartość wskazuje jednak tylko zgodność odpowiedzi „tak” z kartami zawierającymi sygnał.
+3. Udział odpowiedzi dodatnich bez sygnału A wynosi 4/10 = 40%, a dla B 1/10 = 10%. W informacjach dotyczących kart bez sygnału oba dzienniki różnią się.
+4. Ogólna zgodność dziennika A wynosi (8 + 6)/20 = 70%; dziennika B (8 + 9)/20 = 85%. Są to wskaźniki wyłącznie tego modelu papierowego. Nie dowodzą ani polepszenia określonej funkcji nerwowej, ani odmiennej etiologii objawów.
+5. Przygotuj podsumowanie: „W obu dziennikach zarejestrowano po osiem trafień na dziesięć kart z sygnałem. W A wystąpiły cztery odpowiedzi dodatnie na dziesięć kart bez sygnału, w B jedna. Warunki powstania obu dzienników nie zostały podane, dlatego nie wiadomo, jakie przyczyny mogłyby tłumaczyć różnicę”.
+
+Warto zapisać pierwotne liczby, a nie same procenty. Gdyby z następnego dziennika otrzymano 80% trafień przy pięciu kartach z sygnałem, znaczyłoby to cztery trafienia, a w poprzednim modelu było ich osiem. Identyczność odsetka nie oznacza identycznej liczby obserwacji ani równej precyzji.
+
+### 📋 Modelowanie braku danych, zanim pojawi się liczba
+
+Dziennik C zawiera cztery grupy kart: dwanaście pełnych, dwie z nieznanym statusem sygnału, jedną bez odpowiedzi i jedną z wpisem „nie wiem”. Dwanaście pełnych zapisów daje tabelę T = 5, P = 1, A = 2, R = 4. Liczba kart na każdej z osi wynosi sześć. Proporcja trafień w znanych kartach wynosi 5/6 czyli około 83,3%, odpowiedzi dodatnich bez sygnału 2/6 czyli około 33,3%. Łączny odsetek zgodności obliczamy tylko wśród kompletnych zapisów: 9/12 = 75%.
+
+Jednocześnie cztery spośród szesnastu kart nie należą do tabeli. Należy zachować opis, które dane były niedostępne i dlaczego. Nie znamy przyczyn, więc ich nie wymyślamy. „Nie wiem” to ważna informacja o niepewnej odpowiedzi, inna od jednoznacznego „nie”. Gdybyśmy zapisali ją jako pominięcie bez weryfikacji statusu sygnału, zmienilibyśmy zarówno dane, jak i mianownik. Poprawne podsumowanie wymienia kompletność i jej granice, nie przedstawia 75% jako wyniku wszystkich szesnastu kart.
+
+### ✍️ Ćwiczenia indywidualne
+
+1. **Ta sama zgodność, inna struktura.** Karta D zawiera T = 9, P = 1, A = 5, R = 5. Karta E zawiera T = 5, P = 5, A = 1, R = 9. Oblicz wszystkie trzy ilorazy dla obu kart i porównaj. Czy identyczna ogólna zgodność oznacza identyczną liczbę trafień?
+2. **Pusty mianownik.** Dziennik F zawiera 8 trafień, 2 pominięcia i nie zawiera żadnych kart bez sygnału. Podaj udział trafień, odsetek odpowiedzi dodatnich bez sygnału i ogólną zgodność. Wyjaśnij różnicę między brakiem kart a odsetkiem wynoszącym zero.
+3. **Niepełny zapis.** Dziennik G składa się z dziesięciu pełnych kart (T = 4, P = 1, A = 1, R = 4) i dwóch kart z nieznanym statusem sygnału. Obie niepełne karty mają odpowiedź „tak”. Oblicz proporcje w pełnych kartach, a następnie opisz, czy można ustalić proporcje całego dziennika bez dodatkowych informacji.
+4. **Bezpieczna komunikacja.** Fikcyjny członek zespołu mówi: „Widziałem odpowiedź tak bez sygnału, to na pewno oszustwo”. Zapisz odpowiedź w czterech zdaniach, która wyjaśni brak podstaw do tego wniosku, wskaże potrzebę sprawdzenia warunków i podkreśli, że nagły deficyt neurologiczny wymaga odpowiedniej pilnej oceny, niezależnie od wskaźników z dziennika.
+
+### ✅ Odpowiedzi z uzasadnieniem
+
+1. D: trafienia 9/10 = 90%, odpowiedzi dodatnie bez sygnału 5/10 = 50%, zgodność 14/20 = 70%. E: trafienia 5/10 = 50%, odpowiedzi dodatnie bez sygnału 1/10 = 10%, zgodność 14/20 = 70%. Sumy zgodności są równe, ale struktury różne. Nie można stwierdzić, że dzienniki przedstawiają identyczny sposób odpowiadania.
+2. F: udział trafień 8/10 = 80%, udział odpowiedzi dodatnich bez sygnału nieokreślony (0/0), ogólna zgodność 8/10 = 80%. Nie było możliwości oceny kategorii bez sygnału. Odsetek 0% miałby sens dopiero w istniejącym zbiorze kart bez sygnału, gdy żadna nie zawiera odpowiedzi „tak”.
+3. W G udział trafień 4/5 = 80%, odpowiedzi dodatnich bez sygnału 1/5 = 20%, zgodność 8/10 = 80% wyłącznie w pełnych kartach. Dodatkowe odpowiedzi „tak” mogą należeć do różnych grup lub ich status może pozostać niedostępny. Brak podstaw, by umieścić je w liczniku konkretnego ilorazu. Odpowiedź należy uzupełnić o „2/12 kart niepełne”.
+4. „Nie wiemy, co stanowiło źródło zgłoszonego odczucia ani czy zapis został prawidłowo przyporządkowany. Odpowiedź technicznie niezgodna z oczekiwanym statusem nie jest dowodem intencji. Zachowajmy informację, opiszmy jej ograniczenia i przekażmy ją właściwie wykwalifikowanej osobie. W rzeczywistej sytuacji podejrzenia udaru, np. nagłych jednostronnych objawów neurologicznych albo zaburzeń mowy, należy niezwłocznie wezwać pomoc pod 112 lub 999 i nie czekać na uzupełnienie tabeli [16]”.
+
+### 📊 Kryteria samooceny (12 punktów)
+
+Po dwa punkty przyznaj za: prawidłowe przypisanie czterech kategorii; zachowanie oddzielnych mianowników; poprawne obliczenia z podanymi liczebnościami; prawidłowe rozróżnienie nieokreślonej wartości, zera i braków; interpretację zgodności bez przypisywania przyczyn klinicznych; bezpieczną komunikację oraz ochronę godności osoby. Jeden punkt oznacza odpowiedź częściowo poprawną, zero brak danego elementu. Błąd polegający na przypisaniu oszustwa lub opóźnianiu niezbędnej pomocy wymaga korekty przed dalszą nauką niezależnie od sumy punktów.
+
+### 🧠 Podsumowanie i słownik
+
+**Detekcja** oznacza wykrycie sygnału, podczas gdy **lokalizacja** dotyczy położenia. **Kryterium odpowiedzi** jest pojęciem z badań detekcji sygnałów, które nie stanowi oceny uczciwości. **Trafienie, pominięcie, odpowiedź dodatnia bez sygnału i prawidłowe odrzucenie** opisują kombinacje dwóch znanych pól danych. **Mianownik** określa zbiór, wobec którego obliczamy proporcję. **Brak** to niedostępna informacja, nie ujemny wynik. Same ilorazy nie wskazują lokalizacji uszkodzenia. Przy rzeczywistej ocenie neurologicznej znaczenie wyniku zależy od metody, wywiadu, jakości badania, kompetencji i pozostałych danych.
+
+### 🌍 Źródła oraz materiały otwarte do analizy
+
+13. [Dissociating Detection from Localization of Tactile Stimuli](https://pmc.ncbi.nlm.nih.gov/articles/PMC6729752/), oryginalna publikacja badawcza, 2004. Różnice psychometryczne zadań detekcji i lokalizacji; nie jest to podstawa wykonywania prób przez uczestnika.
+14. [Viewed touch influences tactile detection by altering decision criterion](https://pmc.ncbi.nlm.nih.gov/articles/PMC11652404/), oryginalne badanie psychofizyczne, 2024. Rozróżnienie trafień, odpowiedzi bez sygnału i kryterium odpowiedzi. Przytaczamy jedynie ogólną zasadę analizy; przykłady warsztatu są własne.
+15. American Spinal Injury Association. [ISNCSCI Resources](https://asia-spinalinjury.org/isncsci-resources/), zasoby oficjalnego standardu, edycja 2026. Klasyfikacja urazu rdzenia nie jest zamienna z naszym modelem; formularzy nie kopiujemy.
+16. Pacjent.gov.pl. [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar), polskie oficjalne informacje o natychmiastowym reagowaniu na objawy udaru.
+17. Mayo Clinic, USA, język angielski, 2023, [Peripheral Neuroanatomy for Neurologists: Sensory Examination](https://www.youtube.com/watch?v=dQEdc-qK6Mk). W opisie nagrania wymieniono odrębne modalności czuciowe; rozpoznaj w opisie, której z nich dotyczy niniejsza lekcja, bez wykonywania prezentowanych czynności.
+18. Dr James Gill, Wielka Brytania, język angielski, 2026, [Upper Limb Sensation Examination](https://www.youtube.com/watch?v=PeHjm9IPZRs). Materiał edukacyjny prezentowany jako część szkolenia klinicznego. W ramach kursu czytaj wyłącznie opis i wskaż, dlaczego rozdziela czucie od pozostałych części badania neurologicznego. Nie służy do ćwiczenia procedur bez właściwego nadzoru.
+
+Sprawdzono publiczne źródła i metadane odnośników 25 grudnia 2026 r. Nie oceniano pełnej ścieżki filmowej; nie znaleziono w tym przebiegu porównywalnego zweryfikowanego materiału regionalnego w językach polskim, rosyjskim, czeskim, słowackim i chińskim, dlatego nie podano niezweryfikowanych linków. Model kart, liczby i diagram są autorskie. Nie jest to walidowane narzędzie pomiaru klinicznego ani egzamin praktyczny potwierdzający uprawnienia. Render i import Moodle oraz niezależna recenzja kliniczna pozostają niezweryfikowane.
+
+---
+
 **Koniec rozdziału 5.3. Czucie dotyku.**
