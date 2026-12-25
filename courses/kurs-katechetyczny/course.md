@@ -3881,7 +3881,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 67.18. Warsztaty posługi chorym, praktyka nadzorowana i ocena kompetencji
 - Plik: `67_18_warsztaty_poslugi_chorym_praktyka_nadzorowana_i_ocena_kompetencji.md`
-- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+- Status: opracowanie praktyczne (596 słów, 3 stanowiska, 6 przypadków) — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](67_18_warsztaty_poslugi_chorym_praktyka_nadzorowana_i_ocena_kompetencji.md)
 
 
 ### Rozdział 68. Warsztaty i przygotowanie duszpasterskie
