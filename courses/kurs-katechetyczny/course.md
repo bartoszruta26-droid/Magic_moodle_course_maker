@@ -2152,7 +2152,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.2. Charyzmaty w listach świętego Pawła
 - Plik: `38_02_charyzmaty_w_listach_swietego_pawla.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_02_charyzmaty_w_listach_swietego_pawla.md)
 
 #### 38.3. Charyzmat nauczania
 - Plik: `38_03_charyzmat_nauczania.md`
