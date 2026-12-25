@@ -3488,7 +3488,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.8. Modlitwa o pojednanie
 - Plik: `59_08_modlitwa_o_pojednanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](59_08_modlitwa_o_pojednanie.md)
 
 #### 59.9. Przygotowanie do spowiedzi indywidualnej
 - Plik: `59_09_przygotowanie_do_spowiedzi_indywidualnej.md`
