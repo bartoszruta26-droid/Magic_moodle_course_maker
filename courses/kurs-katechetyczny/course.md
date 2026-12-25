@@ -5041,7 +5041,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.2. Zgoda małżeńska
 - Plik: `90_02_zgoda_malzenska.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_02_zgoda_malzenska.md)
 
 #### 90.3. Przeszkody zrywające
 - Plik: `90_03_przeszkody_zrywajace.md`
