@@ -1,0 +1,71 @@
+::ENDO64_Q01::Czy stwierdzenie O-A automatycznie oznacza H-A? {
+=Nie, odnoszą się do różnych pytań#Charakterystyka obrazu nie jest oceną wszystkich osi hormonalnych.
+~Tak, łagodny obraz wyklucza nadmiar#Obraz nie rozstrzyga czynności.
+~Tak, jeśli raport jest zatwierdzony#Zatwierdzenie nie zmienia zakresu raportu.
+}
+
+::ENDO64_Q02::Jaki status H ma K3? {
+=H-X#Brak opinii końcowej.
+~H-A#W opracowaniu nie jest wynikiem ujemnym.
+~H-B#Nie podano dowodu nadmiaru.
+}
+
+::ENDO64_Q03::Jaki status O ma K4? {
+=O-X#Brak przypisanego opisu obrazu.
+~O-A#Opinia hormonalna nie potwierdza łagodności.
+~O-B#Nie ma opisu rozstrzygającego ani nierozstrzygającego charakter.
+}
+
+::ENDO64_Q04::Ile kart ma oba statusy znane? {
+=Dwie#K1 i K2 mają oba opisane statusy.
+~Trzy#K4 ma tylko H.
+~Pięć#Trzy karty mają brak w co najmniej jednej osi.
+}
+
+::ENDO64_Q05::Ile wynosi odsetek H-B wśród wszystkich kart? {
+=40 procent#Dwie z pięciu.
+~66,7 procent#Dwie z trzech dotyczą znanego H.
+~100 procent#Nie każda karta ma H-B.
+}
+
+::ENDO64_Q06::Co oznacza O-B? {
+=Autor nie rozstrzygnął charakteru zmiany#Istnieje zatwierdzony, nierozstrzygający opis.
+~Potwierdzono złośliwy nowotwór#Niejasność nie stanowi rozpoznania.
+~Brak jakiegokolwiek opisu#Brak przypisania to O-X.
+}
+
+::ENDO64_Q07::Co zrobić z opinią K5 z T1? {
+=Zachować historycznie i zaznaczyć H-X w T3#Nie ma podstaw do przeniesienia jej na T3.
+~Wpisać H-A aktualne#Czas i zakres nie są zgodne.
+~Odrzucić bez śladu#Historia pozostaje informacją o przeszłości.
+}
+
+::ENDO64_Q08::Czy H-B samo dowodzi przyczyny nadmiaru? {
+=Nie, zapis dotyczy nadmiaru w określonym zakresie#Związek przyczynowy nie został podany.
+~Tak, zawsze wskazuje konkretną zmianę#Nie ma takiej reguły.
+~Tak, gdy obraz jest O-B#O-B oznacza nierozstrzygnięcie.
+}
+
+::ENDO64_Q09::Które pytanie dotyczące K3 jest bezpieczne? {
+=Czy zatwierdzono już opinię T3 i jaki ma zakres?#Dotyczy statusu istniejącej dokumentacji.
+~Czy należy od razu zlecić zabieg?#Nie jest to decyzja uczestnika.
+~Czy pominiemy ocenę hormonalną?#Brak opinii wymaga uczciwego odnotowania.
+}
+
+::ENDO64_Q10::Czy stwierdzenie H-A pozwala rozszerzyć wynik na wszystkie hormony i przyszłość? {
+=Nie, ogranicza je podany zakres i czas#Wynik dotyczy sformułowanego pytania.
+~Tak, jeśli nie ma objawów#Brak objawów nie rozszerza zakresu.
+~Tak, jeżeli w tabeli jest opis obrazu#Opis obrazu nie jest opinią hormonalną.
+}
+
+::ENDO64_Q11::Jeśli w rzeczywistej sytuacji wystąpi zagrożenie życia, co ma pierwszeństwo? {
+=Właściwa pilna pomoc#Dokumentacja nie może opóźniać pomocy.
+~Ukończenie tabeli#Tabela nie zastępuje pomocy.
+~Ustalenie odsetka kart H-B#Wskaźnik edukacyjny nie jest decyzją kliniczną.
+}
+
+::ENDO64_Q12::Czy kod O-A i H-B stanowi formalne rozpoznanie uczestnika? {
+=Nie, to umowny zapis gotowych opisów w ćwiczeniu#Ocena dotyczy dokumentacji, nie samodzielnej diagnozy.
+~Tak, można na nim oprzeć terapię#Nie rozstrzyga leczenia.
+~Tak, jeśli quiz zaliczono#Zaliczenie nie nadaje uprawnień.
+}
