@@ -4094,7 +4094,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 70.10. Dominum et vivificantem i Księga XIII
 - Plik: `70_10_dominum_et_vivificantem_i_ksiega_xiii.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](70_10_dominum_et_vivificantem_i_ksiega_xiii.md)
 
 ### Rozdział 71. Sakrament kapłaństwa w nauczaniu Kościoła Domowego
 - Plik: `71_00_sakrament_kaplanstwa_w_nauczaniu_kosciola_domowego.md`
