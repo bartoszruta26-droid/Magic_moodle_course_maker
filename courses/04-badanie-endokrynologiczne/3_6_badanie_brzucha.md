@@ -1451,3 +1451,138 @@ Uczestnik otrzymuje opis pacjenta z otyłością brzuszną, cukrzycą typu 2, na
 5. przygotować zapis badania bez formułowania niepotwierdzonych rozpoznań.
 
 **Oczekiwany standard:** uczestnik integruje wywiad, pomiary i obserwacje, rozpoznaje zagrożenia, respektuje kompetencje zawodowe i potrafi jasno przekazać informacje zespołowi medycznemu.
+
+
+## 35. 🧭 Pracownia dokumentacyjna: od czterech kwadrantów do dziewięciu okolic
+
+### 35.1. Cel i materiały
+
+Po ukończeniu pracowni uczestnik potrafi sporządzić jednoznaczny opis lokalizacji na dwóch różnych papierowych mapach tej samej fikcyjnej przestrzeni, wyznaczyć możliwe pokrycie obszarów i wskazać, kiedy przekład między mapami jest niejednoznaczny. Umie zachować informację o stronie, źródle i dokładności położenia. Pracownia rozwija topografię i dokumentację omówione w rozdziale, ale nie jest ćwiczeniem rozpoznawania przyczyny bólu, lokalizowania guza ani wykonywania badania fizykalnego.
+
+Czas pracy: 50–60 minut. Materiały: kartka w kratkę, ołówek, dwa kolory lub dwa różne rodzaje kreskowania. Można wykonać wszystkie polecenia bez rysowania, korzystając z podanych współrzędnych. Nie wykonujemy żadnych manewrów na człowieku, nie przykładamy przyrządów do ciała i nie badamy uczestników. Wszystkie znaki na mapie są abstrakcyjnymi symbolami skonstruowanymi wyłącznie do nauczania.
+
+### 35.2. Dwa języki opisu topograficznego
+
+W anatomii wykorzystuje się umowne podziały okolicy brzuszno-miednicznej, aby ułatwiać komunikowanie położenia. Schemat czterech kwadrantów dzieli przestrzeń na część prawą górną, lewą górną, prawą dolną i lewą dolną. Schemat dziewięciu okolic posługuje się trzema rzędami i trzema kolumnami, które pozwalają odróżniać na przykład nadbrzusze środkowe, okolicę pępkową lub podbrzusze środkowe od okolic bocznych. Podstawy obu schematów opisuje podręcznik akademicki OpenStax [21].
+
+Są to narzędzia orientacji. Nie istnieje ściana anatomiczna dzieląca ciało na dziewięć prostokątnych pól. Różne struktury mogą znajdować się w więcej niż jednej okolicy, a ich położenie i rzut powierzchniowy zależą między innymi od anatomii danej osoby. W badaniu endokrynologicznym zapis widocznej zmiany skóry, rozmieszczenia cechy lub zgłaszanego przez osobę miejsca dolegliwości nie oznacza rozpoznania choroby konkretnego gruczołu. W szczególności nie można określić źródła zaburzenia hormonalnego wyłącznie na podstawie umieszczenia znaku w jednej rubryce mapy.
+
+Kluczowe dla dokumentacji są dwa pytania: czy znamy sposób orientacji obrazu oraz czy znamy dokładność lokalizacji? Zapis „prawo” odnosi się w anatomii do strony osoby, nie do strony obserwatora stojącego naprzeciwko niej. Jeżeli źródło opisuje wyłącznie położenie na ekranie lub kartce i nie zawiera oznaczenia strony, nie wolno samodzielnie zamieniać go w opis anatomiczny. Również brak oznaczenia obszaru nie świadczy automatycznie o braku zmian: może oznaczać, że danych nie zebrano, że obszar był poza zakresem lub że zachował się tylko fragment dokumentacji.
+
+Ważnej różnicy należy szukać także między położeniem pojedynczego punktu a zasięgiem całego zaznaczonego obszaru. Jeżeli raport podaje środek symbolu w jednej okolicy, część symbolu może przekraczać jej granicę. Jeżeli raport mówi jedynie, że symbol znajduje się gdzieś w danym kwadrancie, bez dodatkowych współrzędnych zwykle nie można wskazać dokładnej okolicy w schemacie dziewięciopolowym. Nie ma więc uniwersalnej prostej reguły zamieniającej każdy zapis kwadrantu na pojedynczą nazwę okolicy.
+
+### 35.3. 📐 Papierowy model dwóch podziałów
+
+Dla ćwiczenia utwórz kwadratową siatkę 6 na 6. Każda kratka ma identyczną powierzchnię, wyłącznie w umownych jednostkach. Wiersze zapisujemy od góry: 1–6. Kolumny zapisujemy od lewej strony kartki: 1–6. Jest to przedni widok fikcyjnego schematu, w którym kolumny 1–3 odpowiadają prawej stronie modelu, a kolumny 4–6 lewej. Podział nie odwzorowuje wymiarów ciała i nie służy wyznaczaniu rzeczywistych punktów anatomicznych.
+
+Schemat Q ma cztery pola:
+
+| Pole Q | Wiersze | Kolumny |
+|---|---|---|
+| PG | 1–3 | 1–3 |
+| LG | 1–3 | 4–6 |
+| PD | 4–6 | 1–3 |
+| LD | 4–6 | 4–6 |
+
+Schemat R ma dziewięć pól. Każde pole obejmuje cztery kratki. Pierwsza litera G, S lub D oznacza rząd górny, środkowy lub dolny. Druga litera P, C lub L oznacza kolumnę prawą, centralną lub lewą. Są to etykiety modelu; ich identyfikatory nie są kodami medycznymi.
+
+| Rząd / kolumna | P (1–2) | C (3–4) | L (5–6) |
+|---|---|---|---|
+| G (1–2) | GP | GC | GL |
+| S (3–4) | SP | SC | SL |
+| D (5–6) | DP | DC | DL |
+
+Dla każdej kratki możemy określić Q i R, ponieważ znamy jej współrzędne. Jeżeli jednak znamy tylko pole Q, liczba możliwych pól R jest większa niż jeden. Pola R różnią się również pod względem możliwości przełożenia na Q. Niektóre leżą w całości w jednym Q, inne przekrywają po dwa Q, zaś pole centralne SC przekrywa wszystkie cztery. Spróbuj sprawdzić to wzrokowo przed czytaniem rozwiązania.
+
+Przydatna jest tabela przekrycia, w której wiersz odpowiada jednemu Q, a zapis zawiera wszystkie możliwe R wraz z liczbą wspólnych kratek.
+
+| Pole Q | Pola R i liczba wspólnych kratek |
+|---|---|
+| PG | GP 4, GC 2, SP 2, SC 1 |
+| LG | GL 4, GC 2, SL 2, SC 1 |
+| PD | DP 4, DC 2, SP 2, SC 1 |
+| LD | DL 4, DC 2, SL 2, SC 1 |
+
+Sumy w każdym wierszu wynoszą 9, ponieważ każdy kwadrant modelu ma dziewięć kratek. Z kolei suma po wszystkich wierszach wynosi 36 i odpowiada pełnej powierzchni papierowej siatki. Ta kontrola pomaga wykryć pominięcie albo podwójne policzenie kratki. Nie wyznacza prawdopodobieństwa położenia zmiany w rzeczywistym ciele. Aby interpretować proporcje jako prawdopodobieństwa, należałoby przyjąć i uzasadnić model rozkładu najpierw; w tym ćwiczeniu nie przyjmujemy takiego rozkładu.
+
+### 35.4. Przykład rozwiązany krok po kroku
+
+Otrzymujemy trzy fikcyjne karty:
+
+- Karta A informuje o pojedynczej kratce wiersz 3, kolumna 2.
+- Karta B informuje wyłącznie o położeniu abstrakcyjnego znaku w polu PG.
+- Karta C zawiera cztery kratki: (3,3), (3,4), (4,3), (4,4).
+
+Dla karty A najpierw odczytaj wiersz 3 i kolumnę 2 na schemacie Q. Wiersz należy do górnej połowy, kolumna do prawej strony modelu. Wynik PG. Na mapie R wiersz 3 jest w rzędzie środkowym, kolumna 2 w prawej kolumnie pól, więc otrzymujemy SP. Możemy zachować obie etykiety, lecz nie należy traktować ich jako dwóch osobnych obserwacji: powstały z jednego znaku.
+
+Dla karty B nie mamy dokładnych współrzędnych. Z tabeli przekrycia możemy wymienić GP, GC, SP oraz SC jako możliwe etykiety R, ale żadnej nie da się ustalić jako jedynej. Zapis „PG, brak dokładniejszej lokalizacji” pozostaje najlepiej uzasadniony. Można dołączyć listę możliwych pól R, jeżeli jest potrzebna do dalszego opracowania. Wymyślanie współrzędnych z wyglądu tabeli byłoby nieuprawnione.
+
+Karta C przedstawia spójny kwadrat czterech kratek. Na mapie R wszystkie należą do SC. Na mapie Q każda należy do innego kwadrantu. Nie zachodzi sprzeczność: ten sam zasięg można w jednym schemacie nazwać jednym polem, a w drugim czterema. Nie oznacza to pojawienia się czterech odrębnych znaków. Gdyby liczba raportowanych kwadrantów wzrosła po zmianie schematu, nie dowodziłoby to wzrostu liczby zmian. Trzeba zachować identyfikator obserwacji oraz sposób jej przedstawienia.
+
+Przygotuj czytelną notatkę: „Karta C, widok przedni modelu, cztery sąsiadujące kratki w centrum; w R jedno pole SC, w Q cztery pola PG, LG, PD, LD, pojedynczy znak obejmujący cztery kratki”. W takiej postaci inny uczestnik może odtworzyć wynik bez zgadywania. Różnica pomiędzy liczbą etykiet a liczbą obiektów staje się widoczna.
+
+~~~mermaid
+flowchart TD
+ A[Odczytaj źródło lokalizacji] --> B{Potwierdzona orientacja}
+ B -->|Nie| C[Pozostaw stronę nieustaloną]
+ B -->|Tak| D{Znane współrzędne lub zasięg}
+ D -->|Tak| E[Wyznacz wszystkie pola Q i R]
+ D -->|Nie| F[Zachowaj tylko zakres możliwych pól]
+ E --> G[Zapisz jeden identyfikator obserwacji]
+ F --> G
+ C --> G
+ G --> H[Opisz dokładność i ograniczenia]
+~~~
+
+Opis alternatywny: zanim przełożysz lokalizację, ustal orientację. Jeżeli jej nie znasz, nie określaj strony. Gdy znasz współrzędne lub zasięg, można odczytać wszystkie pola obu map; jeśli ich nie znasz, podaj tylko zakres możliwych pól. Zachowaj identyfikator obserwacji i zaznacz niepewność.
+
+### 35.5. 📝 Ćwiczenia samodzielne
+
+1. Na mapie K zaznacz fikcyjny znak w kratce (2,5). Określ jego pole Q i pole R. Następnie dla drugiego znaku wiadomo tylko, że znajduje się w polu LD. Wymień wszystkie możliwe R. Wyjaśnij różnicę między wynikiem ustalonym i wynikiem możliwym.
+
+2. Na mapie L istnieje jeden prostokątny znak obejmujący kratki (2,2), (2,3), (3,2), (3,3). Ustal wszystkie pola R i Q, którym odpowiada ten znak, oraz jego powierzchnię w jednostkach kratki. Sprawdź, czy liczba pól R jest równa liczbie obiektów. Uzasadnij trzy wyniki, odwołując się do współrzędnych.
+
+3. Karta M zawiera jedynie tekst „znak w górnej części po lewej na kartce”. Brakuje informacji o tym, czy kartka pokazuje widok przedni, tylny, odbity lub inną orientację. Podaj bezpieczny opis źródłowy bez przypisywania anatomicznej strony. Napisz, jakie informacje minimalne należałoby uzyskać, aby taki opis można było przekładać na mapę Q. Następnie wyjaśnij, dlaczego samo obrócenie kartki nie rozwiązuje braku danych o jej pierwotnej orientacji.
+
+4. W fikcyjnym rejestrze dla czterech kart podano: N1 (Q PG, R GP), N2 (Q LG, R brakuje), N3 (Q PD i R DC), N4 (Q LD i R GP). Założenie: każda karta dotyczy jednej kratki i obu map w tej samej orientacji. Zidentyfikuj pary zgodne z geometrią, kartę niepełną oraz parę sprzeczną. Oblicz pokrycie par, a następnie udział zgodnych wśród kompletnych. Napisz wniosek, który nie myli braku informacji z wynikiem ujemnym.
+
+### 35.6. ✅ Klucz i rubryka
+
+**1.** Wiersz 2 oraz kolumna 5 dają Q LG i R GL. Drugi znak LD może znajdować się w DL, DC, SL lub SC. Pierwszy wynik wynika bezpośrednio ze współrzędnych, drugi jest zbiorem możliwości. Bez dodatkowych danych nie rozstrzygamy, które R dotyczy drugiego znaku.
+
+**2.** Wszystkie cztery kratki należą do Q PG. Na mapie R odpowiednio (2,2) należy do GP, (2,3) do GC, (3,2) do SP i (3,3) do SC. Znak ma cztery kratki, pozostaje jednym obiektem, a różne etykiety pokazują jego przecięcie z umownymi granicami. Powierzchnia wyrażona w kratkach nie jest pomiarem powierzchni ciała.
+
+**3.** Przykład: „W źródle oznaczono położenie w górnej lewej części kartki. Strona anatomiczna nie została potwierdzona”. Potrzebne jest oznaczenie sposobu orientacji, kierunku góra–dół oraz wiarygodne wskazanie strony modelu, a także informacja pozwalająca umieścić znak względem granic kwadrantu. Obrót kartki zmienia jej położenie, nie uzupełniając pierwotnych metadanych. W realnej dokumentacji niedookreśloną informację wyjaśnia się u właściwego źródła, nie domyśla.
+
+**4.** N1 jest zgodna, ponieważ GP przecina PG; N3 jest zgodna, ponieważ DC przecina PD. N2 jest niepełna. N4 jest sprzeczna: GP leży wyłącznie w PG, a nie LD. Trzy na cztery karty mają parę (75%). Dwie spośród tych trzech par są zgodne (około 67%). N2 nie należy automatycznie liczyć jako niezgodnej lub pozbawionej znaku. Wniosek: „Dwie zgodne pary spośród trzech kompletnych, jedna rozbieżność do wyjaśnienia, jeden brak mapy R”. Rozbieżności nie można uznać za kliniczne pogorszenie.
+
+Rubryka: 0 pkt brak albo zasadniczy błąd, 1 pkt częściowa odpowiedź, 2 pkt poprawny wynik z uzasadnieniem. Maksymalnie 12 pkt.
+
+| Kryterium | 2 pkt |
+|---|---|
+| Orientacja | Poprawnie rozróżnia stronę modelu i kartki. |
+| Mapowanie | Prawidłowo wyznacza Q i wszystkie możliwe R. |
+| Geometria | Odróżnia zasięg, liczbę kratek i liczbę znaków. |
+| Braki | Nie uzupełnia brakującej strony ani pola przez zgadywanie. |
+| Obliczenia | Poprawne pokrycie i mianownik zgodności. |
+| Bezpieczeństwo | Zachowuje fikcyjny zakres i nie wnioskuje o chorobie. |
+
+Próg ćwiczenia 9/12. Po błędzie uczestnik poprawia zapis źródłowy, nie powtarza żadnych czynności na sobie lub innej osobie. W rzeczywistej sytuacji nagłego zagrożenia życia lub zdrowia pierwszeństwo ma uzyskanie pilnej wykwalifikowanej pomocy, a nie kończenie mapy.
+
+### 35.7. 🌍 Źródła i multimedia
+
+[21] OpenStax, Rice University, [Anatomy and Physiology 2e, 1.6 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology), angielskojęzyczny podręcznik akademicki, wydanie 2022. Podstawa pojęć kierunkowych i dwóch schematów topograficznych; model 6×6 w tej lekcji jest autorski.
+
+[22] Masaryk University, [Topographical Anatomy of the Abdominal Cavity](https://is.muni.cz/el/pharm/podzim2020/FAMC1_14/105800989/Topographical_Anatomy_of_the_Abdominal_Cavity.pdf), anglojęzyczna prezentacja w czeskim repozytorium uczelnianym, zajęcia jesień 2020. Przykład terminologii okolic w innym środowisku językowym; korzystamy wyłącznie z części opisowej.
+
+[23] Szkoła Anatomii, Maciej Haberka, [Mięśnie brzucha (wstęp)](https://www.youtube.com/watch?v=iRmQtkDqgHM), polski wykład edukacyjny wideo, około 2020 według metadanych indeksu. Pomoc w odróżnianiu anatomii ściany brzucha od uproszczonej powierzchni mapy. Nie jest wytyczną kliniczną i nie zastępuje zajęć z właściwym specjalistą.
+
+[24] Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski materiał urzędowy o pomocy w stanach zagrożenia. Źródło granicy bezpieczeństwa, nie instrukcji badania.
+
+Linki i indeksowane opisy sprawdzono 25 grudnia 2026; nagrania nie zostały odtworzone w całości. W tym podejściu nie potwierdzono trafnych linków rosyjskojęzycznych, chińskich, słowackich i pozostałych regionów. Nie uzupełniamy ich niesprawdzonymi adresami.
+
+### 35.8. Słownik
+
+**Orientacja** – określenie kierunku widoku i strony modelu. **Przekrycie** – wspólna część dwóch zdefiniowanych pól. **Zasięg** – obszar objęty znakiem, niekoniecznie jego środek. **Rozdzielczość opisu** – stopień szczegółowości, na jaki pozwala materiał. **Niezgodność** – konflikt dwóch zapisów przy jawnych założeniach; nie jest automatycznie zmianą biologiczną.
+
+Podsumowanie: im staranniej zapisane źródło, orientacja i zakres, tym mniej informacji trzeba zgadywać przy przekładzie między schematami. W dokumentacji endokrynologicznej terminologia topograficzna wspiera komunikację, ale sama nie ustala pochodzenia objawów ani mechanizmu hormonalnego.
