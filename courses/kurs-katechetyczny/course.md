@@ -2197,7 +2197,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.7. Charyzmat przewodzenia
 - Plik: `38_07_charyzmat_przewodzenia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_07_charyzmat_przewodzenia.md)
 
 #### 38.8. Charyzmat modlitwy i wstawiennictwa
 - Plik: `38_08_charyzmat_modlitwy_i_wstawiennictwa.md`
