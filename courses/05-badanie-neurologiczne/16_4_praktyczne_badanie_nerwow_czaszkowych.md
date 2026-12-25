@@ -264,6 +264,33 @@ Rozpatrz teraz kartę źreniczną: „Po oświetleniu oka prawego obie źrenice 
 
 **Zadanie bez filmu:** rozrysuj prosty schemat z dwiema kolumnami „bodziec po prawej” i „bodziec po lewej”; w każdej wpisz oddzielnie odpowiedź prawej i lewej źrenicy. Następnie zapisz, czy efekt „podąża za okiem oświetlanym” czy „pozostaje po stronie obserwowanej źrenicy”. Oznacz niepewny element znakiem zapytania. Nie uzupełniaj pustej rubryki wynikiem z drugiej kolumny. W parach druga osoba wprowadza jeden czynnik zakłócający (np. nierówne oświetlenie), a pierwsza wskazuje, co może nadal potwierdzić i czego nie wolno wnioskować.
 
+## 16.4.19. Pracownia kart graficznych: strona pacjenta i orientacja materiału
+
+Celem jest odróżnienie strony anatomicznej od położenia na ekranie. W praktyce porównywania nerwów czaszkowych pomyłka strony może zmienić znaczenie całej notatki. Schematy anatomii, nagrania z kamery, odbicie w lustrze i widok obserwatora nie mają automatycznie tej samej orientacji. Nie wykonujemy badań na pacjentach, lecz analizujemy wyłącznie ilustracje i fikcyjne opisy. 
+
+**Grafika źródłowa z polskimi etykietami:** [OpenStax – Nerwy czaszkowe, 1320 The Cranial Nerves pl](https://commons.wikimedia.org/wiki/File:1320_The_Cranial_Nerves_pl.jpg). Autor: OpenStax, wydanie ilustracji 18.05.2016; polskie tłumaczenie etykiet zamieszczone 16.02.2022 przez Mixhau. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Weryfikacja karty 26.12.2026; odsyłacz do źródła, nie skopiowano pliku. Opis alternatywny: rysunek przedstawia wyjście nerwów czaszkowych z powierzchni podstawnej mózgowia oraz polskie nazwy struktur. To widok anatomiczny, nie widok twarzy pacjenta siedzącego naprzeciw badającego.
+
+**Porównawcza grafika anglojęzyczna:** [BruceBlaus – Blausen 0284 CranialNerves](https://commons.wikimedia.org/wiki/File:Blausen_0284_CranialNerves.png), 2013, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), źródłowa ilustracja anatomiczna, karta i licencja zweryfikowane 26.12.2026. Opis alternatywny: barwny schemat przedstawia nerwy czaszkowe i ich oznaczenia w języku angielskim. Odsyłacz, nie kopia. Nie przypisujemy poszczególnym osobom klinicznej patologii na podstawie tych rysunków.
+
+### Stanowisko dydaktyczne
+
+W grupach dwuosobowych porównaj oba źródła. Zapisz sposób przedstawienia orientacji i pięć nazw nerwów w obu językach, korzystając z etykiet oraz opisu anatomicznego [2]. Jeżeli rysunek nie zawiera jednoznacznego oznaczenia strony, pozostaw stronę nieustaloną dla tej ilustracji. Podkreśl, że terminologia łacińska lub angielska może pomagać w identyfikacji, ale nie rozstrzyga jakości konkretnej oceny przyłóżkowej.
+
+| Karta fikcyjna | Co można potwierdzić | Czego nie wolno dopisać |
+|---|---|---|
+| O1 | Opis: „prawe oko pacjenta”; obserwator stoi naprzeciw | Że prawa strona ekranu odpowiada prawemu oku |
+| O2 | Materiał przedstawia osobę w odbiciu lustrzanym | Strony anatomicznej bez dodatkowego oznaczenia |
+| O3 | W opisie jest przywiedzenie prawego oka | Że całe zadanie oznaczało spojrzenie w prawo |
+| O4 | Schemat mózgowia z widoku dolnego przedstawia pary nerwów | Że odpowiada perspektywie osoby naprzeciw pacjenta |
+| O5 | Dwa fragmenty dokumentacji mają sprzeczne oznaczenia stron | Że jeden jest prawidłowy tylko dlatego, że jest nowszy |
+| O6 | Okładka nagrania nie zawiera oznaczeń, a film przekazuje osobny opis | Że z samej okładki można ustalić stronę ciała |
+
+W O5 należy zachować obie wersje i przekazać rozbieżność właściwemu odbiorcy; nie zmieniać pierwotnego wpisu na podstawie intuicji. Przy nowej niepokojącej zmianie pilne zgłoszenie nie może czekać na rozstrzygnięcie orientacji materiału. W ćwiczeniu nie wykonujemy zdjęć twarzy, nie upubliczniamy rozpoznawalnych nagrań i nie importujemy materiałów z dokumentacji realnej osoby.
+
+### Mini-audyt końcowy
+
+W notatce do każdej karty umieść trzy pola: strona anatomiczna potwierdzona / sposób jej ustalenia / granica obserwacji. Partner przygotowuje błędną notatkę, która zamienia stronę obrazu na stronę ciała, a drugi uczestnik wskazuje brak i proponuje korektę. Zaliczenie: prawidłowe rozróżnienie perspektyw i uczciwe oznaczenie niepewności w sześciu kartach. Nie wymaga się od uczestnika zgadywania etiologii. Krótki projekt interaktywnego pytania: „Widok lustrzany bez oznaczeń — którą stronę anatomiczną odnotujesz?”. Odpowiedź: nieustaloną, aż do weryfikacji. Nie zapisano nowego pakietu H5P.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i opisów wydawcy: 3 grudnia 2026 r. Materiały używane przez odnośnik, nie kopiowane. Odtwarzanie i napisy dla poszczególnych nagrań nie zostały potwierdzone. Uczestnik może wykonać zadanie bez filmu, korzystając z tabel i ćwiczeń w rozdziale.
