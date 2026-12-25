@@ -6389,7 +6389,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 113.5. Ćwiczenia rodzinne
 - Plik: `113_05_cwiczenia_rodzinne.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](113_05_cwiczenia_rodzinne.md)
 
 #### 113.6. Modlitwy
 - Plik: `113_06_modlitwy.md`
