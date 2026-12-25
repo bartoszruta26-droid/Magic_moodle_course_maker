@@ -3578,7 +3578,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.4. Uzdrowienia dokonywane przez Syna Bożego
 - Plik: `60_04_uzdrowienia_dokonywane_przez_syna_bozego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](60_04_uzdrowienia_dokonywane_przez_syna_bozego.md)
 
 #### 60.5. Miłosierny Samarytanin
 - Plik: `60_05_milosierny_samarytanin.md`
