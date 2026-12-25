@@ -1487,4 +1487,130 @@ Uczestnik:
 13. Wartości krytyczne wymagają pilnego przekazania zgodnie z procedurą.
 14. Bezpieczeństwo pacjenta i granice kompetencji są nadrzędne wobec rutynowego schematu pobrania.
 
+## 31. 🎯 Warsztat uzupełniający: prawidłowy punkt kontrolny i różne odchylenia w zakresie
+
+**Czas:** 105 minut. **Forma:** wyłącznie analiza papierowych kart z liczbami umownymi, wykresów i dokumentacji. Model nie odpowiada żadnemu hormonowi, analizatorowi, metodzie laboratoryjnej, materiałowi kontrolnemu ani wartości klinicznej. Nie wykonujemy badań, nie pobieramy materiału, nie przygotowujemy odczynników, nie kalibrujemy urządzeń i nie zmieniamy raportów. Wszelkie rzeczywiste działania należą do kompetentnego zespołu laboratorium zgodnie z właściwą dokumentacją i procedurami.
+
+### 31.1. Cele szczegółowe
+
+Uczestnik po zajęciach potrafi:
+
+- odróżnić wartość przypisaną karcie odniesienia od wskazania i od różnicy podpisanej znakiem;
+- dostrzec, że dobre odczyty jednego poziomu nie potwierdzają zachowania metody w całym zakresie wartości;
+- odróżnić średnie odchylenie ze znakiem od średniej wartości bezwzględnej odchylenia;
+- rozpoznawać uproszczone wzorce: stałe przesunięcie, zmianę nachylenia i niewiedzę o punktach pośrednich;
+- wyjaśnić, dlaczego dopasowanie modelu do danych użytych w jego konstrukcji nie jest samodzielnym dowodem jakości nowych wyników;
+- przekazać informację o stwierdzonej rozbieżności odpowiedzialnej osobie bez samodzielnego przeliczenia wyniku medycznego.
+
+Produktem warsztatu będzie tabela z podpisanymi osiami, odchyleniami, zakresem obserwacji i trzema zdaniami odróżniającymi obserwację, hipotezę i czynność wymagającą właściwych kompetencji.
+
+### 31.2. 📖 Teoria: jedno trafienie nie potwierdza całej relacji
+
+W rozdziale 16 wprowadzono pojęcie kontroli wewnętrznej i oceny zewnętrznej pracy laboratorium. Teraz rozwijamy jedną praktyczną konsekwencję tego rozróżnienia: oglądanie wyłącznie jednego fragmentu zakresu może ukryć wzorzec niezgodności w innych jego częściach. Chodzi o zrozumienie kształtu danych, a nie o samodzielne opracowanie procedury kontroli analitycznej.
+
+Międzynarodowy słownik metrologii (VIM, JCGM 200:2012) pozwala rozdzielić pojęcia wzorcowania, wyniku, błędu i niepewności. Wzorcowanie opisuje relację pomiędzy wartościami odniesienia a wskazaniami w określonych warunkach, z uwzględnieniem odpowiednich niepewności. Nie jest to po prostu polecenie skorygowania liczby, a wzorcowanie nie jest tym samym, co adiustacja urządzenia. Dodatkowo w diagnostyce laboratoryjnej istotny jest kontekst metody, materiału biologicznego, jakości procesu oraz tego, do jakiej wielkości odnosi się raport.
+
+NIST przedstawia różne modele relacji pomiędzy wartością odniesienia a odpowiedzią pomiarową. Zależność może być w pewnym zakresie dobrze opisana prostą, ale taki model nie stanowi gwarancji poza tym zakresem. WHO wskazuje na znaczenie kontroli jakości i systematycznego przeglądu dokumentacji. W rzeczywistej ocenie nie wystarczą same idealne liczby: potrzebne są właściwe dane, niepewności, kryteria akceptacji, profesjonalna weryfikacja i możliwość ustalenia, czy dana kontrola dotyczy konkretnego wyniku.
+
+W pracowni używamy wyłącznie wymyślonych wartości w jednostce **J**, która nie jest jednostką medyczną. Wartość odniesienia oznaczamy x, wskazanie y, a ćwiczeniową różnicę d = y − x. Przyjmujemy, że karta x jest dokładnie znaną liczbą z modelu matematycznego. W realnej metrologii wartość odniesienia także może posiadać niepewność, dlatego odchylenie od wartości przypisanej nie jest zawsze jednoznaczne z poznaniem dokładnego błędu względem nieznanej wartości prawdziwej.
+
+### 31.3. 📊 Przykład rozwiązany: trzy światy mają identyczny odczyt na środku
+
+W każdym świecie wybrano trzy papierowe karty: L, M i H. Przypisano im x = 20 J, 50 J i 80 J. Liczby zostały wymyślone dla celów arytmetycznych. Oznaczenia L i H nie dotyczą klinicznych kategorii niskiego i wysokiego wyniku.
+
+| Karta | x (J) | Wskazanie A (J) | Wskazanie B (J) | Wskazanie C (J) |
+|---|---:|---:|---:|---:|
+| L | 20 | 20 | 14 | 26 |
+| M | 50 | 50 | 50 | 50 |
+| H | 80 | 80 | 86 | 74 |
+
+**Krok 1 — odchylenia.** Od każdego wskazania odejmujemy wartość odniesienia tej samej karty.
+
+| Karta | A: d (J) | B: d (J) | C: d (J) |
+|---|---:|---:|---:|
+| L | 0 | −6 | +6 |
+| M | 0 | 0 | 0 |
+| H | 0 | +6 | −6 |
+
+Na karcie M każdy świat daje dokładnie 50 J. Jeśli zestawienie ograniczy się tylko do środka, wyniki wyglądają identycznie. W świecie B różnica zmienia się od ujemnej do dodatniej. W C kierunek jest przeciwny. Nie można z równości 50 J wyprowadzić wniosku, że pozostałe karty są zgodne.
+
+**Krok 2 — podsumowanie liczb.** Średnia różnica ze znakiem dla B wynosi (−6 + 0 + 6)/3 = 0 J. Dla C jest taka sama. Jednak średnia wartość bezwzględna różnicy wynosi w obu tych światach (6 + 0 + 6)/3 = 4 J. Maksimum wartości bezwzględnej to 6 J, podczas gdy w A każda różnica i obie miary wynoszą zero. Podpisana średnia odchylenia ukryła rozbieżności, bo przeciwne znaki się zniosły. Średnia bezwzględna nie jest miarą niepewności pomiaru ani uniwersalnym kryterium akceptacji; tutaj jest opisem trzech punktów.
+
+**Krok 3 — kształt relacji.** Rozpiętość x wynosi 80 − 20 = 60 J. Rozpiętość y w A wynosi 60 J, w B 86 − 14 = 72 J, w C 74 − 26 = 48 J. Nachylenie prostej łączącej punkty skrajne wynosi odpowiednio 60/60 = 1, 72/60 = 1,2 oraz 48/60 = 0,8. W naszych idealnych danych karta M leży na tej samej prostej w każdym świecie. Zatem B odpowiada modelowi o większej zmianie wskazania na jednostkę x, a C o mniejszej. Nie oznacza to, że zidentyfikowano rzeczywistą przyczynę fizyczną takiej relacji. Nie opisujemy działania aparatury i nie wyprowadzamy poprawki do raportu pacjenta.
+
+**Krok 4 — alternatywny świat D.** Niech wskazania wynoszą kolejno 24, 54 i 84 J. Odchylenia wynoszą +4 J na każdej z trzech kart. Nachylenie pozostaje równe 1, bo rozpiętość wskazań nadal wynosi 60 J. Średnie odchylenie ze znakiem to +4 J, średnie bezwzględne 4 J. Światy B i D mają taką samą średnią bezwzględną, ale inne wzorce odchyleń. W B różnica zależy od położenia x w zakresie, w D jest stała w sprawdzonych punktach. Sama jedna miara nie wystarcza do wybrania modelu.
+
+### 31.4. Model pasujący do dwóch punktów nie określa punktów pomiędzy nimi
+
+W kolejnej karcie P przedstawiono tylko wartości skrajne: x = 20 J odpowiada y = 20 J, x = 80 J odpowiada y = 80 J. Dwa różne modele, P1 i P2, są zgodne z tymi danymi.
+
+| Karta | x (J) | P1 (J) | P2 (J) | Obserwacja dostępna? |
+|---|---:|---:|---:|---|
+| L | 20 | 20 | 20 | Tak |
+| M | 50 | 50 | 57 | Nie |
+| H | 80 | 80 | 80 | Tak |
+
+Wartość 50 J w P1 wynika ze scenariusza liniowego. Wartość 57 J w P2 pochodzi z hipotetycznego modelu o innym przebiegu, zgodnym z tymi samymi punktami skrajnymi. Przebieg P2 może być w tym modelu monotoniczny: 20 → 57 → 80, mimo że nie jest opisywany jedną prostą przechodzącą przez wszystkie trzy punkty. Celem nie jest ustalenie wzoru P2, lecz rozpoznanie, że dostępne obserwacje nie rozstrzygają pomiędzy modelami.
+
+Wartość wewnątrz zakresu położona pomiędzy obserwacjami może być oszacowana przy przyjęciu odpowiedniego modelu, ale nie staje się bezpośrednio zaobserwowanym punktem. Wartość poza zakresem wymaga odrębnego uzasadnienia; nawet jeżeli równanie daje wynik liczbowy, samo to nie zapewnia ważności. W modelu P nie ma danych o x = 100 J. Nie wpisujemy automatycznie y = 100 J w rubryce obserwacji.
+
+Jeżeli do papierowego zadania dodano kartę M z nową, rzeczywiście ujawnioną wartością y = 57 J, otrzymujemy wsparcie dla P2 w tym konkretnym punkcie. Nadal nie dowodzi to pełnej poprawności P2 w pozostałych niewidzianych miejscach. Jeżeli w tym samym momencie zmieniono warunek modelu z P na Q, nowa karta nie weryfikuje bezpośrednio wcześniejszego układu P.
+
+### 31.5. 🧭 Rozdziel obserwację, hipotezę i decyzję
+
+```mermaid
+flowchart TD
+    A["Papierowa karta odniesienia i wskazania"] --> B["Sprawdź pary, zakres, warunek i wersję"]
+    B --> C["Oblicz odchylenia dla każdego punktu"]
+    C --> D["Porównaj znaki, wartości bezwzględne i rozpiętość"]
+    D --> E{"Czy dostępne punkty rozstrzygają pytanie?"}
+    E -->|Nie| F["Zapisz ograniczenie; nie dopisuj obserwacji"]
+    E -->|Tak w danym punkcie| G["Zapisz wniosek ograniczony do danych"]
+    F --> H["Przekaż odpowiedzialnej osobie"]
+    G --> H
+    H --> I["Nie zmieniaj wyniku medycznego samodzielnie"]
+```
+
+**Alternatywa tekstowa:** ustal tożsamość par, warunki i zakres. Oblicz odchylenia, a następnie porównaj kierunki i wielkości. Zaznacz, gdzie obserwacje nie rozstrzygają pomiędzy hipotezami. Wniosek ogranicz do danych i przekaż odpowiedzialnej osobie. Nie poprawiaj samodzielnie wyniku medycznego ani nie podejmuj decyzji klinicznych.
+
+W rzeczywistym raporcie problem liczbowy i potrzeba pilnej pomocy są rozpatrywane w ramach odpowiedniej organizacji opieki. W stanie zagrożenia nie wstrzymuje się udzielenia właściwej pomocy tylko dlatego, że trwa weryfikacja laboratoryjna. Nie należy samodzielnie autoryzować raportu lub tworzyć nowej wartości z matematycznej hipotezy przedstawionej w kursie. Nie zastępujemy także oceny medycznej praktyką komplementarną.
+
+### 31.6. Scenariusz zajęć
+
+- **20 min:** teoria znaczenia wzorcowania, kontroli jakości, wartości odniesienia i niepewności; zaznaczyć, które założenia obowiązują tylko w modelu.
+- **25 min:** tabele A–D. Każdy zespół oblicza odchylenia, rozpiętość i średnie niezależnie, a następnie weryfikuje działania drugiej grupy.
+- **20 min:** papierowy wykres. Na osi poziomej umieszczamy x, na pionowej y − x. Punkty A, B, C i D otrzymują oprócz kolorów różne znaki, odpowiednio kółko, trójkąt, kwadrat i romb dla dostępności.
+- **20 min:** model P i dwie różne hipotezy. Zespół zaznacza wartości modelowe jako przewidywania, nie pomiary. Wyznacza granice tego, co znane.
+- **20 min:** samodzielna praca, odpowiedź i wspólne omówienie granic kompetencji.
+
+### 31.7. Zadania i klucz
+
+1. Cztery wartości x to 10, 30, 50 i 70 J. Odpowiednie y to 7, 29, 51, 73 J. Oblicz d, średnią podpisaną i średnią bezwzględną.
+2. Dla x = 20 i 80 J kartę K opisują y = 25 i 85 J, a kartę R opisują y = 25 i 75 J. Porównaj odchylenia oraz rozpiętości i wyjaśnij, dlaczego wspólny punkt początkowy nie wystarcza.
+3. Dwa modele zgadzają się z obserwacjami (20, 20) i (80, 80). Jeden przewiduje dla x = 50 wynik 50, drugi 57 J. Uczestnik zapisuje pierwszy wynik jako „zaobserwowany”. Popraw tę rubrykę.
+4. W fikcyjnym modelu A wszystkie trzy karty są zgodne, ale metryka informuje, że dotyczą warunku P. Nowy raport dotyczy warunku Q. Czy trzy zgodne punkty P dowodzą jakości Q? Wymień dwa potrzebne elementy informacji.
+5. Przygotuj krótkie przekazanie dla odpowiedzialnej osoby, jeśli kontrola środkowa wskazuje zgodność, a karty skrajne różnią się w przeciwnych kierunkach. Nie proponuj matematycznej korekty wyniku pacjenta ani zmian aparatury.
+
+**Klucz:** 1. −3, −1, +1, +3 J; średnia podpisana 0 J, bezwzględna 2 J. 2. K ma różnice +5, +5 J, rozpiętość y = 60 J; R ma +5, −5 J i rozpiętość y = 50 J. Wspólny pierwszy punkt nie potwierdza tej samej relacji. 3. Obie wartości środkowe są przewidywaniami, brak obserwacji. Nie potwierdzono żadnego modelu w środku zakresu. 4. Nie; należy potwierdzić powiązanie właściwej dokumentacji z warunkiem Q i zakres, którego dotyczy ocena. 5. „Punkt środkowy jest zgodny z kartą odniesienia, skrajne wykazują przeciwne odchylenia, które znoszą się w średniej podpisanej. Proszę o ocenę zgodności właściwej dokumentacji i zakresu przez uprawnioną osobę. Nie zmieniano raportu”. 
+
+**Rubryka (12 pkt):** 1 – 3 pkt (obliczenia i wyjaśnienie); 2 – 3 pkt; 3 – 2 pkt; 4 – 2 pkt; 5 – 2 pkt. Proponowane zaliczenie 9/12, bez przypisywania przewidywania jako pomiaru ani samodzielnej korekty medycznej. Rubryka dotyczy umiejętności interpretacji ćwiczenia, nie kwalifikacji zawodowej.
+
+### 31.8. 🌍 Źródła i materiały uzupełniające
+
+Sprawdzenie bibliograficzne: 25.12.2026. Zadanie źródłowe obejmuje rozróżnienie metrologii, organizacji jakości i interpretacji raportu. Nie pobieramy nagrań, nie przeprowadzamy opisanych w źródłach czynności laboratoryjnych.
+
+- [BIPM/JCGM, International Vocabulary of Metrology (VIM)](https://jcgm.bipm.org/vim/en/info.html), EN, wydanie 3, 2012. Pojęcia wzorcowania, błędu i niepewności.
+- [NIST, Calibration](https://www.nist.gov/publications/calibration), EN, USA, 2019; modele relacji i ograniczenia zakresu. [NIST, Graphical Residual Analysis](https://www.itl.nist.gov/div898/handbook/pmd/section4/pmd44.htm), EN; znaczenie wzorców różnic model–obserwacja.
+- [WHO, LQSI – Quality Management](https://extranet.who.int/lqsi/content/quality-management), EN. Rozdziela kontrolę i zarządzanie procesami. [CDC, About Laboratory Quality](https://www.cdc.gov/lab-quality/php/about/), EN, USA; zakres jakości i wiarygodności badań.
+- [Główny Urząd Miar, Wzorcowania](https://gum.gov.pl/pl/dla-biznesu/uslugi/wzorcowania/2191%2CWzorcowania.html), PL. Porównaj definicję ze słownikiem VIM. [KIDL, POCT – seminarium](https://kidl.org.pl/poct-seminarium/), PL, 2026. Program dotyczący porównywania metod i kontroli jakości, nie samodzielny standard postępowania.
+- [Český metrologický institut, Základní pojmy](https://cmi.gov.cz/node/537?language=cs), CS, Czechy. Wzorcowanie i niepewność; nie jest polskim aktem prawnym.
+- [WHO, Система управления качеством в лабораториях](https://www.who.int/ru/publications/i/item/9789241548274), RU, oraz [实验室质量管理体系手册](https://iris.who.int/bitstream/handle/10665/44665/9789241548274-chi.pdf?isAllowed=y&sequence=20), ZH. Wersje językowe podręcznika jakości laboratoriów, nie niezależne wyniki badań.
+- [WHO, LQSI series – Implementing a laboratory quality management system](https://www.youtube.com/watch?v=rl9vKY3FJUs), YouTube, EN, 2017, oficjalny materiał WHO; potwierdzono stronę i metadane, nie odtwarzanie ani napisy. Alternatywa tekstowa: LQSI – Quality Management.
+
+**Stan:** rozdział uzupełniono o różne wzorce odchyleń i ograniczenia wnioskowania z pojedynczego punktu. Recenzja specjalistyczna, sprawdzenie dostępności mediów oraz import Moodle pozostają otwarte.
+
+
+
+---
+
 **Przejście do kolejnego rozdziału:** 4.2. Badania hormonalne z krwi — szczegółowe omówienie oznaczeń hormonów przysadkowych, tarczycowych, nadnerczowych, płciowych i trzustkowych oraz zasad ich interpretacji w kontekście klinicznym.
