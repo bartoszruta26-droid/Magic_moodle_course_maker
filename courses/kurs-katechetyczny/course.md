@@ -476,8 +476,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (498 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.6. Tożsamość rodzinna i przekaz dziedzictwa
-- Plik: `08_06_tozsamosc_rodzinna_i_przekaz_dziedzictwa.md`
-- Status: do opracowania
+- Plik: [08_06_tozsamosc_rodzinna_i_przekaz_dziedzictwa.md](08_06_tozsamosc_rodzinna_i_przekaz_dziedzictwa.md)
+- Status: opracowanie praktyczne do recenzji (511 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.7. Imię, nazwisko i tradycja rodzinna
 - Plik: `08_07_imie_nazwisko_i_tradycja_rodzinna.md`
