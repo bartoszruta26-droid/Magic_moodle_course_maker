@@ -2102,7 +2102,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.7. Dar bojaźni Bożej — szacunek i zachwyt wobec świętości
 - Plik: `37_07_dar_bojazni_bozej_szacunek_i_zachwyt_wobec_swietosci.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (604 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](37_07_dar_bojazni_bozej_szacunek_i_zachwyt_wobec_swietosci.md)
 
 #### 37.8. Relacja darów Ducha do cnót kardynalnych
 - Plik: `37_08_relacja_darow_ducha_do_cnot_kardynalnych.md`
