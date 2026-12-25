@@ -243,6 +243,103 @@ Pytanie o znaczenie zmiany dla osoby jest inne niż pytanie, czy mała różnica
 
 Bank roboczy: 12 pytań GIFT z informacją zwrotną **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Pytania dotyczą interpretacji obserwacji, jednostek i decyzji o bezpieczeństwie; nie zastępują kompetencji klinicznych.
 
+
+## 16.9.16. 🧭 Warsztat: droga, przemieszczenie i czas postoju w zapisie chodu
+
+### Cel i organizacja
+
+Po zakończeniu zajęć uczestnik odróżnia długość modelowego toru od odległości między punktami początku i końca. Potrafi wyliczyć średnią szybkość przemieszczania się w określonym przedziale czasu oraz wskazać, dlaczego wynik obejmujący postój odpowiada na inne pytanie niż wynik odnoszący się wyłącznie do odcinków ruchu. Umie przedstawić porównanie dwóch opisów tego samego zadania bez przypisywania modelowym wartościom znaczenia klinicznego i bez domyślania się przyczyny przerwy.
+
+Na zajęcia przeznaczamy około 50 minut. Przygotowujemy kartkę w kratkę, linijkę, ołówek i trzy fikcyjne karty położeń. Nie chodzimy po wyznaczonej trasie, nie symulujemy zaburzeń chodu przez celowe wytrącanie się z równowagi, nie zmieniamy sposobu asekuracji i nie testujemy uczestników z zamkniętymi oczami. Punkty na kartce nie są pozycją żywej osoby i nie pochodzą z nagrania pacjenta. Oznaczenia jednostek umownych (j.u.) i sekund służą wyłącznie sprawdzeniu poprawności arytmetycznej. Nie stosujemy ich jako wartości referencyjnych, progów ryzyka upadku ani kryteriów kwalifikujących do samodzielnego przejścia.
+
+### 📚 Teoria: cztery różne opisy ruchu
+
+W planowaniu dokumentacji ruchowej ważna jest jednoznaczna odpowiedź na pytanie, jaki parametr ma zostać zmierzony. Długość drogi to suma długości kolejnych odcinków toru. Przemieszczenie jest wektorem łączącym punkt początkowy z końcowym. Jego moduł to długość tego wektora, a więc odległość w linii prostej pomiędzy tymi punktami. W przypadku ruchu w jednym kierunku po linii prostej droga i moduł przemieszczenia mają taką samą wartość. Jeżeli tor zawiera zakręty, omijanie przeszkody lub cofnięcie, droga może być dłuższa od modułu przemieszczenia. Nie oznacza to samo w sobie zaburzenia ruchu. Jeśli punkt wróci do początku, przemieszczenie wynosi zero, lecz w trakcie mógł pokonać niezerową drogę.
+
+Trzecią informacją jest czas. Czas całego zadania obejmuje wszystko pomiędzy zdefiniowanym początkiem i końcem, także przerwy, jeżeli definicja zadania tak stanowi. Czas ruchu w modelu obejmuje jedynie odcinki oznaczone jako ruch. W realnej rejestracji nie wystarczy uznać dwóch identycznych próbek położenia za dowód nieprzerwanego stania pomiędzy próbkami: punkt mógł się poruszyć i powrócić, albo pozycja mogła zostać zaokrąglona. W ćwiczeniu status ruchu lub postoju podaje prowadzący wraz z danymi.
+
+Czwartą wielkością jest szybkość średnia. Liczymy ją jako drogę podzieloną przez czas z dokładnym wskazaniem, czy chodzi o czas całego zadania czy tylko czas jego oznaczonych części. Nie jest to wektor prędkości średniej liczony z przemieszczenia i czasu. Obie wielkości mówią o czym innym. Jeśli ktoś pyta, jaką odległość od początku osiągnął punkt, interesuje go moduł przemieszczenia. Jeśli pyta, jaką drogę pokonał, podajemy długość toru. Jeśli interesuje go czas potrzebny na całe umowne zadanie, przerw nie można usuwać z mianownika bez zmiany definicji. Przy bardzo niewielkiej liczbie punktów można co najwyżej zrekonstruować wielobok pomiędzy znanymi położeniami; rzeczywisty tor między próbkami pozostaje nieznany. W naszych przykładach odcinki są z założenia proste.
+
+W rehabilitacji neurologicznej standaryzowane miary chodu, równowagi, transferów i celów zgłaszanych przez osoby są przydatne do monitorowania zmian i komunikacji między specjalistami. Wytyczna Moore i współautorów z 2018 r. omawia dobór takich miar dla dorosłych z chorobami neurologicznymi. Nie jest ona podstawą do zastępowania określonego protokołu klinicznego własnym wzorem na długość wieloboku. WHO w klasyfikacji ICF ujmuje funkcjonowanie w kontekście środowiska; warunki dostępności, pomoc i organizacja otoczenia mogą zmieniać wykonanie zadania. Żadna z tych informacji nie daje podstaw do prowokowania trudniejszych przejść, by otrzymać bardziej wyraziste dane.
+
+### 🧮 Przykład rozwiązany krok po kroku
+
+Prowadzący przedstawia fikcyjny punkt P na planie L. Poszczególne odcinki ruchu i postój są jawnie określone w tabeli.
+
+| Chwila [s] | x [j.u.] | y [j.u.] | Opis odcinka od poprzedniego wiersza |
+|---:|---:|---:|---|
+| 0 | 0 | 0 | początek |
+| 3 | 3 | 0 | prosty ruch w dodatnim kierunku x |
+| 7 | 3 | 4 | prosty ruch w dodatnim kierunku y |
+| 9 | 3 | 4 | postój trwający 2 s |
+| 12 | 6 | 4 | prosty ruch w dodatnim kierunku x |
+
+**Krok 1.** Narysuj współrzędne punktów z zachowaniem identycznej skali na obu osiach. Zaznacz strzałką kierunki kolejnych odcinków. Postój umieść jako adnotację przy punkcie (3, 4), a nie jako dodatkowy odcinek przestrzenny. Przy wszystkich punktach podaj chwile czasowe. Zobacz, że mapa toru i oś czasu mają inną funkcję: mapa przedstawia gdzie, a tabela kiedy.
+
+**Krok 2.** Oblicz długości trzech odcinków ruchu: 3, 4 oraz 3 j.u. Ich suma to 10 j.u. Długość drogi w odcinku postoju wynosi zero zgodnie z przyjętym modelem. Moduł przemieszczenia od początku (0,0) do końca (6,4) wynosi pierwiastek z (6² + 4²), czyli pierwiastek z 52, w przybliżeniu 7,21 j.u. Tę wartość otrzymujemy, mierząc odległość między punktami początku i końca, a nie odtwarzając tor.
+
+**Krok 3.** Całe zadanie trwa 12 s. Odcinki ruchu trwają 3 + 4 + 3 = 10 s; postój trwa 2 s. Średnia szybkość według pełnego czasu zadania to 10/12 ≈ 0,83 j.u./s. Średnia szybkość według czasu oznaczonych odcinków ruchu to 10/10 = 1,00 j.u./s. Te liczby nie są konkurencyjnymi odpowiedziami: obie poprawnie opisują własną definicję zadania. Gdy ktoś skopiuje wyłącznie liczbę 1,00 i usunie informację o tym, że nie obejmuje ona postoju, tworzy ryzyko niepoprawnego porównania.
+
+**Krok 4.** Podaj modelowemu odbiorcy pełny opis: „Tor ma 10 j.u., odległość między początkiem a końcem to około 7,21 j.u.; czas całkowity wynosi 12 s, w tym 2 s jawnie oznaczonego postoju. Średnia szybkość całego zadania 0,83 j.u./s, a samych odcinków ruchu 1,00 j.u./s”. Nie dopisuj „postój spowodowany zaburzeniem równowagi”. Tabela nie zawiera przyczyny postoju.
+
+W drugim fikcyjnym modelu punkt przemieszcza się po prostej z (0,0) do (6,4), także przez 12 s. Droga wynosi 7,21 j.u. i szybkość całego zadania około 0,60 j.u./s. Oba punkty rozpoczynają i kończą w tych samych współrzędnych oraz w takim samym czasie, lecz nie mają tej samej drogi ani średniej szybkości ruchu. Wniosek o poprawie lub pogorszeniu funkcji nie jest możliwy na podstawie samych tych liczb. W rzeczywistej ocenie istotne byłyby także cel zadania i możliwość użycia tej samej metody pomiaru bez zwiększania ryzyka.
+
+### 🗺️ Diagram decyzyjny audytu zapisu
+
+```mermaid
+flowchart TD
+    A["Zapis położenia punktu i czasu"] --> B{"Znany początek, koniec i tor?"}
+    B -->|Tak| C["Oblicz drogę oraz moduł przemieszczenia"]
+    B -->|Nie| D["Oznacz brakujące odcinki"]
+    C --> E{"Postoje udokumentowano?"}
+    E -->|Tak| F["Rozdziel czas całkowity i czas ruchu"]
+    E -->|Nie| G["Nie wyliczaj czasu ruchu z założenia"]
+    D --> H["Opisz dostępne fakty i ograniczenia"]
+    F --> H
+    G --> H
+    H --> I["Sprawdź porównywalność metody i celu"]
+    I --> J["Brak diagnozy z liczb modelowych"]
+```
+
+Alternatywa tekstowa: ustalamy początek i koniec zapisu oraz informację o torze. Jeśli tor jest znany, liczymy drogę i moduł przemieszczenia; jeśli nie, oznaczamy braki. Czas ruchu i czas całego zadania rozdzielamy tylko wtedy, gdy udokumentowano postoje. Następnie kontrolujemy, czy porównywane wyniki odnoszą się do tego samego celu i definicji pomiaru. Żadna ścieżka nie kończy się rozpoznaniem choroby.
+
+### 📝 Cztery zadania indywidualne
+
+**A. Powrót do początku.** W fikcyjnym planie punkt przemieszcza się z (0,0) do (4,0) w 4 s, stoi 3 s, wraca do (0,0) w 4 s. Oblicz drogę, moduł przemieszczenia, średnią szybkość całego zadania i średnią szybkość samych odcinków ruchu. Wyjaśnij, dlaczego zapis „punkt zakończył zadanie w miejscu startu, więc nie przemieścił się po torze” jest mylący.
+
+**B. Zmiana licznika i mianownika.** Notatka nr 1 zawiera drogę 8 j.u. i czas całego zadania 10 s, z czego 2 s oznaczono jako postój. Notatka nr 2 zawiera drogę 12 j.u., czas całkowity 12 s i postój 4 s. Prowadzący pyta, czy można na podstawie tych danych porównać obie szybkości ruchu. Oblicz oba warianty szybkości, porównaj je liczbowo i wyjaśnij, jak należy opisać porównanie w raporcie. Nie przypisuj modelowym zdarzeniom znaczenia klinicznego.
+
+**C. Brak pośrednich punktów.** Dostępne są trzy próbki: w chwili 0 s punkt (1,1), w chwili 5 s punkt (1,1), a w chwili 10 s punkt (4,1). Brak założeń o torze pomiędzy próbkami oraz brak statusu ruchu. Kolega uznaje pierwsze pięć sekund za postój, a następne pięć za ruch po prostej. Wskaż, co wynika na pewno z danych, a czego nie można ustalić. Oblicz jedynie moduł przemieszczenia między pierwszym i ostatnim wierszem i napisz poprawione jednozdaniowe podsumowanie.
+
+**D. Komunikacja i bezpieczeństwo.** Fikcyjna osoba zgłasza nagłe, odmienne od zwykłego stanu trudności w poruszaniu się oraz nową niewyraźną mowę. Student chce zaproponować przejście po prostej, aby mieć dwie porównywalne wartości szybkości. Wyjaśnij, dlaczego tego pomiaru nie należy inicjować. Napisz bezpieczną odpowiedź i rozróżnij treść zgłoszenia od rozpoznania. W razie alarmowych objawów nie czekamy na dokończenie arkusza ani testu.
+
+### ✅ Odpowiedzi i uzasadnienia
+
+**A.** Droga to 4 + 4 = 8 j.u., moduł przemieszczenia wynosi zero, a czas całkowity 11 s. Średnia szybkość całego zadania wynosi 8/11 ≈ 0,73 j.u./s; średnia szybkość ruchu 8/8 = 1,00 j.u./s. Współrzędne końcowe i początkowe są identyczne, lecz przebycie dwóch odcinków jest elementem zadania. Zerowy moduł przemieszczenia nie oznacza zerowej drogi.
+
+**B.** W pierwszej notatce szybkość całego zadania wynosi 8/10 = 0,80, a szybkość samych odcinków ruchu 8/8 = 1,00 j.u./s. W drugiej: 12/12 = 1,00 i 12/8 = 1,50 j.u./s. Porównanie całych zadań i porównanie odcinków ruchu daje różne różnice (odpowiednio 0,20 i 0,50 j.u./s). Można porównać arytmetycznie liczby o tej samej definicji, lecz droga i czas postoju są różne, dlatego nie wiadomo, czy były to porównywalne zadania. Raport powinien zawierać obie definicje, warunki i ograniczenie, a nie tylko różnicę najbardziej odpowiadającą oczekiwaniom odbiorcy.
+
+**C.** Moduł przemieszczenia pomiędzy pierwszym i ostatnim punktem wynosi 3 j.u. Dwa identyczne położenia w różnych chwilach nie dowodzą, że punkt przez cały odcinek pozostał nieruchomy. Odległość 3 j.u. to jedynie dolne ograniczenie długości całej drogi, jeżeli współrzędne są dokładne; bez toru nie znamy rzeczywistej długości drogi ani czasu ruchu. Poprawiona notatka: „Początkowy i ostatni punkt dzielą 3 j.u. w ciągu 10 s, a tor i czas postoju pomiędzy próbkami nie zostały udokumentowane”.
+
+**D.** Zgłoszenie obejmuje nową nagłą zmianę ruchu i mowy. Wytyczne NICE NG127/NG128 podkreślają konieczność pilnego postępowania przy podejrzeniu ostrego zdarzenia neurologicznego. Portal Pacjent.gov.pl wskazuje potrzebę szybkiej reakcji przy objawach udaru: w Polsce numer 112 lub 999. Nie inicjuje się ani nie ponawia próby chodu. Należy niezwłocznie wezwać pomoc i postępować zgodnie z poleceniami dyspozytora. Zapisujemy relację o objawach i znany czas, bez deklarowania samodzielnego rozpoznania lub wykluczenia udaru. Papierowy model szybkości nie zmienia tej decyzji.
+
+### 🎓 Ocena i słownik
+
+Rubryka: 3 punkty za A (droga/przemieszczenie, dwa poprawne wyniki szybkości, wyjaśnienie); 3 za B (oba warianty, porównanie, ograniczenie metody); 3 za C (moduł, ograniczenie drogi, brak podstaw do statusu postoju); 3 za D (pilna reakcja, brak próby, opis bez diagnozy). Próg dydaktyczny 10/12 z pełnymi 3 punktami za bezpieczeństwo w D. To kryterium nauczania, nie uprawnienie do samodzielnej oceny neurologicznej. W razie błędu prowadzący daje komentarz do konkretnej karty; poprawa nie wymaga badania człowieka.
+
+**Droga** – długość rzeczywistego toru lub wyraźnie zdefiniowanego modelu. **Przemieszczenie** – wektor od początku do końca. **Średnia szybkość** – droga podzielona przez określony czas. **Czas całkowity** – przedział od zdefiniowanego początku do końca. **Czas ruchu** – suma przedziałów oznaczonych jako ruch według stosowanej metody. **Próbka położenia** – informacja o położeniu w określonej chwili, nie pełen dowód przebiegu pomiędzy pomiarami.
+
+### 🌍 Źródła tematyczne i zasoby regionalne
+
+- USA, Moore i wsp. (2018), [A Core Set of Outcome Measures for Adults With Neurologic Conditions Undergoing Rehabilitation](https://pubmed.ncbi.nlm.nih.gov/29901487/), angielskojęzyczna wytyczna zawodowa i źródło rozróżnienia miar funkcjonalnych.
+- WHO, [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health), materiał międzynarodowy w języku angielskim o kontekście funkcjonowania.
+- Wielka Brytania, NICE (2019), [NG127 – uzasadnienie zaleceń](https://www.nice.org.uk/guidance/ng127/chapter/Rationale-recommendations-for-adults-aged-over-16) i [NG128 – udar i TIA](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations); wiarygodne źródła zasad kierowania, nie scenariusze do wykonywania prób.
+- Polska, portal Pacjent.gov.pl (2020), [Udar? Reaguj szybko](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko), polska edukacja społeczeństwa, sposób przedstawiania alarmowych objawów i wezwania pomocy.
+- Czechy, publiczny portal NZIP (2021), [Cévní mozková příhoda: rehabilitace](https://www.nzip.cz/clanek/988-cevni-mozkova-prihoda-rehabilitace); artykuł czeskojęzyczny o rehabilitacji zespołowej i powrocie do codziennych aktywności. Nie służy wyznaczaniu progów w arkuszu.
+- USA, Stanford Medicine 25 (2014), [Gaits Examination](https://www.youtube.com/watch?v=FFki8FtaByw), anglojęzyczny film akademicki. Porównaj język opisu ruchu na stronie wydawcy z różnicą między opisem obserwacji a rozpoznaniem. Nie odtwarzaj pokazanych manewrów. Źródło instytucjonalne, ale nie procedura kliniczna dla słuchacza.
+
+Odnośniki sprawdzono 25 grudnia 2026 r. na poziomie dostępnych opisów stron; bez kopiowania nagrań ani sprawdzania każdej ich klatki. Nie wprowadzano niepotwierdzonych odnośników z innych regionów. Przegląd merytoryczny, weryfikacja licencji przed ewentualnym ponownym użyciem materiałów i próbny import Moodle pozostają otwarte.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Natural Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#02), University of Utah i współtwórcy, *Adult NeuroLogic Exam*. Sprawdzono indywidualną sekcję i angielski opis 4 grudnia 2026 r. W opisie odróżnij krok zwykły od warunków porównywania. Wariant tekstowy: przykład A–B i tabela w 16.9.3. Nie jest to polska norma tempa, wskazanie do próby ani próg samodzielności. Odtwarzanie, napisy i język ścieżki niesprawdzone; materiał podlinkowano bez kopiowania.⁴
