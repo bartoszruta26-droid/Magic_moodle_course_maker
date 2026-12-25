@@ -413,6 +413,139 @@ Oceniaj ruchy odpowiednie dla badanego stawu:
 
 Goniometr służy do pomiaru zakresu ruchu, jeśli osoba badająca zna pozycję wyjściową, osie i ramiona przyrządu. Wyniki należy interpretować z uwzględnieniem wieku, budowy ciała, bólu, wcześniejszych urazów i metody pomiaru. Nie należy porównywać wartości uzyskanych różnymi metodami bez zaznaczenia tej różnicy.
 
+
+#### 9.2a. 📐 Warsztat zapisu zakresu ruchu: pozycja zerowa, dwa końce przedziału i różnice pomiędzy zapisem czynnym a biernym
+
+**Czas:** 75–90 minut. **Materiały:** wyłącznie papierowy kątomierz, kartka z dwiema narysowanymi półprostymi, kalkulator lub tabela dostępna dla czytnika ekranu. Nie wykonujemy żadnych rzeczywistych badań stawów, nie poruszamy kończynami uczestników, nie wymuszamy pozycji, nie dokonujemy oceny bólu ani prób obciążeniowych. Wszystkie dane są wymyślone. Liczby nie są normami ani celami terapii. Lekcja uczy czytania i dokumentowania wyników, a nie techniki klinicznego pomiaru lub leczenia.
+
+##### 🎯 Cele kształcenia
+
+Uczestnik rozróżnia kąt położenia od szerokości dostępnego zakresu ruchu; potrafi odczytać dwa krańce na osi kątowej; rozumie, dlaczego potrzebna jest definicja zera i kierunku dodatniego; oblicza szerokość przedziału oraz zmianę jego końców w kolejnych fikcyjnych zapisach. Poprawnie rozdziela ruch czynny i bierny, stronę ciała oraz kontekst pomiaru, nie wyprowadza rozpoznania z samej różnicy zakresów. Uczy się także dokumentować brak pomiaru i oceniać granice porównania raportów wykonanych w różnych warunkach.
+
+##### 📚 Dlaczego mierzymy przedział, a nie tylko pojedynczą liczbę?
+
+Ruchomość stawu jest jedną z cech układu kostno-stawowego, która może mieć znaczenie dla codziennego funkcjonowania. W endokrynologii obraz narządu ruchu może zmieniać się pod wpływem wieloczynnikowych procesów obejmujących kość, mięśnie, tkanki okołostawowe oraz układ nerwowy. Zmiana zakresu ruchu nie jest swoista dla określonego zaburzenia hormonalnego. Opis fizykalny stanowi część szerszej oceny, a wnioskowanie o chorobie wymaga uwzględnienia innych danych przez właściwy zespół kliniczny.
+
+Goniometria to pomiar kąta. W idealnym dwuwymiarowym modelu przedstawiamy ruch dwóch sztywnych elementów względem siebie. Rzeczywisty staw i otaczające tkanki nie zawsze zachowują się jak pojedynczy zawias: mogą występować translacje, ruch w wielu płaszczyznach i ruchy towarzyszące innych segmentów. Zapis kąta opisuje zatem parametr określonej metody pomiarowej, nie wyczerpuje informacji o ruchu. Także fizyczne odczyty z różnych przyrządów i metod nie muszą być bezpośrednio porównywalne.
+
+W badaniach nad zakresem ruchu często rozpatruje się pozycję odniesienia i dwa skrajne położenia. Można je zapisywać jako współrzędne na osi kątowej albo stosować konwencje kliniczne, w tym zapis neutralnego zera czy SFTR. Każdy zapis wymaga zrozumienia kierunków, płaszczyzny i konwencji znaków. Litery SFTR reprezentują określone płaszczyzny lub rodzaje ruchu zgodnie z konwencją ortopedyczną. W materiałach edukacyjnych Politechniki Rzeszowskiej znajduje się omówienie tej metody. Nie należy jednak konwertować automatycznie zapisów z różnych systemów tylko dlatego, że zawierają liczbę zero.
+
+W tej lekcji stosujemy uproszczoną **oś podpisaną** wyłącznie dla fikcyjnego papierowego zawiasu. Kierunek w stronę umownego zgięcia to wartości dodatnie, w stronę przeciwną to wartości ujemne. Zero to narysowana pozycja odniesienia, niekoniecznie pozycja, którą zawias osiąga w danym przykładzie. Taka oś jest autorską konwencją rachunkową, nie twierdzeniem, że wszystkie dokumentacje kliniczne używają tych samych znaków lub kolejności. Zapis zakresu w rzeczywistym raporcie musi zachować jego oryginalną konwencję. Jeżeli jest niejasna, prosimy o wyjaśnienie zamiast odgadnięcia.
+
+Badanie referencyjne CDC dotyczące ruchomości stawów (archiwalny opis) wykorzystywano do porównania z określoną populacją. Oryginalna praca Soucie i współautorów z 2011 r. opisuje różnice wartości referencyjnych zależne od wieku i płci. To przypomnienie, że wartości referencyjne zależą od populacji oraz metody, nie są uniwersalnymi celami dla każdej osoby. Badanie dokładności i rzetelności metod goniometrii kolana opublikowane w 2018 r. zwraca uwagę na różnice metod pomiarowych i ich niepewność. Nie używamy tutaj liczb z tych badań jako klinicznych progów; wspierają one zasadę ostrożnej interpretacji.
+
+##### 🔎 Słownik metadanych pomiaru
+
+| Pole | Co opisuje | Dlaczego ma znaczenie |
+|---|---|---|
+| Segment i strona | np. lewy zawias umownego kolana | nie mieszamy różnych stawów lub stron |
+| Ruch i płaszczyzna | w tym modelu kąt zgięcia/wyprostu | liczby innych ruchów nie są zamienne |
+| Typ wyniku | czynny, bierny albo nieustalony | są to odrębne warunki uzyskania danych |
+| Punkt odniesienia | jawnie określona pozycja 0° | pozwala przypisać znak i kierunek |
+| Krańce | minimalna i maksymalna współrzędna | ich różnica określa szerokość zakresu |
+| Metoda i jakość | kod metody, warunki, status wyniku | decydują o dopuszczalności porównania |
+| Brak danych | jawnie oznaczony nieuzyskany wynik | nie może być zastąpiony zerem |
+
+Czynny zakres ruchu obejmuje ruch uzyskany dzięki aktywności osoby w określonym badaniu, a bierny — w badaniu wykonywanym przy działaniu zewnętrznym zgodnie z kwalifikacjami osoby badającej. Różnice tych zapisów nie są prostą miarą „siły”. Mogą mieć znaczenie różne warunki, kontrola ruchu, ból, opór tkanek, sposób pomiaru lub inne czynniki. W kursie nie próbujemy rozstrzygać, jaki mechanizm odpowiada za konkretną różnicę. Korzystamy z otrzymanych kart, nie próbujemy uzyskać dodatkowego zakresu u osoby.
+
+##### 🗺️ Diagram kontroli zapisu
+
+```mermaid
+flowchart TD
+A["Raport zakresu ruchu"] --> B{"Znana strona, staw i typ ruchu?"}
+B -->|nie| C["Nieporównywalny zapis"]
+B -->|tak| D{"Znane zero i kierunek kątów?"}
+D -->|nie| C
+D -->|tak| E["Zapisz oba końce przedziału"]
+E --> F["Oblicz szerokość przedziału"]
+F --> G{"Warunki porównywalne?"}
+G -->|tak| H["Porównaj każdy koniec i szerokość"]
+G -->|nie| I["Oddziel serie i opisz ograniczenia"]
+H --> J["Opis bez ustalania etiologii"]
+I --> J
+C --> J
+```
+
+**Tekst alternatywny:** sprawdzamy, czy opis wskazuje staw, stronę i typ ruchu, a następnie zero i kierunek liczenia kątów. Jeżeli definicje są znane, zapisujemy oba końce przedziału i obliczamy jego szerokość. Tylko porównywalne warunki umożliwiają zestawienie zmian, przy czym porównujemy końce i szerokość osobno. W pozostałych sytuacjach oddzielamy serie i opisujemy ograniczenie. Nie wnioskujemy o przyczynie chorobowej.
+
+##### 🧩 Przykład rozwiązany krok po kroku
+
+W modelu rysujemy oś, na której po lewej od zera znajdują się ujemne współrzędne kątowe, a po prawej dodatnie. Przedział od a do b oznacza zestaw współrzędnych między nimi. Jego szerokość w stopniach wynosi b−a, przy czym a≤b. Nie obracamy żadnej kończyny: wszystkie liczby są przyjęte arbitralnie, aby pokazać działania na liczbach ze znakiem.
+
+| Karta | Umowny staw i strona | Rodzaj zapisu | a | b | Warunki |
+|---|---|---|---:|---:|---|
+| W1 | zawias lewy | czynny | +15° | +105° | metoda A |
+| W2 | zawias lewy | bierny | +5° | +115° | metoda A |
+| W3 | zawias lewy | czynny | +5° | +105° | metoda A, późniejszy termin |
+| W4 | zawias prawy | czynny | −5° | +85° | metoda A |
+| W5 | zawias lewy | nieokreślony | — | +120° | metoda B, zero nieustalone |
+| W6 | zawias lewy | czynny | — | — | pomiar przerwany |
+
+**Krok 1 — szerokość przedziału W1.** Dolna współrzędna +15° oznacza, że w tym abstrakcyjnym modelu zakres nie obejmuje zera. Górna +105° opisuje inny koniec. Szerokość wynosi 105−15=90°. Zapis „zakres 105°” pomija dolny kraniec i jest błędny, jeśli dotyczy szerokości. Liczba 105° jest tutaj współrzędną pozycji skrajnej, a nie całkowitym ruchem między końcami.
+
+**Krok 2 — oddzielenie ruchów czynnego i biernego.** W2 obejmuje przedział od +5° do +115°, szerokość 110°. Różnica szerokości W2−W1 wynosi 20°. Możemy dodatkowo opisać, że dolny kraniec różni się o −10°, a górny o +10° względem W1. Taki opis odtwarza dane. Nie stwierdzamy, że osoba uzyskałaby określony procent poprawy dzięki ćwiczeniom, że przyczyna wynika z mięśni albo że należy zwiększyć zakres ruchu biernego. Wyniki są wyłącznie fikcyjne, zaś rzeczywiste wartości czynne i bierne wymagają odrębnych metod oceny.
+
+**Krok 3 — porównanie W3 z W1.** W3 ma szerokość 105−5=100°, czyli o 10° więcej niż W1. Dolny kraniec przesunął się w kierunku wartości mniejszych o 10°, a górny pozostał równy +105°. Różnica szerokości nie pochodzi z większej wartości skrajnego zgięcia. To przybliża istotę dokumentowania dwóch końców: sama zmiana szerokości nie lokalizuje, która część przedziału się zmieniła. Nie wiemy, czy rzeczywista zmiana o podobnej wartości przekraczałaby błąd pomiarowy ani czy miałaby znaczenie funkcjonalne.
+
+**Krok 4 — odmienna strona, identyczna szerokość.** W4 ma szerokość 85−(−5)=90°, tak jak W1. Przedział W4 obejmuje zero, a W1 nie. Oba przedziały są przesunięte względem siebie o 20°, chociaż ich szerokości są identyczne. Nie można zatem opisać ich jako jednakowego położenia ani wywnioskować, że obie strony mają identyczne cechy funkcjonalne. Sama różnica między stronami nie stanowi też rozpoznania.
+
+**Krok 5 — braki danych.** W5 nie ma dolnego końca ani ustalonego zera i rodzaju pomiaru. Nie da się wyznaczyć szerokości bez dodatkowej informacji. W6 nie ma wartości liczbowych, dlatego nie wpisujemy 0° jako wyniku. Nie używamy też wcześniejszego pomiaru W1 jako domyślnej aktualnej wartości. Brak danych może dotyczyć dostępności dokumentu albo samego uzyskania wyniku; w tej karcie źródło opisuje przerwanie. Przyczyna przerwania nie została podana, więc jej nie dopisujemy.
+
+**Wzorcowa notatka:** „Fikcyjna karta W1: zawias lewy, czynny, metoda A, zakres współrzędnych +15° do +105°, szerokość 90°, zero i znak według definicji ćwiczenia. W3: +5° do +105°, szerokość 100°, zmiana dolnego krańca −10°, górnego 0°. W2 (bierny) i W4 (strona prawa) pozostają odrębne. W5 nieporównywalny ze względu na brak metadanych, W6 brak odczytu.” Taka notatka zachowuje rozumowanie, materiał wejściowy i sposób obliczenia bez przypisywania przyczyn klinicznych.
+
+##### 🔄 Model geometryczny: dwie skale tego samego rysunku
+
+Narysujmy na kartce dwie półproste wychodzące z jednego punktu. W umownej konwencji X współrzędną pierwszego położenia zapisano +20°, drugiego +100°. W konwencji Y definicja współrzędnej jest odwrócona: y=180°−x. Pierwsze położenie odpowiada zatem wartości +160°, drugie +80°. Przy porządkowaniu zakresu w Y dolna współrzędna wynosi 80°, górna 160°, szerokość 160−80=80°. W konwencji X również 100−20=80°. Fizyczny ruch papierowego ramienia nie musi się zmienić, mimo innych wartości liczbowych.
+
+Ćwiczenie objaśnia, dlaczego znak i zero są niezbędne do porównania skrajnych położeń. Nie oznacza, że wszystkie zapisy goniometryczne można przekształcić wzorem 180−x. Przykład dotyczy wyłącznie jawnie zdefiniowanej transformacji na papierze. Rzeczywista dokumentacja może stosować inny układ, kolejność kierunków lub zapis trzech wartości. Jeżeli nie znamy reguły przejścia, porównanie dwóch liczb może być pozornie matematycznie poprawne, ale nie odnosić się do porównywalnych położeń.
+
+##### ⚠️ Różnica liczb a zmiana funkcjonalna
+
+Rzeczywiste pomiary mogą zależeć od warunków, w tym pozycji, doboru metody oraz osoby badającej. Dlatego nie wolno wnioskować o zmianie biologicznej tylko z zaokrąglonego kąta różniącego się o kilka stopni. Dwie wartości 91° i 93° mają arytmetyczną różnicę 2°, ale nie jest to dowód, że zmiana przekracza niepewność pomiarową. Nie ustalamy w modelu progu „istotnej zmiany” dla każdego stawu. Wartość minimalnej wykrywalnej zmiany, jeżeli jest dostępna, zależy od protokołu, populacji i źródła danych. Znaczenie odczuwalne przez osobę oraz rzeczywiste funkcjonowanie to dodatkowe pytania.
+
+W endokrynologicznej ocenie narządu ruchu dokumentacja powinna zachować ograniczenia związane z dostępnością, wcześniejszymi urazami, dolegliwościami lub innymi informacjami źródłowymi. Uczestnik nie wymusza ruchu na osobie, która nie może lub nie chce go wykonać. Oznaczenie „nie badano” jest prawidłowe, kiedy badanie nie było wskazane, bezpieczne lub możliwe. Nie jest ono równoznaczne ani z wynikiem prawidłowym, ani z zerową ruchomością. W rzeczywistej sytuacji niepokojące nowe objawy wymagają kompetentnej oceny, której nie zastępuje analiza papierowa. Dostępny opis funkcji nie powinien zostać odrzucony tylko dlatego, że nie uzyskano pomiaru goniometrycznego.
+
+##### ✍️ Zadania samodzielne
+
+1. Fikcyjna karta J obejmuje przedział od +12° do +92°, a karta K, z tym samym zadeklarowanym warunkiem, od +2° do +87°. Oblicz szerokości obu przedziałów oraz zmiany dolnego końca, górnego końca i szerokości. Czy większa szerokość oznacza większą wartość obu końców?
+2. Karta P zawiera przedział od −8° do +72°, a karta Q od +4° do +84°. Oblicz szerokości i oceń, czy oba obejmują zero. Wyjaśnij różnicę między jednakową szerokością a jednakowym przedziałem.
+3. Na umownej osi X wartość a wynosi +30°, a b +110°. Na osi Y zachodzi jawna zależność y=180°−x. Podaj oba uporządkowane krańce na Y i szerokość. Czy można użyć tej transformacji dla rzeczywistej karty o nieznanej konwencji?
+4. Dokument zawiera zapis czynny +10° do +100°, zapis bierny „nie wykonano”, a z kolejnej daty tylko liczbę „105”, bez jednostki, strony i typu ruchu. Ułóż notatkę wyróżniającą dostępny zakres, nieuzyskane dane oraz ograniczenie porównania.
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. **2 pkt:** J: 92−12=80°, K: 87−2=85°, dolny kraniec −10°, górny −5°, szerokość +5°. Punkt za szerokości i drugi za końce i wniosek: wzrost szerokości nie wymaga wzrostu wartości obu końców.
+2. **2 pkt:** P: 72−(−8)=80°, Q: 84−4=80°. P obejmuje zero, Q nie. Punkt za obliczenia, drugi za rozróżnienie.
+3. **2 pkt:** końce Y: 150° i 70°, po uporządkowaniu 70° do 150°, szerokość 80°. Punkt za liczby, drugi za ograniczenie: transformacja obowiązuje tylko w podanej konwencji.
+4. **2 pkt:** „Dostępny zapis czynny od +10° do +100°, szerokość 90° według jawnie przyjętej osi modelu. Ruchu biernego nie oceniono; kolejny zapis 105 ma nieustalone jednostkę, stronę, typ i konwencję, nie można go porównać.” Punkt za poprawny opis pierwszej karty, drugi za opis braków i zakaz nieuzasadnionego porównania.
+
+Próg 7–8 pkt oznacza poprawne opanowanie analizy modelu; 5–6 pkt wskazuje potrzebę przećwiczenia znaków i mianowników, 0–4 pkt — ponownego opracowania przykładu z nauczycielem. Nie jest to ocena zdrowia ani kompetencji zawodowych. Dla dostępności można używać zapisu tabelarycznego i kalkulatora zamiast rysowania; nie oceniamy sprawności manualnej, wzroku ani szybkości.
+
+##### 📖 Słownik i podsumowanie
+
+- **Goniometria:** pomiar kąta z wykorzystaniem zdefiniowanej metody i odniesienia.
+- **Neutralne zero:** określona pozycja odniesienia, nie założenie o możliwości jej osiągnięcia.
+- **Kraniec przedziału:** współrzędna skrajnego położenia według danej konwencji.
+- **Szerokość przedziału:** różnica górnej i dolnej współrzędnej.
+- **Zakres czynny/bierny:** osobne warunki oceny ruchomości, nie wymienne etykiety liczbowe.
+- **Brak wyniku:** jawne oznaczenie, że wartości nie uzyskano lub nie ma jej w dostępnym materiale.
+
+Przy ocenie funkcji kostno-stawowej należy rozumieć, co dokładnie opisano: stronę, ruch, pozycję odniesienia, krańce i warunki. Jednakowa szerokość przedziału nie gwarantuje jednakowego położenia, a poprawny rachunek nie jest diagnozą. Wątpliwości dotyczące danych pozostają częścią dokumentacji.
+
+##### 🌐 Źródła i materiały uzupełniające
+
+**Nauka i instytucje:** CDC, [Normal Joint Range of Motion Study, archiwalny opis](https://archive.cdc.gov/www_cdc_gov/ncbddd/jointrom/index.html), zakres populacyjnych danych referencyjnych; Soucie i wsp., [Range of motion measurements: reference values and a database for comparison studies, 2011](https://onlinelibrary.wiley.com/doi/full/10.1111/j.1365-2516.2010.02399.x), badanie pierwotne; [Accuracy and reliability of knee goniometry methods, 2018](https://esskajournals.onlinelibrary.wiley.com/doi/10.1186/s40634-018-0161-5), analiza metod; Politechnika Rzeszowska, [Podstawy biomechaniki, instrukcja dydaktyczna 2024](https://ewpol.v.prz.edu.pl/download/bkDEwcLBlvdQtsZg09PlsPNU0kGB41FgsBBSccZ11OQXA1DCwrA0MyTClSHjsAREgOWw%2CUrInkxCTAxGGIdfTYcOzc5dyZlex8HZSwsIgdpJ3Z_b0V1Pw/p_b_projekt_2024_2_instrukcja.pdf), omówienie SFTR. Nie jest to walidacja autorskiej osi papierowej.
+
+**Media instytucjonalne:** adresy i dostępne opisy sprawdzono 25.12.2026 bez odtwarzania lub pobierania nagrań. Porównujemy terminologię i sposób opisu pomiarów, nie odtwarzamy pokazywanych technik na ludziach.
+
+- 🇵🇱 Zintegrowana Platforma Edukacyjna, zespół Politechniki Łódzkiej i Uniwersytetu Medycznego w Poznaniu, [Metody diagnostyczne w masażu](https://zpe.gov.pl/a/metody-diagnostyczne-w-masazu/D11TNqLzA), po polsku, data publikacji nieustalona; materiały filmowe dotyczące m.in. terminologii zakresu ruchów.
+- 🇨🇿 Czeska politechnika w Pradze, program FRVŠ 2278-2012-F3-d, [Fyzioterapie – Vyšetřovací metody: Goniometrie](https://www.youtube.com/watch?v=8jefxIyASmA), film czeskojęzyczny, 2013. Kontekst edukacyjny porównania położeń kątowych.
+- 🇧🇷 Uniwersytet w São Paulo, e-Aulas, [Goniometria do Joelho 1](https://eaulas.usp.br/portal/video?idItem=8890), język portugalski, data nieustalona. Materiał uczelniany pokazujący kontekst oceny narządu ruchu; licencja nie pozwala na kopiowanie nagrania.
+- 🇬🇧 Manchester Metropolitan University, [Goniometry – Measurement of range of movement](https://mmutube.mmu.ac.uk/media/Goniometry%2B-%2BMeasurement%2Bof%2Brange%2Bof%2Bmovement/1_1fis5v90), angielski film uczelniany, data nieustalona.
+
+W tym przebiegu nie dodawano niesprawdzonych materiałów słowackich, rosyjskojęzycznych, chińskich ani z pozostałych regionów. Zasoby wizualne nie zastępują odpowiedniego szkolenia zawodowego; uczestnik rozwiązuje ćwiczenia bez oglądania filmu i bez wykonywania badania.
+
+
 ### 9.3. Obrzęk i wysięk
 
 Obrzęk może dotyczyć całej kończyny, tkanek podskórnych, kaletki lub samego stawu. Wysięk stawowy oznacza zwiększenie ilości płynu w jamie stawowej. Cechami sugerującymi wysięk mogą być:
