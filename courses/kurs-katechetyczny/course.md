@@ -1529,7 +1529,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.11. Historia katechumenatu
 - Plik: `26_11_historia_katechumenatu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (537 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](26_11_historia_katechumenatu.md)
 
 #### 26.12. Rozwój obrzędu chrztu dzieci i dorosłych
 - Plik: `26_12_rozwoj_obrzedu_chrztu_dzieci_i_doroslych.md`
