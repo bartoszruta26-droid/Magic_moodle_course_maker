@@ -3097,7 +3097,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.8. Ustanowienie posługi pojednania
 - Plik: `52_08_ustanowienie_poslugi_pojednania.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_08_ustanowienie_poslugi_pojednania.md)
 
 #### 52.9. Władza odpuszczania grzechów w tradycji apostolskiej
 - Plik: `52_09_wladza_odpuszczania_grzechow_w_tradycji_apostolskiej.md`
