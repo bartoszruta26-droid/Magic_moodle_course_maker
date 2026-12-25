@@ -3448,7 +3448,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.5. Odróżnianie stanowczości od gniewu wadliwego
 - Plik: `59_05_odroznianie_stanowczosci_od_gniewu_wadliwego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](59_05_odroznianie_stanowczosci_od_gniewu_wadliwego.md)
 
 #### 59.6. Odróżnianie odpoczynku od zaniedbania
 - Plik: `59_06_odroznianie_odpoczynku_od_zaniedbania.md`
