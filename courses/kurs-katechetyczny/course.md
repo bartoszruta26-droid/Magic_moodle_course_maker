@@ -2264,7 +2264,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.14. Rozeznawanie darów bez przypisywania sobie nieomylności
 - Plik: `38_14_rozeznawanie_darow_bez_przypisywania_sobie_nieomylnosci.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_14_rozeznawanie_darow_bez_przypisywania_sobie_nieomylnosci.md)
 
 ### Rozdział 39. Formacja sumienia i charakteru
 - Plik: `39_00_formacja_sumienia_i_charakteru.md`
