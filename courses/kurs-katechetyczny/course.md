@@ -3022,7 +3022,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.2. Prorockie wezwanie do nawrócenia
 - Plik: `52_02_prorockie_wezwanie_do_nawrocenia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_02_prorockie_wezwanie_do_nawrocenia.md)
 
 #### 52.3. Psalm 51 jako modlitwa pokutna
 - Plik: `52_03_psalm_51_jako_modlitwa_pokutna.md`
