@@ -242,7 +242,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.7. Kazanie na Górze jako fundament etyki chrześcijańskiej
 - Plik: `04_07_kazanie_na_gorze_jako_fundament_etyki_chrzescijanskiej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (537 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](04_07_kazanie_na_gorze_jako_fundament_etyki_chrzescijanskiej.md)
 
 #### 4.8. Przykazanie miłości Boga i bliźniego
 - Plik: `04_08_przykazanie_milosci_boga_i_blizniego.md`
