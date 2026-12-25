@@ -232,7 +232,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.5. Narodzenie i życie Syna Bożego
 - Plik: `04_05_narodzenie_i_zycie_syna_bozego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (605 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](04_05_narodzenie_i_zycie_syna_bozego.md)
 
 #### 4.6. Publiczna działalność nauczycielska i uzdrowicielska
 - Plik: `04_06_publiczna_dzialalnosc_nauczycielska_i_uzdrowicielska.md`
