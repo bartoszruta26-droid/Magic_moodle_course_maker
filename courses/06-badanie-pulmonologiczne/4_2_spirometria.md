@@ -71,6 +71,113 @@ Ocena jakości nie jest oceną zdrowia płuc. W standardzie technicznym ATS/ERS 
 
 **Ćwiczenie:** w [karcie jakości serii](materialy/4_2_karta_jakosci_serii.csv) wskaż, dla którego parametru i zestawu nadano literę. Przepisz jedno błędne zdanie z raportu, dodając ograniczenie, np. „Dla FVC w serii po leku nie uzyskano użytecznej wartości”. Przykłady nie odtwarzają pełnej tabeli ATS/ERS ani nie zastępują odrębnych kryteriów dla małych dzieci. O dalszej interpretacji rzeczywistego raportu decyduje uprawniony zespół zgodnie z lokalną procedurą.
 
+#### 4.2.B.1. 📊 Pogłębienie: liczba akceptowalnych wartości i rozstęp dwóch najwyższych to dwa odrębne warunki
+
+**Cel praktyczny:** na podstawie fikcyjnego, gotowego raportu uczestnik potrafi odtworzyć logikę stopnia jakości serii według wskazanej wersji standardu, obliczyć różnicę między dwiema najwyższymi akceptowalnymi wartościami i wyjaśnić, dlaczego poprawna litera nie jest wynikiem rozpoznania choroby. Ograniczamy się do kart dorosłych i technicznego odczytu danych już zakwalifikowanych przez fikcyjną pracownię. Nie wykonujemy rzeczywistych manewrów spirometrycznych, nie podajemy leków i nie ustalamy liczby prób, które powinna wykonać konkretna osoba.
+
+##### 1. Dwie różne osie jakości
+
+Akceptowalność opisuje zgodność pojedynczego wyniku danego parametru z przewidzianymi kryteriami technicznymi. Powtarzalność umożliwia ocenę zgodności wartości uzyskanych w ramach zdefiniowanego zestawu prób. Ta sama wartość liczbowa może być obecna w dwóch manewrach, lecz różnica zero nie świadczy automatycznie o spełnieniu kryteriów akceptowalności. Pracownia analizuje poszczególne wyniki, a klasyfikacja całej serii korzysta z tych ustaleń.
+
+Przedstawmy to na modelu papierowym. Instruktor przekazuje dwie liczby 3,00 l i 3,00 l. Obok zapisuje, że żadna z dwóch wartości nie jest akceptowalna, ale jedna została oznaczona jako użyteczna. Możemy wykonać czysto matematyczne odejmowanie: 3,00 − 3,00 = 0,00 l. Nie jest ono jednak obliczeniem powtarzalności dwóch najwyższych akceptowalnych wartości, ponieważ takich wartości w przykładzie nie ma. W standardzie ATS/ERS 2019 [1, tabela 10] kategoria U opisuje brak akceptowalnych wartości przy co najmniej jednej użytecznej. Uczestnik nie może zamienić tej kategorii na A na podstawie zbieżnych liczb.
+
+Z kolei wyobraźmy sobie trzy wartości tego samego parametru uznane za akceptowalne: 2,50 l, 2,30 l i 1,98 l. Różnica dwóch najwyższych wynosi 0,20 l. Rozstęp między największą i najmniejszą wynosi 0,52 l. Nie są to te same wielkości. Klasyfikacja z tabeli 10 standardu wykorzystuje różnicę dwóch najwyższych akceptowalnych wartości, a nie rozstęp całej serii, średnią lub odchylenie standardowe. W tym modelu kategoria dla dorosłych wynosi C, jeżeli wszystkie wartości są dokładne i prawidłowo przypisane do tego samego zestawu i parametru.
+
+Obie osie jakości, liczebność akceptowalnych wartości oraz różnica dwóch najwyższych, współtworzą ocenę. Wysoka liczba zapisanych manewrów nie zastępuje odpowiedniej kwalifikacji. Dwie akceptowalne wartości nie stają się trzema tylko dlatego, że istnieje trzecia liczba w raporcie. Wartość użyteczna nie staje się akceptowalna dlatego, że wygląda podobnie do wartości akceptowalnej.
+
+##### 2. Jak czytać kategorie jakości, nie traktując ich jako skali zdrowia?
+
+W odniesieniu do dorosłych standard ATS/ERS 2019 określa kategorie A–E oraz U i F. Kategorie A i B łączą odpowiednią zgodność dwóch największych akceptowalnych wartości z różną liczebnością: co najmniej trzy przy A i dokładnie dwie przy B. W obu przypadkach granicą różnicy jest 0,150 l. Gdy przynajmniej dwie akceptowalne wartości różnią się o więcej niż 0,150 l, kategoria C obejmuje różnice nie większe niż 0,200 l, natomiast D różnice większe niż 0,200 l i nie większe niż 0,250 l. Kategoria E obejmuje w tym standardzie także sytuację z jedną akceptowalną wartością albo z co najmniej dwiema, ale różnicą przekraczającą 0,250 l. Przy braku akceptowalnych wartości rozróżnia się U i F zależnie od istnienia wartości użytecznej [1, tabela 10].
+
+Nie utożsamiamy kategorii E przy jednej wartości z bardzo dużą różnicą. W pierwszej sytuacji różnica dwóch najwyższych akceptowalnych wartości nie istnieje w dostępnych danych. W drugiej możemy ją obliczyć i wskazać przekroczenie granicy. Ta sama litera opisuje więc dwie odmienne sytuacje techniczne, które warto doprecyzować w komentarzu. Nie przypisujemy w żadnym przypadku przyczyny trudności; ustalenie przyczyny nie wynika z liter.
+
+Nie należy kodować liter A–F/U jako liczb od 1 do 7 w celu wyliczenia średniej „sprawności płuc”. Nawet jeżeli kategorie są uporządkowane w celu opisu jakości technicznej, odległości między nimi nie odpowiadają równym zmianom funkcji płuc. Litera U oznacza istnienie użytecznego, ale nie akceptowalnego wyniku, zamiast kolejnego etapu choroby. Litera F nie jest wartością FEV₁ ani FVC równą zero. Oznacza brak wartości spełniającej odpowiednią kategorię użyteczności lub akceptowalności.
+
+Dokument ATS/ERS 2019 podkreśla, że wyniki niższej jakości mogą nadal nieść informację kliniczną wymagającą właściwej oceny. Nie należy mechanicznie odrzucać wszystkich liter innych niż A, ani automatycznie traktować wyniku z kategorią A jako prawidłowego. W naszej pracowni nie dokonujemy klinicznego wyboru ani interpretacji wyniku konkretnej osoby.
+
+##### 3. Rozwiązany przykład — obliczenie czterech ocen z dwóch zestawów
+
+Instruktor przedstawia karty fikcyjnego raportu dorosłego. Oznaczenia „Ak” i „Uż” nadano wcześniej na potrzeby przykładu. Karta nie zawiera krzywych, instrukcji wykonywania manewru, kryteriów rozpoczęcia lub zakończenia, ani opisu leków. Nie wolno samodzielnie zmieniać kwalifikacji. Dane służą wyłącznie do nauki rozumienia zestawu.
+
+| Zestaw | Parametr | Wartości akceptowalne (l) | Użyteczna, lecz nieakceptowalna wartość (l) |
+|---|---|---|---|
+| Przed | FEV₁ | 2,40; 2,27; 2,10 | — |
+| Przed | FVC | 3,50; 3,32 | 3,65 |
+| Po | FEV₁ | 2,48; 2,31; 2,29 | — |
+| Po | FVC | 3,58 | 3,70 |
+
+Najpierw wyznaczamy grupy. Istnieją dwa parametry oraz dwa zestawy, co daje cztery odrębne oceny. Wynik FVC nie może przejąć oceny FEV₁, a seria po nie może przejąć wartości z serii przed.
+
+- FEV₁ przed: trzy wartości akceptowalne, różnica 2,40 − 2,27 = 0,13 l. Według przyjętej tabeli mamy kategorię A.
+- FVC przed: dwie wartości akceptowalne, różnica 3,50 − 3,32 = 0,18 l. Kategoria C. Wartość 3,65 l jest jedynie użyteczna w fikcyjnej karcie; nie zwiększa liczby akceptowalnych wartości, nie zastępuje największej akceptowalnej FVC.
+- FEV₁ po: trzy wartości akceptowalne, różnica 2,48 − 2,31 = 0,17 l. Kategoria C. Większa liczba akceptowalnych wartości w porównaniu z inną kartą nie przesądza o A, jeśli różnica dwóch najwyższych przekracza właściwą granicę.
+- FVC po: jedna wartość akceptowalna, więc kategoria E. Nie obliczamy różnicy z wartości użytecznej 3,70 l, ponieważ nie ma dwóch akceptowalnych wartości.
+
+Właściwy zapis modelu brzmi: „Ocena techniczna FEV₁ przed: A, FVC przed: C; FEV₁ po: C, FVC po: E (jedna akceptowalna wartość)”. Nie piszemy „cały wynik A” ani „zdrowie płuc po badaniu pogorszyło się do E”. Nie obliczamy odpowiedzi na lek z liter i nie wydajemy zalecenia powtarzania badania.
+
+Warto zauważyć, że gdyby uczeń błędnie włączył do grupy akceptowalnych wartości również FVC 3,65 l, otrzymałby trzy liczby, a różnica dwóch najwyższych wyniosłaby 3,65 − 3,50 = 0,15 l. To dałoby pozorną kategorię A. Taka poprawa oceny byłaby wyłącznie efektem nieuprawnionej zmiany kwalifikacji danych, a nie poprawy jakości. Właśnie dlatego liczbę i różnicę oblicza się dopiero po ustaleniu zakresu wartości.
+
+Wszystkie liczby w ćwiczeniu traktujemy jako dokładne dane podane przez autora. Rzeczywiste wydruki mogą prezentować wartości zaokrąglone. Uczeń nie zmienia oceny pracowni na podstawie przeliczenia bliskiego granicy z dwóch skróconych liczb. W razie wątpliwości formułuje pytanie o precyzję danych źródłowych i sposób oceny.
+
+##### 4. Wersja standardu jest częścią znaczenia litery
+
+Niektóre starsze raporty mogą odwoływać się do stanowiska ATS z 2017 r. dotyczącego standardowego raportu badań funkcji płuc, a nie do standardu technicznego ATS/ERS 2019. W tabeli 1 stanowiska z 2017 r. nie przewidziano kategorii U, a kategoria F odnosi się do braku akceptowalnych prób [3]. W tabeli 10 standardu z 2019 r. rozróżnienie między U i F zależy również od istnienia wartości użytecznych. Nie można zatem wnioskować, że litera F w starszym wydruku ma dokładnie ten sam zakres co F w nowszym raporcie.
+
+Wartość litery należy czytać wraz z nazwą parametru, zestawem, wiekiem lub właściwą grupą kryteriów i wersją standardu. Jeżeli raport archiwalny nie podaje informacji o użytej klasyfikacji, nie przeliczamy go w nową kategorię na podstawie samej litery. Jeżeli procedura miejscowa określa dodatkowe zasady, rzeczywiste ustalenia pozostają po stronie kompetentnej pracowni. W tym ćwiczeniu nie rekonstruujemy starszych danych, nie ustawiamy urządzeń i nie modyfikujemy raportów klinicznych.
+
+W standardzie z 2019 r. odrębne kryteria dotyczą dzieci do ukończenia 6. roku życia. Nie stosujemy ich w przykładzie, który został jawnie określony jako dotyczący osoby dorosłej. Uczeń powinien jednak umieć zwrócić uwagę na brak wieku lub brak wskazania konkretnej grupy kryteriów zamiast automatycznie przenosić wartości między populacjami.
+
+```mermaid
+flowchart TD
+ A["Gotowa karta spirometrii"] --> B["Ustal parametr, zestaw i wersję standardu"]
+ B --> C["Odczytaj kwalifikację wartości"]
+ C --> D{"Czy istnieją wartości akceptowalne?"}
+ D -->|Tak| E["Zlicz je i porównaj dwie największe, jeśli są dwie"]
+ D -->|Nie| F["Sprawdź, czy podano wartość użyteczną"]
+ E --> G["Odczytaj kategorię według właściwej tabeli"]
+ F --> G
+ G --> H["Oddziel jakość techniczną od wniosku klinicznego"]
+```
+
+**Tekst alternatywny:** w gotowym raporcie najpierw ustala się parametr, zestaw i wersję standardu. Następnie odczytuje się wcześniej nadaną kwalifikację wartości. Jeśli istnieją akceptowalne wartości, zlicza się je i, gdy są co najmniej dwie, oblicza różnicę dwóch najwyższych. Jeśli nie, sprawdza się, czy podano wartość użyteczną. Kategorię odczytuje się według właściwej tabeli. Żadna litera nie jest samodzielnym rozpoznaniem klinicznym.
+
+##### 5. 📝 Ćwiczenia samodzielne
+
+Zalecane 25–30 minut. Wszystkie karty dorosłych zawierają wyłącznie dane syntetyczne. Nie ma właściwego badania do wykonania.
+
+**B1.** Trzy akceptowalne wartości FEV₁ wynoszą 2,73; 2,57 i 2,20 l. Oblicz różnicę dwóch najwyższych i rozstęp całej grupy. Wskaż, której wielkości używa tabela 10 standardu 2019, i odczytaj literę z powyższych zasad.
+
+**B2.** FVC zawiera dwie akceptowalne wartości 3,28 i 3,05 l oraz jedną wartość użyteczną 3,40 l. Oblicz różnicę, liczbę akceptowalnych wartości i kategorię. Uzasadnij, dlaczego nie wolno włączać 3,40 l do obliczenia tej różnicy.
+
+**B3.** W zestawie P istnieje jedna akceptowalna wartość FEV₁. W zestawie Q nie ma żadnej akceptowalnej, ale jest jedna użyteczna. W R brak zarówno akceptowalnych, jak i użytecznych. Przypisz kategorie według 2019 r. i wyjaśnij różnicę między brakiem akceptowalnej wartości a brakiem możliwości obliczenia różnicy dwóch najlepszych.
+
+**B4.** Dwa wydruki zawierają literę F: starszy wskazuje stanowisko ATS 2017, nowszy standard ATS/ERS 2019. Nie ma danych o akceptowalności i użyteczności poszczególnych prób. Czy można traktować obie litery jako w pełni równoważne? Sformułuj jedno neutralne pytanie do fikcyjnej pracowni.
+
+##### 6. ✅ Klucz odpowiedzi i rubryka
+
+- **B1:** 2,73 − 2,57 = 0,16 l. Rozstęp całej grupy 2,73 − 2,20 = 0,53 l. W tabeli stosuje się 0,16 l, co daje C przy trzech akceptowalnych wartościach. Trzy punkty: obie poprawne różnice i wybór właściwej wraz z literą.
+- **B2:** dwie wartości akceptowalne; 3,28 − 3,05 = 0,23 l, kategoria D. Wartość użyteczna 3,40 l nie należy do zbioru akceptowalnego. Trzy punkty: liczebność, różnica i kategoria, uzasadnienie.
+- **B3:** P = E, Q = U, R = F. W P istnieje jedna wartość akceptowalna, ale nie ma drugiej niezbędnej do porównania. Q i R różnią się istnieniem wartości użytecznej. Trzy punkty: poprawne litery i wyjaśnienie.
+- **B4:** nie można mechanicznie zrównać kategorii; różne tabele odmiennie uwzględniają użyteczność. Pytanie: „Jakiego standardu użyto do oceny tego parametru, i czy raport wskazuje jakąkolwiek wartość użyteczną?”. Trzy punkty: różnica wersji, brak podstawy do przeliczenia, właściwe pytanie.
+
+Łącznie 12 punktów za samokontrolę, niezależnie od istniejącego banku oceniania. Proponowany próg 9/12 oraz brak błędu krytycznego. Błąd krytyczny to podstawienie zera za niedostępny wynik, przeniesienie kwalifikacji między zestawami lub przedstawienie liter jako rozpoznania. Kursant nie wykonuje testów ani nie podejmuje decyzji klinicznych.
+
+##### 7. Słownik i źródła uzupełniające
+
+**Akceptowalność** dotyczy jakości pojedynczej wartości w świetle określonych kryteriów. **Użyteczność** oznacza odrębną kwalifikację według standardu, a nie automatyczną akceptowalność. **Powtarzalność** jest oceną zgodności właściwych wartości z tego samego zestawu. **Wersja standardu** ustala znaczenie kategorii technicznej. Wniosek najważniejszy: ocena jakości wymaga kontekstu i nie rozstrzyga sama o stanie zdrowia.
+
+Materiały sprawdzone 25.12.2026 w dostępnej treści lub metadanych. Źródła [1] i [2] z bibliografii rozdziału pozostają podstawą. Do uzupełnienia kontekstu:
+
+3. ATS, [Recommendations for a Standardized Pulmonary Function Report](https://academic.oup.com/ajrccm/article/196/11/1463/8499934), EN, 2017, tabela 1; materiał historyczny do rozróżnienia wersji, nie zastępuje standardu z 2019.
+4. Boros PW, Martusewicz-Boros MM, [New spirometry? The 2019 update of the test standardization](https://pubmed.ncbi.nlm.nih.gov/32383459/), Polska, EN, 2020, komentarz naukowy, metadane PubMed; interpretacja zmian, nie pierwotne źródło progów.
+5. NZIP, [Jednosekundová vitální kapacita](https://www.nzip.cz/rejstrikovy-pojem/2455), CS, portal urzędowy, data aktualizacji niepodana, słownictwo FEV₁.
+6. Ministerstvo zdravotníctva SR, [Odporúčania pre pľúcnu rehabilitáciu a respiračnú fyzioterapiu postcovid pacientov](https://health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2FSDTP%2Fstandardy%2F1-10-2021%2F6_2-Odporucania-pre-plucnu-rehabilitaciu-a-respiracnu-fyzioterapiu-postcovid-pacientov.pdf=#page=12), SK, 2021, historyczny kontekst funkcji spirometrii w opiece; nie źródło kategorii jakości i nie aktualne zalecenie indywidualne.
+7. WHO, [Хроническая обструктивная болезнь легких (ХОБЛ)](https://www.who.int/ru/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29), RU, 2026, oficjalny materiał informacyjny. Kontekst odrębności choroby od technicznego odczytu raportu.
+8. China CDC, [GBZ 56—2016, załącznik C](https://niohp.chinacdc.cn/zyysjk/zywsbzml/202204/W020220401344936796152.pdf#page=7), ZH, starszy dokument związany z medycyną pracy, używany wyłącznie do rozpoznawania nazw VC/FVC/FEV₁ i kontekstu jakości. Nie przenosimy z niego progów technicznych lub instrukcji do współczesnej praktyki polskiej.
+9. Brian Graham, [Understanding and Implementing the ATS/ERS 2019 Spirometry Guidelines](https://www.youtube.com/watch?v=POsDAeqRmm4), EN, 26.06.2023, webinar udostępniony na kanale komercyjnego wydawcy Vyaire Medical. Jeden z autorów standardu omawia znaczenie oceny jakości; zweryfikowano metadane i opis, nie wysłuchano całego nagrania. Materiał pomocniczy, nie niezależne wytyczne ani rekomendacja sprzętu. Tekstowy odpowiednik argumentu jakości znajduje się w [1], tabela 10.
+
+Niezależna recenzja kliniczna i test importu Moodle pozostają otwarte.
+
 ### 4.2.C. Początek wydechu: BEV nie jest objętością pierwszej sekundy
 
 **Cel:** odczytać z gotowego raportu, czy oceniono początek konkretnego manewru, a nie rozpoznawać chorobę z samej krzywej. W standardzie ATS/ERS [1] początek używany do pomiaru czasu wyznacza się na krzywej objętość–czas przez ekstrapolację. BEV to objętość wydechowa od maksymalnego napełnienia płuc do tak wyznaczonego punktu zerowego. Jest ona już uwzględniona w raportowanych objętościach, nie jest dodatkową wartością do odejmowania od FEV₁. Zbyt duża BEV wskazuje na niespełnienie kryterium początku; nie jest nazwą choroby.
