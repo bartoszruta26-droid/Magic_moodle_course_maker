@@ -562,6 +562,110 @@ W standardzie ERS/ATS pomiar pletyzmograficzny odnosi się do gazu podatnego na 
 
 1. Bhakta NR, McGowan A, Ramsey KA i wsp. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Tabela 1 i opisy metod](https://doi.org/10.1183/13993003.01519-2022). Odczyt 10 XII 2026.
 
+#### 2.32.1. 📊 Pracownia: dwa terminy, dwie metody i różnica porównań
+
+**Czas:** 105 minut. **Materiały:** wyłącznie papierowe tablice liczb A–D, kartka z diagramem i kalkulator. Wszystkie obiekty i wyniki są abstrakcyjne, wyrażone w wymyślonych jednostkach j. Nie są objętościami płuc ani wartościami referencyjnymi. Nie przeprowadzamy manewrów, nie obsługujemy aparatury, nie wprowadzamy gazów, nie weryfikujemy urządzenia, nie zalecamy konkretnych badań ani nie stawiamy rozpoznań. Pracownia rozszerza §2.32 w zakresie rozdzielania zmiany terminu i metody przy odczycie zastanego raportu.
+
+##### Cele kształcenia
+
+Uczestnik potrafi:
+- rozróżnić porównanie dwóch metod w jednym terminie od porównania jednej metody w różnych terminach;
+- obliczyć cztery różnice kierunkowe i jedną różnicę różnic w abstrakcyjnym modelu;
+- wyjaśnić, dlaczego identyczna rozbieżność między metodami w dwóch terminach nie dowodzi identyczności wyników;
+- nazwać przyczynę, dla której brak jednej komórki uniemożliwia obliczenie pełnego porównania;
+- rozdzielić poprawność arytmetyczną od metryki porównywalności, jakości i interpretacji klinicznej;
+- przygotować spójny komunikat do właściwej pracowni, zachowując znaki, jednostki, źródła oraz nierozstrzygnięte ograniczenia.
+
+##### Teoria: metoda jest częścią opisu wielkości
+
+W badaniach czynnościowych układu oddechowego podobna nazwa parametru nie przesądza, że dwie metody odnoszą się do dokładnie tego samego zakresu fizycznego w każdej sytuacji. Standard ERS/ATS dotyczący pomiaru objętości płuc (2023) opisuje różnicę pomiędzy FRC wyznaczaną pletyzmograficznie, która obejmuje również przedziały niewentylowane, a FRC z metod wykorzystujących rozcieńczanie lub wypłukiwanie gazu, których wynik dotyczy przestrzeni komunikującej się z drogami oddechowymi w określonych warunkach badania [M1–M2]. Niejednorodność wentylacji, jakość pomiaru i warunki jego uzyskania mogą mieć znaczenie dla relacji wyników. Nie wolno odejmować dwóch klinicznych wartości i nazywać różnicy bezpośrednim pomiarem określonej przestrzeni płucnej.
+
+Standard ATS dotyczący raportowania wyników oraz standard ERS/ATS dotyczący interpretacji podkreślają potrzebę rozpoznania metody, źródła wartości odniesienia i ograniczeń pomiaru [M3–M4]. Odczytanie metryki jest jednak dopiero warunkiem rozmowy o porównywalności. Nie przesądza, że dwa raporty dotyczą tego samego obiektu albo że jakości ich poszczególnych składowych są równoważne. Przedstawione niżej przekształcenia to rachunek na umownych tablicach liczb, a nie uproszczona procedura realnego wyznaczania FRC, korekty różnic metod czy kwalifikacji pacjenta do badania.
+
+Zdefiniujmy dwie hipotetyczne metody A i B i dwa terminy t0 oraz t1. Przypisujemy każdej komórce symbol, np. A0 oznacza wartość metody A w terminie t0. W modelu, jeśli stosowne warunki porównania są zadane, możemy obliczyć różnice metod: B0 − A0 i B1 − A1. Możemy też wyznaczyć różnice terminów osobno w obu metodach: A1 − A0 i B1 − B0. Są to odrębne wyniki. Dopiero po zadaniu tych pytań można rozważyć, czy różnice metod zmieniają się w czasie.
+
+Nie jest to plan badania na osobie. W szczególności nie wybieramy kolejności badań, nie przeprowadzamy obu badań dla uzyskania kompletu danych i nie dopasowujemy liczbowego „współczynnika korekcyjnego” do klinicznych wyników. Jeżeli w rzeczywistym raporcie brakuje istotnej wartości, odpowiedzialny zespół rozstrzyga, czy i jakie dalsze dane są potrzebne. Uczestnik kursu jedynie wskazuje, czego nie można wywnioskować z dostępnej dokumentacji.
+
+##### Przykład rozwiązany 1: stała różnica metod, zmiana w czasie
+
+W przykładzie K obie metody i terminy opisują umowny obiekt o potwierdzonej identyfikacji. Autor modelu zapewnił porównywalność tylko w tym matematycznym zadaniu. 
+
+| Metoda | t0 (j) | t1 (j) | Różnica t1 − t0 (j) |
+|---|---:|---:|---:|
+| A | 30 | 34 | 4 |
+| B | 25 | 29 | 4 |
+| Różnica B − A | −5 | −5 | 0 |
+
+Różnica metod w obu terminach wynosi −5. Wyniki obydwu metod wzrosły o cztery jednostki. Różnica różnic: (B1 − A1) − (B0 − A0) = −5 − (−5) = 0. To oznacza wyłącznie brak zmiany rozbieżności metod w tej tablicy, a nie brak zmiany wszystkich wartości. Równoważnie możemy obliczyć (B1 − B0) − (A1 − A0) = 4 − 4 = 0. Algebraiczna zgodność obu sposobów daje kontrolę znaku i kompletności rachunku.
+
+Błędem byłoby przekształcenie zerowej różnicy różnic w dowód, że umowny obiekt jest dokładnie taki sam w obu terminach. Nie wiadomo też, czy którakolwiek metoda w tym przykładzie jest dokładniejsza. Liczby pokazują rozbieżność między zapisami, ale nie zawierają niezależnej informacji o prawdziwej wartości wielkości. Powtarzalna różnica nie jest automatycznie świadectwem dokładności bądź niedokładności.
+
+##### Przykład rozwiązany 2: taka sama zmiana mieszana, różne relacje w pełnych danych
+
+Osoba sporządzająca skrót widziała jedynie A0 = 30 i B1 = 29. Obliczyła mieszaną różnicę B1 − A0 = −1. W modelu K z przykładu 1 każda metoda w czasie wzrosła o cztery jednostki, a różnica pomiędzy metodami wyniosła stale −5. Rozważmy teraz dwa inne abstrakcyjne światy:
+
+| Model | A0 | A1 | B0 | B1 | B1 − A0 | A1 − A0 | B1 − B0 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| K | 30 | 34 | 25 | 29 | −1 | +4 | +4 |
+| L | 30 | 27 | 33 | 29 | −1 | −3 | −4 |
+| M | 30 | 30 | 29 | 29 | −1 | 0 | 0 |
+
+W trzech modelach mieszana różnica wynosi −1. W modelu K obie wartości wzrosły, w L spadły, a w M obie pozostały stałe. Różnica B1 − A0 może być zapisana w modelu K jako (B1 − A1) + (A1 − A0) = −5 + 4. W modelu L zachodzi +2 + (−3) = −1. W modelu M wynosi −1 + 0. To algebraiczny rozkład różnicy, nie rozkład przyczyn biologicznych lub pomiarowych.
+
+Jeżeli mamy tylko raport A0 oraz B1, nie możemy wybrać między tymi światami bez odpowiednich dodatkowych informacji. Nie wolno także zakładać, że wartość B1−A1 na pewno jest identyczna jak B0−A0. Takie założenie nieraz wydaje się wygodne matematycznie, lecz wymagałoby niezależnego uzasadnienia, którego w modelu mieszanym nie dostarczono. W odczycie klinicznego raportu nie zastępujemy brakującej metody arbitralnie wybranym offsetem.
+
+##### Przykład rozwiązany 3: brak komórki i zmiana metryki
+
+W karcie N mamy A0 = 20, A1 = 22, B0 = 17, B1 = U. U oznacza, że w kopii raportu nie widnieje potwierdzona wartość, a nie wynik zero. Możemy obliczyć różnicę A w czasie +2, rozbieżność B−A w t0 −3. Nie możemy obliczyć pozostałych różnic zależnych od B1, w tym pełnej różnicy różnic. Pokrycie tablicy liczb wynosi 3/4 = 75%. Informacja o kompletności jest oddzielna od jakości każdej podanej wartości.
+
+W kopercie v2 pojawia się potwierdzona archiwalna komórka B1 = 18. Zdefiniowano metodę, obiekt i termin zgodnie z tabelą, a w modelu uznano podstawę porównania. Różnica B w czasie wynosi +1, różnica B−A w t1 −4, różnica różnic −1. Pokrycie zmienia się na 4/4. Nie powstało jednak nowe badanie ani nowe zdarzenie obiektu: uzupełniono wcześniejszą informację z archiwum. Należy zachować tabelę v1 z datą pierwszej lektury oraz v2 z datą uzupełnienia. W rzeczywistej dokumentacji status autoryzacji i metadane uznaje odpowiedzialny zespół, nie uczestnik na podstawie własnej intuicji.
+
+```mermaid
+flowchart TD
+ A["Zidentyfikuj obiekt, termin i metodę"] --> B["Wprowadź cztery pola A0 A1 B0 B1"]
+ B --> C{"Czy wartości mają potwierdzoną podstawę porównania?"}
+ C -->|Nie| D["Oznacz brakujące lub nieporównywalne pola"]
+ C -->|Tak| E["Policz różnice metod w tym samym terminie"]
+ E --> F["Policz różnice terminów w tej samej metodzie"]
+ F --> G["Sprawdź znak i różnicę różnic"]
+ D --> H["Raportuj zakres porównania i ograniczenia"]
+ G --> H
+ H --> I["Nie utożsamiaj arytmetyki z przyczyną kliniczną"]
+```
+
+**Alternatywa tekstowa:** po ustaleniu obiektu, terminu i metody zestaw cztery komórki. Oznacz pola nieznane lub nieporównywalne. Dla par z potwierdzoną podstawą oblicz osobno różnice metod i czasu; przy pełnych danych kontroluj różnicę różnic. Podaj zakres i ograniczenia oraz nie przypisuj wynikom przyczyny klinicznej.
+
+##### ✍️ Praktyka samodzielna — 40 minut
+
+1. Karta P: A0=40, A1=42, B0=36, B1=38. Oblicz dwie różnice terminów, dwie różnice metod i różnicę różnic. Wyjaśnij, dlaczego wynik zero w ostatnim rachunku nie dowodzi stałości pojedynczej wartości.
+2. Karta Q: A0=40, A1=37, B0=42, B1=38. Porównaj B1−A0 z kartą P. Oblicz pełne różnice i uzasadnij, dlaczego identyczne mieszane porównanie nie rozstrzyga kierunku w tej samej metodzie.
+3. Karta R: A0=20, A1=22, B0=18, B1=U. Podaj możliwe do obliczenia różnice oraz pokrycie. Następnie uzyskano archiwalną wartość B1=19. Oblicz pozostałe różnice i zapisz, co jest nowe: informacja czy pomiar.
+4. Karta S zawiera cztery liczby, jednak dokument nie wskazuje, czy B1 dotyczy tego samego obiektu co A1. Czy pokrycie liczbowych pól 100% dowodzi kompletnego porównania? Napisz pytanie do odpowiedzialnej pracowni, które dotyczy identyfikacji źródła, oraz określ, które różnice mają potwierdzoną podstawę, jeżeli pozostałe trzy komórki są zgodne.
+5. Przygotuj raport 100–150 słów o przykładach K/L/M oraz N. Podaj znak zmiany w obu metodach, rolę mianownika pokrycia, wyraźnie zaznacz brak możliwości ustalenia przyczyny i nie traktuj różnicy metod jako objętości konkretnej przestrzeni płucnej. Nie sugeruj procedury medycznej ani ustawień technicznych.
+
+##### 🔑 Klucz i rubryka 12 pkt
+
+1. ΔA=+2, ΔB=+2, B0−A0=−4, B1−A1=−4, różnica różnic=0. Wynik dotyczy stałości rozbieżności, nie pojedynczych liczb.
+2. Q: ΔA=−3, ΔB=−4, B0−A0=+2, B1−A1=+1, różnica różnic=−1. B1−A0=−2 w P i Q, lecz kierunki w obu metodach są odmienne. Nie rozstrzygamy stanu rzeczy na podstawie mieszanego kontrastu.
+3. R: ΔA=+2, B0−A0=−2, brak pełnego obliczenia B i drugiego terminu, pokrycie3/4. Po korekcie B1=19: ΔB=+1, B1−A1=−3, różnica różnic=−1, pokrycie4/4. Nowa informacja o archiwalnym polu, nie nowe badanie.
+4. Wypełnienie czterech komórek nie dowodzi zgodności obiektu. Pytanie przykładowe: „Czy identyfikator obiektu i termin B1 odpowiadają obiektowi i terminowi w A1?”. Przy potwierdzonych pozostałych trzech komórkach porównywalne są A1−A0 oraz B0−A0. Nie liczymy B1 z pozostałymi bez ustalenia jego pochodzenia.
+5. Oczekuje się mieszanego −1 we wszystkich K/L/M, K +4/+4, L −3/−4, M 0/0, wraz z odrębnością pokrycia3/4 i4/4 w N. Rozbieżność nie stanowi dowodu mechanizmu ani podstawy rozpoznania.
+
+Punktacja: zadanie 1 — 2; 2 — 3; 3 — 3; 4 — 2; 5 — 2. Proponowane zaliczenie formatywne 9/12, po korekcie błędów krytycznych związanych z myleniem modelu z rzeczywistym badaniem, próbą samodzielnego prowadzenia manewru, rozpoznania lub opóźnianiem właściwej pomocy. Nie jest to próg kliniczny.
+
+##### 🌍 Źródła i materiały międzynarodowe
+
+- [M1] Bhakta NR i wsp. [ERS/ATS standardisation of the measurement of lung volumes, 2023](https://publications.ersnet.org/content/erj/62/4/2201519), EN, 2023; odrębne zakresy metod i raportowanie.
+- [M2] Robinson PD i wsp., [Consensus statement for inert gas washout measurement](https://publications.ersnet.org/content/erj/41/3/507), EN, 2013; pojęcie komunikującej się przestrzeni.
+- [M3] ATS, [Recommendations for a Standardized Pulmonary Function Report](https://academic.oup.com/ajrccm/article/196/11/1463/8499934), EN, 2017; format i kontekst raportu.
+- [M4] Stanojevic S i wsp., [ERS/ATS technical standard on interpretive strategies for routine lung function tests](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01499-2021), EN, 2022; granice interpretacji.
+- Polska, Państwowy Instytut Medyczny MSWiA, [Klinika Pulmonologii](https://www.gov.pl/web/pimmswia/klinika-pulmonologii-chorob-wewnetrznych-pulmonologii-onkologicznej-i-transplantologicznej), PL; kontekst organizacyjny odrębnych badań i dokumentacji.
+- Czechy, NZIP, [bodypletysmografie](https://www.nzip.cz/rejstrikovy-pojem/2380), CS; ogólne pojęcie metody, bez wykonywania badania.
+- Cystic Fibrosis Foundation, [Multiple-Breath Washout as a Lung Function Test in Cystic Fibrosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC5466249/), EN, 2015; kontekst określonej populacji, nie uogólniać jej wyników na wszystkich pacjentów.
+- American Thoracic Society, [Virtual Boot Camp: Pulmonary Function Testing (PFTs) Lecture](https://www.youtube.com/watch?v=oXwjLuUiANQ), YouTube, EN, 2020; sprawdzony opis i nadawca, nie odtwarzano materiału, nie potwierdzono praw kopiowania ani użycia nagrania. Link wyłącznie do dyskusji, nie instrukcja wykonania badania.
+
+Dostęp 25.12.2026. Nie zweryfikowano odpowiednich materiałów SK/RU/ZH w tym przebiegu, nie zastępujemy ich anonimowymi źródłami. Materiał do recenzji pulmonologicznej i dydaktycznej; import Moodle nie był testowany.
+
 ## 3. Pułapka powietrzna, rozdęcie i pytanie do pracowni
 
 Podwyższony RV lub RV/TLC może wskazywać, że po maksymalnym wydechu pozostaje względnie więcej gazu. Nie jest to to samo co podwyższona TLC. Zwiększona TLC opisuje większą całkowitą pojemność w odniesieniu do normy, ale sama nie przypisuje przyczyny. Wzorzec restrykcyjny wymaga potwierdzenia obniżonej TLC w ocenialnym badaniu; obniżona FVC może jedynie nasunąć takie pytanie [2]. Nie podajemy wartości progowych i nie wnioskujemy o jednostce chorobowej.
