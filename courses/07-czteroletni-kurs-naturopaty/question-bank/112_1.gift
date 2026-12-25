@@ -1,0 +1,71 @@
+::NATURO_112_01_01_projekt::Czy karta A2 zmienia plan od dnia 3? {
+=Nie, ma status projektu#Nie potwierdzono jej uzgodnienia
+~Tak, ponieważ ma datę#Data nie nadaje statusu
+~Tak, gdyż jest nowsza od A1#Nowość nie wystarcza
+}
+
+::NATURO_112_01_02_zakres::Co zmienia A3? {
+=Wyłącznie K w dniach 3 i 4#Podany zakres ogranicza zmianę
+~Oba zadania przez cały tydzień#Zakres nie obejmuje R
+~K od dnia 1#Nie ma działania wstecz w modelu
+}
+
+::NATURO_112_01_03_kopia::Czy A4 przywraca godzinę K w dniu 4 do 14? {
+=Nie, to kopia A1#Nie stanowi nowego uzgodnienia
+~Tak, bo zapisano ją później#Data kopii nie unieważnia aktualizacji
+~Tak, bo powtarza plan#Kopia nie jest nową decyzją
+}
+
+::NATURO_112_01_04_czas::Kiedy A5 zmienia R? {
+=W dniach 5 i 6#Okres wynika z karty
+~Od utworzenia w dniu 4#Utworzenie i obowiązywanie są różne
+~Bezterminowo#Karta podaje dwa dni
+}
+
+::NATURO_112_01_05_niejasnosc::Jak zapisać A6? {
+=Jako nierozstrzygniętą rozbieżność#Autor i status nieznani
+~Jako potwierdzoną zmianę#Brak podstaw
+~Jako na pewno fałszywą kartę#Nie ustalono przyczyny
+}
+
+::NATURO_112_01_06_odmowa::Odmowa rozmowy dnia 3 oznacza {
+=Odmowę tego zdarzenia#Nie przesądza kolejnych zgód
+~Odmowę całego planu#Zbyt szeroki wniosek
+~Nieprawidłowy charakter osoby#To stygmatyzująca interpretacja
+}
+
+::NATURO_112_01_07_brak::Co wynika z wpisu planowane przy R dnia 4? {
+=Nie potwierdzono wykonania#To informacja o planie
+~Wykonano na pewno#Brak dowodu
+~Na pewno zaniechano#Brak dowodu
+}
+
+::NATURO_112_01_08_rozbieznosc::W dniu 4 K wykonano o 14, plan A3 o 16. Co ustalono? {
+=Wykonano dwie godziny wcześniej#Nie ustalono przyczyny
+~Na pewno wyrządzono szkodę#Brak takiego dowodu
+~Nie wykonano#Wykonanie jest potwierdzone
+}
+
+::NATURO_112_01_09_plan::Czy zgodny z planem termin oznacza automatycznie zgodę? {
+=Nie#Zgoda jest osobnym polem
+~Tak#Plan nie zastępuje zgody
+~Tylko w dni parzyste#Nie taki jest warunek
+}
+
+::NATURO_112_01_10_wskaznik::Czego nie dowodzi liczba wykonanych kontaktów? {
+=Poprawy zdrowia#To wskaźnik organizacyjny
+~Liczby potwierdzonych kontaktów#Wprost ją opisuje
+~Liczby wykonanych wpisów w danym modelu#Takie wpisy są liczone
+}
+
+::NATURO_112_01_11_tradycja::Jak odnotować preferencję książki z tradycji osoby? {
+=Neutralnie, bez roszczeń leczniczych#Szacunek nie jest dowodem skuteczności
+~Jako skuteczną terapię#Nie ustalono efektu
+~Jako obowiązek wszystkich osób#Preferencja ma indywidualny zakres
+}
+
+::NATURO_112_01_12_bezpieczenstwo::Jakie materiały wykorzystujemy w zadaniu? {
+=Fikcyjne karty organizacyjne#Nie wykonujemy czynności klinicznych
+~Prawdziwe dane pacjentów#Nie są potrzebne i nie są dopuszczone
+~Rzeczywiste zabiegi#Wykraczają poza zakres
+}
