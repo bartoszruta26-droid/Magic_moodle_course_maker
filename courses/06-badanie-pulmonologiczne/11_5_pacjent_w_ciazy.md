@@ -67,6 +67,92 @@ Wzór SBAR: sytuacja z tygodniem ciąży lub czasem od porodu, objawy i godzina 
 
 Pięć kryteriów w skali 0–2: rachunki, rozróżnienie fizjologii od patologii, właściwe ograniczenia badań, identyfikacja zagrożeń, jasność przekazu. Próg 8/10. Przeoczenie alarmu lub proponowanie przeciwwskazanej próby wymaga powtórzenia ćwiczenia. Ocena ma znaczenie dydaktyczne.
 
+
+### 6.1. Warsztat: ciągłość planu między ciążą a połogiem, a nie ciągłość samego pliku
+
+**Cel praktyczny.** 📚 Po wykonaniu stacji uczestnik odróżnia zakres czasowy planu od chwili jego wytworzenia, zmianę wersji od zmiany stanu, perspektywę matki od dokumentacji noworodka oraz zaplanowaną odpowiedzialność od dowodu realizacji. Potrafi przygotować czytelny, fikcyjny arkusz przekazania informacji między zespołami. To zadanie uzupełnia kartę SBAR o warstwę ciągłości. Nie jest planem klinicznym dla ciężarnej ani instrukcją postępowania okołoporodowego. Wszystkie karty i terminy opisują nieistniejące dokumenty ćwiczeniowe; używamy wyłącznie papieru i symboli. Nie oceniamy rzeczywistych osób, nie dobieramy badań, nie ustalamy sposobu porodu ani nie podejmujemy decyzji o leczeniu oddechowym. W razie rzeczywistego zagrożenia priorytetem jest natychmiastowa pomoc kompetentnego zespołu, nie uzupełnianie arkusza.
+
+#### A. Teoria: dokument jako zapis określonej fazy opieki
+
+Opieka przedporodowa, okołoporodowa i poporodowa tworzą powiązane, ale nie identyczne okresy. W dyskusji pulmonologicznej powód odnotowania konsultacji może dotyczyć wcześniejszej choroby oddechowej, zmienionych warunków funkcjonowania, dostępu do specjalisty, informacji z okresu hospitalizacji albo późniejszej opieki ambulatoryjnej. Zakończenie jednego etapu organizacyjnego nie usuwa automatycznie pytań z wcześniejszego etapu. Nie oznacza też, że wszystkie wcześniejsze uzgodnienia nadal obowiązują. Przejście pomiędzy okresami wymaga rozpoznania zadań, które pozostają aktualne, tych wymagających ponownego potwierdzenia oraz zamkniętych. Oceny dokonują uprawnione osoby. Uczestnik ćwiczenia porządkuje wyłącznie strukturę dowodów, a nie decyduje, czy rzeczywiste działanie kliniczne ma zostać wykonane.
+
+W polskim standardzie organizacyjnym opieki okołoporodowej plan opieki nie jest niezmiennym dokumentem sporządzonym raz na zawsze; istotne są zmieniające się potrzeby i sytuacja zdrowotna. Aktualny tekst jednolity ogłoszono w 2026 r. [6]. W zaleceniach WHO dotyczących pozytywnego doświadczenia okresu poporodowego [7] uwzględnia się również spójny dostęp do informacji, wsparcia i świadczeń, z poszanowaniem potrzeb oraz kontekstu kulturowego. Europejskie wytyczne ESC 2025 [4] pokazują na przykładzie chorób układu krążenia znaczenie współpracy specjalistycznej w kolejnych fazach. Nie oznacza to przenoszenia wskazań kardiologicznych, zakresów odpowiedzialności ani harmonogramów wizyt na wszystkie problemy pulmonologiczne. W warsztacie wykorzystujemy zasadę organizacyjną: kontakt pomiędzy zespołami powinien zachować informację i uwzględnić perspektywę osoby, której dotyczy opieka.
+
+W nauce dokumentacji ważna jest różnica między czasem zdarzenia, datą sporządzenia i zakresem obowiązywania zapisu. Data dokumentu mówi, kiedy powstał lub został formalnie wystawiony; pole okresu odnosi jego treść do odpowiedniej fazy. Jeśli opis napisano po przejściu do następnego etapu, może on nadal dotyczyć wyłącznie wcześniejszej sytuacji. Z kolei stary dokument nie musi być błędny, jeżeli jest poprawnym zapisem historii. Nie należy go jednak traktować jako bieżącego zalecenia na podstawie samego faktu, że jest dostępny. W raporcie źródłowym mogą współistnieć zdania relacjonujące przeszłość, streszczające obecny stan wiedzy i wskazujące przyszłe plany. Dobra notatka rozróżnia ich funkcje, zamiast stosować wspólne określenie „ustalenia”.
+
+Ciągłość rozpatrujemy w trzech wymiarach. Pierwszy to ciągłość informacyjna, czyli dostęp do wiarygodnych zapisów i ich kontekstu. Drugi to ciągłość organizacyjna, czyli ustalenie, kto przyjmuje określone pytanie i na jakim etapie. Trzeci to ciągłość relacyjna, czyli możliwość utrzymania wspólnego rozumienia potrzeb, udziału i preferencji osoby między kontaktami. Pierwsza nie wystarcza do zapewnienia drugiej; druga nie gwarantuje trzeciej. Wysłany dokument może być kompletny, ale jego odbiorca nie ma kompetencji do realizacji wszystkich zawartych w nim punktów. Przeciwnie, uzgodniony kontakt z zespołem może już istnieć mimo opóźnionego pojawienia się jego notatki w archiwum. Należy odnotować to, co potwierdza materiał, oraz nazwać to, czego nie potwierdza.
+
+#### B. Dwie dokumentacje i trzy rodzaje dowodu
+
+Powiązanie opieki nad matką i dzieckiem nie uzasadnia przenoszenia całej zawartości jednego rekordu do drugiego. Każdy zapis powinien wskazywać właściwy podmiot, cel informacji, źródło oraz dopuszczalny zakres przekazu. Osoba bliska wspierająca matkę nie staje się automatycznie odbiorcą wszystkich dokumentów. Rodzinna organizacja opieki może wymagać uzgodnienia dostępności, lecz zapis o potrzebie pomocy w organizacji dnia nie stanowi upoważnienia do pełnego dostępu do historii zdrowia. Nie prowadzimy ćwiczeń na kopii rzeczywistego wypisu, nawet jeśli usunięto z niego imię i nazwisko. Stosujemy oznaczenia M (matka) i D (dziecko) w wymyślonym zestawie kart.
+
+Trzy rodzaje materiału dowodowego często spotykanego w modelu to:
+- **Plan:** wyrażony zamiar lub uzgodniona odpowiedzialność; może określać następny kontakt, ale nie potwierdza jego odbycia.
+- **Relacja:** komunikat osoby, zespołu albo innego źródła o zdarzeniu; jego autor i zakres powinny być jawne, a poziom potwierdzenia nazwany.
+- **Zapis realizacji:** dokument wskazujący konkretną wykonaną czynność organizacyjną; dowodzi tego, co zapisano i w jakim zakresie, nie dowodzi wszystkich spodziewanych efektów.
+
+Papierowy model zawiera cztery statusy bieżącego punktu: W – wykonanie udokumentowane, O – otwarty i aktualny, H – historia lub jawne zastąpienie inną wersją, BD – brak danych wystarczających do określenia statusu. Status H nie jest negatywnym wynikiem; odnosi się do rejestru wersji. Status O nie mówi, czy ktokolwiek zaniedbał obowiązek. Status BD nie może zostać przepisany jako W ani O bez dodatkowej podstawy. Kategoria historyczna może występować równocześnie z informacją, że w przeszłości działanie było wykonane. Dlatego oddzielamy bieżący status rekordu od zachowanego faktu historycznego. Na przykład karta sprzed porodu potwierdzająca przekaz informacji może być prawdziwa w odniesieniu do tamtego etapu, bez automatycznego potwierdzenia przekazu później.
+
+Dla zespołu edukacyjnego proponujemy minimalny zestaw pól: kod osoby, kod niezależnego punktu, cel informacji, faza, pochodzenie, rodzaj dowodu, wersja, status i pytanie do właściwej roli. Pytanie ma być wykonalne i w granicach kompetencji, np. „Czy dostępna jest aktualna wersja arkusza edukacyjnego dla M?” zamiast „Czy chora jest już bezpieczna?”. Druga formuła sugeruje rozstrzygnięcie kliniczne, które nie wynika z przejrzystości dokumentów. Osoba bez kompetencji klinicznych nie interpretuje stanu ciąży na podstawie liczby zamkniętych punktów.
+
+```mermaid
+flowchart TD
+ A["Dokumenty przed porodem"] --> B["Sprawdz zakres i aktualna wersje"]
+ B --> C["Dokument przejsciowy"]
+ C --> D["Rozdziel opieke nad matka i dzieckiem"]
+ D --> E["Uzgodniona rola i zadanie"]
+ E --> F{"Czy istnieje dowod wykonania?"}
+ F -->|Nie| G["Zapisz status lub brak i wlasciciela pytania"]
+ F -->|Tak| H["Zapisz dowod w odpowiednim okresie"]
+ G --> I["Przeglad i zachowanie historii"]
+ H --> I
+```
+
+**Alternatywa tekstowa:** dokumenty z okresu przedporodowego porównujemy pod kątem zakresu i wersji. Dokument przejściowy rozdziela informacje dotyczące matki i dziecka. Każdemu właściwemu punktowi przyporządkowuje się rolę, zadanie i dowód; jeżeli dowodu brakuje, status lub pytanie pozostają otwarte. Historia jest zachowana. Diagram dotyczy wyłącznie papierowego obiegu dokumentów, nie przebiegu porodu, pilności pomocy ani roli klinicznej.
+
+#### C. Rozwiązany przykład: archiwum organizacyjnego projektu „Most”
+
+🧩 W fikcyjnym centrum edukacyjnym projekt „Most” modeluje przejścia między fazami A (przed), B (przejście) i C (po). Kody są symboliczne, a nie kalendarzowymi terminami świadczeń. Osoba M otrzymuje materiały informacyjne dotyczące organizacji kontaktów z zespołem pulmonologicznym i położniczym; osoba D ma oddzielną kartę swoich materiałów. Nic w opisach nie stanowi wyniku zdrowotnego.
+
+| Identyfikator | Karta i faza | Treść zapisu | Status bieżący |
+|---|---|---|---|
+| M-A1 | v1, A | Rozmowa organizacyjna z zespołem P udokumentowana dla fazy A | H wobec fazy C |
+| M-C1 | v1, B | Projekt przeglądu informacji o kontakcie z zespołem P w fazie C | H: zastąpiono |
+| M-C1 | v2, C | Zespół P potwierdził przyjęcie pytania o aktualną informację; nie ma dowodu wykonania przeglądu | O |
+| M-C2 | v1, C | Potwierdzono wydanie uzgodnionej wersji materiału informacyjnego M | W |
+| M-C3 | v1, C | Uzgodniono sprawdzenie dostępności formatu; brak późniejszego zapisu realizacji | O |
+| M-C4 | v1, C | Pole statusu puste, bez wskazania, czy pytanie trafiło do właściwej roli | BD |
+| D-C1 | v1, C | Wydano materiał z odrębnego zestawu D | W dla D |
+
+Najpierw wybieramy zakres: aktualne punkty M w fazie C. M-A1 jest udokumentowanym zdarzeniem wcześniejszym, którego nie tracimy, lecz nie należy do bieżącego mianownika. D-C1 dotyczy innego podmiotu. Wiersze M-C1 v1 i v2 oznaczają ten sam punkt organizacyjny; zapis zastąpienia pozwala przyjąć v2 jako aktualny. Nie wolno ich sumować jako dwóch niezależnych zadań. Właściwe cztery aktualne punkty to M-C1, M-C2, M-C3 i M-C4. Spośród nich trzy mają rozpoznany status W lub O, a jeden ma BD. Pokrycie rozpoznanego statusu wynosi więc 3/4. Udokumentowane wykonanie w całym zadanym zbiorze wynosi 1/4. Wśród samych punktów o rozpoznanym statusie udział W to 1/3. Te wielkości odpowiadają na różne pytania. Nie jest to miernik jakości klinicznej, terminowości rzeczywistych świadczeń ani bezpieczeństwa matki.
+
+Porównajmy dwa komunikaty. Błędne zdanie brzmi: „Opieka jest zrealizowana, bo mamy trzy potwierdzenia i dokument dla dziecka”. Poprawne podsumowanie: „W fazie C u M istnieją cztery aktualne punkty organizacyjne. Potwierdzono wykonanie jednego, dwa pozostają otwarte, dla jednego brakuje statusu; wcześniejszy kontakt A i wydanie materiału D pozostają w odpowiednich odrębnych rejestrach”. To drugie zdanie zachowuje wartość dowodową każdej karty i nie wykracza poza to, co można ustalić.
+
+Prowadzący dokłada kartę M-C3 v2, wyraźnie zastępującą v1. Dokument stwierdza wykonanie sprawdzenia dostępności formatu; nie stwierdza, że osoba otrzymała preferowany format. Nowy stan zawiera nadal cztery punkty, rozpoznany status nadal ma 3/4, wykonanie w obrębie wyznaczonego celu wzrosło do 2/4, lecz nie jest to dowód usunięcia bariery. Jeżeli celem kolejnego zadania byłoby udostępnienie materiału w żądanej formie, wymagałoby własnego identyfikatora oraz odrębnego dowodu. Nie należy dopisywać wyniku tego następnego etapu w miejsce poprzedniego. Różnica pomiędzy sprawdzeniem a osiągnięciem celu jest szczególnie ważna, gdy zespół współpracuje z osobą w zmienionych warunkach organizacyjnych po porodzie.
+
+#### D. Samodzielna praktyka i klucz
+
+Przygotuj trzy kartki A, B i C, oznacz dwa fikcyjne zbiory M i D, a następnie przepisz poniższe kody na osobne żetony. Nie używaj nazwisk, dat rzeczywistych, dokumentów zdrowotnych, parametrów fizjologicznych ani nazw leków. W parach jedna osoba sprawdza poprawność dowodu, druga pilnuje spójności identyfikatorów. Zamieniacie się rolami po pierwszym zadaniu, aby obie osoby ćwiczyły analizę i przekaz. Pytania dotyczą wyłącznie kart.
+
+**Ćwiczenie 1.** W zestawie M mamy P1 v1 z fazy B, zastąpiony P1 v2 w fazie C i potwierdzający wydanie materiału; P2 z fazy C z zapisem przyjęcia pytania o kontakt, bez wykonania; P3 z fazy C bez statusu; P4 z fazy C z potwierdzonym przejrzeniem dostępnych wersji; P5 sprzed fazy C, zamknięty w fazie A; w zestawie D znajduje się Q1 z fazy C z zapisem rozdania arkusza. Zbuduj tabelę aktualnych punktów M w fazie C. Oblicz pokrycie rozpoznanym statusem i dwa udziały punktów z wykonaniem: w całym zbiorze oraz wśród punktów o ustalonym statusie. Wyjaśnij różnicę między zamknięciem historycznego punktu P5 a jego usunięciem z archiwum.
+
+**Ćwiczenie 2.** W materiale z fazy C kartę P2 oznaczono na nowym wydruku numerem v3, ale treść nie wskazuje, czy v3 zastępuje v2, czy opisuje inny punkt. Osoba redagująca raport twierdzi, że większy numer zawsze oznacza obowiązującą wersję. Zaproponuj neutralne pytanie o tożsamość i status dokumentu. Następnie zapisz, które informacje zachowasz do momentu wyjaśnienia. Nie zakładaj, że obydwa wydruki reprezentują dwa wykonane działania, ale również nie niszcz starszego zapisu.
+
+**Ćwiczenie 3.** W fazie C do dokumentacji M dołączono całą kartę D. Fikcyjna osoba M w tym ćwiczeniu prosi wyłącznie o wyjaśnienie organizacji własnego kontaktu z zespołem P. Napisz trzyzdaniową notatkę, która odnotuje właściwy zakres pytania, nie przypisze realizacji na podstawie obcej karty i nazwie potrzebę osobnej weryfikacji zasad przekazywania dokumentów. W żadnym momencie nie oceniaj stanu zdrowia lub zachowania osoby.
+
+**Klucz:** W ćwiczeniu 1 zbiór to P1, P2, P3, P4; statusy odpowiednio W, O, BD, W. Pokrycie 3/4, wykonanie w całym zbiorze 2/4, wśród rozpoznanych 2/3. P5 jest historią zakończonego działania, a nie elementem aktualnego mianownika. Q1 należy do odrębnego zbioru. W ćwiczeniu 2 właściwe pytanie dotyczy relacji v3 do v2, identyfikatora punktu i dowodu formalnego zastąpienia. Obie wersje pozostają dostępne do przeglądu, ale bieżący status trzeba opatrzyć informacją o niepewności. Nie uznaje się v3 za wykonanie z powodu numeru. W ćwiczeniu 3 przykładowo: „M pyta o organizację własnego kontaktu z P w fazie C. Karta D nie potwierdza realizacji tego punktu M. Zakres włączenia karty D wymaga oddzielnej weryfikacji przez właściwą rolę; informację o M przekazujemy zgodnie z jej właściwym celem i uprawnieniami”. Zwróć uwagę, że żadna odpowiedź nie rozstrzyga o medycznej potrzebie wizyty.
+
+**Rubryka 12 punktów:** po 0–2 za zakres i identyfikację podmiotu, zachowanie historii i wersji, poprawność trzech statusów, rachunki z mianownikami, neutralną notatkę z pytaniem wyjaśniającym oraz ochronę danych i granice kompetencji. Dwa punkty oznaczają pełną poprawność i uzasadnienie, jeden częściową samodzielną poprawność, zero błąd lub brak. Ustalenie rzeczywistego planu klinicznego na podstawie modelu, utożsamienie BD z wynikiem ujemnym albo ujawnienie rzeczywistych danych wymaga przerwania i powtórzenia ćwiczenia bez względu na sumę punktów. Jest to autorska rubryka dydaktyczna, nie skala stanu klinicznego.
+
+#### E. Źródła i materiały uzupełniające
+
+- [6] Minister Zdrowia, Polska, [tekst jednolity rozporządzenia w sprawie standardu organizacyjnego opieki okołoporodowej, Dz.U. 2026 poz. 1140](https://eli.gov.pl/eli/DU/2026/1140), język polski, 18.08.2026. Dokument urzędowy: kontekst opieki, planów i organizacji ciągłości; nie jest wzorem naszego fikcyjnego arkusza. Aktualność przepisów należy ponownie sprawdzić przed stosowaniem w praktyce.
+- [7] WHO, [Recommendations on maternal and newborn care for a positive postnatal experience](https://www.who.int/publications/i/item/9789240045989), 30.03.2022, angielski, publiczne zalecenia organizacji opieki. Wykorzystanie: dyskusja, dlaczego samo dostarczenie dokumentu nie jest pełnym dowodem wsparcia osoby. Materiał nie stanowi programu klinicznego tej stacji.
+- ESC, źródło [4] w bibliografii rozdziału, europejskie wielodyscyplinarne wytyczne z 2025 r. Wykorzystanie: przykład ciągłości współpracy kardiologicznej w ciąży i po niej, nie podstawa przenoszenia szczególnych wskazań na wszystkie choroby płuc.
+- 🎥 WHO Myanmar, [Recommendations on Maternal and Newborn Care for a Positive Postnatal Experience](https://www.youtube.com/watch?v=zWNfovO1uY8), webinar z 31.03.2023 opublikowany 23.04.2024 na instytucjonalnym kanale, Azja Południowo-Wschodnia. Metadane i opis angielski, wśród wymienionych prezentujących Mercedes Bonet, Anayda Gerarda Portela i Shuchita Gupta. Proponowane zadanie: podczas samodzielnego zapoznania się z legalnie dostępnym nagraniem zidentyfikuj zakres prezentacji dotyczącej matki i osobny zakres dotyczący dziecka; porównaj je z oficjalnym źródłem [7]. Zweryfikowano publiczny opis, nie odtwarzano materiału, nie potwierdzono języka ścieżki audio ani praw do ponownego wykorzystania. Nie kopiujemy filmu i nie traktujemy go jako samoistnego dowodu klinicznego.
+
+**Podsumowanie:** zachowanie dokumentów nie zastępuje zachowania ich kontekstu. Ciągłość ma znaczenie wtedy, gdy podmiot, okres, wersja, zakres przekazu i odpowiedzialność są czytelne, a brak informacji pozostaje nazwany. Dane organizacyjne nie rozstrzygają stanu zdrowia matki ani dziecka; ćwiczenie kończy się uporządkowaniem dowodów.
+
 ## Bibliografia
 
 1. Lung function and breathing regulation parameters during pregnancy. 2005. [Badanie pierwotne](https://pubmed.ncbi.nlm.nih.gov/15616844/).
