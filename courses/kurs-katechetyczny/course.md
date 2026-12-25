@@ -1120,7 +1120,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.8. Odróżnienie symboliki od materii koniecznej dla ważności sakramentu
 - Plik: `18_08_odroznienie_symboliki_od_materii_koniecznej_dla_waznosci_sakramentu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](18_08_odroznienie_symboliki_od_materii_koniecznej_dla_waznosci_sakramentu.md)
 
 #### 18.9. Odróżnienie sakramentaliów od sakramentów
 - Plik: `18_09_odroznienie_sakramentaliow_od_sakramentow.md`
