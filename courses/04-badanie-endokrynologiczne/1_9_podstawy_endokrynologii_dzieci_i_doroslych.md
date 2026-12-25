@@ -1309,3 +1309,154 @@ Uczestnik powinien wykazać, że potrafi:
 Przed wykorzystaniem rozdziału w kursie certyfikacyjnym lub szkoleniu klinicznym zaleca się okresowy przegląd bibliografii, zwłaszcza wytycznych dotyczących ciąży, dojrzewania, menopauzy, cukrzycy i przejścia do opieki dla dorosłych. Materiał powinien być aktualizowany po zmianie rekomendacji towarzystw naukowych, zakresów referencyjnych laboratoriów lub polskich regulacji zawodowych.
 
 **Najważniejsza zasada praktyczna:** prawidłowa interpretacja endokrynologiczna wymaga połączenia wieku, etapu rozwoju, fizjologii, objawów, metody laboratoryjnej i kontekstu pacjenta. Wynik laboratoryjny nie jest samodzielnym rozpoznaniem.
+
+
+## 27. 🕰️ Pracownia rozwoju osi HPG: minipuberta a zmienność hormonalna we wczesnym życiu
+
+**Czas pracy: 50–70 minut.** Uzupełnienie punktu 4.5 „Minipuberta”, w powiązaniu z punktami 3.3 i 12 dotyczącymi osi podwzgórze–przysadka–gonady i znaczenia wieku dla interpretacji wyników. Zajęcia mają charakter fizjologiczny i wykorzystują wymyślone wykresy na papierze. Nie przeprowadzamy badań dzieci ani dorosłych, nie omawiamy indywidualnych przypadków, nie wykonujemy zdjęć ciała, nie ustalamy płci ani nie podejmujemy decyzji dotyczących diagnostyki lub hormonoterapii. Liczby wyrażone w jednostkach JS i etapy oznaczone literami A–D są sztucznymi danymi edukacyjnymi. Nie reprezentują realnych stężeń LH, FSH, hormonów gonadalnych, wieku w dniach lub miesiącach, przedziałów referencyjnych ani progów medycznych. Do pracy wystarczą kartka, ołówek i prosty kalkulator.
+
+### 27.1. 🎯 Cele kształcenia
+
+Po wykonaniu pracowni uczestnik będzie potrafił:
+
+- opisać trzy okresy istotnej aktywności osi podwzgórze–przysadka–gonady w toku rozwoju: życie płodowe, przejściową aktywność w okresie niemowlęcym oraz pokwitanie;
+- wyjaśnić znaczenie zmiany środowiska hormonalnego po porodzie i rozróżnić przejściową aktywację osi HPG od klasycznego dojrzewania;
+- wskazać funkcję podwzgórza, gonadotropin LH i FSH oraz odrębne zadania wybranych komórek gonad w przekazywaniu informacji hormonalnej;
+- rozpoznawać, że różne hormony nie muszą osiągać najwyższych wartości w tej samej chwili, nawet przy aktywacji tej samej osi;
+- opisać przebieg szeregu fikcyjnych danych zgodnie z osią czasu i odróżnić pojedynczy wynik, trend oraz czas wystąpienia maksimum;
+- udokumentować, jakie informacje o etapie rozwoju i metodzie są konieczne do późniejszej profesjonalnej interpretacji, nie formułując samodzielnych rozpoznań.
+
+### 27.2. 📚 Fundament teoretyczny: oś rozrodcza nie jest wyłączona od narodzin do adolescencji
+
+Oś podwzgórze–przysadka–gonady (HPG) jest jednym z głównych układów regulacji hormonalnej. Podwzgórze wykorzystuje między innymi impulsową emisję gonadoliberyny, czyli GnRH. Przedni płat przysadki odpowiada za wydzielanie gonadotropin: LH oraz FSH. Ich działanie wiąże się z regulacją funkcji gonad, które uczestniczą w produkcji hormonów płciowych i innych mediatorów. Informacje w osi są modulowane przez sprzężenia zwrotne i dodatkowe mechanizmy zależne od etapu życia.
+
+W toku rozwoju oś nie zachowuje jednej stałej charakterystyki. Jest aktywna już w życiu płodowym, w okresie okołoporodowym doświadcza zmian środowiska hormonalnego, następnie może przejściowo ulec nasilonej aktywacji we wczesnym niemowlęctwie, a później pozostaje względnie wyciszona do ponownej aktywacji przy pokwitaniu. To przebieg procesów rozwojowych, a nie zestaw ostrych przełączników działających w tym samym dniu u wszystkich dzieci. Podręcznik Endotext [1] oraz przegląd w Endocrine Reviews [2] opisują to zjawisko w ramach fizjologii rozwoju osi HPG.
+
+Minipuberta to określenie fizjologicznego, przemijającego okresu aktywacji osi HPG po urodzeniu. Jednym z ważnych czynników jest zmiana oddziaływania łożyskowego środowiska hormonalnego po porodzie. W pierwszych tygodniach i miesiącach poziomy wybranych gonadotropin oraz hormonów gonadalnych mogą istotnie się zmieniać. Kształt krzywych nie jest identyczny dla każdego hormonu, płci ani etapu rozwoju. Nie należy traktować ogólnej nazwy „minipuberta” jako identycznego, uniwersalnego przedziału czasowego dla wszystkich pomiarów.
+
+W wytycznych Endo-ERN z 2022 r. [3] i włoskich towarzystw SIAMS/SIEDP z 2026 r. [4] omówiono znaczenie tej fazy również w specjalistycznej endokrynologii pediatrycznej. Pracownia nie przenosi jednak do gry żadnych kryteriów klinicznych ani zaleceń badań. Nie próbujemy samodzielnie określać, czy u konkretnej osoby oś rozwija się prawidłowo. Szczególne znaczenie mają wcześniactwo, dokładny wiek w chwili pobrania, metoda oznaczeń oraz odpowiedni materiał odniesienia; zainteresowanie tą fizjologią nie zastępuje konsultacji pediatrycznej.
+
+Uproszczone zestawienie funkcji:
+
+| Składnik osi | Podstawowa rola | Znaczenie dla sposobu interpretacji |
+| --- | --- | --- |
+| GnRH | Sygnał podwzgórzowy regulujący wydzielanie gonadotropin | Aktywacja podwzgórza i odpowiedź przysadki nie są jedną wielkością pomiarową. |
+| LH | Jedna z gonadotropin wpływających na wybrane komórki gonad | Przebieg LH nie musi być identyczny jak przebieg FSH. |
+| FSH | Druga gonadotropina, związana z innymi funkcjami komórkowymi gonad | Informacja częściowo odrębna od LH; sam iloraz nie opisuje całej osi. |
+| Hormony gonadalne | Produkty działania wyspecjalizowanych komórek gonad | Ich obecność i czas zmiany zależą od etapu rozwoju i różnych procesów regulacyjnych. |
+| AMH i inhibiny | Wybrane mediatory produkowane przez określone komórki gonad | Wnoszą inne informacje o funkcji komórkowej; nie zastępują automatycznie pozostałych pomiarów. |
+
+W uproszczonej fizjologii jądra LH uczestniczy w regulacji czynności komórek Leydiga, a FSH wspiera określone funkcje komórek Sertoliego. W jajniku LH i FSH uczestniczą w złożonej regulacji funkcji komórek pęcherzykowych i steroidogenezy. Zależności te zmieniają się wraz z rozwojem tkanek. Nie należy przenosić obrazu pokwitania dorosłej osoby na niemowlę ani traktować jednego oznaczenia jako kompletnej oceny etapów rozwoju.
+
+Badanie COPENHAGEN Minipuberty Study [5,6] dostarczyło szczegółowych danych o dynamicznych zmianach hormonów w pierwszym roku życia dzieci urodzonych o czasie. Analizując takie opracowania, trzeba pamiętać o doborze populacji i metod. Obserwacje jednej grupy nie ustalają automatycznie przebiegu hormonalnego każdego dziecka. W badaniach dotyczących niemowląt płci żeńskiej opisano również bardziej złożony, dwufazowy przebieg części hormonów [5]. Są to informacje o ogólnych wzorcach fizjologicznych, a nie narzędzia do określania płci, przyszłej płodności czy zdrowia jednostki na podstawie pojedynczych liczb.
+
+```mermaid
+flowchart TD
+A["Życie płodowe: aktywność osi HPG"] --> B["Okres okołoporodowy: zmiana wpływu łożyska"]
+B --> C["Wczesne niemowlęctwo: przejściowa aktywność HPG"]
+C --> D["Różne przebiegi LH, FSH i hormonów gonadalnych"]
+D --> E["Względne wyciszenie osi w dzieciństwie"]
+E --> F["Ponowna aktywacja przy pokwitaniu"]
+D --> G["Wiek, metoda, etap rozwoju i kontekst"]
+G --> H["Opis fizjologii, nie rozpoznanie z pojedynczej liczby"]
+```
+
+**Tekst alternatywny:** schemat zaczyna się od życia płodowego i aktywności osi HPG. Zmiana środowiska hormonalnego w okresie okołoporodowym prowadzi do przejściowej aktywności osi we wczesnym niemowlęctwie. Różne składniki hormonalne mogą mieć odmienne przebiegi. Następuje okres względnego wyciszenia osi, a przy pokwitaniu dochodzi do jej ponownej aktywacji. Interpretacja obserwacji wymaga uwzględnienia wieku, metody, etapu rozwoju oraz kontekstu. Schemat nie wyznacza granic wieku dla rozpoznania ani nie może służyć do klasyfikacji indywidualnego dziecka.
+
+### 27.3. 🎲 Pracownia na papierze: odczyt zmienności w osi czasu
+
+Narysuj poziomą oś i oznacz cztery kolejne punkty A, B, C i D. Są to etapy umownego procesu, a nie miesiące życia. Na osi pionowej zaznacz liczby od 0 do 10 JS. Przygotuj trzy kartki odpowiadające markerom X, Y i Z. X, Y i Z reprezentują odrębne, wymyślone wskaźniki aktywności różnych składników osi; nie podstawiamy do nich nazw określonych hormonów. W modelu każdy odczyt jest podany z góry i wszystkie cztery karty pomiarowe mają ten sam szkoleniowy status jakości.
+
+| Etap modelu | X | Y | Z |
+| --- | ---: | ---: | ---: |
+| A | 2 | 3 | 2 |
+| B | 8 | 5 | 4 |
+| C | 4 | 9 | 7 |
+| D | 2 | 4 | 3 |
+
+Zaznacz po cztery punkty dla każdego wskaźnika. Możesz wyróżnić je literami lub odmiennymi rodzajami linii, bez używania kolorów. Połącz punkty zgodnie z kolejnością liter. Nie wstawiaj żadnych dodatkowych pomiarów między punktami, ponieważ w modelu nie wiemy, jaki przebieg miały tam wartości. Linie na rysunku są wyłącznie pomocą graficzną w śledzeniu kolejności, a nie dowodem, że rzeczywisty proces zmieniał się liniowo w czasie.
+
+Dla X maksimum **wśród czterech znanych odczytów** wynosi osiem JS w punkcie B. Dla Y najwyższa odczytana wartość wynosi dziewięć JS w C, a dla Z siedem w C. Mówimy o maksimum wśród zarejestrowanych kart, a nie o biologicznym momencie najwyższego wydzielania. Możliwe jest, że między pomiarami wystąpiły inne odczyty, których nie obserwowano. W tym modelu uczymy się odróżniać najwyższy zaobserwowany wynik od stwierdzenia o całym nieprzerwanym przebiegu.
+
+Zauważ, że wszystkie trzy wskaźniki wykazują pewną zmianę po punkcie A. Zarazem ich punkty o najwyższych wartościach nie są jednakowe. Nie ma sprzeczności: model dopuszcza, że różne składniki układu odpowiadają w różnym tempie lub w różnym stopniu. Oznacza to, że pojedynczy odczyt X nie wystarcza do ustalenia najwyższego odczytu Y czy Z. Aby określić ich przebiegi, potrzebujemy odrębnych informacji.
+
+### 27.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący przekazuje trzy serie fikcyjnych odczytów pojedynczego wskaźnika X. Mają ilustrować różne historie prowadzące do tej samej wartości na końcu. Nie reprezentują grup klinicznych ani wyników realnych dzieci.
+
+| Etap | Seria P | Seria Q | Seria R |
+| --- | ---: | ---: | ---: |
+| A | 2 | 2 | 2 |
+| B | 8 | 5 | 2 |
+| C | 4 | 8 | 2 |
+| D | 2 | 2 | 2 |
+
+W P widoczne jest maksimum w punkcie B; w Q maksimum występuje w punkcie C, a w R wszystkie odczyty pozostają równe dwa JS. Jeżeli otrzymamy wyłącznie końcową kartę D z wartością 2 JS, wszystkie trzy warianty są możliwe. Nie można z niej stwierdzić, czy wcześniej zaobserwowano przejściowy wzrost, kiedy był najwyższy albo jak długo się utrzymywał.
+
+Różnica pomiędzy B i A w serii P wynosi 8 − 2 = 6 JS. Zmiana względna względem A wynosi (8 − 2)/2 × 100% = 300%. W serii Q porównanie B i A daje różnicę 3 JS i względną zmianę 150%. W późniejszym punkcie C serie P i Q wykazują różne relacje. Te obliczenia są poprawne jako rachunki w modelu, ale nie mają wartości progowej. Nie można nazwać wyniku 300% oznaką choroby, prawidłowego dojrzewania czy sprawności określonego narządu.
+
+Drugi przykład dotyczy braku odczytu. Jeżeli usuniemy kartę B z serii P, obserwujemy tylko A = 2, C = 4 i D = 2. Najwyższy wynik wśród dostępnych kart wynosi 4 JS w punkcie C. Nie oznacza to, że w rzeczywistym przebiegu punkt B miał wartość mniejszą niż 4; wartość B jest nieobecna. Uczestnik powinien zapisać „najwyższy z dostępnych wyników” zamiast „maksimum całego przebiegu”. Nie wolno podstawiać zera ani średniej z A i C za nieuzyskany pomiar.
+
+Trzeci przykład pokazuje rolę wieku. Dwie fikcyjne karty X wskazują 5 JS. Na pierwszej zapisano etap B, na drugiej etap D. Same liczby są zgodne, ale nie opisują koniecznie identycznego kontekstu rozwojowego. Dokumentacja powinna przechowywać etykietę odpowiadającą momentowi pomiaru, a nie zastępować ją ogólną nazwą „okres niemowlęcy”. To, czy odczyt mieści się w prawdziwym zakresie referencyjnym, wymagałoby odrębnych informacji o materiale, dokładnym wieku, metodzie i populacji odniesienia. JS nie mają takich zakresów.
+
+### 27.5. 🧩 Scenariusze interpretacyjne: fizjologia i ograniczenia
+
+**Scenariusz A: gonadotropiny nie są jedną liczbą.** Uczestnik widzi, że X wzrósł między A i B, natomiast Y osiągnął najwyższy znany odczyt między B i C. Pisze „cała oś osiągnęła maksimum w B”. To nieuprawnione. W papierowej tabeli możemy opisać przebieg X, Y i Z osobno, ale nie zdefiniowano jednego wskaźnika maksimum całej osi. Hormon podwzgórzowy, gonadotropina i mediator gonadalny odgrywają różne role, a ich krzywe nie muszą pokrywać się w czasie.
+
+**Scenariusz B: niepełna metryka wieku.** Dwie karty w fikcyjnym archiwum mają zapisek „niemowlę” i tę samą wartość X. Nie odnotowano dokładnego momentu, metody ani grupy odniesienia. Nie można nazywać tych wyników porównywalnymi tylko dlatego, że oba dotyczą pierwszego roku życia. Stan fizjologiczny w pierwszych tygodniach życia może się różnić od stanu w późniejszym niemowlęctwie. Materiały badawcze [5,6] pokazują znaczenie dobrze opisanej osi czasu i metody przy budowaniu danych odniesienia.
+
+**Scenariusz C: nie należy mylić etapów rozwoju z jedną chorobą.** Kolega opisuje każde przejściowe nasilenie aktywności osi HPG jako klasyczne pokwitanie. Uczestnik powinien odróżnić fizjologiczną minipubertę od późniejszego pokwitania, jako odrębne okresy umieszczone w kontekście rozwoju. Nie wnioskujemy przy tym, że każda obserwacja we wczesnym życiu jest wariantem fizjologicznym. Ocena rzeczywistego przypadku może wymagać specjalistycznej wiedzy; model nie rozstrzyga fizjologii i patologii u jednostki.
+
+**Scenariusz D: wyniku końcowego nie wolno zamieniać w przewidywanie płodności.** W papierowym modelu obserwujemy wysoką wartość X w B i niską w D. Nie znamy właściwości biologicznych badanego układu, długości etapów ani dalszych zmian po D. Nie można z tego wyznaczyć przyszłego rozwoju ani czynności gonad u konkretnej osoby. Znajomość ogólnych mechanizmów fizjologii jest podstawą do rozumienia pytań specjalistycznych, lecz sama nie odpowiada na nie w indywidualnym przypadku.
+
+### 27.6. ✍️ Praca własna
+
+1. W umownej serii X zapisano kolejno 3, 6, 9 i 3 JS. Podaj najwyższy z zaobserwowanych odczytów oraz odpowiadający mu etap A–D. Oblicz zmianę bezwzględną od A do C. Czy możesz stwierdzić, że w okresie pomiędzy B i C nie było wartości większej od dziewięciu JS?
+2. Zbuduj trzy warianty czterech odczytów X, w których D = 4 JS, lecz kolejno: w pierwszym maksimum występuje w B, w drugim w C, w trzecim wszystkie odczyty są jednakowe. Podaj liczby i wyjaśnij, czego nie można ustalić z pojedynczej karty D.
+3. Dwa różne wskaźniki modelowe mają przebiegi X = 2, 8, 4, 2 i Y = 4, 5, 9, 7. Zapisz osobno etapy ich najwyższych znanych wartości. Czy wiadomo, jaki jest wspólny „maksymalny poziom całej osi”? Uzasadnij.
+4. Otrzymano kartę A = 2 JS, B = „nie uzyskano”, C = 8 JS, D = 3 JS. Oblicz różnicę między najwyższym dostępnym i najniższym dostępnym wynikiem. Wyjaśnij, dlaczego nie wolno określać rozstępu pełnej serii bez jej punktu B.
+5. Popraw zdanie: „Pojedyncza wartość gonadotropiny u niemowlęcia dowodzi, czy w przyszłości dojdzie do prawidłowego pokwitania”. Na podstawie wiedzy o etapach osi HPG zapisz, czym może być informacja o jednym pomiarze i czego nie ustala ona samodzielnie. Nie przedstawiaj zaleceń badań ani leczenia.
+
+### 27.7. ✅ Klucz odpowiedzi i uzasadnienia
+
+1. Najwyższy z obserwowanych odczytów to dziewięć JS w C. Różnica C−A = 9−3 = 6 JS. Nie mamy odczytów pomiędzy B i C, więc nie możemy wykluczyć większej wartości w nieobserwowanym przedziale.
+2. Przykład: P = 2, 9, 6, 4; Q = 2, 5, 9, 4; R = 4, 4, 4, 4. W każdej serii ostatnia wartość wynosi cztery JS, ale przebiegi wcześniej są różne. Sam wynik D nie identyfikuje historii zmian ani czasu najwyższego odczytu.
+3. Dla X maksimum znanych odczytów przypada na B (8 JS), dla Y na C (9 JS). Nie zdefiniowano wspólnej wielkości dla całej osi, więc nie da się ustalić jej „maksimum” poprzez wybranie jednego z tych pomiarów. Nie wolno sumować wartości i nazywać sumy aktywnością osi bez modelu odpowiedniego dla danej wielkości.
+4. Najwyższy dostępny odczyt wynosi 8, najniższy 2 JS. Różnica dostępnych wyników to 6 JS. Brak B oznacza, że nie wiemy, czy pełny rozstęp był równy sześć, czy większy. Nie przypisujemy B zera ani własnej oceny.
+5. Przykładowy zapis: „Pojedyncze oznaczenie może dostarczyć informacji o danym hormonie w określonym czasie i warunkach, przy odpowiednio dobranej metodzie i zakresie odniesienia. Oś HPG wykazuje zmiany w różnych etapach rozwoju. Jeden odczyt nie opisuje całego przebiegu minipuberty, funkcji wszystkich składników osi ani przyszłego rozwoju konkretnej osoby”. Nie należy samodzielnie wnioskować o rozpoznaniu albo przyszłej płodności.
+
+**Rubryka formacyjna (10 punktów):** zadanie 1 – 2 pkt za obliczenie i ograniczenie danych; zadanie 2 – 2 pkt za trzy poprawne szeregi i wyjaśnienie niejednoznaczności; zadanie 3 – 2 pkt za rozdzielenie dynamiki wskaźników i brak fikcyjnego wyniku łącznego; zadanie 4 – 2 pkt za rachunek dostępnych danych oraz rozpoznanie luki; zadanie 5 – 2 pkt za prawidłowe określenie zakresu pojedynczej obserwacji i granic jej interpretacji. Jeżeli kursant utożsamia końcowy pomiar z całą historią osi, wraca do części 27.4. Jeżeli utożsamia minipubertę z klasycznym pokwitaniem, wraca do części 27.2.
+
+### 27.8. 📌 Słownik
+
+- **HPG:** oś podwzgórze–przysadka–gonady.
+- **GnRH:** gonadoliberyna, hormon podwzgórzowy uczestniczący w regulacji wydzielania gonadotropin.
+- **LH i FSH:** gonadotropiny o odrębnych czynnościach w regulacji funkcji gonad.
+- **Minipuberta:** fizjologiczna przejściowa aktywność osi HPG w okresie wczesnego niemowlęctwa.
+- **Pokwitanie:** kolejny etap aktywacji układu rozrodczego w toku rozwoju.
+- **Najwyższy odczyt obserwowany:** maksimum wśród dostępnych danych, a nie koniecznie maksimum całego procesu biologicznego.
+- **Szereg czasowy:** uporządkowany zestaw wartości przypisanych konkretnym momentom.
+- **Wartość nieuzyskana:** element szeregu, którego treść nie jest znana i nie może zostać zastąpiona arbitralnym wynikiem.
+
+### 27.9. 🌍 Źródła i materiały uzupełniające
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Przydatność nagrań oceniono z opisów; nie odtwarzano materiałów wideo. Poniższe publikacje kliniczne i akademickie są źródłami informacji o fizjologii, nie planami badań lub leczenia konkretnego dziecka.
+
+1. [Endotext – Normal and Abnormal Puberty](https://www.ncbi.nlm.nih.gov/sites/books/NBK279024/), angielski, akademicki rozdział dostępny w dniu odczytu. Rozdziela minipubertę, późniejsze pokwitanie i znaczenie odrębnych zmian gonadotropin.
+2. [Mini-Puberty, Physiological and Disordered: Consequences, and Potential for Therapeutic Replacement (2024)](https://academic.oup.com/edrv/article/45/4/460/7618576), angielski, przegląd w Endocrine Reviews. Uzupełnia wiedzę o przejściowej aktywności osi; nie korzystamy z opisów leczenia w celu wydawania zaleceń.
+3. [Endo-ERN – Pubertal induction and transition to adult sex hormone replacement in patients with congenital pituitary or gonadal reproductive hormone deficiency (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9066594/), Europa, angielski, dokument zawodowy. Materiał opisuje fazę fizjologiczną w kontekście specjalistycznej opieki, a nie samodzielnego postępowania kursanta.
+4. [SIAMS/SIEDP – Management of andrological disorders from childhood and adolescence to transition age, part 2 (2026)](https://pmc.ncbi.nlm.nih.gov/articles/PMC13451516/), Włochy, angielski, wytyczne towarzystw. Wykorzystano ogólne omówienie minipuberty jako okresu fizjologicznego i zmienności między składnikami osi.
+5. [A Biphasic Pattern of Reproductive Hormones in Healthy Female Infants: The COPENHAGEN Minipuberty Study (2022)](https://pubmed.ncbi.nlm.nih.gov/35704034/), Dania, angielski, prospektywne badanie podłużne. Przydatne do zrozumienia złożonego przebiegu czasowego hormonów; nie przenosimy jego danych do modelu JS.
+6. [COPENHAGEN Minipuberty Study – profil kohorty (2021)](https://pubmed.ncbi.nlm.nih.gov/34156716/), Dania, angielski, publikacja metodologiczna. Wyjaśnia znaczenie wielokrotnych pomiarów, populacji i wieku w badaniach rozwoju.
+7. [Zapletalová J. – Minipuberta, významné a dosud opomíjené období pohlavního vývoje (2022)](https://www.cspediatrie.cz/en/artkey/ped-202290-0006_minipuberty-an-important-and-still-neglected-period-of-sexual-development.php), Czechy, czeski, czasopismo Česko-slovenská pediatrie. Pomaga porównać nomenklaturę rozwoju osi HPG.
+8. [Owłosienie łonowe w okresie niemowlęcym – przegląd literatury i prezentacja dwóch przypadków (2023)](https://www.termedia.pl/Owlosienie-lonowe-w-okresie-niemowlecym-przeglad-literatury-i-prezentacja-dwoch-przypadkow%2C138%2C51056%2C0%2C0.html), Polska, polski, publikacja pediatryczna. Wartość dydaktyczna: przykład znaczenia zmienności hormonalnej i ostrożności interpretacji. Nie odczytujemy indywidualnych przypadków jako reguły dla wszystkich dzieci.
+9. [Chinese Medical Association – 微小青春期, materiał edukacyjny (2023)](https://www.cma.org.cn/art/2023/2/2/art_4584_49441.html), Chiny, chiński, artykuł popularnonaukowy recenzowany w ramach instytucji. Służy porównaniu nazewnictwa minipuberty, nie różnicowaniu stanów u własnego dziecka.
+10. [Endocrine Society – Neuroendocrine Reproductive Transitions, prezentacja „Minipuberty: What is it and What is its Function?”](https://media.endocrine.org/Video/Neuroendocrine_Reproductive_Transitions/AC167B3A-DFA6-40E4-9C3D-71640C0CCF1C), angielski, strona materiału konferencyjnego z wykładem Marie L. Ljubicic. Data wykładu i dostępność całego filmu dla każdego użytkownika niepotwierdzone; nie korzystano z treści za ograniczeniem dostępu.
+11. [University of Wisconsin–Madison, HOPE Curriculum – Puberty](https://www.pediatrics.wisc.edu/education/hope-curriculum/modules/puberty-disorders/), USA, angielski, akademicki moduł wykładów i materiałów wideo. Służy porównaniu pojęcia klasycznego dojrzewania z fazami aktywności omawianymi w tej pracowni; nie jest instrukcją samodzielnej opieki nad dzieckiem.
+
+**Zadanie medialne:** zestaw definicję minipuberty z publikacji Endotext i czeskiego lub chińskiego tekstu. Zaznacz, gdzie autorzy opisują przejściową aktywację osi, a gdzie omawiają już późniejsze etapy rozwoju. Następnie zapoznaj się z publicznie dostępną częścią materiału akademickiego [10] lub [11] i sprawdź, czy wykład rozróżnia funkcję gonadotropin i hormonów gonadalnych. Nie wykorzystuj opisów filmów jako źródeł indywidualnych decyzji. Treści innych regionów pozostawiono do kolejnych lekcji, gdy potwierdzone zostaną adekwatne źródła. Nie kopiujemy chronionych wykresów ani nagrań.
+
+### 27.10. 💡 Podsumowanie praktyczne
+
+Jedna oś hormonalna może mieć różne fazy aktywności w toku życia. Minipuberta ilustruje przejściową aktywność układu HPG po zmianie warunków okołoporodowych. Nie jest synonimem klasycznego pokwitania, a poszczególne elementy osi nie muszą zmieniać się równocześnie. Pojedynczy wynik należy odnosić do daty, wielkości mierzonej i metody, a najwyższy zaobserwowany odczyt odróżniać od nieznanego przebiegu pomiędzy pomiarami. Papierowe serie uczą prawidłowego rozumienia czasu i zmienności; nie zastępują oceny rozwoju ani nie przewidują przyszłego zdrowia konkretnej osoby.
+
