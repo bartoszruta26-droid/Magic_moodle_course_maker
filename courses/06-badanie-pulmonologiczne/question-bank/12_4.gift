@@ -1,0 +1,71 @@
+::PULM_12_4_RYZYKO_01::Fikcyjna grupa 400 osób otrzymała zaproszenie, 260 wykonało badanie. Co opisuje 260/400? {
+=Udział w badaniu, 65%.#To proporcja osób wykonujących badanie wśród zaproszonych.
+~Redukcję ryzyka zgonu o 65%.#Nie podano zdarzeń ani porównania grup.
+~Ryzyko wykrycia choroby, 65%.#Licznik dotyczy wykonania badania, nie wykrycia.
+}
+
+::PULM_12_4_RYZYKO_02::W grupie przydzielonej 500 osób i 12 zdarzeń w pełnej obserwacji. 350 osób wykonało badanie. Jakie jest ryzyko zdarzenia w całej grupie? {
+=12/500, czyli 2,4%.#Mianownik to cała przydzielona grupa.
+~12/350, około 3,4%.#Nie wiadomo, ile zdarzeń dotyczy uczestników.
+~350/500, czyli 70%.#To udział, nie ryzyko zdarzenia.
+}
+
+::PULM_12_4_RYZYKO_03::W fikcyjnym badaniu losowym ryzyko zdarzenia wynosi 1% w A i 2% w B. Różnica B minus A to: {
+=1 punkt procentowy.#Odejmujemy wartości procentowe.
+~50 punktów procentowych.#50% to względna różnica względem B.
+~2 punkty procentowe.#To ryzyko B, nie różnica.
+}
+
+::PULM_12_4_RYZYKO_04::Ryzyko A wynosi 3%, B wynosi 4%. Jaka jest względna różnica względem B? {
+=25%.#Różnicę jednego punktu procentowego dzielimy przez 4%.
+~1%.#Różnica bezwzględna wynosi jeden punkt procentowy.
+~75 punktów procentowych.#75% byłoby ilorazem ryzyk, a nie różnicą.
+}
+
+::PULM_12_4_RYZYKO_05::W badaniu 80 osób samodzielnie wybrało udział, 80 z niego zrezygnowało. U uczestników mniej zdarzeń. Co wynika z opisu? {
+=Odnotowano różnicę między grupami, a przyczyny nie ustalono.#Dobór grup nie był losowy.
+~Przesiew na pewno spowodował całą różnicę.#Nie wykluczono innych czynników.
+~Nie wolno opisać różnicy liczbowej.#Można opisać obserwację z jej ograniczeniem.
+}
+
+::PULM_12_4_RYZYKO_06::W grupie R 100 osób, u 92 udokumentowano status X; 4 z nich miały zdarzenie. Ile osób ma nieznany status? {
+=8.#100 minus 92. Brak danych nie jest brakiem zdarzenia.
+~96.#To dopełnienie czterech znanych zdarzeń, obejmujące nieznanych.
+~0.#Obserwacja nie jest kompletna.
+}
+
+::PULM_12_4_RYZYKO_07::W grupie 100 osób znamy 4 zdarzenia i 90 potwierdzonych braków zdarzenia. Jakie są skrajne możliwe odsetki X? {
+=4 do 10%.#Sześć nieznanych może w skrajnych wariantach nie mieć zdarzenia albo wszystkie je mieć.
+~4 do 90%.#90 to liczba potwierdzonych braków zdarzenia.
+~Dokładnie 4%.#Zakładałoby to brak zdarzeń u wszystkich nieznanych.
+}
+
+::PULM_12_4_RYZYKO_08::W R odsetek zdarzeń może wynosić od 4 do 10%, w S jest potwierdzone 6%. Co można stwierdzić? {
+=Nie ustalono kierunku różnicy w całej grupie R.#6% znajduje się między skrajnymi wartościami R.
+~R ma na pewno niższe ryzyko.#Maksimum R przekracza 6%.
+~S ma na pewno niższe ryzyko.#Minimum R jest mniejsze niż 6%.
+}
+
+::PULM_12_4_RYZYKO_09::Dwie fikcyjne historie kończą się w tej samej dacie, ale rozpoznanie w jednej nastąpiło wcześniej. Co może zmienić się automatycznie? {
+=Czas liczony od rozpoznania.#Wcześniejszy punkt rozpoczęcia może wydłużyć obserwowane przeżycie bez zmiany daty zgonu.
+~Data zgonu.#W modelu data końcowa się nie zmieniła.
+~Udowodniona skuteczność przesiewu.#Taka konstrukcja nie dowodzi zmiany ryzyka populacyjnego.
+}
+
+::PULM_12_4_RYZYKO_10::W grupie A liczącej 2000 osób wykonano 1000 badań i wykryto 30 zmian. W grupie B wykonano 500 badań i wykryto 20 zmian. Bez dalszych danych, co opisuje 30/1000? {
+=Odsetek wykryć na wykonane badania A, 3%.#Nie znamy liczby odrębnych osób ani późniejszego wyniku klinicznego.
+~Ryzyko zgonu A, 3%.#Nie podano zgonów.
+~Dokładny odsetek wszystkich osób chorych A.#Wykrycia na badania nie są rozpoznaniem całej populacji.
+}
+
+::PULM_12_4_RYZYKO_11::Osoba przydzielona do strategii zapraszania do programu nie wykonała badania. Jak traktować jej wynik w głównym porównaniu według przydziału? {
+=Zachować w przydzielonej grupie i odnotować brak udziału.#Rozróżniamy przydział i wykonanie.
+~Automatycznie przenieść do grupy porównawczej.#Zmieniłoby to grupę względem losowego przydziału.
+~Usunąć niezależnie od kompletności obserwacji.#Takie wykluczenie może zaburzyć porównanie.
+}
+
+::PULM_12_4_RYZYKO_12::Film edukacyjny o przesiewie podaje korzyści z rzeczywistego badania. Czy z filmu wolno uzupełnić brakujące wyniki osób w naszym fikcyjnym rejestrze? {
+=Nie, brak pozostaje brakiem danych.#Źródło zewnętrzne może wyjaśnić metodę, lecz nie dostarcza indywidualnych wyników.
+~Tak, jeśli autorem jest towarzystwo naukowe.#Wiarygodność autora nie uzupełnia brakujących zdarzeń.
+~Tak, jeśli liczba odsłon jest duża.#Popularność nie potwierdza danych z fikcyjnego rejestru.
+}
