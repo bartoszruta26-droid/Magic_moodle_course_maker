@@ -318,6 +318,90 @@ Niskie stężenie estradiolu z wysokim FSH może sugerować pierwotne zaburzenie
 
 U mężczyzn estradiol może być przydatny w wybranych sytuacjach, np. przy ginekomastii, zaburzeniach równowagi androgenowo-estrogenowej lub monitorowaniu określonych terapii. Należy unikać nadinterpretacji niewielkich odchyleń uzyskanych metodą o ograniczonej dokładności przy niskich stężeniach.
 
+#### 9.3.1. 📊 Estradiol – współzmienność wyników różnych metod a zgodność w zakresie małych wartości
+
+**Cel:** rozumieć, dlaczego silna korelacja dwóch serii nie dowodzi ich zgodności liczbowej, a stałe odchylenie bezwzględne stanowi różny odsetek przy różnych mianownikach. Rozdzielać odchylenie metod od zmienności biologicznej, wartość liczbową od informacji o granicy raportowania i certyfikację określonej procedury od uniwersalnej oceny technologii. Wszystkie dane to sztuczne karty opisujące umowną wielkość W w jednostkach J. Nie są to stężenia estradiolu, progi, zakresy referencyjne ani zalecenia. Nie wykonujemy badań, nie pobieramy materiału, nie przygotowujemy próbek, nie testujemy urządzeń, nie wyznaczamy czynników korygujących dla rzeczywistych metod i nie dokonujemy rozpoznania. Nie używamy danych uczestników ani innych osób. Przy rzeczywistych pytaniach zdrowotnych potrzebna jest odpowiednia ocena profesjonalna, a pilnej pomocy nie wolno opóźniać rachunkami. Warsztat wymaga wyłącznie papieru i prostego kalkulatora.
+
+##### 🧠 Dwa aspekty jakości wyniku
+
+Estradiol (E2) jest steroidowym hormonem, którego stężenie zależy między innymi od procesów rozwojowych i fizjologicznych oraz okoliczności klinicznych. Jak wskazano w poprzedniej części rozdziału, szczególnym wyzwaniem mogą być niewielkie odchylenia przy małych stężeniach. Istnieje różnica pomiędzy pytaniem „czy poziom E2 różni się biologicznie w dwóch chwilach” a pytaniem „czy dwie procedury przypisują podobną wartość tej samej wielkości w porównywalnym materiale”. W pierwszym przypadku ważna jest zmienność biologiczna oraz sposób ustalenia wartości, w drugim właściwości metod, zakresy raportowania i warunki odniesienia. Nie można przesądzać o odpowiedzi na pierwsze pytanie na podstawie różnicy między metodami.
+
+Oznaczenia immunochemiczne opierają się na rozpoznaniu analitu przez elementy wiążące, a wynik odczytu jest powiązany z właściwościami konkretnej procedury. Chromatografia cieczowa sprzężona z tandemową spektrometrią mas (LC-MS/MS) wykorzystuje inne zasady rozdzielania i identyfikowania analitu. Różnice tych mechanizmów mają znaczenie dla selektywności i wiarygodności pomiaru, szczególnie gdy związki o podobnej budowie lub inne elementy matrycy wpływają na sygnał. Nie wynika z tego, że każda metoda jednej klasy jest zawsze lepsza od każdej metody drugiej klasy. Każda konkretna procedura wymaga określenia swojego działania w danym zakresie, właściwej matrycy i warunkach. Nie ustalamy tu laboratoryjnych sposobów rozwiązywania problemów analitycznych.
+
+W stanowisku Endocrine Society dotyczącym pomiarów estradiolu z 2013 r. zwrócono uwagę na trudność wiarygodnego oznaczania bardzo małych stężeń. Późniejsze badania porównawcze wykazały różnice między wybranymi metodami pomiarowymi, a jednocześnie pokazały, że właściwości konkretnych procedur nie są stałą cechą całej kategorii technologii. Przykładowe badanie z Korei Południowej przedstawia wysoką współzmienność odczytów oraz istniejące odchylenie między metodami. To użyteczny przykład rozdzielności dwóch zagadnień, a nie źródło uniwersalnego współczynnika przeliczeniowego dla wyników E2. W tym warsztacie nie przenosimy liczb z badań na modele ani nie wyliczamy obecnego stężenia hormonu u osoby badanej.
+
+##### 📐 Silna współzmienność nie jest równoznaczna z zgodnością
+
+Wyobraź sobie dwa papierowe raporty, z których jeden jest oznaczony jako P, a drugi jako R. Zależność R = P + 3 J jest z góry zdefiniowana w abstrakcyjnym modelu. Dla każdej wartości P, która wzrasta o 1 J, wartość R wzrasta również o 1 J. Na wykresie punktowym pary leżą dokładnie na rosnącej linii prostej. Jeżeli P przyjmuje co najmniej dwie różne wartości, współczynnik korelacji Pearsona w tym idealnym modelu wynosi +1. Mimo to każda para ma odchylenie R − P = +3 J, a więc nie leży na linii równości R=P. Korelacja opisuje siłę określonego rodzaju współzmienności, a nie bliskość liczb. W skrajnym przypadku obie serie mogą być niemal dokładnymi przekształceniami liniowymi przy bardzo dużej różnicy wartości.
+
+Jeżeli wszystkie wartości R powstają przez mnożenie P przez dodatni współczynnik różny od jedności, również możemy mieć idealnie dodatnią korelację i różnicę zależną od wielkości P. Przy wzorze R = 1,2 × P odchylenie bezwzględne wynosi 0,2 × P, a względne odchylenie przy dodatnim P wynosi 20%. Dla różnicy stałej względne odchylenie zmienia się przy każdym P. W praktycznym porównaniu metod może istnieć jednocześnie składnik stały, zależny od poziomu lub inne rozbieżności oraz niedoskonałości pomiaru. Cztery sztuczne pary nie wystarczają do formalnej walidacji metod, oszacowania pełnej niepewności, granic zgodności lub udowodnienia modelu przyczynowego. Uczymy się sprawdzania różnic, nie ustanawiania przelicznika.
+
+W zadaniu różnicę ze znakiem definiujemy jako d = R − P, obie wartości mają tę samą jednostkę J. Moduł różnicy |d| nie ma kierunku i mówi o wielkości odchylenia. Procentową różnicę wyliczamy jako 100 × d/P przy dodatnim, dokładnie podanym P. To P jest umownym odniesieniem w tej konkretnej tabeli; zmiana mianownika na R daje inny procent. Sama różnica metod nie rozstrzyga, która jest bliższa wartości mierzonej. Aby określać błąd w odniesieniu do wartości referencyjnej, konieczna jest uzasadniona podstawa odniesienia, nie jedynie preferencja autora. W papierowej tabeli P reprezentuje umowną podstawę rachunku, a nie rzeczywistą procedurę referencyjną lub prawdziwą wartość.
+
+##### 🔎 Zakres małych wartości i brak mianownika
+
+Mały mianownik sprawia, że ta sama różnica bezwzględna stanowi duży procent. Przy P=3 J i d=3 J różnica względna wynosi 100%, przy P=30 J i d=3 J wynosi 10%, a przy P=300 J wynosi 1%. To czysta własność arytmetyki. Nie wynika z tego odrębna klasyfikacja kliniczna żadnego z tych przypadków, nie wynika też, że niskie stężenia należy ignorować. W programach standaryzacyjnych estradiolu, np. CDC HoSt, ocena jakości procedur uwzględnia zakresy oznaczeń i stosuje określone warunki wyrażania odchylenia. Rozróżnienie bezwzględnej i procentowej wielkości różnicy może więc mieć znaczenie metodologiczne. Kryteria programu dotyczą konkretnego zastosowania i porównań z procedurą odniesienia; nie kopiujemy ich jako progów klinicznych lub norm dla pojedynczej osoby.
+
+Jeżeli dokument zawiera nierówność, np. P zapisane jako „< 4 J”, nie możemy traktować 4 J jako rzeczywistej wartości. Nie jest to dokładny mianownik, a wynik poniżej określonej granicy może mieć różny status w dokumentacji. Granica wykrywania i granica oznaczalności to odrębne właściwości analityczne; samo słowo „niewykryty” nie oznacza zera. W zadaniu pozostawiamy oryginalny znak nierówności i nie wyliczamy rzekomo dokładnego procentu. Jeśli P=0 w abstrakcyjnym modelu, nawet przy dokładnie znanej R, procent nie jest określony. Można wówczas podać arytmetyczną różnicę bezwzględną lub ze znakiem, ale nie wartość względną. W przypadku braku P nie obliczamy nawet różnicy. Żadna procedura nie może być uznana za bardziej wiarygodną wyłącznie dlatego, że pokazała więcej cyfr lub wyświetliła liczbę zamiast nierówności.
+
+```mermaid
+flowchart TD
+A[Fikcyjne pary metod i zakres] --> B{Czy ta sama wielkość i jednostka}
+B -->|Nie| C[Zachowaj brak porównywalności]
+B -->|Tak| D[Różnica ze znakiem i moduł]
+D --> E{Czy odniesienie dodatnie i dokładnie znane}
+E -->|Tak| F[Różnica względna z nazwanym mianownikiem]
+E -->|Nie| G[Nie obliczaj procentu]
+F --> H[Porównaj zakresy i rozkład różnic]
+G --> H
+C --> I[Opis bez rozpoznania]
+H --> I
+```
+
+**Tekstowy odpowiednik:** rozpoznaj, czy pary dotyczą tej samej fikcyjnej wielkości i jednostek; bez potwierdzenia nie traktuj ich jako porównywalnych. Oblicz różnicę ze znakiem i moduł tylko dla pełnych par. Procent wyznacz wyłącznie przy dodatnim dokładnie znanym odniesieniu, zachowując wskazanie mianownika. Porównaj rozkład różnic w różnych zakresach. Zakończ opisem ograniczenia, nie rozpoznaniem.
+
+##### 🧩 Rozwiązany przykład
+
+| Karta | P (J) | R (J) | d (J) | d/P × 100% |
+|---|---:|---:|---:|---:|
+| A | 3 | 6 | +3 | +100% |
+| B | 10 | 13 | +3 | +30% |
+| C | 30 | 33 | +3 | +10% |
+| D | 300 | 303 | +3 | +1% |
+| E | < 4 | 5 | nieustalone dokładnie | nieustalone |
+| F | 0 | 3 | +3 | nieokreślone |
+
+Kompletne dodatnie pary A–D mają dokładnie tę samą różnicę +3 J i różne różnice względne. Idealna współzmienność jest w tym modelu skutkiem definicji, a nie dowodem dobrej zgodności. Nie wnioskujemy z tego, że można odejmować 3 J od dowolnego wyniku rzeczywistego. W E symbol nierówności nie jest dokładnym pomiarem liczbowym; nie podstawiamy 4. W F znana jest różnica ze znakiem, ale iloraz względem zera nie jest określony. W żadnej karcie nie ma informacji o stanie zdrowia. Również średnia różnica +3 J w A–D nie mówi o nieznanym odchyleniu w karcie E i nie jest empiryczną charakterystyką metod klinicznych.
+
+##### ✍️ Praca własna
+
+1. Karty G: P=5, 20, 100 J, a R=8, 23, 103 J. Oblicz różnice i procenty, opisz współzmienność bez utożsamiania jej ze zgodnością.
+2. Karty H: P=10, 20, 40 J, R=12, 24, 48 J. Oblicz różnice ze znakiem i procenty. Porównaj z G.
+3. Dwa dodatnie P wynoszą 5 i 50, każde R jest o 2 J mniejsze od P. Oblicz odchylenia względem P, a potem względem R. Uzasadnij zmianę wartości procentowej.
+4. Raport K: P niepodane, R=10 J; raport L: P=0, R=10 J. Wskaż, co można obliczyć dla każdej karty i czego nie ustalono.
+5. Papierowe dane M1 i M2 są zapisane w tej samej jednostce, lecz nie wiadomo, czy dotyczą tej samej matrycy i czasu. Czy wysoka korelacja kilku takich zapisów dowodzi zgodności procedur? Podaj brakujące założenia.
+6. Przygotuj krótkie neutralne sprostowanie fikcyjnego zdania „r=1, więc metoda jest idealna i wynik oznacza chorobę” bez diagnozowania ani proponowania przelicznika klinicznego.
+
+##### ✅ Klucz i rubryka
+
+1. Wszystkie d=+3 J, procenty +60%, +15%, +3%. Karty są zgodne z prostą przesuniętą względem linii równości, nie z idealną zgodnością.
+2. d wynoszą +2, +4, +8 J; procenty wszystkie +20%. G ma stałą różnicę bezwzględną i zmienny procent; H odwrotnie — stały procent i różnice zależne od P.
+3. d=−2 J w obu. Względem P: −40% i −4%. Przy pozostawieniu tego samego licznika d, ale podzieleniu przez R=3 i 48 J: około −66,7% i −4,17%. Należy zawsze podawać mianownik i kierunek różnicy; odwrócenie porównania zmieniłoby także znak.
+4. K: brak P, brak różnicy i procentu. L: d=+10 J, procent nieokreślony. Brak i zero to odrębne statusy.
+5. Nie. Nie potwierdzono tożsamości wielkości, matrycy i czasu. Nawet przy pełnej porównywalności silna korelacja nie dowodzi braku odchylenia. Nie przypisujemy automatycznej wiarygodności.
+6. „Idealna współzmienność liniowa może występować przy stałym lub proporcjonalnym odchyleniu. Nie ustalono zgodności z odniesieniem ani przydatności klinicznej; nie ma podstawy do rozpoznania.” Nie dopisywać porad ani progów.
+
+Rubryka: 12 punktów, po dwa na zadanie (rachunek lub identyfikacja braków i uzasadnienie granicy). Przy próbie wykorzystania prywatnych wyników lub ustalania leczenia prowadzący zatrzymuje zajęcia i przywraca fikcyjne karty. Nie ocenia szybkości; dopuszcza tabelę czytelną tekstowo, kalkulator i opis zamiast diagramu. Rzeczywista ocena metody wymaga specjalistycznej walidacji poza kursem.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+- Endocrine Society, USA, [Challenges to the measurement of estradiol: an endocrine society position statement](https://pubmed.ncbi.nlm.nih.gov/23463657/), 2013, angielski, oficjalne stanowisko o problemach analitycznych i niskich stężeniach.
+- CDC, USA, [Hormones Reference Laboratory](https://www.cdc.gov/clinical-standardization-programs/php/hormones/hormone-reference-laboratory.html), 2024, oraz [Improving performance – HoSt](https://www.cdc.gov/clinical-standardization-programs/php/hormones/improving-performance-host.html), aktualizacja 14.05.2026, angielski. Podstawa odróżnienia procedury referencyjnej, zakresu i sposobu wyrażenia odchylenia, nie wskazanie kliniczne.
+- [Analytical Performance Evaluation for Estradiol using Liquid Chromatography-Tandem Mass Spectrometry](https://pubmed.ncbi.nlm.nih.gov/36627012/), 2023, Korea Południowa, angielski, pierwotna praca porównawcza. Podstawa przykładu współwystępowania silnej współzmienności i odchylenia, bez przenoszenia jej liczb do kart.
+- CDC, [Are My Lab Results Accurate: Clinical Standardization Programs Advance Quality of Laboratory Testing](https://www.youtube.com/watch?v=oNUCIFm_81s), 19.05.2026, USA, angielski, oficjalny webinar publiczny. Sprawdzono autora, datę i opis; nie odtwarzano filmu, nie oceniano pełnej treści ani licencji. Nie kopiujemy mediów. Nie dodano innych regionalnych linków bez sprawdzonego dopasowania.
+
+**Zapamiętaj:** korelacja opisuje współzmienność, nie zgodność. Różnica bezwzględna i procentowa mają różne znaczenie, szczególnie przy małym mianowniku; żaden z tych rachunków sam nie rozstrzyga stanu zdrowia.
+
 ### 9.4. Progesteron
 
 Progesteron jest wytwarzany przede wszystkim przez ciałko żółte po owulacji, a w ciąży przez łożysko. Oznaczenie może pomóc w retrospektywnej ocenie, czy doszło do owulacji, jeśli pobranie zostanie wykonane w odpowiednim czasie.
