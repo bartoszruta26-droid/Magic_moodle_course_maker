@@ -511,8 +511,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (wzajemność, autonomia i wspólne decyzje)
 
 #### 8.13. Granice władzy rodzicielskiej i obowiązek ochrony dobra dziecka
-- Plik: `08_13_granice_wladzy_rodzicielskiej_i_obowiazek_ochrony_dobra_dziecka.md`
-- Status: do opracowania
+- Plik: [08_13_granice_wladzy_rodzicielskiej_i_obowiazek_ochrony_dobra_dziecka.md](08_13_granice_wladzy_rodzicielskiej_i_obowiazek_ochrony_dobra_dziecka.md)
+- Status: opracowanie praktyczne do recenzji (granice władzy i ochrona dobra dziecka)
 
 #### 8.14. Rozwiązywanie konfliktów rodzinnych z zachowaniem bezpieczeństwa
 - Plik: `08_14_rozwiazywanie_konfliktow_rodzinnych_z_zachowaniem_bezpieczenstwa.md`
