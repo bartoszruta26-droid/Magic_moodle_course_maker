@@ -1,0 +1,71 @@
+::NAT_1_12_01_surowy::Co opisuje surowy udział dodatnich kart? {
+=Zaobserwowany zbiór#Nie jest to indeks dla wspólnego standardu
+~Wynik hipotetycznej populacji standardowej#To odrębny wskaźnik
+~Indywidualną diagnozę#Nie opisuje jednostki
+}
+
+::NAT_1_12_02_swoisty::W warstwie A jest 8 dodatnich z 80 kart. Jaki udział? {
+=10 procent#Dzielimy 8 przez 80
+~8 procent#Mianownik nie jest równy 100
+~80 procent#To liczba kart, nie udział
+}
+
+::NAT_1_12_03_standard::Jakie wagi należy zastosować do porównywanych zbiorów? {
+=Wspólne dla tych samych warstw#To cel standaryzacji
+~Odrębne dla każdego zbioru#Nie zapewnia wspólnej struktury
+~Dowolne bez podania#Nie da się odtworzyć rachunku
+}
+
+::NAT_1_12_04_rachunek::Współczynniki 10 i 50 procent, wagi po 0,5. Jaki indeks? {
+=30 procent#Połowa 10 plus połowa 50
+~60 procent#To suma bez wag
+~40 procent#To różnica współczynników
+}
+
+::NAT_1_12_05_suroweR::Zbiór R ma 34 dodatnie karty ze 100. Jaki udział surowy? {
+=34 procent#Dzielimy 34 przez 100
+~25 procent#To inny indeks ze scenariusza
+~66 procent#To udział niedodatnich
+}
+
+::NAT_1_12_06_odwrocenie::R ma 34 procent surowo i 25 po standaryzacji, S 26 surowo i 35 po standaryzacji. Co się zmienia? {
+=Kierunek porównania#R jest wyższy surowo i niższy po standaryzacji
+~Liczba rzeczywistych kart dodatnich#Standaryzacja nie zmienia kart
+~Indywidualne rozpoznanie#Model nie daje rozpoznań
+}
+
+::NAT_1_12_07_wagiX::T ma 5 i 25 procent, wagi 0,8 i 0,2. Jaki indeks? {
+=9 procent#Cztery plus pięć
+~21 procent#To wynik przy zamienionych wagach
+~30 procent#To suma nieważona
+}
+
+::NAT_1_12_08_wagiY::U ma 15 i 20 procent, wagi 0,2 i 0,8. Jaki indeks? {
+=19 procent#Trzy plus szesnaście
+~16 procent#To wynik dla innych wag
+~35 procent#To suma nieważona
+}
+
+::NAT_1_12_09_brak::Jedna warstwa ma niezerową wagę, ale brak współczynnika. Co zrobić? {
+=Oznaczyć brak pełnego indeksu#Nieznanej wartości nie zastępujemy zerem
+~Wstawić zero jako fakt#Brak danych nie jest zerem
+~Usunąć warstwę bez informacji#Zmienia to standard
+}
+
+::NAT_1_12_10_granica::Znany składnik wynosi 5 procent, druga waga 0,5 i współczynnik od 0 do 100 procent. Jakie granice? {
+=5 do 55 procent#Dodajemy od zera do pięćdziesięciu punktów
+~0 do 50 procent#Pominięto znany składnik
+~25 do 75 procent#Nie wynika z wag i danych
+}
+
+::NAT_1_12_11_ryzyko::Czy wartość standaryzowana jest faktyczną liczbą dodatnich kart? {
+=Nie, to indeks porównawczy#Wagi standardowe mogą różnić się od składu zbioru
+~Tak, zawsze#Nie zmieniono obserwacji
+~Tak, jeżeli jest niższa od surowej#Kierunek nie zmienia znaczenia
+}
+
+::NAT_1_12_12_etyka::Co jest właściwe wobec nieporównywalnych statystyk? {
+=Opisać ograniczenia i zweryfikować definicje#Nie przypisujemy winy ani diagnozy
+~Wskazać gorszą społeczność#Nieuzasadniona stygmatyzacja
+~Rozpoznać stan jednostki ze średniej#Średnia nie diagnozuje osoby
+}
