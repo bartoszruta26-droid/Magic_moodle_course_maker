@@ -95,3 +95,137 @@ Dokumentacja powinna zawierać czas, objawy i ich kierunek, informacje potwierdz
 4. US Food and Drug Administration. Pulse Oximeter Basics [Internet; dostęp 2026-12-23]. https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
 
 **Przed publikacją:** niezależny przegląd pulmonologiczny, aktualizacja źródeł i ocena lokalnego zakresu kompetencji, pilotaż Moodle. Diagram ma alternatywę tekstową. Rozdział stanowi praktyczne wprowadzenie do modułu.
+
+---
+
+## 8. 🫁 Pracownia rozszerzona: dzień z objawem, epizod i okres bez danych
+
+**Czas:** 105 minut. **Forma:** karty papierowe, obliczenia, symulowany przekaz informacji. Wszystkie liczby, oznaczenia i postacie są wymyślone. Nie jest to skala kliniczna, próg rozpoznania ani instrukcja prowadzenia rzeczywistego dzienniczka. Nie badamy ludzi, nie wywołujemy kaszlu ani duszności, nie stosujemy urządzeń i nie zmieniamy leczenia. Nauka dotyczy rozumienia danych już zapisanych.
+
+### 8.1. Cele szczegółowe
+
+Uczestnik po zajęciach potrafi:
+
+- odróżnić liczbę dni z objawem od liczby zdarzeń i liczby wypełnionych zapisów;
+- określić okres, którego dotyczy wypowiedź, niezależnie od daty jej zanotowania;
+- odróżnić bezobjawowy dzień potwierdzony przez osobę od pustej rubryki;
+- opisać moment pojawienia się nowej informacji i zachować wersję wcześniejszą;
+- wskazać, jakie porównanie wymaga dodatkowego pytania zamiast dopisania wartości;
+- przekazać kompetentnemu zespołowi informacje o rzeczywistym zgłoszeniu bez obietnicy rozpoznania przyczyny.
+
+Podstawą zaliczenia jest karta z dwoma niezależnymi licznikami, jawnie podanymi mianownikami i krótkim komunikatem o ograniczeniach. Zaliczenie nie jest oceną kompetencji do prowadzenia diagnostyki klinicznej.
+
+### 8.2. 📖 Teoria: co naprawdę wynika z wywiadu o częstości objawów
+
+Wywiad pulmonologiczny dostarcza informacji o zmienności objawów, okolicznościach i ich wpływie na funkcjonowanie. Raport GINA 2026 wymienia m.in. zmienne występowanie świstu, duszności, uczucia ucisku w klatce piersiowej i kaszlu w opisie astmy. Wahania objawów w czasie są ważne, lecz nie są swoiste dla jednej przyczyny. Nie należy utożsamiać intensywności subiektywnego uczucia z wynikiem pomiaru czynności płuc ani stwierdzać choroby na podstawie liczby wpisów.
+
+Ocena konkretnego okresu jest istotna dla interpretacji odpowiedzi. Dokumenty kliniczne mogą posługiwać się ustalonymi sformułowaniami, okresami retrospekcji i kryteriami. Wymaga to zachowania ich definicji, a nie zamiany tygodnia na miesiąc poprzez pomnożenie wyniku przez cztery. W badaniach nad pomiarami zgłaszanymi przez uczestników FDA również podkreśla znaczenie odpowiednio dobranego okresu, którego dotyczy pytanie. Nie jest to instrukcja leczenia, ale użyteczny przykład rzetelnej konstrukcji danych.
+
+W tej pracowni ustanawiamy całkowicie abstrakcyjny, siedmiodniowy kalendarz D1–D7. Do celów dydaktycznych jedno zdarzenie E oznacza jeden wpis o osobnym wystąpieniu zdefiniowanego w modelu objawu X. Nie określamy rzeczywistych zasad rozdzielania napadów kaszlu, nie ustalamy odstępów czasowych ani warunków klinicznych. Zdarzenie modelowe może być opisane wieloma kanałami, dlatego przed zliczeniem trzeba znać jego identyfikator. Jeżeli człowiek opowiada o ciągłym uczuciu duszności, zapisujemy jego relację, zamiast wymuszać pojęcie osobnego epizodu.
+
+Rozważ cztery różne pytania:
+
+| Pytanie | Jednostka odpowiedzi | Przykład modelowy |
+|---|---|---|
+| W ilu dniach wystąpiło co najmniej jedno E? | Dzień | 2 dni |
+| Ile odrębnych E potwierdzono? | Zdarzenie | 5 zdarzeń |
+| W ilu dniach mamy rozstrzygnięte dane? | Dzień z potwierdzonym statusem | 6 dni |
+| Jak długo trwał stan? | Czas | W modelu nieznany |
+
+Liczba zdarzeń nie jest czasem ich trwania. Pięć zdarzeń może dotyczyć jednego dnia lub pięciu dni. Z kolei dwa dni z objawem nie muszą oznaczać ciągłego trwania przez 48 godzin. Bez odpowiednich danych nie możemy wnioskować o czasie łącznym.
+
+Warto także rozróżnić własną relację osoby od obserwacji kogoś innego. FDA definiuje pomiar bezpośrednio zgłaszany przez uczestnika w kontekście badań jako relację bez zmiany jej treści przez pośrednika. Opiekun może przekazać wartościowe obserwacje, ale nie jest automatycznie źródłem bezpośredniego doświadczenia drugiej osoby. Własne odczucie duszności i widoczna przerwa w wykonywaniu jakiejś czynności mogą występować razem, nie są jednak tą samą informacją.
+
+### 8.3. 📊 Przykład rozwiązany: takie same sumy, różne rozmieszczenie i pokrycie
+
+Dwa fikcyjne tygodnie A i B dotyczą papierowego modelu X. Liczba oznacza potwierdzoną liczbę odrębnych zdarzeń według reguły zadania. Zero jest wyraźnym potwierdzeniem dnia bez E. Znak U oznacza brak rozstrzygnięcia co do tego dnia, a nie brak objawu.
+
+| Dzień | A | B |
+|---|---:|---:|
+| D1 | 3 | 1 |
+| D2 | 0 | 1 |
+| D3 | 0 | 0 |
+| D4 | 2 | 1 |
+| D5 | 0 | U |
+| D6 | 0 | 1 |
+| D7 | 0 | 1 |
+
+**Krok 1.** Liczymy znane zdarzenia. W A mamy 3 + 2 = 5, w B 1 + 1 + 0 + 1 + 1 + 1 = 5. Z samej sumy nie wynika identyczny obraz tygodniowy.
+
+**Krok 2.** Liczymy dni z co najmniej jednym E. W A są to D1 i D4, czyli 2 dni na 7. W B potwierdzono D1, D2, D4, D6 oraz D7, czyli 5 dni. D5 jest nieustalony. Wśród znanych dni B wskaźnik wynosi 5/6 = 83,3%. Pokrycie obserwacji: A 7/7, B 6/7. Dni nieznanego nie zaliczamy do bezobjawowych.
+
+**Krok 3.** Podajemy wynik w odniesieniu do całego tygodnia: A dokładnie 2/7, B między 5/7 a 6/7 pod warunkiem, że tylko D5 jest nieustalony. Dolna granica oznacza brak dodatkowego dnia z E, górna jeden dodatkowy dzień. Nie jest to przedział ufności ani ocena prawdopodobieństwa: oba krańce wynikają tylko z niekompletności papierowej tabeli. Dla całkowitej liczby E w B znamy minimum 5, lecz nie możemy wyznaczyć skończonej górnej granicy z tych danych, ponieważ reguła zadania nie ogranicza liczby zdarzeń w brakującym dniu.
+
+**Krok 4.** Porównanie D1–D4 daje A: pięć zdarzeń w dwóch dniach, B: trzy zdarzenia w trzech dniach. Podzbiór dni o identycznych indeksach jest kompletny w obu kartach, lecz nie jest całym tygodniem. Gdy kontrast opisaliśmy wyłącznie na tym fragmencie, trzeba to zaznaczyć. Wynik może zależeć od wyboru okresu, a nie od zmiany stanu.
+
+**Krok 5.** Zapis komunikatu: „Obie karty zawierają po pięć potwierdzonych zdarzeń. W A są skupione w dwóch dniach z siedmiu. W B co najmniej pięć dni zawiera E, a jeden dzień pozostaje bez danych. Nie obliczono czasu trwania zdarzeń. Potwierdzenie D5 pozwoli doprecyzować obraz B”. Żadna z tych liczb nie wskazuje diagnozy, progu działania ani przyczyny.
+
+### 8.4. Przykład drugi: nie sumuj kanałów komunikacji
+
+W modelu C aktualna informacja pochodzi z trzech źródeł. P zapisuje relację osoby w chwili rozmowy, Q jest kopią tej samej wypowiedzi, a R relacją obserwatora.
+
+| Wpis | Dzień | Identyfikator | Treść |
+|---|---|---|---|
+| P1 | D2 | E7 | Osoba zgłasza wystąpienie X |
+| Q1 | D2 | E7 | Przepisano P1 do drugiego wykazu |
+| R1 | D2 | E7 | Obserwator opisuje przerwę w czynności w czasie E7 |
+| P2 | D2 | E8 | Osoba zgłasza kolejne, odrębne E |
+| Q2 | D3 | E9 | W raporcie źródłowym potwierdzono E |
+| R2 | D3 | nieustalony | Obserwator wspomina przerwę, nie wiadomo kiedy dokładnie |
+
+Liczba wpisów wynosi sześć. Potwierdzono trzy identyfikatory zdarzeń zgłoszonych: E7, E8 i E9. Wpis R1 nie zwiększa liczby E; jego wartość polega na opisaniu innego rodzaju informacji o znanym zdarzeniu. R2 nie można przypisać do E9 tylko dlatego, że oba wpisy mają dzień D3. Nie jest też potwierdzonym nowym E10. Pozostawiamy informację do wyjaśnienia. Potwierdzone zdarzenia występowały w co najmniej dwóch dniach. Nie wyprowadzamy z tych sześciu kart wniosku, że pozostałe pięć dni było bezobjawowych.
+
+P3, dodane później, mówi: „W D5 tygodnia B nie wystąpiło E”. To nowa informacja o wcześniejszym okresie, nie nowe zdarzenie z dnia wpisania P3. Zaktualizowana karta B v2 zawiera teraz 7/7 dni rozstrzygniętych i 5/7 dni z E. Suma znanych E pozostaje równa pięć. Nie dopisujemy pozycji „objaw dzisiaj” ani nie tworzymy pozornego nowego tygodnia. Wersja v1 zostaje zachowana jako wcześniejszy stan informacji. Gdyby P3 potwierdzał obecność E bez liczby, liczba dni mogłaby być rozstrzygnięta mimo nadal niepełnej liczby zdarzeń.
+
+### 8.5. 🧭 Schemat obliczeń i granica działania
+
+```mermaid
+flowchart TD
+    A["Wypowiedź lub zapis o X"] --> B{"Aktualne ciężkie pogorszenie?"}
+    B -->|Tak| C["Przerwij zadanie; pilna pomoc"]
+    B -->|Nie| D["Oznacz okres, źródło i identyfikator zdarzenia"]
+    D --> E["Rozdziel potwierdzone zero, E i brak danych"]
+    E --> F["Policz dni, zdarzenia i pokrycie osobno"]
+    F --> G["Sprawdź duplikaty oraz różne rodzaje relacji"]
+    G --> H["Przekaż wynik z mianownikiem i niepewnością"]
+```
+
+**Alternatywa tekstowa:** aktualne ciężkie pogorszenie wymaga przerwania zadania i zapewnienia pilnej pomocy. W pozostałych sytuacjach rozpoznaj okres i źródło wypowiedzi, połącz tylko potwierdzone identyfikatory. Rozdziel dni z E, potwierdzone zera oraz brak danych. Policz odrębnie dni, zdarzenia i pokrycie. Przekaż wynik z ograniczeniami.
+
+Jeżeli w rzeczywistej sytuacji osoba ma ciężkie trudności z oddychaniem, nie jest w stanie mówić z powodu nasilonych trudności oddechowych lub występuje inne bezpośrednie zagrożenie zdrowia, nie oczekujemy na zakończenie okresu obserwacji. W Polsce w sytuacji alarmowej należy skorzystać z 112 lub 999 i postępować zgodnie ze wskazaniami dyspozytora. NHS i Healthdirect potwierdzają wagę ciężkich trudności oddechowych jako sygnału wymagającego pilnej pomocy; ich numery alarmowe obowiązują w ich własnych krajach, nie w Polsce. Kurs nie obejmuje wykonywania procedur medycznych. Tradycyjna relacja o korzystaniu z praktyki komplementarnej może być elementem wywiadu, ale nie stanowi dowodu, że ta praktyka była przyczyną poprawy ani że może zastąpić ocenę medyczną.
+
+### 8.6. Scenariusz zajęć
+
+- **20 min:** pojęcia dnia, zdarzenia, okresu retrospekcji i pokrycia. Zespół tworzy definicje do karty, korzystając z wyłącznie fikcyjnych danych.
+- **25 min:** obliczenia A i B. Dwie osoby niezależnie liczą dni i zdarzenia, trzecia sprawdza mianowniki. Następuje porównanie wyników i zapis źródła sporu.
+- **20 min:** identyfikatory E7–E9 i wersja v2. Grupa zaznacza, co zmieniła dodatkowa wypowiedź oraz które wnioski nadal są niedostępne.
+- **20 min:** jedna osoba czyta przygotowaną kartę, druga wyjaśnia bez narzucania odpowiedzi: „Czy opis dotyczy wielu dni, czy kilku wystąpień w jednym dniu?”. Nie pytamy uczestników o ich zdrowie.
+- **20 min:** samodzielna praca i omówienie odpowiedzi.
+
+### 8.7. Zadania i klucz
+
+1. Karta M zawiera wyniki 2, 0, 0, 0, 3, 0, 0. Karta N: 1, 1, 1, 1, 1, 0, 0. Porównaj liczbę dni i zdarzeń. Obie są kompletne.
+2. Karta V: 1, U, 0, 2, U, 0, 0. Oblicz znane E, dni z E wśród rozstrzygniętych oraz możliwy zakres liczby dni z E w całym tygodniu.
+3. Dwa raporty mówią o tym samym identyfikatorze E5; inny raport potwierdza E6. Ile jest raportów i potwierdzonych zdarzeń?
+4. Rozmowa odbywa się w D9, a osoba opisuje potwierdzone zdarzenie z D2. Gdzie umieścisz E? Co trzeba zanotować jeszcze?
+5. Fikcyjna karta zawiera dzisiejszą informację o nagłej ciężkiej duszności i niepełne dane o sześciu poprzednich dniach. Inna osoba mówi, że należy poczekać na uzupełnienie tabeli. Wskaż błąd i bezpieczną reakcję w granicach roli.
+
+**Klucz:** 1. M i N mają po pięć E, ale odpowiednio dwa i pięć dni z E (2/7 i 5/7). 2. Trzy potwierdzone E; dwa dni z E na pięć rozstrzygniętych (40%). Pokrycie 5/7; od dwóch do czterech dni z E na siedem. Nie obliczono całkowitej liczby E w dniach U. 3. Trzy raporty o dwóch potwierdzonych zdarzeniach. 4. E należy do D2, natomiast D9 oznacza datę zgłoszenia. Trzeba zachować źródło, charakter relacji i ewentualne ograniczenia pewności. 5. Uzupełnianie danych nie może opóźniać pilnej pomocy; przerwać planowaną pracę, w sytuacji rzeczywistego zagrożenia skorzystać z właściwych służb. Brak danych historycznych nie oznacza braku dzisiejszego zagrożenia.
+
+**Rubryka (12 pkt):** zadanie 1 – 2; 2 – 3; 3 – 2; 4 – 2; 5 – 3. Pełne punkty wymagają wyniku, mianownika i uzasadnienia, gdy zadanie tego wymaga. Zaliczenie pracowni proponowane od 9/12 przy poprawnym rozpoznaniu potrzeby pilnej pomocy w zadaniu 5. Nie jest to próg kliniczny.
+
+### 8.8. 🌍 Źródła i materiały międzynarodowe
+
+Sprawdzenie bibliograficzne: 25.12.2026. Zadanie źródłowe polega wyłącznie na określeniu, jak dany wydawca opisuje zmienność objawów i ich kontekst czasowy, a nie na wykonywaniu zalecanych tam czynności.
+
+1. [GINA 2026 Summary Guide](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf), EN, 2026. Oficjalny dokument; szersze znaczenie i ograniczenia zmienności objawów.
+2. [FDA, Patient-Focused Drug Development Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary), EN, USA. Rozróżnienie bezpośredniej relacji i informacji o doświadczeniu uczestnika.
+3. [FDA, Patient-Reported Outcome Measures, Guidance for Industry](https://www.fda.gov/media/77832/download), EN, 2009, rozdział o okresie retrospekcji. Dokument metodologiczny, nie poradnik leczenia.
+4. [Pacjent.gov.pl, Czy masz astmę?](https://pacjent.gov.pl/czy-masz-astme), PL. Zauważ pytania o czas objawów, nie stosuj formularza jako rozpoznania. [Na ratunek](https://pacjent.gov.pl/na-ratunek), PL, organizacja pomocy w Polsce.
+5. [NZIP, Astma: příznaky a průběh](https://www.nzip.cz/clanek/1094-astma-priznaky-a-prubeh), CS, Czechy. Wyłącznie opis zmienności, bez wykonywania proponowanych na stronie symulacji ograniczenia oddychania.
+6. [Ministerstwo Zdrowia Słowacji, standard dotyczący przewlekłego kaszlu](https://health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2FSDTP%2Fstandardy%2FVLD-Manazment_pacienta_s_chronickym_kaslom.pdf=), SK. Porównaj różne konteksty kaszlu w rozdz. 8. Nie stosuj algorytmów klinicznych.
+7. WHO, [Астма](https://www.who.int/ru/news-room/fact-sheets/detail/asthma) (RU) i [哮喘](https://www.who.int/zh/news-room/fact-sheets/detail/asthma) (ZH), 28.04.2026. Są wersjami językowymi jednego opracowania, nie dwoma niezależnymi badaniami.
+8. [Healthdirect Australia, Asthma in adolescents and adults](https://www.healthdirect.gov.au/conditions/lung-and-respiratory-diseases/asthma-in-adolescents-and-adults), EN, regionalna edukacja o zmienności symptomów; [NHS, Shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/), EN, Wielka Brytania, sygnały ciężkiego pogorszenia.
+9. [WHO, Science in 5: Asthma – what you need to know](https://www.youtube.com/watch?v=gjkChn9CsjM), YouTube, EN, 02.08.2024. Potwierdzone metadane oficjalnego kanału WHO. Nie sprawdzono odtwarzania i napisów, nie pobierano nagrania. Alternatywa: źródło WHO w językach RU/ZH lub polski materiał Pacjent.gov.pl z punktu 4.
+
+**Ocena wersji:** rozszerzenie dotyczy opisu danych na papierze, nie zastępuje walidowanego kwestionariusza. Przed wykorzystaniem na platformie wymagane są przegląd prowadzącego, recenzja kliniczna oraz pilotaż importu Moodle.
