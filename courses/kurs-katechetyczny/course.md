@@ -5173,7 +5173,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.9. Przygotowanie i dokumentacja
 - Plik: `90_09_przygotowanie_i_dokumentacja.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_09_przygotowanie_i_dokumentacja.md)
 
 #### 90.10. Uważnienie małżeństwa
 - Plik: `90_10_uwaznienie_malzenstwa.md`
