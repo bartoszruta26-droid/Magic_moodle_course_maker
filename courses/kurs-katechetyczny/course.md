@@ -3959,7 +3959,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 
 ### Rozdział 68. Warsztaty i przygotowanie duszpasterskie
-- Plik: `68_00_warsztaty_i_przygotowanie_duszpasterskie.md`
+- Plik: [68_00_warsztaty_i_przygotowanie_duszpasterskie.md](68_00_warsztaty_i_przygotowanie_duszpasterskie.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 68.1. Rozmowa z osobą chorą
 - Plik: `68_01_rozmowa_z_osoba_chora.md`
