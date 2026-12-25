@@ -1,0 +1,71 @@
+::ENDO_10_11_01_status::N3 jest uzgodnione, brak potwierdzenia. Jaki stan zapisać? {
+=Uzgodnione, niepotwierdzone#Brak informacji nie rozstrzyga wykonania.
+~Nie wykonano#Wróć do tabeli i uzasadnienia w zadaniu.
+~Wykonano#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_02_mianownik::Trzy z pięciu wcześniej uzgodnionych potrzeb mają potwierdzenie. Ile to procent? {
+=60 procent#Dzielimy trzy przez pięć, bez zmieniania mianownika.
+~50 procent#Wróć do tabeli i uzasadnienia w zadaniu.
+~75 procent#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_03_odmowa::R nie zgadza się na wspólne konto wyników. Jak zapisać N4? {
+=Odmowa zakresu przez R#Odmowa zakresu nie oznacza odmowy całej pomocy.
+~Potwierdzona rezygnacja wykonawcy#Wróć do tabeli i uzasadnienia w zadaniu.
+~Brak jakiejkolwiek współpracy#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_04_osobominuty::Dwie osoby pomagają jednocześnie przez 20 minut. Ile osobominut pomocy wykonano? {
+=40 osobominut#Dwa razy dwadzieścia to czterdzieści osobominut.
+~20 osobominut#Wróć do tabeli i uzasadnienia w zadaniu.
+~60 osobominut#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_05_czas_R::R bierze udział w dwóch spotkaniach przez 45 i 30 minut oraz w jednym wspólnym przez 20 minut. Ile czasu uczestniczy R? {
+=95 minut#Jednoczesna obecność dwóch osób nie wydłuża czasu R.
+~115 minut#Wróć do tabeli i uzasadnienia w zadaniu.
+~75 minut#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_06_brak_czasu::Czas telefonu B nie jest potwierdzony. Co wynika z arkusza? {
+=Brak wiarygodnej wartości czasu#Nie zastępujemy nieznanej wartości zerem.
+~Czas wynosi zero#Wróć do tabeli i uzasadnienia w zadaniu.
+~Czas musi wynosić 20 minut#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_07_uprawnienie::C chce odczytać wyniki dorosłej osoby R, która w modelu odmówiła. Co należy uczynić? {
+=Uszanować zakres i nie udostępniać wyników#Więzi rodzinne nie zastępują podstawy udostępnienia.
+~Udzielić dostępu, ponieważ C jest krewnym#Wróć do tabeli i uzasadnienia w zadaniu.
+~Przekazać wyniki przez inną osobę#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_08_dyspozycyjnosc::A odmówiła dodatkowej pomocy. Co jest właściwą alternatywą? {
+=Uzgodnić inny dostępny sposób organizacji z R#Wsparcie powinno mieć realnego i dobrowolnego wykonawcę.
+~Przydzielić zadanie A bez pytania#Wróć do tabeli i uzasadnienia w zadaniu.
+~Zrezygnować z opieki R#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_09_teachback::Jaki cel ma teach-back? {
+=Sprawdzić jakość wyjaśnienia przez odpowiedź własnymi słowami#Metoda sprawdza skuteczność komunikacji.
+~Sprawdzić inteligencję R#Wróć do tabeli i uzasadnienia w zadaniu.
+~Uzyskać dosłowne powtórzenie tekstu#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_10_nieporozumienie::R błędnie sądzi, że musi przesłać wyniki C. Jak odpowiedzieć? {
+=Wyjaśnić ponownie i sprawdzić zrozumienie#Nieporozumienie wymaga poprawy komunikacji.
+~Uznać, że odmówiła współpracy#Wróć do tabeli i uzasadnienia w zadaniu.
+~Zażądać dosłownego zapamiętania karty#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_11_nagla_sytuacja::Osoba nagle traci przytomność w rzeczywistej sytuacji. Co ma priorytet? {
+=Niezwłocznie wezwać pomoc według lokalnych zasad#Nagłe zagrożenie wymaga priorytetu ratunkowego.
+~Najpierw obliczyć wynik realizacji wsparcia#Wróć do tabeli i uzasadnienia w zadaniu.
+~Czekać na zgodę rodziny na wezwanie pomocy#Wróć do tabeli i uzasadnienia w zadaniu.
+}
+
+::ENDO_10_11_12_media::Ten sam film WHO udostępniono w dwóch serwisach krajowych. Czy są to niezależne dowody? {
+=Nie, to dwie publikacje tego samego materiału#Liczba stron nie jest liczbą niezależnych źródeł.
+~Tak, ponieważ domeny stron są różne#Wróć do tabeli i uzasadnienia w zadaniu.
+~Tak, jeżeli oba opisy są przetłumaczone#Wróć do tabeli i uzasadnienia w zadaniu.
+}
