@@ -5975,7 +5975,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.12. Małżeństwo 1601–1666
 - Plik: `108_12_malzenstwo_1601_1666.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](108_12_malzenstwo_1601_1666.md)
 
 ### Rozdział 109. Jan Paweł II — nauczanie katechetyczne, społeczne i sakramentalne
 - Plik: `109_00_jan_pawel_ii_nauczanie_katechetyczne_spoleczne_i_sakramentalne.md`
