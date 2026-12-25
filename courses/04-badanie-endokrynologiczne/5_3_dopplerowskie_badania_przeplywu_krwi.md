@@ -99,6 +99,85 @@ RI i PI opisują kształt fali przepływu, ale nie są bezpośrednim pomiarem op
 
 Wartości RI w tętnicach wewnątrznerkowych bywają używane w ocenie hemodynamiki nerek, ale nie należy na ich podstawie samodzielnie rozpoznawać zwężenia tętnicy nerkowej, nefropatii cukrzycowej ani przewidywać odpowiedzi na leczenie. Interpretacja wymaga znajomości protokołu i populacji, dla której ustalono zakresy.
 
+#### 3.2.1. 📈 RI i PI – ten sam licznik, różne mianowniki i utrata informacji o kształcie fali
+
+**Cel:** po warsztacie kursant odróżnia prędkość szczytową, wartość na końcu odcinka rozkurczowego, średnią obwiedni maksymalnej prędkości w czasie oraz średnią modułów. Wyjaśnia, dlaczego identyczny RI może współwystępować z odmiennym PI, a jeden z tych wskaźników może być nieokreślony mimo istnienia drugiego. Potrafi rozpoznać błędy podstawiania mianownika oraz zbyt szerokie wnioskowanie z wyniku. Wszystkie wartości są wymyślonymi symbolami w jednostkach J, nie prędkościami rzeczywistych przepływów ani wartościami referencyjnymi. Wystarczą papier i kalkulator. Nie wykonujemy badań Dopplera, nie przyjmujemy rzeczywistych zapisów spektralnych, nie konfigurujemy aparatu, nie ustalamy rozpoznania ani nie wyciągamy wniosków o leczeniu. Przy rzeczywistych problemach zdrowotnych wymagana jest odpowiednia ocena profesjonalna; ćwiczenie nie nadaje uprawnień klinicznych.
+
+##### 🧠 Trzy wielkości źródłowe, dwa wskaźniki
+
+W poprzedniej części podano zależności RI = (PSV − EDV)/PSV oraz PI = (PSV − EDV)/V_mean. W obydwu wzorach różnica między wartością szczytową a końcoworozkurczową jest wspólnym licznikiem. Nie oznacza to, że wskaźniki wyrażają tę samą cechę. W standardach terminologicznych USG rozróżnia się średnią maksymalnej prędkości w czasie (TAMX, spotyka się także skrót TAMAX) otrzymywaną z obwiedni widma od innych średnich dotyczących jego zawartości. Opatrzenie pola ogólnym napisem „mean” może być niewystarczające do ustalenia, jaki rodzaj wartości udostępniono. W naszym modelu wprost definiujemy V_mean jako uśrednioną z uwzględnieniem czasu wartość umownej obwiedni. Nie próbujemy ustalać konwencji rzeczywistego aparatu.
+
+Prędkość szczytowa reprezentuje ekstremum w określonym fragmencie przebiegu, natomiast wartość końcoworozkurczowa odnosi się do chwili granicznej cyklu. Nie jest automatycznie minimum dowolnego przebiegu. W przypadku średniej istotny jest cały odcinek czasu: wybrana wartość utrzymująca się przez dłuższy fragment wpływa na średnią bardziej niż taka sama wartość w krótkim fragmencie. Średnia z samych dwóch punktów, szczytu i końca, nie jest ogólną definicją średniej obwiedni. Można narysować nieskończenie wiele krzywych o identycznych końcach i ekstremum, ale różnym przebiegu pomiędzy nimi. RI wykorzystuje mniej informacji o tej krzywej niż PI z prawidłowo określonym czasowym mianownikiem. Nie oznacza to, że PI odtwarza całą krzywą: także jest redukcją informacji do pojedynczej liczby.
+
+Oba ilorazy są bezwymiarowe, jeśli każde pole ma ten sam rodzaj wielkości i zgodne jednostki. Bezwymiarowość nie dowodzi jednak zamienności. Ponadto wskaźnik nazywany RI nie jest bezpośrednim pomiarem fizycznego oporu naczyniowego. W pierwotnych modelach symulacyjnych i pracach eksperymentalnych wykazano wpływ różnych właściwości układu, w tym podatności, oporu i charakterystyki pulsacji, na wartości wskaźników. Wynik może opisywać złożoną interakcję właściwości krążenia, a nie izolowany efekt pojedynczej przyczyny. Nie wyprowadzamy z RI lub PI ciśnienia, perfuzji tkanki ani rozpoznania choroby. W szczególności nie utożsamiamy średniej obwiedni maksymalnych prędkości z objętościowym przepływem w naczyniu; do opisu takiego przepływu potrzebne są inne informacje, których w kartach nie ma.
+
+##### ⏱️ Średnia ważona czasem w papierowej fali
+
+Zbudujmy umowną krzywą z czterech równych odcinków czasowych: każdy poziom jest stały na swoim odcinku. Nie jest to opis rzeczywistej fizjologii. Długość całego cyklu to cztery dowolne jednostki czasu T. Jeżeli poziomy wynoszą odpowiednio q1, q2, q3, q4, to w tym szczególnym modelu średnia wynosi (q1 + q2 + q3 + q4)/4. W przypadku różnych czasów trwania nie można używać zwykłej średniej z czterech zapisów. Właściwa średnia modelowa wynosi sumę iloczynów poziomów i długości odcinków podzieloną przez sumę długości odcinków.
+
+Dla wartości 10 J utrzymującej się przez 1 T oraz 2 J przez 3 T otrzymujemy (10 × 1 + 2 × 3)/(1 + 3) = 4 J. Średnia z dwóch poziomów bez wag wyniosłaby 6 J, ale nie odzwierciedlałaby informacji czasowej. Wzór ten opisuje tylko nasze prostokątne fragmenty. Dla rzeczywistej obwiedni ciągłej występuje odpowiednio całkowanie lub numeryczne oszacowanie; kurs nie uczy wykonywania pomiaru na pacjencie ani modyfikowania ustawień. W raportach zawierających inne definicje średniej i różne okna nie należy porównywać wskaźników bez ustalenia zgodności.
+
+W modelu pozwalamy także na ujemne wartości poziomu. Oznaczają one kierunek przeciwny względem umownie zdefiniowanego znaku na papierze, a nie rozpoznaną cechę kliniczną. Średnia ze znakiem i średnia wartości bezwzględnych opisują wtedy różne wielkości. Zastąpienie ujemnej wartości dodatnią wyłącznie dlatego, że wynik wydaje się nieintuicyjny, zmienia pytanie. Nie wolno też automatycznie przyjąć, że dowolny rzeczywisty system raportuje średnią ze znakiem. Ustalenie konwencji jest warunkiem porównania, a nie skutkiem otrzymania oczekiwanej liczby.
+
+```mermaid
+flowchart TD
+A[Trzy liczby z tej samej fikcyjnej fali] --> B[Sprawdź PSV EDV i definicję średniej w czasie]
+B --> C{Mianowniki określone}
+C -->|Nie| D[Oznacz brak lub nieokreśloność]
+C -->|Tak| E[RI z PSV]
+C -->|Tak| F[PI ze średniej obwiedni]
+E --> G[Porównaj kształt i ograniczenia]
+F --> G
+D --> H[Opis bez rozpoznania]
+G --> H
+```
+
+**Tekstowy odpowiednik diagramu:** ustal, czy PSV, EDV i średnia dotyczą tej samej fikcyjnej fali oraz czy definicja średniej jest znana. Przy znanych i odpowiednich mianownikach oblicz RI i PI osobno. Przy nieokreślonym lub brakującym mianowniku zachowaj odpowiednią niepewność. Porównuj modelowe właściwości kształtu, nie przyczynę kliniczną.
+
+##### 🧩 Rozwiązany przykład
+
+Każdy wiersz zawiera cztery równoczasowe symboliczne poziomy. W kartach A–D umowna PSV jest pierwszym najwyższym punktem, EDV wartością ostatniego odcinka. Wszystkie dane w J, nie oznaczają prędkości rzeczywistej krwi.
+
+| Model | Poziomy | PSV | EDV | Średnia ze znakiem | RI | PI ze znakiem według modelu |
+|---|---|---:|---:|---:|---:|---:|
+| A | 12, 8, 6, 2 | 12 | 2 | 7 | 10/12 = 0,833 | 10/7 = 1,429 |
+| B | 12, 2, 2, 2 | 12 | 2 | 4,5 | 10/12 = 0,833 | 10/4,5 = 2,222 |
+| C | 12, −4, −6, 2 | 12 | 2 | 1 | 10/12 = 0,833 | 10/1 = 10 |
+| D | 12, −6, −8, 2 | 12 | 2 | 0 | 10/12 = 0,833 | nieokreślony |
+
+A i B mają ten sam licznik i PSV, więc RI jest identyczny. A przez większą część okna ma wyższy poziom, dlatego średnia jest większa niż w B i iloraz PI mniejszy. C ma ujemne fragmenty, które redukują średnią ze znakiem; dla C średnia modułów to (12 + 4 + 6 + 2)/4 = 6. Gdyby podstawiono ją zamiast 1, uzyskano by liczbę 10/6 zamiast 10/1. Oba rachunki można formalnie wykonać, lecz drugi nie byłby opisaną w nagłówku tabeli wielkością. D ma średnią ze znakiem równą zero; dzielenie przez zero nie jest możliwe. RI jest nadal arytmetycznie określony, bo PSV jest znane i niezerowe. Nie oznacza to, że z tego modelowego wyniku można wnioskować o przepływie klinicznym. Karta D uczy wyłącznie rozpoznania nieokreśloności ilorazu.
+
+W modelu E wszystkie poziomy A pomnożono przez 2. PSV i EDV wynoszą 24 i 4 J, średnia 14 J. RI = 20/24 i PI = 20/14, czyli takie same jak w A. Stałość obu wskaźników po wspólnym przeskalowaniu nie dowodzi stałości żadnej wielkości bezwzględnej. Jeśli przeskalowanie zmieni znak lub będzie różne w poszczególnych fragmentach, założenia tego rachunku się zmieniają. Tym bardziej nie uogólniamy modelu na rzeczywiste artefakty aparatu. Zachowujemy osobno wartości źródłowe i wskaźniki w opisie.
+
+##### ✍️ Praca własna
+
+1. Oblicz średnią, RI i PI dla poziomów 8, 6, 4, 2 J, gdzie PSV = 8, EDV = 2 i równe odcinki czasu.
+2. Dla poziomów 8, 2, 2, 2 J oblicz oba wskaźniki. Porównaj z zadaniem 1, wskazując wspólny licznik i różny mianownik PI.
+3. Dwa odcinki mają 9 J przez 3 T oraz 1 J przez 1 T. Oblicz średnią ważoną czasem, następnie zwykłą średnią z dwóch liczb. Która z nich jest zdefiniowanym mianownikiem modelu?
+4. Poziomy 8, −6, −4, 2 J, równe czasy; PSV = 8, EDV = 2. Oblicz średnią ze znakiem i wskaż, który iloraz jest nieokreślony. Nie zastępuj nieokreśloności zerem.
+5. Papierowy raport F ma pola PSV = 10, EDV = 4, mean = 3 J, ale typ średniej nie został podany i nie wiadomo, czy pochodzi z tego samego cyklu. Jakie obliczenie możesz jawnie wykonać, jeśli PSV i EDV są z tego samego cyklu, a czego nie przypiszesz do PI?
+6. Zapisz krótki neutralny komentarz do modelu C i jego przekształcenia do średniej modułów. Czy różnica wyniku stanowi dowód zaburzenia naczyniowego?
+
+##### ✅ Klucz i rubryka
+
+1. Średnia 5 J; licznik 6 J, RI = 6/8 = 0,75, PI = 6/5 = 1,2.
+2. Średnia 14/4 = 3,5 J; RI = 0,75, PI = 6/3,5 ≈ 1,714. Ten sam szczyt i koniec, inny przebieg między nimi.
+3. Średnia ważona (27 + 1)/4 = 7 J, zwykła (9 + 1)/2 = 5 J. Mianownikiem zdefiniowanym w ćwiczeniu jest średnia czasowa 7 J. Nie wynika z niej objętość przepływu.
+4. Średnia ze znakiem 0; RI = 6/8 = 0,75; PI nieokreślony, dzielenie przez zero. Nie przypisujemy etykiety klinicznej takiej karcie.
+5. RI = 6/10 = 0,6 przy założeniu zgodności PSV i EDV. Iloraz 6/3 jest arytmetycznie równy 2, lecz bez definicji pola mean i zgodnego cyklu nie wolno oznaczać go jako porównywalnego PI. Należy zachować pochodzenie i brak metadanych.
+6. „W C średnia ze znakiem wynosi 1 J, a średnia modułów 6 J; zmiana mianownika zmienia zdefiniowaną wielkość. Nie jest to dowód określonej przyczyny ani stanu zdrowia.” W rzeczywistej dokumentacji nie zmienia się samodzielnie wyniku z urządzenia.
+
+Rubryka: 12 punktów, po jednym za rachunek (lub identyfikację danych) i za granicę wniosku w każdym zadaniu. Dopuszczalne równoważne opisy słowne. Warunek bezpieczeństwa: żadnych rzeczywistych danych, manewrów, ustawień ani samodzielnego rozpoznawania. Gdy uczestnik próbuje zastosować model do realnego pacjenta, prowadzący zatrzymuje ćwiczenie i przywraca fikcyjne karty. Nie ocenia tempa liczenia, można korzystać z kalkulatora i tekstowej alternatywy.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+- Polskie tłumaczenie wytycznych towarzystwa ISUOG, 2021, [Wytyczne ISUOG](https://www.isuog.org/static/3f384633-6b77-49f2-8dac0b311aba22bf/WYTYCZNEISUOG20216.pdf), polski. Wykorzystano wyłącznie słownictwo i różnicę między PSV, EDV i TAMX; dokument ma zakres położniczy, nie przenosimy jego procedur ani norm do endokrynologii.
+- [Standards of the Polish Ultrasound Society – Update. Ultrasound examination of renal arteries](https://pmc.ncbi.nlm.nih.gov/articles/PMC4579688/), Polska, 2014, angielski, standard towarzystwa; potwierdza odrębne nazewnictwo wskaźników w kontekście nerek. Nie wykorzystujemy klinicznych progów czy procedur.
+- [Factors influencing the renal arterial Doppler waveform: a simulation study using an electrical circuit model](https://pmc.ncbi.nlm.nih.gov/articles/PMC4701363/), 2016, angielski, publikacja badania symulacyjnego. Podstawa wyjaśnienia zależności modelowego RI od różnych właściwości układu, nie norma kliniczna.
+- Katie Wiskar, UBC IM POCUS, Kanada, [Principles of Doppler Ultrasound](https://www.youtube.com/watch?v=kmYxdsqsdCw), 18.10.2019, angielski, publiczna edukacja z podstaw fizyki. Sprawdzono autora, datę i publiczny opis; nie odtwarzano materiału, nie oceniano pełnej treści ani licencji. Nie kopiujemy mediów ani nie wykorzystujemy demonstracji do ćwiczenia. Inne źródła regionalne bez zweryfikowanego dopasowania pominięto.
+
+**Zasada:** wspólny licznik nie oznacza wspólnego mianownika. Wskaźniki redukują informację o fali i zależą od definicji źródeł; sam iloraz nie jest rozpoznaniem.
+
 ### 3.3. Czas akceleracji i fala tardus-parvus
 
 Czas akceleracji (AT) to czas od początku skurczowego narastania fali do osiągnięcia jej szczytu. W zwężeniu położonym proksymalnie fala za przeszkodą może mieć opóźnione, łagodne narastanie i mniejszą amplitudę. Taki kształt określa się jako tardus-parvus.
