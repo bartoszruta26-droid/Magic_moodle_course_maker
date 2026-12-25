@@ -3059,7 +3059,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.5. Przypowieść o zagubionej owcy
 - Plik: `52_05_przypowiesc_o_zagubionej_owcy.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_05_przypowiesc_o_zagubionej_owcy.md)
 
 #### 52.6. Spotkanie z Zacheuszem
 - Plik: `52_06_spotkanie_z_zacheuszem.md`
