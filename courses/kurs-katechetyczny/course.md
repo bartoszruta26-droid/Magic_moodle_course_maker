@@ -2790,7 +2790,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.23. Łamanie chleba
 - Plik: `46_23_lamanie_chleba.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_23_lamanie_chleba.md)
 
 #### 46.24. Komunia Święta
 - Plik: `46_24_komunia_swieta.md`
