@@ -835,6 +835,114 @@ Nie należy uzależniać przejścia wyłącznie od ukończenia określonego wiek
 
 ---
 
+### 13.5. 🗂️ Warsztat ciągłości: trzy zbiory dat i różne mianowniki powodzenia
+
+**Cel:** rozróżniać zdarzenie przekazania odpowiedzialności od zakończenia procesu przejścia, definiować punkt początkowy i koniec obserwacji, identyfikować dane niedostępne oraz obliczać wskaźnik procesu dla odpowiednio wybranej populacji. Ćwiczenie rozwija krótki dotychczasowy opis przejścia do opieki dorosłych. Wszystkie liczby odnoszą się do fikcyjnych kartek z biblioteki szkoleniowej, nie do dokumentacji zdrowotnej. Nie kwalifikujemy żadnej osoby do transferu, nie zmieniamy leczenia i nie stosujemy formularzy gotowości na uczestnikach kursu.
+
+**🛡️ Granice:** decyzje dotyczące rzeczywistej opieki należą do właściwego zespołu i osoby korzystającej z opieki, z poszanowaniem rozwoju, autonomii i sytuacji życiowej. W razie nagłego zagrożenia życia lub zdrowia działanie według lokalnej ścieżki ratunkowej ma pierwszeństwo przed uzupełnianiem kart. W Polsce w stanie zagrożenia życia kontaktuje się z 112 lub 999.
+
+#### Teoria: proces nie kończy się samym przekazaniem
+
+Wspólne zalecenia ESPE i ESE dotyczące przechodzenia z pediatrycznej do dorosłej opieki endokrynologicznej z 2026 r. obejmują różne obszary organizacji. Zwracają uwagę między innymi na indywidualne przygotowanie, współpracę zespołów, gotowość, udział młodej osoby w uzgadnianiu planu i podtrzymanie kontaktu po transferze. W praktyce edukacyjnej warto rozpoznać, że nie istnieje jeden prosty wskaźnik liczbowy, który odda wszystkie te elementy. W szczególności informacja, że wystawiono skierowanie, nie oznacza jeszcze, że doszło do wizyty, a informacja o odbyciu wizyty nie odpowiada od razu na pytanie o trwałość dalszej opieki.
+
+Program Got Transition wyróżnia przygotowanie, organizację przekazania i potwierdzanie ustanowienia opieki po przekazaniu. Jest to amerykański model organizacyjny; czytamy go jako materiał porównawczy, nie jako źródło obowiązujących w Polsce procedur. W obu podejściach ważne jest planowanie z wyprzedzeniem i sprawdzanie rezultatów przez odpowiedni zespół. W ćwiczeniu nie kopiujemy narzędzi oceny gotowości, lecz tworzymy własny model logiczny trzech dat na papierze.
+
+Przyjrzyjmy się trzem osiom. Pierwsza opisuje moment przygotowania dokumentu. Druga odnosi się do zdarzenia przejęcia zadania przez inną jednostkę organizacyjną. Trzecia dotyczy późniejszego potwierdzenia, że zadanie trwa nadal w nowej jednostce. Każda data ma własną definicję. Jeżeli w hipotetycznym systemie raport pokazuje dzień założenia pliku, nie możemy utożsamiać go z datą rzeczywistego zdarzenia. W kontaktach między instytucjami wiadomość może być zarejestrowana później niż zdarzenie, o którym informuje.
+
+| Oś | Co oznacza w papierowym modelu | Czego nie dowodzi |
+|---|---|---|
+| P | Sporządzono kartę przygotowania | Że przejęto zadanie |
+| T | Inna czytelnia przejęła kartę | Że utrzymano dalszą współpracę |
+| C | Po przejęciu uzyskano potwierdzenie dalszego kontaktu | Że każdy aspekt organizacji był optymalny |
+
+Przy każdej dacie trzeba wskazać źródło i znaczenie zdarzenia. Jeśli wpis T jest niepotwierdzoną deklaracją, to nie jest potwierdzenie przejęcia. Jeśli karta C odnosi się do innego numeru zadania, nie należy łączyć jej z wpisem T. Nawet poprawne obliczenie odstępu czasowego jest bezużyteczne, jeżeli odejmujemy daty należące do różnych kart.
+
+#### Rozwiązany przykład: wspólny koniec obserwacji i różne początki
+
+Biblioteka A przygotowuje przeniesienie zadań do biblioteki B. Jednostką jest jedna fikcyjna teczka, a dni są kolejnymi polami w umownej tabeli. Dzień 20 kończy raport, jednak nie jest końcem całej współpracy. Na potrzeby zadania przyjęto administracyjne okno pięciu dni po T dla obserwacji C. Ta konwencja jest wyłącznie sztucznym warunkiem szkolnym i nie określa terminu żadnej wizyty medycznej.
+
+| Teczka | P | T potwierdzone | C potwierdzone | Stan zapisu C w dniu 20 |
+|---|---:|---:|---:|---|
+| A1 | 1 | 4 | 8 | Kontakt potwierdzony |
+| A2 | 2 | 11 | 17 | Kontakt potwierdzony |
+| A3 | 3 | 14 | brak | W pełnym oknie nie uzyskano potwierdzenia; rejestr kompletny |
+| A4 | 4 | 18 | brak | Okno jeszcze trwa |
+| A5 | 5 | brak | brak | Przejęcie niepotwierdzone |
+| A6 | 7 | 9 | brak | Rejestr C częściowo niedostępny |
+
+Odczytajmy trzy różne pytania. Po pierwsze: „ile z sześciu teczek przygotowano?”. Wszystkie mają P, więc liczba wynosi sześć. Po drugie: „dla ilu z nich potwierdzono przejęcie?”. Pięć ma wpis T, co stanowi 5/6. Po trzecie: „dla ilu przejętych teczek ustalono, że potwierdzenie C pojawiło się w ciągu pięciu dni po T?”. Wartość tę obliczymy dopiero po rozpoznaniu statusu czasu i kompletności.
+
+A1 spełnia warunek, ponieważ 8 minus 4 wynosi 4. A2 ma potwierdzenie, lecz 17 minus 11 wynosi 6; nastąpiło ono poza oknem. A3 ma pełną obserwację do dnia 19 i brak potwierdzenia w tym okresie. Nie jest to dowód, że dalszy kontakt nigdy nie nastąpi, tylko informacja o konkretnym oknie i rejestrze. A4 ma T w dniu 18, a okno kończy się w dniu 23. W dniu 20 nie można jeszcze klasyfikować jej jako niepowodzenie. A5 nie ma potwierdzonej daty T, od której liczy się okno. A6 znajduje się już poza oknem kończącym się w dniu 14, ale część rejestru jest niedostępna i nie wolno utożsamiać tego z brakiem potwierdzenia.
+
+Wśród pięciu teczek z T cztery mają wystarczająco długi czas do dnia raportu, ale tylko trzy mają znany status C w pełnym oknie. Liczba sukcesów wśród tych trzech wynosi jeden, czyli 1/3. Nie jest to wskaźnik dla wszystkich przygotowanych teczek. Dla czterech teczek z już zakończonym oknem, przy nieznanym A6, liczba potwierdzeń w terminie może wynosić od jednego do dwóch, co odpowiada zakresowi od 1/4 do 2/4. To granice logiczne dla tej jednej tabeli, a nie statystyczny przedział ufności.
+
+Jeżeli do raportu przyjdzie potwierdzenie C dla A6 z datą 12, wynik po weryfikacji identyfikatora będzie korzystny: 12 minus 9 wynosi 3. Jeżeli późniejsza wiadomość zostanie wprowadzona do rejestru w dniu 22, zmienia to stan wiedzy w dniu 22, lecz nie datę zdarzenia w dniu 12. W raporcie na dzień 20 zachowujemy zapis, że w chwili sporządzania informacji stan był nieznany. Dopiero aktualizacja pokaże nową wartość.
+
+~~~mermaid
+flowchart TD
+ A["Czy potwierdzono P?"] --> B["Czy potwierdzono T dla tej samej teczki?"]
+ B -->|Nie| C["Brak początku okna; ustal status"]
+ B -->|Tak| D{"Czy zakończyło się okno obserwacji C?"}
+ D -->|Nie| E["Okno trwa, bez oceny końcowej"]
+ D -->|Tak| F{"Czy rejestr jest kompletny?"}
+ F -->|Nie| G["Wynik nieustalony"]
+ F -->|Tak| H["Porównaj datę zdarzenia C z oknem"]
+ H --> I["Potwierdzenie w oknie lub brak w oknie"]
+~~~
+
+Alternatywa tekstowa: sprawdzamy przygotowanie i tożsamość przejętej teczki, następnie początek oraz koniec okresu obserwacji. Okres niedokończony oznaczamy jako trwający, niedostępny rejestr jako wynik nieustalony, a kompletne okno pozwala odnotować, czy było w nim potwierdzenie. Nie jest to schemat procedury medycznej, lecz logika porządkowania fikcyjnych danych.
+
+#### Zastosowanie: porównywanie raportów bez zafałszowania obrazu
+
+Raport z jednej biblioteki może zawierać więcej późno przejętych teczek, a raport z drugiej więcej teczek, których okna dawno się skończyły. Jeżeli zsumujemy jedynie potwierdzenia C i podzielimy przez wszystkie przygotowane teczki, biblioteka z późniejszymi przejęciami może sprawiać wrażenie gorszej, choć wiele wpisów wciąż oczekuje na naturalny koniec obserwacji. W analizie organizacyjnej porównanie wymaga zgodnych definicji, podobnej długości obserwacji i jasnego statusu danych brakujących.
+
+Istotny jest też powód niedostępności danych. Brak kontaktu może być zaobserwowany w kompletnym rejestrze, ale może także oznaczać, że nie można zajrzeć do odpowiedniej części zapisu. Brak dostępu nie jest cechą osoby, której dotyczyłby rzeczywisty proces, lecz ograniczeniem systemu informacyjnego. Nie należy go nazywać niechęcią do współpracy, odmową kontaktu lub brakiem gotowości. Model papierowy uczy, jak unikać takiego błędu bez wymyślania brakujących przyczyn.
+
+W prawdziwej opiece przekazanie odbywa się w kontekście uprawnień, poufności i indywidualnych potrzeb. W tym kursie nie tworzymy rejestrów pacjentów. Przed przekazaniem jakichkolwiek realnych informacji obowiązują odpowiednie kompetencje zawodowe i reguły ochrony danych; żaden wskaźnik procesu nie uchyla tych warunków.
+
+#### Ćwiczenia samodzielne
+
+**A. Zmiana chwili raportu.** Przyjmij dane A1–A6, lecz dzień raportu 16 zamiast 20. Nie korzystaj z informacji o zdarzeniach po dniu 16. Dla każdej teczki określ, czy T jest już znane i czy okno dobiega końca. Zaznacz, że brak danych C dla A6 pozostaje nierozstrzygnięty. Dlaczego A2 nie może być jeszcze opisana jako kontakt potwierdzony w dniu 17?
+
+**B. Późniejsze potwierdzenie.** Dnia 22 redakcja odbiera wiadomość potwierdzającą C dla A6 w dniu 12. Jak zmieni się stan wiedzy i liczba potwierdzeń w pełnym oknie, jeżeli zachowamy kohortę czterech teczek z pierwotnego raportu? Odróżnij nowy raport od zmienionej daty zdarzenia.
+
+**C. Dwa mianowniki.** W bibliotece X przygotowano osiem kart i przejęto sześć, z których cztery mają pełne, ocenialne okno z trzema potwierdzeniami w terminie; w bibliotece Y przygotowano sześć, przejęto pięć, a trzy z nich mają pełne, ocenialne okno z dwoma potwierdzeniami. Policz odsetki przejęć względem przygotowanych i odsetki potwierdzeń względem ocenialnych okien. Czy te dwa pytania mają ten sam mianownik? Dlaczego nie można na tej podstawie ogłosić, która biblioteka zapewnia lepszą długoterminową współpracę?
+
+**D. Komunikat dla zespołu.** Popraw zdanie „brak potwierdzenia oznacza, że połowa teczek została porzucona”. Posłuż się danymi A1–A6. W czterech zdaniach wyjaśnij różne statusy: brak potwierdzonego T, okres jeszcze trwający, niedostępny rejestr i brak C w pełnym oknie. Nie przypisuj intencji autorom wpisów.
+
+#### Klucz z uzasadnieniem
+
+A: w dniu 16 A1 jest potwierdzona w oknie; dla A2 okno zakończyło się w dniu 16, ale zdarzenie dnia 17 nie jest jeszcze znane. Zakładając kompletność odpowiedniego dnia, brak potwierdzenia w oknie można odnotować, jeżeli rzeczywiście dostępny jest pełny zapis. A3 ma okno do dnia 19, więc trwa. A4 i A5 nie mają jeszcze potwierdzonego T; A6 ma T, okno zakończyło się w dniu 14, lecz rejestr jest częściowo niedostępny. Nie wolno korzystać z przyszłej daty A4 ani C A2.
+
+B: potwierdzenie A6 spełnia warunek trzech dni, a czas jego dostępności w systemie to dzień 22. Liczba sukcesów w tej samej pierwotnej kohorcie wynosi dwa z czterech. Poprzedni raport pozostaje prawidłowym opisem wiedzy dostępnej w dniu 20. Nie zmieniamy kohorty przez dodanie A4, ponieważ wtedy byłoby to inne pytanie.
+
+C: X przejęła 6/8, czyli 75 procent, Y 5/6, około 83,3 procent. W pełnych ocenialnych oknach X ma 3/4, 75 procent, Y 2/3, około 66,7 procent. W obu miarach inna biblioteka ma większy wskaźnik. Ani jedna z miar nie odpowiada na pytanie o jakość przyszłej współpracy; nie znamy rezultatów poza oknem ani przyczyn braków.
+
+D: poprawny komunikat może mieć następującą postać: „A5 nie ma potwierdzenia przejęcia, więc nie znamy daty rozpoczęcia okresu obserwacji. A4 ma jeszcze trwające okno. Dla A6 nie mamy kompletnego rejestru. A3 ma pełne okno bez potwierdzenia w tym okresie, co nie mówi o późniejszym kontakcie”. Nie formułujemy oceny intencji ani nie utożsamiamy danych nieznanych z niepowodzeniem.
+
+| Rubryka formacyjna | Punkty |
+|---|---:|
+| A – poprawny stan w dniu 16 bez przyszłych danych | 0–2 |
+| A – okno zakończone a trwające i brak informacji | 0–2 |
+| B – zdarzenie, dostępność, zamrożona kohorta | 0–2 |
+| C – cztery odsetki z właściwymi mianownikami | 0–2 |
+| D – komplet statusów i neutralny język | 0–2 |
+| Ograniczenia modelu, prywatność i granice kompetencji | 0–2 |
+
+Maksymalnie 12 pkt. Błędy bezpieczeństwa wymagają poprawy niezależnie od sumy, a ocena warsztatu nie jest potwierdzeniem uprawnień do opieki klinicznej.
+
+#### Słownik i źródła dodatkowe
+
+**Kohorta:** zbiór obiektów wyznaczony regułą początkową. **Okno obserwacji:** umowny przedział czasu, w którym sprawdza się określone zdarzenie. **Stan wiedzy:** fakty potwierdzone i dostępne w konkretnej chwili. **Potwierdzenie ciągłości:** informacja o osiągnięciu zdefiniowanego celu organizacyjnego, nie gwarancja dalszego powodzenia.
+
+- ESPE/ESE, [Joint Clinical Practice Guidance for Healthcare Transition](https://pmc.ncbi.nlm.nih.gov/articles/PMC12919983/), 2026, angielski: zalecenia europejskich towarzystw dotyczące przejścia.
+- Got Transition, [Transfer Completion](https://www.gottransition.org/six-core-elements/transitioning-youth-to-adult/transfer-completion.cfm), USA, angielski: potwierdzanie zakończenia transferu i informacja zwrotna; model porównawczy.
+- ESPE, [wspólne seminarium o przejściu](https://www.eurospe.org/event/espe-ese-joint-webinar-clinical-practice-guidance-for-healthcare-transition-from-paediatric-to-adult-endocrine-care/), Europa, angielski, 2026: opis programu.
+- [ECE 2026 – The Patient's Voice](https://www.youtube.com/watch?v=Svts7nQeqYY), Europejskie Towarzystwo Endokrynologiczne, nagranie sesji kongresowej z Pragi, Czechy, angielski, 2026: perspektywa młodych osób i aktualizacja zaleceń. Zweryfikowano metadane, bez odtwarzania lub kopiowania materiału.
+- [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), Polska, polski: zasada organizacyjna pilnej pomocy.
+
+Dostęp 25.12.2026. Multimedia stanowią odsyłacze edukacyjne, nie dowód kliniczny; licencje odtwarzania w kursie wymagają odrębnej weryfikacji. Nie dodano przypadkowych linków z pozostałych regionów. Wszystkie modelowe liczby, daty i rubryki są autorskie, a nie zaczerpnięte z zaleceń medycznych. Przed udostępnieniem rozdziału w kursie wymagana jest niezależna recenzja.
+
 ## 14. Bezpieczeństwo pacjenta i sytuacje alarmowe
 
 ### 14.1. Noworodek i niemowlę
