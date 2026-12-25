@@ -305,6 +305,88 @@ Nie wolno uznawać urządzenia za bezpieczne wyłącznie na podstawie nazwy hand
 
 W endokrynologii szczególne znaczenie ma MRI przysadki i podwzgórza. Badanie może wymagać cienkich warstw i dedykowanych sekwencji. Niewłaściwy protokół mózgowia nie zawsze wystarcza do oceny niewielkiej zmiany siodła.
 
+### 11.1. 📋 MR Conditional i kompletność dokumentacji: element, konfiguracja oraz zakres etykiety
+
+**Cel:** nauczyć się odróżniać informację o bezpieczeństwie urządzenia w określonym środowisku od potwierdzenia jego tożsamości i aktualnej konfiguracji. Uczestnik potrafi wskazać, z czego wynika warunkowość etykiety MR Conditional, rozpoznać brakujące lub sprzeczne dokumenty i przygotować czytelny zapis do przekazania zespołowi odpowiedzialnemu za bezpieczeństwo MR. Nie wydaje decyzji dotyczącej dopuszczenia do badania.
+
+**Bezpieczeństwo:** wszystkie nazwy, identyfikatory, dokumenty i warunki podane w przykładach są wymyślone. Nie odpowiadają dostępnym na rynku implantom, modelom skanerów ani rzeczywistym parametrom ekspozycji. Nie oceniamy urządzeń posiadanych przez kursantów, nie wchodzimy do pracowni MR, nie używamy magnesów, nie dotykamy implantów ani nie sprawdzamy urządzeń. Nie przestawiamy urządzeń medycznych, nie usuwamy wyposażenia osobom i nie dobieramy żadnych parametrów badania. Wyłącznie analiza papierowych fikcji.
+
+**Fizyka i kontekst endokrynologiczny.** Obrazowanie metodą rezonansu magnetycznego może dostarczać bardzo ważnej informacji o anatomii struktur, takich jak przysadka, podwzgórze i ich sąsiedztwo. Nie wykorzystuje promieniowania jonizującego, ale oddziałuje z materią przy użyciu silnego pola magnetycznego, pól zmiennych i energii elektromagnetycznej częstotliwości radiowej. Zjawiska te są niezbędne do powstania obrazu, a zarazem mogą wpływać na przedmioty i urządzenia znajdujące się w środowisku MR. Do rozważanych zagrożeń należą ruch i momenty działające na pewne przedmioty, miejscowe ogrzewanie, oddziaływanie na urządzenia aktywne i obecność artefaktów w obrazie. Różne kategorie ryzyka wymagają profesjonalnej oceny.
+
+Nie należy utożsamiać braku promieniowania jonizującego z brakiem zagrożeń. Nie wolno też automatycznie uznać, że każdy implant jest niebezpieczny w każdej sytuacji. Informacja pochodząca z dokumentacji jest konieczna do odpowiedzialnego rozważania bezpieczeństwa i celu badania. FDA podkreśla potrzebę uwzględnienia wszystkich istotnych urządzeń, również zewnętrznych i wyposażenia, oraz przestrzegania pełnego zestawu warunków przy etykiecie MR Conditional [1]. ACR zaktualizował w 2026 r. swoje materiały przeznaczone dla profesjonalistów odpowiadających za bezpieczeństwo pracowni [2].
+
+**Kategorie etykiet nie są potocznymi określeniami.** MR Safe określa przedmiot, dla którego nie stwierdzono znanych zagrożeń związanych z ekspozycją w środowisku MR. MR Conditional opisuje przedmiot lub urządzenie, dla którego bezpieczeństwo zostało wykazane w ramach określonych warunków. MR Unsafe oznacza przedmiot stwarzający niedopuszczalne zagrożenie w środowisku MR. Ważne są dwa dodatkowe stany dokumentacyjne: brak informacji i niepełny lub sprzeczny zestaw informacji. Nie są one czwartą kategorią klasyfikacji producenta. Jeżeli nie znamy kategorii, nie możemy zapisać „MR Safe”. Jeżeli status nie został ustalony, pozostawiamy go niewyjaśnionym do oceny przez odpowiedzialny zespół. Nie przypisujemy samodzielnie kategorii na podstawie braku oznaczenia.
+
+Słowa „kompatybilny”, „nowoczesny”, „tytanowy”, „przebadany” lub „bezpieczny w rezonansie” w relacji ustnej są informacjami, których zakres wymaga weryfikacji. Nie zastępują odpowiedniej etykiety i dokumentu dotyczącego konkretnego przedmiotu. Etykieta może dotyczyć pojedynczego elementu, a nie całej konfiguracji urządzenia z pozostałymi elementami i historią zmian. W szczególności nie wystarczy wiedzieć, że dwa elementy osobno otrzymały podobne oznaczenia. Warunki dotyczące ich zastosowania razem mogą wymagać dodatkowych informacji. Profesjonalny konsensus brytyjski dotyczący osób z elektronicznymi urządzeniami kardiologicznymi omawia znaczenie oceny kompletnych układów i odróżnia brak etykiety zapewniającej określone bezpieczeństwo od dowodu konkretnego zagrożenia [3]. Uczestnik kursu nie stosuje tych wyjątków ani nie kwalifikuje żadnego urządzenia.
+
+**Trzy warstwy zgodności dokumentów.** Pierwsza dotyczy tożsamości: czy numer modelu i zakres karty odnoszą się do przedmiotu rzeczywiście znajdującego się w aktualnym układzie? Druga dotyczy zakresu: czy dokument opisuje jeden komponent, kompletną konfigurację, czy może starszą wersję sprzed wymiany części? Trzecia dotyczy warunków: czy dokument zawiera pełną informację dotyczącą etykiety warunkowej i czy istnieje osobna ocena zespołu MR dla planowanego badania? Brak którejkolwiek warstwy może być ważną luką. Nawet przy pełnych dokumentach kursant nie przeprowadza oceny bezpieczeństwa ani nie tworzy własnego protokołu.
+
+**Warunkowość jako relacja logiczna.** W ćwiczeniu nie posługujemy się wartościami pól magnetycznych, limitami energii, sposobami monitorowania czy innymi ustawieniami aparatury. Zamiast nich stosujemy umowne wymagania A, B i C, które są jedynie literami. Fikcyjna karta klasyfikacji może stwierdzać, że deklaracja dotyczy układu X+Y przy jednoczesnym spełnieniu A, B oraz C. Zapis logiczny ma postać połączenia wszystkich warunków, nie alternatywy „którykolwiek z trzech”. Jeżeli brak danych w zakresie C, potwierdzenie A i B nie jest potwierdzeniem całego zestawu. Jeżeli dokument dotyczył X+Y, nie należy go przenosić na X+Z, nawet gdy Y i Z mają podobne nazwy. W modelu uczymy się tylko identyfikować, co dokument stwierdza i czego nie stwierdza.
+
+W rzeczywistej opiece mogą istnieć zatwierdzone procedury specjalistyczne oraz decyzje wynikające z oceny proporcji korzyści i ryzyka, także przy bardziej złożonych sytuacjach. Nie należy traktować ich jako pozwolenia na samodzielne odstąpienie od warunków. Zalecenia europejskie dotyczące fizyki bezpieczeństwa MR podkreślają znaczenie ustalenia informacji o implantach i udokumentowanej oceny przez właściwy zespół [4]. W ramach kursu nie określamy sposobu przeprowadzenia takiej decyzji; uczymy się, jak nie zgubić istotnych dokumentów.
+
+**Schemat dokumentowania, nie algorytm dopuszczenia do badania:**
+
+```mermaid
+flowchart TD
+A["Papierowa karta urządzenia"] --> B["Sprawdź identyfikator i zakres dokumentu"]
+B --> C{"Czy dotyczy całego aktualnego układu?"}
+C -->|Nie lub nie wiadomo| D["Oznacz brak dokumentacji lub rozbieżność"]
+C -->|Tak| E["Zapisz dosłowną kategorię producenta"]
+E --> F{"Czy wszystkie warunki zostały opisane?"}
+F -->|Nie| D
+F -->|Tak| G["Przekaż dokumentację zespołowi MR"]
+D --> G
+G --> H["Bez samodzielnego dopuszczenia i bez ustawień aparatu"]
+```
+
+Alternatywa tekstowa: najpierw sprawdź tożsamość i zakres karty. Ustal, czy odnosi się do kompletnego aktualnego układu. Zachowaj dokładną nazwę kategorii i informację o brakujących warunkach. Jeśli dane są niepełne, zaznacz to. Przekaż dokumentację zespołowi MR zamiast wydawać własne dopuszczenie. Schemat nie zawiera ścieżki prowadzącej do samodzielnego przeprowadzenia badania.
+
+**🔎 Przykład rozwiązany: fikcyjna teczka M.** Wszystkie identyfikatory są zmyślone. Litery A, B i C nie reprezentują żadnego rzeczywistego wymagania technicznego.
+
+| Dokument | Zakres | Treść |
+|---|---|---|
+| D1 | układ X-01 i Y-02 | MR Conditional przy A, B, C |
+| D2 | historyczna karta zabiegowa | w dniu 10 odnotowano X-01 i Y-02 |
+| D3 | opis wymiany części w dniu 20 | Y-02 zastąpiono Z-11 |
+| D4 | informacja o X-01 | karta pojedynczego elementu MR Conditional |
+| D5 | notatka wstępna | „rezonans był kiedyś wykonany” |
+| D6 | karta zakresu A i B | potwierdzenia A, B; brak wpisu C |
+
+Krok 1. D1 opisuje konfigurację X-01 i Y-02. D2 potwierdza jej historyczną obecność, lecz D3 wskazuje na późniejszą zmianę. Aktualnie w dokumentacji widnieje X-01 i Z-11, więc D1 nie ustala kategorii całego nowszego układu. Nie przekreślamy D1 jako bezużytecznego źródła, ale opisujemy jego ograniczony, historyczny zakres.
+
+Krok 2. D4 dotyczy wyłącznie X-01. Jest przydatna jako informacja o części, nie dowód bezpieczeństwa aktualnej konfiguracji. Brakuje danych Z-11 i deklaracji odnoszącej się do układu łącznego. Nie zgadujemy kategorii z podobieństwa liter lub numerów.
+
+Krok 3. D5 jest relacją o wcześniejszym zdarzeniu, nie potwierdzeniem jego szczegółów. Nie wiemy, czy badanie dotyczyło poprzedniego czy obecnego układu, jakie warunki obowiązywały ani jak zakończyła się jego profesjonalna ocena. Nawet jeżeli wcześniejsza procedura została wykonana bez zgłaszanych powikłań, nie tworzy to automatycznej deklaracji bezpieczeństwa dla następnej.
+
+Krok 4. D6 nie potwierdza całego zestawu warunków A, B i C. Brak danych C nie jest równoznaczny ze spełnieniem ani z udowodnioną sprzecznością. Ponadto warunki D1 odnosiły się do starszego układu. Nie przenosimy ich na nowszy bez odpowiedniego dokumentu.
+
+Krok 5. Zapis końcowy: „Według D2 pierwotny układ X-01/Y-02, według D3 po wymianie X-01/Z-11. Deklaracja D1 odnosi się do poprzedniego układu; D4 do pojedynczego elementu X-01. Brak dokumentacji potwierdzającej aktualną konfigurację. W D6 nie podano C; D5 zawiera relację o wcześniejszym badaniu, bez potwierdzenia warunków. Status obecnego układu nieustalony; dokumenty wymagają oceny zespołu MR”. Zapis nie uprawnia do wejścia z urządzeniem ani nie przesądza, czy badanie będzie możliwe.
+
+**📝 Warsztat samodzielny (40 minut).** Na papierze odczytaj zakres każdej karty i zapisz po jednym zdaniu o informacji potwierdzonej i o brakach. Nie używaj prawdziwych numerów seryjnych, kart implantów ani dokumentacji uczestników.
+
+1. W abstrakcyjnym modelu A-05 i A-06 mają podobną nazwę. Etykieta MR Conditional dotyczy A-05, a zapis obecności dotyczy A-06. Czy można przepisać kategorię na A-06? Jakie pole wymaga potwierdzenia?
+2. Dokument P dotyczy wyłącznie komponentu K, a dokument Q wyłącznie komponentu L. Obydwa zawierają etykiety MR Conditional. Czy dowodzą warunkowego bezpieczeństwa aktualnego układu K+L? Uzasadnij.
+3. Fikcyjna karta układu wymaga A i B i C. A oznaczono jako potwierdzone, B jako niepotwierdzone, C nie ma w dokumencie. Napisz status każdego warunku i status kompletności karty.
+4. Informacja „nie ma karty implantu” pojawia się w teczce, obok relacji o obecności pewnego urządzenia. Czy oznacza to brak implantu, czy brak dokumentu? Zapisz neutralną notatkę.
+5. Stary raport mówi o wykonanym MR z układem R+S. Nowa karta wskazuje wymianę S na T. Czy poprzednie wykonanie automatycznie potwierdza kategorię R+T? Wymień dwie brakujące informacje.
+6. Popraw zdanie „brak promieniowania jonizującego oznacza brak zagrożenia dla urządzeń” tak, aby rozdzielić fizykę badania od konieczności profesjonalnej oceny dokumentacji.
+
+**✅ Klucz i rubryka.** Zadanie 1: nie, dokument i aktualny model muszą się zgadzać; brak deklaracji dla A-06. Zadanie 2: nie, istnieją informacje o częściach, ale nie ma potwierdzenia zakresu deklaracji dla zestawu. Zadanie 3: A potwierdzono; B niepotwierdzone; C nie ma danych. Zestaw nie jest w pełni potwierdzony. Zadanie 4: brak dokumentu nie dowodzi braku urządzenia. „Odnotowano relację o obecności urządzenia oraz brak karty, tożsamość i status MR nieustalone”. Zadanie 5: nie. Brakuje informacji odnoszących się do aktualnego kompletu oraz warunków profesjonalnej oceny obecnego badania. Zadanie 6: „MR nie wykorzystuje promieniowania jonizującego, lecz środowisko ma inne fizyczne oddziaływania z urządzeniami. Ich bezpieczeństwo wymaga oceny przez zespół MR na podstawie odpowiednich informacji”.
+
+Maksymalnie 12 punktów, po jednym za identyfikację zakresu lub statusu i po jednym za ograniczenie wnioskowania. Jeżeli uczestnik dopisuje własną decyzję o dopuszczeniu lub ustawienia aparatu, prowadzący zatrzymuje ćwiczenie i prosi o korektę. Nie oceniamy posiadanych urządzeń ani uprawnień uczestników.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [FDA, informacje dla profesjonalistów dotyczące bezpieczeństwa MR](https://www.fda.gov/radiation-emitting-products/mri-magnetic-resonance-imaging/information-professionals) — kategorie etykiet i znaczenie kompletnych warunków.
+2. [American College of Radiology, MR Safety Resources i podręcznik 2026](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/radiology-safety/mr-safety) — dokumenty przeznaczone dla odpowiedzialnych pracowników MR.
+3. [Joint British Society consensus dotyczący MR i wszczepialnych urządzeń elektronicznych](https://heart.bmj.com/content/early/2022/09/14/heartjnl-2022-320810) — profesjonalna ocena pełnego układu i ograniczenia etykiet.
+4. [ESR Essentials: podstawy fizyczne bezpieczeństwa MR, rekomendacje ESMRMB](https://link.springer.com/article/10.1007/s00330-024-10999-8) — fizyka i potrzeba udokumentowanej oceny.
+5. 🇵🇱 [Narodowy Instytut Onkologii, informacja o badaniu MR w poradniku głowy i szyi](https://nio.gov.pl/uploads/poradniki/glowa-i-szyja.pdf) — polskojęzyczny przykład znaczenia informacji o implantach; decyzja należy do radiologa. [Materiał wideo o implantach i rezonansie, 2025](https://www.youtube.com/watch?v=pxIK9h8eDFo) — przykład języka popularnego, nie źródło dopuszczenia konkretnego urządzenia. Nie obejrzano pełnego filmu, sprawdzono opis. Nie kopiujemy slajdów, dźwięku ani nagrań, nie powtarzamy czynności z materiałów. Kategorie bezpieczeństwa ustala się na podstawie właściwej aktualnej dokumentacji i oceny specjalistycznej, nie na podstawie mediów społecznościowych.
+
+**Zapamiętaj:** etykieta pojedynczego komponentu, kompletna konfiguracja, warunki badania i decyzja właściwego zespołu to odrębne informacje. Dobra dokumentacja zachowuje ich zakres i historię zmian.
+
+
 ## 12. Radiofarmaceutyki i medycyna nuklearna
 
 Radiofarmaceutyk jest związkiem zawierającym radionuklid, którego rozmieszczenie zależy od określonych procesów fizjologicznych lub molekularnych. Wybór znacznika musi wynikać z pytania klinicznego. Różne radiofarmaceutyki nie są wymienne.
