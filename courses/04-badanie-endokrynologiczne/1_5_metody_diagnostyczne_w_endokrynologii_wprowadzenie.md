@@ -1017,3 +1017,175 @@ Najważniejszym standardem jest dobór badania do pytania klinicznego, rozpoznaw
 12. International Federation of Clinical Chemistry and Laboratory Medicine (IFCC). Materiały edukacyjne i zalecenia dotyczące jakości badań laboratoryjnych. Dostęp: https://www.ifcc.org/
 
 **Uwaga bibliograficzna:** przed wykorzystaniem rozdziału w procedurze klinicznej należy sprawdzić aktualność wytycznych, charakterystyki konkretnego testu, zakresów referencyjnych i lokalnych zasad laboratorium. Wytyczne przytoczone w bibliografii ilustrują zasady diagnostyczne; nie zastępują aktualnych zaleceń krajowych ani indywidualnej decyzji klinicznej.
+
+
+---
+
+## 1.5.27. Warsztat: informacja dodatkowa czy powtórzenie tej samej informacji? Dwa testy w jednym zbiorze kart 📚
+
+**Czas:** 100 minut. Rozszerzenie nauki o metodach diagnostycznych, ich rolach i znaczeniu kontekstu wcześniejszych wyników. Uczymy się czytania tabel i porównania informacji, a nie projektowania schematu diagnostycznego.
+
+> ⚠️ Wszystkie dane, oznaczenia Q, A i B oraz wyniki są fikcyjne. Karty dotyczą abstrakcyjnej cechy Q, nie rzeczywistej choroby. Nie pobieramy materiału, nie wykonujemy testów ani obrazowania. Nie wyznaczamy progów, wartości referencyjnych, indywidualnego ryzyka, wskazań do kolejnych badań lub leczenia. W tym warsztacie łączenie etykiet jest ćwiczeniem logiki zbiorów, a nie algorytmem rozpoznawania zaburzeń endokrynologicznych.
+
+### A. Cele i przygotowanie
+
+Uczestnik po zajęciach potrafi:
+
+- Odróżnić informację o trafności pojedynczego testu od informacji o jego dodatkowym wkładzie wobec drugiego testu.
+- Wykazać, że jednakowe sumy dodatnich wyników w dwóch metodach nie dowodzą występowania wyniku dodatniego w tych samych kartach.
+- Odczytać tabelę par wyników: oba dodatnie, tylko A, tylko B oraz żaden.
+- Obliczyć wielkości przecięcia i sumy zbiorów, zachowując odpowiedni mianownik.
+- Rozróżnić sztuczne reguły logiczne „co najmniej jeden znak +” i „oba znaki +” od realnego postępowania medycznego.
+- Wskazać, dlaczego wyniki dwóch testów mogą być zależne również w obrębie grupy o tym samym stanie odniesienia.
+- Rozpoznać, kiedy brakuje informacji o współwystępowaniu wyników lub właściwym standardzie odniesienia, i zapisać to bez zgadywania.
+
+Przygotuj trzy kartki, małe papierowe znaczniki z symbolami A i B, kalkulator oraz wydruk tabel. Nie ma potrzeby używania kolorów: symbole są opisane tekstowo. Uczestnik może wykonać zadanie samodzielnie lub w parach, również w formacie dostępnym dla czytnika ekranu.
+
+### B. Teoria — gdzie w procesie pojawia się nowa informacja?
+
+Badania endokrynologiczne dostarczają różnorodnych danych. Część dotyczy stężeń lub czynności hormonalnej, niektóre pomagają ustalić anatomię, inne opisują przebieg w czasie, kontekst objawów czy właściwości materiału biologicznego. Dwa testy mające inną nazwę mogą dostarczać wiadomości, które częściowo się pokrywają. Nie wszystkie wyniki z różnych obszarów diagnostyki dotyczą tego samego pytania. Nie można np. utożsamiać zgodności informacji morfologicznej i laboratoryjnej z dwoma niezależnymi potwierdzeniami konkretnego rozpoznania. Różne cele metod zostały przedstawione wcześniej w rozdziale.
+
+**Trafność** opisuje zgodność testu z odpowiednim stanem odniesienia, jeżeli stan ten został ustalony zgodnie z właściwą metodą. **Dodatkowa wartość informacyjna** jest innym pojęciem: dotyczy informacji uzyskanej ponad to, co już wiadomo. STARD 2015 [13] podkreśla, że ocena połączonych testów może być istotna dla rozumienia ich wkładu; objaśnienia STARD [14] wskazują także wagę zamierzonego zastosowania i miejsca testu w ścieżce diagnostycznej. Nie wynika z tego, że dokładanie badań zawsze poprawia jakość opieki. W badaniach porównawczych znaczenie ma populacja, sposób zestawienia metod, standard odniesienia, ograniczenia i możliwe następstwa działania.
+
+W artykule metodologicznym Moonsa i współautorów z 2012 r. [15] omówiono dodatkową wartość testu lub markera w obecności dotychczasowych informacji. Wskazano, że dane z wywiadu, badania i testów mogą się pokrywać, a ich znaczenie zależy od tego, co uzyskano wcześniej. Nie należy mechanicznie mnożyć prawdopodobieństw dwóch wyników, jeśli nie wykazano odpowiedniej niezależności. Zależność może wynikać z różnych przyczyn: wspólnej biologii, danej wejściowej, metody pomiaru, warunków przedanalitycznych lub wspólnych błędów. W modelu uczymy się dostrzegać nakładanie wyników, a nie ustalać jego przyczynę w rzeczywistym badaniu.
+
+W prostym zadaniu binarnym czułość to udział kart z wynikiem dodatnim wśród kart, dla których umowny stan Q występuje. Swoistość to udział kart z wynikiem ujemnym wśród kart, dla których umowny stan Q nie występuje. „Plus” i „minus” w warsztacie są symbolami, nie rozpoznaniem klinicznym. W realnej interpretacji konieczna jest właściwa definicja stanu odniesienia, a wartości zależą m.in. od składu badanej populacji i metodyki. Same etykiety, bez stanu odniesienia, umożliwiają opis zgodności lub nakładania się, lecz nie wystarczają do oceny trafności.
+
+| Pytanie | Potrzebna informacja |
+|---|---|
+| Ile kart otrzymało A+? | Liczba A+ |
+| Ile kart otrzymało B+? | Liczba B+ |
+| Ile kart ma oba plusy? | Wspólna identyfikacja kart i oba wyniki |
+| Ile kart ma przynajmniej jeden plus? | Suma liczności obu zbiorów minus liczność ich przecięcia |
+| Ile kart Q ma plus? | Odrębnie znany, właściwy stan odniesienia Q |
+| Czy druga metoda poprawia rzeczywisty wynik kliniczny? | Znacznie więcej niż tabela — cel, następstwa, korzyści, ryzyka i właściwa ocena dowodów |
+
+Zestawienie rezultatów dla tych samych kart różni się od porównania wyników pochodzących z dwóch niezależnych zbiorów. Sam fakt, że w publikacji podano jednakowe proporcje, nie gwarantuje, że mają wspólny mianownik. Materiały Cochrane dotyczące analiz trafności pokazują, dlaczego porównania metod w różnych badaniach wymagają uwzględnienia różnic w grupach i sposobie ich oceny [16].
+
+### C. Rozwiązany przykład — nakładające się zbiory
+
+W modelu mamy 12 kart K01–K12. Autor wypisał osobno wyniki:
+
+- A+ występuje na kartach K01, K02, K03, K04, K05, K06.
+- B+ występuje na kartach K04, K05, K06, K07, K08, K09.
+
+Oba znaczniki mają po 6 kart, czyli po 50% zestawu. Wspólne są trzy karty: K04, K05 i K06. Tylko A+ mają K01, K02, K03; tylko B+ mają K07, K08, K09; żadnego plusa nie mają K10, K11, K12. Sumę unikalnych kart z przynajmniej jednym znacznikiem obliczamy jako 6 + 6 − 3 = 9. Gdyby zsumować wyniki plusów bez odjęcia przecięcia, otrzymalibyśmy 12 **wystąpień znacznika**, błędnie nazywając je 12 różnymi kartami.
+
+Warto zauważyć osobne znaczenie trzech wartości: przynajmniej jeden znacznik ma 9/12 (75%); oba mają 3/12 (25%); dodatkowy B+ wśród całego zbioru, którego nie ma w A+, ma 3/12 (25%). Można też policzyć liczbę nowych B+ wyłącznie w podzbiorze A−, co daje 3/6 (50%). Ostatni mianownik obejmuje sześć kart bez plusa A, zatem odpowiada na inne pytanie. Nie wolno zamieniać 25% i 50% bez podania mianownika.
+
+Żadna z tych proporcji nie opisuje czułości metody, ponieważ brak w modelu jakiejkolwiek informacji o stanie Q. Nie wiemy, czy znacznik odnosi się do rzeczywistej cechy, a tym bardziej nie możemy zalecić testu lub badania. Zadanie ćwiczy jedynie operacje na zbiorach oraz identyfikację jednostki analizy.
+
+### D. Pracownia główna — dwa światy o identycznych wynikach pojedynczych metod ✍️
+
+Autor przygotował dwie odrębne, syntetyczne populacje: model X i model Y, każda po 100 kart. W każdym modelu 40 kart ma cechę Q, a 60 jej nie ma. W obu przypadkach stan Q został z góry przypisany przez autora i nie wymaga żadnego działania uczestnika. A i B to umowne etykiety binarne, **nie nazwy testów medycznych**. Całość danych jest kompletna, a wiersze są rozłączne.
+
+#### Model X (duże nakładanie plusów)
+
+| Para etykiet | Karty Q obecna | Karty Q nieobecna |
+|---|---:|---:|
+| A+ i B+ | 29 | 10 |
+| tylko A+ | 1 | 2 |
+| tylko B+ | 1 | 2 |
+| A− i B− | 9 | 46 |
+| Suma | 40 | 60 |
+
+#### Model Y (inne nakładanie plusów)
+
+| Para etykiet | Karty Q obecna | Karty Q nieobecna |
+|---|---:|---:|
+| A+ i B+ | 20 | 0 |
+| tylko A+ | 10 | 12 |
+| tylko B+ | 10 | 12 |
+| A− i B− | 0 | 36 |
+| Suma | 40 | 60 |
+
+**Krok 1 (10 minut):** oblicz dla każdego modelu i każdej etykiety osobno liczbę plusów wśród Q obecnych oraz minusów wśród Q nieobecnych. Podaj cztery wartości czułości i cztery wartości swoistości w pełnej tabeli.
+
+**Klucz:** A oraz B w obu światach mają plusy na 30/40 kart Q obecnych, czyli czułość w modelu 75%. W każdej kombinacji 12/60 kart Q nieobecnych ma plus, zatem 48/60 ma minus i swoistość wynosi 80%. Osobne podsumowania A i B są identyczne w X i Y. Co więcej, łączna liczba plusów dla każdej etykiety to 30 + 12 = 42 ze 100 kart w obu światach. Jednak współwystępowanie dodatnich kart w tabeli jest inne.
+
+**Krok 2 (15 minut):** wyznacz liczbę kart Q obecnych i Q nieobecnych mających przynajmniej jeden plus. Następnie osobno policz liczby kart mających oba plusy. To czysto logiczne operacje na **już istniejących danych**, nie zalecenie równoległego wykonywania badań ani warunków ich zlecania.
+
+| Model i reguła logiki | Q obecna z regułą spełnioną | Q nieobecna z regułą spełnioną | Modelowe proporcje plusów Q obecnych i minusów Q nieobecnych |
+|---|---:|---:|---|
+| X: co najmniej jeden + | 29+1+1=31 | 10+2+2=14 | 31/40=77,5%; 46/60≈76,7% |
+| Y: co najmniej jeden + | 20+10+10=40 | 0+12+12=24 | 40/40=100%; 36/60=60% |
+| X: oba + | 29 | 10 | 29/40=72,5%; 50/60≈83,3% |
+| Y: oba + | 20 | 0 | 20/40=50%; 60/60=100% |
+
+Podane równości 100% odnoszą się wyłącznie do skończonych, wymyślonych tabel. Nie oznaczają idealnej rzeczywistej metody, nie mają oszacowanej niepewności i nie mogą usprawiedliwiać reguł klinicznych. Porównując X i Y, widzimy, że nawet przy tych samych miarach pojedynczych etykiet modelowa wspólna klasyfikacja jest inna. Wyklucza to prostą możliwość obliczenia rzeczywistej łącznej trafności tylko z osobnych czułości i swoistości, bez danych o nakładaniu/relacji między wynikami.
+
+**Krok 3 (10 minut):** policz karty, na których B wprowadza plus niewystępujący w A, osobno według Q. W modelu X to 1 karta z Q i 2 bez Q; w modelu Y 10 z Q i 12 bez Q. We wspólnym mianowniku 100 kart stanowią odpowiednio 3% i 22%. Wśród kart z Q to 1/40=2,5% i 10/40=25%, natomiast wśród kart bez Q to 2/60≈3,3% i 12/60=20%. Wyjaśnij, dlaczego „dodano 22 plusy” nie jest dowodem poprawy zdrowia ani skuteczności narzędzia. Poprawnie: liczba nowych znaczników nie informuje samodzielnie o korzyści klinicznej; wśród nich znajdują się znaki również na kartach bez Q.
+
+```mermaid
+flowchart TD
+    A["Dwie etykiety w papierowym modelu"] --> B{"Wyniki odnoszą się do tych samych kart?"}
+    B -->|Nieustalone| C["Brak danych o nakładaniu"]
+    B -->|Tak| D["Rozdziel: oba, tylko A, tylko B, żaden"]
+    D --> E{"Znany umowny stan Q?"}
+    E -->|Nie| F["Opisz jedynie znaki i współwystępowanie"]
+    E -->|Tak| G["Oblicz proporcje osobno według Q"]
+    G --> H["Porównaj pojedyncze etykiety i wspólne zbiory"]
+    C --> I["Nie zgaduj łącznej trafności"]
+    F --> I
+    H --> I
+    I --> J["Nie przenoś logiki na decyzje medyczne"]
+```
+
+Alternatywa tekstowa: najpierw ustal, czy oba wyniki są przypisane tym samym kartom. Gdy brak tej informacji, nie wyznaczaj liczby wspólnych wyników. Jeżeli dane sparowano, rozdziel cztery możliwe kombinacje etykiet. Jeżeli stan Q nie jest znany, opisuj tylko kombinacje. Jeżeli w papierowym modelu jest znany, porównaj proporcje oddzielnie według tego stanu. Nie formułuj decyzji klinicznej.
+
+### E. Pracownia dodatkowa — granica informacji w osobnych podsumowaniach
+
+Na kolejnych dwóch kartkach podano tylko, że w jednym zbiorze 25 kopert metoda A otrzymała 16 plusów, a metoda B 15 plusów. Stan Q nie jest znany. W żadnym dokumencie nie wskazano, które konkretnie koperty otrzymały jakie wyniki. Można wskazać **matematyczne granice** przecięcia, ale nie rzeczywistą liczbę wspólnych przypadków. Najmniejsza liczba wspólnych kopert wynosi 16+15−25=6, największa to min(16,15)=15. Stąd suma unikalnych kopert z przynajmniej jednym plusem może wynosić od 16 do 25. To zakres możliwości przy z góry przyjętym wspólnym zbiorze 25 kopert, nie przedział ufności.
+
+Jeżeli nie wiadomo nawet, czy A i B oceniano w tym samym zbiorze, powyższych granic nie wolno stosować na podstawie samego podobieństwa opisu. Prawidłową odpowiedzią jest prośba o parowanie informacji lub inne właściwe dane. Nie ustawiamy sztucznego identyfikatora na zasadzie zgodności liczności. Nie zakładamy niezależności.
+
+### F. Ćwiczenia samodzielne z kluczem
+
+1. **Suma a przecięcie:** w 30 kartach A+ ma 18, B+ ma 12, oba plusy ma 8. Ile kart ma co najmniej jeden plus, a ile tylko B+?  
+   **Odpowiedź:** 18+12−8=22 oraz 12−8=4. Plusy liczymy jako karty, nie jako dwie relacje.
+2. **Tylko liczby brzegowe:** w 20 kartach A+ i B+ ma po 10. Ustal możliwe granice wspólnych plusów.  
+   **Odpowiedź:** od 0 do 10; liczność grupy co najmniej jednego plusa od 10 do 20. Nie ma jednej określonej wartości.
+3. **Inne pytania:** raport A dotyczy anatomii, B czynności hormonalnej, oba zawierają dodatnią etykietę. Czy można policzyć wspólną trafność jako pomnożenie czułości?  
+   **Odpowiedź:** nie. Najpierw należy określić wspólny lub odmienny cel, znaczenie etykiet, metodę odniesienia i relację między wynikami. Nie dokonujemy indywidualnej interpretacji.
+4. **Nieznany stan odniesienia:** A i B są zgodne na 95/100 kart, ale nie znamy żadnego stanu Q. Czy wykazano 95% poprawnych rozpoznań?  
+   **Odpowiedź:** nie. Wykazano 95% zgodnych par etykiet w modelu, a nie 95% trafności wobec Q. Zgodne błędy są możliwe.
+5. **Raport pacjenta:** ktoś prosi o rozpoczęcie terapii ponieważ miał dwa „plusy” z różnych źródeł.  
+   **Odpowiedź:** nie zalecaj terapii, nie interpretuj jego danych na podstawie modelu. Wyjaśnij znaczenie celu badania i niepewności; skieruj pytanie do odpowiedniego lekarza.
+
+### G. Rubryka warsztatu — 12 pkt
+
+Sześć kryteriów po 0–2 pkt (0: brak lub błąd; 1: częściowo; 2: poprawnie i z uzasadnieniem):
+
+1. Pojęcia: pojedyncza metoda, współwystępowanie, stan docelowy i dodatkowa informacja.
+2. Wszystkie podsumowania pojedynczych etykiet w modelach X i Y.
+3. Obie reguły logiczne z właściwymi mianownikami i komentarzem modelowym.
+4. Obliczenie liczby nowych B+ i granic przecięcia bez założenia niezależności.
+5. Rozpoznanie ograniczeń porównania dwóch różnych metod oraz ocena tekstowych źródeł.
+6. Komunikowanie niepewności bez diagnozy, indywidualnego ryzyka i zaleceń badań.
+
+Przykład informacji zwrotnej: „Poprawnie wyliczyłaś 42 plusy dla obu etykiet. Teraz wskaż, ile kart ma oba plusy w każdym ze światów; z samych 42 nie wynika przecięcie”. Zaliczenie nie jest kwalifikacją do prowadzenia diagnostyki. Naruszenie zasad bezpieczeństwa wymaga omówienia i ponownego wykonania bez nieuprawnionej interpretacji.
+
+### H. Słownik
+
+**Zbiór:** grupa konkretnych kart; **przecięcie:** karty spełniające dwa warunki jednocześnie; **suma zbiorów:** karty spełniające co najmniej jeden warunek, bez dublowania; **suma brzegowa:** liczba kart o jednej cesze z pominięciem innych cech; **stan odniesienia:** zdefiniowana informacja pozwalająca ocenić trafność; **warunkowa zależność:** współwystępowanie etykiet może pozostać również przy tym samym stanie Q; **dodatkowa wartość informacji:** wkład ponad już posiadane dane; **punkt procentowy:** różnica dwóch wartości wyrażonych w procentach.
+
+### I. Źródła i materiały międzynarodowe 🌍
+
+Stan sprawdzenia stron i opisów wyszukiwania: 25.12.2026. Numery [1–12] odnoszą się do wcześniejszej bibliografii rozdziału.
+
+13. [Bossuyt i wsp., STARD 2015, BMJ 351:h5527](https://www.bmj.com/content/351/bmj.h5527), EN. Rola trafności dodatkowej i transparentności raportowania.
+14. [Cohen i wsp., STARD 2015: explanation and elaboration](https://bmjopen.bmj.com/content/6/11/e012799), 2016, EN. Cel i rola testu w drodze diagnostycznej.
+15. [Moons i wsp., Quantifying the added value of a diagnostic test or marker, 2012](https://pubmed.ncbi.nlm.nih.gov/22952348/), EN. Kontekst informacji już znanej.
+16. [Cochrane: Types of Analysis in Cochrane DTA reviews](https://www.cochrane.org/sites/default/files/learning_modules/DTA_modules/7.1%20Types%20of%20Analysis%20in%20Cochrane%20DTA%20reviews/story.html), EN, materiał szkoleniowy.
+
+| Region / język | Materiał i data | Pytanie |
+|---|---|---|
+| Polska, PL/EN | [Cochrane Polska: webinar Comparing test accuracy](https://www.cochrane.org/pl/events/comparing-test-accuracy-pairwise-network-meta-analysis-tests), kwiecień 2021, prezentacja EN w polskim interfejsie | Jak odróżnić porównanie dwóch wyników z jednego badania od syntezy wielu badań? |
+| Czechy, CZ | [NZIP: senzitivita testu](https://www.nzip.cz/rejstrikovy-pojem/3276), data nieustalona | Jakie karty stanowią mianownik czułości w modelu? |
+| Słowacja, SK | [UPJŠ/INMM: Interpretácia a význam diagnostických metód a ich porovnávanie](https://www.inmm.sk/web_object/UPJS/2023/5p_ebm_v_zobrazovani.pdf#page=17), wersja nieustalona | Odróżnij możliwości techniczne od trafności. |
+| Rosyjskojęzyczny, RU | [Cochrane: MRI w ocenie zapalenia wyrostka](https://www.cochrane.org/ru/evidence/CD012028_magnetic-resonance-imaging-mri-diagnosis-acute-appendicitis), 14.12.2021 | Co autorzy mówią o ryzyku błędu i własnym stanie docelowym? Nie stosuj tych wyników do hormonów. |
+| Chiny, ZH | [Cochrane: MRI w ocenie zapalenia wyrostka, tłumaczenie chińskie](https://www.cochrane.org/zh-hans/evidence/CD012028_magnetic-resonance-imaging-mri-diagnosis-acute-appendicitis), publikacja źródłowa 2021 | To tłumaczenie tej samej pracy CD012028, nie niezależny dowód. |
+| Afryka Południowa/Kenia, EN | [Cochrane South Africa: Assessing risk of bias in DTA reviews](https://southafrica.cochrane.org/news/webinar-assessing-risk-bias-diagnostic-test-accuracy-reviews), 21.07.2020 (zapowiedź) | Jak opis rozróżnia wyniki i ocenę jakości dowodów? |
+| Międzynarodowy, EN | [Cochrane: What is a diagnostic test accuracy review?](https://www.youtube.com/watch?v=a0x2h6o3fxc), 23.06.2020, film edukacyjny | Skorzystaj z opisu, aby odróżnić naukę metodologii od decyzji o badaniu osoby. |
+
+Nie odtwarzano wideo ani nie kopiowano materiałów chronionych. W razie braku dostępu analiza tekstowych źródeł 13–16 jest wystarczającą alternatywą. Zasoby służą wyłącznie edukacji metodologicznej. Recenzja specjalisty endokrynologii i statystyki medycznej oraz próbny import Moodle pozostają do wykonania.
