@@ -5135,7 +5135,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.16. Posługa ustanowionego katechety, misja kanoniczna i kwalifikacje nauczyciela religii
 - Plik: `93_16_posluga_ustanowionego_katechety_misja_kanoniczna_i_kwalifikacje_nauczyciela_religii.md`
-- Status: do opracowania — ścieżka formacyjna: katechety.
+- Status: opracowanie praktyczne (628 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: katechety. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](93_16_posluga_ustanowionego_katechety_misja_kanoniczna_i_kwalifikacje_nauczyciela_religii.md)
 
 
 #### 93.17. Praktyka katechetyczna, hospitacja, portfolio i egzamin kompetencyjny
