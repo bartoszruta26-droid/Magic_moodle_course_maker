@@ -5571,7 +5571,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.9. Formacja permanentna duchownych w katolicyzmie
 - Plik: `99_09_formacja_permanentna_duchownych_w_katolicyzmie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_09_formacja_permanentna_duchownych_w_katolicyzmie.md)
 
 #### 99.10. Ocena jakości posługi
 - Plik: `99_10_ocena_jakosci_poslugi.md`
