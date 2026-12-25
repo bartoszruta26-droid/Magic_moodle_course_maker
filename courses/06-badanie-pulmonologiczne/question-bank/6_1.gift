@@ -1,0 +1,71 @@
+::PULM_6_1_kompletne::Ile pól w pierwotnej tabeli Q zawiera porównywalną odpowiedź X? {
+=6#Sześć pól dotyczy X i ma znane odpowiedzi.
+~7#Odpowiedź o Y nie jest odpowiedzią X.
+~8#Nie wszystkie pola mają porównywalne odpowiedzi.
+}
+
+::PULM_6_1_pokrycie::Jakie jest pokrycie odpowiedziami X przed korektą? {
+=75 procent#Sześć odpowiedzi na osiem planowanych pól.
+~50 procent#To udział T wśród znanych X.
+~87,5 procent#Taki wynik dotyczy wersji po korekcie.
+}
+
+::PULM_6_1_mianownik::Jaki odsetek T występuje wśród znanych odpowiedzi X przed korektą? {
+=50 procent#Trzy odpowiedzi T spośród sześciu znanych.
+~37,5 procent#To udział potwierdzonych T względem wszystkich ośmiu pól.
+~75 procent#To pokrycie pełnym zapisem.
+}
+
+::PULM_6_1_caly_zbior::Jaki odsetek wszystkich ośmiu pól ma potwierdzone T dla X przed korektą? {
+=37,5 procent#Trzy potwierdzone T przez osiem pól.
+~50 procent#To udział wśród znanych odpowiedzi, nie w całym zbiorze.
+~87,5 procent#To pokrycie po korekcie.
+}
+
+::PULM_6_1_inna_domena::B6 zawiera T dotyczące Y. Jaki status ma wobec X? {
+=Nieporównywalne NP#Inny przedmiot odpowiedzi nie potwierdza X.
+~Potwierdzone T#Kod odnosi się do innej domeny.
+~Potwierdzone N#Brak odpowiedzi X nie oznacza nieobecności X.
+}
+
+::PULM_6_1_kopia::Czy dwa wydruki b3 zwiększają liczbę odrębnych pól? {
+=Nie#Dwa wydruki tego samego pola nie zmieniają jednostki.
+~Tak, do dziewięciu#Planowany zbiór nadal obejmuje osiem pól.
+~Tak, do dziesięciu#Kopia nie jest nowym polem ani odrębnym zdarzeniem.
+}
+
+::PULM_6_1_brak::Co wynika z BD w pierwotnym b4? {
+=Odpowiedź jest nieustalona#Braku nie można arbitralnie zastąpić kodem.
+~Oznaczenia na pewno nie ma#Brak wpisu nie jest jawnym N.
+~Oznaczenie na pewno jest#Brak nie potwierdza T.
+}
+
+::PULM_6_1_wersja::Czego dotyczy R3? {
+=Wersji korygującej R1 w tym samym zakresie#Korekta nie tworzy nowego okresu.
+~Nowego okresu b5–b8#Ten okres opisuje R2.
+~Historycznego zakresu H#Historię H opisuje R4.
+}
+
+::PULM_6_1_pokrycie_po::Jakie jest pokrycie X po potwierdzonej korekcie b4? {
+=87,5 procent#Siedem z ośmiu pól ma porównywalną odpowiedź.
+~75 procent#To stan przed korektą.
+~100 procent#B6 nadal nie dotyczy X.
+}
+
+::PULM_6_1_historia::Jak zachować H w R4? {
+=Jako odrębną informację historyczną#H dotyczy okresu przed b1–b8.
+~Doliczyć do T w bieżącym okresie#H nie należy do tego zakresu.
+~Usunąć, bo R2 nie zawiera H#Brak H w nowym zakresie nie usuwa dawnej historii.
+}
+
+::PULM_6_1_czas::Czy data sporządzenia korekty R3 ustala czas zdarzenia w b4? {
+=Nie#Korekta mówi o aktualizacji zapisu, nie o momencie zdarzenia.
+~Tak, wskazuje c6#C6 jest czasem sporządzenia dokumentu.
+~Tak, wskazuje c4#C4 jest czasem pierwszej notatki, nie dowodem zdarzenia.
+}
+
+::PULM_6_1_granice::Co wolno wywnioskować z umownych obliczeń Q? {
+=Wyłącznie opis zakresu i kompletności fikcyjnych zapisów#Arkusz nie zawiera danych o zdrowiu.
+~Rozpoznanie astmy#Dokumenty są fikcyjnymi kartami redakcji.
+~Indywidualny plan leczenia#Model nie dostarcza podstawy do zaleceń klinicznych.
+}
