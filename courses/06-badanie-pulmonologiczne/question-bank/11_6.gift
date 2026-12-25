@@ -1,0 +1,71 @@
+::PULM_11_06_01_ANC::Co oznacza ANC w raporcie morfologii? {
+=Bezwzględną liczebność neutrofilów w jednostce objętości.#Nie opisuje całej odporności.
+~Odsetek wszystkich leukocytów w organizmie.#To nie jest ANC.
+~Całkowitą liczbę komórek odpornościowych w ciele.#Raport odnosi się do objętości.
+}
+
+::PULM_11_06_02_ROZLACZNE::WBC 4 ×10⁹/l, segmentowane 35%, pałeczkowate 5%, osobne kategorie. Jaki jest modelowy ANC? {
+=1,6 ×10⁹/l.#Cztery razy 0,40.
+~1,4 ×10⁹/l.#Pominięto odrębne pałeczkowate.
+~1,8 ×10⁹/l.#Dodano zbyt duży udział.
+}
+
+::PULM_11_06_03_LACZNY::Neutrofile łącznie 40%, w tym pałeczkowate 5%. Jaki udział stosujemy w modelowym ANC? {
+=40%.#Pałeczkowate już są w sumie.
+~45%.#Liczono podgrupę dwukrotnie.
+~35%.#Bezzasadnie odjęto składnik.
+}
+
+::PULM_11_06_04_JEDNOSTKA::Jak zapisać modelowe ANC 1,6 ×10⁹/l w komórkach na mikrolitr? {
+=1600 komórek/µl.#Mnożenie przez tysiąc.
+~16 komórek/µl.#Nieprawidłowa konwersja.
+~1,6 komórki/µl.#Brak przeliczenia skali.
+}
+
+::PULM_11_06_05_BLAD::Dla WBC 4 i łącznego udziału 40% ktoś dodaje ponownie 5%. Jaka jest różnica błędnego modelu względem poprawnego? {
+=0,2 ×10⁹/l.#Cztery razy 0,05 to 0,2.
+~0,05 ×10⁹/l.#Odsetek nie jest liczebnością.
+~Brak różnicy.#Dodano tę samą kategorię dwa razy.
+}
+
+::PULM_11_06_06_NIEJASNE::WBC 6, pole neutrofile 50% i pałeczkowate 10%, bez definicji pierwszego pola. Co można zgłosić? {
+=Warunkowe rachunki 3,0 lub 3,6 ×10⁹/l, bez ustalenia wyniku.#Zależy od zakresu kategorii.
+~3,6 jako potwierdzony wynik.#Nie wiadomo czy 50% jest łączne.
+~3,0 jako potwierdzony wynik.#Nie znamy definicji.
+}
+
+::PULM_11_06_07_IDENT::Segmentowane z P3, pałeczkowate bez identyfikatora próbki. Jak zapisać brak? {
+=Nie potwierdzono zgodności danych dla pełnego ANC.#Nie wolno scalać niezweryfikowanych próbek.
+~Pałeczkowate równe zero.#Brak identyfikatora nie jest zerem.
+~Zsumowano wszystkie wartości bez sprawdzenia.#Ryzyko połączenia odmiennych danych.
+}
+
+::PULM_11_06_08_KOPIA::A i B mają identyfikator P1; B jest sformatowaną kopią. Ile odrębnych oznaczeń dokumentują? {
+=Jedno.#Kopia nie jest nowym oznaczeniem.
+~Dwa niezależne.#Identyfikator i status kopii są znane.
+~Zero.#Raport źródłowy istnieje.
+}
+
+::PULM_11_06_09_SKLADOWE::Czy wszystkie niedojrzałe granulocyty należy automatycznie doliczyć do łącznych neutrofilów? {
+=Nie, trzeba znać definicję raportu.#Nie dodajemy kategorii na podstawie nazwy.
+~Tak, każda podgrupa zwiększa sumę bez wyjątku.#Może być już zawarta w kategorii.
+~Tak, jeśli raport jest wydrukowany.#Format papierowy nie wyznacza definicji.
+}
+
+::PULM_11_06_10_ODPORNOSC::Karty E i F mają identyczny ANC, ale odmienny kontekst terapii. Co wynika z liczb? {
+=Równe obliczenia ANC, nie dowód jednakowej odporności.#Inne mechanizmy odporności nie są ocenione.
+~Potwierdzono identyczny stan odporności.#ANC nie obejmuje wszystkich funkcji.
+~Wykluczono zakażenie w obu przypadkach.#Nie ustala tego ANC.
+}
+
+::PULM_11_06_11_KONTEKST::Czy jeden ANC pozwala wyznaczyć indywidualne wskazania do zmiany immunosupresji? {
+=Nie, wymagana jest profesjonalna ocena szerszych danych.#Nie podejmujemy decyzji z tego modelu.
+~Tak, bez względu na stan ogólny.#Pominięto kontekst.
+~Tak, jeżeli dodano wszystkie liczby w tabeli.#Poprawny rachunek nie jest decyzją kliniczną.
+}
+
+::PULM_11_06_12_NOTATKA::Jaki zapis jest właściwy przy nieznanym znaczeniu odsetka neutrofilów? {
+=Definicja kategorii nieustalona, rachunek warunkowy, brak zatwierdzonego ANC.#Zachowuje ograniczenie.
+~Dodano podgrupy według domysłu i zatwierdzono.#Nie udokumentowano zakresu.
+~Uznano brak definicji za wynik ujemny.#Nieznane nie oznacza zera.
+}
