@@ -1010,6 +1010,34 @@ Uczestnik powinien umieć:
 - [ ] sformułować neutralny, rzeczowy zapis kliniczny;
 - [ ] wskazać granice własnych kompetencji.
 
+
+### 1.1.65. Pracownia: zachowanie niepewności czasu i źródła informacji
+
+**Symulacja wyłącznie na kartach fikcyjnych.** Nie ćwiczymy na pacjentach, nie kwalifikujemy do leczenia. Cel: zachować rozróżnienie między obserwowanym objawem, czasem ostatniego stanu bez nowego deficytu i momentem zauważenia zmiany. Przy podejrzeniu udaru należy natychmiast wezwać zespół ratownictwa medycznego (112 lub 999 w Polsce) i postępować według dyspozytora. Nie odraczamy wezwania, aby wyjaśnić zegary, wykonać dodatkowe próby lub uzyskać komplet danych [10].
+
+**Grafika źródłowa:** [CDC – Act FAST](https://commons.wikimedia.org/wiki/File:Act_FAST.svg), autor: CDC/National Center for Chronic Disease Prevention and Health Promotion, opracowanie wektorowe Fvasconcellos, 2024. Domena publiczna USA według karty pliku, sprawdzono 26.12.2026. **Opis alternatywny:** anglojęzyczna infografika ilustruje ocenę asymetrii twarzy, osłabienia ramienia i zmiany mowy oraz potrzebę natychmiastowej reakcji. Numer alarmowy na materiale amerykańskim nie obowiązuje w Polsce. FAST jest narzędziem wczesnego rozpoznawania, nie metodą wykluczania udaru. CDC opisuje również nagłe zaburzenia widzenia i równowagi [11]. Nie skopiowano pliku.
+
+Przed rozpoczęciem stacji przygotuj trzy odrębne pola czasu w notatce:
+- ostatni znany stan bez **nowej** nieprawidłowości (w przypadku wcześniej występującego deficytu opisujemy stan zwykły);
+- czas zauważenia nowej zmiany i osoba, która ją zauważyła;
+- czas zgłoszenia i działań ratunkowych.
+
+Zapis „nieznany” jest oznaczeniem danych, których nie ustalono. Nie zastępuj go godziną pobrania wywiadu, godziną odczytaną z telefonu lub własnym oszacowaniem bez wyjaśnienia. Jeżeli świadkowie podają różne godziny, zachowaj obie relacje z odpowiednim wskazaniem źródła. Nie uśredniaj czasów.
+
+| Karta | Dane wejściowe | Poprawny zapis i reakcja |
+|---|---|---|
+| A | O 22:30 bliski widział stan zwykły; o 06:40 dostrzeżono nową asymetrię twarzy | 22:30 poprzedniego dnia i 06:40; niepewny początek; natychmiastowa pomoc |
+| B | O 14:05 świadek zauważył nagłe zaburzenie mowy; nie widział wcześniej chorego | 14:05 zauważenie; ostatni stan zwykły nieznany; wezwanie pomocy |
+| C | O 09:00 jedna osoba rozmawiała przez telefon, o 09:15 inna zauważyła osłabienie nogi | Oba źródła osobno; rozmowa telefoniczna nie potwierdza pełnej sprawności ruchowej |
+| D | O 12:10 nowe zaburzenie widzenia, o 12:25 ustąpienie | Oba czasy; pilna pomoc medyczna, nie zakładać bezpieczeństwa po ustąpieniu |
+| E | Przewlekły niedowład lewej ręki; dziś nowa trudność mowy | Opisać stan zwykły i zmianę oddzielnie; pilnie wezwać pomoc |
+| F | Godzina wezwania 07:25; przybliżony czas zauważenia „koło siódmej” | 07:25 dokładny czas działania; druga wartość szacunkowa, nie dokładna godzina początku |
+
+**Klucz rachunkowy:** dla A różnica między ostatnim znanym stanem zwykłym a zauważeniem objawu wynosi 8 godzin 10 minut. To przedział niepewności, a nie czas trwania objawu. D ma udokumentowaną różnicę 15 minut między zauważeniem a ustąpieniem; nie dowodzi ona określonej etiologii. Żadna z tych liczb nie upoważnia do samodzielnego wykluczenia leczenia.
+
+**Próba przekazania:** współuczestnik odgrywa dyspozytora wyłącznie na zajęciach. Powiedz: jaki jest nowy objaw, kiedy go zauważono, jaki był zwykły stan osoby, które informacje pochodzą od świadka, czy pomoc została wezwana. Nie używaj rzeczywistego telefonu alarmowego na potrzeby symulacji. Obserwator przyznaje po 0–2 punkty za rozdzielenie trzech pól czasu, wskazanie pochodzenia informacji, oznaczenie niepewności, prawidłowy priorytet pomocy i brak samodzielnych decyzji leczniczych. Opóźnienie wezwania pomocy jest błędem krytycznym niezależnie od punktacji.
+
+
 ---
 
 ## 19. Bibliografia i źródła uzupełniające
@@ -1042,6 +1070,9 @@ Poniższe źródła służą pogłębieniu wiedzy i weryfikacji zasad przedstawi
 
 9. World Health Organization. **International Classification of Functioning, Disability and Health: ICF.** Geneva: WHO; 2001.  
    https://iris.who.int/handle/10665/42407
+
+10. Akademia NFZ. [Objawy udaru mózgu – jak je rozpoznać?](https://akademia.nfz.gov.pl/artykuly/objawy-udaru-mozgu-jak-je-rozpoznac/). Dostęp 26.12.2026.
+11. CDC. [Signs and Symptoms of Stroke](https://www.cdc.gov/stroke/signs-symptoms/). Dostęp 26.12.2026; materiał amerykański, lokalny numer alarmowy w Polsce 112/999.
 
 ### Uwagi do korzystania ze źródeł
 
