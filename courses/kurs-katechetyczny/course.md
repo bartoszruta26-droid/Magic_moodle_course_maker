@@ -2410,7 +2410,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 42.1. Warunki przyjęcia bierzmowania
 - Plik: `42_01_warunki_przyjecia_bierzmowania.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](42_01_warunki_przyjecia_bierzmowania.md)
 
 #### 42.2. Chrzest jako warunek uprzedni
 - Plik: `42_02_chrzest_jako_warunek_uprzedni.md`
