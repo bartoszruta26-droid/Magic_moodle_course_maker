@@ -4540,7 +4540,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 81.8. Rozwój chrześcijańskiej teologii małżeństwa
 - Plik: `81_08_rozwoj_chrzescijanskiej_teologii_malzenstwa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (604 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](81_08_rozwoj_chrzescijanskiej_teologii_malzenstwa.md)
 
 ### Rozdział 82. Teologia sakramentu małżeństwa
 - Plik: `82_00_teologia_sakramentu_malzenstwa.md`
