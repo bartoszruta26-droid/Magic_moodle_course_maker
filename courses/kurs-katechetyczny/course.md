@@ -4158,7 +4158,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.7. Duchowy wymiar diakona
 - Plik: `71_07_duchowy_wymiar_diakona.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](71_07_duchowy_wymiar_diakona.md)
 
 #### 71.8. Duchowy wymiar prezbitera
 - Plik: `71_08_duchowy_wymiar_prezbitera.md`
