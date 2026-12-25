@@ -456,8 +456,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (599 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.2. Rodzina jako wspólnota życia i miłości
-- Plik: `08_02_rodzina_jako_wspolnota_zycia_i_milosci.md`
-- Status: do opracowania
+- Plik: [08_02_rodzina_jako_wspolnota_zycia_i_milosci.md](08_02_rodzina_jako_wspolnota_zycia_i_milosci.md)
+- Status: opracowanie praktyczne do recenzji (621 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.3. Ojcostwo, macierzyństwo i rodzicielstwo
 - Plik: `08_03_ojcostwo_macierzynstwo_i_rodzicielstwo.md`
