@@ -1397,3 +1397,88 @@ D. Przeniesienie odpowiedzialności za komunikację na pacjenta.
 Struktura wywiadu endokrynologicznego ma zapewnić, że rozmowa obejmie zarówno aktualne dolegliwości, jak i ich chronologię, historię zdrowia, dokumentację, obciążenia rodzinne, stosowane terapie, funkcje rozrodcze oraz czynniki żywieniowe i środowiskowe. Jej wartość nie polega na mechanicznym wypełnieniu wszystkich pól, lecz na uzyskaniu informacji wiarygodnych, uporządkowanych i istotnych dla konkretnego pacjenta.
 
 Najlepszy wywiad jest jednocześnie systematyczny i elastyczny: ma jasny plan, ale pozwala reagować na nowe informacje; uwzględnia wiedzę medyczną, ale nie ignoruje perspektywy pacjenta; dąży do kompletności, ale nie opóźnia pomocy w sytuacji zagrożenia. Zebrane dane powinny być podsumowane, zweryfikowane, udokumentowane i przekazane dalej w granicach kompetencji zawodowych.
+
+
+## 31. 🗣️ Pracownia jakości wywiadu: jedno pytanie z wieloma członami nie daje wielu niezależnych odpowiedzi
+
+**Czas pracy:** 90 minut. **Cel:** rozpoznawanie niedookreślonej odpowiedzi na pytanie dotyczące kilku tematów lub okresów. Warsztat rozwija zasady pytań otwartych i zamkniętych z punktu 3.2, koncentrując się na odrębnym problemie: jednym potwierdzeniu albo zaprzeczeniu dotyczącym kilku pojęć. Wszystkie wypowiedzi, karty i wyniki są fikcyjne. Nie prowadzimy rzeczywistego wywiadu medycznego, nie zadajemy uczestnikom pytań o ich zdrowie, nie rozpoznajemy chorób ani nie ustalamy terapii.
+
+### 31.1. Dwie informacje w jednym zdaniu
+
+W rozmowie może pojawić się pytanie otwarte, które zaprasza do swobodnej opowieści, albo pytanie zamknięte, które ułatwia wyjaśnienie określonej informacji. Obie formy mogą być użyteczne. Jednak zdanie zbudowane jako jedno pytanie zamknięte może jednocześnie dotyczyć dwóch zdarzeń, dwóch objawów, dwóch okresów albo kilku przeciwstawnych twierdzeń. Jeśli odpowiedź brzmi tylko „tak”, „nie” lub „czasami”, nie musi być jasne, do czego się odnosi.
+
+Przykład neutralny: „Czy przeczytał Pan kartę i wypełnił rubrykę?”. Odpowiedź „nie” nie rozstrzyga, czy osoba nie przeczytała karty, nie uzupełniła rubryki, czy nie zrobiła obu rzeczy. Jeżeli pytający odpowiada za dokumentowanie, nie powinien automatycznie zaznaczyć dwóch odpowiedzi przeczących. Można to rozwiązać przez wcześniejsze wyodrębnienie dwóch informacji lub spokojne doprecyzowanie, do której części odnosiła się wypowiedź. Pytanie „Czy chodzi o to, że karta nie została przeczytana, czy o brak wpisu w rubryce?” może pomóc, o ile pozostawia również inne możliwości i nie sugeruje pożądanej odpowiedzi.
+
+Rozważmy różnicę między zdaniami „czy wystąpiło A i B?” oraz „czy wystąpiło A lub B?”. W języku potocznym spójniki bywają używane nieprecyzyjnie, a odpowiedź może potwierdzać jeden fragment lub cały temat rozmowy. W formalnej logice zaprzeczenie koniunkcji A i B nie oznacza zaprzeczenia obu zdań jednocześnie. W rozmowie obowiązkowo uwzględniamy także sposób rozumienia pytania. Nie zakładamy, że osoba stosowała formalną logikę albo terminologię medyczną. Celem jest uzyskanie użytecznego opisu, nie sprawdzanie umiejętności logicznych rozmówcy.
+
+W badaniach ankietowych problem pytań wieloczłonowych jest dobrze rozpoznany. Brytyjskie Government Analysis Function w swoim przewodniku projektowania kwestionariuszy wskazuje, że jeśli jedno pytanie dotyczy dwóch informacji, należy rozważyć ich rozdzielenie [31-A]. Przenosimy tę ogólną zasadę na autorskie ćwiczenie z komunikacji endokrynologicznej. Przewodnik nie jest wytyczną kliniczną. W opiece medycznej NICE i AHRQ podkreślają znaczenie zrozumiałej komunikacji, słuchania i sprawdzania, czy przekaz został właściwie zrozumiany [31-B,C]. To uzasadnia troskę o jakość języka, ale nie daje kompetencji do interpretacji objawów poza zakresem zawodowym.
+
+### 31.2. Pytanie z ukrytą zmianą okresu
+
+Czasami trudność nie wynika z liczby objawów, lecz z dwóch okresów połączonych w jednym pytaniu. Jeżeli pytanie dotyczy „zeszłego tygodnia i dzisiejszego dnia”, nie wystarczy ogólne „tak”, aby zaznaczyć identyczną odpowiedź dla obu okresów. Pytanie o aktualny stan i relacja o wcześniejszym zdarzeniu mają odmienne znaczenie w wywiadzie. Przy braku odpowiedzi nie przenosimy informacji z poprzedniej wizyty na dzisiejszą, a także nie przypisujemy obecności objawu do całego przedziału czasu.
+
+W niektórych rozmowach potrzebne są informacje o całym zdarzeniu złożonym, np. czy dwa zjawiska wystąpiły razem. Wtedy pytanie łączne może być uzasadnione, ponieważ przedmiotem jest właśnie ich współwystępowanie. Trzeba jednak wskazać w notatce, że oceniano współwystępowanie, nie dwie niezależne częstości. Jeżeli wiadomo jedynie, że A i B nie wystąpiły razem, oba mogły wystąpić osobno. Jest to informacja strukturalna o relacji między nimi, nie odpowiedź na każde pytanie z osobna.
+
+Do przechwytywania różnic w fikcyjnym formularzu stosujemy cztery opisy: „potwierdzone w tym okresie”, „zaprzeczone w tym okresie”, „nie ustalono” i „osoba nie chce odpowiadać”. Opisy te nie są kliniczną skalą nasilenia, oceną jakości osoby ani oficjalnym kodem dokumentacyjnym. Trzeci mówi o stanie dostępnej informacji, czwarty o zgłoszonej preferencji lub odmowie. Jeżeli odpowiedź dotyczyła tylko jednego elementu, drugiego nie uzupełniamy automatycznie. Jeśli zakres lub data pozostają niejasne, zapisujemy tę niejasność.
+
+### 31.3. Rozwiązany przykład: abstrakcyjne karty A i B
+
+Fikcyjna pracownia zapisuje dwie niezależne cechy modelowe X i Y. Nazwy nie odpowiadają konkretnej chorobie ani objawom. Cechy dotyczą dokładnie jednego umownego okresu, a prowadzący dysponuje informacją, które pytanie zostało zadane i jaka była odpowiedź.
+
+| Karta | Pytanie i odpowiedź | Stan X | Stan Y |
+|---|---|---|---|
+| A | „Czy wystąpiły X i Y?” – „Nie” | Nie ustalono | Nie ustalono |
+| B | Dwa osobne pytania: X – „tak”, Y – „nie” | Potwierdzone | Zaprzeczone |
+| C | Pytanie otwarte; odpowiedź „X wystąpiło, o Y nie pamiętam” | Potwierdzone | Nie ustalono |
+| D | Dwa osobne pytania: X – „nie”, Y – „nie” | Zaprzeczone | Zaprzeczone |
+| E | Pytanie „czy X i Y wystąpiły razem?” – „Nie, nigdy razem” | Nie ustalono | Nie ustalono |
+| F | X: osoba odmawia odpowiedzi; Y: „tak” | Odmowa | Potwierdzone |
+
+W karcie A zapisano zaprzeczenie odpowiedzi na połączone pytanie: zachowujemy tę wypowiedź, ale nie przypisujemy jej do żadnego z pól osobno. W karcie E dysponujemy dodatkowo informacją, że rozmówca zaprzecza współwystępowaniu. Nie wiemy, czy X lub Y wystąpiło samodzielnie. W B oraz D odpowiedzi jednoznacznie dotyczą obu elementów, w C znana jest tylko odpowiedź o X, a w F tylko odpowiedź o Y. Odmowa podania informacji o X nie stanowi dowodu, że X nie wystąpiło. Nie jest też konieczne naciskanie na uczestnika w celu wyjaśnienia tego za wszelką cenę.
+
+W sześciu kartach znajdują się dwa jednoznaczne potwierdzenia X (B, C), jedno zaprzeczenie X (D) i trzy pozostałe sytuacje bez odpowiedzi rozstrzygającej (A, E, F). Wśród sześciu kart 2/6 = 33,3% ma udokumentowane jednoznaczne potwierdzenie X. Wśród trzech kart z jednoznacznie ustaloną odpowiedzią X 2/3 = około 66,7% potwierdza X. Oba ułamki mają różne mianowniki. Żaden nie jest odsetkiem występowania objawu w populacji klinicznej. W szczególności nie zakładamy, że trzy pozostałe karty reprezentują brak zjawiska. Dla Y analogicznie: jedno potwierdzenie (F), dwa zaprzeczenia (B, D), brak jednoznacznej informacji w A, C i E.
+
+Jeżeli ktoś po uzupełnieniu formularza odczyta „w A obie cechy były nieobecne”, dokumentacja będzie zawierała więcej informacji, niż uzyskano. Poprawiona notatka brzmi: „Rozmówca odpowiedział przecząco na połączone pytanie o X i Y; oddzielnego statusu nie ustalono”. Następna osoba może zdecydować, czy istnieje potrzeba i możliwość doprecyzowania, zamiast powtarzać nieuprawniony wniosek.
+
+```mermaid
+flowchart TD
+ A["🗣️ Odpowiedź na pytanie"] --> B{"Jedna czy kilka informacji?"}
+ B -- "Kilka" --> C["Oddziel składowe i okres"]
+ C --> D["Zachowaj pierwotną wypowiedź"]
+ B -- "Jedna" --> E["Sprawdź zakres odpowiedzi"]
+ D --> F["Neutralnie doprecyzuj każdą potrzebną składową"]
+ E --> G{"Jednoznaczna informacja?"}
+ F --> G
+ G -- "Nie" --> H["Zapisz nieustalone lub odmowę"]
+ G -- "Tak" --> I["Zapisz treść, okres i źródło"]
+ H --> J["📝 Przekaż bez dopisywania faktów"]
+ I --> J
+```
+
+**Tekst alternatywny:** sprawdź, czy pytanie dotyczyło jednej informacji czy kilku. Zachowaj pierwotną wypowiedź. Jeżeli ma kilka członów, rozdziel je wraz z okresem i neutralnie doprecyzuj tylko potrzebne elementy. Jeżeli odpowiedź jest jednoznaczna, odnotuj znaczenie, czas i źródło. Gdy nie jest, pozostaw status nieustalony lub odnotuj odmowę. Przekazanie do właściwego zespołu nie może dopisywać informacji. Diagram nie służy do ustalania rozpoznania ani decyzji o leczeniu i nie może opóźniać pilnej pomocy w sytuacji zagrożenia.
+
+### 31.4. Praca samodzielna na papierze
+
+1. Fikcyjna karta opisuje odpowiedź „tak” na pytanie „Czy zmieniło się samopoczucie i pora zwykłych zajęć?”. Nie ma innych danych. Wskaż, co można odnotować i czego nie ustalono. 
+2. Przeredaguj pytanie „Czy trudność występuje od początku roku i nadal jest obecna?” w dwa prostsze pytania, uwzględniając możliwość niepamiętania dokładnego czasu.
+3. Dwa zjawiska nie wystąpiły jednocześnie. Czy mogą występować w odrębnych okresach? Wyjaśnij różnicę.
+4. W pięciu nowych kartach dwie zawierają potwierdzenie X, jedna zaprzeczenie, jedna „nie pamiętam”, jedna odmowę. Oblicz odsetek kart z potwierdzeniem wśród wszystkich i wśród jednoznacznych odpowiedzi.
+5. Fikcyjna osoba mówi, że wolałaby wrócić do tematu później. Inny uczestnik chce wpisać „nie”. Oceń propozycję i zapisz neutralny status.
+6. Przygotuj na papierze dwuzdaniowe przekazanie do osoby odpowiedzialnej. Ma uwzględnić, że rozmówca zaprzeczył współwystąpieniu dwóch cech, ale nie ustalono ich indywidualnego statusu. Nie przedstawiaj wniosku diagnostycznego.
+
+**Klucz:** 1. „Osoba potwierdziła połączone pytanie; odrębne informacje wymagają doprecyzowania”. Nie ustalono, która zmiana lub które zmiany wystąpiły. 2. „Kiedy po raz pierwszy zauważył(a) Pan(i) tę trudność, jeśli da się to określić?” oraz „Czy jest ona obecna teraz?”. Można zachować informację, że początek jest przybliżony albo nieznany. 3. Tak, zaprzeczenie współwystąpieniu nie jest zaprzeczeniem obu indywidualnych zdarzeń. 4. 2/5 = 40% wszystkich kart, 2/3 ≈ 66,7% jednoznacznych odpowiedzi. 5. „Tematu nie omówiono; osoba wyraziła preferencję powrotu do niego później”. Nie wpisujemy zaprzeczenia objawowi. 6. „Osoba zaprzeczyła jednoczesnemu występowaniu dwóch zjawisk. O ich występowaniu osobno nie uzyskano jeszcze jednoznacznych danych”. Treść pozostaje zgłoszeniem, nie rozpoznaniem.
+
+**Rubryka (12 pkt):** 2 pkt za każde rozwiązanie z poprawną decyzją i uzasadnieniem granicy wniosku, 1 pkt za odpowiedź częściową, 0 za błąd lub brak. Próg 10/12. Błędem krytycznym jest wpisanie nieuzyskanej odpowiedzi jako faktu, stawianie rozpoznania na podstawie fikcyjnego modelu lub opóźnianie potrzebnej pomocy dla wypełnienia formularza. W poprawie uczestnik otrzymuje nowy zestaw abstrakcyjnych kart.
+
+### 31.5. 🌍 Źródła i materiały uzupełniające
+
+- [31-A] Government Analysis Function, [Questionnaire design guidance](https://analysisfunction.civilservice.gov.uk/policy-store/questionnaire-design-guidance/), rozdział o pytaniach wieloczłonowych – Wielka Brytania, metodologia kwestionariuszy.
+- [31-B] NICE, [Patient experience in adult NHS services – full guideline](https://www.nice.org.uk/guidance/cg138/evidence/full-guideline-185142637), rozdział 10.2.2, kontekst jasnej i dostępnej komunikacji.
+- [31-C] AHRQ, [Key Strategies for Clear Communication](https://www.ahrq.gov/health-literacy/improve/precautions/tool4a.html) i [Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), USA, wskazówki do porównania jakości objaśniania.
+- Polska: RPP, [Poznaj prawa pacjenta – prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji), materiał urzędowy o przystępności informacji.
+- Czechy: [Ministerstvo zdravotnictví – Rádce pacienta](https://www.mzcr.cz/wp-content/uploads/2020/04/Radce-pacienta_CZ_2020_FINAL.pdf), wydanie 2020, materiał edukacyjny.
+- Słowacja: [ÚDZS – transkrypcja podcastu o prawach i obowiązkach pacjentów](https://www.udzs-sk.sk/wp-content/uploads/2025/06/15.-podcast_prepis.pdf), 2025, rozróżnienie informacji i komunikacji.
+- WHO, Karta praw pacjenta do bezpiecznej opieki, wersje [RU](https://iris.who.int/bitstream/handle/10665/380772/9789240105874-rus.pdf) i [ZH](https://www.who.int/zh/publications/b/69847) – językowe punkty odniesienia, nie dwa niezależne badania.
+- Media społecznościowe: [TeamSTEPPS: Applying CUS and Teach Back in Inpatient Setting](https://www.youtube.com/watch?v=M-w9wFEuPFc), materiał University of Rochester Medical Center ukazujący komunikację w kontekście różnicy językowej. Opis materiału jest pomocny przy porównaniu celu komunikatu, nie służy do odtwarzania procedur.
+
+Sprawdzono publiczne opisy i dokumenty 25.12.2026; nie odtwarzano ani nie kopiowano nagrań. Nie potwierdzono niezależnych filmów o pytaniach wieloczłonowych ze wszystkich krajów. Przykładowe karty i rubryka stanowią autorskie ćwiczenie, nie kliniczny wywiad ani narzędzie diagnostyczne. Wymagana niezależna recenzja kliniczna i dydaktyczna; brak importu Moodle.
