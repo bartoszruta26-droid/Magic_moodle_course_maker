@@ -1901,7 +1901,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.8. Wymóg właściwej intencji
 - Plik: `32_08_wymog_wlasciwej_intencji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_08_wymog_wlasciwej_intencji.md)
 
 #### 32.9. Chrzest warunkowy i wątpliwość co do wcześniejszego chrztu
 - Plik: `32_09_chrzest_warunkowy_i_watpliwosc_co_do_wczesniejszego_chrztu.md`
