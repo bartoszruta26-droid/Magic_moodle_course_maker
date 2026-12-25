@@ -248,6 +248,90 @@ Zapisz:
 
 Nie przypisuj automatycznie objawów terapii onkologicznej. Należy rozważyć progresję choroby, zakażenie, niedożywienie, działania leków, zaburzenia elektrolitowe i inne przyczyny.
 
+#### 9.2.1. 🗓️ Wywiad po immunoterapii: daty rzeczywistych ekspozycji, objawów i zgłoszeń
+
+**Cel:** nauczyć się rekonstruować historię leczenia onkologicznego na podstawie różnego rodzaju dokumentów i relacji, zachowując rozróżnienie między datą planowaną a potwierdzonym zdarzeniem. Po zajęciach uczestnik wyjaśni znaczenie inhibitorów immunologicznych punktów kontrolnych, nie pomyli kolejności zdarzeń z przyczynowością, odróżni początek objawu od jego zgłoszenia i sporządzi czytelną notatkę z zaznaczeniem niepewności.
+
+**Granice ćwiczenia:** wszystkie przykłady są wymyślone. Ćwiczenie odbywa się na papierze, nie jest wywiadem z rzeczywistym pacjentem ani przedstawieniem rzeczywistej historii leczenia. Nie wykonujemy badań, nie przypisujemy rozpoznań, nie decydujemy o podaniu, wstrzymaniu ani zakończeniu immunoterapii, nie zalecamy zmian leków. Nie wykorzystujemy danych zdrowotnych kursantów. Oceniamy wyłącznie precyzję dokumentacji i rozumienie fizjologiczne.
+
+**Dlaczego ten wywiad różni się od zwykłego pytania o przyjmowane leki?** Układ odpornościowy wykorzystuje mechanizmy aktywacji i hamowania odpowiedzi immunologicznej. Niektóre nowotwory wykorzystują mechanizmy hamujące do ograniczania odpowiedzi skierowanej przeciwko nim. Inhibitory punktów kontrolnych (immune checkpoint inhibitors, ICI), obejmujące między innymi przeciwciała oddziałujące na CTLA-4, PD-1 i PD-L1, wpływają na regulację aktywności immunologicznej. W określonych zastosowaniach umożliwiają skuteczną odpowiedź przeciwnowotworową, jednocześnie mogą prowadzić do niepożądanych zjawisk immunologicznych w zdrowych tkankach. Nie oznacza to, że każdy lek określany jako immunoterapia ma ten sam mechanizm i profil działań niepożądanych.
+
+Z perspektywy endokrynologii istotne bywa zajęcie między innymi tarczycy, przysadki, struktur związanych z gospodarką nadnerczową i komórek odpowiedzialnych za regulację glikemii. Konsekwencje zależą od konkretnej sytuacji. Zaburzenie hormonalne nie jest automatycznie tożsame z zapaleniem danego gruczołu, ponieważ objaw może wynikać z różnych mechanizmów. Pojęcia centralnej i pierwotnej dysfunkcji opisują różne poziomy osi, lecz w tym warsztacie nie próbujemy ustalać żadnego z nich. Wytyczne European Society of Endocrinology z 2022 r. omawiają specyfikę endokrynnych zdarzeń niepożądanych i znaczenie informacji wyjściowych oraz dalszej obserwacji [1]. Kształcenie z zakresu wywiadu powinno przygotować do przekazania rzetelnej historii, a nie do zastępowania oceny onkologa i endokrynologa.
+
+**Zakończenie leczenia nie wyznacza automatycznie końca całej historii.** Zakończenie podawania ICI, ostatnie rzeczywiste podanie, formalna decyzja o przerwaniu cyklu i ustąpienie działania biologicznego są odmiennymi zdarzeniami. Niektóre powikłania endokrynne mogą ujawniać się również po zakończeniu leczenia lub utrzymywać się po jego odstawieniu. Informację tę przedstawiają zarówno wytyczne ESE, jak i poradnik pacjenta ESMO [1, 2]. Nie oznacza to jednak, że każdy nowy objaw po leczeniu jest jego skutkiem. Zmęczenie, zaburzenia snu lub wahania apetytu mogą mieć wiele przyczyn. Sam upływ dni od ostatniej ekspozycji nie pozwala obliczyć indywidualnego ryzyka ani potwierdzić etiologii.
+
+W teorii następstwo czasowe jest niezbędnym elementem rozważania możliwej przyczynowości: przyczyna musi poprzedzać skutek, do którego się odnosi. W praktyce wywiadu dostępne daty często określają coś innego niż rzeczywisty początek procesów biologicznych. Objaw mógł istnieć wcześniej, lecz zostać zauważony później. Osoba mogła nie wiedzieć, czy dany preparat należał do ICI, terapii celowanej czy leczenia wspomagającego. Zdarzenie opisane w dokumencie jako planowane mogło zostać odwołane. To cztery powody, dla których prosta strzałka „leczenie → dolegliwość” nie wystarcza jako dokumentacja.
+
+**Cztery osie czasu zamiast pojedynczej listy.** W karcie wywiadu można oddzielić: (1) leczenie przewidziane i rzeczywiście zastosowane, (2) stan oraz objawy według źródeł z okresu przed leczeniem, (3) przebieg dolegliwości i moment ich zauważenia, (4) daty konsultacji, zarejestrowania informacji i wydania dokumentów. W zależności od formatu dokumentacji mogą mieścić się w jednej tabeli z dodatkowymi rubrykami. Najważniejsze, aby nie stwarzać fałszywej precyzji. Jeżeli osoba wskazuje „początek sierpnia”, a nie zna dnia, zapisz przybliżony okres; nie dopisuj pierwszego dnia miesiąca. Jeżeli kalendarz pokazuje termin planowany, nie nazywaj go terminem ekspozycji. Jeżeli wiadomo jedynie, że trzy cykle zostały zaplanowane, nie wnioskuj, że podano trzy dawki.
+
+Dodatkową osią jest współistniejące leczenie. Wytyczne ESE zwracają uwagę na znaczenie innych terapii i niejednoznaczność objawów w populacji onkologicznej [1]. Glikokortykosteroidy stosowane z różnych wskazań czy wcześniejsze choroby endokrynne mogą utrudniać prostą interpretację relacji czasowych. Nie wystarczy hasło „steroidy”, jeśli w historii znajduje się kilka preparatów i nie znamy okresów przyjmowania. W ćwiczeniu nie dobieramy leków ani dawek. Uczymy się jedynie zachowywać odrębną kategorię dla współwystępujących terapii i zaznaczać brak nazwy albo daty, zamiast wypełniać lukę przypuszczeniem.
+
+**Neutralne pytania i technika rozmowy.** Rozpocznij od otwartego pytania o historię leczenia oraz zmiany samopoczucia, bez sugerowania odpowiedzi. Następnie zapytaj, czy dokument opisuje plan czy zdarzenie już wykonane. Oddziel pytanie o pierwsze zauważenie objawu od pytania o jego pierwszy zapis w historii. Przy rozbieżności daj miejsce na wyjaśnienie: „W jednej kartce widzę termin planowany, a w drugiej termin zakończenia. Czy możemy ustalić, jakie zdarzenie opisuje każda z nich?”. Nie sugeruj, że osoba musi pamiętać dokładny dzień, i nie traktuj niepamięci jako braku współpracy. Jeśli osoba posługuje się nazwą potoczną, zapisz ją w cudzysłowie i pozostaw pole klasy leku do potwierdzenia przez kompetentny zespół.
+
+Istotna jest również perspektywa funkcjonowania. Sformułowanie „od tamtej pory czuję się gorzej” można doprecyzować pytaniem o czynności, które stały się trudniejsze, zmianę w czasie oraz wcześniejszy poziom funkcjonowania. Nie należy przewidywać odpowiedzi ani samodzielnie przekładać ich na rozpoznanie. W rzeczywistej sytuacji nie wolno opóźniać kontaktu z właściwym zespołem w oczekiwaniu na idealnie kompletny wywiad, jeżeli istnieje podejrzenie pilnego zagrożenia. Ogólny poradnik ESMO podkreśla potrzebę przekazywania nowych lub nasilających się dolegliwości zespołowi onkologicznemu [2]. Kurs nie wyznacza indywidualnej ścieżki leczenia.
+
+**Mapa dokumentacji, nie algorytm diagnostyczny:**
+
+```mermaid
+flowchart TD
+A["Zdarzenie z historii onkologicznej"] --> B["Źródło i data zdarzenia"]
+B --> C{"Czy wykonanie leczenia potwierdzone?"}
+C -->|Nie| D["Oznacz plan, relację lub brak potwierdzenia"]
+C -->|Tak| E["Zapisz datę rzeczywistej ekspozycji"]
+D --> F["Osobna oś objawów i ich zgłoszeń"]
+E --> F
+F --> G["Porównaj kolejność i luki bez przypisania przyczyny"]
+G --> H["Przekazanie do właściwego zespołu"]
+```
+
+Alternatywa tekstowa: najpierw identyfikujemy zdarzenie wraz ze źródłem i czasem. Sprawdzamy, czy jego wykonanie jest potwierdzone. Plan i relację bez potwierdzenia zapisujemy oddzielnie od udokumentowanego podania. Na odrębnej osi odnotowujemy początek objawu oraz zgłoszenie. Następnie porównujemy kolejność, nazywamy luki i przekazujemy fakty z ograniczeniami. Nie ustalamy przyczyny.
+
+**🔎 Przykład rozwiązany: fikcyjna teczka AX.** Wszystkie dni są numerami umownego kalendarza od 1 do 100, a odstępy wynikają jedynie z konstrukcji ćwiczenia. Liczby nie określają klinicznych okien ryzyka.
+
+| Dzień | Źródło | Treść |
+|---:|---|---|
+| 4 | notatka wstępna | odnotowano okresowe zmęczenie przed planowaną terapią |
+| 10 | karta wykonania A | potwierdzone podanie ICI |
+| 28 | terminarz | zaplanowane kolejne podanie |
+| 29 | aktualizacja terminarza | odroczenie terminu 28, bez podania |
+| 34 | karta wykonania B | potwierdzone podanie ICI |
+| 48 | informacja przekazana w wywiadzie | zauważone nasilenie zmęczenia około dni 45–48 |
+| 52 | decyzja zespołu | zakończono zaplanowany cykl leczenia |
+| 63 | karta wizyty | odnotowano zgłoszenie nasilonego zmęczenia |
+| 80 | kopia wypisu | zawiera skrót informacji o wizycie z dnia 63 |
+
+Krok 1. Potwierdzone ekspozycje to dni 10 i 34. Dnia 28 nie zapisujemy jako trzeciego podania, ponieważ był terminem planowanym i został odroczony. Dokument z dnia 52 podaje datę decyzji o zakończeniu, a nie kolejne podanie. Dnia 80 nie dodajemy jako nowego zgłoszenia, gdyż jest datą kopii wcześniejszej informacji.
+
+Krok 2. Dolegliwość istniała wcześniej, w dniu 4 odnotowano jej obecność. Jej nasilenie według relacji przypada na zakres dni 45–48. Nie znamy wcześniejszego dnia pierwszego wystąpienia. W tym przykładzie nie wolno używać zapisu „pierwsze zmęczenie po dniu 34”, ponieważ przeczy mu informacja wyjściowa.
+
+Krok 3. Od rzeczywistego podania z dnia 34 do okresu zauważonego nasilenia minęło 11–14 dni (45–34 = 11 oraz 48–34 = 14), a do formalnego zgłoszenia 29 dni (63–34). Nie są to synonimiczne odstępy. Formalna decyzja z dnia 52 nastąpiła już po opisanym nasileniu, dlatego sformułowanie „objaw zaczął się 11 dni po zakończeniu” myli moment zgłoszenia z początkiem. Rachunek jest ilustracją jakości danych, nie mechanizmu choroby.
+
+Krok 4. Notatka: „Według kart wykonania potwierdzone podania w dniach 10 i 34. Termin 28 odroczono. Zmęczenie odnotowane już w dniu 4; według relacji nasilenie około dni 45–48; zgłoszenie w dokumentacji dnia 63. Decyzja o zakończeniu dnia 52. Brak danych o pełnym leczeniu towarzyszącym i wcześniejszym początku dolegliwości. Przyczyny nasilenia nie ustalono”. Taki zapis umożliwia dalsze profesjonalne wyjaśnienie historii bez automatycznego przypisywania zdarzeń ICI.
+
+**📝 Warsztat samodzielny: 40 minut.** Użyj poniższych fikcyjnych rekordów. Zbuduj tabelę o nagłówkach: zdarzenie, dzień zdarzenia, data zapisu, źródło, status potwierdzenia i ograniczenie. Zadanie nie polega na interpretacji badań hormonalnych. Jedna osoba w grupie odczytuje źródło, druga zapisuje, trzecia sprawdza, czy opis nie stał się silniejszy od dowodu.
+
+1. W przypadku B plan obejmował dzień 12 i 36. Karta wykonania wskazuje potwierdzone podanie w dniu 13; druga nie jest dostępna. Napisz potwierdzoną liczbę podań oraz status drugiego terminu. Wyjaśnij różnicę między „nie podano” a „brak potwierdzenia”.
+2. Przypadek C zawiera jedno potwierdzone podanie w dniu 20, objaw według relacji „około dni 32–35”, zgłoszenie w dniu 40. Oblicz przedział od zdarzenia do zauważenia objawu oraz osobny odstęp do zgłoszenia. Zapisz ograniczenie przyczynowości.
+3. Dwa dokumenty z dni 50 i 60 zawierają identyczny opis zdarzenia z dnia 44. Drugi ma adnotację „kopia”. Ile udokumentowanych zdarzeń opisano? Jakie dwie daty dokumentów należy zachować bez dublowania objawu?
+4. Rozmówca mówi: „Brałem tabletki wspomagające podczas terapii”, bez nazwy ani dat. Zaproponuj dwa neutralne pytania oraz zapis, jaki można sporządzić przed uzyskaniem odpowiedzi. Nie zgaduj klasy leku.
+5. Dokument D: przed terapią brak wpisu o apetycie. Po terapii pojawia się wpis o zmianie apetytu. Czy można napisać „przed terapią apetyt prawidłowy”? Uzasadnij.
+6. Zredaguj zdanie „rozpoznano powikłanie immunoterapii, bo dolegliwość zgłoszono po ostatnim podaniu” tak, aby pozostawić tylko potwierdzony fakt, odróżnić czas zgłoszenia od początku i zaznaczyć konieczność oceny przez właściwy zespół.
+
+**✅ Klucz.** Zadanie 1: jedno podanie potwierdzone; brak karty drugiego, więc status niepotwierdzony, nie odwołany. Zadanie 2: 12–15 dni do zauważenia, 20 dni do zgłoszenia; relacja czasowa nie dowodzi przyczyny. Zadanie 3: jedno zdarzenie; zachować datę 44 jako dzień zdarzenia oraz 50 i 60 jako daty dwóch dokumentów, w tym kopii. Zadanie 4: np. „Jak nazywał się preparat w wypisie?” i „Czy wiadomo, w jakim okresie był przyjmowany?”. Zapis: „relacja o tabletkach wspomagających podczas leczenia, nazwa i dokładny okres nieustalone”. Zadanie 5: nie. Brak zapisu nie jest informacją o prawidłowym stanie. Zadanie 6: „Zgłoszenie dolegliwości nastąpiło po ostatnim potwierdzonym podaniu. Początek objawu nieustalony; związek przyczynowy wymaga oceny przez właściwy zespół”. 
+
+**Rubryka (12 punktów).** Każde zadanie ma 0–2 punkty: jeden za poprawne ustalenie relacji czasowej lub źródła, jeden za właściwy opis ograniczenia. W zadaniu 4 po jednym punkcie za neutralność pytań i zachowanie braku danych; w zadaniu 6 za rozdzielenie dat i nieprzypisanie przyczyny. Nie zalicza się automatycznych wniosków o chorobie, leczeniu lub jego przerwaniu nawet przy bezbłędnych rachunkach. Prowadzący prosi o korektę notatki zamiast oceniania zdrowia uczestników.
+
+**📚 Źródła i materiały uzupełniające (sprawdzenie tytułów i dostępnych opisów 25.12.2026):**
+
+1. [European Society of Endocrinology, wytyczne dotyczące endokrynnych zdarzeń związanych z ICI, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9641795/) — profesjonalne podstawy fizjologii, zakresu możliwych działań niepożądanych i obserwacji; nie jest instrukcją samodzielnych czynności dla kursanta.
+2. [European Society for Medical Oncology, poradnik dla pacjenta o działaniach niepożądanych immunoterapii](https://www.esmo.org/for-patients/patient-guides/patient-guide-on-immunotherapy-related-side-effects-and-their-management) — materiał komunikacyjny, w tym znaczenie historii po leczeniu.
+3. [ESE, strona wytycznych i materiałów edukacyjnych](https://www.ese-hormones.org/publications/directory/ese-clinical-practice-guideline-endocrine-related-adverse-conditions-in-patients-receiving-immune-checkpoint-inhibition/) — weryfikacja autora instytucjonalnego, aktualizacji i materiału dla pacjentów.
+
+🇵🇱 [Dwie minuty z ekspertem: działania niepożądane leczenia uzupełniającego](https://www.youtube.com/watch?v=Vq3zSfJyzSk), rozmowa z onkolog Narodowego Instytutu Onkologii, dr Hanną Kosełą-Paterczyk (2023), jako przykład polskiej komunikacji o immunoterapii i leczeniu celowanym. 🇺🇸 [Endocrine Society, sesja edukacyjna CEU 2024 dotycząca endokrynopatii związanych z ICI](https://media.endocrine.org/Video/CEU_2024_Immune_Checkpoint_Inhibitors_-_Related_Endocrinopathies/882D274F-56A0-4994-87B7-BB1BE7CF4532) jako przykład terminologii zawodowej w języku angielskim, dostęp może wymagać uprawnień. Nie obejrzano pełnych nagrań. Materiały multimedialne stanowią pomoc w nauce słownictwa; treści kliniczne weryfikuje się w aktualnych źródłach towarzystw. Nie pobieramy ani nie kopiujemy nagrań, slajdów czy dźwięku.
+
+**Zapamiętaj:** profesjonalny wywiad zachowuje różnicę między planem, wykonaniem, początkiem dolegliwości, jej nasileniem, zgłoszeniem i wydaniem dokumentu. Tak przygotowana historia jest przydatna właśnie dlatego, że nie udaje rozstrzygnięcia klinicznego.
+
+
 ### 9.3. Objawy wymagające pilnej reakcji
 
 Nowe silne osłabienie, hipotensja, wymioty, ból głowy, zaburzenia widzenia, splątanie, ciężka hiperglikemia, hipoglikemia, duszność lub zaburzenia elektrolitowe u pacjenta leczonego immunoterapią mogą wskazywać na poważne powikłanie. Wymagają pilnej oceny i kontaktu z zespołem onkologicznym lub odpowiednim zespołem ratunkowym.
