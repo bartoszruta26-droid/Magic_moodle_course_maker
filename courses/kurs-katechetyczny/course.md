@@ -5718,7 +5718,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 100.6. Rozwiązywanie konfliktów
 - Plik: `100_06_rozwiazywanie_konfliktow.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](100_06_rozwiazywanie_konfliktow.md)
 
 #### 100.7. Pomoc rodzinom
 - Plik: `100_07_pomoc_rodzinom.md`
