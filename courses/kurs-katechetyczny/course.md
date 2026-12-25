@@ -4331,7 +4331,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.10. Rozróżnienie święceń, urzędu i jurysdykcji
 - Plik: `74_10_rozroznienie_swiecen_urzedu_i_jurysdykcji.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](74_10_rozroznienie_swiecen_urzedu_i_jurysdykcji.md)
 
 #### 74.11. Rozbieżności pomiędzy nauczaniem Kościoła Domowego a oficjalną doktryną katolicką
 - Plik: `74_11_rozbieznosci_pomiedzy_nauczaniem_kosciola_domowego_a_oficjalna_doktryna_katolicka.md`
