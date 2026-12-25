@@ -2604,7 +2604,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.6. Pierwsze czytanie
 - Plik: `46_06_pierwsze_czytanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (530 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](46_06_pierwsze_czytanie.md)
 
 #### 46.7. Psalm responsoryjny
 - Plik: `46_07_psalm_responsoryjny.md`
