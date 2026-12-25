@@ -1,0 +1,71 @@
+::NAT_01_10_HOL_01::Fikcyjna osoba zgłasza, że chce wrócić na zajęcia i nie ma dogodnego przejazdu. Co stanowi barierę środowiska? {
+=Brak dogodnego przejazdu.#Dotyczy warunków uczestnictwa.
+~Sam cel powrotu do zajęć.#To priorytet osoby, nie przeszkoda.
+~Rzekome rozpoznanie choroby.#Nie przedstawiono danych do rozpoznania.
+}
+
+::NAT_01_10_HOL_02::Osoba nie dociera na dwa spotkania, ponieważ według własnego opisu nie ma transportu. Jak sformułować notatkę? {
+=Odnotować nieobecności oraz zgłoszoną barierę i brak niezależnego potwierdzenia.#Zapis rozróżnia obserwację i interpretację osoby.
+~Określić osobę jako niechętną do współpracy.#Nie wynika to z obserwacji.
+~Rozpoznać zaburzenie psychiczne.#Brak podstaw do rozpoznania.
+}
+
+::NAT_01_10_HOL_03::Fikcyjna karta obejmuje osiem możliwości uczestnictwa. Potwierdzono cztery udziały, dwa braki udziału i dwa braki danych. Jaki jest odsetek potwierdzonych udziałów wśród wszystkich możliwości? {
+=50%.#Cztery z ośmiu; brakujące wpisy nie są rozstrzygnięte.
+~Około 66,7%.#To udział wśród znanych wyników.
+~75%.#Wymagałoby to założenia, że obie niewiadome oznaczają udział.
+}
+
+::NAT_01_10_HOL_04::Dane to cztery potwierdzone udziały, dwa braki udziału i dwa wpisy bez danych. Jaki jest udział wśród wyników znanych? {
+=Około 66,7%.#Cztery z sześciu znanych wyników.
+~50%.#Ta wartość dotyczy wszystkich ośmiu możliwości.
+~100%.#Dwa znane wyniki oznaczają brak udziału.
+}
+
+::NAT_01_10_HOL_05::Prowadzący wysłał dwa przypomnienia. Nie ma informacji, czy zostały odebrane. Jak opisać status? {
+=Wysłano, brak potwierdzenia odebrania.#Wysłanie i odebranie to odrębne etapy.
+~Osoba na pewno uzyskała informację.#Brak potwierdzenia odbioru.
+~Potwierdzono odbycie wizyty.#Przypomnienie nie dokumentuje wizyty.
+}
+
+::NAT_01_10_HOL_06::Osoba nie chce rozmawiać o przekonaniach duchowych. Jak postąpić w planie wsparcia? {
+=Uszanować wybór i uzgodnić inne istotne cele.#Autonomia obejmuje możliwość odmowy tego tematu.
+~Wymagać rozmowy, bo plan nazywa się holistycznym.#Szeroki zakres uwagi nie usprawiedliwia nacisku.
+~Przypisać osobie brak zaangażowania.#Odmowa nie mówi o jakości współpracy.
+}
+
+::NAT_01_10_HOL_07::Bliski proponuje pomoc w przejeździe, ale osoba nie zezwoliła na przesłanie jej notatki zdrowotnej. Co zrobić? {
+=Uzgodnić zakres pomocy bez ujawniania zbędnych danych.#Pomoc organizacyjna nie jest powszechnym upoważnieniem.
+~Przekazać całą historię bez pytania.#Nie ma odpowiedniej podstawy.
+~Uznać ofertę za potwierdzenie odbycia przejazdu.#Oferta i realizacja są odrębne.
+}
+
+::NAT_01_10_HOL_08::W małej próbie uczestnicy chwalą uprzejmość pracownika. Jaki wynik opisuje ta informacja? {
+=Doświadczenie kontaktu z pracownikiem.#Nie jest to bezpośrednia informacja o skuteczności klinicznej.
+~Skuteczność leczenia wszystkich przypadków.#Nie mierzono takiego wyniku.
+~Dowód usunięcia przyczyny objawu.#Takiego wniosku nie uzasadniono.
+}
+
+::NAT_01_10_HOL_09::Jak należy sprawdzać zrozumienie uzgodnionego kroku metodą teach-back? {
+=Poprosić rozmówcę o wyjaśnienie go własnymi słowami i doprecyzować komunikat.#Celem jest sprawdzenie jakości wyjaśnienia.
+~Nagrodzić wyłącznie powtórzenie hasła bez zrozumienia.#Pamięć hasła nie potwierdza rozumienia.
+~Wymóc akceptację kroku po udzieleniu odpowiedzi.#Zrozumienie nie zastępuje autonomicznej decyzji.
+}
+
+::NAT_01_10_HOL_10::Reklama programu odwołuje się do wieloletniej tradycji i pozytywnych relacji. Czego potrzeba do oceny twierdzenia o korzyści zdrowotnej? {
+=Dowodów dotyczących konkretnej metody, wskazania, rezultatu i szkód.#Tradycja i relacje nie zastępują odpowiedniego badania.
+~Wyłącznie zwiększenia liczby pozytywnych postów.#Popularność nie dowodzi skuteczności.
+~Deklaracji prowadzącego, że program jest całościowy.#Etykieta programu nie określa jakości dowodu.
+}
+
+::NAT_01_10_HOL_11::Podczas fikcyjnej rozmowy osoba zgłasza nagły ciężki objaw sugerujący zagrożenie życia. Co jest pierwszym priorytetem? {
+=Wezwać właściwą pilną pomoc zamiast kontynuować warsztat.#Bezpieczeństwo ma pierwszeństwo przed edukacją.
+~Najpierw ukończyć plan celów społecznych.#To może opóźniać pomoc.
+~Przeprowadzić komplementarną próbę w celu ustalenia przyczyny.#Nie prowadzimy takich procedur i diagnoz.
+}
+
+::NAT_01_10_HOL_12::Przygotowujesz do zajęć dokumentację realnego uczestnika. Która decyzja jest właściwa? {
+=Zastąpić ją całkowicie fikcyjną kartą z minimalnym zestawem informacji.#Do oceny umiejętności nie trzeba danych rzeczywistych.
+~Wysłać pełną historię do wszystkich studentów.#Narusza to prywatność.
+~Usunąć tylko imię i udostępnić pozostałą historię.#Brak imienia nie gwarantuje ochrony tożsamości.
+}
