@@ -222,7 +222,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.3. Prawo Mojżeszowe a Nowe Przymierze
 - Plik: `04_03_prawo_mojzeszowe_a_nowe_przymierze.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (639 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](04_03_prawo_mojzeszowe_a_nowe_przymierze.md)
 
 #### 4.4. Prorocy i zapowiedzi mesjańskie
 - Plik: `04_04_prorocy_i_zapowiedzi_mesjanskie.md`
