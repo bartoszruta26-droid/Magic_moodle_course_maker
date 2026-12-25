@@ -100,3 +100,147 @@ Użyj [karty doboru badania CSV](materialy/4_1_karta_doboru_badania.csv). Wszyst
 4. Graham BL, Brusasco V, Burgos F, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. Eur Respir J. 2017;49(1):1600016. [doi:10.1183/13993003.00016-2016](https://doi.org/10.1183/13993003.00016-2016).
 
 Stan opracowania: do niezależnej recenzji i sprawdzenia po imporcie do Moodle. Międzynarodowe standardy techniczne nie określają uprawnień zawodowych ani organizacji pracowni w Polsce.
+
+---
+
+## 6. 📊 Pracownia wartości odniesienia: taki sam procent należnej nie musi oznaczać takiego samego położenia w rozkładzie
+
+**Czas pracy: 100 minut.** Uzupełnienie podstaw badań czynnościowych, szczególnie rozróżnienia obserwacji i odniesienia w punktach 2 i 4.1.C. Wszystkie wartości Q, skale A–D oraz rozkłady są wymyślone. Nie są równaniami GLI, rzeczywistymi wartościami FEV₁ ani FVC, normami spirometrii lub kryteriami rozpoznania. Posługujemy się umownymi jednostkami q i prostym symetrycznym modelem matematycznym. Nie wykonujemy badań czynnościowych, manewrów oddechowych, prób wysiłkowych ani obliczeń na danych osób rzeczywistych. Nie dobieramy terapii. Celem jest rozumienie znaczenia kolumn raportu oraz bezpieczne przekazywanie ograniczeń.
+
+### 6.1. Cele szczegółowe
+
+Uczestnik potrafi:
+
+- rozróżnić wartość zmierzoną, należną i opis zmienności w populacji odniesienia;
+- obliczyć procent modelowej wartości należnej oraz prostą standaryzowaną odległość od modelowej średniej;
+- wyjaśnić, dlaczego identyczny procent wartości należnej może odpowiadać różnym z-score;
+- rozpoznać zmianę wyniku względnego spowodowaną zmianą modelu odniesienia, nie pomiaru;
+- odróżnić percentyl od procentu wartości należnej;
+- przygotować notatkę o nieporównywalności raportów i zachować informacje o jakości badania.
+
+### 6.2. Teoria: porównanie wyniku z odpowiednim odniesieniem
+
+Badania czynnościowe płuc stanowią zbiór różnych metod odpowiadających na różne pytania. Spirometria dotyczy określonych objętości i przepływów, pomiary objętości opisują inne wielkości, a pomiar transferu gazu dostarcza odrębnej informacji. Nawet przy tym samym oznaczeniu parametru wynik wymaga znajomości metody, warunków oraz odpowiedniego odniesienia. Pomiar w małym lub dużym zakresie liczbowym nie jest automatycznie lepszy lub gorszy bez kontekstu.
+
+Standard ERS/ATS z 2022 r. [1,5] omawia użycie wartości referencyjnych, percentyli oraz z-score w interpretowaniu badań czynnościowych. Podkreśla ograniczenie jednolitej granicy wyrażonej stałym procentem należnej. Rozproszenie wyników obserwowanych w populacji odniesienia może różnić się między indeksami czynności płuc i w zależności od cech uwzględnianych w modelu. Procent należnej odpowiada na pytanie o relację wartości zaobserwowanej do wybranej wartości centralnej. Nie zawiera sam w sobie informacji o zmienności wyników w rozkładzie odniesienia.
+
+Z-score opisuje położenie wyniku na standaryzowanej skali. W prostym modelu rozkładu normalnego jest to różnica od średniej podzielona przez odchylenie standardowe. W rzeczywistych równaniach referencyjnych stosuje się bardziej zaawansowane metody modelowania zależności parametrów rozkładu, np. podejścia LMS uwzględniające też niesymetryczność [6]. Nie wolno zastępować rzeczywistego równania prostym wzorem z naszego ćwiczenia. Wartość referencyjna jest oszacowaniem rozkładu na podstawie określonych danych, nie pomiarem osobistego maksimum danej osoby ani obietnicą jej zdolności.
+
+W standardzie interpretacyjnym często omawia się dolny i górny percentyl jako umowne granice rozkładu odniesienia. Na przykład piąty percentyl oznacza pozycję w rozkładzie, poniżej której przypada około pięciu procent obserwacji modelowej populacji odniesienia. Nie oznacza to pięciu procent wartości należnej. Wartość bliska granicy wymaga ostrożności; samo położenie względem umownej granicy nie rozstrzyga o przyczynie ani istnieniu konkretnej choroby. W tej pracowni nie stosujemy żadnych klinicznych granic i nie klasyfikujemy zaburzeń.
+
+### 6.3. Rozwiązany przykład: dwie różne skale
+
+Załóżmy dwie modelowe populacje odniesienia A i B dla umownej wielkości Q. Nie mają one wieku, płci, pochodzenia ani cech medycznych. Rozkłady są symetryczne, z tą samą średnią M=100 q, lecz różnym odchyleniem standardowym S. Obserwacja Q=80 q jest umowną liczbą z kartki.
+
+| Model | M (q) | S (q) | Q (q) | Procent M | z modelowe |
+|---|---:|---:|---:|---:|---:|
+| A | 100 | 10 | 80 | 80% | −2 |
+| B | 100 | 20 | 80 | 80% | −1 |
+
+Krok 1. Procent modelowej wartości należnej wyznaczamy z równania P=100×Q/M, czyli w obu przypadkach 100×80/100=80%.
+
+Krok 2. Różnica Q−M wynosi −20 q w obu modelach. Wielkość tej różnicy w porównaniu ze zmiennością zależy jednak od S.
+
+Krok 3. W A z=(80−100)/10=−2. W B z=(80−100)/20=−1. Zliczyliśmy, ile jednostek odchylenia standardowego dzieli Q od średniej. A i B mają ten sam procent należnej, ale ich standaryzowane pozycje różnią się.
+
+Krok 4. Nie interpretujemy tego jako poprawy lub pogorszenia funkcjonowania osoby. Nie istnieje tu rzeczywista osoba, a liczba Q nie zmieniła się. Różnica dotyczy wyłącznie modelu odniesienia. Rzeczywiste porównania raportów wymagają dodatkowo analizy jakości, techniki oraz kontekstu.
+
+Warto zauważyć, że odchylenie standardowe S w modelu jest miarą rozproszenia wartości w populacji odniesienia, a nie deklarowaną dokładnością przyrządu. Z-score nie informuje bezpośrednio o powtarzalności kilku prób wykonanych podczas jednej sesji. Możemy mieć standaryzowaną pozycję daleko od środka rozkładu w raporcie dobrej jakości lub w raporcie technicznie niewystarczającym. Sama liczba z-score nie naprawia problemu jakości pomiaru.
+
+### 6.4. Odwrotne pytanie: ten sam z-score, różny procent
+
+Teraz przyjmijmy ten sam model A oraz B, lecz ustawmy pozycję z=−1 w obu rozkładach. W A odpowiada to Q=M−S=90 q, a w B 80 q. Procenty wynoszą odpowiednio 90 i 80. Ta para potwierdza, że nie istnieje jeden przelicznik z-score na procent należnej bez wiedzy o modelu.
+
+W symetrycznym modelu możemy obliczyć wzór zależności:
+
+P=100×(M+z×S)/M=100×(1+z×S/M).
+
+Dla konkretnej wartości z wynik zależy również od stosunku S/M. Jeżeli ten stosunek jest różny, procent należnej przy tej samej standaryzowanej pozycji także będzie różny. Jest to wyłącznie algebra modelu normalnego, nie równanie GLI i nie sposób odtwarzania klinicznych progów.
+
+### 6.5. Procent należnej a percentyl
+
+Fikcyjna karta C zawiera dziesięć uporządkowanych wartości:
+
+20, 40, 50, 60, 70, 80, 90, 100, 110, 150 q.
+
+Średnia tego zbioru to 77 q. Zamiast z niego budować model kliniczny, służy on tylko do ćwiczenia rang. W podanej liście wartość 80 q jest na szóstej pozycji. Pięć z dziesięciu liczbowych obserwacji jest poniżej 80, sześć z dziesięciu jest od niej mniejszych lub równych. Tak obliczone empiryczne odsetki wynoszą odpowiednio 50 i 60%. Dokładna definicja percentyla może zależeć od przyjętej metody; sama pozycja w liście nie wyznacza uniwersalnego percentyla bez zdefiniowania procedury. Różne metody interpolacji i traktowania wartości równych mają znaczenie w małych zbiorach.
+
+Jeżeli dla odrębnego modelu odniesienia M=100, to Q=80 daje 80% należnej niezależnie od tego, jaką pozycję pełni w liście C. Nie wolno wyprowadzić z „80% należnej” wniosku, że 80% osób ma gorszy wynik. Procent stosunku wielkości i odsetek jednostek rozkładu to dwie różne miary. W rzeczywistych raportach percentyl odnosi się do rozkładu odpowiednio dobranej populacji lub modelu, a nie do kolejności wszystkich osób na liście pacjentów danej pracowni.
+
+### 6.6. Raport zmienia się bez nowego pomiaru
+
+Fikcyjny rekord R-1 zawiera pomiar Q=80 q z datą 01.01. Po aktualizacji sposobu prezentacji wygenerowano raport v2 z tego samego pomiaru, bez powtórzenia badania. W modelu wcześniejsze odniesienie to M=100, S=10. Nowe odniesienie ma M=90, S=20. Oto oba raporty:
+
+| Wersja | Źródło Q | M | S | P | z |
+|---|---|---:|---:|---:|---:|
+| v1 | R-1, 01.01 | 100 | 10 | 80% | −2 |
+| v2 | R-1, 01.01 | 90 | 20 | 88,9% | −0,5 |
+
+Zmierzona wartość jest identyczna. Wskaźniki względne się zmieniły. Różnica procentów należnej wynosi około +8,9 punktu procentowego, a nie +8,9% wzrostu wartości Q. Zysk 8,9 punktu procentowego wynika tutaj jedynie ze zmiany mianownika; jednocześnie zmiana z wynika z różnicy obu parametrów modelu.
+
+Odczytanie daty publikacji v2 nie oznacza nowego pomiaru. Jeśli nie wiemy, czy zmieniono model odniesienia i czy dokument został ponownie wyliczony z tego samego źródła, nie przypisujemy różnicy ani poprawie fizjologicznej, ani zmianie metody. Zwracamy się o wyjaśnienie do odpowiedzialnego zespołu. W rzeczywistej opiece nie należy samodzielnie wybierać innych równań referencyjnych po to, aby uzyskać korzystniejszy wynik.
+
+W kontekście aktualności ważne jest stanowisko ATS z 2023 r. dotyczące interpretacji badań czynnościowych bez przypisywania rasie lub etniczności niewłaściwego znaczenia biologicznego oraz promowania GLI Global w spirometrii [7,8]. Karta edukacyjna ERS omawia rozwiązania referencyjne i ich ograniczenia [6]. Raporty mogą zatem powstawać według różnych zestawów równań w różnych okresach. Świadomość zmiany zaleceń i dokumentowanie kontekstu są ważniejsze niż mechaniczne zestawienie procentów. Nasze modelowe A/B nie reprezentują żadnych grup ludzkich. Nie należy przypisywać tych fikcyjnych różnic żadnej narodowości, cechom rasowym ani biologicznej płci.
+
+### 6.7. Mermaid z alternatywą tekstową
+
+```mermaid
+flowchart TD
+    A["Odczytaj wartość zmierzoną i jednostkę"] --> B["Sprawdź pochodzenie i jakość"]
+    B --> C["Ustal model odniesienia i jego wersję"]
+    C --> D{"Czy porównanie zależy od rozproszenia?"}
+    D -->|Tak| E["Rozróżnij procent należnej i pozycję standaryzowaną"]
+    D -->|Nie wiadomo| F["Nazwij brak informacji"]
+    E --> G["Sprawdź, czy zmienił się pomiar czy model"]
+    F --> G
+    G --> H["Przekaż zakres i ograniczenia bez diagnozy"]
+```
+
+**Tekst równoważny:** odczytaj wartości zmierzone, jednostkę, pochodzenie i jakość. Ustal model odniesienia i wersję. Rozróżnij procent należnej, percentyl i z-score. Sprawdź, czy zmieniła się wartość obserwowana, model czy oba. Jeśli brakuje informacji, zachowaj brak. Przekaż ograniczenia bez rozpoznawania przyczyny.
+
+### 6.8. 📝 Przebieg i zadania
+
+Materiały: papier, kalkulator lub arkusz bez danych osobowych. Prowadzący może wydrukować tabele czarno-białe lub udostępnić tekstowe warianty. Czas: 10 min definicje, 25 min przykłady A/B, 15 min percentyl i wersje, 30 min ćwiczenia, 15 min wspólny klucz, 5 min informacja zwrotna.
+
+1. Model D: M=50, S=5, Q=40. Model E: M=50, S=10, Q=40. Oblicz procenty i modelowe z. Czy procenty odróżniają te pozycje?
+2. Modele F i G mają M=200, odpowiednio S=20 i S=40. Dla z=−0,5 oblicz Q oraz procent modelowej należnej w obu. Wyjaśnij różnicę.
+3. Na papierze jest lista 1, 2, 4, 4, 5, 6, 8, 10. Dla wartości 4 policz odsetek liczb mniejszych oraz mniejszych lub równych. Czy te odsetki są tym samym co procent należnej 4 przy M=8?
+4. Raport X v1 i v2 dotyczy jednego odczytu Q=60. W v1 model to M=75 i S=15; w v2 M=60 i S=12. Oblicz wszystkie wskaźniki. Czy pojawiło się nowe badanie? Napisz korektę fikcyjnego zdania „wynik czynnościowy urósł o 20 punktów procentowych”.
+5. Fikcyjna karta Y zawiera tylko „90% należnej”, bez analitu, jednostki, modelu ani jakości. Autor twierdzi, że osoba uzyskała 90. percentyl i nie wymaga dalszej opieki. Wskaż trzy braki oraz sporządź dwa zdania bezpiecznego przekazania. Nie rozstrzygaj klinicznie.
+
+### 6.9. ✅ Klucz i rubryka 12 pkt
+
+1. Oba procenty 80%. D: z=(40−50)/5=−2. E: z=(40−50)/10=−1. Procent nie uwzględnia rozproszenia.
+2. F: Q=200−0,5×20=190, P=95%; G: Q=180, P=90%. Ta sama standaryzowana pozycja ma różne wartości bezwzględne i procenty.
+3. Dwa z 8 elementów są mniejsze od 4: 25%. Cztery z 8 są mniejsze lub równe: 50%. Procent należnej 4 przy M=8 wynosi 50%; zbieżność liczby z drugim odsetkiem jest przypadkowa, bo mianowniki mają odmienne znaczenie.
+4. v1: P=80%, z=−1; v2: P=100%, z=0. Nie pojawił się nowy pomiar, Q nadal 60. Poprawne zdanie: „procent należnej wzrósł o 20 punktów procentowych wskutek zmiany modelu w fikcyjnej karcie; surowy wynik nie zmienił się”.
+5. Brakuje analitu, jednostki, modelu i jego wersji, oceny jakości; warto uzyskać pełny raport. Procent należnej nie jest percentylem i nie pozwala rozstrzygać potrzeby opieki. Pytanie o pełny opis przekazujemy właściwemu zespołowi.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Definicje | wszystkie rozróżnienia poprawne | drobna niejasność | procent = percentyl |
+| Arytmetyka P | dokładna | pojedynczy błąd | błędny mianownik |
+| Arytmetyka z | model poprawny | drobna pomyłka | ignoruje rozproszenie |
+| Wersje | zmiana modelu ≠ pomiar | częściowy opis | deklaruje poprawę |
+| Jakość | uwzględnia brak i metodę | niepełna notatka | imputuje dane |
+| Granice | bez diagnozy/terapii | niejasna odpowiedzialność | decyzja z liczby |
+
+### 6.10. 🌐 Źródła i materiały wielojęzyczne
+
+Publiczne dokumenty i metadane sprawdzono 25.12.2026. Multimedia wskazane na podstawie opisów, bez odtwarzania i kopiowania. Nie używamy kalkulatorów ani instrukcji do rzeczywistych badań; modele ćwiczeń są całkowicie niezależne od narzędzi klinicznych.
+
+5. [ERS/ATS 2022 — pełny tekst standardu interpretacyjnego](https://publications.ersnet.org/content/erj/60/1/2101499/), EN, 2022; odniesienie, rozproszenie i ograniczenie stałego procentu.
+6. [ERS — GLI Tools](https://www.ersnet.org/science-and-research/ongoing-clinical-research-collaborations/the-global-lung-function-initiative/gli-tools/), EN; przeznaczenie narzędzi edukacyjnych i zakres modeli referencyjnych.
+7. [ATS — oficjalne stanowisko dotyczące interpretacji PFT](https://site.thoracic.org/about-us/news/ats-publishes-official-statement-on-race-ethnicity-and-pulmonary-function-test-interpretation), EN, USA, 2023.
+8. [ATS — komunikat GLI Global](https://site.thoracic.org/press-releases/ats-is-on-a-mission-to-take-race-out-of-lung-function-testing-encourages-use-of-gli-global-reference-equations), EN, USA, 12.11.2026.
+9. [NZIP — funkční vyšetření plic](https://www.nzip.cz/rejstrikovy-pojem/2377), CS; rozróżnienie badań czynnościowych.
+10. [Universitná nemocnica Martin — Pracovisko funkčnej diagnostiky pľúc](https://www.unm.sk/ambulancia/pracovisko-funkcnej-diagnostiky-puc), SK; przykład zakresu metod w pracowni.
+11. [Pacjent.gov.pl — POChP, rola badań i lekarza](https://pacjent.gov.pl/pochp-zawalcz-o-swoje-pluca), PL, 2022; przykład komunikatu edukacyjnego dla pacjenta, nie instrukcja interpretacji.
+12. [WHO — karta faktów dotycząca POChP](https://www.who.int/ru/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29), RU, 2026.
+13. [WHO — wersja chińska tej karty](https://www.who.int/zh/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29), ZH, 2026. Porównać objaśnienie roli badań, nie progi.
+14. [Lung Foundation Australia — About spirometry](https://lungfoundation.com.au/support-resources/resource-hub/about-spirometry/), EN, Australia; przykładowy materiał informacyjny.
+15. [American Thoracic Society — Understanding the ATS Statement, YouTube](https://www.youtube.com/watch?v=mPcqnwxFm9Q), EN, 2026, oficjalny kanał wg metadanych. Alternatywa tekstowa: [strona ATS](https://site.thoracic.org/clinicians-researchers/evidence-dissemination-implementation/understanding-ats-statement-race-ethnicity-pft-interpretation). Służy do zrozumienia zmiany kontekstu równań referencyjnych.
+
+**Słownik:** wartość należna — oszacowana wartość referencyjna właściwa dla modelu; procent należnej — stosunek wyniku do wartości należnej razy 100; z-score — standaryzowana pozycja względem modelu rozkładu; percentyl — pozycja względem określonej części rozkładu; odchylenie standardowe — miara rozproszenia, nie dokładność pojedynczego pomiaru; wersja raportu — wydanie informacji, które nie musi odpowiadać nowemu badaniu.
+
+**Status:** uzupełnienie robocze do niezależnego przeglądu merytorycznego i pilotażu Moodle; nie zastępuje walidowanego oprogramowania, interpretacji ani oceny bezpieczeństwa.
