@@ -1,0 +1,83 @@
+::ENDO142_Q01::Co potwierdza dokument wydania produktu?
+{
+=Że wydanie zostało odnotowane w określonym czasie#Nie przesądza o przyjęciu.
+~Że produkt na pewno przyjęto#Wydanie to inne zdarzenie.
+~Że nie ma potrzeby wywiadu#Nadal potrzebna jest historia rzeczywistego używania.
+}
+
+::ENDO142_Q02::W karcie A produkt X1 jest aktywny dnia 1. Czy to dowodzi używania dnia 10?
+{
+=Nie, aktualne używanie wymaga ustalenia#Wpis opisuje zakres czasowy źródła.
+~Tak, każda aktywna pozycja jest stosowana#Nie wolno tak zakładać.
+~Tak, wystarczy jeśli wydano opakowanie#Posiadanie nie potwierdza użycia.
+}
+
+::ENDO142_Q03::Osoba mówi, że nie pamięta ostatniej daty użycia X1. Jak to zapisać?
+{
+=Data ostatniego użycia nieustalona#Zachowuje wskazaną niepewność.
+~Ostatnie użycie wczoraj#Brak takiego potwierdzenia.
+~X1 nieużywany#Brak pamięci nie jest zaprzeczeniem.
+}
+
+::ENDO142_Q04::Osoba towarzysząca przypuszcza, że X1 użyto wczoraj, ale nie obserwowała tego. Jaki jest status?
+{
+=Pośrednia, niepotwierdzona relacja#Nie jest dowodem bezpośredniej obserwacji.
+~Potwierdzony fakt przyjęcia#To tylko przypuszczenie.
+~Nieważna informacja do usunięcia#Warto zachować ją ze statusem i źródłem.
+}
+
+::ENDO142_Q05::Notatka C odnotowuje kontakt dotyczący X2, ale nie treść decyzji. Jaki wniosek jest prawidłowy?
+{
+=Treść decyzji nieustalona#Kontakt i decyzja to odrębne zdarzenia.
+~X2 został odstawiony#Nie wynika z notatki.
+~X2 powinien zostać wznowiony#To decyzja wykraczająca poza zadanie.
+}
+
+::ENDO142_Q06::Karta F nie ma identyfikatora ani daty. Co zrobić w modelu?
+{
+=Zachować jako niepowiązaną informację i zgłosić potrzebę weryfikacji#Nie łączyć automatycznie z osobą.
+~Wpisać jako potwierdzenie statusu X2#Brak powiązania z epizodem.
+~Dopisać fikcyjny identyfikator#To zmienia źródło i narusza rzetelność.
+}
+
+::ENDO142_Q07::S1 nie występuje na starej liście, ale osoba deklaruje używanie okazjonalne. Co zapisać?
+{
+=Deklaracja używania okazjonalnego, czas nieustalony, brak wpisu na liście#To rozdziela źródła.
+~S1 nie był używany#Wypowiedź mówi inaczej.
+~S1 stosowany codziennie#Nie ma takich danych.
+}
+
+::ENDO142_Q08::Które pytanie jest neutralne?
+{
+=Co pamięta Pan lub Pani o używaniu X1 w badanym okresie?#Nie narzuca odpowiedzi.
+~Na pewno użyto X1 wczoraj, prawda?#Pytanie sugeruje odpowiedź.
+~Dlaczego nie przestrzegano listy?#Zakłada niepotwierdzony fakt.
+}
+
+::ENDO142_Q09::Co oznacza zakończenie zbierania informacji przy nierozstrzygniętej rozbieżności?
+{
+=Lista pozostaje nieuzgodniona, a rozbieżność przekazuje się właściwemu zespołowi#Kompletowanie historii nie zastępuje koncyliacji.
+~Można samodzielnie ustalić harmonogram#Nie należy podejmować decyzji lekowych.
+~Braki można uzupełnić domysłem#Narusza rzetelność dokumentacji.
+}
+
+::ENDO142_Q10::W symulacji ujawniono kartę G o nagłej utracie przytomności. Jaki priorytet?
+{
+=Natychmiast przekazać alarm zgodnie z procedurą#Bezpieczeństwo wyprzedza dokumentację.
+~Dokończyć wywiad o wszystkich produktach#To opóźnia reakcję.
+~Zaczekać na potwierdzenie recept#Brak listy nie uzasadnia zwłoki.
+}
+
+::ENDO142_Q11::Czego nie należy wymagać od uczestników?
+{
+=Ujawnienia własnej historii lekowej#Pracujemy na fikcyjnych przypadkach.
+~Wskazania źródła fikcyjnej informacji#To właściwy cel dydaktyczny.
+~Uzasadnienia statusu niepewności#Sprawdza rozumowanie.
+}
+
+::ENDO142_Q12::Który zapis przekazu jest poprawny?
+{
+=Wydanie odnotowane, użycie niepotwierdzone, rozbieżność do wyjaśnienia#Oddziela fakty i braki.
+~Pacjent na pewno nie stosuje produktu#Nie wynika ze źródeł.
+~Zmieniono lek na podstawie kartki F#Nie ma podstawy ani kompetencji w zadaniu.
+}
