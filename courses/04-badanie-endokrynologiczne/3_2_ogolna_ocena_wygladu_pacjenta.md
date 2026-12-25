@@ -386,6 +386,96 @@ Według konsensusu EWGSOP2 mała siła mięśniowa jest podstawowym sygnałem pr
 
 Otyłość sarkopeniczna oznacza współistnienie nadmiernej ilości tkanki tłuszczowej i niekorzystnych cech mięśni. Pacjent może mieć wysokie BMI, a jednocześnie małą siłę i małą masę mięśniową. Dlatego sam BMI nie opisuje składu ciała.
 
+#### 8.2.1. ⚖️ Warsztat dokumentacji: ilość bezwzględna, udział względny i osobna informacja o funkcji
+
+**Czas:** 105 minut. Wyłącznie model papierowy dla dorosłych uczestników. Nie mierzymy masy ciała, siły, składu ciała ani zdolności uczestników; nie prowadzimy ćwiczeń ruchowych i nie wykorzystujemy realnych danych. Wszystkie liczby odnoszą się do fikcyjnych obiektów szkoleniowych, nie są kilogramami, normami, punktacją kliniczną ani kryteriami rozpoznania. Rozdział wymaga recenzji specjalisty przed zastosowaniem w dydaktyce klinicznej.
+
+**Cele uczenia się:** po zajęciach uczestnik rozróżnia właściwość bezwzględną od ilorazu względem całkowitej wielkości; potrafi wykazać, że zmiana mianownika zmienia udział również bez zmiany licznika; interpretuje jedynie dane porównywalne metodologicznie; prowadzi osobne rubryki dla składu, funkcji oraz ograniczeń informacji; nie wyciąga wniosków o stanie osoby na podstawie wyglądu lub pojedynczego wskaźnika.
+
+##### Teoria: różne znaczenie trzech rodzajów informacji
+
+W ocenie mięśni ważne są odrębne pytania o ilość i jakość tkanki, siłę oraz funkcjonowanie. Europejski konsensus EWGSOP2 [A] podkreśla, że w ocenie sarkopenii są to powiązane, ale niezamienne informacje. Międzynarodowy konsensus ESPEN i EASO z 2022 roku [B] poświęca uwagę współwystępowaniu nadmiernej tkanki tłuszczowej oraz zmniejszonej masy i funkcji mięśni. Rozmaite sposoby odnoszenia wielkości do masy ciała lub innych wielkości mają konsekwencje dla porównywalności ocen. Nie wynika z tego, że uczestnik może rozpoznać stan kliniczny na podstawie wzoru, kształtu sylwetki albo jednej wartości. Kryteria, trafność metody i interpretacja w określonym kontekście wymagają specjalistycznej wiedzy i aktualnych zaleceń.
+
+W dokumentacji każde pole powinno odpowiadać określonemu pytaniu. Czy opisujemy całkowitą wielkość, wielkość wybranego składnika, udział tego składnika w całości, czy funkcję? Czy konkretna wartość występuje w raporcie źródłowym, czy jest obliczeniem z dwóch wartości? Czy osoba dokonująca porównania zna definicję mianownika? Czy obliczenia są oparte na danych z tego samego momentu? W przeciwnym razie można stworzyć liczbę precyzyjnie wyglądającą, lecz odnoszącą się do innego pojęcia niż planowano.
+
+Z perspektywy matematycznej iloraz ma licznik i mianownik. Jeżeli A oznacza wielkość wybranego elementu, a W całość, to udział względny R = A/W. Gdy A i W mają tę samą jednostkę, R jest bezwymiarowy. Można go wyrazić jako ułamek albo procent. Jeżeli W zwiększy się, przy stałym A udział R maleje. Jeśli A i W rosną w tych samych proporcjach, R pozostaje stały mimo zmiany A. Jeśli oba maleją, wynik może zwiększyć się, zmniejszyć albo pozostać bez zmiany, zależnie od względnej dynamiki licznika i mianownika. Nie wolno zastępować obserwacji o wielkości A opisem o zmianie R bez sprawdzenia pozostałych danych.
+
+Osobną osią jest funkcja. Ogólne ramy WHO ICF traktują funkcjonowanie w kontekście środowiskowym [C]. W tym warsztacie nadajemy fikcyjnym modelom pola F, których wartości oznaczają realizację umownego zadania logicznego, a nie funkcję mięśni człowieka. Celowo nie określamy zależności między A a F. Uczestnik ma się nauczyć, że samo uporządkowanie wartości z jednej domeny nie pozwala zastąpić informacji z drugiej.
+
+##### 🧮 Rozwiązany przykład: udział zmienił się bez zmiany składnika
+
+Poniższe karty dotyczą czterech abstrakcyjnych modeli pojemników. Wartości A oraz W wyrażono w jednostkach szkoleniowych j. Zapis F jest niezależnym stanem logicznym fikcyjnego zadania, oznaczonym literą S (zapisane spełnienie) lub N (zapisane niespełnienie). Symbol U oznacza, że nie ma wystarczających danych. Są to symbole dydaktyczne, bez znaczenia klinicznego.
+
+| Model i chwila | A | W | R=A/W | F |
+|---|---:|---:|---:|---|
+| P, t0 | 30 | 60 | 50% | S |
+| P, t1 | 30 | 75 | 40% | S |
+| Q, t0 | 30 | 60 | 50% | S |
+| Q, t1 | 24 | 60 | 40% | N |
+| R, t0 | 30 | 60 | 50% | U |
+| R, t1 | 36 | 72 | 50% | U |
+| T, t0 | 30 | 60 | 50% | N |
+| T, t1 | 24 | 48 | 50% | S |
+
+W modelach P i Q udział R zmniejszył się o 10 punktów procentowych. W P licznik nie zmienił się, ale wzrosła całość; w Q zmniejszył się licznik przy stałej całości. Nie jest więc poprawne stwierdzenie, że jednakowa zmiana udziału oznacza jednakową zmianę składnika. Ponadto w P pole F pozostało takie samo, podczas gdy w Q zmieniło się z S na N. Nie wiemy, czy zmiana F wynikała ze zmiany A; karty nie dostarczają informacji o mechanizmie.
+
+Modele R i T zachowały udział 50%. Licznik R zwiększył się z 30 do 36 j, a licznik T zmniejszył się z 30 do 24 j. W R brak danych o F, w T zaś udokumentowano przejście N do S. Stabilność jednego ilorazu nie oznacza stabilności składników ani zdolności wykonania zadania. To jeden z powodów, dla których zapis porównawczy powinien zachować licznik, mianownik i niezależną informację funkcjonalną, a nie tylko procent.
+
+Zauważ różnicę między punktami procentowymi a zmianą względną. Z 50% do 40% oznacza spadek o 10 punktów procentowych; względem poprzedniego udziału jest to zmiana o minus 20%. Nie można używać tych określeń zamiennie. Dla modelu P nie jest to spadek ilości A ani o 10%, ani o 20%. Ilość pozostaje stała. Opis powinien wskazywać, czego dotyczy każda liczba: udziału bezwymiarowego czy wielkości wyrażonej w j.
+
+```mermaid
+flowchart TD
+    A["Wielkość A"] --> R["Iloraz A/W"]
+    W["Całość W"] --> R
+    F["Osobne pole F"] --> D["Opis wielodomenowy"]
+    A --> D
+    W --> D
+    R --> D
+    V["Moment i definicja danych"] --> D
+    D --> U["Jawne ograniczenia; bez rozpoznania"]
+```
+
+**Alternatywa tekstowa:** wielkość A oraz całość W tworzą iloraz A/W. Do końcowej dokumentacji trafiają obie wielkości, obliczony udział, niezależne pole F oraz informacje o momencie i definicji pomiaru. Żadna z tych pozycji nie upoważnia do klinicznego rozpoznania na podstawie modelu.
+
+##### 📋 Ćwiczenie 1: czy kolejność modeli jest taka sama?
+
+Na kartach U, V i X wpisano odpowiednio: U – A=40, W=100, F=S; V – A=36, W=60, F=N; X – A=24, W=48, F=U. Uporządkuj modele malejąco według A, a następnie według R. Zapisz, czy porządek jest zgodny. Nie próbuj uzupełniać pola F według którejkolwiek kolejności.
+
+Następnie prowadzący podaje kartę korekty dla V: licznik nadal wynosi 36, ale mianownik W powinien wynosić 90 zamiast 60. Oblicz nowy udział i porządek. Wyjaśnij, czy zmieniła się wartość źródłowa A, wartość obliczona R, czy informacja o F.
+
+**Klucz:** początkowo A: U40 > V36 > X24. R: V60% > X50% > U40%. Porządki są różne. Po korekcie V ma udział 36/90 = 40%, zatem kolejność R to X50%, następnie remis U i V po 40%. Zmieniło się pole W oraz obliczony udział, ale nie A ani F. Nie opisujemy korekty dokumentacji jako rzeczywistej zmiany modelu. Nie wywodzimy też z najwyższego udziału najlepszego wyniku F.
+
+##### Ćwiczenie 2: warunek zgodności mianownika
+
+Trzy karty hipotetycznego modelu M opisują standardowe całkowite W, wielkość wybranego podzbioru B i wyodrębniony składnik A. W karcie pierwszej A=24, W=80, B=48; w drugiej podano gotowy udział 50% bez wskazania mianownika; w trzeciej znajduje się informacja, że 50% dotyczy A/B. Policz ilorazy ze źródłowych liczb z pierwszej karty i porównaj je z kartami drugą oraz trzecią.
+
+**Rozwiązanie:** A/W = 24/80 = 30%; A/B = 24/48 = 50%. Druga karta ma identyczną liczbę z kartą trzecią, lecz dopóki nie potwierdzimy pochodzenia i definicji mianownika, nie możemy uznać obu za dane tego samego rodzaju. Po udokumentowaniu, że druga karta odnosiła się do A/B, można opisać zgodność 50% z tym ilorazem. Nie wolno wykorzystywać jej do porównania z A/W. Uczestnik powinien zachować rozróżnienie między pierwotnym zapisem, obliczeniem i korektą metadanych.
+
+##### Ćwiczenie 3: brak wartości a granice interpretacji
+
+Dane na karcie N: A=18 j, W nieustalone, F=S. Druga karta: A=18 j, W=60 j, F=U. Obie dotyczą różnych chwil tego samego fikcyjnego modelu. W pierwszej chwili można opisać wielkość A i F, ale nie można obliczyć R. W drugiej chwili można obliczyć 30%, lecz F pozostaje nieznane. Nie ma podstawy do stwierdzenia, że udział się zmienił, ani że zadanie umowne nie zostało spełnione w drugiej chwili. Zapisz tę informację neutralnie w trzech zdaniach, nie zamieniając „nieznane” na „zero” lub „N”.
+
+##### Rubryka
+
+- 3 pkt: prawidłowe ilorazy oraz rozróżnienie punktów procentowych i zmiany względnej.
+- 3 pkt: poprawne uporządkowanie modeli przed i po korekcie, bez odgadywania F.
+- 2 pkt: identyfikacja różnicy mianowników w ćwiczeniu 2.
+- 2 pkt: poprawne określenie ograniczeń przy brakujących danych w ćwiczeniu 3.
+- 2 pkt: język niestygmatyzujący, zachowanie osobnego pola funkcjonalnego oraz brak diagnozy lub indywidualnych zaleceń.
+
+Maksymalnie 12 pkt, zaliczenie dydaktyczne od 8 pkt; w razie przypisania diagnozy do któregokolwiek modelu wymagane jest powtórzenie omówienia granic kompetencji. Nie jest to egzamin potwierdzający samodzielność kliniczną.
+
+##### 📚 Źródła i materiały uzupełniające
+
+- [A] Cruz-Jentoft i wsp., Sarcopenia: revised European consensus on definition and diagnosis, EWGSOP2, 2019, angielski: https://academic.oup.com/ageing/article/48/1/16/5126243 . Rozróżnienie domen oceny.
+- [B] Donini i wsp., Definition and Diagnostic Criteria for Sarcopenic Obesity: ESPEN and EASO Consensus Statement, 2022, angielski: https://pmc.ncbi.nlm.nih.gov/articles/PMC9210010/ . Uzasadnienie oddzielania składu od funkcji.
+- [C] WHO, International Classification of Functioning, Disability and Health, globalny standard, angielski: https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health . Rola kontekstu środowiskowego.
+- [D] Asian Working Group for Sarcopenia, aktualizacja konsensusu 2019, publikacja 2020, źródło naukowe w repozytorium Chinese University of Hong Kong, angielski: https://research.cuhk.edu.hk/en/publications/asian-working-group-for-sarcopenia-2019-consensus-update-on-sarco-2/ . Przykład odrębnego podejścia regionalnego; nie zakładać aktualności bez sprawdzenia nowszych zaleceń.
+- [E] EASO, archiwalna strona webinaru Sarcopenic Obesity, 2022, angielski: https://archive.easo.org/video/sarcopenic-obesity/ . Opis i kontekst szkolenia specjalistycznego; nie odtwarzano materiału.
+- [F] EASO Obesity, oficjalny materiał na YouTube z 22 lutego 2022: https://www.youtube.com/watch?v=9fv0BDaB2lQ . Sprawdzone publiczne metadane; nie kopiujemy nagrania, nie potwierdzamy jego licencji ani nie traktujemy go jako samodzielnej podstawy decyzji.
+
+Dostęp zweryfikowano 25 grudnia 2026 r. Zadanie medialne: odczytaj opis webinaru i zestaw jego cel z celem dokumentu konsensusowego. W osobnej notatce zapisz, dlaczego żadne z nich nie jest instrukcją do wykonania ćwiczeń na innych uczestnikach. W razie rzeczywistego nagłego pogorszenia potrzebna jest natychmiastowa fachowa pomoc, nie ukończenie warsztatu.
+
 ### 8.3. Narzędzia oceny
 
 | Metoda | Co ocenia | Ograniczenia |
