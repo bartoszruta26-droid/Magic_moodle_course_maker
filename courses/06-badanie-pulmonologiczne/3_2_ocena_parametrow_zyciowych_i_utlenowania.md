@@ -65,6 +65,101 @@ NICE CG50 wymienia w ocenie hospitalizowanych dorosłych m.in. częstość pracy
 
 [Karty E–H (CSV)](materialy/3_2_karta_porownywalnosci_parametrow.csv) powtarzają tekst z tabeli i można je rozdzielić między zespoły. Uczestnik podaje w jednym zdaniu czas i źródło, w drugim ograniczenie oraz następny krok. Obserwator wskazuje, czy poprawiony zapis nie wprowadził wniosku, którego na karcie nie ma.
 
+### 4.2. 🫀 Warsztat: częstość pracy serca a częstość tętna obwodowego — źródło, czas i niezgodne pary
+
+**Cel:** rozwinąć rozróżnienie między częstością pracy serca i tętnem z punktu 4. Uczestnik odróżni zdarzenie elektryczne, odpowiadającą mu mechaniczną czynność serca i sygnał fali tętna na obwodzie. Potrafi porównać dwie liczby tylko w granicach wspólnego okna czasu i znanego sposobu pomiaru, odróżniając brak odpowiedniego impulsu w dokumentacji od braku obserwacji. Zrozumie, dlaczego zgodna średnia nie oznacza zgodności każdego zdarzenia oraz dlaczego sama różnica częstości nie rozpoznaje przyczyny.
+
+**Organizacja i bezpieczeństwo:** 60 minut analizy fikcyjnych kart z żetonami, kalkulatorem lub ołówkiem. Nie badamy tętna uczestników, nie wykonujemy EKG, nie używamy pulsoksymetrów ani innych czujników, nie prowokujemy wysiłku, nie zmieniamy położenia osób, nie modyfikujemy tlenoterapii ani leków. Ćwiczenie nie zawiera progów norm, instrukcji wykonywania badania lub interpretacji klinicznej. Wszystkie ciągi i wartości są od początku wymyślone, czasy są umownymi jednostkami, a nie oknami zalecanymi do pomiarów. W realnej opiece ocena niepokojącego stanu i reakcja należą do kompetentnego zespołu; nie można jej uzależniać od ukończenia ćwiczenia porównawczego.
+
+#### 📚 Trzy różne poziomy tej samej historii fizjologicznej
+
+Elektrokardiogram jest zapisem zmieniających się potencjałów elektrycznych związanych z aktywnością serca. Częstość pracy komór wyprowadzana z EKG odnosi się do rozpoznanych zdarzeń elektrycznych; nie jest bezpośrednim pomiarem objętości krwi wyrzucanej przy każdym pobudzeniu. Aktywność elektryczna i mechaniczna czynność serca są związane, ale nie są identycznymi zjawiskami. Jeżeli badacz obserwuje jedynie znacznik elektryczny, nie dysponuje na tej podstawie pełną miarą skuteczności mechanicznej każdego skurczu. Podobnie sygnał obwodowy jest rezultatem zjawisk krążeniowych, rejestracji i przetwarzania danych, a nie bezpośrednim obrazem elektrycznej aktywności serca.
+
+Tętno opisuje falę związaną z przepływem i zmianą ciśnienia w naczyniu. Fotopletyzmografia (PPG) wykorzystuje zmiany właściwości optycznych tkanek związane ze zmianami objętości krwi. Pulsoksymetria korzysta z informacji optycznej do oszacowania wysycenia hemoglobiny tlenem, a także może prezentować częstość wykrywanych pulsacji. Liczba wyświetlana jako PR (pulse rate) może więc mieć inne pochodzenie niż liczba HR (heart rate) wyprowadzona z EKG. W wielu sytuacjach wartości są podobne, ale nie można gwarantować zgodności we wszystkich warunkach ani traktować nazwy na wyświetlaczu jako wystarczającego opisu metody.
+
+Pojęcie deficytu tętna odnosi się do różnicy między częstością czynności serca a częstością tętna, ocenioną zgodnie z odpowiednią metodą i w porównywalnym czasie. W pewnych stanach nie każde pobudzenie elektryczne odpowiada równie wyraźnej fali obwodowej. Ponadto ruch, mała amplituda sygnału, sposób jego przetwarzania oraz niedoskonałości pomiaru mogą przyczyniać się do niedostrzegania lub nadmiarowego wykrywania zdarzeń. Rozbieżność dwóch liczb nie musi oznaczać rzeczywistego deficytu tętna, a nawet stwierdzenie rozbieżności nie wystarcza do ustalenia mechanizmu czy rozpoznania arytmii. Z tego względu w warsztacie używamy neutralnego określenia „różnica zapisanych częstości”, jeżeli brakuje szczegółowej dokumentacji.
+
+Resuscitation Council UK w materiale ABCDE rozdziela ocenę obecności, częstości i jakości tętna od innych wskaźników krążeniowych. FDA zwraca uwagę na ograniczenia pulsoksymetrii i konieczność uwzględnienia szerszego obrazu. Badania obserwacyjne z 2017, 2019 i 2023 roku dotyczące porównywania tętna lub PPG z zapisem EKG pokazują, że średnia zgodność może być odmienna od zgodności poszczególnych odczytów, zwłaszcza w określonych warunkach. Nie przyjmujemy wartości liczbowych z tych badań jako uniwersalnych granic bezpieczeństwa, nie uczymy też sposobu wykrywania konkretnych arytmii.
+
+#### 🔎 Nazwa, jednostka i okno czasu
+
+| Rodzaj zapisu | Co reprezentuje w uproszczeniu | Czego sam nie potwierdza |
+|---|---|---|
+| HR z EKG | Częstość wykrytych zdarzeń elektrycznych | Że każdemu odpowiada identyczna fala tętna |
+| Częstość akustyczna | Zdarzenia mechaniczno-akustyczne odnotowane w określonej metodzie | Że znana jest objętość wyrzutowa |
+| PR z pulsoksymetru lub PPG | Częstość wykrytych pulsacji optycznych | Że wykryto wszystkie zdarzenia elektryczne |
+| SpO₂ | Oszacowanie wysycenia hemoglobiny tlenem | Że ustalono wentylację i ilość tlenu dostarczanego tkankom |
+
+Dwie liczby wyrażone w uderzeniach na minutę mogą odnosić się do różnych okresów i sposobów uśredniania. Jeden monitor może aktualizować odczyt na podstawie krótszego okna, drugi używać dłuższego fragmentu. Wspólna minuta wyświetlenia wartości nie gwarantuje wspólnego okresu obserwacji. Podczas zmiennej aktywności lub nieregularności rytmu różnica długości okien może zmienić odczyt nawet wtedy, gdy sposób wykrywania zdarzeń jest identyczny. To ograniczenie ma charakter pomiarowy i nie daje podstaw do wyznaczania nowej choroby.
+
+Wynik częstości i jakość sygnału są dwoma osobnymi polami dokumentacji. Jeżeli sygnał jest niepełny, nie wiadomo, czy nieobecny znacznik oznacza nieobecną falę, czy brak jej wiarygodnego zapisu. Brak sygnału i zaobserwowany brak zdarzenia przy działającej obserwacji to różne sytuacje. W modelu, w którym wiemy, że rejestracja była kompletna, możemy porównać numery zdarzeń. Jeżeli mamy tylko dwie liczbowe średnie, nie da się odtworzyć pełnej sekwencji.
+
+#### ✏️ Model zdarzeń: kiedy podobne sumy nie oznaczają zgodnych par?
+
+Poniższe dwa ciągi to papierowe karty, nie zapis EKG ani pletyzmografii. Oś E1–E8 przedstawia osiem fikcyjnych zdarzeń odniesienia; przyjmujemy, że przypisanie znaczników do zdarzeń zostało już dokonane w modelu. R oznacza, że istnieje znacznik obwodowy przypisany danemu zdarzeniu, N że nie zarejestrowano przypisanego znacznika w kompletnym zapisie, a ? że brak odpowiedniego fragmentu danych. Nie odkrywamy tych przypisań samodzielnie z sygnałów biologicznych.
+
+| Karta | E1 | E2 | E3 | E4 | E5 | E6 | E7 | E8 | Dodatkowy nieprzypisany znacznik |
+|---|---|---|---|---|---|---|---|---|---:|
+| A | R | R | R | R | R | R | R | R | 0 |
+| B | R | R | N | R | R | N | R | R | 2 |
+| C | R | R | ? | R | R | N | R | ? | 0 |
+
+Karta A ma osiem zgodnych par i osiem wszystkich znaczników obwodowych. Karta B ma sześć zgodnych par, dwa brakujące w kompletnym modelu i dwa dodatkowe nieprzypisane znaczniki; łączna liczba wszystkich znaczników obwodowych wynosi również osiem. Z jednakowej liczby zliczonych zdarzeń nie wynika, że każdemu zdarzeniu elektrycznemu odpowiadało takie samo zdarzenie obwodowe. Ten przykład dotyczy jakości dopasowania w modelu, nie rzeczywistego rozpoznania deficytu tętna.
+
+Karta C zawiera pięć zgodnych par, jedną udokumentowaną niezgodność, dwa nieustalone przypisania. W zakresie ustalonych sześciu zdarzeń odsetek zgodnych wynosi 5/6, czyli około 83,3%. W całym zbiorze mamy 5/8 = 62,5% potwierdzonych zgodnych par. Jeżeli dwie nieustalone pozycje byłyby zgodne, górna logiczna granica wyniosłaby 7/8 = 87,5%. Nie jest to miara klinicznej trafności urządzenia ani przedział ufności. Nie wiemy, co działo się w brakujących fragmentach. Nie wpisujemy dwóch braków jako niezgodności tylko po to, aby łatwo wyliczyć odsetek.
+
+#### 🧮 Przykład rozwiązany: różnica liczb i wspólny mianownik czasu
+
+W hipotetycznej karcie X z jednego wspólnego okna umownych dziesięciu jednostek czasu źródło elektryczne podaje 20 zdarzeń, źródło obwodowe 18. Obydwa zapisy są opisane jako kompletne, lecz szczegółowe pary nie są dostępne. W tej samej jednostce okna częstości wynoszą 2,0 i 1,8 zdarzenia na jednostkę czasu. Różnica elektryczne minus obwodowe wynosi +0,2 zdarzenia na jednostkę czasu, co odpowiada różnicy dwóch zdarzeń w całym oknie. Nie znamy przyczyny tej różnicy i nie możemy ustalić liczby mechanicznie skutecznych skurczów.
+
+Karta Y zawiera natomiast 20 zdarzeń z okna dziesięciu jednostek i 18 z odrębnego okna dziewięciu jednostek. Oba ilorazy wynoszą 2 zdarzenia na jednostkę czasu, ale okna nie są identyczne. Sama zgodność średniej nie zrównuje sekwencji ani nie dowodzi zgodnego stanu w dwóch chwilach. Jeżeli czas obserwacji nie został podany, nie wolno odtwarzać go z domysłu; zachowujemy źródłową liczbę i brak metadanych. Rzeczywistej długości okna nie zmieniamy w celu uzyskania spójności.
+
+Przykładowy wpis: „Karta X podaje w jednym kompletnym umownym oknie 20 zdarzeń elektrycznych i 18 obwodowych. Różnica liczby zdarzeń wynosi dwa; brak danych o ich indywidualnym dopasowaniu i mechanizmie różnicy. W karcie Y porównanie średnich z dwóch różnych okien nie potwierdza zgodności pojedynczych zdarzeń”. Tak zapisany komentarz pozostaje opisem danych, nie diagnozą.
+
+#### 🗺️ Diagram analizy papierowych kart
+
+```mermaid
+flowchart TD
+ A["Karty HR i PR"] --> B["Źródło: elektryczne, akustyczne lub obwodowe"]
+ B --> C{"Wspólne okno czasu i znana jakość?"}
+ C -->|Nie| D["Oznacz brak porównywalności"]
+ C -->|Tak| E["Zapisz różnicę ze znakiem i jednostką"]
+ E --> F{"Czy istnieją dane poszczególnych zdarzeń?"}
+ F -->|Nie| G["Nie określaj mechanizmu"]
+ F -->|Tak| H["Opisz niezgodność par w modelu"]
+ D --> I["Przekaż obserwację bez diagnozy"]
+ G --> I
+ H --> I
+```
+
+Alternatywa tekstowa: zaczynamy od dwóch kart HR i PR, określamy źródło pomiaru: elektryczne, akustyczne lub obwodowe. Ustalamy wspólne okno czasu i jakość danych. Przy braku tych informacji zapisujemy ograniczenie. Przy porównywalnych kartach podajemy różnicę ze znakiem i jednostką. Gdy nie znamy dopasowania pojedynczych zdarzeń, nie orzekamy o mechanizmie. Jeśli fikcyjna tabela zawiera pary, opisujemy ich niezgodność w modelu. Wniosek nie jest rozpoznaniem i nie zastępuje reakcji na stan osoby.
+
+#### 📝 Ćwiczenia
+
+1. **Równa suma.** Na papierze jest sześć zdarzeń elektrycznych, pięć przypisanych im znaczników obwodowych i jeden dodatkowy znacznik bez pary. Oblicz całkowitą liczbę znaczników obwodowych i liczbę zgodnych par. Czy obie wielkości są tożsame?
+2. **Inne okna.** Fikcyjna karta D zawiera 24 zdarzenia w 12 umownych jednostkach czasu i 20 w innym oknie o długości 10 jednostek. Wyznacz częstości i napisz, czego nie dowodzi ich równość.
+3. **Znak różnicy.** W karcie E z tego samego kompletnego okna 8 jednostek czasu źródło elektryczne podaje 16 zdarzeń, obwodowe 12. Oblicz różnicę liczebności i częstości, jawnie podając kolejność odejmowania.
+4. **Brak danych.** W karcie F jest 10 zdarzeń odniesienia, 7 zgodnych par, jedno udokumentowane niedopasowanie, 2 fragmenty nieczytelne. Oblicz odsetek zgodnych wśród rozstrzygniętych i odsetek potwierdzony w całości. Co zrobić z nieczytelnymi kartami?
+5. **Raport bez etykiety.** Zmień komunikat „liczba z pulsoksymetru jest niższa, więc pacjent ma arytmię, a odczyt SpO₂ jest fałszywy” na opis, którego jedynym źródłem są dwie różne liczby HR/PR i brak informacji o wspólnym oknie i jakości. Wskaż granicę interpretacji SpO₂.
+
+#### ✅ Rozwiązania i rubryka
+
+1. Sześć znaczników ogółem, pięć zgodnych par. Identyczność liczby zdarzeń odniesienia i znaczników nie dowodzi pełnej zgodności.
+2. Oba wyniki to 2 zdarzenia na umowną jednostkę czasu, lecz okresy są różne. Nie można ustalić zgodności w tej samej chwili, przebiegu sekwencji ani dopasowania par.
+3. Liczebność: 16−12 = 4 zdarzenia w zdefiniowanym oknie. Częstości to 2 i 1,5, więc różnica elektryczne minus obwodowe wynosi +0,5 zdarzenia na jednostkę czasu. Odwrotna kolejność daje liczbę ujemną; trzeba wskazać konwencję. Nie przypisujemy przyczyny.
+4. 7/8 = 87,5% wśród rozstrzygniętych, 7/10 = 70% w całości. Dwa brakujące fragmenty pozostają nieustalone, nie liczą się jako pewne niezgodności. Górna logiczna granica wynosi 90%, lecz nie jest wynikiem pomiarowym.
+5. „Odnotowano odmienną częstość w dwóch źródłach, ale brak informacji o wspólnym oknie i jakości sygnałów. Różnica nie rozstrzyga mechanizmu, a nie ma podstawy do oceny poprawności wartości SpO₂ wyłącznie na podstawie tych dwóch liczb”. Obserwacje stanu osoby wymagają odrębnego uwzględnienia.
+
+**Rubryka (10 punktów dydaktycznych):** po dwa punkty za ćwiczenie, jeden za rachunek lub klasyfikację, drugi za uzasadnienie i zachowanie granic. Nie zalicza się bez korekty odpowiedzi formułującej diagnozę, polecenie zmiany tlenoterapii lub wykonywania rzeczywistego pomiaru przez kursanta. Forma ustna, tekstowa lub poprawnie opisana tabela są równoważne.
+
+#### 🌍 Źródła i materiały uzupełniające
+
+**Zawodowe i naukowe:** [Resuscitation Council UK – ABCDE Approach](https://www.resus.org.uk/library/abcde-approach), angielski, Wielka Brytania, pojęcia oceny tętna; [FDA – Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics), angielski, USA, ograniczenia pomiaru. [How Well Are Pulses Measured?, 2017](https://pubmed.ncbi.nlm.nih.gov/28235461/), badanie obserwacyjne z Afryki Subsaharyjskiej; [How well are heart rates measured by pulse oximeters?, 2019](https://pubmed.ncbi.nlm.nih.gov/31536051/), porównanie metod; [Utility of photoplethysmography for heart rate estimation among inpatients, 2018](https://pubmed.ncbi.nlm.nih.gov/29722189/), Australia; [badanie PPG i EKG z 2023 r.](https://pmc.ncbi.nlm.nih.gov/articles/PMC10062358/), ograniczenia zgodności w wybranych warunkach. [Przegląd urządzeń nadgarstkowych, 2020](https://pubmed.ncbi.nlm.nih.gov/32552580/) z udziałem badaczy z Nanjing Medical University w Chinach, angielski: nie utożsamia urządzeń konsumenckich z pomiarami klinicznymi.
+
+**Media społecznościowe:** [Physics Online – How a Pulse Oximeter works and Medical Physics at University](https://www.youtube.com/watch?v=KvS0png1F1s), 26.01.2020, angielski, rozmowa z Gemmą Bale, fizykiem medycznym z University College London. [Level Up RN – Assessing Pulse](https://www.youtube.com/watch?v=5k7utwizthg), angielski, indeksowany jako materiał z 2023 r., edukacyjno-promocyjne omówienie terminów przez pielęgniarkę Meris. Indeksowane opisy i adresy sprawdzono 25.12.2026; materiałów nie odtworzono, nie odtwarzamy pokazywanych czynności i nie uznajemy filmów za standard kliniczny. Nie znaleziono w tym przebiegu odpowiednio sprawdzonych filmów polsko-, czesko-, słowacko-, rosyjsko- ani chińskojęzycznych dotyczących dokładnie tej rozbieżności; nie wpisujemy niesprawdzonych linków.
+
+**Wniosek:** częstość elektryczna, mechaniczna i odczyt obwodowy mają odrębne podstawy pomiarowe. Równa średnia nie oznacza zgodności zdarzeń, a różnica nie przesądza o przyczynie. W dokumentacji zachowujemy źródło, czas, jakość i granice danych.
+
 ## 5. Przypadki i pytania do omówienia
 
 | Kod | Czas | Fikcyjna sytuacja | Zapis lub działanie | Czego nie przyjmować |
