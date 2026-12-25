@@ -1304,3 +1304,139 @@ Funkcje hormonalne pełnią również przewód pokarmowy, tkanka tłuszczowa, ne
 W praktyce bezpieczne badanie endokrynologiczne wymaga połączenia wiedzy o topografii narządów z rozumieniem osi hormonalnych, rytmów wydzielania, sprzężeń zwrotnych i czynników modyfikujących. Prawidłowe rozumowanie rozpoczyna się od rzetelnej obserwacji, a kończy na właściwym przekazaniu informacji i współpracy z osobą uprawnioną do diagnozowania oraz leczenia.
 
 **Najważniejsza zasada:** organizm należy oceniać jako zintegrowaną całość. Anatomia wskazuje, gdzie zachodzi proces, fizjologia wyjaśnia, jak działa, a odpowiedzialna praktyka kliniczna określa, jakie wnioski wolno wyciągnąć z dostępnych danych.
+
+
+## 27. 🧩 Pracownia anatomii czynnościowej: jednostka płodowo-łożyskowa i wspólne wytwarzanie estrogenów
+
+**Czas pracy: 50–70 minut.** Uzupełnienie punktów 1.2.57–1.2.59 dotyczących endokrynnej funkcji łożyska. Uczymy się rozróżniać cząsteczkę wyjściową, narząd wykonujący określoną przemianę oraz krążenie, w którym pojawia się produkt. Pracownia dotyczy fizjologii, nie prowadzenia ciąży, nie oceny zdrowia płodu i nie zastępuje konsultacji medycznej. Wszystkie użyte niżej liczby i papierowe znaczniki są umownymi danymi edukacyjnymi. Nie reprezentują realnych stężeń hormonów, wieku ciążowego, norm, progów badań ani rzeczywistych danych medycznych. Do pracy wystarczą kartka, ołówek i znaczniki, które można zastąpić zapisem literowym.
+
+### 27.1. 🎯 Cele kształcenia
+
+Po zakończeniu zajęć uczestnik będzie potrafił:
+
+- wymienić główne narządy uczestniczące w wybranych przemianach steroidów podczas ciąży;
+- rozróżnić miejsce dostarczenia prekursora, miejsce przemiany pośredniej i miejsce powstania produktu końcowego w uproszczonym szlaku estriolu;
+- wskazać różnicę między drogą prowadzącą do estronu lub estradiolu a drogą tworzenia estriolu;
+- przedstawić obie drogi na własnoręcznie narysowanym schemacie, odróżniając transport między narządami od reakcji zachodzącej w określonym narządzie;
+- wykonać papierowy model bilansujący liczbę znaczników prekursora i produktu oraz wyjaśnić, dlaczego identyczny wynik końcowy może mieć odmienną przyczynę;
+- wskazać trzy rodzaje informacji, których nie można uzyskać na podstawie pojedynczego odczytu produktu hormonalnego, nawet jeśli dobrze zna się schemat fizjologiczny.
+
+### 27.2. 📚 Fundament teoretyczny: narząd wydzielniczy może potrzebować prekursora z innego narządu
+
+Podczas ciąży funkcjonowanie układu dokrewnego nie ogranicza się do zmian wydzielania pojedynczego gruczołu. Powstaje złożony układ obejmujący organizm matki, łożysko oraz rozwijający się organizm płodu. Łożysko jest w tym układzie narządem wymiany i aktywnym narządem endokrynnym. Poszczególne tkanki mogą dostarczać związki potrzebne innej tkance do wytworzenia produktu końcowego. Z tego powodu pytanie „gdzie powstaje hormon?” może wymagać kilku odpowiedzi: o miejscu pochodzenia substratu, miejscu kolejnych przemian, uwalnianiu produktu i jego występowaniu w badanym krążeniu.
+
+Istotnymi estrogenami są estron (E1), estradiol (E2) i estriol (E3). W opisie fizjologii ciąży należy pamiętać, że oznaczenia E1, E2 i E3 odnoszą się do odrębnych cząsteczek. Nie stanowią skali nasilenia jednej właściwości ani kolejnych stopni aktywności. Ich tworzenie i metabolizm są zależne od wielu reakcji oraz warunków fizjologicznych. Nie uczymy się zasady, że E1 musi zawsze przemienić się w E2, a E2 w E3. Model przedstawia oddzielne drogi z wybranymi wspólnymi prekursorami.
+
+Nadnercza płodu, szczególnie ich rozwijająca się strefa płodowa, wytwarzają między innymi siarczan dehydroepiandrosteronu (DHEA-S). Łożysko dysponuje enzymami potrzebnymi do dalszych przemian określonych prekursorów steroidowych. Do wytwarzania estrogenów korzysta z dostarczanych z innych tkanek prekursorów androgenowych, ponieważ jego zdolność do samodzielnego przeprowadzenia wszystkich wcześniejszych etapów steroidogenezy jest ograniczona. Nadnercza matki również mogą dostarczać prekursorów dla łożyskowej syntezy E1 i E2.
+
+W uproszczonej drodze prowadzącej do estriolu ważnym pośrednikiem jest wątroba płodu. DHEA-S pochodzący z nadnerczy płodu jest w niej przekształcany między innymi do 16α-hydroksylowego pochodnego DHEA-S. Ten prekursor może być dalej przetwarzany przez łożysko do estriolu. Różne etapy wymagają obecności określonych enzymów, między innymi aktywności enzymów hydroksylujących, sulfatazy steroidowej i aromatazy. Nie jest potrzebne zapamiętywanie pełnej kaskady reakcji chemicznych na tym etapie kursu; kluczem jest prawidłowe umiejscowienie funkcji i rozumienie współpracy narządów. Opis tych powiązań znajduje się w Endotext [1,2].
+
+W podręcznikach spotyka się nazwę jednostka płodowo-łożyskowa. Podkreśla ona fakt, że powstawanie określonych produktów jest wynikiem podziału funkcji między tkanki płodu i łożysko. Jeżeli włączamy także dopływ substratów od matki oraz dalszy metabolizm i krążenie matczyne, omawiamy szerszą jednostkę matczyno-płodowo-łożyskową. W tej lekcji stosujemy uproszczenie pozwalające odróżnić te zadania, nie próbując przedstawiać wszystkich oddziaływań regulacyjnych.
+
+| Element układu | Omawiana funkcja | Co jest ważne w interpretacji? |
+| --- | --- | --- |
+| Nadnercza płodu | Dostarczenie DHEA-S do dalszych szlaków | Prekursor nie jest równoznaczny z produktem końcowym. |
+| Wątroba płodu | Przemiana części prekursora do 16α-OH-DHEA-S | Dodatkowy etap odróżnia omawianą drogę E3 od prostszej drogi E1/E2. |
+| Nadnercza matki | Jedno ze źródeł prekursorów dla estrogenów łożyskowych | Istnienie więcej niż jednego źródła utrudnia przypisanie całego produktu do jednego narządu. |
+| Łożysko | Dalsze przekształcanie prekursorów do estrogenów | Miejsce powstania finalnego produktu nie musi być miejscem powstania całej cząsteczki wyjściowej. |
+| Krążenie matki | Przestrzeń, w której można obserwować produkty i ich metabolity | Występowanie cząsteczki w krążeniu nie dowodzi samodzielnej syntezy w narządzie, z którego pobrano materiał. |
+
+Nie należy utożsamiać słów „prekursor”, „źródło” i „produkt”. Prekursor jest substancją uczestniczącą w określonej drodze przemian. Źródło może oznaczać narząd dostarczający tę substancję lub narząd uwalniający finalny produkt. Produkt jest określoną cząsteczką powstałą w wyniku reakcji. Dopiero dopowiedzenie, w jakim znaczeniu używamy słowa „źródło”, czyni opis jednoznacznym.
+
+```mermaid
+flowchart LR
+A["Nadnercza płodu: DHEA-S"] --> B["Wątroba płodu: 16α-OH-DHEA-S"]
+A --> C["Łożysko: przemiany do E1 i E2"]
+D["Nadnercza matki: DHEA-S"] --> C
+B --> E["Łożysko: przemiany do E3"]
+E --> F["Krążenie matki: część E3"]
+C --> G["Krążenie matki i płodu: estrogeny"]
+```
+
+**Tekst alternatywny:** nadnercza płodu dostarczają DHEA-S. Jedna uproszczona droga prowadzi do łożyska, gdzie z prekursorów powstają E1 i E2; w tej drodze mogą uczestniczyć również prekursory od matki. Inna pokazana droga prowadzi przez wątrobę płodu, gdzie tworzone jest 16α-OH-DHEA-S, a następnie do łożyska, uczestniczącego w tworzeniu E3. Produkty końcowe mogą pojawić się w krążącym materiale. Schemat pomija rozgałęzienia, reakcje pośrednie, regulację i zmienność poszczególnych dróg. Nie jest mapą pomiarową ani instrukcją oceny ciąży.
+
+### 27.3. 🎲 Papierowy model podziału pracy między tkankami
+
+Wybierz trzy kartki podpisane „nadnercza płodu”, „wątroba płodu” i „łożysko” oraz jedną kartkę służącą jako licznik finalnego produktu. Obok narysuj kartkę „dostawa od matki”. Przygotuj dowolną liczbę papierowych znaczników z symbolami P i H. Symbol P oznacza prekursora, H oznacza jego przekształconą postać po etapie przypisanym wątrobie płodu. Symbol E3 oznacza jedną umowną jednostkę produktu końcowego.
+
+Ustanawiamy wyraźnie sztuczne reguły:
+
+1. Jedna umowna jednostka P może w modelu przejść w jedną jednostkę H.
+2. Jedna jednostka H może dalej przejść w jedną jednostkę E3.
+3. Nieprzekształcone znaczniki pozostają odnotowane jako stan modelowego etapu.
+4. Odłożone znaczniki P, którym przypisano drogę bezpośrednio prowadzącą do E1/E2, rozliczamy osobno od wybranej drogi E3. Żadnego P nie liczymy dwukrotnie.
+5. Przyjmujemy, że nie ma dodatkowych dróg, strat, opóźnień ani zmiany objętości. W biologii takie założenia nie muszą obowiązywać.
+6. Liczby przy „możliwości przemiany” są wyłącznie limitami gry. Nie są szybkościami enzymów, wartościami fizjologicznymi, progami sprawności narządów ani modelem farmakokinetycznym.
+
+Przykład: dostarczono 16 znaczników P z nadnerczy płodu. Cztery przypisano drodze E1/E2, pozostałych 12 trafiło do wątroby w uproszczonej drodze E3. Wątroba w modelu zamieniła je na 12 H. Jeżeli wszystkie 12 H przeszło ostatni etap, powstaje 12 znaczników E3. Stan rozliczamy następująco: 16 P na początku = cztery znaczniki na innej drodze + dwanaście znaczników końcowych w wybranej drodze. Nie oznacza to, że 16 jednostek realnego DHEA-S wywoła identyczne zmiany w rzeczywistych estrogenach. Jest to wyłącznie arytmetyczny model przypisania znaczników do rozłącznych etapów.
+
+W wariancie drugim na początku mamy 16 P i znów cztery przypisano drodze E1/E2, ale wątroba przekształciła tylko osiem z pozostałych dwunastu. Osiem H przechodzi ostatni etap, dając osiem E3, a cztery P pozostają w modelu przed etapem wątrobowym. Bilans: 4 + 8 + 4 = 16. Nie wolno wnioskować, że w rzeczywistym organizmie musiałoby dojść do analogicznego nagromadzenia cząsteczek; w naszym modelu pozostałe znaczniki pomagają ustalić, którego kroku dotyczy sztuczne ograniczenie.
+
+### 27.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący przekazuje pięć wariantów modelu. Kolumna „P dla E3” oznacza liczbę znaczników przypisaną tej drodze już po umownym rozdzieleniu dostawy. Limity wątrobowy i łożyskowy są maksymalną liczbą znaczników, jakie wolno na danych kartach przekształcić. Zawsze najpierw obliczamy etap wątrobowy (H), a następnie etap łożyskowy (E3).
+
+| Karta | P dla E3 | Limit etapu wątrobowego | Powstało H | Limit etapu łożyskowego | Powstało E3 | Pozostało P | Pozostało H |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | 12 | 12 | 12 | 12 | 12 | 0 | 0 |
+| B | 8 | 12 | 8 | 12 | 8 | 0 | 0 |
+| C | 12 | 8 | 8 | 12 | 8 | 4 | 0 |
+| D | 12 | 12 | 12 | 8 | 8 | 0 | 4 |
+| E | 16 | 10 | 10 | 6 | 6 | 6 | 4 |
+
+Karta B przedstawia mniejszą dostawę przed pierwszą przemianą. Dostarczono tylko osiem P, więc powstało osiem H i następnie osiem E3. Nie znamy żadnej niewykorzystanej jednostki P w tym wariancie. Karta C zaczyna się od dwunastu P, ale w pierwszym etapie można przekształcić najwyżej osiem. Osiem H zostaje całkowicie przekształcone w E3; cztery znaczniki P pozostają. Karta D także daje osiem E3, lecz przed ostatnim etapem pojawiło się aż dwanaście H. Pozostały więc cztery jednostki H.
+
+**Kluczowa obserwacja:** taki sam wynik końcowy osiem w wariantach B, C i D ma trzy odmienne przyczyny w grze: niewielką dostawę wyjściową, ograniczenie pierwszej przemiany i ograniczenie ostatniej przemiany. Gdy obserwator ma tylko licznik E3, nie może z niego wywnioskować, która historia miała miejsce. W rzeczywistości ograniczeń i pozostałych procesów jest jeszcze więcej. Wynik hormonalny obserwowany w krążeniu zależy również od transportu, dystrybucji i dalszego metabolizmu. Jedynie opis fizjologii nie wystarcza do wyznaczenia jednej przyczyny obserwowanego stężenia.
+
+Karta E jest ćwiczeniem kontroli całej drogi. Z szesnastu P powstaje dziesięć H, z nich sześć E3. Pozostaje sześć P i cztery H. Suma 6 + 4 + 6 = 16 potwierdza, że nie wytworzono dodatkowych znaczników podczas zapisu. Ten bilans odnosi się do modelu, w którym każdy znacznik przypisany jest do jednego stanu. W rzeczywistych przemianach biochemicznych liczenie mas różnych substancji wymaga odpowiednich jednostek, ilości molowych, reakcji i danych o przepływach; nie jest to proste zliczenie kart.
+
+### 27.5. 🧠 Ćwiczenia samodzielne
+
+Zapisz odpowiedzi przed przeczytaniem klucza. Dla każdej sytuacji podaj nie tylko liczbę, lecz także nazwę etapu, którego ona dotyczy.
+
+1. W wariancie F przypisano 14 P drodze E3, limit pierwszego etapu wynosi 9, limit drugiego 7. Oblicz liczbę H, E3, pozostałych P i pozostałych H. Sprawdź bilans końcowy.
+2. W wariancie G końcowy licznik pokazuje 5 E3. Zbuduj trzy różne warianty, które dałyby taki sam wynik: zmniejszona dostawa P, ograniczenie etapu wątrobowego, ograniczenie etapu łożyskowego. Ustal wszystkie pozostałe wielkości dla każdego wariantu i wskaż, w którym miejscu pozostały niewykorzystane znaczniki.
+3. Prowadzący pokazuje dwie plansze z tym samym końcowym produktem E3, ale na jednej nie znamy początkowej liczby P. Czy można obliczyć procent modelowego zużycia prekursora na obu planszach? Wyjaśnij, jakiej informacji potrzebujesz do obliczenia R = E3/P × 100% w tej konkretnej grze. Czy taki procent jest rzeczywistym wskaźnikiem medycznym?
+4. Rozmówca mówi: „Estriol powstał w łożysku, czyli nadnercza i wątroba płodu nie mają znaczenia w jego tworzeniu”. Wyjaśnij błąd w tym rozumowaniu. Zapisz trzyetapowy szlak w kolejności narządów, zaznaczając gdzie powstaje prekursor, gdzie jeden z jego pochodnych produktów pośrednich i gdzie następuje dalsza przemiana.
+5. Popraw zapis: „W krążeniu matki wykryto E3, więc cząsteczkę tę od początku do końca wytworzył sam organizm matki, a pomiar jednoznacznie mówi nam o sprawności jednego narządu”. Zastosuj rozróżnienie między miejscem wykrycia, pochodzeniem prekursora i miejscem finalnej przemiany; nie przedstawiaj diagnozy, badań dodatkowych dla konkretnej osoby ani zaleceń dotyczących ciąży.
+
+### 27.6. ✅ Klucz odpowiedzi i uzasadnienia
+
+1. Dziewięć H, siedem E3, pięć P pozostałych przed pierwszym etapem i dwa H przed drugim. Bilans: 5 + 2 + 7 = 14. Limit pierwszego etapu zmniejsza pulę H dostępną dalej; drugi limit ogranicza liczbę końcowych E3.
+2. Przykładowe rozwiązania: P = 5, limity 10 i 10, otrzymujemy 5 H i 5 E3 bez pozostających znaczników. P = 10, limity 5 i 10: 5 H i 5 E3, pozostaje 5 P. P = 10, limity 10 i 5: 10 H i 5 E3, pozostaje 5 H. Wszystkie spełniają warunek jednakowej liczby produktu, lecz ich odmienne stany pośrednie pokazują różne historie.
+3. Bez znajomości początkowej liczby P przypisanej drodze E3 nie można wyznaczyć procentu. Sam licznik E3 nie jest mianownikiem. Umowny udział dotyczy reguł gry; nie stanowi rzeczywistej miary wydajności szlaku steroidogenezy w organizmie.
+4. Nadnercza płodu dostarczają DHEA-S, wątroba płodu uczestniczy w tworzeniu 16α-OH-DHEA-S, łożysko dokonuje dalszych przemian prowadzących do estriolu. Miejsce ostatniej przemiany nie jest automatycznie miejscem wszystkich wcześniejszych etapów. Jest to współpraca narządów.
+5. Poprawiony zapis: „E3 może występować w krążeniu matczynym, ale jego obecność odzwierciedla współpracę różnych tkanek i kolejne przemiany. Miejsce pomiaru stanowi odrębne pojęcie od miejsca syntezy produktu i od źródła wcześniejszych substratów. Izolowany odczyt nie identyfikuje sprawności pojedynczego narządu”. Ocena kliniczna wymaga odpowiedniego kontekstu i kompetencji, których nie zastępuje model.
+
+**Rubryka formacyjna (10 punktów):** zadanie 1 – 2 pkt za liczby i sprawdzenie bilansu; zadanie 2 – 2 pkt za trzy warianty i poprawne miejsca ograniczeń; zadanie 3 – 2 pkt za mianownik i rozróżnienie modelu od fizjologii; zadanie 4 – 2 pkt za kolejność narządów i wyjaśnienie współpracy; zadanie 5 – 2 pkt za oddzielenie miejsca pomiaru od miejsca przemiany i powstrzymanie się od nieuzasadnionej interpretacji. Jeżeli kursant utożsamia narząd finalnej przemiany z jedynym źródłem produktu, wraca do części 27.2. Jeżeli wybiera jeden wariant na podstawie samego E3, ponownie rozwiązuje karty B–D.
+
+### 27.7. 📌 Słownik
+
+- **Jednostka płodowo-łożyskowa:** funkcjonalna współpraca tkanek płodu i łożyska w określonych procesach, między innymi w steroidogenezie.
+- **Prekursor:** substancja uczestnicząca w przemianach prowadzących do innej cząsteczki.
+- **DHEA-S:** siarczan dehydroepiandrosteronu, zaliczany do prekursorów steroidowych.
+- **Estriol (E3):** jeden z estrogenów, którego wytwarzanie podczas ciąży wiąże się z działalnością jednostki płodowo-łożyskowej.
+- **Aromataza:** enzym uczestniczący w przemianach prowadzących do powstania estrogenów.
+- **Sulfataza steroidowa:** enzym zdolny do usuwania grupy siarczanowej z odpowiednich steroidów.
+- **Bilans modelu:** sprawdzenie, czy każdy umowny znacznik został przypisany do jednego stanu zgodnie z regułami gry.
+
+### 27.8. 🌍 Źródła i materiały uzupełniające
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Przydatność filmu oceniono z opisu, nie odtwarzano nagrań. Podane źródła służą poznaniu fizjologii i terminologii, nie stosowaniu historycznych programów badań czy progów w praktyce klinicznej.
+
+1. [Endocrinology of Pregnancy – Endotext](https://www.ncbi.nlm.nih.gov/books/NBK278962/), angielski, akademicki rozdział dotyczący endokrynologii ciąży, wersja dostępna w dniu odczytu. Opisuje steroidogenezę oraz współdziałanie obszaru matczynego, płodowego i łożyskowego.
+2. [Endotext – Steroid metabolic pathways in the fetal-placental-maternal unit](https://www.ncbi.nlm.nih.gov/sites/books/NBK279168/figure/ambig-genital-newbrn.F5/?report=objectonly), angielski, schemat i opis akademicki, data odczytu powyżej. Pomaga prześledzić rolę nadnerczy i wątroby płodu w dostarczaniu prekursorów do łożyska. Schemat pracowni jest własnym, uproszczonym modelem tekstowym, nie kopią ilustracji z tego opracowania.
+3. [Development and Function of the Human Fetal Adrenal Cortex: A Key Component in the Feto-Placental Unit (2011)](https://pmc.ncbi.nlm.nih.gov/articles/PMC3365797/), angielski, otwarta publikacja przeglądowa dotycząca rozwoju i funkcji nadnerczy płodu. Uzupełnia mechanizmy dopływu prekursorów steroidowych; nie jest źródłem progów przesiewowych.
+4. [Czeski krajowy katalog laboratoryjny DASTA – Estriol](https://ciselniky.dasta.mzcr.cz/hypertext/202511/hypertext/AJDYN.htm), Czechy, czeski, wersja katalogu 2025. Wartość dydaktyczna: opis pochodzenia 16α-OH-DHEA-S i przetwarzania przez łożysko. Nie wykorzystujemy opisanych tam wskazań do badań do samodzielnego podejmowania decyzji.
+5. [Śląski Uniwersytet Medyczny – materiał repozytoryjny dotyczący hormonów steroidowych w ciąży](https://ppm.sum.edu.pl/seam/resource/rest/download/SUMe696ec3520f34a03ae3531533b969bbf#page=30), Polska, polski, opracowanie akademickie dostępne w repozytorium (data pierwotnego wydania niepotwierdzona). Przydatne do porównania polskiego nazewnictwa jednostki matczyno-płodowo-łożyskowej.
+6. [Uniwersytet Komeńskiego w Bratysławie – Vybrané kapitoly zo všeobecnej a špeciálnej klinickej farmakológie a farmakoterapie pre farmaceutov](https://dspace.uniba.sk/xmlui/bitstream/handle/123456789/250/FAF_MKkol_klin_farm.pdf?sequence=1#page=22), Słowacja, słowacki, materiał akademicki około 2021–2022 r. Rozdział o funkcjonowaniu łożyska ułatwia rozróżnienie wymiany między matką a płodem oraz obu krążeń. Materiał nie służy do ustalania farmakoterapii w ciąży.
+7. [Medirex – Newslab, 2012](https://static.medirex.sk/storage/app/media/uploaded-files/newslab_2012.pdf#page=35), Słowacja, słowacki, publikacja branżowa laboratorium. Historyczny opis tworzenia estriolu w jednostce płodowo-łożyskowej; nie traktujemy części o badaniach przesiewowych jako aktualnych wytycznych.
+8. [Lecture on Feto-Placental Unit & Placental Hormones Explained | MBBS | TSMC, dr Dipak Kumar Dhar (YouTube, około 2026 r.)](https://www.youtube.com/watch?v=M5rPWSvLXW8), materiał wykładowy powiązany z edukacją MBBS. Opisuje m.in. rolę wątroby płodu w tworzeniu E3. Język samego nagrania niepotwierdzony. Nie należy utożsamiać wykładu z konsultacją kliniczną.
+9. [Placenta Part 3 – Functions of placenta – MedicoVisual (YouTube, około 2021 r.)](https://www.youtube.com/watch?v=LDyQ_PRqEbI), angielski według opisu, materiał edukacji medycznej. W opisie znajduje się rozdział o tworzeniu estrogenów i progesteronu. Służy porównaniu wyjaśnień graficznych z [1,2], nie podejmowaniu decyzji dotyczących ciąży.
+
+**Zadanie medialne:** wybierz opis w języku polskim i drugi w języku czeskim, słowackim albo angielskim. Wypisz miejsca tworzenia wybranych etapów szlaku i porównaj je z własnym schematem. Jeżeli zdanie mówi wyłącznie o miejscu powstawania produktu końcowego, zaznacz, że nie opisuje automatycznie całego szlaku. W materiale wideo odszukaj przedstawienie roli łożyska i sprawdź, czy odróżniono dostawę prekursora i ostatni etap przemiany. Popularność materiału nie zastępuje źródła naukowego ani aktualnych zaleceń. Inne regiony pozostawiono do kolejnych lekcji, gdy uda się potwierdzić adekwatne źródła; nie kopiujemy chronionych nagrań i ilustracji.
+
+### 27.9. 💡 Podsumowanie praktyczne
+
+Fizjologia układu dokrewnego wymaga myślenia o powiązaniach między tkankami. Nawet proste pytanie o pochodzenie hormonu może dotyczyć kilku etapów: dostarczenia substratu, przekształcenia pośredniego, powstania produktu i jego pojawienia się w krążeniu. Jednostka płodowo-łożyskowa dobrze ilustruje ten podział funkcji. Ustalenie miejsca pomiaru nie ustala automatycznie miejsca wszystkich wcześniejszych przemian, a jednakowa wartość produktu końcowego nie wskazuje jednej możliwej przyczyny. To ogólna kompetencja przydatna przy dalszej nauce osi hormonalnych, niezależnie od tego, którego narządu dotyczy kolejna lekcja.
+
