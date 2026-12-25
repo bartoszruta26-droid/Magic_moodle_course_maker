@@ -2134,7 +2134,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.11. Praktyczne ćwiczenia rozwijania postaw zgodnych z darami
 - Plik: `37_11_praktyczne_cwiczenia_rozwijania_postaw_zgodnych_z_darami.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (558 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](37_11_praktyczne_cwiczenia_rozwijania_postaw_zgodnych_z_darami.md)
 
 ### Rozdział 38. Charyzmaty i służba wspólnocie
 - Plik: `38_00_charyzmaty_i_sluzba_wspolnocie.md`
