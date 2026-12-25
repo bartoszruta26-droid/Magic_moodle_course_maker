@@ -307,6 +307,92 @@ Najważniejsze ograniczenia:
 9. U osób po operacjach lub terapii hormonalnej interpretacja wymaga uwzględnienia historii leczenia.
 10. Samodzielna ocena przez pacjenta lub opiekuna może być pomocna w edukacji, ale nie zastępuje profesjonalnej oceny klinicznej, jeżeli istnieje wskazanie do badania.
 
+#### 5.6.1. 📊 Osobne osie obserwacji i przedział możliwej zmiany kategorii – warsztat dokumentacyjny
+
+**Cele i bezpieczeństwo.** Po wykonaniu warsztatu uczestnik odróżnia status w pojedynczej chwili od chwili przejścia między kategoriami, zmianę kategorii od biologicznego tempa procesu, a zbieżność symbolicznych stopni od współbieżności ich przejść. Rozpoznaje sytuacje, w których zapis nie pozwala określić kolejności zdarzeń. Nie prowadzi badań u rzeczywistych osób, nie ocenia własnego ani cudzego dojrzewania, nie wykorzystuje fotografii, nie wykonuje jakichkolwiek manewrów ani pomiarów anatomicznych. Wszystkie karty mają wyłącznie fikcyjne symbole X i Y oraz dowolne jednostki czasu. Nie zawierają wieku, płci ani cech fizycznych rzeczywistej osoby. Nie stanowią norm, kryteriów diagnostycznych ani zaleceń. Przy rzeczywistych pytaniach zdrowotnych potrzebna jest właściwa opieka specjalistyczna; warsztat nie nadaje uprawnień klinicznych.
+
+##### Dlaczego jeden numer nie wystarcza
+
+Opis dojrzewania somatycznego obejmuje różne cechy; ich kategorie mogą zmieniać się we własnym rytmie. W rozdziale wyróżniono gonadarche, czyli proces powiązany z aktywnością osi podwzgórze–przysadka–gonady, oraz adrenarche, związane z dojrzewaniem czynności androgenowej nadnerczy. Rozdzielność mechanizmów tłumaczy, dlaczego dane z jednej cechy nie są pełnym zastępnikiem danych o innej. Wskaźnik morfologiczny, relacja o obserwacji, wynik oznaczenia hormonu i oszacowanie dynamiki czasu nie mówią dokładnie o tym samym. Bieżące stężenie hormonu może być zmienne, natomiast obserwowana kategoria opisuje stan uchwycony w konkretnej chwili; sam zapis porządkowy nie stanowi pomiaru stężenia.
+
+W naukowym opisie dojrzewania wyróżnia się stan w chwili obserwacji, czas osiągnięcia wybranego etapu, tempo kolejnych zmian i ich wzajemną synchronizację. Badania podłużne w populacjach, np. duńskiej i australijskiej, uwzględniają wielokrotne obserwacje, często o różnych odstępach, i wykorzystują wyspecjalizowane modele statystyczne. Wyniki tych badań nie są gotowym przelicznikiem dla pojedynczej osoby ani wskazaniem do wykonywania badania. W warsztacie wykorzystujemy tylko podstawową zasadę logiczną: to, co zaobserwowano w odstępach, nie opisuje automatycznie całej historii między nimi.
+
+Numer stopnia porządkowego wyznacza kolejność kategorii w obrębie jednej zdefiniowanej skali. Nie określa jednostki czasu, stężenia, objętości ani intensywności biologicznego procesu. Różnica pomiędzy X1 i X2 nie musi reprezentować takiej samej zmiany jak pomiędzy X3 i X4. X2 i Y2 mają wspólną cyfrę, lecz reprezentują dwie definicje. Nie należy dodawać ich do 4, uśredniać do 2 ani podstawiać jednej do drugiej bez uzasadnienia walidacją określonej miary. W modelu naukowym można zdefiniować wyraźnie określony indeks, ale same etykiety nie stają się przez to jednostkami fizjologii. Nasz warsztat nie konstruuje takiego indeksu.
+
+##### 📅 Chwila obserwacji a chwila wejścia do kategorii
+
+Wyobraź sobie fikcyjny strumień kart X, w którym w chwili t=4 zapisano X1, a w chwili t=10 X2. W projekcie papierowym załóżmy, że zmiana jest jednokierunkowa, identyfikatory są poprawne i źródła porównywalne. Wiadomo, że przejście do kategorii drugiej nastąpiło **po chwili 4 i najpóźniej w chwili 10**. Zapis (4, 10] oznacza właśnie taki przedział. Lewy nawias jest otwarty, bo w chwili 4 jeszcze obowiązywał pierwszy stan; prawy nawias jest domknięty, gdyż w chwili 10 drugi stan został już odnotowany. Rozpiętość tego przedziału wynosi 6 jednostek czasu, ale nie jest czasem trwania samej zmiany. Nie ustalamy chwili 7 jako obserwacji; jest jedynie środkiem przedziału, który ktoś mógłby przyjąć w uproszczonym modelu z osobno uzasadnionymi założeniami.
+
+Jeżeli w t=4 widnieje X1, a w t=10 X3, przy tych samych abstrakcyjnych założeniach wejścia w X2 i X3 mieszczą się w (4, 10]. Nie wiadomo, jak długo utrzymywał się X2 i czy w ogóle został rzeczywiście obserwowany. Karta X3 nie oznacza zarejestrowania X2. Badanie, w którym często pojawiają się przerwy, może rejestrować większe skoki kategorii niż badanie z częstymi kartami, nawet jeśli model leżący u podstaw jest identyczny. Zapis „skok o dwa numery” jest poprawnym opisem kart, ale nie przesądza o przyspieszeniu procesu. Różnicę numerów podzieloną przez czas można nazwać zmianą kodu na jednostkę czasu; nie jest ona pomiarem fizjologicznego tempa.
+
+Pierwsza karta X2 w chwili t=0 nie oznacza, że w tym momencie nastąpiło przejście. Jeśli wcześniejsze dane nie istnieją, uzyskano wyłącznie granicę prawą. Gdy ostatnią znaną kartą jest X1 w chwili 12, przejście do X2 nie jest udokumentowane w oknie; w jednokierunkowym modelu można stwierdzić, że nie zaszło najpóźniej do 12, lecz nie wolno wnioskować, że nie nastąpi nigdy. To odrębne przypadki od braku danych w środku okna. Jeśli pojawiają się niezgodne wpisy X3, następnie X2, nie naprawiamy ich automatycznie przez wymuszenie monotoniczności. W prawdziwych materiałach nieporównywalność źródeł, kontekstu lub oceniających może wpływać na kategorie. Warsztat zatrzymuje analizę tej pary i zachowuje oba wpisy, bez interpretacji zdrowotnej.
+
+##### 🔎 Kolejność przejść między osiami: warunek rozłączności
+
+Aby powiedzieć, że w prostym modelu X zmieniła kategorię wcześniej niż Y, potrzebujemy przedziałów czasowych odnoszących się do tego samego zegara i odpowiedniej jednostki analizy. Jeśli X przechodzi w (1, 4], a Y w (4, 8], to każde możliwe przejście X następuje nie później niż 4, a Y później niż 4. Możemy wnioskować o ścisłej kolejności zdarzeń w modelu. Jeśli natomiast przedziały to (1, 6] oraz (4, 8], mają wspólny fragment od czasu większego niż 4 do 6 włącznie. Współbieżność, wcześniejsze X lub wcześniejsze Y mogą być zgodne z kartami. Przecięcie przedziałów mówi jedynie, że synchronia może być możliwa; nie dowodzi jej.
+
+Jednoczesny stan X2/Y2 w dniu 8 i jednakowe numery kategorii nie dostarczają osobno informacji o kolejności przejść. Współwystępowanie na jednej karcie jest obserwacją stanu; synchronizacja zmian to pytanie o zdarzenia w czasie. Jeśli jedna oś jest nieoceniona, wpisujemy brak, a nie pierwszy stopień. Nieocenienie obejmuje wiele możliwych przyczyn, również brak zgody, niewystarczającą dokumentację albo inny uzasadniony zakres oceny. Nie tworzy to przesłanki do oceniania osoby; wybór zakresu i prywatność mają pierwszeństwo przed kompletnością tabeli.
+
+```mermaid
+flowchart TD
+A[Osobne kategorie X i Y z datami] --> B{Porównywalne źródło i oś}
+B -->|Nie| C[Zachowaj brak lub rozbieżność]
+B -->|Tak| D{Czy etap poprzedni i następny znane}
+D -->|Tak| E[Przedział możliwego przejścia]
+D -->|Nie| F[Granica jednostronna lub brak]
+E --> G{Przedziały dwóch osi rozłączne}
+G -->|Tak| H[Możliwa kolejność w modelu]
+G -->|Nie| I[Kolejność nierozstrzygnięta]
+C --> J[Opis bez diagnozy]
+F --> J
+H --> J
+I --> J
+```
+
+**Alternatywa tekstowa:** zapisz datowane kategorie osobno. Sprawdź porównywalność źródeł. Jeżeli obie granice są znane, wyznacz przedział możliwej zmiany; jeśli nie, pozostaw granicę jednostronną albo brak. Rozłączne przedziały mogą określić kolejność, nakładające się nie rozstrzygają jej. Wszystkie ścieżki kończą się neutralnym opisem bez rozpoznania.
+
+##### 🧩 Rozwiązany przykład
+
+| Chwila | Karta A: X | Karta A: Y | Karta B: X | Karta B: Y |
+|---:|---|---|---|---|
+| 0 | X1 | Y1 | X1 | Y1 |
+| 4 | X2 | Y1 | brak | Y1 |
+| 8 | X2 | Y2 | X2 | Y2 |
+| 12 | X3 | Y2 | X3 | Y2 |
+
+Dla A pierwsze przejście X mieści się w (0, 4], a pierwsze przejście Y w (4, 8]. Wiemy, że X wcześniej niż Y przekroczyła umownie wybraną granicę pierwszej i drugiej kategorii. To nie jest twierdzenie o wcześniejszym rozpoczęciu procesu biologicznego; nie ustaliliśmy początku zmian ciągłych. Następne przejście X mieści się w (8, 12]. Dla Y nie ma na kartach wejścia do trzeciej kategorii. W chwili 8 są dwa jednakowe kody liczbowe, jednak nie dowodzą jednoczesności przejść. W chwili 12 kody różnią się o jeden; nie można przełożyć tego na jednostkę stężenia ani czasu.
+
+Dla B brak karty X w chwili 4 rozszerza przedział pierwszego przejścia do (0, 8], który częściowo pokrywa się z (4, 8] osi Y. Kolejność jest więc nierozstrzygnięta mimo identycznego stanu końcowego obu zestawów. Odmienność informacji wynika tu wyłącznie ze sposobu dokumentowania. Żaden wynik nie uzasadnia wniosku o przyczynie, prawidłowości, nieprawidłowości ani rokowaniu. Zapis: „W A kolejność dwóch wybranych symbolicznych przejść jest wyznaczona w modelu; w B nakładające się przedziały nie pozwalają jej określić. W obu brak dokładnych czasów wejścia do kategorii. Źródłem jest symulowana tabela”.
+
+##### ✍️ Ćwiczenia samodzielne
+
+1. Karta C: t=0: X1/Y1; t=3: X1/Y2; t=6: X2/Y2. Zapisz oba przedziały pierwszego przejścia. Czy kolejność jest ustalona? Czy w t=6 wiemy, ile czasu trwał stan X2?
+2. Karta D: t=0: brak X/Y2; t=5: X2/Y2; t=9: X3/Y3. Odróżnij przedział dwustronny dla przejścia do kategorii trzeciej od jednostronnej informacji o drugim stopniu Y. Czy X rzeczywiście weszło do kategorii drugiej dokładnie w t=5?
+3. Karta E: dla X w t=2 widnieje X1 i w t=10 X3, bez pośrednich kart. W t=6 dostępny jest tylko zapis Y2. Uzasadnij, czego nie wolno wpisać w pustym wierszu X. Wybierz neutralny wpis do tabeli.
+4. Dwie fikcyjne osie mają symbole X2 i Y4. Ktoś wpisał średnią 3 jako „ogólny poziom”. Wyjaśnij, dlaczego nie jest to wystarczająco określona miara; podaj alternatywny zapis.
+5. Ostatnie dwie karty F dla tej samej osi zawierają X3 z etykietą źródło U i X2 ze źródła V. Nie znamy zasad zgodności obu źródeł. Napisz dwa zdania oddzielające zaobserwowaną rozbieżność od wnioskowania.
+6. Sporządź krótkie notatki dla A i B, które osoba prowadząca mogłaby odczytać bez tabeli. Każda zawiera osobne osie, przedział zmiany, przyczynę niepewności (jeśli występuje) i granicę wniosku.
+
+##### ✅ Klucz i rubryka
+
+1. Y: (0, 3]; X: (3, 6]. W modelu Y wcześniej niż X. W t=6 X2 jest znane jako stan, a czas jego trwania od wejścia nie jest dokładnie znany.
+2. Dla X wejście do X3 w (5, 9], dla Y do Y3 również w (5, 9]. Y2 był obecny już w t=0, co wyznacza najwyżej granicę prawą dla wcześniejszego przejścia. X2 znane najpóźniej w t=5, bez lewej granicy. Nie dowodzi to zmiany dokładnie w t=5. Nie ma podstaw do kolejności zmian do trzecich kategorii.
+3. Nie wpisujemy X2 w t=6; przy założeniu jednokierunkowości X mogło wówczas być na jednym z kilku etapów. Wpis: „brak X w t=6; dwa przejścia ograniczone jedynie przedziałem (2, 10]”. Nie kopiujemy Y2 i nie konstruujemy interpolowanej wartości.
+4. „X2 oraz Y4; dwie skale porządkowe” jest przejrzystą odpowiedzią. Średnia liczb etykiet jest obliczalna formalnie, ale nie ma określonej interpretacji biologicznej ani zwalidowanej jednostki. Nie wynika z niej ogólny poziom.
+5. „Odnotowano X3 w źródle U i X2 w V; porównywalności nie ustalono. Nie wnioskujemy o cofaniu procesu wyłącznie z tych zapisów.” Można wskazać potrzebę ustalenia definicji obu źródeł w ćwiczeniu z dokumentami, nie ponawiania realnego badania.
+6. Odpowiedź powinna podać dla A rozłączne przedziały, a dla B nakładające się, oraz zaznaczyć, że w obu dokładne czasy są nieustalone.
+
+Rubryka, maksymalnie 12 punktów: za każde zadanie jeden punkt za wynik i jeden za uzasadnienie. Pełne zaliczenie wymaga zachowania statusu braku, rozłączenia osi i braku rozpoznania. Jeśli uczestnik użyje rzeczywistych danych lub zacznie proponować badanie, prowadzący zatrzymuje ćwiczenie i kieruje do fikcyjnej wersji; wynik nie znosi warunku bezpieczeństwa. Prowadzący może udostępnić tekstową tabelę do odczytu, większy druk lub alternatywę bez kolorów. Oceniana jest poprawność rozumowania, nie szybkość ani możliwość ujawniania osobistych informacji.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+- Pediatric Endocrine Society, USA, 17.06.2020, [Premature Adrenarche](https://pedsendo.org/patient-resource/premature-adrenarche/), angielski, materiał towarzystwa dla rodzin. Uzasadnia rozróżnienie sygnałów oddzielnych procesów hormonalnych; nie przenosimy wskazań czy progów do ćwiczenia.
+- Duńskie badanie kohortowe, [Characteristics of Puberty in a Population-Based Sample of Danish Adolescents](https://pubmed.ncbi.nlm.nih.gov/38127018/), 2023/2024, angielski, publikacja pierwotna. W abstrakcie uwzględniono obserwacje przedziałowo cenzurowane i modelowanie synchronizacji; źródło metodologiczne, nie norma dla uczestnika.
+- Australijskie badanie kohortowe, [Characterization of Puberty in an Australian Population-Based Cohort Study](https://pubmed.ncbi.nlm.nih.gov/37815771/), 2023/2024, angielski, badanie podłużne. Przydatne dla rozróżnienia czasu wybranego stadium, tempa i synchronii na poziomie badań.
+- Nemours KidsHealth, USA, 03.03.2015, [What Boys Want to Know About Puberty](https://www.youtube.com/watch?v=RJtbLfJ_kRk), publiczne anglojęzyczne wideo, źródło pomocnicze do refleksji nad zrozumiałym językiem edukacyjnym. Zweryfikowano autora, datę i publiczny opis, nie odtwarzano filmu ani nie oceniano pełnej treści. Nie kopiujemy materiału, nie wymagamy jego odtworzenia ani nie traktujemy jako wytycznych klinicznych. Innych regionalnych linków o tym konkretnym zagadnieniu nie dodano bez weryfikacji.
+
+**Zapamiętaj:** dwie osie pozostają dwiema osiami, a moment wpisu jest granicą informacji, nie datą przejścia. Model przedziałowy umożliwia przejrzyste określenie tego, co wiemy z kart, bez pozorowania pomiaru klinicznego.
+
 ---
 
 ## 6. Ocena owłosienia i cech androgenizacji
