@@ -1874,7 +1874,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.5. Chrzest dziecka i chrzest osoby dorosłej
 - Plik: `32_05_chrzest_dziecka_i_chrzest_osoby_doroslej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_05_chrzest_dziecka_i_chrzest_osoby_doroslej.md)
 
 #### 32.6. Zasady przygotowania katechumena
 - Plik: `32_06_zasady_przygotowania_katechumena.md`
