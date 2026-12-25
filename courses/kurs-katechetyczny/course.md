@@ -5098,7 +5098,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.5. Forma kanoniczna
 - Plik: `90_05_forma_kanoniczna.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_05_forma_kanoniczna.md)
 
 #### 90.6. Małżeństwa mieszane
 - Plik: `90_06_malzenstwa_mieszane.md`
