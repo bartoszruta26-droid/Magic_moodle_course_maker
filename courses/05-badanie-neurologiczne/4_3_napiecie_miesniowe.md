@@ -179,6 +179,102 @@ Opór bierny zależy także od:
 
 Dlatego skala oparta wyłącznie na odczuwanym oporze nie pozwala w pełni rozdzielić komponenty nerwowej i nie-neuronalnej.
 
+#### 🧮 3.11.A. Pracownia wieloskładnikowego oporu: wynik całkowity nie ujawnia mechanizmu
+
+**Cele:** uczestnik potrafi odróżnić obserwowaną cechę oporu od mechanizmów, które mogą się do niej przyczyniać, pokazać na kartach modelowych kilka różnych rozkładów tego samego wyniku, rozpoznać ograniczenie porównania w różnych warunkach i sformułować neutralną informację. Czas przewidziany: około 55 minut. Korzystamy z papierowych tabel i fikcyjnych liczb bez jednostek fizycznych lub medycznych. Nie wykonujemy ruchów biernych i czynnych, nie rozciągamy mięśni, nie oceniamy odruchów, nie używamy urządzeń, siłomierzy ani elektrod, nie próbujemy rozdzielać składowych u ludzi i nie stosujemy rzeczywistych skal klinicznych. Model nie jest algorytmem diagnozy, leczenia lub doboru rehabilitacji.
+
+##### 1. Obserwacja oporu a jego wyjaśnianie
+
+W opisie napięcia mięśniowego należy rozróżniać cechę rejestrowaną przez osobę badającą od mechanizmu fizjologicznego, który miałby ją wyjaśnić. Spastyczność w klasycznym ujęciu wiąże się z zależnym od prędkości nasileniem odpowiedzi odruchowej na rozciąganie jako jednym z elementów zespołu uszkodzenia górnego neuronu ruchowego. Zwiększony opór może jednak obejmować również właściwości mechaniczne tkanek. Nie każda obserwacja zwiększonego oporu jest więc samodzielnym dowodem obecności określonego mechanizmu odruchowego, a brak jednej cechy nie stanowi dowodu, że inne elementy funkcjonowania są prawidłowe.
+
+Na poziomie pojęciowym rozróżniamy sprężystość, czyli zależność reakcji materiału od jego odkształcenia, oraz lepkość, czyli zjawiska związane z zależnością reakcji od sposobu i czasu zmiany. Tkanka biologiczna nie jest idealną sprężyną ani jednorodną cieczą. Właściwości zależą od wielu czynników, m.in. struktury mięśnia, ścięgien i tkanek otaczających staw, przebywania w określonym położeniu, wcześniejszej aktywności czy zmiany stanu klinicznego. Odrębnie należy rozpatrywać udział zjawisk nerwowych, w tym aktywności odruchowej i aktywności dowolnej. Bez kwalifikacji i odpowiednich danych nie przypisujemy udziału poszczególnych mechanizmów.
+
+Badania oryginalne dotyczące ilościowych modeli oporu, takie jak prace Pisano i współpracowników (2000) oraz późniejsze opracowania modeli biomechanicznych, pokazują, że badacze starają się rozpatrywać różne składowe zamiast utożsamiać pojedynczy wynik z jednym mechanizmem. Takie badania wymagają określonych metod i walidacji. Nie można przenosić ich wniosków automatycznie na dowolną osobę, kończynę lub metodę. Przed wykorzystaniem w klinice trzeba oprzeć się na aktualnych zasadach i kompetentnej ocenie. Wytyczne NICE dotyczące rehabilitacji po udarze ujmują napięcie mięśniowe w szerszej ocenie funkcji i potrzeb osoby. W pracowni nie odtwarzamy metod badawczych, lecz badamy ograniczenie prostego rozumowania na abstrakcyjnych liczbach.
+
+##### 2. 🔎 Przykład rozwiązany: trzy składowe, jedna suma
+
+Wyobraźmy sobie trzy kolorowe kolumny umownych wartości A, B i C. Zapis S oznacza sumę liczby żetonów przyporządkowanych kolumnom. Powstał wyłącznie jako narzędzie do nauki identyfikowalności. A, B i C nie reprezentują mierzalnych udziałów fizjologicznych; nie odpowiadają konkretnej składowej nerwowej, tkankowej ani klinicznemu oporowi. Wszystkie są nieujemnymi liczbami całkowitymi, S=A+B+C.
+
+| Karta | A | B | C | S |
+|---|---:|---:|---:|---:|
+| P | 7 | 1 | 2 | 10 |
+| Q | 2 | 6 | 2 | 10 |
+| R | 3 | 3 | 4 | 10 |
+
+Wszystkie trzy karty mają wynik całkowity 10. Ich rozkłady są wyraźnie odmienne. Gdy obserwator ma tylko S, nie może określić, która z kart znajduje się w kopercie. Na podstawie wartości 10 nie można uznać, że A dominuje. Suma jest zgodna z wieloma możliwościami, w tym z innymi zestawami niewymienionymi w tabeli. Oznacza to, że informacja o sumie nie pozwala ustalić wszystkich jej składowych. S musi być opisywane jako suma określonych punktów modelowych, nie jako bezpośrednia obserwacja konkretnego mechanizmu.
+
+Obliczmy teraz różnice między P i Q. A zmienia się z 7 na 2, czyli o −5, B z 1 na 6, czyli o +5, C pozostaje 2. Różnice poszczególnych składowych znoszą się w sumie. Wniosek „S nie uległo zmianie” jest poprawny arytmetycznie. Wniosek „żadna ze składowych nie uległa zmianie” jest fałszywy. W praktyce dydaktycznej ta różnica pomaga wyjaśnić, dlaczego identyczna kategoria opisu nie odpowiada automatycznie identycznemu mechanizmowi. Nie wynika z niej jednak, że rzeczywisty opór jest liniową sumą trzech składników ani że można je rozdzielić przez odejmowanie dwóch wyników klinicznych.
+
+To samo dotyczy zmiany S. Gdy porównamy karty S1=(5,2,1) oraz S2=(6,3,1), suma rośnie z 8 do 10. Inną kartą z sumą 10 może być S3=(5,2,3). Zmiana łączna o +2 w modelu może powstać z odmiennych zmian składowych. Bez obserwacji odpowiednich danych nie wolno wybrać jednej interpretacji jedynie dlatego, że pasuje do wcześniej przyjętego wyjaśnienia.
+
+##### 3. Warunki porównania i pomiar niepełny
+
+W drugim przykładzie każda karta ma również etykietę warunku W1 lub W2. Nie są to prędkości ruchu, ustawienia przyrządu, pozycje kończyn ani parametry kliniczne. To po prostu nazwy dwóch fikcyjnych rodzajów tabel. Wiemy, że zasada sumowania jest identyczna, lecz nie zakładamy, że składowe muszą pozostawać stałe przy przejściu między warunkami.
+
+| Karta | Warunek | A | B | C | S |
+|---|---|---:|---:|---:|---:|
+| X1 | W1 | 4 | 2 | 1 | 7 |
+| X2 | W2 | 4 | 5 | 1 | 10 |
+| Y1 | W1 | ? | ? | ? | 7 |
+| Y2 | W2 | ? | ? | ? | 10 |
+
+Dla X1 i X2 wszystkie dane są dostępne, więc można wyliczyć, że w modelu A i C nie zmieniają się, a B wzrasta o trzy. Dla Y1 i Y2 dostępne są wyłącznie sumy. Widać, że różnica wynosi +3, natomiast nie można jej przypisać do B. Uczestnik, który uznałby, że Y ma taki sam rozkład jak X, przeniósłby znane informacje z jednego obiektu na inny. Istnieje wiele możliwych zestawów składowych zgodnych z Y1 i Y2. Mogą zmienić się wszystkie trzy lub tylko niektóre. Sama zgodność sum i warunku nie rozstrzyga tej kwestii.
+
+Przykład ma znaczenie dla czytania literatury: podobne wartości całkowitego parametru w różnych grupach lub przy różnych warunkach nie stanowią dowodu zgodności mechanizmów. Jeśli porównania badawcze opierają się na różnych protokołach, urządzeniach lub definicjach, należy uwzględnić te różnice w interpretacji. W rzeczywistej opiece odpowiedni specjalista ocenia, czy zebrano wystarczające dane i czy istnieje potrzeba dalszej oceny. Nie próbujemy jej wykonywać na podstawie modelu.
+
+Załóżmy, że pojawia się karta Z: A=5, B nieznane, C=2. Nie można obliczyć dokładnej sumy. Możemy wskazać minimalną sumę 7 w umownym modelu, ponieważ przyjęliśmy nieujemne liczby całkowite. Gdyby dodatkowo wiadomo było, że S=11, wówczas dałoby się uzupełnić B=4 zgodnie z równaniem modelowym. Jest to arytmetyczne uzupełnienie zdefiniowanego systemu, nie rozpoznanie składowej biologicznej. W prawdziwej fizjologii zależności mogą być inne, nieliniowe i niepełne. Nie wolno przypisywać liczb klinicznych według tych kart.
+
+~~~mermaid
+flowchart TD
+ A["Odczytaj sumę i zakres modelu"] --> B{"Znane składowe?"}
+ B -->|"Nie"| C["Nazwij niewiadome"]
+ B -->|"Tak"| D["Sprawdź każdą składową"]
+ D --> E{"Porównywalny warunek?"}
+ E -->|"Tak"| F["Oblicz zmiany składowych i sumy"]
+ E -->|"Nie"| G["Nazwij różnicę warunków"]
+ C --> H["Nie przypisuj mechanizmu"]
+ G --> H
+ F --> H
+ H --> I["Opis tylko w zakresie modelu"]
+~~~
+
+**Alternatywa tekstowa:** sprawdź, co podano o sumie, składowych i warunku; oblicz wyłącznie wielkości zdefiniowane w modelu, zachowaj braki oraz unikaj wniosku o mechanizmie rzeczywistego oporu.
+
+##### 4. ✏️ Samodzielna praktyka
+
+**A.** Karta U ma składowe 6, 2 i 3, karta V ma 4, 5 i 2. Oblicz obie sumy i podaj różnice poszczególnych składowych od U do V. Co można powiedzieć o wyniku całkowitym? Czy wszystkie składowe pozostały takie same?
+
+**B.** Dwie karty mają wyłącznie wartości S=9 i S=12. Zbuduj po dwa możliwe zestawy składowych przed i po, pokazując, że różnica całkowita +3 może powstać dwiema drogami. Wymień, czego nie można ustalić z samych sum.
+
+**C.** Obiekt W ma pełne składowe A=3, B=5, C=2 w warunku W1. Obiekt Z w warunku W2 ma A=3, B=?, C=2 i nie podano sumy. Podaj sumę pierwszej karty i minimalną możliwą sumę drugiej w modelu liczb nieujemnych. Co pozwoliłoby ustalić brakujący B wyłącznie w tym modelu? Czy można przenieść B z W1 do W2 bez ustalenia, że jest to ten sam obiekt i warunek?
+
+**D.** Fikcyjna notatka brzmi „Suma zwiększyła się o trzy, więc zwiększył się dokładnie o trzy składnik odruchowy, a stan kliniczny na pewno się pogorszył”. Zapisz poprawiony opis w trzech zdaniach, informując o modelu, braku rozdzielenia składowych i granicy wniosków. Nie proponuj procedury. W rzeczywistym przypadku nagłego pogorszenia funkcjonowania lub ciężkich objawów potrzebna jest pilna odpowiednia pomoc, nie zastosowanie kart matematycznych.
+
+##### 5. Klucz oraz rubryka
+
+**A.** Obie sumy wynoszą 11. Zmiany A=−2, B=+3, C=−1, razem zero. Wynik całkowity się nie zmienił, składowe tak. **B.** Przykład pierwszej drogi: (3,3,3)→(6,3,3). Drugiej: (3,3,3)→(3,4,5). Obie mają sumy 9→12, lecz różnią się rozkładem zmian. Z samych sum nie znamy składowych ani przyczyny. **C.** W: 10, Z: minimum 5. Z podaną sumą S i dwoma składowymi można w modelu ustalić B=S−5. Nie można przypisać B=5 na podstawie obiektu W ani dokonać wniosku o realnym mechanizmie tkankowym. **D.** „Wartość całkowita S w dwóch fikcyjnych zapisach różni się o trzy punkty modelowe. Nie ustalono zmian poszczególnych składowych, więc nie przypisujemy różnicy jednemu z nich. Model nie pozwala ocenić stanu osoby ani rozpoznać mechanizmu odruchowego.” Inne równoważne sformułowania są dopuszczalne.
+
+| Kryterium | Pkt |
+|---|---:|
+| A: sumy, różnice i wniosek | 3 |
+| B: dwa zestawy i granica identyfikowalności | 3 |
+| C: brak, minimalna suma, warunki uzupełnienia | 3 |
+| D: neutralny opis, zakres i bezpieczeństwo | 3 |
+
+Maksimum 12 pkt, proponowany próg 9 pkt. Błąd krytyczny to przypisanie modelowi znaczenia diagnostycznego, zalecanie rozciągania lub innych rzeczywistych manewrów w ramach ćwiczenia, ignorowanie alarmowych objawów. Wymaga poprawy niezależnie od sumy. Zaliczenie jest wyłącznie edukacyjne.
+
+##### 6. 🌍 Źródła i słownik do warsztatu
+
+- [Pisano i wsp., Quantitative measures of spasticity in post-stroke patients](https://pubmed.ncbi.nlm.nih.gov/10825708/) — Włochy, angielski, 2000, badanie oryginalne; pytanie o różne składowe oporu, nie instrukcja.
+- [Validation of a new biomechanical model to measure muscle tone in spastic muscles](https://pubmed.ncbi.nlm.nih.gov/21490269/) — badanie oryginalne, 2011, angielski; uzasadnienie niezależnego rozpatrywania elementów modelowych.
+- [NICE NG236: Stroke rehabilitation in adults](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) — Wielka Brytania, angielski, 2023; szeroka ocena funkcji i potrzeb.
+- 🎬 [American Stroke Association: Topic 7, Managing Spasticity Post-Stroke](https://www.stroke.org/en/help-and-support/support-group-leader-resources/lesson-modules/managing-spasticity-post-stroke) — USA, angielski; materiał edukacyjny, dostępny także [w nagraniu](https://www.youtube.com/watch?v=ldCW3UYRPFQ). Korzystamy wyłącznie z opisu celu materiału, nie wykonujemy przedstawionych czynności.
+- [World Stroke Academy: webinar 11.10.2022](https://www.world-stroke.org/what-we-do/education-and-research/education/webinars/wsa-webinar-effective-management-of-post-stroke-spasticity) — międzynarodowy, angielski; wypowiedzi uczestników z Portugalii, Kanady i USA, ujawnione finansowanie edukacyjne. Materiał pomocniczy, nie zastępuje niezależnych wytycznych.
+
+Linki potwierdzono wyszukiwaniem 25.12.2026. Nagrania nie zostały pobrane, skopiowane ani transkrybowane. Nie dodano niezweryfikowanych źródeł z pozostałych regionów.
+
+**Słownik:** suma — wynik połączenia liczb według zdefiniowanej reguły; składowa — jeden element modelu; identyfikowalność — możliwość jednoznacznego ustalenia poszukiwanej wartości z danych i założeń; stan nieustalony — brak dostatecznej informacji; porównywalność — zgodność tego, czego dotyczą porównywane wartości. Podsumowanie: znajomość wyniku całkowitego nie jest znajomością wszystkich składowych ani przyczyny jego zmiany.
+
 ## 4. Wzorce nieprawidłowego napięcia – porównanie
 
 | Cecha | Hipotonia | Spastyczność | Sztywność pozapiramidowa | Paratonia | Przykurcz |
