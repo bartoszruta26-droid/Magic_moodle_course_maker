@@ -1,0 +1,71 @@
+::ENDO_14_08_01_cel::Co jest celem oceniania tej pracowni? {
+=Kontrola fikcyjnych danych#Nie oceniamy szybkości ani marki sprzętu
+~Najszybsze kliknięcie#Nie jest celem
+~Ujawnienie potrzeb zdrowotnych#Nie wymagamy danych osobistych
+}
+
+::ENDO_14_08_02_jednostki::Alternatywa A pomija jednostki J i K. Co to oznacza? {
+=Brak istotnej informacji#Nie jest równoważna
+~Pełną równoważność#Brakuje przesłanki
+~Dowód błędu uczestnika#Problem dotyczy materiału
+}
+
+::ENDO_14_08_03_relacja::Jaki opis zachowuje relację B? {
+=Raport R5 ma SY1 i wskazuje O7 z SY2#Wszystkie fakty zachowane
+~Raport ma obraz#Brak identyfikatorów
+~Wybierz niezgodność bez opisu#To podpowiedź zamiast danych
+}
+
+::ENDO_14_08_04_brak::Karta M1 ma wartość nieustaloną. Co zachować? {
+=Brak wartości#Nie wolno go zastąpić zerem
+~Zero#To zmiana danych
+~Wartość M2#Kopiowanie nie uzupełnia informacji
+}
+
+::ENDO_14_08_05_podpowiedz::Co jest wadą tekstu D? {
+=Podaje odpowiedź, która ma być oceniana#Alternatywa powinna zawierać przesłanki
+~Ma dokładne informacje o każdym statusie#Nie zachowuje wszystkich i podpowiada
+~Jest tekstem#Tekst może być równoważny
+}
+
+::ENDO_14_08_06_dostep::Jak traktować próbę bez równoważnego dostępu? {
+=Oznaczyć barierę i udostępnić równoważny wariant#Nie przypisujemy automatycznie zera
+~Przypisać zero za wiedzę#Brak warunków do oceny
+~Usunąć informację o próbie#Należy zachować ślad
+}
+
+::ENDO_14_08_07_proporcja::X: 5 poprawnych na 6 ważnych. Jaka poprawność warunkowa? {
+=Około 83,3 procent#Mianownik to ważne odpowiedzi
+~50 procent#To poprawne względem wszystkich przypisanych
+~60 procent#To ważne względem przypisanych
+}
+
+::ENDO_14_08_08_klasy::Y ma 10 dostępnych prób, 8 ważnych, 6 poprawnych. Ile ważnych niepoprawnych? {
+=2#Osiem minus sześć
+~4#Obejmowałoby brak odpowiedzi
+~10#To wszystkie przypisane
+}
+
+::ENDO_14_08_09_wniosek::Czy wyższa poprawność warunkowa X dowodzi wyższej wiedzy całej grupy? {
+=Nie#Ocena zależy od selekcji ważnych prób
+~Tak, zawsze#Brak podstaw
+~Tak, bo przypisano po 10#To nie wystarcza
+}
+
+::ENDO_14_08_10_identyfikator::Jak ująć poprawioną powtórną próbę tego samego zadania? {
+=Zachować powiązanie i odrębność prób#Nie liczymy dwa razy jednego zadania
+~Zliczyć oba jako dwa niezależne zadania#To podwójne liczenie
+~Usunąć pierwszą barierę z historii#Traci się potrzebną informację
+}
+
+::ENDO_14_08_11_omowienie::Co omawiamy przy niepełnej alternatywie? {
+=Brak danych w materiale i sposób poprawy#Nie obwiniamy uczestnika
+~Rozpoznanie zdrowotne uczestnika#Nie jest celem
+~Wymagany zakup narzędzia#Nie jest potrzebny
+}
+
+::ENDO_14_08_12_prywatnosc::Czy trzeba ujawnić diagnozę, aby skorzystać z tekstowej wersji? {
+=Nie#Prywatność i dostęp nie wymagają tej informacji
+~Tak#To niepotrzebny warunek
+~Tylko w warsztacie endokrynologicznym#Nie ma takiego wymogu w ćwiczeniu
+}
