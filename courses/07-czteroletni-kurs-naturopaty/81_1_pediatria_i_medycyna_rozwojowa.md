@@ -87,6 +87,64 @@ Notatka przekazania: wiek, czas i charakter objawu, potwierdzone fakty, dokument
 
 Rubryka: po 0–4 pkt za poprawność rachunków, rozróżnienie obserwacji od przesiewu, decyzję o pilności, komunikację z rodziną bez stygmatyzacji i respektowanie kompetencji. Błędem krytycznym jest ignorowanie stanu nagłego, przymus, proponowanie nieuprawnionego leczenia lub odraczanie potrzebnej oceny.
 
+
+## 7. Pracownia D. Audyt siatki wzrastania przed interpretacją
+
+Zespół otrzymuje fikcyjne wydruki z kilku wizyt. Celem nie jest obliczanie rozpoznania, lecz eliminowanie błędów dokumentacji. W pierwszej kolejności porównaj daty, wiek oraz jednostki. Następnie sprawdź, czy wszystkie punkty odnoszą się do tego samego wskaźnika. Samo położenie linii na wykresie bez informacji o standardzie referencyjnym nie wystarcza do wyciągnięcia wniosków.
+
+**Materiał graficzny:** [CDC Clinical Growth Charts](https://www.cdc.gov/growthcharts/cdc-charts.htm), National Center for Health Statistics, wykresy amerykańskich populacji referencyjnych, język angielski. Odsyłacz do oficjalnych wykresów, bez kopiowania dokumentów. **Opis alternatywny:** zestawy wykresów zawierają oś wieku, oś mierzonej wielkości oraz linie odpowiadające wybranym centylom. Wybór wskaźnika i populacji odniesienia warunkuje interpretację. Wykresy nie są polskimi zaleceniami klinicznymi. 
+
+| Karta | Dane fikcyjne | Zadanie |
+|---|---|---|
+| A | 12.02: 8,40 kg; 12.03: 8600 g | Ujednolić jednostki, podać różnicę |
+| B | Dwie wartości 85 i 84, brak jednostki | Nie przypisywać centyla |
+| C | W pierwszym raporcie długość leżąca, w drugim wysokość stojąca | Oznaczyć zmianę metody |
+| D | 21 miesięcy, wpis „BMI w normie dorosłego” | Wskazać nieadekwatność interpretacji |
+| E | Dwa pomiary w odstępie 14 dni, masa 10,0 i 10,2 kg | Obliczyć różnicę i odstęp bez diagnozowania |
+
+Klucz: A to 200 g różnicy, E również 200 g; odstępy czasu są różne, dlatego nie utożsamiamy tempa zmian. E ma arytmetyczny przyrost około 14,3 g na dobę, ale to tylko iloraz dwóch zapisów i nie uwzględnia błędu pomiaru ani rzeczywistej dynamiki wzrastania. B wymaga odczytu dokumentacji źródłowej. C wymaga właściwego sposobu porównania. D pokazuje błąd użycia kryteriów dorosłych. CDC w kontekście amerykańskim opisuje zmianę standardu oraz metody pomiaru w wieku 2 lat i przestrzega przed pochopną interpretacją zmiany centyla [7]. Nie przenosimy tej reguły organizacyjnej bezpośrednio na obowiązujące postępowanie w Polsce.
+
+### Karta przekazania nieporównywalnych wyników
+
+Zapisz w notatce: „w dokumentacji stwierdzono dwa wyniki uzyskane różnymi metodami; porównywalność wymaga sprawdzenia przez zespół medyczny”. Nie zmieniaj oryginalnego zapisu na przewidywany wynik. Dodaj datę i rodzaj rozbieżności, następnie zapytaj opiekuna, czy posiada oryginał. Jeżeli występują nowe objawy niepokojące, nie ograniczaj pomocy do kompletowania dokumentów. Nie przekazuj fotografii książeczki przez nieautoryzowany komunikator.
+
+## 8. Pracownia E. Komunikacja o rozwoju bez etykietowania
+
+**Materiał wideo do samodzielnej pracy:** [CDC Program Videos – Learn the Signs. Act Early.](https://www.cdc.gov/act-early/resources/videos.html). Język angielski; wybierz materiał o doświadczeniach rodzin i obserwowaniu rozwoju. Oficjalny odsyłacz, nie kopia filmu; nie pobieramy nagrań dzieci ani ich wizerunków. Nie potwierdzono odtwarzania w Moodle. Opis ćwiczenia pozwala wykonać zadanie bez oglądania filmu.
+
+Zadaniem zespołu jest przygotowanie rozmowy z opiekunem, który obserwuje trudności dziecka w nowych sytuacjach. Najpierw zapytaj, co dziecko potrafi w znanym środowisku. Poproś o opis konkretnego zdarzenia, jego czasu i warunków, nie o diagnozę. Następnie ustal, czy obserwacja jest nowa, powtarzalna, czy dotyczy utraty dotychczasowej umiejętności. Można omówić, jak opiekun przygotuje się do konsultacji, ale nie proponuj testowania dziecka pod presją.
+
+| Sformułowanie nieprawidłowe | Sformułowanie rzeczowe |
+|---|---|
+| „Dziecko jest leniwe” | „Podczas zajęć nie podjęło tej czynności; w domu sytuacja może wyglądać inaczej.” |
+| „Na pewno ma zaburzenie” | „Obserwacja wymaga omówienia z pediatrą; sama nie jest rozpoznaniem.” |
+| „Niech pokaże, że umie” | „Możemy zapytać opiekuna o typowe sytuacje i nie wymuszać zadania.” |
+| „Wystarczy suplement” | „Nie zastępujmy właściwej oceny niesprawdzonym produktem.” |
+
+W parach przeprowadźcie dwie rozmowy po cztery minuty. Druga osoba ma prawo przerwać role w dowolnej chwili. Zapiszcie jedną informację potwierdzoną i jedną niewiadomą, a następnie zaproponujcie następny krok. Nie oceniajcie stylu wychowania rodziny, pochodzenia ani języka domowego. Osoba prowadząca szkolenie powinna zapewnić możliwość udziału pisemnego, a nie wymagać publicznego opowiadania o własnym dziecku.
+
+## 9. Pracownia F. Sześć dodatkowych przypadków
+
+1. **Opiekun ma zestaw wyników bez dat.** Ustal brakujące dane, zachowaj wartości oryginalne. Nie licz średniego tempa zmian bez wspólnego przedziału czasu.
+2. **Rodzice porównują rodzeństwo w innym wieku.** Wyjaśnij potrzebę odpowiedniego odniesienia do wieku i kontekstu. Nie formułuj oceny sprawności na podstawie porównania rodzinnego.
+3. **Przesiew przeprowadzono w obcym języku.** Zgłoś ograniczenia językowe właściwemu specjaliście; zapewnij dostęp do zrozumiałej informacji, nie zmieniaj samodzielnie klucza narzędzia.
+4. **Opiekun zauważył nagłą zmianę zachowania po upadku.** Priorytetem jest odpowiednia medyczna ocena i pilne działanie, jeśli występuje zagrożenie. Nie tłumacz zmiany wyłącznie stresem ani nie zalecaj terapii manualnej.
+5. **Zdjęcie z telefonu ma być „dowodem” zaburzenia postawy.** Nie rozpoznawaj choroby z pojedynczego ujęcia; sprawdź cel konsultacji i ograniczenia perspektywy. Ochrona wizerunku dziecka ma pierwszeństwo.
+6. **Przedsiębiorca proponuje kurs rodzinie zamiast wizyty z powodu utraty umiejętności.** Odmów zastępowania konsultacji ofertą edukacyjną. Zasugeruj szybkie przekazanie informacji właściwemu zespołowi zgodnie z opisanym wcześniej postępowaniem.
+
+Po każdej karcie wypełnij cztery pola: co wiem, czego nie wiem, co mogę zrobić w granicach roli, kto ma wykonać dalszą ocenę. Jeśli w zadaniu występuje zagrożenie, wezwanie pomocy jest nadrzędne wobec notatki.
+
+## 10. Projekt sprawdzianu interaktywnego
+
+Dla przyszłego H5P przygotuj cztery pytania jednokrotnego wyboru z informacją zwrotną. W tej wersji zapisano wyłącznie projekt tekstowy, nie plik H5P.
+
+- Dwie masy 8,40 kg i 8600 g: poprawna różnica 0,2 kg, nie 8591,6 kg. Konwersja do wspólnej jednostki poprzedza obliczenie.
+- Czy jeden brakujący kamień milowy automatycznie rozpoznaje chorobę? Nie; stanowi sygnał wymagający omówienia, a przesiew i diagnoza mają inne procedury.
+- Co zrobić przy utracie wcześniej osiągniętej umiejętności? Zapewnić właściwą konsultację bez odraczania i bez zastępowania jej ćwiczeniami alternatywnymi.
+- Czy amerykańską siatkę można automatycznie traktować jako krajową normę? Nie; trzeba wskazać standard, populację i odpowiednie zalecenia.
+
+Wersja docelowa powinna zawierać przypadki tekstowe, pełne komunikaty odpowiedzi, możliwość obsługi klawiaturą i kontrast zapewniający czytelność. Do zaliczenia nie wykorzystuje się danych rzeczywistych dzieci.
+
 ## Bibliografia
 
 1. WHO. [Child growth standards](https://www.who.int/tools/child-growth-standards).
@@ -95,5 +153,7 @@ Rubryka: po 0–4 pkt za poprawność rachunków, rozróżnienie obserwacji od p
 4. NICE. NG127. [Recommendations for children under 16](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-children-aged-under-16).
 5. NICE. NG143. [Fever in under 5s](https://www.nice.org.uk/guidance/ng143/chapter/Recommendations).
 6. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
+
+7. CDC. [Using WHO Growth Standard Charts](https://www.cdc.gov/growth-chart-training/hcp/using-growth-charts/who-using.html); [Clinical Growth Charts](https://www.cdc.gov/growthcharts/cdc-charts.htm); [Program Videos](https://www.cdc.gov/act-early/resources/videos.html), dostęp 25.12.2026.
 
 Źródła odszukano 24.12.2026. Karty i diagram autorskie; bez powielania kwestionariuszy przesiewowych i bez danych rzeczywistych dzieci. Niezależna recenzja, rozwinięcie modułu i test importu Moodle pozostają otwarte.
