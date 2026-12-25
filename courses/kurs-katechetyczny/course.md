@@ -2446,7 +2446,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 43.14. Służba przy ołtarzu, przygotowanie darów i naczyń liturgicznych
 - Plik: `43_14_sluzba_przy_oltarzu_przygotowanie_darow_i_naczyn_liturgicznych.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+- Status: opracowanie praktyczne (546 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: ministranta księgi – akolity. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](43_14_sluzba_przy_oltarzu_przygotowanie_darow_i_naczyn_liturgicznych.md)
 
 
 #### 43.15. Posługa eucharystyczna ustanowionego akolity i granice kompetencji
