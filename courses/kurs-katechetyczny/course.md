@@ -4939,7 +4939,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 89.8. Gościnność
 - Plik: `89_08_goscinnosc.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (555 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](89_08_goscinnosc.md)
 
 #### 89.9. Ochrona autonomii członków rodziny
 - Plik: `89_09_ochrona_autonomii_czlonkow_rodziny.md`
