@@ -1,0 +1,71 @@
+::ENDO_04_07_01_marker::Który metabolit zwykle służy do oceny stanu zaopatrzenia w witaminę D? {
+=25(OH)D całkowita#Obejmuje zdefiniowane składowe 25-hydroksylowane.
+~1,25(OH)₂D zawsze#Jest odrębnym regulowanym metabolitem.
+~Dwie dowolne wartości średnio#Nie wolno uśredniać różnych analitów.
+}
+
+::ENDO_04_07_02_sklad::Które składniki tworzą zdefiniowaną sumę całkowitej 25(OH)D? {
+=25(OH)D₂ i 25(OH)D₃#Obie składowe dotyczą 25-hydroksywitamin.
+~25(OH)D₃ i 1,25(OH)₂D#Druga wielkość jest innym metabolitem.
+~Dwie różne próbki D₃#Sumowanie różnych próbek nie daje całkowitej wartości jednej.
+}
+
+::ENDO_04_07_03_regulacja::Co wpływa na stężenie 1,25(OH)₂D? {
+=Między innymi PTH, wapń, fosforany i czynność nerek#To regulowany metabolit.
+~Wyłącznie 25(OH)D#Regulacja obejmuje wiele czynników.
+~Wyłącznie jednostka raportu#Jednostka nie reguluje metabolizmu.
+}
+
+::ENDO_04_07_04_suma::P-01: 25(OH)D₂ 8 nmol/l oraz 25(OH)D₃ 62 nmol/l. Jaka jest suma molowa? {
+=70 nmol/l#Jedna próbka i zgodne jednostki.
+~54 nmol/l#Różnica nie jest sumą składników.
+~8 nmol/l#To tylko składowa D₂.
+}
+
+::ENDO_04_07_05_jednostka::Wynik 70 pmol/l odpowiada ilu nmol/l? {
+=0,070 nmol/l#Nanomol obejmuje tysiąc pikomoli.
+~70 nmol/l#Liczbę trzeba podzielić przez tysiąc.
+~70000 nmol/l#Przeliczenie jest w odwrotnym kierunku.
+}
+
+::ENDO_04_07_06_tozsamosc::Czy po przeliczeniu nmol/l można dodać 1,25(OH)₂D do 25(OH)D jako całkowitą 25(OH)D? {
+=Nie, to inny metabolit#Tożsamość analitu jest warunkiem operacji.
+~Tak, jeśli jednostka jest ta sama#Jednostka nie potwierdza tożsamości.
+~Tak, jeśli wartości są podobne#Podobna liczba nie określa analitu.
+}
+
+::ENDO_04_07_07_brak::R zawiera 25(OH)D₃ 60 nmol/l bez danych D₂. Co oznacza brak składnika? {
+=Całkowita wartość nie została ustalona#Nie podano D₂ ani sumy.
+~D₂ wynosi zero#Brak oznaczenia nie jest zerem.
+~Całkowita wynosi 60 na pewno#Nie znamy drugiej składowej.
+}
+
+::ENDO_04_07_08_wariant::Jeżeli D₃ w R to 60 nmol/l i hipotetyczne D₂ to 15 nmol/l w tej samej próbce, jaka byłaby suma molowa? {
+=75 nmol/l#Dodajemy zgodne składniki.
+~45 nmol/l#To różnica, nie suma.
+~15 nmol/l#To wyłącznie D₂.
+}
+
+::ENDO_04_07_09_para::S-01 zawiera D₂ 12 nmol/l, S-02 D₃ 48 nmol/l. Czy 60 nmol/l jest wartością całkowitą S-01? {
+=Nie, próbki nie są dopasowane#Obie składowe muszą dotyczyć właściwego materiału.
+~Tak, jednostki są takie same#Zgodna jednostka nie wystarcza.
+~Tak, jeśli przeliczymy na pmol/l#Zmiana jednostki nie naprawia identyfikacji.
+}
+
+::ENDO_04_07_10_zakres::Co trzeba sprawdzić przed porównaniem dwóch raportów o witaminie D? {
+=Analit, składowe, jednostki, próbkę i metodę#To warunki interpretowalności.
+~Tylko liczbę#Liczba bez kontekstu jest niewystarczająca.
+~Wyłącznie datę wydruku#Data nie potwierdza tożsamości wielkości.
+}
+
+::ENDO_04_07_11_wskazanie::Czy wytyczne Endocrine Society 2024 uzasadniają automatyczny pomiar obu metabolitów u wszystkich? {
+=Nie, dotyczą określonej populacji i pytań#Dostępność pomiaru nie jest wskazaniem.
+~Tak, każdy powinien mieć oba wyniki#To nie wynika z zakresu wytycznych.
+~Tak, jeśli aktywny metabolit jest dostępny#Dostępność nie uzasadnia wykonania.
+}
+
+::ENDO_04_07_12_wniosek::Jaki jest właściwy wniosek z modelowej karty zawierającej dwa metabolity? {
+=Odczytać role i ograniczenia bez diagnozy albo dawkowania#To zadanie z dokumentacji.
+~Wyznaczyć dawkę suplementacji#Nie ma danych do indywidualnej decyzji.
+~Ustalić rozpoznanie wyłącznie z jednej liczby#Brak całościowego kontekstu.
+}
