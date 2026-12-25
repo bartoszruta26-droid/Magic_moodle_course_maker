@@ -2801,7 +2801,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.24. Komunia Święta
 - Plik: `46_24_komunia_swieta.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_24_komunia_swieta.md)
 
 #### 46.25. Modlitwa po Komunii
 - Plik: `46_25_modlitwa_po_komunii.md`
