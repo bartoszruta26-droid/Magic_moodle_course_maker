@@ -1850,7 +1850,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.2. Zwyczajny szafarz chrztu
 - Plik: `32_02_zwyczajny_szafarz_chrztu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_02_zwyczajny_szafarz_chrztu.md)
 
 #### 32.3. Chrzest w niebezpieczeństwie śmierci
 - Plik: `32_03_chrzest_w_niebezpieczenstwie_smierci.md`
