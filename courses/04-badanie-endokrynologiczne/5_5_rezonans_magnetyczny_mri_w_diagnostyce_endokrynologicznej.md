@@ -428,6 +428,152 @@ O-RADS MRI jest przeznaczony do określonych sytuacji klinicznych, w szczególno
 
 W ocenie zmian przydatków szczególnie ważne jest rozróżnienie prawdziwej tkanki litej od skrzepu, detrytusu, włóknika i nieunaczynionych przegród. Komponenta lita zwykle wykazuje wzmocnienie po kontraście. DWI może wspierać ocenę, ale samo ograniczenie dyfuzji nie rozstrzyga o złośliwości.
 
+
+#### 7.4.1. 🧲 Komponent o wyglądzie litym a tkanka lita w O-RADS MRI: rozróżnienie morfologii, sygnału i wzmocnienia
+
+**Czas pracy:** 75–90 minut. **Forma:** wyłącznie czytanie fikcyjnych opisów obrazowych, papierowych schematów i tabel umownych sygnałów. Nie wykonujemy MRI ani USG, nie podajemy kontrastu, nie wprowadzamy nikogo do środowiska MR, nie stosujemy aparatury ani procedur diagnostycznych. Nie wykorzystujemy rzeczywistych zdjęć, danych pacjentek ani prawdziwych wyników. Liczby są arbitralne i nie stanowią norm, progów wzmocnienia, kryteriów kwalifikacji ani wskazań do leczenia. Uczymy się rozumienia terminologii raportu, nie przypisywania kategorii rzeczywistym zmianom.
+
+##### 🎯 Cele kształcenia
+
+Uczestnik odróżnia element opisywany jako niejednorodny lub wyglądający na lity od zdefiniowanego w O-RADS MRI pojęcia tkanki litej. Rozumie, kiedy opis cechy morfologicznej i informacja o wzmocnieniu są odrębnymi dowodami, których nie wolno zastępować jeden drugim. Potrafi policzyć nominalną zmianę sygnału w uproszczonym modelu oraz wskazać, dlaczego jego wartości nie są uniwersalną miarą unaczynienia. Rozdziela brak wzmocnienia udokumentowany w odpowiednio ocenialnej serii od sytuacji, w której wzmocnienia nie można ocenić. Umie zachować zakres opisu źródłowego i nie wnioskuje z pojedynczej cechy o złośliwości, czynności hormonalnej czy postępowaniu.
+
+##### 📚 Dlaczego opis obrazowy wymaga wspólnego słownika?
+
+Obraz zmiany w obrębie przydatków może przedstawiać złożoną architekturę, z różnymi rodzajami płynu, ścianą, przegrodami i obszarami odbiegającymi od wyglądu prostego płynu. W MRI sygnał zależy od zastosowanej sekwencji i właściwości materiału. Krwawienie, materiał białkowy, włóknik lub tłuszcz mogą powodować obraz, który przy pobieżnym odczycie wydaje się lity. Nie wystarczy zatem powiedzieć „w środku jest guzek” albo „obszar jest jasny”. Trzeba określić, czego dotyczy opis, na jakiej podstawie powstał oraz czy dostępne były informacje pozwalające rozróżnić budowę i wzmocnienie.
+
+American College of Radiology opracowało O-RADS jako dwa uzupełniające się systemy opisu zmian przydatków: O-RADS US i O-RADS MRI. Ich słownictwo i sposób oceny ryzyka odnoszą się do określonej metody obrazowania. Podobnie brzmiący termin użyty podczas ultrasonografii nie jest automatycznie tożsamy z jego technicznym odpowiednikiem w rezonansie. W systemie MRI słownik zawiera między innymi ważne rozróżnienie pomiędzy terminami *solid component* i *solid tissue*. Niniejsza lekcja rozwija to rozróżnienie, nie odtwarza całej klasyfikacji ryzyka.
+
+W przewodniku ACR z 2022 r. tkanka lita jest pojęciem zdefiniowanym przez współwystąpienie określonej morfologii i wzmocnienia po kontraście. Morfologia może obejmować wypuklenie brodawkowate, guzek przyścienny, nieregularność ściany lub przegrody albo większy obszar lity odpowiadający definicji. Sam element niebędący prostym płynem nie musi stanowić tkanki litej w tym szczególnym znaczeniu. Gładkie ściany lub przegrody mogą wykazywać wzmocnienie, lecz nie należy z tego faktu samodzielnie wyprowadzać identycznej klasyfikacji jak w przypadku wzmacniającego się guzka spełniającego kryteria morfologiczne. Skrzep lub niewzmacniający się detrytus mogą mieć wygląd elementu litego bez spełniania definicji tkanki litej w O-RADS MRI.
+
+Podobne rozróżnienie akcentują europejskie rekomendacje praktyczne European Society of Urogenital Radiology (ESUR) z 2024 r. dotyczące charakterystyki zmian przydatków. Wymaga ono przede wszystkim prawidłowej terminologii i jakości informacji. Nie dowodzi, że każda zmiana mająca tkankę litą jest złośliwa. W O-RADS MRI uwzględnia się również inne cechy, a znaczenie kategorii zależy od całego odpowiednio wykonanego badania oraz populacji. W badaniu prospektywnym Thomassin-Naggara i współautorów z 2020 r. analizowano działanie systemu w konkretnej grupie zmian przydatków niejednoznacznych w badaniu ultrasonograficznym. Wyniki tej populacji nie są bezpośrednio indywidualnym prawdopodobieństwem dla dowolnej osoby.
+
+##### 🔎 Trzy poziomy opisu: nie zastępuj jednego drugim
+
+| Poziom | Przykład fikcyjnego wpisu | Czego sam zapis nie rozstrzyga |
+|---|---|---|
+| Morfologia | element przylega do ściany zmiany | czy element wykazuje wzmocnienie |
+| Sygnał w określonym obrazie | jasny na obrazie T1 według opisu | czy sygnał wzrósł po kontraście |
+| Wzmocnienie | wzrost sygnału potwierdzony w odpowiednio ocenialnych porównaniach | identycznej histologii wszystkich wzmacniających się tkanek |
+| Status oceny | ocena wzmocnienia technicznie niepełna | że wzmocnienie jest nieobecne |
+| Funkcja hormonalna | dane biochemiczne wymagają odrębnej analizy | że morfologia określa, co wydziela zmiana |
+
+Słowo „jasny” opisuje względną cechę obrazu, podczas gdy „wzmacniający się” odnosi się do porównania określonych danych przed i po kontraście. Źródłowy sygnał może zależeć od naturalnych właściwości zawartości zmiany. Jeżeli nie ma właściwego porównania, jasność na pojedynczym obrazie nie dowodzi wzmocnienia. Również odrębny zapis ograniczenia dyfuzji odnosi się do właściwości ruchu cząsteczek w określonej metodzie; nie zastępuje informacji o wzmocnieniu ani histopatologii.
+
+W tej lekcji nie uczymy ustawień sekwencji lub podawania kontrastu. Porządkujemy gotowe informacje raportu. Przy niezgodnych lub brakujących danych dokumentujemy niepewność, nie projektujemy na własną rękę kolejnego badania. Szczególne sytuacje kliniczne i techniczne wymagają właściwego zespołu radiologicznego.
+
+##### 🗺️ Diagram kontroli terminologii
+
+```mermaid
+flowchart TD
+A["Fikcyjny opis zmiany przydatków"] --> B["Sprawdź pochodzenie i kompletność opisu"]
+B --> C{"Czy opisano element niebędący prostym płynem?"}
+C -->|nie| D["Zachowaj opis bez dopowiadania"]
+C -->|tak| E["Oddziel morfologię od wzmocnienia"]
+E --> F{"Czy oba elementy są udokumentowane?"}
+F -->|nie| G["Cecha nieustalona, bez kategorii"]
+F -->|tak| H["Porównaj z terminologią O-RADS MRI"]
+H --> I["Nie utożsamiaj cechy z rozpoznaniem"]
+D --> J["Przekaż opis z ograniczeniami"]
+G --> J
+I --> J
+```
+
+**Tekst alternatywny:** sprawdzamy pochodzenie i kompletność opisu, a następnie czy odnotowano element odbiegający od prostego płynu. Rozdzielamy morfologię od wzmocnienia. Jeżeli którejś informacji brakuje, cecha pozostaje nieustalona. Jeżeli obie są udokumentowane, zestawiamy ich znaczenie z właściwym słownikiem. Nie przypisujemy rozpoznania z pojedynczej cechy. Przekazujemy opis wraz z ograniczeniami.
+
+##### 🧩 Przykład rozwiązany krok po kroku
+
+Poniższy arkusz OMR-05 przedstawia sześć fikcyjnych opisów papierowych. Nie odzwierciedlają konkretnych obrazów radiologicznych. Autor ćwiczenia zadeklarował status wzmocnienia tylko tam, gdzie jest ono w modelu udokumentowane. Nazwa „wzmacniający się” nie powstaje poprzez samodzielną ocenę liczb przez uczestnika.
+
+| Karta | Opis morfologii w modelu | Status wzmocnienia w źródle | Ograniczenia |
+|---|---|---|---|
+| A | gładka przegroda wewnątrz zmiany | potwierdzone | komplet tej cechy |
+| B | przyścienny element odpowiadający morfologii guzka | potwierdzone | komplet tej cechy |
+| C | materiał o wyglądzie litego skrzepu | brak wzmocnienia potwierdzony | komplet tej cechy |
+| D | przyścienny obszar jasny w T1 | nieustalone | brak adekwatnego porównania |
+| E | nieprosty element wewnątrz zmiany | potwierdzone | morfologia nieustalona |
+| F | gładka ściana | zapis nieczytelny | brak oceny wzmocnienia |
+
+**Krok 1 — A.** Gładka przegroda może wykazywać wzmocnienie, ale ten opis sam nie spełnia zdefiniowanej morfologii tkanki litej w O-RADS MRI. Zwróć uwagę, że nie zmieniamy nazwy „gładka” na „nieregularna” tylko po to, aby obie cechy były zgodne z oczekiwaną kategorią. Nie oznacza to, że zmianę jako całość oceniono klinicznie lub że otrzymała określony wynik O-RADS. Karta zawiera wyłącznie jeden element.
+
+**Krok 2 — B.** Opis podaje morfologię przyściennego guzka zgodną z typem uwzględnianym w leksykonie i udokumentowane wzmocnienie. W obrębie ograniczonej karty są więc dostarczone obie niezbędne informacje do rozumienia terminu „tkanka lita”. Nie wnioskujemy, jaki jest rodzaj histologiczny, kategoria ryzyka ani czynność hormonalna. Nie mamy opisu całej zmiany i jej kontekstu.
+
+**Krok 3 — C.** Materiał o wyglądzie litego skrzepu, bez wzmocnienia w odpowiednio ocenialnym opisie, nie spełnia definicji wzmacniającej się tkanki litej. To stwierdzenie dotyczy konkretnej opisanej cechy; nie jest to dowód, że w żadnej innej części zmiany nie ma tkanki litej albo że cała zmiana ma określone rozpoznanie. Oceniając raport, trzeba pilnować różnicy między miejscowym brakiem cechy i przypisaniem tej własności całej zmianie.
+
+**Krok 4 — D.** Obszar jest jasny w T1, ale brak adekwatnego porównania wzmocnienia. Nie można uznać go za wzmacniający się, ani za niewzmacniający, tylko na podstawie jasności. Jego morfologia również wymaga doprecyzowania — samo określenie „przyścienny obszar” nie ujawnia wszystkich cech architektury. W notatce zachowujemy oba poziomy niepewności.
+
+**Krok 5 — E i F.** W E potwierdzono wzmocnienie, ale morfologia nie została określona. Nie można zastąpić jednej wymaganej informacji drugą. W F morfologia ściany jest znana, ale opis wzmocnienia nieczytelny. Nie wolno zmieniać go na „brak wzmocnienia”. Status nieustalonej informacji w F różni się od świadomie udokumentowanego braku w C. W obu kartach zachowujemy dostępne dane i oznaczamy właściwe ograniczenie.
+
+**Wzorcowa nota:** „Fikcyjny OMR-05: A gładka przegroda z wzmocnieniem; B morfologia guzka przyściennego i wzmocnienie udokumentowane — oba elementy terminu tkanki litej. C skrzep według opisu, brak wzmocnienia udokumentowany dla tego elementu. D jasny obszar T1, status wzmocnienia nieustalony. E wzmocnienie potwierdzone, brak informacji o morfologii. F gładka ściana, nieczytelny zapis wzmocnienia. Nie przypisano kategorii zmiany ani rozpoznania.” Takie sformułowanie pozwala odtworzyć źródło twierdzenia bez dodawania niezaobserwowanych informacji.
+
+##### 📊 Model arytmetyczny: jasność, zmiana i wspólny mianownik
+
+W odrębnej symulacji używamy abstrakcyjnych znaczników S wyrażonych w punktach umownych. Przyjęto, że pary w każdej karcie mają tę samą skalę modelową i wspólne odniesienie, o ile nie zaznaczono inaczej. Są to liczby do nauki odczytu, nie zmierzone wartości MRI ani progi klinicznego wzmocnienia.
+
+| Karta | Umowny sygnał przed | Umowny sygnał po | Metadane |
+|---|---:|---:|---|
+| P | 80 | 100 | skala X, pary porównywalne w modelu |
+| Q | 120 | 120 | skala X, pary porównywalne |
+| R | 40 | 60 | skala X, pary porównywalne |
+| S | — | 100 | brak wartości przed |
+| T | 80 (skala X) | 100 (skala Y) | brak reguły przejścia |
+
+**P:** różnica wynosi 100−80=20 punktów. W stosunku do wartości przed jest to 20/80×100%=25%. **Q:** różnica wynosi 0, mimo że wartość po 120 jest większa niż 100 w P. Sama większa wartość końcowa nie oznacza większej zmiany. **R:** różnica także wynosi 20 punktów, ale odsetek względem początkowej wartości to 20/40×100%=50%. Dwie identyczne różnice bezwzględne mają odmienne mianowniki. Z modelu nie wolno wnioskować, że obszar R ma dwukrotnie większe unaczynienie niż P albo że jest bardziej złośliwy.
+
+**S** nie pozwala obliczyć różnicy ani procentu z powodu braku wartości przed. Nie zastępujemy jej zerem. **T** zawiera wartości z dwóch skal bez reguły konwersji. Arytmetyczne odejmowanie 100−80 bez dopasowania skali nie jest znaczącym porównaniem sygnałów w modelu. W rzeczywistym MRI intensywność sygnału nie jest w ogólności absolutną skalą tkankową jednakową dla wszystkich serii i skanerów; porównywalność zależy od metody, rejestracji, jakości i sposobu analizy. Nie należy przenosić do tego kontekstu prostego wzoru jako automatycznego testu wzmocnienia.
+
+Do potwierdzenia określonej cechy w rzeczywistym badaniu potrzebny jest kompetentny odczyt zgodny z właściwym protokołem. W terminologii O-RADS MRI dla zmian zawierających zdefiniowaną tkankę litą istotne mogą być także informacje o czasowym przebiegu wzmocnienia i innych cechach. Nie da się ich odtworzyć z dwóch hipotetycznych liczb. Ta lekcja nie nadaje kategorii ryzyka na podstawie symulacji.
+
+##### 🧭 Od cechy lokalnej do kontekstu endokrynologicznego
+
+U osoby kierowanej na ocenę endokrynologiczną pytanie o ewentualną czynność hormonalną zmiany przydatków jest odrębnym pytaniem od opisu morfologicznego. Pewne typy nowotworów mogą być związane z wydzielaniem hormonów, ale z samego obrazu tkanki litej nie wynika rodzaj substancji wydzielanej ani stopień jej wpływu na organizm. Potrzeba właściwych danych klinicznych i laboratoryjnych oraz interpretacji przez kompetentny zespół. Nie wolno przenosić kategorii ryzyka obrazowego wprost na rozpoznanie zaburzenia hormonalnego.
+
+Analogicznie nie utożsamiamy wyniku O-RADS US z O-RADS MRI. Są to narzędzia wykorzystujące różne cechy i metody. Jeśli w dokumentacji widnieje wyłącznie O-RADS z liczbą, ale bez doprecyzowania metody, traktujemy ten fakt jako brak metadanych. Wpisy dotyczące kilku zmian w przydatkach powinny zachować jednoznaczne identyfikatory oraz pochodzenie każdej cechy. Nie przypisujemy jednej zmianie opisu drugiej tylko dlatego, że oba wpisy mają podobną lokalizację.
+
+##### ♿ Dostępność i bezpieczeństwo
+
+W warsztacie każda karta jest dostępna w wersji tekstowej. Nie wymaga się od uczestników rozpoznawania struktur na obrazach, nie wykorzystuje się koloru jako jedynego znacznika, ani nie pyta o ich stan ginekologiczny lub historię chorób. W rzeczywistej opiece należy respektować prywatność osoby, jej potrzeby komunikacyjne i odrębne zasady bezpieczeństwa MR. W nagłej sytuacji klinicznej właściwa ocena i pilna pomoc mają pierwszeństwo, niezależnie od kompletności opisu i kategorii obrazowej. Nie należy traktować planowej klasyfikacji jako sposobu oceny nagłego zagrożenia. Decyzje o diagnostyce, biopsji, leczeniu i kolejnych badaniach należy pozostawić właściwym specjalistom.
+
+##### ✍️ Zadania samodzielne
+
+1. Karta Z1 zawiera opis „gładka przegroda wykazuje wzmocnienie”; karta Z2 „guzek przyścienny odpowiadający zdefiniowanej morfologii wykazuje wzmocnienie”. Która zawiera obie informacje potrzebne do rozumienia terminu tkanki litej w leksykonie O-RADS MRI? Wyjaśnij ograniczenie tego wniosku.
+2. Fikcyjna karta Z3 zawiera jedynie opis jasnego obszaru w T1; karta Z4 opisuje skrzep bez wzmocnienia w ocenialnej serii. Rozróżnij oba statusy wzmocnienia i napisz, dlaczego nie wolno uznać Z3 za negatywny wynik.
+3. W modelu M1 sygnał zmienia się z 50 na 65 punktów, a w M2 ze 100 na 115. Oblicz bezwzględne i względne zmiany. Czy wolno z różnego odsetka wnioskować o proporcji unaczynienia?
+4. Raport źródłowy podaje „element wykazuje wzmocnienie”, ale nie opisuje morfologii. Poza tym nie zawiera danych o czynności hormonalnej. Napisz dwa zdania oddzielające obserwację od ograniczeń.
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. **2 pkt:** Z2 zawiera określoną morfologię i wzmocnienie; Z1 opisuje gładką przegrodę. Punkt za identyfikację, drugi za wskazanie, że nie przyznano kategorii całej zmiany i nie ustalono histologii.
+2. **2 pkt:** Z3 — status wzmocnienia nieustalony, Z4 — udokumentowany brak tej cechy w opisanym elemencie. Punkt za rozróżnienie i drugi za wyjaśnienie, że jasność T1 bez porównania nie określa wzmocnienia.
+3. **2 pkt:** różnica obu równa 15 punktom, względnie 30% w M1 i 15% w M2. Punkt za rachunek, drugi za odrzucenie wniosku o proporcjach unaczynienia lub złośliwości z arbitralnej skali.
+4. **2 pkt:** „Wzmocnienie elementu udokumentowane; morfologia nieokreślona, więc nie ustalono spełnienia całej definicji tkanki litej. Raport nie zawiera danych do oceny czynności hormonalnej”. Po punkcie za zachowanie obserwacji i odrębność ograniczenia endokrynnego.
+
+Ocena odnosi się wyłącznie do pracy z fikcyjnymi zapisami: 7–8 pkt — poprawne rozróżnienia, 5–6 pkt — ponowna analiza wybranych definicji, 0–4 pkt — praca z przykładem przy wsparciu prowadzącego. Nie odpowiada kwalifikacjom do interpretowania rzeczywistych badań.
+
+##### 📖 Słownik i podsumowanie
+
+- **Solid component:** element zmiany wymagający charakterystyki, niebędący prostym płynem.
+- **Solid tissue:** w terminologii O-RADS MRI połączenie zdefiniowanej morfologii litej z udokumentowanym wzmocnieniem.
+- **Sygnał:** właściwość obrazu zależna m.in. od zastosowanej metody i tkanki.
+- **Wzmocnienie:** zmiana sygnału określona w odpowiednio ocenialnym porównaniu przed i po.
+- **Dane nieustalone:** brak możliwości stwierdzenia cechy na podstawie dostępnego zapisu.
+- **Leksykon:** zdefiniowana terminologia właściwa dla określonego systemu opisu.
+
+Odczyt raportu wymaga rozdzielenia wyglądu, sygnału i udokumentowanego wzmocnienia. Nie każdy element lity z wyglądu odpowiada zdefiniowanej tkance litej, nie każda tkanka lita ma tę samą histologię, a brak informacji nie oznacza negatywnego wyniku. Wnioski kliniczne zależą od pełnej oceny radiologicznej, endokrynologicznej i właściwego kontekstu.
+
+##### 🌐 Źródła i materiały uzupełniające
+
+**Nauka i zalecenia:** ACR [O-RADS MRI: zasoby oficjalne](https://www.acr.org/Clinical-Resources/Clinical-Tools-and-Reference/Reporting-and-Data-Systems/O-RADS/MRI); ACR Committee [O-RADS MRI Risk Stratification System: Guide for Assessing Adnexal Lesions, 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC8962917/); ESR/ESUR [ESR Essentials: characterisation and staging of adnexal masses with MRI and CT, 2024](https://pmc.ncbi.nlm.nih.gov/articles/PMC11557651/); Thomassin-Naggara i wsp. [O-RADS MRI Score for Risk Stratification of Sonographically Indeterminate Adnexal Masses, 2020](https://pubmed.ncbi.nlm.nih.gov/31977064/), prospektywna walidacja w określonej populacji. Lekcja nie zastępuje pełnego leksykonu i nie reprodukuje chronionych tabel lub obrazów.
+
+**Media i edukacja międzynarodowa:** adresy i dostępne opisy sprawdzono 25.12.2026 bez odtwarzania lub pobierania nagrań. Porównujemy terminologię raportowania, nie procedury ani technikę badań.
+
+- 🇺🇸 American College of Radiology, Erica Stein, Krupa Patel Littman i Elizabeth Sadowski, [O-Rads MRI: A Guide to the Lexicon, Risk Score, and Technique](https://www.youtube.com/watch?v=atNQ8G_HLhA), 2024, angielski webinar instytucjonalny.
+- 🇧🇷 Universidade Estadual de Campinas, Dr. Pixel, [O-RADS – Ressonância Magnética](https://drpixel.fcm.unicamp.br/aulas/o-rads-ovarian-adnexal-reporting-and-data-system-ressonancia-magnetica), 2021, portugalski materiał uczelniany o klasyfikacji i słownictwie.
+- 🇨🇿 Radiologická společnost ČLS JEP, [Hands on – MR pánve](https://www.crs.cz/akce/hands-on-female-male-pelvis/), czeski opis programu naukowego, data nieustalona w dostępnym fragmencie; wejście słownikowe do tematyki MR miednicy, nie zweryfikowane nagranie.
+- 🇨🇳 Liaoning Cancer Hospital, [relacja z wydarzenia edukacyjnego o obrazowaniu zmian jajnika](https://www.lnchi.org.cn/ch/news/dynimac/1826072589089976322.html), 2024, chiński tekst instytucjonalny obejmujący temat O-RADS. Służy porównaniu terminów, nie jako źródło kryteriów.
+
+Nie dodano niepewnych lub zamkniętych za logowaniem materiałów polskich, słowackich ani rosyjskojęzycznych. Mogą zostać uzupełnione po znalezieniu otwartych, odpowiednio dopasowanych zasobów. Wszystkie twierdzenia kliniczne w lekcji oparto na źródłach towarzystw naukowych i badaniu pierwotnym, nie na opisach medialnych.
+
+
 ### 7.5. Guzy hormonalnie czynne jajnika
 
 Niektóre guzy jajnika mogą wydzielać estrogeny, androgeny lub inne substancje biologicznie czynne. MRI może pomóc określić lokalizację i morfologię zmiany, ale nie określa jej czynności hormonalnej. Przykładowo:
