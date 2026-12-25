@@ -301,7 +301,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.5. Cztery znamiona Kościoła
 - Plik: `05_05_cztery_znamiona_kosciola.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_05_cztery_znamiona_kosciola.md)
 
 #### 5.6. Kościół powszechny, Kościoły partykularne i wspólnoty lokalne
 - Plik: `05_06_kosciol_powszechny_koscioly_partykularne_i_wspolnoty_lokalne.md`
