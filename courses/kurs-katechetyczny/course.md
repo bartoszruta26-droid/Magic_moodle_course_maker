@@ -3011,7 +3011,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.1. Miłosierdzie Boże w Starym Testamencie
 - Plik: `52_01_milosierdzie_boze_w_starym_testamencie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_01_milosierdzie_boze_w_starym_testamencie.md)
 
 #### 52.2. Prorockie wezwanie do nawrócenia
 - Plik: `52_02_prorockie_wezwanie_do_nawrocenia.md`
