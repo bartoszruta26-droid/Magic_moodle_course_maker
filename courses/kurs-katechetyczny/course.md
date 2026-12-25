@@ -2396,7 +2396,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.11. Duchowość Kościoła Domowego jako środowisko rozeznawania
 - Plik: `41_11_duchowosc_kosciola_domowego_jako_srodowisko_rozeznawania.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](41_11_duchowosc_kosciola_domowego_jako_srodowisko_rozeznawania.md)
 
 ### Rozdział 42. Przygotowanie liturgiczne i kanoniczne
 - Plik: `42_00_przygotowanie_liturgiczne_i_kanoniczne.md`
