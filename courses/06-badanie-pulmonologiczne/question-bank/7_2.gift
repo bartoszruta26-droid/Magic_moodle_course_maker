@@ -1,0 +1,35 @@
+::PULM_07_02_01 TLC::Raport wykazuje niskie FVC, zachowaną proporcję FEV1/FVC i brak TLC. Co można potwierdzić? {
+=Podejrzenie restrykcji wymagające weryfikacji, nie potwierdzony wzorzec restrykcyjny#TLC jest potrzebna do potwierdzenia restrykcji według standardu interpretacyjnego.
+~Rozpoznanie idiopatycznego włóknienia płuc#Wzorzec czynnościowy nie jest rozpoznaniem etiologicznym.
+~Brak jakiegokolwiek problemu#Małe FVC wymaga właściwej oceny.
+}
+
+::PULM_07_02_02 VA::Raport wykazuje VA 3,1 l i wiarygodną TLC 4,8 l przy LLN 4,5 l. Co wynika z TLC? {
+=TLC nie potwierdza restrykcji w tym raporcie#VA nie zastępuje TLC.
+~VA potwierdza restrykcję niezależnie od TLC#Są to inne wielkości.
+~Etiologia jest znana#Same parametry nie rozstrzygają etiologii.
+}
+
+::PULM_07_02_03 Domeny::U osoby z włókniejącą ILD inną niż IPF odnotowano spadek procentu należnej FVC o 6 punktów procentowych i DLCO o 12 punktów procentowych w roku. Nie podano objawów ani obrazowania. Ile domen progresji jest udokumentowanych pod warunkiem jakości i braku innych przyczyn? {
+=Jedna domena fizjologiczna#FVC i DLCO należą do tej samej domeny, a brak innych domen nie pozwala samodzielnie rozpoznać PPF.
+~Dwie domeny#Nie należy liczyć dwóch parametrów czynnościowych jako oddzielnych domen.
+~Trzy domeny#Brakuje informacji o objawach i obrazie.
+}
+
+::PULM_07_02_04 Zmiana::FVC zmieniła się z 78 do 72 procent wartości należnej. Jaka jest zmiana bezwzględna? {
+=Spadek o 6 punktów procentowych#Różnica 72 minus 78 wynosi minus 6 punktów procentowych.
+~Spadek o 6 litrów#Nie podano objętości w litrach.
+~Spadek względny o 6 procent#Względna zmiana odnosi się do wartości wyjściowej i wynosi około 7,7 procent.
+}
+
+::PULM_07_02_05 Porównanie::Drugi dokument to kopia tego samego wyniku, wydrukowana później. Jak interpretować serię? {
+=To nie jest niezależny nowy pomiar#Data wydruku nie jest datą badania.
+~To drugi pomiar w serii#Kopia nie jest nowym badaniem.
+~Kopia potwierdza poprawę#Brak nowego pomiaru nie potwierdza zmiany.
+}
+
+::PULM_07_02_06 Nagłe zagrożenie::W fikcyjnym przypadku osoby z ILD występuje gwałtowne pogorszenie i nasilona duszność. Jaki jest priorytet? {
+=Uruchomić odpowiednią pilną pomoc zgodnie z procedurą#Nie czekamy na planowe porównanie raportów.
+~Kontynuować ćwiczenie oddechowe#Nie zastępuje właściwej pomocy.
+~Samodzielnie zmienić leczenie bez kompetencji#Dalsze decyzje należą do odpowiedniego zespołu.
+}
