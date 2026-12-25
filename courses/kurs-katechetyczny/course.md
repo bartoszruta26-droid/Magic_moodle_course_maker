@@ -4885,7 +4885,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 83.10. Rozpoznawanie zachowań przemocowych
 - Plik: `83_10_rozpoznawanie_zachowan_przemocowych.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](83_10_rozpoznawanie_zachowan_przemocowych.md)
 
 ### Rozdział 84. Prawa osobowe małżonków
 - Plik: `84_00_prawa_osobowe_malzonkow.md`
