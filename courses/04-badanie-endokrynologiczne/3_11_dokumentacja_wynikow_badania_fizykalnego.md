@@ -1543,4 +1543,134 @@ W opisie:
 
 ---
 
+## 33. 🗃️ Pracownia pochodzenia danych: korekta pomiaru, wynik pochodny i kopie przekazane zespołowi
+
+**Czas:** 105 minut. Poziom: dokumentowanie badania fizykalnego i odpowiedzialna komunikacja, bez wykonywania badania. Uzupełnienie punktów 5, 15, 18.3 i 19.3. Materiał do recenzji specjalisty i osoby odpowiedzialnej za dokumentację.
+
+### 33.1. Cele i zakres
+
+Uczestnik potrafi wskazać, z których pomiarów wyprowadzono wynik obliczeniowy, odtworzyć zależności między źródłem a kolejnymi kopiami i podać, jakie dokumenty wymagają weryfikacji po korekcie. Odróżnia aktualność liczby od aktualności jej pochodzenia oraz aktualny zapis w systemie od potwierdzonego odczytu przez odbiorcę. Rozumie, dlaczego prawidłowe działanie kalkulatora nie rozwiązuje problemu błędnych danych wejściowych. Umie przedstawić zmianę bez przypisywania rozpoznania ani obiecywania, że wszyscy odbiorcy mają już właściwe informacje.
+
+Wszystkie przykłady to fikcyjne karty K i L, z wymyślonymi wartościami. Nie ważymy ani nie mierzymy uczestników, nie przetwarzamy ich dokumentacji i nie przeprowadzamy rzeczywistych badań. Nie proponujemy żadnych zmian leków, postępowania dietetycznego lub procedur, ani nie prowadzi się rzeczywistej korekty dokumentacji. W przypadku rzeczywistych ciężkich nagłych objawów należy uzyskać natychmiastową pomoc; oczekiwanie na uzupełnienie wpisu nie może opóźniać właściwej reakcji.
+
+### 33.2. Teoria: liczba pochodna i ścieżka informacji
+
+Wynik badania fizykalnego może być zaobserwowanym faktem, odczytaną wartością z przyrządu, relacją osoby, obliczeniem z innych wartości albo streszczeniem. Rozróżnienie tych kategorii nie jest tylko kwestią stylistyczną. Pozwala ustalić, co dokładnie należy zweryfikować, jeżeli pojawia się rozbieżność. Gdy źródłowy zapis jest poprawiony, nie oznacza to automatycznie, że wszystkie dokumenty zależne również zostały poprawione; niektóre mogły zachować wcześniejszą wartość albo zapis odniesienia do nieaktualnej wersji.
+
+W specyfikacji HL7 FHIR R5 [1,2] istnieją możliwości przedstawienia pochodzenia zasobów oraz powiązań wyniku pochodnego z obserwacjami, z których wyprowadzono jego wartość. Powiązania wersji i źródeł mogą wspierać odtwarzanie historii, ale samo istnienie standardu nie gwarantuje prawidłowego działania konkretnego systemu. W tej lekcji nie wdrażamy ani nie programujemy FHIR; nazwy służą wyłącznie zrozumieniu znaczenia dokumentowania pochodzenia.
+
+Rzecznik Praw Pacjenta [3] przedstawia zasady dotyczące błędnego wpisu w papierowej dokumentacji medycznej, w tym konieczność zachowania śladu korekty. Rzeczywista procedura zależy od obowiązujących przepisów, formy dokumentacji oraz organizacji jednostki. Uczestnik nie dokonuje zmian w systemie bez upoważnienia i nie usuwa wpisów. Korekta dokumentu dotyczącego wcześniejszej chwili to nie nowy pomiar, a nowszy pomiar nie jest automatycznie dowodem błędu w starym pomiarze. Czas zdarzenia i czas sporządzenia lub aktualizacji wpisu należy więc zachować oddzielnie.
+
+Wprowadzamy trzy poziomy zależności:
+
+- **Źródło bezpośrednie:** karta zawiera liczbę pierwotną z danego zdarzenia i wskazuje autora oraz czas.
+- **Wynik pochodny:** jego wartość wynika z jednej lub większej liczby kart źródłowych według jawnej reguły. Poprawność arytmetyczna nie wystarcza, jeśli wejścia są błędne.
+- **Kopia lub streszczenie:** może nie mieć własnego obliczenia, lecz cytuje wynik pochodny albo bezpośrednie źródło. Taki zapis również może odziedziczyć nieaktualną informację.
+
+Przykład szkoleniowy wykorzystuje BMI, obliczane jako iloraz masy w kilogramach i kwadratu wzrostu w metrach [4]. Jest to wielkość obliczeniowa, nie bezpośredni pomiar tkanki tłuszczowej; nie interpretujemy jej kategorii klinicznych. Wpływ błędnego wejścia będziemy śledzić na papierze.
+
+### 33.3. Rozwiązany przykład: źródło poprawione, kopia sprzed korekty
+
+Fikcyjna karta K ma trzy zdarzenia dokumentacyjne:
+
+| Identyfikator | Chwila obserwacji | Chwila zapisu | Treść |
+|---|---|---|---|
+| M1-v1 | T0 | 09:00 | masa 81 kg |
+| H1-v1 | T0 | 09:01 | wzrost 1,80 m |
+| B1-v1 | T0 | 09:02 | BMI wyliczone z M1-v1 i H1-v1 |
+
+Wartość B1-v1 wynosi 81/(1,80²) = 81/3,24 = 25 kg/m². O 09:05 kartę B1-v1 przepisano do C1-v1, a o 09:15 wysłano kopię C1-v1 do fikcyjnego odbiorcy. Mamy jedno obliczenie BMI, jedną kopię jego wartości oraz zdarzenie komunikacyjne związane z kopią. To nie są trzy niezależne pomiary BMI.
+
+O 10:00 autor źródłowego zapisu wykrywa błąd przepisywania masy. Zgodnie z fikcyjną dokumentacją pierwotną poprawna masa w chwili T0 była równa 72 kg. Powstaje M1-v2, dotycząca w dalszym ciągu T0. Nie odbyło się nowe ważenie. Wzrost nie został zmieniony. Po papierowej weryfikacji przez prowadzącego B1-v2 wynosi 72/3,24 ≈ 22,22 kg/m². Wartość C1-v1 nadal wynosi 25, ponieważ nie ma żadnego zapisu o jej poprawieniu. Różnica arytmetyczna nie przedstawia spadku masy ani BMI między porankiem a godziną 10:00. Opisuje korektę wejścia dotyczącego tej samej chwili.
+
+Aby odpowiedzialnie przekazać informację, uczestnik powinien zachować M1-v1 i oznaczyć ją jako wersję sprzed korekty, odtworzyć powiązania B1 i C1 oraz ustalić, komu wysłano wcześniejszy tekst. Nie dokonuje faktycznej korekty bez upoważnienia. W fikcyjnym modelu właściwy odbiorca powinien otrzymać informację o zmianie i zrozumieć, że dotyczy starego zdarzenia. Wysyłka, odbiór i sprawdzenie zrozumienia nie są równoważne. Procedura AHRQ Check-Back [5] ilustruje zasadę potwierdzania wymienianej informacji; w kursie stosujemy ją w odniesieniu do odczytu karty.
+
+### 33.4. Pracownia właściwa: mapa zależności
+
+Karta L dotyczy abstrakcyjnego przypadku w dwóch chwilach A i B. Nikt nie jest rzeczywiście badany. Wszystkie dane zapisano wcześniej w scenariuszu. W celu zachowania porównywalności obliczamy wskaźnik BMI z tych samych typów wielkości dla każdej chwili; nie przypisujemy kategorii ani stanu zdrowia.
+
+| Identyfikator | Chwila | Treść pierwotna | Powiązania |
+|---|---|---|---|
+| W-A-v1 | A | 64,0 kg | źródło |
+| H-A-v1 | A | 1,60 m | źródło |
+| I-A-v1 | A | 25,00 kg/m² | W-A-v1, H-A-v1 |
+| W-B-v1 | B | 66,0 kg | źródło |
+| H-B-v1 | B | 1,60 m | źródło |
+| I-B-v1 | B | 25,78125 kg/m² | W-B-v1, H-B-v1 |
+| R-v1 | A–B | różnica I-B minus I-A, 0,78125 kg/m² | I-A-v1, I-B-v1 |
+| O-v1 | A–B | tekst z różnicą 0,8 po zaokrągleniu | R-v1 |
+| P-v1 | B | tekst: masa 66,0 kg w B | W-B-v1 |
+| S-v1 | B | tekst: wzrost 1,60 m w B | H-B-v1 |
+
+Podczas audytu fikcyjna osoba odpowiedzialna potwierdza, że W-B-v1 zawierała błąd przepisywania. Wartość masy z obserwacji B to 65,0 kg, więc powstała W-B-v2. Wzrost w obu chwilach pozostaje bez zmian. Nie wykonano nowej obserwacji C.
+
+**Krok 1 — znajdź zależności bezpośrednie.** Od W-B zależą I-B i P. Zmiana źródła dotyczy więc nie tylko wskaźnika, lecz także tekstu zawierającego masę. H-B i S nie są zależne od masy, a W-A, H-A i I-A dotyczą innej chwili.
+
+**Krok 2 — znajdź zależności pośrednie.** Od I-B zależy R, od R zależy O. Zatem po jednej korekcie źródła w modelu cztery odrębne pozycje pochodne lub kopie wymagają sprawdzenia: I-B, R, O i P. Nie należy traktować ich jako czterech niezależnych błędów pomiaru, skoro ich problem wynika z jednego wejścia. Nie wolno też automatycznie poprawić S, ponieważ jej źródło pozostało takie samo. W rzeczywistości decyzję o zmianie i rejestracji odpowiedniej wersji podejmuje właściwa osoba zgodnie z procedurą.
+
+**Krok 3 — przelicz tylko to, co zależy od korekty.** BMI w A pozostaje 64/2,56=25,00. W B po korekcie wynosi 65/2,56=25,390625. Różnica B−A to 0,390625 kg/m², zaokrąglona do jednego miejsca po przecinku wynosi 0,4. O-v1 zawierała 0,8 i wymaga sprawdzenia, podobnie P-v1 z liczbą 66,0 kg. W modelu różnica arytmetyczna między wynikami z A i B po korekcie istnieje, ale nie opisuje automatycznie zmiany składu ciała, rozpoznania choroby ani skuteczności jakiegokolwiek działania. Znaczenie kliniczne wymaga szerszych danych.
+
+**Krok 4 — przypadek równych wyświetlanych wartości.** Gdyby poprawka wynosiła 65,9 zamiast 65,0 kg, BMI w B byłoby 65,9/2,56=25,7421875, w porównaniu ze starą wartością 25,78125. Jeżeli obie przedstawimy bez miejsc dziesiętnych, obie dają 26. Nie oznacza to, że poprawka jest zbędna: wejścia i pochodzenie różnią się. Utrzymanie odnośnika do dawnej wersji przy identycznej liczbie wyświetlanej nadal stanowi problem dokumentacyjny. W tym alternatywnym wariancie nie dopisujemy nowych zdarzeń do podstawowej tabeli; służy wyłącznie kontrprzykładowi dotyczącemu zaokrąglenia.
+
+### 33.5. Zapis przekazania po korekcie
+
+W fikcyjnym scenariuszu kopię O-v1 otrzymali odbiorcy D1 i D2, natomiast P-v1 otrzymał odbiorca D3. Uprawniony autor przygotował poprawione O-v2 oraz P-v2. Rejestr komunikacji po aktualizacji zawiera:
+
+| Odbiorca | Pierwotna kopia | Nowa wersja wysłana | Potwierdzony odbiór nowej wersji | Sprawdzone zrozumienie |
+|---|---|---|---|---|
+| D1 | O-v1 | O-v2 | tak | tak |
+| D2 | O-v1 | O-v2 | nieustalone | nieustalone |
+| D3 | P-v1 | P-v2 | tak | nieustalone |
+
+W tych danych wszystkie trzy poprawki wysłano; dwie z trzech mają potwierdzony odbiór, a jedna z trzech potwierdzone zrozumienie. Nie znaczy to, że u odbiorców przeprowadzono nowe badanie ani że wszyscy podjęli właściwe działania medyczne. Nie deklarujemy skuteczności opieki. W rejestrze dla D2 trzeba zachować brak potwierdzenia, a D3 odróżnić od D1. Zgłoszenie niespójności nie usprawiedliwia udostępniania całej dokumentacji osobie niezwiązanej z danym działaniem; należy chronić prywatność i stosować właściwe upoważnienie.
+
+WHO w ramach działań na rzecz bezpieczeństwa diagnostycznego [6] podkreśla znaczenie skutecznej komunikacji informacji w zespole. Papierowy rejestr jest jedynie narzędziem dydaktycznym. W realnej opiece nie zakładamy, że wysłanie pliku rozwiązuje problem; postępujemy według organizacyjnej ścieżki bezpiecznego przekazywania i eskalacji.
+
+```mermaid
+flowchart TD
+ A["Korekta źródła z oznaczeniem wersji"] --> B["Odnajdź wyniki bezpośrednio pochodne"]
+ B --> C["Odnajdź zależne podsumowania i kopie"]
+ C --> D["Weryfikacja uprawnionej osoby"]
+ D --> E["Zapis wersji oraz zakresu zmiany"]
+ E --> F["Ustal właściwych odbiorców"]
+ F --> G["Sprawdź odbiór i zrozumienie"]
+ G --> H["Zachowaj niepotwierdzone statusy"]
+```
+
+**Alternatywa tekstowa:** po korekcie źródła odtwarzamy bezpośrednie i pośrednie zależności. Uprawniona osoba sprawdza aktualność i wersję, następnie właściwi odbiorcy otrzymują informację. Odbiór i zrozumienie dokumentujemy oddzielnie, nie uzupełniając braków przypuszczeniem. Diagram nie przedstawia mechanizmu automatycznej zmiany dokumentacji.
+
+### 33.6. Pięć ćwiczeń z kluczem i rubryką
+
+**1. Bezpośrednie i pośrednie zależności.** Wskaż wszystkie cztery karty zależne od W-B-v1 i rozdziel je na dwie bezpośrednie i dwie pośrednie. Wskaż dwie niewymagające zmiany z powodu korekty masy. **Klucz:** I-B i P bezpośrednie; R i O pośrednie; H-B i S niezależne, również część A pozostaje niezmieniona. **3 pkt.**
+
+**2. Rachunek.** Oblicz nowy I-B oraz R-v2, a następnie zaokrąglij różnicę do jednego miejsca po przecinku. **Klucz:** 25,390625; 0,390625; 0,4 kg/m², bez interpretacji zdrowotnej. **2 pkt.**
+
+**3. Wersja mimo tej samej liczby.** Dla alternatywnej masy 65,9 wyznacz BMI i zaokrąglij do pełnej liczby. Wyjaśnij różnicę pomiędzy aktualnością pochodzenia a identycznością wyświetlanej wartości. **Klucz:** 25,7421875→26, poprzednie 25,78125→26; identyczny zapis liczbowy nie eliminuje potrzeby zachowania właściwego źródła i wersji. **2 pkt.**
+
+**4. Odbiorcy.** Podaj liczby wysłanych poprawek, potwierdzonych odbiorów i potwierdzonych zrozumień. Wskaż, które karty rejestru pozostają otwarte. **Klucz:** 3/3, 2/3, 1/3; D2 brak obu potwierdzeń, D3 brak zrozumienia. **2 pkt.**
+
+**5. Komunikat.** Przygotuj pięciozdaniową notatkę o korekcie W-B z identyfikatorem, źródłem, zachowaniem chwili B, czterema kartami zależnymi i statusami odbiorców. Nie opisuj korekty jako nowego badania; nie przypisuj efektu klinicznego. Dodaj zdanie o natychmiastowej pomocy przy rzeczywistych ciężkich nagłych objawach, niezależnej od stanu dokumentacji. **Klucz:** W-B-v2 koryguje B z 66 na 65 kg; I-B, R, O, P wymagają sprawdzenia; H-B bez zmiany; odbiór i zrozumienie zależą od danych, których nie domniemamy. **3 pkt.**
+
+Suma 12. Proponowane zaliczenie 9/12 po recenzji. Zignorowanie śladu korekty, przypisanie rozpoznania na podstawie modelu, udostępnianie rzeczywistych danych lub odkładanie właściwej pomocy jest błędem wymagającym korekty i powtórzenia tej części.
+
+### 33.7. Materiały źródłowe i międzynarodowe 🌍
+
+Sprawdzenie odsyłaczy i publicznych opisów: 25.12.2026. Nie kopiujemy dokumentów klinicznych, nagrań ani fotografii, nie wdrażamy specyfikacji do żadnego systemu.
+
+1. HL7, [FHIR R5 Provenance](https://hl7.org/fhir/R5/provenance.html) (EN): pochodzenie i wersja zasobu.
+2. HL7, [FHIR R5 Observation – definitions](https://hl7.org/fhir/R5/observation-definitions.html) (EN): powiązania wartości pochodnej z obserwacjami.
+3. Polska, RPP, [Pytania i odpowiedzi](https://www.gov.pl/web/rpp/najczesciej-zadawane-pytania-i-odpowiedzi) (PL): informacje o korekcie wpisu i dostępie.
+4. USA, CDC, [About Body Mass Index](https://www.cdc.gov/bmi/about/index.html) (EN, 2025): definicja obliczenia i ograniczenie pojedynczego wskaźnika.
+5. USA, AHRQ, [Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) (EN): sprawdzenie zrozumienia.
+6. WHO, [World Patient Safety Day 2024 – practical advice for stakeholders](https://www.who.int/campaigns/world-patient-safety-day/world-patient-safety-day-2024/practical-advice-for-stakeholders) (EN): komunikacja zespołowa w kontekście bezpieczeństwa diagnostycznego.
+7. Czechy, NZIP, [zdravotnická dokumentace vedená u praktického lékaře](https://www.nzip.cz/rejstrikovy-pojem/126) (CZ): kontekst dokumentacji i różnych rodzajów informacji; nie polska podstawa prawna.
+8. WHO, [Безопасность пациентов](https://www.who.int/ru/news-room/fact-sheets/detail/patient-safety) (RU, 2023) i [患者安全](https://www.who.int/zh/news-room/fact-sheets/detail/patient-safety) (ZH, 2023): wersje językowe jednego źródła, nie dwa niezależne dowody.
+9. AHRQ Patient Safety, [TeamSTEPPS: Check Back (Long-Term Care)](https://www.youtube.com/watch?v=dt3j_LXB76M) (YouTube, EN, 29.04.2015): na podstawie publicznego opisu omów różnicę między przekazem a sprawdzeniem zrozumienia. Alternatywa tekstowa w pozycji 5.
+
+10. Słowacja, ezdravie, [eZK – obsah](https://www.ezdravotnictvo.sk/sk/-/ezk-obsah) (SK): przykład dokumentowania autora i podpisu oraz kontekstu dostępu, bez stosowania zagranicznych zasad prawnych w Polsce.
+
+Przebieg: 15 min na teorię, 15 min na przykład K, 25 min na mapę L, 30 min ćwiczeń i 20 min omówienia. Prowadzący prosi o wskazanie pochodzenia każdej liczby i nie pozwala zastąpić historii źródeł samym poprawnym wynikiem kalkulatora.
+
+---
+
 *Koniec rozdziału 3.11. Następny punkt konspektu: 4.1. Wprowadzenie do diagnostyki laboratoryjnej.*
