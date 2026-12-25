@@ -112,3 +112,90 @@ Ocena: 20 pkt (4 jakość raportu, 4 jednostki, 4 kierunek zaburzeń, 4 rozdziel
 5. US Food and Drug Administration. Pulse Oximeter Basics [Internet; dostęp 2026-12-23]. https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
 
 **Przed publikacją:** niezależna weryfikacja kliniczna, lokalne procedury pobrania i przekazywania wyników, weryfikacja aktualności norm i wytycznych, pilotaż Moodle. Diagram ma alternatywę tekstową; nie potwierdzono renderowania. Nie stanowi protokołu leczenia.
+
+## 8. Warsztat: saturacja funkcjonalna i frakcja oksyhemoglobiny — dwa mianowniki 🩸
+
+**Czas pracy: 45–60 minut.** Uczestnik odróżnia znaczenie pojęć stosowanych w gazometrii, hemoksymetrii i pulsoksymetrii, rozpoznaje brak definicji lub metody na wydruku i potrafi wyjaśnić matematyczne konsekwencje zmiany mianownika. Wszystkie ćwiczenia wykorzystują wyłącznie żetony z papieru. Nie pobieramy krwi, nie wykonujemy pomiarów, nie używamy pulsoksymetru ani analizatora, nie wytwarzamy i nie stosujemy gazów. Liczby modelu nie są wartościami fizjologicznymi, progami diagnostycznymi lub granicami bezpiecznej ekspozycji. Nie stanowią podstawy do oceny osoby, oznaczenia poziomu narażenia lub doboru leczenia.
+
+### 8.1. Co rzeczywiście oznacza napis „saturacja”?
+
+W codziennym języku słowo saturacja może odnosić się do oszacowania z pulsoksymetru albo do informacji uzyskanej w badaniu krwi. Napis „saturacja: …%” jest zrozumiały tylko wtedy, gdy wiadomo, co urządzenie oszacowało, zmierzyło lub obliczyło. Procent jest jednostką ilorazu, lecz nie określa samodzielnie ani licznika, ani mianownika. Dwa identycznie wyglądające procenty mogą odpowiadać różnym wielkościom, nawet jeśli oba mają związek z hemoglobiną.
+
+W klasycznym ujęciu hemoglobina utlenowana, oznaczana O₂Hb, wiąże tlen. Hemoglobina odtlenowana, HHb, jest formą zdolną do jego wiązania, ale w danym momencie nieutlenowaną. Istnieją również inne postacie hemoglobiny, które nie mają tej samej zdolności przenoszenia tlenu, na przykład karboksyhemoglobina i methemoglobina. Dla dokumentacji ważna jest różnica między odsetkiem oksyhemoglobiny wśród dwóch pierwszych postaci a jej udziałem w hemoglobinie całkowitej. Zapis semantyczny LOINC przedstawia te wielkości jako odrębne pojęcia: saturację funkcjonalną (sO₂) i frakcję oksyhemoglobiny (FO₂Hb). Nie należy zmieniać etykiety jednego pola na drugą.
+
+Saturacja funkcjonalna odnosi oksyhemoglobinę do sumy oksyhemoglobiny i hemoglobiny odtlenowanej. Frakcja oksyhemoglobiny odnosi ją do hemoglobiny całkowitej, uwzględniającej również inne mierzone postacie. Drugi mianownik może być większy od pierwszego. W modelu, w którym wszystkie pozostałe postacie stanowią zero, oba odsetki są równe. Równość obu liczb w konkretnym zapisie nie dowodzi jednak automatycznie, że wszystkie postacie hemoglobiny zostały osobno zmierzone lub że ich stężenia wynoszą zero. Takie twierdzenie wymagałoby właściwych danych.
+
+Wytyczne AARC dotyczące analizy gazometrycznej i hemoksymetrii z 2013 r. zwracają uwagę na znaczenie informacji o hemoglobinie całkowitej oraz jej poszczególnych postaciach. Z kolei techniczny materiał LOINC, *Oxygen Saturation and LOINC*, wskazuje konkretne definicje obu mianowników i rozróżnia pomiar od szacowania wartości. Dla potrzeb naszego warsztatu wykorzystujemy te rozróżnienia pojęciowe, nie procedury laboratoryjne opisane w dokumentach. W razie wątpliwości dotyczącej rzeczywistego raportu znaczenie oznaczenia i metodę ustala właściwa pracownia.
+
+| Określenie | Rodzaj informacji | Czego sam zapis nie rozstrzyga |
+|---|---|---|
+| PaO₂ | ciśnienie parcjalne tlenu we krwi tętniczej | wszystkich postaci hemoglobiny i jej stężenia |
+| SpO₂ | oszacowanie saturacji metodą pulsoksymetrii | udziału każdej z postaci hemoglobiny |
+| sO₂ | udział O₂Hb w sumie O₂Hb i HHb | udziału O₂Hb w całkowitej hemoglobinie bez innych informacji |
+| FO₂Hb | udział O₂Hb w całkowitej hemoglobinie | ciśnienia parcjalnego tlenu ani przyczyny zmiany |
+| tHb | całkowita hemoglobina w odpowiedniej jednostce | proporcji wszystkich poszczególnych postaci |
+| Sat. % bez etykiety | niejednoznaczny zapis | rodzaju mierzonej lub obliczanej wielkości |
+
+Odsetek i ilość całkowita nie są zamienne. Dwie wartości procentowe mogą być równe mimo różnych ilości hemoglobiny całkowitej. Również wysoki odsetek jednego składnika w obrębie wybranego zbioru nie ustanawia samodzielnie prawidłowej zdolności transportu tlenu. Konieczne byłyby odrębne dane, w tym odpowiedni kontekst kliniczny. W kursie nie obliczamy zawartości tlenu dla osób ani nie wyznaczamy progu interwencji.
+
+### 8.2. Papierowy kontrprzykład: identyczny iloraz, inny udział w całości 📐
+
+Wymyślmy dwa zestawy po dziesięć żetonów. Niebieskie N należą do pierwszej kategorii. Białe B należą do drugiej, a szare S do trzeciej. Litery nie oznaczają rzeczywistych materiałów biologicznych. Umowną miarą pierwszą jest N/(N+B), a drugą N/(N+B+S). Odpowiadają one strukturze dwóch różnych mianowników, ale nie są wynikami gazometrii.
+
+| Zestaw | Niebieskie N | Białe B | Szare S | Łącznie |
+|---|---:|---:|---:|---:|
+| A | 6 | 2 | 2 | 10 |
+| B | 3 | 1 | 6 | 10 |
+| C | 6 | 4 | 0 | 10 |
+
+W A pierwsza miara wynosi 6/(6+2) = 6/8 = 75%. Druga wynosi 6/10 = 60%. W B pierwsza miara wynosi 3/(3+1) = 3/4 = 75%, druga 3/10 = 30%. Pierwsza miara jest identyczna w A i B, natomiast druga różni się o 30 punktów procentowych. W C pierwsza i druga miara wynoszą 60%, ponieważ kategoria S jest pusta. Znowu płynie stąd wniosek wyłącznie matematyczny: procenty zależą od definicji mianownika. Żetonów nie wolno utożsamiać z rzeczywistymi proporcjami hemoglobiny, a przykładowych 75% ani 60% stosować jako wartości referencyjnych.
+
+Porównanie A i C pokazuje również odwrotną zależność: druga miara jest identyczna (60%), a pierwsza różni się (75% i 60%). To potwierdza, że z jednej miary nie da się jednoznacznie odtworzyć drugiej bez odpowiedniej dodatkowej informacji. Nie powinno się automatycznie poprawiać dokumentu, nadpisując jeden odsetek drugim tylko dlatego, że oba nazywa się procentem saturacji. W rzeczywistej dokumentacji korekta błędu wymaga odpowiedniej procedury, potwierdzenia źródła i zachowania śladu zmiany.
+
+### 8.3. Metoda pomiaru to osobne pytanie
+
+Klasyczne urządzenie pulsoksymetryczne szacuje saturację na podstawie właściwości optycznych krwi. Nie jest pełnym analizatorem wszystkich postaci hemoglobiny. FDA wskazuje szereg czynników, które mogą ograniczać dokładność pomiaru, a CDC podkreśla, że w obecności karboksyhemoglobiny zwykły pulsoksymetr dwufalowy nie daje wiarygodnej oceny przy podejrzeniu zatrucia tlenkiem węgla. Nie oznacza to, że każdy odczyt zgodny z innym pomiarem jest prawidłowy, ani że przypadkowa rozbieżność wskazuje określoną przyczynę. W szczególności nie należy uzupełniać nieznanej frakcji hemoglobiny przez odjęcie SpO₂ od innej liczby.
+
+Również napis „SaO₂ z gazometrii” nie zawsze określa pełną metodę uzyskania wartości. Niektóre wyniki mogą być obliczane z innych parametrów przy zastosowaniu założeń modelu, a inne mierzone metodami hemoksymetrycznymi. Wynik obliczony nie jest dodatkowym niezależnym pomiarem tej samej wielkości. Dwie kolumny raportu mogą korzystać z jednego źródła informacji. Jeśli porównujemy ich zgodność, trzeba wiedzieć, czy nie są ze sobą matematycznie powiązane.
+
+Przykład papierowej karty D mówi: „Urządzenie 1: 75%; raport 2: 75%”. Nie podaje rodzaju wielkości, czasu, źródła ani metody. Nie da się na tej podstawie wyciągnąć wniosku o potwierdzeniu pierwszego wyniku przez drugi. Poprawna notatka brzmi: „Obie karty zawierają tę samą liczbę, lecz brakuje identyfikacji wielkości, metody i kontekstu”. W rzeczywistej sytuacji należy przekazać ograniczenie właściwemu personelowi bez wytwarzania liczb zastępczych.
+
+W przypadku podejrzenia nagłego zagrożenia, w tym możliwego narażenia na tlenek węgla, nie wolno czekać na zmianę wyniku pulsoksymetrii ani uznawać pozornie uspokajającej liczby za podstawę do pozostania w zagrożonym miejscu. Priorytetem jest własne bezpieczeństwo, oddalenie się od zagrożenia i właściwa pomoc ratunkowa; nie wchodzimy samodzielnie do niebezpiecznej strefy. Zajęcia nie obejmują wytwarzania gazu, odtwarzania narażenia ani procedur ratunkowych na uczestnikach.
+
+~~~mermaid
+flowchart TD
+ A["Papierowy zapis saturacji"] --> B["Ustal nazwę, metodę i źródło"]
+ B --> C{"Czy mianownik jest znany?"}
+ C -- "Nie" --> D["Zapisz niejednoznaczność"]
+ C -- "Tak" --> E["Rozdziel sO2 i FO2Hb"]
+ E --> F["Porównaj wyłącznie zgodne miary"]
+ D --> G["Przekaż ograniczenia"]
+ F --> G
+ G --> H["Bez wniosku o przyczynie i bez ordynacji"]
+ I["Podejrzenie nagłego zagrożenia"] --> J["Właściwa pomoc bez czekania na liczby"]
+~~~
+
+**Alternatywa tekstowa:** Odczytujemy nazwę wielkości, metodę oraz jej źródło. Gdy mianownik jest nieznany, zapisujemy niejednoznaczność. Gdy jest znany, rozróżniamy miary funkcjonalną i frakcyjną, a porównujemy wyłącznie zgodne wielkości. Przekazujemy ograniczenia bez przypisywania przyczyn i ordynacji leczenia. W razie nagłego zagrożenia uruchomienie właściwej pomocy nie zależy od ukończenia analizy.
+
+### 8.4. Zadania samodzielne i odpowiedzi 🧩
+
+**I. Mianowniki.** Zestaw papierowy E zawiera 8 N, 2 B i 10 S, a F zawiera 4 N, 1 B i 15 S. Oblicz obie miary dla obu kart oraz porównaj je. 
+
+**J. Brak danych.** W zestawie G znamy informację, że pierwsza miara N/(N+B) wynosi 1/2. Nie znamy N, B ani S. Czy można wyliczyć drugą miarę, całkowitą liczebność lub samą liczbę N? Podaj prosty kontrprzykład.
+
+**K. Zgodność etykiet.** Jedna karta zawiera wyraźnie oznaczone sO₂ i metodę obliczenia, druga niejednoznaczne „sat. %”. Liczby są identyczne. Ułóż zdanie dokumentacyjne z zaznaczeniem niepewności.
+
+**L. Bezpieczeństwo.** W fikcyjnej karcie zapisano podejrzenie nagłego zagrożenia oraz pozornie uspokajający odczyt zwykłego pulsoksymetru. Wyjaśnij, dlaczego dalsza analiza żetonów nie jest priorytetem i czego nie można wykluczyć na podstawie odczytu.
+
+**Klucz (12 pkt samokontroli):** I (3): pierwsza miara w E i F wynosi 80%; druga odpowiednio 40% i 20%; różne mianowniki powodują różnicę. J (3): nie; np. 1 N, 1 B, 0 S daje drugą miarę 50%, a 1 N, 1 B, 2 S daje 25%. Nie znamy łącznej liczebności ani licznika. K (3): pierwsza karta ma określone znaczenie i obliczoną metodę, druga niedookreśloną definicję; zgodność liczbową odnotowujemy, lecz nie deklarujemy zgodności pomiarów. L (3): bezpieczeństwo i natychmiastowa właściwa pomoc mają pierwszeństwo, zwykła pulsoksymetria ma ograniczenia i nie wyklucza narażenia; nie odtwarzamy czynności klinicznych ani nie wchodzimy w strefę zagrożenia. Punkty oceniają rozumienie i bezpieczną komunikację, nie stanowią zmiany wcześniejszej oceny 16/20.
+
+### 8.5. Bibliografia i materiały wielojęzyczne 🌐
+
+- [LOINC, Oxygen Saturation and LOINC](https://loinc.org/kb/users-guide/loinc-technical-briefs/oxygen-saturation-and-loinc), aktualizacja 2009 — definicje dwóch mianowników.
+- [AARC, Blood Gas Analysis and Hemoximetry, 2013](https://pubmed.ncbi.nlm.nih.gov/23901131/) — standard zawodowy, nie instrukcja ćwiczeń na ludziach.
+- [FDA, Pulse Oximeters](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters) — ograniczenia pomiaru; [CDC, Clinical Guidance for Carbon Monoxide Poisoning](https://www.cdc.gov/carbon-monoxide/hcp/clinical-guidance/index.html) — kontekst bezpieczeństwa, nie treść do samodzielnego prowadzenia leczenia.
+- Polska: [KG PSP, Czujka na straży Twojego bezpieczeństwa](https://www.gov.pl/web/kgpsp/czujka-na-strazy-twojego-bezpieczenstwa), edukacja prewencyjna.
+- Czechy: [SZÚ, Oxid uhelnatý](https://szu.gov.cz/odborna-centra-a-pracoviste/centrum-zdravi-a-zivotniho-prostredi/oddeleni-hygieny-ovzdusi-2/vnitrni/oxid-uhelnaty/), wiedza o zagrożeniach środowiskowych; nie wykorzystujemy podanych wartości ekspozycji w ćwiczeniu.
+- Media społecznościowe, USA: [CDC, Prevent Carbon Monoxide Poisoning](https://www.youtube.com/watch?v=jgq8fOKYn1A), 2018. Zweryfikowany opis materiału prewencyjnego, nie przyjęto, że film odtworzono. Alternatywa tekstowa: porównaj rolę prewencji opisaną w polskim materiale PSP z ograniczeniami pomiarowymi określonymi przez FDA i CDC. Nie kopiujemy nagrania.
+
+Dostęp 25.12.2026. Rozwinięcie przeznaczone do recenzji pulmonologicznej i laboratoryjnej; rzeczywisty import Moodle pozostaje niesprawdzony.
