@@ -5218,7 +5218,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 92.11. Duszpasterstwo osób po rozpadzie związku
 - Plik: `92_11_duszpasterstwo_osob_po_rozpadzie_zwiazku.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](92_11_duszpasterstwo_osob_po_rozpadzie_zwiazku.md)
 
 ### Rozdział 93. Warsztaty przedmałżeńskie
 - Plik: `93_00_warsztaty_przedmalzenskie.md`
