@@ -67,3 +67,100 @@ Punktacja: rozróżnienie trzech form modlitwy i ich celów 4, analiza sześciu 
 4. National Center for Complementary and Integrative Health. Meditation and mindfulness: effectiveness and safety. [NCCIH](https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety).
 
 Źródła sprawdzono 24.12.2026; recenzja i Moodle pozostają otwarte.
+
+
+## 7. Warsztat pogłębiający: jak czytać informacje o dobrostanie duchowym bez mierzenia wiary 🧭
+
+**Czas pracy: 90 minut.** Uczestnik odróżnia dobrostan deklarowany od preferencji dotyczącej praktyki duchowej, obserwacji organizacyjnej, wyniku klinicznego i teologicznej interpretacji życia wiary. Potrafi przeczytać fikcyjny raport, rozpoznać ograniczenie narzędzia pomiarowego oraz przedstawić jego wyniki bez obietnic uzdrowienia, nawrócenia lub oceny religijności. Zajęcia obejmują tylko opis i analizę wymyślonych danych. Nie stosujemy kwestionariuszy na uczestnikach, nie prosimy o religijne świadectwa, nie wykonujemy praktyk modlitewnych ani procedur diagnostycznych.
+
+### 7.1. Co można, a czego nie można zmierzyć?
+
+Dobrostan jest pojęciem wieloznacznym. W codziennym języku może dotyczyć poczucia spokoju, zadowolenia z życia, możliwości działania, relacji społecznych, bezpieczeństwa czy odkrywania sensu. Pomiar zawsze odnosi się do określonej definicji, narzędzia i warunków zbierania danych. Jeśli nie wiemy, o jaki aspekt zapytano, sama liczba nie pozwala interpretować wyniku.
+
+WHO w ramach projektu WHOQOL opisuje jakość życia jako indywidualną percepcję własnej sytuacji w kontekście kultury, wartości, celów i oczekiwań [5]. Jedno z opracowanych rozszerzeń, WHOQOL-SRPB, dotyczy duchowości, religijności i osobistych przekonań. Jest to sposób ujmowania aspektów jakości życia w badaniach, nie teologiczna metoda oceny człowieka i nie sposób potwierdzania nadprzyrodzonych zjawisk.
+
+European Association for Palliative Care (EAPC) w opisie pracy grupy zajmującej się opieką duchową podkreśla wielowymiarowość duchowości: znaczenie sensu, wartości, relacji i ewentualnego odniesienia do tego, co uznaje się za święte [6]. Takie podejście pomaga chronić wolność ludzi o różnych przekonaniach. Nie każda osoba określa swoje potrzeby religijnym językiem. Ktoś może czerpać z wiary istotne wsparcie; ktoś inny może chcieć rozmowy o ważnych dla siebie relacjach bez odniesień wyznaniowych. Żadne z tych wyborów nie ustanawia skali wartości człowieka.
+
+| Pojęcie | Co opisuje | Czego sam zapis nie rozstrzyga |
+|---|---|---|
+| Preferencja | Czy osoba życzy sobie określonej formy kontaktu lub praktyki | Jaki jest jej stan zdrowia albo prywatne przekonania w całości |
+| Realizacja wsparcia | Czy możliwe było zorganizowanie uzgodnionego działania | Czy doszło do korzystnego wyniku klinicznego |
+| Deklarowany dobrostan | Doświadczenie opisane za pomocą określonego narzędzia lub słów | Przyczyny doświadczenia i stan duchowy osoby |
+| Wynik kliniczny | Informacja o określonej, właściwie zdefiniowanej wielkości zdrowotnej | Czy osoba otrzymała oczekiwaną pomoc duchową |
+| Interpretacja religijna | Sens praktyki w danej tradycji, zgodnie z jej nauczaniem | Czy nastąpiła określona zmiana biochemiczna lub rozpoznanie kliniczne |
+
+### 7.2. Granice używania narzędzi i skal
+
+W literaturze o jakości życia spotyka się różne skale. Na przykład FACIT-Sp-12 przedstawia w opisie narzędzia aspekty dobrostanu duchowego odnoszące się do sensu, pokoju i wiary [7]. Nie wolno nadać dowolnej własnej tabeli identycznej nazwy tylko dlatego, że zawiera podobne wyrazy. Narzędzia badawcze mają określone wersje, zakresy, warunki opracowania, instrukcje i wymagania licencyjne. W module nie powielamy pozycji kwestionariusza ani jego instrukcji, nie dokonujemy oceny wyników tego narzędzia.
+
+Jakość wnioskowania zależy od tego, czy dane narzędzie odpowiada rozważanemu pytaniu, dla jakiej grupy zostało zbadane, jaki okres obejmuje odpowiedź i co oznacza dany wynik. Nie można porównać dwóch skal wyłącznie dlatego, że mają po dziesięć pozycji albo podobną nazwę. Ważne są definicje mierzonych wielkości, zakres, sposób odpowiedzi oraz właściwości pomiarowe. Równie istotne jest odróżnienie bezpośredniej relacji osoby od wrażenia zewnętrznego obserwatora.
+
+Prawo do prywatności i autonomia mają tu znaczenie szczególne. Gdy osoba odmawia odpowiedzi na pytanie o życie wewnętrzne, nie jest to dowód obniżonego dobrostanu. Odmowa i brak danych nie są tym samym co brak nadziei. Nie powinno się przeliczać zgody na rozmowę o wierze na punktację opieki. W ramach kursu nie zadajemy rzeczywistym uczestnikom pytań o ich osobiste przekonania, nie przypisujemy im żadnych wyników i nie przechowujemy dokumentacji duszpasterskiej.
+
+### 7.3. Rozróżnienie tradycji chrześcijańskiej i oceny klinicznej
+
+Katechizm Kościoła Katolickiego 2710–2719 przedstawia kontemplację w kontekście więzi z Bogiem. Rozpatruje modlitwę także w sytuacjach, gdy człowiek doświadcza trudności i ograniczeń. W KKK 1508 wyjaśniono, że nawet intensywna modlitwa nie zawsze prowadzi do fizycznego uzdrowienia. Wnioski teologiczne nie są tożsame z wnioskami o skutkach badanego programu zdrowotnego.
+
+Właśnie dlatego określenie spokoju, nadziei lub troski o dobrostan nie powinno być utożsamiane z miarą wiary. Można pytać o jakość organizacji dobrowolnego wsparcia, a jednocześnie uznawać, że wartość modlitwy w tradycji chrześcijańskiej nie sprowadza się do pojedynczego wymiernego skutku. Nie oznacza to, że badania o jakości życia są bezwartościowe. Oznacza, że trzeba uczciwie nazwać granicę ich wniosków.
+
+Inny problem powstaje, gdy opis nadziei czy wsparcia zaczyna być przedstawiany jako dowód, że można odstawić leczenie. W tym kursie konsekwentnie oddzielamy autorską refleksję o duchowości od wiedzy medycznej. Nie wyjaśniamy choroby winą osoby, siłą jej wiary ani rzekomą obecnością niepotwierdzonych energii. W sytuacji wymagającej pomocy pozostaje właściwa profesjonalna opieka; wsparcie duchowe jest dobrowolne i nie zastępuje działań medycznych. Rozdział nie instruuje w sprawowaniu sakramentów ani nie ustanawia uprawnień duszpasterskich.
+
+### 7.4. 🧪 Przykład rozwiązany: fikcyjny zbiór D-90
+
+Organizacja edukacyjna przygotowała katalog form wsparcia. W fikcyjnym modelu zebrano pięć zapisów dotyczących konkretnych próśb, a następnie odnotowano ewentualną realizację. W dwóch wpisach pojawiła się także wymyślona samoocena „zadowolenie z możliwości wyboru”, podana w skali S od 0 do 10, gdzie większa wartość oznacza większe zadowolenie. Skala ta jest całkowicie umowna, niezwalidowana i nie pochodzi z WHOQOL ani FACIT. Nie jest oceną religijności ani zdrowia.
+
+| Karta | Preferencja | Status organizacyjny | S, jeśli podano |
+|---|---|---|---:|
+| D-01 | Dobrowolny kontakt duchowy | Prośbę zrealizowano | 8 |
+| D-02 | Informacje tekstowe | Przekazano wybrany format | 7 |
+| D-03 | Cisza bez udziału innych | Zapewniono możliwość wyboru | brak odpowiedzi |
+| D-04 | Odmowa proponowanej formy | Odmowę uszanowano | brak pytania |
+| D-05 | Kontakt z wybraną osobą, termin nieustalony | Sprawa organizacyjna oczekuje | brak odpowiedzi |
+
+Fikcyjny autor raportu oblicza średnią S z pięciu rekordów jako (8 + 7 + 0 + 0 + 0)/5 = 3. Następnie uznaje, że „dobrostan duchowy wszystkich pięciu osób wynosi trzy punkty”. Arytmetyka odpowiada liczbom wprowadzonym przez autora, lecz trzy zera nie pochodzą ze źródła. Nie mamy też pomiaru duchowego dobrostanu: S odnosi się tylko do zadowolenia z możliwości wyboru.
+
+Właściwy opis brzmi: „Dwie z pięciu kart zawierają odpowiedź na wymyśloną skalę S, wartości 8 i 7. Ich średnia wynosi 7,5. Dla pozostałych kart odpowiedzi nie podano albo pytania nie zadano. Nie ustalono wyniku wszystkich osób ani dobrostanu duchowego”. Karta D-04 nie powinna stać się oceną porażki, gdyż uszanowanie odmowy jest ważnym wynikiem organizacyjnym.
+
+W ćwiczeniu możemy odrębnie opisać proporcję realizacji próśb z D-01, D-02 i D-03 oraz nierozstrzygnięte oczekiwanie D-05, bez przekształcenia odmowy w niespełnioną potrzebę. Jeśli badamy dostępność, trzeba jawnie ustalić, jakie przypadki należą do mianownika danego wskaźnika. Nie modyfikujemy liczby mianownika po poznaniu danych jedynie po to, aby raport wyglądał korzystniej.
+
+### 7.5. 🗺️ Diagram interpretacji
+
+```mermaid
+flowchart TD
+    A["Fikcyjna karta wsparcia"] --> B["Ustal pytanie i rodzaj odpowiedzi"]
+    B --> C{"Czy osoba podała wartość?"}
+    C -->|Nie| D["Zachowaj brak odpowiedzi albo odmowę"]
+    C -->|Tak| E["Zapisz zakres, czas i znaczenie skali"]
+    D --> F["Odrębnie opisz wynik organizacyjny"]
+    E --> F
+    F --> G["Nazwij granice wniosku"]
+    G --> H["Bez oceny wiary i bez obietnic zdrowotnych"]
+```
+
+**Opis tekstowy:** ustal pytanie oraz rodzaj odpowiedzi, nie zastępuj odmowy lub nieobecnej wartości zerem. Podaną informację opisz według tego, co rzeczywiście dotyczyło pomiaru. Wynik organizacyjny odnotuj osobno. Na końcu przedstaw ograniczenia bez przypisywania ludziom stanu duchowego lub klinicznego.
+
+### 7.6. Sześć ćwiczeń z kluczem ✅
+
+1. **Nazwa wyniku:** fikcyjna skala dotyczy zadowolenia z czytelności instrukcji, autor nazywa ją „skalą wiary”. Wskaż problem i neutralne określenie wyniku.
+2. **Brak odpowiedzi:** trzy wartości to 5, 7 i brak. Czy poprawna średnia wszystkich rekordów to 4? Uzasadnij.
+3. **Odmowa:** osoba w modelu nie chce korzystać z określonej formy wsparcia. Czy odmowa dowodzi nieobecności potrzeby sensu lub duchowości?
+4. **Dwa narzędzia:** karta A zawiera własną skalę zadowolenia, a karta B nazwę FACIT-Sp-12. Autor twierdzi, że wyniki można połączyć, jeśli oba mają liczby. Dlaczego to nie wystarcza?
+5. **Wiara i zdrowie:** ulotka obiecuje ustąpienie każdej choroby po określonej praktyce religijnej. Przygotuj korektę odwołującą się do KKK 1508 i granic dowodów klinicznych.
+6. **Przekaz:** utwórz dwuzdaniowy raport D-90: odrębnie opisz S i uszanowaną odmowę, bez orzekania o zdrowiu lub wierze.
+
+**Klucz:** 1. Nazwa nie odpowiada pytaniu. Zapis powinien mówić o zadowoleniu z czytelności, nie o wierze. 2. Nie; brak nie jest zerem. Średnia dwóch znanych wartości wynosi 6, a średniej wszystkich trzech nie wyznaczono. 3. Nie; odmowa dotyczy wskazanej formy. Nie pozwala określić całości potrzeb ani prywatnych przekonań. 4. Są to różne konstrukty i narzędzia; potrzebne są właściwe definicje i dowody porównywalności, których nie przedstawiono. 5. Katolickie nauczanie nie gwarantuje uzdrowienia dzięki modlitwie; twierdzenie kliniczne wymaga odpowiednich dowodów. Nie zastępujemy opieki zdrowotnej praktykami religijnymi. 6. Dwie odpowiedzi na modelowe S wynoszą 8 i 7, reszty nie podano; odmowę D-04 uszanowano. Nie ma podstaw do oceny dobrostanu duchowego ani efektu zdrowotnego.
+
+**Rubryka (12 pkt):** 0–2 za każde zadanie. Pełne dwa punkty za trafną odpowiedź i ograniczenie zakresu, jeden za odpowiedź częściową, zero za zasadniczy błąd lub nieuprawnioną ocenę osoby. Rubryka formacyjna nie zmienia ustawień Moodle, nie mierzy religijności ani jakości duchowej osoby.
+
+### 🌍 Źródła i materiały pogłębienia
+
+5. WHO, [WHOQOL — Measuring Quality of Life](https://www.who.int/tools/WHOQOL), [WHOQOL toolkit](https://www.who.int/toolkits/whoqol), opis konstruktów jakości życia oraz modułu dotyczącego duchowości, religijności i osobistych przekonań.
+6. EAPC, [Spiritual Care Reference Group](https://eapcnet.eu/eapc-groups/reference/spiritual-care/), europejskie źródło towarzystwa specjalistycznego dotyczące opieki duchowej i wielowymiarowości duchowości.
+7. FACIT, [FACIT-Sp-12](https://www.facit.org/measures/facit-sp-12), oficjalny opis narzędzia i zasad licencjonowania. Nie kopiujemy formularza ani nie obliczamy jego rzeczywistych punktów.
+8. KKK [2710–2719, modlitwa kontemplacyjna](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_1/iii_contemplative_prayer.html) oraz [1500–1510, w tym 1508](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), oficjalne źródło teologiczne, nie badanie kliniczne.
+9. EAPC, Europa, grupę prowadzą między innymi eksperci z Portugalii i Wielkiej Brytanii: [EAPC Spiritual Care Reference Group: who we are and what we are doing](https://www.youtube.com/watch?v=h9gNS1mMA-o), webinar 30.11.2023, publikacja 12.12.2023, opis wydarzenia w języku angielskim, pomoc do rozróżnienia pracy interdyscyplinarnej i praktyk religijnych.
+10. WHO, [Palliative care improves the quality of life of patients with life-threatening illness](https://www.youtube.com/watch?v=ZnGXV8SCMo0), 9.10.2021, oficjalny materiał społecznościowy o jakości życia i opiece, nie dowód skuteczności konkretnej modlitwy ani wskazówka terapeutyczna.
+
+Strony i dostępne opisy sprawdzono 25.12.2026. Multimedia tylko jako odnośniki; nie kopiowano materiałów ani nie potwierdzono pełnego odsłuchu i napisów. Brak potwierdzonych dodatkowych źródeł z innych regionów nie jest zastępowany losowymi linkami. Wymagana niezależna recenzja teologiczna, psychologiczna i metodologiczna.
+
+**Podsumowanie:** można badać organizację wsparcia i określone aspekty jakości życia, ale nie wolno utożsamiać tych pomiarów z wartością człowieka, jego wiarą ani skutkiem klinicznym. Rzetelny opis zachowuje to, co podano, odnotowuje niewiedzę i chroni dobrowolność.
