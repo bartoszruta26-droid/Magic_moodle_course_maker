@@ -107,3 +107,119 @@ Punktacja po 0–4 za metrykę, jakość techniczną, rachunki, opis wzorca i be
 5. GOLD. Global Strategy for Prevention, Diagnosis and Management of COPD. Pocket Guide 2027; v1.1, 20 listopada 2026. [PDF](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf).
 
 Źródła sprawdzone 23.12.2026. Dane, przypadki i diagram autorskie; niezależna recenzja kliniczna, render diagramu i próba importu Moodle pozostają otwarte.
+
+
+## 7. 📊 Rozszerzona pracownia kontroli jakości: współzmienność a zgodność sparowanych wyników
+
+### 7.1. Cel i organizacja
+
+Po zakończeniu zajęć uczestnik potrafi odróżnić podobny kierunek zmian dwóch serii liczbowych od zgodności odpowiadających sobie wyników, obliczyć różnice ze znakiem i bez znaku oraz wyjaśnić, kiedy średnia różnica ukrywa rozbieżności poszczególnych par. Umie kontrolować identyfikatory źródeł, oddzielać brak pary od pary zgodnej, sporządzić czytelny raport niepewności i przekazać pytanie właściwej pracowni.
+
+Przewidywany czas: 55–60 minut. Materiały: papier, ołówek i ewentualnie kalkulator. Wszystkie dane są wymyślonymi liczbami w jednostkach modelowych u. Nie są wynikami spirometrii, DLCO, pomiarów objętości płuc ani wartościami referencyjnymi. Nie wykonujemy badań, nie uruchamiamy ani nie kalibrujemy aparatury i nie wyznaczamy kryterium klinicznej akceptacji. Celem jest logiczna analiza dokumentacji, nie autoryzacja zamienności dwóch metod.
+
+### 7.2. Dlaczego podobny wykres nie gwarantuje zgodności?
+
+Standard ERS/ATS z 2022 r. dotyczący interpretacji badań czynnościowych podkreśla konieczność uwzględniania jakości technicznej, zmienności biologicznej oraz niepewności wyniku. Rozróżnia interpretację fizjologiczną od dalszej integracji klinicznej [6]. W rozdziale 4.10 omawiano już akceptowalność manewru, powtarzalność serii oraz prawidłowe odniesienia. W tej dodatkowej pracowni skupimy się na odrębnym problemie: czy dwie serie liczb opisujące te same abstrakcyjne przypadki rzeczywiście przekazują podobne wartości, czy jedynie podobny układ zmian?
+
+Korelacja opisuje stopień współzmienności, a nie bezpośrednio wartości różnic pomiędzy obserwacjami. Jeżeli liczba w jednej serii rośnie, a w drugiej zazwyczaj również rośnie, można mieć silny związek. Nie oznacza to jednak, że obie wartości są zbliżone. Przykładowo seria o wartościach 10, 20, 30, 40 oraz seria 20, 30, 40, 50 mają idealnie ten sam kierunek i równe odstępy. Druga jest jednak zawsze wyższa o 10 u. Dla każdej pary występuje ta sama niezerowa różnica. Podobieństwo kształtu wykresów nie rozwiązuje tego problemu.
+
+W klasycznej pracy Bland i Altman dotyczącej porównywania metod pomiarowych zwrócono uwagę, że sam współczynnik korelacji nie pozwala ustalić zgodności na poziomie potrzebnym do oceny zamienności metod [7]. Autorzy zaproponowali analizę różnic między odpowiadającymi sobie obserwacjami między innymi w postaci graficznej. Późniejsze opracowanie omawia rozwinięcia tej metody dla bardziej złożonych sytuacji [8]. W naszym kursie wykorzystamy jedynie opisowy, uproszczony fragment rozumowania: sprawdzimy identyfikatory, policzymy różnice i opiszemy ich kierunki. Nie obliczamy klinicznych granic zgodności i nie przeprowadzamy rzeczywistego badania walidacyjnego.
+
+Istotne jest także rozdzielenie typów różnicy. Jeżeli kolejne pary wykazują podobną różnicę w tym samym kierunku, można opisać ją jako stałe przesunięcie w obrębie fikcyjnego zbioru. Jeżeli niektóre pary mają dodatnią, a inne ujemną różnicę, ich średnia może być bliska zeru mimo dużych odchyleń poszczególnych par. W realnej dokumentacji przyczyna może dotyczyć definicji parametru, warunków, zaokrąglenia, jednostek, jakości, źródła lub innych czynników. Nie rozstrzygamy przyczyny na podstawie samego kształtu różnic. Nie próbujemy korygować urządzenia ani dopisywać wartości według znalezionego wzorca.
+
+### 7.3. 📏 Autorski model par X i Y
+
+Prowadzący tworzy dwie kolumny X oraz Y, które odnoszą się do fikcyjnego parametru U. Wszystkie kompletne pola są wyrażone w u i mają jawnie wskazany ten sam zakres. Wiemy, że każdy wiersz obejmuje odpowiadające sobie źródła X i Y, o ile identyfikator został potwierdzony. Nie ustalamy, która kolumna jest „prawdą” ani którą należałoby przyjąć jako metodę wzorcową.
+
+Dla kompletnej pary definiujemy:
+
+- d = Y − X, czyli różnicę ze znakiem;
+- a = |Y − X|, czyli wielkość różnicy bez znaku;
+- m = (X + Y)/2, czyli środek pary, użyteczny jako umowne miejsce umieszczenia punktu na wykresie.
+
+Dla zbioru par możemy dodatkowo obliczyć średnią d i średnią a. Obie mają jednostkę u. Pierwsza opisuje przeciętny kierunek różnicy, druga jej przeciętną wielkość niezależnie od kierunku. Sprawdź również najmniejszą i największą różnicę d, aby zachować informację o rozrzucie w danych. Nie jest to statystyczny przedział ufności ani granica akceptacji. W rzeczywistym porównaniu metod potrzebna jest odpowiednio zaprojektowana analiza, kontrola powtarzalności i wielkość próby odpowiednia do zadania. Cztery papierowe pary nie mogą zastąpić tego procesu.
+
+Jeżeli którakolwiek liczba w parze jest niedostępna, d, a i m pozostają nieustalone w tym modelu. Nie wpisujemy d=0 ani nie zastępujemy brakującego Y wartością X. Pokrycie par obliczamy jako liczbę par kompletnych podzieloną przez liczbę wszystkich przewidzianych identyfikatorów. W przypadku dwóch źródeł z identycznym numerem, ale innymi warunkami lub chwilami, sama zgodność identyfikatora nie wystarcza do uznania pary. Należy zachować opis porównywalności.
+
+### 7.4. Przykład rozwiązany krok po kroku
+
+Prowadzący daje dwa zbiory o czterech kompletach par:
+
+| Id | XA | YA | XB | YB |
+|---|---:|---:|---:|---:|
+| 1 | 10 | 14 | 10 | 6 |
+| 2 | 20 | 24 | 20 | 24 |
+| 3 | 30 | 34 | 30 | 26 |
+| 4 | 40 | 44 | 40 | 44 |
+
+Krok pierwszy: oblicz różnice dla A: 4, 4, 4, 4 u. Średnia d=4 u i średnia a=4 u. Najmniejsza i największa różnica mają tę samą wartość 4 u. W tym małym fikcyjnym zbiorze zaobserwowano stałe przesunięcie. Nie przypisujemy go błędnej kalibracji, ponieważ nie ma żadnych informacji dotyczących aparatury ani przyczyn. Wiemy tylko, że Y jest konsekwentnie wyższe od X o cztery jednostki dla pokazanych par.
+
+Krok drugi: dla B różnice to −4, +4, −4, +4 u. Średnia d=0 u, średnia a=4 u. Rozstęp d obejmuje od −4 do +4 u. Żadna para nie jest identyczna pomimo średniej różnicy równej zeru. W porównaniu z A średnia różnica ze znakiem jest mniejsza, ale przeciętna wielkość różnicy pozostaje taka sama. Nie można zatem opisać B jako źródła dokładniejszego wyłącznie dlatego, że średnia d wynosi zero.
+
+Krok trzeci: narysuj wykres papierowy różnic w funkcji środka pary. Na osi poziomej zaznacz m, na pionowej d. W A punkty będą na jednej umownej wysokości 4 u z rosnącymi środkami 12, 22, 32, 42 u. W B środki to 8, 22, 28, 42 u, a wysokości naprzemiennie −4 i +4 u. Zapisz te liczby także w tabeli, aby ćwiczenie pozostawało dostępne bez wizualizacji. Linia d=0 oznacza równość wartości w poszczególnych parach, a nie ich kliniczną akceptację. W obu wykresach brakuje punktów dokładnie na tej linii.
+
+Krok czwarty: sformułuj raport. „W fikcyjnym zestawie A wszystkie cztery pary różnią się o +4 u. W B średnia różnica ze znakiem wynosi zero, lecz każda para różni się bezwzględnie o 4 u. Średnie wielkości różnic są zatem równe, a kierunki odmienne. Dane nie wystarczają do oceny zamienności metod ani ustalenia przyczyn różnic”. Raport opisuje dane, nie tworzy ocen technicznych lub zaleceń klinicznych.
+
+~~~mermaid
+flowchart TD
+ A[Ustal parametr, wersję i jednostkę] --> B{Potwierdzone powiązanie par}
+ B -->|Nie| C[Zgłoś brak lub nieporównywalność]
+ B -->|Tak| D{Obie wartości dostępne}
+ D -->|Nie| C
+ D -->|Tak| E[Oblicz różnicę ze znakiem i bez znaku]
+ E --> F[Sprawdź zakres i układ różnic]
+ F --> G[Podaj mianownik i ograniczenia]
+ C --> G
+ G --> H[Przekaż pytanie do odpowiedzialnego źródła]
+~~~
+
+Opis alternatywny: sprawdź pochodzenie, zgodność parametru i par. Przy brakach zgłoś ograniczenie. Dla kompletnych zgodnych par oblicz różnicę ze znakiem i jej wielkość. Sprawdź rozkład różnic, podaj rzeczywistą liczbę par i zakres wniosku. Nie koryguj sprzętu lub metod na podstawie modelu.
+
+### 7.5. 📝 Praca samodzielna
+
+1. Dla serii C mamy pary X/Y: 20/22, 40/44, 60/66, 80/88. Oblicz d, a, ich średnie i zakres d. Czy różnica jest stała w jednostkach u? Czy stosunek Y/X jest stały? Wyjaśnij różnicę między przesunięciem addytywnym i multiplikatywnym na podstawie danych. Nie interpretuj tego jako zalecenia korekty pomiarów.
+
+2. Dla serii D mamy pięć przewidzianych par X/Y: 10/10, 20/22, 30/brak, 40/38, 50/brak. Ustal liczbę kompletnych par, pokrycie, średnie d i a. Czy średnia d=0 dowodzi identyczności wszystkich wyników? Podaj, ile z przewidzianych par nie ma ustalonej różnicy.
+
+3. Porównaj dwa fikcyjne zestawy E i F. E: X=2, 4, 6, 8, Y=7, 9, 11, 13. F: X=2, 4, 6, 8, Y=2, 4, 6, 8. W obu serie poruszają się zgodnie w rosnącym kierunku. Oblicz średnią różnicę d i średnią wielkość a obu zestawów. Wyjaśnij, dlaczego samo porównanie kolejności wartości lub korelacji nie wykazuje różnicy zgodności. Nie wyznaczaj klinicznych dopuszczalnych odchyleń.
+
+4. W fikcyjnym rejestrze G1 ma X=10 u z okresu P, Y=14 u z okresu Q; G2 ma X=15 u i Y=15 u, ale nie potwierdzono tożsamości źródeł. G3 ma X=20 u, Y=20 u, zgodne źródła i okres. Które pary wolno uznać za porównywalne przy zasadach tej pracowni? Napisz raport o ograniczeniach, wskaż pytanie do odpowiedzialnego zespołu. Wyjaśnij też, dlaczego w rzeczywistym nagłym zagrożeniu zdrowia lub życia pomoc ratunkowa ma pierwszeństwo przed dokończeniem tabeli.
+
+### 7.6. ✅ Klucz i rubryka
+
+**1.** d to 2, 4, 6 i 8 u; średnia d=5 u, średnia a=5 u, zakres d od 2 do 8 u. Różnica addytywna nie jest stała. Wszystkie stosunki Y/X wynoszą 1,1. To właściwość syntetycznego zbioru, nie stwierdzenie błędu skali rzeczywistej aparatury. Nie należy przenosić tej zależności na inne dane.
+
+**2.** Trzy kompletne pary spośród pięciu, pokrycie 3/5=60%. Różnice 0, +2, −2 u dają średnią d=0 u oraz średnią a=(0+2+2)/3=1,33 u w przybliżeniu. Dwie z pięciu przewidzianych par są niepełne, a dwie kompletne różnią się o niezerowe wartości. Nie imputujemy braków.
+
+**3.** E: d i a średnio po 5 u. F: obie średnio 0 u. W obu przypadkach zależność między wartościami ma doskonale rosnący charakter, jednak E zawiera stałe przesunięcie względem X. Analiza korelacji bezpośrednio nie mierzy różnic. Zgodność modelowa F nie dowodzi poprawności rzeczywistych metod.
+
+**4.** G3 ma potwierdzony zakres oraz zgodne źródła. G1 i G2 wymagają doprecyzowania przed obliczeniem porównywalnych różnic. Raport: „Jedna para ma potwierdzoną zgodność zakresu i tożsamości, dwie wymagają informacji o okresie lub źródle. Równość G2 nie stanowi dowodu dobrej zgodności”. W rzeczywistym bezpośrednim zagrożeniu zdrowia lub życia należy pilnie uzyskać pomoc, w Polsce numery 112 albo 999 [11]; wyjaśnienie dokumentacji nie może jej opóźniać.
+
+| Kryterium | 2 pkt za poprawny rezultat i uzasadnienie |
+|---|---|
+| Definicje | Odróżnia współzmienność i zgodność. |
+| Arytmetyka | Poprawne różnice i kierunki dla C. |
+| Braki | Poprawny mianownik D i pokrycie par. |
+| Uśrednianie | Odróżnia średnią znaku od wielkości różnic. |
+| Porównywalność | Zachowuje źródło, okres i jawne ograniczenia. |
+| Bezpieczeństwo | Nie koryguje aparatury i nie opóźnia pomocy. |
+
+Przyznaj 1 punkt za częściowy rezultat albo brak uzasadnienia, 0 za błąd zasadniczy lub brak odpowiedzi. Maksimum 12, próg 9/12. Po pomyłce uczestnik powtarza rachunki na kartach, nie na urządzeniu. Żaden wynik nie stanowi potwierdzenia klinicznej jakości lub zamienności metod.
+
+### 7.7. 🌍 Źródła i materiały uzupełniające
+
+[6] ERS/ATS, [Technical standard on interpretive strategies for routine lung function tests](https://publications.ersnet.org/content/erj/60/1/2101499/), 2022, anglojęzyczny standard interpretacyjny i znaczenie jakości oraz niepewności.
+
+[7] Bland JM, Altman DG, [Statistical methods for assessing agreement between two methods of clinical measurement](https://pubmed.ncbi.nlm.nih.gov/2868172/), 1986, oryginalna publikacja metodologiczna, język angielski. Podstawa odróżnienia korelacji od analizy różnic.
+
+[8] Bland JM, Altman DG, [Measuring agreement in method comparison studies](https://pubmed.ncbi.nlm.nih.gov/10501650/), 1999, praca metodologiczna dotycząca m.in. złożonych przypadków i niepewności. Model nie jest pełną analizą opisaną w publikacji.
+
+[9] Polskie Towarzystwo Chorób Płuc, [Spirometria – badanie, które może uratować życie](https://www.youtube.com/watch?v=lTP5D55mIlc), polski film edukacyjny około 2022 według indeksu. Do dyskusji o znaczeniu badań i jakości raportu; nie odtwarzamy pokazywanych czynności.
+
+[10] Oddychajmy.pl, [Czym jest spirometria](https://oddychajmy.pl/video/czym-jest-spirometria/), polski materiał edukacyjny, aktualizacja strony 21.10.2022. Do omówienia komunikowania celu badania i potrzeby odpowiedniej oceny, nie jako źródło wykonywania manewrów.
+
+[11] Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski portal publiczny o pomocy w stanach zagrożenia.
+
+Strony i indeksowane opisy sprawdzono 25 grudnia 2026. Nagrania nie zostały odtworzone w całości. Nie potwierdzono trafnych linków rosyjskojęzycznych, czeskich, słowackich, chińskich i pozostałych regionów w tym podejściu. Nie wprowadzano niezweryfikowanych adresów.
+
+Podsumowanie: identyczny kierunek zmian nie gwarantuje wartości zgodnych w parach, a średnia różnica bliska zeru może ukrywać rozbieżności. Podstawą rzetelnej kontroli jakości jest określenie pochodzenia wyniku, kompletności i niepewności, a nie jeden atrakcyjny wskaźnik.
