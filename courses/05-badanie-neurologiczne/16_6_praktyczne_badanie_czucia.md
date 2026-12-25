@@ -301,6 +301,116 @@ W repozytorium pozostają tylko odnośniki. Nie kopiowano filmów, klatek, logo 
 
 Bank powtórkowy: 12 pytań GIFT do lekcji 16.6 **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Pytania pomagają ćwiczyć opis decyzji, a nie samodzielne wykonywanie procedur.
 
+
+## 16.6.16. 🧩 Warsztat: nakładanie się map, zakres pokrycia i zgodność punktów
+
+### Cel i organizacja
+
+Po zakończeniu zajęć uczestnik będzie umiał wskazać zbiór punktów wspólnych dla dwóch fikcyjnych map czucia, sprawdzić, czy tworzą porównywalną parę, i obliczyć wskaźnik zgodności wyłącznie w tym zakresie. Potrafi rozróżnić pokrycie planowanej mapy od odsetka zgodnych wyników oraz wyjaśnić, dlaczego identyczna liczebność oznaczonych pól nie gwarantuje identycznego rozkładu obserwacji. Sporządzi notatkę, która oddziela brak obserwacji od różnicy opisanej w danym punkcie oraz nie zamienia obliczenia liczbowego w rozpoznanie kliniczne.
+
+Warsztat przewiduje 45–55 minut: 15 minut teorii, 15 minut przykładu z nauczycielem, 15 minut czterech zadań pisemnych oraz omówienie. Potrzebne są tylko kartki w kratkę, ołówek i kalkulator. Wszystkie punkty i mapy są sztucznymi oznaczeniami w siatce, nie częściami ciała, dermatomami ani danymi pacjentów. Nie wywołujemy bólu, nie wykonujemy bodźców ostrych, temperaturowych ani wibracyjnych, nie nakładamy opasek, nie ograniczamy wzroku, nie badamy innej osoby. Nie wykorzystujemy atlasu neurologicznego do odtwarzania mapy na ciele. Nie próbujemy wyznaczać poziomu uszkodzenia rdzenia ani stopnia AIS z modelowych odpowiedzi.
+
+### 📚 Teoria: co naprawdę zawiera mapa?
+
+Oceniając dokumentację, należy najpierw ustalić, jakie pytanie postawiono. Relacja osoby o drętwieniu, zapis wykrycia kontaktu, zapis rozróżnienia jego jakości, wynik określonej modalności oraz opis ograniczenia są odrębnymi informacjami. Jeżeli nie odnotowano modalności, trudno stwierdzić, czy dwa podobnie nazwane pola dotyczą tego samego pomiaru. Nawet przy tej samej modalności trzeba sprawdzić orientację, miejsce, warunki i definicję odpowiedzi. Porównanie map nie jest automatycznie porównaniem funkcji układu nerwowego.
+
+W modelu siatkę tworzy osiem pól nazwanych P1–P8. To identyfikatory porządkowe, a nie skróty prawej strony. Używamy czterech znaków:
+
+| Symbol | Znaczenie w modelu | Do czego nie służy |
+|---|---|---|
+| Z | Wpis zgodny z umownie określonym odniesieniem | Nie oznacza braku choroby |
+| R | Wpis różniący się od tego odniesienia | Nie jest rozpoznaniem ubytku ani przyczyny |
+| N | W tym punkcie obserwacja była nieocenialna | Nie wolno zastępować literą R |
+| X | Tego punktu w ogóle nie oceniano | Nie wolno zastępować literą Z ani R |
+
+W ćwiczeniu nie stosujemy punktacji klinicznych klasyfikacji czucia. Symbole pomagają policzyć dostępność danych oraz zgodność zapisów w wymyślonych tabelach. Z i R nazywamy wpisami ocenialnymi w ramach zadanej definicji, a N i X osobnymi statusami braku użytecznego wyniku. Nie wolno ujednolicać N i X do zapisu „wynik prawidłowy”. N nie jest tym samym co brak czucia; X nie jest wynikiem pomiaru. Gdy nie znamy przyczyny pustego pola, należy także pozostawić tę niewiedzę w dokumentacji.
+
+**Pokrycie (zakres opisanych punktów)** odpowiada na pytanie, ile punktów planowanej siatki posiada ocenialny wpis. Jeżeli sześć spośród ośmiu pól zawiera Z lub R, pokrycie wynosi 6/8 = 75%. Nie jest to odsetek zachowanego czucia, lecz wskaźnik dostępności użytecznych wyników w ustalonym zbiorze. Dwie mapy o pokryciu 75% mogą mieć różne brakujące pola. Prawidłowe porównanie wymaga ustalenia, które pola mają ocenialny wpis w obu mapach. Zbiór ten nazywamy częścią wspólną, czyli przecięciem zbiorów.
+
+**Zgodność w części wspólnej** odpowiada na pytanie, w ilu porównywalnych polach etykiety są takie same. Dzielimy liczbę zgodnych par przez liczbę par rzeczywiście ocenialnych i porównywalnych. Nie wolno liczyć zgodności z pól, które posiadają wynik w jednej mapie, a nie posiadają go w drugiej. Iloraz dotyczy konkretnej próbki pól, nie całej siatki ani całej osoby. Dwie identyczne etykiety nie poświadczają ponadto, że są klinicznie poprawne. Miarę zgodności trzeba oddzielić od trafności pomiaru.
+
+Badanie Heutehaus i współautorów analizowało rzetelność rozróżniania ostrego i tępego w określonym projekcie badania neurologicznego. Wyniki zależały m.in. od lokalizacji względem poziomu czucia. Pokazuje to wartość dokładnego opisania warunków i zakresu; prosty procent zgodności z modelu papierowego nie jest statystyką κ obliczoną w badaniu ani wskaźnikiem jakości klinicznej. American Spinal Injury Association udostępnia właściwe materiały ISNCSCI i warunki ich stosowania, włączając odrębne oznaczanie elementów niepoddających się ocenie. Nasza siatka nie kopiuje formularza, nie zmienia jego definicji i nie może go zastąpić.
+
+### ✍️ Przykład rozwiązany krok po kroku
+
+Prowadzący przekazuje dwie mapy, A i B. Dokumentacja modelowa stwierdza jednoznacznie, że etykiety oznaczają te same kategorie, użyto tego samego odniesienia i orientacji siatki. Zgodność kategorii jest więc dopuszczalna do obliczenia na potrzeby przykładu. Brak danych nie jest odtwarzany poprzez wykonywanie prób.
+
+| Pole | Mapa A | Mapa B |
+|---|---|---|
+| P1 | Z | X |
+| P2 | R | N |
+| P3 | Z | Z |
+| P4 | R | R |
+| P5 | Z | R |
+| P6 | Z | Z |
+| P7 | N | Z |
+| P8 | X | R |
+
+**Krok 1.** Zlicz ocenialne pola w mapie A: P1, P2, P3, P4, P5 i P6, razem sześć. W mapie B są to P3, P4, P5, P6, P7 i P8, także sześć. Każda mapa ma pokrycie 6/8 = 75%. Nie wynika z tego, że w obu mapach wykonano dokładnie te same obserwacje ani że zbadano 75% powierzchni ciała. Osiem pól jest arbitralnym zbiorem pedagogicznym, a każde pole reprezentuje osobny wpis, nie jednakową część anatomiczną.
+
+**Krok 2.** Wyznacz część wspólną zbiorów: P3, P4, P5 i P6, czyli cztery pola. Pokrycie wspólne wynosi 4/8 = 50%. P1 i P2 oceniono tylko w A, P7 i P8 tylko w B. W pozostałych polach nie można wprost porównać dwóch ocenialnych etykiet. Suma ocenialnych pól po połączeniu obu map (suma zbiorów bez powtarzania ich elementów) obejmuje wszystkie osiem, ale nie jest tym samym co zakres porównania parami.
+
+**Krok 3.** W części wspólnej P3 jest zgodne (Z i Z), P4 zgodne (R i R), P5 różne (Z i R), P6 zgodne (Z i Z). Są trzy zgodne pary spośród czterech, a więc 3/4 = 75% zgodności w zakresie wspólnym. Trzy zgodności podzielone przez osiem wszystkich pól dałyby 37,5%, ale opisywałyby inną miarę, udział pól jednocześnie porównywalnych i zgodnych we wszystkich planowanych polach. Tego wyniku nie nazywamy zgodnością w części wspólnej. Zbieżność 75% pokrycia i 75% zgodności w tym przykładzie jest liczbowa, nie znaczeniowa.
+
+**Krok 4.** Przygotuj krótką notatkę: „Każda mapa zawiera sześć ocenialnych wpisów spośród ośmiu; wspólne są cztery identyfikatory. Trzy z czterech wspólnych etykiet są zgodne, jedna różna. W czterech pozostałych polach brak porównywalnej pary informacji. Nie rozstrzygnięto przyczyny różnicy P5”. Uczestnik nie może wyliczyć procentu zachowanego czucia ani wskazać rozpoznania z tego wniosku. Gdyby nie ustalono tożsamości modalności i orientacji, nie można byłoby użyć nawet czterech pozornie wspólnych identyfikatorów jako porównywalnych pomiarów.
+
+### 🗺️ Diagram audytu dwóch map
+
+```mermaid
+flowchart TD
+    A["Dwie modelowe mapy z identyfikatorami"] --> B{"Ta sama modalność, orientacja i definicja?"}
+    B -->|Nie lub brak danych| C["Zachowaj oddzielne zapisy"]
+    B -->|Tak| D["Oddziel wpisy ocenialne od N i X"]
+    D --> E["Ustal część wspólną ocenialnych punktów"]
+    E --> F{"Istnieją porównywalne pary?"}
+    F -->|Nie| G["Zgodność nieobliczalna"]
+    F -->|Tak| H["Policz pary zgodne i mianownik wspólny"]
+    C --> I["Udokumentuj zakres i ograniczenia"]
+    G --> I
+    H --> I
+    I --> J["Brak diagnozy i odsetka czucia z modelu"]
+```
+
+Alternatywa tekstowa: najpierw weryfikujemy definicję, modalność i orientację obu map. Gdy są zgodne, wydzielamy ocenialne wpisy obu map, znajdujemy część wspólną i liczymy zgodne pary względem jej liczebności. Jeżeli nie ma porównywalnych par, procentu nie można obliczyć. Każde ograniczenie zachowujemy w dokumentacji. Diagram nie dotyczy klinicznej kwalifikacji ani nagłego zagrożenia.
+
+### 📝 Cztery zadania indywidualne
+
+**A. Różne zakresy, identyczne pokrycie.** W mapie C z sześciu pól ocenialne są P1, P2 i P3, w mapie D z tych samych sześciu pól ocenialne są P4, P5 i P6. Założono zgodną modalność i orientację. Oblicz pokrycie każdej mapy oraz pokrycie wspólne. Czy można obliczyć procent zgodności między nimi? Wyjaśnij różnicę między wynikiem 0% a wynikiem nieobliczalnym.
+
+**B. Zgodność bez pełnego pokrycia.** W dwóch mapach E i F zaplanowano cztery pola, a w obydwu ocenialne są tylko P1 i P2. Wszystkie ich ocenialne etykiety są zgodne: na P1 oba Z, na P2 oba R. Oblicz pokrycie wspólne i procent zgodności w części wspólnej. Kolega uznaje, że „100% zgodności dowodzi prawidłowego wyniku całej mapy”. Napisz, dlaczego to nieuprawnione. Co oznacza wspólne R?
+
+**C. To samo oznaczenie, odmienne znaczenie.** Dwie fikcyjne karty zawierają P4 = Z i P5 = R, ale przy pierwszej karcie zapisano „modalność dotyk”, przy drugiej „rozróżnianie jakości bodźca”; ponadto nie podano, czy orientacja map jest wspólna. Ktoś chce policzyć 2/2 zgodnych par i uznać, że stan czucia nie zmienił się pomiędzy kartami. Ułóż notatkę o ograniczeniu interpretacji, nie wpisując liczby odsetka zgodności, gdy warunek porównania nie został spełniony. Wskaż, czym różni się identyczność etykiet tekstowych od porównywalności pomiaru.
+
+**D. Pierwszeństwo alarmowej reakcji.** Fikcyjna osoba zgłasza nagłe drętwienie połowy twarzy oraz trudność wyraźnego mówienia. W historycznym dokumencie oznaczono cztery pola jako Z i część pól pozostawiono nieocenioną. Student chce uzupełnić brakujące pola, aby dopiero podjąć decyzję o zgłoszeniu sytuacji. Wskaż błąd i bezpieczną reakcję. Nie sugeruj samodzielnych badań potwierdzających ani rozpoznania neurologicznego.
+
+### ✅ Klucz odpowiedzi
+
+**A.** Każda mapa ma pokrycie 3/6 = 50%. Część wspólna ocenialnych pól jest pusta, a pokrycie wspólne wynosi 0/6 = 0%. Nie ma żadnej pary do obliczenia zgodności, więc mianownik wynosi zero i procent zgodności jest nieobliczalny. Przy 0% zgodności potrzebny byłby niezerowy zbiór porównywalnych par, spośród których żadna nie jest zgodna. To inna sytuacja niż brak jakichkolwiek par.
+
+**B.** Wspólne są dwa spośród czterech pól: pokrycie 2/4 = 50%. Zgodność wynosi 2/2 = 100% w części wspólnej. Brak obserwacji pozostałych dwóch pól nie oznacza prawidłowości. Ponadto zgodność R/R jest zgodnością opisów różnicy względem odniesienia, nie potwierdzeniem braku problemu. Zgodność dwóch etykiet nie jest dowodem trafności badania i nie wyznacza odsetka czucia.
+
+**C.** „Karty zawierają takie same znaki przy identyfikatorach P4 i P5, ale dotyczą różnych modalności, a wspólna orientacja nie jest potwierdzona. Nie wykazano porównywalności punktów ani definicji obserwacji; nie obliczano procentu zgodności i nie wnioskowano o zmianie stanu”. Identyczność znaków można zauważyć bez identyczności zjawiska. Dane należy zachować odrębnie, zamiast uznawać jedną kartę za powtórzenie drugiej.
+
+**D.** Nagłe jednostronne drętwienie i zaburzenie mowy mogą oznaczać nagły stan neurologiczny. Dane historyczne ani niepełna mapa nie pozwalają go wykluczyć. Należy niezwłocznie wezwać pomoc pod 112 albo 999 w Polsce, postępować zgodnie ze wskazaniami dyspozytora oraz nie wykonywać dalszego planowego mapowania. NICE NG127 i NG128 opisują pilne postępowanie przy nagłych objawach neurologicznych. Notatka zachowuje treść zgłoszonych objawów i ich czas, jeśli go ustalono bez opóźniania pomocy. Nie zawiera samodzielnej diagnozy.
+
+### 🎓 Ocena ćwiczenia i słownik
+
+Rubryka: 3 pkt za A (dwa pokrycia, część wspólna, nieobliczalność), 3 za B (pokrycie, zgodność, ograniczenie), 3 za C (różne modalności, niepotwierdzona orientacja, poprawna notatka), 3 za D (alarmowy charakter, natychmiastowa pomoc, brak dodatkowego mapowania). Próg zaliczenia ćwiczenia 10/12 oraz 3/3 w D. To punktacja dydaktyczna, nie standard kompetencji klinicznych. Brak punktu wymaga omówienia konkretnej pomyłki, nie sprawdzania modelu na człowieku.
+
+**Pokrycie** – udział ocenialnych pól w ustalonym zbiorze. **Część wspólna** – pola ocenialne w obu mapach, po potwierdzeniu porównywalności. **Zgodność** – udział par o identycznej etykiecie w określonym zbiorze porównywalnych par. **Trafność** – odrębne pytanie o to, czy ocena rzeczywiście odzwierciedla zamierzoną cechę. **Nieocenialność** – stan, w którym nie otrzymano wyniku możliwego do wykorzystania według warunków zadania. **Nie badano** – stan bez przeprowadzonej obserwacji. **Nieobliczalność** – brak matematycznej podstawy do wyznaczenia wskaźnika, np. przy mianowniku równym zero.
+
+### 🌍 Źródła i materiały wielojęzyczne
+
+- Niemcy, Heutehaus i wsp. (2021), [Revisiting the Examination of Sharp/Dull Discrimination as Clinical Measure of Spinothalamic Tract Integrity](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.677888/full), angielskojęzyczne badanie psychometryczne. Służy krytycznej lekturze warunków i zgodności; nie kopiujemy procedur badania.
+- American Spinal Injury Association, USA i środowisko międzynarodowe, [ISNCSCI Resources](https://asia-spinalinjury.org/isncsci-resources/) oraz [warunki prawne formularza](https://asia-spinalinjury.org/international-standards-neurological-classification-sci-isncsci-worksheet/), źródło rozróżnienia specjalistycznej klasyfikacji od modelu roboczego. Nie powielamy formularza ani jego chronionych adaptacji.
+- Wielka Brytania, NICE, [NG127, zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) i [NG128](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations); źródła zasad kierowania przy nagłym objawie.
+- Polska, portal Pacjent.gov.pl (2020), [Udar? Reaguj szybko](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko), publiczny materiał o pierwszeństwie wezwania pomocy.
+- Czechy, publiczny portal NZIP (2023), [Cévní mozková příhoda: jak ji poznat?](https://www.nzip.cz/clanek/981-cevni-mozkova-prihoda-jak-ji-poznat), czeskojęzyczna edukacja dotycząca nagłych objawów, w tym zaburzeń czucia. Nie przenosimy organizacji świadczeń między krajami.
+- USA, zespół akademicki NeuroLogic Exam, [Sensory > Anatomy](https://neurologicexam.med.utah.edu/adult/html/sensory_anatomy.html), otwarte materiały z narracją i opisami. Porównaj znaczenie opisów modalności; nie odtwarzaj manewrów ani nie oceniaj prezentowanych osób.
+- Polska, Komenda Stołeczna Policji wraz z partnerami (2023), [Pierwsza pomoc – udar (z napisami)](https://www.youtube.com/watch?v=U_Tnuswplbc), materiał wideo dla społeczeństwa. Na zajęciach sprawdź jedynie przekaz o pilnym wezwaniu pomocy, zestawiając go z Pacjent.gov.pl; nie odtwarzaj przedstawionych czynności.
+
+Odnośniki sprawdzono 25 grudnia 2026 r. na poziomie dostępnych opisów, bez oglądania wszystkich klatek, kopiowania materiału ani wykorzystywania danych osób w nagraniach. Dalsza kwerenda innych regionów pozostaje otwarta. Przegląd merytoryczny, weryfikacja formatu i renderowania w kopii testowej Moodle nadal są konieczne.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia, Narodowy Fundusz Zdrowia. Niespodziewany udar [Internet]. [Pacjent.gov.pl](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
