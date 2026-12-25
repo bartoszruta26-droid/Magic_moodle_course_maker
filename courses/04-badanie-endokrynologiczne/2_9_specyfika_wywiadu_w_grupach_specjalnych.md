@@ -214,6 +214,102 @@ Ustal wszystkie leki na receptę, OTC, preparaty doraźne, suplementy i leki prz
 
 Zapytaj o samodzielność, upadki, zawroty głowy, hipoglikemie, nietrzymanie moczu, apetyt, utratę masy ciała, sen, ból i priorytety pacjenta. Plan diagnostyczny i terapeutyczny powinien uwzględniać spodziewane korzyści, obciążenia, rokowanie i preferencje chorego.
 
+#### 7.3.1. 🧩 Pracownia geriatryczna: cel osoby, rzeczywista okazja i zmiana liczby wykonanych czynności
+
+**Czas:** 105 minut. **Materiały:** wyłącznie fikcyjne karty P/Q/R, papierowy kalendarz, kalkulator, koperta z późniejszą informacją. Nie przeprowadzamy wywiadu z rzeczywistymi seniorami, badań funkcjonalnych, prób równowagi ani oceny zdolności do podejmowania decyzji. Nie proponujemy zmiany leków, postępowania diagnostycznego czy terapii. Wszystkie liczby odnoszą się do wymyślonych, niemedycznych możliwości dostępu do publicznego materiału informacyjnego.
+
+**Cele:** uczestnik potrafi oddzielić deklarowany przez osobę cel od liczby zdarzeń planowanych i faktycznie dostępnych; określa mianownik odpowiadający pytaniu; odróżnia rezygnację, przeszkodę niezależną od osoby oraz brak wiadomości. Wyjaśnia, dlaczego mniejsza liczba ukończonych czynności może wynikać ze zmiany dostępności okazji, a nie z pogorszenia funkcjonowania. Zachowuje głos osoby i kontekst środowiskowy, bez zastępowania jej obserwacją opiekuna.
+
+##### 📖 Teoria: funkcjonowanie jako informacja uwzględniająca kontekst
+
+W wywiadzie endokrynologicznym u osób starszych i wielochorobowych informacja o tym, czego osoba chce, co potrafi i co rzeczywiście robi w swoim środowisku, może pomóc właściwemu zespołowi zrozumieć jej sytuację. Podręcznik WHO ICOPE, wydanie drugie z 2025 r., uwzględnia rozpoznawanie potrzeb, indywidualnie uzgodniony plan, wsparcie społeczne, ciągłość i współpracę odpowiednio przygotowanych osób [G1]. Nie oznacza to, że każdy pracownik może samodzielnie wykonywać ocenę kliniczną ICOPE. Pracownia nie stosuje żadnych jej narzędzi przesiewowych. Wykorzystuje jedynie ogólną zasadę uwzględniania celów osoby oraz warunków środowiska przy odczycie zastanego opisu.
+
+Zadane pytanie „ile razy w ostatnim tygodniu udało się wykonać czynność?” ma inne znaczenie niż „ile razy faktycznie możliwe było jej wykonanie?” lub „czy wykonanie czynności sprawiało trudność?”. Jeśli biblioteka była otwarta w czterech dniach jednego tygodnia, ale tylko w dwóch dniach kolejnego, porównanie czterech i dwóch wizyt nie jest porównaniem zdolności osoby do odwiedzenia biblioteki w niezmienionych warunkach. Jeśli osoba woli korzystać z tekstu cyfrowego w domu, spadek liczby wizyt w czytelni nie musi oznaczać utraty kontaktu z interesującym ją materiałem. Można natomiast odnotować, że zmieniła się forma uczestnictwa, po sprawdzeniu jej rzeczywistych preferencji.
+
+FDA w materiałach dotyczących pomiarów doświadczeń uczestników badań odróżnia zgłoszenie przekazane bezpośrednio przez osobę od informacji o obserwowalnych zachowaniach zgłoszonej przez opiekuna. Można pomagać osobie w dostępnej komunikacji, zachowując jej własną odpowiedź. Nie można automatycznie przypisywać opiekunowi wiedzy o wewnętrznych odczuciach drugiego człowieka [G2–G3]. W tym warsztacie nie wykorzystujemy narzędzi FDA jako kwestionariuszy klinicznych. Rozróżnienie służy wyłącznie opisowi pochodzenia informacji.
+
+W praktyce umiejętność zadawania neutralnych pytań wymaga rozdzielenia przynajmniej trzech obszarów: dostępności okazji, rzeczywistego udziału i doświadczenia osoby. Uczestnictwo może być możliwe dzięki narzędziom organizacyjnym lub wsparciu, które należy traktować jako część środowiska. Nie oznacza to mniejszej wartości działania. Nie można jednak porównywać różnych warunków bez ich opisania, ani wnioskować o niezależnej od środowiska zdolności osoby tylko z liczby zrealizowanych czynności.
+
+##### Papierowa karta czterech pól
+
+Na potrzeby ćwiczenia przyjmujemy cztery symbole:
+
+- P: przewidziana okazja w planie organizacyjnym, np. dzień dostępności fikcyjnej tablicy ogłoszeń.
+- O: okazja faktycznie dostępna, zgodnie z uzgodnioną z osobą formą dostępu.
+- W: potwierdzone wykorzystanie okazji.
+- R: rezygnacja osoby z dostępnej okazji według zapisanej relacji. Rezygnacja nie jest dowodem ograniczenia funkcjonalnego.
+
+Dodatkowo U oznacza brak podstaw do rozstrzygnięcia warunków lub wykonania; podajemy zawsze, którego pola dotyczy. Kreska oznacza nieadekwatność pola, np. gdy okazji nie zapewniono, nie liczymy jej do zbioru dostępnych okazji. Osoba może dobrowolnie zmienić cel i wtedy trzeba zaktualizować definicję przyszłego planu zamiast oceniać ją według poprzedniej wersji. Symbole nie służą ocenie zdrowia. Nie przypisujemy punktów za samodzielność ani nie proponujemy klasyfikacji ryzyka.
+
+##### 📊 Przykład rozwiązany: trzy tygodnie tej samej fikcyjnej aktywności
+
+W modelu osoba A chce mieć dostęp do wybranego publicznego tekstu w dogodnej dla niej formie. Organizator wcześniej zaproponował pięć terminów w każdym z trzech tygodni P, Q i R. Osoba akceptuje papier lub czytelny ekran, gdy materiał jest dostępny. Tabela zawiera tylko organizacyjne dane o okazjach, nie opisuje stanu medycznego.
+
+| Tydzień | P planowane | O potwierdzony dostęp | W potwierdzony udział | R rezygnacja z dostępnej okazji | Pozostałe informacje |
+|---|---:|---:|---:|---:|---|
+| P | 5 | 5 | 4 | 1 | Brak innych luk |
+| Q | 5 | 2 | 2 | 0 | Trzy terminy niedostępne organizacyjnie |
+| R | 5 | 4 | 3 | 0 | Jeden termin dostępny, ale W nieustalony; piąty niedostępny |
+
+**Krok 1:** liczba wykorzystanych okazji P = 4, Q = 2, R = 3. Gdyby przekazać wyłącznie tę trójkę liczb, osoba czytająca raport mogłaby przypuszczać, że w Q nastąpiło pogorszenie funkcjonowania, a w R poprawa. Dane nie dają podstawy do takiego wniosku.
+
+**Krok 2:** porównujemy dostępność. P ma 5/5 = 100%, Q 2/5 = 40%, R 4/5 = 80%. W Q spadła liczba dostępnych okazji. W rzeczywistości przyczyny niedostępności mogą być różne i nie wymagamy od osoby wyjaśnienia intymnych szczegółów. Model ujawnia jednak, że warunki się zmieniły. 
+
+**Krok 3:** odsetek potwierdzonych wykorzystanych okazji względem wszystkich zaplanowanych wynosi P 4/5 = 80%, Q 2/5 = 40%, R 3/5 = 60%. Względem potwierdzonych dostępnych okazji wynosi P 4/5 = 80%, Q 2/2 = 100%, R 3/4 = 75%. W R ostatni wskaźnik oznacza wyłącznie potwierdzony udział, ponieważ nie ma rozstrzygnięcia o wykonaniu czwartej dostępnej czynności. Rzeczywisty udział w tym uproszczonym zbiorze zawiera się między 3/4 a 4/4, czyli 75–100%. Nie jest to przedział ufności.
+
+**Krok 4:** opisujemy R odrębnie: pokrycie informacji o użyciu dostępnych okazji wynosi 3/4, ponieważ mamy trzy potwierdzone realizacje i jeden brak danych. Wśród rozstrzygniętych tylko dostępnych okazji jest 3/3 udziału. Nie przedstawiamy tego jako 100% całkowitej realizacji, gdyż pominięto jedną nierozstrzygniętą możliwość. W P jedna dostępna okazja została świadomie pominięta przez osobę. Nie jest to organizacyjny brak dostępności i nie powinno być utożsamiane z brakiem motywacji.
+
+**Krok 5:** zapis neutralnego komunikatu: „Liczba potwierdzonych udziałów w Q wyniosła dwa w porównaniu z czterema w P. Q miało jednak tylko dwie dostępne okazje w pięciu planowanych terminach. Podczas rozmowy nie ustalono przyczyny żadnej zmiany zdrowotnej. R zawiera trzy potwierdzone udziały w czterech dostępnych okazjach, przy jednym brakującym statusie. Jedna dobrowolna rezygnacja w P została zachowana osobno”.
+
+##### Nowa informacja a zmiana celu
+
+W dodatkowej kopercie osoba przekazuje, że ostatnią dostępną okazję w R wykorzystała, ale skorzystała z czytelnej wersji na ekranie, którą wcześniej dopuściła. Wersja v2 raportu R ma teraz cztery potwierdzone realizacje i pełne rozstrzygnięcie dostępnych okazji. W/P = 4/5 = 80%, W/O = 4/4 = 100%. Jest to uzupełnienie wiedzy o przeszłym tygodniu, a nie dodatkowa okazja powstała w dniu wpisu.
+
+Następnie osoba zgłasza, że w przyszłości nie chce pięciu zaplanowanych terminów, lecz jedynie dwóch. To inne zdarzenie: zmiana preferencji dla przyszłego okresu. Nie przeliczamy poprzedniego tygodnia według nowego planu, ani nie przedstawiamy przyszłego zmniejszenia liczby zaproszeń jako objawu choroby. Jeżeli rzeczywista osoba wyraża niepokój dotyczący funkcjonowania, należy zapisać jej słowa i przekazać je właściwemu zespołowi. Nie dokonujemy korekty medycznej na podstawie tabeli organizacyjnej.
+
+```mermaid
+flowchart TD
+ A["Cel i preferowana forma dostępu"] --> B["Ustal plan P i jego wersję"]
+ B --> C["Potwierdź dostępne okazje O"]
+ C --> D["Zapisz wykonanie W, odmowę R lub brak U"]
+ D --> E["Policz W względem P i O osobno"]
+ E --> F["Wyjaśnij zmianę środowiska i kompletność"]
+ F --> G["Zachowaj własną relację osoby"]
+ G --> H["Przekaż informację właściwemu zespołowi"]
+```
+
+**Alternatywa tekstowa:** zacznij od celu i preferowanej formy dostępu. Zapisz obowiązujący plan, następnie potwierdzone dostępne okazje i rzeczywisty udział, rezygnację lub nieustaloną informację. Oblicz odsetek z pełnym mianownikiem. Wyjaśnij ograniczenia środowiska i kompletności, zachowując własną relację osoby. Przekaż informację właściwemu zespołowi bez wnioskowania o przyczynie medycznej.
+
+##### ✍️ Praktyka samodzielna — 40 minut
+
+1. Karta M: 10 planowanych okazji, 8 dostępnych, 6 potwierdzonych udziałów i 2 dobrowolne rezygnacje. Karta N: 10 planowanych, 5 dostępnych i wszystkie 5 wykorzystano. Oblicz dostępność, udział względem P i udział względem O. Opisz, dlaczego porównanie wyłącznie 6 i 5 jest niekompletne.
+2. Karta B: cztery planowane okazje, trzy dostępne. Wśród dostępnych jedna została wykorzystana, jedna świadomie pominięta, jedna ma nieustalony status. Oblicz pokrycie informacji o udziale, odsetek potwierdzonych realizacji względem dostępnych i logiczne granice tego odsetka. Nie przypisuj braku informacji do odmowy.
+3. Opiekun C mówi „wydaje mi się, że nie chciała”, ale nie podaje własnej obserwacji ani wypowiedzi osoby. Własny zapis fikcyjnej osoby brzmi „chciałam, lecz nie otrzymałam materiału w czytelnej dla mnie wersji”. Jak zapiszesz dwa źródła? Jakiego faktu jeszcze brakuje, aby potwierdzić dostępność? Nie rozstrzygaj sporu przez głosowanie ani nie przypisuj osobie intencji na podstawie relacji osoby trzeciej.
+4. Wersja v1 przewiduje pięć okazji, a osoba korzysta z dwóch dostępnych na dwie. W v2 osoba sama wybiera dwie przyszłe okazje i obie wykorzystuje. Oblicz W/P i W/O dla każdej wersji przy pełnej informacji o dostępności. Czy wzrost W/P oznacza poprawę zdolności funkcjonalnej? Uzasadnij.
+5. Przygotuj komunikat 100–150 słów do prowadzącego o P, Q i R v1/v2. Podaj mianowniki, rozróżnij rezygnację i niewyjaśniony udział, oznacz zmianę planu na przyszłość. Wskaż, że rzeczywiste nowe ciężkie pogorszenie wymaga właściwej pomocy i nie należy opóźniać jej w celu przeliczenia tabeli. Nie proponuj diagnozy, leczenia ani samodzielnej oceny klinicznej ICOPE.
+
+##### 🔑 Klucz i rubryka 12 pkt
+
+1. M: O/P=8/10=80%, W/P=6/10=60%, W/O=6/8=75%. N: 5/10=50%, 5/10=50%, 5/5=100%. Nie można z różnicy liczby udziałów wywodzić zmiany zdrowotnej; istotny jest odmienny dostęp.
+2. B: rozstrzygnięte statusy udziału 2/3≈66,7%; potwierdzony udział 1/3≈33,3%; zakres od 1/3 do 2/3. Rezygnację pokazujemy jako potwierdzony brak udziału, nie jako ograniczenie sprawności, a U pozostaje osobne.
+3. Dwa źródła: opiekun zgłasza przypuszczenie, osoba zgłasza własną preferencję i brak czytelnej wersji. Do potwierdzenia dostępności potrzebujemy informacji, jaka forma faktycznie była dostępna w określonym terminie zgodnie z uzgodnieniem. Nie zakładamy, że organoleptycznie czytelna dla opiekuna wersja była dostępna dla osoby.
+4. V1 W/P=2/5=40%, W/O=2/2=100%; v2 W/P=2/2=100%, W/O=2/2=100%. Zmiana dotyczy planowanego mianownika, nie liczby działań, nie przesądza poprawy zdrowia.
+5. Oczekujemy 4/5, 2/5, 3/5 udziałów względem planu, 4/5, 2/2, 3/4 udziałów względem O, R po korekcie 4/5 i 4/4. Oddzielnie zapis wcześniejszego braku od późniejszej zmiany celów oraz granic roli. 
+
+Punktacja: zadanie 1 — 3 pkt, 2 — 2 pkt, 3 — 2 pkt, 4 — 2 pkt, 5 — 3 pkt. Proponowane zaliczenie formatywne 9/12. Każde proponowane zignorowanie odmowy, samodzielna diagnoza lub opóźnienie właściwej pomocy wymaga korekty niezależnie od punktów.
+
+##### 🌍 Źródła i materiały wielojęzyczne
+
+- [G1] WHO, [ICOPE handbook, 2nd edition](https://www.who.int/publications/i/item/9789240103726), EN, 22.09.2025; skoncentrowanie na osobie, potrzeby społeczne i organizacja opieki.
+- [G2] FDA, [Patient-Focused Drug Development Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary), EN; znaczenie bezpośrednio zgłaszanego doświadczenia.
+- [G3] FDA, [Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments](https://www.fda.gov/media/159500/download), EN, 2025; odróżnienie własnej relacji od obserwacji. Kontekst badań produktów medycznych.
+- NIK, [Gminy nie są gotowe na starzenie się społeczeństwa](https://www.nik.gov.pl/aktualnosci/sprawy-spoleczne/gminy-nie-sa-gotowe-na-starzenie-sie-spoleczenstwa-nik-wskazuje-luki-w-opiece-nad-seniorami.html), PL, 2026; znaczenie dostępności środowiskowej.
+- Słowacja, MPSVR, [Prehľad sociálnych služieb](https://employment.gov.sk/sk/rodina-socialna-pomoc/socialne-sluzby/ponuka-socialnych-sluzieb/), SK; organizacja różnych kategorii usług, nie polska podstawa prawna.
+- WHO, [ICOPE implementation framework](https://www.who.int/publications/i/item/9789241515993), EN z wersjami językowymi RU i ZH, 2019; ramy systemowe, nie indywidualne narzędzie do diagnozy.
+- WHO, oficjalny YouTube, [Decade of Healthy Ageing: introduction to the WHO Baseline report](https://www.youtube.com/watch?v=ShmemfpkVLQ), EN, 2020; materiał do dyskusji o wskaźnikach. Sprawdzono publiczny opis i wydawcę, nie odtwarzano filmu, nie potwierdzono praw do kopiowania ani użycia nagrania.
+
+Dostęp 25.12.2026. Potrzebna recenzja geriatryczna, endokrynologiczna i dydaktyczna przed użyciem materiału; nie testowano importu Moodle.
+
 ## 8. Wywiad u osób z niepełnosprawnością intelektualną lub komunikacyjną
 
 ### 8.1. Dostępność komunikacji
