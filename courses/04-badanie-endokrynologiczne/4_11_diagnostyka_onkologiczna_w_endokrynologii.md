@@ -1141,6 +1141,157 @@ Wytyczne i rekomendacje zmieniają się wraz z rozwojem metod laboratoryjnych, o
 
 Przed zastosowaniem informacji w praktyce należy sprawdzić najnowszą wersję wytycznych, charakterystykę używanej metody i aktualne procedury ośrodka.
 
+
+
+## 22. 📈 Pracownia dynamiki markerów: czas podwojenia wymaga osi czasu i porównywalnego szeregu
+
+**Czas pracy: 55–75 minut.** Uzupełnienie punktu 3.4 dotyczącego monitorowania markerów w raku rdzeniastym tarczycy oraz punktów 10 i 15 dotyczących ograniczeń analitycznych i dokumentowania wyników. Pracownia polega na analizie papierowych tabel, a nie na prowadzeniu obserwacji onkologicznej. Wszystkie liczby, daty względne, nazwy metod i przebiegi są wymyślone. Markery szkoleniowe X i Y nie odpowiadają rzeczywistym stężeniom kalcytoniny ani CEA. Jednostki JS i JT oznaczają wyłącznie jednostkę odczytu i czasu w modelu. Nie da się ich przeliczyć na wartości medyczne, nie stanowią progów ryzyka, czasu zalecanej kontroli ani kryteriów kwalifikowania do badań i leczenia. Do pracy wystarczą kartka, ołówek i kalkulator.
+
+### 22.1. 🎯 Cele kształcenia
+
+Po zakończeniu pracowni uczestnik potrafi:
+
+- uporządkować raporty markera według rzeczywistej daty pobrania i odróżnić tę datę od daty wystawienia raportu;
+- wyjaśnić matematyczny sens pojęcia czasu podwojenia i odróżnić je od zwykłej różnicy stężeń oraz od odsetka zmiany;
+- rozpoznawać, czy fikcyjna seria wykazuje zgodność ze stałym tempem względnym, czyli idealnym modelem wykładniczym;
+- obliczyć modelowy czas podwojenia dla dokładnie określonego szeregu, jednoznacznie wskazując założenia;
+- wyjaśnić, dlaczego dwa przypadkowe odczyty, zmiana platformy analitycznej, wynik poniżej granicy raportowania lub brak daty mogą ograniczyć wartość obliczenia;
+- oddzielić dynamikę markera od dynamiki objętości zmiany nowotworowej oraz od decyzji terapeutycznej.
+
+### 22.2. 📚 Fundament teoretyczny: wartość w danym momencie i jej dynamika
+
+W opisie diagnostyki onkologicznej w endokrynologii kalcytonina oraz antygen karcinoembrionalny (CEA) są przykładami dwóch odrębnych markerów wykorzystywanych w odpowiednim kontekście obserwacji raka rdzeniastego tarczycy. Ważne są nie tylko wyniki w określonym dniu, ale również ich zmiany w szeregu kolejnych, porównywalnych oznaczeń. W wytycznych ATA [1] i w literaturze badawczej [2,3] opisano wykorzystanie parametrów kinetyki tych markerów. Ocena ich przebiegu należy do szerszej specjalistycznej interpretacji, a nie stanowi samodzielnego rozpoznania lub polecenia określonego leczenia.
+
+Najpierw rozdzielamy trzy wielkości matematyczne:
+
+| Wielkość | Pytanie | Jednostka i ograniczenie |
+| --- | --- | --- |
+| Różnica bezwzględna | O ile jednostek odczyt zmienił się pomiędzy zapisami? | Jednostka markera; nie opisuje samodzielnie tempa. |
+| Zmiana względna | O jaki ułamek wartości początkowej zmienił się odczyt? | Najczęściej procent; wymaga poprawnego mianownika. |
+| Czas podwojenia w modelu | Ile czasu odpowiada dwukrotnemu wzrostowi przy określonym tempie względnym? | Jednostka czasu; jego interpretacja zależy od założonego modelu. |
+
+Dwa szeregi mogą mieć identyczny wzrost bezwzględny, ale różną zmianę względną. Dla wzrostu z 10 do 20 JS różnica wynosi 10 JS, a zmiana względna 100%. Dla wzrostu ze 100 do 110 JS różnica także wynosi 10 JS, lecz zmiana względna jedynie 10%. W żadnym z tych opisów nie ma jeszcze informacji o czasie pomiędzy pomiarami. Nie można zatem wnioskować, która zmiana zaszła szybciej.
+
+W idealnym modelu wykładniczym przyjmujemy, że wartość zwiększa się o ten sam czynnik w jednakowych odstępach czasu. Nie oznacza to dodawania co pewien czas tej samej liczby. Przykładowo ciąg 10, 20, 40 i 80 przy równych odstępach odpowiada dokładnemu podwojeniu na krok, podczas gdy ciąg 10, 20, 30 i 40 nie. W drugim przypadku przez każdy krok dodajemy 10 jednostek, a stosunek kolejnych wartości stopniowo maleje. To odrębne modele.
+
+Do nauki można zapisać wzór dla dwóch punktów idealnego przebiegu wykładniczego:
+
+**Modelowy czas podwojenia = T × ln(2) / ln(X2/X1)**,
+
+gdzie T jest faktycznym czasem między dwoma odczytami, X1 i X2 są dodatnimi wartościami na tej samej skali, a ln oznacza logarytm naturalny. Gdy X2 jest dwukrotnie większe od X1, czas podwojenia w takim modelu będzie równy T. Wzór równoważnie można przedstawić przez liczbę podwojeń log2(X2/X1), dzieląc przez nią odstęp czasu T.
+
+W tej pracowni rachunki wykonujemy przede wszystkim dla serii z dokładnymi proporcjami, takimi jak 2, 4 i 8, co pozwala liczyć bez zaawansowanego kalkulatora. Nie należy traktować powyższego wzoru dla dwóch punktów jako zwalidowanego algorytmu monitorowania medycznego. W praktyce klinicznej ocenia się wielokrotne pomiary, dopasowanie modelu do serii, wiarygodność danych oraz kontekst leczenia. Wytyczne ATA [1] omawiają model wykładniczy dopasowywany do serii stężeń metodą regresji. Kalkulator ATA [4] jest narzędziem zawodowym, a nie automatycznym źródłem decyzji. Nie korzystamy z niego, nie wpisujemy danych pacjentów do zewnętrznych usług i nie wyznaczamy rzeczywistych kategorii ryzyka.
+
+### 22.3. 🔎 Pracownia papierowa: warunki porównania raportów
+
+Do każdej z kart fikcyjnego markera X przypisz pięć pól: identyfikator odczytu, datę względną pobrania w JT, nazwę metody modelowej M1 lub M2, jednostkę JS i wynik. W jednej serii zachowujemy tę samą definicję odczytu. Nazwy M1 i M2 są wymyślone – nie oznaczają żadnych modeli aparatów czy rzeczywistych technik.
+
+| Karta | Czas pobrania JT | Czas wydania raportu JT | Metoda | Wynik |
+| --- | ---: | ---: | --- | --- |
+| P1 | 0 | 1 | M1 | 10 JS |
+| P2 | 2 | 5 | M1 | 20 JS |
+| P3 | 4 | 5 | M1 | 40 JS |
+| P4 | 6 | 7 | M1 | 80 JS |
+
+Z kart wynika, że pobrania miały miejsce w równych odstępach dwóch JT. Wydruki miały inne odstępy. Dla P2 i P3 czas wystawienia raportu jest wręcz identyczny. Jeżeli kursant uporządkuje odczyty według daty wydania, może omyłkowo uznać, że te dwa wyniki dotyczą tego samego momentu pobrania. W modelu dynamiki stosujemy czas, którego dotyczą pomiary, nie czas ich późniejszego udostępnienia.
+
+Nie poprawiamy brakującej daty przez kopiowanie daty wydruku. Jeżeli brakuje daty pobrania, zapisujemy tę niepewność. Równie ważne są oznaczana wielkość, jej jednostka i metoda. Nawet zgodna jednostka nie gwarantuje identycznej charakterystyki metod. Kalkulator ATA [4] zwraca uwagę na zachowanie porównywalności oznaczeń. W dokumentach prawdziwych szczegółową ocenę metody prowadzą osoby uprawnione. Uczestnik kursu ma przede wszystkim prawidłowo zauważyć i opisać lukę.
+
+```mermaid
+flowchart TD
+A["Zbiór dat i odczytów markera"] --> B["Sprawdź jednostkę, metodę i tożsamość wielkości"]
+B --> C{"Czy wszystkie wartości są liczbowe i porównywalne?"}
+C -->|Nie| D["Oznacz ograniczenia; nie podstawiaj zera"]
+C -->|Tak| E["Zapisz rzeczywiste odstępy czasu"]
+E --> F["Porównaj zmiany na skali logarytmicznej"]
+F --> G{"Czy model stałego tempa pasuje do serii?"}
+G -->|Nie lub niepewność| H["Opisz niejednorodność przebiegu"]
+G -->|Tak| I["Podaj modelowy czas podwojenia jednostki"]
+D --> J["Nie utożsamiaj z objętością guza i decyzją terapeutyczną"]
+H --> J
+I --> J
+```
+
+**Tekst alternatywny:** rozpoczynamy od zebrania dat i odczytów, następnie sprawdzamy, czy wszystkie odnoszą się do tego samego markera, jednostki i porównywalnej metody. Gdy dane są niepełne, zaznaczamy ograniczenie, nie podstawiamy zera za brak wyniku. Przy porównywalnej serii zapisujemy odstępy czasu i oceniamy zmiany na skali logarytmicznej. Jeżeli idealny model stałego tempa nie pasuje do serii, opisujemy zmienność i ograniczenie. Gdy matematycznie pasuje, możemy podać modelową wielkość czasu podwojenia. W żadnym przypadku nie utożsamiamy wyniku z dwukrotnym wzrostem objętości guza ani z decyzją terapeutyczną.
+
+### 22.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący podaje trzy fikcyjne serie czterech odczytów. W każdej kolumnie jednostka jest ta sama i wszystkie liczby są dodatnie. Nie ma niepewności co do dat, a metoda modelowa jest wspólna.
+
+| Czas JT | Seria A | Seria B | Seria C |
+| ---: | ---: | ---: | ---: |
+| 0 | 10 | 10 | 10 |
+| 2 | 20 | 12 | 40 |
+| 4 | 40 | 70 | 20 |
+| 6 | 80 | 80 | 80 |
+
+W A w każdym odstępie dwóch JT liczba rośnie dokładnie dwukrotnie: 20/10 = 2, 40/20 = 2, 80/40 = 2. Można więc zapisać dokładny czas podwojenia idealnego modelu równy dwa JT. Z pierwszego do ostatniego zapisu otrzymujemy 80/10 = 8, czyli trzy podwojenia w sześciu JT. Dzielenie 6/3 daje ten sam wynik dwa JT.
+
+Gdyby ktoś uwzględnił wyłącznie pierwszy i ostatni punkt serii B lub C, otrzymałby identyczne trzy podwojenia w sześciu JT. Nie oznacza to jednak, że obie serie zachowują się jak A. W B kolejny czynnik zmiany to odpowiednio 12/10 = 1,2; 70/12 ≈ 5,83 oraz 80/70 ≈ 1,14. W C kolejno 40/10 = 4, 20/40 = 0,5 oraz 80/20 = 4. W obu przypadkach przebieg jest nieregularny i nie spełnia założenia stałego czynnika w kolejnych równych odstępach. Dwupunktowa liczba dwa JT opisuje wyłącznie równoważne tempo pomiędzy skrajnymi punktami w uproszczonym modelu. Nie przedstawia pełnej serii.
+
+**Niejednakowe odstępy czasu.** Dalsza karta prezentuje wartości 10, 20, 40 i 80, ale w chwilach 0, 1, 4 i 8 JT. Każde następne oznaczenie jest dwa razy większe od poprzedniego, jednak podwojenia następują w odstępach 1, 3 i 4 JT. Nie można zapisać „czas podwojenia = jeden krok”, ponieważ krok nie odpowiada jednemu stałemu okresowi. Pierwsze i ostatnie punkty opisują równoważne tempo 8/3 JT, czyli około 2,67 JT; seria nie wykazuje jednego dokładnego czasu podwojenia na całej osi czasu.
+
+W rzeczywistej praktyce nie odrzuca się mechanicznie wszystkich serii, które nie przebiegają idealnie wykładniczo. Pomiary mają niepewność, a rzeczywista dynamika i warunki mogą się zmieniać. Profesjonalna analiza może obejmować odpowiednie dopasowanie, ocenę niepewności, reszt modelu i kontekstu klinicznego. Lekcja uczy jedynie rozpoznawać, że wartość wyprowadzona z dwóch końców nie może zastępować pełnego szeregu ani oceny jakości dopasowania.
+
+### 22.5. 🧩 Scenariusze jakości danych
+
+**Scenariusz A: zmiana platformy.** Seria szkoleniowa D ma wartości 10, 20, 40 i 80 w chwilach 0, 2, 4 i 6 JT. Dwie pierwsze zmierzono M1, dwie ostatnie M2. Zapis wygląda idealnie, ale nie wiadomo, czy różne platformy reprezentują tę samą skalę i porównywalną metodę. Nie znamy jakości przekładki pomiędzy metodami. Nie przeliczamy wyników za pomocą domniemanej stałej ani nie przypisujemy zmiany do rzeczywistej kinetyki. W notatce zachowujemy informację o zmianie metody między drugim i trzecim zapisem.
+
+**Scenariusz B: wynik opatrzony informacją o granicy.** Pierwsza karta zawiera „<5 JS”, druga „10 JS”. Uczestnik wpisuje pierwszą wartość jako 0, a następnie próbuje obliczyć logarytm z ilorazu 10/0. To niedozwolone zarówno matematycznie, jak i interpretacyjnie. W pierwszej karcie nie podano określonej wartości liczbowej, a tylko ograniczenie sposobu raportowania. Nie należy wybrać jako pewnej wartości ani zera, ani samej liczby pięć, ani jej połowy. Taki zapis trzeba zachować wraz z informacją o metodzie. Adekwatne podejście do wartości ocenzurowanych zależy od profesjonalnego modelu analizy; w naszej prostej pracowni nie wykonujemy rachunku podwojenia.
+
+**Scenariusz C: malejąca seria.** Szereg 80, 40, 20 i 10 JS w równych odstępach dwóch JT jest dokładnym modelem spadku. Matematycznie iloraz końcowy do początkowego to 1/8; wzór z logarytmem da ujemny parametr określany czasem jako ujemny czas podwojenia. Ma on inne znaczenie niż dodatni czas podwojenia i nie opisuje przyszłego podwojenia dodatniej wielkości w rosnącym szeregu. Dla tego idealnego modelu można powiedzieć, że wartość maleje o połowę co dwa JT. Nie można z umownego spadku wyciągnąć wniosku o wyniku klinicznym leczenia. W prawdziwych raportach interpretacja ujemnego parametru zależy od kontekstu [4].
+
+**Scenariusz D: dwa różne markery.** W jednej karcie marker X wykazuje dokładny model wzrostu, a marker Y pozostaje na stałym odczycie. W drugim przypadku logarytm ilorazu Y2/Y1 = ln(1) = 0, więc wzór na skończony czas podwojenia nie daje poprawnej skończonej liczby. Nie stosujemy wspólnego średniego czasu podwojenia X i Y. Każdy marker jest osobną wielkością, której trend należy opisać odrębnie. Zgodność lub rozbieżność między markerami można następnie rozważać w specjalistycznej ocenie klinicznej, nie zastępując jej arytmetycznym połączeniem.
+
+### 22.6. ✍️ Praca własna
+
+1. Oblicz modelowy czas podwojenia dla serii 5, 10, 20, 40 JS w chwilach 0, 3, 6, 9 JT. Zapisz liczbę podwojeń między pierwszym i ostatnim pomiarem oraz sprawdź każdy odstęp pośredni.
+2. Druga seria podaje identyczne wartości, lecz chwile 0, 1, 4 i 9 JT. Wyznacz odstępy i wyjaśnij różnicę między równoważnym tempem z dwóch końców a całym przebiegiem serii.
+3. Dwa dokumenty podają odpowiednio „<4 JS” i 16 JS po określonym czasie. Kursant używa liczby cztery jako dokładnego wyniku początkowego, a potem oblicza dwa podwojenia. Wyjaśnij, dlaczego wyliczenie nie jest uzasadnione. Jakie informacje trzeba zachować z raportu?
+4. Otrzymano 6, 12, 24 i 48 JS w równych odstępach. Ostatnie dwa pomiary oznaczono nazwą metody M2, wcześniejsze M1. Czy można złożyć z tych wartości opis idealnego wzrostu i uznać go za potwierdzony trend biologiczny? Sporządź krótką notatkę o ograniczeniu.
+5. Popraw zdanie: „Marker X podwaja się w modelu co trzy JT, więc guz podwaja objętość co trzy JT i dalsze leczenie jest rozstrzygnięte”. Zapisz prawidłowy opis matematyczny i dwa ograniczenia interpretacji.
+
+### 22.7. ✅ Klucz odpowiedzi i uzasadnienia
+
+1. Kolejne proporcje wynoszą 2. W każdym odstępie trzech JT odczyt się podwaja. Od 5 do 40 mamy ośmiokrotność, czyli trzy podwojenia w dziewięciu JT. W idealnym modelu czas podwojenia wynosi trzy JT.
+2. Odstępy wynoszą odpowiednio 1, 3 i 5 JT. Wszystkie liczby podwajają się od zapisu do zapisu, ale nie w jednakowym czasie. Z końców wynika 9/3 = 3 JT jako równoważne tempo, jednak nie jest ono dokładnie zachowane w poszczególnych odcinkach.
+3. Pierwsza karta zawiera ograniczenie raportowania, nie dokładny wynik liczbowy równy cztery. Nie można przypisać jej arbitralnego punktu startowego. Należy zachować znak nierówności, jednostkę, metodę i informacje o charakterystyce oznaczenia oraz czasie. Prosty wzór nie rozstrzyga tej sytuacji.
+4. Tabela wykazuje matematyczne podwojenia, lecz nie potwierdzono porównywalności metod M1 i M2. Przykładowy zapis: „W kolejnych kartach podano 6, 12, 24 i 48 JS w równych odstępach. Między drugim i trzecim pomiarem zmieniono metodę; brak danych o porównywalności. Nie potwierdzono jednolitego przebiegu mierzonej wielkości w całej serii”.
+5. Poprawione zdanie: „W umownym szeregu X wartość odczytu odpowiada idealnemu wzrostowi o czynnik dwa co trzy JT. Nie mierzono objętości zmiany ani nie oceniano rzeczywistej sytuacji klinicznej. Parametru nie wolno utożsamiać z czasem podwojenia guza ani użyć jako samodzielnej podstawy decyzji o leczeniu”.
+
+**Rubryka formacyjna (10 punktów):** zadanie 1 – 2 pkt za czas i sprawdzenie serii; zadanie 2 – 2 pkt za odstępy i ograniczenie modelu; zadanie 3 – 2 pkt za rozpoznanie ograniczenia raportowania i zachowanie danych; zadanie 4 – 2 pkt za zauważenie zmiany metody i neutralny opis; zadanie 5 – 2 pkt za poprawny zapis i oddzielenie kinetyki laboratoryjnej od wniosku klinicznego. Jeśli kursant korzysta z numeru karty zamiast faktycznej daty, wraca do części 22.3. Jeśli wybiera tylko dwa punkty i ignoruje pozostałe, ponownie rozwiązuje serie A–C.
+
+### 22.8. 📌 Słownik
+
+- **Kinetyka markera:** opis zmian wartości markera w czasie.
+- **Czas podwojenia:** charakterystyka czasu potrzebnego na dwukrotną zmianę wielkości w określonym modelu wzrostu.
+- **Przebieg wykładniczy:** model, w którym wartość zmienia się o ten sam czynnik w równych odstępach czasu.
+- **Logarytm:** działanie pozwalające między innymi przedstawić proporcjonalne zmiany jako przyrosty na skali logarytmicznej.
+- **Wynik ocenzurowany granicą raportowania:** wynik, dla którego podano ograniczenie wartości zamiast dokładnego odczytu liczbowego.
+- **Porównywalność metody:** ustalona wystarczająca zgodność warunków i charakterystyki oznaczenia dla danego celu.
+- **Niepewność dopasowania:** ograniczenie wnioskowania o parametrach modelu z danych obserwowanych; dokładny rachunek sam go nie eliminuje.
+
+### 22.9. 🌍 Źródła i materiały uzupełniające
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Przydatność materiału wideo oceniono z opisu, filmu nie odtwarzano. Przywołane publikacje dotyczące rzeczywistej onkologii służą wyłącznie uzasadnieniu zasad oceny serii i jakości informacji; nie stosujemy ich progów, wartości prognostycznych ani zaleceń leczenia do naszego modelu.
+
+1. [ATA – Revised Guidelines for the Management of Medullary Thyroid Carcinoma (2015)](https://pmc.ncbi.nlm.nih.gov/articles/PMC4490627/), USA, angielski, wytyczne towarzystwa. Omawiają znaczenie seryjnych pomiarów kalcytoniny i CEA oraz modelowania ich czasu podwojenia. Dokument czyta się wraz z nowszymi zaleceniami właściwymi dla danego zagadnienia.
+2. [Barbet i wsp. – Prognostic impact of serum calcitonin and carcinoembryonic antigen doubling-times in patients with medullary thyroid carcinoma (2005)](https://pubmed.ncbi.nlm.nih.gov/16091497/), angielski, pierwotna praca badawcza. Historyczny przykład wykorzystania osobnych szeregów markerów w badaniach nad rokowaniem; nie pozwala interpretować danych z naszej symulacji klinicznie.
+3. [The prognostic value of tumor markers doubling times in medullary thyroid carcinoma – preliminary report (2010)](https://pmc.ncbi.nlm.nih.gov/articles/PMC2987862/), Polska, angielski, otwarta publikacja badawcza. Przydatna do zrozumienia, że dynamikę różnych markerów można oceniać odrębnie. Nie przenosimy kategorii rokowniczych z pracy do zadania.
+4. [American Thyroid Association – Calcitonin and CEA Doubling Time Calculator](https://www.thyroid.org/professionals/calculators/thyroid-cancer-carcinoma/), USA, angielski, narzędzie zawodowe i jego opis, data odczytu powyżej. Wskazuje na potrzebę właściwej serii i porównywalnej metody. Nie wprowadzamy do niego żadnych danych rzeczywistych ani osobowych.
+5. [Diagnostyka i leczenie raka tarczycy u chorych dorosłych — rekomendacje Polskich Towarzystw Naukowych i Narodowej Strategii Onkologicznej, aktualizacja 2022](https://ppm.wum.edu.pl/docstore/download/WUM3ddc7c3686ae49829c0f254eb96edd37/5125649F-952D-4A4F-85A8-A695384D0F58.pdf), Polska, polski, repozytorium WUM. Kontekst zawodowej interpretacji markerów, nie instrukcja postępowania dla kursanta.
+6. [Institut postgraduálního vzdělávání ve zdravotnictví – Nádory štítné žlázy](https://www.ipvz.cz/seznam-souboru/7346-onkochirurgie-iii-organova-onkochirurgie-ii.pdf#page=73), Czechy, czeski, materiał akademicki około 2013 r. Służy porównaniu nazewnictwa biologii raka rdzeniastego tarczycy; starsze zalecenia dotyczące postępowania nie stanowią aktualnej instrukcji.
+7. [Uniwersytet Komeńskiego – Endokrinný systém](https://zona.fmed.uniba.sk/fileadmin/lf/sucasti/Teoreticke_ustavy/Ustav_patologickej_anatomie/Prednasky/Endokrinny_sys_WEB.pdf#page=32), Słowacja, słowacki, materiał wykładowy około 2020 r. Rozdziela morfologię i informacje o markerze; nie oceniamy realnych obrazów w tym ćwiczeniu.
+8. [Shanghai Jiao Tong University – 甲状腺髓样癌的诊治现状 (2022)](https://www.qk.sjtu.edu.cn/jscp/CN/Y2022/V27/I03/276), Chiny, chiński, artykuł przeglądowy. Porównanie pojęć dotyczących kalcytoniny, CEA oraz czasu podwojenia; nie jest źródłem decyzji indywidualnych.
+9. [THANC i ThyCa – Medullary Thyroid Cancer: The Spectrum of Treatment Options (YouTube, około 2026 r.)](https://www.youtube.com/watch?v=7uCZoGmhg44), USA, angielski według opisu, edukacyjny webinar z lekarzami. Służy wyłącznie do odróżnienia szerszego kontekstu oceny od prostego obliczenia markera. Nie jest samodzielną instrukcją wyboru leczenia; filmu nie odtwarzano.
+
+**Miniaturowe zadanie medialne:** zestaw definicję dynamiki markera z dwóch publikacji akademickich. Z materiału edukacyjnego wyodrębnij ogólną informację o roli monitorowania i sprawdź, czy podano warunki porównywania wyników. Jeżeli opis nie określa metody, czasu albo jakości serii, nie dopisuj danych. Nie wykorzystuj zasięgów wideo jako argumentu o wiarygodności i nie kopiuj chronionych nagrań. Inne regiony pozostawiono do kolejnych lekcji, gdy potwierdzone zostaną materiały o adekwatnym zakresie.
+
+### 22.10. 💡 Podsumowanie praktyczne
+
+Czas podwojenia jest charakterystyką dynamiki określonego przebiegu, nie samą różnicą między liczbami. Ustal, czego dotyczą pomiary, jakie mają jednostki, metodę i rzeczywiste daty, a następnie oceń, czy model opisuje wszystkie dostępne punkty. Każdą zmianę platformy i ograniczenie raportowania zapisz bez samodzielnego wymyślania korekty. Rozpatruj markery osobno i nie utożsamiaj ich tempa z tempem zmiany objętości guza. W dokumentacji profesjonalnej poprawny rachunek jest tylko jednym z elementów, które należy osadzić w sprawdzonej jakości danych i szerszej ocenie uprawnionego zespołu.
+
+
 ---
 
 **Koniec rozdziału 4.11.**
