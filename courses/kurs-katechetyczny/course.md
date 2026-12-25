@@ -3679,7 +3679,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.8. Choroby neurologiczne i ograniczenia poznawcze
 - Plik: `63_08_choroby_neurologiczne_i_ograniczenia_poznawcze.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_08_choroby_neurologiczne_i_ograniczenia_poznawcze.md)
 
 #### 63.9. Choroby psychiczne i opieka duchowa
 - Plik: `63_09_choroby_psychiczne_i_opieka_duchowa.md`
