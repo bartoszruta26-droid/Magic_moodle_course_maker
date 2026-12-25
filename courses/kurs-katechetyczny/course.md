@@ -3514,7 +3514,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.10. Plan formacji sumienia po sakramencie
 - Plik: `59_10_plan_formacji_sumienia_po_sakramencie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](59_10_plan_formacji_sumienia_po_sakramencie.md)
 
 ## Tom 6
 
