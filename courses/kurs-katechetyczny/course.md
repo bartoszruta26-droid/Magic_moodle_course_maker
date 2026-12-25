@@ -4484,7 +4484,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 75.8. Dobra kościelne
 - Plik: `75_08_dobra_koscielne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](75_08_dobra_koscielne.md)
 
 #### 75.9. Rozróżnienie biskupa tytularnego i diecezjalnego
 - Plik: `75_09_rozroznienie_biskupa_tytularnego_i_diecezjalnego.md`
