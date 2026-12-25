@@ -5117,7 +5117,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 92.6. Uzależnienia
 - Plik: `92_06_uzaleznienia.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](92_06_uzaleznienia.md)
 
 #### 92.7. Przemoc domowa i plan bezpieczeństwa
 - Plik: `92_07_przemoc_domowa_i_plan_bezpieczenstwa.md`
