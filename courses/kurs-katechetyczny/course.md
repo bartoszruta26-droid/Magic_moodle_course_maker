@@ -6206,7 +6206,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 112.6. Klucze odpowiedzi
 - Plik: `112_06_klucze_odpowiedzi.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](112_06_klucze_odpowiedzi.md)
 
 #### 112.7. Bibliografia
 - Plik: `112_07_bibliografia.md`
