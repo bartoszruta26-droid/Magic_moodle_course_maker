@@ -1131,3 +1131,109 @@ Pacjent ma podostre zaburzenia pamięci, napady padaczkowe i objawy psychiatrycz
 Interpretacja PMR wymaga połączenia neuroanatomii, neurofizjologii, mikrobiologii, immunologii, biochemii i medycyny laboratoryjnej. Szczególnie ważne jest rozróżnienie między markerem obecności procesu biologicznego a testem, który pozwala ustalić przyczynę objawów i podjąć konkretną decyzję kliniczną.
 
 Najwyższą wartość ma diagnostyka zaplanowana wokół jasno określonego pytania klinicznego, przeprowadzona bezpiecznie, z zachowaniem jakości materiału i z uczciwym przedstawieniem ograniczeń. W pracy z pacjentem pierwszeństwo mają ochrona życia, godność człowieka, rzetelność informacji i odpowiedzialność zawodowa.
+
+## 30. 🧮 Warsztat pogłębiony: iloraz stężeń, iloraz ilorazów i pochodzenie próbki sparowanej
+
+**Cel:** uczestnik potrafi odróżnić stężenie pojedynczego analitu od względnego wskaźnika z dwóch materiałów, wyjaśnić znaczenie każdego z mianowników oraz sprawdzić, czy liczby rzeczywiście pochodzą ze zgodnych par. Potrafi obliczyć wyłącznie wskaźnik modelowy i wskazać przypadki, w których nie ma podstawy do dalszego rachunku. Przewidywany czas: 45–60 minut. Materiały: papier, ołówek i fikcyjne karty X, Y, P i S. W tym warsztacie nie pobieramy PMR ani krwi, nie wykonujemy procedur laboratoryjnych, nie przechowujemy materiału biologicznego, nie wykorzystujemy realnych raportów i nie stosujemy progów diagnostycznych. X i Y oznaczają abstrakcyjne wielkości matematyczne, niezwiązane z rzeczywistym biomarkerem. Żadna obliczona liczba nie jest wynikiem medycznym.
+
+### 📚 Teoria: co odpowiada iloraz, a czego nie rozstrzyga?
+
+Tradycyjna analiza płynu mózgowo-rdzeniowego wykorzystuje nie tylko pojedyncze stężenia, ale w odpowiednich sytuacjach także zestawienia wyników PMR i surowicy. Jak przedstawiono w rozdziale 11, przykładem jest iloraz albuminowy QAlb. Istotna jest zgodność jednostek i przypisania odpowiednich próbek. Wytyczne S1 dotyczące analizy PMR [34] opisują znaczenie interpretacji wielu parametrów w połączeniu z pochodzeniem materiału. Konsensus dotyczący analizy wolnych łańcuchów lekkich kappa [35] oraz opracowanie odnoszące się do kryteriów McDonalda z 2024 r. [36] podkreślają rolę odpowiednio dobranych oznaczeń w ocenie wewnątrzoponowej syntezy immunoglobulin. To przykłady wykorzystania wskaźników w specjalistycznej diagnostyce, a nie powód, by obliczoną na kartce liczbę klasyfikować jako potwierdzenie choroby.
+
+Stężenie jest wielkością odnoszącą ilość substancji do objętości. Jeżeli ten sam analit znajduje się w dwóch materiałach oznaczonych P oraz S, iloraz jego stężeń informuje o ich relacji. Dla zgodnych jednostek jest to liczba bezwymiarowa. Taki iloraz nie jest całkowitą ilością substancji w organizmie, nie stanowi oszacowania szybkości jej produkcji i nie określa samodzielnie pochodzenia biologicznego. Jeżeli stężenie w jednym materiale i w drugim zmieni się w tej samej proporcji, iloraz może pozostać bez zmian. Jeżeli zmieni się jedynie liczba użyta jako mianownik, iloraz zmieni się mimo niezmienionego licznika.
+
+Wyniki odnoszące się do różnych materiałów, innych oznaczeń lub dwóch wizyt wymagają szczególnej uwagi. Dane mogą być zapisane w zgodnych jednostkach, a mimo to nie tworzyć właściwej pary. Zestawienie dwóch przypadkowych liczb z różnych okresów lub rekordów może prowadzić do prawidłowego rachunku, lecz nie odpowiadać rzeczywistemu pytaniu, dla którego przewidziano wskaźnik. W praktyce definicję odpowiednio sparowanych oznaczeń i zasady ich jakości określa laboratorium oraz właściwy zespół kliniczny. W tym kursie nie ustalamy czasu pobierania próbek, nie kwalifikujemy do pobrania ani nie zastępujemy wytycznych specjalistycznych.
+
+### 🧩 Cztery liczby w papierowych kartach
+
+Przyjmijmy dwa abstrakcyjne znaczniki X i Y, każdy oznaczony w obu fikcyjnych materiałach P i S. Litery nie odwzorowują poszczególnych analitów rzeczywistych. Wszystkie wartości podano w umownych jednostkach stężenia J/L. Dla X możemy policzyć iloraz QX = X(P) / X(S), a dla Y iloraz QY = Y(P) / Y(S). Jeżeli odpowiednie mianowniki są dodatnie, można następnie zdefiniować modelowy wskaźnik porównawczy:
+
+**I = QX / QY.**
+
+I jest ilorazem dwóch ilorazów. Nie odpowiada pojedynczemu stężeniu X, nie jest tym samym co QX oraz nie jest procentem całkowitej ilości X znajdującego się w ciele. Przy zachowaniu oryginalnych wartości możemy rozpatrzyć, w jaki sposób zmiana któregokolwiek z czterech pól zmienia wynik opisowy. Model nie podaje progów, wartości odniesienia ani mapowania na rzeczywisty indeks IgG lub kappa FLC.
+
+| Rodzaj informacji | Jakie dane trzeba zachować? |
+| --- | --- |
+| X(P) | Znacznik X, materiał P, jednostka, wartość i pochodzenie |
+| X(S) | Znacznik X, materiał S, jednostka i potwierdzona przynależność do pary |
+| Y(P) | Znacznik Y, materiał P, jednostka i wartość |
+| Y(S) | Znacznik Y, materiał S, jednostka i potwierdzona przynależność do pary |
+| QX oraz QY | Obie wartości źródłowe, ich zgodność i mianownik |
+| I | Oba ilorazy i podstawa modelu, bez zastępowania braków domysłem |
+
+Jeżeli któraś z wartości jest nieznana, nie wstawiamy zera. Jeżeli mianownik jest zerem, dzielenie jest nieokreślone. Jeżeli raport podaje wartość jedynie jako „poniżej granicy oznaczalności”, pełna liczba pozostaje nieznana. Nie traktujemy tego zapisu ani jako zera, ani jako dokładnej granicy. Ewentualna kwalifikacja laboratoryjna i specjalistyczna interpretacja takiego wyniku wykraczają poza zadanie.
+
+### 🔎 Przykład rozwiązany krok po kroku
+
+Oto trzy kompletne karty o potwierdzonym przypisaniu modelowym. Wszystkie cztery wartości są w tych samych fikcyjnych jednostkach. Nie stanowią one stężeń albuminy, immunoglobulin ani innych rzeczywistych biomarkerów.
+
+| Karta | X(P) | X(S) | Y(P) | Y(S) |
+| --- | ---: | ---: | ---: | ---: |
+| A | 6 | 30 | 4 | 20 |
+| B | 6 | 30 | 2 | 20 |
+| C | 12 | 60 | 8 | 40 |
+
+Dla A obliczamy QX = 6/30 = 0,2. Następnie QY = 4/20 = 0,2. Wynik I wynosi 0,2/0,2 = 1. Wszystkie działania są określone, ponieważ mianowniki są dodatnie.
+
+Dla B QX pozostaje równy 0,2, ponieważ ani X(P), ani X(S) się nie zmieniły. QY maleje do 2/20 = 0,1. Wskaźnik I wzrasta do 0,2/0,1 = 2. Wzrost I nie był zatem spowodowany zmianą któregokolwiek składnika X. Jest konsekwencją innej wielkości w mianowniku drugiego poziomu rachunku.
+
+Dla C QX = 12/60 = 0,2, QY = 8/40 = 0,2, a I = 1. Wszystkie cztery liczby z karty A pomnożono przez 2, lecz oba ilorazy i wskaźnik I pozostały identyczne. Wniosek modelowy brzmi: „A i C mają tę samą relację liczbową znaczników, ale różne wartości bezwzględne. B ma inny wskaźnik I, choć oba składniki X pozostały jak w A”. Żadne z tych zdań nie jest opisem choroby ani procesu biologicznego.
+
+Takie rozróżnienie jest przydatne, gdy na początku czytamy tylko podsumowanie z jedną liczbą, a później otrzymujemy pełną tabelę źródłową. W celu rzetelnej komunikacji nie należy zastępować całego raportu samym wskaźnikiem. Musimy zachować rodzaj oznaczenia, wartość składowych, ich metodę i zgodność par oraz status laboratorium. W papierowej praktyce liczbę możemy odtworzyć z podanych danych, lecz nie orzekamy, czy zastosowano odpowiednią technikę rzeczywistych badań ani jak interpretować wynik klinicznie.
+
+```mermaid
+flowchart TD
+ A["Odczytaj cztery pola X i Y w P oraz S"] --> B{"Znane jednostki i zgodne pary?"}
+ B -->|"Nie"| C["Zachowaj brak lub rozbieżność"]
+ B -->|"Tak"| D{"Wartości mianowników dodatnie i ustalone?"}
+ D -->|"Nie"| C
+ D -->|"Tak"| E["Oblicz dwa modelowe ilorazy QX i QY"]
+ E --> F{"QY ustalony i dodatni?"}
+ F -->|"Nie"| C
+ F -->|"Tak"| G["Oblicz modelowy wskaźnik I"]
+ G --> H["Porównaj także składowe, nie sam wskaźnik"]
+ C --> I["Przekaż pochodzenie danych i ograniczenia"]
+ H --> I
+```
+
+**Opis alternatywny:** sprawdź cztery pola, zgodność jednostek, par oraz wartość mianowników. Jeżeli wszystkie warunki modelu są spełnione, oblicz QX i QY, a następnie ich iloraz. Jeśli brakuje informacji albo mianownik nie pozwala na działanie, zachowaj brak zamiast dopisywać wynik. Porównuj także składowe i opisuj granice rachunku.
+
+### 📋 Znana jednostka nie oznacza potwierdzonego sparowania
+
+Przedstawmy jeszcze jeden przykład: na fikcyjnej karcie P-1 widzimy X(P) = 5, Y(P) = 3. Karta S-1 ma X(S) = 25, Y(S) = 15, a karta S-2 X(S) = 50, Y(S) = 15. Dokument nie mówi, która karta S odpowiada P-1. Jeżeli arbitralnie wybierzemy S-1, QX i QY wyniosą 0,2, więc I będzie równe 1. Jeżeli arbitralnie wybierzemy S-2, QX wyniesie 0,1, QY 0,2 i I = 0,5. Obie liczby są arytmetycznie obliczalne, lecz żadna nie jest wiarygodnym wynikiem tej konkretnej pary bez potwierdzenia jej tożsamości.
+
+W praktyce dokumentacyjnej nie wolno dopasowywać próbki dlatego, że wartości „wyglądają lepiej” albo odpowiadają oczekiwanej hipotezie. Prosimy odpowiedzialną pracownię o jednoznaczne potwierdzenie przypisania materiału. Nie pobieramy kolejnej próbki na własną rękę ani nie przesyłamy rzeczywistych danych do kursu. W sytuacji faktycznego zagrożenia życia procedury wyjaśniania dokumentacji nie mogą opóźniać właściwej pomocy; w Polsce w bezpośrednim zagrożeniu życia należy zadzwonić pod 112 albo 999 [37].
+
+### ✍️ Praktyka samodzielna na papierowych kartach
+
+1. **Ta sama relacja, inne wartości.** W karcie D zapisano X(P)=8, X(S)=40, Y(P)=3, Y(S)=30. W karcie E podano odpowiednio 16, 80, 6, 60. Oblicz QX, QY oraz I dla obu i wyjaśnij, czego nie można wywnioskować z identyczności wskaźników.
+2. **Zmiana mianownika drugiego poziomu.** Karta F ma X(P)=8, X(S)=40, Y(P)=6, Y(S)=30. Porównaj F z D i wyjaśnij, które składowe pozostały takie same, która wielkość się zmieniła oraz dlaczego zmienił się wynik I. Nie dopisuj przyczyny biologicznej.
+3. **Nieznana granica.** W karcie G X(P) ma wpis „poniżej granicy oznaczalności”, przy X(S)=30 i kompletnych polach Y. W karcie H X(P) ma wartość 6, X(S)=0, pozostałe pola są kompletne. Który rachunek daje dokładny QX? Napisz dwa różne komunikaty o ograniczeniach, rozróżniając brak wartości od matematycznie niedopuszczalnego mianownika.
+4. **Nieustalone sparowanie.** Karta J opisuje P-3, posiada pełne wartości dwóch znaczników. Jedna kopia S ma inny identyfikator epizodu, druga nie ma żadnego oznaczenia przypisania do P-3. Na ekranie podano gotowy wskaźnik I, ale nie wiadomo, której kopii użyto. Co zachowasz jako raportowane, jaką informację należy wyjaśnić i czego nie wnioskujesz? Napisz trzyzdaniowy neutralny komunikat do odpowiedzialnego laboratorium.
+
+### ✅ Odpowiedzi modelowe i uzasadnienie
+
+1. D: QX=8/40=0,2; QY=3/30=0,1; I=2. E: QX=16/80=0,2; QY=6/60=0,1; I=2. Podwojenie wszystkich liczb zachowało ilorazy. Same identyczne wskaźniki nie dowodzą identyczności pojedynczych stężeń ani nie potwierdzają tego samego stanu biologicznego.
+2. F: QX=8/40=0,2; QY=6/30=0,2; I=1. Oba składniki X oraz Y(S) zachowały wartości. Zmieniło się Y(P), zwiększając QY i zmniejszając I. Nie można z tej arytmetyki wnioskować o przyczynie zmiany rzeczywistego biomarkera.
+3. G nie ma dokładnej wartości licznika X(P); nie podstawiamy zera ani nie dopisujemy równości z granicą oznaczalności. H ma dokładny licznik, ale mianownik X(S) równy zero, więc iloraz jest matematycznie nieokreślony. W obu kartach nie tworzymy dokładnego QX ani I. Przekazujemy odmienny powód ograniczenia właściwej pracowni. Nie rozstrzygamy stanu klinicznego.
+4. „Na ekranie podano I jako wartość raportowaną; nie da się ustalić właściwej pary źródłowej z otrzymanych kopii. Proszę potwierdzić przypisanie materiałów i epizod, jednostki oraz podstawę obliczenia wskaźnika. Nie wykorzystuję tej liczby do samodzielnej interpretacji, nie przeliczam jej z arbitralnie dobranych danych”. Nie utożsamiamy wyniku niezweryfikowanego z błędem potwierdzonym ani z wynikiem ujemnym.
+
+### 📊 Kryteria samooceny (12 punktów)
+
+Po 2 punkty za: rozróżnienie stężeń i ilorazu; poprawne obliczenie obu ilorazów i I; rozpoznanie wpływu mianownika i składowych; odróżnienie braku liczby, granicy oznaczalności i nieokreślonego dzielenia; zachowanie zgodności par oraz pochodzenia raportu; neutralne przekazanie ograniczeń bez diagnoz, niebezpiecznych prób i samodzielnego leczenia. Jeden punkt oznacza odpowiedź częściowo poprawną, zero brak danego elementu. Próba pobrania materiału, wykonywania procedur, modyfikowania rzeczywistych danych lub odkładania koniecznej pomocy wymaga korekty przed dalszą nauką niezależnie od punktacji.
+
+### 📖 Słownik
+
+**Analit** oznacza składnik, którego oznaczenie jest przedmiotem badania. **Stężenie** opisuje ilość odniesioną do objętości. **Iloraz** jest wynikiem dzielenia dwóch wielkości. **Iloraz ilorazów** to wynik porównujący dwie relacje, a nie jedna bezwzględna ilość. **Próbka sparowana** oznacza materiał posiadający potwierdzone przypisanie do właściwej pary według ustalonego celu i zasad pracowni. **Nieoznaczalność** nie jest synonimem zera.
+
+### 🌍 Źródła i materiały uzupełniające
+
+34. Tumani H. i wsp. [S1 guidelines: lumbar puncture and cerebrospinal fluid analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC7650145/), 2020. Dokument niemieckiego środowiska naukowego, ogólne zasady interpretacji danych PMR i porównania z surowicą; nie odtwarzamy procedur.
+35. [Cerebrospinal fluid kappa free light chains for the diagnosis of multiple sclerosis: A consensus statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC9925908/), 2023. Konsensus ekspercki o roli wskaźników oraz potrzebie łącznej oceny danych.
+36. Deisenhammer F. i wsp. [Positive cerebrospinal fluid in the 2024 McDonald criteria for multiple sclerosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC12571584/), 2025. Aktualizujący kontekst specjalistycznych kryteriów diagnostycznych; nie stosujemy ich do fikcyjnych liczb.
+37. [Pacjent.gov.pl – Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy). Oficjalne informacje krajowe o natychmiastowej pomocy.
+38. Angela Vidal-Jordana, Centre d’Esclerosi Múltiple de Catalunya, Vall d’Hebron University Hospital, Hiszpania, wywiad kongresowy ECTRIMS 2022, język angielski według opisu, [The association between serum/CSF biomarkers and OCT measures in CIS patients](https://www.youtube.com/watch?v=5a-3GXuz3LA). Przydatny jako przegląd tematu porównywania różnych rodzajów biomarkerów, nie niezależny dowód kliniczny ani metoda obliczania naszego modelu.
+39. ReachMD, USA, 2025, anglojęzyczny materiał informacyjny [Decoding Disability Worsening in MS: The Case for Combining CSF and Serum Biomarkers](https://www.youtube.com/watch?v=YOmByz0mMEE). Analizuj opis i odwołanie do badania konferencyjnego, nie stosuj wniosków materiału do diagnoz, terapii ani oceny indywidualnej.
+
+Źródła i publiczne metadane odnośników sprawdzono 25 grudnia 2026 r. Nie oceniano pełnej ścieżki nagrań. Porównywalnych, zweryfikowanych materiałów społecznościowych polskich, czeskich, słowackich, rosyjskojęzycznych ani chińskojęzycznych w tym przebiegu nie dodano. Wszystkie liczby, karty, diagram i rubryka są autorskim modelem. Nie stanowią rzeczywistego badania laboratoryjnego. Nie wykonywano importu ani renderowania Mermaid w żywym Moodle.
+
