@@ -87,6 +87,102 @@ Uczestnik otrzymuje fikcyjny rejestr, który nie zawiera parametrów rzeczywiste
 
 W przypadku korzystania z zewnętrznego procesu sterylizacji trzeba potwierdzić warunki bezpiecznego transportu, odbioru, identyfikowalność i dokumentację. Polskie zalecenia sanitarne dla określonych działalności usługowych można wykorzystać do przygotowania pytań kontrolnych [4,5]; zakres obowiązków zależy od rodzaju faktycznej działalności i nie zastępuje wymaganej oceny organizacyjnej.
 
+### 5.1. 🧩 Pracownia dokumentacyjna: zakres dowodu, wersja wykazu i niepotwierdzona przynależność do partii
+
+**Czas:** 105 minut. **Materiały:** wyłącznie papierowe kartoniki P1–P8, trzy fikcyjne wykazy X/Y/Z, koperta z późniejszą korektą i kalkulator. Kartoniki nie są modelami narzędzi medycznych. Nie wykorzystujemy materiału biologicznego, środków chemicznych, rzeczywistych opakowań, wskaźników, urządzeń ani parametrów któregokolwiek procesu. Nie przeprowadzamy dekontaminacji, nie uczymy uruchamiania urządzenia ani oceny skuteczności procesu. Nie wydajemy też fikcyjnych „zezwoleń na użycie”, które można byłoby pomylić z prawdziwymi dokumentami.
+
+**Cele:** uczestnik potrafi odróżnić identyfikator dokumentu, partii oraz konkretnego kartonika; wykazuje sytuację, w której dokument nie rozstrzyga przynależności przedmiotu do określonej grupy; rozpoznaje duplikat dokumentu i sprzeczne wpisy. Rozdziela pokrycie dokumentacji od bezpieczeństwa rzeczywistego wyrobu. Zachowuje historię korekty i potrafi przygotować neutralne zgłoszenie do osoby odpowiedzialnej za weryfikację, bez przekraczania własnych kompetencji.
+
+#### 📖 Teoria — dokument potwierdzający zdarzenie nie jest zawsze dowodem dotyczącym każdego przedmiotu
+
+W systemie organizacji bezpieczeństwa istotne jest odtworzenie, którego przedmiotu, zakresu i czasu dotyczy konkretna informacja. WHO podkreśla złożoność systemu dekontaminacji i znaczenie jakości oraz dokumentacji na kolejnych etapach. CDC opisuje identyfikowalność zawartości partii jako składnik systemu kontroli jakości [1,3,6]. Nie oznacza to, że poprawność tabeli albo odnalezienie numeru pozwala osobie nieuprawnionej potwierdzić sterylność, bezpieczeństwo lub przydatność przedmiotu. W ocenie rzeczywistej sytuacji istotne są także czynniki, które nie zostały ujęte w ćwiczeniu. Ich sprawdzanie i decyzje o dopuszczeniu lub wycofaniu należą do kompetentnego personelu w odpowiednim systemie organizacyjnym.
+
+Uczymy się rozumieć trzy osobne poziomy ewidencji:
+
+- **Identyfikator dokumentu** wskazuje rejestr, zestawienie lub jego wersję. Kopia dokumentu może mieć inny numer pliku, mimo że zawiera te same informacje źródłowe.
+- **Identyfikator grupy** wiąże informację ze zbiorem przedmiotów. Sama obecność numeru grupy nie oznacza, że każdy kartonik należy do tej grupy.
+- **Identyfikator obiektu** służy powiązaniu konkretnego przedmiotu z zapisanym zakresem. Powtarzalny wygląd, miejsce położenia albo podobna etykieta nie są samodzielną podstawą potwierdzenia tożsamości.
+
+W praktyce dokument może być autentyczny, ale dotyczyć innej grupy; może dotyczyć prawidłowej grupy, ale nie mieć kompletnej listy jej obiektów; może być kopią poprawnego dokumentu lub zawierać niezidentyfikowaną poprawkę. Każda z tych możliwości wymaga odrębnego pytania. Nie rozstrzygamy jej przez automatyczne przypisanie statusu z jednego dokumentu innemu przedmiotowi. W przypadku rzeczywistej niepewności co do bezpieczeństwa nie należy używać przedmiotu, aż właściwa osoba podejmie decyzję zgodnie z wymaganym trybem. Nie próbujemy samodzielnie „przywracać” statusu poprzez zmianę etykiety, przepisanie dokumentu czy powtórzenie nieznanej procedury.
+
+W modelu stosujemy trzy stany informacji: T — zakres powiązania kartonika z wykazem został potwierdzony zgodnie z papierową regułą zadania, N — potwierdzono, że dokument nie obejmuje kartonika, U — brak podstaw do rozstrzygnięcia. Dodatkowo S oznacza sprzeczność źródeł. T nie jest oznaczeniem sterylności, akceptowalności produktu, skutecznej dezynfekcji ani zezwoleniem na użycie. N oznacza jedynie nieprzynależność do konkretnego wykazu, nie fizyczny stan obiektu. U i S nie wolno zamieniać na T z powodu nacisku organizacyjnego.
+
+#### 📊 Przykład rozwiązany: wewnętrzny wykaz i trzy kopie
+
+Fikcyjna pracownia klasyfikuje osiem numerowanych kartoników P1–P8 do zbiorów papierowych. Wykaz X ma identyfikator W-001 i wymienia P1, P2, P3, P4. Wykaz Y ma identyfikator W-002 i wymienia P3, P4, P5, P6. Wykaz Z jest kopią dokumentu X i zawiera te same cztery identyfikatory. Żaden dokument nie opisuje rzeczywistego procesu technicznego ani fizycznego stanu kartonika.
+
+| Kartonik | X — źródło W-001 | Y — źródło W-002 | Z — kopia X | Status związku ze zbiorem X lub Y |
+|---|---|---|---|---|
+| P1 | wymieniony | niewymieniony | wymieniony | T |
+| P2 | wymieniony | niewymieniony | wymieniony | T |
+| P3 | wymieniony | wymieniony | wymieniony | S, jeśli grupy miały być rozłączne |
+| P4 | wymieniony | wymieniony | wymieniony | S, jeśli grupy miały być rozłączne |
+| P5 | niewymieniony | wymieniony | niewymieniony | T |
+| P6 | niewymieniony | wymieniony | niewymieniony | T |
+| P7 | niewymieniony | niewymieniony | niewymieniony | U |
+| P8 | niewymieniony | niewymieniony | niewymieniony | U |
+
+**Krok 1:** zliczamy liczbę wierszy występujących na trzech wykazach: 4 + 4 + 4 = 12. Nie ma dwunastu kartoników; tabela opisuje osiem. Liczba wystąpień jest inną jednostką niż liczba unikatowych obiektów.
+
+**Krok 2:** rozpoznajemy kopię Z. Z nie jest nowym niezależnym źródłem i nie zwiększa liczby unikatowych kartoników. X i Y zawierają łącznie sześć różnych identyfikatorów. Część wspólna to P3 i P4, a liczba unikatowych wymienionych wynosi 4 + 4 − 2 = 6. Wskaźnik pokrycia wzmiankami wynosi 6/8 = 75%. Nie jest to odsetek przedmiotów sprawdzonych klinicznie lub technicznie.
+
+**Krok 3:** autor zadania określił, że grupy X i Y są na tym etapie czasowym rozłączne. Wówczas wystąpienie P3 i P4 w obu wykazach jest niespójnością. Dla czterech kartoników P1, P2, P5, P6 mamy jednoznaczne przypisanie w modelu. Odsetek kart z potwierdzonym jednoznacznym związkiem wynosi 4/8 = 50%. Dwa obiekty (25%) mają status sprzeczny, dwa (25%) pozostają nierozstrzygnięte. Nie usuwajmy z mianownika czterech problematycznych kart, podając wyłącznie odsetek wśród jednoznacznie przypisanych, bo lekarz lub koordynator nie otrzymałby pełnego obrazu luki dokumentacyjnej.
+
+**Krok 4:** gdyby rzeczywiste dwa zbiory reprezentowały różne etapy lub terminy, mogłyby mieć elementy wspólne bez sprzeczności. To właśnie ustalona reguła zakresu i czasu pozwala zdecydować, czy nakładanie wykazów jest problemem. Nie zakładamy, że każdy powtarzający się identyfikator jest błędem. W ćwiczeniu jedynie odtwarzamy zadaną regułę, nie podejmujemy decyzji o przydatności sprzętu.
+
+**Krok 5:** przykładowy raport brzmi: „Dostępne są trzy pliki, w tym jedna kopia, czyli dwa źródłowe wykazy. Zawierają sześć z ośmiu identyfikatorów. Według zadanej zasady rozłączności cztery kartoniki mają jednoznaczne przypisanie, dwa są ujęte w obu wykazach i wymagają wyjaśnienia, a dwa nie są wymienione. Dokumentacja nie daje podstaw do rozstrzygnięcia fizycznego stanu któregokolwiek przedmiotu”.
+
+#### Wersja v2 i historia korekt
+
+W dodatkowej kopercie osoba odpowiedzialna za fikcyjny wykaz potwierdza, że P3 jest właściwie przypisany do X, a jego wpis w Y powstał w wyniku omyłkowego powielenia. P4 nadal ma sprzeczne informacje. Wpis P7 odnaleziono w źródłowym wykazie Y, który zaktualizowano jako v2; P8 wciąż nie został zidentyfikowany w wymienionych grupach.
+
+Po korekcie X obejmuje cztery karty, Y obejmuje P4, P5, P6, P7, unia zawiera siedem identyfikatorów. T mają teraz P1, P2, P3, P5, P6, P7: 6/8 = 75%. S ma P4: 1/8 = 12,5%, U ma P8: 1/8 = 12,5%. Pokrycie wzmiankami wzrasta do 7/8 = 87,5%. To zmiana kompletności i jednoznaczności dokumentacji, nie dowód zmiany stanu fizycznego kartoników.
+
+Trzeba zachować datę pierwotnego wykazu, datę i podstawę korekty oraz autora korekty zgodnie z regułą fikcyjnego archiwum. Kopia Z nadal odzwierciedla wcześniejszy X. Nie aktualizuje się jej treści tak, aby sprawiała wrażenie dokumentu sporządzonego od początku w nowej wersji. Na rzeczywistej dokumentacji nie wolno eksperymentować z nadpisywaniem historii; obowiązują ustalone procedury, zakres dostępu i ochrona danych.
+
+```mermaid
+flowchart TD
+ A["Ustal obiekt i zakres wykazu"] --> B["Sprawdź źródło i wersję dokumentu"]
+ B --> C["Rozdziel kopie od źródeł"]
+ C --> D{"Czy przypisanie jest jednoznaczne?"}
+ D -->|Tak| E["T: tylko informacja o powiązaniu"]
+ D -->|Nie| F["U lub S: potrzebne wyjaśnienie"]
+ E --> G["Raportuj pokrycie bez oceny stanu fizycznego"]
+ F --> G
+ G --> H["Zachowaj wersje i przekaż odpowiedzialnej osobie"]
+```
+
+**Alternatywa tekstowa:** rozpoznaj identyfikator obiektu, zakres dokumentu i jego wersję. Oddziel kopie od źródeł. Jednoznaczne powiązanie oznacz T wyłącznie jako informację ewidencyjną. Brak lub sprzeczność oznacz U albo S. Raportuj pokrycie i zachowaj historię korekt. W rzeczywistej sytuacji wątpliwość dotycząca bezpieczeństwa wymaga wstrzymania użycia i zgłoszenia właściwej osobie, a nie samodzielnego rozstrzygnięcia.
+
+#### ✍️ Praktyka samodzielna (40 minut)
+
+1. Wykaz A obejmuje K1, K2, K3; B obejmuje K3, K4, K5; C jest kopią B. Planowany zbiór ma sześć kartoników K1–K6. Podaj liczbę wpisów, unikatowych identyfikatorów i pokrycie wzmiankami. Przy zadanej rozłączności A i B podaj liczby T/S/U. Wyjaśnij różnicę między kopią a niezależnym źródłem.
+2. W dwóch dokumentach pojawia się kartonik K7. Pierwszy dotyczy wcześniejszego terminu, drugi kolejnego. Czy z podwójnego wystąpienia wynika sprzeczność? Wymień dwa warunki, które należałoby ustalić w papierowym modelu przed klasyfikacją. Nie określaj procedury obiegu wyrobów.
+3. Na papierowej etykiecie zapisano tylko liczbę „04”, a w dwóch odrębnych wykazach istnieją różne kartoniki o skróconym numerze „04”. Czy można przypisać kartę według wyglądu? Napisz pytanie o identyfikowalność oraz neutralny komunikat o nierozstrzygniętym zakresie. Nie twórz nowej etykiety zastępującej informację źródłową.
+4. W zadaniu 1 ustalono z późniejszego źródła, że K3 należy do A, wpis K3 w B jest omyłką, a K6 wciąż nie występuje w żadnym wykazie. Oblicz nowe liczby T/S/U, pokrycie wzmiankami oraz odsetek jednoznacznych przypisań. Wyjaśnij, dlaczego korekta nie oznacza nowego kartonika.
+5. Przygotuj raport 100–150 słów o przykładzie P1–P8 przed i po korekcie. Podaj liczbę plików, niezależnych źródeł, pokrycie wzmiankami, T/S/U i różnicę wersji. Wyraźnie zaznacz, że nie potwierdzono stanu fizycznego. W rzeczywistej wątpliwości nie używa się przedmiotu o niepotwierdzonym statusie i zgłasza sprawę odpowiedzialnej osobie. Nie proponuj sposobu samodzielnej dekontaminacji.
+
+#### 🔑 Klucz i rubryka
+
+1. Dziewięć wpisów na trzech wykazach, pięć unikatowych kart K1–K5, pokrycie 5/6≈83,33%; T=4, S=1 (K3), U=1 (K6). C jest kopią i nie zwiększa zakresu danych źródłowych.
+2. Nie. Sprawdzić zakres czasowy każdego dokumentu oraz regułę przynależności zbioru — czy oba zbiory powinny być rozłączne w tym samym czasie. Powtórzenie identyfikatora w różnych etapach może być prawidłowe; nie dowodzi samo przez się błędu ani bezpieczeństwa.
+3. Nie, sam skrócony numer nie identyfikuje właściwego obiektu. Pytanie: „Czy dostępny jest pełny identyfikator i przypisany mu źródłowy dokument?”. Komunikat: „Dwa możliwe odniesienia; przynależność nieustalona, oczekuje wyjaśnienia”. W modelu nie przywracamy statusu zmianą etykiety.
+4. T=5, S=0, U=1; pokrycie wzmiankami pozostaje 5/6, odsetek T rośnie z4/6 do5/6. Nie przybył nowy kartonik; rozstrzygnięto poprzednią sprzeczność.
+5. W v1: trzy pliki/dwa źródła, 6/8 wzmiankowanych, T4/S2/U2. W v2: 7/8, T6/S1/U1; P3 wyjaśniono, P7 dopisano na podstawie potwierdzonej informacji, P4 i P8 pozostają otwarte. Nie ma danych pozwalających uznać fizyczny status kartoników. Zgłoszenie jest informacją o dokumentacji, nie zezwoleniem na użycie.
+
+**Rubryka (12 pkt):** zadanie 1 — 3 pkt; 2 — 2; 3 — 2; 4 — 2; 5 — 3. Proponowane zaliczenie formatywne 9/12. Każde proponowane udawanie dokumentu potwierdzającego stan wyrobu, użycie rzeczywistego niezweryfikowanego przedmiotu lub samodzielna próba wykonywania procesu wymaga korekty niezależnie od punktów.
+
+#### 🌍 Źródła i materiały międzynarodowe
+
+- [6] WHO, [Decontamination and reprocessing of medical devices for health care facilities: aide-memoire](https://www.who.int/publications-detail-redirect/WHO-UHL-IHS-IPC-2022.4), EN, 18.11.2022; systemowe znaczenie jakości i dokumentacji, nie instrukcja do ćwiczenia.
+- Polska, PSSE Chorzów, [Sterylizacja w salonach beauty](https://www.gov.pl/web/psse-chorzow/sterylizacja-w-salonach-beauty), PL; organizacyjny kontekst dokumentowania partii, bez wykonywania opisanych czynności.
+- Czechy, SZÚ, [Hygiena 2024, materiały konferencyjne dotyczące śledzenia wyrobów](https://hygiena.szu.cz/doi/10.21101/hygiena.b0147.pdf), CS; kontekst identyfikowalności, nie wykładnia prawa obowiązującego w Polsce.
+- Słowacja, ÚVZ SR, [Postup pri zriaďovaní zariadenia starostlivosti o ľudské telo](https://www.uvzsr.sk/documents/d/uvz/postup_pri_zriadovani_zariadenia_starostlivosti_o_ludske_telo), SK; dokumentacja organizacyjna w odrębnym systemie.
+- WHO Africa, [CSSD Guideline 2023](https://afro.who.int/sites/default/files/2024-03/CSSD%20Guideline_final_31%20Oct%202023%20%282%29.pdf#page=73), EN; znaczenie śledzenia dokumentacji, bez odtwarzania procedur.
+- WHO, oficjalny YouTube, [What are the core components for effective infection prevention and control?](https://www.youtube.com/watch?v=LZapz2L6J1Q), EN, 20.07.2017; publiczny materiał organizacyjny. Sprawdzono opis i wydawcę, nie odtwarzano filmu ani nie potwierdzono praw do kopiowania lub użycia nagrania.
+
+Dostęp 25.12.2026. Nie zweryfikowano odpowiednich materiałów RU/ZH w tym przebiegu, nie zastępujemy ich anonimowymi źródłami. Pracownia wymaga recenzji specjalisty kontroli zakażeń i dydaktycznej; nie sprawdzano importu Moodle.
+
 ## 6. Reagowanie na zdarzenia niepożądane
 
 Przy podejrzeniu naruszenia integralności pakietu należy przerwać planowane użycie. Przy rozlaniu nieznanego preparatu, przypadkowym narażeniu na materiał biologiczny lub zakłuciu nie wykonuje się improwizowanych czynności: konieczne jest zabezpieczenie miejsca, zgłoszenie zgodnie z procedurą i pilna właściwa ocena medyczna przy narażeniu. W stanie bezpośredniego zagrożenia życia należy wezwać pomoc bez oczekiwania na dokumenty. W ćwiczeniu wszystkie zdarzenia pozostają symulowane, z kartami zamiast substancji niebezpiecznych.
