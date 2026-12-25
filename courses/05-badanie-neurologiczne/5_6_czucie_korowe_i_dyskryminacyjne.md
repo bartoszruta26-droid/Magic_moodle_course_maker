@@ -641,6 +641,86 @@ Jeśli pacjent nie rozpoznaje przedmiotu, ale ma znaczny ubytek czucia wibracji,
 
 Pacjent może prawidłowo rozpoznać przedmiot, ale nie potrafić go nazwać. Warto poprosić o opis cech, pokazanie sposobu użycia lub dopasowanie do wzorca. Każda zmiana sposobu odpowiedzi powinna być odnotowana.
 
+#### 14.2.1. 🧠 Właściwość, znaczenie i nazwa: rozdzielenie wyników rozpoznawania dotykowego
+
+**Cel:** zrozumieć, dlaczego poprawna identyfikacja przedmiotu i poprawne wypowiedzenie jego nazwy nie są tożsamymi umiejętnościami. Uczestnik odróżni rozróżnianie cech od ich kojarzenia ze znaczeniem, dopasowanie od nazywania, odpowiedź słowną od gestu oraz brak wykonania od błędu. Potrafi opracować tabelę fikcyjnych odpowiedzi bez przypisywania jej wyników rozpoznaniom klinicznym.
+
+**Bezpieczeństwo i dostępność:** praca dotyczy wyłącznie już zapisanych wymyślonych odpowiedzi. Nie dotykamy osób, nie zakrywamy oczu, nie wykonujemy prób neurologicznych, nie używamy ostrych przedmiotów, narzędzi ani bodźców termicznych. Nie sprawdzamy zdolności uczestników ani ich stanu zdrowia. Nie powtarzamy badań z artykułów naukowych. Wszystkie liczby są dydaktyczne, bez norm, progów diagnostycznych lub algorytmów lokalizacji uszkodzenia. Tabele można odczytać głosem lub w druku; nie wymagają rozpoznawania kolorów.
+
+**Od bodźca do odpowiedzi.** Informacja dotykowa powstaje w wyniku przetwarzania bodźców przez struktury obwodowe i ośrodkowe układu nerwowego. Dotyk pozwala uzyskać informacje o materiale, kształcie, powierzchni i relacjach przestrzennych. W rozpoznawaniu przedmiotu znaczenie ma także informacja o ułożeniu palców oraz sposób jego eksploracji. Sygnały nie pojawiają się w pamięci jako gotowa nazwa. Aby wyjaśnić złożoność zadania, rozdzielamy w kursie kilka składników: wykrycie informacji, odróżnienie jej właściwości, zbudowanie reprezentacji przedmiotu, skojarzenie tej reprezentacji z wcześniej nabytą wiedzą oraz udzielenie odpowiedzi w wymaganym formacie.
+
+Układ taki nie odpowiada prostemu przewodowi z pięcioma przełącznikami. Sieci somatosensoryczne współdziałają z obszarami ciemieniowymi, skroniowymi i czołowymi, połączeniami istoty białej oraz procesami uwagi, pamięci i języka. Z tego względu nie należy przypisywać pojedynczemu zadaniu jednej struktury mózgu. Wynik może zależeć od warunków wejściowych, wiedzy o obiekcie, możliwości komunikacji, dostępności ruchu i sposobu punktowania. Nawet przy jasnej hipotezie neurologicznej rzeczywista ocena wymaga szerszego badania prowadzonego przez kompetentnego specjalistę.
+
+**Pięć odmiennych celów odpowiedzi.** W opisie właściwości chodzi o uzyskane cechy, a nie nazwę. W rozróżnianiu oceniamy, czy dwa przedstawienia mają tę samą lub odmienną właściwość. Dopasowanie percepcyjne może polegać na powiązaniu cech bez nazywania obiektu; trafne dopasowanie kształtu nie musi jednak oznaczać znajomości jego przeznaczenia. W skojarzeniu semantycznym istotny jest związek obiektu z wiedzą o jego funkcji lub kategorii. Nazywanie wymaga również dostępu do odpowiedniego słowa i możliwości jego przekazania. Użycie przedmiotu albo przedstawienie jego zastosowania ruchem angażuje dodatkowo możliwości ruchowe, planowanie działania i rozumienie polecenia. Każdy z tych wyników jest oddzielną obserwacją.
+
+W literaturze neuropsychologicznej terminologia agnozji i trudności w nazywaniu jest złożona. Opisy przypadków dokumentują rozbieżności między rozpoznawaniem właściwości a skojarzeniami znaczeniowymi oraz między zachowanymi skojarzeniami a trudnością nazywania [1, 2]. W pracy z 1996 r. wykazano również możliwość rozdzielenia trudności nazewniczych i gestowych w określonym przypadku [3]. Nowsze badanie opisu przypadku dotyczące specyficznej trudności nazywania liter i liczb podkreśla znaczenie połączeń między obszarami mózgu, nie tylko samych obszarów korowych [4]. Są to wyniki szczegółowych badań, nie uniwersalne schematy rozpoznawania. Nie można z nich wyprowadzić prostego twierdzenia, że dany błąd u dowolnej osoby oznacza konkretną lokalizację uszkodzenia.
+
+**Jak dokumentować różne modalności?** Jeżeli odpowiedź dotyczy przedmiotu rozpoznawanego dotykowo, a inne zadanie dotyczy tego samego rodzaju przedmiotu widzianego, mamy różne warunki uzyskania informacji. Zgodność lub rozbieżność nazwania w tych dwóch warunkach jest cenna jako opis, ale nie wystarcza do ustalenia mechanizmu. W jednym wariancie uczestnik fikcyjnej historii może mieć kłopot z rozumieniem słów polecenia, w innym z wydobyciem nazwy, a jeszcze w innym z wyodrębnieniem cech obiektu. Nie wolno uznać odpowiedzi wielokrotnego wyboru za identyczną z odpowiedzią spontaniczną. Obecność opcji może dostarczyć wskazówki; wynik zależy także od jakości opcji. Zmiana modalności lub sposobu odpowiedzi powinna pozostać widoczna przy każdym wyniku.
+
+Tutaj przydatne są rozróżnienia pojęciowe między obserwacją a wnioskiem. „Podano niewłaściwą nazwę w warunku dotykowym” to obserwacja z karty. „Przedmiot nie został rozpoznany” jest szerszą interpretacją, która może nie wynikać z samej obserwacji. „W dopasowaniu znaczenia wybrano odpowiednią odpowiedź mimo błędu nazywania” jest nową obserwacją, opisującą drugi warunek. Choć może pomóc zrozumieć pierwszą, nie dowodzi pełnej prawidłowości wszystkich procesów semantycznych. Zapis „nie oceniono skojarzenia” oznacza brak wyniku, a nie brak wiedzy o przedmiocie.
+
+**🗂️ Przykład rozwiązany: fikcyjne karty X, Y i Z.** W każdej karcie zapisano osiem wymyślonych pozycji. C oznacza poprawną odpowiedź, B błąd, N brak oceny. Nie ma odpowiadających im osób; karty nie są testem standaryzowanym. Rubryka „dopasowanie znaczenia” zawiera fikcyjne odpowiedzi na pytanie o przeznaczenie przedmiotu, a nie geometryczne podobieństwo. „Nazwanie wzrokowe” dotyczy odrębnego wariantu o podobnej treści.
+
+| Karta | Cechy | Dopasowanie znaczenia | Nazwanie dotykowe | Nazwanie wzrokowe | Gest |
+|---|---|---|---|---|---|
+| X | 8 C | 7 C, 1 B | 2 C, 6 B | 8 C | 7 C, 1 B |
+| Y | 8 C | 2 C, 6 B | 2 C, 6 B | 8 C | 2 C, 6 B |
+| Z | 8 C | 8 N | 2 C, 6 B | 8 N | 8 N |
+
+Krok 1. Porównaj wyniki nazywania dotykowego. Wszystkie trzy dają 2/8, czyli 25% poprawnych odpowiedzi w tym warunku, a nie 25% wszystkich umiejętności. Taka zgodność nie oznacza identycznej charakterystyki wykonania.
+
+Krok 2. Dopasowanie znaczenia: X 7/8 = 87,5%, Y 2/8 = 25%, Z brak danych. W X przejście od nazwania do innego formatu odpowiedzi wiąże się z większą liczbą sukcesów. W Y wynik tego innego formatu jest niższy niż w X. W Z nie wiadomo, jaki byłby wynik dopasowania. Nie przypisujemy kategorycznej etykiety, ponieważ nie mamy kompletnego kontekstu wykonania i odpowiednich kryteriów.
+
+Krok 3. Wzrokowe nazywanie: X i Y po 8/8; w Z nie oceniono. Wynik wzrokowy Z nie jest równy zero. Brak wyniku nie może obniżyć średniej tak, jakby wszystkie pozycje były błędne. Jeżeli obliczymy „2/40” dla Z przez dodanie nieocenionych pól, otrzymamy wskaźnik nieopisujący żadnej rzeczywiście ocenionej umiejętności.
+
+Krok 4. Gesty nie zastępują automatycznie żadnego z poprzednich zadań. W X odnotowano 7/8, w Y 2/8, w Z nie oceniano. Nawet zachowany gest w jednym wariancie nie dowodzi pełnego zachowania funkcji ruchowych lub semantycznych w innych zadaniach.
+
+Krok 5. Zapis końcowy: „Karty X, Y i Z mają identyczne wyniki nazywania dotykowego, ale różnią się dostępnymi obserwacjami innych rodzajów odpowiedzi. W X odnotowano więcej poprawnych skojarzeń i gestów niż w Y. W Z brak oceny tych obszarów. Nie ma podstaw do rozpoznania mechanizmu ani lokalizacji uszkodzenia”. To stanowisko można obronić wyłącznie na podstawie tabeli.
+
+**Schemat warsztatu dokumentacyjnego:**
+
+```mermaid
+flowchart TD
+A["Zapis fikcyjnego wykonania zadania"] --> B["Sprawdź modalność i sposób odpowiedzi"]
+B --> C["Opis cech i rozróżnianie"]
+B --> D["Dopasowanie lub znaczenie"]
+B --> E["Nazwanie"]
+B --> F["Gest lub działanie"]
+C --> G["Zachowaj oddzielne wyniki"]
+D --> G
+E --> G
+F --> G
+G --> H["Opis obszarów niepewności bez diagnozy"]
+```
+
+Alternatywa tekstowa: po odczytaniu karty ustal rodzaj modalności i format odpowiedzi. Osobno zapisuj cechy, znaczenie lub dopasowanie, nazwę oraz gest. W każdym obszarze zaznacz brak danych. Porównuj zapisane wyniki, nie nadawaj uczestnikowi etykiety diagnostycznej.
+
+**🎯 Samodzielna praktyka (35 minut).** Nie wykonuj zadań sensorycznych. Opracuj podane niżej wymyślone tabele i napisz po jednym zdaniu, jakie obserwacje można z nich wynieść, a jakiej informacji nadal brakuje.
+
+1. Karta A ma 4 C/10 w nazywaniu, 9 C/10 w dopasowaniu znaczenia; karta B ma 4 C/10 w nazywaniu i 4 C/10 w dopasowaniu znaczenia. Oblicz oba odsetki w każdej karcie. Czy pierwsze pole odróżnia A od B? Co wnosi drugie?
+2. Karta C: 6 odpowiedzi poprawnych, 2 błędne, 2 nieocenione. Podaj odsetek poprawnych spośród ocenionych i odsetek pokrycia oceną wszystkich pozycji. Napisz, dlaczego to różne liczby.
+3. Karta D zawiera poprawne dopasowanie kształtu 8/8 bez oceny zastosowania. Czy można wnioskować, że znaczenie wszystkich przedmiotów rozpoznano? Której rubryki brakuje?
+4. Karta E opisuje 6/8 poprawnych nazw w odpowiedzi swobodnej, karta F również 6/8, ale poprzez wybór spośród czterech odpowiedzi. Co jest porównywalne arytmetycznie? Czego nie wolno utożsamiać?
+5. Karta G: wykonanie gestu nieocenione z powodu braku odpowiedniego dostępu ruchowego w fikcyjnym scenariuszu; dopasowanie znaczenia 7/8. Napisz neutralny wpis odróżniający obserwację od ograniczenia.
+6. Zmień zdanie „brak poprawnego nazywania potwierdza brak rozpoznawania i wskazuje miejsce uszkodzenia” na zapis odnoszący się wyłącznie do wyniku fikcyjnego zadania.
+
+**✅ Klucz i 12-punktowa rubryka.** Zadanie 1: A 40% i 90%, B 40% i 40%; nazywanie nie odróżnia kart, a drugi obszar pokazuje różnicę w wykonaniu. Zadanie 2: 6/8=75% spośród ocenionych, 8/10=80% pokrycia; nieocenione nie są błędami. Zadanie 3: nie, potrzebna informacja o skojarzeniu znaczeniowym, a nie tylko dopasowaniu geometrycznym. Zadanie 4: oba wyniki to 75% w danym formacie; nie dowodzą równej zdolności nazywania przy identycznych warunkach, ponieważ warunki są odmiennie skonstruowane. Zadanie 5: „Dopasowanie znaczenia 7/8 w dostępnej odpowiedzi; gest nieoceniony z powodu ograniczenia dostępu. Brak wniosku o zdolności wykonania gestu”. Zadanie 6: „W zapisanym zadaniu nie uzyskano poprawnej odpowiedzi nazewniczej. Nie ustalono wyniku innych sposobów rozpoznania ani mechanizmu błędu”.
+
+Każde zadanie: 1 punkt za obliczenie bądź poprawne odczytanie statusu, 1 punkt za ograniczenie interpretacji. Nie przyznaje się punktu za uzasadnienie, jeśli sprowadza się do automatycznej diagnozy, utożsamienia braku z zerem lub nieuprawnionego porównania różnych modalności. Prowadzący ocenia wyłącznie pracę z kartami i prosi o korektę mylącego zapisu.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [Endo i współautorzy, porównanie agnozji dotykowej i afazji dotykowej, 1992](https://pubmed.ncbi.nlm.nih.gov/1382919/) — historyczne opisy rozbieżności między kategorią semantyczną a odpowiedzią słowną.
+2. [Pure associative tactile agnosia for the left hand, 2014](https://pubmed.ncbi.nlm.nih.gov/25046697/) — szczegółowy opis rozpoznawania właściwości i znaczenia, nie wzorzec diagnozy na papierze.
+3. [Modality specific naming and gesture disturbances, 1996](https://pubmed.ncbi.nlm.nih.gov/8697751/) — rozróżnienie form odpowiedzi oraz złożoność zależności między nimi.
+4. [Case study: selective tactile naming deficit for letters and numbers, 2021](https://pubmed.ncbi.nlm.nih.gov/33770548/) — rola połączeń między strukturami mózgu.
+5. [Japońskie czasopismo Neuropsychology, opis przypadku agnozji asocjacyjnej](https://www.jstage.jst.go.jp/article/neuropsychology/35/3/35_17066/_article/-char/en) — porównanie międzynarodowej terminologii, zakres jednego przypadku.
+
+🇺🇸 [University of Utah, NeuroLogic Examination – materiały dotyczące czucia](https://neurologicexam.med.utah.edu/adult/html/sensory_normal.html) oraz 🇨🇦 [UBC Medicine, materiał wideo o ogólnym badaniu neurologicznym](https://www.youtube.com/watch?v=_iCdCL4pwMs) służą wyłącznie poznaniu słownictwa i komunikacji klinicznej w profesjonalnej edukacji. 🇵🇱 W polskojęzycznej bibliotece MEDtube [karta materiału o badaniu czucia, chodzie i próbie Romberga](https://medtube.pl/neurologia/filmy-medyczne/19039-badanie-czucia-chod-proba-romberga) jest przykładem lokalnych zasobów szerszego badania neurologicznego, nie dotyczy bezpośrednio rozróżnienia nazywania i semantyki. Sprawdzono opisy, nie obejrzano pełnych nagrań. Nie kopiujemy żadnych nagrań, slajdów ani dźwięku, nie powtarzamy prezentowanych prób. Do niniejszego ćwiczenia wystarczą własne fikcyjne tabele.
+
+**Zapamiętaj:** ta sama liczba poprawnych odpowiedzi może opisywać odmienne warunki i różne mechanizmy. Zachowuj oddzielną dokumentację modalności, sposobu odpowiedzi i pokrycia oceną. To pozwala przekazać użyteczną obserwację bez nadinterpretacji.
+
+
 ### 14.3. Apraksja
 
 Jeżeli pacjent rozpoznaje przedmiot, lecz nie potrafi wykonać gestu jego użycia, należy osobno zbadać praksję. Nie wolno utożsamiać nieprawidłowego używania przedmiotu z astereognozją.
