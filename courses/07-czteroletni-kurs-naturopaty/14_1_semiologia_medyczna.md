@@ -111,3 +111,90 @@ Ocena: 20 pkt (4 precyzja wywiadu, 4 rozróżnianie rodzajów informacji, 4 metr
 3. Agency for Healthcare Research and Quality. TeamSTEPPS: Tool SBAR [Internet; dostęp 2026-12-23]. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html
 
 **Przed publikacją:** niezależny przegląd kliniczny, procedur pierwszej pomocy i granic prawnych oraz pilotaż Moodle. Diagram ma alternatywę tekstową, nie potwierdzono renderowania.
+
+
+## 8. 🗺️ Pracownia semiologii: zasięg objawu a jego rozmieszczenie na mapie
+
+**Czas:** 95 minut. **Cel:** wyjaśnić, dlaczego taka sama liczba zaznaczonych obszarów nie przesądza o tym samym rozmieszczeniu dolegliwości i dlaczego z mapy lokalizacji nie wynika samoistnie ani nasilenie, ani źródło choroby. Rozszerzamy stację II poświęconą lokalizacji i charakterowi objawów. Wykonujemy wyłącznie zadania na zmyślonych kartach siatki literowej. Nie zaznaczamy dolegliwości uczestników, nie dotykamy osób, nie wywołujemy bólu, nie wykonujemy prób ruchowych i nie stosujemy żadnych technik leczniczych.
+
+### 8.1. Co komunikuje mapa objawu?
+
+W semiologii lokalizacja jest jedną z cech opisu objawu. Pomaga uporządkować informacje i przekazać je właściwemu specjaliście. Mapa wskazywanych miejsc może mieć znaczenie w pracy klinicznej, jednak jest sposobem przedstawienia opisu, nie automatycznym dowodem mechanizmu biologicznego. Jeżeli człowiek opisuje dolegliwość w określonym miejscu, trzeba uszanować jego relację, ale nie przypisywać samodzielnie źródła objawu danemu narządowi, tkance lub nerwowi wyłącznie z powodu wskazania miejsca.
+
+International Association for the Study of Pain (IASP) w definicji bólu i towarzyszących jej uwagach podkreśla osobisty charakter przeżycia, jego złożone uwarunkowania oraz różnicę między bólem a nocycepcją [4]. W relacji medycznej należy rozróżniać słowa osoby, obserwowane zdarzenia oraz pomiar. Nie odbieramy wiarygodności zgłoszeniu tylko dlatego, że człowiek ma trudność w posługiwaniu się mapą, językiem medycznym albo skalą liczbową. Taka trudność nie świadczy automatycznie o braku przeżycia.
+
+W rozwoju narzędzi opisowych wykorzystywano mapy umożliwiające zaznaczanie dolegliwości na schemacie ciała; badanie nad Collaborative Health Outcomes Information Registry (CHOIR) body map obejmowało m.in. porównanie odpowiedzi tekstowych z miejscami zaznaczanymi na schemacie [5]. W innym badaniu analizowano zmienność rozmieszczenia zaznaczeń na kolejnych mapach [6]. Nie kopiujemy tych narzędzi, ich rysunków ani klinicznych reguł oceny. Korzystamy z wiedzy, że obszar i miejsce oznaczenia stanowią dwa istotne, różne aspekty informacji. W naszej pracowni literowa siatka nie reprezentuje anatomii, a wartości nie są wynikami zwalidowanego pomiaru lokalizacji.
+
+### 8.2. Pięć niezależnych cech zapisu przestrzennego
+
+**Lokalizacja:** które miejsce lub obszar został wskazany. Niekiedy rozmówca używa pojęć szerszych niż terminologia anatomiczna, np. „z tyłu” lub „z boku”. Różnice słowne wymagają ustalenia ich sensu, nie zastąpienia z góry przyjętą diagnozą.
+
+**Zasięg:** ile powierzchni albo ile zdefiniowanych pól zaznaczono. Jeżeli pola mają różną powierzchnię, liczba zaznaczonych pól nie jest miarą powierzchni. Jeżeli schemat jest dwuwymiarowy, nie pokazuje automatycznie rzeczywistej objętości zajętej struktury. Nie przypisujemy ilości zaznaczeń wartości biologicznej, której metoda nie mierzy.
+
+**Rozmieszczenie:** układ pól względem siebie. Dwie mapy mogą zawierać tyle samo pól, ale oznaczenia mogą całkowicie lub częściowo się pokrywać, albo znajdować się w innych miejscach. Zasięg równy liczbowo nie znaczy rozmieszczenia identycznego.
+
+**Nasilenie i charakter:** niezależnie od miejsca osoba może opisować jak silna lub jaki charakter ma dolegliwość. Mniejszy obszar nie zawsze oznacza mniejsze nasilenie, a większy obszar nie stanowi proporcjonalnej miary uszkodzenia. Przy rzeczywistym zastosowaniu specjaliści dobierają właściwe narzędzia; w modelu nie stosujemy żadnej klinicznej skali.
+
+**Okres i źródło opisu:** mapa „w chwili rozmowy” różni się od mapy obejmującej wszystkie miejsca, w których objaw był zauważany przez ostatni tydzień. Opis osoby i mapa przygotowana przez kogoś na podstawie jej wypowiedzi mogą mieć różne ograniczenia. Nie porównujemy ich tak, jakby były równocześnie wykonanym, bezpośrednim pomiarem. Oznaczenie daty, okresu, widoku i źródła ułatwia późniejsze zrozumienie karty.
+
+W autorskim modelu nie będziemy obliczać stopnia zaawansowania dolegliwości. Liczymy wyłącznie relacje między oznaczonymi polami na planszy. Celem jest pokazanie, że różne aspekty opisu nie mogą być używane zamiennie, a typ wniosku powinien odpowiadać jakości danych.
+
+### 8.3. Rozwiązany przykład: dwie mapy o takiej samej liczbie pól
+
+Plansza składa się z dwunastu umownych pól A1–A4, B1–B4, C1–C4. Każde ma tę samą powierzchnię na kartce, lecz nie reprezentuje określonej tkanki ludzkiej. Symbole X oznaczają pola zaznaczone w fikcyjnym opisie. Symbol kropki oznacza pole niezaznaczone w kompletnym zapisie tej planszy, a nie medyczny dowód braku problemu w tym obszarze.
+
+| Plansza | Pola zaznaczone | Liczba zaznaczonych pól |
+|---|---|---:|
+| P | A1, A2, B1, B2 | 4 |
+| Q | A2, A3, B2, B3 | 4 |
+| R | A1, A2, B1, B2 | 4 |
+| S | C1, C2, C3, C4 | 4 |
+| T | A1, B1, pole A2 nieustalone, pole B2 nieustalone | 2 potwierdzone; 2 nieustalone |
+
+Przy P i Q w modelu zachowano ten sam zakres instrukcji, widok, okres i rodzaj opisu. Liczba oznaczeń wynosi w obu przypadkach cztery. Jednak część wspólna to tylko A2 i B2, czyli dwa pola. A1 i B1 występują wyłącznie na P, natomiast A3 i B3 wyłącznie na Q. Łącznie w zbiorze pól z obu plansz mamy sześć różnych pól. Możemy odnotować, że 2/6 = około 33,3% pól z ich sumy jest wspólnych. To prosta miara pokrycia zbiorów w sztucznym modelu, nie procent poprawy lub pogorszenia dolegliwości.
+
+Porównanie P i R daje identyczne cztery pola; nie oznacza identycznego nasilenia, charakteru doświadczenia ani zdrowia. P i S mają po cztery pola, ale nie mają wspólnych oznaczeń. Także tego wyniku nie nazywamy „przeniesieniem choroby”. Sama zmiana rozkładu opisu nie wykazuje przyczyny. Porównanie P z T jest ograniczone przez niekompletną dokumentację. Nie można uznać, że zasięg zmniejszył się o połowę, ponieważ nie ustalono danych w dwóch polach. Poprawny zapis brzmi: „2 pola potwierdzone, 2 pola nieustalone; nie ustalono pełnej liczby zaznaczeń”. Liczbę potwierdzonych oznaczeń można podać niezależnie od wniosku o pełnym zakresie.
+
+Jeżeli plansza Q dotyczyłaby tygodnia, a P jednego momentu, pojawiłaby się jeszcze jedna nieporównywalność: różny okres. Nawet przy takich samych literach nie byłoby uzasadnione automatyczne przypisywanie rozbieżności ewolucji dolegliwości. Jeśli z kolei widok planszy byłby odbity lustrzanie, potrzebna byłaby weryfikacja orientacji. W realnej dokumentacji stronę należy opisywać z perspektywy osoby, której dotyczy karta; w naszym ćwiczeniu nie utożsamiamy abstrakcyjnych kolumn z prawą lub lewą stroną ciała.
+
+Profesjonalne fikcyjne przekazanie: „W dwóch porównywalnych kartach opisano po cztery pola; dwa oznaczenia były wspólne, a po dwa różniły się między kartami. Dane dotyczą rozmieszczenia, nie nasilenia lub przyczyny. Pełnej mapy T nie uzyskano”. Żadna z tych informacji nie jest jeszcze rozpoznaniem i nie określa potrzeby konkretnej terapii.
+
+```mermaid
+flowchart TD
+ A["🗺️ Fikcyjna mapa objawu"] --> B["Sprawdź widok, stronę i legendę"]
+ B --> C["Ustal okres i źródło"]
+ C --> D["Zapisz obszary opisane"]
+ D --> E{"Kolejna mapa porównywalna?"}
+ E -- "Nie" --> F["Zapisz ograniczenie porównania"]
+ E -- "Tak" --> G["Porównaj wspólne i różne pola"]
+ G --> H["Oddziel lokalizację, zasięg i nasilenie"]
+ F --> I["📝 Przekaż opis bez rozpoznania"]
+ H --> I
+```
+
+**Tekst alternatywny:** sprawdź orientację i legendę mapy, jej okres oraz źródło. Odnotuj zaznaczone miejsca. Gdy kolejne mapy są porównywalne, możesz opisać wspólne i różne pola, rozdzielając lokalizację, zasięg i nasilenie. Gdy nie są porównywalne, zapisz, dlaczego. Przekaż ograniczony opis bez rozpoznania. W rzeczywistej sytuacji bezpośredniego zagrożenia życia lub zdrowia nie czeka się na uzupełnienie mapy i wzywa właściwą pomoc.
+
+### 8.4. Praca samodzielna na papierze 📝
+
+1. Karta U ma pola A1, A2, A3. Karta V: A2, A3, A4. Oblicz liczbę oznaczeń wspólnych, różnych i stosunek liczby wspólnej do liczby pól w sumie zbiorów. Nie przypisuj wynikom znaczenia klinicznego.
+2. Dwie karty mają identyczne trzy oznaczenia. Podaj dwa aspekty, których identyczność mapy nie potwierdza.
+3. Na jednej planszy dwa pola mają powierzchnię jednej jednostki rysunku, na drugiej dwa pola mają po cztery jednostki. Porównaj liczbę zaznaczonych pól i łączną powierzchnię modelowego rysunku. 
+4. W rejestrze osoba w fikcyjnym scenariuszu opisała miejsca dolegliwości z poprzedniego tygodnia, natomiast późniejsza karta obejmuje tylko aktualną chwilę. Oceń możliwość bezpośredniego porównania.
+5. Schemat nie zawiera legendy strony ani widoku, a ktoś chce z niego przepisać „lewa strona”. Jak opisać brak pewności i co trzeba zweryfikować?
+6. W fikcyjnym zdaniu „zaznaczył jedno pole, więc na pewno nic poważnego mu nie jest” wskaż nieuprawniony wniosek. Napisz bezpieczny opis z granicą kompetencji i uwzględnij zasadę, że pilnej pomocy nie odkłada się do czasu wypełnienia mapy.
+
+**Klucz:** 1. Dwa wspólne (A2, A3), A1 jedynie w U i A4 jedynie w V, razem cztery różne pola; 2/4 = 50%. To pokrycie umownych oznaczeń, nie procent zmiany zdrowia. 2. Nasilenia i przyczyny, a także charakteru dolegliwości lub jej wpływu na funkcjonowanie. 3. W obu po dwa pola; łączna powierzchnia to odpowiednio 2 i 8 jednostek rysunku. Nie jest to powierzchnia tkanki. 4. Okresy nie są tożsame, zatem porównanie bez zastrzeżenia nie jest uprawnione. 5. „Nieustalona orientacja widoku i strony; nie przypisano lokalizacji anatomicznej”. Trzeba ustalić opis mapy u odpowiedzialnej osoby. 6. Liczba pól nie przesądza przyczyny, ciężkości ani potrzeby pomocy. Właściwe zdanie: „Udokumentowano jedno oznaczenie, nie ustalono mechanizmu ani pilności na podstawie mapy. Potrzeba właściwej oceny, a przy bezpośrednim zagrożeniu pierwszeństwo ma pilna pomoc”. Nie diagnozujemy.
+
+**Rubryka (12 pkt):** 2 pkt za każde rozwiązanie z prawidłowym rachunkiem lub rozróżnieniem oraz granicą interpretacji; 1 pkt za odpowiedź częściową; 0 pkt za błąd lub brak. Próg 10/12. Ocena jest formacyjna i nie zmienia wcześniejszej oceny 20-punktowej. Błędem krytycznym jest przeprowadzanie badania prowokacyjnego, wpisanie fikcyjnego wyniku jako rzeczywistego, decyzja o terapii na podstawie mapy albo opóźnienie pilnej pomocy.
+
+### 8.5. 🌍 Źródła i materiały uzupełniające
+
+- [4] IASP, [Terminology – Pain](https://www.iasp-pain.org/resources/terminology/?Section=Pain_Definitions), definicja i uwagi, międzynarodowe towarzystwo.
+- [5] [Development and validation of the Collaborative Health Outcomes Information Registry body map](https://pmc.ncbi.nlm.nih.gov/articles/PMC7813550/), badanie pierwotne dotyczące map opisu.
+- [6] [Digital Pain Mapping and Tracking in Patients With Chronic Pain: Longitudinal Study](https://pmc.ncbi.nlm.nih.gov/articles/PMC7652695/), badanie pierwotne, zmienność rozmieszczenia. Nie przenosimy jego wyników na dane fikcyjne ani nie reprodukujemy instrumentu.
+- IASP, [Partnering with your Healthcare Professional to Prevent Pain](https://www.iasp-pain.org/resources/fact-sheets/partnering-with-your-healthcare-professional-to-prevent-pain-information-for-patients/), wersje językowe m.in. polska, słowacka, rosyjska i mandaryńska; w tej pracowni tylko kontekst komunikacji, nie instrukcja postępowania.
+- Czechy: [NZIP – Bolest: co to je?](https://www.nzip.cz/clanek/2512-bolest-co-to-je), materiał edukacyjny o pojęciu bólu.
+- Słowacja: [Ministerstvo zdravotníctva SR – Mapovanie bolesti](https://health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2FSDTP%2Fstandardy%2F15-12-2021%2F5_2-KPM-dospeleho-pacienta-s-chronickou-bolestou-Klin_psych_pre-dospelych.pdf=#page=45), starszy dokument do porównania rodzaju zapisywanych informacji.
+- Media społecznościowe: [IASP – Pain and Placebo Webinar](https://www.youtube.com/watch?v=LTuezlD_B7o), 30.03.2023, omawia m.in. złożoność doświadczenia bólowego. Porównaj cel opisu webinaru z celem badania map; nie traktuj materiału jako samodzielnego zalecenia.
+
+Publiczne dokumenty i opisy sprawdzono 25.12.2026, bez odtwarzania lub kopiowania mediów. Wersje językowe IASP nie są niezależnymi badaniami; nie potwierdzono porównywalnych filmów społecznościowych o mapach objawu we wszystkich krajach. Zajęcia mają charakter symulacji na fikcyjnych danych, wymagają niezależnej recenzji klinicznej i dydaktycznej; brak importu Moodle.
