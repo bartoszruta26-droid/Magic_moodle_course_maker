@@ -2432,7 +2432,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 42.3. Przygotowanie duchowe i katechetyczne
 - Plik: `42_03_przygotowanie_duchowe_i_katechetyczne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](42_03_przygotowanie_duchowe_i_katechetyczne.md)
 
 #### 42.4. Wiek bierzmowania w prawie Kościoła łacińskiego
 - Plik: `42_04_wiek_bierzmowania_w_prawie_kosciola_lacinskiego.md`
