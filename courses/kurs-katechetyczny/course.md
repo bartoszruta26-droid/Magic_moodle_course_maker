@@ -481,8 +481,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (511 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.7. Imię, nazwisko i tradycja rodzinna
-- Plik: `08_07_imie_nazwisko_i_tradycja_rodzinna.md`
-- Status: do opracowania
+- Plik: [08_07_imie_nazwisko_i_tradycja_rodzinna.md](08_07_imie_nazwisko_i_tradycja_rodzinna.md)
+- Status: opracowanie praktyczne do recenzji (500 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.8. Dziedziczenie wartości duchowych i kulturowych
 - Plik: `08_08_dziedziczenie_wartosci_duchowych_i_kulturowych.md`
