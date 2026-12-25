@@ -4949,7 +4949,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Materiał praktyczny](88_10_etyka_gospodarowania_dobrami.md)
 
 ### Rozdział 89. Ród i Kościół Domowy
-- Plik: `89_00_rod_i_kosciol_domowy.md`
+- Plik: [89_00_rod_i_kosciol_domowy.md](89_00_rod_i_kosciol_domowy.md)
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
 
 #### 89.1. Rodzina jako Kościół domowy
 - Plik: `89_01_rodzina_jako_kosciol_domowy.md`
