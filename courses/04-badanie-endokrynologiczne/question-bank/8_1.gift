@@ -27,3 +27,33 @@
 ~Sam wpis nadawcy, że próbował wysłać wiadomość#Próba nie potwierdza przejęcia.
 ~Upływ dnia od wysłania niezależnie od odpowiedzi#Upływ czasu nie daje dowodu odbioru.
 }
+
+::ENDO_08_01_06 Mianownik::W fikcyjnych danych 12 osób z 92 respondentów zgłasza zdarzenie, a 8 osób nie odpowiedziało. Jaki opis jest poprawny? {
+=12 na 92 respondentów, około 13 procent; 8 odpowiedzi nieznanych#Mianownik respondentów różni się od całej grupy, a brak odpowiedzi nie oznacza braku zdarzenia.
+~12 procent respondentów#12 procent odnosi się do całej grupy 100 osób.
+~Brakujące odpowiedzi oznaczają brak zdarzenia#Nie znamy ich statusu.
+}
+
+::ENDO_08_01_07 Skrajne warianty::W grupie 100 osób stwierdzono 12 zgłoszeń zdarzeń i 8 brakujących odpowiedzi. Jaki zakres skrajnych wariantów jest arytmetycznie możliwy? {
+=Od 12 do 20 procent, przy skrajnych założeniach o brakujących odpowiedziach#To nie jest przedział ufności ani indywidualne ryzyko.
+~Od 0 do 8 procent#Pomija potwierdzone zgłoszenia.
+~Dokładnie 20 procent w każdym przypadku#Nie znamy brakujących odpowiedzi.
+}
+
+::ENDO_08_01_08 Dostępność::Osoba zgłasza, że nie może korzystać z uzgodnionego sposobu kontaktu. Co zapisać? {
+=Konkretną barierę oraz prośbę do właściwego zespołu o uzgodnienie alternatywy#Trudność organizacyjna nie jest automatycznie odmową opieki.
+~Odmówiła leczenia#Nie wynika to z relacji.
+~Zalecić zmianę terapii bez konsultacji#To wykracza poza rolę uczestnika.
+}
+
+::ENDO_08_01_09 Zrozumienie::Pacjent poprawnie odtworzył dane o korzyści i ryzyku, ale chce jeszcze porozmawiać z zespołem. Co potwierdzono? {
+=Zrozumienie informacji, nie wybór terapii#Są to dwa odrębne ustalenia.
+~Zgodę na leczenie#Rozmowa o liczbach nie zastępuje decyzji.
+~Zakończenie kontroli klinicznej#Zrozumienie informacji nie dowodzi wykonania kontroli.
+}
+
+::ENDO_08_01_10 Zagrożenie::W trakcie ćwiczenia rozmowy decyzyjnej zauważono w fikcyjnym opisie nagłe zagrożenie zdrowia. Jaki jest priorytet? {
+=Przerwać planową rozmowę i uruchomić właściwą ścieżkę pomocy#Nie zwlekamy w celu uzupełnienia formularza preferencji.
+~Dokończyć kartę, potem rozważyć pomoc#Kompletowanie karty nie ma pierwszeństwa.
+~Samodzielnie zmienić leczenie bez kompetencji#Zagrożenie wymaga właściwego zespołu i procedury.
+}
