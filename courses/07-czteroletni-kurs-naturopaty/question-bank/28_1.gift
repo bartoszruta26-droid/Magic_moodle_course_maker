@@ -1,0 +1,71 @@
+::NATU_28_1_01_Kopia::A3 przepisano z A2, a A2 z A1. Ile potwierdzonych pierwotnych relacji reprezentuje ta rodzina? {
+=Jedną#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Dwie#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Trzy#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_02_Zrodla::W zestawie A bezpośrednie źródła to które dokumenty? {
+=A1 i A4#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~A2 i A3#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~A5 i A6#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_03_Nieznane::Pochodzenia A6 nie ustalono. Jak zapisać ten status? {
+=Nieustalone pochodzenie#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Potwierdzona niezależna relacja#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Potwierdzona kopia#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_04_Rozbieznosc::A1 i A4 dotyczą tej samej cechy w tych samych warunkach i podają różne kolory. Co stwierdzisz? {
+=Rozbieżność bez rozstrzygnięcia#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Kolor pierwszego wpisu jest zawsze prawdziwy#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Wersja z większą liczbą kopii wygrywa#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_05_Strona::B1 dotyczy przodu, B2 tyłu tego samego plakatu. Czy zakres jest identyczny? {
+=Nie, różni się strona#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Tak, ponieważ identyfikator jest ten sam#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Tak, jeśli kolory są różne#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_06_Termin::B1 dotyczy T1, B3 terminu T2. Co różni ich zakres? {
+=Termin obserwacji#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Wyłącznie tożsamość plakatu#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Nie ma różnicy#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_07_Obiekt::B1 opisuje plakat R, B4 plakat S. Co należy zachować? {
+=Odrębne identyfikatory obiektów#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Wspólny numer obiektu#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Tylko nowszy zapis#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_08_Brak::C2 mówi, że koloru nie sprawdzono. Jaki to wynik? {
+=Brak obserwacji#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Potwierdzony brak koloru niebieskiego#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Potwierdzony kolor niebieski#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_09_Zaprzeczenie::Które karty C zawierają rozbieżne relacje o niebieskim oznaczeniu? {
+=C1 i C3#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~C1 i C2#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~C2 i C3#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_10_Powtorzenie::Co daje dopisanie kolejnej kopii istniejącej relacji? {
+=Zwiększa liczbę dokumentów, a nie potwierdzonych pierwotnych źródeł#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Zawsze zwiększa liczbę bezpośrednich obserwacji#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Rozstrzyga sprzeczność#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_11_Przekaz::Co jest właściwe w neutralnym przekazaniu? {
+=Opis obu znanych relacji i braków#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Ukrycie niezgodnej relacji#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Przypisanie winy bez uzasadnienia#Wróć do odpowiedniego papierowego przykładu.
+}
+
+::NATU_28_1_12_Granice::Czy papierowe zadanie pozwala samodzielnie wykluczyć chorobę neurologiczną? {
+=Nie, służy organizacji informacji#Poprawnie. Zachowaj źródło i zakres twierdzenia.
+~Tak, gdy są dwie relacje#Sprawdź różnicę pomiędzy dokumentem i obserwacją.
+~Tak, gdy istnieje więcej kopii#Wróć do odpowiedniego papierowego przykładu.
+}
