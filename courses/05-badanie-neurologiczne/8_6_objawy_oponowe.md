@@ -1017,3 +1017,108 @@ W praktyce klinicznej rzetelność oznacza zarówno umiejętność rozpoznania n
 15. W razie czerwonych flag najważniejsze jest pilne przekazanie do diagnostyki szpitalnej.
 
 **Zasada końcowa:** badanie objawów oponowych ma pomagać w rozpoznaniu zagrożenia, nie może natomiast tworzyć fałszywego poczucia bezpieczeństwa. Najwyższym priorytetem jest ochrona życia i zdrowia pacjenta, rzetelność obserwacji oraz szybkie uruchomienie właściwej pomocy.
+
+
+## 30. 📚 Warsztat metodologiczny: częściowa weryfikacja i przepływ obserwacji w publikacji
+
+**Cel:** rozpoznać, kiedy tabela wyników w publikacji reprezentuje tylko podzbiór pierwotnego materiału. Zajęcia rozwijają zagadnienie z rozdziału 12, lecz nie powtarzają sposobów wykonywania prób, ich klinicznej interpretacji ani wartości odcięcia. Wszystkie wiersze pochodzą z wymyślonego zadania dotyczącego kart symbolicznych. Nie odpowiadają ludziom, rzeczywistym objawom oponowym, wynikom laboratoryjnym, częstościom choroby ani rozpoznaniom. Nie można stosować tych rachunków do decyzji o badaniu, leczeniu lub przekazaniu konkretnej osoby. Przy rzeczywistym podejrzeniu stanu nagłego pierwszeństwo ma pilna profesjonalna pomoc, nie kompletowanie tabeli.
+
+### 30.1. Od planu publikacji do zbioru analitycznego
+
+Publikacja oceniająca trafność metody porównuje wynik indeksowy z określonym standardem odniesienia. Standard odniesienia nie musi być doskonały; ma zdefiniowaną funkcję w danym badaniu. Trzeba wiedzieć, jak ustalono wynik, kogo obejmowała ocena, jakie były kryteria włączenia i jak potraktowano wyniki nierozstrzygające. Zalecenia raportowania STARD 2015 [17–18] pomagają czytelnikowi zidentyfikować te elementy. Lista pytań nie jest automatycznym certyfikatem jakości i nie zastępuje krytycznej oceny metod.
+
+Wyobraź sobie salę archiwum, w której początkowo znajduje się sto kart. Redaktor wybiera część z nich do tabeli porównawczej. Bez opisu wyboru nie wiadomo, czy ostateczna tabela odzwierciedla całość archiwum. Możemy odtworzyć rachunki z widocznych wierszy, ale niekoniecznie odtworzymy przepływ informacji od początku badania. W badaniach nad objawami oponowymi jest to ważne, ponieważ sama grupa opisana w artykule może obejmować inne spektrum obserwacji niż populacja czytelnikowi znana z podręcznika.
+
+**Częściowa weryfikacja** oznacza, że standard odniesienia zastosowano jedynie wobec części materiału. Jeśli dostępność jego wyniku zależy od wyniku ocenianej metody albo innych właściwości materiału, szacunek trafności na podstawie dostępnych par może być obciążony. Nie każda brakująca obserwacja ma taki sam mechanizm i nie można z góry przypisać konkretnego kierunku błędu. STARD w opracowaniu wyjaśniającym wskazuje przykłady, w których dobór osób poddanych weryfikacji wpływał na otrzymane wyniki [18]. Krytyczna lektura polega na rozpoznaniu potencjalnego problemu oraz sprawdzeniu, jak autorzy go opisali, nie na mechanicznym odrzucaniu wszystkich publikacji z brakami.
+
+Warto odróżnić to od różnej weryfikacji. W drugim przypadku poszczególne grupy mogą mieć odmienne standardy odniesienia. Nawet przy pełnym zestawie wierszy porównanie wymaga ostrożności, jeśli status odniesienia pochodzi z różnych źródeł. Nie wolno też automatycznie zakładać, że różne źródła są niespójne. Wymaga to oceny metod przeprowadzonej przez kompetentnych specjalistów.
+
+### 30.2. Trzy liczebności, których nie należy mylić
+
+W modelu stosujemy trzy poziomy: liczbę kart początkowych, liczbę kart z widocznym wynikiem indeksowym, a następnie liczbę kart z pełną parą wyników. Ostatni poziom jest zbiorem analitycznym do konkretnego porównania, ale niekoniecznie jedynym zbiorem przydatnym w badaniu. Karty z niekompletną parą mogą nadal dostarczać ważnej informacji o dostępności danych.
+
+| Pole w arkuszu | Znaczenie dydaktyczne |
+|---|---|
+| Kod karty | Identyfikator sztucznej obserwacji, bez danych osobowych |
+| Wartość X | Jedna z etykiet A, B lub U, gdzie U oznacza nierozstrzygnięte |
+| Wartość R | Etykieta K, L lub brak dokumentu odniesienia |
+| Status pary | Obie etykiety ustalone / para niepełna |
+| Powód braku | Opis metadanych albo nieustalony |
+| Liczebność grupy | Mianownik dla jawnie określonej kategorii |
+
+Nie można przypisać wartości K karcie tylko dlatego, że ma etykietę A. Nie można też przypisać L, ponieważ dokument odniesienia nie dotarł. Oznaczenia X oraz R zostały wymyślone na potrzeby zadania. Nie symbolizują wyników dodatnich czy ujemnych w żadnym rzeczywistym badaniu. Pole U jest osobną informacją: wiadomo, że etykieta nie została rozstrzygnięta. Brak dokumentu R oznacza inny rodzaj niekompletności. Zapis „brak” nie rozstrzyga, czy dana obserwacja została wykonana, ponieważ w modelu wiadomo wyłącznie, co jest dostępne w archiwum.
+
+### 30.3. Rozwiązany przykład: dwie grupy kart
+
+W fikcyjnym archiwum znajdują się 24 karty. Dwanaście ma etykietę X=A i dwanaście X=B. Po przygotowaniu tabeli okazuje się, że nie wszystkie mają dokument R. Prowadzący przekazuje podsumowanie, w którym wszystkie wartości są symboliczne i nie odpowiadają badaniu medycznemu.
+
+| Wartość X | R=K | R=L | R brak | Razem |
+|---|---:|---:|---:|---:|
+| A | 7 | 3 | 2 | 12 |
+| B | 1 | 3 | 8 | 12 |
+| Razem | 8 | 6 | 10 | 24 |
+
+Pierwsze pytanie dotyczy kompletności par. Liczba kart z R=K lub R=L to 14. Dziesięć kart nie ma dokumentu R. Ogólna kompletność jest zatem równa 14/24, czyli około 58,3%. Nie jest to miara poprawności metody X ani zgodności etykiet. Uczestnik powinien zapisać „14 z 24 par w archiwum”, a nie „58,3% ocen poprawnych”. W obu zdaniach występuje ta sama liczba, ale tylko pierwsze mówi o dostępności danych.
+
+Następnie sprawdzamy kompletność osobno. W grupie A wynosi ona 10/12, około 83,3%. W grupie B wynosi 4/12, około 33,3%. Sam fakt różnicy nie ustala przyczyny. Może być związany z planem zbierania danych, opóźnieniem dokumentacji albo innym mechanizmem. Nie należy jednak zachowywać się tak, jakby wybór kart do zbioru analitycznego był z pewnością niezależny od X. Odpowiedzialne pytanie do autora modelu brzmi: dlaczego dostępność dokumentu R jest różna dla obu grup?
+
+Jeżeli redaktor opublikuje tylko 14 par, udział kart A wyniesie 10/14, około 71,4%. W początkowym archiwum A stanowiło 12/24, czyli połowę. Wycinek ma zatem odmienny skład pod względem X. To ważne nawet przed jakimkolwiek porównaniem zgodności X i R. Nie wiemy, jakie etykiety R miałyby karty bez dokumentacji, dlatego nie wolno obliczać wartości dla pełnej grupy przez uzupełnianie braków własnym domysłem.
+
+Prawidłowa notatka brzmi: „W modelu dostępnych jest 14 pełnych par spośród 24 kart. Kompletność jest różna pomiędzy A i B, a skład zbioru analitycznego różni się od początkowego. Nie ustalono przyczyn braków. Wyniki opisują wyłącznie dostępność kart, nie trafność kliniczną”. Zapis ma wartość właśnie dlatego, że pozostawia pytanie otwarte. Nie chodzi o odrzucenie danych, lecz o wyznaczenie zakresu uzasadnionych twierdzeń.
+
+```mermaid
+flowchart TD
+ A[24 karty w archiwum] --> B[12 kart A]
+ A --> C[12 kart B]
+ B --> D[10 pełnych par]
+ B --> E[2 karty bez R]
+ C --> F[4 pełne pary]
+ C --> G[8 kart bez R]
+ D --> H[14 pełnych par]
+ F --> H
+ E --> I[10 kart bez dokumentu R]
+ G --> I
+ H --> J[Opis zbioru analitycznego]
+ I --> K[Opis braków bez zgadywania]
+```
+
+Alternatywa tekstowa: z 24 kart 12 ma etykietę A, a 12 etykietę B. Pełne pary występują w 10 kartach A i czterech kartach B, razem w 14 kartach. Pozostałe 10 kart nie ma dokumentu R. Oddzielny opis obu grup pozwala dostrzec różnicę w kompletności, nie ustala jednak jej przyczyny.
+
+### 30.4. 🧩 Praca własna: zmieniony zbiór
+
+Nowa tabela ma 18 kart: osiem A, osiem B, dwie U. Pełne dokumenty R występują w siedmiu kartach A, trzech B i jednej U. Karty U są formalnie nierozstrzygnięte w zakresie X, nawet jeśli dokument R jest dostępny. Nie ma informacji o powodzie tego statusu.
+
+1. Oblicz liczbę kart z dostępnym dokumentem R oraz liczbę kart bez niego. Nie nazywaj tych wyników zgodnością.
+2. Ustal liczbę kart, które można w modelu włączyć do tabeli porównującej wyłącznie rozstrzygnięte X i dostępne R. Wyjaśnij różnicę względem odpowiedzi na pytanie pierwsze.
+3. Porównaj kompletność R w grupach A i B. Podaj licznik i mianownik każdej wartości.
+4. Redaktor chce przypisać obu kartom U wartość B. Wskaż, jak zmieni to mianownik grupy B oraz dlaczego taka zmiana wymaga uzasadnienia, którego w zadaniu nie podano.
+5. Przygotuj krótkie streszczenie opisujące przepływ kart i zakres niemożliwych wniosków. Nie wymieniaj żadnych rozpoznań, metod klinicznych ani zaleceń medycznych.
+
+### 30.5. Klucz oraz interpretacja
+
+W pierwszym poleceniu dostępne jest 7 + 3 + 1 = 11 dokumentów R; siedem jest niedostępnych. W drugim do określonego porównania można włączyć tylko 10 pełnych par rozstrzygniętych A i B. Jedna karta U zawiera R, ale pozostaje nierozstrzygnięta w X. Jej niewłączenie do tej konkretnej tabeli nie jest powodem do usunięcia rekordu z opisu przepływu.
+
+Trzecie polecenie daje 7/8 oraz 3/8 dla dostępności R. Wartości odpowiadają 87,5% i 37,5%, ale wyłącznie w sztucznym archiwum. W czwartym poleceniu mianownik B zwiększyłby się z ośmiu do dziesięciu i licznik dostępnych dokumentów z trzech do czterech. Takie przemianowanie tworzy pozorne dane w etykiecie X. Nie jest to poprawne rozwiązanie problemu nierozstrzygnięcia. Dopiero jawna reguła analizy, uzasadniona przez autorów badania, pozwalałaby rozpatrywać wpływ odmiennego traktowania tej kategorii.
+
+W odpowiedzi piątej można napisać: „Z osiemnastu kart jedenaście ma dokument R. Dziesięć spośród nich ma również rozstrzygnięte X w zakresie A lub B. Kompletność R jest różna dla obu grup. Dwie karty mają status U, w tym jedna z dostępnym R. Nie znamy przyczyn nierozstrzygnięcia i braków; nie wyprowadzamy wniosków o trafności metody poza zakresem opisu dydaktycznego”. Początkowa liczebność pozostaje widoczna, a każdy wyjątek ma własny opis.
+
+| Kryterium | 2 punkty | 1 punkt | 0 punktów |
+|---|---|---|---|
+| Poprawny mianownik | Wszystkie grupy opisane | Jedna liczebność pominięta | Mianownik zastąpiony domysłem |
+| Przepływ kart | 18, 11 i 10 rozróżnione | Jedna różnica niejasna | Liczby utożsamione |
+| Nierozstrzygnięcie | U zachowane | Opis niepełny | U przemianowane bez podstawy |
+| Kompletność | Licznik i mianownik osobno | Tylko procent | Wniosek poza zakresem |
+| Ograniczenia | Brak mechanizmu i zakresu wniosku | Jeden brak wskazany | Przyczynowość przypisana |
+| Bezpieczeństwo | Wyłącznie opis edukacyjny | Niejednoznaczne sformułowanie | Wniosek o postępowaniu klinicznym |
+
+Rubryka służy wyłącznie nauczaniu. Prowadzący koryguje w szczególności próby używania fikcyjnych danych do wykluczania zagrożeń. Materiał nie jest oceną umiejętności zawodowych.
+
+### 30.6. 🌍 Źródła i materiały medialne
+
+17. EQUATOR Network, [STARD 2015 checklist](https://equator-network.org/reporting-guidelines/stard/stard-checklist.html) – opis kryteriów włączenia, przepływu materiału i postępowania z brakującymi lub nierozstrzygniętymi wynikami.
+18. Autorzy STARD, [Explanation and elaboration](https://pmc.ncbi.nlm.nih.gov/articles/PMC5128957/) – omówienie wpływu doboru osób i częściowej weryfikacji na oszacowania.
+19. NICE (Wielka Brytania, EN), [NG240 – rationale and impact](https://www.nice.org.uk/guidance/ng240/chapter/Rationale-and-impact) – kontekst ograniczeń samodzielnych wyników; nie jest instrukcją wykonania ćwiczeń.
+20. WSSE Wrocław (Polska, PL), [Zapalenie opon mózgowo-rdzeniowych – przyczyny, zagrożenia i profilaktyka](https://www.gov.pl/web/wsse-wroclaw/zapalenie-opon-mozgowo-rdzeniowych--przyczyny-zagrozenia-i-profilaktyka) – kontekst znaczenia zdrowia publicznego.
+21. Rząd Saint Lucia (Karaiby, EN), [PAHO/WHO host Defeating Meningitis Caribbean Sub-Regional Workshop in Saint Lucia](https://www.youtube.com/watch?v=U782H0ejv_0) – opis warsztatu zdrowia publicznego z 19.11.2024, nie materiał dotyczący trafności prób; służy rozmowie o odmiennym celu komunikatu zdrowotnego.
+
+Adresy i publiczne opisy sprawdzono 25.12.2026. Nagrania nie oglądano ani nie weryfikowano uprawnienia do jego powielania; dostępny jest wyłącznie odsyłacz. Nie znaleziono w tym przebiegu właściwych tematycznie oficjalnych materiałów medialnych w językach rosyjskim, czeskim, słowackim i chińskim. Nie zastępujemy braków niewiarygodnymi filmami. Rozdział wymaga recenzji klinicznej i metodologicznej przed użyciem w nauczaniu.
