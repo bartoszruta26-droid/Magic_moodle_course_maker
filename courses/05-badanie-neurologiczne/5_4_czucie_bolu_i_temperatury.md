@@ -308,6 +308,103 @@ U pacjenta z ciężką neuropatią, zaburzeniami krążenia, owrzodzeniem, świe
 
 Prawidłowe rozpoznanie chłodu nie dowodzi prawidłowego rozpoznawania ciepła. Nie należy też przyjmować, że brak odczuwania jednej kategorii automatycznie oznacza brak drugiej. Poszczególne populacje receptorów i włókien mają częściowo odmienne właściwości, a odpowiedź zależy od parametrów bodźca.
 
+#### 6.6.1. 🧩 Pracownia pojęciowa: kierunek zmiany, odległość od odniesienia i rodzaj odpowiedzi
+
+**Czas pracy: 90 minut.** Uzupełnienie krótkiego podpunktu 6.6 i wprowadzenie do pojęć stosowanych w 10.3 oraz 12.2. Materiał papierowy do recenzji neurologa i specjalisty badań czucia. Nie wykonujemy żadnych prób na osobach, nie wywołujemy bólu, nie używamy ciepła, zimna, urządzeń, przedmiotów drażniących ani rzeczywistych dokumentów medycznych. Liczby w tej lekcji to wyłącznie położenia symboli na osi liczbowej, bez jednostki fizycznej. Nie wolno ich interpretować jako temperatur, wartości progów klinicznych lub ustawień aparatury.
+
+**Cele:** uczestnik wyjaśnia różnice między wykrywaniem zmiany, rozpoznaniem kierunku oraz doświadczeniem bólu. Potrafi zachować dwa niezależne wyniki zamiast zastępować je jednym uśrednieniem. Rozróżnia zapis położenia od zapisu odległości od punktu odniesienia, odczytuje znak różnicy i rozpoznaje, kiedy brak danych uniemożliwia obliczenie. Umie podać przykład, w którym równa suma nie świadczy o identycznym profilu. Celem nie jest kliniczna ocena czucia, ale nauka ścisłego czytania kategorii informacji.
+
+##### A. Teoria: bodziec, odpowiedź i konstrukt pomiarowy
+
+Gdy czytamy o czuciu temperatury w neurologii, łatwo pomylić dane odnoszące się do fizycznej wielkości bodźca z informacją o tym, czego doświadcza osoba. Pojęcia te wiążą się ze sobą, ale nie są identyczne. Temperatura może być opisywana fizycznie, natomiast rozpoznanie chłodu lub ciepła jest odpowiedzią percepcyjną. Ból może być następstwem procesów związanych z przetwarzaniem informacji o potencjalnym uszkodzeniu, ale nie stanowi prostego odczytu tego, ile sygnałów przekazał dany receptor.
+
+IASP w zrewidowanej definicji z 2020 r. i towarzyszących jej uwagach [A, B] rozróżnia nocycepcję i ból oraz podkreśla osobisty i wielowymiarowy charakter doświadczenia bólowego. Brak możliwości jego wyrażenia słowami nie stanowi dowodu, że ból nie występuje. W kursie ma to konkretne następstwo: zachowujemy źródło informacji, warunki jej dostępności oraz użyte pojęcia. Nie uznajemy odpowiedzi opisujących ból za niewiarygodne jedynie dlatego, że różnią się od naszego wyobrażenia o wartości bodźca.
+
+W badaniach ilościowego czucia (QST) stosuje się odrębne punkty końcowe. Praca zespołu Rolke i wsp. z 2006 r. [C] opisuje profil wielowymiarowy, uwzględniający między innymi progi wykrywania termicznego i progi bólu termicznego. Odróżnia również parametry odniesienia zależne od regionu badania i innych cech. W artykule badawczym z 2000 r. [D] badano między innymi wpływ miejsca na progi wykrywania i doświadczania bólu. Przywołujemy te publikacje jako podstawę rozumienia odrębnych konstruktów, a nie jako zestaw procedur do samodzielnego odtwarzania. Nie wykorzystujemy podanych w nich ustawień, norm czy bodźców.
+
+| Warstwa informacji | O czym informuje | Czego samodzielnie nie rozstrzyga |
+|---|---|---|
+| Wielkość fizyczna | Charakterystyka bodźca | Czy osoba go wykryła |
+| Wykrycie zmiany | Zgłoszenie określonej zmiany | Czy rozpoznano jej kierunek |
+| Określenie kierunku | Rozróżnienie kategorii odpowiedzi | Czy doświadczono bólu |
+| Doświadczenie bólowe | Osobiste doświadczenie wyrażone dostępnym sposobem | Jaki mechanizm biologiczny został bezpośrednio wykazany |
+| Brak odpowiedzi | Stan dostępnej informacji | Że odczucie było nieobecne |
+
+W badaniu specjalistycznym każde z tych pojęć ma uwarunkowania metodologiczne i ograniczenia. Szczególnej uwagi wymaga słowo „próg”. Nie jest ono nazwą jednej wspólnej liczby obejmującej wszystkie modalności. Próg wykrycia i próg doświadczenia bólowego odpowiadają różnym pytaniom i mogą podlegać różnym konwencjom zapisu. Nie przeliczamy jednego na drugi przez dodanie stałej. Nie wyprowadzamy też z tego, że pewna kategoria jest zachowana, zapewnienia o bezpieczeństwie narażenia osoby na temperaturę.
+
+Ważne jest odróżnienie progu od intensywności zgłaszanej po wystąpieniu zjawiska. Jedno pytanie dotyczy warunku zdefiniowanego w badaniu, drugie charakterystyki doświadczenia. Liczby z różnych skal nie stają się porównywalne tylko dlatego, że mają zapis dziesiętny lub nazwę „wynik”. Te pojęcia należy pozostawić osobno zarówno w nauczaniu, jak i w czytaniu zatwierdzonego przez specjalistę opisu.
+
+##### B. Model liczbowy: znak a odległość
+
+Wyobraźmy sobie kartkę z osią liczbową. Punkt O ma współrzędną 0, po jego lewej stronie leżą liczby ujemne, po prawej dodatnie. Dwie etykiety, L i P, oznaczają kierunki na papierze, nie strony ciała ani rzeczywiste kategorie bodźca klinicznego. Warianty K1–K4 to gotowe zapisy symboli wymyślone przez autora. Nikt ich nie uzyskał przez doświadczenie fizjologiczne lub kontakt z realną osobą.
+
+| Karta | Punkt L | Punkt P | Średnia współrzędnych | Odległości od O |
+|---|---:|---:|---:|---|
+| K1 | −2 | +8 | 3 | (2, 8) |
+| K2 | −5 | +5 | 0 | (5, 5) |
+| K3 | −8 | +2 | −3 | (8, 2) |
+| K4 | −4 | nieznany | nieokreślona | (4, nieznana) |
+
+Dla K1 i K3 suma odległości wynosi 10, ale jedna para skupia większą odległość po stronie P, druga po stronie L. K2 ma również sumę 10. Średnia odległości wszystkich trzech kompletnych par wynosi 5, choć ich profile są różne. Średnia współrzędnych K2 to 0. Nie oznacza to nieobecności obu składników; oznacza równoważenie się znaków w zastosowanym działaniu. Za każdą sumą kryje się decyzja, jakie informacje zostają połączone, a jakie są tracone.
+
+K4 nie ma drugiego położenia. Można obliczyć odległość pierwszego punktu od O, ale nie średnią dwóch odległości i nie różnicę między nimi. Wpisanie 0 do pustej komórki byłoby dodaniem nowej, niepopartej informacji. Pusta komórka nie oznacza również wartości „nie występuje”. Gdyby dodatkowa karta mówiła, że drugiej kategorii nie rozpatrywano, zachowujemy ten powód. Jeżeli nie znamy przyczyny braku, uczciwy zapis brzmi „brak danych o przyczynie”. W realnej dokumentacji kody statusu zależą od konkretnego narzędzia.
+
+##### C. Rozwiązany przykład: dwie różne konwencje zapisu
+
+W kolejnym fikcyjnym zestawie dane zapisuje dwóch nauczycieli matematyki. Pierwszy zapisuje położenia względem O: (−3, +6). Drugi zapisuje nieujemne odległości w tej samej kolejności L, P: (3, 6). Same napisy nie wyglądają identycznie, lecz mogą opisywać dokładnie ten sam układ, jeżeli zachowano wspólny punkt odniesienia i kierunek. Średnia współrzędnych wynosi (−3 + 6)/2 = 1,5, a średnia odległości (3 + 6)/2 = 4,5. Różnica liczb 1,5 i 4,5 wynika z definicji wykonywanego działania, nie ze zmiany układu.
+
+Później pierwszy nauczyciel przesuwa punkt odniesienia z O = 0 na O' = 1, ale pozostawia położenia symboli na osi globalnej: −3 i 6. Nowe współrzędne względne wynoszą −4 i +5, odległości 4 i 5. Średnia odległości nadal wynosi 4,5, choć zmieniła się para wartości. Zmiana punktu odniesienia nie przeniosła żadnego symbolu. W tej lekcji jest to ilustracja pojęć rachunkowych; nie stanowi modelu działania aparatury QST ani przelicznika wyników biologicznych. Nie ustalamy punktów odniesienia dla konkretnych osób.
+
+Dodajemy osobny arkusz odpowiedzi o nazwach W1 i W2. W1 zawiera dwie liczby opisujące położenie, W2 zawiera tylko abstrakcyjne litery X/Y. Są to dwa różne typy informacji. Nie możemy wywnioskować litery W2 z sumy liczb W1. Ta sytuacja obrazuje, dlaczego identyczna liczba w jednym polu nie ustanawia zgodności w drugim, jeżeli pole dotyczy innego konstruktu. Zawodowe opisy QST muszą uwzględniać rzeczywiste definicje parametrów i protokołu, a nie dobierać interpretację na podstawie tego, jak przedstawiono liczby.
+
+##### D. 🗺️ Diagram kontroli znaczenia
+
+```mermaid
+flowchart TD
+ A["Karta: rodzaj informacji"] --> B{"Wykrycie czy bol?"}
+ B -->|Wykrycie| C["Kierunek A i B osobno"]
+ B -->|Bol| D["Osobna informacja bez wnioskowania"]
+ C --> E{"Oba pola porownywalne?"}
+ E -->|Tak| F["Zachowaj wektor i odleglosci"]
+ E -->|Nie| G["Zapisz brak i powod"]
+ D --> H["Opis ograniczen"]
+ F --> H
+ G --> H
+ H --> I["Nie wyprowadzaj rozpoznania"]
+```
+
+Alternatywa tekstowa: odczyt najpierw identyfikuje rodzaj informacji. Dane o wykryciu i kierunku pozostają oddzielone od informacji o doświadczeniu bólu. W modelu, jeśli para pól jest porównywalna, można zachować obie współrzędne z ich kierunkiem i odległościami. Jeżeli nie jest porównywalna albo brakuje pola, zapisuje się ograniczenie i nie uzupełnia fikcyjnym zerem. Żadna droga nie kończy się rozpoznaniem medycznym.
+
+Karta modelowa powinna zawierać nazwę zmiennej, przyjęty punkt odniesienia, konwencję znaku, dwie odrębne wartości lub jawny brak, typ ewentualnego porównania i ograniczenia. Uczestnik nie dokonuje pomiaru na sobie, innych osobach, zwierzętach ani manekinach ogrzewanych lub schładzanych. Informacji z rzeczywistych opisów nie przepisujemy do zadania. Jeśli podczas prawdziwej pracy pojawia się nagły deficyt, silny niepokojący objaw lub zagrożenie urazem, pierwszeństwo ma fachowa pomoc, nie wykonywanie dodatkowych ćwiczeń lub sprawdzanie odpowiedzi.
+
+##### E. ✍️ Ćwiczenia (12 punktów samokontroli)
+
+**1. Porównanie wektorów.** Karta U ma współrzędne (−1, +9), karta V (−4, +6). Oblicz średnie odległości i rozstrzygnij, czy równa wartość wystarcza do uznania par za identyczne. Podaj obie pary odległości.
+
+**2. Konwencja.** Jeden arkusz podaje (−7, +4), drugi (7, 4), odpowiednio jako współrzędne względem O oraz odległości od O w porządku L, P. Oblicz obie średnie i wyjaśnij różnicę bez przypisywania zmiany organizmowi.
+
+**3. Brak.** Karta pokazuje (−6, nieznany). Ktoś wpisał drugą wartość równą 0 i średnią odległości 3. Wskaż dopuszczalne obliczenie i błąd. Odróżnij brak danych od potwierdzonego zera.
+
+**4. Konstrukty.** Karta materiału ilustracyjnego mówi jedynie, że pewna zmiana została wykryta. Druga karta ma lukę w polu opisu bólu. Czy możemy określić doświadczenie bólowe? Czy można wnioskować o zachowaniu innej kategorii percepcyjnej? Uzasadnij bez testowania na człowieku ani zalecania mu dalszych prób.
+
+**Klucz:** 1: średnia odległości 5 w obu przypadkach, pary (1,9) i (4,6) — różne. 2: średnia współrzędnych −1,5; średnia odległości 5,5; wartości dotyczą innej operacji na tej samej parze. 3: można podać odległość pierwszą 6; średnia dwóch nieustalona, wpisanie 0 bez źródła jest błędem. 4: brak podstaw do obu twierdzeń; wykrycie, kierunek oraz doświadczenie bólowe są różnymi informacjami, a luka nie dowodzi braku doświadczenia.
+
+Po jednym punkcie za poprawną odpowiedź, zachowanie definicji i uzasadnienie ograniczeń w każdym zadaniu. Maksymalnie 12 pkt. Nie jest to nowa ocena kliniczna, próg diagnostyczny ani zmiana istniejącego egzaminu. Nie zalicza się zadania, jeśli rozwiązanie wymaga wywoływania bólu lub stosowania rzeczywistego bodźca termicznego. Instruktor proponuje wtedy nową kartę z liczbami bez jednostek. Ocena dotyczy rozumienia informacji, nie sprawności czuciowej osoby uczącej się.
+
+##### F. 🌍 Źródła i materiały multimedialne
+
+Zweryfikowane 25.12.2026. A–B zawierają oficjalne pojęcia IASP, C–D są abstraktami publikacji pierwotnych. Nie wykorzystujemy w pracowni szczegółów technicznych lub instrukcji pokazanych w materiałach.
+
+- [A] IASP, Terminology: https://www.iasp-pain.org/resources/terminology/
+- [B] Raja SN i wsp., zrewidowana definicja bólu, 2020: https://pmc.ncbi.nlm.nih.gov/articles/PMC7680716/
+- [C] Rolke R i wsp., DFNS, standaryzowane QST, 2006, abstrakt i informacja o erracie: https://pubmed.ncbi.nlm.nih.gov/16697110/
+- [D] Quantitative sensory testing: effect of site and skin temperature on thermal thresholds, abstrakt: https://pubmed.ncbi.nlm.nih.gov/10656506/
+- 🇵🇱 🇸🇰 🇨🇳 RU i inne języki: IASP, materiał edukacyjny o komunikowaniu się z personelem, dostępne wersje polska, słowacka, mandaryńska, rosyjska, japońska i dalsze: https://www.iasp-pain.org/resources/fact-sheets/partnering-with-your-healthcare-professional-to-prevent-pain-information-for-patients/ . Uczestnik odszukuje odpowiedniki terminów „ból” i „doświadczenie” w swojej wersji, bez stosowania porad dotyczących leczenia.
+- 🇺🇸 University of California San Francisco, Nociception versus Pain: https://pain.ucsf.edu/understanding-pain-pain-basics/nociception-versus-pain
+- 🎬 IASP, oficjalny kanał YouTube, „Pain and Placebo Webinar – Pain: Neural Pathways, Biomarkers, and Interventions”, 30.03.2023: https://www.youtube.com/watch?v=LTuezlD_B7o . Zweryfikowany nadawca, tytuł i opis tematyki, bez pełnego odtworzenia. Alternatywa dostępna tekstowo to A lub B: wypisz różnicę między procesem przetwarzania bodźca a osobistym doświadczeniem. Materiał nie jest wykorzystywany jako instrukcja interwencji, a licencja na ponowną publikację filmu nie została ustalona.
+
+Recenzja neurologiczna, weryfikacja dydaktyczna i próba importu Moodle pozostają otwarte. Nie wykonano pomiaru, nie badano ludzi, nie wyznaczono klinicznych norm.
+
 ### 6.7. Ograniczenia prostych narzędzi
 
 Metalowy przedmiot o temperaturze otoczenia nie jest precyzyjnym przyrządem do pomiaru progu termicznego. Temperatura powierzchni może zmieniać się podczas kontaktu ze skórą, a przewodnictwo cieplne materiału wpływa na odczucie. Dlatego w badaniu przesiewowym można ocenić jakościowe rozróżnianie zimna i ciepła, ale nie należy wyliczać na tej podstawie dokładnych progów termicznych.
