@@ -1176,7 +1176,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.6. Poszukiwanie prawdy, rozum i rozeznawanie
 - Plik: `19_06_poszukiwanie_prawdy_rozum_i_rozeznawanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_06_poszukiwanie_prawdy_rozum_i_rozeznawanie.md)
 
 #### 19.7. Wzajemna komplementarność trzech tradycji
 - Plik: `19_07_wzajemna_komplementarnosc_trzech_tradycji.md`
