@@ -630,6 +630,115 @@ W dokumentacji należy rozróżniać:
 
 Nie należy używać niejednoznacznego określenia „zależny”, jeżeli można precyzyjnie opisać zakres potrzebnej pomocy.
 
+#### 10.3.1. 🧩 Pomoc przed zadaniem, podczas zadania i po nim — opis samodzielności bez zacierania warunków
+
+**Cel:** uczestnik potrafi rozłożyć fikcyjną czynność funkcjonalną na etapy, odróżnić użycie dostępnego urządzenia od pomocy innej osoby, opisać moment udzielenia wsparcia oraz wskazać, kiedy porównanie dwóch wyników nie pozwala ustalić zmiany funkcji neurologicznej. Czas przewidywany: 55–70 minut. Wystarczą papierowe karty z nazwami etapów i przygotowane tabele.
+
+**Bezpieczeństwo:** wszystkie opisy i osoby są fikcyjne. Nie oceniamy innych uczestników, nie ograniczamy im dostępu do urządzeń, nie wykonujemy transferów, chodu, pozycjonowania, prób siłowych ani żadnych czynności fizycznych. Rozpatrujemy wyłącznie już zapisane karty. Nie dobieramy sprzętu, nie ustalamy orzeczenia, zdolności do wyrażania zgody, poziomu opieki ani indywidualnego planu rehabilitacji. W rzeczywistym badaniu bezpieczeństwo, dostępność, zgoda i kwalifikacje zawodowe mają pierwszeństwo przed chęcią wykonania zadania bez wsparcia.
+
+##### A. Pojęcie samodzielności dotyczy konkretnej czynności
+
+W opisie neurologicznym można spotkać zdanie „osoba samodzielna” lub „osoba wymaga pomocy”. Oba skróty są mało informacyjne, jeżeli nie wiadomo, w jakim zakresie i w odniesieniu do jakiego zadania przedstawiono ocenę. Osoba może wykonywać niektóre czynności bez bezpośredniego udziału innych osób, a przy innych potrzebować jedynie przygotowania materiałów albo wyjaśnienia kolejności. Mogą to być różne warunki tego samego dnia, bez jakiejkolwiek zmiany stanu neurologicznego.
+
+Międzynarodowa Klasyfikacja Funkcjonowania, Niepełnosprawności i Zdrowia (ICF) ujmuje funkcjonowanie w kontekście środowiska. W pojęciu wykonania (performance) uwzględnia to, co osoba robi w jej aktualnej sytuacji życiowej. Zdolność (capacity) jest odrębnym konstruktem, wymagającym określenia warunków standaryzowanych. W tym ćwiczeniu nie przypisujemy formalnych kwalifikatorów ICF. Nie uznajemy też każdego gabinetu za automatycznie standaryzowane środowisko. Zapisujemy warunki wykonania, ponieważ ich zmiana może wpłynąć na wynik niezależnie od zmian funkcji organizmu.
+
+WHO wskazuje, że technologie wspomagające mogą wspierać funkcjonowanie oraz samodzielność i udział w życiu społecznym. Samo korzystanie z urządzenia nie oznacza zatem, że czynność wykonał za osobę ktoś inny. Urządzenie może być elementem jej zwyczajowej strategii działania, na przykład służyć do wyboru symbolu, przekazania tekstu lub odczytania treści. Nie jest ono zastępnikiem decyzji użytkownika. Jednocześnie zapewnienie dostępności urządzenia nie potwierdza automatycznie wykonania zadania: trzeba wiedzieć, czy zostało ono użyte i kto rzeczywiście podjął czynność.
+
+Zapis oceny powinien odpowiadać na co najmniej trzy pytania: co było zadaniem, w jakich warunkach wykonanie nastąpiło i jaki udział miała osoba wspierająca. Dodatkowo ważna jest data i źródło zapisu (obserwacja czy relacja), preferencje osoby, ewentualne braki i ograniczenia. Oceny nie należy rozciągać z jednego zadania na wszystkie obszary życia.
+
+##### B. Fazy czynności: przygotowanie, wykonanie, zakończenie
+
+Rozważmy abstrakcyjne zadanie F: wybranie jednej spośród czterech papierowych kart, a następnie zapisanie identyfikatora wyboru. W uproszczonym modelu oddzielamy przygotowanie przestrzeni, wykonanie właściwego zadania oraz czynności końcowe. Nie ma rzeczywistych badań ani fizycznej pracy z osobą niepełnosprawną.
+
+W wariancie P pomocnik układa cztery karty przed rozpoczęciem zadania, po czym wykonawca sam wybiera kartę, zachowuje własną decyzję i zapisuje oznaczenie. To pomoc organizacyjna przed czynnością. W wariancie Q pomocnik przypomina ustaloną kolejność w trakcie, ale nie wybiera odpowiedzi. Jest to wsparcie podczas wykonania. W wariancie R pomocnik zapisuje treść wybraną i potwierdzoną przez osobę: trzeba oddzielić autorstwo treści od technicznego wprowadzenia odpowiedzi. W wariancie S pomocnik sam formułuje odpowiedź na podstawie własnej oceny sytuacji: pochodzenie odpowiedzi jest inne, nawet jeśli końcowy zapis wygląda tak samo.
+
+Jeżeli notatka brzmi wyłącznie „zadanie wykonane z pomocą”, wszystkie cztery sytuacje mogą zostać przedstawione identycznie. W praktyce taki skrót uniemożliwia odtworzenie warunków wykonania, odróżnienie potrzeb organizacyjnych od udziału w samym zadaniu oraz ustalenie, czyja decyzja została przekazana. Może także zaniżyć ocenę funkcji zachowanych, ponieważ nie uwzględnia tego, co osoba zrobiła samodzielnie.
+
+W amerykańskich dokumentach CMS Section GG dotyczących określonych narzędzi sprawozdawczych istnieje rozróżnienie pomiędzy samodzielnym wykonaniem, pomocą przygotowawczą lub porządkową oraz pomocą podczas właściwej aktywności. Takie pojęcia stanowią użyteczny przykład potrzeby precyzyjnego opisu. Nie przenosimy jednak ich kodów ani zasad rozliczeniowych bezpośrednio na ICF, skalę Barthel, polskie orzecznictwo lub własną ocenę kliniczną. Każde narzędzie ma odmienną definicję ocenianej czynności, ram czasowych, typowych warunków i reguły punktacji. Ten rozdział nie implementuje skali CMS.
+
+Szczególnie ostrożnie należy traktować granicę czynności. Przygotowanie może być poza zakresem jednego zadania, ale stanowić jego część w innej definicji. W zadaniu „odczytaj oznaczenie z przygotowanej karty” rozłożenie kart przez pomocnika jest warunkiem wyjściowym. W zadaniu „odszukaj kartę w uporządkowanym zbiorze, wybierz ją i odczytaj” ta sama czynność może stanowić część zadania. Nie jest to sprzeczność: zmieniono zakres oceniania. Dlatego nie wolno porównywać samych etykiet poziomu pomocy z dwóch formularzy, nie czytając definicji czynności.
+
+##### C. 🗺️ Diagram zapisu warunków i pomocy
+
+```mermaid
+flowchart TD
+A["Zdefiniuj czynność i warunki"] --> B["Co wykonuje osoba?"]
+A --> C["Co zapewnia środowisko lub urządzenie?"]
+A --> D["Co i kiedy robi osoba wspierająca?"]
+B --> E["Zapisz zakres wykonania"]
+C --> E
+D --> E
+E --> F{"Czy zadanie i warunki są porównywalne?"}
+F -->|Tak| G["Porównaj udokumentowane wykonanie"]
+F -->|Nie lub brak| H["Zapisz różnice i ograniczenie"]
+G --> I["Nie wnioskuj automatycznie o nowym deficycie"]
+H --> I
+```
+
+**Tekst alternatywny:** zacznij od dokładnej definicji zadania. Odrębnie opisz działania osoby, rolę środowiska lub urządzenia oraz czynności pomocnika wraz z momentem ich wykonania. Zapisz zakres wykonania i ustal, czy warunki porównania są takie same. Jeżeli nie są albo nie ma informacji, podaj ograniczenie. Nie wnioskuj automatycznie o powstaniu nowego deficytu.
+
+##### D. 🧮 Rozwiązany przypadek papierowy — trzy etapy, różne role
+
+Karta Z opisuje umowną czynność „wybór symbolu i zapis oznaczenia w formularzu” w czterech wersjach. Każda wersja zawiera trzy elementy: przygotowanie stanowiska, decyzję o symbolu oraz zapis odpowiedzi. Nie istnieje prawidłowy symbol; zadanie polega na przekazaniu własnego wyboru.
+
+| Wersja | Przygotowanie | Decyzja | Wprowadzenie do formularza |
+|---|---|---|---|
+| A | wykonawca | wykonawca | wykonawca, używa dostępnego narzędzia |
+| B | pomocnik | wykonawca | wykonawca |
+| C | pomocnik | wykonawca | pomocnik przepisuje i odczytuje do potwierdzenia |
+| D | pomocnik | pomocnik bez potwierdzonego wyboru wykonawcy | pomocnik |
+
+Krok 1. Odnotuj, że wszystkie cztery formularze zostały uzupełnione. Cztery zakończone zapisy nie oznaczają jednak czterech własnych wyborów wykonawcy. W A, B i C jest udokumentowany wybór wykonawcy. W D jego wybór pozostaje nieustalony; treść pochodzi od pomocnika.
+
+Krok 2. Rozdziel liczbę etapów wykonanych przez osobę od źródła decyzji. Przy zdefiniowanych trzech etapach w A wykonawca realizuje wszystkie trzy, w B dwa, w C jeden, a w D nie udokumentowano wykonania przez niego tych etapów. Jest to jedynie rachunek umownych elementów ćwiczenia. Nie oznacza, że osoba z C ma jedną trzecią funkcji neurologicznych osoby z A lub jedną trzecią samodzielności klinicznej. Etapy nie mają identycznego znaczenia, nakładu pracy ani wartości dla osoby.
+
+Krok 3. Zapisz role wsparcia. A: narzędzie służy do własnego wykonania bez pomocy człowieka w opisanych etapach. B: pomoc przy przygotowaniu, własny wybór i zapis. C: pomoc w przygotowaniu i technicznym zapisie, własny wybór potwierdzony przez wykonawcę. D: pomocnik dokonał wyboru, nie ma podstawy do przypisania odpowiedzi wykonawcy.
+
+Krok 4. Rozpoznaj ograniczenie porównania. C nie dowodzi braku zdolności do technicznego wpisania odpowiedzi: wiemy tylko, kto wpisał ją w tej sytuacji. Nie przeprowadzono porównywalnego zadania bez udziału pomocnika i nie wolno inicjować rzeczywistej próby przez odebranie potrzebnego wsparcia. Informację o potrzebie pomocy można opisać wraz z wynikami potwierdzonymi przez odpowiedniego specjalistę, ale na podstawie tej karty nie oszacujemy formalnej zdolności.
+
+##### E. 📄 Drugi przypadek: zmiana pomocy nie jest dowodem zmiany funkcji
+
+Dwie fikcyjne notatki K1 i K2 dotyczą zadania wyboru ilustracji. W K1 zestaw leży na dostępnym blacie, a wykonawca sam wskazał ilustrację. W K2 zestaw pozostaje w nieudokumentowanym miejscu; pomocnik dostarcza ilustracje pojedynczo, a wykonawca potwierdza jedną. W obu kartach zapisano poprawnie zakończony wybór, ale w K2 nie zrealizowano tej samej formy dostępu do całego zestawu.
+
+Z punktu widzenia dokumentacji nie można stwierdzić, że funkcja uległa pogorszeniu tylko dlatego, że zwiększył się udział pomocnika przed wykonaniem. Nie można również ustalić jej poprawy z faktu, że końcowy wybór został dokonany w obu próbach. Zmiana środowiska, sposobu prezentacji i dostępnych możliwości wymaga odrębnego zapisu. Brak danych o przyczynie zmiany wsparcia pozostaje brakiem, nie potwierdzeniem nowego deficytu.
+
+Poprawna notatka: „W K1 samodzielny wybór z wcześniej dostępnego zestawu; w K2 własny potwierdzony wybór przy pojedynczej prezentacji elementów przez pomocnika. Warunki dostępu i organizacji zadania różne. Nie ustalono zmiany funkcji wykonawcy”. W przypadku rzeczywistego zgłoszenia nagłego lub nowego deficytu należy postępować zgodnie z pilnością i lokalnymi zasadami bezpieczeństwa, a nie tłumaczyć zmianę wyłącznie obecnością niepełnosprawności.
+
+##### F. ✍️ Ćwiczenia samodzielne
+
+1. **Zakres zadania.** W karcie L pomocnik otwiera folder przed rozpoczęciem, wykonawca czyta wybrany symbol i wpisuje numer. Porównaj dwie definicje: L1 „odczytaj symbol z otwartego folderu”, L2 „otwórz folder, odczytaj symbol i wpisz numer”. Dlaczego rola pomocy w obrębie ocenianej czynności jest odmienna? Nie nadawaj formalnej punktacji.
+2. **Autor i osoba wprowadzająca.** W M wykonawca wybiera zdanie, pomocnik zapisuje je, a wykonawca potwierdza dokładną treść. W N pomocnik sam odpowiada, ponieważ nie udało się potwierdzić wyboru wykonawcy. Określ źródło odpowiedzi w obu przypadkach oraz informację nieustaloną w N.
+3. **Przygotowanie vs wsparcie w trakcie.** Karta O: urządzenie dostępne, wykonawca kończy zadanie bez pomocy człowieka. Karta P: człowiek przygotowuje urządzenie, następnie wykonawca realizuje zadanie bez wskazówek. Karta Q: człowiek przypomina kolejne etapy podczas zadania. Zapisz trzy oddzielne notatki, nie używając ogólnych określeń „niepełnosprawny” albo „zależny” w roli wyniku.
+4. **Nieporównywalny zapis.** W notatce R z poniedziałku napisano „wykonane samodzielnie”; w notatce S z piątku „wykonane z pomocą”. Nie znamy definicji zadania, zakresu pomocy ani warunków. Wskaż trzy potrzebne informacje i napisz bezpieczny komentarz o możliwości porównania. Nie wnioskuj o stanie klinicznym i nie proponuj odebrania pomocy.
+
+##### G. ✅ Klucz odpowiedzi i rubryka
+
+1. L1 dotyczy odczytu z dostępnego folderu; otwieranie nie należy do zdefiniowanej czynności. L2 obejmuje także otwarcie i wpisanie numeru, w tym przygotowaniu pomógł człowiek. Rzeczywisty przebieg jest identyczny, zmienia się granica ocenianej czynności. Punktacja kliniczna wymaga konkretnego narzędzia.
+2. W M decyzja należy do wykonawcy, zapis techniczny do pomocnika, a potwierdzenie treści odnotowano. W N zarejestrowano wypowiedź pomocnika; własny wybór wykonawcy pozostaje nieustalony. Nie wolno go automatycznie przypisywać wykonawcy ani uznać, że brak potwierdzenia dowodzi niezdolności do rozumienia.
+3. O: własne wykonanie z dostępnym urządzeniem, bez udziału pomocnika. P: człowiek przygotował urządzenie przed zadaniem; właściwe wykonanie nastąpiło bez wskazówek. Q: pomocnik udzielał wskazówek dotyczących kolejności w trakcie; zakres innych działań nie został opisany. Wszystkie trzy wpisy określają warunki, nie globalną niezależność osoby.
+4. Potrzebne są co najmniej definicja tej samej czynności, opis rodzaju i czasu udzielonej pomocy oraz dostępne środowisko/sprzęt. Przydatne są też źródła dzienników i okoliczności wykonania. Poprawna notatka: „R i S zawierają różne etykiety, lecz nie ustalono równoważności zadań i warunków. Nie można określić zmiany funkcji ani potrzeby pomocy na tej podstawie”.
+
+| Kryterium | Punkty |
+|---|---:|
+| L — zauważenie granicy zadania | 0–2 |
+| M/N — oddzielenie własnej decyzji, zapisu i braku informacji | 0–2 |
+| O/P/Q — rodzaj i moment wsparcia | 0–2 |
+| R/S — informacja potrzebna do porównania, bez diagnozy | 0–2 |
+
+Za komplet przyznaj 2 punkty, za częściowo poprawną odpowiedź z zachowaniem bezpieczeństwa 1, za brak lub zasadniczy błąd 0. Wynik 7–8 wskazuje opanowanie celu ćwiczenia, 5–6 wymaga informacji zwrotnej, niższy ponownego ćwiczenia. Propozycja odebrania potrzebnego wsparcia albo przypisanie osobie decyzji pomocnika wymaga korekty niezależnie od punktów. Nie jest to skala kliniczna i nie zmienia ocen Moodle.
+
+##### H. 📚 Słownik, podsumowanie i dalsza lektura
+
+**Wykonanie (performance)** — działanie w rzeczywistych warunkach. **Zdolność (capacity)** — konstrukt ICF odniesiony do zdefiniowanego środowiska standaryzowanego. **Wsparcie przygotowawcze** — działania przed rozpoczęciem ocenianej czynności. **Wsparcie w trakcie** — działania pomocnika podczas określonej czynności. **Adaptacja** — zmiana warunków ułatwiająca dostęp. **Technologia wspomagająca** — rozwiązania, urządzenia i związane z nimi usługi wspierające funkcjonowanie. **Autor odpowiedzi** — osoba, która dokonała wyboru lub sformułowała treść. Zapamiętaj: urządzenie nie jest tym samym co pomocnik; pomocnik nie jest automatycznie autorem decyzji; porównywalność wymaga opisu tego samego zadania i warunków.
+
+- [WHO, ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), międzynarodowy standard, angielski; [ICF guide for beginners](https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf#page=12), materiały metodyczne o wykonaniu i zdolności. [WHO, Assistive technology](https://www.who.int/news-room/fact-sheets/detail/assistive-technology), 02.01.2024, angielski, kontekst samodzielności i uczestnictwa.
+- [CMS OASIS-E1 Manual, Section GG](https://www.cms.gov/files/document/oasis-e1-manualfinal12-9-2024.pdf-0#page=133), USA, 2024, angielski, przykład rozdzielania momentów pomocy w specyficznym narzędziu. Nie stosujemy kodów ani reguł sprawozdawczych z tego systemu do polskiej praktyki.
+- [Biuro Pełnomocnika Rządu do spraw Osób Niepełnosprawnych — Każdy ma prawo do komunikacji](https://niepelnosprawni.gov.pl/kazdy-ma-prawo-do-komunikacji-pazdziernik-miesiacem-aac/), Polska, polski, 2026, dostępność komunikacji i narzędzi. [WHO — 辅助技术](https://www.who.int/zh/news-room/fact-sheets/detail/assistive-technology), chiński, 2024; [WHO — Ассистивные технологии](https://www.who.int/ru/news-room/fact-sheets/detail/assistive-technology), rosyjski, 2024. Są to różne wersje językowe jednego źródła, nie niezależne dowody.
+- [WHO i UNICEF, Global Report on Assistive Technology](https://www.who.int/publications/i/item/9789240049451), 2022, raport globalny; [Assistive technology changes lives](https://www.youtube.com/watch?v=G8R92IQH0h8), WHO/UNICEF, maj 2022, krótki film anglojęzyczny o uczestnictwie; [UNIFESP Rehabilitation Center, webinar ICF](https://www.youtube.com/watch?v=dJaooEpu-U8), Brazylia, około 2021, opis angielski, język nagrania niepotwierdzony; wartość dydaktyczna: znaczenie całościowej oceny funkcjonowania. [WHO — wydarzenie inauguracji raportu](https://www.who.int/news-room/events/detail/2022/05/16/default-calendar/global-report-on-assistive-technology-launch), 16.05.2022, wydarzenie z zapowiedzianym tłumaczeniem m.in. chińskim i rosyjskim; dostępności każdej ścieżki w późniejszym nagraniu nie potwierdzono.
+
+Adresy i dostępne opisy sprawdzono 25.12.2026; nagrań nie odtwarzano. Brak potwierdzonego adekwatnego filmu po czesku lub słowacku w tym przebiegu, nie dopisano zgadywanych odnośników. Żadne rzeczywiste dane pacjentów, materiały obrazowe ani nagrania nie zostały użyte. 
+
+
 ---
 
 ## 11. Skale, klasyfikacje i narzędzia
