@@ -1078,7 +1078,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.1. Woda — oczyszczenie, życie i chrzest
 - Plik: `18_01_woda_oczyszczenie_zycie_i_chrzest.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (544 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](18_01_woda_oczyszczenie_zycie_i_chrzest.md)
 
 #### 18.2. Sól — zachowanie dobra, rozeznanie i symbolika ochrony
 - Plik: `18_02_sol_zachowanie_dobra_rozeznanie_i_symbolika_ochrony.md`
