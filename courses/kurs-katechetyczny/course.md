@@ -1638,7 +1638,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.1. Odpowiedzialne rodzicielstwo
 - Plik: `28_01_odpowiedzialne_rodzicielstwo.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](28_01_odpowiedzialne_rodzicielstwo.md)
 
 #### 28.2. Znaczenie rodziny jako pierwszego środowiska religijnego
 - Plik: `28_02_znaczenie_rodziny_jako_pierwszego_srodowiska_religijnego.md`
