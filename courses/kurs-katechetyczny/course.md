@@ -5300,7 +5300,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.4. Rozmowa o rodzicielstwie
 - Plik: `93_04_rozmowa_o_rodzicielstwie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](93_04_rozmowa_o_rodzicielstwie.md)
 
 #### 93.5. Rozmowa o wartościach i wierze
 - Plik: `93_05_rozmowa_o_wartosciach_i_wierze.md`
