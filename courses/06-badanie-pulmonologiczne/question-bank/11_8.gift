@@ -1,0 +1,71 @@
+::PULM_11_8_jednostka:: Ile odrębnych zdarzeń należy do R przed aktualizacją E7? {
+=6#Kopia i zastąpiona wersja nie zwiększają liczby zdarzeń.
+~9#To liczba wszystkich wierszy z kopiami i innym okresem.
+~7#E6 jest poza okresem R.
+}
+
+::PULM_11_8_kopie:: Jak traktować E1 v1 występujące w dwóch plikach? {
+=Jako jedno zdarzenie z dwoma kopiami#Identyfikator i wersja są takie same.
+~Jako dwa zdarzenia#Licznik plików nie jest licznikiem zdarzeń.
+~Usunąć oba zapisy#Kopia nie unieważnia zdarzenia.
+}
+
+::PULM_11_8_wersja:: Która karta E2 wchodzi do aktualnej analizy? {
+=v2#Jest jawnie wskazana jako zastępująca v1.
+~Obie wersje jako osobne zdarzenia#Historia nie tworzy drugiego zdarzenia.
+~Tylko v1#Jawne zastąpienie wymaga uwzględnienia aktualnej wersji.
+}
+
+::PULM_11_8_osoby:: Czy zestaw Atlas pozwala policzyć liczbę osób? {
+=Nie#Nie zawiera identyfikatorów osób.
+~Tak, jest sześć osób#Sześć oznacza zdarzenia.
+~Tak, jest dziewięć osób#Wiersze nie są osobami.
+}
+
+::PULM_11_8_pokrycie:: Jakie jest pokrycie C przed aktualizacją E7? {
+=4/6#E4 i E7 mają BD w polu C.
+~5/6#To pokrycie S lub P przed aktualizacją.
+~3/6#To udział kompletnych rekordów.
+}
+
+::PULM_11_8_kompletnosc:: Ile rekordów ma wszystkie trzy pola przed aktualizacją E7? {
+=3 z 6#E1, E2 v2 oraz E5.
+~14 z 18#To liczba wypełnionych pól, nie kompletnych rekordów.
+~5 z 6#To pokrycie jednej osi.
+}
+
+::PULM_11_8_mianownik:: Jaki jest udział Z wśród rekordów o znanej wartości P? {
+=3/5#Trzy Z i pięć rekordów o znanym P.
+~3/6#To udział Z w całym zbiorze.
+~5/6#To pokrycie P.
+}
+
+::PULM_11_8_powaga:: Który rekord przeczy tezie, że C\=T zawsze wymaga S\=B? {
+=E5#E5 ma S\=A oraz C\=T.
+~E2 v2#E2 ma S\=B i C\=T, więc nie jest kontrprzykładem.
+~E4#C pozostaje nieznane.
+}
+
+::PULM_11_8_przypisanie:: Który wpis przeczy tezie, że S\=B zawsze wymaga P\=Z? {
+=E2 v2#P jest I przy S\=B.
+~E3#S jest nieznane.
+~E1#S jest A.
+}
+
+::PULM_11_8_brak:: Co oznacza P\=BD w E4? {
+=Brak danych dotyczących P#Brak nie jest żadną z dwóch kategorii.
+~I#Nie wolno przypisać I bez danych.
+~Z#Nie wolno przypisać Z bez danych.
+}
+
+::PULM_11_8_aktualizacja:: Co zmienia E7 v2 względem v1? {
+=Pokrycie C, nie liczba zdarzeń#Uzupełniono jedną oś w tym samym rekordzie.
+~Liczbę osób#Brak danych o osobach.
+~Udowadnia zmianę stanu zdrowia#Zmiana wersji informuje tylko o dokumentacji.
+}
+
+::PULM_11_8_interpretacja:: Czy odnotowane podejrzenie w raporcie dowodzi przyczyny klinicznej? {
+=Nie, wymaga odrębnej właściwej oceny#EMA i URPL odróżniają podejrzenie od potwierdzenia związku.
+~Tak, każde zgłoszenie dowodzi przyczyny#Zdarzenie po terapii nie dowodzi związku.
+~Tak, jeżeli wpis ma pełny komplet pól#Kompletność dokumentacji nie potwierdza przyczyny.
+}
