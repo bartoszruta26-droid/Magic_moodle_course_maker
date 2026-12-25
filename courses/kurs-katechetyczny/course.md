@@ -3187,7 +3187,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 53.5. Pokusa a świadoma decyzja
 - Plik: `53_05_pokusa_a_swiadoma_decyzja.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](53_05_pokusa_a_swiadoma_decyzja.md)
 
 #### 53.6. Uczucia a odpowiedzialność moralna
 - Plik: `53_06_uczucia_a_odpowiedzialnosc_moralna.md`
