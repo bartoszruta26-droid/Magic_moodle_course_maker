@@ -5097,7 +5097,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 92.5. Niepłodność i utrata dziecka
 - Plik: `92_05_nieplodnosc_i_utrata_dziecka.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](92_05_nieplodnosc_i_utrata_dziecka.md)
 
 #### 92.6. Uzależnienia
 - Plik: `92_06_uzaleznienia.md`
