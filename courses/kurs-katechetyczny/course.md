@@ -1892,7 +1892,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.7. Zgoda rodziców w przypadku chrztu dziecka
 - Plik: `32_07_zgoda_rodzicow_w_przypadku_chrztu_dziecka.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_07_zgoda_rodzicow_w_przypadku_chrztu_dziecka.md)
 
 #### 32.8. Wymóg właściwej intencji
 - Plik: `32_08_wymog_wlasciwej_intencji.md`
