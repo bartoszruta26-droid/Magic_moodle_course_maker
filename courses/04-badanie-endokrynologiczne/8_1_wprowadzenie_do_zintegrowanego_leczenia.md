@@ -69,6 +69,117 @@ W rozmowie ujawniają się czasem trzy różne braki: czego osoba **nie pamięta
 
 Wybierz kartę E, F, G lub H. Uzupełnij cztery pola: fakt udokumentowany, informacja z relacji, nierozstrzygnięte pytanie i dowód, po którym da się zamknąć wpis. Jeżeli nie ma podstawy do przypisania odpowiedzialności, zapisz, kogo należy o nią zapytać. Nie wpisuj miernika klinicznego bez planu zespołu. Wszystkie dane w [karcie przeglądu CSV](materialy/8_1_karta_przegladu.csv) są syntetyczne. Alternatywa tekstowa: E to konflikt relacji i dat, F to niepotwierdzona nazwa preparatu, G to spadek liczby dojazdów przy odroczonej kontroli, a H to wpis mówiący o wznowieniu kontaktu bez potwierdzenia po stronie odbiorcy.
 
+## 8.1.7. 🧩 Pracownia II — zależności w planie, uzgodniona alternatywa i punkt wspólnego przeglądu
+
+**Czas:** 105 minut. **Forma:** teoria organizacji i symulacja na papierowych kartach fikcyjnych zadań. Nie są to terminy medyczne, rzeczywiste telefony, wizyty, skierowania ani zalecenia. Wszystkie czasy T, identyfikatory i zależności są arbitralnymi regułami gry. Nie przenosimy ich na kolejność badań lub leczenia konkretnej osoby. Ocena pilności i decyzje medyczne należą do właściwego zespołu.
+
+### 8.1.7.1. Dlaczego plan potrzebuje zależności, a nie tylko listy
+
+Po zakończeniu pracowni uczestnik potrafi odróżnić czynności niezależne od czynności wymagających wcześniejszego uzgodnienia, warunek konieczny od zatwierdzonej alternatywy, przewidywaną możliwość rozpoczęcia od potwierdzonego wykonania. Potrafi też wykryć, że lokalne skrócenie jednego działania nie musi skrócić całej ścieżki organizacyjnej, oraz opisać przeszkodę bez obciążania winą osoby korzystającej z opieki.
+
+Opieka zintegrowana nie polega na wykonywaniu jak największej liczby działań w jak najkrótszym czasie. Polega na współpracy wokół istotnych potrzeb osoby, z zachowaniem bezpieczeństwa, odpowiedzialności i dostępności. WHO przedstawia zintegrowane świadczenia jako spójną opiekę zorientowaną na ludzi oraz ich potrzeby w różnych okresach życia [I1]. AHRQ wśród mechanizmów koordynacji wymienia komunikację, ustalanie odpowiedzialności, rozpoznawanie potrzeb, planowanie, koordynowanie przejść i monitorowanie [I2]. NICE NG56 opisuje znaczenie wspólnie ustalonego planu oraz obciążenia wynikającego z postępowania [I3]. W polskim kontekście pacjent.gov.pl opisuje model Indywidualnego Planu Opieki Medycznej w podstawowej opiece zdrowotnej (IPOM) [I4]. Model przywołujemy jako przykład organizacyjny; nie ustalamy kwalifikacji do świadczeń ani nie przypisujemy ról na podstawie wykresu.
+
+W symulacji użyjemy trzech typów relacji. **Niezależność** oznacza, że w danym modelu jedno zadanie nie wymaga zakończenia drugiego. Nie dowodzi, że osoby faktycznie są dostępne równocześnie. **Koniunkcja (AND)** oznacza, że wszystkie wymienione warunki muszą być spełnione, zanim nastąpi określony punkt przeglądu. **Alternatywa (OR)** oznacza, że według aktualnie uzgodnionej reguły wystarczy jeden z wymienionych warunków. Nie oznacza, że dowolny członek zespołu może samodzielnie zamienić jedną medyczną czynność na drugą. W realnej opiece dopuszczalność alternatywy i zakres odpowiedzialności muszą być określone przez kompetentny zespół wraz z osobą w zakresie jej decyzji.
+
+Własność „A poprzedza B” różni się od „A wystąpiło wcześniej niż B”. Pierwsze zdanie określa warunek modelu, drugie jedynie opisuje kolejność zdarzeń. Jeżeli nie ma podstawy do stwierdzenia zależności, nie wolno wstawiać jej do dokumentacji jako faktu. W drugą stronę, jeśli B zostało odnotowane jako wykonane mimo braku dowodu A, nie usuwamy milcząco A. Powinna zostać zachowana informacja o rozbieżności oraz o tym, kto może ją wyjaśnić. Diagram jest narzędziem rozmowy, a nie źródłem decyzji klinicznych.
+
+### 8.1.7.2. Dwie równoległe ścieżki i wspólny punkt M
+
+W pracowni instruktor przekazuje plan zabawy z kartami A–F. Wszystkie etapy są związane z jednym identyfikatorem planu P i jego aktualną wersją v1. Jednostka T jest jednostką czasu w grze, bez przeliczenia na czas rzeczywisty. Założenie matematyczne: natychmiast po spełnieniu zależności można rozpocząć następny etap; nie ma wspólnych zasobów, zmian dyżurów ani dodatkowych opóźnień. Te założenia nie są prawdziwe dla wszystkich placówek. W zabawie niczego nie wykonujemy poza układaniem kart.
+
+| Karta | Symboliczne zadanie | Poprzednik | Długość T |
+|---|---|---|---:|
+| A | zebranie pierwszej kartki planu | brak | 3 |
+| B | weryfikacja etykiety źródłowej | A | 2 |
+| C | odczyt drugiej kartki planu | brak | 4 |
+| D | sprawdzenie warunku dostępności w grze | C | 4 |
+| E | wspólny przegląd pakietu | B i D | 2 |
+| F | potwierdzenie przekazania efektu gry | E | 1 |
+
+**Rozwiązanie krok po kroku.** Zaczynamy w T0. A może zakończyć się w T3, a następnie B w T5. C może zakończyć się w T4, następnie D w T8. Punkt E wymaga obu poprzedników, więc pierwszy możliwy czas jego rozpoczęcia według modelu to T8, a zakończenia T10. F może zakończyć się w T11. Jeżeli ktoś zsumuje wszystkie sześć długości, otrzyma 16T. Jest to suma długości działań, ale nie czas przebiegu dwóch równoległych ścieżek przy podanych założeniach. Pierwsze możliwe zakończenie wynosi 11T. Nie jest ono potwierdzeniem, że działania rzeczywiście zakończono.
+
+| Etap | Najwcześniejszy początek | Najwcześniejszy koniec |
+|---|---:|---:|
+| A | T0 | T3 |
+| B | T3 | T5 |
+| C | T0 | T4 |
+| D | T4 | T8 |
+| E | T8 | T10 |
+| F | T10 | T11 |
+
+Gdy w hipotetycznych regułach gry B trwa tylko 1T zamiast 2T, jego zakończenie następuje w T4, ale E nadal oczekuje na D do T8. Plan całości nadal kończy się najwcześniej w T11. Gdy natomiast w innej wersji gry D trwa 2T zamiast 4T, zachowując pierwotne A i B, ścieżka C/D zakończy się w T6. E zaczyna T6, F kończy T9. Nie znaczy to, że należy modyfikować lub pomijać czynności medyczne o dłuższym czasie realizacji. Pokazuje to tylko, dlaczego jeden lokalny wynik organizacyjny nie jest tym samym co czas całego planu.
+
+W realnej opiece zdolność zespołu do rozpoczęcia działań, dostępność świadczeń, wolny wybór osoby, transport, różne zasoby i nowe informacje mogą zmienić przebieg. Nie można obiecać terminu na podstawie matematycznego minimum. Tym bardziej nie wolno usuwać warunków bezpieczeństwa albo uzgodnienia tylko dlatego, że leżą na ścieżce zajmującej najwięcej czasu.
+
+### 8.1.7.3. Wersja P2: czym różni się uzgodniona alternatywa od jednostronnego pominięcia?
+
+Prowadzący zmienia regułę gry. W wersji P2 zachowano A/B, a obok C/D dodano możliwość otrzymania kartki G, długość 6T. Zapisano, że dla celu papierowego pakietu zamiast D dopuszczono G **wyłącznie po potwierdzeniu wyboru tej alternatywy**. D i G są alternatywnymi kompletami potwierdzającymi ten sam warunek gry, nie odrębnymi rzeczywistymi usługami. Najpierw E wymaga B oraz potwierdzonego D albo potwierdzonego G. Bez potwierdzenia wyboru G nadal nie jest dopuszczoną ścieżką dla tej karty planu.
+
+Rozpatrzmy trzy sytuacje:
+
+- P2a: D zostanie potwierdzone w T8, G jest dostępne w T6, ale nie ma potwierdzenia wyboru. E można modelowo rozpocząć dopiero w T8 i F zakończyć najwcześniej T11.
+- P2b: wybór G potwierdzono w T1, G kończy się według gry w T6 (karty można przygotować od T0 niezależnie od wyboru). B kończy się w T5. E zaczyna T6, F kończy T9.
+- P2c: wybór G potwierdzono dopiero w T10, natomiast D ma potwierdzenie gotowości w T8. Przy regule dopuszczającej D niezależnie od G pierwszy możliwy początek E pozostaje T8. Późniejsze potwierdzenie G nie cofa ani nie przyspiesza zdarzeń wcześniejszych. Gdyby v2 jednoznacznie wymagała wyłącznie G po potwierdzeniu, reguła byłaby inna i E nie mogłoby rozpocząć się przed T10.
+
+Istotne jest odróżnienie istnienia technicznej możliwości, decyzji o jej dopuszczeniu oraz potwierdzenia jej wykonania. W praktyce zespół uzgadnia zakres planu z osobą; wolny wybór nie jest zmienną, którą można pominąć w celu skrócenia grafu. Brak odpowiedzi nie oznacza zgody, a zgoda na jeden kanał komunikacji nie oznacza zgody na udostępnienie nieograniczonej dokumentacji. W razie niewiadomej zapisujemy „U — niepotwierdzone”, zachowując właściwego adresata pytania. Nie dzwonimy do realnych placówek ani nie wpisujemy prawdziwych danych w symulacji kursowej.
+
+```mermaid
+flowchart TD
+  A["Karta A"] --> B["Karta B: potrzebna"]
+  C["Karta C"] --> D["Karta D: dopuszczona"]
+  G["Karta G gotowa"] --> H{"Czy wybór G potwierdzono?"}
+  H -->|Tak| Q["G dopuszczona według P2"]
+  H -->|Nie| U["Nie używaj jako zamiennika"]
+  D --> R{"D lub dopuszczona G"}
+  Q --> R
+  B --> J{"B i spełniona alternatywa"}
+  R --> J
+  J --> E["E: wspólny przegląd"]
+  E --> F["F: potwierdzenie przekazania"]
+```
+
+**Alternatywa tekstowa:** A poprzedza B, C poprzedza D. P2 zezwala w zadaniu papierowym na użycie G tylko, jeśli potwierdzono jej wybór i jest gotowa. D lub właściwie dopuszczona G spełniają jeden warunek. Dopiero ten warunek łącznie z B umożliwia E, a E umożliwia F. Niepotwierdzona alternatywa nie jest zamiennikiem. Diagram nie przedstawia rzeczywistej kolejności procedur medycznych.
+
+### 8.1.7.4. Liczba zamkniętych kart nie rozstrzyga o gotowości planu
+
+Dla wersji P1 rozpatrzmy dwa fikcyjne zestawy potwierdzeń w umownym punkcie audytu. W zestawie S zakończono A, B i C, a w D brak potwierdzenia. W zestawie V zakończono A, C i D, a w B jest U. Oba zestawy mają 3/6 zamkniętych kart = 50%. W S brakuje D przed E, w V brakuje B. Obserwacja samej liczby zadań nie wskazuje rodzaju potrzebnego wyjaśnienia. Jeżeli koordynator widzi 50% i wysyła wszystkim identyczne polecenie, może utrudnić osobie dostęp do właściwego odbiorcy. Konieczne jest ustalenie, który warunek pozostaje niepotwierdzony, kto odpowiada za jego wyjaśnienie i jak zostanie zwrócona informacja.
+
+Nawet jeśli oba warunki E są potwierdzone, nie możemy uznać F za wykonane bez odpowiedniego dokumentu. Status gotowości rozpoczęcia nie jest statusem zakończenia. Rozróżnienie dotyczy także rezultatu ważnego dla osoby: organizacyjne zamknięcie pakietu kart nie oznacza, że człowiek uzyskał zamierzoną poprawę funkcjonowania. Cel kliniczny, dostęp do opieki i odczucia osoby należy rozpatrywać zgodnie z jej planem, bez wyprowadzania ich z procentu zamkniętych wpisów.
+
+Przy sygnałach nagłego zagrożenia życia lub zdrowia nie czeka się na zamknięcie grafu: natychmiast organizuje się właściwą pomoc alarmową. W realnej sytuacji w Polsce numery ratunkowe to 112 lub 999 zgodnie z zasadami dla stanów nagłych, przedstawionymi w module 7. Odmienny rytm działań w symulacji nie jest kryterium klinicznej pilności.
+
+### 8.1.7.5. Ćwiczenia, omówienie i kryteria zaliczenia
+
+15 minut teorii, 25 minut modelu P1, 20 minut analizy alternatywy, 20 minut samodzielnych zadań, 15 minut omówienia i 10 minut informacji zwrotnej. Karty są oznaczone literami i pełnymi opisami. Uczestnik może wykonać wszystko z tabelą, bez diagramu i bez udziału innych osób.
+
+1. W modelu P1 zamień długość A z 3T na 7T, pozostawiając wszystkie inne wartości. Oblicz najwcześniejsze zakończenie F i wskaż, który warunek E będzie gotowy później.
+2. Przywróć P1 i opisz, czy skrócenie C z 4T do 2T oraz D z 4T do 1T powoduje identyczny czas końca jak skrócenie samego B o 1T. Podaj oba wyniki.
+3. D w hipotetycznej wersji P2 jest gotowe T12, G gotowe T4, wybór G potwierdzono T7, B potwierdzono T5. Oblicz pierwszy możliwy początek E i zakończenie F. Wyjaśnij, dlaczego gotowość G w T4 nie wystarczała.
+4. Instruktor pokazuje, że A, B, C i D mają potwierdzenie, lecz E i F są U. Oblicz udział potwierdzonych kart P1 i odróżnij gotowość E od jego wykonania.
+5. Napisz dwa zdania do fikcyjnej osoby, która chce uniknąć dodatkowych wizyt i pyta, czy można odrzucić jeden z uzgodnionych warunków. Wskaż granicę kompetencji, sposób przekazania potrzeb i brak gwarancji zmiany planu.
+
+**Klucz:** 1. A/B kończy T9, C/D kończy T8, E kończy T11, F kończy T12; późniejszy warunek to B. 2. C/D kończy T3, A/B T5, E kończy T7, F T8. Samo skrócenie B daje nadal koniec T11. 3. G może spełnić warunek dopiero w T7, B gotowe T5, D w T12, E zaczyna T7, F kończy T10. Niepotwierdzona alternatywa nie jest dostępna do użycia w danym planie. 4. 4/6 = 66,7%. Warunki początku E spełnione, wykonanie E i przekazanie F niepotwierdzone. 5. „Rozumiem, że dodatkowe wizyty są dla Pani obciążające. Zapiszę tę potrzebę w karcie ćwiczeniowej i wyjaśnimy z właściwym zespołem, czy aktualny plan dopuszcza inne rozwiązanie; nie mogę samodzielnie pominąć warunku ani obiecać zmiany.” To przykład dialogu w symulacji, nie rzeczywisty kontakt.
+
+**Rubryka (12 pkt):** 0–2 za teorię zależności, 0–2 za rachunek zadania 1, 0–2 za porównanie czasów z zadania 2, 0–2 za poprawne zastosowanie warunku wyboru, 0–2 za rozumienie gotowości i wykonania, 0–2 za komunikację i bezpieczeństwo. Dwa punkty oznaczają rozwiązanie poprawne z uzasadnieniem, jeden częściowe, zero istotny błąd. Próg 10/12 bez błędu krytycznego polegającego na samodzielnym pomijaniu świadczeń, przymusie lub opóźnianiu pomocy alarmowej. Nie jest to ocena kompetencji do koordynacji opieki na rzeczywistych danych.
+
+### 8.1.7.6. 🌍 Źródła i materiały medialne
+
+Sprawdzono adresy i dostępne opisy 25.12.2026. Poszczególne źródła dotyczą odmiennych krajowych modeli i grup. Ćwiczenie porównuje pojęcia organizacyjne; nie przenosi zasad finansowania, uprawnień, terminów lub kwalifikacji.
+
+- I1. [WHO – Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care) (międzynarodowe, EN).
+- I2. [AHRQ – Care Coordination Measurement Framework](https://www.ahrq.gov/ncepcr/care/coordination/atlas/chapter3.html) (USA, EN, 2014).
+- I3. [NICE NG56 – Multimorbidity: recommendations](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations) (Wielka Brytania, EN, 2016).
+- I4. [Pacjent.gov.pl – Twój plan leczenia na IKP](https://pacjent.gov.pl/aktualnosc/twoj-plan-leczenia-na-ikp) (Polska, PL); rozdzielenie roli planu i organizacji harmonogramu.
+- I5. [Ministerstwo Zdrowia Czech – Zdraví pro všechny, materiał ICN, s. 25](https://www.mzcr.cz/wp-content/uploads/wepub/7714/37452/2019_ICN_CZ.pdf#page=25) (CZ, CS, dokument 2019).
+- I6. [Ministerstwo Zdrowia Słowacji – Vestník, wydanie specjalne, s. 143](https://health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2Fvestniky_mz_sr%2F2022%2Fvestnik-2022-osobitne-vydanie.pdf=#page=143) (SK, 2022); kontekst długoterminowej opieki, nie indywidualne wskazania.
+- I7. [WHO – Качественные услуги здравоохранения](https://www.who.int/ru/news-room/fact-sheets/detail/quality-health-services) (RU, 2025).
+- I8. [WHO – 优质卫生服务](https://www.who.int/zh/news-room/fact-sheets/detail/quality-health-services) (ZH, 2025); tłumaczenia I7 i I8 to jeden materiał źródłowy, nie niezależne dowody.
+- I9. [Australian Department of Health – Integrated Team Care implementation guidelines, s. 16](https://www.health.gov.au/sites/default/files/2025-06/integrated-team-care-program-implementation-guidelines_0.pdf#page=16) (Australia, EN, aktualizacja 2025); przykład organizacji współpracy w odrębnym programie.
+- 🎬 I10. [WHO – What is people-centred care?](https://www.youtube.com/watch?v=pj-AvTOdk2Q) (EN, 2017, oficjalny kanał edukacyjny WHO); zweryfikowano publiczne metadane i opis, nie odtwarzano materiału. Zadanie fakultatywne: porównać opis celu filmu z pojęciami I1–I4. Nie kopiować filmu ani transkryptu; ćwiczenie zaliczalne na podstawie samych tekstów.
+
+**Słownik:** zależność — warunek poprzedzający w określonym modelu; AND — wszystkie warunki; OR — co najmniej jedna dopuszczona alternatywa; najwcześniejszy termin modelowy — minimum przy zapisanych założeniach, nie rezerwacja; gotowość — spełnienie warunków rozpoczęcia; wykonanie — odrębne potwierdzenie realizacji; U — informacja nieustalona. **Status:** materiał do niezależnej recenzji klinicznej i dydaktycznej; bez importu do Moodle i bez zastosowania rzeczywistego.
+
+
 ## Piśmiennictwo (Vancouver)
 
 1. National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NG56 [Internet; cyt. 4 gru 2026]. [Zalecenia dotyczące obciążenia i planu](https://www.nice.org.uk/guidance/ng56/chapter/recommendations).
