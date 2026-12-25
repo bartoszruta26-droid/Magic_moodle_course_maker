@@ -3163,7 +3163,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 53.3. Grzech śmiertelny i powszedni
 - Plik: `53_03_grzech_smiertelny_i_powszedni.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](53_03_grzech_smiertelny_i_powszedni.md)
 
 #### 53.4. Materia poważna, świadomość i dobrowolność
 - Plik: `53_04_materia_powazna_swiadomosc_i_dobrowolnosc.md`
