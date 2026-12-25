@@ -289,6 +289,128 @@ W praktyce klinicznej rzadko można wiarygodnie określić indywidualny udział 
 
 ---
 
+### 3.6.A. 🧩 Warsztat współwystępowania: odsetki osobno a wspólny rozkład
+
+**Cel:** rozwinąć krótkie wprowadzenie do ekspozycji wieloczynnikowej poprzez praktykę krytycznego odczytu tabel. Uczestnik odróżnia liczebność w dwóch kategoriach od liczebności ich części wspólnej, wyznacza granice tego, co wiadomo przy niepełnym zapisie, rozróżnia współwystępowanie od oddziaływania przyczynowego oraz potrafi wskazać, jakie informacje powinien zawierać raport.
+
+**Bezpieczeństwo:** wszystkie przykłady to papierowe kartki oznaczone trójkątem albo kwadratem. Nie są to substancje chemiczne, ich ilości, skład mieszanin, dawki, stężenia ani model skutku biologicznego. Nie przygotowujemy i nie porównujemy mieszanin rzeczywistych substancji, nie przeprowadzamy żadnych doświadczeń na ludziach, zwierzętach czy materiale biologicznym. Ani jedna z liczb nie ma znaczenia toksykologicznego lub diagnostycznego. W razie rzeczywistego ostrego zagrożenia zdrowia konieczna jest fachowa pomoc zamiast szacowania wskaźników z tego ćwiczenia.
+
+#### 1. Kontekst: jakie pytanie postawiono?
+
+W codziennym życiu człowiek może stykać się z wieloma czynnikami środowiskowymi jednocześnie, a także w różnych momentach życia. Raport WHO i UNEP z listopada 2026 r. aktualizuje globalny opis wiedzy o substancjach zaburzających działanie układu hormonalnego, ze szczególnym uwzględnieniem potrzeby monitorowania i oceny dowodów. W wytycznych EFSA z 2019 r. dotyczących narażenia łącznego ważnym elementem oceny jest sposób sformułowania problemu, wybór zakresu analizy, dostępność informacji i jawne przedstawienie niepewności. Nie sprowadza się to do mechanicznego dodawania dwóch dowolnych wartości.
+
+W tym warsztacie nie zajmujemy się wyliczaniem ryzyka, działaniem konkretnej substancji ani przewidywaniem skutków biologicznych. Zajmujemy się wcześniejszym, bezpiecznym etapem statystycznym: czy na podstawie dwóch podanych odsetków można wywnioskować, jak często dwie cechy występują w tych samych rekordach? Odpowiedź zależy od sposobu zebrania i powiązania danych. Jeśli znamy wyłącznie wyniki zbiorcze, mamy informację o dwóch rozkładach brzegowych. Nie znamy automatycznie rozkładu wspólnego. Dopiero gdy możemy połączyć statusy obu kategorii w tym samym rekordzie, możemy zliczyć ich część wspólną.
+
+Współwystępowanie nie oznacza interakcji. Dwa znaki na jednej kartce mogą pojawiać się razem wskutek określonej reguły katalogowania. Nie oznacza to ani że pierwszy wywołał drugi, ani że razem prowadzą do określonej właściwości kartki. Jest to niezwykle ważne rozróżnienie przy lekturze badań epidemiologicznych. Tabele opisujące jednoczesne wystąpienie kilku cech populacji dostarczają wartościowej informacji opisowej, ale same nie wyznaczają mechanizmu biologicznego, wielkości efektu, ani tym bardziej podstaw do postępowania wobec konkretnej osoby.
+
+#### 2. Cztery rozłączne pola tabeli
+
+Przygotuj dziesięć pustych kartek ponumerowanych od K1 do K10. Nie są do tego potrzebne żadne materiały oprócz papieru, długopisu i poniższych tabel. Trójkąt T oraz kwadrat Q są dowolnymi znakami graficznymi. Nie odnoszą się do biologii ani chemii. Rozpatrujemy tylko taką sytuację, w której na każdej kartce oba statusy są znane: znak jest obecny albo potwierdzono jego brak.
+
+| Pole tabeli | Znaczenie |
+|---|---|
+| T i Q | Na jednej kartce potwierdzono oba znaki |
+| T bez Q | Na kartce potwierdzono T i brak Q |
+| Q bez T | Na kartce potwierdzono Q i brak T |
+| Ani T, ani Q | Potwierdzono brak obu znaków |
+
+Cztery pola są rozłączne, ponieważ jedna kartka nie może zająć dwóch różnych pól tej samej kompletnej tabeli. Suma czterech pól wynosi liczbę kartek ujętych w analizie. Zadanie nie wymaga obliczania związku statystycznego ani testowania hipotez. Chodzi o zrozumienie podstawy dwóch odsetków oraz sposobu liczenia unikalnych rekordów.
+
+#### 3. Rozwiązany przykład: identyczne odsetki, zupełnie inne części wspólne
+
+W zbiorze A sześć kartek ma trójkąt, pięć ma kwadrat. W zbiorze B trójkąt znajduje się również na sześciu kartkach, a kwadrat na pięciu. Oba zbiory zawierają po dziesięć kartek.
+
+| Zbiór | Oba znaki | T bez Q | Q bez T | Ani T, ani Q |
+|---|---:|---:|---:|---:|
+| A | 5 | 1 | 0 | 4 |
+| B | 1 | 5 | 4 | 0 |
+
+Obliczmy liczbę trójkątów: A to 5 plus 1, czyli 6; B to 1 plus 5, również 6. Kwadraty w A to 5 plus 0, w B to 1 plus 4. W obu przypadkach odsetek kartek z T wynosi 60 procent, z Q 50 procent. Aż tyle można dowiedzieć się z raportu, który zawiera wyłącznie dwa wiersze z odsetkami. Jeżeli jednak pytamy o oba znaki równocześnie, odpowiedź jest radykalnie inna: 5/10 w A oraz 1/10 w B. Różnica wynosi 40 punktów procentowych, mimo że wartości brzegowe są identyczne.
+
+Kiedy chcemy wyznaczyć liczbę kartek mających co najmniej jeden znak, nie wystarczy dodać 6 do 5. Takie sumowanie liczy każdą kartkę z oboma znakami dwukrotnie. Od sumy trzeba odjąć część wspólną. Zatem A zawiera 6 kartek z co najmniej jednym znakiem, podczas gdy B ma ich 10. Kontrola wyniku polega na porównaniu z kolumną „ani T, ani Q”: 10 minus 4 wynosi 6, 10 minus 0 wynosi 10.
+
+Nie należy utożsamiać sumy liczebności znaków z liczbą kartek. W obu zbiorach znaków jest łącznie 11, co przy dziesięciu kartkach oznacza średnio 1,1 znaku na kartkę. Wynik nie mówi, że konkretna kartka ma 1,1 znaku. Nie mówi również, jak znaki są rozmieszczone. Średnia jest poprawnym opisem jednej cechy zbioru, ale nie rozstrzyga o rozkładzie wspólnym.
+
+#### 4. Granice logiczne przy samych rozkładach brzegowych
+
+Załóżmy, że nie wiemy, czy otrzymaliśmy zbiór A, B lub jeszcze inną konfigurację kartek. Wiadomo, że w dziesięciu kompletnie opisanych kartkach T występuje sześć razy, Q pięć. Liczba kartek z oboma znakami nie może być większa niż liczebność mniejszej kategorii, czyli pięć. Nie może też być mniejsza niż jeden: jeśli wszystkie znaki umieścimy na możliwie różnych kartkach, łącznie potrzeba jedenastu miejsc, ale kartek jest tylko dziesięć. Co najmniej jedna kartka musi mieć oba znaki. Wszystkie całkowite wartości od jednego do pięciu są logicznie możliwe przy tych założeniach.
+
+Gdyby zbiory miały rozmiar N, pierwszy znak wystąpił w a kartkach, a drugi w b, najniższa możliwa wspólna liczba jest większą z wartości zero i a+b−N, zaś najwyższa mniejszą z a i b. To elementarna reguła zbiorów, a nie model naukowy dotyczący efektów środowiskowych. Nie wyznacza ona prawdopodobieństwa konkretnej konfiguracji. Nie można z niej uzyskać poziomu ryzyka ani oceny bezpieczeństwa zdrowotnego.
+
+Mnożenie 0,6 przez 0,5 dałoby 0,3. Jednak bez dodatkowych założeń nie wiemy, czy część wspólna wynosi trzy kartki. Mnożenie odsetków odpowiada założeniu niezależności, które powinno wynikać z projektu lub być przedmiotem uzasadnionego modelu, a nie być wstawiane dlatego, że jest wygodne. W przykładach A i B identyczne wartości brzegowe są zgodne z bardzo odmiennymi konfiguracjami.
+
+#### 5. Gdy w jednym rekordzie brakuje informacji
+
+W następnym katalogu są cztery kartki:
+
+| ID | T | Q |
+|---|---|---|
+| N1 | obecny | obecny |
+| N2 | obecny | brak potwierdzenia |
+| N3 | nieobecny | obecny |
+| N4 | brak potwierdzenia | nieobecny |
+
+W tej tabeli nie ma już pełnych czterech pól binarnych dla każdego rekordu. Kartka N1 ma potwierdzoną część wspólną. N2 może mieć oba znaki albo tylko T. N3 nie może mieć obu znaków, ponieważ odnotowano brak T. N4 także nie może mieć obu znaków, bo odnotowano brak Q. Zatem liczba kartek z oboma znakami wynosi co najmniej jeden i co najwyżej dwa. Proporcja wśród wszystkich czterech mieści się logicznie od 25 do 50 procent przy założeniu, że potwierdzone wpisy nie zostaną skorygowane.
+
+Jeśli policzymy tylko kompletnie opisane rekordy N1 i N3, otrzymamy jedno współwystąpienie wśród dwóch kartek. To 50 procent z innego mianownika. Nie wolno przedstawiać tego wyniku jako pewnego stanu wszystkich czterech kartek. Brak danych nie jest ani wartością zero, ani automatycznym dowodem obecności. Jeśli N2 zostanie później zweryfikowana, możliwe będzie zawężenie zakresu. Wtedy należy zachować informację, kiedy pojawiła się nowa wiedza. W praktyce pracy z raportami nie należy zapełniać brakujących pól według własnych przekonań.
+
+~~~mermaid
+flowchart TD
+ A["Ustal pytanie i jednostkę rekordu"] --> B["Sprawdź czy oba statusy mają ten sam identyfikator"]
+ B --> C{"Czy oba statusy są dostępne?"}
+ C -->|Tak| D["Policz cztery rozłączne pola"]
+ C -->|Nie| E["Zapisz oddzielnie brak danych"]
+ D --> F["Policz część wspólną i sumę unikalną"]
+ E --> G["Wyznacz logiczne granice, nie zgaduj"]
+ F --> H["Podaj mianownik i ograniczenia"]
+ G --> H
+ H --> I["Nie myl współwystępowania z przyczyną"]
+~~~
+
+Alternatywa tekstowa: wybieramy jednostkę analizy, sprawdzamy wspólną tożsamość dwóch statusów i dostępność informacji. Dla kompletnych rekordów zliczamy cztery rozłączne pola, dla braków ustalamy możliwy zakres. W obu przypadkach opisujemy mianownik i ograniczenia, bez wniosków przyczynowych.
+
+#### 6. ✍️ Pracownia indywidualna
+
+A. W zbiorze dwunastu kompletnie opisanych kartek osiem ma T, siedem ma Q. Oblicz minimalną i maksymalną liczbę kartek mających oba znaki. Zaproponuj dwie pełne tabele czteropolowe odpowiadające skrajnym konfiguracjom i oblicz liczebność kartek z co najmniej jednym znakiem.
+
+B. W pięciu kartkach P1–P5 statusy są kolejno: oba znaki; T obecny i Q nieustalony; T nieustalony i Q obecny; oba nieobecne; T nieobecny i Q obecny. Oblicz liczbę potwierdzonych współwystąpień i zakres możliwych wartości. Podaj także odsetek wśród kartek, dla których oba wpisy są znane. Opisz różnicę między dwiema podstawami.
+
+C. W raporcie połączono sześć kartek z T w jednym archiwum i pięć kartek z Q w drugim. Nie istnieje wspólna lista identyfikatorów; nie wiadomo nawet, czy te archiwa zawierają te same kartki. Czy można zastosować wcześniejszy wzór dla dziesięciu kartek? Wyjaśnij, dlaczego sam podobny wygląd wpisów i jednakowy numer lokalny nie dowodzą, że odnoszą się do tych samych obiektów.
+
+D. Popraw komunikat „w obu katalogach odsetek T jest taki sam, więc współwystępowanie i działanie znaków są identyczne”. Napisz trzy lub cztery zdania, wskazując przykłady A i B, brak wniosków przyczynowych i potrzebę kompletnych, powiązanych informacji. Nie przekładaj fikcyjnych danych na ocenę realnego zdrowia.
+
+#### 7. ✅ Klucz i rubryka formacyjna
+
+A: minimum wynosi trzy, maksimum siedem. Tabela przy minimum: oba 3, samo T 5, samo Q 4, ani jedno 0. Tabela przy maksimum: oba 7, samo T 1, samo Q 0, ani jedno 4. Liczby zbioru unikalnego to odpowiednio 12 i 8. Kontrola: oba rozkłady brzegowe pozostają takie same.
+
+B: potwierdzone współwystąpienie tylko P1; P2 i P3 mogą mieć oba znaki. Zakres od jednego do trzech w pięciu kartkach odpowiada 20–60 procent. Kompletnie opisane P1, P4 i P5 dają 1/3, około 33,3 procent. Nie jest to jednoznaczny odsetek w całym zbiorze.
+
+C: nie wolno stosować wzoru, który zakłada wspólną populację, jeżeli nie znamy jej liczebności i nie wiemy, czy dane dotyczą tych samych obiektów. Najpierw należy ustalić zakres źródeł i zgodny identyfikator, a nie łączyć lokalnych numerów przez analogię.
+
+D: przykładowa odpowiedź: w katalogach A i B oba odsetki brzegowe są równe, lecz wspólna liczba wynosi pięć wobec jednego. Rozkład wspólny nie wynika z samych odsetków. Współwystępowanie jest informacją opisową i nie ustala przyczynowości. Do odczytu potrzeba powiązanych, kompletnie opisanych rekordów, a wnioski zdrowotne wymagają odrębnych dowodów specjalistycznych.
+
+| Kryterium | Punkty |
+|---|---:|
+| Granice i cztery pola A | 0–2 |
+| Liczebność unikalna i kontrola sumy | 0–2 |
+| Statusy i granice B | 0–2 |
+| Odmienne mianowniki i brak danych | 0–2 |
+| Zakres źródeł C i neutralna notatka D | 0–2 |
+| Bezpieczeństwo oraz brak wniosków przyczynowych | 0–2 |
+
+Maksymalnie 12 pkt. Błędy bezpieczeństwa, w tym próby wykorzystania modelu do oceny realnych mieszanin, wymagają korekty niezależnie od punktacji. Ten materiał służy ćwiczeniu krytycznej lektury i nie jest kwalifikacją do pracy klinicznej ani toksykologicznej.
+
+#### 8. 🌍 Źródła i słownik
+
+- **Rozkład brzegowy:** liczebność jednej kategorii niezależnie od drugiej. **Rozkład wspólny:** liczebności kombinacji kategorii. **Część wspólna:** rekordy spełniające oba warunki. **Granice logiczne:** wartości skrajne zgodne z posiadanymi informacjami, nie przedział ufności.
+- WHO/UNEP, [State of the Science of Endocrine-Disrupting Chemicals 2026](https://www.who.int/publications/m/item/9789240126879), raport 17 listopada 2026, angielski: kontekst oceny dowodów i monitorowania.
+- EFSA, [Guidance on harmonised methodologies for assessment of combined exposure](https://efsa.onlinelibrary.wiley.com/doi/full/10.2903/j.efsa.2019.5634), 2019, angielski: metodologia formułowania pytania i ujawniania niepewności; nie wykorzystywana do obliczeń modelu kartek.
+- URPL, [Substancje zaburzające funkcjonowanie układu hormonalnego](https://www.gov.pl/web/urpl/substancje-zaburzajace-dzialanie-ukladu-hormonalnego-ed), Polska, polski: kontekst urzędowy oceny.
+- HBM4EU, [Mixtures](https://www.youtube.com/watch?v=CVrkhE3iGH8), Unia Europejska, angielski, 2021: edukacyjny wywiad ekspercki o zagadnieniu wielu czynników. Opis strony i metadane zweryfikowano, filmu nie odtwarzano.
+- PARC, [Human biomonitoring and chemical exposure in Europe](https://www.eu-parc.eu/videos/human-biomonitoring-and-chemical-exposure-europe), Irlandia/Belgia, angielski, nagranie spotkania w Dublinie w czerwcu 2026: kontekst współpracy badawczej, odsyłacz edukacyjny.
+
+Dostęp 25.12.2026. Multimedia stanowią odsyłacze, nie samodzielny dowód kliniczny; nie potwierdzono licencji reprodukcji. Nie uzupełniano pozostałych regionów przypadkowymi adresami. Model papierowy jest autorski, nie pochodzi z wyników badań i wymaga niezależnej recenzji dydaktycznej przed wykorzystaniem w kursie.
+
 ## 4. Jak oceniać siłę dowodów naukowych
 
 ### 4.1. Rodzaje dowodów
