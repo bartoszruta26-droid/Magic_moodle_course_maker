@@ -3461,7 +3461,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.6. Odróżnianie odpoczynku od zaniedbania
 - Plik: `59_06_odroznianie_odpoczynku_od_zaniedbania.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](59_06_odroznianie_odpoczynku_od_zaniedbania.md)
 
 #### 59.7. Opracowanie planu naprawy szkód
 - Plik: `59_07_opracowanie_planu_naprawy_szkod.md`
