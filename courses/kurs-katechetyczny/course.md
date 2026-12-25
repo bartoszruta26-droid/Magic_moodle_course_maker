@@ -1927,7 +1927,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.11. Uznawanie chrztu w innych wspólnotach chrześcijańskich
 - Plik: `32_11_uznawanie_chrztu_w_innych_wspolnotach_chrzescijanskich.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_11_uznawanie_chrztu_w_innych_wspolnotach_chrzescijanskich.md)
 
 #### 32.12. Dokumentowanie chrztu
 - Plik: `32_12_dokumentowanie_chrztu.md`
