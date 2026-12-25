@@ -102,6 +102,134 @@ Przygotuj kartę przekazania: cel rozmowy, objawy z czasem i dynamiką, znane ro
 
 Ocena po 0–4 pkt za wywiad, poprawność odczytu, rachunki i ograniczenia, rozpoznanie ryzyka oraz komunikację. Próg 16/20 bez błędu krytycznego. Błędy krytyczne to m.in. odstawienie zaleconego leczenia w wyniku porady kursanta, nieuzasadnione rozpoznanie albo opóźnienie pilnej pomocy. Powtórka dotyczy nowego przypadku z podobnym problemem, nie testowania objawów na osobie chorej.
 
+## 8. 🧩 Warsztat: różne zegary informacji — wynik punktowy, podsumowanie i wpływ właściwości materiału
+
+### Cel i granice
+
+Po tym podrozdziale uczestnik potrafi wytłumaczyć, dlaczego dwie prawidłowo opisane liczby nie muszą odpowiadać na to samo pytanie, rozróżnić rozbieżność wynikającą z zakresu czasowego od zakłócenia metody lub zmiany związku między wskaźnikiem a badaną cechą, a następnie sporządzić neutralną notatkę o nieporównywalności dokumentów. W praktyce nie chodzi o znalezienie jednego najbardziej wiarygodnego numeru za wszelką cenę, ale o ustalenie, jaki rodzaj informacji każdy dokument zawiera i czego na jego podstawie rozstrzygnąć nie wolno.
+
+Pracujemy na fikcyjnym archiwum bibliotecznym. Liczby oznaczają książki i punkty abstrakcyjnego ćwiczenia, nie stężenia, wartości HbA1c ani parametry jakiejkolwiek osoby. Nie wykonujemy badań, nie pobieramy materiału, nie zmieniamy sposobu żywienia, aktywności, leków ani suplementacji. Uczestnik nie ustala terminów badań i nie wybiera alternatywnej metody medycznej. Celem jest kompetencja czytania informacji i rozmowy z osobą uprawnioną.
+
+### 🧠 Trzy odrębne właściwości raportu
+
+W laboratoryjnej diagnostyce endokrynologicznej czasem spotykają się informacje o stanie w konkretnym momencie i informacje związane z dłuższym przebiegiem. Glukoza oznaczona w laboratoryjnym materiale stanowi wynik odnoszący się do określonej chwili i kontekstu. HbA1c jest wskaźnikiem glikacji hemoglobiny, związanym z wcześniejszą ekspozycją krwinek na glukozę. Nie jest prostym arytmetycznym uśrednieniem dowolnych zapisanych pomiarów. Wkład wcześniejszych i późniejszych okresów nie jest identyczny. Zależność może ulegać zmianie, jeżeli zmienia się czas przeżycia lub rozkład wieku erytrocytów. W pewnych przypadkach na wynik wpływa też konkretna metoda analityczna. NGSP przedstawia rozróżnienie między czynnikami wpływającymi na oznaczenie i czynnikami wpływającymi na interpretację [6–8].
+
+Wyobraź sobie trzy pytania zadane bibliotekarzowi: ile książek znajdowało się na wystawie w piątek, ile przeciętnie znajdowało się na niej przez ostatnie cztery piątki oraz ile książek ma etykiety, którymi oznacza się dłuższy okres przebywania na wystawie. Pierwsze dotyczy chwili, drugie serii obserwacji, trzecie właściwości związanej z historią obiektów. Nawet przy bezbłędnym liczeniu odpowiedzi mogą się różnić. Jeżeli wymieniono część książek albo zmieniono sposób rozpoznawania naklejek, trzeci wynik przestaje odpowiadać dokładnie temu, co wcześniej. Model ten jest tylko ilustracją struktury informacji, nie opisem procesów zachodzących w organizmie.
+
+| Właściwość | Pytanie do dokumentu | Przykład błędu rozumowania |
+|---|---|---|
+| Okno czasu | Do kiedy i od kiedy odnosi się informacja? | Uznanie zdjęcia z jednego dnia za opis całego miesiąca. |
+| Związek wskaźnika z cechą | Czy warunki, w których wskaźnik nabiera znaczenia, są porównywalne? | Uznanie, że identyczna liczba naklejek zawsze oznacza identyczną historię obiektów. |
+| Metoda i jakość | Czy wynik powstał w sposób umożliwiający jego interpretację? | Założenie, że każda metoda odczytu naklejek rozpoznaje wszystkie ich warianty. |
+| Status informacji | Czy pole jest pewne, nieznane, nie dotyczy, czy oczekuje autoryzacji? | Zastępowanie pustego pola odpowiedzią „nie występuje”. |
+
+Wytyczne ADA na rok 2027 traktują istotną rozbieżność między wynikami różnych badań jako sytuację wymagającą odpowiedniej oceny, a nie powód do samodzielnego wybierania wygodniejszego wyniku [9]. Znaczenie rozbieżności określa lekarz z uwzględnieniem dokumentacji laboratoryjnej i stanu klinicznego. Lekcja uczy przede wszystkim pozostawienia otwartego pytania, gdy informacji nie można prawidłowo zestawić.
+
+### 📚 Rozwiązany przykład: dwie wystawy o tej samej średniej
+
+Archiwum szkolne przygotowało dwa zestawienia liczby książek na wystawach A i B. Obserwacje odbywały się w czterech równych odstępach, a każda liczba jest kompletnym zapisem stanu książek w danej chwili.
+
+| Termin umowny | A | B | Waga modelu |
+|---|---:|---:|---:|
+| t1 | 10 | 50 | 1 |
+| t2 | 20 | 40 | 1 |
+| t3 | 40 | 20 | 2 |
+| t4 | 50 | 10 | 4 |
+
+1. Średnia prosta A to (10 + 20 + 40 + 50)/4 = 30 książek. Średnia B to również 30 książek. Wspólna średnia nie mówi, która wystawa rosła, a która malała. W tym zestawie kolejność obserwacji dostarcza odrębnej informacji.
+2. Ostatni dostępny stan A wynosi 50 książek; B ma 10. W obu przypadkach znamy cztery obserwacje, ale ostatnie stany są dalekie od średniej.
+3. Dla ćwiczenia wprowadzamy arbitralne wagi 1, 1, 2 i 4. Są to punkty ustalone przez autora zadania. Nie przedstawiają fizjologicznych wag, nie służą do obliczania HbA1c ani do szacowania glikemii. Średnia ważona A wynosi (10 + 20 + 80 + 200)/8 = 38,75; B wynosi (50 + 40 + 40 + 40)/8 = 21,25.
+4. Odwrócenie porządku tych samych czterech wartości nie zmienia zwykłej średniej, ale zmienia ostatni stan oraz średnią ważoną z większą wagą przypisaną późniejszym wpisom.
+5. Jeżeli raport podaje tylko liczbę 30, nie można odtworzyć pełnej historii. Same średnie nie zachowują kolejności, a dwa różne ciągi mogą dać ten sam wynik.
+
+Wniosek do zeszytu: „Dwa raporty przedstawiają identyczną średnią prostą z czterech zapisów, lecz opisują przeciwne kierunki zmian i różne ostatnie wartości. Podsumowanie z określonymi wagami daje różne wyniki. Każdy z tych wskaźników odpowiada na inne pytanie; żadna liczba nie zastępuje chronologii”. W zadaniu nie oceniamy, która wystawa jest lepsza. Nie znamy celu organizatorów, miejsca i zapotrzebowania czytelników. Tym bardziej nie wolno przenosić tej oceny do sytuacji zdrowotnej.
+
+### 🔎 Drugi przykład: zmiana składu a błędny odczyt
+
+W archiwum znajduje się dziesięć książek. Sześć ma trwale przyklejoną niebieską etykietę; cztery jej nie mają. Bibliotekarz otrzymuje polecenie policzenia liczby etykiet bez zdejmowania książek z półek. W drugim tygodniu cztery oznaczone książki zastępuje się czterema nowymi, nieoznaczonymi. Dodatkowo rozważamy sytuację, w której czytnik rozpoznaje tylko część istniejących etykiet.
+
+| Sytuacja abstrakcyjna | Rzeczywista liczba etykiet według opisu zadania | Liczba rozpoznana |
+|---|---:|---:|
+| Początek | 6 | 6 |
+| Wymiana czterech oznaczonych książek, odczyt bezbłędny | 2 | 2 |
+| Bez wymiany książek, odczyt rozpoznaje tylko dwie etykiety | 6 | 2 |
+| Dokument nie zawiera informacji o wymianie ani kompletności odczytu | nieustalona | 2 |
+
+W dwóch środkowych wariantach raport podaje tę samą liczbę 2, ale w pierwszym zmieniła się rzeczywista cecha składu, w drugim tylko odczyt. W ostatnim wariancie brak informacji nie pozwala wybrać żadnego z tych wyjaśnień. Może istnieć również więcej niż jeden czynnik naraz. Nie wolno odejmować czterech od każdej następnej liczby i nazywać tego uniwersalną korektą.
+
+W medycynie zjawisko zmienionego związku HbA1c z glikemią należy odróżniać od interferencji właściwej danej metodzie. Różne warianty hemoglobiny mogą mieć różne znaczenie dla metod oznaczania; zmiana przeżycia krwinek może wpływać na wartość wskaźnika niezależnie od metody [6,7]. Jest to jakościowa uwaga do dokumentacji, nie instrukcja rozpoznawania przyczyny u konkretnej osoby. Nie należy zamawiać badań, wybierać metod ani obliczać indywidualnych poprawek w gabinecie naturopatycznym. Szczególne znaczenie mają sytuacje, w których dokument zawiera komentarz laboratorium, informację o ograniczeniu metody albo brak danych koniecznych do interpretacji.
+
+### 🗺️ Diagram czytania informacji
+
+~~~mermaid
+flowchart TD
+    A["Dwa raporty w papierowej teczce"] --> B["Sprawdź tożsamość i okres odniesienia"]
+    B --> C{"Czy opisują tę samą cechę i ten sam zakres?"}
+    C -->|"Nie lub nie wiadomo"| D["Opisz różnicę albo brak informacji"]
+    C -->|"Tak"| E["Sprawdź metodę, jednostkę, wersję i komentarz"]
+    E --> F{"Czy dane pozwalają na porównanie?"}
+    F -->|"Nie lub nie wiadomo"| D
+    F -->|"Tak"| G["Zapisz zakres możliwego porównania"]
+    D --> H["Przekaż pytanie uprawnionej osobie"]
+    G --> H
+~~~
+
+Alternatywa tekstowa: najpierw ustal, czy oba raporty opisują ten sam obiekt, cechę i okres odniesienia. Jeżeli nie albo nie można tego ustalić, zapisz różnicę lub brak informacji. Jeżeli tak, sprawdź wersję, jednostkę, metodę i komentarz. Nie utożsamiaj możliwości porównania z uprawnieniem do medycznego rozstrzygnięcia. W rzeczywistej sytuacji objawy alarmowe mają pierwszeństwo, zgodnie z rozdziałem 5.
+
+### ✍️ Praca własna w ramach zajęć
+
+**Zadanie A — zmiana kierunku.** Dwie wystawy mają kolejno 8, 12, 16 i 20 książek oraz 20, 16, 12 i 8 książek. Oblicz średnią prostą, ostatni stan i modelową średnią ważoną z wagami 1, 1, 2, 4. Wyjaśnij, dlaczego nie wolno utożsamić tych trzech opisów. Porównaj kierunki zmian bez oceniania wartości wystaw.
+
+**Zadanie B — brak wpisu.** Wystawa C ma zapisy 8, brak, 16, 20. Nie ma informacji, że brakujący stan był równy zeru. Oblicz średnią z dostępnych obserwacji oraz liczbę dostępnych wpisów. Czy można podać pełną średnią czterech terminów? Jak opisać ten wynik osobie, która prosi o bezpośrednie porównanie z wystawą A z zadania A? Wskazanie liczby dostępnych wpisów ma być częścią odpowiedzi, nie przypisem.
+
+**Zadanie C — dwa wyjaśnienia.** W archiwum jest osiem książek, pięć z etykietami. Raport z kolejnego dnia podaje trzy rozpoznane etykiety. Przygotuj dwa różne, logicznie możliwe opisy dające ten raport: jeden związany ze składem książek, drugi z odczytem. W trzecim zdaniu zaznacz, że na podstawie samego raportu nie ustalisz, który opis jest uzasadniony.
+
+**Zadanie D — komunikacja.** Fikcyjna karta X mówi „wskaźnik z serii wcześniejszych obserwacji”, karta Y „obserwacja punktowa”. Karta X zawiera komentarz „ograniczenie interpretacji — przyczyna do wyjaśnienia”, natomiast karta Y nie zawiera wersji metody. Napisz czterozdaniową notatkę bez klinicznych liczb, wyrażenia „wynik fałszywy”, rozpoznania i planu dalszych badań. W ostatnim zdaniu wskaż pytanie do osoby uprawnionej. Nie zalecaj odstawienia ani dodania jakiegokolwiek produktu.
+
+### ✅ Klucz i omówienie
+
+A: średnia obu wystaw to 14. Ostatni stan pierwszej to 20, drugiej 8. Średnie ważone wynoszą odpowiednio (8 + 12 + 32 + 80)/8 = 16,5 oraz (20 + 16 + 24 + 32)/8 = 11,5. Pierwsza wystawa ma rosnący ciąg, druga malejący. Wagi są arbitralne, przeznaczone wyłącznie do nauki matematycznego pojęcia. Nie są sposobem rekonstrukcji żadnego wskaźnika klinicznego.
+
+B: średnia dostępnych wpisów to 44/3, około 14,67; dostępne trzy z czterech wpisów. Nie znamy średniej całego zaplanowanego okresu, bo nie znamy brakującego stanu. Wyższa średnia dostępnych wpisów nie dowodzi wyższej pełnej średniej. Dla rzetelnej odpowiedzi zaznacz zakres i brak; nie wstawiaj zera ani średniej bez uzasadnienia.
+
+C: jeżeli wymieniono dwie oznaczone książki na nieoznaczone i odczyt jest kompletny, rzeczywiście istnieją trzy etykiety. Jeżeli nie wymieniono książek, lecz odczyt pominął dwie etykiety, istnieje ich pięć, a rozpoznano trzy. Z samej liczby rozpoznanych etykiet nie wynika, który przebieg nastąpił.
+
+D: przykładowa notatka brzmi: „Karta X opisuje okres wcześniejszych obserwacji, karta Y pojedynczą chwilę. Karta X zawiera nieobjaśnione ograniczenie interpretacji. W karcie Y nie podano wersji metody, więc zakres porównywalności nie jest ustalony. Proszę osobę uprawnioną o wyjaśnienie znaczenia tych różnic i komentarza”. To notatka organizacyjna, a nie decyzja kliniczna. Dobre pytanie pozostawia odpowiedzialność za interpretację właściwej osobie.
+
+### 📋 Rubryka i informacja zwrotna
+
+| Kryterium warsztatu | Maksimum |
+|---|---:|
+| Poprawne trzy rodzaje podsumowania i rozróżnienie ich funkcji | 3 |
+| Poprawny mianownik, odnotowanie braku wpisu i granic porównania | 3 |
+| Dwa możliwe wyjaśnienia niejednoznacznego raportu, bez przypisywania przyczyny | 3 |
+| Neutralna i bezpieczna notatka z wyraźnym pytaniem, bez diagnozy i porady | 3 |
+
+Maksimum 12 punktów; dla każdego kryterium trzy punkty oznaczają pełną realizację, dwa drobną nieścisłość, jeden częściowe zrozumienie, zero brak realizacji. Jest to samoocena podrozdziału, nie odrębny bank egzaminacyjny. W razie pomyłki rachunkowej uczestnik powtarza rachunki na innych liczbach papierowych. W razie pomylenia zakresu kompetencji wraca do rozdziału 7 i poprawia notatkę. Żadna liczba punktów nie daje prawa do medycznego rozpoznania ani zmiany leczenia. W przypadku rzeczywistych nagłych objawów postępuje się zgodnie z rozdziałem 5.
+
+### Słownik i podsumowanie
+
+- **Okno odniesienia:** okres, którego dotyczy informacja, odrębny od daty wydrukowania dokumentu.
+- **Średnia ważona:** umowna suma iloczynów wartości i wag, podzielona przez sumę wag. Wymaga opisu pochodzenia wag.
+- **Interferencja analityczna:** wpływ czynnika na oznaczenie określoną metodą.
+- **Zmiana związku wskaźnika z cechą:** sytuacja, w której znaczenie poprawnie oznaczonej wartości może zmieniać się wraz z kontekstem biologicznym.
+- **Rozbieżność:** różnica wymagająca doprecyzowania, nie automatycznie błąd lub objaw.
+- **Kompletność:** liczba dostępnych zapisów względem przewidzianego zakresu, z wyraźnym rozróżnieniem braków i zer.
+
+Jedna liczba nie przechowuje pełnej historii. Zbieżność dwóch liczb nie dowodzi wspólnej metody, natomiast rozbieżność może wynikać z różnych zakresów informacji lub innych czynników. Niepewność jest ważną częścią dokumentacji. Nie można jej ukrywać przez wybór wartości najlepiej pasującej do wcześniej przyjętego przekonania o przyczynie choroby lub reklamowanego działania produktu.
+
+### Źródła dodatkowe do podrozdziału 8
+
+6. NGSP, USA, [Factors that Interfere with HbA1c Test Results](https://ngsp.org/factors.asp), aktualizacja widoczna w grudniu 2026. Rozróżnienie czynników analitycznych i interpretacyjnych.
+7. NGSP, [HbA1c Assay Interferences](https://ngsp.org/interf.asp), zestawienie ograniczeń zależnych od metody; do lektury pojęciowej, nie wyboru metody przez uczestnika kursu.
+8. NGSP, [HbA1c and eAG](https://ngsp.org/A1ceAG.asp), opis związku z wcześniejszą glikemią; nie traktować modelowych wag z warsztatu jako wzoru klinicznego.
+9. American Diabetes Association, [Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes), publikacja grudzień 2026, aktualne ramy profesjonalnej interpretacji rozbieżności.
+10. Polskie Towarzystwo Diabetologiczne, [Zalecenia kliniczne 2026](https://ptdiab.pl/zalecenia-ptd/zalecenia-kliniczne-dotyczace-postepowania-u-osob-z-cukrzyca-2026), Polska, źródło do porównania zakresów i wersji zaleceń przez prowadzącego.
+11. IFCC, [eAcademy](https://ifcc.org/ifcc-education-division/ifcc-eacademy/), międzynarodowy otwarty katalog edukacji laboratoryjnej, głównie angielski.
+12. Luis Figueroa Montes, Peru, [Glycated Hemoglobin Test — ADA 2024](https://www.youtube.com/watch?v=xAgaGcoebkk), hiszpańskojęzyczny materiał edukacyjny patologii klinicznej, 2024 według tytułu. Sprawdzono publiczny opis wykładu, nie odtworzono całego nagrania; służy ćwiczeniu krytycznej lektury, nie zastępuje aktualnych wytycznych.
+
+Linki wyszukane i sprawdzone 25.12.2026, bez pobierania lub kopiowania nagrań. Nie dodano przypadkowych odnośników z innych regionów bez potwierdzenia ich zakresu. Diagram ma alternatywę tekstową; jego renderowanie po imporcie do Moodle i recenzja kliniczna nie zostały potwierdzone.
+
 ## Bibliografia
 
 1. NICE. Thyroid disease: assessment and management. NG145. [Zalecenia](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
