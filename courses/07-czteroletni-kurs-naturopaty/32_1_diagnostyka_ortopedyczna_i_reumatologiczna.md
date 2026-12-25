@@ -76,3 +76,98 @@ Ocena po 0–2 pkt: wywiad, rozróżnienie faktów, bezpieczeństwo, interpretac
 7. ACR Appropriateness Criteria. Acute Trauma to the Ankle. https://acsearch.acr.org/docs/69436/Narrative/
 
 Status: pierwsze praktyczne opracowanie modułu 32, do recenzji klinicznej i próbnego importu Moodle.
+
+
+## 7. Warsztat pogłębiający: natężenie bólu a jego wpływ na funkcjonowanie 📋
+
+**Czas pracy: 90 minut.** Uczestnik odróżnia zgłaszane przez osobę natężenie bólu od tego, jak ból przeszkadza w wybranych czynnościach, i od opisu faktycznie wykonywanej aktywności. Potrafi zachować informację o okresie, którego dotyczy odpowiedź, odróżnić brak danych od odpowiedzi zerowej i przygotować rzeczowe przekazanie dokumentacji bez przypisywania przyczyn. Wszystkie osoby, raporty i liczby są fikcyjne. Nie stosujemy kwestionariuszy u ludzi, nie wywołujemy bólu, nie przeprowadzamy testów ruchowych ani badania stawów. Uczymy się czytania gotowych zapisów.
+
+### 7.1. Ból jest doświadczeniem osoby
+
+Międzynarodowe Towarzystwo Badania Bólu (IASP) w definicji z 2020 r. opisuje ból jako nieprzyjemne doświadczenie czuciowe i emocjonalne związane z rzeczywistym lub potencjalnym uszkodzeniem tkanek bądź przypominające takie doświadczenie. W objaśnieniach podkreśla indywidualny charakter tego doświadczenia, znaczenie czynników biologicznych, psychologicznych i społecznych oraz odrębność bólu od nocycepcji. Wypowiedź osoby o bólu zasługuje na szacunek. Niemożność przekazania opisu słowami nie dowodzi nieobecności bólu.
+
+Te rozróżnienia są ważne m.in. dla ortopedii i reumatologii. Ból może stanowić ważną część obrazu klinicznego i wpływać na to, jakie czynności człowiek podejmuje, jak uczestniczy w życiu zawodowym lub rodzinnym i jak odpoczywa. Jednak pojedyncza informacja o natężeniu bólu nie wystarcza do wyznaczenia zakresu uszkodzeń tkanek ani postawienia rozpoznania. Nie jest też odrębnym dowodem, że osoba otrzymała skuteczną lub nieskuteczną terapię.
+
+Nieprawidłowy byłby sposób rozumowania, według którego na podstawie spokojnego wyglądu człowieka można orzec, że doświadcza on niewielkiego bólu. Różnice w komunikowaniu potrzeb, języku, możliwościach wypowiedzi czy sposobie prezentowania trudności nie upoważniają do kwestionowania doświadczenia osoby. Korzystanie z raportów wymaga uwzględnienia źródła i ograniczeń odczytu. Jeśli dana osoba opisuje brak możliwości wykonania konkretnego zadania, nie należy bez dalszego uzasadnienia utożsamiać tego ze stopniem natężenia bólu.
+
+### 7.2. Trzy wymiary, których nie wolno utożsamiać
+
+Projekt PROMIS (Patient-Reported Outcomes Measurement Information System) opisuje odrębne dziedziny wyników zgłaszanych przez osoby, m.in. pain intensity, pain interference i physical function [9]. Termin *pain intensity* odnosi się do natężenia odczuwanego bólu, *pain interference* — do jego wpływu na różne aspekty codziennego życia, a *physical function* opisuje obszar sprawności funkcjonalnej zgodnie z konkretnym narzędziem. Nie są to trzy jednostki tej samej wielkości. Różnice między nimi mogą być informacyjne i warto ich nie ukrywać przez jedno uśrednione podsumowanie.
+
+W narzędziach opartych na samoopisie trzeba zachować informację o tym, czego dotyczy odpowiedź oraz jaki jest okres odniesienia. Odpowiedź o aktualnym natężeniu bólu może różnić się od opisu poprzedniego tygodnia, gdy osoba podejmowała inne czynności. To nie jest automatycznie sprzeczność. Skala 0–10 bez nazwy rodzaju wielkości i okresu nie daje wystarczających danych do porównania.
+
+| Wielkość | Pytanie, na które odpowiada w dokumentacji | Ograniczenie |
+|---|---|---|
+| Natężenie bólu | Jak silne jest zgłaszane doświadczenie w określonym czasie? | Nie opisuje samodzielnie wszystkich ograniczeń funkcjonalnych. |
+| Wpływ bólu na aktywność | W jakiej mierze według osoby ból przeszkadza w ważnych działaniach? | Nie wyznacza rodzaju choroby. |
+| Funkcjonowanie fizyczne | Jak osoba opisuje możliwość wykonania działań, których dotyczy narzędzie? | Może zależeć od czynników różnych od samego bólu. |
+| Faktycznie wykonana aktywność | Co, według zapisu, wykonano w danej sytuacji? | Nie dowodzi maksymalnej zdolności ani nie wyklucza cierpienia. |
+
+W praktyce szczegóły pomiaru mają znaczenie: HealthMeasures opisuje różnice pomiędzy narzędziami, wersjami, dziedzinami i respondentami [10]. Nie wystarczy, że dwa raporty używają słowa „ból”, aby były równoważne. W tym warsztacie nie kopiujemy pytań, instrukcji scoringowych ani chronionych formularzy PROMIS. Wszystkie skale i karty w przykładach są wymyślone do celów rozróżnienia pojęć, nie pochodzą z narzędzi klinicznych.
+
+### 7.3. Kontekst aktywności i wsparcie
+
+Dwie osoby mogą zgłaszać to samo natężenie bólu, a jednocześnie różny wpływ bólu na codzienne zadania. Funkcjonowanie zależy między innymi od wymagań otoczenia i dostępnego wsparcia. Osoba, która może korzystać z ułatwień w otoczeniu, może wykonać pewne zadanie mimo niezmienionego natężenia bólu. Z drugiej strony brak podejmowania działania może oznaczać, że nie było ono potrzebne, dostępne lub bezpieczne. Nie zawsze wynika z niemożności jego wykonania.
+
+W dokumentacji edukacyjnej warto zachować informację o rodzaju aktywności, warunkach i poziomie pomocy. W ten sposób odróżniamy pytania o to, co człowiek rzeczywiście robi, co deklaruje jako możliwe i jak odczuwa trudności. Zmiana otoczenia może przynieść zmianę sposobu funkcjonowania, ale nie jest automatycznie dowodem zmiany choroby. 
+   
+Może się zdarzyć, że w tradycyjnym języku cierpienie interpretuje się poprzez obraz nierównowagi lub inne znaczenie kulturowe. Opis taki nie jest dowodem klinicznym i nie powinien zastępować relacji osoby, profesjonalnej oceny albo pomiaru z jasno zdefiniowanym zakresem. Szacunek dla przekonań nie wymaga potwierdzania niezweryfikowanej przyczyny.
+
+### 7.4. 🧪 Przykład rozwiązany: fikcyjna dokumentacja O-32
+
+Dwie karty syntetyczne opisują wyłącznie wyniki wymyślonych dokumentów. Używamy skali modelowej I od 0 do 10 oznaczającej zgłaszane natężenie, oraz skali modelowej W od 0 do 10 oznaczającej zgłaszany wpływ bólu na wykonanie wybranego zadania. Większa liczba oznacza większe natężenie w I i większe utrudnienie w W. Te symbole i skale nie służą ocenie zdrowia. Przygotowano je wyłącznie do odczytu danych.
+
+| Karta | Okres | I | W | Kontekst z dokumentacji |
+|---|---|---:|---:|---|
+| O-01 | Dzień 1–7 | 5 | 7 | Wykonywano zwykłe zadanie bez pomocy. |
+| O-01 | Dzień 8–14 | 5 | 3 | W zadaniu dostępna była pomoc organizacyjna. |
+| O-02 | Dzień 1–7 | 6 | 4 | Osoba próbowała wykonać modelowe zadanie. |
+| O-02 | Dzień 8–14 | 3 | brak danych | Zadania nie wykonywano w tym okresie. |
+
+O-01: zgłaszane natężenie I nie zmieniło się, a zgłaszane utrudnienie W zmalało z 7 do 3. Mamy także informację, że zmienił się kontekst zadania. Nie wolno przypisać całej różnicy wyłącznie interwencji, której skuteczności tu nie badano. Nie wolno także stwierdzić, że skoro I nie uległo zmianie, sytuacja człowieka na pewno jest identyczna. W fikcyjnych zapisach W i warunki zmieniły się.
+
+O-02: I różni się pomiędzy okresami o 3 jednostki skali dydaktycznej; dla W w drugim okresie brak danych. Nie wpisujemy W = 0 jako domyślnej odpowiedzi, gdyż nie znamy deklarowanego wpływu w tym okresie. Fakt, że zadania nie wykonywano, nie dowodzi braku utrudnienia. Nie ustalamy przyczyny spadku I ani nie oceniamy ogólnej poprawy. W rzeczywistej opiece nowa utrata możliwości wykonywania ważnych czynności lub inne alarmowe zmiany wymagają właściwego rozpatrzenia, bez samodzielnego testowania.
+
+**Wzorcowa nota:** „O-01: I = 5 w obu okresach, W = 7 i 3, zmieniono warunki wsparcia. O-02: I = 6 i 3, dla W w drugim okresie brak danych, zadanie nie było wykonywane. Nie można utożsamić tych zmian z rozpoznaniem, poprawą każdego obszaru funkcji ani wykazaną skutecznością terapii”.
+
+### 7.5. 🧭 Schemat odczytu zapisów
+
+```mermaid
+flowchart TD
+    A["Fikcyjna karta zgłaszanej trudności"] --> B["Ustal dziedzinę i znaczenie skali"]
+    B --> C["Okres, aktywność i warunki"]
+    C --> D{"Czy porównanie jest adekwatne?"}
+    D -->|Nie lub brak danych| E["Nazwij różnicę lub brak"]
+    D -->|Tak| F["Opisz zmianę w tej dziedzinie"]
+    E --> G["Zestaw informację do właściwej oceny"]
+    F --> G
+    G --> H["Bez przypisywania mechanizmu lub diagnozy"]
+```
+
+**Opis tekstowy:** ustal dziedzinę, znaczenie skali i okres odniesienia, odnotuj rodzaj aktywności i warunki. Jeśli brakuje informacji albo pomiary dotyczą innych wielkości, opisz ograniczenie. Przy adekwatnym porównaniu podaj zmianę wyłącznie w danej dziedzinie. Właściwy zespół ocenia znaczenie kliniczne; diagram nie jest narzędziem diagnostycznym.
+
+### 7.6. Sześć zadań samodzielnych i klucz ✅
+
+1. **Ta sama liczba:** w dwóch dokumentach I = 6. W pierwszym W = 2, w drugim W = 8. Czy przebieg funkcjonowania musi być taki sam? Wyjaśnij.
+2. **Inne okresy:** pierwsze I dotyczy chwili rozmowy, drugie ostatnich siedmiu dni. Dlaczego arytmetyczna różnica nie opisuje automatycznie zmiany?
+3. **Brak zadania:** dokument nie zawiera oceny wpływu bólu na czynność, ponieważ w tym tygodniu jej nie wykonywano. Zapisz poprawny status.
+4. **Warunki pomocy:** przy I = 5 w obu tygodniach zapisano mniej utrudnień w tygodniu z pomocą. Wskaż dopuszczalny wniosek i dwie rzeczy, których nie dowiedziono.
+5. **Obserwator i osoba:** świadek uważa, że człowiek „nie wygląda na cierpiącego”, a w fikcyjnym raporcie widnieje zgłaszane natężenie 7. Jak nie pomylić źródeł i doświadczenia?
+6. **Przekaz:** utwórz krótkie porównanie kart O-01 i O-02; wskaż brak i kontekst, bez wnioskowania o leczeniu.
+
+**Klucz:** 1. Nie; natężenie i utrudnienie to odrębne dziedziny, więc identyczna wartość I nie gwarantuje identycznego W. 2. Pomiary dotyczą odmiennych okresów i mogą opisywać odmienne doświadczenia. Potrzebujemy porównywalnego kontekstu. 3. Brak danych, odnotować niepodjęcie czynności; nie wnioskować o zerowym utrudnieniu. 4. Opisać zmniejszenie zgłaszanego wpływu i zmianę wsparcia; nie dowiedziono przyczyny zmiany ani poprawy choroby lub pełnej funkcji. 5. Oddzielić relację obserwatora od zgłoszonego doświadczenia, nie zaprzeczać bólowi na podstawie wyglądu. 6. Poprawna nota zawiera obie dziedziny, okoliczność pomocy i brak danych W dla drugiego okresu O-02, bez przypisania etiologii lub działania terapii.
+
+Rubryka formacyjna 12 pkt: każde zadanie 0–2 pkt, dwa za odpowiednią interpretację i wskazanie ograniczenia, jeden za częściowy opis, zero za zasadniczy błąd lub nieuprawnioną diagnozę. Nie zmienia zasad oceniania kursu. Oceniamy wyłącznie fikcyjną dokumentację, nie stan zdrowia uczestników.
+
+### 🌍 Źródła i media pogłębienia
+
+8. IASP, [Terminology — Pain definitions](https://www.iasp-pain.org/resources/terminology/?Section=Pain_Definitions), aktualizowane źródło towarzystwa naukowego, w szczególności definicja bólu z 2020 r. i jej objaśnienia.
+9. HealthMeasures, [PROMIS Domains](https://healthmeasures.net/promis-basics/promis-domains/), wyjaśnienia odrębnych dziedzin pomiaru, w tym Pain Intensity, Pain Interference oraz Physical Function. Źródło instytucjonalne, język angielski.
+10. HealthMeasures, [Differences Between Measures](https://healthmeasures.net/select-measures/differences-between-measures/), materiał przygotowujący do porównania właściwości i wersji narzędzi, nie instrukcja stosowania ich przez kursanta.
+11. zespół OMERACT Myositis Working Group, [Reliability and Validity of PROMIS Physical Function, Pain Interference, and Fatigue](https://pmc.ncbi.nlm.nih.gov/articles/PMC10354786/), międzynarodowe badanie z 2023 r. dotyczące właściwości pomiarowych odrębnych dziedzin w konkretnej populacji. Nie wyciągamy z niego wniosków o leczeniu ani o innych grupach.
+12. HealthMeasures, USA, YouTube, [HealthMeasures Scoring Service – Scoring PROMIS and Neuro-QoL Measures](https://www.youtube.com/watch?v=d11SXxfvKu0), 24.08.2016, edukacyjny opis sposobu uwzględniania różnych odpowiedzi, w tym braków i kategorii nieadekwatnych. Służy wyłącznie jako kontekst metodologiczny, nie jako polecenie wysyłania danych lub korzystania z narzędzia.
+13. IASP, międzynarodowy zespół, [Revised Definition of Pain — informacja o zmianie definicji](https://www.iasp-pain.org/wp-content/uploads/2022/04/revised-definition-flysheet_R2-1-1-1.pdf), materiał dla osób uczących się o znaczeniu doświadczenia oraz jego wpływie na funkcjonowanie.
+
+Strony i dostępne opisy sprawdzono 25.12.2026. Multimedia tylko jako odnośniki; nie weryfikowano pełnego odsłuchu ani napisów i nie kopiowano formularzy ani nagrań. Nie dodano przypadkowych zasobów z niepotwierdzonych regionów i języków. Wymagana niezależna recenzja kliniczna i metodologiczna.
+
+**Podsumowanie:** ten sam wynik natężenia bólu i ten sam wynik funkcjonowania nie są tym samym twierdzeniem. Rzetelna dokumentacja zachowuje dziedzinę, okres, źródło i warunki odpowiedzi, a brak informacji pozostawia brakiem. Umożliwia to odpowiedzialny przekaz właściwym specjalistom bez diagnozowania i bez pomijania doświadczenia osoby.
