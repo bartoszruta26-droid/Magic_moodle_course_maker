@@ -1,0 +1,71 @@
+::NATU_116_01_01::K w modelu oznacza? {
+=potwierdzenie właściwej osoby odpowiedzialnej#Dotyczy zakresu i wersji.
+~zgodę uczestnika#To pole O.
+~wykonanie zadania#Wykonanie jest osobne.
+}
+
+::NATU_116_01_02::O odnosi się do? {
+=aktualnej decyzji osoby dla konkretnego zakresu#Dawna zgoda nie zastępuje nowej.
+~samego dostarczenia pliku#To informacja o transmisji.
+~kwalifikacji zawodowej#Zgoda nie nadaje kompetencji.
+}
+
+::NATU_116_01_03::Potwierdzenie S wymaga? {
+=sprawdzenia zrozumienia aktualnej wersji#Dostarczenie nie jest zrozumieniem.
+~wysłania pliku bez odpowiedzi#Nie dowodzi zrozumienia.
+~zmiany decyzji klinicznej#Nie należy tego robić.
+}
+
+::NATU_116_01_04::Ile pól T znajduje się w początkowej tabeli? {
+=14#Sumuje się sześć kart.
+~18#Nie wszystkie pola potwierdzono.
+~6#To liczba kart.
+}
+
+::NATU_116_01_05::Ile początkowych kart ma komplet trzech T? {
+=2#P1 oraz P5.
+~4#To liczba po aktualizacji.
+~5#Nie można pominąć braków ani odmowy.
+}
+
+::NATU_116_01_06::Po aktualizacji liczba pól T wynosi? {
+=16#Potwierdzono O P2 i S P6.
+~18#P3 i P4 pozostają niezamknięte.
+~14#To poprzednia liczba.
+}
+
+::NATU_116_01_07::Po dwóch aktualizacjach zamkniętych jest? {
+=4 z 6 kart#P1, P2, P5 i P6.
+~6 z 6 kart#Dwa ograniczenia nadal istnieją.
+~2 z 6 kart#To stan przed aktualizacją.
+}
+
+::NATU_116_01_08::Status P4 po aktualizacji jest? {
+=odmowa lub wycofana zgoda bez zmiany#Należy uszanować decyzję.
+~zgoda przez analogię#Nie można domniemywać zgody.
+~wykonanie zakończone#Brak takiej informacji.
+}
+
+::NATU_116_01_09::Poprawienie literówki bez zmiany zakresu jest? {
+=korektą organizacyjną z odnotowanym powiązaniem wersji#Nie jest nową decyzją kliniczną.
+~nowym zabiegiem#Zakres się nie zmienił.
+~automatycznym przyznaniem kwalifikacji#Dokument nie nadaje uprawnień.
+}
+
+::NATU_116_01_10::Samodzielne dopisanie czynności klinicznej przez organizatora wymaga? {
+=wyjaśnienia przez właściwą osobę przed działaniem#Nie wolno wykonywać nieuzgodnionej czynności.
+~wykonania po otrzymaniu pliku#Otrzymanie nie jest kwalifikacją.
+~pominięcia aktualnej zgody#Autonomia pozostaje ważna.
+}
+
+::NATU_116_01_11::Przy ciężkim nagłym zagrożeniu w rzeczywistości należy? {
+=uzyskać natychmiastową pomoc#Nie czekamy na komplet formularza.
+~uzupełnić wszystkie rubryki przed pomocą#Może to opóźnić pomoc.
+~wykonać test ruchowy dla pewności#To wykracza poza ćwiczenie.
+}
+
+::NATU_116_01_12::Potwierdzenie wszystkich trzech pól oznacza w tym modelu? {
+=zamknięcie dokumentacyjne nie wykonanie#Stan wykonania zapisuje się osobno.
+~potwierdzoną skuteczność terapii#Nie mamy takiego wyniku.
+~prawo do wykonywania zawodu#Model nie nadaje kwalifikacji.
+}
