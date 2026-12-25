@@ -201,6 +201,157 @@ Przed pionizacją i próbami chodu należy ustalić, czy pacjent może bezpieczn
 
 Nie należy zakładać, że pacjent może chodzić samodzielnie tylko dlatego, że przyszedł do gabinetu. Stan może zmieniać się w ciągu dnia, a choroba, leki i zmęczenie mogą zwiększać ryzyko.
 
+#### 4.3.1. 🛡️ Pełny warsztat: ryzyko upadku, warunki badania i zakres udokumentowanej mobilności
+
+**Cel operacyjny:** po ukończeniu lekcji uczestnik potrafi odróżnić informację o wcześniejszych upadkach od bieżącej możliwości bezpiecznego uczestnictwa w badaniu neurologicznym, rozpoznać ograniczenia środowiska i dostępności wsparcia oraz sporządzić precyzyjne, nieobciążające osoby przekazanie do zespołu. Nie ustala samodzielnie sprawności, rozpoznania ani planu postępowania.
+
+**Czas pracy:** 60–80 minut. Materiały: papier, ołówek, karta umownych pomieszczeń i fikcyjna dokumentacja z przykładów niżej. Nie potrzeba sprzętu medycznego ani realnego stanowiska badania. Nie prosimy nikogo o wstawanie, chodzenie z zamkniętymi oczami, utrzymywanie równowagi, zmianę pozycji, wykonywanie transferów, odstawienie pomocy ortopedycznej czy prowokowanie objawów. Nie wykonujemy próby ortostatycznej, próby chodu, testów sprawności ani rehabilitacji. Nie przeprowadzamy rzeczywistej oceny ryzyka upadku. W tym warsztacie każda ocena dotyczy wyłącznie czytania i porządkowania wymyślonych danych.
+
+W badaniu neurologicznym troska o jakość wyniku i troska o bezpieczeństwo są ze sobą powiązane. Osoba może zgłaszać utratę równowagi, ból, zawroty głowy lub osłabienie. Przestrzeń może być niewystarczająca, ścieżka przejścia zastawiona, a plan pomocy niewyjaśniony. Nawet przy znajomości określonej próby uczestnik nie może uznać, że wykona ją bezpiecznie bez uwzględnienia tych informacji. Niepełny wynik uzyskany w bezpiecznych warunkach można opisać uczciwie; wymuszanie pełnej karty kosztem zdrowia osoby jest niedopuszczalne.
+
+##### 📚 A. Ryzyko upadku, wykonanie zadania i potrzeba wsparcia
+
+Upadek jest zdarzeniem, które zależy od wielu czynników. Nie jest synonimem choroby neurologicznej, chociaż zaburzenia ruchu, czucia, koordynacji i świadomości mogą zwiększać ryzyko. Znaczenie mają również stan narządu ruchu, wzrok, stan ogólny, leki, obciążenie środowiskowe, historia poprzednich zdarzeń i dostępność pomocy. WHO opisuje zapobieganie upadkom jako zagadnienie wieloaspektowe, związane zarówno ze stanem osoby, jak i warunkami otoczenia [UP-1]. Polski portal pacjent.gov.pl wskazuje zróżnicowane czynniki związane z upadkami w starszym wieku [UP-2]. Informacje te pomagają zrozumieć problem, ale nie są podstawą do samodzielnego przewidywania upadku.
+
+Kluczowe jest odróżnienie czterech pytań:
+
+1. **Historia:** czy osoba zgłasza wcześniejsze upadki, potknięcia, poczucie niestabilności lub obawy?
+2. **Mobilność w określonym kontekście:** czy odnotowano samodzielność, używanie pomocy, potrzebę wsparcia albo niewykonanie pewnej czynności?
+3. **Bieżące bezpieczeństwo:** czy aktualny stan, przestrzeń, zgoda, sprzęt i dostępność właściwej pomocy pozwalają uprawnionemu zespołowi rozważyć planowany zakres?
+4. **Przewidywanie kliniczne i plan postępowania:** jakie czynniki wymagają oceny i jakie działania są uzasadnione? To zadanie osób odpowiednio przeszkolonych i uprawnionych, poza zakresem papierowego ćwiczenia.
+
+Nie można na podstawie historii samodzielnie rozstrzygnąć, co osoba bezpiecznie wykona dziś. Brak upadku w poprzednim roku nie oznacza braku zagrożenia obecnie. Zgłoszenie kilku upadków nie mówi, jaki mechanizm je spowodował ani że osoba nie może samodzielnie wykonać żadnej czynności. Również wypowiedź „boję się upadku” jest ważną informacją niezależnie od historii zdarzeń. Nie należy traktować jej automatycznie jako zaburzenia lękowego lub niechęci do współpracy. Obawa może wpływać na udział w badaniu i jest powodem do rozmowy, a nie presji.
+
+NICE w wytycznych NG249 z 29 kwietnia 2025 r., dotyczących starszych osób i osób od 50. roku życia o podwyższonym ryzyku, odradza traktowanie narzędzi przewidywania ryzyka jako sposobu ustalania indywidualnej szansy upadku [UP-3]. Dokument zwraca uwagę na szczegółową ocenę czynników, które mogą różnić się między osobami. Program CDC STEADI wykorzystuje odrębne etapy identyfikowania osób wymagających uwagi, oceny czynników i odpowiednich działań [UP-4]. Oba zasoby dotyczą odpowiednich kontekstów klinicznych i populacji. Nie kopiujemy ich automatycznie do wszystkich badań neurologicznych ani nie tworzymy własnej skali upadków. W warsztacie liczymy wyłącznie kompletność fikcyjnych zapisów, nigdy indywidualne ryzyko.
+
+##### 🗂️ B. Warstwy informacji i typowe błędy dokumentacji
+
+Przy opisie mobilności dużą rolę odgrywa zakres. Zdanie „samodzielnie porusza się w domu” i zdanie „w gabinecie wymaga pomocy przy zmianie pozycji” mogą być równocześnie prawdziwe, ale dotyczą różnych miejsc, chwil i sytuacji. Nie wolno ich automatycznie uznać za sprzeczne, jeśli nie wiadomo, w jakich warunkach powstały. Możliwe jest również pogorszenie lub poprawa między zapisami. Rozróżnienie tych możliwości wymaga danych, a nie oceny charakteru osoby.
+
+| Informacja | Co należy zachować? | Czego nie wynika z niej automatycznie? |
+| --- | --- | --- |
+| Upadek w przeszłości | Przybliżoną datę, kto go opisuje, okoliczności i to, czy relacja jest kompletna | Przyczyna zdarzenia ani dzisiejsza zdolność do wykonania próby |
+| Brak upadków według rozmówcy | Zakres czasu i źródło wiadomości | Brak wszystkich zagrożeń |
+| Wcześniejsza samodzielność | Czas, miejsce, użycie pomocy i sposób ustalenia | Niezmienność stanu w innej przestrzeni lub po nowym zdarzeniu |
+| Obawa przed upadkiem | Wypowiedź osoby i jej wpływ na chęć udziału | Brak współpracy, przesadę lub rozpoznanie psychiczne |
+| Plan pomocy | Uzgodniony zakres i rzeczywista dostępność wsparcia | Że pomoc faktycznie była obecna albo że dowolny transfer jest możliwy |
+| Próba niewykonana | Fakt niewykonania i przyczynę, jeśli znana | Wynik ujemny lub prawidłowy |
+| Wcześniejszy wynik oceny | Nazwę użytego narzędzia, datę, zakres i warunki | Że wszystkie aktualne okoliczności są odpowiednie |
+
+**Wynik funkcjonalny a warunki:** w neurologii zależność między zdolnością wykonania pewnego działania i obrazem klinicznym jest złożona. Dwie osoby mogą wykonać podobne zadanie z różnym zakresem wsparcia, a ta sama osoba może reagować odmiennie w zależności od bólu, męczliwości i otoczenia. Dlatego nie wolno utożsamiać zapisu „wykonano z pomocą” z zapisem „wykonano samodzielnie”. Nie wolno też usunąć pomocy po to, aby sprawdzić, jaki byłby wynik bez niej. W tym warsztacie nie próbujemy tego ustalać.
+
+**Brak danych:** gdy starszy wpis mówi „bez upadków w ciągu ostatnich 12 miesięcy”, a bieżący nie odnotowuje historii od poprzedniej wizyty, nie mamy automatycznie aktualnego potwierdzenia. W dokumentacji należy zachować starszy wynik z datą i zapisać „bieżąca historia nieustalona”. Podobnie gdy nie znaleziono wpisu o pomocy, nie przypisuje się statusu samodzielności. Brak programu transferu nie oznacza, że transfer jest przeciwwskazany klinicznie w każdych warunkach; oznacza brak podstaw do realizacji danej czynności zgodnie z oczekiwanym bezpieczeństwem przez uczestnika.
+
+##### 🏠 C. Papierowy model pomieszczenia
+
+Narysuj prostokąt oznaczający fikcyjny gabinet. Wstaw do niego cztery pola:
+
+- K — krzesło opisane na karcie wyposażenia.
+- W — umowne miejsce początkowego oczekiwania.
+- D — drzwi.
+- P — pole pomocy zespołowej.
+
+Nie umieszczaj rzeczywistych osób ani przedmiotów. Na rysunku możesz oznaczyć symbole: „?” (brak potwierdzenia warunków), „Z” (potwierdzona przeszkoda), „U” (warunek ustalony). Nie rysuj toru przemieszczania osoby ani techniki asekuracji. Zadaniem jest jedynie wskazanie informacji potrzebnych do bezpiecznej organizacji opieki.
+
+| Model | Karta pomieszczenia | Co odnotować przed rutynową oceną? |
+| --- | --- | --- |
+| G1 | Drzwi i przestrzeń wokół W według opisu wolne od przeszkód; plan wsparcia nieznany | Warunki przestrzeni opisane, dostępność potrzebnej pomocy niepotwierdzona |
+| G2 | W opisie kabel na podłodze; wpis o konieczności pomocy; brak informacji czy pomoc dostępna | Dwie odrębne kwestie wymagające rozwiązania przez zespół |
+| G3 | Warunki pomieszczenia potwierdzone; osoba zgłasza nowe, silne zawroty głowy | Zmiana stanu ma znaczenie niezależnie od wyposażenia |
+| G4 | Starsza fotografia gabinetu sugeruje przestrzeń wolną, bieżącej kontroli nie odnotowano | Nie przypisywać dawnemu obrazowi statusu aktualnej weryfikacji |
+
+Zastanów się, jak różnią się źródła wiedzy. W G1 opis gabinetu dotyczy przestrzeni, a nie możliwości osoby. W G2 występuje jednocześnie przeszkoda środowiskowa i niepotwierdzona dostępność pomocy. Nie sumujemy ich jako punktów klinicznego ryzyka. W G3 środowisko może być przygotowane, ale nie zastępuje bieżącej oceny stanu zdrowia. W G4 fotografia nie jest aktualnym dowodem gotowości. Żaden model nie pozwala udzielić zgody na samodzielny transfer lub próbę chodu.
+
+Podobną zasadę odnoszenia oceny do rzeczywistych warunków opisują zasoby WHO i CDC dotyczące bezpieczeństwa otoczenia [UP-1, UP-4]. Zadanie jest jednak uproszczonym modelem dokumentacyjnym, nie oceną infrastruktury, adaptacji mieszkania ani bezpieczeństwa konkretnego sprzętu. O faktycznej dostępności pomieszczeń i organizacji wsparcia decyduje odpowiedzialny zespół, nie uczestnik na podstawie papierowego planu.
+
+##### 📋 D. Kolejność postępowania organizacyjnego
+
+1. **Sprawdź, czy podano nowe pogorszenie.** Jeżeli w fikcyjnej karcie opisano nagłą zmianę świadomości, gwałtowne osłabienie lub inne alarmujące objawy, przerwij planową część ćwiczenia i uruchom ustaloną ścieżkę zgłoszenia. W realnym nagłym zagrożeniu w Polsce wzywa się właściwą pomoc pod numerem 112 lub 999 [UP-5]. Nie opóźniaj jej, by zakończyć tabelę.
+2. **Ustal cel badania.** Jaką informację chce zebrać zespół? Nie wykonuje się zadania jedynie po to, by nie pozostawić pustego pola.
+3. **Odczytaj historię i aktualny opis.** Zapisz kto, kiedy i w jakich okolicznościach opisał mobilność, upadek, obawę lub użycie pomocy. Zwróć uwagę na różnice zakresu.
+4. **Oddziel stan osoby od środowiska.** W karcie zapisz przeszkody, aktualność kontroli przestrzeni oraz ustalenia dotyczące wsparcia. Nie zakładaj, że gotowe pomieszczenie oznacza gotowość osoby.
+5. **Rozróżnij plan od realizacji.** Jeśli plan zakłada pomoc, a pomoc nie jest potwierdzona, odnotuj brak. Niewykonanie fizycznej próby w tym kontekście nie jest ujemnym wynikiem.
+6. **Przekaż informacje osobie uprawnionej.** Nie ustalaj samodzielnie techniki, pozycji, transferu, ograniczania ruchu ani programu treningowego. Decyzję o zakresie badania podejmuje właściwy zespół w porozumieniu z osobą.
+7. **Odnotuj rezultat dokumentacyjny.** Zapisuj tylko fakty. Jeżeli dana próba jest niewykonana lub status nieustalony, pozostaw odpowiednią adnotację. W realnej dokumentacji przestrzegaj zasad poufności i lokalnego dostępu.
+
+```mermaid
+flowchart TD
+ A["Odczytaj cel badania i aktualne okoliczności"] --> B{"Nagłe pogorszenie lub uraz wymagający pilnej oceny?"}
+ B -->|Tak| C["Przerwij planową ocenę i zgłoś pilnie"]
+ B -->|Nie podano| D["Rozdziel historię upadków, mobilność, środowisko i pomoc"]
+ D --> E{"Czy potrzebne dane i warunki potwierdzono?"}
+ E -->|Nie| F["Wstrzymaj niebezpieczną część; przekaż braki"]
+ E -->|Tak| G["Zespół ustala bezpieczny zakres oceny"]
+ C --> H["Zapisz fakty, ograniczenia i następny krok"]
+ F --> H
+ G --> H
+ H --> I["Nie myl braku próby z wynikiem prawidłowym"]
+```
+
+**Tekst alternatywny:** zacznij od aktualnego celu badania i informacji o stanie osoby. Gdy opisano nagłe pogorszenie lub uraz wymagający pilnej oceny, przerwij planową część i zgłoś pilnie. W innych sytuacjach rozdziel historię upadków, mobilność, środowisko i dostępność pomocy. Jeśli warunki nie są potwierdzone, wstrzymaj niebezpieczną część i przekaż ograniczenia. Jeśli są potwierdzone, właściwy zespół nadal ustala zakres oceny. W zapisie zachowaj fakty, brak danych i następny krok. Nie zamieniaj próby niewykonanej na wynik prawidłowy.
+
+##### 🧩 E. Pięć przykładów rozwiązanych
+
+**P1 — starszy zapis i bieżąca zmiana.** W karcie F11 odnotowano w marcu „samodzielnie w domu, używa własnej pomocy przy wyjściach”; w bieżącym wpisie pojawia się „dzisiaj prosi o wsparcie przed zmianą pozycji”. Nie można stwierdzić, że osoba celowo ogranicza działanie albo przeczy wcześniejszej relacji. Obie wiadomości zachowujemy z datami i kontekstem. Zespół ocenia aktualny zakres możliwości; uczestnik nie poleca prób bez pomocy.
+
+**P2 — brak upadku, niepewne otoczenie.** F12 opisuje brak upadków według rozmówcy w poprzednim roku. W fikcyjnej karcie pomieszczenia jest niepotwierdzony stan przestrzeni i nieuzgodniony sposób wsparcia. Historia nie daje podstaw do wykonania planowanej próby. Przekazanie: „Osoba zgłasza brak upadków w ostatnim roku; bieżące warunki stanowiska i plan potrzebnej pomocy nie zostały potwierdzone. Proszę zespół o ich wyjaśnienie”.
+
+**P3 — pomiar i pomoc.** Dwie fikcyjne karty zawierają to samo słowo „doszedł”, ale pierwsza dopowiada „samodzielnie”, druga „z pomocą personelu”. Nie są to identyczne warunki wykonania. Nie przypisujemy zdolności samodzielnego chodu osobie z drugiej karty. Nie obliczamy wielkości osłabienia na podstawie samego słowa „pomoc”.
+
+**P4 — brak wyniku.** F14: „próby równowagi nie przeprowadzono; osoba zgłosiła obawę przed upadkiem”. Prawidłowy zapis zawiera brak próby i zgłoszoną obawę. Nie wpisuje się „równowaga prawidłowa”, „test ujemny” ani „brak współpracy”. Wniosek o sprawności lub etiologii nie jest możliwy z tej karty. Odmowa lub ograniczenie udziału wymaga szacunku, a nie presji.
+
+**P5 — nieprawidłowy priorytet.** W scence F15 środowisko oznaczono jako przygotowane, lecz pojawiły się nagłe trudności w mówieniu i nowe osłabienie. Nie rozpoczynamy planowanej próby równowagi, by „sprawdzić rozmiar problemu”. Najpierw zgłoszenie pilne: „Nowa trudność mówienia i osłabienie, obecnie; wcześniejsze badanie funkcjonalne nie przedstawia aktualnego stanu. Planową próbę wstrzymano”. W realnym nagłym zagrożeniu wzywa się pomoc. Nie stawiamy rozpoznania ani nie podajemy leczenia.
+
+##### 📝 F. Samodzielna praktyka
+
+Pracuj w parze, przyjmując rolę osoby czytającej opis i osoby przyjmującej przekazanie. Współuczestnik nie odgrywa chodu, zaburzenia równowagi, omdlenia ani transferu. Każdy czyta wyłącznie treść kart. Na osobnej kartce przygotuj pola: „fakt / czas i źródło / warunki / status próby / dalsze przekazanie”.
+
+| Karta | Fikcyjna sytuacja | Zadanie |
+| --- | --- | --- |
+| T1 | Wpis z marca: brak upadków od roku. Wizyta w grudniu: brak aktualnej relacji o upadkach. | Czy grudniowa historia jest potwierdzona? |
+| T2 | Karta pokoju: przestrzeń wolna. Osoba zgłasza nowe zawroty głowy. | Czy warunki pokoju wystarczają do oceny gotowości? |
+| T3 | Wpis A: wykonanie z pomocą; wpis B: wykonanie samodzielnie. | Czy warunki są jednakowe? |
+| T4 | Próby nie przeprowadzono, powodu nie podano. | Jak oznaczysz wynik i przyczynę? |
+| T5 | W planie podano obecność wsparcia, w opisie realizacji brak potwierdzenia. | Czy plan dowodzi dostępności pomocy? |
+| T6 | Aktualnie pojawia się nagłe pogorszenie świadomości; karta mobilności niewypełniona. | Jakie działanie w scence i jaką informację przekazać najpierw? |
+
+Dodatkowo rozważ kartę z trzema niezależnymi polami organizacyjnymi: historia upadków — wpis znany, aktualne warunki gabinetu — nieustalone, plan pomocy — wpis znany. W modelu 2 z 3 pól mają określoną treść, lecz żadne obliczenie tej proporcji nie pozwala przewidzieć ryzyka klinicznego. Wyjaśnij różnicę między kompletnością dokumentacji, potwierdzeniem gotowości i prawdopodobieństwem upadku.
+
+##### ✅ G. Klucz i rubryka
+
+1. T1: nie. Starszy wpis odnosi się do czasu poprzedzającego marzec; grudniowa historia pozostaje nieodnotowana. Nie wpisujemy ponownie odpowiedzi ze starej karty jako aktualnej relacji.
+2. T2: nie. Przestrzeń jest jednym z warunków, a nowa dolegliwość wymaga odrębnej oceny uprawnionego personelu. Nie prowokujemy dalszych objawów.
+3. T3: nie. Realizacja ze wsparciem i samodzielna to odrębne konteksty; zachowujemy oba opisy, bez ilościowej interpretacji różnicy.
+4. T4: „próba nieprzeprowadzona, wynik niedostępny, przyczyna nieustalona”. Nie wpisujemy przyczyny z domysłu.
+5. T5: nie. Plan nie jest dowodem realizacji; status pomocy należy wyjaśnić przed niebezpieczną częścią.
+6. T6: zatrzymanie planowej scenki i pilne przekazanie nowej zmiany kompetentnemu zespołowi. Nie czekać na uzupełnienie karty mobilności. W realnym nagłym zagrożeniu wezwać pomoc.
+
+**Rubryka (12 pkt):** 2 pkt za każdą kartę (1 za poprawny status lub działanie, 1 za uzasadnienie i zachowanie właściwego zakresu). Proponowane zaliczenie dydaktyczne 10/12. Błędy krytyczne obejmują proponowanie niebezpiecznych prób ruchowych na rzeczywistej osobie, usuwanie wsparcia w celu wykonania testu, opóźnienie pilnej pomocy, przypisanie rozpoznania, wymuszanie udziału lub nadanie fikcyjnemu rachunkowi statusu klinicznej oceny. Każdy taki błąd wymaga omówienia i ponownej próby bez względu na punktację. Zaliczenie nie jest kwalifikacją zawodową.
+
+##### 🌍 H. Literatura i międzynarodowe materiały dodatkowe
+
+- **[UP-1] WHO**, [Falls](https://www.who.int/en/news-room/fact-sheets/detail/falls), ang., międzynarodowy materiał zdrowia publicznego, aktualizowany; odczyt 25.12.2026. Dodatkowo [Step Safely: Strategies for preventing and managing falls across the life-course](https://cdn.who.int/media/docs/default-source/documents/social-determinants-of-health/who_stepsafely_digital.pdf), 2021, ang. Rola środowiska i czynników indywidualnych.
+- **[UP-2] Portal pacjent.gov.pl**, [Urazy i upadki osób starszych](https://pacjent.gov.pl/zapobiegaj/urazy-i-upadki-osob-starszych), Polska, pol., urzędowy materiał edukacyjny, odczyt 25.12.2026. Rozróżnienie czynników i poczucia bezpieczeństwa.
+- **[UP-3] NICE**, [Falls: assessment and prevention, NG249](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations), Wielka Brytania, ang., wytyczne 29.04.2025; [uzasadnienia](https://www.nice.org.uk/guidance/NG249/chapter/rationale-and-impact). Wykorzystano ogólne zalecenia o ograniczeniach prognozowania i wieloczynnikowej ocenie, nie instrukcje prób.
+- **[UP-4] CDC**, [About STEADI](https://www.cdc.gov/steadi/about/), USA, ang., zasoby instytucjonalne, odczyt 25.12.2026. Rozróżnienie identyfikacji, oceny i profesjonalnych działań. Zobacz również [STEADI Home Safety Tour](https://www.youtube.com/watch?v=DLxdXuCWKNg), CDC, ang., film edukacyjny, 2023 według indeksu. Z opisu filmu wyodrębnij przykłady rozpatrywania otoczenia zamiast indywidualnego rozpoznania. Nie odtwarzaj procedur.
+- **[UP-5] Ministerstwo Zdrowia**, [Pierwsza pomoc](https://www.gov.pl/web/zdrowie/pierwsza-pomoc), Polska, pol., aktualizacja 13.06.2025. Informacja o powiadamianiu wykwalifikowanych służb przy nagłym zagrożeniu.
+- **[UP-6] University of Nebraska Medical Center**, [Screening Education](https://www.unmc.edu/patient-safety/catch-rural-falls/screening/screening-education.html), USA, ang., materiały dydaktyczne z wideo „Screening for Fall Risk”, data nagrania niepodana. Porównaj znaczenie przesiewu i pogłębionej oceny w opisie.
+- **[UP-7] Socialstyrelsen**, szwedzki urząd zdrowia i opieki społecznej, [Preporuke i saveti za sprečavanje Padova](https://www.socialstyrelsen.se/kunskapsstod-och-regler/omraden/aldre/stod-i-arbetet--vard-och-omsorg-for-aldre-personer--utifran-amnesomraden/fallolyckor/balanseramera/filmer/bosnian-croatian-serbian-tips-and-advice-for-preventing-falls-accidents/), Szwecja, wersja bośniacka/chorwacka/serbska, 01.01.2018, publiczny 40-sekundowy film i broszura. Zadanie: rozpoznać, komu adresuje się materiał i dlaczego lokalny kontekst edukacji nie jest automatycznie instrukcją neurologicznego badania w Polsce.
+- **[UP-8] Healthdirect Australia**, [Older people and falls — causes, treatments and prevention](https://www.healthdirect.gov.au/accidents-and-injuries/falls), Australia, ang., informacja zdrowotna, odczyt 25.12.2026. Wykorzystać rozróżnienie uwarunkowań indywidualnych i środowiskowych; nie wykonywać ćwiczeń z odsyłaczy.
+
+Materiały oraz ich dostępne opisy sprawdzono 25.12.2026. Nie odtwarzano nagrań, nie pobierano filmów i nie potwierdzano uprawnień do ponownej publikacji. Inne regiony pozostawiono do dalszej rzetelnej weryfikacji, bez dodawania przypadkowych odnośników. Przed zastosowaniem klinicznym należy sprawdzić aktualną wersję wytycznych i lokalne procedury.
+
+##### 🔑 I. Słownik i podsumowanie
+
+- **Historia upadków:** relacja o zdarzeniach w określonym czasie; może obejmować niepełne dane.
+- **Czynnik ryzyka:** okoliczność związana z możliwością zdarzenia, nie mechanizm gwarantujący jego wystąpienie.
+- **Mobilność:** możliwość przemieszczania się w określonym kontekście, z uwzględnieniem potrzebnego wsparcia.
+- **Status niewykonany:** informacja o tym, że nie zrealizowano określonej czynności; nie zastępuje wyniku.
+- **Kompletność zapisu:** stopień uzupełnienia zdefiniowanych pól; nie jest miarą klinicznego ryzyka.
+- **Gotowość organizacyjna:** potwierdzone odpowiednie warunki planowanej czynności, uwzględniające osobę, środowisko i zespół.
+
+**Zapamiętaj:** nie ma dobrego wyniku badania kosztem bezpieczeństwa osoby. Oddziel historię od bieżącego stanu, plan pomocy od jej dostępności oraz brak próby od wyniku prawidłowego. Nowe alarmujące pogorszenie ma pierwszeństwo. Wnioskowanie kliniczne pozostaw uprawnionemu zespołowi.
+
 ### 4.4. Zmiana pozycji i ryzyko hipotensji ortostatycznej
 
 U pacjentów z zawrotami głowy, omdleniami, neuropatią autonomiczną, odwodnieniem, chorobą Parkinsona lub stosowaniem leków hipotensyjnych zmiana pozycji może wywołać objawy. Przed pionizacją należy zapytać o zawroty głowy, mroczki przed oczami, osłabienie, nudności i wcześniejsze omdlenia.
