@@ -2225,7 +2225,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.10. Charyzmat a odpowiedzialność za drugiego człowieka
 - Plik: `38_10_charyzmat_a_odpowiedzialnosc_za_drugiego_czlowieka.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_10_charyzmat_a_odpowiedzialnosc_za_drugiego_czlowieka.md)
 
 #### 38.11. Charyzmat a kompetencje zawodowe
 - Plik: `38_11_charyzmat_a_kompetencje_zawodowe.md`
