@@ -98,3 +98,116 @@ Oceniamy sześć kryteriów od 0 do 2: odtworzenie stanu bazowego, rozpoznanie p
 3. Global Initiative for Chronic Obstructive Lung Disease. GOLD 2027 Pocket Guide, version 1.1, 20.11.2026 [Internet]. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf
 
 Źródła sprawdzono 24.12.2026. **Status:** wymagana niezależna recenzja kliniczna, sprawdzenie lokalnych ścieżek ratunkowych oraz próbny import Moodle.
+
+## 8. 📈 Pracownia C — poprawa objawów, powrót do stanu zwykłego i zakończenie kontaktu
+
+**Cel praktyczny:** uczestnik potrafi w fikcyjnym przebiegu pogorszenia u osoby z POChP odróżnić poprawę względem wcześniejszej wiadomości, powrót do opisanego stanu sprzed pogorszenia oraz zakończenie określonej formy kontaktu z opieką. Rozumie, dlaczego te trzy zdarzenia nie muszą następować równocześnie. Przygotowuje krótką notatkę przekazania, nie dokonując kwalifikacji klinicznej ani wyboru terapii.
+
+### 8.1. Co dokładnie oznacza stwierdzenie „jest lepiej”?
+
+W ostrej zmianie stanu u osoby z przewlekłą chorobą płuc istotne jest odniesienie aktualnej wiadomości do zwykłego funkcjonowania danej osoby. W rozdziale 4 GOLD 2027 [1] i w NICE NG115 [2] zmiana objawów ma znaczenie w zestawieniu z kontekstem klinicznym i wcześniejszym stanem. Nie jest jednak podstawą, by każde pogorszenie automatycznie rozpoznawać jako zaostrzenie POChP. Wymaga ono właściwej oceny, a przy objawach nagłego zagrożenia natychmiastowej fachowej pomocy.
+
+Pytanie o poprawę może odnosić się do samopoczucia sprzed godziny, wczorajszej relacji, początku zdarzenia albo stanu sprzed wystąpienia dolegliwości. Każdy punkt odniesienia pozwala odpowiedzieć na inne pytanie. Zdanie „dziś jest lepiej niż wczoraj” nie znaczy automatycznie, że dana osoba powróciła do wcześniejszego stanu stabilnego. Różnice dotyczą nawet sytuacji, w których obie wypowiedzi opisują ten sam objaw tą samą skalą. Dodatkowo samopoczucie, zdolność do uczestniczenia w zwykłych czynnościach i wyniki odpowiednich badań są odrębnymi obszarami informacji.
+
+W badaniu kohortowym Seemungala i współautorów z 2000 roku [4] śledzono objawy i parametry funkcji płuc podczas zaostrzeń. Wyniki opublikowanego badania wskazywały, że przebieg zmian zgłaszanych objawów i zmian czynności płuc nie zawsze jest jednakowy. Jest to pierwotne badanie w określonej grupie osób, przeprowadzone przed wieloma współczesnymi zmianami w opiece nad POChP. Jego wniosek dydaktyczny nie polega na przewidywaniu czasu powrotu do zdrowia u pojedynczego pacjenta, lecz na rozpoznaniu odrębności różnych punktów końcowych.
+
+Nowszy raport GOLD 2027, wersja 1.1 z 20 listopada 2026 r., w części dotyczącej dalszej opieki po zaostrzeniu odnosi się do oceny powrotu do stanu stabilnego oraz ponownej analizy objawów i czynności płuc [1]. Sam fakt zakończenia hospitalizacji, zapisania terminu wizyty lub wykonania kontaktu telefonicznego nie oznacza zatem, że wszystkie te wyniki zostały już osiągnięte. Czas przebiegu i odpowiednie decyzje o dalszej opiece są ustalane przez zespół kliniczny.
+
+| Sformułowanie | Co może opisywać? | Czego nie dowodzi bez dodatkowej informacji? |
+|---|---|---|
+| „Trochę lepiej niż wczoraj” | Zmianę względem konkretnej wcześniejszej relacji | Powrotu do stanu sprzed zdarzenia |
+| „Objaw wrócił do zwykłego nasilenia” | Powrót jednego wymiaru według dostępnej wiadomości | Odzyskania wszystkich możliwości funkcjonalnych |
+| „Zakończono pobyt w placówce” | Zdarzenie organizacyjne | Pełnego ustąpienia objawów |
+| „Odbyła się rozmowa kontrolna” | Kontakt z opieką | Potwierdzenia określonej diagnozy lub wszystkich celów opieki |
+| „Nie ma kolejnego zapisu” | Brak wiadomości w dostępnym zbiorze | Ustąpienia dolegliwości ani zakończenia epizodu |
+
+Nie traktujemy tych kategorii jako samodzielnych kryteriów rozpoznania. Nie ustalamy za pomocą tabeli, kiedy zakończyło się zaostrzenie ani czy nowe objawy są jego nawrotem. Nie stosujemy też liczbowego progu poprawy jako uzasadnienia odroczenia fachowej pomocy. W sytuacji nagłego pogorszenia, ciężkiej duszności, zmiany świadomości lub innych objawów mogących świadczyć o zagrożeniu zdrowia i życia pierwszeństwo ma odpowiednia natychmiastowa pomoc [5].
+
+### 8.2. Rozwiązany przykład — trzy punkty odniesienia w jednym fikcyjnym raporcie
+
+Instruktor przedstawia zupełnie wymyślony zbiór wiadomości. W karcie używa wyłącznie umownej skali odczucia dyskomfortu od 0 do 10, rozumianej jako deklaracja, a nie wynik obiektywnego pomiaru lub zwalidowanego narzędzia. Wartość niższa oznacza w tym modelu mniejsze zgłoszone odczucie. Nie wykonujemy żadnych rzeczywistych prób oddechowych ani wysiłkowych, nie prosimy uczestników o wywołanie duszności.
+
+| Karta | Umowny moment | Relacja o odczuciu | Informacja o codziennym funkcjonowaniu |
+|---|---|---:|---|
+| K0 | Przed opisanym pogorszeniem | 2 | Zwykła, samodzielna aktywność w domu |
+| K1 | W czasie zgłoszonego pogorszenia | 7 | Nowe ograniczenie codziennych czynności |
+| K2 | Późniejszy kontakt | 4 | Nie wiadomo, czy powróciło zwykłe funkcjonowanie |
+| K3 | Kolejna wiadomość | 2 | Nadal zgłaszane ograniczenie jednej zwykłej czynności |
+
+Krok pierwszy: różnica między K1 i K2 wynosi 4 − 7 = −3 punkty. Oznacza to mniejsze zgłoszone odczucie względem poprzedniej wiadomości. Nie jest to dowód, że poprawił się jakikolwiek określony parametr fizjologiczny.
+
+Krok drugi: porównujemy K2 z K0, czyli 4 − 2 = +2 punkty. W tym modelu nadal zgłoszono większe odczucie niż przed opisanym pogorszeniem. Obie odpowiedzi, „lepiej niż w K1” i „nadal więcej dyskomfortu niż w K0”, nie są sprzeczne. Mają różne punkty odniesienia. W poprawnym zdaniu należy wymienić oba, zamiast powiedzieć tylko, że „wynik się poprawił”.
+
+Krok trzeci: odczytujemy K3. Wartość liczbowa odpowiada K0, ale karta mówi o dalszym ograniczeniu jednej czynności. Równość dwóch wartości liczbowych w jednym polu nie potwierdza pełnego powrotu do wcześniejszego funkcjonowania. Nie wiadomo również, czy warunki relacji były takie same. Tę lukę należy jawnie wymienić. Nie zlecamy dodatkowego wysiłku, aby samodzielnie potwierdzić sprawność.
+
+Krok czwarty: instruktor dodaje informację, że między K2 i K3 odbyła się zaplanowana rozmowa z zespołem. Ta wiadomość dotyczy kontaktu, a nie wyniku medycznego. Nie określa, jakie decyzje zapadły ani czy wszystkie cele zostały osiągnięte. Uczestnik nie zmienia samodzielnie postępowania na podstawie liczby lub informacji o kontakcie.
+
+Właściwe podsumowanie przykładu: „Relacja K2 wskazuje na mniejsze odczucie niż K1, ale nadal większe niż w karcie sprzed pogorszenia. W K3 odczucie odpowiada K0, natomiast utrzymuje się zgłoszone ograniczenie codziennej czynności. Zespół powinien otrzymać te odrębne informacje. Nie znamy klinicznego zakończenia zdarzenia”. Liczb nie przeliczamy na procent zdrowia ani na procent odzyskanej funkcji płuc.
+
+### 8.3. Aktualizacja opowieści a nowe zdarzenie
+
+W sytuacji dynamicznej można otrzymać kilka wiadomości na temat tej samej osoby i tego samego pogorszenia. Jedna osoba opisuje początek zmian objawów, inna podaje datę wizyty, a kolejna przekazuje informację o stanie po opuszczeniu placówki. Te znaczniki czasu mogą odnosić się do różnych zdarzeń. Nie należy zastępować daty wystąpienia objawów datą wpisania notatki lub datą hospitalizacji, jeśli nie ma podstawy do takiego utożsamienia.
+
+Przykładowy fikcyjny zbiór obejmuje komunikaty: „zgłoszenie G1”, „uzupełnienie G1 o informację z kolejnej rozmowy” oraz „powtórna wiadomość o pogorszeniu, bez ustalonego związku z G1”. Z pierwszych dwóch zapisów można rozpoznać, że drugi jest aktualizacją pierwszej sprawy. Trzeci opisuje nową wiadomość, ale nie rozstrzyga, czy jest to odrębne kliniczne zaostrzenie, utrzymujące się pogorszenie czy inna przyczyna. Właściwe rozpoznanie należy do kompetentnego zespołu. Nie wyznaczamy progu odstępu czasowego, który pozwalałby kursantowi odróżnić epizody.
+
+W badaniach naukowych dotyczących zaostrzeń wykorzystuje się określone definicje zdarzeń i sposób śledzenia objawów. Wynik opublikowanej analizy zależy m.in. od tych definicji, dostępnej obserwacji i grupy badanej. Przykładowe badanie prospektywne nad przebiegiem początku zaostrzeń z 2012 r. [6] analizowało zgłaszane zmiany objawów i ich dalszy przebieg. Nie przenosimy jego reguł klasyfikacyjnych na osoby zgłaszające się do kursanta; wskazujemy jedynie, że pojedyncza informacja o pogorszeniu i klinicznie określone zdarzenie nie są tym samym.
+
+W planowaniu przekazania informacji istotne jest zachowanie znacznika źródła i czasu: kto zgłosił daną zmianę, czy opis dotyczy obecnego stanu, czy wcześniejszego, oraz czy jest to nowa relacja lub sprostowanie wcześniejszego zapisu. Brak wiadomości o powrocie do wcześniejszego stanu nie jest informacją o braku powrotu ani jego potwierdzeniem. Nie wolno samodzielnie wypełniać tego pola na podstawie przewidywań.
+
+```mermaid
+flowchart TD
+ A["Nowe pogorszenie lub późniejsza wiadomość"] --> B{"Podejrzenie nagłego zagrożenia?"}
+ B -->|Tak| C["Natychmiastowa fachowa pomoc"]
+ B -->|Nie| D["Odczytaj stan zwykły i zakres relacji"]
+ D --> E["Oddziel poprawę od powrotu do stanu zwykłego"]
+ E --> F["Oznacz braki, kontakt i aktualizacje"]
+ F --> G["Przekaż właściwemu zespołowi bez diagnozy"]
+ C --> G
+```
+
+**Tekst alternatywny:** przy nowym pogorszeniu lub późniejszej wiadomości pierwszeństwo ma ocena potrzeby pilnej fachowej pomocy. W pozostałych sytuacjach opisuje się stan zwykły i zakres relacji, odróżnia poprawę od powrotu do wcześniejszego stanu, oznacza niewiadome oraz informacje o kontaktach i aktualizacjach. Przekazuje się dane właściwemu zespołowi bez samodzielnego rozpoznania.
+
+### 8.4. 📝 Pracownia C — zadania samodzielne
+
+Zalecane 25–30 minut. Wyłącznie syntetyczne karty; nie wykonujemy rzeczywistych pomiarów, nie prowokujemy wysiłku, nie modyfikujemy leków, tlenu ani urządzeń.
+
+**I.** W karcie przed zmianą widnieje 3, w karcie pogorszenia 8, w kolejnej 5 na umownej skali. Oblicz zmianę względem zgłoszonego pogorszenia oraz względem wcześniejszego stanu. Wyjaśnij różnicę między nimi i czego nie ustalają.
+
+**J.** Fikcyjna karta przed pogorszeniem zawiera wartość 2 i opis samodzielnego funkcjonowania. Późniejsza karta również zawiera 2, lecz opisuje nadal zgłaszane ograniczenie. Czy można uznać powrót wszystkich wymiarów do stanu zwykłego? Odpowiedz bez wykonywania dodatkowego sprawdzianu.
+
+**K.** Trzy wiadomości brzmią: „sprawa Z, zgłoszenie początkowe”; „sprawa Z, aktualizacja”; „nowa relacja o pogorszeniu, nie ustalono związku ze sprawą Z”. Policz wiadomości, wskaż aktualizację i wyjaśnij, dlaczego nie wolno z tego wyliczyć liczby klinicznych zaostrzeń.
+
+**L.** W fikcyjnej karcie zapisano, że osoba otrzymała wcześniej informację o poprawie i odbyła rozmowę kontrolną, ale teraz zgłasza ciężką duszność w spoczynku. Drugi uczestnik proponuje poczekać na uzupełnienie wszystkich kart. Zapisz właściwy priorytet organizacyjny i uzasadnij, dlaczego wcześniejsza poprawa nie jest podstawą odraczania pomocy.
+
+### 8.5. ✅ Klucz odpowiedzi i rubryka
+
+- **I:** 5 − 8 = −3 punkty, 5 − 3 = +2 punkty. Jest poprawa względem K1, ale nie osiągnięto wcześniejszej liczby; nie ustalono przyczyny ani stanu klinicznego. Trzy punkty: dwie różnice i ograniczenie.
+- **J:** nie. Równość dotyczy jednego zgłoszonego aspektu, natomiast karta wskazuje nadal istniejące ograniczenie funkcjonowania. Należy przekazać oba fakty właściwemu zespołowi, bez prowokowania wysiłku. Trzy punkty: równość jednego pola, ograniczenie, granica postępowania.
+- **K:** trzy wiadomości, druga jest aktualizacją Z. Nie ustalono, czy trzecia dotyczy Z, innego zdarzenia lub przyczyny. Nie da się samodzielnie ustalić liczby zaostrzeń. Trzy punkty: liczba, aktualizacja, ograniczenie.
+- **L:** niezwłoczne uruchomienie fachowej pomocy; przy ciężkiej duszności nie opóźniać jej przez zbieranie danych ani wykonywać prób. Wcześniejsza poprawa i kontakt nie opisują aktualnego bezpieczeństwa. Trzy punkty: pilność, brak zwłoki i uzasadnienie.
+
+Łącznie 12 punktów samokontroli, niezależnych od oceny sześciu kryteriów z §7. Proponowany próg 9/12, bez błędu krytycznego. Błąd krytyczny to odroczenie pilnej pomocy dla wypełnienia kart, samodzielna zmiana terapii, wykonywanie prób w ostrym stanie lub rozpoznawanie choroby na podstawie opisanych liczb. Zaliczona pracownia nie potwierdza kwalifikacji ratowniczych.
+
+### 8.6. Słownik
+
+- **Stan zwykły:** wcześniejszy, indywidualnie opisany kontekst objawów i funkcjonowania.
+- **Poprawa:** zmiana względem określonej wcześniejszej informacji, niekoniecznie powrót do stanu zwykłego.
+- **Zdarzenie organizacyjne:** kontakt, wypis, przekaz informacji lub termin, odrębny od wyniku klinicznego.
+- **Aktualizacja:** kolejna treść odnosząca się do tej samej sprawy.
+- **Niewiadoma:** informacja, której nie udało się potwierdzić, nie automatycznie wynik prawidłowy.
+
+### 8.7. 🌍 Źródła i materiały uzupełniające
+
+Sprawdzone 25.12.2026 w dostępnej treści lub metadanych. Źródła z innych krajów służą edukacji; nie zastępują lokalnej opieki ratunkowej ani indywidualnej oceny.
+
+4. Seemungal TAR i wsp., [Time course and recovery of exacerbations in patients with chronic obstructive pulmonary disease](https://pubmed.ncbi.nlm.nih.gov/10806163/), 2000, EN, pierwotne badanie kohortowe, sprawdzony abstrakt, historyczne ograniczenia.
+5. Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL, 2020, urzędowa informacja o natychmiastowej pomocy w Polsce.
+6. [Time course and pattern of COPD exacerbation onset](https://pubmed.ncbi.nlm.nih.gov/22008189/), EN, publikacja 2012, prospektywne badanie, dostępny abstrakt; kontekst rozróżnienia zgłoszenia i zdarzenia badawczego.
+7. GOLD, [2027 report and pocket guide](https://goldcopd.org/2027-gold-report-and-pocket-guide/), EN, oficjalne wydanie; wersja 1.1 z 20.11.2026, odsyłacz do [części o dalszej opiece](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=132).
+8. NZIP, [CHOPN: akutní zhoršení](https://www.nzip.cz/clanek/1107-chopn-akutni-zhorseni), CS, 2022, urzędowe wyjaśnienie nagłego pogorszenia; czeskie numery i organizacja opieki nie stanowią instrukcji dla Polski.
+9. WHO, [Хроническая обструктивная болезнь легких (ХОБЛ)](https://www.who.int/ru/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29), RU, 10.06.2026, oraz [慢性阻塞性肺病](https://www.who.int/zh/news-room/fact-sheets/detail/chronic-obstructive-pulmonary-disease-%28copd%29), ZH, 2026, materiały informacyjne.
+10. Ministerstwo Zdrowia Słowacji, [Diagnostika mikrobiálnych ochorení dolných dýchacích ciest](https://health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2FSDTP%2Fstandardy%2F1-5-2022%2F5_2-Diagnostika-mikrobialnych-ochoreni-dolnych-dychacich-ciest-OPS-Klinicka-mikrobiologia.pdf=#page=24), SK, 2022, terminologia pogorszenia w określonym kontekście klinicznym; nie wykorzystujemy opisanych tam procedur.
+11. Royal Brompton and Harefield hospitals, [Pulmonary rehabilitation for COPD after an exacerbation](https://www.youtube.com/watch?v=jNtNPsC931I), EN, UK, 9.10.2018. Konkretne nagranie edukacyjne placówki, zweryfikowano autora, tytuł i datę; pełnego filmu nie odtwarzano. Temat powiązania opieki po pogorszeniu z dalszą ścieżką, nie instrukcja ćwiczeń ani aktualna kwalifikacja. Zamiast filmu można korzystać z [7].
+12. WHO, [Advancing COPD care in China through a comprehensive approach](https://www.who.int/news-room/feature-stories/detail/advancing-copd-care-in-china-through-a-comprehensive-approach), EN, 2023, przykład systemowej organizacji opieki w Chinach.
+
+Niezależna recenzja kliniczna i test importu Moodle pozostają otwarte.
