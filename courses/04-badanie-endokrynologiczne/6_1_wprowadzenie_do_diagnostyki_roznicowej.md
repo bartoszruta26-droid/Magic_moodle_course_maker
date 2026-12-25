@@ -656,6 +656,86 @@ To zakończenie poszukiwań po znalezieniu pierwszego wiarygodnie brzmiącego wy
 
 Polega na wybieraniu informacji wspierających przyjętą hipotezę i pomijaniu danych przeciwnych. W praktyce należy świadomie pytać: „Co przemawia przeciwko temu rozpoznaniu?”.
 
+#### 16.3.1. 🔍 Dane przeciwne, brak danych i rewizja hipotezy: warsztat przeciwdziałania efektowi potwierdzenia
+
+**Cel:** nauczyć się zapisywać informację sprzeczną z wcześniej przyjętą hipotezą bez jej pomijania i bez utożsamiania jej z brakiem pomiaru. Uczestnik odróżni obserwację, jej pochodzenie, interpretację oraz status hipotezy w czasie. Potrafi wyjaśnić, dlaczego proste liczenie „głosów za” i „głosów przeciw” nie zastępuje ważenia wiarygodności i zależności dowodów, a późniejsza korekta dokumentu wymaga ponownego odczytania wcześniejszego wniosku.
+
+**Zakres bezpieczeństwa:** wszystkie poniższe zdarzenia, rekordy, hipotezy i kategorie są całkowicie fikcyjne. Symulacja dotyczy jakości rozumowania, nie oceny zdrowia. Nie prowadzimy wywiadu z rzeczywistymi pacjentami, nie wykonujemy badań, nie stawiamy rozpoznań, nie ustalamy pilności, wskazań do leczenia ani ścieżki diagnostycznej konkretnej osoby. Hipotezy X, Y i Z to wyłącznie warunki logiczne papierowego modelu, a nie nazwy chorób.
+
+**Czym różni się hipoteza robocza od wyniku?** Rozważenie określonej możliwości jest naturalną częścią procesu diagnostycznego. Pomaga porządkować informacje i ustalać, jakie dane mają znaczenie. Problem pojawia się, jeśli możliwość otrzymuje nieuprawniony status faktu. Wówczas osoba oceniająca kolejne zapisy może dostrzegać głównie te cechy, które pasują do wcześniej ustalonego obrazu, a informacje odmienne uznawać za nieważne bez sprawdzenia. Jest to mechanizm opisany jako efekt potwierdzenia. Nie oznacza on wyłącznie świadomego fałszowania dokumentacji. Może wynikać również z naturalnego uproszczenia poznawczego: wybierania łatwiej dostępnych danych, trudności zmiany raz utworzonego obrazu lub przejęcia pewności wcześniejszego autora.
+
+Raport National Academies o doskonaleniu diagnozy opisuje proces diagnostyczny jako zmienny w czasie, wieloetapowy i zespołowy; dopływ nowych informacji może zmienić dotychczasowe rozumienie problemu [1]. AHRQ podkreśla potrzebę rozróżnienia błędu rozpoznania od nieoptymalnego procesu i wskazuje, że ocena po poznaniu rezultatu może sama być obciążona efektem retrospekcji [2]. Nie oznacza to, że każda wcześniejsza niepewność była błędem. Jeżeli w pewnym momencie nie było danych rozstrzygających, aktualizacja hipotezy po otrzymaniu nowego zapisu może być właściwą realizacją procesu, a nie dowodem, że wcześniejsza osoba była niekompetentna.
+
+**Dlaczego to ważne w endokrynologii?** Objawy mogą być niespecyficzne, kilka osi hormonalnych może reagować na stan ogólny, wyniki zależą od warunków pomiaru, a obraz narządowy nie musi odpowiadać za objaw. Związek czasowy między rozpoczęciem stosowania leku a wynikiem oznaczenia jest rodzajem obserwacji, ale ustalenie przyczyny wymaga dalszej profesjonalnej oceny. Również pozornie typowy wzorzec laboratoryjny może mieć kilka wyjaśnień. W ramach kursu nie ustalamy hierarchii tych wyjaśnień u rzeczywistych osób; ćwiczymy rozpoznawanie, kiedy wniosek jest mocniejszy niż dostępne dane.
+
+**Cztery kategorie informacji.** W papierowym modelu używamy etykiet S (wspiera), P (przeczy), N (nieustalone), O (obojętne w zdefiniowanym warunku). S oznacza, że informacja jest zgodna z wyraźnie zapisanym przewidywaniem hipotezy. Nie jest jeszcze rozstrzygnięciem na jej korzyść. P oznacza informację uzyskaną w odpowiednich warunkach, która jest niezgodna z przewidywaniem. Nie jest synonimem puste pole, brak raportu, ani „nie znaleziono” w niekompletnej dokumentacji. N stosujemy, gdy informacji nie uzyskano, warunki nie są porównywalne lub status jest niejednoznaczny. O oznacza, że dostępna informacja, zgodnie z definicją naszego warunku, nie różnicuje rozpatrywanych możliwości.
+
+Takie kategorie nie są kliniczną skalą prawdopodobieństwa. W rzeczywistym rozumowaniu siła informacji zależy od trafności metody, badanej populacji, warunków i charakteru hipotezy. Informacja przeciwna jednemu mechanizmowi może być zgodna z innym, ale nie musi go potwierdzać. Dobrze prowadzone rozumowanie zachowuje możliwość wielu wyjaśnień, zwłaszcza gdy nie wiadomo, czy są wzajemnie wykluczające się, albo czy mogą współistnieć. Nie przyjmujemy automatycznie listy dwóch hipotez jako pełnego zbioru wszystkich możliwości.
+
+**Pochodzenie informacji.** Trzy dokumenty opisujące to samo oznaczenie nie tworzą trzech niezależnych oznaczeń. Podobnie powtórzenie nazwy przypuszczenia w kolejnych notatkach nie zwiększa liczby niezależnych obserwacji. Z tego względu na karcie należy zapisać źródło pierwotne i powiązanie kopii. Jeśli powstaje poprawiona wersja raportu, starego dokumentu nie należy traktować jako równolegle ważnego dodatkowego wyniku. Trzeba odróżnić korektę zapisu od nowego niezależnego pomiaru i odnotować, która wersja jest obowiązująca. Nie zniknie wówczas ważna informacja o tym, kiedy dostępne dane uległy zmianie.
+
+**Przewidywanie przed zobaczeniem danych.** W ćwiczeniu najpierw zapisujemy jawne warunki hipotez, a dopiero później klasyfikujemy karty. Jeżeli warunek został zmieniony po zobaczeniu niepasującego dokumentu, trzeba to oznaczyć jako nową wersję hipotezy, nie jako dowód, że wcześniejsza wersja zawsze pasowała. To ogranicza dowolne dostosowywanie rozumowania do wyniku. Na przykład jeśli warunek modelu X przewiduje sygnał A obecny i sygnał B nieobecny, to poprawnie uzyskany sygnał B obecny przeczy jednemu z jego warunków. Nie wolno zmienić definicji B po zobaczeniu wyniku tylko po to, aby wcześniejszą hipotezę zachować.
+
+**Mapa dokumentacji, nie algorytm diagnostyczny:**
+
+```mermaid
+flowchart TD
+A["Hipoteza robocza i warunek jej oceny"] --> B["Sprawdź zakres i źródło nowej informacji"]
+B --> C{"Status informacji"}
+C -->|Wspiera| D["Zapisz zakres wsparcia"]
+C -->|Przeczy| E["Zapisz rozbieżność i ponowną ocenę"]
+C -->|Brak lub niejednoznaczność| F["Zachowaj niepewność"]
+D --> G["Wniosek ograniczony do danych"]
+E --> G
+F --> G
+G --> H["Zachowaj poprzednią wersję i uzasadnienie zmiany"]
+```
+
+Alternatywa tekstowa: zapisz hipotezę i jej warunek oceny. Sprawdź źródło, zakres i ważność nowej informacji. Oddziel informację wspierającą, przeciwną oraz brak lub niejednoznaczność. Zapisz wniosek ograniczony do danych i zachowaj historię poprzedniego wniosku. Zmianę uzasadnij, nie przypisuj rozpoznania.
+
+**🔎 Przykład rozwiązany: fikcyjny model sygnałów A, B i C.** Hipoteza X ma dwa warunki: A jest obecne, B nieobecne. Hipoteza Y przewiduje A obecne oraz B obecne. W modelu Z dopuszcza się inne możliwości i nie zdefiniowano warunków, które można ocenić na podstawie tych kart. Nie przypisujemy im treści klinicznej. Sygnał C jest obojętny dla powyższych dwóch warunków.
+
+| Rekord | Informacja | Źródło i status |
+|---|---|---|
+| R1 | A obecne | zapis źródłowy, potwierdzony |
+| R2 | A obecne | kopia R1 |
+| R3 | B nie podano | brak pola B w dokumencie |
+| R4 | C obecne | odrębna obserwacja |
+| R5 | B nieobecne | pierwsza wersja raportu, później wycofana |
+| R6 | B obecne | poprawiona wersja tego samego raportu R5 |
+
+Krok 1. Przed R5 i R6 obydwie hipotezy X i Y są zgodne z R1. R2 jest kopią, nie drugim niezależnym źródłem. R3 ma status N wobec warunku B w obu hipotezach, a R4 ma status O, ponieważ zdefiniowane przewidywania nie odnoszą się do C. Na tym etapie brak rozstrzygnięcia.
+
+Krok 2. Po otrzymaniu R5, zanim pojawi się informacja o jego wycofaniu, zapis roboczy może brzmieć: „A obecne; B w pierwszej wersji raportu nieobecne, zgodność z warunkami X, niezgodność z warunkiem B hipotezy Y; wniosek ograniczony do dostępnej wersji”. Nie uznajemy X za rozpoznanie ani nie wykluczamy wszystkich innych możliwości.
+
+Krok 3. R6 jest korektą R5, a nie kolejnym pobraniem. Nie traktujemy R5 i R6 jako dwóch sprzecznych pomiarów, ponieważ jedna wartość została zastąpiona przez skorygowany zapis. Aktualny warunek B przeczy X i jest zgodny z Y. To zmienia analizę modelu. R5 pozostaje elementem historii wersji, lecz nie jest dodatkowym bieżącym głosem.
+
+Krok 4. Podsumowanie: „Na podstawie aktualnych informacji A i B zgodne z warunkami Y; B niezgodne z warunkiem X. R2 jest kopią A, R3 pierwotnie nie podawał B, R4 nie różnicuje rozważanych warunków. R5 zastąpiono R6”. To opis zgodności logicznej abstrakcyjnych hipotez, nie rozpoznanie choroby. Kategoria Z pozostaje nieustalona, ponieważ nie ma dla niej określonego warunku. Nawet przy dwóch zgodnych danych nie twierdzimy, że model Y wyczerpuje wszystkie wyjaśnienia.
+
+**📝 Praktyka samodzielna (40 minut).** Nie używaj rzeczywistej historii pacjenta. Na podstawie fikcji zapisz po jednym zdaniu obserwacji, interpretacji oraz ograniczenia; oznacz literami S, P, N, O. W dwuosobowym zespole jedna osoba sprawdza pierwszą wersję, druga szuka rozbieżności lub danych, których wcześniej nie uwzględniono. Po pracy zamieńcie role.
+
+1. Hipoteza H przewiduje A obecne. Dokument zawiera tylko pole B nieobecne, bez A. Jak sklasyfikujesz informację względem warunku A? Czy nieobecność B przeczy H?
+2. Hipoteza J przewiduje B nieobecne. Dwie kartki zawierają to samo źródłowe oznaczenie B obecne, trzecia kartka jest jego kopią. Zgodnie z fikcyjnym opisem wszystkie mają jeden identyfikator oznaczenia. Podaj status i liczbę niezależnych źródeł.
+3. W zapisie początkowym zakładano C obecne; po otrzymaniu poprawionej wersji C nieobecne. Czy można traktować to jako dwa różne pomiary? Jak zachować poprzednią i aktualną wersję?
+4. Hipoteza K przewiduje wyłącznie A nieobecne; raport podaje B obecne. Następny raport określa A jako „nie oceniono”. Wyjaśnij różne statusy obu informacji i ograniczenie.
+5. Trzy papiery wspierają warunek X, ale są trzema kopiami jednego zapisu. Czwarty zawiera odrębny, potwierdzony zapis przeczący warunkowi X. Czy podsumowanie „3:1 dla X” jest rzetelne? Uzasadnij.
+6. Zredaguj zdanie „brak danych przeciwnych potwierdza hipotezę” w sposób, który odróżnia brak informacji, rzeczywiście ocenioną zgodność i nierozstrzygnięty wniosek.
+
+**✅ Klucz i rubryka.** Zadanie 1: N dla A; B nie rozstrzyga warunku A, więc jego nieobecność jest O względem zdefiniowanego przewidywania. Zadanie 2: P; jedno źródło pierwotne oznaczenia, nie trzy niezależne wyniki. Zadanie 3: nie, korekta jednego raportu; zachować starą wersję z oznaczeniem zastąpienia oraz bieżący wynik C nieobecne. Zadanie 4: B to O, A to N; brak oceny nie potwierdza nieobecności A. Zadanie 5: nie. Liczba kopii nie wyznacza siły dowodów, a odrębny wynik przeciwny wymaga odnotowania i ponownej oceny. Zadanie 6: „W dostępnych dokumentach nie stwierdzono odnotowanej informacji przeciwnej; nie wiadomo, czy odpowiedni warunek oceniono. Zgodność potwierdzonych obserwacji należy zapisać oddzielnie. Hipoteza pozostaje nierozstrzygnięta”.
+
+Łącznie 12 punktów: po jednym punkcie za poprawną klasyfikację lub identyfikację źródła i po jednym za uzasadnienie ograniczenia w każdym zadaniu. Punkt za uzasadnienie nie przysługuje przy użyciu liczby kopii jako niezależnych głosów, wpisaniu braku wyniku jako wyniku ujemnego lub automatycznym przypisaniu diagnozy. Prowadzący prosi o poprawę zapisu przed zaliczeniem; ocenia logiczną pracę na fikcji, nie decyzje kliniczne.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [National Academies, Improving Diagnosis in Health Care, rozdział o procesie diagnostycznym](https://www.ncbi.nlm.nih.gov/books/NBK338593/) — iteracyjność, współpraca i niepewność.
+2. [Agency for Healthcare Research and Quality, terminologia bezpieczeństwa diagnostycznego](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-terminology7.html) — odróżnienie procesu i wyniku oraz ograniczeń oceny retrospektywnej.
+3. [AHRQ, narzędzia angażowania pacjentów w bezpieczeństwo diagnostyczne](https://www.ahrq.gov/diagnostic-safety/tools/engaging-patients-improve.html) — komunikacja i przekazywanie istotnych informacji.
+4. 🇵🇱 [Rzecznik Praw Pacjenta, rzetelna dokumentacja a bezpieczeństwo](https://www.gov.pl/web/rpp/elektroniczna-dokumentacja-medyczna-moze-zwiekszyc-bezpieczenstwo-pacjenta) oraz [panel RPP o jakości i bezpieczeństwie pacjenta](https://www.youtube.com/watch?v=nryGZ0LovC8).
+5. 🇺🇸 [AHRQ Patient Safety Awareness Week, 2022](https://www.youtube.com/watch?v=d-V3QD1x4J0) — materiał instytucjonalny pokazujący ogólny kontekst bezpieczeństwa diagnostycznego. Sprawdzono opisy materiałów wideo, pełnych nagrań nie oglądano. Nie kopiujemy slajdów, dźwięku ani nagrań. Materiały nie ustanawiają procedur medycznych dla kursanta.
+
+**Zapamiętaj:** sprzeczność i brak informacji to osobne rubryki. Zmiana hipotezy po uzyskaniu nowych danych jest częścią rzetelnego rozumowania, o ile historia i ograniczenia pozostają widoczne.
+
+
 ### 16.4. Nadmierne poleganie na badaniu
 
 Wynik laboratoryjny lub obrazowy może dominować nad oceną kliniczną, nawet gdy jest niezgodny z objawami lub warunkami pobrania.
