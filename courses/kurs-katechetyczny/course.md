@@ -1619,7 +1619,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.11. Chrzest a wolność i odpowiedzialność moralna
 - Plik: `27_11_chrzest_a_wolnosc_i_odpowiedzialnosc_moralna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_11_chrzest_a_wolnosc_i_odpowiedzialnosc_moralna.md)
 
 #### 27.12. Chrzest, wiara i przynależność do wspólnoty Kościoła
 - Plik: `27_12_chrzest_wiara_i_przynaleznosc_do_wspolnoty_kosciola.md`
