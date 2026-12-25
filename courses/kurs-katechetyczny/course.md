@@ -5594,7 +5594,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.10. Ocena jakości posługi
 - Plik: `99_10_ocena_jakosci_poslugi.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_10_ocena_jakosci_poslugi.md)
 
 ### Rozdział 100. Mistagogia małżeńska
 - Plik: `100_00_mistagogia_malzenska.md`
