@@ -5445,7 +5445,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.3. Formacja intelektualna
 - Plik: `99_03_formacja_intelektualna.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_03_formacja_intelektualna.md)
 
 #### 99.4. Odpowiedzialność duszpasterska
 - Plik: `99_04_odpowiedzialnosc_duszpasterska.md`
