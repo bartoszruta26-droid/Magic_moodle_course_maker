@@ -1,0 +1,71 @@
+::NAT25_1_Q01::Co potwierdza T1 w historii D? {
+=Odbiór informacji#P potwierdził wyłącznie otrzymanie.
+~Przyjęcie zadania sprawdzenia#Brakuje uzgodnienia odpowiedzialności.
+~Zatwierdzenie R-2#Nie ma takiego wpisu.
+}
+
+::NAT25_1_Q02::Co oznacza pytanie P w T2? {
+=Możliwe nieporozumienie wymagające sprostowania#Treść nie odpowiada przekazowi U.
+~Weryfikację rejestru#P nie przedstawia rejestru.
+~Wykonanie zadania#Nie ustalono wykonania.
+}
+
+::NAT25_1_Q03::Czy poprawny check-back P w T4 oznacza przejęcie zadania? {
+=Nie, P nie ma dostępu do rejestru#Zrozumienie nie jest przyjęciem odpowiedzialności.
+~Tak, zgoda treści wystarcza#Potrzebne odrębne potwierdzenie zakresu.
+~Tak, uczestnik U go wyznaczył#U nie może nadać uprawnień.
+}
+
+::NAT25_1_Q04::Co potwierdza T6? {
+=Q przyjął sprawdzenie rejestru w swoim zakresie#Zakres przyjęcia jest wyraźny.
+~Q zatwierdził R-2#Nie przyjęto zadania zatwierdzania.
+~W zweryfikował wynik#Brak wpisu W.
+}
+
+::NAT25_1_Q05::Co wiadomo w T7? {
+=Q przekazał wynik, R-2 pozostaje robocza#Znamy relację Q o rejestrze.
+~R-2 została zatwierdzona#Treść wyniku mówi co innego.
+~Nie ma żadnej odpowiedzi Q#Odpowiedź jest w T7.
+}
+
+::NAT25_1_Q06::Co oznacza T8? {
+=Brak potwierdzenia przeglądu W#Nie ma wpisu w dostarczonej historii.
+~W odrzucił wynik#Brak danych nie jest odmową.
+~W zatwierdził R-2#Nie uzyskano zatwierdzenia.
+}
+
+::NAT25_1_Q07::Który element SBAR zawiera konkretne pytanie do zespołu? {
+=R#R określa prośbę lub potrzebny krok.
+~B#B to kontekst.
+~S#S to opis sytuacji.
+}
+
+::NAT25_1_Q08::Jak przebiega pętla check-back? {
+=Nadawca przekazuje, odbiorca powtarza, nadawca sprawdza zgodność#Trzy etapy pozwalają zweryfikować treść.
+~Nadawca wysyła i uznaje sprawę za zamkniętą#Wysłanie nie potwierdza odbioru.
+~Odbiorca zawsze wykonuje wszystko bez pytań#Pytania mogą być potrzebne.
+}
+
+::NAT25_1_Q09::Które zdanie respektuje zakres Q? {
+=Proszę sprawdzić wpis rejestru, bez zatwierdzania materiału#Prośba jest zgodna z przypisaną rolą.
+~Proszę samodzielnie ustalić leczenie#Nie jest to czynność w ćwiczeniu.
+~Proszę uznać każdą nową wersję za aktualną#Nie wolno zmieniać statusu bez dowodu.
+}
+
+::NAT25_1_Q10::Czy wykonanie przez Q jest tożsame z weryfikacją przez W? {
+=Nie, są to odrębne statusy#Weryfikacja wymaga odpowiedniego dowodu.
+~Tak, bo Q miał dostęp#Dostęp pozwala sprawdzić, nie zastępuje recenzji.
+~Tak, jeśli dokument wysłano#Wysłanie nie potwierdza przeglądu.
+}
+
+::NAT25_1_Q11::Co ma pierwszeństwo przy realnym bezpośrednim zagrożeniu życia? {
+=Właściwa niezwłoczna pomoc#Nie opóźnia się pomocy dla dokumentacji.
+~Ukończenie notatki#Notatka nie zastępuje pomocy.
+~Potwierdzenie wersji dokumentu#Rejestr nie może opóźnić reakcji.
+}
+
+::NAT25_1_Q12::Czy papierowe zaliczenie nadaje uprawnienia do diagnozowania? {
+=Nie, ocenia tylko wskazane umiejętności organizacyjne#Kurs nie zastępuje formalnych kwalifikacji.
+~Tak, jeśli SBAR poprawny#SBAR jest narzędziem komunikacji.
+~Tak, jeżeli quiz ma 12 punktów#Punktacja nie nadaje uprawnień.
+}
