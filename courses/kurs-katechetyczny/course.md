@@ -5865,7 +5865,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.7. Bierzmowanie 1285–1321
 - Plik: `108_07_bierzmowanie_1285_1321.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](108_07_bierzmowanie_1285_1321.md)
 
 #### 108.8. Eucharystia 1322–1419
 - Plik: `108_08_eucharystia_1322_1419.md`
