@@ -433,8 +433,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (611 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.13. Ochrona osób zależnych od opiekunów i przełożonych
-- Plik: `07_13_ochrona_osob_zaleznych_od_opiekunow_i_przelozonych.md`
-- Status: do opracowania
+- Plik: [07_13_ochrona_osob_zaleznych_od_opiekunow_i_przelozonych.md](07_13_ochrona_osob_zaleznych_od_opiekunow_i_przelozonych.md)
+- Status: opracowanie praktyczne do recenzji (577 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 7.14. Godność ludzi innych narodowości i wyznań
 - Plik: `07_14_godnosc_ludzi_innych_narodowosci_i_wyznan.md`
