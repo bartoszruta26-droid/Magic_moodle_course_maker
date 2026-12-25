@@ -4833,7 +4833,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 83.7. Granice osobowe
 - Plik: `83_07_granice_osobowe.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](83_07_granice_osobowe.md)
 
 #### 83.8. Odpowiedzialność za emocje
 - Plik: `83_08_odpowiedzialnosc_za_emocje.md`
