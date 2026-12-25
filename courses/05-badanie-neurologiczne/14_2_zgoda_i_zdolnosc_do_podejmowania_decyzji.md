@@ -1371,3 +1371,98 @@ Dobra praktyka łączy ochronę pacjenta przed szkodą z poszanowaniem jego auto
 7. Jak zachować równowagę między ochroną pacjenta a poszanowaniem jego autonomii?
 
 **Zasada końcowa:** pacjent pozostaje osobą i uczestnikiem procesu opieki również wtedy, gdy nie może mówić, poruszać się, zapamiętywać lub samodzielnie organizować wszystkich czynności. Profesjonalne postępowanie polega na tym, aby najpierw umożliwić mu udział w decyzji, następnie rzetelnie ocenić jego możliwości, a dopiero potem – jeśli wymaga tego sytuacja – zastosować właściwą procedurę reprezentacji lub postępowania nagłego.
+
+
+## 27. 🔐 Warsztat pogłębiony: zakres zgody, zmiana celu i rozdzielenie zapisów
+
+**Czas:** 60–75 minut. Materiał dotyczy jakości komunikacji i dokumentacji na fikcyjnych kartach, nie prowadzenia badania neurologicznego ani kwalifikowania rzeczywistej osoby do podejmowania decyzji. Nie rejestrujemy uczestników, nie zbieramy danych zdrowotnych, nie tworzymy formularzy prawnych gotowych do wdrożenia i nie oceniamy ważności rzeczywistych oświadczeń. Każdy członek grupy otrzymuje te same wymyślone karty, może samodzielnie pracować pisemnie i nie musi opowiadać o swoich doświadczeniach.
+
+### 27.1. Cele i pytanie przewodnie
+
+Uczestnik potrafi odróżnić zakres zgody na określone działanie od celu wykorzystania informacji. Rozpoznaje odrębne przedmioty decyzji: udział w świadczeniu, udział dobrowolny w nauczaniu, rejestrowanie obrazu lub dźwięku oraz udostępnienie materiału nowemu odbiorcy. Wyjaśnia, dlaczego zgoda wyrażona na jeden przedmiot lub cel nie stanowi automatycznie zgody na wszystkie inne. Umie zaznaczyć zakres, czas, źródło, zmianę oraz nieustaloną podstawę dalszego działania bez samodzielnego rozstrzygania prawa. Potrafi rozpoznać, kiedy przekazanie sprawy właściwej osobie jest potrzebne, nawet jeśli dokument zawiera podpis.
+
+Pytanie przewodnie brzmi: czy podpis widoczny na karcie oznacza „zgoda na wszystko”? Nie, ponieważ trzeba odczytać przedmiot oświadczenia, jego warunki i to, czego osoba została poinformowana. Co więcej, zgoda na świadczenie zdrowotne i zgoda jako podstawa prawna określonego przetwarzania danych osobowych to odrębne zagadnienia. Dokumentacja medyczna ma własne podstawy i obowiązki, których nie można zastąpić ogólną kartą zgody ani dowolnie anulować na polecenie osoby organizującej ćwiczenia. Ten rozdział uczy zauważania granic; nie ustala samodzielnie podstawy prawnej w prawdziwych sprawach.
+
+### 27.2. Teoria: przedmiot, cel, odbiorca i czas
+
+W ustawie o prawach pacjenta i Rzeczniku Praw Pacjenta odrębne zagadnienia stanowią między innymi prawo do informacji oraz prawo do wyrażenia zgody na świadczenie zdrowotne, prawo do intymności i godności oraz zasady dotyczące dokumentacji. W szczególności art. 9, 15–19 oraz 20–22 są istotne przy rozpoznawaniu tych zakresów [27]. W praktyce obowiązują także inne przepisy, w tym dotyczące zawodów medycznych i sytuacji szczególnych. Rzecznik Praw Pacjenta wyjaśnia znaczenie poufności i obecności osób trzecich [28]. Prawo przewiduje również szczególne okoliczności związane z działalnością dydaktyczną określonych jednostek. Nie należy rozciągać ich na dowolną rejestrację, zewnętrzne szkolenie ani publiczne udostępnianie materiałów. Uczestnik kursu nie dokonuje kwalifikacji jednostki ani czynności do ustawowego wyjątku.
+
+Kolejny wymiar dotyczy przetwarzania danych osobowych. Rozporządzenie (UE) 2016/679, w szczególności art. 5, 6, 7 i 9, rozróżnia m.in. cel, zgodność z prawem, warunki zgody, minimalizację i szczególne kategorie danych [29]. Dane zdrowotne są szczególną kategorią. Jeżeli w określonym przypadku administrator powołuje się na zgodę jako podstawę przetwarzania, musi spełnić warunki tej podstawy. Nie każde działanie na danych zdrowotnych opiera się jednak na zgodzie; mogą mieć zastosowanie inne podstawy i obowiązki, a ich ustalenie należy do administratora i właściwych specjalistów.
+
+Wytyczne Europejskiej Rady Ochrony Danych 05/2020 [30] ilustrują m.in. znaczenie konkretności celu i dobrowolności zgody. Kilka operacji służących temu samemu, konkretnie określonemu celowi nie wymaga automatycznie kilku osobnych zgód; należy natomiast unikać przyjmowania jednego ogólnego oświadczenia jako blankietowego uzasadnienia dowolnych odmiennych celów. W tym warsztacie każdą operację wpisujemy w osobnym wierszu, aby móc porównać zakresy. Taki arkusz jest narzędziem analitycznym, nie prawnym wymogiem określonej liczby pól i nie wzorem formularza do podpisania.
+
+| Wymiar | Pytanie do fikcyjnej karty | Czego nie wnioskować |
+|---|---|---|
+| Przedmiot | Jakie konkretne działanie opisano? | Zgody na czynność na podstawie zgody na coś innego. |
+| Cel | Po co informacja miałaby być wykorzystywana? | Że późniejszy cel musi być identyczny z pierwszym. |
+| Odbiorca | Kto według opisu miałby mieć dostęp? | Że wąski odbiorca i każdy internauta to ten sam zakres. |
+| Czas | Kiedy podjęto wybór i czy nastąpiła zmiana? | Że dawna decyzja rozstrzyga wszystkie późniejsze czynności. |
+| Stan | Zgoda, odmowa, cofnięcie, brak danych lub nieustalona podstawa? | Że puste pole albo brak sprzeciwu są zgodą. |
+| Podstawa | Czy wskazano podstawę i kto może ją ustalić? | Że samo oświadczenie rozstrzyga każdy obowiązek prawny. |
+
+W neurologii szczególnym wyzwaniem może być dostępna komunikacja. To, że osoba używa pisma, symbolu lub wspomaganego sposobu wyboru zamiast wypowiedzi słownej, nie stanowi samoistnego dowodu braku rozumienia. W materiale opisanym w poprzednich częściach rozdziału decyzja jest związana z konkretnym przedmiotem, a nie etykietą diagnostyczną. W dzisiejszym ćwiczeniu nie wykonujemy oceny zdolności decyzyjnej. Analizujemy jedynie, czy zapis pozwala zrozumieć, o jakie działanie chodziło, jakie informacje przekazano i czy nie doszło do rozszerzenia zakresu przez czytelnika.
+
+### 27.3. Rozwiązany przykład: karta W1
+
+W fikcyjnej poradni rozpatruje się trzy dodatkowe propozycje organizacyjne: wpisanie osobnej notatki szkoleniowej, wykonanie nagrania do zamkniętego seminarium i udostępnienie fragmentu na publicznej stronie. Osoba poprosiła o informację tekstową, a po otrzymaniu jej wyraziła zgodę na określone świadczenie. Odmówiła nagrania do seminarium. Na temat notatki szkoleniowej nie ma zapisanej decyzji; publicznej strony w ogóle nie wymieniono. Nie prowadzimy rzeczywistego świadczenia ani żadnych czynności na danych.
+
+| Karta | Planowany przedmiot | Źródło i zakres | Stan |
+|---|---|---|---|
+| W1-A | Świadczenie określone w informacji | Karta decyzji dotyczy świadczenia | Zgoda odnotowana |
+| W1-B | Odrębna notatka szkoleniowa | Brak ustalenia celu i podstawy | Nieustalone |
+| W1-C | Nagranie dla zamkniętego seminarium | Propozycja znana, odpowiedź negatywna | Odmowa |
+| W1-D | Publiczne udostępnienie | Nie przedstawiono propozycji | Brak danych, nieuprawnione rozszerzenie |
+
+Wniosek z tabeli: jeden pozytywny zapis, jeden negatywny oraz dwa odrębne braki, które mają nieco inny charakter. Nie można przedstawić oświadczenia jako zgody na projekt szkoleniowy. Nie można także stwierdzić, że osoba odmówiła publicznej publikacji; o tym w ogóle jej nie poinformowano. Nie oznacza to możliwości opublikowania materiału. Jeżeli organizator potrzebuje materiału do celów dydaktycznych, może posłużyć się całkowicie wymyślonym scenariuszem, który nie dotyczy żadnej rzeczywistej osoby. W sprawie rzeczywistego przetwarzania podstawy prawne, warunki i zakres ustalają osoby kompetentne.
+
+Prawidłowy zapis ćwiczebny powinien zachować osobne pola, wskazywać nieustalone elementy oraz nie sugerować, że odmowa czynności fakultatywnej oznacza odmowę potrzeby wsparcia albo samego świadczenia. To nie jest narzędzie do narzucenia ponownego pytania po odmowie. Gdy odmowa jest jednoznaczna, nie wykorzystujemy rozmowy do wywierania nacisku.
+
+### 27.4. Czas decyzji: cofnięcie a dawna czynność
+
+W drugiej fikcyjnej karcie zapisano, że w dniu A osoba zgodziła się na wykorzystanie materiału w zamkniętym spotkaniu B. W dniu C (już po spotkaniu) wycofała zgodę na dalsze wykorzystanie. W dniu D organizator planuje następne spotkanie z innym składem odbiorców. Nie należy mieszać pytania o dawne zdarzenie B z pytaniem o możliwość nowego użycia D. Jeśli przetwarzanie rzeczywiście oparto na zgodzie RODO, art. 7 ust. 3 mówi o możliwości jej wycofania, a cofnięcie nie ma wpływu na zgodność z prawem wcześniejszego przetwarzania opartego na zgodzie przed cofnięciem [29]. Nie przesądza to, że wcześniejsze przetwarzanie było zgodne z prawem ze wszystkich innych względów. Nie znaczy również, że każdy dokument należy usunąć albo zachować bez względu na jego podstawę, cel i obowiązki prawne.
+
+Na papierze rejestrujemy cztery wydarzenia w kolejności; nie zmieniamy historycznej karty pierwszej decyzji na „odmowę od początku”. Nowa czynność wymaga odrębnego sprawdzenia. W prawdziwej placówce zagadnienia dalszego przetwarzania, ograniczeń, przechowywania, praw osoby i obowiązków dokumentacyjnych rozstrzygają właściwe role. Uczestnik kursu nie dostaje uprawnień do kasowania danych medycznych, blokowania świadczeń ani publikowania informacji.
+
+Podobnie podpis z dnia A nie dowodzi, że osoba otrzymała wyjaśnienie dotyczące nowego celu. Zachowanie daty, treści i wersji oświadczenia pozwala odróżnić historię od późniejszego zamiaru. Jeżeli w opisie zmienia się także odbiorca, trzeba ujawnić tę zmianę; zamknięta grupa, grupa zewnętrzna i publiczna strona są różnymi zakresami dostępności. Usunięcie nazwiska z nagrania nie dowodzi skutecznej anonimizacji; cechy głosu, wyglądu lub kontekstu mogą nadal pozwalać na identyfikację. Nie używamy realnych materiałów nawet wtedy, gdy ich nazw nie widzimy.
+
+### 27.5. 🧭 Schemat odczytu karty
+
+~~~mermaid
+flowchart TD
+ A["Odczytaj konkretny przedmiot i cel"] --> B["Sprawdź zakres informacji i odbiorcę"]
+ B --> C["Zaznacz stan oraz czas decyzji"]
+ C --> D{"Czy nowa czynność wykracza poza opis?"}
+ D -->|"Tak lub nie wiadomo"| E["Nie rozszerzaj zakresu; przekaż pytanie"]
+ D -->|"Nie"| F["Odrębnie weryfikuj właściwą podstawę"]
+ E --> G["Zapisz ograniczenia i źródło"]
+ F --> G
+~~~
+
+**Opis alternatywny:** przeczytaj przedmiot i cel zapisanej decyzji, ustal zakres przekazanych informacji oraz odbiorcę. Zaznacz status i datę. Przy nowej lub nieustalonej czynności nie rozszerzaj wcześniejszego zapisu. Oddzielnie sprawdza się podstawę właściwą dla konkretnej operacji; zapis zawiera ograniczenia i źródło.
+
+### 27.6. Sześć ćwiczeń i klucz
+
+1. Karta S1: osoba zgodziła się na konkretną rozmowę, ale nie na obecność kolegi organizatora. Jak opisać oba pola?  
+**Klucz:** zgodę na rozmowę i odmowę obecności osoby trzeciej zachowujemy oddzielnie. Ocena obecności na podstawie szczególnych przepisów nie należy do uczestnika.
+2. S2: zapis „całość wykorzystana dla edukacji”, bez źródła i odbiorcy, zostaje przedstawiony jako zgoda na publiczny film.  
+**Klucz:** nie potwierdzono konkretnego celu ani odbiorcy; plik i publiczna publikacja mają odrębny zakres. Nie rozszerzać samodzielnie.
+3. S3: fikcyjny dokument zawiera jedno pole „zgadzam się na świadczenie i wszystkie cele edukacyjne”, którego nie zaznaczono.  
+**Klucz:** pola nie należy zamieniać na odmowę każdej czynności ani zgodę; brak określenia rozdzielnych celów i wyborów wymaga wyjaśnienia przez właściwą osobę.
+4. S4: oświadczenie o rejestracji cofnięto po jednorazowym wykorzystaniu, przed planowaną drugą publikacją.  
+**Klucz:** zachować dwa czasy, nie zakładać retroaktywności cofnięcia ani uprawnienia do kolejnej publikacji. Pytanie przekazać odpowiedzialnej osobie.
+5. S5: osoba posługuje się uzgodnioną kartą pisemną; nie odpowiada ustnie. W opisie organizator zapisuje „nie potrafi decydować”.  
+**Klucz:** sposób komunikacji nie rozstrzyga zdolności; odnotować źródło i treść odpowiedzi, bez samodzielnego klinicznego wniosku.
+6. S6: materiał nie zawiera imienia, ale jest fragmentem rzeczywistego filmu z rozpoznawalnym głosem. Czy ćwiczenie może go użyć?  
+**Klucz:** nie, w tym warsztacie używamy tylko fikcyjnych tekstów. Usunięcie jednego identyfikatora nie dowodzi anonimizacji ani właściwej podstawy.
+
+**Rubryka: 12 pkt.** Za każde zadanie jeden punkt za poprawne rozdzielenie stanów lub przedmiotów, jeden za uzasadnienie granicy wniosku. Przy S5 oceniamy neutralność opisu i rozpoznanie ograniczenia; przy S6 rozpoznanie ryzyka identyfikacji i wybór bezpiecznego materiału syntetycznego. Nie ocenia się osobistych doświadczeń.
+
+### 27.7. 🌍 Źródła i edukacja publiczna
+
+27. [ELI – Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html). Przed zastosowaniem sprawdzić aktualną wersję wraz ze zmianami.
+28. [RPP – Kto może być obecny podczas udzielania świadczeń](https://www.gov.pl/web/rpp/prawo-po-stronie-pacjenta-kto-moze-byc-obecny-podczas-udzielania-swiadczen-zdrowotnych-pacjentowi), [RPP – Prawo do intymności i godności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-intymnosci-i-godnosci-podczas-udzielania-swiadczen-zdrowotnych), Polska. [RPP – Prawa pacjenta: prawo do wyrażenia zgody, wideo](https://www.gov.pl/web/rpp/video-prawa-pacjenta-prawo-do-wyrazenia-zgody).
+29. [EUR-Lex – RODO, w szczególności art. 5–7 i 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng/); wersje językowe dostępne w serwisie, źródło prawa UE.
+30. [EROD – Wytyczne 05/2020 dotyczące zgody (PL)](https://www.edpb.europa.eu/sites/default/files/files/file1/edpb_guidelines_202005_consent_pl.pdf), pedagogiczne omówienie konkretności celu i dobrowolności.
+31. [WHO – QualityRights w Gujarat, Indie (YouTube)](https://www.youtube.com/watch?v=phd_PoHuL9c), publiczny materiał WHO o poszanowaniu praw i zmianie organizacyjnej; nie opisuje polskiego prawa i nie zastępuje źródeł prawnych. [WHO QR – Independent Advocacy, James' story](https://www.youtube.com/watch?v=SSvorQMSn8Q), materiał wyprodukowany przez Scottish Independent Advocacy Alliance, kontekst samostanowienia. Nie potwierdzono w tej sesji odrębnych czeskich, słowackich, rosyjsko- i chińskojęzycznych filmów o tym konkretnym rozróżnieniu; nie wprowadzono przypadkowych materiałów. Weryfikowano opisy stron 25.12.2026, nie odtwarzanie.
+
+**Wniosek:** zgoda nie jest etykietą opatrzoną podpisem, którą można przenosić pomiędzy celami. Zapis powinien zachować zakres, czas, źródło i granice, a odrębne wykorzystanie danych wymaga ustalenia właściwej podstawy. To ćwiczenie nie zastępuje oceny klinicznej, prawnej ani procedur placówki.
