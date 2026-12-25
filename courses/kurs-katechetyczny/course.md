@@ -4079,7 +4079,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.2. Boże nadanie
 - Plik: `71_02_boze_nadanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](71_02_boze_nadanie.md)
 
 #### 71.3. Uświęcenie
 - Plik: `71_03_uswiecenie.md`
