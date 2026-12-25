@@ -5981,7 +5981,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.9. Księga XCIX — spektrum cnót i wad
 - Plik: `111_09_ksiega_xcix_spektrum_cnot_i_wad.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (588 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_09_ksiega_xcix_spektrum_cnot_i_wad.md)
 
 #### 111.10. Konkordancja z Pismem Świętym
 - Plik: `111_10_konkordancja_z_pismem_swietym.md`
