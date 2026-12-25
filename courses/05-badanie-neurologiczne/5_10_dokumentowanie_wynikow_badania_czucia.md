@@ -276,6 +276,97 @@ W mapie elektronicznej każda warstwa powinna być możliwa do włączenia i wy�
 - Nie należy rysować precyzyjnej granicy, której nie potwierdzono badaniem.
 - Jeżeli badanie obejmowało tylko wybrane punkty, mapa powinna to wyraźnie pokazywać.
 
+#### 6.4.1. 🧩 Pracownia kartograficzna: rozdzielczość mapy, zakres wspólny i niepewność przeniesienia opisu
+
+**Czas:** 105 minut. **Materiały:** wyłącznie papierowy prostokąt z dwunastoma ponumerowanymi polami, drugie wydruki z większymi jednostkami opisu, kalkulator, legenda znaków i koperta z późniejszą informacją. Żaden rysunek nie przedstawia anatomii człowieka, dermatomów, nerwów ani rzeczywistej mapy czucia. Nie wykonujemy badań czucia, nie przykładamy bodźców, nie wykorzystujemy temperatury, nacisku ani aparatury. Nie zbieramy danych klinicznych i nie ustalamy rozpoznania ani poziomu uszkodzenia. Uczymy się zachowywać granice informacji przy odczycie już istniejących opisów.
+
+**Cele dydaktyczne:** uczestnik potrafi wskazać różnicę między punktem reprezentacji, jednostką obszaru a całkowitym zakresem mapy. Rozpoznaje sytuację, w której informacja z większej jednostki nie rozstrzyga statusu wszystkich mniejszych jednostek w jej wnętrzu. Umie przedstawić możliwe granice liczebności bez tworzenia fałszywej precyzji. Potrafi wyjaśnić, że zmiana rozdzielczości opisu nie jest dowodem zmiany funkcji czuciowej, oraz przekazać ograniczenia właściwemu specjaliście w odrębnej notatce.
+
+##### Teoria — opis mapy ma własny zakres i rozdzielczość
+
+Dokumentowanie czucia wymaga oddzielenia obszaru zgłaszanych objawów od wyników określonych obserwacji, a także zachowania modalności, warunków oraz granic badania. Wytyczne dotyczące oceny bólu neuropatycznego opracowane przez EAN, EFIC i NeuPSIG oraz wcześniejsze stanowisko NeuPSIG dotyczące ilościowego badania czucia wskazują znaczenie doboru odpowiednich metod, ich właściwego zastosowania i ograniczeń samodzielnego wnioskowania na podstawie pojedynczego narzędzia [W1–W2]. W badaniach nad wartościami odniesienia QST wykorzystuje się między innymi podział ze względu na okolice ciała i właściwości badanej populacji [W3]. Nie realizujemy tu żadnego z tych protokołów. Przywołane dokumenty wskazują, dlaczego samo określenie wyniku bez obszaru i warunków nie wystarcza do jego interpretacji.
+
+W odrębnym kontekście standard ISNCSCI wymaga zachowania statusów punktów, których nie można wiarygodnie zbadać, oraz oznaczania elementów klasyfikacji, których nie można ustalić na podstawie posiadanych danych [W4]. To przykład zasady dokumentowania niepewności, a nie reguła, którą można dowolnie przenieść na każdy rodzaj mapy czucia. Nie stosujemy rzeczywistych punktów, skal, kryteriów ani formularza ISNCSCI.
+
+Na potrzeby modelu wprowadzamy dwanaście jednakowych kart A1–A12. Stan X oznacza cechę przypisaną w fikcyjnym opisie. Stan 0 oznacza jawny brak tej cechy w rozstrzygniętej jednostce. U oznacza brak podstaw do rozstrzygnięcia. X nie odpowiada hipoestezji, allodynii, bólowi, zaburzeniu czucia ani żadnej konkretnej manifestacji klinicznej. Symbol 0 nie oznacza normy zdrowotnej.
+
+Mapa w wyższej rozdzielczości składa się z dwunastu jednostek A1–A12. Mapa w niższej rozdzielczości składa się z czterech większych jednostek B1–B4, z których każda agreguje trzy pola A. To opis matematyczny przygotowanego arkusza, nie sposób dzielenia ciała osoby. W modelu istnieją różne reguły opisu większej jednostki, np. „co najmniej jedno pole X” lub „wszystkie trzy pola X”. Obie reguły dają pozornie tę samą etykietę X w zapisie większego obszaru, lecz ich znaczenia są odmienne. Bez znajomości reguły nie wolno przenosić etykiety na wszystkie składowe.
+
+##### Przykład rozwiązany 1: pełna mapa i jej agregacja
+
+| Jednostka B | Pola A w jej obrębie | Stan pól A | Wynik wg co najmniej jednego X | Wynik wg wszystkich X |
+|---|---|---|---|---|
+| B1 | A1 A2 A3 | X, X, 0 | X | 0 |
+| B2 | A4 A5 A6 | 0, 0, 0 | 0 | 0 |
+| B3 | A7 A8 A9 | X, X, X | X | X |
+| B4 | A10 A11 A12 | 0, X, 0 | X | 0 |
+
+Krok 1. Liczymy sześć pól X w dwunastu małych polach: A1, A2, A7, A8, A9, A11. Pokrycie wynosi 12/12, udział X wynosi 6/12 = 50%. 
+
+Krok 2. Stosujemy pierwszą regułę agregacji. Trzy spośród czterech dużych jednostek mają przynajmniej jedno X: B1, B3, B4. Wynik wynosi 3/4 = 75% dużych jednostek według tej definicji. Nie oznacza to 75% pierwotnych jednostek A. Każda dodatnia jednostka B może zawierać różną liczbę X.
+
+Krok 3. Stosujemy drugą, odrębną regułę: wszystkie trzy pola muszą mieć X. Spełnia ją tylko B3, czyli 1/4 = 25% dużych jednostek. Te trzy odsetki 50%, 75%, 25% są poprawne arytmetycznie i odpowiadają na różne pytania. Nie jest to dowód, że jakiś stan nasilił się albo osłabł. Zmieniła się jednostka opisu i definicja kategorii.
+
+Krok 4. Opisujemy, czego nie wolno odtworzyć z agregatu. Jeśli mamy jedynie B1=X według pierwszej reguły, wiemy, że od jednego do trzech pól A1–A3 ma X. Nie wiemy, które pole. Jeśli mamy B1=0 według drugiej reguły, wiemy, że nie wszystkie trzy są X: możliwych jest zero, jedno albo dwa pola X. Nie oznacza to automatycznie braku cechy w każdym polu. Właściwy zapis przedstawia zakres stwierdzenia, nie imputuje położenia.
+
+##### Przykład rozwiązany 2: granice wynikające z raportu o większych polach
+
+Drugi fikcyjny raport zawiera wyłącznie agregaty: B1=X, B2=0, B3=X, B4=U. Reguła to „co najmniej jedno X”; założono, że wartość 0 w B2 oznacza jawny brak X we wszystkich odpowiadających mu polach, natomiast B4 pozostaje nieznane.
+
+W B1 i B3 jest po co najmniej jednym X, co daje minimum dwa pola A z X. Każdy z tych dwóch obszarów może zawierać po trzy X, a B4 może zawierać od zera do trzech. B2 nie zawiera X według zadanych reguł. Maksimum wynosi 3+0+3+3 = 9. Dopuszczalny zakres liczby X w dwunastu polach wynosi 2–9, czyli 16,67–75%. Zakres pochodzi z logicznych ograniczeń modelu. Nie jest przedziałem ufności, szacunkiem prawdopodobieństwa ani miarą całkowitej powierzchni rzeczywistego deficytu.
+
+Stopień kompletnych zapisów na poziomie B wynosi 3/4 = 75%, jednak dokładny status każdego małego pola znamy jedynie w B2, czyli dla trzech spośród dwunastu pól A. Pozostałe większe obszary opisane jako X zawierają informację ograniczającą możliwe warianty, ale nie pozwalającą przypisać dokładnych statusów do konkretnych pól. Dlatego nie wolno mówić, że pokrycie rozstrzygniętej mapy A wynosi również 75%. To istotny przykład różnicy pomiędzy kompletnością na różnych poziomach opisu.
+
+##### Przykład rozwiązany 3: korekta reguły, nie pomiar
+
+Wersja v1 drugiego raportu zawierała B1=X i B3=X, ale nie podawała reguły przypisania. W wersji v2 odnaleziono dokumentację, która potwierdziła regułę „co najmniej jedno X” dla B1 i B3 oraz jawne zero B2. Nie pojawiło się nowe badanie ani nowy wynik. Poprawiła się wiedza o znaczeniu zapisu. Dopiero teraz wolno obliczyć powyższe granice 2–9. B4 nadal pozostaje U. Nie wpisujemy do mapy dokładnego kształtu zaznaczenia w B1/B3. 
+
+Wersję v1 zachowujemy jako wcześniejszy stan informacji; w v2 zapisujemy datę uzupełnienia metryki, datę dokumentu źródłowego oraz przyczynę zmiany. W rzeczywistej dokumentacji korektę wykonuje uprawniona osoba w odpowiednim systemie. Nie wolno zmieniać statusów mapy samodzielnie ani ukrywać wcześniejszego zapisu.
+
+```mermaid
+flowchart TD
+ A["Ustal mapę, jednostki i metrykę"] --> B["Sprawdź regułę większej jednostki"]
+ B --> C{"Czy reguła i odpowiadające pola są potwierdzone?"}
+ C -->|Nie| D["Oznacz brak podstawy do przeniesienia"]
+ C -->|Tak| E["Zapisz zakres informacji w każdym polu"]
+ E --> F["Policz jedynie uzasadnione granice"]
+ D --> G["Raportuj pokrycie i nierozstrzygnięte miejsca"]
+ F --> G
+ G --> H["Zachowaj datę i wersję opisu"]
+ H --> I["Przekaż ograniczenia specjaliście bez rozpoznania"]
+```
+
+**Tekst alternatywny:** zacznij od identyfikacji mapy i jednostek. Ustal regułę powstawania oznaczeń większych obszarów oraz ich odpowiadające pola. Gdy brakuje podstawy, zaznacz niepewność. Nie przypisuj szczegółowych statusów bez dowodu; wyznacz tylko możliwe granice zgodne z zadanymi regułami. Podaj pokrycie i poziom opisu, zachowaj historię wersji, przekaż ograniczenia odpowiedzialnemu specjaliście.
+
+##### ✍️ Praca samodzielna (40 minut)
+
+1. Mapa M ma dwanaście pól A. B1 zawiera X,0,0; B2 X,X,0; B3 0,0,0; B4 X,X,X. Oblicz udział X w A, udział większych jednostek według „co najmniej jedno” i „wszystkie”. Wyjaśnij różne mianowniki.
+2. Druga mapa N ma B1=0, B2=X, B3=U, B4=X, reguła „wszystkie trzy pola X”. Dla B1 wiemy tylko, że przynajmniej jedno pole jest 0. Ustal logiczny zakres liczby X w A. Ile konkretnych pól ma potwierdzony indywidualny status? Wyjaśnij, dlaczego B1=0 w tej regule nie oznacza trzech zer.
+3. Dwa raporty wskazują B2=X. Pierwszy dotyczy reguły „przynajmniej jedno X”, drugi reguły „wszystkie pola X”. Czy na podstawie tej zgodności etykiety można wnioskować o niezmienności mapy A? Podaj dwa przykłady mniejszych zestawów, które spełniają pierwszą, ale nie drugą regułę.
+4. Starszy raport O posiada identyfikatory B1–B4, późniejszy używa takich samych liter, ale brakuje tabeli odpowiadających im pól A. Czy można porównać obszary tylko po etykietach? Sformułuj jedno neutralne pytanie do odpowiedzialnej osoby i zapisz, dlaczego brak przypisania nie oznacza braku cechy.
+5. Przygotuj raport 100–150 słów do prowadzącego o przykładach 1–3. Uwzględnij poziom jednostki, trzy odsetki, logiczny zakres drugiej mapy oraz zmianę wersji. Wyraźnie zaznacz granice modelu i to, że przy rzeczywistych objawach nagłego ciężkiego pogorszenia konieczna pomoc ma pierwszeństwo przed kompletowaniem mapy. Nie proponuj określonej procedury badania.
+
+##### 🔑 Klucz i rubryka 12 pkt
+
+1. W M sześć pól X, 6/12=50%. Według „co najmniej jedno” X trzy duże jednostki, 3/4=75%, według „wszystkie” jedna, 1/4=25%. Odsetki dotyczą różnych jednostek i definicji.
+2. B2/B4 zawierają po trzy X (sześć). B1 zawiera od zera do dwóch X, B3 zero do trzech. Zakres6–11 z12. Indywidualne statusy znane dla sześciu pól z B2/B4, nie da się ustalić, które pole w B1 jest zerem. Nie przypisujemy trzech zer tylko dlatego, że nie spełniono reguły wszystkich X.
+3. Nie. Przykładowo [X,0,0] i [0,X,X] spełniają pierwszą regułę, ale nie drugą. Identyczność etykiety może skrywać zmianę reguły, rozkładu lub obojga.
+4. Nie można potwierdzić, że etykiety odnoszą się do tego samego obszaru. Pytanie przykładowe: „Czy dostępna jest tabela przypisania jednostek B do odpowiadających jednostek A dla obu wersji?”. Brak metryki nie jest obserwacją braku cechy.
+5. Raport powinien zawierać 50% pól A i 75%/25% pól B, zakres2–9 przy B4=U i warunkach przykładu 2, pokrycie3/4 na poziomie B lecz dokładnie rozstrzygnięte indywidualne pola 3/12. W v2 uzupełniono metrykę, nie wykonano nowego badania. Wyraźnie zaznacz brak klinicznego znaczenia modelu.
+
+Punktacja: zadanie 1 — 3 pkt; 2 — 3; 3 — 2; 4 — 2; 5 — 2. Proponowany próg formatywny 9/12, po korekcie błędów krytycznych związanych z przypisywaniem modelowi znaczenia klinicznego, samodzielnym wykonywaniem prób lub opóźnianiem właściwej pomocy. To ocena dokumentowania, nie kwalifikacji do badania neurologicznego.
+
+##### 🌍 Źródła i materiały międzynarodowe
+
+- [W1] EAN/EFIC/NeuPSIG, [Guidelines on neuropathic pain assessment](https://onlinelibrary.wiley.com/doi/full/10.1111/ene.15831), EN, 2023; znaczenie rodzaju danych i ograniczeń.
+- [W2] NeuPSIG, [Value of quantitative sensory testing in neurological and pain disorders](https://pubmed.ncbi.nlm.nih.gov/23742795/), EN, 2013; standaryzacja i granice samodzielnej interpretacji.
+- [W3] DFNS, [Reference data for quantitative sensory testing](https://pubmed.ncbi.nlm.nih.gov/20965658/), EN, 2010; zależność wartości odniesienia od testowanej okolicy i populacji, nie instrukcja obliczania progu.
+- [W4] ASIA/ISCoS, [International Standards for Neurological Classification of Spinal Cord Injury: Revised 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC8152171/), EN; znaczenie oznaczenia braku możliwości rozstrzygnięcia, bez wykonywania badania.
+- WHO, [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN; rozróżnienie opisu funkcjonowania od rozpoznania.
+- American Spinal Injury Association, [ISNCSCI Ask the Experts – ASIA Webinar](https://www.youtube.com/watch?v=sif2zrGMRk8), YouTube, EN, 2026; publiczny materiał edukacyjny. Sprawdzono opis i wydawcę, nie odtwarzano filmu i nie potwierdzono praw kopiowania. Nie wykonywać prezentowanych czynności, link jedynie uwidacznia specjalistyczny charakter tej klasyfikacji.
+
+Dostęp 25.12.2026. Nie zweryfikowano odpowiednich materiałów PL/CZ/SK/RU/ZH w tym przebiegu, nie zastępujemy ich anonimowymi źródłami. Wymagana recenzja neurologiczna i dydaktyczna; nie testowano importu Moodle.
+
 ### 6.5. Przykładowa legenda mapy
 
 | Symbol | Znaczenie |
