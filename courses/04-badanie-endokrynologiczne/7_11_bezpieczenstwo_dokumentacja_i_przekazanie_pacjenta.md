@@ -52,8 +52,82 @@ Alternatywa tekstowa: zapisz stan wyniku i jego źródło, przekaż informację 
 
 [Karta ćwiczeń CSV](materialy/7_11_karta_otwartych_wynikow.csv). W parach zaproponuj pierwsze zdanie przekazu, określ jedną niewiadomą i zapisz, na jakiej podstawie zadanie pozostaje otwarte albo jest zamykane. Warunek zaliczenia: czas, źródło i następny krok są odtwarzalne, a zapis nie obiecuje wykonania, którego nie potwierdzono.
 
+## 7.11.6. Pracownia A: przekaz strukturyzowany, a nie odczyt całej dokumentacji
+
+W sytuacji zmiany zespołu nadawca ma do dyspozycji szereg zapisów: historię objawów, wyniki, informacje o przygotowaniu do badań oraz plan dalszego postępowania. Celem przekazu nie jest mechaniczne odczytanie kolejnych stron. Trzeba ustalić, które fakty są potrzebne do bezpiecznego wykonania następnego zadania, a które szczegóły pozostają dostępne do sprawdzenia. W ćwiczeniu nie rozstrzygamy leczenia ani rozpoznania. Uczymy się informować o niepokojącej zmianie stanu i ustalać odpowiedzialność w ramach roli zawodowej.
+
+AHRQ w programie TeamSTEPPS opisuje narzędzia SBAR, I-PASS i zamknięte pętle komunikacji [4]. SBAR pomaga uporządkować sytuację, tło, ocenę i rekomendację. W kursie osoba bez odpowiednich uprawnień nie przedstawia własnej diagnozy jako oceny klinicznej: przekazuje zaobserwowane fakty i potrzeby konsultacji. I-PASS obejmuje m.in. istotne informacje o stanie, podsumowanie, listę zadań, przewidywane trudności oraz podsumowanie przez odbiorcę. Narzędzia nie stanowią kodeksu polskiej dokumentacji medycznej. W placówce korzysta się z rzeczywiście obowiązującej procedury.
+
+| Pole SBAR | Przykładowa treść fikcyjnej rozmowy |
+|---|---|
+| S – sytuacja | „W trakcie przygotowania do badania osoba zgłasza nagłe pogorszenie samopoczucia; potrzebna ocena właściwego zespołu.” |
+| B – tło | „W dokumentacji jest rozpoznana choroba endokrynologiczna i plan przygotowania do badania, którego szczegóły wymagają sprawdzenia.” |
+| A – ocena w granicach roli | „Zaobserwowałam zmianę stanu; nie ustalam przyczyny. Zgłoszenie ma pierwszeństwo przed badaniem planowym.” |
+| R – następny krok | „Proszę o potwierdzenie odebrania informacji i ustalenie, kto przejmuje dalszą ocenę według procedury.” |
+
+Prowadzący daje trzem uczestnikom role nadawcy, odbiorcy i obserwatora. Rozmowa odbywa się w ćwiczeniu bez użycia prawdziwych telefonów służbowych lub systemów dokumentacji. Odbiorca może przerwać w celu wyjaśnienia niejednoznacznego faktu. Nadawca nie powinien powtarzać całego wywiadu, jeśli właściwy odbiorca potrzebuje najpierw wiadomości alarmowej. Obserwator zapisuje kolejność i rozróżnia fakty, kwestie nieustalone oraz czynności rzeczywiście potwierdzone. Po dwóch minutach grupa odwraca role.
+
+**Film źródłowy w języku angielskim:** [AHRQ – SBAR in Inpatient Medical Teams](https://www.ahrq.gov/teamstepps-program/resources/additional/sbar.html), materiał szkoleniowy z odtwarzaczem YouTube osadzonym na stronie instytucji. Przeczytaj opis i rozpoznaj, jakie elementy informacji należą do struktury SBAR. **Alternatywa tekstowa:** [przewodnik do omówienia filmu](https://www.ahrq.gov/sites/default/files/wysiwyg/teamstepps-program/video/sbar-inpatient-guide.pdf), zawierający pytania dydaktyczne. Materiały są dostępne u wydawcy; nie pobieramy nagrania, nie przypisujemy mu otwartej licencji bez potwierdzenia, nie potwierdzono odtwarzania w Moodle.
+
+## 7.11.7. Pracownia B: przejście od odczytu do zamkniętej pętli
+
+**Grafika źródłowa:** [AHRQ – Communication, Overview of Key Concepts and Tools](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html), sekcja dotycząca zamkniętej pętli komunikacji. Opis alternatywny: schemat przedstawia nadawcę przekazującego wiadomość, odbiorcę zwracającego informację o zrozumieniu i nadawcę potwierdzającego jej poprawność. Odbiór informacji nie jest równoznaczny z wykonaniem zadania. Autor/wydawca: Agency for Healthcare Research and Quality; język angielski, odsyłacz do oficjalnej strony, bez kopiowania grafiki. Zweryfikowano 26.12.2026; warunków redystrybucji konkretnej grafiki nie potwierdzono.
+
+W pierwszej rundzie odbiorca ma powtórzyć trzy pola, które uczestnik prowadzący celowo może wypowiedzieć niejednoznacznie: nazwę oznaczenia, jednostkę i status raportu. W drugiej rundzie nadawca zadaje pytanie o przejęcie zadania. Gdy odbiorca odpowiada „rozumiem”, nie zapisujemy „sprawdzono wynik”. Gdy odpowiada „przyjmuję zadanie”, nie zapisujemy „wykonano”. Gdy w ćwiczeniu powie, że zakończył uzgodnioną czynność, dopiero wówczas zapisujemy rzeczywisty stan, uwzględniając źródło potwierdzenia.
+
+| Stan | Dowód w symulacji | Czego nie wolno wnioskować |
+|---|---|---|
+| Zlecenie przygotowane | Zapis planu | Że zostało wysłane |
+| Wiadomość wysłana | Ślad przekazu | Że właściwy odbiorca ją przeczytał |
+| Odbiór potwierdzony | Odpowiedź odbiorcy | Że przejął ocenę kliniczną |
+| Zadanie przejęte | Jednoznaczne ustalenie odpowiedzialności | Że czynność została wykonana |
+| Działanie potwierdzone | Odpowiedni ślad wykonania | Że problem kliniczny został rozwiązany |
+
+Każdy zespół przygotowuje jeden przypadek, w którym odpowiedź obala pierwotne założenie o statusie zadania. Na przykład wiadomość znajdowała się w folderze roboczym i nie została wysłana. Zamiast przypisać winę konkretnej osobie, należy zaktualizować stan i skorzystać z właściwej procedury. Przypominanie o zadaniu nie może zastępować pilnego zgłoszenia pogorszenia.
+
+## 7.11.8. Pracownia C: pięć obliczeń kontrolnych
+
+Poniższe arytmetyczne przykłady nie zawierają progów kwalifikacyjnych, schematów leczenia ani rzeczywistych danych. W celu sprawdzenia zgodności dokumentacji zachowujemy datę, jednostkę oraz oryginalną wersję raportu. Nie obliczamy dawek.
+
+| Karta | Dane fikcyjne | Zadanie |
+|---|---|---|
+| E1 | Próbka pobrana 08:15; raport dostępny 09:05 | Oblicz odstęp między zdarzeniami |
+| E2 | Raport poprawiony 11:10; potwierdzono odbiór 11:22 | Oblicz odstęp; nie utożsamiaj z czasem leczenia |
+| E3 | W jednym raporcie 0,25 mg, w drugim 250 µg, hipotetyczna ta sama ilość masy | Porównaj jednostki, nie interpretuj klinicznie |
+| E4 | 12 pozycji otwartych: potwierdzony odbiór 9, przejęto 7, wykonano 5 | Policz odrębne odsetki |
+| E5 | Wynik pobrany 23:40, raport dostępny 00:25 kolejnego dnia | Uwzględnij zmianę daty |
+
+Klucz: E1 = 50 minut; E2 = 12 minut; E3: 0,25 mg = 250 µg, o ile chodzi o tę samą wielkość fizyczną, natomiast porównywanie oznaczeń wymaga także zgodności metody i pozostałych jednostek; E4: odbiór 75%, przejęcie około 58,3%, wykonanie około 41,7% wszystkich pozycji; E5 = 45 minut. Żaden z tych ilorazów nie definiuje akceptowalnego czasu reakcji klinicznej. W szczególności nie czekamy, aż obliczenia wskażą zakończenie przydzielonego czasu, jeżeli pacjent jest w stanie nagłym.
+
+## 7.11.9. Osiem przypadków endokrynologicznych: odczyt i odpowiedzialność
+
+1. **Podejrzenie gwałtownego pogorszenia u osoby z rozpoznaną niewydolnością nadnerczy.** Przekaż właściwemu zespołowi zmianę stanu, znaną chorobę i dostępny plan postępowania; nie opóźniaj pomocy w celu znalezienia pełnego raportu i nie modyfikuj leków bez kompetencji.
+2. **Laboratorium informuje o skorygowanym wyniku oznaczenia hormonalnego.** Sprawdź, do której próbki odnosi się korekta oraz kto widział poprzednią wersję. Przekaż korektę zgodnie z procedurą i odnotuj potwierdzenie.
+3. **Po planowej konsultacji pozostaje nieodczytany raport.** Wskaż nazwę oczekiwanego badania, osobę odpowiedzialną za sprawdzenie i drogę eskalacji. Nie pozostawiaj pozornie zakończonego zadania.
+4. **Dwa wyniki pochodzą z różnych metod i zawierają różne jednostki.** Nie formułuj trendu przed kontrolą porównywalności; zachowaj dane źródłowe i poproś o właściwą ocenę.
+5. **Pacjent opisuje nagłe pogorszenie, lecz urządzenie nie zarejestrowało wartości.** Brak pomiaru nie wyklucza zagrożenia. Zgłoszenie objawów właściwemu zespołowi poprzedza próbę uzupełnienia zapisu.
+6. **Podczas zmiany dyżuru rodzina zgłasza niepokojący nowy objaw.** Zapisz czas i źródło informacji, przekaż ją zgodnie z pilnością; nie zastępuj relacji rodziny własną hipotezą.
+7. **Osoba prosi o wyjaśnienie sposobu otrzymania oczekiwanego wyniku po wypisie.** Ułatw uzyskanie zrozumiałej informacji od uprawnionego zespołu. Nie obiecuj terminu, którego placówka nie potwierdziła. Poproś o powtórzenie ustalonego sposobu kontaktu własnymi słowami.
+8. **W rezultacie awarii systemu raporty nie są dostępne.** Zastosuj lokalną procedurę ciągłości pracy, oznacz dane nieznane i odnotuj rzeczywisty sposób przekazania. Nie wysyłaj raportu prywatnym kanałem niezatwierdzonym przez placówkę.
+
+W każdej karcie określ: pierwszą informację do przekazania, dane wymagające sprawdzenia, odbiorcę i kryterium potwierdzenia działania. Obserwator ocenia poprawność rozróżnienia roli i danych oraz reagowania na zagrożenie. Nie wymaga samodzielnego rozpoznania przyczyn ani wskazania konkretnego leku.
+
+## 7.11.10. Pracownia D: dostępna informacja dla osoby opuszczającej placówkę
+
+Nie wszyscy uczestnicy mogą sprawdzić wynik w serwisie internetowym. W fikcyjnym zadaniu jedna osoba ma ograniczone możliwości obsługi telefonu, inna słabiej słyszy, jeszcze inna potrzebuje prostego komunikatu w innym języku. Zaproponuj właściwą, uzgodnioną drogę kontaktu zgodną z procedurą placówki. Nie przekazuj poufnych danych osobie towarzyszącej bez podstawy. Nie obiecuj wyniku przez e-mail lub komunikator na podstawie samego życzenia uczestnika.
+
+Zaproponuj zdanie teach-back: „Chcę sprawdzić, czy dobrze wyjaśniłam sposób otrzymania informacji. Jak Pani opisze następny krok?”. W razie niezgodności popraw wyjaśnienie i ponownie sprawdź jego zrozumienie. Nie jest to egzamin sprawności intelektualnej osoby. Oceniamy jakość przekazu, nie inteligencję czy znajomość języka pacjenta.
+
+## 7.11.11. Podsumowanie i projekt interaktywny
+
+Zadanie końcowe: opracuj cztery fikcyjne karty przekazu na podstawie stacji i zaznacz w każdej, co pozostaje otwarte. Rubryka obejmuje 0–4 punkty za poprawność faktów i jednostek, 0–4 za priorytet bezpieczeństwa, 0–4 za identyfikację odbiorcy, 0–4 za rozróżnienie stanów zadania i 0–4 za dostępność komunikacji. Błędem krytycznym jest opóźnienie pilnej pomocy, dopisanie nieistniejącego wyniku lub potwierdzenie niewykonanego działania. Wysoka punktacja z pozostałych kryteriów nie kompensuje tych uchybień.
+
+**Projekt H5P (tekstowy, nie pakiet):** osiem pytań opartych na przypadkach z 7.11.9, trzy możliwości wyboru następnego kroku. Przykład: „Odbiorca prawidłowo powtórzył treść, lecz nie przejął zadania. Co zapisujesz?”. Prawidłowa odpowiedź: odbiór i zrozumienie potwierdzone, odpowiedzialność nadal do ustalenia. Odpowiedź „zadanie zamknięte” myli dwa różne stany. Kolejne pytania powinny odróżniać wynik oczekiwany, skorygowany, nieporównywalny i brak pomiaru. Przed tworzeniem ćwiczenia w Moodle należy sprawdzić dostępność klawiaturową, poprawność informacji zwrotnej oraz zgodność terminologii z placówką.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Zasady wezwania pomocy w Polsce](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).
 2. Agency for Healthcare Research and Quality. Inpatient-to-Outpatient Transitions [Internet; cyt. 4 gru 2026]. [Przegląd bezpieczeństwa przekazu](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-care-transitions5.html).
 3. Agency for Healthcare Research and Quality. TeamSTEPPS: Check-Back (or Repeat-Back) [Internet; cyt. 4 gru 2026]. [Instrukcja metody](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html).
+
+4. AHRQ. [Communication: Overview of Key Concepts and Tools](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html); [SBAR in Inpatient Medical Teams](https://www.ahrq.gov/teamstepps-program/resources/additional/sbar.html). Dostęp 26.12.2026. Narzędzia szkoleniowe w kontekście amerykańskim.
