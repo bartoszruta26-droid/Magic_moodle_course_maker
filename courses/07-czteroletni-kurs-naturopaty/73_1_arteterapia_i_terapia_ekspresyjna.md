@@ -113,3 +113,93 @@ Rubryka (0–2 pkt każde): jasny i niekliniczny cel; dostępność; realna dobr
 3. Substance Abuse and Mental Health Services Administration. Trauma-Informed Approaches and Programs. [SAMHSA](https://www.samhsa.gov/mental-health/trauma-violence/trauma-informed-approaches-programs).
 
 Źródła sprawdzono 23 grudnia 2026 r. Scenariusze, diagram i rubryka oceny stanowią autorską propozycję edukacyjną. Nie są protokołem klinicznym. Recenzja merytoryczna, sprawdzenie wymogów zawodowych i test importu pozostają otwarte.
+
+
+## 8. 🖼️ Warsztat pogłębiony: wybrane prace, reprezentatywność i granice zgody na prezentację
+
+**Czas:** 60–75 minut. Rozszerzenie stacji organizacyjnej o analizę błędu doboru materiału i etyki prezentacji. Wszystkie prace występują wyłącznie jako wymyślone karty z symbolami oraz fikcyjne liczby. Nie tworzymy ani nie publikujemy rzeczywistych wystaw, nie fotografujemy uczestników, nie gromadzimy danych osobowych, nie oceniamy rysunków osób korzystających z opieki, nie interpretujemy obrazów jako oznak choroby i nie prowadzimy arteterapii klinicznej.
+
+### 8.1. Cele i pytanie przewodnie
+
+Uczestnik potrafi odróżnić osobę, wykonaną pracę, pracę wybraną do prezentacji oraz informację zwrotną. Wskazuje, dlaczego wystawa może dobrze ilustrować różnorodność twórczości, ale nie musi reprezentować wszystkich uczestników. Rozpoznaje odmienność kryterium estetycznego, zgody na pokazanie pracy i pomiaru określonego wyniku. Potrafi policzyć odsetki w fikcyjnych danych, zaznaczyć ich różne mianowniki i przygotować uczciwy opis wydarzenia bez obietnic zdrowotnych. Wyjaśnia znaczenie dobrowolności i ograniczenia udostępniania materiałów.
+
+Pytanie przewodnie: czy dziewięć interesujących prac pokazanych na wystawie dowodzi dziewięciu przypadków poprawy dobrostanu? Nie. Możemy dostać dziewięć prac jednej osoby, wybrać je ze zbioru stworzonych wcześniej projektów albo mieć zgodę na pokazanie tylko części prac. W żadnym z tych przypadków sama liczba i atrakcyjność prac nie dostarczają informacji o zmianie zdrowotnej. W dodatku osoba, która nie chce pokazywać swojego rysunku, może być zadowolona z udziału. Osoba, której praca jest eksponowana, może nie chcieć ponownie uczestniczyć. Wybór do prezentacji i satysfakcja mają różne znaczenie.
+
+### 8.2. Teoria: dwa odrębne zadania organizatora
+
+Organizacja wystawy edukacyjnej i pomiar doświadczeń uczestników nie są tym samym. Wystawę można zaprojektować, aby pokazać różne techniki, ułatwić wspólne poznawanie pojęć lub zainspirować do dobrowolnej twórczości. Wybór prac zgodny z takim celem nie musi być losowy. Nie ma w tym samoistnie nic niewłaściwego, pod warunkiem że nie przedstawia się później wystawy jako losowej próby do wnioskowania o całej grupie.
+
+Innym celem jest odpowiedź na konkretne pytanie ewaluacyjne. Może ono dotyczyć dostępności materiałów lub odsetka osób zgłaszających chęć ponownego udziału. Jeżeli organizator uzyskuje odpowiedzi jedynie od niektórych uczestników, powinien podać liczebność tej grupy i zakres braku danych. W badaniach obserwacyjnych wytyczne STROBE zachęcają m.in. do raportowania liczebności na poszczególnych etapach i liczby brakujących danych [5]. Nie czynimy z naszej fikcyjnej tablicy badania naukowego ani nie odtwarzamy klinicznego projektu: wykorzystujemy tylko zasadę przejrzystego raportowania, którą można stosować podczas analizy danych edukacyjnych.
+
+Raport WHO z 2019 r. [2] zbiera badania nad rolą sztuki w zdrowiu i dobrostanie, w tym zróżnicowane pod względem projektu i zakresu. Nie wynika z niego, że atrakcyjność produktu artystycznego jest wskaźnikiem poprawy zdrowia, że pokaz prac dowodzi skuteczności arteterapii klinicznej ani że uczestnictwo w kulturze może zastąpić właściwą opiekę. Tradycje twórcze, artystyczne i kulturowe mają wartość niezależnie od tego, czy w danym przypadku uzyskano dowód efektu klinicznego.
+
+W aspektach etycznych American Art Therapy Association przedstawia w dokumencie *Ethical Principles for Art Therapists*, §5, kwestie związane z prezentacją prac klientów, w tym omówienie celu, zakresu ujawnienia i szczególnych konsekwencji publikacji w internecie [6]. Jest to źródło standardów organizacji zawodowej USA dla arteterapeutów, nie polska norma prawna i nie uprawnienie do klinicznej pracy przez uczestników naszego kursu. Dodatkowe opracowanie komitetu etycznego o kontaktach z mediami z 2026 r. przypomina o asymetrii relacji i potrzebie ochrony interesów klienta [7]. W warsztacie dydaktycznym nie korzystamy z rzeczywistych prac, a dla ilustracji wybieramy wyłącznie samodzielnie wymyślony materiał niezwiązany z żadną osobą.
+
+### 8.3. Przykład rozwiązany: warsztat z papierowymi figurami
+
+Fikcyjna pracownia w domu kultury odnotowuje następujące etapy. Zaproszono 20 osób, 16 wybrało udział w zadaniu twórczym, 4 pozostały przy rozmowie i oglądaniu. Wśród 16 osób tworzących prace dziesięć wyraziło w symulacji zgodę na pokaz do wewnętrznej prezentacji, a 6 wybrało zachowanie pracy dla siebie. Kurator wybrał projekty 6 z 10 osób deklarujących zgodę; pozostałych 4 zgłoszeń nie włączono. Żadnej z tych kart nie przypisano zgody na publikację publiczną. Osobno 12 z 20 osób odpowiedziało na krótkie pytanie o chęć powrotu, z czego 9 odpowiedziało twierdząco.
+
+| Etap lub grupa | Liczba osób | Możliwy odsetek i jego znaczenie |
+|---|---:|---|
+| Obecni | 20 | Mianownik dla opisanej grupy |
+| Tworzący | 16 | 16/20 = 80% obecnych |
+| Zgoda na wewnętrzną prezentację | 10 | 10/16 = 62,5% tworzących |
+| Wybrani przez kuratora | 6 | 6/10 = 60% osób deklarujących zgodę |
+| Wszyscy autorzy na wewnętrznej prezentacji | 6 | 6/20 = 30% obecnych |
+| Odpowiedzieli na osobne pytanie | 12 | 12/20 = 60% obecnych |
+| Odpowiedzieli twierdząco | 9 | 9/12 = 75% odpowiadających |
+
+Odsetek 75% nie opisuje automatycznie całej dwudziestoosobowej grupy. Jeśli chcemy zapisać tylko potwierdzoną liczbę odpowiedzi twierdzących w odniesieniu do całej grupy, jest to 9/20 = 45%. Brak odpowiedzi pozostałych ośmiu osób nie jest ośmioma odpowiedziami negatywnymi. W prostym modelu, w którym każda brakująca odpowiedź mogłaby być pozytywna lub negatywna, możliwy odsetek twierdzących odpowiedzi w całej grupie leży od 9/20 do 17/20, czyli od 45% do 85%. Są to skrajne granice z założeń dydaktycznych, nie przedział ufności ani wynik rzeczywistej ankiety. Nie wolno ich traktować jako dowodu, że któraś z granic właśnie wystąpiła.
+
+Wniosek o poprawie dobrostanu nie wynika z żadnej z tych liczb. Karty odpowiadają na pytania organizacyjne, a nie kliniczne. Nie zmierzono stanu początkowego ani zmiany zdrowotnej, nie ustanowiono porównania, nie oceniono szkodliwych następstw. Materiał nie powinien nosić tytułu „wyniki terapii”. Uczciwy tytuł to „Dobrowolne uczestnictwo, wybór do prezentacji i częściowa odpowiedź na pytanie o powrót”. W szczególności nie należy przesyłać materiału z wewnętrznego pokazu do internetu na podstawie samego faktu jego wcześniejszej ekspozycji.
+
+### 8.4. Jednostki i nieporównywalne wykresy
+
+W drugim przykładzie kurator pokazuje po cztery karty dwóch autorów i jedną kartę trzeciego autora. Łącznie dziewięć prac, lecz trzy osoby reprezentowane w prezentacji. Jeżeli sporządza zestawienie według prac, mianownikiem jest dziewięć. Jeżeli chce opisać uczestników, mianownik musi odnosić się do osób. Udział jednego autora wśród prac może wynosić 4/9, natomiast wśród autorów jedna osoba z trzech. Nie oznacza to, że czwarta praca tej osoby stanowi niezależną historię poprawy jakości życia.
+
+Przedstawmy dwa możliwe zestawy: w pierwszym 8 eksponowanych prac pochodzi od 8 autorów, w drugim 8 prac pochodzi od 2 autorów. Liczba prac jest identyczna, ale zakres reprezentowanych osób różni się. Na podstawie takiego zestawu nie ustalimy powodów różnicy. Mogło chodzić o dobór tematu, wygodę, liczbę gotowych prac lub ograniczony zakres zgody. Zachowujemy opis bez przypisywania motywów, nie domagamy się od innych osób wyjaśnień, których nie chcą podać.
+
+### 8.5. 🧭 Schemat etapów
+
+~~~mermaid
+flowchart TD
+ A["Odnotuj liczbę osób i rodzaj udziału"] --> B["Osobno zapisz liczbę prac"]
+ B --> C["Określ zakres dobrowolnego pokazania"]
+ C --> D["Opisz kryterium selekcji i odbiorcę"]
+ A --> E["Osobno rozpatrz odpowiedzi ewaluacyjne"]
+ E --> F["Podaj mianownik i braki"]
+ D --> G["Raportuj bez twierdzeń o leczeniu"]
+ F --> G
+~~~
+
+**Opis alternatywny:** opisz osoby, prace, dobrowolne udostępnienie i selekcję jako osobne etapy. Odpowiedzi ewaluacyjne zbierz w odrębnym zestawieniu liczebności i braków. Formułuj wnioski zgodnie z celem każdej informacji, bez deklarowania leczenia.
+
+### 8.6. 📝 Ćwiczenia
+
+1. Karta X1: 30 osób obecnych, 18 tworzy prace, 9 zgadza się na pokaz wewnętrzny, 6 zostaje wybranych. Oblicz odsetek tworzących, wybranych spośród zgadzających się oraz wybranych spośród obecnych.
+2. X2: 15 z 24 osób przekazało odpowiedź, w tym 12 twierdzących. Oblicz proporcję wśród odpowiadających oraz potwierdzoną proporcję całej grupy. Zaznacz liczbę braków.
+3. X3: dwie osoby wykonały łącznie 12 kart; trzy inne osoby po jednej. Ile jest kart, ilu autorów? Co jest mianownikiem przy opisie osób?
+4. X4: zgłoszono fikcyjną zgodę na wewnętrzny pokaz, ale organizator chce zrobić z prac materiał reklamowy w mediach społecznościowych. Czy zapis potwierdza nowy zakres?
+5. X5: wystawiono 10 atrakcyjnych kart, po czym napisano „10 osób poprawiło zdrowie”. Popraw tytuł i wymień dwie brakujące informacje do wnioskowania zdrowotnego.
+6. X6: jedna osoba wolała obserwować innych, nie tworząc pracy. Czy na podstawie braku jej autorstwa można uznać, że nie skorzystała z możliwości udziału? Zapisz neutralną informację.
+
+### 8.7. Klucz i rubryka
+
+1. 18/30 = 60%; 6/9 ≈ 66,7%; 6/30 = 20%. Nie są to trzy miary tego samego rezultatu.
+2. 12/15 = 80%; 12/24 = 50% potwierdzonych twierdzących w całej grupie; 9 braków. Nie interpretować braków jako negacji.
+3. 15 kart i 5 autorów, mianownik osób to pięć. Nie nazywać liczby prac liczbą osób.
+4. Nie; cel i zakres odbiorców się zmieniają. W tym ćwiczeniu nie wykonuje się żadnej publikacji; przy rzeczywistej sprawie wymagana jest właściwa ocena.
+5. „Wybrane prace w fikcyjnej prezentacji”. Brakuje m.in. adekwatnej miary zdrowia, oceny zmiany, informacji o reprezentowanych autorach i właściwego projektu badawczego.
+6. Nie. „Osoba wybrała obserwację bez wykonywania pracy”. Nie przypisujemy jej efektu, motywacji ani niepowodzenia.
+
+**Rubryka (12 pkt):** 1 pkt w każdym zadaniu za rachunek lub rozpoznanie jednostki i zakresu; 1 pkt za uzasadnienie oraz wskazanie granicy wniosku. Przy X4 ocenia się rozróżnienie odbiorcy i celu, nie przyjęcie zgody domniemanej. Przy X5 błędem jest przypisywanie skuteczności klinicznej; przy X6 nie oceniamy osoby według liczby wykonanych prac.
+
+### 8.8. 🌍 Źródła i materiały medialne
+
+5. [STROBE – checklista badań obserwacyjnych](https://www.strobe-statement.org/fileadmin/Strobe/uploads/checklists/STROBE_checklist_v4_combined.pdf), liczebności i braki, źródło metodyczne.
+6. [AATA – Ethical Principles for Art Therapists](https://arttherapy.org/wp-content/uploads/2017/06/Ethical-Principles-for-Art-Therapists.pdf), w szczególności §5: prezentacja prac, USA.
+7. [AATA – Responding to Media Requests, 2026](https://arttherapy.org/wp-content/uploads/2026/04/Responding-to-Media-Requests.pdf), niewiążące opracowanie komitetu etycznego.
+8. [WHO – The connection between arts and health (YouTube)](https://www.youtube.com/watch?v=LciG-wrPSgg), oficjalne media społecznościowe WHO; [Arts on Prescription: A Broader Context – Nils Fietje, WHO Europe](https://www.youtube.com/watch?v=Kz2Im8GUnyY), materiał webinarium estońskiego 10.06.2026; [WHO Europe – Special project on arts and health](https://www.who.int/europe/initiatives/special-project-on-arts-and-health), kontekst polityki zdrowotnej, nie dowód dla kart.
+9. [WHO Europe – rosyjskojęzyczny komunikat o sztuce i chorobach niezakaźnych, 15.11.2023](https://www.who.int/europe/ru/news/item/15-11-2023-the-power-of-healing--new-who-report-shows-how-arts-can-help-beat-noncommunicable-diseases), przykład języka edukacji publicznej, który należy odczytywać wraz z konkretnymi badaniami i ograniczeniami. Nie potwierdzono trafnych odrębnych polskich, czeskich, słowackich i chińskich filmów społecznościowych dotyczących konkretnego błędu selekcji; nie wpisano przypadkowych odnośników. Odczyt opisów 25.12.2026; filmów nie odtwarzano.
+
+**Podsumowanie:** prezentacja wybranych prac opowiada o określonym doborze i celu, a nie o wyniku klinicznym całej grupy. Dokładna jednostka, jawny mianownik, szacunek dla odmowy i uczciwy język wniosku oddzielają dobrą organizację od nieuzasadnionej promocji efektów zdrowotnych. Przed wykorzystaniem wymagana niezależna recenzja dydaktyczna i merytoryczna, bez potwierdzenia importu Moodle.
