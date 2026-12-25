@@ -296,7 +296,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.4. Kościół jako świątynia Ducha Świętego
 - Plik: `05_04_kosciol_jako_swiatynia_ducha_swietego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_04_kosciol_jako_swiatynia_ducha_swietego.md)
 
 #### 5.5. Cztery znamiona Kościoła
 - Plik: `05_05_cztery_znamiona_kosciola.md`
