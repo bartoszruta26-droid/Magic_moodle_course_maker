@@ -2644,7 +2644,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.10. Ewangelia
 - Plik: `46_10_ewangelia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_10_ewangelia.md)
 
 #### 46.11. Homilia
 - Plik: `46_11_homilia.md`
