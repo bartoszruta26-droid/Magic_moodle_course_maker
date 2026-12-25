@@ -2466,7 +2466,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 43.16. Warsztaty liturgiczne, praktyka nadzorowana i ocena gotowości akolity
 - Plik: `43_16_warsztaty_liturgiczne_praktyka_nadzorowana_i_ocena_gotowosci_akolity.md`
-- Status: do opracowania — ścieżka formacyjna: ministranta księgi – akolity.
+- Status: opracowanie praktyczne (549 słów, 3 stanowiska, 6 przypadków) — ścieżka formacyjna: ministranta księgi – akolity. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](43_16_warsztaty_liturgiczne_praktyka_nadzorowana_i_ocena_gotowosci_akolity.md)
 
 
 ## Tom 4
