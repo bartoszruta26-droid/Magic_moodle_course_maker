@@ -1,0 +1,71 @@
+::ENDO_14_6_01_Naklad::A trwa 8 minut, B 4, C 5. Jaka jest suma czasów pracy? {
+=17 minut#Dodajemy czas każdej czynności.
+~13 minut#To czas procesu w zadaniu A.
+~4 minuty#To długość nakładania się A i B.
+}
+
+::ENDO_14_6_02_Czas_procesu::Proces zaczął się w 2 i zakończył w 15. Ile czasu upłynęło? {
+=13 minut#Odejmij godzinę początku od końca.
+~17 minut#To suma czasów pracy.
+~15 minut#Nie odjęto początku.
+}
+
+::ENDO_14_6_03_Wspolny_odcinek::A trwa od 2 do 10 a B od 2 do 6. Ile minut nakładają się? {
+=4 minuty#Wspólny odcinek to 2 do 6.
+~8 minut#To długość A.
+~12 minut#To suma długości A i B.
+}
+
+::ENDO_14_6_04_Gotowosc::A kończy się w 8, B w 5. C potrzebuje obu. Najwcześniejszy początek C w modelu to {
+=8#Dopiero wtedy zakończono oba.
+~5#A jeszcze trwa.
+~13#Nie sumujemy równoległych czasów końca.
+}
+
+::ENDO_14_6_05_Zmiana_B::A kończy się w 8, B w 10, C trwa 4 i wymaga obu. Koniec C w modelu to {
+=14#Późniejszy koniec to 10 i dodajemy 4.
+~12#Pomija późniejszy koniec B.
+~22#Nie sumujemy końców równoległych zadań.
+}
+
+::ENDO_14_6_06_Skrocenie::Gdy krótsze zadanie kończy się jeszcze wcześniej, ale dłuższe nie zmienia końca, wspólna gotowość {
+=Może pozostać bez zmiany#Zależy od zakończenia obu.
+~Zawsze przesuwa się o tę samą liczbę minut#Nie uwzględnia drugiego warunku.
+~Staje się nieznana nawet przy pełnych danych#Znane końce pozwalają ustalić gotowość modelu.
+}
+
+::ENDO_14_6_07_Wyslanie::Wysłanie B bez potwierdzonego zakończenia oznacza {
+=Znane wysłanie, nieznany wynik weryfikacji#Są to odrębne zdarzenia.
+~Ukończenie B#Brak potwierdzenia wyniku.
+~Brak wykonania A#Nie dotyczy A.
+}
+
+::ENDO_14_6_08_Brak::Brak zapisanej godziny końca C należy traktować jako {
+=Brak danych o zakończeniu#Nie należy tworzyć godziny.
+~Koniec w 0#Nieznany czas nie jest zerem.
+~Koniec po czterech minutach od A#To założenie niepotwierdzone.
+}
+
+::ENDO_14_6_09_Plan::Plan rozpoczęcia C i potwierdzony początek C {
+=Są odrębnymi informacjami#Plan nie dowodzi wykonania.
+~Zawsze mają identyczną datę#Mogą się różnić.
+~Nie wymagają rozróżnienia#Błąd może zniekształcić raport.
+}
+
+::ENDO_14_6_10_Pętla::Do zamkniętej pętli komunikacji należy {
+=Potwierdzenie przez odbiorcę i weryfikacja przez nadawcę#Samo wysłanie nie wystarcza.
+~Wyłącznie wysłanie wiadomości#Nie potwierdza jej zrozumienia.
+~Wyłącznie czas upływu od wysłania#Nie potwierdza odbioru.
+}
+
+::ENDO_14_6_11_Bezpieczenstwo::Czy niepełna dokumentacja powinna opóźniać pilną pomoc w realnym zagrożeniu? {
+=Nie#Pilna pomoc nie zależy od zamknięcia tabeli.
+~Tak, do końca C#To fikcyjny proces archiwalny.
+~Tak, jeśli planowane czasy są nieznane#Brak dokumentu nie uzasadnia zwłoki.
+}
+
+::ENDO_14_6_12_Wniosek::Czy poprawny rachunek czasu archiwum dowodzi skuteczności klinicznej? {
+=Nie#To model organizacyjny, nie badanie kliniczne.
+~Tak, jeżeli suma jest mniejsza#Nie ma takiej podstawy.
+~Tak, gdy wszystkie godziny są znane#Dokładna dokumentacja nie jest dowodem skuteczności.
+}
