@@ -321,7 +321,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.9. Świeccy i ich misja apostolska
 - Plik: `05_09_swieccy_i_ich_misja_apostolska.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_09_swieccy_i_ich_misja_apostolska.md)
 
 #### 5.10. Rodzina jako Kościół domowy w nauczaniu katolickim
 - Plik: `05_10_rodzina_jako_kosciol_domowy_w_nauczaniu_katolickim.md`
