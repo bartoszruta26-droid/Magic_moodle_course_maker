@@ -562,3 +562,98 @@ Zweryfikowane 25.12.2026.
 - 🎬 Histiocytosis Association, webinar „Pulmonary Langerhans cell histiocytosis: Gathering Patients' Views”, 21.01.2025: https://www.youtube.com/watch?v=OFCBcRJCg2k . Zweryfikowany nadawca, tytuł i data wydarzenia w opisie filmu; nie pełne odtworzenie i nie potwierdzenie praw do kopiowania. Materiał służy refleksji nad perspektywą osób żyjących z chorobą, nie ustalaniu klasyfikacji lub leczenia. Alternatywa tekstowa: lektura [B] oraz wskazanie dwóch różnic pomiędzy opisem choroby i pytaniem o potrzeby konkretnej osoby.
 
 Recenzja pulmonologa i specjalisty chorób histiocytowych, aktualizacja nomenklatury w przyszłości oraz próba importu Moodle pozostają otwarte. Nie wykonywano badań klinicznych ani rzeczywistego kodowania dokumentacji.
+
+## 7.10.5. 🧩 Choroba Pompego: samodzielna mobilność a odrębna ocena funkcji oddechowej
+
+### 1. Cel i granice zajęć
+
+Rozdział rozwija pracownię C i zagadnienie chorób metabolicznych z mapy problemów. Uczestnik odróżnia dokumentację funkcji ruchowej od dokumentacji funkcji oddechowej, zauważa różnicę w zakresie, czasie i kompletności obu osi oraz umie wyjaśnić, dlaczego jeden korzystnie opisany aspekt nie dowodzi prawidłowości drugiego. Przewidziany czas 80 minut. Praktyka wyłącznie na papierowych kartach fikcyjnych obiektów administracyjnych. Nie wykonujemy badań czynnościowych, testów wysiłkowych, manewrów oddechowych, ćwiczeń, pobrań, pomiarów, procedur wentylacji ani działań na osobach. Nie obliczamy progów, ryzyka indywidualnego ani wskazań do leczenia. Zadaniem kursanta jest poprawny odczyt dokumentacji i komunikowanie ograniczeń.
+
+### 2. 📚 Kontekst biologiczny i wielowymiarowość
+
+Choroba Pompego jest dziedziczną chorobą spichrzeniową, w której niedobór lizosomalnego enzymu kwaśnej alfa-glukozydazy (GAA) prowadzi do gromadzenia glikogenu w tkankach. Istotne znaczenie mają mięśnie szkieletowe, w tym oddechowe, a przebieg choroby zależy od postaci oraz indywidualnego kontekstu. Źródła kliniczne odróżniają postać niemowlęcą od postaci o późniejszym początku; terminologia ta odnosi się do złożonego spektrum klinicznego i nie oznacza, że każdy przebieg można sprowadzić do identycznej kolejności zdarzeń. Prawidłowość lub nieprawidłowość jednej funkcji nie opisuje automatycznie pozostałych funkcji.
+
+W pulmonologii chorób neuromięśniowych uwzględnia się różne domeny. Funkcja ruchowa dotyczy między innymi zdolności przemieszczania się i wykonywania określonych zadań, natomiast funkcja oddechowa dotyczy mechaniki oddychania, wentylacji, kaszlu oraz związanych z nimi ograniczeń. To obszary mające wspólne cechy biologiczne, ale nie są równoważne. Zdolność do poruszania się jest złożonym rezultatem działania wielu struktur i może zależeć także od pomocy, środowiska oraz sposobu oceny. Nie zastępuje odrębnej dokumentacji oddechowej. Z drugiej strony raport oddechowy nie jest pełną oceną funkcjonowania ruchowego, jakości życia, potrzeb społecznych ani czynności dnia codziennego.
+
+W oryginalnym badaniu publikowanym w 2005 r. przez grupę badającą związek funkcji oddechowej i ruchowej w późnej postaci choroby Pompego autorzy opisali sytuacje, w których zajęcie domeny oddechowej było bardziej nasilone niż osłabienie mięśni obwodowych. Wniosek autorów dotyczył potrzeby odrębnego monitorowania tych domen przez specjalistów. Badanie obserwacyjne z 2011 r. prowadzone u dzieci i dorosłych opisywało czynniki związane ze stanem oddechowym na poziomie grupy. Związek statystyczny między nasileniem osłabienia kończyn a funkcją oddechową nie implikuje doskonałej zgodności u każdej osoby. Badanie duńskie z 2014 r. również zwracało uwagę na indywidualne różnice w zajęciu mięśni oddechowych i proksymalnych mięśni kończyn dolnych. To przykład powodu, dla którego nie zastępujemy brakującego raportu jednym opisem pochodzącym z innej domeny.
+
+Dokumentacja powinna rozdzielać stan w chwili obserwacji, czas zgłoszenia i okres, którego dotyczy opis. Wpis „samodzielnie porusza się” nie musi odpowiadać na pytanie o warunki snu czy inne aspekty oddychania. Również brak wzmianki o dolegliwościach oddechowych w dokumencie ruchowym nie świadczy automatycznie o braku takich dolegliwości. Nie jest to wskazanie do samodzielnej realizacji określonych badań. Jest to powód do zachowania luki informacyjnej i przekazania jej w odpowiednim kontekście zespołowi specjalistów. W przypadku rzeczywistego nagłego zagrożenia zdrowia priorytet ma profesjonalna pomoc, a nie uzupełnianie karty dydaktycznej.
+
+### 3. Dwa dokumenty, dwa zakresy pytań
+
+Przygotuj kartki M i R. M oznacza wyłącznie tekstowy status fikcyjnego „zadania ruchowego”, R tekstowy status „zadania oddechowego”. Wartości „+”, „−” oraz „?” nie odpowiadają klinicznym progom. Plus oznacza wyłącznie udokumentowanie ograniczenia w administracyjnej zabawie papierowej, minus oznacza wpis o braku ograniczenia w konkretnie opisanym zakresie, pytajnik oznacza, że dokumentacji brakuje lub nie uzyskano ocenialnego zapisu. Nie posługujemy się rzeczywistymi wynikami FVC, siły mięśniowej, saturacji, przepływu ani ciśnienia. Żaden znak nie jest rozpoznaniem.
+
+Na kartach dodatkowo zapisano nazwę obiektu i okno t1 lub t2. Nie utożsamiamy tożsamości obiektu z tożsamością jego opisu. Jeden obiekt może mieć kilka dokumentów z różnych okien, a dokumenty mogą być aktualizowane po zdarzeniu, którego dotyczą. Zmiana daty wydruku nie musi oznaczać nowej obserwacji. Rozróżnienie staje się ważne, gdy źródła pochodzą z różnych obszarów opieki. W praktyce dydaktycznej identyfikatory są wyłącznie literami, więc nie przetwarzamy danych o osobach.
+
+**Mermaid – schemat dokumentacyjny, nie algorytm diagnostyczny:**
+
+```mermaid
+flowchart TD
+A["Dokumentacja choroby rzadkiej"] --> B["Os funkcji ruchowej M"]
+A --> C["Os funkcji oddechowej R"]
+B --> D["Zachowaj czas, zakres i zrodlo"]
+C --> D
+D --> E{"Czy obie osie sa ocenione?"}
+E -->|Nie| F["Brak nie jest wynikiem ujemnym"]
+E -->|Tak| G["Porownaj w tym samym oknie"]
+F --> H["Opisuj ograniczenia"]
+G --> H
+H --> I["Przekaz do zespolu wielospecjalistycznego"]
+```
+
+**Tekst równoważny:** odczytaj domenę ruchową M i oddechową R osobno, zachowując zakres, czas i źródło dokumentu. Jeśli którejś osi nie oceniono, nie zastępuj braku wartością ujemną. W przypadku ocenionych osi opisuj relację w tym samym oknie i podaj ograniczenia. Wątpliwość przekazuje się właściwemu zespołowi wielospecjalistycznemu.
+
+### 4. 📋 Przykład rozwiązany: pokrycie ocen i rozbieżność osi
+
+Poniższa tabela zawiera sześć wymyślonych obiektów w t1. Jest to model dokumentacji, nie grupa kliniczna i nie dane o częstości choroby.
+
+| Obiekt | M, t1 | R, t1 | Uwaga |
+|---|---|---|---|
+| A | − | + | obie osie ocenione |
+| B | + | − | obie osie ocenione |
+| C | + | + | obie osie ocenione |
+| D | − | − | obie osie ocenione |
+| E | − | ? | brak dokumentacji R |
+| F | ? | + | brak dokumentacji M |
+
+Pytamy najpierw o pokrycie ocen, nie o stan obiektów. Oś M udokumentowano dla A, B, C, D, E, czyli 5/6. Oś R udokumentowano dla A, B, C, D, F, także 5/6. Obie osie są jednocześnie ocenione tylko dla A, B, C i D, czyli 4/6. Dwie wartości 5/6 opisują różne podzbiory. Nie można z ich równości wywnioskować, że dokładnie te same obiekty posiadają kompletną dokumentację. Jeśli jeden wskaźnik oceny jest wysoki, nie dowodzi to pełnej dokumentacji drugiej domeny.
+
+W parach z dostępnymi obiema osiami ograniczenie R+ występuje dla A i C. Ograniczenie M+ występuje dla B i C. Dwie osie mają różne opisy dla A i B, a zgodne opisy dla C i D. Udział rozbieżnych par wśród czterech ocenionych par to 2/4. Jeżeli odniesiemy potwierdzone rozbieżności do wszystkich sześciu obiektów, otrzymamy 2/6; nie jest to dowód, że pozostałe cztery mają zgodne opisy. E i F pozostają niepełne. W ramach abstrakcyjnego modelu liczba rozbieżnych obiektów może wynosić od dwóch do czterech, zależnie od treści brakujących pól. Nie obliczamy na tej podstawie prawdopodobieństwa choroby ani rozkładu u rzeczywistych osób.
+
+Obiekt A ma M− oraz R+. Byłby pominięty, gdyby ktoś czytał tylko dokument M i wnioskował, że brak odnotowanego ograniczenia ruchowego wystarcza do wykluczenia ograniczeń oddechowych. F posiada potwierdzone R+, ale M?, więc nie możemy połączyć go z kategorią A bez brakującego opisu. E ma M− i R?, co również nie jest równoważne D. Wszystkie te odróżnienia uczą właściwego sposobu ewidencji, nie przypisywania przypadków do medycznych stadiów. Nawet przy równych znakach C i D nie wiadomo, czy nasilenie ograniczeń jest jednakowe, gdyż karty opisują istnienie wpisu, nie natężenie funkcji.
+
+### 5. Różne okna i dokumenty nie zawsze tworzą wspólną obserwację
+
+W kolejnym etapie dla A w t2 otrzymano M− i R?; dla B w t2 otrzymano M? i R+. W A istnieją dwa ujemne opisy M, ale R+ w t1 i R? w t2 nie określają kierunku zmiany R. W B R− w t1 i R+ w t2 to różne opisy tej samej osi w dwóch oknach modelu; niemożliwe jest jednak stwierdzenie, czy zmieniła się oś M, ponieważ drugi opis M jest niedostępny. Nie można „uzupełnić” M w t2 wartością M+ sprzed t2 i twierdzić, że stan obu osi pozostaje udokumentowany jednocześnie.
+
+W praktyce dokumentacyjnej istotne jest odróżnienie daty powstania obserwacji od daty jej udostępnienia. Prowadzący dokłada kopię A t1 z nową datą wydruku i niezmienionym identyfikatorem obserwacji. Kopia nie staje się badaniem w t2. Jeżeli na kartce brakuje identyfikatora obiektu, podobny opis nie pozwala ustalić, czy odnosi się do A. Właściwe pytanie do odpowiedzialnego zespołu dotyczy zakresu dokumentacji, nie sugerowania rozpoznania z niepełnych zapisów.
+
+### 6. ✍️ Ćwiczenia
+
+1. Cztery obiekty mają M− w dwóch przypadkach, M+ w jednym oraz M? w jednym. W R są trzy wpisy ocenione. Czy można podać liczbę par ocenionych w obu osiach bez wskazania odpowiadających obiektów? Podaj możliwe minimum i maksimum liczby wspólnych par.
+2. Dla X zapisano M− i R?, dla Y zapisano M− i R−. Czy oba obiekty mogą być traktowane jako jednakowe pod względem zakresu dokumentacji? Uzasadnij.
+3. Dla Z t1 opisano M+ i R−, a dla Z t2 M? i R+. Który opis różni się w czasie i dla której osi nie potwierdzono zmiany? Wyjaśnij dlaczego nie wolno na tej podstawie opisywać progresji klinicznej.
+4. Na trzech dokumentach zapisano tę samą wartość M−. Dwa są kopiami jednej obserwacji, trzeci ma inny, potwierdzony identyfikator obserwacji. Ile unikatowych obserwacji opisano? Czy można wnioskować o dwóch różnych osobach?
+5. Ułóż komunikat do fikcyjnego zespołu dla obiektu A t1 i obiektu E t1. Każdy zawiera obserwację, ograniczenie, pytanie o zakres informacji. Nie określaj procedury medycznej ani sposobu leczenia.
+
+### 7. ✅ Klucz i rubryka
+
+1. Obie osie były ocenione po trzy razy w zbiorze czterech obiektów, stąd wspólna liczba ocen mieści się między 2 a 3; bez identyfikatorów nie da się ustalić jednej wartości.
+2. X nie ma ocenionego R, Y ma ujemny opis R; statusy dokumentacji są odmienne.
+3. R−/R+ to różnica opisów, M+/M? nie daje porównywalnej pary. Zapis dotyczy kart, nie parametrów klinicznych; nie można przesądzać o progresji.
+4. Dwa dokumenty są kopiami jednej obserwacji, trzeci dotyczy odrębnej obserwacji, zatem są dwie unikatowe obserwacje. Nie znamy liczby osób, bo odrębne zdarzenia mogą dotyczyć tego samego obiektu.
+5. Przykład A: „M− i R+ w t1, opis odrębnych domen. Nie ustalono związku przyczynowego; proszę o interpretację zakresu obu dokumentów”. E: „M−, R?; brak opisu R nie jest wynikiem ujemnym. Proszę o wyjaśnienie dostępności dokumentacji”. Oba dotyczą fikcyjnych kart.
+
+**Rubryka (10 pkt):** po dwa punkty za każde zadanie, jeden za właściwy licznik lub status i jeden za uzasadnienie oraz zachowanie granic zakresu. Nie premiujemy wniosków o chorobie, leczeniu lub wykonywaniu manewrów. Rozdzielanie domen i braków ma charakter edukacyjny, nie stanowi kompetencji do prowadzenia diagnostyki.
+
+### 8. 🌍 Źródła i materiały uzupełniające
+
+- [Choroba Pompego – polski portal Choroby Rzadkie](https://chorobyrzadkie.gov.pl/pl/choroby-rzadkie/365) – polski, instytucjonalny opis choroby i wielodyscyplinarności opieki.
+- [Orphanet, ORPHA:365](https://www.orpha.net/pl/disease/detail/365?mode=name) – polska wersja europejskiej bazy chorób rzadkich, terminologia choroby spichrzeniowej i domen funkcji.
+- [Respiratory insufficiency and limb muscle weakness in adults with Pompe's disease](https://pubmed.ncbi.nlm.nih.gov/16319331/) – oryginalne badanie 2005, angielski; funkcja oddechowa i ruchowa nie zawsze wykazują zgodne nasilenie.
+- [Rate of progression and predictive factors for pulmonary outcome in children and adults with Pompe disease](https://pubmed.ncbi.nlm.nih.gov/21763167/) – badanie kohortowe 2011, angielski; zmienność i związki obserwowane na poziomie grupy.
+- [Motor function and respiratory capacity in patients with late-onset Pompe disease](https://pubmed.ncbi.nlm.nih.gov/24375171/) – duńska publikacja pierwotna 2014, angielski; ograniczenia wyprowadzania jednego rodzaju funkcji z drugiego.
+- 🎬 [Pompe Support Network – PompAbility: The Film Series](https://pompe.uk/pompability-the-film) – Wielka Brytania, angielski, 2022; publiczne materiały społeczności wspierającej osoby żyjące z chorobą, przydatne wyłącznie jako kontekst uczestnictwa i doświadczenia. Sprawdzono indeksowany opis i datę, nie odtwarzano materiałów ani nie potwierdzono licencji na reprodukcję; nie kopiujemy historii ani nagrań. Relacje indywidualne nie są dowodem częstości lub zaleceń klinicznych.
+
+Źródła sprawdzono 25 grudnia 2026 r. Przed wykorzystaniem w nauczaniu klinicznym potrzebna jest recenzja odpowiedniego specjalisty.
+
