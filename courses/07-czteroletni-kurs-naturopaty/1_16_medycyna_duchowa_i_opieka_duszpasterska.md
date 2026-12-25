@@ -70,6 +70,52 @@ W odsłuchu rozmowy liczy się pełne zrozumienie osoby. W przekazaniu sprawy ce
 
 [Karta ćwiczeń E–H (CSV)](media/1_16_karta_przekazania_prosby.csv) nie jest wzorem formularza ani miejscem na rzeczywiste dane. W quizie i publicznych plikach używaj tylko sytuacji fikcyjnych.
 
+
+## 6. Pracownia I. Ustalenie preferencji w warunkach ograniczonej komunikacji
+
+Celem jest umożliwienie osobie udziału w decyzji, a nie ocena jej zdolności do wyrażania zgody przez uczestników kursu. Prowadzący przekazuje trzy fikcyjne karty: osoba słabosłysząca, osoba z ograniczoną znajomością języka polskiego i osoba, która męczy się podczas dłuższej rozmowy. Grupa wybiera sposób zadawania pytań, który jest możliwie dostępny i nie prowadzi do wymuszania decyzji. Najpierw ustala, czy jest dogodny moment. Nie zakłada, że niemożność odpowiedzi ustnej oznacza brak preferencji lub zgodę na działanie.
+
+**Ilustracja źródłowa:** [Icon talk.svg](https://commons.wikimedia.org/wiki/File:Icon_talk.svg), Orion 8, 2009, domena publiczna z woli autora według karty Wikimedia Commons, weryfikacja 26.12.2026. **Opis alternatywny:** piktogram rozmowy dwóch osób. Użyj jego znaczenia jako punktu wyjścia do dyskusji o dostępności; nie kopiujemy grafiki i nie traktujemy jej jako instrukcji klinicznej.
+
+| Bariera | Dostępna alternatywa w symulacji | Granica |
+|---|---|---|
+| Trudność słuchowa | Krótkie zapisy, zrozumiała forma i odpowiednie warunki | Nie odczytuj prywatnej wiadomości publicznie |
+| Zmęczenie | Krótsza rozmowa, możliwość odpoczynku | Nie wymuszaj natychmiastowego wyboru |
+| Bariera językowa | Właściwe wsparcie językowe dostępne w placówce | Nie zgaduj znaczenia wypowiedzi |
+| Ograniczony dostęp do urządzeń | Wybrany przez osobę kanał kontaktu | Nie narzucaj aplikacji zbierającej dane |
+
+Rozmowę ćwiczymy wyłącznie na kartach, bez udawania rozpoznania klinicznego i bez odgrywania niepełnosprawności. Przykład bezpiecznego pytania: „Czy woli Pani teraz odpowiedzieć na piśmie, czy wrócić do tematu później?”. Oczekiwanie na odpowiedź nie może opóźniać potrzebnej opieki klinicznej. Wątpliwości dotyczące zdolności do podjęcia konkretnej decyzji przekazuje się właściwemu zespołowi; nie rozstrzyga ich koordynator wsparcia.
+
+## 7. Pracownia J. Wsparcie bez nadinterpretacji
+
+WHO w przewodniku pierwszej pomocy psychologicznej opisuje podejście oparte na dostrzeżeniu potrzeb i zagrożeń, słuchaniu oraz ułatwieniu dostępu do realnego wsparcia [6]. Nie oznacza to prowadzenia psychoterapii, diagnozy ani wymagania szczegółowej opowieści o doświadczeniach. W ramach kursu nie symulujemy przeżyć traumatycznych; uczymy się uzgadniać prostą, rzeczową pomoc.
+
+Prowadzący przedstawia fikcyjną sytuację: osoba w czasie pobytu w placówce mówi, że boi się rozłąki z bliskimi i nie wie, czy może otrzymać kontakt z przedstawicielem swojej tradycji. Uczestnik ma trzy zadania: wysłuchać bez narzucania interpretacji, odnotować wyłącznie uzgodnioną potrzebę i wskazać właściwą ścieżkę organizacyjną. Jeśli osoba mówi o nowych dolegliwościach, należy poinformować właściwy zespół zgodnie z pilnością; nie organizujemy kontaktu duchowego zamiast opieki medycznej.
+
+| Wypowiedź fikcyjna | Odpowiedź wspierająca |
+|---|---|
+| „Nie chcę teraz mówić” | „Możemy zakończyć rozmowę.” |
+| „Brakuje mi bliskich” | „Czy chciałby Pan omówić możliwość kontaktu?” |
+| „To moja wina, że choruję” | „Słyszę, że jest to dla Pani trudne; nie musimy teraz rozstrzygać przyczyn.” |
+| „Powiedz mi, czy mam przerwać leczenie” | „To wymaga omówienia z zespołem medycznym; nie mogę sugerować przerywania terapii.” |
+
+W parach przeczytajcie odpowiedzi i porównajcie z pierwotnymi wypowiedziami. Nie dopisujcie uczucia, którego rozmówca nie nazwał, i nie przypisujcie jego choroby poglądom lub woli Bożej. Dopuszczalna jest cisza, zmiana tematu i zakończenie rozmowy. Zaoferuj wyłącznie pomoc, którą rzeczywiście można zapewnić.
+
+## 8. Sześć przypadków dotyczących koordynacji i granic
+
+1. **Osoba chce chwili samotności, ale krewny nalega na rozmowę religijną.** Uznaj wybór osoby; zapytaj o rzeczywistą możliwość spokojnego miejsca. Nie zobowiązuj jej do rozmowy.
+2. **Placówka ma określone godziny odwiedzin.** Ustal dostępny tryb kontaktu u koordynatora; nie twórz nieautoryzowanego wyjątku. Prawo do opieki duszpasterskiej nie zwalnia z reguł bezpieczeństwa.
+3. **Pracownik przyjmuje prośbę podczas obchodu.** Przekaż ją właściwą drogą z zachowaniem prywatności, uzgodnij moment niewchodzący w kolizję ze świadczeniami.
+4. **Osoba nie wie, czy chce rozmowy o przekonaniach.** Pozostaw decyzję otwartą. Zgoda na obecność kogoś bliskiego nie oznacza zgody na rozmowę religijną.
+5. **Rozmówca oczekuje wyjaśnienia problemu zdrowotnego na podstawie duchowości.** Uznaj znaczenie przekonań dla niego, lecz nie potwierdzaj etiologii choroby ani skuteczności rytuału. Ułatw konsultację.
+6. **Po rozmowie pojawia się informacja o bezpośrednim zagrożeniu.** Priorytetem jest natychmiastowa właściwa pomoc, w Polsce w sytuacji zagrożenia życia lub zdrowia numer 112 lub 999. Nie obiecuj zachowania tajemnicy uniemożliwiającej ochronę.
+
+## 9. Sprawdzenie jakości i projekt interaktywny
+
+Zespół ocenia trzy momenty: zaproszenie do rozmowy, uzgodnienie prośby oraz potwierdzenie przekazania. Posłuż się skalą dydaktyczną 0–2 punkty za każdy moment oraz 0–2 za bezpieczeństwo i prywatność. Skala nie służy do oceny duchowości, stanu psychicznego ani klinicznej jakości opieki. Jeżeli grupa uzyska 8/10 punktów, wciąż musi poprawić każdy błąd polegający na wymuszeniu kontaktu lub opóźnieniu potrzebnej pomocy. Dobre wyniki w pozostałych kryteriach nie kompensują tych błędów.
+
+**Projekt H5P (tekst, nie pakiet):** wybór następnego działania w przypadkach 1–6, po trzy opcje, wyjaśnienie błędnej odpowiedzi i możliwość powtórzenia. Przykładowe pytanie: „Osoba odmówiła dalszej rozmowy. Czy przekazać jej dane, negocjować zgodę czy zakończyć temat?”. Odpowiedź: zakończyć temat, jeśli nie występuje odrębna sytuacja wymagająca działania ochronnego. Odbiorcy z ograniczeniami komunikacji otrzymują równoważny zapis tekstowy. Importu H5P ani wykonania w Moodle nie testowano.
+
 ## Piśmiennictwo
 
 1. World Health Organization. Palliative care [Internet; cyt. 4 gru 2026]. [Karta informacyjna WHO](https://www.who.int/news-room/fact-sheets/detail/palliative-care/).
@@ -77,3 +123,6 @@ W odsłuchu rozmowy liczy się pełne zrozumienie osoby. W przekazaniu sprawy ce
 3. Rzecznik Praw Pacjenta. Prawo pacjenta do opieki duszpasterskiej [Internet; cyt. 4 gru 2026]. [Informator pacjenta](https://www.gov.pl/web/rpp/prawo-pacjenta-do-opieki-duszpasterskiej). Zakres: wskazane polskie podmioty lecznicze.
 4. Parlament Europejski i Rada UE. [Rozporządzenie (UE) 2016/679](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL). Dz.U. UE L 119, 4 maj 2016; art. 5 ust. 1 lit. c i art. 9. [Internet; cyt. 4 gru 2026].
 5. Rzecznik Praw Pacjenta. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji) [Internet; cyt. 4 gru 2026]. Polski kontekst świadczeń zdrowotnych.
+
+6. World Health Organization. [Psychological first aid: guide for field workers](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf). Dostęp 26.12.2026. Zasady ogólnego wsparcia, nie protokół terapii.
+7. Rzecznik Praw Pacjenta. [Prawo do opieki duszpasterskiej](https://www.gov.pl/web/rpp/prawo-do-opieki-duszpasterskiej). Dostęp 26.12.2026.
