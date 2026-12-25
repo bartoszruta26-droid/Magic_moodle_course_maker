@@ -4467,7 +4467,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 75.7. Odpowiedzialność za duchowieństwo
 - Plik: `75_07_odpowiedzialnosc_za_duchowienstwo.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](75_07_odpowiedzialnosc_za_duchowienstwo.md)
 
 #### 75.8. Dobra kościelne
 - Plik: `75_08_dobra_koscielne.md`
