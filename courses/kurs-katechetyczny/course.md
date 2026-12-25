@@ -3750,7 +3750,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.13. Hospicjum i wsparcie rodziny
 - Plik: `63_13_hospicjum_i_wsparcie_rodziny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_13_hospicjum_i_wsparcie_rodziny.md)
 
 #### 63.14. Współpraca duchownego z personelem medycznym
 - Plik: `63_14_wspolpraca_duchownego_z_personelem_medycznym.md`
