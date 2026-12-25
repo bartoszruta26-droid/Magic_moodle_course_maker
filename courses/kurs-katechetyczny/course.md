@@ -3122,7 +3122,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.10. Rozwój sakramentu pokuty
 - Plik: `52_10_rozwoj_sakramentu_pokuty.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_10_rozwoj_sakramentu_pokuty.md)
 
 ### Rozdział 53. Teologia grzechu i odpowiedzialności
 - Plik: `53_00_teologia_grzechu_i_odpowiedzialnosci.md`
