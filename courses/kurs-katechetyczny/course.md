@@ -5155,7 +5155,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.8. Dyspensy
 - Plik: `90_08_dyspensy.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_08_dyspensy.md)
 
 #### 90.9. Przygotowanie i dokumentacja
 - Plik: `90_09_przygotowanie_i_dokumentacja.md`
