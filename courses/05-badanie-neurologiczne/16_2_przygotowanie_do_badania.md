@@ -291,6 +291,126 @@ Wybierz kartę A albo C. Napisz zwięzłe uzupełnienie do ćwiczeniowej dokumen
 
 Prowadzący przyznaje po jednym punkcie za opis faktów i ich źródła, ograniczenie porównania, brak nieuprawnionego wniosku i wykonalny następny krok. Nie jest to skala kliniczna. Wadliwy priorytet w karcie D wymaga powtórzenia tej karty po omówieniu, niezależnie od sumy punktów. Po ćwiczeniu poproś każdą parę o przeczytanie jednego poprawionego zdania; druga para ma wskazać, jakiego działania ono wymaga i czy można je podjąć w jej roli.
 
+
+### 6.5. 🪪 Warsztat pogłębiony: tożsamość osoby, epizod opieki i zgodność przekazanych informacji
+
+**Cel:** po zakończeniu uczestnik potrafi odróżnić potwierdzenie tożsamości osoby od potwierdzenia właściwego zlecenia, właściwego epizodu opieki i właściwej wersji dokumentu. Potrafi rozpoznać, kiedy czynności organizacyjne należy odroczyć do wyjaśnienia rozbieżności, a kiedy obowiązuje bezwzględne pierwszeństwo pilnej pomocy. Czas przewidywany: 45–60 minut. Pracujemy na papierowych kartach fikcyjnych osób oznaczonych geometrycznymi symbolami. Kody i epizody są wymyślone; nie używamy prawdziwych nazwisk, dat urodzenia, numerów dokumentów, zdjęć, danych medycznych ani dostępu do rzeczywistych systemów. Nie wykonujemy żadnych prób neurologicznych.
+
+#### 📚 Trzy poziomy zgodności plus stan bieżący
+
+Stanowisko może być bezpiecznie przygotowane technicznie, a przecież nadal istnieje ryzyko, że przygotowano je dla niewłaściwej osoby lub niewłaściwego celu. Nie wystarczy upewnić się, że sprzęt znajduje się pod ręką. Należy odróżnić, czy osoba i dokumentacja rzeczywiście do siebie należą, czy zlecenie dotyczy właściwego epizodu oraz czy zespół korzysta z aktualnego opisu warunków oceny. W ten sposób zapobiegamy sytuacji, w której formalnie poprawnie wykonana czynność traci wartość, ponieważ jej wynik przypisano do niewłaściwego kontekstu.
+
+WHO w materiale dotyczącym bezpieczeństwa identyfikacji podkreśla potrzebę stosowania co najmniej dwóch identyfikatorów osoby, bez utożsamiania jej z numerem pokoju [13]. W amerykańskich celach bezpieczeństwa Joint Commission na 2026 rok identyfikacja osoby i dopasowanie świadczenia są odrębnymi, powiązanymi elementami ochrony przed błędem [14]. Konkretne sposoby weryfikacji, ewentualne wyjątki i postępowanie w razie rozbieżności określa placówka i obowiązujące przepisy. W Polsce kontekst szpitalnych znaków identyfikacyjnych przedstawiono w rozporządzeniu Ministra Zdrowia z 3 kwietnia 2024 r. oraz informacji Rzecznika Praw Pacjenta [15,16]. Nie traktujemy amerykańskich standardów jako polskiego przepisu ani papierowego ćwiczenia jako instrukcji wdrożeniowej.
+
+Ważne jest rozróżnienie czterech zagadnień:
+
+| Poziom | Co chcemy ustalić? | Przykładowy błąd logiczny |
+| --- | --- | --- |
+| Osoba | Czy dokumenty dotyczą tej samej osoby, zgodnie z przyjętym sposobem identyfikacji? | Wspólny numer pokoju uznano za potwierdzenie tożsamości. |
+| Epizod | Czy dokument i zlecenie dotyczą właściwego okresu i aktualnego kontekstu opieki? | Raport z poprzedniego pobytu wpisano jako bieżący. |
+| Zlecenie | Czy zamierzony zakres czynności odpowiada autoryzowanemu zleceniu? | Wykorzystano starsze zlecenie, mimo że zostało zastąpione. |
+| Stan oraz zgoda | Czy bieżąca sytuacja pozwala na planową ocenę w uzgodnionym zakresie? | Przyjęto, że potwierdzona tożsamość automatycznie rozstrzyga bezpieczeństwo i zgodę. |
+
+Weryfikacja poszczególnych pól nie jest testem klinicznym. Zgodność identyfikatorów nie oznacza potwierdzenia diagnozy, nie zastępuje odpowiedniej zgody i nie rozstrzyga wskazań do oceny. Gdy stan osoby nagle się zmienia, stosujemy bramkę bezpieczeństwa z rozdziału 2. Informacje identyfikacyjne wyjaśniamy w odpowiednim czasie, zgodnie z właściwą ścieżką i bez opóźniania pomocy. Przy rzeczywistym podejrzeniu udaru należy natychmiast wezwać pomoc, w Polsce pod 112 lub 999 [1].
+
+#### 🧩 Karty modelowe i pojęcie zakresu identyfikatora
+
+W fikcyjnym modelu każdej osobie przypisano dwie cechy: symbol i klucz kartoteki w określonym rejestrze. Cecha pierwsza może się powtarzać, cecha druga powinna być jednoznaczna w ramach danego rejestru. Przyjmujemy, że oba pola trzeba porównać, a każdy wpis posiada osobne oznaczenie epizodu i zlecenia. Nie przypisujemy tym znakom znaczenia danych rzeczywistych.
+
+| Karta osoby | Symbol | Rejestr i klucz | Aktualny epizod | Aktualne zlecenie |
+| --- | --- | --- | --- | --- |
+| O1 | Trójkąt | R1 / K11 | E4 | Z7 |
+| O2 | Trójkąt | R1 / K12 | E5 | Z8 |
+| O3 | Koło | R2 / K11 | E9 | Z2 |
+
+Dwa trójkąty nie oznaczają tej samej osoby, gdyż klucze w tym samym rejestrze są różne. Z kolei dwa identyczne ciągi znaków K11 mogą oznaczać różne rekordy, gdy pochodzą z dwóch rejestrów. Zapis klucza bez informacji o rejestrze nie daje pełnego kontekstu. Jest to własny abstrakcyjny przykład zakresu identyfikatorów. Nie sugeruje, że rzeczywiste placówki stosują symbole geometryczne ani że jedyne poprawne rozwiązanie techniczne ma przedstawioną strukturę.
+
+Wyobraź sobie też, że O1 przechodzi z pokoju A do pokoju C. Zmiana pokoju nie zmienia symbolu, klucza kartoteki ani tożsamości osoby. Można to zobrazować, przesuwając kartkę O1 między narysowanymi prostokątami. Jeśli uczestnik zapisze wynik pod numerem A po przeprowadzce O1, ryzykuje przypisanie go kolejnej osobie, która znajdzie się w tym miejscu. Dlatego w naszym modelu położenie karty jest wyłącznie warunkiem organizacyjnym, nie identyfikatorem.
+
+#### 🔎 Przykład rozwiązany krok po kroku
+
+W fikcyjnym stanowisku przygotowano trzy zestawy kart z informacją o osobie, epizodzie i zleceniu. Dla każdej karty użyj danych tabeli osób.
+
+| Zestaw | Symbol | Rejestr i klucz | Epizod | Zlecenie | Dodatkowy zapis |
+| --- | --- | --- | --- | --- | --- |
+| A | Trójkąt | R1 / K11 | E4 | Z7 | Warunki bieżące nieocenione |
+| B | Trójkąt | R1 / K11 | E3 | Z7 | Starsza kopia z poprzedniego epizodu |
+| C | Koło | R1 / K11 | E9 | Z2 | Numer pokoju zgadza się z O3 |
+
+A rzeczywiście zgadza się z tożsamością O1, epizodem E4 i zleceniem Z7 w granicach tego modelu. Nie stwierdziliśmy jednak, że stanowisko jest gotowe klinicznie: pole bieżących warunków pozostaje nieocenione, a zgoda nie została udokumentowana w scenariuszu. Poprawny komunikat brzmi: „Dane identyfikacyjne i organizacyjne zgodne z kartą O1; dalsza gotowość pozostaje do sprawdzenia według scenariusza”.
+
+W B zgodne są dwa pola identyfikacyjne O1, ale epizod E3 nie jest aktualnym E4. Zapis może być użyteczny jako informacja historyczna, o ile jego status i pochodzenie pozostają jawne. Nie traktujemy go jako dokumentu aktualnego, nie zmieniamy ręcznie numeru epizodu i nie dopisujemy przeszłej obserwacji do obecnego wpisu. Poprawny komunikat: „Tożsamość O1 zgodna, dokument dotyczy E3 zamiast E4; wymaga wyjaśnienia przed wykorzystaniem go jako podstawy planowej oceny”.
+
+C zawiera symbol koła, pasujący do O3, oraz klucz R1/K11, przypisany O1. Ani wspólny numer pokoju, ani pasujący numer zlecenia nie rozstrzygają sprzeczności. Nie wybieramy pojawiającego się częściej identyfikatora, nie korygujemy dziwnego zapisu na podstawie domysłu i nie łączymy dokumentów. Poprawny komunikat: „Sprzeczność pól identyfikacji: symbol i pełny klucz odnoszą się do innych kart. Zgłoszenie do osoby odpowiedzialnej za weryfikację dokumentacji. Nie ustalono tożsamości tego zestawu”. To sytuacja organizacyjna, a nie dowód złej intencji któregoś uczestnika.
+
+#### 🗺️ Diagram decyzyjny dla papierowego scenariusza
+
+```mermaid
+flowchart TD
+ A["Ustal cel i bieżący stan w scenariuszu"] --> B{"Podejrzenie nagłego zagrożenia?"}
+ B -->|"Tak"| C["Pilna pomoc: nie opóźniaj jej kontrolą kart"]
+ B -->|"Nie"| D{"Pola tożsamości zgodne?"}
+ D -->|"Nie lub nieznane"| E["Wstrzymaj planowy zakres i zgłoś rozbieżność"]
+ D -->|"Tak"| F{"Właściwy epizod i aktualne zlecenie?"}
+ F -->|"Nie lub nieznane"| E
+ F -->|"Tak"| G{"Warunki i uzgodniony udział potwierdzone?"}
+ G -->|"Nie lub nieznane"| H["Zgłoś brak; nie deklaruj gotowości"]
+ G -->|"Tak"| I["Możliwa dalsza organizacja według procedury"]
+ E --> J["Zachowaj źródło, status i odpowiedzialnego odbiorcę"]
+ H --> J
+ I --> J
+```
+
+**Opis alternatywny:** w pierwszej kolejności uwzględnij stan pilny, który wymaga właściwej reakcji bez czekania na papierowe kontrole. W scenariuszu planowym rozdziel weryfikację tożsamości od epizodu i zlecenia. Pozostaw brak lub niezgodność bez samodzielnej korekty. Po potwierdzeniu dokumentów wciąż trzeba uwzględnić warunki i uzgodniony udział. Schemat nie stanowi instrukcji klinicznej ani zasad obowiązujących w każdej placówce.
+
+#### 🗣️ Ochrona godności i prywatności w rozmowie
+
+W rzeczywistym kontakcie celem wyjaśnienia dokumentacji nie jest obarczenie osoby odpowiedzialnością za rozbieżność. Komunikat może być spokojny i neutralny: „Chcę upewnić się, że korzystamy z dokumentacji dotyczącej tej właściwej wizyty. Muszę wyjaśnić jedną rozbieżność z zespołem”. Nie wymieniaj identyfikatorów innych osób ani nie pokazuj ich dokumentów, by wyjaśnić błąd. Weryfikacja powinna korzystać z zatwierdzonych, dostępnych i adekwatnych źródeł. Jeśli osoba komunikuje się inaczej, nie może sama odpowiedzieć albo potrzebuje wsparcia, zespół postępuje zgodnie z właściwą procedurą danej sytuacji, nie wnioskując o stanie neurologicznym na podstawie samego problemu organizacyjnego.
+
+W polskim rozporządzeniu z 2024 r. opisano także sytuację nieustalonej tożsamości oraz potrzebę niezwłocznej pomocy [15]. Istnienie procedury specjalnej nie upoważnia uczestnika szkolenia do nadawania prawdziwych identyfikatorów, samodzielnego łączenia kont ani prowadzenia dokumentacji hospitalizacji. W naszych scenariuszach wszystkie karty pozostają anonimowymi modelami. Nie fotografujemy rzeczywistych opasek, nie wysyłamy danych do serwisów zewnętrznych i nie wykorzystujemy realnych przykładów do sprawdzania kursu.
+
+---
+
+#### ✍️ Praktyka samodzielna (wszystkie dane fikcyjne)
+
+1. **Ta sama osoba, inny epizod.** Zestaw D: Trójkąt, R1/K12, epizod E5, zlecenie Z8. Drugi dokument dla D: Trójkąt, R1/K12, epizod E1, brak informacji, czy jest historyczny. Porównaj pola i napisz, czego nie wolno wnioskować z identyczności klucza.
+2. **To samo oznaczenie w dwóch rejestrach.** Zestaw E: Koło, K11, E9, Z2. Rejestru nie podano. W tabeli O1 i O3 mają klucz K11 w różnych rejestrach. Czy wystarcza zgodność symbolu i epizodu, aby uznać zestaw za zweryfikowany? Napisz komunikat o brakującym polu.
+3. **Zlecenie aktualne czy zastąpione?** Karta F jest zgodna z osobą O2 i epizodem E5. Na papierze jest zlecenie Z8, a zgodnie z późniejszą autoryzowaną notatką Z8 zostało zastąpione przez Z10. W opisie stanowiska brakuje informacji o aktualnym zakresie. Jak zachować oba wpisy? Czy zgodność osoby oznacza poprawność starszego zlecenia?
+4. **Stan nagły w trakcie rozbieżności.** W fikcyjnej scence pojawia się nowe jednostronne osłabienie i niewyraźna mowa, podczas gdy odczyt jednego pola kartoteki jest niejednoznaczny. Wskaż, co ma pierwszeństwo, i napisz dwa krótkie zdania do odpowiedzialnego zespołu. Nie opisuj wykonywania prób, podawania leków ani kwalifikacji do leczenia.
+
+#### ✅ Rozwiązania i uzasadnienie
+
+1. Tożsamość modelowa O2 zgodna w obu dokumentach, ale epizody różne: E5 jest bieżący, E1 nie. Nie wiadomo, czy drugi dokument to autoryzowana informacja historyczna, czy błędnie przyporządkowany wpis. Nie można automatycznie dopisywać jego treści do bieżącego zlecenia. Zapis powinien zachować E1 i prośbę o wyjaśnienie.
+2. Pełny klucz wymaga informacji o rejestrze. Symbol, epizod i zlecenie są zgodne z O3, lecz w ustalonym modelu nie zweryfikowano drugiego identyfikatora w pełnym zakresie. Poprawny komunikat: „Pola opisowe pasują do O3, brak oznaczenia rejestru przy K11. Nie potwierdzono tożsamości według wszystkich wymaganych pól; proszę o wyjaśnienie w źródle”.
+3. Zachowujemy historyczne Z8 i informację o zastąpieniu przez Z10, nie kopiujemy automatycznie treści Z8 do bieżącego zakresu. Prosimy odpowiedzialną osobę o autoryzowaną treść aktualnego zlecenia. Tożsamość i epizod mogą być zgodne, mimo że dokument dotyczący zamierzonego zakresu jest nieaktualny.
+4. Najpierw odpowiednia pilna ścieżka pomocy w związku z alarmującymi objawami, bez czekania na ukończenie weryfikacji dokumentacji. W rzeczywistej sytuacji poza placówką przy podejrzeniu udaru należy wezwać pomoc pod 112 lub 999. Modelowy komunikat: „Wystąpiły nowe jednostronne osłabienie i niewyraźna mowa, potrzebna niezwłoczna reakcja zespołu. Jedno pole kartoteki wymaga dalszego wyjaśnienia, które nie może opóźniać pomocy”.
+
+#### 📊 Kryteria samooceny (12 punktów)
+
+Po dwa punkty przyznaj za: rozróżnienie dwóch niezależnych pól identyfikacji; wskazanie znaczenia rejestru; odrębne ustalenie epizodu; zachowanie aktualnej i historycznej wersji zlecenia bez przepisywania źródła; neutralną komunikację oraz ochronę danych; prawidłowe wyznaczenie pierwszeństwa pomocy i pozostawienie czynności klinicznych wykwalifikowanemu zespołowi. Jeden punkt oznacza odpowiedź niepełną, zero brak danego elementu. Próba dopisania prawdziwych danych, samodzielnego połączenia rekordów lub odroczenia pilnej pomocy na czas kontroli dokumentacji wymaga korekty niezależnie od punktacji.
+
+#### 📚 Słownik
+
+- **Identyfikator:** informacja służąca do potwierdzenia, o kogo chodzi, w określonym systemie.
+- **Zakres identyfikatora:** kontekst, w którym dana wartość jest jednoznaczna, np. fikcyjny rejestr R1.
+- **Epizod:** oznaczony okres lub kontekst opieki, odrębny od tożsamości osoby.
+- **Zlecenie aktualne:** obowiązujący zapis zakresu udostępniony i potwierdzony przez właściwą osobę.
+- **Rozbieżność:** niespójność danych wymagająca ustalenia w wiarygodnym źródle, a nie dowód intencji osoby.
+
+Pamiętaj: można poprawnie zidentyfikować osobę i nadal korzystać z niewłaściwego dokumentu. Potwierdzenie dokumentu nie jest potwierdzeniem bezpieczeństwa klinicznego. W sytuacji nagłej ratowanie zdrowia i życia nie może czekać na dokończenie szkoleniowej kontroli kart.
+
+#### 🌍 Materiały dodatkowe do warsztatu
+
+13. WHO Collaborating Centre for Patient Safety Solutions. [Patient Identification, Patient Safety Solutions, 2007](https://cdn.who.int/media/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf). Międzynarodowe zalecenia organizacyjne dotyczące zapobiegania błędnej identyfikacji.
+14. Joint Commission, USA. [Two Patient Identifiers – Understanding the Requirements](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463), aktualizacja 4 grudnia 2026 r. Standard amerykański; nie jest polskim aktem prawnym.
+15. Minister Zdrowia. [Rozporządzenie z 3 kwietnia 2024 r., Dz.U. 2024 poz. 513](https://eli.gov.pl/api/acts/DU/2024/513/text.html). Tekst ogłoszony dotyczący znaków identyfikacyjnych w szpitalu; przy praktycznym wdrożeniu należy sprawdzić aktualny stan prawny i procedurę placówki.
+16. Rzecznik Praw Pacjenta. [Opaski dla pacjentów w szpitalach – zmiany w przepisach prawa](https://www.gov.pl/web/rpp/opaski-dla-pacjentow-w-szpitalach-zmiany-w-przepisach-prawa), oficjalna informacja polska z 2024 r. Kontekst bezpieczeństwa i identyfikacji.
+17. Gold Coast Hospital and Health Service, Australia. [Patient Safety and Identification at Gold Coast Health](https://www.youtube.com/watch?v=r-tVvrWjTnM), angielski materiał informacyjny z 2024 r. Analiza opisu powtarzanego potwierdzania danych podczas pobytu.
+18. Santa Casa BH, Brazylia. [Patient Safety | Patient Identification](https://www.youtube.com/watch?v=4MjFuP-P3WM), materiał z 27 kwietnia 2020 r., angielski tytuł i opis w wyszukiwarce, język nagrania niepotwierdzony. Porównaj deklarowany cel rozpoznawania właściwej osoby z celami WHO.
+19. Sarawak General Hospital, Malezja. [Correct Patient Identification](https://www.youtube.com/watch?v=VkeETql5SZM), nagranie opublikowane 27 października 2024 r., angielski opis, język pełnego nagrania niepotwierdzony. Materiał szpitalny dotyczący bezpieczeństwa i dopasowania opieki.
+
+Źródła i metadane odnośników sprawdzono 25 grudnia 2026 r.; nie weryfikowano pełnej ścieżki filmowej. Nie znaleziono w tym przebiegu porównywalnych, zweryfikowanych materiałów społecznościowych czeskich, słowackich, rosyjskojęzycznych ani chińskojęzycznych. Nie wpisano fikcyjnych adresów. Materiały instytucjonalne służą porównaniu komunikacji, nie są polskimi procedurami prawnymi ani instrukcją kliniczną. Karty, diagram i rubryka stanowią autorskie opracowanie. Rzeczywisty import, render Mermaid oraz niezależna recenzja nie zostały wykonane.
+
 ## 7. Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie stron źródłowych: 3 grudnia 2026 r. Materiały są podlinkowane u wydawców, bez kopiowania. Nie potwierdzono prawa do ponownego wykorzystania nagrań ani dostępności napisów. Brak odtworzenia podczas kontroli zaznaczono przy danym materiale.
