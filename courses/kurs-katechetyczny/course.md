@@ -1200,7 +1200,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.10. Różnice pomiędzy autorską tradycją domową a kanonicznie uznanym obrządkiem
 - Plik: `19_10_roznice_pomiedzy_autorska_tradycja_domowa_a_kanonicznie_uznanym_obrzadkiem.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_10_roznice_pomiedzy_autorska_tradycja_domowa_a_kanonicznie_uznanym_obrzadkiem.md)
 
 ## Moduł 6. Prawo kanoniczne
 
