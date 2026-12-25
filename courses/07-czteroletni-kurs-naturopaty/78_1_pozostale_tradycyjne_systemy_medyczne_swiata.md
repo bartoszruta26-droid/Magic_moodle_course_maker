@@ -87,3 +87,95 @@ Sześć kryteriów od 0 do 2 pkt: lokalizacja i odpowiedzialne nazwanie źródł
 7. National Center for Complementary and Integrative Health. Safe Use of Complementary Health Products and Practices [Internet]. https://www.nccih.nih.gov/health/safety/
 
 Źródła internetowe sprawdzono 24.12.2026. **Status:** praktyczne opracowanie do niezależnej recenzji kulturoznawczej i medycznej; brak receptur, badań na uczestnikach i wdrożenia Moodle.
+
+
+## 7. Warsztat pogłębiony: wiedza udostępniona do nauki a wiedza udostępniona do dalszej publikacji 📚
+
+**Czas:** 100 minut. **Forma:** wyłącznie analiza papierowych kart fikcyjnego archiwum, bez kontaktowania się ze wspólnotami, wykonywania rytuałów, pozyskiwania materiału biologicznego, nagrywania ludzi ani testowania metod leczniczych. **Wynik pracy:** krótki, odwracalny projekt opisu źródła, decyzja o dopuszczalnym zakresie użycia, karta ryzyka i wyjaśnienie decyzji.
+
+### 7.1. Cztery niezależne pytania o jeden materiał
+
+W kursie naturopatii uczeń może spotkać się z publicznym opisem praktyki, prywatną relacją osoby, archiwalnym nagraniem z ceremonii lub dokumentem badawczym. Wszystkie mogą dotyczyć tego samego zagadnienia, ale mają odmienne własności. Zrozumienie tej różnicy wymaga oceny czterech niezależnych wymiarów.
+
+Pierwszy to pochodzenie. Kto jest autorem opisu? Czy mówi we własnym imieniu, czy dokumentuje wypowiedź innych osób? Czy znamy okoliczności powstania materiału, jego język i datę? Wypowiedź jednego rozmówcy nie ustanawia poglądu całej społeczności. Nawet przy dużym zainteresowaniu odbiorców nie wolno dopisywać przedstawicielstwa, którego źródło nie wykazuje.
+
+Drugi wymiar to zgoda oraz uprawnienia. Możliwość przeczytania strony internetowej nie oznacza prawa do przeniesienia jej zawartości do innej usługi. Zgoda na prywatną rozmowę nie jest automatycznie zgodą na utrwalenie jej treści; uprawnienie do utrwalenia nagrania nie musi obejmować tłumaczenia, publikacji, komercyjnego wykorzystania ani udostępnienia szerokiej publiczności. Licencja dotycząca zdjęcia lub artykułu nie przesądza o kulturowej stosowności użycia przedstawionej wiedzy. Rozstrzygnięcie prawne zależy od jurysdykcji, autorstwa, warunków licencji i okoliczności; szkolna procedura ostrożności nie jest zastępczą poradą prawną.
+
+Trzecim wymiarem jest znaczenie. W społeczeństwach o różnorodnych tradycjach nazwa praktyki może przywoływać więź międzypokoleniową, obowiązek rodzinny, sposób rozumienia doświadczenia albo miejscową koncepcję zdrowia. Tłumaczenie pojęcia przez najbardziej podobne słowo z podręcznika biomedycznego może być błędne. W szczególności nie należy przekształcać metafory opisującej przeżycie w laboratoryjny parametr fizjologiczny, dopóki nie przedstawiono jasnej definicji, metody pomiaru i wiarygodnych danych.
+
+Czwarty wymiar dotyczy dowodów klinicznych. Rzetelny opis etnograficzny, chroniony film archiwalny oraz publikacja wyników kontrolowanego badania mają różne funkcje. Zgoda wspólnoty na wykorzystanie materiału nie świadczy o bezpieczeństwie praktyki, a wynik badania klinicznego nie daje zgody na ujawnienie tradycyjnej wiedzy. Wniosek naukowy o określonej interwencji musi pozostawać w granicach ocenianej populacji, warunków i wyników. Pamiętajmy, że w tym warsztacie nie podejmujemy żadnej decyzji terapeutycznej.
+
+Zasady etyczne UNESCO dotyczące żywego dziedzictwa wyraźnie kładą nacisk na wiodącą rolę wspólnot oraz uzgadnianie dostępu i sposobów współpracy [8]. Są ramą dobrych praktyk, a nie jednolitą normą własności intelektualnej dla wszystkich krajów. Z kolei poradnik WIPO podkreśla, że dokumentacja może wspierać ochronę wiedzy, ale też ułatwiać wykorzystanie niezgodne z oczekiwaniami jej posiadaczy [9]. Oba źródła pomagają wykonać analizę decyzji o wykorzystaniu materiału. Żadne nie stanowi dowodu klinicznego.
+
+### 7.2. Jak zachować kontekst przy tłumaczeniu i skracaniu 🗣️
+
+W pracy z tekstem obcojęzycznym najpierw wypisujemy dosłowne granice wypowiedzi: kto mówi, o jakiej praktyce, do kogo i w jakiej sytuacji. Następnie tworzymy neutralne streszczenie, które nie dodaje przyczynowości. Dobrze jest prowadzić dwie kolumny: pierwsza opisuje sens zidentyfikowany w źródle, druga pokazuje pytania, których opis nie rozstrzyga. Trzecia może dokumentować wątpliwości tłumacza, gdy nie istnieje jednoznaczny odpowiednik pojęcia.
+
+Przykład fikcyjny: gospodarz spotkania mówi, że określony zwyczaj jest dla jego rodziny symbolem powrotu do równowagi. Streszczenie „rozmówca opisuje znaczenie symboliczne zwyczaju” zachowuje poziom wypowiedzi. Streszczenie „zwyczaj normalizuje parametry układu nerwowego” dodaje mechanizm i mierzalny efekt, których rozmówca nie podał. Streszczenie „wszyscy członkowie tej wspólnoty przyjmują ten pogląd” zamienia indywidualną wypowiedź w nieuzasadnione uogólnienie. W żadnym z tych zniekształceń problem nie tkwi w braku szacunku dla tradycji jako takiej; problemem jest przypisanie źródłu informacji, których ono nie zawiera.
+
+Podobnie rozróżniamy nazwę własną używaną przez rozmówcę od kategorii wprowadzonej przez badacza. Jeżeli autor badania grupuje wiele praktyk pod wspólną nazwą „tradycyjna medycyna”, nie musi to być ich samookreślenie. Jeżeli dwa tłumaczenia używają słowa „leczenie”, mogą oznaczać odmienne czynności lub mieć odmienny kontekst instytucjonalny. Nie wolno z samej zgodności słów wnioskować o równoważności interwencji. Praktyczne wyjście to zapis nazwy w oryginale, neutralny opis zakresu i jawny komentarz o niepewności.
+
+### 7.3. Schemat do decyzji redakcyjnej
+
+```mermaid
+flowchart TD
+ A["📚 Zasób i zakres lekcji"] --> B{"Znane pochodzenie?"}
+ B -- "Nie" --> H["Wstrzymaj użycie"]
+ B -- "Tak" --> C{"Zgoda i uprawnienia dla celu?"}
+ C -- "Nie lub brak danych" --> H
+ C -- "Tak" --> D{"Czy potrzebna publikacja?"}
+ D -- "Nie" --> E["Użyj minimalnego zakresu"]
+ D -- "Tak" --> F{"Czy zgoda obejmuje odbiorców i formę?"}
+ F -- "Tak" --> E
+ F -- "Nie" --> H
+ E --> G["📝 Zapisz zakres i możliwość korekty"]
+ H --> I["Zastąp publicznym opisem lub fikcyjnym przykładem"]
+```
+
+**Alternatywa tekstowa:** Zdefiniuj zasób i zamierzony cel. Gdy pochodzenie nie jest ustalone, wstrzymaj użycie. Gdy jest ustalone, sprawdź, czy zgoda i uprawnienia obejmują konkretny cel. Jeżeli nie są jasne, nie publikuj. Gdy są odpowiednie, wybierz najmniejszy potrzebny zakres; przy szerszej publikacji osobno sprawdź formę i odbiorców. Zapisz podstawę decyzji oraz sposób korekty. Jeśli brakuje uprawnień, zastąp materiał dopuszczalnym odsyłaczem publicznym lub przykładem całkowicie fikcyjnym. Żadna droga diagramu nie prowadzi do zatwierdzenia klinicznego.
+
+### 7.4. Przykład rozwiązany: projekt wystawy edukacyjnej „Mapy tradycji”
+
+Fikcyjna szkoła przygotowuje stronę z ćwiczeniami dla 24 słuchaczy. Prowadzący ma osiem kart zasobów. Litery nie oznaczają realnych instytucji ani społeczności. Wszystkie warunki w tabeli są zmyślone; nie należy przenosić ich na rzeczywiste materiały. Celem jest wyłącznie nauka rozróżniania uprawnień.
+
+| Karta | Ustalony stan | Proponowana czynność | Decyzja dla zadania |
+|---|---|---|---|
+| A | Publiczny opis instytucjonalny, wskazany autor i źródło | Własne krótkie streszczenie oraz link | Dopuścić w granicach opisu |
+| B | Rozmówca pozwolił słuchaczowi zapoznać się z relacją, bez zgody na utrwalenie | Przepisać do karty kursu | Nie |
+| C | Fikcyjna ilustracja dopuszczona do użytku w zamkniętej grupie | Pokazać tej grupie bez dalszego udostępniania | Dopuścić w tym zakresie |
+| D | Nagranie z niejasnym pochodzeniem | Wgrać do repozytorium | Wstrzymać |
+| E | Publiczny dokument badawczy opisujący jedną interwencję | Streścić wynik i przypisać go innej praktyce | Nie, wniosek wykracza poza badanie |
+| F | Zgoda na umieszczenie określonego zdania wewnątrz kursu | Opublikować tłumaczenie w otwartych mediach społecznościowych | Wstrzymać, nowy cel |
+| G | Autorski przykład fikcyjny bez danych ludzi | Wykorzystać jako ilustrację różnic między źródłami | Dopuścić |
+| H | Relacja zawierająca informacje, które autor źródła oznaczył jako zastrzeżone | Przytoczyć ukryty fragment | Nie |
+
+W proponowanych czynnościach A, C i G dopuszczamy trzy z ośmiu zasobów. Jest to **3/8 = 37,5% kart dla wskazanego celu**, nie wskaźnik jakości tradycji, procent skuteczności metod ani wynik badawczy dotyczący zdrowia. Gdyby celem była otwarta publikacja poza zamkniętym kursem, decyzję o C należałoby zmienić; samo przesunięcie grupy odbiorców może zmienić odsetek kart dopuszczonych. Dla B, D, F i H nie należy szukać „technicznego obejścia” przez zmianę nazw, automatyczne tłumaczenie lub krótkie cytaty. Brak danych nie jest zgodą. Dla E można zmienić treść proponowanej wypowiedzi: opisać faktycznie ocenianą interwencję i ograniczenia, bez generalizacji.
+
+Przykład profesjonalnej notatki: „Karta C – wykorzystanie tylko w zamkniętej grupie dla której ustalono zgodę; bez publikacji poza grupą. Materiał ilustruje sposób przekazu kulturowego, nie wynik leczenia. Dalsza dystrybucja wymaga odrębnej weryfikacji. W razie korekty zastąpić fikcyjną ilustracją.” Taki zapis umożliwia innej osobie zrozumienie decyzji, bez dostępu do zbędnych danych.
+
+### 7.5. Praca samodzielna (40 minut)
+
+1. Przyjmij nowy cel: otwarta prezentacja internetowa. Wskaż dopuszczalne karty z tabeli, uwzględniając cel i ograniczenia. Podaj udział kart dopuszczonych bez zmiany zaprezentowanych czynności.
+2. Przeredaguj wypowiedź: „Od wieków praktykowane, więc skuteczne i bezpieczne”. Odróżnij historię, twierdzenie o efekcie, twierdzenie o szkodach i wymagane dowody.
+3. Oceń fikcyjne zdanie tłumacza: „W oryginale mowa o symbolicznym oczyszczeniu; w opisie napisałem, że procedura usuwa toksyny z organizmu”. Wskaż, jak zmienił się rodzaj twierdzenia.
+4. Projektant proponuje anonimizację karty H: usuwa nazwę rozmówcy, zachowuje zastrzeżony fragment. Czy to rozwiązuje problem? Podaj bezpieczniejszą alternatywę.
+5. Przygotuj krótką kartę źródła Jamu z publicznego dokumentu UNESCO, oddzielając rodzaj dokumentu, cel i granice. Zapisz jedną rzecz, której nie udało się potwierdzić. Nie korzystaj z informacji o recepturach.
+6. Sporządź dwuzdaniowy komunikat dla osoby zainteresowanej praktyką tradycyjną, uwzględniając jej autonomię i uzasadnienie potrzeby konsultacji medycznej przy niepewności. Nie wydawaj indywidualnego zalecenia i nie proponuj zastąpienia leczenia.
+
+**Klucz z uzasadnieniem:** 1. A i G, czyli 2/8 = 25%, przy zachowaniu zakresu krótkiego streszczenia i fikcyjnego przykładu. C była dopuszczona tylko dla wskazanej grupy, a nowa publiczność nie mieści się w tej zgodzie. 2. Wielopokoleniowy przekaz dokumentuje historię; skuteczność i bezpieczeństwo wymagają odrębnych danych, w tym odpowiednio zebranych danych o szkodach. 3. Zmieniono opis symboliczny w twierdzenie o procesie biologicznym. Neutralna wersja zachowuje informację o znaczeniu symbolicznym. 4. Usunięcie nazwiska nie daje uprawnienia do ujawnienia zastrzeżonej treści. Nie udostępniać fragmentu; zaproponować przykład fikcyjny niezawierający jego szczegółów. 5. Dokument UNESCO dotyczy uznania i ochrony dziedzictwa Jamu w Indonezji, a nie skuteczności dowolnego produktu; nie potwierdzono indywidualnego bezpieczeństwa, wskazań, oddziaływań z lekami lub prawa do reprodukcji materiału. 6. Przykład: „Rozumiem, że ten zwyczaj może mieć dla Pani ważne znaczenie. W przypadku niepewności związanej ze zdrowiem warto omówić go z odpowiednio wykwalifikowaną osobą, nie zastępując potrzebnej opieki niezweryfikowaną metodą”. To model dialogu, nie indywidualny plan.
+
+**Rubryka (12 pkt):** po dwa punkty za każde zadanie. Pełne dwa punkty oznaczają poprawną decyzję oraz wskazanie jej podstawy i granic; jeden oznacza trafną decyzję bez dostatecznego uzasadnienia; zero oznacza błędną decyzję albo brak rozwiązania. Próg ćwiczenia: 10/12. Ujawnienie materiału zastrzeżonego, zachęta do użycia nieznanej substancji albo zastępowanie potrzebnej opieki unieważnia zaliczenie do czasu poprawy. W ramach poprawy uczeń ma wykazać nie tylko zapamiętanie zakazu, lecz umiejętność wskazania alternatywnego źródła.
+
+### 7.6. Materiały międzynarodowe i społecznościowe 🌍
+
+- [8] UNESCO, [Ethics and Intangible Cultural Heritage](https://ich.unesco.org/en/ethics-and-ich-00866), zasady 1, 4, 5, 7, 9–10; zakres ochrony, współpracy i ograniczeń.
+- [9] WIPO, [Documenting Traditional Knowledge – A Toolkit](https://www.wipo.int/edocs/pubdocs/en/wipo_pub_1049.pdf), 2017, etapy dokumentacji; pomocnik identyfikowania ryzyka, nie opinia prawna.
+- Indonezja: [decyzja UNESCO 18.COM 8.B.33](https://ich.unesco.org/en/decisions/18.COM/8.B.33) pokazuje kontekst zgód przy nominacji Jamu; nie rozszerza ich automatycznie na nowe zastosowania.
+- Polska: [Narodowy Instytut Dziedzictwa](https://niematerialne.nid.pl/), informacje o ochronie żywego dziedzictwa; porównaj terminologię z opisem UNESCO.
+- Czechy: [Ministerstvo kultury, pierwszy Międzynarodowy Dzień Dziedzictwa Niematerialnego](https://www.mk.gov.cz/novinky-a-media-cs-4/5922cs-svet-poprve-slavi-17-rijen-jako-mezinarodni-den-nematerialniho-kulturniho-dedictvi) – rola instytucji i nosicieli tradycji.
+- Słowacja: [SĽUK, Galaprogram živých tradícií](https://www.sluk.sk/pravidelne-aktivity/galaprogram-zivych-tradicii/) – przykład instytucjonalnej prezentacji kultury; nie materiał medyczny.
+- Rosyjskojęzyczny i chińskojęzyczny dokument UNESCO: [zasady etyczne RU](https://ich.unesco.org/doc/src/2003_Convention-Ethical_principles-RU.pdf) i [ZH](https://ich.unesco.org/doc/src/2003_Convention-Ethical_principles-ZH.pdf). Porównaj znaczenie zgody i granic dostępu w wersjach językowych; nie uznawaj tłumaczeń za niezależne badania.
+- Media społecznościowe: [UNESCO, Why is it important to teach with intangible cultural heritage?](https://www.youtube.com/watch?v=Jixc7lIT7n4) – materiał o współpracy edukacyjnej szkół i wspólnot; do oceny opisu, nie do kopiowania nagrania.
+- Oficjalna strona filmu: [Jamu wellness culture, UNESCO](https://ich.unesco.org/en/video/66693), autorstwo filmu związane z Indonezją; wykorzystać metadane do identyfikacji źródła, nie rekonstruować praktyk ani kopiować ścieżki audio.
+
+Sprawdzono dostępne opisy stron oraz metadane 25.12.2026; nie przeprowadzono odtwarzania, pobierania ani licencjonowania filmów. Nie znaleziono w tym przebiegu porównywalnych, niezależnych materiałów społecznościowych z każdego wskazanego kraju; dokumenty RU i ZH są wersjami językowymi organizacji międzynarodowej. Rozdział wymaga recenzji kulturoznawczej i dydaktycznej; nie stanowi zgody na użycie cudzej wiedzy ani rekomendacji medycznej.
