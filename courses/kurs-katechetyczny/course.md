@@ -4126,7 +4126,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.5. Posługa duchownego
 - Plik: `71_05_posluga_duchownego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](71_05_posluga_duchownego.md)
 
 #### 71.6. Posługa kapłana
 - Plik: `71_06_posluga_kaplana.md`
