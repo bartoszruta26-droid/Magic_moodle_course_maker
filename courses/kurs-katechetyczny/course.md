@@ -3388,7 +3388,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.13. Porównanie uprawnień wynikających z KPK i wewnętrznego kodeksu
 - Plik: `58_13_porownanie_uprawnien_wynikajacych_z_kpk_i_wewnetrznego_kodeksu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (618 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_13_porownanie_uprawnien_wynikajacych_z_kpk_i_wewnetrznego_kodeksu.md)
 
 ### Rozdział 59. Warsztaty przygotowania do pokuty
 - Plik: `59_00_warsztaty_przygotowania_do_pokuty.md`
