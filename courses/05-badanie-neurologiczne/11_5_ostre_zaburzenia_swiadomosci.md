@@ -382,6 +382,139 @@ Skala FOUR (Full Outline of UnResponsiveness) obejmuje cztery domeny: reakcję o
 
 Nie jest zamiennikiem pełnego badania neurologicznego. Wymaga przeszkolenia i stosowania wersji zgodnej z lokalnym standardem. Wynik należy dokumentować wraz z poszczególnymi domenami.
 
+
+#### 6.3.1. 🧠 Warsztat dokumentacji GCS i FOUR: suma, składowe, nieocenialność i zmiana narzędzia
+
+**Czas pracy:** 75–90 minut. **Forma:** wyłącznie czytanie fikcyjnych kart i obliczenia papierowe. Nie badamy reakcji uczestników, nie wywołujemy bólu, nie oceniamy odruchów pniowych, nie wykonujemy żadnego manewru przy drogach oddechowych ani symulowanego przejęcia wentylacji. Nie odgrywamy utraty świadomości ani nie posługujemy się zdjęciami pacjentów. Punkty na kartach są wymyślonymi, gotowymi zapisami do analizy, a nie wartościami przypisywanymi za przeprowadzenie rzeczywistej oceny. Lekcja nie zastępuje szkolenia zawodowego, procedury ratunkowej ani opieki medycznej.
+
+##### 🎯 Cele kształcenia
+
+Uczestnik rozróżnia składowe i sumy GCS oraz FOUR, potrafi wskazać, kiedy zastosowanie samej sumy prowadzi do utraty ważnych informacji, rozpoznaje zapis NT (not testable) jako odmienny od najniższej wartości punktowej. Wyjaśnia, dlaczego wyniki całkowite obu skal nie są wymienne, nawet po przeliczeniu ich na procent maksimum. Porządkuje chronologię zapisów, odróżnia ocenę aktualną od wcześniejszej i przygotowuje neutralną notatkę o dostępnych informacjach i ograniczeniach, bez orzekania o poziomie świadomości z pojedynczego wyniku.
+
+##### 📚 Dlaczego istnieją różne skale?
+
+Glasgow Coma Scale (GCS) opracowano jako sposób uporządkowanego komunikowania obserwacji dotyczących reaktywności. W pierwotnej koncepcji ważna była możliwość porównywania opisu stanu między osobami zajmującymi się pacjentem oraz w kolejnych momentach opieki. W praktyce skala stała się ważnym narzędziem klinicznym i badawczym. Nie miała jednak zastępować pełnego badania neurologicznego. Otwieranie oczu, reakcja słowna i ruchowa opisują różne aspekty obserwowanej odpowiedzi, zależne również od funkcji ruchowych, językowych i warunków oceny.
+
+Na początku XXI wieku opracowano skalę FOUR (Full Outline of UnResponsiveness). W oryginalnym badaniu walidacyjnym Wijdicksa i współpracowników z 2005 r. uwzględniono cztery domeny: reakcje oczu, odpowiedzi ruchowe, odruchy pniowe i oddychanie. Późniejsze badania analizowały zgodność ocen między personelem i w różnych środowiskach klinicznych. Jej konstrukcja nie wymaga osobnej składowej słownej. Nie oznacza to jednak, że każdy jej element można ocenić w dowolnych okolicznościach ani że znika problem czynników zakłócających.
+
+European Academy of Neurology w wytycznej dotyczącej rozpoznawania śpiączki i innych zaburzeń świadomości z 2020 r. wskazuje na FOUR w ostrym okresie jako element szerszej oceny. Zakres tej wytycznej to określone zaburzenia świadomości w kontekście neurologicznym; nie jest to proste polecenie zmiany narzędzia w każdej opiece ratunkowej i nie unieważnia zastosowań GCS w innych protokołach. Oba narzędzia wymagają odpowiedniego przeszkolenia, rozumienia metody oraz stosowania zasad właściwych dla danego środowiska. W realnej opiece dobór narzędzia należy do kompetentnego zespołu.
+
+Ważne jest odróżnienie obserwowalnej reakcji od wnioskowania o przeżyciach wewnętrznych lub możliwości rozumienia. Ograniczony dostęp do mowy, ograniczenie sprawności kończyn, zakłócenia funkcji sensorycznej czy wpływ leków mogą utrudniać ocenę. Brak dostępnej reakcji nie dowodzi automatycznie braku świadomości. Z tego powodu wartości składowe są częścią opisu, a nie samodzielnymi powodami do przypisywania określonej etiologii, uznawania czyichś wypowiedzi za niewiarygodne lub odbierania praw do komunikacji.
+
+##### 🔎 Zakresy składowych: przypomnienie bez instrukcji wykonania
+
+| Narzędzie | Składowe w dokumentacji | Dopuszczalny zakres składowej | Suma przy komplecie |
+|---|---|---|---|
+| GCS | E (oczy), V (odpowiedź słowna), M (ruch) | E: 1–4, V: 1–5, M: 1–6 | 3–15 |
+| FOUR | E (oczy), M (ruch), B (odruchy pniowe), R (oddychanie) | każda domena: 0–4 | 0–16 |
+
+Symbole E i M występują w obu tabelach, ale definicje kategorii nie są identyczne. W szczególności nie można przepisać M=6 z GCS do FOUR, gdzie górna granica składowej wynosi 4. Nawet przy tej samej wartości liczbowej, np. E=3, konieczna jest informacja, z którego systemu pochodzi i jakie warunki oceny odnotowano. W tej lekcji nie reprodukujemy pełnych tabel kategorii odpowiedzi ani nie uczymy sposobu wywoływania reakcji. Źródłowe opisy skali i odpowiednie szkolenie pozostają właściwym miejscem uczenia się metod badania.
+
+Suma jest operacją przewidzianą w tej konkretnej skali, gdy dostępne są wszystkie jej wymagane elementy. Składowe mają charakter uporządkowanych kategorii. Różnica jednego punktu w różnych obszarach nie musi oznaczać takiej samej zmiany biologicznej, a odległość między dwoma sąsiednimi stopniami nie musi mieć tej samej wielkości co odległość w innej części skali. Z tego powodu nie należy interpretować sumy jako liniowego pomiaru „procentu świadomości”.
+
+##### 🗺️ Diagram kontroli zapisu
+
+```mermaid
+flowchart TD
+A["Zapis oceny reaktywności"] --> B["Nazwa skali, czas i źródło"]
+B --> C{"Wszystkie domeny ocenione?"}
+C -->|nie| D["Zachowaj NT lub brak danych"]
+C -->|tak| E["Sprawdź zakresy i oblicz sumę"]
+D --> F["Porównuj wyłącznie dostępne domeny z kontekstem"]
+E --> F
+F --> G{"Ta sama skala i warunki?"}
+G -->|tak| H["Opisz różnice domen, nie tylko sumę"]
+G -->|nie| I["Oddziel serie, bez konwersji"]
+H --> J["Przekaż zapis i ograniczenia"]
+I --> J
+```
+
+**Tekst alternatywny:** sprawdzamy pełną nazwę skali, czas i źródło oceny. Jeżeli wszystkie domeny mają prawidłowe wartości liczbowe, rozwiązujemy rachunek sumy. Jeżeli którejś nie dało się ocenić albo nie ma zapisu, zachowujemy oznaczenie i nie tworzymy zastępczej sumy. Porównujemy dostępne domeny z uwzględnieniem kontekstu. Różne skale lub odmienne warunki wymagają oddzielnych serii. Końcowy opis przekazuje ograniczenia, a nie rozstrzyga o mechanizmie chorobowym.
+
+##### 🧩 Przykład rozwiązany krok po kroku
+
+Poniższe karty przedstawiają całkowicie wymyślone archiwum dydaktyczne OBS-11. Czas τ jest umowną kolejnością zapisu, nie czasem interwencji ani zalecanym odstępem pomiarów. Wszystkie składowe zapisano już w wartości punktowej; uczący się jedynie odczytuje i porządkuje dane.
+
+| Karta | Umowny moment | Narzędzie | Zapis składowych | Uwagi źródłowe |
+|---|---|---|---|---|
+| A | τ1 | GCS | E4 V3 M5 | komplet |
+| B | τ2 | GCS | E3 V4 M5 | komplet |
+| C | τ3 | GCS | E3 V–NT M5 | odpowiedź słowna nieocenialna |
+| D | τ4 | FOUR | E3 M3 B4 R2 | komplet |
+| E | τ5 | FOUR | E4 M3 B3 R2 | komplet |
+| F | τ6 | FOUR | E4 M3 B–brak R2 | brak zapisu domeny B |
+| G | τ7 | GCS | E3 V4 M7 | błąd zakresu domeny M |
+
+**Krok 1 — sumy A i B.** W karcie A suma to 4+3+5=12, a w B 3+4+5=12. Obie sumy mają tę samą wartość. W karcie B wynik E zmniejszył się o jeden punkt, V zwiększył się o jeden punkt, M pozostał bez zmian. Zdanie „nie zmieniło się nic” nie jest zgodne z tymi danymi. Można powiedzieć „suma bez zmiany”, ale trzeba zachować informację o dwóch różnych zmianach komponentów. Ich przyczyny i znaczenia klinicznego nie ustalimy z przykładów papierowych.
+
+**Krok 2 — karta C.** W GCS komponent V ma zapis NT, czyli nieocenialny. Nie wolno zastąpić go 1 tylko dlatego, że jest to najniższa dopuszczalna wartość liczbowa. Oficjalna strona Glasgow Coma Scale w FAQ przestrzega przed podawaniem sumy przy nieocenialnym komponencie. Arytmetyczne dodanie 3+1+5 dałoby 9, lecz byłaby to sztucznie skonstruowana suma, nieuwarunkowana obserwacją. Zapis pozostawiamy jako E3 V–NT M5 wraz z informacją o ograniczeniu. Nie zgadujemy w modelu, dlaczego odpowiedź była nieocenialna; karta podaje jedynie ten status.
+
+**Krok 3 — karta D.** Cztery składowe FOUR mieszczą się w zakresie 0–4, dlatego dla kompletnej karty D można obliczyć sumę 3+3+4+2=12. Jednak „12” w tej skali nie oznacza „12” z GCS. Cztery domeny różnią się od trzech domen GCS zarówno liczebnością, jak i zakresem. Porównanie D z A bez zmiany nazwy narzędzia stworzyłoby fałszywą ciągłość. Nie stosujemy też przeliczenia procentowego jako równoważnika: 12/16=75% i 12/15=80% to ilorazy arytmetyczne wyrażone względem różnych maksymalnych sum, a nie procenty świadomości.
+
+**Krok 4 — karta E.** FOUR daje 4+3+3+2=12. Suma taka sama jak w D; E zyskało jeden punkt, B straciło jeden. Opis różnicy powinien uwidocznić każdą domenę osobno. Nie tworzymy reguły, która pozwala jednej domenie „skompensować” klinicznie zmianę innej na podstawie samej sumy. W rzeczywistej opiece o znaczeniu zmian decyduje kontekst i kwalifikowany zespół.
+
+**Krok 5 — karta F.** Brak zapisu B oznaczony jest słowami „brak”, a nie NT. Nie wiemy, czy próba nie mogła zostać wykonana, czy pominięto wpis lub utracono część danych. W tym papierowym zestawie nie obliczamy pełnej sumy FOUR, zachowujemy E4/M3/R2 oraz B jako brakujący. Nie traktujemy brakującego pola jako 0 — zero w FOUR jest dopuszczalną, znaczącą wartością kategorii. Nie wykorzystujemy starej wartości B3 z karty E jako aktualnego wyniku.
+
+**Krok 6 — karta G.** GCS M=7 przekracza zakres wartości składowej. Zatrzymujemy obliczenie i zaznaczamy niezgodność, nie zaokrąglamy jej do 6, nie zmieniamy skali na FOUR, nie odtwarzamy możliwego pierwotnego wpisu. Problem może być transkrypcyjny, ale z danych nie wiadomo, jaki był właściwy odczyt. W odrębnym fikcyjnym rejestrze oznaczamy potrzebę weryfikacji u źródła.
+
+**Wzorcowa nota:** „OBS-11: τ1 GCS E4 V3 M5 = 12; τ2 E3 V4 M5 = 12, zmiana E −1 oraz V +1. τ3 GCS E3 V–NT M5, bez sumy. τ4 FOUR E3 M3 B4 R2 = 12; τ5 E4 M3 B3 R2 = 12, zmiana E +1, B −1. τ6 FOUR, B brak zapisu, suma nieustalona. τ7 GCS, wartość M poza zakresem, bez sumy. Nie połączono sum różnych skal. Nie określono etiologii ani prognozy.” Notatka zachowuje zarówno narzędzia, chronologię, wartości źródłowe i ograniczenia.
+
+##### ⏱️ Chronologia, zmiana dostępności danych i korekty
+
+W fikcyjnym zestawie może pojawić się wpis opatrzony dwiema datami. Na przykład karta H opisuje ocenę w τ2, zapisaną w systemie dopiero w τ4. Karta I opisuje ocenę z τ3, zapisaną natychmiast. Kolejność zapisu w systemie (I, H) nie odpowiada kolejności ocen (H, I). Zestawiając trend reaktywności, powinniśmy użyć momentu, którego dotyczy obserwacja, a oddzielnie zachować datę rejestracji. Jeśli nie potrafimy ustalić daty obserwacji, nie rekonstruujemy jej z daty wydruku.
+
+Korekta transkrypcji nie jest nową obserwacją. Jeżeli w H przed korektą wpisano GCS E3 V3 M5, a zweryfikowany tekst pierwotny wskazuje E3 V4 M5 z tego samego momentu, mamy jedno zdarzenie oceny i poprawienie jego zapisu. Nie rysujemy dwóch kolejnych punktów trendu, jakby stan zmienił się pomiędzy nimi. Pierwotna i skorygowana wersja muszą zachować jednoznaczne odniesienie do zdarzenia. W ćwiczeniu nie wykonuje się żadnej korekty w rzeczywistej historii choroby.
+
+Porównanie składowych jest przydatne jedynie przy właściwych metadanych. Jeśli część oceny wykonano w innym kontekście komunikacyjnym lub wystąpiły czynniki zakłócające, różnica nie musi dotyczyć samej funkcji neurologicznej. Należy odnotować te dane i nie przypisywać ich przyczyny, jeśli jest nieznana. Szczególną uwagę zwracamy na ograniczenia mowy: osoba używająca AAC może rozumieć informację, mimo że standardowa odpowiedź głosowa nie jest dostępna. Brak ocenialnej reakcji słownej nie upoważnia do ograniczania komunikacji ani automatycznego przypisywania najniższego wyniku słownego.
+
+##### ♿ Dostępność i bezpieczeństwo
+
+Arkusz ma tekstowe oznaczenia domen i statusów. Oznaczenie NT musi być wyraźnie opisane; kolor pola nie może być jedynym znakiem nieocenialności. Czytnik ekranu powinien odczytać nazwę skali przed wartościami. W sytuacji ćwiczenia można korzystać z kalkulatora, nie trzeba odgrywać objawów ani wykonywać klinicznych zadań. Nie oceniamy sprawności ruchowej, słuchu czy zdolności rozumienia poleceń uczestników, ponieważ celem edukacyjnym jest analiza dokumentacji.
+
+W rzeczywistej opiece nagła utrata lub pogorszenie świadomości wymaga pilnej oceny i odpowiedniej pomocy, niezależnie od tego, czy wszystkie rubryki karty zdążono wypełnić. Nie czekamy na kompletną sumę ani nie powtarzamy niebezpiecznych czynności dla celów edukacyjnych. Żaden wynik nie uzasadnia samodzielnego podejmowania decyzji o wentylacji, sedacji, odstawianiu leków, procedurze inwazyjnej lub rokowaniu. Zasady bezpieczeństwa pozostają omówione w sekcjach 5 i 10.
+
+##### ✍️ Zadania samodzielne
+
+1. Na dwóch fikcyjnych kartach GCS zapisano odpowiednio E3 V5 M4 oraz E4 V3 M5. Oblicz sumy, wskaż różnice komponentów i napisz, czy z identycznej sumy można wnioskować o niezmienionym stanie każdej domeny.
+2. Fikcyjna karta FOUR ma E2 M3 B4 R1, a karta GCS ma E2 V3 M5. Oblicz obie sumy. Wyjaśnij, dlaczego równy wynik liczbowy nie świadczy o równoważności narzędzi.
+3. Na fikcyjnej karcie zapisano GCS E4 V–NT M6. Recenzent chce wpisać sumę 11 przez zastąpienie NT liczbą 1. Oceń propozycję i zaproponuj właściwy zapis, bez odtwarzania brakującego komponentu.
+4. Karta J opisuje obserwację z τ1 zapisaną w τ3. Karta K opisuje obserwację z τ2 zapisaną w τ2. W τ4 poprawiono oczywisty błąd transkrypcji karty J, po porównaniu z jej źródłem. Ile zdarzeń obserwacyjnych występuje? W jakiej kolejności powinny być ułożone na osi obserwacji? Czy korektę należy przedstawiać jako nową obserwację?
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. **2 pkt:** obie sumy 12; druga karta względem pierwszej: E +1, V −2, M +1. Punkt za obliczenia, drugi za zachowanie różnic komponentów bez klinicznego wniosku.
+2. **2 pkt:** FOUR=10, GCS=10. Punkt za rachunek, drugi za rozpoznanie odmiennych domen i zakresów, bez konwersji skali.
+3. **2 pkt:** propozycja nieprawidłowa, zapis E4 V–NT M6, suma nieustalona; przyczyna NT według źródła, a jeśli jej nie określono, pozostaje nieznana. Punkt za brak tworzenia sumy, drugi za zachowanie statusu i pozostałych danych.
+4. **2 pkt:** dwa zdarzenia, kolejność obserwacji τ1 potem τ2; w τ4 poprawiono wcześniejszą kartę, nie zarejestrowano nowej obserwacji. Punkt za liczebność i kolejność, drugi za rozróżnienie korekty od nowego zdarzenia.
+
+Przedmiotem oceny jest rozumowanie na fikcyjnych zapisach. 7–8 pkt: poprawne rozróżnienia, 5–6 pkt: ponowna analiza wybranych kwestii, 0–4 pkt: praca z przykładem. Nie jest to egzamin z wykonywania badania ani podstawą przyznania uprawnień klinicznych.
+
+##### 📖 Słownik i podsumowanie
+
+- **GCS:** skala reaktywności z trzema domenami.
+- **FOUR:** skala z czterema odrębnymi domenami obejmującymi także odruchy pniowe i oddychanie.
+- **NT:** domena nieocenialna w danych okolicznościach, nie wartość punktowa.
+- **Brak wpisu:** informacja niedostępna, czasami o nieznanej przyczynie.
+- **Suma skali:** skrótowy wynik przewidziany dla prawidłowych kompletnych składowych konkretnego narzędzia.
+- **Moment obserwacji:** czas zdarzenia, którego dotyczy zapis, odmienny od daty zarejestrowania i korekty.
+
+Najważniejsza zasada: nie skracamy informacji kosztem jej poprawności. Identyczne sumy mogą oznaczać odmienny układ składowych, brak danych nie jest najniższą kategorią, a różne narzędzia nie stanowią jednej ciągłej skali. Stan świadomości wymaga szerszej specjalistycznej oceny, nie samego wyniku liczbowego.
+
+##### 🌐 Źródła i materiały uzupełniające
+
+**Nauka i zalecenia:** [Glasgow Coma Scale, oficjalne FAQ](https://www.glasgowcomascale.org/faq/) i [historia skali](https://www.glasgowcomascale.org/what-is-gcs/); Wijdicks i wsp. [Validation of a new coma scale: The FOUR score, 2005](https://pubmed.ncbi.nlm.nih.gov/16178024/); [Further validation of the FOUR score coma scale by intensive care nurses, 2007](https://pubmed.ncbi.nlm.nih.gov/17418071/), badanie pierwotne; European Academy of Neurology [guideline on the diagnosis of coma and other disorders of consciousness, 2020](https://onlinelibrary.wiley.com/doi/full/10.1111/ene.14151). Źródła opisują narzędzia i ich kontekst, nie walidują fikcyjnego archiwum.
+
+**Media instytucjonalne i międzynarodowe:** adresy i dostępne opisy sprawdzono 25.12.2026 bez odtwarzania lub pobierania nagrań. Nie odtwarzamy przedstawianych procedur na uczestnikach; zasoby służą wyłącznie orientacji w języku dokumentacji i kontekście zawodowym.
+
+- 🇬🇧 Glasgow Coma Scale, [A structured approach to assessment](https://vimeo.com/103033497), angielski film źródłowego projektu GCS, 2014; kontekst ujednolicenia opisu.
+- 🇳🇴 Helsebiblioteket, [Glasgow komainndeling](https://www.helsebiblioteket.no/innhold/lenker/allmennmedisin/video/akuttmedisin/glasgow-komainndeling), norweski opis materiału filmowego, 2012; porównanie terminologii.
+- 🇨🇿 Technická univerzita v Liberci, Wydział Studiów Zdrowotnych, [MODOSE – Ošetřovatelská péče v neurologii](https://www.fzs.tul.cz/modose/3-ZS/Osetrovatelska-pece-v-neurologii.html), czeskojęzyczne materiały uczelniane, data nieustalona, jednostka 03 obejmuje GCS i udar.
+- 🇧🇷 eduCAPES, Fatima Helena do Espírito Santo, [Nursin’InFive: Escala de Coma de Glasgow](https://educapes.capes.gov.br/handle/capes/870467), 2024, portugalski materiał edukacyjny. Słownictwo pielęgniarskie i sposób przedstawiania skali.
+- 🇨🇦 Toronto Metropolitan University, [Glasgow Coma Scale – Assessment Nursing](https://pressbooks.library.torontomu.ca/assessmentnursingmain/chapter/glasgow-coma-scale-2/), angielski rozdział edukacyjny, data nieustalona; rozdzielenie składowych i nieocenialności.
+
+W tym przebiegu nie dodawano niepewnych materiałów polskich, rosyjskich, słowackich ani chińskich; nie używano nieautoryzowanych kalek tabel. Materiały dodatkowe nie zastępują kompetentnego szkolenia i nie są instrukcją samodzielnej oceny nieprzytomnego człowieka.
+
+
 ### 6.4. Źrenice
 
 Oceń:
