@@ -1090,7 +1090,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.3. Chleb — pożywienie, gościnność i wspólnota
 - Plik: `18_03_chleb_pozywienie_goscinnosc_i_wspolnota.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (591 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](18_03_chleb_pozywienie_goscinnosc_i_wspolnota.md)
 
 #### 18.4. Popiół — przemijanie, pokuta i odnowa
 - Plik: `18_04_popiol_przemijanie_pokuta_i_odnowa.md`
