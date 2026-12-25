@@ -79,6 +79,116 @@ Homeostaza jest więc wynikiem dynamicznej równowagi, a nie stałej wartości k
 
 ---
 
+#### 1.1.6a. 🔬 Endokrynologia kliniczna, eksperymentalna i porównawcza — od mechanizmu do granic uogólnienia
+
+**Cel:** uczestnik potrafi wskazać odmienny cel trzech perspektyw endokrynologii wymienionych w konspekcie kursu, rozpoznać, kiedy wspólna cząsteczka lub podobny mechanizm nie dowodzą identycznego efektu biologicznego, oraz rozdzielić obserwację z modelu od dowodu potrzebnego do wnioskowania o zdrowiu ludzi. Czas przewidywany: 55–70 minut. Wystarczą papierowe karty z oznaczeniami abstrakcyjnych modeli i gotowe tabele.
+
+**Bezpieczeństwo i etyka:** materiał nie jest instrukcją prowadzenia doświadczeń na ludziach, zwierzętach, komórkach ani materiałach biologicznych. Nie stosujemy rzeczywistych hormonów, leków, procedur, modyfikacji organizmów czy hodowli. Nie wykonujemy badań uczestników oraz nie przenosimy fikcyjnych wartości na pacjentów. Ćwiczenie polega wyłącznie na czytaniu autorskich danych i wyjaśnianiu granic wnioskowania. Nie stanowi podstawy wyboru testu, leczenia ani dawkowania.
+
+##### A. Trzy perspektywy tej samej dziedziny
+
+Endokrynologia zajmuje się między innymi wytwarzaniem i działaniem hormonów, regulacją długotrwałych procesów fizjologicznych oraz konsekwencjami nieprawidłowej komunikacji między tkankami. Zakres pytania naukowego może jednak znacząco się różnić. Terminy „kliniczna”, „eksperymentalna” oraz „porównawcza” określają perspektywę i cel badań, nie trzy izolowane systemy wiedzy.
+
+Endokrynologia kliniczna dotyczy funkcjonowania układu hormonalnego u ludzi w sytuacjach związanych ze zdrowiem, chorobą, rozpoznawaniem problemu i opieką. Interesuje ją nie tylko mechanizm, lecz także znaczenie wyników dla konkretnego pytania klinicznego i dobro osoby. Przy analizie dowodów klinicznych ważne jest rozpoznanie badanej populacji, warunków pomiaru, rodzaju efektu oraz korzyści i ryzyka. Ustalenie związku między stężeniem hormonu a pewnym objawem nie musi jeszcze oznaczać, że zmiana tego stężenia poprawi zdrowie.
+
+Endokrynologia eksperymentalna koncentruje się na badaniu mechanizmów funkcjonowania układu hormonalnego i sprawdzaniu hipotez. Mogą ją interesować pytania o szczególną rolę receptora, warunki sprzężenia zwrotnego, mechanizmy komunikacji komórkowej albo to, czy określone zjawisko jest niezbędne dla odpowiedzi układu. Eksperymentalna perspektywa nie oznacza, że każdy projekt korzysta z tego samego rodzaju modelu. Odpowiedź uzyskana w konkretnym modelu ma interpretację zależną od tego, co ten model reprezentuje, jak zdefiniowano efekt i jakie czynniki uwzględniono. W naszym kursie nie wykonujemy doświadczeń; uczymy się tylko struktury pytań i odczytywania wcześniej sformułowanych wniosków.
+
+Endokrynologia porównawcza bada podobieństwa i różnice układów hormonalnych różnych organizmów, ich powstanie ewolucyjne, zależność od okresu życia i środowiska. Nie chodzi wyłącznie o znalezienie organizmu, który odpowiada ludzkiej fizjologii. Porównanie różnych sposobów regulowania funkcji pomaga zrozumieć cechy wspólne i cechy charakterystyczne dla określonych grup. Może również ujawnić, że podobna cząsteczka pełni nieco odmienne role w różnych kontekstach biologicznych. Opis tej perspektywy przedstawiają m.in. materiały Society for Integrative and Comparative Biology oraz opracowanie udostępnione przez U.S. Geological Survey.
+
+Trzy perspektywy mogą się uzupełniać. Obserwacja kliniczna rodzi pytanie o mechanizm, wiedza eksperymentalna może wesprzeć hipotezę dotyczącą tego mechanizmu, a porównanie ewolucyjne pozwala ocenić, które elementy układu są szeroko zachowane. Żaden z tych etapów nie zwalnia z oceny dowodów odpowiadających na właściwe pytanie. Przejście od hipotezy do możliwości jej zastosowania w ochronie zdrowia wymaga odrębnych podstaw.
+
+##### B. Wspólna cząsteczka, podobny receptor i odmienny skutek
+
+Wyobraź sobie dwa abstrakcyjne organizmy oznaczone X i Y. W obu występuje symboliczny sygnał H oraz rozpoznający go element R. W modelu X odpowiedź dotyczy zmiany parametru F, a w modelu Y innego parametru G. Sam fakt, że w obu systemach zapisano H i R, nie pozwala uznać F i G za identyczne skutki. Trzeba określić funkcję tkanki docelowej, sposób zdefiniowania odpowiedzi i warunki, w których ją obserwowano.
+
+W badaniach porównawczych można analizować kilka poziomów: pokrewieństwo cząsteczek sygnałowych, rozmieszczenie receptorów, sposób przetwarzania sygnału oraz funkcję całego układu. Podobieństwo na jednym poziomie nie przesądza o podobieństwie na każdym następnym. Przykładowo opracowania endokrynologiczne dotyczące ewolucji rodziny cząsteczek insulinowych opisują zarówno zachowane elementy, jak i zróżnicowanie ich zadań w przebiegu ewolucji. Nie należy traktować wszystkich członków rodziny cząsteczek jako wymiennych klinicznie jedynie dlatego, że mają wspólne pochodzenie.
+
+Innym klasycznym obszarem endokrynologii porównawczej jest rola hormonów tarczycy w rozwoju różnych grup kręgowców. Znaczenie tych sygnałów w przemianach rozwojowych może być zależne od charakterystyki gatunku i etapu życia. To, że określony hormon występuje w dwóch gatunkach i odgrywa rolę rozwojową, nie ustanawia identycznej chronologii rozwoju, równoważnych stężeń ani takich samych zastosowań lekarskich. W ćwiczeniu nie odtwarzamy doświadczeń, które doprowadziły do tych ustaleń.
+
+Przed porównaniem dwóch publikacji warto zatem sprawdzić, czy obserwowane zjawisko rzeczywiście ma tę samą definicję. Jeżeli w jednej pracy oceniano aktywność określonego szlaku, w drugiej zmierzone stężenie, a w trzeciej zachowanie lub funkcjonowanie organizmu, to każda opisuje inny punkt końcowy. Sama obecność wspólnej nazwy hormonu nie czyni ich trzema niezależnymi pomiarami tego samego efektu.
+
+##### C. Jak czytać dowód w modelu, a nie projektować nowe doświadczenie
+
+W metodologii badań istnieje pojęcie trafności wewnętrznej: czy zaobserwowany związek wewnątrz danego projektu jest wiarygodny. Odrębnie rozpatruje się trafność zewnętrzną: czy wynik może odnosić się do innych warunków, populacji lub systemów. Dobrze udokumentowany efekt w jednym modelu może mieć ograniczony zakres uogólnienia. Nie oznacza to, że jest mało wartościowy; może bardzo dobrze odpowiadać na wąskie pytanie dotyczące mechanizmu.
+
+Wytyczne ARRIVE 2.0 dotyczą raportowania badań z wykorzystaniem zwierząt. Uwzględniają między innymi opis gatunku i etapu życia oraz potrzebę omówienia zakresu uogólnienia. Dla uczestnika kursu te pojęcia służą ocenie już istniejącego tekstu. Nie są instrukcją, jak wykonywać takie badania. Przy czytaniu publikacji brak opisu ważnej cechy modelu oznacza niepełną informację, nie pozwalającą automatycznie przyjąć dogodnego założenia.
+
+NIH opisuje znaczenie modeli biologicznych w badaniu procesów wspólnych różnym organizmom, jednocześnie wskazując na różnice między gatunkami oraz potrzebę adekwatnego uzasadnienia rodzaju badań. Z perspektywy etycznej zadania edukacyjne powinny być ograniczone do bezpiecznych materiałów, które uczą tego samego pojęcia bez angażowania organizmów. Papierowe modele w tej lekcji uczą zakresu rozumowania, nie oceny działania rzeczywistej substancji.
+
+W publikacji o zastosowaniu mechanizmu u ludzi czytelnik musi ponadto sprawdzić, jakie dowody dotyczą rzeczywistych wyników zdrowotnych, jakie są ograniczenia i czy wniosek jest adekwatny do populacji. Brak takich danych w przytoczonym modelu nie dowodzi braku skuteczności, ale nie stanowi też dowodu jej istnienia. Te dwa zdania są zgodne i ważne dla krytycznej lektury doniesień popularnonaukowych.
+
+##### D. 🗺️ Diagram trzech perspektyw
+
+```mermaid
+flowchart TD
+A["Jakie pytanie badawcze?"] --> B["Porównawcze: co wspólne i co odmienne?"]
+A --> C["Eksperymentalne: co wspiera hipotezę mechanizmu?"]
+A --> D["Kliniczne: jakie dowody dotyczą ludzi?"]
+B --> E["Sprawdź model, kontekst i efekt"]
+C --> E
+D --> E
+E --> F["Oddziel obserwację od hipotezy"]
+F --> G["Zapisz zakres uogólnienia"]
+G --> H["Nie przekładaj samego modelu na zalecenie kliniczne"]
+```
+
+**Tekst alternatywny:** zacznij od rozpoznania pytania. W perspektywie porównawczej interesuje nas to, co wspólne i odmienne między układami. W eksperymentalnej — jakie dowody wspierają hipotezę mechanizmu. W klinicznej — jakie dowody dotyczą zdrowia ludzi i właściwego zastosowania. We wszystkich odczytaj kontekst, model i definicję efektu. Oddziel obserwację od hipotezy oraz opisz zakres uogólnienia. Nie przekształcaj wyników modelu bezpośrednio w zalecenie kliniczne.
+
+##### E. 🧮 Przykład rozwiązany: trzy karty, różne punkty końcowe
+
+W pracowni dydaktycznej przygotowano fikcyjne karty P, Q i R. Każda zawiera liczby umownych żetonów przypisanych do kategorii. Nie są to dane ludzi, zwierząt ani komórek, nie mają jednostek stężeń, nie odpowiadają metodom podawania substancji i nie reprezentują nieznanej terapii.
+
+| Karta | Oceniany punkt końcowy | Liczba zdarzeń w warunku A | Liczba zdarzeń w warunku B |
+|---|---|---:|---:|
+| P | umowne wykrycie sygnału wewnętrznego | 10/20 | 15/20 |
+| Q | umowna zmiana funkcji narządu | 8/20 | 12/20 |
+| R | umowne zgłoszenie poprawy codziennego funkcjonowania | 5/20 | 7/20 |
+
+Krok 1. Przeczytaj definicję punktu końcowego, a następnie oblicz udziały. P: 50% i 75%; Q: 40% i 60%; R: 25% i 35%. Wartości są prawidłowe wyłącznie w papierowej konstrukcji.
+
+Krok 2. Oblicz zmiany w punktach procentowych: P +25, Q +20, R +10. Nie są to wyniki zamienne. Pierwsze zdarzenie dotyczy umownego sygnału, drugie funkcji narządu, trzecie codziennego funkcjonowania. Nie można dodawać trzech różnic i uznać sumy za efekt jednego hormonu.
+
+Krok 3. Zauważ, że w P i Q przyrost względny względem A jest równy 50%: (75−50)/50 oraz (60−40)/40. Mimo identycznego przyrostu względnego nie zmierzono tego samego efektu. W R przyrost względny wynosi 40%. Nie wnioskujemy, że któryś efekt jest „gorszy”, ponieważ wielkości odnoszą się do innych zdarzeń.
+
+Krok 4. Przeczytaj fikcyjny wniosek autora: „W modelu P wystąpił duży wzrost, zatem hormon zapewnia poprawę codziennego funkcjonowania wszystkim ludziom”. Brakuje powiązania między zdarzeniem P i punktem końcowym R, informacji o rzeczywistej populacji klinicznej oraz dowodów dotyczących korzyści i ryzyka. Karta P opisuje wyłącznie warunki modelu. Karta R dotycząca funkcjonowania także jest fikcyjna i nie stanowi klinicznej próby.
+
+Krok 5. Zapisz poprawiony komentarz: „W modelach P, Q i R uzyskano różne udziały dla odrębnie zdefiniowanych punktów końcowych. Nie ustalono przesłanek pozwalających utożsamić te efekty ani przełożyć obserwacji na wyniki zdrowotne ludzi. Stanowią one ilustrację różnych poziomów rozumowania, nie dane o skuteczności”. 
+
+##### F. ✍️ Praktyka samodzielna na papierze
+
+1. **Rozpoznanie perspektywy.** W karcie A porównano opisy rozmieszczenia umownego receptora w trzech fikcyjnych gatunkach; w B pytanie dotyczy roli elementu R w hipotetycznym mechanizmie; w C ocenia się, czy dostępne dowody dotyczą istotnego wyniku zdrowotnego u określonej populacji ludzi. Przypisz główną perspektywę każdej karcie i opisz, dlaczego żadne z tych pytań nie zastępuje pozostałych.
+2. **Odmienny punkt końcowy.** W D sygnał występuje w 12 z 30 kart A i 18 z 30 kart B. W E poprawę umownej funkcji zapisano w 6 z 30 kart A i 9 z 30 kart B. Oblicz odsetki, zmianę w punktach procentowych i względną zmianę względem A. Czy ten sam względny przyrost oznacza identyczność mierzonego zjawiska?
+3. **Niepełny kontekst.** Fikcyjna notatka F podaje „w dwóch gatunkach zaobserwowano tę samą odpowiedź”, ale nie opisuje etapu rozwoju, definicji odpowiedzi ani warunków pomiaru. Wskaż trzy brakujące informacje i wyjaśnij, dlaczego nie wolno uznać odpowiedzi za równoważną.
+4. **Komunikacja.** Fikcyjny artykuł popularnonaukowy głosi „w modelu przedklinicznym zmienił się marker hormonalny, więc preparat na pewno leczy zaburzenie u ludzi”. Napisz trzyzdaniowy komentarz oddzielający obserwację, hipotezę i brakujące dowody. Nie proponuj doświadczenia, dawki, preparatu ani indywidualnej oceny.
+
+##### G. ✅ Klucz odpowiedzi i rubryka
+
+1. A — porównawcza, ponieważ dotyczy podobieństw i różnic pomiędzy modelami gatunków. B — eksperymentalna, pytanie o mechanizm. C — kliniczna, pytanie o istotne efekty zdrowotne w populacji. Perspektywy mogą się przecinać, ale ich cele i potrzebne dowody nie są identyczne.
+2. D: 12/30=40%, 18/30=60%, zmiana +20 punktów procentowych, +50% względnie. E: 6/30=20%, 9/30=30%, zmiana +10 punktów procentowych, +50% względnie. Identyczny względny przyrost nie ustanawia tożsamości sygnału i funkcji; różne są również zmiany bezwzględne.
+3. Brakuje etapu życia, operacyjnej definicji odpowiedzi i warunków uzyskania zapisu. Bez tych informacji nie można ustalić porównywalności modeli. Braki nie dowodzą, że wniosek jest nieprawdziwy, lecz ograniczają jego weryfikowalność.
+4. Przykład: „Opis dotyczy zmiany markera w modelu przedklinicznym. Może wspierać hipotezę o mechanizmie, ale nie potwierdza skuteczności klinicznej u ludzi. Nie podano dowodów dotyczących korzyści, ryzyka i właściwej populacji, więc nie ma podstawy do zalecenia preparatu”.
+
+| Kryterium | Punkty |
+|---|---:|
+| A/B/C — poprawne rozróżnienie perspektyw | 0–2 |
+| D/E — obliczenie i odmienne punkty końcowe | 0–2 |
+| F — brakujące dane i porównywalność | 0–2 |
+| Komentarz — oddzielna obserwacja, hipoteza, dowód kliniczny | 0–2 |
+
+Przyznaj 2 punkty za komplet, 1 za częściowo poprawne z zachowaniem bezpieczeństwa, 0 za brak albo zasadniczy błąd. Wynik 7–8 wskazuje opanowanie celu ćwiczenia, 5–6 wymaga informacji zwrotnej, niższy ponownego ćwiczenia na innych tabelach. Uznanie fikcyjnego wyniku za dowód skuteczności preparatu wymaga korekty niezależnie od arytmetyki. To rubryka dydaktyczna, nie ustawienie oceniania Moodle.
+
+##### H. 📚 Słownik i źródła
+
+**Perspektywa kliniczna** — odnosi się do zdrowia i opieki u ludzi. **Perspektywa eksperymentalna** — dotyczy badania mechanizmów i hipotez. **Perspektywa porównawcza** — bada podobieństwa i różnice różnych układów biologicznych. **Punkt końcowy** — precyzyjnie zdefiniowany wynik. **Trafność wewnętrzna** — wiarygodność wnioskowania w obrębie projektu. **Trafność zewnętrzna** — zakres uogólnienia poza projekt. Zapamiętaj: wspólny sygnał nie oznacza identycznej funkcji; podobieństwo mechanizmu nie stanowi samo w sobie dowodu korzyści klinicznej; brak dowodu nie dowodzi braku efektu.
+
+- [Society for Integrative and Comparative Biology: Comparative Endocrinology](https://sicb.org/resources/career-information/career-information-comparative-endocrinology/), USA, angielski, zakres dziedziny; [USGS, Comparative endocrinology in the 21st century](https://www.usgs.gov/publications/comparative-endocrinology-21st-century), USA, 2008, angielski, rola perspektywy porównawczej.
+- [ARRIVE Guidelines 2.0: Generalisability/translation](https://arriveguidelines.org/arrive-guidelines/generalisability-translation/18/explanation), 2020, międzynarodowe wytyczne raportowania, angielski; [NIH, Why Animals are Used in Research](https://grants.nih.gov/policy-and-compliance/policy-topics/air/why-animals-are-used-in-research), USA, angielski, uzasadnienie i ograniczenia modeli. Korzystamy z tych materiałów tylko do oceny znaczenia dowodów, nie planowania badań.
+- [What comparative endocrinology tells us about the original function of the insulin superfamily](https://pmc.ncbi.nlm.nih.gov/articles/PMC12702675/), 2025, japońskie czasopismo Endocrine Journal, angielski, przegląd ewolucji sygnałów insulinowych; przegląd, nie zalecenie medyczne. [UW-M, prof. Nina Smolińska](https://wbib.uwm.edu.pl/kaifz/pracownicy/prof-dr-hab-nina-smolinska), Polska, polski, opis programu naukowego dotyczącego regulacji hormonalnej. [Uniwersytet Karola, Molecular Endocrinology](https://is.cuni.cz/studium/eng/predmety/index.php?do=predmet&kod=MB150P93), Czechy, angielska/czeska wersja sylabusa: zakres pojęć molekularnych. [ARRIVE 2.0, tłumaczenie chińskie](https://arriveguidelines.org/resources/chinese), materiał metodyczny w języku chińskim, nie niezależny dowód względem wersji angielskiej.
+- [Stanford Department of Biology, Endocrinology](https://www.youtube.com/watch?v=yETVsV4zfFw), USA, 26.04.2010, angielski, wykład Williama Petersona i Toma McFaddena o podstawowych pojęciach; [Olga Smirnova, Endocrinology as a science — PostNauka](https://www.youtube.com/watch?v=CVw6SMzUm6w), około 2019, rosyjskojęzyczny materiał popularyzatorski biologa z Moskiewskiego Uniwersytetu Państwowego, wyłącznie kontekst historyczny i definicyjny; nie jest aktualną wytyczną kliniczną. [Kyushu University, International Congress of Comparative Endocrinology satellite symposium](https://www.agr.kyushu-u.ac.jp/abric/symposium/symposium20250713/), Japonia, 2025, japoński/angielski, opis forum badawczego: przykłady zakresu endokrynologii porównawczej.
+
+Sprawdzono adresy i dostępne opisy 25.12.2026, nagrań nie odtwarzano. Tematycznie równoważnego otwartego nagrania słowackojęzycznego nie potwierdzono, nie wpisano przypuszczalnego odnośnika. Materiały multimedialne służą kontekstowi edukacyjnemu, nie są podstawą zaleceń klinicznych.
+
+
 ## 3. Gruczoł dokrewny
 
 ### 1.1.7. Definicja gruczołu dokrewnego
