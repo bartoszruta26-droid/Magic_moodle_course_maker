@@ -683,6 +683,111 @@ Efekt inkretynowy oznacza, że doustne przyjęcie glukozy wywołuje większą od
 
 Efekt ten pokazuje, że odpowiedź metaboliczna na posiłek jest integrowana przez przewód pokarmowy, trzustkę i układ nerwowy. Nie można jej wyjaśnić wyłącznie stężeniem glukozy we krwi.
 
+#### 1.4.42a. 🧮 Efekt inkretynowy — dopasowanie przebiegu glikemii i porównanie odpowiedzi, nie tylko dwóch liczb
+
+**Cel:** uczestnik potrafi wyjaśnić pojęcie efektu inkretynowego, odróżnić podobieństwo końcowych wartości glukozy od zgodności przebiegu w czasie, obliczyć pole pod papierowym wykresem odpowiedzi i porównać pole całkowite z przyrostowym. Umie również opisać, dlaczego różnica odpowiedzi nie jest bezpośrednim pomiarem udziału GLP-1 lub GIP z osobna. Czas przewidywany: 55–70 minut. Materiały: papier, kalkulator i przygotowane fikcyjne tabele.
+
+**Bezpieczeństwo:** wszystkie przykłady to abstrakcyjne szeregi liczb, a znaczniki czasu są bezwymiarowymi krokami modelu. Nie przedstawiają rzeczywistych wartości glikemii lub insuliny, nie są normami ani wartościami docelowymi. Nie przeprowadzamy obciążenia glukozą, nie podajemy jej doustnie ani dożylnie, nie pobieramy materiału i nie stosujemy leków. Nie uczymy wykonywania prób specjalistycznych, miareczkowania ani doboru terapii. Nie oceniamy danych rzeczywistych osób. Praktyka dotyczy rozumienia pojęć fizjologicznych i projektów badawczych już opisanych w literaturze.
+
+##### A. Współdziałanie sygnałów przewodu pokarmowego i trzustki
+
+Hormony przewodu pokarmowego to przykład tego, jak odpowiedź metaboliczna może zależeć od kilku odrębnych sygnałów. GLP-1 (peptyd glukagonopodobny 1) i GIP (glukozależny peptyd insulinotropowy) są związane z nasilaniem odpowiedzi wydzielniczej komórek beta trzustki w zależności od obecności glukozy. Działanie insulinotropowe zależne od glukozy odróżniamy od twierdzenia, że sam wysoki sygnał hormonalny zawsze wywołuje identyczny efekt. Istotna jest zarówno dostępność sygnału, jak i warunki jego działania.
+
+Efekt inkretynowy w ujęciu fizjologicznym odnosi się do różnicy w odpowiedzi insulinowej między dwoma sposobami dostarczenia glukozy — z udziałem przewodu pokarmowego oraz w warunku porównawczym bez tego udziału — przy porównywalnym przebiegu glikemii. Historyczne badania Naucka i współautorów z 1986 r. wykorzystały tę zasadę w celu odróżnienia wpływu samej glikemii od zintegrowanej odpowiedzi związanej z drogą dostarczenia sygnału. Nie chodzi o porównanie dwóch przypadkowych wyników insuliny, lecz o zdefiniowanie, które czynniki w warunkach porównania są podobne i które się różnią.
+
+GLP-1 i GIP są ważnymi mediatorami tego zjawiska, ale całkowita różnica między dwoma warunkami nie mierzy oddzielnego udziału każdej z tych cząsteczek. W organizmie współdziałają też inne procesy, a odpowiedź zależy od stanu komórek beta, warunków metabolicznych oraz sposobu pomiaru. Nie można uznać, że różnica stężenia insuliny między dwoma raportami to dokładna ilość hormonu wydzielonego pod wpływem jednego peptydu. Współczesne opracowania fizjologii proglukagonu i inkretyn rozróżniają poszczególne mechanizmy, ale także granice prostych wniosków z porównań.
+
+##### B. Dlaczego porównywalny przebieg glikemii jest warunkiem pytania?
+
+Stężenie glukozy samo jest ważnym bodźcem dla odpowiedzi komórek beta. Rozważmy dwie hipotetyczne krzywe: w chwili końcowej obie osiągają liczbę 6, lecz we wcześniejszej części okna jedna osiągnęła maksimum 9, druga 7. Chociaż końcowe wartości są takie same, wcześniejsze warunki nie były identyczne. Jeżeli odpowiedź insulinowa jest różna, nie mamy podstaw do przypisania różnicy wyłącznie udziałowi sygnału przewodu pokarmowego.
+
+Dopasowanie przebiegu oznacza więcej niż podobny najwyższy wynik, podobną średnią czy zbliżone pole pod krzywą. Może się zdarzyć, że dwie krzywe mają jednakowe średnie, a jednocześnie różnią się kolejnością zmian, maksimum i czasem utrzymywania określonych wartości. Dla fizjologii sygnału hormonalnego istotny jest także kontekst czasowy: odpowiedź nie musi natychmiast odzwierciedlać jednej aktualnej liczby.
+
+W naszym modelu umowny znacznik G reprezentuje sygnał glukozy, a I umowną odpowiedź insulinową. Wybieramy gotowe, wypełnione szeregi G, które zostały przez autora zdefiniowane jako zgodne lub niezgodne. Nie dopasowujemy rzeczywistych stężeń w czasie, nie wykonujemy eksperymentu i nie omawiamy sposobu kontrolowania glikemii. Uczymy się oceniać porównywalność **dostarczonych danych**.
+
+W badaniach nad fizjologią inkretyn stosowano różne miary odpowiedzi — m.in. stężenia insuliny i peptydu C oraz oszacowania wydzielania insuliny oparte na modelach. Nie oznaczają one dokładnie tego samego. Stężenie krążącej insuliny zależy również od jej usuwania; peptyd C ma inne właściwości kinetyczne i inny metabolizm. Nie powinno się przenosić liczby określającej różnicę pola pod krzywą insuliny na ilość insuliny wydzielonej przez trzustkę. W klasycznych badaniach porównawczych Naucka i współautorów odnotowano odmienność oszacowań zależnie od analizowanego rodzaju odpowiedzi, co jest ważnym przykładem tego ograniczenia.
+
+##### C. 🗺️ Diagram logiczny porównania gotowych serii
+
+```mermaid
+flowchart TD
+A["Dwie fikcyjne serie: sygnał G i odpowiedź I"] --> B["Sprawdź punkty czasu i przebieg G"]
+B --> C{"Czy G jest dopasowany w całym oknie?"}
+C -->|Nie| D["Różnica I może zależeć od przebiegu G"]
+C -->|Tak w modelu| E["Porównaj tę samą miarę odpowiedzi I"]
+E --> F["Pole całkowite lub przyrostowe: nie mieszaj"]
+D --> G["Zapisz ograniczenia"]
+F --> G
+G --> H["Nie identyfikuj udziału konkretnego hormonu z samej różnicy"]
+```
+
+**Tekst alternatywny:** przeczytaj dwie fikcyjne serie G i I w tych samych krokach czasu. Sprawdź zgodność G w całym dostępnym oknie. Jeśli nie jest dopasowany, różnica I ma dodatkowe możliwe wyjaśnienie. Jeżeli w papierowym modelu G ma zgodny zapis, porównuj I przy tej samej definicji miary. Pole całkowite różni się od przyrostowego. Zapisz ograniczenia; sama różnica odpowiedzi nie ustala udziału poszczególnych hormonów ani stanu klinicznego.
+
+##### D. 🧮 Rozwiązany przykład — zgodne G, różne I
+
+Prowadzący przygotował model dwóch serii, E i V. Symbole nie oznaczają rzeczywistych osób. Wszystkie wartości są umowne, a krok t nie jest minutą ani godziną.
+
+| Krok t | G-E | G-V | I-E | I-V |
+|---:|---:|---:|---:|---:|
+| 0 | 4 | 4 | 2 | 2 |
+| 1 | 6 | 6 | 6 | 4 |
+| 2 | 7 | 7 | 8 | 5 |
+| 3 | 5 | 5 | 4 | 3 |
+| 4 | 4 | 4 | 2 | 2 |
+
+Krok 1. W dostarczonych punktach G-E i G-V są jednakowe. W modelu przyjmujemy liniowe przejścia między krokami, więc także modelowe linie łączące są zgodne. W realnej sytuacji równość wartości zapisanych w kilku punktach nie dowodzi identyczności przebiegów pomiędzy nimi. Wnioski zależą od dostępnej rozdzielczości czasowej.
+
+Krok 2. Porównaj I w tym samym oknie. Dla przedstawionej łamanej możemy obliczyć pole metodą trapezów. W każdym przedziale jednostkowym dodajemy średnią dwóch sąsiednich wartości I. Dla E otrzymujemy (2+6)/2 + (6+8)/2 + (8+4)/2 + (4+2)/2 = 4+7+6+3=20 umownych jednostek pola. Dla V mamy (2+4)/2 + (4+5)/2 + (5+3)/2 + (3+2)/2 = 3+4,5+4+2,5=14.
+
+Krok 3. Zdefiniuj pole przyrostowe powyżej umownej wartości początkowej I=2. W obydwu seriach początek jest identyczny, a długość okna to cztery kroki. Pole odniesienia wynosi 2×4=8. Przyrostowe pola E i V wynoszą odpowiednio 20−8=12 oraz 14−8=6. W tym modelu I nigdy nie spada poniżej wartości początkowej, więc nie musimy rozstrzygać różnych sposobów postępowania z ujemnymi przyrostami.
+
+Krok 4. Różnica przyrostowych pól wynosi 12−6=6. Jeżeli pytamy, jaką część przyrostowego pola E stanowi różnica, otrzymujemy 6/12=50%. Jeżeli pytamy, o ile E jest większe od V w stosunku do V, odpowiedź wynosi 6/6=100%. Oba wyniki są arytmetycznie poprawne, ale mają odmienne mianowniki. Jeżeli użyjemy pól całkowitych, różnica nadal wynosi 6, lecz 6/20=30% pola całkowitego E. Procentu 30 nie można porównywać bez wyjaśnienia z procentem 50, ponieważ wyrażają udział względem innych wielkości.
+
+Krok 5. Zapisz wniosek: „W modelu E i V zapisane przebiegi G są identyczne. Przy tej samej definicji pola przyrostowego I wynosi ono 12 dla E i 6 dla V, różnica 6 stanowi 50% przyrostowej odpowiedzi E. Model nie mierzy wydzielania konkretnych inkretyn, udziału poszczególnych receptorów, stanu komórek beta ani choroby”. Podkreśl, że wartości nie są nawet oszacowaniem procentowego efektu inkretynowego u osoby. Są wyłącznie interpretacją przykładowego wykresu.
+
+##### E. 📄 Druga sytuacja — zgodny koniec i równe pola G
+
+Model P ma wartości G: 4, 8, 6, 4, 4. Model Q ma wartości G: 4, 4, 6, 8, 4. Rozpatrujemy te same kroki 0–4. W obu seriach początek i koniec wynoszą 4. W obu maksimum wynosi 8. Pole G obliczone metodą trapezów to dla P: 6+7+5+4=22, dla Q: 4+5+7+6=22. Pomimo tej samej wielkości pola przebiegi są inne. W P maksimum przypada na krok 1, w Q na krok 3.
+
+Jeżeli dołączymy do tego różne szeregi modelowego I, nie można wnioskować o różnicy wynikającej wyłącznie z sygnału przewodu pokarmowego. Dodatkowo odmienny czas wzrostu G może wiązać się z innymi warunkami odpowiedzi. Jest to pytanie o równoważność dwóch zestawów informacji, a nie o samą poprawność rachunku pola pod łamaną.
+
+W naukowym raporcie należy zatem sprawdzić, czy porównywane okna czasu i sposób definiowania miar są zgodne, a następnie ocenić, co wyniki pozwalają stwierdzić. Gdy brakuje jednego punktu czasowego w ważnej części szeregu, nie można założyć identyczności przebiegów w tym przedziale. W papierowej symulacji można jawnie przyjąć interpolację, ale wniosek wciąż dotyczy przyjętego modelu, nie dodatkowej rzeczywistej obserwacji.
+
+##### F. ✍️ Ćwiczenia na fikcyjnych danych
+
+1. **Pole i mianownik.** W modelu R pola całkowite I w warunkach E i V wynoszą 30 oraz 20; długość wspólnego okna to 5 kroków, wartość początkowa obu serii I=2. Oblicz oba pola przyrostowe, różnicę oraz procent różnicy względem przyrostowego pola E. Nie używaj tych liczb do szacowania odpowiedzi klinicznej.
+2. **Ta sama końcowa wartość.** Model S ma G: 3, 7, 5, 3. Model T ma G: 3, 5, 7, 3. Wspólne kroki 0–3. Sprawdź końcowe wartości, maksimum i pola G. Czy podobieństwo tych miar uzasadnia założenie o zgodności przebiegu G?
+3. **Odmienny analit.** W karcie U podano pole przyrostowe dla I=14, a w karcie W pole przyrostowe dla innego modelowego analitu C=9. Autor notatki wnioskuje „różnica 5 dowodzi większego wydzielania insuliny”. Wyjaśnij błąd. Wymień dwa elementy definicji miary, które trzeba znać przed porównaniem odrębnych raportów.
+4. **Niepełne dopasowanie.** W dwóch modelach G ma taki sam zapis w krokach 0 i 4; nie udostępniono kroków 1–3. Różnica pól I wynosi w raporcie 8. Napisz trzyzdaniową notatkę, która odnotuje różnicę, nieustaloną porównywalność G i ograniczenie dotyczące przyczyny. Nie proponuj testu, terapii ani diagnozy.
+
+##### G. ✅ Klucz odpowiedzi i rubryka
+
+1. R: pole odniesienia 2×5=10, przyrostowe E=30−10=20, V=20−10=10. Różnica 10; względem pola przyrostowego E wynosi 10/20=50%. Względem V wynosiłaby 100%; nie jest to ten sam mianownik.
+2. S i T mają końcową wartość 3 i maksimum 7. S: (3+7)/2+(7+5)/2+(5+3)/2=5+6+4=15; T: 4+6+5=15. Przebiegi różnią się kolejnością i momentem maksimum, więc sama równość tych miar nie potwierdza zgodności w czasie.
+3. I oraz C opisują różne anality; bez wyjaśnienia ich znaczenia i definicji jednostek nie należy odejmować ich liczbowych pól. Niezbędne są m.in. nazwa analitu, jednostki, okno czasowe i sposób definiowania wartości odniesienia. Pole stężenia nie jest bezpośrednim pomiarem wydzielonej ilości.
+4. Przykład: „Zapisana różnica pola I w dostarczonych raportach wynosi 8 umownych jednostek. G jest zgodny tylko w dwóch punktach, a przebieg pośredni nieustalony. Nie można zatem przypisać różnicy konkretnej przyczynie hormonalnej ani przedstawić jej jako wyniku klinicznego”.
+
+| Kryterium | Punkty |
+|---|---:|
+| R — poprawne pola i mianownik procentu | 0–2 |
+| S/T — poprawne pola i rozpoznanie różnego przebiegu | 0–2 |
+| U/W — rozdzielenie analitów i definicji miar | 0–2 |
+| Komentarz — jawny brak i bezpieczna granica interpretacji | 0–2 |
+
+Za pełne wykonanie kryterium przyznaj 2 punkty, za częściowo poprawne z zachowaniem bezpieczeństwa 1 i za zasadniczy błąd lub brak 0. Wynik 7–8 wskazuje opanowanie celu ćwiczenia, 5–6 wymaga informacji zwrotnej, niższy ponownego ćwiczenia z innymi kartami. Przypisanie rozpoznania lub zaleceń klinicznych modelowemu procentowi wymaga korekty niezależnie od punktów. To rubryka dydaktyczna, nie narzędzie diagnostyczne ani ustawienie ocen Moodle.
+
+##### H. 📚 Słownik i źródła
+
+**Efekt inkretynowy** — pojęcie różnicy odpowiedzi insulinowej przy porównywalnym przebiegu glikemii związanej z udziałem przewodu pokarmowego. **GIP i GLP-1** — ważne peptydowe mediatory fizjologicznej odpowiedzi. **Dopasowany przebieg** — zgodność określonych właściwości krzywych w zdefiniowanym czasie. **Pole całkowite** — pole pod krzywą w danym oknie. **Pole przyrostowe** — pole z określonym odniesieniem do wartości początkowej. **Mianownik** — wielkość, względem której podaje się udział. Zapamiętaj: jeden punkt nie opisuje przebiegu, pole nie opisuje całej chronologii, ten sam procent nie oznacza tej samej podstawy.
+
+- [Nauck i wsp., Incretin effects of increasing glucose loads calculated from venous insulin and C-peptide responses](https://pubmed.ncbi.nlm.nih.gov/3522621/), Niemcy/USA, 1986, angielski: badanie pierwotne odmiennych miar odpowiedzi przy dopasowanych przebiegach glukozy. [Reduced incretin effect in type 2 diabetes](https://pubmed.ncbi.nlm.nih.gov/3514343/), 1986, angielski: przykład badań kontekstowych, nie progi diagnostyczne.
+- [Incretin hormones and type 2 diabetes](https://link.springer.com/article/10.1007/s00125-023-05956-x), Diabetologia, 2023, angielski, opracowanie fizjologii i dopasowania glikemii; [Proglucagon-derived peptides: human physiology and therapeutic potential](https://journals.physiology.org/doi/full/10.1152/physrev.00057.2024), Physiological Reviews, 2025, angielski, mechanizmy i odrębne punkty końcowe. Nie odtwarzamy protokołów opisanych w publikacjach.
+- [Śląski Uniwersytet Medyczny, repozytorium materiału naukowego o inkretynach](https://ppm.sum.edu.pl/seam/resource/rest/download/SUM101b64745549404e84130af176e85a1d?entityId=SUM779b56b0821c4e46b78326e754c258b9&entityType=phd#page=53), Polska, polski, data publikacji niepotwierdzona; kontekst terminologii historycznej. [Uniwersytet Karola, Endokrinní funkce pankreatu](https://fblt.lf3.cuni.cz/skripta/xi-regulacni-mechanismy-1-endokrinni-regulace/5-endokrinni-funkce-pankreatu/index.html), Czechy, czeski, dydaktyka fizjologii trzustki. [Chinese Diabetes Society, 肠促胰岛素效应](https://diab.cma.org.cn/cn/ncontent.aspx?oid=1299), Chiny, chiński, ok. 2010, historyczny opis efektu; wyłącznie terminologia, nie aktualne wskazania lub dane ilościowe.
+- [EASD 2023 — All about incretins and incretin-based therapies](https://www.youtube.com/watch?v=KxOhWNVIeBs), European Association for the Study of Diabetes, 2023, angielski, materiał o mechanizmach; [EASD e-Learning, The GLP-1 Story z Michaelem Nauckiem](https://www.linkedin.com/posts/easd_easd-e-learning-the-glp-1-story-with-prof-activity-7479881971825938432-PnAX), post instytucjonalny ok. 2026, angielski, historia pytań fizjologicznych. Materiały edukacyjne wykorzystujemy wyłącznie dla orientacji w kontekście badań.
+
+Adresy i dostępne opisy sprawdzono 25.12.2026; nagrań nie odtwarzano. Tematycznie równoważnych otwartych nagrań rosyjskojęzycznych i słowackich nie potwierdzono; nie podajemy zgadywanych odnośników. Żadne rzeczywiste krzywe, ilustracje, wyniki ani chronione nagrania nie zostały skopiowane. 
+
+
 ### 1.4.43. Hormony i adipokiny tkanki tłuszczowej
 
 Tkanka tłuszczowa jest aktywnym narządem endokrynnym. Adipocyty i komórki zrębowe wydzielają adipokiny oraz mediatory wpływające na metabolizm, wrażliwość insulinową, apetyt, stan zapalny, układ krążenia i funkcje rozrodcze.
