@@ -1027,3 +1027,147 @@ Najważniejsze jest połączenie trzech perspektyw:
 - **laboratoryjnej** – materiał, metoda, zakres referencyjny, jakość i interferencje.
 
 Prawidłowo wykonane oznaczenie nie gwarantuje prawidłowej interpretacji. Jakość diagnostyki zależy od całego procesu – od sformułowania pytania klinicznego, przez przygotowanie pacjenta i próbki, po krytyczną ocenę wyniku oraz bezpieczną komunikację z osobą odpowiedzialną za opiekę.
+
+
+## 28. 🧪 Pracownia odczytu raportu prolaktyny: odzysk procentowy i wynik resztkowy odpowiadają na różne pytania
+
+**Czas pracy: 50–70 minut.** Uzupełnienie zasad interpretacji wyników hormonalnych oraz przypadku 4 z rozdziału 4.2. Materiał dotyczy rozumienia informacji zawartych w raporcie makroprolaktyny, a nie wykonywania oznaczenia w laboratorium ani podejmowania decyzji terapeutycznych. Wszystkie karty zawierają fikcyjne liczby wyrażone w jednostkach szkoleniowych JS. Nie odpowiadają stężeniom medycznym, nie stanowią zakresów referencyjnych, progów rozpoznania ani kryteriów kwalifikowania do leczenia. Do ćwiczenia wystarczą kartka, ołówek i prosty kalkulator. Nie potrzeba materiału biologicznego, odczynników, urządzeń pomiarowych ani rzeczywistej dokumentacji pacjenta.
+
+### 28.1. 🎯 Cel dydaktyczny
+
+Po zakończeniu pracowni uczestnik potrafi:
+
+- opisać, dlaczego wynik całkowitej prolaktyny nie zawsze daje pełną informację o postaci hormonu związanej z aktywnością biologiczną;
+- odróżnić odzysk procentowy, procent ubytku odczytu oraz skorygowany wynik resztkowy;
+- policzyć dwie miary procentowe dla gotowych danych szkoleniowych i poprawnie wskazać ich mianownik;
+- wyjaśnić, jak dwa raporty o tej samej wartości odzysku mogą mieć różne wartości resztkowe;
+- rozpoznać, kiedy etykieta procentu, jednostka, informacja o korekcie lub przedział właściwy dla danego oznaczenia są nieznane;
+- sporządzić neutralną notatkę o ograniczeniach interpretacji i wskazać, jakie pytanie pozostaje do wyjaśnienia przez laboratorium i zespół kliniczny.
+
+### 28.2. 📚 Fundament teoretyczny: różne postaci prolaktyny i ograniczenia oznaczeń
+
+Prolaktyna jest hormonem wytwarzanym głównie przez przedni płat przysadki, a jednym z jej fizjologicznych zadań jest udział w regulacji laktacji. W krążeniu można rozróżniać postaci cząsteczkowe hormonu, w tym postać monomeryczną i postaci o większej masie cząsteczkowej. Termin makroprolaktyna odnosi się do postaci wielkocząsteczkowej, często związanej z immunoglobuliną. Taka forma zazwyczaj wykazuje mniejszą aktywność biologiczną, choć może być rozpoznawana w immunochemicznych oznaczeniach prolaktyny. Stopień tego rozpoznawania zależy między innymi od konstrukcji danego oznaczenia.
+
+Nie oznacza to, że każda podwyższona prolaktyna wynika z makroprolaktyny, ani że wykrycie postaci wielkocząsteczkowej wyklucza równoczesne podwyższenie prolaktyny monomerycznej. W stanowisku towarzystw brazylijskich SBEM i SBPC/ML [1] zwrócono szczególną uwagę na odrębne znaczenie procentu odzysku i wyniku resztkowego porównywanego z odpowiednim zakresem. Konsensus Pituitary Society [2] przedstawia szerszy kontekst diagnostyczny, w którym pojedyncza informacja laboratoryjna nie zastępuje całości oceny. Nie wykorzystujemy tutaj zaleceń dotyczących postępowania wobec konkretnej osoby.
+
+Laboratoria mogą stosować różne sposoby oceny udziału postaci wielkocząsteczkowych. Jednym z nich jest wykorzystanie glikolu polietylenowego, w skrócie PEG, w celu zmniejszenia wpływu frakcji wielkocząsteczkowych na odczyt. W ramach tej lekcji rozpatrujemy wyłącznie gotowe liczby, które hipotetycznie znalazły się w raporcie. Nie opisujemy przygotowania materiału, proporcji odczynników, parametrów aparatury ani czynności wykonawczych. Zakres interpretacji laboratoryjnej wymaga znajomości walidacji metody. Również działanie metody rozdzielającej nie jest idealnie wybiórcze: wpływ matrycy, możliwość współusuwania części postaci monomerycznej czy różnice między analizatorami są przykładami ograniczeń [1,3]. Dlatego nie wolno traktować różnicy dwóch odczytów jako dokładnego, bezpośrednio zmierzonego stężenia jednej konkretnej postaci hormonu.
+
+### 28.3. 🔎 Dwa procenty, dwie osie opisu
+
+Ustalmy umowne nazwy wielkości:
+
+| Nazwa szkoleniowa | Symbol | Jednostka | Pytanie |
+| --- | --- | --- | --- |
+| Wynik wyjściowy całkowity | W | JS | Jaki odczyt podano przed rozdzieleniem? |
+| Wynik resztkowy skorygowany | R | JS | Jaki odczyt pozostał na porównywalnej skali? |
+| Odzysk | O | % | Jaka część odczytu wyjściowego pozostała w umownym wyniku resztkowym? |
+| Ubytek odczytu | U | % | O jaką część zmniejszył się odczyt względem wyniku wyjściowego? |
+
+W danych szkoleniowych przyjmujemy, że W jest większe od zera, R ma tę samą jednostkę co W, a obie wielkości są już przedstawione na porównywalnej skali. Uczestnik nie dokonuje żadnej korekty laboratoryjnej; otrzymuje gotowy skorygowany wynik R. W tak zdefiniowanym modelu:
+
+- O = R/W × 100%,
+- U = (W − R)/W × 100%,
+- dla dokładnych wartości O + U = 100%.
+
+Mianownikiem obu procentów jest wynik W, a nie wynik R ani górna granica zakresu referencyjnego. Odzysk 30% odpowiada ubytkowi 70% w tym modelu. Nie są to dwa niezgodne pomiary. Są dwiema komplementarnymi formami opisu tej samej relacji. Gdy w raporcie widnieje 70%, ale nie wiadomo, czy chodzi o odzysk, czy ubytek, nie można interpretować go przez samą liczbę.
+
+Wynik resztkowy ma jednostkę stężenia, w przeciwieństwie do procentowego odzysku. Dotyczy zatem innego pytania: bezwzględnej wartości odczytu pozostałej na skali metody. Dwie karty, na których zapisano ten sam udział procentowy, mogą mieć całkowicie różne wartości resztkowe. W rzeczywistej dokumentacji ocena tej wartości wymaga uwzględnienia zakresu odpowiedniego dla metody i rodzaju wyniku, a nie automatycznego używania zakresu całkowitej prolaktyny. Nie można też przypisać odzyskowi jednej uniwersalnej normy dla wszystkich metod.
+
+Wynik procentowy dotyczący określonej próbki nie oznacza również, jaki procent wszystkich osób w populacji wykazuje daną postać hormonu, i nie jest procentowym prawdopodobieństwem rozpoznania schorzenia. Należy odróżniać procent będący ilorazem odczytów od odsetka badanych osób lub innych wskaźników statystycznych.
+
+```mermaid
+flowchart TD
+A["Raport prolaktyny: odczytaj etykietę"] --> B{"Znany wynik całkowity i resztkowy?"}
+B -->|Nie| C["Zapisz brak danych"]
+B -->|Tak| D["Sprawdź jednostkę i czy wynik skorygowano"]
+D --> E{"Procent: odzysk czy ubytek?"}
+E -->|Odzysk| F["Pozostała część odczytu"]
+E -->|Ubytek| G["Zmniejszenie odczytu"]
+F --> H["Osobno zapisz wynik resztkowy"]
+G --> H
+H --> I["Sprawdź zakres właściwy dla metody"]
+I --> J["Opis wyniku, nie rozpoznanie"]
+C --> J
+```
+
+**Tekst alternatywny:** zacznij od przeczytania etykiety raportu. Sprawdź, czy podano wynik całkowity i resztkowy, ich jednostki oraz informację o skorygowaniu skali. Jeśli jest procent, ustal czy oznacza część pozostałą, czy zmniejszenie odczytu. Następnie osobno rozważ wartość resztkową i zakres przewidziany dla danego rodzaju wyniku. Braki danych i rozbieżności dokumentuj; nie formułuj rozpoznania na podstawie samego schematu.
+
+### 28.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący przekazuje pięć papierowych kart. W kartach A–D wyniki R są podane jako skorygowane i wyrażone w tej samej umownej jednostce co W. Karta E zawiera wyłącznie procent, którego nazwy nie podano. Dla wszystkich kart, jeśli nie zaznaczono inaczej, identyfikator oznacza ten sam materiał w ramach pary W/R, a nie odrębne pobrania.
+
+| Karta | W JS | R JS | Odzysk | Ubytek | Informacja o zakresie dla R |
+| --- | ---: | ---: | ---: | ---: | --- |
+| A | 60 | 18 | 30% | 70% | Podano zakres szkoleniowy do 20 JS |
+| B | 180 | 54 | 30% | 70% | Podano zakres szkoleniowy do 20 JS |
+| C | 40 | 20 | 50% | 50% | Podano zakres szkoleniowy do 20 JS |
+| D | 90 | 63 | 70% | 30% | Nie podano zakresu |
+| E | 100 | nie podano | nie wiadomo | nie wiadomo | Wydruk wskazuje wyłącznie „70%” |
+
+**Uwaga:** zakres do 20 JS stworzono wyłącznie jako regułę matematyczną dla tego zadania. Nie jest zakresem klinicznym i nie można go przeliczać na jednostki używane przez laboratoria. Umownie przyjmujemy, że 20 JS znajduje się na górnej granicy tego zakresu. Nie dowodzi to niczego o osobie, ponieważ nie ma żadnego prawdziwego materiału ani pomiaru medycznego.
+
+Dla karty A: O = 18/60 × 100% = 30%. U = (60 − 18)/60 × 100% = 70%. Dla karty B: O = 54/180 × 100% = 30%. U = (180 − 54)/180 × 100% = 70%. Oba raporty mają identyczne procenty, lecz w A wynik resztkowy wynosi 18 JS, a w B 54 JS. Wynik B jest więc większy od wartości A trzykrotnie. Obie karty ilustrują różnicę między wielkością względną i bezwzględną.
+
+Według sztucznej reguły zakresu R w A nie przekracza 20 JS, a w B przekracza taką umowną granicę o 34 JS. Zapisujemy dwa oddzielne zdania. Dla A „odzysk 30%, wynik resztkowy 18 JS mieści się w szkoleniowym przedziale”. Dla B „odzysk 30%, wynik resztkowy 54 JS przekracza górną granicę szkoleniowego przedziału”. Nie nadajemy tym opisom nazw chorób ani nie proponujemy postępowania leczniczego.
+
+Karta C pokazuje, że R może być równe umownej granicy. Karta D nie pozwala określić położenia 63 JS względem właściwego zakresu, ponieważ taki zakres nie został podany. Nie należy przenosić do D zakresu odczytanego z karty A tylko dlatego, że oba dokumenty używają JS. W świecie rzeczywistym znaczenie mają szczegóły metod i rodzaju wyniku. Karta E ma jeszcze inną lukę: brak nazwy procentu. Jeśli był to odzysk, przy założeniu W = 100 JS, R odpowiadałoby 70 JS. Jeżeli był to ubytek, R odpowiadałoby 30 JS. Oba obliczenia są warunkowe; brak etykiety uniemożliwia wybranie jednego.
+
+### 28.5. 🧩 Scenariusze interpretacji dokumentów
+
+**Scenariusz A: etykieta zmienia znaczenie wyniku.** W fikcyjnym raporcie z laboratorium X widnieje „odzysk 35%”, a w raporcie Y widnieje „ubytek odczytu 65%”. W obu przyjęto ten sam model arytmetyczny. Te liczby nie muszą sobie przeczyć. Porównaj znaczenie procentów i zauważ, że pierwszy raport opisuje część pozostałą, a drugi część ubytku. W rzeczywistej dokumentacji sama komplementarność nie potwierdza jeszcze porównywalności biologicznej, ponieważ może dotyczyć innej metody lub materiału. Czeski katalog Krajskiej nemocnice Liberec [4] pokazuje przykład opisu wyników w kategoriach udziału makroprolaktyny, podczas gdy inne źródła używają odzysku. Jest to powód do sprawdzania definicji, a nie zachęta do automatycznego przeliczania dokumentów bez poznania ich metody.
+
+**Scenariusz B: nieznany status korekty.** Karta zawiera odczyt W = 100 JS oraz odczyt po rozdzieleniu 25 JS, ale nie mówi, czy wartość po rozdzieleniu przedstawiono na skali porównywalnej z W. Kolega oblicza 25% i wpisuje wynik jako pewny. W tym ćwiczeniu nie jest to dozwolone. Iloraz liczbowy można wykonać, lecz nie należy nazwać go poprawnym odzyskiem, dopóki nie zostało ustalone, czy obie liczby mają wspólną podstawę odniesienia. W dokumentacji realnej sprawdzenie sposobu raportowania należy do procesu weryfikacji laboratoryjnej. Uczestnik nie zgaduje współczynnika korekty.
+
+**Scenariusz C: procent zagubił drugą informację.** Uczestnik otrzymuje kartę „odzysk 30%”, ale bez wyniku W, R i zakresu odpowiedniego dla R. Nie można stwierdzić, czy wartość resztkowa byłaby taka jak 18 JS z karty A, 54 JS z B, czy zupełnie inna. Wiemy tylko, jaką część odczytu wyjściowego opisuje procent, jeśli zastosowano uzgodnioną definicję. Do uzupełnienia pozostają wartości bezwzględne i ich odniesienie.
+
+**Scenariusz D: odejmowanie nie jest pomiarem frakcji.** Kursant odejmuje 18 od 60 JS i otrzymuje 42 JS. Prowadzący prosi go o nazwę tej wielkości. Poprawnie jest to różnica dwóch odczytów na skali modelu. Nie możemy nazwać jej dokładnym stężeniem makroprolaktyny: model nie informuje o idealnej selektywności rozdzielenia, właściwościach oznaczenia ani odczytach poszczególnych form hormonu. W rzeczywistym procesie właśnie te ograniczenia uzasadniają ostrożne raportowanie.
+
+### 28.6. ✍️ Praca własna
+
+Przed przeczytaniem odpowiedzi wykonaj rachunki i dopisz po jednym zdaniu wyjaśnienia ograniczeń.
+
+1. Karta szkoleniowa X ma W = 120 JS i skorygowane R = 24 JS. Oblicz O i U. Wskaż mianownik obu procentów. Czy ubytek odczytu jest automatycznie dokładnym udziałem masy makroprolaktyny w próbce?
+2. Karta Y ma W = 40 JS i R = 20 JS, karta Z ma W = 200 JS i R = 100 JS. Oblicz odzysk dla obu. Porównaj wartości resztkowe. Wyjaśnij, dlaczego sam odzysk nie wystarcza do rozważenia wyniku resztkowego.
+3. Umowny raport A zawiera „odzysk 60%”, B zawiera „ubytek 40%”. Oba dotyczą papierowej planszy z W = 200 JS, a jednostki i korekta zostały potwierdzone. Oblicz R. Jeżeli brakuje informacji o tym, czego dotyczy liczba „60%” na trzecim raporcie, jakie dwa wyniki R są możliwe przy W = 200 JS?
+4. Otrzymano kartę A ze skorygowanym R = 44 JS oraz kartę B z R = 44 JS, której status korekty i zakres są nieznane. Czy identyczna liczba pozwala stwierdzić zgodność obu dokumentów? Jakie ważne informacje trzeba rozpoznać w raporcie?
+5. Popraw notatkę: „Odzysk 30%, więc wszystkie zaburzenia prolaktyny wykluczono”. Na podstawie scenariuszy A–D zapisz neutralny opis, który wskazuje wynik i informację niedostępną oraz zachowuje rozróżnienie między dokumentacją a rozpoznaniem.
+
+### 28.7. ✅ Odpowiedzi z uzasadnieniem
+
+1. O = 24/120 × 100% = 20%. U = (120 − 24)/120 × 100% = 80%. Mianownikiem obu obliczeń jest 120 JS. Ubytek opisuje zmianę odczytu, niekoniecznie dokładny udział masy określonej cząsteczki. Wymagałoby to ustalenia selektywności i warunków pomiaru.
+2. W obu kartach odzysk wynosi 50%. R w Y ma wartość 20 JS, a w Z 100 JS, czyli jest pięciokrotnie większe. Identyczny iloraz nie ustala wartości licznika. Ocena R wymaga właściwego zakresu.
+3. W A i B R = 120 JS. Jeżeli trzecia liczba 60% to odzysk, R wyniosłoby 120 JS; jeśli ubytek, R wyniosłoby 80 JS. Brak etykiety nie pozwala wybrać między tymi wartościami.
+4. Nie. Sprawdzamy przede wszystkim rodzaj oznaczonej wielkości, jednostkę, status korekty, identyfikację materiału, charakterystykę metody i właściwy zakres. Dopiero po ustaleniu porównywalności można oceniać równoważność wyników.
+5. Przykład: „Raport szkoleniowy podaje odzysk 30%; nie podano wyniku resztkowego ani zakresu odpowiedniego dla R. Informacja dotyczy względnego odczytu, nie przesądza o bezwzględnej wartości resztkowej ani nie rozstrzyga przyczyny. Do wyjaśnienia pozostaje kompletność raportu i znaczenie wyniku w zespole laboratoryjno-klinicznym”.
+
+**Punktacja formacyjna (10 punktów):** zadanie 1 – 2 pkt za obliczenia i wyjaśnienie ograniczeń; zadanie 2 – 2 pkt za poprawne procenty i rozróżnienie wartości resztkowych; zadanie 3 – 2 pkt za oba warianty i identyfikację braku definicji; zadanie 4 – 2 pkt za odmowę nieuzasadnionego porównania i wskazanie danych do sprawdzenia; zadanie 5 – 2 pkt za opis bez nieuprawnionego rozpoznania i wskazanie luki. Jeśli uczestnik myli ubytek z odzyskiem, wraca do części 28.3; jeśli utożsamia procent z wartością bezwzględną, ponownie rozwiązuje karty A i B.
+
+### 28.8. 📌 Słownik
+
+- **Monomeryczna prolaktyna:** postać hormonu o mniejszej masie cząsteczkowej niż kompleksy wielkocząsteczkowe.
+- **Makroprolaktyna:** forma wielkocząsteczkowa, nierzadko związana z immunoglobuliną.
+- **Odzysk:** tutaj procentowa relacja skorygowanego wyniku resztkowego do wyniku wyjściowego.
+- **Ubytek:** tutaj względne zmniejszenie odczytu względem wyniku wyjściowego.
+- **Wynik resztkowy:** gotowy odczyt po zastosowaniu metody ograniczającej wpływ form wielkocząsteczkowych; jego interpretacja zależy od metody.
+- **Zakres właściwy dla oznaczenia:** zakres uwzględniający charakterystyczną wielkość i sposób jej oznaczania.
+
+### 28.9. 🌍 Źródła i materiały uzupełniające
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Przytoczone publikacje służą ocenie terminologii i wartości raportowania, nie przenoszeniu progów na fikcyjne jednostki JS.
+
+1. [Stanowisko SBEM oraz SBPC/ML dotyczące makroprolaktynemii (2025)](https://pmc.ncbi.nlm.nih.gov/articles/PMC12599139/), Brazylia, angielski, oficjalne stanowisko dwóch towarzystw. Uzasadnia uwzględnianie wartości bezwzględnej i odzysku w raporcie oraz ograniczenia oznaczeń.
+2. [Pituitary Society, międzynarodowy konsensus dotyczący prolactinoma (2023)](https://www.nature.com/articles/s41574-023-00886-5), angielski, konsensus towarzystwa. Wartość dydaktyczna: pokazuje szerszy kontekst interpretacji prolaktyny; nie jest instrukcją dla uczestnika kursu dotyczącą leczenia.
+3. [Mayo Clinic Laboratories – Macroprolactin, Serum](https://www.mayocliniclabs.com/test-catalog/overview/34643/macroprolactin-serum), USA, angielski, katalog laboratorium (data odczytu powyżej). Zwróć uwagę na odrębne parametry raportowania i zastrzeżenia dotyczące skali oraz selektywności.
+4. [Krajská nemocnice Liberec – Makroprolaktin](https://www.nemlib.cz/vysetreni/makroprolaktin/), Czechy, czeski, karta katalogowa laboratorium (data odczytu powyżej). Przydatna do zestawienia różnych etykiet procentowych; nie kopiujemy wartości progowych do naszego zadania.
+5. [Uniwersyteckie Centrum Kliniczne – katalog badań, Makroprolaktyna](https://uck.pl/content/download/2024/04/Z_11_CLK_KATALOG_CALOSC_ost.pdf#page=529), Polska, polski, katalog z 2024 r. Przykład interpretacji raportu w języku polskim; porównaj terminologię z opisem klinicznym.
+6. [Zec i wsp., Optimizing laboratory defined macroprolactin algorithm (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6559613/), Chorwacja, angielski, otwarta praca badawcza. Przedstawia znaczenie wyniku po rozdzieleniu i odpowiadającego mu przedziału.
+7. [RCPAQAP, Monomeric prolactin](https://www.rcpaqap.com.au/wp-content/uploads/2023/05/RCPA_302232_A0-Posters-AACB-conference_v1.pdf#page=1), Australia, angielski, plakat edukacyjny instytucji jakości laboratoryjnej, data wydania niepotwierdzona. Rozwija zagadnienie zróżnicowania metod i porównania wyników.
+8. [ИНВИТРО, Макропролактин](https://www.invitro.kz/analizes/for-doctors/500/11467/), Kazachstan, rosyjski, komercyjna karta laboratorium (data odczytu powyżej). Stanowi przykład nazewnictwa wyniku monomerycznego po PEG, nie niezależne wytyczne ani rekomendację zakupu.
+9. [When Is a Prolactin Test Necessary? – YouTube](https://www.youtube.com/watch?v=TZ7MZTzHZXc), Brazylia, materiał edukacyjny z wypowiedzią dr Andrei Glezer, opublikowany około 2025 r. Opis materiału dotyczy problemu makroprolaktynemii. Język samego nagrania niepotwierdzony, filmu nie odtwarzano. Służy do sprawdzania różnicy między uproszczonym przekazem a pełnym stanowiskiem [1]; nie należy wykorzystywać go jako samodzielnej porady medycznej.
+
+**Miniaturowe zadanie medialne:** porównaj terminologię z opisu dwóch laboratoriów w różnych językach. Zidentyfikuj, czy raportowany procent jest opisem odzysku, usuniętej części albo inną wartością zdefiniowaną przez laboratorium. Jeżeli definicji nie ma, pozostaw „nie ustalono”. Następnie porównaj wniosek z aktualnym stanowiskiem [1], podając organizację oraz rok i oddzielając źródło kliniczne od materiału komercyjnego. Inne regiony pozostawiono do kolejnych lekcji, gdy uda się potwierdzić adekwatne źródła. Nie kopiuj ilustracji ani nagrań bez odpowiednich praw.
+
+### 28.10. 💡 Podsumowanie praktyczne
+
+Przy czytaniu raportu prolaktyny ustal najpierw, co oznacza każda liczba: wartość wyjściową, wynik resztkowy, procent odzysku czy ubytek. Następnie sprawdź jednostkę i sposób odniesienia oraz zachowaj wartość bezwzględną osobno od procentowej. Nie zastępuj nieznanych danych regułą zapamiętaną z innego laboratorium. Taka organizacja zapisu chroni przed sytuacją, w której poprawna arytmetyka prowadzi do niepoprawnego medycznego wniosku. Gdy przyczyny lub znaczenie kliniczne pozostają niejasne, pozostaw je do kompetentnej oceny, zachowując obie informacje zawarte w oryginalnym raporcie.
+
