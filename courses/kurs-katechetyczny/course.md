@@ -4402,7 +4402,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 75.3. Kanoniczne objęcie urzędu
 - Plik: `75_03_kanoniczne_objecie_urzedu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](75_03_kanoniczne_objecie_urzedu.md)
 
 #### 75.4. Opieka nad wiernymi diecezji
 - Plik: `75_04_opieka_nad_wiernymi_diecezji.md`
