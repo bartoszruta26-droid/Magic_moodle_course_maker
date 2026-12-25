@@ -1102,7 +1102,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.5. Olej — umocnienie, uzdrowienie i posługa
 - Plik: `18_05_olej_umocnienie_uzdrowienie_i_posluga.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](18_05_olej_umocnienie_uzdrowienie_i_posluga.md)
 
 #### 18.6. Świeca i ogień — światło, prawda i powołanie
 - Plik: `18_06_swieca_i_ogien_swiatlo_prawda_i_powolanie.md`
