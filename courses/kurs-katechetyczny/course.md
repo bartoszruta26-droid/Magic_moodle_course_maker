@@ -1951,7 +1951,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 32.14. Porównanie norm KPK z Księgą XIII
 - Plik: `32_14_porownanie_norm_kpk_z_ksiega_xiii.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](32_14_porownanie_norm_kpk_z_ksiega_xiii.md)
 
 ### Rozdział 33. Chrzest w duchowości rodzinnej i rodowej
 - Plik: `33_00_chrzest_w_duchowosci_rodzinnej_i_rodowej.md`
