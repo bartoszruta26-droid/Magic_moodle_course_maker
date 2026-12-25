@@ -202,6 +202,102 @@ Przed użyciem należy sprawdzić:
 
 Nie wolno używać sprzętu uszkodzonego, niepewnego lub zanieczyszczonego. Należy go oznaczyć i przekazać do właściwej kontroli zgodnie z procedurą placówki.
 
+### 4.5.1. 🧩 Pracownia dokumentacyjna — identyfikator wyposażenia, wspólne okno gotowości i wstrzymanie
+
+**Czas:** 105 minut. **Forma:** audyt wyłącznie papierowych, fikcyjnych kart wyposażenia. Materiały: wykaz wierszy A–F, trzy rodzaje potwierdzeń, karty aktualizacji statusu i kalkulator. Nie używa się prawdziwych urządzeń, nie wykonuje ich testów, napraw, kalibracji, dezynfekcji ani pomiarów człowieka. Nie podejmuje się decyzji o dopuszczeniu wyrobu do użycia. Czasy i reguły ważności są arbitralnymi założeniami gry, nie częstotliwościami przeglądów, wymogami producenta lub procedurami placówki.
+
+#### Cele i podstawa teoretyczna
+
+Po pracowni uczestnik potrafi odróżnić wyposażenie występujące w wykazie od konkretnego egzemplarza posiadającego właściwe potwierdzenia, sprawdzić, czy różne dokumenty odnoszą się do tego samego obiektu i konfiguracji, oraz ustalić przecięcie umownych okresów obowiązywania potwierdzeń w papierowym modelu. Rozpoznaje różnicę między upływem terminu, wpisem o wstrzymaniu, brakiem informacji i nową informacją o wykonaniu czynności. Potrafi opisać blokadę bez samodzielnego znoszenia ograniczeń.
+
+Przygotowanie do badania obejmuje dobranie warunków i wyposażenia odpowiednich dla zamierzonego zakresu oraz rzeczywistego stanu osoby. Jednak nawet gdy urządzenie ma właściwą ogólną kategorię, nie oznacza to, że każdy egzemplarz jest dostępny, prawidłowo skonfigurowany i gotowy do użycia. Zasady zarządzania technologią medyczną WHO [S1–S2] wyróżniają między innymi ewidencjonowanie wyposażenia, szkolenie użytkowników, kontrolę stanu, utrzymanie i dokumentowanie historii. Są to powiązane, ale różne obszary. Jedno potwierdzenie nie zastępuje wszystkich pozostałych. Na przykład wpis w spisie wyposażenia oznacza, że istnieje odpowiedni rekord, nie że aktualne są wszystkie wymagane przeglądy. Informacja o zakończeniu naprawy nie jest tożsama z potwierdzeniem dopuszczenia do użycia przez właściwą osobę zgodnie z odpowiednią procedurą.
+
+MHRA w brytyjskim opracowaniu dotyczącym zarządzania urządzeniami [S3] wskazuje potrzebę zachowywania dokumentacji identyfikacyjnej i historii obsługi. Nie stosujemy lokalnych brytyjskich wymagań jako polskich przepisów. Ćwiczenie wymaga jedynie logicznego dopasowania fikcyjnych dokumentów. W realnej placówce zasady użytkowania konkretnego wyrobu zależą od jego przeznaczenia, właściwych procedur, kwalifikacji osoby, instrukcji producenta i obowiązujących wymagań. Nie ustala się ich na podstawie reguły gry.
+
+Warto odróżnić nazwę handlową lub model urządzenia od tożsamości konkretnego egzemplarza. Opis systemu UDI przez FDA [S4] pozwala zrozumieć rozróżnienie pomiędzy identyfikacją typu wyrobu i informacjami dotyczącymi produkcji, takimi jak numer seryjny, gdy ma zastosowanie. UDI nie zawsze jest numerem seryjnym unikatowym dla pojedynczej sztuki. W modelu używamy wyłącznie krótkich, wymyślonych identyfikatorów lokalnych. Nie generujemy prawdziwych kodów UDI, numerów seryjnych, etykiet ani potwierdzeń urzędowych. Nie przypisujemy identyczności dwóm egzemplarzom na podstawie samej nazwy. W przypadku komunikatów bezpieczeństwa zakres może dotyczyć określonej wersji, partii lub egzemplarzy; w Polsce publiczne komunikaty dotyczące wyrobów są dostępne w serwisie URPL [S5]. Samo przeczytanie komunikatu nie oznacza, że czytelnik jest uprawniony do decyzji o dopuszczeniu albo samodzielnym wykonaniu działań naprawczych.
+
+#### Model G: trzy okresy obowiązywania informacji
+
+Wszystkie trzy karty potwierdzeń w grze G muszą dotyczyć tego samego fikcyjnego egzemplarza oraz konfiguracji, aby można było uznać komplet dokumentacji za ważny w danym umownym czasie. P oznacza potwierdzenie wymagania dokumentacyjnego pierwszego typu, K — drugiego typu, O — trzeciego typu. Nie odpowiadają one określonemu medycznemu badaniu technicznemu. T jest pozycją na zabawkowym kalendarzu, bez przeliczenia na czas rzeczywisty. Przedział [a,b) obejmuje a, ale nie b. W tej grze końcowa wartość jest jawnie wyłączona; na przykład [2,8) obowiązuje dla T=2 i T=7, ale nie T=8. Nie przenosimy tej konwencji na niejednoznaczne terminy w prawdziwych dokumentach.
+
+| Karta i lokalny egzemplarz | Typ sprzętu | P | K | O | Dodatkowy status |
+|---|---|---|---|---|---|
+| A · M-A | G1 | [1,9) | [3,11) | [2,8) | brak wstrzymania w modelu |
+| B · M-B | G1 | [1,5) | [5,10) | [2,9) | brak wstrzymania w modelu |
+| C · M-C | G1 | [2,10) | [3,9) | U | brak wstrzymania w modelu |
+| D · M-D | G2 | [2,9) | [2,9) | [2,9) | wstrzymanie od T4 |
+| E · M-E | G2 | [2,10) | dokument innego egzemplarza M-F | [3,10) | brak wstrzymania w modelu |
+| F · M-F | G2 | [2,10) | [2,10) | [3,10) | brak wstrzymania w modelu |
+
+W kolumnie „dodatkowy status” opisano informację o stanie w ramach zamkniętego, fikcyjnego zestawu; w rzeczywistej sytuacji brak wpisu o wstrzymaniu nie jest sam w sobie dowodem braku ograniczeń. U oznacza brak dokumentu w dostępnym zestawie, a nie wynik negatywny, wynik pozytywny lub niepotrzebność warunku.
+
+**Krok 1 — przecięcie przedziałów.** Dla A najpóźniejszy początek to maksimum z 1,3,2, czyli 3. Najwcześniejszy koniec to minimum z 9,11,8, czyli 8. Okno wspólne to [3,8). W zabawkowym czasie T=7 trzy potwierdzenia są ważne, natomiast w T=8 O już nie należy do zakresu. Nie wolno obliczyć średniej trzech dat końcowych ani przyjąć, że wystarczy najpóźniejsza data 11. Średnia i maksimum odpowiadałyby innym pytaniom i nie opisywałyby czasu, w którym wszystkie wymagania obowiązują równocześnie.
+
+**Krok 2 — granica bez części wspólnej.** Dla B maksimum początków wynosi 5, minimum końców również 5. Przecięcie [5,5) jest puste. Gdy zaczyna obowiązywać K, przestało już obowiązywać P zgodnie z konwencją gry. Nie ma ani jednego wspólnego punktu ważności wymaganych dokumentów. Osoba, która wzięłaby początek z P i koniec z K, uzyskałaby sztuczny przedział [1,10), podczas którego nie zachodzi wspólne spełnienie warunków.
+
+**Krok 3 — niewiadoma.** C posiada dwa właściwie powiązane potwierdzenia, a trzeciego brak. Nie można obliczyć pełnego wspólnego okna. Przecięcie P i K wynosi [3,9), ale jest to okno tylko dwóch warunków, nie pełne potwierdzenie. Dopiero informacja o O mogłaby pozwolić ustalić komplet w modelu. C nie staje się równocześnie „sprawne” ani „uszkodzone”; pozostaje niepotwierdzone w zakresie reguły dokumentacyjnej.
+
+**Krok 4 — wstrzymanie niezależne od końca terminu.** D spełnia trzy zapisane warunki datowe na przedziale [2,9), jednak od T4 ma potwierdzony wpis wstrzymania. Do T4 dopuszczona przez regułę gry część przedziału wynosi [2,4). T=4 i T=7 są wyłączone. Aktualny wpis wstrzymania ma znaczenie mimo niezakończonego okresu wcześniejszego potwierdzenia. W realnych placówkach wycofanie wstrzymania i powrót do użycia wymagają działania właściwego zespołu zgodnie ze źródłem ograniczenia. Uczestnik nie usuwa, nie przesłania i nie aktualizuje żadnego rzeczywistego oznaczenia.
+
+**Krok 5 — model a egzemplarz.** E i F należą do G2. K dołączone do E jest oznaczone M-F, a nie M-E. Nie wolno podstawić go do obliczenia dla E. Dla F przecięcie prawidłowo powiązanych przedziałów to [3,10). Znana gotowość dokumentacyjna F według reguły gry nie potwierdza analogicznej gotowości E. Identyczna nazwa typu nie jest zgodnością tożsamości.
+
+#### Zbiorcze wskaźniki i zmiana statusu
+
+W punkcie kontrolnym T=7 karty A i F spełniają wszystkie trzy warunki gry i nie mają wpisanego wstrzymania. B nie ma wspólnego okna, C pozostaje niepotwierdzone z powodu U, D jest wstrzymane, E ma konflikt identyfikatora. W tabeli istnieje sześć egzemplarzy. Udział z potwierdzonym kompletem dokumentów według zadania wynosi 2/6 = około 33,3%. Nie jest to odsetek rzeczywistych urządzeń bezpiecznych, sprawnych ani właściwych dla konkretnego pacjenta. Pozostałe cztery karty nie mają jednakowego rodzaju ograniczenia. Odróżniamy wygaśnięcie przedziału od blokady i od braku wiedzy.
+
+Instruktor dostarcza kartę D2, potwierdzającą zniesienie wstrzymania D dopiero w T8 oraz stan trzech wymaganych potwierdzeń bez zmian. Zapis dotyczy konkretnego M-D; nie obejmuje wszystkich egzemplarzy G2. D w modelu posiada teraz dwa rozłączne okna: [2,4) i [8,9). Nie można połączyć ich w przedział [2,9), ponieważ zniknąłby okres obowiązywania wstrzymania. W T7 wynik D pozostaje niezmieniony. Gdy oceniamy wszystkie sześć kart w T8, A nie posiada już wspólnego okna, F posiada, D posiada ponownie, B pozostaje bez okna, C i E pozostają bez pełnego potwierdzenia. Udział potwierdzonych kart nadal wynosi 2/6, ale zmienił się zbiór tych kart. Statyczna liczba nie ujawnia, które egzemplarze są dostępne w określonym czasie. Dokumentacja przydatna do koordynacji wymaga identyfikatora i momentu obowiązywania, a nie tylko podsumowania procentowego.
+
+Dodatkowo rozważmy informację, że naprawę D zakończono w T6. Sama wiadomość o zakończeniu naprawy nie zmienia reguły wstrzymania. W modelu potrzebny jest odrębny dokument D2 wskazujący datę zniesienia ograniczenia. Na papierze oznaczamy statusy oddzielnie: wykonanie działania technicznego, potwierdzenie zmiany statusu i okres obowiązywania. Jeżeli w realnej opiece zgłoszona zostaje usterka lub niejasność, zadaniem uczestnika jest przekazanie informacji właściwej osobie, a nie samodzielne sprawdzenie urządzenia przez dalsze używanie, naprawianie lub próby na osobach.
+
+```mermaid
+flowchart TD
+  A["Identyfikator konkretnego egzemplarza"] --> B["P K O: zgodność źródeł i wersji"]
+  B --> C{"Czy wszystkie wymagane wpisy dostępne?"}
+  C -->|Nie| D["Oznacz brak lub konflikt"]
+  C -->|Tak| E["Wyznacz wspólny okres w grze"]
+  E --> F{"Czy istnieje blokada?"}
+  F -->|Tak| G["Zachowaj wstrzymanie do właściwego potwierdzenia"]
+  F -->|Nie| H["Zapisz wynik dokumentacyjny dla chwili T"]
+  D --> I["Przekaż pytanie właściwemu zespołowi"]
+  G --> I
+  H --> I
+```
+
+**Alternatywa tekstowa:** dopasować identyfikator i wersję egzemplarza do wszystkich wymaganych dokumentów. Jeżeli czegoś brakuje, zaznaczyć brak lub konflikt. Gdy dokumenty pasują, obliczyć wspólny okres w grze, osobno sprawdzić wpis o blokadzie. Jeżeli istnieje wstrzymanie, zachować je do właściwego potwierdzenia. Wynik opisać dla określonej daty i przekazać ograniczenie kompetentnemu zespołowi. Schemat nie stanowi rzeczywistej procedury testowania lub dopuszczania urządzeń.
+
+#### 📝 Ćwiczenia, omówienie i kryteria zaliczenia
+
+Czas: 15 minut teorii, 25 minut modelu A–F, 20 minut analizy aktualizacji D2, 20 minut samodzielnych zadań, 15 minut omówienia i 10 minut informacji zwrotnej. Karty mają pełny opis słowny i można je analizować bez rozpoznawania kolorów.
+
+1. Nowa karta J ma P=[4,12), K=[2,10), O=[5,11), bez wstrzymania w grze. Podaj wspólne okno, sprawdź status T=9 i T=10. Jakie znaczenie ma wyłączenie prawej granicy?
+2. Karta K ma trzy przedziały [1,9), [4,12), [2,8) i potwierdzony wpis wstrzymania od T6 bez terminu zniesienia. Podaj część wspólną przed uwzględnieniem blokady oraz okres dopuszczony przez reguły gry. Czy nowe potwierdzenie wykonania naprawy w T7 pozwala skasować blokadę?
+3. Karta L dotyczy M-L. Dwa dokumenty są zgodne, trzeci ma ten sam typ G2, lecz oznaczenie M-F. Jaki status powinien otrzymać L? Wyjaśnij różnicę między typem i egzemplarzem.
+4. W fikcyjnym modelu z ośmioma kartami w T3 cztery miały pełne potwierdzenie; w T4 dwie z nich straciły ważność, a dwie inne uzyskały komplet. Oblicz udziały i wskaż, dlaczego identyfikatory są niezbędne.
+5. Przygotuj krótkie neutralne zdanie do fikcyjnej osoby, która pyta, dlaczego przewidziana czynność nie może być kontynuowana według planu, gdy dokumentacja wyposażenia nie potwierdza gotowości. Uwzględnij odpowiedzialność właściwego zespołu i nie obiecuj terminu, alternatywy ani wyniku badania.
+
+**Klucz:** 1. [5,10); T9 należy, T10 nie; koniec jest wyłączony w modelu. 2. Przecięcie [4,8), po wstrzymaniu [4,6); naprawa w T7 sama nie znosi ograniczenia. 3. Konflikt tożsamości, brak pełnego potwierdzenia M-L; wspólna kategoria nie przenosi dokumentu między egzemplarzami. 4. Oba udziały 4/8 = 50%, ale co najmniej dwa wcześniejsze egzemplarze utraciły i dwa inne zyskały komplet, dlatego podsumowanie bez identyfikatorów nie rozstrzyga dostępności. 5. „Nie mamy teraz pełnego potwierdzenia gotowości wyposażenia dla tej czynności. Właściwy zespół wyjaśni ograniczenie i zadecyduje o możliwych bezpiecznych rozwiązaniach; nie mogę samodzielnie dopuścić urządzenia ani zapowiedzieć terminu.” W sytuacji nagłego zagrożenia życia lub zdrowia pomoc alarmowa ma pierwszeństwo, niezależnie od kompletności dokumentacji.
+
+**Rubryka (12 pkt):** 0–2 za teorię tożsamości i zakresu potwierdzenia, 0–2 za wyznaczenie przedziałów, 0–2 za zachowanie blokady, 0–2 za rozpoznanie konfliktu identyfikatora, 0–2 za analizę niezmienionego udziału przy zmianie składu zestawu, 0–2 za bezpieczną komunikację. Dwa punkty — poprawność z uzasadnieniem; jeden częściowa poprawność; zero istotny błąd. Próg 10/12 bez samodzielnego znoszenia blokady lub użycia niepotwierdzonego urządzenia jako błędu krytycznego. Zaliczenie ćwiczenia nie przyznaje kwalifikacji technicznych ani medycznych.
+
+#### 🌍 Źródła i materiały uzupełniające
+
+Sprawdzono adresy i dostępne opisy 25.12.2026. Materiały różnych państw przedstawiają własne reguły; ich terminologia jest przydatna dydaktycznie, lecz nie zastępuje właściwych aktualnych wymagań dla danego urządzenia i placówki.
+
+- S1. [WHO – Inventory and maintenance management information systems for medical devices](https://www.who.int/publications/b/74278) (EN, 2025).
+- S2. [WHO – Medical equipment maintenance programme overview](https://www.who.int/publications/i/item/9789241501538) (EN, 2011).
+- S3. [MHRA – Managing medical devices, s. 7](https://assets.publishing.service.gov.uk/media/6089dc938fa8f51b91f3d82f/Managing_medical_devices.pdf#page=7) (Wielka Brytania, EN, 2021).
+- S4. [FDA – UDI Basics](https://www.fda.gov/medical-devices/unique-device-identification-system-udi-system/udi-basics) (USA, EN).
+- S5. [URPL – Komunikaty dotyczące wyrobów medycznych](https://www.gov.pl/web/urpl/komunikaty-dot-wyrobow-medycznych) (Polska, PL).
+- S6. [SÚKL – oznaczanie wyrobów i identyfikowalność](https://sukl.gov.cz/zdravotnicke-prostredky/aktuality-zp/stanovisko-statniho-ustavu-pro-kontrolu-leciv-k-problematice-dodatecnemu-oznacovani-zdravotnickych-prostredku/) (Czechy, CS, 2026).
+- S7. [ŠÚKL – słowacki tekst pierwotnego rozporządzenia UE 2017/745, s. 20](https://www.sukl.sk/buxus/docs/Zdravotnicke_pomocky/Formulare/Nariadenie_745_2017_SK.pdf#page=20) (SK, 2017; wyłącznie terminologia, nie aktualna interpretacja prawna).
+- S8. [Roszdravnadzor – informacje dotyczące bezpieczeństwa urządzeń](https://www.roszdravnadzor.gov.ru/services/unreg) (Rosja, RU).
+- S9. [NMPA – baza UDI](https://udi.nmpa.gov.cn/) (Chiny, ZH).
+- S10. [TGA – What to do if your medicine or medical device is recalled](https://www.tga.gov.au/safety/recalls-and-other-market-actions/what-do-if-your-medicine-or-medical-device-recalled) (Australia, EN); rozróżnienie rodzajów komunikatów, nie instrukcja dla polskiej placówki.
+- 🎬 S11. [U.S. Government Accountability Office – FDA's Efforts to Recall Faulty Medical Devices Limited by Insufficient Staffing](https://www.youtube.com/watch?v=NGXw1cgh25U) (USA, EN, 12.12.2025); zweryfikowano publiczne metadane oficjalnego kanału, bez odtwarzania. Fakultatywnie porównać zakres tytułu z pojęciami S3–S5, nie kopiować nagrań ani transkryptu. Materiał nie jest instrukcją postępowania z urządzeniem.
+
+**Mini-słownik:** identyfikator lokalny — oznaczenie konkretnego rekordu wyposażenia; przedział wspólny — część wszystkich zakresów mająca tę samą ważność; wstrzymanie — status ograniczający użycie zgodnie z właściwą decyzją; konflikt — rozbieżność danych wymagająca uzgodnienia; U — informacja nieustalona. **Status:** materiał do niezależnej recenzji dydaktycznej i kliniczno-technicznej, bez wykorzystania do rzeczywistych kontroli i bez importu do Moodle.
+
+
 ## 5. Higiena rąk, czystość i środki ochrony indywidualnej
 
 ### 5.1. Standardowe środki ostrożności
