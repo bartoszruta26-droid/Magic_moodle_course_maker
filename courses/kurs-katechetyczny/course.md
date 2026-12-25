@@ -281,7 +281,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.1. Biblijne źródła wspólnoty kościelnej
 - Plik: `05_01_biblijne_zrodla_wspolnoty_koscielnej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_01_biblijne_zrodla_wspolnoty_koscielnej.md)
 
 #### 5.2. Kościół jako Lud Boży
 - Plik: `05_02_kosciol_jako_lud_bozy.md`
