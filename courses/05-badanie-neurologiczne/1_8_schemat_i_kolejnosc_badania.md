@@ -847,6 +847,126 @@ Przykład pokazuje sposób formułowania wpisu, nie jest uniwersalnym wzorcem �
 
 W badaniach kontrolnych należy używać tej samej skali i możliwie podobnej techniki. Trzeba odnotować zmianę leków, sedację, ból, zmęczenie, pozycję i inne czynniki, które mogą wpływać na wynik.
 
+
+#### 🧩 22.5.1. Pracownia porównywania wspólnego zakresu obserwacji
+
+**Cele.** Po analizie tej części uczestnik odróżnia wykonanie kolejnej oceny od możliwości porównania jej z wcześniejszą oceną. Potrafi rozpoznać wspólny zakres porównywalnych pozycji, oddzielić brak danych od wyniku, opisać kontekst i przedstawić ograniczenie wnioskowania. Nie wyprowadza z liczby dostępnych pozycji stopnia poprawy neurologicznej. Uczy się przekazywać rzetelną informację osobie odpowiedzialnej za opiekę bez podejmowania samodzielnych decyzji diagnostycznych lub terapeutycznych.
+
+Wszystkie dalsze ćwiczenia są **papierowymi symulacjami dokumentacyjnymi**. Przedstawione znaki i wartości nie są wynikami badania człowieka, skalą medyczną, algorytmem rozpoznania ani kryterium klinicznym. Nie wykonujemy prób neurologicznych, nie używamy urządzeń, nie wywołujemy objawów ani nie zmieniamy leczenia. W realnej sytuacji ostrego pogorszenia, nowych objawów alarmowych lub zagrożenia życia priorytetem jest natychmiastowe uzyskanie właściwej pomocy; analiza nie może go opóźniać.
+
+##### 1. Co znaczy „taka sama obserwacja”?
+
+Opis stanu neurologicznego powinien pozwalać odróżnić aktualną obserwację od dawnych wyników, relacji osoby, informacji przekazanej przez innych i późniejszej interpretacji. Dwie kolejne karty mogą dotyczyć tej samej osoby i posiadać identycznie nazwane pola, lecz zakres faktycznie zapisanych danych może się różnić. W jednej karcie pozycję oceniono, w drugiej jej ocena była ograniczona przez barierę komunikacyjną, ból, warunki środowiska lub konieczność skupienia się na bezpieczeństwie. Identyczność nagłówków tabeli nie pozwala wnioskować o równoważności danych.
+
+Porównanie wymaga ustalenia:
+
+- **tożsamości i czasu:** czy karty odnoszą się do tej samej osoby, epizodu i kolejnych rzeczywistych obserwacji, a nie do późniejszego przepisania dawnego wyniku;
+- **domeny i definicji:** czy pozycja w obu kartach oznacza to samo zjawisko, stronę ciała i zakres interpretacji;
+- **metody i wersji:** czy użyto tego samego narzędzia lub udokumentowano podstawę porównania między metodami;
+- **warunków:** czy zmieniło się wsparcie komunikacyjne, pozycja, oświetlenie, zmęczenie lub inny czynnik istotny dla odczytu;
+- **statusu:** czy jest to wynik rzeczywiście oceniony, opis relacji, brak możliwości oceny, brak zapisu lub obserwacja niemająca zastosowania do danego pytania.
+
+Zestawienie tych informacji stanowi warunek rzetelnej analizy dokumentów. Nie jest listą czynności do wykonania na pacjencie. Nawet przy dwóch kartach porównywalnych metodologicznie nie można ustalić przyczyny zmiany stanu bez całościowej oceny klinicznej. Cel naszej pracowni to poprawne odczytanie informacji i jej ograniczeń.
+
+##### 2. Dlaczego suma lub procent nie zastępuje profilu?
+
+W ocenie neurologicznej poszczególne domeny funkcji mają odrębne znaczenie. W praktyce stosuje się między innymi skale wielopozycyjne, lecz sposób ich obliczania i interpretacji określony jest przez zasady konkretnego narzędzia. Nie należy dowolnie sumować liczb z różnych skal lub zastępować braków zerami, aby uzyskać wynik końcowy. Przykładowo oficjalny materiał Glasgow Coma Scale „Recording the GCS” podkreśla wartość zapisu oddzielnych składowych, ponieważ identyczna suma może wynikać z różnych zestawów odpowiedzi. FAQ narzędzia dodatkowo wyjaśnia, że w razie składowej nieocenialnej (Not Testable) nie należy podawać sumy całkowitej jako pełnego wyniku. Nie stosujemy tego zapisu do innych skal bez sprawdzenia ich instrukcji. Nie uczymy wykonywania prób GCS ani podawania bodźców.
+
+W klasyfikacji ICF Światowa Organizacja Zdrowia rozróżnia funkcje i struktury ciała, aktywność i uczestnictwo oraz czynniki środowiskowe. Według materiałów WHO zdolność wykonania zadania w określonych standardowych warunkach i rzeczywiste funkcjonowanie w bieżącym środowisku nie są tożsame. Przykładowo opis udziału w codziennym zadaniu ze wsparciem może dostarczać wartościowej informacji, lecz nie wolno go mechanicznie zamieniać na wynik tej samej czynności bez wsparcia. Adaptacje służą dostępności; w analizie dokumentacyjnej należy je opisywać, a nie traktować jako niepożądaną cechę osoby. Kwalifikatory ICF mają własne definicje, w tym odrębne statusy danych niesprecyzowanych i niemających zastosowania. Poniższe symbole ćwiczeniowe nie są kodami ICF i nie wolno ich przenosić do dokumentacji klinicznej.
+
+Rozróżniamy trzy poziomy obliczeń: liczbę pozycji w zaplanowanym schemacie, liczbę pozycji z dostępnym wynikiem oraz liczbę pozycji mających porównywalny wynik w obu kartach. Wszystkie trzy mogą być różne. Wzrost liczby zapisanych pozycji może oznaczać wyłącznie lepszą kompletność dokumentacji, nie poprawę stanu zdrowia. Z kolei mniejsza liczba pozycji może odzwierciedlać uzasadnione ograniczenie badania, a nie gorszą pracę zespołu. Ocena jakości nie może zachęcać do wykonywania niepotrzebnych lub ryzykownych czynności.
+
+```mermaid
+flowchart TD
+ A["Dwie karty obserwacji"] --> B["Sprawdź tożsamość epizodu i czas"]
+ B --> C["Ustal domeny, wersję skali i warunki"]
+ C --> D["Rozdziel wyniki, brak i nieporównywalność"]
+ D --> E["Wyodrębnij wspólne porównywalne pozycje"]
+ E --> F["Porównaj każdą pozycję osobno"]
+ F --> G["Zapisz zakres, zmianę i ograniczenia"]
+ G --> H["Przekaż odpowiedzialnemu zespołowi bez zwłoki"]
+```
+
+**Tekst alternatywny:** Porównaj tożsamość epizodu oraz czas dwóch kart. Ustal definicje domen, wersje narzędzi i warunki. Rozdziel dostępne wyniki od braków oraz danych nieporównywalnych. Wyodrębnij tylko pozycje porównywalne i przeanalizuj każdą osobno. Zapisz zakres, ewentualną różnicę i ograniczenia, a istotne informacje przekaż odpowiedzialnemu zespołowi bez zwłoki.
+
+##### 3. Przykład rozwiązany krok po kroku: osiem kart symbolicznych
+
+Na zajęciach użyj poniższej tabeli z wymyślonymi kategoriami N1–N8. Litery A, B i C są jakościowymi wartościami neutralnego modelu. Żadna litera nie oznacza normy, deficytu, ciężkości choroby ani rozpoznania. Znak X oznacza zmianę warunków, przez którą nie ustalono porównywalności; „brak” oznacza brak wyniku w danym zapisie.
+
+| Pozycja | Karta T1 | Karta T2 | Warunki | Status pary |
+| --- | --- | --- | --- | --- |
+| N1 | A | A | takie same | porównywalna |
+| N2 | B | C | takie same | porównywalna |
+| N3 | A | brak | brak wyniku T2 | nieustalona |
+| N4 | brak | B | brak wyniku T1 | nieustalona |
+| N5 | C | C | takie same | porównywalna |
+| N6 | A | B | X: zmieniony format zadania | nieporównywalna |
+| N7 | brak | A | brak wyniku T1 | nieustalona |
+| N8 | B | B | takie same | porównywalna |
+
+**Krok 1 — kompletność.** T1 zawiera wyniki dla N1, N2, N3, N5, N6 i N8, czyli sześciu z ośmiu pozycji (75%). T2 zawiera wyniki dla N1, N2, N4, N5, N6, N7 i N8, czyli siedmiu z ośmiu (87,5%). Kompletność zapisanych wartości zwiększyła się o jedną pozycję i 12,5 punktu procentowego. Nie oznacza to poprawy sprawności neurologicznej o 12,5%.
+
+**Krok 2 — wspólny zbiór.** Obie karty zawierają wartość dla N1, N2, N5, N6 i N8. To pięć wspólnych pozycji (62,5% wszystkich). W N6 format uległ zmianie i nie ustalono podstawy do porównania. Po wyłączeniu tej pary pozostają cztery porównywalne pozycje: N1, N2, N5 i N8. Pokrycie porównywalne wynosi 4/8 = 50%. Nie zmieniamy mianownika na dogodniejszy bez podania zakresu.
+
+**Krok 3 — różnica w parach.** W N1, N5 oraz N8 wartości są takie same. W N2 występuje B w T1 i C w T2. Ponieważ litery nie mają ustalonego uporządkowania klinicznego, opisujemy zmianę kategorii, bez nadawania jej kierunku „poprawa” lub „pogorszenie”. Zmiana wystąpiła w 1/4 porównywalnych pozycji (25%); nie wiemy, jaki jest jej sens kliniczny, a model nie został do tego zaprojektowany. Nie piszemy „zmienił się wynik w 1/8 pozycji”, ponieważ dla czterech par porównywalność jest niemożliwa lub nieustalona.
+
+**Krok 4 — brak nie jest kategorią A.** Gdyby kursant wpisał A w puste pole N3, N4 lub N7, powstałyby syntetyczne wartości niepochodzące z tabelek. Nawet jeżeli zmieniłoby to odsetek zgodności, nie zwiększyłoby zasobu informacji. W dokumentacji realnej oznaczenia braku należy zachować zgodnie z narzędziem i uzupełniać wyłącznie na podstawie właściwego źródła, nie domysłu.
+
+**Krok 5 — przekazanie ustalenia.** Poprawny komunikat ćwiczeniowy: „W T1 zapisano 6/8 pozycji, w T2 7/8. Pięć pozycji ma wartości w obu kartach; jedna z nich ma nieporównywalne warunki. Pozostałe cztery można porównać: trzy zachowały kategorię, jedna zmieniła się z B na C. Nie ma podstaw do wnioskowania o kierunku zmiany klinicznej. N3, N4, N7 oraz N6 wymagają odrębnego opisania ograniczeń”. W realnym środowisku odpowiedzialny zespół określa znaczenie wyników, dalszy zakres opieki i konieczność pilnego działania. Nie opóźniamy zgłoszenia ważnej obserwacji do czasu uzyskania pełnej tabeli.
+
+##### 4. Zachowanie ciągłości informacji bez automatycznego przepisywania
+
+W porównaniu seryjnym czas odczytu i czas sporządzenia notatki mogą być różne. Jeśli przy tworzeniu podsumowania ktoś przepisał wczorajszą obserwację, jej nowa data zapisu nie oznacza nowego badania. W modelu dokumentacyjnym należy oznaczyć, czy wartość pochodzi z aktualnej obserwacji, poprzedniego zapisu, korekty błędu czy relacji innej osoby. Przy rzeczywistych danych medycznych właściwy sposób sprostowania i ochrony integralności wpisu zależy od obowiązujących przepisów i systemu dokumentacji. Nie usuwamy ani nie nadpisujemy samodzielnie rzeczywistych rekordów.
+
+Narzędzia TeamSTEPPS amerykańskiej agencji AHRQ opisują przekazywanie odpowiedzialności przy zmianie opieki, a technika check-back dotyczy potwierdzania odebranej informacji. Można wykorzystać tę koncepcję w papierowym ćwiczeniu dotyczącym kompletności, nie przypisując kursantowi roli klinicznej. Jedna osoba odczytuje neutralny komunikat, druga powtarza tylko zakres modelowych ustaleń, pierwsza sprawdza jego zgodność z kartą. To nie badanie zdolności poznawczych uczestników. W polskiej opiece zdrowotnej dokumentację i jej udostępnianie chronią odpowiednie przepisy; Rzecznik Praw Pacjenta publikuje materiały objaśniające prawo pacjenta do dokumentacji. Nie należy z przysługującego pacjentowi prawa do jego dokumentacji wyprowadzać uprawnienia dowolnego kursanta do dostępu do danych. Tu nie używamy danych osobowych.
+
+##### 5. 📝 Zadania do samodzielnego rozwiązania
+
+**A.** W fikcyjnej karcie zaplanowano dziesięć pozycji. Pierwsza zawiera osiem wartości, druga dziewięć. Siedem pozycji ma wartości w obu kartach, lecz dwie mają nieporównywalne warunki. Oblicz kompletność obu kart oraz odsetek wszystkich pozycji porównywalnych. Czy różnica kompletności mówi o poprawie funkcji neurologicznych?
+
+**B.** W modelu X trzy pozycje (P1, P2, P3) mają porównywalne wyniki. P1 i P3 nie zmieniły kategorii, P2 zmieniła A na B. Czwarta pozycja ma brak wartości. Oblicz udział zmienionych kategorii wśród porównywalnych pozycji. Wyjaśnij, dlaczego nie wolno obliczać stopnia ciężkości stanu.
+
+**C.** Karta T1 zawiera zapis kategorii C o 8.00. Karta zamieszczona o 10.00 mówi wyłącznie „przepisano C z karty T1”. Czy istnieją dwie obserwacje stanu, czy jedna obserwacja zapisana dwukrotnie? Zaproponuj właściwe oznaczenie źródła.
+
+**D.** W fikcyjnej tabeli pole N5 jest puste, N6 ma wartość A z inną wersją narzędzia, a N7 jest porównywalne i ma różne kategorie w obu kartach. Napisz trzyzdaniowe podsumowanie, w którym każde pole otrzyma właściwy status, bez diagnozy i bez sugerowania wykonania prób.
+
+**Klucz (czytaj po rozwiązaniu).**
+
+A. 8/10 = 80%, 9/10 = 90%. Wspólnych jest siedem, z czego pięć jest porównywalnych; 5/10 = 50%. Różnica kompletności wynosi 10 punktów procentowych, nie odzwierciedla sama poprawy ani pogorszenia zdrowia.
+
+B. Zmieniła się jedna z trzech porównywalnych kategorii, czyli około 33,3%. Czwarta pozycja nie należy do zbioru porównywalnego. Litery są neutralnymi wartościami tabeli; nie mają kierunku lub wag klinicznych.
+
+C. Jest jedna udokumentowana obserwacja z 8.00, przywołana w zapisie z 10.00. Prawidłowo zachować oba czasy oraz zaznaczyć pochodzenie z T1, bez nazywania przepisanego wyniku ponownym badaniem.
+
+D. Możliwa odpowiedź: „N5: nie ma wyniku. N6: wartości nie można porównać bez ustalenia równoważności wersji narzędzia. N7: stwierdzono różnicę kategorii w porównywalnej parze; znaczenie kliniczne w tym modelu jest nieustalone”. W żadnym z tych zdań nie przypisano osobie choroby ani nie polecono przeprowadzenia próby.
+
+| Zadanie | Punkty | Kryterium |
+|---|---:|---|
+| A | 0–3 | Poprawne wskaźniki i rozdzielenie kompletności od stanu |
+| B | 0–3 | Mianownik, poprawne działanie i granica interpretacji |
+| C | 0–3 | Liczba zdarzeń, odróżnienie czasu, źródło zapisu |
+| D | 0–3 | Trzy właściwe statusy bez nieuprawnionej diagnozy |
+
+Maksimum 12 punktów samooceny tej pracowni; nie zmienia wcześniejszych kryteriów rozdziału. Uzasadniona inna forma odpowiedzi jest dopuszczalna. Zastępowanie braku wynikiem, tworzenie fikcyjnej wartości klinicznej lub pomijanie bezpieczeństwa wymaga korekty niezależnie od punktacji.
+
+##### 6. 🔑 Słownik i źródła uzupełniające
+
+**Kompletność zapisu** — udział pól rzeczywiście wypełnionych. **Wspólny zakres** — pozycje mające wartości w obu kartach. **Porównywalność** — istnienie uzasadnionej podstawy odniesienia wartości tych samych wielkości lub kategorii do siebie. **Brak wyniku** — brak dostępnej informacji, nie wartość prawidłowa lub zero. **Profil** — zestaw odrębnych wyników zachowujących własne definicje. **Czas obserwacji** — kiedy pozyskano informację; nie zawsze czas jej wpisania lub przekazania.
+
+Publiczne strony i opisy sprawdzono 25.12.2026; materiały zagraniczne służą nauczaniu porównawczemu i nie zastępują właściwych polskich procedur.
+
+- [Glasgow Coma Scale, Recording the GCS](https://www.glasgowcomascale.org/recording-gcs/) i [FAQ](https://www.glasgowcomascale.org/faq/), Wielka Brytania, angielski, oficjalne materiały narzędzia — zapis składowych i ograniczenia sumowania przy braku możliwości oceny.
+- [WHO, ICF](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health), angielski, oficjalna klasyfikacja; [Towards a common language for functioning, disability and health](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf?download=true), wersja edukacyjna — rozróżnienie zdolności i wykonania w środowisku oraz kwalifikatorów.
+- [NICE NG232 — Head injury: recommendations](https://www.nice.org.uk/guidance/ng232/chapter/Recommendations), Wielka Brytania, angielski, 2023 z aktualizacjami — przykład odrębnych wymogów dokumentowania obserwacji szpitalnych w konkretnym kontekście urazów głowy; nie uniwersalny schemat dla kursantów.
+- [Rzecznik Praw Pacjenta — prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), Polska, polski — oficjalne informacje o dostępie do dokumentacji.
+- [ÚZIS, Mezinárodní klasifikace funkčních schopností, disability a zdraví](https://www.uzis.cz/res/f/008317/mkf-cz-002.pdf), Czechy, czeski, drugie wydanie — terminologia domen i kwalifikatorów.
+- [WHO, МКФ](https://icd.who.int/browse/releases/icf/ru), rosyjski, oficjalna klasyfikacja, aktualizowana; oraz [WHO, 国际功能、残疾与健康分类](https://icd.who.int/browse/2025-01/icf/zh?secondLanguageCode=fr), chiński, wydanie 2025-01 — porównaj nazwy domen, nie zakładaj tożsamości wszystkich lokalnych skal.
+- [AHRQ, TeamSTEPPS: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html), USA, angielski oraz [Check Back (Long-Term Care)](https://www.ahrq.gov/teamstepps-program/resources/additional/check-back-long.html), angielski, 2023, osadzony film YouTube 36 sekund — materiał o potwierdzaniu informacji. Zweryfikowano stronę, tytuł i opis, nie oglądano nagrania w całości. Oceniaj jedynie sposób komunikacji.
+- [WHO Regional Office for Africa, Kenya strengthens patient safety for people living with noncommunicable diseases](https://www.afro.who.int/countries/kenya/news/kenya-strengthens-patient-safety-people-living-noncommunicable-diseases), Kenia, 2026, angielski — kontekst organizacyjny ciągłości opieki i jakości przekazywania informacji.
+
+**Podsumowanie:** porównywalność jest cechą danych w konkretnym kontekście, a nie cechą człowieka. Należy ją udokumentować niezależnie od liczby zapisanych pozycji. Gdy stan wymaga pilnej pomocy, troska o kompletność tabeli nie może jej opóźnić.
+
+
 ---
 
 ## 23. Przypadki kliniczne – zastosowanie kolejności badania
