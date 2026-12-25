@@ -1508,7 +1508,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 26.8. Nakaz chrzcielny w Ewangelii według Mateusza
 - Plik: `26_08_nakaz_chrzcielny_w_ewangelii_wedlug_mateusza.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (737 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](26_08_nakaz_chrzcielny_w_ewangelii_wedlug_mateusza.md)
 
 #### 26.9. Chrzest w nauczaniu Apostołów
 - Plik: `26_09_chrzest_w_nauczaniu_apostolow.md`
