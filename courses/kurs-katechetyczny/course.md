@@ -2319,7 +2319,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.3. Powołanie do małżeństwa
 - Plik: `41_03_powolanie_do_malzenstwa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (535 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](41_03_powolanie_do_malzenstwa.md)
 
 #### 41.4. Powołanie do kapłaństwa służebnego
 - Plik: `41_04_powolanie_do_kaplanstwa_sluzebnego.md`
