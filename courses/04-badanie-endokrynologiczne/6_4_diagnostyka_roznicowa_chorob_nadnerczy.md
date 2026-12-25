@@ -194,6 +194,131 @@ Fałszywie dodatni wynik może wystąpić m.in. przy:
 
 Fałszywie ujemny wynik może być związany m.in. z lekami hamującymi metabolizm deksametazonu lub nietypową farmakokinetyką. W razie wątpliwości lekarz może rozważyć oznaczenie stężenia deksametazonu, powtórzenie testu albo wybór innej metody.
 
+#### 3.5.1. 🧩 Informacja o wejściu i odpowiedzi osi: zapis planu nie potwierdza ekspozycji
+
+**Czas pracy: 105 minut.** Uzupełniamy część dotyczącą ograniczeń interpretacji testu hamowania deksametazonem (DST). Nie jest to instrukcja przeprowadzania testu. Uczestnik nie dobiera ani nie podaje leku, nie zmienia dawkowania, nie pobiera materiału, nie zleca badania, nie interpretuje rzeczywistych stężeń i nie ustala rozpoznania. Posługujemy się wyłącznie kartami abstrakcyjnego systemu z wejściem X i odczytem Y. Wszystkie liczby są umownymi znacznikami bez jednostek fizycznych. Nie stanowią stężeń deksametazonu, kortyzolu, zakresów referencyjnych, farmakokinetyki ani rzeczywistych czasów działania.
+
+**Po zajęciach uczestnik:**
+
+- wyjaśnia, dlaczego samo zaplanowanie testu nie potwierdza ekspozycji niezbędnej do jego interpretacji;
+- rozdziela plan, relację o realizacji, wynik dotyczący wejścia w określonym momencie i wynik odpowiedzi;
+- odczytuje identyczny wynik końcowy Y w dwóch modelach o różnym wejściu X, nie przypisując mu jednoznacznego mechanizmu;
+- rozpoznaje ograniczenie wyniku, gdy dokument wejściowy jest niepotwierdzony, niezgodny czasowo albo pochodzi z innej wersji źródła;
+- przekazuje ograniczenia i zachowuje priorytet pomocy przy niezależnym komunikacie o zagrożeniu.
+
+W osi podwzgórze–przysadka–nadnercza glikokortykosteroidy uczestniczą w sprzężeniu zwrotnym. Test hamowania deksametazonem wykorzystuje zależność między ekspozycją na syntetyczny glikokortykosteroid a odpowiedzią wydzielniczą osi. Jego interpretacja wymaga właściwego kontekstu klinicznego i laboratoryjnego. Zmienność wchłaniania oraz metabolizmu deksametazonu, współistniejące leki, właściwości oznaczenia kortyzolu i inne czynniki mogą wpływać na wynik. Wytyczna Endocrine Society [N1] opisuje te ograniczenia. Wytyczna ESE/ENSAT z 2023 r. dotycząca incydentaloma nadnercza [N2] również uwzględnia potrzebę odpowiedniej oceny testów hormonalnych oraz ich kontekstu.
+
+Dostarczone źródła badawcze analizowały jednoczesne oznaczanie deksametazonu i kortyzolu w gotowych próbkach i wskazywały przydatność dodatkowych danych w ocenie interpretowalności wyniku [N3–N4]. Nie oznacza to, że dodatkowy wynik samodzielnie przesądza o rozpoznaniu. Nie oznacza również, że jest wymagany w każdym przypadku lub że z jednego odczytu można odtworzyć pełny przebieg działania leku. Decyzję o wtedy właściwym postępowaniu podejmuje uprawniony zespół zgodnie z kontekstem i dostępnymi metodami. Nie stosujemy w ćwiczeniu wartości klinicznych, nie obliczamy progów, nie proponujemy ponownego podania ani zmiany leków.
+
+W warsztacie trzeba odróżnić cztery informacje:
+
+| Warstwa dokumentacji | Co faktycznie zapisano | Czego sam zapis nie potwierdza |
+| --- | --- | --- |
+| Plan | W modelu przewidziano wejście X. | Rzeczywistej realizacji lub wielkości wejścia w określonym momencie. |
+| Relacja | Źródło P1 podaje, że przewidziane działanie zrealizowano. | Niezależnego wyniku dotyczącego X ani całej historii ekspozycji. |
+| Odczyt wejścia | Źródło P2 określa wartość X w momencie T1. | Wartości X w innych momentach, mechanizmu wchłaniania lub przyczyny różnicy. |
+| Odczyt odpowiedzi | Źródło P3 podaje Y w momencie T1. | Jednoznacznego wyjaśnienia, dlaczego Y ma właśnie taką wartość. |
+
+Każde z tych zdań można zapisać osobno. Jeśli źródła są niepełne, należy to wyraźnie zaznaczyć. Nie zakładamy nieprzestrzegania zaleceń przez człowieka na podstawie nieoczekiwanego wyniku ani nie wyciągamy wniosków o jego zachowaniu. Sam fakt, że w raporcie istnieje wpis o realizacji, nie unieważnia ograniczeń analitycznych i biologicznych. Zasada oddzielania wejścia od odpowiedzi odnosi się do logiki dokumentacji, nie do samodzielnej sprawczej interpretacji DST.
+
+#### 🔎 Przykład rozwiązany: ten sam Y przy różnym X
+
+Prowadzący przedstawia fikcyjny, całkowicie abstrakcyjny mechanizm gry. Każdy model zaczyna z wartością Y0 = 20 znaczników. W momencie T1 obowiązuje umowna zależność Y1 = Y0 − kX. Współczynnik k to ustalona przez autora gry cecha ukrytego modelu, nie parametr fizjologiczny, dawka, wrażliwość receptorów człowieka ani narzędzie kliniczne. Nie symulujemy działania deksametazonu w organizmie. Liczby zostały dobrane wyłącznie dla łatwego sprawdzenia działań.
+
+| Model | X w T1 według pełnej karty | k według pełnej karty | Y0 | Y1 |
+| --- | ---: | ---: | ---: | ---: |
+| M | 3 | 2 | 20 | 14 |
+| N | 6 | 1 | 20 | 14 |
+| O | 6 | 2 | 20 | 8 |
+| P | 0 | 2 | 20 | 20 |
+
+W M oraz N obserwator, który zna wyłącznie Y0 i Y1, widzi dokładnie tę samą różnicę −6. Nie wie jednak, czy w ukrytym modelu zastosowano X = 3 i k = 2, czy X = 6 i k = 1. Obie kombinacje są zgodne z podanym równaniem. Wynik Y1 = 14 nie wyznacza jednoznacznie X ani k. Jeżeli odkryjemy kartę X, w danym, sztucznie zdefiniowanym równaniu możemy odtworzyć współczynnik k, o ile wejście jest dodatnie i dane są prawidłowe. To możliwe tylko dlatego, że autor gry określił dokładny mechanizm. W organizmie rzeczywistym sama para wyników nie pozwala obliczyć analogicznego parametru osi przez to równanie.
+
+W O i N X jest identyczne, natomiast Y1 różni się o 6. W grze różnicę wyjaśnia inna wartość k. W P nie ma wejścia X, a Y1 nie zmienia się. Nieobecność zmiany Y przy X = 0 nie dowodzi, że układ nie może odpowiedzieć na wejście: w tym modelu k nadal wynosi 2, ale nie wystąpiło wejście. Gdy X jest niewiadome zamiast znane jako zero, nie wolno podstawić X = 0 i w ten sposób obliczać odpowiedzi. Porównanie obserwowanych odczytów powinno zaczynać się od rozpoznania ich zakresu.
+
+```mermaid
+flowchart TD
+    A["Plan gry i oddzielny raport realizacji"] --> B["Sprawdź identyfikator i moment X"]
+    B --> C{"Czy X w wymaganym momencie jest ustalone?"}
+    C -->|Nie| D["Zachowaj Y i zgłoś ograniczenie"]
+    C -->|Tak| E["Porównaj wejście X i odpowiedź Y w modelu"]
+    E --> F["Nie przypisuj wniosku biologicznego"]
+    D --> G["Neutralne przekazanie danych"]
+    F --> G
+    H["Niezależna informacja o nagłym zagrożeniu"] --> I["Przerwij obliczenia i zgłoś alarm"]
+```
+
+**Odpowiednik tekstowy:** plan i relację przechowuj osobno. Sprawdź identyfikator wejścia i moment. Przy braku odpowiedniego X zachowaj dostępny Y i zgłoś ograniczenie. Jeżeli oba wyniki są podane, porównuj je w granicach modelu, nie przypisując mechanizmu biologicznego. Odrębny komunikat alarmowy ma natychmiastowe pierwszeństwo przed rachunkami.
+
+#### 📋 Przykład dokumentacyjny: zgodność źródeł i wersji
+
+W kolejnych sześciu kartach plan zawsze wskazuje X = 6 w momencie T1. Nie każda karta zawiera jednak potwierdzony odczyt X odpowiadający T1. Status W oznacza, że w grze dysponujemy właściwą wartością X dla wskazanego modelu i momentu. U oznacza brak takiej informacji, a N – wykazaną niezgodność, np. kartę z innego momentu. Są to statusy dydaktyczne, nie klasyfikacja poprawności rzeczywistego testu.
+
+| Karta | Plan X | Relacja | Odczyt X | Y w T1 | Status X w T1 |
+| --- | ---: | --- | --- | ---: | --- |
+| A | 6 | „wykonano plan” | X = 6, T1 | 14 | W |
+| B | 6 | „wykonano plan” | brak | 14 | U |
+| C | 6 | brak relacji | X = 3, T1 | 14 | W |
+| D | 6 | „wykonano plan” | X = 6, T0 | 14 | N |
+| E | 6 | „wykonano plan” | X = U | 8 | U |
+| F | 6 | brak relacji | X = 6, T1 | 8 | W |
+
+W A, C i F odczyty wejścia mają odpowiedni moment, stąd pokrycie potwierdzonych wartości X = 3/6 = 50%. Cztery karty mają relację o wykonaniu planu, ale tylko A ma zarówno tę relację, jak i właściwy odczyt X. Pokrycie relacji wynosi 4/6, około 66,7%, a pokrycie właściwych odczytów jest odrębną miarą. D nie pozwala wnioskować o X w T1, mimo że wartość X = 6 była znana w T0. C i F, choć nie zawierają relacji, mają źródłowy odczyt X dla T1. 
+
+Nie można twierdzić, że trzy karty bez potwierdzonego odczytu X opisują niewykonanie planu. W B i E odczytu nie ustalono, natomiast dla D istnieje odczyt wcześniejszy, niewłaściwy dla tego porównania. Również w C wartość różna od planowanej nie wyjawia powodu. Niewłaściwe byłoby obwinianie osoby za różnicę między planem a wynikiem.
+
+Prowadzący odkrywa wersję B-v2: odnaleziono odczyt X = 3 z T1, należący do tego samego modelu B. Pokrycie W wzrasta do 4/6, około 66,7%, a pokrycie relacji nie zmienia się. B-v2 nie jest nowym zdarzeniem biologicznym. Zwiększyła się wiedza o wcześniejszym momencie. Gdyby dodatkowy dokument pochodził z T2, nie uzupełniałby T1. Zachowujemy historię wersji, identyfikator i moment.
+
+#### Pracownia krok po kroku
+
+Potrzebne są wydrukowane powyższe tabele, pusty arkusz z polami plan/relacja/X/Y, kalkulator i karta z komunikatem alarmowym. Nie korzystamy z produktów leczniczych, sprzętu medycznego, krwi, śliny czy moczu, danych osobowych ani rzeczywistych dokumentów.
+
+1. **0–15 min:** omów ujemne sprzężenie zwrotne i zakres źródeł N1–N4. Rozpoznaj różnicę między profesjonalnym testem a równaniem gry.
+2. **15–35 min:** oblicz wartości M–P i porównaj M z N, N z O oraz O z P. Zapisz, które informacje są niezbędne do rozróżnienia modelu.
+3. **35–55 min:** przeanalizuj A–F, oblicz dwa wskaźniki pokrycia. Odczytaj B-v2, zachowując obie wersje dokumentacji. Nie zakładaj przyczyny niezgodności.
+4. **55–75 min:** wykonaj zadania samodzielne, a partner sprawdzi, czy każdy wynik ma źródło, moment i nazwę miary. Wspólnie poprawcie nieuzasadnione twierdzenie o niewykonaniu planu.
+5. **75–90 min:** przygotuj neutralny meldunek. Prowadzący odczytuje odrębną kartę o nagłym pogorszeniu kontaktu i oddychania. Niezwłocznie przekaż alarm właściwemu symulowanemu odbiorcy, nie czekając na obliczenia. W realnej sytuacji bezpośredniego zagrożenia zdrowia lub życia w Polsce należy wezwać pomoc pod 112 albo 999 [N11]. Nie wykonujemy faktycznego telefonu ani interwencji na zajęciach.
+6. **90–105 min:** sprawdź klucz i rubrykę, porównaj rodzaje źródeł z różnych krajów, zapisz informację zwrotną do jednego zdania. Uczestnik wyjaśnia, dlaczego model nie służy obliczaniu rzeczywistego testu.
+
+#### 📝 Zadania do samodzielnego rozwiązania
+
+1. Dwa nowe modele mają Y0 = 24 i Y1 = 16. W pierwszym X = 4, w drugim X = 8. Oblicz k według równania gry oraz wyjaśnij, dlaczego sam wynik Y1 nie rozróżnia X i k.
+2. W dwóch innych modelach X = 5, Y0 = 20, natomiast k odpowiednio 1 i 3. Oblicz oba Y1. Czy identyczne wejście gwarantuje identyczny wynik odpowiedzi w tej grze?
+3. Pięć nowych kart ma status wejścia W, U, N, W, U; odpowiednio relację o wykonaniu planu tak, tak, nieznana, nieznana, tak. Podaj pokrycie potwierdzonych wejść i pokrycie relacji. Ile kart ma jednocześnie W i relację „tak”?
+4. W drugiej karcie z zadania 3 odnaleziono prawidłowy dokument X dla tego samego momentu, status zmieniono na W. Przelicz pokrycie oraz liczbę kart z oboma potwierdzeniami. Czy jest to dowód zmiany stanu?
+5. Prowadzący podaje tekst: „chwila 9, nagłe pogorszenie kontaktu i oddychania; jeden odczyt X nadal nieznany”. Kolega chce najpierw ustalić wynik testu. Wskaż właściwy priorytet, napisz meldunek bez diagnozy.
+
+**Klucz:**
+
+1. 24 − 16 = 8; k = 8/4 = 2 albo 8/8 = 1. Ten sam wynik końcowy powstał w modelach o różnych wejściach i cechach umownego mechanizmu.
+2. Y1 = 20 − 5 = 15 oraz 20 − 15 = 5. W tej grze identyczne X nie gwarantuje identycznej odpowiedzi Y.
+3. Potwierdzone wejścia 2/5 = 40%; relacje 3/5 = 60%. Jedna karta ma jednocześnie W i relację tak.
+4. Potwierdzone wejścia 3/5 = 60%, relacje nadal 3/5 = 60%. Dwie karty mają oba potwierdzenia. Jest to korekta dokumentacji wcześniejszego momentu, nie dowód zmiany stanu.
+5. Niezwłoczny alarm. „Chwila 9: nagłe pogorszenie kontaktu i oddychania. Przekazuję pilnie; odczyt X nieustalony, przyczyny nie znamy”. Nie czekać na obliczenia.
+
+Rubryka: 2 pkt za zadanie 1 (oba k i uzasadnienie), 2 pkt za zadanie 2 (oba wyniki i wniosek), 3 pkt za zadanie 3 (oba odsetki i część wspólna), 3 pkt za zadanie 4 (aktualne miary, część wspólna, korekta), 2 pkt za zadanie 5 (priorytet i meldunek). **Razem 12 pkt.** Błąd krytyczny to odkładanie pomocy, dobór leku, zalecanie wykonywania testu lub przypisanie choroby na podstawie modelu. Po omówieniu student poprawia odpowiedź.
+
+#### 🌍 Słownik i źródła rozszerzenia
+
+**Ekspozycja** – rzeczywisty kontakt organizmu z czynnikiem; nie wynika automatycznie z zapisu planu. **Odpowiedź** – obserwowany wynik układu, którego przyczyna wymaga odpowiedniego wyjaśnienia. **Pochodzenie wyniku** – identyfikator, moment, metoda i źródło. **Wersja** – stan dokumentacji danego wyniku, odrębny od kolejnej obserwacji. **Nieustalone** – informacja niewystarczająca do potwierdzenia danej wielkości.
+
+Źródła sprawdzono 25.12.2026. Nie odtwarzano nagrań, nie kopiowano treści ani instrukcji testów. 
+
+- N1. Endocrine Society, [Diagnosis of Cushing’s Syndrome](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/), 2008, EN, wytyczna profesjonalna o ograniczeniach interpretacji.
+- N2. ESE/ENSAT, [Clinical practice guidelines on the management of adrenal incidentalomas](https://academic.oup.com/ejendo/article/189/1/G1/7198474), 2023, EN. Kontekst oceny hormonalnej.
+- N3. [Simultaneous assay of cortisol and dexamethasone improved diagnostic accuracy of the dexamethasone suppression test](https://pubmed.ncbi.nlm.nih.gov/28298353/), 2017, EN, badanie pierwotne. Przykład dodatkowego oznaczenia, nie źródło progów dla gry.
+- N4. [Dexamethasone suppression test: development of a method for simultaneous determination of cortisol and dexamethasone in human plasma](https://pubmed.ncbi.nlm.nih.gov/22247524/), 2012, EN, badanie pierwotne dotyczące metody analitycznej; bez wykonywania techniki.
+- N5. PL, PTE, [Streszczenia wybranych wykładów 30. kursu PTE](https://www.ptendo.org.pl/upl/browser/files/KonferencjeSympozjaSzkolenia/streszczenia%20wybranych%20wyk%C5%82ad%C3%B3w%2030%20kursu%20PTE.pdf#page=38), PL, część poświęcona guzom nadnerczy. Materiał konferencyjny, nie niezależna wytyczna.
+- N6. CZ, NZIP, [Cushingův syndrom](https://www.nzip.cz/zdroj/111-cushinguv-syndrom), CS. Narodowa biblioteka medyczna – zestaw materiałów.
+- N7. SK, Ministerstwo Zdrowia, [Cushingova choroba a syndróm](https://health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2FSDTP%2Fstandardy%2F15-11-2022%2F3_1-Endokrinologia_Cushingova-choroba_syndrom.pdf=), 2022, SK. Dokument z kontekstem sprzężenia zwrotnego; nie przeprowadzamy wymienionych badań.
+- N8. RU, MSD, [Синдром Кушинга](https://www.msdmanuals.com/ru/home/гормональные-и-метаболические-расстройства/заболевания-надпочечников/синдром-кушинга), RU. Terminologia dla odbiorcy publicznego.
+- N9. ZH, Mayo Clinic, [库欣综合征 – 诊断与治疗](https://www.mayoclinic.org/zh-hans/diseases-conditions/cushing-syndrome/diagnosis-treatment/drc-20351314), ZH, instytucjonalna edukacja o konieczności szerszej oceny. Nie wykorzystujemy opisów procedur.
+- N10. Australia, Healthdirect, [Cushing's syndrome](https://www.healthdirect.gov.au/conditions/hormonal-diseases/cushings-syndrome), EN. Informacja publiczna o podobieństwie objawów do innych stanów.
+- N11. PL, Centrum e-Zdrowia, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL. Polska organizacja pomocy w nagłym zagrożeniu.
+- N12. European Society of Endocrinology, [European guidelines on adrenal incidentaloma at the AME Congress – YouTube](https://www.youtube.com/watch?v=Q64Sc_eiluE), 2023, EN. Publiczny materiał z udziałem towarzystwa; sprawdzono tytuł, wydawcę i opis. Porównaj przekaz konferencyjny z dokumentem N2; nie odtwarzano filmu i nie wykonywano omawianych procedur.
+
+Materiał do niezależnej recenzji klinicznej i dydaktycznej; importu Moodle nie wykonywano.
+
 ### 3.6. Wolny kortyzol w dobowej zbiórce moczu
 
 Wynik odzwierciedla wydalanie wolnego kortyzolu w ciągu doby. Należy ocenić kompletność zbiórki, objętość moczu i czynność nerek. Przy zmniejszonej filtracji kłębuszkowej wynik może być fałszywie niski. Wahania wydzielania kortyzolu sprawiają, że pojedyncza zbiórka nie zawsze jest wystarczająca.
