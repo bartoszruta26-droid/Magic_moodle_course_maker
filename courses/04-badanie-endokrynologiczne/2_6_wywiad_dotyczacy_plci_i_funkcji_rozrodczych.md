@@ -265,6 +265,120 @@ Klasyfikacja jest narzędziem porządkującym, a nie rozpoznaniem stawianym wył
 - objawy niedokrwistości, takie jak duszność wysiłkowa, kołatanie serca, osłabienie i zawroty głowy;
 - obfite krwawienia od menarche, krwawienia po zabiegach i rodzinne skłonności do krwawień.
 
+#### 8.4.1. 📒 Obfitość krwawień, liczba użytych produktów i codzienne funkcjonowanie — trzy odrębne informacje
+
+**Cel praktyczny:** uczestnik potrafi zebrać i zapisać wywiad dotyczący zgłaszanej obfitości krwawień w sposób zrozumiały, wrażliwy na prywatność i nieupraszczający odpowiedzi do liczby wkładek lub innych produktów. Oddziela czas trwania, liczbę dni obserwacji, podawany powód wymiany produktu oraz wpływ na życie. Rozpoznaje, kiedy pozornie ilościowy zapis nie pozwala obliczyć rzeczywistej utraty krwi. Czas przewidywany: 55–70 minut.
+
+**Bezpieczeństwo i prywatność:** wszystkie poniższe zapisy są fikcyjne. Wystarczą papierowe karty lub tekstowa tabela. Nie prosimy uczestników o własne informacje intymne, nie zbieramy zdjęć ani produktów higienicznych, nie używamy płynów biologicznych i nie wykonujemy badania. Nie wyznaczamy u osoby rzeczywistej utraty krwi, rozpoznania ani leczenia. W razie nagłego znacznego krwawienia, omdlenia lub gwałtownego pogorszenia potrzebna jest pilna pomoc medyczna; nie należy opóźniać jej wypełnianiem dziennika. Ćwiczenie dokumentacyjne nie jest narzędziem triage.
+
+##### A. Co oznacza zgłaszana obfitość?
+
+W wywiadzie endokrynologicznym pytania o krwawienia mogą dostarczyć informacji o zmianach rytmu i przebiegu funkcji rozrodczych oraz o ogólnym stanie zdrowia. Niektóre zaburzenia związane z osią hormonalną mogą towarzyszyć zmianom cyklu, ale nie każda zmiana ma przyczynę hormonalną. Istotne są także mechanizmy anatomiczne, związane z krzepnięciem, oddziaływaniem stosowanych preparatów i inne. Dobrze przeprowadzony wywiad zachowuje opis problemu, nie przypisując od razu przyczyny.
+
+Wytyczne NICE NG88 wskazują, że obfite krwawienia miesiączkowe — heavy menstrual bleeding (HMB) — mają znaczenie z uwagi na ich oddziaływanie na jakość życia. Informacja o pracy, nauce, odpoczynku, aktywności, relacjach i poczuciu bezpieczeństwa jest zatem ważnym elementem wywiadu, a nie jedynie dodatkiem do liczby mililitrów. System FIGO pozwala rozdzielać opis wzorca krwawień od klasyfikacji przyczyn. Jednostkowe zgłoszenie dotyczące obfitości nie dowodzi określonej etiologii ani obecności lub braku owulacji.
+
+W literaturze badawczej wykorzystuje się czasem ilościowe miary utraty krwi. Jednak osoba zgłaszająca trudności nie musi podać liczby mililitrów, aby jej relacja o ograniczeniu funkcjonowania została potraktowana poważnie. Liczba wyjść do toalety, rodzaj stosowanych środków, przeciekanie, skrzepy i konieczność zmiany planów mogą wzbogacić opis. Nie są one wzajemnie wymienne. Nawet przy takiej samej liczbie dni występują różne wzorce trudności i odmienny wpływ na życie.
+
+Dobra rozmowa wyróżnia co najmniej trzy wymiary: czas krwawienia, relację na temat nasilenia i zmian środków higienicznych oraz wpływ na funkcjonowanie. Ponadto odrębnie zapisuje okoliczności i towarzyszące objawy, których nie wolno przesłonić średnią liczbą zużytych produktów. Odpowiedź „nie pamiętam” oznacza brak dokładnej informacji, a nie potwierdzenie, że zdarzenie nie wystąpiło.
+
+##### B. Dlaczego liczba produktów nie jest miarą objętości
+
+Wyobraź sobie dwa czysto papierowe modele: U i V. Użyto w obu modelach po sześć fikcyjnych środków pomocniczych, ale nie wiemy, czy miały tę samą chłonność, w jakim stopniu wykorzystano ich pojemność i dlaczego nastąpiła wymiana. Z liczby sześć nie można obliczyć żadnej objętości bez wprowadzenia nieuzasadnionych założeń.
+
+W praktyce różne typy i warianty produktów mają odmienne właściwości, a osoby mogą wymieniać produkt z powodu pełnego lub częściowego wykorzystania, zapewnienia komfortu, higieny, dostępności toalety, organizacji pracy albo z innych powodów. X i Y mogą używać różnej liczby produktów przy podobnej utracie płynu albo takiej samej liczby produktów przy różnych objętościach. Zmiana produktu między obserwacjami dodatkowo utrudnia porównanie. Nawet pojemność opisana przez producenta nie oznacza ilości rzeczywiście zgromadzonej podczas używania.
+
+W badaniu DeLoughery i współautorów analizowano laboratoryjnie pojemność różnych nowoczesnych produktów menstruacyjnych. Stwierdzono znaczną zmienność pomiędzy typami i pojedynczymi wyrobami. Było to badanie laboratoryjnych właściwości produktów, nie ustalenie objętości krwawienia u każdej osoby stosującej dany produkt. Z wyników nie wynika prosta tabela umożliwiająca przemnożenie liczby produktów w dzienniku przez jedną objętość. Nie opracowujemy takiego przelicznika ani nie odtwarzamy procedury laboratoryjnej.
+
+Istnieją specjalistyczne narzędzia, np. obrazowe skale oceny nasilenia krwawień, określane skrótem PBAC. Uwzględniają one w różny sposób liczbę produktów oraz stopień ich wykorzystania. Wynik skali zależy od zastosowanej wersji i walidacji. Badania Highama i współautorów (1990) oraz późniejsze badanie walidacyjne (2000) pokazują, że właściwości związane z szacowaniem utraty krwi mogą różnić się zależnie od narzędzia i populacji. Nie można nadawać przypadkowym symbolom z własnego notesu znaczenia walidowanego wyniku ani przepisywać wyniku skali jako mililitrów bez podstaw metodycznych.
+
+Karty w tym rozdziale są prostymi autorskimi formularzami opisu. Nie są PBAC, nie zawierają odwzorowanych ilustracji tego narzędzia, nie mają klinicznej punktacji ani wartości odcięcia. Ich przeznaczeniem jest nauka rozróżniania faktów, relacji i niedostępnych informacji.
+
+##### C. 🗣️ Rozmowa wrażliwa na prywatność i okoliczności
+
+Zaczynamy od poinformowania o celu rozmowy, uzyskania zgody na poruszanie tematu i zapewnienia możliwości odmowy odpowiedzi. Osoba może posługiwać się preferowanymi określeniami; nie należy zakładać płci, historii ciąż ani doświadczeń seksualnych na podstawie wyglądu lub pojedynczego objawu. Pytanie otwarte „Co zmieniło się w przebiegu krwawień i jak wpływa to na codzienne życie?” pozwala uchwycić najważniejszą dla rozmówcy trudność.
+
+Dopiero po tym można doprecyzować zakres obserwacji: kiedy zaczęła się zmiana, ile dni jest opisanych, czy były dni nieudokumentowane, czy pojawiało się krwawienie poza opisywanym okresem. W odniesieniu do produktów pytamy neutralnie o ich typ, zmianę rodzaju i powód wymiany, jeżeli osoba chce o tym powiedzieć. Nie trzeba poznawać marek, wykorzystywać zdjęć ani oczekiwać od osoby przeprowadzenia pomiarów. Jeżeli nie podała informacji o stopniu nasycenia, zapisujemy brak tej informacji.
+
+Pytanie o codzienne funkcjonowanie powinno dotyczyć tego, co rozmówca sam uważa za istotne: odpoczynku, możliwości udziału w zajęciach, skupienia, aktywności, wyjazdów czy opieki nad bliskimi. Nie każde odwołane wydarzenie wynika bezpośrednio z krwawienia; przy opisie przyczyny używamy słów „według relacji osoby”. Trudności emocjonalne i finansowe związane ze środkami higienicznymi są informacją o kontekście, a nie skalą objętości krwi.
+
+W przypadku danych alarmowych nie kontynuujemy rutynowego papierowego ćwiczenia w realnej sytuacji. Przykładowo gwałtowny silny ból, omdlenie albo znaczne pogorszenie w trakcie krwawienia wymagają pilnej profesjonalnej oceny. Nie próbujemy wykluczyć zagrożenia na podstawie liczby produktów. Zagadnienie powiązań z ciążą, połogiem lub krwawieniem po menopauzie wymaga odrębnego kontekstu klinicznego i nie powinno być automatycznie zapisane jako miesiączka.
+
+##### D. 🗺️ Diagram organizacji informacji
+
+```mermaid
+flowchart TD
+A["Zgoda i bezpieczna rozmowa"] --> B["Opis dni i czasu"]
+A --> C["Opis produktów i powodów wymiany"]
+A --> D["Wpływ na funkcjonowanie"]
+B --> E["Oddziel obserwację i brak informacji"]
+C --> E
+D --> E
+E --> F["Nie przelicz liczby produktów na mililitry"]
+F --> G["Zapisz zakres, źródło i objawy alarmowe"]
+G --> H["Przekaz bez samodzielnego rozpoznania"]
+```
+
+**Tekst alternatywny:** zacznij od zgody i bezpiecznej rozmowy. Opisz oddzielnie dni i czas, rodzaj produktów i powody wymiany oraz wpływ na życie. Z zapisów oddziel to, co zaobserwowano lub zgłoszono, od informacji brakującej. Nie zamieniaj liczby produktów w objętość. Zapisz zakres, źródło danych i objawy alarmowe; przekaż informację bez samodzielnego stawiania rozpoznania.
+
+##### E. 🧮 Przykład rozwiązany krok po kroku
+
+Dziennik P jest całkowicie fikcyjny, obejmuje sześć kolejnych dat w nieznanym kontekście klinicznym. Zapis „B” oznacza zgłoszone krwawienie, „N” brak krwawienia zgłoszony w danym dniu, a „?” brak zapisu. Nie jest to skala nasilenia.
+
+| Dzień | Status | Liczba wymian/obsług produktu | Opis powodu | Wpływ na życie zgodnie z fikcyjną relacją |
+|---|---|---:|---|---|
+| 1 | B | 4 | komfort i pełność, bez rozdzielenia | przerwana podróż |
+| 2 | B | 3 | nieustalony | sen przerywany |
+| 3 | ? | brak | brak | brak informacji |
+| 4 | B | 2 | higiena | bez odnotowanego ograniczenia |
+| 5 | B | 1 | powód nieustalony | odwołano zajęcia |
+| 6 | N | nie dotyczy | nie dotyczy | bez zgłoszenia |
+
+Krok 1. Jest sześć zaplanowanych dni obserwacji i pięć dni z zapisem statusu. Cztery udokumentowane dni B, jeden dzień N, jeden nieustalony. Nie wolno stwierdzić, że krwawienie trwało nieprzerwanie cztery lub pięć dni: pomiędzy dniami 2 i 4 istnieje luka obserwacji. Można powiedzieć, że w tym oknie udokumentowano co najmniej cztery dni zgłoszonego krwawienia.
+
+Krok 2. Suma znanych wymian/obsług wynosi 4+3+2+1=10. Nie wiemy, ile było ich w dniu 3. Zapisuję „10 w czterech dniach z podaną liczbą”, zamiast „10 w całym epizodzie”. Nie oszacuję mililitrów, ponieważ nie ma informacji o rodzaju, pojemności i wykorzystaniu produktów ani innych stratach płynu.
+
+Krok 3. Zidentyfikuj zgłoszone trudności: przerwana podróż, przerywany sen oraz odwołane zajęcia. To trzy opisane zdarzenia w trzech różnych dniach, nie zwalidowany wynik jakości życia „3”. W dniu 4 brak odnotowanego ograniczenia nie jest tym samym co potwierdzenie braku wpływu. Dzień 3 nie daje informacji o funkcjonowaniu.
+
+Krok 4. Przykładowa notatka: „W sześciodniowym oknie P znany status pięciu dni; cztery zgłoszone dni krwawienia i jeden dzień bez krwawienia. Brak zapisu dnia 3. Znanych 10 wymian/obsług w czterech dniach, bez podstaw do oszacowania objętości; odnotowano zakłócenia podróży i snu oraz odwołanie zajęć zgodnie z relacją. Przebieg całego epizodu i etiologia nieustalone”. Nic w tych obliczeniach nie wskazuje na określony poziom hormonów ani przyczynę krwawienia.
+
+##### F. ✍️ Praktyka samodzielna
+
+1. **Dwa modele.** R i S mają po sześć zapisanych wymian produktu w dwóch dniach. W R wykorzystywano jeden typ, w S zmieniano typ. W R notowano częste zmiany dla komfortu, w S przyczyny nie zapisano. Wymień dwa powody, dla których nie można uznać objętości krwawienia za jednakową. Co rzeczywiście jest równe?
+2. **Luki.** W karcie T dla siedmiu kolejnych dni statusy to B, B, ?, B, N, ?, N. Liczby wymian dla dni B to 3, 5 i 4. Podaj liczbę dni ze znanym statusem, liczbę B i N, sumę znanych wymian oraz ograniczenie dotyczące ciągłości krwawienia.
+3. **Zgłaszany wpływ.** W karcie U liczba wymian jest nieznana; zapisano trudności ze snem i niemożność udziału w jednym wydarzeniu. W karcie V znanych jest osiem wymian, ale nie pytano o funkcjonowanie. Wyjaśnij, dlaczego nie wolno ocenić, że V ma większą zgłaszaną uciążliwość. Ułóż dwa pytania neutralne, które pozwoliłyby doprecyzować opis na modelu papierowym.
+4. **Komunikacja.** Fikcyjna karta W zawiera zdanie „12 podpasek, na pewno zaburzenie hormonalne”. Napisz poprawiony zapis zachowujący informację o liczbie produktów, brak okresu obserwacji i stopnia wykorzystania oraz brak ustalonej przyczyny. Nie dopisuj klinicznej diagnozy, leczenia ani nowych wyników.
+
+##### G. ✅ Klucz odpowiedzi i kryteria
+
+R/S: równa jest liczba zapisanych wymian w dwóch dniach. Niezależnie od ewentualnych innych czynników różnią się dokumentacja rodzaju produktu i przyczyny wymiany. Nie ustalono rzeczywistego stopnia wykorzystania ani rzeczywistej objętości utraty krwi.
+
+T: pięć dni ze znanym statusem, B=3, N=2, dwa dni nieudokumentowane. Suma znanych wymian 3+5+4=12. Brakujące dni nie pozwalają ustalić ciągłości i pełnego czasu trwania.
+
+U/V: dane dotyczą odmiennych wymiarów opisu. U przekazuje wpływ na funkcjonowanie mimo nieznanej liczby wymian, V liczbę wymian mimo braku informacji o codziennych trudnościach. Pytania: „Co zmieniło się w codziennym funkcjonowaniu w opisywanym okresie?” oraz „Czy można określić typ produktu i powody wymian, jeśli te informacje są dostępne?”. Nie trzeba naciskać na odpowiedź.
+
+W: „Według karty W odnotowano 12 użytych podpasek, bez opisanego okresu obserwacji, stopnia wykorzystania i powodów wymiany. Nie ma podstaw do obliczenia objętości ani do ustalenia przyczyny hormonalnej. Informacja wymaga kontekstu w ramach profesjonalnej oceny”. Nie należy zmieniać statusu nieustalonego na negatywny.
+
+| Kryterium | Punkty |
+|---|---:|
+| R/S: oddzielenie równej liczby od niezależnych parametrów | 0–2 |
+| T: prawidłowe mianowniki i jawne luki obserwacji | 0–2 |
+| U/V: rozróżnienie wymiarów oraz neutralne pytania | 0–2 |
+| W: poprawny zapis danych, braków i zakresu interpretacji | 0–2 |
+
+Za komplet poprawnych elementów przyznaj 2 punkty, za częściowo poprawne z zachowaniem bezpieczeństwa 1, za brak lub zasadniczy błąd 0. Wynik 7–8 wskazuje opanowanie celu ćwiczenia, 5–6 wymaga informacji zwrotnej, niższy ponownego przejścia przez nową fikcyjną kartę. Wymuszenie ujawnienia prywatnej informacji albo postawienie rozpoznania na podstawie liczby produktów wymaga korekty niezależnie od arytmetyki. To rubryka nauczania, nie ustawienia ocen Moodle ani skala kliniczna.
+
+##### H. 📚 Słownik i źródła
+
+**HMB** — obfite krwawienie miesiączkowe oceniane z uwzględnieniem wpływu na życie. **Wzorzec krwawienia** — opis czasu, częstości i innych cech zgłaszanych zdarzeń. **Wymiana produktu** — czynność organizacyjna, nie jednostka objętości. **PBAC** — grupa obrazowych narzędzi oceny, wymagających właściwej wersji i interpretacji. **Nieudokumentowane** — brak określonej informacji. **Wpływ na funkcjonowanie** — zgłaszane konsekwencje w życiu codziennym. Zapamiętaj: można uznać relację o trudności za istotną, nie przypisując jej niewykazanej objętości i etiologii.
+
+- [NICE NG88, Heavy menstrual bleeding: assessment and management](https://www.nice.org.uk/guidance/ng88/chapter/recommendations), Wielka Brytania, 2018 z aktualizacjami, angielski: istotność jakości życia i wywiadu. [Contemporary evaluation of women and girls with abnormal uterine bleeding: FIGO Systems 1 and 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC10952771/), międzynarodowe opracowanie 2023, angielski: klasyfikacja opisu i przyczyn.
+- [DeLoughery i wsp., Red blood cell capacity of modern menstrual products](https://pubmed.ncbi.nlm.nih.gov/37550075/), USA, 2024, angielski: badanie pierwotne zmienności właściwości produktów. [Higham i wsp., Assessment of menstrual blood loss using a pictorial chart](https://pubmed.ncbi.nlm.nih.gov/2400752/), 1990; [późniejsze badanie walidacyjne](https://pubmed.ncbi.nlm.nih.gov/10740326/), 2000, angielski: przykłady niejednakowych właściwości różnych ocen; nie kopiujemy skali.
+- [NFZ, Endometrioza to nie urok kobiecości](https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/endometrioza-to-nie-urok-kobiecosci-to-choroba%2C8825.html), Polska, 2025, polski, edukacja o nienormalizowaniu dolegliwości; nie służy do przypisywania przyczyn modelowym kartom. [NZIP, Poruchy menstruačního cyklu](https://www.nzip.cz/clanek/404-poruchy-menstruacniho-cyklu), Republika Czeska, czeski, aktualny opis dziennika; [Beijing University Third Hospital, 月经不调？这些情况需要就医！](https://puh3.net.cn/info/4651/100821.htm), Chiny, chiński, ok. 2023, publiczna edukacja o wpływie zaburzeń na życie.
+- [NHS, Heavy periods: Signs and treatment](https://www.youtube.com/watch?v=sogxysm5hWE), Wielka Brytania, angielski, około 2025, film instytucjonalny: znaczenie zgłaszanych trudności. [Children's Hospital of Philadelphia OPEN, Heavy Menstrual Bleeding](https://open.chop.edu/courses/heavy-menstrual-bleeding/), USA, angielski, około 2021, szkolenie w kontekście wieku nastoletniego; wyłącznie do nauki zakresu wywiadu, bez przenoszenia omawianych czynności klinicznych.
+
+Opisy linków i dostępne strony sprawdzono 25.12.2026; nagrań nie odtwarzano. Nie potwierdzono tematycznie równoważnych otwartych nagrań rosyjskojęzycznych lub słowackich, więc nie podano przypuszczalnych odnośników. Żadne rzeczywiste dane intymne, nagrania, fotografie produktów i zastrzeżone tabele testów nie zostały wykorzystane.
+
+
 ### 8.5. Pytania dotyczące bólu miesiączkowego i bólu miednicy
 
 Należy ustalić:
