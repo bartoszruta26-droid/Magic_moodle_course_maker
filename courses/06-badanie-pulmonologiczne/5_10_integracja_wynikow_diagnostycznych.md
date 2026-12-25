@@ -247,3 +247,105 @@ Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Nie odtwar
 
 Porządkowanie wyników diagnostycznych wymaga przede wszystkim ustalenia, co zostało rzeczywiście zaobserwowane, skąd pochodzi informacja i czy drugi wynik wnosi nową wiedzę. Kopia dokumentu, druga ocena tego samego obrazu, powtórzenie pomiaru oraz inny rodzaj badania to odrębne sytuacje. Znajomość czułości i swoistości pojedynczych testów nie oznacza jeszcze znajomości ich wspólnego zachowania. Poprawne rachunki na kartach szkoleniowych pomagają zrozumieć ryzyko wielokrotnego liczenia tej samej informacji. W rzeczywistej opiece wnioskowanie wymaga wiarygodnych danych i oceny wykwalifikowanego zespołu. Nie uzupełniaj wątpliwości niezweryfikowanym szacunkiem, nie opóźniaj właściwego przekazania informacji w sytuacji ciężkiego pogorszenia i nie formułuj rozpoznania z ćwiczenia arytmetycznego.
 
+## 11. 🔍 Pracownia integracji: częściowa weryfikacja informacji i widoczność brakujących kart
+
+### Cel i zakres
+
+W tej pracowni uczestnik uczy się rozpoznać, kiedy część raportów ma dostępne dodatkowe odniesienie, a dla pozostałych takiego odniesienia nie ma. Potrafi rozdzielić zgodność w podzbiorze od zgodności całego zaplanowanego zbioru, policzyć udział zweryfikowanych pozycji w każdej kategorii i wskazać logiczne granice tego, co wiadomo przy brakujących wpisach. To osobne zagadnienie względem rozdziału 10, który dotyczył zależności między wynikami. Tutaj nawet dwa porównywalne źródła mogą być odrębne, a mimo to porównanie dostępnych danych nie reprezentuje pełnego zakresu dokumentacji.
+
+Wszystkie liczby odnoszą się wyłącznie do fikcyjnego papierowego katalogu ilustracji. Symbole X, Y, Z oznaczają rodzaje oznaczeń katalogowych, a nie wyniki badań, stany zdrowia lub drobnoustroje. Nie pobieramy próbek, nie interpretujemy obrazów, nie wykonujemy procedur układu oddechowego, nie szacujemy ryzyka choroby i nie dobieramy badań. W realnej opiece nagłe ciężkie pogorszenie ma pierwszeństwo przed uzupełnianiem danych: należy natychmiast uzyskać pomoc, w Polsce 112 lub 999. Model nie jest algorytmem diagnostycznym ani instrukcją weryfikowania jakiegokolwiek badania na człowieku.
+
+### 🧠 Dlaczego warto rozdzielać pełny zbiór i podzbiór dostępny?
+
+W pracach oceniających dokładność metod diagnostycznych ważne jest zdefiniowanie, kto i w jakich warunkach został objęty ocenianym badaniem, jakie odniesienie zastosowano oraz dlaczego pewnych zapisów brakuje. Standard sprawozdawczy STARD 2015 zwraca uwagę na opis przepływu uczestników, wyników niejednoznacznych i przypadków bez pełnego odniesienia [A,B]. Niepełna weryfikacja może prowadzić do systematycznej różnicy między tym, co opisano w analizie, i tym, co wystąpiłoby w całym przewidzianym zakresie. Sam wynik dotyczący dostępnego podzbioru może być poprawny arytmetycznie, lecz nie wolno utożsamiać go z wynikiem dla wszystkich.
+
+Rozróżnienie jest ważne także przy porządkowaniu raportów pulmonologicznych. W teczce mogą znajdować się dokumenty dotyczące różnych pytań oraz wyniki, które mają zostać jeszcze autoryzowane lub wyjaśnione. Uczestnika interesuje, czy każdy wpis ma potwierdzony status i czy braki zostały opisane, a nie stworzenie za specjalistę własnej strategii diagnostycznej. Istotna jest wiarygodna komunikacja niepełnego zestawu oraz zachowanie odpowiedzialności właściwych osób [1,C]. Rzeczywista ocena kliniczna wymaga kompetencji, procedur i kontekstu.
+
+| Pojęcie | Pytanie do papierowego katalogu | Czego nie wolno utożsamiać |
+|---|---|---|
+| Zbiór przewidziany | Ile kart obejmuje ustalony zakres? | Zbiór wszystkich kart nie jest zbiorem kart z pełnymi wpisami. |
+| Weryfikacja odniesienia | Czy karta zawiera odrębny, potwierdzony wpis w kolumnie odniesienia? | Brak odniesienia nie jest innym oznaczeniem. |
+| Zgodność potwierdzona | Dla ilu kompletnych par oba oznaczenia są takie same? | Nie jest automatycznie zgodnością całego zbioru. |
+| Rozbieżność potwierdzona | Ile kompletnych par ma odmienną kategorię? | Nie obejmuje wszystkich brakujących kart. |
+| Wynik niejednoznaczny | Czy źródło jawnie określa status jako nierozstrzygnięty? | Nie jest tym samym co brak dokumentu. |
+
+### 📚 Przykład rozwiązany: sto kart ilustracji
+
+Pracownia ma sto papierowych kart. Na każdej znajduje się pierwotne oznaczenie X lub Y. Zgodnie z umownym regulaminem odrębne odniesienie powinno być dostępne dla wszystkich, ale do chwili podsumowania część wpisów nie została zarejestrowana. Nie znamy przyczyn każdego braku; w zadaniu braku nie wolno zastępować własnym domysłem.
+
+| Pierwotne oznaczenie | Zgodne odniesienie | Odmienne odniesienie | Brak odniesienia | Razem |
+|---|---:|---:|---:|---:|
+| X | 36 | 4 | 10 | 50 |
+| Y | 18 | 2 | 30 | 50 |
+| Razem | 54 | 6 | 40 | 100 |
+
+W pierwszej kolejności obliczamy zakres dostępnej weryfikacji. Dla X jest to (36 + 4)/50 = 40/50 = 80%. Dla Y jest to (18 + 2)/50 = 20/50 = 40%. Zatem kolumna odniesienia jest znacznie częściej dostępna dla X. Łącznie dostępnych jest 60 ze 100 odniesień, czyli 60% kart. Nie należy rozpatrywać tej liczby jako miary jakości samego oznaczenia; opisuje ona wyłącznie kompletność w tym zadaniu.
+
+Wśród kompletnych par potwierdzono zgodność 54/60 = 90%. Wśród wszystkich stu kart potwierdzono zgodność 54/100 = 54%, potwierdzono rozbieżność 6/100 = 6%, a dla 40/100 = 40% pozostaje nieznany status. To nie jest brakujący czterdziestoprocentowy zakres „błędów”, bo nie mamy informacji, jaki byłby wynik tych porównań.
+
+Możemy określić granice zgodności dla pełnego zbioru, zakładając w modelu, że każda brakująca karta po wyjaśnieniu należałaby do jednej z dwóch kategorii: zgodna albo odmienna. Gdyby wszystkie czterdzieści brakujących kart miało odmienne odniesienie, zgodnych byłoby 54 ze 100. Gdyby wszystkie miały zgodne odniesienie, zgodnych byłoby 94 ze 100. Stąd logiczny zakres zgodności wynosi 54–94%. Nie jest to statystyczny przedział ufności ani ocena prawdopodobieństwa konkretnej wartości. Nie ma podstaw do uznania środka tego zakresu za najbardziej wiarygodną liczbę.
+
+Podzbiór kart X jest liczniejszy w zbiorze dostępnych odniesień niż Y. W tym prostym przykładzie zgodność w obu zweryfikowanych kategoriach jest identyczna: w X 36/40 = 90%, w Y 18/20 = 90%. Nie oznacza to, że także niezweryfikowane podzbiory miałyby taką samą zgodność. Nie znamy ich wartości ani mechanizmu braku. Gdyby dostępność odniesienia zależała od cechy związanej z wynikiem, dostępny podzbiór mógłby różnić się od całego zbioru.
+
+Nie wolno na tej podstawie wyciągać wniosków o skuteczności rzeczywistej metody klinicznej. W badaniach nad dokładnością diagnostyczną istnieją odrębne miary, m.in. czułość i swoistość, z konkretnymi mianownikami i odniesieniem do stanu docelowego. W naszej tabeli liczymy zwykłą zgodność dwóch papierowych oznaczeń. Nie oszacowano żadnej rzeczywistej cechy diagnostycznej; nawet poprawna zgodność w każdym kompletnym zapisie nie dowodzi trafności klinicznej.
+
+Przykładowy wpis organizacyjny: „Dostępne odniesienia mają 60/100 kart, przy różnym pokryciu kategorii X i Y. Wśród 60 kompletnych par potwierdzono 54 zgodne oznaczenia. Dla 40 kart bez odniesienia zgodność pozostaje nieustalona. Wynik 90% odnosi się wyłącznie do kompletnych par”. Taki zapis pozostawia czytelnikowi wiedzę o mianownikach i brakach.
+
+### 🔎 Drugi przykład: brak wpisu a jawna niejednoznaczność
+
+W innym fikcyjnym katalogu odniesienia są oznaczane jako zgodne, odmienne lub nierozstrzygnięte. Część formularzy może natomiast w ogóle nie zawierać wpisu. Przyjmijmy, że z 20 kart sześć ma zgodne odniesienie, cztery odmienne, pięć ma odniesienie wprost oznaczone jako nierozstrzygnięte, a pięć nie ma wpisu.
+
+Liczba kart z jakąkolwiek udokumentowaną odpowiedzią to 15/20. Liczba kart z jednoznacznym odniesieniem to 10/20. Zgodnych jest sześć z dziesięciu jednoznacznych par, czyli 60%. Względem wszystkich 20 kart sześć ma potwierdzoną zgodność (30%), cztery potwierdzoną rozbieżność (20%), pięć jawnie nierozstrzygnięty status (25%), pięć brak wpisu (25%). Nierozstrzygnięcie ma w dokumentacji inną treść niż brak: pierwsze stanowi przypisaną kategorię, drugie mówi o niedostępności informacji. Nie wolno ich automatycznie włączyć do kategorii odmiennych.
+
+Przy tym scenariuszu nie wyznaczamy prostej granicy pełnej zgodności przez automatyczne przypisywanie wszystkich nierozstrzygniętych kart do jednej z dwóch kategorii. Nie ustalono, czy nierozstrzygnięcie jest stanem, który ma pozostać odrębną kategorią końcową, czy jest możliwy późniejszy jednoznaczny wynik. To przykład konieczności jawnego wskazania zasad analizy, zamiast mechanicznego powielania rachunków. W realnym badaniu odpowiedni sposób przedstawiania i analizowania takich wyników podlega metodologicznej ocenie [B].
+
+### 🗺️ Diagram autorski — przepływ kart i zakres rachunku
+
+~~~mermaid
+flowchart TD
+    A["Sto fikcyjnych kart z oznaczeniem"] --> B["Sprawdź, czy istnieje potwierdzony wpis odniesienia"]
+    B --> C["Sześćdziesiąt kompletnych par"]
+    B --> D["Czterdzieści bez odniesienia"]
+    C --> E["Pięćdziesiąt cztery zgodne"]
+    C --> F["Sześć odmiennych"]
+    E --> G["Zgodność w kompletnych parach: 54 na 60"]
+    F --> G
+    D --> H["Nieustalony status: 40 na 100"]
+    G --> I["Raportuj zakresy oddzielnie"]
+    H --> I
+~~~
+
+Alternatywa tekstowa: ze stu kart sześćdziesiąt ma kompletne pary; 54 są zgodne, sześć odmienne. Czterdzieści kart nie ma odniesienia, dlatego ich status pozostaje nieznany. Raportuje się osobno zgodność 54/60 i 40/100 kart z nieustalonym porównaniem. Diagram nie przedstawia klinicznego procesu diagnostycznego.
+
+### ✍️ Cztery zadania indywidualne
+
+**Zadanie A — dwa różne pokrycia.** W zestawie 80 kart oznaczenie X ma 40 kart, z czego 24 zgodne, sześć odmienne i dziesięć bez odniesienia. Oznaczenie Y ma 40 kart, z czego osiem zgodnych, dwie odmienne i trzydzieści bez odniesienia. Oblicz pokrycie odniesieniem w X i Y, zgodność wśród wszystkich kompletnych par oraz udział potwierdzonych zgodnych, odmiennych i brakujących w pełnym zbiorze.
+
+**Zadanie B — logiczne granice.** Użyj danych z A i przyjmij jednoznaczną definicję dwóch końcowych kategorii, taką jak w przykładzie pierwszym. Oblicz możliwy minimalny i maksymalny udział zgodnych kart. Wyjaśnij różnicę między zakresem logicznym, wynikiem wśród kompletnych par oraz przedziałem ufności. Nie przypisuj konkretnego wyniku brakującym kartom.
+
+**Zadanie C — trzecia kategoria.** W zbiorze 30 kart odnotowano dziewięć zgodnych, sześć odmiennych, dziesięć nierozstrzygniętych według jawnej adnotacji oraz pięć bez wpisu. Oblicz pokrycie dowolną adnotacją, pokrycie jednoznacznym odniesieniem i zgodność wśród jednoznacznych par. Czy dwie ostatnie grupy można połączyć i nazwać „odmiennymi”? Uzasadnij.
+
+**Zadanie D — komunikat.** Autor plakatu twierdzi „Wszystkie oznaczenia są zgodne w 80%, ponieważ taki wynik widnieje w tabeli A”. Przeredaguj komunikat w czterech zdaniach, podając liczby kompletnych par i braków, właściwy odsetek i różne pokrycie X/Y. Wskaż pytanie do osoby odpowiedzialnej za weryfikację dokumentów, bez proponowania badań lub decyzji klinicznych.
+
+### ✅ Klucz i rubryka
+
+A: pokrycie X = 30/40 = 75%, Y = 10/40 = 25%. Kompletne pary: 40. Zgodne 32/40 = 80%. W pełnym zbiorze potwierdzone zgodne 32/80 = 40%, odmienne 8/80 = 10%, bez odniesienia 40/80 = 50%. Odsetki wszystkich kategorii sumują się do 100%.
+
+B: minimum 32/80 = 40%; maksimum (32 + 40)/80 = 90%. Są to granice wynikające z braków w modelu o dwóch końcowych kategoriach. Nie dowodzą, że rzeczywisty wynik pełnego zbioru przyjmuje ich środek ani żadną inną konkretną wartość. Wynik 80% dotyczy jedynie 40 kompletnych par.
+
+C: adnotacje dotyczą 25/30 ≈ 83,3% kart. Jednoznaczne odniesienia 15/30 = 50%. Zgodność 9/15 = 60% wśród jednoznacznych. Dziesięć nierozstrzygniętych i pięć brakujących wpisów to jakościowo odrębne kategorie, żadna nie potwierdza rozbieżności.
+
+D: „W tabeli A dostępne są odniesienia dla 40 z 80 kart. Wśród 40 kompletnych par odnotowano 32 zgodne, czyli 80%. Pokrycie X wynosi 75%, Y 25%, a status pozostałych 40 kart pozostaje nieustalony. Czy osoba odpowiedzialna za dokumentację może potwierdzić przyczyny braków oraz pełny zakres porównania?”. Takie zdania nie przypisują wynikom znaczenia klinicznego.
+
+Rubryka: po trzy punkty za poprawne mianowniki i udział kompletnych kart, poprawne granice logiczne, rozróżnienie nierozstrzygnięcia i braku oraz neutralne przekazanie z zachowaniem zakresu. Maksimum 12 punktów. Trzy punkty oznaczają kompletną odpowiedź, dwa drobną nieścisłość, jeden częściowe zrozumienie, zero brak realizacji. Wynik jest informacją formacyjną dotyczącą papierowego zadania, nie zmianą dotychczasowych zasad zaliczania ani uprawnieniem do diagnostyki.
+
+### Źródła uzupełniające
+
+- [A] Bossuyt i wsp., [STARD 2015: updated list of essential items for reporting diagnostic accuracy studies](https://www.bmj.com/lookup/doi/10.1136/bmj.h5527), BMJ 2015, międzynarodowy standard sprawozdawczy.
+- [B] Cohen i wsp., [STARD 2015 guidelines: explanation and elaboration](https://bmjopen.bmj.com/content/6/11/e012799), BMJ Open 2016, objaśnienia przepływu uczestników i raportowania braku odniesienia.
+- [C] AHRQ, USA, [Tools To Improve Diagnostic Safety](https://www.ahrq.gov/diagnostic-safety/tools/index.html), materiały o zarządzaniu informacją i domknięciu przekazu.
+- Pro EBP, Akademia Wychowania Fizycznego, Polska, [Referencyjny test standardowy](https://pro-ebp.awf-bp.edu.pl/glosariusz/reference-standard-test-gold-standard-reference-test-referencyjny-test-standardowy-zloty-standard-test-referencyjny/), polskojęzyczne objaśnienie pojęcia.
+- [What is a diagnostic test accuracy review?](https://www.youtube.com/watch?v=a0x2h6o3fxc), angielskojęzyczny publiczny materiał edukacyjny, około 2020 r. według metadanych. Do nauki rozróżniania celu i zakresu analizy, nie do samodzielnego zlecania badań; sprawdzono opis publiczny, pełnego filmu nie odtwarzano.
+
+Adresy i publiczne opisy sprawdzono 25.12.2026. Nie kopiowano materiałów ani nie potwierdzano praw do ich osadzania. Model jest autorski i wymaga niezależnej recenzji. Diagram zapisano w Mermaid z alternatywą tekstową, bez potwierdzenia renderowania po imporcie do Moodle.
+
