@@ -3796,7 +3796,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.16. Etyka informowania o rokowaniu
 - Plik: `63_16_etyka_informowania_o_rokowaniu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_16_etyka_informowania_o_rokowaniu.md)
 
 ### Rozdział 64. Namaszczenie chorych a bioetyka
 - Plik: `64_00_namaszczenie_chorych_a_bioetyka.md`
