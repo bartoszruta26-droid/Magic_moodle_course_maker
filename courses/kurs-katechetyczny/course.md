@@ -5426,7 +5426,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.2. Rozeznawanie owoców powołania
 - Plik: `99_02_rozeznawanie_owocow_powolania.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_02_rozeznawanie_owocow_powolania.md)
 
 #### 99.3. Formacja intelektualna
 - Plik: `99_03_formacja_intelektualna.md`
