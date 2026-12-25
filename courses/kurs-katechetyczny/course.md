@@ -3840,7 +3840,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 64.3. Terapia proporcjonalna i nieproporcjonalna
 - Plik: `64_03_terapia_proporcjonalna_i_nieproporcjonalna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](64_03_terapia_proporcjonalna_i_nieproporcjonalna.md)
 
 #### 64.4. Daremność terapeutyczna i opieka podstawowa
 - Plik: `64_04_daremnosc_terapeutyczna_i_opieka_podstawowa.md`
