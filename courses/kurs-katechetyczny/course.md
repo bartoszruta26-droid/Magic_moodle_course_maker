@@ -291,7 +291,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.3. Kościół jako Ciało Chrystusa
 - Plik: `05_03_kosciol_jako_cialo_chrystusa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_03_kosciol_jako_cialo_chrystusa.md)
 
 #### 5.4. Kościół jako świątynia Ducha Świętego
 - Plik: `05_04_kosciol_jako_swiatynia_ducha_swietego.md`
