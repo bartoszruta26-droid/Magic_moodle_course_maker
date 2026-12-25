@@ -2386,7 +2386,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.10. Wolność wyboru drogi życiowej
 - Plik: `41_10_wolnosc_wyboru_drogi_zyciowej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](41_10_wolnosc_wyboru_drogi_zyciowej.md)
 
 #### 41.11. Duchowość Kościoła Domowego jako środowisko rozeznawania
 - Plik: `41_11_duchowosc_kosciola_domowego_jako_srodowisko_rozeznawania.md`
