@@ -158,4 +158,7 @@ Punktacja formatywna: 2 punkty za kompletne rozwiązanie każdego zadania, 1 za 
 
 Odnośniki sprawdzono 25 grudnia 2026 r. Nie zweryfikowano w tej iteracji równie dobrze dopasowanych materiałów rosyjsko-, chińsko-, czesko- i słowackojęzycznych; nie zastępujemy ich anonimowymi nagraniami. Nie kopiujemy filmów ani ścieżek dźwiękowych. Wszystkie cytowane idee przedstawiono w autorskiej parafrazie. Materiał wymaga niezależnej recenzji historyczno-teologicznej i kontroli importu.
 
+
+- [Augustyn: rzecz, znak i uzasadnienie interpretacji](page-04-augustyn-znaki-i-interpretacja.md) — dodatkowa pracownia.
+
 **Przejdź do książki wielostronicowej, aby pogłębić lekturę historycznych modeli relacji wiary i rozumu.** 📖
