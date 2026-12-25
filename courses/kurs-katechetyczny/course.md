@@ -5920,7 +5920,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.6. Księga XII — Objawienia
 - Plik: `111_06_ksiega_xii_objawienia.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (604 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_06_ksiega_xii_objawienia.md)
 
 #### 111.7. Księga XIII — sakramenty
 - Plik: `111_07_ksiega_xiii_sakramenty.md`
