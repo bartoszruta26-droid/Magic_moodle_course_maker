@@ -2743,7 +2743,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.19. Anamneza i ofiarowanie
 - Plik: `46_19_anamneza_i_ofiarowanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_19_anamneza_i_ofiarowanie.md)
 
 #### 46.20. Doksologia końcowa
 - Plik: `46_20_doksologia_koncowa.md`
