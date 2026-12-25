@@ -75,6 +75,102 @@ Karta obserwacji powinna zawierać datę, rodzaj czynności, warunki pomiaru, u�
 
 Ocena: 0–2 pkt za sześć kryteriów: identyfikacja rozpoznania i stabilności, indywidualizacja celu, warunki pomiaru, tlenoterapia, oszczędzanie energii, bezpieczeństwo. Próg 10/12; błąd alarmowy wymaga ponownej symulacji.
 
+### 5.1. 📊 Warsztat oceny wyników rehabilitacji ILD: funkcja płuc, sprawność oraz jakość życia to różne domeny
+
+#### Cele i warunki bezpiecznej nauki
+
+Po tej lekcji uczestnik potrafi odróżnić wynik czynnościowy układu oddechowego, wykonanie zadania funkcjonalnego, zgłoszone ograniczenie objawowe oraz ocenę jakości życia. Rozpoznaje, że dwie miary mogą mieć przeciwny kierunek skali i nie powinny być sumowane bez zdefiniowanego, zweryfikowanego sposobu. Umie zapisać osobno porównywalne pary oraz brakujące lub nieporównywalne dane i przygotować krótki komunikat do zespołu. Rozwija to zagadnienie z przykładu C w części 5 i łączy monitorowanie z indywidualnymi celami opisanymi w części 3.
+
+Wszystkie karty są fikcyjne. Nie wykonujemy testów marszowych, spirometrii, pomiarów saturacji, wysiłku, prób oddechowych, wywiadów terapeutycznych ani jakichkolwiek badań osób. Używamy abstrakcyjnych jednostek i skal modelowych różniących się od prawdziwych narzędzi klinicznych. Nie ustalamy progów poprawy klinicznej, czasu i intensywności rehabilitacji, ustawień tlenu ani leków. Nie zastępujemy indywidualnej oceny fizjoterapeuty lub pulmonologa. W rzeczywistej opiece nagłe pogorszenie i objawy zagrożenia życia wymagają odpowiedniej pomocy, nie obliczania kart szkoleniowych. 
+
+#### 1. Teoria: mechanika oddechowa nie jest tożsama z codziennym funkcjonowaniem
+
+Śródmiąższowe choroby płuc obejmują zróżnicowane jednostki chorobowe. Ograniczenia funkcji oddechowej, objawy i uczestnictwo w życiu codziennym mogą się zmieniać w różnych kierunkach. FVC odnosi się do określonej objętości mierzonej w badaniu spirometrycznym, nie jest miarą jakości życia. Całkowita pojemność płuc TLC jest innym parametrem. Sama niska FVC nie pozwala potwierdzić restrykcji. Ocena struktury płuc, wymiany gazowej, tolerancji wysiłku i dolegliwości wymaga różnych danych, które mogą się wzajemnie uzupełniać. O przyczynie zmiany lub istotności klinicznej decyduje odpowiednia ocena, nie proste dodanie wskaźników.
+
+Wytyczne American Thoracic Society z 2023 r. [1,4] rekomendują rehabilitację pulmonologiczną u dorosłych osób z ILD. Rehabilitacja jest złożoną interwencją uwzględniającą indywidualny stan i potrzeby, a nie pojedynczą procedurą. W analizie dowodów ATS osobno uwzględniono m.in. wydolność wysiłkową, jakościowo różne wyniki związane z dusznością, jakość życia w kontekście zdrowia oraz inne wyniki. Przegląd systematyczny Cochrane z 2021 [5] również wskazuje prawdopodobne korzyści w zakresie sprawności, dolegliwości i jakości życia u osób z ILD, przy ograniczeniach jakości i zmienności danych. Nie jest to dowód, że każda osoba poprawi każdy parametr, ani że dany uczestnik będzie miał poprawę czynności płuc czy zatrzymanie postępu choroby. 
+
+Wspólny cel rehabilitacji może obejmować czynność istotną dla osoby, np. udział w rodzinnym spotkaniu. Miarą jego realizacji może być uczestnictwo w określonym działaniu, lecz ważne są także jego warunki, dostępne wsparcie, decyzje samej osoby i jej relacja o odczuciach. Osoba może czuć się lepiej podczas konkretnej czynności, mimo że fizjologiczny pomiar pozostaje podobny. Może również mieć lepszy wynik badania funkcjonalnego, ale narastający lęk lub niespełniony cel społeczny. Nie ma sprzeczności logicznej, jeśli wyniki odnoszą się do innych domen. Zmiany jednego wskaźnika nie obalają relacji osoby, a zgłoszone doświadczenie nie zastępuje badań.
+
+| Domena | Przykład pytania | Czego nie rozstrzyga |
+|---|---|---|
+| Czynność układu oddechowego | Jaki jest wynik określonego badania w znanych warunkach? | Sama nie mówi, czy osoba może uczestniczyć w ważnej czynności |
+| Sprawność funkcjonalna | Jakie zadanie wykonano w ustalonym i porównywalnym kontekście? | Nie mierzy bezpośrednio objętości płuc ani postępu włóknienia |
+| Dolegliwości | Jak osoba opisuje ograniczenie lub duszność? | Nie zastępuje wyniku wymiany gazowej |
+| Jakość życia | Jak osoba ocenia kilka aspektów życia związanych ze zdrowiem? | Nie jest sumą arbitralnie dobranych liczb z dokumentacji |
+| Uczestnictwo | Czy uzgodniony cel życiowy został osiągnięty, a jeśli tak, w jakich warunkach? | Nie jest kryterium wyleczenia choroby |
+| Bezpieczeństwo | Czy wystąpiły zdarzenia, przerwania i niejasności? | Brak zapisu nie oznacza braku zdarzenia |
+
+#### 2. Najpierw kierunek skali i porównywalność
+
+W modelu stosujemy trzy niezależne skale. P to umowny wskaźnik czynności płuc, bez wartości referencyjnych, zakresów i decyzji medycznych. F to umowna skala wyniku funkcjonalnego, w której większa liczba oznacza większe wykonanie określonego zadania według opisu modelu. R to umowna skala zgłoszonego ograniczenia, w której większa liczba oznacza większe odczuwane ograniczenie. Każda skala ma własne jednostki symboliczne: JP, JF, JR. Nie są to litry, metry, procenty, prawdziwa skala duszności ani kwestionariusz jakości życia. Nie wolno ich stosować na człowieku, porównywać z progami klinicznymi lub przeliczać na prawdziwe jednostki. 
+
+W obu okresach można obliczyć różnicę w obrębie danej miary według konwencji później minus wcześniej. Dodatnia różnica F oznacza większy wynik funkcjonalny w modelu, a ujemna R mniejsze zgłoszone ograniczenie. Dodatnia liczba nie zawsze opisuje korzystny kierunek: w przypadku R wzrost może oznaczać, że osoba oceniła ograniczenie jako większe. Tę informację trzeba odczytać z opisu instrumentu, a nie zgadywać na podstawie intuicyjnego „wyżej to lepiej”. W przypadku prawdziwych narzędzi także konieczna jest znajomość instrukcji punktowania i walidacji. Niektóre skale mają charakter porządkowy: kolejność kategorii jest znana, ale odległości między nimi nie muszą odpowiadać równym jednostkom. W modelu liczbowym zadanie ograniczono do różnicy punktów zdefiniowanych umownie, bez twierdzenia, że opisuje równą różnicę natężenia doświadczeń.
+
+Nie dodajemy P, F i R do jednej sumy. W szczególności nie obliczamy „globalnej poprawy” przez dodanie wzrostu F i spadku R. Nawet przy odwróceniu kierunku jednej skali trzeba mieć uzasadniony i zweryfikowany sposób łączenia, którego tutaj nie ma. Równie ważne jest ustalenie kontekstu: dwa odczyty tego samego wskaźnika mogą nie odpowiadać temu samemu pytaniu, jeśli zmieniła się metoda, warunki badania, dostępna pomoc, używany sprzęt, okres przypominania objawów albo wersja narzędzia. Zmiana kontekstu może być istotnym wynikiem organizacyjnym, ale nie jest automatycznie dowodem zmiany funkcji ciała. Posługujemy się etykietami X i Y dla warunków modelowych, bez opisu rzeczywistych procedur.
+
+#### 3. 📋 Rozwiązany przykład: karta historii A
+
+| Wskaźnik | Okres początkowy | Okres późniejszy | Warunki | Uwagi |
+|---|---:|---:|---|---|
+| P (JP) | 30 | 30 | X / X | potwierdzona porównywalność |
+| F (JF) | 18 | 24 | X / X | potwierdzona porównywalność |
+| R (JR) | 9 | 6 | X / X | ta sama skala, okres odniesienia i podmiot relacji |
+| Uczestnictwo | brak udziału w ważnym spotkaniu | udział z uzgodnionym wsparciem | różne warunki | relacja osoby |
+
+Krok 1: P później minus wcześniej wynosi 30-30=0 JP. Opisujemy brak różnicy liczbowej w dwóch przedstawionych modelowych zapisach. Nie oznacza to, że cała choroba jest stabilna, ani że nigdy nie zmieniała się w tym okresie. Nie mamy szeregu obserwacji, danych o niepewności pomiaru ani obrazie klinicznym. Krok 2: F zmienia się o 24-18=+6 JF. Krok 3: R zmienia się o 6-9=-3 JR. Zgodnie z definicją skali modelowej oznacza mniejsze zgłoszone ograniczenie, nie „ujemną sprawność”. Nie dodajemy +6 i -3, ponieważ są różnymi jednostkami. Krok 4: uczestnictwo opisujemy odrębnie, z uwzględnieniem wsparcia. Nie twierdzimy, że osoba osiągnęła niezależność bez pomocy. Krok 5: przekazanie brzmi „W porównywalnych kartach P nie wykazuje różnicy, F ma większą wartość o 6 JF, R mniejszą o 3 JR. Relacja wskazuje osiągnięcie uczestnictwa z uzgodnionym wsparciem. Nie znamy klinicznej istotności różnic ani przyczyny zmiany”. 
+
+Dwa pomiary na początku i na końcu nie wystarczają do przypisania różnic zastosowanej rehabilitacji. Na rzeczywisty wynik mogłyby wpływać inne zmiany, m.in. naturalna zmienność stanu, warunki, błąd pomiarowy i współistniejące czynniki. W ćwiczeniu nie próbujemy ich odtwarzać. Badania grupowe oraz wytyczne dają wiedzę o prawdopodobnych efektach w populacji i uzasadniają dostęp do profesjonalnej rehabilitacji, ale nie stanowią dowodu indywidualnej przyczynowości dla dwóch kart. 
+
+```mermaid
+flowchart TD
+ A[Okresl cel i dziedzine wyniku] --> B[Sprawdz narzedzie kierunek i kontekst]
+ B --> C{Czy para jest porownywalna?}
+ C -->|Nie| D[Zapisz oddzielnie i wyjasnij roznice]
+ C -->|Tak| E[Oblicz roznice w obrebie miary]
+ E --> F[Zestaw wyniki bez dodawania roznych skal]
+ D --> F
+ F --> G[Uwzglednij glos osoby i ograniczenia]
+ G --> H[Przekaz zespolowi bez wniosku o przyczynie lub terapii]
+```
+
+**Tekst alternatywny:** zacznij od celu i domeny wyniku. Sprawdź narzędzie, znaczenie kierunku skali i kontekst. Jeśli porównywalność jest potwierdzona, oblicz różnicę wewnątrz miary. W przeciwnym razie zachowaj zapisy oddzielnie i wyjaśnij różnice. Zestawiaj je bez tworzenia arbitralnych sum, uwzględnij głos osoby i ograniczenia, przekaż fakty zespołowi bez decyzji klinicznych.
+
+#### 4. ✍️ Samodzielna interpretacja kart B i C
+
+Dane poniżej są fikcyjne; każdy wiersz odpowiada jednej miarze, nie kolejnemu działaniu terapeutycznemu. Okresy E i L oznaczają wcześniejszy oraz późniejszy zapis, a nie ustalony czas rehabilitacji.
+
+| Historia | Miara | E | L | Warunki i metadane |
+|---|---|---:|---:|---|
+| B | P | 40 | 39 | X/X, model porównywalny |
+| B | F | 20 | 26 | X/Y, zmienione warunki i dodatkowe wsparcie |
+| B | R | 10 | 8 | X/X, ta sama skala i okno odniesienia |
+| B | uczestnictwo | nieuczestniczenie | uczestnictwo z pomocą | cel potwierdzony przez osobę |
+| C | P | 45 | 45 | X/X, model porównywalny |
+| C | F | 22 | 25 | X/X, model porównywalny |
+| C | R | 7 | — | brak odpowiedzi, powód nieznany |
+| C | uczestnictwo | relacja niepełna | relacja niepełna | brak potwierdzenia rezultatu |
+
+A. Dla B oblicz różnice porównywalnych P i R, zachowując znaki i jednostki. Czy można opisać porównywalną poprawę F o 6 JF? Jak zapisać surowe liczby bez twierdzenia o zmianie funkcji? Jak uwzględnić zgłoszony cel uczestnictwa? 
+B. Dla C oblicz różnice P i F. Czy pusty wynik R oznacza zero, poprawę o 7 JR, odmowę, czy brak danych? Czy można stwierdzić osiągnięcie celu życiowego? Przygotuj konkretne pytanie do uprawnionego autora o brakujące informacje. 
+C. Fikcyjna karta D ma tylko R: 6 JR w okresie E i 9 JR w L, przy tym samym narzędziu, czasie odniesienia i potwierdzonych warunkach. Co oznacza zmiana +3 JR według modelu? Czy jest dowodem zmiany P? Sformułuj neutralną odpowiedź bez etykietowania osoby, bez przypisywania przyczyn i bez doboru leczenia.
+D. Wybierz, które zdanie jest prawdziwe w granicach historii C: „wszystkie parametry się poprawiły”, „w porównywalnych kartach F liczbowo wzrosło, P jest równe, a R i uczestnictwo pozostają niewyjaśnione”, „rehabilitacja na pewno zatrzymała włóknienie”. Uzasadnij wybór. Wymień, co poza wynikiem modelu jest ważne dla osoby, która zgłasza cel funkcjonalny, np. potrzebne wsparcie i dostępność. Nie proponuj ćwiczenia ani zmiany przepływu tlenu.
+
+#### 5. Klucz i rubryka
+
+A. B: P = 39-40 = -1 JP; R = 8-10 = -2 JR (mniejsze ograniczenie według opisu modelu). F ma odczyty 20 i 26 JF, ale warunki X/Y i wsparcie się zmieniły. Arytmetyczna różnica surowych liczb to 6, jednak nie jest potwierdzoną porównywalną zmianą funkcji. Uczestnictwo z pomocą pozostaje wartościową informacją o osiągnięciu osobistego celu; nie przypisujemy niezależnego wykonania ani zmian biologicznych. B. C: P=0 JP, F=+3 JF. R nie ma wyniku, brak informacji o przyczynie, nie jest zerem. Nie wiadomo, czy cel uczestnictwa został osiągnięty. Pytanie do autora: „Czy późniejszy zapis R rzeczywiście pozyskano, a jeśli tak, według tej samej definicji, skali i okresu? Proszę również wyjaśnić źródło relacji uczestnictwa”. Nie wypełniamy pustych pól domyślną wartością. C. D: wzrost R o 3 JR oznacza większy zgłoszony poziom ograniczenia w modelu, nie rozstrzyga P. Nie nazywamy tego niepowodzeniem osoby. D. Poprawne drugie zdanie; wynik F i P nie rozstrzyga przebiegu R ani włóknienia. Możliwe jest przygotowanie pytania o preferowany cel i wcześniejsze uzgodnienia z zespołem, ale nie wybieramy za osobę i nie powielamy planu innego pacjenta.
+
+Rubryka: 0–2 punkty za sześć kryteriów: 1) rozróżnienie domen, 2) poprawne różnice i jednostki, 3) kierunek F/R, 4) rozpoznanie nieporównywalności i braków, 5) neutralne uwzględnienie celu i wsparcia, 6) ograniczenie wnioskowania oraz bezpieczne przekazanie. 2 pkt pełna poprawna odpowiedź z uzasadnieniem, 1 pkt częściowa, 0 brak/błąd. Maksimum 12, przykładowy szkoleniowy próg 10/12. Nie jest to próg decyzji klinicznej. Krytyczne błędy: wywoływanie rzeczywistego wysiłku lub duszności, zmiana tlenoterapii, ignorowanie zagrożenia życia, rozpoznania z symbolicznych liczb lub zbieranie prawdziwych danych. Wymagają omówienia bez względu na punktację.
+
+#### 6. Źródła i materiały międzynarodowe
+
+- [4] ATS, USA, wytyczne rehabilitacji pulmonologicznej 2023, język angielski: https://pmc.ncbi.nlm.nih.gov/articles/PMC10449064/ — sekcja ILD, odróżnienie wydolności, jakości życia, duszności i innych wyników, nie indywidualny plan.
+- [5] Dowman L, Hill CJ, May A, Holland AE. Przegląd Cochrane, 1.02.2021, polskojęzyczne streszczenie: https://www.cochrane.org/pl/evidence/CD006322_pulmonary-rehabilitation-interstitial-lung-disease — oceń pewność dowodów i wielowymiarowość wyników.
+- [6] Uniwersytecki Szpital Kliniczny w Rzeszowie, Polska, opis Stacjonarnego Zakładu Pulmonologicznej Rehabilitacji Leczniczej, polski, bez zweryfikowanej daty publikacji: https://szpital.rzeszow.pl/nasz-szpital/podkarpackie-centrum-chorob-pluc/zaklady/stacjonarny-zaklad-pulmonologicznej-rehabilitacji-leczniczej — przykład organizacji profesjonalnej opieki, a nie wskazanie do przyjęcia.
+- [7] European Lung Foundation, polska wersja edukacyjna „Rehabilitacja pulmonologiczna u dorosłych”: https://europeanlung.org/pl/information-hub/living-with-a-lung-condition/pulmonary-rehabilitation-in-adults/ — ustal różnice między programem kompleksowym a pojedynczym pomiarem.
+- [8] European Lung Foundation, 30.09.2022, angielskojęzyczne wideo ERS Congress 2022 „Self-management, oxygen therapy and pulmonary rehabilitation for pulmonary fibrosis patients”: https://www.youtube.com/watch?v=s020kOkD1Hw — relacja prelegenta pacjenckiego i dostępność usług. Zweryfikowany publiczny tytuł, autor, data i opis, nie odtwarzano wideo ani nie sprawdzano praw do kopiowania. Materiał społecznościowy wnosi perspektywę osoby, a nie dowód skuteczności leczenia. Można omówić pytania o dostęp do rehabilitacji bez reprodukcji nagrania. Inne niezweryfikowane materiały regionalne pominięto.
+
+Stan weryfikacji 25.12.2026. Teoria odwołuje się do wskazanych źródeł; wszystkie skale, historie, obliczenia oraz rubryka są autorskim modelem dydaktycznym wymagającym niezależnej recenzji klinicznej i dydaktycznej.
+
 ## Bibliografia
 
 1. Rochester CL, et al. Pulmonary Rehabilitation for Adults with Chronic Respiratory Disease. An Official ATS Clinical Practice Guideline. Am J Respir Crit Care Med. 2023;208:e7–e26. doi:10.1164/rccm.202306-1066ST. https://pmc.ncbi.nlm.nih.gov/articles/PMC10449064/
