@@ -1,0 +1,71 @@
+::11_3_Znak_i_modul::Karta Z pokazuje minus 9 JM. Jaki jest modul? {
+=9 JM#Modul jest nieujemny.
+~Minus 9 JM#To zapis ze znakiem.
+~0 JM#Wartosc nie jest zerem.
+}
+
+::11_3_Rozne_metody::Czy identyczne liczby MIP i SNIP sa tym samym pomiarem? {
+=Nie, metody pozostaja odrebne#Metody sa uzupelniajace, nie zamienne.
+~Tak, identyczna liczba wystarcza#Liczba nie ustala metody.
+~Tak, mozna je zsumowac#Sumowanie nie jest uzasadnione.
+}
+
+::11_3_Para::Ktore karty F01 tworza potwierdzona pare MIP? {
+=K1 i K2#Warunki P i akceptacja sa potwierdzone.
+~K1 i K3#K3 to SNIP.
+~K2 i K4#K4 niezaakceptowano.
+}
+
+::11_3_Roznica::Moduly 20 i 15 JM. Jaka jest roznica drugiego wzgledem pierwszego? {
+=Minus 5 JM#Odejmij pierwszy od drugiego.
+~Plus 5 JM#Zamieniono kolejnosc.
+~35 JM#To suma.
+}
+
+::11_3_Mianownik::Jaki mianownik zastosowano dla zmiany procentowej F01? {
+=20 JM#Pierwsza porownywalna obserwacja.
+~15 JM#To druga obserwacja.
+~24 JM#To odrebna metoda.
+}
+
+::11_3_Konwencja::K6 ma wartosc 29 bez zadeklarowanej konwencji. Co zrobic? {
+=Poprosic o potwierdzenie konwencji#Najpierw wyjasnij metadane.
+~Uznac ze jest to modul bez pytania#Znak nie wystarcza.
+~Zastapic zerem#Nie zastepuj wyniku zerem.
+}
+
+::11_3_Status::K7 nie wykonano z braku dostepu. Co wynika? {
+=Brak wartosci pomiarowej#Status nie jest liczba.
+~Wynik zero#Kreska nie oznacza zera.
+~Udowodnione oslabienie miesni#Nie mozna wnioskowac klinicznie.
+}
+
+::11_3_Odmowa::K8 to odmowa udzialu. Jak ja zapisac? {
+=Odmowa, bez wartosci#Respektuj decyzje i zachowaj status.
+~Zerowy wynik#Nie zmierzono zera.
+~Brak wspolpracy jako diagnoza#Nie etykietuj osoby.
+}
+
+::11_3_Wersja::K9 jest udokumentowana kolejna prezentacja K2. Ile nowych pomiarow? {
+=Zero nowych pomiarow#Powiazanie wersji jest jawne.
+~Jeden niezalezny pomiar#Nowa prezentacja nie jest zdarzeniem.
+~Dwa nowe pomiary#Nie dubluj rekordow.
+}
+
+::11_3_Os_liczb::Zapis zmienia sie z minus 8 na minus 10. Co dzieje sie z modulem? {
+=Rosnie o 2 JM#Moduly to 8 i 10.
+~Maleje o 2 JM#To zmiana liczby ze znakiem.
+~Nie zmienia sie#Moduly roznia sie.
+}
+
+::11_3_Dostepnosc::Co jest odpowiednia reakcja na potrzebe komunikacyjna? {
+=Uzgodnic preferowany sposob i ewentualny udzial pomocnika#Zachowaj autonomie uczestnika.
+~Rozmawiac tylko z pomocnikiem#Nie pomijaj osoby.
+~Wymagac jednej formy komunikacji#Dostosowanie daje dostep.
+}
+
+::11_3_Zakres::Co potwierdza zmiana modulu w tym zadaniu? {
+=Jedynie roznice w porownywalnych kartach modelu#Jednostki i karty sa fikcyjne.
+~Konkretna diagnoze#Model nie diagnozuje.
+~Wskazanie do zmiany urzadzenia#Nie dobieraj ustawien.
+}
