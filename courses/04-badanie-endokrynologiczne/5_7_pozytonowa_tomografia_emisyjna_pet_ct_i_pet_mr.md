@@ -1181,3 +1181,168 @@ Poniższe pozycje stanowią podstawę dydaktyczną. Przed zastosowaniem w prakty
 18. International Agency for Research on Cancer. [WHO Classification of Tumours](https://tumourclassification.iarc.who.int/). Klasyfikacja nowotworów, w tym guzów endokrynnych i neuroendokrynnych.
 
 **Uwaga końcowa:** rozdział jest materiałem edukacyjnym. Nie zastępuje lokalnych procedur medycyny nuklearnej, aktualnych charakterystyk produktów leczniczych, przepisów ochrony radiologicznej, konsultacji specjalistycznej ani indywidualnej decyzji klinicznej.
+
+---
+
+## 27. 🧩 Pracownia PET: sumowanie objętości i iloczynów, gdy obszary mają wspólne woksele
+
+**Czas pracy: 100 minut.** Materiał pogłębia rozdział 5.7, zwłaszcza część poświęconą analizie ilościowej PET. Wyjaśnia arytmetyczny problem często pomijany podczas odczytu tabel: dwa obszary opisu mogą obejmować tę samą część przestrzeni. Wszystkie dane i oznaczenia są sztucznie skonstruowane. Nie używamy obrazów pacjentów, urządzeń PET, źródeł promieniowania ani substancji. Nie tworzymy segmentacji klinicznej, nie wyznaczamy progu klinicznego i nie wnioskujemy o rozpoznaniu, stopniu zaawansowania czy wskazaniach do leczenia. 
+
+### 27.1. Cele szczegółowe
+
+Uczestnik potrafi:
+
+- rozróżnić objętość, średnią wartość obszaru i iloczyn tych dwóch miar;
+- obliczyć średnią ważoną objętością dwóch rozłącznych zbiorów;
+- rozpoznać podwójne zliczenie w modelu obszarów mających część wspólną;
+- wyjaśnić znaczenie flagi DICOM opisującej nakładanie się segmentów oraz jej ograniczenia;
+- odróżnić podsumowanie wartości matematycznych od rozpoznania właściwości biologicznych;
+- przygotować krótką notatkę o nieporównywalności danych bez samodzielnych rozstrzygnięć klinicznych.
+
+### 27.2. Teoria: objętość i średnia odpowiadają na inne pytania
+
+W ilościowym opisie FDG PET/CT spotyka się m.in. SUVmean, czyli średnią wartość SUV w obszarze zainteresowania, MTV opisujące objętość obszaru wyznaczonego określoną metodą oraz TLG będące iloczynem MTV i SUVmean [19,20]. Parametry uwzględniające zarówno objętość, jak i wychwyt nie są równoznaczne z bezpośrednim pomiarem liczby komórek, wydzielania hormonów ani ilości zużytej glukozy w jednostce czasu. Nazwy trzeba odczytywać wraz z metodą i kontekstem ich wyznaczania.
+
+W badaniach endokrynologicznych szczególnie ważna jest różnica między tym, co odzwierciedla dany znacznik, a funkcją hormonalną. Nie każdy znacznik PET ma ten sam cel biologiczny. Iloczynu objętości i średniego sygnału nie należy automatycznie nazywać TLG dla dowolnego radioznacznika. Miara TLG omawiana w źródłach jest związana z FDG. W modelu dydaktycznym posługujemy się symbolem J dla analogicznego matematycznie iloczynu, aby nie pomylić abstrakcyjnych danych z prawdziwym wynikiem obrazowania.
+
+Zanim zaczniemy liczyć, przyjmujemy trzy warunki modelu: wszystkie komórki należą do jednej papierowej siatki, ich objętości są znane, a wartości u są w jednej umownej skali. Komórka ma niepowtarzalną etykietę. W modelu nie ma niepewności co do położenia. Rzeczywiste obrazy mogą różnić się geometrią, rekonstrukcją i obszarami odniesienia; sama zgodność liczby pól nie wystarcza do ustalenia ich tożsamości przestrzennej.
+
+### 27.3. Znaczenie miary J
+
+Jeżeli komórki mają równe objętości v, to dla obszaru S składającego się z n komórek:
+
+- V(S) = n × v;
+- m(S) = suma wartości u w komórkach / n;
+- J(S) = V(S) × m(S) = v × suma wartości u.
+
+Jeżeli komórki mają różne objętości, to podsumowanie średniej objętościowej wymaga ważenia każdej wartości jej objętością. Nie mnożymy wówczas zwykłej średniej nieważonej przez łączną objętość. Różne rozmiary komórek wystąpią w odrębnym, całkowicie abstrakcyjnym zadaniu kontrolnym; nie jest to założenie o typowej siatce rzeczywistej rekonstrukcji PET.
+
+Iloczyn pozwala na dodawanie wkładów komórek, jeśli każdą komórkę liczymy dokładnie raz. W szczególności nie wystarczy wiedzieć, że dwie tabele mają różne nazwy. Mogą pochodzić z tego samego obrazu, odnosić się do powiązanych obszarów albo przedstawiać alternatywne oznaczenia tej samej przestrzeni. Nie utożsamiamy identyfikatora segmentu z niezależnym obiektem biologicznym.
+
+### 27.4. Przykład rozwiązany krok po kroku
+
+Oto sześć papierowych pól. Każde ma umowną objętość 2 jednostek objętości (jo). Wartości u są umowne i nie odpowiadają realnym wartościom SUV pacjenta.
+
+| Pole | u | v (jo) | u × v | W obszarze A | W obszarze B |
+|---|---:|---:|---:|---|---|
+| K1 | 2 | 2 | 4 | tak | nie |
+| K2 | 4 | 2 | 8 | tak | nie |
+| K3 | 6 | 2 | 12 | tak | tak |
+| K4 | 8 | 2 | 16 | tak | tak |
+| K5 | 3 | 2 | 6 | nie | tak |
+| K6 | 1 | 2 | 2 | nie | nie |
+
+**Obszar A.** Cztery pola K1–K4, V=8 jo. Średnia m=(2+4+6+8)/4=5. J=8×5=40.
+
+**Obszar B.** Trzy pola K3, K4 i K5, V=6 jo. Średnia m=(6+8+3)/3=17/3, czyli około 5,67. J=6×17/3=34. Przy obliczaniu iloczynu nie używamy przedwcześnie zaokrąglonego m, ponieważ prowadziłoby to do drobnej dodatkowej rozbieżności.
+
+**Błąd prostego sumowania.** Dodanie V(A)+V(B)=14 jo i J(A)+J(B)=74 daje łączny wynik z uwzględnieniem części wspólnej dwa razy. Nie jest to objętość zbioru wszystkich unikalnych pól.
+
+**Część wspólna.** Pola K3 i K4 należą do obu obszarów. V(A∩B)=4 jo, J(A∩B)=12+16=28. Aby policzyć zbiór unikalnych pól, należy skorygować rachunek:
+
+- V(A∪B)=V(A)+V(B)−V(A∩B)=8+6−4=10 jo;
+- J(A∪B)=J(A)+J(B)−J(A∩B)=40+34−28=46;
+- m(A∪B)=46/10=4,6.
+
+Bezpośrednie sprawdzenie: pięć unikalnych pól K1–K5 daje sumę u=23, średnią 4,6 oraz iloczyn 46 przy objętości 10 jo. Pole K6 nie należy do żadnego z obu obszarów. Nie wolno dodać go tylko dlatego, że znajduje się w tym samym materiale źródłowym.
+
+Wynik 74/14≈5,29 pochodzi z matematycznie błędnego dla tego pytania zbioru z powtórzeniami. Nie jest odpowiednikiem poprawnej średniej unii. To nie problem niedokładności urządzenia: już papierowa lista może wyjaśnić różnicę. Korygujemy rachunek, lecz nie wyprowadzamy żadnego wniosku, jakie struktury obrazowane powinny być traktowane jako jeden lub dwa obiekty.
+
+### 27.5. Co można wywnioskować tylko z tabeli zbiorczej?
+
+Załóżmy, że odbiorca dostał jedynie V(A)=8, J(A)=40, V(B)=6, J(B)=34. Nie ma informacji o przynależności pól. Nie wiadomo, czy obszary są rozłączne, częściowo wspólne, czy jeden znajduje się wewnątrz drugiego. Sam fakt, że mają inne średnie, nie pozwala ustalić części wspólnej. Odbiorca może sprawdzić, czy liczby dla każdego wiersza są wewnętrznie zgodne, ale nie może odtworzyć średniej unii bez dalszej dokumentacji.
+
+Ważna jest też różnica pomiędzy wspólną objętością a jej wkładem w iloczyn. Gdy wiadomo tylko, że V(A∩B)=4, można policzyć objętość unii równą 10. Aby obliczyć J unii, nadal potrzebna jest suma u×v w części wspólnej. Ta suma zależy od wartości przypisanych konkretnym komórkom, nie od samego rozmiaru ich zbioru. Przykład z częścią wspólną o małej średniej da inny wynik niż przykład z częścią wspólną o dużej średniej, nawet przy identycznej objętości.
+
+### 27.6. Dwa rozłączne obszary: średnia ważona
+
+Odrębne obszary papierowe X i Y mają odpowiednio V(X)=2 jo, m(X)=9 oraz V(Y)=8 jo, m(Y)=3. Są rozłączne, pochodzą z jednej modelowej skali.
+
+J(X)=18, J(Y)=24, V(X∪Y)=10, J(X∪Y)=42. Średnia unii to 42/10=4,2. Zwykła średnia obu średnich, (9+3)/2=6, odpowiada na pytanie o średnią dwóch wierszy traktowanych jednakowo. Nie jest średnią objętościową wspólnego materiału. Przy jednakowych objętościach oba rachunki dałyby taki sam wynik, co może ukryć błędną metodę w prostym przykładzie.
+
+W opisie zestawu trzeba więc podać, czy poszczególne wartości są sumami, średnimi czy iloczynami oraz co było jednostką obserwacji. Zestawienie kilku obszarów nie upoważnia do obliczenia wskaźnika dla całego organizmu. Właściwa definicja agregatu i interpretacja danych klinicznych wymagają specjalistycznego kontekstu.
+
+### 27.7. 🔎 Co oznacza Segments Overlap?
+
+Standard DICOM PS3.3, moduł Segmentation Image, przewiduje atrybut Segments Overlap (0062,0013) [21,22]. W przypadku odpowiedniej reprezentacji segmentów informacja ta może wskazywać, że segmenty są rozłączne, nakładają się albo że ich relacja nie została ustalona. W pojedynczej reprezentacji LABELMAP jedna komórka może reprezentować tylko jeden numer segmentu; nie należy z tego wnioskować o relacji innych obiektów lub obrazów.
+
+Flaga NO pozwala w odniesieniu do danego obiektu segmentacji odczytać deklarowaną rozłączność segmentów. Nie dowodzi jednak, że każdy segment został prawidłowo opisany biologicznie, że wszystkie istotne struktury zostały ujęte ani że obiekty z dwóch różnych serii są porównywalne. Informacja YES nie oznacza z kolei błędu segmentacji. Nakładające się etykiety mogą być celowo niezależnymi opisami tego samego obszaru. Bez informacji o celu i metodzie ich utworzenia nie należy ich łączyć ani usuwać.
+
+Jeśli flaga jest nieustalona lub niedostępna, uczący się zapisuje brak informacji. Na zajęciach używamy wyłącznie wydruków fikcyjnych statusów. Nie edytujemy plików DICOM ani nie próbujemy posługiwać się programem klinicznym.
+
+```mermaid
+flowchart TD
+    A["Dwie tabele obszarów"] --> B["Sprawdź wspólną skalę i identyfikatory pól"]
+    B --> C{"Czy relacja przestrzenna jest znana?"}
+    C -->|Nie| D["Nie wyliczaj agregatu, nazwij brak"]
+    C -->|Tak| E{"Czy obszary są rozłączne?"}
+    E -->|Tak| F["Dodaj objętości i wkłady"]
+    E -->|Nie| G["W modelu odejmij wspólną część raz"]
+    G --> H["Średnia ważona = iloczyn / objętość"]
+    F --> H
+    H --> I["Przekaż wynik modelu bez interpretacji klinicznej"]
+```
+
+**Tekst równoważny:** zacznij od sprawdzenia skali i tożsamości pól. Jeżeli relacja przestrzenna jest nieznana, zatrzymaj agregowanie i opisz brak. Jeżeli obszary są rozłączne, dodaj objętości i wkłady. Gdy znana jest część wspólna, w modelu odejmij ją jeden raz. Średnia ważona to iloczyn dzielony przez objętość. Wynik nie stanowi rozpoznania.
+
+### 27.8. Pracownia 100-minutowa i ćwiczenia
+
+Potrzebne są kartki z sześcioma polami, ołówek i kalkulator. Oznaczenia A/B muszą znajdować się na każdym polu nawet wtedy, gdy prowadzący dodatkowo używa kolorów. Osoba może zamiast kart skorzystać z tekstowej tabeli. Nie używamy danych osobowych.
+
+| Minuty | Etap | Produkt |
+|---|---|---|
+| 0–10 | definicje | słownik V, m, J |
+| 10–30 | przykład A/B | ręczne oznaczenie unii i przecięcia |
+| 30–45 | kontrola rachunku | porównanie wyniku 74 i 46 |
+| 45–75 | samodzielne zadania | pięć odpowiedzi |
+| 75–90 | odczyt notatki w parze | korekta nadinterpretacji |
+| 90–100 | samoocena | arkusz 12 pkt |
+
+**Zadanie 1.** Trzy unikalne pola modelu P mają v=2 jo oraz u=1, 5, 9. Obszar C zawiera pierwsze dwa pola, D drugie i trzecie. Wyznacz V i J obu obszarów, części wspólnej, unii oraz średnią unii.
+
+**Zadanie 2.** Dwa rozłączne obszary w abstrakcyjnym modelu Q mają V=3 jo i m=8 oraz V=9 jo i m=4. Oblicz średnią objętościową, iloczyn i prostą średnią dwóch wierszy. Uzasadnij różnicę.
+
+**Zadanie 3.** W zestawie R podano V(A)=10, V(B)=12, V(A∩B)=2, J(A)=50 i J(B)=72. Nie podano J części wspólnej. Oblicz to, co można ustalić dokładnie. Wypisz co jest nieznane.
+
+**Zadanie 4.** Fikcyjna karta S opisuje dwa segmenty w jednym obiekcie oznaczone flagą NO. Drugi eksport nie posiada tego atrybutu i powstał w nieznanej geometrii. Uczestnik pisze: „Rozłączność obu zestawów potwierdzona, więc agregaty można łączyć”. Popraw to zdanie i nazwij minimalny brak informacyjny. Nie próbuj ustalać biologicznej tożsamości segmentów.
+
+**Zadanie 5.** Fikcyjny konspekt twierdzi, że J=46 oznacza niższą czynność hormonalną niż J=74. Wyjaśnij, dlaczego te wartości pochodzą z dwóch różnych sposobów liczenia tych samych pól. Zapisz dwa zdania wiadomości do zespołu wyjaśniające różnicę, bez rozpoznania. Rozróżnij także ogólny matematyczny iloczyn J od parametru TLG w konkretnym kontekście FDG.
+
+### 27.9. ✅ Klucz i rubryka 12 pkt
+
+1. C: V=4, J=12; D: V=4, J=28; część wspólna V=2, J=10. Unia V=6, J=30, m=5. Prosta suma 40 zawiera wkład wspólny dwukrotnie.
+2. J=3×8+9×4=60, V=12, m=5. Średnia dwóch wierszy wynosi 6. W pierwszym rachunku objętość drugiego obszaru ma trzykrotnie większą wagę.
+3. V unii=10+12−2=20. J unii=122−J(A∩B). Bez znajomości wkładu części wspólnej nie można obliczyć J unii ani jej średniej. Nie należy podstawiać zera jako informacji o brakującym wkładzie.
+4. Informacja NO dotyczy danego obiektu; nie rozciągamy jej na drugi eksport. Nie wiadomo, czy obszary w obu eksportach opisują tę samą przestrzeń i skalę. Należy uzyskać potwierdzoną informację o geometrii, pochodzeniu i powiązaniu obszarów od właściwego zespołu, bez samodzielnej ingerencji.
+5. J=74 zawiera podwójne zliczenie w K3–K4. J=46 liczy wszystkie unikalne pola raz. Nie ma tu zmiany danych ani podstawy do wniosku o czynności hormonalnej. TLG jest miarą ilościową opisywaną w protokołach FDG; J to umowny iloczyn w ćwiczeniu.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Pojęcia | rozróżnia V, m, J | jeden brak | myli lub utożsamia |
+| Rachunek | wyniki poprawne | drobny błąd | błędne sumowanie |
+| Część wspólna | odejmuje raz i uzasadnia | poprawna intuicja | podwójnie liczy |
+| Mianownik | poprawne ważenie | brak wyjaśnienia | średnia wierszy jako objętościowa |
+| Proweniencja | rozumie zakres flagi | częściowa odpowiedź | domniemana rozłączność |
+| Granice | bez diagnozy i zmian leczenia | niejasny język | roszczenie kliniczne |
+
+### 27.10. 🌐 Bibliografia i materiały międzynarodowe
+
+Sprawdzenie adresów i dostępnych publicznych opisów: 25.12.2026. Materiały multimedialne wskazano na podstawie metadanych, bez odtwarzania lub kopiowania. Nie są instrukcją przygotowania do któregokolwiek badania.
+
+19. [Joint EANM/SNMMI/ANZSNM guidelines](https://pmc.ncbi.nlm.nih.gov/articles/PMC9165250/), 2022, EN, Europa/USA/Australia/Nowa Zelandia. Definicja MTV×SUVmean i porównywalność rekonstrukcji.
+20. [Korean Society of Nuclear Medicine guideline v2.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC12669421/), 2025, EN, Korea. Definicje SUVmean, MTV, TLG i znaczenie ujednolicenia metod.
+21. [DICOM PS3.3 2026c — Segmentation Image Module](https://dicom.nema.org/medical/dicom/2026c/output/chtml/part03/sect_C.8.20.2.html), EN. Atrybut Segments Overlap.
+22. [DICOM PS3.3 2025d — Segmentation Type, Fractional Type and Overlap](https://dicom.nema.org/medical/dicom/2025d/output/chtml/part03/sect_C.8.20.2.3.html), EN. Różnice reprezentacji; nie jest zaleceniem klinicznym.
+23. [EANM/EARL — harmonizacja ilościowej analizy PET](https://pmc.ncbi.nlm.nih.gov/articles/PMC5541084/), 2017, EN, Europa. Znaczenie międzyośrodkowej porównywalności.
+24. [Narodowy Instytut Onkologii Gliwice — pracownia PET](https://gliwice.nio.gov.pl/dla-pacjenta/lecznictwo-i-diagnostyka/diagnostyka/pracownia-diagnostyki-pet/), PL, bez daty w odczytanym opisie; materiał instytucjonalny dla pacjentów.
+25. [Motol — centrum neuroonkologii dziecięcej](https://www.fnmotol.cz/kliniky-a-ambulance/centrum-detske-neuroonkologie/), CS, bez daty w opisie; przykład współpracy specjalistycznych ośrodków.
+26. [OÚSA Bratislava — klinika medycyny nuklearnej](https://www.ousa.sk/ambulancia/klinika-nuklearnej-mediciny-lf-uk-a-ousa/), SK, bez daty w opisie; odróżnienie danych funkcjonalnych od morfologicznych.
+27. [IAEA Bulletin 55/4](https://www.iaea.org/sites/default/files/bull554_dec2014_ru.pdf), RU, 12.2014; historyczny materiał o medycynie nuklearnej, nie aktualna norma.
+28. [SNMMI — What to Expect: PET Scan, YouTube](https://www.youtube.com/watch?v=21gdfo2BDZg), EN, 02.04.2026, oficjalne towarzystwo. Zadanie: rozpoznać odbiorcę materiału, nie odtwarzać jego instrukcji.
+29. [Hospital Universitario Clínico San Cecilio — PET/CT, YouTube](https://www.youtube.com/watch?v=IunEKBY4ZRk), Hiszpania, 14.05.2024, materiał o roli metody dla pacjentów. Alternatywa tekstowa: opis instytucjonalny [24].
+
+30. [Chiński urząd bezpieczeństwa jądrowego — porównanie SPECT, PET i CT](https://nnsa.mee.gov.cn/ztzl/haqshmhsh/hyfsaqkp/kptw/202406/t20240624_1076658.html), ZH, strona archiwalna; zadanie: odróżnić obrazowanie anatomiczne od informacji o znaczniku. Nie traktować historycznego tekstu jako aktualnego protokołu klinicznego.
+
+**Słownik:** unia — wszystkie unikalne elementy należące do co najmniej jednego zbioru; przecięcie — elementy należące do obu zbiorów; średnia ważona — średnia uwzględniająca udział objętości; VOI — określony obszar przestrzenny zainteresowania; MTV — miara objętości metabolicznej wyznaczana określoną metodą; TLG — iloczyn MTV i SUVmean w kontekście FDG; Segments Overlap — atrybut opisujący nakładanie segmentów, nie poprawność kliniczną.
+
+**Status pracowni:** do oceny merytorycznej i pilotażu Moodle. Nie jest narzędziem interpretacji obrazów pacjenta.
