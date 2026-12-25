@@ -396,6 +396,105 @@ Nawet nowoczesny analizator nie eliminuje błędów. Wynik może zależeć od:
 
 **Wniosek:** rozwój czułości pomiaru nie zastępuje oceny jakości analitycznej ani interpretacji klinicznej. Wynik laboratoryjny jest częścią procesu diagnostycznego, a nie samodzielnym rozpoznaniem.
 
+### 🧮 Warsztat 1.6.11.A. Od pomiaru sygnału do oszacowania analitu: historyczny przełom i znaczenie kierunku skali
+
+**Cel:** uczestnik potrafi opisać, dlaczego rozwój swoistych i czułych oznaczeń zmienił endokrynologię, odróżnić sygnał pomiarowy od wyniku oznaczenia, rozpoznać kierunek zależności na modelowym wykresie oraz wyjaśnić znaczenie zakresu i wersji odniesienia. Czas przewidziany: około 55 minut. Korzystamy z papierowych tabel i fikcyjnych liczb bez jednostek medycznych. Nie wykorzystujemy materiału biologicznego, urządzeń, źródeł promieniowania, przeciwciał, odczynników ani żadnych czynności laboratoryjnych. Nie jest to instrukcja RIA, immunoanalizy, kalibracji rzeczywistego aparatu ani interpretacji wyniku konkretnej osoby.
+
+#### 1. Dlaczego historia oznaczeń jest historią pytań?
+
+Przed rozwojem nowoczesnych metod oznaczania hormonów badacze często wnioskowali o obecności substancji na podstawie jej działania. Jeżeli obserwowano zmianę biologiczną, można było sformułować hipotezę o udziale określonej substancji. Trudność polegała między innymi na tym, że wiele czynników może wpływać na to samo zjawisko, a reakcja układu zależy zarówno od poziomu danej substancji, jak i właściwości układu odpowiadającego. Odpowiedź biologiczna oraz ilość substancji nie są więc tożsame.
+
+Historyczny artykuł Rosalyn S. Yalow i Solomona A. Bersona dotyczący oznaczania insuliny, ogłoszony 1 lipca 1960 r. w czasopiśmie Journal of Clinical Investigation, jest dobrym przykładem zmiany rodzaju informacji uzyskiwanej przez medycynę. Wcześniejsze próby badawcze wiązały się z oceną aktywności przypominającej działanie insuliny. Opracowanie oznaczeń immunologicznych wprowadziło możliwość badania ilości substancji za pośrednictwem innego rodzaju, swoistego sygnału. Nie oznaczało to jednak, że każdy pomiar stał się automatycznie wiarygodny. Należało nadal rozumieć jego ograniczenia, swoistość, powtarzalność i zależności pomiędzy mierzonym parametrem a rzeczywistym pytaniem klinicznym.
+
+Należy pamiętać o współautorstwie odkrycia; data artykułu i przyznania nagrody nie są jednym wydarzeniem. Nobel z 1977 r. uhonorował rozwój radioimmunologicznych oznaczeń hormonów peptydowych, a wkład Bersona jest widoczny między innymi w pierwotnych publikacjach. Wykład noblowski Yalow pozwala usłyszeć autorską perspektywę i motywację badaczki. Jest źródłem historycznym, nie współczesnym podręcznikiem bezpieczeństwa lub podstawą klinicznego stosowania jakiejkolwiek metody. Ograniczenia i warunki bezpieczeństwa rzeczywistych badań są regulowane przez współczesne standardy i kompetentne instytucje. Tutaj nie opisujemy wykonywania oznaczeń.
+
+#### 2. Sygnał nie musi rosnąć wraz z oznaczaną wielkością
+
+Nazwa i liczba widoczna na ekranie mają znaczenie tylko wraz z definicją. W immunoanalizach istnieją różne konstrukcje pomiarowe. W określonych układach konkurencyjnych sygnał powiązany z oznaczaną wielkością może maleć, gdy rośnie ilość analitu. W innych metodach sygnał może zwiększać się wraz z badaną ilością. Nie wystarczy zatem założyć, że większy sygnał zawsze oznacza większe stężenie. Wykres pomiarowy jest związkiem między dwoma określonymi wielkościami i zdefiniowanym sposobem odczytu, nie arbitralną ilustracją.
+
+W pracowni narysujemy fikcyjny model A o zależności rosnącej i B o zależności malejącej. Zmienne to x, umowna liczba źródłowa z przedziału 0–10, oraz y, umowny odczyt. W A przyjmijmy y = 2x, w B y = 20 − 2x. Funkcje te wymyślono wyłącznie do nauki odczytu wykresów. Nie są równaniami żadnego rzeczywistego oznaczenia, nie opisują zachowania cząsteczek i nie stanowią instrukcji uzyskiwania wyniku. Nie wolno ich stosować do prawdziwego raportu laboratoryjnego. Współczesne układy pomiarowe mogą mieć nieliniowe zależności i ograniczenia, których z takich prostych modeli nie można wyprowadzić.
+
+| Liczba źródłowa x | Odczyt A: y | Odczyt B: y |
+|---:|---:|---:|
+| 0 | 0 | 20 |
+| 2 | 4 | 16 |
+| 4 | 8 | 12 |
+| 6 | 12 | 8 |
+| 8 | 16 | 4 |
+| 10 | 20 | 0 |
+
+Przy x = 6 odczyt A wynosi 12, natomiast B wynosi 8. Jeśli patrzymy tylko na y = 8, z wykresu A odczytujemy x = 4, a z B x = 6. Ta sama wartość odczytu wiąże się z dwiema różnymi liczbami źródłowymi. W obu przypadkach wykonaliśmy poprawną arytmetykę, ale każde przekształcenie wymagało właściwej informacji o modelu. Również odczyt B równy zero odpowiada w naszym modelu x = 10. Nieobecność sygnału w określonym kanale jest więc czymś innym niż zerowa wartość wielkości badanej. Nie wynika z tego, jak należy zinterpretować zero w określonej metodzie laboratoryjnej: potrzebna jest jej własna definicja wyniku i zakres.
+
+#### 3. 🔎 Przykład rozwiązany: zmiana odczytu i zmiana wielkości
+
+Otrzymujemy trzy pary odczytów, wszystkie fikcyjne. Karta P opisuje A i zmianę y z 4 do 12. Karta Q opisuje B i zmianę y z 16 do 8. Karta R opisuje B i zmianę y z 4 do 12. Chcemy porównać zmiany x, a nie odczytów y.
+
+| Karta | Model | y przed | y po | x przed | x po | Zmiana x |
+|---|---|---:|---:|---:|---:|---:|
+| P | A | 4 | 12 | 2 | 6 | +4 |
+| Q | B | 16 | 8 | 2 | 6 | +4 |
+| R | B | 4 | 12 | 8 | 4 | −4 |
+
+Po pierwsze, sprawdzamy etykietę modelu. Po drugie, przypisujemy właściwą tabelę. Po trzecie, dla każdego punktu osobno ustalamy liczbę źródłową. Po czwarte, zapisujemy różnicę w kolejności po minus przed. P i Q wykazują tę samą zmianę modelowej liczby x, choć ich sygnały zmieniły się w przeciwnych kierunkach. P i R mają identyczne pary odczytów y, lecz ich zmiany x mają przeciwne znaki. Ślepe porównanie wykresów lub odejmowanie odczytów bez sprawdzenia źródła doprowadziłoby do błędnego wniosku.
+
+Teraz dołączamy kartę S z odczytem y = 14, ale bez identyfikatora modelu. W A odpowiadałoby to x = 7, w B x = 3. Dwa poprawne w swoich modelach rozwiązania nie oznaczają, że średnia 5 jest odpowiedzią. Bez informacji o modelu pole x pozostaje nieustalone w tym zadaniu. Wyraźne wskazanie dwóch możliwych interpretacji jest dopuszczalne, lecz nie wolno wybrać jednej bez dowodu. Gdyby etykieta modelu była dostępna tylko na pierwszej z dwóch kart czasowych, nie moglibyśmy automatycznie przypisać drugiej do tej samej wersji.
+
+~~~mermaid
+flowchart TD
+ A["Odczyt na fikcyjnej karcie"] --> B{"Znany model i wersja?"}
+ B -->|"Nie"| C["Zapisz nieustaloną interpretację"]
+ B -->|"Tak"| D{"Odczyt w określonym zakresie?"}
+ D -->|"Nie"| E["Zapisz poza zakresem tabeli"]
+ D -->|"Tak"| F["Odczytaj zależność x i y"]
+ F --> G["Sprawdź porównywalność punktów"]
+ G --> H["Opisz różnicę z właściwym kierunkiem"]
+~~~
+
+**Alternatywa tekstowa:** najpierw ustal identyfikator modelu, potem jego zakres, zależność między odczytem i liczbą źródłową, a dopiero na końcu porównuj punkty. Brak identyfikatora albo odczyt poza zakresem wymaga osobnego opisu.
+
+#### 4. Zakres, rozdzielczość i brak mają różne znaczenie
+
+W obu modelach y mieści się między 0 a 20. Karta T zawiera odczyt 22, lecz jest opisana jako model A. Matematyczne odwrócenie funkcji dałoby 11, poza określonym zakresem x. Nie oznacza to, że 11 jest prawidłowym odczytem z modelu. W tym ćwiczeniu nie przedłużamy zależności, tylko zapisujemy wynik poza zakresem. W realnych oznaczeniach sposoby postępowania z różnymi rodzajami wyników zależą od konkretnej metody, reguł laboratorium i profesjonalnej kontroli. Nie wykonujemy żadnych dodatkowych działań analitycznych.
+
+Załóżmy, że wersja A2 zmienia jedynie format prezentacji na kategorie „dolna”, „środkowa” i „górna” odpowiadające odpowiednio odczytom 0–5, 6–14 oraz 15–20 dla całkowitych y. Wynik „środkowa” nie ma jednej wartości x; może obejmować kilka wartości z modelu A. Nie jest równy 10 ani średniej pomiędzy końcami. Wprowadzona informacja o kategorii zachowuje porządek, ale traci precyzję. Gdy porównujemy dokładne wartości z wersji A1 z kategoriami A2, nie powinniśmy wyliczać różnicy liczbowej bez jasno określonego wspólnego zakresu. Tym bardziej nie możemy interpretować tej kategorii jako klinicznej normy.
+
+Warto zauważyć różnicę między brakiem odczytu i odczytem zerowym. Brak oznacza, że nie ustalono liczby; zero jest konkretną liczbą w modelu. W B zero może odpowiadać największej liczbie źródłowej, zatem zastąpienie braków zerami wprowadziłoby systematyczny błąd w przeciwnym kierunku niż w A. Podczas historycznych i współczesnych badań odpowiedzialne posługiwanie się danymi wymagało coraz lepszych metod dokumentowania, a nie tylko coraz sprawniejszych przyrządów.
+
+#### 5. ✏️ Ćwiczenia samodzielne
+
+**A. Kierunek zależności.** Karta U ma odczyt y = 6. Podaj x w modelach A i B i wskaż, dlaczego jedna liczba wyświetlona na karcie nie wystarcza do ustalenia x. Karta V w B pokazuje y = 0. Co to oznacza w tym modelu, bez odnoszenia do hormonu?
+
+**B. Dwa punkty w czasie.** W modelu A odczyt ulega zmianie 8→18, a w B 12→2. Oblicz zmiany odczytów i wartości modelowych. Czy przeciwne znaki zmian y zawsze oznaczają przeciwne zmiany x? Uzasadnij.
+
+**C. Zakres i brak.** Pięć kart opisano jako model B: odczyty 0, 10, 20, brak i 21. Ile kart ma odczyty mieszczące się w zakresie modelu? Jak opisać dwie pozostałe? Czy można włączyć je do obliczenia zwykłej średniej x jako zera? Wyjaśnij różnicę.
+
+**D. Historia i komunikacja.** Przygotuj trzyzdaniowy komentarz do fikcyjnego stwierdzenia „Im większy surowy sygnał, tym więcej hormonu; Nobel z 1977 r. potwierdza, że metoda może być stosowana bez weryfikacji”. Uwzględnij kierunek zależności, sposób weryfikowania historycznego autorstwa i granicę praktycznego wniosku. Nie proponuj procedury ani badania.
+
+#### 6. Klucz i rubryka
+
+**A.** W A x = 3, w B x = 7. Brak etykiety pozostawia oba rozwiązania możliwe. W B y = 0 odpowiada x = 10. **B.** Zmiany y to +10 i −10. A: x od 4 do 9, +5; B: x od 4 do 9, +5. Zmiany x są zgodne mimo przeciwnych zmian y. **C.** Trzy z pięciu odczytów mieszczą się w zakresie; jedno pole jest brakujące, a jedno ma wartość poza zakresem. Dla trzech dostępnych punktów x wynosi odpowiednio 10, 5 i 0. Nie zastępujemy żadnego z pozostałych pól zerem. **D.** „Zależność surowego sygnału od badanej wielkości zależy od metody, więc sama jego wysokość nie przesądza o kierunku zmiany. Pierwotne publikacje z lat 1959–1960 dokumentują wkład Yalow i Bersona, odrębny od daty uhonorowania odkrycia. Historyczne osiągnięcie nie zwalnia z oceny aktualnej metody, a fikcyjny model nie stanowi podstawy interpretacji wyniku osoby.”
+
+| Kryterium | Maksimum |
+|---|---:|
+| A: dwa przekształcenia, zero i identyfikator | 3 |
+| B: zmiany y, x oraz właściwy wniosek | 3 |
+| C: zakres, osobne kategorie i zachowanie braków | 3 |
+| D: kierunek, autorstwo i granica praktyki | 3 |
+
+Maksimum 12 pkt, proponowany próg 9 pkt. Wykorzystywanie fikcyjnych równań do rzeczywistych wyników lub sugerowanie wykonywania oznaczeń wymaga poprawy niezależnie od punktów. Próg jest wyłącznie dydaktyczny.
+
+#### 7. 🌍 Źródła historyczne i materiały edukacyjne
+
+- [Yalow i Berson, JCI 1960](https://www.jci.org/articles/view/104130) — USA, angielski, publikacja pierwotna; data, autorstwo i pytanie badawcze.
+- [Yalow, wykład noblowski, 8.12.1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf) — Szwecja, angielski, źródło historyczne. 
+- [Veterans Affairs, biografia Yalow](https://department.va.gov/history/dr-rosalyn-yalow/) — USA, angielski, instytucjonalny kontekst badań i współpracy.
+- [Lindau Mediatheque, wykład Yalow z 1978 r.](https://www.mediatheque.lindau-nobel.org/videos/31396/radioimmunoassay-tool-for-biomedical-investigation-and-clinical-medicine-1978) — Niemcy, angielski, nagranie historyczne. Zamiast odsłuchu można przeczytać opis.
+- 🎬 [CUNY TV, Rosalyn Yalow: The Public Good](https://www.youtube.com/watch?v=giYE7CxmDbA) — USA, angielski, około 2019; dokument biograficzny, nie wytyczna ani instrukcja.
+
+Linki zweryfikowano w wynikach wyszukiwania 25.12.2026. Nagrania nie zostały pobrane, skopiowane ani transkrybowane. Nie dodano niesprawdzonych materiałów z pozostałych regionów. Historyczne stwierdzenia dotyczące bezpieczeństwa nie są współczesnymi rekomendacjami.
+
+**Słownik:** analit — mierzona właściwość lub substancja; sygnał — odczyt powiązany z wielkością w ramach metody; zależność malejąca — większe x odpowiada mniejszemu y w danym zakresie; zakres — zbiór wartości określonych w modelu; identyfikator — informacja umożliwiająca dobór właściwego modelu; brak — stan inny niż wartość zero. Podsumowanie: rozwój metod pomiarowych pozwolił rozszerzyć pytania endokrynologii, ale bez wiedzy o rodzaju odczytu i zakresie jego znaczenia nawet poprawnie przepisana liczba może prowadzić do błędnej interpretacji.
+
 ## 1.6.12. Rozwój diagnostyki obrazowej w endokrynologii
 
 ### Od badania klinicznego do obrazowania narządów
