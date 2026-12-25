@@ -4288,7 +4288,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 72.4. Lud Boży
 - Plik: `72_04_lud_bozy.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](72_04_lud_bozy.md)
 
 #### 72.5. Posługa niezwiązana z własną diecezją
 - Plik: `72_05_posluga_niezwiazana_z_wlasna_diecezja.md`
