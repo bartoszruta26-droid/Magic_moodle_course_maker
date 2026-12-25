@@ -5197,7 +5197,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 92.10. Separacja i ochrona dzieci
 - Plik: `92_10_separacja_i_ochrona_dzieci.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](92_10_separacja_i_ochrona_dzieci.md)
 
 #### 92.11. Duszpasterstwo osób po rozpadzie związku
 - Plik: `92_11_duszpasterstwo_osob_po_rozpadzie_zwiazku.md`
