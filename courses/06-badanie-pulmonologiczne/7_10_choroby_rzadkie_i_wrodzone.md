@@ -208,3 +208,120 @@ Najważniejsza umiejętność: nie łącz różnych typów danych tak, jakby odp
 16. 🇺🇸 [COPD Foundation: Genetic COPD — Help Find the (Alpha-) One, YouTube](https://www.youtube.com/watch?v=v0zSquH3ros) — materiał dla personelu z udziałem Roberta Sandhausa; wykorzystać wyłącznie po recenzji treści i aktualności przez prowadzącego.
 
 Adresy i dostępne opisy sprawdzono 25.12.2026. Pełne nagrania nie zostały obejrzane, więc nie przypisuje się im twierdzeń ani sygnatur czasowych. Nie odtwarzać procedur materiałowych, nie korzystać z opisanych źródeł w celu kwalifikacji leczenia. Wymagana recenzja pulmonologa i specjalisty genetyki oraz test importu Moodle w środowisku testowym.
+
+
+## 7.10.2. 🧩 Pierwotna dyskineza rzęsek: ujemny wynik w jednej metodzie a zakres całej oceny
+
+### 🎯 Cel i organizacja
+
+Uczestnik potrafi odróżnić informacje dotyczące budowy, funkcji oraz innych cech rzęsek od formalnej interpretacji całej dokumentacji. Umie rozpoznać różnicę między wynikiem ujemnym, nierozstrzygającym i brakiem wyniku; wyjaśnia, dlaczego wyniki dwóch metod mogą dostarczać uzupełniających się informacji. Czas: około 80 minut. Materiały: papierowe karty z gotowym opisem fikcyjnej kontroli archiwum, tekst wytycznych oraz kalkulator. Nie pobieramy materiału biologicznego, nie wykonujemy badań rzęsek ani pomiarów tlenku azotu, nie analizujemy sekwencji genetycznych, nie stosujemy progów diagnostycznych ani nie kwalifikujemy do żadnej procedury. Praktyka dotyczy wyłącznie lektury raportów.
+
+### 1. 📚 Dlaczego odrębne cechy nie są zamienne?
+
+Pierwotna dyskineza rzęsek (PCD) jest rzadką grupą genetycznie uwarunkowanych zaburzeń związanych z nieprawidłowym działaniem rzęsek ruchomych. Rzęski uczestniczą m.in. w funkcjonowaniu mechanizmu oczyszczania dróg oddechowych. PCD wiąże się z bardzo zróżnicowanym obrazem choroby, a objawy mogą dotyczyć dróg oddechowych, nosa, zatok, uszu oraz u części osób występują zaburzenia ułożenia narządów. Żadna z tych pojedynczych informacji nie jest samodzielnym rozpoznaniem. Oficjalny polski portal chorób rzadkich pomaga w poznaniu podstawowego spektrum problemów [7], natomiast aktualne zalecenia ERS i ATS z 2025 r. szczegółowo omawiają ograniczenia różnych metod diagnostycznych [8].
+
+Przy czytaniu wytycznych ważne jest rozróżnienie między testem odniesienia, testem uzupełniającym a końcową oceną specjalistyczną. Termin „test odniesienia” określa rolę danej metody w zdefiniowanym procesie oceny; nie znaczy automatycznie, że metoda jest doskonała lub obejmuje każdy możliwy mechanizm choroby. Wspólne wytyczne ERS/ATS wskazują rolę transmisyjnej mikroskopii elektronowej oraz odpowiedniej oceny genetycznej, a także metod uzupełniających: oceny wzorca ruchu rzęsek za pomocą szybkiej mikroskopii wideo, immunofluorescencji i nosowego tlenku azotu. Dokument podkreśla potrzebę wspólnej interpretacji wyników, uwzględnienia obrazu klinicznego i doświadczenia wyspecjalizowanego ośrodka.
+
+| Typ informacji w raporcie | Co opisuje | Czego sam wynik nie rozstrzyga |
+|---|---|---|
+| TEM — transmisyjna mikroskopia elektronowa | Wybrane cechy ultrastruktury rzęsek | Pełnego obrazu funkcji i wszystkich możliwych przyczyn PCD |
+| Raport genetyczny | Znaleziska genetyczne w zakresie i metodzie raportu | Każdego mechanizmu choroby ani rozpoznania na podstawie niepewnego znaleziska |
+| HSVM — szybka mikroskopia wideo | Ocenę wybranych aspektów wzorca ruchu rzęsek | Samodzielnego różnicowania wszystkich przyczyn nieprawidłowości |
+| IF — immunofluorescencja | Obraz wybranych białek w zakresie badanej metody | Pełnej obecności i funkcji wszystkich białek rzęsek |
+| nNO — nosowy tlenek azotu | Wynik określonej miary w odpowiednio opisanej metodzie | Rozpoznania lub wykluczenia PCD bez uwzględnienia pozostałych danych |
+
+Wymienione role są opisowe, a nie instrukcją wyboru badań. Nie każda osoba wymaga identycznego zestawu metod, a wytyczne nie ustalają jednej uniwersalnej kolejności wszystkich testów. Wspólny dokument ERS/ATS wskazuje, że pojedynczy wynik ujemny nie wystarcza do wykluczenia PCD, szczególnie gdy obraz kliniczny wskazuje na duże podejrzenie. Zbieżność wyników i ich właściwa ocena mają znaczenie, ale nie sprowadza się jej do głosowania „dwa plusy przeciw jednemu minusowi”. Kursant nie klasyfikuje prawdziwych wyników ani nie ustala prawdopodobieństwa rozpoznania dla osoby.
+
+### 2. Trzy statusy, których nie wolno utożsamiać
+
+Wyrażenia „ujemny”, „nierozstrzygający” i „nie wykonano” odpowiadają na różne pytania. Wynik ujemny w zakresie metody oznacza, że w ważnym raporcie nie stwierdzono określonego znaleziska według jej kryteriów. Wynik nierozstrzygający opisuje sytuację, w której dostępna informacja nie daje jednoznacznego rozstrzygnięcia przewidzianego w danej metodzie. Nie jest tym samym co brak wykonania, ponieważ pewne dane zostały uzyskane. Brak wyniku oznacza, że nie mamy odpowiedniej informacji: może nie istnieć wykonany raport albo nie mamy do niego dostępu. Przyczyny braku nie wolno zgadywać.
+
+Zdarza się również, że dokument zawiera sprzeczność: podsumowanie podaje jeden status, a załącznik inny. Należy zachować oba opisy i możliwość ich weryfikacji, ponieważ nie możemy samodzielnie zdecydować, czy chodzi o różne wersje, zakresy, obiekty albo inny błąd dokumentacyjny. Sam status nierozstrzygający nie oznacza sprzeczności, a sprzeczność między raportami nie jest tożsama z potwierdzeniem choroby.
+
+Wyniki odnoszące się do różnych cech mogą być właściwie opisane, choć nie są identyczne. Jeżeli raport o budowie i raport o funkcji obejmują różne aspekty, nie wolno prostym odejmowaniem jednego od drugiego otrzymywać „ostatecznego wyniku”. Warto zachować odrębne pola, wskazanie metody i związek z właściwym dokumentem. Te zasady stosujemy w ćwiczeniu bez żadnego wykorzystania biologicznego.
+
+### 3. 📋 Przykład rozwiązany: pokrycie dwóch metod w papierowym archiwum
+
+Fikcyjna redakcja ma katalog ośmiu papierowych kopert. W każdej może znajdować się jedna umowna cecha powierzchni A lub cecha opisu B. Nauczyciel przygotował kompletne karty odniesienia dla wszystkich kopert, aby umożliwić jednoznaczny rachunek. Cztery grupy opisują rzeczywiste (z definicji modelu) znaleziska obu odczytów, a nie występowanie chorób. Żaden wynik ani udział z tabeli nie jest charakterystyką testu PCD.
+
+| Koperta | Odczyt A: cecha widoczna | Odczyt B: cecha widoczna |
+|---|---|---|
+| K1 | tak | tak |
+| K2 | tak | nie |
+| K3 | nie | tak |
+| K4 | tak | nie |
+| K5 | nie | tak |
+| K6 | nie | nie |
+| K7 | nie | nie |
+| K8 | tak | tak |
+
+Zbiór kopert z odnotowaną cechą A to {K1,K2,K4,K8}; z cechą B to {K1,K3,K5,K8}. Liczba obu zbiorów wynosi 4, więc każda cecha występuje w połowie katalogu. Zbiory nie są jednak identyczne. Ich część wspólna to K1 i K8, czyli 2 koperty. Co najmniej jedną cechę odnotowano w 4 + 4 − 2 = 6 kopertach, czyli 75% katalogu. Wynik 8/8 wzięty z prostego sumowania obu liczników podwójnie policzyłby K1 oraz K8.
+
+Druga hipotetyczna redakcja również ma cztery koperty z cechą A i cztery z cechą B, ale tym razem dokładnie te same koperty mają obie cechy. Część wspólna wynosi 4, suma zbiorów 4, więc co najmniej jedną cechę odnotowano w połowie katalogu. Trzecia redakcja ma całkowicie rozłączne zbiory o tej samej liczebności, co daje sumę zbiorów 8. Te trzy modele mają identyczne odsetki A i B, lecz różne zakresy uzupełniania informacji.
+
+Żaden z tych wyników nie jest obliczeniem czułości lub swoistości dla PCD. W zabawie nie ma zdefiniowanego rozpoznania, populacji referencyjnej ani prawdziwego testu medycznego. Pokazujemy jedynie, że wspólna informacja o nakładaniu zbiorów jest potrzebna do ustalenia ich sumy. W szczególności nie wolno zakładać niezależności metod wyłącznie dlatego, że mają inne nazwy lub badają odrębne aspekty. W badaniach medycznych potrzebne są właściwe dane, porównania referencyjne i analiza zależności.
+
+### 4. 🗂️ Brak danych zmienia zakres tego, co wiemy
+
+W kolejnym fikcyjnym modelu dostępne są karty:
+
+| ID | A | B |
+|---|---|---|
+| P1 | tak | tak |
+| P2 | tak | nie |
+| P3 | nie | tak |
+| P4 | nie | nierozstrzygający |
+| P5 | brak | tak |
+| P6 | nie | nie |
+
+Co najmniej jedną cechę potwierdzono w P1, P2, P3 i P5. P6 ma oba odczyty ujemne, w P4 nie wiemy, czy cecha B występuje, ponieważ jej karta jest nierozstrzygająca. Możemy zatem powiedzieć „co najmniej cztery z sześciu kopert mają potwierdzoną co najmniej jedną cechę; przy P4 nie ma rozstrzygnięcia, a P6 nie ma obu cech w dostępnych odczytach”. Nie można twierdzić, że wszystkie pozostałe koperty są ujemne. Możliwa liczba kopert z co najmniej jedną cechą w abstrakcyjnym modelu wynosi 4 albo 5. W P5 brak A nie zmienia informacji o wystąpieniu co najmniej jednej cechy, ponieważ B jest potwierdzone. Nie uprawnia to jednak do wypełnienia pola A.
+
+Jeżeli pytamy o pełne pokrycie obu odczytów, jednoznaczne dane A i B mają P1, P2, P3 i P6; P4 i P5 nie mają pełnej rozstrzygającej pary. Zatem pełne pokrycie wynosi 4/6, ale to inny wskaźnik niż liczba kopert z potwierdzoną co najmniej jedną cechą. W tej tabeli wyniki liczbowe są równe przypadkowo; liczone są różne obiekty. To dobry przykład, dlaczego każdemu ilorazowi należy przypisać słowny licznik i mianownik.
+
+### 5. 🗺️ Diagram lektury raportów, nie algorytm diagnostyczny
+
+~~~mermaid
+flowchart TD
+    A["Ustal ID, datę, wersję i zakres dokumentu"] --> B["Przeczytaj status każdej metody osobno"]
+    B --> C{"Czy wynik jest jednoznaczny?"}
+    C -->|Nie| D["Oznacz brak lub nierozstrzygnięcie i zachowaj opis"]
+    C -->|Tak| E["Zapisz wynik z jego zakresem"]
+    D --> F["Sprawdź, czy dokumenty dotyczą tego samego przypadku"]
+    E --> F
+    F --> G["Zestaw rozbieżności i otwarte pytania"]
+    G --> H["Przekaż dokumentację właściwemu specjaliście"]
+~~~
+
+**Opis alternatywny:** sprawdź tożsamość i zakres każdego dokumentu. Odczytaj status osobno, nie zamieniając braku i nierozstrzygnięcia w ujemny wynik. Zestaw dokumenty z uwzględnieniem dat, tożsamości i zakresów, a rozbieżności pozostaw jako pytania wymagające kompetentnej oceny. To schemat organizacji informacji, nie sposób ustalania rozpoznania ani wyboru procedur.
+
+### 6. Bezpieczna komunikacja i ćwiczenia
+
+W realnej opiece nie należy przypisywać człowiekowi rozpoznania na podstawie pojedynczej cechy lub informacji w mediach. Informacja o nieprawidłowym bądź ujemnym wyniku ma znaczenie w określonym zakresie i kontekście. Gdy wątpliwości pozostają, właściwe pytanie dotyczy tego, kto jest odpowiedzialny za interpretację pełnych danych i jakie ograniczenia wskazała dana metoda. Nie należy samodzielnie zamawiać badań, proponować terapii, odstawiać leków ani powtarzać procedur. Przy nagłym zagrożeniu zdrowia lub życia potrzebna jest odpowiednia pilna pomoc, bez czekania na całość dokumentacji.
+
+**Zadanie 1.** W katalogu 12 kopert cechę A odnotowano na 7, B na 6, obie na 4. Oblicz liczbę i udział kopert z co najmniej jedną cechą oraz kopert mających tylko A i tylko B. Co by się stało, gdyby dodać oba liczniki bez odejmowania powtórzeń?
+
+**Zadanie 2.** W nowym katalogu 10 kopert A i B występują odpowiednio na 5 oraz 5 kopertach. Nie podano przecięcia. Wskaż najmniejszą i największą możliwą liczebność sumy zbiorów. Podaj po jednym układzie, który realizuje te granice, nie zakładając niezależności.
+
+**Zadanie 3.** Trzy fikcyjne karty: A1 ma odczyt A = tak i B = brak; A2 ma A = nie i B = nierozstrzygający; A3 ma A = nie i B = nie. Wskaż, dla których kart co najmniej jedna cecha jest potwierdzona, dla których wynik pozostaje nieznany oraz gdzie oba odczyty są ujemne w zakresie modelu. Następnie ustal liczbę pełnych, jednoznacznych par.
+
+**Zadanie 4.** Fikcyjna notatka brzmi: „Metoda budowy była ujemna, więc wszystkie metody są ujemne; nierozstrzygający wynik innego raportu liczę jako wynik ujemny i zamykam sprawę”. Napisz korektę. Wskaż co najmniej trzy informacje, które należy zachować przy przekazywaniu dokumentów, w tym zakres metody i niepewność statusu. Nie wydawaj rozpoznania.
+
+### 7. ✅ Klucz odpowiedzi i rubryka
+
+1. Suma zbiorów wynosi 7 + 6 − 4 = 9 kopert, czyli 75% z 12. Tylko A: 7 − 4 = 3; tylko B: 6 − 4 = 2. Dodanie liczników daje 13, co wskazuje na podwójne zliczenie części wspólnej.
+2. Najmniejsza liczebność sumy to 5 przy identycznych zbiorach; największa 10 przy całkowicie rozłącznych zbiorach. Znajomość liczebności obu zbiorów nie ustala ich przecięcia. Nie znamy zależności tylko na podstawie tych liczb.
+3. A1: co najmniej jedna cecha potwierdzona, B brak. A2: status co najmniej jednej cechy nierozstrzygnięty, A ujemny. A3: oba odczyty ujemne w zdefiniowanym modelu. Pełna para jednoznacznych odczytów istnieje tylko w A3. Nie jest to rozpoznanie ani wykluczenie choroby.
+4. Przykład: „W raporcie określonej cechy budowy odnotowano wynik ujemny. Drugi raport pozostaje nierozstrzygający; nie jest to wynik ujemny. Ocena całej dokumentacji wymaga ustalenia zakresów i właściwej interpretacji. Przekazujemy identyfikator, datę i wersję dokumentu, metodę oraz jej zakres, status i ograniczenia”. O dalszej ocenie decyduje uprawniony specjalista.
+
+Rubryka: 12 pkt, po 3 za każde zadanie. Zadanie 1: po 1 za sumę/udział, dwa rozłączne podzbiory oraz uzasadnienie podwójnego zliczenia. Zadanie 2: po 1 za każdą granicę i poprawne uzasadnienie. Zadanie 3: po 1 za właściwy status każdej grupy kart oraz liczbę pełnych par w uzasadnieniu. Zadanie 4: po 1 za korektę nieuprawnionego wniosku, nierozstrzygnięcie oraz zakres przekazywanych informacji. Próg formatywny 9/12, po poprawie istotnych błędów. Nie jest to kwalifikacja medyczna.
+
+### 8. 🌍 Słownik i źródła
+
+**Ultrastruktura:** szczegółowa budowa struktur biologicznych, odrębna od ich funkcji. **Metoda uzupełniająca:** metoda dostarczająca innego rodzaju informacji; nie jest automatycznie samodzielnym rozstrzygnięciem. **Część wspólna:** pozycje należące do obu zbiorów. **Suma zbiorów:** wszystkie unikalne pozycje należące do co najmniej jednego zbioru. **Nierozstrzygający:** status informacji, która nie daje jednoznacznego wyniku według jej zakresu. 
+
+7. Ministerstwo Zdrowia, Polska, [Pierwotna dyskinezja rzęsek](https://chorobyrzadkie.gov.pl/pl/choroby-rzadkie/244), polski portal informacyjny chorób rzadkich.
+8. Shoemark i współautorzy, ERS/ATS, 2025, [European Respiratory Society and American Thoracic Society guidelines for the diagnosis of primary ciliary dyskinesia](https://publications.ersnet.org/content/erj/66/6/2500745), angielski pełny tekst aktualnych wspólnych wytycznych, dokument podstawowy dla tej lekcji.
+9. ERS Respiratory Channel, [European Respiratory Society and American Thoracic Society guidelines for the diagnosis of PCD](https://channel.ersnet.org/media-114704-european-respiratory-society-and-american-thoracic-society-guidelines-for-the-diagnosis-of-primary-ciliary-dyskinesia), angielski materiał instytucjonalny ułatwiający odczyt celów wytycznych.
+10. Imperial College London, Centre for Paediatrics and Child Health, Wielka Brytania, wykład prof. Claire Hogg z 18.06.2020, [Primary Ciliary Dyskinesia: PaeCH Teaching for Trainees](https://www.youtube.com/watch?v=Ozd4XHLwcIw), angielski materiał edukacyjny o kontekście podejrzenia choroby. Jest starszy niż wspólne wytyczne z 2025 r. i nie zastępuje ich aktualnego tekstu.
+
+Sprawdzono adresy i opisy 25.12.2026. Nie odtworzono, nie pobrano i nie kopiowano materiału filmowego; linki pełnią funkcję odsyłaczy. Nie potwierdzono równie trafnych otwartych wykładów czeskich, słowackich, rosyjskojęzycznych lub chińskich dotyczących dokładnie zakresu omawianej aktualizacji, więc je pominięto.
