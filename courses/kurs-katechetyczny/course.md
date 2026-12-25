@@ -3535,7 +3535,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.1. Choroba w doświadczeniu biblijnym
 - Plik: `60_01_choroba_w_doswiadczeniu_biblijnym.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](60_01_choroba_w_doswiadczeniu_biblijnym.md)
 
 #### 60.2. Księga Hioba i problem cierpienia niewinnych
 - Plik: `60_02_ksiega_hioba_i_problem_cierpienia_niewinnych.md`
