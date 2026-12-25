@@ -516,8 +516,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (granice władzy i ochrona dobra dziecka)
 
 #### 8.14. Rozwiązywanie konfliktów rodzinnych z zachowaniem bezpieczeństwa
-- Plik: `08_14_rozwiazywanie_konfliktow_rodzinnych_z_zachowaniem_bezpieczenstwa.md`
-- Status: do opracowania
+- Plik: [08_14_rozwiazywanie_konfliktow_rodzinnych_z_zachowaniem_bezpieczenstwa.md](08_14_rozwiazywanie_konfliktow_rodzinnych_z_zachowaniem_bezpieczenstwa.md)
+- Status: opracowanie praktyczne do recenzji (bezpieczeństwo i dobrowolność)
 
 #### 8.15. Triarchia Rodu w Księgach I, II i Va Kodeksu Kościoła Domowego
 - Plik: `08_15_triarchia_rodu_w_ksiegach_i_ii_i_va_kodeksu_kosciola_domowego.md`
