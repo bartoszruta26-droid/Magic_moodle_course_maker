@@ -5118,7 +5118,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.15. Ochrona małoletnich, etyka, granice kompetencji i współpraca duszpasterska
 - Plik: `93_15_ochrona_maloletnich_etyka_granice_kompetencji_i_wspolpraca_duszpasterska.md`
-- Status: do opracowania — ścieżka formacyjna: katechety.
+- Status: opracowanie praktyczne (740 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: katechety. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](93_15_ochrona_maloletnich_etyka_granice_kompetencji_i_wspolpraca_duszpasterska.md)
 
 
 #### 93.16. Posługa ustanowionego katechety, misja kanoniczna i kwalifikacje nauczyciela religii
