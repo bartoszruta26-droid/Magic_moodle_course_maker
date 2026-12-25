@@ -943,3 +943,167 @@ Każdy wniosek powinien spełniać cztery warunki:
 - uwzględniać ograniczenia metody i przyjęte kryteria;
 - odpowiadać na pytanie kliniczne, bez przypisywania badaniu większej mocy diagnostycznej niż rzeczywiście posiada;
 - prowadzić do adekwatnego, proporcjonalnego i udokumentowanego dalszego postępowania.
+
+
+## 25. 🎨 Pracownia interpretacji mapy Dopplera: udział pikseli sygnału zależy od wybranego obszaru
+
+**Czas pracy: 50–70 minut.** Uzupełnienie części 7 „Ocena unaczynienia guzków tarczycy”, 12 „Interpretacja wyniku” oraz 13 „Ograniczenia metody”. Praktyka opiera się na prostych planszach papierowych, a nie na skanowaniu człowieka czy konfigurowaniu urządzeń medycznych. Wszystkie obrazy, pola, liczby i opisy są fikcyjne. Procenty obliczone w zadaniach nie są wartościami referencyjnymi ani progami diagnostycznymi dla jakiejkolwiek choroby. Nie odtwarzają rzeczywistych badań pacjentów i nie pozwalają rozpoznawać chorób tarczycy.
+
+### 25.1. 🎯 Cel dydaktyczny
+
+Po wykonaniu pracowni uczestnik potrafi:
+
+- wyjaśnić znaczenie obszaru zainteresowania, czyli ROI, przy interpretacji cyfrowego obrazu USG;
+- obliczyć udział pikseli zakodowanych jako sygnał dopplerowski w zdefiniowanym polu i zapisać jego licznik oraz mianownik;
+- odróżnić zmianę procentu sygnału wynikającą ze zmiany liczby oznaczonych pikseli od zmiany wynikającej ze zmiany granic ROI;
+- pokazać na papierowej planszy, że taki sam udział procentowy może odpowiadać odmiennej liczbie pikseli i innemu przestrzennemu rozkładowi sygnału;
+- wyjaśnić, dlaczego wskaźnik udziału pikseli nie jest równoznaczny z przepływem objętościowym, liczbą naczyń ani aktywnością hormonalną;
+- sporządzić opis porównywalności dwóch fikcyjnych obrazów i osobno wskazać ograniczenia interpretacji.
+
+### 25.2. 📚 Fundament teoretyczny: co właściwie przedstawia piksel mapy Dopplera?
+
+Ultrasonografia w skali szarości służy do przedstawienia przestrzennego rozmieszczenia ech pochodzących z badanej okolicy. Na tę informację można nakładać dodatkowe dane dotyczące wykrytych sygnałów związanych z ruchem rozpraszaczy, na przykład krwinek. Współczesne aparaty mogą stosować różne techniki dopplerowskie. Kodowanie na mapie zależy od danego trybu, sposobu przetwarzania sygnału i ustawień aparatu. Obraz w kolorze nie jest fotograficznym obrazem rzeczywistej ilości krwi w tkance.
+
+W części badań naukowych wykorzystuje się wskaźnik obliczany przez zliczenie pikseli sygnałowych w wyznaczonym obszarze zainteresowania. Przykładowo w pracy dotyczącej ultrasonografii dopplerowskiej tarczycy [1] opisano wskaźnik będący stosunkiem liczby pikseli kolorowych do liczby wszystkich pikseli w wyznaczonym polu. W badaniach nad unaczynieniem guzków [2] zwrócono także uwagę na możliwość oddzielnego rozpatrywania pola obwodowego i centralnego. Nie oznacza to, że każdy aparat stosuje dokładnie tę samą definicję, sposób przetwarzania albo protokół. Nie przenosimy żadnych progów z badań naukowych do scenariuszy pracowni.
+
+Obszar zainteresowania, określany skrótem ROI, jest zbiorem punktów obrazu, które uczestniczą w określonym obliczeniu lub opisie. Może to być obszar wyznaczony zgodnie z granicą struktury na danym przekroju, mniejszy fragment tkanki albo pole porównawcze. W rzeczywistej analizie trzeba rozróżnić pole, w którym aparat prezentuje mapę koloru, oraz granicę ROI wybraną do obliczenia wskaźnika. Nie zawsze są tym samym. Jeśli analizujący włączy do ROI okolice poza badaną strukturą, sąsiednie naczynia lub elementy interfejsu ekranowego, zmieni skład zbioru danych.
+
+Przyjęte tutaj pojęcia:
+
+| Wielkość | Pytanie, na które odpowiada | Czego nie rozstrzyga? |
+| --- | --- | --- |
+| Liczba oznaczonych pikseli | Ile pól spełniło kryterium oznaczenia sygnałem? | Jaka jest ich rzeczywista objętość tkanki albo liczba naczyń? |
+| Liczba wszystkich pikseli ROI | Ile pól objęto analizą? | Czy obszar został prawidłowo wyznaczony? |
+| Udział procentowy | Jaka część pola analizy jest oznaczona sygnałem? | Jaki jest przepływ objętościowy? |
+| Rozmieszczenie sygnału | Gdzie w obrębie pola występują oznaczone punkty? | Jaka jest etiologia zmiany? |
+| Przepływ objętościowy | Jaka objętość przepływa w określonym czasie w zdefiniowanym układzie? | Nie można go wyliczyć z samej liczby pikseli koloru. |
+
+Przepływ objętościowy i udział pikseli mają różną naturę fizyczną. Pierwsza wielkość ma wymiar objętości podzielonej przez czas, druga jest ilorazem dwóch liczb pól i nie ma wymiaru fizycznego. Jeżeli w raporcie określenie „wskaźnik unaczynienia” odnosi się do procentowego pokrycia pola mapą sygnału, nie należy go nazywać bezpośrednim pomiarem objętości krwi przepływającej w jednostce czasu. W tej lekcji używamy nazwy „udział sygnału”, aby przypominać, co rzeczywiście policzono.
+
+Rozkład koloru zależy również od możliwości wykrywania i przetwarzania sygnału. Badanie porównawcze technik dopplerowskich tarczycy [1] wykazało odmienne wyniki wskaźnika przy zastosowaniu różnych technik. W pracy o ilościowej ultrasonografii mikronaczyniowej [3] badacze określili sposób wyznaczania obszaru i wyboru fazy obrazu. Dlatego liczba procentowa bez opisu metody i pola nie jest wystarczająca do rzetelnego porównania. Różnica może wynikać z właściwości biologicznych, techniki, przekroju, czasu obserwacji albo sposobu liczenia. Bez dodatkowych danych nie rozstrzygamy jej przyczyny.
+
+### 25.3. 🔬 Pracownia na papierze: kontrolowany model pikseli
+
+Narysuj kwadrat z 10 rzędami po 10 pól. Pola oznaczone literą X reprezentują w tej pracowni umowny sygnał dopplerowski. Pole oznaczone kropką oznacza brak sygnału w wizualizacji modelowej. Kropka nie oznacza braku komórek, naczyń ani rzeczywistego przepływu. Papier nie zawiera danych, które pozwalałyby ustalić takie informacje.
+
+Poniższa plansza stanowi dokładnie 100 jednakowych pól. Dwadzieścia znajduje się w obrębie regionu oznaczonego X. Możesz przepisać planszę lub wykorzystać jej zapis tekstowy. Nie potrzebujesz odróżniania kolorów.
+
+```text
+. . . . . . . . . .
+. . . . . . . . . .
+. . X X X X X . . .
+. . X X X X X . . .
+. . X X X X X . . .
+. . X X X X X . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+. . . . . . . . . .
+```
+
+W modelu stosujemy wzór:
+
+**Udział sygnału [%] = liczba pól X w ROI / liczba wszystkich pól w ROI × 100%.**
+
+Przyjmijmy dwa różne ROI na tej samej papierowej planszy:
+
+- ROI A obejmuje wszystkie 100 pól, czyli pełną planszę;
+- ROI B obejmuje rzędy 1–5 i wszystkie 10 kolumn, czyli górną połowę planszy.
+
+Teraz policz sam. Dla A mamy 20 pól X i 100 pól ogółem, zatem udział wynosi 20%. Dla B pozostają trzy rzędy zawierające po pięć pól X, czyli 15 pól sygnału z 50 ogółem. Wynik wynosi 30%. Nie zmieniliśmy ani jednego pola na planszy, nie dodaliśmy również żadnego sygnału. Jedyną zmienną była granica ROI. Mimo że do B należy mniej oznaczonych pól niż do A, procent obliczony dla B jest większy.
+
+Można również wyznaczyć ROI C zawierające rzędy 2–6 i wszystkie kolumny. Obejmuje ono wszystkie 20 pól X i 50 pól ogółem. Udział sygnału wynosi 40%. Zauważ, że wartości 20%, 30% i 40% pochodzą z identycznego pierwotnego obrazu. Nie są trzema pomiarami zmian przepływu. Są trzema odpowiedziami na pytanie o różne obszary tego samego obrazu.
+
+```mermaid
+flowchart TD
+A["Obraz z mapą Dopplera"] --> B["Ustal granicę ROI i liczbę pól"]
+B --> C["Policz pola oznaczone sygnałem"]
+C --> D["Oblicz udział: oznaczone / wszystkie"]
+D --> E{"Czy porównanie zachowuje ROI, przekrój i metodę?"}
+E -->|Nie lub brak danych| F["Opisz różnicę warunków"]
+E -->|Tak| G["Porównaj udział sygnału"]
+F --> H["Nie utożsamiaj wyniku z objętością przepływu"]
+G --> H
+H --> I["Osobno zapisz morfologię i ograniczenia"]
+```
+
+**Tekst alternatywny:** schemat rozpoczyna się od obrazu z mapą Dopplera. Najpierw należy wskazać granicę ROI, potem policzyć wszystkie pola i pola oznaczone sygnałem, a następnie obliczyć stosunek tych liczb. Przed zestawieniem dwóch wartości trzeba sprawdzić, czy odnoszą się do porównywalnego pola, metody i przekroju. Jeśli nie, odnotowuje się różnicę warunków. Nawet przy porównywalnych warunkach udział pola sygnałowego nie jest pomiarem przepływu objętościowego. Morfologię i ograniczenia należy zapisać osobno.
+
+### 25.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący daje uczestnikowi fikcyjne karty dokumentacyjne. Symbol M1 oznacza umowny sposób tworzenia mapy, M2 inny sposób; nie reprezentują one rzeczywistych ustawień urządzenia. Wartości nie pochodzą z badania biologicznego.
+
+| Karta | Liczba wszystkich pól ROI | Liczba X | Tryb modelowy | Informacja o ROI i obrazie |
+| --- | ---: | ---: | --- | --- |
+| A | 100 | 20 | M1 | Cała plansza pierwotna |
+| B | 50 | 15 | M1 | Górna połowa tej samej planszy |
+| C | 50 | 20 | M1 | Rzędy 2–6 tej samej planszy |
+| D | 100 | 30 | M1 | Inna plansza, pole zdefiniowane jak w A |
+| E | 100 | 30 | M2 | Inna technika tworzenia mapy |
+| F | 200 | 40 | M1 | Większy obraz, inny rozmiar ROI |
+
+Obliczenia: A = 20/100 × 100% = 20%; B = 15/50 × 100% = 30%; C = 20/50 × 100% = 40%; D i E = 30/100 × 100% = 30%; F = 40/200 × 100% = 20%.
+
+Porównanie A i C pozwala nauczyć się zależności od mianownika. Obie karty zawierają 20 pól X. Udział zmienił się z 20% na 40%, lecz liczba punktów sygnału jest identyczna. Różnica wynika wyłącznie z tego, że w C rozpatrzono 50 pól, a nie 100. Porównanie B i D uczy odwrotnej zależności. Obie wartości procentowe wynoszą 30%, lecz B obejmuje 15 pól z sygnałem, a D 30. Takie same procenty nie oznaczają równych liczników.
+
+A i D mają w fikcyjnym modelu ten sam rozmiar pola oraz tryb. Możemy więc poprawnie opisać, że liczba oznaczonych pól wzrosła z 20 na 30, udział wzrósł o 10 punktów procentowych, a względna zmiana udziału wynosi (30 − 20)/20 × 100% = 50%. Nie wolno z tego wnioskować, że przepływ krwi wzrósł o 50%. Różnica dotyczy wskaźnika obrazu.
+
+D i E mają ten sam licznik i mianownik, lecz różne techniki tworzenia mapy. Równość wyniku to obserwacja liczbowa, nie dowód, że techniki wykryły ten sam zakres i rozmieszczenie sygnału. F ma 40 pól X, czyli dwa razy więcej niż A, a jego udział wynosi również 20%. Jeżeli większy obraz powstał w wyniku zmiany skali prezentacji albo rozdzielczości, trzeba dodatkowo ustalić, czy porównywana liczba pikseli ma to samo odniesienie przestrzenne. W tej pracowni położenie, wielkość pola i identyfikator obrazu pozostają ważną częścią dokumentacji.
+
+### 25.5. 🧩 Scenariusze interpretacyjne: obraz, proporcja i rozmieszczenie
+
+**Scenariusz 1: dwa układy o identycznym udziale.** Na papierowej planszy 6 × 6 oznacz dokładnie 12 pól X. W pierwszej wersji umieść je wzdłuż górnej i lewej krawędzi oraz w jednym dodatkowym sąsiednim polu przy brzegu. W drugiej wersji rozmieść 12 pól w trzech środkowych rzędach, w czterech środkowych kolumnach. Niezależnie od układu udział będzie wynosił 12/36 × 100% = około 33,3%. Pierwsza plansza ma w modelu rozkład brzeżny, druga bardziej centralny. Wskaźnik liczbowy nie informuje, gdzie sygnał występuje. Prowadzący powinien przyjąć każdy poprawny rozkład 12 pól zgodny z poleceniem; nie chodzi o odtworzenie wyglądu naczyń.
+
+**Scenariusz 2: pole poza strukturą.** Na planszę A dołącz dodatkowy obszar 20 pól, w których 10 oznaczono X. Jeśli oba obszary zostałyby potraktowane jako jedno ROI, licznik wyniósłby 30, mianownik 120, a udział 25%. W pierwotnej planszy było 20%. Zmiana wynika z dołączenia fragmentu o innym rozkładzie sygnału. W realnej interpretacji trzeba osobno ocenić, czy dodatkowy fragment należy do właściwie zdefiniowanego ROI. Nie rozstrzygamy tego z procentów.
+
+**Scenariusz 3: zerowy wskaźnik.** Karta papierowa ma 80 pól i ani jednego X. Możemy powiedzieć, że w umownej mapie nie oznaczono żadnego pola sygnałem, a udział wynosi zero. Nie możemy powiedzieć, że biologicznie nie ma tam przepływu. Brak zarejestrowanego lub zakodowanego sygnału może być zależny od warunków wykrywania i metody. Również w prawdziwej praktyce opis obrazu niediagnostycznego lub ograniczonego powinien zachować tę odrębność.
+
+W ocenie tarczycy mapy dopplerowskie mogą stanowić uzupełnienie pozostałych danych, ale nie powinny być traktowane jako samodzielny test rozstrzygający o złośliwości zmiany. Wytyczne ETA z 2023 r. [5] omawiają ocenę ultrasonograficzną guzków i wskazują, że wartość wzorca unaczynienia dla określania ryzyka złośliwości pozostaje przedmiotem dyskusji. Podstawą dydaktycznego ćwiczenia jest opis cechy obrazu i ograniczeń w odniesieniu do pełnego kontekstu, a nie stawianie rozpoznania z jednego obliczenia.
+
+### 25.6. ✍️ Praca własna
+
+1. Karta X zawiera 30 pól sygnału w ROI liczącym 150 pól. Karta Y zawiera te same 30 pól w innym ROI liczącym 100 pól. Oblicz udziały, a następnie wyjaśnij różnicę w punktach procentowych. Czy zmiana dowodzi, że przepływ objętościowy wzrósł?
+2. Karta P zawiera 24 pola sygnału na 80 pól, karta Q 48 pól na 160. Oblicz udziały. Wskaż podobieństwo i różnicę obu kart oraz informację, jakiej potrzebujesz, aby porównać obszary w jednostkach długości lub powierzchni.
+3. Na papierowej planszy 8 × 8 oznacz 16 pól X. Zbuduj drugi układ z tą samą liczbą X, lecz odmiennym przestrzennym rozmieszczeniem. Podaj oba udziały procentowe i wyjaśnij, dlaczego pojedyncza liczba nie odtwarza całej mapy.
+4. Kursant pisze: „Na pierwszym obrazie 40% sygnału, na drugim 50%. Udowodniono wzrost unaczynienia o 25%”. W dokumentach podano jednak tylko procenty, bez wielkości ROI, przekroju i trybu mapy. Popraw wniosek tak, żeby rozróżniał obliczenie matematyczne od oceny biologicznej.
+5. Przygotuj krótką notatkę o kartach D i E. Zapisz licznik, mianownik, udział i różnicę w sposobie tworzenia mapy, a także informację o ograniczeniu interpretacji. Nie określaj typu choroby ani dalszego leczenia na podstawie tych kart.
+
+### 25.7. ✅ Odpowiedzi z uzasadnieniem
+
+1. X = 30/150 × 100% = 20%, Y = 30/100 × 100% = 30%. Różnica to 10 punktów procentowych. Liczba punktów sygnału pozostała taka sama, zmienił się mianownik. Nie wynika z tego żadna określona zmiana przepływu objętościowego.
+2. Oba udziały wynoszą 30%. Q zawiera dwukrotnie więcej wszystkich pól i pól sygnałowych niż P. Porównanie powierzchni wymagałoby znaczenia przestrzennego pojedynczego piksela i granic pola w rzeczywistym obrazie. W pracy papierowej nie przypisujemy pikselom wymiarów medycznych.
+3. Obie wartości wynoszą 16/64 × 100% = 25%. Możliwe jest rozmieszczenie 16 pól w centralnym kwadracie 4 × 4 oraz inny układ 16 pól bliżej obwodu. Zliczenie usuwa informację przestrzenną; nie rekonstruuje położenia X.
+4. Poprawny zapis: „Udziały podane w dwóch raportach to 40% i 50%. Różnica wynosi 10 punktów procentowych, co odpowiada matematycznej zmianie względnej udziału o 25%. Nie ustalono porównywalności ROI, przekroju i metody. Nie można z tych danych rozstrzygnąć zmiany rzeczywistego przepływu ani unaczynienia”.
+5. Przykładowa notatka: „W kartach D i E zliczono po 30 oznaczonych pól w obszarach liczących po 100 pól; udział wynosi w obu 30%. Raporty dotyczą różnych trybów modelowych M1 i M2. Zgodność liczb nie potwierdza zgodności sposobu wykrywania ani przestrzennego rozkładu sygnału. Danych nie interpretujemy jako pomiaru przepływu objętościowego”.
+
+**Ocena formacyjna (10 punktów):** zadanie 1 – 2 pkt za procenty i granicę wniosku; zadanie 2 – 2 pkt za poprawne obliczenia i odniesienie przestrzenne; zadanie 3 – 2 pkt za dwa układy oraz wyjaśnienie utraty informacji o lokalizacji; zadanie 4 – 2 pkt za rozdzielenie różnicy procentowej i biologicznego wniosku; zadanie 5 – 2 pkt za kompletne dane i ograniczenie interpretacji. Jeżeli kursant utożsamia zmianę procentu z pomiarem przepływu, wraca do części 25.2–25.4. Jeżeli pomija granicę ROI, ponownie wykonuje ćwiczenie z papierową planszą.
+
+### 25.8. 📌 Słownik
+
+- **ROI:** obszar obrazu wyznaczony jako przedmiot analizy.
+- **Piksel:** element cyfrowej reprezentacji obrazu, którego znaczenie przestrzenne zależy od obrazu i jego skali.
+- **Udział sygnału:** stosunek liczby pól z zakodowanym sygnałem do wszystkich pól objętych obliczeniem.
+- **Przepływ objętościowy:** objętość przepływająca w jednostce czasu; nie jest bezwymiarowym wskaźnikiem pola obrazu.
+- **Punkt procentowy:** jednostka różnicy dwóch udziałów wyrażonych w procentach.
+- **Zmiana względna:** różnica odniesiona do wartości wyjściowej.
+
+### 25.9. 🌍 Źródła i materiały uzupełniające
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Materiałów filmowych nie odtwarzano. Przydatność odnośników oceniono na podstawie autorstwa i opisu; nie pobierano i nie kopiowano obrazów klinicznych.
+
+1. [A semi-quantitative approach to compare high-sensitivity power Doppler sonography and conventional power Doppler sonography in the assessment of thyroid vascularity (2009)](https://pubmed.ncbi.nlm.nih.gov/19780637/), angielski, praca porównawcza. Pokazuje definicję wskaźnika udziału pikseli i zależność wyników od techniki.
+2. [Computer-aided assessment of regional vascularity of thyroid nodules for prediction of malignancy (2017)](https://pmc.ncbi.nlm.nih.gov/articles/PMC5662577/), angielski, otwarta praca badawcza. Wartość dydaktyczna: znaczenie pola globalnego, obwodowego i centralnego; nie stosujemy progów pracy do fikcyjnych map.
+3. [Usefulness of Real-Time Quantitative Microvascular Ultrasonography for Differentiation of Graves’ Disease from Destructive Thyroiditis in Thyrotoxic Patients (2022)](https://pmc.ncbi.nlm.nih.gov/articles/PMC9081314/), Korea Południowa, angielski, praca badawcza. Przydatna do zrozumienia, jak zdefiniowano ROI i kryteria wyboru obrazów.
+4. [Hong Kong Polytechnic University, praca doktorska dotycząca ilościowej oceny Dopplera tarczycy](https://theses.lib.polyu.edu.hk/bitstream/200/9302/1/991022067458603411.pdf#page=170), Hongkong, angielski, praca akademicka około 2018 r. Strona opisuje odrębne zliczenie pikseli koloru i wszystkich pikseli ROI; data wydania ustalona w przybliżeniu.
+5. [European Thyroid Association – Clinical Practice Guidelines for thyroid nodule management (2023)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/), Europa, angielski, oficjalne wytyczne kliniczne. Zwróć uwagę na odróżnienie opisu morfologii i kompleksowej klasyfikacji ryzyka od dodatkowych informacji dopplerowskich.
+6. [Polskie Towarzystwo Ultrasonograficzne – Standardy badań ultrasonograficznych, tarczyca (2014)](https://jultrason.pl/index.php/wydawnictwa/volume-14-no-56/standardy-badan-ultrasonograficznych-polskiego-towarzystwa-ultrasonograficznego-aktualizacja-badanie-ultrasonograficzne-tarczycy-oraz-biopsja-tarczycy-pod-kontrola-ultrasonografii), Polska, polski, starszy dokument standardów towarzystwa. Służy porównaniu elementów opisu obrazu; wytyczne kliniczne należy odnosić do nowszych zaleceń [5].
+7. [Incidentalomy štítné žlázy (2022), Vnitřní lékařství](https://www.prolekare.cz/casopisy/vnitrni-lekarstvi/2022-7-1/incidentalomy-stitne-zlazy-132525), Czechy, czeski, artykuł dotyczący oceny zmian tarczycy. Pokazuje rolę cech morfologicznych w klasyfikacji; nie jest podstawą do stosowania progu z niniejszego modelu.
+8. [Vascularity assessment in Hashimoto’s thyroiditis: a prospective comparative study with power Doppler and superb microvascular imaging (2026)](https://dirjournal.org/article/10.4274/dir.2025.253311), angielski, badanie porównawcze. Umożliwia porównanie koncepcji wskaźnika dla odmiennych sposobów obrazowania.
+9. [Charité Learning Center – Ultrasound of the Thyroid and Neck Vessels (YouTube, około 2020 r.)](https://www.youtube.com/watch?v=X6-NDjkpkTA), Niemcy, materiał dydaktyczny powiązany z kursem ultrasonografii studentów medycyny. Język samego nagrania niepotwierdzony. Służy rozpoznaniu odmienności informacji strukturalnej i dopplerowskiej, nie przeprowadzeniu badania przez osobę bez uprawnień.
+
+**Zadanie medialne:** porównaj pracę [1] z materiałem [9]. Odszukaj w opisie pracy, jak zdefiniowano mianownik i co było przedmiotem porównania technik. W materiale edukacyjnym obserwuj, czy przedstawienie mapy dopplerowskiej można odróżnić od obrazu strukturalnego. Do notatki dołącz źródło, datę i rodzaj materiału. Liczba wyświetleń filmu nie jest miernikiem wartości klinicznej. Nie dodano odnośników w innych językach, których trafności nie potwierdzono.
+
+### 25.10. 💡 Podsumowanie praktyczne
+
+Porównując liczby odczytane z mapy Dopplera, trzeba zapytać, co stanowiło licznik i mianownik, jaki obszar analizowano oraz czy sposób tworzenia obrazu był porównywalny. Udział pikseli sygnału opisuje właściwość konkretnego obrazu; nie zastępuje mapy rozmieszczenia, obrazu strukturalnego ani pełnej oceny klinicznej. Dobrze przygotowana dokumentacja zachowuje wartość obliczenia i jego ograniczenia, zamiast przekształcać je w nieuzasadnione twierdzenie o zmianie biologicznej.
+
