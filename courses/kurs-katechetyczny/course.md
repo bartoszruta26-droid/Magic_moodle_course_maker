@@ -3601,7 +3601,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.2. Zdrowie psychiczne
 - Plik: `63_02_zdrowie_psychiczne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (545 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](63_02_zdrowie_psychiczne.md)
 
 #### 63.3. Dobrostan emocjonalny
 - Plik: `63_03_dobrostan_emocjonalny.md`
