@@ -70,6 +70,95 @@ flowchart TD
 
 Opis: nowe zagrożenie wymaga najpierw odpowiedzi adekwatnej do pilności. Przy stabilnym stanie ustalamy potrzeby i planujemy pomoc wspólnie. Nagłe splątanie, wyraźnie nowe spowolnienie odpowiedzi lub nietypowe wycofanie mogą być objawem ostrego problemu, w tym majaczenia; nie należy uznawać ich za zwykłe starzenie. NICE CG103 wskazuje na konieczność dostrzegania również postaci hipoaktywnej [4]. Utrata przytomności, nowe objawy udaru, nasilona duszność lub silny ucisk w klatce piersiowej są sygnałami do natychmiastowego wezwania pomocy.
 
+### 6.1. 🕰️ Stan zwykły, nagła zmiana i wahania: przekaz faktów bez etykietowania
+
+**Cel:** uczestnik potrafi odróżnić długotrwały stan funkcjonowania od nowej zmiany, czas zauważenia od czasu powstania oraz relację osoby od wpisu na podstawie obserwacji. Rozumie znaczenie wahań i nie utożsamia spokojnego zachowania z dobrym stanem zdrowia. Przećwiczy jasny przekaz informacji, który nie opóźnia profesjonalnej pomocy. Czas przewidziany: 75–90 minut. Praktyka wyłącznie na papierowych, fikcyjnych kartach, bez udziału rzeczywistych osób starszych, testów poznawczych, manewrów, badań, manipulacji lekami lub procedur. Nie odgrywamy objawów. Symulacja polega tylko na przygotowaniu dokumentów i przekazu. 
+
+#### A. Teoria: stan zwykły to indywidualne odniesienie
+
+WHO w podręczniku ICOPE z 2025 r. ujmuje funkcjonowanie osoby starszej w wielu domenach, między innymi zdolnościach poznawczych, ruchowych, wzroku, słuchu i dobrostanie psychicznym. Współczesny model opieki jest skoncentrowany na człowieku, jego celach, aktualnych możliwościach i środowisku. Nie zakłada, że ludzie w tym samym wieku mają identyczne potrzeby i możliwości. Wiedza o typowym sposobie funkcjonowania konkretnej osoby jest ważnym kontekstem dla rozumienia nowych zmian. Nie oznacza to, że każdy zwykły dla danej osoby stan jest medycznie prawidłowy; słowo „zwykły” opisuje odniesienie do jej wcześniejszego funkcjonowania, a nie normę lub rozpoznanie.
+
+W geriatrii szczególnie istotne jest odróżnianie dłużej trwających trudności od zmian o nagłym początku i przebiegu zmiennym w czasie. Majaczenie (delirium) jest klinicznym zespołem, który może przebiegać z nagłą zmianą uwagi, świadomości lub funkcjonowania poznawczego oraz wahaniami stanu. Nie jest synonimem starzenia się, demencji, zmęczenia ani braku współpracy. Może występować u osób z wcześniej rozpoznanymi zaburzeniami poznawczymi lub bez nich. Osoba z przewlekłymi trudnościami również może doświadczyć nowego, ostrego problemu. Rozpoznanie wymaga profesjonalnej oceny, a użytkownik materiału nie jest uprawniony do ustalenia przyczyny na podstawie prostego opisu.
+
+Wytyczne NICE CG103 zwracają uwagę na nowe zmiany lub wahania w domenach poznania, zachowania, komunikacji i funkcjonowania fizycznego. Szczególnej uwagi wymaga sytuacja, kiedy osoba staje się nietypowo wycofana lub odpowiada znacznie wolniej, ponieważ obraz hipoaktywny może zostać przeoczony. Nie zawsze nowemu problemowi towarzyszy głośne, niespokojne zachowanie. Również okres względnie dobrego kontaktu nie jest dowodem, że wcześniejsze niepokojące zdarzenie nie miało miejsca. W dokumentacji należy zachować obie obserwacje. Nie próbujemy ustalać wzorca zaburzeń samodzielnymi testami i nie klasyfikujemy konkretnej osoby jako cierpiącej na majaczenie.
+
+W realnej sytuacji nagłego splątania potrzebna jest pilna pomoc medyczna; brytyjski NHS podkreśla potrzebę natychmiastowej pomocy, ponieważ przyczyn może być wiele, w tym stany zagrożenia życia. W Polsce w razie nagłego zagrożenia życia lub zdrowia należy korzystać z 112 lub 999 zgodnie z informacjami pacjent.gov.pl. Nie należy zwlekać, organizując własne testy, ćwiczenia, plan wsparcia lub kończąc formularz. Karta jest narzędziem przekazania dostępnych informacji, a nie warunkiem wezwania pomocy. Jeżeli nie znamy czasu początku zmiany, uczciwy zapis braku jest bezpieczniejszy niż zwlekanie z pomocą do czasu pozyskania pełnych danych.
+
+#### B. Cztery chwile, których nie należy ze sobą mylić
+
+W modelu papierowym rozdzielamy cztery chwile:
+
+- **Ostatnia porównywalna obserwacja**: ktoś opisał konkretne funkcjonowanie zgodne ze stanem zwykłym w znanym zakresie.
+- **Pierwsza zauważona zmiana**: istnieje informacja, kiedy po raz pierwszy zwrócono uwagę na różnicę w danej domenie.
+- **Pierwsze przekazanie wiadomości**: moment, kiedy informacja dotarła do odpowiedniego odbiorcy.
+- **Sporządzenie lub zmiana dokumentu**: data wprowadzenia zapisu, korekty bądź powtórnego wydruku.
+
+Nie wszystkie cztery czasy muszą być identyczne. W szczególności nie utożsamiamy momentu pierwszego zauważenia z pewnym początkiem zjawiska. Jeśli stan zwykły odnotowano w t1, a zmianę po raz pierwszy zarejestrowano w t3, okno pomiędzy nimi może pozostawać nieobserwowane. Nie znamy dokładnego czasu początku. W zależności od charakteru zjawiska i zakresu obserwacji nie możemy też wykluczyć krótkich epizodów, których wcześniej nie opisano. Odczytanie późniejszego dokumentu nie przesuwa w czasie samej obserwacji, a powielona notatka nie reprezentuje drugiego zdarzenia.
+
+W praktyce komunikacyjnej istotne jest również rozdzielenie źródeł. Sama osoba najlepiej zna własne doświadczenia i preferencje, natomiast członkowie rodziny lub opiekunowie mogą znać wcześniejszy sposób funkcjonowania. Obserwacja profesjonalisty dotyczy określonej sytuacji i warunków. Nie należy automatycznie rozstrzygać rozbieżności poprzez wybór najbardziej stanowczej relacji. Dokumentuj, kto co opisał i kiedy; respektuj prawo osoby do uczestnictwa, dostosowanie komunikacji oraz poufność danych. W tym ćwiczeniu nie wykonuje się żadnych rozmów z realnymi osobami i nie pozyskuje danych rodzinnych.
+
+#### C. 📋 Rozwiązany przykład – dokumenty o różnych czasach
+
+Poniższa tabela to fikcyjne archiwum obiektu K. Oznaczenia t1–t6 są kolejnością organizacyjną, nie rzeczywistymi godzinami lub medycznymi progami. Znak U oznacza jedynie wpis „zgodne ze stanem zwykłym w opisanym zakresie”, znak N „nowa lub nietypowa różnica opisu”, znak ? „brak danych”. To wartości administracyjne, nie wyniki testu poznawczego.
+
+| Dokument | Okno obserwacji | Czas zapisu | Status | Źródło papierowe |
+|---|---|---|---|---|
+| A | t1 | t1 | U | wcześniejsza karta porównawcza |
+| B | t2 | t2 | ? | brak obserwacji w zbiorze |
+| C | t3 | t3 | N | bezpośrednio opisano nową różnicę |
+| D | t4 | t4 | U | późniejsza chwilowa obserwacja |
+| E | t5 | t6 | N | kolejna obserwacja różnicy |
+| C2 | t3 | t6 | N | kopia dokumentu C |
+
+Znamy ostatnią wczesną porównywalną obserwację t1 oraz najwcześniejszą udokumentowaną różnicę t3. Nie znamy stanu w t2, a więc nie wyznaczamy dokładnego początku. Dokument D opisuje chwilę zgodności z wcześniejszym stanem, ale nie unieważnia dokumentu C. Dokument E opisuje różnicę w późniejszym oknie; jego data zapisu t6 nie jest datą obserwacji t5. C2 to kopia, nie kolejny epizod w t6. Łącznie istnieje sześć dokumentów, wśród których jedna pozycja jest kopią i jedna mówi o braku obserwacji. Potwierdzone odrębne obserwacje to cztery okna t1, t3, t4, t5. Różnicę N opisano w dwóch z czterech ocenionych okien, lecz odsetek 2/4 nie mówi o czasie trwania różnicy; to jedynie udział ocenionych punktów. Nie znamy przebiegu pomiędzy punktami ani nie można traktować krótkich notatek jako obrazu całej doby.
+
+Jeżeli dokumenty opisywałyby nagłą zmianę funkcjonowania osoby, prawidłowy kierunek działania wymagałby niezwłocznej pomocy medycznej już przy pierwszej takiej informacji, a nie dopiero po odczytaniu t5. W modelu uczymy się analizować historię dokumentacyjną po fakcie. Nie jest to scenariusz do oczekiwania na następne objawy, samodzielnego monitorowania kryzysu ani wyznaczania progów pomocy. Poprawny komunikat ćwiczebny: „Dostępna obserwacja zwykłego stanu t1, w t2 brak danych. W t3 odnotowano nową zmianę, t4 zawiera chwilowy opis zgodny ze stanem zwykłym. W t5 ponownie opisano zmianę. Dokładnego początku nie ustalono”. Nie przypisujemy temu rozpoznania.
+
+**Mermaid – porządek działania i przekazu:**
+
+```mermaid
+flowchart TD
+A["Zapis o zmianie funkcjonowania"] --> B["Nagla zmiana: pomoc medyczna ma pierwszenstwo"]
+B --> C["Dokumentacja jedynie jesli nie opoznia pomocy"]
+C --> D["Stan zwykly i zrodlo"]
+C --> E["Ostatnia porownywalna obserwacja"]
+C --> F["Pierwsza zauwazona zmiana"]
+D --> G["Zachowaj niepewnosc i preferencje"]
+E --> G
+F --> G
+G --> H["Przekaz uprawnionemu zespolowi"]
+```
+
+**Tekst równoważny:** przy nagłej zmianie funkcjonowania priorytet ma pomoc profesjonalna. Dokumentację porządkuj jedynie wtedy, gdy nie opóźnia pomocy: zapisz stan zwykły i źródło, ostatnią porównywalną obserwację i pierwszy opis zmiany, zachowując niepewność oraz preferencje osoby. Przekaż informacje uprawnionemu zespołowi.
+
+#### D. Zasady etyczne i odróżnienie tradycji od dowodów
+
+W rodzinie lub wspólnocie religijnej mogą funkcjonować tradycyjne interpretacje zmiany zachowania, takie jak przypisanie jej wiekowi, przemęczeniu, sytuacji rodzinnej lub duchowym doświadczeniom. Można wysłuchać tych relacji z szacunkiem, nie przedstawiając ich jako dowodu biologicznego lub rozpoznania medycznego. Modlitwa i obecność bliskich mogą być dla osoby źródłem poczucia bezpieczeństwa, jeśli są zgodne z jej wolą. Nie zastępują profesjonalnej oceny nagłej zmiany i nie powinny opóźniać pomocy. Nie narzucamy praktyk, nie interpretujemy choroby jako winy, nie zmieniamy farmakoterapii, nie zalecamy suplementów lub środków uspokajających. Właściwy przekaz skupia się na faktach i preferencjach, a nie na ocenie osoby.
+
+#### E. Zadania samodzielne
+
+1. Karta X opisuje U w t1, ? w t2 i N w t3. Podaj ostatnią porównywalną obserwację oraz pierwszy udokumentowany opis różnicy. Czego nie wiemy o początku zmiany?
+2. Karta Y ma N w t1, U w t2 i N w t3. Czy chwilowy U unieważnia wcześniejsze N? Zapisz chronologię bez diagnozy.
+3. Dokument P wytworzono w t4, ale opisuje obserwację z t1. Drugi dokument to wydruk tego samego P w t5. Podaj liczbę dokumentów i obserwacji oraz datę obserwacji.
+4. Trzy okna opisują stan: N, ?, U. Ile okien oceniono? Jaki jest udział potwierdzonych różnic pośród ocenionych, a jaki pośród wszystkich trzech? Dlaczego nie określa to czasu trwania stanu?
+5. W fikcyjnym przekazie bliski twierdzi, że nowa zmiana jest tylko wynikiem wieku, a inny proponuje poczekać do następnego spotkania grupy. Jak skorygować to rozumowanie z szacunkiem, podkreślając pilność profesjonalnej pomocy i brak rozpoznania?
+
+**Klucz:** 1. t1 i t3; t2 nieobserwowane, początku nie ustalono. 2. Nie; zapis N–U–N to trzy obserwacje, nie diagnoza. 3. Dwa dokumenty, jedna obserwacja t1. 4. Dwa ocenione, jeden N: 1/2 i 1/3; punkty nie mierzą trwania pomiędzy nimi. 5. „Nagłej zmiany nie można wyjaśnić samym wiekiem. Potrzeba natychmiastowej profesjonalnej pomocy, bez oczekiwania na spotkanie i bez samodzielnego ustalania przyczyny”.
+
+**Rubryka (10 pkt):** po dwa punkty za każde zadanie, za poprawność zapisu i uzasadnienie. Błąd krytyczny to opóźnianie pomocy, próba samodzielnego leczenia lub lekceważenie nagłej zmiany. Ćwiczenie nie tworzy uprawnień medycznych.
+
+#### F. 🌍 Źródła i materiały uzupełniające
+
+- [WHO ICOPE, wydanie drugie, 2025](https://www.who.int/publications/i/item/9789240103726) – oficjalne międzynarodowe podejście do funkcjonowania i autonomii, angielski.
+- [NICE CG103 – zalecenia dotyczące delirium](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations) – aktualizacja 2023, Wielka Brytania, angielski; znaczenie nowych zmian i wahań, w tym obrazu hipoaktywnego.
+- [NHS – Sudden confusion](https://www.nhs.uk/symptoms/confusion/) – instytucjonalna informacja o konieczności natychmiastowej pomocy; angielski.
+- [Pacjent.gov.pl – pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy) – polski, źródło urzędowe, zakres użycia 112 i 999 w Polsce.
+- [Queensland University of Technology – Learn About Delirium](https://www.delirium.health.qut.edu.au/) – Australia, angielski; edukacyjny kontekst rozpoznawania zmian, nie instrukcja dla uczestnika kursu.
+- 🎬 [Delirium Awareness Video #ICanPreventDelirium](https://www.youtube.com/watch?v=BPfZgBmcQB8) – Creative Connection, 2016, angielski; projekt dr M. Krishnana i dr S. Bennett, którego pochodzenie potwierdza [Royal College of Psychiatrists](https://www.rcpsych.ac.uk/members/your-faculties/old-age-psychiatry/news-and-resources/video-resources?searchTerms=delirium+in+dementia). Sprawdzono indeksowany tytuł, autorów i opis, nie odtwarzano materiału ani nie potwierdzono licencji na reprodukcję; nie kopiujemy historii ani kadrów.
+
+Źródła zweryfikowano 25 grudnia 2026 r. Przed wykorzystaniem w nauczaniu klinicznym konieczna jest niezależna recenzja właściwego specjalisty.
+
+
 ## 7. Sześć kart przypadków i omówienie
 
 | Karta | Sytuacja | Oczekiwane działanie |
