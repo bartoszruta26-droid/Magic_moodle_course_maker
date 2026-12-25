@@ -84,3 +84,101 @@ W [karcie zakresu kontaktu (CSV)](media/1_18_karta_zakresu_kontaktu.csv) rozdzie
 4. Parlament Europejski i Rada UE. [Rozporządzenie (UE) 2016/679](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679) [Internet; cyt. 5 gru 2026]. Motyw 26, art. 4 pkt 5 i art. 5 ust. 1 lit. b–c. Oficjalny tekst PL; w kursie służy wyłącznie do odróżnienia pojęć.
 
 Nie dodano filmu. Wszystkie zadania można wykonać z dostępnych tekstów. Nie kopiowano grafik ani nagrań. Niezależna recenzja i pilotaż w Moodle pozostają otwarte.
+
+
+---
+
+## 5. 🧩 Pracownia granic wypowiedzi: odczyt informacji a obietnica działania
+
+**Czas pracy: 90 minut.** Uzupełnienie przykładu G1 i podpunktu 3.2. Wszystkie karty zawierają fikcyjne etykiety, symbole i wypowiedzi. Nie analizujemy rzeczywistych produktów, nie ustalamy dawkowania, nie rekomendujemy suplementów, nie oceniamy stanu zdrowia ani nie zastępujemy leczenia. W tym ćwiczeniu nie wystawiamy żadnych certyfikatów lub zezwoleń, nie publikujemy reklam i nie rozstrzygamy indywidualnych kwestii prawnych. Przy nagłym rzeczywistym zagrożeniu zdrowia lub życia pomoc ratunkowa ma pierwszeństwo przed ćwiczeniem lub rozmową o treści etykiety.
+
+### 5.1. Cele i podstawy rozumowania
+
+Uczestnik odróżnia cztery rodzaje komunikatów: informację o treści produktu, ogólne twierdzenie o związku z funkcją organizmu, opis doświadczenia rozmówcy i decyzję o zastosowaniu produktu przez określoną osobę. Potrafi wyjaśnić zmianę zakresu zdania, nawet jeżeli zmiana jest ukryta pod pozornie niewielką zmianą słów. Sprawdza status źródła i zachowuje jego ograniczenia. Potrafi odmówić udzielenia indywidualnej porady bez sugerowania rozmówcy, że jego pytanie jest niewłaściwe.
+
+Przykład: „w raporcie przedstawiono wynik odnoszący się do składnika A” i „produkt P będzie dla Ciebie skuteczny” to dwa różne twierdzenia. Pierwsze identyfikuje zakres informacji źródłowej; drugie zawiera przewidywanie dotyczące produktu i konkretnego człowieka. Do jego uzasadnienia potrzeba innych informacji i właściwej kompetencji. Nawet gdy stwierdzenie o składniku pochodzi z poprawnie przeprowadzonego badania, nie gwarantuje tego samego wyniku dla dowolnego wyrobu zawierającego składnik, w dowolnych okolicznościach.
+
+W ramach rozporządzenia (WE) nr 1924/2006 [A] oświadczenia żywieniowe i zdrowotne odnoszą się do określonych cech żywności i jej związku ze zdrowiem. Przepisy dotyczą oświadczeń w komunikacji handlowej, w tym w oznakowaniu, prezentacji lub reklamie żywności. Nie każda rozmowa edukacyjna jest reklamą, ale samo nazwanie reklamy edukacją nie zmienia jej rzeczywistej funkcji. Komisja Europejska [B] objaśnia zakres zasad i wskazuje publiczny rejestr oświadczeń, który uwzględnia oświadczenia dopuszczone oraz niedopuszczone i warunki stosowania. GIS [C] wyjaśnia, że suplementy diety stanowią kategorię żywności, a nie produkty lecznicze, i nie zastępują leczenia. Oświadczenie dotyczące zmniejszenia określonego czynnika ryzyka choroby, jeśli dopuszczone na warunkach prawa, nie jest tym samym co deklaracja wyleczenia tej choroby.
+
+Rozróżniamy także opis rozpatrywania oświadczenia od jego prawnego dopuszczenia. Opinia naukowa, wpis do rejestru, formalna decyzja, warunki stosowania oświadczenia, zgłoszenie produktu i ocena tego, czy ktoś powinien go stosować, są różnymi sprawami. W świetle art. 10 rozporządzenia 1924/2006 sama atrakcyjna treść lub ogólny odsyłacz do zdrowia nie wystarczają do swobodnego użycia oświadczenia w komunikacji handlowej. Szczególne sytuacje, przepisy przejściowe i konkretne brzmienie wymagają sprawdzenia aktualnego stanu prawnego przez właściwe osoby. Nie generujemy listy rzekomo dozwolonych deklaracji, nie wskazujemy preparatów i nie korzystamy z tych przepisów jako instrukcji obchodzenia wymogów.
+
+### 5.2. Granice czterech wypowiedzi
+
+Na kartach występują oznaczenia neutralne X i Y. Nie odpowiadają one rzeczywistym składnikom, preparatom ani rozpoznaniom.
+
+| Rodzaj wypowiedzi | Przykład na papierze | Rozsądny zakres odpowiedzi |
+|---|---|---|
+| Odczyt | „W spisie widnieje symbol X” | Wskazać dokładne miejsce informacji, bez dopisywania właściwości |
+| Ogólne twierdzenie | „Dokument opisuje relację pomiędzy X a funkcją Y” | Ustalić autora, zakres, warunki i status; nie przypisywać efektu osobie |
+| Relacja | „Osoba powiedziała, że po zdarzeniu X odczuła zmianę” | Zachować treść relacji i kolejność; nie ustanawiać przyczyny |
+| Indywidualna decyzja | „Czy ten produkt powinienem zastosować zamiast dotychczasowej opieki?” | Nazwać granicę roli i potrzebę kontaktu z uprawnioną osobą; nie zalecać zmiany |
+
+W rozmowie pytanie „czy to działa?” jest wieloznaczne. Może odnosić się do informacji o statusie źródła, do twierdzenia o skuteczności ogólnej lub do oczekiwanego działania w konkretnej sytuacji. Odpowiedź na pierwsze znaczenie nie daje automatycznie odpowiedzi na pozostałe. Pytanie wyjaśniające powinno więc dotyczyć intencji rozmówcy, nie prowadzić do zbierania obszernych danych zdrowotnych, z których prowadzący miałby samodzielnie wyprowadzić decyzję.
+
+Przykładowa bezpieczna formuła dla fikcyjnej rozmowy: „Mogę pomóc znaleźć informację, czego dotyczy podany dokument. Nie rozstrzygam, czy to będzie odpowiednie dla Ciebie, ani czy można zmienić leczenie”. Jest to wyjaśnienie sposobu pracy, nie ukryte zalecenie. Nie wystarczy dopisać zastrzeżenia do obietnicy, jeśli pozostała treść nadal nakłania konkretną osobę do nieuprawnionego działania.
+
+Treść tradycyjnego przekazu może być ważna kulturowo, lecz jej istnienie i stosowanie w przeszłości nie stanowią samodzielnego potwierdzenia działania klinicznego lub bezpieczeństwa. Prowadzący może nazwać różnicę między opisem praktyki kulturowej i potwierdzonym dowodem. Nie ocenia ludzi według ich przekonań, ale też nie zastępuje kryteriów jakości dowodu deklaracją wiary w dany sposób.
+
+### 5.3. Rozwiązany przykład: zmiana kwantyfikatora i zakresu
+
+Fikcyjna redakcja materiału edukacyjnego ma pięć kart. Nie dotyczą produktów dostępnych na rynku. Instruktor wprowadza abstrakcyjne liczby wyłącznie w celu sprawdzenia rozumowania.
+
+| Karta | Treść |
+|---|---|
+| A | W 10 spośród 20 wymyślonych obserwacji uzyskano znak Y |
+| B | Wykaz etykiety zawiera symbol X; brak informacji o warunkach stosowania oświadczenia |
+| C | Materiał popularny streszcza A, lecz pomija liczbę obserwacji |
+| D | Komentarz jednego rozmówcy mówi o własnym doświadczeniu po X |
+| E | Projekt odpowiedzi twierdzi, że u każdej osoby X zapewni Y |
+
+A daje 10/20 = 50%. Nie znamy doboru obserwacji, sposobu otrzymania znacznika Y ani odpowiedniego porównania. Dane nie opisują skuteczności medycznej. Karta C nie stanowi dodatkowego niezależnego pomiaru, ponieważ opiera się na A. D to odrębna relacja, ale nie jest powtórzeniem identycznego badania. B wskazuje obecność zapisu X, a nie jego zawartość, skuteczność czy formalne warunki stosowania oświadczenia. E dodaje kwantyfikator „każda osoba” i pewność skutku, których nie było w żadnej z dostępnych informacji. Nie możemy uzasadnić E poprzez sumowanie liczby kart.
+
+Zadanie redakcji: tylko A, B i D są trzema odrębnymi typami informacji, podczas gdy C przekazuje A, a E jest niedowiedzioną obietnicą. Dwie kolejne kopie A nie zmienią 20 obserwacji na 60. Po dopisaniu w C pełnego mianownika redakcja poprawi kompletność streszczenia, ale nie zmieni wyniku A. Nie wynika z tego również uzyskanie pozwolenia na monetyzowaną reklamę, prowadzenie działalności leczniczej lub indywidualne zalecenie.
+
+Możliwa odpowiedź: „W źródle A opisano Y w 10 z 20 fikcyjnych obserwacji; nie przedstawiono informacji potrzebnych do szerszego wniosku. Z materiału B znamy tylko tekst wykazu, nie warunki jego prawnej kwalifikacji. Indywidualne pytanie pozostaje do rozpatrzenia przez osobę uprawnioną”. W przykładzie zachowujemy źródła, nie zamieniamy relacji D na twierdzenie przyczynowe i nie publikujemy E.
+
+### 5.4. 🗺️ Diagram i karta kontroli granic
+
+```mermaid
+flowchart TD
+ A["Pytanie o informacje lub produkt"] --> B{"Czego dotyczy wniosek?"}
+ B -->|Odczyt tresci| C["Zrodlo i zakres"]
+ B -->|Ogolne twierdzenie| D["Sprawdz charakter oraz warunki"]
+ B -->|Decyzja dla osoby| E["Nazwij granice i wskaz fachowy kontakt"]
+ C --> F["Nie obiecuj efektu"]
+ D --> F
+ E --> F
+ F --> G["Zapisz co ustalono i czego nie ustalono"]
+```
+
+Alternatywa tekstowa: ustal, jakiego wniosku oczekuje rozmówca. Przy samym odczycie wskazuj źródło i zakres. Przy ogólnym twierdzeniu sprawdzaj charakter i warunki informacji, nie myl jej z gwarancją. Przy indywidualnej decyzji nazwij granicę i skieruj do właściwej pomocy. W każdej ścieżce zachowaj to, co ustalono, oraz to, czego nie ustalono. Nie jest to algorytm oceny ryzyka medycznego.
+
+W fikcyjnej kartotece wpisujemy sześć pól: identyfikator informacji, rodzaj źródła, zdanie źródłowe, zdanie po zmianie, różnica zakresu, bezpieczna granica odpowiedzi. Jeśli ktoś pyta o rozpoznanie, interakcje lub zmianę zaleconego leczenia, nie wydajemy decyzji na podstawie takiej karty. Ustalenie możliwego kontaktu z właściwie uprawnioną osobą nie oznacza jeszcze przejęcia opieki, jak wyjaśniono w 3.2.
+
+### 5.5. ✍️ Samodzielne zadania (12 punktów)
+
+**A.** W piętnastu fikcyjnych zapisach Y pojawił się w sześciu. Skrót mówi: „X zapewnia Y każdemu użytkownikowi”. Oblicz odsetek zapisów i wskaż zmianę kwantyfikatora.
+
+**B.** W jednej karcie odnotowano wpis dotyczący składnika X w fikcyjnym rejestrze, lecz bez warunków jego użycia. Druga karta zawiera symbol X na modelowej etykiecie. Czy te dwie informacje potwierdzają możliwość wykorzystania dowolnego twierdzenia o produkcie w reklamie? Uzasadnij.
+
+**C.** Trzy portale skopiowały ten sam komunikat o 20 obserwacjach. Jeden rozmówca opowiedział o swoim doświadczeniu. Wyjaśnij różnicę między liczbą publikacji, źródeł oraz obserwacji. Nie wyprowadzaj wniosku o przyczynowości.
+
+**D.** Osoba z fikcyjnego przypadku prosi o decyzję dotyczącą zmiany dotychczasowego leczenia na podstawie reklamy, a karta dodatkowa informuje o nagłym zagrożeniu. Co ma pierwszeństwo? Jak nazwać granicę? Czego nie rozstrzygać?
+
+**Klucz:** A: 6/15 = 40%, obietnica „każdemu” rozszerza zakres i dodaje pewność, której nie ma w danych. B: nie, pozostają nieustalone m.in. status i warunki, charakter twierdzenia i jego odniesienie do faktycznego produktu; kursant nie wydaje oceny zgodności prawnej. C: cztery publikacje/relacje nie oznaczają czterech niezależnych badań; trzy portale są kopiami jednego materiału o 20 obserwacjach, a relacja rozmówcy innym typem informacji. D: natychmiastowa fachowa pomoc przed pracą z kartą; nie rozstrzygać decyzji klinicznej ani proponować zmiany leków.
+
+Po jednym punkcie za odczyt, uzasadnienie i zachowanie granicy w każdym zadaniu. Maksymalnie 12 pkt samokontroli. Nie zmieniamy istniejącego banku GIFT. Błędem krytycznym jest przejęcie decyzji klinicznej, obiecanie efektu lub odkładanie fachowej pomocy.
+
+### 5.6. 🌍 Materiały źródłowe i społecznościowe
+
+Zweryfikowane 25.12.2026.
+
+- [A] EUR-Lex, rozporządzenie (WE) 1924/2006, art. 1, 2 i 10: https://eur-lex.europa.eu/eli/reg/2006/1924/oj
+- [B] Komisja Europejska, Nutrition and Health Claims, wraz z odnośnikami do rejestru: https://food.ec.europa.eu/food-safety/labelling-and-nutrition/nutrition-and-health-claims_en
+- [C] GIS, Suplementy diety to nie leki, PL: https://www.gov.pl/web/gis/suplementy-diety-to-nie-leki
+- GIS, Oświadczenia żywieniowe i zdrowotne: https://www.gov.pl/web/gis/oswiadczenia-zywieniowe-i-zdrowotne--informacje-ogolne
+- CZ 🇨🇿: SZPI, wskazówki o oświadczeniach: https://www.szpi.gov.cz/clanek/voditka-k-problematice-zdravotnich-a-vyzivovych-tvrzeni
+- SK 🇸🇰: ÚVZ SR, archiwalny dokument objaśniający rozporządzenie 1924/2006 (2007): https://www.uvzsr.sk/documents/d/uvz/usmernenie_pre_uplatnovanie_nariadenia_1924_2006_sk-pdf . Materiał terminologiczny, nie aktualna opinia o szczegółowych wyjątkach.
+- 🎬 EFSA, „What are health claims and how are they assessed?”, https://www.youtube.com/watch?v=3zNL21gjwuo . Zweryfikowany tytuł i opis z udziałem specjalisty EFSA, nie pełne odtworzenie. Starszy materiał pomaga zrozumieć różnicę między oceną naukową i deklaracją. W aktualnych kwestiach stosowania prawa należy korzystać z [A]–[C]. Alternatywa tekstowa: przeczytaj [B] i wskaż różnicę między wpisem dopuszczonym i niedopuszczonym. Nie kopiowano filmu; licencja na ponowną publikację nie została potwierdzona.
+
+Recenzja kliniczna, prawna i pilotaż Moodle pozostają otwarte. Nie dokonywano żadnej oceny rzeczywistego produktu ani osoby.
