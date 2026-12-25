@@ -5384,7 +5384,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 98.8. Towarzyszenie w żałobie
 - Plik: `98_08_towarzyszenie_w_zalobie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (555 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](98_08_towarzyszenie_w_zalobie.md)
 
 ### Rozdział 99. Formacja po przyjęciu kapłaństwa
 - Plik: `99_00_formacja_po_przyjeciu_kaplanstwa.md`
