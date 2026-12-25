@@ -306,7 +306,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.6. Kościół powszechny, Kościoły partykularne i wspólnoty lokalne
 - Plik: `05_06_kosciol_powszechny_koscioly_partykularne_i_wspolnoty_lokalne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_06_kosciol_powszechny_koscioly_partykularne_i_wspolnoty_lokalne.md)
 
 #### 5.7. Powszechne kapłaństwo wiernych
 - Plik: `05_07_powszechne_kaplanstwo_wiernych.md`
