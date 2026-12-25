@@ -5707,7 +5707,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.7. Teksty o kapłaństwie i służbie
 - Plik: `107_07_teksty_o_kaplanstwie_i_sluzbie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (524 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_07_teksty_o_kaplanstwie_i_sluzbie.md)
 
 #### 107.8. Teksty o małżeństwie
 - Plik: `107_08_teksty_o_malzenstwie.md`
