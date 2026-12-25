@@ -172,6 +172,103 @@ Obszary czuciowe twarzy nie tworzą idealnie ostrych granic. Włókna z różnyc
 
 Wzorzec cebulowaty nie jest tym samym co obwodowy obszar jednej gałęzi. Może sugerować zajęcie jądra lub zstępującego pasma rdzeniowego nerwu V, lecz jego interpretacja wymaga korelacji z innymi objawami i obrazowaniem.
 
+
+#### 3.6.1. Warsztat: nakładanie map obwodowych i centralnych bez wnioskowania klinicznego
+
+**Zakres i cel.** Rozumienie somatotopii wymaga oddzielenia miejsca pochodzenia informacji z określonego obszaru ciała od miejsca jej reprezentacji w układzie nerwowym. Celem tej pracowni jest nauczenie czytania dwóch różnych map tych samych fikcyjnych pól, rozpoznania niepełnych danych i ograniczeń modelu. Wszystkie przykłady to abstrakcyjne kwadraty oznaczone literami i cyframi, bez przypisywania im rozpoznania neurologicznego. Nie wykonujemy badań czucia na osobach, nie wykorzystujemy bodźców bólowych, temperatury, narzędzi, dotykania oka ani urządzeń medycznych. Podrozdział dotyczy rozumowania na papierze, nie nauki wykonywania procedur, lokalizacji uszkodzenia u człowieka czy decyzji terapeutycznych.
+
+##### Dlaczego istnieją różne mapy?
+
+Nerw V ma trzy główne gałęzie: oczną, szczękową oraz żuchwową. Mapy anatomiczne przedstawiają ich przebieg, rozgałęzienia i typowe obszary zaopatrzenia. Taka mapa odpowiada przede wszystkim na pytanie o połączenia obwodowe. Nie jest jednak fotografią granic odczuwania ani bezpośrednim obrazem każdego miejsca przetwarzania informacji w pniu mózgu. Przedstawienie na jednej planszy oddzielnych obszarów nie oznacza, że w rzeczywistych strukturach istnieje absolutnie ostry podział bez nakładania się pól.
+
+Somatotopia oznacza uporządkowanie reprezentacji części ciała w układzie nerwowym. Układ ten nie musi zachowywać wszystkich cech zwykłej mapy przestrzennej. Dwie okolice położone blisko siebie mogą angażować różne połączenia, a obszary o odmiennej przynależności obwodowej mogą być grupowane w reprezentacji centralnej zgodnie z odmienną osią organizacji. Dlatego nie wolno utożsamiać narysowanej granicy gałęzi z granicą jądra. Również powierzchnia obszaru anatomicznego i rozmiar jego reprezentacji neuronalnej nie są równoważnymi wielkościami. Schemat nie daje prostego przelicznika między nimi.
+
+Klasyczny opis organizacji jądra rdzeniowego nerwu V obejmuje m.in. porządek rostrokaudalny, w którym okolice bardziej przednie i bardziej boczne twarzy mogą mieć różnie położone reprezentacje. Używa się metafory warstw cebuli. Istotna jest jej funkcja: pozwala wyobrazić sobie odmienny sposób grupowania informacji niż trzy główne gałęzie. Metafora nie oznacza rzeczywistej budowy twarzy w postaci koncentrycznych powłok. Nie jest też regułą umożliwiającą automatyczne przypisanie objawu do konkretnego poziomu nerwu czy pnia mózgu.
+
+Badanie DaSilva i współpracowników z 2002 r. wykorzystywało obrazowanie czynnościowe do analizy uporządkowania aktywacji na różnych poziomach drogi trójdzielnej u ludzi. W opisie badania wskazano dziewięciu uczestników, ale wyniki poszczególnych analiz obejmowały tylko odpowiednie zestawy danych; nie należy przypisywać tej samej liczebności każdej przedstawionej analizie. Wyniki stanowią dowód na istnienie organizacji przestrzennej w określonym projekcie badawczym. Nie dowodzą, że dowolny indywidualny objaw można odwzorować z dokładnością pola atlasu. Nie przedstawiamy parametrów stosowanych bodźców, ponieważ celem kursu nie jest odtwarzanie eksperymentu u ludzi.
+
+Praca z 2023 r. dotycząca czynnościowej reprezentacji ludzkiego kompleksu trójdzielno-szyjnego opisuje nakładanie się reprezentacji i związek odmiennych sposobów organizacji. Jest to dodatkowy argument przemawiający za ostrożnym czytaniem map, a nie za użyciem pojedynczego schematu jako narzędzia diagnostycznego. W neuroanatomii warto zadawać dwa pytania: co rzeczywiście pokazano w badaniu i czego badanie nie pozwala ustalić w nieznanym przypadku?
+
+| Mapa | Element porządkowania | Czego nie można z niej automatycznie wyczytać |
+|---|---|---|
+| Obwodowa | przynależność do gałęzi lub jej końcowych odgałęzień | dokładnego poziomu przetwarzania centralnego |
+| Somatotopowa | uporządkowanie reprezentacji w określonej strukturze | jednoznacznego miejsca przyczyny objawu |
+| Czynnościowa | zmiana mierzonego sygnału w warunkach projektu badawczego | pełnego przebiegu wszystkich włókien nerwowych |
+| Karta dokumentacji | informacja zapisana w określonym miejscu formularza | tego, czego nie zapisano lub nie oceniono |
+
+Wspólnym problemem jest utożsamienie mapy z obserwacją. Mapa stanowi opracowanie wiedzy, a obserwacja jest informacją o konkretnym zdarzeniu lub zapisie. W kartach dydaktycznych można nałożyć jedną warstwę oznaczeń na drugą, lecz ich zgodność nie dowodzi mechanizmu biologicznego. 
+
+##### Model dziewięciu abstrakcyjnych pól 📐
+
+Przygotuj prostokąt z dziewięcioma kwadratami, każdy o powierzchni jednej umownej jednostki. Rzędy A, B i C oznaczają pierwszą klasyfikację modelu. Kolumny 1, 2 i 3 oznaczają drugą klasyfikację. Nie jest to rysunek twarzy, nie ma punktów badania, poziomów anatomicznych, nazw gałęzi przypisanych konkretnym polom ani miary zdrowia. Symbole stanowią wyłącznie model dwóch krzyżujących się sposobów grupowania.
+
+| Pierwsza klasyfikacja / druga | 1 | 2 | 3 |
+|---|---|---|---|
+| A | A1 | A2 | A3 |
+| B | B1 | B2 | B3 |
+| C | C1 | C2 | C3 |
+
+W pierwszej klasyfikacji zbiór A = {A1, A2, A3}, B = {B1, B2, B3}, C = {C1, C2, C3}. W drugiej klasyfikacji zbiór 1 = {A1, B1, C1}, 2 = {A2, B2, C2}, 3 = {A3, B3, C3}. Wszystkie zbiory mają po trzy elementy, ale nie są identyczne. W szczególności A i 1 mają wspólny tylko jeden element: A1. Ich suma (unia) zawiera pięć różnych pól: A1, A2, A3, B1, C1. Rachunek jest prosty: 3 + 3 − 1 = 5, gdyż nie wolno liczyć wspólnego pola dwukrotnie.
+
+W pierwszej fikcyjnej karcie zapisano symbol X dla A1, B1 i C1. W drugiej zapisano X dla A1, A2 i A3. Obie karty zawierają po trzy symbole X, ale ich rozmieszczenie jest odmienne. Równa liczba oznaczeń nie gwarantuje równego układu przestrzennego. Różnica polega na powiązaniu symboli z danym sposobem grupowania, a nie na ich intensywności. Symbol X nie oznacza braku czucia, bólu ani żadnego objawu.
+
+W modelu można zastosować względną miarę pokrycia dwóch zbiorów, na przykład współczynnik Jaccarda, zdefiniowany jako liczba elementów części wspólnej podzielona przez liczbę elementów unii. Dla A i 1 jest to 1/5 = 0,20, czyli 20%. Nie jest to wskaźnik wykorzystywany w tej lekcji do klasyfikacji zaburzeń czucia. Po prostu podsumowuje podobieństwo identyfikatorów w modelu. Jeżeli obie grupy byłyby identyczne, współczynnik wynosiłby 1, a przy braku wspólnych pól 0, z zastrzeżeniem, że w przypadku dwóch pustych zbiorów potrzebna jest osobna konwencja. W praktyce dydaktycznej obliczenie podajemy tylko przy niepustej unii.
+
+##### Niepełna karta a granice wnioskowania
+
+Trzecia karta zawiera jawny symbol X w A1, B1 i C1, jawny symbol Y w A2, B2, C2 i A3, a w B3 i C3 brak zapisu. Twórca modelu ustalił, że każdemu polu można przypisać X albo Y; pytajnik oznacza nieznany stan.
+
+| Rząd | 1 | 2 | 3 |
+|---|---|---|---|
+| A | X | Y | Y |
+| B | X | Y | ? |
+| C | X | Y | ? |
+
+Wśród dziewięciu pól siedem ma znaną etykietę. Kompletność zapisu wynosi 7/9, czyli około 77,8%. Potwierdzone X zajmuje trzy pola. Jeśli nieznane pola mogłyby przyjąć dowolną z dwóch kategorii, łączna liczba X może wynosić od trzech do pięciu. Odsetek X spośród wszystkich dziewięciu pól mieści się więc w zakresie 33,3–55,6%. Proporcja wśród znanych pól wynosi natomiast 3/7, czyli około 42,9%. To trzy różne liczby, odpowiadające odmiennym pytaniom.
+
+Warto zauważyć, że kolumna 1 ma jawne potwierdzenie wszystkich trzech etykiet X. Nie dowiedziono jednak, że X ogranicza się wyłącznie do kolumny 1, ponieważ w kolumnie 3 istnieją pola nieopisane. Poprawne podsumowanie brzmi: „W całej kolumnie 1 potwierdzono X, a poza nią są cztery znane Y i dwa pola o nieznanym stanie”. Nie wolno zastąpić tego stwierdzeniem „X występuje tylko w kolumnie 1”. W badaniu klinicznym to rozróżnienie przenosi się na ogólną zasadę dokumentowania: brak informacji nie jest równoważny potwierdzeniu nieobecności cechy. Nie należy jednak przekładać tego modelu na konkretne obszary badania ani na rozpoznanie.
+
+Każde pole posiada identyczną powierzchnię, aby uprościć rachunek. Gdyby powierzchnie różniły się, liczba pól nie odzwierciedlałaby proporcji powierzchni. Analogicznie w anatomicznym obrazie liczba nazwanych obszarów nie określa ich rozmiaru, gęstości unerwienia ani znaczenia funkcjonalnego.
+
+~~~mermaid
+flowchart TD
+ A["Papierowe identyfikatory pól"] --> B["Grupowanie według etykiety gałęzi"]
+ A --> C["Grupowanie według poziomu reprezentacji"]
+ B --> D["Porównanie zbiorów"]
+ C --> D
+ D --> E{"Czy wszystkie pola mają znany stan?"}
+ E -- "Nie" --> F["Podaj braki i ograniczenia"]
+ E -- "Tak" --> G["Opisz różnice modelu"]
+ F --> H["Bez wnioskowania o lokalizacji uszkodzenia"]
+ G --> H
+~~~
+
+**Alternatywa tekstowa:** Oznaczamy dziewięć papierowych pól. Te same identyfikatory grupujemy według rzędów i według kolumn, a następnie porównujemy ich zbiory. Przy brakującym stanie pola podajemy kompletność i ograniczenia. Przy pełnym stanie możemy opisać różnice rozmieszczenia w modelu. Żadna ze ścieżek nie pozwala zlokalizować uszkodzenia nerwu u człowieka.
+
+##### Zadania samodzielne i rozwiązania 🧠
+
+**A. Zbiory.** W modelu czteropolowym zbiór K = {P1, P2, P3}, a L = {P2, P4}. Oblicz liczbę części wspólnej, unii i współczynnik Jaccarda. Wyjaśnij, dlaczego różne liczebności nie przesądzają o całkowitym braku nakładania.
+
+**B. Równa liczba.** Na jednej karcie są X w A1, A2 i A3, na drugiej A1, B1, C1. Porównaj liczbę symboli, liczbę wspólnych pól i jedno ograniczenie interpretacji.
+
+**C. Brak danych.** W dziesięciopolowym modelu cztery pola mają X, trzy Y, trzy nieznany stan. Oblicz kompletność, możliwy zakres X wśród wszystkich pól oraz proporcję X wśród znanych.
+
+**D. Źródło i wniosek.** Fikcyjna notatka brzmi: „Skoro opisano somatotopię ludzkiego jądra, znam dokładne miejsce uszkodzenia u dowolnej osoby”. Wyjaśnij, jakie dwie różne rzeczy utożsamiono w tym zdaniu i jak sformułować bezpieczniejszy wniosek.
+
+**Klucz (12 pkt samokontroli):** A (3 pkt): część wspólna P2, liczba 1; unia obejmuje P1–P4, liczba 4; Jaccard 1/4 = 25%. B (3 pkt): po trzy oznaczenia, jedno wspólne A1, rozmieszczenie różne mimo równej liczby; jest to model, nie pomiar neurologiczny. C (3 pkt): kompletność 7/10 = 70%; od 4/10 do 7/10, czyli 40–70% X; 4/7 ≈ 57,1% wśród znanych. D (3 pkt): wynik badania grupowego i indywidualna lokalizacja są różnymi poziomami wniosku. Źródło wspiera ogólną wiedzę o organizacji reprezentacji, lecz nie zastępuje odpowiedniej oceny klinicznej. Uczestnik nie sugeruje rozpoznania ani dalszego badania na osobie. Punkty dotyczą poprawności każdego z trzech elementów odpowiedzi, niezależnie od pierwotnego zaliczenia rozdziału.
+
+##### Źródła i materiały uzupełniające 🌍
+
+- DaSilva i wsp., 2002: [Somatotopic Activation in the Human Trigeminal Pain Pathway](https://pmc.ncbi.nlm.nih.gov/articles/PMC6758094/), pierwotne badanie obrazowania czynnościowego, nie procedura do odtworzenia podczas kursu.
+- [Functional brainstem representations of the human trigeminal cervical complex](https://journals.sagepub.com/doi/abs/10.1177/03331024231174862), 2023, pierwotna praca o reprezentacjach i ich nakładaniu. Oceniono dostępny opis publikacji.
+- Polska: [Politechnika Gdańska, Podstawy anatomii i fizjologii, s. 150](https://enauczanie.pg.edu.pl/moodle/pluginfile.php/303823/mod_resource/content/1/Podstawy_Anatomii_I_Fizjologii_JG.pdf#page=150), podstawowa klasyfikacja nerwów czaszkowych.
+- Czechy: [Masaryk University, Základy neuroanatomie a nervových drah](https://portal.med.muni.cz/clanek-442-zaklady-neuroanatomie-a-nervovych-drah.html), akademicki spis struktur i nerwów czaszkowych.
+- Chiny: [Fudan University, podręcznikowy opis nerwów obwodowych, s. 6 PDF](https://xtjp.fudan.edu.cn/Upload/Files/202312251420555401993.pdf#page=6), porównanie terminologii anatomicznej, nie instrukcja badania.
+- USA, źródło edukacyjne: [NCBI Bookshelf, Neuroanatomy, Trigeminal Nucleus](https://www.ncbi.nlm.nih.gov/sites/books/NBK539823/), pomoc w rozróżnieniu jąder, opracowanie wtórne.
+- Materiał społecznościowy: [Anatomy Dissected: Cranial Nerve V (trigeminal nerve)](https://www.youtube.com/watch?v=psaGiXycPIo), film edukacyjny z 2019 r. Zweryfikowany opis przedstawia temat anatomii nerwu V; nie zakłada się obejrzenia całego nagrania. Jeśli film zawiera demonstracje kliniczne, nie odtwarzamy ich na osobach. Tekstowa alternatywa: zestaw pierwsze dwa rozróżnienia z tabeli i porównaj z publicznym opisem oryginalnego badania z 2002 r.
+
+Dostęp 25.12.2026. Materiał do recenzji neuroanatomicznej, bez rzeczywistych danych i czynności klinicznych. Nie zmieniono oceny ani ustawień Moodle.
+
 ### 3.7. Schemat drogi czuciowej
 
 ~~~mermaid
