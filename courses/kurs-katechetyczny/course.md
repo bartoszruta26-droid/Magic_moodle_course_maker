@@ -749,8 +749,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Materiał praktyczny](12_05_panstwo_a_prawa_rodziny.md)
 
 #### 12.6. Społeczeństwo obywatelskie i organizacje pozarządowe
-- Plik: `12_06_spoleczenstwo_obywatelskie_i_organizacje_pozarzadowe.md`
-- Status: do opracowania
+- Plik: [12_06_spoleczenstwo_obywatelskie_i_organizacje_pozarzadowe.md](12_06_spoleczenstwo_obywatelskie_i_organizacje_pozarzadowe.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 12.7. Dobroczynność i zorganizowana pomoc społeczna
 - Plik: `12_07_dobroczynnosc_i_zorganizowana_pomoc_spoleczna.md`
