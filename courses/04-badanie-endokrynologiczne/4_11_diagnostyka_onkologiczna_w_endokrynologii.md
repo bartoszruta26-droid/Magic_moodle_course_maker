@@ -272,6 +272,123 @@ Nie jest jednak swoistym markerem nowotworu. Podwyższone stężenie może wyst�
 
 Wyniki zależą również od platformy analitycznej. Nie należy używać CgA jako samodzielnego badania przesiewowego w kierunku NET ani rozpoznawać progresji na podstawie pojedynczego wzrostu. W wybranych przypadkach lekarz może rozważyć powtórzenie oznaczenia po ocenie wpływu IPP, ale odstawienie IPP wymaga indywidualnej oceny ryzyka i nie powinno odbywać się bez nadzoru.
 
+
+#### 6.2.1. 🧪 Warsztat laboratoryjny: chromogranina A, zmiana metody i granice porównania seryjnego
+
+**Czas pracy: 90 minut.** Materiały: wydrukowana fikcyjna dokumentacja, kartki, kalkulator i ołówek. Nie wykonujemy badania biochemicznego, pobrania materiału ani zmiany leków. Pracujemy na wynikach modelowych, które nie stanowią norm, kryteriów chorobowych ani instruktażu klinicznego. Celem jest nauczenie się, dlaczego wzrost liczby na sprawozdaniu może mieć odmienne znaczenie zależnie od metody, warunków oraz pytania diagnostycznego.
+
+**Cele:** po zajęciach uczestnik odróżnia stężenie CgA we krwi od jej ekspresji w tkance; potrafi oszacować zmianę liczbową i rozpoznać, kiedy takiej zmiany nie należy interpretować jako trendu biologicznego; umie oznaczyć przerwę w porównywalności dokumentacji; wskazuje, które informacje powinny zostać przekazane specjaliście, bez podawania własnego rozpoznania ani proponowania leczenia.
+
+**1. Biologia markera a to, co mierzy laboratorium.**
+
+Chromogranina A jest białkiem obecnym w ziarnistościach wydzielniczych. Komórki neuroendokrynne mogą uwalniać ją oraz produkty jej przetwarzania do krwi, ale nie jest to prosta miara liczby komórek nowotworowych. Rozmaite tkanki i stany fizjologiczne lub chorobowe mogą przyczyniać się do zmiany mierzonego stężenia. Dodatkowo znaczenie ma sposób usuwania substancji z krążenia. Nie każda zmiana stężenia mówi o zmianie produkcji, a badanie nie identyfikuje automatycznie źródła białka. Z tego powodu nawet wynik znacznie powyżej granicy podanej przez laboratorium wymaga kontekstu, zaś wynik bez odchyleń nie stanowi samodzielnego dowodu braku nowotworu.
+
+Rozważmy różnicę między dwoma rodzajami dokumentów. W opisie patomorfologicznym dodatnie barwienie CgA oznacza wykrycie antygenu w określonym materiale tkankowym przy zastosowaniu danej metody. W raporcie biochemicznym liczba odnosi się do oznaczenia w określonym materiale płynnym, przy użyciu konkretnej kalibracji. Dodatnie barwienie i wartość liczbowa we krwi nie są dwoma pomiarami tego samego zjawiska. Nie da się na tej podstawie wyliczyć, jaki odsetek guza jest czynny hormonalnie, ani ile komórek uwalnia substancję do krążenia. Ponadto rozpoznanie patomorfologiczne integruje morfologię i inne markery, a ocena czynności hormonalnej wymaga odrębnych danych.
+
+Wytyczne ENETS dla dobrze zróżnicowanych nowotworów neuroendokrynnych jelita cienkiego z 2024 r. odróżniają oznaczenia pomocnicze w określonej sytuacji klinicznej od badania przesiewowego. Ograniczona swoistość CgA powoduje, że nie nadaje się ona do samodzielnego przesiewu. To ważne szczególnie podczas interpretowania postów internetowych, w których oznaczenie bywa niesłusznie przedstawiane jako uniwersalny test na guz. [ENETS 2024](https://onlinelibrary.wiley.com/doi/10.1111/jne.13423?af=R).
+
+**2. Metoda oznaczenia jest częścią wyniku, nie dodatkiem administracyjnym.**
+
+W immunoanalizie przeciwciało rozpoznaje określony fragment cząsteczki. Zestawy różnią się między innymi przeciwciałami, materiałami kalibracyjnymi, formatem reakcji oraz charakterystyką walidacyjną. Na przykład dwie metody mogą reagować z innymi fragmentami CgA. Wyniki opisane tą samą nazwą nie muszą odpowiadać sobie liczbowo. Nawet przy wysokiej korelacji między metodami poszczególne wartości mogą się systematycznie różnić. Korelacja mówi o związku między zmiennymi, nie o ich zamienności. Jeśli jedna metoda zawsze pokazuje dwa razy większą liczbę niż druga, korelacja może wynosić jeden, mimo że wyniki wyraźnie nie są zgodne.
+
+W badaniu Eeckhout i współpracowników (Antwerpia, 2021) porównano trzy dostępne komercyjnie zestawy ELISA, wykorzystując pozostałości surowicy od 40 pacjentów. W parach metod wykazano różnice stałe i proporcjonalne, mimo zbliżonych parametrów ogólnych. Jest to przykład empirycznego sprawdzenia zamienności, a nie podstawa do stosowania jednego uniwersalnego przelicznika w praktyce. [Opis badania i wyniki](https://pubmed.ncbi.nlm.nih.gov/33043835/). Podobne ograniczenie potwierdza badanie porównawcze dwóch metod z 2005 r., w którym zaobserwowano niezgodność części klasyfikacji pomimo istotnej korelacji. [Badanie wieloośrodkowe włoskie](https://pubmed.ncbi.nlm.nih.gov/16240843/).
+
+Na potrzeby kursu rozróżniamy cztery powody, dla których zapis może się zmienić:
+
+- **Różnica przedanalityczna:** materiał lub warunki związane z pobraniem i obsługą próbki nie są równoważne.
+- **Różnica analityczna:** inny system pomiarowy, kalibracja, jednostki lub charakterystyka metody.
+- **Różnica biologiczna:** zmienia się rzeczywista ilość oznaczanych substancji w krążeniu, np. w związku z ich produkcją lub usuwaniem.
+- **Różnica dokumentacyjna:** zapis pochodzi z poprawionej wersji tego samego raportu, a nie z kolejnego oznaczenia, lub nie wiadomo, której próbki dotyczy.
+
+To rozróżnienie nie pozwala studentowi samodzielnie ustalić przyczyny. Daje jednak język do przygotowania rzetelnej informacji dla specjalisty. Największym błędem byłoby arbitralne przypisanie całego zaobserwowanego wzrostu jednemu z tych mechanizmów.
+
+**3. Kontekst biologiczny i czynniki zakłócające.**
+
+Inhibitory pompy protonowej (IPP) zmieniają wydzielanie kwasu żołądkowego; poprzez fizjologiczne sprzężenia mogą wpływać na gastrynę i aktywność populacji komórek neuroendokrynnych błony śluzowej. Wzrost CgA może zatem być związany z działaniem leku, a nie wzrostem masy nowotworu. Należy odróżnić biologiczny wpływ na wynik od klasycznej interferencji analitycznej, w której składnik próbki zmienia przebieg reakcji pomiarowej. Oba zjawiska mogą prowadzić do niewłaściwego wniosku, ale nie są identyczne.
+
+Czynność nerek może istotnie wpływać na mierzone stężenie CgA. W dokumentacji sytuacja „współistnieją potwierdzone problemy z funkcją nerek” nie jest jednak tym samym co „wzrost CgA spowodowała choroba nerek”. Do drugiego twierdzenia potrzebne byłyby dodatkowe dowody. Zanikowe zapalenie błony śluzowej żołądka oraz inne opisane w tym rozdziale stany również ograniczają swoistość. Wiedza o potencjalnym czynniku zakłócającym nie daje upoważnienia do automatycznego skreślenia wyniku.
+
+Nie wolno na potrzeby zajęć ani na podstawie pojedynczego wyniku odstawić, zamienić lub zmodyfikować leków. Dotyczy to szczególnie terapii wpływającej na wydzielanie kwasu, która w niektórych sytuacjach jest istotna dla bezpieczeństwa. Można tylko zidentyfikować, że raport nie zawiera informacji niezbędnych do interpretacji, i przekazać ją odpowiednio uprawnionemu zespołowi. Katalog Mayo Clinic Laboratories wskazuje ograniczenia CgA związane z IPP, czynnością nerek i samodzielną oceną monitorowania. [Mayo Clinic Laboratories: CGAK](https://www.mayocliniclabs.com/test-catalog/Overview/34641).
+
+**4. 📊 Model papierowy: cztery liczby z trzech różnych sytuacji.**
+
+Tabela jest w całości fikcyjna. Oznaczenia X i Y nie odpowiadają rzeczywistym platformom. Granice 100 i 200 umownych jednostek służą wyłącznie ćwiczeniu arytmetycznemu, nie są klinicznymi wartościami referencyjnymi.
+
+| Raport | Czas | Metoda | Materiał | Wynik w umownych jednostkach | Górna granica umowna | Kontekst z karty |
+| --- | --- | --- | --- | ---: | ---: | --- |
+| A | dzień 0 | X | surowica | 120 | 100 | IPP odnotowany |
+| B | dzień 30 | X | surowica | 132 | 100 | IPP odnotowany; inne dane niepełne |
+| C | dzień 31 | Y | surowica | 240 | 200 | IPP odnotowany; brak danych o porównaniu metod |
+| D | dzień 60 | Y | surowica | 260 | 200 | status leków i funkcja nerek nieudokumentowane |
+
+Zadanie grupowe: obok każdej pary kart połóż kartkę „porównanie arytmetyczne” oraz drugą kartkę „porównanie biologiczne potwierdzone?”. Na pierwszej zapisujemy liczby bez oceny ich znaczenia, na drugiej zaś uzasadniamy, czego jeszcze potrzeba.
+
+**Rozwiązany przykład:**
+
+A i B: różnica wynosi 12 jednostek, a względna różnica wynosi (132 − 120) / 120 × 100% = 10%. Metoda i materiał są takie same, lecz brakuje części danych o warunkach i zmienności. Możemy zatem stwierdzić różnicę zapisaną w sprawozdaniach, nie potwierdzając, że odzwierciedla ona istotną zmianę biologiczną.
+
+B i C: formalnie różnica wynosi 108 jednostek, czyli około 81,8% wartości B. Ta para nie jest jednak gotowa do interpretacji trendu, ponieważ zmienił się system pomiarowy. Podobnie jak nie porównujemy automatycznie temperatur dwóch nieskalibrowanych termometrów, nie łączymy bez sprawdzenia serii pomiarów w jedną linię. Napis „wzrost o 81,8%” bez wzmianki o metodzie może sugerować fałszywą progresję.
+
+C i D: różnica to 20 jednostek, czyli około 8,3%. Metoda Y pozostaje ta sama, lecz status leków i funkcja nerek są nieudokumentowane. Wniosek powinien opisywać ograniczenie, a nie automatycznie przypisywać zmianę nowotworowi. Brak danych nie jest równoważny stabilnemu kontekstowi.
+
+**Czy warto podzielić przez granicę odniesienia?** A i C dają identyczny iloraz 1,2. B daje 1,32, D daje 1,3. Taki iloraz może pomóc odczytać miejsce liczby w odniesieniu do zakresu każdej z metod, ale nie sprawia, że testy mierzą identyczne frakcje białka, nie koryguje różnic kalibracji ani nie znosi interferencji. Zgodność ilorazów nie dowodzi zgodności wyników. Oryginalne wartości i jednostki zachowujemy zawsze, a obliczenia oznaczamy jako dydaktyczne. Na wykresie dla tej dokumentacji można przedstawić osobno serię X i serię Y, zaznaczając pomiędzy nimi przerwę metodologiczną zamiast płynnego połączenia linią.
+
+**5. 🔍 Schemat oceny dokumentacji (nie algorytm diagnostyczny).**
+
+```mermaid
+flowchart TD
+ A["Dwa wyniki CgA"] --> B{"Ta sama metoda i materiał?"}
+ B -->|Nie lub brak danych| C["Zaznacz przerwę w porównywalności"]
+ B -->|Tak| D{"Kontekst i warunki udokumentowane?"}
+ D -->|Nie| E["Zaznacz brak metadanych"]
+ D -->|Tak| F["Opisz różnicę liczbową"]
+ C --> G["Przekaż dokumentację do oceny specjalistycznej"]
+ E --> G
+ F --> G
+ G --> H["Nie rozpoznawaj progresji z samego CgA"]
+```
+
+Alternatywa tekstowa: najpierw ustal, czy oba pomiary wykonano tą samą metodą i w tym samym rodzaju materiału. Jeżeli nie lub tego nie wiadomo, oznacz przerwę w porównywalności. Jeżeli tak, sprawdź kompletność informacji o warunkach i kontekście. Jeśli danych brakuje, zaznacz luki; jeśli są, opisz różnicę liczbową. Niezależnie od ścieżki przekaż dokumentację do oceny specjalistycznej i nie rozpoznawaj progresji na podstawie samego wyniku CgA.
+
+Praktycznie oznacza to, że oś czasu powinna zawierać identyfikator raportu, datę, rodzaj materiału, nazwę albo identyfikator metody, jednostkę, zakres laboratorium, informację o wersji raportu, dostępne dane o warunkach i kontekście lekowym oraz źródło dokumentu. Jeśli metoda nie jest wymieniona w sprawozdaniu, wpisujemy „brak danych”, a nie „prawdopodobnie taka sama”. Jeżeli w systemie zmienił się zakres odniesienia, nie zakładamy automatycznie, że zmieniła się metoda: może być kilka powodów zmiany zakresu, dlatego wymaga to wyjaśnienia.
+
+Wzorcowa zwięzła notatka w fikcyjnym modelu: „Raporty A–B: metoda X, obserwowana różnica liczbowa +10%, kontekst niepełny. Raporty C–D: metoda Y, obserwowana różnica wynosi ok. +8,3%, brak statusu leków i danych o funkcji nerek w D. Między B i C zmieniono metodę bez dostępnej dokumentacji porównawczej. Łączna dynamika biologiczna nie jest na tej podstawie ocenialna. Do konsultacji przekazano obie serie z zachowaniem oryginalnych jednostek i zakresów”. Ten sposób komunikacji pozwala uniknąć zarówno nadinterpretacji, jak i nieuzasadnionego uspokojenia.
+
+**6. Samodzielna praktyka i klucz.**
+
+Przeznacz 20 minut na odpowiedzi, następnie 10 minut na porównanie z kluczem. W parach jedna osoba jest autorem notatki, druga kontroluje każdy wniosek względem danych. Role dotyczą wyłącznie papierowego modelu.
+
+1. W fikcyjnym raporcie E zapisano metodę X i 140 jednostek, a w F metodę X i 154 jednostki. Oblicz względną zmianę i zapisz jedno zastrzeżenie.
+2. Raport G podaje metodę Y i 280 jednostek przy granicy 200, raport H metodę X i 140 przy granicy 100. Czy jednakowy iloraz 1,4 dowodzi, że ilość CgA w krążeniu była jednakowa?
+3. W notatce „zwiększona CgA z powodu stosowania IPP” odnotowano jedynie listę leków. Zmień zdanie tak, aby rozróżniało fakt od hipotezy. Dlaczego nie proponujesz zmiany leku?
+4. Opis tkankowy ma dodatnie barwienie CgA, ale raport surowiczy mieści się w granicach metody. Czy dokumenty sobie przeczą? Wymień dwa powody, dla których nie można tak wnioskować.
+5. Otrzymano drugi raport z tym samym identyfikatorem próbki i wyraźnym oznaczeniem „wersja skorygowana”. Jak oznaczysz go na osi czasu? Czy oznacza nowy pomiar w nowej próbce?
+6. W internecie opublikowano zdanie „im wyższa CgA, tym większy guz, więc sprawdź się nawet bez wskazań”. Zidentyfikuj dwa problemy z twierdzeniem oraz źródło właściwe do jego weryfikacji.
+
+Klucz:
+1. Wzrost liczbowy wynosi 10%; konieczne są jeszcze informacje o porównywalności warunków i zmienności, nie dowodzi progresji.
+2. Nie. Ilorazy odnoszą się do granic dwóch metod i nie usuwają różnic między nimi. Raporty należy zachować odrębnie.
+3. „Odnotowano stosowanie IPP, które może wpływać na CgA; związek z wynikiem niepotwierdzony”. Decyzje o lekach podejmuje właściwy zespół po indywidualnej ocenie ryzyka.
+4. Nie. Barwienie oznacza cechę próbki tkanki, a wynik w surowicy opisuje oznaczenie krążącej substancji. Wpływ mają różne procesy biologiczne i metody; jedno nie zastępuje drugiego.
+5. Zachowaj historię wersji, oznacz aktualny raport i nie dodawaj niezależnego punktu czasowego pobrania. Korekta nie dowodzi pobrania nowego materiału.
+6. CgA ma wiele nienowotworowych determinant, a nie jest samodzielnym testem przesiewowym; należy sięgnąć do wytycznych ENETS albo Onkopedia i opisu metody.
+
+**Rubryka (12 pkt):** 2 pkt za poprawne obliczenie i zastrzeżenie w zadaniu 1; 2 za odróżnienie ilorazu od zamienności; 2 za zapis fakt/hipoteza oraz zachowanie bezpieczeństwa lekowego; 2 za odróżnienie tkanki i krwi; 2 za rozpoznanie korekty dokumentu; 2 za krytyczną ocenę twierdzenia i wskazanie adekwatnego źródła. Nie zalicza się automatycznie poprawnej liczby, jeśli odpowiedź przypisuje jej nieudowodnione rozpoznanie kliniczne. Prowadzący omawia błędy i umożliwia poprawę bez pracy na prawdziwych danych.
+
+**7. 📚 Zweryfikowane odnośniki i materiały uzupełniające (25.12.2026).**
+
+- Europa, ENETS (2024), angielski: [zalecenia dla dobrze zróżnicowanych guzów jelita cienkiego](https://onlinelibrary.wiley.com/doi/10.1111/jne.13423?af=R). Źródło zasad zastosowania biomarkera i ograniczeń przesiewu; nie przenosić automatycznie na wszystkie NET.
+- Polska, AOTMiT (29.10.2025), polski: [raport Oznaczenie stężenia chromograniny A](https://bip.aotm.gov.pl/assets/files/zlecenia_mz/2025/165/RPT/2025%2010%2029%20RAPORT%20Chromogranina%20A%201.pdf#page=79). Analiza krajowa wskazań i dowodów. Raport jest materiałem oceny technologii, nie indywidualnym zleceniem ani dowodem refundacji.
+- Niemcy i europejskie środowisko hematologiczno-onkologiczne, Onkopedia (2026), angielski: [wytyczne dotyczące nowotworów neuroendokrynnych](https://www.onkopedia.com/en/onkopedia/guidelines/neuroendocrine-neoplasms-pancreatic-nen-gastrointestinal-nen-and-neuroendocrine-tumors-of-the-lung/%40%40guideline/html/index.html). Porównaj role CgA i 5-HIAA oraz zastrzeżenia dotyczące markerów.
+- Belgia, Eeckhout, Van Cotthem i Guerti (2021), angielski: [pierwotne badanie porównawcze testów ELISA](https://pubmed.ncbi.nlm.nih.gov/33043835/). Podstawą analizy jest dostępny abstrakt; nie twierdzimy, że zweryfikowano płatny pełny tekst.
+- Brazylia, Brazilian Gastrointestinal Tumour Group (2017), angielski: [zalecenia towarzystwa dostępne w PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC5295846/). Przydatne jako regionalne odniesienie historyczne. Ograniczenia testów i modulatorów biologicznych porównaj z nowszymi wytycznymi.
+- USA, NET Research Foundation, Thor Halfdanarson (2018), angielski: [wykład wideo Neuroendocrine Tumor Overview](https://www.youtube.com/watch?v=TX_1ugOI-Wc); [instytucjonalna strona autora i dostęp do wykładu](https://netrf.org/specialist/halfdanarson-r-thorvardur-md/). Materiał uzupełniający do odróżnienia rozpoznania, objawów i czynności hormonalnej. Zweryfikowano opis i stronę organizacji, nie odtwarzanie filmu; jeśli YouTube nie działa, użyj odnośnika instytucjonalnego.
+- USA, NETRF, 2019, angielski: [podcast NETWise Ep. 2](https://netrf.org/podcast/episode-2-imaging-testing-and-building-a-care-team/). Zadanie dodatkowe: po przeczytaniu opisu lub odsłuchaniu, jeśli dostępne, wypisz trzy różne rodzaje dowodów i jedno pytanie dla zespołu. Materiał edukacyjny, nie kliniczne zalecenie. Nie sprawdzono odtwarzania i praw do redystrybucji; stosujemy odnośniki, bez kopiowania nagrań.
+
+Nie dodano niepotwierdzonych filmów w innych językach. Szukając kolejnych materiałów lokalnych, wymagaj rozpoznawalnego autora instytucjonalnego oraz zgodności z aktualnymi zaleceniami. Język publikacji nie jest wyznacznikiem jakości dowodu.
+
+**Najważniejszy wniosek:** CgA jest pomocniczym markerem, którego znaczenie zależy od kontekstu, a poprawne porównanie liczb wymaga odróżnienia metody i materiału od procesów biologicznych. Zadaniem kursanta jest dostarczenie przejrzystej dokumentacji i rozpoznawanie ograniczeń, nie podejmowanie decyzji onkologicznych.
+
 ### 6.3. 5-HIAA w diagnostyce zespołu rakowiaka
 
 5-hydroksyindolooctowy kwas (5-HIAA) jest głównym metabolitem serotoniny. Jego oznaczenie może być przydatne u pacjentów z objawami zespołu rakowiaka, zwłaszcza napadowym zaczerwienieniem skóry, biegunką wydzielniczą, skurczem oskrzeli lub podejrzeniem choroby serca związanej z zespołem rakowiaka.
