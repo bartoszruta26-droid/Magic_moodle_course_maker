@@ -6001,7 +6001,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 109.1. Redemptor hominis
 - Plik: `109_01_redemptor_hominis.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](109_01_redemptor_hominis.md)
 
 #### 109.2. Dives in misericordia
 - Plik: `109_02_dives_in_misericordia.md`
