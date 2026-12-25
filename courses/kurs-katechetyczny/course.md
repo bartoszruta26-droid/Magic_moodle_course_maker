@@ -6151,7 +6151,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 109.8. Redemptoris missio
 - Plik: `109_08_redemptoris_missio.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](109_08_redemptoris_missio.md)
 
 #### 109.9. Centesimus annus
 - Plik: `109_09_centesimus_annus.md`
