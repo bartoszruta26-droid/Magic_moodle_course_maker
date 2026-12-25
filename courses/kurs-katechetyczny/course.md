@@ -5690,7 +5690,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 107.6. Teksty o chorobie i uzdrowieniu
 - Plik: `107_06_teksty_o_chorobie_i_uzdrowieniu.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (571 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](107_06_teksty_o_chorobie_i_uzdrowieniu.md)
 
 #### 107.7. Teksty o kapłaństwie i służbie
 - Plik: `107_07_teksty_o_kaplanstwie_i_sluzbie.md`
