@@ -1,0 +1,71 @@
+::ENDO_06_01_01_cel::W modelu Q metoda K nie ma uzasadnionego statusu standardu. Co pozwala obliczyć tabela? {
+=Zgodność T względem K#To porównanie klasyfikacji metod.
+~Czułość wobec H#Nie znamy klasyfikacji stanu H.
+~Ryzyko H u dowolnej osoby#Fikcyjne karty nie określają ryzyka klinicznego.
+}
+
+::ENDO_06_01_02_dodatnia::W Q 36 kart jest T+ i K+, 24 T− i K+. Jaka jest dodatnia zgodność T względem K? {
+=36/60 czyli 60%#Mianownikiem są wszystkie K+.
+~36/40 czyli 90%#To odwrotny kierunek.
+~36/200 czyli 18%#To udział jednej komórki w całości.
+}
+
+::ENDO_06_01_03_ujemna::W Q 4 karty to T+ i K−, 136 to T− i K−. Jaka jest ujemna zgodność T względem K? {
+=136/140 czyli około 97,1%#Grupa odniesienia to K−.
+~136/160 czyli 85%#To K względem T.
+~140/200 czyli 70%#To udział wszystkich K−.
+}
+
+::ENDO_06_01_04_ogolna::W Q jest 36 zgodnych dodatnich i 136 zgodnych ujemnych par z 200. Jaka jest zgodność ogólna? {
+=172/200 czyli 86%#Sumujemy obie zgodne komórki.
+~36/60 czyli 60%#To zgodność dodatnia.
+~136/140 czyli 97,1%#To zgodność ujemna.
+}
+
+::ENDO_06_01_05_odwrocenie::Po odwróceniu kierunku w Q grupa T+ liczy 40 kart i 36 to K+. Jaka zgodność dodatnia K względem T? {
+=36/40 czyli 90%#Teraz mianownik to T+.
+~36/60 czyli 60%#To poprzedni kierunek.
+~172/200 czyli 86%#To miara ogólna.
+}
+
+::ENDO_06_01_06_stala::Co pozostaje niezmienne po zamianie wierszy i kolumn w Q? {
+=Zgodność ogólna#Te same 172 zgodne pary z 200.
+~Wszystkie miary kierunkowe#Ich mianowniki mogą się zmienić.
+~Tylko zgodność dodatnia#Nie jest niezmiennikiem.
+}
+
+::ENDO_06_01_07_s1::W S1 wszystkie cztery karty dodatnie mają H, a 36 ujemnych nie ma H. Jaka jest czułość U względem R? {
+=4/4 czyli 100%#Wszystkie H+ są U+.
+~4/40 czyli 10%#To udział dodatnich w zbiorze.
+~36/36 czyli 100%#Ten ułamek określa swoistość, nie czułość.
+}
+
+::ENDO_06_01_08_s2::W S2 osiem kart U− ma H, a wszystkie U+ nie mają H. Jaka jest czułość? {
+=0/8 czyli 0%#Żadna z ośmiu H+ nie jest U+.
+~4/8 czyli 50%#Cztery U+ nie mają H.
+~28/32 czyli 87,5%#To swoistość.
+}
+
+::ENDO_06_01_09_swoistosc::W S2 spośród 32 kart bez H 28 jest U−. Jaka jest swoistość U? {
+=28/32 czyli 87,5%#Mianownik to karty H− według R.
+~28/36 czyli 77,8%#Mianownik U− odpowiada innemu pytaniu.
+~36/40 czyli 90%#To udział U− w całości.
+}
+
+::ENDO_06_01_10_wspolnyblad::Dlaczego 100% zgodności U z V nie dowodzi prawidłowej klasyfikacji H? {
+=Metody mogą mieć wspólny błąd#Zgodność nie zastępuje niezależnej klasyfikacji.
+~Każdą metodę trzeba uznać za standard#Tego nie uzasadniono.
+~Wysoka zgodność dowodzi braku H#Nie ustala stanu.
+}
+
+::ENDO_06_01_11_braki::Raport podaje 95% zgodności bez tabeli. Co jest najwłaściwszym następnym krokiem w ocenie publikacji? {
+=Sprawdzić tabelę, dobór kart, braki i status standardu#Dane projektu warunkują interpretację.
+~Ogłosić czułość 95%#Brak właściwego mianownika i standardu.
+~Uznać nieopisane karty za ujemne#Brak danych nie jest wynikiem.
+}
+
+::ENDO_06_01_12_granice::Jakie jest poprawne zakończenie dydaktycznej notatki? {
+=Dane określają zgodność, a nie ustalają rozpoznania ani leczenia#Wniosek pozostaje w zakresie papierowego modelu.
+~Każda karta dodatnia wymaga leczenia#Nie wolno przekładać modelu na indywidualne decyzje.
+~Zgodność obu metod ustala przyczynę H#Brak odpowiedniego dowodu.
+}
