@@ -1126,7 +1126,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.9. Odróżnienie sakramentaliów od sakramentów
 - Plik: `18_09_odroznienie_sakramentaliow_od_sakramentow.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](18_09_odroznienie_sakramentaliow_od_sakramentow.md)
 
 #### 18.10. Analiza Ksiąg IVa i XIV Kościoła Domowego
 - Plik: `18_10_analiza_ksiag_iva_i_xiv_kosciola_domowego.md`
