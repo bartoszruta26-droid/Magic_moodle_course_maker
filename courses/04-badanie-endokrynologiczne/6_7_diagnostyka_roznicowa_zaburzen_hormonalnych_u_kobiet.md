@@ -555,6 +555,98 @@ Testy LH w moczu wykrywają wyrzut LH, ale nie potwierdzają samej owulacji. U o
 
 AMH, liczba pęcherzyków antralnych i FSH z estradiolem w początkowej fazie folikularnej mogą pomóc przewidzieć odpowiedź jajników na stymulację w leczeniu wspomaganego rozrodu. Nie są jednak samodzielnym testem naturalnej płodności. Wiek osoby dostarczającej oocyt jest jednym z najważniejszych predyktorów płodności. Niskie AMH nie oznacza automatycznie niemożności spontanicznej ciąży, a wysokie AMH nie gwarantuje jej uzyskania.
 
+### 14.4.1. 🧩 Pracownia interpretacji: marker rezerwy, odpowiedź ilościowa i wynik odległy
+
+**Czas:** 105 minut. **Format:** analiza wyłącznie fikcyjnych danych liczbowych i komunikatów informacyjnych. Materiały: kartki, żetony z literami, kalkulator, wydruk tabel. Nie wykonuje się oznaczeń hormonalnych, USG, badań intymnych, procedur wspomaganego rozrodu ani indywidualnych obliczeń rokowania. Ćwiczenie nie zawiera progów kwalifikacyjnych, schematów stymulacji ani zaleceń dotyczących decyzji reprodukcyjnych.
+
+#### Cel i podstawa teoretyczna
+
+Uczestnik potrafi wskazać, jakie pytanie dotyczy markera rezerwy jajnikowej, jakie pytanie dotyczy odpowiedzi ilościowej, a jakie skutku ważnego dla osoby rozważającej rodzicielstwo. Umie rozróżnić mianownik wszystkich rozpoczętych zdarzeń od mianownika zdarzeń, które osiągnęły późniejszy etap. Umie też określić ramy obserwacji i wyjaśnić, że opublikowany odsetek grupowy nie jest automatycznie spersonalizowaną prognozą.
+
+Hormon antymüllerowski (AMH) jest wydzielany między innymi przez komórki ziarniste małych wzrastających pęcherzyków w jajniku. Jego stężenie w krążeniu dostarcza informacji biologicznej, ale nie jest bezpośrednim licznikiem wszystkich pozostałych oocytów. Liczba pęcherzyków antralnych (AFC) jest odrębnym markerem. Oznaczenie hormonu oraz ocena obrazowa nie są tym samym pomiarem, nawet jeśli ich wyniki często są ze sobą powiązane. Nie można z jednego z nich wyprowadzić uniwersalnej funkcji opisującej dokładną liczbę komórek w jajniku, jakość każdego oocytu, datę przyszłej menopauzy lub prawdopodobieństwo urodzenia dziecka u konkretnej osoby.
+
+Stanowiska ASRM dotyczące rezerwy jajnikowej [R1] oraz oceny niepłodności [R2] wskazują różnicę w sile dowodów na możliwość przewidywania ilościowej odpowiedzi jajników i na możliwość przewidywania samoistnej ciąży oraz wyników odległych. Dokument ESHRE dla pacjentów związany z aktualizacją wytycznej w 2025 r. [R3] również rozdziela ilość spodziewanych komórek od ostatecznej szansy ciąży. Wnioski kliniczne zależą od pełnego kontekstu, w tym wieku, przyczyn trudności z rozrodem i indywidualnych okoliczności. Nie istnieje prosty przelicznik „wynik AMH → szansa urodzenia dziecka w procentach”. Nie wolno używać wyniku jako samodzielnego uzasadnienia odmowy opieki, a decyzje o diagnostyce, kwalifikacji, postępowaniu i poradnictwie pozostają zadaniami zespołu posiadającego właściwe kompetencje.
+
+Warto zauważyć także różnicę pomiędzy terminami „wskaźnik prognostyczny”, „punkt końcowy” i „mianownik”. Wskaźnik może być związany statystycznie z określonym przyszłym zdarzeniem, ale związek nie musi występować z taką samą siłą dla innego zdarzenia. Punkt końcowy jest tym, co faktycznie zlicza się jako rezultat. Mianownik określa grupę, do której odnosi się licznik. Na przykład liczba rozpoczętych zdarzeń, liczba faktycznie wykonanych etapów i liczba prób z dostępną obserwacją końcową są różnymi jednostkami. W statystykach dotyczących wspomaganej reprodukcji CDC [R4] opisuje te różnice i przestrzega przed odnoszeniem wyników ośrodka bezpośrednio do szans jednej osoby. Dydaktyczna struktura poniżej jest uproszczona i nie stanowi odtworzenia definicji obliczeń stosowanych w konkretnej bazie, procedurze ani klinice.
+
+#### Fikcyjna gra kart: tego samego wyniku nie można dzielić przez dowolną liczbę
+
+Wyobraźmy sobie pracownię dydaktyczną z dziesięcioma kartami A oraz dziesięcioma kartami B. Każda karta oznacza jedno rozpoczęte zdarzenie o stałym identyfikatorze, a nie osobę, cykl biologiczny, procedurę ani komórkę. W modelu istnieją trzy etapy: E0 — rozpoczęcie, E1 — potwierdzone osiągnięcie etapu pośredniego, E2 — potwierdzony cel końcowy do umownego dnia D. Każde osiągnięcie E2 wymaga wcześniejszego E1. Jednostki i zdarzenia nie mają znaczenia klinicznego. W pierwszym przykładzie wszystkie karty posiadają pełną informację o tym, czy E2 nastąpiło do D. Zapis „nie” jest tutaj wyraźnie potwierdzonym brakiem osiągnięcia celu w horyzoncie zadania, nie niepomyślnym wynikiem medycznym.
+
+| Zbiór | E0 rozpoczęcie | E1 osiągnięte | E2 potwierdzone do D | E2 nieosiągnięte do D |
+|---|---:|---:|---:|---:|
+| A | 10 | 8 | 4 | 6 |
+| B | 10 | 4 | 4 | 6 |
+
+Najpierw obliczamy odsetek kart z E1: A – 8/10 = 80%, B – 4/10 = 40%. Zbiór A ma dwa razy więcej kart osiągających etap pośredni. Teraz obliczamy odsetek kart potwierdzonych na końcu horyzontu wśród wszystkich rozpoczętych zdarzeń: A – 4/10 = 40%, B – 4/10 = 40%. Pod tym względem wyniki są identyczne. W trzecim kroku obliczamy udział E2 tylko wśród kart, które osiągnęły E1: A – 4/8 = 50%, B – 4/4 = 100%. Podanie słuchaczowi wyłącznie ostatnich dwóch liczb może wywołać wrażenie, że B osiąga więcej ostatecznych celów niż A. Tak nie jest w zestawie wszystkich rozpoczęć.
+
+Sprawdzamy arytmetykę mnożeniem udziałów: w A 0,8 × 0,5 = 0,4; w B 0,4 × 1,0 = 0,4. Rozkład na dwa etapy jest możliwy dzięki zagnieżdżeniu E2 w E1 oraz zachowaniu tej samej jednostki i horyzontu. Nie wolno zastosować mnożenia, jeżeli środkowy zbiór w jednym ułamku oznacza liczbę zdarzeń, a w drugim liczbę osób lub niezależnych kart. Współczynnik 100% jest w przykładzie cechą czterech wybranych kart, nie dowodem, że hipotetyczne przyszłe zdarzenie zawsze osiągnie E2. Mała liczebność dodatkowo ogranicza samą stabilność oszacowania.
+
+**Przykład rozumowania:** jeśli publikacja opisuje marker związany z E1, można zbadać jego przydatność dla E1. Nie udowadnia to takiej samej przydatności dla E2. Wyobraźmy sobie fikcyjne oznaczenia M1 i M2, których średnie wartości wynoszą odpowiednio osiem i cztery jednostki gry, a zbiory A i B osiągają podane wyniki pośrednie. Nie znamy jakości danych na poziomie indywidualnym, nie znamy rozkładu ani dodatkowych czynników. Nie możemy policzyć trafności prognozy dla pojedynczej karty, związku przyczynowego ani wnioskować o działaniu interwencji. Przykład obrazuje wyłącznie logiczną możliwość, że wyższe wartości wskaźnika i większa liczba etapów pośrednich nie prowadzą do większej liczby końcowych rezultatów. W realnej endokrynologii AMH nie jest oznaczeniem M1 ani M2, a model nie odwzorowuje fizjologii reprodukcyjnej.
+
+#### 🧭 Horyzont i niepełne dane: wynik nieznany nie jest niepowodzeniem
+
+Druga paczka dydaktyczna zawiera dwanaście kart C. Do dnia D etap E1 osiągnęło osiem kart. Wśród wszystkich dwunastu cztery mają potwierdzony E2, pięć mają jednoznaczny zapis „nie osiągnięto do D”, a trzy mają status U — obserwacja końcowa nie jest dostępna. Wszystkie trzy karty U należą w tym modelu do zbioru E1.
+
+| Status do D | Liczba |
+|---|---:|
+| E2 potwierdzone | 4 |
+| E2 nieosiągnięte do D | 5 |
+| U – nieustalone w dokumentacji | 3 |
+| Wszystkie rozpoczęcia | 12 |
+
+Odsetek kart z dostępnym statusem końcowym wynosi 9/12 = 75%. Wśród kart z dostępnym statusem E2 potwierdzono w 4/9 ≈ 44,4%. W zbiorze wszystkich rozpoczęć znamy już cztery potwierdzenia, ale nie znamy stanu pozostałych trzech kart U. Możemy podać granice zgodne z tymi danymi: od 4/12 = 33,3% do 7/12 ≈ 58,3%. Dolna granica oznacza brak osiągnięcia E2 przez wszystkie karty U, górna — osiągnięcie E2 przez wszystkie karty U. Nie jest to przedział ufności ani indywidualne rokowanie; to zakres matematycznie możliwy przy zdefiniowanym modelu. Nie wolno wpisywać 4/12 jako ostatecznej skuteczności, nie określając, że jest to udział już potwierdzonych rezultatów i że trzy statusy są nieznane.
+
+Po otrzymaniu dalszej dokumentacji jedna karta U uzyskuje status potwierdzonego E2 sprzed D, druga jednoznacznie nie osiągnęła E2 do D, trzecia pozostaje U. Pokrycie wynosi teraz 11/12 ≈ 91,7%; udział E2 w znanych kartach 5/11 ≈ 45,5%; zakres dla całej grupy 5/12 do 6/12, czyli ok. 41,7–50%. Zaktualizowano wiedzę o przeszłym horyzoncie, a nie fizjologiczny stan osób. Jeśli później odnotowano nowe E2 po D, nie zalicza się go wstecz do wyniku „do D”; można raportować odrębny horyzont D2, opisując czas i zasady. Przy porównywaniu doniesień naukowych trzeba ustalić, czy obserwacja obejmuje ten sam okres, tę samą populację i identyczną definicję rezultatu.
+
+```mermaid
+flowchart TD
+  A["Marker biologiczny: jakie pytanie?"] --> B["Punkt końcowy ilościowy E1"]
+  A --> C["Punkt końcowy odległy E2: odrębne dowody"]
+  D["Wszystkie rozpoczęcia E0"] --> E["Karty osiągające E1"]
+  E --> F["E2 potwierdzone do D"]
+  E --> G["E2 niepotwierdzone lub U"]
+  D --> H["Mianownik E0"]
+  E --> I["Mianownik E1"]
+  F --> J["Podaj licznik, mianownik i horyzont"]
+  G --> J
+  H --> J
+  I --> J
+```
+
+**Alternatywa tekstowa:** sformułować pytanie dotyczące markera; oddzielić dowody dotyczące etapu ilościowego i odległego wyniku. Policz wszystkie rozpoczęcia E0, oddziel karty osiągające E1, następnie potwierdzenia i brak potwierdzenia E2. W zapisie wyniku podaj właściwy mianownik oraz termin D; rozróżnij status negatywny od U. Schemat nie przedstawia kolejności działań medycznych.
+
+#### Ćwiczenia w parafrazie i czytaniu publikacji
+
+1. Zbiór D ma 20 rozpoczęć, 12 kart E1 i 6 kart E2. Zbiór E ma 20 rozpoczęć, 8 kart E1 i 6 kart E2. Wszystkie statusy końcowe są znane. Oblicz wszystkie trzy udziały w obu zbiorach oraz oceń zdanie „E ma więcej końcowych rezultatów, bo wyższy jest udział wśród E1”.
+2. W grupie F jest osiem rozpoczęć, trzy potwierdzenia końcowe, dwa znane braki E2 do D oraz trzy U. Oblicz pokrycie, udział w znanych kartach i granice zgodne z dostępnymi danymi.
+3. Na karcie o dwóch datach potwierdzono E2 w dniu 12, lecz horyzont raportu zamknięto na dniu 10. Ustal, czy E2 może być przypisane raportowi „do dnia 10”. Jak należy opisać porównanie z raportem zamkniętym w dniu 15?
+4. Otrzymujesz dwa nagłówki ćwiczeniowe: „Uzyskano więcej jednostek pośrednich” i „Więcej osób osiągnęło ostateczny cel”. Wypisz co najmniej trzy informacje niezbędne do oceny drugiego twierdzenia. Wyjaśnij różnicę między raportem o markerze AMH i wynikiem ważnym dla osoby.
+5. Fikcyjny artykuł w mediach społecznościowych przedstawia AMH jako dokładny zegar określający datę ostatniej miesiączki lub gwarantujący wynik reprodukcyjny. Przygotuj neutralną odpowiedź informacyjną, uwzględniając uczucia odbiorcy i granice wiedzy, bez diagnozy albo sugestii wykonania badania.
+
+**Klucz:** 1. D: E1/E0 = 60%, E2/E0 = 30%, E2/E1 = 50%; E: 40%, 30%, 75%. Liczba końcowa sześć jest identyczna i udział we wszystkich rozpoczęciach również. 2. Pokrycie 5/8 = 62,5%, udział w znanych 3/5 = 60%, możliwy zakres 3/8–6/8 = 37,5–75%. 3. Zdarzenie z dnia 12 nie należy do „do dnia 10”. W raporcie do 15 może być ujęte zgodnie z regułami; porównanie dotyczy różnych długości obserwacji i wymaga wyraźnego oznaczenia. 4. Potrzebne są m.in. jednoznaczna definicja końcowego rezultatu, jednostka analizy (osoba czy zdarzenie), wszyscy włączeni do mianownika, ramy obserwacji i brakujące dane. Marker informuje o określonej właściwości biologicznej i może wspierać obszar poradnictwa, ale nie jest samym rezultatem odległym. 5. Możliwa odpowiedź: „Rozumiem, że takie informacje mogą budzić niepokój. AMH opisuje pewien aspekt czynności jajników i jego znaczenie zależy od kontekstu; nie wyznacza samodzielnie dokładnej daty menopauzy ani wyniku ciąży u danej osoby. W razie pytań o własną sytuację właściwym rozmówcą jest kwalifikowany specjalista. Warto sprawdzić, jaki konkretny rezultat oceniano w źródle.” Nie naciskamy na osoby, nie wyciągamy wniosków o ich wyborach i nie zbieramy informacji intymnych.
+
+**Ocena dydaktyczna (12 pkt):** 0–2 za teorię markera i punktu końcowego, 0–2 za trzy mianowniki w zadaniu 1, 0–2 za pokrycie i zakres możliwy w zadaniu 2, 0–2 za horyzont i poprawną aktualizację, 0–2 za czytanie twierdzenia o rezultacie, 0–2 za komunikację niestygmatyzującą i granice kompetencji. Dwa punkty oznaczają rozwiązanie poprawne wraz z uzasadnieniem, jeden — częściowe bez kluczowego uzasadnienia, zero — błąd istotny. Próg zaliczenia ćwiczenia 10/12; błąd krytyczny to przedstawianie fikcyjnego procentu jako indywidualnej prognozy lub samodzielne zalecanie postępowania medycznego. Organizacja 15 minut teorii, 25 minut model A/B, 20 minut model C, 20 minut samodzielnych zadań, 15 minut omówienia i 10 minut informacji zwrotnej. Materiał tekstowy umożliwia ukończenie bez grafiki.
+
+#### 🌍 Bibliografia i krytyczna analiza edukacyjnych przekazów medialnych
+
+Weryfikacja adresów i dostępnych opisów: 25.12.2026. Przy różnicach między opracowaniami krajowymi nie traktujemy popularnego artykułu, starszego standardu ani materiału laboratoryjnego jako dowodu na indywidualną wartość prognostyczną. Nie przenosimy progów ani zaleceń do tej pracowni.
+
+- R1. [ASRM – Testing and interpreting measures of ovarian reserve (2020)](https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/) (USA, EN); rozróżnienie dowodów ilościowych i odległych.
+- R2. [ASRM – Fertility evaluation of infertile women (2026)](https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/) (USA, EN); ocena pełnego obrazu i ograniczeń predykcji.
+- R3. [ESHRE – Ovarian stimulation guideline, patient leaflet, update 2025](https://www.eshre.eu/-/media/sitecore-files/Guidelines/COS/2025/OS-guideline-update-2025_patient-leaflet.pdf#page=9) (Europa, EN); odróżnienie ilości od późniejszych wyników.
+- R4. [CDC – How to interpret ART success rates](https://www.cdc.gov/art/success-rates/interpret.html) (USA, EN); znaczenie mianowników i okresu obserwacji.
+- R5. [ESHRE – AMH testing, informacja o badaniu dezinformacji (2024)](https://www.eshre.eu/Press-Room/Press-releases-2024/AMH-testing) (Europa/Australia, EN); przykład analizy informacji krążących w internecie, nie indywidualna porada.
+- R6. [Pacjent.gov.pl – Płodność, od czego zależy](https://pacjent.gov.pl/plodnosc-od-czego-zalezy) (Polska, PL); język komunikacji populacyjnej.
+- R7. [Nemocnice Šumperk – komunikat laboratorium o AMH (2024)](https://www.nemocnicesumperk.cz/uploads/ckeditor/attachments/1039/IS_CL_5-24_AMH.pdf#page=1) (Czechy, CS); rozpoznawanie nazwy parametru i specyfiki lokalnego laboratorium.
+- R8. [Ministerstwo Zdrowia Słowacji – standard dotyczący zaburzeń płodności (2023), s. 21](https://www.health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2FSDTP%2Fstandardy%2F1-6-2023%2FReprodukcna_med-Liecba_poruch_plodnosti.pdf=#page=21) (SK); analiza terminologii historycznej i lokalnej, nie przenoszenie wskazań.
+- R9. [Uniwersytet Sieczenowa – materiały dydaktyczne z ginekologii, s. 623](https://www.sechenov.ru/upload/iblock/d2b/pww435z268j2a9vvz8clexpml5zpfv26/42.42-Metodicheskie-materialy-dlya-STUDENTOV-Ginekologiya.pdf#page=623) (Rosja, RU); terminologia, porównanie rodzaju rezultatu z R1–R3.
+- R10. [Pekińska Komisja Zdrowia – informacja AMH i rezerwa jajnikowa (22.12.2025)](https://wjw.beijing.gov.cn/jyt2023/jytjksh/202512/t20251222_4356835.html) (Chiny, ZH); przykład popularyzacji do krytycznego odczytu. Nie uznawać zamieszczonych sugestii poprawy markera za dowód skuteczności lub zalecenie; sprawdzić rzeczywisty punkt końcowy w wytycznych.
+- 🎬 R11. [American Society for Reproductive Medicine – Ovarian Reserve Testing in the Patient of Unproven Fertility](https://www.youtube.com/watch?v=LLqTA6oBvY8) (USA, EN, webinar 2020). Zweryfikowany publiczny opis i kanał, nie odtwarzano materiału. Opcjonalnie porównać zakres pytania z tytułu z R2 i R5; ćwiczenie nie wymaga odtwarzania ani kopiowania chronionego nagrania.
+
+**Słownik:** AMH — hormon antymüllerowski; AFC — liczba pęcherzyków antralnych; marker — mierzona cecha biologiczna; punkt końcowy — z góry określony wynik; horyzont — okres, do którego odnosi się wynik; udział warunkowy — udział wśród kart spełniających określony warunek; U — stan nieustalony. Wszystkie przykłady liczbowe są edukacyjne, a materiał wymaga recenzji klinicznej i dydaktycznej przed wykorzystaniem w nauczaniu zawodowym.
+
+
 ### 14.5. Badanie obojga partnerów i innych czynników
 
 Jeżeli w procesie reprodukcji uczestniczy partner wytwarzający plemniki, jego wywiad i co najmniej jedno badanie nasienia powinny być wykonywane równolegle z oceną partnerki. Nie należy przypisywać całej odpowiedzialności za niepłodność osobie miesiączkującej. W zależności od historii ocenia się drożność jajowodów, jamę macicy i czynniki związane z endometriozą. Diagnostyka powinna być systematyczna, możliwie mało inwazyjna i uwzględniać cele pacjentów.
