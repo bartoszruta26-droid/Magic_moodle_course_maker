@@ -2126,7 +2126,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 37.10. Dary Ducha Świętego w Księdze XII
 - Plik: `37_10_dary_ducha_swietego_w_ksiedze_xii.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (656 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](37_10_dary_ducha_swietego_w_ksiedze_xii.md)
 
 #### 37.11. Praktyczne ćwiczenia rozwijania postaw zgodnych z darami
 - Plik: `37_11_praktyczne_cwiczenia_rozwijania_postaw_zgodnych_z_darami.md`
