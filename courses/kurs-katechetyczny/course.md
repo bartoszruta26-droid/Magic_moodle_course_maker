@@ -1084,7 +1084,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.2. Sól — zachowanie dobra, rozeznanie i symbolika ochrony
 - Plik: `18_02_sol_zachowanie_dobra_rozeznanie_i_symbolika_ochrony.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (557 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](18_02_sol_zachowanie_dobra_rozeznanie_i_symbolika_ochrony.md)
 
 #### 18.3. Chleb — pożywienie, gościnność i wspólnota
 - Plik: `18_03_chleb_pozywienie_goscinnosc_i_wspolnota.md`
