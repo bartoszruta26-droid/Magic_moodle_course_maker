@@ -1,55 +1,115 @@
 # 1.1.1. Pojęcie bezpieczeństwa pracy
 
-*Rozdział szczegółowy (podrozdział) tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty*
+*Rozdział szczegółowy tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty.*
 
-## Dlaczego to ważne
+> Materiał edukacyjny do recenzji BHP i medycznej. Kwalifikacje zawodowe wynikają z właściwych odrębnych przepisów, a nie z ukończenia tego autorskiego kursu. Wszystkie ćwiczenia odbywają się na fikcyjnych danych i nie wymagają wykonywania zabiegów na pacjentach.
 
-Bezpieczeństwo pracy to zespół warunków i działań chroniących życie, zdrowie i zdolność do pracy człowieka w środowisku zawodowym. W gabinecie masażu obejmuje identyfikację zagrożeń (fizycznych, biologicznych, ergonomicznych, psychospołecznych), procedury im zapobiegające oraz kulturę organizacyjną, w której zgłaszanie incydentów jest obowiązkiem, nie winą. Prawidłowo rozumiane bezpieczeństwo pracy masażysty jest jednocześnie bezpieczeństwem pacjenta — jedno bez drugiego nie istnieje.
+## 1. Bezpieczeństwo pracy jako system działań
 
-## Istota zagadnienia — ujęcie systematyczne
+Bezpieczeństwo pracy oznacza organizowanie warunków, wyposażenia i sposobu wykonywania zadań tak, aby rozpoznawać zagrożenia i eliminować je lub odpowiednio ograniczać. W gabinecie masażu obejmuje bezpieczeństwo pracownika, klienta lub pacjenta i osób trzecich. Dobra praktyka łączy przygotowanie stanowiska, odpowiednie kompetencje, kontrolę ryzyka, higienę, ergonomię, reakcję na incydent i dokumentację. Nie sprowadza się do ostrożności pojedynczego pracownika ani do podpisanej deklaracji klienta.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Państwowa Inspekcja Pracy opisuje obowiązek oceny i dokumentowania ryzyka zawodowego, stosowania odpowiednich środków profilaktycznych oraz informowania pracowników [1]. W rzeczywistym miejscu pracy stosujemy właściwe regulacje i ustalenia pracodawcy. Organizacja działalności prowadzonej na innych podstawach prawnych również wymaga rozpoznania właściwych wymagań; niniejsze ćwiczenie nie zastępuje indywidualnej oceny prawnej. Osoba szkoląca się powinna umieć odróżnić zagrożenie od ryzyka, zauważony problem od zaistniałego wypadku i usunięcie usterki od obejścia jej skutków.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Pojęcie | Przykład w fikcyjnym gabinecie |
+|---|---|
+| Zagrożenie | Przeciekające opakowanie środka na podłodze |
+| Narażenie | Osoba musi przejść po mokrej powierzchni |
+| Ryzyko | Możliwość poślizgnięcia i jego następstwa |
+| Środek kontroli | Usunięcie wycieku i zapobieganie ponowieniu |
+| Incydent bez urazu | Potknięcie bez stwierdzonego obrażenia |
+| Działanie korygujące | Sprawdzenie przejścia, zmiana sposobu przechowywania |
 
-## Metodyka postępowania — krok po kroku
+Ważna różnica: brak urazu nie oznacza braku zagrożenia. Podobnie zapewnienie, że technika jest skuteczna, nie dowodzi jej bezpieczeństwa. W ćwiczeniu nie wykonujemy technik masażu, nie dobieramy nacisku ani nie rozstrzygamy klinicznych przeciwwskazań na podstawie jednej ogólnej listy. Osoba wykonująca rzeczywiste świadczenie musi działać w zakresie kompetencji i uzgodnionego planu.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## 2. Pracownia A: audyt wyposażenia i stanowiska
 
-## Scenariusz sytuacyjny (studium przypadku)
+Przygotuj schemat fikcyjnego gabinetu: drzwi, stół, szafkę, miejsce higieny rąk, drogę przejścia i obszar odkładania użytych materiałów. Nanieś sześć celowo wprowadzonych problemów. Nie twórz rzeczywistych zagrożeń: śliską podłogę, uszkodzony przewód oraz źle ustawiony stół przedstaw na kartce, bez uruchamiania wyposażenia. Partner odczytuje opis i proponuje następny krok.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+| Problem na karcie | Działanie szkoleniowe |
+|---|---|
+| Przedłużacz biegnie przez przejście | Zaproponować bezpieczną organizację trasy i ocenę stanu instalacji przez właściwą osobę |
+| Stół ma zgłoszoną niestabilność | Nie używać do czasu odpowiedniego sprawdzenia i usunięcia problemu |
+| Środek bez etykiety | Wstrzymać użycie; wyjaśnić tożsamość i zalecenia producenta zgodnie z procedurą |
+| Miejsce czyste i użyte materiały są pomieszane | Rozdzielić obieg zgodnie z zasadami higieny |
+| Droga wyjścia jest zastawiona | Nie dopuścić do pracy z zablokowanym wyjściem; przywrócić właściwe warunki |
+| Osoba ma trudność z bezpiecznym wejściem na stół | Uzgodnić odpowiednie wsparcie; nie podnosić bez przygotowania, kompetencji i oceny ryzyka |
 
-## Najczęstsze błędy początkujących
+Pierwsza osoba odgrywa rolę pracownika przed rozpoczęciem sesji, druga kontrolera dydaktycznego. Uczestnik wskazuje problem, określa potrzebę przerwania przygotowań i ustala, do kogo zgłosić niezgodność. Nie naprawia urządzeń elektrycznych ani nie przeprowadza nieuprawnionych prób. Wymaga się rzeczywistego potwierdzenia, że stanowisko jest gotowe, a nie jedynie informacji, że ktoś przyjął zgłoszenie.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+## 3. Pracownia B: hierarchia środków zapobiegawczych
 
-## Pytania utrwalające
+EU-OSHA opisuje pierwszeństwo eliminowania zagrożenia i oddziaływania u jego źródła przed poleganiem na zachowaniu pojedynczego pracownika lub indywidualnej ochronie [2]. Na zajęciach stosujemy tę zasadę do realnych problemów organizacyjnych, bez tworzenia własnych norm technicznych. Rozwiązanie powinno chronić także osobę, która przyszła do gabinetu i nie zna jego zasad.
 
-1. Omów mechanizmy leżące u podstaw: Pojęcie bezpieczeństwa pracy. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+```mermaid
+flowchart TD
+ A[Wykryto zagrożenie] --> B{Można je usunąć?}
+ B -->|Tak| C[Usuń przyczynę zgodnie z kompetencjami]
+ B -->|Nie| D[Ogranicz ryzyko u źródła]
+ D --> E[Środki techniczne i organizacyjne]
+ E --> F[Odpowiednie środki ochrony jeśli potrzebne]
+ C --> G[Sprawdź efekt przed rozpoczęciem pracy]
+ F --> G
+ G --> H{Warunki bezpieczne?}
+ H -->|Nie| I[Wstrzymaj czynność i zgłoś]
+ H -->|Tak| J[Zastosuj lokalną procedurę]
+```
 
-## Słowniczek minimalny
+**Opis alternatywny:** po wykryciu zagrożenia sprawdza się, czy można je usunąć. W przeciwnym razie dobiera się odpowiednie zabezpieczenia techniczne, organizacyjne i środki ochrony. Zanim rozpocznie się pracę, należy sprawdzić, czy warunki są bezpieczne. W razie braku potwierdzenia czynność pozostaje wstrzymana.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+Przykład: gdy kabel leży w przejściu, instrukcja „uważaj pod nogi” jest słabszym rozwiązaniem niż odpowiednia reorganizacja stanowiska. Ostateczne rozwiązanie zależy od oceny ryzyka i właściwości instalacji. Gdy stół nie jest odpowiedni do zamierzonego zastosowania, nie próbujemy go stabilizować improwizowanymi przedmiotami. Nie używamy wyposażenia do czasu rozstrzygnięcia stanu przez uprawnioną osobę.
 
----
+## 4. Pracownia C: higiena oraz ochrona przed przenoszeniem zanieczyszczeń
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Organizacja gabinetu powinna umożliwiać właściwą higienę rąk, oczyszczanie i postępowanie z użytymi materiałami zgodnie z procedurą. CDC wskazuje znaczenie higieny rąk dla zapobiegania przenoszeniu drobnoustrojów w opiece [3]. W szkoleniu nie wyprowadzamy uniwersalnych czasów działania preparatu dezynfekcyjnego ani nie sporządzamy mieszanin chemicznych. Wybór metody i preparatu zależy od rodzaju stanowiska, wskazań producenta, ograniczeń materiału i obowiązującej procedury.
+
+**Grafika źródłowa:** [CDC – Wash your hands (2020)](https://stacks.cdc.gov/view/cdc/92525), Centers for Disease Control and Prevention, plakat edukacyjny, domena publiczna USA, karta zweryfikowana 26.12.2026. **Opis alternatywny:** ilustracje pokazują zmoczenie rąk, użycie mydła, mycie przez co najmniej 20 sekund w ogólnym kontekście edukacyjnym, spłukanie i osuszenie. Nie jest to kompletny protokół higieny rąk w każdym środowisku medycznym. Odsyłacz do oryginału, bez kopiowania pliku.
+
+Na schemacie gabinetu poprowadź odrębne ścieżki czystych materiałów i użytych zasobów. Znajdź punkt, w którym mogą się krzyżować. Zaproponuj zmianę organizacji, a następnie poproś współuczestnika o ponowną ocenę. Nie uznawaj, że rękawiczki zastępują odpowiednią higienę rąk; zapytaj, jakie czynności wymagają środków ochrony według procedury. W ćwiczeniu nie stosuje się faktycznych chemikaliów.
+
+## 5. Pracownia D: bezpieczeństwo ergonomiczne bez wykonywania zabiegu
+
+Ryzyko narządu ruchu może wynikać z powtarzalnej pracy, wymuszonych pozycji, niedostosowania wyposażenia oraz organizacji czasu. EU-OSHA opisuje potrzebę rozwiązań organizacyjnych i technicznych ograniczających narażenie na przeciążenia w opiece [4]. W symulacji uczestnik ocenia stanowisko na rysunku i identyfikuje, czy dostęp do materiałów wymaga zbędnego pochylania lub powtarzalnego skrętu. Nie ustalamy jednej uniwersalnej wysokości stołu ani liczby zabiegów na dzień; wymagają one właściwej oceny.
+
+| Element | Pytanie kontrolne |
+|---|---|
+| Przestrzeń | Czy można poruszać się bez wchodzenia na wyposażenie i przeszkody? |
+| Stół | Czy jest odpowiedni i sprawdzony zgodnie z instrukcją? |
+| Dostęp do materiałów | Czy nie wymusza powtarzanych ruchów w skrajnych pozycjach? |
+| Plan dnia | Czy uwzględniono przygotowanie, uporządkowanie i odpoczynek zgodnie z oceną ryzyka? |
+| Pomoc w przemieszczaniu | Czy zapewniono stosowne rozwiązania i kompetentne wsparcie? |
+
+W zadaniu rachunkowym plan przewiduje pięć fikcyjnych spotkań po 45 minut i pięć bloków po 10 minut na organizację stanowiska. Łącznie 225 + 50 = 275 minut, czyli 4 godziny 35 minut. To nie jest zalecany grafik terapeutyczny ani norma przerw. Ćwiczenie pokazuje, że przygotowania nie należy traktować jako zerowego składnika czasu.
+
+## 6. Granice zgody i przerwanie czynności
+
+Bezpieczeństwo obejmuje zgodę na konkretną czynność i możliwość jej przerwania. Przed rozpoczęciem należy omówić zakres działania, zwykłe wymagania organizacyjne i sposób zgłaszania dyskomfortu. Sama zgoda nie pozwala wykonywać czynności wykraczających poza kompetencje lub obchodzić zasad bezpieczeństwa. Jeżeli pojawia się nowy niepokojący objaw, należy przerwać czynność, zapewnić odpowiednią pomoc zgodnie z pilnością i lokalnym postępowaniem. W Polsce w sytuacji bezpośredniego zagrożenia życia lub zdrowia numer alarmowy to 112 lub 999. Nie przeprowadzamy samodzielnej diagnostyki chorób ani nie ustalamy w tym podrozdziale leczenia.
+
+W symulacji osoba informuje: „Proszę przestać”. Prawidłowa odpowiedź to natychmiastowe zaprzestanie czynności, nie dyskusja, czy objaw dowodzi skuteczności masażu. Rozmawiamy spokojnie i oceniamy potrzeby dalszej pomocy we właściwym zakresie. Nie nakazujemy każdej osobie leżenia przez określoną liczbę minut ani wypijania wody jako uniwersalnej procedury zdrowotnej.
+
+## 7. Osiem przypadków i klucz
+
+1. **Klient potyka się, lecz nie zgłasza urazu.** Ustal sytuację i zastosuj procedurę zdarzeń; usuń przyczynę, nie uznawaj braku urazu za dowód bezpieczeństwa.
+2. **Przewód ma uszkodzoną izolację.** Nie używaj wyposażenia; właściwa osoba powinna rozstrzygnąć jego stan.
+3. **Pracownik odczuwa narastające przeciążenie.** Zgłoś problem i sprawdź organizację stanowiska; nie wymuszaj kontynuacji.
+4. **Osoba wycofuje zgodę.** Przerwij czynność; nie przekonuj jej, że musi ją ukończyć.
+5. **Pojawia się nagły niepokojący objaw.** Zatrzymaj czynność, zapewnij odpowiednią pomoc zgodnie z pilnością i nie wykonuj nieuprawnionych zabiegów.
+6. **Brak etykiety środka.** Nie stosuj preparatu, ustal jego rzeczywistą tożsamość.
+7. **Brakuje czasu na przygotowanie stanowiska.** Przeorganizuj harmonogram, nie pomijaj kontroli higieny i bezpieczeństwa.
+8. **Niestabilność stołu zgłoszono poprzedniego dnia.** Ustal, czy naprawiono i sprawdzono wyposażenie. Zgłoszenie nie jest potwierdzeniem rozwiązania.
+
+## 8. Dokumentacja i ocena
+
+W fikcyjnej karcie zapisz datę, rodzaj zdarzenia, fakty, podjęte czynności, potwierdzony odbiór zgłoszenia i stan dalszego zadania. Nie uzupełniaj danych z domysłu i nie wpisuj rzeczywistych identyfikatorów. Terminy i obowiązki formalne ustala się według właściwej procedury i prawa. Zachowuj odniesienia do tematycznych załączników kursu po upewnieniu się, że rzeczywiście istnieją i są aktualne.
+
+Rubryka: 0–4 punkty za rozpoznanie zagrożenia, wybór zabezpieczenia, granice kompetencji, reakcję na wycofanie zgody lub zagrożenie oraz odtwarzalność zapisu. Krytycznym błędem jest umyślne pominięcie zagrożenia, wykonanie czynności po odmowie lub zastąpienie pilnej pomocy zabiegiem. Projekt przyszłego H5P powinien zaoferować wybór następnego kroku w przypadkach 1–8 z objaśnieniem, nie ocenę indywidualnych kompetencji zawodowych.
+
+## Źródła
+
+1. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego).
+2. EU-OSHA. [Hierarchy of prevention and control measures](https://oshwiki.osha.europa.eu/en/themes/hierarchy-prevention-and-control-measures).
+3. CDC. [About Hand Hygiene for Patients in Healthcare Settings](https://www.cdc.gov/clean-hands/about/hand-hygiene-for-healthcare.html); [Wash your hands, poster](https://stacks.cdc.gov/view/cdc/92525).
+4. EU-OSHA. [Prevention strategies for MSDs in the healthcare sector](https://oshwiki.osha.europa.eu/en/themes/prevention-strategies-msds-healthcare-sector).
+
+Dostęp 26.12.2026. Zachowano praktyczne zagadnienia przygotowania, zgody, kontroli, dokumentowania i ergonomii; usunięto uniwersalne zalecenia po zabiegu oraz niezwiązane z tematem przykłady technik. Dalsza rozbudowa i H5P są zadaniami otwartymi. Import Moodle i test zawodowy nie zostały wykonane.
 
 <!-- subch-v2 -->
