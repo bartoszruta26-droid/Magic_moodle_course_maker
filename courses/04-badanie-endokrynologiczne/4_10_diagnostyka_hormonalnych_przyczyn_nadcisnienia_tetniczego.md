@@ -335,6 +335,141 @@ Należy uwzględnić:
 
 Jeżeli warunki pobrania nie były prawidłowe, a wynik jest niewielkiego stopnia podwyższony, lekarz może zdecydować o powtórzeniu badania po właściwym przygotowaniu. Nie należy automatycznie kierować pacjenta na obrazowanie wyłącznie z powodu granicznego wyniku uzyskanego w warunkach stresu.
 
+
+#### 4.4a. 🧪 Metanefryny i normetanefryny: właściwy zakres odniesienia, rodzaj próbki i porównywalność raportów
+
+**Czas pracy:** 75–90 minut. **Forma:** wyłącznie analiza fikcyjnych raportów laboratoryjnych i rachunek na papierze. Nie pobieramy krwi ani moczu, nie przygotowujemy próbek, nie wykonujemy testów farmakologicznych, prób zmiany pozycji ani procedur diagnostycznych. Nie zalecamy odstawienia leków, zmiany diety czy wykonywania badań na własną rękę. Wszystkie wartości, jednostki i granice referencyjne użyte w przykładach są syntetyczne. Nie są normami ani progami postępowania dla pacjenta.
+
+##### 🎯 Cele kształcenia
+
+Uczestnik rozróżnia metanefrynę (MN), normetanefrynę (NMN) i ich oznaczenia w różnych rodzajach materiału. Potrafi wyjaśnić znaczenie warunków przedanalitycznych dla interpretacji frakcji osoczowych, rozpoznać konieczność dopasowania górnej granicy zakresu referencyjnego do wyniku, obliczyć wielokrotność tej granicy (ULN), odróżnić porównanie wyniku z zakresem od porównania dwóch pomiarów w czasie. Umie też wskazać brakujące metadane, nie sumować nieporównywalnych frakcji i nie wyprowadzać rozpoznania z samego odsetka lub ilorazu.
+
+##### 📚 Dlaczego metabolity katecholamin, a nie tylko katecholaminy?
+
+Katecholaminy uczestniczą w regulacji układu krążenia i odpowiedzi układu współczulnego. Adrenalina i noradrenalina należą do związków, których powstawanie, wydzielanie i metabolizm nie stanowią jednego i tego samego procesu. Katechol-O-metylotransferaza (COMT) uczestniczy w przekształceniach katecholamin, prowadząc między innymi do powstawania metanefryny i normetanefryny. Metanefryny są zatem metabolitami, a nie po prostu alternatywną jednostką pomiaru adrenaliny lub noradrenaliny.
+
+Komórki chromochłonne i guzy z nich wywodzące się mogą dostarczać metabolitów w sposób niezależny od pojedynczego napadu wydzielania katecholamin. Ta cecha leży u podstaw stosowania oznaczeń metanefryn w diagnostyce guzów chromochłonnych oraz przyzwojaków (PPGL). Współczesne zalecenia opisują między innymi frakcjonowane wolne metanefryny w osoczu i metanefryny frakcjonowane w moczu. Nie jest to stwierdzenie, że wynik każdego z tych badań jest doskonale swoisty dla PPGL albo że oba wyniki można utożsamić po prostym przeliczeniu jednostek.
+
+Istnieją fizjologiczne źródła metabolitów. Na stężenia, zwłaszcza normetanefryny, może wpływać aktywność współczulna, której towarzyszą zmiany uwalniania i przekształcania noradrenaliny. Warunki poprzedzające pobranie materiału oraz pozycja ciała mają wobec tego znaczenie metodologiczne. Wytyczna Endocrine Society z 2014 r. zwraca uwagę na powiązanie warunków pobrania osocza z warunkami, dla których określono przedział referencyjny. Badanie pierwotne opublikowane w 2013 r. (PMID 23065528) wskazuje na znaczenie wieku w doborze granic dla normetanefryny w osoczu. Prace te pomagają zrozumieć, dlaczego kopiowanie zakresu z osobnej metody lub populacji nie jest prawidłowe.
+
+Przegląd Endocrine Reviews dotyczący oceny biochemicznej PPGL z 2023 r. omawia dobór rodzaju badania do kontekstu klinicznego i konieczność zabezpieczenia jakości przedanalitycznej. Wytyczne Japan Endocrine Society z 2025 r. ilustrują również różnice organizacji i dostępności poszczególnych badań. Nie przenosimy automatycznie reguł z jednego systemu diagnostycznego do drugiego. W tej lekcji skupiamy się na informacji, która jest wymagana do rzetelnej analizy raportu, a nie na zalecaniu konkretnego badania.
+
+##### 🔎 Co należy rozróżnić przed wykonaniem obliczenia?
+
+| Informacja | Znaczenie w dokumentacji | Przykładowy błąd |
+|---|---|---|
+| MN lub NMN | tożsamość oznaczonego analitu | podstawienie granicy MN do wyniku NMN |
+| Rodzaj materiału | osocze, mocz z określonej zbiórki | zestawienie nmol/l z nmol/24 h |
+| Forma analitu | wolna albo całkowita po odpowiednim uwolnieniu, według opisu metody | utożsamienie odmiennych frakcji |
+| Jednostka | stężenie, ilość w czasie lub inny zdefiniowany iloraz | przeliczanie bez znajomości wielkości |
+| Metoda oznaczenia | identyfikator zwalidowanej metody i laboratorium | traktowanie wszystkich liczb jako wymiennych |
+| Zakres referencyjny | odpowiedni do materiału, analitu, warunków i populacji | użycie innej granicy dla tej samej liczby |
+| Warunki udokumentowane | metadane pobrania, czas, pozycja i ograniczenia | założenie, że nieopisany warunek był prawidłowy |
+
+Granica referencyjna jest właściwością określonego systemu pomiarowego i populacji odniesienia. Górna granica (ULN, upper limit of normal) nie jest w każdym zastosowaniu tożsama z granicą decyzji klinicznej. Przedział referencyjny opisuje ustalony rozkład wartości w określonej grupie, natomiast próg decyzji może być wyznaczony ze względu na inny cel, np. przyjęte właściwości diagnostyczne. Pojedynczy wynik powyżej granicy zakresu referencyjnego nie rozstrzyga o przyczynie, a wynik w zakresie nie jest samodzielnym dowodem wykluczenia określonej choroby.
+
+W modelu matematycznym obliczymy q = X / U, gdzie X jest wynikiem i U właściwą dodatnią górną granicą zakresu. Obie wielkości muszą odnosić się do tego samego analitu, materiału, metody i jednostki. Wynik q jest bezwymiarowy. Iloraz 1,25 oznacza, że liczba X stanowi 125% określonej granicy U, czyli jest o 25% wyższa od tej granicy. Nie oznacza zwiększenia prawdopodobieństwa choroby o 25% ani o czynnik 1,25. Nie wolno przenosić wyniku na indywidualne ryzyko wprost.
+
+##### 🗺️ Diagram kontroli danych
+
+```mermaid
+flowchart TD
+A["Raport metanefryn"] --> B["Sprawdź frakcję, materiał i jednostkę"]
+B --> C{"Zakres referencyjny przypisany do wyniku?"}
+C -->|nie| D["Nie obliczaj wielokrotności, opisz brak"]
+C -->|tak| E["Sprawdź warunki, metodę i wiek"]
+E --> F{"Zgodność metadanych?"}
+F -->|nie lub nieustalona| G["Zapisz ograniczenie porównania"]
+F -->|tak| H["Oblicz iloraz wynik / ULN"]
+H --> I["Nie sumuj różnych frakcji ani materiałów"]
+D --> J["Przekaż uporządkowany raport bez rozpoznania"]
+G --> J
+I --> J
+```
+
+**Tekst alternatywny:** sprawdzamy frakcję, materiał i jednostkę metanefryn. Brak przypisanego zakresu referencyjnego uniemożliwia obliczenie wielokrotności w określonym systemie odniesienia. Jeżeli zakres jest znany, sprawdzamy warunki, metodę i dopasowanie do populacji, w tym wieku. Przy niezgodności lub nieustalonych metadanych dokumentujemy ograniczenie, nie podmieniamy samodzielnie przedziału. W zgodnych danych obliczamy osobny iloraz każdej frakcji. Końcowy raport nie zawiera rozpoznania ani zaleceń leczenia.
+
+##### 🧩 Przykład rozwiązany krok po kroku
+
+Poniższy zestaw to fikcyjne archiwum LAB-04. Wszystkie granice U podano arbitralnie dla celów arytmetycznych. Nie wolno ich stosować do rzeczywistych badań. Symbol L oznacza w tym modelu raport z udokumentowanym warunkiem pozycji leżącej, S warunek siedzący; są to wyłącznie etykiety archiwalnych kart, nie instrukcje przygotowania badania.
+
+| Karta | Materiał i analit | X | U przypisane | Warunek / metoda |
+|---|---|---:|---:|---|
+| A1 | osocze, wolna NMN | 0,90 nmol/l | 0,60 nmol/l | L / M1 |
+| A2 | osocze, wolna MN | 0,30 nmol/l | 0,40 nmol/l | L / M1 |
+| B1 | osocze, wolna NMN | 0,90 nmol/l | 0,90 nmol/l | S / M2 |
+| C1 | mocz dobowy, NMN według opisu | 900 nmol/24 h | 600 nmol/24 h | M3 |
+| D1 | osocze, wolna NMN | 0,75 nmol/l | 0,60 nmol/l | pozycja nieznana / M1 |
+| E1 | osocze, MN | 0,35 nmol/l | brak | inna metoda nieopisana |
+
+**Krok 1 — para A1 i A2.** Dla A1 q=0,90/0,60=1,50; wynik liczbowo stanowi 150% przypisanej granicy. Dla A2 q=0,30/0,40=0,75, czyli 75% granicy. Nie odejmujemy jednego wyniku od drugiego w celu uzyskania „netto metanefryn”. MN i NMN są różnymi analitami, a wartości U różnią się. Nie tworzymy również sumy q=2,25 jako wskaźnika ryzyka, ponieważ model ani przytoczone źródła nie definiują takiego wskaźnika.
+
+**Krok 2 — identyczne X, odmienne U.** Karta B1 ma to samo stężenie liczbowe NMN co karta A1, ale inny warunek, inną metodę i zakres. q=0,90/0,90=1,00. Nie znaczy to, że NMN obniżyła się z 1,50 do 1,00 jednostki ani o 33,3% w czasie. Stężenia są identyczne, a zmieniło się odniesienie. Ponadto różnice metod i warunków ograniczają porównywalność. Gdybyśmy użyli granicy z B1 do A1, otrzymalibyśmy inny iloraz, lecz nie byłby to już wynik odnoszący się do właściwego zakresu A1. To błąd dokumentacyjny, nie poprawa stanu.
+
+**Krok 3 — osocze i mocz.** C1 daje q=900/600=1,50. Zgodność ilorazu z A1 nie oznacza identycznej ilości metabolitu w organizmie. Pierwszy zapis to stężenie w osoczu; drugi to wydalanie w określonym czasie. Litry osocza nie są godzinami, a nmol/l nie można przeliczyć na nmol/24 h na podstawie samego współczynnika 24. Zależność wymagałaby innego modelu obejmującego procesy dystrybucji i wydalania. Można opisać, że oba syntetyczne wyniki stanowią 150% swoich przypisanych granic, ale nie dowodzi to identycznego znaczenia klinicznego.
+
+**Krok 4 — brak warunku.** D1 ma liczby umożliwiające formalne wykonanie dzielenia: 0,75/0,60=1,25. Nie wiadomo jednak, czy zakres rzeczywiście odpowiada warunkowi pobrania. Dlatego zapisujemy, że jest to wstępny iloraz względem podanej granicy, z niepotwierdzoną zgodnością metadanych. Nie poprawiamy go przez arbitralną redukcję wyniku z powodu pozycji ani nie wybieramy zakresu zapewniającego atrakcyjniejszą klasyfikację. Nie wnioskujemy, że próbka była pobrana w pozycji siedzącej, ponieważ takiej informacji nie podano.
+
+**Krok 5 — brak zakresu.** E1 nie pozwala obliczyć q bez właściwego U. W notatce zachowujemy wartość 0,35 nmol/l i odnotowujemy, że identyfikacja formy analitu oraz metody jest niepełna. Nie przenosimy automatycznie U=0,40 nmol/l z A2. Dotyczy innego raportu i innego systemu pomiarowego.
+
+**Wzorcowa notatka:** „Fikcyjny LAB-04: A1 wolna NMN w osoczu, M1, L, 0,90 nmol/l, q=1,50 względem U=0,60. A2 wolna MN, q=0,75 względem przypisanej granicy. B1: q=1,00 przy identycznym liczbowo stężeniu NMN, odmiennych metadanych i granicy. C1: wydalanie w 24 h, q=1,50 względem własnej granicy, nieporównywalne bezpośrednio ze stężeniem osoczowym. D1: formalnie q=1,25, zgodność warunku z zakresem niepotwierdzona. E1: brak danych do q.” Notatka dotyczy danych i ich ograniczeń, nie podejrzenia choroby.
+
+##### 🧮 Zmiana wyniku w czasie a zmiana zakresu odniesienia
+
+Rozpatrzmy jeszcze dwie fikcyjne karty F i G, obie dotyczące wolnej NMN w osoczu. F zawiera 0,80 nmol/l oraz U=0,50 nmol/l. G zawiera 0,75 nmol/l oraz U=0,60 nmol/l. Ilorazy wynoszą 1,60 i 1,25. Jeśli warunki są porównywalne, różnica nominalnych stężeń to −0,05 nmol/l, a względem F jest to −6,25%. Różnica ilorazów to −0,35; względnie jest to około −21,9% w odniesieniu do ilorazu F. Nie są to te same wielkości.
+
+Przed zestawieniem takiej pary trzeba ustalić, dlaczego zmieniono U: mogła zmienić się metoda, grupa referencyjna, wersja zakresu, populacja wiekowa lub inny warunek. Sama arytmetyka nie wyjaśnia tego problemu. Jeżeli nie znamy przyczyny zmiany, nie interpretujemy różnicy ilorazów jako miary dynamiki procesu. Nie wolno też automatycznie unieważnić wcześniejszego raportu dlatego, że nowszy pokazuje inny zakres. Może to być nowy prawidłowo oznaczony zakres dla odpowiedniego systemu; należy zachować oba oryginalne zapisy oraz wyjaśnienie źródłowe.
+
+W rzeczywistej praktyce wyniki mogą być przedstawiane w różnych jednostkach stężenia, np. masowych i molowych. Ich konwersja wymaga znajomości tożsamości analitu i odpowiedniego współczynnika. W tym ćwiczeniu nie wykonujemy przeliczenia masy na liczbę moli, aby nie zatrzeć różnic frakcji. Iloraz jest niezależny od wyboru jednostki wyłącznie wtedy, gdy zarówno wynik, jak i właściwa granica zostały przeliczone prawidłowo tym samym współczynnikiem. Nie można stosować tego argumentu do przejścia między stężeniem a wydalaniem.
+
+##### ♿ Dokumentacja dostępna i bezpieczna
+
+W zespole należy zachowywać dokładne nazwy parametrów, nie tylko skrót „meta”. Nazwę można uzupełnić skrótem MN lub NMN, ale nie polegać wyłącznie na kolorze tabeli czy ikonach. Zapis przekroczenia granicy może otrzymać dodatkową etykietę słowną dotyczącą odniesienia, bez oskarżania lub straszenia osoby. Uczestnik odróżnia „warunki nieustalone” od „warunki niewłaściwe”. Nie dopisuje pozycji, przyjmowanych substancji ani objawów na podstawie wyniku laboratoryjnego. Nie wymusza na osobie ujawniania prywatnych danych w grupie szkoleniowej.
+
+W przypadku rzeczywistych dokumentów nie interpretujemy złożonych wyników w oderwaniu od właściwego zespołu. Nie zalecamy samodzielnego powtarzania badań, zmiany leków, prowokowania objawów ani manipulowania pozycją w celu uzyskania oczekiwanego wyniku. Gdy rzeczywista sytuacja obejmuje objawy nagłego zagrożenia, analiza tabeli nie zastępuje odpowiedniej pomocy medycznej. Zasady bezpieczeństwa pozostają opisane w sekcjach 4.6 i 13.
+
+##### ✍️ Zadania samodzielne
+
+1. Fikcyjna MN w osoczu 0,48 nmol/l, U=0,40 nmol/l, a NMN z tej samej karty wynosi 0,72 nmol/l przy U=0,60 nmol/l. Policz q osobno dla obu frakcji. Wyjaśnij, dlaczego ich q nie można zsumować jako wskaźnika prawdopodobieństwa.
+2. Fikcyjny raport z dobowej zbiórki moczu zawiera 840 nmol/24 h przy U=700 nmol/24 h. Osocze zawiera 0,72 nmol/l przy U=0,60 nmol/l. Policz oba q. Czy 840 nmol/24 h to „większe stężenie” niż 0,72 nmol/l?
+3. Dwa odczyty NMN wynoszą 0,80 i 0,80 nmol/l, lecz zakresy U mają wartości 0,50 i 0,80 nmol/l. Oblicz q i opisz, czy na ich podstawie można mówić o spadku stężenia. Wskaż jedną możliwą przyczynę różnicy zakresów oraz potrzebę jej weryfikacji.
+4. W fikcyjnym dokumencie zapisano „MN 0,55 nmol/l, U=0,40”, ale nie określono materiału, metody ani jednostki U. Czy można przekazać 1,375 jako zweryfikowaną wielokrotność właściwej granicy? Napisz dwa zdania notatki oddzielające to, co odczytano, od informacji brakującej.
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. **2 pkt:** MN 0,48/0,40=1,20; NMN 0,72/0,60=1,20. Punkt za oba obliczenia, drugi za odrębność frakcji i brak zdefiniowanego wspólnego wskaźnika.
+2. **2 pkt:** 840/700=1,20 i 0,72/0,60=1,20. Punkt za rachunek, drugi za wyjaśnienie, że pierwsza liczba dotyczy wydalania w czasie, druga stężenia. Ilorazy nie dowodzą równoważności biologicznej obu pomiarów.
+3. **2 pkt:** q=1,60 i 1,00; stężenie liczbowe się nie zmieniło. Punkt za obliczenia, drugi za rozpoznanie zmiany mianownika i wskazanie np. różnicy metody, warunku pobrania lub kategorii referencyjnej bez uznawania tego za ustalony fakt.
+4. **2 pkt:** „Odczytano pole MN=0,55 nmol/l i liczbę U=0,40; jednostka granicy, materiał i metoda są nieustalone. Nie obliczono zweryfikowanej wielokrotności właściwej granicy, wymagane wyjaśnienie metadanych.” Punkt za zachowanie danych źródłowych, drugi za powstrzymanie się od nieuzasadnionego ilorazu.
+
+Ocena dotyczy analizy raportu: 7–8 pkt — rozróżnienia i rachunek opanowane, 5–6 pkt — ponowna analiza wybranych metadanych, 0–4 pkt — ponowne przejście przykładu z nauczycielem. Nie jest to ocena zdrowia ani próg kwalifikacji zawodowej. Arkusz można rozwiązać z kalkulatorem i czytnikiem ekranu.
+
+##### 📖 Słownik i podsumowanie
+
+- MN: metanefryna; NMN: normetanefryna.
+- PPGL: guzy chromochłonne i przyzwojaki; termin grupujący określone nowotwory neuroendokrynne.
+- ULN: górna granica określonego przedziału referencyjnego.
+- q: iloraz wartości oznaczonej przez odpowiednią ULN, bez jednostki.
+- Przedanalityka: warunki poprzedzające pomiar laboratoryjny, które mogą wpłynąć na jego wynik.
+- Materiał: rodzaj próbki i jej udokumentowany charakter.
+
+Wartość liczbowa uzyskuje znaczenie w relacji do swojego analitu, materiału, metody i zakresu odniesienia. Iloraz q służy uporządkowaniu raportu, nie rozpoznaje przyczyny wyniku. Brak metadanych jest ograniczeniem danych, a nie powodem do zastępowania ich domysłem.
+
+##### 🌐 Źródła i materiały uzupełniające
+
+**Nauka i zalecenia:** Endocrine Society, Lenders i wsp., [Pheochromocytoma and Paraganglioma: Clinical Practice Guideline, 2014](https://doi.org/10.1210/jc.2014-1498); [Reference intervals for plasma free metanephrines with an age adjustment for normetanephrine, 2013](https://pubmed.ncbi.nlm.nih.gov/23065528/), badanie pierwotne; Endocrine Society, [Biochemical Assessment of PPGL](https://support.endocrine.org/journals/endocrine-reviews/biochemical-assessment-of-ppgl), 2023; Japan Endocrine Society, [Clinical Practice Guideline for the Diagnosis and Management of PPGL 2025](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en), wydanie uwzględniające warunki japońskiego systemu. Wartości przykładowe nie zostały zaczerpnięte jako normy z tych publikacji.
+
+**Materiały edukacyjne i media:** adresy i dostępne opisy sprawdzono 25.12.2026 bez odtwarzania lub pobierania nagrań. Porównujemy terminologię, nie realizujemy opisywanych procedur.
+
+- 🇵🇱 Uniwersyteckie Centrum Kliniczne w Gdańsku, prof. Renata Świątkowska-Stodulska i mgr Adrianna Andrusiewicz, [Guzy nadnerczy – co należy wiedzieć?](https://uck.pl/news/jakie-objawy-moga-swiadczyc-o-raku-kory-nadnercza.html), 2026, polski webinar instytucjonalny: szerszy kontekst diagnostyki nadnerczy. Nie dotyczy wyłącznie PPGL.
+- 🇩🇪/🇮🇳 Prof. Graeme Eisenhofer, University Hospital Dresden, [Pheochromocytoma: Plasma versus Urinary Metanephrines](https://www.youtube.com/watch?v=ocl63qFa08I), 2023, angielski wykład: bezpośrednie porównanie rodzajów materiału i metod.
+- 🇨🇿 Karel Pacák, NIH, [New Biology of Pheochromocytoma](https://www.worldmednet.cz/video/new-biology-of-pheochromocytoma-implications-to-its-genetics-diagnosis-and-treatment/), 2021, czeski opis kongresowy z nagraniem: powiązanie badań biochemicznych z kontekstem biologicznym. Starszy materiał nie zastępuje aktualnych wytycznych.
+- 🇷🇺 Walentin Fadiejew, [Феохромоцитома](https://1med.tv/videoblog/ProfFadeev/zabolevaniya-nadpochechnikov/~feokhromotsitoma_1721/), 22.02.2022, rosyjskojęzyczny wykład edukacyjny, materiał uzupełniający do terminologii.
+- 🇯🇵 Japan Endocrine Society, [japońska wersja publikacji wytycznej PPGL z 2025 r.](https://www.jstage.jst.go.jp/article/endocrj/advpub/0/advpub_EJ25-0165/_article), publikacja naukowa, nie materiał społecznościowy; służy porównaniu dostępności testów i źródeł.
+
+Nie dodano niepewnych zasobów chińskich, słowackich i z innych regionów. Linki edukacyjne nie zastępują źródeł wytycznych ani konsultacji specjalistycznej.
+
+
 ### 4.5. Interpretacja i lokalizacja
 
 Znaczne podwyższenie metanefryn, zwłaszcza kilku frakcji lub wartości przekraczające wielokrotnie górną granicę normy, zwiększa prawdopodobieństwo PPGL. Niewielkie podwyższenie jest częściej wynikiem nieswoistym, dlatego wymaga oceny warunków pobrania, leków, chorób współistniejących i prawdopodobieństwa przedtestowego.
