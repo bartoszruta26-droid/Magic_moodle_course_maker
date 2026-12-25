@@ -1,0 +1,71 @@
+::ENDO_06_06_Q01::Jaka jest wartość Q0 w karcie M1 {
+=10#Odejmujemy 20 i 12 od 42
+~16#To Q1 z dodatkowym składnikiem
+~6#To różnica konwencji
+}
+
+::ENDO_06_06_Q02::Jaka jest wartość Q1 w karcie M2 {
+=18#Dodajemy 8 do A przed odjęciem B i C
+~10#To wynik Q0
+~16#To Q1 z M1
+}
+
+::ENDO_06_06_Q03::Która składowa wyjaśnia zmianę Q1 od M1 do M2 {
+=D#D wzrosło z 6 do 8
+~A#A pozostało stałe
+~C#C pozostało stałe
+}
+
+::ENDO_06_06_Q04::Co zmienia się od M2 do M3 mimo identycznych bilansów {
+=B i C#Jedna liczba rośnie o 1 a druga maleje o 1
+~Tylko D#D pozostaje stałe
+~Nic#Sumy nie opisują każdej składowej
+}
+
+::ENDO_06_06_Q05::Co wolno podać dla N1 {
+=Q0 wynosi 10 a Q1 jest nieustalone#Brakuje D wymaganego tylko przez Q1
+~Oba wyniki wynoszą 10#Nie wolno zastępować D zerem
+~Oba wyniki są nieustalone#Q0 nie wymaga D
+}
+
+::ENDO_06_06_Q06::Co oznacza przejście od N1 do N2 {
+=Uzupełnienie danych tego samego T0#Wersja zmieniła się a moment nie
+~Nową obserwację T1#Obie karty dotyczą T0
+~Dowód zmiany stanu zdrowia#Oceniany jest wyłącznie zapis papierowy
+}
+
+::ENDO_06_06_Q07::Co można obliczyć w N3 {
+=Tylko Q0 wynoszące 8#D dotyczy innego momentu
+~Q1 wynoszące 14#D z T0 nie jest wejściem dla T1
+~Q0 wynoszące 10#N3 ma inne B i C
+}
+
+::ENDO_06_06_Q08::Jaki jest status wyników N4 {
+=Oba są nieustalone#C ma skalę nieporównywalną
+~Oba wynoszą zero#Brak zgodności nie oznacza zera
+~Q0 ustalone a Q1 nie#C jest potrzebne obu konwencjom
+}
+
+::ENDO_06_06_Q09::Co opisuje różnica między Q0 i Q1 dla jednej zgodnej karty {
+=Wartość D w modelu#Wynika to z wybranych definicji
+~Zmianę w czasie#Obie liczby dotyczą tego samego momentu
+~Bezpośredni wynik biologiczny#Karty zawierają umowne żetony
+}
+
+::ENDO_06_06_Q10::Czy poprawny procent różnicy dwóch konwencji potwierdza pogorszenie {
+=Nie ponieważ konwencje są odrębne#Obliczenie procentu nie jest obserwacją zmiany
+~Tak zawsze#Definicja wyniku musi pozostać zgodna
+~Tak gdy procent przekracza połowę#Gra nie ma klinicznych progów
+}
+
+::ENDO_06_06_Q11::Jak należy traktować dwie wersje językowe tej samej informacji WHO {
+=Jako jedno źródło w dwóch językach#Tłumaczenia nie są niezależnymi badaniami
+~Jako dwa niezależne badania#Wspólny wydawca i treść nie dają niezależności
+~Jako nową wytyczną kliniczną#Informacja publiczna nie jest konkretną wytyczną
+}
+
+::ENDO_06_06_Q12::Jaki jest priorytet przy odrębnym komunikacie o nagłym zagrożeniu {
+=Natychmiastowe przekazanie alarmu#Nie opóźnia się pomocy dla obliczeń
+~Dokończenie wszystkich ilorazów#Rachunki nie mają pierwszeństwa
+~Ustalenie rozpoznania przed pomocą#Nie trzeba rozpoznawać przyczyny aby zgłosić alarm
+}
