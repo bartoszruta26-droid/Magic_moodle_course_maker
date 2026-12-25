@@ -1571,4 +1571,122 @@ Fotografie i nagrania pacjentów można wykorzystywać wyłącznie zgodnie z pra
 
 ---
 
+## 30. 👁️ Pracownia rozszerzona: dwa obrazy, trzy konteksty obserwacji i niepełny zapis
+
+**Czas:** 105 minut. **Forma:** wyłącznie czytanie fikcyjnych kart z opisem wcześniejszych obserwacji, praca z symbolami na papierze i bezpieczne formułowanie komunikatów. Nie wykonujemy badania okulistycznego, nie zasłaniamy oczu uczestników, nie prowokujemy objawów, nie stosujemy oświetlenia ani przyrządów optycznych, nie oceniamy rzeczywistych osób. Przedstawione niżej karty nie są testem diagnostycznym ani instrukcją samobadania.
+
+### 30.1. Cele szczegółowe
+
+Uczestnik po zajęciach potrafi:
+
+- odróżnić podwójne widzenie od niewyraźnego widzenia oraz od opisywanego ograniczenia pola widzenia;
+- rozpoznawać, czy opis dotyczy widzenia obuocznego, lewego oka, prawego oka, czy kontekstu nieustalonego;
+- wyjaśnić, dlaczego samo zdanie o ustąpieniu podwójnego widzenia w jednym warunku nie rozstrzyga o wzorcu w pozostałych warunkach;
+- odróżniać „nie zgłoszono podwójnego widzenia w określonym kontekście” od „wszystkie funkcje wzroku prawidłowe”;
+- przekazać dane z określeniem czasu, źródła i ograniczeń bez dopisywania brakujących obserwacji;
+- rozpoznać konieczność pilnego przekazania informacji przy aktualnych alarmowych objawach, a nie odraczać pomoc do czasu uzupełnienia zapisu.
+
+Produktem zajęć jest neutralna, trójkolumnowa karta obserwacji i trzy krótkie zdania określające, co jest znane, co pozostaje nieznane i jaki zakres informacji wymaga właściwej oceny medycznej.
+
+### 30.2. 📖 Teoria: przedmiot, obraz i rodzaj doświadczenia
+
+Diplopia oznacza doświadczenie dwóch obrazów jednego przedmiotu. Osoba może opisywać obrazy jako odległe, częściowo nakładające się lub przesunięte względem siebie. Nie jest to ta sama informacja co niewyraźne widzenie jednego przedmiotu. Również odczucie przesłonięcia fragmentu otoczenia nie oznacza automatycznie podwójnego widzenia. W dokumentacji należy zachować własne sformułowanie osoby, zamiast wymieniać je na termin, którego znaczenia nie ustalono.
+
+W fizjologii widzenia współpraca obojga oczu oraz integracja informacji wzrokowej umożliwiają tworzenie spójnego obrazu świata. Różne mechanizmy mogą tę współpracę lub jakość informacji zaburzać. AAO oraz NHS rozróżniają diplopię jednooczną od obuocznej. W opisie pierwszej istotne jest występowanie podwójnego obrazu w warunku obserwacji jednym okiem, w opisie drugiej — zależność występowania objawu od współpracy obojga oczu. Rozróżnienie to jest jednym z elementów oceny okulistycznej, nie zastępuje jednak diagnostyki przyczyn. W szczególności nie rozstrzyga samodzielnie, jakie choroby lub mechanizmy są obecne.
+
+W endokrynologii do istotnych okoliczności należą m.in. zaburzenia w obrębie oczodołu u osób z autoimmunologiczną chorobą tarczycy. Konsensus ATA/ETA z 2022 r. dotyczący thyroid eye disease (TED) wskazuje na znaczenie współpracy specjalistycznej. Zmiany w obrębie tkanek oczodołu mogą wpływać na ruchomość oczu i funkcje wzroku, ale nie każda diplopia u osoby z chorobą tarczycy ma tę samą przyczynę. Wynik hormonalny i doświadczenie podwójnego widzenia stanowią osobne obszary informacji. Nie powinno się ustalać rozpoznania orbitopatii na podstawie samodzielnie stworzonej tabeli. Również brak podwójnego widzenia nie pozwala automatycznie uznać wszystkich funkcji wzrokowych za prawidłowe.
+
+WHO w World Report on Vision rozdziela różne funkcje wzrokowe, w tym ostrość widzenia, pole widzenia, wrażliwość na kontrast i widzenie barw. W badaniach oraz dokumentacji ich ocena wymaga właściwych metod. Jedno stwierdzenie o widzeniu dwóch obrazów nie może zastępować całego zestawu informacji o funkcjach wzroku. W modelu papierowym opisujemy jedynie liczbę obrazów tego samego, umownego znaku.
+
+### 30.3. 🎨 Model: trzy konteksty, a nie trzy osobne osoby
+
+W każdej karcie zapisano, ile obrazów fikcyjnego znaku X podano w trzech kontekstach hipotetycznego wcześniejszego opisu:
+
+- **O:** kontekst obuoczny;
+- **L:** opis dotyczący widzenia lewym okiem;
+- **P:** opis dotyczący widzenia prawym okiem;
+- **U:** brak rozstrzygniętego zapisu.
+
+Nazwy te służą wyłącznie do odczytu istniejących danych. Nie opisują kolejności czynności badania i nie wolno wykonywać żadnego badania na uczestnikach w celu wypełnienia rubryk. Każdy może korzystać z przygotowanych liczb. Wartość 1 oznacza informację o jednym obrazie znaku, a 2 o dwóch obrazach tego samego znaku. Nie określa ostrości, barw, pola widzenia czy poprawności budowy oka.
+
+| Karta | O | L | P | Charakter materiału |
+|---|---:|---:|---:|---|
+| A | 2 | 1 | 1 | Wszystkie trzy konteksty opisane w modelu |
+| B | 2 | 2 | 1 | Wszystkie trzy konteksty opisane w modelu |
+| C | 2 | 1 | 2 | Wszystkie trzy konteksty opisane w modelu |
+| D | 2 | 1 | U | Jeden z kontekstów nieustalony |
+| E | 2 | U | U | Zgłoszenie bez dodatkowych kontekstów |
+| F | 1 | 1 | 1 | Jeden obraz w każdym opisanym kontekście |
+
+**Krok 1 — obserwacja wspólna.** W A–E odnotowano dwa obrazy w O. Nie wynika z tego, które z tych kart zawierają dwa obrazy w warunku jednoocznym. Jeżeli ktoś zgrupuje A–E jako identyczny wzorzec widzenia, utraci informacje zawarte w L i P. Karta F nie zawiera w żadnej z trzech rubryk zgłoszenia o dwóch obrazach. Nie oznacza to, że osoba nie może mieć innego zaburzenia funkcji wzrokowej.
+
+**Krok 2 — różne wzorce.** Karta A przedstawia wzorzec dwóch obrazów ograniczony do opisu obuocznego w naszym uproszczonym przykładzie. Karta B zawiera dwa obrazy również dla L; karta C zawiera je także dla P. W terminologii okulistycznej są to różne rodzaje informacji, które wymagają odpowiedniej interpretacji przez specjalistę. Nie próbujemy ustalić przyczyny z żadnej karty ani wykorzystać ich jako klinicznego algorytmu.
+
+**Krok 3 — niepełny zapis.** W D mamy O2 i L1, ale P pozostaje U. Możliwe jest uzupełnienie D zarówno jako (2,1,1), jak i (2,1,2). W modelu przyjęto dwie możliwe wartości, ale rzeczywiste doświadczenia wzrokowe mogą być bardziej złożone. U nie wolno automatycznie zamieniać na 1, czyli brak podwójnego obrazu w danym kontekście. W E oba konteksty jednooczne są nieustalone. Brak danych nie jest ani potwierdzeniem, ani wykluczeniem objawu.
+
+**Krok 4 — pokrycie.** W całej tabeli A–F przewidziano 18 rubryk (6 × 3). Wszystkie O są znane, cztery karty mają pełny zestaw, D ma jedną lukę, E ma dwie. Pokrycie wynosi 15/18 = 83,3%. Pełne trzy konteksty są opisane tylko dla 4/6 = 66,7% kart. Procent kompletnych pól i procent kompletnych kart odpowiadają na różne pytania. Nie jest to odsetek pacjentów z diplopią ani miara jakości badania klinicznego.
+
+### 30.4. 📝 Przykład niejednoznacznego zdania
+
+W fikcyjnym opisie G widnieje: „Podwójne widzenie ustąpiło w jednym warunku jednoocznym”. Nie podano, czy dotyczy to L, P, obu warunków odrębnie, ani przy jakiej czynności zapisano doświadczenie. Karty A, B i C mogą wszystkie zawierać wartość 1 w co najmniej jednej rubryce jednoocznej. Zatem zdanie G nie rozstrzyga pomiędzy nimi. Nie należy zamieniać go na „zawsze ustępuje przy widzeniu jednoocznym”. To uogólnienie nie wynika z informacji.
+
+W dokumentacji ważna jest również perspektywa. Określenie „lewy obraz” może dotyczyć położenia widzianego znaku w przestrzeni, a nie oka, z którego pochodzi informacja. W karcie H napis „po prawej” występuje bez wskazania, czy mowa o prawym oku, prawym fragmencie pola widzenia, kierunku patrzenia, czy położeniu drugiego obrazu. Nie przypisujemy go samodzielnie do P. Jeśli potrzebna jest dalsza ocena, przekazujemy dokładne słowa i zaznaczamy niejednoznaczność odpowiedzialnej osobie.
+
+W fikcyjnej karcie D v2 pojawia się nowa informacja o liczbie obrazów w P = 2 z tej samej wcześniej opisanej chwili. Zwiększa się pokrycie tabeli do 16/18 = 88,9%, a liczba kompletnych kart do 5/6 = 83,3%. Zmiana U → 2 nie dowodzi, że w międzyczasie stan wzroku się pogorszył. Przede wszystkim poszerzyła się wiedza o wcześniejszej sytuacji. Gdyby dodatkowy zapis dotyczył innej chwili niż pierwotne dane D, nie wolno byłoby go wkleić do dawnej rubryki jako obserwacji równoczesnej.
+
+### 30.5. 🧭 Schemat odczytu i komunikacji
+
+```mermaid
+flowchart TD
+    A["Zgłoszenie dotyczące widzenia"] --> B{"Aktualne nagłe lub ciężkie pogorszenie?"}
+    B -->|Tak| C["Przerwij planowe zadanie; zapewnij pilną pomoc"]
+    B -->|Nie| D["Oddziel podwójny obraz, nieostrość i ograniczenie pola"]
+    D --> E["Zapisz kontekst O, L, P albo U oraz źródło"]
+    E --> F["Ustal czas opisu i wersję"]
+    F --> G["Zaznacz nieustalone informacje bez dopisywania"]
+    G --> H["Przekaż odpowiedzialnemu specjaliście"]
+```
+
+**Alternatywa tekstowa:** najpierw znaczenie ma aktualny stan osoby i potrzeba pilnej pomocy. W pozostałych sytuacjach rozróżnia się opis dwóch obrazów od innych doświadczeń wzrokowych. Do istniejącej informacji przypisuje się właściwy kontekst, źródło, czas i wersję. Brakujące dane pozostają jawnie nieustalone. Przekaz nie zastępuje odpowiedniej oceny okulistycznej.
+
+W rzeczywistej sytuacji nowe nagłe podwójne widzenie wymaga pilnej oceny medycznej. W razie nagłego silnego bólu głowy, nagłej utraty widzenia, zaburzeń świadomości lub innych objawów bezpośredniego zagrożenia nie wykonuje się planowych ćwiczeń ani nie czeka na klasyfikację rodzaju diplopii. NHS, Healthdirect oraz źródła NFZ wskazują znaczenie pilnej pomocy w nagłych zaburzeniach widzenia, w szczególności gdy współwystępują objawy neurologiczne. W Polsce w sytuacji alarmowej służą numery 112 i 999. Nie diagnozujemy zdalnie przyczyny, nie zalecamy ćwiczeń, nie podejmujemy samodzielnego leczenia i nie testujemy ruchomości oczu.
+
+### 30.6. Scenariusz zajęć i dostępność
+
+20 min – teoria i odróżnienie kilku rodzajów doświadczeń wzrokowych; 25 min – analiza A–F i odsetki pokrycia; 20 min – odtworzenie alternatywnych wersji D oraz zapis G/H; 20 min – poprawa niejednoznacznego komunikatu, praca z odczytem tekstowym; 20 min – samodzielne zadania i klucz.
+
+Nie stosujemy symulacji zaburzeń widzenia na uczestnikach. Każdy ma zapewnioną wersję tekstową i równoważne zadanie; nie trzeba korzystać z rysunku ani wykazywać sprawności wzrokowej. Nie pytamy o prywatne historie zdrowotne. Przykładowy neutralny przekaz: „W karcie z określonej chwili opisano dwa obrazy jednego znaku w O i jeden obraz w L; P nie został udokumentowany. Nie ustalono przyczyny. Potrzebna jest właściwa ocena”. Tego komunikatu nie należy przedstawiać jako rozpoznania.
+
+### 30.7. Zadania samodzielne i klucz
+
+1. Karty K i M mają O2, L1, odpowiednio P1 i P2. Czy wspólne O2 i L1 oznaczają ten sam wzorzec w trzech kontekstach? Uzasadnij.
+2. Pięć modelowych kart ma po trzy rubryki. Trzy są pełne, czwarta ma jedną nieustaloną rubrykę, piąta ma dwie. Oblicz pokrycie pól i pełnych kart.
+3. Notatka „obraz znika po prawej” nie wskazuje, czy opisuje prawe oko, prawą stronę przestrzeni czy położenie drugiego obrazu. Jak zachować informację i czego nie dopisywać?
+4. Otrzymano kartę v2 z potwierdzoną wartością 2 w poprzednio pustym polu. Dotyczy dokładnie tej samej wcześniejszej obserwacji. Czy dowodzi pogorszenia w międzyczasie? Dlaczego?
+5. Karta zawiera nagły silny ból głowy i aktualne nowe podwójne widzenie, ale nie dokumentuje kontekstów L i P. Ktoś chce wstrzymać przekazanie do czasu ich uzupełnienia. Wskaż błąd.
+
+**Klucz:** 1. Nie; w P karty różnią się, więc całe wzorce nie są identyczne. 2. Ogółem 15 pól, 12 rozstrzygniętych: 12/15 = 80%; pełne karty 3/5 = 60%. 3. Zachować wierną treść oraz niejednoznaczność, nie przypisywać samodzielnie do oka P, nie zamieniać na rozpoznanie. 4. Nie; uzupełniono wcześniejszą wiedzę, nie porównano dwóch odrębnych czasowo obserwacji. 5. Niepełne rubryki nie usprawiedliwiają zwłoki w pilnej pomocy. W sytuacji nagłego zagrożenia zapewnić właściwą pomoc, przekazać znane objawy i czas, nie prowadzić badań w celu dokończenia tabeli.
+
+**Rubryka (12 pkt):** 1 – 2; 2 – 3; 3 – 2; 4 – 2; 5 – 3. Proponowany próg 9/12, przy poprawnym rozwiązaniu zadania 5. Nie ocenia się zdolności rozpoznawania przyczyn diplopii ani wykonywania badań na osobie.
+
+### 30.8. 🌍 Źródła i materiały międzynarodowe
+
+Sprawdzenie bibliograficzne: 25.12.2026. Zadanie źródłowe polega na porównaniu celu publikacji specjalistycznej z materiałami edukacyjnymi. Nie wykonujemy opisanych w nich czynności, nie pobieramy nagrań.
+
+- Burch i wsp., [Management of Thyroid Eye Disease: ATA/ETA Consensus Statement](https://pubmed.ncbi.nlm.nih.gov/36479875/), 2022, EN, międzynarodowy konsensus dotyczący współpracy specjalistycznej.
+- [NHS, Double vision](https://www.nhs.uk/symptoms/double-vision/), EN, Wielka Brytania, rodzaje diplopii i pilność. [AAO, When Is Diplopia a Sign of Something Dangerous?](https://www.aao.org/young-ophthalmologists/yo-info/article/when-is-diplopia-a-sign-of-something-dangerous), EN, USA, zakres specjalistycznej oceny.
+- [WHO, World Report on Vision](https://www.who.int/docs/default-source/documents/publications/world-vision-report-accessible.pdf), EN, 2019, rozróżnienie funkcji widzenia.
+- [NFZ, Objawy udaru mózgu – jak je rozpoznać?](https://akademia.nfz.gov.pl/artykuly/objawy-udaru-mozgu-jak-je-rozpoznac/), PL, 2023, nagłe objawy i numery alarmowe. Nie ustalamy rozpoznania udaru w zadaniu.
+- [NZIP, Bolest hlavy u dětí a dospívajících](https://www.nzip.cz/clanek/2487-bolest-hlavy-u-deti-a-dospivajicich), CS, Czechy, edukacja o alarmowych objawach wzrokowych i bólu głowy u dzieci; nie przenosić związanych z wiekiem zasad do populacji dorosłych.
+- [Univerzitná nemocnica Bratislava, Neurologické oddelenie](https://www.unb.sk/985-en/neurologicke-oddelenie/), SK, Słowacja, opis organizacji opieki neurologicznej i rozróżnienia ścieżki planowej od pilnej; nie jest instrukcją rozpoznawania przyczyn diplopii.
+- WHO: [Слепота и нарушения зрения](https://www.who.int/ru/news-room/fact-sheets/detail/blindness-and-visual-impairment), RU oraz [视力损害和盲症](https://www.who.int/zh/news-room/fact-sheets/detail/blindness-and-visual-impairment), ZH, 10.02.2026. Dwie wersje językowe jednego materiału o zaburzeniach widzenia i dostępie do opieki, nie o samodzielnym ustalaniu rodzaju diplopii.
+- [Healthdirect, Double vision (diplopia)](https://www.healthdirect.gov.au/conditions/eye-diseases/double-vision-diplopia), EN, Australia, edukacja o potrzebie oceny nagłych objawów. Numery australijskie nie obowiązują w Polsce.
+- [American Academy of Ophthalmology, Thyroid Eye Disease](https://www.youtube.com/watch?v=9_2Wvs9rTvk), EN, 04.04.2019. Metadane tytułu, kanału i opisu wykładu potwierdzone; nie sprawdzono odtwarzania i napisów. Alternatywa tekstowa: konsensus ATA/ETA z 2022 r. oraz karty A–F.
+
+**Stan:** rozdział uzupełniono o praktykę interpretowania niejednoznacznych relacji o widzeniu. Wymaga recenzji klinicznej i okulistycznej, sprawdzenia dostępności materiałów oraz pilotażu Moodle.
+
+
+
+---
+
 **Uwaga końcowa:** rozdział ma charakter dydaktyczny. Nie zastępuje szkolenia praktycznego, nadzoru klinicznego ani aktualnych wytycznych. Nie upoważnia do wykonywania biopsji, laryngoskopii, procedur okulistycznych, badań inwazyjnych ani do podejmowania decyzji diagnostyczno-terapeutycznych poza zakresem kwalifikacji. W każdym przypadku należy uwzględnić stan pacjenta, przepisy prawa polskiego, regulacje właściwe dla zawodu, lokalne procedury i aktualną wiedzę medyczną.
