@@ -1455,3 +1455,172 @@ Progi są propozycją dydaktyczną, a nie formalnym standardem certyfikacji.
 17. European Association of Nuclear Medicine. Clinical practice guidelines, procedure standards and educational resources. [EANM](https://eanm.org/).
 
 **Uwaga bibliograficzna:** przed wykorzystaniem w procedurze klinicznej należy sprawdzić aktualność wersji wytycznych, charakterystykę konkretnego radiofarmaceutyku, krajowe przepisy i procedury lokalnej pracowni. Rozdział ma charakter edukacyjny i nie zastępuje aktualnych standardów wykonywania badań w medycynie nuklearnej.
+
+
+---
+
+## 24. Warsztat praktyczny — suma zliczeń, wielkość obszaru i tło w modelu papierowym 🔍
+
+**Czas:** 100 minut. Rozdział uzupełnia teorię dotyczącą obrazu czynnościowego, korekcji, jakości obrazu i raportowania. Zadanie służy wyłącznie rozumieniu matematycznemu informacji, a nie wykonywaniu obliczeń diagnostycznych.
+
+> ⚠️ Używamy tylko kart z wymyślonymi liczbami i równymi polami papieru. Żadne liczby nie pochodzą z rzeczywistej gammakamery, aparatury ani badanego narządu. Nie używamy źródeł promieniowania, preparatów, rzeczywistych obrazów, pacjentów, urządzeń lub oprogramowania klinicznego. Nie określamy aktywności, dawki, czasu akwizycji, położenia obszarów w anatomii ani parametrów aparatury. W szczególności nie obliczamy wychwytu u człowieka i nie wykorzystujemy wyniku do decyzji klinicznych. Model nie jest algorytmem przetwarzania danych medycznych.
+
+### 24.1. Cele i przygotowanie 📚
+
+Uczestnik:
+
+- Rozgranicza liczbę zapisanych zdarzeń od aktywności promieniotwórczej, dawki i ilościowej miary wychwytu.
+- Odróżnia sumę wartości w obszarze od średniej na jedno pole.
+- Rozpoznaje niezgodność, gdy porównuje się obszary o innej liczbie pól.
+- Potrafi wyjaśnić matematyczny sens przeliczenia tła na wspólną podstawę w abstrakcyjnym modelu równych pól.
+- Wyjaśnia, dlaczego odejmowanie nie zawsze zmniejsza niepewność, a wynik ujemny nie oznacza ujemnej ilości substancji.
+- Rozpoznaje brak informacji o jednostce, definicji obszaru lub wcześniejszej korekcji i dokumentuje go bez zgadywania.
+- Formułuje pytanie do specjalisty medycyny nuklearnej lub fizyka medycznego, nie podejmując samodzielnych decyzji o badaniu.
+
+Przygotuj trzy kartki z tabelami, ołówek, kalkulator oraz kilka identycznych kwadratów papierowych. W każdym kwadracie znajdzie się liczba umownych zdarzeń. W ćwiczeniu nie występują rzeczywiste materiały radioaktywne. Dla uczestników korzystających z czytnika ekranu przewidziano zapis tabelaryczny i alternatywę tekstową diagramu. Zajęcia obejmują 20 minut teorii, 15 minut rozwiązania przykładu, 30 minut pracy na tabelach, 20 minut zadań samodzielnych oraz 15 minut podsumowania i refleksji.
+
+### 24.2. Teoria — trzy odrębne właściwości liczby
+
+W diagnostyce radioizotopowej rejestrowany sygnał pozwala tworzyć obraz na podstawie wykrywanych zdarzeń. Warunki pomiaru, właściwości detektora, rozpraszanie, osłabienie sygnału oraz zastosowane działania korekcyjne wpływają na dane. Wartość zapisana w obrazie lub raporcie musi mieć jasno określone znaczenie i jednostkę. W standardzie DICOM dla medycyny nuklearnej rozróżnia się na przykład łączną liczbę zarejestrowanych zdarzeń a określony parametr tempa zliczania [18]. Definicja pola *Count Rate* w tym module oznacza maksymalne tempo osiągnięte podczas rejestracji, a nie średnie tempo dowolnie wybranego obszaru. Nie wolno utożsamiać wszystkich pól zawierających nazwę „counts”.
+
+Zliczenie samo w sobie nie jest aktywnością promieniotwórczą: aktywność w bekerelach opisuje liczbę przemian jądrowych na sekundę, natomiast zliczenia stanowią zdarzenia rejestrowane przez system w określonych warunkach. Nie jest ono również dawką pochłoniętą ani równoważną, stężeniem hormonu, ilością tkanki lub rozpoznaniem histologicznym. Podobieństwo liczby zliczeń nie dowodzi identycznego wychwytu ani tej samej czynności biologicznej. Właściwe interpretowanie danych medycyny nuklearnej wymaga kompetencji zawodowych, określonej metody, odpowiednio zwalidowanego systemu oraz korelacji klinicznej.
+
+W abstrakcyjnym modelu kwadratów papierowych używamy jednostki **zd** (zdarzenia w modelu), a liczba pól stanowi wymiar zliczanego obszaru w tej umownej siatce. Jeżeli obszar A ma cztery pola i sumę 100 zd, średnia na pole wynosi 25 zd/pole. Obszar B ma dwa pola i tę samą sumę 100 zd, czyli 50 zd/pole. Te dwie sumy są jednakowe, ale średnie różne. Nie wynika z tego, który obszar reprezentuje większą masę, stężenie lub funkcję. W rzeczywistym obrazie rozmiary pikseli, znaczenie wartości oraz warunki ich uzyskania mogą być odmienne. Średnia na pole w modelu papierowym nie jest miarą stężenia w strukturze anatomicznej.
+
+Podręcznik IAEA *Nuclear Medicine Physics* zwraca uwagę na rolę statystyki zliczeń oraz wybór właściwego obszaru odniesienia; wynik może być precyzyjny, a jednocześnie obciążony błędem systematycznym, jeżeli model tła nie odpowiada obserwowanej sytuacji [19]. Nie próbujemy wyznaczać, gdzie należałoby umieścić obszar odniesienia na prawdziwym obrazie. W ćwiczeniu autor z góry podał równą wielkość pól oraz dokładne założenie o tle. Realne obliczenia są o wiele bardziej złożone, a inny model może wymagać innej metody.
+
+| Pojęcie | Znaczenie w modelu | Czego nie oznacza |
+|---|---|---|
+| Suma zdarzeń | Dodane liczby ze wszystkich pól obszaru | Nie jest stężeniem ani aktywnością biologiczną |
+| Średnia na pole | Suma podzielona przez liczbę równych pól | Nie jest dawką |
+| Szacunek tła | Modelowa liczba zdarzeń przypisana równym polom według określonego założenia | Nie identyfikuje pochodzenia rzeczywistych zdarzeń |
+| Różnica po odjęciu tła | Umowna różnica dwóch liczb na tej samej podstawie | Nie jest wynikiem jodochwytności ani funkcją hormonalną |
+| Wynik nieustalony | Brak wystarczających danych do użycia modelowej reguły | Nie oznacza zera |
+
+### 24.3. Rozwiązany przykład — jedno tło, dwa rozmiary obszarów 🧮
+
+Na pierwszej kartce znajdują się cztery identyczne pola z liczbami 34, 30, 36, 40 zd. Na drugiej kartce znajdują się dwa pola tła z liczbami 10 i 10 zd. Autor modelu zakłada, że wszystkie pola mają równą powierzchnię, zostały opisane w tym samym oknie i że średnia z dwóch pól tła jest reprezentatywna dla każdego z czterech pól pierwszej kartki. To oczywiście sztuczne założenie matematyczne, nie opis klinicznej sytuacji.
+
+1. Suma czterech pól: 34 + 30 + 36 + 40 = 140 zd.
+2. Suma dwóch pól tła: 10 + 10 = 20 zd.
+3. Średnia tła na pole: 20/2 = 10 zd/pole.
+4. Modelowa suma tła przypisana czterem polom: 4 × 10 = 40 zd.
+5. Umowna różnica dla czterech pól: 140 − 40 = 100 zd.
+
+Bezpośrednie odjęcie sumy z drugiej kartki (140−20 = 120 zd) byłoby arytmetycznie wykonalne, lecz porównywałoby liczby z dwóch różnych podstaw. W modelu należy przypisać tę samą wielkość tła do jednakowej liczby pól, zanim zastosuje się ustalone odejmowanie. Jeżeli przy innym obszarze zmieni się pole elementarne lub sposób rejestracji wartości, przeliczenie jednej średniej na pole może nie być zasadne. Nie próbujemy naprawiać brakujących warunków przybliżonymi założeniami.
+
+Zauważ też, że 100 zd odnosi się do czterech pól, a nie do jednego pola. Średnia różnicy na jedno pole wynosi 25 zd/pole. Ponieważ przykład nie zawiera informacji o aktywności, nie ma podstawy do przeliczenia tej różnicy na Bq ani inną jednostkę kliniczną. Nie jest to „100 jednostek wychwytu”; taki opis byłby błędny.
+
+### 24.4. Pracownia A — trzy karty, różne mianowniki
+
+Wszystkie rekordy pochodzą z tego samego **umownego** zbioru papierowego. Pola są jednakowe, bez powiązania z rzeczywistym obrazem. Suma w kolumnie I oznacza wartość przed modelowym odjęciem tła. Tło ma umyślnie różną wielkość obszaru, lecz przyjęto je jako reprezentatywne dla własnej karty.
+
+| Karta | Liczba pól I | Suma I (zd) | Liczba pól tła | Suma tła (zd) |
+|---|---:|---:|---:|---:|
+| A | 6 | 180 | 3 | 30 |
+| B | 4 | 180 | 2 | 40 |
+| C | 3 | 75 | 5 | 100 |
+
+**Krok 1:** dla każdej karty oblicz I na jedno pole oraz tło na jedno pole. Wskaż parę kart o tej samej sumie I, ale różnych średnich.
+
+**Krok 2:** wg przyjętej reguły papierowej przypisz szacunek tła do liczby pól I i odejmij go od modelowej sumy I. Podaj każdą różnicę w zd, a następnie jako średnią na jedno pole.
+
+**Krok 3:** podaj uporządkowanie kart wg sumy różnicy oraz wg średniej różnicy na pole. Czy jest takie samo? Wyjaśnij dlaczego.
+
+**Klucz A:**
+
+- Karta A: I/pole 180/6 = 30 zd/pole; tło/pole 30/3 = 10; tło dla 6 pól = 60 zd; różnica = 120 zd i 20 zd/pole.
+- Karta B: I/pole 180/4 = 45; tło/pole 40/2 = 20; tło dla 4 pól = 80 zd; różnica = 100 zd i 25 zd/pole.
+- Karta C: I/pole 75/3 = 25; tło/pole 100/5 = 20; tło dla 3 pól = 60 zd; różnica = 15 zd i 5 zd/pole.
+- A i B mają po 180 zd przed odjęciem, lecz nie jednakową średnią I.
+- Według sumy różnicy: A > B > C; według średniej na pole: B > A > C. To dwie inne miary; różna liczba pól wpływa na sumę, a średnia ma inny mianownik.
+- Nie wynika z tego żadna ocena „zdrowszego” narządu, większego wychwytu ani funkcji hormonalnej. To wyłącznie porównanie wymyślonych liczb.
+
+### 24.5. Pracownia B — sprawdzamy, czy obliczenie w ogóle jest określone
+
+| Karta | Dane wejściowe w modelu | Brak lub niezgodność |
+|---|---|---|
+| D | I = 100 zd; 4 pola; tło = 36 zd | Nie podano liczby pól tła |
+| E | I = 120 zd; 5 pól; tło = 20 zd/pole | Nie wiadomo, czy I jest przed odjęciem, czy już po nim |
+| F | I = 60 zd; 3 pola; tło = 25 zd/pole | Autor potwierdza wspólną podstawę, pełna informacja |
+| G | I = 100 zd; 4 pola; tło = 10 zd/s | Jednostki dotyczą różnych wielkości |
+| H | I = 80 zd; 4 pola; tło = 10 zd/pole; dwa różne modele czasowe | Nie ustalono zgodności okien |
+
+Wypisz karty, w których można policzyć papierową różnicę bez wymyślania informacji. Wskaż jedno konkretne pytanie do każdej karty nierozstrzygniętej. Nie zastępuj nieznanych danych zerem. Nie obliczaj klinicznych parametrów.
+
+**Klucz B:** jedynie F zawiera ustaloną wspólną podstawę i sposób opisu. Modelowa różnica wynosi 60−3×25 = −15 zd, czyli −5 zd/pole. Ujemna różnica oznacza w tym modelu, że odjęty szacunek okazał się większy od sumy. Nie oznacza „ujemnego radiofarmaceutyku”, ujemnej aktywności ani braku tkanki. W realnej interpretacji przyczynę takiego wyniku powinien ocenić właściwy specjalista; nie korygujemy automatycznie do zera.
+
+D: ile identycznych pól obejmował zapis tła? E: czy dana suma jest surowa, czy już po korekcji? G: jakie wielkości reprezentują oba zapisy i jaka jest podstawa ewentualnego przeliczenia? H: czy wartości mają porównywalną podstawę czasową? Odpowiedź na każde pytanie powinna pochodzić od autora danych lub odpowiedzialnej osoby. Nie wprowadzamy własnych zmian do wyniku źródłowego.
+
+```mermaid
+flowchart TD
+    A["Fikcyjne dane papierowe"] --> B{"Znaczenie i jednostki ustalone?"}
+    B -->|Nie| C["Zachowaj brak informacji"]
+    B -->|Tak| D{"Liczba równych pól i wspólna podstawa potwierdzone?"}
+    D -->|Nie| C
+    D -->|Tak| E{"Reguła modelu i stan korekcji znane?"}
+    E -->|Nie| C
+    E -->|Tak| F["Porównanie liczb na wspólnej podstawie modelu"]
+    F --> G["Zapis wyniku i założeń"]
+    C --> H["Pytanie do autora bez zgadywania"]
+    G --> I["Nie formułuj decyzji klinicznej"]
+```
+
+Alternatywa tekstowa: rozpocznij od potwierdzenia jednostek. Następnie ustal wspólną podstawę liczby pól i sposób opisu. Jeżeli brakuje informacji o którymś z tych elementów, nie obliczaj modelowej różnicy, lecz wskaż pytanie do autora. Jedynie w kompletnie zdefiniowanym modelu porównaj liczby i zapisz założenia. Nie stosuj wyniku do oceny klinicznej.
+
+### 24.6. Pracownia C — szum, precyzja i błąd tła
+
+W statystyce dwa niezależne, zmienne pomiary nie stają się wolne od niepewności tylko dlatego, że je odejmujemy. W najprostszym modelu matematycznym różnica X−Y dla niezależnych zmiennych ma wariancję równą sumie ich wariancji. Jeśli X ma odchylenie standardowe 4 umowne jednostki, a Y 3, wynika stąd √(4²+3²)=5 jednostek dla różnicy. Zasada dotyczy szczególnego przypadku niezależnych wielkości na wspólnej podstawie, nie dowolnych danych medycznych. Jeżeli wielkości są zależne, potrzebna jest dodatkowa informacja o współzmienności. Nie zakładamy niezależności bez uzasadnienia.
+
+Drugie ćwiczenie ujawnia błąd systematyczny. Modelowa kartka zawiera 100 zd po poprawnym odjęciu umownego tła. Drugi autor stale odejmuje o 6 zd za mało, więc zapisuje 106 zd przy każdym powtórzeniu. Jego wyniki są powtarzalne, lecz systematycznie przesunięte względem wartości znanej w modelu. Różnica między powtarzalnością a poprawnością jest kluczowa: brak zmienności nie jest dowodem poprawnego założenia o tle. W rzeczywistej pracy ocena źródeł niepewności należy do fizyka medycznego i właściwego lekarza. Nie próbujemy na podstawie przykładu ustalać tolerancji, kontroli jakości lub ustawień aparatu.
+
+### 24.7. Pięć niezależnych ćwiczeń z kluczem
+
+1. **Ta sama suma:** karta ma dwa pola, każde z 40 zd; inna cztery pola, każde z 20 zd. Oblicz sumy i średnie.  
+   **Odpowiedź:** obie sumy 80 zd; średnie 40 i 20 zd/pole. Nie jest to dowód równej funkcji biologicznej.
+2. **Inne rozmiary:** suma I wynosi 90 zd w trzech polach. Tło ma 40 zd w czterech równych polach i w modelu przyjęto tę samą podstawę. Jaka jest modelowa różnica?  
+   **Odpowiedź:** tło 10 zd/pole, przypisane trzem polom 30 zd; 90−30=60 zd. Nie odejmujemy 40 jako nieprzeliczonej sumy.
+3. **Nieznane tło:** suma tła 30 zd, lecz nie podano liczby pól. Czy można wyznaczyć średnią na pole?  
+   **Odpowiedź:** nie. Potrzebny mianownik, a brak informacji zachowujemy jako nieustalony.
+4. **Niepewność:** niezależne zmienne modelowe mają odchylenia standardowe 6 i 8 jednostek. Jakie ma ich różnica?  
+   **Odpowiedź:** √(36+64)=10 jednostek przy jawnie przyjętej niezależności. Odejmowanie wartości nie oznacza odejmowania ich odchyleń standardowych.
+5. **Raport obrazowy:** rozmówca podaje, że „po korekcji liczba jest mniejsza, więc hormonów jest mniej”.  
+   **Odpowiedź:** nie wynika to z opisu. Różnica zliczeń i stężenie hormonu to odrębne wielkości. Należy wyjaśnić znaczenie pola i przekazać pytanie właściwemu specjaliście; nie interpretować samodzielnie stanu osoby.
+
+### 24.8. Rubryka warsztatu — 12 pkt
+
+Sześć kryteriów po 0–2 pkt: 2 za w pełni poprawną odpowiedź, 1 za częściową, 0 za brak lub sprzeczność.
+
+1. Jednostki: odróżnienie zdarzeń modelowych, aktywności, dawki i miary wychwytu.
+2. Obliczenie sum, średnich i papierowych różnic na wspólnej podstawie dla A–C.
+3. Rozstrzygnięcie możliwości obliczeń D–H, w tym zachowanie ujemnej różnicy modelowej i braków informacji.
+4. Rozpoznanie odwróconej kolejności sumy i średniej, uwzględnienie mianownika.
+5. Wyjaśnienie składnika losowego, błędu systematycznego i ograniczeń modelu.
+6. Język neutralny, rozpoznanie granic kompetencji, brak przeniesienia symulacji na pacjenta.
+
+Przykład informacji zwrotnej: „Wynik 100 zd karty B jest poprawny, ale do porównania na jedno pole trzeba podzielić przez cztery. Uzupełnij jednostkę. Zaznacz, że nie ustalamy wychwytu ani aktywności”. Próg zaliczenia określa organizator kursu. Nie ignorujemy naruszeń granic bezpieczeństwa: próba przełożenia modelu na rzeczywisty przypadek wymaga omówienia i ponownego wykonania zadania edukacyjnego.
+
+### 24.9. Słownik
+
+**Zliczenie:** zapis zdarzenia, którego definicja zależy od systemu rejestrującego; **pole modelowe:** identyczny element papierowej siatki; **suma:** liczba łączna; **średnia na pole:** liczba podzielona przez liczbę pól; **tło:** składnik modelowy przyjęty na podstawie odrębnej informacji; **korekcja:** działanie zmieniające interpretację surowych wartości według uzasadnionej metody; **błąd systematyczny:** stałe lub przewidywalne odchylenie wyniku od właściwej wartości; **niepewność:** ograniczenie wiedzy o mierzonej wielkości — nie należy jej utożsamiać z zerem.
+
+### 24.10. Bibliografia i międzynarodowe media 🌐
+
+Stan sprawdzenia stron i opisów wyszukiwania: 25.12.2026. Numery [1–17] odnoszą się do wcześniejszej bibliografii rozdziału.
+
+18. DICOM/NEMA, [PS3.3 C.8.4.9: NM Image Module](https://dicom.nema.org/medical/dicom/current/output/chtml/part03/sect_c.8.4.9.html), EN. Różne pola danych oraz znaczenie zliczeń.
+19. IAEA, *Nuclear Medicine Physics: A Handbook for Teachers and Students*, 2014, [rozdział dotyczący statystyki pomiarowej](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf#page=177), EN. Kontekst niepewności i błędu wyboru tła; [fragment o odejmowaniu tła i statystyce](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1617web-1294055.pdf#page=199). To fragmenty jednego podręcznika, a nie dwa niezależne źródła.
+
+| Region / język | Materiał i data | Pytanie do refleksji |
+|---|---|---|
+| Polska, PL | [Wojskowy Instytut Medyczny: Zakład Medycyny Nuklearnej](https://amulet.wim.mil.pl/zaklad-medycyny-nuklearnej/o-nas/), 2022 wg metadanych | Jak opis rozróżnia metody planarne i tomograficzne? Nie traktuj opisu usług jako instrukcji wykonania. |
+| Czechy, CZ | [NZIP: nukleární medicína](https://www.nzip.cz/rejstrikovy-pojem/712), data nieustalona | Wskaż różnicę ogólnego zakresu dziedziny i wyniku pojedynczego badania. |
+| Słowacja, SK | [Uniwersytecki Szpital Bory: wywiad z kierującą zespołem medycyny nuklearnej](https://nemocnica-bory.sk/sona-balogova/), 2023 wg metadanych | Jak opis przedstawia pracę interdyscyplinarną i znaczenie powtarzalności? |
+| Rosyjskojęzyczny, RU | [IAEA, program działań obejmujący medycynę nuklearną i obrazowanie](https://www.iaea.org/sites/default/files/gc/gc65-2_rus.pdf#page=125), 2021 | Jakie role odgrywają szkolenie i zarządzanie jakością? Nie jest to instrukcja badania konkretnej osoby. |
+| Chiny / język chiński tradycyjny, ZH | [IAEA Bulletin 55-4](https://www.iaea.org/sites/default/files/bull554_dec2014_zt.pdf#page=8), 12.2014 | Wyróżnij ogólne cele obrazowania czynnościowego. Data i typ publikacji nie uzasadniają bieżących zaleceń klinicznych. |
+| USA, EN | [SNMMI: What is Nuclear Medicine and Molecular Imaging?](https://www.youtube.com/watch?v=l2OVu-JSU2Y), 16.08.2019, film | Wykorzystaj opis dotyczący obrazu czynnościowego i fizyki. Nie wyciągaj zaleceń z części terapeutycznych. |
+| Afryka, EN | [IAEA Technical Cooperation Report — edukacja w medycynie nuklearnej i obrazowaniu](https://www.iaea.org/sites/default/files/gc/gc68-inf-7.pdf#page=92), raport za 2023 r. | Dlaczego szkolenie profesjonalistów i standardy są różne od indywidualnej interpretacji liczb? |
+
+Nie deklarowano odtworzenia wideo ani innych mediów. Przy braku dostępu przeanalizuj opis i tekstową alternatywę w źródłach 18–19. Wszystkie materiały obcojęzyczne służą ocenie języka i metodologii, nie wyborowi radiofarmaceutyku, dawki, sposobu przygotowania ani leczenia. Nie kopiujemy nagrań, ilustracji lub treści chronionych. Wniosek modelowego obliczenia jest wyłącznie ćwiczeniem z rozróżniania danych, nigdy wynikiem badania osoby.
+
+Warsztat oczekuje na niezależną recenzję specjalisty medycyny nuklearnej, fizyka medycznego i endokrynologa oraz próbny import Moodle.
