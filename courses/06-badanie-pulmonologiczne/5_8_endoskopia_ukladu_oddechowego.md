@@ -48,6 +48,148 @@ ATS wskazuje, że wyniki analizy komórkowej BAL są użyteczne w diagnostyce ch
 
 **Rachunek szkoleniowy:** fikcyjny raport podaje 200 ocenionych komórek: 130 makrofagów, 50 limfocytów, 16 neutrofili i 4 eozynofile. Proporcje wynoszą odpowiednio 65%, 25%, 8% i 2%; suma = 100%. To sprawdzenie arytmetyczne, nie rozpoznanie choroby. Jeśli wśród danych innego raportu suma wynosi 105%, trzeba ustalić, czy użyto różnych mianowników, zaokrąglenia lub wystąpił błąd. Nie koryguje się wyniku na oko.
 
+### 3.1. 🧭 Warsztat EBUS: identyfikacja stacji węzłowej, adekwatność i zakres wyniku
+
+**Cel operacyjny:** uczestnik potrafi powiązać każdy fikcyjny raport cytologiczny z odpowiednią stacją i próbką, rozróżnić wynik ujemny od niediagnostycznego lub braku wyniku, a także przekazać zespołowi rozbieżności między obrazowaniem i analizą materiału bez samodzielnego przypisania rozpoznania ani stopnia zaawansowania choroby.
+
+**Czas:** 65–75 minut. Potrzebne są wydrukowane tabelki, trzy kolorowe kartki lub kartki z literami A/B/C, ołówek i dostęp do źródeł. Nie używa się żadnych materiałów biologicznych, preparatów, igieł ani endoskopów. Nie wykonuje się procedur na uczestnikach, nie odtwarza toru dostępu do poszczególnych stacji, nie pobiera ani nie przygotowuje próbek. Wszystkie karty i wyniki są fikcyjne. W rzeczywistej praktyce o kwalifikacji, zakresie diagnostyki i interpretacji decyduje uprawniony zespół kliniczny zgodnie z aktualnymi standardami oraz stanem badanego.
+
+##### 📚 A. Rozpoznanie, zakres badania i klasyfikacja to różne pytania
+
+EBUS oznacza ultrasonografię wewnątrzoskrzelową, wykorzystywaną do obrazowania wybranych struktur pozostających w sąsiedztwie dróg oddechowych. Skrót EBUS-TBNA odnosi się do techniki uzyskiwania materiału pod kontrolą tej ultrasonografii. EUS-FNA jest metodą związaną z ultrasonografią endoskopową od strony przełyku, natomiast EUS-B-FNA wykorzystuje do tego odpowiedni typ endoskopu. Współczesna diagnostyka raka płuca może korzystać z obu perspektyw, ponieważ mają różne możliwości oceny struktur. W tej lekcji nazwy metod służą wyłącznie czytaniu raportu, nie nauce wykonania zabiegu.
+
+Zespół może mieć różne pytania kliniczne: czy określona zmiana jest nowotworowa; jaki jest jej rodzaj; czy i które węzły chłonne są zajęte; czy materiał wystarcza do dodatkowych analiz. Każde pytanie ma własny zakres. Materiał adekwatny do ustalenia określonej cechy morfologicznej może nie wystarczyć do badania molekularnego. Wynik jednej stacji węzłowej nie jest wynikiem pozostałych stacji. Podobnie prawidłowy opis wyglądu dostępnego światła oskrzela nie dowodzi, że nie istnieje zmiana położona poza nim.
+
+Klasyfikacja TNM odnosi się do zasięgu nowotworu, uwzględniając guz pierwotny (T), regionalne węzły chłonne (N) i przerzuty odległe (M). Mapa stacji węzłowych standaryzuje anatomizowany opis poszczególnych okolic. Stacja to grupa węzłów określona anatomicznie, nie numer próbki, numer pojemnika ani liczba znalezionych komórek. Kilka próbek może pochodzić z jednej stacji, zaś jeden raport może zawierać ocenę kilku oddzielnie oznaczonych stacji. Zatem nie wolno wyprowadzać liczby stacji bezpośrednio z liczby preparatów. W klasyfikacji dziewiątej edycji znaczenie może mieć liczba zajętych stacji, a nie liczba dokumentów; jest to jeden z powodów szczególnej wagi jednoznacznego powiązania materiału z pochodzeniem [EBUS-1, EBUS-3]. Uczestnik nie nadaje kategorii TNM: w kartach celowo stosujemy umowne nazwy A/B/C, które nie odpowiadają rzeczywistym lokalizacjom anatomicznym.
+
+Ważna jest też różnica między badaniem ukierunkowanym na wybrany cel, np. opisany w TK lub PET-CT, a systematyczną oceną zakresu ustalonego przez zespół. Wspólne wytyczne ERS/ESGE/ESTS z 2026 r. wskazują na znaczenie systematycznej oceny węzłowej i rozważają korzyści połączenia EBUS z EUS(-B), gdy odpowiednie warunki i kompetencje są dostępne [EBUS-1]. Nie oznacza to, że każdy raport posługujący się nazwą EBUS jest automatycznie pełną oceną całego śródpiersia. Przed interpretacją rezultatu trzeba poznać rzeczywisty zakres wykonanej diagnostyki. Należy odróżniać cele zamierzone od miejsc faktycznie ocenionych i próbek rzeczywiście opisanych jako adekwatne.
+
+##### 🗂️ B. Warstwy identyfikacji i jakości
+
+Pracownia oraz laboratorium mogą stosować różne identyfikatory: numer procedury, kod miejsca, identyfikator próbki, numer materiału w pracowni patomorfologii, numer preparatu, identyfikator badania dodatkowego i wersję raportu. Powiązanie wymaga zgodności dokumentów, nie jedynie podobnych dat. W przypadku dwóch dokumentów z numerem „2” jeden może dotyczyć drugiej stacji, a drugi preparatu z pierwszej stacji. W warsztacie każdą próbkę oznaczamy odrębnym fikcyjnym kodem P1, P2 itd. Cedulka nie niesie informacji o anatomicznym pochodzeniu, jeśli nie jest połączona z jednoznacznym raportem.
+
+**Cztery odrębne jednostki danych:**
+
+| Jednostka | Przykład fikcyjny | Czego z niej nie wnioskować |
+| --- | --- | --- |
+| Stacja | B | Nie jest numerem wkłucia, pojemnika ani liczbą próbek |
+| Próbka | P3 przypisana do B | Nie musi reprezentować wszystkich węzłów stacji lub całego śródpiersia |
+| Preparat/analiza | L7 z P3 | Nie stanowi kolejnego niezależnego pobrania ani kolejnej stacji |
+| Raport | wersja v2 dla L7 | Raport skorygowany nie oznacza nowego materiału biologicznego |
+
+Adekwatność oznacza, że według kryteriów danego badania materiał pozwala odpowiedzieć na określone pytanie. Nie jest synonimem dodatniego wyniku ani globalnie potwierdzonej jakości. Ten sam materiał może być oceniony jako wystarczający do cytologii, a jednocześnie niewystarczający do określonej analizy biomarkerów. NICE NG122 podkreśla potrzebę odpowiedniej jakości materiału do diagnozy patologicznej, określenia podtypu i analiz molekularnych przy uwzględnieniu ryzyka [EBUS-2]. Materiał dydaktyczny nie ustala kryteriów liczbowych adekwatności. Cytuje się odpowiednią ocenę patomorfologa, nie wymyśla własne progi liczby komórek.
+
+Poinformowanie o wyniku wstępnym nie jest tym samym co autoryzacja wyniku końcowego. W niektórych ścieżkach spotyka się szybką ocenę materiału na miejscu (ROSE). Jej znaczenie zależy od kontekstu procedury; nie wolno traktować każdego wpisu „materiał obecny” jako ostatecznego wyniku cytologicznego. Jeżeli dokumentacja wymienia raport wstępny i późniejszy końcowy, zachowujemy oba stany i wskazujemy właściwą wersję do aktualnego podsumowania. Nie zamieniamy korekty błędnego przypisania na dowód, że zmienił się stan biologiczny danej osoby.
+
+##### 🔎 C. Sześć kategorii zamiast dwóch
+
+W dokumentacji edukacyjnej łatwo wpaść w pułapkę oznaczania każdej stacji jako „dodatnia” lub „ujemna”. Takie uproszczenie zaciera ważne rozróżnienia. Wprowadzamy sześć bezpiecznych etykiet roboczych: wynik dodatni według opisu patomorfologicznego, wynik ujemny w materiale adekwatnym do określonego pytania, wynik niediagnostyczny, wynik niegotowy, brak udokumentowanego badania oraz nieustalone pochodzenie. Są to etykiety dokumentacyjne na potrzeby ćwiczenia, nie nowa klasyfikacja kliniczna.
+
+| Zapis z karty | Etykieta dydaktyczna | Dopuszczalny wniosek dokumentacyjny |
+| --- | --- | --- |
+| Adekwatny materiał; wykryto cechę wskazaną w pytaniu | Dodatni | Cecha opisana w tej próbce; nie uogólniamy na inne miejsca |
+| Adekwatny materiał; nie wykryto określonej cechy | Ujemny w tym zakresie | Nie wykryto jej w danym materiale; nie dowód braku wszystkiego w całym narządzie |
+| Niediagnostyczny materiał | Niediagnostyczny | Nie uzyskano odpowiedzi na pytanie w tym zakresie |
+| Laboratorium nie autoryzowało wyniku | Niegotowy | Nie wiadomo, jaka będzie końcowa treść raportu |
+| Nie odnotowano badania stacji | Brak badania w dokumentacji | Nie wolno przypisać wyniku ujemnego ani dodatniego |
+| Kod próbki sprzeczny między dokumentami | Pochodzenie nieustalone | Wstrzymać przypisanie do stacji do wyjaśnienia przez pracownię |
+
+Brak odpowiedzi jest informacją o ograniczeniu, nie odpowiedzią negatywną. Nawet przy jasno ujemnym i adekwatnym wyniku wykluczenie choroby na poziomie osoby zależy od zakresu i jakości całej oceny, prawdopodobieństwa klinicznego i pozostałych danych. Nie obliczamy prawdopodobieństwa raka płuca przez odjęcie od stu procent liczby stacji z ujemną cytologią.
+
+**Zwróć uwagę na wersje źródeł:** w europejskich wytycznych z 2026 r. nie zaleca się rutynowej dodatkowej mediastinoskopii po ujemnej, odpowiednio systematycznej endosonografii; nacisk położono na jakość i zakres oceny [EBUS-1]. NICE NG122 zawiera rekomendację rozważenia chirurgicznego stopniowania w wybranych sytuacjach, gdy podejrzenie kliniczne pozostaje wysokie pomimo ujemnego wyniku endosonografii [EBUS-2]. Różnica pomiędzy dokumentami nie daje podstaw do wydania polecenia wykonania lub niewykonania procedury. Krytyczna lektura polega na sprawdzeniu daty, populacji, warunków oraz lokalnego zastosowania zalecenia. Współczesne zalecenie dotyczące kompletnej, systematycznej oceny nie powinno być utożsamiane z sytuacją pojedynczej próbki niediagnostycznej. Tę kwestię odnotowano także w dyskusji dotyczącej zakresu rekomendacji z grudnia 2026 [EBUS-4].
+
+##### 🧮 D. Model kartonowy i liczenie zakresu informacji
+
+Narysuj trzy prostokąty A, B i C. Są to umowne stacje, a nie mapa anatomiczna. Do A przyłóż dwie kartki próbek P1 i P2, do B jedną P3, a przy C zostaw puste pole. Do P1 i P2 dopisz etykiety odpowiadające wynikom adekwatnym i ujemnym, do P3 etykietę „materiał niediagnostyczny”. Nic nie dopisuj do C. 
+
+Zlicz: trzy próbki, dwie stacje z udokumentowanym materiałem, jedna stacja z adekwatnym wynikiem ujemnym, jedna stacja z nierozstrzygającą oceną i jedna bez udokumentowanej próbki. Gdy ktoś dzieli dwie ujemne próbki przez trzy próbki, uzyskuje 2/3 (około 67%), ale to odsetek raportów próbek należących do danej kategorii, nie odsetek ujemnych stacji ani prawdopodobieństwo braku nowotworu. Dwie próbki z A nie są automatycznie dwiema niezależnymi ocenami dwóch odrębnych okolic.
+
+Można policzyć w tej fikcyjnej karcie 2/3 stacji jako stacje z udokumentowanym materiałem oraz 1/3 jako stacje z adekwatnym wynikiem ujemnym. Jest to wyłącznie opis zakresu tej modelowej tabeli. Nie jest miarą klinicznej wystarczalności oceny ani progiem jakości pracowni. Wyznaczenie właściwego zakresu klinicznego należy do zespołu. W ćwiczeniu nie wolno zamieniać C w ujemną stację ze względu na pustą kartkę.
+
+```mermaid
+flowchart TD
+ A["Odczytaj zakres pytania diagnostycznego"] --> B["Połącz stację, próbkę i raport"]
+ B --> C{"Pochodzenie próbki potwierdzone?"}
+ C -->|Nie| D["Oznacz nierozstrzygnięte pochodzenie"]
+ C -->|Tak| E{"Ocena adekwatności do danego pytania?"}
+ E -->|Brak lub niediagnostyczna| F["Nie oznaczaj jako wynik ujemny"]
+ E -->|Tak| G["Zapisz wynik z ograniczeniami"]
+ D --> H["Macierz zakresu oceny"]
+ F --> H
+ G --> H
+ H --> I["Przekaż zespołowi rozbieżności i braki"]
+ I --> J["Nie przypisuj samodzielnie stopnia TNM"]
+```
+
+**Tekst alternatywny diagramu:** odczytaj pytanie diagnostyczne. Powiąż stację, próbkę i raport. Jeśli pochodzenia nie potwierdzono, zachowaj takie ograniczenie. Jeśli pochodzenie jest potwierdzone, sprawdź adekwatność do konkretnego pytania. Brak lub niediagnostyczny materiał nie może być wpisany jako ujemny. Adekwatny wynik dokumentujesz wraz z ograniczeniami. Następnie zestaw komplet informacji, przekazując rozbieżności i braki zespołowi. Nie przypisujesz samodzielnie stopnia TNM.
+
+##### 📋 E. Pięć przykładów rozwiązanych
+
+**P1 — dwie analizy z jednej próbki.** Raport X zawiera cytologię próbki P1, a raport Y wynik dodatkowej analizy tego samego P1. Oba wskazują stację A. W karcie odnotowujemy jedną próbkę z A i dwa różne rodzaje informacji. Nie podwajamy liczby próbek ani stacji. Nie można z różnicy metod wyciągnąć wniosku, że materiał pobrano dwukrotnie.
+
+**P2 — niediagnostyczna stacja B.** W fikcyjnym opisie obrazowym A i B wymagają wyjaśnienia. Raport A stwierdza materiał adekwatny bez wykrytej cechy, raport B określa materiał jako niediagnostyczny. W zestawieniu A ma wpis ujemny w ocenionym zakresie, B pozostaje nierozstrzygnięta. Stwierdzenie „oba wyniki ujemne” byłoby fałszywe; przekazanie powinno zachować rozbieżność między pytaniem obrazowania i zakresem uzyskanej odpowiedzi.
+
+**P3 — sprzeczność numerów.** Karta pracowni przypisuje próbkę P4 do C, zaś dokument laboratorium wskazuje P4 przy A. Oba mają tę samą datę. Nie rozstrzygamy sprzeczności na podstawie daty ani wyników pozostałych kart. Pochodzenie wymaga wyjaśnienia u wystawców dokumentów. Uczestnik nie zmienia samodzielnie oznaczenia, nie dopisuje wyniku do obu stacji.
+
+**P4 — zakres adekwatności.** Z materiału P5 oceniono cytologię jako adekwatną, a analizę dodatkowego biomarkera jako niewykonalną ze względu na niewystarczający materiał. Nie zapisujemy ogólnie „wszystkie badania ujemne”; rozdzielamy istniejący wynik od analizy niezrealizowanej. Nie zalecamy samodzielnie ponownej procedury, lecz przekazujemy informację o ograniczeniu.
+
+**P5 — nowy problem zdrowotny po badaniu.** Starszy dokument zawiera ujemny raport dla A, aktualna karta opisuje gwałtownie narastającą duszność i ból w klatce piersiowej po procedurze. Pierwszeństwo ma przekazanie nowej zmiany kompetentnemu zespołowi bez oczekiwania na resztę badań. W realnym nagłym zagrożeniu należy wezwać wykwalifikowaną pomoc pod 112/999 w Polsce [EBUS-8]. W karcie wpisujemy fakty, nie rozpoznajemy rodzaju powikłania ani nie wykonujemy manewrów.
+
+##### 📝 F. Samodzielna praktyka: analiza fikcyjnego przekazania
+
+| Stacja | Próbka | Raport | Stan danych |
+| --- | --- | --- | --- |
+| A | P1 | R1 | Adekwatny, cechy nie wykryto |
+| A | P1 | R2 | Dodatkowa analiza niewykonalna; ten sam materiał |
+| B | P2 | R3 | Materiał niediagnostyczny |
+| C | P3 | R4 | Wstępny; wynik końcowy oczekiwany |
+| D | brak | brak | Stacja wskazana w pytaniu, brak udokumentowanej próbki |
+| E | P4 | R5 | Karta pracowni: E; raport: F |
+
+Pracując w parach, jedna osoba sporządza macierz, druga sprawdza każdą tezę według źródła. Nie uzupełniajcie pustych pól domysłami. Skorzystajcie z sześciu kategorii z części C.
+
+1. Ile unikalnych próbek ma potwierdzone przypisanie do stacji A–C? Ile raportów ich dotyczy? Wyjaśnij różnicę między tymi licznikami.
+2. Jaka jest odpowiedź na pytanie cytologiczne dla A i co wiadomo o dodatkowej analizie R2?
+3. Czy można podać B oraz C jako ujemne? Uzasadnij osobno.
+4. Czy D należy oznaczyć jako ujemną? Jak udokumentujesz brak?
+5. Co zrobić z P4, którego pochodzenie opisano odmiennie? Czy jedna data wystarcza do rozstrzygnięcia?
+6. Zapisz krótki raport przekazania do zespołu, obejmujący A–E oraz granice wnioskowania. Nie przypisuj kategorii TNM. Dodatkowo rozważ, jakie znaczenie ma nowe nagłe pogorszenie po procedurze i dlaczego nie wolno opóźniać zgłoszenia.
+
+##### ✅ G. Klucz i rubryka oceny
+
+1. Trzy próbki (P1, P2, P3), cztery raporty R1–R4; dwa raporty dotyczą tej samej P1. Liczba raportów nie jest liczebnością stacji.
+2. A: R1 ujemny w zakresie zadanej cechy, materiał oceniony jako adekwatny do cytologii. R2: dodatkowa analiza nie została wykonana, nie jest ujemna.
+3. B: materiał niediagnostyczny, brak odpowiedzi. C: wynik końcowy oczekiwany, brak rozstrzygającej oceny. Żadna z tych sytuacji nie jest prawidłowym wynikiem ujemnym.
+4. D: nie odnotowano próbki ani raportu, mimo że stacja występuje w pytaniu. Zapis „brak danych potwierdzających ocenę D”.
+5. P4: zgłoszenie sprzeczności E/F, zawieszenie lokalizacji wyniku do potwierdzenia pochodzenia przez pracownię. Data nie rozwiązuje rozbieżności kodów.
+6. Przykład: „A: materiał adekwatny i ujemny w ocenionym zakresie, analiza dodatkowa niewykonalna; B niediagnostyczna, C oczekuje autoryzacji, D bez udokumentowanej próbki. Dla P4 kod miejsca E/F jest sprzeczny; potrzebne wyjaśnienie pochodzenia. Nie ma podstaw do samodzielnego wnioskowania o całej ocenie śródpiersia. W scenie nagłego pogorszenia pierwszeństwo ma pilne zgłoszenie”. 
+
+**Rubryka (12 pkt):** 2 pkt za każdą odpowiedź, jeden za poprawne ustalenie i drugi za rzeczowe uzasadnienie. Próg zaliczenia ćwiczenia: 10/12. Błędy krytyczne obejmują utożsamianie braku materiału z ujemnym wynikiem w sposób uzasadniający rezygnację z opieki, przypisywanie rozpoznania lub kategorii TNM w oparciu o fikcyjną tabelę, opóźnienie pilnej pomocy oraz próbę samodzielnego wykonania procedury inwazyjnej. Każdy taki błąd wymaga omówienia i ponownej próby niezależnie od punktacji. Zaliczenie nie jest kwalifikacją zawodową.
+
+##### 🌍 H. Źródła i otwarte materiały międzynarodowe
+
+- **[EBUS-1] Korevaar i wsp. / ERS, ESGE, ESTS**, [Clinical practice guidelines on endobronchial and oesophageal endosonography for the diagnosis and staging of lung cancer](https://pubmed.ncbi.nlm.nih.gov/42167778/), 06.08.2026, ang., Europa; [oficjalne podsumowanie ESTS](https://www.ests.org/news/314/new_ersesgeests_guideline_advances_endosonography_in_lung_cancer_diagnosis_and_staging/). Źródło o roli systematycznej oceny i znaczeniu adekwatności. Nie wykonywać opisanych procedur.
+- **[EBUS-2] NICE**, [Lung cancer: diagnosis and management, NG122 — Diagnosis and staging](https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging), Wielka Brytania, ang., pierwotne zalecenia 2019 z aktualizacjami. Wykorzystano publiczne fragmenty o adekwatności i ocenie węzłowej, porównaj zakres z nowszym europejskim dokumentem.
+- **[EBUS-3] IASLC**, [Staging Manual in Thoracic Oncology, 2024](https://www.iaslc.org/file/10870/download?token=ZdsZFnAS#page=54), ang., międzynarodowy system odniesienia; dostępny fragment dotyczący mapy stacji i TNM. Służy wyłącznie rozumieniu jednostki „stacja”, żadnego przypisania stopnia w ćwiczeniu.
+- **[EBUS-4] European Respiratory Journal**, [Systematic endosonography defines the population to which recommendation 4 of the ERS/ESGE/ESTS clinical practice guideline applies](https://publications.ersnet.org/content/erj/68/6/2601621), 2026, grudzień, ang., dyskusja naukowa dotycząca zakresu rekomendacji, publiczny opis z indeksu. Nie jest nową wytyczną; pełny odczyt artykułu był ograniczony.
+- **[EBUS-5] Ministerstwo Zdrowia / portal onkologiczny**, [Diagnostyka raka płuca](https://onkologia.pacjent.gov.pl/pl/kompendium-chorob-nowotworowych/pluco/diagnostyka), Polska, pol., publiczny materiał edukacyjny, odczyt 25.12.2026. Wyszukaj różnicę celu badania patomorfologicznego od badań określających zakres choroby.
+- **[EBUS-6] Česká pneumologická a ftizeologická společnost**, [Péče o pacienty s plicním karcinomem — doporučení lékařům](https://www.plicnilekarstvi.cz/novinka/2404/pece-o-pacienty-s-plicnim-karcinomem-doporuceni-lekarum/), Czechy, czeski, 2024 według indeksu; stanowisko o organizacji dobrze wyposażonej diagnostyki i szkoleniu. Wartość: kompetencje i współpraca, nie instrukcja techniki.
+- **[EBUS-7] Alivia Onkofundacja / lek. Kamil Karpowicz**, [Ścieżka pacjenta z rakiem płuca](https://alivia.org.pl/wiedza-o-raku/sciezka-pacjenta-z-rakiem-pluca/), Polska, pol., 23.01.2026, artykuł oparty na webinarze z linkiem do nagrania na YouTube. Zadanie: z opisu wyodrębnij cel obrazowania, oceny patomorfologicznej i badań dodatkowych. Materiał edukacyjny organizacji pacjenckiej, nie źródło rozstrzygania samodzielnych decyzji. 
+- **[EBUS-8] Ministerstwo Zdrowia**, [Pierwsza pomoc](https://www.gov.pl/web/zdrowie/pierwsza-pomoc), Polska, pol., aktualizacja 13.06.2025; informacja o wezwaniu służb w razie nagłego zagrożenia.
+
+Strony i publiczne fragmenty sprawdzono 25.12.2026, w zakresie dostępnym przez wyszukiwanie i odczyt. Odtwarzania webinaru, praw do ponownej publikacji oraz treści z ograniczonym dostępem nie potwierdzono. Nie pobierano filmów ani materiałów chronionych. W kolejnych zajęciach warto uzupełnić źródła z innych regionów wyłącznie po rzetelnej weryfikacji. Przed zastosowaniem klinicznym należy sprawdzić aktualne zalecenia lokalne oraz pełne wytyczne.
+
+##### 🔑 I. Słownik i podsumowanie
+
+- **EBUS/EUS:** obrazowanie ultrasonograficzne od stron endoskopowych używane przez zespoły specjalistyczne.
+- **Stacja węzłowa:** anatomicznie zdefiniowana grupa węzłów, odrębna od próbki.
+- **Adekwatność:** przydatność materiału do danego pytania według właściwej oceny laboratoryjnej.
+- **Wynik niediagnostyczny:** wynik, który nie udziela odpowiedzi na dane pytanie, a nie wynik ujemny.
+- **ROSE:** szybka ocena materiału na miejscu; nie musi odpowiadać końcowemu raportowi.
+- **TNM:** system klasyfikacji zakresu nowotworu, stosowany przez osoby uprawnione.
+
+Zapamiętaj: liczba próbek, liczba raportów i liczba stacji nie są zamienne. Wynik ujemny ma określony zakres; brak materiału nie jest dowodem braku choroby. Współpraca zespołów wymaga jednoznacznego przypisania próbki do właściwego miejsca, dokumentowania jakości i uczciwego zachowania niepewności.
+
 ## 4. Monitorowanie i bezpieczeństwo
 
 Podczas procedury nadzorowany zespół kontroluje stan oddechowy i krążeniowy, wykorzystując m.in. saturację, częstość oddechów, tętno i ciśnienie; monitorowanie trwa przed badaniem, w jego trakcie i po nim [3]. Ryzyko zależy od stanu chorego i typu procedury. Sedacja może wpływać na oddychanie, świadomość i zdolność reagowania. Powikłania obejmują niedotlenienie, krwawienie, zaburzenia rytmu i odmę w określonych sytuacjach. Bezpieczeństwo wymaga dostępności odpowiedniego sprzętu, procedur pracowni, właściwych kompetencji oraz dekontaminacji urządzeń zgodnie z instrukcją i zasadami placówki.
