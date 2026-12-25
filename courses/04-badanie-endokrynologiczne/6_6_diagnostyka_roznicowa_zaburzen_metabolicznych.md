@@ -1164,3 +1164,125 @@ Diagnostyka zaburzeń metabolicznych wymaga połączenia fenotypu, historii chor
 Prawidłowe rozumowanie rozpoczyna się od potwierdzenia problemu, następnie określenia jego mechanizmu, a dopiero potem poszukiwania etiologii. W każdym etapie należy uwzględnić bezpieczeństwo pacjenta, ograniczenia badań i możliwość współistnienia kilku przyczyn.
 
 Najważniejszą kompetencją nie jest zapamiętanie jak największej liczby badań, lecz umiejętność zadania właściwego pytania klinicznego, wybrania testu, który może na nie odpowiedzieć, i właściwej reakcji na wynik nieprawidłowy lub alarmowy.
+
+
+## 26. 🧮 Pracownia profilu lipidowego: jedna suma nie ujawnia składu
+
+### 26.1. Cel i organizacja
+
+Po ukończeniu pracowni uczestnik potrafi odróżnić stężenie składnika od stężenia całej grupy, obliczyć różnicę między dwiema zgodnymi miarami, zachować powiązanie ze źródłowym zestawem informacji oraz opisać sytuacje, w których nie można odtworzyć brakującej miary. W szczególności przestaje utożsamiać zmianę sumy z kierunkiem zmiany wszystkich jej składników i nie próbuje obliczać liczby cząstek lipoprotein na podstawie samej ilości przenoszonego cholesterolu.
+
+Czas pracy: 50–60 minut. Materiały: papier, ołówek i ewentualnie kalkulator. Pracujemy na fikcyjnych liczbach i abstrakcyjnych zestawach kart. Nie zbieramy wywiadów, nie pobieramy materiału biologicznego, nie korzystamy z własnych wyników badań i nie dobieramy żadnego postępowania dla rzeczywistych osób. Model pozwala zrozumieć strukturę raportu, ale nie jest algorytmem rozpoznawania przyczyny dyslipidemii, oceny ryzyka ani kwalifikacji do leczenia.
+
+### 26.2. Cholesterol jako zawartość, lipoproteina jako nośnik
+
+Lipoproteiny transportują lipidy w środowisku wodnym osocza. Parametry określane skrótami TC, HDL-C czy LDL-C odnoszą się do stężenia cholesterolu całkowitego lub cholesterolu związanej z określoną grupą lipoprotein. Nie opisują wprost liczby wszystkich cząstek transportujących lipid. Różne cząstki mogą przenosić różne ilości cholesterolu. To ważne rozróżnienie między zawartością a liczbą nośników.
+
+W rozdziale 9.1 przedstawiono już nie-HDL-C jako różnicę TC i HDL-C. Polski wspólny dokument PTDL i PTL dotyczący laboratoryjnej diagnostyki zaburzeń lipidowych wyjaśnia odrębne właściwości tych parametrów oraz apolipoprotein [15]. W uproszczonym pojęciu nie-HDL-C obejmuje cholesterol przenoszony poza frakcją HDL. Nie jest synonimem samego LDL-C, ponieważ również inne lipoproteiny mogą przenosić cholesterol. ApoB pozwala dostarczać dodatkowych informacji związanych z cząstkami aterogennymi, ale nie jest prostym arytmetycznym odpowiednikiem liczby cholesterolu w profilu.
+
+Interpretacja kliniczna wymaga odpowiedniego kontekstu. Aktualizacja ESC/EAS z 2025 r. podkreśla, że intensywność postępowania zależy od oceny ryzyka sercowo-naczyniowego [16]. Wytyczne PTL z 2026 r. również omawiają różne parametry profilu lipidowego [17]. W tej lekcji nie przytaczamy wartości decyzyjnych, nie tworzymy kalkulatora ryzyka i nie oceniamy, czy fikcyjna liczba wymaga leczenia. Najpierw uczymy się poprawnie czytać pola i warunki ich porównywania.
+
+Dla ilustracji można wykorzystać dwa pudełka. Jedno zawiera dziesięć kart z jednym żetonem na każdej karcie. Drugie zawiera pięć kart z dwoma żetonami na karcie. Oba pudełka mają dziesięć żetonów, ale różną liczbę kart. Żetony nie są cholesterolem, a karty nie są rzeczywistymi lipoproteinami; to szkoleniowa analogia pokazująca, że suma zawartości nie wyznacza liczby nośników. Jeżeli w innym zadaniu znana jest liczba kart, lecz nie ich zawartość, również nie możemy odtworzyć sumy żetonów. W praktyce różne oznaczenia laboratoryjne przekazują odmienne, potencjalnie uzupełniające się informacje.
+
+### 26.3. 📏 Algebra trzech pól
+
+Dla papierowego modelu przyjmijmy, że pole T oznacza sumę umownych żetonów w zestawie, H oznacza żetony z grupy H, a N liczbę żetonów w pozostałej części zestawu. Wszystkie trzy pola wyrażamy w u, czyli abstrakcyjnych jednostkach zawartości. Dane nie są stężeniami we krwi i nie odpowiadają klinicznym progom. Przy założeniu, że grupy H i N są rozłączne i razem stanowią cały zestaw, obowiązuje:
+
+T = H + N; N = T − H.
+
+Jeżeli znamy dwa pola z tej samej karty, możemy odtworzyć trzecie. To ścisła własność naszego modelu. Rzeczywista laboratoryjna definicja nie-HDL-C również opiera się na odjęciu HDL-C od TC, z odpowiednią kontrolą tego samego zestawu wyników i jednostek. Jednak sam fakt, że w modelu umiemy arytmetycznie obliczyć brakujące pole, nie upoważnia do samodzielnego uzupełniania wycofanych lub nieprawidłowych wyników klinicznych. Rzeczywisty status raportu jest odrębną informacją.
+
+Porównując dwie karty z różnych chwil, możemy opisać zmiany. Przyjmijmy ΔT = T2 − T1 oraz analogicznie ΔH i ΔN. Z powyższej równości wynika:
+
+ΔN = ΔT − ΔH.
+
+Ta zależność pomaga zrozumieć pozornie paradoksalne wyniki. Jeżeli T maleje, ale H maleje o jeszcze większą liczbę jednostek, N wzrośnie. Jeżeli T pozostaje niezmienne, ale H rośnie, N musi maleć o tę samą liczbę jednostek. Nie oznacza to, że wzrost rzeczywistego HDL-C automatycznie jest korzystną interwencją lub że z takiego porównania można rozstrzygać o przyczynie zmiany. Znaczenie algebraiczne i kliniczne należy wyraźnie oddzielić.
+
+Ważne jest również rozróżnienie jednostek, gdy raport dotyczy stężenia, a nie liczby żetonów. Odejmowanie zgodnych stężeń cholesterolu jest możliwe tylko po ustaleniu wspólnej skali. Cholesterol, triglicerydy i apolipoproteiny to odmienne wielkości; nie wolno przenosić współczynnika przeliczeniowego dla jednego analitu na drugi. W naszym zadaniu wszystkie wartości T, H i N zostały już zapisane w u, natomiast liczba kart z poprzedniego przykładu jest osobnym parametrem. Nie będziemy dodawać liczby kart do liczby żetonów.
+
+### 26.4. Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował cztery pary zestawów, każda dotycząca innego papierowego układu. Dwa terminy oznaczono jako t1 oraz t2. Nie są to wizyty pacjentów.
+
+| Zestaw | T1, u | H1, u | T2, u | H2, u |
+|---|---:|---:|---:|---:|
+| A | 100 | 30 | 90 | 15 |
+| B | 100 | 30 | 90 | 25 |
+| C | 100 | 30 | 100 | 40 |
+| D | 100 | 30 | 90 | brak |
+
+Krok pierwszy: oblicz N1. Dla każdej karty wynosi 100 − 30 = 70 u. Ten sam punkt wyjścia upraszcza porównanie. Krok drugi: dla kart A, B i C oblicz N2.
+
+A: 90 − 15 = 75 u, czyli N wzrosło o 5 u. T zmalało o 10 u, lecz H zmalało o 15 u, więc różnica wzrosła. B: 90 − 25 = 65 u, czyli N zmalało o 5 u. T zmalało o 10 u, H tylko o 5 u. C: 100 − 40 = 60 u, czyli N zmalało o 10 u mimo niezmiennego T. W D znamy T2, ale nie znamy H2; nie możemy podać dokładnego N2.
+
+Krok trzeci: zastanów się, jak opisać nieznane pole w D. W modelu żetony nie mogą mieć ujemnej liczby, więc możliwe N2 mieści się między 0 a 90 u przy odpowiednio dopełniającym H2. Taki zakres wynika wyłącznie z założenia o skończonym zbiorze i nieujemnych składnikach. Nie jest biologicznym zakresem prawdopodobnych wyników ani przedziałem ufności. Nie udaje też wyniku pomiaru, którego brak.
+
+Krok czwarty: sprawdź zachowanie identyfikatora. Gdyby ktoś połączył T2 z D i H2 z A, uzyskałby 90 − 15 = 75 u, ale wynik nie dotyczyłby poprawnie zestawu D. Dwa pola ze sobą arytmetycznie zgodne mogą być organizacyjnie nieporównywalne. Trzeba zachować identyfikator karty, chwilę, jednostkę, wersję i status każdego pola. Jeśli H2 ma status „brak”, nie wykorzystujemy wcześniejszego H1 jako zamiennika. Nawet przy równych sumach różnią się źródła.
+
+Raport wzorcowy: „W modelach A i B suma T zmniejszyła się o tyle samo, lecz różnica N zmieniła się w przeciwnych kierunkach. W C zmiana N wystąpiła bez zmiany T. D nie pozwala obliczyć N2 z powodu braku pola H2. Żadna karta nie zawiera informacji o liczbie nośników ani podstaw do wnioskowania o przyczynach zmiany”. Wniosek jest odtwarzalny i nie przekracza zakresu danych.
+
+~~~mermaid
+flowchart TD
+ A[Sprawdź nazwę pola i jednostkę] --> B{Ten sam identyfikator, czas i wersja}
+ B -->|Nie| C[Nie łącz różnych źródeł]
+ B -->|Tak| D{Dostępne oba pola}
+ D -->|Nie| E[Zgłoś brak i ograniczenie]
+ D -->|Tak| F[Oblicz różnicę w modelu]
+ F --> G[Porównaj zmiany tylko w zgodnych kartach]
+ G --> H[Opisz zakres wniosku]
+ E --> H
+ C --> H
+~~~
+
+Opis alternatywny: sprawdź tożsamość obu pól, czas, wersję i jednostkę. Jeżeli którekolwiek jest nieznane lub pola pochodzą z różnych zestawów, nie wykonuj pozornie dokładnego obliczenia. W zgodnych kartach oblicz różnicę i porównaj zmiany, zachowując ograniczenia interpretacji.
+
+### 26.5. 📝 Praktyka samodzielna
+
+1. Karta E ma T1=80 u, H1=20 u, T2=75 u, H2=10 u. Karta F ma T1=80 u, H1=20 u, T2=75 u, H2=25 u. Oblicz N1, N2 oraz ΔN obu kart. Zapisz, czy kierunek zmiany T pozwala przewidzieć kierunek zmiany N. Podaj krótkie uzasadnienie na podstawie algebraicznej zależności.
+
+2. W dwóch pudełkach o oznaczeniach P i Q suma żetonów wynosi 24. W P jest osiem kart i każda zawiera trzy żetony. W Q jest sześć kart i każda zawiera cztery żetony. Oblicz liczbę żetonów na kartę i porównaj liczbę kart. Czy na podstawie samej sumy 24 można odtworzyć liczbę kart? Wyjaśnij ograniczenia tej analogii dotyczącej ilości ładunku i nośników.
+
+3. W rejestrze K1 jest T=70 u, H=20 u, natomiast K2 zawiera T=70 u, H brak. W K3 jest tylko H=15 u. Ktoś połączył T z K2 i H z K3 oraz opisał wynik jako N dla K2. Wskaż, co można obliczyć dla K1 i dlaczego N z K2 jest nieustalone. Dodatkowo wyjaśnij, czy równość wartości T w dwóch kartach dowodzi wspólnej obserwacji.
+
+4. Zapisz neutralny raport dla fikcyjnego zbioru, w którym suma T zmalała z 90 do 80 u, ale nie uzyskano H dla pierwszej chwili. H po drugiej wynosi 25 u. Podaj dokładnie, co wiemy o N2, a czego nie wiemy o ΔN. Określ, jakie informacje wymagają potwierdzenia przed porównaniem i dlaczego nie wolno przekładać matematycznej zmiany na indywidualną decyzję medyczną. Wymień też granicę bezpieczeństwa dotyczącą rzeczywistego stanu nagłego zagrożenia życia lub zdrowia.
+
+### 26.6. ✅ Klucz i rubryka
+
+**1.** E: N1=60 u, N2=65 u, ΔN=+5 u. F: N1=60 u, N2=50 u, ΔN=−10 u. W obu T zmalało o 5 u, ale H w E spadło o 10 u, natomiast w F wzrosło o 5 u. Odjęcie ΔH od ΔT daje różne kierunki zmian N. Nie jest to dowód określonych mechanizmów metabolicznych.
+
+**2.** P: 24/8=3 żetony na kartę; Q: 24/6=4 żetony na kartę. Suma jest równa, lecz liczba kart różni się. Bez znajomości rozkładu zawartości nie umiemy odtworzyć liczby kart. Analogii nie wolno utożsamiać z rzeczywistym modelem ilościowym cholesterolu, stężenia apoB ani pomiarem liczby cząstek lipoprotein. Jej jedyną funkcją jest odróżnienie ilości ładunku od liczby nośników.
+
+**3.** Dla K1 N=50 u. K2 nie ma własnego H, więc jego N nie jest ustalone. Dane K3 nie zostały powiązane z K2; równa suma w K1 i K2 nie stanowi dowodu, że to ten sam zestaw. Nawet poprawne obliczenie 70 − 15 nie jest poprawnym wynikiem z K2 przy dostarczonych danych.
+
+**4.** N2=80 − 25=55 u. N1 nie jest dokładnie znane, więc ΔN też nie jest dokładnie znane. Wiemy jedynie, że T zmalało o 10 u. Trzeba potwierdzić H1 oraz zgodność wartości, zestawów, jednostek, metody i czasu. Właściwa ocena ryzyka i leczenia wymaga kwalifikowanego zespołu oraz aktualnych wytycznych. W rzeczywistym bezpośrednim zagrożeniu zdrowia lub życia pomoc ratunkowa ma pierwszeństwo, numery 112 albo 999 w Polsce [20].
+
+Rubryka (0–2 punkty za kryterium, maksymalnie 12):
+
+| Kryterium | 2 pkt |
+|---|---|
+| Definicje | Odróżnia sumę i część oraz ilość od liczby nośników. |
+| Obliczenia | Poprawnie oblicza E i F oraz kierunki zmian. |
+| Analogia | Nie wyprowadza liczby kart z samej sumy. |
+| Źródła | Nie łączy pól niepowiązanych ani nie zastępuje braków. |
+| Wniosek | Poprawnie opisuje nieznane ΔN i znane N2. |
+| Bezpieczeństwo | Rozdziela model, kliniczną ocenę i pilną pomoc. |
+
+Przyznaj 1 punkt za częściowy rezultat lub brak uzasadnienia, 0 za brak albo błąd zasadniczy. Próg 9/12. Uczestnika prosimy o poprawę konkretnego zapisu, nie o analizę własnego lipidogramu. Wnioskowanie kliniczne z fikcyjnych liczb wymaga korekty niezależnie od oceny.
+
+### 26.7. 🌍 Źródła i materiały uzupełniające
+
+[15] PTDL/PTL, [Guidelines on laboratory diagnostics of lipid metabolism disorders](https://pmc.ncbi.nlm.nih.gov/articles/PMC11094830/), polskie towarzystwa naukowe, wersja anglojęzyczna 2024. Podstawa rozróżnienia oznaczeń, obliczeń i koncentracji nośników.
+
+[16] ESC/EAS, [2025 Focused Update on dyslipidaemias](https://www.escardio.org/news/news-room/congress-news/2025-focused-update-dyslipidaemias/), europejskie towarzystwa, angielskojęzyczne omówienie 2025. Podstawa rozdzielenia parametrów laboratoryjnych i oceny ryzyka.
+
+[17] Polskie Towarzystwo Lipidologiczne, [Wytyczne dotyczące diagnostyki i leczenia zaburzeń lipidowych w Polsce 2026](https://www.termedia.pl/Wytyczne-Polskiego-Towarzystwa-Lipidologicznego-dotyczace-diagnostyki-i-leczenia-zaburzen-lipidowych-w-Polsce-2026%2C166%2C59041%2C1%2C1.html). Publikacja polska 2026. Materiał do recenzji klinicznej, nie część obliczeniowa ćwiczenia.
+
+[18] Dawid Dobropolski, rozmowa z prof. Maciejem Banachem, [Lipidolog o cholesterolu](https://www.youtube.com/watch?v=3W9dX7ZMjdc), polski film popularyzatorski około 2024 według indeksu. Opis materiału wskazuje fragment 15:35 poświęcony TC, nie-HDL-C, apoB i Lp(a). Używaj do nauki rozróżniania nazw, nie jako źródła indywidualnych porad.
+
+[19] Asiyat Aliyeva i współpracownicy, [Новости Конгресса EAS 2024](https://www.youtube.com/watch?v=OvcCIjoN5hU), rosyjskojęzyczny webinar omawiający kongres EAS, 2024. Fragment około 13:42 według opisu dotyczy nie-HDL-C i apoB. To wtórne omówienie naukowe, nie oficjalne stanowisko EAS ani podstawa postępowania; weryfikuj twierdzenia w dokumentach [15–17].
+
+[20] Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski portal publiczny.
+
+Strony i indeksowane opisy sprawdzono 25 grudnia 2026; nie odtwarzano nagrań w całości. Nie potwierdzono trafnych linków czeskich, słowackich, chińskich i pozostałych regionów w tym podejściu. Nie zastępujemy ich niesprawdzonymi adresami.
+
+Podsumowanie: suma, jej składniki oraz liczba nośników są różnymi cechami. Kierunek zmiany jednego wskaźnika nie wystarcza do wyznaczenia kierunku wszystkich innych. Bez kompletnych, zgodnych źródeł zachowujemy brak zamiast tworzyć pozornie precyzyjny wynik.
