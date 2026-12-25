@@ -6345,7 +6345,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 113.3. Karty refleksji
 - Plik: `113_03_karty_refleksji.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](113_03_karty_refleksji.md)
 
 #### 113.4. Dziennik formacji
 - Plik: `113_04_dziennik_formacji.md`
