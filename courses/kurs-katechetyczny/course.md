@@ -2731,7 +2731,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.18. Opowiadanie o ustanowieniu i konsekracja
 - Plik: `46_18_opowiadanie_o_ustanowieniu_i_konsekracja.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_18_opowiadanie_o_ustanowieniu_i_konsekracja.md)
 
 #### 46.19. Anamneza i ofiarowanie
 - Plik: `46_19_anamneza_i_ofiarowanie.md`
