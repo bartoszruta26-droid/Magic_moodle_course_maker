@@ -330,6 +330,96 @@ Zastosowania:
 
 W ciąży TRAb może mieć znaczenie nawet po wcześniejszym leczeniu operacyjnym lub jodem promieniotwórczym, ponieważ przeciwciała mogą utrzymywać się i przechodzić przez łożysko. Interpretację i harmonogram kontroli prowadzi zespół specjalistyczny.
 
+#### 8.3.1. 🧬 TRAb, TBII, TSI i TSAb: co mówi wiązanie, a co odpowiedź funkcjonalna?
+
+**Cel:** nauczyć się odróżniać wynik testu wykrywającego oddziaływanie przeciwciał z receptorem tyreotropiny od wyniku pomiaru odpowiedzi biologicznej. Uczestnik potrafi wyjaśnić znaczenie skrótów, uporządkować raporty według zasady oznaczenia, rozpoznać ograniczenia porównywania różnych skal oraz wykazać na modelu papierowym, dlaczego silny sygnał wiązania nie określa automatycznie kierunku działania na receptor.
+
+**Bezpieczeństwo:** wszystkie przedstawione liczby, modele i karty są fikcyjne. Nie oznaczamy przeciwciał w materiale biologicznym, nie prowadzimy hodowli komórkowych, nie wykonujemy testów, nie interpretujemy wyników rzeczywistych osób ani nie ustalamy rozpoznania. Symulacja nie zawiera progów klinicznych, dawek leków, procedur laboratoryjnych ani wskazań do leczenia. Wyłącznie tabela, papierowe żetony i kalkulator.
+
+**Fizjologia receptora.** TSH, tyreotropina, jest sygnałem przysadki oddziałującym na receptor TSHR obecny przede wszystkim w komórkach pęcherzykowych tarczycy. Jednym z ważnych szlaków przekazywania sygnału receptorowego jest aktywacja cyklazy adenylanowej i wzrost stężenia cAMP. Skutek biologiczny naturalnej stymulacji zależy nie tylko od obecności ligandu, lecz także od dostępności receptorów, stanu komórek, dalszych szlaków sygnałowych oraz sprzężenia zwrotnego osi podwzgórze–przysadka–tarczyca. W chorobach autoimmunologicznych układ odpornościowy może wytwarzać przeciwciała oddziałujące z własnymi strukturami. Receptor TSH jest jednym z możliwych celów.
+
+Przeciwciała pobudzające mogą naśladować część działania TSH, natomiast przeciwciała blokujące mogą ograniczać odpowiedź na naturalny sygnał. Istnieją także przeciwciała, których efekt w określonym układzie pomiarowym nie odpowiada wprost jednej z tych kategorii. Rozpoznanie cząsteczki przez test nie jest równoznaczne z określeniem pełnego działania biologicznego. Ponadto w materiale mogą współistnieć różne populacje przeciwciał. Sygnał oznaczenia zależy od ich powinowactwa, swoistości i konstrukcji testu. Nie da się po prostu rozdzielić wyniku ogólnego na dwa klinicznie ważne składniki za pomocą odejmowania wartości liczbowych.
+
+**Słownik roboczy.** TRAb lub TSH-R-Ab oznacza przeciwciała wobec receptora TSH; jest to szerokie określenie biologiczne i zarazem spotykana nazwa oznaczenia w laboratorium. TBII (thyrotropin-binding inhibitory immunoglobulins) opisuje przeciwciała wykrywane w teście opartym na zaburzaniu wiązania ligandu lub znacznika z receptorem. Sama wartość uzyskana w takim oznaczeniu nie daje pełnej charakterystyki funkcjonalnej. TSAb oznacza przeciwciała stymulujące receptor TSH; TSI jest używane w odniesieniu do immunoglobulin stymulujących tarczycę, ale równocześnie może występować w nazwie handlowej testu wykorzystującego inne rozwiązanie analityczne niż biooznaczenie komórkowe. TBAb, a w części publikacji TBI, jest skrótem związanym z aktywnością blokującą. Skrótu TBI nie wolno bez sprawdzenia utożsamiać z TBII. Są to określenia różniące się zależnie od kontekstu.
+
+Dydaktycznie stosujemy trzy pytania porządkujące: jaki jest cel rozpoznawany przez metodę, jaki sygnał faktycznie zostaje zarejestrowany i jaki wniosek jest z tego powodu dopuszczalny? Nie trzeba znać konstrukcji konkretnego zestawu odczynników, aby sprawdzić, czy raport w ogóle określa metodę. Brak tej informacji jest istotnym ograniczeniem, szczególnie gdy porównujemy archiwalne dokumenty z różnych pracowni. Nie należy zamieniać nazwy testu w rozstrzygnięcie o kierunku działania przeciwciał.
+
+**Trzy różne rodziny oznaczeń.** W konkurencyjnym oznaczeniu wiązania analizuje się wpływ immunoglobulin na oddziaływanie układu pomiarowego z receptorem. Jest to informacja o zjawisku wiązania, a nie bezpośrednio o sygnale powstającym w komórkach wskutek aktywacji receptora. W testach immunochemicznych typu bridge, określanych czasami nazwą TSI, sygnał opiera się na wiązaniu w zaprojektowanym układzie molekularnym. Taka konstrukcja może zwiększać selektywność wobec określonych przeciwciał, ale sama w sobie nie jest odczytem odpowiedzi komórki. W biooznaczeniu funkcjonalnym (cell-based bioassay) rejestrowana jest odpowiedź układu komórkowego z receptorem, na przykład związana z cAMP lub reporterem danego szlaku. Testy ukierunkowane na stymulację i blokowanie nie zawsze są tym samym oznaczeniem; ich sygnały zależą od warunków oraz definicji odpowiedzi.
+
+Wytyczne European Thyroid Association z 2018 r. odróżniają oznaczenia wiązania od pomiarów funkcji przeciwciał [1]. W prospektywnym badaniu amerykańskim porównano różne testy TSH-R-Ab i zaobserwowano, że wyniki oznaczeń wiązania i biooznaczeń nie są całkowicie zgodne w badanych grupach [2]. W badaniu klinicznym z 2023 r. porównano TBII z testem mostkowym TSI, omawiając między innymi ograniczenia selektywności tego ostatniego [3]. Wyniki tych badań nie dają podstaw do uznania jednej metody za bezwarunkowo najlepszą w każdej sytuacji. Pokazują natomiast, dlaczego trzeba znać konstrukcję metody przed interpretacją etykiety i znać badaną populację przed przenoszeniem informacji o skuteczności testu.
+
+**🧩 Model papierowy: ta sama zdolność wiązania, różne działanie.** Wyobraź sobie sześć narysowanych pustych miejsc wiązania. Żeton P symbolizuje wyłącznie w tym modelu ligand pobudzający, żeton B ligand blokujący, żeton N cząsteczkę bez odczytywanej odpowiedzi. Każdy zajmuje jedno miejsce. Puste pole oznacza brak zajęcia. Model jest celowo uproszczony: nie odtwarza rzeczywistej stechiometrii, powinowactwa, epitope'ów, składu immunoglobulin ani odpowiedzi żywych komórek.
+
+Załóżmy, że fikcyjny wskaźnik zajętości W to liczba zajętych pól podzielona przez sześć, a osobny fikcyjny wskaźnik kierunku K to liczba P pomniejszona o liczbę B. Jest to umowna gra matematyczna, nie wzór do klinicznego raportu. W szczególności nie jest to model kalibracji TBII ani równanie do obliczania cAMP.
+
+| Karta | P | B | N | Puste |
+|---|---:|---:|---:|---:|
+| A | 4 | 0 | 0 | 2 |
+| B | 0 | 4 | 0 | 2 |
+| C | 2 | 2 | 0 | 2 |
+| D | 0 | 0 | 4 | 2 |
+
+W każdej karcie zajętość wynosi 4/6, w przybliżeniu 0,667. K wynosi natomiast odpowiednio +4, −4, 0 i 0. Karty C i D dają tę samą wartość K, ale zawierają zupełnie inne żetony. Pierwsza zawiera równowagę dwóch przeciwnych kategorii, druga jedną kategorię bez efektu zdefiniowanego w grze. Zatem nawet pojedynczy wskaźnik odpowiedzi nie musi identyfikować składu materiału. Jeżeli nie znamy rzeczywistej konstrukcji metody ani definicji odpowiedzi, dodatkowo nie wiemy, czy obserwowany sygnał w ogóle odpowiada wskaźnikowi typu K. W prawdziwych badaniach nie należy dokonywać tak prostego sumowania.
+
+Model ćwiczy ogólną zasadę: ten sam fakt kontaktu z receptorem nie przesądza o kierunku ani sile odpowiedzi. Rodzina przeciwciał może być niejednorodna. Wskaźnik biologiczny jest wynikiem z określonego układu pomiarowego, a nie pełnym obrazem wszystkich procesów komórkowych w organizmie.
+
+**Czytanie raportu – schemat dydaktyczny:**
+
+```mermaid
+flowchart TD
+A["Raport TRAb lub TSI"] --> B["Sprawdź nazwę i zasadę metody"]
+B --> C{"Co jest mierzone?"}
+C -->|Wiązanie| D["Sygnał oddziaływania z receptorem"]
+C -->|Odpowiedź komórkowa| E["Sygnał funkcjonalny w danym układzie"]
+C -->|Nie podano| F["Brak danych metody"]
+D --> G["Zachowaj jednostkę i ograniczenia"]
+E --> G
+F --> G
+G --> H["Opis bez rozpoznania i bez utożsamiania metod"]
+```
+
+Alternatywa tekstowa: odczytaj nazwę oznaczenia oraz zasadę metody. Jeżeli jest to test wiązania, jego wynik opisuj jako właściwość wiązania w ramach tej metody. Jeżeli jest to test funkcjonalny, zachowaj definicję odczytywanej odpowiedzi. Jeśli nie podano zasady, nazwij brak. Zapisz jednostkę, skalę i ograniczenia, nie rozpoznawaj choroby.
+
+**🔎 Przykład rozwiązany: trzy fikcyjne raporty jednej próbki P01.** Dane nie pochodzą z rzeczywistych testów; umowne jednostki oznaczamy jako j.u.
+
+| Raport | Oznaczenie na nagłówku | Zasada | Wynik |
+|---|---|---|---|
+| R1 | TRAb | konkurencyjne wiązanie | 6 j.u. W |
+| R2 | TSI | immunochemiczne wiązanie mostkowe | 3 j.u. M |
+| R3 | TSAb | funkcjonalna odpowiedź stymulująca | 120 j.u. F |
+| R4 | TBAb | brak raportu | nie oznaczono |
+
+Krok 1. Wszystkie trzy raporty mają identyfikator P01, więc dotyczą tego samego materiału w fikcyjnej historii. To trzy sposoby pomiaru, nie trzy niezależne pobrania. Raport R4 nie jest wynikiem ujemnym, tylko informacją o braku oznaczenia.
+
+Krok 2. R1 i R2 dotyczą wiązania w różnych układach. R3 ma inną definicję sygnału. Nie można obliczyć, że aktywność stymulująca jest dwudziestokrotnie większa niż wiązanie, ponieważ 120/6 zestawia różne skale. Nie można wyznaczyć aktywności blokującej jako 6−3 lub 6−120, ponieważ żadna z tych operacji nie odpowiada zwalidowanej wspólnej wielkości mierzonej. Nazwa „TSI” w R2 nie czyni z metody testu odpowiedzi komórkowej.
+
+Krok 3. Zapis końcowy brzmi: „W próbce P01 raporty R1 i R2 opisują dwa różne oznaczenia wiązania, a R3 odczyt funkcjonalny określony jako stymulujący. Brak porównywalnej skali oraz informacji potrzebnych do klasyfikacji klinicznej. Aktywność blokująca nieoznaczona. Nie ustalono rozpoznania”. Jest to informacja przydatna do dalszego profesjonalnego odczytu bez sztucznych obliczeń.
+
+**📝 Ćwiczenia samodzielne (40 minut).** Na kartce narysuj sześć pól w każdym wierszu, używaj liter, nie samych kolorów. Pracuj wyłącznie na danych umownych.
+
+1. W modelu E P=3, B=1, N=0, puste=2, a w modelu F P=1, B=3, N=0, puste=2. Oblicz W i K dla obu. Czy jednakowa zajętość oznacza ten sam kierunek?
+2. Karta G P=2, B=2, N=0, puste=2; karta H P=0, B=0, N=0, puste=6. Czy K jest identyczne? Czy także W? Wyjaśnij różnicę między brakiem zajęcia a sumą przeciwnych składników.
+3. Dwa raporty mają tytuł TSI: pierwszy opisuje metodę mostkową, drugi odpowiedź funkcjonalną. Czy równy nagłówek wystarcza do uznania metod za równoważne? Wymień dwa potrzebne elementy metadanych.
+4. Raport X podaje TRAb = 4 j.u. W, Y TSAb = 2 j.u. F. Czy ich różnica 2 stanowi dowód aktywności blokującej? Uzasadnij.
+5. Raport Z zawiera TBAb: „nie wykonano”. Jak zapisać ten status? Czym różni się od „wykonano, wynik poniżej granicy wykrywania”?
+6. Popraw zdanie „Silne wiązanie w teście TBII potwierdza silne pobudzenie tarczycy” w sposób zachowujący informację o wyniku i ograniczeniu metody.
+
+**✅ Klucz i rubryka.** E i F: W=4/6 w obu, K odpowiednio +2 i −2, więc odpowiedź w grze ma przeciwne kierunki przy tej samej zajętości. G i H: K=0 w obu, W odpowiednio 4/6 i 0; wynik zerowy K nie identyfikuje mechanizmu. W zadaniu 3 nie; trzeba znać co najmniej zasadę metody i definicję sygnału lub jednostkę oraz skalę. W zadaniu 4 nie, operacja odejmowania różnych oznaczeń nie mierzy blokowania. W zadaniu 5 „nie wykonano” oznacza brak wyniku; poniżej granicy wykrywania jest statusem wykonanego oznaczenia, którego nie wolno utożsamiać z brakiem testu. W zadaniu 6: „W raporcie TBII opisano określoną wielkość sygnału wiązania. Z samej tej metody nie określono kierunku ani siły odpowiedzi biologicznej tarczycy”.
+
+Ocena 0–12 punktów: po jednym punkcie za prawidłowe działanie lub identyfikację rodzaju danych i po jednym za uzasadnienie ograniczenia w każdym zadaniu. Nie ocenia się rozpoznania klinicznego. W zadaniu 6 należy zachować rzeczywistą nazwę metody i usunąć niedopuszczalne utożsamienie wiązania z pobudzeniem. Jeżeli uczestnik posługuje się własnymi wynikami zdrowotnymi albo zaleca postępowanie lecznicze na podstawie fikcji, prowadzący zatrzymuje ćwiczenie i kieruje z powrotem do modelu.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [European Thyroid Association, wytyczne dotyczące nadczynności w chorobie Gravesa-Basedowa, 2018](https://pmc.ncbi.nlm.nih.gov/articles/PMC6140607/) — dokument towarzystwa, odróżnienie metod oznaczania od działania przeciwciał.
+2. [Prospektywne, zaślepione badanie porównawcze testów TSH-R-Ab, USA](https://pubmed.ncbi.nlm.nih.gov/39028731/) — wyniki zależne od metody i badanej populacji; nie należy kopiować parametrów trafności do innej sytuacji klinicznej.
+3. [Comparison of two different TSH-receptor antibody assays, badanie praktyki klinicznej](https://pmc.ncbi.nlm.nih.gov/articles/PMC10724564/) — ograniczenia selektywności metody mostkowej wobec aktywności stymulującej.
+4. [Badanie porównujące biooznaczenie i metodę mostkową u osób z ujemnym TBII oraz orbitopatią, European Journal of Endocrinology, 2025](https://academic.oup.com/ejendo/article/193/5/575/8281822) — przykład konkretnej populacji, nie reguła dla każdego materiału.
+
+🇵🇱 [Program Profilaktyki Chorób Tarczycy, zbiór webinariów z odcinkiem o chorobie Gravesa-Basedowa](https://zdrowa-tarczyca.pl/filmy-edukacyjne/) i 🇺🇸 [American Association of Clinical Endocrinology, materiał „What is Graves’ Disease?”](https://www.youtube.com/watch?v=0lSyR3C_-0Q): pomoc do porównania terminologii polskiej i angielskiej w edukacji. Materiały znaleziono po tytułach i opisach; pełnych nagrań nie oglądano. Nie kopiujemy slajdów ani nagrań i nie traktujemy materiału popularyzatorskiego jako protokołu badania. Wszelkie informacje dotyczące decyzji medycznych wymagają aktualnych zaleceń i kompetencji specjalisty.
+
+**Zapamiętaj:** nazwa analitu, zasada metody, rodzaj mierzonego sygnału i interpretacja wyniku to cztery oddzielne poziomy. Ich rozdzielenie chroni przed sztucznym obliczaniem parametrów, których żadna z metod nie zmierzyła.
+
+
 ### 8.4. Porównanie przeciwciał
 
 | Oznaczenie | Cel | Najczęstsze zastosowanie | Czego nie wolno wnioskować |
