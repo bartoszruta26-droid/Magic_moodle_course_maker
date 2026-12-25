@@ -267,7 +267,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.12. Chrystus jako wzór życia rodzinnego, wspólnotowego i społecznego
 - Plik: `04_12_chrystus_jako_wzor_zycia_rodzinnego_wspolnotowego_i_spolecznego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](04_12_chrystus_jako_wzor_zycia_rodzinnego_wspolnotowego_i_spolecznego.md)
 
 #### 4.13. Współczesne znaczenie chrystologii dla katechezy sakramentalnej
 - Plik: `04_13_wspolczesne_znaczenie_chrystologii_dla_katechezy_sakramentalnej.md`
