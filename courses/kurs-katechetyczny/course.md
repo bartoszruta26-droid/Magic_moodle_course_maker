@@ -2366,7 +2366,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.8. Powołanie zawodowe i odpowiedzialna praca
 - Plik: `41_08_powolanie_zawodowe_i_odpowiedzialna_praca.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](41_08_powolanie_zawodowe_i_odpowiedzialna_praca.md)
 
 #### 41.9. Rozeznawanie talentów
 - Plik: `41_09_rozeznawanie_talentow.md`
