@@ -1063,7 +1063,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.13. Modlitwa domowa a celebracja sakramentu
 - Plik: `17_13_modlitwa_domowa_a_celebracja_sakramentu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (531 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](17_13_modlitwa_domowa_a_celebracja_sakramentu.md)
 
 #### 17.14. Liturgia życia w Księdze IVa
 - Plik: `17_14_liturgia_zycia_w_ksiedze_iva.md`
