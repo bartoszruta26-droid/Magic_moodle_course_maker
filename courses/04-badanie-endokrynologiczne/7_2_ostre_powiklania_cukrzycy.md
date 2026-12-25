@@ -1250,4 +1250,124 @@ D. Pominięcie edukacji, jeśli glikemia poprawiła się w szpitalu.
 9. Ciężka hipoglikemia jest stanem klinicznym wymagającym pomocy drugiej osoby; osobie nieprzytomnej nie podaje się niczego doustnie.
 10. Leczenie ostrego powikłania musi obejmować przyczynę wyzwalającą, edukację, dostęp do leków i plan zapobiegania nawrotom.
 
+## 29. 🧩 Pracownia rozszerzona: zmiana udziału dwóch składników a zmiana wyniku ketonowego
+
+**Czas:** 105 minut. **Forma:** wyłącznie analiza papierowych kart, rachunki na żetonach i symulacja komunikatu dla zespołu. Nie wykonujemy badań krwi ani moczu, nie posługujemy się glukometrem lub urządzeniem do oznaczania ketonów, nie podajemy niczego uczestnikom i nie ustalamy rozpoznania ani leczenia. Wszystkie wartości są umowne i wyrażone w żetonach, nie w jednostkach klinicznych. Model nie odwzorowuje kinetyki ani bilansu rzeczywistego organizmu.
+
+### 29.1. Cele szczegółowe
+
+Po zajęciach uczestnik potrafi:
+
+- wyjaśnić, że wspólny napis „ketony” może obejmować różne substancje, materiały i sposoby raportowania;
+- odróżnić zmianę wartości jednego składnika od zmiany sumy dwóch składników modelu;
+- odróżnić udział procentowy składnika od jego liczebności bezwzględnej;
+- rozpoznawać, że różne kierunki zmian dwóch oznaczeń nie muszą oznaczać sprzeczności technicznej;
+- rozdzielić pojęcie aktualnej obserwacji od treści wcześniejszego raportu i uniknąć tworzenia sumy z nieporównywalnych wpisów;
+- przekazać informację o ograniczeniach wyników i potrzebie pilnej oceny przy ciężkim pogorszeniu, bez samodzielnego planowania terapii.
+
+Produktem zajęć jest jedna tabela z opisem rodzaju danych, czasu i możliwych ograniczeń oraz krótkie uzasadnienie różnic zaobserwowanych na modelowych kartach.
+
+### 29.2. 📖 Teoria: wspólne określenie nie znaczy tej samej wielkości mierzonej
+
+Kwasica ketonowa w cukrzycy (DKA) wiąże się z poważnymi zaburzeniami metabolizmu i równowagi kwasowo-zasadowej. Nie należy rozpoznawać jej, wykluczać ani uznawać za ustępującą wyłącznie na podstawie pojedynczej liczby, w szczególności samego wyniku glikemii. Konsensus międzynarodowy z 2024 r. dotyczący ostrych stanów hiperglikemicznych u dorosłych podkreśla potrzebę rozróżnienia kryteriów związanych z cukrzycą lub glikemią, ketonemią oraz kwasicą metaboliczną. Aktualne Standards of Care ADA 2026 również przedstawiają DKA i HHS jako poważne, zagrażające życiu stany wymagające właściwej opieki.
+
+Do ciał ketonowych zalicza się m.in. β-hydroksymaślan i acetooctan oraz aceton. Proporcje tych związków mogą się zmieniać wraz ze zmianami warunków metabolicznych. W opisie metody laboratoryjnej ważne jest ustalenie, który składnik faktycznie oznaczono. Współczesne zalecenia laboratoryjne z 2023 r. oraz konsensus z 2024 r. rozróżniają oznaczanie β-hydroksymaślanu we krwi i metody z reakcją nitroprusydkową, wykrywającą przede wszystkim acetooctan, lecz nie β-hydroksymaślan. Szczególne znaczenie ma to w DKA, w której β-hydroksymaślan może stanowić dominujący składnik ketonemii.
+
+Wspomniane dokumenty wyjaśniają również, że wynik ketonurii może w niektórych fazach nie odzwierciedlać aktualnej dynamiki β-hydroksymaślanu we krwi. Jedną z przyczyn jest zmieniająca się proporcja pomiędzy β-hydroksymaślanem a acetooctanem. Znaczenie mają także różnice pomiędzy materiałami i czasem, którego dotyczy informacja. Wniosek metodologiczny: pozorne przeciwieństwo kierunków dwóch wyników wymaga uwzględnienia mierzonej cechy i metryki, a nie automatycznego odrzucenia jednego z nich jako „błędnego”.
+
+W pracowni odkładamy odrębne żetony B i A na kartę P. Symbol B nawiązuje do idei jednego składnika, A do innego. Nie oznaczają stężeń. Sumy i udziały odnoszą się wyłącznie do dwóch kategorii żetonów w modelu. Nie przedstawiają rzeczywistej sumy wszystkich ciał ketonowych, kwasowości, bilansu produkcji, wydalania ani przewidywanego działania interwencji.
+
+### 29.3. 📊 Przykład rozwiązany: dwa składniki poruszają się w przeciwnych kierunkach
+
+Dwie karty dotyczą dwóch różnych chwil modelowych T1 i T2. Zakładamy, że policzono wszystkie żetony obu kategorii w tym samym abstrakcyjnym obszarze; nie ma w nim żetonów trzeciego rodzaju.
+
+| Chwila | B (żetony) | A (żetony) | Suma B+A |
+|---|---:|---:|---:|
+| T1 | 12 | 4 | 16 |
+| T2 | 4 | 6 | 10 |
+
+**Krok 1 — zmiany składników.** B zmalało o 8 żetonów, czyli o 8/12 ×100% ≈ 66,7% względem T1. A wzrosło o 2, czyli o 2/4 ×100% = 50%. Nie ma sprzeczności matematycznej: kategorie są odmienne. Suma obu składników zmalała z 16 do 10, o 6 żetonów, czyli 37,5%.
+
+**Krok 2 — udziały.** W T1 udział A w modelowej sumie wynosi 4/16 = 25%, a w T2 6/10 = 60%. Wzrósł o 35 punktów procentowych. Udział B odpowiednio zmalał z 75% do 40%. Udział procentowy nie jest liczebnością bezwzględną; dlatego informacja o zmianie udziału A nie zastępuje informacji o zmianie czterech do sześciu żetonów.
+
+**Krok 3 — granice wniosku.** Dane nie pokazują, czy część B zmieniła się w A, czy pojawiły się niezależne ubytki lub nowe żetony, czy działała jeszcze inna reguła. Dwie wartości końcowe nie identyfikują jednoznacznie procesów pośrednich. Można narysować kilka różnych hipotetycznych przebiegów, ale nie są one obserwacjami. Nie wyliczamy z kart pH ani czasu ustąpienia choroby. Model służy wyłącznie do wyjaśnienia, że wzrost jednej części nie gwarantuje wzrostu całej sumy.
+
+**Krok 4 — inny model Q.** Jeśli Q1 = B12 i A4, a Q2 = B4 i A12, suma wynosi 16 w obu chwilach, zaś udział A zmienia się z 25% do 75%. W modelu może nastąpić duża zmiana struktury bez zmiany sumy. W realnej diagnostyce stężenia i materiały mogą być nieporównywalne; przykład nie uzasadnia ich dodawania.
+
+### 29.4. Odczyt warunkowy: etykieta „ketony” nie wystarcza do połączenia raportów
+
+Poniższe karty opisują dodatkowe fikcyjne dane. Materiały oznaczamy M1 i M2, zaś rodzaje raportu symbolami X i Y. Wyniki są abstrakcyjne, w jednostkach J lub jako kategorie słowne, a nie wynikiem pomiarów medycznych.
+
+| Karta | Materiał | Składnik lub cecha | Czas obserwacji | Czas zapisu | Wynik |
+|---|---|---|---|---|---|
+| R1 | M1 | B | T1 | T2 | 12 J |
+| R2 | M1 | B | T3 | T4 | 4 J |
+| R3 | M2 | A | okres T1–T3 | T4 | „wyższa kategoria” |
+| R4 | Nieustalony | „ketony” | U | T5 | 6 J |
+
+R1 i R2 mają zdefiniowany ten sam materiał i składnik, ale ich rzeczywista porównywalność wymagałaby dodatkowo znanej metody, jednostki i warunków. W modelu zakładamy te warunki identyczne i opisujemy różnicę w B. R3 nie stanowi trzeciej wartości B. Opis kategorii A nie ma podanej ilości w J, a materiał i czas są inne. R4 ma liczbę, lecz brak identyfikacji mierzonej cechy, materiału i czasu. Nie wpisujemy R4 do wiersza B tylko dlatego, że wszystkie raporty zawierają podobny nagłówek.
+
+W przypadku R3 zakres czasu T1–T3 oznacza jedynie to, że taką metrykę przypisano karcie. Nie jest to model tworzenia, gromadzenia ani wydalania moczu i nie można z niego wnioskować o rzeczywistej długości opóźnienia biologicznego. W dokumentacji realnej pacjenta trzeba odróżniać czas pobrania próbki, czas wyniku i czas jego otrzymania. Gdy wiadomo tylko, kiedy pojawił się raport, nie zakładamy nowej próbki ani nowego stanu organizmu.
+
+Wniosek praktyczny dla modelu: możliwe jest występowanie w zestawieniu malejącej liczby B oraz rosnącej kategorii A, ale tabela nie pozwala obliczyć ich sumy. Jeżeli ktoś doda 4 J z R2 i „wyższą kategorię” z R3, nie otrzyma zdefiniowanej wielkości. Równie błędne jest zamienianie kategorii porządkowej na liczbę bez jawnej, uzasadnionej definicji. Wpisy „+”, „++”, „+++” nie są automatycznie skalą o równych odstępach, a sam numer kategorii nie jest stężeniem.
+
+### 29.5. 🧭 Schemat odczytu i właściwego przekazania
+
+```mermaid
+flowchart TD
+    A["Nowa karta wyniku lub informacja o stanie osoby"] --> B{"Aktualne ciężkie pogorszenie?"}
+    B -->|Tak| C["Przerwij zadanie; właściwa pilna pomoc"]
+    B -->|Nie| D["Odczytaj składnik, materiał, metodę i jednostkę"]
+    D --> E["Ustal czas obserwacji, zapisu i wersję"]
+    E --> F{"Czy dane odpowiadają tej samej cesze?"}
+    F -->|Nie lub brak danych| G["Zapisz ograniczenie; nie sumuj"]
+    F -->|Tak w modelu| H["Opisz różnicę i odpowiedni kontekst"]
+    G --> I["Przekaż odpowiedzialnemu zespołowi"]
+    H --> I
+```
+
+**Alternatywa tekstowa:** priorytetem jest aktualny stan osoby. Przy ciężkim pogorszeniu zapewnia się właściwą pilną pomoc. W pozostałych sytuacjach analizuje się nazwy składników, materiał, metodę, jednostkę, czas i wersję. Jeżeli nie są zgodne lub informacje są niepełne, zaznacza się ograniczenia. Nie tworzy się sumy z odmiennych wielkości. Informację przekazuje się kompetentnemu zespołowi.
+
+W rzeczywistej sytuacji objawy takie jak zaburzenia świadomości, ciężka trudność oddychania lub inne przejawy nagłego zagrożenia wymagają pilnej pomocy. W Polsce w sytuacji alarmowej służą do tego 112 i 999. Nie czekamy na uzupełnienie danych lub zakończenie ćwiczenia. Dokumenty ADA i Healthdirect wyjaśniają, że DKA jest stanem potencjalnie zagrażającym życiu. Nie stosujemy praktyki komplementarnej, postu, ćwiczeń ani zmiany leków jako zamiennika odpowiedniej oceny i opieki. Nie wprowadzamy tutaj żadnych progów interwencji ani algorytmów terapii.
+
+### 29.6. Scenariusz zajęć
+
+- **20 min:** źródła i pojęcia: składnik, materiał, metoda, kategoria i moment pomiaru.
+- **25 min:** niezależne obliczenia T1/T2 i modelu Q. Zespół weryfikuje sumy oraz procenty i podpisuje każdy mianownik.
+- **20 min:** segregacja raportów R1–R4 na porównywalne, nieporównywalne i nieustalone w ramach zadania. Uczestnicy zapisują pytania do osoby uprawnionej.
+- **20 min:** modelowy przekaz informacji: jedna postać czyta kartę, druga wyraźnie rozróżnia dane i hipotezę. Nie wykonujemy realnych rozmów klinicznych.
+- **20 min:** zadania samodzielne i informacja zwrotna.
+
+### 29.7. Zadania i klucz
+
+1. W modelu X1 B = 15, A = 5, w X2 B = 6, A = 6 żetonów. Oblicz zmianę sumy, zmianę A oraz udział A w obu chwilach.
+2. Model Y1 zawiera 3 A na 12 żetonów, Y2 3 A na 6. Czy liczba A się zmieniła? Jak zmienił się jej udział?
+3. Karta K przedstawia ilościowy wynik B w materiale M1, karta L kategorię A w M2. Oba są oznaczone nagłówkiem „ketony”. Czy można obliczyć ich różnicę i sumę?
+4. Raport S z obserwacji T2 udostępniono w T5. Inny raport pochodzi z obserwacji T4. Który opisuje późniejszą obserwację? Jak zmieniłby się wniosek, gdyby data T4 była wyłącznie datą udostępnienia?
+5. Fikcyjna karta zawiera aktualną informację o ciężkim pogorszeniu świadomości oraz niepełny zapis rodzaju oznaczanych ketonów. Ktoś chce wstrzymać przekazanie do czasu obliczenia kompletnej tabeli. Wyjaśnij błąd.
+
+**Klucz:** 1. Suma 20 → 12, różnica −8, czyli −40%; A 5 → 6, +1 czyli +20%; udział 25% → 50%, +25 punktów procentowych. 2. Liczba A jest stała, udział 25% → 50%. 3. Nie: oznaczone są inne składniki i materiały, odmienne rodzaje wyników nie tworzą wspólnej wielkości. 4. T4 jest późniejszą obserwacją niż T2. Jeśli T4 oznacza tylko udostępnienie, nie znamy czasu drugiej obserwacji i nie możemy rozstrzygnąć ich kolejności. 5. W aktualnym zagrożeniu nie oczekuje się na komplet danych; przerwać planowe zadanie, zapewnić odpowiednią pilną pomoc, przekazać znane informacje i ograniczenia bez samodzielnej diagnozy.
+
+**Rubryka (12 pkt):** 1 – 3; 2 – 2; 3 – 2; 4 – 2; 5 – 3. Proponowany próg 9/12 przy poprawnej odpowiedzi bezpieczeństwa w zadaniu 5. Nie ocenia się zdolności rozpoznawania lub leczenia rzeczywistych przypadków na podstawie modelu.
+
+### 29.8. 🌍 Źródła i materiały międzynarodowe
+
+Sprawdzenie bibliograficzne: 25.12.2026. Zadanie ze źródeł: wskazać mierzoną wielkość, odróżnić edukację od rzeczywistej opieki i wyjaśnić granice przenoszenia źródeł pomiędzy krajami. Nie realizujemy opisanych w źródłach czynności.
+
+- Umpierrez i wsp., [Hyperglycemic Crises in Adults With Diabetes: A Consensus Report](https://diabetesjournals.org/care/article/doi/10.2337/dci24-0032/156808/Hyperglycemic-Crises-in-Adults-With-Diabetes-A), Diabetes Care 2024;47:1257–1275, EN.
+- [ADA, Guidelines and Recommendations for Laboratory Analysis in the Diagnosis and Management of Diabetes Mellitus](https://diabetesjournals.org/care/article/doi/10.2337/dci23-0036/153425/Guidelines-and-Recommendations-for-Laboratory), 2023, EN; zakres poszczególnych oznaczeń.
+- [ADA, Standards of Care in Diabetes 2026, rozdział 16](https://diabetesjournals.org/care/article/49/Supplement_1/S339/163925/16-Diabetes-Care-in-the-Hospital-Standards-of-Care), EN; opieka szpitalna i wielowymiarowy charakter ostrych stanów.
+- [Akademia NFZ, Cukrzyca typu 2 – jak unikać powikłań](https://akademia.nfz.gov.pl/artykuly/cukrzyca-typu-2-jak-unikac-powiklan/), PL; zagrożenie związane z ostrymi powikłaniami.
+- [NZIP, ketolátky](https://www.nzip.cz/rejstrikovy-pojem/5585), CS, Czechy; podstawowe pojęcie. [ČSKB i ČDS, standard laboratoryjny](https://www.diab.cz/wp-content/uploads/2025/03/2019-2-standard_labor_2019.pdf), 2019, CS; starsze zalecenie do porównania z nowszym konsensusem 2024, nie zastępuje aktualnej oceny.
+- [Ministerstwo Zdrowia Słowacji, Komplexný manažment diabetikov 2. typu](https://www.health.gov.sk/Zdroje?%2FSources%2Fdokumenty%2FSDTP%2Fstandardy%2F15-11-2023%2FDIA_DM2T.pdf=), SK, 2023. Szerszy dokument dotyczący cukrzycy typu 2, nie instrukcja rozpoznawania z kart modelu.
+- WHO, [Диабет](https://www.who.int/ru/news-room/fact-sheets/detail/diabetes) (RU) i [糖尿病](https://www.who.int/zh/news-room/fact-sheets/detail/diabetes) (ZH), listopad 2026. Wersje językowe opracowania o cukrzycy, nie odrębne dane o oznaczaniu ketonów.
+- [Healthdirect, Diabetic ketoacidosis](https://www.healthdirect.gov.au/conditions/metabolic-diseases/diabetic-ketoacidosis), EN, Australia; edukacja o rozpoznaniu potrzeby pilnej pomocy. Australijski numer alarmowy nie obowiązuje w Polsce.
+- [American Diabetes Association, Ketones & DKA: Integrating Ketone Management Into Care Conversations](https://www.youtube.com/watch?v=4gsCCl9ynBw), EN, 05.06.2026. Oficjalny kanał, sprawdzone metadane; nie potwierdzono odtwarzania i napisów. Alternatywa tekstowa: [ADA, DKA: Signs, Symptoms, and Treatment](https://diabetes.org/living-with-diabetes/dka). 
+
+**Stan:** pracownia do recenzji klinicznej i dydaktycznej; model nie przedstawia rzeczywistej kinetyki ciał ketonowych, a dane nie są progami ani wskaźnikami odpowiedzi na leczenie. Import Moodle pozostaje do sprawdzenia.
+
+
+
+---
+
 **Najważniejsza zasada praktyczna:** w ostrych powikłaniach cukrzycy należy leczyć pacjenta, a nie pojedynczą liczbę. Bezpieczeństwo wymaga łącznej oceny stanu klinicznego, ketonemii, równowagi kwasowo-zasadowej, elektrolitów, osmolalności, perfuzji i odpowiedzi na leczenie.
