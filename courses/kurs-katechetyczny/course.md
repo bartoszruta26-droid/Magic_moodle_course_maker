@@ -3604,7 +3604,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.6. Troska Apostołów o chorych
 - Plik: `60_06_troska_apostolow_o_chorych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](60_06_troska_apostolow_o_chorych.md)
 
 #### 60.7. List świętego Jakuba i modlitwa prezbiterów nad chorym
 - Plik: `60_07_list_swietego_jakuba_i_modlitwa_prezbiterow_nad_chorym.md`
