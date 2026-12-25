@@ -2161,7 +2161,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.3. Charyzmat nauczania
 - Plik: `38_03_charyzmat_nauczania.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_03_charyzmat_nauczania.md)
 
 #### 38.4. Charyzmat służby
 - Plik: `38_04_charyzmat_sluzby.md`
