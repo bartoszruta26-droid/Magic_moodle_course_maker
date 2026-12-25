@@ -3047,7 +3047,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.4. Syn marnotrawny i miłosierny ojciec
 - Plik: `52_04_syn_marnotrawny_i_milosierny_ojciec.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_04_syn_marnotrawny_i_milosierny_ojciec.md)
 
 #### 52.5. Przypowieść o zagubionej owcy
 - Plik: `52_05_przypowiesc_o_zagubionej_owcy.md`
