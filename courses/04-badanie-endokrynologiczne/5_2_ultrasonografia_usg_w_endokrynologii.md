@@ -1417,3 +1417,151 @@ W kolejnym rozdziale zostanie omówiona ocena przepływu krwi metodami Dopplera 
 18. **American Thyroid Association.** Thyroid Nodules – patient and professional information. [ATA](https://www.thyroid.org/thyroid-nodules/).
 
 **Uwaga bibliograficzna:** przed wykorzystaniem progów, schematów obserwacji i wskazań do biopsji w praktyce należy sprawdzić aktualną wersję wytycznych, lokalny standard pracowni i zalecenia zespołu wielodyscyplinarnego. Systemy klasyfikacji mogą być aktualizowane, a rekomendacje różnić się między towarzystwami naukowymi. W rozdziale podano datę bibliografii i nazwę systemu przy każdym zestawie progów, aby ograniczyć ryzyko ich nieprawidłowego przenoszenia.
+
+---
+
+## 32. 📐 Pracownia USG: kilka obszarów obrazu, różne jednostki i lokalne punkty odniesienia
+
+**Czas pracy: 100 minut.** Uzupełnienie rozdziału 5.2, zwłaszcza podstaw fizycznych i dokumentacji obrazowej. Wcześniejsza lekcja o porównywalności guzków oraz ćwiczenie 5.11 o jednolitym powiększeniu wymagają rozpoznania właściwego obiektu i skali. Tutaj ćwiczymy odmienny problem: na jednym papierowym ekranie występują różne obszary opisujące inne wielkości fizyczne. Używamy wyłącznie wymyślonych współrzędnych i kart atrybutów. Nie wykonujemy USG, nie używamy urządzenia medycznego, nie mierzymy zmian u osób, nie edytujemy rzeczywistych plików DICOM. Wyniki rachunków nie stanowią rozpoznania, oceny ryzyka ani wskazania do jakiegokolwiek zabiegu.
+
+### 32.1. Cele szczegółowe
+
+Uczestnik potrafi:
+
+- wskazać, że współrzędne obrazu nie mają automatycznie wymiaru odległości;
+- odczytać znaczenia atrybutów kalibracji lokalnych obszarów USG według DICOM;
+- obliczyć położenie względem lokalnego punktu odniesienia na papierowej siatce;
+- porównać odcinki poziomy i pionowy przy odmiennych skalach przestrzennych;
+- rozróżnić długość przestrzenną, odstęp czasu i zmianę prędkości;
+- wyjaśnić, dlaczego jeden obraz może zawierać obszary nakładające się z różną charakterystyką danych;
+- przygotować jasne przekazanie braków technicznych bez interpretacji biologicznej.
+
+### 32.2. Teoria: współrzędne to nie wielkości fizyczne
+
+Piksel określa miejsce w cyfrowej reprezentacji obrazu. Jeżeli dwa punkty są odległe o 20 pikseli, ta informacja nie określa jeszcze odległości w centymetrach. Potrzebna jest skala, jednostka i wiedza o obszarze, do którego należą. W odróżnieniu od jednolitej papierowej siatki obraz ultrasonograficzny może łączyć przestrzenną prezentację tkanki i innych danych z wykresami, na których jedna z osi przedstawia czas, a druga np. prędkość lub częstotliwość. Ten związek między organizacją danych i pomiarem jest przedmiotem modułu US Region Calibration w standardzie DICOM PS3.3 [19].
+
+Nie należy zakładać, że jeden przelicznik z pierwszego obszaru ma zastosowanie do każdego piksela całego obrazu. Każdy obszar może mieć odrębne jednostki i przyrosty przypisane kierunkom X i Y. Gdy oba kierunki przedstawiają przestrzeń w zgodnych jednostkach, można w abstrakcyjnym modelu obliczyć długość odcinka. Gdy X przedstawia czas, a Y prędkość, użycie twierdzenia Pitagorasa do uzyskania długości w centymetrach jest błędne wymiarowo, nawet jeśli wynik liczbowy wygląda wiarygodnie.
+
+W opisie klinicznym kluczowe są także orientacja i identyfikacja obrazu, zakres badania oraz odpowiednia interpretacja. Zasady AIUM dotyczące dokumentacji i odpowiedzialności za interpretację obrazów [20,21] podkreślają znaczenie kompletnego zapisu i komunikacji wyników przez odpowiednio przygotowany personel. Znajomość jednej reguły matematycznej nie zastępuje kompetencji ultrasonograficznych, nie uzasadnia wykonania samodzielnego badania ani klinicznej weryfikacji wymiarów.
+
+### 32.3. Znaczenie wybranych atrybutów
+
+Poniższa tabela jest dydaktyczną parafrazą standardu. Zachowano identyfikatory atrybutów, które służą do lokalizowania opisu w źródle. Nie odtwarzamy całego standardu ani nie tworzymy pliku DICOM.
+
+| Atrybut | Identyfikator | Co oznacza w kontekście zadania |
+|---|---|---|
+| Region Location Min X0 / Y0 | (0018,6018) / (0018,601A) | początek prostokątnego obszaru we współrzędnych całego obrazu |
+| Region Location Max X1 / Y1 | (0018,601C) / (0018,601E) | przeciwległy narożnik obszaru |
+| Physical Units X/Y Direction | (0018,6024) / (0018,6026) | jednostki fizyczne każdego kierunku |
+| Physical Delta X/Y | (0018,602C) / (0018,602E) | fizyczna zmiana przypadająca na przesunięcie o jeden piksel dodatniego kierunku |
+| Reference Pixel X0/Y0 | (0018,6020) / (0018,6022) | współrzędne punktu odniesienia liczone względem początku danego obszaru |
+| Reference Pixel Physical Value X/Y | (0018,6028) / (0018,602A) | wartość fizyczna przypisana punktowi odniesienia |
+| Region Spatial Format | (0018,6012) | rodzaj przestrzennej organizacji danych |
+| Region Flags | (0018,6016) | informacje o szczególnych własnościach obszaru, w tym priorytet kalibracji składowych piksela przy nakładaniu |
+
+W standardzie dodatni kierunek X biegnie w prawo, a dodatni kierunek Y w dół na obrazie. W pewnych formatach dodatnia zmiana fizyczna na osi pionowej odpowiada jednak ruchowi do góry. Wówczas przyrost Physical Delta Y jest ujemny. Nie można automatycznie uznać znaku minus za błąd lub wynik ujemnej długości. Wartość skalarnej długości przestrzennej i skierowana zmiana współrzędnej są różnymi pojęciami.
+
+### 32.4. Przykład A: dwuwymiarowa karta przestrzenna
+
+Fikcyjny, prostokątny obszar R1 ma granice całego obrazu: X=100–199, Y=40–139. W modelu jednostką obu osi jest cm. Przyrost X wynosi 0,04 cm/piksel, a przyrost Y 0,08 cm/piksel. Punkt odniesienia w lokalnych współrzędnych to (10,20); jego wartości fizyczne wynoszą Xref=0,5 cm i Yref=1,0 cm.
+
+**Krok 1 — przelicz punkt odniesienia.** W całym obrazie leży on w (110,60), ponieważ do początku regionu (100,40) dodajemy lokalne przesunięcie (10,20). Użycie (10,20) jako współrzędnych całego obrazu byłoby błędem.
+
+**Krok 2 — punkt P.** Wybieramy na papierze punkt (135,75). Przesunięcie względem odniesienia wynosi (25,15) pikseli. Wartości fizyczne:
+
+- X(P)=0,5+25×0,04=1,5 cm;
+- Y(P)=1,0+15×0,08=2,2 cm.
+
+Nie opisujemy bezwzględnego położenia części ciała. To lokalny układ modelu.
+
+**Krok 3 — drugi punkt Q.** Q=(155,85). Względem odniesienia przesunięcie to (45,25) pikseli, więc X(Q)=2,3 cm, Y(Q)=3,0 cm. Różnica Q−P wynosi 0,8 cm w każdym fizycznym kierunku, chociaż na siatce jest to odpowiednio 20 i 10 pikseli.
+
+**Krok 4 — długość:** w przyjętym prostokątnym, ortogonalnym układzie o stałych skalach w tym samym obszarze długość wynosi √(0,8²+0,8²)≈1,13 cm. Wynik nie jest wymiarem guzka ani odczytem klinicznym. Zwykła odległość pikselowa √(20²+10²)≈22,36 pikseli pomnożona przez jedną skalę X dałaby około 0,89 cm, ponieważ pominęłaby różne skale kierunkowe.
+
+**Krok 5 — punkt odniesienia nie musi być znany do każdego rachunku.** Jeżeli znamy skalę obu kierunków i potwierdzono, że punkty znajdują się w tym samym modelowym regionie, ich względne przesunięcie można obliczyć bez wartości odniesienia: odejmowanie usuwa wspólną stałą. Nie da się wtedy odtworzyć absolutnej współrzędnej fizycznej. To rozróżnienie przydatne, gdy widzimy niekompletny zestaw metadanych. Nie imputujemy brakujących atrybutów.
+
+### 32.5. Przykład B: ten sam ekran, inna fizyczna wielkość
+
+Drugi fikcyjny obszar R2 leży w X=220–319, Y=40–139. Oś X przedstawia sekundy, a Y cm/s. Przyrost X wynosi +0,02 s/piksel, Y −2 cm/s na piksel. Punkt odniesienia lokalny (0,50), wartości odniesienia t=0 s, v=0 cm/s. Jest to prosty, wycinkowy model wykresu bez przerywania lub przewijania osi czasu i bez żadnego związku z rzeczywistym przepływem krwi.
+
+Punkt T=(240,80) we współrzędnych całego obrazu ma przesunięcie (20,−10) względem punktu odniesienia (220,90). Dlatego t(T)=0,4 s, v(T)=20 cm/s. Punkt U=(260,100) ma przesunięcie (40,10), zatem t(U)=0,8 s i v(U)=−20 cm/s.
+
+Różnica czasu to +0,4 s, a różnica wartości pionowej −40 cm/s. Ujemny przyrost pionowy pozwala zachować orientację modelowej osi fizycznej. Nie obliczamy długości odcinka T–U w centymetrach, gdyż obie osie mają różne wymiary fizyczne. Nie wolno też przenieść skali R1, mimo że punkty R1 i R2 znajdują się w tym samym pliku lub na jednym papierze.
+
+| Odcinek | Różnica pikselowa | Wynik w osiach | Czy jest odległością przestrzenną? |
+|---|---|---|---|
+| P–Q w R1 | 20,10 | 0,8 cm; 0,8 cm | tak, w założeniach modelu |
+| T–U w R2 | 20,20 | 0,4 s; −40 cm/s | nie |
+| Q–T między obszarami | 85,−5 | brak wspólnej przestrzennej skali | nie ustalono |
+
+Trzeci odcinek jest istotnym testem rozumienia. Położenie punktów w cyfrowej ramce nie zapewnia istnienia jednego fizycznego układu przestrzennego dla obu regionów. Uczestnik powinien zachować brak zamiast wybierać z tabeli wygodny przelicznik.
+
+### 32.6. Obszary nakładające się: dwa różne aspekty kalibracji
+
+Standard opisuje przypadki, w których jeden prostokątny region zawiera inny region. W obrazie USG może to oznaczać np. współistnienie danych o echu tkanki i warstwy kolorowej. DICOM rozróżnia skalowanie współrzędnych od kalibracji wartości składowych piksela [19, sekcja C.8.5.5.1.3]. Priorytet, o którym mowa w Region Flags, dotyczy rozstrzygania składowych piksela w miejscu nakładania. Nie jest ogólną informacją, że jeden region stanowi ważniejszy anatomicznie lub biologicznie obiekt.
+
+Na papierze przyjmijmy obszar R3 zawierający się w R1. Jego skale przestrzenne są identyczne z R1 i oba opisują ten sam układ współrzędnych w założeniach modelu. R3 ma własny opis innego typu danych piksela. Zachowanie zgodności skal może pozwalać na taki sam rachunek odległości przestrzennej w obu regionach. Nie oznacza to, że wartość piksela danej warstwy ma ten sam sens co wartość piksela drugiej warstwy. W modelu nie interpretujemy barw jako oceny przepływu ani jako dowodu stanu hormonalnego. Gdy nie potwierdzono zgodności skal lub reguły nakładania, zapisujemy brak możliwości jednoznacznego odczytu.
+
+### 32.7. Mermaid z alternatywą tekstową
+
+```mermaid
+flowchart TD
+    A["Wskaż dwa punkty w papierowej ramce"] --> B["Sprawdź region i format danych"]
+    B --> C{"Jeden zgodny układ fizyczny?"}
+    C -->|Nie| D["Nie łącz różnych jednostek"]
+    C -->|Nie wiadomo| E["Nazwij brak metadanych"]
+    C -->|Tak| F["Sprawdź osobno skalę X i Y"]
+    F --> G["Oblicz przesunięcia w odpowiednich jednostkach"]
+    G --> H["Długość tylko gdy obie osie są zgodnie przestrzenne"]
+    D --> I["Przekaż ograniczenie bez oceny klinicznej"]
+    E --> I
+    H --> I
+```
+
+**Tekst równoważny:** wskaż punkty, rozpoznaj region i rodzaj danych. Gdy brak wspólnego układu, nie obliczaj długości. Sprawdź jednostki i skale kierunków osobno, oblicz te przesunięcia, które mają znaczenie fizyczne. Długość rozpatruj tylko przy zgodnej geometrii przestrzennej. Zapisz warunki oraz ograniczenia bez interpretacji klinicznej.
+
+### 32.8. 📝 Pracownia
+
+Potrzebne są papierowe siatki, tabele, ołówek i kalkulator. Oznaczenia R1–R3 i osie zapisujemy tekstowo, nie tylko kolorem. Czas: 10 minut pojęcia, 25 minut R1, 15 minut R2/R3, 30 minut zadania, 15 minut sprawdzenie, 5 minut informacja zwrotna.
+
+1. Region S zaczyna się w całym obrazie w (50,20). Punkt odniesienia lokalny (5,10) ma fizyczne wartości (0,2 cm, 0,4 cm). Skale X=0,1 cm/piksel, Y=0,2 cm/piksel. Oblicz fizyczne współrzędne punktu (65,40) oraz jego odległość od odniesienia. Założenie: prostokątny model i punkt wewnątrz S.
+2. Dwa punkty w tym samym przestrzennym regionie różnią się o (30,10) pikseli. Skale wynoszą 0,02 i 0,06 cm/piksel. Oblicz obie składowe i długość. Czy są potrzebne absolutne wartości odniesienia?
+3. Obszar W ma X w sekundach, Y w cm/s, skale +0,01 s/piksel i −3 cm/s/piksel. Punkty różnią się o (+50,−4) piksele. Oblicz poprawne zmiany i odrzuć jednostkę nieuprawnioną.
+4. Papierowy region U nie ma opisanej jednostki Y; w regionie V na tym samym papierze jest cm/piksel. Fikcyjna notatka brzmi „przyjęto skalę V dla U”. Popraw tę notatkę, wskazując brak i właściwego adresata pytania. Nie obliczaj długości.
+5. R1 i R3 są przestrzennie zgodne, lecz R3 opisuje oddzielną składową wartości piksela. Czy odczyt zgodnego odstępu pozwala interpretować znaczenie koloru? Przygotuj krótkie wyjaśnienie i wskaż, dlaczego nie wolno wnioskować o zmianie czynności hormonalnej.
+
+### 32.9. ✅ Klucz i rubryka 12 pkt
+
+1. Punkt odniesienia w całym obrazie (55,30). Przesunięcie (10,10) daje fizyczne składowe (1,0 cm,2,0 cm). Współrzędne (1,2 cm,2,4 cm), długość od odniesienia √5≈2,24 cm.
+2. Składowe 0,6 cm oraz 0,6 cm; długość √0,72≈0,85 cm. Przy potwierdzonej wspólnej skali i geometrii nie potrzeba absolutnych wartości odniesienia do samej różnicy.
+3. Zmiana czasu +0,5 s; zmiana wartości pionowej +12 cm/s. Nie obliczaj przestrzennej długości z osi różnych wymiarów.
+4. Nie potwierdzono jednostki Y dla U ani zgodności obu obszarów. Potrzebny jest pełny zapis lub weryfikacja przez odpowiednio przygotowany personel; nie przenosimy skali V na podstawie wspólnego ekranu.
+5. Przestrzenna zgodność nie dowodzi zgodnego znaczenia składowych piksela. Interpretacja wartości, przepływu i funkcji wymaga odrębnych informacji. Uczestnik nie klasyfikuje prawdziwego obrazu.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Lokalny układ | poprawne przesunięcia | drobna pomyłka | użycie całego obrazu jako początku |
+| Skale kierunkowe | poprawny rachunek | jeden błąd | jedna skala bez podstawy |
+| Jednostki | zachowuje znaczenie i znak | częściowa odpowiedź | łączy czas i odległość |
+| Braki | nie przenosi danych | niepełna notatka | domniemana skala |
+| Warstwy | rozróżnia geometrię i wartości | niejasna odpowiedź | utożsamia |
+| Granice | bez klinicznych wniosków | niepełne ograniczenie | diagnoza z modelu |
+
+### 32.10. 🌐 Źródła i materiały uzupełniające
+
+Sprawdzenie publicznego dokumentu lub opisu 25.12.2026. Multimedia wskazane na podstawie metadanych, bez odtwarzania i kopiowania. Nie stanowią instrukcji samodzielnego wykonywania USG.
+
+19. [DICOM PS3.3 2026c — C.8.5.5 US Region Calibration Module](https://dicom.nema.org/medical/dicom/2026c/output/chtml/part03/sect_C.8.5.5.html), EN; części 1.14–1.17 i 1.3 o współrzędnych, jednostkach i priorytecie.
+20. [AIUM Practice Parameters — Documentation](https://www.aium.org/resources/practice-parameters/documentation), EN, USA; kontekst jakości dokumentacji.
+21. [AIUM Official Statement — Supervision and Interpretation](https://www.aium.org/resources/official-statements/view/supervision-and-interpretation-of-ultrasound-examinations), EN, USA, 2026; odpowiedzialność uprawnionego personelu.
+22. [Portal onkologiczny Pacjent.gov.pl — diagnostyka tarczycy](https://onkologia.pacjent.gov.pl/pl/kompendium-chorob-nowotworowych/tarczyca/diagnostyka), PL, 2025; kontekst roli obrazowania.
+23. [Motol — klinika metod obrazowania](https://www.fnmotol.cz/kliniky-a-ambulance/klinika-zobrazovacich-metod-2-lf-uk-fn-motol/), CS; przykład zakresu specjalistycznej pracy.
+24. [OÚSA Bratislava — pracownia świadczeń zdrowotnych](https://www.ousa.sk/ambulancia/pracovna-zdravotna-sluzba-medicinska-cast/), SK; przykład informacji instytucjonalnej o USG różnych narządów.
+25. [WHO — EB156(17), Strengthening medical imaging capacity](https://apps.who.int/gb/ebwha/pdf_files/EB156/B156_%2817%29-ru.pdf), RU, 2025; znaczenie kwalifikowanego personelu i jakości w obrazowaniu.
+26. [National Health Commission — materiał o diagnostyce tarczycy](https://www.nhc.gov.cn/cms-search/downFiles/c19a52f5afca4b4a84d92f140fece9c7.pdf), ZH, 2022, s. 7; przykład zakresu cech opisu obrazu. Historyczny materiał porównawczy, nie stosować progów z niego.
+27. [Healthdirect Australia — Ultrasound](https://www.healthdirect.gov.au/procedures/diagnostic-tests-and-scans/ultrasound), EN, Australia; materiał dla pacjentów.
+28. [AIUMultrasound — oficjalny kanał edukacyjny, YouTube](https://www.youtube.com/channel/UCo3UtzsLpCJZjiVjiKcoMsQ), EN; [seminarium o USG szyi](https://www.youtube.com/watch?v=WoHz6w-_jz8), 2018. Uczestnik identyfikuje odbiorcę materiału, nie odtwarza procedur. Tekstową alternatywą jest [20].
+
+**Słownik:** lokalne współrzędne — położenie liczone od narożnika regionu; punkt odniesienia — punkt wiążący układ pikselowy z przypisanymi wartościami; przyrost — wartość fizyczna odpowiadająca krokowi w kierunku osi; jednostka fizyczna — określenie rodzaju wielkości; składowa piksela — wyodrębniona informacja kodowana w wartości piksela; format przestrzenny — rodzaj organizacji danych w regionie.
+
+**Status:** pracownia do recenzji klinicznej i dydaktycznej; brak importu Moodle. Nie służy do użycia w rzeczywistych pomiarach.
