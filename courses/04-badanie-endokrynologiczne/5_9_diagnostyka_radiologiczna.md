@@ -449,6 +449,123 @@ Metoda Tannera–Whitehouse’a (TW) ocenia dojrzewanie wybranych kości ręki i
 
 Zaletą jest bardziej szczegółowa ocena poszczególnych kości, wadą – większa czasochłonność i konieczność znajomości kryteriów oceny. Nie należy bezrefleksyjnie mieszać wyników uzyskanych różnymi wersjami atlasów lub algorytmów.
 
+
+#### 9.3.1. 🧩 Pracownia porównywania wieku kostnego: metoda, czas obserwacji i niepewność
+
+**Czas pracy: 90 minut.** Materiały: papier, kalkulator, fikcyjne raporty zamieszczone poniżej. Nie wykonujemy radiogramów, nie korzystamy z dokumentacji dzieci, nie stosujemy atlasów chronionych prawem autorskim ani nie oceniamy ręki uczestników. Warsztat służy wyłącznie czytaniu hipotetycznych opisów przygotowanych przez radiologa. Nie daje uprawnień do opisywania badań i nie jest instrukcją diagnostyczną.
+
+Po zakończeniu zajęć uczestnik wyjaśni, dlaczego wiek kostny opisuje dojrzałość szkieletu, a nie datę urodzenia; odróżni metodę atlasową od punktowej; zamieni lata i miesiące na wspólną jednostkę; poprawnie obliczy różnicę między wiekiem kostnym a metrykalnym; odróżni dysproporcję widoczną w jednym raporcie od zmiany w czasie; przygotuje bezpieczne streszczenie dwóch opisów, zachowując informacje o metodzie oraz jej ograniczeniach.
+
+**1. Co mierzymy w ocenie wieku kostnego?**
+
+W okresie wzrastania kość zmienia swoją budowę na wielu poziomach. W obrazowaniu widoczne są między innymi jądra kostnienia, ich zarys i relacje z sąsiednimi strukturami, oraz etapy dojrzewania okolicy nasad i chrząstek wzrostowych. Ocena dojrzałości szkieletowej wykorzystuje wzorce statystyczne pochodzące z populacji referencyjnej. Zmiany obrazu nie następują w każdym miejscu jednocześnie, dlatego zwrot „wiek kostny” opisuje oszacowanie na określonej skali, nie pomiar jednolitego zegara biologicznego.
+
+Wiek metrykalny odnosi się do czasu od daty urodzenia do określonego zdarzenia. W tym warsztacie zdarzeniem jest dzień wykonania analizowanego obrazu, nie dzień podpisania sprawozdania. Różnica może być niewielka albo znaczna, jeśli opis sporządzono później. Odróżnienie tych dat ma znaczenie zwłaszcza w dokumentacji dostarczonej z innej placówki lub uzupełnianej z opóźnieniem. Nie przesuwaj wieku kostnego na datę podpisania raportu: wynik odnosi się do obrazu z chwili jego wykonania.
+
+Wiek kostny nie jest miarą dojrzałości psychicznej, sprawności poznawczej, kompetencji społecznych ani prawnego statusu dziecka. Nie jest także samodzielnym testem funkcji konkretnego gruczołu. Związek między hormonami i dojrzewaniem szkieletu jest wieloczynnikowy; na obserwowaną dojrzałość wpływają także m.in. uwarunkowania rodzinne, odżywienie, choroby przewlekłe i przebieg dojrzewania. Pojedynczy wynik należy odnosić do pytania klinicznego i całokształtu danych.
+
+Pediatric Endocrine Society podkreśla rolę przebiegu wzrastania w czasie, wcześniejszych pomiarów i dokumentacji obrazowej, jeśli badanie wykonano ze wskazań. Sam fakt, że dostępna jest ocena wieku kostnego, nie zastępuje historii wzrastania. [PES: Child with Suspected Short Stature](https://pedsendo.org/clinical-resource/child-with-suspected-short-stature/).
+
+**2. Dwie szkoły pomiaru: podobny cel, nie identyczna liczba.**
+
+W metodzie Greulicha–Pyle'a (GP) radiolog ocenia cechy obrazu w odniesieniu do atlasu. W podejściu Tannera–Whitehouse'a (TW) ocenia wybrane elementy szkieletu i przyporządkowuje im stadia, z których powstaje wynik punktowy oraz jego odniesienie do dojrzałości lub wieku kostnego zgodnie z konkretną wersją systemu. W obu przypadkach wynik wyrażony w latach może sprawiać wrażenie bezpośrednio porównywalnego. Nie jest to jednak automatycznie uzasadnione. Za liczbą stoją inne reguły oceny, zestawy struktur i osadzenie w materiale referencyjnym.
+
+Metoda punktowa nie staje się automatycznie dokładniejsza dlatego, że zawiera więcej etapów. Jej szczegółowość dotyczy sposobu porządkowania informacji. Dokładność i użyteczność w danym celu zależą od zgodności ocen, dopasowania standardu do kontekstu i rzeczywistej walidacji. Metoda atlasowa nie jest zaś przez samą prostotę nieprofesjonalna. Każda ma określone zalety i ograniczenia, które trzeba znać.
+
+Przydatnym przykładem jest badanie porównawcze z Wielkiej Brytanii (1999), w którym zestawiono GP i TW2. Autorzy wykazali rozbieżności ocen uzyskiwanych w tych dwóch systemach oraz różną powtarzalność. To historyczny dowód, że nie należy zakładać zamienności. Nie stanowi on uzasadnienia do wyboru jednej metody dla każdego współczesnego przypadku, szczególnie że dostępne są inne wersje i narzędzia. [Badanie porównawcze GP i TW2](https://pubmed.ncbi.nlm.nih.gov/10490531/).
+
+Kolejny przykład pochodzi z chińskiej prowincji Zhejiang. W badaniu z 2022 r. porównano trzy podejścia do oceny wieku kostnego w próbie dzieci w wieku 3–6 lat. To, jak kształtowała się różnica w stosunku do wieku metrykalnego, zależało od metody, wieku i płci. Nie należy przenosić wyniku całej grupy na indywidualne dziecko ani traktować określonego pochodzenia jako gotowej poprawki arytmetycznej. Badanie uczy natomiast, że wzorce referencyjne i zakres walidacji mają znaczenie. [Porównanie trzech metod, Frontiers in Pediatrics 2022](https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2022.976565/full).
+
+**3. Wspólna jednostka czasu w dokumentacji.**
+
+W zadaniach zapisujemy pełne lata i miesiące bez części dnia. Dziesięć lat i sześć miesięcy to 126 miesięcy, czyli 10,5 roku, a nie 10,6 roku. Zapis 10,6 roku w systemie dziesiętnym oznacza dziesięć lat i około 7,2 miesiąca. Niejednoznaczny zapis „10.6” należy wyjaśnić: może być ułamkiem roku, formatem lat i miesięcy lub niepoprawnym skrótem. Nie zastępuj nieznanego formatu własnym domysłem.
+
+W modelu stosujemy trzy wielkości:
+
+- M – wiek metrykalny w miesiącach w dniu obrazu;
+- K – zgłoszony wiek kostny w miesiącach według określonej metody;
+- D = K − M – podpisana różnica dwóch wielkości w danym momencie.
+
+Ujemne D oznacza, że zapisany wiek kostny jest liczbowo mniejszy od metrykalnego. Dodatnie oznacza odwrotnie. D równe zero oznacza jedynie zgodność dwóch liczb przy podanej precyzji. Nie potwierdza „prawidłowego poziomu wszystkich hormonów”. Ponadto skala wieku kostnego może mieć większą niepewność niż sugeruje zapis w miesiącach. Porządkujemy liczby, ale nie dodajemy do raportu dokładności, której nie potwierdził autor opisu.
+
+Wynik D w dwóch punktach czasu nie powinien być porównywany jako zmiana biologiczna bez sprawdzenia, czy K opisano tą samą metodą i wersją, w odpowiednio porównywalnych warunkach i przy znanych ograniczeniach.
+
+**4. 📊 Model czterech raportów, w tym ponowny odczyt tego samego obrazu.**
+
+Przygotuj cztery kartki z tabeli. Dane są całkowicie wymyślone. Nie reprezentują konkretnego dziecka ani norm rozwojowych; nie należy kopiować ich do prawdziwej dokumentacji.
+
+| Raport | Identyfikator obrazu | Wiek metrykalny na dzień obrazu | Metoda podana w raporcie | Wiek kostny z opisu | Uwagi |
+| --- | --- | --- | --- | --- | --- |
+| A | SIM-01 | 10 lat 0 mies. | GP | 9 lat 0 mies. | opis końcowy |
+| B | SIM-02 | 10 lat 6 mies. | GP | 9 lat 3 mies. | opis końcowy; brak informacji o niepewności |
+| C | SIM-02 | 10 lat 6 mies. | TW3 | 9 lat 11 mies. | odrębna ocena tego samego obrazu |
+| D | SIM-03 | 11 lat 0 mies. | TW3 | 10 lat 1 mies. | opis końcowy |
+
+**Przykład rozwiązany krok po kroku.** A to M = 120 i K = 108, więc D = −12 miesięcy. B to M = 126 i K = 111, D = −15. C to M = 126 i K = 119, D = −7. D to M = 132 i K = 121, D = −11.
+
+A–B: minęło sześć miesięcy metrykalnych, a zapisany wiek kostny w tym samym systemie zmienił się o trzy miesiące. Różnica D zmieniła się z −12 do −15 miesięcy. Nie wiemy, czy zmiana przekracza niepewność metody i odczytu. Dlatego nie zlecaj na jej podstawie żadnego działania ani nie używaj zwrotu „potwierdzono patologiczne spowolnienie”.
+
+B–C: wartości K różnią się o osiem miesięcy, ale dotyczą jednego obrazu SIM-02. Między wykonaniem tych dwóch ocen nie upłynął czas rozwoju szkieletu widocznego na obrazie. Różnica jest rozbieżnością dwóch ocen, nie przyrostem wieku kostnego. Nie wolno obliczać tempa dojrzewania przez podzielenie ośmiu miesięcy przez czas wykonania opisu. Można zgłosić rozbieżność do wyjaśnienia przez specjalistę.
+
+C–D: wiek metrykalny wzrósł o sześć miesięcy, a K o dwa. Użyto tej samej wersji TW, ale podobnie jak poprzednio nie ma podstawy do przypisania różnicy konkretnemu zaburzeniu endokrynologicznemu. Nie ma informacji o powtarzalności i przebiegu wzrastania. Warto zauważyć, że „wiek kostny wzrósł o dwa miesiące” oznacza zmianę odnotowaną na skali, natomiast „opóźnienie zwiększyło się o cztery miesiące” opisuje różnicę względem upływu czasu kalendarzowego. Nie są to dwa sprzeczne stwierdzenia.
+
+**Jak sporządzić wykres modelowy?** Na osi poziomej zaznacz miesiące M: 120, 126 i 132. Na osi pionowej zaznacz K: 108, 111, 119, 121. Przy współrzędnej M=126 umieść dwa punkty, każdy oznaczony tekstem z nazwą metody. Nie łącz B z C jako chronologicznego przyrostu. Połącz A i B jednym rodzajem linii, C i D innym; oznacz legendę słowami, nie tylko kolorem. Jeśli diagram nie jest czytelny, użyj tabeli. Linia równości K = M służy wyłącznie jako odniesienie arytmetyczne, nie jako granica zdrowia i choroby. Warto zachować oryginalną precyzję raportów i dopisać komentarz o niepewności zamiast wyciągać z wykresu szacunkowe rozpoznanie.
+
+**5. 🤖 Automatyczny odczyt a wynik zatwierdzony.**
+
+Program komputerowy może identyfikować cechy obrazu i przypisać im ocenę według określonej metody. Wariant algorytmu, wersja oprogramowania i zgodność obrazu ze zwalidowanymi warunkami są elementami dokumentacji. Jeżeli narzędzie wyda „10,42 roku”, dodatkowe miejsca po przecinku nie dowodzą, że rzeczywista niepewność wynosi mniej niż miesiąc. Odczyt programu i końcowa ocena radiologiczna to odrębne etapy. Niezależnie od sposobu uzyskania liczby trzeba ustalić status opisu, a brak zatwierdzenia nie może zostać przekształcony w wynik ostateczny.
+
+Podczas pracy z fikcyjnymi raportami nigdy nie wysyłamy rzeczywistych zdjęć dzieci do publicznych narzędzi AI. W praktyce klinicznej zastosowanie systemu wymaga decyzji uprawnionego personelu, zgodności z regułami ochrony danych i odpowiedniej walidacji. Kurs nie obejmuje wykonywania obrazów ani samodzielnego przewidywania wzrostu dorosłego. Predykcja końcowego wzrostu jest innym zadaniem niż ustalenie aktualnej dojrzałości; wymaga odrębnej metody, odpowiedniego kontekstu i oceny niepewności.
+
+**6. 🔎 Schemat porządkowania dwóch opisów (nie algorytm kliniczny).**
+
+```mermaid
+flowchart TD
+ A["Dwa opisy wieku kostnego"] --> B["Sprawdź datę obrazu i wiek metrykalny"]
+ B --> C{"Ta sama metoda oraz wersja?"}
+ C -->|Nie lub nie wiadomo| D["Oznacz przerwę porównywalności"]
+ C -->|Tak| E["Policz różnicę w miesiącach"]
+ E --> F["Oddziel postęp szkieletu od czasu kalendarzowego"]
+ D --> G["Zachowaj oba wyniki i ograniczenia"]
+ F --> G
+ G --> H["Przekaż do specjalisty bez prognozy lub rozpoznania"]
+```
+
+Alternatywa tekstowa: sprawdź datę obrazu i wiek metrykalny dla każdego raportu. Jeśli metoda lub wersja różni się albo pozostaje nieznana, zaznacz przerwę w porównywalności. W przeciwnym razie oblicz różnice w miesiącach, odróżniając upływ czasu metrykalnego od zmiany zapisanej na skali szkieletu. Zachowaj oba wyniki, informacje o metodzie i ograniczenia, a dokumentację przekaż do specjalisty bez samodzielnej diagnozy lub prognozy.
+
+Przykład rzetelnej notatki w modelu: „Dwa raporty zestawiono z dnia obrazowania. Dla SIM-01 i SIM-02 w GP obserwowana różnica zapisanych ocen to 3 miesiące przy odstępie 6 miesięcy. Dla SIM-02 istnieją dwa odczyty GP i TW3, rozbieżne o 8 miesięcy. Nie tworzą dwóch kolejnych punktów rozwoju. Niepewność porównania nie została podana. Wyniki przekazano jako osobne oceny do konsultacji; brak podstaw do prognozy końcowego wzrostu na tym materiale”. Taka notatka wskazuje na fakty, nie tworzy diagnozy i jest zrozumiała także bez grafiki.
+
+**7. Samodzielne zadania (25 minut) oraz klucz.**
+
+1. Zapis „11 lat 9 miesięcy” przelicz na miesiące i ułamek dziesiętny roku. Co należałoby ustalić przy zapisie „11.9” bez jednostki?
+2. Raport E wykazuje M=144, K=132. Pół roku później raport F w tej samej metodzie podaje M=150, K=136. Policz D dla obu raportów, zmianę K i zmianę D. Dodaj ograniczenie.
+3. Dwa opisy tego samego zdjęcia sporządzono z odstępem tygodnia, ale jedną metodą GP, drugą TW3. Czy można wyliczyć tempo dojrzewania w tym tygodniu? Dlaczego?
+4. Raport podaje wynik programu „10,42 roku” bez informacji o wersji i statusie zatwierdzenia. Wskaż dwie informacje wymagające ustalenia oraz wyjaśnij, dlaczego wysoka liczba cyfr nie gwarantuje dokładności.
+5. Uczestnik napisał „wiek kostny niższy od metrykalnego o rok potwierdza niedobór hormonu wzrostu”. Popraw to zdanie i wskaż co najmniej dwa dodatkowe rodzaje informacji potrzebnych specjalistycznej ocenie.
+6. Wynik opublikowanej analizy populacji dzieci przedszkolnych pokazuje pewną przeciętną różnicę K–M. Czy możesz dodać ją do wyniku nastolatka o innej historii rozwoju jako gotową korektę? Uzasadnij.
+
+Klucz:
+1. 141 miesięcy = 11,75 roku. „11.9” jest niejednoznaczne; trzeba ustalić, czy oznacza lata dziesiętne, zapis lat i miesięcy, czy błąd.
+2. D wynosi −12 i −14 miesięcy, K wzrosło o 4 miesiące, D zmieniło się o −2. Nie wiadomo, czy różnice przekraczają niepewność oceny.
+3. Nie. Ten sam obraz odzwierciedla ten sam moment; rozbieżność dotyczy ocen, nie upływu czasu biologicznego.
+4. Ustalić wersję programu/metodę i status zatwierdzenia przez kompetentnego autora. Rozdzielczość zapisu nie jest miarą błędu metody.
+5. „Raport wskazuje różnicę w ocenionej dojrzałości kostnej względem wieku metrykalnego; jej przyczyna nie została ustalona”. Potrzebne m.in. historia wzrastania, kontekst dojrzewania, wywiad i dane kliniczne.
+6. Nie. Grupa odniesienia, wiek i metoda mogą być nieporównywalne; średnia różnica grupowa nie jest automatycznie indywidualnym przelicznikiem.
+
+**Rubryka (12 pkt):** po 2 punkty za każde zadanie. Pełny wynik wymaga prawidłowej arytmetyki i odpowiedniego uzasadnienia lub zastrzeżenia; 1 pkt za częściową poprawność. Odpowiedź stwierdzająca diagnozę, wnioskująca o statusie prawnym albo proponująca wykonanie RTG dla celów tego ćwiczenia wymaga poprawy: nie jest realizacją kompetencji szkoleniowej.
+
+**8. 📚 Źródła i materiały wieloregionalne (sprawdzenie 25.12.2026).**
+
+- USA, Pediatric Endocrine Society, 2020, angielski: [recenzowana wskazówka dotycząca skierowania do specjalisty przy zaburzeniach wzrastania](https://pedsendo.org/clinical-resource/child-with-suspected-short-stature/) i [materiał edukacyjny dla rodzin](https://pedsendo.org/patient-resource/short-stature/). Przeczytaj je pod kątem różnicy między oceną wzrastania w czasie a pojedynczym badaniem.
+- Wielka Brytania, Archives of Disease in Childhood (1999), angielski: [pierwotne badanie porównujące GP i TW2](https://pubmed.ncbi.nlm.nih.gov/10490531/). Interpretacja historyczna; nie jest aktualną instrukcją wyboru metody.
+- Chiny, Zhejiang (2022), angielski: [pierwotne badanie porównawcze GP, TW3 i RUS-CHN](https://www.frontiersin.org/journals/pediatrics/articles/10.3389/fped.2022.976565/full). Zwróć uwagę na wiek uczestników i granice uogólniania. Dodatkowe regionalne źródło chińskojęzyczne: [porównanie trzech metod u dzieci tybetańskich (2021)](https://xhyxzz.pumch.cn/article/doi/10.12290/xhyxzz.20200259); nie używaj statystyki jako indywidualnego przelicznika.
+- Indie, International Centre for Theoretical Sciences, Pranay Goel (IISER Pune), 2023, angielski: [wykład wideo o automatyzacji oceny wieku kostnego](https://www.youtube.com/watch?v=J-IXI8A2gaE), [oficjalny program ICTS](https://www.icts.res.in/program/mlhd2023/talks). Materiał metodologiczny, nie kliniczne zalecenie. Użyj do dyskusji, jakie dane i oceny ekspertów potrzebne są do walidacji modelu. Zweryfikowano opis i wpis organizatora; odtwarzanie oraz prawa do redystrybucji nie zostały potwierdzone. Nie kopiujemy nagrania ani zdjęć. W razie braku odtwarzania oprzyj odpowiedź na opisie programu.
+- Hiszpania, Revista Española de Endocrinología Pediátrica (2010), angielski: [Pediatric assessment of skeletal growth](https://www.endocrinologiapediatrica.org/modules.php?idarticulo=7&idlangart=EN&name=articulos). Dodatkowe historyczne źródło naukowo-dydaktyczne o podstawach skal dojrzałości. Nie jest współczesnym lokalnym protokołem klinicznym.
+
+Nie załączono niezweryfikowanych filmów w innych językach. Jeśli prowadzący wyszukuje regionalne materiały, sprawdza autorstwo, datę, rodzaj dowodu i zgodność z oficjalnymi źródłami; nie wykorzystuje obrazów dzieci z mediów społecznościowych do zajęć.
+
+**Wniosek końcowy:** Wiarygodność liczb dotyczących wieku kostnego zależy od metody i zakresu interpretacji. Ćwiczenie uczy zachowywać daty obrazów, jednostki, wersje metod, rozbieżności oraz granice wnioskowania. Nie zamienia opisu dojrzałości szkieletu w diagnozę, prognozę lub ocenę wieku prawnego.
+
 ### 9.4. Co oznacza opóźniony wiek kostny?
 
 Opóźnienie wieku kostnego może występować między innymi w:
