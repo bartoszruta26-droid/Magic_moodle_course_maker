@@ -2246,7 +2246,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.12. Charyzmat a władza kościelna
 - Plik: `38_12_charyzmat_a_wladza_koscielna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_12_charyzmat_a_wladza_koscielna.md)
 
 #### 38.13. Charyzmaty w Kościele Domowym
 - Plik: `38_13_charyzmaty_w_kosciele_domowym.md`
