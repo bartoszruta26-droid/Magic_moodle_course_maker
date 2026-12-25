@@ -4954,7 +4954,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 89.9. Ochrona autonomii członków rodziny
 - Plik: `89_09_ochrona_autonomii_czlonkow_rodziny.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (515 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](89_09_ochrona_autonomii_czlonkow_rodziny.md)
 
 #### 89.10. Porównanie norm wewnętrznych i prawa kanonicznego
 - Plik: `89_10_porownanie_norm_wewnetrznych_i_prawa_kanonicznego.md`
