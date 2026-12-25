@@ -1,0 +1,71 @@
+::NAT_119_1_01_wybor::Czy zgoda na wariant aktywności dowodzi jej wykonania? {
+=Nie, to odrębne informacje#Zgoda dotyczy decyzji
+~Tak, zawsze#Nie potwierdza wykonania
+~Tak, jeśli osoba jest spokojna#Odczucie nie dowodzi wykonania
+}
+
+::NAT_119_1_02_wspolne::Czy zgłoszona korzyść i niepożądane doświadczenie mogą wystąpić w jednej karcie? {
+=Tak#Kategorie nie są rozłączne
+~Nie#Oba zgłoszenia mogą współwystępować
+~Tylko gdy zapis jest błędny#Nie jest to warunek współwystępowania
+}
+
+::NAT_119_1_03_tylkoK::18 kart z K i 5 z oboma. Ile kart tylko z K? {
+=13#Odejmujemy część wspólną
+~18#Obejmuje obie kategorie
+~23#To suma zamiast odjęcia
+}
+
+::NAT_119_1_04_tylkoN::8 kart z N i 5 z oboma. Ile tylko z N? {
+=3#Odejmujemy pięć od ośmiu
+~8#Obejmuje część wspólną
+~13#Nie należy dodawać części wspólnej
+}
+
+::NAT_119_1_05_suma::18 kart z K, 8 z N, 5 z oboma. Ile z co najmniej jedną kategorią? {
+=21#Dodajemy 18 i 8, odejmujemy 5
+~26#Podwójnie policzono część wspólną
+~5#To tylko część wspólna
+}
+
+::NAT_119_1_06_udzial::18 dodatnich z 30 odpowiedzi. Jaki udział wśród odpowiedzi? {
+=60 procent#Dzielimy 18 przez 30
+~45 procent#To udział w całym zbiorze 40 kart
+~75 procent#To pokrycie odpowiedzi przy 40 kartach
+}
+
+::NAT_119_1_07_brak::Czy brak odpowiedzi o N jest potwierdzonym brakiem niepożądanego doświadczenia? {
+=Nie#Status jest nieustalony
+~Tak#Nie otrzymano informacji
+~Tak, jeśli inne pole jest dodatnie#Inne pole nie rozstrzyga statusu N
+}
+
+::NAT_119_1_08_granice::Cztery potwierdzone N, szesnaście ujemnych i dwadzieścia nieznanych kart. Jakie granice liczby N? {
+=4 do 24#Nieznane mogą być dodatnie albo ujemne
+~0 do 40#Pominięto znane wartości
+~20 do 24#Nieznane nie muszą być dodatnie
+}
+
+::NAT_119_1_09_dowod::Co potwierdza deklaracja spokoju po wydarzeniu? {
+=Subiektywnie zgłoszone odczucie#Nie rozstrzyga efektu klinicznego
+~Wyleczenie zaburzeń hormonalnych#Nie badano hormonów
+~Możliwość odstawienia leków#To nie wynika z deklaracji
+}
+
+::NAT_119_1_10_tradycja::Czy ważna dla osoby tradycja sama dowodzi skuteczności klinicznej? {
+=Nie#Znaczenie osobiste i dowód kliniczny są odrębne
+~Tak, zawsze#Nie jest wystarczającym dowodem
+~Tak, jeśli jest dawna#Wiek tradycji nie rozstrzyga skuteczności
+}
+
+::NAT_119_1_11_odmowa::Osoba wybiera świecką informację i nie chce praktyk religijnych. Co robisz? {
+=Szanujesz wybór#Nie uzależniamy dostępu od przekonań
+~Zmniejszasz dostęp do informacji#Byłaby to nieuzasadniona presja
+~Wymagasz uzasadnienia odmowy#Osoba nie musi ujawniać powodów
+}
+
+::NAT_119_1_12_pilnosc::Bezpośrednie zagrożenie życia w fikcyjnym scenariuszu. Co ma pierwszeństwo? {
+=Właściwa pomoc ratunkowa#Nie opóźnia się pilnej pomocy
+~Sesja relaksacji#Nie zastępuje odpowiedniej pomocy
+~Zakończenie arkusza#Dokumentacja nie ma pierwszeństwa
+}
