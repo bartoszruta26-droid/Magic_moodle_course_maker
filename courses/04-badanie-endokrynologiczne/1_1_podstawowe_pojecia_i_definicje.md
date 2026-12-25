@@ -826,3 +826,142 @@ Poniższe pozycje stanowią punkt wyjścia do pogłębiania wiedzy. W praktyce k
 ## 22. Kluczowe przesłanie
 
 Rzetelna endokrynologia zaczyna się od precyzyjnych pojęć. Hormon nie działa w oderwaniu od receptora, narządu docelowego, mechanizmu regulacji i całego organizmu. Wynik laboratoryjny nie zastępuje pacjenta, a terminologia nie może zastępować rozumowania klinicznego. Właściwe rozumienie podstawowych definicji stanowi fundament bezpiecznego badania, dobrej komunikacji i odpowiedzialnej współpracy między zawodami medycznymi.
+
+
+## 23. 🧩 Pracownia receptorów: przyłączenie ligandu nie jest równoznaczne z uruchomieniem sygnału
+
+**Czas pracy: 50–65 minut.** Materiał łączy podstawy teorii receptorów z ćwiczeniem rachunkowym, symulacją za pomocą papierowych kart i krytyczną interpretacją obserwacji. Rozwijamy pojęcia powinowactwa i odpowiedzi receptora omówione w rozdziale 1.1. Nie używamy rzeczywistych leków, preparatów, dawek ani danych pacjentów. Wszystkie podane liczby są wymyślone na potrzeby nauczania; nie są wartościami laboratoryjnymi, klinicznymi ani zaleceniami terapeutycznymi.
+
+### 23.1. 🎯 Cele kształcenia
+
+Po zakończeniu pracowni uczestnik powinien potrafić:
+
+- wyjaśnić własnymi słowami różnicę między zaobserwowanym związaniem ligandu, powinowactwem i skutecznością w wywoływaniu określonej odpowiedzi;
+- rozróżnić pełnego agonistę, częściowego agonistę i neutralnego antagonistę względem tego samego receptora i tego samego mierzonego efektu;
+- policzyć zajętość miejsc receptorowych i wynik umownego wskaźnika odpowiedzi, wskazując ich odrębne jednostki i mianowniki;
+- zbudować dwie konfiguracje o identycznej zajętości i różnej odpowiedzi oraz dwie konfiguracje o różnej zajętości i identycznej odpowiedzi;
+- wytłumaczyć, dlaczego mniejsza odpowiedź w obecności częściowego agonisty nie oznacza, że każdy częściowy agonista jest po prostu antagonistą;
+- wyznaczyć granice wnioskowania: czego nie da się ustalić na podstawie pojedynczego pomiaru zajętości, a czego na podstawie samego wskaźnika sygnałowego.
+
+### 23.2. 📚 Fundament teoretyczny: trzy pytania zamiast jednego
+
+Układ hormonalny przekazuje informacje o stanie organizmu przez cząsteczki sygnałowe. Komórka, która posiada odpowiedni receptor i sprawny aparat przekazywania sygnału, może odpowiedzieć na obecność cząsteczki w otoczeniu. Ligandem nazywamy w tym kontekście cząsteczkę zdolną do interakcji z receptorem. Samo wykrycie, że cząsteczka przyłączyła się do receptora, nie odpowiada jeszcze na pytanie o kierunek, wielkość albo czas trwania odpowiedzi komórki.
+
+Na potrzeby dalszej pracy należy oddzielić trzy poziomy opisu:
+
+1. **Wiązanie:** jaki ułamek dostępnych miejsc receptorowych jest w określonym stanie związany z rozpatrywanym ligandem? Jest to opis stanu układu w warunkach pomiaru. Nie mówi sam w sobie, z jakiego powodu osiągnięto taki odsetek.
+2. **Powinowactwo:** jak ligand wiąże się z danym receptorem w określonych warunkach równowagi? W prostym modelu odwracalnego wiązania jeden do jednego mniejsza wartość stałej dysocjacji Kd oznacza większe powinowactwo. Porównanie ma sens przy zachowaniu tego samego modelu i porównywalnych warunków.
+3. **Skuteczność w wywoływaniu efektu:** jaki zakres odpowiedzi można osiągnąć dzięki działaniu ligandu w zdefiniowanym układzie biologicznym? Miarą efektu może być na przykład sygnał wewnątrzkomórkowy. Nie należy utożsamiać tego pojęcia ze skutecznością leczenia pacjenta.
+
+Przy receptorze stan związania i stan funkcjonalny nie muszą odpowiadać sobie jeden do jednego. Ligandy mogą w różnym stopniu sprzyjać konformacjom związanym z aktywacją. Istnieją również układy, w których sygnał jest możliwy przy braku ligandu, a także układy o silnym wzmocnieniu sygnału. Dlatego nie wolno wnioskować, że dwukrotnie większa zajętość receptorów zawsze oznacza dwukrotnie większy efekt. Program tej pracowni świadomie upraszcza te zależności.
+
+| Pojęcie | Pytanie kontrolne | Czego z samego pojęcia nie wolno wyprowadzić? |
+| --- | --- | --- |
+| Zajętość | Ile miejsc jest zajętych? | Jaki ligand musi dać maksymalny efekt? |
+| Powinowactwo | Jaka jest charakterystyka wiązania w określonym modelu? | Czy ligand będzie pełnym agonistą? |
+| Odpowiedź | Jaki efekt zaobserwowano w danych warunkach? | Ile dokładnie receptorów jest zajętych? |
+| Skuteczność | Jaką odpowiedź osiąga ligand w określonym układzie? | Czy będzie klinicznie korzystny i bezpieczny? |
+
+W typowym porównaniu **pełny agonista** jest ligandem mogącym wywołać maksymalną odpowiedź danego układu dla zdefiniowanego efektu. **Częściowy agonista** wywołuje odpowiedź, ale po osiągnięciu własnego maksymalnego efektu nie osiąga maksymalnej odpowiedzi porównywanego pełnego agonisty w tym samym układzie. **Neutralny antagonista** wiąże receptor, nie wywołując samodzielnie zmiany podstawowej aktywności tego receptora, ale może ograniczać działanie agonisty. Nie należy utożsamiać neutralnego antagonisty z odwrotnym agonistą, który w układzie z aktywnością konstytutywną może obniżyć tę aktywność. Definicje i rozróżnienia można sprawdzić w glosariuszu IUPHAR [1].
+
+Pojęcia te są względne wobec konkretnego receptora, szlaku i pomiaru. Ligand oceniony jako częściowy agonista względem jednego efektu nie musi zachowywać takiego samego profilu w każdym innym układzie. Również duża liczba receptorów albo silne wzmocnienie sygnału może sprawić, że maksymalny obserwowany efekt pojawi się przed pełną zajętością miejsc. Zawsze najpierw ustalamy, jakie warunki i jakie wielkości porównujemy.
+
+### 23.3. 🔬 Pracownia papierowa: jedno miejsce, jeden znacznik
+
+Przygotuj kartkę z dwudziestoma ponumerowanymi polami, ołówek oraz papierowe znaczniki z symbolami X, Y i Z. Można wykonać wszystko wyłącznie na papierze, bez wycinania. Nie jest potrzebna aparatura medyczna. Litery nie oznaczają żadnych istniejących substancji ani nazw hormonów. W modelu każde pole to jedno dostępne miejsce receptorowe, a znak w polu oznacza związanie ligandu. W pojedynczym polu może znaleźć się najwyżej jeden znak.
+
+Przyjmijmy następujące **sztuczne zasady punktacji**:
+
+- X, pełny agonista modelowy: dwa punkty sygnału w zajętym polu;
+- Y, częściowy agonista modelowy: jeden punkt sygnału w zajętym polu;
+- Z, neutralny antagonista modelowy: zero punktów sygnału, choć zajmuje pole;
+- pole puste: zero punktów sygnału powyżej umownego poziomu podstawowego.
+
+Nie przypisujemy znacznikom żadnej konkretnej stałej wiązania. Rozkład na planszy jest podany z góry jako obserwacja, a nie obliczany z ilości dodanej substancji. To ważne: w prawdziwym układzie o zajętości decydują m.in. stężenia wolnych ligandów, powinowactwo, konkurencja, dostępność receptora i warunki doświadczenia.
+
+**Wielkość pierwsza:** zajętość wszystkich miejsc to sto procent pomnożone przez liczbę zajętych miejsc i podzielone przez 20.
+
+**Wielkość druga:** wynik sygnałowy modelu to dwa razy liczba znaczników X, plus liczba znaczników Y, plus zero razy liczba znaczników Z. Wynik zapisujemy w punktach umownych, nie w procentach zajętości. Jeżeli dodatkowo chcemy wyrazić odsetek maksymalnej odpowiedzi modelu, mianownikiem jest 40 punktów, gdy wszystkie 20 pól zajmuje X.
+
+```mermaid
+flowchart TD
+A["Ligand napotyka receptor"] --> B{"Czy jest związany?"}
+B -->|Nie| C["Zajętość: 0 w tym miejscu"]
+B -->|Tak| D{"Jaki wpływ na sygnał w modelu?"}
+D -->|X| E["Pełny agonista: 2 pkt"]
+D -->|Y| F["Częściowy agonista: 1 pkt"]
+D -->|Z| G["Neutralny antagonista: 0 pkt"]
+E --> H["Zsumuj odpowiedź"]
+F --> H
+G --> H
+C --> H
+H --> I["Osobno zapisz zajętość i sygnał"]
+```
+
+**Opis tekstowy diagramu:** najpierw ustalamy stan związania. Jeżeli pole nie zawiera ligandu, nie zwiększa zajętości ani sygnału ponad przyjętą wartość podstawową. Pole zajęte przez X wnosi dwa punkty, przez Y jeden, przez Z zero. Sumujemy zajęte miejsca niezależnie od sumowania punktów. Ostatecznie zapisujemy dwa wyniki. Symbole i ich opisy pozwalają odczytać schemat bez rozpoznawania kolorów.
+
+### 23.4. 📝 Przykład rozwiązany krok po kroku
+
+Prowadzący przygotował sześć konfiguracji papierowych. W poniższej tabeli zapisano liczbę pól każdego typu. Wszystkie pola zostały policzone, włącznie z pustymi; nie ma brakujących danych. Pierwsze trzy układy mają tę samą zajętość, kolejne pozwalają porównać konfiguracje o pełnej zajętości.
+
+| Układ | X | Y | Z | Puste pola | Zajętość | Sygnał w punktach | Sygnał względem maksimum modelu |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A | 10 | 0 | 0 | 10 | 50% | 20 | 50% |
+| B | 0 | 10 | 0 | 10 | 50% | 10 | 25% |
+| C | 0 | 0 | 10 | 10 | 50% | 0 | 0% |
+| D | 20 | 0 | 0 | 0 | 100% | 40 | 100% |
+| E | 0 | 20 | 0 | 0 | 100% | 20 | 50% |
+| F | 10 | 0 | 10 | 0 | 100% | 20 | 50% |
+
+Obliczmy układ B. Zajętych jest dziesięć pól z dwudziestu. Zajętość wynosi 10/20 × 100% = 50%. Każde pole z Y odpowiada jednemu punktowi, więc sygnał wynosi 10 punktów, czyli 10/40 × 100% = 25% maksimum tego modelu. Liczby 50% i 25% odnoszą się do innych mianowników.
+
+Układy A, B i C pokazują, że to samo 50% zajętości może w modelu odpowiadać trzem różnym sygnałom. W układzie C miejsce jest zajęte przez ligand, ale nie powoduje on wzrostu przyjętego wskaźnika. W układach D, E i F zajętość jest zawsze pełna. D osiąga maksymalną odpowiedź papierową, E osiąga wynik mniejszy, a F ma taki sam sygnał jak E pomimo innego składu związanych ligandów. Natomiast A i E mają różną zajętość przy jednakowej odpowiedzi.
+
+Wyobraźmy sobie następnie zmianę konfiguracji D w F. Dziesięć znaczników X zostaje zastąpionych przez Z, każde miejsce nadal jest zajęte. Zajętość zmienia się o zero punktów procentowych, podczas gdy sygnał zmniejsza się o 20 punktów umownych. Tak pokazujemy konsekwencję konkurencji o miejsce w tym uproszczonym modelu. Nie symulujemy dynamiki wypierania ani warunków osiągania równowagi. Nie znamy stężeń, więc nie możemy ustalić, ile substancji byłoby potrzebne do zmiany konfiguracji.
+
+Analogicznie zastąpienie dziesięciu X dziesięcioma Y pozostawiłoby 100% zajętości, ale obniżyłoby sygnał do 30 punktów. Częściowy agonista w tej konfiguracji nadal aktywuje receptor, a jednocześnie całkowity modelowy efekt jest mniejszy niż w konfiguracji wypełnionej agonistą pełnym. Gdy zaczynamy natomiast od planszy pustej, położenie tych samych dziesięciu Y zwiększa sygnał z zera do dziesięciu punktów. Ocena zmiany zależy od stanu wyjściowego.
+
+### 23.5. 🧠 Ćwiczenia samodzielne
+
+Zapisz odpowiedzi przed przeczytaniem klucza. Możesz wykonać pracę samodzielnie, a następnie porównać wynik z drugą osobą, prosząc ją o wyjaśnienie sposobu rachunku, nie tylko o podanie liczby.
+
+**Zadanie 1. Mieszanina.** Umieść na planszy 7 znaczników X, 6 Y i 3 Z. Oblicz liczbę pustych miejsc, zajętość, liczbę punktów sygnału i procent maksymalnego sygnału. Podaj mianownik obu procentów. Wyjaśnij, dlaczego ten sam zestaw danych prowadzi do różnych wartości procentowych.
+
+**Zadanie 2. Dwie odpowiedzi.** Zbuduj planszę, na której zajętość jest taka sama jak w zadaniu 1, ale odpowiedź jest mniejsza dokładnie o cztery punkty. Podaj jedną możliwą konfigurację i sprawdź, czy liczba pól jest zachowana. Opisz, które znaki zmieniłeś.
+
+**Zadanie 3. Odwrotne wnioskowanie.** Z urządzenia szkoleniowego pochodzą tylko dwie wiadomości: zajętość wynosi 100%, sygnał wynosi 20 punktów. Wyznacz dwa różne możliwe składy znaczników. Czy z tych informacji wynika, że w badanym układzie znajdował się antagonistyczny ligand Z? Uzasadnij bez odwoływania się do nazw preparatów.
+
+**Zadanie 4. Ocena argumentu.** Dwoje uczestników omawia układy A i B. Pierwsza osoba mówi: „X ma na pewno większe powinowactwo, bo wynik wynosi 20, a dla Y tylko 10 punktów”. Druga osoba mówi: „Obie substancje wiążą dokładnie dziesięć miejsc, więc ich powinowactwa są identyczne”. Wyjaśnij błąd w obu wypowiedziach. Wymień przynajmniej dwie informacje, których zabrakło do rzetelnej charakterystyki wiązania.
+
+**Zadanie 5. Granice modelu.** Prowadzący stwierdza, że 12 zajętych miejsc przez X wystarcza do osiągnięcia maksymalnego mierzonego efektu w rzeczywistym, odmiennym układzie badawczym. Czy jest to sprzeczne z tym, że na papierze 12 znaczników X daje 24 punkty z 40? W dwóch lub trzech zdaniach wyjaśnij, jak wzmocnienie sygnału może zmienić relację między zajętością a odpowiedzią.
+
+### 23.6. ✅ Klucz odpowiedzi i informacja zwrotna
+
+1. Cztery pola puste; 16/20 × 100% = 80% zajętości. Sygnał to 7 × 2 + 6 × 1 + 3 × 0 = 20 punktów. W odniesieniu do maksimum modelu: 20/40 × 100% = 50%. Pierwszy mianownik jest liczbą miejsc, drugi liczbą maksymalnych punktów.
+2. Przykładowe rozwiązanie: 5 X, 6 Y, 5 Z i 4 puste. Zajętość pozostaje 16/20, a wynik wynosi 10 + 6 = 16 punktów. Zmiana dwóch X na dwa Z zmniejszyła sygnał o cztery punkty bez zmiany zajętości. Istnieją inne poprawne rozwiązania; trzeba sprawdzić oba warunki.
+3. Możliwe są np. 20 Y albo 10 X i 10 Z. Obie konfiguracje zajmują 20 miejsc i dają 20 punktów. Obecność Z nie jest konieczna w pierwszej konfiguracji, więc z pomiaru nie można jej udowodnić.
+4. Pierwsza wypowiedź myli wynik sygnałowy z cechą wiązania. Druga myli obserwowaną zajętość z równowagową miarą powinowactwa. Potrzeba m.in. wolnych stężeń ligandów, warunków równowagi i krzywej wiązania w porównywalnym układzie. Papierowe dane nie zawierają żadnego pomiaru tych wielkości.
+5. Nie ma sprzeczności: reguły papierowe tworzą celowo liniowy model. W układzie biologicznym wewnątrzkomórkowa amplifikacja i inne ograniczenia odpowiedzi mogą prowadzić do maksymalnego mierzonego efektu przed zajęciem wszystkich receptorów. Nie wolno przenosić liczby dwanaście z jednego układu na inny.
+
+**Samoocena (10 punktów):** zadanie 1 – 2 pkt za rachunki i mianowniki; zadanie 2 – 2 pkt za konfigurację oraz kontrolę obu warunków; zadanie 3 – 2 pkt za kontrprzykłady i prawidłowe ograniczenie wnioskowania; zadanie 4 – 2 pkt za wskazanie obu błędów i wymaganych danych; zadanie 5 – 2 pkt za odróżnienie modelu od rzeczywistej relacji i wyjaśnienie mechanizmu wzmocnienia. Jeżeli błąd dotyczy rozumienia mianowników, wróć do A–F. Jeżeli dotyczy powinowactwa, wróć do trzech pytań w części 23.2. Punktacja pełni funkcję formacyjną, nie stanowi oceny kwalifikacji klinicznych.
+
+### 23.7. 🌍 Materiały uzupełniające – lektura i multimedia
+
+Źródła terminologiczne i dydaktyczne (odnośniki sprawdzone w wynikach wyszukiwania 25.12.2026):
+
+1. [IUPHAR Pharmacology Education Project – Glossary](https://pharmacologyeducation.org/glossary/) (angielski, międzynarodowy projekt towarzystwa farmakologicznego). Sprawdź hasła dotyczące agonistów, powinowactwa i odpowiedzi.
+2. [IUPHAR – Pharmacodynamics](https://pharmacologyeducation.org/pharmacodynamics/) (angielski). Materiał rozszerzający o różnicę między potencją a skutecznością i zależności między ligandem, receptorem oraz odpowiedzią.
+3. [Uniwersytet Jagielloński – Farmakokinetyka i farmakodynamika](https://apps.usos.uj.edu.pl/apps/f/TCQCbDKW/Farmakokinetyka_2023_Wyklad_I_II.pdf#page=12) (polski, slajdy wykładowe). Porównaj definicje agonisty i antagonisty; nie wykorzystuj części o leczeniu do samodzielnego doboru preparatów.
+4. [Uniwersytet Karola w Pradze – Molecular pharmacology](https://www.is.cuni.cz/studium/predmety/index.php?do=predmet&kod=MC250P43) (czeski, karta przedmiotu). Zidentyfikuj zakres nauczania dotyczący wiązania i szlaków sygnałowych. To program zajęć, nie pełny wykład.
+5. [Uniwersytet Komeńskiego w Bratysławie – Farmakológia 1, cvičenia](https://www.fpharm.uniba.sk/fileadmin/faf/Pracoviska-subory/KFT/LS_2023-2024/Farmakologia_1_cvicenia_LS_2024_final.pdf#page=2) (słowacki, plan ćwiczeń). Zwróć uwagę na odrębne pojęcia wiązania, efektu i krzywej odpowiedzi.
+6. [Rosyjski Narodowy Badawczy Uniwersytet Medyczny im. N.I. Pirogowa – Фармакодинамика](https://rsmu.ru/fileadmin/templates/DOC/Faculties/PF/Pharmacology/Farmakodinamika_2024.pdf#page=8) (rosyjski, podręcznik akademicki). Porównaj opis powinowactwa i aktywności wewnętrznej.
+7. [Guangxi University of Chinese Medicine – 药物效应动力学](https://www.gxtcmu.edu.cn/yxy/kstd/yljys/jxyhygl13/kcyjcylx/content_33811) (chiński, tekst wykładowy). Odszukaj rozróżnienie receptorów, agonistów, częściowych agonistów i antagonistów.
+8. [Boston University – Pharmacology Glossary](https://www.bumc.bu.edu/ppb/pharmacology-glossary/) (angielski, USA, glosariusz akademicki). Sprawdź pojęcia w innym systemie terminologicznym i porównaj je z [1].
+9. [IUPHAR – Content and links](https://pharmacologyeducation.org/content-and-links/) (angielski, katalog materiałów i kanałów multimedialnych). Projekt udostępnia także odnośniki do swoich treści na YouTube i SlideShare. Wybierz materiał o receptorach i porównaj jego opis z definicjami w [1].
+10. [Agonist and Antagonist – Pharmacodynamics, YouTube](https://www.youtube.com/watch?v=GX_1QKYZUwE) (materiał dydaktyczny związany z farmakologią). Odnośnik odnaleziono wraz z opisem materiału, filmu nie odtwarzano. To pomoc do porównania sposobu wizualizacji koncepcji, nie źródło rozstrzygające ani instrukcja leczenia.
+
+**Zadanie z edukacji medialnej:** wybierz dwie publikacje w różnych językach i zapisz ich instytucję, zakres oraz rozpoznane pojęcia. Następnie odszukaj w filmie lub slajdach stwierdzenie dotyczące receptorów i sprawdź, czy oddziela ono wiązanie i aktywację. Jeżeli materiał nie podaje warunków pomiaru, nie przypisuj mu wniosków o sile działania klinicznego. Oglądalność oraz zasięg materiału nie zastępują wiarygodnego źródła. Nie kopiuj ilustracji ani materiałów filmowych bez odpowiednich praw; powyższy schemat jest autorskim modelem pracowni.
+
+### 23.8. 💡 Wniosek praktyczny
+
+Przed interpretacją wykresu receptorowego albo opisu działania hormonu rozpoznaj, co naprawdę zmierzono: zajętość, charakterystykę wiązania czy odpowiedź. Ustal jednostkę, mianownik, warunki badania i porównywany efekt. Dopiero wtedy oceń, czy wniosek jest uzasadniony. Pozwala to odróżniać relacje fizjologiczne od uproszczonych metafor, a dane od przypuszczeń. To kompetencja przydatna w dalszej nauce endokrynologii, niezależnie od konkretnego szlaku hormonalnego.
