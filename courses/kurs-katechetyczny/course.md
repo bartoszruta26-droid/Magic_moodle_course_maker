@@ -2346,7 +2346,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.6. Powołanie do życia świeckiego i apostolstwa
 - Plik: `41_06_powolanie_do_zycia_swieckiego_i_apostolstwa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](41_06_powolanie_do_zycia_swieckiego_i_apostolstwa.md)
 
 #### 41.7. Powołanie do działalności dobroczynnej
 - Plik: `41_07_powolanie_do_dzialalnosci_dobroczynnej.md`
