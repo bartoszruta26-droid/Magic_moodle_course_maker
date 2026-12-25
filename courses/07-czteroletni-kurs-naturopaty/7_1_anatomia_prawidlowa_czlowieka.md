@@ -83,3 +83,108 @@ Rubryka oceny: po 0–4 punkty za orientację, terminologię, relacje przestrzen
 4. OpenStax. Anatomy and Physiology 2e. [Chapter 7 Review](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review).
 
 Źródła sprawdzono 24.12.2026. Diagram, karty i ćwiczenia autorskie. Nie dołączono cudzych atlasów ani preparatów; recenzja i próbny import Moodle pozostają otwarte.
+
+## 6. 🦴 Pracownia anatomii funkcjonalnej: mięsień, ścięgno, oś i warunek stabilizacji
+
+**Czas pracy: 100 minut.** Uzupełnienie pracowni II na poziomie anatomii prawidłowej, z powiązaniem do modułu 6 (tkanki) i 10 (biofizyka). Wszystkie doświadczenia wykonujemy na płaskiej kartce, papierowych modelach lub danych syntetycznych. Nie badamy siły innych osób, nie poruszamy czyimiś stawami, nie wykonujemy palpacji, rozciągania, masażu, ćwiczeń oporowych ani zabiegów. Nie posługujemy się prawdziwymi preparatami anatomicznymi ani obrazami pacjentów. Praca jest wprowadzeniem do pojęć, nie oceną stanu układu ruchu.
+
+### 6.1. 🎯 Cele i przygotowanie
+
+Uczestnik potrafi wskazać różnicę między częścią kurczliwą mięśnia, elementem przenoszącym napięcie i elementem stabilizującym połączenie kości. Rozróżnia nazwę przyczepu od informacji o tym, która część modelu rzeczywiście porusza się w konkretnej sytuacji. Rozpoznaje zmianę roli agonisty i antagonisty w zależności od zadania i potrafi obliczyć moment idealnie prostopadłej siły względem osi na fikcyjnym schemacie. Umie też wskazać informacje, których sam model nie zawiera.
+
+Przygotuj trzy kartki A4, dwa paski kartonu, nitkę lub długopisy do rysowania linii, niewielki bezpieczny papierowy łącznik i linijkę. Łącznik nie jest konieczny; wszystkie rachunki można zrobić na rysunku. Nie używaj naprężonych gum, sprężyn, ostrych narzędzi ani ciężarków. W modelu siły reprezentują opisane strzałki, nie rzeczywiste fizyczne obciążenia. Po ćwiczeniu sprawdź nazwy anatomiczne w źródłach FIPAT i podręczniku.
+
+### 6.2. 📖 Struktura a funkcja
+
+Mięsień szkieletowy składa się z włókien mięśniowych i tkanki łącznej organizującej ich układ. Włókna wytwarzają napięcie, które może być przekazywane poprzez elementy łącznotkankowe, w tym ścięgna. W wielu przypadkach ścięgno łączy mięsień z kością. Nie wszystkie mięśnie łączą się wyłącznie z kośćmi — przykładem są mięśnie mimiczne, które mogą mieć przyczepy związane ze skórą. Ścięgno nie wytwarza aktywnie napięcia w takim sensie, jak kurczące się włókna mięśniowe; odgrywa rolę w przekazywaniu siły i w mechanice układu mięśniowo-ścięgnistego. Więzadła w typowym połączeniu stawowym łączą między sobą elementy kostne i wspomagają stabilizację. Funkcja ta różni się od roli aktywnie kurczącego się mięśnia.
+
+Pojęcia te łatwo pomylić w uproszczonej ilustracji: ścięgno i więzadło bywają rysowane podobnym kolorem, a położenie obok stawu nie wystarcza do ustalenia ich typu. Przed nazwaniem struktury sprawdź, z czym jest połączona, przebieg, oznaczenie i źródło rysunku. Jeżeli na schemacie nie przedstawiono połączeń, poprawnym wynikiem może być „brak danych do identyfikacji”, nie przypadkowy wybór nazwy. W anatomii opis przestrzenny jest często warunkiem właściwego zrozumienia funkcji, ale nie wystarcza do rozpoznania patologii.
+
+| Termin | Typowy sens w ćwiczeniu | Co nie wynika z samej nazwy |
+|---|---|---|
+| Brzusiec / część kurczliwa | Obszar mięśnia zawierający włókna zdolne wytwarzać napięcie | Rzeczywista siła danej osoby |
+| Ścięgno | Element przekazujący napięcie między strukturami | Że stwierdzono uszkodzenie |
+| Więzadło | Element stabilizujący i prowadzący ruch w połączeniu | Że zmierzono stabilność stawu |
+| Przyczep początkowy i końcowy | Konwencjonalna informacja o budowie i połączeniu | Który przyczep pozostaje nieruchomy w każdym ruchu |
+| Agonista i antagonista | Względne role mięśni wobec określonego zadania ruchowego | Że antagonista zawsze pozostaje całkowicie nieaktywny |
+
+OpenStax (rozdział 11.1) wyjaśnia współdziałanie mięśni, ich przyczepy i układy dźwigni. Nazewnictwo anatomiczne przyczepu nie powinno być dowolnie zmieniane, jeżeli w jakiejś sytuacji segment zwykle opisywany jako bardziej ruchomy został ustabilizowany. W zależności od tego, który element jest ustabilizowany i jakie działają siły zewnętrzne, ruch względny może odbywać się inaczej. Stabilizacja, współpraca innych mięśni i geometria stawu mają znaczenie dla rzeczywistej funkcji. Nie można z jednego rysunku obliczyć aktywności wszystkich mięśni, sił w stawie ani napięcia u konkretnego człowieka.
+
+### 6.3. 📐 Papierowy model połączeń i ruchomości
+
+Narysuj dwa prostokąty K1 i K2 połączone w punkcie O. O jest fikcyjną osią obrotu. Zaznacz po jednej stronie dwa krótkie odcinki reprezentujące przyczepy A1 na K1 i A2 na K2. Pomiędzy nimi narysuj podłużny kształt M obrazujący część kurczliwą oraz po obu stronach dwa paski T1 i T2 jako elementy przenoszące napięcie. Po przeciwnej stronie narysuj osobną linię L łączącą K1 z K2 bez przechodzenia przez M. Nie jest to odwzorowanie konkretnego stawu ani proporcji człowieka; model pokazuje struktury w najbardziej ogólnym, uproszczonym sensie.
+
+1. W wariancie P unieruchomiony na rysunku jest K1, a K2 może obracać się względem O. Zaznacz strzałką kierunek działania symbolicznej siły na K2.
+2. W wariancie Q unieruchomiony jest K2, a ruchomy K1. Przyczepy A1 i A2 zachowują swoje nazwy; zmienia się warunek stabilizacji. Prowadzący nie zmienia kolorów ani nazw K1 i K2 tylko dlatego, że zmienia się ich względny ruch.
+3. W wariancie R oba segmenty mają ograniczony ruch, a model zawiera strzałki przewidywanego działania dwóch umownych mięśni. Zapisz, że możliwe jest występowanie napięcia mimo braku zmiany kąta.
+
+To ostatnie rozróżnienie jest ważne: samo stwierdzenie „nie widać ruchu” nie jest dowodem braku aktywności mięśniowej. W rzeczywistym organizmie niektóre mięśnie mogą działać w celu stabilizacji, a różne siły mogą się równoważyć. Nasz rysunek przedstawia wyłącznie układ geometryczny; nie rejestruje aktywności elektrycznej, siły, zmęczenia ani stanu tkanek.
+
+### 6.4. 🧮 Przykład rozwiązany: moment siły i odległość od osi
+
+W prostym modelu obrotu ważna jest nie tylko wielkość siły, ale także jej odległość prostopadła od osi. W przypadku jednej siły działającej prostopadle do ramienia na płaskim schemacie moduł momentu wynosi:
+
+Moment = siła × prostopadła odległość od osi.
+
+Na modelu odcinek od O do punktu przyłożenia siły A wynosi 2 cm, czyli 0,02 m. Fikcyjna siła wynosi 10 N i działa prostopadle. Moment ma wartość 10 N × 0,02 m = 0,20 N·m. W drugim modelu, przy tej samej sile i ramieniu 4 cm, czyli 0,04 m, wartość wynosi 0,40 N·m. Geometria powoduje tu dwukrotną różnicę momentu przy tej samej wielkości siły.
+
+Jeżeli dwie siły działają w przeciwnych kierunkach obrotu, trzeba ustalić znak. Przyjmijmy, że jedna daje +0,40 N·m, a druga −0,40 N·m. Suma momentów wynosi zero. Nie oznacza to, że obie siły są zerowe. Nie oznacza nawet automatycznie, że model był dotychczas nieruchomy — suma momentów zero dotyczy braku wynikowego przyspieszenia kątowego w rozpatrywanym uproszczeniu, a nie stanu prędkości. W ćwiczeniu zakładamy model początkowo nieruchomy i brak innych sił. W przypadku ciała człowieka takie uproszczenia nie opisują całej rzeczywistej mechaniki.
+
+Wyniki 0,20 i 0,40 N·m nie są rzeczywistą siłą mięśnia, dawką treningową ani zaleceniem obciążania stawu. Nie próbujemy odtwarzać tych wartości na osobie. Szczególnej uwagi wymaga sytuacja, kiedy nitka na rysunku przebiega skośnie: prostopadła odległość od osi do linii działania nie musi być równa odległości do przyczepu. Aby uniknąć składania wektorów w tym ćwiczeniu, przyjmujemy tylko podane odległości prostopadłe.
+
+### 6.5. 🔄 Schemat opisu modelu
+
+```mermaid
+flowchart TD
+ A["Ustal strukturę i źródło nazwy"] --> B["Zaznacz oś i połączenia"]
+ B --> C["Określ kierunek działania na modelu"]
+ C --> D["Rozpoznaj warunek stabilizacji"]
+ D --> E["Policz moment z danych modelu"]
+ E --> F["Opisz ograniczenia; bez wniosków klinicznych"]
+```
+
+**Tekstowa alternatywa:** ustal strukturę i źródło nazwy. Zaznacz oś oraz połączenia. Określ kierunek działania strzałki i warunek ustabilizowania segmentu. Wykonaj rachunek jedynie z podanych danych. Opisz ograniczenie modelu, nie przypisując uzyskanej wartości rzeczywistym ludziom.
+
+### 6.6. 🧪 Samodzielna pracownia: cztery karty
+
+- **Karta A — tożsamość elementu.** Na rysunku czerwony element M kończy się dwoma płaskimi paskami T. Niebieski element L łączy K1 z K2. Dla każdej struktury określ, jaką rolę reprezentuje i jakiego dowodu potrzeba do identyfikacji w prawdziwej anatomii. Uzasadnij, czemu kolor nie wystarcza.
+- **Karta B — moment siły.** W modelu pierwszym 8 N działa prostopadle w odległości 3 cm od osi; w drugim ta sama siła działa prostopadle 6 cm od osi. Oblicz oba momenty i ich iloraz. Wyjaśnij, czy stosunek momentów jest stosunkiem sił.
+- **Karta C — równowaga.** Model początkowo nieruchomy zawiera dwa przeciwne momenty +0,30 N·m i −0,30 N·m. Oblicz sumę i wskaż, dlaczego nie wolno stwierdzić „nie działają siły”. Następnie dla +0,30 i −0,10 oblicz sumę i podaj przyjęty znak.
+- **Karta D — zmienny punkt stabilizacji.** W pierwszym rysunku K1 jest ustabilizowany, w drugim K2. Przyczepy mają te same oznaczenia w obu rysunkach. Wyjaśnij, czy nazwa przyczepu musi zostać zmieniona. Ustal, jakiej informacji potrzebujesz, aby opisać względny ruch, a następnie wymień dwie brakujące informacje, które uniemożliwiają odniesienie modelu do rzeczywistego stawu.
+
+### 6.7. ✅ Rozwiązania i kryteria oceny
+
+A: M reprezentuje część kurczliwą; T — model elementu przenoszącego napięcie, a L — model więzadła stabilizującego połączenie. W prawdziwej anatomii potrzebne są informacje o przebiegu, strukturze i przyczepach w wiarygodnym atlasie. Kolor jest konwencją ilustracji.
+
+B: 8 × 0,03 = 0,24 N·m; 8 × 0,06 = 0,48 N·m. Iloraz 0,48/0,24 = 2. Stosunek sił jest równy 1, ponieważ obie wynoszą 8 N. Różnicę w modelu wywołuje geometria, nie wzrost siły.
+
+C: +0,30 − 0,30 = 0 N·m. Dwa składniki nie znikają — równoważą się w przyjętym rachunku. Drugi wariant: +0,30 − 0,10 = +0,20 N·m, w kierunku zdefiniowanym jako dodatni. Nie rozstrzygamy ruchu rzeczywistego stawu.
+
+D: etykiety A1/A2 pozostają informacją o połączeniach. Zmiana stabilizacji może zmienić, który element porusza się względem drugiego. Potrzebne są dane o osi, przebiegu i kierunku siły oraz warunkach unieruchomienia. Model nie przedstawia np. rzeczywistej geometrii trójwymiarowej, współpracy innych mięśni, reakcji podłoża, właściwości tkanek lub danych o aktualnej aktywności. Akceptujemy każdą poprawnie uzasadnioną parę takich ograniczeń.
+
+| Kryterium | Punkty |
+|---|---:|
+| A: rola struktur i wiarygodna identyfikacja | 2 |
+| B: konwersja jednostek, dwa momenty, iloraz | 3 |
+| C: oba rachunki ze znakami i rozróżnienie sumy od składników | 3 |
+| D: punkt stabilizacji oraz dwa ograniczenia | 2 |
+
+**Suma formacyjna: 10 punktów, bez zastępowania wcześniejszej rubryki.** Rachunek modelu nie może stać się zaleceniem do manipulacji, treningu ani diagnozy. Błąd o takim charakterze wymaga dodatkowego omówienia.
+
+### 6.8. 🌍 Materiały multimedialne i międzynarodowe
+
+Sprawdzono publiczne opisy stron 25.12.2026, filmów nie odtwarzano. Materiały służą wyłącznie do nauki pojęć oraz porównania reprezentacji; nie kopiujemy grafiki, nagrań ani materiałów z ograniczonym dostępem.
+
+- [Pi-stacja / Katalyst Education: Połączenia kości](https://www.youtube.com/watch?v=rz-gBMsJ_z0), Polska, PL, film YouTube, 2021: z opisu wyodrębnij role mięśni i kości.
+- [Jihočeská univerzita: základy funkční anatomie člověka](https://www.prf.jcu.cz/images/PRF/fakulta/katedry/kme/studijni-materialy/zaklady-funkcni-anatomie-cloveka/duben2022/3-FA_pohybovy_system_II_kosterni_system_2022.pdf), Czechy, CZ, dokument dydaktyczny 2022: porównaj opis struktur i orientacji.
+- [UPJŠ: Videá k praktickým cvičeniam z anatómie – horná končatina](https://portal.lf.upjs.sk/clanky.php?aid=115), Słowacja, SK, katalog wideo 2020–2022: rozróżnij grupy kości, stawów i mięśni według opisu. Materiały mogą zawierać preparaty, część wymaga dostępu akademickiego; nie oglądamy ani nie pobieramy materiałów zastrzeżonych.
+- [Uniwersytet Pirogowa: Анатомия](https://rutube.ru/plst/646953/), RU, playlista edukacyjna 2024: z publicznego spisu wybierz temat funkcjonalnej anatomii kończyn, nie odtwarzając preparatów.
+- [Khan Academy: 韧带、肌腱和关节](https://zh.khanacademy.org/science/health-and-medicine/human-anatomy-and-physiology/skeletal-system/v/ligaments-tendons-and-joints), ZH, strona edukacyjna z wideo, brak daty na stronie: odróżnij role ścięgna i więzadła.
+- [Shanghai Jiao Tong University: anatomia ruchu](https://ai4edu.sjtu.edu.cn/qxjs/learn?lesson=367), Chiny, ZH, opis lekcji wideo, brak daty: rozpoznaj pojęcia osi, płaszczyzn oraz bliższej i dalszej stabilizacji. Nie korzystamy z programów wymagających logowania ani nie wykonujemy ćwiczeń oporowych.
+- [OpenStax: Interactions of Skeletal Muscles](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems), USA, EN, podręcznik akademicki, wydanie 2e, 2022: sprawdź definicje i porównaj papierowy model z opisem układu dźwigni.
+
+### 6.9. 📚 Słownik i podsumowanie
+
+Moment siły to miara tendencji siły do obrotu względem osi; ramię momentu jest prostopadłą odległością od osi do linii działania; agonista opisuje mięsień uczestniczący w określonym działaniu, a antagonista jego przeciwstawną rolę względem danego ruchu. Przyczepy są informacjami topograficznymi, warunek stabilizacji opisuje sytuację mechaniki. Część kurczliwa, ścięgno i więzadło nie są wymienne. Brak ruchu nie dowodzi braku napięcia, a znajomość anatomii nie ustala przyczyny bólu czy dysfunkcji.
+
+Źródła merytoryczne, dostęp 25.12.2026: [FIPAT/IFAA Terminologies](https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa-terminologies/), [OpenStax Anatomy and Physiology 2e, 10.2 Skeletal Muscle](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle), [OpenStax 11.1 Interactions and Lever Systems](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems). Recenzja i pilotaż importu pozostają wymagane.
