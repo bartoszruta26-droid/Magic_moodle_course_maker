@@ -726,7 +726,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 12.2. Wychowawcza rola rodziców
 - Plik: `12_02_wychowawcza_rola_rodzicow.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](12_02_wychowawcza_rola_rodzicow.md)
 
 #### 12.3. Dobro dziecka i odpowiedzialność wspólnoty
 - Plik: `12_03_dobro_dziecka_i_odpowiedzialnosc_wspolnoty.md`
