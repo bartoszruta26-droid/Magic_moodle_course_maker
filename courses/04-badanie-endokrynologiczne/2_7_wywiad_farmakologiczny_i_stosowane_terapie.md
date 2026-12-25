@@ -1314,3 +1314,111 @@ Szczególnej ostrożności wymagają:
 - podejrzenie interferencji laboratoryjnej.
 
 Najważniejszą zasadą jest rzetelne ustalenie rzeczywistej ekspozycji na preparaty, zachowanie neutralności wobec pacjenta, dokumentowanie niepewności i przekazywanie informacji właściwym osobom. Dobry wywiad farmakologiczny nie polega na zapamiętaniu wszystkich nazw handlowych, lecz na systematycznym zbieraniu danych, rozumieniu możliwych mechanizmów i rozpoznawaniu sytuacji, w których potrzebna jest dalsza ocena.
+
+## 37. 🕒 Pracownia dokumentacyjna: okres deklarowanej ekspozycji a data uzyskania i zapisania informacji
+
+**Czas pracy: 90 minut.** Uzupełnienie rozdziału 2.7 rozwija zagadnienie z §20 (chronologia zmian) o rozróżnienie czasu, którego dotyczy informacja, i czasu, w którym ją uzyskano lub zapisano. Wszystkie karty, oznaczenia preparatów i zdarzenia są fikcyjne. Nie stosujemy rzeczywistych nazw produktów, dawek ani schematów, nie prowadzimy wywiadu z realnym pacjentem, nie zmieniamy leczenia i nie podejmujemy decyzji o przyjmowaniu preparatów. Ćwiczenie nie zastępuje konsultacji lekarskiej ani farmaceutycznej. W przypadku realnego podejrzenia zagrożenia życia pilna pomoc jest ważniejsza niż kompletność dokumentacji.
+
+### 37.1. Kiedy wydarzenie nastąpiło, a kiedy o nim się dowiedziano?
+
+W wywiadzie farmakologicznym jedna informacja może mieć kilka dat. Osoba może w danym dniu opowiedzieć o przyjmowaniu preparatu w poprzednim miesiącu, pracownik może zapisać tę relację później, a następnie inny członek zespołu może dostrzec błąd w zapisie i dokonać jego korekty. Każda z tych chwil ma inne znaczenie. Nie można odczytać z jednej kolumny „data” zarówno rzeczywistej historii ekspozycji, jak i czasu powstania dokumentu.
+
+Następujące pola rozdzielamy w papierowym modelu dydaktycznym:
+
+| Pole | Pytanie, na które odpowiada |
+|---|---|
+| Okres deklarowanej ekspozycji | Jakich dni lub przedziału dotyczy relacja o przyjmowaniu bądź nieprzyjmowaniu preparatu? |
+| Data uzyskania informacji | Kiedy informator przekazał tę treść? |
+| Data sporządzenia wpisu | Kiedy utrwalono informację w dokumencie? |
+| Data i źródło dokumentu zewnętrznego | Kiedy powstało odrębne potwierdzenie, recepta lub lista? |
+| Data korekty | Kiedy poprawiono błędny zapis lub dodano zastrzeżenie? |
+| Status potwierdzenia | Czy to deklaracja, dokument o innej funkcji, korekta, rozbieżność lub fakt nieustalony? |
+
+Takiej struktury nie należy traktować jako ustawowego wzoru dokumentacji. Jest to autorska pomoc do analizy informacji. Podstawę merytoryczną stanowią wytyczne WHO dotyczące bezpieczeństwa lekowego przy zmianach miejsca opieki, które podkreślają sprawdzanie historii i przekazywanie uzgodnionych zmian [37A], oraz NICE NG5, omawiające uzgadnianie aktualnej listy leków [37B]. Dodatkowo standard HL7 FHIR R5 wyróżnia odrębne znaczenia czasu deklarowanej ekspozycji i momentu złożenia o niej oświadczenia (MedicationStatement.effective i dateAsserted) [37C]. Pochodzenie informacji i czas utrwalenia określonej operacji dokumentacyjnej stanowią odrębny obszar opisu w Provenance [37D]. Nie jest to zalecenie wdrożenia konkretnego systemu informatycznego; uczymy się pojęć, nie konfiguracji oprogramowania.
+
+### 37.2. Dwa sposoby uporządkowania tych samych kart
+
+W pierwszym układzie sortujemy karty według czasu uzyskania informacji. Pozwala to odtworzyć, co osoba sporządzająca przekaz mogła wiedzieć w określonym dniu. W drugim układzie sortujemy je według czasu zdarzenia opisywanego w relacjach. Pozwala to zestawić zebrane twierdzenia o historii przyjmowania preparatów. Dwie te osie należy rozróżnić, zwłaszcza gdy informacja dotarła z opóźnieniem lub została później sprostowana.
+
+Wyobraźmy sobie kartę wystawioną 12 maja, opisującą informację uzyskaną 11 maja, zgodnie z którą fikcyjna osoba stosowała preparat Q w okresie 1–4 maja. Gdy karta została uzupełniona 12 maja, nie oznacza to, że 12 maja miało miejsce przyjmowanie Q. Gdy inna osoba czyta kartę 15 maja, data odczytu również nie jest datą przyjmowania. Z kolei podczas przeglądu stanu wiedzy na 10 maja nie możemy przypisywać pracownikowi informacji przekazanej dopiero 11 maja, nawet jeśli dotyczy ona wcześniejszego okresu.
+
+Rozróżnienie ma znaczenie w pracy nad możliwymi przyczynami zmian wyników hormonalnych. Jeżeli badanie wykonano 5 maja, a wzmianka o wcześniejszej ekspozycji pojawiła się dopiero 11 maja, wolno opisać, że później uzyskano relację dotyczącą okresu przed badaniem. Nie wolno jednak udawać, że relacja była dostępna podczas badania. Nie jest też dowodem biologicznego wpływu na wynik. Czynniki przyczynowe i wiarygodność danych oceniane są przez kompetentnych specjalistów, którzy mają dostęp do szerszego obrazu klinicznego.
+
+### 37.3. Fakty dokumentacyjne a deklarowane zdarzenia
+
+Raport z wydania preparatu w określonym dniu dokumentuje zdarzenie o innym charakterze niż deklaracja osoby o jego zastosowaniu. Obie informacje mogą być przydatne, ale ich wzajemne uzupełnianie nie oznacza wzajemnego zastępowania. Na przykład karta opisująca wydanie Q 1 maja nie potwierdza jeszcze, że preparat zastosowano tego dnia ani że stosowano go przez cały maj. Karta mówiąca o zakończeniu stosowania określonego dnia nie staje się automatycznie nową instrukcją leczenia. W warsztacie każdą kartę przepisujemy w jej rzeczywistym znaczeniu.
+
+W skorygowanym dokumencie istotne jest, co dokładnie się zmieniło. Poprawienie błędnej daty końcowej z 8 na 6 maja jest zmianą treści zapisu. Nie jest nowym zdarzeniem farmakologicznym, chyba że osobne źródło faktycznie opisuje nową zmianę leczenia. Jeżeli korekta dotarła później, nie przypisujemy jej poprzedniemu autorowi i nie usuwamy kontekstu poprzedniego zapisu. Przy rzeczywistych systemach dokumentacyjnych obowiązują właściwe procedury, zakres dostępu i zasady aktualizacji. Uczestnik nie dokonuje zmian w żadnej rzeczywistej dokumentacji.
+
+### 37.4. 🧪 Przykład rozwiązany: sześć fikcyjnych kart R
+
+| Karta | Data wpisu | Data uzyskania informacji | Rodzaj źródła | Treść dotycząca czasu |
+|---|---|---|---|---|
+| R1 | 2 maja | 2 maja | dokument wydania | Q wydano 1 maja |
+| R2 | 10 maja | 9 maja | relacja osoby | „Q stosowałem w dniach 3–8 maja” |
+| R3 | 11 maja | 11 maja | deklaracja pracownika o zakresie informacji | wynik laboratoryjny opisany w karcie dotyczy 5 maja |
+| R4 | 13 maja | 12 maja | sprostowanie osoby | „W poprzedniej relacji pomyliłem koniec, chodziło o 6 maja” |
+| R5 | 14 maja | 14 maja | kopia starszej listy | Q widnieje na liście sporządzonej 1 kwietnia |
+| R6 | 15 maja | 15 maja | nowa relacja | „Nie pamiętam, czy Q stosowałem po 6 maja” |
+
+Pytanie pierwsze: **co było udokumentowane na koniec 10 maja?** Karta R1 wskazywała wydanie Q 1 maja, a R2 opisywała relację z 9 maja o stosowaniu w dniach 3–8 maja. R3, R4, R5 i R6 nie były jeszcze dostępne w tym zestawie. Nie możemy twierdzić, że pracownik znał treść późniejszego sprostowania. Pytanie drugie: **jak wygląda zestawienie 15 maja?** Nadal zachowujemy R2 jako wcześniejszą relację, odnotowujemy R4 jako sprostowanie zgłoszone 12 maja i utrwalone 13 maja oraz R6 jako brak pewności co do okresu po 6 maja. Nie mamy prawa zamienić tej niepewności w kategoryczne „nie stosował”. R5 jest kopią dokumentu kwietniowego, a nie potwierdzeniem stosowania 14 maja.
+
+Pytanie trzecie: **czy 5 maja wykonano badanie podczas ekspozycji?** Z kart wiemy, że obie relacje o deklarowanym stosowaniu obejmują 5 maja, ale nie mamy niezależnego potwierdzenia faktycznego zastosowania Q w tej dacie. Właściwy opis brzmi: „później uzyskane relacje obejmują 5 maja; charakter źródła i rzeczywista ekspozycja pozostają do oceny”. Nie da się na tej podstawie wyjaśnić przyczyny wyniku hormonalnego, zwłaszcza że w ćwiczeniu nie podano wartości wyniku ani danych klinicznych.
+
+### 37.5. 🗺️ Diagram odczytu informacji
+
+```mermaid
+flowchart TD
+  A["Otrzymana karta dotycząca preparatu"] --> B["Nazwij źródło i rodzaj twierdzenia"]
+  B --> C["Wydziel czas opisywanego zdarzenia"]
+  B --> D["Wydziel czas uzyskania i wpisania informacji"]
+  C --> E["Zestaw historię deklarowanych zdarzeń"]
+  D --> F["Odtwórz stan wiedzy w wybranym momencie"]
+  E --> G{"Czy są sprostowania lub rozbieżności?"}
+  F --> G
+  G -->|Tak| H["Zachowaj źródła, niepewność i historię zmiany zapisu"]
+  G -->|Nie| I["Opisz dostępne fakty bez domniemywania"]
+  H --> J["Przekaz do właściwego zespołu bez decyzji o leczeniu"]
+  I --> J
+```
+
+**Alternatywa tekstowa:** określ rodzaj źródła, potem oddziel czas, którego relacja dotyczy, od czasu jej pozyskania i utrwalenia. Zestaw historię deklarowanych zdarzeń oraz stan wiedzy w wybranym momencie. Zachowuj korekty i rozbieżności jako jawne informacje. Przekaż wynik uprawnionemu zespołowi; nie podejmuj na tej podstawie decyzji o farmakoterapii.
+
+### 37.6. Sześć zdań do wspólnego przekazu
+
+W zajęciach przeformułuj nieprecyzyjny wpis „Q od 1 maja, odstawiony 13 maja, ponownie nie stosuje od 15 maja”. Tak napisane zdanie łączy wydanie, datę sprostowania i datę niepewnej wypowiedzi. Poniżej prawidłowy wzorzec:
+
+1. Karta R1 dokumentuje wydanie Q 1 maja.
+2. W relacji z 9 maja, zapisanej 10 maja, osoba podała deklarowany okres 3–8 maja.
+3. W dniu 12 maja zgłoszono sprostowanie końca tego okresu na 6 maja; zapisano je 13 maja.
+4. Wpis z 14 maja jest kopią listy z 1 kwietnia i nie świadczy samodzielnie o aktualnym przyjmowaniu.
+5. W dniu 15 maja osoba zgłosiła niepewność co do stosowania po 6 maja.
+6. Stan informacji o ekspozycji po 6 maja pozostaje nieustalony; kartę należy przekazać właściwemu zespołowi, bez samodzielnego odstawiania, wznawiania lub modyfikowania preparatu.
+
+Oceniając przekaz, zachowujemy neutralność wobec osoby. Niepewność jest informacją, nie przewinieniem. Nie zakładamy nieprzestrzegania zaleceń tylko dlatego, że ktoś nie pamięta daty.
+
+### 37.7. ✍️ Praca własna i klucz
+
+1. Karta sporządzona 25 lipca opisuje relację uzyskaną 24 lipca o stosowaniu X w dniach 1–5 lipca. Wskaż trzy odrębne daty lub okresy.
+2. W fikcyjnym przeglądzie dokumentacji na 20 lipca nie było jeszcze tej relacji. Czy można użyć jej do odtworzenia stanu wiedzy uczestników przeglądu? Uzasadnij.
+3. Listę stworzoną 1 sierpnia przepisano 15 sierpnia do nowej karty bez potwierdzenia przyjmowania. Jak odróżnić daty i zakres wniosku?
+4. Oświadczenie z 8 września dotyczące dni 2–6 września sprostowano 10 września, zmieniając koniec na 5 września. Czy 10 września jest dniem zaprzestania stosowania? Co wiadomo o tej dacie?
+5. W jednym dokumencie wpisano wydanie Y 4 października, w innym nieokreślony okres stosowania. Czy można ustalić datę pierwszego rzeczywistego zastosowania? Jak zapisać brak?
+6. W fikcyjnym opisie realnego zagrożenia życia brakuje potwierdzonych dat ekspozycji. Czy należy najpierw zakończyć porządkowanie kart? Wskaż priorytet.
+
+**Klucz:** 1. Deklarowany okres 1–5 lipca, uzyskanie 24 lipca, zapis 25 lipca. 2. Nie; w przeglądzie rekonstruujemy informacje dostępne do 20 lipca, a późniejszą relację odnotowujemy jako retrospektywną. 3. Lista z 1 sierpnia, kopia z 15 sierpnia, aktualne przyjmowanie niepotwierdzone. 4. Nie; 10 września jest datą sprostowania, a deklarowany koniec okresu przesunięto na 5 września. 5. Nie; data wydania to inny rodzaj informacji, początek rzeczywistego stosowania pozostaje nieustalony. 6. Nie; właściwa pilna pomoc ma pierwszeństwo, dostępne informacje przekazuje się z zaznaczeniem niepewności.
+
+**Rubryka formacyjna 12 punktów:** po 0–2 za każde zadanie. Pełne 2 punkty za poprawne rozróżnienie oraz wskazanie ograniczenia. Jeden punkt za odpowiedź częściową. Zero za zmyślenie daty, podstawienie daty dokumentu lub zasadniczy błąd. Odpowiedź uzależniająca pilną pomoc od pełnego udokumentowania wymaga poprawy niezależnie od punktacji. Rubryka nie zmienia ocen Moodle ani nie dodaje pytań do banku.
+
+### 37.8. 🌍 Źródła i materiały wielojęzyczne
+
+- 37A. [WHO, Medication Safety in Transitions of Care, 2019](https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf), dokument pierwotny o bezpieczeństwie przekazu między miejscami opieki.
+- 37B. [NICE NG5, Medicines optimisation — recommendations](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), Wielka Brytania, źródło dotyczące uzgadniania list.
+- 37C. [HL7 FHIR R5 MedicationStatement](https://hl7.org/fhir/R5/medicationstatement.html), specyfikacja znaczenia pól czasu i źródła.
+- 37D. [HL7 FHIR R5 Provenance](https://hl7.org/fhir/R5/provenance.html), specyfikacja pochodzenia i czynności dokumentacyjnej. Oba dokumenty HL7 nie są klinicznymi wytycznymi ani nakazem wdrożenia.
+- 37E. [Pacjent.gov.pl — Trzymaj leki pod kontrolą (PL)](https://pacjent.gov.pl/trzymaj-leki-pod-kontrola), edukacja o aktualnej liście i współpracy ze specjalistami.
+- 37F. [NZIP — Sdílený lékový záznam (CZ)](https://www.nzip.cz/clanek/1959-sdileny-lekovy-zaznam), opis czeskiego rejestru recept i wydań, nie źródło prawa dla Polski.
+- 37G. [WHO — Лекарства без вреда (RU)](https://www.who.int/ru/initiatives/medication-without-harm) i [WHO — 无害用药 (ZH)](https://www.who.int/zh/initiatives/medication-without-harm), językowe wersje tej samej inicjatywy.
+- 37H. [WHO — Medication Without Harm, oficjalny zweryfikowany kanał YouTube](https://www.youtube.com/watch?v=MWUM7LIXDeA), 2017, materiał społecznościowy o roli osób i zespołów w bezpieczeństwie lekowym.
+
+Publiczne opisy sprawdzono 25.12.2026 bez odtwarzania filmu. Nie potwierdzono odrębnego słowackojęzycznego materiału o trzech osiach czasu; nie dodano niesprawdzonego adresu. Wersje RU i ZH nie są niezależnymi badaniami. Warsztat ma charakter dokumentacyjno-edukacyjny; w realnej opiece stosuje się obowiązujące wymagania placówki i zasady ochrony informacji.
