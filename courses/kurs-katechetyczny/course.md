@@ -4077,7 +4077,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [Materiał praktyczny](69_08_ksiegi_v_xii_i_xiii.md)
 
 ### Rozdział 70. Natchnienie i uświęcenie Duchem Świętym
-- Plik: `70_00_natchnienie_i_uswiecenie_duchem_swietym.md`
+- Plik: [70_00_natchnienie_i_uswiecenie_duchem_swietym.md](70_00_natchnienie_i_uswiecenie_duchem_swietym.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 70.1. Duch Święty — Dawca łaski
 - Plik: `70_01_duch_swiety_dawca_laski.md`
