@@ -5658,7 +5658,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 100.3. Komunikacja i więź
 - Plik: `100_03_komunikacja_i_wiez.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](100_03_komunikacja_i_wiez.md)
 
 #### 100.4. Odpowiedzialne rodzicielstwo
 - Plik: `100_04_odpowiedzialne_rodzicielstwo.md`
