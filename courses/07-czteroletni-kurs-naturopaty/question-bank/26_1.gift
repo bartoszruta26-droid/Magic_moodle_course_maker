@@ -1,0 +1,71 @@
+::NATU_26_01_01::Co oznacza D w modelu? {
+=Część planu z dostępnymi danymi#Opis dostępności zapisu.
+~Cały okres potwierdzonej oceny#To A.
+~Wszystkie zgłoszenia#To S.
+}
+
+::NATU_26_01_02::Co oznacza A? {
+=Część D z oceną na karcie#Dostęp i ocena są odrębne.
+~Cały plan#Plan może zawierać luki.
+~Sam raport osoby#Zgłoszenie ma osobny zbiór.
+}
+
+::NATU_26_01_03::Długość przedziału od 3 włącznie do 7 bez końca wynosi {
+=4 T#Różnica końca i początku.
+~5 T#Nie liczymy końcowej granicy jako dodatkowej jednostki.
+~3 T#Odejmij 3 od 7.
+}
+
+::NATU_26_01_04::P ma 16 T, a D 12 T. Pokrycie D wynosi {
+=75 procent#Dzielimy 12 przez 16.
+~50 procent#To byłoby 8 z 16.
+~100 procent#Brakuje 4 T.
+}
+
+::NATU_26_01_05::P ma 16 T, a A 8 T. Pokrycie A wynosi {
+=50 procent#Osiem z szesnastu.
+~75 procent#Myli D z A.
+~8 procent#Licznik nie jest odsetkiem.
+}
+
+::NATU_26_01_06::A pokrywa dwa z czterech T zgłoszenia. Jaki udział oceniono? {
+=50 procent#Dwa z czterech.
+~100 procent#Połowa pozostaje nieoceniona.
+~0 procent#Dwa T oceniono.
+}
+
+::NATU_26_01_07::Dwie karty dotyczą E01, druga jest kopią. Ile zdarzeń potwierdzają? {
+=Jedno#Kopia nie jest nowym zdarzeniem.
+~Dwa#Zliczono raporty zamiast zdarzeń.
+~Zero#Istnieje jedno udokumentowane zdarzenie.
+}
+
+::NATU_26_01_08::Co oznacza brak ocenionego zapisu w okresie zgłoszenia? {
+=Nie znamy oceny dla tego okresu#Nie jest to wynik ujemny.
+~Zgłoszenie jest nieprawdziwe#Brak oceny nie podważa relacji.
+~Nie wystąpiło zdarzenie#Nie wynika to z braku danych.
+}
+
+::NATU_26_01_09::Po uzupełnieniu oceny tego samego czasu wzrosło pokrycie. Co potwierdzono? {
+=Większą kompletność informacji#Wersja dotyczy tego samego okresu.
+~Poprawę stanu zdrowia#Brak podstaw przyczynowych.
+~Nowe zgłoszenie#Nie dodano zdarzenia.
+}
+
+::NATU_26_01_10::Dlaczego identyczne pokrycie planu nie gwarantuje identycznego pokrycia zgłoszenia? {
+=Ocena może obejmować inne odcinki czasu#Istotne jest przecięcie przedziałów.
+~Wszystkie przedziały są zawsze identyczne#Położenie może się różnić.
+~Każdy zapis jest oceną#D i A mają odrębne definicje.
+}
+
+::NATU_26_01_11::Co zrobić w fikcyjnym przykładzie z trwającym nagłym bólem klatki i ciężką dusznością? {
+=Uzyskać natychmiastową pomoc przez 112 lub 999#Alarm ma pierwszeństwo.
+~Czekać na powiadomienie urządzenia#Nie opóźnia się pomocy.
+~Wykonać próbę wysiłkową#To niebezpieczne i poza zakresem.
+}
+
+::NATU_26_01_12::Które zdanie jest prawidłowym przekazaniem dokumentacji? {
+=Zgłoszono objaw, brakuje oceny zapisu w tym okresie#Podano fakt i ograniczenie.
+~Brak zapisu dowodzi zdrowia#Nieuzasadnione zapewnienie.
+~Ustalono rozpoznanie bez oceny#Wykracza poza dane i kompetencje.
+}
