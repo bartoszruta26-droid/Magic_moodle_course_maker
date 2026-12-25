@@ -114,3 +114,89 @@ Sześć obszarów 0–2: pojęcia molekularne, obliczenia modelu, wyjaśnienie e
 7. National Human Genome Research Institute. Privacy in Genomics [Internet]. https://www.genome.gov/about-genomics/policy-issues/Privacy
 
 Źródła sprawdzono 24.12.2026. **Status:** opracowanie do recenzji genetyka medycznego, weryfikacji obowiązujących przepisów ochrony danych i próbnego importu Moodle. Nie analizowano rzeczywistych genomów.
+
+
+## 8. 📄 Warsztat pogłębiony: pozycja względem odniesienia, tożsamość opisu i klasyfikacja wariantu
+
+**Czas:** 95 minut. **Cel:** wyjaśnić, dlaczego sam numer pozycji lub nazwa genu nie identyfikują jednoznacznie opisanego wariantu oraz dlaczego tożsamość wariantu jest pytaniem innym niż jego znaczenie kliniczne. Posługujemy się wyłącznie fikcyjnymi kartami oznaczonymi literami i arbitralnymi numerami, bez sekwencji DNA, RNA i białek, bez rzeczywistych identyfikatorów wariantów lub pacjentów, bez narzędzi do analizy genomów i bez badań. Model służy analizie języka dokumentacji, nie interpretacji wyników medycznych.
+
+### 8.1. Co oznacza pozycja w dokumentacji?
+
+Gdy czytamy zdanie „zmiana pod numerem 17”, chcemy wiedzieć, względem czego ten numer został wyznaczony. W książce numer strony zależy od wydania; ta sama treść może znajdować się na innej stronie w wersji powiększonej. W dwóch odrębnych książkach strona 17 nie musi zawierać tej samej informacji. Analogicznie w genomice sama liczba nie stanowi jednoznacznego adresu. Kontekst opisu obejmuje konkretną sekwencję odniesienia, jej wersję i rodzaj numeracji. Analogia jest ograniczona: sekwencje biologiczne i ich relacje nie są stronami książki, a rzeczywiste mapowanie wymaga specjalistycznej wiedzy i zweryfikowanych metod.
+
+Standard nomenklatury HGVS przewiduje różne rodzaje odniesienia i rozróżnia między innymi opisy na poziomie DNA genomowego, DNA kodującego, RNA i białka. Dokumentacja wskazuje, że identyfikacja konkretnej sekwencji odniesienia wraz z jej wersją jest konieczna do precyzyjnego opisu [8]. Nie uczymy się tutaj samodzielnego budowania zapisów HGVS dla realnych przypadków. Wystarczy umieć rozpoznać, czy dokument podaje niezbędny kontekst i czy wniosek nie został wyprowadzony z samych podobnie brzmiących liczb.
+
+Wersja, układ odniesienia i data sporządzenia dokumentu to różne informacje. Nowszy dokument może opisywać starszą sekwencję referencyjną, a starszy raport nie musi być przestarzały w każdym swoim aspekcie. Jeżeli w jednym opisie pojawia się numer wersji sekwencji, a w drugim wersja rekordu agregującego klasyfikacje, nie są to wersje tej samej rzeczy. Podobnie nazwa genu nie jest kompletnym identyfikatorem konkretnej zmiany. Gen może zawierać różne warianty, a jeden wariant może być opisany z wykorzystaniem różnych układów odniesienia.
+
+Znaczenie tej precyzji pokazuje współpraca MANE, prowadzona przez NCBI i EMBL-EBI, której celem jest ułatwienie zgodnego posługiwania się transkryptami referencyjnymi [9]. Wybranie reprezentatywnego transkryptu nie znaczy, że każdy inny transkrypt jest błędny, nieistotny lub nieistniejący. Wybór odniesienia pomaga komunikować się badaczom i specjalistom, jednak nie dowodzi klinicznego znaczenia każdej opisanej zmiany. W tym kursie nie wybieramy odniesień dla rzeczywistych raportów i nie wykonujemy przeliczeń pomiędzy nimi.
+
+### 8.2. Cztery identyfikacje, których nie wolno utożsamiać
+
+Pierwsza dotyczy **opisu**: nazwy obiektu, sekwencji odniesienia, wersji i numeracji. Druga dotyczy **zdarzenia lub tożsamości wariantu**, do której ustalenia może być konieczna specjalistyczna weryfikacja dwóch różnych opisów. Trzecia dotyczy **rekordu dokumentacji**, który może zostać utworzony, uzupełniony lub skorygowany. Czwarta dotyczy **klasyfikacji i znaczenia** w określonym kontekście. Jeżeli zdarzenie jest tożsame, dwa dokumenty nadal mogą zawierać różne informacje o klasyfikacji lub ich kontekście.
+
+ClinVar NCBI archiwizuje zgłoszenia i agreguje informacje o wariantach, uwzględniając możliwość rozbieżnych ocen i różną dostępność dowodów [10]. Dokumentacja wyjaśnia rozróżnienie między identyfikatorami poszczególnych zgłoszeń, rekordów odnoszących się do wariantu i rekordów wariant–stan kliniczny [11]. Uaktualnienia mogą zmieniać wersje niektórych rekordów, a niektóre poprawki redakcyjne nie skutkują zmianą takiego numeru. Nie wolno traktować każdego nowego numeru jako dowodu ponownego zbadania człowieka, a zgodność numeru nie jest gwarancją, że wszystkie informacje kliniczne są identyczne. Właściwa interpretacja zależy od rodzaju rekordu i jego udokumentowanej historii.
+
+Można więc zrozumieć trzy niezależne sytuacje: różne adresy tej samej informacji, różne informacje na tym samym pozornym adresie oraz zmiana dokumentacji dotyczącej tej samej informacji. W żadnej z nich odczyt samego numeru nie stanowi podstawy do wnioskowania o przyszłej chorobie, dawkowaniu leku czy wyborze diety. W przypadku rzeczywistych wyników wątpliwość zgłasza się właściwemu specjaliście, nie przesyłając danych do przypadkowych usług.
+
+### 8.3. Rozwiązany przykład abstrakcyjnych kart odniesienia
+
+Wyobraź sobie fikcyjne archiwum informacji o kolorowych punktach na siatkach. Oznaczenia KARTA-A, RAMA-A i zdarzenie E1 nie są prawdziwymi identyfikatorami genomowymi. Nie reprezentują genów, zmian sekwencji ani konkretnych cech biologicznych. Punkt może mieć inny numer w różnych wydaniach siatki. Prowadzący przekazuje uczniom jedynie tabelę zawierającą jawne informacje o tożsamości zdarzeń. Nie trzeba obliczać rzeczywistego mapowania.
+
+| Karta | Układ odniesienia | Wersja układu | Pozycja modelowa | Jawny identyfikator zdarzenia | Zapis klasyfikacji modelowej |
+|---|---|---|---:|---|---|
+| A | RAMA-A | 1 | 17 | E1 | Nieustalona |
+| B | RAMA-A | 2 | 21 | E1 | Nieustalona |
+| C | RAMA-B | 1 | 17 | E2 | Nieustalona |
+| D | RAMA-A | 1 | 17 | E1 | Zmieniono zapis modelowy po recenzji |
+| E | RAMA niepodana | brak | 17 | brak | Nieustalona |
+| F | RAMA-A | 1 | 18 | E3 | Nieustalona |
+
+A i B odnoszą się do E1, ponieważ zadanie wprost identyfikuje je jako to samo umowne zdarzenie. Liczby 17 i 21 są różne, lecz zmieniło się wydanie siatki. Nie wynika z tego, że liczba 4 jest jakimś uniwersalnym przelicznikiem. A i C mają tę samą liczbę 17, ale różne układy i różne jawne identyfikatory zdarzenia. To przykład fałszywej zgodności adresów. A oraz D mają identyczne odniesienie i identyfikator E1, lecz różny zapis umownej klasyfikacji. Nie jest to dowód, że powstało drugie zdarzenie. E nie zawiera danych, które pozwoliłyby je utożsamić z A, C albo jakąkolwiek inną kartą. Nie traktujemy E jako nowego odrębnego zdarzenia ani jako bezpiecznie usuwalnego duplikatu.
+
+Danych o jawnej tożsamości mamy dla pięciu kart A, B, C, D i F. W tej piątce występują trzy różne zdarzenia E1, E2 i E3. Trzy karty A, B, D opisują E1, jedna C opisuje E2, a jedna F opisuje E3. Gdy liczymy dokumenty, wynik wynosi pięć kompletnych kart identyfikacyjnych; gdy liczymy zweryfikowane odrębne zdarzenia, wynik wynosi trzy. Szósta karta E pozostaje nieustalona i musi być ujęta jako brak danych. Wyniku 3 nie wolno przedstawiać jako ostatecznej liczby zdarzeń we wszystkich sześciu kartach.
+
+Ten przykład ilustruje ryzyko nieuprawnionego agregowania informacji. W publicznej bazie danych odnalezienie kilku rekordów nie musi oznaczać kilku odrębnych obserwacji biologicznych, a nawet zgodność opisu wariantu nie przesądza niezależności dostarczonych dowodów. W realnej interpretacji trzeba znać źródło, kontekst kliniczny i relację między zgłoszeniami. Nie wykonujemy takiej analizy samodzielnie.
+
+```mermaid
+flowchart TD
+ A["📄 Dwa opisy wariantu"] --> B["Sprawdź identyfikator i wersję odniesienia"]
+ B --> C{"Zgodny typ opisu i układ?"}
+ C -- "Nie" --> D["Nie porównuj samych numerów"]
+ C -- "Tak" --> E["Sprawdź identyfikator zdarzenia i kontekst"]
+ D --> F["Zapisz potrzebę potwierdzenia przez specjalistę"]
+ E --> G{"Czy zgodność została zweryfikowana?"}
+ G -- "Nie" --> F
+ G -- "Tak" --> H["Rozróżnij opis od klasyfikacji"]
+ H --> I["📝 Zapisz zakres, datę i niepewność"]
+ F --> I
+```
+
+**Tekst alternatywny:** mając dwa opisy, sprawdź ich kontekst, czyli typ odniesienia, identyfikator i wersję. Jeżeli układy nie są zgodne, nie porównuj samych liczb. Jeżeli są zgodne, nadal sprawdź, czy tożsamość została właściwie potwierdzona. Rozdziel opis i klasyfikację, zapisując datę, zakres oraz niepewność. Nie wykonuj rzeczywistego mapowania ani decyzji klinicznych; wątpliwości kieruj do kompetentnego zespołu.
+
+### 8.4. Praca samodzielna 📝
+
+1. Karty G i H podają pozycję 12, lecz brak na nich układu odniesienia i wersji. Czy potwierdza to tożsamość zdarzenia? Jaką informację trzeba ustalić?
+2. Karty A i B różnią się pozycją o 4. Fikcyjna instrukcja zaleca dodawanie czterech do każdego numeru w nowej wersji. Oceń jej prawdziwość na podstawie tabeli.
+3. Dwa nowe dokumenty J i K mają jawny identyfikator E4, a jeden L identyfikator E5. Ile jest dokumentów i ile zweryfikowanych zdarzeń?
+4. Raport D ma zmieniony zapis modelowej klasyfikacji w porównaniu z A, ale oba dotyczą E1. Czy wynika z niego nowe odrębne zdarzenie? Czy w tym modelu można wnioskować o zmianie biologicznej?
+5. Ustal, czy E z tabeli może zostać uznana za wynik ujemny tylko dlatego, że brakuje identyfikatora. Zaproponuj właściwe sformułowanie.
+6. Osoba pokazuje fikcyjny dokument i prosi, aby na podstawie samego numeru pozycji zmienić jej dietę. Napisz dwa zdania bezpiecznej odpowiedzi edukacyjnej z zaznaczeniem granic kompetencji. Nie podawaj zaleceń żywieniowych.
+
+**Klucz:** 1. Nie; potrzeba układu, wersji, kompletnego kontekstu i zweryfikowanej tożsamości. 2. Brak podstaw: wiemy tylko, że numer jednej modelowej karty E1 różni się o cztery między wersjami. Nie wynika uniwersalna reguła dla innych punktów. 3. Trzy dokumenty opisują dwa jawnie zidentyfikowane zdarzenia E4 i E5. 4. Nie; oba odnoszą się do E1, zmieniła się dokumentacja. Nie ma danych pozwalających wnioskować o zmianie biologicznej. 5. „Karta E jest niekompletna, tożsamość i wynik pozostają nieustalone”; brak informacji nie oznacza braku wariantu ani choroby. 6. „Sama liczba nie pozwala ustalić, co opisano ani jakie znaczenie ma ta informacja. Zanim podejmie się decyzję zdrowotną, pełny raport wymaga właściwej oceny specjalistycznej”. Nie potwierdzamy obietnic marketingowych.
+
+**Rubryka (12 pkt):** 2 pkt za każde rozwiązanie z poprawną decyzją i podstawą; 1 pkt za częściową odpowiedź bez granicy wniosku; 0 za błąd lub brak odpowiedzi. Proponowany próg 10/12. Błędem krytycznym jest próba analizy rzeczywistych danych uczestników, udzielenie zaleceń leczenia na podstawie niezweryfikowanego opisu lub samodzielne przeklasyfikowanie realnego wariantu. W poprawie uczestnik dostaje nową tabelę abstrakcyjnych kart.
+
+### 8.5. 🌍 Źródła i materiały uzupełniające
+
+- [8] HGVS, [Reference Sequences](https://hgvs-nomenclature.org/stable/background/refseq/) – podstawy odniesienia, wersji i opisu.
+- [9] EMBL-EBI, [The MANE collaboration](https://www.ebi.ac.uk/about/news/research-highlights/the-mane-collaboration-working-together-to-support-genome-science/) – europejsko-amerykański projekt zgodności anotacji.
+- [10] NCBI, [What is ClinVar?](https://www.ncbi.nlm.nih.gov/clinvar/intro/) – archiwizacja zgłoszeń i agregowanie, bez wyszukiwania rzeczywistych wariantów w tym zadaniu.
+- [11] NCBI, [Identifiers in ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/docs/identifiers/) – rozróżnienie rodzajów rekordów i wersji.
+- WHO, [Guidance for human genome data collection, access, use and sharing](https://www.who.int/publications/i/item/9789240102149), 2024 – kontekst odpowiedzialnej ochrony informacji.
+- Polska: [Narodowy Instytut Onkologii – Poradnia Genetyczna](https://nio.gov.pl/poradnia-genetyczna) – informacja o właściwej opiece specjalistycznej.
+- Czechy: [NZIP – genetické poradenství](https://www.nzip.cz/rejstrikovy-pojem/2934), definicja poradnictwa genetycznego.
+- Słowacja: [UNB – Klinika lekárskej genetiky](https://www.unb.sk/888-en/klinika-lekarskej-genetiky-szu-a-unb/), zakres specjalistycznej opieki, a nie instrukcje dla słuchacza.
+- Rosyjskojęzyczny raport WHO [Ускорение доступа к геномике](https://www.who.int/ru/publications/b/63315) i chińskojęzyczne [zasady danych WHO](https://data.who.int/zh/about/data/who-data-principles) – porównanie kontekstu językowego i etycznego, nie źródła zasad HGVS.
+- Media społecznościowe: [NCBI – Variant nomenclature: Standard Practice and Common Glitches](https://www.youtube.com/watch?v=3gRxD3L3jLk), wykład opisowy o nazwach wariantów i typowych rozbieżnościach. Korzystamy z tytułu i opisu materiału jako wskazówki do zrozumienia celu źródła; bez pobierania sekwencji i rzeczywistej analizy.
+
+Publiczne dokumenty i opisy sprawdzono 25.12.2026. Nie odtwarzano ani nie kopiowano mediów, nie używano realnych identyfikatorów wariantów, nie analizowano genomów. Nie potwierdzono niezależnych filmów społecznościowych dotyczących dokładnie tego zagadnienia w każdym języku. Rozdział wymaga niezależnej recenzji genetyka medycznego i dydaktycznej; brak importu Moodle.
