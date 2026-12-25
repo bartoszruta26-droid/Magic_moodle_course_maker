@@ -2301,7 +2301,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.1. Pojęcie powołania chrześcijańskiego
 - Plik: `41_01_pojecie_powolania_chrzescijanskiego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (608 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](41_01_pojecie_powolania_chrzescijanskiego.md)
 
 #### 41.2. Powołanie do świętości
 - Plik: `41_02_powolanie_do_swietosci.md`
