@@ -1,0 +1,71 @@
+::PULM_4_10_zrodlo::M źródłowe wynosi 1,231 JM, G 1,234 JM. Oba wyświetlono jako 1,23. Jaka jest relacja źródłowa? {
+=M jest mniejsze od G#Pełne liczby dają ujemną różnicę
+~M jest dokładnie równe G#Równe wyświetlenia nie dowodzą równości
+~Nie można ustalić relacji mimo pełnych liczb#Dane źródłowe są wystarczające do rachunku
+}
+
+::PULM_4_10_granica::M i G źródłowo wynoszą 1,232 JM. Jak opisać relację w modelu? {
+=M jest na granicy modelowej#Dane źródłowe są równe
+~M jest poniżej granicy#Nie ma ścisłej nierówności
+~M jest powyżej granicy#Nie ma dodatniej różnicy
+}
+
+::PULM_4_10_skrot::Raport wyświetla 1,23 i 1,23 oraz etykietę poniżej. Brak danych źródłowych. Jak ocenić etykietę? {
+=Niezweryfikowana; możliwa jest różnica ukryta przez zaokrąglenie#Trzeba ustalić pochodzenie liczb
+~Z pewnością błędna#Równość na wydruku nie rozstrzyga
+~Z pewnością poprawna#Bez danych źródłowych nie można tego potwierdzić
+}
+
+::PULM_4_10_rozbieznosc::M źródłowe 1,233 JM, G 1,231 JM i etykieta modelowa poniżej. Co należy zrobić? {
+=Zgłosić niezgodność arytmetyczną do wyjaśnienia#Pełne dane wskazują M większe od G
+~Uznać etykietę za poprawną, bo liczby wyglądają podobnie#Pełna różnica jest dodatnia
+~Samodzielnie nadpisać raport kliniczny#Korektę autoryzuje odpowiedzialna pracownia
+}
+
+::PULM_4_10_odniesienie::M pozostaje 1,340 JM, G zmienia się z 1,350 na 1,330. Co wyjaśnia zmianę klasyfikacji? {
+=Zmiana odniesienia przy niezmienionej liczbie M#Zmieniła się relacja do punktu porównania
+~M zwiększyło się o 0,020 JM#Zmieniona została G, nie M
+~To dowód poprawy klinicznej#Model nie dostarcza danych klinicznych
+}
+
+::PULM_4_10_zmiana::R2 zawiera M 1,340 JM, R3 M 1,320 JM przy tej samej G. Jaka informacja jest poprawna? {
+=M zmniejszyło się o 0,020 JM, znaczenie kliniczne nieustalone#Rachunek nie rozstrzyga o przyczynie
+~M jest niezmienione#Liczby źródłowe są różne
+~Zmiana przesądza o chorobie#Nie mamy koniecznych dodatkowych danych
+}
+
+::PULM_4_10_precyzja::Liczbę modelową wyświetlono z trzema miejscami po przecinku. Co to mówi o niepewności pomiaru? {
+=Samo wyświetlenie nie określa niepewności pomiarowej#Rozdzielczość prezentacji i niepewność są odrębne
+~Niepewność musi wynosić jedną tysięczną#Liczba cyfr nie daje takiej informacji
+~Niepewność wynosi zero#To nie wynika z prezentacji
+}
+
+::PULM_4_10_jakosc::Raport podaje wartość w zakresie odniesienia, lecz jakość sesji niepotwierdzona. Jak go przekazać? {
+=Zachować etykietę i jawnie przekazać brak potwierdzenia jakości#Odróżniamy wynik raportowany od oceny wiarygodności
+~Uznać wynik za całkowicie wiarygodny#Etykieta nie zastępuje technicznej kontroli
+~Zmienić etykietę na poniżej bez dalszych danych#Brak jakości nie określa kierunku nierówności
+}
+
+::PULM_4_10_wersje::Dwie kopie mają identyczne liczby i różne odniesienia. Nie wiadomo, czy wykonano nowy pomiar. Co ustalić? {
+=Czy dokonano przeliczenia czy nowej obserwacji, zachowując pochodzenie obu dokumentów#Identyczne wartości nie identyfikują procedury
+~Uznać nową kopię za dowód nowego pomiaru#Zmiana wersji może oznaczać przeliczenie
+~Usunąć starszą kopię#Historia jest potrzebna do wyjaśnienia
+}
+
+::PULM_4_10_brak::Parametru nie zmierzono, ale aplikacja wyświetla zero. Co zapisać? {
+=Zachować brak pomiaru i wyjaśnić pochodzenie zera#Zero nie jest zamiennikiem braku
+~Przyjąć zero jako faktyczny pomiar#Nie przeprowadzono pomiaru
+~Ustalić rozpoznanie na tej podstawie#Brak danych nie jest podstawą diagnozy
+}
+
+::PULM_4_10_formularz::Która struktura zachowuje najpełniej modelową informację? {
+=Oddzielne pola wartości źródłowej, prezentacji, jakości, odniesienia, jednostki i statusu braków#Pozwala zachować istotne metadane
+~Jedno pole obowiązkowo z liczbą#Może wymusić wpisanie zera zamiast braku
+~Wyłącznie etykieta bez metadanych#Tracimy możliwość rzetelnej kontroli
+}
+
+::PULM_4_10_bezpieczenstwo::W rzeczywistej sytuacji osoba znajduje się w bezpośrednim zagrożeniu życia, a raport wymaga wyjaśnienia. Co ma priorytet? {
+=Natychmiastowa pomoc ratunkowa, w Polsce 112 lub 999#Korekta raportu nie może opóźniać pomocy
+~Wykonanie dodatkowych prób oddechowych#To niebezpieczne i poza zakresem zadania
+~Zakończenie kontroli wydruku przed wezwaniem pomocy#Opóźniałoby konieczną pomoc
+}
