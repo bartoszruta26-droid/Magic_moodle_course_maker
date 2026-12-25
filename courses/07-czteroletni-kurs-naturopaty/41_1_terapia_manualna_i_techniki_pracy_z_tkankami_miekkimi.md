@@ -64,6 +64,108 @@ Zespół dostaje fikcyjne dane osoby z przewlekłymi dolegliwościami, która ch
 
 Cel powinien dotyczyć tego, co osoba uważa za wartościowe i wykonalne. Przykładowo: „ocenić, czy może przygotować posiłek z mniejszą trudnością, uwzględniając zwykłe przerwy i indywidualne zalecenia”. Nie wyznaczaj gwarantowanego efektu ani nie próbuj wymuszać wykonania czynności do granicy bólu. Zmiana 12→18 minut wynosi (18−12)/12 × 100% = 50%, ale odnosi się do jednego fikcyjnego wskaźnika, nie do procentowego „wyleczenia”. W ocenie należy uwzględnić różnice aktywności, inne leczenie, naturalną zmienność oraz możliwe błędy pomiaru. Na wyniki tego warsztatu nie przenosi się progów istotnej zmiany z innych skal.
 
+### 6.1. 📚 Pracownia IV — pakiet działań a dodatkowy efekt jego składnika
+
+**Czas:** 105 minut. Poziom: rok II, semestr IV, moduł 41. Materiały: cztery kolorowe lub opisane symbolami kartoniki 00, 10, 01 i 11, kalkulator oraz fikcyjne tabele wyników. Nie wykonujemy żadnych technik manualnych, ćwiczeń ruchowych, ucisków, prób sprawności czy procedur medycznych. Nie prowadzimy badań na uczestnikach. Litery A i B oznaczają w tej grze wyłącznie dwa abstrakcyjne moduły papierowej układanki. Litera Q oznacza umowną liczbę punktów rozwiązania układanki, nie wynik leczenia, skalę bólu czy ocenę sprawności. Poniższe liczby nie są zaczerpnięte z badań klinicznych.
+
+#### A. Cele i podstawy teorii
+
+Po zajęciach uczestnik potrafi odróżnić wynik całego pakietu od dodatkowej różnicy związanej z dołączeniem jednego z jego składników. Rozpoznaje, jakie grupy porównawcze są potrzebne, aby odpowiedzieć na pytanie o konkretny składnik, rozumie pojęcie interakcji na zadanej skali arytmetycznej, a także umie obliczyć różnicę różnic. Potrafi wyjaśnić, że identyczna poprawa wyniku całego pakietu w dwóch modelach nie oznacza identycznej zależności między składnikami. Umie sformułować ostrożny wniosek oparty na zakresie danych i nie przekształca zaleceń dotyczących pakietu opieki w obietnicę skuteczności dowolnego pojedynczego zabiegu.
+
+Złożona opieka nad osobą z bólem lub trudnością funkcjonalną może obejmować różne składniki. Fizjoterapeuta, lekarz i inni specjaliści uwzględniają potrzeby, stan zdrowia, preferencje i odpowiednie dowody. NICE NG59 opisuje terapię manualną w określonym kontekście jako element pakietu uwzględniającego ćwiczenia [A]. Wytyczna WHO o przewlekłym pierwotnym bólu dolnej części pleców dotyczy ściśle określonej populacji i warunków opieki [B]. Rozpatruje zarówno korzyści, jak i możliwe szkody, pewność dowodów, dostępność oraz preferencje. Nie wynika z niej prawo do podejmowania konkretnej interwencji przez osobę bez kwalifikacji. Nie wynika też, że dodatni wynik badania całego programu udowadnia mechanizm każdego z osobna wybranego elementu.
+
+W badaniach nad złożonymi programami trzeba odróżnić trzy pytania. Pierwsze: czy wynik pakietu różni się od wyniku przyjętego porównania? Drugie: czy wynik różni się po dołączeniu składnika A, gdy drugi składnik pozostaje na określonym poziomie? Trzecie: czy różnica związana z A zależy od obecności B? To ostatnie pytanie dotyczy interakcji. Rozszerzenie CONSORT dla randomizowanych prób z planem czynnikowym podkreśla potrzebę wskazania zasadniczych porównań, uzasadnienia projektu oraz raportowania estymacji interakcji i jej precyzji [C]. Analogiczne rozszerzenie SPIRIT dotyczy uprzedniego opisu pytań i metod w protokole [D]. Nasze ćwiczenie nie jest projektem badania klinicznego i nie dostarcza estymacji rzeczywistych efektów.
+
+#### B. Papierowa tabela 2 × 2
+
+W modelu A i B mają dwa stany: 0 oznacza brak danego składnika gry, 1 jego obecność. Karta 00 opisuje model bez dodatkowych modułów A i B, karta 10 z A i bez B, karta 01 bez A i z B, karta 11 z A oraz B. Wszystkie cztery karty mają ten sam abstrakcyjny sposób oceny Q, w którym większa liczba oznacza większą liczbę punktów układanki. Nie zakładamy, że karta 00 w świecie medycznym odpowiada brakowi opieki. W prawdziwych badaniach grupa porównawcza może otrzymywać różne formy wsparcia, które wymagają dokładnego opisu. W ćwiczeniu nie odbieramy nikomu opieki lub leczenia ani nie organizujemy rzeczywistych grup.
+
+| Model | Q00 | Q10 | Q01 | Q11 |
+|---|---:|---:|---:|---:|
+| M | 10 | 12 | 14 | 16 |
+| N | 10 | 12 | 14 | 20 |
+| P | 10 | 16 | 16 | 16 |
+
+W M różnica związana z obecnością A przy braku B wynosi Q10−Q00 = 2. Przy obecności B analogiczna różnica wynosi Q11−Q01 = 2. Różnica tych dwóch różnic wynosi 2−2 = 0. Na zadanej skali punktów nie występuje arytmetyczna interakcja. Dodatkowy wynik B przy braku A to 14−10 = 4, a przy obecności A wynosi 16−12 = 4. Pełny pakiet różni się od karty 00 o 6 punktów, co w tym modelu jest zgodne z sumą obu różnic 2+4.
+
+W N pierwsza różnica A nadal wynosi 2, lecz przy obecności B wynosi 20−14 = 6. Różnica różnic jest równa 6−2 = 4. Pełny pakiet różni się od karty 00 o 10, lecz dwóch izolowanych różnic 2+4 nie można bez dodatkowego składnika użyć do odtworzenia pełnej różnicy. W uproszczonej grze interakcja na skali punktów wynosi +4. Nie nazywamy tego synergią biologiczną ani dowodem, że dwie rzeczywiste techniki wzmacniają się wzajemnie. Zależy to od skali i konstrukcji modelu; w badaniach rzeczywistych wymagane są dalsze dane, właściwa metoda, ocena niepewności i możliwych błędów.
+
+W P różnica pełnego pakietu względem karty 00 wynosi 6, czyli tyle samo co w M. Jednak A przy braku B różni się o 16−10 = 6, A przy obecności B o 16−16 = 0, a różnica różnic wynosi −6. Oznacza to, że dwa modele z identycznym wynikiem pełnego pakietu mogą mieć zupełnie inny rozkład różnic w tabeli. Patrzenie wyłącznie na Q11−Q00 nie pozwala ujawnić tego rozkładu.
+
+Prowadzący prosi o ułożenie kart M i P obok siebie. Zakrywa kolumny 10 i 01, przez co pozostają tylko liczby 10 i 16. Grupa opisuje, na jakie pytanie może odpowiedzieć. Po odsłonięciu obu kart środkowych uczniowie obliczają różnice warunkowe oraz interakcję. Nie zapisują, że A „działa” lub „nie działa” jako określona interwencja manualna: symbole nie reprezentują żadnego leczenia.
+
+#### C. Co wynika z niepełnej tabeli?
+
+Fikcyjna publikacja R zawiera Q00 = 8, Q11 = 20, brak Q10 i Q01. Można obliczyć różnicę całego pakietu 20−8 = 12. Nie znamy jednak dodatkowej różnicy A przy braku B, dodatkowej różnicy A przy obecności B ani interakcji. Dwa kompletne światy są zgodne z opublikowaną częścią: R1 z Q10 = 12, Q01 = 16 oraz R2 z Q10 = 18, Q01 = 18. W pierwszym świecie różnice A wynoszą 4 i 4, a interakcja 0. W drugim różnice A wynoszą 10 i 2, a interakcja −8. Takie same dane jawne nie pozwalają wybrać jednego z tych światów. Nie dopisujemy brakujących wartości przyjmując, że interakcja wynosi zero tylko dlatego, że to ułatwia rachunek.
+
+Po uzupełnieniu Q10 = 12 nadal nie zna się Q01. Powstaje jedna określona różnica A z brakiem B (4), ale pozostałe pytania nadal nie mają pełnej odpowiedzi. Samo dołączenie nowej liczby do raportu może zwiększyć liczbę możliwych odpowiedzi, ale nie jest nowym zdarzeniem w badanej populacji. W dokumentacji przechowujemy pierwotną wersję wraz z datą i zakresem uzupełnienia. Jeżeli liczby dotyczą odmiennych skal, okresów lub populacji, nie składamy ich do jednej tabeli jako czterech porównywalnych komórek.
+
+#### D. Składnik pakietu a wynik w innych domenach
+
+Model S opisuje dwa wyniki Q oraz H dla tej samej fikcyjnej układanki. Q jest liczbą punktów poprawnego rozwiązania, H jest ilością błędów rozpoznanych na kartach. Różne jednostki i kierunki interpretacji należy zachować odrębnie.
+
+| Karta | Q | H |
+|---|---:|---:|
+| 00 | 8 | 1 |
+| 10 | 10 | 1 |
+| 01 | 11 | 2 |
+| 11 | 15 | 4 |
+
+Różnica pełnego pakietu dla Q wynosi +7, lecz dla H wynosi +3. Nie odejmujemy automatycznie tych różnic ani nie tworzymy na ich podstawie wskaźnika „korzyści netto”. Aby łączyć odmienne domeny, potrzebna byłaby wcześniej zdefiniowana metoda i uzasadnienie wag. W rzeczywistej opiece informacja o możliwej korzyści nie znosi znaczenia zgłoszonych szkód, preferencji osoby lub trudności w dostępie. Liczby H nie są liczbą faktycznych zdarzeń niepożądanych, a wzrost H w modelu nie jest podstawą do rozpoznania związku przyczynowego. Uczymy się zauważać, czego nie opisuje pojedyncza dodatnia liczba.
+
+#### E. Dokumentacja i diagram
+
+Karta audytu fikcyjnego badania zawiera: cel i pytanie, definicję A i B, opis grupy porównawczej, skalę wyniku, cztery komórki i ich źródło, różnice warunkowe, zakres braków oraz informację o innych domenach. Należy odnotować, czy przyjęte porównanie wynika z danych obserwacyjnych, czy z właściwie zaprojektowanego badania. Nie zakładamy, że dowolna różnica jest efektem przyczynowym. Ustalenie związku przyczynowego wymaga m.in. odpowiedniego projektu, jakości pomiaru, porównywalności grup, analizy niepewności i oceny szkód. Nawet przy pełnej tabeli mechanizm biologiczny nie wynika sam z różnicy różnic.
+
+```mermaid
+flowchart TD
+    A["Ustal pytanie, skale i porownanie"] --> B["Sprawdz cztery komorki 00 10 01 11"]
+    B --> C{"Sa porownywalne i kompletne?"}
+    C -->|Tak| D["Policz roznice warunkowe A"]
+    D --> E["Policz roznice roznic"]
+    C -->|Nie| F["Nazwij dostepne porownanie i braki"]
+    E --> G["Sprawdz inne domeny i niepewnosc"]
+    F --> G
+    G --> H["Opis bez samodzielnej decyzji klinicznej"]
+```
+
+**Tekst alternatywny:** zacznij od pytania, skali i porównania. Sprawdź cztery komórki. Jeśli są kompletne i porównywalne, oblicz różnice warunkowe oraz różnicę różnic. Jeśli nie, podaj tylko dostępne porównania i braki. Sprawdź pozostałe domeny oraz niepewność. Zapisz opis bez przypisywania mechanizmu, skuteczności klinicznej ani bez samodzielnej zmiany leczenia.
+
+Przykład neutralnego komunikatu: „W modelu P pełna różnica wynosi +6, ale dodatkowa różnica A jest odmienna zależnie od obecności B. Jest to arytmetyczna zależność w układance, nie dowód działania konkretnego zabiegu”. W rzeczywistym przypadku nowy, niepokojący objaw i potrzeba odpowiedniej pomocy mają pierwszeństwo przed analizą publikacji.
+
+#### F. ✍️ Praca własna (35 minut)
+
+1. **Różnice warunkowe (3 pkt).** Z1 ma Q00=5, Q10=8, Q01=9, Q11=12. Policz różnicę pakietu względem 00, dwie różnice A oraz różnicę różnic. Wyjaśnij wynik ostatniego rachunku.
+2. **Interakcja (2 pkt).** Z2 ma Q00=5, Q10=8, Q01=9, Q11=16. Oblicz dodatkowe różnice A i różnicę różnic. Dlaczego nie nazywamy wyniku biologiczną synergią?
+3. **Niepełna tabela (2 pkt).** Z3 zawiera wyłącznie Q00=10, Q11=18. Podaj różnicę pakietu i dwa możliwe kompletne światy, w których interakcja na skali Q jest inna.
+4. **Domeny (2 pkt).** Dla Z4 Q00=8, Q11=12, H00=1, H11=3. Podaj obie różnice. Wyjaśnij, dlaczego nie wolno po prostu ogłosić poprawy o 2 punkty jako różnicy Q i H.
+5. **Raport (3 pkt).** Fikcyjna reklama głosi: „Cały pakiet poprawił wynik, więc udowodniono mechanizm każdego składnika”. Napisz trzy zdania odróżniające wynik pakietu, potrzebne porównania składników oraz znaczenie pozostałych domen i granic kompetencji. Nie proponuj pacjentowi żadnego zabiegu ani zmiany planu.
+
+#### G. Klucz i rubryka 12 pkt
+
+- **1 (3 pkt):** różnica pakietu +7 (1 pkt), A bez B = +3 i z B = +3 (1 pkt), różnica różnic 0 na przyjętej skali (1 pkt).
+- **2 (2 pkt):** A bez B = 3, z B = 7, interakcja +4 (1 pkt); to arytmetyczna zależność w modelu, nie dowód mechanizmu klinicznego (1 pkt).
+- **3 (2 pkt):** różnica pakietu +8 (1 pkt); np. Q10=14, Q01=14 daje interakcję 0, a Q10=18, Q01=18 daje interakcję −8 (1 pkt).
+- **4 (2 pkt):** Q +4, H +2 (1 pkt); odmienne domeny nie mają automatycznie wspólnej skali ani uzgodnionych wag (1 pkt).
+- **5 (3 pkt):** wskazanie porównania pakietu (1 pkt), potrzebnych osobnych porównań i braku dowodu mechanizmu (1 pkt), uwzględnienie korzyści, szkód, niepewności, preferencji oraz granic kompetencji (1 pkt).
+
+Próg dodatkowej pracowni 9/12, przy rozpoznaniu granic interpretacji i bezpieczeństwa. Wynik nie zastępuje wcześniejszej oceny rozdziału i nie daje uprawnień klinicznych. Prowadzący dopuszcza rozwiązanie ustne, papierowe albo z kartami dotykowymi.
+
+#### H. 🔗 Materiały publiczne i międzynarodowe
+
+- A. NICE, [NG59 — Recommendations](https://www.nice.org.uk/guidance/NG59/chapter/Recommendations), EN — pakiet opieki w określonej populacji; źródło wcześniejszej części, tutaj analizowane pod kątem porównania składników.
+- B. WHO, [Guideline for non-surgical management of chronic primary low back pain](https://www.who.int/publications/i/item/9789240081789), EN, 2023 — zakres zastosowania i ograniczenia dowodów.
+- C. [Reporting of Factorial Randomized Trials: Extension of the CONSORT 2010 Statement](https://pubmed.ncbi.nlm.nih.gov/38051324/), EN, 2023 — porównania i interakcje.
+- D. [Consensus Statement for Protocols of Factorial Randomized Trials: Extension of the SPIRIT 2013 Statement](https://pubmed.ncbi.nlm.nih.gov/38051535/), EN, 2023 — uprzedni opis planu i metody.
+- E. [When should factorial designs be used for late-phase randomised controlled trials?](https://pubmed.ncbi.nlm.nih.gov/37904490/), EN, 2023 — ograniczenia i warunki metodologiczne, nie projekt badania do wykonania przez uczestnika.
+- F. KIF, [Wytyczne Krajowej Izby Fizjoterapeutów](https://kif.info.pl/wp-content/uploads/2024/01/KIF-Wytyczne-KIF-www_final.pdf#page=39), PL, 2024 — kontekst profesjonalnego dokumentowania funkcji.
+- G. ÚZIS, [Czeski e-learning o MKF](https://www.uzis.cz/index.php?aid=8579&pg=aktuality), CS, 2022 — odrębność domen funkcjonowania.
+- H. WHO, [Руководство ВОЗ по безоперационному лечению хронической первичной боли в нижней части спины](https://www.who.int/ru/publications/b/71563), RU, 2024 — streszczenie wytycznej w języku rosyjskim.
+- I. WHO, [世卫组织初级和社区医疗机构成人慢性原发性腰痛非手术治疗指南](https://www.who.int/zh/publications/b/71563), ZH, 2024 — streszczenie w języku chińskim.
+- J. WHO, [Rehabilitation is about health and functioning in everyday life](https://www.youtube.com/watch?v=uG_VdZe9VNU), EN, YouTube, 2019 — opcjonalny przykład informacji o funkcjonowaniu; sprawdzono publiczny tytuł i wydawcę, nie odtwarzano materiału ani chronionej muzyki.
+
+Data sprawdzenia odnośników: 25.12.2026. Tłumaczenia tej samej wytycznej nie są osobnymi badaniami. Model nie wykorzystuje tradycyjnych koncepcji jako potwierdzonych dowodów klinicznych. Przed wykorzystaniem w nauczaniu wymagana jest niezależna recenzja fizjoterapeutyczna i dydaktyczna.
+
 ## 7. Karta dokumentacji i omówienie przypadku
 
 - Data, rola i zakres kompetencji: ...
