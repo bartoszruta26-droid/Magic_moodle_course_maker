@@ -1,0 +1,71 @@
+::PULM_11_5_PARA_A::W oknie A wartość V wynosi 3 a R wynosi 4. Jakie W opisuje tę parę? {
+=12 P na takt#Iloczyn równoczesnych składników.
+~7 P na takt#Suma nie jest iloczynem.
+~24 P#To suma dla dwóch taktów.
+}
+
+::PULM_11_5_SUMA_B::W oknie B W wynosi 8 P na takt a czas 4 takty. Ile wynosi S? {
+=32 P#Pomnóż wynik na takt przez czas.
+~12 P#Dodanie czasu nie daje sumy.
+~8 P#To wartość odniesiona do jednego taktu.
+}
+
+::PULM_11_5_PELNE::Ile punktów przypisano łącznie pełnym oknom A B C? {
+=74 P#To suma 24 32 i 18.
+~38 P#To suma wartości W bez czasu.
+~70 P#70 odnosi się do procentowego pokrycia.
+}
+
+::PULM_11_5_OKNA::Która wartość jest średnią W po trzech pełnych oknach? {
+=38/3 P na takt#Każde pełne okno ma tę samą wagę.
+~74/7 P na takt#To średnia czasowa.
+~182/9 P na takt#To iloczyn średnich składników.
+}
+
+::PULM_11_5_CZAS::Który iloraz opisuje średnią czasową pełnych par? {
+=74/7 P na takt#Całkowite punkty przez potwierdzony czas.
+~74/10 P na takt#Uwzględnia nieobserwowany okres.
+~38/3 P na takt#To średnia po oknach.
+}
+
+::PULM_11_5_ILOCZYN::Dlaczego iloczyn średniej V i średniej R może różnić się od średniej W? {
+=Uśrednienie osobno usuwa informację o parach#Wynik zależy od współwystępowania składników.
+~Ponieważ iloczynu nigdy nie można uśredniać#Można uśrednić rzeczywiste iloczyny.
+~Ponieważ średnia zawsze jest zerem#Średnia zależy od danych.
+}
+
+::PULM_11_5_POKRYCIE::Jakie pokrycie czasowe mają pełne pary A B C względem A do D? {
+=70%#Siedem z dziesięciu taktów.
+~75%#Trzy z czterech okien to inny mianownik.
+~100%#Trzy takty nie mają pełnej pary.
+}
+
+::PULM_11_5_BRAK::Jak zapisać brak R w oknie D? {
+=Nieustalone i W nieobliczalne#Brak nie jest zaobserwowanym zerem.
+~R jest równe zero#Nie ma takiej obserwacji.
+~R jest równe siedem#E nie jest potwierdzonym źródłem dla D.
+}
+
+::PULM_11_5_KOPIA::Co trzeba sprawdzić przed przeniesieniem R z innego raportu? {
+=Tożsamość okna i zgodność definicji oraz źródła#Sama liczba nie ustanawia pary.
+~Czy liczba wygląda na typową#Wygląd nie jest dowodem.
+~Czy w E jest więcej cyfr#Dokładność zapisu nie ustala powiązania.
+}
+
+::PULM_11_5_RAPORT::Czy 74/7 opisuje średnią całego zaplanowanego czasu A do D? {
+=Nie opisuje tylko siedem taktów pełnych par#Podaj również zakres pokrycia.
+~Tak brakujące dane są automatycznie zerowe#Brak nie jest zerem.
+~Tak ponieważ znamy czas D#Czas nie dostarcza brakującego R.
+}
+
+::PULM_11_5_ALARM::W rzeczywistej sytuacji pojawia się nagła silna duszność i ból w klatce po porodzie. Co ma pierwszeństwo? {
+=Natychmiastowa pomoc bez czekania na obliczenia#Stan alarmowy wyprzedza kompletowanie danych.
+~Obliczenie średniej z kart#Model nie ocenia nagłego zagrożenia.
+~Samodzielny wybór terapii#Właściwe postępowanie ustala personel.
+}
+
+::PULM_11_5_KONTEKST::Co oznacza poprawna średnia na fikcyjnych kartach? {
+=Poprawny rachunek w granicach modelu#Nie jest diagnozą ani potwierdzeniem bezpieczeństwa.
+~Wykluczenie choroby#Model nie służy rozpoznaniu.
+~Zgoda na wykonanie rzeczywistej próby#Zaliczenie nie nadaje uprawnień.
+}
