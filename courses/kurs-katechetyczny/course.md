@@ -5698,7 +5698,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 100.5. Gospodarowanie dobrami
 - Plik: `100_05_gospodarowanie_dobrami.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](100_05_gospodarowanie_dobrami.md)
 
 #### 100.6. Rozwiązywanie konfliktów
 - Plik: `100_06_rozwiazywanie_konfliktow.md`
