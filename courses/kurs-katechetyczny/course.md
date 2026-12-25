@@ -4079,7 +4079,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 70.9. Odpowiedzialność za przekazywanie nauki religijnej
 - Plik: `70_09_odpowiedzialnosc_za_przekazywanie_nauki_religijnej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](70_09_odpowiedzialnosc_za_przekazywanie_nauki_religijnej.md)
 
 #### 70.10. Dominum et vivificantem i Księga XIII
 - Plik: `70_10_dominum_et_vivificantem_i_ksiega_xiii.md`
