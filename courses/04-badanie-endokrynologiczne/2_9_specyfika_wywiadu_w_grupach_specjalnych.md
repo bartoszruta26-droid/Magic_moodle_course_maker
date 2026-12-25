@@ -562,3 +562,152 @@ Prawidłowo przeprowadzony wywiad nie jest mechanicznym wypełnianiem formularza
 **Uwaga bibliograficzna:** przed wykorzystaniem w procedurze klinicznej należy sprawdzić aktualne wersje wytycznych, lokalne zakresy referencyjne i obowiązujące przepisy. Wskazane źródła stanowią punkt wyjścia do nauki; nie zastępują pełnych dokumentów ani decyzji osoby uprawnionej.
 
 ---
+
+
+## 21. 🗣️ Pracownia dostępnej komunikacji w wywiadzie: od wskazanego symbolu do rzetelnej notatki
+
+**Czas pracy: 55–70 minut.** Uzupełnienie rozdziału 2.9, w szczególności części 8.1–8.3 dotyczących dostępności komunikacji, dostosowania pytań i udziału osoby wspierającej. Pracownia dotyczy jakości wywiadu, a nie diagnozowania zaburzeń mowy ani dobierania urządzeń wspomagających. Wszystkie osoby, odpowiedzi i sytuacje są fikcyjne. Wystarczą papierowe kartki z napisami; nie symulujemy niepełnosprawności przez ograniczanie uczestnikom ruchu, zasłanianie oczu, utrudnianie oddychania lub odbieranie możliwości mówienia. Role służą wyłącznie badaniu sposobu przekazywania i zapisywania komunikatów.
+
+### 21.1. 🎯 Cele kształcenia
+
+Po zakończeniu pracowni uczestnik potrafi:
+
+- wyjaśnić różnicę między metodą przekazywania odpowiedzi a źródłem informacji;
+- zaplanować papierową symulację rozmowy z użyciem jednoznacznych sygnałów wyboru, korekty i przerwania;
+- przedstawić otwarte pytanie o dolegliwość i dostępne możliwości odpowiedzi, bez wymuszania wyboru ani sugerowania treści;
+- sprawdzić, czy osoba potwierdza odczytaną przez rozmówcę treść, oraz odróżnić potwierdzenie komunikatu od zgody na czynność medyczną;
+- sporządzić notatkę rozróżniającą potwierdzoną wypowiedź, relację opiekuna, interpretację rozmówcy i informację nieuzyskaną;
+- rozpoznać, kiedy warunki komunikacji są niewystarczające i należy zwrócić się o profesjonalne wsparcie.
+
+### 21.2. 📚 Fundament teoretyczny: prawo do wypowiedzi a mechanika odpowiedzi
+
+Komunikacja wspomagająca i alternatywna (AAC) obejmuje sposoby wspierania porozumiewania się, gdy sama mowa nie wystarcza do wyrażania potrzeb, pytań lub informacji. Nie jest jednym urządzeniem. Może korzystać z pisma, gestów, symboli, tablic literowych, systemów elektronicznych lub innych sposobów dostosowanych do konkretnej osoby. Wytyczne i materiały zawodowe ASHA [1] oraz RCSLT [2] podkreślają znaczenie indywidualnego doboru sposobu komunikacji i współpracy z osobą korzystającą z AAC.
+
+To, że osoba odpowiada za pomocą niewielu ruchów, przez wskazanie symbolu albo z opóźnieniem, nie uprawnia rozmówcy do uznania jej za niezdolną do zrozumienia pytania. Nie można też z pojedynczej odpowiedzi wyciągać wniosku o pełnym zakresie jej możliwości. Sposób ekspresji informacji i jej rozumienie są odrębnymi aspektami, które należy traktować z szacunkiem. Jeśli potrzebna jest profesjonalna ocena komunikacji, uczestnik kursu nie zastępuje odpowiedniego specjalisty.
+
+W tej lekcji rozróżniamy trzy role:
+
+| Rola | Co wnosi do rozmowy? | Jak zapisać źródło? |
+| --- | --- | --- |
+| Osoba udzielająca wywiadu | Własną obserwację, doświadczenie i odpowiedź | „Osoba wskazała i potwierdziła…” |
+| Partner komunikacyjny lub tłumacz | Pomaga dotrzeć do komunikatu, przedstawić opcje albo odczytać znaki | „Wypowiedź przekazana z udziałem…”; źródłem nadal pozostaje osoba, jeżeli przesłanie jest jej |
+| Osoba towarzysząca | Może przekazać własne spostrzeżenia, których nie należy mylić z wypowiedzią osoby badanej | „Według relacji osoby towarzyszącej…” |
+
+Te same osoby mogą pełnić więcej niż jedną rolę, dlatego w notatce wskazujemy konkretną funkcję przy danej informacji. Przykładowo opiekun może odczytywać po kolei nazwę każdej opcji, ale następnie dodać własną uwagę o tym, kiedy zauważył zmianę zachowania. Pierwsza czynność stanowi wsparcie komunikacji; druga jest odrębnym źródłem wywiadu. Nie wolno ich automatycznie połączyć.
+
+Szczególne znaczenie ma język pytania. W wywiadzie endokrynologicznym istotne mogą być takie sprawy, jak zmiana samopoczucia, sen, odczuwanie ciepła lub zimna, apetyt i chronologia dolegliwości. Nie zakładamy jednak, że każdy rozmówca używa tych samych nazw albo że każda dolegliwość ma przyczynę hormonalną. Jeżeli nasze pytanie oferuje zbyt wąski zestaw odpowiedzi, istnieje ryzyko, że w dokumentacji znajdzie się najbliższa z dostępnych opcji zamiast rzeczywistej wypowiedzi.
+
+NICE w zaleceniach dotyczących doświadczenia pacjenta [3] przedstawia dostosowanie komunikacji, uwzględnienie potrzeb i preferencji oraz włączanie osoby w rozmowę. Polski Standard Dostępności Szpitali [4] wskazuje sposoby komunikacji dostosowane do potrzeb pacjenta, w tym AAC. Materiały te wspierają ogólną zasadę dostępności, lecz szczegółowe warunki prawne i organizacyjne ustala się dla konkretnej placówki i sytuacji. Nie przedstawiamy autorskiej pracowni jako procedury uzyskiwania prawnie skutecznej zgody.
+
+### 21.3. 🎲 Przygotowanie papierowego modelu odpowiedzi
+
+Na kartce napisz dużymi, czytelnymi literami poniższe hasła. Nie wymagamy użycia kolorów ani znajomości określonej biblioteki piktogramów. Jeśli ktoś chce używać kart, może je wskazywać, podawać nazwę albo numer zgodnie z umówioną zasadą. W rzeczywistej rozmowie należy najpierw ustalić preferencje osoby, zamiast zakładać, że autorska tablica będzie dla niej odpowiednia.
+
+| Karta | Treść |
+| --- | --- |
+| 1 | Tak, to moja odpowiedź |
+| 2 | Nie, to nie moja odpowiedź |
+| 3 | Nie wiem / nie pamiętam |
+| 4 | Inna odpowiedź |
+| 5 | Powtórz pytanie |
+| 6 | Chcę przerwę / nie chcę odpowiadać teraz |
+| 7 | Chcę poprawić poprzednią odpowiedź |
+| 8 | Inny sposób rozmowy |
+
+Karty 1 i 2 odnoszą się do konkretnego komunikatu, który jest odczytywany, nie do wszystkich możliwych sformułowań. Jeżeli kursant odczytuje pytanie „Czy chodzi o wybudzanie w nocy?”, odpowiedź „Tak, to moja odpowiedź” oznacza, że osoba potwierdza tę treść w umownym ćwiczeniu. Nie oznacza zgody na leczenie czy badanie. Karta 4 chroni przed sytuacją, w której żadna podana możliwość nie odpowiada zamierzonej wiadomości. Karta 7 pozwala skorygować już zapisane zdanie, bez sugerowania osobie, że wcześniejsze rozumienie musi być zachowane.
+
+W drugiej części ćwiczenia przykładowe karty tematyczne zawierają odpowiedzi: „rano”, „po południu”, „wieczorem”, „w nocy”, „o różnej porze”. Przygotuj też karty „żadna z tych odpowiedzi”, „nie pamiętam”, „chcę powiedzieć coś własnymi słowami”. Nie wszystkie wybory muszą zostać zaoferowane jednocześnie; tempo i sposób prezentacji są częścią umówionej komunikacji.
+
+W technice określanej jako skanowanie wspomagane przez partnera partner kolejno przedstawia możliwości, a rozmówca korzystający ze wsparcia wskazuje wybraną za pomocą wcześniej ustalonego sygnału [1,2]. W ćwiczeniu stosujemy jedynie jawne podanie numeru karty, bez interpretowania naturalnych ruchów ciała. Gdy kursant nie wskaże żadnej karty, partner nie tworzy za niego odpowiedzi. Jest to **brak uzyskanego komunikatu**, nie automatyczna odmowa ani dowód braku dolegliwości.
+
+### 21.4. 📝 Przykład rozwiązany krok po kroku
+
+Fikcyjna karta rozmówcy P17 zawiera informację, że uczestnik od kilku dni doświadcza zmiany snu. Nie mówi, na czym zmiana polega ani z jakiej wynika przyczyny. W roli osoby prowadzącej wywiad działa kursant A. Kursant B pełni rolę rozmówcy P17; kursant C obserwuje jakość dokumentacji. Nie ma prawdziwego pacjenta ani rzeczywistych danych medycznych.
+
+| Etap rozmowy | Sytuacja w modelu | Prawidłowy zapis |
+| --- | --- | --- |
+| 1. Otwarcie | A pyta: „Co zmieniło się w Twoim śnie?” B wybiera kartę 4, „inna odpowiedź”. | Temat podjęto; pierwsza odpowiedź wymaga uzupełnienia. |
+| 2. Doprecyzowanie | B własnymi słowami podaje: „Budzę się i nie zasypiam od razu”. | Własna relacja osoby: wybudzanie i trudność ponownego zaśnięcia. |
+| 3. Pora | A pyta o porę, przedstawia karty. B wybiera „w nocy”. | Wybrany opis pory: noc. |
+| 4. Odczyt | A mówi: „Rozumiem, że w nocy budzisz się i nie zawsze od razu ponownie zasypiasz. Czy tak mam to zapisać?”. B wybiera kartę 1. | Treść odczytana i potwierdzona. |
+| 5. Częstotliwość | A pyta: „Jak często to się zdarza?”. B wybiera „nie wiem”. | Częstotliwość nieustalona; osoba odpowiada, że nie wie. |
+| 6. Relacja towarzyszącego | Fikcyjna osoba towarzysząca uważa, że trudności powtarzały się od tygodnia. | Oddzielna relacja towarzyszącego; nie przypisujemy jej osobie P17. |
+
+Przeczytaj proponowaną notatkę: „P17, rozmowa szkoleniowa. Osoba przekazała własną wypowiedź oraz wybrała określenie pory nocnej na umownej tablicy. Odczytaną informację o wybudzaniu i trudności w ponownym zaśnięciu potwierdziła. Nie zna dokładnej częstotliwości. Według osoby towarzyszącej trudności obserwowano od około tygodnia. Czas początku z relacji osoby badanej nie został dokładnie ustalony”. Notatka nie zawiera przypuszczeń o przyczynie zmiany snu i nie przypisuje obserwacji opiekuna rozmówcy.
+
+Jeżeli A wpisałby „bezsenność spowodowana zaburzeniem hormonalnym” albo „pacjent budzi się każdej nocy od tygodnia”, dodałby do danych twierdzenia, których przebieg rozmowy nie potwierdził. Pierwsze zdanie formułuje hipotezę jako rozpoznanie; drugie zamienia niepewną chronologię i informację nieuzyskaną w określoną częstość. W edukacji endokrynologicznej jakość dokumentacji wymaga powstrzymania się od takiego rozszerzenia.
+
+```mermaid
+flowchart TD
+A["Ustal preferowany sposób odpowiedzi"] --> B["Przedstaw pytanie i możliwości korekty"]
+B --> C{"Czy osoba wskazała odpowiedź?"}
+C -->|Niejasno lub brak sygnału| D["Nie dopisuj odpowiedzi; wyjaśnij lub odłóż"]
+C -->|Wyraźny wybór| E["Odczytaj wybraną treść"]
+E --> F{"Czy osoba ją potwierdza?"}
+F -->|Tak| G["Zapisz treść i sposób potwierdzenia"]
+F -->|Nie lub niepewność| H["Umożliw korektę lub inną formę"]
+H --> B
+D --> I["Udokumentuj ograniczenie kontaktu"]
+G --> I
+```
+
+**Tekst alternatywny:** ustalamy preferowany sposób odpowiedzi i przedstawiamy pytanie wraz z możliwością poprawienia komunikatu. Niejasny lub brakujący sygnał pozostaje ograniczeniem, którego nie uzupełniamy własnym przypuszczeniem. Wyraźnie wskazaną treść odczytujemy rozmówcy. Jeśli ją potwierdzi, zapisujemy treść i sposób potwierdzenia. Jeżeli jej nie potwierdzi albo chce poprawić odpowiedź, umożliwiamy zmianę sposobu rozmowy. Diagram dotyczy pracy z komunikatem, nie oceny zdolności do decyzji medycznej.
+
+### 21.5. 🧠 Dodatkowe scenariusze
+
+**Scenariusz A: potwierdzenie nie jest zgodą na czynność.** Kursant zapisał odpowiedź „częściej odczuwam zimno rano”, a osoba potwierdziła, że taką informację zamierzała przekazać. Drugi kursant w dokumentacji dodaje „zgoda na badanie”. To zdanie jest nieuprawnione. Potwierdzenie treści odczytanej z tablicy dotyczy wyłącznie określonego zdania. Proces podejmowania decyzji medycznych ma inne wymagania i nie można go zastąpić tą symulacją.
+
+**Scenariusz B: niepełna tablica.** Rozmówca chce wyjaśnić, że odczucia zmieniają się nieregularnie. Kursant oferuje tylko „rano”, „wieczorem” i „w nocy”. Rozmówca wskazuje „wieczorem”, chociaż w przekazanej informacji chciał opisać nieregularność. Uczestnik powinien udostępnić możliwość „inna odpowiedź”, a następnie doprecyzować wypowiedź i ponownie ją odczytać. Nie chodzi o zwiększanie liczby opcji bez końca, lecz o pozostawienie adekwatnej drogi wyrażenia informacji spoza przygotowanej listy.
+
+**Scenariusz C: spór o znaczenie gestu.** Partner mówi „to oznacza tak”, podczas gdy rozmówca wskazuje kartę „chcę poprawić”. W modelu uzgodniona wcześniej odpowiedź pisemna ma jawny sens i nie wolno zastąpić jej interpretacją partnera. Prowadzący pozwala wyjaśnić komunikat. W rzeczywistej sytuacji niejednoznaczność sposobu komunikacji może wymagać pomocy wykwalifikowanego specjalisty, zwłaszcza gdy nie można ustalić znaczenia sygnału lub osoba nie dysponuje zwyczajowo używanym narzędziem.
+
+### 21.6. ✍️ Ćwiczenia samodzielne
+
+Zapisz odpowiedzi przed przeczytaniem klucza. Oceniaj nie liczbę zadanych pytań, lecz wierność przekazanej treści i jej udokumentowanie.
+
+1. Pytanie kursanta brzmi: „Czy rano masz zmęczenie i zwiększony apetyt?”. Rozmówca wskazuje „tak”. Wyjaśnij, dlaczego odpowiedź jest niejednoznaczna. Zaproponuj dwa odrębne pytania i możliwość odpowiedzi, która nie pasuje do prostego „tak” lub „nie”.
+2. Osoba wybrała kartę „przerwa”. Na pytanie o zmianę apetytu nie uzyskano odpowiedzi. Wybierz prawidłowy zapis: (a) „brak zmiany apetytu”, (b) „odmówiła całego wywiadu”, (c) „informacja o zmianie apetytu nieuzyskana; osoba prosiła o przerwę”. Uzasadnij.
+3. Osoba towarzysząca odczytała opcje dotyczące pory zmęczenia. Osoba badana wybrała „rano” i potwierdziła odczyt. Następnie towarzyszący mówi, że według niego zmęczenie jest najbardziej zauważalne wieczorem. Zapisz te dwie informacje, nie próbując ustalać z nich średniej pory.
+4. Przeczytaj notatkę: „Osoba używająca AAC nie jest w stanie samodzielnie odpowiadać; opiekun potwierdził brak dolegliwości”. W dokumentacji ćwiczenia wiadomo jedynie, że tablica nie była dostępna podczas spotkania, a osoba towarzysząca nie zauważyła dolegliwości. Popraw zapis tak, aby pozostawić odróżnienie między warunkami rozmowy i spostrzeżeniem towarzyszącego.
+5. Przygotuj na papierze zestaw odpowiedzi do pytania o porę występowania fikcyjnej dolegliwości. Uwzględnij co najmniej trzy pory, odpowiedź spoza listy oraz korektę lub przerwę. Zaplanuj, jak odczytasz wybraną odpowiedź, aby rozmówca mógł ją potwierdzić. Nie dobieraj urządzenia medycznego i nie diagnozuj trudności komunikacyjnych.
+
+### 21.7. ✅ Klucz odpowiedzi i kryteria oceny
+
+1. Istnieją dwa odrębne przedmioty pytania: zmęczenie i apetyt. „Tak” może dotyczyć jednego lub obu. Można zapytać osobno: „Czy zauważasz zmianę zmęczenia rano?” oraz „Czy zauważasz zmianę apetytu rano?”, a następnie zaoferować „inna pora”, „nie wiem” albo własną wypowiedź. Jeśli osoba rozumie inaczej pojęcie zmęczenia, trzeba je doprecyzować.
+2. Poprawna jest odpowiedź (c). Prośba o przerwę nie stanowi odpowiedzi merytorycznej na pytanie o apetyt i nie dowodzi też odmowy całej rozmowy. Nie przypisujemy nieuzyskanej informacji wartości ujemnej.
+3. Przykład: „Osoba wskazała porę ranną i potwierdziła odczyt komunikatu, korzystając ze wsparcia partnera. Osoba towarzysząca obserwuje najbardziej widoczne zmęczenie wieczorem”. Obie informacje pozostają przypisane odpowiednim źródłom. Mogą opisywać odmienne perspektywy; nie są pomiarami do arytmetycznego uśredniania.
+4. Przykład: „W czasie rozmowy niedostępna była tablica AAC, dlatego nie uzyskano bezpośrednio wszystkich planowanych informacji. Według relacji osoby towarzyszącej nie zaobserwowano dolegliwości”. Nie rozstrzygamy ogólnej zdolności osoby do odpowiedzi ani nie przedstawiamy relacji towarzyszącego jako wypowiedzi pacjenta.
+5. Przykładowy zestaw: rano, po południu, wieczorem, w nocy, inna pora/własna odpowiedź, nie wiem, chcę poprawić, przerwa. Po wyborze odczytujemy dokładną treść oraz prosimy o potwierdzenie w uzgodniony sposób. Nie zakładamy, że karta o określonej porze odpowiada na pytanie o częstotliwość czy nasilenie dolegliwości.
+
+**Rubryka formacyjna (10 punktów):** zadanie 1 – 2 pkt za rozdzielenie dziedzin i dopuszczenie niebinarnych odpowiedzi; zadanie 2 – 2 pkt za prawidłowy zapis i uzasadnienie; zadanie 3 – 2 pkt za oddzielenie obu źródeł informacji; zadanie 4 – 2 pkt za opis bariery bez oceny osoby i prawidłowe przypisanie relacji; zadanie 5 – 2 pkt za dostępną listę i zaplanowanie jawnego potwierdzenia. Jeżeli kursant zapisuje brak sygnału jako „nie”, wraca do części 21.3. Jeżeli potwierdzenie treści utożsamia ze zgodą medyczną, wraca do scenariusza A.
+
+### 21.8. 📌 Słownik
+
+- **AAC:** komunikacja wspomagająca i alternatywna.
+- **Partner komunikacyjny:** osoba wspierająca proces przekazywania lub rozumienia wiadomości.
+- **Skanowanie wspomagane przez partnera:** forma pośredniego wyboru, w której partner przedstawia kolejno możliwości, a użytkownik wskazuje wybraną za pomocą ustalonego sygnału.
+- **Potwierdzenie komunikatu:** sprawdzenie, czy odczytana przez rozmówcę treść odpowiada intencji osoby udzielającej odpowiedzi.
+- **Informacja nieuzyskana:** element wywiadu, którego treści nie udało się ustalić; nie oznacza zaprzeczenia.
+- **Relacja osoby towarzyszącej:** wiadomość wynikająca z jej własnych doświadczeń lub obserwacji, a nie automatycznie z doświadczenia pacjenta.
+
+### 21.9. 🌍 Źródła i materiały edukacyjne
+
+Odnośniki sprawdzono w dostępnych wynikach wyszukiwania 25.12.2026. Materiałów filmowych nie odtwarzano. Przydatność odnośnika oceniono na podstawie opisu i autorstwa; materiał nie jest instrukcją dotyczącą konkretnej osoby.
+
+1. [American Speech-Language-Hearing Association – Augmentative and Alternative Communication](https://www.asha.org/Practice-Portal/Professional-Issues/Augmentative-and-Alternative-Communication/), USA, angielski, aktualizowany portal zawodowy, data odczytu powyżej. Wyjaśnia AAC, rolę partnera i technikę pośredniego wyboru.
+2. [Royal College of Speech and Language Therapists – AAC guidance](https://www.rcslt.org/members/clinical-guidance/augmentative-and-alternative-communication/augmentative-and-alternative-communication-guidance/), Wielka Brytania, angielski, zalecenia zawodowe, data wydania tej strony niepotwierdzona. Omawia dobór sposobu dostępu do komunikacji.
+3. [NICE CG138 – Patient experience in adult NHS services](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), Wielka Brytania, angielski, wytyczne opublikowane w 2012 r. (aktualizowany dokument). Przydatne do poznania zasad komunikacji dostosowanej do osoby.
+4. [Standard Dostępności Szpitali](https://zdrowie.gov.pl/dostepnosc/portal/download/file_id/34023/pid/978.html#page=148), Polska, polski, dokument dostępności, data odczytu powyżej. Pokazuje AAC jako jeden ze sposobów zapewniania dostępności informacyjno-komunikacyjnej.
+5. [Konferencja „Model aktywnej komunikacji AAC w praktyce”, część 1 – Zintegrowana Platforma Edukacyjna](https://zpe.gov.pl/a/konferencja-model-aktywnej-komunikacji-aac-w-praktyce-cz-1/DYtJiScCQ), Polska, polski, nagrania wykładów edukacyjnych (data wydarzenia niepotwierdzona). Zapoznanie z perspektywą praktyków w środowisku edukacyjnym; nie jest to wykład endokrynologii.
+6. [Speciálně pedagogické centrum Rukavička – Augmentativní a alternativní komunikace](https://www.spchk.cz/augmentativni-a-alternativni-komunikace-aak/), Czechy, czeski, materiał o sposobach komunikacji (data odczytu powyżej). Porównaj słownictwo i różnorodność pomocy AAC.
+7. [Výskumný ústav detskej psychológie a patopsychológie – Odborné postupy v pedagogickej a poradenskej praxi (2022)](https://vudpap.sk/wp-content/uploads/2022/08/Dieta-s-viacnasobnym-postihnutim-%E2%80%93vyuzitie-augmentativnej-alternativnej-komunikacie-AAK-v-logopedickej-praxi.pdf#page=2), Słowacja, słowacki, opracowanie zawodowe dotyczące dzieci i AAC. Jego wartość polega na pokazaniu indywidualnego doboru sposobu porozumiewania się; nie przenosimy zaleceń pediatrycznych na dorosłego bez specjalistycznej oceny.
+8. [Alberta Health Services, I CAN Centre for Assistive Technology – Helping children with communication disorders to be better understood (2018)](https://www.albertahealthservices.ca/assets/info/hpsp/if-hpsp-ca-practice-wise-2018-07-19.pdf#page=22), Kanada, angielski, materiał instytucjonalny pokazujący różne formy wyboru. Służy do porównania zasad, a nie do doboru metody dla rzeczywistego pacjenta.
+9. [Craig Hospital – Partner Assisted Scanning Using a Needs List (YouTube)](https://www.youtube.com/watch?v=XjtuTZrxPA4), USA, angielski, nagranie edukacyjne szpitala rehabilitacyjnego, opublikowane około 2024 r. Opis zapowiada pokaz komunikacji przez listę potrzeb.
+10. [Barnsley Hospital Assistive Technology – Using Partner Assisted Scanning on a Letterboard for Communication](https://assistivetech.barnsleyhospital.nhs.uk/resource/using-partner-assisted-scanning-on-a-letterboard-for-communication/), Wielka Brytania, angielski, instytucjonalna demonstracja wideo, opublikowana około 2020 r. Materiał przedstawia pośredni wybór liter.
+
+**Miniaturowe zadanie medialne:** porównaj materiał instytucjonalny polski i angielski, a następnie wypisz trzy cechy rozmowy dostępnej. Wybierz jeden materiał filmowy i sprawdź, czy partner daje czas, przedstawia opcje w sposób zrozumiały i umożliwia poprawę komunikatu. Każdą obserwację przypisz do jej źródła. Nie traktuj liczby wyświetleń filmu jako miernika prawdziwości twierdzeń. Nie kopiuj ilustracji ani nagrań bez odpowiednich praw. Nie dodano odnośników w innych językach, dla których nie potwierdzono trafnego materiału w tym przebiegu.
+
+### 21.10. 💡 Podsumowanie praktyczne
+
+Rzetelny wywiad nie zależy od tego, czy pacjent może wypowiedzieć długie zdanie. Zależy między innymi od dostępności kontaktu, odróżnienia pomocy przy komunikacji od zastępowania wypowiedzi oraz wiernego zapisu treści i ograniczeń. Ustal sposób rozmowy, zaproś do własnej odpowiedzi, odczytaj komunikat, umożliw korektę i zapisz źródło. Gdy znaczenie odpowiedzi pozostaje niepewne, nie uzupełniaj go własną interpretacją. Wymaga to cierpliwości, ale pozwala budować wywiad endokrynologiczny, w którym osoba pozostaje rzeczywistym uczestnikiem rozmowy, a dane są użyteczne dla uprawnionego zespołu.
+
