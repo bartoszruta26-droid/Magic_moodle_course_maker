@@ -4039,7 +4039,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 70.6. Dary Ducha Świętego
 - Plik: `70_06_dary_ducha_swietego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (504 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](70_06_dary_ducha_swietego.md)
 
 #### 70.7. Charyzmaty
 - Plik: `70_07_charyzmaty.md`
