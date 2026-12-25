@@ -4174,7 +4174,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.8. Duchowy wymiar prezbitera
 - Plik: `71_08_duchowy_wymiar_prezbitera.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](71_08_duchowy_wymiar_prezbitera.md)
 
 #### 71.9. Duchowy wymiar biskupa
 - Plik: `71_09_duchowy_wymiar_biskupa.md`
