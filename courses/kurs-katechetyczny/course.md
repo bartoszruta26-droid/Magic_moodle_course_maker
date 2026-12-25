@@ -2454,7 +2454,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 42.5. Świadek bierzmowania
 - Plik: `42_05_swiadek_bierzmowania.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](42_05_swiadek_bierzmowania.md)
 
 #### 42.6. Wybór imienia patronalnego
 - Plik: `42_06_wybor_imienia_patronalnego.md`
