@@ -979,4 +979,169 @@ Historia odkryć jest względnie stabilna, ale interpretacja ich znaczenia, naze
 
 ---
 
+---
+
+## 1.6.27. Warsztat historyczno-praktyczny: od tyroksyny do trijodotyroniny — sześć odrębnych pytań i dowody 📜
+
+**Czas:** 100 minut. Rozdział uzupełnia chronologię z części 1.6.4 i 1.6.5 o warsztat czytania źródeł dotyczących T4 i T3. Celem nie jest pamięciowe przywiązanie całego odkrycia do jednej daty, lecz rozumienie, co za konkretną datą i publikacją się kryje.
+
+> ⚠️ Pracujemy na kartkach, tytułach i metadanych historycznych publikacji oraz fikcyjnych symbolach. Nie odtwarzamy doświadczeń, dawnych preparatów, metod chemicznych, badań na zwierzętach lub ludziach. Nie używamy substancji, urządzeń, źródeł promieniowania ani materiału biologicznego. Dawne doświadczenia nie są wzorem dzisiejszych badań lub opieki. Nie wyprowadzamy zaleceń dotyczących suplementacji, podaży hormonów czy leczenia.
+
+### A. Cele i przygotowanie 📚
+
+Uczestnik:
+
+- Odróżnia dawne doniesienie o substancji nieznanej od identyfikacji konkretnej substancji w określonym materiale.
+- Oddziela wyodrębnienie związku, ustalenie struktury, syntezę, zaobserwowanie aktywności biologicznej, ustalenie przemiany in vivo i późniejsze zastosowanie kliniczne.
+- Porządkuje rekordy chronologicznie według dat publikacji i zaznacza dokładność daty (dzień, miesiąc, rok).
+- Rozumie, że wcześniejsza publikacja dotycząca innego pytania nie rozstrzyga pierwszeństwa w odpowiedzi na pytanie późniejsze.
+- Wykazuje, że kilka rekordów bibliograficznych pochodzących od tego samego zespołu nie jest automatycznie kilkoma niezależnymi doświadczeniami.
+- Przygotowuje uczciwą notatkę, która odróżnia pełną treść dowodu od wniosku możliwego tylko z tytułu.
+- Odróżnia historyczne obserwacje od współczesnej wiedzy i indywidualnych decyzji zdrowotnych.
+
+Przygotuj dziesięć karteczek z kodami źródeł, oś czasu, tabelę pytań i kalkulator. Osoba prowadząca może udostępnić tekst zamiast grafiki. W zadaniu nie trzeba czytać szczegółów dawnych procedur ani odtwarzać wyników liczbowych doświadczeń. Do osiągnięcia celów wystarczą tytuły, autorzy, oznaczenia publikacji i instytucjonalne omówienia. Ćwiczenie trwa: 20 minut teorii, 25 minut porządkowania źródeł, 20 minut modelu dowodowego, 20 minut pracy samodzielnej i 15 minut omówienia.
+
+### B. Teoria — odkrycie jest często słowem obejmującym kilka zdarzeń
+
+W historii nauki określenie „odkryto hormon” jest wygodnym skrótem. Skrót może jednak oznaczać wyizolowanie substancji, wyjaśnienie jej struktury, odróżnienie jej od innych związków, wykazanie obecności w określonym materiale, obserwację działania lub późniejsze ustalenie mechanizmu. Jedno wydarzenie nie musi wyczerpywać wszystkich pytań. Dlatego poprawna chronologia wymaga precyzyjnego nazwania zdarzenia.
+
+Przykładem są hormony tarczycy. Opracowanie historyczne udostępniane przez American Thyroid Association opisuje wyizolowanie kryształów przez Edwarda C. Kendalla w 1914 r. [16]. W 1926 r. ukazała się praca Haringtona o izolacji tyroksyny, a w 1927 r. Harington i Barger opublikowali pracę dotyczącą struktury i syntezy tyroksyny [17–18]. Dat tych nie traktuje się jako sprzecznych: odnoszą się do różnie określonych, kolejnych etapów. Nie próbujemy przy tym rekonstruować chemicznych procedur ani przypisywać absolutnego pierwszeństwa na podstawie pojedynczego wpisu.
+
+Podobnie historia T3 nie sprowadza się do pojedynczego wydarzenia. Gross i Pitt-Rivers w 1951 r. opisali jeszcze niezidentyfikowane związki jodu w ludzkim osoczu [19]. Rekord artykułu z 1 marca 1952 r. tych autorów dotyczy identyfikacji T3 w ludzkim osoczu [20]. Kolejna praca z 22 marca dotyczy aktywności fizjologicznej [21]. W 1953 r. opublikowali artykuł o wyodrębnieniu T3 z tarczycy i syntezie [22]. W 1955 r. Pitt-Rivers, Stanbury i Rapp opublikowali pracę o przemianie T4 do T3 in vivo [23]. W tym okresie także Roche i współpracownicy publikowali prace poświęcone T3, m.in. o związku z tyreoglobuliną [24]. Każda z tych publikacji odnosi się do sprecyzowanego aspektu badań. Nie wyciągamy z samych dat wniosku, że któryś z zespołów nie wniósł wkładu, jeśli jego inne publikacje ukazały się wcześniej lub później.
+
+Współczesny tekst American Thyroid Association [25] omawia T4 jako główny hormon wydzielany przez tarczycę i przemianę T4 do T3 w tkankach. To współczesne podsumowanie ustalonej wiedzy. Nie jest ono jednak tym samym źródłem co praca z 1952 roku. Uczeń może użyć obu materiałów do innych celów: źródło historyczne wskazuje etap rozwoju dowodu, a tekst aktualny pomaga zrozumieć miejsce tego odkrycia w fizjologii. Żadna z tych lektur nie uprawnia do indywidualnej interpretacji wyniku hormonalnego czy zalecenia terapii.
+
+### C. Sześć pytań o dowód
+
+| Pytanie | Jaki rodzaj informacji ma znaczenie? | Co nie wynika samoistnie? |
+|---|---|---|
+| Czy jest nieznany związek? | Doniesienie o wykryciu niezidentyfikowanej substancji | Dokładna nazwa chemiczna |
+| Czy można zidentyfikować substancję w materiale? | Wynik przypisania tożsamości substancji w określonym materiale | Jedyna droga jej powstawania |
+| Czy związek wyodrębniono? | Opis uzyskania określonej substancji | Wszystkie skutki działania w organizmie |
+| Czy ustalono strukturę lub opisano syntezę? | Zgodność modelu chemicznego i tożsamości określonego związku | Bezpieczeństwo terapeutyczne |
+| Czy wykazano aktywność biologiczną? | Ocenione następstwo w właściwym modelu lub warunkach | Mechanizm wszystkich obserwowanych efektów |
+| Czy zidentyfikowano przemianę in vivo? | Dowód przemiany jednej substancji w drugą w warunkach organizmu | Właściwe leczenie u konkretnej osoby |
+
+Wspomniane pytania mogą występować równolegle. Powyższa tabela nie narzuca stałej kolejności badań ani nie opisuje protokołu laboratoryjnego. Dla każdej pozycji trzeba odrębnie ustalić, jaki wniosek jest rzeczywiście udokumentowany i jaka pozostaje niepewność. Nie można z tytułu publikacji poznać automatycznie liczby uczestników, szczegółów metody, ograniczeń, rodzaju kontroli czy kompletności dowodu. Gdy zapoznano się jedynie z metadanymi, tak właśnie należy opisać zakres weryfikacji.
+
+### D. Pracownia główna — chronologia kart źródłowych ✍️
+
+Ułóż karty H1–H8 na osi czasu. Karty są krótkimi parafrazami tytułów publikacji z metadanych bibliograficznych — nie cytatami ich wyników. Zwróć uwagę, że źródła z datą miesięczną lub roczną nie mają tutaj podanego dnia.
+
+| Karta | Data publikacji | Zespół wg rekordu | Zakres tytułu |
+|---|---|---|---|
+| H1 | 1926 | Harington | Izolacja tyroksyny z tarczycy |
+| H2 | 1927 | Harington, Barger | Struktura i synteza tyroksyny |
+| H3 | 27.10.1951 | Gross, Pitt-Rivers | Niezidentyfikowane związki jodu w osoczu obok tyroksyny i jodku |
+| H4 | 01.03.1952 | Gross, Pitt-Rivers | Identyfikacja T3 w ludzkim osoczu |
+| H5 | 22.03.1952 | Gross, Pitt-Rivers | Aktywność fizjologiczna T3 |
+| H6 | 10.03.1952 | Roche i współpracownicy | Obecność T3 w tyreoglobulinie |
+| H7 | 03.1953 | Gross, Pitt-Rivers | Wyodrębnienie T3 z tarczycy i synteza |
+| H8 | 05.1955 | Pitt-Rivers, Stanbury, Rapp | Przemiana T4 do T3 in vivo |
+
+**Krok 1:** przyporządkuj każdej karcie co najmniej jedno z pytań w tabeli C i podaj chronologiczną kolejność publikacji.
+
+**Krok 2:** zaznacz na osobnej kartce rok publikacji H4, rok publikacji H7 i rok publikacji H8. Określ różnicę między nimi w numerach lat kalendarzowych. Osobno policz liczbę dni kalendarzowych między H4 a H5 (nie czas doświadczeń).
+
+**Krok 3:** podaj dwie rzeczy, których nie da się ustalić na podstawie podanej osi czasu: np. kiedy rozpoczęto badania, kiedy uzyskano dany rezultat, jak długo trwała recenzja, kto pierwszy doszedł do określonej hipotezy lub kiedy znaleziono potwierdzenie w pełnych wynikach. Nie utożsamiaj daty ukazania się artykułu z datą uzyskania pierwszego rezultatu.
+
+**Krok 4:** w parach przekształć zbyt szerokie zdanie „odkryto działanie hormonu w 1952 roku” w zdanie o zakresie konkretnego źródła: podaj nazwę substancji, rodzaj dowodu i datę publikacji. Wskaż, czy karta obejmuje identyfikację, aktywność, izolację i syntezę, czy przemianę.
+
+**Klucz:** kolejność H1, H2, H3, H4, H6, H5, H7, H8. H1 dotyczy izolacji T4; H2 jej struktury i syntezy; H3 niezidentyfikowanych związków; H4 identyfikacji T3 w ludzkim osoczu; H6 obecności T3 w odmiennym materiale (tyreoglobulinie); H5 aktywności fizjologicznej; H7 izolacji i syntezy; H8 przemiany. Rok 1953 różni się od 1952 o jeden w zapisie kalendarzowym; 1955 od 1952 o trzy, od 1953 o dwa. Nie są to dokładne interwały pomiarowe. Różnica dat publikacji H4 i H5 wynosi 21 dni. Nie świadczy to o czasie trwania badań nad aktywnością. Prawidłowy przykład notatki: „1 marca 1952 r. opublikowano pracę Grossa i Pitt-Rivers dotyczącą identyfikacji T3 w ludzkim osoczu; 22 marca odrębny artykuł tych autorów dotyczył aktywności fizjologicznej T3”.
+
+```mermaid
+flowchart TD
+    A["1926: izolacja T4"] --> B["1927: struktura i synteza T4"]
+    C["1951: niezidentyfikowane związki"] --> D["01.03.1952: identyfikacja T3 w osoczu"]
+    D --> E["10.03.1952: T3 w tyreoglobulinie - inny zespół"]
+    E --> F["22.03.1952: opis aktywności T3"]
+    F --> G["1953: izolacja T3 i synteza"]
+    G --> H["1955: przemiana T4 do T3 in vivo"]
+    B -. kontekst historyczny .-> D
+```
+
+Alternatywa tekstowa: na osi publikacji dotyczącej T4 zaznaczono 1926 i 1927. Druga oś obejmuje niezidentyfikowane związki z 1951 roku, trzy odrębne publikacje z marca 1952 roku (osocze, tyreoglobulina, aktywność), publikację o izolacji i syntezie z 1953 roku oraz o przemianie z 1955 roku. Strzałki oznaczają tylko uporządkowanie historyczne i kontekst, nie wynikanie przyczynowe między badaniami ani ich procedury.
+
+### E. Pracownia rozumowania — identyczny znak nie dowodzi identycznego zjawiska 🧩
+
+Wykorzystaj cztery całkowicie zmyślone karty, niezwiązane z rzeczywistymi badaniami biochemicznymi. Kod obiektu X i Y nawiązuje do abstrakcyjnych etykiet. Pozorna „reakcja Z” oznacza jedynie to, że autor zaznaczył wcześniej "tak" lub "nie" na papierze. Nie ma substancji, obserwacji organizmu, warunków doświadczenia ani pomiarów biologicznych.
+
+| Karta modelowa | Obiekt | Potwierdzona tożsamość w modelu | Reakcja Z w modelu |
+|---|---|---|---|
+| M1 | X | X | tak |
+| M2 | Y | Y | tak |
+| M3 | nieustalony | brak | tak |
+| M4 | X | X | brak informacji |
+
+Pytanie 1: czy trzy karty z oznaczeniem „tak” reprezentują trzy odrębne, zidentyfikowane obiekty o tej samej tożsamości? Nie. Wiemy o X i Y jako dwóch umownych obiektach, w M3 nie ma identyfikacji, a M4 zawiera brak zapisu reakcji.
+
+Pytanie 2: czy podobna reakcja X i Y dowodzi identycznej struktury? Nie. Dwa różne obiekty mogą mieć ten sam uproszczony znak reakcji. Na podstawie takiego oznaczenia nie ustalamy tożsamości ani mechanizmu działania.
+
+Pytanie 3: czy M4 dowodzi, że X nie ma reakcji Z? Nie. Nie ma informacji, więc nie przypisujemy wyniku „nie”.
+
+Pytanie 4: jeśli autor kolejnej karty M5 napisze „obiekt X może w pewnych warunkach modelowych zostać oznaczony jako Y”, jakie pytanie pozostanie otwarte? Trzeba wiedzieć, czy mowa o przemianie obiektu, zmienionej etykiecie w kartotece, błędzie zapisu czy hipotezie. Nie zakładamy automatycznie przemiany na podstawie podobnej reakcji. Pytanie ilustruje odrębność struktury, aktywności oraz przemiany z osi historii, nie jest modelem biochemicznym tarczycy.
+
+### F. Pracownia krytycznego czytania — kto i co potwierdził?
+
+Karta streszczenia napisana przez fikcyjnego redaktora: „W 1952 roku odkryto T3 i od razu ustalono wszystkie zasady jego powstawania. Cztery publikacje Grossa i Pitt-Rivers stanowią cztery niezależne zespoły dowodowe”.
+
+Uczestnik ma poprawić tę wypowiedź i uzasadnić każdą zmianę. **Klucz:** w 1952 r. ukazały się publikacje dotyczące identyfikacji T3 w osoczu, aktywności oraz inne prace poświęcone jego występowaniu. Osobna pozycja z 1955 r. dotyczy przemiany T4 do T3. Sformułowanie „wszystkie zasady” jest nieuzasadnione. Cztery publikacje H3, H4, H5, H7 przypisano temu samemu duetowi autorów. Nie są czterema niezależnymi zespołami. To również nie znaczy, że prezentują identyczne dane — z samej listy autorów i tytułów nie ustalimy, w jakim zakresie badania się pokrywały. Pozostałe źródła o innych autorach wymagają oddzielnej oceny zakresu.
+
+Przykładowa poprawka: „W latach 1951–1955 opublikowano wiele prac nad związkami jodu, w tym nad T3, odpowiadających na różne pytania. Na przykład w marcu 1952 ukazały się odrębne publikacje o identyfikacji T3 w osoczu i aktywności fizjologicznej, a w 1955 praca o przemianie T4 do T3 in vivo. Lista bibliograficzna świadczy o wielu publikacjach, ale bez analizy treści nie rozstrzyga pełnej niezależności dowodów”.
+
+### G. Pięć niezależnych ćwiczeń z kluczem
+
+1. **Precyzja daty:** publikacja A opisana jedynie jako „marzec 1953”, B jako „11 marca 1953”. Czy można stwierdzić, która ukazała się wcześniej? **Odpowiedź:** nie, dzień A jest nieustalony. Nie wolno dopisać pierwszego dnia miesiąca.
+2. **Rodzaj zdarzenia:** autor podaje nazwę określonej substancji wyodrębnionej z materiału, ale nie ma danych o jej fizjologicznej aktywności. Czy dowodzi to konkretnego efektu hormonalnego? **Odpowiedź:** nie. Tożsamość związku i aktywność to odrębne pytania.
+3. **Związek a przemiana:** w modelowych kartach równocześnie występują X i Y. Czy taka obserwacja dowodzi, że X wytwarza się z Y? **Odpowiedź:** nie, współwystępowanie nie wykazuje kierunku przemiany.
+4. **To samo autorstwo:** czy cztery publikacje z tymi samymi autorami dowodzą czterokrotnej niezależnej reprodukcji? **Odpowiedź:** nie. Potrzeba danych o metodach, zakresie badań i niezależności, nie liczby wpisów.
+5. **Źródło historyczne a decyzja zdrowotna:** ktoś prosi o indywidualną zmianę leczenia, powołując się na pracę z 1952 r. **Odpowiedź:** nie dopuszczamy takiego wniosku. Historyczny artykuł może ilustrować rozwój nauki, nie zastępuje indywidualnej oceny oraz aktualnych zaleceń.
+
+### H. Rubryka warsztatu — 12 pkt
+
+Sześć kryteriów, każde oceniane w skali 0–2 (0 brak/błąd, 1 częściowo, 2 poprawnie z uzasadnieniem):
+
+1. Właściwe rozróżnienie sześciu pytań o dowód.
+2. Poprawna chronologia H1–H8 i zachowanie precyzji dat.
+3. Wyjaśnienie 21 dni między publikacjami, nie czasem eksperymentu.
+4. Rozpoznanie ograniczeń fikcyjnych kart M1–M4.
+5. Krytyczna korekta streszczenia i rozróżnienie autorstwa od niezależności danych.
+6. Ocena różnych źródeł i bezpieczne granice wnioskowania bez indywidualnych zaleceń.
+
+Przykład informacji zwrotnej: „Dobrze rozróżniłeś rok 1952 i 1955. Dopowiedz, które prace dotyczą identyfikacji w osoczu, a które przemiany w organizmie. Nie przypisuj tytułowi wniosku o pełnym mechanizmie”. Zaliczenie ćwiczenia nie jest kwalifikacją do badania ani konsultowania pacjentów.
+
+### I. Słownik
+
+**Źródło pierwotne:** materiał wytworzony przez uczestników lub autorów konkretnej pracy; **opracowanie historyczne:** późniejsza rekonstrukcja i interpretacja wydarzeń; **metadane:** m.in. autorzy, tytuł, czasopismo, rok i identyfikator publikacji; **identyfikacja:** przypisanie określonej tożsamości substancji; **izolacja:** wyodrębnienie substancji; **synteza:** uzyskanie jej w wyniku określonych procesów chemicznych; **przemiana in vivo:** przemiana zachodząca w organizmie; **niezależna reprodukcja:** niezależnie przeprowadzona ocena zagadnienia, nie kolejny wpis bibliograficzny; **rozpoznanie:** kompetentna ocena kliniczna, nie wniosek z historii nauki.
+
+### J. Bibliografia i międzynarodowe media 🌐
+
+Stan sprawdzenia stron i opisów wyszukiwania: 25.12.2026. Numery [1–15] odnoszą się do wcześniejszej bibliografii rozdziału. Do poniższych historycznych prac odsyłamy głównie przez rekordy bibliograficzne; nie deklarujemy weryfikacji pełnych metod dawnych doświadczeń.
+
+16. [American Thyroid Association: Discoverers of Thyroid Landmarks — Kendall](https://www.thyroid.org/wp-content/uploads/timeline/sawin-discoverers-thyroid-landmarks.pdf#page=5), EN, opracowanie historyczne.
+17. [Harington, 1926, Chemistry of Thyroxine: Isolation of Thyroxine from the Thyroid Gland](https://pubmed.ncbi.nlm.nih.gov/16743658/), EN, rekord źródła pierwotnego.
+18. [Harington i Barger, 1927, Chemistry of Thyroxine: Constitution and Synthesis of Thyroxine](https://pubmed.ncbi.nlm.nih.gov/16743801/), EN.
+19. [Gross i Pitt-Rivers, 27.10.1951, Unidentified iodine compounds in human plasma](https://pubmed.ncbi.nlm.nih.gov/14874504/), EN.
+20. [Gross i Pitt-Rivers, 01.03.1952, The identification of T3 in human plasma](https://pubmed.ncbi.nlm.nih.gov/14898765/), EN, rekord bibliograficzny.
+21. [Gross i Pitt-Rivers, 22.03.1952, Physiological activity of T3](https://pubmed.ncbi.nlm.nih.gov/14909477/), EN.
+22. [Gross i Pitt-Rivers, 03.1953, Isolation from thyroid gland and synthesis](https://pubmed.ncbi.nlm.nih.gov/13032123/), EN.
+23. [Pitt-Rivers, Stanbury, Rapp, 05.1955, Conversion of thyroxine to T3 in vivo](https://pubmed.ncbi.nlm.nih.gov/14367478/), EN.
+24. [Roche i wsp., 10.03.1952, obecność T3 w tyreoglobulinie](https://pubmed.ncbi.nlm.nih.gov/12979271/), FR (rekord z tytułem angielskim).
+25. [American Thyroid Association: Thyroid Function Tests](https://www.thyroid.org/thyroid-function-tests/), EN, współczesny materiał edukacyjny, nie źródło pierwotne historii.
+
+| Region i język | Materiał i data | Pytanie do refleksji |
+|---|---|---|
+| Polska, PL | [Instytut Matki i Dziecka: Tarczyca](https://przesiew.imid.med.pl/tarczyca.html), data nieustalona | Wskaż, gdzie rozdzielono powstawanie hormonów tarczycy i regulację ich wydzielania. |
+| Czechy, CZ | [NZIP: trijodtyronin](https://www.nzip.cz/rejstrikovy-pojem/6070), data nieustalona | Porównaj dzisiejszą definicję T3 z zakresem tytułu H4. |
+| Słowacja, SK | [Uniwersytet Komeńskiego: Ochorenia endokrinného systému](https://www.fmed.uniba.sk/fileadmin/lf/sluzby/akademicka_kniznica/PDF/Elektronicke_knihy_LF_UK/Ochorenia_endokrinneho_systemu.pdf#page=7), materiał akademicki, data wersji nieustalona | Jak materiał odróżnia T4, T3 i działanie receptorowe? Nie wykorzystuj starszych wskazań klinicznych. |
+| Rosja, RU | [Narodowe Centrum Terapii i Medycyny Prewencyjnej: funkcje tarczycy](https://gnicpm.ru/articles/novosti/shhitovidnaya-zheleza-ee-funkczii-i-bolezni.html), 2021 wg opisu | Odszukaj rosyjskie nazwy obu hormonów. Tekst popularny nie zastępuje wytycznych. |
+| Chiny, ZH | [Instytucjonalny materiał NHC o fizjologii jodu](https://www.nhc.gov.cn/ewebeditor/uploadfile/2018/05/20180515144010634.pdf#page=7), 2018 | Zauważ międzynarodowe oznaczenia T3/T4 w innym języku; nie przenoś zaleceń dotyczących podaży jodu. |
+| Indie, EN | [Khan Academy India: Thyroid gland hormones T3 and T4](https://www.youtube.com/watch?v=bn66WhDZ3_E), 15.03.2023 | Jak opis filmu wyjaśnia ogólną rolę hormonów, nie będąc dowodem historycznym ani instrukcją leczenia? |
+| Australia, EN | [healthdirect: Thyroid gland](https://www.healthdirect.gov.au/anatomy/thyroid-gland), strona edukacyjna, 2024 wg metadanych | Wskaż różnicę współczesnego opisu anatomiczno-fizjologicznego i źródeł historycznych. |
+
+Wideo nie było odtwarzane. Skorzystaj z publicznych opisów lub z materiałów tekstowych, jeśli film nie jest dostępny. Nie kopiuj ilustracji, nagrań ani szczegółowych opisów dawnych doświadczeń. Nie wykorzystuj kursu do samodzielnej interpretacji klinicznej. Recenzja endokrynologa i historyka nauki oraz próbny import Moodle pozostają do wykonania.
+
+
+---
+
 **Koniec rozdziału 1.6. Historia endokrynologii i odkryć hormonalnych.**
