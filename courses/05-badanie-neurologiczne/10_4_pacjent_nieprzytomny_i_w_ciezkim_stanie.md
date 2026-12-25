@@ -408,6 +408,118 @@ Urządzenia do ilościowego pomiaru reakcji źrenic mogą dostarczać bardziej p
 
 ---
 
+
+### 8.8. 🧩 Pełny warsztat na kartach: asymetria a zmiana obu wartości
+
+#### Cel i granice zajęcia
+
+Po 80 minutach uczestnik rozróżnia wielkość obiektu po każdej stronie, różnicę ze znakiem i bezwzględną między stronami, zmianę każdej strony w czasie oraz zmianę średniej obu stron. Potrafi wyjaśnić, dlaczego identyczna asymetria nie oznacza identycznego stanu, i dlaczego wartość zbiorcza nie zastępuje oddzielnego zapisu. Zachowuje informację o metodzie, jednostce, orientacji, warunkach i chwili obserwacji. Warsztat rozwija krótki punkt 8.7 dotyczący odrębnych parametrów ilościowych – nie jest instrukcją badania źrenic.
+
+Praca odbywa się wyłącznie na papierowych modelach dwóch prostokątnych kart oznaczonych L i P. Skale są abstrakcyjne i wyrażone w punktach K; nie są milimetrami, parametrami pupilometru ani wartościami źrenic człowieka. Nie używamy latarki, nie oświetlamy oczu, nie dotykamy osób, nie wykonujemy badania odruchów ani nie nagrywamy oczu. Nie korzystamy z faktycznych danych osób nieprzytomnych ani chorych. Całość służy ćwiczeniu dokumentowania, a nie lokalizacji uszkodzenia lub określaniu rokowania. W przypadku utraty przytomności lub nagłego pogorszenia u realnej osoby natychmiastowa pomoc ma pierwszeństwo, niezależnie od kompletności dokumentacji i wyniku rachunku.
+
+#### 📚 Teoria: różne informacje w tej samej parze
+
+W dokumentacji neurologicznej odrębny zapis cech obu źrenic ma znaczenie, ponieważ wielkość i reaktywność są odrębnymi obserwacjami. NICE NG232 wymienia informacje o wielkości i reaktywności źrenic w minimalnym zestawie dokumentowania po urazie głowy [1]. Jest to kontekst konkretnej grupy pacjentów, nie uniwersalny harmonogram ani instrukcja dla osoby uczącej się samodzielnego badania. Badania porównujące ocenę wzrokową z pomiarami automatycznymi pokazują, że warto zachować informację o sposobie uzyskania wyniku oraz jego ograniczeniach [2–3]. Nie dowodzą, że jedna liczba zastępuje całość stanu lub pozwala ustalić rokowanie.
+
+Rozpatrzmy w umownym modelu dwa prostokąty. Każdy ma przypisaną wartość długości w punktach K. Oznaczenia L i P pozostają nazwami kart, nawet jeśli odwrócimy arkusz na stole. Definiujemy różnicę D = L − P. Jeżeli L ma wartość 12 K, P ma 8 K, różnica D wynosi +4 K. Wielkość bezwzględna różnicy |D| to 4 K i nie zachowuje kierunku. W odwróconej parze L = 8, P = 12 różnica ma wartość −4 K, lecz wartość bezwzględna nadal wynosi 4. Raport „różnica 4” nie rozstrzyga, która karta jest większa.
+
+Gdy w następnym momencie obie wartości powiększą się o 2, L = 14 i P = 10, D pozostanie +4. Nie oznacza to niezmienności obu kart. Zmienność wspólna dla dwóch stron może pozostawiać ich różnicę bez zmian. Odwrotna pomyłka także jest możliwa. Średnia U = (L+P)/2 może pozostać taka sama, mimo że jedna wartość rośnie, a druga maleje. Przykład: przejście od L=10, P=10 do L=12, P=8 pozostawia U=10, lecz zmianie ulega D. Nie jest uprawnione utożsamianie niezmienionej średniej ze stabilnością obu stron.
+
+W pełnym modelu, jeśli znamy U i D ze znakiem oraz definicję obu wielkości, możemy odtworzyć L = U+D/2 i P = U−D/2. To algebraiczna zależność między trzema sposobami opisu tej samej pary. Nie jest to sposób odtwarzania rzeczywistej wartości, gdy źródła, definicje, zaokrąglenia lub czasy nie są znane. Jeżeli dysponujemy tylko |D| i U, możemy otrzymać dwie możliwe strony, ale nie wiemy, której odpowiada która wartość, o ile różnica nie jest zerowa. Dlatego w praktycznym zapisie zachowujemy oddzielne obserwacje stron i oznaczenia źródłowe.
+
+Podobnie rozróżniamy różnicę między stronami w chwili A od zmian każdej strony między chwilą A i B. Jeżeli w A L=12, P=8, a w B L=11, P=9, to D_A=4, D_B=2, zmiana D wynosi −2. Jednocześnie zmiana L wynosi −1, a P +1. Samo zmniejszenie różnicy nie rozstrzyga, która z kart zmieniła się i w jaki sposób, jeżeli nie znamy ich wartości pierwotnych. Nie jest to miara poprawy klinicznej: zbliżenie dwóch liczb może mieć rozmaite przyczyny. W rzeczywistej neurologii ocena zależy od innych danych, stanu bieżącego i właściwego kontekstu.
+
+#### 📝 Trzy warstwy dokumentacji i brak danych
+
+Pierwsza warstwa to obserwacja: kto, kiedy i jak uzyskał określoną wartość oraz której strony dotyczy. Druga to wynik pochodny: np. różnica policzona z dwóch porównywalnych wartości. Trzecia to interpretacja kliniczna, wymagająca znajomości okoliczności i odpowiednich kompetencji. W modelu uczymy się tylko pierwszych dwóch i granic ich znaczenia. Nawet przy równych modelowych wartościach nie możemy powiedzieć, czy zakończyła się choroba lub czy stan osoby jest bezpieczny.
+
+Nie wszystkie raporty zawierają dwie wartości z tego samego momentu. Jeżeli L opisano w chwili A, P dopiero w chwili B, wynik L_A−P_B można wprawdzie formalnie obliczyć, ale nie jest różnicą równoczesnej pary. Nie znamy sytuacji obydwu kart w A ani obydwu w B. Podobnie gdy w drugim raporcie umieszczono dwie wartości z różnych metod, nie zakładamy porównywalności bez opisania warunków. To nie jest twierdzenie o tym, że jedna metoda jest lepsza dla każdej osoby; badania dotyczą konkretnych populacji i metod [2–4].
+
+| Zapis modelowy | Właściwe znaczenie | Czego nie rozstrzyga |
+|---|---|---|
+| L=12, P=8, chwila A | D=+4, moduł D=4, U=10 | Stanu klinicznego |
+| L=8, P=12, chwila A | D=−4, moduł D=4, U=10 | Identyczności układu z poprzednim |
+| L=14, P=10, chwila A | D=+4, U=12 | Równości obu długości z pierwszą parą |
+| L=12 w A, P=8 w B | Różne chwile, brak jednoczesnej pary | Różnicy między stronami w danej chwili |
+| L=12, P nieustalone w A | Znana jedna strona | Różnicy, średniej ani równości |
+
+W ostatnim wierszu nie wpisujemy P=0. Zero jest wartością modelową i miałoby zupełnie inne znaczenie niż brak obserwacji. Nie kopiujemy też L do rubryki P w celu uzyskania pełnej tabeli: byłoby to przyjęcie nieudowodnionej symetrii. Gdy zastosowana metoda zaokrągla wynik do pewnej jednostki, nie dopisujemy dodatkowych miejsc po przecinku bez danych. Opis powinien zachować oryginalną postać liczby, źródło i informację o tym, że różnica została obliczona, a nie bezpośrednio zaobserwowana.
+
+#### 🗺️ Diagram interpretacji
+
+~~~mermaid
+flowchart TD
+ A["Najpierw stan obecny i możliwość zagrożenia"] --> B{"Nagła sytuacja alarmowa?"}
+ B -->|Tak| C["Natychmiastowa pomoc bez rachunków"]
+ B -->|Nie w modelu| D["Odczytaj strony, źródło i moment"]
+ D --> E{"Czy para ma zgodne odniesienie?"}
+ E -->|Nie lub niewiadoma| F["Zachowaj wartości i brak porównywalności"]
+ E -->|Tak| G["Oblicz D ze znakiem, moduł i średnią"]
+ G --> H["Porównaj każdą kartę w czasie"]
+ F --> I["Przekaż granicę danych"]
+ H --> I
+ I --> J["Bez przypisywania przyczyny i rokowania"]
+~~~
+
+Alternatywa tekstowa: najpierw sprawdza się, czy stan wymaga natychmiastowej pomocy, której nie opóźnia się obliczeniami. W fikcyjnym modelu rozpoznaje się oznaczenia stron, moment i źródło. Jeśli para nie ma zgodnego odniesienia, nie oblicza się jej asymetrii jako obserwacji równoczesnej. Dla pary zgodnej można obliczyć podpisaną różnicę, moduł i średnią, a następnie porównać obie karty w czasie. Na końcu przekazuje się ograniczenia. Diagram nie stanowi sposobu klasyfikacji stanów zagrożenia.
+
+#### ✍️ Przykład rozwiązany krok po kroku
+
+Prowadzący rozłożył karty A–D. Każda dotyczy tej samej abstrakcyjnej definicji K i jednakowego sposobu zapisu. Jedynie w D chwila odczytu strony P jest nieznana.
+
+| Moment | L K | P K | U K | D K |
+|---|---:|---:|---:|---:|
+| A | 12 | 8 | ? | ? |
+| B | 15 | 11 | ? | ? |
+| C | 11 | 15 | ? | ? |
+| D | 13 | 11 (moment nieustalony) | ? | ? |
+
+A: U=(12+8)/2=10, D=+4, moduł 4. B: U=13, D=+4, moduł 4. Różnica między stronami pozostała taka sama, ale obie wartości zwiększyły się o 3. Zmiana U to +3. Raport podający tylko D ukrywa zmianę obu kart.
+
+C: U=13, D=−4, moduł 4. W porównaniu z B średnia jest identyczna, moduł również. Jednak zmiana L wyniosła −4, a P +4. Zmieniło się, po której stronie jest większa wartość. Jeżeli zapiszemy tylko „różnica 4”, utracimy tę informację. Wartość D spadła o 8 K, ale nie oznacza to spadku długości każdej karty o 8.
+
+D: według zapisanych dwóch liczb formalna różnica wynosi 13−11=2. Nie zapisujemy jej jako różnicy jednoczesnej pary, ponieważ nie ma pewnej chwili odczytu P. U także nie ma uzasadnienia jako średnia obu kart w D. W notatce zachowujemy „L=13 w D; P=11, chwila nieustalona; brak potwierdzonej pary w D”. Taka notatka dokładnie rozpoznaje lukę.
+
+Wniosek modelowy brzmi: „A i B mają tę samą różnicę ze znakiem, lecz obie wartości wzrosły; B i C mają tę samą średnią i moduł różnicy, ale przeciwny znak D oraz inne wartości stron. D pozostało nieporównywalne w czasie.” Nie interpretujemy wyniku klinicznie. W realnej sytuacji alarmowej należałoby natychmiast działać w odpowiedniej ścieżce pomocy, niezależnie od tego, czy dostępna dokumentacja pozwala policzyć wszystkie pola.
+
+#### 🧑‍🏫 Zadania samodzielne
+
+1. A: L=7, P=5; B: L=10, P=8. Oblicz D, |D|, U oraz zmiany obu stron. Wyjaśnij dlaczego równość D nie dowodzi stabilności kart.
+2. C: L=6, P=10; D: L=10, P=6. Porównaj U, D i |D| oraz kierunek zmian. Który wynik zachowuje informację o stronie większej wartości?
+3. Fikcyjna kartka podaje U=9 oraz |D|=4, bez kierunku. Wypisz dwie możliwe pary L/P i wyjaśnij, dlaczego nie wolno wybrać jednej bez danych. Inna kartka ma tylko L=11 i brak P. Czy można wtedy ustalić różnicę?
+4. Starszy raport zawiera opis równych wartości obu stron. W aktualnej fikcyjnej relacji osoba nagle straciła przytomność. Kolega proponuje, aby przed wezwaniem pomocy ustalić uśrednione wartości. Wytłumacz błąd i sformułuj krótki przekaz bez diagnozy, podając to, co wiadomo o aktualnym stanie.
+
+#### ✅ Klucz odpowiedzi i ocena formacyjna
+
+1. A: D=+2, moduł 2, U=6. B: D=+2, moduł 2, U=9. L i P wzrosły o 3 K, więc średnia wzrosła o 3 mimo stałej różnicy. Nie wnioskujemy o stanie rzeczywistym.
+2. C: U=8, D=−4, moduł 4. D: U=8, D=+4, moduł 4. L rośnie o 4, P maleje o 4. Znak D zachowuje informację, która karta ma większą wartość. Moduł i średnia tej informacji nie zachowują.
+3. Dwa dopuszczalne układy: L=11, P=7 lub L=7, P=11. Przy U=9 suma wynosi 18, a moduł różnicy 4. Bez kierunku nie wybieramy żadnego jako pewnego. Gdy znamy tylko L=11, nie znamy P, więc nie wyznaczamy ani D, ani U.
+4. Nagła utrata przytomności wymaga natychmiastowej pomocy w rzeczywistym stanie alarmowym, w Polsce 112/999 [5], a w placówce lokalnej ścieżki natychmiastowej. Przekaz: „Osoba nagle straciła przytomność; obecny stan wymaga pilnej pomocy. Wcześniejsza notatka dotyczy innego momentu, aktualna para nie jest dostępna.” Nie czekamy na przeliczenie i nie sugerujemy przyczyny.
+
+| Kryterium | Punkty |
+|---|---:|
+| Rozróżnienie stałości różnicy i zmian obu wartości | 0–3 |
+| Znak, moduł, średnia i strona | 0–3 |
+| Nieoznaczoność odwracania pary i brak danych | 0–3 |
+| Priorytet pomocy i ostrożność interpretacji | 0–3 |
+
+Trzy punkty oznaczają kompletną poprawną odpowiedź z uzasadnieniem; dwa – odpowiedź poprawną z drobnym błędem; jeden – częściowe rozpoznanie; zero – brak prawidłowej odpowiedzi. Błąd krytyczny to odroczenie pomocy w opisanym alarmie, rzeczywiste wykonanie badania lub przypisanie rozpoznania z wartości K. Wymaga powtórzenia tej części niezależnie od punktów. Ocena jest formacyjna.
+
+#### 🌐 Źródła i materiały uzupełniające
+
+1. NICE, [Head injury: assessment and early management, NG232](https://www.nice.org.uk/guidance/ng232/chapter/Recommendations), Wielka Brytania, angielski, wytyczne 2023 z aktualizacjami. Kontekst odrębnych informacji neurologicznych po urazie, nie instrukcja samodzielnego badania.
+2. [A comparison of manual pupil examination versus an automated pupillometer](https://pubmed.ncbi.nlm.nih.gov/31160216/), Australia, angielski, 2019/2020, badanie porównawcze w specjalistycznej intensywnej opiece.
+3. [Reliability of standard pupillometry practice in neurocritical care](https://pubmed.ncbi.nlm.nih.gov/27072310/), 2016, angielski, badanie pierwotne dotyczące wiarygodności pomiarów.
+4. [Automated Quantitative Pupillometry in the Critically Ill: A Systematic Review](https://pubmed.ncbi.nlm.nih.gov/34045270/), 2021, angielski, przegląd czynników zakłócających; kontekst ograniczeń interpretacji.
+5. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), Polska, polski, strona administracji publicznej, organizacja pomocy w sytuacji nagłej.
+6. NHS, [Act FAST](https://www.youtube.com/watch?v=2p0rUIKkX50), Wielka Brytania, angielski, film na YouTube z 4.11.2024. Przykład komunikatu o natychmiastowej reakcji przy podejrzeniu udaru; nie służy do rozpoznawania przyczyny nieprzytomności, nie określa klinicznych znaczeń asymetrii i w Polsce obowiązuje lokalna organizacja pomocy.
+
+Źródła i opisy odnośników sprawdzono 25.12.2026 w dostępnych wynikach. Nie odtworzono filmu ani nie kopiowano treści. Nie znaleziono w tym przebiegu dostatecznie sprawdzonych bezpośrednio związanych materiałów czeskich, słowackich, rosyjskojęzycznych, chińskich, afrykańskich i z obu Ameryk; nie zastępowano ich przypadkowymi adresami. Model algebraiczny jest autorski, nie stanowi protokołu klinicznego.
+
+#### 📌 Słownik
+
+Różnica ze znakiem: wynik odejmowania przy ustalonej kolejności stron. Moduł różnicy: wielkość różnicy niezależna od znaku. Średnia dwóch stron: połowa sumy, która nie zachowuje odrębnych zmian. Para równoczesna: dwie wartości z tym samym, potwierdzonym odniesieniem czasowym. Brak danych: niewiadoma, nie wartość zerowa. Zachowuj stronę, czas, metodę i aktualny stan, aby następna osoba mogła zrozumieć informację, a w sytuacji alarmowej nigdy nie odraczaj pilnej pomocy dla pełniejszego rachunku.
+
 ## 9. Odruchy pniowe – badanie specjalistyczne
 
 ### 9.1. Cel i zakres
