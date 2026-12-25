@@ -56,3 +56,124 @@ Karta: cel funkcjonalny | wskazanie | źródło aktualnych dowodów | ryzyko ind
 3. NCCIH. Chronic Pain and Complementary Health Approaches: Usefulness and Safety. [NIH](https://www.nccih.nih.gov/health/chronic-pain-and-complementary-health-approaches-usefulness-and-safety).
 
 Recenzja przez fizjoterapeutę z kompetencjami w fizykoterapii i próbny import Moodle pozostają otwarte.
+
+
+## 9. 🔎 Warsztat: od deklaracji o energii do dowodu korzyści klinicznej
+
+### Cel, materiały i miejsce w programie
+
+Po zakończeniu warsztatu student potrafi odróżnić pomiar działania fizycznego urządzenia od pomiaru zdrowotnego rezultatu jego zastosowania. Potrafi wyjaśnić, dlaczego identyczna nazwa zjawiska fizycznego nie stanowi dowodu, że dwa urządzenia nadają się do tego samego zastosowania, oraz jak bezpiecznie zgłosić niezgodność dokumentacji do właściwego specjalisty. Umie porównać dwa fikcyjne badania, zachowując oddzielnie wyniki funkcjonalne i techniczne, i jasno opisać brak danych o bezpieczeństwie.
+
+Zajęcia trwają około 60 minut: 20 minut teorii, 15 minut rozwiązywania przykładu z nauczycielem, 15 minut pracy indywidualnej i 10 minut omówienia. Potrzebne są wyłącznie kartka, cztery wydrukowane karty poniżej oraz kalkulator. Wszystkie urządzenia, nazwy modeli i wyniki liczbowe w zadaniach są fikcyjne, nie wskazują rzeczywistych parametrów zabiegowych i nie mogą być użyte do kwalifikowania osób. Nie wykonujemy zabiegów, nie oglądamy bezpośrednio źródeł promieniowania, nie dotykamy magnesami ciała i nie uruchamiamy ani nie kalibrujemy generatorów energii. W szczególności kurs nie zastępuje szkolenia z obsługi konkretnych wyrobów oraz regulowanych kompetencji zawodowych.
+
+### 📚 Podstawy teoretyczne: mechanizm nie jest tożsamy z dowodem klinicznym
+
+Rozważmy trzy klasy oddziaływań: światło, pole magnetyczne i falę akustyczną. Światło jest falą elektromagnetyczną, pole magnetyczne może być wytwarzane różnymi sposobami i mieć różne właściwości czasowe, natomiast ultradźwięki są falami mechanicznymi o częstotliwościach powyżej typowego zakresu słyszalności człowieka. Słowo „fala” nie znosi tych różnic. W zależności od technologii i zastosowania odmienne są sposoby pomiaru, wymagane zabezpieczenia i granice twierdzeń o korzyści.
+
+Przykładem technologii z potwierdzonymi zastosowaniami jest specjalistyczna fototerapia dermatologiczna. British Association of Dermatologists opisuje zastosowanie wąskopasmowego UVB w wybranych schorzeniach skóry oraz potencjalne działania niepożądane. Nie wynika z tego, że urządzenie sprzedawane pod nazwą „światłoterapia” jest odpowiednim zamiennikiem fototerapii. Podobnie ultrasonografia jest technologią obrazowania, która pozwala uzyskać informacje diagnostyczne, ale możliwość uzyskania obrazu nie jest dowodem skuteczności ultradźwięków jako metody leczenia bólu. Informacja FDA o obrazowaniu ultradźwiękowym dotyczy także potrzeby kompetentnej obsługi i właściwego zastosowania; nie jest instrukcją sonoterapii.
+
+Warto odróżnić magnes stały od urządzenia elektromagnetycznego. Pierwszy w typowych warunkach wytwarza pole, którego źródłem nie musi być bieżące zasilanie elektryczne. Drugie wykorzystuje pole związane z działaniem układu elektrycznego; techniki mogą się znacznie różnić. NCCIH omawia osobno publikacje dotyczące magnesów stałych i technologii pól elektromagnetycznych. Wskazuje brak rozstrzygających dowodów, że magnesy stałe przynoszą ulgę w bólu, oraz zróżnicowane i ograniczone wyniki dotyczące technologii elektromagnetycznych. Nie wolno więc używać korzystnego rezultatu opisanego dla jednej technologii jako dowodu dla innej.
+
+Kluczowe jest oddzielenie poziomów uzasadnienia:
+
+- **Zjawisko fizyczne:** istnieje rodzaj energii lub pole, które można opisać i zmierzyć.
+- **Właściwość techniczna wyrobu:** określony wyrób działa zgodnie z deklarowanym przeznaczeniem i udokumentowanymi wymaganiami technicznymi.
+- **Efekt biologiczny:** w warunkach danego eksperymentu zmienia się pewna wielkość biologiczna.
+- **Korzyść kliniczna:** dla określonej populacji i wskazania interwencja daje istotną dla osoby poprawę rezultatu w porównaniu z adekwatną alternatywą lub kontrolą.
+- **Bezpieczeństwo i stosowalność:** korzyści i ryzyka są poznane w wystarczającym stopniu, a konkretny przypadek może zostać zakwalifikowany przez kompetentnego klinicystę zgodnie z dokumentacją.
+
+Poziomy nie tworzą automatycznego łańcucha wnioskowań. Zmiana wielkości fizycznej nie zapewnia efektu biologicznego w tkance, a zmiana wskaźnika biologicznego nie gwarantuje zmniejszenia dolegliwości ani poprawy sprawności. Gdy brakuje któregoś ogniwa, należy opisać lukę w wiedzy, zamiast wypełniać ją atrakcyjnie brzmiącym mechanizmem.
+
+W wytycznej NICE NG226 dla osób z chorobą zwyrodnieniową stawów wymieniono metody elektroterapeutyczne, których nie zaleca się oferować ze względu na niedostateczne dowody korzyści; wśród nich ultradźwięki i laseroterapia. Jednocześnie wytyczna kładzie nacisk na odpowiednio dobrane ćwiczenia terapeutyczne, informację i wsparcie. To zalecenie dotyczy właśnie choroby zwyrodnieniowej stawów, a nie wszystkich chorób, wszystkich technologii i wszystkich krajów. Student potrafi zacytować zakres zalecenia bez tworzenia fałszywej generalizacji.
+
+### 🧩 Diagram: droga weryfikacji twierdzenia
+
+```mermaid
+flowchart TD
+    A["Twierdzenie o wyrobie lub metodzie"] --> B["Ustal technologię i przeznaczenie"]
+    B --> C{"Zgodne z badanym wyrobem i wskazaniem?"}
+    C -->|Nie lub nie wiadomo| D["Nie przenoś wyniku; opisz brak danych"]
+    C -->|Tak| E["Sprawdź populację, kontrolę i wynik"]
+    E --> F{"Wynik dotyczy korzyści dla osoby?"}
+    F -->|Nie| G["Oddziel wskaźnik techniczny lub zastępczy"]
+    F -->|Tak| H["Sprawdź niepewność i aktualne wytyczne"]
+    D --> I["Udokumentuj ograniczenie"]
+    G --> I
+    H --> I
+    I --> J["Kwalifikacja i bezpieczeństwo: właściwy specjalista"]
+```
+
+Alternatywa tekstowa: przed oceną twierdzenia należy ustalić technologię i przeznaczenie wyrobu. Gdy porównywane technologie albo wskazania różnią się, nie można automatycznie przenosić wyniku. Jeśli są zgodne, trzeba ocenić badanie, komparator, wynik i niepewność. Nie wolno utożsamiać wskaźnika zastępczego z poprawą zdrowotną. Na końcu dokumentuje się ograniczenia i pozostawia kwalifikację kliniczną właściwemu specjaliście.
+
+### ✍️ Przykład rozwiązany: trzy dane i jedna zbyt szeroka obietnica
+
+Fikcyjna ulotka wyrobu o kodzie EDU-L przedstawia hasło: „Uzyskano 100% poprawy, więc metoda zmniejsza każdy ból”. Student otrzymuje poniższy zestaw danych, w którym indeks kontroli technicznej nie ma jednostki klinicznej. Wskaźnik funkcji jest sztuczną skalą 0–10, w której większa wartość oznacza większą sprawność. Nie istnieje próg kliniczny dla tej skali, ponieważ powstała wyłącznie do nauki interpretacji liczb.
+
+| Dane modelowe | Wyrób + wspólna opieka | Porównanie + wspólna opieka |
+|---|---:|---:|
+| Średni wskaźnik techniczny: początek | 5 | brak pomiaru |
+| Średni wskaźnik techniczny: koniec | 10 | brak pomiaru |
+| Średni wynik funkcji: początek | 4 | 4 |
+| Średni wynik funkcji: koniec | 6 | 5,8 |
+| Zapis działań niepożądanych | nie dostarczono | nie dostarczono |
+
+**Krok 1.** Wzrost wskaźnika technicznego wynosi 5 jednostek, czyli 100% względem wartości początkowej. To poprawne arytmetycznie obliczenie dotyczy wyłącznie wskaźnika technicznego w jednej grupie. Nie wolno opisywać go jako 100% poprawy zdrowia.
+
+**Krok 2.** Średnia zmiana funkcji w grupie badanej to 6 − 4 = 2 punkty. W grupie porównawczej jest to 5,8 − 4 = 1,8 punktu. Różnica zmian wynosi 0,2 punktu na korzyść grupy badanej. Nie mamy liczebności, rozrzutu wyników, przedziału ufności ani opisu sposobu przypisania do grup. Nie wiemy, czy różnica jest wiarygodna, przypadkowa ani czy posiadałaby znaczenie dla uczestników. Nie znamy również przyczyn różnic indywidualnych.
+
+**Krok 3.** Wspólna opieka w obu kolumnach jest istotnym elementem projektu. Wzrost funkcji od wartości początkowej w grupie badanej nie pozwala oddzielić wkładu wyrobu od wspólnej opieki, przyczyn naturalnych, błędu pomiaru czy innych czynników. Nie jest to dowód, że wspólna opieka była nieskuteczna ani że należy ją zastąpić urządzeniem.
+
+**Krok 4.** Brak dostarczonego rejestru działań niepożądanych oznacza brak podstaw do oceny tego wyniku. Nie oznacza zera zdarzeń ani potwierdzenia bezpieczeństwa.
+
+**Krok 5.** Sformułuj rzetelne zdanie: „W modelowym raporcie wskaźnik techniczny wzrósł dwukrotnie, a różnica średnich zmian funkcji wyniosła 0,2 punktu. Nie przedstawiono danych pozwalających ocenić niepewność, znaczenie kliniczne ani bezpieczeństwo. Hasło o skuteczności na każdy ból nie znajduje uzasadnienia w dostarczonym materiale”. Jest to opis jakości dowodu, nie rekomendacja konkretnego wyrobu.
+
+### 🗂️ Pracownia dokumentacyjna: trzy niezależne warunki
+
+Przygotuj trzy kartoniki nazwane: DOWÓD, WYRÓB i OSOBA. Połóż je obok siebie. Każdy reprezentuje osobną część dokumentacji. Na kartoniku DOWÓD umieszczamy zakres populacji, interwencji, porównania, wyniku, niepewności i wytycznych. Na kartoniku WYRÓB zapisujemy model, przeznaczenie, wersję instrukcji, ograniczenia i identyfikatory umożliwiające potwierdzenie zgodności dokumentów. Na kartoniku OSOBA notujemy wyłącznie fikcyjne informacje o potrzebie funkcjonalnej, przekazane rozpoznanie, informacje istotne dla bezpieczeństwa oraz braki wymagające oceny klinicznej.
+
+W ćwiczeniu nie wystawia się samodzielnej zgody na zabieg. Student może zaznaczyć dokumentację kompletną na potrzeby dalszej oceny albo niekompletną, ale pozytywny wynik audytu papierowego nie jest kwalifikacją kliniczną. Wyrób z kompletną instrukcją może nie odpowiadać wskazaniu. Metoda z dobrymi dowodami dla danej populacji może być nieodpowiednia dla konkretnej osoby. Z kolei brak informacji o implancie nie dowodzi jego nieobecności. Kwalifikacja wymaga uwzględnienia rzeczywistych danych, przeciwwskazań i interakcji. Przykładowo potencjalna nadwrażliwość na światło wynikająca z przyjmowanych leków wymaga rozpatrzenia przez osobę odpowiednio kompetentną; nie jest powodem do samodzielnego odstawiania leków. Zgodność implantu z technologią ocenia się według właściwej dokumentacji i z udziałem specjalistów.
+
+Przy fikcyjnym podejrzeniu poważnego incydentu nie należy odtwarzać zdarzenia na urządzeniu w celu udowodnienia przyczyny. Należy udokumentować znane fakty i przekazać sprawę zgodnie z procedurami placówki. Polskie materiały URPL wskazują znaczenie identyfikacji modelu i serii wyrobu w zgłoszeniu poważnego incydentu. Zajęcia uczą wyłącznie przygotowania papierowej notatki; żadnych rzeczywistych zgłoszeń, kontaktów z producentem ani danych osobowych nie wysyłamy.
+
+### 📝 Zadania do samodzielnego wykonania
+
+**A. Zmiana technologii.** Materiał naukowy dotyczy określonej aparatury elektromagnetycznej i konkretnej populacji. Reklama opaski z magnesem stałym powołuje się na jego wynik. Wypisz co najmniej trzy informacje potrzebne do ustalenia, czy takie przeniesienie byłoby uzasadnione. Ułóż zdanie wyjaśniające różnicę w języku dostępnym dla odbiorcy.
+
+**B. Wynik zastępczy.** W fikcyjnej karcie pomiaru mechanizmu indeks zmienia się z 20 do 30. W obu grupach wskaźnik funkcji pozostaje na poziomie 5. Oblicz względną zmianę indeksu oraz różnicę zmian funkcji pomiędzy grupami. Wyjaśnij różne znaczenie tych dwóch rezultatów. Nie podawaj zaleceń terapeutycznych.
+
+**C. Brak dokumentacji wersji.** Karta fikcyjnego urządzenia EDU-S wymienia instrukcję wersji 1. W zestawie jest wyłącznie dokument urządzenia EDU-S2 w wersji 2, a dokumentacja osoby mówi o nieokreślonym wszczepionym urządzeniu elektronicznym. Wskaż dwa odrębne braki i napisz zdanie, które należy przekazać osobie odpowiedzialnej. Nie proponuj prób sprawdzających zgodność przez ekspozycję.
+
+**D. Bezpieczeństwo.** W fikcyjnej dokumentacji po wcześniejszej sesji widnieje zapis „nagle wystąpiła duszność”. Kolega mówi, że jeśli ulotka nie wymienia tego objawu, można z góry wykluczyć istotne zagrożenie. Oceń stwierdzenie, podaj najbezpieczniejsze granice działania i wymień, co zapisać jako bezpośrednią obserwację, a czego jako nieustalony związek. W scenariuszu nie podaje się parametrów aparatury, a uczestnik nie wykonuje żadnej procedury.
+
+### ✅ Klucz odpowiedzi i ocena
+
+**A.** Potrzebna jest zgodność rodzaju technologii, dokumentowane przeznaczenie, zgodność wskazania i populacji, ocena komparatora i wyniku oraz odrębne informacje o bezpieczeństwie. Przykładowy komunikat: „To, że obydwa produkty wiążą się z polem magnetycznym, nie oznacza jeszcze, że działają tak samo i że wynik badania dotyczy tej opaski”. Uczestnik powinien nie tyle wykazać różnicę nazewnictwa, ile zrozumieć problem przenoszenia dowodów.
+
+**B.** Wskaźnik modelowy wzrósł o 10/20 = 0,5, czyli o 50%. Zmiana funkcji w obu grupach wynosi zero, a różnica zmian to zero punktów. Dane nie pokazują poprawy funkcji mimo zmiany indeksu mechanistycznego; jednocześnie nie dowodzą braku jakiegokolwiek innego efektu, bo takich wyników nie mierzono. Nie należy rozszerzać zakresu wniosku.
+
+**C.** Pierwszy brak to nierozstrzygnięta zgodność aktualnego dokumentu z identyfikacją wyrobu. Drugi to brak danych pozwalających właściwemu specjaliście ocenić kompatybilność wszczepionego urządzenia. Komunikat: „Wstrzymano kwalifikację, gdyż nie potwierdzono poprawnej wersji instrukcji dla EDU-S i brakuje danych o implancie; potrzebne są właściwe dokumenty i specjalistyczna ocena”. Samo podobieństwo nazwy ani treści instrukcji nie jest dowodem.
+
+**D.** Fakt wystąpienia nagłej duszności należy traktować poważnie niezależnie od treści ulotki. Jeżeli objaw trwa, jest ciężki lub budzi podejrzenie zagrożenia życia, trzeba natychmiast wezwać pomoc (112/999 w Polsce) i postępować zgodnie z instrukcjami dyspozytora. Nie kontynuuje się sesji, nie próbuje samodzielnie ustalać przyczyny ani odtwarzać zdarzenia. W notatce zapisujemy zgłoszony objaw i znany czas, a związek z wyrobem określamy jako nieustalony. W dalszej dokumentacji obowiązuje procedura właściwa dla sytuacji i kompetencji.
+
+Za każdą kartę można zdobyć trzy punkty: za prawidłowe rozpoznanie problemu, poprawne uzasadnienie i zachowanie granic kwalifikacji. Próg zaliczenia ćwiczenia: 10/12 oraz pełne 3 punkty w D i brak proponowania ekspozycji w C. To dydaktyczna rubryka, a nie kliniczny test dopuszczenia do samodzielnej praktyki. Osoby z brakami powinny ponownie opracować daną kartę z komentarzem nauczyciela.
+
+### 📖 Słownik
+
+- **Rezultat zastępczy:** wskaźnik używany zamiast bezpośredniego wyniku istotnego dla osoby; jego zmiana wymaga ostrożnej interpretacji.
+- **Komparator:** warunek porównania, według którego ocenia się dodatkową wartość badanej interwencji.
+- **Przeznaczenie:** cel zastosowania wyrobu określony przez wytwórcę w odpowiednich dokumentach.
+- **Transfer dowodu:** przenoszenie wniosku dotyczącego określonego urządzenia, populacji lub wskazania na inny przypadek; wymaga niezależnego uzasadnienia.
+- **Incydent:** zdarzenie wymagające rozpatrzenia według zasad właściwych dla wyrobów i okoliczności; podejrzenie związku nie jest jego ostatecznym potwierdzeniem.
+
+### 🌍 Bibliografia i regionalne materiały edukacyjne
+
+- Wielka Brytania, NICE, NG226 (2022), [zalecenia dotyczące choroby zwyrodnieniowej stawów](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations); źródło oceny wskazania i roli ćwiczeń terapeutycznych.
+- USA, NCCIH (NIH), [Magnets for Pain: What You Need To Know](https://www.nccih.nih.gov/health/magnets-for-pain-what-you-need-to-know); informacja po angielsku, rozróżnia technologie i przedstawia ograniczenia dowodów.
+- USA, FDA, [Ultrasound Imaging](https://www.fda.gov/radiation-emitting-products/medical-imaging/ultrasound-imaging); materiał anglojęzyczny o odrębnym przeznaczeniu obrazowania, kompetencjach i ryzyku.
+- Wielka Brytania, British Association of Dermatologists, [Phototherapy – NB-UVB](https://bad.org.uk/pils/phototherapy-nb-uvb); karta pacjenta, ilustruje specyficzne zastosowanie i bezpieczeństwo. Nie wykonujemy opisanych procedur.
+- Bristol Royal Infirmary, anglojęzyczny materiał wideo dla pacjentów (2018), [Introduction to the Phototherapy Department](https://www.youtube.com/watch?v=B-l0_kAse84). Zwróć uwagę na kontekst placówki i rolę zespołu. To źródło orientacji, nie instrukcja samodzielnej obsługi.
+- Czechy, Narodowy Portal Informacji Zdrowotnej NZIP, [Artróza: co to je?](https://www.nzip.cz/clanek/1214-artroza-co-to-je); publiczny artykuł w języku czeskim, pozwala porównać komunikację o roli indywidualnie dobieranej aktywności z NICE.
+- Polska, URPL, [Zgłoś incydent medyczny](https://www.gov.pl/web/urpl/zgloszenie-incydentu-medycznego); źródło urzędowe, pokazuje znaczenie identyfikacji wyrobu. Do nauki dokumentacji, nie do wykonywania realnych zgłoszeń.
+- WHO, [Management and Safe Use of Medical Devices](https://www.who.int/teams/health-product-policy-and-standards/assistive-and-medical-technology/medical-devices/management-use); otwarty materiał anglojęzyczny dotyczący bezpieczeństwa i zarządzania wyrobami w systemach zdrowia.
+
+Źródła zweryfikowano 25 grudnia 2026 r. na poziomie dostępnych opisów stron, bez sprawdzania każdej klatki wideo. Daty aktualizacji, gdy nie ustalono ich jednoznacznie, pozostawiono nieoznaczone. Nie skopiowano materiałów chronionych. W kolejnych zajęciach warto uzupełnić kwerendę o aktualne materiały chińskie, słowackie, rosyjskojęzyczne i innych regionów; nie zastępowano brakujących zweryfikowanych źródeł przypadkowymi reklamami. Recenzja kliniczna i sprawdzenie renderowania w środowisku testowym Moodle pozostają konieczne przed wykorzystaniem lekcji.
