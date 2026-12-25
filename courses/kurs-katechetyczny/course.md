@@ -2179,7 +2179,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.5. Charyzmat miłosierdzia
 - Plik: `38_05_charyzmat_milosierdzia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_05_charyzmat_milosierdzia.md)
 
 #### 38.6. Charyzmat rozeznawania
 - Plik: `38_06_charyzmat_rozeznawania.md`
