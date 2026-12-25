@@ -2277,7 +2277,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.1. Wolność i odpowiedzialność
 - Plik: `39_01_wolnosc_i_odpowiedzialnosc.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](39_01_wolnosc_i_odpowiedzialnosc.md)
 
 #### 39.2. Uczciwość w życiu prywatnym
 - Plik: `39_02_uczciwosc_w_zyciu_prywatnym.md`
