@@ -1560,7 +1560,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.3. Łaska uświęcająca
 - Plik: `27_03_laska_uswiecajaca.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_03_laska_uswiecajaca.md)
 
 #### 27.4. Włączenie do Ciała Chrystusa
 - Plik: `27_04_wlaczenie_do_ciala_chrystusa.md`
