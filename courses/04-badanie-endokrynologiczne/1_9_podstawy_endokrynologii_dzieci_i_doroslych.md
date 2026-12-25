@@ -67,6 +67,86 @@ To samo stężenie hormonu może mieć inne znaczenie u wcześniaka, zdrowego ni
 
 Nie wolno utożsamiać wieku kostnego z „wiekiem hormonalnym” ani na podstawie pojedynczego parametru przypisywać dziecku określonego stadium rozwoju.
 
+#### 2.2.1. 🗓️ Wiek chronologiczny, pomenstruacyjny i skorygowany: trzy różne punkty odniesienia
+
+**Cel:** nauczyć się jednoznacznego zapisu czasu rozwojowego przy odczytywaniu fikcyjnych dokumentów endokrynologii pediatrycznej. Po lekcji uczestnik potrafi odróżnić wiek ciążowy przy urodzeniu od wieku pomenstruacyjnego (PMA), obliczyć modelowy wiek skorygowany z dokładnością tygodni i dni, zidentyfikować źródło rozbieżności oraz uzasadnić, dlaczego żaden z tych parametrów nie stanowi bezpośredniego pomiaru dojrzałości hormonalnej.
+
+**Bezpieczeństwo:** wszystkie dzieci, daty, karty i obliczenia są całkowicie fikcyjne. Nie oceniamy rzeczywistych dzieci, nie mierzymy wzrastania, nie porównujemy ich z normami ani nie gromadzimy danych rodzinnych. Nie planujemy badań, nie przesuwamy programów przesiewowych, szczepień ani wizyt; nie oceniamy wskazań do leczenia. Ćwiczenie uczy terminologii i kontroli informacji, a nie samodzielnej opieki neonatologicznej lub endokrynologicznej.
+
+**Dlaczego wiek jest w endokrynologii informacją szczególną?** Dojrzewanie osi hormonalnych rozpoczyna się w okresie płodowym, a po urodzeniu organizm przechodzi znaczące zmiany regulacyjne. Wydzielanie, transport i metabolizm hormonów oraz wrażliwość tkanek mogą zmieniać się wraz z etapem rozwojowym. Szczególne znaczenie ma wcześniactwo, ponieważ u dzieci urodzonych w różnym momencie ciąży ten sam odstęp od narodzin nie oznacza identycznej historii dojrzewania prenatalnego. Urodzenie się i upływ czasu od urodzenia są ważnymi zdarzeniami biologicznymi, ale nie powodują, że wszystkie procesy rozwojowe rozpoczynają się w tym samym punkcie.
+
+Różne osie czasu służą zatem różnym pytaniom. Wiek chronologiczny informuje o czasie po urodzeniu. Wiek ciążowy przy urodzeniu opisuje etap ciąży, na którym nastąpiły narodziny. Wiek pomenstruacyjny (postmenstrual age, PMA) uwzględnia oba te okresy: jest sumą wieku ciążowego przy urodzeniu oraz czasu od urodzenia. Wiek skorygowany odnosi wczesny rozwój dziecka urodzonego przedwcześnie do przewidywanego terminu porodu, zamiast wyłącznie do dnia narodzin. AAP przedstawiła standardowe pojęcia dotyczące wieku w okresie okołoporodowym [1]. Różnica terminów ma bezpośredni wpływ na czytelność dokumentacji, interpretację literatury i porównywanie badań między ośrodkami.
+
+**Nie wszystkie punkty odniesienia opisują tę samą fazę biologiczną.** Wiek ciążowy jest ustalany na podstawie odpowiednich danych położniczych i może zawierać niepewność oszacowania. Nie należy go wyliczać z wyglądu dziecka ani utożsamiać z rzeczywistym czasem od zapłodnienia. PMA dodaje czas zegarowy do przyjętego wieku ciążowego, ale nie mierzy stopnia dojrzałości żadnego konkretnego narządu. Wiek skorygowany opisuje odstęp względem punktu odniesienia związanego z przewidywanym terminem porodu. Nie oznacza „prawdziwego wieku” zamiast wieku chronologicznego ani korekty daty urodzenia w dokumentach. Wszystkie trzy informacje mogą być poprawne jednocześnie, chociaż ich wartości liczbowe są różne.
+
+W materiałach brytyjskiego NICE dotyczących obserwacji rozwoju dzieci urodzonych przedwcześnie wykorzystywana jest korekta wieku do określonych celów oceny rozwojowej. Różne zalecane etapy obserwacji mają odmienne punkty odniesienia, co jest dobrą ilustracją zależności wieku od celu oceny [2]. Nie oznacza to automatycznie, że wszystkie testy endokrynologiczne wykorzystują wiek skorygowany, ani że każda norma jest opisana przy użyciu PMA. Podobnie ogólne materiały edukacyjne dla rodzin AAP wyjaśniają różnicę między datą urodzenia a przewidywanym terminem, ale nie zastępują zakresów referencyjnych konkretnej metody laboratoryjnej [3].
+
+**Rachunek tygodni i dni.** W zapisie 32+4 pierwsza liczba oznacza ukończone tygodnie, druga dodatkowe dni. Nie jest to liczba dziesiętna 32,4 tygodnia. Cztery dni stanowią 4/7 tygodnia. Zapis 32+7 powinien zostać przeliczony na 33+0, ponieważ siedem dni tworzy pełny tydzień. W obliczeniach papierowych najwygodniej zamienić wszystkie okresy na dni, a następnie ponownie zapisać je w tygodniach i dniach.
+
+Niech G oznacza wiek ciążowy przy urodzeniu w dniach, C czas od urodzenia w dniach. W modelu PMA = G+C. Jeżeli przyjęty termin porodu odpowiada umownemu punktowi 40+0, tj. 280 dni, to po osiągnięciu tego punktu wiek skorygowany wynosi PMA−280 dni. Jest to równoważne C−(280−G). W tym ćwiczeniu posługujemy się dokładnie tym założeniem; rzeczywisty termin i jego podstawę określa dokumentacja położnicza.
+
+Jeżeli z rachunku PMA−280 wychodzi liczba ujemna, oznacza ona matematycznie liczbę dni przed przyjętym punktem odniesienia, a nie „ujemny wiek dziecka”. W dokumentacji okołoporodowej ważniejsze jest wówczas zachowanie jednoznacznego PMA i czasu od urodzenia oraz wskazanie położenia względem terminu. Nie należy wymuszać wartości zero ani dowolnie zmieniać znaku. Wiek skorygowany stosowany jest w konkretnym kontekście rozwojowym, a dobór nazwy i skali zależy od celu opisu.
+
+**Mapa porządkowania informacji:**
+
+```mermaid
+flowchart TD
+A["Wiek zapisany w fikcyjnej karcie"] --> B["Sprawdź moment odniesienia i dokładność"]
+B --> C["Wiek ciążowy przy urodzeniu"]
+B --> D["Czas od urodzenia"]
+C --> E["PMA: suma obu wielkości"]
+D --> E
+E --> F["Wiek skorygowany względem terminu 40 tygodni"]
+F --> G["Zachowaj wszystkie etykiety, cel i ograniczenia"]
+G --> H["Nie dobieraj samodzielnie norm hormonalnych"]
+```
+
+Alternatywa tekstowa: sprawdź, do jakiego momentu odnosi się wiek na kartce, oraz jego dokładność. Zachowaj osobno wiek ciążowy przy urodzeniu i czas po urodzeniu. Oblicz PMA jako sumę obu wartości, a jeżeli model i jego cel to przewidują, oblicz odstęp względem przyjętego terminu. Nie zastępuj żadnej pierwotnej informacji wynikiem po korekcie. Nie przypisuj na tej podstawie norm hormonalnych.
+
+**🔎 Przykład rozwiązany: cztery fikcyjne dokumenty.** Prowadzący przyjął punkt odniesienia 40+0 wyłącznie dla potrzeb arytmetycznych. Wszystkie wartości dotyczą fikcji, nie zaleceń czy kryteriów kwalifikacji.
+
+| Karta | Wiek ciążowy przy urodzeniu G | Czas po urodzeniu C | PMA |
+|---|---|---|---|
+| A | 32+4 | 9+3 | do obliczenia |
+| B | 36+0 | 6+0 | do obliczenia |
+| C | 30+0 | 9+3 | do obliczenia |
+| D | 32+4 | 6+0 | do obliczenia |
+
+Krok 1. Karta A: G = 32×7+4 = 228 dni; C = 9×7+3 = 66 dni. Suma 294 dni odpowiada 42+0. Modelowy odstęp od punktu 40+0 wynosi 14 dni, czyli 2+0. Obliczenie w zapisie tygodniowym daje 32+9 tygodni oraz 4+3 dni, a po przeniesieniu pełnego tygodnia również 42+0.
+
+Krok 2. Karta B: G = 252 dni, C = 42 dni. Suma 294 dni, PMA 42+0, modelowy wiek skorygowany 2+0. A i B mają ten sam PMA oraz wiek skorygowany według przyjętego modelu, lecz różny czas po urodzeniu. Ich historia prenatalna i postnatalna nie jest przez to identyczna.
+
+Krok 3. Karta C: 210+66 = 276 dni, PMA 39+3. Matematyczny odstęp od przyjętego terminu wynosi −4 dni, czyli karta dotyczy chwili cztery dni przed przyjętym punktem odniesienia. Zapisujemy PMA 39+3 oraz C 9+3, a nie „wiek dziecka minus cztery dni”. Karty A i C mają tę samą długość czasu po urodzeniu, ale różny PMA.
+
+Krok 4. Karta D: 228+42 = 270 dni, PMA 38+4. Do punktu 280 dni brakuje 10 dni. Mimo identycznego wieku ciążowego przy urodzeniu co w A, karta D pochodzi z wcześniejszego momentu po urodzeniu. Gdyby w tabeli widniał wyłącznie zapis „wiek 38+4”, bez nazwy osi czasu, nie można byłoby wiarygodnie interpretować wartości.
+
+Krok 5. Zapis końcowy: „A i B mają zgodne PMA 42+0, C i A zgodny czas po urodzeniu 9+3; różnice pozostałych parametrów wynikają z odmiennego punktu odniesienia. D: PMA 38+4, 10 dni przed umownym terminem. Nie ma informacji o dojrzałości poszczególnych osi hormonalnych ani danych umożliwiających przyporządkowanie do norm klinicznych”. Zapis jest kompletny w granicach modelu, nie przypisuje żadnej osobie stanu zdrowia.
+
+**Typowe błędy jakości danych.** Zaokrąglenie wieku ciążowego do pełnego tygodnia może usunąć dni istotne dla dokładności opisu. Jeśli karta podaje „32 tygodnie” bez dodatkowych dni, nie należy automatycznie zapisać 32+0 jako pewnego pomiaru. Jeśli data urodzenia jest inna niż data rejestracji, obliczeń nie wykonujemy z tej ostatniej, dopóki nie potwierdzono jej znaczenia. Jeśli dwa źródła podają różny szacowany termin porodu, zachowujemy pochodzenie obu informacji i zaznaczamy niepewność. Nie wybieramy wersji wyłącznie dlatego, że bardziej pasuje do oczekiwanego wyniku hormonalnego.
+
+**📝 Warsztat samodzielny (35–40 minut).** Użyj kart fikcyjnych, długopisu i kalkulatora. Wpisz G, C, PMA, ewentualny odstęp od punktu odniesienia oraz zapis ograniczenia. Nie używaj dat urodzenia własnych dzieci ani dokumentacji medycznej.
+
+1. G=33+5, C=8+2. Przelicz na dni, wyznacz PMA oraz odstęp za przyjętym punktem 40+0. Zapisz jednostki.
+2. Dwie karty mają G=30+0, C=12+0 oraz G=35+0, C=7+0. Oblicz PMA obu. Czy równość PMA oznacza identyczny czas po urodzeniu?
+3. G=31+4, C=7+0. Wyznacz PMA i opis położenia względem punktu 40+0 bez przedstawiania dziecka jako osoby o ujemnym wieku.
+4. Dwie karty mają taki sam zapis „32 tygodnie”: w pierwszej podano G=32+0 jako dokładne pole, w drugiej G=32 tygodnie przybliżone bez dni. Czy oba wpisy mają identyczną precyzję? Co należy zachować przed obliczeniem?
+5. Raport fikcyjny zawiera wiek chronologiczny 10 tygodni, ale bez wieku ciążowego i terminu porodu. Czy można wyliczyć dokładne PMA lub wiek skorygowany? Uzasadnij.
+6. Popraw zdanie „PMA 42+0 dowodzi dokładnie takiej samej dojrzałości hormonalnej w dwóch kartach; można użyć automatycznie tego samego zakresu referencyjnego”. Napisz obserwację oraz ograniczenie.
+
+**✅ Klucz i rubryka.** Zadanie 1: G=236 dni, C=58 dni, suma 294 dni czyli 42+0. Odstęp wynosi 14 dni, 2+0. Zadanie 2: obie karty PMA 42+0, ale czas po urodzeniu odpowiednio 12 i 7 tygodni. Zadanie 3: G=221 dni, C=49 dni, suma 270 dni = 38+4, dziesięć dni przed punktem 40+0. Zadanie 4: nie, przybliżony wpis nie potwierdza konkretnego dodatkowego dnia; zachować dokładność źródła i zaznaczyć brak. Zadanie 5: nie. Nie znamy składnika G ani podstawy terminu, więc zachowujemy jedynie czas od urodzenia. Zadanie 6: „Obie karty mają PMA 42+0 według oznaczonego modelu. Równość tej miary czasu nie potwierdza identycznego stanu rozwojowego ani właściwego zakresu laboratoryjnego. Potrzebne są informacje o celu oceny, konkretnej metodzie i populacji odniesienia”.
+
+Ocena obejmuje 12 punktów, w każdym zadaniu jeden za poprawny rachunek lub rozróżnienie danych i jeden za uzasadnienie. W zadaniu 4 i 5 oceniaj poprawne zachowanie niepełności. Nie przyznawaj punktu za automatyczne przypisywanie norm, diagnoz lub harmonogramów medycznych. Zapis wymagający takiej korekty należy poprawić przed zaliczeniem; kurs nie nadaje uprawnień klinicznych.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [American Academy of Pediatrics, Age Terminology During the Perinatal Period, 2004](https://publications.aap.org/pediatrics/article/114/5/1362/67715/Age-Terminology-During-the-Perinatal-Period) — dokument terminologiczny, nie bieżący harmonogram opieki.
+2. [NICE NG72, Developmental follow-up of children and young people born preterm](https://www.nice.org.uk/guidance/ng72/chapter/Recommendations) — odrębne punkty odniesienia w ocenie rozwoju; nie zastępuje indywidualnych zaleceń.
+3. [AAP HealthyChildren, Corrected Age For Preemies](https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx) — materiał dla rodzin opisujący różne daty odniesienia, wykorzystany wyłącznie w nauce pojęć.
+4. 🇵🇱 [Fundacja Wcześniak Rodzice-Rodzicom, rozmowa z neonatolog dr Beatą Pawlus](https://wczesniak.pl/pospiesznym-na-swiat-dr-n-med-beata-pawlus/) — dostępny opis i rozmowa dotycząca między innymi wieku metrykalnego i korygowanego. [Materiał wideo „Porozmawiajmy o wcześniakach”](https://www.youtube.com/watch?v=TExD4JCvCog) może służyć do ćwiczenia polskiej terminologii; sprawdzono opis, pełnego nagrania nie oglądano. Nie kopiujemy slajdów, dźwięku ani nagrań. Materiały popularne nie są źródłem do samodzielnego prowadzenia opieki.
+
+**Zapamiętaj:** wiek to liczba wraz z definicją punktu odniesienia. Różne wartości mogą prawidłowo opisywać ten sam moment, a jednakowa wartość jednej skali nie oznacza identycznej historii rozwoju.
+
+
 ### 2.3. Schemat interpretacji
 
 ```mermaid
