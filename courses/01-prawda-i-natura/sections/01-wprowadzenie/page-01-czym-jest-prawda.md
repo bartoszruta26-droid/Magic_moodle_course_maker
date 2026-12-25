@@ -90,16 +90,108 @@ Projekt dydaktyczny do późniejszego H5P, nie gotowy plik binarny:
 
 Rubryka: 0–4 pkt za klasyfikację twierdzeń, rzetelność źródła, jakość uzasadnienia, zaznaczenie niewiadomych i kulturę dialogu. Proponowany próg ćwiczenia 16/20 punktów. Przed zaliczeniem popraw błędne przypisanie źródła lub nieuzasadnione oskarżenie.
 
+
+## 7. Laboratorium sprawdzalności: zdanie, dowód, niepewność
+
+Celem zajęć jest rozpoznanie granicy między tym, co wiemy, a tym, co dopiero wnioskujemy. W praktyce nie musimy znać całej prawdy o sytuacji, żeby rzetelnie ocenić określone zdanie. Nie wolno jednak zastępować brakujących danych przekonaniem o własnej racji. Różnica między prawdziwością i uzasadnieniem pozwala zrozumieć, dlaczego prawdziwe zdanie może zostać przypadkowo wypowiedziane bez wiedzy, a staranne rozumowanie może wymagać późniejszej korekty, jeżeli przesłanka okazała się błędna.
+
+### Stacja A. Dwie wersje harmonogramu
+
+Przygotuj trzy kartki z fikcyjnymi informacjami: ogłoszenie z poniedziałku przewiduje zebranie w środę o siedemnastej; aktualizacja wydana we wtorek przenosi spotkanie na czwartek o osiemnastej; wiadomość środowa uczestnika cytuje pierwsze ogłoszenie. Każda informacja ma autora, datę wydania i zakres. W parach wyznaczcie osobę odpowiedzialną za zebranie dowodów oraz osobę sprawdzającą, czy wniosek nie wychodzi poza ich treść. Następnie odwróćcie role.
+
+1. Sporządź chronologię dokumentów, uwzględniając odrębnie datę ich publikacji i datę opisywanego wydarzenia.
+2. Ustal, czy aktualizacja wyraźnie zastępuje wcześniejszy komunikat. Sam fakt, że wiadomość jest późniejsza, nie nadaje jej automatycznie wiarygodności.
+3. Zapisz poprawiony komunikat o zebraniu, nie zarzucając uczestnikowi kłamstwa. Możesz wskazać prawdopodobne korzystanie z nieaktualnego dokumentu, ale nie stwierdzaj jego motywacji bez dowodu.
+4. Dopisz, jakie dodatkowe informacje byłyby przydatne, gdyby dokumenty pochodziły od różnych osób o nieustalonych kompetencjach.
+
+**Rozwiązanie modelowe:** drugi dokument zmienia termin, jeśli wiadomo, że został wydany przez upoważnionego organizatora i dotyczy tego samego zebrania. W przeciwnym razie można potwierdzić istnienie rozbieżności, lecz nie należy ogłaszać nowej daty jako pewnej. Wniosek powinien opisywać dokładnie stan wiedzy. Weryfikacja jest zakończona dopiero wtedy, kiedy druga osoba może odtworzyć sposób wyboru aktualnego dokumentu.
+
+### Stacja B. Prawdziwy licznik, mylące zdanie
+
+Sporządź dwa fikcyjne raporty na temat wykonania zadań przez zespoły. Zespół A rozpoczął dwadzieścia zadań i zakończył szesnaście. Zespół B rozpoczął pięćdziesiąt zadań i zakończył trzydzieści. W komunikacie promocyjnym zapisano, że zespół B wykonał prawie dwa razy więcej prac, dlatego jest niemal dwukrotnie sprawniejszy. Sprawdź najpierw liczby, a dopiero później znaczenie słów.
+
+| Miernik | A | B | Poprawny komentarz |
+|---|---:|---:|---|
+| Liczba zakończonych zadań | 16 | 30 | B zakończył o 14 więcej |
+| Odsetek zakończonych z rozpoczętych | 80% | 60% | A ma wynik wyższy o 20 punktów procentowych |
+| Czas i trudność zadań | Brak danych | Brak danych | Nie można ustalić wydajności pracy |
+
+**Rachunki:** 16/20 = 0,8; 30/50 = 0,6; 30/16 = 1,875. Pierwsze dwa wyniki opisują udziały, a trzeci stosunek liczebności. Jeżeli nie znamy czasu pracy ani podobieństwa zakresu, żaden z tych wyników nie stanowi wystarczającego dowodu na twierdzenie o sprawności.
+
+Nie każda wypowiedź myląca zawiera fałszywą liczbę. Odbiorca może otrzymać poprawny licznik, lecz bez informacji o mianowniku lub warunkach porównania. Zadaniem kursanta jest napisanie dwóch zdań, które zachowują oba prawdziwe wyniki i wprost określają ograniczenie oceny. Nie należy przypisywać autora raportu do kategorii oszustów tylko na podstawie wadliwego porównania. Można krytykować metodę bez wydawania sądu o intencji.
+
+### Stacja C. Obraz jako świadectwo
+
+Prowadzący przygotowuje własną fotografię pustej sali przed zajęciami oraz własną fotografię tej samej sali po zakończeniu. Do każdego obrazu dołącza prawidłowy opis przedmiotu, czasu i miejsca, bez osób rozpoznawalnych. Kursanci otrzymują kopię z celowo błędnym podpisem, mówiącym, że nikt nie przyszedł na spotkanie. Nie trzeba publikować fotografii w Internecie ani przesyłać jej do obcych usług.
+
+Sprawdź, co obraz pokazuje bez podpisu: układ krzeseł, puste miejsce, pewne elementy otoczenia. Następnie określ, czego nie pokazuje: całego czasu trwania zajęć, obecności uczestników w innym momencie, powodu wykonania zdjęcia. Jeżeli prawdziwy podpis podaje czas, można porównać go z rzeczywistym harmonogramem. Informacje z metadanych mogą być pomocne, ale nie są nieomylne; ich brak nie dowodzi fałszerstwa. Zespół zapisuje dwa zdania: co obraz pozwala stwierdzić oraz czego sam nie rozstrzyga.
+
+**Materiał uzupełniający:** [UNESCO, MIL MOOC Module 03, E1](https://www.unesco.org/archives/multimedia/document-6109), 2021, angielski materiał dydaktyczny audio, 12 minut. Karta archiwalna wskazuje temat dezinformacji i weryfikacji. Przed odsłuchem zanotuj, jak odróżnisz błąd od celowego wprowadzania w błąd. Po odsłuchu porównaj własne kryteria z propozycją UNESCO; można też skorzystać z pisemnego [programu MIL, moduł 4](https://www.unesco.org/mil4teachers/en/module4/unit2). Materiał archiwalny ma wskazanego właściciela praw UNESCO, bez potwierdzonej licencji na ponowne wykorzystanie audio. Udostępniamy wyłącznie odsyłacz. Nie kopiujemy nagrania ani nie przypisujemy mu niezweryfikowanej licencji.
+
+## 8. Prawdomówność i dyskrecja w praktyce
+
+Prawdziwość wypowiedzi jest warunkiem wielu dobrych relacji, ale nie daje prawa do publicznego opowiadania wszystkiego o innych. [Katechizm Kościoła Katolickiego, 2488–2492](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html) ujmuje komunikowanie prawdy w związku z miłością, bezpieczeństwem, dobrem wspólnym i prywatnością. W praktyce trzeba rozróżnić rzetelną odpowiedź, odmowę udostępnienia oraz fałszywą odpowiedź. Przykładowo pracownik nie musi tłumaczyć osobie postronnej prywatnych okoliczności nieobecności współpracownika. Może uczciwie wyjaśnić, że nie jest uprawniony do przekazania szczegółów.
+
+### Stacja D. Tabela decyzji
+
+Grupa analizuje wyłącznie fikcyjną korespondencję. Prowadzący rozdziela role odbiorcy, nadawcy, osoby wymienionej w wiadomości oraz obserwatora. Każdy otrzymuje inne uprawnienia do danych. Oceń nie tylko dokładność wiadomości, lecz także zasadność jej adresata, sposób przekazania i możliwość wyrządzenia szkody. Gdy wiadomość opisuje zagrożenie dla osoby, należy skierować się do właściwego podmiotu odpowiedzialnego za bezpieczeństwo; dyskrecja nie powinna służyć tuszowaniu krzywdy. Nie rozstrzygamy w ćwiczeniu norm zawodowych lub prawnych bez sprawdzenia konkretnego kontekstu.
+
+| Pytanie kontrolne | Odpowiedź, którą należy zapisać |
+|---|---|
+| Co jest potwierdzonym faktem? | Konkretna informacja, czas i źródło |
+| Kto potrzebuje informacji? | Odbiorca i uzasadniony cel |
+| Czego nie trzeba ujawniać? | Szczegóły osobiste zbędne dla celu |
+| Czy występuje realne zagrożenie? | Działanie ochronne i odpowiednia droga zgłoszenia |
+| Jak można skorygować błąd? | Rzetelna korekta u właściwych odbiorców |
+
+Sformułuj odpowiedź na nieuprawnione pytanie z użyciem jednego zdania informacyjnego i jednego zdania wyjaśniającego granice poufności. Nie wymyślaj alternatywnej historii. W przypadku uzasadnionej drogi zgłoszenia przedstaw tylko to, co potrzebne i co rzeczywiście zaobserwowano. Jeżeli w fikcyjnym przykładzie są niewiadome, można je opisać jako niewiadome, nie jako dowód winy.
+
+## 9. Sześć nowych kart rozumowania i korekty
+
+Karty służą do pracy indywidualnej i w małych zespołach. Każda zawiera dylemat, czynność do wykonania oraz kryterium sprawdzenia. Uczestnik nie musi ujawniać własnych doświadczeń ani stanu przekonań religijnych.
+
+### Karta 1. Dobrowolne sprostowanie
+
+Autor gazetki błędnie podał liczbę osób zapisanych na warsztaty. W dniu publikacji było 24 zapisanych, później liczba wzrosła do 32. Ustal, czy obie liczby mogą być prawdziwe, a następnie zapisz komunikat aktualizacyjny, który informuje o właściwych datach. **Klucz:** wzrost wynosi osiem osób, czyli 8/24 = jedna trzecia, około 33,3% w stosunku do wartości początkowej. Nie zarzucaj błędu pierwszemu raportowi, jeśli pierwotna liczba była prawdziwa w chwili jego sporządzenia.
+
+### Karta 2. Błędna alternatywa
+
+Student twierdzi, że albo przyjmiemy jego interpretację Tomasza, albo odrzucimy prawdę obiektywną. Zaproponuj trzecią możliwość: przyjęcie wartości prawdy przy jednoczesnym podważeniu określonej interpretacji. Wskaż, jak rozstrzygnięcie zależy od tekstu i argumentu. **Klucz:** brak zgody z interpretacją nie oznacza odrzucenia przedmiotu dyskusji. Można ocenić przesłankę i wniosek odrębnie.
+
+### Karta 3. Nierozstrzygnięty zamiar
+
+Wspólnota otrzymuje dwa sprzeczne opisy przyczyny odwołania wydarzenia. Żaden opis nie ma podpisanego autora ani dokumentu potwierdzającego. Napisz notatkę z trzema rubrykami: potwierdzone, niepotwierdzone, sposób dalszej weryfikacji. **Klucz:** zawieszenie osądu w tej sprawie nie jest rezygnacją z poszukiwania prawdy. Nie twórz rozstrzygnięcia przez głosowanie nad cudzą intencją.
+
+### Karta 4. Opinia eksperta
+
+W fikcyjnym wywiadzie historyk przedstawia argument filozoficzny, a filozof wypowiada się o dawnym materiale archeologicznym. Rozdziel kompetencję, treść, dostępność uzasadnienia i możliwość niezależnej kontroli. **Klucz:** ocena specjalistycznej wypowiedzi wymaga adekwatnej podstawy; tytuł zawodowy sam nie dowodzi dowolnego wniosku. Zapisz pytanie, które należy skierować do źródła wiedzy, zamiast kwestionować godność osoby.
+
+### Karta 5. Pomyłka w tłumaczeniu
+
+Polski opis obcojęzycznego artykułu mówi o pewnym rozstrzygnięciu, podczas gdy tekst w drugim języku wskazuje wyłącznie możliwość. Przygotuj krótką parafrazę, zachowując poziom niepewności. **Klucz:** zmiana słów wyrażających możliwość na twierdzenie o pewności zmienia sens. Gdy nie znamy języka, przydatne jest porównanie dostępnych wydań i konsultacja kompetentnego tłumacza.
+
+### Karta 6. Prawda bez poniżenia
+
+Prowadzący stwierdza w pracy ucznia błąd rzeczowy i słabą argumentację. Przygotuj trzyczęściową informację zwrotną: wskazanie błędnego twierdzenia, przedstawienie dowodu oraz zadanie pozwalające poprawić pracę. **Klucz:** nie używaj oceny charakteru ucznia jako argumentu. Prawdziwa korekta może być stanowcza, konkretna i życzliwa jednocześnie.
+
+## 10. Utrwalenie umiejętności: portfolio i samoocena
+
+Po wykonaniu stacji przygotuj krótkie portfolio. Powinno obejmować zapis twierdzenia, uporządkowaną chronologię, opis pochodzenia źródeł, sprawdzenie jednego rachunku, uzasadnioną decyzję o komunikowaniu informacji oraz przykład korekty. Wybierz przebadany materiał ćwiczeniowy, zamiast wprowadzać prywatne historie. W części końcowej opisz, jakie świadectwo zmieniłoby twój wniosek i komu należałoby przekazać uzasadnioną korektę. Jeżeli nie potrafisz określić warunków zmiany zdania, sprawdź, czy nie mylisz lojalności wobec własnej opinii z rzetelnością rozumowania.
+
+Zaproponowany prosty schemat ewaluacji nie jest dodatkowym formalnym składnikiem oceny kursu. Prowadzący przypisuje po zero, jeden lub dwa punkty za pięć kryteriów: dokładność tezy, identyfikowalność źródła, zgodność wniosku z dowodem, właściwe zaznaczenie niepewności i poszanowanie godności. Maksymalny wynik to dziesięć punktów. Przykładowy wynik osiem punktów oznacza osiągnięcie czterech pełnych kryteriów albo równoważne połączenie ocen według rubryki. Nie oznacza automatycznie, że wszystkie zdania ucznia są prawdziwe.
+
+W ramach samokontroli wykonaj istniejące [ćwiczenie H5P sekcji 01](h5p-01/instructions.md), z dziesięcioma pytaniami i wyjaśnieniami. Jeżeli środowisko Moodle nie obsługuje potrzebnych bibliotek, wykorzystaj tekstowy wariant z odpowiedziami po samodzielnym wykonaniu pytań. [Pakiet treści H5P](h5p-01/content.h5p) jest już zapisany w repozytorium i pozostaje bez zmian. Jego działanie w docelowym Moodle wymaga odrębnego sprawdzenia. Nie oceniaj za zgodność światopoglądową; oceniaj umiejętność rozróżnienia faktów, argumentów, norm i niepewności.
+
 ## Podsumowanie
 
 - Prawda jest obiektywna i niezależna od opinii
-- Prawda jest dostępna rozumowi ludzkiemu
+- Rozum ludzki może poznawać prawdę, lecz podlega ograniczeniom i wymaga korekty
 - Prawda ma wymiar osobowy i relacyjny
 - Prawda wyzwala, nie zniewala
 
 ## Pytania do refleksji
 
-1. Czy w Twoim życiu codziennym kierujesz się prawdą obiektywną czy subiektywnymi odczuciami?
+1. Jak można uznać własne odczucia za ważne, nie myląc ich z dowodem zewnętrznego faktu?
 2. Jakie konsekwencje ma odrzucenie prawdy obiektywnej dla relacji międzyludzkich?
 3. W jaki sposób prawda może prowadzić do większej wolności osobistej?
 
@@ -112,4 +204,7 @@ Rubryka: 0–4 pkt za klasyfikację twierdzeń, rzetelność źródła, jakość
 - Jan Paweł II, [*Veritatis splendor*](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), nr 32–35, 96.
 - Carlo Crivelli, [Święty Tomasz z Akwinu](https://commons.wikimedia.org/wiki/File:Saint_Thomas_Aquinas_by_Carlo_Crivelli.jpg), domena publiczna.
 
-Dostęp do odsyłaczy: 25.12.2026. Wersja przyrostowa do recenzji, dalsza rozbudowa i H5P wymagają ukończenia; Moodle nie testowano.
+- UNESCO, [Media and Information Literacy Curriculum](https://www.unesco.org/mil4teachers/en/curriculum), 2021; [materiał audio E1](https://www.unesco.org/archives/multimedia/document-6109), odsyłacz do archiwum, bez redystrybucji.
+- KKK, [2488–2492](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html).
+
+Dostęp do odsyłaczy: 26.12.2026. Wersja rozbudowana do recenzji; istniejący pakiet H5P zachowano, import i działanie Moodle nie zostały sprawdzone.
