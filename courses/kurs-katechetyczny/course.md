@@ -286,7 +286,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.2. Kościół jako Lud Boży
 - Plik: `05_02_kosciol_jako_lud_bozy.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_02_kosciol_jako_lud_bozy.md)
 
 #### 5.3. Kościół jako Ciało Chrystusa
 - Plik: `05_03_kosciol_jako_cialo_chrystusa.md`
