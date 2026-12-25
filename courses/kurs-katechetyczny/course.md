@@ -6023,7 +6023,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.11. Konkordancja z KKK i KPK
 - Plik: `111_11_konkordancja_z_kkk_i_kpk.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (554 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_11_konkordancja_z_kkk_i_kpk.md)
 
 #### 111.12. Rejestr rozbieżności i wersji źródeł
 - Plik: `111_12_rejestr_rozbieznosci_i_wersji_zrodel.md`
