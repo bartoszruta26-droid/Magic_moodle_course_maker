@@ -4892,7 +4892,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 89.5. Wychowanie duchowe potomstwa
 - Plik: `89_05_wychowanie_duchowe_potomstwa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (598 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](89_05_wychowanie_duchowe_potomstwa.md)
 
 #### 89.6. Tradycje rodzinne
 - Plik: `89_06_tradycje_rodzinne.md`
