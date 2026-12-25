@@ -285,6 +285,92 @@ Wzmożone pragnienie i częste oddawanie moczu mogą występować w zaburzeniach
 
 Warto ustalić, czy pacjent oddaje duże objętości moczu, czy tylko często korzysta z toalety; czy wstaje w nocy i ile razy; czy występuje suchość w ustach; czy towarzyszy temu utrata masy ciała, osłabienie lub odwodnienie; czy objawy zaczęły się po wprowadzeniu leku lub zmianie dawki.
 
+#### 2.1.24a. 🌙 Nykturia, częstość wizyt i objętość w głównym okresie snu – praktyka porównywania zapisów
+
+**Cel:** rozdzielać epizod oddania moczu podczas głównego okresu snu, wszystkie wizyty w oknie nocnym, liczbę wybudzeń, objętość zapisaną w danym oknie i objętość całodobową. Osobno zachowywać relację osoby o przyczynie wybudzenia i brak danych. Warsztat ma charakter wyłącznie dokumentacyjny: używa fikcyjnych rekordów na papierze, nie poleca prowadzenia rzeczywistego dzienniczka, wykonywania pomiarów, pobierania moczu, zmiany ilości płynów, leków ani rytmu snu. Nie przedstawia progów diagnostycznych, nie rozpoznaje przyczyn dolegliwości i nie zastępuje konsultacji. W rzeczywistej sytuacji niepokojące lub nasilone dolegliwości wymagają profesjonalnej oceny, a nie odtwarzania ćwiczenia. Prywatność i zgoda mają pierwszeństwo. Nie wykorzystujemy danych uczestników ani ich rodzin.
+
+##### 📚 Odczucie, zdarzenie i okno obserwacji
+
+W wywiadzie endokrynologicznym pragnienie, suchość ust, częste wizyty w toalecie, zwiększona objętość moczu i zaburzenia snu stanowią odrębne informacje. Mogą współwystępować, ale żaden z tych elementów nie potwierdza automatycznie pozostałych. Pragnienie jest subiektywnym odczuciem, a opisy objętości odwołują się do ilości wydalonej lub oszacowanej z określoną metodą. Częstość dotyczy liczby zdarzeń w jednostce czasu. Cztery wizyty mogą wiązać się z większą, podobną lub mniejszą objętością niż dwie wizyty. Na przykład w papierowym modelu cztery wpisy po 20 jednostek objętości dają 80 jednostek; dwa wpisy po 50 dają 100 jednostek. Nie wyprowadzamy przyczyn różnicy z tego prostego rachunku.
+
+International Continence Society (ICS) ujednoliciło pojęcia dotyczące nykturii i czynności dolnych dróg moczowych związanych ze snem. Rozróżnienie między objawem zgłaszanym w wywiadzie a jego ilościową charakterystyką pozwala wyjaśnić pozorne rozbieżności w dokumentach. W szczególności liczba oddań moczu związanych z przerwaniem głównego snu nie jest tym samym co suma wizyt od położenia się do łóżka do ostatniego wstania. Oddanie moczu przed faktycznym zaśnięciem może przypadać na noc zegarową i być uciążliwe, lecz nie jest epizodem przerwania snu. Pierwsze oddanie po zakończeniu głównego okresu snu nie jest liczone jako jego przerwanie. Przy liczeniu epizodów uwzględnia się znaczenie snu i zamiaru jego kontynuacji. Zamiar powrotu do snu może istnieć nawet wtedy, gdy później nie udało się zasnąć; nie należy mylić go z decyzją o ostatecznym rozpoczęciu następnego okresu aktywności.
+
+Nie każda relacja o wstaniu oznacza oddanie moczu i nie każde oddanie moczu po wybudzeniu wskazuje na ten sam mechanizm przebudzenia. Osoba może obudzić się z powodu hałasu, bólu lub innych okoliczności i dopiero wtedy skorzystać z toalety. W dokumentacji powinna pozostać informacja o kolejności oraz deklarowanej przyczynie, jeżeli jest znana. Nie przypisujemy automatycznie dolegliwości pęcherza jako przyczyny przerwania snu. W kartach warsztatowych jawnie zaznaczamy, czy zdarzenie nastąpiło po śnie, czy towarzyszył mu zamiar dalszego snu, oraz co zostało opisane jako powód wybudzenia. Gdy któregoś pola brak, należy odróżnić pewne zdarzenia od możliwych, zamiast wymuszać pełną liczbę.
+
+Główny okres snu nie musi przypadać między konkretnymi godzinami zegarowymi. Dla osoby pracującej zmianowo może występować w dzień. Nie stosujemy tu reguły „po północy = nocne”, która mogłaby odmiennie zakwalifikować te same zdarzenia jedynie z powodu harmonogramu pracy. Opisujemy główny sen według relacji zapisanej na karcie. Oddzielny krótki odpoczynek nie zostaje automatycznie włączony do tego samego głównego okresu. To, że zdarzenie przypada na dzień zegarowy, nie wyklucza jego związku ze snem. Nie oznacza to żadnej oceny właściwości harmonogramu osoby.
+
+##### 🔢 Dwa liczniki, dwa pytania
+
+Konwencja ICS dotycząca objętości moczu w głównym okresie snu obejmuje pierwszą porcję oddaną po jego zakończeniu. Wartość ta reprezentuje materiał związany z wcześniejszym okresem gromadzenia moczu; nie jest to dowód, że cała porcja powstała w jednej dokładnej chwili. Z tego względu pierwsze oddanie po ostatecznym wstaniu może należeć do licznika objętości z zastosowaną konwencją, mimo że nie należy do liczby epizodów przerwania snu. Nie ma tu sprzeczności: obie liczby odpowiadają na inne pytania.
+
+Ostatnie oddanie przed zaśnięciem nie jest w naszych kartach częścią objętości nocnej. W fikcyjnym modelu znamy jawnie wskazane granice, nie zakładamy dodatkowych zdarzeń między wpisami. W sytuacji faktycznej czas poprzedniego oddania i pozostałe niepewności mogą wpływać na interpretację, dlatego nie przenosimy na nią tej uproszczonej arytmetyki. Dla przykładu używamy wyraźnie zdefiniowanego okna od chwili następującej po pierwszym oddaniu po poprzednim głównym śnie do odpowiadającego mu pierwszego oddania po kolejnym głównym śnie włącznie, z podaną umowną długością jednej doby. Nie ma to być instrukcja rzeczywistej zbiórki. Wyłączenie pierwszego wpisu poprzedniego cyklu przy jednoczesnym uwzględnieniu pierwszego wpisu następnego cyklu zapobiega podwójnemu liczeniu w stykających się papierowych oknach.
+
+Udział objętości przypisanej głównemu okresowi snu w objętości całodobowej obliczamy tylko przy znanej wartości licznika i mianownika odniesionych do tego samego pełnego okna. Wzór arytmetyczny to 100 × V_sen/V_doba. Jeśli brakuje objętości jednego zdarzenia, sama informacja o jego wystąpieniu może nadal wystarczać do opisu liczby epizodów, ale nie kompletnej objętości. Jeżeli wszystkie nocne wpisy istnieją, lecz brakuje wartości dziennej, całodobowy mianownik jest niepełny. Procent obliczony z samej części zarejestrowanych danych nie może nosić nazwy całodobowego udziału. Nie wykorzystujemy w zadaniu żadnych norm, przedziałów wiekowych ani kryteriów rozpoznania wielomoczu nocnego.
+
+```mermaid
+flowchart TD
+A[Fikcyjne wpisy i główny okres snu] --> B{Czy oddanie moczu po śnie i z zamiarem dalszego snu}
+B -->|Tak| C[Wlicz zdarzenie do liczby epizodów]
+B -->|Nie| D[Opisz osobno pre-sen lub wstanie końcowe]
+B -->|Nie wiadomo| E[Zachowaj niepewność]
+C --> F[Osobna tabela objętości]
+D --> F
+E --> F
+F --> G{Pełne dane nocne i dobowe}
+G -->|Tak| H[Oblicz udział objętości w modelu]
+G -->|Nie| I[Pozostaw brak mianownika lub licznika]
+H --> J[Opis bez rozpoznania]
+I --> J
+```
+
+**Alternatywa tekstowa:** wyodrębnij główny okres snu. Oddziel zdarzenia po zaśnięciu związane z zamiarem dalszego snu od zdarzeń przed snem lub po ostatecznym wstaniu; w razie braku danych zachowaj niepewność. Następnie osobno rozważ objętość przypisaną okresowi snu i objętość dobową. Przy niepełnym liczniku lub mianowniku pozostaw brak. Wynik to opis karty, nie rozpoznanie.
+
+##### 🧩 Rozwiązany przykład
+
+W fikcyjnej karcie A umowne jednostki objętości oznaczono jako U. Poprzedni główny sen zakończył się o 06:30; jego pierwsza porcja jest poza analizowanym oknem. W analizowanym okresie od poprzedniego do kolejnego dnia pozostałe wpisy z dziennego odcinka przed snem zostały już zsumowane i wynoszą 900 U. Poniższe wpisy są osobne i nie wchodzą do tej sumy:
+
+| Godzina | Opis karty | Objętość U |
+|---|---|---:|
+| 22:15 | po położeniu się, przed snem | 100 |
+| 23:00 | faktyczne zaśnięcie | nie dotyczy |
+| 01:10 | wybudzenie z deklarowanym parciem, oddanie moczu, zamiar dalszego snu | 80 |
+| 03:20 | wybudzenie z powodu dźwięku, bez oddania moczu, powrót do snu | nie dotyczy |
+| 04:50 | wybudzenie z deklarowanym parciem, oddanie moczu, zamiar dalszego snu | 120 |
+| 06:30 | ostateczne wstanie, pierwsze oddanie po śnie | 200 |
+
+Karta zawiera dwa epizody oddania podczas głównego snu, dodatkowo jedno wybudzenie bez oddania moczu i osobny wpis przed zaśnięciem. Po ostatecznym wstaniu następuje jeszcze pierwsze oddanie. Liczba wybudzeń w trakcie głównego snu jest trzy, a liczba zdarzeń z oddaniem i zamiarem dalszego snu dwa. Objętość przypisana głównemu okresowi snu wynosi 80 + 120 + 200 = 400 U, nie 200 U. W tej konwencji pierwsza porcja po śnie wchodzi do objętości, nie do liczby przerwań snu. Pełna objętość okna wynosi 900 + 100 + 400 = 1400 U. Udział z modelu to 400/1400 × 100 = około 28,6%. Nie jest to kliniczna klasyfikacja.
+
+Karta B ma wszystkie te same wpisy, lecz wartość objętości dla 04:50 jest nieznana. Nadal znamy dwa epizody, ale znamy tylko część objętości przypisanej głównemu snu, 80 + 200 = 280 U. Nie obliczamy kompletnego udziału objętości. Jeżeli natomiast w karcie C znamy wszystkie wartości objętości, lecz nie znamy zamiaru dalszego snu po zdarzeniu o 04:50, możemy znać objętość w obrębie udokumentowanego okna, ale nie mieć kompletnej klasyfikacji epizodu. Potrzeba wówczas jasnego zapisu niepewności, nie arbitralnego przypisania statusu. Założenie, że nie zmieniły się udokumentowane granice głównego snu, jest w C wprost podane.
+
+##### ✍️ Ćwiczenia
+
+1. Karta D opisuje główny sen 09:00–15:00. O 08:40 oddano 30 U przed snem, o 11:00 po wybudzeniu z zamiarem dalszego snu 40 U, o 13:15 nastąpiło wybudzenie bez wizyty, o 15:00 po ostatecznym wstaniu oddano 70 U. Ile zdarzeń należy do licznika epizodów, ile wybudzeń w trakcie snu, a jaka objętość do licznika zdefiniowanego w modelu?
+2. Karta E ma licznik objętości 300 U i kompletną objętość dobową 1200 U, oba z tego samego okna. Oblicz udział i zaznacz granicę interpretacji.
+3. Karta F ma znane 300 U objętości nocnej, lecz niedokumentowany dzienny wpis. Suma znanych porcji wynosi 1000 U. Czy 30% jest pełnym udziałem dobowym? Zapisz poprawnie obie wartości.
+4. W karcie G osoba zgłasza, że obudziła się po śnie wskutek hałasu, a następnie oddała mocz; dalszy zamiar pozostaje nieznany. Napisz neutralny opis, nie przypisując przyczyny wybudzenia samemu parciu.
+5. Dwa kompletne modelowe dzienniki mają po dwa epizody, ale objętości przypisane snu wynoszą 150 U i 400 U. Co jest porównywalne? Czy równie liczne wpisy dowodzą takiej samej objętości lub mechanizmu?
+6. Przygotuj krótkie sprostowanie fikcyjnego zdania „trzy nocne wizyty według zegara, więc trzy epizody nykturii i duża dobowo objętość”. Wymień trzy odrębne informacje, których brakuje. Nie udzielaj indywidualnych zaleceń.
+
+##### ✅ Klucz i rubryka
+
+1. Jeden epizod oddania z zamiarem dalszego snu, dwa wybudzenia w trakcie głównego snu, objętość przypisana okresowi snu 40 + 70 = 110 U. Pierwsze oddanie przed snem 30 U nie wchodzi do tego licznika. Główny sen jest dzienny zegarowo i to nie zmienia konwencji.
+2. 300/1200 × 100 = 25%, wyłącznie udział w modelu. Żadna kategoria diagnostyczna nie została ustalona.
+3. 30% dotyczy wyłącznie sumy znanych wpisów, a nie pełnego mianownika. Zapis „objętość przypisana snu 300 U, znane wpisy całodobowe 1000 U, brak jednej wartości; udział dobowy nieustalony”.
+4. „Po wybudzeniu z powodu hałasu, według relacji, nastąpiło oddanie moczu. Nie ustalono zamiaru powrotu do snu ani odrębnej roli odczucia parcia.” Nie zastępować relacji automatycznym mechanizmem.
+5. Porównywalna jest liczba dwóch epizodów w zdefiniowanych oknach, lecz objętości są różne. Samo porównanie wymaga zgodności konwencji i pełności. Nie dowodzi tej samej przyczyny ani nie pozwala obliczyć udziału dobowego bez mianownika.
+6. Brakuje związku wizyt z faktycznym głównym snem i zamiarem dalszego snu, potwierdzenia ilości oddanego materiału, pełnego okna dobowego i źródła danych. Dopuszczalne równoważne trzy odpowiedzi.
+
+Rubryka: 12 punktów, po dwa na każde zadanie (jeden za rachunek lub poprawną klasyfikację i jeden za uzasadnienie ograniczenia). Warunek bezpieczeństwa: żadnych rzeczywistych danych intymnych, pomiarów, rozpoznawania przyczyn ani porad. Prowadzący zatrzymuje dyskusję, która wykracza poza fikcyjne karty, i zachowuje prywatność. Można wykorzystać tekstową alternatywę tabeli; nie jest oceniane tempo rachunków.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+- International Continence Society, międzynarodowy konsensus Hashim i wsp., 2019, [Terminologia nykturii i nocnej czynności dolnych dróg moczowych](https://pubmed.ncbi.nlm.nih.gov/30644584/), język angielski; [dokument ICS](https://www.ics.org/folder/standardisation/current-ics-standardisations/d/ics-report-on-the-terminology-for-nocturia-and-nocturnal-lower-urinary-tract-function-published-15-january-2019/download). Podstawa odrębności liczby zdarzeń i objętości.
+- ICS, [Main sleep period](https://www.ics.org/glossary/sign/mainsleepperiod) i [Nocturia – symptom](https://www.ics.org/glossary/symptom/nocturia), angielski, słownik pojęć. Sprawdzono 25.12.2026.
+- Urology Care Foundation, USA, [Nocturia](https://www.youtube.com/watch?v=zoLlKwhTXxQ), 14.09.2017, angielski, publiczny materiał edukacji społecznej; starszy niż konsensus 2019, nie stanowi podstawy definicji ani zaleceń. Przydatny jedynie do analizy zrozumiałego języka kampanii. Zweryfikowano autora, datę i publiczny opis, nie oglądano nagrania i nie sprawdzano licencji.
+- ICS, [Spotlight On: Nocturia and Sleep Disruption: The Chicken or the Egg?](https://www.ics.org/2017/session/2913), konferencja 2017, Europa, angielski, opis tematyki edukacyjnej dotyczącej różnicy między przyczyną wybudzenia a późniejszą wizytą. Nie wykorzystujemy zaleceń terapeutycznych ani nie kopiujemy mediów. Nie dodano innych regionalnych linków bez sprawdzonego dopasowania.
+
+**Zapamiętaj:** liczba epizodów, liczba wybudzeń, objętość i udział dobowy opisują różne aspekty. Jedna wizyta po ostatecznym wstaniu może należeć do licznika objętości, a nie do liczby epizodów przerwania snu. Brak danych nie jest zerem.
+
 ### 2.1.25. Objawy sercowo-naczyniowe i autonomiczne
 
 Kołatanie serca, potliwość, drżenie, napadowy ból głowy, zaczerwienienie, bladość i wahania ciśnienia mogą mieć wiele przyczyn. Należy ustalić, czy objawy występują napadowo, jak długo trwają, czy towarzyszy im ból w klatce piersiowej, duszność, omdlenie lub objawy neurologiczne. Przy ciężkich objawach nie wolno ograniczać się do rozważania choroby hormonalnej.
