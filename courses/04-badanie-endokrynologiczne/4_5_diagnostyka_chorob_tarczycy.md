@@ -578,6 +578,117 @@ Ciężka choroba ogólnoustrojowa może powodować zmiany T3, rT3, FT4 i TSH bez
 
 Nie należy automatycznie rozpoznawać niedoczynności na podstawie niskiego T3 u chorego hospitalizowanego. Leczenie hormonami tarczycy nie jest rutynowo wskazane w NTIS; decyzje wymagają oceny specjalistycznej i rozpoznania ewentualnej współistniejącej choroby tarczycy.
 
+#### 13.3.1. 🧭 Warsztat zespołu pozatarczycowego: wynik chwilowy a kontekst jego powstania
+
+**Cele:** wyjaśnić, dlaczego same wyniki badań tarczycowych nie są samodzielnym opisem funkcji organizmu w każdym stanie chorobowym; oddzielić wiarygodność pomiaru od jego znaczenia biologicznego, wynik aktualny od punktu odniesienia i udokumentowaną zmianę kontekstu od przypuszczenia. Uczestnik potrafi wskazać brakujące informacje w papierowym dossier i rozpoznać, kiedy jedna obserwacja jest zgodna z więcej niż jednym wyjaśnieniem.
+
+🛡️ **Zakres bezpieczeństwa:** wszystkie obliczenia są wykonywane na fikcyjnym indeksie kart katalogowych. Nie wprowadzamy wartości stężeń hormonów, progów diagnostycznych, dawek ani terminów wykonywania rzeczywistych badań. Nie pobieramy próbek ani nie prowadzimy ekspozycji czy manipulacji fizjologicznych. Nie ustalamy rozpoznania i nie zmieniamy leczenia. W przypadku rzeczywistego nagłego pogorszenia potrzebna jest pilna fachowa pomoc, a nie próba dopasowania wyników do szkolnego modelu. Rzeczywista ocena należy do zespołu uprawnionego do opieki.
+
+##### A. Co oznacza choroba pozatarczycowa w interpretacji badań?
+
+Hormony tarczycy uczestniczą w regulacji wielu procesów organizmu, a ich stężenia i działanie zależą zarówno od funkcji tarczycy i osi regulacyjnej, jak i innych procesów ogólnoustrojowych. W NTIS, czyli zespole choroby pozatarczycowej, zmieniony profil badań może występować u osób bez pierwotnego zaburzenia tarczycy. Zależnie od kontekstu obserwuje się m.in. zmiany transportu i metabolizmu hormonów oraz regulacji osi podwzgórze–przysadka–tarczyca. Różne mechanizmy mogą występować równocześnie, a przebieg stanu ogólnego ma znaczenie dla odczytu wyników.
+
+Wytyczne NICE NG145 wskazują, że ostra choroba może zmieniać wyniki oceny tarczycy, a decyzje o wykonywaniu badań w takim kontekście zależą od podejrzenia klinicznego i należy do personelu uwzględniającego całość sytuacji. Zalecenia ATA dotyczące niedoczynności tarczycy omawiają NTIS jako odrębne zagadnienie od pierwotnej niedoczynności. Wytyczne ETA dotyczące centralnej niedoczynności podkreślają natomiast konieczność rozważania wielu informacji i przyczyn, które mogą prowadzić do podobnego profilu wyników. Z tych dokumentów nie wynika, że każdy nietypowy wynik w trakcie choroby ma tę samą przyczynę lub że stan ogólnoustrojowy wyklucza chorobę tarczycy.
+
+Rozpatrzmy trzy poziomy pytania:
+
+| Poziom | Co chcemy ustalić? | Czego sam zapis nie rozstrzyga? |
+|---|---|---|
+| Analityczny | Czy raport odnosi się do właściwego materiału i metody oraz czy ma udokumentowaną jakość? | Czy zaobserwowana różnica świadczy o określonej chorobie |
+| Biologiczny | W jakim kontekście organizmu wystąpiła obserwowana wartość? | Który mechanizm odpowiada za całość zmiany |
+| Kliniczny | Jakie znaczenie ma całość informacji dla konkretnej osoby? | Nie może być zastąpiony szkolnym wzorem ani pojedynczym wynikiem |
+
+Jest możliwe, że metoda działa poprawnie, a mimo to wynik nie odpowiada wprost na pytanie o pierwotną czynność tarczycy w danej sytuacji. To różni się od problemu analitycznego, w którym nie jesteśmy pewni poprawności samego oznaczenia. Rozróżnienie to jest kluczowe przy dokumentowaniu sprzecznych lub nieintuicyjnych danych. Nie jest ono jednak prostą regułą pozwalającą samodzielnie ustalić mechanizm konkretnego przypadku.
+
+##### B. Fikcyjna redakcja kart: dwie składowe, jeden indeks
+
+Modelujemy zagadnienie logiczne, używając dwóch wymyślonych składowych P i K oraz odczytu Y. P opisuje umowną punktację szablonu kartki, K umowną korektę wynikającą z dodatkowego zapisu redakcji. Przyjmujemy w szkolnym modelu, że Y=P+K. Nie jest to równanie hormonalne, model obliczania wyniku medycznego ani reguła korygowania stężeń. Nie używa się go poza przykładem.
+
+| Karta | P: punktacja szablonu | K: korekta redakcji | Y: widoczny indeks |
+|---|---:|---:|---:|
+| A | 12 | minus 4 | 8 |
+| B | 8 | 0 | 8 |
+| C | 6 | plus 2 | 8 |
+
+Każda z trzech kartek ma tę samą wartość obserwowaną. Równanie Y=P+K można w każdej sprawdzić. Nie znamy jednak P ani K, jeżeli otrzymaliśmy tylko wynik Y=8. Nie wolno wyznaczyć odpowiadającej mu jedynej składowej P. Różnica pomiędzy zapisami A, B i C jest inna niż różnica końcowego indeksu. Z perspektywy samego wyniku trzy wyjaśnienia są arytmetycznie nierozróżnialne, a z perspektywy pełnego dossier reprezentują odmienne konfiguracje.
+
+Jeśli ktoś powie, że obserwacja 8 zawsze oznacza P równe 8, przyjmuje dodatkowe założenie o zerowej K. Nie wynika ono ze znanej wartości Y. Nawet jeśli w części kartek korekta rzeczywiście wynosi zero, nie dowodzi to, że każda kartka ma zerową korektę. Trzeba ustalić warunki modelu dla konkretnego zapisu. W realnej fizjologii zależności mogą być wieloczynnikowe, sprzężone i nieliniowe, dlatego nie stosujemy takiego odejmowania do wyników hormonalnych.
+
+##### C. Rozwiązany przykład porównania kolejnych wersji
+
+W katalogu zapisano dwa momenty T0 i T1. Są to symbole kolejności wersji kartki, a nie czasy medyczne.
+
+| Karta | P w T0 | K w T0 | Y w T0 | P w T1 | K w T1 | Y w T1 |
+|---|---:|---:|---:|---:|---:|---:|
+| D | 10 | minus 3 | 7 | 10 | 0 | 10 |
+| E | 7 | 0 | 7 | 10 | 0 | 10 |
+| F | 11 | minus 4 | 7 | 12 | minus 2 | 10 |
+
+Wszystkie trzy karty zmieniły obserwowany wynik z 7 na 10, przyrost Y to plus 3. D w modelu ma stałą P oraz zmienną K. E ma zmienną P i stałą K. W F zmieniły się obie składowe: P o jeden, K o dwa. Każda konfiguracja odpowiada temu samemu obserwowanemu przyrostowi.
+
+Gdyby czytelnik otrzymał wyłącznie wyniki Y, nie mógłby rozpoznać, który układ składowych wystąpił w danej karcie. Nawet obserwacja dwóch momentów nie rozwiązuje automatycznie problemu niejednoznaczności. Więcej punktów czasu może zwiększać zakres informacji, ale tylko wtedy, gdy są właściwie powiązane i istnieją podstawy do interpretowania ich w kontekście. Trzeba wiedzieć, czy pomiar ma tę samą definicję, czy dokumenty dotyczą tej samej osoby w realnym materiale, czy kontekst został potwierdzony i czym właściwie były odnotowane zdarzenia. W tym kursie ćwiczymy te zasady bez dostępu do realnej dokumentacji.
+
+##### D. Nieznana korekta nie jest korektą zero
+
+W kolejnej karcie zapisano P jako nieustaloną, K jako nieustaloną i Y jako 9. Przy dodatkowym, sztucznym założeniu redakcji, że K jest liczbą całkowitą z przedziału od minus 2 do plus 1, można wyznaczyć granice P. Dla K równej minus 2 P musi wynosić 11, dla K równej plus 1 P musi wynosić 8. P w tej abstrakcyjnej tabeli może mieć wartości 8, 9, 10 lub 11. Bez dodatkowych danych nie wiadomo, która z nich jest prawdziwa. Nie jest to przedział ufności ani przedział referencyjny. To wynik prostego rachunku dla przyjętych warunków.
+
+Jeśli brakuje informacji o K, nie powinno się wpisywać 0. Taka decyzja sztucznie usuwa część możliwych interpretacji. Jeżeli w nowej wersji pojawi się informacja K=0, wówczas w zakresie modelu można zaktualizować wniosek P=9. Należy jednak odnotować, kiedy otrzymano nową informację, a nie przepisywać poprzedni raport tak, jakby korekta była znana od początku.
+
+W realnej pracy endokrynologicznej nie ma analogicznego uniwersalnego przedziału pozwalającego liczbowo korygować wynik tarczycowy o „chorobę pozatarczycową”. Zmieniony kontekst powinien zostać opisany i oceniony przez zespół. Tym bardziej nie wolno wprowadzać do rzeczywistej dokumentacji wymyślonych wartości pomocniczych lub zastępować ich wartością wynikającą z papierowego modelu.
+
+~~~mermaid
+flowchart TD
+ A["Odczytaj definicję i wersję Y"] --> B["Sprawdź identyfikator oraz moment zapisu"]
+ B --> C["Oddziel kartę wyniku od kart kontekstu"]
+ C --> D{"Czy dodatkowe informacje zostały potwierdzone?"}
+ D -->|Nie| E["Zapisz zakres niewiedzy"]
+ D -->|Tak| F["Uwzględnij tylko informacje udokumentowane"]
+ E --> G["Nie przypisuj jednej przyczyny"]
+ F --> G
+ G --> H["Przekaż ograniczenia i pozostaw ocenę specjalistom"]
+~~~
+
+Alternatywa tekstowa: identyfikujemy wynik, wersję, moment i źródło. Oddzielnie sprawdzamy kartę kontekstu. Jeżeli informacji brak, zapisujemy niewiedzę; jeżeli są dostępne, uwzględniamy je bez przekraczania zakresu źródła. Nie przypisujemy jedynej przyczyny na podstawie arbitralnego modelu.
+
+##### E. ✍️ Pracownia indywidualna
+
+1. W kartach G, H i I wartości P wynoszą odpowiednio 14, 11 i 9, a K wynosi minus 3, 0 i plus 2. Oblicz widoczne Y dla każdej karty. Wyjaśnij, czy równe wyniki dowodzą równości składowych. Czy możesz z samej tabliczki Y ustalić, która karta jest G?
+2. Karta J ma w pierwszym zapisie P=9 i K=minus 2, a w drugim P=11 i K=minus 4. Oblicz oba Y i netto zmianę każdej składowej. Czy niezmienny Y potwierdza brak zmian obu składowych?
+3. Karta K ma widoczne Y=13, a zakres fikcyjnej K od minus 3 do plus 2. Oblicz granice możliwej P. Dlaczego nie jest to pomiar P? Co trzeba zapisać, jeżeli wartość K zostanie potwierdzona dopiero w późniejszym raporcie?
+4. Popraw wypowiedź „wynik się zmienił, czyli zmieniła się na pewno wyłącznie czynność jednego narządu; innego kontekstu nie trzeba sprawdzać”. Odnieś się do przykładów modelowych D, E, F. Napisz także neutralne zdanie o potrzebie dokumentowania realnej sytuacji przez właściwy zespół, bez proponowania badań lub leczenia konkretnej osoby.
+
+##### F. ✅ Klucz i rubryka formacyjna
+
+1. G, H i I mają po 11 punktów Y, mimo różnych P i K. Sama wartość końcowa nie identyfikuje karty ani jej składowych. Do ustalenia tożsamości i znaczenia wyniku potrzebne są dodatkowe dane.
+2. J ma Y=7 zarówno przed, jak i po zmianie. P wzrosła o dwa, K zmniejszyła się o dwa. Suma różnic jest zero, chociaż obie składowe się zmieniły. Brak zmiany wyniku nie jest równoważny brakowi zmiany wszystkich procesów.
+3. Możliwa P od 11 do 16. Wartości są logicznie zgodne z zakresem sztucznej K; żadna z nich nie jest pomiarem. Późniejsze potwierdzenie K umożliwia obliczenie modelowej P i aktualizację, lecz trzeba zachować informację o chwili uzyskania nowej wiedzy.
+4. D, E i F mają ten sam przyrost Y przy różnych zmianach składowych. Nie można z jednego wyniku wyizolować przyczyny. W realnej ocenie należy zachować odrębnie dane analityczne, informacje o stanie ogólnym oraz wnioski właściwego zespołu, nie podstawiając do tej oceny modelowych wartości.
+
+| Kryterium | Punkty |
+|---|---:|
+| Wartości Y i znaczenie równości | 0–2 |
+| Zmiany składowych i niezmienny wynik | 0–2 |
+| Poprawne granice P | 0–2 |
+| Rozpoznanie braków i czasu aktualizacji | 0–2 |
+| Neutralna informacja bez wniosków przyczynowych | 0–2 |
+| Granice modelu i bezpieczeństwo | 0–2 |
+
+Maksymalnie 12 pkt. Błędy bezpieczeństwa, w tym próby skorygowania rzeczywistej wartości hormonów za pomocą tego wzoru, wymagają korekty niezależnie od punktacji. Rubryka służy ćwiczeniu formacyjnemu, nie kwalifikacji klinicznej ani bankowi egzaminacyjnemu.
+
+##### G. 🌍 Źródła i słownik
+
+**NTIS:** zespół zmian w badaniach hormonów tarczycy związanych z inną chorobą ogólnoustrojową. **Interferencja analityczna:** wpływ zakłócający proces pomiarowy. **Kontekst biologiczny:** okoliczności wpływające na rzeczywisty stan organizmu. **Niejednoznaczność:** zgodność obserwacji z kilkoma możliwymi opisami. **Granice logiczne:** skrajne wartości dopuszczane przez przyjęte warunki, a nie granice zdrowia.
+
+- NICE, [Thyroid disease: assessment and management NG145](https://www.nice.org.uk/guidance/ng145/chapter/recommendations), Wielka Brytania, angielski: zakres interpretacji badań w ostrej chorobie.
+- ATA, [Guidelines for the Treatment of Hypothyroidism](https://pmc.ncbi.nlm.nih.gov/articles/PMC4267409/), 2014, USA, angielski: kontekst NTIS, ograniczenia i odrębność od właściwej niedoczynności.
+- ETA, [Guidelines on the Diagnosis and Management of Central Hypothyroidism](https://pmc.ncbi.nlm.nih.gov/articles/PMC6198777/), 2018, Europa, angielski: znaczenie całokształtu danych.
+- University of California San Francisco, [Non-Thyroidal Illness Syndrome](https://hospitalhandbook.ucsf.edu/content/03-non-thyroidal-illness-syndrome-sick-euthyroid-syndrome), USA, angielski: pomocnicza synteza edukacyjna.
+- Endocrine Society, [Weird Thyroid Function Tests](https://media.endocrine.org/video/Weird_Thyroid_Function_Tests__TFTs_/b180d752-4b41-4381-9f46-36e2bccd57e9), wykład Trevor E. Angell, angielski: metadane o ograniczeniach interpretacji.
+- UCLA Endocrine Center, [TSH and Thyroid Function Tests](https://www.youtube.com/watch?v=N30P9qrRkNY), USA, angielski: publiczny materiał wyjaśniający podstawy badań, nie materiał dotyczący indywidualnego NTIS.
+- [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), Polska, polski: informacja urzędowa o organizacji natychmiastowej pomocy.
+
+Źródła sprawdzono 25 grudnia 2026 r. Weryfikacja multimediów dotyczyła dostępności stron i opisów, nie odtwarzano materiałów ani ich nie kopiowano. Nie potwierdzono licencji reprodukcji. Nie dodano przypadkowych odnośników z innych regionów. Zasady kliniczne pochodzą z wytycznych, model algebraiczny jest autorski i nie ma znaczenia klinicznego. Wymagana niezależna recenzja przed użyciem w kursie.
+
 ### 13.4. Ekspozycja na jod
 
 Niedobór lub nadmiar jodu może wpływać na syntezę hormonów. Nadmiar jodu może wywołać przejściowe zahamowanie syntezy (efekt Wolffa–Chaikoffa), a u predysponowanych osób nadczynność związaną z autonomiczną tkanką tarczycową (zjawisko Jod-Basedowa). Należy pytać o kontrast jodowy, amiodaron, preparaty algowe, płyny odkażające i suplementy. Oznaczenie jodu w moczu jest narzędziem epidemiologicznym i w wybranych sytuacjach klinicznych, ale pojedynczy wynik nie jest prostym miernikiem indywidualnego zapotrzebowania.
