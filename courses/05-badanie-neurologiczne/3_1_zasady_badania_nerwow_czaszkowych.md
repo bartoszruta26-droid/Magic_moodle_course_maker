@@ -1132,3 +1132,131 @@ Poniższe pozycje dobrano z uwzględnieniem podręczników neuroanatomii klinicz
 7. W materiałach dla pacjentów należy unikać języka sugerującego, że pojedyncza nieprawidłowość automatycznie oznacza określoną chorobę.
 
 **Najważniejsza zasada kliniczna:** nerw czaszkowy należy oceniać jako element większej sieci anatomicznej. Dopiero zgodność objawów, ich dynamiki i topografii pozwala sformułować wiarygodną hipotezę lokalizacyjną.
+
+
+## 30. 🧩 Warsztat dokumentacyjny: liczba wierszy nie jest liczbą niezależnych informacji o funkcjach nerwów czaszkowych
+
+**Czas pracy: 75 minut.** Materiał pogłębia zasady interpretacji i dokumentowania wyników przedstawione wyżej. Wszystkie karty, kody zdarzeń i opisy są fikcyjne. W tym warsztacie nie przeprowadzamy żadnych prób u człowieka, nie wywołujemy odruchów, nie używamy narzędzi, światła, substancji zapachowych ani bodźców dotykowych. Nie rozpoznajemy chorób ani nie ustalamy rozpoznania lokalizacyjnego. Uczymy się zachowywać źródło informacji, rozróżniać wynik pierwotny od wniosku i dostrzegać zależności między zapisami.
+
+Po zakończeniu uczestnik potrafi:
+
+- rozróżnić odrębne zdarzenia obserwacyjne, różne opisy tego samego zdarzenia oraz interpretacje pochodne;
+- wyjaśnić, dlaczego jeden złożony fenomen może obejmować więcej niż jeden element drogi nerwowej;
+- odróżnić zgodność dwóch obserwatorów od niezależnego powtórzenia obserwacji;
+- rozpoznać, kiedy nazwa funkcji została rozszerzona ponad dane rzeczywiście zapisane w karcie;
+- zachować rozdzielenie relacji osoby, obserwacji, pomiaru, interpretacji oraz brakujących informacji;
+- przygotować zwięzłe podsumowanie, które nie liczy dwukrotnie tej samej informacji.
+
+### 30.1. Źródło, zdarzenie, zapis, interpretacja
+
+W dokumentacji medycznej jeden wynik może wystąpić w kilku miejscach: raporcie źródłowym, podsumowaniu konsultacji, karcie przekazywanej między osobami i późniejszym zestawieniu. Jeżeli wszystkie wpisy odnoszą się do tego samego zdarzenia, nie tworzą automatycznie kolejnych niezależnych obserwacji.
+
+Rozróżniamy cztery pojęcia:
+
+1. **Zdarzenie obserwacyjne:** określone zjawisko w określonym czasie i kontekście. W materiale dydaktycznym nadajemy mu kod E.
+2. **Zapis:** zdanie, liczba lub oznaczenie utrwalone w karcie. Zapis otrzymuje osobny kod Z, gdyż jedno zdarzenie może mieć wiele zapisów.
+3. **Źródło:** pochodzenie informacji, np. opis pierwotny, relacja świadka, komentarz osoby dokonującej przeglądu, obliczenie lub kopia.
+4. **Interpretacja:** wniosek wyprowadzony z jednego lub kilku zapisów. Wniosek nie staje się kolejną obserwacją tylko dlatego, że wpisano go do osobnej rubryki.
+
+Przykład neutralny: w karcie szkoleniowej E1 widoczna jest zmiana położenia umownego symbolu A. Obserwator zapisuje Z1: „Symbol A przesunął się w prawo na rysunku”. Drugi uczestnik, oglądający dokładnie ten sam rysunek, zapisuje Z2: „Symbol A znajduje się dalej od środka po prawej”. Z1 i Z2 mogą potwierdzać zgodność opisu, ale nie są dwiema odrębnymi zmianami położenia. Można zastosować to rozróżnienie również do opisów neurologicznych, bez przenoszenia wyniku z papierowego modelu na pacjenta.
+
+Standard HL7 FHIR Observation, w wersji R5, rozróżnia m.in. czas, którego obserwacja dotyczy, czas udostępnienia jej wersji oraz powiązania z obserwacjami, z których wynik został wyprowadzony. Nie jest to nakaz stosowania HL7 w tym kursie ani projekt oprogramowania. Stanowi publicznie dostępny przykład, dlaczego poprawna dokumentacja odróżnia zdarzenie od późniejszego zapisu i jego pochodzenia.
+
+### 30.2. Złożona droga nerwowa nie jest zbiorem niezależnych testów
+
+Unerwienie czaszkowe obejmuje funkcje dośrodkowe, odśrodkowe i elementy powiązane z integracją ośrodkową. Niektóre złożone odpowiedzi zależą od dopływu informacji, przetworzenia sygnału oraz drogi wyjściowej. W podręcznikowej neuroanatomii odruch źreniczny na światło ma komponent aferentny związany z nerwem II oraz komponent eferentny związany z częścią przywspółczulną nerwu III. W przypadku odruchu rogówkowego drogi aferentne i eferentne obejmują odpowiednio elementy nerwu V i VII. Nie wykonujemy żadnej z tych prób. Przykłady służą wyłącznie pokazaniu, że odpowiedź może zależeć od kilku elementów układu.
+
+Jeżeli złożoną odpowiedź zapiszemy w rubryce „funkcja dośrodkowa” i osobno w rubryce „funkcja odśrodkowa”, nadal odnosimy się do jednego zdarzenia. W takiej sytuacji nie wolno twierdzić, że wykazano osobno dwa niezależne wyniki. Nie wolno też automatycznie przypisać przyczyny obserwowanego fenomenu jednemu z elementów tej drogi. Karta powinna zachować rodzaj i zakres obserwacji bez przekraczania jej treści.
+
+Z drugiej strony dwie odrębne obserwacje mogą dotyczyć tego samego elementu funkcjonalnego. Nie oznacza to, że mamy wyłącznie jeden zapis. Warto rozróżnić odrębność zdarzeń oraz stopień niezależności ich treści. Wyniki różnych obserwacji mogą być powiązane wspólnymi warunkami, zmęczeniem, sposobem przekazywania polecenia lub źródłem sygnału. Nie zakładamy niezależności tylko dlatego, że identyfikatory są różne.
+
+Ważne jest również odróżnienie funkcji narządu od struktury nerwowej. Opis funkcji wzrokowej lub słuchowej nie jest sam przez się bezpośrednim pomiarem wszystkich włókien nerwu. Osoba może mieć trudność z wykonaniem zadania z powodów innych niż działanie elementu wymienionego w nagłówku. W dokumentacji dydaktycznej mówimy, co zostało opisane, oraz jakie czynniki ograniczają jego interpretację.
+
+| Typ zapisu | Co można z niego ustalić | Czego sam zapis nie rozstrzyga |
+|---|---|---|
+| Pierwotna obserwacja | Treść zjawiska w określonym czasie | Przyczyna etiologiczna |
+| Kopia obserwacji | Informacja została przeniesiona do innego dokumentu | Nowe zdarzenie |
+| Drugi opis tego samego zdarzenia | Zgodność lub rozbieżność opisów | Powtórzenie zdarzenia |
+| Wniosek pochodny | Sposób interpretowania danych | Nowa obserwacja źródłowa |
+| Osobne zdarzenie | Istnieje odrębny zapis czasu i warunków | Pełna niezależność statystyczna |
+
+### 30.3. 📋 Przykład rozwiązany: fikcyjny arkusz Z
+
+Zespół dydaktyczny otrzymuje sześć kart zawierających opisy neutralnych symboli w graficznym modelu drogi sygnału. Nie jest to wynik żadnego badania człowieka. Oznaczenia „czuciowa” i „ruchowa” są nazwami części modelu, a nie rozpoznaniami.
+
+| Zapis | Kod zdarzenia | Źródło | Treść |
+|---|---|---|---|
+| Z01 | E-A | obserwator A | W modelu łączonym symbol wyjściowy X jest widoczny |
+| Z02 | E-A | obserwator B | Symbol X widoczny w tym samym rysunku |
+| Z03 | E-A | kopia Z01 | Informacja skopiowana do rubryki „wejście” |
+| Z04 | E-A | interpretacja Z01 | Schemat wymaga rozpatrzenia wejścia i wyjścia |
+| Z05 | E-B | obserwator A, inna karta | W drugim modelu symbol Y jest widoczny |
+| Z06 | niepodany | notatka zbiorcza | „Dwa modele wyglądają podobnie” |
+
+Pierwsze pytanie: ile jest wierszy? Sześć. Drugie: ile zdarzeń o jednoznacznych identyfikatorach? Dwa: E-A i E-B. Trzecie: ile pierwotnych zdarzeń bez dodatkowej informacji można uznać za niezależne statystycznie? Nie da się tego rozstrzygnąć, ponieważ nie opisano sposobu powstania obu kart ani zależności między nimi.
+
+Z01 i Z02 są opisami tego samego rysunku przez dwie osoby. Z03 jest kopią. Z04 jest wnioskiem. Z05 opisuje inne zdarzenie, a Z06 nie ma jednoznacznego źródła i jest zbyt ogólne. Jeśli do podsumowania wpiszemy „cztery potwierdzenia E-A”, połączymy dwie obserwacje tego samego materiału, kopię i interpretację w mylący wynik. Jeśli z kolei usuniemy drugi opis, możemy stracić informację o zgodności obserwatorów. Rozwiązanie polega na zachowaniu wszystkich zapisów z odpowiednim oznaczeniem relacji między nimi.
+
+**Przykład podsumowania:** „Sześć zapisów obejmuje dwa jednoznacznie oznaczone zdarzenia modelowe, dwa opisy tego samego materiału E-A, jedną kopię oraz jedną interpretację jego treści. Zapis Z06 nie wskazuje identyfikatora zdarzenia. Brak danych do ustalenia niezależności E-A i E-B. Obserwowane symbole nie są rzeczywistymi wynikami funkcji nerwów człowieka”.
+
+### 30.4. 🗺️ Diagram śledzenia pochodzenia wyniku
+
+```mermaid
+flowchart TD
+ A["Odczytaj zapis i jego kod"] --> B{"Znany identyfikator zdarzenia?"}
+ B -->|Nie| C["Zaznacz nieustalone źródło"]
+ B -->|Tak| D["Połącz zapisy o tym samym zdarzeniu"]
+ D --> E{"Jaki jest charakter zapisu?"}
+ E --> F["Opis pierwotny lub drugi opis"]
+ E --> G["Kopia albo wniosek pochodny"]
+ F --> H["Zachowaj zgodność lub rozbieżność"]
+ G --> I["Nie licz jako nowego zdarzenia"]
+ C --> J["Podsumuj dane i ograniczenia"]
+ H --> J
+ I --> J
+```
+
+**Alternatywa tekstowa:** odczytaj zapis i kod zdarzenia. Jeśli kodu brakuje, zaznacz nieustalone źródło. Jeśli kilka zapisów ma ten sam kod, powiąż je. Odróżnij opis pierwotny, opis innej osoby, kopię i interpretację. Zachowaj informacje o zgodności oraz rozbieżności, ale nie licz kopii i wniosków jako nowych zdarzeń. Podsumuj dostępne fakty i ograniczenia bez diagnozy.
+
+### 30.5. 📝 Sześć ćwiczeń z kluczem
+
+1. Trzy osoby opisują jeden rysunek. Czy istnieją trzy zdarzenia, trzy opisy, czy obydwie kategorie? Wyjaśnij.
+2. W dwóch rubrykach drogi nerwowej umieszczono tę samą obserwację złożonej odpowiedzi. Czy można zgłosić dwa niezależne wyniki? Co powinien zawierać opis?
+3. Obserwator A opisuje na E-C symbol po lewej, a obserwator B po prawej. Obaj odnoszą się do tego samego rysunku. Czy można uznać, że stwierdzono dwa przeciwstawne zdarzenia?
+4. Dwie karty mają identyczne zdania, lecz różne kody E-D oraz E-E i odnotowano odrębne czasy. Czy identyczność sformułowania dowodzi kopiowania? Jakie dane trzeba sprawdzić?
+5. Karta wspomina „ocena I–XII zakończona”, a szczegółowe zapisy odnoszą się wyłącznie do dwóch funkcji modelu. Czy można z tego wyprowadzić wynik pozostałych funkcji?
+6. W modelowym raporcie napisano: „tradycyjna metoda poprawia wszystkie funkcje czaszkowe”, a trzy zdania powołują się na to samo E-A. Czy liczba zdań uzasadnia wniosek o skuteczności? Podaj rodzaj ograniczenia.
+
+**Odpowiedzi:**
+
+1. Jedno zdarzenie, trzy odrębne opisy. Można badać ich zgodność, nie mnożąc liczby zdarzeń.
+2. Nie. Należy wskazać jeden kod zdarzenia i zaznaczyć, że odpowiedź złożona jest omawiana z różnych perspektyw. Nie dowodzi to osobnego sprawdzenia każdej drogi.
+3. Nie. Stwierdzono rozbieżność w opisach tego samego zdarzenia. Potrzebne jest ustalenie konwencji orientacji i weryfikacja karty; nie przyjmujemy automatycznej zmiany strony.
+4. Nie. Takie zdania mogą opisywać dwa rzeczywiście odrębne zdarzenia. Potrzebne są informacje o czasie, źródle i warunkach oraz o tym, czy jeden tekst nie jest kopią drugiego.
+5. Nie. Zbiorcza etykieta nie zastępuje udokumentowanej treści funkcji. Odnotuj zakres potwierdzonych danych i niepewność.
+6. Nie. Powtórzenia jednego źródła nie stanowią niezależnych dowodów, a obserwacja modelowa nie jest badaniem skuteczności. Potrzeba adekwatnej, niezależnej oceny naukowej; kurs nie rekomenduje metody.
+
+### 30.6. Rubryka – 12 punktów
+
+Za każde kryterium przyznaj 2 punkty za poprawną odpowiedź z uzasadnieniem, 1 za odpowiedź niepełną, 0 za błąd lub brak.
+
+| Kryterium | Oczekiwanie za 2 punkty |
+|---|---|
+| Jednostka obserwacji | Oddziela zdarzenie od liczby wpisów |
+| Złożoność funkcji | Nie traktuje dwóch opisów drogi jako niezależnych wyników |
+| Rozbieżność | Nie łączy przeciwstawnych opisów w dwa zdarzenia bez danych |
+| Pochodzenie | Ustala kod, źródło i warunki |
+| Zakres | Nie wypełnia brakujących funkcji domysłem |
+| Wniosek | Nie przypisuje skuteczności terapii ani diagnozy modelowi |
+
+Próg 10/12 ma charakter roboczy. Przy jakiejkolwiek próbie wyprowadzenia diagnozy z karty modelowej należy powtórzyć część o granicach interpretacji, niezależnie od punktacji.
+
+### 30.7. 🌍 Źródła i edukacyjne materiały medialne
+
+- [HL7 FHIR R5, Observation – definicje elementów](https://hl7.org/fhir/observation-definitions.html), publiczny standard, kontekst pochodzenia i czasu informacji; oraz [opis zasobu](https://hl7.org/fhir/observation.html). Nie wdrażamy ani nie programujemy systemu.
+- [WHO, International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), rozróżnienie funkcji, aktywności, uczestnictwa i kontekstu.
+- 🇺🇸 [University of Utah, Cranial Nerve Anatomy](https://neurologicexam.med.utah.edu/adult/html/cranialnerve_anatomy.html), akademicki portal i filmy o organizacji anatomicznej. Korzystamy z opisu anatomii, bez wykonywania prób.
+- 🇨🇿 [Uniwersytet Południowoczeski, Funkční anatomie – Nervový systém](https://www.prf.jcu.cz/images/PRF/fakulta/katedry/kme/studijni-materialy/zaklady-funkcni-anatomie-cloveka/duben2022/13-FA_nervovy_system_II.pdf), czeskojęzyczny skrypt z neuroanatomią.
+- 🇵🇱 [Anatomia w pigułce – nerwy czaszkowe, podstawy](https://www.youtube.com/watch?v=Mr6Aq445B1g), polski materiał uzupełniający. Weryfikuj terminologię z atlasem akademickim; popularny film nie jest samodzielnym źródłem zaleceń klinicznych.
+
+Źródła i publiczne opisy sprawdzono 25.12.2026; nie deklarujemy obejrzenia pełnych nagrań. Rosyjskie, słowackie i chińskie materiały dla tej konkretnej części pozostają do weryfikacji. Nie kopiujemy zasobów, nie odtwarzamy procedur, nie ujawniamy danych pacjentów. Wszystkie ćwiczenia można przeprowadzić bez materiałów audiowizualnych. Dokumentowanie rzetelnej obserwacji jest elementem bezpieczeństwa, ale nie zastępuje kompetentnej oceny klinicznej ani pilnego przekazania do opieki w przypadku rzeczywistego zagrożenia.
