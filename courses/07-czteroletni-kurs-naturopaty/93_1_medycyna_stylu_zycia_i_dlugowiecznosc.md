@@ -78,3 +78,111 @@ W Polsce przykładem publicznego programu bilansu zdrowia jest Moje Zdrowie [8];
 8. Pacjent.gov.pl. Program Moje Zdrowie. https://pacjent.gov.pl/program-moje-zdrowie
 
 Źródła sprawdzono 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej oraz próbnego importu Moodle.
+
+## 7. 🧪 Pracownia D – długość życia, lata w zdrowiu i nieuprawniona obietnica
+
+**Czas pracy: 90 minut.** Materiały: wydruk fikcyjnych danych populacyjnych, kalkulator i karta audytu źródła. Nie zbieramy danych o wieku biologicznym uczestników ani indywidualnych historii chorób. Nie przeprowadzamy diagnostyki, pomiarów, doświadczeń żywieniowych czy prób aktywności. Liczby zostały wymyślone dla celów edukacyjnych i nie opisują żadnej rzeczywistej populacji ani efektu interwencji. Przedmiotem ćwiczenia jest interpretacja wskaźników demograficznych, nie prognozowanie długości życia osoby.
+
+### 7.1. Teoria: co oznacza przeciętne dalsze trwanie życia?
+
+Potoczne wypowiedzi o długowieczności mieszają wiele różnych pojęć. W wyrażeniu „ludzie żyją dłużej” może chodzić o przeciętną długość życia w określonej populacji, wiek zgonu określonej kohorty, zmiany umieralności lub zwiększoną liczbę osób dożywających późnego wieku. Każdy z tych wskaźników opisuje inne pytanie. Nie wolno ich automatycznie rozpatrywać jako dowodu, że jedna konkretna osoba będzie żyła dokładnie tyle lat, ile podano w tabeli.
+
+Okresowe oczekiwane trwanie życia (LE, *life expectancy*) jest wskaźnikiem demograficznym korzystającym z natężeń lub prawdopodobieństw zgonu właściwych dla poszczególnych grup wieku w określonym okresie. W uproszczeniu odpowiada na pytanie o przeciętny czas pozostający do przeżycia przy założeniu utrzymania odpowiednich warunków umieralności z rozpatrywanego okresu. Kohortowe trwanie życia odnosi się do grupy urodzonej w określonym czasie; w prognozie uwzględnia rzeczywiste lub założone przyszłe zmiany umieralności. Brytyjski urząd statystyczny ONS szczegółowo rozróżnia te dwa podejścia [9]. Żadne nie stanowi indywidualnej obietnicy medycznej.
+
+Wskaźnik liczony w momencie urodzenia nie jest tym samym co oczekiwane dalsze trwanie życia osoby, która już osiągnęła określony wiek. Do mianownika i warunków obliczenia nie należy wprowadzać ludzi znajdujących się poza rozpatrywaną populacją. Nie można też uzyskać prawidłowej wartości dla osób 65-letnich przez proste odjęcie 65 od oczekiwanego trwania życia noworodka. Dalszy czas życia w tym wieku zależy od warunkowych tablic trwania życia dla tych, którzy dotrwali do tego momentu. Liczby te odpowiadają na pytania populacyjne i mają właściwy zakres odniesienia.
+
+Znaczenie ma również to, jak definiuje się stan zdrowia. GUS i Eurostat opisują lata przeżyte w zdrowiu (HLY, *Healthy Life Years*) jako miarę opartą na danych o umieralności oraz deklarowanych długotrwałych ograniczeniach zwykłych aktywności związanych ze zdrowiem [10,11]. Nie oznacza to dosłownie lat bez żadnej choroby. WHO opisuje odrębny wskaźnik HALE (*Healthy Life Expectancy*), w którym latami równoważnymi pełnemu zdrowiu ujmuje się również okresy przeżyte w różnych stanach zdrowotnych, z uwzględnieniem ich ciężkości [12]. Oba wskaźniki łączą informacje o umieralności i stanie zdrowia, ale mają nieidentyczną definicję oraz metodę oszacowania. Nie należy mechanicznie łączyć wartości HLY i HALE z różnych tabel.
+
+WHO akcentuje także funkcjonowanie jako istotę zdrowego starzenia [1]. Człowiek może doświadczać ograniczeń zdrowotnych, ale nadal utrzymywać relacje, podejmować znaczące decyzje i uczestniczyć w ważnych dla siebie zajęciach dzięki odpowiedniemu wsparciu oraz dostosowaniom otoczenia. Wartość osoby nie jest mierzona liczbą lat bez ograniczeń. W edukacji należy unikać obwiniania ludzi za chorobę, stan funkcjonalny lub sposób starzenia. Różnice populacyjne są uwarunkowane wieloma czynnikami, m.in. dostępną opieką, środowiskiem, jakością warunków życia oraz zmianami społecznymi i zdrowotnymi. Jedna praktyka stylu życia nie wyjaśnia automatycznie całej obserwowanej różnicy.
+
+Tradycyjne systemy opisu długiego życia, witalności i harmonii bywają częścią dziedzictwa kulturowego. Nie są jednak automatycznie równoważne narzędziom demograficznym lub klinicznym. Materiał historyczny może dokumentować ludzkie dążenia do dobrostanu, ale nie dowodzi skuteczności konkretnego produktu, diety, praktyki duchowej czy procedury w zakresie przeżycia. Również biologiczny marker starzenia, nawet jeśli został rzetelnie zmierzony, nie jest automatycznie zamiennikiem LE, HLY, HALE ani ważnego klinicznie wyniku. Nie przeliczamy zmiany markera z krótkiego badania na gwarantowaną liczbę lat życia.
+
+### 7.2. 🔢 Przykład rozwiązany: dłuższe życie, ale odmienna proporcja lat bez ograniczeń
+
+Wymyślona populacja P posiada poniższe dane z dwóch hipotetycznych okresów. Założono dla potrzeb rachunku, że miary LE i HLY są obliczone dla tej samej populacji, tego samego wieku wyjściowego i identyczną metodą w obu okresach. Nie są to dane rzeczywistego kraju, a liczby nie wynikają z żadnego działania naturopatycznego.
+
+| Fikcyjny okres | LE przy urodzeniu | HLY przy urodzeniu | LE − HLY | HLY/LE |
+|---|---:|---:|---:|---:|
+| P0 | 78 lat | 60 lat | 18 lat | około 76,92% |
+| P1 | 82 lata | 61 lat | 21 lat | około 74,39% |
+
+Różnica LE wynosi +4 lata, HLY +1 rok. Różnica pomiędzy oczekiwanym całkowitym trwaniem życia i oczekiwanymi latami bez ograniczeń zwykłych aktywności wynosi 18 lat w P0 oraz 21 lat w P1. W przyjętym modelu dodatkowa długość życia nie jest w całości dodatkową długością życia bez ograniczeń. Udział HLY w LE, obliczony jako iloraz wskaźników, maleje z około 76,92% do 74,39%, czyli o około 2,53 punktu procentowego. Jednocześnie liczba HLY wzrosła o jeden rok.
+
+Nie ma logicznej sprzeczności między tymi zdaniami. Zmieniły się zarówno licznik, jak i mianownik. Poprawny komunikat zawiera oba: „W modelowej populacji oczekiwane trwanie życia wzrosło o cztery lata, a oczekiwane lata bez długotrwałych ograniczeń o jeden rok; ich udział w całkowitym trwaniu życia zmniejszył się”. To opis wskaźników, nie ocena indywidualnego dobrostanu i nie stwierdzenie, że osoby z ograniczeniami mają gorszą wartość życia. Nie oznacza także, że konkretna osoba otrzymała dodatkowy rok albo że wszystkie te lata przebiegały bez żadnej choroby.
+
+Dodatkowo fikcyjna tabela dla okresu P1 zawiera obliczone oddzielnie wskaźniki w wieku 65 lat:
+
+| Wiek odniesienia | LE | HLY | Interpretacja |
+|---|---:|---:|---|
+| 0 lat | 82 lata | 61 lat | Oczekiwane lata od urodzenia |
+| 65 lat | 21 lat | 11 lat | Oczekiwane dalsze lata po osiągnięciu 65 lat |
+
+Właśnie dlatego nie wolno podać wartości 82 − 65 = 17 jako oczekiwanego dalszego trwania życia 65-latków. W modelu właściwa wartość wynosi 21, opracowana dla populacji wieku 65 lat. Natomiast 65 + 21 = 86 jest arytmetycznym odpowiednikiem oczekiwanego wieku według tego fikcyjnego wskaźnika. Nie jest przewidywaną datą zgonu poszczególnej osoby. Z podobnych powodów nie wolno odejmować 65 od HLY przy urodzeniu i twierdzić, że osoby starsze nie mogą mieć dalszych oczekiwanych lat w zdrowiu.
+
+### 7.3. 📋 Audyt interpretacji materiału o długowieczności
+
+Przygotuj jednozdaniową notatkę dla każdego pola. Jeśli informacji nie podano, zaznacz brak. Nie poszukuj własnych danych osobowych i nie testuj produktów ani praktyk na osobach.
+
+| Pole | Pytanie do źródła |
+|---|---|
+| Wskaźnik | Czy to LE, HLY, HALE, wynik funkcjonalny lub biomarker? |
+| Definicja | Jak ustalono stan bez ograniczeń lub równoważny pełnemu zdrowiu? |
+| Populacja | Jaki wiek, obszar i okres przyjęto? |
+| Typ tablic | Czy jest to trwanie okresowe, kohortowe lub prognoza? |
+| Porównywalność | Czy wykorzystano te same metody i wersje danych? |
+| Niepewność | Czy oszacowano niedokładność i ograniczenia danych? |
+| Zakres wniosku | Czy wynik dotyczy populacji, czy w źródle rzeczywiście badano skutek interwencji? |
+
+Fikcyjna reklama produktu podaje, że „w regionie Z wskaźnik życia wzrósł o pięć lat, więc kuracja dodaje każdemu pięć lat”. Z danych populacyjnych nie wynika taka przyczynowość. Trzeba ocenić, czy region zmienił się pod względem wieku ludności, warunków opieki, sposobu zbierania danych lub innych czynników. Nawet przy równoległym wzroście używania produktu i długości życia nie dowodzi to, że produkt spowodował zmianę. Dla interwencji potrzebny jest odrębny i adekwatny projekt badawczy, z jasno zdefiniowanymi wynikami oraz oceną szkód. Własnym komunikatem edukacyjnym można wskazać wartość rzetelnych informacji o zdrowym starzeniu, bez deklarowania gwarantowanego efektu produktu.
+
+```mermaid
+flowchart TD
+    A["Twierdzenie o długowieczności"] --> B["Ustal miarę, populację, wiek i rok"]
+    B --> C{"LE, HALE, HLY czy biomarker?"}
+    C --> D["Sprawdź definicję i metodę"]
+    D --> E{"Porównywalne źródła i okresy?"}
+    E -->|Nie| F["Zaznacz ograniczenie"]
+    E -->|Tak| G["Oblicz różnicę w jej jednostce"]
+    F --> H["Nie obiecuj wyniku indywidualnego"]
+    G --> H
+    H --> I["Przekaż odpowiedzialny wniosek edukacyjny"]
+```
+
+Alternatywa tekstowa: ustal miarę, populację, wiek i rok. Zweryfikuj definicję LE, HALE, HLY lub biomarkera i sposób obliczenia. Porównuj wartości o odpowiednio zgodnym zakresie i metodzie. Gdy porównywalności nie ustalono, opisz ograniczenie. Podaj różnicę w jej właściwej jednostce, nie obiecując indywidualnego wyniku.
+
+### 7.4. 📝 Sześć zadań samodzielnych
+
+1. Dla fikcyjnego obszaru R okres początkowy ma LE 70 i HLY 56 lat, późniejszy okres LE 75 i HLY 57. Oblicz przyrosty obu wskaźników oraz udział HLY/LE w obu okresach. Wyjaśnij różnicę między wzrostem liczby lat a wzrostem udziału.
+2. Fikcyjny raport podaje okresowe LE przy urodzeniu 80 lat. Osoba X ma 70 lat; reklamodawca odejmuje 70 od 80 i na tej podstawie przepowiada jej 10 lat życia. Wskaż co najmniej dwa błędy.
+3. Dwa opracowania pokazują „lata w zdrowiu”: pierwsze używa HLY według Eurostatu, drugie HALE według WHO. Czy sama zgodność jednostki „lata” uzasadnia odjęcie liczb i wyciągnięcie wniosku o różnicy jakości życia? Wskaż potrzebną kontrolę definicji.
+4. W fikcyjnym regionie S obserwowano zmianę markera biologicznego w krótkiej analizie, bez danych o długości życia. Materiał marketingowy przelicza ją na cztery lata dłuższego życia. Ułóż dwuzdaniowe sprostowanie bez proponowania terapii.
+5. Osoba starsza w hipotetycznym przypadku ma chorobę przewlekłą i potrzebuje dostosowania transportu, aby uczestniczyć w spotkaniach. Czy jej potrzeba oznacza, że nie może zdrowo się starzeć? Rozdziel cel jednostkowy od wskaźnika populacyjnego.
+6. Zestaw opis WHO HALE [12], polski GUS [10] i informację czeskiego urzędu statystycznego [13]. Na jakim poziomie operują? Zapisz, dlaczego film o zdrowym starzeniu [14] służy edukacji, a nie ustalaniu przewidywanego wieku zgonu.
+
+### 7.5. ✅ Klucz i rubryka
+
+**1.** LE +5 lat, HLY +1 rok. Udział początkowy 56/70 = 80%, końcowy 57/75 = 76%. Wzrost liczby HLY przy spadku ich udziału o 4 punkty procentowe jest możliwy przy większym wzroście mianownika. Nie mamy podstaw do wnioskowania o osobistym wyniku ani przyczynach.
+
+**2.** Po pierwsze, wskaźnik przy urodzeniu nie jest dalszym trwaniem życia 70-latków. Po drugie, indywidualnego czasu życia nie można odczytać z przeciętnej populacyjnej. Potrzebny byłby odpowiedni wskaźnik warunkowy dla wieku, a i on nie daje pewnej daty konkretnej osoby.
+
+**3.** Nie. Jednostka jest ta sama, lecz definicje i metody odmienne. Sprawdzamy podstawę danych, zakres populacji, wiek i wersję metody. Nie interpretujemy różnicy między HLY a HALE bez odpowiedniej podstawy.
+
+**4.** „Badanie opisuje zmianę określonego markera w krótkim okresie. Nie przedstawiono danych potwierdzających, że przełożyła się ona na cztery dodatkowe lata życia”. Nie doradzamy stosowania produktu w celu przedłużenia życia.
+
+**5.** Nie. Zdrowe starzenie może obejmować wykorzystanie wsparcia i dostosowanego środowiska do realizacji osobistych celów. Uzgodnienie preferencji dotyczących transportu jest innym działaniem niż obliczanie wskaźników populacyjnych i nie stanowi kwalifikacji do leczenia.
+
+**6.** Wszystkie instytucje opisują wskaźniki na poziomie populacji według właściwych definicji. Film WHO przedstawia cel ochrony dobrostanu osób starszych i strategii publicznych. Nie jest narzędziem predykcji indywidualnej.
+
+**Rubryka (12 pkt):** po dwa punkty za poprawne obliczenia i wniosek o proporcji, rozróżnienie wieku odniesienia, odróżnienie metod HALE/HLY, krytykę obietnicy marketingowej, szacunek dla funkcjonalnych potrzeb osoby i klasyfikację źródeł. Jeden punkt za odpowiedź częściowo trafną, zero za błąd. Obietnica indywidualnej długości życia, stosowania eksperymentalnych metod lub zmieniania leczenia wymaga poprawy danego obszaru przed zaliczeniem.
+
+### 7.6. 🌍 Źródła i materiały medialne
+
+9. Office for National Statistics, [Period and cohort life expectancy explained](https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/methodologies/periodandcohortlifeexpectancyexplained), Wielka Brytania, źródło metodologiczne, angielski.
+10. Główny Urząd Statystyczny, [Trwanie życia w zdrowiu – Baza Demografia](https://demografia.stat.gov.pl/bazademografia/TrwanieZyciawZdrowiu.aspx), Polska, polski. W warsztacie wykorzystujemy definicję, nie najnowsze wartości ani ranking.
+11. Eurostat, [Glossary: Healthy life years (HLY)](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3AHLY) oraz [metadane HLY](https://ec.europa.eu/eurostat/cache/metadata/EN/hlth_hlye_esms.htm), UE, angielski.
+12. WHO, [Healthy life expectancy (HALE): Indicator Metadata](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/7752), międzynarodowy opis definicji i metody.
+13. Český statistický úřad, [Střední délka života ve zdraví](https://csu.gov.cz/seniori-v-datech/stredni-delka-zivota-ve-zdravi), Czechy, czeski, instytucjonalny materiał demograficzny.
+14. WHO, [Decade of Healthy Ageing: introduction to the WHO Baseline report](https://www.youtube.com/watch?v=ShmemfpkVLQ), oficjalny kanał WHO na YouTube, angielski. Sprawdzono tytuł, nadawcę i opis; nie odtwarzano filmu. Alternatywa tekstowa: [Healthy ageing and functional ability](https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability). Film jest odsyłaczem edukacyjnym, nie instrukcją zdrowotną.
+
+Sprawdzenie odnośników 25 grudnia 2026 r. W tym przebiegu nie zweryfikowano równoważnie trafnych słowackich, rosyjskich ani chińskich źródeł dotyczących metodologii wskaźników, nie zastępujemy ich reklamami ani anonimowymi nagraniami. Nie kopiujemy filmów ani nagrań. Materiał do niezależnej recenzji dydaktycznej i klinicznej oraz kontroli importu do Moodle.
+
