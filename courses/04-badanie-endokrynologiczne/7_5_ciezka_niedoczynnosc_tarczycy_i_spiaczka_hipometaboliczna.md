@@ -1458,3 +1458,94 @@ Rozdział przygotowano zgodnie z punktem 7.5 aktualnego konspektu. Obejmuje wszy
 7. diagnostykę różnicową;
 8. zasady leczenia w warunkach intensywnego nadzoru;
 9. monitorowanie funkcji oddechowej i krążeniowej.
+
+## 33. 🌡️ Pracownia dokumentacyjna: miejsce pomiaru temperatury a rzeczywista zmiana stanu
+
+**Czas:** 75–90 minut. **Cel:** rozpoznanie, czy dwa udokumentowane wyniki temperatury rzeczywiście mogą tworzyć porównywalną serię, i przygotowanie komunikatu do uprawnionego zespołu. Wszystkie liczby, oznaczenia, osoby i zdarzenia są fikcyjne. To zajęcia na papierze, bez wykonywania pomiarów, kontaktu z chorymi, oceniania wskazań do leczenia ani podejmowania decyzji o metodzie pomiaru. W realnej sytuacji podejrzenie ciężkiej dekompensacji albo nagłe zaburzenia świadomości wymaga pilnej pomocy medycznej. Nie wolno jej odraczać dla ukończenia ćwiczenia lub uzyskania kolejnego odczytu.
+
+### 33.1. Temperatura opisana w karcie nie jest samą temperaturą organizmu
+
+W rozdziale omówiono związek ciężkiej niedoczynności tarczycy z termoregulacją oraz znaczenie hipotermii w obrazie ciężkiej dekompensacji. Tutaj skupimy się na innym zagadnieniu: jakości informacji dostępnej osobie czytającej kolejno sporządzone notatki. Zapis 34,8°C bez określenia miejsca pomiarowego, rodzaju wyniku i czasu jest informacją niepełną. Zapis 35,3°C z odmiennej metody nie musi oznaczać, że poprzednio opisana wielkość wzrosła o pół stopnia. Arytmetyczna różnica dwóch liczb może być poprawna, a jej interpretacja biologiczna nadal błędna.
+
+Temperatura wewnętrzna i temperatura powierzchni ciała nie są synonimami. Rozmieszczenie ciepła w organizmie jest niejednorodne i zależy od m.in. krążenia, metabolizmu, otoczenia oraz warunków pomiaru. Dane z różnych miejsc mogą w określonych warunkach przybliżać tę samą wielkość kliniczną z różną dokładnością. W źródłach dotyczących intensywnej opieki opisano ograniczoną zgodność metod obwodowych i centralnych [33A–33C]. Nie wynika z tego polecenie wykonania określonego badania: jego wybór należy do uprawnionego zespołu i zależy od stanu chorego, sprzętu oraz lokalnej procedury. Osoba dokumentująca ma natomiast zachować określenie metody dostarczone przez źródło, zamiast ujednolicać wpisy na podstawie własnego przypuszczenia.
+
+Rozważmy sytuację, w której do przekazania trafiły dwie wartości z odczytów opisanych jako skórne i dwie z informacji oznaczonych jako centralne. Jeżeli wszystkie wpisano do jednej kolumny zatytułowanej „temperatura”, późniejszy użytkownik tabeli może uznać, że różnica kolejnych wartości przedstawia rzeczywisty przebieg. W istocie w tym samym czasie mogły zmieniać się zarówno wielkości fizjologiczne, jak i metoda. Nawet przy dwóch odczytach wykonanych tą samą metodą pozostają niepewność pomiarowa i zmienność warunków. Porównywalność jest warunkiem sensownego wnioskowania, a nie automatycznym dowodem przyczyny zmiany.
+
+### 33.2. Zgodność, powtarzalność i korelacja
+
+**Powtarzalność** jest właściwością zestawu pomiarów w określonych, podobnych warunkach. **Zgodność metod** dotyczy tego, jak blisko siebie znajdują się wyniki zestawione dla odpowiednich par pomiarowych. **Korelacja** informuje o współzmienności, a nie automatycznie o zgodności liczbowej. Rozróżnienie jest istotne w dokumentacji stanu nagłego, ponieważ nawet silnie skorelowane metody nie muszą dostarczać wymiennych wartości dla konkretnego chorego.
+
+Do zajęć wybierzmy abstrakcyjne karty X, Y i Z, bez danych pacjentów. Każda zawiera parę wskazań A i B, wpisaną w tym samym czasie: X: 10,0 i 11,0, Y: 12,0 i 13,0, Z: 14,0 i 15,0. Wskazania rosną razem, a różnica pomiędzy B i A jest za każdym razem taka sama, równa 1,0. Zmiana A pomiędzy kartami X i Z jest równa zmianie B; mimo to wartości nie są identyczne. Jeżeli w tabeli zmieszamy A dla X, B dla Y i A dla Z, otrzymamy następstwo 10,0; 13,0; 14,0, które daje różnice 3,0 i 1,0 zamiast 2,0 i 2,0. Nie zmieniliśmy żadnej liczby, jedynie połączyliśmy wskazania z odmiennych kolumn.
+
+Model ma ograniczenie: prawdziwe różnice między metodami nie są zazwyczaj stałą liczbą, którą można dowolnie odejmować. Wyniki badań porównawczych obejmują zróżnicowanie między osobami i między wielokrotnymi pomiarami. Prace [33A–33C] porównują konkretne metody, urządzenia i populacje. Nie dostarczają uniwersalnej poprawki do dowolnego termometru. Nawet średnia różnica bliska zeru nie oznacza, że w każdej parze różnica jest niewielka. Dla ucznia ważniejsze jest umiejętne opisanie ograniczenia niż obliczenie pozornej wartości skorygowanej.
+
+### 33.3. Przykład rozwiązany: trzy serie, jedna myląca kolejność
+
+Karty symulacyjne Z-17 zawierają zestawienie danych, które fikcyjny zespół już zebrał. Litery O i C oznaczają odpowiednio typy pomiarów opisane przez autora karty jako obwodowy i centralny; nie są nazwami metod do samodzielnego użycia. Zapis „brak” oznacza, że odpowiedniego pola nie przekazano. Nie doszukujemy się ukrytych liczb.
+
+| Czas zdarzenia | Typ O (°C) | Typ C (°C) | Inny zapis | Uwagi |
+|---|---:|---:|---|---|
+| 10:00 | 34,2 | brak | członek zespołu zgłasza narastającą senność | źródło O znane |
+| 10:10 | brak | 35,0 | pomoc uruchomiona przez właściwy zespół | źródło C znane |
+| 10:20 | 34,4 | 34,9 | brak nowego opisu świadomości | para odczytów |
+| 10:30 | brak | brak | wpis 35,1°C z nieokreśloną metodą | metoda i czas pomiaru niepotwierdzone |
+| 10:40 | 34,5 | 34,8 | oczekuje się na potwierdzenie informacji | para odczytów |
+
+Pierwsza możliwa błędna interpretacja: „temperatura wzrosła między 10:00 a 10:10 o 0,8°C”. Odejmowanie 35,0 minus 34,2 jest poprawne, lecz porównano różne typy odczytu. Różnica nie jest wiarygodnym oszacowaniem zmiany tej samej wielkości. Druga błędna interpretacja: „o 10:30 temperatura ponownie wzrosła do 35,1°C”. Nie potwierdzono ani metody, ani czasu pomiaru, a godzina wiersza może oznaczać jedynie chwilę wpisania danych. Trzeci błąd polega na zignorowaniu informacji o senności z 10:00 dlatego, że któryś późniejszy wynik wydaje się wyższy. W sytuacji nagłej nawet niepewne dane o temperaturze należy przekazać razem z informacją o świadomości; nie wolno wstrzymywać pomocy.
+
+Co można policzyć na kartach? Dla udokumentowanej serii O pierwsza i ostatnia liczba różnią się o +0,3°C; dla C pierwsza i ostatnia o −0,2°C. W dwóch parach z 10:20 i 10:40 różnice C−O wynoszą odpowiednio +0,5°C i +0,3°C. Wyniki ilustrują jedynie rozbieżność opisanych serii, a nie indywidualny przelicznik metod. Nie rozstrzygamy, czy zmieniła się temperatura wewnętrzna, ani nie określamy klinicznego znaczenia tych różnic. Wszystkie działania lecznicze i interpretacja kliniczna pozostają poza tym ćwiczeniem.
+
+### 33.4. Diagram pracy z dokumentem
+
+```mermaid
+flowchart TD
+  A["Odczyt lub informacja o objawach"] --> B["Zachowaj źródło, czas, metodę i jednostkę"]
+  A --> C["Sygnał zagrożenia: pilna pomoc bez czekania"]
+  B --> D{"Czy odczyty opisano porównywalnie?"}
+  D -->|Tak| E["Opisz różnicę w udokumentowanej serii"]
+  D -->|Nie lub brak danych| F["Zaznacz różne metody lub brak informacji"]
+  E --> G["Przekaż obserwacje wraz z ograniczeniami"]
+  F --> G
+  C --> G
+```
+
+**Alternatywa tekstowa:** zapisz dostępny odczyt i objawy, zachowując pochodzenie, czas, jednostkę i metodę. Jeżeli są oznaki zagrożenia, uruchomienie właściwej pomocy nie zależy od rozstrzygnięcia zgodności pomiarów. Porównywalne wpisy opisuj w ramach właściwej serii. Rozbieżne albo niedookreślone wyniki zachowaj oddzielnie. Przekaż wszystkie istotne obserwacje wraz z ograniczeniami.
+
+### 33.5. 📝 Przekaz bez fałszywej pewności
+
+Przygotuj trzy zdania na podstawie tabeli Z-17. Pierwsze ma określać stan informacji o objawach, drugie kierunek liczbowych zmian w obu seriach, trzecie brakujące dane. Nie używaj słowa „poprawa” ani „pogorszenie” jako rozpoznania stanu na podstawie pojedynczego odczytu. Możliwy wzorzec:
+
+„O 10:00 członek zespołu odnotował narastającą senność; w karcie zapisano, że pomoc uruchomiono o 10:10. Udokumentowane wartości typu O wynoszą 34,2–34,5°C, a typu C 35,0–34,8°C w kolejności dostępnych pomiarów; nie łączono obu serii. Wpis 35,1°C pozostaje bez potwierdzonego czasu wykonania i metody; późniejszej oceny świadomości nie przekazano.”
+
+Podkreślmy, że ostatnie zdanie nie twierdzi, iż późniejsza ocena nie została wykonana. Brak zapisu w dostarczonej karcie nie dowodzi braku czynności. Również informacja „pomoc uruchomiona” nie podaje, jakie działania wykonał zespół. Nie dopisujemy ich. Precyzyjny przekaz pomaga odbiorcy ustalić, jakie pytania pozostają otwarte. Nie jest zastępczym rozpoznaniem, instrukcją terapeutyczną ani oceną pracy dyżuru.
+
+### 33.6. Zadania i klucz
+
+**1.** Dwa wpisy o 11:00: metoda A 34,1°C, metoda B 34,7°C. W tabeli wcześniej odnotowano A 34,3°C o 10:45. Które porównanie jest najmniej obciążone zmianą rodzaju metody? Co nadal pozostaje niepewne?
+
+**2.** W zestawie abstrakcyjnym metody Q i R pokazują kolejno Q: 2, 4, 6 oraz R: 4, 6, 8. Wyjaśnij różnicę między zgodnością i współzmiennością. Następnie zapisz pozorną serię składającą się z Q1, R2, Q3.
+
+**3.** W przypisanym do fikcyjnej karty dokumencie zapisano „36,0°C”, ale nie podano daty. Uczeń chce przypisać liczbę do dzisiejszego poranka. Co należy odnotować zamiast tego?
+
+**4.** Dwie karty jednego zdarzenia zawierają tę samą wartość 34,6°C, jedna mówi o odczycie O, druga nie określa źródła. Czy dwie liczby dowodzą dwóch niezależnych pomiarów? Zaznacz możliwy zakres niewiedzy.
+
+**5.** W fikcyjnej sytuacji osoba zgłasza nagłe zaburzenie świadomości. Pomiar temperatury pozostaje niepotwierdzony. Czy ćwiczenie porównywalności uzasadnia odroczenie pomocy? Wyjaśnij odpowiedź.
+
+**6.** Autor notatki proponuje stałą korektę +0,5°C do wszystkich wartości O, ponieważ taka różnica wystąpiła w pierwszej parze Z-17. Wskaż dwie przyczyny, dla których plan jest nieuzasadniony.
+
+**Klucz:** 1. Porównaj A 34,3 i A 34,1; różnica wynosi −0,2°C. Nie znamy pełnej niepewności, warunków i znaczenia klinicznego. 2. Obie serie rosną o 2, lecz wartości R są wyższe o 2; mieszana sekwencja 2, 6, 6 nie zachowuje przyrostów żadnej serii. 3. Zapis 36,0°C z niepotwierdzoną datą i metodą; czasu nie należy zgadywać. 4. Mogą być kopią jednego odczytu albo osobnymi zapisami; zgodność wartości sama nie rozstrzyga ich pochodzenia. 5. Nie; nagła zmiana świadomości wymaga pilnej oceny i brak potwierdzenia pomiaru nie usuwa zagrożenia [33D]. 6. W drugiej parze różnica wynosi 0,3°C, nie 0,5°C; ponadto dwie fikcyjne pary nie uzasadniają przeliczania innych metod ani warunków.
+
+**Rubryka (12 pkt):** 0–2 za każde zadanie; pełny punkt podwójny wymaga prawidłowej odpowiedzi i wyjaśnienia granicy wnioskowania. Nie ocenia się rozpoznania choroby ani wiedzy o leczeniu. Odpowiedź w zadaniu 5 uzależniająca pilną pomoc od następnego pomiaru wymaga poprawy przed zaliczeniem.
+
+### 33.7. 🌍 Źródła i materiały medialne
+
+- 33A. [Accuracy of recorded body temperature of critically ill patients related to measurement site: a prospective observational study](https://pubmed.ncbi.nlm.nih.gov/22934864/), badanie obserwacyjne z 2012 r., 73 chorych w intensywnej terapii. Dotyczy zdefiniowanych miejsc pomiaru; nie przedstawia uniwersalnego przelicznika.
+- 33B. [Agreement between axillary, tympanic, and mid-forehead body temperature measurements in adult emergency department patients](https://pubmed.ncbi.nlm.nih.gov/21945968/), badanie prospektywne z Turcji, 400 uczestników, 2011; materiał o zgodności, nie o leczeniu niedoczynności tarczycy.
+- 33C. [Accuracy of non-invasive body temperature measurement methods in critically ill patients: a prospective, bicentric, observational study](https://pubmed.ncbi.nlm.nih.gov/38046071/), Australia; badanie wykorzystujące analizę zgodności uwzględniającą powtarzane pomiary.
+- 33D. [NHS: Sudden confusion](https://www.nhs.uk/symptoms/confusion/), Wielka Brytania, wskazanie znaczenia pilnej pomocy przy nagłym splątaniu.
+- 33E. [Akademia NFZ: Jak przetrwać mroźne dni?](https://akademia.nfz.gov.pl/artykuly/jak-przetrwac-mrozne-dni/), PL; publiczna edukacja o wychłodzeniu, nie o swoistej etiologii endokrynologicznej.
+- 33F. [NZIP: hypotermie](https://www.nzip.cz/rejstrikovy-pojem/5629), CZ; publiczny słownik medyczny definiujący pojęcie i przykładowe przyczyny.
+- 33G. [МЧС России: informacje o ogólnym wychłodzeniu](https://mchs.gov.ru/deyatelnost/bezopasnost-grazhdan/pervaya-pomoshch-pri-obshchem-pereohlazhdenii), RU; porównanie języka edukacji publicznej, bez przejmowania porad wykonawczych.
+- 33H. [St John Ambulance – oficjalny kanał edukacji pierwszej pomocy](https://www.youtube.com/channel/UCNTbPGW3esNltuJylZs89zQ), EN; materiał społecznościowy do krytycznej oceny nadawcy, nie do samodzielnego odtwarzania procedur na realnych osobach.
+
+Zweryfikowano publiczne opisy tekstowe 25.12.2026. Nie odtwarzano materiałów wideo, nie potwierdzono osobnego źródła słowackiego i chińskiego dotyczącego zgodności pomiarów. Materiały o ekspozycji na zimno nie stanowią dowodu etiologii tarczycowej; rozbieżne zalecenia pierwszej pomocy nie są przedmiotem tego warsztatu.
