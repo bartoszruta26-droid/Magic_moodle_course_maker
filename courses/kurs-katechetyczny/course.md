@@ -539,8 +539,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 9.2. Podmiotowość i zdolność do podejmowania decyzji
-- Plik: `09_02_podmiotowosc_i_zdolnosc_do_podejmowania_decyzji.md`
-- Status: do opracowania
+- Plik: [09_02_podmiotowosc_i_zdolnosc_do_podejmowania_decyzji.md](09_02_podmiotowosc_i_zdolnosc_do_podejmowania_decyzji.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 9.3. Wolność i odpowiedzialność
 - Plik: `09_03_wolnosc_i_odpowiedzialnosc.md`
