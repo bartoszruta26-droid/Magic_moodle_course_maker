@@ -4280,7 +4280,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.7. Mandat Biskupa Rzymu
 - Plik: `74_07_mandat_biskupa_rzymu.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](74_07_mandat_biskupa_rzymu.md)
 
 #### 74.8. Sukcesja
 - Plik: `74_08_sukcesja.md`
