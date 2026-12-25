@@ -4368,7 +4368,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 75.1. Ustanowienie na urzędzie
 - Plik: `75_01_ustanowienie_na_urzedzie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](75_01_ustanowienie_na_urzedzie.md)
 
 #### 75.2. Powierzenie diecezji
 - Plik: `75_02_powierzenie_diecezji.md`
