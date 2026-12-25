@@ -1,0 +1,71 @@
+::ENDO_06_03_01_OS::Który opis najlepiej odróżnia TSH od FT4? {
+=TSH jest sygnałem przysadki, a FT4 oznaczoną wolną frakcją tyroksyny.#To dwa różne elementy osi.
+~TSH jest tym samym analitem co FT4.#Nazwy oznaczają różne wielkości.
+~FT4 mierzy bezpośrednio przysadkowe wydzielanie TSH.#Oznaczenia nie są wymienne.
+}
+
+::ENDO_06_03_02_PARA::W karcie A TSH wynosi 3 przy zakresie 1–5, a FT4 7 przy zakresie 8–16. Jaki jest opis ćwiczeniowy? {
+=TSH w zakresie, FT4 poniżej.#Obydwa porównania dotyczą własnych przedziałów.
+~Oba wyniki w zakresie.#Siedem nie mieści się w przedziale osiem do szesnastu.
+~Oba wyniki poniżej.#Trzy należy do pierwszego przedziału.
+}
+
+::ENDO_06_03_03_KONTEKST::A i B mają identyczne liczby i metody, ale różne konteksty. Co wynika z samych liczb? {
+=Identyczny opis liczbowy, nie rozstrzygnięcie przyczyny.#Kontekst nie jest identyczny.
+~Potwierdzono identyczną przyczynę.#Wzorzec liczbowy nie dowodzi etiologii.
+~Różne konteksty czynią liczby automatycznie różnymi.#Liczby pozostają takie same.
+}
+
+::ENDO_06_03_04_METODA::A i C mają FT4 o liczbie 7, ale różny przedział i metodę. Co można zgłosić? {
+=Równą liczbę i różną kategorię względem własnego przedziału.#Nie ustalono zgodności metod.
+~Udowodniony wzrost stężenia w C.#Liczba nie wzrosła, a metody są różne.
+~Identyczną kategorię w obu raportach.#Przedziały są odmienne.
+}
+
+::ENDO_06_03_05_BRAK::Karta E ma TSH, ale FT4 nie oznaczono. Jak zachować ten status? {
+=Brak wyniku FT4.#Nie zastępuje się go wartością.
+~FT4 równe zero.#Nie wykonano oznaczenia.
+~FT4 w zakresie.#Brak wyniku nie daje tej informacji.
+}
+
+::ENDO_06_03_06_CZAS::Karta F zawiera TSH z dnia 20 i FT4 z dnia 27. Co można powiedzieć? {
+=Dwa osobne oznaczenia, brak potwierdzonej pary jednoczasowej.#Daty są różne.
+~Jedna próbka, bo identyczny temat raportu.#Temat nie dowodzi tożsamości próbki.
+~FT4 automatycznie przypisuje się do dnia 20.#Nie wolno zmieniać dat.
+}
+
+::ENDO_06_03_07_JEDNOSTKA::Czy w ćwiczeniu można odjąć FT4 7 j.u. F od TSH 3 j.u. S, aby wyznaczyć czynność osi? {
+=Nie, to różne anality i skale.#Takie odejmowanie nie mierzy funkcji osi.
+~Tak, każda liczba hormonalna ma tę samą skalę.#Nazwy i jednostki nie są zgodne.
+~Tak, jeśli pochodzą z jednego dnia.#Wspólny czas nie ujednolica analitów.
+}
+
+::ENDO_06_03_08_OSTRY::W A odnotowano ostry stan ogólny. Jak udokumentować jego rolę? {
+=Odnotowano kontekst, nie ustalono mechanizmu wyniku.#Historia nie dowodzi przyczyny.
+~Potwierdzono wpływ tego stanu na FT4.#Opis nie udowadnia zależności.
+~Stan ogólny jest bez znaczenia dla interpretacji każdej metody.#Kontekst może wpływać na wyniki.
+}
+
+::ENDO_06_03_09_HISTORIA::W B odnotowano historyczną chorobę przysadki. Co można wnioskować z etykiety TSH w zakresie? {
+=Nie rozstrzyga ona działania całej osi.#Ważna jest para i kontekst.
+~Dowodzi prawidłowej funkcji całej osi.#Jeden parametr nie wystarcza.
+~Dowodzi określonej choroby tarczycy.#Brak podstaw do rozpoznania.
+}
+
+::ENDO_06_03_10_PRZEDZIAL::W C FT4 wynosi 7, a zakres fikcyjny 6–14. Jaką kategorię zapisujemy? {
+=W zakresie przypisanym C.#Stosujemy zakres tej karty.
+~Poniżej, według zakresu innej metody.#Niewłaściwe odniesienie.
+~Nieoznaczony, ponieważ liczba jest mała.#Wynik został podany.
+}
+
+::ENDO_06_03_11_NIEWPIS::Co oznacza brak wpisu kontekstowego w D? {
+=Kontekst nieudokumentowany.#Brak wpisu nie jest dowodem normalnych warunków.
+~Potwierdzenie braku czynników zakłócających.#Nie ma takiego dowodu.
+~Potwierdzenie konkretnego zakłócenia.#Nie ma takiej informacji.
+}
+
+::ENDO_06_03_12_NOTATKA::Które zdanie jest prawidłową końcową notatką o fikcyjnej karcie A? {
+=TSH w zakresie i FT4 poniżej przypisanego zakresu, kontekst ostrego stanu odnotowany, przyczyna nieustalona.#Oddzielono dane od wniosku.
+~TSH w zakresie oznacza pełną prawidłowość profilu.#Pominięto FT4.
+~Sam układ liczb wystarcza do ustalenia terapii.#Zadanie nie ustala diagnozy ani leczenia.
+}
