@@ -247,7 +247,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 4.8. Przykazanie miłości Boga i bliźniego
 - Plik: `04_08_przykazanie_milosci_boga_i_blizniego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](04_08_przykazanie_milosci_boga_i_blizniego.md)
 
 #### 4.9. Męka, śmierć i zmartwychwstanie Chrystusa
 - Plik: `04_09_meka_smierc_i_zmartwychwstanie_chrystusa.md`
