@@ -429,6 +429,100 @@ Należy ustalić:
 
 Praca zmianowa może powodować rozbieżność między rytmem środowiskowym, snem, jedzeniem i endogennymi rytmami biologicznymi. Badania populacyjne wskazują na związki pracy nocnej i zaburzeń rytmu dobowego z ryzykiem niektórych zaburzeń metabolicznych, ale wpływ zależy od wielu czynników, a obserwowane powiązania nie są dowodem przyczynowości u konkretnej osoby.
 
+#### 10.1a. 🕰️ Warsztat wywiadu: środek przedziału snu, społeczny jet lag i długość snu
+
+**Cel:** rozwinąć krótką charakterystykę pracy zmianowej. Uczestnik odróżni długość snu od jego umiejscowienia na osi czasu; zrozumie pojęcie środka snu w dniach pracy i dniach wolnych oraz ograniczenia prostego wskaźnika różnicy między nimi. Potrafi zachować informację o kontekście pracy, budziku, początku i końcu snu oraz niepewności deklarowanych godzin. Napisze neutralną notatkę, która nie przekształca rozbieżności w wywiadzie w rozpoznanie endokrynologiczne ani zalecenie dotyczące godzin pracy.
+
+**Warunki i bezpieczeństwo:** około 60 minut analizy wymyślonych kart. Nie zbieramy rzeczywistych dzienników uczestników, nie pytamy o prywatne problemy zawodowe, nie zmieniamy rytmu snu, nie prowokujemy niedoboru snu, nie ustawiamy oświetlenia ani nie stosujemy melatoniny, suplementów lub leków. Dane nie są wzorcami zalecanych godzin zasypiania, normami, progami diagnostycznymi ani grafikami zatrudnienia. Nie szkolimy rozpoznawania zaburzeń snu. Rzeczywista ocena dolegliwości i bezpieczeństwa pracy należy do właściwych specjalistów.
+
+##### 📚 Dlaczego „osiem godzin” nie wyczerpuje wywiadu?
+
+Czas trwania snu to odstęp związany z tym, jak długo osoba spała, natomiast pora snu określa położenie zdarzenia w dobie. Dwie osoby mogą spać równie długo, ale o całkowicie różnych porach. U jednej osoby dwa dni z identycznym czasem snu mogą przypadać na inne części doby ze względu na pracę, naukę, opiekę nad bliskimi i inne uwarunkowania. Zmiana położenia snu nie oznacza sama z siebie, że zmieniła się jego długość. Analogicznie, wydłużenie przedziału snu nie zawsze oznacza, że początek snu przesunął się w czasie.
+
+Chronotyp odnosi się do indywidualnych różnic w organizacji czasowej aktywności i snu, związanych między innymi z zegarem biologicznym i sygnałami środowiska. Nie jest synonimem pory wstawania w dni robocze, gdy ta jest narzucona przez obowiązki. Samoopis pory snu jest wskaźnikiem zachowania, a nie bezpośrednim pomiarem wewnętrznej fazy zegara biologicznego czy stężenia hormonów. Nie wolno z pojedynczego tygodnia, jednej nocy lub samego określenia „sowa” wyprowadzać cechy biologicznej, przyczyny zaburzeń metabolicznych ani wniosków o dyscyplinie człowieka.
+
+W literaturze chronobiologicznej termin *social jet lag* (społeczny jet lag) opisuje rozbieżność między zachowaniem czasowym w dniach obciążonych obowiązkami społecznymi a w dniach wolnych. Jedną ze stosowanych miar jest różnica środków snu, często porównujących dni pracy (MSW – mid-sleep on workdays) i dni wolne (MSF – mid-sleep on free days). W publikacjach występują różne warianty i konwencje, m.in. uwzględnianie wartości bezwzględnej lub korekcji związanej z różnicą czasu snu. Nie przedstawiamy naszej tabeli jako pełnego Munich ChronoType Questionnaire (MCTQ), nie kopiujemy jego pytań ani nie używamy jej do klasyfikacji chronotypu. W szczególności dla pracy zmianowej opracowano specyficzną wersję MCTQShift, która uwzględnia rodzaje zmian i kontekst następstwa dni. Nie można jej zastąpić prostym podziałem „poniedziałek–piątek” i „weekend”.
+
+Wittmann i współautorzy (2006) opisali pojęcie społecznego jet lagu. Badanie Roenneberga i współautorów z 2012 r. wykazało związek między tym wskaźnikiem a BMI w danych epidemiologicznych. Metaanaliza badań obserwacyjnych opublikowana w 2024 r. wskazuje na zależności z miarami ilości i rozmieszczenia tkanki tłuszczowej oraz znaczną różnorodność wyników. Nie wynika z nich, że u konkretnej osoby różnica środka snu wywołała otyłość, cukrzycę lub zmianę stężenia kortyzolu. Nie wynika też gotowy rozkład dnia pozwalający wyleczyć chorobę. Jest to podstawa rozumienia, dlaczego w wywiadzie zachowujemy więcej informacji niż samą liczbę godzin.
+
+##### 🔎 Słownik zdarzeń do dokumentacji
+
+| Pole | Co należy rozróżnić w relacji | Pułapka |
+|---|---|---|
+| Położenie się | Rozpoczęcie odpoczynku lub przebywania w łóżku | Nie jest koniecznie początkiem snu |
+| Początek snu | Deklarowana chwila zaśnięcia | Nie zawsze dokładnie znana |
+| Koniec snu | Chwila ostatecznego przebudzenia w analizowanym epizodzie | Nie musi pokrywać się z godziną wstania |
+| Przebudzenia | Okresy czuwania wewnątrz przedziału | Rozpiętość nie równa się zawsze czasowi faktycznego snu |
+| Kontekst obowiązków | Dzień pracy, zmiana, wolny od pracy lub inne zobowiązania | Dzień kalendarzowo wolny może nie być dniem swobodnego wyboru snu |
+| Źródło czasu | Relacja, dziennik, urządzenie lub przybliżenie | Tych metod nie utożsamiamy bez zastrzeżeń |
+
+Pytanie „o której zwykle chodzisz spać?” może otrzymać odpowiedź o położeniu się, a nie o chwili zaśnięcia. Pytanie „ile śpisz?” może dotyczyć łącznej rozpiętości przedziału lub subiektywnej oceny czasu snu. W edukacyjnej rozmowie z fikcyjną postacią można doprecyzować: „Czy 22:00 oznacza położenie się, czy przybliżoną porę zaśnięcia?”. Jeżeli nie znamy odpowiedzi, zachowujemy brak; nie wpisujemy arbitralnie 22:00 jako ustalonego początku.
+
+Przy rozmowie o dniach wolnych nie zakładamy, że osoba może swobodnie spać do wybranej godziny. Obowiązki rodzinne, opiekuńcze i społeczne, nieplanowane zdarzenia lub zmiany rozkładu pracy mogą wpływać na jej zachowanie. Zapisanie tych informacji nie jest oceną moralną. Pytanie „Co wpływa na porę zakończenia snu w dni wolne?” pozostawia osobie możliwość wyjaśnienia kontekstu. Pytanie „Dlaczego śpisz za długo w weekend?” zawiera już założenie o przyczynie i wartościowaniu zachowania.
+
+##### 🧮 Przykład rozwiązany: jednakowa długość, przesunięty środek
+
+W modelu A wszystkie godziny dotyczą tego samego lokalnego czasu z przypisanymi datami i bez zmiany zegara lub strefy. Przyjmujemy dla rachunku, że epizody są ciągłe, ich granice określone, a dane fikcyjne. Środek przedziału wyznaczamy jako jego początek plus połowę rozpiętości. Jeśli koniec przypada następnego dnia, należy najpierw odtworzyć ciągłą oś czasu, a dopiero później przedstawić porę dobową środka.
+
+| Karta | Początek | Koniec | Rozpiętość | Środek |
+|---|---|---|---|---|
+| Praca A | 22:00, dzień 1 | 06:00, dzień 2 | 8 h | 02:00, dzień 2 |
+| Wolne A | 00:00, dzień 3 | 08:00, dzień 3 | 8 h | 04:00, dzień 3 |
+| Praca B | 01:00, dzień 5 | 07:00, dzień 5 | 6 h | 04:00, dzień 5 |
+| Wolne B | 00:00, dzień 7 | 08:00, dzień 7 | 8 h | 04:00, dzień 7 |
+
+W A oba przedziały trwają 8 godzin, a środek przesuwa się o +2 godziny. W B długość zmienia się o +2 godziny, lecz środek jest taki sam. Zatem nie można określić różnicy środka na podstawie samej różnicy długości. Jeśli w modelu liczymy MSF−MSW, otrzymujemy dla A +2 h, dla B 0 h. To różnice niekorygowanych środków przykładowych okien, nie pełne oszacowanie cechy osoby. Jeżeli autor badania używa wartości bezwzględnej, traci informację o kierunku przesunięcia; dlatego w dokumentacji podajemy konwencję.
+
+W karcie C epizod pracy trwa od 23:00 do 05:00 następnego dnia, a epizod wolny od 23:00 do 09:00 następnego dnia. Początek snu jest taki sam. Środek epizodu pracy to 02:00, a wolnego 04:00. Różnica +2 h jest identyczna jak w A, ale powstała wskutek zmiany końca i długości przedziału, nie jednakowego przesunięcia obu granic. W literaturze proponowano sposoby uwzględniania wpływu wydłużenia snu na miarę społecznego jet lagu, między innymi w pracy z Uniwersytetu Warszawskiego z 2017 r. Nie obliczamy w tym warsztacie skorygowanego chronotypu ani nie wybieramy metody dla rzeczywistej osoby. Zachowujemy trzy odrębne informacje: początek, koniec i długość.
+
+##### 🧩 Praca zmianowa: porządkowanie kart bez narzucania grafiku
+
+Fikcyjna karta D ma wpis „wolne”, ale wiadomo, że poprzedniego dnia była nocna zmiana. Karta E również ma wpis „wolne”, lecz poprzedniego dnia była zmiana popołudniowa. Wspólna etykieta nie gwarantuje porównywalnego kontekstu, ponieważ pora poprzedniego obowiązku mogła oddziaływać na czas snu. To powód, dla którego badacze MCTQShift analizowali osobno sen w związku z różnymi zmianami i dniami po nich. W wywiadzie nie narzucamy definicji wolnego na podstawie samej nazwy dnia; zapisujemy, co oznacza dana kategoria w relacji osoby.
+
+Jeżeli występują drzemki, warto je zachować jako osobne epizody zamiast bezkrytycznie łączyć wszystkie okresy w jedno okno. Przedział od początku pierwszego epizodu do końca ostatniego może obejmować kilka godzin czuwania i nie reprezentować ani długości snu, ani środka jednego epizodu. W ćwiczeniu nie obliczamy „średniej pory snu” z takich odrębnych epizodów bez uprzednio określonej metody. Nie proponujemy zmiany grafiku ani nie rozstrzygamy, czy praca zmianowa jest dopuszczalna w przypadku danej osoby.
+
+##### 🗺️ Diagram analizy relacji
+
+```mermaid
+flowchart TD
+ A["Fikcyjne wpisy snu i obowiązków"] --> B["Początek snu i koniec z datą"]
+ B --> C{"Czy oba zdarzenia są określone?"}
+ C -->|Nie| D["Oznacz brak lub zakres"]
+ C -->|Tak| E["Rozpiętość i środek przedziału"]
+ E --> F["Oddziel dni pracy, wolne oraz rodzaj zmiany"]
+ F --> G["Porównaj środki i długość osobno"]
+ D --> H["Opis bez diagnozy albo zaleceń"]
+ G --> H
+```
+
+Alternatywa tekstowa: zaczynamy od fikcyjnych wpisów snu i obowiązków, ustalamy początek oraz koniec z datą. Gdy któregoś brakuje, oznaczamy niepewność. Gdy oba są określone, wyznaczamy rozpiętość i środek przedziału, zachowując kontekst pracy, dnia wolnego i wcześniejszej zmiany. Porównujemy czas trwania oraz środek osobno. Na końcu opisujemy dokumentację bez diagnozy albo zaleceń co do realnych godzin snu.
+
+##### 📝 Ćwiczenia
+
+1. **Równy czas, inna pora.** Karta F przedstawia 21:30–05:30 następnego dnia oraz 23:30–07:30 innego dnia. Oblicz długości, środki i różnicę drugiego środka względem pierwszego.
+2. **Wydłużenie obustronne.** Karta G przedstawia 00:00–06:00 oraz 23:00–07:00 następnego dnia. Podaj długości i środki. Dlaczego środek nie musi się zmienić, kiedy przedział się wydłuża?
+3. **Niepełna chronologia.** Fikcyjna osoba podaje: „położyłam się o 23:00, wstałam o 07:00; nie pamiętam, kiedy zasnęłam”. Czy można obliczyć dokładny środek snu? Zapisz, jaka wielkość jest znana i czego brakuje.
+4. **Dwa dni wolne.** Karta I dotyczy dnia wolnego po nocy pracującej, karta J dnia wolnego z obowiązkiem opieki rano. Podaj dwie neutralne frazy doprecyzowujące, które pomagają opisać kontekst bez narzucania oceny. Czy obie karty automatycznie reprezentują swobodnie wybraną porę snu?
+5. **Raport bez wnioskowania przyczynowego.** Zmień zdanie „osoba ma duży jet lag i dlatego choruje metabolicznie” na opis dwóch fikcyjnych przedziałów o równych długościach, lecz różniących się środkiem o dwie godziny. Wskaż ograniczenie związku z danymi hormonalnymi.
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. Obie rozpiętości 8 h; środki 01:30 i 03:30 w odpowiednich dniach; różnica +2 h.
+2. Długości 6 i 8 h, oba środki 03:00. Przedział drugi wydłuża się po obu stronach środka o jednakowy czas, dlatego środek pozostaje stały.
+3. Znana jest rozpiętość między położeniem się i wstaniem, równa 8 h. Nie znamy początku ani końca snu i ewentualnych przebudzeń. Nie wyznaczamy dokładnego środka snu.
+4. Przykładowe pytania: „Co poprzedzało dany dzień wolny?” oraz „Czy zakończenie snu było podyktowane konkretnym obowiązkiem?”. Nie zakładamy, że obie karty dotyczą swobodnie wybranego snu.
+5. „W fikcyjnym dzienniku długość obu przedziałów jest jednakowa, ale ich środki różnią się o dwie godziny. Nie dysponujemy danymi umożliwiającymi ustalenie fazy hormonalnej, przyczyny choroby ani długookresowego wzorca zachowania”. Nie traktujemy zmiany jako etykiety osoby.
+
+**Rubryka (10 punktów dydaktycznych):** po dwa punkty za każde ćwiczenie, jeden za poprawny rachunek lub identyfikację braku, drugi za uzasadnienie i neutralne granice wypowiedzi. Odpowiedź proponująca zmianę realnego grafiku, wymuszanie niedoboru snu, podanie leków lub rozpoznanie na podstawie kart wymaga korekty. Formy ustna i tekstowa są równoważne; nie wymaga się danych osobistych.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+**Nauka:** [Wittmann i wsp., 2006, Social jetlag](https://pubmed.ncbi.nlm.nih.gov/16687322/); [Roenneberg i wsp., 2012](https://pubmed.ncbi.nlm.nih.gov/22578422/); [Juda, Vetter, Roenneberg, 2013, MCTQShift](https://epub.ub.uni-muenchen.de/23551/), angielski, Uniwersytet w Monachium; [Social jet lag: Sleep-corrected formula, 2017](https://pubmed.ncbi.nlm.nih.gov/28318321/), Uniwersytet Warszawski, angielski, propozycja metodologiczna; [walidacja norweskiego MCTQShift, 2025](https://pubmed.ncbi.nlm.nih.gov/40583779/); [badanie chińskiej kohorty, 2019](https://pubmed.ncbi.nlm.nih.gov/31199292/), angielski; [metaanaliza badań obserwacyjnych, 2024](https://pubmed.ncbi.nlm.nih.gov/38072635/). Materiały wskazują różnice metod i kontekstów; nie są podstawą indywidualnej oceny. [American Thoracic Society – opis MCTQ](https://site.thoracic.org/assemblies/srn/sleep-related-questionnaires/mctq), angielski, instytucjonalne źródło edukacyjne o zakresie narzędzia.
+
+**Media:** [Inside GeKo: Expert interview on the topic of sleep (LNDW 2023)](https://www.youtube.com/watch?v=MYGmH2qzF8A), rozmowa studentów komunikacji zdrowotnej w Erfurcie z Tillem Roennebergiem, opis anglojęzyczny, 2023. [To nie lenistwo, to chronotyp!](https://www.youtube.com/watch?v=ds8jJXVZbyc), polskojęzyczny materiał popularnonaukowy, indeksowany jako publikacja 2017 r.; autor nie został jednoznacznie ustalony z indeksowanego opisu, więc wykorzystujemy jedynie do porównania języka pojęć. Sprawdzono indeksowane adresy i opisy 25.12.2026, filmów nie odtwarzano. Nie znaleziono odpowiednio zweryfikowanych filmów czesko-, słowacko-, rosyjsko- ani chińskojęzycznych w tym przebiegu, nie wpisano niesprawdzonych adresów.
+
+**Podsumowanie:** długość i umiejscowienie snu to niezależne aspekty opisu; środek przedziału jest pomocnym wskaźnikiem, ale nie bezpośrednią miarą hormonalną. W rzetelnym wywiadzie pozostawiamy definicje, daty, kontekst obowiązków i niepewność.
+
 ### 10.2. Pytania praktyczne
 
 - Czy po nocnej zmianie udaje się przespać odpowiednią liczbę godzin?
