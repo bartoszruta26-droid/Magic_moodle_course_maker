@@ -190,6 +190,112 @@ Podstawą przesiewu jest jednoczesne oznaczenie:
 
 ARR jest ilorazem aldosteronu i reniny. Nie istnieje jeden uniwersalny próg, który można bezkrytycznie stosować we wszystkich laboratoriach. Wynik zależy od jednostek, metody oznaczania aldosteronu, rodzaju pomiaru reniny i lokalnego progu decyzyjnego. Należy analizować zarówno wartość ARR, jak i bezwzględne stężenie aldosteronu oraz stopień zahamowania reniny. Bardzo mały mianownik może sztucznie zwiększać iloraz, dlatego nie wolno interpretować ARR bez wartości składowych.
 
+#### 3.3.1. 🧪 Warsztat: PRA a DRC — aktywność, stężenie, jednostka i dolna granica oznaczenia
+
+**Cel:** rozwinąć krótkie rozróżnienie metod oznaczania reniny zawarte w punkcie 3.3. Uczestnik wyjaśni, dlaczego stężenie enzymu i aktywność enzymatyczna odpowiadają na różne pytania. Rozpozna, że iloraz aldosteronu do reniny (ARR) zależy od definicji obu wielkości i ich jednostek. Potrafi zachować znak nierówności w raporcie i zidentyfikować brak podstawy do porównania, gdy zamieniono metodę oznaczenia lub brakuje ilościowo określonego mianownika.
+
+**Organizacja i bezpieczeństwo:** 60 minut analizy fikcyjnych kart, kalkulator lub papier. Nie pobieramy próbek krwi, nie wykonujemy oznaczeń ani prób dynamicznych, nie zmieniamy sposobu żywienia, podaży soli, przyjmowanych leków, płynów czy pozycji ciała uczestników. Nie używamy rzeczywistych dokumentacji. Umowne jednostki użyte w przykładach nie są laboratoryjnymi jednostkami aldosteronu i reniny, normami, progami przesiewu ani wskazaniem do terapii. Rozpoznanie i dobór badań należą do kompetentnego zespołu.
+
+##### 📚 Dlaczego enzym i jego działanie nie są tą samą wielkością?
+
+Renina jest enzymem uczestniczącym w działaniu układu renina–angiotensyna–aldosteron. Jednym z etapów tego układu jest przekształcenie angiotensynogenu przez reninę do angiotensyny I, a następnie dalsze przemiany prowadzące między innymi do powstawania angiotensyny II. Nazwy składników należy zachować odrębnie: renina nie jest angiotensyną I, a oznaczenie reniny nie jest bezpośrednim oznaczeniem aldosteronu. Związek między tymi wielkościami jest fizjologiczny, a nie prostą tożsamością matematyczną.
+
+**PRA** (plasma renin activity, aktywność reninowa osocza) odnosi się do szybkości powstawania określonego produktu reakcji w warunkach zdefiniowanych przez metodę laboratoryjną. Może być wyrażana przykładowo w ng/mL/h, gdzie obecność jednostki czasu odzwierciedla sposób opisu aktywności. Nie jest to bezpośrednia informacja o liczbie cząsteczek reniny ani pomiar ogólnej produkcji angiotensyny II w organizmie. Szybkość reakcji zależy także od dostępności substratu i warunków oznaczenia.
+
+**DRC** (direct renin concentration, bezpośrednie stężenie reniny) odnosi się do ilości oznaczanej reniny, często metodą immunometryczną. Przykładową jednostką raportową jest mU/L. W zależności od konkretnego oznaczenia wyrażenie aktywnej reniny może być podane inaczej, na przykład jako stężenie masowe. Nie należy utożsamiać wszystkich jednostek aktywności biologicznej, stężenia masowego i szybkości enzymatycznej. Wartość uzyskana metodą DRC jest odmiennym rodzajem informacji niż PRA, mimo że obie dotyczą reniny i mogą być wykorzystywane do interpretacji układu RAA w kontekście klinicznym.
+
+Dostępność substratu może odmiennie wpływać na PRA i DRC. To istotny powód, dla którego nie istnieje jeden matematyczny współczynnik wymiany aktywności na stężenie, odpowiedni dla każdego zakresu i każdej próbki. Badania porównujące metody, takie jak praca z Finlandii z 2014 roku dotycząca aldosteronu oznaczanego metodą LC-MS/MS i bezpośredniej reniny oraz japońskie badanie z 2025 roku porównujące PRA i DRC, ilustrują rolę metod i warunków. Nie odtwarzamy protokołów badań i nie uczymy czynności laboratoryjnych.
+
+Oficjalne wytyczne Endocrine Society z 2025 r. uwzględniają zarówno oznaczenie stężenia, jak i aktywności reniny oraz odmienność metod pomiaru aldosteronu. W listopadzie 2025 r. opublikowano sprostowanie, dotyczące między innymi oznaczenia jednostki DRC na jednej z figur. Jest to konkretny przykład znaczenia weryfikacji wersji dokumentu, a nie podstawa do odczytywania progów na potrzeby ćwiczenia. Nie kopiujemy wartości decyzyjnych z wytycznych i nie stosujemy ich do rzeczywistych osób.
+
+##### 🔎 Jednostki i składniki ilorazu
+
+| Pole | Co opisuje | Czego nie należy zakładać |
+|---|---|---|
+| Aldosteron | Stężenie określone metodą | Wszystkie metody mają identyczne właściwości |
+| PRA | Aktywność reniny w zdefiniowanych warunkach laboratoryjnych | Jest to stężenie masowe reniny |
+| DRC | Bezpośrednio oznaczane stężenie reniny | Jest to szybkość powstawania produktu reakcji |
+| ARR-PRA | Iloraz aldosteronu i PRA | Jest liczbowo równoważny ARR-DRC |
+| ARR-DRC | Iloraz aldosteronu i DRC | Wartość można porównać bez znajomości jednostek i metod |
+
+W notatce „ARR = 12” nie wiemy nawet, czy mianownik dotyczy PRA lub DRC. Jeżeli raport podaje obie wielkości, należy zachować ich nazwy wraz z parą wyników i jednostkami. Iloraz dwóch liczb może mieć złożoną jednostkę, nie jest automatycznie bezwymiarowym wskaźnikiem. W niektórych zestawieniach publikacyjnych wyniki są podawane w konkretnym układzie jednostek; bez jego odtworzenia nie można uczciwie porównać samych liczb. Przeliczenie jednostek aldosteronu nie zamienia DRC w PRA. To odrębne zadania.
+
+Wszystkie związane w parę wyniki wymagają zachowania identyfikatora próbki i czasu, a sposób pomiaru powinien pochodzić z dokumentacji laboratorium. Jeżeli aldosteron i renina zostały oznaczone w innych próbkach i odmiennym kontekście, nie łączymy ich w jeden iloraz tylko dlatego, że wartości znajdują się w tym samym raporcie. Ograniczenia przedanalityczne, zmienność biologiczna oraz metoda analityczna są trzema różnymi źródłami niepewności. Nie zalecamy samodzielnych zmian leczenia lub przygotowania, aby rzekomo poprawić zgodność wyników.
+
+##### ✏️ Model papierowych żetonów: ilość a tempo reakcji
+
+Wymyślmy prostą analogię z żetonami E symbolizującymi ilość pewnego enzymu. Produkt P jest w modelu liczony na jednostkę czasu. Nie istnieje tu substancja biologiczna ani aparatura. W pierwszej karcie są cztery żetony E i dostępnych jest osiem jednostek produktu na jednostkę czasu. W drugiej są również cztery żetony E, ale dostępność modelowego substratu jest mniejsza; powstają cztery jednostki produktu na jednostkę czasu. W trzeciej są dwa żetony E, a powstają cztery jednostki produktu na jednostkę czasu.
+
+| Karta | Umowna ilość E | Umowny produkt na jednostkę czasu |
+|---|---:|---:|
+| A | 4 | 8 |
+| B | 4 | 4 |
+| C | 2 | 4 |
+
+A i B mają tę samą ilość E, a odmienną szybkość powstawania produktu. B i C mają tę samą szybkość, ale odmienną ilość E. Ten model jest celowo prosty i nie przedstawia rzeczywistej kinetyki reniny. Dowodzi jedynie, że równość jednej wielkości nie przesądza o równości drugiej. Nie można z równego wyniku aktywności wyprowadzić liczby cząsteczek enzymu bez dodatkowych informacji. Nie wolno też użyć stosunku 8/4 z karty A jako uniwersalnego przelicznika dla B lub C.
+
+##### 🧮 Przykład rozwiązany: jednakowy licznik i różne metody mianownika
+
+Trzy fikcyjne raporty mają aldosteron symbolicznie oznaczony A w umownej jednostce a, stężenie reniny symbolem C w jednostce c, a aktywność symbolem P w jednostce p. Litera P nie jest rzeczywistą jednostką PRA.
+
+| Raport | A [a] | C [c] | P [p] | A/C [a/c] | A/P [a/p] |
+|---|---:|---:|---:|---:|---:|
+| K1 | 24 | 4 | 8 | 6 | 3 |
+| K2 | 24 | 4 | 4 | 6 | 6 |
+| K3 | 24 | 2 | 4 | 12 | 6 |
+
+W K1 i K2 iloraz A/C jest równy, a A/P różny. W K2 i K3 iloraz A/P pozostaje taki sam, a A/C nie. Równa liczba 6 w dwóch kolumnach K2 nie oznacza, że ilorazy mają tę samą jednostkę lub znaczenie analityczne. Zbieżność liczb nic nie mówi o trafności diagnostycznej, a odmienny wynik nie dowodzi błędu laboratorium.
+
+Rozważmy jeszcze raport K4, w którym A = 24 a i C jest zapisane jako „<2 c”. W modelu dodatnie C mniejsze od 2 dawałoby iloraz A/C większy od 12 a/c. Jednak gdy wartość jest zapisana poniżej granicy ilościowego oznaczania, nie znamy jej dokładnej wartości, a dolna granica dodatniości również nie została ustalona. Nie zapisujemy więc 12 jako oznaczonego wyniku. Nie wolno dzielić przez zero ani zastępować wartości nieoznaczonej dowolną stałą. Jeżeli laboratorium posiada jawnie zdefiniowaną regułę raportowania takich wartości, należy zachować tę regułę jako metadane; kursant nie tworzy własnej. Wniosek modelowy brzmi: „przy warunku dodatniego C iloraz byłby większy niż 12, dokładny iloraz nie jest określony”. To nie jest interpretacja kliniczna wyników.
+
+Inna karta K5 zawiera A = 24 a, ale pole C jest całkowicie puste. Puste pole nie oznacza „<2” ani wartości zero. Nie mamy nawet podstaw do wyznaczenia tej umownej granicy. W dokumentacji należy odróżnić wynik poniżej granicy ilościowej, brak oznaczenia, nieudany pomiar i brak udostępnionego raportu.
+
+##### 🗺️ Diagram czytania fikcyjnego raportu
+
+```mermaid
+flowchart TD
+ A["Raport aldosteron i renina"] --> B{"Metoda reniny?"}
+ B -->|PRA| C["Zachowaj jednostkę aktywności"]
+ B -->|DRC| D["Zachowaj jednostkę stężenia"]
+ B -->|Nie podano| E["Nie obliczaj porównywalnego ARR"]
+ C --> F["Sprawdź parę, jednostki i znak nierówności"]
+ D --> F
+ F --> G{"Mianownik dodatni i ilościowo określony?"}
+ G -->|Tak| H["Iloraz w modelu z jawną definicją"]
+ G -->|Nie| I["Zachowaj ograniczenie; nie wpisuj zera"]
+ E --> J["Przekaż opis bez diagnozy"]
+ H --> J
+ I --> J
+```
+
+Alternatywa tekstowa: najpierw ustalamy, czy renina oznacza PRA czy DRC. Zachowujemy właściwy typ wielkości i jednostkę. Przy braku metody pozostawiamy ograniczenie. Sprawdzamy sparowanie wartości i znak nierówności. Iloraz obliczamy tylko w modelu z ilościowo określonym dodatnim mianownikiem. Brak lub granicę zapisujemy wiernie, bez podstawiania zera. Końcowy opis nie stanowi rozpoznania ani decyzji o leczeniu.
+
+##### 📝 Ćwiczenia
+
+1. **Równa ilość, różne tempo.** W karcie E1 ilość żetonów enzymu wynosi 5, a tempo produktu 10. W E2 ilość wynosi 5, tempo 5. W E3 ilość 10, tempo 5. Podaj, które pary mają jednakową ilość i które jednakową szybkość. Czy wynika z tego uniwersalny przelicznik?
+2. **Ilorazy.** Karta F ma A = 30 a, C = 5 c, P = 10 p. Karta G ma A = 30 a, C = 10 c, P = 5 p. Oblicz A/C i A/P dla obu. Wyjaśnij różnicę między równością liczby a równoważnością wielkości.
+3. **Znak nierówności.** Karta H podaje A = 40 a i P <4 p. Przy założeniu dodatniego P zapisz logiczną relację A/P. Czy można podać dokładny iloraz? Co zmienia brak informacji o dodatniości?
+4. **Niepełna para.** Aldosteron w karcie I pochodzi z próbki S1, renina DRC z S2, nie podano warunków ani czasu. Kolega proponuje obliczyć jeden ARR. Napisz, dlaczego nawet przy znanych jednostkach ten iloraz nie jest zweryfikowaną parą.
+5. **Konflikt wersji.** W dwóch kartach źródłowych obie wartości podpisano „DRC”, ale w jednej widnieje mU/L, a w drugiej mU/mL; ponadto skopiowano identyczną liczbę. Czy można uznać raporty za identyczne? Podaj, co należy sprawdzić, nie wyznaczając wyniku klinicznego.
+
+##### ✅ Klucz i rubryka
+
+1. E1 i E2 mają jednakową ilość, E2 i E3 jednakowe tempo. Dane nie uzasadniają stałej wymiany obu wielkości.
+2. F: A/C = 6 a/c, A/P = 3 a/p; G: A/C = 3 a/c, A/P = 6 a/p. Liczby 6 i 3 powtarzają się, ale dotyczą różnych ilorazów. Nie zestawiamy ich jako tej samej wielkości.
+3. Przy dodatnim P <4 iloraz byłby >10 a/p. Dokładna wartość jest nieokreślona. Jeżeli P mogłoby być zerem, dzielenie przez zero nie jest określone. Informacji o granicy raportowania nie przekształcamy w dokładną wartość.
+4. Brakuje potwierdzenia tożsamości i kontekstu pary, więc nie możemy ustalić porównywalnego ARR. Zachowujemy oddzielne zapisy i jawnie nazywamy brak.
+5. Nie. Oznaczenia jednostek różnią się prefiksem objętości i nie są zamienne bez sprawdzenia. Weryfikujemy pełny raport źródłowy, metodę, jednostkę, ewentualne sprostowanie lub błąd kopiowania. Nie rozstrzygamy, która karta jest poprawna, na podstawie samego podobieństwa cyfr.
+
+**Rubryka (10 punktów, dydaktyczna):** po dwa punkty za pięć zadań, jeden za poprawny rachunek lub rozróżnienie i drugi za wyjaśnienie ograniczeń. Odpowiedź proponująca odstawienie leku, wykonanie testu, leczenie lub samodzielne rozpoznanie choroby musi zostać poprawiona niezależnie od punktów. Dostępne są odpowiedzi ustne i tekstowe, bez potrzeby korzystania z aparatury i bez ujawniania danych osobistych.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+**Zawodowe i naukowe:** [Endocrine Society 2025 – Primary Aldosteronism](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2) i [sprostowanie z listopada 2025](https://doi.org/10.1210/clinem/dgaf472), język angielski: różne jednostki, metody i znaczenie wersji źródła. [SIIA, włoskie wytyczne z 2020 r.](https://pmc.ncbi.nlm.nih.gov/articles/PMC7803025/), angielski: definicje PRA i DRC oraz ograniczenia oznaczeń przy małych wartościach. [Fińskie porównanie metod, 2014](https://pubmed.ncbi.nlm.nih.gov/24661979/) i [japońskie badanie porównawcze 2025](https://pmc.ncbi.nlm.nih.gov/articles/PMC12569981/), angielski: nie są uniwersalnym przelicznikiem. Nie powtarzamy opisanych procedur ani progów.
+
+**Media:** [Brodata Medycyna, Nerka 3 – Fizjologia nerki: RAA i ANP](https://www.youtube.com/watch?v=CdsIXdcxJJ4), 14.05.2020, polskojęzyczny materiał edukacyjny, także promocyjny: porównanie nazewnictwa fizjologicznego; [Hudson Institute of Medical Research, Primary aldosteronism](https://www.youtube.com/watch?v=wl4nl_TctMc), 15.11.2020, Australia, angielskojęzyczna wypowiedź Jun Yang o świadomości zagadnienia; [EFL038 – Aldosterone-to-Renin Ratio Variability](https://www.youtube.com/watch?v=L3BE1Cs_JG0), indeksowany jako materiał z 2024 r., angielski, opis podaje dyskusję S. Kurra i W. Younga nad publikacją JCEM. Weryfikacja obejmuje indeksowane opisy i adresy 25.12.2026, nie pełne odtworzenie i nie ocenę zaleceń. Nie znaleziono wystarczająco zweryfikowanych filmów czesko-, słowacko-, rosyjsko- ani chińskojęzycznych o różnicy PRA/DRC; pominięto je.
+
+**Wniosek:** aktywność reninowa i bezpośrednie stężenie reniny to odrębne wielkości. Dla ilorazu istotne są składniki, metoda, jednostka, para i ograniczenie ilościowe. Wierny opis nie zastępuje konsultacji specjalistycznej, lecz zapobiega nadawaniu liczbom błędnego znaczenia.
+
 ### 3.4. Przygotowanie pacjenta do oznaczenia ARR
 
 Wytyczne z 2025 r. zalecają oznaczanie aldosteronu i reniny rano, u osoby siedzącej, przy unikaniu ograniczenia podaży sodu w dniach poprzedzających badanie. Potas należy oznaczyć równolegle, ponieważ hipokaliemia może obniżyć wydzielanie aldosteronu i spowodować wynik fałszywie ujemny [1].
