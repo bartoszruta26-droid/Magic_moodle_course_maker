@@ -5551,7 +5551,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.8. Służba Ludowi Bożemu w porządku autorskiego kodeksu
 - Plik: `99_08_sluzba_ludowi_bozemu_w_porzadku_autorskiego_kodeksu.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_08_sluzba_ludowi_bozemu_w_porzadku_autorskiego_kodeksu.md)
 
 #### 99.9. Formacja permanentna duchownych w katolicyzmie
 - Plik: `99_09_formacja_permanentna_duchownych_w_katolicyzmie.md`
