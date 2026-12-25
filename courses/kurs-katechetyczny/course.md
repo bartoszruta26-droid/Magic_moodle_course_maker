@@ -6089,7 +6089,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 109.5. Dominum et vivificantem
 - Plik: `109_05_dominum_et_vivificantem.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](109_05_dominum_et_vivificantem.md)
 
 #### 109.6. Redemptoris Mater
 - Plik: `109_06_redemptoris_mater.md`
