@@ -4190,7 +4190,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.1. Pojęcie święceń
 - Plik: `74_01_pojecie_swiecen.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (631 słów, 3 pracownie, 6 przypadków); recenzja i Moodle otwarte.
+- [Materiał praktyczny](74_01_pojecie_swiecen.md)
 
 #### 74.2. Nałożenie rąk
 - Plik: `74_02_nalozenie_rak.md`
