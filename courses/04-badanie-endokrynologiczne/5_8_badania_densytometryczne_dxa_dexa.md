@@ -252,6 +252,101 @@ Pomiar 33% promienia (one-third radius, 1/3 radius) niedominującego przedramien
 
 W nadczynności przytarczyc pomiar 1/3 promienia jest szczególnie ważny ze względu na przewagę kości korowej w tym obszarze i charakterystyczny wpływ PTH na przebudowę kości.
 
+#### 6.4.1. 📍 Promień 33%, obszar ultradystalny i strona przedramienia: tożsamość miejsca w raporcie DXA
+
+**Cele.** Uczestnik odróżnia nazwę regionu pomiaru kości promieniowej od wartości aBMD, odsetka minerałów i wyniku referencyjnego. Potrafi wyjaśnić znaczenie oznaczenia 33% (one-third radius), rozróżnić je od innych nazw regionów przedramienia i sprawdzić, czy dwa fikcyjne raporty opisują ten sam obszar po tej samej stronie. Odróżnia obliczenie matematyczne od uzasadnionego porównania w czasie, zwraca uwagę na lokalną precyzję i ograniczony zakres wnioskowania. Nie wyznacza obszaru na obrazach rzeczywistych, nie obsługuje densytometru, nie kwalifikuje do badania, nie ustala klasyfikacji klinicznej ani leczenia.
+
+##### 🧠 Lokalizacja nie jest wartością pomiaru
+
+Kości przedramienia, promieniowa i łokciowa, różnią się geometrią oraz udziałem składowych tkanki kostnej w różnych rejonach. Okolice bliżej stawów oraz obszary trzonów nie są identycznymi strukturami. Kość korowa i beleczkowa współtworzą szkielet, a ich względny udział zależy między innymi od miejsca. Wartość aBMD uzyskana metodą DXA odnosi się do mineralnej zawartości kości w określonym rzucie i pola tego rzutu; nie jest bezpośrednim pomiarem objętości tkanki ani procentem pojedynczego jej rodzaju. Informacja o położeniu regionu stanowi część definicji mierzonej wielkości.
+
+Oznaczenie 33% radius, nazywane również one-third radius lub 1/3 radius, jest nazwą konkretnego obszaru zainteresowania (ROI) w analizie kości promieniowej. Nie oznacza, że w badanym miejscu występuje 33% minerałów albo że wynik osiąga 33% wartości referencyjnej. Nie jest też wartością T-score, Z-score ani procentową zmianą od ostatniej kontroli. Jeżeli w raporcie widnieje 33% radius oraz liczba 0,7 g/cm², pierwszy element opisuje region, a drugi wielkość pomiarową. Nie wolno ich łączyć przez mnożenie aBMD przez 0,33 w celu wyprowadzenia innego klinicznego parametru.
+
+Inne nazwy, np. ultradistal radius, odnoszą się do innych części przedramienia. W badaniach nad różnicami w geometrii i mineralizacji promienia opisuje się m.in. obszar ultradystalny, środkowo-dystalny i jedną trzecią promienia. Praca dotycząca adaptacji kości do aktywności (PMID 15618600) wskazuje, że efekty pomiarowe w różnych podregionach i po obu stronach nie są z konieczności takie same. Była to określona grupa uczestników badania; nie można na tej podstawie wyliczyć oczekiwanego wyniku ani ustalić skutku aktywności dowolnej osoby. Materiał przywołujemy dla zilustrowania odmiennego charakteru danych pochodzących z różnych obszarów.
+
+Aktualne stanowiska International Society for Clinical Densitometry dla dorosłych z 2023 r. wymieniają 33% radius niedominującego przedramienia jako właściwy region przedramienia do klasyfikacji densytometrycznej w określonych sytuacjach; pozostałych regionów przedramienia nie rekomenduje się do tego zastosowania. To rozróżnienie nie jest instrukcją, jak wykonać pomiar, ani regułą nakazującą wykonywanie badania każdemu. W szczególności dostępność wyniku z innego regionu nie czyni go automatycznie niewartościowym badawczo, ale nie pozwala zastąpić wymaganego regionu w określonym celu. ISCD wyraźnie oddziela klasyfikację densytometryczną od oceny ryzyka złamania i monitorowania. W tej lekcji student jedynie rozpoznaje zakres zastosowania etykiet w raporcie.
+
+##### 📖 Dwie niezależne osie: obszar i strona
+
+Przedramię lewe lub prawe i przedramię dominujące lub niedominujące to dwa różne rodzaje opisu. Strona anatomiczna nie informuje bez dodatkowego kontekstu o dominacji. Nie można utożsamić „lewego” z „niedominującym” dla wszystkich osób. Podobnie nazwa „kość promieniowa” bez pełnego opisu ROI może wskazywać zbyt szeroki obszar dla danego pytania. W raporcie powinna być dostępna informacja, z jakiego miejsca i strony pochodzi wynik, oraz czy został uznany za technicznie wiarygodny. Ograniczenia, zmiany po urazach i inne istotne okoliczności mogą wymagać osobnej oceny. Nie próbujemy uzupełniać ich w ramach ćwiczenia.
+
+Rozważ trzy modelowe etykiety: „L, 33% radius”, „L, ultradistal radius”, „P, 33% radius”. Pierwsze dwie mają wspólną stronę, ale różny region. Pierwsza i trzecia mają podobną nazwę regionu, lecz różnią się stroną. Zbieżność tylko jednej osi nie dowodzi tożsamości miejsca. Jeżeli raport zawiera oba wyniki, nie wybieramy bezrefleksyjnie niższej liczby, aby zastąpić inny region. Nie obliczamy średniej z niejednorodnych obszarów bez podstawy określającej cel i zasady danej miary. W dokumentacji każda pozycja zachowuje własną nazwę i kontekst.
+
+Dodatkowo takie same etykiety nie gwarantują samodzielnie porównywalności między urządzeniami, programami analizującymi czy etapami oceny. W badaniu dotyczącym wpływu położenia ROI (PMID 29661688) wykazano odmienne reakcje wyników podregionów na zmianę położenia obszaru analizowanego. Inna praca (PMID 31707587) analizowała kwestię punktów odniesienia używanych w pomiarze przedramienia. Pokazuje to znaczenie precyzyjnego opisu metod oraz unikania niejawnych założeń o zgodności analiz. W kursie nie odtwarzamy metod zmiany ROI, przesuwania go ani ponownych analiz urządzenia. Informacje z badań stanowią uzasadnienie, dlaczego identyfikacja regionu w wydruku i potwierdzona jakość są ważne.
+
+| Etykieta | Co wiemy | Co pozostaje niewiadome bez danych uzupełniających |
+|---|---|---|
+| 33% radius, lewy | Nazwa regionu i strona | Dominacja, zgodność z poprzednią analizą |
+| Ultradistal radius, lewy | Inny region tej samej strony | Zgodność zakresu zastosowania i porównania |
+| Przedramię, strona prawa | Okolica ciała i strona | Konkretny region oraz podstawa wyniku |
+| 33% radius, niedominujący | Region i informacja o dominacji | Strona anatomiczna, jeśli jej nie zapisano |
+| 33% bez pełnej nazwy | Fragment etykiety | Czy chodzi o region, odsetek, czy inny opis |
+
+##### 📊 Pracownia papierowa: geometria i odczyt raportów
+
+Prowadzący rysuje dwa prostokąty na papierze, A i B, reprezentujące dwa odmienne umowne obszary. Nie są to rysunki kości, mapy anatomiczne ani instrukcje lokalizacji ROI. W modelu każdy prostokąt otrzymuje fikcyjną wartość mineralną i pole powierzchni. Jeżeli w A przypisano 12 g na 20 cm², a w B 18 g na 30 cm², obie wartości pozornej gęstości powierzchniowej wynoszą 0,6 g/cm². Jednak zbiory dotyczą odmiennych powierzchni i odmiennych zawartości masy mineralnej. Identyczność ilorazu nie rozstrzyga tożsamości obszaru ani całkowitej zawartości minerałów. Ćwiczenie pokazuje zasadę metadanych, nie odtwarza fizyki skanowania i nie modeluje szczegółowych właściwości biologicznych kości.
+
+```mermaid
+flowchart TD
+ A[Fikcyjny raport DXA przedramienia] --> B[Odczytaj stronę i nazwę ROI]
+ B --> C{Czy oba raporty opisują ten sam obszar?}
+ C -->|Nie| D[Nie obliczaj zmiany w czasie]
+ C -->|Tak| E{Czy metoda i status jakości są zgodne?}
+ E -->|Nie lub brak danych| F[Porównywalność nieustalona]
+ E -->|Tak| G[Oblicz różnicę w modelu]
+ G --> H[Sprawdź zakres lokalnego LSC]
+ H --> I[Zapis rachunku i ograniczeń]
+ D --> I
+ F --> I
+ I --> J[Bez klasyfikacji lub terapii osoby]
+```
+
+**Alternatywa tekstowa:** odczytaj stronę i nazwę ROI w każdej fikcyjnej karcie. Jeśli obszar jest inny, nie obliczaj jego zmiany w czasie. Jeżeli nazwy są zgodne, dodatkowo sprawdź metodę, status jakości i możliwość porównania. Dopiero dla zgodnego modelu oblicz różnicę, a znaczenie progu precyzji odnieś do konkretnego obszaru i udokumentowanego kontekstu. Zapisz zakres, dane niezidentyfikowane i brak możliwości decyzji klinicznej.
+
+W drugim ćwiczeniu analizujemy sześć całkowicie wymyślonych wpisów. Litery Q1–Q6 identyfikują karty, nie osoby. Wartości aBMD dobrano dla łatwego rachunku, bez użycia baz danych pacjentów. Nie stanowią progów ani wartości referencyjnych.
+
+| Karta | Umowny moment | Strona | Region | aBMD, g/cm² | Metoda/stan |
+|---|---|---|---|---:|---|
+| Q1 | T0 | L | 33% radius | 0,60 | model A, potwierdzona jakość |
+| Q2 | T1 | L | 33% radius | 0,63 | model A, potwierdzona porównywalność |
+| Q3 | T1 | L | ultradistal radius | 0,54 | inny region |
+| Q4 | T1 | P | 33% radius | 0,60 | inna strona |
+| Q5 | T2 | nieustalona | 33% radius | 0,63 | brak identyfikacji strony |
+| Q6 | T2 | L | 33% radius | 0,64 | inna metoda analizy, bez dowodu porównywalności |
+
+**Przykład rozwiązany krok po kroku.** Q1 i Q2 są w modelu opisane jako porównywalne. Różnica wynosi 0,03 g/cm², czyli 0,03/0,60 = 5% względem wyjściowego wyniku Q1. Jeżeli nie wskazano lokalnego progu najmniejszej istotnej zmiany dla tego układu, nie można orzec, że różnica wykracza poza błąd precyzji. Nie można również rozpoznać poprawy lub pogorszenia stanu zdrowia na podstawie samej liczby. Q3 nie jest kontrolą tego samego regionu, mimo zgodnej strony i chwili T1. Q4 ma tę samą wartość co Q1, lecz różną stronę: identyczna liczba nie świadczy o braku zmian w czasie. Q5 nie pozwala potwierdzić identyczności strony; Q6 zachowuje identyczną nazwę i stronę, ale nie ma dowodu porównywalności metody. W obu przypadkach pozostawiamy zmianę nieustaloną. W tej lekcji nie uzupełniamy raportu przez ponowne badanie ani modyfikację oprogramowania.
+
+##### ✅ Ćwiczenia
+
+1. W fikcyjnym raporcie zapisano „L, 33% radius, 0,58 g/cm²”. Wyjaśnij znaczenie każdego elementu i wskaż, czego nie oznacza 33%.
+2. Raport K1 podaje „P, 33% radius” i 0,62 g/cm², raport K2 „P, ultradistal radius” i 0,64 g/cm². Czy można obliczyć zmianę w czasie tego samego regionu? Uzasadnij.
+3. Dwa modelowe raporty mają zgodne metadane strony i obszaru, potwierdzoną porównywalność; wyniki wynoszą 0,55 i 0,57 g/cm². Oblicz bezwzględną i względną różnicę od pierwszej wartości. Brakuje lokalnego LSC. Co można zapisać?
+4. Fikcyjna karta zawiera wyłącznie określenie „przedramię, niedominujące”, a ktoś dopisał „lewy 1/3 radius” i wykorzystał jako dowód ciągłości. Wyjaśnij dwa niewłaściwe założenia.
+
+**Klucz:** 1 – L oznacza stronę w modelu, 33% radius nazwę regionu, 0,58 aBMD; 33% nie jest procentem minerałów ani wyniku referencyjnego. 2 – nie, regiony są odmienne mimo zgodności strony. 3 – 0,02 g/cm² i 0,02/0,55 ≈ 3,64%; to matematyczna różnica porównywalnych zapisów, lecz bez właściwego LSC nie można ocenić jej wykrywalności względem błędu precyzji. 4 – niedominująca nie oznacza zawsze lewej strony, a „przedramię” nie precyzuje 1/3 radius. Nie wolno uzupełniać obydwu luk domysłem.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Odczyt miejsca | Region i strona odrębne, 33% wyjaśnione | Częściowy opis | Utożsamianie regionu z wynikiem |
+| Porównywalność | Poprawny zakres i metoda | Jedno ograniczenie pominięte | Łączenie różnych ROI |
+| Rachunek | Poprawne jednostki i mianownik | Drobna pomyłka | Procent bez podstawy |
+| Bezpieczeństwo | Brak dopisywania danych i decyzji klinicznych | Uwaga niepełna | Rozpoznanie lub terapia |
+
+Maksimum 8 pkt; wniosek indywidualnie kliniczny wymaga korekty niezależnie od punktacji.
+
+##### 📚 Źródła i słownik
+
+- ISCD, [Official Adult Positions 2023](https://iscd.org/official-positions-2023/), angielski, oficjalne stanowisko o regionach forearm ROI, odrębnym zastosowaniu klasyfikacji i oceny ryzyka.
+- [Effect of Positioning of the ROI on BMD of the Forearm and Its Subregions](https://pubmed.ncbi.nlm.nih.gov/29661688/), 2018, badanie różnic pomiarowych.
+- [Impact of reference point selection on DXA-based measurement of forearm bone mineral density](https://pubmed.ncbi.nlm.nih.gov/31707587/), 2019, badanie metodyczne.
+- [Cortical and trabecular bone at the forearm show different adaptation patterns in response to tennis playing](https://pubmed.ncbi.nlm.nih.gov/15618600/), 2005, badanie pierwotne, różne obszary i strony.
+- Uniwersytet Medyczny we Wrocławiu, [Parathyroid gland disorders](https://www.umw.edu.pl/sites/default/files/endokrynologia/files/PRZYTARCZYCE_2021%281%29.pdf), 2021, slajdy dydaktyczne, terminologia 1/3 promienia; nie kopiujemy obrazów ani wyników.
+- International Menopause Society, [Understanding bone densitometry](https://www.youtube.com/watch?v=KIciEsyHKYg), 21.04.2021, angielski; wykład o kontekście raportu DXA.
+- Stanford CME, Deborah Sellmeyer, [Osteoporosis | Women's Health](https://www.youtube.com/watch?v=7F02bqluM2o), 17.07.2024, angielski; opis wykładu zawiera zagadnienia przedramienia i interpretacji raportu. Materiał do terminologii, nie samodzielnej terapii.
+
+Dostęp 25.12.2026; sprawdzono opisy materiałów społecznościowych, nie odtwarzano nagrań. Innych regionów nie dołączono bez potwierdzonych tematycznie źródeł. **Słownik:** ROI – obszar zainteresowania analizą; 33% radius – określona lokalizacja w analizie kości promieniowej; aBMD – powierzchniowa gęstość mineralna kości; LSC – lokalnie określona najmniejsza istotna zmiana dla właściwego układu oceny; porównywalność – wystarczająca zgodność miejsca, warunków i metody do określonego porównania. **Wniosek:** wspólna jednostka liczby nie zastępuje znajomości jej regionu, strony i podstawy pomiaru.
+
+
 ---
 
 ## 7. T-score i Z-score – różnice oraz interpretacja
