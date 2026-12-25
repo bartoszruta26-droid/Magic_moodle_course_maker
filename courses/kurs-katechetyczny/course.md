@@ -4603,7 +4603,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 82.4. Zrodzenie i wychowanie potomstwa
 - Plik: `82_04_zrodzenie_i_wychowanie_potomstwa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (513 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](82_04_zrodzenie_i_wychowanie_potomstwa.md)
 
 #### 82.5. Zgoda małżeńska
 - Plik: `82_05_zgoda_malzenska.md`
