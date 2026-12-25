@@ -1188,7 +1188,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.8. Liturgia rodzinna i symboliczne praktyki wspólnotowe
 - Plik: `19_08_liturgia_rodzinna_i_symboliczne_praktyki_wspolnotowe.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_08_liturgia_rodzinna_i_symboliczne_praktyki_wspolnotowe.md)
 
 #### 19.9. Porównanie z obrządkami katolickich Kościołów wschodnich
 - Plik: `19_09_porownanie_z_obrzadkami_katolickich_kosciolow_wschodnich.md`
