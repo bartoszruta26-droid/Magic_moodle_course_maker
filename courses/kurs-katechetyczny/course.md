@@ -5761,7 +5761,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.2. Wyznanie wiary
 - Plik: `108_02_wyznanie_wiary.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (599 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](108_02_wyznanie_wiary.md)
 
 #### 108.3. Celebracja misterium chrześcijańskiego
 - Plik: `108_03_celebracja_misterium_chrzescijanskiego.md`
