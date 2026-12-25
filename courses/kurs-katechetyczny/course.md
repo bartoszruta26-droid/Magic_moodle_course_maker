@@ -2718,7 +2718,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.17. Epikleza
 - Plik: `46_17_epikleza.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](46_17_epikleza.md)
 
 #### 46.18. Opowiadanie o ustanowieniu i konsekracja
 - Plik: `46_18_opowiadanie_o_ustanowieniu_i_konsekracja.md`
