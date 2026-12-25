@@ -5638,7 +5638,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 100.2. Wspólna modlitwa
 - Plik: `100_02_wspolna_modlitwa.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](100_02_wspolna_modlitwa.md)
 
 #### 100.3. Komunikacja i więź
 - Plik: `100_03_komunikacja_i_wiez.md`
