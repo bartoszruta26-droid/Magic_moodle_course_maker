@@ -3035,7 +3035,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.3. Psalm 51 jako modlitwa pokutna
 - Plik: `52_03_psalm_51_jako_modlitwa_pokutna.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_03_psalm_51_jako_modlitwa_pokutna.md)
 
 #### 52.4. Syn marnotrawny i miłosierny ojciec
 - Plik: `52_04_syn_marnotrawny_i_milosierny_ojciec.md`
