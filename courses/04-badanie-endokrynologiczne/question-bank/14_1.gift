@@ -1,0 +1,71 @@
+::ENDO_14_1_01_Cel:: Który cel jest możliwy do jasnej obserwacji w symulacji papierowej? {
+=Uczestnik wskazuje brak jednostki w raporcie#Opisuje konkretne zachowanie.
+~Uczestnik jest dobrym diagnostą#To zbyt szerokie kryterium.
+~Uczestnik nigdy nie popełnia błędów#Jedna próba nie rozstrzyga całości kompetencji.
+}
+
+::ENDO_14_1_02_Warunek:: Kryterium wymaga porównania dwóch kart, lecz wydano tylko jedną. Co należy odnotować? {
+=Brak okazji do wykazania tego kryterium#Warunek scenariusza nie został zapewniony.
+~Niepoprawne porównanie#Drugiej karty nie było.
+~Zaliczenie bez oceny#Nie wykazano zachowania.
+}
+
+::ENDO_14_1_03_Brak obserwacji:: Obie karty były dostępne, lecz obserwator nie słyszał odpowiedzi. Jaki status jest właściwy? {
+=Brak obserwacji#Nie można ustalić wykonania z tego zapisu.
+~Niewykazanie zachowania#Nie wiemy, co osoba powiedziała.
+~Wykonanie poprawne#Nie ma dowodu wykonania.
+}
+
+::ENDO_14_1_04_Niewykonanie:: Uczestnik otrzymał obie karty i odnotowano błędną odpowiedź. Co wynika z zapisu? {
+=Kryterium nie zostało wykazane w tej próbie#Okazja istniała i odpowiedź jest znana.
+~Brak okazji#Materiały były dostępne.
+~Nie nadaje się do zawodu#Wynik jednego kryterium nie daje takiego wniosku.
+}
+
+::ENDO_14_1_05_Pomoc:: Prowadzący podał dokładnie brakujące pole, a uczestnik wyjaśnił jego znaczenie. Co potwierdzono? {
+=Wykorzystanie podanej informacji#Nie wykazano samodzielnego wykrycia tej luki.
+~Samodzielne wykrycie#Odpowiedź została częściowo podana.
+~Pełną kompetencję kliniczną#To tylko jedno zachowanie ćwiczeniowe.
+}
+
+::ENDO_14_1_06_Odprawa:: Co trzeba ustalić przed ocenianą próbą? {
+=Cele, kryteria, dostęp do materiałów i regułę przerwania#Uczestnik zna warunki i bezpieczeństwo.
+~Tajną skalę poznawaną po próbie#Kryteria nie powinny zmieniać się niejawnie.
+~Prywatną historię medyczną uczestnika#Nie jest potrzebna do zadania.
+}
+
+::ENDO_14_1_07_STOP:: Uczestnik używa uzgodnionego STOP. Jak reagować? {
+=Przerwać ćwiczenie bez wymuszania publicznego powodu#Respektujemy ustalone bezpieczeństwo.
+~Kontynuować dla oceny odporności#Narusza regułę przerwania.
+~Nagrać wyjaśnienie bez zgody#To nieuprawnione i zbędne.
+}
+
+::ENDO_14_1_08_Powtórka:: Po próbie z podpowiedzią uczestnik samodzielnie wykonuje podobne zadanie. Co można zapisać? {
+=Wykazanie konkretnego zachowania w kolejnej próbie#Nie jest to gwarancja kompetencji we wszystkich warunkach.
+~Dowód kwalifikacji zawodowej#Ten zakres nie nadaje uprawnień.
+~Wynik identyczny z pierwszym niezależnie od pomocy#Warunki obu prób mają znaczenie.
+}
+
+::ENDO_14_1_09_Feedback:: Która informacja zwrotna jest najbardziej użyteczna? {
+=Podałeś liczbę bez jednostki, w kolejnej próbie uzupełnij jednostkę lub zaznacz jej brak#Wskazuje fakt i przyszłe kryterium.
+~Jesteś chaotyczny#Ocenia osobę zamiast zachowania.
+~Wszystko popraw#Nie wskazuje zadania do nauki.
+}
+
+::ENDO_14_1_10_Realne zagrożenie:: W czasie papierowej symulacji pojawia się rzeczywiste nagłe zagrożenie życia. Co ma pierwszeństwo? {
+=Przerwanie zajęć i natychmiastowe wezwanie fachowej pomocy#Bezpieczeństwo nie czeka na ocenę.
+~Zakończenie punktowania#To opóźnia pomoc.
+~Symulowane zgłoszenie zamiast rzeczywistego#Nie odpowiada sytuacji realnej.
+}
+
+::ENDO_14_1_11_Realizm:: Czy ćwiczenie odczytu brakującej jednostki wymaga zaawansowanego fantomu? {
+=Nie, format dobiera się do celu#Wystarcza czytelny przypadek papierowy.
+~Tak, każda symulacja wymaga urządzeń medycznych#Realizm nie jest jedynym celem.
+~Tak, ale wyłącznie na rzeczywistym pacjencie#Zadanie nie dotyczy prawdziwych osób.
+}
+
+::ENDO_14_1_12_Ocena:: Dwa arkusze różnią się przy kryterium, którego jeden obserwator nie widział. Co zrobić? {
+=Wyjaśnić zakres obserwacji i nie zastępować braku domysłem#Brak danych nie jest błędem uczestnika.
+~Uśrednić punkty bez sprawdzenia#Pomija różne warunki oceny.
+~Zaniżyć wynik dla ostrożności#Nie ma podstawy do takiej oceny.
+}
