@@ -732,7 +732,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 12.3. Dobro dziecka i odpowiedzialność wspólnoty
 - Plik: `12_03_dobro_dziecka_i_odpowiedzialnosc_wspolnoty.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](12_03_dobro_dziecka_i_odpowiedzialnosc_wspolnoty.md)
 
 #### 12.4. Obowiązki rodzin względem osób starszych
 - Plik: `12_04_obowiazki_rodzin_wzgledem_osob_starszych.md`
