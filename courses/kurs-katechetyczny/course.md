@@ -5509,7 +5509,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 99.6. Superwizja i konsultacje
 - Plik: `99_06_superwizja_i_konsultacje.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](99_06_superwizja_i_konsultacje.md)
 
 #### 99.7. Granice kompetencji i jurysdykcji
 - Plik: `99_07_granice_kompetencji_i_jurysdykcji.md`
