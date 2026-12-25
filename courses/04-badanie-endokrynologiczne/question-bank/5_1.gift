@@ -1,0 +1,71 @@
+::ENDO_05_01_01::Na fikcyjnej karcie zapisano szerokość i kształt obszaru. Co dostarcza ta karta? {
+=Informacji anatomicznej.#Wymiar i kształt opisują strukturę.
+~Potwierdzenia wydzielania hormonu.#Nie podano oznaczenia czynności hormonalnej.
+~Pełnej kwalifikacji bezpieczeństwa.#Karta nie zawiera oceny ryzyka.
+}
+
+::ENDO_05_01_02::W modelu czynnościowym podano względny sygnał bez informacji o znaczniku. Co jest uzasadnione? {
+=Opisanie wartości wraz z brakiem kontekstu.#Nie ustalono znaczenia sygnału.
+~Przeliczenie na stężenie hormonu.#Brak danych pozwalających na takie przeliczenie.
+~Rozpoznanie choroby na podstawie liczby.#Sama liczba nie stanowi rozpoznania.
+}
+
+::ENDO_05_01_03::Model hybrydowy powstał z nałożenia dwóch wcześniej dostępnych schematów. Ile niezależnych źródeł wykorzystano? {
+=Dwa.#Połączony schemat wykorzystuje dwa źródła i nie dodaje trzeciego pomiaru.
+~Trzy.#Trzecia prezentacja nie oznacza trzeciego źródła.
+~Jedno.#Złożenie nie usuwa odrębności dwóch źródeł.
+}
+
+::ENDO_05_01_04::Które stwierdzenie prawidłowo rozróżnia MRI i TK? {
+=MRI nie wykorzystuje promieniowania jonizującego jako podstawy obrazowania, ale wymaga odrębnej oceny bezpieczeństwa.#Brak ekspozycji jonizującej nie oznacza braku innych zagrożeń.
+~MRI jest zawsze bezpieczne niezależnie od sytuacji.#W środowisku MRI występują inne ryzyka.
+~MRI i TK wykorzystują tę samą zasadę fizyczną.#Są to odmienne techniki.
+}
+
+::ENDO_05_01_05::W karcie modelowej widnieje MR Conditional, brak potwierdzenia spełnienia warunków. Jaki jest status informacji? {
+=Warunkowa, bez potwierdzenia zastosowania do tej sytuacji.#Właściwy zespół musi ocenić warunki.
+~Potwierdzono bezwarunkowe bezpieczeństwo.#Słowo Conditional oznacza warunki.
+~Na pewno wykluczono każdą przyszłą procedurę.#Karta nie rozstrzyga wszystkich możliwych sytuacji.
+}
+
+::ENDO_05_01_06::Fikcyjna osoba mówi, że miała implant bezpieczny, ale nie ma identyfikatora. Co zapisać? {
+=Relację osoby oraz brak potwierdzonej identyfikacji.#Nie należy przekształcać zgłoszenia w wynik kwalifikacji.
+~Potwierdzony model urządzenia.#Model nie został ustalony.
+~Zgodę na dowolną procedurę.#Nie dokonano właściwej oceny.
+}
+
+::ENDO_05_01_07::Karta zawiera zapis o ocenie właściwego zespołu, ale brak zakresu w przekazanej kopii. Co wolno przekazać? {
+=Istnienie zapisu i brak szczegółowego zakresu.#Nie należy go generalizować.
+~Że każde przyszłe badanie zostało dopuszczone.#Nie znamy zakresu oceny.
+~Że oceny w ogóle nie było.#Karta mówi o istnieniu zapisu.
+}
+
+::ENDO_05_01_08::Wśród 12 kart jest pięć z potwierdzonym zapisem oceny. Jaki jest odsetek wszystkich kart? {
+=41,7% po zaokrągleniu.#Mianownik to 12.
+~62,5%.#To byłby wynik pięć z ośmiu.
+~58,3%.#To odsetek pozostałych siedmiu kart.
+}
+
+::ENDO_05_01_09::Wśród ośmiu kart z zapisem potwierdzonym lub warunkowym pięć jest potwierdzonych. Jaki odsetek stanowią? {
+=62,5%.#Mianownik obejmuje pięć i trzy karty.
+~41,7%.#Ten odsetek dotyczy wszystkich dwunastu kart.
+~100%.#Trzy karty pozostają warunkowe.
+}
+
+::ENDO_05_01_10::Dwie karty w zbiorze nie mają dostępnej dokumentacji. Co wynika z tego faktu? {
+=Brak udokumentowanego statusu w analizowanym zbiorze.#Brak danych nie jest równoznaczny z przeciwwskazaniem.
+~Potwierdzono niemożliwość wykonania badania.#Nie przedstawiono takiej oceny.
+~Badanie jest z całą pewnością bezpieczne.#Nie wykazano bezpieczeństwa.
+}
+
+::ENDO_05_01_11::Czym jest uzasadnienie zastosowania obrazowania z promieniowaniem jonizującym? {
+=Oceną korzyści, ryzyka i celowości dla danego pytania przez uprawniony zespół.#Nie polega tylko na rozpoznaniu nazwy metody.
+~Wyborem zawsze najnowszego urządzenia.#Nowość nie wystarcza do ustalenia zasadności.
+~Samodzielną decyzją kursanta na podstawie jednej karty.#Kurs nie nadaje takich kompetencji.
+}
+
+::ENDO_05_01_12::Publiczny film zawiera ogólny opis MRI. Jak wykorzystać go w kursie? {
+=Jako materiał do analizy komunikacji, sprawdzając twierdzenia bezpieczeństwa w źródłach urzędowych.#Film nie zastępuje indywidualnej oceny ani dokumentacji modelu.
+~Jako zgodę na badanie w każdej sytuacji.#Ogólna informacja nie kwalifikuje konkretnej osoby.
+~Jako automatyczny dowód stężenia hormonów.#Opis metody obrazowej nie zawiera takiego pomiaru.
+}
