@@ -326,7 +326,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.10. Rodzina jako Kościół domowy w nauczaniu katolickim
 - Plik: `05_10_rodzina_jako_kosciol_domowy_w_nauczaniu_katolickim.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](05_10_rodzina_jako_kosciol_domowy_w_nauczaniu_katolickim.md)
 
 #### 5.11. Urzędy kościelne i formy sprawowania władzy
 - Plik: `05_11_urzedy_koscielne_i_formy_sprawowania_wladzy.md`
