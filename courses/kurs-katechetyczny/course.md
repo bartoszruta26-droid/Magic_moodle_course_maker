@@ -331,7 +331,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.11. Urzędy kościelne i formy sprawowania władzy
 - Plik: `05_11_urzedy_koscielne_i_formy_sprawowania_wladzy.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji; rozbudowa w toku
+- [Materiał praktyczny](05_11_urzedy_koscielne_i_formy_sprawowania_wladzy.md)
 
 #### 5.12. Zasada komunii, kolegialności i synodalności
 - Plik: `05_12_zasada_komunii_kolegialnosci_i_synodalnosci.md`
