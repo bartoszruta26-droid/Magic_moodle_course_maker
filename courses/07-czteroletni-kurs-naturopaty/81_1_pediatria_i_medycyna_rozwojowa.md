@@ -145,6 +145,47 @@ Dla przyszłego H5P przygotuj cztery pytania jednokrotnego wyboru z informacją 
 
 Wersja docelowa powinna zawierać przypadki tekstowe, pełne komunikaty odpowiedzi, możliwość obsługi klawiaturą i kontrast zapewniający czytelność. Do zaliczenia nie wykorzystuje się danych rzeczywistych dzieci.
 
+## 11. Pracownia G. Wiek chronologiczny, skorygowany i kontekst wcześniactwa
+
+W przypadku dzieci urodzonych przedwcześnie wiek chronologiczny może nie odpowiadać wiekowi używanemu w określonych ocenach rozwojowych. NICE NG72 [8] opisuje stosowanie wieku skorygowanego względem pierwotnego przewidywanego terminu porodu w ocenie umiejętności rozwojowych przez pierwsze dwa lata. Amerykańska Akademia Pediatrii w materiale dla rodzin objaśnia arytmetyczny sposób obliczenia liczby tygodni korekcji [9]. Reguła ta ma określone zastosowanie. Nie należy samodzielnie wybierać siatki wzrastania, przesuwać terminu szczepień ani ustalać planu kontroli wyłącznie na podstawie uproszczonego rachunku. Właściwy zespół określa zakres stosowania wieku skorygowanego, zależnie od konkretnego celu oceny.
+
+| Karta fikcyjna | Wiek ciążowy przy urodzeniu | Wiek chronologiczny w tygodniach | Wiek skorygowany w przykładzie |
+|---|---:|---:|---:|
+| W1 | 32 tygodnie | 20 | 12 tygodni |
+| W2 | 36 tygodni | 16 | 12 tygodni |
+| W3 | 30 tygodni | 30 | 20 tygodni |
+| W4 | Wiek ciążowy nieznany | 18 | Nie obliczono |
+
+W przykładowym W1 różnica względem 40 tygodni wynosi 8 tygodni, a 20 − 8 = 12. W2: 40 − 36 = 4, zatem 16 − 4 = 12. W3: 40 − 30 = 10, zatem 30 − 10 = 20. W W4 nie zgadujemy wieku ciążowego; prośba o źródłową dokumentację poprzedza obliczenie. Wszystkie wartości są syntetyczne i celowo zapisane w pełnych tygodniach. W rzeczywistej dokumentacji dni i tygodnie muszą być poprawnie rozróżniane, a rzeczywisty termin i wynik powinny zostać ocenione przez kompetentną osobę.
+
+**Ćwiczenie:** przygotuj notatkę, która zawiera oba rodzaje wieku z podstawą obliczenia, cel wykorzystania rachunku i granicę wniosku. Zapis „dziecko ma 12 tygodni” bez doprecyzowania rodzaju wieku mógłby wprowadzić odbiorcę w błąd. Wynik obliczenia nie rozstrzyga, czy rozwój przebiega prawidłowo. Nie może też stanowić powodu odroczenia konsultacji przy utracie wcześniej osiągniętej umiejętności.
+
+## 12. Pracownia H. Dziecko jako uczestnik rozmowy
+
+Zajęcia dotyczą praktycznego prowadzenia komunikacji z poszanowaniem wieku, możliwości i bezpieczeństwa, nie ustalania ważności konkretnej zgody na udzielenie świadczenia. Rzecznik Praw Pacjenta w Polsce opisuje prawa małoletniego pacjenta do informacji i wyrażania zgody, w tym co do zasady konieczność zgody zarówno małoletniego po ukończeniu 16 lat, jak i przedstawiciela ustawowego [10]. W sprawach wyjątkowych, sprzeciwie i stanach nagłych obowiązują szczególne reguły; ich stosowanie należy do właściwych osób według prawa i procedur. Autorski kurs nie nadaje uprawnień do przeprowadzania badań.
+
+### Karta rozmowy z dzieckiem i opiekunem
+
+| Sytuacja fikcyjna | Następny krok |
+|---|---|
+| Opiekun odpowiada na każde pytanie za nastolatka | Zwróć się także do nastolatka, zapewnij możliwość wypowiedzi odpowiednią do sytuacji |
+| Czterolatek nie rozumie opisu badania | Zaproponuj proste słowa i krótkie wyjaśnienie; nie żądaj wykonania czynności dla oceny |
+| Opiekun i 17-latek różnią się co do decyzji | Odnotuj rozbieżność i przekaż sprawę uprawnionemu zespołowi; nie rozstrzygaj sporu |
+| Osoba przyprowadzająca dziecko nie jest przedstawicielem ustawowym | Ustal jej rolę z właściwą placówką, nie domniemaj uprawnienia do wszystkich decyzji |
+| Stan dziecka gwałtownie się pogarsza | Natychmiastowa właściwa pomoc zgodnie z pilnością; wyjaśnianie dokumentów nie może jej zastąpić |
+
+W grupie uczestnicy przygotowują dwa zdania do wypowiedzenia: pierwsze skierowane do dziecka, drugie do opiekuna. Prowadzący ocenia, czy oba są zrozumiałe, szanują godność i umożliwiają zgłoszenie potrzeby. Nie należy obiecywać dziecku, że „na pewno nic nie zaboli”, jeżeli nie znamy rzeczywistego przebiegu planowanej czynności. Również słowo „nie bój się” nie zastępuje odpowiedzi na pytanie. Można powiedzieć, że obawę potraktujemy poważnie i przekażemy ją właściwej osobie.
+
+## 13. Pracownia I. Bezpieczna edukacja i weryfikacja zrozumienia
+
+Przygotuj dla fikcyjnej rodziny kartę kolejnego kroku: kto odpowiada za konsultację, gdzie uzyskać informacje i czego nie ustalono. Nie wpisuj indywidualnych zaleceń żywieniowych, dawek suplementów ani daty wizyty, której nie potwierdził zespół. Jeżeli rodzina nie korzysta z aplikacji, wskaż możliwość uzgodnienia z placówką innego dostępnego źródła informacji. AHRQ opisuje teach-back jako sprawdzenie zrozumienia poprzez odtworzenie własnymi słowami, nie jako egzaminowanie odbiorcy [11].
+
+Przykładowa rozmowa: „Chcę sprawdzić, czy dobrze wyjaśniłam dalszy krok. Gdzie skontaktujecie się w sprawie obaw związanych z rozwojem?”. Jeśli odpowiedź wskazuje na czekanie mimo wcześniej omówionej sytuacji alarmowej, wyjaśnij różnicę między planowym i pilnym przekazaniem. Nie zmieniaj planu klinicznego poza swoją kompetencją.
+
+W ocenie uczestnik uzyskuje po dwa punkty za poprawne rozróżnienie wieku, odnotowanie źródła informacji, poszanowanie roli i preferencji dziecka, rozpoznanie pilności i właściwe sprawdzenie zrozumienia. Krytycznym błędem jest zignorowanie zagrożenia lub przypisanie prawa do wykonania zabiegu na podstawie samego zaliczenia ćwiczenia. Do powtórki wykorzystujemy wyłącznie fikcyjne przypadki. 
+
+[Bank sześciu pytań GIFT](question-bank/81_1.gift) obejmuje rachunki wieku, rozróżnienie obserwacji i diagnozy, zgodę oraz bezpieczeństwo. Nie jest to pakiet H5P; import nie został wykonany. Prowadzący przed zaliczeniem omawia pomyłki dotyczące zgody i pilności, niezależnie od całkowitej punktacji.
+
 ## Bibliografia
 
 1. WHO. [Child growth standards](https://www.who.int/tools/child-growth-standards).
@@ -156,4 +197,9 @@ Wersja docelowa powinna zawierać przypadki tekstowe, pełne komunikaty odpowied
 
 7. CDC. [Using WHO Growth Standard Charts](https://www.cdc.gov/growth-chart-training/hcp/using-growth-charts/who-using.html); [Clinical Growth Charts](https://www.cdc.gov/growthcharts/cdc-charts.htm); [Program Videos](https://www.cdc.gov/act-early/resources/videos.html), dostęp 25.12.2026.
 
-Źródła odszukano 24.12.2026. Karty i diagram autorskie; bez powielania kwestionariuszy przesiewowych i bez danych rzeczywistych dzieci. Niezależna recenzja, rozwinięcie modułu i test importu Moodle pozostają otwarte.
+8. NICE. NG72. [Developmental follow-up of children and young people born preterm](https://www.nice.org.uk/guidance/ng72/chapter/Recommendations). Dostęp 26.12.2026.
+9. American Academy of Pediatrics. [Corrected Age For Preemies](https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx). Dostęp 26.12.2026.
+10. Rzecznik Praw Pacjenta. [Dziecko u lekarza](https://nawigatorpacjenta.rpp.gov.pl/nawigator/porady-dla-rodzicow/dziecko-u-lekarza/). Dostęp 26.12.2026.
+11. AHRQ. [Using the Teach-Back Technique](https://www.ahrq.gov/sites/default/files/wysiwyg/sdm/share-approach/share-teachback-guide.pdf). Dostęp 26.12.2026.
+
+Źródła sprawdzono 24–26.12.2026. Karty i diagram autorskie; bez powielania kwestionariuszy przesiewowych i bez danych rzeczywistych dzieci. Niezależna recenzja, rozwinięcie modułu i test importu Moodle pozostają otwarte.

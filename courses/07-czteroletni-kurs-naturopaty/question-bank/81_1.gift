@@ -1,0 +1,35 @@
+::NAT_81_01_01 Wiek skorygowany::W fikcyjnym przykładzie dziecko urodziło się w 32 tygodniu ciąży i ma wiek chronologiczny 20 tygodni. Jaki jest arytmetyczny wiek skorygowany względem 40 tygodni? {
+=12 tygodni#20 minus 8 daje 12; zastosowanie wieku zależy od celu i oceny klinicznej.
+~20 tygodni#To podany wiek chronologiczny.
+~8 tygodni#To liczba tygodni korekcji, nie wynik.
+}
+
+::NAT_81_01_02 Brak danych::Wiek chronologiczny podano, ale nie znamy wieku ciążowego przy urodzeniu ani terminu porodu. Co zrobić? {
+=Nie obliczać wieku skorygowanego bez potrzebnych danych#Należy zachować niewiadomą i wyjaśnić ją z właściwym zespołem.
+~Założyć 32 tygodnie ciąży#Nie wolno wymyślać wartości.
+~Przyjąć zero tygodni#Brak dokumentu nie oznacza zera.
+}
+
+::NAT_81_01_03 Zmiana masy::Dwa pomiary fikcyjne wynoszą 8,40 kg i 8600 g. Jaka jest różnica? {
+=200 g#8600 g to 8,60 kg; różnica wynosi 0,20 kg.
+~2 g#Błąd konwersji jednostek.
+~200 kg#Różnica nie jest wyrażana w setkach kilogramów.
+}
+
+::NAT_81_01_04 Obserwacja::Opiekun zgłasza utratę uprzednio nabytej umiejętności ruchowej. Co należy uczynić? {
+=Zgłosić potrzebę szybkiej właściwej konsultacji#Nie należy odraczać oceny na rzecz kolejnych ćwiczeń lub suplementów.
+~Samodzielnie rozpoznać chorobę#Relacja nie daje uprawnienia do diagnozy.
+~Czekać kilka miesięcy bez konsultacji#Utrata umiejętności wymaga odpowiedniej oceny.
+}
+
+::NAT_81_01_05 Zgoda::W zwykłej fikcyjnej sytuacji planowego świadczenia 17-letni pacjent i jego przedstawiciel ustawowy różnią się co do decyzji. Jaki jest właściwy krok uczestnika kursu? {
+=Zachować rozbieżność i przekazać sprawę odpowiedniemu zespołowi#Nie rozstrzygamy konfliktu ani nie domniemamy zgody; obowiązują właściwe reguły.
+~Uznać wyłącznie zgodę przedstawiciela za wystarczającą zawsze#Prawo małoletniego po ukończeniu 16 lat wymaga uwzględnienia jego stanowiska zgodnie z prawem.
+~Zmusić dziecko do czynności#To przekracza zakres roli i narusza bezpieczeństwo.
+}
+
+::NAT_81_01_06 Pilność::Niemowlę poniżej trzech miesięcy ma odnotowaną temperaturę 38,1 stopnia Celsjusza. Co jest właściwym następnym krokiem? {
+=Pilna właściwa ocena medyczna#Nie zastępujemy jej suplementem ani domową terapią; przy nagłym zagrożeniu uruchamiamy pomoc alarmową.
+~Odroczenie oceny do rutynowego bilansu#Taka gorączka w tym wieku wymaga pilnej oceny.
+~Samodzielny dobór dawek leków#Nie mieści się w kompetencjach uczestnika.
+}
