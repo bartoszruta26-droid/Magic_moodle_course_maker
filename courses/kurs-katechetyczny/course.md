@@ -3625,7 +3625,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.4. Duchowy wymiar zdrowia
 - Plik: `63_04_duchowy_wymiar_zdrowia.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_04_duchowy_wymiar_zdrowia.md)
 
 #### 63.5. Funkcjonowanie społeczne
 - Plik: `63_05_funkcjonowanie_spoleczne.md`
