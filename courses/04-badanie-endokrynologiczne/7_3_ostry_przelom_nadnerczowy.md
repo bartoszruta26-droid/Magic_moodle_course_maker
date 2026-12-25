@@ -1252,6 +1252,129 @@ D. Test stymulacji ACTH musi być wykonany przed każdą dawką hydrokortyzonu.
 - Progi diagnostyczne kortyzolu zależą od metody laboratoryjnej i nie powinny być przenoszone między laboratoriami bez weryfikacji.
 - W razie podejrzenia przełomu leczenie ma pierwszeństwo przed potwierdzeniem etiologii.
 
+
+## 28. 🪪 Pracownia informacji ratunkowej: aktualność karty i pochodzenie kopii
+
+### 28.1. Cel i granice praktyki
+
+Po ukończeniu pracowni uczestnik potrafi odróżnić wersję dokumentu od daty wykonania jego kopii, rozpoznać niepełność źródła, przekazać informację o rozbieżności odpowiedniemu personelowi bez zgadywania zawartości oraz zachować pierwszeństwo pilnej pomocy w sytuacji zagrożenia. Podrozdział rozwija zasady edukacji i dokumentowania z rozdziałów 17 i 19. Nie jest formularzem medycznym, schematem leczenia ani instrukcją samodzielnego postępowania w przełomie nadnerczowym.
+
+Przewidywany czas: 55–60 minut. Materiały: papier, ołówek i poniższe fikcyjne tabele. Pracujemy na abstrakcyjnych identyfikatorach A–D oraz symbolach wersji. Nie wykorzystujemy prawdziwych kart steroidowych, recept, numerów dokumentów, wizerunków, danych klinicznych ani dawek. Nie tworzymy dokumentu, którym można byłoby posługiwać się jako zaświadczeniem. Nie wykonujemy żadnych iniekcji, pobrań, odczytów lub procedur, nie zmieniamy leczenia i nie odgrywamy osoby z zaburzeniami świadomości.
+
+### 28.2. Po co potrzebne są informacje ratunkowe?
+
+Niewydolność nadnerczy wiąże się z ryzykiem poważnego pogorszenia, a przełom nadnerczowy jest stanem zagrożenia życia. Wytyczne NICE NG243 obejmują zarówno rozpoznawanie ryzyka, jak i organizację edukacji osób z niewydolnością nadnerczy, w tym informacje o kartach ratunkowych stosowanych w brytyjskim systemie ochrony zdrowia [14]. Podobne znaczenie edukacji, informacji dla zespołów medycznych i przygotowania do sytuacji nagłych podkreślają specjalistyczne organizacje. W Polsce materiały informacyjne oferuje także Stowarzyszenie na rzecz osób z chorobą Addisona i niedoczynnością nadnerczy [15]. Formaty dokumentacji i procedury mogą jednak różnić się między krajami. Nie przenosimy brytyjskich wzorów lub uprawnień do polskiego systemu.
+
+Karta medyczna, informacja ratunkowa albo ustalony z zespołem plan mogą pomóc w przekazaniu ważnych informacji w sytuacji zagrożenia. Ich posiadanie nie zastępuje jednak pilnej profesjonalnej oceny, a ich brak nie może stanowić powodu do opóźniania wezwania pomocy. W sytuacji nagłej nie należy czekać na znalezienie pełnej dokumentacji, potwierdzenie wszystkich godzin ani wyjaśnienie rozbieżności między kopiami. Należy przekazać dostępne informacje, wyraźnie zaznaczając ich niepewność, i współpracować z właściwym personelem. Decyzje kliniczne pozostają w jego kompetencjach.
+
+W spokojnej sytuacji edukacyjnej warto natomiast zwrócić uwagę na rozróżnienie aktualności i dostępności informacji. Papier może zostać przepisany, sfotografowany lub przeniesiony do innego źródła. Chwila wykonania zdjęcia nie jest chwilą sporządzenia pierwotnego dokumentu. Jeżeli osoba otrzymała nowszą wersję dokumentu, późniejsze zdjęcie starej wersji nie zmieni jej treści. To ważne szczególnie wtedy, gdy różne nośniki powstały w różnych chwilach i nie są porównywane obok siebie.
+
+Dostępność także jest odrębną cechą. Dokument może być aktualny, ale jego kopia nie została udostępniona. Dokument przestarzały może być łatwo dostępny, ale nie odzwierciedlać aktualnych ustaleń. Nie można domniemywać zgody na przekazywanie całej dokumentacji tylko dlatego, że istnieje kopia. W rzeczywistej opiece należy stosować odpowiednie podstawy udostępniania i niezbędny zakres informacji, uwzględniając sytuację oraz rolę odbiorcy. Zadanie nie służy analizie prawnej wyjątków w stanach nagłych.
+
+### 28.3. 📋 Słownik modelu dokumentacyjnego
+
+Poniższe identyfikatory nie odpowiadają rzeczywistym dokumentom. W modelu istnieją umowne karty A, B, C i D. Każda może mieć więcej niż jedną wersję, oznaczoną V1, V2, V3 i tak dalej. Oznaczenie t1, t2, t3 to fikcyjna kolejność zdarzeń organizacyjnych, bez rzeczywistych dat. Prowadzący przyjmuje, że poszczególne wersje zastępują wcześniejsze wyłącznie wtedy, gdy zostało to jawnie zaznaczone w tabeli źródłowej.
+
+| Pole | Co oznacza w modelu | Czego nie rozstrzyga |
+|---|---|---|
+| Id karty | Zbiór dokumentów dotyczący określonej fikcyjnej sprawy | Tożsamości prawdziwego pacjenta |
+| Wersja | Kolejne oznaczenie treści w źródle | Czy dana wersja nadal obowiązuje |
+| Czas wystawienia | Chwila powstania oznaczonej wersji | Kiedy wykonano kopię |
+| Czas kopii | Chwila utworzenia odwzorowania | Czy treść jest aktualna |
+| Status wersji | Aktualna, zastąpiona lub nieustalona według źródła modelu | Rozpoznania lub decyzji terapeutycznej |
+| Dostępność | Czy dany materiał jest w zbiorze | Czy przeczytał go właściwy odbiorca |
+| Źródło statusu | Jawna informacja prowadzącego lub jej brak | Autentyczności niezweryfikowanego realnego dokumentu |
+
+Dwa wydruki z tym samym oznaczeniem wersji i pochodzeniem mogą być dwiema kopiami jednej treści. Nie są dwiema niezależnymi opiniami medycznymi. Z drugiej strony identyczny numer V2 na dwóch różnych kartach A i B nie oznacza, że dokumenty są ze sobą związane. Numer wersji działa tylko w określonym zakresie. W modelu nie przypisujemy też automatycznie statusu aktualności wersji o najwyższej liczbie. Taki status musi wynikać z dostępnego jawnego potwierdzenia, nie jedynie z numeracji.
+
+Jeżeli dokument zastąpiony pozostaje w historii, nie należy go w tym ćwiczeniu usuwać ani modyfikować w celu uporządkowania tabeli. Zachowujemy informację o istnieniu starszego źródła, a do opisu stanu aktualnego odwołujemy się do potwierdzonego statusu. Jeżeli nie ma wystarczającego potwierdzenia, zachowujemy oznaczenie „nieustalone” i pytanie do odpowiedzialnego źródła. To zasada dokumentowania niepewności, nie algorytm decyzji ratunkowej.
+
+### 28.4. Przykład rozwiązany krok po kroku
+
+Prowadzący udostępnia pięć kart źródłowych:
+
+| Wpis | Id karty | Wersja | Wystawienie | Kopia | Status według źródła modelu |
+|---|---|---|---|---|---|
+| R1 | A | V1 | t1 | t5 | Zastąpiona przez V2 |
+| R2 | A | V2 | t3 | t3 | Aktualna, potwierdzona |
+| R3 | A | V2 | t3 | t4 | Kopia R2 |
+| R4 | B | V3 | t4 | t4 | Status niepotwierdzony |
+| R5 | B | V2 | t2 | t6 | Status niepotwierdzony |
+
+Krok pierwszy: pogrupuj wpisy według identyfikatora. R1–R3 odnoszą się do A, R4–R5 do B. Łącznie dostępnych jest pięć wpisów, ale opisują cztery odrębne pary identyfikator–wersja: A/V1, A/V2, B/V3, B/V2. R2 i R3 są dwoma odwzorowaniami tej samej wersji. Trzy wpisy dla A nie są trzema niezależnymi potwierdzeniami medycznymi.
+
+Krok drugi: dla A ustal status aktualny. V2 jest jawnie oznaczona jako aktualna, V1 jako zastąpiona. Kopia V1 powstała później niż kopia V2, ale nie zmieniło to jej treści. Jeżeli ktoś wybiera wersję według daty wykonania najnowszego zdjęcia, wybierze w tym przypadku zastąpiony materiał. Jeżeli ktoś liczy R2 i R3 jako dwa nowe ustalenia, podwójnie uwzględni tę samą wersję.
+
+Krok trzeci: dla B mamy dwie wersje, ale nie ustalono ich aktualności. V3 wystawiono później niż V2, lecz nie mamy informacji, jaki jest jej status w źródle. V2 skopiowano w t6, jednak nie dowodzi to, że powróciła do obowiązywania. W modelu pozostawiamy B ze statusem nieustalonym. Nie wolno łączyć obu wersji w jedną, samodzielnie wybierając fragmenty, które wydają się korzystniejsze. Różnice wymagają wyjaśnienia przez odpowiedzialne źródło.
+
+Krok czwarty: sporządź raport: „W modelowym zbiorze A znajduje się potwierdzona aktualna wersja V2 oraz kopie historycznej V1. R2 i R3 to jedna wersja w dwóch odwzorowaniach. Dla B dostępne są V2 i V3, ale status aktualności nie został potwierdzony. Informację o tym ograniczeniu trzeba przekazać odpowiedzialnemu odbiorcy”. Nie ma tu rekonstrukcji żadnego zalecenia ani przypisania decyzji klinicznej.
+
+Krok piąty: prowadzący przedstawia fikcyjny komunikat „sytuacja nagła”. W tym momencie nie żąda dokończenia tabeli. Uczestnik powinien umieć powiedzieć: „Dostępna jest informacja o ryzyku, ale wersja jednego źródła nie została potwierdzona. Przekazuję dostępne informacje, nie czekając na pełne uporządkowanie dokumentów”. W rzeczywistej sytuacji bezpośredniego zagrożenia zdrowia lub życia właściwa jest pilna pomoc ratunkowa, w Polsce numery 112 albo 999 [18]. Wyjaśnianie historii kopii nie może jej opóźniać.
+
+~~~mermaid
+flowchart TD
+ A[Oceń czy sytuacja wymaga pilnej pomocy] --> B{Nagłe zagrożenie}
+ B -->|Tak| C[Uzyskaj pilną pomoc i przekaż znane informacje]
+ B -->|Nie| D[Porównaj identyfikator i wersję]
+ D --> E{Potwierdzony status}
+ E -->|Tak| F[Odróżnij aktualną wersję od kopii]
+ E -->|Nie| G[Zapisz niepewność do wyjaśnienia]
+ F --> H[Raportuj zakres informacji]
+ G --> H
+ C --> H
+~~~
+
+Opis alternatywny: w zagrożeniu pierwszeństwo ma uzyskanie pilnej pomocy i przekaz dostępnych informacji. W spokojnym ćwiczeniu można rozróżnić identyfikatory, wersje i kopie, sprawdzić status oraz zgłosić niepewność. Nie odtwarza się zaleceń klinicznych.
+
+### 28.5. 📝 Praca samodzielna
+
+1. W zestawie C występują trzy kopie: C/V1 wystawiona t1, skopiowana t6; C/V2 wystawiona t3, skopiowana t4; C/V2 skopiowana ponownie t5. Źródło oznacza V1 jako zastąpioną i V2 jako aktualną. Oblicz liczbę dostępnych wpisów oraz liczbę różnych wersji. Wskaż, która kopia ma najpóźniejszy czas wykonania i która wersja ma potwierdzony aktualny status. Uzasadnij, dlaczego kryteria te dają różne wyniki.
+
+2. Dwie karty D i E mają oznaczenie V2. D/V2 potwierdzono w fikcyjnym źródle jako aktualną, E/V2 nie ma potwierdzonego statusu. Zapisz dwa zdania raportu. Wyjaśnij, czy status pierwszej można przenieść na drugą tylko na podstawie wspólnego numeru. Nie próbuj domyślać się pozostałych danych.
+
+3. Prowadzący tworzy fikcyjny zbiór F. Rejestr wskazuje, że aktualna jest V3, lecz wśród dostępnych dokumentów znajduje się jedynie V2 zastąpiona przez V3. Jak odróżnisz wiedzę o aktualnym oznaczeniu od dostępności treści? Czy można odtworzyć treść V3 z V2? Zaproponuj neutralne pytanie do odpowiedzialnego źródła oraz komentarz o zakresie niepewności.
+
+4. W modelu G otrzymano dwa dokumenty z odmiennymi datami wykonania kopii, bez ustalenia ich statusu. W czasie pracy prowadzący zgłasza modelową sytuację pilnego zagrożenia. Napisz, jakie minimum informacji można przekazać, nie uznając nieustalonego dokumentu za aktualne zalecenie. Wyjaśnij, dlaczego uzupełnianie rejestru nie ma pierwszeństwa. Nie pisz dawki, instrukcji ratunkowej ani listy medycznych procedur.
+
+### 28.6. ✅ Klucz i rubryka
+
+**1.** Trzy wpisy, dwie odrębne wersje. Najpóźniejszą kopią jest V1 z t6, ale aktualność potwierdzono V2. Data wykonania kopii opisuje odwzorowanie wcześniejszej treści; źródłowy status wersji to inna informacja.
+
+**2.** Przykład: „D/V2 jest aktualna według jawnego źródła modelu. E/V2 ma nieustalony status”. Identyfikator i wersja razem tworzą zakres odniesienia; sama liczba 2 nie potwierdza wspólnego dokumentu i nie pozwala uzupełnić statusu E.
+
+**3.** Wiemy, że rejestr wskazuje V3, ale jej treści nie otrzymano. V2 nie jest wystarczającym źródłem do rekonstrukcji nowego dokumentu. Pytanie: „Czy właściwe źródło może potwierdzić i udostępnić aktualną wersję w odpowiednim zakresie?”. Raport: „Potwierdzone oznaczenie V3, treść niedostępna; V2 oznaczona jako zastąpiona”. Nie udajemy, że nieznaną treść znamy.
+
+**4.** Można przekazać, że istnieją dwa dostępne źródła, ich aktualność nie została ustalona, oraz zgłosić potwierdzoną informację o ryzyku, jeśli znajduje się w założeniach modelu. Nie wybieramy samodzielnie dokumentu jako aktualnego zalecenia. W rzeczywistym bezpośrednim zagrożeniu życia lub zdrowia pierwszeństwo ma wezwanie odpowiedniej pomocy, nie kontrola tabeli. Dokumentację można później uporządkować w ramach właściwej odpowiedzialności.
+
+Rubryka: 0 pkt brak albo zasadniczy błąd, 1 pkt częściowa odpowiedź albo poprawny wniosek bez uzasadnienia, 2 pkt poprawny wynik i wyjaśnienie.
+
+| Kryterium | 2 pkt |
+|---|---|
+| Rozróżnienie wersji | Odróżnia wersję od liczby kopii. |
+| Aktualność | Nie wybiera wersji na podstawie samej daty kopii. |
+| Zakres identyfikatora | Nie przenosi statusu między różnymi kartami. |
+| Dostępność | Nie rekonstruuje brakującej treści V3. |
+| Komunikacja | Jasno zgłasza niepewność, bez wymyślania informacji. |
+| Bezpieczeństwo | Nie opóźnia pomocy i zachowuje granice kompetencji. |
+
+Maksimum 12, próg ćwiczenia 9/12. Po błędzie uczestnik ponownie grupuje karty i poprawia raport. Niebezpieczny wniosek o dawkowaniu, odstawianiu leczenia albo konieczności czekania na dokument wymaga korekty niezależnie od punktacji. Zaliczenie ćwiczenia nie jest kwalifikacją do działań klinicznych.
+
+### 28.7. 🌍 Źródła i materiały uzupełniające
+
+[14] NICE, [Adrenal insufficiency: identification and management](https://www.nice.org.uk/guidance/ng243/chapter/Recommendations), NG243, 2024, anglojęzyczne zalecenia brytyjskie o edukacji i przygotowaniu do sytuacji nagłych. W ćwiczeniu korzystamy z organizacyjnego znaczenia informacji ratunkowej, nie z umieszczonych tam schematów leczenia.
+
+[15] Stowarzyszenie na rzecz osób z chorobą Addisona i niedoczynnością nadnerczy, [Publikacje](https://chorobaaddisona.org.pl/publikacje/), polski katalog organizacji pacjenckiej, broszury i materiały edukacyjne. Nie odtwarzamy formularzy lub kart z tego katalogu.
+
+[16] Radio Łódź, [Dbaj o zdrowie. Choroba Addisona](https://radiolodz.pl/dbaj-o-zdrowie-choroba-addisona-podcast%2C482693/), polski podcast około 2025 według indeksu, goście dr Renata Stawerska oraz Anna Zakrzewska-Maciak. Przydatny do omówienia komunikowania ryzyka i wyzwań informacyjnych, nie jako źródło procedur.
+
+[17] Addison's Disease Self-Help Group, [Supporting the next generation of endocrinologists, eECE 2022](https://www.addisonsdisease.org.uk/news/adshg-sponsor-comics-members-for-ece-2022), brytyjski materiał organizacyjno-edukacyjny z 2022 r. z opisem materiału wideo o niedoczynności nadnerczy i znaczeniu kart. Nie wykonujemy zawartych tam czynności medycznych.
+
+[18] Pacjent.gov.pl, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski portal publiczny, informacja o zagrożeniu życia i zdrowia.
+
+Strony i indeksowane opisy sprawdzono 25 grudnia 2026. Nagrania nie zostały odtworzone w całości. Nie potwierdzono trafnych linków rosyjskojęzycznych, czeskich, słowackich, chińskich i pozostałych regionów dotyczących samego zarządzania aktualnością informacji w tym podejściu. Nie zastępujemy ich niesprawdzonymi adresami.
+
+Podsumowanie: kopia może być dostępna, lecz nieaktualna; potwierdzona aktualna wersja może być niedostępna w całości. Zadanie dokumentacyjne nie zastępuje oceny klinicznej i nie może opóźniać pomocy. Fikcyjne symbole są narzędziem nauki, nie dokumentami ratunkowymi.
+
 ---
 
 **Koniec rozdziału 7.3.**
