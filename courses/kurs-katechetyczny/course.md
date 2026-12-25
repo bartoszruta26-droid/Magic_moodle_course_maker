@@ -1114,7 +1114,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 18.7. Ziemia — stworzenie, zakorzenienie i odpowiedzialność
 - Plik: `18_07_ziemia_stworzenie_zakorzenienie_i_odpowiedzialnosc.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](18_07_ziemia_stworzenie_zakorzenienie_i_odpowiedzialnosc.md)
 
 #### 18.8. Odróżnienie symboliki od materii koniecznej dla ważności sakramentu
 - Plik: `18_08_odroznienie_symboliki_od_materii_koniecznej_dla_waznosci_sakramentu.md`
