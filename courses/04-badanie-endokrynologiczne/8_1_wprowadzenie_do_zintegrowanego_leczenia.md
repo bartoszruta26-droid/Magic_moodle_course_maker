@@ -118,6 +118,77 @@ Przykładowe pytanie: „Jak rozumiesz różnicę między 10 a 6 zdarzeniami na 
 
 Przyznaj 0–2 punkty za poprawne mianowniki, okres, różnicę bezwzględną, określenie zdarzenia, właściwe wskazanie niepewności i komunikację teach-back (maks. 12). Zaliczenie 10/12. Błędy krytyczne: przedstawianie danych fikcyjnych jako danych klinicznych, wyliczenie indywidualnego ryzyka bez podstawy, zalecenie samodzielnej zmiany leczenia lub pominięcie nieporównywalnych okresów. Błąd krytyczny wymaga ponownego ćwiczenia. Materiał pozostaje do niezależnej recenzji klinicznej i testu importu Moodle.
 
+## 8.1.8. Pracownia wykonalności planu na przykładzie cukrzycy
+
+Wielochorobowość nie jest jedynym powodem, dla którego opieka wymaga koordynacji. Nawet przy jednym rozpoznaniu osoba musi powiązać uzgodniony plan z pracą, rodziną, sytuacją materialną, dostępem do edukacji i zasobów. Standardy ADA 2027, sekcje 1, 4 i 5, opisują znaczenie dostosowania planu do indywidualnych potrzeb, priorytetów oraz barier funkcjonalnych, finansowych i organizacyjnych [6–8]. Stanowią źródło kliniczne amerykańskiej organizacji, nie polskie zasady refundacji, dostępności usług ani uprawnienia zawodowe. Uczestnik ćwiczenia nie ustala leczenia i nie dobiera urządzeń pomiarowych.
+
+W fikcyjnej karcie osoba z cukrzycą zgłasza, że trudno jej korzystać z uzgodnionej edukacji z powodu zmianowego czasu pracy i braku dogodnego połączenia. W dokumentacji widnieje odnotowany cel kliniczny, ale brak informacji, czy osoba zrozumiała sposób uzyskania wsparcia. Zamiast przypisać trudność do braku motywacji, rozpoznaj konkretną barierę. Zapisz, o co trzeba zapytać osobę, a o co zespół. Nie przedstawiaj rezygnacji z leczenia jako rozwiązania problemu logistycznego.
+
+| Rodzaj bariery | Przykładowe pytanie | Działanie organizacyjne w symulacji |
+|---|---|---|
+| Czas i transport | Który termin sprawia trudność i dlaczego? | Ustalenie możliwości konsultacji w innym terminie przez właściwy zespół |
+| Koszt i dostęp | Czy wszystkie elementy uzgodnionego planu są dostępne? | Zgłoszenie bariery i prośba o odpowiednią informację |
+| Komunikacja | W jakiej formie woli Pan/Pani otrzymywać wyjaśnienia? | Uzgodnienie dostępnej formy bez ujawniania danych nieuprawnionym osobom |
+| Funkcjonowanie | Które działanie w codziennej rutynie jest najtrudniejsze? | Ustalenie potrzeby wsparcia i właściciela kolejnego kroku |
+| Sytuacja psychospołeczna | Czy potrzebuje Pan/Pani dodatkowej rozmowy lub pomocy? | Dobrowolne przekazanie potrzeby właściwemu specjaliście |
+
+### 8.1.8.1. Plan minimalny: jedna czynność, jeden potwierdzony odbiorca
+
+W grupach złożonych z trzech uczestników rozdzielcie role: osoba korzystająca z opieki, członek zespołu i obserwator. Pierwsza karta zawiera cel funkcjonalny, druga fikcyjny uzgodniony plan kliniczny, trzecia utrudniający czynnik. Prowadzący zapewnia uczestnikom możliwość pracy pisemnej. Nie odgrywamy objawów ani nie używamy danych rzeczywistych pacjentów.
+
+Osoba przedstawia cel: chciałaby mieć pewność, że wie, jak skontaktować się z zespołem w razie trudności z planem. Druga osoba ma zapisać tylko jeden następny krok, który może wykonać w swojej symulowanej roli. Jeżeli nie ma ustalonego odbiorcy, nie wymyśla nazwiska. Obserwator ocenia, czy informacja jest zrozumiała i czy odpowiedzialność za realizację została potwierdzona. W drugiej rundzie uczestnik podaje nowe ograniczenie: telefon używany do odbierania wiadomości nie jest stale dostępny. Ustalenie wymaga odpowiedniej alternatywy, a nie powtarzania pierwszej propozycji.
+
+Przyjęcie planu klinicznego i możliwość wykonania pojedynczego kroku to odrębne ustalenia. Uczestnik nie wpisuje do karty „pacjent odmawia leczenia”, jeśli osoba jedynie wskazała barierę dostępu do edukacji. Rzetelny opis może brzmieć: „Uzgodniony sposób kontaktu nie jest obecnie dostępny. Poproszono właściwy zespół o potwierdzenie alternatywy”. Jeżeli odpowiedzi nie ma, wpis pozostaje otwarty.
+
+## 8.1.9. Pracownia wizualna: wspólne podejmowanie decyzji
+
+**Materiał graficzny AHRQ:** [The SHARE Approach – Essential Steps of Shared Decision Making](https://www.ahrq.gov/health-literacy/professional-training/shared-decision/tools/share-poster.html), język angielski, wydawca Agency for Healthcare Research and Quality; dostęp 26.12.2026. **Opis alternatywny:** kolejność pięciu etapów obejmuje zaproszenie osoby do udziału, omówienie opcji, ustalenie preferencji, wspólne podjęcie decyzji oraz jej późniejszą ocenę. Materiał objaśnia proces rozmowy, a nie wybór terapii. Zweryfikowany odsyłacz do oficjalnej strony; nie skopiowano grafiki, nie potwierdzono indywidualnych warunków jej redystrybucji.
+
+**Materiał wideo:** [SHARE Approach – film dydaktyczny AHRQ](https://www.ahrq.gov/health-literacy/professional-training/shared-decision/tool/video.html). Według opisu wydawcy film zestawia konsultację bez wspólnego podejmowania decyzji z konsultacją wykorzystującą podejście SHARE. Zadanie: zapisz, które pytanie pozwala poznać priorytet osoby, a które służy wyjaśnieniu opcji. Używamy filmu przez odsyłacz, nie pobieramy nagrania i nie zakładamy otwartej licencji jego ścieżek. Nie przeprowadzono kontroli odtwarzania w Moodle.
+
+Wariant bez filmu: porównaj dwa fikcyjne dialogi.
+- A: „Decyzja jest gotowa. Proszę powiedzieć, że wszystko jest jasne”.
+- B: „Zespół przedstawił możliwe opcje. Co jest dla Pani/Pana najważniejsze? Których informacji brakuje, by omówić tę decyzję z zespołem?”.
+
+W A brakuje zaproszenia do wyrażenia preferencji i realnego sprawdzenia zrozumienia. W B nie ma automatycznego uznania wszystkich opcji za równoważne; rozmówca otrzymuje przestrzeń do zadawania pytań. W obu przypadkach właściwy plan ustala uprawniony zespół wspólnie z osobą w zakresie jej sytuacji klinicznej i obowiązujących przepisów. Nie wolno interpretować ciszy, potakiwania lub podpisania formularza jako automatycznego dowodu pełnego zrozumienia.
+
+## 8.1.10. Pracownia z piktogramem: dane brakujące i dwie różne miary
+
+Fikcyjna karta przekazuje, że spośród 100 osób zgłosiło zdarzenie 12, 80 odpowiedziało „nie”, a osiem nie udzieliło odpowiedzi. Rysunki są autorskim ćwiczeniem znakowym, nie przedstawiają danych o cukrzycy.
+
+~~~text
+ZZZZZZZZZZ
+ZZNNNNNNNN
+NNNNNNNNNN
+NNNNNNNNNN
+NNNNNNNNNN
+NNNNNNNNNN
+NNNNNNNNNN
+NNNNNNNNNN
+NNNNNNNNNN
+NN????????
+~~~
+
+**Opis alternatywny:** 100 pól: 12 Z oznacza zgłoszone zdarzenie, 80 N brak zgłoszonego zdarzenia wśród odpowiadających, osiem znaków zapytania brak odpowiedzi. Znaki, a nie kolory, przekazują kategorię. Każdy zespół przelicza pola przed użyciem.
+
+1. Jaki udział całej grupy stanowią osoby ze zgłoszonym zdarzeniem? 12/100 = 12%.
+2. Jaki udział odpowiadających stanowią zgłoszenia? 12/92 ≈ 13,0%.
+3. Jaki arytmetyczny zakres możliwego udziału zdarzeń w całej grupie wynika z ośmiu brakujących odpowiedzi, jeżeli skrajnie wszystkie oznaczały brak lub obecność zdarzenia? 12–20%.
+4. Dlaczego zakres z punktu 3 nie jest przedziałem ufności? Wynika z prostych skrajnych założeń o brakujących odpowiedziach, nie z procedury statystycznej.
+
+Nie przedstawiaj odsetka respondentów jako prawdopodobieństwa konkretnej osoby. Zanim porównasz dwa piktogramy, sprawdź definicję zdarzenia i okres. W ćwiczeniu nie wykonuje się indywidualnych obliczeń ryzyka i nie sugeruje wyboru leczenia.
+
+## 8.1.11. Sześć przypadków i projekt sprawdzianu
+
+1. **Osoba nie mogła przyjechać na konsultację.** Ustal barierę i właściwego odbiorcę informacji, nie zastępuj badania telefoniczną diagnozą.
+2. **Odbiorca rozumie ryzyko, ale chce jeszcze porozmawiać z zespołem.** Nie zapisuj zrozumienia jako zgody na terapię.
+3. **Nie ma dostępu do urządzenia pomiarowego.** Przekaż barierę osobie uprawnionej do ustalenia planu i edukacji; nie proponuj samodzielnej zmiany leczenia.
+4. **Dwa raporty przedstawiają różne definicje poprawy.** Nie uśredniaj wyników; odtwórz definicje i skieruj pytanie do zespołu.
+5. **Plan mówi o kontroli, ale brak potwierdzonego terminu.** Wpisz zadanie otwarte, określ właściciela i sposób sprawdzenia.
+6. **W trakcie rozmowy występuje nowe nagłe zagrożenie.** Przerwij stację i zastosuj właściwą ścieżkę pomocy, zamiast uzupełniać arkusz preferencji.
+
+Projekt H5P: sześć kart z trzema opcjami odpowiedzi i objaśnieniami, plus cztery pytania arytmetyczne na syntetycznym piktogramie. Użyj równoważnego odczytu tekstowego dla osób korzystających z czytnika ekranu. Pięć dodatkowych pytań zapisano w [banku GIFT 8.1](question-bank/8_1.gift). W tej iteracji nie zapisano pakietu binarnego H5P ani nie wykonano importu. Oceniamy poprawne rozróżnienia, dostępność rozmowy i bezpieczne przekazanie; nie mierzymy efektów leczenia.
+
 ## Piśmiennictwo (Vancouver)
 
 1. National Institute for Health and Care Excellence. Multimorbidity: clinical assessment and management. NG56 [Internet; cyt. 4 gru 2026]. [Zalecenia dotyczące obciążenia i planu](https://www.nice.org.uk/guidance/ng56/chapter/recommendations).
@@ -125,3 +196,8 @@ Przyznaj 0–2 punkty za poprawne mianowniki, okres, różnicę bezwzględną, o
 3. National Institute for Health and Care Excellence. Medicines optimisation: the safe and effective use of medicines to enable the best possible outcomes. NG5 [Internet; cyt. 4 gru 2026]. [Uzgodnienie wykazu i przegląd leków, §§1.3–1.4](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations).
 4. National Institute for Health and Care Excellence. Standards framework for shared-decision-making support tools: Content and process standards for patient decision aids [Internet; cyt. 25 gru 2026]. [Prezentacja porównywalnych danych](https://www.nice.org.uk/corporate/ecd8/chapter/content-and-process-standards-for-patient-decision-aids).
 5. Agency for Healthcare Research and Quality. The SHARE Approach: Using the Teach-Back Technique [Internet; cyt. 25 gru 2026]. [Przewodnik](https://www.ahrq.gov/sites/default/files/wysiwyg/sdm/share-approach/share-teachback-guide.pdf).
+
+6. American Diabetes Association. Improving Care and Promoting Health in Populations: Standards of Care in Diabetes—2027. [Sekcja 1](https://diabetesjournals.org/care/article/50/Supplement_1/S12/173029/1-Improving-Care-and-Promoting-Health-in). Dostęp 26.12.2026.
+7. American Diabetes Association. Comprehensive Medical Evaluation and Assessment of Comorbidities: Standards of Care in Diabetes—2027. [Sekcja 4](https://diabetesjournals.org/care/article/50/Supplement_1/S64/173036/4-Comprehensive-Medical-Evaluation-and-Assessment). Dostęp 26.12.2026.
+8. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. [Sekcja 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well). Dostęp 26.12.2026.
+9. AHRQ. [The SHARE Approach](https://www.ahrq.gov/sdm/share-approach/index.html). Dostęp 26.12.2026.
