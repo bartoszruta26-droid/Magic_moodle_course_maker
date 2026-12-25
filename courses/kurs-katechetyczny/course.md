@@ -3423,7 +3423,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 59.3. Analiza konfliktów rodzinnych
 - Plik: `59_03_analiza_konfliktow_rodzinnych.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](59_03_analiza_konfliktow_rodzinnych.md)
 
 #### 59.4. Odróżnianie dumy od pychy
 - Plik: `59_04_odroznianie_dumy_od_pychy.md`
