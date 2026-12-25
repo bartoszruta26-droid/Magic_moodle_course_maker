@@ -120,6 +120,120 @@ Rekonstrukcje osiowe, czołowe i strzałkowe pomagają ocenić:
 - zasięg wola zamostkowego;
 - naciekanie struktur klatki piersiowej lub jamy brzusznej.
 
+#### 3.3.1. 🧩 Grubość warstwy, odstęp rekonstrukcji i kompletność serii
+
+**Cel praktyczny:** po tym podrozdziale uczestnik samodzielnie odczytuje geometrię fikcyjnej serii tomografii komputerowej, rozróżnia nominalną grubość warstwy od położenia kolejnych przekrojów, oblicza nakładanie i luki na modelu papierowym oraz formułuje uczciwą notatkę o ograniczonej porównywalności. Czas: około 55–70 minut. Materiały: linijka, kartka w kratkę, ołówek, przygotowane niżej dane. Można wykonać wszystkie czynności bez obrazu, zapisując przedziały w tekście.
+
+**Bezpieczeństwo:** wszystkie przykłady zostały skonstruowane na potrzeby nauki. Nie odpowiadają rzeczywistym badaniom ani ustawieniom wymaganym w danej sytuacji medycznej. Nie obsługujemy tomografu, nie dobieramy parametrów ekspozycji i nie wykonujemy rekonstrukcji obrazów klinicznych. Nie proponujemy pacjentowi badania ani nie rozstrzygamy, czy widoczny obiekt jest zmianą patologiczną. Ocenę diagnostyczną, dobór protokołu, ochronę radiologiczną i decyzje o wykorzystaniu obrazów prowadzą uprawnieni specjaliści.
+
+##### A. Co oznacza grubość, a co odstęp?
+
+W obrazie TK nie obserwujemy bezpośrednio cienkiej matematycznej płaszczyzny o zerowej grubości. Otrzymujemy zrekonstruowaną informację reprezentującą określony obszar przestrzeni. Dwa parametry, które często pojawiają się w dokumentacji technicznej, odnoszą się do różnych aspektów tej przestrzeni.
+
+Nominalna grubość warstwy, oznaczona w tym rozdziale literą t, informuje o grubości przekroju w rekonstrukcji. Odstęp rekonstrukcji s określa odległość środków sąsiednich przekrojów. Oba parametry wyrażamy w milimetrach, ale równa jednostka nie oznacza równego znaczenia. W płaszczyźnie obrazu rozmiary elementów obrazu określa jeszcze odległość między środkami pikseli w dwóch kierunkach. Nie wolno utożsamiać jej z grubością warstwy lub odstępem w trzecim wymiarze.
+
+Dla uproszczonego papierowego modelu warstwy o środku z i grubości t przyjmujemy przedział od z−t/2 do z+t/2. Model prostokątny jest wyidealizowany: rzeczywisty profil odpowiedzi przekroju nie musi mieć ostrych granic, a efektywna rozdzielczość jest zależna od sposobu pozyskania i rekonstrukcji danych. Dlatego dalsze obliczenia są wyłącznie geometrią nominalnych przedziałów, nie pomiarami rozdzielczości aparatu.
+
+Jeżeli s jest mniejsze od t, warstwy pokrywają się w części przestrzeni. Jeżeli s jest równe t, modelowe granice sąsiednich warstw stykają się. Jeżeli s jest większe od t, między nominalnymi przedziałami istnieje luka. Możemy zapisać długość nakładania jako t−s, gdy t>s, i długość luki jako s−t, gdy s>t. Procent nakładania wymaga określenia podstawy: w tym rozdziale odnosi się do t, a więc 100% × (t−s)/t. Nie jest to procent dawki ani przyrost dokładności diagnostycznej.
+
+W DICOM informacje te występują w odrębnych atrybutach. W module Image Plane wartość Slice Thickness (0018,0050) oznacza nominalną grubość warstwy; informację o odstępie sąsiednich warstw może zawierać Spacing Between Slices (0018,0088). Dokumentacja standardu uwzględnia różne typy obiektów obrazowych, w tym takie, w których nie wszystkie pola muszą być uzupełnione. Potwierdzeniem geometrii są także dane o położeniu i orientacji obrazu (Image Position Patient oraz Image Orientation Patient). Identyczna nazwa serii, numer kolejny pliku albo tekst w oknie przeglądarki nie są wystarczającym substytutem tych danych.
+
+##### B. Dlaczego geometria ma znaczenie w endokrynologii?
+
+Rozważmy opis struktur położonych blisko siebie: obszar nadnercza otoczony tkanką tłuszczową, drobną strukturę w sąsiedztwie tarczycy lub zmianę wzdłuż tkanek miękkich szyi. Każda z nich może być odwzorowana w kilku nominalnie zachodzących na siebie przekrojach. Liczba przekrojów, w których widać obiekt, zależy zatem nie tylko od jego rozmiaru, lecz również od rozmieszczenia obrazów i profilu odpowiedzi warstwy.
+
+Z tego powodu stwierdzenie „widoczne na pięciu przekrojach” jest opisem obserwacji w konkretnej serii, a nie samodzielnym pomiarem długości albo ustaleniem liczby zmian. Jeżeli środkowa część struktury pojawia się w dwóch obrazach pokrywających się przestrzennie, nie są to dwa odrębne obiekty. Pięć kolejnych obrazów z jednej rekonstrukcji nie jest pięcioma niezależnymi badaniami i nie może stanowić pięciokrotnego potwierdzenia nieznanego stanu klinicznego.
+
+Równie istotny jest efekt objętości częściowej: obrazowany element może zawierać wkład sygnału z kilku różnych tkanek. W modelu cienka płytka o odmiennym sygnale i otaczający ją materiał zajmują część tego samego przekroju. Przy grubszej warstwie mała płytka może słabiej odróżniać się od otoczenia. Gęstsze rozmieszczenie środków przekrojów nie zmniejsza automatycznie fizycznej grubości każdej z nich. Poprawa próbkowania położeń i poprawa przestrzennej zdolności rozróżniania struktur to różne kwestie.
+
+Warto zauważyć również różnicę między rekonstrukcją i prezentacją. Dwa zestawy obrazów można utworzyć z tych samych zarejestrowanych danych, jeżeli ich jakość i dostępność na to pozwalają. W takim wypadku różna liczba obrazów nie musi oznaczać kolejnej akwizycji promieniowania. Profil QIBA opracowany w ramach RSNA omawia wpływ odstępu i grubości rekonstrukcji na ocenę zmian objętości oraz wyjaśnia, że w odpowiednim wielorzędowym TK rekonstrukcje nakładające się mogą powstać z tych samych danych. Nie jest to jednak dowód, że w dowolnym raporcie dwa zestawy rzeczywiście pochodzą z jednego naświetlania. Trzeba ustalić pochodzenie zestawów, a nie domyślać się go z liczby plików.
+
+##### C. 🗺️ Diagram decyzyjny odczytu dokumentacji
+
+```mermaid
+flowchart TD
+A["Zidentyfikuj serię i akwizycję"] --> B["Grubość t: zakres warstwy"]
+A --> C["Odstęp s: odległość środków"]
+C --> D{"Porównaj s z t"}
+B --> D
+D -->|"s mniejsze t"| E["Nakładanie nominalne"]
+D -->|"s równe t"| F["Warstwy stykają się"]
+D -->|"s większe t"| G["Nominalna luka"]
+E --> H["Oceń kompletność, rozdzielczość i pochodzenie"]
+F --> H
+G --> H
+H --> I["Opis ograniczeń bez rozpoznania"]
+```
+
+**Tekst alternatywny:** sprawdź, do której serii i akwizycji należą obrazy. Rozdziel t, czyli nominalną grubość przekroju, od s, czyli odstępu środków. Jeżeli s<t, nominalne warstwy częściowo się pokrywają. Gdy s=t, stykają się. Jeśli s>t, w modelu pozostaje luka. W każdym przypadku ustal kompletność udostępnionego zestawu, jego pochodzenie i ograniczenia rozdzielczości. Nie przekształcaj tej informacji organizacyjno-technicznej w rozpoznanie.
+
+##### D. 🧮 Przykład rozwiązany: trzy serie, jedna papierowa bryła
+
+Na kartce narysuj oś z w milimetrach, z kreskami od −4 do 12. Załóżmy, że jedna fikcyjna akwizycja została opisana trzema modelowymi zestawami. Informacja o wspólnej akwizycji jest podana w treści ćwiczenia, nie wynika z podobieństwa numerów.
+
+| Zestaw | Grubość t | Środki przekrojów | Odstęp s |
+|---|---:|---|---:|
+| A | 4 mm | 0, 4, 8 mm | 4 mm |
+| B | 4 mm | 0, 2, 4, 6, 8 mm | 2 mm |
+| C | 2 mm | 0, 4, 8 mm | 4 mm |
+
+Krok 1. Dla A każdy przedział ma długość 4 mm. Pierwsza warstwa reprezentuje od −2 do 2, następna od 2 do 6, ostatnia od 6 do 10. Ich granice stykają się. Suma długości i długość nominalnej unii przedziałów wynoszą 12 mm. Ta równość zachodzi tutaj dlatego, że nie ma nakładania.
+
+Krok 2. B ma taką samą grubość warstw. Przedziały to od −2 do 2, od 0 do 4, od 2 do 6, od 4 do 8 oraz od 6 do 10. Nominalne pokrycie każdej pary sąsiednich warstw wynosi 2 mm, czyli 50% grubości. Pomimo pięciu przekrojów zamiast trzech długość nominalnej unii nadal wynosi 12 mm. Mechaniczne przemnożenie pięciu obrazów przez grubość 4 mm daje 20 mm, ale liczy wspólne części przestrzeni wielokrotnie. Nie jest to wymiar objęty unikalnym pokryciem.
+
+Krok 3. Dla C przedziały wynoszą od −1 do 1, od 3 do 5 i od 7 do 9. Nominalne luki mają po 2 mm: pierwsza pomiędzy 1 i 3, druga pomiędzy 5 i 7. Łączna długość unii to 6 mm, długość od pierwszej do ostatniej granicy 10 mm. Obie liczby są poprawne, ale odpowiadają różnym pytaniom.
+
+Krok 4. Umieść papierową kropkę na osi z=2,5 mm. W modelu znajduje się ona w przedziale drugiego przekroju A oraz dwóch przekrojów B (środki 2 i 4); nie leży w żadnym z nominalnych przedziałów C. Nie oznacza to, że w rzeczywistym obrazie sygnał wyglądałby dokładnie w ten sposób. Model mówi jedynie, które nominalne zakresy obejmują geometryczny punkt.
+
+Krok 5. Zapisz: „A i B obejmują tę samą długość nominalną, B gęściej próbkuje oś i częściowo powtarza zakres sąsiednich przekrojów. C zawiera nominalne luki. Żadna z tych obserwacji nie określa rozpoznania ani fizycznej rozdzielczości aparatu”. Dzięki temu notatka nie myli liczby plików z liczbą nowych informacji niezależnych.
+
+##### E. 📄 Warsztat czytania fikcyjnego raportu
+
+W pracowni dydaktycznej przekazano dwa symulowane opisy, bez rzeczywistych nagrań. Zestaw D liczy 41 przekrojów o grubości nominalnej 3 mm i odstępie środków 1 mm. Zestaw E ma 21 przekrojów o grubości nominalnej 3 mm i odstępie 2 mm. W obu kartach zaznaczono pierwszy środek na 0 mm. Nie podano orientacji, tożsamości obiektu ani informacji, czy zestawy powstały z tej samej akwizycji.
+
+Najpierw oblicz zakres środka od pierwszego do ostatniego. D: (41−1)×1=40 mm; E: (21−1)×2=40 mm. Po dodaniu nominalnej grubości zakres od skrajnej granicy pierwszego do skrajnej granicy ostatniego przekroju wynosi w uproszczeniu 43 mm. W D nakładanie sąsiednich przedziałów wynosi 2 mm, w E 1 mm. Nie sumujemy tych nakładań automatycznie w celu wyliczenia liczby niezależnych pomiarów, ponieważ pojedynczy obszar może należeć do więcej niż dwóch przekrojów.
+
+Czy D i E są porównywalne? Zgodność zakresów liczbowych w przyjętym układzie współrzędnych nie dowodzi zgodnego położenia anatomicznego i orientacji. Jeżeli pozostałych danych nie przekazano, można porównać jedynie opisane parametry geometryczne. Wniosek o zmianie struktury nie jest uzasadniony. Dodatkowo sam fakt, że D zawiera prawie dwukrotnie więcej obrazów, nie pozwala obliczyć wielkości ekspozycji.
+
+Dobra notatka do zespołu zawiera trzy osobne informacje: obserwację, ograniczenie, informację potrzebną do dalszej oceny. Przykład: „D i E mają tę samą nominalną grubość 3 mm, różny odstęp środków i jednakowy zakres środków 40 mm w deklarowanym modelu. Nie przedstawiono geometrii orientacji ani potwierdzenia wspólnej akwizycji. Nie można ustalić równoważności anatomicznej zestawów ani wnioskować o zmianie obiektu na podstawie tych kart”. Taki zapis jest ćwiczeniem komunikacji, nie zaleceniem wykonania dodatkowego badania.
+
+##### F. 📝 Ćwiczenia samodzielne
+
+1. **Granice.** W zestawie F grubość wynosi 6 mm, środki leżą na 0, 3 i 6 mm. Wyznacz trzy przedziały, długość nakładania sąsiednich warstw, procent nakładania względem t oraz długość nominalnej unii.
+2. **Luki.** W G grubość wynosi 2 mm, środki 1, 5 i 9 mm. Oblicz długość każdej luki, zakres od pierwszej do ostatniej granicy i sumę długości trzech przedziałów. Podaj, czy punkt z=4 mm należy do którejś nominalnej warstwy. Wyjaśnij różnicę między brakiem pokrycia nominalnego a ustaleniem nieobecności struktury na rzeczywistym badaniu.
+3. **Niepełna seria.** Karta H podaje grubość 4 mm i deklarowane s=2 mm; udostępniono jedynie położenia środków 0, 2, 8 i 10 mm. Napisz, czy wszystkie odstępy w udostępnionych obrazach są równe 2 mm. Wyjaśnij, dlaczego nie wolno stwierdzić, że pierwotna akwizycja nie objęła obszaru między 2 a 8 mm.
+4. **Komunikacja.** Dwa opisy dotyczą hipotetycznej struktury X; w pierwszym widoczna na trzech, w drugim na sześciu przekrojach. Grubości warstw są takie same, odstępy oraz orientacje nie zostały podane. Zapisz maksymalnie trzy zdania o granicach porównania. Nie interpretuj liczby sześciu jako dwukrotnego wzrostu.
+
+##### G. ✅ Klucz odpowiedzi i uzasadnienie
+
+F: przedziały od −3 do 3, od 0 do 6, od 3 do 9 mm; nakładanie 6−3=3 mm, czyli 50%. Unia od −3 do 9 ma długość 12 mm, nie 18 mm wynikających z sumowania grubości. Trzecia warstwa pokrywa inną część osi, nie wyłącznie powtórzenie pierwszej. Model pokazuje wzrost liczby położeń rekonstrukcji przy utrzymaniu stałej grubości.
+
+G: przedziały od 0 do 2, od 4 do 6 oraz od 8 do 10 mm; każda luka ma długość 2 mm. Skrajny zakres wynosi 10 mm, unia przedziałów 6 mm. Punkt z=4 jest na nominalnej granicy drugiego przedziału. W rzeczywistej fizyce granica nie jest idealnie ostra. Nieobecności struktury w luce nie można ustalić z samej geometrii udostępnionych obrazów.
+
+H: obserwowane odstępy środków wynoszą 2, 6, 2 mm. Środki 4 i 6 mm nie znajdują się w udostępnionej liście, ale nie wiadomo, czy obrazy istniały w pełnej serii, nie zostały wyeksportowane lub czy deklaracja opisuje inny zestaw. Wniosek powinien dotyczyć dostępnych danych, a nie z góry przesądzać o pierwotnym skanowaniu. To różnica między niekompletnym eksportem a brakiem akwizycji.
+
+Komunikat: „W dwóch opisach podano różną liczbę obrazów z widoczną strukturą X. Brak informacji o odstępie i orientacji uniemożliwia uznanie tej liczby za porównywalny wymiar. Na tej podstawie nie ustalono zmiany rozmiaru X.” Nie trzeba proponować nowej ekspozycji ani stawiać rozpoznania.
+
+| Kryterium | Punkty |
+|---|---:|
+| F: poprawne granice, nakładanie, unia i mianownik procentu | 0–2 |
+| G: poprawne obliczenia oraz rozpoznanie granicy punktu | 0–2 |
+| H: nierówne odstępy i oddzielenie braku eksportu od braku akwizycji | 0–2 |
+| Komunikat: właściwy zakres twierdzenia, bez diagnozy i zalecenia | 0–2 |
+
+Za każde kryterium przyznaj 2 punkty za komplet, 1 za częściowo poprawne rozwiązanie z zachowaną granicą interpretacji, 0 za brak albo zasadniczy błąd. Wynik 7–8: cel dydaktyczny opanowany; 5–6: omów i popraw wskazaną część; niższy: przećwicz jeszcze raz model przed następnym rozdziałem. To rubryka podrozdziału, nie zmiana ustawień oceniania w Moodle.
+
+##### H. 📚 Słownik, podsumowanie i dalsza lektura
+
+**Nominalna grubość warstwy** — opisywany zakres przekroju w kierunku prostopadłym do płaszczyzny. **Odstęp rekonstrukcji** — odległość środków kolejnych obrazów. **Nakładanie** — wspólny fragment nominalnych zakresów. **Luka nominalna** — odstęp pomiędzy nominalnymi granicami przedziałów. **Unia** — łączny zakres przestrzeni bez wielokrotnego sumowania wspólnych części. **Efekt objętości częściowej** — wkład różnych struktur do jednego elementu obrazu. **Akwizycja** — zebranie danych, z których mogą powstać zestawy rekonstrukcji. **Rekonstrukcja** — wytworzenie obrazów z dostępnych danych. **Eksport** — przekazanie obrazów, niekoniecznie całego pierwotnego zestawu.
+
+Zachowaj trzy reguły: ta sama jednostka nie oznacza tego samego parametru; większa liczba obrazów nie dowodzi większego unikalnego zakresu; brak przekroju w udostępnionym zestawie nie rozstrzyga pokrycia akwizycyjnego. Rozumowanie dotyczy jakości i organizacji obrazu, a nie rozpoznania endokrynologicznego.
+
+**Źródła metodyczne:** [DICOM PS3.3 2026c, Image Plane Module](https://dicom.nema.org/medical/dicom/2026c/output/chtml/part03/sect_C.7.6.2.html), międzynarodowy standard, angielski, 2026; [DICOM Performed CT Reconstruction Module](https://dicom.nema.org/Medical/Dicom/current/output/chtml/part03/sect_C.34.12.html), odrębne atrybuty geometrii rekonstrukcji; [RSNA/QIBA CT Tumor Volume Change Profile](https://qibawiki.rsna.org/images/3/3c/QIBACTVol_TumorVolumeChange_2022Jul21.pdf), 2022, angielski, cel ilościowej porównywalności; [AAPM Medical Physics Practice Guideline 1.a](https://pmc.ncbi.nlm.nih.gov/articles/PMC5714562/), USA, 2013, angielski, odrębne cechy rekonstrukcji. Źródła służą wyłącznie uzasadnieniu pojęć technicznych; nie przenosimy ich szczegółowych ustawień na praktykę kliniczną.
+
+**Materiały edukacyjne regionalne i multimedialne:** [UMK, przedmiot Tomografia komputerowa](https://ects.umk.pl/pl/courses/view?prz_kod=1800-E3-Tk-n1%2FMb), polski sylabus, Katedra Radiologii i Diagnostyki Obrazowej, strona sygnalizuje, że przedmiot nie jest obecnie prowadzony; terminologia. [Uniwersytet Masaryka, Principles of CT and MR imaging](https://is.muni.cz/el/med/podzim2020/ZLZM0311p/um/Princip_CT_zobrazeni_zubari_cz.pdf#page=38), Czechy, prezentacja czeskojęzyczna z materiałów semestru 2020, termin rekonstrukční interval; stosować jedynie do pojęć, nie aktualnych ustawień. [Aerospace Center Hospital, CT影像质量控制标准](https://www.asch.net.cn/Html/News/Articles/2769.html), Chiny, materiał chińskojęzyczny, data publikacji niepotwierdzona; rozróżnia terminy 层厚 i 层间距. [EuroSafe Imaging i IAEA, Tips and Tricks in CT](https://www.eurosafeimaging.org/webinars/tips-tricks-in-ct), europejskie seminarium anglojęzyczne około 2017, kontekst jakości i ochrony radiologicznej; nie wykonywać przedstawianych działań. [IOMP, IAEA Human Health Campus — Tutorial Videos on Quality Control for CT](https://www.iomp.org/iaea-human-health-campus-tutorial-videos-on-quality-control-for-ct/), instytucjonalna informacja o serii edukacyjnej dla fizyków medycznych, około 2021, angielski; tylko kontekst kompetencji i identyfikacji jakości. Opisy i dostępne strony sprawdzono 25.12.2026; nagrań nie odtwarzano. Brak potwierdzonego odpowiedniego zasobu rosyjskojęzycznego i słowackiego w tym przebiegu, nie dopisano zgadywanych adresów. Nie kopiujemy slajdów, filmów i obrazów klinicznych.
+
+
 ### 3.4. Okna obrazowania
 
 Okno tkanek miękkich służy ocenie narządów, węzłów, guzów i naczyń. Okno płucne pomaga ocenić miąższ płuc, a okno kostne – kość, zwapnienia i przebudowę struktur kostnych. Jedna seria obrazów może być rekonstruowana w kilku oknach, bez konieczności ponownego napromieniania pacjenta.
