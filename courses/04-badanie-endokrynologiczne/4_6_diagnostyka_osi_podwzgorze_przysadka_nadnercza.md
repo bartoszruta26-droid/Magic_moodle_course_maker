@@ -740,6 +740,89 @@ Ostra choroba, operacja, sepsa, uraz i stres fizjologiczny zmieniają wydzielani
 
 W testach zależnych od rytmu dobowego należy ustalić rzeczywisty harmonogram snu. LNSC może być nieprzydatny, jeśli pora pobrania nie odpowiada biologicznej nocy. Kortyzol poranny również wymaga ostrożności.
 
+#### 20.5.1. 🕰️ Warsztat trzech osi czasu: pora zegarowa, czas od zdarzenia i nieznana faza biologiczna
+
+**Czas pracy: 105 minut.** Uczestnicy korzystają tylko z papierowych kart fikcyjnych zegarów oraz abstrakcyjnych sygnałów. Nie prowadzą obserwacji własnego snu, nie zmieniają rytmu dobowego, nie wykonują pomiarów hormonalnych ani czynności medycznych. Podane godziny i wartości są unikalne dla modelu dydaktycznego i nie stanowią instrukcji terminu pobrania próbki, doboru badania, progu laboratoryjnego lub rozpoznania. Przy rzeczywistym nagłym zagrożeniu zdrowotnym należy niezwłocznie wezwać właściwą pomoc, nie oczekując na uzupełnienie osi czasu.
+
+**Cele:** po zajęciach uczestnik odróżnia czas zegarowy od upływu czasu od określonego zdarzenia, poprawnie zapisuje przejście przez granicę daty, umie zaznaczyć nieznaną fazę biologiczną i nie utożsamia jej z godziną pobudki. Rozpoznaje, kiedy chronologia raportu różni się od chronologii obserwacji. Uzasadnia ograniczenia porównania oraz prowadzi neutralny przekaz o pracy zmianowej.
+
+##### 1. Teoria: godzina na zegarze nie rozstrzyga fazy biologicznej
+
+Fizjologia osi podwzgórze–przysadka–nadnercza obejmuje złożoną regulację czasową. Rytm okołodobowy, jego synchronizacja z otoczeniem, sen i zdarzenia dnia mogą wiązać się z obserwowanymi zmianami sygnałów biologicznych. Nie są to jednak pojęcia identyczne. Materiały amerykańskiego NIOSH [A] opisują wpływ pracy zmianowej na rozbieżność pomiędzy rozkładem snu i rytmem okołodobowym. Dlatego nie wolno zakładać, że nocna zmiana automatycznie odwróciła zegar biologiczny o dokładnie tyle godzin, o ile zmienił się harmonogram pracy. Osoba może znajdować się w sytuacji przejściowej, a rozbieżność pomiędzy snem i czynnikami środowiska nie pozwala obliczyć fazy z jednej prostej obserwacji.
+
+Wytyczne Endocrine Society z 2008 r. dotyczące diagnostyki zespołu Cushinga zwracają uwagę na ograniczenia stosowania niektórych badań zależnych od pory dnia u osób pracujących zmianowo lub o zmiennym rozkładzie snu [B]. Aktualizacja konsensusowa opublikowana w 2021 r. także uwzględnia ten kontekst [C]. Nie są to instrukcje samodzielnego wyznaczenia godziny badania. Uczestnik kursu powinien jedynie rozumieć, dlaczego przy porównaniu raportów ważne są pytanie kliniczne, metoda oraz odpowiednio opisany kontekst czasowy.
+
+Na potrzeby modelu rozróżniamy trzy osie. Czas zegarowy T jest oznaczony datą i godziną w umownej strefie, która nie zmienia się w zadaniu. Czas względny E określa liczbę godzin od wybranego zdarzenia odniesienia Z. W rzeczywistej dokumentacji takie zdarzenie powinno być jawnie zdefiniowane; w tym warsztacie Z to moment uruchomienia umownego teatralnego sygnału otwarcia. Trzecią osią jest faza B, której uczestnik nie może odczytać z karty. Symbol B reprezentuje niewidoczną fazę złożonego mechanizmu biologicznego tylko na zasadzie analogii. Nie modelujemy rzeczywistego rytmu hormonalnego ani jego parametrów. Nie wyznaczamy godziny realizacji żadnego badania.
+
+Dodatkowo odróżniamy czas powstania obserwacji T od czasu jej udostępnienia R. To, że raport pojawił się w określonym dniu lub o określonej godzinie, może wynikać z organizacji pracy i nie przenosi zdarzenia źródłowego na moment przekazania informacji. W dokumentacji można zachować obie daty i opisać źródło ich pochodzenia. Brak jednej godziny nie powinien być maskowany użyciem drugiej.
+
+##### 2. 📅 Rozwiązany przykład: ta sama pora, różny upływ czasu
+
+W fikcyjnym teatrze rejestruje się sygnał K o umownej wartości liczbowej, niezwiązanej z żadnym hormonem. Rozpatrujemy cztery karty tego samego rodzaju. Z jest czasem fikcyjnego sygnału otwarcia, T czasem obserwacji K, R czasem przekazania wpisu. Każdy symbol D oznacza kolejny dzień w kalendarzu szkoleniowym.
+
+| Karta | Z – zdarzenie odniesienia | T – obserwacja | R – przekazanie | K (jednostki szkoleniowe) |
+|---|---|---|---|---:|
+| A | D1 06:00 | D1 08:00 | D1 12:00 | 18 |
+| B | D1 02:00 | D1 08:00 | D1 10:00 | 24 |
+| C | D1 22:00 | D2 00:00 | D2 09:00 | 18 |
+| D | D1 21:00 | D2 03:00 | D2 10:00 | 24 |
+
+W A czas od Z do T wynosi 2 godziny, w B 6 godzin. Obie obserwacje miały miejsce o tej samej godzinie zegarowej, lecz E różni się o 4 godziny. Karta C wymaga uwzględnienia przejścia przez północ: od D1 22:00 do D2 00:00 są 2 godziny, nie ujemne 22 godziny. W D upłynęło 6 godzin. Zestawienie A z C daje zgodność E i różne pory zegarowe; podobnie B z D. Nie jest to dowód zgodności rzeczywistej fazy biologicznej, ponieważ model wcale jej nie określił. Wartości K zostały celowo dobrane przez autora dla ułatwienia rozpoznania struktury tabeli. Żadna z tych liczb nie ma znaczenia diagnostycznego.
+
+Gdyby ktoś zestawił wiersze A i B według pory zegarowej, otrzymałby różnicę K równą 6 jednostek. Gdyby zestawił A i C według wspólnego E, różnica wyniosłaby zero. Nie wolno na tej podstawie ogłaszać, że E powoduje zmianę K. Do ustalenia przyczynowości potrzebne byłyby inne dane, których nie ma w ćwiczeniu. Ponadto nie należy mylić równego odstępu od jednego zdarzenia z równoważnością wszystkich warunków.
+
+Obliczmy dodatkowo opóźnienie przekazu, czyli R–T. Wynosi ono 4 godziny w A, 2 w B, 9 w C i 7 w D. To cecha organizacji przepływu informacji, nie opóźnienie fizjologiczne ani czas odpowiedzi organizmu. Każdą wielkość należy nazywać zgodnie z jej definicją. Średnia tych opóźnień wynosi 5,5 godziny, ale nie jest średnią fazą, godziną pobudki ani średnim czasem od sygnału otwarcia.
+
+```mermaid
+flowchart TD
+    Z["Zdarzenie odniesienia Z"] --> E["E: upływ czasu do obserwacji"]
+    T["T: data i godzina obserwacji"] --> E
+    T --> L["Opóźnienie przekazu R minus T"]
+    R["R: data i godzina przekazu"] --> L
+    B["Faza biologiczna: nieznana"] --> O["Opis ograniczeń"]
+    E --> O
+    L --> O
+    T --> O
+```
+
+**Alternatywa tekstowa:** z dat Z i T obliczamy tylko czas od wybranego zdarzenia; z T i R obliczamy wyłącznie opóźnienie przekazu. Zegarowe oznaczenie obserwacji zachowujemy oddzielnie. Nieznana faza biologiczna pozostaje nieznana. Wszystkie elementy trafiają do opisu z ograniczeniami.
+
+##### 3. 📝 Praca samodzielna w parach
+
+**Zadanie 1.** Trzy karty fikcyjnego sygnału świetlnego teatru podają: P: Z=D3 18:00, T=D3 23:00, R=D4 02:00; Q: Z=D3 22:00, T=D4 03:00, R=D4 04:00; S: Z nieznane, T=D4 03:00, R=D4 09:00. Oblicz E i opóźnienie przekazu we wszystkich przypadkach, o ile jest to możliwe. Wskaż parę o takim samym E oraz parę o takiej samej godzinie T. Czy któryś wynik dowodzi zgodności fazy biologicznej?
+
+**Klucz:** P ma E=5 godzin oraz opóźnienie przekazu 3 godziny; Q ma E=5 godzin i opóźnienie 1 godzinę; S ma E nieustalone i opóźnienie 6 godzin. P i Q mają ten sam czas względny. Q i S mają wspólną datę i godzinę obserwacji. Nie można z tych danych rozstrzygnąć o fazie B. Nie należy podstawiać zera za nieznany czas Z.
+
+**Zadanie 2.** Prowadzący wydaje kartę korekty: w Q zapis Z miał dotyczyć D3 21:00, a nie 22:00. Wartości T i R pozostają niezmienione. Oblicz nowy E i opóźnienie przekazu. Napisz, czy zmienił się moment obserwacji. Jaką informację zachowasz o poprzedniej wersji?
+
+**Klucz:** E wynosi teraz 6 godzin zamiast 5; opóźnienie przekazu pozostaje jedną godziną. Nie ma zmiany momentu obserwacji T ani przekazu R. Należy odnotować korektę przypisania Z i zachować historię wersji, żeby nie uznać zmiany obliczenia za nowe zdarzenie w modelu. Po korekcie P i Q nie mają już identycznego E.
+
+**Zadanie 3.** Oceń trzy zdania przygotowane przez fikcyjnego redaktora: „Jeśli dwa wpisy powstały o tej samej porze, wszystkie warunki czasowe były jednakowe”; „Jeżeli upłynęło tyle samo od umownego zdarzenia, faza biologiczna musi być równa”; „Raport udostępniono rano, więc obserwacja odbyła się rano”. Dla każdego wskaż brakujące przesłanki i przygotuj bezpieczniejszy opis.
+
+**Klucz:** pierwsze określa tylko zgodność wybranej współrzędnej zegarowej; drugie wymagałoby niezależnej informacji o fazie oraz warunkach synchronizacji; trzecie wymaga sprawdzenia źródłowego czasu T. Powiedz odpowiednio: „Godzina zegarowa była wspólna; inne warunki pozostają nieustalone”; „Upłynął taki sam czas od zdefiniowanego zdarzenia, faza nieznana”; „Raport opublikowano rano, czas obserwacji wymaga weryfikacji”. Nie wyciągaj wniosków o zaburzeniu hormonalnym ani nie proponuj zmiany harmonogramu pracy.
+
+##### 4. Ocena i informacja zwrotna
+
+- 3 pkt: poprawne obliczenia z uwzględnieniem granicy daty.
+- 3 pkt: rozróżnienie czasu zegarowego, względnego i niewiadomej fazy.
+- 2 pkt: poprawne obliczenie opóźnienia przekazu i brak przypisania mu znaczenia fizjologicznego.
+- 2 pkt: poprawna obsługa korekty oraz zachowanie chronologii wpisu i zdarzenia.
+- 2 pkt: neutralny język, wskazanie ograniczeń porównania, brak aktualnych zaleceń klinicznych.
+
+Razem 12 punktów, lokalny próg zaliczenia 8 pkt. Nie jest to egzamin potwierdzający samodzielne uprawnienia. Błąd polegający na proponowaniu badania na podstawie fikcyjnego kalendarza musi zostać omówiony ponownie.
+
+##### 5. 🌍 Źródła i materiały medialne
+
+- [A] NIOSH/CDC, Circadian rhythms, szkolenie o pracy zmianowej, USA, angielski: https://www.cdc.gov/niosh/work-hour-training-for-nurses/longhours/mod2/13.html .
+- [B] Nieman i wsp. The Diagnosis of Cushing’s Syndrome, Endocrine Society, 2008, angielski: https://academic.oup.com/jcem/article/93/5/1526/2598096 . Źródło dotyczące ograniczeń interpretacji; nie przepisujemy zaleceń wykonawczych.
+- [C] Fleseriu i wsp. Consensus on Diagnosis and Management of Cushing’s Disease: A Guideline Update, 2021, angielski: https://pmc.ncbi.nlm.nih.gov/articles/PMC8743006/ .
+- [D] Polska, CIOP-PIB, „Praca zmianowa”, materiał instytucjonalny: https://m.ciop.pl/CIOPPortalWAR/appmanager/ciop/mobi?_nfpb=true&_pageLabel=P39200118761482245057910&html_klucz=300004753&html_klucz_spis=&html_tresc_id=300006150&html_tresc_root_id=300006150 . Kontekst organizacji pracy, bez indywidualnych zaleceń.
+- [E] Czechy, portal VÚBP, czeski, „Psychologické faktory”: https://zsbozp.vubp.cz/psychologicke-faktory-2 . Materiał o kontekście pracy zmianowej; nie rozstrzyga polskiego prawa pracy.
+- [F] NIH, wykład Phyllis Zee, „Dynamic Interplay of Circadian Rhythms and Sleep on Health”, opis instytucjonalny w języku angielskim: https://oir.nih.gov/wals/nih-directors-wednesday-afternoon-lecture-series-2023-2024/dynamic-interplay-circadian-rhythms-sleep-health .
+- [G] Oficjalny publiczny materiał NIH na YouTube dotyczący tego wykładu: https://www.youtube.com/watch?v=mGYHqEiywqY . Sprawdzone metadane; nie kopiowano ani nie odtwarzano nagrania, licencji nie potwierdzano.
+
+Dostęp zweryfikowano 25 grudnia 2026 r. W pracy domowej porównaj cel opisu NIOSH z celem konsensusu specjalistycznego. Zaznacz, że są to różne rodzaje materiałów; nie zastępuj jednego drugim. Własne ćwiczenie opracuj na nowych, całkowicie fikcyjnych kartach, bez informacji dotyczących realnych osób. Przed wykorzystaniem w dydaktyce klinicznej wymagana jest niezależna recenzja specjalisty.
+
 ## 21. Przypadki kliniczne
 
 ### Przypadek 1. Podejrzenie pierwotnej niewydolności
