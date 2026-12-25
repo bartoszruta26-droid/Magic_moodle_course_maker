@@ -608,6 +608,98 @@ W diagnostyce różnicowej mogą mieć znaczenie:
 
 Badania genetyczne powinny być zlecane i interpretowane z uwzględnieniem fenotypu, wywiadu rodzinnego, prawdopodobieństwa przedtestowego oraz konsekwencji wyniku dla pacjenta i krewnych. Wynik wariantu o niepewnym znaczeniu nie jest równoznaczny z rozpoznaniem dziedzicznej choroby.
 
+#### 1.7.13a. 🧬 Warsztat: penetracja zależna od wieku, ekspresywność i zakres obserwacji w zespołach dziedzicznych
+
+**Pytanie przewodnie:** czy dwie rodziny z odmienną liczbą zarejestrowanych cech chorobowych można bez dalszych informacji uznać za rodziny z różną penetracją? Czy genetyczna predyspozycja przesądza, jakie objawy wystąpią u każdej osoby?
+
+**Cele:** uczestnik odróżni penetrację od ekspresywności oraz od prawdopodobieństwa przekazania wariantu; wyjaśni wpływ wieku, zakresu obserwacji i sposobu rekrutacji na tabelę wyników; rozpozna, że stwierdzenie cechy podczas kontroli nie musi oznaczać jej biologicznego początku w tym dniu. Będzie potrafił wyznaczyć prosty odsetek przy jawnym mianowniku i przedstawić ostrożne ograniczenie wniosku.
+
+**Organizacja i bezpieczeństwo:** 60 minut analizy całkowicie fikcyjnych papierowych kart. Nie zbieramy wywiadów rodzinnych uczestników, nie pozyskujemy ich wyników genetycznych, nie prosimy o identyfikację krewnych ani nie proponujemy badań lub decyzji prokreacyjnych. Żadna liczba przedstawiona poniżej nie oznacza rzeczywistej penetracji MEN1 lub MEN2, wieku rozpoczęcia nadzoru, progu rozpoznania ani prognozy. Litery symbolizują wariant i cechy abstrakcyjnego modelu. Rzeczywista ocena genetyczna i jej możliwe konsekwencje pozostają w kompetencji odpowiedniego zespołu.
+
+##### 📚 Genetyka kliniczna: trzy pytania, których nie wolno utożsamiać
+
+MEN1, czyli zespół mnogiej gruczolakowatości wewnątrzwydzielniczej typu 1, jest przykładem dziedzicznej predyspozycji do występowania zmian w różnych tkankach endokrynnych. Może dotyczyć między innymi przytarczyc, przysadki oraz układu neuroendokrynnego trzustki i dwunastnicy. Nie każda osoba związana z tą samą predyspozycją ma w tym samym czasie jednakowy zestaw manifestacji. Z tego względu w badaniach nad zespołami dziedzicznymi ważne jest nie tylko stwierdzenie określonej cechy, lecz również jasne zdefiniowanie, kogo obserwowano, jaki wynik uznano za manifestację i jak długo trwała ta obserwacja.
+
+**Penetracja (penetrance)** oznacza prawdopodobieństwo wystąpienia określonej cechy u osoby z danym uwarunkowaniem genetycznym, w zdefiniowanym kontekście i często do określonego wieku. Jeżeli w badaniu interesuje nas jedna manifestacja, nie można zastąpić jej szeroką kategorią „jakikolwiek objaw zespołu”. To różne zdarzenia. Wartość zależna od wieku nie jest tożsama z odsetkiem osób mających aktualnie dany objaw podczas jednej wizyty. Badanie przekrojowe pokazuje stan określonej grupy w chwili obserwacji, a do oceny występowania cech z upływem wieku mogą być potrzebne dane podłużne i odpowiednie metody statystyczne uwzględniające braki obserwacji.
+
+**Ekspresywność (expressivity)** dotyczy sposobu, w jaki cecha się manifestuje. Może obejmować zakres zajętych narządów, stopień nasilenia, liczbę manifestacji albo charakter objawów. Dwie osoby z obecnością tej samej cechy mogą różnić się pozostałymi właściwościami fenotypu. Nie da się odpowiedzieć na pytanie o ekspresywność wyłącznie na podstawie odsetka osób, u których cecha wystąpiła. Na przykład w papierowym modelu cztery osoby mają po jednej zarejestrowanej manifestacji w pierwszej grupie, a cztery osoby w drugiej grupie mają różne zestawy po jednej, dwóch albo trzech manifestacjach. Gdy grupy mają identyczne mianowniki, odsetek osób z przynajmniej jedną manifestacją jest równy, natomiast sposób manifestacji jest odmienny.
+
+**Przekazanie wariantu** to jeszcze inne zagadnienie. W uproszczonym modelu dziedziczenia autosomalnego dominującego, gdy jeden rodzic posiada jedną kopię określonego wariantu, a drugi go nie posiada, prawdopodobieństwo przekazania tej kopii w danym zdarzeniu dziedziczenia wynosi jedną drugą. Nie jest ono równoznaczne z prawdopodobieństwem pojawienia się określonej cechy do danego wieku u osoby z tym wariantem. Nie wynika z tego również, że w rzeczywistej rodzinie z czworgiem dzieci dokładnie dwoje będzie miało wariant. Ten prosty model nie opisuje indywidualnej sytuacji rodziny, innych możliwych uwarunkowań, niepewności laboratoryjnej ani decyzji dotyczących genetyki rozrodu.
+
+Międzynarodowe rekomendacje Brandi i współautorów z 2025 roku oraz konsensus AACE z 2025 r. podkreślają specjalistyczny i wielodyscyplinarny charakter oceny MEN1. Wieloośrodkowe badanie Machens i współautorów (2007) analizowało penetrację zależną od wieku, natomiast badanie holenderskiej grupy MEN1 z 2016 roku analizowało różne fenotypy w podgrupach. Nie przenosimy wartości liczbowych z tych publikacji do fikcyjnej rodziny. Uczymy się przede wszystkim, że wyniki zależą od definicji, składu grupy i zakresu danych.
+
+##### 🔎 Zakres cechy i zegar obserwacji
+
+| Rodzaj pytania | Co powinno być jawne | Czego nie rozstrzyga |
+|---|---|---|
+| Czy wystąpiła cecha X? | Jednoznaczna definicja X | Czy wystąpiła każda inna cecha |
+| Czy cecha X wystąpiła do horyzontu H? | Zakres wieku lub czasu, status obserwacji | Dokładny początek biologiczny, jeśli nie był obserwowany |
+| Ile rodzajów cech odnotowano u danej karty? | Katalog cech i metoda liczenia | Jaką penetrację ma każda z cech w całej populacji |
+| Czy wariant został przekazany? | Dane i definicja wariantu | Jak wyglądałby przebieg kliniczny u osoby |
+
+Cenzurowanie w analizach czasu oznacza, w ogólnym sensie, że dokładny czas zdarzenia nie jest znany w dostępnej obserwacji. Jeżeli ostatnia obserwacja bez odnotowanej cechy kończy się przed ustalonym horyzontem, nie wiemy, czy cecha wystąpiła po tym dniu. Nie wolno uznać, że nie wystąpi już nigdy. Dwie daty, między którymi po raz pierwszy udokumentowano cechę, także nie muszą wyznaczać dokładnego momentu jej biologicznego początku; mogą jedynie określać przedział ujawnienia w dokumentacji. Badania holenderskiej grupy MEN1 wykorzystywały między innymi metody uwzględniające przedziałową niepewność czasu wystąpienia, co jest ważnym przykładem roli metodologii. Żadnej z tych metod nie zastąpi prosty podział liczby objawów przez liczbę członków rodziny.
+
+##### ✏️ Przykład rozwiązany: ten sam wariant i różna obserwacja
+
+Papierowa kohorta ma 10 kart, wszystkie posiadają umowne oznaczenie wariantu V. Horyzont H to chwila 5 w abstrakcyjnym modelu, nie wiek kliniczny. Obserwacja dotyczy cechy X.
+
+| Karty | Status cechy X do H | Liczba |
+|---|---|---:|
+| A1–A4 | Cecha udokumentowana do H | 4 |
+| A5–A7 | Potwierdzony brak cechy w ramach modelu do H | 3 |
+| A8–A10 | Dokumentacja kończy się wcześniej, status do H nieustalony | 3 |
+
+Odsetek kart z potwierdzoną cechą w całej grupie wynosi 4/10, czyli 40%. Odsetek wśród kart o ustalonym statusie wynosi 4/7, około 57,1%. Nie są to dwa pomiary tej samej wielkości z odmienną dokładnością, lecz dwa różne zestawienia z innymi mianownikami. Drugi może podlegać selekcji, jeżeli status jest rozstrzygnięty częściej u osób z cechą. Logicznym zakresem możliwej częstości do H, bez założeń o nieustalonych kartach, jest 40–70%: dolna granica zakłada, że w żadnej z trzech nieustalonych kart nie było cechy, a górna, że była we wszystkich. To zakres możliwości w wymyślonej grupie, nie przedział ufności ani formalne oszacowanie penetracji w populacji.
+
+W drugim układzie papierowym każda z dwóch grup liczy sześć kart i ma kompletny status do H. W grupie B trzy karty posiadają tylko cechę X, a trzy nie mają żadnej cechy. W grupie C jedna karta ma X, druga X i Y, trzecia X, Y i Z, a trzy pozostałe nie mają żadnej cechy. W obu grupach odsetek kart z X wynosi 3/6, czyli 50%. Odsetek kart z co najmniej jedną cechą również wynosi 50%. Ale liczba odnotowanych rodzajów manifestacji sumarycznie wynosi trzy w B i sześć w C. To przykład odmiennej ekspresywności w tej umownej klasyfikacji, mimo jednakowego odsetka X. Nie można z różnicy tych sum wyciągnąć wniosku o ciężkości choroby, ponieważ nie mamy skali nasilenia ani informacji o znaczeniu cech.
+
+##### 🧩 Jak sposób znalezienia grupy wpływa na odsetek?
+
+W papierowym rejestrze K osiem spośród dziesięciu kart pochodzi z hipotetycznego naboru osób, u których wcześniej odnotowano cechę X. W rejestrze L karty wybrano wyłącznie według oznaczenia V, niezależnie od znanej obecności cechy, a X stwierdzono w czterech z dziesięciu kart. Oba rejestry zawierają wyłącznie karty z V, lecz mają różny mechanizm znalezienia kart. Odsetki 80% i 40% nie są dowodem, że istnieją dwie biologicznie odrębne grupy. Pierwszy rejestr był wzbogacony o osoby z cechą z powodu kryterium naboru. Taki problem może występować wtedy, gdy przypadki pochodzą z ośrodków specjalistycznych lub gdy osoby z objawami są identyfikowane wcześniej niż osoby bez objawów.
+
+Należy rozdzielić także wiek wykrycia i biologiczny początek. Jeżeli starsza fikcyjna grupa otrzymała pierwszą kartę potwierdzającą X w wieku umownym 9, a młodsza grupa w wieku umownym 5, ale młodsza była obserwowana wcześniej i częściej, nie można samodzielnie stwierdzić biologicznego przyspieszenia manifestacji. Zachowanie metadanych o sposobie i czasie wykrywania jest kluczowe dla interpretacji. Praca holenderska z 2020 r. analizująca możliwą antycypację genetyczną sama zwraca uwagę na ograniczenia związanego z takim pytaniem ryzyka błędu. Nie używamy jej do przewidywania przebiegu u krewnych.
+
+##### 🗺️ Diagram analizy papierowych kart
+
+```mermaid
+flowchart TD
+ A["Fikcyjne karty z oznaczeniem wariantu"] --> B["Zdefiniuj cechę i horyzont wieku"]
+ B --> C{"Status cechy do horyzontu znany?"}
+ C -->|Tak| D["Rozdziel cechę obecną i potwierdzony brak"]
+ C -->|Nie| E["Status nieustalony; nie klasyfikuj jako brak"]
+ D --> F["Podaj mianownik i zakres opisu"]
+ E --> F
+ F --> G["Ekspresywność opisuj osobno; bez prognozy indywidualnej"]
+```
+
+Alternatywa tekstowa: wybieramy karty z danym umownym oznaczeniem wariantu, definiujemy cechę oraz horyzont wieku. Ustalamy, czy znamy status cechy do ustalonego horyzontu. Gdy znamy, osobno zapisujemy obecność i potwierdzony brak. Gdy nie znamy, status pozostaje nieustalony. Podajemy mianownik i ograniczenia, a sposób manifestacji opisujemy oddzielnie. Nie formułujemy indywidualnej prognozy.
+
+##### 📝 Ćwiczenia
+
+1. **Dwa mianowniki.** Spośród 12 kart z V pięć ma udokumentowane X do chwili H, cztery potwierdzony brak, trzy status nieznany. Podaj odsetek potwierdzony w całej grupie, odsetek wśród rozstrzygniętych oraz logiczny zakres możliwości.
+2. **Ekspresywność.** Dwie grupy mają po osiem kart i po cztery karty z X. W pierwszej żadna karta z X nie ma Y, w drugiej trzy karty z X mają także Y. Oblicz odsetek X i opisz, czym różnią się grupy bez przypisywania nasilenia.
+3. **Zegar obserwacji.** W karcie Q ostatnia obserwacja bez cechy przypada na chwilę 3, a pierwsza z cechą na chwilę 6. Czy biologiczny początek jest ustalony dokładnie? Jak opisać ten zapis?
+4. **Rekrutacja.** Grupa S została utworzona na podstawie zgłoszeń osób z objawami, grupa T na podstawie wspólnego oznaczenia wariantu. W S cecha X wystąpiła u większego odsetka. Wymień dwa powody, dla których nie można uznać tego wyniku za dowód odmiennego mechanizmu genetycznego.
+5. **Korekta komunikatu.** Zmień zdanie „skoro wariant jest dziedziczony z prawdopodobieństwem połowy, każda druga osoba na pewno zachoruje przed H” na neutralny opis, oddzielający przekazanie wariantu od wystąpienia cechy.
+
+##### ✅ Klucz i rubryka
+
+1. Odsetek potwierdzony = 5/12, około 41,7%. Wśród rozstrzygniętych = 5/9, około 55,6%. Logiczny zakres dla całości = od 5/12 do 8/12 (około 41,7–66,7%). Nie jest to formalne oszacowanie ryzyka ani przedział ufności.
+2. Odsetek X w obu grupach = 4/8 = 50%. Inne jest współwystępowanie Y z X, więc opisany profil cech się różni. Brak danych o nasileniu.
+3. W modelu wiadomo, że Q nie miała odnotowanej cechy w chwili 3, a w chwili 6 cechę potwierdzono. Nie ustalono dokładnego początku biologicznego. W dokumentacji należy zachować obie daty i zakres niepewności.
+4. Odmienny sposób rekrutacji, możliwy inny wiek, różny zakres/regularność obserwacji lub niejednolita definicja cechy. Podanie dwóch uzasadnionych ograniczeń jest wystarczające.
+5. „Prawdopodobieństwo przekazania określonego wariantu w uproszczonym modelu dziedziczenia nie jest prawdopodobieństwem wystąpienia określonej cechy do horyzontu H. To wymaga odrębnych danych, a wynik grupowy nie przesądza przebiegu jednej osoby”.
+
+**Rubryka 10 punktów:** po dwa punkty za pięć zadań, jeden za rachunek lub poprawną klasyfikację, drugi za uzasadnienie i ujawnienie ograniczeń. Odpowiedź formułująca rozpoznanie, prognozę dla realnej rodziny lub zalecenie samodzielnego badania wymaga poprawy niezależnie od punktacji. Prywatność rodzin to element kompetencji: ćwiczenia nie wymagają osobistych danych. Dopuszczamy równoważne odpowiedzi bez rysunku i bez kolorów.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+**Zawodowe i naukowe:** [Brandi i wsp., 2025, recommendations and guidelines for best practice](https://pubmed.ncbi.nlm.nih.gov/40523372/), międzynarodowy konsensus, angielski; [AACE Consensus Statement, 2025](https://pubmed.ncbi.nlm.nih.gov/40232217/), angielski; [Machens i wsp., 2007, zależność penetracji od wieku](https://pubmed.ncbi.nlm.nih.gov/17590169/), badanie wieloośrodkowe z Niemiec; [Dutch MEN1 cohort, 2016](https://pubmed.ncbi.nlm.nih.gov/27842554/) oraz [badanie możliwej antycypacji, 2020](https://pubmed.ncbi.nlm.nih.gov/32396602/), angielski. [NHS Genomics Education Programme, MEN1](https://www.genomicseducation.hee.nhs.uk/genotes/knowledge-hub/multiple-endocrine-neoplasia-type-1/) oraz [eviQ, Australia](https://www.eviq.org.au/cancer-genetics/referral-guidelines/1145-endocrine-neoplasia-referring-to-genetics), angielski, służą wyłącznie porównaniu języka komunikacji genetycznej i granic kompetencji.
+
+**Media:** [Osmosis from Elsevier, Multiple endocrine neoplasia](https://www.youtube.com/watch?v=inzv8Qt39rA), anglojęzyczny materiał indeksowany jako publikacja z 2022 r., porządkuje nazwy zespołów; [AMEND Webcast – Parathyroid Surgery](https://www.youtube.com/watch?v=Mk0YlqoneyA), angielski, indeksowany jako materiał z 2025 r., rozmowa z chirurgiem Shad Khan z Oxford University Hospital o MEN1, w tym zróżnicowaniu objawów. Filmów nie odtworzono, sprawdzono indeksowane opisy i adresy 25.12.2026. Nie stosujemy przedstawianych tam decyzji terapeutycznych. Nie znaleziono w tym przebiegu dostatecznie sprawdzonych materiałów społecznościowych polsko-, czesko-, słowacko-, rosyjsko- ani chińskojęzycznych o penetracji MEN1, dlatego pominięto je.
+
+**Wniosek:** prawdopodobieństwo przekazania wariantu, penetracja określonej cechy do danego wieku i zakres manifestacji są trzema odrębnymi pytaniami. Rzetelny opis zachowuje mianownik, horyzont, definicję oraz brakujące informacje, bez wartościowania osoby lub rodziny.
+
 ## 1.7.14. Zestawienie najważniejszych wzorców klinicznych
 
 | Objaw lub wzorzec | Możliwe kierunki diagnostyczne | Przykładowe badania dobierane przez lekarza |
