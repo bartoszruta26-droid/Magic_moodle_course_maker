@@ -227,6 +227,89 @@ W prawidłowym rytmie dobowym stężenie kortyzolu w późnych godzinach wieczor
 
 LNSC może być trudny do interpretacji u osób pracujących zmianowo, z nieregularnym snem, ciężką chorobą, silnym stresem, krwawieniem z jamy ustnej lub podejrzeniem cyklicznego Cushinga. Wynik graniczny wymaga oceny warunków pobrania i metody.
 
+#### 6.3.1. 🧪 Kortyzol i kortyzon w ślinie: metabolizm miejscowy, iloraz i jakość próbki
+
+**Cel:** rozróżnić pomiar dwóch steroidów od rozpoznania mechanizmu ich zmian. Na zakończenie uczestnik rozumie działanie 11β-HSD2, odróżnia interferencję analityczną od zmiany biologicznej, oblicza iloraz dwóch oznaczonych wielkości w zgodnych jednostkach, dokumentuje wynik nieoznaczalny ilościowo i potrafi wskazać, czego na podstawie pojedynczego raportu nie wolno wnioskować.
+
+**Zakres bezpieczeństwa:** wszystkie poniższe karty, liczby i opisy są fikcyjne. Praca odbywa się na papierze lub arkuszu. Nie pobieramy śliny ani krwi, nie manipulujemy próbkami, nie podajemy hydrokortyzonu, lukrecji ani innych substancji, nie zmieniamy leczenia i nie sprawdzamy na sobie rytmu wydzielania hormonów. Nie ustalamy rozpoznania ani wskazań do rzeczywistych badań. Wartości ćwiczeniowe nie są przedziałami referencyjnymi ani progami klinicznymi.
+
+**Co dokładnie mierzymy?** Kortyzol, nazywany również hydrokortyzonem, jest aktywnym glikokortykosteroidem. W odniesieniu do tego rozdziału przyjmujemy skrót F (cortisol), a dla kortyzonu skrót E (cortisone). Nie są to dwa określenia tej samej substancji. W osoczu część kortyzolu jest związana z białkami, szczególnie CBG i albuminą, a część pozostaje niezwiązana. Pomiar śliny dostarcza informacji związanej z frakcją wolną, lecz nie należy traktować śliny jako identycznej, rozcieńczonej kopii surowicy. Tkanki jamy ustnej i gruczołów ślinowych przekształcają związki, które docierają do nich z krążenia.
+
+Enzym dehydrogenaza 11β-hydroksysteroidowa typu 2 (11β-HSD2) utlenia kortyzol do kortyzonu. Kortyzon ma znacznie słabsze bezpośrednie działanie na receptor glikokortykosteroidowy; w innych tkankach może zostać przekształcony z powrotem do kortyzolu, zwłaszcza przez 11β-HSD1. W prawidłowych warunkach stężenie E w ślinie często przewyższa F. Zjawisko ma uzasadnienie fizjologiczne, nie wynika z błędu nazwy w raporcie. W części podręczników oznaczenia literowe bywają różne, dlatego przed użyciem wzoru należy przeczytać pełną nazwę analitu.
+
+W badaniach nad jednoczesnym oznaczaniem steroidów metodą chromatografii cieczowej i tandemowej spektrometrii mas (LC-MS/MS) wykazano związek między miejscowym metabolizmem i relacją F do E oraz nieliniowość tej relacji. Obserwacja nie pozwala obliczyć aktywności enzymu z pojedynczego ilorazu. Na stężenia wpływają bowiem dostępność substratu, przepływ, zmiany rytmu i zakłócenia próbki. Badania te pokazują, dlaczego rozdzielne rejestrowanie obu cząsteczek jest wartościowe. Nie dostarczają uniwersalnego wzoru na czynność nadnerczy [1, 2].
+
+**Trzy warstwy niepewności.** W fizjologii stężenia mogą zmienić się rzeczywiście, ponieważ zmieniło się wydzielanie, dystrybucja lub przemiana steroidu, na przykład między okresem czuwania i snu. Przedanalitycznie niepożądana substancja może znaleźć się w materiale jeszcze przed jego oznaczeniem. Wówczas laboratorium może dokładnie zmierzyć kortyzol obecny w próbce, ale nie będzie to wyłącznie informacja o badanym procesie fizjologicznym. Analitycznie wynik może być zniekształcony przez właściwości samej metody, takie jak reakcja krzyżowa przeciwciała z podobnymi steroidami. Trzy warstwy nie są wymienne: zwiększenie swoistości oznaczenia pomaga ograniczyć niektóre interferencje metody, ale nie przywraca czystości materiału ani nie odtwarza brakującej informacji o czasie.
+
+Badanie z 2022 r. dotyczące czynników zakłócających oznaczenia ślinowe wykazało odmienne zachowanie F i E w badanych warunkach kontaktu z hydrokortyzonem, obecności krwi oraz wpływu lukrecji. W określonych warunkach E był mniej podatny na te zakłócenia niż F. Jest to rezultat konkretnego badania, a nie gwarancja niezawodności każdej metody i każdej próbki [3]. Podobnie analityczna selektywność LC-MS/MS nie odróżnia automatycznie cząsteczki kortyzolu wytworzonej przez organizm od chemicznie identycznej cząsteczki pochodzącej z zewnątrz. Z tego względu zapis typu „wynik pochodzi z LC-MS/MS, więc nie może zawierać zanieczyszczenia” jest błędny.
+
+**Dlaczego porównujemy F i E?** W karcie laboratoryjnej parę można opisać ilorazem F/E, jeśli oba stężenia są wyrażone w tych samych jednostkach molowych i dotyczą tej samej próbki. Jest to wielkość bezwymiarowa. Jeżeli raport podaje odwrotnie E/F, interpretacja liczby również się odwraca. Na przykład F = 2 i E = 8 daje F/E = 0,25 oraz E/F = 4. Wartości są matematycznie powiązane, ale nie należy podpisywać obu jednym skrótem „wskaźnik kortyzolu”. Iloraz służy wyłącznie do opisu proporcji. Nie jest stężeniem, nie jest całkowitą produkcją steroidów i nie jest procentem wydzielonego hormonu, który został przekształcony.
+
+W katalogu Mayo Clinic Laboratories oraz w przewodniku University of Washington wskazano zastosowanie relacji obu oznaczeń w ocenie możliwości zanieczyszczenia materiału. Znaczenie wyniku zależy od kontekstu i zwalidowanego oznaczenia [4, 5]. W nauce nie przenosimy reguł jednej placówki automatycznie na wszystkie laboratoria. Szczególnie istotne jest odróżnienie sygnału niepewnej jakości od dowodu pochodzenia cząsteczek. Tę samą proporcję można uzyskać przez wzrost licznika, zmniejszenie mianownika albo równoczesną zmianę obu wartości. Bez informacji o warunkach i metodzie nie wiadomo, która sytuacja wystąpiła.
+
+Równie ważny jest czas. LNSC to późnowieczorne oznaczenie kortyzolu w ślinie, a nie dowolny pomiar oznaczony słowem „nocny”. Zalecenia Endocrine Society zwracają uwagę na zwyczajowy rytm snu oraz warunki przedanalityczne [6]. Czas otrzymania wydruku, czas rejestracji próbki i czas związany z fizjologicznym rytmem nie są tożsame. W dydaktyce nie ustalamy nikomu terminu pobrania. Porównujemy jedynie kompletność już wypełnionych fikcyjnych rekordów.
+
+**Schemat czytania raportu (nie algorytm kliniczny):**
+
+```mermaid
+flowchart TD
+A["Raport śliny: kortyzol F i kortyzon E"] --> B["Sprawdź identyfikator, czas, metodę i jednostki"]
+B --> C{"Czy oba wyniki liczbowe i porównywalne?"}
+C -->|Nie| D["Zachowaj brak lub ograniczenie oznaczalności"]
+C -->|Tak| E["Oblicz fikcyjny iloraz F/E"]
+E --> F["Rozważ metabolizm lokalny i czynniki przedanalityczne"]
+D --> G["Zapisz ograniczenia i przekaż do oceny specjalisty"]
+F --> G
+```
+
+Alternatywa tekstowa: najpierw identyfikujemy dwa anality i ich metadane. Jeśli choć jednej wielkości nie można wiarygodnie podać liczbowo, zapisujemy ograniczenie, a nie wyliczamy dokładnego ilorazu. Jeśli obie są zgodne, wykonujemy działanie matematyczne, następnie opisujemy możliwe wpływy biologiczne, przedanalityczne i analityczne. W każdym wariancie kończymy zapisem ograniczeń; nie przechodzimy samodzielnie do rozpoznania.
+
+**🔎 Przykład rozwiązany krok po kroku.** Prowadzący przygotował cztery papierowe rekordy, wszystkie z fikcyjnym oznaczeniem LC-MS/MS. Nie odpowiadają osobom ani zakresom obowiązującym w pracowni.
+
+| Rekord | F (nmol/l) | E (nmol/l) | Metadane |
+|---|---:|---:|---|
+| A | 2 | 10 | jeden identyfikator, 23:00, zgodność etykiet |
+| B | 8 | 10 | jeden identyfikator, 23:00, odnotowano wątpliwość jakościową |
+| C | 4 | 20 | jeden identyfikator, 23:00, bez wpisu o warunkach |
+| D | 2 | < 0,5 | jeden identyfikator, E poniżej granicy oznaczalności ilościowej |
+
+Krok 1. Sprawdź zgodność nazw oraz jednostek. Dla A, B i C obydwa stężenia są wartościami liczbowymi w nmol/l. Nie porównujemy ich z zawartością steroidów we krwi. D zawiera nierówność, a nie zmierzone dokładne 0,5.
+
+Krok 2. Oblicz A: 2/10 = 0,20; B: 8/10 = 0,80; C: 4/20 = 0,20. Rekordy A i C dają identyczną proporcję mimo dwukrotnie większych obu wielkości w C. Stwierdzenie „te karty mają te same wyniki” jest nieprecyzyjne, ponieważ równe są tylko ilorazy.
+
+Krok 3. Zauważ, że B ma większy licznik przy tym samym mianowniku co A. To opis tabeli, a nie przyczyny. Wątpliwość jakościowa w B pochodzi z metadanych. Nie wolno zastąpić jej twierdzeniem o potwierdzonym zanieczyszczeniu; możliwe są inne przyczyny, a dostępny zapis nie identyfikuje żadnej konkretnej. Brak wpisu w C nie jest potwierdzeniem prawidłowych warunków.
+
+Krok 4. Dla D nie podajemy dokładnego ilorazu. Jeśli założono dodatnią wartość rzeczywistą E mniejszą niż 0,5, matematyczna relacja byłaby większa od 4. Jest to jedynie warunkowa nierówność, nie oznaczony wynik. Przy wartości zerowej dzielenie byłoby niezdefiniowane. W dokumentacji dydaktycznej bezpieczniej zachować oryginalny znak i dopisek „ilorazu nie można określić ilościowo z dostępnego raportu”, bez zastępowania brakującej liczby arbitralnym ułamkiem granicy.
+
+Krok 5. Zapis końcowy: „A i C: proporcja F/E równa 0,20; oba stężenia różne. B: proporcja 0,80; odnotowana wątpliwość przedanalityczna wymaga oceny przez odpowiedzialną pracownię. C: brak danych o warunkach. D: E poniżej granicy oznaczalności ilościowej, brak dokładnego ilorazu. Nie ustalono przyczyn różnic”. Zapis jest wystarczająco precyzyjny, aby kolejny czytelnik widział, co zostało policzone i czego nie ustalono.
+
+**📝 Warsztat samodzielny (45 minut).** Użyj wyłącznie kart fikcyjnych, długopisu i prostego kalkulatora. W grupie trzyosobowej role to czytelnik tabeli, sprawdzający metadane i recenzent zapisu. Po 15 minutach zamieńcie role. Nie wykorzystujcie suplementów, materiału biologicznego, leków ani danych zdrowotnych kursantów. Na końcu oddajcie kartę obliczeń i jedno krótkie podsumowanie, w którym każde zdanie można przypisać do źródłowej rubryki.
+
+1. Rekord R: F = 3 nmol/l, E = 12 nmol/l. Rekord S: F = 6 nmol/l, E = 24 nmol/l. Zapisz oba ilorazy w poprawnym kierunku, opisz różnicę w stężeniach i zdecyduj, czy są dowodem tej samej ilości steroidów w ustroju. Odwróć wzór dla R i podpisz otrzymany wynik.
+2. Rekord T: F = 5 nmol/l i E = 10 nmol/l. Rekord U: F = 5 nmol/l i E = 2 nmol/l. Zaznacz, która wartość zmieniła się między sztucznymi kartami, a która pozostała taka sama. Napisz dwa zdania: obserwację oraz ograniczenie wnioskowania.
+3. Rekord W: F = 4 nmol/l, E = 0,016 µmol/l. Przyjmij zależność 1 µmol/l = 1000 nmol/l. Wykonaj jawne przeliczenie przed ilorazem. Wyjaśnij, dlaczego działanie 4/0,016 bez przeliczenia byłoby błędem.
+4. Rekord X: F = 4 nmol/l z próbki X-1, E = 8 nmol/l z X-2. Obie kartki mają tę samą datę i metodę, lecz różne identyfikatory. Czy można zgłosić ich iloraz jako oznaczenie pary steroidów w jednej próbce? Jakiego faktu brakuje?
+5. Rekord Y: F = 3 nmol/l, E < 0,6 nmol/l. Druga karta Z ma F = 3 nmol/l, E = 0,6 nmol/l. Opisz różnicę między nimi bez uznawania raportu Y za dokładną liczbę. W którym przypadku można policzyć stosunek?
+6. W klasowym raporcie zdanie „LC-MS/MS udowodniła pochodzenie kortyzolu wyłącznie z nadnerczy” zostało umieszczone po tabeli. Przepisz je tak, aby rozdzielić metodę, obserwację i ograniczenie. Wskaż jedną przyczynę, dla której sama metoda nie odtwarza historii próbki.
+
+**✅ Klucz i uzasadnienie.** R i S: F/E = 0,25 w obu; S ma dwukrotne stężenia F i E wobec R. Nie wiemy, jaki jest całkowity zasób steroidów w ustroju, ponieważ pomiar miejscowy i proporcja nie opisują objętości dystrybucji ani wydzielania. E/F dla R = 4. T: 0,5; U: 2,5. F jest równe, zmieniło się E, dlatego wzrost ilorazu nie stanowi dowodu, że wzrosło stężenie kortyzolu. Przyczyny różnicy E nie znamy. W: E = 16 nmol/l, F/E = 0,25. Bez konwersji porównalibyśmy różne wielokrotności jednostki i otrzymali pozornie tysiąckrotnie większą liczbę. X: nie, potrzebna jest potwierdzona tożsamość jednej próbki, nie tylko data. Można zauważyć arytmetyczny stosunek liczb, ale nie przypisywać go jednemu materiałowi. Y: dokładnego ilorazu brak; Z: 5. Granica ilościowego oznaczania nie oznacza zera. W ostatnim zadaniu odpowiedź może brzmieć: „Metodą LC-MS/MS oznaczono kortyzol w dostarczonym materiale. Sam wynik nie ustala pochodzenia chemicznie identycznych cząsteczek ani warunków dostarczenia materiału”. 
+
+**Rubryka (12 punktów).** Każde zadanie oceniane jest w skali 0–2: jeden punkt za poprawne działanie lub identyfikację danych, drugi za uzasadnienie i ograniczenie interpretacji. Zadanie 4 oceniane jest po jednym punkcie za odrzucenie nieuprawnionego połączenia i wskazanie potrzebnego dowodu. Zadanie 6 po jednym punkcie za poprawną identyfikację metody i za oddzielenie jej od pochodzenia cząsteczki. Wysoka punktacja rachunkowa nie kompensuje przypisania diagnozy ani rekomendacji zmiany leczenia. Takie zdania należy wycofać i poprawić przed zaliczeniem ćwiczenia. Prowadzący ocenia zapis, nie zdrowie osoby.
+
+**📚 Źródła i materiały uzupełniające.** Poniższe odnośniki sprawdzono w wynikach wyszukiwania 25.12.2026. Publikacje metodologiczne uzasadniają fizjologię i ograniczenia; laboratoria pokazują różnorodność lokalnej dokumentacji. Żadne źródło nie daje prawa do wdrożenia procedur przez uczestnika.
+
+1. [Perogamvros i współautorzy, jednoczesne oznaczenie kortyzolu i kortyzonu w ślinie, 2009](https://pubmed.ncbi.nlm.nih.gov/19783236/) — walidacja metody i rola miejscowego metabolizmu.
+2. [Walidacja ślinowego LC-MS/MS i dobowa zmienność steroidów, 2016](https://pubmed.ncbi.nlm.nih.gov/27108942/) — badanie nieprostej relacji obu analitów; odróżnij walidację od uniwersalnej normy.
+3. [Badanie czynników zakłócających oznaczenia F i E, 2022](https://pubmed.ncbi.nlm.nih.gov/36383173/) — kontrast wpływu różnych czynników; przeczytaj ograniczenia projektu, bez powtarzania eksperymentów.
+4. [Mayo Clinic Laboratories, USA, katalog SALCC](https://www.mayocliniclabs.com/test-catalog/overview/623604) — przykład nazewnictwa, ograniczeń i znaczenia ilorazu.
+5. [University of Washington, USA, przewodnik laboratoryjny RSALCC](https://dlmp.uw.edu/test-guide/view/RSALCC) — przykład dokumentacji dla oznaczenia zewnętrznego.
+6. [Endocrine Society, wytyczne diagnostyczne zespołu Cushinga, 2008](https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/) — historyczne profesjonalne zalecenia opisujące rytm, zmienność i zakłócenia; aktualność konkretnej decyzji klinicznej weryfikuje specjalista.
+
+**Media edukacyjne, łącza zewnętrzne (nie obejrzano pełnych nagrań, sprawdzono tytuły i opisy):** 🇵🇱 [Radio Katowice, rozmowa o kortyzolu z endokrynologiem, 2020](https://www.youtube.com/watch?v=08TcUjl96u0) i 🇪🇺 [European Society of Endocrinology, webinar dla pielęgniarek o zespole Cushinga, 2023](https://www.youtube.com/watch?v=MKdqmwMq5Qo). Z materiałów można skorzystać w celu ćwiczenia terminologii polskiej i angielskiej oraz sposobu komunikowania ograniczeń badań. Nie stanowią instrukcji modyfikowania terapii ani podstawy oceny stężenia. Nie kopiujemy slajdów, dźwięku ani nagrań. Wyszukanej informacji bez potwierdzenia nie traktujemy jako wytycznej. W innych językach warto rozróżnić odpowiedniki słów cortisol, cortisone, saliva i interference, ale nie tłumaczyć nazw analitów na podstawie podobieństwa brzmienia.
+
+**Podsumowanie:** dwa steroidy mogą tworzyć użyteczną parę informacji, lecz iloraz jest tylko jedną cechą ich pomiaru. Zachowanie stężeń, jednostek, identyfikatora, kierunku dzielenia oraz niepewności jest praktyczną umiejętnością, która zapobiega nadinterpretacji wyników.
+
+
 ## 7. Dobowe wydalanie wolnego kortyzolu
 
 ### 7.1. Zasada
