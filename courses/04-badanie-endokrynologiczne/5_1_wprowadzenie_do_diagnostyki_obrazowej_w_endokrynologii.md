@@ -61,6 +61,90 @@ Obrazowanie czynnościowe ocenia wybrane procesy biologiczne, na przykład wychw
 
 PET/CT, SPECT/CT i PET/MR łączą dane czynnościowe z anatomicznymi. Połączenie może poprawić lokalizację ogniska i charakterystykę zmian, ale nie usuwa ograniczeń żadnej z metod składowych. Wynik nadal wymaga korelacji klinicznej.
 
+#### 2.3.1. 🧭 Warsztat obrazowania hybrydowego: czy wspólny punkt odniesienia zapewnia zgodność dwóch opisów?
+
+**Czas pracy: 105 minut.** Materiał wyłącznie na papierowych modelach map fikcyjnej wystawy. Nie wykorzystujemy obrazów pacjentów, aparatury, danych DICOM rzeczywistych osób, parametrów badań, preparatów ani promieniowania. Nie uczymy wykonywania obrazowania, korekcji klinicznej, rejestracji obrazów medycznych ani oceny zmian chorobowych. Wszystkie współrzędne są abstrakcyjne, bez jednostek medycznych. Przed wykorzystaniem rozdziału w dydaktyce klinicznej konieczna jest niezależna recenzja specjalisty.
+
+**Cele:** uczestnik wyjaśnia, dlaczego nałożenie dwóch przedstawień wymaga identyfikacji układu odniesienia oraz wiarygodnego powiązania, potrafi rozpoznać kierunek umownej relacji współrzędnych, ocenia niespójność niezależnych papierowych opisów i nie utożsamia zgodności arytmetycznej z potwierdzeniem poprawności klinicznej. Dokumentuje brak informacji i odróżnia kopię wpisu od niezależnego źródła.
+
+##### 1. Teoria: dwa zbiory informacji, nie dwa identyczne obrazy
+
+Obrazowanie hybrydowe łączy informacje o różnych właściwościach badanego obszaru. Źródła IAEA dotyczące technologii obrazowania [A] wyjaśniają wartość zestawienia danych anatomicznych i czynnościowych. Dwie różne modalności mogą dostarczyć komplementarnych informacji, ale ich wzajemne położenie, zakres, moment pozyskania i ograniczenia pozostają przedmiotem specjalistycznej oceny. Nie należy uważać dwóch kolorowych warstw na jednym ekranie za samodzielny dowód, że opisują dokładnie tę samą strukturę lub ten sam stan w czasie. Obrazowanie nie zastępuje odpowiednich danych klinicznych i laboratoryjnych.
+
+Standard DICOM wyróżnia układy odniesienia, odniesienia do obrazów źródłowych oraz obiekty rejestracji przestrzennej [B, C]. Opisuje sposób reprezentowania powiązań w dokumentacji technicznej, a nie automatyczną gwarancję trafności każdego powiązania w badaniu. Przykład zgodności kilku identyfikatorów nie wystarcza do wykazania, że obserwowane zjawiska rzeczywiście mają wspólną lokalizację. W szczególności nie należy wnioskować o poprawności rejestracji na podstawie samego wyglądu obrazu złożonego. W ćwiczeniu nie wykonujemy żadnych operacji na danych medycznych; rozpatrujemy tylko reguły logiczne i arytmetyczne na kartach papierowych.
+
+Załóżmy, że fikcyjna wystawa używa trzech list ponumerowanych miejsc A, B i C. Każda lista ma własną umowną współrzędną x odczytywaną z papierowego planu. Ten sam przedmiot na wystawie może posiadać numer według różnych list. W najprostszym modelu zdefiniowana karta relacji stwierdza, że numerowi w A odpowiada numer w B różniący się o określoną liczbę. Wartość przesunięcia podana na karcie dotyczy konkretnego kierunku A→B. W przeciwnym kierunku znak jest odwrotny. Rachunki są jednowymiarowe i nie odnoszą się do rzeczywistej anatomii, przestrzeni fizycznej ani parametrów obrazowania.
+
+Jeżeli znamy dwie relacje A→B i B→C, możemy w takim hipotetycznym modelu policzyć wynik przejścia przez B. Jeśli istnieje też niezależna deklaracja A→C, warto porównać obie ścieżki. Identyczny wynik oznacza zgodność tych konkretnych zapisów w ramach prostego modelu. Różny wynik wykazuje, że nie wszystkie deklaracje mogą być jednocześnie prawdziwe przy założonej definicji relacji. Nie pozwala jednak od razu wskazać, która karta jest błędna. Możliwe jest też, że karty dotyczyły innych wersji planu lub innych przedmiotów. Uczestnik nie dokonuje samowolnej korekty oryginalnego zapisu, lecz oznacza rozbieżność i jej zakres.
+
+##### 2. 🔎 Przykład rozwiązany: trzy drogi, jedno pytanie o zgodność
+
+Na wystawie przedmiot P ma numer 10 według planu A. Prowadzący przekazuje trzy papierowe karty relacji dotyczących, według opisu, tej samej wersji fikcyjnego planu v1.
+
+| Karta | Kierunek relacji | Zadeklarowana zmiana numeru | Źródło |
+|---|---|---:|---|
+| R1 | A→B | +4 | spis papierowy H1 |
+| R2 | B→C | −2 | spis papierowy H2 |
+| R3 | A→C | +3 | spis papierowy H3 |
+
+Droga A→B przypisuje numerowi 10 wartość 14 w B. Następna karta B→C przypisuje 14 wartość 12 w C. Łączna zmiana na ścieżce przez B wynosi +4−2 = +2. Bezpośrednio karta R3 wskazuje natomiast 10+3 = 13 w C. Dwie ścieżki nie są arytmetycznie zgodne: różnią się o jedną umowną jednostkę numeracji. Jeśli wszystkie karty rzeczywiście opisują ten sam układ prostych zależności, co najmniej jedna deklaracja nie pasuje do pozostałych. Nie wiemy która. Nie można z różnicy wywnioskować, że błąd na pewno jest w najnowszym dokumencie lub w tym, który przedstawia najkrótszą ścieżkę.
+
+Rozważmy jeszcze przejście A→B→C→A. Ostatnie przejście od C do A według R3 ma przesunięcie −3. Od 10 w A otrzymujemy więc 14, następnie 12 w C, a potem 9 w A. Nie wróciliśmy do wartości początkowej. Dla modelu z prawidłowo zachowanymi i wzajemnie zgodnymi relacjami powrót do tego samego układu powinien pozostawić ten sam numer. Ten rachunek jest testem spójności deklaracji w ćwiczeniu, a nie metodą korekcji obrazu medycznego. Nie określamy tolerancji klinicznej ani procedury postępowania z rzeczywistymi badaniami.
+
+Prowadzący wydaje teraz czwartą kartę R4, która jest fotokopią H3. Nadal wskazuje A→C = +3. Nie jest to odrębne potwierdzenie relacji. Cały model zawiera cztery wiadomości, lecz tylko trzy wskazane źródła. Nie wolno rozstrzygać niespójności przez głosowanie dwóch kartek wskazujących +3 przeciwko jednej ścieżce wskazującej +2. Fotokopia nie tworzy kolejnego niezależnego pomiaru ani nie rozstrzyga, czy dwie pozostałe karty odnoszą się do tej samej wersji.
+
+```mermaid
+flowchart LR
+    A["Plan A: 10"] -->|R1 plus 4| B["Plan B: 14"]
+    B -->|R2 minus 2| C["Plan C: 12"]
+    A -->|R3 plus 3| D["Plan C: 13"]
+    C --> Q["Niezgodność dwóch ścieżek"]
+    D --> Q
+    H["Kopia R3"] --> D
+    Q --> U["Zapisz zakres niepewności"]
+```
+
+**Alternatywa tekstowa:** z planu A do C można przejść albo przez B, otrzymując 12, albo bezpośrednio, otrzymując 13. Kopia bezpośredniej karty nie jest nowym źródłem. Dwie niezgodne deklaracje trzeba udokumentować jako problem do wyjaśnienia, bez przypisywania im znaczenia klinicznego.
+
+##### 3. ✍️ Praca własna: zmiana wersji planu
+
+W kolejnym fikcyjnym modelu przedmiot Q ma numer 20 według planu A. Karty podają A→B = +6, B→C = −4 i A→C = +2. Zadanie polega na sprawdzeniu zgodności drogi bezpośredniej, drogi pośredniej i powrotu do A. Następnie prowadzący ujawnia, że karta B→C dotyczy wcześniejszej wersji v0, pozostałe v1. Czy identyczny wynik obu ścieżek nadal dowodzi poprawności ich użycia do aktualnej wersji?
+
+**Klucz:** pierwsza ścieżka daje 20+6−4 = 22, druga 20+2 = 22. Przejście C→A według karty bezpośredniej ma zmianę −2 i daje ponownie 20. Liczby są spójne przy początkowym założeniu. Ujawnienie v0 dla jednej karty oznacza, że nie ustalono zgodności zakresów metadanych. Nie należy traktować przypadkowej równości 22 jako potwierdzenia aktualności relacji. Zapisz: „Arytmetyczna zgodność kart występuje przy założeniu wspólnej wersji; jedna karta ma inny numer wersji, dlatego porównywalność pozostaje niepotwierdzona”. Nie poprawiaj automatycznie v0 na v1.
+
+##### 4. Ćwiczenie: brak kierunku relacji
+
+Trzecia grupa otrzymuje numer P=16 w A i kartę bez strzałki mówiącą „różnica numerów A i B wynosi 5”. Wiadomo tylko, że stosowana jest prosta różnica o wartości bezwzględnej 5. Karta B→C wskazuje +2. Podaj obie możliwe wartości B oraz odpowiadające im możliwości C. Co należałoby znać, aby wybrać jedną możliwość?
+
+**Klucz:** B może wynosić 21 albo 11. W C możliwe są odpowiednio 23 lub 13. Potrzebna jest potwierdzona informacja o kierunku i znaku relacji, a także o tym, że obie karty dotyczą właściwej wersji planu i przedmiotu. W modelu istnieją dwie dyskretne możliwości, a nie wszystkie liczby od 13 do 23. Średnia 18 nie rozwiązuje niewiadomej i nie wynika z żadnego z dopuszczonych zapisów.
+
+##### Uzupełniająca kontrola źródła: czyj opis jest porównywany?
+
+W fikcyjnym archiwum istnieją dwa przedmioty o tym samym kolorze. Mają odrębne identyfikatory M1 i M2. Dla M1 zapisano położenie 4 na planie A, a dla M2 położenie 6 na planie C. Karta z relacją A→C = +2 daje dla M1 oczekiwaną liczbę 6 w C przy założeniu poprawności modelu. Czy jednak równość obliczonej liczby z numerem M2 oznacza, że M1 i M2 są tym samym przedmiotem?
+
+Odpowiedź: nie. Tożsamość obiektu stanowi osobną przesłankę. Dwa różne przedmioty mogą mieć wspólne cechy i nawet odpowiadające sobie oznaczenia liczbowe bez możliwości utożsamienia. W osobnej rubryce zapisujemy identyfikator przedmiotu, wersję planu, przypisanie osi oraz status źródła. Gdy któregoś z tych elementów brakuje, sam poprawny rachunek nie uzupełnia niewiedzy. Prowadzący nie ocenia uczestnika za odmowę nieuzasadnionego przypisania tożsamości.
+
+##### 5. Rubryka i refleksja
+
+- 3 pkt: poprawne odnalezienie ścieżek i znaków w przykładzie podstawowym.
+- 3 pkt: prawidłowe sprawdzenie zgodności oraz powrotu do punktu początkowego.
+- 2 pkt: odróżnienie kopii i niezależnej relacji oraz rozpoznanie problemu wersji.
+- 2 pkt: podanie dwóch możliwych wyników w ćwiczeniu bez kierunku, bez wprowadzania arbitralnej średniej.
+- 2 pkt: zachowanie granic zastosowania i jawny opis niepewności, bez klinicznej interpretacji fikcyjnego numeru.
+
+Razem 12 punktów, lokalny próg zaliczenia ćwiczenia 8 pkt. Nie jest to egzamin potwierdzający kompetencje obrazowania. Jeżeli uczestnik próbuje wywnioskować diagnozę, położenie rzeczywistej zmiany lub zalecić czynność medyczną, należy ponownie omówić ograniczenia modelu.
+
+##### 6. 🌍 Źródła i materiały multimedialne
+
+- [A] IAEA, *Human Health Series*, publikacja P1861, angielski: https://www-pub.iaea.org/MTCD/Publications/PDF/P1861_web.pdf . Informacja o komplementarności obrazowania anatomicznego i czynnościowego, bez odtwarzania procedur.
+- [B] DICOM PS3.17, rozdział O – Registration, wydanie 2025a, angielski: https://dicom.nema.org/medical/Dicom/2025a/output/chtml/part17/chapter_O.html . Wprowadzenie do pojęć odniesienia przestrzennego.
+- [C] DICOM PS3.3, Spatial Registration Module, wydanie 2022a, angielski: https://dicom.nema.org/medical/Dicom/2022a/output/chtml/part03/sect_C.20.2.html . Kontekst metadanych, bez wykorzystania procedur technicznych.
+- [D] Polska, KCORwOZ, relacja z projektu IAEA TC POL9027: https://www.kcor.gov.pl/relacja-sympozjum-zamykajace-pol9027 . Kontekst współpracy i bezpieczeństwa obrazowania hybrydowego z udziałem specjalistów z Polski, Włoch i Wielkiej Brytanii.
+- [E] KCORwOZ, wersja angielska tej relacji: https://www.kcor.gov.pl/en/report-closing-workshop-pol9027 . To ten sam projekt i nadawca, nie niezależne potwierdzenie.
+- [F] Publiczny film projektu POL9027, Elena De Ponti, „Hybrid PET/CT imaging. Recap”, polska wersja na YouTube: https://www.youtube.com/watch?v=3fOxix71v4Y . Zweryfikowany publiczny opis projektu i odnośnik, nie odtwarzano materiału, nie kopiowano treści ani nie potwierdzano licencji.
+
+Dostęp zweryfikowano 25 grudnia 2026 r. W pracy domowej przygotuj papierowy graf trzech fikcyjnych planów muzeum, wskazując jawnie wersje źródeł i znak relacji. Sformułuj jedną możliwą rozbieżność i wyjaśnij, jakie informacje są potrzebne do jej weryfikacji. Nie wykorzystuj rzeczywistych badań ani nie opracowuj oprogramowania.
+
 ## 3. Podstawowe modalności obrazowania
 
 | Metoda | Główna zasada | Typowe zastosowania endokrynologiczne | Najważniejsze ograniczenia |
