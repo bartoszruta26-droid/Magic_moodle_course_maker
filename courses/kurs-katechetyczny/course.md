@@ -4110,7 +4110,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.4. Przyjęcie posługi szafarza świętego
 - Plik: `71_04_przyjecie_poslugi_szafarza_swietego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](71_04_przyjecie_poslugi_szafarza_swietego.md)
 
 #### 71.5. Posługa duchownego
 - Plik: `71_05_posluga_duchownego.md`
