@@ -1,0 +1,71 @@
+::ENDO_14_9_01_Srednia::W pierwszej próbie A wyniki wynoszą 3, 4, 8 i 10. Jaka jest średnia? {
+=6,25#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~4#Sprawdź definicję podsumowania i kompletność danych.
+~5#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_02_Roznica::Średnia dostępnych wyników zmienia się z 6,25 na 4. Jaka jest różnica późniejsza minus wcześniejsza? {
+=Minus 2,25#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~Plus 2,25#Sprawdź definicję podsumowania i kompletność danych.
+~Minus 1,5#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_03_Pary::W zadaniu A kompletne i porównywalne pary to które karty? {
+=K1 i K2#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~K3 i K4#Sprawdź definicję podsumowania i kompletność danych.
+~K5 i K6#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_04_Zmiana::Zmiany dwóch par wynoszą plus 1 i plus 2. Jaka jest średnia? {
+=Plus 1,5#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~Minus 2,25#Sprawdź definicję podsumowania i kompletność danych.
+~Plus 3#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_05_Mianownik::Dwie listy mają po cztery wyniki. Czy to gwarantuje wspólne karty? {
+=Nie, trzeba sprawdzić tożsamość#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~Tak, ponieważ mianownik jest równy#Sprawdź definicję podsumowania i kompletność danych.
+~Tak, jeśli średnia ma ten sam znak#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_06_Kolejnosc::Jak należy łączyć dwa zapisy tej samej próby? {
+=Według potwierdzonego kodu i zgodnego kryterium#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~Według kolejności wierszy#Sprawdź definicję podsumowania i kompletność danych.
+~Według podobieństwa liczby#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_07_Wersja::P3 ma dwa wyniki pochodzące z nieporównywalnych zadań. Czy wolno liczyć zmianę jako porównywalną? {
+=Nie, brak potwierdzenia równoważności#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~Tak, sam kod wystarczy#Sprawdź definicję podsumowania i kompletność danych.
+~Tak, jeśli powtórka daje więcej punktów#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_08_Ankieta::Pięć pozytywnych odpowiedzi wśród sześciu otrzymanych. Jaki jest odsetek wśród odpowiedzi? {
+=Około 83,3%#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~50%#Sprawdź definicję podsumowania i kompletność danych.
+~60%#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_09_Odpowiedzi::Otrzymano sześć z dziesięciu ankiet. Jaki jest odsetek odpowiedzi? {
+=60%#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~83,3%#Sprawdź definicję podsumowania i kompletność danych.
+~75%#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_10_Ocena::Sześć spełnionych kryteriów wśród ośmiu ocenialnych. Jaki odsetek? {
+=75%#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~60%#Sprawdź definicję podsumowania i kompletność danych.
+~80%#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_11_Brak::Karta nieocenialna z powodu niedostępnego formatu oznacza co? {
+=Brak właściwej możliwości oceny#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~Wynik zerowy#Sprawdź definicję podsumowania i kompletność danych.
+~Potwierdzoną niekompetencję#Wróć do właściwego papierowego przykładu.
+}
+
+::ENDO_14_9_12_Feedback::Która informacja zwrotna jest właściwa? {
+=Wskaż obserwowany fakt i wykonalną korektę#Poprawnie. Zachowaj dokładny zakres i mianownik.
+~Przypisz cechę osobowości uczestnikowi#Sprawdź definicję podsumowania i kompletność danych.
+~Użyj wyniku jako uprawnienia klinicznego#Wróć do właściwego papierowego przykładu.
+}
