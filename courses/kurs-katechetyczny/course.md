@@ -3650,7 +3650,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.6. Funkcjonowanie rodzinne
 - Plik: `63_06_funkcjonowanie_rodzinne.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_06_funkcjonowanie_rodzinne.md)
 
 #### 63.7. Choroba przewlekła i niepełnosprawność
 - Plik: `63_07_choroba_przewlekla_i_niepelnosprawnosc.md`
