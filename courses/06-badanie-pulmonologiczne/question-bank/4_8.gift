@@ -1,0 +1,71 @@
+::PULM_4_8_granica::Raport modelowy podaje R większy niż 18. Co wiemy? {
+=R przekracza 18, lecz nie znamy dokładnej wartości#Zachowano dolne ograniczenie
+~R wynosi dokładnie 18#Granica nie jest oszacowaniem punktowym
+~R wynosi zero#Zero jest konkretną wartością, której raport nie podaje
+}
+
+::PULM_4_8_porownanie::A ma R większy niż 18, B ma R równe 22. Czy A jest zawsze mniejsze od B? {
+=Nie, A może być mniejsze lub większe#Liczby 20 i 30 spełniają ograniczenie
+~Tak, ponieważ 18 jest mniejsze od 22#To błędne utożsamienie granicy z wynikiem
+~Nie można podać żadnej dopuszczalnej wartości A#Można podać wartości przykładowe, nie wynik rzeczywisty
+}
+
+::PULM_4_8_porzadek::C ma R większy niż 26, B ma R równe 22. Które porównanie wynika z raportu? {
+=C jest większe od B#Nierówność wystarcza do tego porównania
+~C równa się 26#Granica nie jest wartością punktu
+~Nic nie można powiedzieć o porządku#Dolne ograniczenie C przekracza wartość B
+}
+
+::PULM_4_8_przerwanie::Dwie karty mają ostatni numer 26, jedna ukończona z raportowanym ograniczeniem, druga przerwana. Co zapisać? {
+=Ograniczenie tylko dla pierwszej, przerwanie i brak dla drugiej#Status i treść raportu są różne
+~Ten sam wynik dla obu#Sam numer ostatniej karty nie przesądza wyniku
+~Obie uznać za ujemne#Nie można zmieniać statusów raportu
+}
+
+::PULM_4_8_jednostka::Jedna karta zawiera R w żetonach, druga S w żetonach na pudełko. Obie mają liczbę 22. Co wynika? {
+=Nie można uznać tych wielkości za równe na podstawie liczby#Jednostki i definicje są odmienne
+~Wielkości są identyczne#Sama liczba nie określa wielkości
+~Jednostkę można pominąć#Pominięcie jednostki traci istotną informację
+}
+
+::PULM_4_8_puste_pole::Pole wyniku jest puste, a status niepodany. Jak postąpić? {
+=Zachować brak i poprosić o wyjaśnienie statusu#Nie wiadomo, co jest przyczyną braku
+~Wstawić zero#Brak nie jest zerem
+~Wstawić dodatni#Nie ma podstaw do takiej interpretacji
+}
+
+::PULM_4_8_pd_pc::Dwa raporty posługują się oznaczeniami PD20 i PC20. Która zasada jest poprawna? {
+=Nie należy ich utożsamiać ani przeliczać bez odpowiedniego kontekstu metody#Dawka i stężenie to odmienne wielkości
+~Są zawsze zamienne, jeśli liczba jest taka sama#Identyczna liczba nie oznacza identycznej wielkości
+~Wystarczy usunąć jednostki#Traci się wtedy znaczenie danych
+}
+
+::PULM_4_8_granica_kopia::Pracownia podała ograniczenie PD20, ale nie przesłała granicy i jednostki. Co zrobić? {
+=Zachować ograniczenie i poprosić o pełny raport#Znany jest typ zapisu, ale nie pełna wartość
+~Dopisać typową wartość z podręcznika#Nie wolno uzupełniać fikcyjnych danych
+~Uznać raport za wynik ujemny bez zastrzeżeń#Brakuje pełnych informacji
+}
+
+::PULM_4_8_dodatni::W skrócie widnieje wynik dodatni bez nazwy metody. Co jest uzasadnione? {
+=Przekazać treść skrótu i poprosić o metodę oraz pełną interpretację#Nie rozpoznaje się choroby z samego wpisu
+~Rozpoznać astmę#Wynik wymaga kontekstu
+~Usunąć dodatni wpis z dokumentu#Zachowuje się pochodzenie i treść
+}
+
+::PULM_4_8_ujemny::Próba pośrednia ma według skrótu wynik ujemny, lecz nie podano jakości i przygotowania. Co zrobić? {
+=Zachować raportowany wynik i jawnie wskazać braki#Nie należy automatycznie wykluczać choroby
+~Wykreślić możliwość astmy bez dalszej oceny#Skrót nie wystarcza do takiej decyzji
+~Samodzielnie zmienić leczenie#To poza zakresem zadania i kompetencji
+}
+
+::PULM_4_8_struktura::Jaki formularz najlepiej zachowuje treść niepełnego raportu? {
+=Oddzielne pola statusu, typu, operatora, opcjonalnej liczby, jednostki i źródła#Można zachować niejednorodne dane bez imputacji
+~Jedno obowiązkowe pole numeryczne#Wymusza nieuprawnione zastąpienie braków
+~Jedno pole dodatni lub ujemny#Pomija przerwanie, ograniczenia i inne typy
+}
+
+::PULM_4_8_bezpieczenstwo::W rzeczywistej sytuacji osoba znajduje się w bezpośrednim zagrożeniu życia. Co ma priorytet? {
+=Natychmiastowa pomoc ratunkowa, w Polsce 112 lub 999#Dokumentacja nie może opóźniać pomocy
+~Ukończenie tabeli szkoleniowej#To odwraca priorytety
+~Samodzielna prowokacja dla zdobycia dodatkowych danych#Niebezpieczne działanie poza zakresem szkolenia
+}
