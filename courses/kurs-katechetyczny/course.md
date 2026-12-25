@@ -3855,7 +3855,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 67.16. Wiatyk, wezwanie kapłana i współpraca z duszpasterstwem chorych
 - Plik: `67_16_wiatyk_wezwanie_kaplana_i_wspolpraca_z_duszpasterstwem_chorych.md`
-- Status: do opracowania — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych.
+- Status: opracowanie praktyczne (561 słów, 3 pracownie, 6 przypadków) — ścieżka formacyjna: nadzwyczajnego szafarza i posługi wobec chorych. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](67_16_wiatyk_wezwanie_kaplana_i_wspolpraca_z_duszpasterstwem_chorych.md)
 
 
 #### 67.17. Godność, zgoda, poufność, higiena i bezpieczeństwo odwiedzin
