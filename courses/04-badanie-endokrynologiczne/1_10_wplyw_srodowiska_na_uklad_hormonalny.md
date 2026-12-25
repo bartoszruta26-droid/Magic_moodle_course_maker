@@ -171,6 +171,109 @@ Wrażliwość na czynniki środowiskowe może zależeć od etapu rozwoju. Szczeg
 
 W okresach intensywnego różnicowania tkanek niewielka zmiana sygnalizacji może mieć inne konsekwencje niż podobna zmiana w dojrzałym organizmie. Nie oznacza to, że każdy kontakt z substancją w ciąży powoduje uszkodzenie płodu. Znaczenie zależy od czynnika, dawki, czasu, drogi narażenia i dostępnych danych.
 
+### 3.5.A. 🕰️ Warsztat okien czasowych: identyczna suma nie określa rozkładu czasowego
+
+**Cel:** uczestnik potrafi odróżnić łączny zakres fikcyjnej obserwacji od rozkładu wartości w wcześniej określonych etapach, oblicza średnią dla ustalonego okna wraz z jej odniesieniem i wyjaśnia, dlaczego dane o niewłaściwym etapie nie zastępują danych brakujących w innym. Czas: około 80 minut. Materiały: papierowa taśma z ponumerowanymi polami, gotowe fikcyjne liczby, kalkulator i karta porównania źródeł. Pracujemy na modelu katalogowania książek w bibliotece, nie na organizmie. Nie korzystamy z rzeczywistych substancji, próbek, danych rodzin, wartości narażenia, dawek lub pomiarów hormonalnych. Nie wykonujemy badań środowiskowych ani laboratoryjnych, nie oceniamy ryzyka konkretnej ciąży i nie formułujemy zaleceń klinicznych.
+
+#### A. Dlaczego moment obserwacji ma znaczenie dla pytania badawczego?
+
+W tym rozdziale wyróżniono okresy szczególnej wrażliwości w rozwoju i podkreślono, że czas kontaktu z czynnikiem środowiskowym może mieć odrębne znaczenie. Odpowiednie funkcjonowanie układu hormonalnego jest istotne w organizowaniu rozwoju i późniejszym podtrzymywaniu różnych funkcji organizmu. Właściwości oraz czas działania sygnałów zależą od tkanki i etapu rozwoju. Z tego powodu pytanie o średnią wartość w całym okresie nie jest pojęciowo równoważne pytaniu o stan w wybranym okresie rozwoju.
+
+Drugie stanowisko naukowe Endocrine Society z 2015 r. (EDC-2) opisuje zróżnicowanie mechanizmów działania związków zaburzających funkcjonowanie układu hormonalnego, znaczenie etapów rozwoju oraz potencjalne ujawnianie się niektórych następstw w późniejszym czasie. Nowszy raport UNEP–WHO *State of the Science of Endocrine-Disrupting Chemicals 2026*, opublikowany 17 listopada 2026 r., aktualizuje globalny przegląd wiedzy i zwraca uwagę na wczesne etapy rozwoju, znaczenie narażenia przed urodzeniem oraz nadal istniejące luki w wiedzy [A–C].
+
+Z tych obserwacji nie wynika, że każda substancja ma identyczny mechanizm, że istnieje jedna wspólna skala „wrażliwości” ani że każde narażenie w danym okresie powoduje określony skutek. Interpretacja musi uwzględniać m.in. rodzaj czynnika, wiarygodność pomiaru, drogę kontaktu, czas, populację, badany efekt i niepewność. Nie można obliczać indywidualnego ryzyka z prostego przykładu matematycznego. Narażenie, przyczyna i wynik zdrowotny są odrębnymi kategoriami informacji.
+
+Właśnie dlatego w praktyce lektury artykułów i dokumentacji warto sprawdzać, czy podano rzeczywisty zakres obserwacji. Pomiar wykonany później nie zastępuje automatycznie wcześniejszej obserwacji. Z kolei brak danych o wcześniejszym etapie nie pozwala ani wnioskować o wystąpieniu kontaktu, ani go wykluczyć. W tym warsztacie przećwiczymy te różnice na prostych, całkowicie niebiologicznych modelach.
+
+#### B. Papierowy model trzech etapów
+
+Biblioteka fikcyjnie otrzymuje przez sześć kolejnych jednostek czasu naklejki kontrolne. Nie są to substancje, a liczby oznaczają wyłącznie liczbę kart oznaczonego typu zarejestrowanych w określonym odcinku. Każdy odcinek ma tę samą długość. Na początku ćwiczenia nauczyciel określił trzy etapy: E1 to pola 1–2, E2 pola 3–4, E3 pola 5–6. Te oznaczenia nie odpowiadają żadnemu okresowi biologicznemu.
+
+| Katalog | 1 | 2 | 3 | 4 | 5 | 6 | Suma |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A | 6 | 2 | 1 | 1 | 2 | 0 | 12 |
+| B | 1 | 1 | 1 | 1 | 2 | 6 | 12 |
+| C | 2 | 2 | 2 | 2 | 2 | 2 | 12 |
+
+Każdy katalog zawiera 12 oznaczonych kart w całym umownym okresie, więc każdy ma tę samą średnią globalną 12/6 = 2 karty na odcinek. To nie znaczy, że każdy etap ma identyczną liczbę kart.
+
+Dla A suma w E1 wynosi 8, średnia 4; w E2 suma 2, średnia 1; w E3 suma 2, średnia 1. Dla B odpowiednio sumy 2, 2 i 8; średnie 1, 1 i 4. Dla C każda suma etapowa wynosi 4 i każda średnia wynosi 2. Jeśli pytanie zdefiniowano przed obserwacją jako zakres E1, te trzy katalogi dają różne wyniki. Jeśli pytanie dotyczy E2, katalogi A i B dają równe wartości. Zatem odpowiedź zależy od przedmiotu pytania, a nie od tego, która liczba wygląda atrakcyjniej.
+
+Wybór okna po zobaczeniu wszystkich wartości, wyłącznie dlatego, że zawiera najbardziej wyrazistą różnicę, zmienia charakter interpretacji. Taka obserwacja może być hipotezą do dalszej pracy, ale nie jest tym samym co sprawdzenie wcześniej zdefiniowanego pytania. Nie należy przedstawiać wyboru dokonanego po fakcie jako wcześniej ustalonego kryterium.
+
+Zwróć także uwagę na inne znaczenie sumy i średniej. W modelu wszystkie odcinki są jednakowej długości. Jeśli różnią się długością, a wartości odnoszą się do liczby kart na jednostkę czasu, średnia prostego zestawu odczytów nie musi być średnią ważoną czasem. Trzeba wiedzieć, czy wpis jest liczbą z całego odcinka, czy już częstością odniesioną do jednostki czasu.
+
+#### C. Dwie średnie i trzy zakresy
+
+W drugiej fikcyjnej pracowni w przedziale o długości jednej jednostki zapisano cztery karty na jednostkę czasu, a w przedziale o długości trzech jednostek dwie karty na jednostkę czasu. Nie są to odczyty żadnego rzeczywistego czynnika.
+
+| Odcinek | Długość | Umowna liczba na jednostkę | Łączna liczba |
+|---|---:|---:|---:|
+| X | 1 | 4 | 4 |
+| Y | 3 | 2 | 6 |
+
+Średnia dwóch wpisanych częstości wynosi (4+2)/2 = 3. Średnia odniesiona do całego obserwowanego czasu wynosi (4×1 + 2×3)/(1+3) = 10/4 = 2,5. Obie liczby są arytmetycznie poprawne, ale odpowiadają na odmienne pytania. Pierwsza nadaje obu odcinkom równe wagi, druga nadaje równą wagę każdej jednostce czasu. Nie należy przedstawiać ich jako dwóch sprzecznych pomiarów tego samego wskaźnika. W trzecim pytaniu, o łączną liczbę kart w odcinkach, wynik wynosi 10, a nie 2,5 czy 3.
+
+Jeżeli dla jakiegoś zadania ustalono a priori, że interesuje nas wyłącznie odcinek X, średnia całego procesu nie zastępuje wartości X. Jeśli interesuje nas całkowita liczba kart, sam najwyższy wynik 4 nie podaje tej liczby. Żaden z tych modeli nie jest wzorem do obliczania organizmowej dawki, stężenia tkankowego, skutku hormonalnego czy wartości granicznej bezpieczeństwa. Wyłącznie uczy nazywania licznika i mianownika.
+
+#### D. 🧩 Gdy w wybranym oknie brakuje informacji
+
+W trzeciej bibliotece zachowano kartę E1: pole 1 = brak, pole 2 = 2; E2: pola 3–4 po 2; E3: pola 5–6 po 1. Nie znamy wartości pola 1, nie możemy więc podać pełnej średniej E1 ani dokładnej sumy całego katalogu. Znamy tylko pięć pól, których suma wynosi 8. Średnia 8/5 = 1,6 jest średnią z zachowanych pól. Nie jest średnią E1 ani średnią całego katalogu.
+
+Nauczyciel może dodatkowo wprowadzić jawny, umowny warunek: każda nieobserwowana wartość musi być całkowitą liczbą od 0 do 6, ponieważ taka jest reguła gry. Wtedy średnia E1 znajduje się między (0+2)/2 = 1 i (6+2)/2 = 4, a suma wszystkich sześciu pól między 8 i 14. Bez tej dodatkowej reguły nie wolno podawać takich granic. Nie są one przedziałem ufności i nie mówią, która wartość jest najbardziej prawdopodobna. Są skutkiem założenia nauczyciela w zamkniętym modelu.
+
+Przekaz „w E1 zaobserwowano 2 karty w jednym z dwóch pól, brak danych dla pozostałego pola” zachowuje zakres dostępnej wiedzy. Nie wolno zastąpić tego zdaniem „w E1 obserwowano średnio jedną kartę na odcinek”, ponieważ byłby to jeden ze skrajnych wariantów po podstawieniu zera, a nie wynik pomiaru. Tym bardziej nie należałoby wstawiać tam średniej E2 tylko dlatego, że jest dostępna.
+
+#### E. 🗺️ Diagram odczytu okien czasowych
+
+~~~mermaid
+flowchart TD
+    A["Ustal pytanie i okno przed analizą"] --> B["Sprawdź ID, oś i zakres informacji"]
+    B --> C["Rozdziel sumę, średnią i wartości w etapach"]
+    C --> D{"Czy wybrane okno ma komplet danych?"}
+    D -->|Tak| E["Policz miarę na jawnej podstawie"]
+    D -->|Nie| F["Zachowaj brak i opisz dostępny podzbiór"]
+    E --> G["Porównuj te same zakresy i miary"]
+    F --> G
+    G --> H["Nie wyprowadzaj wniosku poza dany model"]
+~~~
+
+**Opis alternatywny:** zacznij od ustalenia pytania i rzeczywistego zakresu czasu. Sprawdź identyfikator oraz to, czy liczby opisują sumę, częstość lub wartości etapowe. Przy kompletnych danych oblicz odpowiednią miarę, a przy brakach zachowaj je w dokumentacji. Porównuj wyłącznie jasno zdefiniowane zakresy; nie rozciągaj wniosków na skutki niebadane. Diagram nie jest algorytmem oceny zdrowia, klasyfikacji ryzyka ani wyboru procedury.
+
+#### F. Bezpieczna informacja
+
+Fikcyjny recenzent zauważa, że katalogi A i B mają tę samą sumę, i pisze: „we wszystkich etapach wartości były takie same”. Poprawiony zapis brzmi: „Obie sumy globalne wynoszą dwanaście, lecz w E1 katalog A zawiera osiem kart, a B dwie. W E3 sytuacja jest odwrotna. Sam wynik całkowity nie określa rozkładu czasowego”. Jeśli warunkiem porównania był E1, trzeba podać wynik tego etapu i jego kompletność.
+
+W realnej rozmowie dotyczącej potencjalnego narażenia warto odróżnić opis kontaktu, źródło dokumentu, czas, zakres niepewności i informacje rzeczywiście zweryfikowane. Nie można na podstawie pojedynczej relacji obiecać bezpieczeństwa ani automatycznie przypisać przyczyny zaburzeń zdrowotnych. Kwestie ryzyka i właściwych badań należy kierować do uprawnionych specjalistów, którzy oceniają konkretny kontekst. Nie zalecamy samodzielnych „detoksów”, odstawienia leków, eksperymentowania ze środkami chemicznymi lub narażania ludzi w celu sprawdzenia hipotezy. Przy nagłym zagrożeniu zdrowia lub życia potrzebna jest odpowiednia pilna pomoc, bez czekania na rekonstrukcję osi czasu.
+
+#### G. ✍️ Zadania samodzielne
+
+1. Katalog P ma wartości 4, 4, 0, 0, 2, 2; Q ma 0, 0, 4, 4, 2, 2. Oblicz globalną sumę i średnią dla obu, a następnie sumę i średnią w E1 oraz E2. Wyjaśnij różne znaczenie tych miar.
+2. Dwa odcinki mają długości 2 i 4 oraz częstości 6 i 3 kart na jednostkę czasu. Oblicz średnią dwóch częstości, łączną liczbę kart i średnią częstość ważoną czasem. Uzasadnij mianownik każdej.
+3. Dwa pola E1 mają wartości „brak” oraz 3. Inne etapy zawierają w pełni znane liczby. Czy pełną średnią E1 można odtworzyć z tych innych etapów? Jeżeli jest dodatkowa reguła modelu, że brakujące pole mieści się w przedziale od 1 do 5, oblicz granice możliwej średniej E1. Nie przedstawiaj ich jako rozkładu prawdopodobieństwa.
+4. Redaktor wybiera E3 dopiero po zobaczeniu danych, ponieważ uzyskał największą różnicę między katalogami, a następnie ogłasza, że „wcześniej planowano badanie E3”. Popraw komunikat, rozróżnij obserwację eksploracyjną od z góry sformułowanego pytania, wskaż, dlaczego wynik sam nie ustala przyczynowości i nie może stanowić poradnika klinicznego.
+
+#### H. ✅ Klucz i rubryka
+
+1. P i Q: suma 12, średnia 2. E1 P suma 8, średnia 4; Q suma i średnia 0. E2 P suma i średnia 0; Q suma 8, średnia 4. Wynik globalny nie ustala rozkładu etapowego.
+2. Średnia dwóch częstości = (6+3)/2 = 4,5. Suma kart = 2×6 + 4×3 = 24. Średnia ważona czasem = 24/6 = 4. Dwie średnie różnią się przyjętą wagą.
+3. Brakującej wartości E1 nie ustalimy z innych etapów. Przy jawnej regule od 1 do 5 granice średniej E1 wynoszą (1+3)/2 = 2 oraz (5+3)/2 = 4. Nie znamy konkretnej wartości ani prawdopodobieństw.
+4. „Po obejrzeniu danych wybrano E3 ze względu na dużą obserwowaną różnicę. Jest to obserwacja eksploracyjna, która może wskazać nowe pytanie, lecz nie potwierdza wcześniej zaplanowanego testu ani przyczyny. Wyniki opisują papierowy model, nie ryzyko zdrowotne”. 
+
+Rubryka 12 pkt, po 3 za każde zadanie. Zadanie 1: po 1 za obliczenia globalne, etapowe i interpretację. Zadanie 2: po 1 za każdą z trzech miar. Zadanie 3: po 1 za wskazanie braku, granice i ich znaczenie. Zadanie 4: po 1 za prawidłowy opis wyboru okna, rozróżnienie eksploracji od planu i ograniczenie wniosku. Próg formatywny 9/12, po korekcie błędów pojęciowych. Nie jest to kwalifikacja medyczna.
+
+#### I. 🌍 Źródła i słownik
+
+**Okno czasowe:** jasno wyznaczony fragment osi czasu ważny dla określonego pytania. **Średnia ważona czasem:** iloraz sumy iloczynów częstości i długości przez łączną długość odcinków. **Granice logiczne:** skrajne wartości wynikające z jawnych założeń modelu. **Analiza eksploracyjna:** analiza generująca pytania, w tym po obejrzeniu danych; jej rola różni się od wcześniej zaplanowanego sprawdzenia.
+
+A. Endocrine Society, Gore i współautorzy, 2015, [EDC-2](https://pmc.ncbi.nlm.nih.gov/articles/PMC4702494/), angielski pełny tekst stanowiska naukowego.
+B. UNEP–WHO, 17.11.2026, [State of the Science of Endocrine-Disrupting Chemicals 2026](https://www.who.int/publications/m/item/9789240126879), raport techniczny, szczególnie część poświęcona krytycznym oknom rozwoju.
+C. WHO, 17.11.2026, [Evidence mounts that exposure to hormone-disrupting chemicals starts before birth](https://www.who.int/news/item/17-11-2026-evidence-mounts-that-exposure-to-hormone-disrupting-chemicals-starts-before-birth--unep-who-report), oficjalna informacja o aktualizacji raportu.
+D. URPL, Polska, [Substancje zaburzające funkcjonowanie układu hormonalnego](https://www.gov.pl/web/urpl/substancje-zaburzajace-dzialanie-ukladu-hormonalnego-ed), polskie urzędowe źródło o kryteriach oceny we właściwych kontekstach regulacyjnych, nie o diagnozie indywidualnej.
+E. Endocrine Society, USA, ENDO 2025, [EDC Exposure Across Generations and Age at Menarche](https://www.youtube.com/watch?v=8EpL_RJi1-o), angielski materiał konferencyjny do dyskusji o znaczeniu czasu obserwacji. Odsyłacz nie jest dowodem dla papierowych liczb ani poradą.
+
+Sprawdzono adresy i opisy 25.12.2026. Nie potwierdzono trafnych otwartych wykładów po czesku, słowacku, rosyjsku lub chińsku dla dokładnie tego modelu, więc je pominięto. Nie pobierano i nie kopiowano nagrań.
+
 ### 3.6. Mieszaniny i ekspozycja wieloczynnikowa
 
 Człowiek zwykle nie jest narażony na jedną substancję. Występują mieszaniny chemiczne, a także jednoczesny wpływ czynników żywieniowych, fizycznych i psychospołecznych.
