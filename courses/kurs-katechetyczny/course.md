@@ -5741,7 +5741,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 108.1. Struktura Katechizmu
 - Plik: `108_01_struktura_katechizmu.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (555 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](108_01_struktura_katechizmu.md)
 
 #### 108.2. Wyznanie wiary
 - Plik: `108_02_wyznanie_wiary.md`
