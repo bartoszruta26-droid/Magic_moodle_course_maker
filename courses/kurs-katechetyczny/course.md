@@ -1069,7 +1069,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 17.14. Liturgia życia w Księdze IVa
 - Plik: `17_14_liturgia_zycia_w_ksiedze_iva.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (623 słów, 3 pracownie, 6 przypadków); porównanie oparte na IV, konkordancji i audycie, pełny tekst IVa niedostępny. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](17_14_liturgia_zycia_w_ksiedze_iva.md)
 
 ### Rozdział 18. Symbolika siedmiu przedmiotów błogosławionych w tradycji domowej
 - Plik: `18_00_symbolika_siedmiu_przedmiotow_blogoslawionych_w_tradycji_domowej.md`
