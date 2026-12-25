@@ -461,8 +461,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (621 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.3. Ojcostwo, macierzyństwo i rodzicielstwo
-- Plik: `08_03_ojcostwo_macierzynstwo_i_rodzicielstwo.md`
-- Status: do opracowania
+- Plik: [08_03_ojcostwo_macierzynstwo_i_rodzicielstwo.md](08_03_ojcostwo_macierzynstwo_i_rodzicielstwo.md)
+- Status: opracowanie praktyczne do recenzji (547 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.4. Prawa dzieci i obowiązki rodziców
 - Plik: `08_04_prawa_dzieci_i_obowiazki_rodzicow.md`
