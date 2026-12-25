@@ -4222,7 +4222,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.11. Rozróżnienie sakramentu kapłaństwa i święceń urzędowych w autorskim kodeksie
 - Plik: `71_11_rozroznienie_sakramentu_kaplanstwa_i_swiecen_urzedowych_w_autorskim_kodeksie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](71_11_rozroznienie_sakramentu_kaplanstwa_i_swiecen_urzedowych_w_autorskim_kodeksie.md)
 
 ### Rozdział 72. Przyjęcie tytułu biskupa tytularnego
 - Plik: `72_00_przyjecie_tytulu_biskupa_tytularnego.md`
