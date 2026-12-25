@@ -1,0 +1,71 @@
+::NAT120_1_01_istnienie::Co wynika z samego istnienia punktu informacji? {
+=Istnieje opisana możliwość uzyskania informacji#Nie dowodzi to dostępności dla konkretnej osoby
+~Każda osoba ma już zapewniony kontakt#Warunki dostępu wymagają osobnego sprawdzenia
+~Każda osoba wybrała tę formę#Wybór jest odrębną informacją
+}
+
+::NAT120_1_02_czas::Przyjazd o 10.05 i dojście 15 minut. Rozmowa trwa 40 minut. Kiedy najwcześniej się kończy? {
+=11.00#Początek 10.20 i czterdzieści minut rozmowy
+~10.45#Brakuje czasu dojścia
+~11.15#To czas dotarcia na przystanek po rozmowie
+}
+
+::NAT120_1_03_okno::Punkt odbiera telefony do 13.30 a osoba ma telefon od 13.00 do 13.20. Jaka jest długość wspólnego okna? {
+=20 minut#Krótsze okno osoby mieści się w oknie punktu
+~30 minut#Kończy się dostępność telefonu o 13.20
+~90 minut#To całe okno punktu, nie wspólne
+}
+
+::NAT120_1_04_zgoda::Dwa warunki techniczne spełniono lecz osoba nie chce wybrać tej drogi. Co zapisujesz? {
+=Wykonalność techniczna bez zgody#Odmowę należy uszanować
+~Potwierdzony udział#Odmowa nie oznacza udziału
+~Brak warunków technicznych#Warunki techniczne są spełnione
+}
+
+::NAT120_1_05_nieustalone::Jeden z dwóch wymaganych warunków pozostaje nieznany. Co to oznacza? {
+=Wykonalność nieustalona#Braku nie można zamienić na wynik dodatni ani ujemny
+~Droga na pewno wykonalna#Nieznany warunek pozostaje nieustalony
+~Droga na pewno niewykonalna#Brak informacji nie dowodzi braku warunku
+}
+
+::NAT120_1_06_suma::Telefony ma 8 kart, punkt 10, oba kanały 4. Ile kart ma co najmniej jeden kanał? {
+=14#Odejmujemy cztery podwójnie policzone karty
+~18#Obie grupy częściowo się pokrywają
+~4#To liczba kart w części wspólnej
+}
+
+::NAT120_1_07_brak::Wśród 20 kart 14 ma co najmniej jeden kanał. Ile nie ma żadnego? {
+=6#Odejmij 14 od 20
+~10#To inna kategoria
+~14#To liczba kart mających dostęp
+}
+
+::NAT120_1_08_punkty::Udział kart z dostępem rośnie z 70 procent do 90 procent. Jaka jest różnica? {
+=20 punktów procentowych#Odejmujemy dwa odsetki
+~20 procent względnie#Względny wzrost wymaga dzielenia przez punkt wyjścia
+~90 punktów procentowych#To wartość końcowa, nie różnica
+}
+
+::NAT120_1_09_wskaznik::Co mierzy liczba kart z co najmniej jednym dostępnym kanałem? {
+=Modelowy zasięg możliwości#Nie mierzy faktycznych kontaktów ani zdrowia
+~Liczbę wyleczonych osób#Nie badano wyników zdrowotnych
+~Liczbę faktycznych kontaktów#Nie zapisano kontaktów
+}
+
+::NAT120_1_10_wybor::Osoba wybiera papier zamiast poczty elektronicznej. Jaki następny krok jest odpowiedni? {
+=Zaproponować czytelną informację papierową za zgodą#Forma powinna odpowiadać potrzebie i wyborowi
+~Wysłać wiadomość elektroniczną mimo odmowy#Nie respektuje wyboru
+~Odmówić pomocy bez adresu e-mail#Istnieje alternatywna forma
+}
+
+::NAT120_1_11_prywatnosc::Do znalezienia publicznej informacji ktoś proponuje pełną historię medyczną. Czego potrzeba w modelu? {
+=Potrzeby informacyjnej i preferowanej formy#Nie trzeba gromadzić historii medycznej
+~Pełnej dokumentacji#Zakres jest nadmierny
+~Numeru dokumentu tożsamości#Nie jest potrzebny do ćwiczenia
+}
+
+::NAT120_1_12_pilnosc::W fikcyjnym scenariuszu ktoś zgłasza bezpośrednie zagrożenie życia. Co ma pierwszeństwo? {
+=Wezwanie odpowiedniej pomocy#Nie odkłada się reakcji na stan alarmowy
+~Zakończenie arkusza#Ćwiczenie nie ma pierwszeństwa
+~Oczekiwanie na planowe spotkanie#Nie należy opóźniać pomocy
+}
