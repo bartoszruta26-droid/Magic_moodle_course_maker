@@ -809,6 +809,108 @@ Powinna obejmować:
 
 Konsylium nie powinno być wyłącznie formalnym zatwierdzeniem wcześniej podjętej decyzji. Jego wartość wynika z rzeczywistej wymiany wiedzy i jawnego rozważenia alternatyw.
 
+#### 🗂️ 19.4.A. Pracownia protokołu: decyzja warunkowa, rekomendacja zespołu i rzeczywiste uzgodnienie
+
+**Cele:** uczestnik potrafi wskazać różnicę między omawianą opcją, rekomendacją zespołu, rekomendacją warunkową, decyzją osoby i potwierdzonym działaniem. Potrafi zapisać zastrzeżenia, warunki aktualności, źródło potwierdzenia oraz moment ponownego przeglądu. Czas przewidziany: około 55 minut. Pracujemy na fikcyjnych protokołach zespołu planującego udostępnienie materiałów dydaktycznych, nie na realnych dokumentach medycznych. Nie organizujemy konsylium klinicznego, nie oceniamy stanu zdrowia, nie podejmujemy decyzji o badaniu, leczeniu, zabiegu, transporcie ani nie przetwarzamy danych pacjentów. Ćwiczenie nie jest wzorem prawnym dokumentacji medycznej.
+
+##### 1. Wielospecjalistyczność nie oznacza jednomyślności w każdym pytaniu
+
+W endokrynologii zespół może potrzebować informacji pochodzących z różnych dziedzin. To, że kilku profesjonalistów uznaje określony opis wyniku za poprawny, nie oznacza automatycznie zgodności co do jego znaczenia, dalszych możliwości działania, obciążenia dla osoby ani preferowanej opcji. Znaczna część wartości pracy interdyscyplinarnej polega na wychwytywaniu różnic pomiędzy pytaniami i na ujawnianiu informacji nadal niepotwierdzonych. Protokół, który oznacza całe spotkanie jako „uzgodnione”, chociaż faktycznie pozostawiono otwarte pytania, może wprowadzać kolejnego odbiorcę w błąd.
+
+WHO opisuje zintegrowaną opiekę zorientowaną na osobę jako podejście obejmujące koordynację między różnymi miejscami, poziomami i obszarami opieki, przy poszanowaniu potrzeb i aktywnej roli zainteresowanych. Wytyczne brytyjskiego NICE NG197 dotyczące wspólnego podejmowania decyzji podkreślają rozmowę o tym, co jest ważne dla osoby, dostępnych wariantach i ustaleniu czasu późniejszego przeglądu. Materiały te pokazują zasady organizacji oraz komunikacji w określonym kontekście systemowym; nie są zamiennikiem polskich przepisów. Rzecznik Praw Pacjenta w Polsce opisuje prawo do informacji oraz do wyrażania zgody albo odmowy na określone świadczenia. To źródła instytucjonalne, których nie należy przekształcać w ogólne pozwolenie do samodzielnego postępowania w konkretnej sytuacji.
+
+Uczestnik kursu powinien rozumieć trzy osobne poziomy decyzji. Po pierwsze: co zespół wiedział w momencie spotkania i jakie rozwiązania rozważał. Po drugie: jaką rekomendację przedstawił, z jakimi warunkami lub zastrzeżeniami. Po trzecie: jakie uzgodnienia rzeczywiście nastąpiły z udziałem osoby, której sprawa dotyczy, oraz co rzeczywiście zrealizowano. Są to osobne pytania. Nie każdy członek zespołu musi być uprawniony do podejmowania dowolnej decyzji, a zapis dyskusji nie zastępuje odpowiedzialności zawodowej. W stanach nagłych bezpieczeństwo jest priorytetem, nie wymóg odbywania kolejnego spotkania lub podpisywania protokołu. Nasz model dotyczy wyłącznie planowych czynności organizacyjnych bez ryzyka.
+
+##### 2. Status warunku w chwili sporządzania zapisu
+
+W papierowej pracowni przyjmijmy pięć kategorii tekstowych:
+
+| Status | Co oznacza w modelu |
+|---|---|
+| O — opcja rozważana | Wariant pojawił się w dyskusji; nie potwierdzono rekomendacji |
+| W — rekomendacja warunkowa | Wariant wskazano pod warunkiem ustalenia konkretnego faktu |
+| R — rekomendacja zespołu | Zespół potwierdził rekomendację w opisanym zakresie, bez otwartego warunku organizacyjnego |
+| U — uzgodnienie z odbiorcą | Odbiorca uczestniczył w rozmowie i potwierdził określony wariant |
+| Z — zrealizowano | Istnieje potwierdzenie wykonania umownej czynności organizacyjnej |
+
+Statusy nie są gotowym zestawem kodów klinicznych. Nie oznaczają także pięciostopniowej skali ważności lub kompetencji. W modelu rekomendacja R nie zastępuje osobnego potwierdzenia U. U nie jest domniemaniem zgody na inne opcje ani na przyszłe aktualizacje. Warunek zapisany w W może zostać spełniony później, ale samo upływanie czasu nie jest dowodem jego spełnienia. Wymaga to wskazania konkretnego źródła lub osoby odpowiedzialnej za weryfikację. W rzeczywistej opiece szczegółowych decyzji i warunków nie należy odtwarzać na podstawie tych kodów.
+
+Zastrzeżenie jednego uczestnika zespołu może dotyczyć dostępności materiału dla odbiorcy, terminu, wiarygodności informacji, kompetencji lub jakiegoś innego aspektu. Nie wolno zamieniać zdania „nie potwierdzono, że materiał jest dostępny” na „potwierdzono brak dostępności”. Równie ważne jest rozpoznanie, czy osoba milcząca miała okazję się wypowiedzieć, czy jej nieobecność była dla omawianego pytania istotna i czy w ogóle ustalono jej stanowisko. Brak sprzeciwu w niepełnym zapisie nie jest dowodem jednomyślności. Nie przypisujemy też nikomu intencji, których nie wyraził.
+
+##### 3. 🔎 Przykład rozwiązany: fikcyjny zespół redakcyjny
+
+Zespół redaguje krótką informację o organizacji zajęć edukacyjnych. Rozważa wersję A dostępną jako tekst i wersję B z elementami wizualnymi. Osoba X jest wyłącznie fikcyjnym odbiorcą informacji, nie pacjentem. W poniedziałek o 09:00 ustalono możliwość zaproponowania B pod warunkiem sprawdzenia dostępności formatu; A nadal pozostawała opcją. O 09:30 osoba odpowiedzialna za sprawdzenie przekazała, że zna nazwę pliku B, lecz nie potwierdziła jego dostępności. O 10:00 fikcyjny odbiorca powiedział, że preferuje tekst, i poprosił o wersję A. O 10:20 osoba redagująca przekazała wiadomość o tym, że A została zatwierdzona jako rekomendacja zespołu. O 10:30 odbiorca potwierdził uzgodnienie A. O 10:40 plik przygotowano, natomiast odbiór przez X nie został potwierdzony.
+
+| Moment | Odnotowany fakt | Właściwy zakres opisu |
+|---|---|---|
+| 09:00 | B zalecana, jeśli dostępny format | W dla B |
+| 09:30 | zidentyfikowano nazwę pliku | nadal W; dostępność niepotwierdzona |
+| 10:00 | prośba o A | preferencja i prośba; nie Z |
+| 10:20 | rekomendacja zespołu dla A | R dla A |
+| 10:30 | odbiorca uzgodnił A | U dla A |
+| 10:40 | przygotowano A | potwierdzenie przygotowania, nie odbioru |
+
+Wniosek szkoleniowy: nie należy wpisywać, że B była końcową uzgodnioną decyzją jedynie dlatego, że pojawiła się w protokole jako rekomendacja warunkowa. Nie należy też twierdzić, że udostępniono A tylko dlatego, że przygotowano plik. Trzeba określić, jakiego działania dotyczy Z. Jeśli Z ma oznaczać wyłącznie przygotowanie, można je przypisać do momentu 10:40. Jeśli ma oznaczać odbiór przez X, brak potwierdzenia i stan pozostaje nieustalony. Obie definicje są logicznie możliwe, ale nie powinny być używane zamiennie w jednym sprawozdaniu.
+
+Ważna jest też różnica pomiędzy nowym rozstrzygnięciem i korektą błędu. Zmiana rekomendacji z B na A po otrzymaniu preferencji odbiorcy stanowi nowe zdarzenie. Nie oznacza, że wcześniejsze rozważenie B nigdy nie nastąpiło. Można je zachować w historii, ze wskazaniem ówczesnego zakresu i warunku. Natomiast gdyby pierwotny protokół omyłkowo pominął warunek dostępności, należałoby w dokumentacji właściwie oznaczyć korektę, zgodnie z jej lokalnymi zasadami. Nie zastępujemy historii wygodniejszym opisem.
+
+~~~mermaid
+flowchart TD
+ A["Opcja omawiana"] --> B{"Rekomendacja potwierdzona?"}
+ B -->|"Nie"| C["Pozostaw O"]
+ B -->|"Tak z warunkiem"| D["W: zapisz warunek i odpowiedzialność"]
+ D --> E{"Warunek potwierdzony?"}
+ E -->|"Nie lub niepewne"| F["Oznacz brak potwierdzenia"]
+ E -->|"Tak"| G["Sprawdź aktualność rekomendacji"]
+ B -->|"Tak bez otwartego warunku"| G
+ G --> H["R: opisz zakres rekomendacji"]
+ H --> I{"Uzgodnienie z odbiorcą?"}
+ I -->|"Tak"| J["U: zakres decyzji"]
+ I -->|"Nieustalone"| K["Nie przypisuj zgody"]
+ J --> L["Weryfikuj konkretną realizację osobno"]
+~~~
+
+**Alternatywa tekstowa:** odróżnij omawianą opcję od rekomendacji, zapisz warunek i sprawdź jego spełnienie; po ustaleniu aktualności rekomendacji odnotuj uzgodnienie i osobno potwierdzenie realizacji. Jeśli któryś etap pozostaje niewiadomy, zachowaj tę informację.
+
+##### 4. Liczby o rekomendacjach nie są oceną skuteczności opieki
+
+W rejestrze ćwiczeniowym pięciu tematów są dwa z uzgodnieniem U i potwierdzonym przekazaniem materiału, jeden z rekomendacją R bez uzgodnienia, jeden z otwartym warunkiem W i jeden z nieustalonym wynikiem rozmowy. Jeżeli pytamy o udział spraw z potwierdzonym uzgodnieniem i przekazaniem, mamy dwa z pięciu, czyli 40 procent. Nie jest to miara poprawy zdrowia ani jakości indywidualnego postępowania. Jeżeli pytamy tylko o odsetek spraw rozstrzygniętych organizacyjnie w określony sposób, musimy uprzednio ustalić definicję. Pozostawienie otwartego warunku może być właściwą ostrożnością, nie porażką pracy zespołu. Wykluczenie tych spraw z mianownika bez jawnej reguły może sztucznie zwiększyć odsetek potwierdzonych realizacji.
+
+##### 5. ✏️ Samodzielna praktyka
+
+**A.** W fikcyjnym protokole zaproponowano wariant L pod warunkiem sprawdzenia czytelności tekstu. Następnego dnia podano jego tytuł, ale nie oceniono czytelności. Jakie dwa stany można potwierdzić? Czy L jest bezwarunkowo rekomendowany? Uzasadnij i zapisz zakres informacji.
+
+**B.** W protokole odbiorca poprosił o wariant M, zespół potwierdził rekomendację i odbiorca ją uzgodnił. Później pracownik przygotował plik, ale odbiór nie został sprawdzony. Wskaż status U oraz odrębne zdarzenie przygotowania. Czego nadal nie wiadomo? Napisz dwa zdania do fikcyjnego dziennika.
+
+**C.** W siedmiu kartach planu są trzy z potwierdzonym uzgodnieniem i przekazaniem, dwa z uzgodnieniem bez potwierdzenia przekazania, jeden z otwartym warunkiem i jeden z nieustalonym statusem. Podaj udział kart z potwierdzonym uzgodnieniem wśród wszystkich siedmiu oraz udział kart z potwierdzonym przekazaniem wśród pięciu z uzgodnieniem. Podaj oba mianowniki. Czy któryś wynik dowodzi skuteczności klinicznej?
+
+**D.** Karta zawiera zdanie „Zespół jednomyślnie zdecydował, że odbiorca przyjmie nowy materiał”, lecz nie zanotowano opinii jednego z nieobecnych członków, nie ma wypowiedzi odbiorcy i zapis dotyczy jedynie rozważanej opcji. Napisz trzyzdaniową poprawę z zaznaczeniem braku i odrębnego statusu odbiorcy. Wyjaśnij, dlaczego na potrzeby szkolenia nie korzystamy z rzeczywistych dokumentów. W realnej sytuacji nagłego zagrożenia nie należy czekać na formalne zakończenie konsylium, lecz uruchomić właściwą pomoc medyczną.
+
+##### 6. Klucz oraz rubryka
+
+**A.** L to rekomendacja warunkowa W, potwierdzono jedynie tytuł pliku. Czytelność nie została ustalona. Nie zapisujemy bezwarunkowej rekomendacji R. **B.** U jest potwierdzeniem uzgodnienia M, plik został przygotowany, lecz odbioru nie potwierdzono. Przykład: „Odbiorca uzgodnił wariant M po potwierdzeniu rekomendacji. Materiał przygotowano; odbiór pozostaje nieustalony.” **C.** Pięć z siedmiu kart zawiera potwierdzone uzgodnienie, czyli około 71,4 procent; trzy z pięciu uzgodnionych mają potwierdzone przekazanie, czyli 60 procent. Wskaźniki odnoszą się do dwóch różnych mianowników i zdarzeń organizacyjnych. Nie są miarą klinicznego wyniku. **D.** „Nowy materiał był rozważaną opcją. Stanowiska nieobecnego członka zespołu nie odnotowano, dlatego nie przypisujemy jednomyślności. Nie ma informacji o uzgodnieniu wariantu z odbiorcą ani o jego realizacji.” Dane prawdziwe nie są potrzebne do wykonania ćwiczenia i wymagają odpowiedniej ochrony.
+
+| Kryterium | Pkt |
+|---|---:|
+| A: warunkowość i dowód spełnienia | 3 |
+| B: uzgodnienie, przygotowanie i brak odbioru | 3 |
+| C: dwa poprawne liczniki/mianowniki, ograniczenie | 3 |
+| D: neutralna dokumentacja, prywatność i bezpieczeństwo | 3 |
+
+Maksimum 12 pkt, proponowany próg 9 pkt. Krytyczny błąd — przypisanie nieistniejącej zgody, nakłanianie do czynności klinicznej bez podstaw albo opóźnianie rzeczywistej pilnej pomocy — wymaga korekty niezależnie od punktów. Próg jest wyłącznie dydaktyczny.
+
+##### 7. 🌍 Źródła i słownik do warsztatu
+
+- [WHO: Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care) — źródło międzynarodowe, angielski, zasady koordynacji i udziału osoby.
+- [NICE NG197: Shared decision making](https://www.nice.org.uk/guidance/ng197) — Wielka Brytania, angielski, 2021; rozmowa i ustalanie przeglądu.
+- [Rzecznik Praw Pacjenta: prawo do informacji](https://www.gov.pl/web/rpp/prawo-do-informacji) oraz [prawo do wyrażania zgody](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych) — Polska, polski; informacja instytucjonalna.
+- 🎬 [Australian Commission on Safety and Quality in Health Care: Shared decision making: patient decision aids](https://www.youtube.com/watch?v=wH8M-WnPsEA) — Australia, angielski, 14.11.2017; animacja o wspieraniu decyzji, nie instrukcja kliniczna.
+- [Center for Fælles Beslutningstagning: Shared Decision Making](https://www.youtube.com/watch?v=Kku1ei1qjaI) — Dania, angielski, 9.02.2021; animacja edukacyjna o rozmowie z zainteresowanym.
+
+Linki potwierdzono wyszukiwaniem 25.12.2026. Nagrania nie zostały pobrane, skopiowane ani transkrybowane. Można wykorzystać opisy zamiast filmów. Pozostałe regiony pominięto z braku właściwych zweryfikowanych źródeł.
+
+**Słownik:** opcja — wariant rozważany; warunek — niezbędny element określonego uzasadnienia; rekomendacja — stanowisko w określonym zakresie; uzgodnienie — potwierdzona decyzja dotycząca określonego wariantu; realizacja — potwierdzone wykonanie zdefiniowanego działania. Podsumowanie: protokół służy wyjaśnianiu odpowiedzialności i aktualnego zakresu decyzji, a nie ukrywaniu rozbieżności lub zgadywaniu zgody.
+
 ---
 
 ## 20. Praktyczny model planu interdyscyplinarnego
