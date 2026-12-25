@@ -6002,7 +6002,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 111.10. Konkordancja z Pismem Świętym
 - Plik: `111_10_konkordancja_z_pismem_swietym.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (537 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](111_10_konkordancja_z_pismem_swietym.md)
 
 #### 111.11. Konkordancja z KKK i KPK
 - Plik: `111_11_konkordancja_z_kkk_i_kpk.md`
