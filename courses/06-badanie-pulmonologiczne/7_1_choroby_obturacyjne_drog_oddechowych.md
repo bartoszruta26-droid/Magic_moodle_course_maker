@@ -152,6 +152,14 @@ Druga karta przedstawia dwa raporty osoby B z odstępem sześciu miesięcy, z r�
 
 **Dokumentacja zaliczenia:** wpisz trzy liczby dla pierwszej karty, dwie brakujące informacje z drugiej karty i jedno pytanie do zespołu. Nauczyciel ocenia uzasadnienie, nie tempo obliczeń. Osoba z trudnością w liczeniu może skorzystać z kalkulatora; wynik ma się zgadzać z danymi i być poprawnie opisany. Nie trzeba wykonywać żadnego badania na żywo.
 
+### 6.1.8. Stacja I: niespójny raport i dwa różne braki jakości (15 min)
+
+Fikcyjny raport w nagłówku zawiera zdanie „brak obturacji”, lecz tabela wskazuje FEV1 1,70 l i FVC 2,60 l po leku, z adnotacją o niepowtarzalności próby. Obliczenie ilorazu daje około 0,654. Zapis tekstowy jest niespójny z arytmetyką, a przydatność kliniczna tabeli nie została potwierdzona. Nie poprawiaj pola rozpoznania na podstawie własnej arytmetyki. Zapisz dwa niezależne zagadnienia do wyjaśnienia: różnicę między opisem a liczbami oraz jakość badania. Osoba odpowiedzialna za raport musi rozstrzygnąć, czy odczytano właściwy zestaw danych i czy jest on przydatny do określonej interpretacji.
+
+W drugim raporcie nagłówek zawiera opis „podejrzenie obturacji”, a wartości liczbowe pochodzą jedynie z etapu przed lekiem. Tu nie występuje ten sam rodzaj sprzeczności: opis jest hipotezą, a wynik potrzebny do określonej weryfikacji nie jest dostępny. W arkuszu odnotuj brak zamiast błędnego „wynik nieprawidłowy”. Można rzetelnie przekazać hipotezę i jej źródło, nie przypisując jej statusu potwierdzonego rozpoznania.
+
+Na koniec przygotuj dwuzdaniowy przekaz dla zespołu. W modelu pierwszym: „W raporcie iloraz z wartości tabeli wynosi 0,654, ale opis nagłówka i adnotacja o jakości wymagają uzgodnienia. Nie zmieniano dokumentacji rozpoznania”. W modelu drugim wskaż brak etapu po leku. Nie kopiuj hipotetycznego przykładu do dokumentacji rzeczywistej osoby. Zaliczenie: prawidłowe działanie matematyczne, wyodrębnienie obu rodzajów problemu oraz odpowiedni odbiorca pytania.
+
 ## 6.2. Kontrola wiedzy i przygotowanie H5P
 
 [Bank pięciu pytań GIFT z informacją zwrotną](question-bank/7_1.gift). Przykłady dotyczą obliczenia ilorazu, brakujących danych po leku, zmienności objawów, interpretacji obrazu rozstrzeni i sytuacji alarmowej. Narzędzie Interactify wygenerowało również quiz H5P o tym samym zakresie, próg 80%. Pakiet binarny nie został wgrany do GitHub — próba pobrania zwróciła HTTP 403. Wersja GIFT zachowuje pytania i rzeczywistą informację zwrotną; nie jest plikiem H5P. Nie potwierdzono importu ani działania w Moodle.
