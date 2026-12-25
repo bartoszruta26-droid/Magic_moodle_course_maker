@@ -1,0 +1,83 @@
+::NAT117_1_01::Etykieta podaje 8 g białka na 100 g produktu. Ile według deklaracji jest w 150 g tej samej postaci?
+{
+=12 g #Mnożymy 8 przez 150/100.
+~8 g #Sprawdź podstawę odniesienia i dane źródłowe.
+~5,3 g #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_02::Co oznacza 6 g białka na 100 g w karcie C?
+{
+=Zawartość odniesioną do 100 g wskazanej postaci #Mianownik 100 g nie jest masą całej partii.
+~Całkowitą ilość niezależnie od masy opakowania #Sprawdź podstawę odniesienia i dane źródłowe.
+~Zalecane dzienne spożycie #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_03::Kiedy można przeliczyć 10 g białka w 200 g na 2,5 g na 100 g gotowego produktu o masie 400 g?
+{
+=Gdy bilans modelu potwierdza zachowanie 10 g w 400 g #Potrzebujemy całkowitej ilości i masy danej postaci.
+~Zawsze, nawet gdy dodano białko #Sprawdź podstawę odniesienia i dane źródłowe.
+~Gdy brak danych o masie końcowej #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_04::Czy spadek wartości na 100 g zawsze oznacza utratę składnika z całej partii?
+{
+=Nie, może zmienić się masa będąca mianownikiem #Ilość i zawartość na jednostkę masy to różne wielkości.
+~Tak, zawsze #Sprawdź podstawę odniesienia i dane źródłowe.
+~Tak, jeżeli spadek wyniósł połowę #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_05::W karcie B jest 12 g białka w 300 g gotowej postaci. Ile przypada na 120 g?
+{
+=4,8 g #12 razy 120/300 daje 4,8.
+~12 g #Sprawdź podstawę odniesienia i dane źródłowe.
+~8 g #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_06::C ma 6 g na 100 g oraz 200 g w opakowaniu. D ma 4 g na 100 g oraz 350 g. Które opakowanie zawiera według danych więcej białka?
+{
+=D, 14 g wobec 12 g #Wartości należy pomnożyć przez masę opakowania w setkach gramów.
+~C, ponieważ 6 jest większe od 4 #Sprawdź podstawę odniesienia i dane źródłowe.
+~Oba zawierają 6 g #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_07::Dla E brakuje masy końcowej i bilansu białka. Co zrobić?
+{
+=Oznaczyć brak podstawy do przeliczenia gotowej postaci #Nieznana wartość nie jest zerem.
+~Przepisać deklarację postaci w sprzedaży #Sprawdź podstawę odniesienia i dane źródłowe.
+~Wstawić zero jako zawartość #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_08::Czy deklarowana masa porcji jest indywidualnym zaleceniem spożycia?
+{
+=Nie, w zadaniu jest podstawą rachunku #Informacja o porcji nie określa indywidualnych potrzeb.
+~Tak, dla każdego dorosłego #Sprawdź podstawę odniesienia i dane źródłowe.
+~Tak, niezależnie od kategorii produktu #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_09::Jak porównać dwie deklaracje na 100 g w różnych postaciach produktu?
+{
+=Sprawdzić postacie oraz dane o masie i bilansie #Porównanie wymaga zgodności podstaw i kontekstu.
+~Porównać same liczby bez etykiet #Sprawdź podstawę odniesienia i dane źródłowe.
+~Przyjąć, że różnica jest chorobą #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_10::Czy poprawne obliczenie ilości białka potwierdza działanie lecznicze?
+{
+=Nie, arytmetyka opisuje ilość, nie efekt kliniczny #Brak danych klinicznych i kontekstu nie pozwala wnioskować o leczeniu.
+~Tak, zawsze #Sprawdź podstawę odniesienia i dane źródłowe.
+~Tak, jeśli produkt ma większą wartość na 100 g #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_11::Które źródło opisuje europejski kontekst informacji odżywczej?
+{
+=Rozporządzenie UE 1169/2011 #W UE właściwe źródło to akt prawny oraz oficjalne objaśnienia.
+~Film FDA jako prawo UE #Sprawdź podstawę odniesienia i dane źródłowe.
+~Reklama fikcyjnego produktu #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
+
+::NAT117_1_12::Która notatka pozwala odtworzyć rachunek?
+{
+=Postać produktu, jednostka, masa, ilość i ograniczenia #Jawne składowe i podstawy umożliwiają kontrolę obliczenia.
+~Tylko liczba końcowa #Sprawdź podstawę odniesienia i dane źródłowe.
+~Sama ocena jakości produktu #Nie utożsamiaj ilości, porcji ani wniosku zdrowotnego.
+}
