@@ -1110,5 +1110,125 @@ Poniższe pozycje stanowią punkt wyjścia do dalszej nauki. Wytyczne aktualizuj
 
 ---
 
+## 1.7.27. 📊 Pracownia epidemiologiczna — porównanie częstości zaburzeń przy różnym wieku populacji
+
+**Czas:** 105 minut. **Forma:** teoria, papierowe modele populacji oraz interpretowanie tabel i wykresów. To rozszerzenie przeglądu zaburzeń endokrynologicznych o sposób czytania danych epidemiologicznych. Wszystkie liczby modelowe, kategorie wieku i hipotetyczne oznaczenia zaburzenia Z wymyślono na potrzeby nauki. Nie odpowiadają rzeczywistym wskaźnikom żadnej choroby. Nie ustalamy rozpoznań, nie prognozujemy ryzyka pojedynczej osoby, nie wykonujemy badań ani nie proponujemy indywidualnych interwencji.
+
+### A. Cele i organizacja stanowiska
+
+Po warsztacie uczestnik potrafi:
+
+- odróżnić liczbę osób z określoną cechą w chwili obserwacji od liczby nowych przypadków w danym okresie;
+- obliczyć surowy udział cechy w modelowej populacji oraz udziały w jej podgrupach;
+- wyjaśnić znaczenie struktury wieku i jej wpływ na wynik całej populacji;
+- zastosować prostą standaryzację bezpośrednią na dwóch fikcyjnych grupach i uzasadnić wybór wspólnych wag;
+- rozpoznać, kiedy standard ważenia albo reguła rejestracji uniemożliwia uczciwe porównanie;
+- przedstawić ograniczenie wyniku bez przypisywania przyczyn, cech lub rozpoznania pojedynczym ludziom.
+
+Przygotuj trzy kartki A4, tabelę danych, kalkulator oraz dwa zestawy umownych wag. Można prowadzić obliczenia bez rysowania; wszystkie dane są tekstowe. W pracy w parach jedna osoba kontroluje licznik i mianownik, druga sprawdza wagi, następnie uczestnicy zamieniają się rolami. Nie pytamy o wiek, masę ciała, rozpoznania ani wywiad zdrowotny osób obecnych na zajęciach. Rozkład czasu: 20 minut teorii, 25 minut przykładu rozwiązania, 15 minut drugiej koperty, 30 minut zadań samodzielnych, 15 minut omówienia.
+
+### B. Teoria — co dokładnie przedstawia liczba w raporcie?
+
+W endokrynologii spotykamy zarówno opis grupy osób objętych opieką, jak i wyniki badań populacyjnych. Są to różne źródła wiedzy. W przeglądach cukrzycy, chorób tarczycy czy innych zaburzeń można znaleźć wskaźniki odnoszone do wieku oraz określonej populacji. WHO opisuje metodę obliczania wskaźnika chorobowości cukrzycy i zaznacza znaczenie standaryzacji wieku przy porównaniach między populacjami albo w czasie [23]. Epidemiologia posługuje się także miarami zapadalności, odnoszącymi się do nowych zdarzeń w zdefiniowanym okresie. CDC wskazuje, że nie należy mieszać istniejących i nowych przypadków jako tej samej kategorii zliczania [24].
+
+Jeżeli w dniu T w modelowej grupie 100 osób znajduje się 20 oznaczonych literą Z, punktowy udział Z wynosi 20%. Nie znamy jednak liczby nowych przypadków w roku, ponieważ nie ma informacji o momencie wystąpienia cechy. Jeżeli w innym arkuszu zapisano 20 nowych oznaczeń wśród 80 osób początkowo bez Z, przy kompletnym śledzeniu przez określony okres udział nowych przypadków w tej grupie wyniósłby 25%. Wskaźniki odnoszą się do innych mianowników i innych pytań. Nie wolno odejmować od siebie tych dwóch liczb, by obliczyć wyleczenia, ani stosować którejkolwiek jako prawdopodobieństwa dla konkretnego człowieka.
+
+Nawet wtedy, gdy dwa raporty dotyczą tej samej miary w porównywalnym momencie, mogą opisywać populacje o różnej strukturze wieku. W modelu, w którym częstość Z jest większa w jednej grupie wieku niż w drugiej, całkowity udział zależy zarówno od częstości wewnątrz grup, jak i od liczby osób w poszczególnych grupach. Jeżeli populacja ma większy udział starszej grupy, surowy wskaźnik może być wyższy mimo identycznych częstości wieku w obu populacjach. To matematyczna cecha średniej ważonej, nie dowód, że osoby w danym wieku „muszą” mieć zaburzenie.
+
+Standaryzacja bezpośrednia jest sposobem odniesienia wskaźników w obu porównywanych populacjach do wspólnej struktury wieku. CDC opisuje zastosowanie wag odpowiadających udziałowi konkretnych grup w populacji standardowej [25]. W warsztacie używamy wyłącznie dwóch umownych grup G1 i G2, które symbolizują przedziały wieku, ale nie mają przypisanych konkretnych lat. Żadne z użytych wag nie pochodzą z rzeczywistej populacji standardowej WHO ani państwowego rejestru. W praktyce badacze wybierają odpowiedni standard i opisują metodę. Jeżeli dane odnoszą się do różnych definicji, stanów lub sposobów obserwacji, standaryzacja wieku nie naprawi innych problemów porównywalności.
+
+| Miara w modelu | Dane potrzebne | Czego nie rozstrzyga |
+|---|---|---|
+| Udział surowy w dniu T | Wszystkie istniejące oznaczenia Z oraz pełna populacja objęta oceną | Wpływ samego wieku, przyczyna różnicy i zapadalność |
+| Udział w grupie wieku | Liczba Z i liczba osób w tej samej grupie | Udział w całej populacji bez wag |
+| Udział standaryzowany | Wszystkie udziały grupowe i jedna wspólna struktura standardowa | Rzeczywista liczba Z, jeżeli struktura populacji jest inna |
+| Udział nowych przypadków | Nowe zdarzenia i grupa początkowo bez Z, ze znanym śledzeniem | Punktowy udział istniejących przypadków |
+
+Założenie rachunkowe: każda osoba występuje w jednej grupie wieku, a klasyfikacja Z w modelu jest już podana. Nie klasyfikujemy osób na podstawie pomiarów, objawów ani cech wyglądu.
+
+### C. Przykład rozwiązany krok po kroku — inny skład, jednakowe udziały grupowe
+
+| Populacja | Grupa | Liczba osób modelowych | Liczba Z |
+|---|---|---:|---:|
+| A | G1 | 80 | 8 |
+| A | G2 | 20 | 8 |
+| B | G1 | 20 | 2 |
+| B | G2 | 80 | 32 |
+
+**Krok 1 — obliczenie udziałów surowych.** A obejmuje 100 osób i 16 oznaczeń Z: 16%. B obejmuje 100 osób i 34 oznaczenia Z: 34%. Różnica surowa B minus A wynosi 18 punktów procentowych. Obie liczby są matematycznie poprawne dla własnych modelowych populacji. Nie wolno mówić, że wartość surowa jest błędna tylko dlatego, że różni się od standaryzowanej.
+
+**Krok 2 — rozdzielenie podgrup.** W A, G1: 8/80 = 10%; G2: 8/20 = 40%. W B, G1: 2/20 = 10%; G2: 32/80 = 40%. Udziały w obu grupach wieku są identyczne. Populacja B zawiera jednak czterokrotnie więcej osób z G2 niż A. Większy udział G2, gdzie Z występuje w modelu częściej, wpływa na udział surowy całej B.
+
+**Krok 3 — wspólna struktura.** Wybieramy dla ćwiczenia standard dydaktyczny T50, którego udział G1 i G2 wynosi odpowiednio 0,5 i 0,5. Dla A wynik standaryzowany to 0,5 × 10% + 0,5 × 40% = 25%. Dla B wynik wynosi również 25%. Różnica wynosi 0 punktów procentowych. Wagi są takie same dla obydwu populacji i sumują się do jedności. To przekształcenie nie zmienia rzeczywistych liczebności modelowych, czyli 16 oraz 34. Odpowiada na pytanie o udziały przy hipotetycznej wspólnej strukturze.
+
+**Krok 4 — alternatywny standard.** Gdy prowadzący zmieni wspólne wagi na T70: G1 0,7, G2 0,3, wynik dla obu zbiorów wyniesie 0,7 × 10% + 0,3 × 40% = 19%. Wyniki bezwzględne zmieniły się z 25% na 19%, pomimo identycznego wejścia. Różnica między A i B nadal wynosi 0 punktów procentowych. Z tego względu raporty powinny określać, jaka struktura jest źródłem wag.
+
+**Krok 5 — poprawny podpis.** „W dniu T w obu zbiorach 100 kart: surowy udział Z w A 16%, B 34%, natomiast udziały w podgrupach G1 i G2 są identyczne (10% i 40%). Przy wspólnym umownym standardzie T50 obie wartości standaryzowane wynoszą 25%. Różnica surowa w tym modelu wynika matematycznie z innego składu grup; nie dowodzi różnej przyczyny zaburzenia, jakości opieki ani osobistego ryzyka”.
+
+### D. Druga koperta — gdy zmienia się także udział w podgrupach
+
+Dla populacji C mamy w G1 100 osób i 20 Z, G2 100 osób i 30 Z. D wynosi odpowiednio G1 100 osób i 10 Z, G2 100 osób i 40 Z. Surowe udziały obu populacji są jednakowe: 50/200 = 25%. Przy standardzie T50 również otrzymujemy 25% dla każdej. W G1 udział C jest jednak o 10 punktów procentowych wyższy niż D, a w G2 o 10 punktów niższy. Wspólny wynik może więc ukrywać przeciwne różnice w podgrupach. Nie znaczy to, że wskaźnik standaryzowany nie ma wartości, lecz nie należy go przedstawiać w oderwaniu od struktury danych.
+
+Przy standardzie T70 C wynosi 0,7 × 20% + 0,3 × 30% = 23%, D wynosi 0,7 × 10% + 0,3 × 40% = 19%. Różnica C minus D wynosi +4 punkty procentowe. Przy standardzie T30 (G1 0,3, G2 0,7) C wynosi 27%, a D 31%, różnica −4 punkty procentowe. Kolejność zależy od wybranych wag, ponieważ kierunek różnicy jest odmienny w dwóch grupach. Dobieranie wag po uzyskaniu wyniku w celu pokazania pożądanego rankingu byłoby nierzetelne. W prawdziwych badaniach standard dobiera się zgodnie z celem i opisuje wraz z metodą.
+
+### E. Niepełne dane i ograniczenia
+
+Populacja E ma G1: 60 kart i 12 Z, natomiast dla G2 40 kart bez informacji o Z. W G1 udział wynosi 20%. Udział w G2 pozostaje nieznany. Nie da się wyznaczyć dokładnej wartości standaryzowanej dla T50. Można podać, że na podstawie modelowej arytmetyki przy każdych dwóch możliwych skrajnych scenariuszach, wszystkie G2 bez Z albo wszystkie z Z, wartość standaryzowana mieściłaby się między 10% a 60%. W danej chwili nie znamy żadnego z tych scenariuszy jako prawdziwego. To nie jest przedział ufności ani ocena rzeczywistego ryzyka. Jest to zakres możliwości wynikających wyłącznie z braku danych.
+
+Także przy pełnym zestawie trzeba sprawdzić, czy porównywane źródła obejmują ten sam okres, definicję przypadku, zakres wieku i jednostkę zliczania. Rejestr świadczeń zdrowotnych, rejestr wydanych dokumentów i badanie reprezentatywne populacji nie muszą dostarczać tej samej informacji. Uczestnik nie łączy prawdziwych danych w arkuszu kursu i nie próbuje samodzielnie odtworzyć pełnej historii osoby. Pytanie o zastosowanie kliniczne wyników należy skierować do lekarza; sygnał bezpośredniego zagrożenia wymaga pilnej pomocy, nie czekania na obliczenia epidemiologiczne.
+
+```mermaid
+flowchart TD
+ A["Ustal miarę, okres i definicję Z"] --> B["Sprawdź zakres grup i liczebności"]
+ B --> C{"Czy wszystkie udziały grupowe są znane?"}
+ C -->|Nie| D["Oznacz brakujące dane i ograniczenie"]
+ C -->|Tak| E["Policz udziały surowe i grupowe"]
+ E --> F["Wybierz wspólną opisaną strukturę wag"]
+ F --> G["Oblicz udział standaryzowany"]
+ G --> H["Porównaj również każdą grupę"]
+ D --> I["Przekaż wynik bez diagnozy i przypisywania przyczyn"]
+ H --> I
+```
+
+**Alternatywa tekstowa:** określ, czy liczba dotyczy istniejących czy nowych przypadków oraz jaki obejmuje okres i populację. Sprawdź kompletność udziałów grupowych. W razie braku danych pozostaw ograniczenie. Przy pełnych danych policz osobne udziały, zastosuj wspólne wagi, porównaj podgrupy i przedstaw wynik bez nadinterpretacji. Diagram nie służy kwalifikowaniu do badań ani terapii.
+
+### F. 📝 Zadania do samodzielnego rozwiązania
+
+1. **Skład populacji (3 pkt).** A: G1 60 kart, 6 Z; G2 40 kart, 20 Z. B: G1 40 kart, 4 Z; G2 60 kart, 30 Z. Oblicz udziały surowe, grupowe i wartości standaryzowane dla T50. Wyjaśnij różnicę surową.
+2. **Zmiana wag (2 pkt).** Dla modelu z zadania 1 oblicz wartości T80 (G1 0,8, G2 0,2). Czy zmieniła się liczba Z w tabeli? Uzasadnij.
+3. **Nieznany udział (2 pkt).** F ma G1 50 kart, 10 Z, brak wyniku G2. Dla T50 oblicz wyłącznie znany składnik ważonej sumy i wskaż, czego brakuje do pełnego wyniku.
+4. **Nowe i istniejące (2 pkt).** W chwili T0 wśród 100 osób jest 20 Z. W trakcie okresu T1 wśród początkowych 80 osób bez Z pojawia się 8 nowych oznaczeń, wszystkie są obserwowane do końca okresu. Oblicz punktowy udział Z w T0 i udział nowych przypadków w T1 w początkowej grupie bez Z. Nie ustalaj chorobowości w T1 bez dodatkowej informacji.
+5. **Raport popularnonaukowy (3 pkt).** Fikcyjna gazeta pisze: „Placówka D ma wyższy odsetek zaburzeń, więc gorzej prowadzi opiekę”, lecz nie podaje grup, zakresu wieku ani definicji przypadków. Napisz trzyzdaniową odpowiedź: co wiadomo, czego brakuje i co trzeba sprawdzić. Nie formułuj rankingu placówek ani zaleceń klinicznych.
+
+### G. Klucz i rubryka 12-punktowa
+
+1. A surowo 26%, B 34%. W obydwu modelach G1 = 10%, G2 = 50%. T50 daje 30% w obu. Różnica surowa wynika ze składu populacji.
+2. T80 dla obu: 0,8 × 10% + 0,2 × 50% = 18%. Liczby Z pozostają 26 i 34. Zmieniły się wagi, nie obserwacje.
+3. Składnik G1 = 0,5 × 20% = 10 punktów procentowych; brak udziału G2, zatem nie ma dokładnego wyniku. Nie wolno uznać drugiego składnika za zero.
+4. Punktowo T0 20/100 = 20%; nowy udział w grupie bez Z w T1 8/80 = 10%. Brakuje informacji o stanie wszystkich osób na końcu okresu, dlatego nie ustalamy końcowego udziału istniejących Z.
+5. Przykład: „Materiał podaje różnicę nieopisanych odsetków, lecz nie pozwala ustalić ich zakresu. Brakuje definicji przypadków, okresu, podziału wieku i informacji o doborze danych. Przed interpretacją potrzebne są porównywalne udziały grupowe, ewentualna standaryzacja oraz kompetentna ocena metodologiczna; nie wynika z tego jakość opieki”.
+
+**Rubryka:** 1 — 3 pkt (surowe, grupowe i standaryzowane wraz z uzasadnieniem); 2 — 2 pkt (wynik i wyjaśnienie); 3 — 2 pkt (znany składnik, brak pełnego wyniku); 4 — 2 pkt (obie miary i zakres); 5 — 3 pkt (fakt, ograniczenie, właściwa propozycja weryfikacji). Maksimum 12 pkt. Błędy krytyczne: samodzielne diagnozowanie, przypisywanie osobie ryzyka ze wskaźnika populacyjnego lub ignorowanie objawu alarmowego. Wymagają omówienia i ponownej odpowiedzi niezależnie od punktów.
+
+### H. 🌍 Słownik i źródła uzupełniające
+
+**Chorobowość punktowa:** udział osób spełniających określoną definicję w danej chwili. **Zapadalność:** występowanie nowych przypadków w określonym okresie. **Waga:** udział grupy w wybranej strukturze referencyjnej. **Standaryzacja bezpośrednia:** zastosowanie wspólnych wag do wskaźników grupowych. **Punkt procentowy:** jednostka różnicy dwóch procentów. **Niepełna obserwacja:** brak informacji niezbędnej do określenia wskaźnika. **Uogólnienie:** wnioskowanie poza zbadanym zbiorem, wymagające odpowiedniej metodologii.
+
+23. WHO, [Diabetes prevalence — metadane wskaźnika](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/3356), EN, stan 25.12.2026; porównaj typ źródła oraz komentarz dotyczący wieku.
+24. CDC, [Describing Epidemiologic Data, Field Epi Manual](https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html), EN, 2024 według metadanych; różne miary częstości.
+25. CDC/NCHS, [Age adjustment — Health, United States](https://www.cdc.gov/nchs/hus/sources-definitions/age-adjustment.htm), EN, 2026; opis metody bezpośredniej i wag.
+26. Polska, [NFZ — raport otyłość i jej konsekwencje](https://www.nfz.gov.pl/aktualnosci/aktualnosci-centrali/europejski-dzien-walki-z-otyloscia-nowy-raport-nfz-otylosc-i-jej-konsekwencje%2C8611.html), PL, 2024; przykład informacji z danych świadczeń, nie tożsamy z badaniem populacyjnym.
+27. Czechy, [ÚZIS — opracowanie cukrzycy i chorób sercowo-naczyniowych](https://kdp.uzis.cz/res/guideline/8-diabetes-cvs-onemocneni-final.pdf#page=18), CS, 2022 według metadanych; wykresy wieku, odczyt rodzaju źródła.
+28. Słowacja, [NCZI — rocznik zdrowotny 2024](https://nczisk.sk/Documents/rocenky/2024/Zdravotnicka_rocenka_Slovenskej_republiky_2024.pdf#page=96), SK; zestawienie według grup wieku, opis populacji i jednostki.
+29. WHO, [Диабет](https://www.who.int/ru/news-room/fact-sheets/detail/diabetes), RU, 11.11.2026.
+30. WHO, [糖尿病](https://www.who.int/zh/news-room/fact-sheets/detail/diabetes), ZH, 2026. Pozycje 29–30 to wersje językowe jednego materiału, nie dwa niezależne badania.
+31. CDC, [Introduction to Epidemiology — YouTube](https://www.youtube.com/watch?v=4oaQUAnA6nY), EN, 2016, oficjalny kanał CDC według dostępnych metadanych. W ćwiczeniu sprawdź tytuł, nadawcę i opis dotyczący czasu, miejsca i populacji. Nie odtwarzano materiału ani nie kopiowano treści.
+
+**Zadanie medialne:** porównaj nagłówek raportu z metadanymi wskaźnika; ustal, czy licznik oznacza wszystkie osoby z cechą, nowe przypadki, czy świadczenia. Jeżeli dostępny jest tylko nagłówek, zaznacz brak danych. Wersje językowe i powtórzone komunikaty nie są niezależnymi źródłami dowodów.
+
+**Status:** autorski materiał do recenzji epidemiologa i endokrynologa. Źródła odczytano 25.12.2026. Bez badań na osobach, diagnoz, terapii ani importu Moodle.
+
+---
+
 **Koniec rozdziału 1.7.**  
 **Punkt następny według konspektu:** 1.8. Znaczenie interdyscyplinarności w endokrynologii.
