@@ -161,6 +161,90 @@ Hiponatremia może być:
 
 Hipernatremia najczęściej oznacza hipertonijność, ale wynik także należy potwierdzić i interpretować z uwzględnieniem glukozy, mocznika i możliwych interferencji.
 
+#### 4.4.1. 🔬 Warsztat: metoda oznaczenia sodu, faza wodna i pozorna zmiana wyniku
+
+**Zakres i cele.** Uczestnik odróżnia pomiar metodą bezpośrednią i pośrednią ISE (ion-selective electrode, elektroda jonoselektywna), rozumie wpływ udziału fazy wodnej na oznaczenie, odróżnia arytmetyczną różnicę między raportami od biologicznej zmiany stężenia oraz opisuje niewiadome w dokumentacji. Podkreślamy potrzebę sprawdzenia rodzaju materiału, metody, czasu zdarzenia i statusu wyniku przed zestawianiem danych. To rozwinięcie krótkiego zagadnienia pseudohiponatremii z części 4.4, powiązane z teorią osmolalności w części 3.2 oraz organizacją monitorowania w części 19.
+
+Wszystkie ćwiczenia korzystają z papierowych modeli z umownymi jednostkami. Nie stosujemy rzeczywistych próbek krwi, nie wykonujemy pobrań, rozcieńczeń, pomiarów, przygotowania analizatora ani procedur diagnostycznych. Nie przeliczamy wyników klinicznych pomiędzy metodami, nie dobieramy leczenia, nie określamy tempa korekcji sodu, ilości płynów czy leków. Gdy rzeczywista osoba jest w stanie nagłym, nie wolno opóźniać pomocy dla weryfikacji zadania matematycznego. Rozbieżności dokumentacji i wyniki wymagające pilnej oceny przekazuje się właściwemu zespołowi zgodnie z procedurą. W tej lekcji nie uczymy samodzielnego rozpoznawania przyczyny zaburzenia ani decyzji terapeutycznych.
+
+##### 1. Teoria: co oznacza wynik i skąd może pochodzić różnica metod?
+
+W osoczu, poza wodą, znajdują się m.in. białka i lipidy. Jony sodu obecne w środowisku wodnym współtworzą właściwości osmotyczne płynów ustrojowych. Stężenia wyrażane na jednostkę objętości i aktywność jonów nie są identycznymi pojęciami. Elektroda jonoselektywna odpowiada na aktywność wybranego jonu; analizator przelicza sygnał zgodnie ze swoją kalibracją i konwencją raportowania. Wynik raportowany jako stężenie sodu w osoczu nie musi być bezpośrednio odczytaną liczbą moli na litr samej wody osocza. To istotne, kiedy próbujemy zrozumieć rozbieżności pomiędzy metodami.
+
+W metodzie pośredniej ISE próbka jest rozcieńczana przed pomiarem przez analizator. Raportowanie sodu opiera się wtedy na odpowiednich założeniach związanych m.in. z udziałem wody w osoczu. Jeśli udział niewodnej części osocza jest wyjątkowo duży z powodu zwiększonej zawartości lipidów lub białek, założenia te mogą przestać dobrze opisywać rzeczywistą próbkę. Może pojawić się zaniżony wynik w odniesieniu do wartości istotnej dla oceny wodnej fazy. W metodzie bezpośredniej ISE oznaczenie odbywa się bez tego wstępnego rozcieńczenia próbki, przez co ta metoda nie podlega klasycznemu efektowi wykluczenia elektrolitów na takiej samej zasadzie jak metoda pośrednia [W1–W3]. 
+
+Nie oznacza to, że każdy niższy odczyt na aparacie stosującym metodę pośrednią jest artefaktem, a każdy odczyt na urządzeniu bezpośrednim jest nieomylny. Różnice mogą dotyczyć m.in. materiału (pełna krew, surowica, osocze), metody, czasu, kalibracji, warunków pomiaru, jakości i identyfikacji próbki. Badanie porównawcze 2016/2017 [W3] wskazuje, że nawet wyniki z bezpośredniego ISE mogą różnić się zależnie od analizowanego materiału. Różnica metod nie jest wartością stałą, którą można dodać do dowolnego późniejszego raportu. Prawidłowe rozstrzygnięcie wymaga współpracy kompetentnego personelu laboratorium i zespołu klinicznego.
+
+Pseudohiponatremia jest pojęciem opisującym pozornie niskie stężenie sodu w określonym kontekście pomiarowym. Nie jest to synonim każdej hiponatremii przy prawidłowej lub zwiększonej osmolalności. Przykładowo inne efektywne osmole, w tym glukoza, mogą prowadzić do rzeczywistej zmiany toniczności i rozmieszczenia wody. Wynik osmolalności dotyczy całkowitego efektu osmotycznego, natomiast toniczność odnosi się do wpływu substancji na rozmieszczenie wody przez błony komórek. Te wielkości trzeba rozpatrywać osobno. Sam raport metody ISE, informacja o lipemii lub pojedyncza osmolalność nie rozstrzyga stanu klinicznego ani możliwości współwystępowania zaburzeń. W opiece nad konkretną osobą zespół uwzględnia m.in. spójność badań i stan kliniczny; uczestnik nie wykonuje tu algorytmu diagnostycznego.
+
+W europejskich wytycznych z 2014 r. [W1] przedstawiono znaczenie metod oznaczania sodu w kontekście pseudohiponatremii. To historyczne opublikowane źródło formalne wspierające wyjaśnienie mechanizmu. Nie jest podstawą do stosowania w tym kursie aktualnych zaleceń leczenia. Analiza metodyczna pozostaje ważna; przed jakimikolwiek decyzjami klinicznymi konieczne są aktualne zatwierdzone procedury i źródła. Nie korzystamy z nieopublikowanych projektów wytycznych ani materiałów przeznaczonych do poufnej recenzji.
+
+##### 2. Model pojęciowy, nie obliczanie klinicznego sodu
+
+Wyobraź sobie dwa papierowe pudełka, każde mieszczące 10 identycznych kartoników objętości. W każdym białe kartoniki reprezentują wodę, szare część niewodną. Woda w obu pudełkach zawiera po dwa kolorowe żetony na kartonik. Nie są to jony sodu, cząsteczki, prawdziwa próbka ani stosunki fizjologiczne. Liczby zostały dobrane tak, by jasno pokazać różnicę matematyczną między ilością żetonów przypadającą na wodną część modelu a ilością przypadającą na całe pudełko. 
+
+| Model | Kartoniki wodne | Kartoniki niewodne | Żetony w wodzie | Żetony na kartonik wodny | Żetony na kartonik całego pudełka |
+|---|---:|---:|---:|---:|---:|
+| A | 8 | 2 | 16 | 16/8=2 | 16/10=1,6 |
+| B | 5 | 5 | 10 | 10/5=2 | 10/10=1,0 |
+
+W modelu A i B gęstość żetonów w wodzie jest taka sama. Udział wody wynosi jednak odpowiednio 8/10 i 5/10, zatem liczby na kartonik całego pudełka różnią się. Właśnie tyle ma pokazać model. Nie zakładamy, że raport z realnego bezpośredniego ISE równa się kolumnie „żetony na kartonik wodny”, a raport pośredniego ISE kolumnie „na kartonik całego pudełka”. Analizator korzysta z kalibracji i skomplikowanych konwencji, a w rzeczywistych pomiarach mogą wystąpić różne interferencje. Z modelu nie wyprowadzamy przelicznika stężenia sodu, ilości białek czy lipidów ani rozpoznania pseudohiponatremii. Jest tylko analogia do różnego mianownika. Zmiana liczby na całe pudełko nie dowodzi biologicznej zmiany aktywności jonowej w wodzie. 
+
+Zauważ również drugi aspekt: dwa modele mogą mieć tyle samo żetonów na całe pudełko, lecz różną liczbę kartoników wodnych. Przykładowo każde zawiera 12 żetonów i 10 kartoników łącznie, pierwsze 6 wodnych, drugie 4. W obu liczba na całe pudełko wynosi 1,2. W wodnej części pierwszego jest 12/6=2, drugiego 12/4=3. Identyczność liczby z całego pudełka nie gwarantuje identycznej gęstości w fazie wodnej. Nie jest to sposób na obliczanie stężenia lub korekcji u człowieka.
+
+##### 3. 📋 Przykład rozwiązany: karty fikcyjnego laboratorium
+
+Model raportów K obejmuje abstrakcyjne jednostki R, bez przeliczenia na wartości laboratoryjne. Etykieta D lub I oznacza metodę bezpośrednią lub pośrednią w umownym raporcie; nie są to rzeczywiste odczyty ISE. Identyfikatory P1/P2 oznaczają zdarzenia rejestracji próbki, a X/Y różne matryce opisane w fikcyjnych danych. W tym modelu uprawniony autor wyraźnie potwierdził porównywalność D w X dla P1 i P2.
+
+| Karta | Zdarzenie | Metoda | Matryca | Wynik R | Status |
+|---|---|---|---|---:|---|
+| K1 | P1 | I | X | 12 | zaakceptowany |
+| K2 | P1 | D | X | 15 | zaakceptowany |
+| K3 | P2 | D | X | 14 | zaakceptowany |
+| K4 | P2 | D | Y | 17 | zaakceptowany, brak zgodności matrycy |
+| K5 | P2 | I | X | — | wynik oczekiwany |
+
+K1 i K2 odnoszą się do jednego zdarzenia, dwóch odmiennych metod. Różnica surowych liczb wynosi 15-12=3 R. To różnica międzymetodowa w modelu, nie zmiana w czasie. K2 i K3 tworzą potwierdzoną parę tej samej metody i matrycy; różnica później minus wcześniej to 14-15=-1 R. Jest to opis liczbowy dwóch zapisów w modelu, nie dowód klinicznej zmiany sodu, nie tempo korekcji ani informacja o potrzebnej terapii. K4 ma inną matrycę, więc nie podmieniamy nim K3 w celu uzyskania większego wyniku. Nie wolno bez potwierdzenia rozciągać porównywalności D na każdy rodzaj materiału. K5 pozostaje oczekiwany. Nie znamy jego wartości i nie wpisujemy 0 R. Nie uśredniamy K1 i K2 w „poprawiony” wynik ani nie stosujemy różnicy 3 R jako korekty K5.
+
+Przykładowy zapis do kompetentnego zespołu: „Dla zdarzenia P1 istnieją dwie metody I oraz D w X z odmiennymi zapisami 12 i 15 R. D/X P1–P2 są oznaczone jako porównywalne; różnica modelowa -1 R. D/Y P2 to odrębna matryca; I/X P2 oczekuje. Proszę o wyjaśnienie różnic metod i materiału oraz powiadomienie o aktualnym statusie K5”. Właściwe laboratorium może wskazać powód rozbieżności i sposób udostępnienia zweryfikowanego wyniku. Nie oznacza to zmiany leczenia ani automatycznego przyjęcia jednego wyniku jako jedynego prawdziwego. Zespół kliniczny podejmuje decyzje na podstawie kompletnej oceny.
+
+```mermaid
+flowchart TD
+ A[Odczytaj identyfikator czas i matryce] --> B[Odczytaj metode ISE i status wyniku]
+ B --> C{Czy metoda i kontekst sa porownywalne?}
+ C -->|Nie lub nie wiadomo| D[Zapisz oddzielnie i wyjasnij]
+ C -->|Tak| E[Porownaj w ramach tej samej metody]
+ D --> F[Przekaz dane i rozbieznosci kompetentnemu zespolowi]
+ E --> F
+ F --> G[Nie odtwarzaj diagnozy ani tempa terapii]
+```
+
+**Opis tekstowy:** ustal identyfikator zdarzenia, czas i matrycę, następnie metodę oraz status. Jeśli metoda lub kontekst nie są porównywalne, zachowaj wyniki osobno i uzyskaj wyjaśnienie. Gdy porównywalność potwierdzono, opisz różnicę tylko w obrębie tej samej metody. Przekaż kompletne fakty i rozbieżności kompetentnemu zespołowi, nie ustalaj diagnozy ani tempa terapii.
+
+##### 4. ✍️ Praca własna
+
+A. W pudełku Q jest 12 kartoników, z czego 9 wodnych, i 18 żetonów. W pudełku R jest także 12 kartoników, lecz 6 wodnych, i 12 żetonów. Oblicz liczbę żetonów na kartonik wodny i na kartonik całego pudełka. Wyjaśnij dlaczego różnica jednej wielkości nie dowodzi różnicy drugiej. Nie przeliczaj na jednostki kliniczne.
+
+B. Karta L1: zdarzenie S1, I/X, 20 R; karta L2: S1, D/X, 24 R; karta L3: S2, I/X, 21 R (potwierdzono porównywalność L1/L3); karta L4: S2, D/? — brak oznaczenia matrycy, 25 R. Karta L5 została jawnie opisana jako ponowne przekazanie L2, a nie nowe badanie. Oblicz różnicę L1/L2 i L1/L3; nazwij znaczenie obu. Czy L2/L4 tworzy potwierdzoną parę? Czy L5 dowodzi nowej obserwacji? Podaj konkretne pytanie do laboratorium, bez sugerowania procedury. 
+
+C. Fikcyjna karta M zawiera liczbę 18 R, bez nazwy jednostki klinicznej, godziny pobrania ani metody. Inny dokument ma wpis „zgłoszone objawy” bez szczegółów. Wskaż, czego nauczyłeś się z tej karty i czego nie wiesz. Przygotuj krótką notatkę przekazową, uwzględniającą brak kontekstu i potrzebę właściwej oceny, bez przypisywania przyczyn. Gdy odrębna kartka dydaktyczna mówi o rzeczywistym zagrożeniu życia, wskaż priorytet pomocy przed porządkowaniem danych. Nie odgrywaj czynności ratunkowych.
+
+##### 5. Klucz oraz rubryka
+
+A. Q: 18/9=2 na kartonik wodny, 18/12=1,5 na całe pudełko. R: 12/6=2 na kartonik wodny, 12/12=1 na całe pudełko. Taka sama gęstość wodna, odmienny udział wody. B. L2-L1=4 R, to różnica metod jednego zdarzenia; L3-L1=1 R, to różnica tej samej potwierdzonej pary w czasie, nie rozpoznanie kliniczne. L4 nie ma określonej matrycy, brak potwierdzonej porównywalności; L5 to kopia L2. Pytanie: „Czy matryca, metoda i status L4 są zgodne z udokumentowanymi warunkami L2, i czy laboratorium może wyjaśnić znaczenie raportu?”. Nie polecamy badania ani zmiany wartości. C. Jedna liczba bez kontekstu nie rozstrzyga porównywalności; objawy zgłoszone, szczegóły niewiadome. Notatka: „Raport M: 18 R, brak czasu, metody i jednoznacznego zastosowania jednostek; osobny zapis wskazuje zgłoszenie objawów bez szczegółów. Proszę o weryfikację dokumentacji i właściwą ocenę osoby”. W realnym nagłym zagrożeniu najpierw odpowiednia pomoc, bez czekania na obliczenia.
+
+Rubryka: 0–2 pkt za sześć kryteriów: odróżnienie mianowników, poprawne obliczenia, odróżnienie metody od czasu, identyfikacja matrycy i kopii, rozpoznanie braków, bezpieczeństwo przekazania. Maksimum 12, 2 pkt poprawne wraz z uzasadnieniem, 1 pkt częściowa odpowiedź, 0 błędna lub brak. Przykładowy dydaktyczny próg 10/12. Nie jest to próg decyzji klinicznych. Krytyczne błędy: wyliczanie terapii i dawek, samodzielna korekta rzeczywistego sodu, opóźnianie pomocy, pobieranie rzeczywistych próbek lub korzystanie z danych prawdziwych osób. Wymagają omówienia i ponownej pracy na fikcyjnych kartach.
+
+##### 6. 📚 Źródła i materiały językowe międzynarodowe
+
+- [W1] European Society of Endocrinology, ESICM, ERA-EDTA, 2014, opublikowana wytyczna *Clinical practice guideline on diagnosis and treatment of hyponatraemia*, część o metodach i osmolalności, angielski: https://academic.oup.com/ejendo/article/170/3/G1/6668028 ; strona towarzystwa z informacją o korekcie: https://www.ese-hormones.org/publications/directory/ese-clinical-guideline-for-the-management-of-hyponatraemia/ — źródło historyczne mechanizmu, nie wskazanie do terapii.
+- [W2] Badanie pierwotne *A new method for determining plasma water content: application in pseudohyponatremia*, 2007, American Journal of Physiology–Renal Physiology, angielski: https://pubmed.ncbi.nlm.nih.gov/17299138/ — porównaj pojęcia fazy wodnej i całego materiału. Nie stosuj procedur ani wzorów z pracy do pacjentów.
+- [W3] Badanie pierwotne *Prevalence of pseudonatremia in a clinical laboratory – role of the water content*, publikacja 2016/2017, angielski: https://pubmed.ncbi.nlm.nih.gov/27676606/ — różnice metody i matrycy; dydaktycznie uzasadnia potrzebę dokumentowania metody, nie uniwersalny przelicznik.
+- [W4] Ewelina Kmin, Dagna Bobilewicz, Polska, 3.08.2017, „Metody potencjometryczne w rutynowych oznaczeniach stężeń jonów sodu i potasu”, Diagnostyka Laboratoryjna 53(3), s.185–190, polski: https://diagnostykalaboratoryjna.eu/issue/12707 — abstrakt i kontekst polskiego nazewnictwa (ISE bezpośrednia i pośrednia).
+- [W5] Yan Zhang, Association for Diagnostics & Laboratory Medicine, USA, 9.12.2021, angielskojęzyczny materiał edukacyjny „Pseudohyponatremia”, seria Pearls of Laboratory Medicine: https://www.youtube.com/watch?v=kzK52v2d58Q — zweryfikowany publiczny tytuł, nadawca, data i opis serii recenzowanych prezentacji; nie odtworzono nagrania i nie sprawdzono praw do jego reprodukcji. Porównaj nazewnictwo z [W1–W4]. Nie kopiujemy prezentacji i nie wykorzystujemy jej jako instrukcji decyzji klinicznych. Inne niezweryfikowane materiały regionalne pominięto.
+
+Stan weryfikacji 25.12.2026. Teoria oparta na opublikowanych źródłach, pudełka, karty i rubryka są autorskim modelem dydaktycznym wymagającym niezależnej recenzji endokrynologicznej i laboratoryjnej. Brak testowania na pacjentach.
+
 ## 5. Hiponatremia: mechanizmy i przyczyny
 
 ### 5.1. Nadmiar wody względem wymienialnych kationów
