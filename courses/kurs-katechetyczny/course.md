@@ -3110,7 +3110,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 52.9. Władza odpuszczania grzechów w tradycji apostolskiej
 - Plik: `52_09_wladza_odpuszczania_grzechow_w_tradycji_apostolskiej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](52_09_wladza_odpuszczania_grzechow_w_tradycji_apostolskiej.md)
 
 #### 52.10. Rozwój sakramentu pokuty
 - Plik: `52_10_rozwoj_sakramentu_pokuty.md`
