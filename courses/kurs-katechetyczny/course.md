@@ -2235,7 +2235,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 38.11. Charyzmat a kompetencje zawodowe
 - Plik: `38_11_charyzmat_a_kompetencje_zawodowe.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](38_11_charyzmat_a_kompetencje_zawodowe.md)
 
 #### 38.12. Charyzmat a władza kościelna
 - Plik: `38_12_charyzmat_a_wladza_koscielna.md`
