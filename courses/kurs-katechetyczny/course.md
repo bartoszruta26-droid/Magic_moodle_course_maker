@@ -2295,7 +2295,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.3. Odpowiedzialność za słowa i czyny
 - Plik: `39_03_odpowiedzialnosc_za_slowa_i_czyny.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji; rozbudowa w toku
+- [Materiał praktyczny](39_03_odpowiedzialnosc_za_slowa_i_czyny.md)
 
 #### 39.4. Odwaga cywilna
 - Plik: `39_04_odwaga_cywilna.md`
