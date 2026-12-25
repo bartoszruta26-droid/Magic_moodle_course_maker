@@ -4669,7 +4669,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 82.8. Małżeństwo jako droga świętości
 - Plik: `82_08_malzenstwo_jako_droga_swietosci.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](82_08_malzenstwo_jako_droga_swietosci.md)
 
 #### 82.9. Familiaris consortio
 - Plik: `82_09_familiaris_consortio.md`
