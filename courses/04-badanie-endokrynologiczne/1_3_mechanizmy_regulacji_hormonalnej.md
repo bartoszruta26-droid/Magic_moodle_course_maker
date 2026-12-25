@@ -440,6 +440,133 @@ Wyróżnia się:
 
 Przykładem fizjologicznego znaczenia jest zmiana odpowiedzi na długotrwałą stymulację receptorów. W niektórych sytuacjach klinicznych podobne mechanizmy uczestniczą w rozwoju oporności na hormon lub w ograniczeniu skuteczności przewlekłej stymulacji.
 
+
+#### 1.3.39a. 🧬 Desensytyzacja, internalizacja i zmiana liczby receptorów: warsztat odróżniania mechanizmów
+
+**Czas:** 75–90 minut. **Forma:** wyłącznie model papierowy i analiza syntetycznych liczb. Nie pobieramy próbek, nie hodujemy komórek, nie podajemy hormonów, agonistów, antagonistów ani suplementów. Nie zmieniamy sposobu leczenia. Wszystkie wartości, symbole i przedziały są wymyślone w celu nauki zależności matematycznych; nie odwzorowują stężeń, dawek ani czasu działania rzeczywistych substancji.
+
+##### 🎯 Cele kształcenia
+
+Po zajęciach uczestnik odróżnia wiązanie ligandu od skuteczności przekazywania sygnału i rozpoznaje, że desensytyzacja jest opisem malejącej odpowiedzi na stymulację. Wyjaśnia różnice między osłabieniem sprzężenia receptora z białkiem G, internalizacją, recyklingiem i spadkiem całkowitej liczby receptorów. Potrafi policzyć odsetki receptorów powierzchniowych oraz wewnętrznych, ocenić prosty bilans i rozpoznać, kiedy jedna obserwacja nie wyjaśnia mechanizmu. Wykorzystuje te umiejętności do krytycznego czytania schematów osi hormonalnych bez wyprowadzania propozycji leczenia z modelu.
+
+##### 📚 Od wiązania sygnału do odpowiedzi tkanki
+
+Receptor to białko uczestniczące w odbiorze informacji. Sygnał zewnątrzkomórkowy może zmienić jego stan konformacyjny, a wewnętrzna część receptora może współdziałać z białkami odpowiedzialnymi za uruchomienie kolejnych etapów odpowiedzi. Wśród receptorów hormonalnych ważną grupę stanowią receptory sprzężone z białkiem G, czyli GPCR. Uczestniczą między innymi w odbiorze sygnałów glukagonu, ACTH, TSH oraz gonadotropin. Nie każdy GPCR jest receptorem dla hormonu, a nie każdy receptor hormonalny jest GPCR. Od typu receptora i tkanki zależy także sposób regulacji.
+
+Jedną z cech układów sygnałowych jest ich dynamiczny charakter. Jeżeli ligand pozostaje obecny, odpowiedź komórki nie musi pozostawać na tym samym poziomie. Mechanizmy regulujące aktywność receptora, białek sygnałowych i dalszych etapów kaskady mogą zmieniać jej intensywność. W wielu receptorach GPCR dobrze udokumentowano rolę kinaz GRK oraz β-arrestyn w osłabieniu sprzężenia z białkami G po stymulacji. Wykład noblowski Roberta Lefkowitza z 2012 r. omawia tę klasę mechanizmów w kontekście badań receptorów adrenergicznych i innych GPCR.
+
+Nie oznacza to, że β-arrestyna zawsze pełni wyłącznie funkcję hamującą. Może także uczestniczyć w organizowaniu innych szlaków sygnałowych. Opis „receptor wyłączony” bywa zatem uproszczeniem: może być rzetelny jedynie w odniesieniu do określonej miary odpowiedzi, na przykład jednego szlaku zależnego od białka G. Nie mówi, że komórka przestała przekazywać wszelkie informacje. Receptory są zróżnicowane pod względem struktury, rodzaju współdziałających białek i sposobu regulacji.
+
+Badania opublikowane w 1992 i 1997 r., dotyczące modelowych receptorów adrenergicznych, dostarczyły doświadczalnego uzasadnienia oddzielnego rozpatrywania fosforylacji, działania arrestyn oraz przemieszczania receptora do wnętrza komórki. Istotna dla dydaktyki jest możliwość rozdzielenia odpowiedzi funkcjonalnej od rozmieszczenia cząsteczek. Wyniki tych badań, przeprowadzonych w wyspecjalizowanych systemach eksperymentalnych, nie uprawniają do przypisywania określonego mechanizmu każdemu stanowi hormonalnemu spotykanemu w praktyce.
+
+##### 🔎 Pięć terminów, które należy traktować oddzielnie
+
+| Pojęcie | Co opisuje | Czego sam fakt nie dowodzi |
+|---|---|---|
+| Desensytyzacja | zmniejszenie odpowiedzi na określony sygnał w porównywalnym warunku | utraty wszystkich receptorów |
+| Rozsprzężenie | osłabienie połączenia funkcjonalnego receptora z danym szlakiem | jego fizycznego zniknięcia z błony |
+| Internalizacja | przemieszczenie receptora z powierzchni do wnętrza | degradacji każdej przemieszczonej cząsteczki |
+| Recykling | powrót części receptorów do błony | pełnego odtworzenia każdej odpowiedzi |
+| Down-regulation | zmniejszenie dostępnej populacji receptorów; zakres pojęcia trzeba określić w badaniu | spadku odpowiedzi wyłącznie przez jeden mechanizm |
+
+W ostatnim wierszu ważne jest sprecyzowanie, czy autor mierzył liczbę receptorów na powierzchni, całą komórkową pulę receptora, ekspresję białka lub zdolność wiązania. W literaturze termin down-regulation bywa stosowany szerzej, dlatego w tej lekcji dla jasności będziemy mówić „zmniejszona całkowita pula” wtedy, gdy odnosi się do sumy receptorów powierzchniowych i wewnętrznych. Nie użyjemy tej nazwy wyłącznie na podstawie spadku liczby punktów widocznych na błonie.
+
+Desensytyzacja homologiczna opisuje przede wszystkim zmianę odpowiedzi danego rodzaju receptorów po ich swoistej stymulacji. Przy desensytyzacji heterologicznej mogą być modyfikowane także inne receptory lub wspólne elementy ich szlaków. W modelu, w którym odpowiedź dwóch receptorów wykorzystujących wspólny przekaźnik maleje, hipoteza o wspólnej regulacji jest sensowna, lecz sama obserwacja dwóch malejących wartości nie dowodzi, który element uległ zmianie. Do rozstrzygnięcia potrzebne byłyby niezależne, właściwe informacje.
+
+##### 🗺️ Diagram losów receptora i odpowiedzi
+
+```mermaid
+flowchart TD
+A["Ligand i receptor na błonie"] --> B["Sygnał przez białko G"]
+B --> C["Regulacja sprzężenia receptora"]
+C --> D["Receptor na błonie o mniejszym sprzężeniu"]
+C --> E["Internalizacja"]
+E --> F["Recykling do błony"]
+E --> G["Degradacja"]
+D --> H["Odpowiedź zależy też od szlaku"]
+F --> H
+G --> H
+```
+
+**Tekst alternatywny:** ligand może zainicjować sygnał przez receptor i białko G. Zmiana regulacji sprzężenia może osłabić tę odpowiedź, chociaż receptor nadal jest na powierzchni. Receptor może również ulec internalizacji; dalszy los obejmuje między innymi powrót do błony lub degradację. Odpowiedź zależy też od elementów szlaku. Diagram zestawia możliwe mechanizmy, nie ma charakteru obowiązkowej sekwencji dla wszystkich GPCR.
+
+##### 🧩 Model papierowy: jedna cząsteczka to jeden znacznik
+
+Na kartce rysujemy dwa obszary nazwane „powierzchnia” i „wnętrze”. Przygotowujemy 20 papierowych kwadratów. Na dziesięciu zapisujemy literę A, na dziesięciu B. Litery nie oznaczają różnych receptorów w rzeczywistej komórce, lecz służą do śledzenia konkretnych kwadratów. Na zewnętrznej stronie kartki zapisujemy umowny wynik odpowiedzi R. Nie stosujemy żadnych odczynników, sprzętu biologicznego, substancji ani urządzeń medycznych. Kartkę traktujemy jako abstrakcyjny układ reprezentujący rozkład znaczników.
+
+W pierwszym układzie kładziemy 16 kwadratów na obszarze powierzchniowym, cztery we wnętrzu. Przypisujemy odpowiedzi R wartość 80 umownych punktów. Następnie tworzymy kolejne fikcyjne wiersze z poniższej tabeli. Kwadraty mogą być przenoszone po kartce, ale do oceny rozumienia nie potrzeba żadnego dotykania uczestników lub rzeczywistych pomiarów. Możemy także wyłącznie czytać tabelę.
+
+| Stan | Receptory powierzchniowe S | Receptory wewnętrzne W | Całkowita pula N | Wynik R |
+|---|---:|---:|---:|---:|
+| A, początkowy | 16 | 4 | 20 | 80 |
+| B | 16 | 4 | 20 | 40 |
+| C | 10 | 10 | 20 | 40 |
+| D | 14 | 6 | 20 | 65 |
+| E | 10 | 6 | 16 | 40 |
+
+W każdym stanie syntetycznym przyjęto ten sam określony sygnał wejściowy dla odczytu R. To warunek modelu, nie instrukcja stymulacji. Niektóre stany przedstawiono niezależnie, aby porównać różne hipotezy; tabela sama w sobie nie jest udokumentowanym przebiegiem w czasie. Obliczamy N=S+W tylko dlatego, że oba obszary zostały zdefiniowane jako rozłączne i wyczerpujące wszystkie znaczniki. W rzeczywistym badaniu metoda pomiaru może nie obejmować wszystkich przedziałów komórkowych i nie należy automatycznie zakładać takiej kompletności.
+
+**Krok 1 — stan A.** Odsetek powierzchniowy S/N=16/20=80%, wewnętrzny 4/20=20%. Odpowiedź wynosi 80 punktów, lecz nie należy utożsamiać jej z 80% receptorów powierzchniowych. Zbieżność liczb jest przypadkowa i zależy od przyjętej skali R.
+
+**Krok 2 — stan B względem A.** R spadło o 40 punktów, czyli o 40/80×100%=50%, przy niezmienionym S i N. Stwierdzenie „spadek jest skutkiem usunięcia połowy receptorów” nie jest zgodne z tym modelem. Można wskazać mechanizmy zgodne z obserwacją, takie jak zmienione sprzężenie receptora lub dalsza regulacja, lecz dane ich nie odróżniają. Nawet przy niezmienionej liczbie wszystkich receptorów może zmienić się odsetek związanych z ligandem lub poziom aktywacji wewnętrznego szlaku. Tabela nie zawiera informacji na ten temat.
+
+**Krok 3 — stan C względem A.** S spada z 16 do 10, W rośnie z 4 do 10, N=20 pozostaje niezmienione. Odsetek powierzchniowy spadł z 80% do 50%, czyli o 30 punktów procentowych. Względem liczby powierzchniowych receptorów w A ubyło 6/16×100%=37,5% znaczników. Nie jest to spadek całkowitej puli o 37,5%. Dane są zgodne z przesunięciem sześciu znaczników do wnętrza, ale w prawdziwym badaniu identyczny bilans liczebności nie dowodzi ruchu tych samych cząsteczek bez dodatkowych obserwacji.
+
+**Krok 4 — stan D względem C.** Przy stałym N powierzchnia zwiększyła się o cztery znaczniki, wnętrze zmniejszyło o cztery. Jest to obraz zgodny z powrotem części znaczników na powierzchnię, czyli modelem recyklingu. R wzrosło z 40 do 65 punktów, lecz nie wróciło do wartości A. Własności funkcjonalne i odzyskanie liczby powierzchniowej należy opisywać osobno. Nie obliczamy czasu odzyskiwania odpowiedzi, ponieważ stany nie mają prawdziwej osi czasu.
+
+**Krok 5 — stan E względem C.** S=10 pozostaje takie samo, W maleje z 10 do 6, N spada z 20 do 16. Odsetek powierzchniowy w E=10/16×100%=62,5%. Jest on większy niż 50% w C, chociaż na powierzchni nie pojawił się ani jeden dodatkowy znacznik. Powodem jest zmniejszenie mianownika. Całkowita pula spadła o cztery, czyli 20% względem C. Nie można z wierszy C i E wywnioskować, czy przyczyną biologiczną rzeczywiście byłaby degradacja wewnętrznych receptorów, ponieważ nie obserwowano syntezy, wymiany ani losu poszczególnych cząsteczek.
+
+**Wniosek rozwiązania:** w stanach B, C i E zapisano tę samą odpowiedź R=40, lecz różne rozkłady receptorów i całkowite pule. Sama miara odpowiedzi nie identyfikuje mechanizmu; sama liczba receptorów nie wyznacza jej jednoznacznie. W realnej interpretacji nie zakładamy liniowej proporcjonalności liczby receptorów i odpowiedzi. Nie wyprowadzamy też stosunku dawek ani decyzji o leczeniu z liczb dydaktycznych.
+
+##### ⏱️ Kontekst hormonalny: historia sygnału jest informacją
+
+Oś podwzgórze–przysadka–gonady jest znanym przykładem znaczenia czasowego wzorca sygnału. GnRH jest fizjologicznie wydzielany w sposób pulsacyjny, a komórki przysadki reagują na zmieniające się bodźce w złożonym otoczeniu regulacyjnym. Historyczne badanie Belchetza i współpracowników z 1978 r. pokazało w modelu zwierzęcym odmienne odpowiedzi gonadotropowe na ciągłą i przerywaną obecność sygnału GnRH. Pediatric Endocrine Society omawia tę pracę w materiale historycznym. Uczymy się z niej ogólnej zasady: taki sam typ sygnału może wywołać różne odpowiedzi zależnie od historii jego obecności. Nie odtwarzamy protokołu, dawek, częstotliwości ani eksperymentu na zwierzętach czy ludziach.
+
+Nie przenosimy też schematu receptorów adrenergicznych i β-arrestyn bezpośrednio na każdy receptor osi rozrodczej. Rodziny receptorów i warianty regulacji różnią się właściwościami. Historia sygnału może wpływać na wrażliwość, ale konkretny mechanizm musi być poparty odpowiednimi danymi. Jest to różnica między przydatnym modelem ogólnym a udowodnioną ścieżką w określonym typie komórki.
+
+W edukacji klinicznej wniosek ten ma znaczenie dla interpretacji wyników hormonalnych. Jedno stężenie w próbce krwi nie jest wystarczającą informacją o czasie utrzymywania się sygnału, jego lokalnej dostępności ani o odpowiedzi wszystkich tkanek. Nie wolno rozpoznawać desensytyzacji receptorów na podstawie zestawienia jednego wyniku hormonu z pojedynczym objawem. W praktyce klinicznej ocenę osi prowadzą kompetentni specjaliści z uwzględnieniem wywiadu, metody pomiaru i aktualnych zaleceń. Pacjent nie powinien na podstawie tej lekcji zmieniać leczenia, a uczestnik nie wykonuje testów dynamicznych.
+
+##### ✍️ Zadania samodzielne
+
+1. W dwóch modelowych stanach F i G liczby receptorów S/W wynoszą odpowiednio 12/8 oraz 12/4, a odpowiedź R w obu stanach wynosi 30 punktów. Oblicz całkowite pule i odsetki powierzchniowe. Czy wzrost odsetka powierzchniowego oznacza wzrost bezwzględnej liczby receptorów na powierzchni?
+2. W odrębnym arkuszu H ma S=18, W=2, R=90, a I ma S=18, W=2, R=45. Oblicz zmianę R i zaproponuj dwie hipotezy zgodne z zapisem bez wskazywania jednej jako dowiedzionej.
+3. Na kartce widzimy 14 receptorów powierzchniowych i 6 wewnętrznych. W drugim rysunku jest 8 powierzchniowych i 12 wewnętrznych. Ustal, czy zmieniła się całkowita liczba, podaj różnicę w punktach procentowych udziału powierzchniowego i opisz, czy rzeczywistej degradacji da się dowieść samą liczebnością.
+4. W fikcyjnym doświadczeniu z dwiema drogami sygnałowymi wynik odpowiedzi receptora X spadł po bodźcu związanym z X. Jednocześnie spadł wynik dla receptora Y. Jakie pojęcie warto rozważyć? Wskaż jedną dodatkową informację, która pomogłaby odróżnić wspólną modyfikację szlaku od dwóch niezależnych zmian. Nie proponuj procedury biologicznej, jedynie rodzaj brakującego dowodu.
+
+##### ✅ Klucz odpowiedzi i rubryka
+
+1. **2 pkt:** F: N=20 i S/N=60%; G: N=16 i S/N=75%. Jeden punkt za poprawne wartości, drugi za zauważenie, że 12 pozostaje 12, a mianownik się zmniejsza.
+2. **2 pkt:** spadek o 45 punktów R, względnie o 50%. Jeden punkt za obliczenie, drugi za dwie odrębne hipotezy, np. zmiana funkcjonalnego sprzężenia albo zmniejszenie aktywności dalszego ogniwa szlaku, bez twierdzenia, że którąś wykazano.
+3. **2 pkt:** całkowita pula w obu przypadkach 20. Udział powierzchniowy zmienia się z 70% do 40%, czyli −30 pp. Jeden punkt za wartości, drugi za wyjaśnienie, że przesunięcie jest zgodną hipotezą, a całkowita liczebność nie dowodzi losu pojedynczych receptorów.
+4. **2 pkt:** rozważamy desensytyzację heterologiczną, ale podwójny spadek jest tylko wskazówką. Pomocna byłaby wiedza, czy oba receptory rzeczywiście wykorzystują to samo ogniwo sygnalizacji i czy jego aktywność uległa zmianie przy zachowanej aktywności pozostałych elementów. Punkt za pojęcie, drugi za rodzaj dodatkowego dowodu oraz ograniczenie.
+
+Ocena odnosi się do analizy papierowych danych, nie kompetencji do leczenia. 7–8 pkt: poprawne rozróżnienia i obliczenia, 5–6 pkt: ponowna analiza wybranych mianowników lub zakresu wnioskowania, 0–4 pkt: praca z przykładem wspólnie z prowadzącym. Kolor znaczników nie może być jedyną informacją; zajęcia można wykonać z tabelą tekstową, czytnikiem ekranu i kalkulatorem.
+
+##### 📖 Słownik i podsumowanie
+
+- **GPCR:** receptor sprzężony z białkiem G; niejednorodna rodzina receptorów.
+- **GRK:** grupa kinaz regulujących między innymi wybrane GPCR.
+- **β-arrestyna:** białko regulatorowe uczestniczące w regulacji sprzężenia, przemieszczaniu receptorów i w niektórych szlakach sygnalizacyjnych.
+- **Pula receptorów:** liczba receptorów w określonym z góry obszarze pomiarowym.
+- **Udział powierzchniowy:** liczba receptorów powierzchniowych podzielona przez zdefiniowaną całość.
+- **Resensytyzacja:** odzyskiwanie odpowiedzi, które nie musi być tożsame z odzyskaniem identycznej liczby receptorów na powierzchni.
+
+Desensytyzacja jest pojęciem funkcjonalnym. Przemieszczanie i degradacja receptorów mogą należeć do mechanizmów regulacji, ale nie są synonimami. Odpowiedź komórki zależy od wielu etapów: samej dostępności receptora, jego stanu oraz właściwości dalszego szlaku. Dydaktyczny bilans uczy, że odsetki zależą od mianownika i że różne stany biologiczne mogą prowadzić do podobnego odczytu.
+
+##### 🌐 Źródła i materiały uzupełniające
+
+**Nauka i towarzystwa:** Robert J. Lefkowitz, [Nobel Lecture 2012: A Brief History of G-Protein Coupled Receptors](https://www.nobelprize.org/uploads/2018/06/lefkowitz-lecture.pdf); [Receptor-specific desensitization with purified proteins, 1992](https://pubmed.ncbi.nlm.nih.gov/1349018/); [Synergistic regulation of beta2-adrenergic receptor sequestration, 1997](https://pubmed.ncbi.nlm.nih.gov/9145918/), badania pierwotne; Belchetz i wsp. [Hypophysial responses to continuous and intermittent delivery of hypopthalamic gonadotropin-releasing hormone, 1978](https://pubmed.ncbi.nlm.nih.gov/100883/), praca historyczna na modelu zwierzęcym; Pediatric Endocrine Society [Then and Now: This Month is Endocrine History](https://pedsendo.org/historical-tidbits/then-and-now-this-month-is-endocrine-history/), kontekst historii odkrycia. Nie są to instrukcje leczenia i nie walidują papierowego modelu.
+
+**Materiały popularnonaukowe i media:** adresy oraz dostępne opisy sprawdzono 25.12.2026 bez odtwarzania lub pobierania nagrań. Zasoby służą porównaniu terminów i sposobów objaśniania, nie stanowią zaleceń terapeutycznych.
+
+- 🇵🇱 Khan Academy, [Receptory błonowe](https://pl.khanacademy.org/test-prep/nclex-rn/nervous-system-phy/rn-biosignaling/v/membrane-receptors), wersja polskojęzyczna, data nieustalona; podstawy swoistości i przekazywania sygnału.
+- 🇷🇺 Anton Czugunow, [Семиспиральные рецепторы (GPCR)](https://postnauka.org/video/7113), PostNauka, 2012, po rosyjsku; omówienie rodziny GPCR z perspektywy biologii molekularnej.
+- 🇺🇸 Robert Lefkowitz, [Seven Transmembrane Receptors](https://www.youtube.com/watch?v=qPyo7k9E_-w), 2010, wykład angielski wymieniony w materiałach Komitetu Noblowskiego; kontekst receptorów i ich badań.
+- 🇸🇪 Royal Swedish Academy of Sciences, [popularnonaukowy materiał o Nagrodzie Nobla w dziedzinie chemii 2012](https://www.nobelprize.org/uploads/2018/06/popular-chemistryprize2012.pdf), angielski tekst z wykazem mediów naukowych.
+
+Inne regiony zostaną wykorzystane w kolejnych lekcjach po znalezieniu wiarygodnych zasobów. Nie kopiujemy filmów, nie korzystamy z materiałów wymagających obejścia ograniczeń i nie przedstawiamy popularnonaukowych opisów jako wytycznych klinicznych.
+
+
 ### 1.3.40. Regulacja na poziomie po receptorze
 
 Nawet prawidłowe związanie hormonu z receptorem nie gwarantuje pełnej odpowiedzi. Zaburzenie może dotyczyć:
