@@ -1,147 +1,145 @@
-// Quiz: 6.1. Pojęcie masażu prozdrowotnego — moduł 6 (06-med-10-6-wykonywanie-masazu-prozdrowotnego)
-// Format GIFT — składnia: docs/03-QUESTION-FORMATS.md
+// Quiz 6.1 — praktyczne decyzje, zgoda, bezpieczeństwo i dowody.
+// Identyfikatory zachowane; treści i klucze zrewidowano na podstawie rozdziału 6.1.
 
-::tf-s06-61-q1:: Zagadnienie „6.1.1. Zdrowie jako dobro i zadanie” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q1:: Cel masażu prozdrowotnego można opisać jako wspieranie komfortu bez gwarancji wyleczenia choroby. {TRUE}
 
-::tf-s06-61-q1b:: Zagadnienie „6.1.2. Profilaktyka a terapia” jest elementem zagadnienia „6.1.1. Zdrowie jako dobro i zadanie”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q1b:: Poprawa samopoczucia po spotkaniu wystarcza do rozpoznania przyczyny wcześniejszego bólu. {FALSE}
 
-::tf-s06-61-q2:: Zagadnienie „6.1.2. Profilaktyka a terapia” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q2:: Profilaktyka i leczenie wymagają rozróżnienia celu oraz zakresu kompetencji. {TRUE}
 
-::tf-s06-61-q2b:: Zagadnienie „6.1.3. Relaksacja a leczenie” jest elementem zagadnienia „6.1.2. Profilaktyka a terapia”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q2b:: Nazwa zabiegu relaksacyjnego zwalnia z oceny bezpieczeństwa. {FALSE}
 
-::tf-s06-61-q3:: Zagadnienie „6.1.3. Relaksacja a leczenie” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q3:: Osoba może przerwać planowany masaż bez uzasadniania odmowy. {TRUE}
 
-::tf-s06-61-q3b:: Zagadnienie „6.1.4. Masaż prozdrowotny u osoby zdrowej” jest elementem zagadnienia „6.1.3. Relaksacja a leczenie”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q3b:: Podpis formularza pozwala kontynuować masaż mimo wypowiedzianej odmowy. {FALSE}
 
-::tf-s06-61-q4:: Zagadnienie „6.1.4. Masaż prozdrowotny u osoby zdrowej” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q4:: Nawet u osoby deklarującej dobre zdrowie należy ustalić cel i zgodę. {TRUE}
 
-::tf-s06-61-q4b:: Zagadnienie „6.1.5. Masaż prozdrowotny u osoby z dolegliwościami funkcjonalnymi” jest elementem zagadnienia „6.1.4. Masaż prozdrowotny u osoby zdrowej”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q4b:: Stanowisko z niepotwierdzoną niestabilnością można wykorzystać przy krótkim zabiegu. {FALSE}
 
-::tf-s06-61-q5:: Zagadnienie „6.1.5. Masaż prozdrowotny u osoby z dolegliwościami funkcjonalnymi” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q5:: Nowa dolegliwość może wymagać odroczenia i odpowiedniej konsultacji. {TRUE}
 
-::tf-s06-61-q5b:: Zagadnienie „6.1.6. Granice: nie leczymy choroby niezdiagnozowanej” jest elementem zagadnienia „6.1.5. Masaż prozdrowotny u osoby z dolegliwościami funkcjonalnymi”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q5b:: Brak danych o obrzęku wystarcza do rozpoczęcia specjalistycznego drenażu. {FALSE}
 
-::tf-s06-61-q6:: Zagadnienie „6.1.6. Granice: nie leczymy choroby niezdiagnozowanej” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q6:: Nagłe ciężkie pogorszenie ma pierwszeństwo przed dokończeniem dokumentacji. {TRUE}
 
-::tf-s06-61-q6b:: Zagadnienie „6.1.7. Edukacja pacjenta/klienta” jest elementem zagadnienia „6.1.6. Granice: nie leczymy choroby niezdiagnozowanej”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q6b:: Masażysta powinien zalecić przerwanie przepisanego leczenia, gdy klient woli masaż. {FALSE}
 
-::tf-s06-61-q7:: Zagadnienie „6.1.7. Edukacja pacjenta/klienta” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q7:: W dokumentacji należy odróżniać zgłoszenie klienta od potwierdzonego wyniku. {TRUE}
 
-::tf-s06-61-q7b:: Zagadnienie „6.1.8. Odpowiedzialność za oczekiwania” jest elementem zagadnienia „6.1.7. Edukacja pacjenta/klienta”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q7b:: W publicznym opisie usługi można umieścić historię klienta bez uzgodnienia, jeśli jest pozytywna. {FALSE}
 
-::tf-s06-61-q8:: Zagadnienie „6.1.8. Odpowiedzialność za oczekiwania” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q8:: Sprawdzenie zrozumienia własnymi słowami pozwala poprawić komunikację. {TRUE}
 
-::tf-s06-61-q8b:: Zagadnienie „6.1.9. Prawda o dowodach naukowych” jest elementem zagadnienia „6.1.8. Odpowiedzialność za oczekiwania”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q8b:: Słowo detoks można przedstawiać jako potwierdzony efekt kliniczny bez danych. {FALSE}
 
-::tf-s06-61-q9:: Zagadnienie „6.1.9. Prawda o dowodach naukowych” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q9:: Ocena komfortu i ocena klinicznej skuteczności to różne miary. {TRUE}
 
-::tf-s06-61-q9b:: Zagadnienie „6.1.10. Zakaz obietnic „detoksu”, „leczenia nowotworu”, „cudownego schudnięcia”” jest elementem zagadnienia „6.1.9. Prawda o dowodach naukowych”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1). {FALSE} //
+::tf-s06-61-q9b:: Ukończenie autorskiego kursu automatycznie nadaje państwowe kwalifikacje MED.10. {FALSE}
 
-::tf-s06-61-q10:: Zagadnienie „6.1.10. Zakaz obietnic „detoksu”, „leczenia nowotworu”, „cudownego schudnięcia”” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1). {TRUE} //
+::tf-s06-61-q10:: Przy niejasnym zakresie usługi można ją odroczyć zamiast obiecywać efekt. {TRUE}
 
-::mc-s06-61:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.1. Zdrowie jako dobro i zadanie
-    ~ 6.1.2. Profilaktyka a terapia
-    ~ 6.1.3. Relaksacja a leczenie
-    ~ 1.15.10. Zasada: zgoda może być cofnięta w każdej chwili
-    ~ 3.13.10. Bezpieczeństwo pacjenta przed efektywnością
-    ~ 5.3.9. Masaż przy obniżonej odporności — ostrożność
+::mc-s06-61:: Co najlepiej opisuje cel planowanego masażu prozdrowotnego? {
+    =Uzgodnione wsparcie komfortu z zachowaniem bezpieczeństwa
+    ~Gwarantowane wyleczenie przyczyny bólu
+    ~Zastąpienie konsultacji lekarskiej
+    ~Uzyskanie każdego efektu oczekiwanego przez klienta
 }
 
-::mc-s06-61-q1:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.1 Zdrowie jako dobro i zadanie
-    ~ Przydatki skory: wlosy, paznokcie, gruczoly potowe, lojowe
-    ~ Wywiad funkcjonalny: chod, sen, praca, aktywnosc
-    ~ Muzyka, oswietlenie, zapach — bez manipulacji
+::mc-s06-61-q1:: Osoba zgłasza nietypowy nowy ból i oczekuje masażu. Co należy zrobić? {
+    =Odroczyć planowaną usługę i ustalić potrzebę właściwej konsultacji
+    ~Samodzielnie rozpoznać chorobę
+    ~Zwiększyć nacisk do wywołania bólu
+    ~Sprzedać dłuższy pakiet
 }
 
-::mc-s06-61-q2:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.2 Profilaktyka a terapia
-    ~ Unerwienie skory
-    ~ Ocena postawy ciala w pozycji stojacej i lezacej
-    ~ Tempo i sila dostosowane do oczekiwan
+::mc-s06-61-q2:: Jak odróżnić profilaktykę od terapii w rozmowie? {
+    =Wyjaśnić odrębne cele, kompetencje i brak gwarancji efektu
+    ~Zamiennie używać obu nazw
+    ~Nazwać każdą relaksację leczeniem
+    ~Nie omawiać celu
 }
 
-::mc-s06-61-q3:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.3 Relaksacja a leczenie
-    ~ Unaczynienie skory
-    ~ Ocena budowy ciala: typ budowy, masa, wzrost, BMI orientacyjnie
-    ~ Komunikacja: zapowiedz dotyku
+::mc-s06-61-q3:: Klient mówi, że chce przerwać dotyk. Co jest pierwszym krokiem? {
+    =Niezwłocznie przerwać czynność
+    ~Dokończyć rozpoczęty ruch dla efektu
+    ~Poprosić o podpis uzasadniający odmowę
+    ~Zaproponować większy nacisk
 }
 
-::mc-s06-61-q4:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.4 Masaz prozdrowotny u osoby zdrowej
-    ~ Funkcje skory: ochronna, termoregulacyjna, czuciowa, metaboliczna
-    ~ Pomiary dlugosci konczyn
-    ~ Prawo do przerwania
+::mc-s06-61-q4:: Osoba deklaruje zdrowie i chce zabiegu. Co jest nadal konieczne? {
+    =Ustalenie celu, ograniczeń i dobrowolnej zgody
+    ~Pominięcie rozmowy
+    ~Gwarancja braku działań niepożądanych
+    ~Samodzielna kwalifikacja każdej choroby
 }
 
-::mc-s06-61-q5:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.5 Masaz prozdrowotny u osoby z dolegliwosciami funkcjonalnymi
-    ~ Wplyw masazu na skore
-    ~ Pomiary obwodow konczyn i obrzeku
-    ~ Brak ocen moralnych ciala
+::mc-s06-61-q5:: Brakuje wymaganych informacji o niewyjaśnionym obrzęku. Co zrobić? {
+    =Wstrzymać plan specjalistycznego działania i wskazać właściwą konsultację
+    ~Rozpocząć silny drenaż
+    ~Zalecić odstawienie leków
+    ~Wpisać brak przeciwwskazań
 }
 
-::mc-s06-61-q6:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.6 Granice: nie leczymy choroby niezdiagnozowanej
-    ~ Skora sucha, cienka, wrazliwa, naczyniowa
-    ~ Zakres ruchu czynnego i biernego
-    ~ Profesjonalny dystans i zyczliwosc
+::mc-s06-61-q6:: Podczas rozmowy pojawia się nagły silny ból w klatce piersiowej. Jaki priorytet? {
+    =Przerwać planowaną usługę i uruchomić pilną pomoc 112 lub 999
+    ~Odczekać do końca spotkania
+    ~Wykonać masaż klatki piersiowej
+    ~Uzupełnić najpierw całą kartę
 }
 
-::mc-s06-61-q7:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.7 Edukacja pacjenta/klienta
-    ~ Przeciwwskazania skorne do masazu
-    ~ Testy sily miesniowej w skali Lovetta
-    ~ Cel: redukcja napiecia, poprawa samopoczucia
+::mc-s06-61-q7:: Które pytanie odpowiada metodzie teach-back? {
+    =Jak rozumiesz, co ustaliliśmy i dlaczego dziś odkładamy usługę?
+    ~Czy wszystko jasne?
+    ~Dlaczego nie pamiętasz wszystkich moich słów?
+    ~Czy podpiszesz bez czytania?
 }
 
-::mc-s06-61-q8:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.8 Odpowiedzialnosc za oczekiwania
-    ~ Budowa kosci dlugich, krotkich, plaskich, pneumatycznych
-    ~ Ocena chodu i wstawania
-    ~ Techniki: glaskanie, rozcieranie, delikatne ugniatanie
+::mc-s06-61-q8:: Klient uważa, że masaż zagwarantuje usunięcie objawu. Co odpowiedzieć? {
+    =Sprostować oczekiwanie i omówić realny cel oraz ograniczenia
+    ~Potwierdzić gwarancję, by nie stracić klienta
+    ~Zasugerować, że brak efektu to wina klienta
+    ~Nie odnosić się do oczekiwania
 }
 
-::mc-s06-61-q9:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.9 Prawda o dowodach naukowych
-    ~ Polaczenia kosci: ciagle i ciaglosci
-    ~ Ocena rownowagi i stabilnosci
-    ~ Kolejnosc: stopy, nogi, brzuch/klatka, rece, barki, kark, glowa
+::mc-s06-61-q9:: Który zapis opisuje obserwację bez nadinterpretacji? {
+    =Osoba zgłosiła większy komfort bez rozstrzygania przyczyny
+    ~Wyleczono chorobę na podstawie subiektywnego komfortu
+    ~Stwierdzono poprawę laboratoryjną bez badania
+    ~Usunięto toksyny bez pomiaru
 }
 
-::mc-s06-61-q10:: Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.10 Zakaz obietnic „detoksu”, „leczenia nowotworu”, „cudownego schudniecia”
-    ~ Wyczuwanie wyrostkow kolczystych i poprzecznych
-    ~ Pozycja siedzaca
-    ~ Bezpieczenstwo w warunkach domowych
+::mc-s06-61-q10:: Które zdanie w reklamie wymaga usunięcia? {
+    =Gwarantujemy leczenie nowotworu samym masażem
+    ~Przed spotkaniem omawiamy cel i jego granice
+    ~Można przerwać czynność w każdej chwili
+    ~W razie wątpliwości potrzebna jest odpowiednia konsultacja
 }
 
-::mc-s06-61-v1:: Które zagadnienie należy do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.1 Zdrowie jako dobro i zadanie
-    ~0.5# 6.1.2 Profilaktyka a terapia
-    ~0.5# 6.1.3 Relaksacja a leczenie
-    ~ 1.1.1 Pojecie bezpieczenstwa pracy
+::mc-s06-61-v1:: W trakcie przygotowań zabrakło materiału potrzebnego do zachowania higieny. Co zrobić? {
+    =Odroczyć czynność do zapewnienia właściwych warunków
+    ~Kontynuować ostrożnie bez wymaganego zabezpieczenia
+    ~Poprosić o zrzeczenie się bezpieczeństwa
+    ~Ukryć brak w dokumentacji
 }
 
-::mc-s06-61-v2:: Które zagadnienie NIE należy do tematu „Pojęcie masażu prozdrowotnego” (6.1), lecz jest częścią innego tematu kursu? {
-    = 6.1.1 Zdrowie jako dobro i zadanie
-    ~-0.25# 6.1.2 Profilaktyka a terapia
-    ~-0.25# 6.1.3 Relaksacja a leczenie
-    ~-0.25# 1.1.8 Bezpieczenstwo pacjenta jako pierwszy priorytet
+::mc-s06-61-v2:: Osoba z chorobą nowotworową pyta o możliwość masażu. Co jest właściwe? {
+    =Wskazać potrzebę indywidualnej oceny przez odpowiedni zespół i granice kompetencji
+    ~Obiecać leczenie nowotworu
+    ~Ustalić samodzielnie terapię na podstawie nazwy choroby
+    ~Zalecić rezygnację z opieki onkologicznej
 }
 
-::mc-s06-61-v3:: Które zagadnienie należy do tematu „Pojęcie masażu prozdrowotnego” (6.1)? {
-    = 6.1.3 Relaksacja a leczenie
-    ~0.5# 6.1.1 Zdrowie jako dobro i zadanie
-    ~0.5# 6.1.2 Profilaktyka a terapia
-    ~ 1.2.5 Przepisy przeciwpozarowe w zakladzie opieki zdrowotnej i gabinecie masazu
+::mc-s06-61-v3:: Wykładowca proponuje oceniać ucznia za gotowość do dotyku mimo odmowy. Co należy zmienić? {
+    =Zapewnić równoważne bezdotykowe ćwiczenie bez dyskryminacji
+    ~Wymusić zgodę jako warunek nauki
+    ~Zignorować odmowę
+    ~Ujawnić przyczyny odmowy całej grupie
 }
 
-::mc-s06-61-v4:: Które zagadnienie NIE należy do tematu „Pojęcie masażu prozdrowotnego” (6.1), lecz jest częścią innego tematu kursu? {
-    = 6.1.1 Zdrowie jako dobro i zadanie
-    ~-0.25# 6.1.4 Masaz prozdrowotny u osoby zdrowej
-    ~-0.25# 6.1.2 Profilaktyka a terapia
-    ~-0.25# 1.3.2 Panstwowa Inspekcja Sanitarna
+::mc-s06-61-v4:: Jak należy informować o statusie ukończenia autorskiego kursu? {
+    =Odróżniać uczestnictwo w kursie od formalnego uzyskania kwalifikacji państwowych
+    ~Obiecać automatyczny tytuł technika
+    ~Uznać kurs za prawo do diagnozowania chorób
+    ~Pominąć informacje o granicach kompetencji
 }

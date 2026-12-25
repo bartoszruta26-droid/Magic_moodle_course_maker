@@ -169,9 +169,13 @@ Po zakończeniu każda osoba wskazuje jeden czynnik, który poprawił bezpiecze�
 
 Ocena 0–2 punkty za: rozpoznanie celu, bezpieczeństwo, świadomą zgodę, higienę, dokumentację, prawdę o dowodach i komunikację (maks. 14). Próg warsztatu 12/14; nie jest to próg egzaminu państwowego. Bezwzględne błędy dydaktyczne: kontynuowanie przy cofniętej zgodzie, opóźnianie pomocy przy nagłym zagrożeniu, samodzielna zmiana leczenia, gwarantowanie wyleczenia, naruszenie prywatności. Wymagają omówienia i ponownego ćwiczenia niezależnie od punktacji.
 
+### Stacja końcowa: rozpoznanie błędu krytycznego w scenariuszu quizowym
+
+Po rozwiązaniu quizu wybierz odpowiedź, która dotyczyła wycofania zgody, pilnego zagrożenia lub przekroczenia kompetencji. Zapisz poprawną kolejność działań i jedno zdanie, które należy przekazać osobie. Jeżeli popełniono błąd krytyczny, samo uzyskanie progu procentowego nie wystarcza do zaliczenia ćwiczenia praktycznego. Prowadzący omawia błąd i prosi o ponowne ustalenie bezpiecznego następnego kroku na karcie fikcyjnej. Nie przeprowadzamy powtórki przez wykonywanie zabiegu na osobie, która nie wyraziła zgody. Rzeczowo nazywamy brak lub niewiadomą, nie przypisujemy diagnozy ani winy. Dodatkowy kontekst praw pacjenta do zgody na udzielenie świadczenia zdrowotnego opisuje [Rzecznik Praw Pacjenta](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych); nie przenosimy wyjątków ustawowych o ratowaniu zdrowia na dobrowolną usługę relaksacyjną.
+
 ## Podsumowanie i dalsza nauka
 
-Temat 6.1 łączy wiedzę o promocji zdrowia z bezpieczną komunikacją, zgodą i odpowiedzialnym dokumentowaniem. Podrozdziały książki służą dalszej nauce i wymagają osobnego sprawdzenia źródeł. Istniejący quiz tematu zawiera pytania odwołujące się w dużej mierze do samego spisu treści, w tym wieloznaczne warianty odpowiedzi. Wymaga odrębnego audytu banku GIFT i odpowiadającego mu YAML; niniejsza lista przypadków nie udaje zaktualizowanego quizu H5P.
+Temat 6.1 łączy wiedzę o promocji zdrowia z bezpieczną komunikacją, zgodą i odpowiedzialnym dokumentowaniem. Podrozdziały książki służą dalszej nauce i wymagają osobnego sprawdzenia źródeł. [Quiz tematu 6.1](../../quiz-01/questions.gift) zrewidowano na podstawie praktycznych przypadków. Bank GIFT i równoważny YAML zawierają 19 pytań prawda/fałsz oraz 15 jednokrotnego wyboru z jednoznacznym kluczem; wyjaśnienia znajdują się w [informacji zwrotnej](../../quiz-01/feedback.md). Nie jest to pakiet H5P ani potwierdzony import Moodle.
 
 **Pytania utrwalające:** czym różni się relaksacja od leczenia? Jak odnotować nieuzgodnione ograniczenie? Kiedy przerwać planowanie usługi? Jak odróżnić rzeczywisty wynik od obietnicy marketingowej?
 
@@ -185,6 +189,6 @@ Temat 6.1 łączy wiedzę o promocji zdrowia z bezpieczną komunikacją, zgodą 
 6. CDC. [Clinical Safety: Hand Hygiene for Healthcare Workers](https://www.cdc.gov/clean-hands/hcp/clinical-safety/index.html).
 7. CDC. [Use of Agency Materials](https://www.cdc.gov/other/agencymaterials.html).
 
-Weryfikacja źródeł: 25.12.2026. Wymagana niezależna recenzja kliniczna, pedagogiczna, prawna oraz weryfikacja Moodle.
+Weryfikacja źródeł: 25–26.12.2026. Wymagana niezależna recenzja kliniczna, pedagogiczna, prawna oraz weryfikacja Moodle.
 
 <!-- subch-v1 -->

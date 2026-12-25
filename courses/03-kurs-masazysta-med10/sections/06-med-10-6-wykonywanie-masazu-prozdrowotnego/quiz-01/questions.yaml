@@ -1,299 +1,294 @@
-# Pytania quizu w formacie YAML (1:1 z questions.gift — wygenerowane
-# przez scripts/enrich_masaz_quizzes.py; parsowalne YAML-em).
+# Bank 6.1, semantycznie równoważny questions.gift. Identyfikatory zachowane.
 quiz: "6.1. Pojęcie masażu prozdrowotnego"
 category: masaz
 questions:
   - id: "tf-s06-61-q1"
     type: "truefalse"
     name: "tf-s06-61-q1"
-    text: "Zagadnienie „6.1.1. Zdrowie jako dobro i zadanie” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Cel masażu prozdrowotnego można opisać jako wspieranie komfortu bez gwarancji wyleczenia choroby."
     answer: true
   - id: "tf-s06-61-q1b"
     type: "truefalse"
     name: "tf-s06-61-q1b"
-    text: "Zagadnienie „6.1.2. Profilaktyka a terapia” jest elementem zagadnienia „6.1.1. Zdrowie jako dobro i zadanie”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Poprawa samopoczucia po spotkaniu wystarcza do rozpoznania przyczyny wcześniejszego bólu."
     answer: false
   - id: "tf-s06-61-q2"
     type: "truefalse"
     name: "tf-s06-61-q2"
-    text: "Zagadnienie „6.1.2. Profilaktyka a terapia” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Profilaktyka i leczenie wymagają rozróżnienia celu oraz zakresu kompetencji."
     answer: true
   - id: "tf-s06-61-q2b"
     type: "truefalse"
     name: "tf-s06-61-q2b"
-    text: "Zagadnienie „6.1.3. Relaksacja a leczenie” jest elementem zagadnienia „6.1.2. Profilaktyka a terapia”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Nazwa zabiegu relaksacyjnego zwalnia z oceny bezpieczeństwa."
     answer: false
   - id: "tf-s06-61-q3"
     type: "truefalse"
     name: "tf-s06-61-q3"
-    text: "Zagadnienie „6.1.3. Relaksacja a leczenie” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Osoba może przerwać planowany masaż bez uzasadniania odmowy."
     answer: true
   - id: "tf-s06-61-q3b"
     type: "truefalse"
     name: "tf-s06-61-q3b"
-    text: "Zagadnienie „6.1.4. Masaż prozdrowotny u osoby zdrowej” jest elementem zagadnienia „6.1.3. Relaksacja a leczenie”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Podpis formularza pozwala kontynuować masaż mimo wypowiedzianej odmowy."
     answer: false
   - id: "tf-s06-61-q4"
     type: "truefalse"
     name: "tf-s06-61-q4"
-    text: "Zagadnienie „6.1.4. Masaż prozdrowotny u osoby zdrowej” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Nawet u osoby deklarującej dobre zdrowie należy ustalić cel i zgodę."
     answer: true
   - id: "tf-s06-61-q4b"
     type: "truefalse"
     name: "tf-s06-61-q4b"
-    text: "Zagadnienie „6.1.5. Masaż prozdrowotny u osoby z dolegliwościami funkcjonalnymi” jest elementem zagadnienia „6.1.4. Masaż prozdrowotny u osoby zdrowej”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Stanowisko z niepotwierdzoną niestabilnością można wykorzystać przy krótkim zabiegu."
     answer: false
   - id: "tf-s06-61-q5"
     type: "truefalse"
     name: "tf-s06-61-q5"
-    text: "Zagadnienie „6.1.5. Masaż prozdrowotny u osoby z dolegliwościami funkcjonalnymi” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Nowa dolegliwość może wymagać odroczenia i odpowiedniej konsultacji."
     answer: true
   - id: "tf-s06-61-q5b"
     type: "truefalse"
     name: "tf-s06-61-q5b"
-    text: "Zagadnienie „6.1.6. Granice: nie leczymy choroby niezdiagnozowanej” jest elementem zagadnienia „6.1.5. Masaż prozdrowotny u osoby z dolegliwościami funkcjonalnymi”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Brak danych o obrzęku wystarcza do rozpoczęcia specjalistycznego drenażu."
     answer: false
   - id: "tf-s06-61-q6"
     type: "truefalse"
     name: "tf-s06-61-q6"
-    text: "Zagadnienie „6.1.6. Granice: nie leczymy choroby niezdiagnozowanej” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Nagłe ciężkie pogorszenie ma pierwszeństwo przed dokończeniem dokumentacji."
     answer: true
   - id: "tf-s06-61-q6b"
     type: "truefalse"
     name: "tf-s06-61-q6b"
-    text: "Zagadnienie „6.1.7. Edukacja pacjenta/klienta” jest elementem zagadnienia „6.1.6. Granice: nie leczymy choroby niezdiagnozowanej”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Masażysta powinien zalecić przerwanie przepisanego leczenia, gdy klient woli masaż."
     answer: false
   - id: "tf-s06-61-q7"
     type: "truefalse"
     name: "tf-s06-61-q7"
-    text: "Zagadnienie „6.1.7. Edukacja pacjenta/klienta” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "W dokumentacji należy odróżniać zgłoszenie klienta od potwierdzonego wyniku."
     answer: true
   - id: "tf-s06-61-q7b"
     type: "truefalse"
     name: "tf-s06-61-q7b"
-    text: "Zagadnienie „6.1.8. Odpowiedzialność za oczekiwania” jest elementem zagadnienia „6.1.7. Edukacja pacjenta/klienta”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "W publicznym opisie usługi można umieścić historię klienta bez uzgodnienia, jeśli jest pozytywna."
     answer: false
   - id: "tf-s06-61-q8"
     type: "truefalse"
     name: "tf-s06-61-q8"
-    text: "Zagadnienie „6.1.8. Odpowiedzialność za oczekiwania” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Sprawdzenie zrozumienia własnymi słowami pozwala poprawić komunikację."
     answer: true
   - id: "tf-s06-61-q8b"
     type: "truefalse"
     name: "tf-s06-61-q8b"
-    text: "Zagadnienie „6.1.9. Prawda o dowodach naukowych” jest elementem zagadnienia „6.1.8. Odpowiedzialność za oczekiwania”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Słowo detoks można przedstawiać jako potwierdzony efekt kliniczny bez danych."
     answer: false
   - id: "tf-s06-61-q9"
     type: "truefalse"
     name: "tf-s06-61-q9"
-    text: "Zagadnienie „6.1.9. Prawda o dowodach naukowych” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Ocena komfortu i ocena klinicznej skuteczności to różne miary."
     answer: true
   - id: "tf-s06-61-q9b"
     type: "truefalse"
     name: "tf-s06-61-q9b"
-    text: "Zagadnienie „6.1.10. Zakaz obietnic „detoksu”, „leczenia nowotworu”, „cudownego schudnięcia”” jest elementem zagadnienia „6.1.9. Prawda o dowodach naukowych”, a nie tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Ukończenie autorskiego kursu automatycznie nadaje państwowe kwalifikacje MED.10."
     answer: false
   - id: "tf-s06-61-q10"
     type: "truefalse"
     name: "tf-s06-61-q10"
-    text: "Zagadnienie „6.1.10. Zakaz obietnic „detoksu”, „leczenia nowotworu”, „cudownego schudnięcia”” wchodzi w zakres tematu „Pojęcie masażu prozdrowotnego” (6.1)."
+    text: "Przy niejasnym zakresie usługi można ją odroczyć zamiast obiecywać efekt."
     answer: true
   - id: "mc-s06-61"
     type: "multichoice"
     name: "mc-s06-61"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Co najlepiej opisuje cel planowanego masażu prozdrowotnego?"
     answers:
-      - text: "6.1.1. Zdrowie jako dobro i zadanie"
+      - text: "Uzgodnione wsparcie komfortu z zachowaniem bezpieczeństwa"
         fraction: 100
-      - text: "6.1.2. Profilaktyka a terapia"
+      - text: "Gwarantowane wyleczenie przyczyny bólu"
         fraction: 0
-      - text: "6.1.3. Relaksacja a leczenie"
+      - text: "Zastąpienie konsultacji lekarskiej"
         fraction: 0
-      - text: "1.15.10. Zasada: zgoda może być cofnięta w każdej chwili"
-        fraction: 0
-      - text: "3.13.10. Bezpieczeństwo pacjenta przed efektywnością"
-        fraction: 0
-      - text: "5.3.9. Masaż przy obniżonej odporności — ostrożność"
+      - text: "Uzyskanie każdego efektu oczekiwanego przez klienta"
         fraction: 0
   - id: "mc-s06-61-q1"
     type: "multichoice"
     name: "mc-s06-61-q1"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Osoba zgłasza nietypowy nowy ból i oczekuje masażu. Co należy zrobić?"
     answers:
-      - text: "6.1.1 Zdrowie jako dobro i zadanie"
+      - text: "Odroczyć planowaną usługę i ustalić potrzebę właściwej konsultacji"
         fraction: 100
-      - text: "Przydatki skory: wlosy, paznokcie, gruczoly potowe, lojowe"
+      - text: "Samodzielnie rozpoznać chorobę"
         fraction: 0
-      - text: "Wywiad funkcjonalny: chod, sen, praca, aktywnosc"
+      - text: "Zwiększyć nacisk do wywołania bólu"
         fraction: 0
-      - text: "Muzyka, oswietlenie, zapach — bez manipulacji"
+      - text: "Sprzedać dłuższy pakiet"
         fraction: 0
   - id: "mc-s06-61-q2"
     type: "multichoice"
     name: "mc-s06-61-q2"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Jak odróżnić profilaktykę od terapii w rozmowie?"
     answers:
-      - text: "6.1.2 Profilaktyka a terapia"
+      - text: "Wyjaśnić odrębne cele, kompetencje i brak gwarancji efektu"
         fraction: 100
-      - text: "Unerwienie skory"
+      - text: "Zamiennie używać obu nazw"
         fraction: 0
-      - text: "Ocena postawy ciala w pozycji stojacej i lezacej"
+      - text: "Nazwać każdą relaksację leczeniem"
         fraction: 0
-      - text: "Tempo i sila dostosowane do oczekiwan"
+      - text: "Nie omawiać celu"
         fraction: 0
   - id: "mc-s06-61-q3"
     type: "multichoice"
     name: "mc-s06-61-q3"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Klient mówi, że chce przerwać dotyk. Co jest pierwszym krokiem?"
     answers:
-      - text: "6.1.3 Relaksacja a leczenie"
+      - text: "Niezwłocznie przerwać czynność"
         fraction: 100
-      - text: "Unaczynienie skory"
+      - text: "Dokończyć rozpoczęty ruch dla efektu"
         fraction: 0
-      - text: "Ocena budowy ciala: typ budowy, masa, wzrost, BMI orientacyjnie"
+      - text: "Poprosić o podpis uzasadniający odmowę"
         fraction: 0
-      - text: "Komunikacja: zapowiedz dotyku"
+      - text: "Zaproponować większy nacisk"
         fraction: 0
   - id: "mc-s06-61-q4"
     type: "multichoice"
     name: "mc-s06-61-q4"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Osoba deklaruje zdrowie i chce zabiegu. Co jest nadal konieczne?"
     answers:
-      - text: "6.1.4 Masaz prozdrowotny u osoby zdrowej"
+      - text: "Ustalenie celu, ograniczeń i dobrowolnej zgody"
         fraction: 100
-      - text: "Funkcje skory: ochronna, termoregulacyjna, czuciowa, metaboliczna"
+      - text: "Pominięcie rozmowy"
         fraction: 0
-      - text: "Pomiary dlugosci konczyn"
+      - text: "Gwarancja braku działań niepożądanych"
         fraction: 0
-      - text: "Prawo do przerwania"
+      - text: "Samodzielna kwalifikacja każdej choroby"
         fraction: 0
   - id: "mc-s06-61-q5"
     type: "multichoice"
     name: "mc-s06-61-q5"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Brakuje wymaganych informacji o niewyjaśnionym obrzęku. Co zrobić?"
     answers:
-      - text: "6.1.5 Masaz prozdrowotny u osoby z dolegliwosciami funkcjonalnymi"
+      - text: "Wstrzymać plan specjalistycznego działania i wskazać właściwą konsultację"
         fraction: 100
-      - text: "Wplyw masazu na skore"
+      - text: "Rozpocząć silny drenaż"
         fraction: 0
-      - text: "Pomiary obwodow konczyn i obrzeku"
+      - text: "Zalecić odstawienie leków"
         fraction: 0
-      - text: "Brak ocen moralnych ciala"
+      - text: "Wpisać brak przeciwwskazań"
         fraction: 0
   - id: "mc-s06-61-q6"
     type: "multichoice"
     name: "mc-s06-61-q6"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Podczas rozmowy pojawia się nagły silny ból w klatce piersiowej. Jaki priorytet?"
     answers:
-      - text: "6.1.6 Granice: nie leczymy choroby niezdiagnozowanej"
+      - text: "Przerwać planowaną usługę i uruchomić pilną pomoc 112 lub 999"
         fraction: 100
-      - text: "Skora sucha, cienka, wrazliwa, naczyniowa"
+      - text: "Odczekać do końca spotkania"
         fraction: 0
-      - text: "Zakres ruchu czynnego i biernego"
+      - text: "Wykonać masaż klatki piersiowej"
         fraction: 0
-      - text: "Profesjonalny dystans i zyczliwosc"
+      - text: "Uzupełnić najpierw całą kartę"
         fraction: 0
   - id: "mc-s06-61-q7"
     type: "multichoice"
     name: "mc-s06-61-q7"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Które pytanie odpowiada metodzie teach-back?"
     answers:
-      - text: "6.1.7 Edukacja pacjenta/klienta"
+      - text: "Jak rozumiesz, co ustaliliśmy i dlaczego dziś odkładamy usługę?"
         fraction: 100
-      - text: "Przeciwwskazania skorne do masazu"
+      - text: "Czy wszystko jasne?"
         fraction: 0
-      - text: "Testy sily miesniowej w skali Lovetta"
+      - text: "Dlaczego nie pamiętasz wszystkich moich słów?"
         fraction: 0
-      - text: "Cel: redukcja napiecia, poprawa samopoczucia"
+      - text: "Czy podpiszesz bez czytania?"
         fraction: 0
   - id: "mc-s06-61-q8"
     type: "multichoice"
     name: "mc-s06-61-q8"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Klient uważa, że masaż zagwarantuje usunięcie objawu. Co odpowiedzieć?"
     answers:
-      - text: "6.1.8 Odpowiedzialnosc za oczekiwania"
+      - text: "Sprostować oczekiwanie i omówić realny cel oraz ograniczenia"
         fraction: 100
-      - text: "Budowa kosci dlugich, krotkich, plaskich, pneumatycznych"
+      - text: "Potwierdzić gwarancję, by nie stracić klienta"
         fraction: 0
-      - text: "Ocena chodu i wstawania"
+      - text: "Zasugerować, że brak efektu to wina klienta"
         fraction: 0
-      - text: "Techniki: glaskanie, rozcieranie, delikatne ugniatanie"
+      - text: "Nie odnosić się do oczekiwania"
         fraction: 0
   - id: "mc-s06-61-q9"
     type: "multichoice"
     name: "mc-s06-61-q9"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Który zapis opisuje obserwację bez nadinterpretacji?"
     answers:
-      - text: "6.1.9 Prawda o dowodach naukowych"
+      - text: "Osoba zgłosiła większy komfort bez rozstrzygania przyczyny"
         fraction: 100
-      - text: "Polaczenia kosci: ciagle i ciaglosci"
+      - text: "Wyleczono chorobę na podstawie subiektywnego komfortu"
         fraction: 0
-      - text: "Ocena rownowagi i stabilnosci"
+      - text: "Stwierdzono poprawę laboratoryjną bez badania"
         fraction: 0
-      - text: "Kolejnosc: stopy, nogi, brzuch/klatka, rece, barki, kark, glowa"
+      - text: "Usunięto toksyny bez pomiaru"
         fraction: 0
   - id: "mc-s06-61-q10"
     type: "multichoice"
     name: "mc-s06-61-q10"
-    text: "Które zagadnienie należy bezpośrednio do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Które zdanie w reklamie wymaga usunięcia?"
     answers:
-      - text: "6.1.10 Zakaz obietnic „detoksu”, „leczenia nowotworu”, „cudownego schudniecia”"
+      - text: "Gwarantujemy leczenie nowotworu samym masażem"
         fraction: 100
-      - text: "Wyczuwanie wyrostkow kolczystych i poprzecznych"
+      - text: "Przed spotkaniem omawiamy cel i jego granice"
         fraction: 0
-      - text: "Pozycja siedzaca"
+      - text: "Można przerwać czynność w każdej chwili"
         fraction: 0
-      - text: "Bezpieczenstwo w warunkach domowych"
+      - text: "W razie wątpliwości potrzebna jest odpowiednia konsultacja"
         fraction: 0
   - id: "mc-s06-61-v1"
     type: "multichoice"
     name: "mc-s06-61-v1"
-    text: "Które zagadnienie należy do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "W trakcie przygotowań zabrakło materiału potrzebnego do zachowania higieny. Co zrobić?"
     answers:
-      - text: "6.1.1 Zdrowie jako dobro i zadanie"
+      - text: "Odroczyć czynność do zapewnienia właściwych warunków"
         fraction: 100
-      - text: "0.5# 6.1.2 Profilaktyka a terapia"
+      - text: "Kontynuować ostrożnie bez wymaganego zabezpieczenia"
         fraction: 0
-      - text: "0.5# 6.1.3 Relaksacja a leczenie"
+      - text: "Poprosić o zrzeczenie się bezpieczeństwa"
         fraction: 0
-      - text: "1.1.1 Pojecie bezpieczenstwa pracy"
+      - text: "Ukryć brak w dokumentacji"
         fraction: 0
   - id: "mc-s06-61-v2"
     type: "multichoice"
     name: "mc-s06-61-v2"
-    text: "Które zagadnienie NIE należy do tematu „Pojęcie masażu prozdrowotnego” (6.1), lecz jest częścią innego tematu kursu?"
+    text: "Osoba z chorobą nowotworową pyta o możliwość masażu. Co jest właściwe?"
     answers:
-      - text: "6.1.1 Zdrowie jako dobro i zadanie"
+      - text: "Wskazać potrzebę indywidualnej oceny przez odpowiedni zespół i granice kompetencji"
         fraction: 100
-      - text: "-0.25# 6.1.2 Profilaktyka a terapia"
+      - text: "Obiecać leczenie nowotworu"
         fraction: 0
-      - text: "-0.25# 6.1.3 Relaksacja a leczenie"
+      - text: "Ustalić samodzielnie terapię na podstawie nazwy choroby"
         fraction: 0
-      - text: "-0.25# 1.1.8 Bezpieczenstwo pacjenta jako pierwszy priorytet"
+      - text: "Zalecić rezygnację z opieki onkologicznej"
         fraction: 0
   - id: "mc-s06-61-v3"
     type: "multichoice"
     name: "mc-s06-61-v3"
-    text: "Które zagadnienie należy do tematu „Pojęcie masażu prozdrowotnego” (6.1)?"
+    text: "Wykładowca proponuje oceniać ucznia za gotowość do dotyku mimo odmowy. Co należy zmienić?"
     answers:
-      - text: "6.1.3 Relaksacja a leczenie"
+      - text: "Zapewnić równoważne bezdotykowe ćwiczenie bez dyskryminacji"
         fraction: 100
-      - text: "0.5# 6.1.1 Zdrowie jako dobro i zadanie"
+      - text: "Wymusić zgodę jako warunek nauki"
         fraction: 0
-      - text: "0.5# 6.1.2 Profilaktyka a terapia"
+      - text: "Zignorować odmowę"
         fraction: 0
-      - text: "1.2.5 Przepisy przeciwpozarowe w zakladzie opieki zdrowotnej i gabinecie masazu"
+      - text: "Ujawnić przyczyny odmowy całej grupie"
         fraction: 0
   - id: "mc-s06-61-v4"
     type: "multichoice"
     name: "mc-s06-61-v4"
-    text: "Które zagadnienie NIE należy do tematu „Pojęcie masażu prozdrowotnego” (6.1), lecz jest częścią innego tematu kursu?"
+    text: "Jak należy informować o statusie ukończenia autorskiego kursu?"
     answers:
-      - text: "6.1.1 Zdrowie jako dobro i zadanie"
+      - text: "Odróżniać uczestnictwo w kursie od formalnego uzyskania kwalifikacji państwowych"
         fraction: 100
-      - text: "-0.25# 6.1.4 Masaz prozdrowotny u osoby zdrowej"
+      - text: "Obiecać automatyczny tytuł technika"
         fraction: 0
-      - text: "-0.25# 6.1.2 Profilaktyka a terapia"
+      - text: "Uznać kurs za prawo do diagnozowania chorób"
         fraction: 0
-      - text: "-0.25# 1.3.2 Panstwowa Inspekcja Sanitarna"
+      - text: "Pominąć informacje o granicach kompetencji"
         fraction: 0
