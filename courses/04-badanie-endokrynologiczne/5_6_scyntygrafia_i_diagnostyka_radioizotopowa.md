@@ -162,6 +162,110 @@ Fotony emitowane wewnątrz ciała są częściowo pochłaniane i rozpraszane. G�
 
 Nieprawidłowe ustawienie pacjenta, ruch, metal, nieprawidłowa korekcja lub błędne dopasowanie obrazów SPECT i CT mogą powodować pozorną lokalizację zmiany. Wątpliwy wynik wymaga oceny jakości technicznej, a nie tylko interpretacji biologicznej.
 
+#### 3.5.1. 🧩 Korekcja obrazu: kolejność operacji i przestrzenny kontekst wartości
+
+**Czas:** 105 minut. Poziom: moduł 5, pracownia teoretyczno-praktyczna. Materiały: papierowe kafelki o identyfikatorach P1–P4, karty liczb, kalkulator i arkusz pochodzenia danych. Uczestnicy nie obsługują aparatury, nie wytwarzają promieniowania, nie używają radiofarmaceutyków, nie przetwarzają rzeczywistych danych medycznych i nie mają kontaktu z pacjentami. Nie ma tu recepty na rekonstrukcję SPECT/CT, korekcję osłabienia, zmianę parametrów aparatury ani ocenę dawki. Cała arytmetyka opisuje wymyślone żetony w modelu szkoleniowym.
+
+##### A. Cele i teoria
+
+Uczestnik potrafi odróżnić wartość wyjściową, obliczeniową wartość pośrednią i wartość raportowaną; wyjaśnia dlaczego operacje dodawania, odejmowania, mnożenia i dzielenia nie zawsze mogą być zamieniane kolejnością. Rozpoznaje znaczenie przypisania informacji o korekcji do konkretnego obszaru i wersji danych. Potrafi zbudować kontrprzykład, w którym jednakowe liczby końcowe powstały na podstawie różnych wartości wyjściowych, a także odróżnić brak parametru od wartości zero. Wnioski zapisuje językiem ograniczonym do modelu, bez podejmowania jakiejkolwiek decyzji o rozpoznaniu, leczeniu lub przygotowaniu człowieka do badania.
+
+W obrazowaniu emisyjnym wartość obserwowana zależy nie tylko od rozmieszczenia znacznika, lecz również od wielu właściwości fizycznych i technicznych rejestracji. Osłabienie i rozpraszanie wpływają na obraz odmiennie. Zmiany mogą mieć charakter przestrzenny, a rekonstrukcja i późniejsza prezentacja nie są niezależnymi etapami bez konsekwencji dla danych. Opracowanie IAEA Human Health Reports nr 9 omawia wpływ rozpraszania, osłabienia i dopasowania obrazów na ilościową ocenę w medycynie nuklearnej [A]. Wytyczne EANM dotyczące ilościowego SPECT/CT opisują potrzebę właściwego przygotowania i harmonizacji metod w specjalistycznej pracowni [B]. Nie należy przenosić uproszczeń dydaktycznych z tej lekcji do rekonstrukcji obrazu klinicznego.
+
+W szczególności nie wystarczy uznać, że dowolny obraz nazwany „po korekcji” przedstawia prawdziwą ilość znacznika. Informacja o użyciu korekcji nie dowodzi jeszcze jej poprawności, jakości danych wejściowych ani przydatności do określonego ilościowego porównania. Standard DICOM w module obrazów medycyny nuklearnej przewiduje atrybut Corrected Image (0028,0051), który może wskazywać rodzaje zastosowanych korekcji [C]. Jest to informacja o właściwościach obrazu, a nie samodzielny certyfikat jego trafności. Brak atrybutu opcjonalnego nie oznacza automatycznie, że korekcji nie zastosowano. Pochodzenie informacji, sposób przetwarzania i określony kontekst należy sprawdzać w dostępnej dokumentacji przez właściwy zespół.
+
+##### B. Model szkoleniowy — trzy liczby dla jednego pola
+
+Na kartoniku znajduje się nieznana początkowa liczba żetonów X. W grze prowadzący najpierw pozostawia umowną część f początkowych żetonów, a następnie dokłada niezależny zestaw b żetonów. Na końcu uczestnik otrzymuje obserwowany wynik Y. Liczby są czysto arytmetyczne, jednostką jest Z (żeton). Współczynnik f i liczba b mają wyłącznie znaczenie określone regułami gry. Nie są współczynnikami osłabienia promieniowania, parametrami okien energetycznych, wartościami z aparatu ani współczynnikami stosowanymi w obrazowaniu.
+
+W tym modelu Y = f × X + b, a jeśli znamy f dodatnie i b, możemy rozwiązać równanie względem X: X = (Y − b)/f. Jest to równanie liniowe z przesunięciem, nie algorytm SPECT/CT. Reguła gry z założenia określa wszystkie elementy i ich kolejność. W realnym obrazowaniu nie ma podstaw do takiego prostego odtworzenia sygnału klinicznego na podstawie przypadkowo dostępnych liczb.
+
+| Pole | Y [Z] | f | b [Z] | X [Z] wynik modelu |
+|---|---:|---:|---:|---:|
+| P1 | 60 | 0,5 | 10 | 100 |
+| P2 | 60 | 1 | 10 | 50 |
+| P3 | 60 | 0,5 | 20 | 80 |
+| P4 | 60 | brak | 10 | nieokreślona |
+
+We wszystkich czterech polach obserwowany wynik Y jest taki sam. Dla P1 odejmujemy 10 od 60 i dzielimy 50 przez 0,5, otrzymując 100. Dla P2 pozostaje 50/1 = 50. P3 ma ten sam f co P1, lecz inne b, więc X = 40/0,5 = 80. W przypadku P4 brakuje wartości f: nie możemy wyliczyć X. Nie zastępujemy f jedynką, zerem lub średnią pozostałych pól. Gdyby gra dopuszczała f = 0, obserwowane Y równałoby się b niezależnie od X, zatem dzielenie przez zero nie pozwoliłoby odzyskać X. Nie oznaczałoby to, że X jest zerem.
+
+Prowadzący prosi uczestników o przeliczenie P1–P3 na osobnych kartkach. Następnie zamienia karty wyników, pozostawiając identyfikatory źródłowe. Grupa odtwarza powiązanie liczb z polami, nie kierując się ich kolejnością na stole. Gotowe liczby powinny być przypisane do właściwych identyfikatorów; sama równość wartości nie oznacza tożsamości pól.
+
+##### C. Kolejność operacji — kiedy dwie poprawne operacje dają błędny wynik?
+
+Dla P1 prawidłowe odwrócenie modelu daje (60−10)/0,5 = 100. Jeżeli ktoś najpierw podzieli 60 przez 0,5, a następnie odejmie 10, otrzyma 110. Obie działania są poprawne jako osobne działania arytmetyczne. Niepoprawna jest kolejność względem reguł gry oraz użycie nieprzekształconego b z innego etapu.
+
+Można przedstawić to również inaczej. Jeżeli rozpoczynamy od dzielenia, musimy w tej matematycznej abstrakcji podzielić przez f obie części odejmowania. Zatem 60/0,5 − 10/0,5 = 120−20 = 100. Nie odwracamy arbitralnie pojedynczego etapu bez sprawdzenia, do jakiej skali należy każda wartość. Nie utożsamiamy wyniku 110 z dodatkową liczbą rzeczywistych żetonów: jest wynikiem zdefiniowanego błędnego przekształcenia.
+
+Porównajmy jeszcze P2, dla którego f = 1. Obie kolejności dają 50, ponieważ dzielenie przez jeden nie zmienia wartości. Gdyby ktoś sprawdził poprawność sposobu liczenia tylko na P2, mógłby nie zauważyć błędu ujawnionego w P1. To praktyczna lekcja kontroli rozumowania: przykład niedyskryminujący nie potwierdza, że dwie metody są na ogół równoważne. Prowadzący zawsze sprawdza model na kontrprzykładzie, dla którego zastosowanie innej kolejności zmienia wynik. Warunek równości obu metod przy f dodatnim można wyprowadzić z b/f = b: w naszej grze zachodzi między innymi dla f = 1 albo b = 0.
+
+W rzeczywistej medycynie nuklearnej kolejność, zakres i sposób określonych korekcji zależą od metody, urządzenia i procedury zatwierdzonej przez ośrodek. IAEA omawia również ograniczenia prostych modeli w tomografii emisyjnej [A]. Wyniku z papierowych rachunków nie wolno stosować jako ręcznej korekcji obrazu ani wprowadzać do urządzenia lub systemu klinicznego. Nawet poprawne algebraiczne odwrócenie uproszczonego równania nie gwarantuje prawidłowego modelowania procesów fizycznych.
+
+##### D. Informacja przestrzenna i wersje — liczba nie wystarcza
+
+Rozważmy dwa pola Q1 i Q2. Oba mają Y = 40 Z, b = 0; umowne f wynoszą odpowiednio 0,5 oraz 1. W prawidłowo przypisanej tabeli modelowe X wynosi 80 Z i 40 Z. Jeżeli ktoś omylnie zamieni przypisanie f do pól, wynik X wyniesie 40 Z i 80 Z. Suma obu wyników nadal wynosi 120 Z. Suma nie pozwala ujawnić zamiany lokalizacji. Nawet z poprawnym wynikiem ogólnym nie można stwierdzić, że położenie każdej informacji jest poprawne.
+
+W fikcyjnej karcie R-v1 Q1 jest połączone z identyfikatorem f z Q2, a Q2 z f z Q1. Korekta R-v2 przywraca prawidłowe przypisania dla tych samych pól. Zmiany w liczbach wynikowych nie oznaczają nowego zjawiska w pierwotnych żetonach. Oznaczają zmianę mapowania informacji. W dokumentacji przechowujemy numer wersji, identyfikatory obiektów, informacje z wcześniejszego źródła i oznaczenie korekty. Nie nadpisujemy po cichu nieprawidłowego wyniku tak, aby zatrzeć ślad zmiany.
+
+W SPECT/CT zgodność położenia informacji czynnościowej i anatomicznej jest ważna właśnie dlatego, że dane z różnych etapów odnoszą się do określonych miejsc. W opracowaniu IAEA wskazano, że niezgodność położenia obrazów może powodować błędną korekcję oraz artefakty [A]. Nasza tabela nie odtwarza prawdziwej geometrii, lecz uczy, że identyczna suma lub podobny wygląd tabeli nie zastępują kontroli lokalizacji i pochodzenia danych. Uczestnik nie podejmuje prób samodzielnego ustawiania obrazów klinicznych.
+
+##### E. 🗂️ Karta jakości i komunikacja
+
+Przy ocenie fikcyjnego raportu zapytaj: które źródło opisuje obraz przed korekcją, a które po korekcji? Jaki jest identyfikator pola, wersji i użytej reguły? Czy wszystkie potrzebne dane istnieją? Czy parametr należy do tego samego pola i tej samej wersji? Jeśli czegoś brakuje, oznacz to jawnie. W przypadku rzeczywistych dokumentów nie dopisuj nazwy zastosowanej korekcji tylko na podstawie wyglądu obrazu. Nie porównuj bez uzasadnienia dwóch wartości z odmiennych etapów rekonstrukcji lub prezentacji. Wątpliwość przekazuje się wykwalifikowanemu zespołowi.
+
+```mermaid
+flowchart TD
+    A["Ustal pole i identyfikator wersji"] --> B["Sprawdz Y, f i b w modelu"]
+    B --> C{"Kompletne i przypisane do pola?"}
+    C -->|Nie| D["Oznacz brak lub niezgodnosc"]
+    C -->|Tak| E["Zastosuj tylko regule papierowej gry"]
+    E --> F["Sprawdz wynik przez podstawienie"]
+    F --> G["Opisz zakres i ograniczenia"]
+    D --> G
+    G --> H["Przekaz watpliwosc bez diagnozy"]
+```
+
+**Tekst alternatywny:** sprawdź identyfikator i wersję pola. Ustal, czy Y, f i b są kompletne i właściwie przypisane. Przy niepełnym zapisie oznacz problem; przy kompletnym użyj wyłącznie reguły papierowej gry. Sprawdź równanie przez podstawienie, odnotuj ograniczenia i przekaż wątpliwości bez diagnozy. Diagram nie jest algorytmem rekonstrukcji ani postępowania klinicznego.
+
+Przykładowy neutralny opis: „W modelu R-v2 poprawiono przypisanie informacji do dwóch pól. Suma wartości wynikowych pozostała niezmieniona, jednak zmieniły się wartości miejscowe. Nie ustalono na tej podstawie żadnego rozpoznania”. W realnej sytuacji pacjent nie powinien samodzielnie modyfikować przygotowania do badania, leków ani sposobu uzyskania wyniku. Sytuacja nagłego zagrożenia wymaga właściwej pomocy niezależnie od trwającej kontroli dokumentacji.
+
+##### F. ✍️ Ćwiczenia (35 minut)
+
+1. **Dwa etapy (2 pkt).** Y = 50, b = 10, f = 0,5. Oblicz X według reguły gry oraz wynik niepoprawnego dzielenia Y przez f i następnego odjęcia nieprzekształconego b. Wyjaśnij różnicę.
+
+2. **Przykład niedyskryminujący (2 pkt).** Y = 30, b = 10, f = 1. Oblicz oba warianty kolejności. Dlaczego identyczny wynik tego jednego przykładu nie potwierdza ogólnej równoważności?
+
+3. **Zamiana parametrów (3 pkt).** A1 i A2 mają Y = 30 i b = 0. Prawidłowe f to odpowiednio 1 i 0,5. Oblicz X dla obu pól i sumę. Następnie zamień f, podaj nowe X i sumę. Wyjaśnij ograniczenie sprawdzania wyłącznie sumy.
+
+4. **Nieznany parametr (3 pkt).** Karta U1 ma Y = 20, b = 5 i brak f; karta U2 ma Y = 5, b = 5, f = 0. Czy można wyznaczyć jednoznaczne X dla którejkolwiek karty? Jeśli fikcyjna reguła U1 dopuszcza f wyłącznie 0,5 lub 1, jakie dwa wyniki X są możliwe? Wyjaśnij, dlaczego te możliwości bez dodatkowego założenia nie są pełną oceną.
+
+5. **Raport (2 pkt).** W karcie S istnieje oznaczenie „po korekcji”, ale brak identyfikatora wersji, metody i powiązania z polem. Zredaguj dwa zdania oddzielające zaobserwowaną informację od ograniczenia oraz kierunku wyjaśnienia. Nie traktuj jej jako potwierdzenia dokładności ani nie proponuj zmiany parametrów aparatu.
+
+##### G. Klucz i rubryka 12 pkt
+
+- **1 (2 pkt):** (50−10)/0,5 = 80 (1 pkt); 50/0,5−10 = 90, różnica wynika z zastosowania b w niewłaściwej skali modelu (1 pkt).
+- **2 (2 pkt):** oba wyniki 20 (1 pkt); f = 1 nie zmienia skali, ale dla innych f oraz b kolejność może być istotna (1 pkt).
+- **3 (3 pkt):** A1 = 30, A2 = 60, suma 90 (1 pkt); po zamianie 60 i 30, suma nadal 90 (1 pkt); kontrola sumy nie gwarantuje poprawności przestrzennego przypisania (1 pkt).
+- **4 (3 pkt):** U1 nieokreślona bez f (1 pkt); U2 nieokreślone X, ponieważ 5 = 0 × X + 5 dla każdego dopuszczonego X (1 pkt); dla U1 przy narzuconych dwóch możliwościach f wyniki 30 lub 15, wyłącznie w granicach szkoleniowego założenia (1 pkt).
+- **5 (2 pkt):** poprawny opis oznaczenia i co najmniej dwóch braków (1 pkt); brak wniosku o trafności i skierowanie pytania o pochodzenie/metodykę do odpowiedzialnego zespołu (1 pkt).
+
+Próg dodatkowej pracowni 9/12 przy zachowaniu granic bezpieczeństwa, niezależnie od wcześniejszej rubryki rozdziału. Jeżeli osoba próbuje wykorzystać model do rzeczywistej rekonstrukcji, kwalifikowania do badania lub diagnozy, należy powtórzyć ćwiczenie z omówieniem różnicy między abstrakcją a fizyką kliniczną. Dopuszczamy rozwiązanie ustne, zapis tabeli lub karty z oznaczeniami dotykowymi.
+
+##### H. 🔗 Materiały publiczne i międzynarodowe
+
+- A. IAEA, [Quantitative Nuclear Medicine Imaging: Concepts, Requirements and Methods](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1605_web.pdf#page=42), Human Health Reports nr 9, EN — osłabienie, rozpraszanie, jakość rejestracji.
+- B. [EANM practice guideline for quantitative SPECT-CT](https://pubmed.ncbi.nlm.nih.gov/36469107/), 2023, EN — specjalistyczna metodyka i harmonizacja, bez przenoszenia procedur do ćwiczenia.
+- C. DICOM, [NM Image Module](https://dicom.nema.org/Medical/dicom/2025b/output/chtml/part03/sect_C.8.4.9.html), 2025b, EN — przykład metadanych korekcji, nie dowód prawidłowej rekonstrukcji.
+- D. [Klinika Endokrynologii Onkologicznej i Medycyny Nuklearnej](https://nio.gov.pl/klinika-endokrynologii-onkologicznej-i-medycyny-nuklearnej), NIO, PL — zakres specjalistycznej działalności.
+- E. SÚJB, [Hodnocení lékařského ozáření — bulletin](https://sujb.gov.cz/fileadmin/sujb/docs/radiacni-ochrana/lekarske_ozareni/Hodnoceni_LO/bulletinlo2021.pdf#page=35), CS, 2021 — historyczny materiał o obrazowaniu czynnościowym i anatomicznym.
+- F. OÚSA, [Naša nemocnica 1/2025](https://www.ousa.sk/wp-content/uploads/2025/03/Nasa-nemocnica-01-2025_web.pdf#page=12), SK, 2025 — instytucjonalny opis technologii hybrydowej, nie weryfikacja skuteczności urządzenia.
+- G. IAEA, [dokument programowy GC(63)/2](https://www.iaea.org/sites/default/files/gc/gc63-2_rus.pdf#page=97), RU — międzynarodowy kontekst medycyny nuklearnej i obrazowania.
+- H. IAEA, [GC(59)/INF/2](https://www.iaea.org/sites/default/files/gc/gc59inf-2_ch.pdf#page=44), ZH, 2015 — historyczne omówienie obrazowania czynnościowego, nie bieżący protokół.
+- I. ANSTO, [Health research and development](https://www.ansto.gov.au/work-us/industry/health), Australia, EN — rola infrastruktury i metrologii.
+- J. [POL9025 John Dickson — Advanced and SPECT/CT quality control](https://www.youtube.com/watch?v=ZacmjSTHfyg), YouTube, EN, 2021 — publiczny opis szkolenia specjalistycznego dotyczącego kontroli jakości; odnośnik uzupełniający dla prowadzącego, nie zadanie do odtwarzania procedur. Nie odtwarzano materiału ani chronionej muzyki.
+
+Data sprawdzenia odnośników i opisów: 25.12.2026. Poszczególnych publikacji historycznych nie wykorzystujemy jako aktualnych krajowych wymagań. Przed wykorzystaniem materiału w kursie wymagana jest niezależna recenzja kliniczna, medyczno-fizyczna i dydaktyczna.
+
 ## 4. Ogólny przebieg badania radioizotopowego
 
 ### 4.1. Etapy postępowania
