@@ -380,6 +380,90 @@ W niektórych algorytmach dla dorosłych najpierw oblicza się TRP = 1 − FEPO4
 
 Obniżony TmP/GFR w hipofosfatemii wskazuje na nerkową utratę fosforanów. Jeżeli potwierdzono utratę nerkową, dalsze różnicowanie obejmuje m.in. PTH, FGF23, 25-OH-D, 1,25-(OH)2-D, funkcję kanalików proksymalnych, leki i choroby dziedziczne. W zaawansowanej PChN interpretacja wskaźników wydalania fosforanów jest utrudniona.
 
+#### 9.4.1. 📊 Frakcja wydalona, frakcja wchłonięta i oszacowanie zdolności transportowej
+
+**Cel:** uczestnik potrafi rozróżnić frakcyjne wydalanie fosforanów (FEPO4), frakcyjne zwrotne wchłanianie (TRP) oraz koncepcję TmP/GFR. Rozumie, dlaczego dopełnienie udziału do całości wymaga wspólnego mianownika, dlaczego równe frakcje nie dowodzą równej ilości oraz dlaczego oszacowanie maksymalnej zdolności transportowej nie jest zwykłym procentem. Przewidziany czas 80 minut. Część praktyczna opiera się wyłącznie na papierowych kartach fikcyjnych obiektów administracyjnych i żetonów. Nie wykonujemy żadnych badań, zbiórek, przeliczania rzeczywistych danych medycznych ani przygotowania materiału. Nie przedstawiamy wartości granicznych, nie obliczamy klinicznego TmP/GFR i nie zalecamy zmian leczenia lub podaży fosforanów.
+
+##### A. Teoria: trzy różne pytania o transport
+
+Fosforany są składnikami mineralnymi i uczestniczą w procesach metabolicznych. Ich stężenie w osoczu zależy od wielu zjawisk, między innymi wchłaniania z przewodu pokarmowego, wymiany z tkankami i gospodarki nerkowej. Nerki biorą udział w regulacji wydalania oraz zwrotnego wchłaniania. Oś kostno-nerkowa obejmuje działanie regulatorów takich jak PTH i FGF23. Samo stężenie fosforanów nie opisuje jednak pełnej gospodarki fosforanowej. Właściwości ilościowe, frakcyjne oraz zdolności transportowej odpowiadają na odmienne pytania.
+
+FEPO4 odnosi wydalany fosforan do szacowanej ilości przefiltrowanej. TRP odpowiada frakcji zwrotnie wchłoniętej, przy stosowanych założeniach modelu nerkowego. W określonej konwencji są to wielkości dopełniające się w granicach wspólnego mianownika. Nie stanowią stężenia fosforanów, dobowej ilości wydalonej ani bezpośrednio wartości maksymalnej zdolności transportowej. Udział może być zapisany jako liczba bezwymiarowa albo procent; przejście pomiędzy nimi wymaga zachowania odpowiedniej konwencji. Nie odejmujemy liczby zapisanej w procentach od liczby zapisanej jako ułamek dziesiętny bez wcześniejszego uzgodnienia skali. Wzór arytmetyczny nie usuwa również problemu nieporównywalnego materiału.
+
+TmP/GFR odnosi maksymalną zdolność zwrotnego wchłaniania fosforanów do filtracji kłębuszkowej. Jest to oszacowanie wyrażane w jednostkach stężenia, a nie odsetek. W literaturze stosowane są metody obliczeniowe i nomogramy, które uwzględniają zależność między trwającą reabsorpcją a stężeniem fosforanów. Zależność nie musi zachowywać liniowego charakteru w całym zakresie. Proste przeliczenie udziału na procent nie daje wartości TmP/GFR, a otrzymanie tej samej wartości TRP nie dowodzi identycznej zdolności transportowej. Istotna jest również zgodność warunków pomiaru, rodzaju materiału, funkcji nerek i metod obliczeń, które należy interpretować w ramach specjalistycznej oceny.
+
+Europejskie interdyscyplinarne stanowisko dotyczące zaburzeń związanych z utratą fosforanów i FGF23 z 2022 roku omawia różnice pomiędzy modelami stosowanymi u dzieci i dorosłych. Z kolei globalne stanowisko dotyczące osteomalacji indukowanej guzem wskazuje znaczenie właściwie zestawionej oceny gospodarki fosforanami. Żadne z tych źródeł nie upoważnia do korzystania z procentu reabsorpcji jako mechanicznej, jedynej decyzji o przyczynie nieprawidłowości. Dla uczestnika kursu wniosek jest dokumentacyjny: raport musi określać jaką wielkość podaje, w jakich jednostkach, z jakiego materiału, w jakich warunkach i jak uzyskano wartość.
+
+W badaniu opublikowanym w 2023 roku rozpatrywano niepewność pomiaru odnoszącą się do oszacowania TmP/GFR. Oszacowanie opiera się na wielu odczytach laboratoryjnych, a nie na jednym bezpośrednim pomiarze podatności nerek. Niepewność poszczególnych składników i powiązanie danych mają znaczenie dla rezultatu. Liczba wyświetlona z wieloma miejscami po przecinku nie musi reprezentować równie dokładnego oszacowania. Wiedza o metodzie, jednostce, niepewności i zakresie zastosowania nie jest ozdobnikiem raportu, lecz podstawą odpowiedzi na pytanie o to, co zostało ustalone. Warsztat nie wykorzystuje jednak tych źródeł do samodzielnych obliczeń medycznych.
+
+##### B. Fikcyjne archiwum żetonów: procent a ilość
+
+Wprowadzamy model księgowy. Archiwum zawiera pewną liczbę kartek D przeznaczonych do opisania. Każda może trafić do jednej z dwóch kategorii: Z, zatrzymane w zbiorze, albo W, przekazane dalej. Jest to zabawa logiczna, a nie model doświadczalny nerki, komórki lub pobrania próbki. Żetony nie odpowiadają stężeniom, masie fosforanów, objętości moczu, filtracji, jednostkom laboratoryjnym ani żadnym wartościom medycznym. Prowadzący tylko wydaje gotowy opis papierowy, a uczestnik przeprowadza rachunek.
+
+| Karta | Początkowa liczba D | Przekazane W | Zatrzymane Z | Status |
+|---|---:|---:|---:|---|
+| A | 20 | 5 | 15 | pełny zapis |
+| B | 40 | 10 | 30 | pełny zapis |
+| C | 20 | 10 | 10 | pełny zapis |
+| D | 40 | 5 | 35 | pełny zapis |
+| E | 20 | ? | 15 | brak potwierdzenia podziału wszystkich kartek |
+| F | 0 | 0 | 0 | pusty zbiór |
+
+Dla A udział przekazanych W/D wynosi 5/20, czyli 25%, a zatrzymanych 15/20, czyli 75%. Dla B proporcje są identyczne, ponieważ zarówno licznik, jak i mianownik podwojono. Liczba przekazanych kartek jest jednak dwa razy większa. Dla C udział przekazanych to 10/20 = 50%. Liczba przekazanych kartek jest równa B, ale udział inny. Porównanie A i D pokazuje z kolei tę samą liczbę pięciu przekazanych kartek przy różnym mianowniku, co daje odpowiednio 25% i 12,5%. Ani wartość procentowa, ani bezwzględna nie zastępuje drugiej; wybór właściwej zależy od pytania.
+
+Karta E jest niepełna. Wiemy, że odnotowano piętnaście zatrzymanych kartek, ale nie ma potwierdzenia kompletnego podziału pozostałych pomiędzy kategorie. Mogły zostać przekazane dalej, pozostać bez przydziału lub istnieje błąd zapisu. Nie wolno automatycznie wpisać W = 5, mimo że 20 − 15 = 5. Taki rachunek byłby zasadny wyłącznie wtedy, gdyby dokumentacja potwierdzała wyczerpujący, rozłączny podział. To ważne rozróżnienie między obserwacją a wnioskiem warunkowym. Możemy zanotować 15/20 jako udział potwierdzonych zatrzymań względem początkowej liczby, ale nie potwierdzony udział przekazań. Dla F mianownik jest zerowy, więc oba udziały są nieokreślone, nie równe 0%. Zero liczebności zbioru to coś innego niż zerowy udział w istniejącym zbiorze.
+
+##### C. Udział, chwilowa ilość i maksymalna pojemność
+
+Archiwum K obsłużyło w t1 dziesięć kartek, zatrzymało osiem. Archiwum L uzyskało ten sam zapis. Oba mają udokumentowany udział zatrzymanych osiem dziesiątych. Nie wiadomo jednak, ile najwięcej kartek każde z archiwów mogłoby obsłużyć w analogicznie zdefiniowanym oknie. Tego nie określa pojedynczy opis faktycznego zdarzenia. W zabawie papierowej możemy otrzymać osobne zaświadczenie o maksymalnej liczbie, lecz jest to nowa informacja, a nie wynik odejmowania udziału od jedności.
+
+Analogicznie w czytaniu naukowych opisów gospodarki nerkowej trzeba odróżniać reabsorpcję w danych warunkach od oszacowania maksymalnej zdolności. Nie jest to fizjologiczne wyjaśnienie wszystkich zależności pojemności nerkowej; papierowy przykład pokazuje jedynie logiczną odrębność obserwowanego udziału i parametru maksymalnego. Nie przenosimy liczb z K i L na TmP/GFR. W klinicznym raporcie pozostawiamy nazwę parametru, jednostkę, zakres metody i status jakości, a nie przypisujemy samodzielnie znaczenia nieznanemu wynikowi.
+
+**Mermaid – od opisu podziału do ograniczenia interpretacji:**
+
+```mermaid
+flowchart TD
+A["Papierowy model: liczba elementow doplywajacych"] --> B["Liczba przekazana dalej"]
+A --> C["Liczba zatrzymana"]
+B --> D["Udzial przekazany"]
+C --> E["Udzial zatrzymany"]
+D --> F["Uzupelnianie do calosci tylko przy wspolnym mianowniku"]
+E --> F
+F --> G["Udzial nie jest pojemnoscia maksymalna"]
+G --> H["W raporcie pozostaw jednostke, metode i brak danych"]
+```
+
+**Tekst równoważny:** papierowy model ma liczbę elementów dopływających i opis elementów przekazanych oraz zatrzymanych. Udziały można dopełnić do całości wyłącznie przy wspólnym mianowniku i kompletnym podziale. Udział nie jest maksymalną pojemnością. W raporcie zachowaj jednostkę, metodę oraz brak danych.
+
+##### D. Czytanie raportu – karta praktyczna
+
+Przygotuj pustą tabelę z polami identyfikator dokumentu, okres odniesienia, rodzaj wielkości, licznik, mianownik lub jednostka, źródło danych, metoda, wersja, zakres niepewności i status kompletności. Jeżeli otrzymujesz liczbę bez opisu, nie wstawiaj automatycznie znaku procentu. Jeżeli dokumenty odnoszą się do innych czasów lub materiałów, nie łącz tych danych na podstawie podobieństwa wyniku. Jeżeli raport podaje TRP, a drugi TmP/GFR, odnotuj, że są to różne parametry. Nie obliczaj względnej zmiany pomiędzy nimi tak, jakby reprezentowały tę samą wielkość.
+
+W przekazie do właściwego specjalisty użyj formy obserwacja – zakres – ograniczenie. Obserwacja mówi, co napisano, zakres wyjaśnia, czego dotyczą jednostki i materiał, ograniczenie wskazuje brak rozstrzygnięcia. Przykład bezpiecznego zdania: „W dwóch dokumentach podano liczby o podobnym zapisie, lecz różne nazwy parametrów; nie ustalono zgodności jednostek, metody i okresu. Wymaga to profesjonalnego wyjaśnienia”. W rzeczywistej opiece nie zmieniamy sposobu pobrania ani leczenia na podstawie tego warsztatu. Nie przypisujemy rozpoznań, nie prognozujemy dalszej utraty fosforanów i nie ustalamy suplementacji.
+
+##### E. Zadania samodzielne
+
+1. Karta P zawiera D = 30, W = 6, Z = 24. Karta Q zawiera D = 60, W = 12, Z = 48. Oblicz udziały i porównaj liczby przekazanych. Czy identyczny procent dowodzi równej ilości?
+2. Karta R ma D = 20 i W = 4. Nie potwierdzono kompletności podziału. Czy można zapisać Z = 16 jako obserwację? Podaj warunek, przy którym takie obliczenie jest poprawne.
+3. Karta S zawiera D = 0, W = 0. Karta T zawiera D = 10, W = 0. Czy obie mają taki sam udział W? Wyjaśnij.
+4. Archiwum A i B zatrzymały po 9 z 12 elementów. Dla A dokument nie zawiera danych o maksymalnej pojemności, B ma osobny certyfikat w nieujawnionym zakresie. Czy można przyjąć równe maksymalne pojemności? Dlaczego?
+5. Fikcyjny dokument opisano nazwą „udział zatrzymany”, drugi „oszacowana zdolność maksymalna na jednostkę odniesienia”. Oba podają liczbę 12. Wskaż informacje niezbędne przed porównaniem i sformułuj krótkie zdanie zachowujące niepewność.
+
+**Klucz:** 1. P i Q: 20% przekazanych oraz 80% zatrzymanych; Q ma dwa razy więcej przekazanych. 2. Nie jako potwierdzoną obserwację; rachunek 16 wymaga pełnego, rozłącznego podziału wszystkich elementów. 3. S ma nieokreślony udział przy mianowniku zero, T ma udział zero w istniejącym zbiorze. 4. Nie; pojedynczy odczyt 9/12 nie określa maksymalnej pojemności, zakres certyfikatu B dodatkowo nie jest znany. 5. Wymagane są definicja, jednostka, metoda i kontekst; np. „Identyczne liczby odnoszą się do odmiennie nazwanych wielkości, nie ustalono podstaw do porównania”.
+
+**Rubryka: 10 pkt**, po dwa za każde zadanie, za rachunek/status i uzasadnienie. Nie premiujemy wniosków medycznych ani wykonywania rzeczywistych obliczeń na raportach. Nie ustalamy kompetencji klinicznej na podstawie tych kart.
+
+##### F. 📚 Źródła i materiały międzynarodowe
+
+- [Consensus Statement: Interdisciplinary management of FGF23-related phosphate wasting syndromes, 2022](https://www.nature.com/articles/s41574-022-00662-x) – stanowisko interdyscyplinarne, angielski; znaczenie rodzaju parametru i różnic metod u dzieci i dorosłych.
+- [Global guidance for the recognition, diagnosis, and management of tumor-induced osteomalacia, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10108006/) – międzynarodowe stanowisko, angielski; kontekst odrębnych informacji gospodarki fosforanowej.
+- [Uncertainty in measurement and the renal tubular reabsorption of phosphate, 2023](https://pubmed.ncbi.nlm.nih.gov/37462507/) – publikacja pierwotna dotycząca niepewności oszacowania.
+- [Gesellschaft für Pädiatrische Nephrologie – terminologia TmP/GFR](https://gpn.de/service/tmp-gfr-calculator) – niemieckie towarzystwo nefrologii dziecięcej, materiał angielskojęzyczny. Odsyłacz do definicji, nie korzystamy z kalkulatora ani nie obliczamy wartości dla osób.
+- 🎬 [Chronic hypophosphatemia: Differential diagnosis in children and adults](https://www.youtube.com/watch?v=H4FL-ybTJfg) – publiczny materiał z ECE 2024 z udziałem Outi Mäkitie, angielski; indeksowany opis wskazuje międzynarodowy kontekst terminologii. Program wspierany grantem edukacyjnym Kyowa Kirin, więc nie traktujemy go jako niezależnego źródła zaleceń. Sprawdzono publiczny opis, nie odtwarzano wideo ani nie potwierdzono licencji na reprodukcję.
+
+Źródła sprawdzono 25 grudnia 2026 r. Przed wykorzystaniem w nauczaniu klinicznym wymagana jest recenzja odpowiedniego specjalisty.
+
+
 ## 10. Markery obrotu kostnego
 
 ### 10.1. Podstawowe grupy markerów
