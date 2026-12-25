@@ -8,104 +8,99 @@ Kurs: Wiara i Rozum
 
 # Wprowadzenie: Historyczne modele relacji wiary i rozumu
 
-## Cel strony
+**Status:** materiał przyrostowy do recenzji filozoficznej i teologicznej. Uczestnika ocenimy za rozumowanie, analizę źródeł i kulturę dialogu; nie za deklarację wyznania.
 
-Na tej stronie poznasz podstawowe modele relacji między wiarą a rozumem, które ukształtowały się na przestrzeni dziejów myśli chrześcijańskiej. Zrozumienie tych modeli jest kluczowe dla dalszej nauki w tym kursie.
+## 1. Cel strony i definicje podstawowe
 
-## Definicje podstawowe
+Relacja wiary i rozumu jest przedmiotem namysłu w filozofii, teologii i historii idei. Uczestnik powinien umieć oddzielić twierdzenia empiryczne, argumenty filozoficzne, przekonania religijne i sądy praktyczne, a następnie dostrzec, jak poszczególne stanowiska rozumieją ich wzajemne zależności.
 
-### Wiara (*fides*)
+Wiara (*fides*) w katolickim ujęciu jest darem Bożym i odpowiedzią człowieka na objawienie. Katechizm nr 155 wskazuje współdziałanie rozumu i woli z łaską, a nr 158 przedstawia pragnienie pogłębienia rozumienia wiary. Nie sprowadzamy więc wiary do wyniku rozumowania dedukcyjnego i nie zakładamy, że osoba wierząca rozumie w pełni każdą tajemnicę. Rozum (*ratio*) umożliwia poznawanie, formułowanie argumentów, sprawdzanie przesłanek i korektę błędów. W tradycji klasycznej i teologii chrześcijańskiej może być również rozważany w relacji do Logosu i stworzenia. Rozum nie jest jednak synonimem samej nauki eksperymentalnej, a nauka nie jest synonimem określonej metafizyki.
 
-Wiara w tradycji chrześcijańskiej to **dar Boży** oraz **akt ludzkiego rozumu**, który przyjmuje objawione prawdy jako pewne. Jest to odpowiedź człowieka na słowo Boga, który objawia siebie samego.
+## 2. Cztery podstawowe modele relacji
 
-> „Wiara jest cnotą teologalną, dzięki której wierzymy w Boga i we wszystko, co nam powiedział i objawił." — *Katechizm Kościoła Katolickiego*, nr 1814
+Cztery nazwy: konflikt, niezależność, dialog i integracja są użyteczną typologią. Współczesna filozofia religii i nauki wiąże tę klasyfikację z pracami Iana Barboura. W kursie przenosimy ją pomocniczo na szersze pytanie o wiarę i rozum. Nie są to cztery proste etykiety, którymi można bez dodatkowej analizy określić każdego człowieka. Dana osoba może dostrzegać konflikt między konkretnymi twierdzeniami, przyjmować metodologiczną autonomię dyscyplin, a jednocześnie prowadzić dialog w sprawach etycznych.
 
-### Rozum (*ratio*)
+### 2.1. Konflikt
 
-Rozum to **władza poznawcza człowieka**, umożliwiająca poznawanie rzeczywistości za pomocą pojęć, sądów i wnioskowań. W tradycji klasycznej rozum jest uczestnictwem w świetle intelektu Bożego.
+Model konfliktu zakłada sprzeczność określonych twierdzeń lub, w wersji całościowej, niezgodność wiary i rozumu. Trzeba ustalić, czy sprzeczność dotyczy tego samego zagadnienia, tego samego sensu pojęć i tego samego kryterium prawdy. Nie utożsamiamy ateizmu z jedną szkołą filozoficzną ani fundamentalizmu z całą religią. Katolickie stanowisko przedstawione w *Fides et ratio* nr 34 podkreśla jedność prawdy. To nie zwalnia z oceny błędnych ludzkich interpretacji danych lub źródeł wiary.
 
-## Cztery podstawowe modele relacji
+### 2.2. Niezależność
 
-### 1. Konflikt ( Warfare Model )
+Model niezależności rozróżnia cele i metody różnych dziedzin. Jego zaletą jest zapobieganie nieuprawnionym przejściom od wyników pomiaru do tez religijnych i odwrotnie. Mocna teza o całkowitej separacji może jednak pomijać pytania wspólne dla filozofii, etyki, nauki i teologii. Rozpoznanie odrębności metod nie oznacza, że rozum staje się materialistyczny ani że wiara staje się irracjonalna. Na przykład opis biologicznego procesu sam nie rozstrzyga filozoficznego pytania o godność osoby.
 
-Model ten zakłada, że wiara i rozum są **sprzeczne** i wykluczają się nawzajem. Zwolennicy tego modelu twierdzą, że trzeba wybrać jedno albo drugie.
+### 2.3. Dialog
 
-**Przykłady:**
-- Ateizm naukowy (np. Richard Dawkins) – rozum odrzuca wiarę
-- Fundamentalizm religijny – wiara odrzuca osiągnięcia nauki
+W modelu dialogu odrębne dziedziny mogą przyjąć wzajemne pytania i doprecyzować własne pojęcia. Nie muszą rozstrzygać każdego problemu wspólną metodą. *Fides et ratio* nr 43 i 48 przedstawia potrzebę związku wiary i rozumu w tradycji katolickiej. Prowadzenie dialogu oznacza umiejętność przedstawienia stanowiska rozmówcy, nawet gdy się z nim nie zgadzamy, oraz wykazania granic własnego uzasadnienia.
 
-**Dlaczego ten model jest błędny?**
-Prawda nie może być sprzeczna z prawdą – Bóg jest źródłem zarówno objawienia, jak i naturalnego porządku poznawalnego przez rozum.
+### 2.4. Integracja
 
----
+W ujęciu tomistycznym można mówić o harmonii wiary i rozumu przy zachowaniu rozróżnienia ich przedmiotów i sposobów poznania. Tomasz z Akwinu w *Sumie teologicznej*, I, q. 1, a. 8, wyjaśnia rolę naturalnego rozumu w służbie wiary, ujmując łaskę jako doskonalącą naturę. Nie oznacza to, że każdy artykuł wiary można wyprowadzić samym rozumowaniem naturalnym. Integracja nie jest automatycznym uzgodnieniem każdej hipotezy lub jedną wspólną metodą badań.
 
-### 2. Niezależność (Independence Model)
+| Model | Główna teza | Pytanie do analizy |
+|---|---|---|
+| Konflikt | Twierdzenia są sprzeczne | Czy rzeczywiście mówią o tym samym w tym samym sensie? |
+| Niezależność | Istnieją odrębne przedmioty lub metody | Czy autonomia wystarcza do wyjaśnienia wszystkich relacji? |
+| Dialog | Dziedziny mogą wzajemnie stawiać pytania | Co pozwala na dialog bez mieszania kryteriów? |
+| Integracja | Możliwa jest uzasadniona synteza | Jakie przesłanki i granice ma konkretna synteza? |
 
-Model ten zakłada, że wiara i rozum działają w **odrębnych sferach** i nie mają ze sobą nic wspólnego.
+W kursie analizujemy katolicką myśl tomistyczną, która preferuje harmonię i dialog. Nie przedstawiamy tej preferencji jako wystarczającego dowodu przeciw każdemu alternatywnemu stanowisku.
 
-**Główne założenia:**
-- Nauka zajmuje się faktami empirycznymi
-- Religia zajmuje się wartościami i sensem życia
-- Nie ma punktów stycznych między tymi dziedzinami
+## 3. Pracownia A: czy sprzeczność jest rzeczywista?
 
-**Zagrożenia:**
-- Wiara staje się irracjonalna
-- Rozum zostaje ograniczony do materializmu
+Uczestnicy losują karty z dwoma zdaniami. Każda para ma za zadanie określić sens pojęć, typ uzasadnienia oraz zakres wniosku. Za sprzeczność logiczną nie uznajemy samego faktu, że dwie wypowiedzi używają słowa „początek”, „prawda” lub „przyczyna”. Ustalamy, czy jedna teza afirmuje to, co druga w tym samym sensie neguje.
 
----
+| Karta | Zdania fikcyjne | Zadanie |
+|---|---|---|
+| A | „Badania wskazują zmianę populacji” i „Istnienie jest rozważane filozoficznie” | Rozróżnij typy pytań |
+| B | „Ten dokument powstał w 1998” i „Ten sam dokument powstał w 1898” | Ustal źródło, tożsamość tekstu i datę |
+| C | „Nie umiem wyjaśnić zjawiska” i „Zjawisko nie ma przyczyny” | Wskaż nieuprawniony wniosek |
+| D | „Żadne twierdzenie nie może być prawdziwe” | Sprawdź, jaką prawdziwość przypisuje sobie wypowiedź |
 
-### 3. Dialog (Dialogue Model)
+Rozwiązanie B wymaga odczytania daty z wiarygodnego źródła, a nie stanowiska światopoglądowego. W A nie ma formalnej sprzeczności między dwoma rodzajami pytań w samym ich sformułowaniu. W C brak wiedzy nie dowodzi nieistnienia przyczyny. W D należy zbadać, czy zdanie zachowuje spójność z własną tezą. Zapisz odpowiedź w jednym akapicie i podaj warunek, po którego spełnieniu mógłbyś ją zmienić.
 
-Model dialogiczny uznaje, że wiara i rozum są **odrębne, ale mogą się wzajemnie wzbogacać**.
+## 4. Pracownia B: źródła historyczne, kontekst i argument
 
-**Korzyści dialogu:**
-- Wiara chroni rozum przed popadnięciem w skrajny racjonalizm
-- Rozum pomaga wierze unikać zabobonu i fundamentalizmu
-- Obie dziedziny szukają prawdy, choć różnymi drogami
+**Grafika historyczna:** [Botticelli – Święty Augustyn w pracowni](https://commons.wikimedia.org/wiki/File:Botticelli_Sant%27Agostino.jpg), reprodukcja obrazu Sandro Botticellego; dzieło w domenie publicznej, status karty sprawdzono 26.12.2026. **Opis alternatywny:** wizerunek Augustyna przedstawionego podczas pracy intelektualnej. To późniejsza interpretacja artystyczna postaci, nie dokument fotograficzny z czasów autora. Nie skopiowano pliku.
 
-**Przykład:** Encyklika *Fides et Ratio* Jana Pawła II
+Przeczytaj fragment [Wyznań św. Augustyna, księga XI](https://www.newadvent.org/fathers/110111.htm), przekład angielski. Ustal, jakie zagadnienie jest przedmiotem pytania o czas. Wyodrębnij interpretację tekstu biblijnego od refleksji filozoficznej i nie przypisuj Augustynowi współczesnej wiedzy kosmologicznej. Następnie przeczytaj [Sumę teologiczną, I, q. 1, a. 8](https://www.newadvent.org/summa/1001.htm), przekład angielski. Wskaż, gdzie Tomasz formułuje zarzut, a gdzie przedstawia odpowiedź. Uczestnik, który potrzebuje wsparcia językowego, może pracować w parach.
 
----
+Przygotuj trzy rubryki: pytanie autora, sposób uzasadnienia, granica wniosku. Porównaj autorów bez zakładania, że ich teksty są odpowiedziami na identyczny problem historyczny. W razie trudności zaznacz niepewność tłumaczenia.
 
-### 4. Integracja (Integration Model)
+```mermaid
+flowchart TD
+ A[Odczytaj źródło] --> B[Określ pytanie i kontekst]
+ B --> C[Rozpoznaj przesłanki]
+ C --> D[Własnymi słowami odtwórz argument]
+ D --> E[Sprawdź zakres i kontrargument]
+ E --> F[Uzasadniona ocena lub zaznaczenie braku danych]
+```
 
-Model integracyjny, reprezentowany przez św. Tomasza z Akwinu, mówi o **głębokiej jedności** wiary i rozumu przy zachowaniu ich autonomii.
+**Opis alternatywny:** czytamy tekst w kontekście, identyfikujemy pytanie i przesłanki, odtwarzamy argument własnymi słowami, a potem oceniamy jego zakres i możliwy kontrargument.
 
-**Kluczowe zasady:**
-- „Łaska nie niszczy natury, lecz ją doskonali"
-- Wiara presuponuje rozum – nie można wierzyć w coś, czego się nie rozumie
-- Rozum otwarty na transcendencję prowadzi do wiary
-- Teologia korzysta z filozofii jako narzędzia
+## 5. Pracownia C: sześć sytuacji dialogu
 
-**Św. Tomasz z Akwinu:**
-> „Nie możesz wystarczająco kochać Boga, jeśli nie starasz się Go zrozumieć."
+1. **Rozmówca uważa, że nauka może wyjaśnić każdy rodzaj pytania.** Poproś o definicję nauki i uzasadnienie tej tezy. Czy sama jest wynikiem pomiaru?
+2. **Ktoś odrzuca wiarygodne dane, gdyż nie odpowiadają jego interpretacji tekstu.** Sprawdź źródło danych i sposób interpretacji; nie uznawaj z góry każdej interpretacji za jedyną możliwą.
+3. **Uczestnik przedstawia argument teologiczny jako rezultat eksperymentu.** Oddziel warunki badania i przesłanki religijne; oceń, co rzeczywiście wynika z każdego źródła.
+4. **Dyskutant nie zgadza się z katolicką doktryną.** Poproś o rzetelne uzasadnienie i odpowiedz na argument, nie na przypisaną intencję.
+5. **Ktoś przypisuje Tomaszowi cytat odnaleziony w mediach społecznościowych.** Odszukaj rzeczywiste miejsce w źródle albo oznacz cytat jako niezweryfikowany; nie buduj na nim dowodu.
+6. **W rozmowie przytacza się kontrowersyjny cytat z wykładu w Ratyzbonie.** Rozróżnij historyczną wypowiedź przytoczoną przez autora od jego własnego stanowiska. Przeczytaj także [wyjaśnienie Benedykta XVI z 20.09.2006](https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html), dotyczące dialogu. Nie przedstawiaj polemicznego cytatu jako charakterystyki współczesnych muzułmanów.
 
----
+W parach przygotuj skrócone podsumowanie stanowiska drugiej osoby. Zapytaj, czy rozpoznaje swój pogląd. Dopiero wtedy przedstaw sprzeciw. Ocena uczestnika nie wynika z przyjęcia przez niego preferowanego modelu, tylko z jakości argumentu, wierności źródłu i uczciwości wobec rozmówcy.
 
-## Podsumowanie
+## 6. Zadanie końcowe
 
-| Model | Relacja | Ocena |
-|-------|---------|-------|
-| Konflikt | Sprzeczność | ❌ Błędny |
-| Niezależność | Separacja | ⚠️ Niepełny |
-| Dialog | Współpraca | ✅ Poprawny |
-| Integracja | Jedność w różnorodności | ✅ Najpełniejszy |
+Przeczytaj [Fides et ratio, rozdział I oraz nr 34, 43 i 48](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Przygotuj krótkie porównanie czterech modeli z jednym przykładem, argumentem, kontrargumentem i zaznaczeniem granicy. Następnie przejdź do [książki wielostronicowej](book-01/chapters/01-historyczne-modele-wiary-i-rozumu.md), by pogłębić kontekst historyczny. 
 
-## Pytania do refleksji
+Kryteria: po 0–4 punkty za rozróżnienie typów twierdzeń, rzetelną analizę źródła, rozpoznanie rzeczywistego sporu, dobór uzasadnienia i szacunek dla rozmówców. Przypisanie niezweryfikowanego cytatu wymaga korekty. Projekt H5P będzie oparty na wyborze właściwego rodzaju twierdzenia oraz rozpoznaniu granic wnioskowania; w tej wersji nie utworzono pakietu.
 
-1. Z którym modelem relacji wiary i rozumu spotkałeś/aś się najczęściej w swoim życiu?
-2. Jakie zagrożenia widzisz w modelu konfliktu?
-3. Dlaczego model integracji jest uważany za najpełniejszy w tradycji katolickiej?
-4. Jak wiara może chronić rozum przed błędami? Jak rozum może służyć wierze?
+## Źródła
 
----
+1. KKK [155–165, The Characteristics of Faith](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html).
+2. Jan Paweł II. [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), 1998.
+3. Tomasz z Akwinu. [Summa theologiae, I, q. 1](https://www.newadvent.org/summa/1001.htm), a. 8.
+4. Augustyn. [Confessions, Book XI](https://www.newadvent.org/fathers/110111.htm).
+5. Benedykt XVI. [Audiencja 20 września 2006](https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html).
+6. [Stanford Encyclopedia of Philosophy: Religion and Science](https://plato.stanford.edu/entries/religion-science/), kontekst typologii Barboura.
 
-## Do przeczytania przed następną lekcją
-
-- Jan Paweł II, *Fides et Ratio*, rozdział I
-- Św. Tomasz z Akwinu, *Suma przeciwko poganom*, księga I, rozdziały 1-9
-- Benedykt XVI, Wykład w Ratyzbonie (2006)
-
----
-
-**Przejdź do książki wielostronicowej, aby pogłębić wiedzę o historycznych modelach relacji wiary i rozumu.** 📖
+Dostęp 26.12.2026. Usunięto niezweryfikowany cytat przypisany Akwinacie i uproszczone etykiety stanowisk; zachowano cztery modele oraz perspektywę tomistyczną. Dalsze pogłębienie, H5P i import Moodle pozostają otwarte.
