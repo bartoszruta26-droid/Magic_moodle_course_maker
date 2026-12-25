@@ -5369,7 +5369,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 98.7. Opieka paliatywna
 - Plik: `98_07_opieka_paliatywna.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne (585 słów, 3 pracownie, 6 przypadków); rekonstrukcja robocza do porównania z oryginałem. Recenzja i Moodle otwarte.
+- [Materiał praktyczny](98_07_opieka_paliatywna.md)
 
 #### 98.8. Towarzyszenie w żałobie
 - Plik: `98_08_towarzyszenie_w_zalobie.md`
