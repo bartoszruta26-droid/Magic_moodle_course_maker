@@ -764,8 +764,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 12.9. Sprawiedliwość w gospodarowaniu majątkiem
-- Plik: `12_09_sprawiedliwosc_w_gospodarowaniu_majatkiem.md`
-- Status: do opracowania
+- Plik: [12_09_sprawiedliwosc_w_gospodarowaniu_majatkiem.md](12_09_sprawiedliwosc_w_gospodarowaniu_majatkiem.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 12.10. Odpowiedzialność za środowisko naturalne
 - Plik: `12_10_odpowiedzialnosc_za_srodowisko_naturalne.md`
