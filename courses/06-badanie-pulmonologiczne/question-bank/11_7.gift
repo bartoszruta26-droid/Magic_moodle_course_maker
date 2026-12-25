@@ -1,0 +1,71 @@
+::PULM_11_7_ODNIESIENIA_01::Aktualny FEV1 2,4 l podzielono przez wartość należną 4,0 l. Co uzyskano? {
+=60 procent wartości należnej#Wynik porównano z punktem populacyjnym.
+~60 procent indywidualnej bazy#Baza nie występuje w działaniu.
+~40 procent spadku od bazy#Do tego potrzebna jest baza.
+}
+
+::PULM_11_7_ODNIESIENIA_02::Aktualny wynik 2,4 l i baza 3,0 l. Ile wynosi procent bazy? {
+=80 procent#Iloraz 2,4 przez 3,0 wynosi 0,8.
+~60 procent#To nie wynik podanego ilorazu.
+~20 procent#To spadek od bazy, a nie procent bazy.
+}
+
+::PULM_11_7_ODNIESIENIA_03::Dla B aktualny wynik i baza wynoszą 2,4 l. Jaki opis jest poprawny? {
+=Wynik jest równy udokumentowanej bazie#Równość liczb nie potwierdza pełnego zdrowia.
+~Funkcja jest na pewno prawidłowa#Baza nie oznacza wartości należnej.
+~Na pewno nie występują powikłania#Nie można tego stwierdzić z pojedynczego wyniku.
+}
+
+::PULM_11_7_ODNIESIENIA_04::Co oznacza brak B przy znanym W i N? {
+=Brak możliwości obliczenia wskaźnika względem bazy#Nie zastępuje się brakującego odniesienia.
+~Przyjmij B równe zero#To nieprawidłowy mianownik i zmyślona dana.
+~Podstaw N zamiast B#Punkty odniesienia odpowiadają na różne pytania.
+}
+
+::PULM_11_7_ODNIESIENIA_05::2250 ml odpowiada ilu litrom? {
+=2,25 l#Dzielimy liczbę mililitrów przez tysiąc.
+~22,5 l#Przeliczenie jest dziesięć razy za duże.
+~0,225 l#Przeliczenie jest dziesięć razy za małe.
+}
+
+::PULM_11_7_ODNIESIENIA_06::W wynosi 2,25 l, B wynosi 2,50 l. Jaki jest spadek od bazy? {
+=10 procent#Różnica 0,25 l stanowi jedną dziesiątą bazy.
+~90 procent#To procent bazy, nie jej spadek.
+~25 procent#Różnica wyrażona w litrach nie jest procentem.
+}
+
+::PULM_11_7_ODNIESIENIA_07::Dwie karty mają ten sam W i N, lecz różne B. Co może się różnić? {
+=Procent bazy i spadek od bazy#Różny mianownik daje inny wynik.
+~Procent wartości należnej musi się różnić#Ten sam W i N dają ten sam iloraz.
+~Jednostka FEV1 musi się zmienić#Różne punkty odniesienia nie zmieniają jednostki.
+}
+
+::PULM_11_7_ODNIESIENIA_08::Czy pojedynczy spadek względem bazy potwierdza przyczynę pogorszenia? {
+=Nie, potrzebny jest kontekst i ocena specjalistyczna#Wskaźnik nie rozstrzyga etiologii.
+~Tak, zawsze potwierdza odrzucanie#Przyczyn może być wiele.
+~Tak, jeżeli procent jest całkowity#Sposób zapisu liczby nie potwierdza przyczyny.
+}
+
+::PULM_11_7_ODNIESIENIA_09::Karta dotyczy transplantacji nerki, bez przeszczepu płuca. Co jest właściwe? {
+=Nie stosować definicji dysfunkcji przeszczepu płuca#Rodzaj transplantacji określa zakres pojęcia.
+~Stosować ją do każdej transplantacji#To nie jest definicja wspólna dla wszystkich narządów.
+~Ignorować nowe objawy oddechowe#Objawy wymagają właściwej oceny, niezależnie od narządu.
+}
+
+::PULM_11_7_ODNIESIENIA_10::Karta zawiera ciężką nagłą duszność, lecz nie podano aktualnego FEV1. Co ma pierwszeństwo? {
+=Pilna pomoc bez czekania na obliczenia#Brak liczby nie usuwa zagrożenia.
+~Najpierw próba wysiłkowa#Nie należy opóźniać pomocy ani prowokować objawów.
+~Najpierw samodzielna zmiana leków#Decyzje medyczne należą do uprawnionego zespołu.
+}
+
+::PULM_11_7_ODNIESIENIA_11::Który opis jest rzetelnym przekazem dla zespołu? {
+=Wynik, jednostka, oba punkty odniesienia i ograniczenia#Odbiorca może rozpoznać zakres informacji.
+~Sam procent bez mianownika#Nie wiadomo, do czego odniesiono liczbę.
+~Rozpoznanie na podstawie jednej liczby#Taki wniosek wykracza poza dane.
+}
+
+::PULM_11_7_ODNIESIENIA_12::BLAD i CLAD opisują identyczny problem? {
+=Nie, dotyczą odmiennych zagadnień poziomu bazy i spadku funkcji#Konsensus rozróżnia odmienne konstrukty.
+~Tak, oba terminy są wymienne#Może istnieć stabilna funkcja poniżej poziomu należnego.
+~Tak, jeśli wynik wpisano w litrach#Jednostka nie zmienia definicji pojęcia.
+}
