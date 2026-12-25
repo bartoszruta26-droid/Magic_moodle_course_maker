@@ -4272,7 +4272,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 72.3. Przyjęcie tytułu w porządku Kościoła Domowego
 - Plik: `72_03_przyjecie_tytulu_w_porzadku_kosciola_domowego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](72_03_przyjecie_tytulu_w_porzadku_kosciola_domowego.md)
 
 #### 72.4. Lud Boży
 - Plik: `72_04_lud_bozy.md`
