@@ -526,8 +526,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (analiza źródeł, Va pośrednio)
 
 #### 8.16. Rozróżnienie relacji symbolicznych, duchowych, rodzinnych i prawnych
-- Plik: `08_16_rozroznienie_relacji_symbolicznych_duchowych_rodzinnych_i_prawnych.md`
-- Status: do opracowania
+- Plik: [08_16_rozroznienie_relacji_symbolicznych_duchowych_rodzinnych_i_prawnych.md](08_16_rozroznienie_relacji_symbolicznych_duchowych_rodzinnych_i_prawnych.md)
+- Status: opracowanie praktyczne do recenzji
 
 ### Rozdział 9. Prawa osobowe i odpowiedzialność moralna
 - Plik: `09_00_prawa_osobowe_i_odpowiedzialnosc_moralna.md`
