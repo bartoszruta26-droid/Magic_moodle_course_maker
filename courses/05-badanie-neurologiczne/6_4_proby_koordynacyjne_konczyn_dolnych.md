@@ -538,6 +538,82 @@ Podczas wszystkich prób należy ocenić:
 
 Szybkie wykonanie zadania nie zawsze jest lepsze. Przyspieszenie może zwiększyć liczbę błędów, ale nadmierne zwolnienie może ujawnić problemy z inicjacją, płynnością i kontrolą. Warto ocenić wykonanie w tempie naturalnym, a następnie – jeśli to bezpieczne – w tempie nieco szybszym, zachowując identyczną instrukcję dla obu stron.
 
+#### 11.2.1. 🎯 Zależność tempa od dokładności: błąd kierunkowy, rozrzut i warunki zadania
+
+**Cel:** wyjaśnić, dlaczego szybszy ruch nie jest sam w sobie wskaźnikiem lepszej koordynacji i dlaczego porównywanie dokładności wymaga znajomości warunków zadania. Uczestnik odróżni czas ruchu, szerokość celu, kierunek błędu i rozmiar odchylenia. Obliczy średni błąd ze znakiem i średni błąd bezwzględny na fikcyjnych danych, a następnie opisze ograniczenie, które pozostaje mimo poprawnych rachunków.
+
+**Bezpieczeństwo:** wszystkie dane dotyczą wymyślonych punktów na kartce, bez odpowiadających im ludzi. Nie wykonujemy żadnych prób ruchowych, nie prosimy uczestników o celowanie stopą, stanie, przyspieszanie, zamykanie oczu, próby równowagi ani wysiłek. Nie kopiujemy protokołów opisanych w badaniach. Nie ustalamy rozpoznań, nie oceniamy sprawności uczestników ani nie zalecamy ćwiczeń lub rehabilitacji. Używamy jedynie papierowych tabel i kalkulatora. Liczby nie są normami ani progami używanymi w neurologii.
+
+**Teoria: ruch celowy wymaga wielu współdziałających funkcji.** Osiągnięcie określonej pozycji kończyny angażuje mechanizmy planowania, realizacji polecenia ruchowego i dopływu informacji sensorycznej. W zadaniach celowania potrzebne są informacje o położeniu kończyny, relacji do celu oraz zmianach w czasie. Siła, ruchomość stawów, sprawność obwodowa, uwaga i rozumienie polecenia mogą wpływać na to, co obserwujemy. Kontrola móżdżkowa i jej połączenia z innymi strukturami uczestniczą w koordynacji i dostosowywaniu ruchu, ale nie są jedynym elementem odpowiedzi. Wynik jednego zadania nie jest bezpośrednim pomiarem czynności móżdżku.
+
+**Kompromis między tempem a dokładnością.** W klasycznej pracy Paula Fittsa z 1954 r. badano zależności wykonania ruchu od odległości do celu oraz wymagań dotyczących dokładności [1]. W badaniach kontrolowanych dłuższa odległość lub węższy cel mogą zwiększać wymagania stawiane wykonawcy. Nie należy jednak bezpośrednio stosować jednego równania do wszystkich zadań ruchowych. Zadania kończyn dolnych mogą angażować odmienne mechanizmy stabilizacji, podparcia i kontroli osiowej. Badanie dotyczące relacji tempa i dokładności w określonym zadaniu kończyny dolnej pokazało znaczenie prawidłowej interpretacji odległości, szerokości celu i wymagań posturalnych [2]. Nie powtarzamy tego zadania; jest to przykład wpływu konstrukcji badania na wnioski.
+
+Z neurofizjologicznego punktu widzenia nie chodzi jedynie o osiągnięcie celu szybko albo wolno. Czas może wiązać się z możliwością korekcji błędów, planowaniem kolejnych składowych ruchu oraz dostosowaniem tempa do wymagań. W badaniu nad precyzją ruchów u osób z degeneracją móżdżku zwrócono uwagę na relację prędkości i czasu trwania ruchu jako jeden z rozważanych mechanizmów precyzji końcowej [3]. Badanie dotyczyło określonych ruchów kończyny górnej, a więc nie można z niego bezpośrednio wyprowadzić norm dla kończyny dolnej. Również badania chodu pokazujące zależność zmienności od tempa stanowią dowód w zakresie konkretnych populacji i zadań, nie regułę, że każdemu służy przyspieszanie lub zwalnianie [4].
+
+W dokumentacji należy odróżnić czas całego zadania od czasu poszczególnego ruchu, a także od czasu reakcji na polecenie. W fikcyjnym modelu podamy wyłącznie czas dotarcia do celu. Jeżeli przy odczycie prawdziwej pracy naukowej nie podano definicji czasu, nie można automatycznie zestawić wyniku z innym badaniem. Analogicznie, jeżeli w jednym wariancie cel miał szerokość czterech jednostek, a w drugim dwóch, liczby trafień mogą być inne nawet przy tych samych współrzędnych końcowych.
+
+**Błąd systematyczny a wielkość odchylenia.** W jednym wymiarze możemy określić błąd ze znakiem e jako współrzędną końcową x pomniejszoną o współrzędną środka celu c. W modelu dodatni znak informuje, że punkt znalazł się po stronie większych współrzędnych, ujemny po stronie mniejszych. Nie odnosimy tych pojęć do prawej lub lewej kończyny człowieka. Wartość bezwzględna |e| określa odległość od środka bez względu na kierunek. Średnia błędów ze znakiem pozwala opisać przewagę jednego kierunku, ale przeciwne odchylenia mogą się znosić. Średnia wartości bezwzględnych zachowuje ich wielkość; nie wskazuje natomiast kierunku. Nie jest też tożsama z formalnym odchyleniem standardowym. Oba parametry mają inne znaczenie i żaden z nich samodzielnie nie opisuje całej trajektorii.
+
+Trafienie w cel jest z kolei kategorią zdefiniowaną przez granice dopuszczalne w zadaniu. Punkt leżący w pobliżu brzegu celu może zostać zaliczony jako trafienie, mimo że jego odchylenie od środka jest większe od odchylenia innego trafienia. Równa liczba trafień nie musi oznaczać równego błędu średniego. Różna szerokość celu może przy tych samych punktach zmieniać liczbę trafień bez zmiany położenia końcowego. Dlatego nie należy mieszać pojęć precyzji przestrzennej, tolerancji celu i wyniku punktowego.
+
+**🔎 Przykład rozwiązany: papierowe punkty A–D.** Środek każdego celu wynosi 10 jednostek odległości, a szerokość W oznacza pełną szerokość przedziału. W ćwiczeniu granice należą do celu, czyli przy W=4 warunek trafienia wynosi od 8 do 12 włącznie. Wartości czasu podano w umownych sekundach, lecz nie są to pomiary ruchu człowieka.
+
+| Karta | Punkty końcowe x | W | Czasy czterech symulacji |
+|---|---|---:|---|
+| A | 8, 12, 8, 12 | 4 | 2, 2, 2, 2 |
+| B | 10, 10, 10, 10 | 4 | 3, 3, 3, 3 |
+| C | 8, 12, 8, 12 | 2 | 2, 2, 2, 2 |
+| D | 11, 11, 11, 11 | 4 | 2, 2, 2, 2 |
+
+Krok 1. Karta A: błędy −2,+2,−2,+2. Średnia ze znakiem wynosi 0, ale średni błąd bezwzględny to (2+2+2+2)/4=2. Wszystkie cztery punkty znajdują się w przedziale celu 8–12 przy przyjętej regule brzegowej. Średni czas wynosi 2. Stwierdzenie „średni błąd równy zero” bez dopisku o znaku byłoby mylące.
+
+Krok 2. B: wszystkie błędy zero, średni błąd bezwzględny zero, cztery trafienia, średni czas 3. W modelu B osiągnięto mniejsze odchylenia za cenę dłuższego czasu. Nie rozstrzygamy, czy pewien sposób wykonania jest lepszy w każdej sytuacji. Zależy to od celu zadania. Jeżeli ważna byłaby jedynie klasyfikacja trafień, A i B miałyby tę samą punktację; jeśli znaczenie miałyby odchylenia, różniłyby się.
+
+Krok 3. C zawiera takie same punkty jak A, a więc średnia ze znakiem wynosi 0, średni błąd bezwzględny 2. Cel ma teraz przedział 9–11. Żaden punkt nie trafia. Spadek liczby trafień z 4 do 0 nastąpił bez zmiany czasu i punktów końcowych, wyłącznie przez zmianę tolerancji. Nie można z różnicy liczby trafień w tych dwóch kartach wyciągnąć wniosku o zmianie koordynacji.
+
+Krok 4. D: średni błąd ze znakiem +1 i średni błąd bezwzględny 1. Punkty powtarzają się bez rozrzutu, lecz ich położenie różni się systematycznie od środka. W A punkty układają się po obu stronach środka, a średnia kierunkowa nie ujawnia tej różnicy. Czas D i A jest identyczny. Tabela pokazuje, dlaczego pojęcia powtarzalność, kierunek i wielkość błędu nie są synonimami.
+
+Krok 5. Zapis końcowy: „A i C mają te same współrzędne, ale odmienne granice celu. A i B mają równą liczbę trafień, inny średni błąd bezwzględny i czas. D ma odchylenie w jednym kierunku, mimo identycznych kolejnych punktów”. Nie przypisujemy żadnemu zestawowi rozpoznania ani normy.
+
+**Schemat opisu modelu:**
+
+```mermaid
+flowchart TD
+A["Zapis papierowej trajektorii i warunków"] --> B["Sprawdź odległość, szerokość celu i czas"]
+B --> C["Oblicz odchylenia ze znakiem i bez znaku"]
+B --> D["Zachowaj oddzielnie czas i warunki"]
+C --> E["Średni błąd kierunkowy i bezwzględny"]
+D --> F["Porównanie tylko zgodnych zadań"]
+E --> F
+F --> G["Opis kompromisu i ograniczeń bez diagnozy"]
+```
+
+Alternatywa tekstowa: sprawdź odległość, szerokość celu i definicję czasu. Osobno oblicz odchylenia ze znakiem i bez znaku. Przy porównywaniu kart zachowaj warunki i definicje trafienia. Opisz różnice, nie przypisuj przyczyny neurologicznej.
+
+**📝 Warsztat samodzielny (35–40 minut).** Nie wykonuj ruchów fizycznych. Rozwiąż zadania na papierze, przyjmując środek celu 20 i, jeśli nie zaznaczono inaczej, że granice są włączone do celu.
+
+1. Punkty: 18,22,18,22. Oblicz błędy ze znakiem, ich średnią i średni błąd bezwzględny.
+2. Druga karta ma punkty 21,21,21,21. Oblicz obie średnie. Porównaj kierunkowość i powtarzalność z zadaniem 1.
+3. Dla punktów 19,21,18,22 masz szerokości celu W=4 i W=2. Oblicz liczbę trafień dla obu i wyjaśnij różnicę.
+4. Karta E: cztery trafienia, średni czas 2; F: cztery trafienia, średni czas 3. Brak danych o odchyleniach. Czy można powiedzieć, że E miała większą dokładność? Czego brakuje?
+5. Karta G: trzy współrzędne końcowe 19,20,21, czwartą oznaczono „brak danych”. Oblicz średni błąd bezwzględny dla **trzech ocenionych punktów** i podaj pokrycie danych. Czy wolno przyjąć czwartą współrzędną jako zero?
+6. Popraw zdanie „szybki wynik bez średniego błędu kierunkowego wyklucza zaburzenie koordynacji”. Zachowaj tylko opis modelu i nazwij dwa ograniczenia.
+
+**✅ Klucz i rubryka.** 1: błędy −2,+2,−2,+2; średnia 0, bezwzględna 2. 2: cztery błędy +1; średnia +1, bezwzględna 1; punkty się powtarzają, lecz są odsunięte od środka. 3: przy W=4 trafiają wszystkie cztery, przy W=2 dwa; zmieniła się tolerancja, nie punkty. 4: nie, znamy liczbę trafień oraz czas, ale nie wielkość odchylenia ani potwierdzone warunki porównania. 5: (1+0+1)/3=2/3≈0,67; pokrycie 3/4=75%. Brak punktu nie jest zerem. 6: „W modelu odnotowano określony czas i średnią kierunkową. Ta ostatnia może się znosić, a czas zależy od warunków zadania. Nie rozstrzyga to funkcji neurologicznych”.
+
+Po 0–2 punkty za każde zadanie, jeden za poprawny rachunek lub status informacji, jeden za uzasadnienie ograniczenia. Łącznie 12 punktów. Przypisanie rozpoznania na podstawie kart lub propozycja fizycznego testowania uczestników wymaga poprawy niezależnie od punktacji. Prowadzący ocenia wyłącznie umiejętność analizy modelu.
+
+**📚 Źródła i materiały uzupełniające (tytuły i dostępne opisy sprawdzono 25.12.2026):**
+
+1. [Paul M. Fitts, oryginalna praca o amplitudzie ruchu i możliwościach wykonawczych, 1954](https://pubmed.ncbi.nlm.nih.gov/13174710/) — historyczne podstawy zależności dokładności i czasu.
+2. [Effects of postural task requirements on the speed-accuracy trade-off, 2007](https://pubmed.ncbi.nlm.nih.gov/17273871/) — przykład znaczenia odległości, szerokości celu i warunków posturalnych w zadaniu kończyny dolnej.
+3. [Badanie związku prędkości i czasu z precyzją ruchu w degeneracji móżdżku, 2018](https://pubmed.ncbi.nlm.nih.gov/29972715/) — określone zadanie kończyny górnej, nie norma dla kończyny dolnej.
+4. [Locomotion speed determines gait variability in cerebellar ataxia and vestibular failure](https://pubmed.ncbi.nlm.nih.gov/21997342/) — przykład zależności zmienności od warunków tempa. Nie przenosimy protokołu na uczestników kursu.
+5. 🇵🇱 [Wykład dr Jacka Francikowskiego z Uniwersytetu Śląskiego o roli móżdżku (2016)](https://www.youtube.com/watch?v=P-erGz4Naps) — kontekst wielofunkcyjności struktur móżdżkowych. 🇨🇦 [UBC Medicine, materiały wideo dotyczące ogólnego badania neurologicznego](https://www.youtube.com/watch?v=_iCdCL4pwMs) — kontekst anglojęzycznej terminologii zawodowej. Sprawdzono opisy, nie obejrzano pełnych filmów. Nie kopiujemy slajdów, dźwięku ani nagrań, nie powtarzamy prób ruchowych ani procedur.
+
+**Zapamiętaj:** szybkość, dokładność, kierunek błędu i warunki celu są odrębnymi cechami. Tylko zachowanie tych informacji umożliwia rzetelne porównanie wykonania zadania.
+
+
 ### 11.3. Zmniejszanie amplitudy
 
 Stopniowe zmniejszanie amplitudy podczas powtarzania ruchów może wskazywać na zaburzenia skalowania ruchu, męczliwość, ból lub bradykinezję. Nie jest objawem swoistym dla ataksji. Należy zestawić go z oceną ruchów naprzemiennych kończyn górnych, mimiki, chodu i innych cech zespołu pozapiramidowego.
