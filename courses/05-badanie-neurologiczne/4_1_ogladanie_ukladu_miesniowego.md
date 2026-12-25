@@ -821,3 +821,103 @@ Najważniejsze jest rzetelne oddzielenie obserwacji od hipotezy. Dokumentacja po
 ---
 
 **Powiązanie z kolejnym rozdziałem:** rozdział 4.1 opisuje oglądanie i dokumentowanie widocznych cech układu mięśniowego. Następny rozdział 4.2 powinien rozwijać obiektywną ocenę siły mięśniowej, w tym skalę Lovetta/MRC, badanie proksymalne i dystalne, próby przeciw grawitacji, opór, męczliwość oraz ograniczenia wynikające z bólu i zaburzeń współpracy.
+
+
+## 29. 📐 Warsztat: obwód, pole przekroju i skład modelu — czego nie dowodzi obrys mięśnia
+
+### Cel i organizacja
+
+Po zakończeniu zajęć uczestnik będzie umiał rozróżnić wymiar liniowy, obwód, pole przekroju i objętość w bezpiecznych modelach geometrycznych. Obliczy, dlaczego identyczny obwód dwóch figur nie daje pewności, że ich pola są takie same, oraz dlaczego identyczny obrys zewnętrzny nie świadczy o identycznym składzie wnętrza. Będzie potrafił oddzielić te pojęcia od siły mięśniowej i funkcjonowania oraz sformułować rzetelną notatkę o ograniczeniach porównania.
+
+Zajęcia trwają około 55 minut. Przygotowujemy kartki w kratkę, ołówek, linijkę i kalkulator. Pracujemy na figurach płaskich i ich prostych modelach przestrzennych, bez fotografowania ludzi, mierzenia obwodów ich kończyn, odtwarzania zaburzeń ruchu lub wykonywania prób z oporem. Wszystkie wartości wyrażono w jednostkach umownych (j.u.), a pola w ich kwadratach. Nie są to dane medyczne, jednostki jednej rzeczywistej aparatury ani zakresy norm. Nauczyciel nie prosi o sprawdzanie umiejętności klinicznych na uczestnikach; ćwiczenie nie obejmuje oceny prawdziwych obrazów medycznych. Jeśli w przyszłości obserwacje będą wykorzystywane w praktyce klinicznej, obowiązują odrębne kwalifikacje, zgoda, bezpieczeństwo i właściwa metodyka.
+
+### 📚 Teoria: co jest wielkością obserwowaną, a co hipotezą?
+
+Obrys widoczny na zewnątrz nie odpowiada wprost polu przekroju mięśnia. W zarysie kończyny biorą udział różne struktury, między innymi tkanka mięśniowa, tkanka podskórna, tkanki łączne, naczynia i kości. Ich proporcje nie są widoczne w prostym pomiarze obwodu. Zmiana obrysu może powstać także w związku z ustawieniem, zmianą napięcia, obrzękiem, pozycją badanego lub różnym miejscem obserwacji. Nie można z niej mechanicznie obliczyć zmiany masy mięśniowej.
+
+Ważne jest rozróżnienie czterech pojęć geometrycznych. Szerokość opisuje wymiar linii w zadanym kierunku. Obwód jest długością brzegu figury. Pole przekroju określa powierzchnię, jaką obejmuje przekrój w określonej płaszczyźnie. Objętość dotyczy przestrzeni trójwymiarowej. Pole ma jednostki kwadratowe, objętość sześcienne, a szerokość i obwód jednostki liniowe. Choć wszystkie wielkości odnoszą się do miar geometrycznych, nie należy dodawać ich ani porównywać bez kontekstu.
+
+Dla regularnej figury o dokładnie określonym kształcie pole można obliczyć z odpowiedniej zależności. Jeśli znamy obwód koła C, łatwo obliczyć jego promień jako C/(2π), a pole jako C²/(4π). To wnioskowanie jest możliwe tylko dzięki przyjęciu kształtu idealnego koła. W przypadku innej figury o takim samym obwodzie pole może być inne. W odniesieniu do żywej kończyny kształt i skład są znacznie bardziej złożone, a sam obwód nie wyznacza pola mięśnia. Posługiwanie się szkolnym wzorem na koło nie jest metodą ustalania masy mięśniowej osoby.
+
+Podobnie nie można rozstrzygnąć o objętości trójwymiarowego obiektu wyłącznie na podstawie jednego pola przekroju. Jeśli dwa idealne prostopadłościany mają takie same podstawy, lecz różne wysokości, ich objętości się różnią. Rzeczywista kończyna nie jest takim prostopadłościanem: jej przekroje zmieniają się wzdłuż długości i obejmują różnorodne elementy. W modelu uczymy się zasady, że brak informacji w jednym wymiarze ogranicza wnioskowanie o całej przestrzeni.
+
+Siła mięśni nie jest miarą wymiaru geometrycznego. W ramach ICF WHO odróżnia funkcje organizmu od jego struktur. Obserwacja anatomiczna, zdolność do wytworzenia siły i wykonanie czynności to różne rodzaje informacji. Europejski konsensus EWGSOP2 dotyczący sarkopenii wskazuje znaczenie oceny siły mięśniowej, ilości lub jakości mięśni i sprawności fizycznej. Nie jest to podstawa do rozpoznawania sarkopenii z arkusza geometrycznego ani do stosowania jednego uniwersalnego kryterium u każdej osoby z asymetrią. Dokładna ocena wymaga właściwych badań, odpowiedniej populacji odniesienia i kontekstu klinicznego.
+
+W dokumentacji należy jasno zapisywać, czy mówimy o widocznym obrysie, konkretnym pomiarze, relacji osoby, czy wyniku profesjonalnej oceny funkcjonalnej. Wniosek o różnicy pomiędzy stronami wymaga porównywalnego zakresu, pozycji, orientacji i metody obserwacji. Równość jednego parametru nie dowodzi równoważności innych. Utrzymanie obwodu nie dowodzi utrzymania funkcji, ale także nie potwierdza jej pogorszenia.
+
+### ✍️ Przykład rozwiązany krok po kroku
+
+Prowadzący daje dwa prostokąty A i B, które należy narysować na kratkach. Są to dowolne figury, nie przekroje anatomii.
+
+| Figura | Bok a [j.u.] | Bok b [j.u.] | Obwód [j.u.] | Pole [j.u.²] |
+|---|---:|---:|---:|---:|
+| A | 6 | 6 | do obliczenia | do obliczenia |
+| B | 10 | 2 | do obliczenia | do obliczenia |
+
+**Krok 1.** Obwód A wynosi 2 × (6 + 6) = 24 j.u., obwód B wynosi 2 × (10 + 2) = 24 j.u. Obydwie figury można otoczyć linią o tej samej długości.
+
+**Krok 2.** Pole A wynosi 6 × 6 = 36 j.u.², a pole B wynosi 10 × 2 = 20 j.u.². Identyczność obwodu nie oznacza identyczności pola. Różnica pola wynosi 16 j.u.²; stosunek pola B do A wynosi 20/36, czyli około 55,6%. Nie wolno przedstawiać tej wartości jako „55,6% masy mięśnia” ani „55,6% siły”. Wartość dotyczy wyłącznie figur.
+
+**Krok 3.** W figurze A prowadzący zaznacza dwie kategorie wnętrza. W modelu A1 24 kratki należą do kategorii M, a 12 do kategorii N. W modelu A2 18 kratek należy do M, a 18 do N. Obie figury mają taki sam obwód 24 i pole 36. Udział M w pierwszej wynosi 24/36 × 100% ≈ 66,7%; w drugiej 18/36 × 100% = 50%. Zmiana wynosi około −16,7 punktu procentowego w odniesieniu do udziału M, a liczba kratek M spadła o 6. W modelu kategorie oznaczają wyłącznie hipotetyczne kolory. Nie przypisujemy im tkanki, patologii ani wartości terapeutycznej.
+
+**Krok 4.** Zauważ, że różnica w składzie wnętrza możliwa jest przy niezmienionym obrysie. Jedna osoba obserwująca tylko zewnętrzny brzeg nie mogłaby odtworzyć podziału kategorii. To jest matematyczne wykazanie ograniczenia jednej informacji, nie symulacja procesu chorobowego. W podobny sposób nie należy uznawać klinicznego obwodu kończyny za bezpośrednią miarę ilości tkanki mięśniowej.
+
+**Krok 5.** Narysuj dwa idealne modele przestrzenne z podstawą A o polu 36 j.u.². Pierwszy ma wysokość 2 j.u., drugi 3 j.u. Objętości wynoszą odpowiednio 72 i 108 j.u.³. Ten sam przekrój nie determinuje objętości bez pozostałych wymiarów i informacji o geometrii. Nie przekładamy tych obliczeń na obwód ani objętość ludzkiej kończyny; wyjaśniają wyłącznie zależność matematyczną.
+
+Odpowiedź opisowa: „Równość obwodów A i B współistnieje z różnymi polami; równość obrysu A1 i A2 współistnieje z różnym składem wnętrza; identyczne pole podstawy nie rozstrzyga objętości. Żaden wynik nie określa siły mięśniowej osoby”. Takie zdanie rozdziela obserwacje od twierdzeń, których nie można z nich wyprowadzić.
+
+### 🗺️ Diagram granic interpretacji
+
+```mermaid
+flowchart TD
+    A["Model lub opis zewnętrznego obrysu"] --> B{"Znany wymiar i sposób obserwacji?"}
+    B -->|Nie| C["Zaznacz brak metadanych"]
+    B -->|Tak| D["Oddziel obwód, pole i objętość"]
+    D --> E{"Znany kształt i skład wnętrza modelu?"}
+    E -->|Nie| F["Nie obliczaj niewidocznego składu"]
+    E -->|Tak| G["Oblicz jedynie zdefiniowaną wielkość geometryczną"]
+    G --> H["Opisuj funkcję oddzielnie od struktury"]
+    C --> H
+    F --> H
+    H --> I["Nie formułuj diagnozy na podstawie obrysu"]
+```
+
+Alternatywa tekstowa: najpierw ustala się, jakie wymiary, metoda i zakres są znane. Obwód, pole i objętość zapisuje się osobno. Bez znajomości kształtu i składu nie wolno obliczać niewidocznej kategorii wnętrza. Funkcję i strukturę opisuje się odrębnie. Diagram przedstawia model dydaktyczny, nie ścieżkę kwalifikacji klinicznej.
+
+### 📝 Cztery zadania indywidualne
+
+**A. Zmiana kształtu.** Narysuj prostokąt C o bokach 8 i 4 j.u. oraz D o bokach 9 i 3 j.u. Oblicz ich obwody i pola. Wyjaśnij, dlaczego taki sam obwód nie stanowi dowodu, że pole jest takie samo. Wskaż, której informacji brakuje, gdy ktoś próbuje obliczyć pole dowolnej figury z samego obwodu.
+
+**B. Zmiana kategorii wnętrza.** Model E to kwadrat o boku 5 j.u. Początkowo 15 kratek ma kolor X, 10 kolor Y. W drugim zapisie 10 kratek ma kolor X, 15 kolor Y. Oblicz obwód i pole w obu zapisach, udział X i różnicę w punktach procentowych. Czy zmiana koloru wnętrza jest widoczna w wartości obwodu? Nie przypisuj kolorom cech ludzkich tkanek.
+
+**C. Porównanie dokumentów.** W fikcyjnej karcie N1 wpisano „obrys lewego przedramienia w określonej okolicy mniejszy niż prawego, pozycja i zakres porównania zgodne”. W N2 z innego dnia zapisano jedynie „po lewej 25 j.u.” bez opisania rodzaju wielkości, miejsca odniesienia i metody. Kolega uznaje, że wyniki są kolejnymi pomiarami tej samej cechy i chce na ich podstawie wyliczyć procent zmiany siły. Napisz, jakie informacje zawierają oba opisy, czego brakuje dla porównania oraz jak przekazać ograniczenie. Nie proponuj wykonywania dodatkowego pomiaru na uczestniku.
+
+**D. Pierwszeństwo bezpieczeństwa.** W papierowym scenariuszu fikcyjna osoba zgłasza nagłe osłabienie ręki i trudność w wyraźnym mówieniu. Student zauważa, że w przekazanym historycznym opisie nie było asymetrii obwodów i proponuje dokończenie tabeli inspekcji, zanim stan zostanie zgłoszony. Wskaż, dlaczego taki wniosek jest niebezpieczny oraz co ma pierwszeństwo. Odpowiedź nie powinna zawierać instrukcji manewrów ani rozpoznania przyczyny.
+
+### ✅ Klucz odpowiedzi
+
+**A.** Obwody wynoszą kolejno 2 × (8 + 4) = 24 i 2 × (9 + 3) = 24 j.u. Pola wynoszą 32 i 27 j.u.². Wyniki pokazują dwa różne pola przy wspólnym obwodzie; sama długość brzegu nie zawiera całej informacji o geometrii. Aby wyliczać pole, trzeba znać odpowiedni kształt i wystarczające parametry jego wymiarów.
+
+**B.** W obu zapisach obwód wynosi 4 × 5 = 20 j.u., pole 25 j.u.². Początkowy udział X wynosi 15/25 = 60%, końcowy 10/25 = 40%. Zmiana wynosi −20 punktów procentowych, a nie −20% wartości początkowej. Obwód nie zmienił się pomimo różnego składu wnętrza. Nie oznacza to, że taki sam proces zachodzi w tkankach żywej osoby.
+
+**C.** N1 zawiera opis asymetrii obrysu w określonej okolicy i zgodnych warunkach, nie dostarcza wyniku liczbowego ani siły. N2 podaje liczbę i stronę bez wyjaśnienia parametru, miejsca i metody. Brakuje porównywalnego wcześniejszego wyniku liczbowego oraz identyfikacji mierzonej wielkości w N2. Proponowana notatka brzmi: „N1 zawiera jakościowy opis mniejszego obrysu lewej strony; N2 zawiera wartość 25 j.u. po lewej bez podanej definicji. Nie potwierdzono możliwości porównania, brak informacji o sile”. Nie przeliczamy obserwacji na zmianę procentową.
+
+**D.** Nagłe osłabienie ręki i trudność mówienia mogą oznaczać stan zagrożenia neurologicznego niezależnie od historii obwodów. NICE NG127 podkreśla potrzebę pilnego postępowania przy nagłym osłabieniu kończyny lub twarzy. Portal Pacjent.gov.pl wskazuje, że w przypadku podejrzenia udaru należy bezzwłocznie wezwać pomoc pod 112 lub 999 i postępować zgodnie ze wskazaniami dyspozytora. Nie podejmuje się dodatkowych prób, nie czeka na wynik arkusza i nie ustala samodzielnie rozpoznania. Zapis dotyczy zgłoszonych objawów i ich czasu, jeśli jest znany.
+
+### 🎓 Ocena ćwiczenia i słownik
+
+Rubryka: 3 pkt za A (obwody, pola, wniosek o geometrii), 3 za B (obwód/pole, udziały, poprawna interpretacja), 3 za C (oddzielne źródła, ograniczenia i brak wyniku siły), 3 za D (alarmowy charakter, natychmiastowa pomoc, brak dodatkowego badania). Próg dydaktyczny wynosi 10/12 oraz 3/3 w D. Wynik nie świadczy o kwalifikacjach do samodzielnego badania neurologicznego. Jeśli pojawia się nieuzasadnione rozpoznanie lub propozycja opóźniania pomocy, uczestnik poprawia kartę z komentarzem nauczyciela.
+
+**Obwód** – długość brzegu figury. **Pole przekroju** – powierzchnia w określonej płaszczyźnie. **Objętość** – wielkość przestrzenna. **Skład** – udziały jawnie zdefiniowanych kategorii. **Funkcja organizmu** – właściwość fizjologiczna, odrębna od jego struktury. **Względna różnica** – porównanie różnicy do określonej wartości odniesienia; wymaga podania mianownika. **Punkt procentowy** – jednostka różnicy dwóch odsetków.
+
+### 🌍 Źródła i materiały wielojęzyczne
+
+- WHO, [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/), angielskojęzyczny materiał międzynarodowy dotyczący struktury, funkcji i funkcjonowania.
+- Cruz-Jentoft i wsp., EWGSOP2 (2019), [Sarcopenia: revised European consensus on definition and diagnosis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6322506/), angielskojęzyczny konsensus specjalistyczny dotyczący odrębności siły, ilości mięśni i sprawności. Zachować jego zakres kliniczny, nie używać modeli figur do diagnozowania sarkopenii.
+- Wielka Brytania, NICE, [NG127, zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), źródło granic bezpieczeństwa przy nowym osłabieniu.
+- Polska, portal Pacjent.gov.pl, [Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar), polskojęzyczny materiał publiczny o szybkim wezwaniu pomocy.
+- Czechy, publiczny portal informacji zdrowotnej NZIP, [Svalová síla](https://www.nzip.cz/rejstrikovy-pojem/5927) oraz [Atrofie](https://www.nzip.cz/rejstrikovy-pojem/3875), czeskojęzyczne hasła edukacyjne. Porównaj znaczenie pojęć, nie wyprowadzaj z nich instrukcji samodzielnego badania.
+- Korea Południowa, edukacyjny film z udziałem prof. Choi Jeong-yeon z Seoul National University Bundang Hospital (2024), [Sarcopenia: Muscle Loss! Special Tips for Preventing It](https://www.youtube.com/watch?v=bOCtht85RKM), materiał koreański. Wykorzystaj wyłącznie ogólny kontekst różnic pomiędzy sprawnością i rozmiarem mięśni, sprawdzając twierdzenia w EWGSOP2. Nie realizuj wskazówek ruchowych lub żywieniowych z filmu w ramach ćwiczenia.
+
+Dostęp do opisów stron potwierdzono 25 grudnia 2026 r. Nie sprawdzano każdej klatki wideo, nie kopiowano chronionych nagrań ani nie oceniano osób w nich występujących. Zasoby z kolejnych regionów wymagają dalszej kwerendy; nie wpisywano przypadkowych lub niepotwierdzonych odnośników. Przed wykorzystaniem materiału na zajęciach praktycznych konieczna jest niezależna recenzja kliniczna i sprawdzenie renderowania Moodle.
+
