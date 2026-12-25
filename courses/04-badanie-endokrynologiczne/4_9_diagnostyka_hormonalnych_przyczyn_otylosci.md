@@ -410,6 +410,102 @@ W typowej otyłości stężenie leptyny jest często wysokie, ale odpowiedź oś
 
 **Kiedy oznaczenie może mieć sens?** Przede wszystkim w wybranych przypadkach ciężkiej otyłości o bardzo wczesnym początku, z nasilonym głodem, podejrzeniem wrodzonego niedoboru leptyny lub zaburzenia jej receptora. Wynik musi być interpretowany przez specjalistę, najlepiej w powiązaniu z diagnostyką genetyczną i fenotypem. Nie jest to rutynowy test oceny otyłości.
 
+#### 7.1.1. 🧩 Leptyna: obecność sygnału nie oznacza identycznej odpowiedzi układu
+
+**Cel:** uczestnik potrafi odróżnić informację o obecności oznaczanego hormonu od informacji o jego aktywności, zdolności do przekazywania sygnału oraz obserwowanej odpowiedzi funkcjonalnej. W fikcyjnym modelu oblicza udział kart przechodzących kolejne etapy, odróżnia dwa mianowniki i wyjaśnia, dlaczego identyczny wynik końcowy nie lokalizuje automatycznie miejsca ograniczenia. Czas: około 80 minut. Materiały: papierowe karty z gotowymi liczbami, ołówek i kalkulator. Pracujemy na fikcyjnym konkursie przesyłania dokumentów w bibliotece. Nie wykonujemy badań hormonalnych, ocen genetycznych ani pracy z komórkami, próbkami lub lekami, nie używamy rzeczywistych danych o masie ciała, odczuwaniu głodu, żywieniu lub stanie zdrowia. Nie prowadzimy ćwiczeń polegających na zmianie sposobu jedzenia ani ekspozycji na substancje.
+
+##### A. 📚 Stężenie, rozpoznanie sygnału i odpowiedź to nie jeden wynik
+
+Leptyna uczestniczy w złożonej regulacji funkcji metabolicznych i neuroendokrynnych. Jest białkowym sygnałem związanym m.in. z ilością tkanki tłuszczowej oraz stanem gospodarki energetycznej organizmu. Pojęcie sygnału nie oznacza jednak, że każdy określony poziom leptyny wywołuje taki sam efekt u wszystkich osób. Poszczególne elementy układu mogą różnić się zdolnością do odbierania i przetwarzania informacji. Wynik stężenia oznaczonego określoną metodą laboratoryjną opisuje przede wszystkim wielkość zdefiniowaną przez tę metodę.
+
+Warto odróżnić cztery informacje. Pierwsza to ilość wykrywana przez metodę oznaczenia. Druga dotyczy właściwości biologicznych danego hormonu. Trzecia odnosi się do funkcjonowania jego szlaku sygnałowego, czwarta natomiast do złożonego obserwowanego stanu organizmu i jego funkcjonowania. Oznaczenie ilości nie jest bezpośrednim oznaczeniem wszystkich tych pozostałych właściwości. W szczególności nie świadczy automatycznie o pełnej aktywności biologicznej oznaczonego białka. Również odczucia głodu i sytości nie są prostym numerycznym odczytem stężenia pojedynczego hormonu.
+
+Historyczne badanie opublikowane w 2015 r. opisało wyjątkowo rzadki przypadek wrodzonego zaburzenia, w którym stwierdzano immunoreaktywną leptynę, ale wykazano jej biologiczną nieaktywność [LEP-1]. Kompetentna interpretacja w tej publikacji opierała się na rozbudowanych danych, nie na pojedynczym pomiarze stężenia. Nie rekonstruujemy badania, jego metod laboratoryjnych ani informacji dotyczących konkretnej osoby, ponieważ celem kursu jest tylko rozróżnienie rodzajów dowodu. Niezwykła cecha rzadkiego przypadku nie opisuje automatycznie mechanizmu typowej otyłości. Relacja o pojedynczym przypadku dokumentuje natomiast możliwość, że wykrywalna ilość i aktywność biologiczna nie są zawsze synonimami.
+
+Wytyczne Europejskiego Towarzystwa Endokrynologicznego z 2020 r. dotyczące diagnostyki hormonalnej otyłości nie zalecają rutynowej oceny leptyny i greliny bez szczególnych wskazań [LEP-2]. Wytyczne Endocrine Society dotyczące otyłości dziecięcej zwracają uwagę na rolę specjalistycznej oceny przy bardzo wczesnym początku ciężkiej choroby, odpowiednim obrazie klinicznym i historii rodzinnej [LEP-3]. Dokumenty te nie uzasadniają wykonywania domowych testów czy powszechnych paneli genetycznych. Nie dają podstawy do oceniania zachowania osoby jako „zbyt małego wysiłku” albo „braku woli”, a tym bardziej nie są podstawą do samodzielnych zmian leczenia.
+
+##### B. Papierowa pracownia trzech etapów
+
+Biblioteka wysyła sto zwykłych kart instrukcji do działu archiwum. Są to fikcyjne karty bez danych medycznych. Etap T oznacza wszystkie wydane karty, etap R — karty, które poprawnie zidentyfikowano jako dotyczące właściwego działu, etap W — karty, dla których odnotowano określone działanie organizacyjne. W zamkniętym modelu protokół z góry zabrania podwójnego liczenia tej samej karty, a każda karta W należy do R, każda karta R należy do T.
+
+| Model obiegu dokumentów | T, wydano | R, rozpoznano | W, potwierdzono działanie |
+|---|---:|---:|---:|
+| A | 100 | 80 | 40 |
+| B | 100 | 40 | 40 |
+| C | 100 | 100 | 20 |
+
+T, R i W są liczebnościami konkretnych zbiorów papierowych. Nie są ilościami substancji, stężeniami, liczbami receptorów, aktywnościami biologicznymi lub parametrami klinicznymi. Nie odwzorowują matematycznie fizjologii leptyny. Uczymy się zależności między trzema odrębnymi wielkościami w prostym układzie informacyjnym.
+
+W modelu A udział kart R we wszystkich kartach T wynosi 80/100 = 80%. Udział W wśród R wynosi 40/80 = 50%. Udział W wśród wszystkich T to 40/100 = 40%. W modelu B odpowiednio 40%, 100% oraz 40%. Zatem całkowity udział W jest identyczny w obu katalogach, natomiast oba udziały etapowe są różne. W pierwszym katalogu rozpoznano więcej kart, w drugim wszystkie rozpoznane karty uzyskały potwierdzone działanie. Dwa odmienne rozkłady etapów prowadzą do tego samego liczbowego wyniku W/T.
+
+Model C daje 100% na pierwszym etapie i 20% na następnym, a więc 20% w całym procesie. Pełne rozpoznanie wszystkich kart R nie oznacza pełnego wykonania działania W. Taki model pozwala intuicyjnie zrozumieć błąd utożsamienia informacji otrzymanej przez system ze skutkiem końcowym. Nie wskazuje, który element biologiczny odpowiada za jakiekolwiek nieprawidłowości w rzeczywistym organizmie.
+
+##### C. Dwa warunkowe mianowniki i krytyczne założenie
+
+Przy opisywanym zagnieżdżeniu zbiorów można zapisać zależność: 
+
+**W/T = (R/T) × (W/R), jeśli T i R są większe od zera.**
+
+W A: 0,8 × 0,5 = 0,4; w B: 0,4 × 1 = 0,4. To prosta tożsamość ilorazów w papierowym modelu, a nie równanie hormonalne. Wynika wyłącznie z tego, że licznik pierwszego ułamka jest mianownikiem drugiego, przy tym samym zbiorze R. Nie wymaga przyjmowania statystycznej niezależności etapów. Nie wolno natomiast mnożyć dwóch odsetków z różnych katalogów, ponieważ nie ma gwarancji zgodności ich zakresów. 
+
+Przykład: ktoś podaje 80% rozpoznanych kart z archiwum A i 100% potwierdzonych działań wśród rozpoznanych kart z archiwum B. Iloczyn arytmetyczny to 80%, lecz nie jest całkowitym wskaźnikiem A ani B. Przy prawidłowej lekturze trzeba ustalić identyfikatory źródłowych zbiorów i tożsamość etapu R. Słowo „procent” nie ujednolica dwóch różnych grup odniesienia.
+
+Zwróć również uwagę na zero i brak. Jeśli w modelu D wydano 100 kart, R = 0 i W = 0, to W/T = 0, natomiast W/R jest nieokreślone, ponieważ mianownik ma wartość zero. Nie należy podawać „0% wykonania wśród R”, skoro nie istnieje żadna rozpoznana karta. Jeżeli w innym modelu E T = 100, W = 30, lecz R pozostaje nieznane, możemy obliczyć W/T = 30%, ale nie możemy ustalić R/T ani W/R bez dodatkowych danych. Nie wolno zgadywać R z wyglądu raportu.
+
+##### D. 🗺️ Diagram lektury trzech odrębnych informacji
+
+~~~mermaid
+flowchart TD
+    A["Ustal ID i zakres informacji T"] --> B["Sprawdź odrębne dane etapu R"]
+    B --> C["Sprawdź odrębne dane etapu W"]
+    C --> D{"Czy znamy wspólny obiekt i mianowniki?"}
+    D -->|Tak| E["Policz udziały na jawnej podstawie"]
+    D -->|Nie| F["Zachowaj brak lub rozbieżność"]
+    E --> G["Oddziel sygnał od skutku"]
+    F --> G
+    G --> H["Nie lokalizuj przyczyny z samego wyniku końcowego"]
+~~~
+
+**Opis alternatywny:** sprawdź tożsamość dokumentów i zakres każdej wielkości. Rozdziel dostępne informacje dotyczące wydania, rozpoznania i potwierdzonego działania. Oblicz udziały tylko przy odpowiedniej zgodności danych i poprawnym mianowniku. Braki pozostaw jawnie zaznaczone. Oddziel miarę sygnału od miary odpowiedzi i unikaj przypisywania przyczyn na podstawie samego wyniku końcowego. Schemat dotyczy odczytu papierowych kart, nie sposobu badania funkcji receptorów ani kwalifikowania do diagnostyki.
+
+##### E. Komunikat o granicach wyniku
+
+Fikcyjny recenzent w raporcie archiwum A stwierdza: „Skoro T wynosi 100, wszystkie karty zostały prawidłowo rozpoznane i zrealizowane”. Dostępne liczby przeczą temu. Poprawiona notatka brzmi: „Wydano 100 kart; potwierdzono rozpoznanie 80, a potwierdzone działanie dla 40. Wynik wydania nie jest wynikiem dwóch następnych etapów. Opisane udziały dotyczą papierowego modelu”.
+
+W kontekście edukacji hormonalnej analogicznie nie należy przekształcać komunikatu o stężeniu określonego hormonu w pewną informację o skuteczności wszystkich jego funkcji. Różne mechanizmy mogą dawać podobny wynik końcowy, a do ich różnicowania potrzeba odpowiednich dowodów i kompetencji. Nie twierdzimy, że model papierowy dowodzi istnienia oporności na leptynę w konkretnej sytuacji. Nie wyciągamy z niego wniosków o ilości jedzenia, wydatku energetycznym, indywidualnym ryzyku, masie ciała ani leczeniu.
+
+Właściwa informacja o obawach zdrowotnych powinna uwzględniać godność osoby, jej potrzeby i ustalone zalecenia. Wynik laboratoryjny nie jest oceną moralną człowieka. Kursant nie zaleca stosowania preparatu oddziałującego na metabolizm albo zmian dotychczasowej terapii w celu „sprawdzenia” rzekomej odpowiedzi. Jeśli pojawia się pytanie o konkretny wynik lub rozpoznanie, kierujemy je do właściwego uprawnionego zespołu. W sytuacji nagłego zagrożenia życia lub zdrowia potrzebna jest pilna pomoc, bez oczekiwania na uzupełnienie wszystkich pól raportu.
+
+##### F. ✍️ Praca samodzielna
+
+1. Katalog P: T = 120, R = 90, W = 45. Oblicz R/T, W/R i W/T. Podaj słownie licznik i mianownik każdej wartości.
+2. Katalog Q: T = 100, R = 25, W = 20. Katalog S: T = 100, R = 50, W = 20. Oblicz udziały etapowe i całkowite. Porównaj je oraz wyjaśnij różnicę między takim samym wynikiem W/T a takim samym rozkładem etapów. 
+3. Katalog U: T = 80, R = 0, W = 0. Katalog V: T = 80, R = brak, W = 16. Dla każdej karty ustal wszystkie ilorazy, które można poprawnie obliczyć, oraz wskaż, dlaczego tych brakujących nie wolno oznaczać zerem.
+4. Redaktor połączył R/T pochodzący z katalogu P i W/R pochodzący z S; ogłosił wynik jako miarę całego P, a następnie jako „dowód prawidłowego działania wszystkich hormonów”. Wskaż co najmniej trzy nieuprawnione założenia i zaproponuj poprawkę do notatki. Nie wyciągaj wniosków o stanie zdrowia i nie proponuj badań na sobie lub innej osobie.
+
+##### G. ✅ Odpowiedzi i rubryka
+
+1. R/T = 90/120 = 75% rozpoznanych wśród wydanych. W/R = 45/90 = 50% potwierdzonych działań wśród rozpoznanych. W/T = 45/120 = 37,5% potwierdzonych działań wśród wydanych. 
+2. Q: R/T = 25%, W/R = 80%, W/T = 20%. S: R/T = 50%, W/R = 40%, W/T = 20%. Wynik całkowity jest identyczny, ale rozkłady dwóch etapów różnią się. Nie można lokalizować ograniczenia na podstawie samego W/T.
+3. U: R/T = 0%, W/T = 0%, W/R nieokreślone, ponieważ mianownik 0. V: W/T = 16/80 = 20%, R/T i W/R są nieznane z braku R. Brak danych nie jest liczbowym zerem.
+4. Udziały pochodzą z różnych zbiorów, nie mają potwierdzonego wspólnego R, a model papierowy nie opisuje aktywności hormonalnej. Poprawka: „Udziały etapowe P i S mają odrębne podstawy, więc ich iloczyn nie jest wskaźnikiem P. Obliczony wynik jednego katalogu opisuje jego obieg dokumentów, nie funkcjonowanie organizmu”.
+
+**Rubryka 12 pkt:** po 3 pkt za każde zadanie. Zadanie 1 po 1 za każdy udział z prawidłowym mianownikiem. Zadanie 2 po 1 za Q, S i poprawny wniosek. Zadanie 3 po 1 za U, V i właściwe wyjaśnienie braków. Zadanie 4 po 1 za wskazanie różnych zbiorów, ograniczenie zakresu modelu i neutralną korektę. Próg formatywny 9/12 po poprawie istotnych błędów; nie jest to kwalifikacja zawodowa.
+
+##### H. 🌍 Źródła i słownik
+
+**Immunoreaktywność:** cecha opisywana przez odpowiedni zakres metody oznaczenia immunologicznego, nie bezpośredni dowód całej aktywności biologicznej. **Sygnał:** informacja przekazywana w układzie. **Odpowiedź:** zdefiniowany efekt obserwowany w konkretnym kontekście. **Iloraz warunkowy:** odniesienie liczby zdarzeń do odpowiednio określonego podzbioru. **Mianownik:** zbiór, wobec którego określa się udział.
+
+LEP-1. Wabitsch i współautorzy, 2015, [Biologically inactive leptin and early-onset extreme obesity](https://pubmed.ncbi.nlm.nih.gov/25551525/), angielska publikacja źródłowa; odczyt wyłącznie wniosku o rozróżnieniu ilości i aktywności, bez odtwarzania danych lub metod przypadku.
+
+LEP-2. European Society of Endocrinology, 2020, [Clinical Practice Guideline: Endocrine work-up in obesity](https://www.ese-hormones.org/publications/directory/ese-clinical-practice-guideline-endocrine-work-up-in-obesity/), angielska wytyczna towarzystwa naukowego.
+
+LEP-3. Endocrine Society, 2017, [Pediatric Obesity Guideline Resources](https://www.endocrine.org/clinical-practice-guidelines/pediatric-obesity), angielski oficjalny materiał dotyczący zakresu właściwej oceny w pediatrii.
+
+LEP-4. The Physiological Society, Wielka Brytania, 2020, [President's Lecture — Jeffrey M. Friedman](https://www.youtube.com/watch?v=A8GOEpvznco), angielski wykład naukowy o znaczeniu leptyny w regulacji metabolicznej. Jest odsyłaczem historyczno-edukacyjnym, nie instrukcją terapii ani podstawą papierowych obliczeń.
+
+Linki i opisy sprawdzono 25.12.2026. Nie potwierdzono równie trafnych otwartych wykładów polskich, czeskich, słowackich, rosyjskojęzycznych lub chińskich dotyczących dokładnie tego rozróżnienia, więc nie podano przypadkowych odsyłaczy. Nie pobierano i nie kopiowano materiałów wideo.
+
 ### 7.2. Grelina
 
 Grelina jest wytwarzana głównie w żołądku. Jej stężenie zmienia się w zależności od posiłków i stanu energetycznego. Wpływa na uczucie głodu, motorykę przewodu pokarmowego i wydzielanie GH. Zmiany greliny obserwuje się w różnych stanach metabolicznych i po zabiegach bariatrycznych, jednak oznaczenie nie jest standardowym narzędziem diagnostycznym w codziennej praktyce.
