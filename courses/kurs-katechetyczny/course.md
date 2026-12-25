@@ -6159,7 +6159,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 112.4. Karty pracy
 - Plik: `112_04_karty_pracy.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](112_04_karty_pracy.md)
 
 #### 112.5. Pytania kontrolne
 - Plik: `112_05_pytania_kontrolne.md`
