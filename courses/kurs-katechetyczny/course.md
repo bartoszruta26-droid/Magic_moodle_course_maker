@@ -5210,7 +5210,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 90.11. Stwierdzenie nieważności
 - Plik: `90_11_stwierdzenie_niewaznosci.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](90_11_stwierdzenie_niewaznosci.md)
 
 #### 90.12. Rozróżnienie prawa cywilnego i kanonicznego
 - Plik: `90_12_rozroznienie_prawa_cywilnego_i_kanonicznego.md`
