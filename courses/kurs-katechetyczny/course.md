@@ -1169,7 +1169,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 19.5. Obrządek Tomaszowy — interpretacja źródłowa
 - Plik: `19_05_obrzadek_tomaszowy_interpretacja_zrodlowa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](19_05_obrzadek_tomaszowy_interpretacja_zrodlowa.md)
 
 #### 19.6. Poszukiwanie prawdy, rozum i rozeznawanie
 - Plik: `19_06_poszukiwanie_prawdy_rozum_i_rozeznawanie.md`
