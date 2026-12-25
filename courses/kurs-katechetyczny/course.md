@@ -486,8 +486,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (500 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.8. Dziedziczenie wartości duchowych i kulturowych
-- Plik: `08_08_dziedziczenie_wartosci_duchowych_i_kulturowych.md`
-- Status: do opracowania
+- Plik: [08_08_dziedziczenie_wartosci_duchowych_i_kulturowych.md](08_08_dziedziczenie_wartosci_duchowych_i_kulturowych.md)
+- Status: opracowanie praktyczne do recenzji (598 słów, 3 pracownie, 6 przypadków; recenzja i Moodle otwarte)
 
 #### 8.9. Dziedziczenie majątku oraz odpowiedzialność za dobra materialne
 - Plik: `08_09_dziedziczenie_majatku_oraz_odpowiedzialnosc_za_dobra_materialne.md`
