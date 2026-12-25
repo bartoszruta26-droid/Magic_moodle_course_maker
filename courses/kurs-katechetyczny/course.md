@@ -6323,7 +6323,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 113.2. Słownik pojęć
 - Plik: `113_02_slownik_pojec.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](113_02_slownik_pojec.md)
 
 #### 113.3. Karty refleksji
 - Plik: `113_03_karty_refleksji.md`
