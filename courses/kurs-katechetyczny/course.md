@@ -1672,7 +1672,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.6. Miłość bezwarunkowa i poczucie bezpieczeństwa
 - Plik: `28_06_milosc_bezwarunkowa_i_poczucie_bezpieczenstwa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji; rozbudowa w toku
+- [Materiał praktyczny](28_06_milosc_bezwarunkowa_i_poczucie_bezpieczenstwa.md)
 
 #### 28.7. Szacunek dla osobowej odrębności dziecka
 - Plik: `28_07_szacunek_dla_osobowej_odrebnosci_dziecka.md`
