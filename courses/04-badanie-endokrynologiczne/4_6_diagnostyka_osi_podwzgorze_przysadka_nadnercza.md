@@ -1305,6 +1305,140 @@ Przed wykonaniem testu należy sprawdzić:
 - wymagany nadzór;
 - zasady postępowania w razie powikłań.
 
+
+
+## 33. 🧪 Pracownia jakości oznaczenia ACTH: czy powtarzalny wynik potwierdza jego prawdziwość?
+
+**Czas pracy: 50–70 minut.** Uzupełnienie punktów 5.4 i 18.2 dotyczących błędów interpretacyjnych oraz interferencji analitycznych. Uczestnik uczy się rozpoznawać rozbieżności w dokumentacji wyników oznaczenia ACTH bez przeprowadzania badania i bez samodzielnych decyzji diagnostycznych. Wszystkie karty i liczby użyte w przykładach są fikcyjne. Nie oznaczają rzeczywistych stężeń ACTH, wartości prawidłowych ani progów medycznych. Ćwiczenie jest papierową symulacją: nie wymaga materiału biologicznego, pobierania krwi, odczynników, sprzętu ani stosowania jakichkolwiek substancji.
+
+### 33.1. 🎯 Cel dydaktyczny
+
+Po zakończeniu pracowni uczestnik potrafi objaśnić, dlaczego dokładne powtórzenie wyniku na tym samym analizatorze nie gwarantuje prawidłowości oznaczenia, oraz sporządzić czytelną notatkę o niezgodności wyników, w której oddziela fakty, brakujące informacje i możliwe przyczyny. Rozróżnia pomiar tej samej próbki na dwóch platformach, kolejne oznaczenie tego samego materiału na jednej platformie i badanie materiału pochodzącego z innego pobrania. Rozpoznaje różnicę między błędem przedanalitycznym, ograniczeniem metody i rzeczywistą zmiennością biologiczną. Nie przypisuje konkretnej przyczyny samej na podstawie różnicy liczbowej.
+
+### 33.2. 📚 Fundament teoretyczny: pomiar pośredni i możliwe zakłócenia
+
+ACTH, czyli kortykotropina, jest hormonem związanym z regulacją wydzielania glikokortykosteroidów przez korę nadnerczy. W ocenie osi podwzgórze–przysadka–nadnercza oznaczenia ACTH mogą dostarczać informacji o regulacji hormonalnej. Znaczenie wyniku zależy jednak od pytania klinicznego, stężenia kortyzolu, rodzaju materiału, czasu i warunków pobrania oraz charakterystyki użytej metody. Nie można utożsamić samego wykrytego sygnału z rozpoznaniem choroby. W wytycznych Endocrine Society [1] interpretacja ACTH odnosi się do szerszego zestawu informacji, a nie do dowolnej izolowanej liczby.
+
+W oznaczeniach immunometrycznych stosuje się rozpoznawanie określonych cech cząsteczki przez przeciwciała. W wybranych układach nazywanych kanapkowymi sygnał pomiarowy zależy od powstania kompleksu, którego składowe obejmują przeciwciała i oznaczaną substancję. Aparat rejestruje określony sygnał fizyczny i wyznacza wynik za pomocą modelu kalibracyjnego. Jeżeli reakcja przebiegnie inaczej, niż przewidziano w konstrukcji metody, interpretacja sygnału jako ilości oznaczanej substancji może okazać się nieprawidłowa.
+
+Jednym z opisywanych źródeł zakłócenia są przeciwciała obecne w próbce, które mogą nieoczekiwanie oddziaływać ze składnikami układu pomiarowego. Na przykład w pewnych sytuacjach obce oddziaływanie może połączyć elementy układu bez udziału oczekiwanego analitu. W innym przypadku może utrudnić prawidłowe rozpoznanie analitu. Nie wynika z tego, że każde przeciwciało w próbce musi powodować interferencję, ani że kierunek zakłócenia jest zawsze taki sam. Publikacje o oznaczeniach ACTH opisują przypadki rozbieżności zależnych od metody [2,3], ale nie pozwalają przenosić ich częstości na dowolną populację czy urządzenie.
+
+Dla uczącego się kluczowe są trzy poziomy interpretacji:
+
+| Poziom | Przykład pytania | Co można rozważyć, a czego nie rozstrzyga? |
+| --- | --- | --- |
+| Przedanalityczny | Czy wyniki odnoszą się do tego samego materiału i czy znana jest jego historia? | Możliwe różnice wynikające z materiału lub jego przebiegu przez proces; sama luka nie dowodzi uszkodzenia próbki. |
+| Analityczny | Czy użyto tej samej platformy i czy pomiary są porównywalne? | Możliwe różnice metod, kalibracji, swoistości lub interferencji; różnica nie identyfikuje jej mechanizmu. |
+| Biologiczny | Czy materiał pochodzi z tego samego pobrania i czy warunki fizjologiczne mogły się różnić? | Możliwa rzeczywista zmiana stężenia; nie można jej dowieść, gdy równocześnie zmieniła się metoda lub inne ważne warunki. |
+
+W praktyce rozwiązywanie rozbieżności wymaga współpracy zespołu klinicznego z laboratorium. Dokumentacja producenta lub laboratorium opisuje charakterystykę metody i ograniczenia [4]. Specjalistyczna ocena laboratoryjna może uwzględnić dodatkowe sposoby sprawdzenia interferencji, ale nie są one przedmiotem wykonawczym tej pracowni. Nie proponujemy żadnej domowej próby na materiale biologicznym. Zamiast tego ćwiczymy czytanie dokumentów.
+
+### 33.3. 🔍 Powtarzalność, zgodność i prawidłowość to różne cechy
+
+Wyobraź sobie wagę szkolną, która stale wskazuje wynik większy o trzy jednostki umowne. Jeżeli trzy położenia tego samego przedmiotu prowadzą niemal do jednakowego odczytu, to odczyty są powtarzalne, choć mogą być obciążone stałym błędem. To analogia pomagająca zapamiętać, że mały rozrzut nie wystarcza do zapewnienia poprawności.
+
+W metodach laboratoryjnych rozpatruje się precyzję, która opisuje bliskość powtarzanych pomiarów, oraz właściwości dotyczące zgodności z wartością odniesienia. Błąd systematyczny może utrzymywać się przy kolejnych pomiarach. Interferencja zależna od konkretnej próbki może natomiast pojawić się tylko przy niektórych materiałach, nawet gdy ogólny system kontroli jakości działa zgodnie z oczekiwaniami.
+
+To prowadzi do ważnej reguły warsztatu: **trzy bliskie sobie wyniki z jednego materiału i jednego analizatora nie są trzema niezależnymi potwierdzeniami biologicznymi**. Są trzema obserwacjami w tej samej konfiguracji pomiarowej. Zmiana platformy stwarza inny rodzaj informacji, ale nie daje automatycznej gwarancji, że druga platforma reprezentuje prawdę. Metody mogą różnić się nie tylko podatnością na interferencję, lecz także kalibracją i rozpoznawaniem różnych postaci cząsteczki. Nie wyznaczamy tutaj ani tolerancji, ani sposobu przenoszenia progów między analizatorami.
+
+### 33.4. 🗂️ Dokumentacja fikcyjnej serii pomiarów
+
+Na kartce odwzoruj poniższą tabelę. Litera P oznacza wymyślony materiał szkoleniowy (nie rzeczywistą próbkę), liczby A i B oznaczają dwie umowne platformy pomiarowe. Wszystkie wartości wyrażono jako **jednostki szkoleniowe JS**, które nie mają żadnego odpowiednika w jednostkach medycznych. W prawdziwej dokumentacji sprawdza się właściwą jednostkę oraz zakres dla danej metody.
+
+| Karta | Materiał | Platforma | Wynik JS | Historia materiału |
+| --- | --- | --- | ---: | --- |
+| A1 | P-01 | A | 81 | Udokumentowana zgodność |
+| A2 | P-01 | A | 83 | Udokumentowana zgodność |
+| A3 | P-01 | A | 82 | Udokumentowana zgodność |
+| B1 | P-01 | B | 28 | Udokumentowana zgodność |
+| B2 | P-01 | B | 30 | Udokumentowana zgodność |
+| A4 | P-02 | A | 54 | Odmienne pobranie |
+| B3 | P-02 | B | 35 | Odmienne pobranie; historia transportu niepełna |
+
+Z założenia materiały P-01 i P-02 pochodzą z różnych fikcyjnych pobrań. Dokumentacja dotycząca P-01 pozwala porównać wyniki obu metod bez dodatkowego założenia o różnym czasie pobrania. Szczegóły dokumentacji nie przedstawiają prawdziwej procedury laboratoryjnej. Pole „udokumentowana zgodność” jest fikcyjną deklaracją, która pozwala skupić się na logice przyczyn różnic. Nie oznacza braku wszystkich potencjalnych błędów.
+
+**Przykład rozwiązany krok po kroku.** Dla P-01 na platformie A średnia wynosi (81 + 83 + 82)/3 = 82 JS. Różnica pomiędzy największym i najmniejszym odczytem wynosi 83 − 81 = 2 JS. Dla tej samej próbki na platformie B średnia wynosi (28 + 30)/2 = 29 JS; rozstęp wynosi 2 JS. Różnica między średnimi platform to 82 − 29 = 53 JS. Na obu platformach obserwujemy mały rozstęp w zestawie, ale ich średnie są znacznie różne względem tego rozstępu.
+
+Wnioski są trzy:
+
+1. W tych kilku wskazaniach obserwowany rozrzut wewnątrz każdej platformy jest niewielki. Dane nie wystarczają jednak do pełnej walidacji precyzji metody.
+2. Istnieje wyraźna różnica między średnimi obu platform dla tego samego materiału. Jej przyczyna pozostaje nieustalona, ponieważ nie mamy wartości odniesienia ani charakterystyki porównywalności metod.
+3. Nie jest uprawnione wybranie wyniku 29 jako poprawnego tylko dlatego, że jest niższy od 82. Nie wolno także automatycznie uśrednić wyników różnych metod i zapisać powstałej wartości jako wiarygodnego stężenia.
+
+Zapisz w notatce roboczej: „Dla P-01 odnotowano różnicę 53 JS między średnimi platform A i B przy rozstępie 2 JS na każdej z nich. Dokumentacja pozwala zidentyfikować ten sam materiał. Przyczyna rozbieżności i poprawność poszczególnych wartości nie są ustalone. W modelu szkoleniowym zagadnienie kierujemy do weryfikacji jakości pomiaru”. Jest to opis obserwacji, a nie diagnoza.
+
+```mermaid
+flowchart TD
+A["Dwie karty wyniku ACTH"] --> B{"Ta sama wielkość, jednostka i próbka?"}
+B -->|Nie lub nie wiadomo| C["Zapisz różnicę albo lukę"]
+B -->|Tak| D["Porównaj metodę i historię próbki"]
+D --> E{"Rozbieżność utrzymuje się?"}
+E -->|Tak| F["Zgłoś rozbieżność laboratorium"]
+E -->|Nie| G["Zapisz zgodność bez rozpoznania"]
+C --> F
+F --> H["Zweryfikowana interpretacja należy do zespołu klinicznego i laboratoryjnego"]
+```
+
+**Tekst alternatywny:** w pierwszej kolejności sprawdza się, czy karty opisują tę samą wielkość, jednostkę i materiał. Jeśli występuje różnica lub luka, trzeba ją zapisać. Jeśli dane pozwalają na porównanie, ocenia się metodę i historię materiału. Utrzymująca się rozbieżność jest przedmiotem komunikacji z laboratorium, a zgodność nie dowodzi sama w sobie rozpoznania. Rozstrzygnięcie kliniczne jest zadaniem uprawnionego zespołu.
+
+### 33.5. 🧩 Scenariusze działania na dokumentach
+
+**Scenariusz A: dwa pobrania, dwie metody.** Prowadzący przekazuje tylko kartę A1 i kartę B3. Na pierwszej zapisano 81 JS, na drugiej 35 JS. Kursant ma wyjaśnić, czy można uznać, że hormon w czasie między pobraniami obniżył się o 46 JS. Nie wolno wysnuć takiego wniosku: zmieniła się platforma, zmienił się materiał, niepełna jest historia drugiej karty. Różnicę arytmetyczną można policzyć, lecz nie należy utożsamiać jej ze zmianą biologiczną.
+
+**Scenariusz B: liczba podobna, inny dokument.** Co by było, gdyby karta B3 miała wartość 81 JS, tak jak A1? Nadal brakuje podstaw do stwierdzenia biologicznej stabilności. Zgodność liczb nie usuwa problemu różnych materiałów, platform i niepełnych danych. Uczestnik powinien zachować informację o obu wynikach z ich źródłami, a nie łączyć ich jako jeden wynik.
+
+**Scenariusz C: nieoczekiwana różnica po kontroli.** Pojawia się czwarty wynik dla P-01 na A, równy 82 JS, a informacja o zwykłej kontroli jakości analizatora jest opisana jako prawidłowa. Czy to rozwiązuje problem? Nowa karta wnosi kolejny zgodny odczyt na A. Prawidłowa kontrola jakości jest ważną informacją, ale nie wyklucza wszystkich szczególnych interferencji próbki. Zostawiamy problem rozbieżności A–B jako nierozstrzygnięty. Prowadzący może wskazać publikację [2] jako przykład znaczenia komunikacji o niespójnych wynikach. Nie stosuje żadnych liczb z tego artykułu do oceny naszej karty.
+
+### 33.6. ✍️ Praca własna
+
+Zanim przeczytasz rozwiązania, zapisz swoją odpowiedź. Używaj słowa „zaobserwowano” w odniesieniu do danych, „możliwe” w odniesieniu do hipotez oraz „nie ustalono” przy brakujących podstawach.
+
+1. Dla P-02 oblicz różnicę wartości A4 i B3. Wypisz trzy przyczyny, dla których różnicy nie można przypisać konkretnej interferencji. Czy mogłaby mieć udział historia materiału? Czy jest to już udowodnione?
+2. Oblicz średnią i rozstęp dla nowej fikcyjnej serii na A: 70, 71 i 69 JS. Na B, dla tego samego materiału, uzyskano 40 i 42 JS. Porównaj średnie i wskaż, dlaczego nie wolno wybrać jednej jako wartości prawdziwej.
+3. Prowadzący pokazuje uczniowi trzy karty z identycznym wynikiem 50 JS. Wszystkie mają ten sam identyfikator materiału i platformy, ale różne numery kolejności odczytu. Czy można traktować je jako dowód stabilnego stężenia hormonu w trzech różnych dniach? Wyjaśnij różnicę pomiędzy powtórzeniem na tym samym materiale i nowym pobraniem.
+4. Przygotuj krótką notatkę o rozbieżności A–B dla P-01: wpisz identyfikatory, wyniki, metodę, informację o historii materiału, zakres wątpliwości i do kogo powinna trafić informacja w fikcyjnym procesie. Użyj trzech lub czterech zdań. Nie proponuj zabiegów, dodatkowych badań dla konkretnego pacjenta ani zmian leczenia.
+5. Kolega uznaje, że rozbieżność oznacza obecność przeciwciał heterofilnych, bo przeczytał artykuł o interferencji ACTH. Wyjaśnij, dlaczego artykuł potwierdzający istnienie zjawiska nie potwierdza jego obecności w każdej próbce. Podaj dwa inne możliwe wytłumaczenia bez rozstrzygania ich prawdopodobieństwa.
+
+### 33.7. ✅ Odpowiedzi z uzasadnieniem
+
+1. Różnica arytmetyczna wynosi 54 − 35 = 19 JS. Nie potwierdzono porównywalności metod, nie ma pełnej informacji o historii materiału na B i nie dysponujemy wartością odniesienia ani niezależną oceną przyczyny. Niepełna historia może mieć znaczenie, ale nie dowodzi wystąpienia konkretnego błędu.
+2. Średnia A = (70 + 71 + 69)/3 = 70 JS, rozstęp = 2 JS. Średnia B = (40 + 42)/2 = 41 JS, rozstęp = 2 JS. Różnica średnich to 29 JS. Mały rozstęp nie rozstrzyga poprawności metody; bez danych odniesienia lub specjalistycznego wyjaśnienia nie można wybrać wartości prawdziwej.
+3. Nie. Trzy odczyty opisują jeden materiał, nie trzy czasy pobrania. Potwierdzają tylko obserwowaną zgodność powtórzeń w warunkach tego modelu. Żeby oceniać zmianę w czasie, potrzebne byłyby informacje o odrębnych pobraniach i porównywalności ich warunków.
+4. Przykład: „Materiał szkoleniowy P-01: platforma A 81, 83, 82 JS, platforma B 28, 30 JS. Historia materiału jest opisana jako zgodna, średnie wynoszą 82 i 29 JS. Nie ustalono, która wartość reprezentuje poprawny wynik ani jaka jest przyczyna różnicy. Zagadnienie przekazujemy fikcyjnemu zespołowi odpowiedzialnemu za weryfikację laboratoryjną, zachowując obie serie odczytów”.
+5. Opisane przypadki w literaturze dowodzą, że taka interferencja jest możliwa; nie identyfikują jej automatycznie w nowym materiale. Inne możliwości obejmują rozbieżność kalibracji i swoistości metod oraz odmienną historię obsługi materiału w warunkach rzeczywistych. W modelu zachowujemy te hipotezy jako nierozstrzygnięte, a nie jako ustalenia.
+
+**Ocena formacyjna, maksymalnie 10 punktów:** po dwa punkty za każde zadanie. Jeden punkt za poprawne rozpoznanie lub rachunek, drugi za uzasadnienie ograniczeń. W zadaniu 4 jeden punkt za kompletną dokumentację, drugi za neutralny język bez nieuzasadnionych rozstrzygnięć. Jeśli odpowiedź wskazuje konkretną chorobę albo zaleca postępowanie wobec osoby, wróć do celu pracowni, ponieważ ćwiczymy kontrolę interpretacji, a nie samodzielną diagnostykę.
+
+### 33.8. 📖 Słowniczek
+
+- **Analit:** wielkość lub składnik oznaczany określoną metodą.
+- **Interferencja:** niepożądany wpływ składnika lub zjawiska na wynik pomiaru.
+- **Przeciwciała heterofilne:** przeciwciała o zdolności do oddziaływania z różnymi antygenami; niekiedy mogą zakłócać oznaczenia immunochemiczne.
+- **Powtarzalność:** bliskość wyników uzyskanych w warunkach powtarzania pomiaru.
+- **Rozstęp:** różnica największej i najmniejszej wartości w zestawie.
+- **Platforma:** użyty układ pomiarowy; sama nazwa platformy nie definiuje wszystkich warunków oznaczenia.
+- **Wartość odniesienia:** wartość, z którą porównuje się obserwowany wynik w określonym celu metrologicznym; nie jest tym samym co kliniczny przedział referencyjny.
+
+### 33.9. 🌍 Źródła i materiały multimedialne
+
+Źródła zweryfikowano na podstawie dostępnych wyników wyszukiwania 25.12.2026. Przytoczone prace dotyczące rzeczywistych przypadków służą wyłącznie jako dowody możliwości wystąpienia błędu analitycznego. Nie przenosimy danych pacjentów do zadań.
+
+1. [Endocrine Society, Diagnosis and Treatment of Primary Adrenal Insufficiency (2016)](https://academic.oup.com/jcem/article/101/2/364/2810222?login=false), angielski, wytyczne towarzystwa. Pokazują, że ocena ACTH ma kontekst całego zagadnienia klinicznego; nie stosujemy progów z publikacji do jednostek JS.
+2. [Greene i wsp., Assay-Specific Spurious ACTH Results Lead to Misdiagnosis, Unnecessary Testing, and Surgical Misadventure (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6446888/), angielski, USA, otwarta seria przypadków w Journal of the Endocrine Society. Uzasadnia znaczenie rozpoznawania rozbieżności zależnych od platformy.
+3. [Morita i wsp., Falsely elevated plasma ACTH levels measured by the Elecsys assay related to heterophilic antibody (2019)](https://www.jstage.jst.go.jp/article/endocrj/66/6/66_EJ19-0023/_article), angielski, Japonia, praca w Endocrine Journal. Pokazuje, dlaczego nie należy przypisywać odporności na interferencje dowolnej platformie.
+4. [Mayo Clinic Laboratories, Adrenocorticotropic Hormone, Plasma](https://www.mayocliniclabs.com/test-catalog/Overview/8411), angielski, USA, bieżąca dokumentacja katalogowa laboratorium (data odczytu powyżej). Przydatna do sprawdzenia, że opis ograniczeń metody stanowi część informacji o badaniu.
+5. [Krystyna Sztefko, Interferencje w metodach immunochemicznych](https://ruj.uj.edu.pl/bitstreams/523ac1ca-9bcd-4ad3-b90d-1d976c7ca66b/download#page=1), polski, repozytorium UJ, artykuł; data pierwotnego wydania niepotwierdzona. Porównaj terminologię z opisem metody immunometrycznej i zwróć uwagę na zakłócenia w obu kierunkach.
+6. [Czeskie Towarzystwo Biochemii Klinicznej i współpracujące towarzystwa, zalecenia dotyczące markerów nowotworowych (2014)](https://casopiskbm.cz/doi/10.61568/kbm.2014.006.pdf#page=5), czeski, dokument branżowy. Rozdział o mechanizmach interferencji jest przydatny do porównania pojęć; nie jest zaleceniem swoistym dla ACTH.
+7. [Medirex – Mikrobiológia, sérológia, predanalytika](https://www.medirex.sk/lekar/predanalytika/faktory-ovplyvnujuce-vysledky/mikrobiologia-serologia-predanalytika), słowacki, strona informacyjna laboratorium, data wydania niepotwierdzona. Przykład użycia terminów dotyczących nieswoistych przeciwciał w dokumentacji innego rodzaju analiz, nie źródło progów dla ACTH.
+8. [Royal Australian College of General Practitioners, The short Synacthen test and laboratory assay interference (2017)](https://www.racgp.org.au/afp/2017/march/the-short-synacthen-test-and-laboratory-assay-inte), angielski, Australia, artykuł dydaktyczny. Pomaga rozpoznać, że w ocenie różnic trzeba brać pod uwagę zarówno interferencję, jak i historię próbki.
+9. [Mabtech Webinar: Is your ELISA suitable for clinical samples? – with KI (YouTube, 2022)](https://www.youtube.com/watch?v=5it44GJDhys), angielski, webinar organizatora komercyjnego z udziałem badaczy. Opis wskazuje fragment o przeciwciałach interferujących z oznaczeniami. Film nie był odtwarzany; traktujemy go jako pomoc w nauce wizualizacji, nie jako niezależne wytyczne ani rekomendację produktu.
+
+**Ćwiczenie medialne:** zestaw definicję interferencji opisaną w polskim tekście i czeskim dokumencie, a następnie sprawdź, czy materiał wideo odróżnia ograniczenia metody od pojedynczego wyniku. Nie wykorzystuj opisów materiałów komercyjnych do rozstrzygania ważnych klinicznie pytań. Nie dodano odnośników z innych regionów, których adekwatności do tego konkretnego tematu nie potwierdzono.
+
+### 33.10. 💡 Podsumowanie
+
+Odczyt wyniku laboratoryjnego jest procesem oceny znaczenia informacji, a nie mechanicznym wyborem jednej liczby. Najpierw należy określić materiał, metodę, jednostkę i warunki. Następnie odróżnić obserwację od hipotez oraz zachować ślad nierozstrzygniętych różnic. Powtarzalność wyników na jednej platformie jest wartościową informacją, lecz nie zastępuje niezależnej oceny ich poprawności. Uczący się powinien umieć zidentyfikować granicę własnych kompetencji i przekazać jasną notatkę do uprawnionego zespołu, zamiast przedstawiać podejrzenie interferencji jako fakt.
+
 ---
 
 **Koniec rozdziału 4.6. Diagnostyka osi podwzgórze–przysadka–nadnercza.**
