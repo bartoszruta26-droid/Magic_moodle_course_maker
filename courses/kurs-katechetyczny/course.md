@@ -759,8 +759,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji
 
 #### 12.8. Wolontariat, filantropia i działalność misyjna
-- Plik: `12_08_wolontariat_filantropia_i_dzialalnosc_misyjna.md`
-- Status: do opracowania
+- Plik: [12_08_wolontariat_filantropia_i_dzialalnosc_misyjna.md](12_08_wolontariat_filantropia_i_dzialalnosc_misyjna.md)
+- Status: opracowanie praktyczne do recenzji
 
 #### 12.9. Sprawiedliwość w gospodarowaniu majątkiem
 - Plik: `12_09_sprawiedliwosc_w_gospodarowaniu_majatkiem.md`
