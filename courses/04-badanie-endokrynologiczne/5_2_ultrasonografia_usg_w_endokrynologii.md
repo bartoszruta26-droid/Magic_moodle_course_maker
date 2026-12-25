@@ -498,6 +498,119 @@ Elastografia może dostarczać dodatkowych danych w ocenie wybranych guzków, zm
 
 Wyniki zależą od producenta, algorytmu, głębokości, położenia zmiany, obecności zwapnień, torbielowatości, ucisku i stanu zapalnego. Sztywność nie jest swoista dla raka. Zmiany włókniste lub zapalne mogą być sztywne, a niektóre nowotwory nie wykazują jednoznacznie zwiększonej sztywności. Elastografia nie zastępuje TI-RADS, FNA ani oceny histopatologicznej.
 
+### 12.4. ⚖️ Pracownia uzupełniająca: elastografia odkształceniowa i znaczenie obszaru odniesienia
+
+**Czas:** 105 minut. **Forma:** wyłącznie papierowe karty z wymyślonymi liczbami i symbolami obszarów. Nie używamy ultrasonografu, nie uciskamy skóry ani szyi, nie wykonujemy pomiarów, nie dobieramy ustawień urządzeń, nie pracujemy z obrazami pacjentów i nie ustalamy rozpoznania ani leczenia. Wszystkie wartości modelowe są umowne i nie odpowiadają kryteriom oceny guzków tarczycy. Pracownia dotyczy rozumienia już opisanej wielkości względnej.
+
+#### 12.4.1. Cele szczegółowe
+
+Po zajęciach uczestnik potrafi:
+
+- odróżnić odkształcenie względne od ilorazu odkształceń dwóch obszarów;
+- wyjaśnić znaczenie jawnego określenia licznika i mianownika wskaźnika;
+- obliczyć modelowy iloraz i pokazać, że może się zmienić przy stałej wartości badanego obszaru;
+- wskazać, że odwrócenie definicji ilorazu zmienia wartość oraz kierunek zmiany liczbowej;
+- odróżnić porównanie wyniku względnego od parametrów związanych z propagacją fali poprzecznej;
+- przekazać odpowiedzialnemu specjaliście ograniczenia porównania raportów bez samodzielnego orzekania o cechach zmiany chorobowej.
+
+#### 12.4.2. 📖 Teoria: co oznacza wynik względny?
+
+Elastografia w diagnostyce ultrasonograficznej obejmuje różne techniki, które dostarczają informacji związanych z właściwościami mechanicznymi tkanek. Nie wszystkie metody odpowiadają na to samo pytanie i nie wszystkie wyniki można sprowadzić do jednej uniwersalnej jednostki. W części 12.1 omówiono ogólne rozróżnienie elastografii odkształceniowej i fali poprzecznej. W tym warsztacie rozwijamy praktyczne konsekwencje porównywania wartości względnych.
+
+Odkształcenie względne w uproszczonym modelu geometrycznym oznacza zmianę pewnej długości odniesioną do jej wartości początkowej. Jest wielkością bezwymiarową i może być wyrażone w ułamku albo procentach. Odkształcenie nie jest automatycznie tym samym co moduł sprężystości. Do przejścia od informacji o odkształceniu do informacji o własnościach mechanicznych potrzebne są właściwe dane, warunki i założenia fizyczne.
+
+W elastografii odkształceniowej może pojawić się iloraz związany z dwoma obszarami: obszarem, który jest przedmiotem zainteresowania, i obszarem odniesienia. Wytyczne WFUMB dotyczące tarczycy z 2017 r. omawiają m.in. różne możliwości interpretacji tej techniki i znaczenie jej ograniczeń. Literatura podkreśla, że w zależności od konkretnego kontekstu obszar odniesienia nie musi być identyczny. Dlatego nie wolno zestawiać wyników bez sprawdzenia definicji wskaźnika, metody, źródła i porównywalności obszarów.
+
+W elastografii fali poprzecznej można raportować np. wielkość związaną z prędkością fali poprzecznej lub wielkość obliczoną z wykorzystaniem modelu właściwości ośrodka. Podanie jednostki m/s lub kPa nie oznacza bezpośrednio tego samego co dyskretny kolor albo bezwymiarowy iloraz odkształceń. Wartość obliczana za pomocą określonych założeń nie staje się automatycznie bezpośrednio zmierzonym parametrem. Niniejszy warsztat nie zawiera wzorów przeliczeniowych dla rzeczywistych materiałów ani instrukcji pozyskiwania danych.
+
+Europejskie wytyczne EU-TIRADS z 2017 r. wskazują ograniczenia i różnice metod elastograficznych, a wytyczne ETA 2023 przedstawiają całościowe podejście do guzków tarczycy u dorosłych. W ocenie dowodów istotne jest to, czy dodatkowa informacja poprawia określony wynik w konkretnej populacji, nie samo stwierdzenie, że dostępna jest nowsza technologia. Badanie ElaTION z 2024 r. dotyczyło określonej roli elastografii w procesie diagnostycznym i nie wykazało dodatkowej korzyści w ocenianym porównaniu. Nie należy na tej podstawie ani przypisywać elastografii skuteczności we wszystkich sytuacjach, ani utrzymywać, że każda jej cecha jest zawsze bezużyteczna. Kluczowe są precyzyjnie zdefiniowane pytanie, porównanie i kontekst.
+
+#### 12.4.3. 📊 Przykład rozwiązany: stałe T, zmienny obszar odniesienia
+
+Papierowa karta zawiera dwa obszary: T, czyli obszar modelowego zainteresowania, i R, obszar odniesienia. Wymyślone liczby są dodatnie i wyrażone w jednostce modelowej J. Nie są faktycznymi wynikami odkształcenia tkanki i nie identyfikują żadnego narządu. W zadaniu przyjmujemy definicję **Q = R/T**, a w drugim wariancie **P = T/R**. Definicje nie są rekomendacją jednego sposobu raportowania przez wszystkie urządzenia.
+
+| Karta | T (J) | R (J) | Q = R/T | P = T/R |
+|---|---:|---:|---:|---:|
+| A1 | 4 | 12 | 3 | 1/3 |
+| A2 | 4 | 8 | 2 | 1/2 |
+| B1 | 6 | 18 | 3 | 1/3 |
+| B2 | 3 | 9 | 3 | 1/3 |
+
+**Krok 1 — obserwacje bezwzględne.** A1 i A2 mają taką samą wartość T = 4 J. R wynosi odpowiednio 12 i 8 J, a więc różni się o 4 J. Zmieniło się odniesienie, lecz nie zmieniła się liczba przypisana T.
+
+**Krok 2 — iloraz.** W A1 Q = 12/4 = 3, w A2 Q = 8/4 = 2. Q spadł o jedną jednostkę bezwymiarową, czyli o 1/3 ≈ 33,3% względnie do A1. Nie zmalało przy tym T. Jeżeli ktoś powie „T zmniejszyło się o jedną trzecią”, będzie to błędne utożsamienie ilorazu ze składnikiem.
+
+**Krok 3 — odwrócenie definicji.** Według P w A1 wynik wynosi 1/3, a w A2 1/2. Tym razem iloraz wzrósł, z 1/3 do 1/2, czyli o połowę wartości początkowej. Q zmniejszył się o 33,3%, P wzrósł o 50%. Nie są to dwa sprzeczne opisy modelu, lecz dwie odwrotne definicje. Nie należy formułować wniosku o zmianie biologicznej, gdy porównano wartości opisane innym ilorazem.
+
+**Krok 4 — równe wskaźniki i różne składowe.** W B1 Q = 18/6 = 3; w B2 Q = 9/3 = 3. Zarówno R, jak i T zmniejszyły się o połowę, ale iloraz nie uległ zmianie. A1, B1 i B2 mają wspólną wartość Q, mimo że pary liczb są różne. Wskaźnik nie jest zapisem wszystkich danych źródłowych.
+
+Jeżeli zatem raport zawiera wyłącznie liczbę Q = 3, bez informacji o T i R, nie można w sposób jednoznaczny odtworzyć tych składowych. Par spełniających równanie R = 3T jest nieskończenie wiele. W praktyce nie odtwarzamy z takiej liczby wartości odkształcenia czy parametru mechanicznego niewystępującego w dokumencie.
+
+#### 12.4.4. Zmiana odniesienia bez zmiany obserwacji i brak mianownika
+
+W modelu C1 zapisano T = 5 J, R1 = 10 J, R2 = 20 J. Uczestnik otrzymuje dwa gotowe ilorazy: Q1 = 10/5 = 2 i Q2 = 20/5 = 4. Są to dwa wyniki z tym samym T, lecz z innym odniesieniem. T nie zmieniło się. Różnica Q2−Q1 nie wynika tu z ujawnienia nowego T ani fizycznej zmiany badanego obszaru.
+
+Późniejszy raport C2 podaje Q = 4, ale nie zawiera ID odniesienia. Istnieje kilka zgodnych możliwości: dane odpowiadają R2 z C1, albo T uległo modelowej zmianie wraz z innym R, albo zmieniła się definicja raportowanego wskaźnika. Sam wynik liczbowy nie pozwala tych możliwości rozstrzygnąć. Nie przyjmujemy, że R2 i C2 dotyczą tego samego obszaru tylko dlatego, że oba Q są takie same.
+
+W karcie D dane zawierają T = 4 J, R nieustalone. Wynik nieznany nie jest zerem. Nie obliczamy ilorazu, nawet jeśli znamy T. W odrębnej karcie E podano T = 0 J i R = 8 J; modelowy Q = R/T nie jest zdefiniowany, ponieważ nie dzielimy przez zero. Nie wpisujemy dowolnej bardzo dużej liczby ani określenia „maksymalna sztywność”. W rzeczywistym raporcie status wyniku, ograniczenia i sytuacje nieprawidłowego obliczenia ustala kompetentny zespół zgodnie z właściwą metodą.
+
+#### 12.4.5. 🧭 Schemat odczytu metryki
+
+```mermaid
+flowchart TD
+    A["Wskaźnik w raporcie obrazowym"] --> B["Sprawdź nazwę metody i jednostkę"]
+    B --> C["Ustal definicję licznika i mianownika"]
+    C --> D["Ustal źródło, obszar T, odniesienie R i warunek"]
+    D --> E{"Czy porównania mają zgodną definicję i komplet danych?"}
+    E -->|Nie| F["Zapisz ograniczenie; nie zastępuj braków"]
+    E -->|Tak w modelu| G["Porównaj składniki i iloraz osobno"]
+    F --> H["Przekaż odpowiedzialnemu specjaliście"]
+    G --> H
+    H --> I["Nie orzekaj o histologii ani leczeniu z ilorazu"]
+```
+
+**Alternatywa tekstowa:** zweryfikuj nazwę metody, jednostkę, definicję ilorazu, źródło oraz identyfikatory obu obszarów. Przy rozbieżnych definicjach lub niekompletnych danych zaznacz ograniczenie. W modelu porównuj osobno wartości składowe i iloraz. Przekaż wynik uprawnionemu specjaliście bez samodzielnego przypisywania rodzaju zmiany, wyniku histopatologicznego lub leczenia.
+
+#### 12.4.6. Scenariusz zajęć
+
+- **20 min:** teoria względnego odkształcenia, ilorazu i ograniczeń pomiaru, bez ilustracji techniki wykonania na ciele.
+- **25 min:** niezależne obliczenia A i B, podpisanie licznika oraz mianownika.
+- **20 min:** analiza C1/C2 i pytania o zmieniony obszar odniesienia. Zespoły odróżniają dostępne dane od hipotez. D i E są przykładami, w których nie wolno wyprowadzić liczby Q.
+- **20 min:** napisanie neutralnego komunikatu modelowego: „W dwóch kartach wartość ilorazu Q różni się; T pozostaje takie samo, a R jest inne. Nie ustalono zgodności warunków rzeczywistej analizy”. 
+- **20 min:** samodzielne zadania i informacja zwrotna.
+
+Prowadzący sprawdza rachunki, poprawność interpretacji jednostki i kierunku dzielenia oraz granice wnioskowania. Nie ocenia wykonania czynności ultrasonograficznych. Jeżeli w rzeczywistej sytuacji osoba zgłasza ciężką duszność, nagłe zagrożenie drożności dróg oddechowych lub inne bezpośrednie zagrożenie życia, zapewnia się właściwą pilną pomoc, zamiast czekać na uzupełnienie metryki. W Polsce w sytuacji alarmowej służą numery 112 i 999.
+
+#### 12.4.7. Zadania samodzielne
+
+1. Karty X1 oraz X2 mają T = 6 J, przy R1 = 18 J i R2 = 12 J. Oblicz Q oraz zmianę względną Q względem X1. Czy T zmieniło się?
+2. Karta Y1 zawiera T = 3, R = 9 J, Y2 T = 6, R = 18 J. Czy jednakowy Q dowodzi, że oba składniki są niezmienne?
+3. Dwa raporty dla tych samych liczb T = 4 J, R = 8 J podają wskaźnik odpowiednio 2 i 0,5. Czy jest to dowód sprzeczności? Wskaż metrykę niezbędną do wyjaśnienia.
+4. Raport W zawiera tylko T = 7 J, zaś R jest nieustalone. Inny raport mówi T = 0 J i R = 7 J. Czy w obu przypadkach można podać jakiś skończony iloraz R/T? Uzasadnij.
+5. Opracuj informację zwrotną do modelowego zespołu, który twierdzi, że wzrost Q z 2 do 4 dowodzi pogorszenia histologicznego. Wiadomo, że w drugiej karcie zmieniono odniesienie. Zachowaj granice kompetencji.
+
+**Klucz:** 1. Q1 = 3, Q2 = 2; spadek o 1/3 = 33,3%, T nie uległo zmianie. 2. Oba Q równają się 3, ale obie składowe podwoiły się. 3. Nie; wartości wynikają z R/T = 2 i T/R = 0,5, jeśli tak określono definicję. Należy ustalić kierunek dzielenia, obszary i metodę. 4. Brak R uniemożliwia obliczenie, a w drugim raporcie dzielenie przez zero nie jest zdefiniowane. Nie można zastąpić obu przypadków liczbą z przyzwyczajenia. 5. „Iloraz wzrósł przy zmienionym odniesieniu, więc nie przypisujemy różnicy samemu obszarowi T ani zmianie biologicznej. Brakuje zweryfikowanej porównywalności i właściwej oceny specjalistycznej; iloraz nie stanowi wyniku histologicznego”.
+
+**Rubryka (12 pkt):** 1 – 3; 2 – 2; 3 – 2; 4 – 2; 5 – 3. Pełne punkty przy poprawnych rachunkach wraz z definicją i uzasadnieniem. Proponowany próg 9/12. Nie przyznaje się kwalifikacji do wykonywania, opisywania lub interpretowania rzeczywistego badania USG.
+
+#### 12.4.8. 🌍 Źródła i materiały międzynarodowe
+
+Sprawdzenie bibliograficzne: 25.12.2026. Zadanie polega na porównaniu definicji technik, roli klinicznego pytania oraz ograniczeń. Nie wykonujemy żadnych opisanych w źródłach czynności na uczestnikach. Materiały starsze oznaczono datą i nie traktuje się ich jako zamiennika bieżącej recenzji klinicznej.
+
+- WFUMB, [Ultrasound Elastography: Part 4. Thyroid](https://pubmed.ncbi.nlm.nih.gov/27570210/), Ultrasound Med Biol. 2017;43:4–26, EN; zakres i ograniczenia obu technik.
+- ETA, [EU-TIRADS](https://pmc.ncbi.nlm.nih.gov/articles/PMC5652895/), 2017, oraz [Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/PMC10448590/), 2023, EN; rola kompleksowej oceny.
+- [ElaTION RCT](https://pubmed.ncbi.nlm.nih.gov/39252469/), 2024, EN, pierwotne badanie porównawcze w określonym kontekście diagnostycznym.
+- [Pacjent.gov.pl, Choroby tarczycy – jak je rozpoznać](https://pacjent.gov.pl/aktualnosc/choroby-tarczycy-jak-je-rozpoznac), PL, 2024. Odróżnienie diagnostyki hormonalnej i obrazowej.
+- [Masaryk University, Elastografie](https://is.muni.cz/el/med/jaro2018/MFPT081/um/Elastografie.pdf), CS, Czechy, materiały dydaktyczne 2018; [Shear wave elastography in diffuse thyroid disease](https://pubmed.ncbi.nlm.nih.gov/32394978/), 2020, EN, badanie zespołu czeskiego. Nie przenosimy wyników na inne pytania i populacje.
+- [Uniwersytet Komeńskiego, Experimentálne metódy BF a LF](https://fmph.uniba.sk/fileadmin/fmfi/microsites/kjfb/images/bmf/Experimentalne_metody_BFaLF__2022.pdf), SK, Słowacja, 2022. Ogólne zagadnienia biofizyczne obrazowania; nie jest standardem elastografii tarczycy.
+- [WHO, relacja ze Światowego Zgromadzenia Zdrowia 22.05.2026](https://www.who.int/ru/news/item/22-05-2026-seventy-ninth-world-health-assembly-daily-update-22-may-2026), RU. Dostęp do profesjonalnej diagnostyki obrazowej i nadzór; nie kryteria oceny guzków.
+- Chinese Medical Association, [Guidelines on shear wave elastography for evaluating thyroid nodules](https://pubmed.ncbi.nlm.nih.gov/30320562/), 2018, Chiny, EN. Dokument chińskiego towarzystwa o odrębnej technice SWE, nie automatyczna definicja odkształceniowego Q.
+- [Sociedad Mexicana de Radiología e Imagen, Residents' Session: Elastography in Thyroid Nodules](https://www.youtube.com/watch?v=D4aKzum2SrQ), Meksyk, 2018, materiał nagrany na YouTube. Zweryfikowano tytuł, wydawcę i rok, nie odtwarzanie, język mowy ani napisy. Alternatywa dostępna tekstowo: WFUMB i ETA powyżej.
+
+**Stan:** pracownia edukacyjna do niezależnej recenzji radiologicznej, sprawdzenia dostępności multimediów i pilotażu Moodle. Nie jest techniczną procedurą wykonywania elastografii ani narzędziem kwalifikacji klinicznej.
+
+
+
 ## 13. USG przytarczyc
 
 ### 13.1. Rola w diagnostyce
