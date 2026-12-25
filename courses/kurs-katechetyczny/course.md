@@ -521,8 +521,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Status: opracowanie praktyczne do recenzji (bezpieczeństwo i dobrowolność)
 
 #### 8.15. Triarchia Rodu w Księgach I, II i Va Kodeksu Kościoła Domowego
-- Plik: `08_15_triarchia_rodu_w_ksiegach_i_ii_i_va_kodeksu_kosciola_domowego.md`
-- Status: do opracowania
+- Plik: [08_15_triarchia_rodu_w_ksiegach_i_ii_i_va_kodeksu_kosciola_domowego.md](08_15_triarchia_rodu_w_ksiegach_i_ii_i_va_kodeksu_kosciola_domowego.md)
+- Status: opracowanie praktyczne do recenzji (analiza źródeł, Va pośrednio)
 
 #### 8.16. Rozróżnienie relacji symbolicznych, duchowych, rodzinnych i prawnych
 - Plik: `08_16_rozroznienie_relacji_symbolicznych_duchowych_rodzinnych_i_prawnych.md`
