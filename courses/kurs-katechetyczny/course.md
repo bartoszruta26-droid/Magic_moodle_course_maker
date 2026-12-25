@@ -4051,7 +4051,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 70.7. Charyzmaty
 - Plik: `70_07_charyzmaty.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](70_07_charyzmaty.md)
 
 #### 70.8. Duchowe przygotowanie
 - Plik: `70_08_duchowe_przygotowanie.md`
