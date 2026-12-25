@@ -3663,7 +3663,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.7. Choroba przewlekła i niepełnosprawność
 - Plik: `63_07_choroba_przewlekla_i_niepelnosprawnosc.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_07_choroba_przewlekla_i_niepelnosprawnosc.md)
 
 #### 63.8. Choroby neurologiczne i ograniczenia poznawcze
 - Plik: `63_08_choroby_neurologiczne_i_ograniczenia_poznawcze.md`
