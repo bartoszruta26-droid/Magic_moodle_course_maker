@@ -4204,7 +4204,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 74.2. Nałożenie rąk
 - Plik: `74_02_nalozenie_rak.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (548 słów, 3 pracownie, 6 przypadków); recenzja i Moodle otwarte.
+- [Materiał praktyczny](74_02_nalozenie_rak.md)
 
 #### 74.3. Modlitwa konsekracyjna
 - Plik: `74_03_modlitwa_konsekracyjna.md`
