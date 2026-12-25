@@ -2328,7 +2328,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.4. Powołanie do kapłaństwa służebnego
 - Plik: `41_04_powolanie_do_kaplanstwa_sluzebnego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](41_04_powolanie_do_kaplanstwa_sluzebnego.md)
 
 #### 41.5. Powołanie do życia konsekrowanego
 - Plik: `41_05_powolanie_do_zycia_konsekrowanego.md`
