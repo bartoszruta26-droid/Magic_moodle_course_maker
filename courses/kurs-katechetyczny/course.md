@@ -4452,7 +4452,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 75.6. Zarządzanie
 - Plik: `75_06_zarzadzanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](75_06_zarzadzanie.md)
 
 #### 75.7. Odpowiedzialność za duchowieństwo
 - Plik: `75_07_odpowiedzialnosc_za_duchowienstwo.md`
