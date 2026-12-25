@@ -1,0 +1,83 @@
+::PULM052_Q01::WBC oznacza w tym zadaniu co?
+{
+=Liczebność leukocytów w jednostce objętości krwi#Poprawnie. To wartość odnoszona do objętości.
+~Wyłącznie odsetek eozynofili#Odsetek jednej grupy nie jest całkowitą liczebnością.
+~Liczbę leukocytów w całym organizmie#Badanie dotyczy określonej objętości.
+}
+
+::PULM052_Q02::WBC wynosi 6 × 10⁹/l, eozynofile 5%. Jaka jest liczba bezwzględna w komórkach/µl?
+{
+=300#Sześć razy tysiąc razy 0,05 daje 300.
+~30#Nieprawidłowa konwersja jednostek.
+~3000#Przesunięto przecinek o jedno miejsce.
+}
+
+::PULM052_Q03::WBC wynosi 9 × 10⁹/l, eozynofile 4%. Jaki jest wynik w komórkach/µl?
+{
+=360#Dziewięć razy tysiąc razy 0,04 daje 360.
+~225#Nie dzielimy całkowitej liczebności przez odsetek.
+~36#Brakuje właściwego współczynnika.
+}
+
+::PULM052_Q04::Odsetek zmienia się z 5% do 4%. Ile wynosi zmiana w punktach procentowych?
+{
+=−1 punkt procentowy#Odejmujemy dwa udziały.
+~−20 punktów procentowych#To względny spadek o 20 procent, nie punkty procentowe.
+~+1 punkt procentowy#Kierunek zmiany jest przeciwny.
+}
+
+::PULM052_Q05::Dwie karty mają WBC odpowiednio 9 i 12 × 10⁹/l oraz eozynofile odpowiednio 4% i 3%. Co wynika z rachunku?
+{
+=Liczba bezwzględna w obu wynosi 360 komórek/µl#Różny mianownik daje tu tę samą liczebność.
+~Spadek odsetka zawsze oznacza spadek liczebności#WBC również się zmienia.
+~Dane potwierdzają skuteczność leczenia#Nie mamy podstaw do wnioskowania o terapii.
+}
+
+::PULM052_Q06::Raport podaje 0,36 × 10⁹/l eozynofili. Jaki to wynik w komórkach/µl?
+{
+=360#Mnożymy 0,36 przez 1000.
+~0,36#Zmieniono jednostkę bez przeliczenia.
+~3600#Współczynnik konwersji jest dziesięciokrotnie za duży.
+}
+
+::PULM052_Q07::Dane WBC i procent pochodzą z dokumentów bez potwierdzonej wspólnej próbki. Jaki jest właściwy zapis?
+{
+=Nie można wiarygodnie obliczyć liczby bezwzględnej#Potrzebna jest zgodność próbki i mianownika.
+~Należy pomnożyć wartości mimo braku identyfikatora#Ryzykujemy połączenie nieporównywalnych danych.
+~Brak danych oznacza zero eozynofili#Nieudokumentowany wynik nie jest zerem.
+}
+
+::PULM052_Q08::Ręczne obliczenie wynosi 202,8 komórki/µl, raport podaje 200. Jaki jest najlepszy wniosek?
+{
+=Zachować obie wartości z oznaczeniem pochodzenia i uwzględnić zaokrąglenie#Nie poprawiamy samodzielnie oficjalnego raportu.
+~Natychmiast zastąpić wynik raportu 202,8#Nie znamy pełnej precyzji ani danych analizatora.
+~Odrzucić cały raport jako nieprawidłowy#Mała różnica nie dowodzi błędu.
+}
+
+::PULM052_Q09::Który raport ma najmniejszą obliczoną liczbę bezwzględną, jeśli WBC i odsetki to A 6 i 5%, B 9 i 4%, D 4 i 6%?
+{
+=D#Cztery razy tysiąc razy 0,06 daje 240.
+~A#Wynik A to 300.
+~B#Wynik B to 360.
+}
+
+::PULM052_Q10::Czy sam wynik eozynofili potwierdza rozpoznanie POChP lub wskazuje konkretny lek?
+{
+=Nie. Potrzebny jest pełny kontekst i decyzja właściwego specjalisty#To parametr pomocniczy w określonych sytuacjach.
+~Tak. Każdy wzrost rozpoznaje POChP#Marker nie jest swoisty.
+~Tak. Odsetek zawsze określa wybór leku#Nie ustalamy terapii na podstawie samotnego wyniku.
+}
+
+::PULM052_Q11::W fikcyjnym raporcie zgłoszono nagłą ciężką duszność. Jaki jest priorytet?
+{
+=Natychmiastowy przekaz alarmu zgodnie z procedurą#Nie czekamy na rachunek ani dodatkowy wynik.
+~Dokończenie wszystkich obliczeń przed przekazem#To niebezpieczne opóźnienie.
+~Zignorowanie zgłoszenia przy małej liczbie eozynofili#Rozmaz nie wyklucza zagrożenia.
+}
+
+::PULM052_Q12::Który zapis najlepiej odróżnia obserwację od interpretacji?
+{
+=Odsetek zmalał, liczba bezwzględna wzrosła, przyczyna nieustalona#Zachowuje rozróżnienie i ograniczenia.
+~Zmniejszony procent dowodzi poprawy klinicznej#Odsetek nie mierzy samodzielnie poprawy.
+~Zwiększona liczba potwierdza przyczynę duszności#Nie ma takiej podstawy w samych danych.
+}
