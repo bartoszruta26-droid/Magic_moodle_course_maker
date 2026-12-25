@@ -1,0 +1,83 @@
+::E14_3_01::Które dwie wartości są niezbędne do BMI?
+{
+=Masa w kg i wysokość w m #BMI wykorzystuje masę oraz kwadrat wysokości.
+~Talia i wysokość w cm #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Masa i obwód talii #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_02::Jak obliczyć WHtR dla 90 cm talii oraz 1,80 m wzrostu?
+{
+=90/180 czyli 0,500 #Obie długości trzeba wyrazić w tej samej jednostce.
+~90/1,80 czyli 50 #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~1,80/90 czyli 0,020 #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_03::Karta ma 64 kg i wzrost 160 cm. Ile wynosi BMI?
+{
+=25,00 kg/m² #64 podzielone przez 2,56 daje 25.
+~0,25 kg/m² #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~40 kg/m² #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_04::Dwie karty mają jednakowe BMI i WHtR. Co z tego wynika?
+{
+=Równe są dwa ilorazy #Równy iloraz nie wyznacza jednoznacznie jego składowych.
+~Masy i talie muszą być jednakowe #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Skład ciała jest identyczny #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_05::C2 i C3 mają tę samą masę i wysokość, a różne talie. Który wskaźnik może się różnić?
+{
+=WHtR #Talia jest składową WHtR, nie BMI.
+~BMI #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Oba muszą być różne #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_06::W D2 brak aktualnego wzrostu. Co należy zrobić według reguły stacji?
+{
+=Zachować brak i nie podawać bieżącego kompletu wskaźników #Brak nie jest zerem, a starszy wzrost nie stanowi bieżącego odczytu.
+~Wstawić zero jako wzrost #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Bez oznaczenia użyć wzrostu z poprzedniej karty #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_07::Jaki skutek może mieć pomyłka w polu wzrostu?
+{
+=Wpływa na BMI oraz WHtR #Mianowniki obu wzorów zależą od wysokości.
+~Wpływa wyłącznie na BMI #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Nie zmienia żadnego z obu wskaźników #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_08::Co oznacza brak opisu metody pomiaru talii w D2?
+{
+=Nie potwierdzono porównywalności warunków #Równość liczb nie potwierdza zgodności metod.
+~Talia pozostała niezmienna #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Obwód musi być wpisany jako zero #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_09::Karta fikcyjnego dziecka E nie zawiera płci referencyjnej ani dokładnego wieku. Co można wykonać?
+{
+=Obliczyć BMI, pozostawić odniesienie do siatki otwarte #Wartość arytmetyczna i odniesienie do siatki to różne etapy.
+~Nadać kategorię dorosłych #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Przypisać centyl na podstawie samego BMI #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_10::Czy BMI 25 oznacza 25 procent tkanki tłuszczowej?
+{
+=Nie, BMI ma jednostkę kg/m² i nie mierzy bezpośrednio składu ciała #BMI nie jest procentową miarą tkanki tłuszczowej.
+~Tak, zawsze #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Tak, ale tylko przy znanej talii #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_11::Która notatka spełnia reguły stacji?
+{
+=Podano składowe, jednostki, datę, wynik oraz brakujące pola #Dane źródłowe pozwalają odtworzyć wynik i jego ograniczenia.
+~Zapisano sam wynik i rozpoznanie hormonalne #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Usunięto surowe wartości po obliczeniu wskaźnika #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
+
+::E14_3_12::Jak wykorzystać film NHS w tym zadaniu?
+{
+=Jako materiał komunikacyjny, z odniesieniem do wytycznych #Film edukacyjny nie jest kwalifikacją ani zastępstwem dla wytycznych.
+~Jako uprawnienie do badania uczestników #Sprawdź pochodzenie danych, wzór i ograniczenia interpretacji.
+~Jako dowód diagnozy z jednego wskaźnika #Powróć do właściwej reguły stacji i rozróżnienia danych od wniosku.
+}
