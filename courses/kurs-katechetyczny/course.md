@@ -3333,7 +3333,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 58.8. Rozgrzeszenie ogólne w przypadkach przewidzianych prawem
 - Plik: `58_08_rozgrzeszenie_ogolne_w_przypadkach_przewidzianych_prawem.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (636 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](58_08_rozgrzeszenie_ogolne_w_przypadkach_przewidzianych_prawem.md)
 
 #### 58.9. Kary kanoniczne i ich znaczenie
 - Plik: `58_09_kary_kanoniczne_i_ich_znaczenie.md`
