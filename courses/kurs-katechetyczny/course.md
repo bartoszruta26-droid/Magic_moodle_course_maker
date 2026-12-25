@@ -1567,7 +1567,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.4. Włączenie do Ciała Chrystusa
 - Plik: `27_04_wlaczenie_do_ciala_chrystusa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_04_wlaczenie_do_ciala_chrystusa.md)
 
 #### 27.5. Odpuszczenie grzechów w nauczaniu katolickim
 - Plik: `27_05_odpuszczenie_grzechow_w_nauczaniu_katolickim.md`
