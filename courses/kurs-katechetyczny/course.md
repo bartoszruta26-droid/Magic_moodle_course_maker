@@ -6067,7 +6067,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 109.4. Slavorum apostoli
 - Plik: `109_04_slavorum_apostoli.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](109_04_slavorum_apostoli.md)
 
 #### 109.5. Dominum et vivificantem
 - Plik: `109_05_dominum_et_vivificantem.md`
