@@ -1,0 +1,71 @@
+::PULM_11_10_01::Co oznacza zapis A przed B w modelu? {
+=Preferowaną kolejność dwóch tematów w danym kontekście#Tylko kolejność jest ustalona.
+~Rozpoznanie choroby#Model nie klasyfikuje chorób.
+~Wyższą ważność życiową A#Kolejność i ważność to inne informacje.
+}
+
+::PULM_11_10_02::Co oznacza brak odpowiedzi o kolejności? {
+=Nie uzyskano informacji#Braku nie można zamienić w deklarację.
+~Dowolność kolejności#Dowolność musi być wyrażona.
+~Odmowę obu tematów#Brak odpowiedzi nie dowodzi odmowy.
+}
+
+::PULM_11_10_03::Który porządek spełnia A przed B i C przed D? {
+=C A D B#Obie relacje są zachowane.
+~B A C D#B nie może poprzedzać A.
+~A B D C#D nie może poprzedzać C.
+}
+
+::PULM_11_10_04::Czy A przed B i B przed C w jednym kontekście pozwalają wywnioskować A przed C? {
+=Tak, w tym samym kontekście#Relacje kolejności są przechodnie.
+~Nie, nigdy#W modelu można zastosować przechodniość.
+~Tak, bez względu na kontekst#Różne spotkania trzeba rozdzielić.
+}
+
+::PULM_11_10_05::A przed B w poniedziałek i B przed A we wtorek oznaczają {
+=Dwa różne zapisy wymagające kontroli aktualności#Konteksty są odmienne.
+~Dowód błędu poniedziałkowego#Nie znamy przyczyny zmiany.
+~Odmowę rozmowy#Nie wyrażono odmowy.
+}
+
+::PULM_11_10_06::Który zestaw relacji nie ma pełnego porządku? {
+=A przed B, B przed C, C przed A#Powstaje cykl.
+~A przed B, B przed C#Możliwy porządek A B C.
+~A przed C, B przed C#A i B mogą wystąpić w różnej kolejności.
+}
+
+::PULM_11_10_07::Co zrobić przy cyklu w jednym spotkaniu? {
+=Neutralnie doprecyzować aktualną kolejność#Nie wybieramy samodzielnie.
+~Usunąć najstarszy zapis bez wyjaśnienia#Wymagane jest potwierdzenie.
+~Przypisać osobie brak zdolności decydowania#Układ notatek nie stanowi takiej oceny.
+}
+
+::PULM_11_10_08::Co oznacza zaplanowany temat A w karcie organizatora? {
+=Istnieje zapis organizacyjny#Nie jest automatycznie preferencją osoby.
+~Osoba na pewno chce zacząć od A#Nie ma takiej deklaracji.
+~Temat B został odrzucony#Plan A nie dowodzi odmowy B.
+}
+
+::PULM_11_10_09::Brak odpowiedzi zespołu o dostępności C oznacza {
+=Informacja nadal oczekuje wyjaśnienia#Nie ustalono dostępności.
+~C jest niedostępne#Nie ma dowodu niedostępności.
+~C jest zapewnione#Nie ma potwierdzenia.
+}
+
+::PULM_11_10_10::Co powinien zawierać raport wcześniejszej preferencji? {
+=Kontekst i status aktualności#Pozwala odróżnić zapis od aktualnego uzgodnienia.
+~Wymyśloną datę kolejnego spotkania#Daty nie wolno dopisywać.
+~Przypuszczalną diagnozę#Zakres jest komunikacyjny.
+}
+
+::PULM_11_10_11::Jak interpretować dwa równorzędne tematy w modelu? {
+=Osoba wyraźnie dopuszcza dowolną kolejność#To odrębna informacja od braku.
+~Nie zapytano o kolejność#Brak odpowiedzi to inny status.
+~Tematy są nieistotne#Dowolność nie mówi o ważności.
+}
+
+::PULM_11_10_12::Co ma pierwszeństwo przy rzeczywistym bezpośrednim zagrożeniu życia? {
+=Pilne uzyskanie odpowiedniej pomocy#Nie opóźniamy pomocy przez arkusz.
+~Dokończenie banku pytań#Ćwiczenie nie jest priorytetem.
+~Ustalenie pełnej kolejności rozmowy#Bezpieczeństwo jest ważniejsze.
+}
