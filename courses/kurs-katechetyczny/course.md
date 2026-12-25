@@ -4025,7 +4025,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 70.5. Przyjęcie powołania
 - Plik: `70_05_przyjecie_powolania.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (568 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](70_05_przyjecie_powolania.md)
 
 #### 70.6. Dary Ducha Świętego
 - Plik: `70_06_dary_ducha_swietego.md`
