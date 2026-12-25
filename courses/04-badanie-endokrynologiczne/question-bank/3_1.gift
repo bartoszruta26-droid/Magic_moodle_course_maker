@@ -1,0 +1,71 @@
+::ENDO_03_01_01_identyfikacja::Co w karcie A wymaga wyjaśnienia przed rutynową czynnością? {
+=Drugi kod K55 i K58 jest rozbieżny#Dwa kody nie są zgodne; gabinet nie zastępuje identyfikatora.
+~Gabinet 2 jest zgodny, więc wszystko potwierdzono#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Pierwszy kod różni się#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_02_miejsce::Czy numer gabinetu 2 zastępuje rozbieżny drugi identyfikator? {
+=Nie, określa miejsce#Miejsce nie potwierdza jednoznacznie tożsamości.
+~Tak, ponieważ zgadza się w obu dokumentach#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Tak, gdy pierwszy kod jest zgodny#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_03_parafraza::Co potwierdza poprawna parafraza obu elementów w karcie B? {
+=Zrozumienie przekazanej informacji, nie jeszcze zgodę#Zrozumienie i decyzja to odrębne etapy.
+~Zgodę na wszystkie proponowane czynności#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Wykonanie obu czynności#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_04_zakres::Jaki status decyzji dotyczy A i B w zadaniu B? {
+=Zgoda na A, B nieustalona#Rozmówca wyraził zgodę tylko na A, przy B nie podjął decyzji.
+~Zgoda na A i B#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Odmowa obu czynności#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_05_wycofanie::Jaki status ma B w zadaniu C o 10.14? {
+=Zgoda wycofana przed rozpoczęciem B#Nowa decyzja poprzedza wykonanie planowanej części B.
+~B przeprowadzono#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Zgoda pozostaje aktualna bez zmian#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_06_nowyzakres::Czy w zadaniu C wcześniejsza zgoda na A i B obejmuje nową C? {
+=Nie, decyzji dla C nie ustalono#Nowa czynność wymaga odrębnego uzgodnienia zgodnie z jej wymaganiami.
+~Tak, jeżeli terminy są bliskie#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Tak, ponieważ A zakończono#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_07_kompletnosc::Jaki udział wierszy w zadaniu D zawiera jednoznacznie odnotowaną decyzję? {
+=4 z 6, około 66,7 procent#Cztery wiersze mają zgodę, odmowę albo udokumentowane wycofanie.
+~2 z 6, około 33,3 procent#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~6 z 6, 100 procent#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_08_wykonanie::Co wiemy o wykonaniu A5 w zadaniu D? {
+=Brak udokumentowanego wykonania#Zgoda i odnotowanie wykonania to różne informacje.
+~Zostało wykonane, bo jest zgoda#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Na pewno nie zostało wykonane#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_09_pustepole::Co oznacza pusty status decyzji A4? {
+=Status nieustalony#Puste pole nie rozstrzyga decyzji.
+~Odmowę#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Zgodę#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_10_komunikacja::Co zrobić, jeśli fikcyjny rozmówca nie rozumie wyjaśnienia? {
+=Wyjaśnić prostszym językiem i sprawdzić rozumienie bez nacisku#Trudność językowa nie uzasadnia wymuszania decyzji ani automatycznego odbierania autonomii.
+~Poprosić o podpis bez dalszej rozmowy#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Uznać, że rozmówca nie może podjąć żadnej decyzji#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_11_pilnosc::Co ma pierwszeństwo przy nagłym pogorszeniu opisanym w zadaniu F? {
+=Przerwanie rutynowej scenki i pilne przekazanie#Pomoc i pilne przekazanie nie mogą czekać na uzupełnienie karty.
+~Uzupełnienie wszystkich pól formularza#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Rozpoznanie przyczyny przed zgłoszeniem#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
+
+::ENDO_03_01_12_brak::Jak zapisać niepotwierdzoną zgodę lub brak wyniku? {
+=Zachować brak lub status nieustalony zgodnie z kartą#Rzetelna dokumentacja zachowuje granice wiedzy.
+~Wpisać wynik prawidłowy#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+~Odtworzyć brakujący wpis z przypuszczeń#Wróć do odpowiedniego fragmentu zadania i ustal zakres potwierdzonych danych.
+}
