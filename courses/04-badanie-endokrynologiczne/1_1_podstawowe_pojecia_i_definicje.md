@@ -192,6 +192,86 @@ Granice między kategoriami mediatorów biologicznych nie zawsze są ostre. Ta s
 
 O klasyfikacji decyduje zatem kontekst biologiczny, źródło, sposób przekazywania sygnału i funkcja, a nie wyłącznie nazwa cząsteczki.
 
+#### 1.1.16a. 🧩 Cytokina i kontekst odbiorcy: sygnalizacja klasyczna i trans na przykładzie IL-6
+
+**Cel:** uczestnik wyjaśnia, dlaczego identyczna nazwa mediatora nie oznacza identycznej drogi przekazania sygnału, odróżnia wiązanie substancji od udziału kompleksu sygnalizacyjnego i potrafi opisać brak dowodu na odpowiedź komórki. Przewidziany czas 80 minut. Część praktyczna opiera się wyłącznie na kartach z abstrakcyjnymi symbolami i fikcyjnych zapisach administracyjnych. Nie wykonujemy doświadczeń biologicznych, nie używamy komórek, odczynników, preparatów, rzeczywistych danych medycznych ani procedur; nie omawiamy interwencji farmakologicznych.
+
+##### A. Teoria: jedna cząsteczka, kilka kontekstów
+
+W definicjach hormonu i cytokiny często posługujemy się źródłem sygnału, drogą jego przekazania oraz znaczeniem odpowiedzi. Jest to rozsądne uproszczenie wprowadzenia do endokrynologii, ale nie zawsze wystarcza do ustalenia mechanizmu. Cytokiny uczestniczą w komunikacji komórkowej, między innymi w odpowiedzi immunologicznej, a ich oddziaływanie może obejmować narządy poza miejscem powstania. Endokrynologia i immunologia nie tworzą zupełnie rozłącznych światów. To, że pewną substancję nazywamy cytokiną, nie dowodzi lokalnego ograniczenia wszystkich jej działań. Podobnie nazwanie cząsteczki hormonem mówi o kontekście sygnalizacji, nie o tym, że każda komórka w organizmie będzie na nią reagować. 
+
+Interleukina 6 (IL-6) jest przykładem cytokiny omawianej również w kontekście regulacji ogólnoustrojowej. Z punktu widzenia podstawowej biologii ważne jest rozróżnienie kilku rodzajów komunikacji opartych na tym samym ligandzie. Nazywamy ligandem substancję, która może oddziaływać z odpowiednią strukturą wiążącą. Nie oznacza to, że samo wiązanie jest równoznaczne z odpowiedzią wszystkich wewnątrzkomórkowych mechanizmów. Różne składniki kompleksu receptorowego mogą pełnić różne role. W realnej komórce przebieg sygnału zależy między innymi od dostępności składników receptora, obecności ligandu i kontekstu wewnątrzkomórkowego.
+
+W sygnalizacji określanej jako klasyczna IL-6 wiąże się z błonowym receptorem IL-6R. Dalszy udział komponentu gp130 umożliwia przekazywanie sygnału do wnętrza komórki. W sygnalizacji trans IL-6 występuje w kompleksie z rozpuszczalną postacią IL-6R; taki kompleks może angażować gp130 na komórce odbiorczej bez konieczności posiadania przez nią własnego błonowego IL-6R. Zatem dwa sposoby sygnalizacji wykorzystują ten sam ligand, ale różnią się sposobem udostępnienia elementu wiążącego. Istnienie dwóch trybów nie oznacza, że w konkretnym narządzie zawsze występują w tych samych proporcjach. W literaturze opisano również sygnalizację klastrową, odrębną od prostego modelu dwóch trybów; w tym warsztacie świadomie nie odtwarzamy jej szczegółów.
+
+Badania podstawowe nad IL-6 i gp130 pokazują, że przekazywanie sygnału jest właściwością określonej organizacji kompleksu, a nie samego stwierdzenia obecności jednej substancji. W publikacjach opisujących rozpuszczalną formę gp130 zwracano uwagę na to, że może ona modulować działanie kompleksu sygnalizującego. Dla uczestnika kursu wniosek jest pojęciowy: nie każdy rozpuszczalny składnik receptora pełni dokładnie tę samą rolę, a podobieństwo nazwy nie wystarcza do przewidywania działania. Nie należy przenosić tej obserwacji na instrukcje modyfikowania przebiegu reakcji w żywej tkance. Nie uczymy tutaj regulacji stanu zapalnego ani sposobów zmiany sygnalizacji biologicznej.
+
+Rozróżniamy trzy niezależne opisy: obecność ligandu, możliwość zorganizowania odpowiedniej drogi sygnału i udokumentowaną odpowiedź. Pierwszy nie ustala drugiego, a drugi nie dowodzi wielkości trzeciego. Raport o substancji występującej w określonym materiale nie mówi samodzielnie, gdzie i w jakiej postaci zachodzi przekaz. Brak dokumentacji receptora nie dowodzi jego nieobecności, podobnie jak dodatni zapis dotyczący receptora nie gwarantuje aktywnego przekazu. Wyrażenia „może uczestniczyć” i „wykazano odpowiedź w opisanym kontekście” są odmiennymi twierdzeniami. Ich rozróżnianie jest jedną z podstaw kompetencji naukowej i nie wymaga wykonywania badań na organizmach.
+
+##### B. Papierowy model: co mówi informacja o drodze?
+
+Zamiast przedstawiać cząsteczki, przygotujmy trzy koperty A, B i C. Każda zawiera dokument o fikcyjnym „wiadomościowym” kanale. Etykieta K oznacza połączenie wewnętrzne, etykieta Z połączenie zasugerowane przez zewnętrzny dokument, a znak D oznacza umowny wpis o zakończeniu odbioru. Symbole nie oznaczają receptorów, metod, stężeń ani warunków biologicznych. Nie tworzą odpowiednika żadnej procedury eksperymentalnej. Model dotyczy odbioru informacji administracyjnej i ma uczyć odczytywania zależności.
+
+Dokumenty A i B mogą zawierać identyczną nazwę wiadomości M. W A opisano kanał K, w B kanał Z. Nazwa M nie wskazuje kanału. W kopercie C odnotowano jedynie nazwę M i nie pozostawiono dokumentu kanału. Dla C odpowiedź brzmi „droga nieustalona”, nie „kanał K” ani „kanał Z”. Jeżeli w A potwierdzono D, a w B nie ma dokumentacji D, nie uzasadnia to ilościowej różnicy odpowiedzi. B może mieć nieudokumentowany odbiór lub w ogóle go nie mieć; nie ma podstawy do wyboru. Nazwa M oraz dokument kanału opisują informacje potrzebne do ustalenia przebiegu, lecz status odbioru jest odrębną zmienną.
+
+Można również mieć kopertę D z wpisem o kanale K i wpisem o kanale Z jednocześnie, ponieważ dokumenty opisują dwa różne aspekty sytuacji. W takim przypadku kategorie K i Z nie tworzą rozłącznej klasyfikacji wszystkich kopert, o ile zasady modelu nie mówią wprost inaczej. Jeśli prowadzący policzy osobno koperty z K i koperty z Z, proste dodanie obu liczników może podwoić wspólne koperty. Należy zidentyfikować część wspólną, zanim podamy liczbę różnych kopert posiadających co najmniej jedną z cech. To podstawowa zasada opisu zbiorów, a nie ilościowa metoda oceny działania cytokiny.
+
+**Mermaid – diagram pojęciowy mechanizmu:**
+
+```mermaid
+flowchart TD
+A["IL-6: ta sama nazwa ligandu"] --> B["Tryb klasyczny: receptor blonowy IL-6R"]
+A --> C["Tryb trans: kompleks z rozpuszczalnym IL-6R"]
+B --> D["Jednostka sygnalowa gp130"]
+C --> D
+D --> E["Potencjal przekazania sygnalu"]
+E --> F["Odpowiedz zalezy takze od kontekstu komorki"]
+A --> G["Sam odczyt IL-6 nie okresla trybu"]
+```
+
+**Tekst równoważny:** IL-6 jest ligandem wspólnym dla trybu klasycznego, wykorzystującego błonowy IL-6R, i trybu trans, wykorzystującego kompleks z rozpuszczalnym IL-6R. Oba angażują komponent gp130. Możliwość przekazania sygnału nie przesądza o jego końcowej odpowiedzi; znaczenie ma kontekst komórki. Sam odczyt IL-6 nie ustala rodzaju sygnalizacji. Diagram jest opisem biologii, nie planem doświadczenia.
+
+##### C. Rozwiązany przykład – kompletność informacji i wspólne cechy
+
+Oto model papierowej ewidencji sześciu kopert. K oraz Z oznaczają udokumentowaną obecność dwóch rodzajów wpisu administracyjnego, D jest statusem odbioru. Plus znaczy „potwierdzono wpis”, minus „w dokumentacji stwierdzono brak wpisu w ocenionym zakresie”, a znak zapytania „brak danych”. Wszystkie symbole i wartości są fikcyjne.
+
+| Koperta | K | Z | D |
+|---|---|---|---|
+| A | + | − | + |
+| B | − | + | ? |
+| C | + | + | + |
+| D | ? | − | ? |
+| E | − | − | − |
+| F | + | + | − |
+
+K potwierdzono dla A, C i F, Z dla B, C i F. Liczba potwierdzonych K to trzy, a Z również trzy. C i F należą do obu zbiorów. Liczba różnych kopert z przynajmniej jednym potwierdzonym wpisem to 3 + 3 − 2 = 4. Nie jest to sześć. Jedna koperta ma brak rozpoznania K, więc liczba wszystkich kopert z co najmniej jednym rzeczywiście istniejącym wpisem nie jest pewna. W modelu D posiada Z− i K?, zatem może powiększyć podzbiór o jedną kopertę, jednak nie jest potwierdzonym przypadkiem. Koperta E ma oba znaki ujemne.
+
+Wśród kopert z potwierdzonym D+ mamy A i C. Wśród czterech kopert z przynajmniej jednym potwierdzonym wpisem są dwa D+, jeden D− (F) i jeden D? (B). Udział potwierdzonych odbiorów w tej grupie względem wszystkich czterech wynosi 2/4. Jeśli pytamy o udział odbiorów dodatnich wśród kopert ze znanym statusem D, wynosi 2/3. Te statystyki odpowiadają na różne pytania i żadna nie jest miarą efektywności drogi IL-6. Nie można ponadto utożsamiać kopert z K+ i Z+ z odbiorem, ponieważ F ma oba potwierdzone wpisy oraz D−. Wyniki opisują demonstrację dokumentów, w której reguły są umowne.
+
+Jeżeli dopisano kopię A jako A2 z informacją „przepisano ten sam wpis”, liczba unikatowych kopert w ćwiczeniu nie rośnie. Jeżeli B2 pochodzi z nowego okna, ale nie podano identyfikatora koperty, nie wolno połączyć zapisu z B tylko z racji podobnej treści. Zachowanie daty, źródła i tożsamości jest potrzebne, aby w ogóle móc ocenić relację. W analogii edukacyjnej uczeń przechodzi od nazywania mediatora do stawiania poprawnych pytań o poziom dowodu, bez tworzenia wniosku biologicznego z kart.
+
+##### D. Ćwiczenia samodzielne
+
+1. Dla pięciu kopert stwierdzono K+ w trzech oraz Z+ w czterech. Dwie należą do obu zbiorów. Oblicz liczbę unikatowych kopert mających przynajmniej jeden dodatni wpis. Wyjaśnij różnicę między liczbą cech i liczbą obiektów.
+2. Koperta P zawiera nazwę M, K? i Z−. Koperta Q zawiera nazwę M, K− i Z−. Czy obie mają identyczną dokumentację? Uzasadnij bez zamiany braku danych na wynik ujemny.
+3. Dwa dokumenty potwierdzają kanał K. W pierwszym D+ jest opisane, drugi ma D?. Jakie są udziały potwierdzonych D+ pośród wszystkich dwóch i pośród ocenionych? Jakiego wniosku nie wolno z nich wyprowadzić?
+4. Dokument X dotyczy koperty N, t1, a Y koperty N, t2. Z w X jest nieznane, w Y dodatnie. Czy można określić moment powstania wpisu Z? Wyjaśnij różnicę pomiędzy pierwszym potwierdzeniem i początkiem zdarzenia.
+5. Uczestnik twierdzi, że oznaczenie cytokiny dowodzi, iż każda tkanka reaguje tak samo. Napisz dwa zdania korygujące twierdzenie. Rozróżnij obecność ligandu, kontekst receptora i udokumentowaną odpowiedź. Nie proponuj sposobów manipulowania odpowiedzią.
+
+**Klucz:** 1. 3 + 4 − 2 = 5, dwa liczniki cech obejmują wspólne obiekty; liczba unikatowych kopert wynosi pięć. 2. P ma brak danych o K, Q ma potwierdzony ujemny zapis K; statusy różnią się. 3. 1/2 wśród wszystkich, 1/1 wśród ocenionych; nie ustalono drugiego odbioru ani przewagi mechanizmu. 4. To pierwsze potwierdzenie w t2, a nie pewny moment powstania wpisu. 5. Obecność ligandu nie identyfikuje automatycznie rodzaju przekazu. Dostępność odpowiedniej drogi sygnalizacyjnej i rzeczywista odpowiedź są odrębne oraz zależne od kontekstu.
+
+**Rubryka (10 pkt):** 1 pkt za poprawny rezultat i 1 pkt za uzasadnienie w każdym ćwiczeniu. Oceniana jest poprawność pojęciowa i dokumentacyjna, a nie umiejętność przeprowadzenia doświadczenia lub interpretacji klinicznej. Uczestnik powinien zachować brak danych i nie utożsamiać obliczeń z działaniem biologicznym. 
+
+##### E. 📚 Źródła i materiały edukacyjne
+
+- [IL-6-induced homodimerization of gp130 and associated activation of a tyrosine kinase](https://pubmed.ncbi.nlm.nih.gov/8511589/) – oryginalne badanie naukowe 1993, angielski; rozdzielenie roli wiązania i kompleksu przekazującego sygnał.
+- [Soluble gp130 is the natural inhibitor of soluble interleukin-6 receptor transsignaling responses](https://febs.onlinelibrary.wiley.com/doi/full/10.1046/j.1432-1327.2001.01867.x) – badanie mechanizmu 2001, angielski; kontekst rozpuszczalnych białek receptorowych bez omawiania procedur.
+- [Targeting IL-6 trans-signalling: past, present and future prospects](https://www.nature.com/articles/s41577-023-00856-y) – opracowanie naukowe 2023, angielski; terminologia klasycznego, trans i klastrowego sposobu sygnalizacji. Używamy wyłącznie opisu podstawowych pojęć, nie części terapeutycznej.
+- 🎬 [Universitat Politècnica de València – Cytokines, characteristics](https://www.youtube.com/watch?v=Eg061i-b9ac) – publiczna lekcja akademicka UPV, Hiszpania, ok. 2013 r.; publiczny tytuł i indeksowany opis angielski. Przydatna do porównania ogólnej terminologii cytokin; nie odtwarzano materiału ani nie zweryfikowano licencji na reprodukcję.
+
+Odsyłacze sprawdzono 25 grudnia 2026 r. Model dydaktyczny nie zawiera zaleceń klinicznych ani instrukcji prowadzenia badań biologicznych.
+
+
 ---
 
 ## 6. Narząd docelowy i komórka docelowa
