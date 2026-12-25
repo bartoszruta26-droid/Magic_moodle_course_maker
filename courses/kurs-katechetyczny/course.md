@@ -1553,7 +1553,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 27.2. Nowe narodzenie z wody i Ducha Świętego
 - Plik: `27_02_nowe_narodzenie_z_wody_i_ducha_swietego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](27_02_nowe_narodzenie_z_wody_i_ducha_swietego.md)
 
 #### 27.3. Łaska uświęcająca
 - Plik: `27_03_laska_uswiecajaca.md`
