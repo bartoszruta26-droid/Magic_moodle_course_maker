@@ -883,6 +883,105 @@ Jeżeli pacjent chodzi lepiej tylko podczas metronomu, jest to cenna odpowiedź 
 
 Dla muzykoterapii nie istnieje jedna norma BPM, długości sesji ani liczby powtórzeń właściwa dla wszystkich pacjentów. Parametry zależą od celu, rodzaju zaburzenia, bezpieczeństwa i odpowiedzi. Wyniki skal należy interpretować według ich instrukcji, właściwych populacji referencyjnych, minimalnej wykrywalnej zmiany (MDC) i minimalnej klinicznie istotnej różnicy (MCID), jeśli są dostępne.
 
+### 13.7.A. 🧩 Warsztat dokumentacyjny: liczba par, rozrzut i jakość danych czasowych
+
+**Cel:** uczestnik potrafi odróżnić liczbę zdarzeń od liczby poprawnie powiązanych par, oblicza średnią różnicę ze znakiem i średnią wartość bezwzględną różnic, wskazuje ograniczenia danych oraz nie utożsamia zgodności czasowej z poprawą funkcjonalną. Czas: około 80 minut. Materiały: wyłącznie papierowy model obiegu dokumentów, dwie kolumny z fikcyjnymi znacznikami i kalkulator. Nie odtwarzamy, nie komponujemy ani nie zapisujemy muzyki, rytmów, melodii, dźwięków czy partytur. Nie prosimy nikogo o powtarzanie ruchów, chód, śpiew, słuchanie bodźców, wykonywanie testów słuchu czy ćwiczeń neurologicznych. Wszystkie czasy są abstrakcyjnymi punktami osi katalogu, nie parametrami stymulacji.
+
+#### A. Dlaczego sama zgodność nie wystarcza?
+
+Rozdział przedstawia pojęcie integracji słuchowo-ruchowej i różnicę między odpowiedzią bezpośrednią, retencją a transferem. Aby zrozumieć informację zawartą w badaniach nad synchronizacją, trzeba również precyzyjnie rozróżniać sposób tworzenia par zdarzeń, ich różnice czasowe i kompletność zapisu. W publikacjach metodologicznych poświęconych badaniu synchronizacji podkreśla się odrębne znaczenie takich wielkości jak przeciętna różnica czasu, zmienność różnic oraz udział poprawnie odnotowanych zdarzeń [26, 27]. Nie są to równoważne miary. Współczesny konsensus dotyczący metodologii rehabilitacji opartej na muzyce wskazuje także potrzebę precyzyjnego definiowania interwencji, wyników, porównań i znaczenia funkcjonalnego [15].
+
+Poprawa rezultatu w jednym rodzaju zadania pomiarowego może być ważną obserwacją, ale nie oznacza automatycznie lepszego funkcjonowania w innym zadaniu. Dotyczy to szczególnie porównań, w których zmieniono nie tylko warunki zadania, lecz również sposób rejestrowania wyników lub liczbę zachowanych obserwacji. Statystyczna zgodność dwóch serii zdarzeń nie jest równoznaczna z dowodem przyczynowego oddziaływania jednej serii na drugą. W ocenie klinicznej znaczenie mają również inne punkty końcowe: bezpieczeństwo, tolerancja, podmiotowość, rzeczywiste funkcjonowanie i cel ustalany z daną osobą oraz zespołem.
+
+W tym ćwiczeniu nie wykorzystujemy pomiarów ruchowych ani muzycznych. Na przykładzie pracy archiwum sprawdzimy, kiedy opis „wydarzenia były zbieżne” może ukrywać różnicę znaku, brak pary albo odmienną definicję kompletności.
+
+#### B. Papierowe pary: trzy miary, trzy pytania
+
+Archiwum przydziela dokumentom umowne punkty planowanego odnotowania w katalogu. Zdarzenie A oznacza planowane odnotowanie, B to fikcyjna informacja o zarejestrowaniu odpowiadającego dokumentu. Czasy są tylko liczbami w modelu administracyjnym. Powiązanie odbywa się na podstawie identyfikatora, nie na podstawie podobnej godziny. Jedna karta B może odpowiadać tylko jednej karcie A.
+
+| Identyfikator | Plan A | Zapis B w wariancie P | Zapis B w wariancie Q |
+|---|---:|---:|---:|
+| K1 | 12 | 10 | 12 |
+| K2 | 37 | 39 | 37 |
+| K3 | 50 | 48 | 50 |
+| K4 | 91 | 93 | 91 |
+
+Dla każdej pełnej pary określamy różnicę d = B − A. Jeżeli d jest dodatnie, zapis przypada później niż odpowiadający mu punkt planu. Wartość ujemna oznacza wcześniejszy zapis. Nie jest to ocena jakości klinicznej ani wynik funkcji układu nerwowego. Znak jest elementem definicji, dlatego zawsze podajemy kolejność odejmowania.
+
+W wariancie P różnice wynoszą −2, +2, −2, +2. Średnia różnica ze znakiem wynosi (−2 + 2 − 2 + 2)/4 = 0. Średnia bezwzględna różnica wynosi (2 + 2 + 2 + 2)/4 = 2. Rozstęp różnic to wartość największa minus najmniejsza, czyli 2 − (−2) = 4.
+
+W Q wszystkie różnice mają wartość 0. Także średnia ze znakiem wynosi 0, ale średnia bezwzględna różnica i rozstęp wynoszą zero. Zatem równa średnia ze znakiem nie oznacza identycznej zgodności par. W P różnice w obie strony równoważą się, w Q rzeczywiście nie ma różnicy w żadnej zapisanej parze. Zero średniej nie dowodzi zerowej różnicy każdego zdarzenia.
+
+Rozważ jeszcze trzeci wariant R, w którym każde B jest o 2 jednostki późniejsze od odpowiadającego A. Średnia ze znakiem wynosi +2, średnia bezwzględna 2, rozstęp 0. Warianty P i R mają równą średnią bezwzględną różnicę, ale odmienny obraz: P ma różnice w obu kierunkach, R stałe przesunięcie. Rozstęp zero w R oznacza, że wszystkie różnice są jednakowe, nie że każda różnica wynosi zero. Tych trzech miar nie wolno zamieniać.
+
+W prawdziwym badaniu sposób pomiaru, rozdzielczość urządzenia, opóźnienie rejestracji, synchronizacja zegarów oraz metoda definiowania zdarzeń mogą wpływać na wynik. Nie można z abstrakcyjnej tabeli przenieść gotowego progu albo algorytmu klinicznego. W naszym modelu znane są dokładne wartości i identyfikatory, dzięki czemu uczymy się tylko znaczenia rachunku.
+
+#### C. Co zrobić z niepowiązanym dokumentem?
+
+Drugi raport pochodzi z tego samego fikcyjnego katalogu, ale zawiera jeden brak i jeden zapis bez odniesienia do planu.
+
+| Planowany ID | A | B | Status |
+|---|---:|---:|---|
+| K1 | 12 | 12 | para |
+| K2 | 37 | brak | brak odpowiadającego zapisu |
+| K3 | 50 | 50 | para |
+| K4 | 91 | 91 | para |
+| brak | brak | 38 | dokument bez znanego ID |
+
+Nie wolno przypisać zapisu w punkcie 38 do K2 tylko dlatego, że znajduje się blisko planowanej wartości 37. Możliwe jest, że ma związek z K2, ale nie znamy identyfikatora. Zdarzenie jest w raporcie obecne i nie jest pełną parą. Nie próbujemy udowodnić związku później na podstawie tego, jak korzystnie wyglądałaby wyliczona średnia.
+
+Liczba pozycji A wynosi 4 i liczba zapisów B również 4. Jednak liczba kompletnych par wynosi 3. Odsetek planowanych pozycji z powiązanym zapisem to 3/4 = 75%. Odsetek zapisów B, które mają powiązane A, również wynosi 3/4 = 75%. Te dwie równe liczby mają różne mianowniki pojęciowe: wszystkie planowane pozycje i wszystkie zachowane zapisy. W innej tabeli ich wartości mogą się różnić.
+
+Dla znanych trzech par średnia ze znakiem i średnia bezwzględna różnica wynoszą zero. Nie jest to dowód, że cały katalog wykonano bez różnic. Ocena ilościowa obejmuje tylko połączony podzbiór. Gdy obserwacje niepowiązane różnią się od tych, które pozostały w analizie, wynik obliczony dla par może być mylący jako opis całości. Dlatego profesjonalna notatka brzmi: „Dla trzech potwierdzonych par nie stwierdzono różnic w papierowym modelu; jedna pozycja planu pozostaje bez powiązania, jeden zapis wymaga wyjaśnienia”. W żadnym polu nie używamy brakującego czasu jako zera.
+
+#### D. 🗺️ Diagram sprawdzania raportu
+
+~~~mermaid
+flowchart TD
+    A["Ustal znaczenie kolumn i wspólną oś"] --> B["Sprawdź identyfikator pary"]
+    B --> C{"Czy istnieje jednoznaczna para?"}
+    C -->|Nie| D["Oznacz brak lub zapis niepowiązany"]
+    C -->|Tak| E["Zapisz różnicę B minus A"]
+    E --> F["Policz średnią ze znakiem i bezwzględną"]
+    D --> G["Policz pełne pary oraz osobno oba mianowniki"]
+    F --> G
+    G --> H["Opisz zakres i ograniczenia, nie efekt kliniczny"]
+~~~
+
+**Opis alternatywny:** sprawdź definicję obu zdarzeń i osi czasu. Dla każdej pozycji ustal, czy istnieje jednoznaczna para. Braki oznacz w osobnym polu. W pełnych parach wylicz różnice, określ ich znak oraz osobne miary podsumowujące. Podaj liczbę par i oba mianowniki, a następnie ogranicz interpretację do dostępnych obserwacji. To diagram redagowania raportu, nie instrukcja synchronizacji człowieka z bodźcem ani postępowania terapeutycznego.
+
+#### E. Rzetelny opis i bezpieczeństwo
+
+Wykładowca otrzymuje fikcyjny plakat: „Średnia różnica wynosi zero, czyli wszystkie zdarzenia były idealnie dopasowane, a umiejętność została utrwalona”. Raport P z pierwszego modelu pokazuje, że już pierwsza część zdania jest nieuprawniona. Drugi raport pokazuje dodatkowo, że średnia mierzona w pełnych parach nie opisuje automatycznie brakujących obserwacji. O utrwaleniu umiejętności nie można wnioskować z pojedynczego pomiaru zgodności. Do tego potrzebna byłaby odrębna odpowiednio zaprojektowana ocena, zdefiniowana po upływie czasu w stosownych warunkach, nie szkolny model archiwum.
+
+W odniesieniu do rehabilitacji NICE omawia ograniczenia porównywalności badań nad interwencjami muzycznymi po udarze i potrzebę dalszych badań nad wynikami mającymi znaczenie dla osób [8]. To uzasadnia ostrożne formułowanie wniosków, a nie odrzucanie całej dziedziny. Nie obiecujemy poprawy na podstawie jednego wskaźnika. W realnej opiece nie zmienia się samodzielnie zaleceń ani nie podejmuje prób stymulacji na podstawie tych obliczeń. Osoba zawsze może zrezygnować lub odmówić udziału w proponowanym działaniu. Przy nagłych zagrożeniach medycznych potrzebna jest odpowiednia pomoc, bez kontynuowania ćwiczeń. WHO wskazuje potrzebę ochrony słuchu przed szkodliwą ekspozycją dźwiękową [20]; model papierowy eliminuje taką ekspozycję w całości.
+
+#### F. ✍️ Zadania samodzielne
+
+1. Cztery jednoznaczne papierowe pary mają różnice −4, +1, +4, −1. Oblicz średnią ze znakiem, średnią bezwzględną oraz rozstęp. Wyjaśnij, dlaczego wynik średniej ze znakiem nie wystarcza do opisu wszystkich par.
+2. Nowy zbiór różnic to +3, +3, +3, +3. Oblicz trzy miary jak wyżej. Porównaj znaczenie rozstępu z zadaniem 1. Czy rozstęp zero oznacza brak różnic?
+3. Plan zawiera pięć różnych ID, rejestr zawiera sześć zapisów B, a potwierdzonych par jest cztery. Oblicz udział powiązanych pozycji planu i udział powiązanych zapisów rejestru. Wskaż liczbę pozycji planu bez powiązania i liczbę zapisów B bez potwierdzonej pary. Nie zgaduj, jakie zdarzenia odpowiadają sobie czasowo.
+4. Redakcja otrzymuje dwa raporty. W P zebrano pięć pełnych par i średnia bezwzględna wyniosła 3; w Q zachowano tylko trzy pełne pary i średnia wyniosła 1. Obydwa raporty miały pierwotnie po pięć pozycji planu, nie wiadomo jednak, czy dotyczą tych samych identyfikatorów i warunków. Czy można uznać, że katalog Q został wykonany lepiej w całości? Wyjaśnij zakres porównania, braki i zaproponuj neutralny komunikat. Nie określaj parametrów żadnego rzeczywistego treningu.
+
+#### G. ✅ Odpowiedzi i ocena
+
+1. Średnia −4 + 1 + 4 − 1 podzielona przez 4 wynosi 0. Średnia bezwzględna różnica wynosi 10/4 = 2,5. Rozstęp 4 − (−4) = 8. Średnia zero wynika z kompensowania się wartości.
+2. Średnia ze znakiem wynosi +3, bezwzględna 3, rozstęp zero. Wszystkie różnice są równe, ale wszystkie też są dodatnie. Rozstęp 0 to brak rozrzutu, a nie brak różnicy od punktu odniesienia.
+3. Dwa udziały wynoszą 4/5 = 80% oraz 4/6 ≈ 66,7%. Jedna pozycja planu nie ma potwierdzonej pary, dwa zapisy B pozostają niepowiązane. Wartości odsetków mogą mieć różne mianowniki. Z samej liczby nie znamy powodów różnic.
+4. Porównujemy średnie z różnych podzbiorów, a niekoniecznie te same obiekty i warunki. W Q brakuje potwierdzonych par dla dwóch pozycji planu. Nie da się na tej podstawie wnioskować o całym katalogu. Komunikat: „Średnia bezwzględna różnica dla pięciu pełnych par P wyniosła 3; dla trzech pełnych par Q wyniosła 1. Nie znamy porównywalności par ani wyników pozostałych pozycji. Nie potwierdzono poprawy całego katalogu”.
+
+**Rubryka 12 pkt:** zadanie 1 po 1 za średnią ze znakiem, bezwzględną i rozstęp z wyjaśnieniem; zadanie 2 analogicznie, z rozpoznaniem stałego przesunięcia; zadanie 3 po 1 za każdy udział oraz liczby brakujących powiązań; zadanie 4 po 1 za zakres podzbioru, brak porównywalności i neutralny komunikat. Próg formatywny 9/12, po korekcie błędów pojęciowych. Nie jest to kwalifikacja zawodowa.
+
+#### H. Słownik i źródła uzupełniające 🌍
+
+**Różnica ze znakiem:** B minus A, wskazuje kierunek względem zdefiniowanego punktu odniesienia. **Różnica bezwzględna:** odległość wartości bez znaku. **Rozstęp:** największa minus najmniejsza wartość. **Kompletna para:** dwa zdarzenia połączone jednoznacznym związkiem dokumentacyjnym. **Zgodność czasowa:** określona relacja w czasie, nie synonim sprawności funkcjonalnej.
+
+26. van der Steen MC, Keller PE, 2013, [The ADaptation and Anticipation Model (ADAM) of sensorimotor synchronization](https://pmc.ncbi.nlm.nih.gov/articles/PMC3677131/), angielska praca teoretyczno-metodologiczna o roli odrębnych miar zmienności.
+27. Zespół autorów, 2022, [REPP: A robust cross-platform solution for online sensorimotor synchronization experiments](https://pmc.ncbi.nlm.nih.gov/articles/PMC8853279/), angielska praca oryginalna dotycząca problemu dokładności pomiaru i oceny udziału wykrytych znaczników. Nie odtwarzamy metod badania ani materiału dźwiękowego.
+28. WHO, 2022, [Make Listening Safe: As a gamer, your sound is your edge](https://www.youtube.com/watch?v=sblWD4Yjeqk), angielski materiał edukacyjny w oficjalnym kanale WHO, kontekst ochrony słuchu. Odsyłacz dla zainteresowanych, bez odtwarzania lub pobierania w ramach ćwiczenia.
+
+Źródła i metadane odsyłaczy sprawdzone 25.12.2026. Nie potwierdzono równie trafnych otwartych materiałów po polsku, czesku, słowacku, rosyjsku lub chińsku dla dokładnie tej zależności; nie wprowadzono przypadkowych adresów. Nie kopiowano materiałów muzycznych ani nagrań. 
+
 ---
 
 ## 14. Diagnostyka różnicowa i sytuacje, w których muzyka nie rozwiązuje problemu
