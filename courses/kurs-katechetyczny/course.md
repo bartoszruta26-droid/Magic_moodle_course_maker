@@ -2356,7 +2356,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 41.7. Powołanie do działalności dobroczynnej
 - Plik: `41_07_powolanie_do_dzialalnosci_dobroczynnej.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](41_07_powolanie_do_dzialalnosci_dobroczynnej.md)
 
 #### 41.8. Powołanie zawodowe i odpowiedzialna praca
 - Plik: `41_08_powolanie_zawodowe_i_odpowiedzialna_praca.md`
