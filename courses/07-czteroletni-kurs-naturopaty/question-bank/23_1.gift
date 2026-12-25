@@ -1,0 +1,71 @@
+::NATU_23_1_sklad::K1 wymienia mleko w składzie i sezam w ostrzeżeniu. Jaki opis jest prawidłowy? {
+=Dla mleka skład D, dla sezamu ostrzeżenie P#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~Oba stanowią zadeklarowane składniki#Sprawdź zakres informacji i definicje z zadania.
+~Sezam jest wykluczony#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_brak::K5 ma obcięte pole ostrzeżenia. Jaki kod nadać temu polu? {
+=B#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~N#Sprawdź zakres informacji i definicje z zadania.
+~O#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_wersja::K2 jest wersją 2 produktu Luma-A, pytanie dotyczy wersji 3. Jaki status ma K2? {
+=O#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~D#Sprawdź zakres informacji i definicje z zadania.
+~P#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_identyfikator::K3 ma wersję 3 innego produktu. Czy odpowiada na pytanie o Luma-A? {
+=Nie, identyfikator jest inny#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~Tak, numer wersji wystarcza#Sprawdź zakres informacji i definicje z zadania.
+~Tak, jeśli marka brzmi podobnie#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_kopia::K7 jest zdjęciem K1. Jak liczyć niezależne źródła? {
+=Jedno źródło pierwotne#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~Dwa niezależne źródła#Sprawdź zakres informacji i definicje z zadania.
+~Brak źródeł#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_pokrycie::Cztery pełne pola ostrzeżenia w pięciu pierwotnych kartach. Jakie pokrycie? {
+=80 procent#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~50 procent#Sprawdź zakres informacji i definicje z zadania.
+~100 procent#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_warunkowy::Dwie wzmianki w czterech pełnych polach. Jaki odsetek warunkowy? {
+=50 procent#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~40 procent#Sprawdź zakres informacji i definicje z zadania.
+~80 procent#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_duplikat::Dodano kopię pełnego pola do pięciu kart, z których cztery pełne. Jaki pozorny iloraz pokrycia? {
+=5/6#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~4/5#Sprawdź zakres informacji i definicje z zadania.
+~4/6#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_zakres::Czy niewymienienie słowa w kompletnym polu ostrzeżenia oznacza wykluczenie substancji? {
+=Nie, opisuje dostępną treść#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~Tak, zawsze#Sprawdź zakres informacji i definicje z zadania.
+~Tak, jeśli etykieta jest kolorowa#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_fragment::K4 ma urwany skład i ostrzeżenie. Co należy zrobić? {
+=Zapisać brak i nie uzupełniać domysłem#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~Zastąpić tekst inną wersją bez kontroli#Sprawdź zakres informacji i definicje z zadania.
+~Uznać brak wzmianki za potwierdzenie#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_komunikacja::Co odpowiedzieć przy niepełnej informacji o alergenach? {
+=Podać zakres i wyjaśnić niepewność#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~Zapewnić o bezpieczeństwie#Sprawdź zakres informacji i definicje z zadania.
+~Zaproponować próbę spożycia#Sprawdź zakres informacji i definicje z zadania.
+}
+
+::NATU_23_1_zrodlo::Co stanowi właściwy punkt odniesienia do zasad deklarowania składników alergennych w UE? {
+=Rozporządzenie 1169/2011#Poprawnie: odpowiedź zachowuje zakres danych i źródła.
+~Komentarz anonimowy#Sprawdź zakres informacji i definicje z zadania.
+~Film promocyjny#Sprawdź zakres informacji i definicje z zadania.
+}
