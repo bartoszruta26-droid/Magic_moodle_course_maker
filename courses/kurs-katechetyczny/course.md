@@ -4499,7 +4499,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 75.9. Rozróżnienie biskupa tytularnego i diecezjalnego
 - Plik: `75_09_rozroznienie_biskupa_tytularnego_i_diecezjalnego.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](75_09_rozroznienie_biskupa_tytularnego_i_diecezjalnego.md)
 
 #### 75.10. Rozróżnienie posługi duchowej i urzędu administracyjnego
 - Plik: `75_10_rozroznienie_poslugi_duchowej_i_urzedu_administracyjnego.md`
