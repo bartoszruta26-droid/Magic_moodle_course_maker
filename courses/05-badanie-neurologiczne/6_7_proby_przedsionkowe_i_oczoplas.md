@@ -802,3 +802,103 @@ D. Tak, jeśli pacjent ma nudności.
 7. W nauczaniu należy łączyć obserwację oczopląsu z wynikami prób koordynacyjnych, równowagi statycznej i dynamicznej.
 8. Materiał należy aktualizować wraz ze zmianami wytycznych i lokalnych ścieżek udarowych.
 9. Rzetelne opisanie ograniczeń testu jest częścią prawidłowego badania i przejawem odpowiedzialności zawodowej.
+
+
+## 22. 🧭 Warsztat praktyczny: opis faz oczopląsu na fikcyjnym przebiegu czasowym
+
+### 22.1. Cele i organizacja zajęć
+
+Po zakończeniu tej części słuchacz powinien samodzielnie przedstawić opis wykresu położenia umownego punktu w funkcji czasu, oznaczyć kierunki zmiany położenia i porównać prędkości dwóch odcinków. Powinien umieć oddzielić to, co widać w danych, od tego, czego dane nie pozwalają ustalić. Szczególnie ważne jest ustalenie konwencji znaków przed nazywaniem strony. Słuchacz ma również rozpoznać, kiedy przerwa w rejestracji uniemożliwia porównanie przebiegów, i podać jasny powód odmowy przypisania kierunku anatomicznego. Celem nie jest samodzielne rozpoznawanie przyczyn zawrotów głowy.
+
+Przeznacz 45–60 minut na pracę z kartką w kratkę, ołówkiem, linijką i kalkulatorem. Zajęcia można przeprowadzić zdalnie: prowadzący udostępnia wyłącznie poniższe fikcyjne tabele. Praca w parach polega na naprzemiennym opisywaniu wykresu i sprawdzaniu jego opisu, nie na badaniu partnera. Nie nagrywamy oczu uczestników, nie prowokujemy oczopląsu, nie wykonujemy prób położeniowych ani testów ruchami głowy i nie próbujemy odtwarzać procedur oglądanych w filmach. Liczby są umownymi jednostkami modelu papierowego; nie są pomiarami oka, stopniami kątowymi, normami klinicznymi ani progami alarmowymi.
+
+### 22.2. 📚 Teoria: co rozpoznajemy w zapisie, a nie u pacjenta?
+
+W klasyfikacji Bárány Society określenie oczopląsu obejmuje oscylacje ruchów oczu, w których występuje przynajmniej jedna faza wolna. W przypadku oczopląsu skokowego (jerk nystagmus) powolniejszemu przemieszczeniu towarzyszy faza szybka. W konwencjonalnym opisie klinicznym kierunek oczopląsu skokowego nazywa się według fazy szybkiej, a nie według kierunku powolnego dryfu. W przebiegach wahadłowych nie zawsze można wydzielić charakterystyczną fazę szybką odpowiadającą takiemu opisu. Sama oscylacja nie wystarcza do przypisania jej do wszystkich tych kategorii: ruchy sakkadowe bez fazy wolnej stanowią odrębną grupę zjawisk, którą ocenia specjalista.
+
+Dla celów dydaktycznych wyobraźmy sobie punkt poruszający się po poziomej osi. Położenie dodatnie i ujemne to strony względem umownego początku osi. Jeżeli położenie zwiększa się, punkt przesuwa się zgodnie ze zwrotem dodatnim osi. Ta informacja nie mówi jeszcze, gdzie znajduje się anatomiczna prawa strona osoby. Oś ekranu może być zorientowana odwrotnie od osi urządzenia, a film może być odbity lustrzanie. Dla pionowego przebiegu analogicznie należy ustalić, czy współrzędna rośnie w górę, czy w dół ekranu. Nie wolno zgadywać konwencji wyłącznie na podstawie intuicyjnego wyglądu obrazu.
+
+Warto odróżnić cztery informacje: położenie w konkretnym momencie, przemieszczenie pomiędzy dwoma momentami, czas trwania tego przemieszczenia i jego średnią prędkość. Średnia prędkość jest ilorazem różnicy współrzędnych i różnicy czasu, a jej znak opisuje zwrot w przyjętym układzie. Dwa identyczne przemieszczenia zrealizowane w różnych czasach mają różne średnie prędkości. Z kolei dwa identyczne wyniki średnie mogą ukrywać różny przebieg między próbkami. Położenie końcowe nie zastępuje dynamiki ruchu.
+
+W modelu stosujemy zapis x w jednostkach umownych (j.u.), t w milisekundach, v w j.u./s. Konwersja czasu jest niezbędna: 100 ms = 0,1 s. Wykres ma przedstawiać rzeczywiste odstępy czasu pomiędzy kolejnymi punktami; przy nierównomiernym próbkowaniu nie wolno rozmieszczać wszystkich punktów w równych odstępach poziomych. Takie błędne skalowanie może sztucznie zrównywać nachylenie odcinków, co utrudnia rozpoznanie faz nawet w prostym modelu.
+
+### 22.3. ✏️ Przykład rozwiązany krok po kroku
+
+Prowadzący podaje kartę A z konwencją: w tym sztucznym modelu wzrost x oznacza przesunięcie w stronę umownie nazwaną R, spadek x w stronę L. Konwencja jest informacją dostarczoną wraz z danymi, nie wynikiem odczytanym z wykresu.
+
+| t [ms] | x [j.u.] |
+|---:|---:|
+| 0 | 3 |
+| 100 | 2 |
+| 200 | 1 |
+| 300 | 0 |
+| 320 | 3 |
+| 420 | 2 |
+| 520 | 1 |
+| 620 | 0 |
+| 640 | 3 |
+
+1. Narysuj osie: poziomą t od 0 do 650 ms, pionową x od 0 do 3 j.u. Ustal i zapisz skalę. Oznacz punkty kółkami, a potem połącz je odcinkami prostymi. Odcinki służą wizualizacji danych; nie dowodzą rzeczywistego toru pomiędzy pomiarami.
+2. Odcinek od 0 do 300 ms przedstawia spadek położenia z 3 do 0, czyli przemieszczenie −3 j.u. Czas wynosi 0,300 s, więc średnia prędkość wynosi −10 j.u./s. Zgodnie z kartą dodatni zwrot to R, więc tu zapisujemy zwrot L.
+3. Odcinek od 300 do 320 ms przedstawia wzrost z 0 do 3 j.u. Czas wynosi 0,020 s i średnia prędkość +150 j.u./s. Zwrot w modelu to R. Ujemny znak w pierwszym obliczeniu nie oznacza gorszego pomiaru, a dodatni w drugim nie oznacza lepszego. Znaki odnoszą się do osi.
+4. Porównaj moduły prędkości: 150 : 10 = 15. Dwa odcinki modelu różnią się piętnastokrotnie średnią szybkością przemieszczenia. Drugi cykl od 320 do 640 ms powtarza algebraicznie tę samą różnicę. Jest to cecha wyłącznie sztucznie zaprojektowanego przebiegu, nie kryterium kliniczne.
+5. Zapisz opis: „Dwa powtarzalne cykle z wolniejszą zmianą w kierunku L i szybszym powrotem w kierunku R w zadanym układzie. Model ilustruje zasadę opisu kierunku fazy szybkiej”. Nie pisz: „pacjent ma oczopląs prawostronny”. Pacjenta w tym zadaniu nie ma, a wartości nie zostały zebrane w badaniu.
+
+Prowadzący może poprosić o drugi rysunek przedstawiający x' = −x. Na nowym wykresie zwroty liczb zmienią się: wartości 3, 2, 1, 0 stają się −3, −2, −1, 0. Narastanie x' w okresie wolniejszym reprezentuje ten sam ruch modelowego punktu. Jeżeli wiemy, że odwrócono oś, jesteśmy w stanie prawidłowo zachować opis w oryginalnym układzie R/L. Jeżeli dostajemy tylko odwrócony zapis bez metadanych, możemy powiedzieć jedynie, że szybsza zmiana jest ujemna w układzie współrzędnych tego zapisu. Nie przypisujemy jej do anatomicznej strony. To ćwiczenie pokazuje, dlaczego kompletność opisu orientacji ma znaczenie także w dokumentowaniu pomiarów, a nie tylko w prezentacji graficznej.
+
+### 22.4. 🗺️ Diagram decyzyjny opisu modelu
+
+```mermaid
+flowchart TD
+    A["Fikcyjne dane: czas i położenie"] --> B{"Znana oś i jednostki?"}
+    B -->|Tak| C{"Ciągły zapis i porównywalny czas?"}
+    B -->|Nie| X["Ustal metadane; kierunek strony nieokreślony"]
+    C -->|Tak| D{"Można rozróżnić fazy?"}
+    C -->|Nie| Y["Zaznacz braki; nie interpoluj faz"]
+    D -->|Tak| Z["Opisz zwrot, czas i średnią prędkość"]
+    D -->|Nie| W["Opis ruchu bez przypisywania rodzaju faz"]
+    X --> K["Zapisz ograniczenia"]
+    Y --> K
+    Z --> K
+    W --> K
+    K --> L["Brak wniosku diagnostycznego z modelu"]
+```
+
+Alternatywa tekstowa: najpierw sprawdza się, czy znana jest orientacja i jednostki. Następnie ocenia się ciągłość i porównywalność czasu. Dopiero gdy dane pozwalają rozróżnić fazy, można opisać ich czasy, zwroty i średnie prędkości. Każda ścieżka kończy się zapisaniem ograniczeń. Diagram dotyczy ćwiczenia z fikcyjnymi zapisami, nie jest algorytmem kwalifikacji klinicznej.
+
+### 22.5. 📝 Praca samodzielna: cztery karty problemowe
+
+**Karta B – orientacja ekranu.** W zapisie otrzymano współrzędne 2, 1, 0, 2 dla chwil 0, 100, 200, 220 ms. Autor pliku nie zapisał, w jaki sposób zorientowano oś. Oblicz średnią prędkość od 0 do 200 ms i od 200 do 220 ms. Następnie zdecyduj, czy wolno nazwać szybszy zwrot jako anatomicznie prawostronny. Napisz jedną rzecz, którą trzeba wiedzieć, aby przeliczyć stronę.
+
+**Karta C – brak danych.** W prostym rejestrze oznaczono położenie: 0 ms → 3; 100 ms → 2; 200 ms → 1; od 300 do 600 ms brak danych; 700 ms → 3. Student proponuje narysować prostą pomiędzy ostatnim znanym punktem przed przerwą a pierwszym punktem po niej i wnioskować, że cały odcinek jest fazą szybką. Oceń propozycję. Rozróżnij stwierdzenie „brak próbki” i stwierdzenie „współrzędna wynosi zero”. Podaj wynik możliwy do obliczenia bez rekonstruowania brakujących punktów i sformułuj ograniczenie.
+
+**Karta D – dwa kanały.** W kanale A przy t=0 ms położenie wynosi 1, a przy t=100 ms wynosi 2. W kanale B przy t=0 ms widnieje 1, a przy t=100 ms widnieje 2. Opis rejestratora wskazuje, że zegar B uruchomiono około 150 ms później niż zegar A, nie wiadomo natomiast jak dokładnie. Oba kanały posługują się lokalnymi czasami od startu. Czy identyczne wartości i lokalne czasy dowodzą, że zdarzenia występowały równocześnie? Zaproponuj warunek, bez którego porównanie czasowe byłoby nierzetelne. Czy przesunięcie zegara jest tym samym co odbicie osi?
+
+**Karta E – komunikacja w sytuacji alarmowej.** Fikcyjna osoba dorosła mówi: „Przed chwilą nagle zakręciło mi się w głowie i nie mogę wyraźnie mówić”. Słuchacz posiada jedynie przytoczone zdanie oraz papierowy model A. Napisz krótkie zdanie o tym, czego model nie dowodzi, oraz pierwszą bezpieczną reakcję. Nie podawaj samodzielnych czynności diagnostycznych ani domowych prób. Zadanie sprawdza rozumienie granic kompetencji, nie rozpoznanie określonej choroby.
+
+### 22.6. ✅ Klucz odpowiedzi i wyjaśnienia
+
+**B.** W okresie 0–200 ms wynik wynosi −2/0,2 = −10 j.u./s. W okresie 200–220 ms jest to +2/0,02 = +100 j.u./s. Szybszy odcinek ma zwrot dodatni w zapisie. Nieznana orientacja uniemożliwia przypisanie anatomicznej strony. Potrzeba udokumentowanego znaczenia osi, w tym informacji o ewentualnym odbiciu obrazu. Poprawne obliczenia przy błędnej etykiecie stron nie stanowią pełnej odpowiedzi: obliczenia i mapowanie układu są dwiema odrębnymi umiejętnościami.
+
+**C.** W przedziale 0–200 ms średnia prędkość wynosi −10 j.u./s. Dwie wartości brzegowe przerwy nie mówią, jaki ruch nastąpił pomiędzy nimi. Można obliczyć wyłącznie różnicę położeń między znanymi końcami i czas między nimi, nie szybkość rzeczywistej fazy. Brak próbki nie ma wartości liczbowej. Wykres można przedstawić z pustym odcinkiem i opisem „brak danych; charakter ruchu w tym przedziale nieocenialny”. Nie należy opisywać tego jako braku fazy wolnej ani braku ruchu: te twierdzenia zakładałyby obserwację, której nie było.
+
+**D.** Wiersze są równoczasowe tylko względem lokalnych osi, które zaczęły pracę w różnych chwilach. Niezbędne jest powiązanie kanałów ze wspólnym zegarem albo wiarygodna synchronizacja na podstawie udokumentowanego zdarzenia odniesienia, z podaniem niepewności. Przesunięcie zegara zmienia przypisanie chwil, podczas gdy odbicie osi zmienia konwencję położenia. Nie należy korygować jednego poprzez drugie. Równość próbek nie stanowi dowodu współwystępowania ruchów.
+
+**E.** Model papierowy nie pozwala rozpoznać ani wykluczyć przyczyny objawów. Nagłe zawroty głowy z nową trudnością w mówieniu wymagają niezwłocznej pomocy medycznej; w Polsce należy wezwać pomoc pod numerem 112 lub 999 i postępować zgodnie z poleceniami dyspozytora. Nie czeka się na wykonanie prób, nie próbuje samodzielnie wykluczać udaru na podstawie kierunku oczopląsu, nie wykorzystuje się modelu do uspokajania osoby. Wytyczne NICE NG127 i SAEM GRACE-3 opisują ocenę kliniczną przez odpowiednio wyszkolony personel. Nie należy traktować HINTS jako zadania do ćwiczenia w domu czy na nieselekcjonowanych przypadkach. W polskich materiałach NFZ rozpoznanie objawów udaru połączono z koniecznością szybkiej reakcji.
+
+### 22.7. 🎓 Ocena ćwiczenia i informacja zwrotna
+
+Każda karta daje maksymalnie trzy punkty. Za kartę B przyznaje się po punkcie za oba poprawne wyniki łącznie, za określenie zwrotu w zapisie oraz za odmowę przypisania strony anatomicznej bez metadanych. Za C: punkt za poprawne obliczenie przed przerwą, za rozróżnienie braku próbki i zera oraz za ograniczenie wnioskowania o fazach. Za D: punkt za zakwestionowanie równoczesności, za zaproponowanie wspólnego odniesienia czasu oraz za rozróżnienie synchronizacji i odbicia osi. Za E: punkt za brak wniosku klinicznego z modelu, za pilną reakcję i za niewykonywanie samodzielnych testów. Wewnętrzny próg szkoleniowy wynosi 10 z 12 punktów, z wymaganiem pełnego wyniku w karcie E. Nie jest to kliniczny standard kwalifikacji ani certyfikat kompetencji. Osoba, która nie spełnia progu, poprawia konkretną kartę z komentarzem nauczyciela. Nie powtarza symulacji na żywej osobie.
+
+### 22.8. 🌍 Źródła i materiały do krytycznego porównania
+
+- Międzynarodowy konsensus Bárány Society (2019): [Classification of vestibular signs and examination techniques: Nystagmus and nystagmus-like movements](https://pmc.ncbi.nlm.nih.gov/articles/PMC9249296/). Źródło definicji i terminów dotyczących faz, a nie instrukcja samodzielnego badania.
+- Wielka Brytania, NICE: [NG127, zalecenia dla osób powyżej 16 lat](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16). Odnajdź część o nagłych zawrotach głowy i omów, dlaczego kompetencje oceniającego i kontekst kliniczny są istotne.
+- Stany Zjednoczone, Society for Academic Emergency Medicine: [GRACE-3](https://www.saem.org/publications/grace/grace-3). Porównaj warunki, w których specjalista wykorzystuje wyniki badania, z brakiem takich warunków w ćwiczeniu papierowym.
+- Polska, Akademia NFZ: [Rozpoznaj udar mózgu](https://akademia.nfz.gov.pl/artykuly/rozpoznaj-udar-mozgu/). Materiał edukacyjny z odnośnikiem do filmu dla społeczeństwa. Sprawdź sposób przekazania konieczności pilnej pomocy; nie przypisuj filmowi zdolności rozpoznawania przyczyn zawrotów.
+- Stany Zjednoczone, Johns Hopkins Medicine, YouTube: [Nystagmus | A Patient Guide](https://www.youtube.com/watch?v=9OfzJ6qeyrI). Publiczny materiał edukacyjny dla pacjentów w języku angielskim. Porównaj sposób objaśnienia samego zjawiska z językiem konsensusu specjalistycznego; nikogo nie badaj na podstawie filmu.
+- Chiny, komisja zdrowia miasta Pekin (chiński): [Informacja o ośrodku i technice rejestracji](https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202101/t20210104_2195852.html). Zwróć uwagę na odróżnienie specjalistycznej aparatury od nagrania z przypadkowej kamery. Materiał instytucjonalny, nie międzynarodowa wytyczna.
+- Słowacja, TV Doktor: [Vertigo](https://www.tvdoktor.sk/video/35-r42-vertigo/). Materiał popularnoedukacyjny w języku słowackim; warstwa informacyjna, nie algorytm postępowania. Na zajęciach porównuje się słownictwo i sposób komunikowania niepewności, nie odtwarza prób.
+
+Materiały regionalne i społecznościowe mają ułatwiać naukę krytycznego czytania. Ich popularność nie potwierdza dokładności twierdzeń. W przypadku rozbieżności pierwszeństwo mają konsensus, aktualne wytyczne i lokalne zasady postępowania klinicznego. Odnośniki sprawdzono 25 grudnia 2026 r. na poziomie dostępnych opisów stron; nie przeprowadzano weryfikacji każdej klatki filmowej ani nie kopiowano treści chronionych. Wykorzystano własne przykłady, tabelę i diagram. Materiał wymaga przeglądu merytorycznego prowadzącego przed wykorzystaniem w szkoleniu praktycznym.
+
