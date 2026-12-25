@@ -2624,7 +2624,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 46.8. Drugie czytanie
 - Plik: `46_08_drugie_czytanie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne (567 słów, 3 pracownie, 6 przypadków). Recenzja i Moodle otwarte.
+- [Materiał praktyczny](46_08_drugie_czytanie.md)
 
 #### 46.9. Aklamacja przed Ewangelią
 - Plik: `46_09_aklamacja_przed_ewangelia.md`
