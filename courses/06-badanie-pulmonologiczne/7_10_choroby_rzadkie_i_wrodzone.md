@@ -325,3 +325,126 @@ Rubryka: 12 pkt, po 3 za każde zadanie. Zadanie 1: po 1 za sumę/udział, dwa r
 10. Imperial College London, Centre for Paediatrics and Child Health, Wielka Brytania, wykład prof. Claire Hogg z 18.06.2020, [Primary Ciliary Dyskinesia: PaeCH Teaching for Trainees](https://www.youtube.com/watch?v=Ozd4XHLwcIw), angielski materiał edukacyjny o kontekście podejrzenia choroby. Jest starszy niż wspólne wytyczne z 2025 r. i nie zastępuje ich aktualnego tekstu.
 
 Sprawdzono adresy i opisy 25.12.2026. Nie odtworzono, nie pobrano i nie kopiowano materiału filmowego; linki pełnią funkcję odsyłaczy. Nie potwierdzono równie trafnych otwartych wykładów czeskich, słowackich, rosyjskojęzycznych lub chińskich dotyczących dokładnie zakresu omawianej aktualizacji, więc je pominięto.
+
+## 7.10.3. 📈 Limfangioleiomiomatoza (LAM): stan w chwili obserwacji a tempo zmiany w czasie
+
+### 1. Cel i granice zajęć
+
+Wcześniejsza pracownia raportów torbielowatych uczy odróżniania obrazu płuc od informacji pozapłucnych i etiologii. Rozszerzenie dotyczy innego zagadnienia: krytycznego odczytu wielu wyników pochodzących z różnych terminów. Po ćwiczeniu uczestnik potrafi odróżnić wartość wyjściową, zmianę bezwzględną, tempo zmiany, zmienność poszczególnych odcinków obserwacji oraz średni wynik dla grupy. Potrafi wyjaśnić, dlaczego polepszenie jednego odczytu nie przesądza o przyszłym przebiegu, i dlaczego dwie osoby opisane w badaniu podłużnym nie muszą mieć takich samych trajektorii mimo podobnego wyniku początkowego.
+
+🛡️ **Bezpieczeństwo:** wszystkie przykłady to papierowe karty z punktami abstrakcyjnego wskaźnika. Nie bada się czynności płuc, nie wykonuje prób wysiłkowych, nie używa urządzeń i nie analizuje danych prawdziwych osób. Obliczenia nie są progami choroby, kryteriami progresji ani wskazaniami do leczenia. Decyzje kliniczne należą do zespołu specjalistycznego. Nagłe ciężkie zaburzenia oddychania lub ból w klatce piersiowej z nagłym pogorszeniem wymagają właściwej pilnej pomocy, a nie obliczania trendu; w Polsce w stanie zagrożenia życia należy korzystać z 112 lub 999.
+
+### 2. Kontekst biologiczny: różnica między obrazem a funkcjonowaniem
+
+LAM należy do rzadkich chorób mogących obejmować płuca i inne obszary organizmu. W płucach charakterystyczne są zmiany torbielowate, ale samo stwierdzenie torbieli nie ustala przyczyny. Rozpoznanie jest zadaniem specjalistycznym i wymaga uwzględnienia źródeł informacji omawianych wcześniej. W zależności od obrazu klinicznego i celu opieki mogą być oceniane różne aspekty funkcjonowania oddechowego, objawy i informacje związane z innymi narządami. Nie wszystkie te aspekty zmieniają się równocześnie ani proporcjonalnie.
+
+Wytyczne ATS/JRS dotyczące LAM odwołują się m.in. do oceny czynności płuc i jej zmian w czasie, w kontekście indywidualnej oceny i dowodów. Prace podłużne z rejestru NHLBI oraz późniejsza publikacja w ERJ Open Research z 2024 r. przedstawiają analizę trajektorii czynności płuc u grup osób z LAM. W tym drugim badaniu porównywano m.in. postać sporadyczną i związaną ze stwardnieniem guzowatym. Nie przenosimy liczb z tych prac do zadania. To, że badacze oszacowali tempo zmian w kohorcie, nie oznacza, że podane przez nich średnie stanowią prognozę dla konkretnej osoby. Wynik kohortowy jest zależny od badanej populacji, warunków obserwacji, sposobu analizy i dostępności pomiarów.
+
+Rozróżniamy trzy typy pytań. „Jaki jest stan teraz?” odnosi się do wartości na określony moment. „Jak zmienił się stan?” odnosi się do różnicy dwóch ustalonych obserwacji. „Jak szybko się zmieniał?” uwzględnia odstęp czasu. Odpowiedź na czwarte pytanie, „co będzie później?”, wymaga danych i dodatkowych założeń prognostycznych. Nie wynika z automatycznej ekstrapolacji ostatniej różnicy.
+
+### 3. Wartość, różnica i odcinek czasu
+
+Zdefiniujmy umowny wskaźnik X opisujący liczbę punktów umieszczonych na fikcyjnej karcie archiwum. Jeden krok czasu jest jednostką organizacyjnej osi, nie dniem ani miesiącem w medycynie. Dodatnia zmiana oznacza wzrost X, ujemna spadek X. Nie nadajemy temu kierunkowi znaczenia zdrowotnego.
+
+| Pojęcie | Definicja modelowa | Jednostka |
+|---|---|---|
+| Stan | Wartość X w wybranym punkcie | punkty |
+| Zmiana | X na końcu minus X na początku | punkty |
+| Długość odcinka | Czas końcowy minus czas początkowy | kroki |
+| Tempo odcinka | Zmiana podzielona przez długość odcinka | punkty na krok |
+| Trajektoria | Pełna sekwencja obserwacji z terminami i statusami | tabela, nie jedna liczba |
+
+W dwóch kartach może wystąpić taka sama zmiana bezwzględna, ale odmienny czas potrzebny do jej zaobserwowania. W jednej karcie różne odcinki mogą mieć przeciwny znak, a wypadkowa zmiana może być bliska zeru. Nie oznacza to, że wskaźnik nigdy nie odchylał się od wartości początkowej. Długość odcinka musi być dodatnia; dwa odczyty z tego samego momentu mogą służyć do sprawdzania różnicy zapisów, ale nie pozwalają wyliczyć tempa poprzez dzielenie przez zero.
+
+### 4. Rozwiązany przykład: dwie trajektorie tej samej zmiany
+
+| Krok czasu | Karta A | Karta B |
+|---:|---:|---:|
+| 0 | 30 | 30 |
+| 1 | 27 | 29 |
+| 4 | 26 | 28 |
+| 6 | 24 | 24 |
+
+Obie zaczynają się od 30, obie kończą na 24 i w obu zmiana netto wynosi minus 6 punktów w sześciu krokach, a więc tempo całego okresu jest minus 1 punkt na krok. Jednak A i B zmieniają się w różny sposób. A na pierwszym odcinku zmniejszyła X o 3 punkty w jednym kroku. B zmniejszyła X o 1 punkt w tym samym czasie. Na ostatnim odcinku A zmniejszyła się o 2 punkty w dwóch krokach, B o 4 punkty w dwóch krokach.
+
+| Odcinek | Tempo A | Tempo B |
+|---|---:|---:|
+| 0–1 | minus 3 | minus 1 |
+| 1–4 | minus 1/3 | minus 1/3 |
+| 4–6 | minus 1 | minus 2 |
+
+W szczególności nie obliczamy tempa całkowitego przez bezrefleksyjne uśrednienie trzech temp odcinkowych. Odcinki mają długości 1, 3 i 2. Średnia arytmetyczna temp A to około minus 1,44, nie minus 1. Średnia arytmetyczna temp B to około minus 1,11, a nie minus 1. Aby odtworzyć średnie tempo całego okresu, trzeba zważyć tempo każdego odcinka jego długością. Dla A otrzymujemy sumę minus 3 razy 1, minus 1/3 razy 3 i minus 1 razy 2; łączna zmiana to minus 6, po podzieleniu przez 6 otrzymujemy minus 1. Dla B analogicznie.
+
+To rozwiązanie nie wymaga przyjmowania, że wskaźnik X zmieniał się jednostajnie pomiędzy zapisami. Obliczenia dotyczą różnicy widocznej między dwoma punktami. W miejscach pośrednich mogło następować odwrócenie kierunku, którego archiwum nie zarejestrowało. Jeżeli chcemy opisać faktyczny przebieg wewnątrz odcinków, potrzebujemy dodatkowych obserwacji. Linia rysowana między punktami jest więc reprezentacją wykresu, a nie dowodem, że każdy pośredni stan dokładnie odpowiadał linii.
+
+W badaniach podłużnych stosuje się rozmaite modele statystyczne pozwalające uwzględniać powtarzane obserwacje, nierówne odstępy i różnice pomiędzy uczestnikami. Nasze wyliczenie dwóch punktów nie jest takim modelem, nie odtwarza metody rejestru NHLBI ani wyniku badania ERJ. Uczy tylko znaczenia mianownika i ograniczeń wnioskowania.
+
+### 5. Co się zmienia, gdy brakuje jednego odczytu?
+
+| Krok czasu | Karta C | Karta D |
+|---:|---:|---:|
+| 0 | 35 | 35 |
+| 2 | brak wiarygodnego zapisu | 29 |
+| 4 | 31 | 31 |
+
+Obie karty mają zmianę minus 4 w czterech krokach, czyli minus 1 na krok. Dla D pierwszy odcinek to minus 3 na krok, drugi plus 1 na krok. Dla C tych dwóch temp nie znamy. Nie wolno podstawiać zera jako wyniku z kroku 2. Nie wolno też automatycznie przypisywać średniej arytmetycznej 33 jako faktycznej wartości z kroku 2. Liczba 33 może być rezultatem jawnie nazwanej interpolacji liniowej, ale jest obliczoną hipotezą modelową, nie wynikiem pomiaru. W dokumentacji obu typów informacji nie zapisujemy jako zamiennych.
+
+W innym wariancie archiwum posiada kilka wpisów w kroku 2, lecz jeden oznaczono jako korektę. Wtedy nie traktujemy dwóch wpisów jako dwóch niezależnych momentów obserwacji. Sprawdzamy identyfikator, wersję, powód korekty i definicję X. Jeżeli zmieniono sposób przydzielania punktów między początkiem a końcem, różnica liczb może mieć odmienny sens. Matematyka nie skompensuje braku porównywalności. W prawdziwych raportach czynnościowych podobnie istotne są informacje o warunkach, jakości i porównywalności wyników, ale o ich klinicznym znaczeniu rozstrzyga specjalista.
+
+~~~mermaid
+flowchart TD
+ A["Zidentyfikuj tę samą kartę i definicję X"] --> B["Sprawdź terminy i wersje"]
+ B --> C{"Czy dwa porównywane wyniki są dostępne?"}
+ C -->|Nie| D["Oznacz brak bez podstawiania zera"]
+ C -->|Tak| E{"Czy odstęp jest dodatni?"}
+ E -->|Nie| F["Nie obliczaj tempa"]
+ E -->|Tak| G["Oblicz zmianę i tempo odcinka"]
+ G --> H["Porównaj odcinki z całym okresem"]
+ H --> I["Nie myl odczytu ze stanem przyszłym"]
+~~~
+
+Alternatywa tekstowa: sprawdzamy tożsamość, definicję i wersję karty; potwierdzamy daty oraz dostępność dwóch wyników. Brak lub zerowy odstęp uniemożliwia obliczenie tempa dla odcinka. Przy porównywalnych zapisach obliczamy zmianę i tempo, wyraźnie rozdzielając przeszłą obserwację od przyszłej prognozy.
+
+### 6. ✍️ Ćwiczenia
+
+A. Karta E ma punkty 42 w kroku 0, 40 w kroku 1, 37 w kroku 4 i 36 w kroku 6. Karta F ma 42, 42, 38 i 36 w tych samych terminach. Oblicz zmianę całkowitą, tempo całego okresu oraz trzy tempa odcinkowe obu kart. Zaznacz różnicę w pierwszym odcinku.
+
+B. Karta G ma 20 w kroku 0, brak wpisu w kroku 1 i 17 w kroku 3. Co można policzyć? Jaką wartość w kroku 1 przewiduje interpolacja liniowa, i czy jest to obserwacja? Wyjaśnij różnicę między brakiem wyniku a wynikiem zero.
+
+C. W grupie trzech fikcyjnych kart tempa obliczone w identycznych jednostkach wynoszą minus 3, 0 i plus 3. Oblicz średnią i zakres wartości. Czy średnia zero dowodzi, że wszystkie trzy karty są niezmienne? Czy mówi, jaki będzie wynik nowej karty?
+
+D. Redaktor pokazuje tylko ostatni wynik, mówiąc, że dwie karty ze stanu 24 mają „identyczny przebieg”. Popraw tę notatkę, korzystając z przykładów A i B. Podaj dwa dalsze warunki potrzebne do uczciwego porównania raportów i zaznacz, że prognoza wymaga dodatkowego uzasadnienia.
+
+### 7. ✅ Klucz i rubryka
+
+A: zmiana obu kart wynosi minus 6, tempo całego okresu minus 1. E ma tempa minus 2, minus 1 i minus 0,5. F ma tempa 0, minus 4/3 i minus 1. Pierwszy odcinek E jest inny niż F, mimo równych początków i końców. Waga odcinków jest różna; prosta średnia trzech temp nie odpowiada definicji całego okresu.
+
+B: zmiana całkowita minus 3, tempo minus 1. Model interpolacyjny przypisuje krokowi 1 wartość 19, lecz nie mamy obserwacji potwierdzającej tę liczbę. Odcinkowe tempo nie jest dostępne bez danych. Wstawienie zera zmieniłoby sztucznie kształt trajektorii.
+
+C: średnia zero, minimum minus 3, maksimum plus 3, rozstęp sześć. Stan niezmienny dotyczy tylko środkowej karty w tych obserwacjach. Nie przypisujemy średniej nowej karcie jako pewnego wyniku ani nie wyroku­jemy o jej przyszłości.
+
+D: poprawna notatka brzmi: obie karty mają 24 na końcu i identyczną zmianę netto; w pierwszym i ostatnim odcinku tempa różnią się. Potrzebne są zgodne terminy, jednostki, definicje i wersje raportów. Wnioski o przyszłości nie wynikają z pojedynczego odczytu lub z prostej ekstrapolacji.
+
+| Kryterium formacyjne | Punkty |
+|---|---:|
+| Zmiana netto E i F oraz tempo całego okresu | 0–2 |
+| Tempa lokalne i prawidłowe jednostki | 0–2 |
+| Brak danych oraz odróżnienie interpolacji | 0–2 |
+| Średnia grupy i rozstęp | 0–2 |
+| Komunikacja zakresu porównania | 0–2 |
+| Granice modelu i bezpieczeństwo | 0–2 |
+
+Maksymalnie 12 pkt. Błędy bezpieczeństwa wymagają poprawy niezależnie od punktacji. Nie jest to bank egzaminacyjny ani kwalifikacja kliniczna, tylko formacyjna samoocena.
+
+### 8. 🌍 Źródła i słownik
+
+- **Trajektoria:** sekwencja punktów obserwacyjnych uporządkowanych w czasie. **Tempo:** zmiana odniesiona do czasu. **Interpolacja:** modelowe wyznaczenie wartości pomiędzy obserwacjami, nie wykonanie pomiaru. **Rozstęp:** różnica największej i najmniejszej wartości.
+- ATS/JRS, [Clinical Practice Guidelines: LAM Diagnosis and Management](https://pmc.ncbi.nlm.nih.gov/articles/pmid/27628078/), 2016, angielski: kontekst oceny specjalistycznej i dowodów.
+- NHLBI LAM Registry, [15-Year Prospective Longitudinal Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC6635733/), 2019, USA: badanie pierwotne trajektorii i czynników prognostycznych.
+- ERJ Open Research, [Clinical, tomographic and functional comparison of sporadic and TSC-associated LAM](https://publications.ersnet.org/content/erjor/10/2/00759-2023), 2024, angielski: różnice w obserwacjach podłużnych pomiędzy grupami.
+- Polska, [Choroby Rzadkie – Limfangioleiomiomatoza](https://chorobyrzadkie.gov.pl/pl/choroby-rzadkie/538), portal urzędowy: informacja pojęciowa.
+- Instytut Gruźlicy i Chorób Płuc, [Działalność Ośrodka Eksperckiego Chorób Rzadkich](https://www.igichp.edu.pl/nasze_specjalizacje/rzadkie-choroby-pluc-europejski-osrodek-referencyjny/dzialalnosc-osrodka-eksperckiego-chorob-rzadkich/), Polska: kontekst organizacji specjalistycznej opieki.
+- The LAM Foundation, [Deep breath… Understanding Your Pulmonary Function Tests](https://www.youtube.com/watch?v=DTh2GBwh_dE), USA, angielski, 2023: edukacyjne omówienie parametrów czynnościowych przez lekarza; metadane zweryfikowano, materiału nie odtwarzano ani nie kopiowano.
+- American Thoracic Society, [Research and Clinical Advances in LAM](https://site.thoracic.org/assemblies/to/journal-club/research-and-clinical-advances-in-lymphangioleiomyomatosis-lam-a-rare-neoplastic-disease-of-women), USA, angielski, webinar: materiał towarzystwa o pracach badawczych.
+
+Źródła sprawdzono 25 grudnia 2026 r. Wideo są odsyłaczami, nie zastępują pierwotnych źródeł naukowych. Nie potwierdzono licencji na ich reprodukcję i nie dodano niesprawdzonych materiałów z pozostałych regionów. Wymagana recenzja kliniczna i dydaktyczna przed użyciem kursu.
