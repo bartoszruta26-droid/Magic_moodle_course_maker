@@ -5358,7 +5358,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.7. Plan bezpieczeństwa rodziny
 - Plik: `93_07_plan_bezpieczenstwa_rodziny.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](93_07_plan_bezpieczenstwa_rodziny.md)
 
 #### 93.8. Przygotowanie celebracji
 - Plik: `93_08_przygotowanie_celebracji.md`
