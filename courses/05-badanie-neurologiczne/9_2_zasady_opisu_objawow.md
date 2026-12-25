@@ -601,6 +601,101 @@ Przykład niepełny: „Ból 8”.
 
 Przykład lepszy: „Ból głowy NRS 8/10 w chwili badania, 5/10 po odpoczynku; pacjent nie był w stanie kontynuować pracy, zgłasza światłowstręt”.
 
+### 11.4.A. 🧩 Warsztat: chwila, największa wartość i średnia — ten sam numer, inne pytanie
+
+**Cel:** uczestnik potrafi odróżnić odpowiedź odnoszącą się do danego momentu od odpowiedzi dotyczącej najwyższej wartości, typowej wartości lub średniej w określonym okresie. Rozpoznaje zmianę instrukcji narzędzia, nie uzupełnia niewiadomych na podstawie innego pytania oraz potrafi sporządzić jednoznaczny opis kontekstu liczby. Czas: około 80 minut. Materiały: fikcyjne karty przeglądu dokumentów w szkolnej bibliotece, ołówek i kalkulator. Wszystkie liczby odnoszą się do umownych obiektów na papierze. Nie odtwarzamy objawów neurologicznych, nie badamy ludzi, nie używamy osobistych historii choroby, nie modyfikujemy zwalidowanych skal ani nie ustalamy punktacji rzeczywistych objawów.
+
+#### A. Dlaczego zakres pytania jest częścią wyniku?
+
+W opisie neurologicznym liczba może pochodzić z relacji osoby, obserwacji innego człowieka, wyniku badania albo obliczenia. To cztery różne źródła informacji. Jeśli dwie odpowiedzi mają tę samą wartość liczbową, nie oznacza to jeszcze, że mierzą ten sam konstrukt, czyli interesującą nas właściwość. W szczególności nie wystarczy wiedzieć, czy formularz zawiera skalę od pewnej liczby do innej liczby. Trzeba ustalić brzmienie i cel pytania, zakres czasu, sposób oceny odpowiedzi, źródło oraz to, czy odpowiedź została przyjęta zgodnie z instrukcją narzędzia.
+
+Pojęcie *patient-reported outcome* (PRO) oznacza wynik pochodzący bezpośrednio z relacji osoby o jej stanie zdrowia, bez modyfikowania tej relacji przez interpretację innej osoby. Z kolei obserwator może opisywać obserwowalne zachowania lub zdarzenia, ale jego relacja nie staje się automatycznie własnym doświadczeniem osoby opisywanej. FDA omawia te różnice w materiałach dotyczących oceny wyników klinicznych [A–C]. W konsensusie COSMIN dotyczącym trafności treści narzędzi samoopisowych zdefiniowano m.in. wymagania wobec okresu pamiętanych doświadczeń, adekwatności odpowiedzi i zrozumiałości pytań [D].
+
+Sprowadzenie tych zasad do jednego zdania „wynik osiem” prowadzi do utraty części znaczącej informacji. Przykładowo pytanie o to, co odczuwa się w tej chwili, inne pytanie o najbardziej nasilone doświadczenie w ostatnim okresie i pytanie o częstość występowania stanowią odrębne zadania poznawcze. Nie wymuszamy odpowiedzi liczbowej, gdy dana osoba potrzebuje innego sposobu porozumiewania się. W takiej sytuacji zachowuje się jej treść i informację o ograniczeniu, zamiast przepisywać dowolną liczbę.
+
+W tym ćwiczeniu nie wykorzystujemy rzeczywistych skal klinicznych ani nie kopiujemy chronionych kwestionariuszy. Wzory pytań dotyczą wyłącznie liczby nieopracowanych kopert i tworzą prosty model matematyczny. Pozwala on uchwycić różnicę między zakresem okresu i funkcją podsumowania bez udawania, że odtworzono czyjeś odczucia.
+
+#### B. Trzy karty, jedna liczba końcowa
+
+Fikcyjna biblioteka sprawdza liczbę nieopracowanych kopert na wybranym biurku w czterech ustalonych punktach swojego dnia pracy. Karty A, B i C opisują różne umowne biurka. Nie są wynikami badania. Wszystkie punkty odczytu są w modelu jednakowo ważne, lecz nie zakładamy, że opisują cały czas pomiędzy nimi.
+
+| Karta | Punkt 1 | Punkt 2 | Punkt 3 | Punkt 4 (ostatni) |
+|---|---:|---:|---:|---:|
+| A | 2 | 4 | 8 | 4 |
+| B | 4 | 4 | 4 | 4 |
+| C | 1 | 3 | 4 | 8 |
+
+Ostatni odczyt A i B jest ten sam: 4. Jednak największa zaobserwowana liczba kopert dla A wynosi 8, dla B 4. Średnia czterech obserwacji A wynosi (2+4+8+4)/4 = 4,5, a B = 4. Dlatego równość jednego punktu na końcu nie implikuje równości maksimum ani średniej z całego zbioru punktów.
+
+Karty A i C mają tę samą największą zaobserwowaną wartość 8, ale inne ostatnie odczyty: 4 i 8. Ich średnie czterech punktów również nie są identyczne: C = (1+3+4+8)/4 = 4. Zatem karta C ma taką samą średnią punktów jak B, choć ich rozkład jest odmienny. Jeżeli autor opisuje tylko maksimum, utraci informację o rozkładzie; jeżeli opisuje tylko średnią, nie ustali dokładnych poprzednich wartości.
+
+Warto zauważyć znaczenie słowa „zaobserwowany”. Największa wartość spośród czterech odczytów nie musi być największą wartością w całym dniu, ponieważ między odczytami mogły zachodzić zmiany. Średnia z czterech punktów jest średnią obserwacji, a nie automatycznie średnią ważoną czasem całego dnia. Dla tej drugiej potrzebowalibyśmy innej informacji o wartościach w kolejnych odcinkach. Odpowiedź na pytanie o maksymalną obserwację nie rozstrzyga też, ile razy wartość występowała między obserwacjami.
+
+W opisie rzeczywistych relacji dotyczących zdrowia nie możemy interpretować samooceny jako dokładnej rejestracji wszystkich chwil. Jeżeli odpowiedź uzyskano na pytanie o najgorsze doświadczenie z pewnego okresu, zapisujemy tę podstawę. Nie zamieniamy następnie odpowiedzi na pomiar bieżącego stanu. Jeżeli instrukcja narzędzia stanowi inaczej, zachowujemy jej zakres zgodnie z odpowiednią kompetencją.
+
+#### C. Co oznacza zmiana instrukcji w czasie?
+
+Fikcyjna pracownia redaguje dwie wersje jednego formularza. Wersja P pyta: „Ile kopert jest na biurku w ostatnim punkcie kontroli?”. Wersja Q pyta: „Jaka była największa liczba kopert w czterech punktach kontroli?”. Osoba wprowadzająca dane korzystała z tego samego katalogu A. Wersja P dała 4, Q dała 8. Zespół publikuje wykres sugerujący, że liczba kopert wzrosła o cztery między formularzami. To błędne, jeśli oba wpisy dotyczą tego samego zestawu obserwacji, a zmieniono jedynie pytanie.
+
+Należy rozdzielić dwa rodzaje zmian: zmianę tego, co odnotowano, oraz zmianę sposobu opisywania danych. Nie wolno ich utożsamiać. Formalnie można obliczyć różnicę 8 − 4 = 4, ale ta różnica dotyczy wielkości zdefiniowanych odmiennie. Rachunek nie uzasadnia wniosku o zmianie stanu w czasie. Aby porównywać dwa pomiary, trzeba ustalić, czy mają wspólną podstawę i instrukcję.
+
+Nawet identyczny zakres liczbowy nie gwarantuje porównywalności: odwrócenie znaczenia wyższej wartości, inny okres pamiętanych doświadczeń, zmiana treści pytania lub zakresu kategorii odpowiedzi mogą zmienić znaczenie wyniku. W praktyce klinicznej autoryzowane wersje narzędzi powinny być używane zgodnie z właściwą instrukcją. Zmiany brzmienia, tłumaczenia, sposobu podania pytań i punktowania wymagają odpowiedniej oceny, a nie samodzielnej modyfikacji przez kursanta.
+
+#### D. 🗂️ Brak wartości nie jest odpowiedzią o częstości
+
+Na czterech papierowych kartach kontrolnych wpisano wartości 2, brak, 6, 4. Największa z zaobserwowanych wartości wynosi 6; nie wiemy, czy niewypełnione pole miało wartość większą. Średnia znanych punktów wynosi (2+6+4)/3 = 4. Natomiast średnia wszystkich czterech punktów nie jest ustalona.
+
+Jeśli nauczyciel wprowadził w modelu jawną regułę, że każda liczba jest całkowita i należy do przedziału 0–10, możemy określić logiczne skrajności średniej czterech punktów: (12+0)/4 = 3 oraz (12+10)/4 = 5,5. Nie możemy podać żadnej z nich jako rzeczywistej wartości. Nie jest to przedział ufności ani opis rozkładu prawdopodobieństwa. W ćwiczeniu granice wynikają wyłącznie z reguły nauczyciela. Bez określonej reguły taka górna granica nie miałaby podstawy.
+
+Wpis „brak” nie oznacza zera, braku kopert ani niechęci do odpowiedzi. Jeśli znamy przyczynę niewypełnienia, możemy ją odnotować, lecz nie wolno jej zgadywać. W rzeczywistej rozmowie niewypowiedzenie doświadczenia może wynikać z różnych okoliczności, m.in. zmęczenia, trudności komunikacyjnych, niemożności oceny lub świadomej odmowy. Każda z tych sytuacji powinna być traktowana z szacunkiem dla autonomii osoby, a brak odpowiedzi nie jest jej winą. W przypadku pilnego zagrożenia nie należy obciążać osoby dodatkowym formularzem po to, aby uzyskać komplet danych.
+
+#### E. 🗺️ Diagram redagowania wyniku
+
+~~~mermaid
+flowchart TD
+    A["Ustal źródło i dokładną treść pytania"] --> B["Sprawdź zakres czasu i wersję instrukcji"]
+    B --> C["Rozdziel bieżący punkt, maksimum i średnią"]
+    C --> D{"Czy dostępne są potrzebne obserwacje?"}
+    D -->|Tak| E["Zapisz wynik z właściwym zakresem"]
+    D -->|Nie| F["Zaznacz brak i opisz to, co jest znane"]
+    E --> G["Porównuj tylko odpowiednie miary"]
+    F --> G
+    G --> H["Nie rozszerzaj wniosku poza źródło"]
+~~~
+
+**Opis alternatywny:** sprawdź źródło odpowiedzi, dokładne pytanie, wersję instrukcji i okres czasu. Rozpoznaj rodzaj wielkości: bieżący punkt, najwyższy zaobserwowany wynik, średnią lub inną zdefiniowaną miarę. Zachowaj wszystkie braki i ograniczenia, a porównuj tylko odpowiednio określone wielkości. Diagram dotyczy czytania dokumentów, nie diagnozowania ani decyzji o leczeniu.
+
+W praktyce należy również respektować inną rolę oceny intensywności i ciężkości klinicznej, opisywaną we wcześniejszych częściach rozdziału. Niska liczba w danej skali nie oznacza automatycznie braku zagrożenia, a wysoka liczba nie określa samodzielnie przyczyny. W realnej sytuacji nagłego zagrożenia zdrowia lub życia potrzebna jest odpowiednia natychmiastowa pomoc, bez czekania na uzyskanie pełnego zestawu odpowiedzi. W Polsce można korzystać z numerów 112 i 999 [E]. Nie modyfikujemy samodzielnie zaleceń leczenia ani nie przeprowadzamy żadnych manewrów.
+
+#### F. ✍️ Praca własna
+
+1. Katalog D ma odczyty 3, 5, 1 i 3. Katalog E ma odczyty 2, 2, 5 i 3. Oblicz ostatnią wartość, największą zaobserwowaną wartość i średnią czterech odczytów osobno. Które wyniki są identyczne, a które inne? Czy znasz przebieg między odczytami?
+2. Katalog F ma odczyty 6, 1, 7 i 2. Formularz F1 pyta o ostatni odczyt, F2 o największą zaobserwowaną liczbę. Oblicz oba wyniki i wyjaśnij, czy różnica oznacza zmianę liczby kopert między napisaniem formularzy. Wskaż jedną sytuację, w której porównanie byłoby mylące z powodu różnego zakresu czasu.
+3. Katalog G: brak, 2, 3 i 7. Oblicz średnią znanych wartości i największy zaobserwowany odczyt. Przy jawnej regule gry, że nieznany wpis jest liczbą od 0 do 8, wyznacz granice możliwej średniej czterech wartości. Uzasadnij, dlaczego nie wolno wpisać średniej znanych obserwacji jako pełnego wyniku.
+4. Redaktor pokazuje tabelę z informacją „A: 4, B: 8”, bez opisu pytania, okresu, źródła i wersji formularza. Ogłasza pogorszenie o cztery jednostki. Napisz, jakie informacje należy odzyskać, aby ocenić porównywalność, i zaproponuj neutralne zdanie. Nie określaj nasilenia żadnego rzeczywistego objawu ani nie interpretuj jego przyczyny.
+
+#### G. ✅ Klucz odpowiedzi i rubryka
+
+1. D: ostatni 3, maksimum 5, średnia 12/4 = 3. E: ostatni 3, maksimum 5, średnia 12/4 = 3. Wszystkie trzy podsumowania są takie same, lecz układ pośrednich punktów jest odmienny. Nie znamy zmian między punktami.
+2. F1 = 2, F2 = 7. Różnica 5 odnosi się do różnych funkcji podsumowujących tych samych czterech odczytów. Nie dowodzi zmiany między formularzami. Przykład innej nieporównywalności: jedno pytanie obejmuje cztery ostatnie odczyty, drugie jedynie odczyt ostatni.
+3. Znane trzy wartości dają sumę 12, średnią 4, maksimum znanych wartości 7. Granice pełnej średniej to (12+0)/4 = 3 i (12+8)/4 = 5. Średnia 4 nie informuje, co kryje się w brakującym polu. Granice wynikają z założenia nauczyciela.
+4. Potrzeba dokładnego pytania, okresu odniesienia, źródła relacji, wersji i instrukcji formularza, znaczenia wartości, tożsamości porównywanych obiektów i warunków oraz informacji o brakach. Komunikat: „Podano 4 i 8, ale nie potwierdzono porównywalności miar i warunków. Różnica liczb nie uzasadnia stwierdzenia zmiany badanego zjawiska”.
+
+**Rubryka 12 pkt:** po 3 pkt za każde zadanie. Zadanie 1: po 1 za każdą kartę i interpretację. Zadanie 2: po 1 za oba wyniki, ograniczenie różnicy i przykład zakresu. Zadanie 3: po 1 za średnią i maksimum znanego podzbioru, granice oraz ograniczenie. Zadanie 4: po 1 za właściwe metadane pytania, kontekst źródła i neutralny komunikat. Próg formatywny 9/12 po poprawie istotnych błędów; nie jest to kwalifikacja zawodowa.
+
+#### H. 🌍 Źródła i słownik
+
+**Konstrukt**: właściwość, którą narzędzie ma mierzyć. **Okres odniesienia**: określony czas, którego dotyczy pytanie. **Maksimum zaobserwowane**: największa wartość w dostępnych obserwacjach, niekoniecznie najwyższa wartość między pomiarami. **Średnia punktów**: suma dostępnych wartości podzielona przez liczbę tych wartości.
+
+A. FDA, USA, 2009, [Patient-Reported Outcome Measures: Use in Medical Product Development to Support Labeling Claims](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/patient-reported-outcome-measures-use-medical-product-development-support-labeling-claims), angielska wytyczna regulacyjna; część dotycząca okresu odniesienia i opcji odpowiedzi, nie instrukcja kliniczna.
+B. FDA, [Patient-Focused Drug Development Glossary](https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary), angielski słownik instytucjonalny.
+C. FDA, [Clinical Outcome Assessments in Medical Device Decision Making](https://www.fda.gov/about-fda/division-patient-centered-development/clinical-outcome-assessments-coas-medical-device-decision-making), angielski opis typów pomiaru.
+D. Terwee i współautorzy, 2018, [COSMIN methodology for evaluating the content validity of patient-reported outcome measures: a Delphi study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5891557/), wielonarodowy konsensus metodologiczny, angielski tekst źródłowy.
+E. Pacjent.gov.pl, Polska, [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), polski materiał urzędowy o nagłym zagrożeniu.
+F. National Health Council, USA, 10.12.2018, [FDA’s Roadmap to Patient Focused Outcome Measurement in Clinical Trials](https://www.youtube.com/watch?v=4XBhpPVAVhI), angielski webinar edukacyjny o znaczeniu odpowiedniego wyboru miar. Nie jest aktualizacją wszystkich wytycznych ani poradnikiem leczenia.
+
+Sprawdzono adresy i opisy 25.12.2026. Nie potwierdzono odpowiednio precyzyjnych otwartych wykładów po czesku, słowacku, rosyjsku lub chińsku dla tematu tego warsztatu, więc pominięto je bez zastępowania przypadkowymi adresami. Nie pobierano i nie kopiowano materiałów wideo.
+
 ### 11.5. Powtarzalność pomiaru
 
 Porównanie w czasie jest wiarygodniejsze, gdy zachowano:
