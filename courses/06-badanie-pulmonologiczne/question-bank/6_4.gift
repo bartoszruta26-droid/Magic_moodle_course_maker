@@ -1,0 +1,71 @@
+::PULM_6_4_l::Ile zgłoszeń na 100 książek ma L? {
+=8#Szesnaście podzielone przez dwieście i pomnożone przez sto.
+~16#To liczba zgłoszeń.
+~5#To wskaźnik M.
+}
+
+::PULM_6_4_m::Ile zgłoszeń na 100 książek ma M? {
+=5#Dwadzieścia pięć na pięćset.
+~25#To liczba zgłoszeń.
+~8#To wskaźnik L i N.
+}
+
+::PULM_6_4_liczba::Która czytelnia ma największą liczbę zgłoszeń? {
+=M#Ma 25 zgłoszeń.
+~L#Ma 16 zgłoszeń.
+~N#Ma 20 zgłoszeń.
+}
+
+::PULM_6_4_rowne::Co wynika z równych wskaźników L i N? {
+=Udział na 100 książek jest taki sam#Liczby bezwzględne mogą się różnić.
+~Liczby zgłoszeń są identyczne#To odmienne mianowniki.
+~Znana jest przyczyna zgłoszeń#Tabela jej nie opisuje.
+}
+
+::PULM_6_4_punkt::Ile wynosi punktowa różnica Q? {
+=10#Oszacowanie 50 minus 40 zgłoszeń.
+~50#To cały szacunek.
+~40#To liczba zgłoszeń.
+}
+
+::PULM_6_4_granice::Jakie są granice modelowe różnicy Q? {
+=Od 5 do 15#Od granic szacunku odejmujemy 40.
+~Od 45 do 55#To granice oszacowania, nie różnicy.
+~Dokładnie 10#To tylko wartość punktowa.
+}
+
+::PULM_6_4_identyfikatory::Czy Q wskazuje konkretne brakujące książki? {
+=Nie#Różnica wartości zbiorczych nie dostarcza identyfikatorów.
+~Tak, dokładnie dziesięć#Brak informacji jednostkowej.
+~Tak, wszystkie czterdzieści#To liczba zgłoszeń.
+}
+
+::PULM_6_4_r1::Który cykl opisuje R1? {
+=Cykl 2#To okres odniesienia.
+~Cykl 4#To cykl publikacji.
+~Cykl 5#To czas wydania innych raportów.
+}
+
+::PULM_6_4_r2::Który dokument koryguje dane cyklu 2? {
+=R2#Korekta pierwszego wydania.
+~R3#Dotyczy cyklu 3.
+~Żaden#Opis wskazuje korektę R2.
+}
+
+::PULM_6_4_r3::Którego cyklu dotyczą dane R3? {
+=Cyklu 3#Okres danych nie jest datą publikacji.
+~Cyklu 5#To cykl wydania.
+~Cyklu 2#To okres R1 i R2.
+}
+
+::PULM_6_4_zakres::Co trzeba sprawdzić przed porównaniem R2 i R3? {
+=Zgodność zakresu, definicji i mianowników#R3 obejmuje inną liczbę czytelni.
+~Wyłącznie kolejność dokumentów#Numer nie opisuje porównywalności.
+~Wyłącznie największą liczebność#Nie wystarczy.
+}
+
+::PULM_6_4_bezpieczenstwo::Czy wartości modelu mogą służyć do oceny ryzyka gruźlicy konkretnej osoby? {
+=Nie#Wszystkie liczby dotyczą papierowego katalogu.
+~Tak, po zmianie mianownika#Model nie ma danych medycznych.
+~Tak, gdy raport jest nowszy#Data wydania nie zmienia celu modelu.
+}
