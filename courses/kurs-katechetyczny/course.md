@@ -5340,7 +5340,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 93.6. Analiza sytuacji konfliktowych
 - Plik: `93_06_analiza_sytuacji_konfliktowych.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](93_06_analiza_sytuacji_konfliktowych.md)
 
 #### 93.7. Plan bezpieczeństwa rodziny
 - Plik: `93_07_plan_bezpieczenstwa_rodziny.md`
