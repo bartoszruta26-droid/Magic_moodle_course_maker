@@ -714,6 +714,112 @@ W praktyce oznacza:
 - korzystanie z diagnostycznych poziomów referencyjnych;
 - uwzględnianie wieku i szczególnej wrażliwości dzieci oraz młodych dorosłych.
 
+#### 14.2.1. 🧭 Warsztat z raportu technicznego: CTDIvol, DLP, zdarzenia ekspozycji i poziomy referencyjne
+
+**Cel:** rozwinąć krótki punkt o ALARA przez naukę rozumienia informacji dozymetrycznych towarzyszących tomografii. Uczestnik odróżni indeks wyjściowy aparatu od iloczynu indeksu i zakresu, dane dotyczące pojedynczego zdarzenia ekspozycji od kopii lub dodatkowej rekonstrukcji, a diagnostyczny poziom referencyjny od Indywidualnej oceny ryzyka. Będzie potrafił poprawnie czytać jednostki w gotowej dokumentacji, zapewniając jawność zakresów i braków.
+
+**Granice i organizacja:** 60 minut analizy wyłącznie papierowych kart. Nie wykonujemy badań TK, nie używamy urządzeń rentgenowskich, nie modyfikujemy parametrów ekspozycji, nie dokonujemy oceny ryzyka w ciąży i nie przeliczamy wyników na dawkę narządową lub prawdopodobieństwo zachorowania. Wszystkie wartości wykorzystywane do rachunków dotyczą abstrakcyjnych żetonów „J” i odcinków „L”. Nie przedstawiają rzeczywistych wartości CTDIvol, DLP, dawek w mGy ani celów optymalizacji. Nie są parametrami do ustawienia urządzenia. Znajomość nazw i symboli z tego rozdziału nie nadaje uprawnień do pracy z promieniowaniem jonizującym.
+
+##### 📚 Dlaczego ta sama nazwa badania nie oznacza tej samej ekspozycji?
+
+Badania obrazowe wykonywane w endokrynologii mogą mieć różne pytania kliniczne i zakresy anatomiczne. Obrazowanie nadnerczy, szyi czy śródpiersia nie jest jedną uniwersalną procedurą. W obrębie jednej procedury mogą powstać także różne rekonstrukcje tych samych danych lub odrębne serie emisyjne rentgenowskie. Nazwy rekonstrukcji, obrazy zapisane w dokumentacji i liczba przygotowanych plików nie informują same z siebie, ile odrębnych ekspozycji miało miejsce.
+
+W tomografii indeks objętościowy CTDIvol opisuje wyjście promieniowania w odniesieniu do określonego fantomu referencyjnego. Fantom jest standaryzowanym modelem pomiarowym. CTDIvol podawany jest w mGy, lecz fakt, że stosuje się tę samą jednostkę co dla dawki pochłoniętej, nie oznacza, że indeks równa się dawce pochłoniętej przez konkretny narząd lub pacjenta. W dokumentacji ważna jest informacja o tym, do jakiej geometrii referencyjnej odniesiono indeks. Raport AAPM 204 wyjaśnia, że do porównywania CTDIvol i DLP trzeba znać podstawę fantomową. Nie należy traktować jednakowych liczb uzyskanych z odmiennych podstaw jako dowodu równoważnej ekspozycji.
+
+DLP (dose-length product) wyraża iloczyn CTDIvol i długości skanowania, a jednostką jest mGy·cm. W dokumentacji może opisywać pojedynczą serię lub obejmować większy zakres zdarzeń. Od indeksu CTDIvol różni go włączenie długości. Nie jest to samo co dawka skuteczna w mSv ani suma dawek poszczególnych narządów. Zmiana liczby wyrażonej w mGy·cm nie pozwala obliczyć proporcjonalnej zmiany ryzyka konkretnej osoby, ponieważ istotne są między innymi rozmieszczenie ekspozycji, anatomia, protokół i inne warunki.
+
+W literaturze występuje także SSDE (size-specific dose estimate), czyli oszacowanie dawki uwzględniające wielkość obiektu obrazowanego. Raporty AAPM 204, 220 oraz 293 opisują zakres i ograniczenia takich oszacowań. SSDE nie należy utożsamiać z dokładną dawką każdego narządu ani z indywidualnym prawdopodobieństwem niekorzystnych następstw. W tym kursie nie wyznaczamy stosowanych w tej metodzie współczynników i nie wykonujemy przeliczeń z rzeczywistych danych. Oddzielamy jedynie rodzaje informacji, tak aby czytelnik raportu nie obiecywał dokładności, której dokumentacja nie zawiera.
+
+##### 🔎 Jednostka i zakres opisują różne pytania
+
+| Pole raportu | Co oznacza na poziomie ogólnym | Typowa pułapka |
+|---|---|---|
+| CTDIvol (mGy) | Indeks wyjściowy aparatu w warunkach odniesienia | Utożsamianie z dawką pochłoniętą przez nadnercze |
+| DLP (mGy·cm) | Wskaźnik obejmujący indeks i długość | Utożsamianie mGy·cm z mSv |
+| SSDE | Oszacowanie uwzględniające rozmiar, o zdefiniowanym zakresie | Uznanie za bezpośrednio zmierzoną dawkę narządu |
+| Identyfikator zdarzenia | Informacja o pochodzeniu wpisu | Liczenie rekonstrukcji jako nowej ekspozycji |
+| Fantom referencyjny | Podstawa odniesienia dla indeksu | Porównanie różnych podstaw bez wyjaśnienia |
+
+Rozróżnienie jednostek jest podstawową umiejętnością komunikacji naukowej. Wskaźniki są użyteczne właśnie wtedy, gdy podajemy je z definicją i ograniczeniami. Nie stosujemy prostego przelicznika mGy·cm na mSv do indywidualnego raportu, nawet jeśli w publikacji znaleziono współczynnik obejmujący pewną część ciała. Zastosowanie takiego współczynnika wymaga kontekstu i specjalistycznej oceny. Nie zastępujemy wiedzy o rodzajach wielkości pamięciowym zapamiętywaniem liczb.
+
+##### ✏️ Model papierowych indeksów: stały indeks, zmienna długość
+
+W modelu A oznaczamy indeks każdej umownej ekspozycji literą I (J), zakres literą L (jednostki umownej długości L), ich iloczyn symbolem P (J·L). To analogia matematyczna, nie model dozymetryczny, a liczby nie mają żadnego związku z wartościami aparatów.
+
+| Karta | I [J] | Długość [L] | P [J·L] |
+|---|---:|---:|---:|
+| A1 | 4 | 5 | 20 |
+| A2 | 4 | 10 | 40 |
+| A3 | 8 | 5 | 40 |
+
+A1 i A2 mają ten sam indeks, lecz różnią się długością, dlatego w A2 iloczyn jest dwa razy większy. A2 i A3 mają ten sam iloczyn, lecz wynika on z innej kombinacji wielkości. Z jednakowego P nie można wywnioskować, że indeksy były jednakowe albo że dotyczyły tej samej części przestrzeni. Dwa różne opisy mogą dać identyczną liczbę końcową. Celem ćwiczenia jest rozpoznanie utraty informacji podczas sprowadzania dwóch wymiarów do jednego wskaźnika.
+
+Nie przenosimy tej analogii na pytanie o konieczność lub jakość obrazowania. Umowne zmniejszenie długości albo indeksu nie oznacza w praktyce automatycznej poprawy ani bezpieczniejszego badania. Zasada ALARA obejmuje zarówno racjonalne ograniczenie narażenia, jak i uzyskanie informacji potrzebnej do określonego celu klinicznego. Odpowiedzialny zespół podejmuje decyzje w kontekście uzasadnienia i jakości, nie na podstawie jednego uproszczonego rachunku.
+
+##### 🧮 Przykład rozwiązany: rekonstrukcje i unikatowe zdarzenia
+
+Fikcyjna dokumentacja B zawiera pięć wpisów ze wspólnym zakresem definicji, wszystkie iloczyny P są w J·L. W tej tabeli nie ma odczytów ekspozycji ludzi:
+
+| Wpis | Zdarzenie | Rodzaj | P |
+|---|---|---|---:|
+| B1 | E1 | Wpis zdarzenia | 24 |
+| B2 | E1 | Rekonstrukcja dodatkowa, powtórzenie P | 24 |
+| B3 | E2 | Wpis zdarzenia | 30 |
+| B4 | E2 | Kopia raportu | 30 |
+| B5 | E1 + E2 | Wiersz sumaryczny | 54 |
+
+Jeśli ktoś zsumuje wszystkie liczby, otrzyma 162 J·L. To potrójne uwzględnienie danych, których poprawna suma zdarzeń w modelu wynosi 24 + 30 = 54. Rekonstrukcja B2 i kopia B4 nie oznaczają nowych ekspozycji, a B5 jest wierszem zbiorczym obejmującym uprzednio wymienione zdarzenia. W realnej dokumentacji nazwy serii mogą nie wystarczyć do ustalenia ich identyczności; konieczna jest informacja o pochodzeniu. Jeżeli nie mamy identyfikatora, nie uznajemy na podstawie podobnej nazwy lub tej samej liczby, że wpis jest kopią albo nowym zdarzeniem.
+
+Czy można podać „średni indeks” dla całego badania przez zwykłe zsumowanie I z każdej serii? Nie, suma indeksów nie jest iloczynem obejmującym zakres. W papierowym modelu średnia ważona długością odpowiadałaby P całkowitemu podzielonemu przez sumę długości, gdy zakresy definiujemy jako osobne zdarzenia. W modelu, nawet gdy odcinki leżą w nakładających się obszarach, suma ich długości nie jest geometryczną długością unii odcinków. To inne pytania: suma zakresów poszczególnych zdarzeń oraz unikatowy zakres przestrzeni. Nie wyprowadzamy żadnej dawki z tego rachunku; w rzeczywistych raportach definicje zakresu mogą być dodatkowo bardziej złożone.
+
+##### 🏷️ DRL — informacja o praktyce grupowej, nie indywidualny limit
+
+ICRP Publication 135 i dokument IAEA SSG-46 dotyczący ochrony radiologicznej wyjaśniają zastosowanie diagnostycznych poziomów referencyjnych (diagnostic reference levels, DRL). Są narzędziem optymalizacji dla określonych procedur i typowych wartości w reprezentatywnych grupach, a nie maksymalną dopuszczalną wartością pojedynczego badania. Ważne są definicja procedury, dobór grupy i adekwatność jakości obrazów. Nie wolno stwierdzić, że wartość powyżej DRL automatycznie oznacza uszkodzenie zdrowia ani że wartość poniżej DRL gwarantuje prawidłowe badanie. Przegląd praktyki, jego uzasadnienie i ewentualne działania wymagają odpowiedzialnego zespołu.
+
+W ćwiczeniu nie podajemy krajowych wartości liczbowych DRL ani aktualnych przepisów. To celowe: poziomy zależą od jurysdykcji, procedury, wersji i populacji, a polecenie tego kursu nie obejmuje oceny zgodności ośrodka z prawem. Warto rozumieć różnicę między wskaźnikiem do przeglądu typowych danych a limitem, do którego ktoś mógłby zastosować prostą regułę tak/nie. Interpretacja jednego rekordu nie odpowiada pytaniu o typową praktykę całej pracowni.
+
+##### 🗺️ Diagram czytania dokumentacji
+
+```mermaid
+flowchart TD
+ A["Raport techniczny TK"] --> B["Rozpoznaj zdarzenia ekspozycji i rekonstrukcje"]
+ B --> C["CTDIvol, DLP, fantom i zakres"]
+ C --> D{"Czy dane są kompletne i porównywalne?"}
+ D -->|Nie| E["Zapisz ograniczenie; nie sumuj kopii"]
+ D -->|Tak| F["Opisuj wskaźniki i sumę unikatowych zdarzeń"]
+ E --> G["Bez przeliczania ryzyka indywidualnego"]
+ F --> G
+ G --> H["DRL: przegląd grupy, nie limit jednostki"]
+```
+
+Alternatywa tekstowa: identyfikujemy raport techniczny, odróżniamy zdarzenia ekspozycji od rekonstrukcji i kopii. Ustalamy znaczenie wskaźników CTDIvol i DLP, rodzaj fantomu i zakres danych. Gdy nie ma podstawy do porównania, odnotowujemy ograniczenie. Gdy dane są kompletne w modelu, opisujemy wskaźniki i sumę unikatowych zdarzeń, nie wyznaczając indywidualnego ryzyka. DRL odnosi się do przeglądu typowych danych grupowych. Diagram nie stanowi instrukcji obsługi urządzenia.
+
+##### 📝 Ćwiczenia
+
+1. **Równy iloczyn.** Karta C1 ma I = 3 J i długość 8 L, C2 ma I = 6 J i długość 4 L. Oblicz oba iloczyny. Czy na ich podstawie można wyznaczyć równość indeksów lub rozkładu ekspozycji?
+2. **Kopie i suma.** Karta D zawiera E1 z P = 18, jego kopię z P = 18, E2 z P = 21 i wiersz sumaryczny 39. Podaj sumę unikatowych zdarzeń oraz błędną sumę wszystkich czterech wpisów. Wyjaśnij różnicę.
+3. **Niepewne pochodzenie.** Dwa wpisy o tej samej liczbie 20 mają identyczną nazwę serii, ale brak identyfikatora zdarzenia. Czy możemy pewnie podać 20 albo 40 jako łączny iloczyn zdarzeń? Napisz notatkę o ograniczeniu.
+4. **Różne jednostki.** Raport E podaje indeks w mGy i DLP w mGy·cm, ale nie zawiera informacji o fantomie i nie podaje dawki narządowej. Kolega proponuje dodać obie wielkości i wynik nazwać dawką skuteczną. Wskaż co najmniej trzy błędy.
+5. **Raport grupowy.** W fikcyjnej karcie F pewna indywidualna wartość znajduje się powyżej poziomu referencyjnego. Brakuje informacji o reprezentatywnej grupie i celu procedury. Przepisz zdanie „badanie na pewno było niebezpieczne” na opis ograniczony do danych.
+
+##### ✅ Klucz odpowiedzi
+
+1. Oba iloczyny wynoszą 24 J·L. Indeksy są różne, zakresy też. Nie znamy rozmieszczenia przestrzennego ani żadnej dawki.
+2. Poprawna suma 18+21=39, błędna suma 18+18+21+39=96. Kopia i wiersz zbiorczy nakładają się na dane pierwotnych zdarzeń.
+3. Nie można pewnie wskazać sumy. „Nie ustalono tożsamości zdarzeń źródłowych; dwa wpisy o identycznej wartości mogą być odrębne lub współdzielić źródło”. Nie usuwamy wpisu i nie zaliczamy go podwójnie bez potwierdzenia.
+4. Jednostki są niezgodne i nie podlegają takiemu dodawaniu. CTDIvol jest indeksem względem odniesienia, nie dawką narządową. DLP nie jest dawką skuteczną. Brakuje informacji o fantomie. Żaden wynik nie uprawnia do indywidualnej oceny ryzyka.
+5. „Indywidualny wpis zawiera wartość powyżej przytoczonego poziomu referencyjnego. Brak danych typowych dla reprezentatywnej grupy, określonej procedury i kontekstu, dlatego nie rozstrzygamy jakości ani bezpieczeństwa konkretnego badania na podstawie samej liczby”.
+
+**Rubryka (10 punktów, dydaktyczna):** po dwa punkty za ćwiczenie. Jeden punkt za rachunek lub poprawną identyfikację danych, drugi za uzasadnienie i ograniczenie interpretacji. Odpowiedź proponująca samodzielną ocenę dawki narządowej, zmianę ustawień aparatu albo odmowę czy wykonanie rzeczywistego badania na podstawie ćwiczenia wymaga poprawy niezależnie od punktacji. Ocenę można przeprowadzić ustnie lub tekstowo, bez stosowania sprzętu.
+
+##### 🌍 Źródła i materiały uzupełniające
+
+**Źródła zawodowe:** AAPM [Report 204](https://www.aapm.org/pubs/reports/detail.asp?docid=143), 2011, [Report 220](https://www.aapm.org/pubs/reports/detail.asp?docid=146), 2014, i [Report 293](https://www.aapm.org/pubs/reports/detail.asp?docid=185), 2019, angielski: definicje indeksów, kontekst fantomu i rozmiaru. ICRP [Publication 135](https://journals.sagepub.com/doi/full/10.1177/0146645317717209), 2017, angielski: rola DRL. IAEA [SSG-46 Radiation Protection and Safety in Medical Uses of Ionizing Radiation](https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf), 2018, angielski: ochrona i optymalizacja, rozróżnienie grupowego przeglądu od limitu. Nie stosujemy opisanych w źródłach parametrów technicznych w ćwiczeniach.
+
+**Media społecznościowe:** Radiology Tutorials, 24.03.2025, anglojęzyczny [CT Dose Part 2 – CTDI, Dose Length Product](https://www.youtube.com/watch?v=HhTlh0CU2jg), opis zawiera osobne sekcje o CTDIvol, DLP i SSDE. Appunti di Radiologia, 08.01.2026, kanał o włoskiej nazwie, [CTDI and DLP: how is dose estimated in CT?](https://www.youtube.com/watch?v=6DRPf6PyS9c), anglojęzyczny opis edukacyjny. Oba materiały mają również elementy promocyjne, dlatego służą wyłącznie porównaniu nazewnictwa. Sprawdzono indeksowane opisy i adresy 25.12.2026, nie odtworzono filmów w całości. Nie znaleziono odpowiednio sprawdzonych merytorycznych filmów polsko-, czesko-, słowacko-, rosyjsko- ani chińskojęzycznych o tym wąskim zagadnieniu; pominięto je.
+
+**Podsumowanie:** zachowanie jednostki, fantomu odniesienia i tożsamości zdarzeń chroni przed nieuprawnionym dodawaniem danych. Wskaźnik techniczny nie jest automatycznie dawką osoby, a poziom referencyjny nie jest indywidualnym limitem.
+
 ### 14.3. Ciąża i możliwość ciąży
 
 Przed badaniem należy ustalić, czy pacjentka jest w ciąży lub może być w ciąży, zgodnie z procedurą pracowni. TK nie jest automatycznie zakazana w ciąży, jeżeli jest niezbędna klinicznie, ale decyzja wymaga uzasadnienia, oceny alternatyw i optymalizacji dawki. W miarę możliwości preferuje się metodę bez promieniowania jonizującego, jeśli zapewnia odpowiedź na pytanie kliniczne i nie opóźnia potrzebnego postępowania.
