@@ -6090,7 +6090,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 112.1. Konspekty zajęć
 - Plik: `112_01_konspekty_zajec.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](112_01_konspekty_zajec.md)
 
 #### 112.2. Scenariusze warsztatów
 - Plik: `112_02_scenariusze_warsztatow.md`
