@@ -6112,7 +6112,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 112.2. Scenariusze warsztatów
 - Plik: `112_02_scenariusze_warsztatow.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: opracowanie praktyczne do recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](112_02_scenariusze_warsztatow.md)
 
 #### 112.3. Cele dydaktyczne
 - Plik: `112_03_cele_dydaktyczne.md`
