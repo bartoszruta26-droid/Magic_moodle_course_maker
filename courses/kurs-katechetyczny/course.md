@@ -3720,7 +3720,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 63.11. Ból i cierpienie
 - Plik: `63_11_bol_i_cierpienie.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](63_11_bol_i_cierpienie.md)
 
 #### 63.12. Opieka paliatywna
 - Plik: `63_12_opieka_paliatywna.md`
