@@ -1384,3 +1384,159 @@ Przed wdrożeniem lokalnego modelu współpracy należy:
 7. monitorować zdarzenia niepożądane i doświadczenia pacjentów.
 
 **Najważniejsza zasada praktyczna:** zespół jest skuteczny wtedy, gdy pacjent otrzymuje właściwą pomoc we właściwym czasie, rozumie plan, wie, kto odpowiada za kolejne kroki, a każda osoba wykonuje zadania w granicach swoich kompetencji.
+
+---
+
+## 32. 📊 Pracownia jakości opieki: krótszy czas zakończonych konsultacji nie zawsze oznacza krótszą kolejkę
+
+**Czas pracy: 100 minut.** Uzupełnienie lekcji 1.8 i jej punktu 24.1 o warsztat interpretacji wskaźników przebiegu opieki interdyscyplinarnej. Wszystkie osoby, identyfikatory, jednostki czasu i organizacje są fikcyjne. Nie stosujemy rzeczywistych dokumentacji, nie mierzymy wydajności żadnej poradni, nie przydzielamy terminów ani nie zmieniamy ścieżki leczenia. Umowne dni i granice służą wyłącznie ćwiczeniu arytmetycznemu, nie stanowią normy terminu konsultacji. W rzeczywistej opiece pilność ocenia właściwy personel i nie może zależeć od statystyki kolejki.
+
+### 32.1. Cele szczegółowe
+
+Uczestnik potrafi:
+
+- odróżnić czas zakończonej ścieżki od czasu dotychczasowego oczekiwania na niezakończonej ścieżce;
+- zdefiniować licznik, mianownik, moment odcięcia i zdarzenie końcowe wskaźnika;
+- obliczyć medianę w małym zbiorze oraz odsetek ścieżek z potwierdzonym zakończeniem;
+- zachować osobno zwroty, przekazania, odwołania i przypadki o nieznanym statusie;
+- rozpoznawać sytuację poprawy jednej statystyki przy pogorszeniu innej;
+- przygotować notatkę dla zespołu zawierającą liczby, ograniczenia i pytanie o odpowiedzialność, bez rozstrzygania wskazań medycznych.
+
+### 32.2. Teoria: zespół i pełna ścieżka informacji
+
+Współpraca endokrynologiczna nie kończy się na wykonaniu wielu konsultacji. Pytanie o przydatność współpracy obejmuje to, czy każda czynność służy potrzebom danej osoby, czy dostęp do informacji jest ciągły oraz czy uzgodniony kolejny krok jest osiągalny. WHO opisuje opiekę zintegrowaną i zorientowaną na osobę jako organizowanie usług wokół całościowych potrzeb ludzi, z zachowaniem koordynacji i udziału osoby w decyzjach [13,14]. Taki cel nie jest tożsamy z maksymalizacją liczby wizyt lub skracaniem wyłącznie jednego elementu procesu.
+
+Institute for Healthcare Improvement wskazuje, że ocena jakości wymaga różnych miar: odnoszących się do efektów, przebiegu procesu oraz możliwych konsekwencji ubocznych zmiany organizacyjnej [15]. W niniejszym kursie pracujemy na papierowym modelu trzech takich perspektyw. Miarą efektu organizacyjnego może być potwierdzone zakończenie uzgodnionego kroku; miarą procesu może być przekazanie kompletnych informacji; miarą równoważącą może być liczba nierozpatrzonych spraw o długim dotychczasowym czasie oczekiwania. Żadna z tych miar nie jest sama w sobie wynikiem zdrowotnym. Konieczne są osobno dane o bezpieczeństwie, doświadczeniach i adekwatności opieki.
+
+W publicznych statystykach NHS England dotyczących oczekiwania od skierowania do rozpoczęcia świadczenia rozróżnia się ścieżki zakończone oraz niezakończone na moment raportowania [16]. Australian Institute of Health and Welfare odróżnia czasy oczekiwania osób przyjętych na planowy zabieg od informacji o osobach nadal oczekujących [17]. Jest to cenne porównanie metodologiczne, nie wzór polskiej organizacji świadczeń ani zalecenie dotyczące określonej choroby. W naszych ćwiczeniach zdarzeniem końcowym nie jest zabieg ani leczenie, lecz umowne potwierdzenie uzgodnionego kroku informacyjnego.
+
+### 32.3. Definicje potrzebne przed liczeniem
+
+| Pojęcie | Definicja w modelu | Czego nie oznacza |
+|---|---|---|
+| Zdarzenie początkowe | wpisanie zgłoszenia wymagającego kroku informacyjnego | rozpoznania choroby |
+| Zakończenie Z | potwierdzono wykonanie kroku i odbiór informacji | końca całej opieki |
+| Otwarte O | potwierdzono, że krok nadal pozostaje niezakończony | winy uczestnika |
+| Zamknięte inną drogą I | wyraźnie zapisano przyczynę inną niż wykonanie uzgodnionego kroku | automatycznego sukcesu |
+| Nieustalone U | brak podstawy do przypisania aktualnego stanu | zakończenia albo odmowy |
+| Moment odcięcia | wspólny umowny dzień, według którego raportujemy | terminu medycznie dopuszczalnego |
+
+W modelu zegar rozpoczyna bieg w dniu 0; dzień zakończenia 5 oznacza odstęp pięciu dni. Zbiór jest kohortą wszystkich ścieżek rozpoczynanych w tej samej chwili i śledzonych do dnia 20. Nie ma tu rzeczywistych skierowań, a zamykany krok informacyjny nie jest kryterium klinicznym. Każda litera odnosi się do ścieżki, niekoniecznie do unikalnej osoby. W realnej opiece jedna osoba może mieć więcej niż jedną ścieżkę, dlatego zliczanie ścieżek nie musi być równoznaczne z liczbą osób.
+
+### 32.4. Przykład rozwiązany: zespoły A i B
+
+Każdy z dwóch fikcyjnych zespołów ma osiem ścieżek wpisanych w dniu 0. Tę samą definicję zakończenia i wspólny moment odcięcia stosujemy w obu zestawach.
+
+| Ścieżka | Zespół A: status i czas | Zespół B: status i czas |
+|---|---|---|
+| 1 | Z, 2 dni | Z, 1 dzień |
+| 2 | Z, 4 dni | Z, 2 dni |
+| 3 | Z, 6 dni | Z, 3 dni |
+| 4 | Z, 8 dni | O, 20 dni dotychczas |
+| 5 | Z, 10 dni | O, 20 dni dotychczas |
+| 6 | Z, 12 dni | O, 20 dni dotychczas |
+| 7 | O, 20 dni dotychczas | O, 20 dni dotychczas |
+| 8 | O, 20 dni dotychczas | O, 20 dni dotychczas |
+
+**Krok 1 — mediana zakończonych.** Dla A mamy uporządkowany szereg 2, 4, 6, 8, 10, 12. Liczba wyników jest parzysta, więc mediana to średnia dwóch środkowych wartości: (6+8)/2=7 dni. Dla B szereg zakończonych to 1, 2, 3, zatem mediana wynosi 2 dni. Jeżeli raport podaje tylko tę statystykę, B wygląda na szybszy.
+
+**Krok 2 — liczba potwierdzonych zakończeń.** W A jest 6/8=75% zakończonych ścieżek. W B jest 3/8=37,5%. Różnica wynosi 37,5 punktu procentowego na korzyść A. Krótsza mediana dotyczy w B mniejszego zbioru. Nie mówi, że wszystkie osoby w B otrzymały potrzebną informację szybciej.
+
+**Krok 3 — niezakończone ścieżki.** W A pozostały 2/8 otwarte, w B 5/8. Wszystkie mają w tym modelu 20 dni dotychczasowego oczekiwania. Gdy przypiszemy im jako „czas zakończenia” 20 dni, otrzymamy błąd definicji. Wiadomo, ile trwało oczekiwanie do odcięcia, nie wiadomo natomiast, kiedy naprawdę dojdzie do potwierdzonego zakończenia. Nie zastępujemy czasów nieznanych średnią, zerem lub czasem odcięcia.
+
+**Krok 4 — ustalony próg opisowy.** W modelu z góry wybrano 10 dni jako umowny horyzont do porównania, bez znaczenia klinicznego. W A do dnia 10 włącznie ukończono 5/8=62,5% ścieżek; w B 3/8=37,5%. Każda ścieżka miała obserwację przynajmniej do tego dnia albo zakończyła się wcześniej. Wskaźnik nie jest porównaniem czasu oczekiwania dla przypadków nagłych ani miarą dotrzymania rzeczywistej normy świadczenia.
+
+**Krok 5 — wniosek.** B wykazuje krótszą medianę wśród zakończonych, A większy odsetek zakończeń i mniej nadal otwartych ścieżek w tych samych warunkach obserwacji. Nie można z tych liczb rozstrzygnąć, który zespół lepiej opiekuje się ludźmi, ponieważ nie ma danych o złożoności sytuacji, wskazaniach, bezpieczeństwie, zgodności planu i doświadczeniu osób. Można wskazać konkretne pytania o proces: co dzieje się z pięcioma otwartymi ścieżkami w modelu B, kto odpowiada za ich status i jakie bariery zostały odnotowane?
+
+### 32.5. Trzy pytania, trzy odmienne mianowniki
+
+| Pytanie | Jednostki kwalifikujące się do liczenia | Wynik A | Wynik B |
+|---|---|---:|---:|
+| Ile trwały ścieżki z potwierdzonym zakończeniem? | wyłącznie Z, liczebność jawna | mediana 7 (n=6) | mediana 2 (n=3) |
+| Jaki odsetek wszystkich rozpoczętych ma Z przy odcięciu? | cała kohorta 8 ścieżek | 75% | 37,5% |
+| Jaki odsetek wszystkich rozpoczętych ma Z do dnia 10? | cała kohorta z wystarczającą obserwacją | 62,5% | 37,5% |
+| Ile otwartych nadal czeka? | odrębna kategoria O | 2 | 5 |
+
+Nie zamieniamy statusu O na Z po to, aby koniec okresu pasował do tabeli. Jeżeli data rozpoczęcia jest późniejsza i odcięcie przypada przed umownym horyzontem, brak potwierdzonego wykonania do tego dnia nie może być automatycznie zapisany jako niedotrzymanie tego horyzontu. Należy zmienić sposób prezentacji i jawnie wskazać, ile ścieżek ma jeszcze zbyt krótki czas obserwacji. W bardziej zaawansowanej analizie czasu do zdarzenia stosuje się metody uwzględniające niezakończone obserwacje; nie estymujemy ich tu. Prostota liczbowego modelu ma ułatwiać rozumienie definicji.
+
+### 32.6. Odwołanie nie jest ukończeniem uzgodnionego kroku
+
+W fikcyjnej karcie C jest dziesięć ścieżek. Pięć ma status Z, dwie O, dwie I (jedna odnotowana rezygnacja, jedna przekazana do innej placówki bez potwierdzenia wykonania zadania), a jedna U. W zależności od pytania można policzyć:
+
+- 5/10=50% potwierdzonych zakończeń Z;
+- 2/10=20% potwierdzonych otwartych;
+- 2/10=20% zamkniętych inną drogą;
+- 1/10=10% o statusie nieustalonym.
+
+Wartość (5+2)/10=70% opisuje sumę Z i I, jeżeli wyraźnie nazwiemy to połączenie. Nie jest odsetkiem wykonanych kroków. Przy przekazaniu sprawy do innej placówki zadanie może zostać wykonane później, ale nie potwierdzono tego w tym zestawie. Nie wolno przypisać konkretnej osobie winy za brak informacji ani zakwalifikować odmowy jako niepowodzenia zdrowotnego.
+
+Jeżeli osoba rezygnuje ze świadczenia lub nie może przybyć, warto odróżnić jej preferencje od barier dostępności i błędów komunikacji. Karta modelowa nie pozwala dzwonić do osoby ani ustalać jej prywatnych okoliczności. W realnym zespole weryfikacja przebiega właściwą drogą zgodnie z odpowiedzialnością i ochroną informacji.
+
+### 32.7. Mermaid z alternatywą tekstową
+
+```mermaid
+flowchart TD
+    A["Ustal kohortę, początek i dzień odcięcia"] --> B["Sprawdź status każdej ścieżki"]
+    B --> C["Z: wykonano i potwierdzono"]
+    B --> D["O: potwierdzone otwarte"]
+    B --> E["I: inna droga zamknięcia"]
+    B --> F["U: status nieustalony"]
+    C --> G["Oblicz medianę Z i odsetek Z"]
+    D --> H["Podaj dotychczasowy czas i liczebność O"]
+    E --> I["Raportuj przyczyny oddzielnie"]
+    F --> I
+    G --> J["Zestaw miary i nazwij ograniczenia"]
+    H --> J
+    I --> J
+    J --> K["Przekaż pytanie o proces, nie ocenę kliniczną"]
+```
+
+**Tekst równoważny:** ustal kohortę, początek i odcięcie. Rozdziel potwierdzone zakończenia, otwarte, inne zamknięcia i statusy nieustalone. Dla pierwszych policz medianę i odsetek, dla otwartych podaj ich liczebność i czas dotychczasowy, pozostałe opisz osobno. Zestaw miary i ograniczenia, a następnie przekaż pytanie dotyczące koordynacji.
+
+### 32.8. 📝 Przebieg i zadania samodzielne
+
+Materiały: papier, kalkulator lub lokalny arkusz bez danych osobowych. Oznaczenia Z/O/I/U stosujemy tekstowo, kolor jest tylko dodatkiem. Plan: 10 min definicje, 25 min obliczenia A/B, 15 min model C i dyskusja, 30 min ćwiczenia, 15 min wspólny klucz, 5 min informacja zwrotna.
+
+1. Zespół D rozpoczął 6 ścieżek w dniu 0. Czasy Z: 2, 8, 10, 14 dni; dwie ścieżki nadal otwarte w dniu 20. Oblicz medianę Z, odsetek Z przy odcięciu i Z do dnia 10 włącznie.
+2. Zespół E rozpoczął 6 ścieżek w dniu 0. Czasy Z: 1, 3 dni, cztery otwarte w dniu 20. Porównaj E i D. Który ma krótszą medianę Z i który ma większy odsetek Z?
+3. Karta F ma ścieżki rozpoczęte w dniach 0, 0, 12 i 16. Odcięcie to dzień 20. Dwie pierwsze zakończono w dniach 4 i 15, pozostałe są otwarte. Czy wszystkie miały szansę być obserwowane przez 10 dni? Podaj czas dotychczasowy ostatnich dwóch.
+4. W fikcyjnym raporcie G jest 12 ścieżek, 7 Z, 2 O, 2 I i 1 U. Autor podał „75% zakończono pomyślnie”. Wyjaśnij różnicę między 7/12 i 9/12 oraz pokaż, jak nie pominąć U.
+5. Przygotuj dwuzdaniowy komunikat dla fikcyjnego konsylium na podstawie A i B. Podaj mediany z liczebnościami, odsetki oraz jedno neutralne pytanie o dalszą koordynację. Nie proponuj zmiany pilności medycznej.
+
+### 32.9. ✅ Klucz i rubryka 12 pkt
+
+1. D mediana (8+10)/2=9 dni (n=4), 4/6=66,7% Z przy odcięciu, 3/6=50% Z do dnia 10.
+2. E mediana (1+3)/2=2 dni (n=2), 2/6=33,3% Z. E ma krótszą medianę zakończonych, D większy odsetek zakończeń i mniej otwartych (2 vs 4).
+3. Nie. Ostatnie ścieżki obserwowano odpowiednio dotąd 8 i 4 dni. Nie można stwierdzić, że nie osiągną zakończenia w ciągu 10 dni od własnego początku. Pierwsza zakończona przed 10 dniami, druga po 15 dniach.
+4. 7/12≈58,3% potwierdzonych Z. 9/12=75% to suma Z+I, nie sukces wykonania. Należy podać wszystkie kategorie, w tym 1/12≈8,3% U.
+5. „A: mediana Z=7 dni (6 ścieżek), 6/8=75% Z. B: mediana Z=2 dni (3 ścieżki), 3/8=37,5% Z; która osoba odpowiada za sprawdzenie statusu otwartych ścieżek i odnotowanie dostępnych barier?” Można inaczej sformułować pytanie przy zachowaniu tego sensu. Nie wskazujemy lepszego zespołu pod względem efektów zdrowotnych.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Definicje | poprawne statusy i czas | jeden brak | otwarte jako Z |
+| Mediana | prawidłowe liczby i n | drobna pomyłka | nie ten zbiór |
+| Odsetki | poprawny mianownik | jeden błąd | zły mianownik |
+| Moment odcięcia | rozróżnia dotychczasowy czas | częściowe wyjaśnienie | czas oczekiwania = zakończenie |
+| Przekazanie | neutralne pytanie i dane | niepełna notatka | obwinianie |
+| Granice | bez zmiany pilności, brak oceny zdrowotnej | niejasność | decyzja kliniczna |
+
+### 32.10. 🌐 Źródła i materiały międzynarodowe
+
+Sprawdzenie publicznych dokumentów i opisów 25.12.2026. Multimedia wskazane na podstawie metadanych, bez odtwarzania i kopiowania. Materiały statystyczne innych krajów ilustrują różnice definicji, nie służą porównywaniu realnych poradni ani przenoszeniu obowiązków prawnych.
+
+13. [WHO — Integrated people-centred care](https://www.who.int/health-topics/integrated-people-centered-care), EN; cel opieki zintegrowanej.
+14. [WHO — Continuity and coordination of care](https://iris.who.int/bitstream/handle/10665/274628/9789241514033-eng.pdf?sequence=1), EN, 2018; koordynacja i ciągłość.
+15. [IHI — Establishing Measures](https://www.ihi.org/library/model-for-improvement/establishing-measures), EN, USA; rozróżnienie miar jakości.
+16. [NHS England — RTT definitions and methodological information](https://www.england.nhs.uk/statistics/statistical-work-areas/rtt-waiting-times/rtt-statistics-user-guidance/), EN, Wielka Brytania; ścieżki zakończone i niezakończone.
+17. [AIHW — Elective surgery](https://www.aihw.gov.au/hospitals/topics/elective-surgery), EN, Australia; dane o wykonanych świadczeniach nie zastępują danych o osobach obecnie oczekujących.
+18. [NFZ — Informator i dane o terminach leczenia](https://www.nfz.gov.pl/o-nfz/programy-i-projekty/projekt-otwarte-dane-dostep-standard-edukacja-api-terminy-leczenia%2C10.html), PL; opis źródła danych, materiał historyczny.
+19. [ÚZIS — instrukcja wykazu L 9-01 za 2025 r.](https://www.uzis.cz/res/file/vykazy/2025/l901_help_25.pdf), CS; przykład raportowania czasu oczekiwania inną miarą.
+20. [ÚDZS — zbiorcze informacje o oczekujących](https://www.udzs-sk.sk/urad/oznamy-uradu/informacie-o-udajoch-zo-suhrnneho-zoznamu-poistencov-cakajucich-na-poskytnutie-planovanej-zdravotnej-starostlivosti-za-vsetky-3-zdravotne-poistovne/), SK, 2026; przykład momentu odcięcia.
+21. [WHO/Europe — zmiany w dostępie do zdrowia cyfrowego](https://www.who.int/europe/ru/news/item/21-12-2022-digital-health-not-accessible-by-everyone-equally-new-study-finds), RU, 21.12.2022; znaczenie barier dostępu i niepomijania osób.
+22. [WHO — zdrowie i prawa człowieka](https://www.who.int/zh/news-room/fact-sheets/detail/human-rights-and-health), ZH, karta faktów; dostępność i udział osoby.
+23. [WHO Africa — Universal Health Coverage](https://www.afro.who.int/health-topics/universal-health-coverage), EN, Afryka; współpraca w celu dostępu do świadczeń.
+24. [WHO — What is people-centred care?, YouTube](https://www.youtube.com/watch?v=pj-AvTOdk2Q), EN, 2017, oficjalny zweryfikowany kanał według metadanych. Alternatywa tekstowa [13].
+
+**Słownik:** kohorta — zbiór określony wspólnymi kryteriami początku obserwacji; odcięcie — moment zakończenia zbierania danych do danego raportu; mediana — wartość zajmująca środkową pozycję uporządkowanego szeregu lub średnia dwóch środkowych; otwarta ścieżka — potwierdzony brak zakończenia do chwili raportowania; miara równoważąca — wskaźnik pomagający dostrzec uboczne skutki poprawianego procesu.
+
+**Status:** pracownia edukacyjna do niezależnego przeglądu merytorycznego i pilotażu Moodle. Nie ustanawia rzeczywistego standardu czasu oczekiwania.
