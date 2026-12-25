@@ -4190,7 +4190,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 71.9. Duchowy wymiar biskupa
 - Plik: `71_09_duchowy_wymiar_biskupa.md`
-- Status: do opracowania
+- Status: opracowanie praktyczne do recenzji
+- [Materiał praktyczny](71_09_duchowy_wymiar_biskupa.md)
 
 #### 71.10. Odpowiedzialność za Lud Boży
 - Plik: `71_10_odpowiedzialnosc_za_lud_bozy.md`
