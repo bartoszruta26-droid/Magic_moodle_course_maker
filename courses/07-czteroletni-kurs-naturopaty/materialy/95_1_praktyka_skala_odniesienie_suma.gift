@@ -1,0 +1,71 @@
+::NATU_FORM_95_01_SKALA_01::Co oznacza L zero przy X0 równym 10 {
+=X wynosi 10#Iloraz wynosi jeden
+~X wynosi zero#Logarytm zera nie ma skończonej wartości
+~Brak odczytu X#Równość z odniesieniem ma dokładne znaczenie
+}
+
+::NATU_FORM_95_01_SKALA_02::Co oznacza ujemne L w modelu żetonów {
+=Dodatnie X mniejsze od X0#Iloraz jest dodatni i mniejszy od jeden
+~Ujemną ilość żetonów#Ilość pozostaje dodatnia
+~Nieistniejące odniesienie#Odniesienie jest określone
+}
+
+::NATU_FORM_95_01_SKALA_03::Ile wynosi L dla ilorazu dziesięć {
+=10#Logarytm dziesiętny z dziesięciu wynosi jeden
+~1#Brakuje współczynnika dziesięć
+~100#Iloraz nie jest poziomem
+}
+
+::NATU_FORM_95_01_SKALA_04::Co zmienia podwojenie X przy stałym X0 {
+=Dodaje około 3,01 punktu L#Różnica to dziesięć razy logarytm z 2
+~Dodaje 2 punkty L#Iloraz nie jest przyrostem poziomu
+~Podwaja L#Podwaja się ilość a nie poziom
+}
+
+::NATU_FORM_95_01_SKALA_05::Co dzieje się po podwojeniu odniesienia dla stałego X {
+=L maleje około 3,01#Iloraz dzieli się przez dwa
+~L rośnie około 3,01#Znak zmiany jest przeciwny
+~Ilość maleje o połowę#Ilość w zadaniu jest stała
+}
+
+::NATU_FORM_95_01_SKALA_06::Dwa poziomy zero mają odniesienia 10 i 20. Jakie są ilości {
+=10 i 20#Zero poziomu oznacza równość z własnym odniesieniem
+~Obie zero#Nie jest to ilość zerowa
+~Obie 10#Odniesienia są różne
+}
+
+::NATU_FORM_95_01_SKALA_07::Dwa woreczki po 10 przy X0 równym 10. Jaki poziom sumy {
+=Około 3,01#Suma ilości wynosi 20 a iloraz 2
+~Zero#To błędne dodanie indywidualnych poziomów
+~20#To suma ilości a nie poziom
+}
+
+::NATU_FORM_95_01_SKALA_08::Suma indywidualnych poziomów odpowiada któremu działaniu na ilorazach {
+=Iloczynowi#Logarytm iloczynu jest sumą logarytmów
+~Sumie#Logarytm sumy nie jest sumą logarytmów
+~Odejmowaniu#Nie jest to różnica poziomów
+}
+
+::NATU_FORM_95_01_SKALA_09::Poziom sumy 60 żetonów rozstrzyga ich podział na dwa woreczki {
+=Nie#Istnieje wiele rozkładów tej samej sumy
+~Tak zawsze#Brakuje informacji o częściach
+~Tak przy L dodatnim#Znak poziomu nie koduje rozkładu
+}
+
+::NATU_FORM_95_01_SKALA_10::Gdy X jest kwadratem a i X0 kwadratem a0 jaki współczynnik ma logarytm ilorazu boków {
+=20#Kwadrat wnosi czynnik dwa do współczynnika dziesięć
+~10#Zgubiono potęgę
+~2#Współczynnik to iloczyn dwa i dziesięć
+}
+
+::NATU_FORM_95_01_SKALA_11::L wynosi 10 przy X0 równym 5. Jaka ilość X {
+=50#Iloraz to dziesięć
+~10#To poziom a nie ilość
+~5#To odniesienie
+}
+
+::NATU_FORM_95_01_SKALA_12::Czy przedział wynikający z zaokrąglenia etykiety jest niepewnością fizycznego pomiaru {
+=Nie#Opisuje tylko konwencję zapisu w zadaniu
+~Tak zawsze#Nie zawiera danych o pomiarze
+~Tak przy dodatnim poziomie#Znak nie wyznacza niepewności
+}
