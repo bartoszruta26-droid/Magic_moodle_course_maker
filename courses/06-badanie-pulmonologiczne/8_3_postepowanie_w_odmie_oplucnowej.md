@@ -95,11 +95,30 @@ Jeśli osoba ponownie zgłasza nagłą duszność, ból albo pogarsza się jej �
 
 Ocena 20 pkt: rozróżnienie kategorii odmy (4), reakcja na pogorszenie (4), poprawny odczyt zmian (4), komunikacja i dokumentacja (4), granice kompetencji (4). Proponowany próg 16/20. Oczekiwanie na badania mimo oczywistego zagrożenia lub próba inwazyjnego działania bez kompetencji oznaczają konieczność powtórzenia stacji.
 
+## 8.3.9. Pracownia D — zakres zaleceń i aktualność obrazu
+
+[Wspólne wytyczne ERS/EACTS/ESTS z 2024 r.](https://publications.ersnet.org/lookup/pmid/38806203) [1] przedstawiają warunkową sugestię leczenia zachowawczego w wybranych przypadkach pierwotnej odmy samoistnej u dorosłych, gdy objawy są niewielkie, a stan oraz obraz radiologiczny stabilne. Nie można przenosić tej rekomendacji na każdy rodzaj odmy ani na sytuację ciężkiego pogorszenia. [BTS 2023](https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/) [2] podkreśla potrzebę kontroli oraz właściwego wyjaśnienia ryzyka nawrotu i dalszego planu. W ćwiczeniu nie kwalifikujemy do żadnej metody leczenia; odczytujemy zakres źródła i metrykę fikcyjnego raportu.
+
+| Karta | Opis modelowy | Właściwe pytanie |
+|---|---|---|
+| OD1 | Opis „mała odma” z wcześniejszego badania, brak aktualnego stanu. | Kiedy powstał raport i jaki jest aktualny stan osoby? |
+| OD2 | Zapis „odma samoistna”, lecz nieustalony kontekst choroby płuc. | Czy kwalifikujący zespół określił rodzaj i właściwe warunki? |
+| OD3 | Ujemne eFAST, następnie nowa ciężka duszność. | W realnym przypadku pilna aktualizacja zespołowi; wynik nie wyklucza odmy. |
+| OD4 | W dokumentacji wpisano „obserwacja”, bez potwierdzenia planu kontroli. | Zgłoś brak, nie twórz samodzielnych terminów. |
+| OD5 | Po interwencji podano lepszy wynik, lecz w kolejnym zapisie występuje ciężkie pogorszenie. | Aktualny stan ma pierwszeństwo, nie manipuluj urządzeniem. |
+| OD6 | Osoba zgłasza inną potrzebę niż założona w planie wypisu. | Przekaż preferencję właściwemu zespołowi do uzgodnienia. |
+
+W [NICE NG39, 1.3.3](https://www.nice.org.uk/guidance/ng39) [4] wskazano ograniczenie ujemnego eFAST w kontekście urazowym. Student nie rozpoznaje odmy na podstawie pojedynczego raportu ani nie rozstrzyga konieczności procedury. Pracuje metodą dwóch odczytów: najpierw zapisuje to, co stwierdzono w określonym dokumencie, następnie osobno stan przekazany w późniejszej informacji. W realnej sytuacji ciężkie pogorszenie wymaga odpowiedniej pilnej pomocy, nie czekania na kolejne obrazowanie lub ukończenie tabeli.
+
+### 8.3.10. Interaktywny H5P — obraz, stan, trend i plan
+
+[Pakiet do pilotażu](h5p/08_03_obraz_stan_trend_plan.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela w sekcji 8.3.9. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Nie jest narzędziem kwalifikacji klinicznej, instrukcją interwencji ani algorytmem leczenia.
+
 ## Bibliografia
 
-1. ERS/EACTS/ESTS. Joint clinical practice guidelines on adults with spontaneous pneumothorax. Eur Respir J. 2024;63:2300797. doi:10.1183/13993003.00797-2023. https://erj.ersjournals.com/content/erj/63/5/2300797.full.pdf
+1. ERS/EACTS/ESTS. Joint clinical practice guidelines on adults with spontaneous pneumothorax. Eur Respir J. 2024;63:2300797. doi:10.1183/13993003.00797-2023. https://publications.ersnet.org/lookup/pmid/38806203
 2. British Thoracic Society. Guideline for pleural disease. Thorax. 2023;78(Suppl 3). https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/
 3. Resuscitation Council UK. First aid guidelines. 2025, Open chest wounds. https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
 4. National Institute for Health and Care Excellence. Major trauma: assessment and initial management. NG39. 2016. https://www.nice.org.uk/guidance/ng39
 
-Dostęp do źródeł 23.12.2026. Wymagana niezależna recenzja pulmonologa i specjalisty medycyny ratunkowej oraz próbny import Moodle; nie wykonano symulacji klinicznej, procedur ani walidacji sprzętowej.
+Ponowny dostęp do źródeł [1–2,4] 26.12.2026; [3] 23.12.2026. Wymagana niezależna recenzja pulmonologa i specjalisty medycyny ratunkowej oraz próbny import Moodle; nie wykonano symulacji klinicznej, procedur ani walidacji sprzętowej.
