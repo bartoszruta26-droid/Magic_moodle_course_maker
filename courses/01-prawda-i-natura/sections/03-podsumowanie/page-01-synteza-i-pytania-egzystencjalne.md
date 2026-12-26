@@ -120,6 +120,33 @@ W drugiej rundzie wybierz jedną kartę, wskaż dobro, które chce chronić każ
 
 [Nowe interaktywne H5P do pilotażu](h5p-01/mapa_syntezy_dobro_wspolne.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela §8. Stosuj jako dodatkową autokontrolę bez odgrywania prywatnych sytuacji. Nie zastępuje istniejącego zestawu dziesięciu pytań ani nie zmienia konfiguracji Moodle. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
+## 9. Pracownia VI. Rozmowa, która nie zmienia faktów w głosowanie
+
+[Fratelli tutti, nr 198–207](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) [8] przedstawia dialog społeczny jako drogę wspólnego poszukiwania prawdy i uznawania uprawnionych racji drugiego człowieka, bez konieczności przyjmowania każdego jego przekonania. W ćwiczeniu studenci odróżniają trzy rzeczy: fakt wymagający sprawdzenia, kryterium moralne wymagające uzasadnienia i rozstrzygnięcie organizacyjne, które można uzgodnić. Nie wszystkie kwestie rozwiązuje głosowanie, ale również nie wszystkie decyzje wymagają identycznego światopoglądu. Można współpracować w sprawie określonej potrzeby mimo różnicy filozoficznych uzasadnień.
+
+Fikcyjna rada centrum kultury ustala termin otwartego spotkania. Jeden uczestnik uważa, że dostępność jest większa rano, drugi że po południu. Trzeci twierdzi, że jeden z terminów jest bezwzględnym moralnym obowiązkiem. Prowadzący rozdaje kartę, na której znajdują się godziny działania centrum, dwa anonimowe zbiorcze wyniki konsultacji i ograniczenia dostępności sali. Najpierw należy wskazać, które zdania da się zweryfikować w danych. Następnie ustalić dobro chronione przez regułę, np. możliwość uczestnictwa, i rozważyć różne rozwiązania. Nie zakłada się, że popularniejsza godzina będzie najlepsza dla każdego ani że mniejszość musi milczeć. W ostatniej rundzie grupa zapisuje uzasadnienie oraz warunek ponownego rozpatrzenia decyzji.
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| PN7 | „Większość głosowała za stwierdzeniem, więc stało się prawdziwe”. | Głosowanie ustala wybór grupy, nie zmienia stanu rzeczy. |
+| PN8 | „Jeżeli nie przyjmiesz całego mojego światopoglądu, nie możemy uzgodnić dostępności sali”. | Odnaleźć możliwy wspólny cel bez wymuszania deklaracji. |
+| PN9 | „Skoro każdy jest godny szacunku, każdy argument ma taką samą wartość”. | Oddzielić godność rozmówcy od oceny jakości argumentu. |
+| PN10 | „Przyznanie niepewności oznacza rezygnację z prawdy”. | Oznaczyć granicę aktualnego poznania, zachować gotowość do weryfikacji. |
+| PN11 | „Dla uniknięcia sporu nie wolno wspominać o konkretnej barierze dostępności”. | Opisać realną przeszkodę bez obwiniania osoby; uwzględnić rozwiązanie. |
+| PN12 | „Ktoś zmienił zdanie po sprawdzeniu danych, więc nie zasługuje na zaufanie”. | Odróżnić uczciwą korektę błędu od celowego wprowadzania w błąd. |
+
+Przygotuj trzy kartoniki na stole: „sprawdzam”, „uzasadniam”, „uzgadniam”. Każdy student wybiera właściwą kategorię dla dwóch elementów fikcyjnego sporu. Na przykład istnienia podjazdu nie ustala się głosowaniem; wartość dostępności można uzasadnić przez godność i dobro wspólne; wybór jednej z dwóch dostępnych sal może wymagać uzgodnienia z uwzględnieniem rzeczywistych możliwości. Zadanie nie polega na ocenianiu moralnej wartości osób.
+
+## 10. Pracownia VII. Wolność uczestnika i rzetelność syntezy
+
+[Gaudium et spes, nr 16–17](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html) [2] omawia sumienie moralne i wolność w perspektywie chrześcijańskiej. W pracowni nie dokonujemy oceny czyjegokolwiek sumienia. Zastanawiamy się, które warunki pozwalają uczestnikowi przedstawić uzasadniony argument bez nacisku i bez rezygnacji z odpowiedzialności za wypowiedź.
+
+Uczestnik otrzymuje fikcyjny szkic eseju. Pierwsze zdanie formułuje problem, lecz drugie błędnie przypisuje przeciwnikowi pogląd, którego ten nie wyraził. Trzecie stwierdza pewność bez podania źródła. Czwarte proponuje decyzję naruszającą prywatność. Wspólnie poprawcie cztery składniki: nazwę problemu, rzetelną parafrazę, podstawę wniosku i proporcjonalność środka. W drugiej rundzie zamiast wymagać osobistego wyznania, recenzent wskazuje jeden możliwy kontrargument do poprawionego tekstu.
+
+Przykładowy model: grupa chce zwiększyć uczestnictwo w spotkaniach. Z 20 fikcyjnych odpowiedzi 12 wskazuje termin A, 8 termin B. Odsetki wynoszą 60% i 40%, różnica 20 punktów procentowych. Wynik nie wyjaśnia powodów wyboru i nie mówi nic o osobach, które nie odpowiedziały. Warto zapytać o bariery, a nie przypisywać mniejszości określonego motywu. Nie zmieniaj zasad rozstrzygnięcia już po poznaniu wyników tylko dla uzyskania pożądanej konkluzji. Jeśli ktoś odkryje błąd w tabeli, popraw go i zapisz zakres korekty.
+
+**Karta końcowa do eseju 1500 słów:** wybierz jeden fikcyjny konflikt, zapisz odrębnie sprawdzalny fakt i wniosek, określ rodzaj dokumentu źródłowego, nazwij dobro i granice proponowanego środka, uczciwie zrekonstruuj zastrzeżenie, a następnie zaproponuj sposób sprawdzenia skutków. Zadanie końcowe i pierwotna rubryka pozostają bez zmian. Ćwiczenie jest dodatkową próbą argumentacji. Nie wymaga zobowiązania do uczestnictwa w konkretnej wspólnocie, podania danych osobistych czy przedstawienia prywatnej sytuacji. Wykorzystaj zachowaną infografikę H5P jako autokontrolę; nowe karty służą osobnej pracy pisemnej.
+
 ## Bibliografia — źródła do samodzielnego odczytu
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 1954–1960: Prawo naturalne [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
@@ -130,6 +157,8 @@ W drugiej rundzie wybierz jedną kartę, wskaż dobro, które chce chronić każ
 5. Sobór Watykański II. [Gaudium et spes](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html), nr 26–27, EN.
 6. ONZ. [Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights/), art. 12, 19, 29, EN.
 7. Leon XIV. [Audiencja generalna, wspólnota ludzka](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260916-udienza-generale.html), 16.09.2026, PL. Nowe odsyłacze sprawdzono 26.12.2026, bez reprodukcji.
+
+8. Franciszek. [Fratelli tutti](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), nr 198–207, PL, 2020; dostęp 26.12.2026. Ponownie odczytano [2], nr 16–17.
 
 **Status:** treść i diagram w Markdown, pytania z kluczem tekstowym. Nie zastępuje odrębnego pakietu H5P, ankiety Moodle ani egzaminu. Niezależna recenzja i import nie zostały wykonane.
 
