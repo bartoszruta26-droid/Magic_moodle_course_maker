@@ -83,7 +83,43 @@ W notatce modelowej uczestnik wskazuje każdą brakującą informację, datę i 
 
 [Interaktywna mapa od sygnału do dokumentacji](h5p/07_10_mapa_chorob_rzadkich.h5p) (639658 B) obejmuje cztery hotspoty, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: wywiad i początek objawów, raport techniczny, brakujące dowody, specjalistyczna ocena. Pakiet content-only wymaga bibliotek z manifestu; archiwum sprawdzono, lecz nie testowano renderowania ani importu Moodle. Powtórzenie zadania polega na przygotowaniu poprawnej notatki z innego przypadku, nie ponownym badaniu osoby.
 
-## 11. Źródła
+## 11. Pracownia F — AATD: różne rodzaje informacji o tym samym problemie
+
+W ocenie niedoboru alfa-1-antytrypsyny warto zachować odrębne pola informacji: pomiar ilości białka, okoliczności mogące wpływać na jego stężenie, metodę określenia fenotypu białkowego, zakres badania genetycznego i wniosek właściwego specjalisty. [Stanowisko ERS z 2017 r.](https://doi.org/10.1183/13993003.00610-2017) [7] opisuje ewolucję tych metod, objaśnia wpływ odpowiedzi ostrej fazy na stężenie AAT i wskazuje ograniczenia samodzielnej interpretacji wartości ilościowej. Uczestnik nie stosuje progów do kwalifikowania pacjenta do leczenia. W tym zadaniu interesuje nas jakość przekazania dokumentacji.
+
+W pierwszej części pracowni grupy otrzymują trzy syntetyczne fragmenty raportu. Raport A dotyczy stężenia AAT w surowicy, raport B opisuje wynik fenotypowania białka, raport C zakres badania wybranych wariantów. Wszystkie są z tego samego fikcyjnego przypadku, ale nie mają wspólnej daty. Uczestnik nie wybiera, która liczba jest prawdziwa. Czyni z raportów osobne wpisy i podaje, jakie dowody są dostępne oraz jakich nie ma. Jeśli w dokumencie zapisano wartość ilościową bez jednostki, nie przelicza wyniku i nie zgaduje, czy laboratorium zastosowało g/l lub inną jednostkę.
+
+| Karta | Dane w fikcyjnym dokumencie | Oczekiwana czynność |
+|---|---|---|
+| AAT1 | Stężenie AAT opisano w czasie infekcji | Odnotować kontekst i datę; nie uznać samego stężenia za pełną ocenę. |
+| AAT2 | Wydruk genetyczny obejmuje tylko wybrane warianty | Zachować zakres metody, nie interpretować ujemnego wyniku jako wykluczenia wszystkich wariantów. |
+| AAT3 | W jednym raporcie fenotyp białka, w drugim wynik genotypowania | Nie zamieniać tych pól i nie dopisywać danych nieobecnych w dokumencie. |
+| AAT4 | Wynik sugeruje rozbieżność pomiędzy stężeniem a pozostałymi informacjami | Przekazać do właściwej oceny, nie usuwać niewygodnej informacji. |
+| AAT5 | Osoba zgłasza chorobę w rodzinie, brak dokumentów | Zachować źródło relacji; nie przypisywać rozpoznania krewnym. |
+| AAT6 | Opis dotyczy rozedmy, lecz nie zawiera rozpoznania AATD | Nie utożsamiać samego obrazu choroby płuc z określoną przyczyną. |
+
+Karta przekazania składa się z daty, nazwy badania i metody, zakresu oznaczenia, wartości z jednostką, uwag pracowni, kontekstu klinicznego i ewentualnego pytania do specjalisty. W części „ograniczenie” student podaje jedno konkretne zdanie, np. „nie ustalono zakresu panelu genetycznego”. Brak porównywalności nie musi wynikać z błędu laboratorium. Może być konsekwencją odmiennego celu dwóch badań, różnych warunków pobrania lub innego zakresu analiz.
+
+### 11.1. Odpowiedzialne przekazywanie informacji rodzinnej
+
+W stanowisku ERS [7] omówiono znaczenie odpowiedniego poradnictwa i świadomej zgody przy badaniach genetycznych. Nie oznacza to możliwości automatycznego udostępniania raportu każdemu krewnemu. W modelu student zachowuje poufność i nie zleca badania innym osobom. Jeżeli fikcyjna osoba chce ustalić, jakie znaczenie wyniku może dotyczyć jej rodziny, właściwym kierunkiem jest rozmowa ze specjalistą, z poszanowaniem autonomii i odpowiednich przepisów. Nie kontaktujemy się z rzeczywistymi krewnymi uczestników, nie tworzymy ich drzew genealogicznych i nie zapisujemy danych genetycznych na nieautoryzowanych platformach.
+
+## 12. Pracownia G — choroby nerwowo-mięśniowe i interpretacja wyniku w dwóch pozycjach
+
+[GeneReviews – Pompe Disease](https://www.ncbi.nlm.nih.gov/books/NBK1261/) [6] przedstawia odrębne obszary oceny po rozpoznaniu choroby, w tym nadzorowanie funkcji oddechowej, objawów snu, duszności, zmęczenia i możliwych trudności w połykaniu. Nie jest to instrukcja samodzielnej diagnostyki chorób nerwowo-mięśniowych. Ćwiczenie opiera się jedynie na zapisach z fikcyjnego raportu, a nie na wykonywaniu manewrów u osoby chorej.
+
+Prowadzący podaje dwa zestawy liczb dotyczących hipotetycznych sesji. W sesji A FVC siedząc wynosi 3,2 l, na leżąco 2,8 l. W sesji B zapisano odpowiednio 2,8 l i 2,4 l. W obu sesjach różnica bezwzględna wynosi 0,4 l, ale w odniesieniu do wartości w pozycji siedzącej jest to odpowiednio 0,4/3,2 = 12,5% i 0,4/2,8 ≈ 14,3%. Różnica odsetków około 1,8 punktu procentowego nie dowodzi pogorszenia funkcjonowania oddechowego, jeżeli nie potwierdzono warunków, jakości i porównywalności wyników. Nie stosujemy tych wartości jako granic rozpoznania.
+
+| Wariant dokumentu | Właściwy zapis |
+|---|---|
+| Podano tylko wartość FVC w pozycji leżącej | Nie wyznaczamy różnicy pozycyjnej bez odpowiedniego punktu odniesienia. |
+| Jednostki w raportach są różne | Najpierw ustalamy wielkość, jednostkę i metodę, nie porównujemy samych cyfr. |
+| Raport B zawiera uwagę o jakości próby | Zachowujemy wynik wraz z ograniczeniem. |
+| Zgłoszono narastającą duszność i trudności w połykaniu | Przekazujemy objawy do właściwej oceny; nie uzależniamy pomocy od rachunku ani ćwiczeń. |
+
+Uczestnik przygotowuje podsumowanie, w którym oddziela odczyt, działanie arytmetyczne i informację o ograniczeniach. Za rozwiązanie otrzymuje punkty wtedy, kiedy zachowuje ten podział, a nie wtedy, gdy trafnie odgadnie rzadką diagnozę. W sytuacji nagłego ciężkiego pogorszenia należy wezwać właściwą pomoc. Nie wykonujemy badań czynnościowych ani doboru wsparcia oddechowego w ramach kursu.
+
+## 13. Źródła
 
 1. Sandhaus RA i wsp. The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult. Chronic Obstr Pulm Dis. 2016. [Wytyczne](https://journal.copdfoundation.org/jcopdf/id/1115/The-Diagnosis-and-Management-of-Alpha-1-Antitrypsin-Deficiency-in-the-Adult).
 2. ERS/ATS. Guidelines for the diagnosis of primary ciliary dyskinesia. Eur Respir J. 2025. [Wytyczne](https://publications.ersnet.org/content/erj/66/6/2500745).
@@ -93,3 +129,5 @@ W notatce modelowej uczestnik wskazuje każdą brakującą informację, datę i 
 6. GeneReviews. [Pompe Disease](https://www.ncbi.nlm.nih.gov/books/NBK1261/). Opracowanie kliniczne.
 
 Ponowna weryfikacja 26.12.2026: wytyczne ERS/ATS 2025 [2] i ATS/JRS dotyczące LAM [3,4]. Zasoby przywołano jako odsyłacze, nie potwierdzono licencji na reprodukcję.
+
+7. Miravitlles M, Dirksen A, Ferrarotti I, et al. European Respiratory Society statement: diagnosis and treatment of pulmonary disease in α1-antitrypsin deficiency. Eur Respir J. 2017;50(5):1700610. [doi:10.1183/13993003.00610-2017](https://doi.org/10.1183/13993003.00610-2017). EN; odczyt 26.12.2026. GeneReviews [6] – ponowna weryfikacja 26.12.2026, zakres oceny i monitorowania.
