@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="tit de">
+<title id="tit">Kierunki mapowania i utrata szczegółu</title>
+<desc id="de">A: S1 i T1 zawierają a. B: S2 zawiera b, T2 b i c. C: S3 zawiera d i e, T3 tylko d. D: P1 i P2 trafiają do Q1; powrót niejednoznaczny bez oryginalnej etykiety.</desc>
+<rect width="900" height="510" fill="#eff4fa"/>
+<text x="24" y="34" font-family="sans-serif" font-size="21" font-weight="bold" fill="#123046">Kierunki mapowania — porównaj zakres, nie napis</text>
+<g font-family="sans-serif" font-size="16" fill="#123046">
+<rect x="22" y="54" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="82" font-weight="bold">A. Równoważne</text>
+<rect x="54" y="110" width="144" height="98" fill="#cfe4fc" stroke="#123046"/><text x="65" y="133">S1</text><text x="105" y="171">a</text>
+<rect x="241" y="110" width="144" height="98" fill="#cfe4fc" stroke="#123046"/><text x="252" y="133">T1</text><text x="292" y="171">a</text>
+<text x="211" y="166" font-size="21">=</text>
+<rect x="462" y="54" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="82" font-weight="bold">B. Źródło węższe od celu</text>
+<rect x="505" y="110" width="115" height="98" fill="#fbe8b6" stroke="#123046"/><text x="516" y="133">S2</text><text x="552" y="171">b</text>
+<rect x="684" y="110" width="150" height="98" fill="#fbe8b6" stroke="#123046"/><text x="695" y="133">T2</text><text x="726" y="171">b, c</text>
+<path d="M624 157 H680 l-10 -6 m10 6 l-10 6" fill="none" stroke="#123046" stroke-width="3"/>
+<rect x="22" y="264" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="292" font-weight="bold">C. Źródło szersze od celu</text>
+<rect x="54" y="321" width="150" height="98" fill="#d0eddd" stroke="#123046"/><text x="65" y="344">S3</text><text x="107" y="383">d, e</text>
+<rect x="270" y="321" width="115" height="98" fill="#d0eddd" stroke="#123046"/><text x="281" y="344">T3</text><text x="318" y="383">d</text>
+<path d="M208 368 H266 l-10 -6 m10 6 l-10 6" fill="none" stroke="#123046" stroke-width="3"/>
+<rect x="462" y="264" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="292" font-weight="bold">D. Utrata szczegółu</text>
+<rect x="495" y="311" width="105" height="44" fill="#d9e7f2" stroke="#123046"/><text x="510" y="338">P1: a</text>
+<rect x="495" y="364" width="105" height="44" fill="#d9e7f2" stroke="#123046"/><text x="510" y="391">P2: b</text>
+<rect x="711" y="338" width="139" height="44" fill="#fbe8b6" stroke="#123046"/><text x="725" y="365">Q1: a, b</text>
+<path d="M604 333 L707 350 l-10 -8 m10 8 l-12 4 M604 386 L707 370 l-12 -4 m12 4 l-10 8" fill="none" stroke="#123046" stroke-width="3"/>
+<text x="479" y="436">Powrót bez źródła: niejednoznaczny</text>
+<text x="22" y="485">Zachowaj źródło, wersję, kierunek, kontekst i stan oceny.</text>
+</g>
+</svg>

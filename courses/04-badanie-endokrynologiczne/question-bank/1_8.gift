@@ -1,0 +1,71 @@
+::ENDO_01_08_01_G1::Jaka jest kierunkowa relacja G1 do H1 w stanowisku A? {
+=G1 jest węższe od H1#G1 obejmuje p, H1 p oraz q.
+~Równoważne#Identyczny napis nie wystarcza do równoważności.
+~G1 jest szersze od H1#Zakresy wskazują przeciwny kierunek.
+}
+
+::ENDO_01_08_02_G2::Dlaczego G2 i H2 są równoważne w grze? {
+=Obie definicje obejmują r oraz s#Różny napis może mieć to samo znaczenie.
+~Nazwy są identyczne#Nazwy nie są identyczne, identyczne są definicje.
+~G2 zawiera dodatkowy typ#Definicje są dokładnie takie same.
+}
+
+::ENDO_01_08_03_G3::Jaka jest relacja G3 do H3? {
+=Źródło szersze od celu#G3 ma q i r, H3 tylko r.
+~Źródło węższe od celu#G3 obejmuje dodatkowe q.
+~Równoważne#H3 nie obejmuje q.
+}
+
+::ENDO_01_08_04_G4::Jaka jest relacja G4 i H4 w modelu zbiorów? {
+=Częściowe pokrycie bez prostego zawierania#Mają wspólne s, odrębne q i t.
+~Równoważność#Częściowe pokrycie nie oznacza identyczności.
+~G4 zawiera całe H4#G4 nie obejmuje q.
+}
+
+::ENDO_01_08_05_G6::Co wiadomo o relacji G6 do H6? {
+=Nieocenione ze względu na brak definicji H6#Brak danych nie jest dowodem niepowiązania.
+~Jawnie niepowiązane#Nie podano definicji H6, więc nie da się tego stwierdzić.
+~Równoważne#Nie znamy zakresu H6.
+}
+
+::ENDO_01_08_06_POWROT::Czy z H1 można zawsze jednoznacznie odtworzyć G1? {
+=Nie, H1 ma szerszy zakres#Zawiera także q, którego G1 nie obejmuje.
+~Tak, bo oba napisy są takie same#Identyczność napisu nie zachowuje szczegółu.
+~Tak, bo G1 jest szersze#G1 jest węższe, nie szersze.
+}
+
+::ENDO_01_08_07_AGREGACJA::Ile kart ma Q1 w stanowisku B? {
+=13#Osiem P1 i pięć P2 trafia do Q1.
+~8#Tyle było P1, lecz Q1 obejmuje także P2.
+~16#To liczba wszystkich kart łącznie z Q2.
+}
+
+::ENDO_01_08_08_ODTWORZENIE::Co wynika z liczby 13 oznaczeń Q1 bez źródłowych etykiet? {
+=Nie da się wyznaczyć dokładnego podziału P1 i P2#Możliwe są różne podziały o sumie 13.
+~Dokładnie osiem P1 i pięć P2#Wiemy to z oryginału, nie z etykiety Q1.
+~Każda karta Q1 jest P1#Q1 obejmuje zarówno a, jak i b.
+}
+
+::ENDO_01_08_09_SLAD::Który zapis najlepiej zachowuje pochodzenie karty? {
+=Identyfikator i wersja źródła, identyfikator i wersja celu, relacja i kontekst#Zachowuje ślad oryginalnego znaczenia.
+~Tylko etykieta celu#Traci oryginalny zakres i wersję.
+~Tylko łączna liczba kart#Nie umożliwia odtworzenia konkretnych identyfikatorów.
+}
+
+::ENDO_01_08_10_WERSJA::Jaka relacja zachodzi między U7 v2 i V3 v1? {
+=U7 v2 jest szersze#Obejmuje x i y, V3 tylko x.
+~Równoważne#Napis jest ten sam, zakres odmienny.
+~U7 v2 węższe#Źródło zawiera więcej elementów.
+}
+
+::ENDO_01_08_11_N3::Co można stwierdzić dla karty N3 mimo braku czasu? {
+=Jawna wersja v1 umożliwia porównanie zakresu do V3 v1#Brak czasu nie jest brakiem wersji.
+~Nie ma żadnej wersji#Wersję v1 podano w tabeli.
+~Należy zastosować v2#Nie ma podstawy do zastąpienia zachowanej wersji.
+}
+
+::ENDO_01_08_12_N4::Jak oznaczyć N4 z nieznaną wersją? {
+=Nieocenione do wyjaśnienia wersji i migracji#Moment T2 nie przesądza przypisania słownika w tym modelu.
+~Na pewno v2#Nie potwierdzono przypisania ani migracji.
+~Jawnie niepowiązane z każdym celem#Brak wersji nie dowodzi niepowiązania.
+}
