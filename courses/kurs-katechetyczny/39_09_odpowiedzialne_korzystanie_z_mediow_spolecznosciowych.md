@@ -55,7 +55,7 @@ W fikcyjnym modelu 20 komunikatów, 15 ma ustalone źródło, 10 spośród nich 
 
 ## 6. Zaliczenie
 
-Po dwa punkty za poprawną atrybucję źródła, rozpoznanie kontekstu, respektowanie godności oraz prywatności, uzasadnioną decyzję i właściwy sposób sprostowania. Błędem krytycznym jest proponowanie rozpowszechnienia niepotwierdzonych oskarżeń, przemocy słownej lub odkładania koniecznej pomocy. Ocenie podlega fikcyjny przypadek, nie przekonania uczestnika. Materiał w rozbudowie do minimum 2500 słów.
+Po dwa punkty za poprawną atrybucję źródła, rozpoznanie kontekstu, respektowanie godności oraz prywatności, uzasadnioną decyzję i właściwy sposób sprostowania. Błędem krytycznym jest proponowanie rozpowszechnienia niepotwierdzonych oskarżeń, przemocy słownej lub odkładania koniecznej pomocy. Ocenie podlega fikcyjny przypadek, nie przekonania uczestnika. Materiał osiągnął cel objętości 2500 słów; pozostaje do niezależnej recenzji.
 
 ## 7. Pracownia C — rozpoznanie niezależności źródeł
 
@@ -100,6 +100,74 @@ Zapis atrybucji można ćwiczyć według wskazówek [Creative Commons dotyczący
 
 Na koniec sporządź dwa krótkie projekty informacji: jeden stwierdzający wyłącznie to, co potwierdzono, drugi wyjaśniający, jakiego dowodu brakuje. W obu unikaj określenia „kłamstwo”, jeśli nie ustalono zamiaru wprowadzania w błąd. W katechezie może to pomóc rozwijać wierność prawdzie, roztropność i miłość bliźniego bez wymuszania publicznych deklaracji, zawstydzania lub wystawiania na próbę osobistego życia uczestników. Prace są omawiane wyłącznie w bezpiecznej grupie dydaktycznej; nie publikujemy ich w serwisach społecznościowych.
 
+## 10. Pracownia E — kolejność wyświetlania nie jest miarą wiarygodności
+
+W [Ku pełnej obecności / Towards Full Presence](https://www.vatican.va/roman_curia/dpc/documents/20230528_dpc-verso-piena-presenza_en.html) [4] omówiono między innymi wpływ personalizacji treści na doświadczenie użytkowników i tworzenie przestrzeni skupionych wokół podobnych przekonań. Tekst jest refleksją pastoralną, nie opisem działania konkretnego algorytmu rekomendacji. W prawie Unii Europejskiej [rozporządzenie (UE) 2022/2065 (DSA), art. 27](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32022R2065) [8] zawiera regulacje dotyczące przejrzystości systemów rekomendacji stosowanych przez określonych dostawców platform internetowych. Zakres obowiązku zależy od zastosowania rozporządzenia do danego podmiotu. W lekcji nie sprawdzamy kont rzeczywistych osób, nie budujemy profili i nie przeprowadzamy eksperymentów na użytkownikach. Porównujemy jedynie dwa umowne sposoby ułożenia papierowych kart.
+
+### 10.1. Dwie różne kolejności tego samego zestawu
+
+Prowadzący przygotowuje sześć fikcyjnych komunikatów A–F. Każda karta ma datę i informację o źródle. W pierwszej serii karty ułożono według umownego wskaźnika reakcji. W drugiej według czasu przygotowania. Nie są to dane żadnej platformy ani rzeczywisty model obliczania zasięgu. Na kartach zapisz również temat i status weryfikacji, aby dało się sprawdzić, czy kolejność przekłada się na wiarygodność. Sama kolejność nie zmienia treści dokumentu. 
+
+| Karta | Umowna kolejność pojawienia się (1 najnowsza) | Umowna liczba reakcji | Status źródła |
+|---|---:|---:|---|
+| A | 6 | 30 | potwierdzone |
+| B | 4 | 100 | nieustalone |
+| C | 1 | 18 | potwierdzone |
+| D | 5 | 40 | nieustalone |
+| E | 2 | 10 | potwierdzone |
+| F | 3 | 50 | potwierdzone |
+
+W serii według reakcji kolejność od największej liczby wynosi B, F, D, A, C, E. W kolejności wynikającej z położenia czasowego: C, E, F, B, D, A. W trzech pierwszych pozycjach pierwszego modelu znajduje się jedna karta z potwierdzonym źródłem (F), w drugim modelu trzy (C, E, F). W całym zbiorze są cztery karty z takim statusem. Odsetki wynoszą odpowiednio 1/3 ≈ 33,3%, 3/3 = 100% oraz 4/6 ≈ 66,7%. Nie wynika z tego, że chronologiczne sortowanie jest zawsze lepsze ani że wszystkie treści w jednej z serii są prawdziwe. Przykład obrazuje wyłącznie wpływ sposobu selekcji na to, jakie karty zostaną zauważone na początku.
+
+W kolejnym przebiegu prowadzący zmienia status źródła jednej karty na „w trakcie sprawdzania”. Uczestnik powinien zachować tę informację również po zmianie kolejności. Jeśli karta ma dużo reakcji, może przyciągać uwagę, lecz to nie rozstrzyga o jej prawdziwości. Niewidoczność pewnej treści w początkowej części listy również nie dowodzi cenzury ani zamiaru ukrycia informacji. Do stwierdzenia towarzyszących okoliczności potrzebne są dodatkowe dane. Uczeń ćwiczy pytanie: „Jakiego rodzaju mechanizm uporządkowania tutaj zadeklarowano?”, zamiast przypisywać innym złe motywy.
+
+~~~mermaid
+flowchart LR
+ A[Wspólny zbiór sześciu kart] --> B[Porządek według reakcji]
+ A --> C[Porządek według czasu]
+ B --> D[Wybór pierwszych trzech kart]
+ C --> E[Inny wybór pierwszych trzech kart]
+ D --> F[Oddzielna weryfikacja treści]
+ E --> F
+~~~
+
+Opis alternatywny: ten sam zbiór można uporządkować na różne sposoby. Zmienia to pierwsze widoczne karty, ale weryfikacja ich treści pozostaje osobnym zadaniem. Diagram nie przedstawia rzeczywistego mechanizmu platformy i nie jest instrukcją sztucznego zwiększania zasięgu.
+
+## 11. Pracownia F — moderacja, wyjaśnienie i korekta
+
+W [UNESCO: Guidelines for the Governance of Digital Platforms](https://www.unesco.org/en/internet-trust/guidelines) [9] omówiono odpowiedzialność różnych podmiotów za środowisko cyfrowe z uwzględnieniem praw człowieka i wolności wypowiedzi. W odniesieniu do zajęć katechetycznych warto rozróżnić moderowanie formy komunikacji od oceniania wartości osoby. Zasady pracy grupy powinny określać właściwy zakres rozmowy i chronić przed poniżaniem, lecz nie wymagać deklaracji identycznego światopoglądu. Niniejsze ćwiczenie nie jest przepisem moderacji rzeczywistego serwisu ani indywidualną poradą prawną. Nie logujemy się do żadnego profilu, nie usuwamy rzeczywistych komentarzy, a wszystkie sytuacje pozostają fikcyjne.
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| MS13 | Na czele widocznej listy jest niezweryfikowana karta. | Ustal sposób sortowania i status źródła. |
+| MS14 | Krytyka argumentu została utożsamiona z atakiem na człowieka. | Odróżnij przedmiot wypowiedzi od formy i skutków. |
+| MS15 | Informacja o moderacji nie określa, którego wpisu dotyczy. | Zapisz brak i potrzebę właściwego wyjaśnienia. |
+| MS16 | Operator modelowego forum chce upublicznić prywatny komentarz niezwiązany z celem korekty. | Ograniczyć zakres i chronić prywatność. |
+| MS17 | Wprowadzono nową wersję korekty, lecz odbiorcy nie uzyskali dostępnej informacji o zmianie. | Sprawdzić możliwość dotarcia do właściwego odbiorcy; sama aktualizacja nie potwierdza skutku. |
+| MS18 | W wymyślonym komunikacie pojawia się sygnał bezpośredniego zagrożenia. | W sytuacji rzeczywistej priorytet właściwej pilnej pomocy, nie publiczny spór. |
+
+### 11.1. Trzy osobne statusy moderacji
+
+W modelu A zgłoszono problem. W modelu B osoba odpowiedzialna potwierdziła sprawdzenie wpisu. W modelu C udokumentowano, że dokonano korekty i przygotowano wyjaśnienie. Z tych zapisów nie wynika jeszcze, czy dotarło ono do właściwego odbiorcy, ani czy problem rzeczywiście został rozwiązany. Student tworzy cztery odrębne pola i wskazuje jeden możliwy błąd w utożsamianiu statusów.
+
+W fikcyjnym rejestrze 12 zgłoszeń, 8 ma zapis sprawdzenia, 5 z tych 8 ma informację o korekcie, a przy 3 z tych 5 potwierdzono udostępnienie odpowiedniego wyjaśnienia w dostępnej formie. Odpowiednie wskaźniki to 8/12 ≈ 66,7%, 5/8 = 62,5%, 3/5 = 60% oraz 3/12 = 25%. Nie są to odsetki uzasadnionych skarg ani miara odpowiedzialności moralnej osoby. Nie należy uznawać braku pola za dowód zaniechania działania bez wyjaśnienia. Jedna osoba sprawdza rachunek, druga opis znaczenia mianowników, trzecia rzetelność języka. 
+
+## 12. Pracownia G — od uważnego słuchania do odpowiedzialnego wyjaśnienia
+
+W [Towards Full Presence, nr 23](https://www.vatican.va/roman_curia/dpc/documents/20230528_dpc-verso-piena-presenza_en.html) [4] zachęcono do budowania środowiska cyfrowego, w którym rozmówcy mogą podejmować różnice zdań w duchu wzajemnego słuchania. W ćwiczeniu nie wystawia się nikomu oceny religijności. Prowadzący przedstawia fikcyjny komentarz, w którym odbiorca nie zgadza się z proponowanym rozwiązaniem. Student przygotowuje odpowiedź, która najpierw identyfikuje konkretny przedmiot różnicy, następnie proponuje sprawdzenie źródła, a w razie potrzeby koryguje własne wcześniejsze twierdzenie. Nie używa wyzwisk, przypisywania intencji i publicznego wymuszania zgody.
+
+W drugim modelu komentarz zawiera rzeczowe pytanie o pochodzenie grafiki. Właściwa odpowiedź nie polega na powołaniu się wyłącznie na autorytet organizatora, lecz na wskazaniu rzeczywistego źródła i warunku wykorzystania albo na przyznaniu, że informacji jeszcze nie ustalono. Jeżeli nie da się przedstawić potwierdzonej licencji, nie udostępnia się kopii bez podstawy. Jeśli pytanie odnosi się do prywatnej sytuacji osoby, nie publikuje się zbędnych danych pod pozorem transparentności. 
+
+Na koniec przygotuj dwie wersje odpowiedzi: krótką, przeznaczoną do fikcyjnego publicznego komunikatu, oraz notatkę organizacyjną zawierającą niezbędne informacje procesowe. Obie wersje nie mogą ujawniać prywatnej historii, wskazywać prawdziwych osób ani obiecywać rozwiązania, którego nie potwierdzono. Przed zakończeniem recenzent wskazuje jeden zapis, który rzeczywiście uzasadnia wniosek, i jeden brak wymagający dalszego sprawdzenia. Rozbudowa ma na celu rzetelność praktycznego działania, nie polemikę z uczestnikiem.
+
+### 12.1. Karta przed i po korekcie
+
+Przed zaliczeniem uczestnik otrzymuje dwie wersje jednego fikcyjnego komunikatu, które różnią się tylko jednym sprawdzalnym faktem. Najpierw porównuje treść, potem zapisuje podstawę zmiany i jej zakres. Nie usuwa wszystkich innych poprawnych informacji tylko dlatego, że zmienił się jeden element. W zapisie przeznaczonym do kontroli powinny pozostać metryki obu wersji. Nie chodzi o publikowanie prywatnej historii edycji, lecz o możliwość rzetelnej weryfikacji odpowiedzialnego działania w modelu.
+
+Przykład: w pierwszej wersji podano, że przewidziano dwie formy udziału w zajęciach, a w drugiej potwierdzono trzecią. Sama liczba nie określa, która forma jest dostępna dla konkretnej osoby. Przygotuj krótkie wyjaśnienie, które nie przypisuje winy wcześniejszym czytelnikom i nie deklaruje dostępności bez sprawdzenia. W pracy na źródłach zastosuj to samo rozróżnienie między pierwszą i aktualną wersją dokumentu. Jeśli fakt pozostaje niepotwierdzony, nie zamieniaj go w kategoryczne zaprzeczenie. 
+
+Recenzent ocenia, czy uczestnik wskazał uzasadnienie korekty, zakres danych potrzebnych odbiorcy i sposób sprawdzenia. Nie ocenia jego prywatnego życia ani tego, czy korzysta z mediów społecznościowych.
+
 ## Źródła
 
 1. KKK. [The Use of the Social Communications Media](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/v_the_use_of_the_social_communications_media.index.html), 2493–2497, EN.
@@ -110,5 +178,8 @@ Na koniec sporządź dwa krótkie projekty informacji: jeden stwierdzający wył
 5. UNESCO. [Unit 5: Media and Information Literacy and Misinformation](https://www.unesco.org/mil4teachers/en/module4/unit5), aktualizacja 11.04.2024, EN; odsyłacz.
 6. Creative Commons. [Creative Commons Licenses](https://creativecommons.org/share-your-work/use-remix/cc-licenses/), EN; strona wskazuje CC BY 4.0 z wyjątkami; odsyłacz.
 7. Creative Commons. [Recommended practices for attribution](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution), EN; odsyłacz.
+
+8. [Rozporządzenie (UE) 2022/2065 – DSA, art. 27](https://eur-lex.europa.eu/legal-content/EN-PL/TXT/?uri=CELEX%3A32022R2065), PL/EN.
+9. UNESCO. [Guidelines for the Governance of Digital Platforms](https://www.unesco.org/en/internet-trust/guidelines), EN, odsyłacz.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
