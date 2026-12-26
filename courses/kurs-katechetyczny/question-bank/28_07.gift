@@ -1,0 +1,36 @@
+// 28.7 Szacunek dla osobowej odrębności dziecka; import Moodle nieprzetestowany.
+::KAT2807_01 Fakt::Dziecko nie odpowiedziało na propozycję występu. Co wiemy na pewno? {
+=Nie odpowiedziało w opisanej chwili.#Obserwacja nie przesądza motywu.
+~Nie szanuje dorosłych.#Nie respektuje zasad opisanych w temacie.
+~Nie ma wiary.#Nie respektuje zasad opisanych w temacie.
+}
+
+::KAT2807_02 Granica::Która granica ma odpowiednie uzasadnienie? {
+=Ograniczenie głośnych ćwiczeń w porze odpoczynku.#Ograniczamy konkretną uciążliwość, nie godność osoby.
+~Zakaz zainteresowań odmiennych od gustu opiekuna.#Nie respektuje zasad opisanych w temacie.
+~Zakaz pytań o decyzję dorosłego.#Nie respektuje zasad opisanych w temacie.
+}
+
+::KAT2807_03 Wybór::Jak rozumieć wysłuchanie dziecka? {
+=Uwzględnić jego zdanie stosownie do wieku i sytuacji.#Wysłuchanie pozostaje zgodne z odpowiedzialnością dorosłego.
+~Przekazać mu wszystkie obowiązki opiekuna.#Nie respektuje zasad opisanych w temacie.
+~Wysłuchać wyłącznie, gdy zgadza się z dorosłym.#Nie respektuje zasad opisanych w temacie.
+}
+
+::KAT2807_04 Prywatność::Zajęcia wymagają ujawnienia prywatnej historii. Co zmienić? {
+=Zapewnić równoważny fikcyjny przypadek.#Własne przeżycia nie są materiałem obowiązkowym.
+~Wymusić ujawnienie dla zaliczenia.#Nie respektuje zasad opisanych w temacie.
+~Przekazać historię całej grupie.#Nie respektuje zasad opisanych w temacie.
+}
+
+::KAT2807_05 Ochrona::Dziecko informuje o bezpośredniej groźbie przemocy. Co jest najważniejsze? {
+=Zapewnić ochronę i zwrócić się o właściwą pomoc.#Bezpieczeństwo ma pierwszeństwo.
+~Obiecać całkowitą tajemnicę.#Nie respektuje zasad opisanych w temacie.
+~Zorganizować niezwłoczną konfrontację.#Nie respektuje zasad opisanych w temacie.
+}
+
+::KAT2807_06 Wiara::Uczeń zgłasza wątpliwość dotyczącą nauczania. Jak odpowiedzieć? {
+=Wysłuchać i wskazać rzetelne źródło oraz rozróżnić opinię.#Wyjaśnianie nie wymaga przymusu.
+~Ocenić godność ucznia według odpowiedzi.#Nie respektuje zasad opisanych w temacie.
+~Wymusić deklarację przed grupą.#Nie respektuje zasad opisanych w temacie.
+}

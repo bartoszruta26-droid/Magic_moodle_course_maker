@@ -1680,7 +1680,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.7. Szacunek dla osobowej odrębności dziecka
 - Plik: `28_07_szacunek_dla_osobowej_odrebnosci_dziecka.md`
-- Status: do opracowania
+- Status: materiał praktyczny do dalszej rozbudowy i recenzji
+- [Materiał praktyczny](28_07_szacunek_dla_osobowej_odrebnosci_dziecka.md)
+- [Bank pytań GIFT](question-bank/28_07.gift)
 
 #### 28.8. Znaczenie relacji ojca i matki
 - Plik: `28_08_znaczenie_relacji_ojca_i_matki.md`
