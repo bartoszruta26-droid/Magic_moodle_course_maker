@@ -301,6 +301,28 @@ W repozytorium pozostają tylko odnośniki. Nie kopiowano filmów, klatek, logo 
 
 Bank powtórkowy: 12 pytań GIFT do lekcji 16.6 **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Pytania pomagają ćwiczyć opis decyzji, a nie samodzielne wykonywanie procedur.
 
+
+## 16.6.16. Stacja interpretacji aktualizacji ADA 2027: czucie ochronne i ocena ryzyka stopy
+
+**Cel:** rozróżnić wynik przesiewowej oceny czucia ochronnego od diagnostyki przyczyn dolegliwości czuciowych. [ADA, Standards of Care in Diabetes 2027, rozdział 12](https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards) aktualizuje rozdział dotyczący neuropatii i stopy cukrzycowej. W części dotyczącej utraty czucia ochronnego zaleca łączenie monofilamentu 10 g z co najmniej jedną dodatkową oceną neurologiczną; podkreśla też, że sam monofilament nie wyklucza wczesnej polineuropatii cukrzycowej. Jest to źródło ze Stanów Zjednoczonych, do porównania z właściwymi procedurami krajowymi. Nie jest upoważnieniem kursanta do samodzielnej kwalifikacji stopy, wykonywania świadczenia ani leczenia.
+
+W tej stacji wszystkie dane o wynikach są hipotetyczne. Nie bada się rzeczywistych stóp kursantów, nie używa monofilamentu, kamertonu ani bodźców ostrych. Prowadzący podaje opisy sporządzone przez fikcyjnego uprawnionego badającego. Uczestnik odróżnia stwierdzony ubytek czucia, brak pomiaru, niepewność wyniku i zgłoszone dolegliwości.
+
+| Karta | Fikcyjna informacja | Wniosek do przekazania |
+|---|---|---|
+| A | Monofilament prawidłowy; osoba zgłasza pieczenie stóp | Nie wyklucza wczesnej neuropatii; potrzebna ocena właściwa dla objawów |
+| B | Monofilament nieprawidłowy, dodatkowa próba nieprzeprowadzona | Zachowaj wynik i wskaż brak uzupełniającej oceny |
+| C | Dwie przyjęte w protokole próby nieprawidłowe | Dane wspierają ocenę utraty czucia ochronnego; nie ustalaj przyczyny |
+| D | Brak danych skórnych i naczyniowych | Nie klasyfikuj całościowego ryzyka stopy jako niskiego |
+| E | Osoba zgłasza nagłą, nową jednostronną zmianę czucia | Pilna ocena zgodnie z kontekstem; nie zakładaj przewlekłej neuropatii |
+| F | Wynik ograniczony bólem i niemożliwą do ustalenia współpracą | Zapisz ograniczenie; nie wpisuj zera ani normy |
+
+W każdym przypadku rozróżnij także możliwość występowania innych przyczyn neuropatii od samego faktu rozpoznania cukrzycy. Nowa, szybko postępująca lub nietypowa zmiana wymaga właściwej oceny, a nagły jednostronny deficyt może wymagać pilnej ścieżki udarowej. Nie zastępuj jej ponawianiem rutynowych prób czucia. 
+
+### Karta kompletności a ocena kliniczna
+
+Fikcyjny zestaw pięciu raportów zawiera cztery wyniki czucia ochronnego oraz trzy dodatkowe oceny neurologiczne. Kompletność tych pól wynosi odpowiednio 4/5 = 80% i 3/5 = 60%. Nie można wyznaczyć na podstawie tych liczebności dokładnej liczby osób z kompletnym zestawem obu ocen: trzeba porównać poszczególne wiersze. Braku danych naczyniowych lub skórnych nie zastępuj potwierdzeniem prawidłowego wyniku. Na zakończenie przedstaw krótkie przekazanie: zawartość raportu, ograniczenia i następny krok. Nie proponuj częstotliwości badań lub decyzji terapeutycznych bez właściwego kontekstu klinicznego i uprawnień.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia, Narodowy Fundusz Zdrowia. Niespodziewany udar [Internet]. [Pacjent.gov.pl](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar).
@@ -312,3 +334,4 @@ Bank powtórkowy: 12 pytań GIFT do lekcji 16.6 **(plik źródłowy dla prowadz�
 7. World Health Organization. WHO Disability Assessment Schedule 2.0 (WHODAS 2.0) [Internet]. [WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule).
 8. Heutehaus L, Schuld C, Solinas D, Hensel C, Kämmerer T, Weidner N, et al. Revisiting the examination of sharp/dull discrimination as clinical measure of spinothalamic tract integrity. Front Neurol. 2021;12:677888. [doi:10.3389/fneur.2021.677888](https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2021.677888/full).
 9. Armstrong AJ, Clark JM, Ho DT, Payne CJ, Nolan S, Goodes LM, et al. Achieving assessor accuracy on the International Standards for Neurological Classification of Spinal Cord Injury. Spinal Cord. 2017;55:994–1001. [doi:10.1038/sc.2017.67](https://www.nature.com/articles/sc201767).
+10. American Diabetes Association Professional Practice Committee. 12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). [doi:10.2337/dc27-S012](https://doi.org/10.2337/dc27-S012). Dostęp 26.12.2026.
