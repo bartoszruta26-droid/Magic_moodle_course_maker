@@ -1,0 +1,71 @@
+::NATU_09_01_01_bilans::Model 2 A odpowiada 1 B. Co zachowuje zamknięta plansza? {
+=A plus dwa B#To liczba pól elementarnych.
+~A plus B#Nie uwzględnia różnych współczynników.
+~B minus A#Nie jest wielkością zachowaną w modelu.
+}
+
+::NATU_09_01_02_postep::Ubyło osiem A i przybyły cztery B. Jaki postęp netto? {
+=Cztery zdarzenia#Dzielimy ubytek A przez dwa.
+~Osiem zdarzeń#To ubytek symbolu A, nie postęp.
+~Dwanaście zdarzeń#Sumowanie różnych symboli nie daje postępu.
+}
+
+::NATU_09_01_03_brak::Brak A można wyprowadzić z bilansu. Jak zapisać rezultat? {
+=Jako wartość warunkową obok braku#To wniosek z modelu, nie odczyt.
+~Jako odczyt źródłowy#Nie było odczytu A.
+~Jako dowód pomyłki B#Brak nie rozstrzyga przyczyny.
+}
+
+::NATU_09_01_04_okno::Przyrost sześć B w okresie od czasu dwa do cztery. Jaka średnia? {
+=Trzy B na okres#Długość okna to dwa.
+~Sześć B na okres#Nie podzielono przez długość okna.
+~Dwa B na okres#Nie jest to iloraz sześciu i dwóch.
+}
+
+::NATU_09_01_05_koniec::Dwa układy kończą na 24 B. Co wynika bez dodatkowych informacji? {
+=Równe końcowe liczby B#Tylko to potwierdza zapis.
+~Równe chwilowe szybkości#Dane tego nie wykazują.
+~Taka sama liczba zdarzeń ogółem#Nie znamy przeciwnych strumieni.
+}
+
+::NATU_09_01_06_kataliza::Co zmienia katalizator w zamkniętym odwracalnym modelu przy niezmienionych warunkach? {
+=Drogę i tempo dochodzenia do równowagi#Nie zmienia położenia równowagi.
+~Stechiometryczny współczynnik modelu#Nie wynika to z katalizy.
+~Zawsze końcowy udział produktu#Nie wynika to z samej katalizy.
+}
+
+::NATU_09_01_07_netto::Osiem zdarzeń w każdym kierunku. Ile zdarzeń netto? {
+=Zero#Różnica wynosi zero.
+~Szesnaście#To liczba zdarzeń ogółem.
+~Osiem#To liczba w pojedynczym kierunku.
+}
+
+::NATU_09_01_08_ruch::Stan B nie zmienił się, ale wystąpiło po osiem zdarzeń w obu kierunkach. Co wiadomo? {
+=Był ruch przy zerowej zmianie netto#Dwa opisy nie są równoważne.
+~Nie było żadnych przemian#Zapisano szesnaście zdarzeń.
+~Zawsze osiągnięto równowagę termodynamiczną#Jedno okno nie wystarcza do dowodu.
+}
+
+::NATU_09_01_09_granica::W układzie dodano jeden B i usunięto cztery B. Co wnosi wymiana? {
+=Minus trzy B#Dopływ pomniejszamy o odpływ.
+~Plus pięć B#Suma nie jest zmianą netto.
+~Zero B#Nierówne liczby przepływów nie kompensują się.
+}
+
+::NATU_09_01_10_jednostka::Przyrost 16 B przez dwa okresy przy V cztery. Jaka wartość na V i czas? {
+=Dwa B na V i okres#Dzielimy przez osiem.
+~Osiem B na V i okres#To przyrost na czas bez objętości.
+~Cztery B na V i okres#Pominięto czas.
+}
+
+::NATU_09_01_11_remis::Q1 ma 4 B na okres i V dwa, Q2 ma 8 B na okres i V cztery. Co wynika? {
+=Równe przyrosty na V i okres#Oba wynoszą dwa.
+~Q2 jest dwa razy większy według każdej miary#Wartości odniesione są równe.
+~Q1 zawsze ma większy stan końcowy#Nie znamy stanów początkowych.
+}
+
+::NATU_09_01_12_stan::Dane zawierają tylko przyrost, V i czas. Czy wyznaczymy końcowe B na V? {
+=Nie bez stanu początkowego#Przyrost nie jest stanem.
+~Tak z samego przyrostu na czas#Nie uwzględnia początkowej ilości.
+~Tak z samego V#Brak liczby symboli na początku.
+}

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="t d">
+<title id="t">Cztery osie biochemicznego modelu papierowego</title>
+<desc id="d">A: dwa A odpowiadają jednemu B i zachowują dwa pola. B: dwie drogi dają odmienne przebiegi do wspólnego stanu. C: przeciwne strumienie po osiem dają zero netto, szesnaście ogółem. D: dwa układy różnej wielkości dają tę samą wartość na jednostkę przestrzeni i czasu.</desc>
+<rect width="1000" height="610" rx="20" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#173047">
+<text x="35" y="46" font-size="27" font-weight="bold">Szybkość, stan i równowaga • 4 osie</text>
+<text x="35" y="72" font-size="15">Oryginalny model papierowy • symbole nie reprezentują danych biologicznych</text>
+<rect x="25" y="92" width="460" height="235" rx="14" fill="#ffffff" stroke="#154d86" stroke-width="2"/>
+<text x="45" y="125" font-size="21" font-weight="bold">A. Liczba kart ≠ liczba pól</text>
+<rect x="60" y="165" width="53" height="56" fill="#cfe5ff" stroke="#154d86"/><rect x="120" y="165" width="53" height="56" fill="#cfe5ff" stroke="#154d86"/>
+<text x="77" y="200" font-size="24">A</text><text x="137" y="200" font-size="24">A</text>
+<text x="193" y="199" font-size="25">⇄</text><rect x="230" y="165" width="106" height="56" fill="#d8f6df" stroke="#187447"/><path d="M283 165V221" stroke="#187447" stroke-width="2"/><text x="274" y="200" font-size="24">B</text>
+<text x="45" y="265" font-size="18">2 pola po obu stronach • A + 2B</text>
+<rect x="515" y="92" width="460" height="235" rx="14" fill="#ffffff" stroke="#154d86" stroke-width="2"/>
+<text x="535" y="125" font-size="21" font-weight="bold">B. Droga i stan końcowy</text>
+<path d="M555 255V145 M555 255H930" stroke="#173047" stroke-width="2" fill="none"/>
+<path d="M555 255Q630 146 740 146H930" stroke="#155dc0" fill="none" stroke-width="5"/><path d="M555 255Q800 210 930 146" stroke="#a75413" fill="none" stroke-width="5"/>
+<text x="535" y="295" font-size="17">Dwie drogi • wspólny punkt końcowy</text>
+<rect x="25" y="350" width="460" height="235" rx="14" fill="#ffffff" stroke="#154d86" stroke-width="2"/>
+<text x="45" y="385" font-size="21" font-weight="bold">C. Ruch w dwóch kierunkach</text>
+<circle cx="110" cy="460" r="32" fill="#cfe5ff" stroke="#154d86"/><circle cx="395" cy="460" r="32" fill="#d8f6df" stroke="#187447"/>
+<text x="101" y="468" font-size="24">A</text><text x="385" y="468" font-size="24">B</text>
+<path d="M155 441H349l-15 -8m15 8l-15 8 M349 479H155l15 -8m-15 8l15 8" stroke="#173047" stroke-width="3" fill="none"/>
+<text x="241" y="428" font-size="18">8</text><text x="241" y="509" font-size="18">8</text><text x="45" y="556" font-size="18">Netto 0 • ogółem 16</text>
+<rect x="515" y="350" width="460" height="235" rx="14" fill="#ffffff" stroke="#154d86" stroke-width="2"/>
+<text x="535" y="385" font-size="21" font-weight="bold">D. Wspólna podstawa</text>
+<rect x="550" y="425" width="100" height="55" fill="#cfe5ff" stroke="#154d86"/><rect x="550" y="490" width="200" height="55" fill="#cfe5ff" stroke="#154d86"/>
+<text x="665" y="460" font-size="18">8 / (2 × 2) = 2</text><text x="765" y="525" font-size="18">16 / (4 × 2) = 2</text>
+<text x="535" y="570" font-size="17">Różna ilość • równa wartość na V i τ</text>
+</g>
+</svg>
