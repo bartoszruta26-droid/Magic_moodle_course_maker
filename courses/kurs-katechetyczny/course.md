@@ -369,7 +369,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 6.1. Prawo wieczne (lex aeterna)
 - Plik: [06_01_prawo_wieczne_lex_aeterna.md](06_01_prawo_wieczne_lex_aeterna.md)
-- Status: materiał praktyczny w rozbudowie (1580 słów treści), do recenzji
+- Status: materiał praktyczny rozbudowany (2506 słów treści), do recenzji
 - [H5P do pilotażu](h5p/06_01_mapa_prawa_wiecznego.h5p)
 
 #### 6.2. Prawo Boże objawione (lex divina)
