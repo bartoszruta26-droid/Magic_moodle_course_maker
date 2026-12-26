@@ -81,6 +81,36 @@ Przedział referencyjny opisuje oczekiwane wartości dla zdefiniowanej populacji
 
 Identyfikator fikcyjny; nazwa analitu; materiał i czas; jednostka; przeliczenie; ograniczenia; dane brakujące; odbiorca i sposób przekazania informacji. Punktacja 0–2 za klasyfikację związków, rachunki, kontrolę jakości, interpretację ograniczeń i granice kompetencji. Wymagamy 8/10 oraz braku błędu krytycznego: przypisania diagnozy pojedynczej liczbie, zalecenia samodzielnej zmiany leczenia czy odwlekania pilnej pomocy.
 
+## 8.1. Pracownia D — ograniczona przepustowość modelu a rzeczywista kinetyka
+
+[OpenStax Biology 2e, 6.5 Enzymes](https://openstax.org/books/biology-2e/pages/6-5-enzymes) [5] oraz [OpenStax Microbiology, 8.1](https://openstax.org/books/microbiology/pages/8-1-energy-matter-and-enzymes) [6] przedstawiają katalizę, zależność działania enzymów od warunków oraz możliwość nasycenia przy zwiększaniu stężenia substratu. Na potrzeby wprowadzenia do zagadnienia przygotujemy umowny model żetonowy. Nie wykorzystujemy enzymów, odczynników, próbek biologicznych ani doświadczeń na ludziach. Model nie jest eksperymentem kinetycznym i nie pozwala obliczać parametrów biologicznych.
+
+W każdej z czterech niezależnych prób przyjmujemy jednakowy abstrakcyjny okres oraz maksymalną przepustowość czterech żetonów w tym okresie. Każdy przetworzony żeton odpowiada jednemu umownemu produktowi. Nie przedstawiamy tej reguły jako dokładnego równania enzymatycznego. W rzeczywistych układach zachodzą złożone zależności m.in. stężenia, aktywności, warunków reakcji i czasu.
+
+| Próba | Żetony wejściowe | Żetony produktu | Pozostałe żetony |
+|---|---:|---:|---:|
+| 1 | 1 | 1 | 0 |
+| 2 | 3 | 3 | 0 |
+| 3 | 5 | 4 | 1 |
+| 4 | 7 | 4 | 3 |
+
+Zasada modelowa: liczba produktów to mniejsza z liczb: liczba żetonów wejściowych i cztery. W równym okresie próby 3 i 4 mają taką samą średnią przepustowość, mimo odmiennego wejścia. Pozostałe żetony obliczamy przez różnicę wejście minus produkt. W próbie 4 to 7 − 4 = 3. Oblicz odsetek przetworzonych żetonów w próbach 3 (4/5 = 80%) i 4 (4/7 ≈ 57,1%). Nie są to wyniki reakcji biologicznej, wskaźniki aktywności enzymów medycznych ani miary zdrowia. Nie można z nich wyprowadzić zaleceń zwiększenia ilości substancji w organizmie.
+
+## 8.2. Pracownia E — od schematu do krytycznego wniosku
+
+Podziel uczestników na pary. Jedna osoba opisuje model: czas, regułę, wejście i wynik. Druga wskazuje różnicę między tymi informacjami a rzeczywistą aktywnością enzymu w próbce. Następnie zamieniają się zadaniami. Nie przeprowadzamy rzeczywistych oznaczeń ani nie zmieniamy środowiska biologicznego.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| BM1 | W próbie 4 produkt uznano za 7, bo wejście wynosiło 7 | Odczytać osobno wejście i produkt. |
+| BM2 | W próbach 3 i 4 stwierdzono dwukrotny wzrost szybkości | Przepustowość jest taka sama przy równym czasie. |
+| BM3 | Odsetek żetonów potraktowano jako oznaczenie enzymu w U/L | Model nie ma biologicznych jednostek. |
+| BM4 | Przy porównaniu zmieniono czas próby | Nie porównywać samych ilości bez czasu. |
+| BM5 | Z modelu wyprowadzono dawkę suplementu | Brak danych biologicznych i klinicznych; wniosek nieuprawniony. |
+| BM6 | Brak wyniku zastąpiono liczbą 0 | Brak informacji nie oznacza zerowej aktywności. |
+
+[H5P — ograniczona przepustowość modelu](h5p/09_01_model_przepustowosci_enzymatycznej.h5p) zawiera klikaną infografikę, cztery wybierane etapy pokazujące wejście, produkt i resztę jako kolorowe żetony, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z wyjaśnieniami. Alternatywa tekstowa: tabela §8.1. Animacja przedstawia cztery odrębne próby, nie przebieg jednej reakcji. Pakiet content-only wymaga bibliotek z manifestu. Import, widoczne odtwarzanie i test dostępności Moodle pozostają otwarte.
+
 ## 9. Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. Metabolism and Nutrition. https://openstax.org/books/anatomy-and-physiology-2e/pages/24-introduction
@@ -88,4 +118,7 @@ Identyfikator fikcyjny; nazwa analitu; materiał i czas; jednostka; przeliczenie
 3. ADA. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
 4. KDIGO. Clinical Practice Guideline for Evaluation and Management of CKD. 2024. https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf
 
-Dostęp: 24.12.2026. Przed publikacją wymagana recenzja biochemiczna i medyczna oraz próba importu Moodle.
+5. OpenStax. [Biology 2e, 6.5 Enzymes](https://openstax.org/books/biology-2e/pages/6-5-enzymes), EN.
+6. OpenStax. [Microbiology, 8.1 Energy, Matter, and Enzymes](https://openstax.org/books/microbiology/pages/8-1-energy-matter-and-enzymes), EN.
+
+Nowe źródła odczytano 26.12.2026, odsyłacze bez reprodukcji. Pierwotny dostęp: 24.12.2026. Przed publikacją wymagana recenzja biochemiczna i medyczna oraz próba importu Moodle.
