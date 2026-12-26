@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="tit des">
+<title id="tit">Skład i skala trzech papierowych pudełek</title>
+<desc id="des">P ma 10 A,20 B,30 C, suma60; Q 20 A,40 B,60 C, suma120; R 10 A,40 B,30 C suma80. P i Q mają ten sam skład; R ma inny, mimo że A pozostało 10. A do B to 1/2,1/2,1/4.</desc>
+<rect width="900" height="510" fill="#eff4fa"/>
+<text x="24" y="34" font-family="sans-serif" font-size="21" font-weight="bold" fill="#123046">Skład i skala — żetony papierowe, nie pomiar</text>
+<g font-family="sans-serif" font-size="16" fill="#123046">
+<rect x="22" y="54" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="82" font-weight="bold">A. Liczby żetonów i suma</text>
+<text x="40" y="120">P</text><text x="40" y="165">Q</text><text x="40" y="210">R</text>
+<g stroke="#123046"><rect x="62" y="101" width="26" height="30" fill="#cfe4fc"/><rect x="88" y="101" width="52" height="30" fill="#fbe8b6"/><rect x="140" y="101" width="78" height="30" fill="#d0eddd"/><rect x="62" y="146" width="52" height="30" fill="#cfe4fc"/><rect x="114" y="146" width="104" height="30" fill="#fbe8b6"/><rect x="218" y="146" width="156" height="30" fill="#d0eddd"/><rect x="62" y="191" width="26" height="30" fill="#cfe4fc"/><rect x="88" y="191" width="104" height="30" fill="#fbe8b6"/><rect x="192" y="191" width="78" height="30" fill="#d0eddd"/></g>
+<text x="67" y="122" font-size="12">10</text><text x="103" y="122">20</text><text x="165" y="122">30</text><text x="230" y="122">60</text>
+<text x="77" y="167">20</text><text x="151" y="167">40</text><text x="277" y="167">60</text><text x="381" y="167">120</text>
+<text x="67" y="212" font-size="12">10</text><text x="127" y="212">40</text><text x="218" y="212">30</text><text x="281" y="212">80</text>
+<rect x="462" y="54" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="82" font-weight="bold">B. Udziały P i Q identyczne</text>
+<text x="480" y="130">P</text><text x="480" y="182">Q</text>
+<g stroke="#123046"><rect x="510" y="107" width="54" height="36" fill="#cfe4fc"/><rect x="564" y="107" width="108" height="36" fill="#fbe8b6"/><rect x="672" y="107" width="162" height="36" fill="#d0eddd"/><rect x="510" y="160" width="54" height="36" fill="#cfe4fc"/><rect x="564" y="160" width="108" height="36" fill="#fbe8b6"/><rect x="672" y="160" width="162" height="36" fill="#d0eddd"/></g>
+<text x="521" y="130">1/6</text><text x="602" y="130">1/3</text><text x="736" y="130">1/2</text><text x="521" y="183">1/6</text><text x="602" y="183">1/3</text><text x="736" y="183">1/2</text>
+<rect x="22" y="264" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="292" font-weight="bold">C. P → R: A nadal 10</text>
+<text x="40" y="341">P</text><text x="40" y="393">R</text>
+<g stroke="#123046"><rect x="65" y="319" width="54" height="36" fill="#cfe4fc"/><rect x="119" y="319" width="108" height="36" fill="#fbe8b6"/><rect x="227" y="319" width="162" height="36" fill="#d0eddd"/><rect x="65" y="372" width="41" height="36" fill="#cfe4fc"/><rect x="106" y="372" width="162" height="36" fill="#fbe8b6"/><rect x="268" y="372" width="121" height="36" fill="#d0eddd"/></g>
+<text x="75" y="341">1/6</text><text x="158" y="342">1/3</text><text x="288" y="342">1/2</text><text x="72" y="395">1/8</text><text x="166" y="395">1/2</text><text x="311" y="395">3/8</text>
+<text x="39" y="436">Udział A spada; liczba A pozostaje 10.</text>
+<rect x="462" y="264" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="292" font-weight="bold">D. Stosunek A/B</text>
+<text x="487" y="329">P: 10/20 = 1/2</text><text x="487" y="360">Q: 20/40 = 1/2</text><text x="487" y="391">R: 10/40 = 1/4</text>
+<text x="479" y="434">Stosunek nie odtwarza obu ilości osobno.</text>
+<rect x="24" y="473" width="20" height="20" fill="#cfe4fc" stroke="#123046"/><text x="50" y="489">A</text><rect x="91" y="473" width="20" height="20" fill="#fbe8b6" stroke="#123046"/><text x="117" y="489">B</text><rect x="158" y="473" width="20" height="20" fill="#d0eddd" stroke="#123046"/><text x="184" y="489">C</text>
+</g>
+</svg>

@@ -1,0 +1,71 @@
+::ENDO_11_04_01_UDZIAL_X::Jaki jest udział A w pudełku X ze stanowiska A? {
+=60 procent#Sześć spośród dziesięciu żetonów.
+~40 procent#To udział A w Y.
+~6 procent#Sześć to ilość żetonów, nie procent.
+}
+
+::ENDO_11_04_02_KIERUNEK::Co stało się z A przy przejściu od X do Y? {
+=Liczba wzrosła, udział spadł#6 do 8 oraz 60 do 40 procent.
+~Obie miary wzrosły#Udział spadł, mimo wzrostu ilości.
+~Liczba spadła, udział wzrósł#Oba kierunki są odwrotne.
+}
+
+::ENDO_11_04_03_SKALA::Co łączy X i Z w stanowisku A? {
+=Ten sam skład, różna suma#Wszystkie liczby Z są dwukrotnie większe.
+~Ten sam skład i ta sama suma#Suma Z wynosi 20, X wynosi 10.
+~Różny skład, ta sama suma#Udziały są jednakowe.
+}
+
+::ENDO_11_04_04_LOG::Jaka jest wartość logarytmu log2 A przez B w W? {
+=Minus jeden#A przez B to 8 przez 16, czyli połowa.
+~Jeden#Log2 dwóch wynosi jeden, ale tutaj iloraz to połowa.
+~Zero#Zero oznaczałoby iloraz równy jeden.
+}
+
+::ENDO_11_04_05_ZMIANA::Co oznacza spadek log2 stosunku A do B z 1 do minus 1? {
+=Iloraz spadł czterokrotnie#Różnica log2 minus dwa oznacza mnożenie przez jedną czwartą.
+~Liczba A spadła czterokrotnie#A w V i W pozostaje 8.
+~Iloraz spadł o dwa żetony#Logarytm jest skalą stosunku, nie żetonów.
+}
+
+::ENDO_11_04_06_PODKOMPOZYCJA::Jaki jest udział A po pozostawieniu wyłącznie A i B w U? {
+=Dwie trzecie#Cztery spośród sześciu żetonów A i B.
+~40 procent#To udział A w pełnej trójce U.
+~Jeden#To wartość logarytmu stosunku A do B, nie udział.
+}
+
+::ENDO_11_04_07_PANEL::Jaki jest udział D w jego osobnym panelu w T1 i T2? {
+=20 procent w obu#D ma 2 z 10 żetonów drugiego panelu.
+~1,818 i 0,952 procent#To udziały w nieuzasadnionej wspólnej sumie.
+~10 procent w obu#Drugi panel ma sumę 10, ale D wynosi 2.
+}
+
+::ENDO_11_04_08_SUMA::Dlaczego arytmetyczny udział D we wszystkich pięciu liczbach zmalał? {
+=Zmieniła się umowna skala innego panelu#D i E są stałe, lecz wspólna sztuczna suma wzrosła.
+~Liczba D zmalała#D pozostaje 2.
+~Panel D i E zmienił skład#Wewnętrzne udziały pozostają identyczne.
+}
+
+::ENDO_11_04_09_ODNIESIENIE::Czy stosunek udziałów A w pierwszym i D w drugim panelu automatycznie jest bezwzględnym A do D? {
+=Nie, brakuje wspólnego odniesienia skali#Panele mają odrębne jednostki i sumy.
+~Tak, każda proporcja ma sumę 1#To nie ustanawia wspólnej skali między panelami.
+~Tak, jeśli etykiety są zapisane w tym samym wierszu#Wspólny wiersz nie uzgadnia jednostek.
+}
+
+::ENDO_11_04_10_ZERO::Co z log2 A do B dla T3? {
+=Nieokreślony, bo B jest zerem#Nie oblicza się logarytmu stosunku z zerowym mianownikiem.
+~Zero#Zero logarytmu oznaczałoby stosunek jeden.
+~Jeden#Nie podano ilorazu dwóch dodatnich wartości.
+}
+
+::ENDO_11_04_11_BRAK::Czy w T4 brakujący B jest równoznaczny z zerem? {
+=Nie, B nie zapisano#Brak danych nie jest stwierdzonym zerem.
+~Tak, każda kreska oznacza zero#Metadane określają brak zapisu.
+~Tak, bo A i C są znane#Znajomość pozostałych liczb nie określa B.
+}
+
+::ENDO_11_04_12_PUSTE::Czy dla T5 można podzielić wszystkie składniki przez sumę? {
+=Nie, suma wynosi zero#Kompozycja po dzieleniu przez zero jest nieokreślona.
+~Tak, każdy udział wynosi jedną trzecią#Równe udziały nie wynikają z pustego pudełka.
+~Tak, wszystkie udziały wynoszą zero#Nie można wykonać transformacji przez zerowy mianownik.
+}
