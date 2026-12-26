@@ -429,6 +429,8 @@
 - Choroby tkanki łącznej z zajęciem płuc
 - Zajęcie płuc w chorobach układowych
 ### 7.9. Nowotwory układu oddechowego
+
+[Materiał praktyczny](7_9_nowotwory_ukladu_oddechowego.md) · [H5P: mapa raportu](h5p/7_9_mapa_raportu.h5p)
 - Pierwotne nowotwory płuca
 - Guzy śródpiersia i opłucnej
 - Przerzuty do płuc

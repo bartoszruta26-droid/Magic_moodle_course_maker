@@ -62,6 +62,46 @@ Opis alternatywny: nagłe zagrożenie wymaga pilnej pomocy; pozostałe wyniki s�
 
 Ocena: cztery stacje po 5 pkt za poprawność opisu danych, rozróżnienie diagnostyki, arytmetykę i pilność. Błąd polegający na samodzielnym zlecaniu procedury lub opóźnianiu pomocy wymaga ponownego przejścia stacji.
 
+## 5. Pracownia wersji klasyfikacji i źródła stadium
+
+W materiałach dydaktycznych można spotkać zapisy TNM sporządzone przed i po zmianie edycji klasyfikacji. IASLC [5] przedstawia dziewiątą edycję kart zaawansowania nowotworów klatki piersiowej; klasyfikacje dla różnych nowotworów nie są wymienne. Projekt naukowy organizacji wskazuje, że klasyfikacja ewoluuje wraz z nowymi danymi. W ćwiczeniu nie rekonstruujemy indywidualnego stadium z wymiarów i nie przypisujemy kategorii T, N ani M na podstawie pojedynczej cechy. Uczymy się rozpoznać, czy raport rzeczywiście zawiera dane pozwalające odtworzyć sposób zapisu.
+
+Na trzech fikcyjnych kartach podano: datę obrazowania i rozpoznanie kliniczne, wynik badania materiału pooperacyjnego oraz streszczenie narady zespołu. W pierwszej karcie nie ma numeru edycji. W drugiej zapisano kategorię patomorfologiczną, w trzeciej znajduje się wcześniejsza kliniczna ocena. Należy odnotować te płaszczyzny osobno. Samo wystąpienie różnicy pomiędzy zapisami nie rozstrzyga, czy zmienił się stan choroby, czy zmienił się dostępny materiał lub sposób oceny. Nie zastępujemy wcześniejszego wyniku bez wskazania daty i źródła.
+
+| Karta | Modelowy materiał | Oczekiwana notatka |
+|---|---|---|
+| T1 | Raport obrazowania zawiera wymiar zmiany, nie podaje TNM | Wymiar jest obserwacją; stadium nie zostało określone w raporcie. |
+| T2 | Wpis z narady podaje stadium, lecz nie wskazuje edycji | Zachowaj cytowany status; oznacz potrzebę ustalenia edycji i podstawy. |
+| T3 | Dwa wpisy z różnych terminów posługują się różnymi kategoriami zaawansowania | Ustal datę, rodzaj oceny i wersję klasyfikacji, nie orzekaj automatycznie progresji. |
+| T4 | W raporcie jest kategoria patomorfologiczna i odrębna wcześniejsza kliniczna | Nie usuwaj jednej tylko dla ujednolicenia liczby dokumentów. |
+| T5 | Opis dotyczy guza o nieustalonym miejscu pierwotnym | Nie wybieraj tabeli klasyfikacyjnej wyłącznie na podstawie lokalizacji zmiany na obrazie. |
+| T6 | Raport wykorzystuje skrót, którego nie zdefiniowano | Sprawdź słownik i dokument źródłowy, nie rozwijaj skrótu przez domysł. |
+
+Właściwe pytanie do osoby prowadzącej ocenę może brzmieć: „Której wersji klasyfikacji dotyczy zapis i czy obejmuje ocenę kliniczną czy patomorfologiczną?”. Uczestnik nie podejmuje decyzji o leczeniu i nie przepisuje tabel klasyfikacji do fikcyjnego kalkulatora. [IASLC Staging Cards, 9th Edition](https://www.iaslc.org/research-education/publications-resources-guidelines/staging-cards-thoracic-oncology-9th-edition) [5] są odsyłaczem do oficjalnych materiałów, bez kopiowania kart; wymagają właściwego zastosowania przez uprawniony zespół.
+
+## 6. Pracownia jakości informacji molekularnej
+
+Wynik molekularny zależy od tego, czego szukano, jaki materiał analizowano oraz czy metoda pozwala na uzyskanie wiarygodnego wyniku. Nie wolno zamieniać wyrażenia „nie wykryto w badanym zakresie” w „nie ma żadnych zmian molekularnych”. Podobnie określenie wyniku jako niediagnostycznego z powodu jakości materiału nie jest ujemnym wynikiem biologicznym. [CAP, IASLC i partnerzy, wytyczne PD-L1 i TMB](https://www.cap.org/cap-guidelines/pd-l1-and-tmb-testing-of-patients-with-lung-cancer-for-immunooncology-therapies/) [6] rozróżniają badania ekspresji PD-L1 i inne biomarkery oraz podkreślają znaczenie walidacji metod. W tym rozdziale wyłącznie analizujemy pola raportu. Nie wybieramy terapii, progu kwalifikacyjnego, materiału do pobrania ani metody laboratoryjnej.
+
+| Karta raportu | Co wiadomo | Czego nie wiemy |
+|---|---|---|
+| M1 | Wynik ekspresji podano jako odsetek, z opisem metody immunohistochemicznej | Nie jest to wynik procentowy mutacji DNA ani samodzielna decyzja terapeutyczna. |
+| M2 | Materiał nie spełnia warunków analizy według raportu laboratorium | Nie znamy wyniku molekularnego. |
+| M3 | Raport wymienia określony zakres testowanych cech i wynik ujemny | Nie znamy cech poza zakresem testu. |
+| M4 | Badanie dotyczy innego materiału niż poprzedni raport | Nie rozstrzygamy przyczyny ewentualnej różnicy przed fachowym porównaniem. |
+| M5 | W początkowej karcie wpisano wyłącznie „badania molekularne wykonane” | Nie ustalono wyniku, zakresu i metody z tego wpisu. |
+| M6 | Pojawił się późniejszy raport skorygowany | Nie wiadomo, czy odbiorca posługuje się najnowszym zapisem. |
+
+Zadania: wskaż w każdej karcie źródło dokumentu, status danych oraz jedno otwarte pytanie. W M4 nie próbuj odtwarzać wyniku z innego materiału. W M6 oddziel przekazanie pierwszej wersji od potwierdzonego odczytu korekty. W materiałach NICE NG122 [1] adekwatność próbki odnosi się do wyznaczonych celów oceny patomorfologicznej i molekularnej. W pracowni nie projektuje się pobrania materiału ani nie przeprowadza rzeczywistych badań.
+
+### Obliczenie dotyczące kompletności dokumentów
+
+W fikcyjnym rejestrze 12 raportów: osiem ma pełną metrykę materiału i metody, trzy zawierają tylko opis statusu, a jeden ma dwie rozbieżne wersje. Odsetek raportów o potwierdzonej kompletności tych dwóch pól wynosi 8/12 ≈ 66,7%. To nie jest odsetek wykrytych nowotworów ani wiarygodności testu laboratoryjnego. Gdy po sprawdzeniu jednej rozbieżnej wersji uzyskamy pełną metrykę, wynik zmieni się na 9/12 = 75%. Nie konstruuj wskaźnika poprawności klinicznej z liczby uzupełnionych rubryk. Wszystkie dane są syntetyczne.
+
+## 7. Interaktywna mapa trzech typów danych i ich granic
+
+[H5P: mapa raportu onkologicznego](h5p/7_9_mapa_raportu.h5p) przedstawia klikalną infografikę, cztery graficzne etapy, autorski GIF oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: źródło materiału, rozpoznanie histologiczne, status zaawansowania, biomarkery i ich zakres. Pakiet nie zawiera obrazów pacjentów i nie służy klasyfikacji klinicznej ani wyborowi terapii. Wymaga recenzji oraz testu działania w Moodle.
+
 ## Bibliografia
 
 1. NICE. [NG122: Lung cancer – diagnosis and staging](https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging).
@@ -69,4 +109,7 @@ Ocena: cztery stacje po 5 pkt za poprawność opisu danych, rozróżnienie diagn
 3. British Thoracic Society. [Guideline for pleural disease, 2023](https://www.brit-thoracic.org.uk/clinical-resources/guidelines/pleural-disease-full-guideline/). Odrębne zalecenia dotyczą międzybłoniaka.
 4. College of American Pathologists. [Molecular testing guideline for selection of patients with lung cancer, 2018](https://www.cap.org/cap-guidelines/molecular-testing-guideline-for-the-selection-of-patients-with-lung-cancer-for-treatment-with-tyrosine/).
 
-Dostęp 25.12.2026. Do niezależnej recenzji klinicznej i próby importu Moodle.
+5. IASLC. Staging Cards in Thoracic Oncology, 9th Edition. https://www.iaslc.org/research-education/publications-resources-guidelines/staging-cards-thoracic-oncology-9th-edition, EN.
+6. CAP, AMP, IASLC, PPS, LUNGevity Foundation. PD-L1 and TMB testing of patients with lung cancer for selection of immune checkpoint inhibitor therapies. 2024. https://www.cap.org/cap-guidelines/pd-l1-and-tmb-testing-of-patients-with-lung-cancer-for-immunooncology-therapies/, EN.
+
+Dostęp 25.12.2026; źródła 1, 5–6 odczytano 26.12.2026. Do niezależnej recenzji klinicznej i próby importu Moodle.
