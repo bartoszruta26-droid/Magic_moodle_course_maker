@@ -245,6 +245,138 @@ Przykładem jest insulina. Najpierw powstaje preproinsulina, następnie proinsul
 
 Innym przykładem jest proopiomelanokortyna (POMC), z której w zależności od tkanki i obecnych enzymów powstają różne biologicznie aktywne peptydy, w tym ACTH i peptydy melanokortynowe. To pokazuje, że jeden prekursor może być źródłem kilku produktów o odmiennych funkcjach.
 
+
+#### 1.4.13.1. 🧩 Jeden prekursor, wiele produktów: dojrzewanie peptydów, bilans fragmentów i identyfikacja sygnału
+
+**Cel pracowni:** rozróżnienie liczby cząsteczek prekursora, liczby uwolnionych produktów, zawartości wspólnego fragmentu i wyniku rozpoznania danego produktu. Uczestnik potrafi wypisać możliwe produkty abstrakcyjnego schematu dojrzewania, określić warunek zachowania ilości fragmentów, odróżnić obecność sekwencji od obecności odrębnego produktu i uzasadnić, dlaczego identyczna liczba powstałych cząsteczek nie gwarantuje identycznej zawartości w dwóch późniejszych miejscach. Pracownia jest uzupełnieniem krótkiego przykładu insuliny i POMC powyżej, a nie instrukcją syntezy substancji. Wszystkie używane litery, liczby, modele i wyniki są fikcyjnymi zapisami na papierowych kartach. Nie stosujemy rzeczywistych sekwencji peptydowych, enzymów, odczynników, próbek biologicznych, pomiarów ani eksperymentów. Nie opracowujemy sposobów stosowania hormonów, nie interpretujemy wyników klinicznych.
+
+##### A. Teoria: prekursor, postać dojrzała i wspólny fragment
+
+W przypadku wielu hormonów peptydowych sekwencja pierwotnego produktu translacji nie jest tożsama z ostatecznym produktem wydzielanym. Dojrzewanie może obejmować usunięcie sekwencji sygnałowej, dalsze przekształcenia i zmianę organizacji produktu. Przykład proinsuliny ilustruje związek wspólnego pochodzenia insuliny i peptydu C. Endotext opisuje równomolowe wydzielanie głównych produktów dojrzałej proinsuliny, jednocześnie wskazując na istnienie innych postaci i produktów pośrednich [1]. Równomolowość odnosi się do liczby cząsteczek lub ilości substancji, a nie do ich jednakowej masy. W biologii ilość produktu pochodzącego z jednego prekursora nie daje jeszcze pełnej informacji o późniejszej zawartości w różnych przestrzeniach.
+
+Przykład POMC pokazuje inny aspekt: wspólny prekursor może mieć różne produkty zależnie od kontekstu tkankowego i przetwarzania. Rekord NCBI Gene opisuje tkankowo zależne dojrzewanie tego prekursora, z którego mogą powstawać różne peptydy [2]. Nie oznacza to, że każdy możliwy produkt musi powstać z każdej cząsteczki w każdej tkance. Niektóre fragmenty pozostają w większej postaci, a inne stanowią osobne produkty. Z punktu widzenia logicznego trzeba rozróżnić informację, że fragment występuje w obrębie prekursora, od informacji, że występuje jako odrębny produkt. To dwa różne twierdzenia o postaci molekularnej.
+
+Oznaczenie analityczne może być nakierowane na konkretną postać, ale zakres rozpoznawania zależy od cech zastosowanej metody. Nie można z samej nazwy znacznika wywnioskować, że metoda odróżnia każdy produkt pośredni od dojrzałego. W literaturze opisano narzędzia rozpoznające odrębne cechy przetwarzania proinsuliny [3]. W pracowni nie przedstawiamy parametrów ani sposobu wytwarzania takich narzędzi. Odczytujemy wyłącznie wymyśloną legendę z symbolem fragmentu, która nie reprezentuje żadnego testu laboratoryjnego. 
+
+| Pojęcie | Pytanie do modelu | Czego nie rozstrzyga |
+|---|---|---|
+| Prekursor | Które fragmenty zawiera cały obiekt wejściowy? | Jakie odrębne produkty już istnieją |
+| Produkt | Jaka jest aktualna postać elementu? | Gdzie później trafi lub jaką funkcję spełni |
+| Fragment wspólny | Czy litera występuje w danej postaci? | Czy litera reprezentuje osobną cząsteczkę |
+| Wydzielenie modeli produktu | Ile kart danego typu przeniesiono do następnego zbioru? | Ile pozostało w nim później |
+| Sygnał w legendzie | Jakie formy rozpoznaje zdefiniowany znacznik? | Rzeczywistej ilości form nierozróżnialnych tym znacznikiem |
+
+~~~mermaid
+flowchart TD
+ A["Papierowy prekursor ABC"] --> B["Wariant I: A i BC"]
+ A --> C["Wariant II: AB i C"]
+ B --> D["Rozpoznanie fragmentu B: obecny w BC"]
+ C --> E["Rozpoznanie fragmentu B: obecny w AB"]
+ D --> F["Nie ustalono osobnego B"]
+ E --> F
+~~~
+
+**Opis alternatywny własnego diagramu:** ten sam papierowy prekursor ABC może zostać przedstawiony jako dwa odrębne produkty A i BC lub AB i C. Fragment B występuje w obu przypadkach, ale w każdym jest częścią większego produktu. Samo rozpoznanie litery B nie potwierdza samodzielnego B. [Autorska infografika SVG](materialy/1_4_13_prekursor_i_produkty.svg) pokazuje oba warianty i nieprzetworzoną postać; jej równoważnikiem są tabela i opisy pracowni. Nie odwzorowuje żadnej rzeczywistej sekwencji białkowej.
+
+##### B. 🗃️ Pracownia I — wspólna zawartość, odmienne produkty
+
+Przygotuj trzy kartonowe etykiety, zapisane umownymi literami, oraz kartę przedstawiającą trzy możliwe stany jednego prekursora ABC. Litery nie oznaczają aminokwasów. Ich kolejność służy wyłącznie odróżnieniu fragmentów w logicznym modelu. Pierwszy stan P0 to jedna karta ABC. Stan P1 to dwie karty A i BC. Stan P2 to dwie karty AB i C. W każdym stanie zliczamy liczbę kart, a osobno liczbę wystąpień litery B. 
+
+| Stan | Zestaw kart | Liczba kart | Litera B występuje | Samodzielna B |
+|---|---|---:|---|---|
+| P0 | ABC | 1 | tak | nie |
+| P1 | A, BC | 2 | tak | nie |
+| P2 | AB, C | 2 | tak | nie |
+| P3 | A, B, C | 3 | tak | tak |
+
+Krok 1. W każdym z czterech stanów wszystkie trzy litery nadal są obecne dokładnie raz. Nie przybyło liter tylko dlatego, że zmieniła się liczba kart. Krok 2. Zestaw P1 i P2 ma identyczną liczbę kart i jednakową zawartość liter, lecz nie jest tym samym zestawem produktów. W P1 A istnieje oddzielnie, w P2 należy do AB. Krok 3. Zestaw P3 jest jedynym, w którym wszystkie trzy litery występują na osobnych kartach. Wniosek o oddzielnym B wymaga znajomości stanu kart, a nie tylko obecności litery B.
+
+Przygotuj dwa raporty. Pierwszy dotyczy obecności fragmentu A i może obejmować wszystkie cztery stany. Drugi dotyczy odrębnej karty A i obejmuje tylko P1 oraz P3. Oba raporty są poprawne przy jasno określonej definicji, lecz nie odpowiadają na to samo pytanie. Jeśli autor zmienia tytuł pierwszego raportu na „liczba samodzielnych A”, zawarte w nim dane przestają odpowiadać twierdzeniu. Problem nie polega na złym rachunku, lecz na nieuprawnionej zmianie nazwy wielkości.
+
+Teraz wprowadź dwóch fikcyjnych czytelników listy: jeden widzi wyłącznie litery, drugi ma dostęp do obramowania kart. Czytelnik widzący litery może rozpoznać, że B jest obecna. Nie odróżni jednak P0, P1, P2 i P3 tylko na tej podstawie. Drugi może dodatkowo wskazać, z którymi fragmentami B jest powiązana. Ich raporty mogą być jednocześnie prawdziwe oraz mieć różną wartość rozstrzygającą. Ten przykład uczy, że obserwacja fragmentu i obserwacja kompletnej tożsamości produktu nie są wymienne.
+
+##### C. 📋 Pracownia II — bilans prekursora i liczb produktów
+
+Archiwum zawiera dziesięć identycznych fikcyjnych kart ABC. W pierwszej symulacji cztery pozostają w postaci ABC, trzy mają postać A i BC, dwie mają postać AB i C, a jedna ma postać A, B i C. Uczestnik nie wykonuje żadnej fizycznej przemiany, lecz odczytuje podany opis stanów.
+
+| Stan | Liczba źródłowych kart | Wkład do liczby aktualnych kart |
+|---|---:|---:|
+| ABC | 4 | 4 |
+| A i BC | 3 | 6 |
+| AB i C | 2 | 4 |
+| A, B i C | 1 | 3 |
+| Razem | 10 | 17 |
+
+Krok 1. Zlicz pierwotne obiekty, dodając 4+3+2+1. Wynik wynosi 10. Krok 2. Zlicz aktualne karty, uwzględniając liczbę produktów w każdym stanie. Wynik wynosi 17. Krok 3. Zlicz osobno wystąpienia liter: A pojawia się dziesięć razy, B dziesięć razy, C dziesięć razy. Zliczanie liter zachowuje opis fragmentów, chociaż zmieniła się liczba aktualnych kart. Krok 4. Policz odrębne A: trzy ze stanu A i BC oraz jedna ze stanu A, B i C, razem cztery. Odrębnych B jest jedno, a odrębnych C — trzy. Sprawdź również, ile jest kart większych: cztery ABC, trzy BC i dwie AB. Razem produkty większe i pojedyncze to 4+3+2+4+1+3 = 17.
+
+To papierowy bilans zamkniętego zestawu, nie ogólna zasada zachowania liczby cząsteczek biologicznych. Zwiększenie liczby kart nie tworzy litery z niczego. Rozumowanie dotyczy wyłącznie zdefiniowanych fragmentów. W modelu, w którym część liter ulegałaby dodaniu albo usunięciu, nie można użyć tej samej reguły bez dopisania odpowiednich przepływów. Dlatego warunki bilansu są częścią rozwiązania, nie detalem technicznym. Zapis „30 liter w 17 aktualnych kartach” nie stanowi wyniku masowego, a liczby kart nie mają jednostek biologicznych.
+
+W drugim fikcyjnym archiwum istnieją referencje do dziesięciu pierwotnych kart, lecz liczba zachowanych aktualnych kart wynosi 16. Nie wiadomo, czy brak dotyczy kopii, produktu, błędnej etykiety czy wcześniejszej wersji. Czy można obliczyć dokładny rozkład stanów, wiedząc jedynie, że aktualnych kart jest 16? Nie. Istnieje wiele kombinacji stanów prowadzących do tej liczby, a niepełność pochodzenia dodatkowo ogranicza wniosek. Uczestnik powinien zapisać „nieustalone” i podać, jaki rodzaj informacji byłby potrzebny w fikcyjnej karcie archiwum: identyfikatory źródłowe oraz zestaw aktualnych produktów lub jasna informacja o brakach.
+
+##### D. 🔎 Pracownia III — fikcyjna legenda rozpoznania
+
+Wprowadźmy dwa czytniki papierowej legendy. Czytnik L zaznacza każdą kartę, która zawiera napis B. Czytnik M zaznacza wyłącznie kartę, na której napis B jest jedyną literą. Żaden czytnik nie jest rzeczywistym przyrządem; reguły są umowne i doskonale określone w zadaniu.
+
+| Zestaw | Wskazanie L | Wskazanie M |
+|---|---:|---:|
+| ABC | 1 | 0 |
+| A, BC | 1 | 0 |
+| AB, C | 1 | 0 |
+| A, B, C | 1 | 1 |
+
+Dla dziesięciu źródłowych kart z pracowni II oblicz L = 10, ponieważ w każdym zestawie występuje jedna litera B na jednej karcie. M = 1, ponieważ tylko jedna źródłowa karta występuje w stanie A, B i C. Nie oznacza to, że L jest „błędny”. L ma inną definicję od M. Odpowiada na pytanie o obecność fragmentu w kartach, nie o jego samodzielną postać. Różnica głosi więc wyłącznie zależność między konkretną legendą i konkretnym zestawem. W nieznanym modelu różnica L−M mogłaby odzwierciedlać inne postacie, jeśli reguły idealnego czytnika zostały potwierdzone. Nie przypisujemy takiej właściwości metodom medycznym ani nie wykonujemy przeliczeń wyników laboratoryjnych.
+
+Prowadzący zmienia legendę L na L2: liczy każdą kartę zawierającą A lub B, przy czym jedna karta może dać maksymalnie jedno oznaczenie. W P0 L2 = 1, w P1 L2 = 2 (A, BC), w P2 L2 = 1 (AB), w P3 L2 = 2 (A, B). Ten przykład pokazuje, że „rozpoznawanie fragmentu” zależy nawet od reguły zliczania kart: wspólne wystąpienie dwóch liter na jednej karcie to jedno wskazanie w L2, nie dwa. Natomiast gdyby legenda liczyła wystąpienia liter A i B osobno, każdy stan dawałby dwa wystąpienia. W obu przypadkach dane mają inną definicję. Nie przedstawiamy jednego wyniku jako automatycznego przeliczenia drugiego.
+
+Napisz opis trzech odrębnych wielkości: liczba produktów, liczba fragmentów, liczba wskazań z konkretnej legendy. Każda może wydać się wyższa lub niższa od innej bez sprzeczności. Dodaj do raportu nazwę legendy, identyfikator wersji i odpowiadające pytanie. Jeśli legenda nie jest dostępna, nie dopisuj potrzebnego założenia tylko po to, aby uzyskać wynik końcowy.
+
+##### E. 📦 Pracownia IV — równa liczba produktów na początku nie ustala późniejszej zawartości
+
+W umownym modelu każdy z sześciu opakowanych zestawów dostarcza jedną oznaczoną kartę X i jedną kartę Y do zbioru wejściowego. Początkowo w archiwum jest sześć X i sześć Y. Po pewnym czasie, według fikcyjnego dziennika, dwie X przeniesiono do innej szuflady, natomiast cztery Y przeniesiono do innej szuflady. W zbiorze, którego dotyczy karta końcowa, pozostają cztery X i dwie Y.
+
+Tabela pozwala opisać trzy różne chwile. Produkty powstały w tej samej liczbie; sześć każdego typu weszło do zbioru; cztery i dwa pozostały w późniejszym momencie. Późniejszy stan nie dowodzi nierównego powstawania, ponieważ istnieje jawnie opisana różnica przepływów. Nie można również wyliczać z samego późniejszego stanu liczby początkowych zestawów bez znajomości pozostałych przemieszczeń. To ilustracja rozróżnienia ilości powstającej i aktualnego zasobu, a nie model klirensu konkretnego hormonu. Nie używamy rzeczywistych jednostek, okresów półtrwania, dawek ani danych laboratoryjnych.
+
+Przyjrzyj się jeszcze drugiemu przypadkowi: końcowy zasób X = 4 i Y = 2 jest identyczny, ale nie ma dziennika zmian. Czy można na tej podstawie stwierdzić, że początkowo było sześć X i sześć Y? Nie. Mogły istnieć odmienne stany początkowe i odmienne przepływy. Poprzedni przykład był jednym rozwiązanym scenariuszem, nie dowodem, że każdy identyczny wynik ma takie samo wyjaśnienie. W notatce „brak danych o liczbie wejściowej i przepływach” ma pozostać niezależny od aktualnego opisu kart. Uczciwa synteza nie wymaga zmyślania brakujących wielkości.
+
+##### F. ✍️ Samodzielne zadania i klucz
+
+1. W stanie AB i C wskaż, czy B występuje oraz czy stanowi odrębny produkt. Uzasadnij.
+2. Pięć źródłowych kart ABC ma następujące stany: dwie ABC, dwie A i BC, jedna A, B, C. Oblicz liczbę aktualnych kart i odrębnych B.
+3. Dwa czytniki L i M z pracowni III odczytują stan AB i C. Jaki jest wynik i różnica celu?
+4. Czy L2 dla A, BC liczy dwa wystąpienia, dwie karty czy trzy litery? Wyjaśnij zgodnie z legendą.
+5. W momencie początkowym są trzy X i trzy Y; przeniesiono jedną Y. Co wiadomo o aktualnym zasobie i początkowej liczbie?
+6. W osobnym archiwum pozostały dwie X i jedna Y, ale nie ma wcześniejszej karty. Napisz, czego nie da się ustalić.
+
+**Klucz:** 1. B występuje w AB, nie jest odrębną kartą. 2. Liczba kart 2+4+3=9, odrębne B jedno; wszystkich wystąpień B pięć. 3. L wskazuje 1, M 0: fragment jest obecny, odrębna postać nie występuje. 4. Dwie karty, po jednym wskazaniu na każdą, nie trzy litery. 5. Zasób X=3 i Y=2 w danym zbiorze, początkowo obie liczby były równe. 6. Znamy aktualny stan, nie znamy początkowych stanów i przepływów. Wszystkie odpowiedzi ograniczamy do papierowego modelu.
+
+Rubryka: 12 pkt, po 2 za poprawne rozwiązanie i uzasadnienie na podstawie zadanej definicji, 1 za odpowiedź częściową, 0 za pomieszanie stanów, wielkości lub definicji. To dodatkowa rubryka dydaktyczna, nie próg badania lub diagnozy. Informacja zwrotna wskazuje konkretne pomylone pojęcie i pozwala powtórzyć ćwiczenie z nowym zestawem papierowych liter.
+
+##### G. 🌍 Źródła i materiały uzupełniające
+
+1. [Endotext: Insulin Biosynthesis, Secretion, Structure, and Structure-Activity Relationships](https://www.ncbi.nlm.nih.gov/books/NBK279029/), EN, podręcznik akademicki o prekursorach i produktach.
+2. [NCBI Gene: POMC](https://www.ncbi.nlm.nih.gov/gene/5443), USA, EN, rekord instytucjonalny z opisem zależności produktów od tkanki.
+3. [Characterization of Antibodies to Products of Proinsulin Processing Using Immunofluorescence Staining of Pancreas in Multiple Species](https://pmc.ncbi.nlm.nih.gov/articles/PMC4530395/), 2015, EN, oryginalna publikacja, wyłącznie koncepcja odróżniania postaci, nie analiza techniki ani procedur.
+- [Physiology of adrenal hormones](https://www.youtube.com/watch?v=9XQm0BoqwZQ), Brodata Medycyna, Polska, PL, 02.04.2021, fragment opisu dotyczący POMC, materiał pomocniczy.
+- [Synthesis, Secretion, Transport and Mechanism of Action of Hormones](https://www.youtube.com/watch?v=_03c4vQ5rlg), MK Fisiologia, Brazylia, metadane EN, język odtwarzania niepotwierdzony, 09.08.2021, ogólny wykład o różnicy etapów.
+- [Endocrine Control | Hormone Synthesis](https://www.youtube.com/watch?v=WD0HBjoM2SQ), sqadia.com, EN, 02.08.2025, komercyjny kanał edukacyjny, omówienie koncepcji prohormonu. Bez korzystania z płatnych ofert.
+
+Metadane i adresy sprawdzono 26.12.2026. Nie odtwarzano nagrań w całości ani nie potwierdzono licencji do powielania i napisów. Materiały nie zastępują źródeł naukowych i nie są instrukcjami klinicznymi. Nie kopiowano grafik, muzyki i transkryptów. Przykłady z literami i ilustracje są autorskie.
+
+##### H. 🎨 Interaktywna infografika — NIEOPERACYJNA SPECYFIKACJA H5P
+
+Brak potwierdzonego zgodnego pakietu H5P w kursie. Projekt przedstawia progresywne odsłanianie pięciu decyzji na sześciu ekranach: autorski SVG z kartami w różnych postaciach, jasne tło, typografia granatowa, oszczędne turkusowe, fioletowe i pomarańczowe akcenty, wszystkie fragmenty oznaczone także literami i obramowaniem. Widok mobilny: jedna karta w rzędzie. Nie ma automatycznego odtwarzania, migotania ani limitu czasu. Nie jest to działająca prezentacja ani animacja.
+
+| Ekran | Działanie i poprawna ścieżka | Feedback przy błędzie |
+|---|---|---|
+| 1 — cel | „Rozpocznij”, odsłoń kartę ABC | Bez oceny, pełny tekst zawsze dostępny |
+| 2 — produkty | Wybierz zestaw A i BC, wskaż B jako część BC | „B samodzielne” → pokaż granicę karty |
+| 3 — alternatywny stan | Odsłoń AB i C, porównaj z pierwszym zestawem | „Identyczne produkty” → litery te same, obramowania inne |
+| 4 — legenda | Dopasuj L do obecności B, M do odrębnego B, pokaż oba wyniki | „L i M mierzą to samo” → rozbieżne definicje |
+| 5 — bilans | Odsłoń po kolei cztery grupy kart i policz liczbę produktów 17 | „10” → liczba źródłowych kart, nie aktualnych |
+| 6 — zasób | Porównaj równe wejście i odmienne wyjście; wybierz zdanie o dwóch różnych etapach | „Nierówne wytwarzanie” → pokaż kartę przepływów i powrót |
+
+Każdy z pięciu etapów ma jedno zadanie punktowane i feedback, możliwość ponowienia oraz tekst objaśniający. Alternatywa klawiaturowa: przyciski „Odkryj”, wybór odpowiedzi z listy zamiast przeciągania, pełne alternatywy tekstowe z diagramu i tabel. Zmiana postaci następuje między planszami po decyzji użytkownika, nie zależy od koloru. Plan testu przyszłego kompatybilnego pakietu: manifest, zależności, zgodność ścieżek do własnych zasobów, odczyt grafiki, fokus, pięć decyzji, komentarze, powtórzenie i wynik 0–5, responsywność i równoważność tekstu. Render i import Moodle nie zostały sprawdzone. Przed wykorzystaniem materiału wymagana recenzja merytoryczna.
+
 ### 1.4.14. Magazynowanie, wydzielanie i transport peptydów
 
 Wiele hormonów peptydowych jest przechowywanych w ziarnistościach wydzielniczych. Bodziec, na przykład wzrost glikemii, sygnał nerwowy lub hormon tropowy, może zwiększać wewnątrzkomórkowe stężenie wapnia albo aktywować inne szlaki, co prowadzi do połączenia ziarnistości z błoną komórkową i egzocytozy.
