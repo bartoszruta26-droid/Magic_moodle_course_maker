@@ -121,6 +121,43 @@ W ćwiczeniu jedna osoba odczytuje raport, druga kontroluje metrykę, trzecia tw
 
 W modelowym rejestrze 12 raportów 10 ma potwierdzony rodzaj próbki, 8 spośród nich podaje warunki wsparcia, a 7 spośród 8 ma potwierdzony odbiór. Oblicz 10/12 ≈ 83,3%, 8/10 = 80%, 7/8 = 87,5% i 7/12 ≈ 58,3%. Odsetki dotyczą kompletności dokumentacji i nie określają stanu osób. Nie są też podstawą do odraczania pomocy u osoby z ciężką dusznością. Uczestnik sprawdza poprawność mianowników, zachowanie zagnieżdżenia grup i statusy nieustalone. Na zakończenie sporządza krótką notatkę o brakach, które należy uzupełnić przez właściwy zespół. W rzeczywistej sytuacji nie tworzymy zastępczych wyników gazometrii ani nie podejmujemy własnych decyzji o wsparciu oddechowym.
 
+## 9. Stacja VII. PaO₂/FiO₂ — kontrola metryki przed obliczeniem
+
+W [nowej globalnej definicji ARDS](https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/) [7] relacja PaO₂/FiO₂ jest rozpatrywana wraz z innymi kryteriami zespołu, kontekstem czasowym, obrazowaniem, przyczyną i warunkami wsparcia. Nie jest samodzielnym rozpoznaniem ARDS. [Francuskie wytyczne SRLF-SFMU dotyczące ostrej hipoksemicznej niewydolności oddechowej](https://pmc.ncbi.nlm.nih.gov/articles/PMC11377397/) [8] wskazują na znaczenie wiarygodnych danych o tętniczej próbce i FiO₂ przy obliczaniu tej relacji. W ćwiczeniu nie dobieramy tlenu ani wsparcia oddechowego, nie rozpoznajemy ARDS i nie stosujemy progów leczenia. Analizujemy gotowe, fikcyjne raporty w celu wykrycia błędów w obliczeniach oraz w opisie warunków.
+
+FiO₂ jest ułamkiem objętościowym tlenu w mieszaninie wdechowej, a nie przepływem wyrażonym w litrach na minutę ani wynikiem saturacji. Jeżeli w fikcyjnym modelu podano FiO₂ 40%, zapis do rachunku wynosi 0,40. Liczba wyrażona w procentach nie może być podstawiona zamiast ułamka. Przykładowa PaO₂ 80 mmHg podzielona przez 0,40 daje 200 mmHg. Podzielenie przez 40 daje 2, wynik ze stukrotnym błędem mianownika. Wartość ilorazu pozostaje powiązana z jednostką licznika. Gdy licznik podano w kPa, wynik nie jest równoważny liczbowo wynikowi w mmHg. Nie wykorzystujemy tej relacji do ustalania ustawień urządzenia.
+
+| Karta | Dane modelowe | Weryfikacja arytmetyczna |
+|---|---|---|
+| PF1 | PaO₂ 80 mmHg; FiO₂ 40% | 80/0,40 = 200 mmHg. |
+| PF2 | PaO₂ 96 mmHg; FiO₂ 0,48 | 96/0,48 = 200 mmHg. |
+| PF3 | PaO₂ 84 mmHg; FiO₂ 0,60 | 84/0,60 = 140 mmHg. |
+| PF4 | PaO₂ 72 mmHg; FiO₂ nieustalona | Brak podstaw do wyliczenia. |
+| PF5 | PO₂ 42 mmHg; próbka żylna, FiO₂ podana | Nie jest to PaO₂, nie obliczaj PaO₂/FiO₂. |
+| PF6 | PaO₂ 80 mmHg; podano tylko przepływ tlenu | Nie podstawiaj liczby przepływu ani nie szacuj dowolnie FiO₂. |
+
+W PF1 i PF2 obliczono taki sam iloraz, mimo że liczniki i mianowniki są różne. Nie można zatem wnioskować o równym stanie osób, przyczynie zaburzenia ani identycznej potrzebie wsparcia. W PF3 mamy inną wartość ilorazu, lecz tablica nie zawiera informacji o związku między kartami, ich czasem i warunkami. Nie wolno prezentować tych danych jako przebiegu choroby jednej osoby. PF4–PF6 są równie wartościowe dydaktycznie jak kompletne karty: umiejętność pozostawienia niewyliczonej wartości chroni przed tworzeniem mylących wskaźników w dokumentacji.
+
+### 9.1. Karta wersji raportu i aktualności danych
+
+Na fikcyjnej karcie zapisano wynik próbki z godziny 08:15 oraz metrykę warunków z godziny 08:45. Nie potwierdzono, że warunki z późniejszego czasu obowiązywały przy pobraniu. Student powinien oznaczyć każdy czas osobno i wpisać, że sparowanie licznika i mianownika nie zostało potwierdzone. Nie przypisuje warunków z jednej chwili do innego wyniku. Prowadzący wprowadza następnie fikcyjny dokument uzupełniający: warunki z godziny 08:15 potwierdzono przez właściwą rolę. Wtedy możliwy staje się rachunek na modelowych danych, lecz nadal nie oznacza to przeprowadzenia oceny stanu pacjenta.
+
+Druga karta opisuje aktualizację znacznika rodzaju próbki: w wersji R1 pole było nieustalone, natomiast w R2 stwierdzono, że próbka jest żylna. Student koryguje przygotowany wcześniej projekt zgodnie z nową informacją. Nie zastępuje PaO₂ liczbą z próbki żylnej. Zachowuje obie wersje, zakres zmiany i podstawę korekty. Jeżeli odbiorca otrzymał wersję R1, przekazanie R2 wymaga potwierdzenia aktualnej treści. Nie zakładamy, że korekta dokumentu automatycznie dotarła do zespołu.
+
+W rzeczywistej sytuacji wystąpienie ciężkiego pogorszenia wymaga odpowiedniej pilnej pomocy, niezależnie od tego, czy dokumentację udało się rozstrzygnąć. Nie czeka się na zamknięcie arkusza, parowanie danych lub wypełnienie pola. W ćwiczeniu przyjęto wyłącznie modelowe godziny i wartości, bez pomiarów, pobrań i zmian warunków oddychania.
+
+## 10. Stacja VIII. Przejrzysta kontrola wyniku, którego nie można porównać
+
+W grupie trzyosobowej pierwsza osoba otrzymuje sześć kart PF, druga kontroluje typ próbki i jednostkę, trzecia sprawdza metrykę warunków oraz wykonuje rachunek tylko w kartach kompletnych. Na końcu porównajcie trzy niezależne notatki. Jeżeli jedna osoba wpisała wynik z karty PF4, musi wskazać źródło mianownika; jeśli go nie ma, poprawia pole na „nieustalone” zamiast nadawać mu wartość zerową lub domyślną. Brak danych nie jest ani zerem, ani dowodem prawidłowości wymiany gazowej.
+
+W modelu A zapisano 6 kart, 3 umożliwiają obliczenie ilorazu na podanych danych. Udział wynosi 3/6 = 50%. Nie jest to częstość ARDS, ciężkiej niewydolności ani nieprawidłowego wyniku. Gdy potwierdzono brakujący rodzaj danych w jednej dodatkowej fikcyjnej karcie, udział kompletności rośnie do 4/6, około 66,7%. Różnica wynosi około 16,7 punktu procentowego; nie opisuje poprawy stanu człowieka. Obliczenia mają wyłącznie sprawdzać dokumentację, nigdy sterować postępowaniem klinicznym.
+
+**Kryterium zaliczenia:** wskaż poprawne trzy ilorazy, trzy karty niewyliczalne, właściwe jednostki oraz dwa ograniczenia interpretacji. Dodatkowo zapisz, dlaczego żaden rachunek nie jest samodzielnym rozpoznaniem i dlaczego nowy stan alarmowy unieważnia założenie o możliwości kontynuowania ćwiczenia. Błędem krytycznym jest proponowanie samodzielnej zmiany leczenia lub odkładania właściwej pomocy. Wszelkie dane są wytworzone na potrzeby nauki; przed użyciem w kursie wymagana jest recenzja kliniczna.
+
+### 10.1. Sprawdzenie ograniczeń komunikatu
+
+Zapisz w ćwiczeniu dwa warianty przekazania karty niekompletnej. Pierwszy zawiera wyłącznie surową liczbę; drugi ma opis próbki, jednostkę, czas, informację o warunkach, nieustalone pole i wskazanie aktualnego stanu według fikcyjnej karty. Recenzent wskazuje różnicę w zakresie informacji, nie wybiera leczenia. Następnie zamień jedną z kart tak, aby pojawił się nowy opis ciężkiego pogorszenia bez żadnej liczby. W tej rundzie kluczowe jest przekazanie pilności i właściwa pomoc, a nie odtwarzanie brakującego raportu. Oddziel też wynik odebrany od wyniku przeanalizowanego przez kompetentnego klinicystę. Nie uznawaj, że wysłanie wiadomości zastępuje odpowiednio pilną reakcję w stanie zagrożenia. Podsumuj, co zostało rzeczywiście potwierdzone w karcie szkoleniowej, bez przypisywania sobie uprawnień klinicznych.
+
 ## Bibliografia
 
 1. Oczkowski S, Ergan B, Bos L, i wsp. ERS clinical practice guidelines: high-flow nasal cannula in acute respiratory failure. Eur Respir J. 2022;59(4):2101574. https://doi.org/10.1183/13993003.01574-2021
@@ -131,6 +168,9 @@ W modelowym rejestrze 12 raportów 10 ma potwierdzony rodzaj próbki, 8 spośró
 5. British Thoracic Society. [Patient safety measures following oxygen toxicity review](https://www.brit-thoracic.org.uk/about-us/news/2026/bts-recommends-a-suite-of-patient-safety-measures-in-light-of-oxygen-toxicity-review/), EN, grudzień 2026.
 6. FDA. [Pulse Oximeters](https://www.fda.gov/medical-devices/products-and-medical-procedures/pulse-oximeters), EN.
 
-Źródła 1, 4–6 sprawdzono 26.12.2026.
+7. Matthay MA i wsp. A New Global Definition of Acute Respiratory Distress Syndrome. Am J Respir Crit Care Med. 2024;209:37–47. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/), EN.
+8. SRLF-SFMU. Oxygen therapy in acute hypoxemic respiratory failure: guidelines from the consensus conference. 2024. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC11377397/), EN.
+
+Źródła 1, 4–8 sprawdzono 26.12.2026.
 
 **Przed publikacją:** niezależna recenzja kliniczna, sprawdzenie procedur lokalnych i pilotaż Moodle. Diagram ma alternatywę tekstową; renderowania nie potwierdzono.
