@@ -797,6 +797,22 @@ Przygotuj tabelę porównującą USG, MRI, TK, scyntygrafię, PET/CT i DXA. Dla 
 
 Opracuj krótką notatkę przekazania wyniku krytycznego zgodnie z lokalną procedurą. Nie umieszczaj danych identyfikujących rzeczywistego pacjenta. Wskaż, jakie informacje są niezbędne, aby odbiorca mógł potwierdzić tożsamość, zrozumieć pilność i podjąć właściwe działanie.
 
+### Pracownia uzupełniająca: kierunek interferencji nie jest współczynnikiem korekcyjnym
+
+[Dokument AACC 2020](https://academic.oup.com/jalm/article/5/3/575/5700349) [1] opisuje możliwość fałszywego zaniżenia wyniku w podatnych na biotynę immunoanalizach kanapkowych oraz fałszywego zawyżenia w podatnych immunoanalizach konkurencyjnych korzystających z układu streptawidyna–biotyna. Nie jest to reguła dla każdego testu. Wpływ zależy od konstrukcji i warunków analizy. [FDA – Biotin Interference with Troponin Lab Tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference) [13] ilustruje znaczenie bezpieczeństwa metod, także poza oznaczeniami hormonów. Nie przenosimy listy metod oznaczania troponiny na testy endokrynologiczne.
+
+| Karta | Dane wyłącznie modelowe | Wniosek |
+| --- | --- | --- |
+| M1 | Umowna wartość 100, test podatny kanapkowy 80 | Różnica −20/100 = −20%; to model, nie poprawka kliniczna. |
+| M2 | Umowna wartość 100, test podatny konkurencyjny 120 | Różnica +20/100 = +20%; wielkość arbitralna. |
+| M3 | Nie podano platformy analizy | Kierunek i skala ewentualnej interferencji nieustalone. |
+| M4 | Raporty uzyskane różnymi metodami są niespójne | Ustalić metodę z właściwym laboratorium, nie uśredniać bez podstaw. |
+| M5 | W raporcie nie podano informacji o przyjmowanych preparatach | Brak informacji nie wyklucza interferencji. |
+| M6 | Glikemia i HbA1c są niespójne | [ADA 2027, rozdział 2](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) [14]: wymagają oceny przyczyn rozbieżności i odpowiedniego potwierdzenia przez uprawniony zespół. |
+
+[Interaktywne H5P — interferencja analityczna](h5p/01_05_interferencja_analityczna.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela M1–M6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu Moodle. Uczestnicy nie wykonują testów, nie przyjmują żadnych substancji dla ćwiczenia, nie zalecają przerw w terapii ani samodzielnych zmian leczenia. W przypadku rzeczywistych rozbieżności potrzebna jest fachowa konsultacja i uwzględnienie pilności klinicznej.
+
+
 ## 1.5.23. Pytania kontrolne
 
 1. Dlaczego diagnostykę endokrynologiczną należy rozpoczynać od pytania klinicznego?
@@ -1015,5 +1031,8 @@ Najważniejszym standardem jest dobór badania do pytania klinicznego, rozpoznaw
 10. World Health Organization. *WHO Classification of Tumours: Endocrine and Neuroendocrine Tumours*. 5th ed. Lyon: International Agency for Research on Cancer; 2022.
 11. Endotext. NCBI Bookshelf. Rozdziały dotyczące badań hormonalnych, osi endokrynnych i diagnostyki poszczególnych gruczołów. Dostęp: https://www.ncbi.nlm.nih.gov/books/NBK278948/
 12. International Federation of Clinical Chemistry and Laboratory Medicine (IFCC). Materiały edukacyjne i zalecenia dotyczące jakości badań laboratoryjnych. Dostęp: https://www.ifcc.org/
+
+13. FDA. [Biotin Interference with Troponin Lab Tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference), EN, dostęp 26.12.2026.
+14. American Diabetes Association. [Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes), Diabetes Care 2027;50(Suppl 1), EN. Aktualniejsza edycja niż [2], dostęp 26.12.2026.
 
 **Uwaga bibliograficzna:** przed wykorzystaniem rozdziału w procedurze klinicznej należy sprawdzić aktualność wytycznych, charakterystyki konkretnego testu, zakresów referencyjnych i lokalnych zasad laboratorium. Wytyczne przytoczone w bibliografii ilustrują zasady diagnostyczne; nie zastępują aktualnych zaleceń krajowych ani indywidualnej decyzji klinicznej.
