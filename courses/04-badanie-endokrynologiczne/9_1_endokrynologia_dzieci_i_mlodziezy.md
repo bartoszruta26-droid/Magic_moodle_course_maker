@@ -88,7 +88,7 @@ Ocena zdrowia kości u dzieci obejmuje historię złamań, rozwój i wzrastanie 
 
 ## 7. Cukrzyca i otyłość – współpraca z dzieckiem i rodziną
 
-U dzieci z cukrzycą ADA 2026 wskazuje na znaczenie rozwojowo dostosowanej edukacji, wsparcia psychospołecznego i udziału zespołu mającego doświadczenie pediatryczne [8]. Nie przenosimy celów, diet ani schematów leczenia z dorosłych na dzieci automatycznie. Nie zalecamy ograniczeń żywieniowych bez właściwej oceny żywienia i rozwoju.
+U dzieci z cukrzycą ADA 2026 [8] oraz wydana w grudniu 2026 aktualizacja ADA 2027 [10] wskazują na znaczenie rozwojowo dostosowanej edukacji, wsparcia psychospołecznego i udziału zespołu mającego doświadczenie pediatryczne. Nie przenosimy celów, diet ani schematów leczenia z dorosłych na dzieci automatycznie. Nie zalecamy ograniczeń żywieniowych bez właściwej oceny żywienia i rozwoju.
 
 W warsztacie należy oddzielić rozpoznanie od stygmatyzującej etykiety. Mów o konkretnym zadaniu, np. zebraniu informacji o zmianie wzrastania i dostępie do żywności, a nie o „winie” dziecka. Pytaj o jego możliwości udziału w uzgodnionym planie oraz o wsparcie, które może być potrzebne. Jeżeli pojawia się ciężkie pogorszenie stanu, zaburzenia świadomości albo nieprawidłowe oddychanie, właściwym priorytetem jest pomoc ratunkowa zgodnie z aktualną procedurą, nie zbieranie dodatkowych danych do ćwiczenia.
 
@@ -118,6 +118,60 @@ flowchart TD
 
 Oceń po 0–2 pkt: kompletność źródeł; rozdzielenie obserwacji od rozpoznania; uwzględnienie wieku i kontekstu; rozpoznanie potrzeby pilnej pomocy; szacunek i dostępność; rzetelny zapis. Maksymalnie 12 pkt. Zweryfikowana odpowiedź nie zastępuje recenzji klinicznej.
 
+## 9. Pracownia D — trajektoria pomiarów i nieporównywalna metoda
+
+[WHO Anthro – podręcznik wersji 3.2.2](https://www.who.int/docs/default-source/child-growth/child-growth-standards/software/anthro-pc-manual-v322.pdf#page=18) [9] opisuje znaczenie odrębności długości ciała mierzonej w pozycji leżącej i wysokości mierzonej w pozycji stojącej oraz właściwie zdefiniowanych przeliczeń w ramach standardu WHO. Nie należy przenosić korekty stosowanej w konkretnym narzędziu na każdy raport ani domyślnie uzupełniać informacji o technice. W tej pracowni wykorzystujemy wyłącznie fikcyjne dane, które nie pochodzą z pomiaru dziecka. Nie ma podanego wieku, płci ani siatki odniesienia; nie można ocenić normy, centyla, wskazań do leczenia ani konkretnych rozpoznań.
+
+| Termin | Umowny czas | Wartość wysokości | Metoda i ograniczenie |
+| --- | --- | --- | --- |
+| 1 | miesiąc 0 | 120 cm | stojąco, opis modelowy |
+| 2 | miesiąc 3 | brak | brak pomiaru, nie 0 cm |
+| 3 | miesiąc 6 | 123 cm | stojąco, opis modelowy |
+| 4 | miesiąc 9 | 124 cm | odmienna, niepotwierdzona metoda |
+
+[H5P — cztery terminy wzrastania](h5p/09_01_cztery_terminy_wzrastania.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy z autorskim wykresem punktowym, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Oś wysokości obejmuje zakres 118–126 cm tylko po to, aby rozróżnić umowne wartości. Punkt z terminu 4 zaznaczono osobno jako inną metodę, a brak pomiaru z terminu 2 pozostawiono bez punktu. Nie przedstawiamy krzywej wzrastania, siatki centylowej ani przewidywania przyszłych wartości. Alternatywa tekstowa: tabela czterech terminów. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu Moodle.
+
+### 9.1. Rachunki i ograniczenia
+
+Różnica między terminami 1 i 3 wynosi 123 − 120 = 3 cm; odstęp sześciu miesięcy daje umowne przeliczenie 6 cm na rok. To szacunek tempa w modelu, nie prognoza wysokości za rok i nie ocena prawidłowości. Dla terminów 1 i 4 sama różnica liczb to 124 − 120 = 4 cm, ale z powodu różnic metody nie obliczamy wiarygodnego trendu. W rejestrze są trzy wyniki liczbowe na cztery terminy, czyli 3/4 = 75% kompletności, oraz tylko dwa z tych trzech wpisów opisano jako wykonane metodą stojącą. Odpowiedni kontekst nadal wymaga potwierdzenia przez specjalistę.
+
+| Karta | Modelowy brak | Odpowiedź |
+| --- | --- | --- |
+| T1 | Nie znamy wieku dziecka | Nie przypisywać centyla ani oceny normy. |
+| T2 | Termin drugi nie ma wartości | Nie imputować wartości ani nie przedstawiać jej jako pomiaru. |
+| T3 | Termin czwarty ma odmienną metodę | Oznaczyć ograniczenie porównywalności. |
+| T4 | Dwa wyniki pochodzą z różnych siatek odniesienia | Ustalić użyte wersje przed interpretacją. |
+| T5 | W raporcie źródłowym nie zapisano daty | Nie ustalać tempa z nieznanego przedziału. |
+| T6 | W fikcyjnej karcie zapisano pilne pogorszenie stanu | Priorytet właściwej pomocy, nie kontrola wykresu. |
+
+
+## 10. Pracownia E — przejście między etapami opieki bez utraty informacji
+
+[ADA 2027, Children and Adolescents](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in) [10] omawia odrębne potrzeby dzieci oraz nastolatków i przygotowanie do przejścia z opieki pediatrycznej do opieki dorosłych. W kursie analiza nie dotyczy doboru leków, celów glikemicznych ani decyzji dotyczących wieku przekazania konkretnej osoby. Zagadnienie organizacyjne polega na zapewnieniu ciągłości informacji z odpowiednim wyprzedzeniem i dostosowaniu sposobu komunikowania do potrzeb młodego człowieka. Nie należy przenosić zasad opieki nad dorosłymi bezpośrednio na osoby małoletnie. 
+
+Na fikcyjnej karcie zapisano, że zbliża się koniec etapu pediatrycznego. Uczestnik sporządza kontrolną listę pytań do uprawnionego zespołu. Nie ustala sam daty przeniesienia, nie wprowadza zmian leczenia i nie tworzy własnego zalecenia. Sprawdza jedynie, czy istnieje potwierdzony aktualny plan, czy wiadomo, który zespół odpowiada za bieżącą opiekę oraz czy uzgodniono sposób przekazania informacji do kolejnej placówki. Przy realizacji rzeczywistej należy respektować odpowiednie zasady prywatności, uprawnienia pacjenta i opiekuna oraz procedury organizacji.
+
+| Karta | Fikcyjna sytuacja | Modelowa kontrola |
+| --- | --- | --- |
+| P1 | Zapisano plan wizyty, bez potwierdzenia terminu | Nie utożsamiać zamiaru z potwierdzoną rezerwacją. |
+| P2 | Przekazano raport, ale brak potwierdzenia odbioru | Ustalić rzeczywisty status z właściwą rolą. |
+| P3 | W dokumentacji są dwie wersje planu | Oznaczyć rozbieżność i poprosić uprawniony zespół o potwierdzenie. |
+| P4 | Młoda osoba prosi o prostsze wyjaśnienie | Zapewnić możliwość zrozumiałej rozmowy i sprawdzić jasność przekazu. |
+| P5 | Rodzina i zespół nie ustalili, kto odpowiada za kolejny krok | Zgłosić potrzebę ustalenia odpowiedzialności. |
+| P6 | Pojawia się informacja o nagłym zagrożeniu zdrowia | Nie czekać na formalne zakończenie przekazania; właściwa pilna pomoc. |
+
+### 10.1. Neutralna karta przekazania i kontrola zgodności wersji
+
+Na jednej kartce przygotuj pola: identyfikator ćwiczeniowy, aktualny zespół, data aktualności planu, potrzeba komunikacyjna, potwierdzony odbiór i nieustalone elementy. W ramach kursu nie używamy nazwisk, zdjęć, prawdziwych danych laboratoryjnych ani informacji o rozwoju płciowym osób. Prowadzący przekazuje drugą kartę z uzupełnionym statusem. Uczestnik aktualizuje tylko rzeczywiście potwierdzone pola, zachowując rozróżnienie między datą dokumentu i datą przekazania. Nie nadaje planowi statusu obowiązującego na podstawie samej daty.
+
+W pierwszej fikcyjnej serii zapisano dziesięć planowanych przekazań, osiem wysłanych dokumentów i sześć potwierdzonych odbiorów wśród wysłanych. Zespół oblicza 8/10 = 80%, 6/8 = 75% i 6/10 = 60%. Nie oznacza to, że 60% osób ukończyło leczenie lub nawet odbyło wizytę u kolejnego specjalisty. W drugiej rundzie potwierdzono odbiór dwóch kolejnych wysłanych dokumentów: 8/8 = 100% potwierdzeń wśród wysłanych oraz 8/10 = 80% wszystkich planowanych. Dwa dokumenty nadal nie zostały wysłane. Student zapisuje ten konkretny brak i nie zastępuje go domysłem o braku współpracy rodziny. Wszystkie liczby są fikcyjne i nie służą ocenie jakości rzeczywistej placówki.
+
+### 10.2. Kryterium komunikacji
+
+Zakończ zadanie przygotowaniem dwóch krótkich wersji informacji: zwykłym językiem dla młodego odbiorcy i precyzyjnym zapisem dla właściwego zespołu. Obie powinny zawierać te same potwierdzone fakty. Prowadzący sprawdza poprawność statusu, zachowanie prywatności, przystępność i rozpoznanie sytuacji wymagającej pilnego działania. Nie ocenia osobistych cech młodej osoby, nie przypisuje motywacji z braku odpowiedzi i nie oczekuje ujawniania prywatnych przeżyć. Zaliczenie nie jest kwalifikacją do prowadzenia opieki pediatrycznej. Przed wykorzystaniem materiału wymagana jest niezależna recenzja specjalisty.
+
+Jeśli w ćwiczeniu jedna wersja informacji zawiera termin, którego druga wersja nie podaje, student zaznacza tę rozbieżność i wraca do potwierdzonego źródła. Nie dodaje daty z własnej pamięci. Osoba kontrolująca ocenia, czy z obydwu opisów można odtworzyć ten sam status oraz czy odbiorca wie, do jakiej właściwej roli skierować pytanie.
+
 ## Bibliografia
 
 1. van Trotsenburg P, Stoupa A, Léger J, et al. Congenital Hypothyroidism: A 2020–2021 Consensus Guidelines Update. *Thyroid*. 2021;31(3):387–419. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC8001676/).
@@ -129,4 +183,7 @@ Oceń po 0–2 pkt: kompletność źródeł; rozdzielenie obserwacji od rozpozna
 7. International Society for Clinical Densitometry. 2019 Official Pediatric Positions. [Stanowiska ISCD](https://iscd.org/text-pediatric-positions/).
 8. American Diabetes Association Professional Practice Committee. Children and Adolescents: Standards of Care in Diabetes—2026. *Diabetes Care*. 2026;49(Suppl 1):S297 i nast. [Rozdział 14](https://diabetesjournals.org/care/article-lookup/doi/10.2337/dc26-S014).
 
-Źródła sprawdzono 23 grudnia 2026 r. Tabele, karty, diagram i scenariusze są autorskimi materiałami dydaktycznymi. Rozdział należy ocenić klinicznie i technicznie przed udostępnieniem w Moodle.
+9. WHO. [WHO Anthro manual, version 3.2.2](https://www.who.int/docs/default-source/child-growth/child-growth-standards/software/anthro-pc-manual-v322.pdf#page=18), EN, dostęp 26.12.2026.
+10. American Diabetes Association. [Children and Adolescents: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in), Diabetes Care 2027;50(Suppl 1):S334–S361; doi:10.2337/dc27-S014. Opublikowano 14.12.2026, EN.
+
+Źródła sprawdzono 23 i ponownie 26 grudnia 2026 r. Tabele, karty, diagram i scenariusze są autorskimi materiałami dydaktycznymi. Rozdział należy ocenić klinicznie i technicznie przed udostępnieniem w Moodle.
