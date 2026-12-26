@@ -152,9 +152,26 @@ Dla każdego przypadku zapisz, które pole pozostaje niepewne, kto może je zwer
 
 **Odsyłacz do materiału audiowizualnego:** [AHRQ TeamSTEPPS, Communication – Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), angielski, tekst i odsyłacze do przykładów wideo. Zadanie: prześledzić przekaz, jego powtórzenie i korektę, nie odtwarzać czynności klinicznych. Publiczny link; licencja filmu do kopiowania niepotwierdzona. Wszystkie zadania mają tekstową alternatywę.
 
+
+### 7.10.13.1. Karty kontroli zgodności jednostek glukozy
+
+Najnowszy rozdział ADA *Children and Adolescents – Standards of Care in Diabetes 2027* [10] podaje wyniki glikemii m.in. w mg/dL i mmol/L. W dokumencie laboratoryjnym CDC dotyczącym metody oznaczenia glukozy [11] podano współczynniki przeliczeniowe. W kartach szkoleniowych stosujemy przybliżony mnożnik 18,02: mmol/L glukozy × 18,02 = mg/dL; odwrotnie mg/dL ÷ 18,02. Nie jest to przelicznik HbA1c ani stężenia ciał ketonowych. Arytmetyka nie służy do ustalania dawek leczenia ani podejmowania samodzielnych decyzji klinicznych.
+
+| Karta | Dane modelowe | Wzorcowy zakres odpowiedzi |
+|---|---|---|
+| J1 | Glukoza 144 mg/dL | 144/18,02 ≈ 7,99 mmol/L, około 8,0. |
+| J2 | Glukoza 6,5 mmol/L | 6,5 × 18,02 = 117,13 mg/dL, około 117. |
+| J3 | Glukoza 90 mg/dL z pomiaru kapilarnego i 5,0 mmol/L CGM, inne godziny | Podobne liczby po konwersji nie dowodzą identyczności wyników z różnych metod i chwil. |
+| J4 | Wpis „8,5” bez jednostki | Nie przeliczać; jednostka nieustalona. |
+| J5 | Stężenie beta-hydroksymaślanu podano w mmol/L | Nie stosować współczynnika właściwego glukozie. |
+| J6 | Nowa senność i pogorszenie kontaktu, jednostka niewyjaśniona | Pilna profesjonalna pomoc ma pierwszeństwo, nie odraczać przekazu dla obliczeń. |
+
+Uczestnik zapisuje wartości pierwotne oraz przybliżone przeliczenie w osobnych polach. Nie wstawia zaokrąglonego wyniku jako oryginalnego pomiaru. Jeśli metoda, godzina lub jednostka pozostają nieustalone, wykazuje to w raporcie. Karty nie zawierają kryteriów diagnostycznych ani poleceń zmiany dawkowania. Przy alarmowych objawach odpowiednia pomoc jest pilna niezależnie od tego, czy udało się przeliczyć podaną liczbę.
+
+
 ## 7.10.14. Kryterium odbioru i ograniczenia
 
-Prowadzący ocenia pięć elementów po 0–2 punkty: rozpoznanie pilności, podanie źródła, poprawne uporządkowanie czasu, zaznaczenie niewiadomych i potwierdzenie odebrania informacji. Wynik maksymalny to 10 punktów, ale nie może kompensować opóźniania wezwania pomocy w fikcyjnej sytuacji alarmowej. Jeżeli uczestnik nie zauważył zmiany stanu, powtarza stację z inną historią. W przypadku nieprawidłowego zapisu godziny lub jednostki powtarza ćwiczenie z dokumentacją. Oceniany jest sposób wykonania symulacji na kartkach, nie zdolność do samodzielnego prowadzenia stanu nagłego. Projekt H5P pozostaje do przygotowania: zestaw pojedynczego wyboru dotyczący trzech rodzajów źródeł i bezpiecznego przekazu. Istniejący GIFT pozostaje niezależną pomocą.
+Prowadzący ocenia pięć elementów po 0–2 punkty: rozpoznanie pilności, podanie źródła, poprawne uporządkowanie czasu, zaznaczenie niewiadomych i potwierdzenie odebrania informacji. Wynik maksymalny to 10 punktów, ale nie może kompensować opóźniania wezwania pomocy w fikcyjnej sytuacji alarmowej. Jeżeli uczestnik nie zauważył zmiany stanu, powtarza stację z inną historią. W przypadku nieprawidłowego zapisu godziny lub jednostki powtarza ćwiczenie z dokumentacją. Oceniany jest sposób wykonania symulacji na kartkach, nie zdolność do samodzielnego prowadzenia stanu nagłego. [Pakiet H5P – Metoda, czas, jednostka, pomoc](h5p/7_10_kontrola_glukozy.h5p) (640004 B) zawiera mapę z czterema hotspotami, cztery graficzne etapy wybierane przez użytkownika, autorską animację GIF (4 klatki, 3,2 sekundy, bez pętli) oraz trzy decyzje z wyjaśnieniami. Alternatywa tekstowa: odróżnij źródło pomiaru, chwilę, jednostkę i pilność. Programowo sprawdzono strukturę archiwum i cztery klatki GIF; odtwarzanie, animacje przejścia, dostępność oraz import H5P w Moodle wymagają pilotażu i zgodnych bibliotek. Nie jest to narzędzie dawkowania. Istniejący GIFT pozostaje niezależną pomocą.
 
 **Informacja dla uczestnika:** w razie trudności z czytaniem dokumentu prowadzący udostępnia jego dydaktyczny opis w powiększonym druku lub odczytuje treść karty. Nie pomija przy tym czasu, metody ani jednostki. Uczestnik może udzielić odpowiedzi ustnie, zachowując identyczne kryteria oceny. Nie wykorzystujemy prawdziwych wyników dzieci; wypełnione fikcyjne formularze przechowujemy jedynie na potrzeby sprawdzenia ćwiczenia. Nie zbieramy informacji o stanie zdrowia uczestników ani ich rodzin.
 
@@ -170,3 +187,6 @@ Prowadzący ocenia pięć elementów po 0–2 punkty: rozpoznanie pilności, pod
 
 8. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html). Dostęp 26.12.2026.
 9. ISPAD. [Clinical Practice Consensus Guidelines 2024: Diabetes Technologies – Glucose Monitoring](https://www.ispad.org/static/c8978468-b302-456d-8103872cca103e76/ICPCG-Chapter-17-2024.pdf). Dostęp 26.12.2026.
+
+10. ADA. [Children and Adolescents: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S334/173039/14-Children-and-Adolescents-Standards-of-Care-in). Diabetes Care, 2027;50(Suppl 1); opublikowano w grudniu 2026. EN, dostęp 26.12.2026.
+11. CDC. [Fasting Glucose in Plasma, NHANES 2013–2014, laboratory procedure](https://wwwn.cdc.gov/nchs/data/nhanes/public/2013/labmethods/GLU_H_MET.pdf#page=12). Współczynniki przeliczeniowe dla glukozy, EN, dostęp 26.12.2026.
