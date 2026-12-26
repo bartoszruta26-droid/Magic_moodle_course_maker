@@ -72,6 +72,36 @@ Na fikcyjnej karcie zapisano, że rodzina chce otrzymać wyjaśnienie różnic m
 
 Jeżeli fikcyjna informacja dotyczy zagrożenia lub przemocy, symulowana analiza kończy się rozpoznaniem pierwszeństwa właściwej pomocy. W realnej sytuacji bezpośredniego zagrożenia należy wezwać pomoc, a nie nakłaniać do porozumienia z osobą stwarzającą zagrożenie. Przed wykorzystaniem materiału w kursie wymagana jest niezależna weryfikacja prawna, teologiczna i pedagogiczna.
 
+### 3.3. Pracownia E — różnorodne rodziny i język towarzyszenia
+
+W [Amoris laetitia 247–248, wersja polska](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [9] Franciszek odróżnia kontekst małżeństw katolików z innymi ochrzczonymi od kontekstu rodzin o różnych religiach. W pierwszej sytuacji wskazuje m.in. znaczenie współpracy ekumenicznej; w drugiej podkreśla potrzebę opieki duszpasterskiej uwzględniającej uwarunkowania społeczne i kulturowe, w tym brak wolności religijnej w niektórych miejscach. Nie jest to podstawa do utożsamiania wszystkich sytuacji prawnych ani do automatycznego rozstrzygania o uczestnictwie w sakramencie. Porównanie z [tekstem łacińskim nr 247–248](https://www.vatican.va/content/francesco/la/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [10] stanowi ćwiczenie terminologiczne, nie zastępuje konsultacji kanonistycznej.
+
+Dorosły uczestnik kursu przygotowuje trzy krótkie projekty informacji na potrzeby modelowego spotkania w rodzinie. Pierwszy dotyczy wspólnie uznanych przez członków rodziny wartości, drugi różnic w nauczaniu, trzeci pytań nieustalonych. Prowadzący ocenia, czy tekst nie jest polemiką z wyobrażoną wersją cudzych przekonań. Przy opisie podobieństw nie należy sugerować identyczności wszystkich treści teologicznych. Przy opisie różnicy należy unikać wniosków o godności lub intencjach osób. Zamiast tego uczestnik oznacza, czy twierdzenie pochodzi od danej wspólnoty, od autora opracowania, czy z niepotwierdzonego przekazu. 
+
+| Karta robocza | Informacja w modelu | Zadanie |
+|---|---|---|
+| A | Rodzina należy do dwóch tradycji chrześcijańskich | Wskaż nr 247, odróżnij współpracę od indywidualnych decyzji sakramentalnych. |
+| B | W modelowej rodzinie jedna osoba wyznaje inną religię | Wskaż nr 248, nie przenoś automatycznie pojęć dotyczących dwojga ochrzczonych. |
+| C | Jedna osoba opisuje siebie jako niereligijną | Nie przypisuj jej nieznanej motywacji; odnotuj właściwy kontekst. |
+| D | Informacja nie mówi, czy określone tradycje są chrześcijańskie | Nie rozstrzygaj zakresu źródła bez wyjaśnienia. |
+
+W drugim kroku student usuwa ze swojego projektu wszystkie informacje zbędne dla celu edukacyjnego, np. szczegóły osobistej praktyki religijnej, których nie potrzebuje do omówienia tekstu. W trzecim proponuje sposób, w jaki można przedstawić obie tradycje osobom czytającym materiał na różnym poziomie. Jeśli potrzebna jest rozmowa o konkretnych obowiązkach prawnych, sprawę przekazuje się właściwemu specjaliście; nie buduje opinii indywidualnej na podstawie samych czterech kart.
+
+### 3.4. Pracownia F — zajęcia uwzględniające głos dzieci, bez udziału dzieci w sporze
+
+Zajęcia polegają na opracowaniu neutralnej instrukcji do modelowej prezentacji. Żadne rzeczywiste dziecko nie bierze udziału w ćwiczeniu. Rozpatrujemy abstrakcyjne pytania przygotowane wcześniej przez prowadzącego: jak wyjaśnić różne nazwy świąt, jak reagować na różne praktyki domowe, jak rozpoznać brak potrzebnych informacji i jak udostępnić materiał bez wymagania deklaracji. Dla każdej sytuacji grupa wybiera tę formę pracy, która umożliwia wykazanie wiedzy bez ujawniania osobistych przekonań.
+
+| Nowa karta | Problem dydaktyczny | Rozwiązanie modelowe |
+|---|---|---|
+| R7 | Dziecko w fikcyjnej karcie używa innej nazwy święta | Wyjaśnić nazwy w kontekście tradycji, nie poprawiać osoby poprzez zawstydzanie. |
+| R8 | Polecenie wymaga opisania praktyk religijnych wszystkich domowników | Zastąpić je analizą fikcyjnej rodziny lub oficjalnych dokumentów. |
+| R9 | Ocena ma zależeć od przyjęcia przekonań przedstawionych przez prowadzącego | Oceniać znajomość treści, rozróżnienie źródeł i rzetelność wypowiedzi. |
+| R10 | Dorosły proponuje odczytanie odpowiedzi dziecka całej grupie bez uzgodnienia | Chronić prywatność; zastosować modelową kartę bez danych. |
+| R11 | Założono, że każdy członek rodziny wyznaje to samo co jeden z rodziców | Nie przypisywać przekonań bez podstawy. |
+| R12 | Pojawia się informacja o obawie przed karą za odmienne przekonanie | Nie nakłaniać do publicznego uzasadniania; w realnym przypadku ocenić potrzebę ochrony i właściwej pomocy. |
+
+Przygotuj dla każdej karty alternatywne zadanie. Można wykorzystać krótkie porównanie pisemne, wskazanie akapitu ze źródła, uporządkowanie podpisów na schemacie albo ocenę przykładowego zdania pod względem poprawności i szacunku. Zasada dotyczy także dorosłych uczestników, którzy nie chcą ujawniać własnego życia. W ramach podsumowania recenzent wskazuje jeden przypadek, w którym sposób pracy mógł niezamierzenie wymusić deklarację religijną, i proponuje poprawkę. Odpowiedzialność za rozstrzygnięcie spraw rodzinnych pozostaje po stronie właściwych osób i instytucji, nigdy po stronie dziecka.
+
 ## 4. H5P — mapa rozmowy i odpowiedzialności
 
 [Interaktywny H5P do pilotażu](h5p/28_12_mapa_rodziny_wielowyznaniowej.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: źródło, role, głos dziecka, ochrona. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
@@ -91,5 +121,8 @@ Student przygotowuje plan odpowiedzialnej komunikacji dotyczący wybranej fikcyj
 6. CCEO. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html), kan. 813–816, LA.
 7. AAS 82 (1990), [s. 1224](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1224), LA.
 8. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, 5, EN.
+
+9. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 247–248, PL.
+10. Franciszek. [Amoris laetitia, łacina](https://www.vatican.va/content/francesco/la/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 247–248, LA.
 
 Dostęp 26.12.2026. Odsyłacze publiczne, bez reprodukcji materiału; grafiki i ćwiczenia autorskie.
