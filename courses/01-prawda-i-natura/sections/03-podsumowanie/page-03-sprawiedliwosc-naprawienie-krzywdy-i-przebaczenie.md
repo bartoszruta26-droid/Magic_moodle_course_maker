@@ -140,3 +140,110 @@ Strony i dostępne opisy sprawdzono 25.12.2026. Multimedia tylko jako odnośniki
 ## 7. Podsumowanie
 
 Żaden akt przeproszenia nie może uczynić przeszłości niebyłą. Rzetelne działanie może jednak poprawić informację, przywrócić dobro w granicach realnych możliwości i zapobiec kolejnemu naruszeniu. Sprawiedliwość należy odróżnić od odwetu, a przebaczenie od wymuszania kontaktu. Właściwe postępowanie w świetle prawdy i godności obejmuje także gotowość przyznania granic własnej wiedzy i kompetencji.
+
+
+## 8. ⚖️ Warsztat naprawienia dobra: zwrot, zastąpienie i nowy przydział
+
+### 8.1. Różne cele działań naprawczych
+
+W kwestii 62 części II–II *Summa theologiae* Tomasz z Akwinu rozróżnia między działaniem przywracającym należne dobro a innymi postaciami działania sprawiedliwego. W art. 1–2 omawia restytucję w ramach sprawiedliwości wymiennej; art. 4–6 rozwijają zagadnienie szkody, właściwego adresata i odpowiedzialności za zwrot. Istotna dla naszego warsztatu jest różnica między zwróceniem dobra należnego danej osobie a przekazaniem jej nowego dobra, którego wcześniej nie posiadała. Nie wszystkie uszczerbki da się odwrócić w identyczny sposób. Nie każda korzyść przyznana komuś po błędzie oznacza restytucję. 
+
+Rozważmy odrębne pytania: czy istnieje dobro, które można zwrócić; czy potrzebna jest inna dostępna forma przywrócenia możliwości; czy chodzi o przyznanie nowego dobra według ogólnej zasady rozdziału. To ujęcie stanowi autorskie narzędzie do analizy przypadków, nie kompletną rekonstrukcję wszystkich rozstrzygnięć Akwinaty ani algorytm ustalenia zobowiązań prawnych. KKK 2487 mówi o naprawianiu naruszeń prawdy i sprawiedliwości, a KKK 2407–2412 omawia sprawiedliwość względem cudzych dóbr. Oficjalna nauka moralna nie wyznacza kursantowi kompetencji do ustalania cywilnego roszczenia ani do przymusowego przenoszenia własności.
+
+W modelu zajęć rozpatrujemy wyłącznie fikcyjne papierowe żetony, przydziały i dokumentację. Nie chodzi o prawdziwe pieniądze, prawa osób ani rekompensatę indywidualnych szkód. Uczymy się oddzielić przywrócenie wcześniej uznanego dostępu od rozdysponowania nowej puli. Pula pozostaje ograniczona; nie można po prostu obiecać tego samego zasobu kilku osobom. Założenie, że podobne dobra są w modelu wymienne, musi być jawne. W realnym życiu możliwość zastąpienia jest pytaniem o rodzaj dobra, okoliczności, właściwe normy i dobrowolność, nie wyłącznie o liczbę.
+
+### 8.2. Rozwiązany przykład: trzy osoby i utracone karty
+
+Wymyślona pracownia ilustracji oferuje bezpłatny warsztat. Na początku uczestnicy A, B i C otrzymali odpowiednio cztery, trzy i pięć kart dostępu do różnych zestawów papieru. Dla uproszczenia zakładamy, że wszystkie karty są identyczne pod względem zakresu i czasu ważności. W wyniku błędu liczbowego w rejestrze część kart unieważniono, chociaż zgodnie z regułą tej gry nie powinny zostać unieważnione. Stan po błędzie jest następujący:
+
+| Uczestnik | Karty przed błędem | Karty po błędzie | Brak do stanu przewidzianego w modelu |
+|---|---:|---:|---:|
+| A | 4 | 1 | 3 |
+| B | 3 | 3 | 0 |
+| C | 5 | 3 | 2 |
+| Razem | 12 | 7 | 5 |
+
+Organizator odnalazł pięć identycznych kart. Pierwsza propozycja brzmi: podzielmy je możliwie równo między wszystkie trzy osoby, ponieważ każdemu należy się równy szacunek. Druga propozycja: najpierw sprawdźmy konkretne braki, które powstały w wyniku błędu. Przy założonych regułach modelu drugi sposób pozwala odtworzyć pierwotny stan: A otrzymuje trzy, B zero, C dwie. Jest to inne działanie niż podział pięciu nowych kart przy okazji organizacji kolejnego warsztatu. Równy szacunek dla osób nie oznacza mechanicznie równej liczby zwracanych kart, gdy różne były straty.
+
+Sprawdźmy alternatywę: A otrzymuje dwie karty, B dwie, C jedną. Po takim rozdziale A ma trzy zamiast czterech, B pięć zamiast trzech, C cztery zamiast pięciu. Łączna liczba wzrasta do dwunastu, ale bilans grupy nie pokazuje poprawności przydziału. A i C nadal mają po jednej karcie mniej, a B dwie więcej. Statystyka sumaryczna wygląda dobrze, mimo że naruszone dobro nie zostało w modelu odtworzone. Nie przypisujemy B moralnej winy za samą dodatkową możliwość: rozważamy błąd decyzji redaktora tabeli, a nie cechy osoby.
+
+Organizacja może mieć niezależny zamiar zaproponowania wszystkim kolejnych kart. Wtedy potrzebuje nowej puli i jawnych reguł, odpowiednich dla nowego celu. Nie powinna zapisywać nowej darowizny jako zwrotu niewłaściwie utraconej karty. Nie musi też odmawiać wszystkim nowych dóbr tylko dlatego, że wcześniej naprawiła błąd. Właściwe pytanie dotyczy tego, która czynność odpowiada któremu celowi i czy zasoby nie są podwójnie policzone.
+
+### 8.3. Rozwiązany przykład: ilość nie zawsze odtwarza jakość
+
+W drugim fikcyjnym modelu karty nie są już identyczne. Karta typu R umożliwia dostęp do pracowni rysunku, karta typu W do pracowni wycinanek. Osoba D straciła dwie karty R, osoba E jedną kartę W. Organizator ma trzy karty W, ale nie ma żadnej karty R. Proponuje D dwie W i E jedną W, uznając, że odtworzył pełną liczbę kart. Na poziomie wolumenu to trzy z trzech. Na poziomie rodzaju dobra przy założeniu, że uczestnicy dotąd nie zaakceptowali zamiany, odtworzono jednak tylko właściwą kartę E. D nadal nie ma kart R. 
+
+| Osoba | Brak | Propozycja | Aktualna zgodność |
+|---|---|---|---|
+| D | 2 R | 2 W | Niepotwierdzona zamiana, nie pełne odtworzenie |
+| E | 1 W | 1 W | Zgodny typ karty |
+
+Dwie jednostki W mogą być dla D korzystną opcją, ale jej propozycja nie jest akceptacją. W modelu D może woleć poczekać na dostęp do rysunku lub wybrać inne rozwiązanie. E może skorzystać z odpowiadającej brakowi karty; nie jest to dowód, że rzeczywiście pojawiła się na warsztacie. Nie klasyfikujemy jej gotowości do pojednania ani zaufania na podstawie rachunku. Rozdzielamy cztery stany: odtworzenie ilościowe, zgodność rodzaju, dobrowolną akceptację zastąpienia, faktyczne przywrócenie możliwości.
+
+Jeżeli D później dobrowolnie akceptuje jedną kartę W jako odpowiednik jednej utraconej R, aktualizujemy zapis: druga karta R pozostaje nierozwiązanym brakiem. Nie wolno rozciągnąć jej zgody na obie utracone karty albo na utratę przyszłych możliwości. W realnych okolicznościach zastąpienie dobra może podlegać obowiązującym prawom i wymagać właściwych rozstrzygnięć; nasz model nie ustanawia ich. Nawet przy pełnym odtworzeniu dostępu niemożliwe jest automatyczne cofnięcie utraconego czasu.
+
+### 8.4. 📝 Praca samodzielna na papierze
+
+**A. Bilans po błędzie.** Trzy fikcyjne karty X, Y, Z mają stan początkowy 6, 2, 4 jednostki. Po błędzie pozostało 4, 2, 1. Organizacja ma pięć identycznych jednostek, a zasady modelu potwierdzają wszystkie trzy wcześniejsze przydziały. Rozpisz braki i sposób odtworzenia. Następnie porównaj z równym podziałem przybliżonym 2, 2, 1. Oblicz nowy stan każdej karty i wyjaśnij różnicę między zgodnością sum a właściwym przydziałem.
+
+**B. Rodzaj dobra.** Fikcyjna karta U zawiera brak trzech jednostek A; karta V brak dwóch jednostek B. Dostępne są cztery B i jedna A. Podaj, ile można odtworzyć zgodnie z typem bez zamiany. Organizator proponuje U dwie dodatkowe B zamiast niewystępujących A. Wyjaśnij, czego nie wolno uznać za ustalone, jeśli U nie odpowiedziała. Zapisz odrębnie stan zapasu i stan akceptacji.
+
+**C. Osobny cel.** Koło chce po naprawieniu błędu rozdzielić sześć nowych jednostek przeznaczonych na kolejny projekt. Opisz, dlaczego nie wolno policzyć jednostek raz jako zwróconych do starych przydziałów i drugi raz jako nowych darów. Napisz dwa zdania do fikcyjnego sprawozdania, wskazując wyraźnie odmienność puli i celu. Nie rozstrzygaj żadnych rzeczywistych roszczeń.
+
+### 8.5. Klucz i rubryka
+
+A: braki 2, 0, 3. Odtworzenie 6, 2, 4. Podział 2, 2, 1 daje 6, 4, 2. Suma obu wyników to dwanaście, lecz Y ma dwie nadmiarowe jednostki, Z brakuje dwóch. Tylko pierwsza wersja odtwarza początkowy przydział w przyjętym modelu.
+
+B: można odtworzyć jedną jednostkę A i dwie B zgodne z rodzajem, razem trzy z pięciu. Po ich przydzieleniu pozostają dwie B oraz brak dwóch A. Zamiana może być dopiero zaproponowana, bez odpowiedzi nie jest zaakceptowana. Stan zapasu i stan preferencji osoby to różne informacje.
+
+C: jednostka nie może jednocześnie należeć do zwrotu i stanowić nowego dostępnego zasobu. Odpowiedź przykładowa: „Pięć wcześniej utraconych jednostek odtworzono według jawnie przyjętego zakresu. Sześć odrębnych nowych jednostek pozostaje do rozdziału według reguły nowego projektu”. Jeżeli suma zapasów nie uzasadnia obu zdań naraz, trzeba skorygować opis.
+
+| Kryterium | Punkty |
+|---|---:|
+| A: prawidłowe braki oraz stan odtworzony | 0–2 |
+| A: ten sam total, odmienny rozkład | 0–2 |
+| B: zgodność rodzaju i pozostały brak | 0–2 |
+| B: propozycja a dobrowolna akceptacja | 0–2 |
+| C: dwa cele, brak podwójnego liczenia i granice modelu | 0–2 |
+
+Maksimum 10 punktów, bez ingerencji w ocenianie kursu.
+
+```mermaid
+flowchart TD
+ A["Stan przed bledem"] --> B["Stan po bledzie"]
+ B --> C["Okresl brak osobno dla kazdej karty"]
+ C --> D{"Czy dostepny jest zgodny rodzaj dobra?"}
+ D -->|Tak| E["Sprawdz odtworzenie przydzialu"]
+ D -->|Nie| F["Inna opcja dopiero do rozpatrzenia"]
+ E --> G["Zapisz pozostale braki"]
+ F --> G
+ G --> H["Nowe dobro i jego zasady rozdzialu osobno"]
+```
+
+Alternatywa: oblicz różnicę indywidualną, sprawdź zgodność rodzaju dobra, nie utożsamiaj propozycji zamiany z akceptacją, zapisz braki. Nową pulę rozpatruj oddzielnie.
+
+### 8.6. Wizualizacja i projekt H5P
+
+[Autorska infografika statyczna SVG: dwie drogi podziału](sprawiedliwosc-zwrot-przydzial.svg). Alternatywa: stan początkowy A/B/C 4/3/5; po błędzie 1/3/3; zwrot według braków daje 4/3/5, przybliżony równy podział 3/5/4. Oba końcowe rozkłady mają sumę dwanaście. 
+
+**Storyboard nieoperacyjny:** lokalny typ QuestionSet nie potwierdza obsługi wymaganej animacji i wizualnych działań. Proponowany typ prezentacji interaktywnej lub obrazu z punktami opisowymi wymaga potwierdzenia bibliotek; nie utworzono ani nie wdrożono pakietu.
+
+| Ekran | Działanie | Informacja zwrotna |
+|---|---|---|
+| 1 | Odsłoń stan początkowy | 4/3/5, razem 12 |
+| 2 | Odsłoń stan po błędzie | 1/3/3, razem 7 |
+| 3 | Wybierz braki indywidualne | 3/0/2, razem 5 |
+| 4 | Porównaj dwa przydziały | Odtworzenie 4/3/5, inny rozkład 3/5/4 |
+| 5 | Rozpoznaj cel działania | Identyczna suma nie dowodzi odtworzenia |
+
+Użytkownik uruchamia pojedyncze odsłonięcia kliknięciem lub klawiaturą; nie ma limitu czasu, automatycznego przewijania ani dźwięku. Wersja przy zmniejszonym ruchu pokazuje nieruchome stany. Punkty 0–5 wyłącznie samokontrola, przy czym tabela zapewnia równoważne zadanie bez interaktywności.
+
+### 8.7. Źródła i materiały uzupełniające
+
+- [Akwinata, Summa II–II q.62, art.1–6](https://www.newadvent.org/summa/3062.htm): historyczny tekst filozoficzno-teologiczny, własna rekonstrukcja; [KKK 2487](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [KKK 2407–2412](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html): oficjalna nauka moralna, nie ustalenie prawnego odszkodowania.
+- 🇺🇸 Harvard University, Michael Sandel, [Justice, Episode 09 — Arguing Affirmative Action](https://www.youtube.com/watch?v=AUhReMT5uqA), EN 2009, wykład również wprowadza Arystotelesowskie pytania o sprawiedliwość; nie jednomyślne stanowisko katolickie.
+- 🇵🇱 Englishsquare.pl, [Życie i działalność Arystotelesa w kontekście epoki – film edukacyjny](https://zpe.gov.pl/a/film-edukacyjny/DuPVhHJaf), PL, data publikacji nie podana, CC BY-SA 3.0 oznaczenie strony. Kontekst historyczny, nie źródło rachunku ćwiczenia.
+- 🇵🇱 BibleProject – Polski, [Sprawiedliwość](https://www.youtube.com/watch?v=UcNURGA_v1Q), PL, data dzienna niepotwierdzona w opisie. Materiał biblijny, nie normy prawa ani niezależne potwierdzenie rozstrzygnięcia Tomasza.
+- 🌍 Vatican News, [Fratelli Tutti Audiobook, Chapter 7 Part 2](https://www.vaticannews.va/en/podcast/fratelli-tutti/2022/09/fratelli-tutti-audiobook-english-chapter-seven-part-two.html), EN wrzesień 2022, nagranie tekstu z 2020 r. Osobno rozważ sprawiedliwość, pamięć, przebaczenie i wolność.
+
+Sprawdzono publiczne metadane 26.12.2026, bez odtwarzania i bez kopiowania nagrań. Nie potwierdzono licencji na ponowne publikowanie filmów YouTube ani podcastu; korzystamy z linków i autorskiej grafiki. Brak zweryfikowanego odpowiedniego filmu RU/CZ/SK/ZH w tym zestawie. Wszystkie przypadki i rozkłady są własne, ilustracyjne, bez danych osobowych.
