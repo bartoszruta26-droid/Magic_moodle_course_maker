@@ -1,0 +1,48 @@
+// 7.5. Pytania samokontroli; import nieprzetestowany.
+::PULMO_07_05_01::FVC poniżej dolnej granicy normy bez TLC. Co wiadomo? {
+=Obniżona FVC; brak podstaw do potwierdzenia restrykcji bez odpowiedniej TLC.#Wniosek odpowiada zakresowi danych i zasadom bezpieczeństwa.
+~Potwierdzona restrykcja.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+~Potwierdzone porażenie przepony.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+}
+
+::PULMO_07_05_02::VC 2,7 l i 2700 ml. Co wynika z przeliczenia? {
+=Wartości są równe liczbowo; porównywalność wymaga sprawdzenia warunków.#Wniosek odpowiada zakresowi danych i zasadom bezpieczeństwa.
+~Pierwsza wartość jest większa tysiąc razy.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+~Jest to dowód poprawy stanu.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+}
+
+::PULMO_07_05_03::VC zmieniła się z 3,0 na 2,7 l. Jaka jest różnica? {
+=Spadek o 0,3 l, czyli 10% względem wyjściowej wartości.#Wniosek odpowiada zakresowi danych i zasadom bezpieczeństwa.
+~Spadek o 1 l.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+~Wzrost o 10%.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+}
+
+::PULMO_07_05_04::MIP i SNIP mają tę samą liczbę. Jak je opisać? {
+=Odrębne pomiary, z metodami i warunkami.#Wniosek odpowiada zakresowi danych i zasadom bezpieczeństwa.
+~Jedno identyczne badanie.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+~Pewne rozpoznanie etiologii.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+}
+
+::PULMO_07_05_05::Dwie obserwacje 22:40 i 06:20 kolejnego dnia. Co można obliczyć? {
+=Odstęp 7 godzin i 40 minut, nie czas snu.#Wniosek odpowiada zakresowi danych i zasadom bezpieczeństwa.
+~Potwierdzony czas hipowentylacji.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+~Potwierdzony pełny czas snu.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+}
+
+::PULMO_07_05_06::Oksymetria bez pomiaru CO₂. Co jest właściwe? {
+=Nie można odtworzyć bezpośredniego pomiaru CO₂ z samego odczytu saturacji.#Wniosek odpowiada zakresowi danych i zasadom bezpieczeństwa.
+~CO₂ na pewno prawidłowe.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+~CO₂ zawsze równe saturacji.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+}
+
+::PULMO_07_05_07::Zgłoszono osłabienie kaszlu bez pomiaru. Jak opisać? {
+=Relacja o trudności, bez samodzielnego rozpoznania mechanizmu.#Wniosek odpowiada zakresowi danych i zasadom bezpieczeństwa.
+~Potwierdzone porażenie mięśni.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+~Wynik MEP ustalony z opisu.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+}
+
+::PULMO_07_05_08::W trakcie rozmowy występuje ciężka duszność i zaburzenie świadomości. Co pierwsze? {
+=Uruchomienie właściwej pilnej pomocy.#Wniosek odpowiada zakresowi danych i zasadom bezpieczeństwa.
+~Dokończenie tabeli.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+~Wykonanie maksymalnego manewru oddechowego.#Wniosek nie wynika z danych lub nie jest bezpieczny.
+}

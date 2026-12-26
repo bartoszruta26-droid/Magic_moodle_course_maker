@@ -404,6 +404,8 @@
 - Zgrubienia, zwapnienia i nowotwory opłucnej
 - Odma nawrotowa i przetoki oskrzelowo-opłucnowe
 ### 7.5. Choroby ściany klatki piersiowej i mięśni oddechowych
+[Otwórz materiał praktyczny 7.5](7_5_choroby_sciany_klatki_piersiowej_i_miesni_oddechowych.md) · [Pytania GIFT](question-bank/7_5.gift) — do recenzji.
+
 - Deformacje klatki piersiowej
 - Otyłość i hipowentylacja
 - Choroby nerwowo-mięśniowe
