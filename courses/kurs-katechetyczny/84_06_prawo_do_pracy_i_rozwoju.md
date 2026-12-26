@@ -103,13 +103,61 @@ W zakończeniu warsztatu zespoły prezentują po dwie propozycje, z których ka�
 Ocena po 0–2 punkty: poprawność obliczeń, odróżnienie treści źródeł, rozpoznanie barier, szacunek dla decyzji i wykonalność. Proponowany próg 8/10. Błąd krytyczny to uzależnienie godności od dochodu, przypisanie prawa do przymusu lub zignorowanie zgłoszonego zagrożenia. Podczas oceny nie ujawniamy indywidualnych sytuacji domowych. Wnioski zapisujemy jako dydaktyczne, bez rozstrzygania konkretnych sporów prawnych.
 
 
+## 10. Pracownia F — od uprawnienia do wykonalnej propozycji
+
+W rozważaniu o pracy człowieka ważne są zarówno poszanowanie jego godności, jak i rzeczywiste warunki, w których podejmuje decyzje. [Laborem exercens, nr 18](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html) [1] wiąże zagadnienie zatrudnienia z odpowiedzialnością społeczną. W obrębie katechezy odczytujemy to jako przedmiot refleksji moralnej, a nie gotową instrukcję rozstrzygania sporów z pracodawcą. [Konwencja MOP nr 156, art. 3–4](https://www.ilo.org/resource/c156-workers-family-responsibilities-convention-1981) [6] dotyczy równości szans i traktowania pracowników mających obowiązki rodzinne. W ćwiczeniu analizujemy jej tekst jako międzynarodowy standard kierowany do państw, bez rozstrzygania kwestii ratyfikacji i bez przypisywania konkretnej osobie roszczenia prawnego na tej podstawie. [Dyrektywa UE 2019/1158, art. 9](https://eur-lex.europa.eu/eli/dir/2019/1158/oj/eng) [7] pozwala odróżnić prawo do wystąpienia z wnioskiem o elastyczną organizację pracy od automatycznej akceptacji każdego wniosku. Zastosowanie wymaga ustalenia aktualnego prawa krajowego i sytuacji pracownika. Nie udzielamy porady prawnej.
+
+Przeprowadź warsztat przy użyciu czterech kolumn: co wiadomo, jaka potrzeba została wyrażona, jaki rodzaj źródła można przywołać oraz czego nie można jeszcze ocenić. Kursant otrzymuje niepełne fikcyjne opisy. Ma zaproponować jedno neutralne pytanie uzupełniające i jeden możliwy kierunek wsparcia zamiast gotowego wyroku. Nie pytamy uczestników o ich dochody, zdrowie, rodzaj umowy, wymiar opieki ani osobisty status zatrudnienia. Nie tworzymy prawdziwych wniosków do instytucji. Celem jest nauka odróżniania różnych poziomów odpowiedzialności.
+
+| Karta | Opis fikcyjny | Pytanie i ograniczenie wniosku |
+| --- | --- | --- |
+| F1 | Osoba planuje powrót do pracy po przerwie związanej z opieką. | Jakiego szkolenia i informacji potrzebuje? Nie zakładać braku kwalifikacji z samej przerwy. |
+| F2 | Pracownik chce wystąpić o zmianę organizacji czasu. | Jakie formalne warunki znajdują zastosowanie w jego sytuacji? Nie obiecywać konkretnej decyzji pracodawcy. |
+| F3 | Organizator kursu wymaga udziału w pięciu spotkaniach, a jedno koliduje z opieką. | Czy istnieje równoważny sposób realizacji celu tego spotkania? Nie obniżać automatycznie wymagań dydaktycznych. |
+| F4 | Osoba nie ma płatnego zatrudnienia, ale wykonuje rozległe zadania opiekuńcze. | Jak opisać konkretne czynności i potrzeby bez hierarchizowania godności? Nie utożsamiać braku wynagrodzenia z brakiem pracy. |
+| F5 | Zespół ocenia dostęp do doskonalenia zawodowego na podstawie liczby wniosków. | Ilu potencjalnych kandydatów mogło zapoznać się z informacją? Nie przypisywać nieobecnym braku zainteresowania. |
+| F6 | W fikcyjnej rozmowie osoba obawia się sankcji za swój wybór edukacyjny. | Jakie wsparcie jest dla niej bezpieczne i dostępne? Nie nakłaniać do konfrontacji ani wymuszonej wspólnej rozmowy. |
+
+Na każdym arkuszu dopisz dwie granice: czy proponowane działanie wymaga informacji o aktualnym prawie, oraz czy wymaga zgody zainteresowanej osoby. Przykład modelowy w F2: można wspólnie uporządkować pytania o warunki wniosku, jednak nie znamy szczegółów stosunku pracy i nie możemy przewidzieć rozstrzygnięcia. W F4 można opisać wkład w codzienne funkcjonowanie rodziny, lecz nie wolno na tej podstawie rozstrzygać praw majątkowych ani kontrolować decyzji drugiej osoby. W F6 należy uszanować wybór sposobu uzyskania pomocy i traktować poważnie bezpieczeństwo. Nie jest to ćwiczenie wychowywania rozmówcy do posłuszeństwa.
+
+### 10.1. Sprawdzenie trzech rodzajów twierdzeń
+
+Na oddzielnych kartkach wypisz następujące stwierdzenia: wartość człowieka nie zależy od produktywności; określony akt prawny reguluje pewną kategorię decyzji zawodowych; osoba wyraziła chęć udziału w kursie. Pierwsze jest w tym warsztacie stanowiskiem moralnym, drugie wymaga precyzyjnego wskazania przepisu i właściwego zakresu, trzecie jest informacją o preferencji konkretnej fikcyjnej osoby. Nie należy zamieniać jednego typu wypowiedzi w inny. Prowadzący prosi o dopisanie źródła do pierwszego i drugiego twierdzenia oraz przytoczenie treści odpowiedniej karty jako uzasadnienia trzeciego. Jeżeli brakuje informacji, należy zapisać „nie ustalono”. W ten sposób uczymy się również intelektualnej uczciwości w dyskusji o pracy i rodzinie.
+
+## 11. Pracownia G — czy informacja o szkoleniu naprawdę dociera?
+
+Przeanalizujmy fikcyjny projekt kursu zawodowego, którego organizator chce zwiększać dostępność dla osób pełniących różne obowiązki. W pierwszej serii informacja o czterech równoważnych formach szkolenia dotarła do 60 osób z modelowej grupy 80. Spośród 60 osób 36 potwierdziło możliwość zapoznania się z pełnymi materiałami. Spośród 36 osób 24 wyraziły zainteresowanie, a 18 zapisało się na kurs. Liczby są zagnieżdżone, nie stanowią danych demograficznych, wyników prawdziwej rekrutacji ani pomiaru gotowości do podjęcia pracy.
+
+| Wskaźnik | Rachunek | Co opisuje |
+| --- | --- | --- |
+| Zasięg informacji w grupie | 60/80 = 75% | Nie znamy sytuacji pozostałych 20 osób. |
+| Dostęp do materiału wśród osób poinformowanych | 36/60 = 60% | Nie jest odsetkiem całej modelowej grupy. |
+| Dostęp do materiału w całej grupie | 36/80 = 45% | Pokazuje ograniczenie zarówno zasięgu, jak i dostępności. |
+| Zainteresowanie wśród osób z dostępem | 24/36 ≈ 66,7% | Nie informuje o preferencjach osób bez dostępu. |
+| Zapisy wśród zainteresowanych | 18/24 = 75% | Nie mówi nic o ukończeniu szkolenia. |
+| Zapisy w całej grupie | 18/80 = 22,5% | Nie jest odsetkiem zatrudnionych. |
+
+Zadaniem kursanta jest zaprojektowanie zasad zbierania danych, które nie skłaniają uczestników do ujawniania informacji prywatnych. Wystarczą modelowe liczby zbiorcze oraz dobrowolne, ogólne uwagi dotyczące dostępności. Nie zbieramy danych o stanie zdrowia, poglądach religijnych, rodzinie czy zarobkach. Nauczyciel przedstawia drugą kartę, na której poprawiono czytelność materiału, ale nie zmienił się zasięg informacji. Student wyjaśnia, dlaczego samo usunięcie jednej bariery nie musi dotrzeć do osób, które w ogóle nie dowiedziały się o kursie. Zespoły proponują po jednej poprawce dotyczącej formy informacji i jej dostępności, bez obiecywania określonej liczby zapisów.
+
+### 11.1. Zaliczenie na podstawie projektu
+
+Na zakończenie przedstaw krótką, przejrzystą informację o fikcyjnym szkoleniu w dwóch równoważnych postaciach: jako opis na jednej stronie i jako lista najważniejszych warunków. Zaznacz cel, kryteria uczestnictwa, dostępne formy nauki, czas i możliwość zadania pytania. Nie wpisuj obietnic uzyskania zatrudnienia ani kwalifikacji, jeśli karta ich nie potwierdza. Poproś recenzenta o sprawdzenie, czy obie wersje przekazują te same fakty oraz czy można z nich skorzystać bez czytania drobnego druku lub interpretowania kolorowej grafiki. W ocenie uwzględnij sześć prawidłowych obliczeń, rozróżnienie normy moralnej i prawa, dostępność, dobrowolność oraz brak stygmatyzacji. Ocenia się jakość projektu, nie liczbę osób, które zdecydowałyby się na udział.
+
+
+### 11.2. Przegląd skutków bez oceniania ludzi
+
+Zaproponuj ponowną ocenę projektu po wprowadzeniu dostępnej wersji informacji. Należy z góry określić, które wskaźniki i z jakim mianownikiem można porównać. Przykładowo jeśli w następnej fikcyjnej turze do pełnego materiału dotrą 42 osoby z 60 poinformowanych, oznacza to 70%, czyli wzrost o 10 punktów procentowych wobec 60% w pierwszej rundzie. Przyrost nie dowodzi jeszcze skuteczności konkretnej formy informacji, gdy nie ustalono porównywalności grup i pozostałych okoliczności. Nie wyciągamy wniosków o mniejszej wartości osób, które nie chcą podejmować kursu. Dobrze przygotowana oferta daje realną możliwość decyzji. Student kończy raport, wskazując jedną poprawkę organizacyjną, jeden brak danych oraz jeden warunek, którego spełnienie trzeba zweryfikować poza pracownią. Prowadzący sprawdza poprawność tych trzech pól przed przejściem do następnego tematu.
+
 ## Źródła
 
-1. Jan Paweł II. [Laborem exercens](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html), 1981, nr 6, 9; PL.
+1. Jan Paweł II. [Laborem exercens](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091981_laborem-exercens.html), 1981, nr 6, 9, 18–19; PL.
 2. KKK. [Economic activity and social justice](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/iv_economic_activity_and_social_justice.html), 2427–2436, EN.
 3. Konstytucja Rzeczypospolitej Polskiej. [Rozdział II](https://www.sejm.gov.pl/prawo/konst/Polski/2.htm), art. 33, 65, PL.
 
 4. Papieska Rada Iustitia et Pax. [Compendium of the Social Doctrine of the Church, nr 287–291](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html), EN.
 5. Organizacja Narodów Zjednoczonych. [Convention on the Rights of Persons with Disabilities, art. 27](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-27-work-and-employment.html), EN.
+
+6. Międzynarodowa Organizacja Pracy. [Konwencja nr 156, art. 3–4](https://www.ilo.org/resource/c156-workers-family-responsibilities-convention-1981), 1981, EN.
+7. Parlament Europejski i Rada. [Dyrektywa (UE) 2019/1158, art. 9](https://eur-lex.europa.eu/eli/dir/2019/1158/oj/eng), EN; dostępne wersje językowe w EUR-Lex.
 
 Dostęp 26.12.2026; odsyłacze publiczne, bez reprodukcji materiału wydawców.

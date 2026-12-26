@@ -4982,7 +4982,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.6. Prawo do pracy i rozwoju
 - Plik: `84_06_prawo_do_pracy_i_rozwoju.md`
-- Status: materiał praktyczny w rozbudowie (722 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- Status: materiał praktyczny – cel objętości osiągnięty (2518 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](84_06_prawo_do_pracy_i_rozwoju.md)
 - [H5P do pilotażu](h5p/84_06_mapa_pracy_i_rozwoju.h5p)
 
