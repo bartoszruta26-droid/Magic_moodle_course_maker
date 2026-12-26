@@ -1152,6 +1152,162 @@ Przykłady:
 - pacjent będzie poruszał się po uzgodnionej trasie z telefonem i kartą identyfikacyjną;
 - opiekun otrzyma instruktaż i uzgodni co najmniej jedną formę regularnego odpoczynku.
 
+
+
+#### 15.1.1. 🧩 Analiza zadania i udziału: cel, kolejność, warunki oraz własny wkład
+
+**Cel dydaktyczny:** uczestnik potrafi przedstawić złożoną aktywność jako zestaw powiązanych etapów, odróżnić wkład osoby od działania pozostałych członków zespołu, wskazać warunki środowiskowe oraz opisać faktyczny udział bez przypisywania przyczyn na podstawie pojedynczej obserwacji. Potrafi też odróżnić zakończony fragment pracy od ukończenia całego zadania i uwzględnić preferencję osoby, gdy cel ma kilka dopuszczalnych sposobów realizacji.
+
+**Zakres bezpieczeństwa:** wszystkie poniższe postacie i sytuacje są fikcyjne. Pracujemy na tekstowych kartach organizacji wystawy ilustracji, nie na ludziach jako obiektach badania. Nie przeprowadzamy rzeczywistych prób poznawczych, nie oceniamy zdolności prawnej lub medycznej, nie stosujemy formularzy klinicznych i nie ustalamy rozpoznań, terapii ani zasad opieki. W prawdziwych sytuacjach kwalifikowana ocena funkcjonowania wymaga odpowiednich kompetencji i pełnego kontekstu. Poniższe zadania uczą analizy informacji i języka opisu, nie zastępują tej oceny.
+
+##### 15.1.1.A. Teoria — aktywność nie jest tylko listą ruchów
+
+W Międzynarodowej Klasyfikacji Funkcjonowania, Niepełnosprawności i Zdrowia (ICF) funkcjonowanie jest ujmowane w kontekście. WHO odróżnia między innymi aktywność, uczestnictwo, funkcje i struktury ciała oraz czynniki środowiskowe. AOTA opisuje aktywności człowieka również poprzez ich znaczenie, kontekst, umiejętności wykonawcze, wzorce funkcjonowania oraz czynniki związane z osobą. W tej lekcji korzystamy z tych ogólnych pojęć, nie odtwarzając chronionych arkuszy ani narzędzi fachowej oceny. Rozróżnienie jest istotne: osoba może wykonać pewien fragment działania, nie uczestnicząc w całym wydarzeniu, albo uczestniczyć w nim znacząco bez wykonywania każdego fragmentu samodzielnie.
+
+Jeżeli na wystawie ilustracji celem zespołu jest przygotowanie katalogu, nie każda osoba musi kolejno wybierać ilustracje, tworzyć opisy, porządkować strony i przekazywać gotowy materiał. W rzeczywistej współpracy role są rozłożone zgodnie z przyjętymi ustaleniami i preferencjami. Autor opisów może być niezbędnym członkiem zespołu, nawet gdy inna osoba posługuje się programem do składu. Udział nie jest równoważny liczbie samodzielnie wykonanych czynności składających się na całość. Z drugiej strony obecność na spotkaniu nie ustanawia dowodu, że jego uczestnik stworzył konkretny rezultat. Każdy rodzaj informacji ma inne znaczenie.
+
+Gdy w dokumentacji pojawia się skrót „wykonał zadanie”, najpierw ustalamy, jakie zadanie opisano. Czy chodzi o wybór jednego tytułu, przygotowanie kompletnej listy czy publikację katalogu? Czy wynik potwierdza uzyskanie zamierzonego produktu, czy tylko podjęcie działania? W jakiej roli uczestniczyła osoba? Czy przyjęła tę rolę dobrowolnie? Czy zaistniały warunki, które umożliwiały realizację? Dopiero takie rozróżnienia pozwalają przedstawić rzetelną relację o pracy.
+
+Przykładowo karta „napisano podpis” może odnosić się do jednego konkretnego podpisu. Nie mówi, czy osoba samodzielnie wybrała ilustrację. Może się zdarzyć, że wybór nastąpił wcześniej w rozmowie, lecz ktoś inny technicznie wpisał zaakceptowany tekst. Gdy obserwator zapisuje wyłącznie osobę obsługującą narzędzie, traci informację o autorze wyboru. Gdy przypisuje cały wynik osobie, która potwierdziła podpis, traci informację o wkładzie zespołu. Rzetelny opis zachowuje obie role.
+
+| Pojęcie | Pytanie w przykładowym katalogu | Nieuprawnione utożsamienie |
+|---|---|---|
+| Cel | Jaki rezultat uzgodniono? | Cel = każda czynność techniczna |
+| Etap | Co stanowi część pracy? | Etap ukończony = gotowy katalog |
+| Udział | Jaki wkład i rolę odnotowano? | Obecność = wykonanie wszystkich etapów |
+| Kontekst | Jakie były materiały, reguły i warunki? | Brak dostępu = brak zdolności |
+| Preferencja | Który wariant wybrała osoba? | Inna metoda = niższa kompetencja |
+| Dowód | Co potwierdza dany zapis? | Opinia = obserwacja |
+
+##### 15.1.1.B. Warsztat 1 — powiązania między etapami
+
+Fikcyjna wystawa przewiduje przygotowanie katalogu z pięcioma elementami: A — wybór ilustracji, B — wybór tytułu, C — spisanie podpisu, D — ustalenie kolejności kart, E — wydruk roboczy. W modelu A i B mogą być wykonane niezależnie. Podpis C wymaga ustalenia ilustracji i tytułu. Kolejność D wymaga znajomości ilustracji, lecz nie musi czekać na spisanie podpisu. Wydruk E wymaga ukończenia C i D. To zasady wymyślone na potrzeby ćwiczenia, nie zalecenia dotyczące wykonywania jakichkolwiek działań klinicznych.
+
+~~~mermaid
+flowchart TD
+    A["A: wybór ilustracji"] --> C["C: podpis"]
+    B["B: wybór tytułu"] --> C
+    A --> D["D: kolejność kart"]
+    C --> E["E: wydruk roboczy"]
+    D --> E
+~~~
+
+*Rysunek 11. Autorski schemat zależności w fikcyjnym katalogu.* Alternatywa tekstowa: A i B razem poprzedzają C. A poprzedza D. C i D razem poprzedzają E. Nie określono kolejności między B i D ani pomiędzy C i D. Strzałka przedstawia wymaganie organizacyjne, nie związek przyczynowy dotyczący funkcjonowania człowieka.
+
+**Etap pierwszy — odczyt reguł.** Zauważamy, że zapis określa tylko niektóre relacje następstwa. Kolejność A, B, C, D, E jest możliwa. Kolejność B, A, D, C, E również. Natomiast C, A, B, D, E nie spełnia opisanej organizacji pracy, gdyż podpis pojawia się przed ustaleniem jego dwóch wymaganych informacji. Nie trzeba ustalać jednej prawidłowej sekwencji tam, gdzie zasady dopuszczają wiele.
+
+**Etap drugi — ułożenie rzeczywistego przebiegu z kart.** W chwili przekazania dokumentacji A i D mają status „potwierdzone”. B ma status „propozycja tytułu, niepotwierdzona”. C ma status „rozpoczęte”, a E „brak informacji”. W modelu można powiedzieć, że wybór ilustracji i kolejność są potwierdzone. Nie można uznać C za ukończone, bo oznaczono je jako rozpoczęte, a nie potwierdzone; brak potwierdzenia B dodatkowo ogranicza możliwość stwierdzenia spełnienia warunku. E pozostaje nieustalone, a nie automatycznie niewykonane. Uczestnik powinien zachować tę różnicę w raporcie.
+
+**Etap trzeci — kontrprzykład uproszczonego podsumowania.** Druga grupa dostarcza tylko podpis i kolejność kart. Kierownik wystawy powiedział jednak wcześniej, że wybór ilustracji i tytułu został przeprowadzony na innym spotkaniu. Nie mamy jeszcze potwierdzających kart. Nie jest poprawne stwierdzenie „grupa nie potrafi wybrać ilustracji” ani „wybór na pewno nastąpił”. Dostępne są dwa wytworzone elementy oraz relacja kierownika o dwóch wcześniejszych. Należy odnotować źródło i poziom potwierdzenia osobno.
+
+| Karta | Stan dokumentu | Wniosek o etapach |
+|---|---|---|
+| A | potwierdzona | wybór udokumentowany |
+| B | propozycja | brak potwierdzenia ostatecznej decyzji |
+| C | rozpoczęta | podjęto fragment pracy, nie ma potwierdzenia zakończenia |
+| D | potwierdzona | kolejność udokumentowana |
+| E | brak | stan nieustalony |
+
+**Przykładowe podsumowanie:** „Zespół ma potwierdzone A i D. B jest w stanie propozycji, C rozpoczęto, stan E nieustalony. Nie ma podstaw do potwierdzenia ukończenia katalogu. Zapis dotyczy podziału pracy, nie zdolności osób do wykonania innych zadań”. Takie zdania są mniej efektowne niż ogólna etykieta „zadanie się nie udało”, ale dają kolejnej osobie znacznie użyteczniejszą informację.
+
+##### 15.1.1.C. Warsztat 2 — jeden rezultat, różne wkłady
+
+Grupa redakcyjna składa się z fikcyjnych osób R, S i T. R ma zwyczaj wybierania tytułów, S zajmuje się podpisami, T organizuje wydruk. Prowadzący przekazuje cztery karty autorstwa:
+
+| Fragment | Zapis |
+|---|---|
+| Wybór ilustracji | R i S wspólnie uzgodnili ilustrację, T nie uczestniczył w tej rozmowie. |
+| Tytuł | R podał dwie propozycje, S wskazał jedną, R ją zaakceptował. |
+| Podpis | S przekazał ustną treść, T wpisał ją do dokumentu, S potwierdził zgodność. |
+| Wydruk | T dostarczył wydruk, R nie był obecny podczas tej czynności. |
+
+**Rozwiązanie krok po kroku.** W pierwszym fragmencie mamy wspólne uzgodnienie R i S. Nie wiemy, czy T mógłby samodzielnie wybrać ilustrację; jego brak udziału w rozmowie nie odpowiada na to pytanie. W drugim fragmencie R był autorem propozycji i uczestniczył w akceptacji, natomiast S wskazał preferowany wariant. Nie należy rozstrzygać, że tylko jedna z tych osób „dokonała wyboru”, jeśli zapis mówi o wspólnym procesie. Możemy zachować obie role.
+
+W trzecim fragmencie autorstwo treści i jej techniczne wprowadzenie to dwa różne wkłady. S jest źródłem treści, T wykonał zapis, S potwierdził jego zgodność. W czwartym fragmencie T wykonał odrębną pracę, a brak obecności R nie rozstrzyga o jego umiejętnościach. Z punktu widzenia wspólnego celu każda rola ma znaczenie, ale nie każda dokumentuje wykonanie wszystkich etapów przez daną osobę.
+
+Przedstawiona sytuacja może być opisana na dwa sposoby. Pierwszy: „Zespół uzgodnił ilustrację i tytuł, opracował podpis oraz dostarczył wydruk”. Jest to raport o wyniku grupy. Drugi: „R uczestniczył w wyborze i akceptacji tytułu, S we współwyborze oraz opracowaniu treści podpisu, T w zapisie i wydruku”. Jest to raport o udziale. Oba zdania mogą być prawdziwe jednocześnie, ale nie wolno zamieniać ich znaczeń. Raport grupowy nie stanowi dowodu, że każdy członek grupy wykonywał każdą czynność.
+
+W pracy w parach uczestnik A gra rolę redaktora zbierającego karty, uczestnik B rolę recenzenta. A tworzy dwa osobne podsumowania: produkt i wkłady. B sprawdza każdą informację względem konkretnej karty. Następnie zamieniają się rolami. Nie wykorzystują rzeczywistego zachowania partnera jako przykładu zaburzeń poznawczych. Uczestnicy omawiają wyłącznie teksty fikcyjnych kart.
+
+##### 15.1.1.D. Warsztat 3 — warunek środowiskowy a możliwość wykonania
+
+W tym samym katalogu grupa ma do dyspozycji wyłącznie opis papierowy, a drukarnia potrzebuje wersji złożonej w formie elektronicznej. Fikcyjna osoba U przygotowała wszystkie podpisy na kartkach i przekazała je redaktorowi. Osoba W chciała pracować w formacie elektronicznym, ale nie otrzymała dostępu do pliku. Zespół ma potwierdzenie, że zadanie składania nie zostało udostępnione W. Nie ma informacji, jak W wykonałaby je przy dostępie. Inna osoba X otrzymała dostęp i uzupełniła układ stron.
+
+Uproszczony raport „W nie potrafiła wykonać składu” jest błędny, ponieważ dostępny zapis dotyczy możliwości podjęcia zadania, a nie wykonania w dostępnych warunkach. Raport „U nie wykonała składu elektronicznego” może być dosłownie zgodny z wąskim zakresem obserwacji, ale pomija wkład polegający na przygotowaniu podpisów. Uczciwszy opis wskazuje poszczególne role i warunki: „U przekazała podpisy papierowe; W nie uzyskała dostępu do pliku, brak obserwacji wykonania składu; X uzupełniła układ stron”.
+
+W rozumieniu funkcjonalnym istotny jest kontekst. To, że zadanie wymaga dostępu do określonej infrastruktury, nie oznacza, że jej brak jest właściwością osoby. W ICF czynniki środowiskowe stanowią istotny element opisu sytuacji. W modelu papierowym nie przypisujemy kodów ICF ani stopni ograniczenia. Uczymy się zauważać, co wynika z organizacji zadania, a czego z dostępnych informacji nie ustalono.
+
+**Drugi wariant:** W nie chce przejąć składu, ponieważ preferuje wybór tytułów. Może wybrać rolę odpowiednią dla wspólnego celu, jeżeli grupa ją uzgodni. Odmowa określonego zadania nie jest dowodem braku możliwości. Prowadzący powinien rozróżniać „nie chciała”, „nie miała dostępu”, „nie obserwowano jej wykonania” oraz „udokumentowano określony sposób wykonania”. Te cztery opisy nie są zamienne.
+
+| Stan | Przykład dokumentacji | Niezasadny wniosek |
+|---|---|---|
+| Brak dostępu | W nie otrzymała pliku | W nie umie składać katalogu |
+| Wybór innej roli | W wybrała tytuły | W nie potrafi obsłużyć składu |
+| Wkład częściowy | U przekazała podpisy | U wykonała lub nie wykonała całego katalogu |
+| Potwierdzony rezultat | X uzupełniła układ | X wykonała także wybór i opisy |
+
+##### 15.1.1.E. Warsztat 4 — cel wspólny i cel indywidualnie wybrany
+
+Organizator wystawy ustalił cel „Przygotować katalog z trzema ilustracjami”. R chce wybrać ilustracje, S chce stworzyć krótkie opisy, T woli zadbać o kolejność. Redaktor natomiast zakłada, że wszyscy powinni wykonać pracę od początku do końca. Powstaje konflikt między celem wspólnym a jego jednostronnie narzuconym sposobem realizacji. Jeśli celem wydarzenia jest wspólny katalog, indywidualne wykonanie wszystkich czynności nie jest automatycznie konieczne. Jeśli celem zajęć jest nauka każdego etapu, trzeba tę odrębną konstrukcję celu jawnie podać uczestnikom. Nie należy zamieniać celu po zakończeniu zadania.
+
+Wersja poprawiona: „Wspólnym rezultatem jest katalog trzech ilustracji. R odpowiada za propozycje ilustracji, S za opisy, T za kolejność. Każdy członek weryfikuje swoją część, a gotową całość uzgadnia zespół”. To opis organizacyjnej odpowiedzialności fikcyjnych uczestników. Wyjaśnia, czego od każdego oczekiwano. Nie wprowadza oceny zdrowotnej.
+
+W innym wariancie każdy ma nauczyć się rozpoznawania prawidłowego podpisu ilustracji. S odpowiada ustnie, R wybiera podpis papierowo, T wpisuje oznaczenie w dokument. Jeżeli wszystkie trzy sposoby sprawdzają tę samą treść, nie wolno uznać odpowiedzi ustnej za mniej wartościową tylko dlatego, że nie powstała samodzielnie wpisana karta. Jeżeli przedmiotem lekcji jest pisemna redakcja podpisu, cel obejmuje inną umiejętność i trzeba nazwać ją odrębnie. Wybór drogi zależy od celu, a cel powinien być znany przed wykonaniem zadania.
+
+**Ćwiczenie dialogowe:** koordynator mówi „Wszyscy muszą zrobić cały katalog”. Uczestnik odpowiada: „Czy celem jest wspólny gotowy dokument, czy potwierdzenie, że każdy może wykonać wszystkie jego etapy?”. Koordynator doprecyzowuje: „Potrzebujemy katalogu, a każdy chciałby wykazać swój wkład”. Uczestnik proponuje: „Przydzielmy role zgodnie z wyborem oraz zapiszmy produkt grupowy i wkłady osobno”. Dialog pokazuje, jak jedno pytanie może usunąć niejasność wymagania. Nie zastępuje konsultacji klinicznej ani planowania opieki.
+
+##### 15.1.1.F. 📝 Praca samodzielna na kartach
+
+1. Przygotowujesz fikcyjny plakat. A — ustalenie tematu, B — uzgodnienie ilustracji, C — napisanie podpisu, D — zebranie podpisu i ilustracji, E — przekazanie gotowego plakatu. B i C mogą nastąpić niezależnie po A, D wymaga obu B i C, E wymaga D. Podaj dwie dopuszczalne sekwencje i jedną niedopuszczalną, wyjaśnij dlaczego.
+2. Osoba N wybrała temat, O opracowała treść, P wpisała ją do pliku i przekazała rezultat. Sporządź osobny opis produktu i opis trzech wkładów. Nie przypisuj wszystkim jednego rodzaju działania.
+3. Dwa dokumenty dotyczą tej samej karty. Pierwszy stwierdza, że D rozpoczęto, drugi, że wysłano plakat. Nie wiadomo, czy drugi dokument opisuje gotowy czy roboczy plakat. Napisz pytanie wyjaśniające oraz neutralne podsumowanie.
+4. Osobie G nie przydzielono dostępu do dokumentu. Osoba H otrzymała plik, ale wybrała inną rolę. Osoba J przygotowała opis papierowy. Przedstaw trzy sytuacje bez uogólniania możliwości którejkolwiek osoby.
+5. Organizator podał cel „rozpoznanie właściwego podpisu”. Jeden uczestnik wskazuje opis, drugi podaje jego literę, trzeci odczytuje opis na głos. Zaproponuj wspólne kryterium oraz odrębne kryterium potrzebne, gdyby rzeczywistym celem zadania była umiejętność napisania nowego podpisu.
+6. Zredaguj krótką notatkę o zespole, w którym A i B udokumentowano, C jest propozycją, a D i E nie mają statusu. Wskaż, czego nie wiemy i jakie odrębne informacje można zachować. Nie twórz etykiety osoby.
+
+**Klucz:** 1. A–B–C–D–E i A–C–B–D–E są dopuszczalne. A–C–D–B–E nie spełnia wymagania D po B. 2. Produkt: „zespół przygotował i przekazał plakat”. Wkłady: N wybrała temat, O stworzyła treść, P zapisała i przekazała. 3. Pytanie: „Czy przekazany plakat był kompletną wersją końcową, czy roboczą?”. Notatka: D rozpoczęto; istnieje relacja o wysłaniu plakatu, status końcowy nieustalony. 4. G nie miała dostępu, H wybrała inną rolę, J przygotowała opis papierowy. W żadnym przypadku nie ma podstawy do uogólniania możliwości. 5. Wspólne kryterium: wskazano właściwy podpis niezależnie od formy. Odrębne: samodzielnie sformułowano podpis zgodny z tematem, bez wymogu konkretnego kanału, o ile nie jest on celem nauki. 6. „A i B potwierdzone. C jako propozycja, D i E bez ustalonego statusu. Nie potwierdzono ukończenia całości”. Nie wolno zamieniać nieustalonego statusu w negatywny wynik osoby.
+
+| Kryterium, 12 pkt | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Zależności | poprawne sekwencje i uzasadnienie | częściowe | pomylone |
+| Wkłady | produkt i wszystkie role osobno | częściowo | uogólnienie |
+| Status | pytanie i neutralny zapis | jedno z nich | założenie o końcu |
+| Kontekst | trzy sytuacje odróżnione | częściowo | przypisanie braku zdolności |
+| Cel | równoważne kryterium i odrębny cel | częściowo | pomylenie celów |
+| Notatka | kompletna bez etykiety | niepełna | bezpodstawne twierdzenie |
+
+##### 15.1.1.G. 🎮 Specyfikacja H5P — materiał do wdrożenia, nie działający pakiet
+
+Docelowo Question Set z sześcioma Multi Choice, tytuł „Kto zrobił co i w jakich warunkach?”, PL, po jednym punkcie za odpowiedź, bez limitu czasu i kar, możliwość ponowienia, feedback dla każdego pytania. Nie potwierdzono istniejących manifestów ani bibliotek H5P w katalogu kursu, zatem poniższe dane są specyfikacją, nie plikiem .h5p. Tekstowa alternatywa zawiera wszystkie informacje, nie wymaga obrazu, koloru, dźwięku ani specjalnego gestu.
+
+| Pytanie | Trzy opcje (poprawna pogrubiona) | Feedback |
+|---|---|---|
+| D wymaga B i C. B potwierdzono, C nie. | D gotowe; **nie można potwierdzić D**; C nie istnieje | Nie ma potwierdzenia obu warunków. |
+| Ktoś podyktował podpis, ktoś inny wpisał. | tylko piszący jest autorem; **dwa różne wkłady**; brak wkładu | Treść i zapis to odrębne role. |
+| Nie udostępniono pliku. | brak umiejętności; odmowa; **brak warunku do obserwacji** | Dostęp i wykonanie nie są tożsame. |
+| Osoba wybrała inną rolę. | nie umie poprzedniej; **wybór nie dowodzi braku możliwości**; nie uczestniczy | Opisujemy wybór i faktyczne działanie. |
+| Gotowy plakat zespołu. | każdy wykonał wszystko; **wynik grupowy**; brak udziału | Wkłady wymagają osobnego opisu. |
+| Stan etapu nieznany. | niewykonany; wykonany; **nieustalony** | Brak danych nie jest negacją. |
+
+Feedback z tabeli wyświetla się przy każdej odpowiedzi, niezależnie od wyniku; przy błędnej odpowiedzi zachęcamy do ponownego odczytania karty. W podsumowaniu uczestnik otrzymuje wynik na sześć oraz możliwość ponownego wykonania zadania. To wynik edukacyjny, nie skala kliniczna. Przyszła walidacja obejmuje obsługę klawiaturą i czytnikiem, poprawność sześciu odpowiedzi oraz alternatywę papierową. Nie dokonano importu ani testu działania H5P.
+
+##### 15.1.1.H. 🌍 Źródła i materiały multimedialne
+
+- WHO, [International Classification of Functioning, Disability and Health](https://www.who.int/classifications/international-classification-of-functioning-disability-and-health), międzynarodowe, EN, dostęp 26.12.2026. Ogólne pojęcia kontekstu, aktywności i uczestnictwa.
+- AOTA, [Domain and Process](https://www.aota.org/practice/domain-and-process), [Context](https://www.aota.org/practice/domain-and-process/contexts), USA, EN, dostęp 26.12.2026. Kontekst, role oraz znaczące aktywności w ramach kompetencji zawodu.
+- NYU Steinhardt, [Analysis of Human Activity & Occupational Performance I](https://steinhardt.nyu.edu/courses/analysis-human-activity-occupational-performance-i), USA, EN. Opis zajęć akademickich dotyczących analizy aktywności, nie skala ani instrukcja praktyki klinicznej.
+- Krajowa Izba Fizjoterapeutów, [ICF w polskim systemie opieki zdrowotnej – fakty, mity, realne potrzeby](https://kif.info.pl/informacje/icf-w-polskim-systemie-opieki-zdrowotnej-fakty-mity-realne-potrzeby/), Polska, PL, ok. 2021. Kontekst wspólnego języka opisu funkcjonowania.
+
+| Multimedia | Autor, pochodzenie, język, data | Zadanie |
+|---|---|---|
+| [Budowanie partnerstwa w modelu ICF oraz F-words for Child Development](https://wsparcie.gov.pl/materialy-merytoryczne/cykl-wykladow-i-rozmow-eksperckich/budowanie-partnerstwa-w-modelu-icf-oraz-f-words/) | Katarzyna Świeczkowska, polski Portal Wsparcia Edukacyjno-Specjalistycznego, PL, data publikacji niepotwierdzona | Z opisu wykładu wyodrębnij znaczenie współpracy i kontekstu; nie stosuj treści do badania dzieci. |
+| [ASL — What is the WHO ICF](https://www.youtube.com/watch?v=Jcrtob-wrxc) | opis edukacyjny w ASL/EN, YouTube, ok. 2025, autor instytucjonalny niepotwierdzony | Zauważ, że informacja może być prezentowana w różnych językach i formatach; podstawą terminologii pozostaje WHO. |
+| [Additional Resource Websites: ICF videos](https://www.ofcp.ca/helpful-websitesd722f850) | Ontario Federation for Cerebral Palsy, Kanada, EN, odsyłacze do nagrań zespołu McMaster University, daty niepotwierdzone | Odszukaj opis aktywności i uczestnictwa; nie wykonuj czynności klinicznych. |
+
+Adresy i publiczne opisy sprawdzono 26.12.2026. Nie odtworzono pełnych nagrań i nie potwierdzono praw do kopiowania, tłumaczenia lub osadzania. Materiały są jedynie publicznymi odsyłaczami, a nie dowodami klinicznymi lub instrukcjami działania. Dodatkowe regiony, w tym Czechy, Słowacja, Rosja, Chiny i Japonia, nie zostały potwierdzone w tym przebiegu; nie dodajemy przypadkowych zasobów. Grafika Mermaid jest autorska i zawiera odpowiednik tekstowy. Przed wykorzystaniem w kursie wymagana jest niezależna recenzja.
+
+**Wniosek dydaktyczny:** analizując złożone zadanie, zachowujemy oddzielnie znaczenie celu, rolę, warunki, rzeczywiste działanie i potwierdzony rezultat. Takie podejście chroni przed nadinterpretacją pojedynczej obserwacji i pozwala przekazać użyteczną, konkretną informację następnym uczestnikom współpracy.
+
 ### 15.2. Strategie kompensacyjne
 
 - kalendarz i plan dnia;
