@@ -70,10 +70,97 @@ Opis diagramu: ocena pilności poprzedza interpretację laboratoryjną; dalsze d
 
 W SBAR opisz sytuację, czas objawów, dotychczasowy przebieg, zweryfikowane wyniki z jednostkami i ich ograniczenia oraz powód zgłoszenia. Po 0–2 pkt za poprawność obliczeń, jakość danych, odróżnienie klasyfikacji od rozpoznania, rozpoznanie pilności i poprawny przekaz. Minimum 8/10; każdy błąd opóźniający pilną pomoc lub propozycja samodzielnego zabiegu wymaga ponownego ćwiczenia.
 
+
+## 6. Pracownia D – anatomia zmiany i ograniczenia języka obrazowego
+
+**Grafika źródłowa:** [Blausen Medical Communications, Pleural Effusion – wersja z numerami](https://commons.wikimedia.org/wiki/File:Blausen_0993_PleuralEffusionNumbers.png), opracowanie grafiki Blausen w Wikimedia Commons z 22.10.2016, użytkownik Doctodoc, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); źródło sprawdzone 26.12.2026. **Opis alternatywny:** schemat porównujący płuco bez nadmiernej ilości płynu w jamie opłucnej z sytuacją gromadzenia się płynu wokół płuca. Korzystamy z odsyłacza, nie z kopii ani materiału rzeczywistego pacjenta.
+
+Na karcie rysunkowej wyróżnij położenie opłucnej względem miąższu płuca i ściany klatki piersiowej. Zestaw to z tekstowym opisem „płyn w jamie opłucnej” oraz „zmiana śródmiąższowa”. Są to różne miejsca obserwacji. Określenie jednego z nich nie dowodzi automatycznie braku zmian w drugim. Płyn w przestrzeni opłucnowej może ograniczać rozprężanie płuca, ale sam obraz nie pozwala obliczyć rzeczywistej wydolności oddechowej ani ustalić mechanizmu duszności. Nie wnioskuj też dokładnej ilości płynu wyłącznie na podstawie rysunku poglądowego.
+
+| Element opisu | Co zanotować | Czego nie rozstrzyga |
+|---|---|---|
+| Płyn po prawej stronie | Stronę oraz datę badania | Etiologii płynu |
+| Płyn w części przestrzeni z przegrodami | Treść opisu i ograniczenie metody | Pewnej przyczyny zakaźnej |
+| Powietrze w jamie opłucnej | Miejsce i kontekst badania | Aktualnej stabilności osoby |
+| Pogrubienie opłucnej | Lokalizację i porównanie ze starszym badaniem, jeśli dostępne | Samodzielnego rozpoznania złośliwości |
+| W opisie nie stwierdza się płynu | Zakres i czas badania | Braku każdej choroby opłucnej |
+
+W pracowni nie wykonujemy ultrasonografii, RTG ani tomografii. Prowadzący może zmienić jeden fakt w karcie, np. dodać informację, że poprzednie badanie wykonano w innych warunkach i nie ma go do bezpośredniego porównania. Wówczas zapis „nasilenie płynu” nie może zostać przyjęty jako pewny, jeśli raport nie daje podstaw do takiego porównania. Uczestnik zachowuje opis nowej obserwacji oddzielnie od nieustalonego trendu.
+
+## 7. Pracownia E – jednostki, granica nierówności i kompletność danych
+
+W zespole przelicz wartości zanim wpiszesz stosunek do arkusza. Kryteria Lighta stosują stosunki parametrów o tych samych jednostkach oraz górną granicę normy LDH odpowiednią dla surowicy. Jeżeli białko podano w g/dl, można przeliczyć 1 g/dl = 10 g/l. Stosunek jest bezwymiarowy. Górna granica normy nie jest wartością LDH zmierzoną u osoby. Zmiana mianownika na tę wartość bez uzasadnienia prowadzi do innego obliczenia. Porównanie wyniku LDH płynu z 2/3 granicy normy stanowi odrębne kryterium.
+
+| Fikcyjna karta | Białko płynu i surowicy | LDH płynu i surowicy | GGN LDH surowicy |
+|---|---|---|---|
+| F1 | 3,2 g/dl i 64 g/l | 110 i 220 U/l | 240 U/l |
+| F2 | 4 g/dl i 65 g/l | 100 i 200 U/l | brak |
+| F3 | 2,7 g/dl i 60 g/l | 122 i 200 U/l | 210 U/l |
+| F4 | 27 g/l i 54 g/l | 160 i 320 U/l | 240 U/l |
+| F5 | 25 g/l i 60 g/l | 150 U/l i brak | 210 U/l |
+| F6 | 30 g/l i 60 g/l | 100 i 210 U/l | brak |
+
+**Klucz rachunkowy:**
+
+- F1: 32/64 = 0,50; 110/220 = 0,50; granica 160 U/l. Przy kompletnych wiarygodnych danych nie przekroczono żadnego kryterium.
+- F2: 40/65 = około 0,615; 100/200 = 0,50. Pierwsze kryterium jest spełnione, mimo braku trzeciej wartości. Jest to klasyfikacja na podstawie dostępnego kryterium, nie wynik pełnego panelu.
+- F3: 27/60 = 0,45; 122/200 = 0,61; granica 140 U/l. Drugie kryterium jest spełnione.
+- F4: 27/54 = 0,50; 160/320 = 0,50; 2/3 z 240 = 160. Równość nie jest przekroczeniem nierówności w tych sztucznych danych; uwzględnij ograniczenia precyzji.
+- F5: 25/60 = około 0,417; brak stosunku LDH; próg 140 U/l, 150 > 140. Trzecie kryterium jest spełnione, drugiego nie można ocenić.
+- F6: 30/60 = 0,50; 100/210 = około 0,476. Nie stwierdzono przekroczenia dwóch dostępnych kryteriów; trzeciego nie da się ocenić. Nie wynika z tego potwierdzona klasyfikacja przesiękowa.
+
+W kartach F2 i F5 wniosek o klasyfikacji wysiękowej pozostaje warunkowy: zakładamy poprawność tożsamości próbek i jakości konkretnej wartości. Jeżeli ich związek z osobą lub czasem nie jest potwierdzony, również dodatnie kryterium może nie nadawać się do interpretacji. W karcie F4 nie stosujemy zaokrąglenia w celu przesunięcia wartości na wybraną stronę progu. Prawidłowy zapis jest wystarczająco dokładny do sprawdzenia obliczenia i pokazuje brak nieuprawnionego wniosku o przyczynie.
+
+## 8. Pracownia F – pH płynu i różne cele badań
+
+W [wytycznych BTS 2023](https://thorax.bmj.com/content/78/Suppl_3/s1), w odpowiednim kontekście podejrzenia powikłanego wysięku parapneumonicznego lub zakażenia opłucnej bez jawnej ropy, pH płynu ≤ 7,2 jest traktowane jako wskaźnik wysokiego ryzyka. Przy innych zakresach pH potrzebna jest interpretacja dodatkowych danych i kontekstu. Jest to kryterium przy podejrzeniu określonej sytuacji klinicznej, nie uniwersalny próg odróżniający wysięk od przesięku. Decyzję o rzeczywistej procedurze podejmuje właściwy uprawniony zespół, uwzględniając wskazania oraz bezpieczeństwo. Nie wykonujemy zabiegów, nie uczymy pobierania próbek i nie proponujemy postępowania na podstawie samego arkusza.
+
+| Karta | Fikcyjny kontekst | Właściwe odczytanie |
+|---|---|---|
+| P1 | Podejrzenie zakażenia, pH 7,18, nie podano ograniczeń | Zgłoś odpowiedniemu zespołowi istotny wynik w kontekście zakażenia. |
+| P2 | pH 7,20 przy tym samym kontekście | Równość spełnia nierówność ≤, w odróżnieniu od kryteriów Lighta. |
+| P3 | pH 7,30, raport podaje opóźnienie analizy | Zaznacz ograniczenie i potrzebę właściwej interpretacji. |
+| P4 | Jawna ropa według opisu osoby badającej | Nie czekaj na samą klasyfikację pH, przekaż informację o podejrzeniu infekcji. |
+| P5 | pH 7,18 bez danych o rodzaju próbki | Nie przypisuj pewnego wyniku płynu opłucnowego bez potwierdzenia pochodzenia. |
+| P6 | pH nieznane, narastające ciężkie objawy | Natychmiastowa pomoc medyczna ma pierwszeństwo. |
+
+Nie należy wykorzystywać pH jako prostego wskaźnika „czystości” lub skuteczności naturalnego leczenia. Wartość zależy od kontekstu próbki oraz sposobu jej uzyskania i analizy. Jeśli karta zawiera uwagi o zanieczyszczeniu lub opóźnieniu, zapisz je bez tworzenia arbitralnej poprawki liczbowej. Również prawidłowy wynik pojedynczej analizy nie wyklucza wszystkich powikłań. Uczestnik ma porównać, jakie pytanie rozstrzyga kryterium Lighta, jakie znaczenie ma pH w określonym kontekście oraz dlaczego nie wolno zamieniać tych odpowiedzi.
+
+## 9. Pracownia G – cytologia, obrazowanie i granice wyniku ujemnego
+
+Wytyczne BTS wskazują, że ujemny wynik cytologii płynu przy podejrzeniu wtórnego nowotworu opłucnej wymaga rozważenia dalszych badań przez zespół. Ujemny opis tomografii również nie wyklucza wszystkich nowotworów opłucnej. Wniosek nie oznacza, że każdy ujemny wynik staje się podejrzeniem złośliwości. Istotne pozostają wskazania do badania, objawy, przebieg, ograniczenia metody i ocena specjalistyczna.
+
+Rozważ trzy fikcyjne raporty. W pierwszym odnotowano brak komórek nowotworowych, ale płyn nadal się utrzymuje i zespół wcześniej zgłaszał podejrzenie. W drugim próbkę oznaczono jako niewystarczającą do oceny. W trzecim nie wykonano cytologii, choć w dokumencie pozostawiono puste pole. Trzy zapisy nie są równoważne. Pierwszy stanowi wynik ujemny danej metody w określonych warunkach, drugi wynik niediagnostyczny, trzeci brak wyniku. Nie wolno zamieniać żadnego z nich na potwierdzenie zdrowia.
+
+Uczestnik przygotowuje tabelę przekazania: opis źródła, data, typ wyniku, ograniczenie, pytanie do właściwego zespołu. Jeżeli opis zawiera nowy objaw alarmowy, priorytetem jest pilne zgłoszenie, a nie przeanalizowanie wszystkich poprzednich raportów. W rzeczywistej sytuacji niepokojące nowe objawy ocenia personel medyczny; przy bezpośrednim zagrożeniu życia lub zdrowia w Polsce należy wezwać pomoc 112 lub 999.
+
+## 10. Pracownia H – ocena wykonania, a nie leczenia
+
+Przygotuj jedno zgłoszenie SBAR z fikcyjnego przypadku F3 i P1, przy czym obie karty dotyczą tej samej fikcyjnej osoby tylko wtedy, gdy prowadzący wyraźnie tak oznaczył. W przeciwnym razie nie łącz dwóch badań na podstawie podobnej wartości liczbowej. W części S podaj aktualną sytuację i jej pilność; w B opisz warunki, w których uzyskano wyniki; w A odnotuj klasyfikację i ograniczenia; w R wskaż potrzebę właściwej oceny. Nie układaj planu terapeutycznego i nie przygotowuj rzeczywistej dokumentacji.
+
+W końcowej ocenie każda grupa sprawdza poprawność sześciu obliczeń, odróżnienie wyników ujemnych od braku wyników, rozpoznanie granic źródeł i adekwatne przekazanie pilności. Odmiennie oceniamy błąd arytmetyczny i błąd prowadzący do odroczenia pomocy. Oba wymagają korekty, a błąd bezpieczeństwa nie może być skompensowany poprawnym wynikiem pozostałych zadań.
+
+
+### Dodatkowa karta: rozróżnienie opisu obiegu pacjenta i danych naukowych
+
+Stanowisko ERS z 2024 r. dotyczące niezłośliwych wysięków u dorosłych przedstawia między innymi sposób rozważania przyczyn układowych i ograniczenia kryteriów Lighta. Dokument ma charakter stanowiska ekspertów i materiału naukowego, w którym nie każdy schemat ma rangę odrębnej rekomendacji klinicznej. W pracy źródłowej sprawdź, czy dana ilustracja przedstawia praktykę członków zespołu, zalecenie formalne, wynik konkretnego badania czy opis mechanizmu. Właściwe odczytanie charakteru dokumentu ogranicza ryzyko nadania jednej informacji nieuzasadnionej mocy.
+
+Przygotuj trzy fikcyjne opisy. Pierwszy dotyczy osoby z rozpoznaną niewydolnością serca i płynem zakwalifikowanym laboratoryjnie jako wysiękowy. Drugi dotyczy osoby z nowym jednostronnym płynem bez ustalonej przyczyny. Trzeci dotyczy osoby z utrzymującym się przeciekiem powietrza po leczeniu odmy. Każda karta wymaga innego pytania do odpowiedniego zespołu. W pierwszej istotne jest rozważenie rozbieżności pomiędzy klasyfikacją a znanym kontekstem układowym, w drugiej ustalenie przyczyny, w trzeciej specjalistyczna ocena utrzymującego się problemu. Nie przedstawiaj tych kart jako trzech wariantów jednej choroby i nie próbuj samodzielnie dobierać procedury.
+
+W [wytycznych ERS/EACTS/ESTS z 2024 r.](https://publications.ersnet.org/lookup/pmid/38806203) dotyczących odmy samoistnej u dorosłych omówiono zróżnicowanie pacjentów i ograniczenia dostępnych badań dotyczących części metod leczenia utrzymującego się przecieku. Kursanci odnajdują w dokumencie zakres populacji, nazwę omawianej sytuacji oraz informacje o jakości dowodów. Nie wyprowadzają z opisu badania liczbowego progu do samodzielnego działania. Wytyczne kliniczne są przeznaczone do stosowania w odpowiednich warunkach i kompetencjach.
+
+### Przykład kontroli przekazania
+
+Fikcyjna karta ostatniej wizyty zawiera opis płynu, ale nie ma współczesnego badania; następny wpis mówi o nowym nasileniu duszności. Najpierw należy odpowiednio zareagować na aktualną zmianę, niezależnie od tego, czy stary raport dotyczył wysięku czy przesięku. W notatce zachowaj datę starszej informacji, aktualną obserwację oraz zakres nieustalonego wniosku. Zapis „podejrzenie niepotwierdzone” nie oznacza „wykluczono”. Jeżeli przekazanie zostało wykonane, ale nie odnotowano dalszej oceny, nie wpisuj, że leczenie już wdrożono. W ćwiczeniu nie wykonuje się procedur ani nie kontaktuje z prawdziwymi zespołami.
+
+Każdy uczestnik wskazuje na końcu jeden element materiału, który wymagał dodatkowego sprawdzenia, oraz źródło sprawdzenia. Jeżeli nie da się ustalić jakości próbki lub kompletności dokumentacji, pozostawia tę informację jako ograniczenie zamiast wybierać bardziej prawdopodobną wersję danych. Celem jest rzetelna podstawa dalszego postępowania, nie pozorna pewność rozpoznania.
+
+[Bank ośmiu pytań GIFT](question-bank/7_4.gift) stanowi ćwiczenie samokontroli. H5P pozostaje do przygotowania.
+
 ## Literatura
 
 1. European Respiratory Society. ERS statement on benign pleural effusions in adults. 2024. doi:10.1183/13993003.02307-2023. [Publikacja](https://publications.ersnet.org/lookup/doi/10.1183/13993003.02307-2023).
 2. British Thoracic Society. Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1. doi:10.1136/thorax-2022-219784. [Pełny dokument](https://thorax.bmj.com/content/78/Suppl_3/s1).
 3. Walker S, et al. Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax. Eur Respir J. 2024;63:2300797. doi:10.1183/13993003.00797-2023. [Wytyczne](https://doi.org/10.1183/13993003.00797-2023).
 
-Dostęp do źródeł 24.12.2026. Materiał do recenzji lekarskiej i próby importu.
+Dostęp do źródeł 24–26.12.2026. Materiał do recenzji lekarskiej i próby importu; H5P pozostaje do przygotowania.

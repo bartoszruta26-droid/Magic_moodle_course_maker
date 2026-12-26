@@ -1,0 +1,47 @@
+::PULMO_07_04_01::Ile g/l wynosi 3,2 g/dl? {
+=32 g/l#1 g/dl równa się 10 g/l.
+~0,32 g/l#Sprawdź zakres informacji i sposób obliczenia.
+~320 g/l#Wróć do właściwej karty i granic praktyki.
+}
+
+::PULMO_07_04_02::LDH płynu to 150 U/l, a GGN LDH surowicy 210 U/l. Czy trzecie kryterium Lighta jest spełnione? {
+=Tak, 150 jest większe od 140 U/l#2/3 z 210 wynosi 140; wynik przekracza tę wartość.
+~Nie, bo wynik jest niższy od 210#Sprawdź zakres informacji i sposób obliczenia.
+~Nie, bo nie znamy żadnej wartości granicznej#Wróć do właściwej karty i granic praktyki.
+}
+
+::PULMO_07_04_03::Dwa dostępne kryteria nie są przekroczone, trzeciego nie da się ocenić. Jaki wniosek jest prawidłowy? {
+=Nie potwierdzono klasyfikacji przesiękowej z powodu niekompletnych danych#Brak wyniku nie jest ujemnym kryterium.
+~Na pewno przesięk#Sprawdź zakres informacji i sposób obliczenia.
+~Na pewno wysięk niezależnie od danych#Wróć do właściwej karty i granic praktyki.
+}
+
+::PULMO_07_04_04::W fikcyjnym kontekście podejrzenia zakażenia pH wynosi 7,20. Czy spełnia nierówność ≤ 7,2? {
+=Tak#W tym kontekście równość spełnia nierówność; nie jest to kryterium Lighta.
+~Nie, ponieważ jest równe#Sprawdź zakres informacji i sposób obliczenia.
+~Nie, jest to kryterium Lighta#Wróć do właściwej karty i granic praktyki.
+}
+
+::PULMO_07_04_05::Jaki wniosek daje niediagnostyczna próbka cytologiczna? {
+=Nie uzyskano miarodajnej oceny#Niediagnostyczna próbka nie jest wynikiem ujemnym ani dodatnim.
+~Na pewno nie ma nowotworu#Sprawdź zakres informacji i sposób obliczenia.
+~Na pewno obecny jest nowotwór#Wróć do właściwej karty i granic praktyki.
+}
+
+::PULMO_07_04_06::Czy ujemne CT wyklucza każdy nowotwór opłucnej? {
+=Nie, potrzebny jest kontekst oraz właściwa ocena#BTS podkreśla ograniczenie ujemnego CT.
+~Tak, niezależnie od sytuacji#Sprawdź zakres informacji i sposób obliczenia.
+~Tak, jeśli raport jest długi#Wróć do właściwej karty i granic praktyki.
+}
+
+::PULMO_07_04_07::W fikcyjnej karcie występuje gwałtownie nasilająca się duszność. Co ma pierwszeństwo? {
+=Odpowiednia pilna pomoc#Nie opóźniaj pomocy dla klasyfikacji laboratoryjnej.
+~Dokończenie wszystkich obliczeń#Sprawdź zakres informacji i sposób obliczenia.
+~Próba samodzielnej manipulacji drenażem#Wróć do właściwej karty i granic praktyki.
+}
+
+::PULMO_07_04_08::Dwie podobne wartości pochodzą z niepowiązanych próbek. Co zrobić? {
+=Sprawdzić pochodzenie i nie łączyć bez podstawy#Porównanie wymaga zgodności identyfikacji i kontekstu.
+~Połączyć według podobieństwa wyniku#Sprawdź zakres informacji i sposób obliczenia.
+~Wybrać korzystniejszy parametr#Wróć do właściwej karty i granic praktyki.
+}
