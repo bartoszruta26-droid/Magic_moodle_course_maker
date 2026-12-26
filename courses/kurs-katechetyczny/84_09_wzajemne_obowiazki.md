@@ -44,6 +44,30 @@ Uczestnik wybiera dwa przykłady, wskazuje treść źródła i granicę wniosku.
 
 [Interaktywny H5P do pilotażu](h5p/84_09_mapa_wzajemnych_obowiazkow.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele §§2 i 5. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Nie jest narzędziem prawnym ani testem moralności rodziny.
 
+## 7. Pracownia C — odpowiedzialność między pokoleniami
+
+[KKK 2218](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html) [4] odnosi wdzięczność i odpowiedzialność dorosłych dzieci do potrzeb rodziców w okresie starzenia się, choroby lub samotności, z uwzględnieniem możliwości tych dzieci. W [Amoris laetitia, nr 191–193](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [6] Franciszek ukazuje znaczenie więzi z osobami starszymi, ich miejsca w rodzinie i międzypokoleniowej pamięci. [KKK 2211](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/ii_the_family_and_society.html) [7] pozwala z kolei dostrzec społeczne uwarunkowania potrzeb rodzin i rolę wspólnoty politycznej. Nie oznacza to, że każdy potrzebujący może zostać objęty właściwą opieką samymi siłami najbliższych, ani że troska uzasadnia podporządkowanie osoby starszej cudzym decyzjom.
+
+Na kartach projektujemy odpowiedzialny sposób rozmowy o potrzebach wymyślonej rodzinie. Zaczynamy od dwóch odrębnych informacji: co sama osoba uważa za ważne oraz jakie możliwości wsparcia mają inni. Nie przypisujemy człowiekowi niezdolności do podejmowania decyzji na podstawie wieku. Nie oceniamy rzeczywistych rodzin ani nie ustalamy potrzeb klinicznych. Rola katechety ogranicza się do nauki rozpoznawania dóbr i granic odpowiedzialności oraz właściwych dróg wsparcia. Szczególne sytuacje prawne lub medyczne wymagają oceny przez uprawnione osoby.
+
+| Karta | Modelowy opis | Kierunek rozwiązania |
+|---|---|---|
+| WO7 | Osoba starsza nie została zapytana o preferencję, a zajęcia dotyczą właśnie pomocy dla niej. | Uwzględnić jej głos i nie utożsamiać wieku z brakiem samodzielności. |
+| WO8 | Fikcyjna opieka przerasta siły jednego członka rodziny. | Rozpoznać ograniczenia, możliwość właściwego wsparcia i potrzebę odpoczynku. |
+| WO9 | Rodzina uznaje wyłącznie dochód osoby starszej za podstawę jej znaczenia. | Odróżnić godność człowieka i jego miejsce we wspólnocie od zasobów materialnych. |
+
+## 8. Pracownia D — dokumentowanie uzgodnień bez przymusu
+
+Uczestnicy przygotowują kartę z trzema polami: zgłoszona potrzeba, dobrowolnie uzgodniona możliwość wsparcia i sposób przeglądu. Wspólny plan nie może zastępować odpowiedniego wsparcia specjalistycznego. Jeśli nie ustalono możliwości pomocy, zapis pozostaje otwarty. Nie tworzymy zobowiązań prawnych, nie uzgadniamy realnych świadczeń ani nie formułujemy ocen o osobistej sytuacji uczestników. W przypadku rzeczywistego zagrożenia właściwa ochrona ma pierwszeństwo, nie wymaga się rodzinnej konfrontacji.
+
+| Karta | Modelowy problem | Kierunek odpowiedzi |
+|---|---|---|
+| WO10 | Plan określa, kto ma wykonać zadanie, bez uzgodnienia z tą osobą. | Oddzielić propozycję od potwierdzonego ustalenia. |
+| WO11 | Osoba prosząca o pomoc oczekuje również wglądu w niepotrzebne prywatne informacje. | Chronić prywatność; uwzględnić tylko informacje potrzebne do konkretnego celu. |
+| WO12 | Zgłoszenie trudności uznano za dowód braku miłości do bliskich. | Nie oceniać intencji; opisać potrzebę i możliwości wsparcia. |
+
+W modelu zgłoszono osiem potrzeb organizacyjnych, dla pięciu ustalono możliwość wsparcia, a trzy z tych pięciu zostały potwierdzone jako zrealizowane. 5/8 = 62,5%, 3/8 = 37,5%, 3/5 = 60%. Wskaźniki odnoszą się wyłącznie do fikcyjnej dokumentacji, nie do jakości relacji rodzinnych. Wskaż trzy brakujące ustalenia i odróżnij wykonanie od planu. Oceniamy poprawność rozróżnień, rachunki oraz szacunek dla autonomii; nie oceniamy osobistych relacji. Zachowany H5P jest powtórzeniem wcześniejszych pojęć, nowe karty stanowią pracę źródłową.
+
 ## Źródła
 
 1. KKK. [The Family in God's Plan](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.index.html), 2201–2206, EN.
@@ -52,4 +76,7 @@ Uczestnik wybiera dwa przykłady, wskazuje treść źródła i granicę wniosku.
 4. KKK. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), 2214–2231, EN.
 5. KKK. [Fourth Commandment: In Brief](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/in_brief.html), 2247–2253, EN.
 
-Dostęp 26.12.2026. Odsyłacze bez reprodukcji. Autorskie ćwiczenia i grafika. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
+6. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 191–193, PL.
+7. KKK. [The Family and Society](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/ii_the_family_and_society.html), 2211, EN.
+
+Dostęp 26.12.2026; nowe odsyłacze oraz KKK 2218 sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Autorskie ćwiczenia i grafika. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
