@@ -1391,6 +1391,23 @@ Dlaczego należy dokumentować preferowany sposób komunikacji?
 
 ---
 
+### 28.1. Dodatkowa pracownia — aktualność informacji o potrzebach komunikacyjnych
+
+[NHS England: Accessible Information Standard — implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/) [29] opisuje systemowe rozpoznanie, zapis, oznaczanie, przekazywanie, realizację i przegląd potrzeb komunikacyjnych. Jest standardem angielskim, nie polską normą prawną. W [NICE NG236, §1.12](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) [1] zwrócono uwagę na indywidualne wsparcie komunikacji i umożliwianie osobie po udarze uczestnictwa w decyzjach. W ćwiczeniu nie wykonujemy rzeczywistych badań ani nie stwierdzamy zdolności decyzyjnej. Analizujemy wymyślone zapisy przekazania informacji.
+
+| Karta | Modelowy problem | Właściwe rozróżnienie |
+|---|---|---|
+| KO1 | Rozpoznanie afazji, brak preferowanego kanału | Rozpoznanie nie zastępuje indywidualnego opisu potrzeb. |
+| KO2 | Materiał dostępny według planu, bez potwierdzenia dostarczenia | Oddzielić zamiar od realizacji. |
+| KO3 | Przekazano dawną notatkę, ale aktualne potrzeby nieustalone | Wskazać datę i ograniczenie informacji. |
+| KO4 | Nieudana komunikacja w zmienionych warunkach | Nie wnioskować samodzielnie o pogorszeniu funkcji. |
+| KO5 | Informacje kierowane wyłącznie do osoby towarzyszącej | Wspierać udział zainteresowanej osoby w dostępny sposób, zgodnie z jej wolą i właściwymi zasadami. |
+| KO6 | Nagłe nowe trudności mowy lub inne objawy ogniskowe | Pilna pomoc odpowiednia do stanu, w zagrożeniu życia 112/999. |
+
+Student zapisuje cztery pola: potrzeba, kanał preferowany, wsparcie dostępne oraz potwierdzenie jego działania. Nie utożsamia braku odpowiedzi z brakiem rozumienia. Nie opóźnia pomocy dla wypełnienia rubryk. Wykorzystuje wyłącznie fikcyjne dane.
+
+[Interaktywny H5P do pilotażu](h5p/10_05_cztery_pola_potrzeb_komunikacyjnych.h5p): cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela KO1–KO6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Recenzja kliniczna pozostaje otwarta.
+
 ## 29. Słownik pojęć
 
 - **AAC** – komunikacja wspomagająca i alternatywna.
@@ -1505,6 +1522,8 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych klinicznych, dokumentó
 
 28. Aphasia Institute. **Supported Conversation for Adults with Aphasia – Supplement**.  
     https://aphasia-institute.s3.amazonaws.com/uploads/2022/04/Supported-Conversation-for-Adults-with-Aphasia-SUPPLEMENT-VF.pdf
+
+29. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN, odczyt 26.12.2026. Ponownie odczytano [1] §1.12; odsyłacze bez reprodukcji.
 
 ### 30.5. Uwagi dotyczące korzystania ze źródeł
 
