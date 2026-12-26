@@ -117,6 +117,40 @@ W zakresie katolickiego nauczania o końcu życia dodatkowy kontekst daje [KKK 1
 
 Przygotuj trzy rubryki: znaczenie teologiczne, źródło i właściwa odpowiedzialność. Przy każdym zadaniu wskaż dodatkowo jeden wniosek, który wykraczałby poza jego zakres. Przykładowo opis pełni duchowej nie jest źródłem do ustalenia parametrów stanu zdrowia. Podobnie kompetencja określona w kodeksie nie nadaje każdej osobie sprawującej funkcję dydaktyczną odpowiedniej władzy. Uczestnik poprawia zapis, jeśli użył pojęcia „sakrament” w odniesieniu do każdej rozmowy wspierającej. Nie wymaga się od niego osobistych deklaracji, a ocena zależy od trafności analizy tekstu i respektowania granic.
 
+## 11. Pracownia F — od pojednania do odpowiedzialności za naprawę szkody
+
+W [KKK 1459–1460](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html) [13] katolicka nauka o pokucie wiąże duchowy wymiar sakramentu z odpowiedzialnością za naprawę wyrządzonej krzywdy w granicach możliwości. [KKK 1468–1469](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/ix_the_effects_of_this_sacrament.index.html) [14] przedstawia pojednanie z Bogiem oraz jego wymiar eklezjalny. Nie można z tych punktów wyprowadzać uprawnienia do rozstrzygania przez katechetę sytuacji sumienia konkretnego człowieka. Warto jednak pokazać uczniom, że rzeczywistość duchowa i odpowiedzialność w życiu społecznym nie muszą być przeciwstawiane. Nie zastępujemy czynności sakramentalnych ani nie ustalamy osobistych form zadośćuczynienia.
+
+W pracowni przygotowano cztery fikcyjne karty dokumentacyjne. Pierwsza opisuje twierdzenie o pojednaniu w tekście Katechizmu, druga konieczność rozważenia naprawy szkody, trzecia zasady organizacji pomocy, czwarta zakres kompetencji instytucji. Zadanie nie polega na porządkowaniu ich jako kolejnych kroków do udzielenia sakramentu. Chodzi o rozpoznanie odmiennych przedmiotów wypowiedzi. Prowadzący prosi o wskazanie akapitu źródłowego i sformułowanie własnej parafrazy. Każdy student dopisuje granicę wniosku: czego tekst nie pozwala ustalić w odniesieniu do wybranej osoby.
+
+| Pojęcie | Pytanie do tekstu | Czego nie rozstrzygamy |
+|---|---|---|
+| Pojednanie z Bogiem | Jak Katechizm opisuje duchowe znaczenie pokuty? | Stanu łaski konkretnego człowieka. |
+| Pojednanie z Kościołem | Co autor mówi o relacji indywidualnej i wspólnotowej? | Statusu kanonicznego jednostki na podstawie wpisu. |
+| Naprawa szkody | Dlaczego odpowiedzialność obejmuje również dobro osób dotkniętych czynem? | Wysokości roszczeń, winy lub osobistej pokuty. |
+| Bezpieczeństwo | Jak uszanować osobę, która nie chce kontaktu? | Obowiązku spotkania z osobą stwarzającą zagrożenie. |
+
+W modelu A fikcyjna grupa ogłasza, że ponieważ określone działanie ma wymiar religijny, nie potrzeba skorygować fałszywej informacji w zwykłym raporcie. W modelu B rozróżnia duchowy sens pojednania od korekty konkretnego błędu w dokumentacji. Student wyjaśnia, dlaczego drugi sposób pozwala zachować odpowiedzialność za prawdę bez wyciągania wniosków o stanie duchowym osoby. W ćwiczeniu nie wymaga się wyznania win ani udostępniania treści spowiedzi. Jeżeli w rzeczywistej sytuacji naruszono bezpieczeństwo, trzeba zastosować właściwe procedury i uzyskać pomoc niezależnie od decyzji religijnych.
+
+## 12. Pracownia G — przebaczenie, granice kontaktu i możliwość wsparcia
+
+W [Amoris laetitia, nr 241–242](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [15] przedstawiono m.in. odpowiedzialność za zabezpieczenie godności małżonka i dzieci w sytuacjach poważnej krzywdy. Nie jest to źródło do samodzielnego rozstrzygania sytuacji małżeńskiej uczestnika. W niniejszym temacie wykorzystujemy ten fragment, aby jasno odróżnić przebaczenie, odbudowę relacji, ochronę i właściwą odpowiedzialność. Nie można czynić z sakramentów uzasadnienia dalszego narażania człowieka na krzywdę. Nie wymagamy od osoby kontaktu lub mediacji jako dowodu jej wiary.
+
+| Karta | Modelowy błąd | Kierunek poprawy |
+|---|---|---|
+| SU19 | Pojednanie z Bogiem automatycznie utożsamiono z rozwiązaniem sprawy organizacyjnej. | Odróżnić znaczenie sakramentalne od rzeczywistej odpowiedzialności. |
+| SU20 | Korektę raportu uznano za zbędną, bo padła deklaracja żalu. | Naprawić błąd zgodnie z właściwą odpowiedzialnością. |
+| SU21 | Katecheta chce ustalić stan sumienia wszystkich członków grupy. | Ograniczyć ocenę do wiedzy i argumentacji. |
+| SU22 | Odmowę prywatnego spotkania potraktowano jako podstawę odmowy pomocy. | Nie nakłaniać do kontaktu; umożliwić właściwe wsparcie. |
+| SU23 | Organizatorka udostępnia prywatny opis sytuacji, aby podkreślić skuteczność programu. | Chronić dane i nie instrumentalizować człowieka. |
+| SU24 | Zmianę samopoczucia przypisano z pewnością działaniu sakramentu. | Odróżnić perspektywę teologiczną od indywidualnej oceny psychologicznej lub klinicznej. |
+
+Wybierz dwie karty. Ułóż odpowiedź, wskazując źródło i czynność w zakresie odpowiedzialności osoby zajmującej się edukacją. Następnie zapisz, dlaczego wybrane rozwiązanie nie wymaga rozstrzygnięcia stanu duchowego drugiego człowieka. W trzecim przebiegu zastanów się, jak redagować informację dostępną dla osoby, która potrzebuje pomocy, ale nie może odczytać złożonego tekstu. Nie proponujemy rozwiązania przez przymus kontaktu, inicjowanie mediacji lub wymuszanie przebaczenia. Przebaczenie i naprawa relacji nie są tożsame z natychmiastowym odzyskaniem zaufania. Odpowiedzialne towarzyszenie może oznaczać pomoc w uzgodnionym kontakcie z właściwym duszpasterzem, osobą wspierającą lub placówką, jeśli jest to bezpieczne. Nie zastępuje wymaganego działania ochronnego ani pomocy medycznej.
+
+### 12.1. Sprawdzenie odpowiedzi przed zaliczeniem
+
+Recenzent otrzymuje anonimową fikcyjną odpowiedź, a nie historię osobistą. Sprawdza trzy elementy: poprawne przywołanie normy albo treści teologicznej, odróżnienie decyzji organizacyjnej od oceny sumienia oraz zachowanie bezpieczeństwa i prywatności. Wskazuje jedno zdanie, które należy zawęzić, gdy wniosek wykracza poza przedstawione źródło. Uczestnik poprawia tylko ten fragment i krótko uzasadnia zmianę. Przy ocenie nie analizuje się częstotliwości praktyk religijnych. Każda osoba może wybrać wariant pisemny bez publicznego zabierania głosu. Ostateczne zatwierdzenie materiału pozostaje przedmiotem niezależnej recenzji teologicznej i pastoralnej.
+
 ## Źródła
 
 1. KKK. [The Sacraments of Healing](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two.html), 1420–1421, EN.
@@ -133,5 +167,9 @@ Przygotuj trzy rubryki: znaczenie teologiczne, źródło i właściwa odpowiedzi
 10. KKK. [The Celebration of the Sacrament of Penance](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/xi_the_celebration_of_the_sacrament_of_penance.index.html), 1480–1481, EN.
 11. KKK. [In Brief: Sacrament of Penance](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/in_brief.html), 1496, EN.
 12. KKK. [Viaticum](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), 1524–1525, EN.
+
+13. KKK. [The Acts of the Penitent](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/vii_the_acts_of_the_penitent.html), 1459–1460, EN.
+14. KKK. [The Effects of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/ix_the_effects_of_this_sacrament.index.html), 1468–1469, EN.
+15. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 241–242, PL.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
