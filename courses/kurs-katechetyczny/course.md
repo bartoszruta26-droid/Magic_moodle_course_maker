@@ -4990,7 +4990,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.7. Współdecydowanie o sprawach rodziny
 - Plik: `84_07_wspoldecydowanie_o_sprawach_rodziny.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (845 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- [Materiał praktyczny](84_07_wspoldecydowanie_o_sprawach_rodziny.md)
+- [H5P do pilotażu](h5p/84_07_mapa_wspoldecydowania.h5p)
 
 #### 84.8. Ochrona przed przemocą
 - Plik: `84_08_ochrona_przed_przemoca.md`
