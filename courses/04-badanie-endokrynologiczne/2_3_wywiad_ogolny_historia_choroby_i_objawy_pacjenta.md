@@ -887,6 +887,23 @@ flowchart LR
 
 **Kryteria oceny:** uwzględnienie przyczyn endokrynologicznych i pozahormonalnych, leków, używek, chorób współistniejących oraz sygnałów alarmowych.
 
+### Ćwiczenie 7. Zmiana masy ciała — zgoda, źródło, porównywalność
+
+W [NICE NG246, 1.9.1–1.9.2](https://www.nice.org.uk/guidance/ng246/chapter/identifying-and-assessing-overweight-obesity-and-central-adiposity) aktualne zalecenia dotyczące rozmowy o nadwadze, otyłości i otyłości centralnej podkreślają uwzględnienie głównego problemu oraz uzyskanie zgody na rozmowę i pomiary. W wywiadzie o zmianie masy ciała posługujemy się neutralnym językiem i rozróżniamy zgłoszony objaw od danych pomiarowych. Poniżej są wyłącznie fikcyjne rekordy, nie wykonujemy pomiarów własnych ani nie kwalifikujemy do leczenia. 
+
+| Karta | Modelowo dostępna informacja | Wniosek do dokumentacji |
+|---|---|---|
+| WO1 | Zapis: 80 kg w terminie A i 76 kg w terminie B, porównywalna metoda | Zmiana −4 kg, −5% względem A; nie rozpoznaje przyczyny. |
+| WO2 | Zapis: 80 kg, następnie 76 kg z nieustalonego dnia | Rachunek różnicy jest możliwy, tempa zmiany nie można ustalić. |
+| WO3 | Jedna wartość zadeklarowana, druga z dokumentacji | Opisać pochodzenie i ograniczenie porównania. |
+| WO4 | Dane jedynie o rozmiarze ubrania | Zapis jakościowy, bez przeliczenia na kilogramy. |
+| WO5 | Osoba odmawia rozmowy o otyłości, zgłasza inną dolegliwość | Uszanować odmowę, zająć się zgłoszonym problemem, nie wymuszać pomiaru. |
+| WO6 | Nowe ciężkie objawy, poprzedni zapis masy niepełny | W sytuacji rzeczywistej pilna ocena i pomoc mają pierwszeństwo, nie czekać na uzupełnienie karty. |
+
+W WO1 procentowa zmiana wynosi (76−80)/80 × 100 = −5%. Wniosek nie określa, czy zmieniła się tkanka tłuszczowa, objętość płynów czy inny składnik. W WO2 termin pierwszego i drugiego pomiaru trzeba ustalić przed wnioskowaniem o dynamice. Ocena dotyczy poprawnego rachunku, oznaczenia źródła, ograniczeń i poszanowania autonomii. [NICE NG145, 1.2.1](https://www.nice.org.uk/guidance/ng145/chapter/recommendations) przypomina o nieswoistości pojedynczego objawu w ocenie podejrzenia choroby tarczycy; nie stosujemy tej karty jako samodzielnego algorytmu diagnostycznego.
+
+[H5P — cztery pola historii masy ciała](h5p/02_03_cztery_pola_historii_masy.h5p): infografika z hotspotami, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie Moodle nie zostały sprawdzone. Recenzja kliniczna pozostaje otwarta.
+
 ## 23. Pytania kontrolne z odpowiedziami
 
 ### Pytanie 1
@@ -1230,7 +1247,13 @@ Poniższe źródła stanowią podstawę do dalszego pogłębiania zagadnień. Za
 16. World Health Organization. **WHO guideline on self-care interventions for health and well-being.** Geneva: WHO. Dostęp: https://www.who.int/health-topics/self-care
 17. National Institute for Health and Care Excellence. **Shared decision making. NICE guideline NG197.** London: NICE; 2021. Dostęp: https://www.nice.org.uk/guidance/ng197
 
+18. NICE. Overweight and obesity management, NG246. Zob. 1.9.1–1.9.2, https://www.nice.org.uk/guidance/ng246/chapter/identifying-and-assessing-overweight-obesity-and-central-adiposity
+19. American Diabetes Association Professional Practice Committee for Diabetes. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
+20. American Diabetes Association Professional Practice Committee for Diabetes. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S144–S171. https://doi.org/10.2337/dc27-S006
+
 ### Uwagi bibliograficzne
+
+- Kontrola 26.12.2026: dostępne są nowsze wydania ADA 2027 (poz. 19–20) oraz NICE NG246 (poz. 18); wcześniejsze pozycje 2–3 i 13 zachowano dla ustalenia podstaw poprzedniego opracowania, nie jako aktualne zalecenia. Pełne porównanie wcześniejszych twierdzeń z nowymi dokumentami wymaga recenzji klinicznej.
 
 - W wytycznych i publikacjach mogą występować różne definicje, progi i algorytmy zależne od wieku, metody laboratoryjnej i sytuacji klinicznej.
 - Wartości referencyjne nie są uniwersalne. Należy korzystać z zakresów podanych przez laboratorium, uwzględniając metodę, wiek, płeć, ciążę i inne właściwe czynniki.
