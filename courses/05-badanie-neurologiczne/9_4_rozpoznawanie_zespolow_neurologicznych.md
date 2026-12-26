@@ -1209,6 +1209,25 @@ W dokumentacji rzeczywistej stronę i rozkład należy zawsze zweryfikować prze
 
 ---
 
+
+### 20.5. Stacja 5. Brak zapisu a cecha nieobecna
+
+W dokumentacji fikcyjnych przypadków odróżniamy wynik zbadany i opisany jako nieobecny, wynik nieudokumentowany oraz czynność niewykonaną ze względów bezpieczeństwa. [NICE NG240, 1.1.4–1.1.6](https://www.nice.org.uk/guidance/ng240/chapter/Recommendations) podkreśla, że podejrzenie bakteryjnego zapalenia opon nie wymaga wystąpienia wszystkich cech alarmowych. Nie odtwarzamy objawów oponowych ani prób neurologicznych na uczestnikach; w razie rzeczywistego podejrzenia poważnej choroby nie opóźnia się właściwej pomocy dla uzupełnienia zapisu.
+
+| Karta | Zapis fikcyjny | Wniosek dokumentacyjny |
+| --- | --- | --- |
+| ZNR1 | Brak informacji o badaniu odruchów | Nie wiadomo, jakie są odruchy |
+| ZNR2 | Ocena czucia niewykonana z powodu przeszkody | Zachować powód; nie wpisywać prawidłowego wyniku |
+| ZNR3 | Opisano nieobecność pojedynczej cechy oponowej, inne dane są niepokojące | Nie wykluczać podejrzenia jedynie na tej podstawie |
+| ZNR4 | Opis obejmuje cechy pasujące do różnych wzorców | Zachować oba zestawy danych, nie wymuszać jednej etiologii |
+| ZNR5 | Wstępny raport nie określa czasu pojawienia się nowych objawów | Odnotować nieustalony czas i przekazać istotne informacje bez opóźniania pomocy |
+| ZNR6 | W kolejnym dokumencie zapisano nową trudność w połykaniu przy postępującym osłabieniu | Przekazać zmianę i pilność zgodnie z właściwą ścieżką, bez samodzielnych prób połykania |
+
+W [NICE NG127, zalecenia dla dorosłych dotyczące osłabienia](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) [26] wskazano znaczenie objawów funkcji opuszkowej i oddechowej w progresji osłabienia. Uczestnik uzupełnia fikcyjną kartę w dwóch rubrykach: fakty (z podaniem źródła) i pytania pozostające do właściwej oceny. Nie tworzy rozpoznania z samych braków, nie proponuje dodatkowych prób ani samodzielnego leczenia.
+
+[Interaktywne H5P – od zapisu do wniosku](h5p/09_04_od_zapisu_do_wniosku.h5p) (640208 B): klikana infografika, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: objaw i oznaka, wzorzec, brak danych, pilność niezależna od rozpoznania przyczynowego. Pakiet content-only wymaga bibliotek z manifestu; test działania w Moodle pozostaje otwarty.
+
+
 ## 21. Lista kontrolna rozpoznawania zespołu
 
 Przed zakończeniem badania sprawdź:
@@ -1469,6 +1488,8 @@ Poniższe źródła wykorzystano do opracowania definicji, podstaw neuroanatomic
 23. **Cerebellar Infarction.** StatPearls [Internet]. NCBI Bookshelf. https://www.ncbi.nlm.nih.gov/books/NBK470416/
 24. NICE. **Low back pain and sciatica in over 16s: assessment and management. Guideline NG59.** https://www.nice.org.uk/guidance/ng59
 25. **Assessment of cauda equina syndrome: new national guidelines and implications for primary care.** 2025. https://pmc.ncbi.nlm.nih.gov/articles/PMC12729032/
+
+26. NICE. [Suspected neurological conditions: recognition and referral. NG127, adults over 16](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN; NG240 i NG127 sprawdzono 26.12.2026.
 
 ### Uwaga dotycząca aktualności i interpretacji źródeł
 
