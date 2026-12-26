@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="600" viewBox="0 0 1000 600" role="img" aria-labelledby="title desc">
+<title id="title">Ziarno analizy: karty, raporty i relacje</title><desc id="desc">Trzy karty L1, L2 i L3 oraz dwa raporty R1 i R2. Trzy ciągłe linie oznaczają relacje potwierdzone: L1-R1, L2-R1, L3-R2. Trzy przerywane znaczą kombinacje bez potwierdzenia. Sześć możliwych par, trzy jawne relacje, trzy źródłowe karty.</desc>
+<rect width="1000" height="600" rx="22" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#13243a"><text x="44" y="52" font-size="29" font-weight="700">Wspólna teczka ≠ potwierdzone powiązanie</text><text x="44" y="82" font-size="17">Model papierowy · trzy karty · dwa raporty</text></g>
+<rect x="44" y="112" width="260" height="350" rx="16" fill="#e1f3f0"/><rect x="696" y="112" width="260" height="350" rx="16" fill="#f2eaf9"/>
+<g font-family="sans-serif" font-size="21" font-weight="700" fill="#13243a"><text x="67" y="146">KARTY</text><text x="719" y="146">RAPORTY</text></g>
+<g fill="#fff" stroke="#146b65" stroke-width="2"><rect x="70" y="165" width="208" height="65" rx="12"/><rect x="70" y="266" width="208" height="65" rx="12"/><rect x="70" y="367" width="208" height="65" rx="12"/></g>
+<g fill="#fff" stroke="#6b4496" stroke-width="2"><rect x="722" y="200" width="208" height="72" rx="12"/><rect x="722" y="340" width="208" height="72" rx="12"/></g>
+<g font-family="sans-serif" font-size="22" font-weight="700" fill="#13243a"><text x="90" y="204">L1 · Q=6</text><text x="90" y="305">L2 · Q=10</text><text x="90" y="406">L3 · Q=14</text><text x="746" y="242">R1</text><text x="746" y="382">R2</text></g>
+<g stroke="#8292a8" stroke-width="3" stroke-dasharray="9 8" fill="none"><path d="M278 196 C460 196 540 376 722 376"/><path d="M278 298 C460 298 540 376 722 376"/><path d="M278 399 C460 399 540 236 722 236"/></g>
+<g stroke="#146b65" stroke-width="6" fill="none"><path d="M278 196 C460 196 540 236 722 236"/><path d="M278 298 C460 298 540 236 722 236"/><path d="M278 399 C460 399 540 376 722 376"/></g>
+<g font-family="sans-serif" font-size="16" fill="#13243a"><line x1="52" y1="490" x2="105" y2="490" stroke="#146b65" stroke-width="6"/><text x="118" y="496">Relacja jawna</text><line x1="350" y1="490" x2="403" y2="490" stroke="#8292a8" stroke-width="3" stroke-dasharray="9 8"/><text x="416" y="496">Para bez potwierdzenia</text></g>
+<g font-family="sans-serif" font-size="23" font-weight="700" fill="#13243a"><text x="52" y="548">3 karty</text><text x="350" y="548">3 jawne relacje</text><text x="680" y="548">6 możliwych par</text></g>
+</svg>

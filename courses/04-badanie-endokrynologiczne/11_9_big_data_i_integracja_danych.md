@@ -98,6 +98,148 @@ flowchart TD
 
 Opis alternatywny: trzy źródła trafiają do warstwy importu, następnie rekordy przechodzą kontrolę. Niepewne dane są odseparowane od widoku zatwierdzonego. Żaden etap nie stawia rozpoznania klinicznego.
 
+
+### 11.9.5.1. 🔗 Pułapka zwielokrotnienia podczas łączenia tabel: relacja, jednostka analizy i rekord bez pary
+
+**Czas pracowni:** 90 minut. Dotychczasowy warsztat deduplikacji usuwa z widoku analitycznego wielokrotne importy tego samego wyniku. Teraz badamy inną sytuację: każde źródło może zawierać wyłącznie poprawne, unikatowe rekordy, a mimo to ich połączenie wytwarza więcej wierszy niż istniejących zdarzeń. Nie jest to błąd samej arytmetyki. Błąd powstaje w interpretacji tego, co znaczy wiersz po połączeniu. 
+
+Wszystkie dalsze przykłady to papierowe karty fikcyjnego archiwum dydaktycznego. Litery A, B i C oznaczają teczki, nie pacjentów; L oznacza kartę obserwacji w abstrakcyjnym modelu, R raport tekstowy bez treści medycznej. Liczby Q to żetony katalogowe, których nie wolno utożsamiać ze stężeniem hormonu, wynikiem pomiaru ani progiem zdrowotnym. Nie uruchamiamy zapytań w systemie, nie pobieramy danych, nie budujemy oprogramowania i nie ingerujemy w rzeczywiste rejestry.
+
+#### A. Teoria w pigułce: od wspólnej etykiety do rzeczywistej relacji
+
+Ziarno tabeli oznacza jednostkę, którą reprezentuje jej pojedynczy wiersz. Ziarno może być pojedynczą kartą obserwacji, raportem zbiorczym albo relacją pomiędzy kartą a raportem. Przykładowo standard HL7 FHIR R4 przewiduje, że raport może mieć odwołania do wielu obserwacji [6–7]. Jest to realna ilustracja semantyczna: nie wystarczy wiedzieć, że dwie karty opisują wspólny obiekt, aby wiedzieć, czy jedna z nich jest źródłem drugiej. Nie wdrażamy tu standardu. Karty służą wyłącznie poznaniu pojęcia.
+
+W relacyjnej teorii danych złączenie wewnętrzne zachowuje zgodne pary; złączenie z zachowaniem lewej strony dodaje również lewy rekord bez dopasowania, przy czym prawa część pozostaje pusta. Złączenie pełne zachowuje niepasujące rekordy obu stron [8]. Jeżeli powiązanie zdefiniowano za szeroko, złączenie może zwrócić każdą kombinację w ramach wybranego klucza. Nazwa złączenia nie rozstrzyga, czy łączymy sensowne obiekty.
+
+| Termin | Znaczenie w ćwiczeniu | Błąd, którego unikamy |
+|---|---|---|
+| Jeden do jednego | Karta ma dokładnie jedną udokumentowaną parę | Uznanie podobnych liczb za dowód tożsamości |
+| Jeden do wielu | Jedna teczka obejmuje kilka kart | Liczenie kopii atrybutu teczki jako kolejnych teczek |
+| Wiele do wielu | Raport może odnosić się do wielu kart, a karta do wielu raportów | Porównanie wszystkich możliwych par bez uzasadnienia |
+| Brak dopasowania | Nie znaleziono jawnej relacji w danym zbiorze | Uznawanie, że obiekt w rzeczywistości nie istnieje |
+| Relacja jawna | Powiązanie zapisane przez identyfikator odniesienia | Zgadywanie powiązania według nazwy teczki |
+
+![Infografika: trzy karty, dwa raporty, sześć par możliwych i trzy relacje udokumentowane](materialy/11_9_5_1_ziarno_i_relacje.svg)
+
+~~~mermaid
+flowchart LR
+ A["L1: karta"] --> X["R1: raport"]
+ B["L2: karta"] --> X
+ C["L3: karta"] --> Y["R2: raport"]
+ A -. "możliwe, lecz niepotwierdzone" .-> Y
+ B -. "możliwe, lecz niepotwierdzone" .-> Y
+ C -. "możliwe, lecz niepotwierdzone" .-> X
+~~~
+
+Opis: trzy pełne strzałki to udokumentowane związki. Trzy przerywane to kombinacje możliwe w rachunku, lecz bez potwierdzenia merytorycznego. Cała siatka ma sześć potencjalnych par; liczba par rzeczywiście opisanych wynosi trzy.
+
+#### B. 🧩 Pracownia V: jedno archiwum, dwa różne pytania
+
+Przygotuj trzy kartoniki z obserwacjami L1, L2, L3 i dwa z raportami R1, R2. Wszystkie należą do teczki A. L1 ma 6 żetonów, L2 10, L3 14. R1 jest oznaczony jako „komentarz I”, R2 jako „komentarz II”; oba napisy są fikcyjne i nie zawierają oceny biologicznej. W pierwszej rundzie osoba prowadząca nie ujawnia jawnych powiązań.
+
+| Karta | Teczka | Q |
+|---|---|---:|
+| L1 | A | 6 |
+| L2 | A | 10 |
+| L3 | A | 14 |
+
+| Raport | Teczka | Etykieta |
+|---|---|---|
+| R1 | A | komentarz I |
+| R2 | A | komentarz II |
+
+Zadanie: utwórz wszystkie pary na podstawie wspólnej teczki. Zapisz je kolejno: L1–R1, L1–R2, L2–R1, L2–R2, L3–R1, L3–R2. Sprawdź liczbę kart, raportów i par. Odpowiednio trzy, dwa i sześć. Każda para jest odrębnym wierszem, choć liczba źródłowych obserwacji jeszcze się nie zmieniła.
+
+Suma Q przed połączeniem: 6+10+14=30. Suma Q po naiwnym złączeniu: 6+6+10+10+14+14=60. Nie powstało żadnych nowych żetonów w materiale źródłowym; każdą wartość policzono dwukrotnie. Dwie wartości 60 i 30 różnią się wyłącznie wskutek ziarna rachunku. Co ciekawe, średnia przed złączeniem wynosi 30/3=10, a po złączeniu 60/6=10. Równość średnich nie potwierdza poprawności relacji. To bardzo istotne, ponieważ ktoś może sprawdzić tylko średnią i nie zauważyć podwojenia sumy.
+
+W drugim kroku prowadzący odsłania listę jawnych relacji: L1–R1, L2–R1 i L3–R2, zgodnie z infografiką. W tej sytuacji liczba udokumentowanych relacji wynosi trzy, ale liczba raportów nadal wynosi dwa. Zrób tabelę z trzema wierszami relacji i porównaj ją z pierwotną tabelą sześciu par. Zaznacz trzy nadmiarowe kombinacje. Nie usuwaj kart ani raportów; odrzuć wyłącznie niewykazane powiązania w tej konkretnej odpowiedzi.
+
+**Rozwiązany zapis audytu:** „Teczka A ma trzy karty i dwa raporty. Na ich podstawie można rachunkowo zestawić sześć par, lecz trzy są wykazane w liście odwołań. Suma wartości Q w źródłowej tabeli kart wynosi 30. Suma 60 z tabeli wszystkich par podwójnie uwzględnia każdą kartę i nie odpowiada pytaniu o zawartość teczki”.
+
+W trzecim kroku dodaj relację L1–R2 jako autentyczny wpis w fikcyjnej liście relacji. Teraz istnieją cztery udokumentowane pary. Czy suma Q z pełnych, poprawnie powiązanych wierszy jest właściwą sumą kart? Nie: 6+10+14+6=36. Tym razem nie popełniono błędu parowania. Po prostu jedna karta występuje w dwóch różnych raportach. Jeżeli pytanie dotyczy liczby wykorzystań kart w raportach, cztery to prawidłowy wynik. Jeżeli dotyczy sumy źródłowych kart, pozostaje 30. Uczestnik musi określić pytanie przed liczeniem, nie dopiero po zobaczeniu różnicy.
+
+#### C. 📊 Pracownia VI: średnia ważona liczbą raportów
+
+W dwóch kolejnych teczkach znajdują się unikatowe karty i raporty. Teczka B ma dwie obserwacje o Q=4 i Q=8 oraz trzy raporty. Teczka C ma dwie obserwacje o Q=20 i Q=24 oraz jeden raport. Wszystkie rekordy pozostają fikcyjne. Przyjmujemy, że błędny widok tworzy wszystkie pary w obrębie teczki.
+
+| Teczka | Karty | Suma Q kart | Liczba raportów | Możliwe pary | Suma Q w parach |
+|---|---|---:|---:|---:|---:|
+| B | B1, B2 | 12 | 3 | 6 | 36 |
+| C | C1, C2 | 44 | 1 | 2 | 44 |
+| Razem | cztery karty | 56 | 4 | 8 | 80 |
+
+Właściwa średnia źródłowa z czterech kart to 56/4=14 żetonów. Średnia z ośmiu wierszy po szerokim złączeniu to 80/8=10. Teczka B dostała trzy razy większą wagę na poziomie karty niż teczka C wyłącznie dlatego, że ma trzy raporty zamiast jednego. Nie jest to argument, iż zawartość B powinna być ważniejsza. Jest to mechaniczna cecha zbudowanego zbioru.
+
+Przećwicz trzy odmienne pytania: 
+1. Ile kart istnieje? Cztery.
+2. Ile możliwych par powstaje przy łączeniu po teczce? Osiem.
+3. Jaka jest przeciętna wartość na pojedynczą źródłową kartę? Czternaście.
+
+Pytanie o średnią w wierszach par ma odpowiedź dziesięć. Nie jest błędem arytmetycznym, jeżeli podpis precyzyjnie mówi o wierszu pary. Jest błędem, gdy ktoś prezentuje ją jako średnią na kartę. W raporcie archiwum nawet odpowiedź policzona poprawnie może być nieprzydatna do zadanego pytania; zadaniem ucznia jest zauważenie tej różnicy.
+
+Następnie pomyśl, co stałoby się po dodaniu drugiego raportu do C. Liczba kart i ich suma 56 nie zmieniłyby się. Widok wszystkich par miałby dziesięć wierszy, a suma Q wyniosłaby 36+88=124. Średnia widoku to 12,4. Ta liczba zmienia się wraz z liczbą raportów, chociaż wszystkie karty źródłowe są identyczne jak wcześniej. Jest to prosty test kontrolny: jeśli wskaźnik deklarowany jako cecha zbioru kart zmienia się tylko dlatego, że dołączono kopię raportu lub kolejny komentarz, należy ponownie ustalić jego ziarno.
+
+W parach przygotujcie karteczkę „przed” i „po” z pięcioma polami: liczba unikatowych kart, liczba raportów, liczba par, suma na ziarnie kart, średnia na ziarnie kart. Wyniki w obu karteczkach powinny umożliwić odtworzenie, co rzeczywiście uległo zmianie. Nie oceniajcie żadnej teczki jako klinicznie lepszej lub gorszej. Liczby opisują wyłącznie książkę z żetonami.
+
+#### D. 🗃️ Pracownia VII: brak pary a brak zdarzenia
+
+Fikcyjna ewidencja zawiera cztery klucze teczek: D, E, F, G. Teczki D i E mają udokumentowane odniesienia do kart. F ma papierową teczkę bez dostępnej relacji. G jest raportem, którego klucz teczki nie występuje w bieżącym spisie. Dwa zbiory mają następujące wiersze:
+
+| Spis teczek | Spis kart i odniesień |
+|---|---|
+| D | D–K1 |
+| E | E–K2, E–K3 |
+| F | brak dopasowania do F |
+| brak G | G–K4 |
+
+Połącz papierowe karty, zachowując tylko pary z obu stron. W wyniku są trzy wiersze: D–K1, E–K2, E–K3. Widok obejmuje tylko dwie teczki z trzech wejściowych. Gdyby ktoś zapytał, jaki odsetek teczek ma widoczną kartę na podstawie tak przygotowanego widoku, mógłby obliczyć 2/2=100%. Byłaby to odpowiedź o już wyselekcjonowanym zbiorze, nie o całej liście.
+
+Zachowaj teraz wszystkie teczki z lewej strony, także F. Powstaną cztery wiersze: trzy pary oraz F z pustym prawym polem. Liczba teczek pozostaje trzy, z czego dwie mają wykazane powiązanie. Daje to 2/3, a nie 3/4. Trzy pary nie oznaczają trzech odrębnych teczek z pokryciem. Pustego pola przy F nie opisuj jako „zero kart w świecie”. Opisuj je jako „brak odnalezionej relacji w wykorzystanym zbiorze”. 
+
+W pełnym zestawieniu dodatkowo zachowaj G–K4 ze znacznikiem „brak w spisie teczek”. Jest to wiersz prawostronny bez dopasowania, nie czwarta potwierdzona teczka z pierwotnej ewidencji. Karta K4 ma własną tożsamość w swoim źródle; nie dopisujemy jej do F tylko dlatego, że oba rekordy pozostają bez pary.
+
+Przygotujcie notatkę dla redaktora: „Dwie z trzech teczek mają widoczną relację do karty. Jedna teczka nie ma dopasowania w bieżącym zbiorze, a jeden rekord kart nie znajduje odpowiednika w spisie teczek. Liczby opisują pokrycie informacyjne, nie faktyczne wykonanie czynności”. Potem zamień F na E w źródłowym odwołaniu bez zmiany identyfikatora K4. Przed przyjęciem zmiany zaznacz, że dotyczy relacji, a nie tożsamości samej karty. W ćwiczeniu nie wykonuje się modyfikacji żadnego istniejącego systemu.
+
+#### E. 📝 Sześć zadań kontrolnych z kluczem
+
+1. Dwie karty w teczce mają wartości Q=3 i Q=7. Teczka posiada cztery raporty. Oblicz liczbę wszystkich par i poprawną sumę na kartę. **Klucz:** osiem par, suma źródłowa dziesięć; suma w parach czterdzieści. 
+2. W dwóch teczkach znajdują się po jednej karcie Q=8 i Q=20. Pierwsza ma trzy raporty, druga jeden. **Klucz:** średnia źródłowa 14, średnia par (3×8+20)/4=11. Oba wyniki mają inne ziarno i nie są zamienne.
+3. Trzy karty są związane jawnie z dwoma raportami, przy czym pierwsza karta należy do obu, druga i trzecia po jednej relacji. **Klucz:** cztery relacje, trzy źródłowe karty, dwa raporty. Nie ma podstaw, aby usuwać obie relacje pierwszej karty.
+4. Spis zawiera pięć teczek, z czego dwie posiadają trzy jawne pary, a trzy nie mają dopasowania. **Klucz:** pokrycie na teczkę 2/5, nie 3/5. Złączenie zachowujące tylko dopasowania ukryje trzy teczki.
+5. Dwa źródła mają tę samą nazwę teczki, ale różne lokalne identyfikatory. **Klucz:** podobna nazwa nie dowodzi tożsamości. W ćwiczeniu relacja pozostaje nieustalona do czasu ujawnienia mapy identyfikatorów.
+6. Zestawienie ma trzy karty o Q=6, 10, 14. Drugi raport zawiera odnośnik do L1, już powiązanej z pierwszym raportem. **Klucz:** liczba relacji rośnie, lecz liczba i suma kart się nie zmieniają. Średnia na kartę pozostaje 10.
+
+Rubryka 12 pkt: po dwa punkty za rozpoznanie ziarna, poprawny rachunek sum, rozpoznanie zmiany wag, zachowanie wierszy bez pary, jawne odróżnienie relacji od kart i poprawny komentarz. Jeden punkt za niepełny rachunek z poprawnym opisem jednostki; zero za odpowiedź bez podstaw. Wynik jest oceną kompetencji pracy z papierowymi zbiorami, nie predyktorem kwalifikacji klinicznej.
+
+#### F. 🎞️ Interaktywna infografika — storyboard H5P
+
+Projekt dydaktyczny nieuruchomionego interaktywu. Oryginalny plik SVG powyżej przedstawia karty i relacje. Nie jest plikiem H5P ani dowodem działania animacji. Właściwy przyszły pakiet wymaga kompatybilnego typu zawartości i sprawdzenia dostępności.
+
+| Ekran | Działanie ucznia | Sprzężenie zwrotne |
+|---|---|---|
+| Start | Odkryj trzy karty i dwa raporty. | Brak relacji nie oznacza braku kart. |
+| 2 | Przesuń po siatce sześciu możliwości. | Sześć kombinacji nie jest sześcioma dowodami. |
+| 3 | Odkryj trzy jawne krawędzie. | Krawędź oznacza związek, nie nową kartę. |
+| 4 | Dodaj czwartą jawną relację i wybierz liczbę kart. | Nadal trzy. Liczba relacji rośnie. |
+| 5 | Ujawnij wiersz teczki bez pary. | Mianownik obejmuje również teczkę bez relacji. |
+| 6 | Wybierz poprawny podpis sumy i przeczytaj argumentację. | Suma na kartę różni się od sumy na parę. |
+
+Alternatywa statyczna: listy w pracowniach V–VII zawierają wszystkie stany i odpowiedzi. Każdy etap ma być wywoływany świadomie przez użytkownika, nie automatycznym przesuwaniem. Wersja bez ruchu i z nawigacją klawiaturą powinna udostępniać te same stany i informacje zwrotne. Nie deklarujemy potwierdzonego renderowania, importu ani obsługi klawiatury bez próby w docelowym środowisku.
+
+#### G. 🌍 Źródła i materiały multimedialne rozszerzenia
+
+6. HL7, [FHIR R4 DiagnosticReport](https://www.hl7.org/fhir/R4/diagnosticreport.html), v4.0.1. Pole wyniku raportu jako odwołanie do obserwacji.
+7. HL7, [FHIR R4 Observation](https://www.hl7.org/fhir/R4/observation.html), v4.0.1. Różne formy powiązań i grupowania elementów.
+8. PostgreSQL, [Table Expressions: Joined Tables](https://www.postgresql.org/docs/18/queries-table-expressions.html), wydanie 18. Zasada parowania i zachowania elementów bez dopasowania; wykorzystywana konceptualnie, bez implementacji.
+
+Multimedia, publiczne metadane zweryfikowane 26.12.2026:
+
+- [CS50 SQL – Lecture 1 – Relating](https://www.youtube.com/watch?v=_2t18Hy9Z0Y), CS50/Harvard, USA, angielski, 2023-10-01. Według spisu treści rozdział o złączeniach rozpoczyna się 00:55:47. Opis deklaruje CC BY-NC-SA 4.0; nie kopiujemy materiału, link wystarcza.
+- [Banco de Dados – SELECT – Exemplos de Consultas Variadas](https://www.youtube.com/watch?v=zH_OOP-clq0), UNIVESP, Brazylia, portugalski, 2024-02-16. Opis wykładu wskazuje na relacje między tabelami i złączenia.
+- [SQL. JOIN implícito y tipos de JOIN](https://www.youtube.com/watch?v=T-IqU3pZ9wk), Universitat Politècnica de València, Hiszpania, metadane tytułu hiszpańskie, opis zawiera oznaczenie EN; rok około 2021/2022, dokładna data i język nagrania niepotwierdzone. Opis dotyczy typów złączeń i relacji źródeł.
+
+Materiały są opcjonalne. Opisy i metadane dostępne w wyszukiwarce nie oznaczają zweryfikowanego odtworzenia, kompletności napisów ani uprawnienia do kopiowania treści, grafiki lub dźwięku. Nie wykorzystujemy nagrań w pliku ani żadnego chronionego materiału muzycznego. Diagram i papierowe dane są oryginalne.
+
 ## 11.9.6. Pracownia IV: epidemiologia cyfrowa i jakość dowodów (35 min)
 
 W sztucznym rejestrze 120 osób spełnia kryteria obserwacji: 96 ma zarejestrowaną kontrolę, 24 nie ma informacji. Ośrodek A: 48/60, ośrodek B: 48/60. Wynik 80% oznacza udokumentowanie kontroli, a nie 80% osób z prawidłowym wynikiem. Brak danych może oznaczać badanie poza ośrodkiem, wyjazd, brak dostępu albo brak importu. Nie przypisywać jednej przyczyny bez dowodu.
