@@ -103,6 +103,36 @@ W grupie przygotuj cztery fikcyjne kartoniki. Na pierwszym widnieje tytuł publi
 
 W drugiej rundzie przygotuj kartę weryfikacji z trzema zdaniami. Pierwsze opisuje informację możliwą do potwierdzenia przez konkretny rodzaj źródła, drugie wskazuje ograniczenie, a trzecie proponuje inne źródło potrzebne do dalszej oceny. Nie podpisuj cudzej wypowiedzi swoim nazwiskiem i nie wpisuj wymyślonych cytatów. Wykorzystaj istniejący [H5P model przesunięcia widma](../h5p-01/przesuniecie_widma.h5p), aby utrwalić różnicę między obserwacją a interpretacją; modelowe liczby nie są pomiarami astronomicznymi. Nie jest to interaktywne wideo z niezweryfikowanymi punktami czasowymi. Zadanie końcowe i rubryka pozostają bez zmian.
 
+## 3.6. Pracownia danych historycznych: kiedy liczba staje się dowodem?
+
+Artykuł Edwina Hubble'a z 1929 r. [9], dostępny również w [tekście źródłowym udostępnionym przez NASA Science](https://science.nasa.gov/apod/a-relation-between-distance-and-radial-velocity-among-extra-galactic-nebulae/) [10], dotyczy zależności pomiędzy odległościami a prędkościami radialnymi galaktyk. Kontekst publikacji jest inny niż kontekst wywiadu z 1964 r. i współczesnych materiałów popularnonaukowych. Hubble omawia jakość szacunków odległości, przyjmuje określone sposoby grupowania danych i przedstawia zależność w ograniczonym zakresie odległości. W artykule nie uznano każdego pomiaru za równie dokładny. Pracownia pozwala prześledzić, jak nauka korzysta z danych nieidealnych, zamiast wymagać od uczonego natychmiastowej, ostatecznej odpowiedzi.
+
+Rozpocznij od identyfikacji dokumentu: kto jest autorem, jaka jest data publikacji, jaki jest tytuł, do jakiej dziedziny należy wywód i jaki problem próbuje rozwiązać? Rekord [PubMed](https://pubmed.ncbi.nlm.nih.gov/16577160/) [9] pozwala odróżnić metadane oryginalnego artykułu od internetowej kopii. W drugiej rundzie przeczytaj wskazany tekst NASA, zwracając uwagę na różnicę między zestawieniem danych i komentarzem autora o ich ograniczeniach. Jeżeli nie rozumiesz dawnej terminologii, zapisz pytanie zamiast zastępować historyczny język współczesną interpretacją bez zaznaczenia tej zmiany.
+
+### Cztery punkty modelowe do samodzielnego wykresu
+
+Punkty są autorskim przykładem, **nie danymi Hubble'a, Lemaître'a ani NASA**. Oznaczenia D i V mają jednostki umowne, aby ćwiczenie nie sugerowało wyznaczania rzeczywistej stałej kosmologicznej. Wybieramy cztery fikcyjne obiekty i linię porównawczą V = 3D. Na osi poziomej zaznacz D, na pionowej V. Przyporządkuj każdemu obiektowi jego obserwację modelową oraz przewidywanie linii.
+
+| Obiekt | D | V zapisane na karcie | V = 3D | Różnica V minus przewidywanie |
+|---|---:|---:|---:|---:|
+| A | 1 | 3 | 3 | 0 |
+| B | 2 | 7 | 6 | +1 |
+| C | 3 | 8 | 9 | −1 |
+| D | 4 | 12 | 12 | 0 |
+
+Różnice są zerowe dla A i D, a przeciwnego znaku dla B i C. Wartość średnia różnic wynosi zero, lecz nie oznacza idealnej zgodności każdego punktu. Średnia różnic bezwzględnych wynosi 0,5 jednostki. Wybrana linia jest założeniem dydaktycznym, nie wynikiem dopasowania modelu astronomicznego. Bez niepewności pomiarów, opisu metod oraz dodatkowych danych nie rozstrzygamy przyczyn odchyleń. W trzeciej rundzie partner proponuje alternatywną linię i sprawdza rachunek, nie rozstrzyga natomiast współczesnego sporu o parametry kosmologiczne na podstawie tych czterech punktów.
+
+| Karta | Fikcyjna wypowiedź | Odpowiedź |
+|---|---|---|
+| L11 | „Skoro średnia różnic wynosi zero, wszystkie punkty leżą na linii”. | Rozróżnij średnią różnic oraz każdą indywidualną resztę. |
+| L12 | „Dwa punkty są poza linią, więc każda zależność jest fałszywa”. | Odchylenia wymagają oceny danych i modelu; nie są samodzielnym rozstrzygnięciem. |
+| L13 | „Wszystkie liczby z ćwiczenia pochodzą z publikacji z 1929 r.” | Oznacz przykład jako model autorski, a artykuł jako odrębne źródło historyczne. |
+| L14 | „Stare pomiary muszą być bezwartościowe”. | Oceń metodę, zakres i rolę historyczną dokumentu zamiast samej daty. |
+| L15 | „Związek dwóch wielkości potwierdza każde późniejsze twierdzenie o naturze Wszechświata”. | Określ zakres wniosku i osobno potrzebne dowody. |
+| L16 | „Z równania wynika wyłącznie jedna dopuszczalna interpretacja metafizyczna”. | Oddziel model ilościowy od filozoficznych przesłanek i argumentów. |
+
+Na koniec wyjaśnij różnicę między pytaniem „jak odczytać związek w danych?” a pytaniem „dlaczego istnieje rzeczywistość, w której taki związek można badać?”. Ocenie podlega jasność argumentacji i uzasadnienie granicy metody, nie wyznanie uczestnika. Zachowujemy dotychczasowe dwa animowane pakiety H5P; można skorzystać z modelu widma obok nowego zadania, natomiast wykres czterech umownych punktów jest zadaniem odrębnym, tekstowo dostępnym. Nie odtworzono filmu ani nie wykorzystano z niego nowych cytatów.
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
@@ -135,5 +165,8 @@ Wykonaj po lekturze [03.01 – Nauka, ewolucja i kosmologia](../page-01-nauka-ew
 
 7. NASA Science. [Hubble Cosmological Redshift](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/), EN, dostęp 26.12.2026.
 8. NASA Science. [What is Dark Energy?](https://science.nasa.gov/dark-energy/), EN, dostęp 26.12.2026. Odsyłacze bez reprodukcji.
+
+9. Hubble E. A Relation Between Distance and Radial Velocity Among Extra-Galactic Nebulae. Proc Natl Acad Sci U S A. 1929;15(3):168–173. [PubMed rekord](https://pubmed.ncbi.nlm.nih.gov/16577160), EN.
+10. NASA Science. [Tekst źródłowy publikacji Hubble'a z 1929 r.](https://science.nasa.gov/apod/a-relation-between-distance-and-radial-velocity-among-extra-galactic-nebulae/), EN, dostęp 26.12.2026. Odsyłacz bez reprodukcji.
 
 **Status:** karta edukacyjna do recenzji i konfiguracji Moodle; nie zawiera kopii filmu ani obietnicy dostępności zewnętrznej usługi.
