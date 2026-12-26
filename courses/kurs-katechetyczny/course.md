@@ -4905,8 +4905,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.1. Równa godność małżonków
 - Plik: `84_01_rowna_godnosc_malzonkow.md`
-- Status: opracowanie praktyczne do recenzji; rozbudowa w toku; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny rozbudowany do recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [Materiał praktyczny](84_01_rowna_godnosc_malzonkow.md)
+- [Bank pytań GIFT](question-bank/84_01.gift)
 
 #### 84.2. Wolność sumienia
 - Plik: `84_02_wolnosc_sumienia.md`
