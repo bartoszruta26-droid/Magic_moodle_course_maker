@@ -1,0 +1,71 @@
+::ENDO_01_10_01_pole::4 wartości pól mają sumę 20. Jaka średnia po polach? {
+=5#Mianownik to cztery pola.
+~2#To iloraz przez niepodaną powierzchnię.
+~20#To suma, nie średnia.
+}
+
+::ENDO_01_10_02_wagi::Suma X razy A wynosi 46, suma A 10. Średnia powierzchniowa? {
+=4,6#Waga to powierzchnia.
+~5#To inna miara w przykładzie.
+~46#To licznik przed podzieleniem.
+}
+
+::ENDO_01_10_03_symbole::Suma X razy N wynosi 128, suma N 20. Średni indeks symboli? {
+=6,4#Mianownik to 20 symboli.
+~12,8#Użyto niewłaściwego mianownika 10.
+~128#To licznik.
+}
+
+::ENDO_01_10_04_przenoszenie::Przenosimy symbole między polami bez zmiany X i A. Co może się zmienić? {
+=Średnia ważona symbolami#Zmienił się rozkład wag N.
+~Średnia ważona powierzchnią zawsze się zmieni#X i A pozostały stałe.
+~Wartości X muszą się zmienić#Nie zmieniono warstwy wartości.
+}
+
+::ENDO_01_10_05_granice::Te same cztery pola inaczej pogrupowano i kierunek porównania grup się odwrócił. Co wynika? {
+=Wynik zależy od podziału#Jednostka agregacji jest elementem metody.
+~Dane źródłowe musiały być zmienione#Wartości pól pozostały stałe.
+~Wszystkie indywidualne zależności zmieniły się#Nie wynika to z agregacji.
+}
+
+::ENDO_01_10_06_nierowne::Jedna grupa ma 1 pole, druga 3 pola. Jak łączyć średnie w globalną równoważną średnią pól? {
+=Z wagami 1 i 3#Wagi to liczby równoważnych pól.
+~Z wagami 1 i 1#To zwykła średnia obu grup.
+~Z wagami 3 i 1#Odwrócono liczebności.
+}
+
+::ENDO_01_10_07_minimum::N10, X8, Y7. Jaka najmniejsza możliwa liczba obu cech? {
+=5#Suma 15 przekracza N o 5.
+~0#Nie zmieściłyby się rozłącznie w N10.
+~7#To największa możliwa liczba.
+}
+
+::ENDO_01_10_08_maksimum::N10, X4, Y3. Jaka największa możliwa liczba obu cech? {
+=3#Przecięcie nie przewyższa mniejszej liczebności.
+~7#To suma marginesów.
+~4#Przekracza liczebność Y.
+}
+
+::ENDO_01_10_09_ekologia::Na poziomie obszarów G ma większe udziały X i Y niż H. Czy wyznacza to indywidualne przecięcie cech? {
+=Nie#Marginesy nie określają wspólnego przypisania.
+~Tak, każda karta G posiada obie cechy#Nie ma takiego dowodu.
+~Tak, wystarczy znać liczbę obszarów#To niewłaściwa jednostka.
+}
+
+::ENDO_01_10_10_trasa::Pole P ma indeks 2, Q indeks 8. Dwie jednostki w każdym polu. Średni indeks trasy? {
+=5#Suma ważona 20 podzielona przez 4.
+~2#To indeks samego pola P.
+~8#To indeks samego pola Q.
+}
+
+::ENDO_01_10_11_brak::Karta ma zapisane 3 okresy, indeksowany licznik 9. Pozostałe 3 okresy nieznane. Średnia dla zapisanej części? {
+=3#Dzielimy przez udokumentowane trzy.
+~1,5#Utożsamiono brakujące okresy z zerem.
+~9#To licznik.
+}
+
+::ENDO_01_10_12_wersja::Indeks pola zmienił się w nowej wersji mapy, trasa bez zmian. Co wnioskować? {
+=Może zmienić się przypisany indeks trasy bez zmiany trasy#Warstwa wartości to osobna wersja.
+~Trasa musiała zmienić miejsce#W przykładzie tego nie zmieniono.
+~Udowodniono zmianę zdrowia#Indeks jest całkowicie abstrakcyjny.
+}

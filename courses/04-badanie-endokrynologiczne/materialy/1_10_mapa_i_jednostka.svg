@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="t d">
+<title id="t">Mapa i jednostka przestrzenna</title>
+<desc id="d">A: 4 pola dają średnią 5, ważona powierzchnią 4,6, symbolami 6,4. B: siatka 2 na 2, podział poziomy daje zgodny kierunek, pionowy przeciwny. C: dwa zestawy cech X i Y o nieznanym przecięciu. D: dwie karty z takim samym polem przypisania P, lecz różnym czasem w P i Q.</desc>
+<rect width="1000" height="610" rx="18" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#183247">
+<text x="35" y="46" font-size="27" font-weight="bold">Mapa: cztery granice wnioskowania</text>
+<text x="35" y="71" font-size="15">Autorskie fikcyjne indeksy • bez rzeczywistych adresów i danych zdrowotnych</text>
+<rect x="25" y="92" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="45" y="125" font-size="21" font-weight="bold">A. Wybór wagi</text>
+<rect x="55" y="157" width="150" height="33" fill="#cfe5ff"/><text x="220" y="180" font-size="18">Po polach 5</text>
+<rect x="55" y="210" width="138" height="33" fill="#ffe4c5"/><text x="210" y="233" font-size="18">Powierzchnią 4,6</text>
+<rect x="55" y="263" width="192" height="33" fill="#d8f6df"/><text x="260" y="286" font-size="18">Symbolami 6,4</text>
+<rect x="515" y="92" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="535" y="125" font-size="21" font-weight="bold">B. Ta sama siatka, dwie granice</text>
+<g stroke="#183247" stroke-width="2"><rect x="550" y="154" width="65" height="52" fill="#cfe5ff"/><rect x="615" y="154" width="65" height="52" fill="#cfe5ff"/><rect x="550" y="206" width="65" height="52" fill="#d8f6df"/><rect x="615" y="206" width="65" height="52" fill="#d8f6df"/><rect x="765" y="154" width="65" height="52" fill="#cfe5ff"/><rect x="830" y="154" width="65" height="52" fill="#ffe4c5"/><rect x="765" y="206" width="65" height="52" fill="#cfe5ff"/><rect x="830" y="206" width="65" height="52" fill="#ffe4c5"/></g>
+<g font-size="16"><text x="568" y="185">8,6</text><text x="630" y="185">4,10</text><text x="568" y="237">6,0</text><text x="634" y="237">2,4</text><text x="783" y="185">8,6</text><text x="842" y="185">4,10</text><text x="783" y="237">6,0</text><text x="849" y="237">2,4</text></g>
+<text x="548" y="288" font-size="17">poziomy: zgodny</text><text x="763" y="288" font-size="17">pionowy: przeciwny</text>
+<rect x="25" y="350" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="45" y="385" font-size="21" font-weight="bold">C. Marginesy nie określają wspólności</text>
+<circle cx="185" cy="465" r="67" fill="#cfe5ff" fill-opacity="0.8" stroke="#154d86"/><circle cx="270" cy="465" r="67" fill="#ffe4c5" fill-opacity="0.8" stroke="#a75413"/>
+<text x="150" y="446" font-size="20">X8</text><text x="280" y="446" font-size="20">Y7</text><text x="224" y="487" font-size="27">?</text>
+<text x="45" y="559" font-size="17">Przy N10 przecięcie możliwe od 5 do 7</text>
+<rect x="515" y="350" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="535" y="385" font-size="21" font-weight="bold">D. Przypisanie a trasa</text>
+<rect x="550" y="420" width="55" height="34" fill="#cfe5ff"/><rect x="605" y="420" width="220" height="34" fill="#ffe4c5"/><rect x="825" y="420" width="55" height="34" fill="#d8f6df"/>
+<rect x="550" y="488" width="275" height="34" fill="#cfe5ff"/><rect x="825" y="488" width="55" height="34" fill="#ffe4c5"/>
+<text x="556" y="443" font-size="16">P1</text><text x="695" y="443" font-size="16">Q4</text><text x="835" y="443" font-size="16">R1</text>
+<text x="675" y="511" font-size="16">P5</text><text x="835" y="511" font-size="16">Q1</text>
+<text x="535" y="559" font-size="17">K i L: przypisane P, różne trasy</text>
+</g>
+</svg>
