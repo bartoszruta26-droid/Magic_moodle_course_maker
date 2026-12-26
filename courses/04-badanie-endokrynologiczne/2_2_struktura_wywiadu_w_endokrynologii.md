@@ -1069,6 +1069,23 @@ Przypadki są fikcyjne i służą ćwiczeniu struktury wywiadu. Nie stanowią in
 - działanie w granicach kompetencji;
 - dokumentowanie zdarzenia.
 
+### 23.A. Pracownia końcowa — sprawdzenie zrozumienia bez oceniania osoby
+
+[AHRQ Health Literacy Universal Precautions Toolkit, wydanie 3, narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html) [18] opisuje metodę teach-back jako sprawdzenie, czy wyjaśnienie było zrozumiałe, a nie egzamin pamięci pacjenta. [NICE NG197](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11) [5] uwzględnia poznawanie preferencji i sprawdzanie rozumienia informacji podczas podejmowania decyzji. Do zajęć wykorzystujemy fikcyjne karty terminów i dokumentów. Nie wydajemy rzeczywistych zaleceń klinicznych ani nie zbieramy danych uczestników.
+
+| Karta | Modelowy zapis | Zadanie |
+|---|---|---|
+| TB1 | Osoba przychodzi z pytaniem o termin kontroli, a formularz dotyczy innych kwestii. | Ustal priorytet, następnie właściwe pytanie do zespołu. |
+| TB2 | Potwierdzono dwa wyniki, lecz trzeci jest tylko relacją. | Oddziel statusy podczas podsumowania. |
+| TB3 | Własnymi słowami osoba podaje inny termin niż na karcie. | Wyjaśnij informację inaczej i ponownie sprawdź. |
+| TB4 | Dokument nie wskazuje osoby odpowiedzialnej za dalszą kontrolę. | Zapisz brak, nie twórz samodzielnego planu. |
+| TB5 | Osoba preferuje prostą wersję pisemną. | Dostosuj formę bez oceniania jej zdolności poznawczych. |
+| TB6 | Nowa informacja wskazuje na stan alarmowy. | W realnym przypadku priorytet właściwej pilnej pomocy. |
+
+W trzyosobowej grupie pierwsza osoba porządkuje informacje, druga sprawdza poprawność własnymi słowami, trzecia oznacza różnicę między wyjaśnieniem a potwierdzonym zrozumieniem. Powtórz ćwiczenie z krótszym, neutralnym komunikatem; nie obciążaj osoby winą za niejasność. 
+
+[H5P: cztery pola podsumowania wywiadu](h5p/02_02_cztery_pola_podsumowania_wywiadu.h5p) — klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only wymaga bibliotek z manifestu; recenzja kliniczna, import i działanie w Moodle pozostają otwarte.
+
 ## 24. Lista kontrolna kompletności wywiadu
 
 Przed zakończeniem rozmowy można sprawdzić, czy zebrano informacje odpowiednie do celu konsultacji.
@@ -1371,6 +1388,8 @@ D. Przeniesienie odpowiedzialności za komunikację na pacjenta.
 15. American Diabetes Association. **Standards of Care in Diabetes.** Aktualne wydanie. https://diabetesjournals.org/care
 16. Polskie Towarzystwo Endokrynologiczne. **Materiały edukacyjne i stanowiska.** https://www.ptendo.org.pl/
 17. Polskie Towarzystwo Diabetologiczne. **Zalecenia kliniczne.** https://ptdiab.pl/
+
+18. AHRQ. [Health Literacy Universal Precautions Toolkit, 3rd Edition](https://www.ahrq.gov/health-literacy/improve/precautions/toolkit.html), Tool 5, EN, dostęp 26.12.2026.
 
 **Uwaga dotycząca aktualności:** wytyczne i przepisy należy sprawdzać w wersji obowiązującej w dniu wykorzystania materiału. W szczególności należy uwzględniać zmiany prawa polskiego po publikacji tekstu jednolitego ustawy, a także aktualizacje zaleceń towarzystw naukowych. Materiał ma charakter dydaktyczny i nie zastępuje lokalnych procedur, konsultacji specjalistycznej ani indywidualnej oceny pacjenta.
 
