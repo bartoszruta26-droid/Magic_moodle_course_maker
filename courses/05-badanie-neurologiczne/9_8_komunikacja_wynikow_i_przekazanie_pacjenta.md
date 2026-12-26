@@ -1389,6 +1389,23 @@ Celem nie jest automatyczne przypisywanie winy pojedynczej osobie, lecz poprawa 
 
 ---
 
+### 25.A. Pracownia: przekazanie poprawionej wersji wyniku
+
+[AHRQ TeamSTEPPS, Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [21] opisuje weryfikowanie komunikatu przez odpowiedź odbiorcy i sprawdzenie jej przez nadawcę. W tej pracowni nie ćwiczymy ponownie podstawowego SBAR, lecz zmianę informacji już wcześniej przekazanej. Karty są fikcyjne, bez rzeczywistych danych klinicznych. Przy korekcie raportu zapis V2 wskazuje, co zmodyfikowano względem V1; nadawca nie zakłada, że przesłanie dokumentu oznacza przyjęcie nowej informacji i odpowiedzialności.
+
+| Karta | Zmiana | Zadanie |
+|---|---|---|
+| K1 | Poprawiono oznaczenie strony wyniku w V2. | Wskaż dokładnie korektę, wersję i właściwego odbiorcę. |
+| K2 | Odbiorca powtórzył treść V1. | Sprawdź, czy dotarła V2, wyjaśnij różnicę. |
+| K3 | System oznaczył wysłanie bez odpowiedzi. | Nie zapisuj potwierdzenia treści ani wykonania. |
+| K4 | Zmieniono tylko datę opisu, nie datę badania. | Rozdziel obie daty i zakres korekty. |
+| K5 | Osoba po udarze korzysta z dostosowanych informacji pisemnych. | Przygotuj odpowiednią wersję korekty, zgodnie z jej potrzebami [5]. |
+| K6 | Pojawia się informacja o nowym pilnym zagrożeniu. | W realnej sytuacji zapewnij właściwą pilną pomoc bez zwłoki. |
+
+Zgodnie z [NICE NG236, 1.12.15](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) [5] po udarze informacje pisemne należy dostosować do osoby z afazją; nie zakładaj jednak, że jedna forma jest odpowiednia dla wszystkich. W modelu student wskazuje wersję przekazu dla właściwego zespołu oraz dostępną formę informacji dla osoby zainteresowanej. Nie przesyła dokumentów prawdziwym odbiorcom.
+
+[H5P: przekazanie poprawionego wyniku](h5p/09_08_przekazanie_korekty_wyniku.h5p) — klikana infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only wymaga bibliotek z manifestu; recenzja kliniczna, import i działanie w Moodle pozostają otwarte.
+
 ## 26. Stacje OSCE
 
 ### Stacja 1. Pilne przekazanie nowego deficytu ogniskowego
@@ -1617,6 +1634,8 @@ Poniższe źródła służą jako podstawa do dalszej nauki i projektowania proc
     https://www.gov.pl/web/rpp/poznaj-swoje-prawa
 
 ---
+
+21. AHRQ. [Tool: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, zweryfikowano 26.12.2026.
 
 ## 30. Materiały edukacyjne do wykorzystania w kursie
 
