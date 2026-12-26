@@ -1,0 +1,71 @@
+::NAT100_1_IWR01::Które pole wskazuje, której karty dotyczy zapis? {
+=I, identyfikator#Poprawnie: identyfikator rozróżnia karty.
+~W, wersja#W opisuje wersję konkretnej karty.
+~Z, zakres#Z dotyczy kompletności pól.
+}
+
+::NAT100_1_IWR02::Karta ma V2 i właściwy zakres, ale znajduje się w P zamiast E. Które pole nie jest zgodne? {
+=K#Poprawnie: niezgodny jest kanał.
+~I#Identyfikator nie został zakwestionowany.
+~W#Wersja jest potwierdzona.
+}
+
+::NAT100_1_IWR03::W kopii nie potwierdzono numeru wersji. Jaki status jest uczciwy? {
+=Wersja niepotwierdzona#Tak: brak odczytu pozostaje brakiem.
+~Wersja V1#Nie znamy numeru starszej wersji.
+~Wersja aktualna#Brak odczytu nie potwierdza aktualności.
+}
+
+::NAT100_1_IWR04::W 6 kartach potwierdzono 4 aktualne wersje, 5 kanałów, 5 zakresów, a obydwa brakujące typy rozkładają się różnie. Co należy sprawdzić, aby policzyć pełną zgodność? {
+=Współwystępowanie wszystkich pól na każdej karcie#Tak: kompletność sprawdzamy na tej samej karcie.
+~Najwyższy z liczników#Maksimum nie opisuje całości.
+~Sumę wszystkich osobnych liczników#Suma liczy pola, nie karty.
+}
+
+::NAT100_1_IWR05::Tabela wzorcowa ma V3, ale A1 nie zmieniono i jego obecna karta to V2. Czy A1 jest przez to nieaktualna? {
+=Nie, aktualna indywidualna wersja to V2#Tak: zakres zmiany dotyczy identyfikatorów.
+~Tak, wszystkie muszą mieć V3#Numer globalny nie jest numerem każdej karty.
+~Nie, każda wersja jest zawsze aktualna#Wersje trzeba uzgodnić i sprawdzić.
+}
+
+::NAT100_1_IWR06::A3 ma numer V3, ale stary wpis organizatora. Jaki jest wynik W i Z? {
+=W zgodne, Z niezgodne#Poprawnie: numer i treść oceniane oddzielnie.
+~W i Z zgodne#Aktualny numer nie gwarantuje prawidłowej treści.
+~W niezgodne, Z zgodne#Numer jest V3, lecz treść niezgodna.
+}
+
+::NAT100_1_IWR07::Wśród 6 kart W i Z są po 5/6. Obie rozbieżności wypadają na tej samej karcie. Ile spełnia oba warunki? {
+=5/6#Tak: jedna karta nie spełnia obu pól.
+~4/6#4/6 wystąpiłoby przy dwóch różnych kartach.
+~6/6#Jedna karta ma rozbieżność.
+}
+
+::NAT100_1_IWR08::Wśród 6 kart W i Z są po 5/6. Rozbieżności dotyczą dwóch różnych kart. Ile spełnia oba warunki? {
+=4/6#Tak: pozostały cztery kompletne.
+~5/6#5/6 gdyby brak dotyczył jednej karty.
+~6/6#Dwie karty mają rozbieżność.
+}
+
+::NAT100_1_IWR09::Cztery karty mają po dwie kopie. Sześć kopii potwierdzono. Czy 6/8 jest liczbą kart w pełni aktualnych? {
+=Nie, 6/8 dotyczy kopii#Tak: trzeba sprawdzić przypisanie obu kopii do kart.
+~Tak, kopia to karta#Kopia to wystąpienie karty, nie odrębna karta wzorcowa.
+~Tak, jeśli wzorzec istnieje#Istnienie wzorca nie potwierdza kopii.
+}
+
+::NAT100_1_IWR10::Dwa zadania kontroli dokumentów trwają modelowo 12 i 10 min. Dostępne jest 20 min. Jaki jest brak? {
+=2 minuty#Tak: 22 minus 20 daje 2.
+~0 minut#Suma wynosi 22, nie 20.
+~12 minut#Brak to różnica sumy i dostępności.
+}
+
+::NAT100_1_IWR11::Neutralna karta zawiera nieoczekiwane pole poza kompetencją zespołu. Co zrobić? {
+=Oznaczyć brak wyjaśnienia i skierować do kompetentnej osoby bez wypełniania pola#Tak: zachowaj granicę odpowiedzialności.
+~Samodzielnie ustalić decyzję medyczną#Nie podejmuj decyzji klinicznych poza kompetencją.
+~Usunąć niepewność z raportu#Niepewności nie wolno ukrywać.
+}
+
+::NAT100_1_IWR12::Audyt pełnej zgodności kart wzrósł z 2/6 do 4/6. Jak interpretować? {
+=Poprawiła się zgodność dokumentów w modelu#Tak: zmiana dotyczy konkretnego wskaźnika dokumentów.
+~Stan zdrowia poprawił się o 2/6#Model nie zawiera danych o zdrowiu.
+~Potwierdzono wykonanie wszystkich świadczeń#Audyt dokumentów nie potwierdza wykonania świadczeń.
+}
