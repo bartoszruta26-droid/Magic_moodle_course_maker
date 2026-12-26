@@ -1,0 +1,71 @@
+::PULM_10_02_GRANICE_01::Skala S ogranicza X do czterech. Jaki S dla X7 {
+=4#Skala łączy wartości od czterech wzwyż
+~7#To wartość X a nie S
+~0#Nie ma reguły zmiany na zero
+}
+
+::PULM_10_02_GRANICE_02::Skala T ma podłogę przy X nie większym niż 2. Jaki T dla X1 {
+=0#Należy uwzględnić dolne ograniczenie
+~1#To X
+~2#To granica X a nie wynik
+}
+
+::PULM_10_02_GRANICE_03::Plansze X4 i X7 w S mają ten sam wynik. Co wynika {
+=Skala nie rozdziela tej pary#Obie mają S4 mimo różnych X
+~Plansze mają identyczne X#Różne X mogą dać ten sam S
+~Brakuje obu zapisów#Wynik został zapisany
+}
+
+::PULM_10_02_GRANICE_04::W zbiorze A1 do A8 ile kart ma S4 {
+=4#X4 5 6 8 trafiają na sufit S
+~2#Dwie są na suficie T
+~8#Nie wszystkie są skrajne
+}
+
+::PULM_10_02_GRANICE_05::W B1 X rośnie z 4 do 7. Jak zmienia się S {
+=Nie zmienia się#Oba S wynoszą 4
+~Rośnie o trzy#To zmiana X
+~Maleje o trzy#Nie ma spadku
+}
+
+::PULM_10_02_GRANICE_06::Czy zerowa różnica punktów zawsze oznacza zerową zmianę X {
+=Nie#Na brzegu różne X dają ten sam S
+~Tak zawsze#Wymagany jest odczyt X lub dodatkowa informacja
+~Tak przy suficie#Sufit ogranicza rozróżnienie
+}
+
+::PULM_10_02_GRANICE_07::C1 S4 T3 przy tym samym X. Jaka możliwa wartość {
+=5#T3 odpowiada X5 i spełnia S4
+~4#X4 daje T2
+~7#X7 daje T4
+}
+
+::PULM_10_02_GRANICE_08::C3 S4 T4 przy tym samym X w zakresie 0 do 10. Co wiadomo {
+=X może wynosić od 6 do 10#Obie skale mają wspólny zakres 6 do 10
+~X musi wynosić 4#Punkt 4 nie jest ilością X
+~X musi wynosić 8#Nie wyznaczono jednej wartości
+}
+
+::PULM_10_02_GRANICE_09::Czy zapis punktów S i T jako procent maksymalnej wartości przywraca utraconą informację {
+=Nie#To jedynie przeskalowanie kategorii
+~Tak zawsze#Nie odwraca ograniczenia
+~Tak dla 100 procent#Sufit nadal łączy wiele wartości X
+}
+
+::PULM_10_02_GRANICE_10::Ile odrębnych wyników ma S w zestawie X4 5 6 7 {
+=Jeden#Każda karta dostaje S4
+~Cztery#Cztery różne X nie dają czterech S
+~Dwa#S nie rozdziela tych kart
+}
+
+::PULM_10_02_GRANICE_11::Jakie wyniki ma U ograniczona do 7 dla X7 8 9 10 {
+=7 7 7 7#Rozszerzony zakres ma nadal sufit
+~7 8 9 10#Pominięto ograniczenie U
+~0 1 2 3#Nie taka jest reguła U
+}
+
+::PULM_10_02_GRANICE_12::D1 D2 D3 mają średnią S2. Czy rozkłady są identyczne {
+=Nie#Różne liczebności brzegowe mogą dać równą średnią
+~Tak zawsze#Średnia nie identyfikuje rozkładu
+~Tak jeśli średnie są całkowite#Całkowitość średniej nie gwarantuje identyczności
+}
