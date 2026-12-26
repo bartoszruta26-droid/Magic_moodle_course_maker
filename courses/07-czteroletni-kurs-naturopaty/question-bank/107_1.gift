@@ -1,0 +1,71 @@
+::NAT_107_1_rozpoznanie::Wskazanie poprawnej opcji spośród trzech dowodzi przede wszystkim czego? {
+=Rozpoznania odpowiedzi w podanym zadaniu#Odpowiada zakresowi rzeczywiście wykonanej czynności
+~Transferu we wszystkich sytuacjach#Nie sprawdzono zastosowania w nowych sytuacjach
+~Trwałej poprawy zdrowia#Nie mierzono zdrowia
+}
+
+::NAT_107_1_transfer::Która próba najlepiej sprawdza zastosowanie reguły w zmienionym kontekście? {
+=Nowa fikcyjna sytuacja wymagająca uzasadnienia tej samej reguły#To wymaga zastosowania reguły do nowych danych
+~Ponowne wskazanie zapamiętanej litery#Może wykazać pamięć opcji
+~Potwierdzenie czy wszystko jasne#Takie pytanie nie ujawnia sposobu rozumienia
+}
+
+::NAT_107_1_status::Karta starsza jest potwierdzona, nowsza jest tylko propozycją. Co jest potwierdzone? {
+=Starsza karta według podanych statusów#Status nie wynika z daty wydruku
+~Nowsza z racji daty#Data nie zastępuje potwierdzenia
+~Obie automatycznie#Propozycja nie jest potwierdzeniem
+}
+
+::NAT_107_1_rozbieznosc::Dwie karty mają status potwierdzona, lecz są sprzeczne; brak relacji zastąpienia. Co zapisać? {
+=Rozbieżność wymagającą wyjaśnienia#Nie znamy podstawy wyboru jednej wersji
+~Pierwszą kartę jako zawsze ważną#Nie jest to ogólna zasada pracowni
+~Drugą kartę jako zawsze ważną#Kolejność sama niczego nie dowodzi
+}
+
+::NAT_107_1_format::Duży druk jest dozwolony, osoba odpowiada bez wskazania treści. Jak ocenić próbę? {
+=Samodzielna w dostępnej formie#Dostępność nie podaje rozwiązania
+~Zawsze odpowiedź po podpowiedzi#Nie było pomocy treściowej
+~Zawsze nieocenialna#Osoba udzieliła odpowiedzi
+}
+
+::NAT_107_1_podpowiedz::Prowadzący podał właściwą decyzję, osoba ją powtórzyła. Jaki to dowód? {
+=Poprawna odpowiedź po podpowiedzi#Zachowujemy informację o warunkach próby
+~Dowód samodzielnego transferu#Treść decyzji podał prowadzący
+~Dowód braku wiedzy#Nie jest to ocena zdolności osoby
+}
+
+::NAT_107_1_odmowa::Brak dostępnego tekstu, osoba nie chce wykonać zadania. Co odnotować? {
+=Brak możliwości oceny w tej próbie#Nie ma dowodu wykonania ani błędu treściowego
+~Wynik merytorycznie ujemny#Nie znamy odpowiedzi
+~Brak motywacji#Nie znamy intencji osoby
+}
+
+::NAT_107_1_teachback::Które pytanie właściwie sprawdza zrozumienie fikcyjnej reguły? {
+=Jak własnymi słowami opiszesz kolejny krok przy rozbieżności?#Pytanie ujawnia sens, bez dostarczania rozwiązania
+~Czy wszystko jasne?#Nie pokazuje rozumienia
+~Czy wybierzesz poprawną odpowiedź którą właśnie podałem?#To pytanie sugeruje wynik
+}
+
+::NAT_107_1_brak::Pierwszy transfer poprawny, późniejszy wynik BD. Co potwierdzono? {
+=Zastosowanie w pierwszej próbie, późniejsze nieustalone#Wniosek dotyczy udokumentowanej próby
+~Trwałość bez ograniczeń#Nie mamy późniejszej obserwacji
+~Późniejsze niepowodzenie#Brak nie jest błędem
+}
+
+::NAT_107_1_pozniej::Pierwszy transfer niezgodny, późniejszy zgodny. Co uzasadnione? {
+=Późniejsze zastosowanie w podanym zadaniu#Zapis dotyczy późniejszej próby
+~Dowód wyłącznej skuteczności metody#Nie znamy innych okazji i przyczyn zmiany
+~Dowód skuteczności klinicznej#Nie mierzono efektów zdrowotnych
+}
+
+::NAT_107_1_feedback::Osoba pomyliła datę i status. Najbardziej użyteczny feedback? {
+=Wyjaśnić różnicę i sprawdzić w innym równoważnym przykładzie#Odnosi się do konkretnego błędu i mierzonej zasady
+~Nazwać osobę nieuważną#To domysł o osobie, nie opis błędu
+~Zapisać poprawę bez nowego przykładu#Brakuje dowodu zmiany
+}
+
+::NAT_107_1_granica::Poprawny transfer w pracowni upoważnia do twierdzenia że? {
+=Regułę zastosowano w określonym fikcyjnym kontekście#Zakres dowodu odpowiada wykonanej próbie
+~Osoba ma potwierdzone kompetencje medyczne#Zadanie nie przyznaje kwalifikacji
+~Poprawił się stan zdrowia#Nie obserwowano efektu zdrowotnego
+}
