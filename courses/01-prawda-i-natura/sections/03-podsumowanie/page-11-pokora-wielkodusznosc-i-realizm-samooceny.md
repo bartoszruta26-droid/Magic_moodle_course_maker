@@ -115,3 +115,148 @@ flowchart TD
 - [Vatican News – English, YouTube, 22.05.2024](https://www.youtube.com/watch?v=MPEXYUC0244), [wariant ASL](https://www.youtube.com/watch?v=-mWBxtnF9Lc). Zweryfikowane publiczne metadane, bez odtwarzania i bez potwierdzenia licencji na reprodukcję; tekstowe źródła wystarczają do rozwiązania zadań.
 
 Status publicznych odsyłaczy i temat potwierdzono 25 grudnia 2026 r. Nie reprodukujemy chronionych przekładów, nagrań ani muzyki. Opracowanie i przykłady są autorską propozycją nauczania, nie poradą psychologiczną. **Synteza:** uznanie prawdy o tym, co potrafimy i czego nie potrafimy, może sprzyjać zarazem odpowiedzialnemu działaniu i poszanowaniu innych. Ani sukces, ani pomyłka nie stanowią miary godności człowieka.
+
+
+## 10. 🔎 Pracownia pokory intelektualnej: korekta twierdzenia bez odrzucania osoby
+
+**Cel dodatkowy:** ćwiczyć proporcjonalną korektę twierdzenia w świetle nowej informacji, odróżniając zmianę faktu, ograniczenie zakresu, zmianę stopnia uzasadnienia i nacisk społeczny. Rozdział nie powtarza wcześniejszej analizy podziału zasług, liczby przygotowanych prac ani prawdy o kompetencji. Rozwijamy krótki wątek z rozdziału 5: gotowość do rzeczowego poprawienia twierdzenia nie jest tym samym co obowiązek poddania się każdemu, kto twierdzi coś innego. Wszystkie karty, wydarzenia i wypowiedzi poniżej są fikcją pedagogiczną. Nie oceniamy osobowości uczestników, nie prowadzimy badań psychologicznych ani nie zbieramy informacji o ich światopoglądzie.
+
+### 10.1. Teoria: co dokładnie powinno ulec zmianie?
+
+Tomasz z Akwinu w *Summa theologiae* II–II q. 161, zwłaszcza w art. 1–3, rozważa pokorę jako cnotę związaną z właściwą miarą dążenia do wielkości i prawdą o własnym miejscu. Nie jest to nakaz zanegowania każdej własnej wiedzy. W ujęciu filozoficzno-teologicznym trzeba uwzględnić zróżnicowanie między tym, co człowiek wie, czego jeszcze nie wie oraz czym rzeczywiście może się posłużyć dla dobra. W nauczaniu katolickim audiencja Franciszka z 22 maja 2024 r. przedstawia pokorę w religijnym kontekście relacji z Bogiem oraz świadectwa życia. *Dignitas infinita* odróżnia przygodne okoliczności życia od niezbywalnej godności osoby. Nie przekształcamy tych tekstów w test inteligencji, listę psychologicznych cech człowieka ani obowiązek uznawania wszystkich słów osoby posiadającej określony urząd.
+
+We współczesnej psychologii Leary i współautorzy (2017) badali konstrukt pokory intelektualnej w czterech badaniach. W ich ujęciu istotna jest świadomość omylności własnych przekonań oraz ograniczeń podstaw tych przekonań. Autorzy przedstawili m.in. związki badanego konstruktu z otwartością i pewnymi reakcjami na argumenty. Są to empiryczne wyniki dotyczące konkretnego konstruktu i zastosowanych metod, nie definicja katolickiej cnoty, opis łaski ani dowód, że określony człowiek w każdym przypadku rozumuje lepiej. Nie stosujemy ich kwestionariusza do kursantów. Pracownia wykorzystuje autorską analogię odpowiedzialności za twierdzenie i jego uzasadnienie, nie narzędzie diagnozy lub oceny osobowości.
+
+W praktyce zmiana zdania może mieć kilka różnych postaci. Jeżeli ktoś podał liczbę zgodnie z niepełnym raportem, a później otrzymuje pełny, może poprawić tę liczbę. Jeżeli twierdzenie było nazbyt szerokie, nowa informacja może ujawnić potrzebę zawężenia go do konkretnego miejsca lub czasu. Gdy pojawia się wiarygodna wątpliwość, ale nie rozstrzyga sporu, rozsądne jest odnotowanie stanu niepewności bez natychmiastowego przyjęcia przeciwnej tezy. Jeżeli ktoś podaje tę samą informację po raz kolejny w nowej formie, może to ułatwić dostęp do danych, ale nie musi wzmacniać podstawy wniosku. Z kolei sama zmiana nastroju rozmówców lub pozycja osoby mówiącej nie stanowi dowodu, że twierdzenie jest prawdziwe albo fałszywe.
+
+Proponujemy cztery pytania kontrolne T–U–N–K:
+
+| Krok | Przedmiot | Pytanie |
+|---|---|---|
+| T | twierdzenie | Co dokładnie powiedziano, o którym zbiorze i czasie? |
+| U | uzasadnienie | Co pozwalało dotychczas tak sądzić? |
+| N | nowa informacja | Czy dotyczy T i czy rzeczywiście zmienia jego podstawę? |
+| K | korekta | Co zmienić, zachować lub oznaczyć jako nierozstrzygnięte? |
+
+Nie tworzymy uniwersalnej skali od zera do stu procent pokory. Statusy wniosków to kategorie dokumentacyjne: potwierdzone w danym zakresie, podważone w danym zakresie, niewystarczająco ustalone albo niezwiązane z pytaniem. Nie przypisujemy liczb prawdopodobieństwa bez danych i uzasadnionego modelu. Równie ważne jest zachowanie poprawnie ustalonej prawdy, jeśli nowe świadectwo nie dotyczy tej samej sprawy. Pokora intelektualna nie oznacza nadawania tej samej wiarygodności wszystkim zdaniom. Otwarta postawa i rzetelne uzasadnienie nie są sprzeczne. W rozumowaniu można zarazem pozostać gotowym na zmianę i przedstawić rzeczowy sprzeciw wobec nieuzasadnionego uogólnienia.
+
+```mermaid
+flowchart TD
+ A["📌 Twierdzenie i jego zakres"] --> B["Dotychczasowe uzasadnienie"]
+ B --> C["Nowa informacja: sprawdź źródło"]
+ C --> D{"Czy dotyczy dokładnie tego twierdzenia?"}
+ D -- "Nie" --> E["Zachowaj odrębne pytanie"]
+ D -- "Tak" --> F{"Czy zmienia podstawę wniosku?"}
+ F -- "Tak" --> G["Zmień lub ogranicz twierdzenie"]
+ F -- "Nie / brak danych" --> H["Zachowaj lub zawieś ocenę z uzasadnieniem"]
+ E --> I["Nie oceniaj godności osoby"]
+ G --> I
+ H --> I
+```
+
+**Tekst alternatywny:** zacznij od dokładnego twierdzenia i jego dotychczasowej podstawy. Sprawdź nową informację oraz jej źródło. Jeśli nie odnosi się do tego samego twierdzenia, zachowaj odrębne pytanie. Jeśli odnosi się i zmienia uzasadnienie, skoryguj albo ogranicz wniosek. Jeśli tego nie rozstrzyga, zachowaj lub zawieś ocenę z uzasadnieniem. Nie przekształcaj żadnej z tych decyzji w ocenę godności człowieka.
+
+![Cztery kroki korekty twierdzenia T–U–N–K](pokora-korekta-twierdzenia.svg)
+
+**Rycina 1.** Autorska mapa, na której pierwsze pole zawiera twierdzenie o określonym zbiorze, drugie wskazuje jego podstawę, trzecie zestawia V2 korygujące liczbę kart T i V3 dotyczące innego zbioru, czwarte przedstawia poprawioną liczbę 20 dla T oraz 18 dla S zapisane osobno. To obraz porządku analizy, nie psychologicznego profilu osoby.
+
+### 10.2. 🧩 Praktyka: cztery rozwiązane stanowiska
+
+#### Stanowisko A. Popraw liczbę, zachowaj zakres faktu
+
+Fikcyjna redakcja „Cztery kolory” otrzymała rejestr kart o tytułach książek. Pierwszy zapis z chwili V1 zawierał informację, że w teczce T znajdują się 24 karty. Uczestnik odczytał z niego 24 i przekazał informację zespołowi. W chwili V2 dokonano sprawdzenia tego samego zbioru według tej samej definicji, zaznaczając, że cztery karty omyłkowo zliczono po raz drugi. Rejestr V2 zawiera 20 kart. Późniejsze V3 mówi natomiast o odrębnej teczce S z 18 kartami. Przykład nie dotyczy liczby prawdziwych dokumentów.
+
+| Zapis | Zbiór | Liczba | Znaczenie |
+|---|---|---:|---|
+| V1 | T | 24 | pierwsze ustalenie |
+| V2 | T | 20 | jawna korekta podwójnego zliczenia |
+| V3 | S | 18 | inny zbiór |
+
+Polecenie: ułóż notatkę, która zachowuje historię zmiany, nie miesza teczek i nie przypisuje błędu moralnej winie autora V1 bez innych danych.
+
+**Rozwiązanie krok po kroku.** T brzmi: w teczce T jest 24 kart według wcześniejszego rejestru. Podstawą U był V1. Nową informacją N jest V2, który dotyczy tego samego zbioru i wyjaśnia konkretną przyczynę rozbieżności: powtórne zliczenie czterech kart. K polega na poprawieniu liczby z 24 na 20 i zachowaniu wzmianki, że V1 zawierał podwójne zliczenie. V3 nie odnosi się do teczki T i nie powinien wpływać na jej liczebność. Jeśli chcemy oddzielnie opisać S, możemy to zrobić w nowej pozycji. Z naszej wiedzy nie wynika, że V3 poprawia V2.
+
+Właściwy raport: „W V1 odnotowano 24 karty w T. Po wykryciu czterech powtórzeń V2 potwierdza w tym samym zbiorze 20 kart. V3 podaje 18 kart w odrębnej teczce S”. To rzeczowa korekta wcześniejszego twierdzenia. Nie ukrywa błędu ani nie rozciąga go na całą kompetencję autora. Osoba, która nie znała V2, mogła uczciwie powtórzyć stan V1. Po otrzymaniu wiadomości od niej wymaga się rzetelnego rozpoznania nowego stanu, nie przeprowadzenia publicznej samokrytyki jako człowieka. Odbiorcy również mogą zrozumieć różnicę między błędem liczbowym a nieuczciwą intencją, której karta nie potwierdza.
+
+#### Stanowisko B. Zmień zakres, nie twierdź czegoś przeciwnego
+
+W fikcyjnej pracowni pojawiła się teza „wszystkie zestawy w projekcie P zawierają indeks”. Jej autor odczytał cztery zestawy z części północnej, we wszystkich stwierdził obecność indeksu. Nowa karta z części południowej wskazuje brak indeksu w jednym zestawie. W innych zestawach południowych nie przeprowadzono kontroli. Różne osoby dyskutują nad tym, czy trzeba utrzymać pierwotne twierdzenie, czy ogłosić, że „w projekcie P żaden zestaw nie ma indeksu”.
+
+| Zbiór | Zbadano w fikcyjnym modelu | Wynik |
+|---|---|---|
+| północ | 4 zestawy | 4 z indeksem |
+| południe | 1 zestaw | bez indeksu |
+| pozostały zakres P | nie zbadano | nieustalone |
+
+**Rozwiązanie.** Pierwotne twierdzenie miało kwantyfikator „wszystkie” i obejmowało cały projekt P. Materiał U uzasadniał wyłącznie opis czterech zbadanych zestawów. Nowy materiał N wskazuje kontrprzykład dla twierdzenia uniwersalnego: co najmniej jeden zestaw w P nie ma indeksu. Poprawiamy wobec tego tezę uniwersalną. Nie zmieniamy jej w przeciwne uogólnienie „żaden zestaw”, gdyż cztery potwierdzone obserwacje temu przeczą. Zachowujemy ustalenia o czterech konkretnych kartach, odnotowujemy jeden kontrprzykład i brak danych o reszcie.
+
+Dobra odpowiedź brzmi: „W czterech sprawdzonych zestawach części północnej znajduje się indeks. W jednym zweryfikowanym zestawie z południa nie ma indeksu. Twierdzenie, że każdy zestaw P ma indeks, jest nieprawdziwe; nie znamy pełnej liczby pozostałych zestawów z indeksem”. Taki zapis jest informatywny i nie odwraca całego rozumowania tylko dlatego, że wystąpił błąd części wniosku. 
+
+Uczestnik powinien wyjaśnić także różnicę między stwierdzeniem ważnym dla pierwotnego pytania a nowym pytaniem: ile zestawów w całym P ma indeks? Tego drugiego nie rozstrzygnie sama obserwacja pięciu jednostek, gdy nie znamy całego zbioru. Pokora wówczas polega na przyjęciu konkretnego kontrprzykładu i pozostawieniu otwartego pytania, a nie odmawianiu ważności wszystkich wcześniejszych danych. Jeżeli prowadzący poprosiłby o skreślenie poprawnych obserwacji w celu zdobycia lepszej oceny, uczestnik może wskazać powód, dla którego byłoby to zniekształcenie materiału.
+
+#### Stanowisko C. Wiele komunikatów, zmiana podstawy tylko pozorna
+
+Redakcja otrzymuje cztery karty dotyczące terminu fikcyjnego spotkania:
+
+| Karta | Treść | Pochodzenie |
+|---|---|---|
+| A | Spotkanie przewidziano na dzień M. | plan roboczy |
+| B | W kalendarzu wyświetlono dzień M. | wypis z A |
+| C | Na ekranie ogłoszeń widnieje M. | kopia B |
+| D | Zaproponowano przesunięcie na dzień N; status oczekuje. | nowy projekt |
+
+Koordynator zauważa, że trzy karty wskazują M i tylko jedna N. Proponuje uznanie, że „trzy niezależne źródła potwierdzają M, a N zostało odrzucone”. Drugi członek zespołu chce natychmiast wpisać N jako pewny termin dlatego, że karta D ma najpóźniejszą datę.
+
+**Rozwiązanie.** A jest źródłem pierwotnej informacji planistycznej w modelu. B i C są od niego zależne. Trzy odczyty mogą zwiększyć dostępność informacji, lecz nie potwierdzają trzech niezależnych decyzji. D stanowi informację o nowej propozycji, nie o faktycznym jej przyjęciu albo odrzuceniu. Data nowości ma znaczenie, ale nie przesądza o statusie. Korygujemy twierdzenie o liczbie źródeł i pozostawiamy M jako termin przewidziany w dotychczasowym planie, z zastrzeżeniem, że D proponuje N i brak potwierdzenia decyzji.
+
+Właściwy komunikat: „A i jego wypisy B–C przedstawiają plan M. D jest późniejszą propozycją N, nadal oczekującą. Nie mamy odrębnego potwierdzenia nowego terminu ani informacji o jego odrzuceniu”. Nie chodzi o odrzucenie nowej informacji, lecz o właściwe rozpoznanie jej znaczenia. Gdyby pojawiła się karta E z jawnym przyjęciem N w odpowiednim zakresie, byłaby podstawą do aktualizacji, bez potrzeby głosowania nad liczbą starych kopii. W rozmowie można powiedzieć „przyjmuję, że jest propozycja N; obecny materiał nie pozwala mi oznaczyć jej jako uzgodnionego terminu”. 
+
+Takie rozróżnienie jest istotne w codziennym porozumiewaniu się: ktoś może uczciwie zmienić wypowiedź po otrzymaniu nowego dokumentu, ale nie musi przyjmować nowej tezy tylko z powodu liczby wiadomości lub ich świeżości. W tym ćwiczeniu nie sprawdzamy rzeczywistych kalendarzy, nie kontaktujemy się z osobami i nie zmieniamy żadnego terminu. 
+
+#### Stanowisko D. Nacisk społeczny nie jest jeszcze podstawą korekty
+
+W fikcyjnej sali ćwiczeniowej osoba A przedstawia wynik 12 + 8 = 20 na podstawie dwóch rozłącznych zbiorów kart. Osoba B, pełniąca rolę koordynatora, mówi „powinieneś wpisać 22, bo mamy większe doświadczenie”. Na karcie C zapisano wyraźnie, że dwa dodatkowe egzemplarze są kopiami dwóch istniejących kart, a pytanie dotyczy liczby unikatowych kart. Inna osoba początkująca D wskazuje podobne rozróżnienie między egzemplarzem a jednostką. Nie ma dodatkowych danych o innych kartach.
+
+**Rozwiązanie.** Twierdzenie o 20 unikatowych kartach pozostaje uzasadnione, przy założeniu poprawnego zliczenia i rozłączności pierwotnych zbiorów. Liczba egzemplarzy fizycznych mogłaby w modelu wynosić 22, jeżeli istnieją dwa dodatkowe egzemplarze kopii. Nie jest to ta sama wielkość. Wypowiedź B może zawierać trafną obserwację o innym rodzaju jednostki; bez tego rozróżnienia nie uzasadnia zmiany odpowiedzi 20 na 22 wobec pierwotnego pytania. Wypowiedź D, niezależnie od pozycji osoby początkującej, dotyka istotnej kwestii definicji. Nie potwierdzamy jej wyłącznie dlatego, że podziela zdanie A; sprawdzamy kartę C. 
+
+Odpowiedź do koordynatora może brzmieć: „Dziękuję za zwrócenie uwagi. Jeżeli liczymy wszystkie egzemplarze razem z kopiami, uzyskamy 22. Pytanie dotyczyło jednak liczby unikatowych kart; z obecnej karty wynika 20. Możemy zachować obie liczby z odrębnymi etykietami”. Taki sposób mówienia nie przechodzi od oceny twierdzenia do pogardy wobec osoby. Nie utożsamia z pokorą zmiany liczby pod presją. Uczestnik może wykazać gotowość do dalszego sprawdzenia, gdy pojawią się nowe dane, jednocześnie prezentując obecne powody. To również ilustracja wielkoduszności rozumianej jako gotowość do odpowiedzialnego udziału w zadaniu, a nie jako pragnienie zwycięstwa w sporze.
+
+### 10.3. Ćwiczenia, klucz i rubryka
+
+1. Rejestr P1 podaje 30 kart zbioru P, późniejszy P2 koryguje trzy podwójne zliczenia. Niezależny Q zawiera 19 kart innego zbioru. Zapisz poprawiony stan P oraz oddzielny status Q. Nie oceniaj autora P1.
+2. Cztery zbadane elementy A mają cechę X, piąty sprawdzony nie ma cechy X. Innych nie zbadano. Oceń twierdzenia „wszystkie” oraz „żaden”; podaj rzeczywisty zakres informacji.
+3. Dwa ogłoszenia są kopiami Roboczego Planu 1. Plan 2 jest nowszy, ale nie zatwierdzony. Ile mamy odrębnych materiałów źródłowych i jakie twierdzenie o obowiązującym planie można sformułować?
+4. Prowadzący proponuje zamianę liczby unikatowych kart na liczbę wszystkich egzemplarzy z kopiami. Napisz odpowiedź, która rozdziela oba pytania i nie ocenia osoby.
+
+**Klucz:** 1. P2 = 27 kart w P po korekcie, Q = 19 w innym zbiorze; stan P1 zachowujemy jako poprzedni zapis. 2. Żadna z tez uniwersalnych nie jest prawdziwa w odniesieniu do danych, bo istnieją cztery obserwacje dodatnie i jedna ujemna. Nie znamy całkowitego udziału X. 3. Plan 1 i Plan 2 są dwoma odrębnie wskazanymi materiałami, dwa ogłoszenia zależą od Plan 1. Plan 2 to propozycja, z samego faktu nowości nie wynika jego obowiązywanie. 4. „Możemy podać obie liczby, oznaczając jednostkę; do pytania o unikatowe karty nie doliczamy kopii. Sprawdźmy wspólnie aktualną definicję”.
+
+**Rubryka (12 pkt):** 3 pkt za każde zadanie. Po jednym punkcie za dokładne rozpoznanie twierdzenia, trafną korektę lub utrzymanie właściwego faktu i uzasadnienie granicy. Oceniamy dokumentacyjną argumentację. Nie oceniamy pokory uczestnika, jego wiary ani umiejętności przyjmowania osobistej krytyki. Błąd polegający na przypisaniu innej osobie mniejszej wartości, wymuszaniu deklaracji lub ignorowaniu dowodu ze względu na pozycję rozmówcy wymaga rzeczowego omówienia. 
+
+### 10.4. 🎮 Interaktywna pracownia – specyfikacja NIEOPERACYJNA
+
+Propozycja Interactive Book lub Course Presentation. W lokalnym kursie potwierdzono proste pakiety Question Set, nie zgodny bogaty format prezentacji; nie tworzymy pozornego pakietu H5P. Dołączona autorska plansza SVG jest rzeczywistą grafiką statyczną. Proponowana sekwencja ujawnia zmianę podstawy wniosku, a nie dekoracyjne przejścia.
+
+| Ekran | Znaczące działanie | Feedback / tekstowy odpowiednik |
+|---|---|---|
+| 1. Start | poznaj cel i cztery pola T–U–N–K, wybierz start | pracuj na fikcji, można przejść do statycznej tabeli. |
+| 2. Liczba | odsłoń V1/V2/V3, wybierz korektę T | V2 zmienia 24 na 20; V3 dotyczy S. |
+| 3. Zakres | odsłoń kontrprzykład, wybierz właściwy kwantyfikator | odrzuć „wszystkie”, zachowaj cztery potwierdzone obserwacje. |
+| 4. Źródło | oznacz kopiowanie A→B→C i nową propozycję D | trzy komunikaty nie są trzema niezależnymi decyzjami. |
+| 5. Nacisk | wybierz odpowiedź o dwóch jednostkach, 20/22 | liczba egzemplarzy i unikatowych kart odpowiadają różnym pytaniom. |
+| 6. Synteza | zapisz własną notatkę T–U–N–K, porównaj z kluczem | korekta dotyczy twierdzenia, nie godności osoby. |
+
+Planowane wszystkie kroki dostępne jako przyciski dalej/wstecz, z etykietami tekstowymi i bez limitu czasu. Sekwencja ukazuje stopniowo nowe karty i zakresy: poprzednie ustalenia pozostają widoczne. Informacja zwrotna nie zależy od samego koloru, nie wymaga odtwarzania dźwięku, można użyć statycznej ryciny i pełnych rozwiązań tekstowych. To projekt, nie wykonana animacja ani potwierdzony test Moodle.
+
+### 10.5. 📚 Źródła i multimedia
+
+- Tomasz z Akwinu, [Summa theologiae II–II q. 161](https://www.newadvent.org/summa/3161.htm), art. 1–3, historyczny przekład EN. Tekst filozoficzno-teologiczny, nie skala współczesnej psychologii.
+- Franciszek, [audiencja 22.05.2024](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240522-udienza-generale.html), EN; Dykasteria Nauki Wiary, [Dignitas infinita](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), PL, 2.04.2024. Oficjalne nauczanie katolickie, odróżnione od modelu T–U–N–K.
+- Leary, M. R. i in. (2017), [Cognitive and Interpersonal Features of Intellectual Humility](https://pubmed.ncbi.nlm.nih.gov/28903672/), *Personality & Social Psychology Bulletin* 43(6), 793–813, [DOI](https://doi.org/10.1177/0146167217697695). EN, pierwotne badania psychologiczne, nie ocena moralna uczestnika.
+
+| Publiczny materiał | Autor, data i język | Pytanie |
+|---|---|---|
+| [Humildade intelectual e os novos tempos](https://www.youtube.com/watch?v=w4zns5KcAuA) | Canal do Cortella, 03.02.2021, opis PT, Brazylia | Jak rozróżnić nowość od rzeczywistej poprawy podstawy przekonania? |
+| [The virtue of intellectual humility with Dr. Tenelle Porter](https://www.youtube.com/watch?v=C4W3ENXbzgg) | rozmowa z Tenelle Porter, opis EN, 2022 (dokładnej daty i kanału nie potwierdzono), USA | Jak odróżnić świadomość granic wiedzy od uległości wobec rozmówcy? |
+| [Intellectual humility: the rewards of being willing to change your mind](https://www.youtube.com/watch?v=GUnIWyUwi6g) | The Conversation, Daryl Van Tongeren i Maggie Villiger wskazani w opisie, EN, 2024 (dokładnej daty nie potwierdzono), USA | Czy każda zmiana zdania jest dowodem lepszego uzasadnienia? |
+
+Sprawdzono publiczne opisy 26.12.2026 bez odtwarzania filmów i potwierdzania licencji do kopiowania. Nie kopiujemy grafik, nagrań ani muzyki. Opracowanie i plansza wymagają recenzji filozoficznej i dydaktycznej; brak importu Moodle.

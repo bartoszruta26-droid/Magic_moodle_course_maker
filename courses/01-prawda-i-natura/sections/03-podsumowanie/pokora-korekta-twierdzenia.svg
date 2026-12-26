@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="610" viewBox="0 0 900 610" role="img" aria-labelledby="tit desc">
+<title id="tit">Korekta twierdzenia – T U N K</title>
+<desc id="desc">Cztery karty: T twierdzenie o określonym zbiorze, U dotychczasowe uzasadnienie, N nowa informacja odnosząca się do tego samego lub innego zbioru, K możliwa korekta, utrzymanie albo zawieszenie. Nie ocenia się godności osoby.</desc>
+<rect width="900" height="610" fill="#eef3f8"/>
+<rect width="900" height="88" fill="#17344a"/>
+<g font-family="sans-serif" fill="#ffffff"><text x="35" y="41" font-weight="bold" font-size="28">KOREKTA TWIERDZENIA</text><text x="35" y="68" font-size="17">Cztery kroki • kryterium argumentu, nie osoby</text></g>
+<g stroke="#536f86" stroke-width="2">
+<rect x="36" y="116" width="390" height="180" rx="14" fill="#fff"/><rect x="474" y="116" width="390" height="180" rx="14" fill="#fff"/>
+<rect x="36" y="334" width="390" height="180" rx="14" fill="#fff"/><rect x="474" y="334" width="390" height="180" rx="14" fill="#fff"/>
+</g>
+<g font-family="sans-serif" fill="#17344a" font-size="19">
+<text x="58" y="151" font-size="23" font-weight="bold">T | Twierdzenie</text><text x="58" y="182">Zbiór T, wersja V1</text><text x="58" y="215" font-size="32" font-weight="bold">24 karty</text><text x="58" y="272">Co dokładnie twierdzono?</text>
+<text x="496" y="151" font-size="23" font-weight="bold">U | Uzasadnienie</text><text x="496" y="182">Pierwszy rejestr V1</text><text x="496" y="209">Określony zbiór i chwila</text><text x="496" y="244" font-weight="bold">Podstawa może być niepełna</text>
+<text x="58" y="370" font-size="23" font-weight="bold">N | Nowa informacja</text><text x="58" y="402">V2: 4 podwójne zliczenia T</text><text x="58" y="432">V3: 18 kart w innym zbiorze</text><text x="58" y="475" font-weight="bold">Sprawdź zakres i źródło</text>
+<text x="496" y="370" font-size="23" font-weight="bold">K | Korekta</text><text x="496" y="402">T: 20 kart po korekcie</text><text x="496" y="432">S: 18 kart osobno</text><text x="496" y="475" font-weight="bold">Zachowaj historię zmiany</text>
+</g>
+<g stroke="#285982" stroke-width="4" fill="none"><path d="M432 208 H465 l-10 -8 M465 208 l-10 8"/><path d="M669 301 V324 H231 V329 l-8 -8 M231 329 l8 -8"/><path d="M432 425 H465 l-10 -8 M465 425 l-10 8"/></g>
+<rect x="36" y="543" width="828" height="45" rx="10" fill="#d9ecde"/><text x="55" y="571" font-family="sans-serif" font-size="18" fill="#17344a">Zmień to, co uzasadnia dowód; zachowaj godność i poprawne ustalenia.</text>
+</svg>
