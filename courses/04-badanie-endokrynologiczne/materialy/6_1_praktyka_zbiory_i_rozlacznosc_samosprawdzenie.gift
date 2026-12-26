@@ -1,0 +1,71 @@
+::ENDO_06_01_FORM_ZBIORY_01::Co oznacza suma dwóch zbiorów kart {
+=Karty należące do co najmniej jednego zbioru#Alternatywa zwykła obejmuje również część wspólną i nie wymaga rozłączności.
+~Tylko karty wspólne#To definicja przecięcia, nie sumy.
+~Tylko karty pierwszego zbioru#Pominięto karty należące wyłącznie do drugiego zbioru.
+}
+
+::ENDO_06_01_FORM_ZBIORY_02::A liczy cztery, B cztery, przecięcie dwa. Ile różnych kart jest w sumie {
+=Sześć#Od ośmiu członkostw odejmujemy dwa podwójnie policzone identyfikatory.
+~Osiem#Ta odpowiedź liczy dwa razy elementy wspólne.
+~Dwa#To tylko liczebność części wspólnej.
+}
+
+::ENDO_06_01_FORM_ZBIORY_03::Karta ma jednocześnie X i Y. Czy należy do zbioru dokładnie jednej etykiety {
+=Nie#Spełnia obie, a warunek dokładnie jednej wyłącza ich część wspólną.
+~Tak#Myli zwykłą alternatywę z rozłączną.
+~Nie da się ustalić#Obie etykiety są w tym zadaniu znane.
+}
+
+::ENDO_06_01_FORM_ZBIORY_04::A ma status T, B nieustalony. Jaki jest status sumy {
+=Potwierdzony#Wystarczy jedno potwierdzone członkostwo, niezależnie od drugiego.
+~Wykluczony#Znamy obecność etykiety A.
+~Nieustalony#Niepewność drugiej etykiety nie zmienia potwierdzonego członkostwa w sumie.
+}
+
+::ENDO_06_01_FORM_ZBIORY_05::A ma status N, B nieustalony. Jaki jest status przecięcia {
+=Wykluczony#Oba warunki muszą zachodzić, A na pewno nie zachodzi.
+~Potwierdzony#Brak A wyklucza część wspólną.
+~Nieustalony#Informacja o A wystarcza do wykluczenia przecięcia.
+}
+
+::ENDO_06_01_FORM_ZBIORY_06::Co oznacza nieustalona etykieta {
+=Brak rozstrzygającej informacji#Opisuje stan wiedzy, a nie własność karty.
+~Na pewno brak cechy#Dopisuje fakt, którego jeszcze nie znamy.
+~Na pewno obecność cechy#Tak samo nie można dopisać obecności bez podstawy.
+}
+
+::ENDO_06_01_FORM_ZBIORY_07::Tylko jedno pudełko jawnie pasuje w liście trzech. Czy dowodzi to jedynego pasującego pudełka poza listą {
+=Nie#Wniosek ogranicza się do sprawdzonego zakresu i znanych etykiet.
+~Tak#Nie sprawdzono pozostałej przestrzeni możliwości.
+~Tak, jeśli lista jest uporządkowana#Kolejność listy nie dowodzi jej kompletności.
+}
+
+::ENDO_06_01_FORM_ZBIORY_08::Dwie listy mają takie same liczebności zbiorów. Czy członkowie są koniecznie identyczni {
+=Nie#Karty mogą zostać wymienione przy zachowaniu liczebności.
+~Tak#Liczebności nie określają tożsamości elementu.
+~Tylko jeśli oba mają trzy karty#Liczba trzy nie zmienia tego ograniczenia.
+}
+
+::ENDO_06_01_FORM_ZBIORY_09::Dwa czteroelementowe rozłączne zbiory w dziesięciu kartach tworzą sumę {
+=Ośmiu#Nie ma przecięcia, więc dodajemy cztery i cztery.
+~Dziesięciu#Dwie karty w U mogą pozostać poza sumą.
+~Czterech#Nie uwzględnia drugiego zbioru.
+}
+
+::ENDO_06_01_FORM_ZBIORY_10::Czy dwie nazwy zbiorów wystarczą do stwierdzenia ich rozłączności {
+=Nie#Potrzebna jest informacja o tym, że nie mają wspólnych elementów.
+~Tak#Nazwy nie definiują relacji członkostwa automatycznie.
+~Tak, gdy nazwy są krótkie#Długość nazwy jest nieistotna.
+}
+
+::ENDO_06_01_FORM_ZBIORY_11::Co jest konieczne, aby policzyć dopełnienie A w U {
+=Zdefiniowane U i ustalony zbiór A#Dopełnienie odnosi się do określonej przestrzeni kart oraz jej elementów.
+~Tylko liczba elementów A#Bez U nie ustalimy, które karty pozostają poza A.
+~Tylko nazwa A#Nazwa nie wskazuje ani elementów, ani zakresu.
+}
+
+::ENDO_06_01_FORM_ZBIORY_12::Który końcowy podpis jest uczciwy {
+=Zgodność w zdefiniowanym modelu nie dowodzi rzeczywistego mechanizmu#Zakres wniosku pozostaje ograniczony do papierowego modelu.
+~Zgodność papierowej karty jest diagnozą#Fikcyjne symbole nie mogą stanowić diagnozy.
+~Brak informacji można zawsze zamienić na brak cechy#Niepełna wiedza nie jest potwierdzeniem nieobecności.
+}

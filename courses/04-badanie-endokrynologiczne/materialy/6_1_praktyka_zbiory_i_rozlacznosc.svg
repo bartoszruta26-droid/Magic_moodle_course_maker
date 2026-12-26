@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Cztery rozłączne pola dwóch zbiorów kart</title><desc id="desc">W talii sześciu kart: tylko A karty 1 i 2, oba karta 3, tylko B karty 4 i 5, poza sumą karta 6. Suma pięć, przecięcie jeden.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/><rect width="960" height="92" fill="#183c62"/>
+<g font-family="sans-serif" fill="#fff"><text x="40" y="46" font-size="33" font-weight="bold">Cztery pola • fikcyjne karty</text><text x="40" y="76" font-size="20">Suma obejmuje trzy pola, przecięcie tylko jedno.</text></g>
+<rect x="40" y="120" width="880" height="330" rx="14" fill="white" stroke="#71839a" stroke-width="2"/>
+<ellipse cx="350" cy="275" rx="240" ry="115" fill="#cfe3e9" stroke="#183c62" stroke-width="3"/><ellipse cx="610" cy="275" rx="240" ry="115" fill="#d0ddd1" fill-opacity="0.7" stroke="#183c62" stroke-width="3"/>
+<g font-family="sans-serif" fill="#172f47"><text x="160" y="151" font-size="23" font-weight="bold">A</text><text x="795" y="151" font-size="23" font-weight="bold">B</text><text x="220" y="246" font-size="24" font-weight="bold">Tylko A</text><text x="445" y="246" font-size="24" font-weight="bold">Oba</text><text x="645" y="246" font-size="24" font-weight="bold">Tylko B</text>
+<text x="228" y="291" font-size="25">1, 2</text><text x="467" y="291" font-size="25">3</text><text x="664" y="291" font-size="25">4, 5</text><text x="50" y="432" font-size="22">Poza sumą: karta 6</text></g>
+<g fill="white" stroke="#71839a" stroke-width="2"><rect x="40" y="470" width="425" height="110" rx="12"/><rect x="495" y="470" width="425" height="110" rx="12"/></g>
+<g font-family="sans-serif" fill="#172f47"><text x="60" y="508" font-size="24" font-weight="bold">Suma: 1, 2, 3, 4, 5</text><text x="60" y="551" font-size="20">3 + 3 − 1 = 5 różnych kart</text><text x="515" y="508" font-size="24" font-weight="bold">Przecięcie: 3</text><text x="515" y="551" font-size="20">Jedna karta, dwie etykiety.</text></g>
+</svg>
