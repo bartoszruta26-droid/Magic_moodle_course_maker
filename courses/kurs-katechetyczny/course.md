@@ -5829,13 +5829,15 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 101.3. Rok liturgiczny
 - Plik: `101_03_rok_liturgiczny.md`
-- Status: materiał praktyczny w rozbudowie (2058 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- Status: materiał praktyczny – cel objętości osiągnięty (2514 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](101_03_rok_liturgiczny.md)
 - [H5P do pilotażu](h5p/101_03_rok_liturgiczny.h5p)
 
 #### 101.4. Sakramenty inicjacji
 - Plik: `101_04_sakramenty_inicjacji.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (911 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- [Materiał praktyczny](101_04_sakramenty_inicjacji.md)
+- [H5P do pilotażu](h5p/101_04_mapa_inicjacji.h5p)
 
 #### 101.5. Sakramenty uzdrowienia
 - Plik: `101_05_sakramenty_uzdrowienia.md`
