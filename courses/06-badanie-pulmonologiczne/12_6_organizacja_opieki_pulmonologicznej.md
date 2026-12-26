@@ -184,6 +184,117 @@ Rubryka: po 3 punkty za każdą kartę (prawidłowe rozpoznanie statusu, uzasadn
 
 Dostępne opisy stron sprawdzono 25 grudnia 2026 r. Nie sprawdzano każdej klatki wideo, nie kopiowano chronionych nagrań. Dalsza kwerenda regionalna (materiały w językach słowackim, rosyjskim, chińskim i z innych obszarów) pozostaje otwarta. Brak potwierdzonego źródła nie został zastąpiony fikcyjnym adresem. Recenzja kliniczna, prawno-organizacyjna oraz próbny import Moodle pozostają konieczne przed wykorzystaniem lekcji.
 
+
+## 7. 🚦 Pracownia przepływu dokumentów: stan kolejki, przepustowość i czas pozostawania
+
+Rozszerzenie organizacyjnej pracowni zamkniętej pętli z §6. Tam uczymy się identyfikować właściciela konkretnego zadania, tutaj rozpoznajemy, jak zachowuje się łączny zbiór papierowych zadań w czasie. Oba poziomy uzupełniają się, ale ich miary nie odpowiadają na to samo pytanie.
+
+**Zakres bezpieczeństwa:** wszystkie poniższe zadania to fikcyjne kartoniki z biblioteki dokumentów. Nie są skierowaniami, zleceniami, terminami świadczeń ani danymi o zdrowiu. Osoba X to operator modelowego katalogu, nie rzeczywisty pacjent. Jednostki czasu są turami gry, nie godzinami oczekiwania na opiekę. Nie planujemy ani nie modyfikujemy rzeczywistych kolejek, nie określamy pierwszeństwa osób w opiece i nie wydajemy żadnych instrukcji klinicznych. Zajęcia mają charakter wyłącznie papierowy.
+
+### 7.1. 📚 Cztery wielkości z odmiennymi jednostkami
+
+W organizacji przepływu informacji liczbę pozostających otwartych pozycji nazywamy stanem zbioru. Liczba pozycji przyjętych w turze to napływ, a liczba udokumentowanych zamknięć w tej samej turze to odpływ. Czas pozostawania wybranego kartonika w systemie jest jeszcze inną wielkością. Nie wolno odejmować od siebie tych wielkości bez sprawdzenia jednostki i okresu. Instytut IHI podkreśla potrzebę analizowania przepływu jako systemu powiązanych etapów, a nie izolowanych stanowisk [7]. Wykorzystujemy wyłącznie abstrakcyjną ideę granic systemu, nie rekomendacje wdrożeniowe.
+
+| Pole | Pytanie do katalogu | Jednostka modelowa |
+|---|---|---|
+| Stan | Ile kart znajduje się w wybranym zbiorze w tej chwili? | karty |
+| Napływ | Ile kart weszło przez jego granicę w określonym okresie? | karty/turę |
+| Odpływ | Ile kart rzeczywiście zakończyło ten zakres? | karty/turę |
+| Czas | Jak długo konkretna karta należała do zbioru? | tury |
+
+![Cztery etapy modelowego przepływu: stan, napływ, odpływ, czas](materialy/12_6_stan_naplyw_odplyw_czas.svg)
+
+~~~mermaid
+flowchart LR
+ A["Stan początkowy"] --> C["Zbiór kart w turze"]
+ B["Napływ nowych kart"] --> C
+ C --> D["Odpływ potwierdzony"]
+ C --> E["Stan końcowy"]
+ D --> F["Czas pobytu tylko z indywidualnych dat"]
+~~~
+
+Opis tekstowy: początkowy stan oraz nowe wpisy tworzą zbiór w turze. Po jego rzeczywistej granicy wychodzą określone zadania, reszta pozostaje w stanie końcowym. Sam licznik odpływu nie wystarcza do ustalenia czasu poszczególnych pozycji.
+
+### 7.2. 🧩 Pracownia H: rachunek bilansu jest ważniejszy od wrażenia ruchu
+
+Pudełko A zawiera cztery otwarte kartoniki na początku tury 1. Operator zapisuje dla kolejnych tur liczby nowych i zamkniętych kart. Zadanie polega na obliczeniu stanu końcowego, który staje się stanem początkowym następnej tury. Każda karta może być policzona tylko raz jako wejście lub wyjście z całego pudełka.
+
+| Tura | Stan na początku | Nowe karty | Zamknięte karty | Stan na końcu |
+|---|---:|---:|---:|---:|
+| 1 | 4 | 5 | 3 | ? |
+| 2 | ? | 2 | 4 | ? |
+| 3 | ? | 7 | 5 | ? |
+| 4 | ? | 1 | 4 | ? |
+
+Rozwiązanie: w turze 1 stan końcowy wynosi 4+5−3=6. W turze 2 wynosi 6+2−4=4. W turze 3 wzrasta do 4+7−5=6, a w turze 4 wynosi 6+1−4=3. Łącznie przyjęto 15 nowych kart i zakończono 16. Ponieważ stan początkowy wynosił cztery, stan końcowy trzy pozostaje zgodny z rachunkiem: 4+15−16=3. Łącznie więcej zakończeń niż wejść jest możliwe, ponieważ część pracy pochodziła ze stanu wyjściowego.
+
+**Pytanie kontrolne:** czy można wnioskować, że w turze 3 praca była wykonywana wolniej niż w turze 4? Tura 3 ma pięć zakończeń, tura 4 cztery, więc sama liczba zakończeń jest większa w turze 3. Mimo to stan końcowy wzrósł, ponieważ napływ był jeszcze większy. Wzrost liczby otwartych kart nie dowodzi pogorszenia działania operatora. To obserwacja wyniku bilansu, nie ocena osoby. Nie znamy także trudności poszczególnych zadań i czasu, który zajęły.
+
+W drugiej rundzie prowadzący podaje sprzeczne zestawienie: „stan końcowy tury 2 wyniósł 5”. Uczestnik nie dopisuje arbitralnie nowej karty ani nie usuwa zakończenia. Zapisuje różnicę jednego kartonika i wskazuje możliwość braku w rejestrze wejść, wyjść lub stanu wyjściowego. Dopiero dodatkowy dokument może rozstrzygnąć, które pole należy poprawić. 
+
+Przygotuj podpis audytowy: „W turze 2 z zapisu przepływu wynika stan 4, a w osobnym spisie stanu zapisano 5. Różnica wynosi jeden. Nie ustalono przyczyny. Karty wymagają uzgodnienia z zestawem źródłowym”. Ten podpis różni się od „utracono jedną kartę” i od „pracownik popełnił błąd”, ponieważ żadne z tych twierdzeń nie jest jeszcze udokumentowane.
+
+### 7.3. 📦 Pracownia I: przekaz wewnętrzny nie jest zamknięciem całej kolejki
+
+Dwa stoły X i Y tworzą wspólną fikcyjną bibliotekę kart. Na początku X ma pięć kart, Y trzy. W turze do X napływają cztery nowe karty, a do Y jedna. Z X do Y przekazano wewnętrznie trzy pozycje, z Y do X jedną. Z całego systemu wyszły po dwa potwierdzone zakończenia każdego stołu.
+
+| Operacje tury | Stół X | Stół Y |
+|---|---:|---:|
+| Początek | 5 | 3 |
+| Wejścia z zewnątrz | +4 | +1 |
+| Przekaz wewnętrzny odebrany | +1 | +3 |
+| Przekaz wewnętrzny wysłany | −3 | −1 |
+| Zakończenia poza systemem | −2 | −2 |
+| Koniec | 5 | 4 |
+
+Własny bilans X: 5+4+1−3−2=5. Y: 3+1+3−1−2=4. Łączny stan wzrasta z ośmiu do dziewięciu kart: 8+5−4=9. Przy rachunku całej biblioteki oba wewnętrzne przekazy wzajemnie się znoszą. Stan na jednym stole może zmniejszać się wyłącznie dlatego, że pozycje przesłano na drugi stół, a nie dlatego, że zostały zakończone.
+
+Wariant błędu: osoba odczytująca zestawienia policzyła jako „ukończone” wszystkie wysłane karty X i Y, zarówno przekaz wewnętrzny, jak i zakończenie poza systemem. Otrzymała osiem. Prawidłowy odpływ całego systemu wynosi cztery. Jeżeli autor chciał policzyć ruch na obu stanowiskach, liczba osiem mogłaby opisywać wszystkie wysyłki, ale nie jest liczbą rzeczywistych zakończeń biblioteki. Trzeba rozdzielić pytania, zamiast używać liczby bez nagłówka.
+
+Narysuj strzałki między stołami. Przy każdej zapisz jej źródło, cel i rodzaj: wejście zewnętrzne, przekaz wewnętrzny, wyjście zewnętrzne. Następnie recenzent usuwa wszystkie strzałki wewnętrzne z diagramu całego systemu. Porównaj oba diagramy. Nic nie zginęło z dokumentacji źródłowej; zmieniła się granica analizy. To bardzo konkretna różnica między uproszczeniem widoku a usunięciem informacji.
+
+### 7.4. ⏳ Pracownia J: czas zakończonych nie obejmuje otwartych
+
+Operator otrzymał pięć kart z datami wejścia i wyjścia. Chwila obserwacji to tura 8. Poniższe liczby są wyłącznie zegarem gry.
+
+| Karta | Wejście | Potwierdzone wyjście | Długość pobytu dotąd |
+|---|---:|---:|---:|
+| A | 1 | 3 | 2 |
+| B | 2 | 5 | 3 |
+| C | 4 | 6 | 2 |
+| D | 1 | brak do 8 | 7 |
+| E | 3 | brak do 8 | 5 |
+
+Średni czas trzech zakończonych wynosi (2+3+2)/3=7/3, około 2,33 tury. Jest to średnia wyłącznie zakończonych kart. Dwie otwarte karty mają już odpowiednio siedem i pięć tur od wejścia, ale nadal nie znamy ich końcowego czasu. W raporcie należy podać osobno stan otwartych, stan zakończonych i czas każdej otwartej karty do chwili obserwacji. Braku zakończenia nie traktuje się jako czasu zero.
+
+Wymyślony redaktor obliczył (2+3+2+0+0)/5=1,4 i nazwał wynik średnim czasem końcowym wszystkich pięciu kart. Uczestnik powinien wyjaśnić, że dwie wartości zero zostały dopisane bez podstawy. Drugi redaktor obliczył (2+3+2+7+5)/5=3,8. Ta wartość opisuje przeciętną długość odnotowaną do tury 8 w zbiorze pięciu kart; nie jest średnią ostatecznego czasu wszystkich zadań. Każda z otwartych kart może przecież pozostać jeszcze dłużej.
+
+Dla ilustracji stabilnych przepływów MIT OpenCourseWare omawia zależność między średnią liczbą elementów, przepustowością i średnim czasem pozostawania [8]. Prawo Little'a wiąże te trzy wielkości przy spójnie określonych granicach i warunkach długookresowego bilansu. Gdy w zupełnie abstrakcyjnym stabilnym modelu średnia liczba kart w zbiorze wynosi 12, a przepływ 4 karty na turę, średni czas pozostawania wynosi 3 tury. Nie przenosimy tej równości bez weryfikacji warunków na opisane wyżej pięć kart. Nie jest to prognoza terminu dla pojedynczej karty, a tym bardziej rzeczywistego świadczenia. Jeżeli stan magazynu stale rośnie, albo liczymy wejścia do jednej kolejki i wyjścia z innej, iloraz nie jest samodzielnie wiarygodną podstawą takiej prognozy.
+
+### 7.5. ✅ Samodzielne zadania i klucz, 12 pkt
+
+1. Stan początkowy 7, wejścia 5, wyjścia 3. **Klucz:** stan końcowy 9. Dwa nowe niezakończone zadania nie są dowodem nieskuteczności operatora.
+2. Stan początkowy 6, wejścia 4, zakończenia 4. **Klucz:** stan 6; równy poziom nie znaczy braku ruchu.
+3. Dwa stoły przekazały sobie po trzy karty, a poza bibliotekę wyszły dwie. **Klucz:** sześć wewnętrznych ruchów, dwa wyjścia całego systemu.
+4. Dwie karty zakończone po 2 i 6 turach; jedna otwarta od 9 tur. **Klucz:** średnia zakończonych 4; końcowy czas otwartej nieznany.
+5. W równoważonym modelu średnio 15 kart w systemie i przepływ 5 na turę. **Klucz:** średni czas 3 tury pod założeniami modelu, nie termin konkretnej karty.
+6. Spis mówi „10 otwartych”, bilans wskazuje 9. **Klucz:** niespójność o jedną kartę, jej przyczyna nieustalona; nie dopisuj brakującego zdarzenia.
+
+Po 2 pkt za poprawne wartości i uzasadnienie właściwej jednostki, 1 pkt za częściową odpowiedź z właściwym zakresem, 0 za utożsamienie pojęć. Oceniamy analizę kart fikcyjnych, nie kompetencje medyczne.
+
+### 7.6. 🎞️ Pracownia H5P: cztery pola przepływu
+
+[Roboczy pakiet H5P](h5p/12_6_przeplyw_kart.h5p) łączy mapę czterech punktów do odkrywania, cztery slajdy progresywne, animację czterech klatek bez pętli, alternatywę tekstową i trzy pytania z feedbackiem. Użytkownik może otworzyć każdy punkt mapy, przejść po slajdach, wybrać odpowiedzi i sprawdzić uzasadnienia; materiały papierowe wyżej są pełnym odpowiednikiem. Animacja nie jest potrzebna do zrozumienia ani zaliczenia ćwiczenia. Pakiet treści wymaga dostępnych bibliotek H5P oraz niezależnej kontroli importu, renderowania i obsługi klawiaturą w docelowym środowisku. Nie został uruchomiony w Moodle.
+
+### 7.7. 🌍 Literatura i multimedia do pojęć przepływu
+
+7. IHI, [Achieving Hospital-wide Patient Flow](https://www.ihi.org/library/white-papers/achieving-hospital-wide-patient-flow), przegląd systemowy. Czytamy wyłącznie ideę wzajemnych zależności, bez wdrażania jakichkolwiek zaleceń klinicznych.
+8. MIT OpenCourseWare, [Lecture 22: Sliding Window Analysis, Little's Law](https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/resources/lecture-22-sliding-window-analysis-littles-law/), 2012, USA, angielski, materiał wideo i opis wykładu o abstrakcyjnych stabilnych systemach.
+- [Basic Principles of Queuing Theory](https://www.youtube.com/watch?v=amF3M3Sb75Y), Universitat Politècnica de València, Hiszpania, 2013-10-11, metadane angielskie; wykład José Pedro García Sabatera o pojęciach kolejki i prawa Little'a.
+- [Lec 3: Little's Law, General Relationships](https://www.youtube.com/watch?v=VtksT_vacAc), NPTEL IIT Guwahati, Indie, 2022-01-16, angielski według opisu, prof. N. Selvaraju. Rozróżnienie wielkości abstrakcyjnego modelu.
+
+Metadane i opisy zweryfikowano 26.12.2026. Nie potwierdzono odtwarzania, napisów ani licencji do powielania, nie kopiujemy obrazów, tekstów, dźwięku ani muzyki. Własny diagram i wszystkie karty zostały opracowane dla tego warsztatu.
+
 ## Literatura
 
 1. Pacjent.gov.pl. [Jak może Ci pomóc lekarz POZ](https://pacjent.gov.pl/system-opieki-zdrowotnej/co-moze-ci-zaoferowac-lekarz).
