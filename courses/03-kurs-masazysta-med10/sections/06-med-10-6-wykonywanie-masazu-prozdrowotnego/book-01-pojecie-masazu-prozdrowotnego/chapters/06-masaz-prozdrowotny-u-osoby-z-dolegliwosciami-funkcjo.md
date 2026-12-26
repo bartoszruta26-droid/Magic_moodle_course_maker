@@ -104,6 +104,55 @@ W fikcyjnym rejestrze 10 kart, osiem zawiera informację o celu, sześć z tych 
 
 Kursant przedstawia na zakończenie trzy elementy: oczekiwanie osoby, rzeczywiście ustaloną informację i granicę dalszego działania. Jeśli nie ma zgody lub ustalenia bezpieczeństwa, w modelu zapisuje, że czynności nie rozpoczęto. Nie wystawia zaświadczeń o zdolności do zabiegu i nie opisuje efektu, którego nie zaobserwowano. W późniejszej pracy z odpowiednim instruktorem można oceniać rzeczywiste umiejętności zawodowe według właściwych procedur; niniejsze ćwiczenie wyłącznie dokumentacyjne nie potwierdza tych umiejętności.
 
+
+## 7. Pracownia F: odczyt dowodów bez obietnic wyniku
+
+Wytyczne WHO dotyczące niezabiegowego postępowania w przewlekłym pierwotnym bólu dolnego odcinka kręgosłupa u osób dorosłych z 2023 r. [5] obejmują możliwość wykorzystania masażu jako elementu szerszej opieki, przy warunkowym charakterze zalecenia i bardzo niskiej pewności dowodów. Dotyczy to określonej populacji i zdefiniowanego problemu klinicznego. Nie jest to wskazanie do wykonywania masażu u każdej osoby zgłaszającej ból lub ograniczenie funkcji, ani podstawa wyboru siły, techniki, częstotliwości czy czasu zabiegu w nieocenionym stanie zdrowia. Szczegóły postępowania wymagają odpowiedniej oceny, kwalifikacji i uzgodnienia z osobą.
+
+Kursant odszukuje w dokumencie zakres zalecenia, jego siłę i pewność dowodów. Odróżnia zalecenie dotyczące określonego problemu od twierdzenia o skuteczności wszystkich możliwych technik. W fikcyjnym zadaniu nie przygotowuje planu terapii choroby. Jego zadaniem jest wskazanie, jaki zakres wiedzy można rzetelnie przekazać i czego jeszcze nie wiadomo.
+
+| Karta | Twierdzenie przygotowane do korekty | Model odpowiedzi |
+|---|---|---|
+| F13 | „Badania udowodniły, że masaż zawsze usuwa przyczynę bólu”. | Nieuprawnione uogólnienie; ustalić populację, miarę efektu i okres obserwacji. |
+| F14 | „Warunkowe zalecenie oznacza pewność dużej korzyści”. | Odróżnić siłę zalecenia, wielkość efektu i pewność dowodów. |
+| F15 | „Zalecenie dotyczące przewlekłego pierwotnego bólu krzyża jest wskazaniem dla każdej osoby z nowym ostrym bólem”. | Nie przenosić zaleceń między różnymi problemami i populacjami. |
+| F16 | „Krótka poprawa samopoczucia dowodzi trwałej poprawy funkcji”. | Odróżnić odczucie, zdolność wykonania zadania i okres obserwacji. |
+| F17 | „W badaniu nie opisano szkód, więc każda technika jest bezpieczna”. | Ustalić zakres raportowania bezpieczeństwa; brak opisu nie jest dowodem braku szkód. |
+| F18 | „Dzięki badaniom można zastąpić ocenę specjalisty własną notatką”. | Nie przyznawać sobie kompetencji, których nie potwierdzono. |
+
+Prowadzący wybiera dwa zdania i prosi uczestnika o przygotowanie nowej, zrozumiałej informacji dla fikcyjnej osoby. Przykład: „Badania wskazują możliwość niektórych korzyści w określonych grupach, jednak nie pozwalają obiecać efektu w Pana sytuacji. Jeśli trudność nie została oceniona lub uległa zmianie, najpierw potrzebna jest odpowiednia konsultacja”. Nie zamieniaj ostrożnej informacji w argument sprzedażowy. Współczucie dla osoby polega również na odmowie obiecywania niepotwierdzonych rezultatów.
+
+## 8. Pracownia G: porównywalność celu funkcjonalnego między spotkaniami
+
+W syntetycznym materiale osoba opisała trudność w zakładaniu kurtki. W pierwszej karcie odpowiedziała na pytanie o trudność w ostatnim tygodniu, a w drugiej na pytanie o trudność tuż po spotkaniu. Nie można automatycznie zestawić tych dwóch wartości jako porównywalnego pomiaru: zmieniła się rama czasowa. W modelu nie prosimy uczestnika o wykonanie ruchu ani o sprawdzenie objawu; analizujemy wyłącznie formularze.
+
+| Pole | Pierwsza karta | Druga karta |
+|---|---|---|
+| Oceniana czynność | Założenie kurtki | Założenie kurtki |
+| Okres odniesienia | Ostatnie 7 dni | Chwila po rozmowie |
+| Miara trudności | Umowna skala 0–10 | Umowna skala 0–10 |
+| Źródło | Wypowiedź osoby | Wypowiedź osoby |
+
+Chociaż nazwa zadania i liczby mają ten sam format, opis okresu różni się. Prawidłowy zapis obejmuje obydwie informacje i zaznacza ograniczenie porównania. Nie interpretuje różnicy jako trwałej poprawy i nie przypisuje jej technice.
+
+### Rachunek i granice danych
+
+W modelowym zestawie są cztery pary z identycznym okresem odniesienia: 7→5, 6→6, 4→5 oraz 3→2. Różnice wynoszą −2, 0, +1 i −1. Średnia różnica = (−2+0+1−1)/4 = −0,5 jednostki. Dwie osoby deklarują mniejszą trudność, jedna brak zmiany, jedna większą trudność. Wskaźnik liczby kart ze zgłoszoną mniejszą trudnością wynosi 2/4 = 50%. Nie jest to miara klinicznej skuteczności: nie ma grupy porównawczej, nie znamy wiarygodności stosowanej skali ani istotnej klinicznie wielkości zmiany. Nie wiemy, czy zmienił się stan niezależnie od spotkania.
+
+Gdy piąta karta zawiera wyłącznie wynik początkowy, liczba porównywalnych par pozostaje równa czterem. Pełność danych wynosi 4/5 = 80%. Nie przypisujemy piątej osobie poprawy, pogorszenia ani braku zmiany. Opisujemy brak informacji i nie pomijamy zgłoszonych nowych dolegliwości tylko dlatego, że dane są niepełne. Pojawienie się nowych alarmowych objawów stanowi osobną sprawę, wymagającą właściwej pomocy.
+
+### Przećwiczenie zamknięcia rozmowy
+
+Uczestnik przygotowuje notatkę z trzema niezależnymi polami: zgłoszone odczucie, informacja o funkcjonowaniu i aktualny stan ustalenia dalszego kontaktu. Jeśli osoba chce zakończyć rozmowę, należy uszanować wybór. W modelu nie odnotowuje się, że uzyskano zgodę na kolejny zabieg, jeśli ustalono jedynie możliwość kontaktu. Nie przedstawia się danych wrażliwych szerszej grupie. Instruktor przyznaje po dwa punkty za porównywalność miary, poprawność obliczeń, prawdziwość zapisu, zachowanie granic roli oraz ochronę autonomii. Próg dydaktyczny nie potwierdza uprawnień do pracy z pacjentami.
+
+
+
+### Miniwarsztat: odpowiedzialność za przekazanie niepełnej notatki
+
+Fikcyjny formularz zawiera stwierdzenie „funkcja poprawiona”, lecz nie wymienia czynności ani źródła informacji. Uczestnik nie dopisuje brakujących danych; formułuje pytanie do osoby, która sporządziła formularz. W drugim dokumencie zapisano „po rozmowie zgłasza krótkotrwałe uczucie ulgi”, a następnie potwierdzono potrzebę konsultacji dotyczącej utrzymującego się ograniczenia codziennej aktywności. Nie kasuj drugiej informacji przez pierwszą. Przekazanie do właściwego zespołu ma uwzględniać obie, bez wnioskowania o przyczynie.
+
+Sprawdź, czy w każdym przykładzie możesz odróżnić datę uzyskania relacji od daty zredagowania notatki. Jeżeli w dokumentacji znajdą się dwa zdania o pozornie przeciwnej treści, nie wybieraj wygodniejszego dla prowadzącego; wskaż daty, okresy obserwacji i brakujące informacje. Taka praktyka umożliwia rzetelną ocenę organizacji dalszej opieki. W razie alarmowych objawów pomoc ma pierwszeństwo, a informacje przekazuje się w zakresie koniecznym.
+
 ## Sprawdzenie opanowania
 
 1. Jak odróżnisz zgłoszone ograniczenie od wyniku badania?
@@ -120,6 +169,8 @@ Kursant przedstawia na zakończenie trzy elementy: oczekiwanie osoby, rzeczywiś
 
 3. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN.
 4. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL.
+
+5. WHO. [Guideline for non-surgical management of chronic primary low back pain in adults in primary and community care settings](https://www.who.int/publications/i/item/9789240081789), 2023, EN; [część o masażu](https://iris.who.int/bitstream/handle/10665/374726/9789240081789-eng.pdf?sequence=1#page=100). Odczyt 26.12.2026, do niezależnego przeglądu klinicznego.
 
 Dostęp 26.12.2026. Publiczne odsyłacze, nie kopiowano materiałów. Niezależna recenzja i pilotaż otwarte. Zachowano duchowe wartości programu: prawda o dowodach, piękno szacunku dla osoby, sprawiedliwość w zapewnieniu równego standardu bezpieczeństwa.
 
