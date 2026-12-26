@@ -1,0 +1,71 @@
+::ENDO_13_10_01::Czas zakończenia F w pierwszym modelu {
+=9 żetonów#Dwie najdłuższe drogi mają długość 9
+~14 żetonów#To suma czasów pracy
+~8 żetonów#Karta F wymaga jeszcze jednego żetonu
+}
+
+::ENDO_13_10_02::Suma czasów pracy A do F {
+=14 żetonów#Sumujemy wszystkie czasy niezależnie od równoległości
+~9 żetonów#To rozpiętość kalendarza
+~8 żetonów#To nie obejmuje wszystkich kartek
+}
+
+::ENDO_13_10_03::Ile najdłuższych dróg od A do F {
+=dwie#A B D F oraz A B E F mają po 9
+~jedna#Obie mają tę samą długość
+~trzy#Droga przez C ma długość 8
+}
+
+::ENDO_13_10_04::Gdy tylko C trwa o żeton dłużej wynik bazowy {
+=pozostaje 9#C wykorzystuje jeden żeton zapasu
+~wynosi 10#C kończy się wtedy razem z B
+~wynosi 14#Suma nie jest czasem kalendarza
+}
+
+::ENDO_13_10_05::Najlepszy czas przy wspólnej roli Q bez przerwy {
+=12#Dwie kolejności kończą się przy 12
+~9#To wynik niezależnych ról
+~14#To gorszy wariant B D C
+}
+
+::ENDO_13_10_06::Najlepsza kolejność Q przy przerwie od 5 do 7 {
+=C B D#C mieści się w oknie od 2 do 5
+~B D C#B musi zaczekać do 7
+~B C D#Ten wariant kończy się później
+}
+
+::ENDO_13_10_07::Czekanie Q do chwili 7 oznacza że czas pracy B {
+=nadal wynosi 4#Czas aktywny nie jest oczekiwaniem
+~wynosi 7#Start nie jest długością
+~wynosi 9#Nie dodaje się dowolnie oczekiwania
+}
+
+::ENDO_13_10_08::Udział produktów L z przypisaną rolą {
+=4 na 5#L1 do L4 mają wskazanie
+~3 na 5#Tyle ma potwierdzone przejęcie
+~2 na 5#Tyle ma potwierdzone wykonanie
+}
+
+::ENDO_13_10_09::Adnotacja R o układzie L5 {
+=doprecyzowuje recenzję formy#Nie przydziela odpowiedzialności za całość
+~przypisuje właściciela R#Nie ma takiego zapisu
+~potwierdza wykonanie L5#Recenzja formy to inny zakres
+}
+
+::ENDO_13_10_10::Oba warunki J potwierdzono w {
+=2 na 8#J1 i J7 mają dwa M
+~4 na 8#Tyle ma format M
+~5 na 8#To górna granica możliwości
+}
+
+::ENDO_13_10_11::Górna granica możliwej koniunkcji J {
+=5 na 8#Trzy U mogą jeszcze pozwolić na komplet
+~8 na 8#Trzy egzemplarze mają N
+~2 na 8#To dolna granica
+}
+
+::ENDO_13_10_12::Nowe pole zrozumienie dla wszystkich J {
+=U#Nie ma informacji o zrozumieniu
+~M gdy format M#Format nie dowodzi zrozumienia
+~N dla wszystkich#Brak informacji to nie zaprzeczenie
+}
