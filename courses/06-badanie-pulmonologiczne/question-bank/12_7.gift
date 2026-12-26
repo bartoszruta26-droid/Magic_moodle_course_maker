@@ -1,0 +1,71 @@
+::PULM_12_07_01::Ile paczek A1 do A9 otrzymano {
+=Dziewięć#Każdy wiersz to paczka
+~Sześć#Sześć to unikatowe klucze
+~Pięć#Pięć to obiekty z paczką
+}
+
+::PULM_12_07_02::Ile różnych kluczy obiekt plus wersja po d9 {
+=Sześć#P1 ma dwa klucze a P2 do P5 po jednym
+~Dziewięć#Dziewięć to paczki
+~Trzy#Trzy to rozstrzygnięte opisy
+}
+
+::PULM_12_07_03::Ile rozstrzygniętych aktualnych opisów po d9 {
+=Trzy#P1 P2 P3
+~Pięć#Pięć ma jakąś paczkę
+~Sześć#Sześć to cały katalog
+}
+
+::PULM_12_07_04::Które wpisy są kopiami {
+=A4 i A6#Powtarzają identyczny opis
+~A7 i A8#To konflikt
+~A1 i A3#To różne wersje
+}
+
+::PULM_12_07_05::Co oznacza P4 v1 z dwiema treściami {
+=Konflikt#Ten sam klucz z różnymi treściami
+~Dwie nowe wersje#Numer jest ten sam
+~Automatyczne potwierdzenie Y#Nie rozstrzygamy kopią
+}
+
+::PULM_12_07_06::Stan Q1 po s3 {
+=v2 Y#Późna kopia v1 nie zastępuje v2
+~v1 X#To wcześniejszy opis
+~U#Łańcuch potwierdzony
+}
+
+::PULM_12_07_07::Ile obiektów Q ma rozstrzygnięty opis po s1 {
+=Trzy#Q1 Q2 Q3
+~Cztery#Q4 jeszcze U
+~Dwa#Trzy są potwierdzone
+}
+
+::PULM_12_07_08::Ile pól V w C przed korektą {
+=Osiem#Każda z czterech ról ma dwa V
+~Dwanaście#To wszystkie pola
+~Dwa#To pola O bez V
+}
+
+::PULM_12_07_09::Ile pełnych zestawów V w C przed korektą {
+=Zero#Żaden wiersz nie ma trzech V
+~Cztery#Każdy ma dwa a nie trzy
+~Osiem#Osiem to pola
+}
+
+::PULM_12_07_10::Po zmianie R1 C i R4 A ile pełnych zestawów V {
+=Dwa#R1 i R4
+~Cztery#R2 oraz R3 mają luki
+~Dziesięć#Dziesięć to pola V
+}
+
+::PULM_12_07_11::Co zmienia paczka A10 będąca kopią A7 {
+=Licznik paczek#Kopia nie usuwa konfliktu
+~Rozstrzygnięcie P4#Konflikt nadal istnieje
+~Licznik obiektów#Obiekt już widnieje w tabeli
+}
+
+::PULM_12_07_12::Ile obiektów rozstrzygnięto po d12 {
+=Pięć#P5 pozostaje U
+~Sześć#Sześć ma dowolną paczkę
+~Trzy#Trzy było po d9
+}
