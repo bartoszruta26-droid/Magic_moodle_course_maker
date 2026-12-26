@@ -1,0 +1,71 @@
+::NEURO_FORM_16_04_01_znak::U A wynosi 2, V A wynosi 5. Przy konwencji V minus U, d A to? {
+=3#Pięć minus dwa.
+~Minus 3#To przeciwna kolejność odejmowania.
+~7#To suma nie różnica.
+}
+
+::NEURO_FORM_16_04_02_konwencja::Co oznacza zmiana konwencji z V minus U na U minus V? {
+=Odwrócenie znaku d#Nie wymaga zmiany położeń.
+~Zmianę rzeczywistej sceny#To tylko przekształcenie opisu.
+~Podwojenie wszystkich wartości#Zmienia się znak, nie moduł.
+}
+
+::NEURO_FORM_16_04_03_para::U A wynosi 2, V B wynosi 7. Czy ich różnica określa d A? {
+=Nie, brak wspólnego identyfikatora#A i B są różnymi obiektami.
+~Tak, różnica wynosi 5#Rachunek nie rozwiązuje błędnego dopasowania.
+~Tak, różnica wynosi minus 5#Nadal pomylono obiekty.
+}
+
+::NEURO_FORM_16_04_04_przesuw::Wszystkie indeksy V wzrosły o 3. Co dzieje się z różnicą d B minus d A? {
+=Pozostaje taka sama#Wspólny składnik się skraca.
+~Rośnie o trzy#Oba d rosną, ale różnica się nie zmienia.
+~Spada o trzy#To również nie uwzględnia skrócenia.
+}
+
+::NEURO_FORM_16_04_05_odstep::W U odstęp B od A wynosi 4, w V 2. Ile wynosi d B minus d A? {
+=Minus 2#Dwa minus cztery.
+~2#To odwrotna konwencja.
+~6#Suma odstępów, nie różnica.
+}
+
+::NEURO_FORM_16_04_06_wieloznaczne::U ma dwa jednakowe K, V też dwa. Czy typ znaku rozstrzyga parę? {
+=Nie, możliwe są dwa parowania#Potrzeba dodatkowej informacji lub założenia.
+~Tak, wszystkie znaki to ten sam obiekt#Typ nie jest tożsamością.
+~Nie, żadnego parowania nie można zapisać#Możliwe rozwiązania da się sformułować.
+}
+
+::NEURO_FORM_16_04_07_suma::Dwa pełne parowania K dają sumę d równą 3. Co to dowodzi? {
+=Suma nie rozróżnia parowań#Obie korzystają z tych samych marginesów.
+~Że parowania są identyczne#Poszczególne d mogą być różne.
+~Że oba są niepoprawne#Sama suma nie stanowi takiego dowodu.
+}
+
+::NEURO_FORM_16_04_08_regula::Papierowy model narzuca zachowanie kolejności punktów. Co to jest? {
+=Dodatkowe jawne założenie o modelu#Może wykluczyć parowanie, lecz nie jest zawsze obowiązkowe.
+~Uniwersalna reguła każdej sceny realnej#Przedmioty mogą się przesłaniać.
+~Wynik badania wzroku#To tylko reguła kart.
+}
+
+::NEURO_FORM_16_04_09_zasloniecie::U ma znacznik, w V jest jawnie zasłonięty. Jaki d? {
+=Nieustalone#Nie znamy V.
+~Zero#Zero jest wartością znanej różnicy.
+~Zawsze ujemne#Brak widoczności nie ustala znaku.
+}
+
+::NEURO_FORM_16_04_10_czas::U rośnie o 3, V rośnie o 3. Co dzieje się z d? {
+=Nie zmienia się#Równe przesunięcia się skracają.
+~Rośnie o 6#To suma zmian.
+~Zawsze wynosi zero#Stała różnica może być różna od zera.
+}
+
+::NEURO_FORM_16_04_11_zmiana::U jest stałe, V rośnie o 2. Zmiana d to? {
+=2#Zmiana V minus zmiana U.
+~Minus 2#Odwrotny znak.
+~Zero#Różnica ulega zmianie.
+}
+
+::NEURO_FORM_16_04_12_brak::W t1 nieznane V, w t2 znane U i V. Co można wyznaczyć? {
+=d w t2, lecz nie zmianę d#Brak położenia V w t1.
+~Zawsze zmianę d równą zero#Nieznane d w t1 nie jest zerem.
+~Zawsze brak wszelkich wyników#Znane współrzędne w t2 pozwalają policzyć d tam.
+}
