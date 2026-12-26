@@ -1,0 +1,71 @@
+::ENDO_7_02_01::W1 E1 wszystkie trzy rodzaje w historii {
+=tak, ale nie w jednym koszyku#Trzy rodzaje mogą mieć różne koszyki
+~tak, na pewno w tX#K ma tY
+~nie ma rodzaju K#K znajduje się w tY
+}
+
+::ENDO_7_02_02::Kopie d1 w całym zbiorze E1 oznaczają {
+=jedno źródło#Kopie zachowują pochodzenie
+~trzy źródła#Licznik wpisów to nie licznik źródeł
+~dwa źródła#Nie udokumentowano nowego źródła G
+}
+
+::ENDO_7_02_03::Liczba udokumentowanych kompletów tX w W1 {
+=0 na 2#E1 nie ma K w tX a E2 ma U
+~1 na 2#To licznik kompletów historycznych
+~2 na 2#Tak jest dopiero w W2
+}
+
+::ENDO_7_02_04::Korekta d2 v2 oznacza {
+=nową wersję z korektą koszyka#Nie jest nowym zdarzeniem
+~kolejny niezależny pomiar#Wiersz ma to samo źródło
+~usunięcie historii W1#Wcześniejsza migawka zostaje
+}
+
+::ENDO_7_02_05::Wiersz d7 dla E2 {
+=odrębny dokument dostępny od W2#Nie zmienia treści d5
+~korektę d5 w W1#Wiersz jest dostępny dopiero w W2
+~dowód że K miał N w W1#W1 miał U
+}
+
+::ENDO_7_02_06::Liczba kompletów w całej tabeli F {
+=2 na 8#F1 i F8 mają trzy M
+~2 na 5#Mianownik podgrupy jest inny
+~5 na 8#To górna granica możliwości
+}
+
+::ENDO_7_02_07::Liczba kompletów wśród F o znanych trzech statusach {
+=2 na 5#Pięć wierszy nie ma U
+~2 na 8#To udział wszystkich
+~3 na 5#Tylko dwa mają komplet
+}
+
+::ENDO_7_02_08::Pierwotna górna granica możliwych kompletów F {
+=5 na 8#Trzy N wyłączają możliwość
+~8 na 8#Nie wolno zmieniać znanego N
+~2 na 8#To dolna granica
+}
+
+::ENDO_7_02_09::Alternatywa F5 z G oznaczonym M zmienia {
+=liczbę U ale nie granice#F5 pozostaje możliwy
+~górną granicę na 4 na 8#Nie pojawiło się N
+~liczbę potwierdzonych kompletów na 3#K i A nadal U
+}
+
+::ENDO_7_02_10::Alternatywa F5 z K oznaczonym N zmienia {
+=górną granicę na 4 na 8#F5 nie może być kompletem
+~dolną granicę na 3 na 8#Nie pojawił się komplet
+~obie granice na 2 na 8#F2 i F3 pozostają możliwe
+}
+
+::ENDO_7_02_11::Protokół H1 po piśmie Z {
+=potwierdza niezależność k9 ale A pozostaje tY#Doprecyzowano pochodzenie a nie koszyk
+~potwierdza komplet tX#A ma tY
+~usuwa A z historii#A pozostaje dostępne
+}
+
+::ENDO_7_02_12::Status M w tym zadaniu oznacza {
+=dostępność określonej kartki#Nie jest wartością biologiczną
+~prawidłowy wynik badania#Model nie zawiera wyników
+~potwierdzenie rozpoznania#Zadanie nie diagnozuje
+}
