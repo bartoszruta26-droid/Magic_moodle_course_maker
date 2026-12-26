@@ -71,6 +71,21 @@ Na koniec przygotuj dwuzdaniowy przypis do wybranego fragmentu: pierwsze zdanie 
 
 Sprawdź, czy link do oficjalnej publikacji oraz alternatywa tekstowa są widoczne na urządzeniu mobilnym i dostępne bez obowiązkowego uruchomienia zewnętrznego odtwarzacza. W przyszłym pilotażu należy zapisać osobno działanie połączenia, dostępność napisów, możliwość sterowania klawiaturą i zgodność zadanych pytań z materiałem. Jeżeli któryś element nie został przetestowany, status pozostaje „nie sprawdzono”. Uczestnik kursu nie uzyskuje gorszej oceny tylko dlatego, że skorzystał z transkrypcji. Obie drogi kończą się tą samą analizą źródła i rozróżnieniem metod uzasadniania. 
 
+## 3.4. Brakująca część wywiadu i granice rekonstrukcji
+
+Opis Berkeley Lab wskazuje, że początkowego pytania nie zarejestrowano, a przypuszczalny kontekst związany jest z wprowadzeniem dziennikarza. Nie możemy więc traktować zdania odtworzonego przez redaktora jako zachowanego cytatu. Wywiad może być cenny nawet wtedy, gdy część kontekstu pozostaje nieznana. Uczymy się rozróżniać cztery warstwy: świadectwo archiwalne, transkrypcję, tłumaczenie oraz komentarz późniejszego badacza.
+
+| Fikcyjna karta redakcyjna | Korekta |
+|---|---|
+| A: „Oto pierwsze pytanie dziennikarza”, ale nie ma jego zapisu | Oznaczyć brak w nagraniu i wskazać, że propozycja jest rekonstrukcją. |
+| B: przypisano pierwszą odpowiedź do konkretnego wymyślonego pytania | Opisać zachowaną odpowiedź, nie przypisywać niepotwierdzonego kontekstu. |
+| C: z użycia terminu w przekładzie wyprowadzono intencję mówcy | Porównać tekst francuski z tłumaczeniem i wskazać różnicę interpretacyjną. |
+| D: komentarz z 2023 r. oznaczono jako wypowiedź z 1964 r. | Wpisać osobno autorstwo i datę każdej warstwy. |
+
+Przygotuj jednozdaniowy podpis pod planszę o początkowym fragmencie wywiadu. Powinien odróżniać to, co wiadomo, od tego, czego nie zachowano. Nie wolno dopowiadać słów dziennikarza ani tworzyć udawanego nagrania archiwalnego. Odtworzenie faktów historycznych ma inne kryteria niż konstruowanie modelu fizycznego; brak dokumentu nie świadczy automatycznie o braku zdarzenia. Wniosek powinien wskazywać źródło swojej pewności, nie tylko ciekawą historię.
+
+[H5P: cztery warstwy źródła](../h5p-01/mapa_swiadectwa.h5p) łączy klikalną infografikę, cztery etapy i trzy pytania decyzyjne z wyjaśnieniami. Alternatywa tekstowa: nagranie jako świadectwo, transkrypcja jako zapis, tłumaczenie jako przekład, komentarz jako interpretacja. Autorska animacja przedstawia te warstwy, nie rekonstruuje brakującego nagrania ani nie używa chronionego materiału audiowizualnego. Nie wymaga oglądania filmu do rozwiązania. Odrębny test Moodle pozostaje do wykonania; dotychczasowy pakiet Question Set nie jest zastępowany.
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
