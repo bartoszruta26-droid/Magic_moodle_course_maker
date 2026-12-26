@@ -1015,6 +1015,23 @@ Błędy: brak potwierdzenia neuropatii i jej lokalizacji, brak identyfikacji czy
 
 ---
 
+### 25.A. Pracownia dokumentacyjna: nieznany wywiad rodzinny i zbieżność środowiskowa
+
+[CDC, About Family Health History](https://www.cdc.gov/family-health-history/about/) [25] przypomina, że rodzina może dzielić czynniki genetyczne, środowiskowe oraz zachowania. [MedlinePlus Genetics](https://medlineplus.gov/genetics/understanding/inheritance/runsinfamily/) [26] rozróżnia występowanie rodzinne od udowodnionego dziedziczenia określonej choroby. W tych kartach wszystkie osoby i relacje są fikcyjne. Nie zbieramy wywiadów rodzinnych uczestników ani nie obliczamy ryzyka genetycznego.
+
+| Karta | Modelowy zapis | Korekta |
+|---|---|---|
+| WR1 | Osoba nie ma dostępu do danych o krewnych; zapisano „wywiad ujemny”. | Oznacz informacje jako nieustalone, nie jako ujemne. |
+| WR2 | Krewny według relacji miał trudności z chodem, rozpoznanie nieznane. | Zapisz opis relacji i źródło, bez nazwy choroby. |
+| WR3 | Podano wiek rozpoznania, nie wiek początku objawów. | Rozdziel oba pola. |
+| WR4 | Dwoje krewnych ma podobne objawy i wspólną ekspozycję w modelu. | Uwzględnij oba konteksty, nie rozstrzygaj przyczyny. |
+| WR5 | Późniejszy dokument różni się od wcześniejszej relacji. | Zachowaj źródła i zakres korekty. |
+| WR6 | Uczestnik chce kontaktować się z rzeczywistym krewnym bez podstawy. | Ćwiczenie nie wymaga kontaktu ani pozyskiwania danych osób. |
+
+Ułóż dwie kolumny zapisu: informacja potwierdzona i informacja relacjonowana, nieustalona lub wymagająca specjalistycznego wyjaśnienia. Przedstaw wnioski ograniczone do danych, nie przypisuj braku informacji winie osoby. W realnej sytuacji alarmowej priorytetem jest właściwa pilna pomoc, nie kompletność rodowodu.
+
+[H5P: cztery stany informacji rodzinnej](h5p/02_10_cztery_stany_wywiadu_rodzinnego.h5p) — klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only wymaga bibliotek z manifestu; recenzja kliniczna, import i działanie w Moodle pozostają otwarte.
+
 ## 26. Scenariusze OSCE
 
 ### Stacja 1 – wywiad rodzinny w podejrzeniu neuropatii dziedzicznej
@@ -1205,6 +1222,9 @@ Rzetelny wywiad pozwala spojrzeć na objawy jako na część historii człowieka
 22. World Health Organization. **Alcohol.** https://www.who.int/news-room/fact-sheets/detail/alcohol
 23. World Health Organization. **Tobacco.** https://www.who.int/news-room/fact-sheets/detail/tobacco
 24. World Health Organization. **Healthy diet.** https://www.who.int/news-room/fact-sheets/detail/healthy-diet
+
+25. CDC. [About Family Health History](https://www.cdc.gov/family-health-history/about/), EN, dostęp 26.12.2026.
+26. MedlinePlus Genetics. [What does it mean if a disorder seems to run in my family?](https://medlineplus.gov/genetics/understanding/inheritance/runsinfamily/), EN, dostęp 26.12.2026.
 
 ### Materiały edukacyjne
 
