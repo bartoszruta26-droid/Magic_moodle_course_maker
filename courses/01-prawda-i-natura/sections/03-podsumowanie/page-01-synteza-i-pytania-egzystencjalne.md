@@ -110,3 +110,94 @@ Ocena warsztatu (20 pkt): analiza faktów 4; rozumowanie moralne 4; uwzględnien
 
 
 **Ćwiczenie H5P:** [Praktyczna synteza – 10 pytań z komentarzem](h5p-01/instructions.md). Pakiet przygotowany do testu importu.
+
+
+## 8. 🧭 Pracownia syntezy: wynik, zakres kontroli i ocena odpowiedzialności
+
+### 8.1. Co dokładnie oceniamy?
+
+Zasady prawdy, dobra i godności można połączyć, rozważając przypadki dwóch osób, które podejmują podobne decyzje, lecz otrzymują różne rezultaty. Czy rezultat jest pełnym dowodem tego, że jedna zachowała się bardziej odpowiedzialnie? Czy brak oczekiwanego efektu zawsze jest winą? Czy osoba nieodpowiedzialna przestaje nią być w przypadku, w którym udało się uniknąć szkody? Są to pytania o relację między działaniem, jego rzeczywistymi następstwami i zakresem kontroli. Współczesna filozofia podejmowała podobny problem pod nazwą *moral luck*, m.in. w refleksji Bernarda Williamsa i Thomasa Nagela. Nie rozstrzygamy całej debaty jednym ćwiczeniem. Uczymy się przedstawiać jej założenia oraz uczciwie oddzielać różne rodzaje oceny.
+
+Arystoteles w III księdze *Etyki nikomachejskiej* rozpatruje dobrowolność działania, wiedzę o jego szczegółowych okolicznościach i przypadki niewiedzy, w tym znaczenie odpowiedzialności za jej powstanie. To historyczne źródło rozważań o działającym podmiocie. Katechizm Kościoła Katolickiego w nr 1734–1737 omawia odpowiedzialność w związku z dobrowolnością, wiedzą i możliwością przypisania następstw, natomiast nr 1750–1756 odróżnia przedmiot czynu, intencję i okoliczności, obejmujące skutki. W nauczaniu katolickim dobra intencja sama nie usprawiedliwia niewłaściwego środka. Nie należy też rozstrzygać moralnej jakości czynu wyłącznie na podstawie skutku albo deklarowanego zamiaru. Źródła te nie są tożsame ze współczesnymi teoriami moralnego trafu, a poniższy schemat jest autorskim zastosowaniem dydaktycznym.
+
+W praktyce rozróżnimy trzy momenty: warunki dostępne przed wyborem, rzeczywiste zdarzenia po dokonaniu wyboru i możliwe działania naprawcze. Żaden z tych momentów nie znosi znaczenia dwóch pozostałych. Ocena wcześniejszej decyzji wymaga odtworzenia tego, co można było wiedzieć wcześniej, bez automatycznego podstawiania wiedzy późniejszej. Ocena rzeczywistego następstwa wymaga identyfikacji faktów, nie tylko zamiarów. Działania naprawcze powinny zaś odpowiadać rzeczywistym potrzebom, niezależnie od tego, czy wcześniej nastąpił błąd moralny. W tym kursie nie ustalamy odpowiedzialności prawnej lub karnej, nie wymierzamy sankcji i nie osądzamy całej osoby.
+
+### 8.2. 🧪 Przykład rozwiązany: cztery fikcyjne redakcje
+
+Cztery zespoły przygotowują neutralne foldery na dzień otwarty biblioteki. Przed wysłaniem istnieje prosta zasada organizacyjna: porównać adres sali z kartą źródłową, a jeśli informacja się zmieni, odnotować korektę. W modelu każdy zespół może w pełni wykonać kontrolę i posiada dostęp do karty. Nie publikujemy prawdziwych danych osobowych. Wszystkie osoby, adresy i dokumenty są fikcyjne.
+
+| Karta zespołu | Kontrola przed publikacją | Późniejsze zdarzenie | Skutek stwierdzony |
+|---|---|---|---|
+| A | Porównano z aktualną kartą | Po publikacji zmieniono salę bez powiadomienia redakcji | Folder wskazuje dawną salę |
+| B | Porównano z aktualną kartą | Sala nie uległa zmianie | Folder wskazuje aktualną salę |
+| C | Świadomie pominięto dostępną kontrolę | W starszym szkicu adres był już błędny | Folder wskazuje nieaktualną salę |
+| D | Świadomie pominięto dostępną kontrolę | Starszy szkic przypadkowo był zgodny z aktualną kartą | Folder wskazuje aktualną salę |
+
+Zespół A rzetelnie porównał treść przed publikacją. Informacja stała się nieaktualna później, z przyczyny, której nie opisano jako znanej zespołowi. Nie ma podstaw do twierdzenia, że wcześniej świadomie zlekceważył kontrolę. Po uzyskaniu informacji o zmianie trzeba jednak uwzględnić rzeczywisty skutek: folder może wprowadzić uczestników w błąd. W modelu uzgodnionym przez prowadzącego należy przygotować czytelne sprostowanie organizacyjne. Nie ma sprzeczności między rzetelnym wcześniejszym działaniem i potrzebą późniejszej korekty.
+
+B wykonał tę samą kontrolę co A i uzyskał aktualną treść. Nie oznacza to automatycznie, że zasługuje na większy szacunek jako człowiek. Różnica skutków wynika z późniejszego zdarzenia. W świetle podanych faktów obie redakcje podobnie wykonały swój wcześniejszy obowiązek organizacyjny. Nie ma konieczności sprostowania B na tym etapie, lecz warto zachować możliwość lokalnego sprawdzania aktualności. To ocena działania i skutku, nie ranking osób.
+
+C pominął dostępną kontrolę i spowodował błędny komunikat. Trzeba odróżnić dwa problemy: uchybienie uzgodnionej czynności oraz rzeczywistą niezgodność folderu. Sprostowanie może pomóc odbiorcom, ale nie zmieni faktu wcześniejszego pominięcia. Można je odnotować i omówić bez przypisywania redaktorom motywów niewskazanych w opisie. Zaproponowany środek naprawczy dotyczy procesu i treści, nie publicznego zawstydzania.
+
+D również świadomie pominął dostępną kontrolę. To, że stary szkic przypadkiem odpowiadał aktualnej karcie, nie stanowi dowodu dochowania uzgodnionej staranności. Nie zachodzi natomiast taki sam skutek jak w C. Nie potrzebujemy sprostowania rzeczywiście poprawnego adresu. Mamy jednak podstawę do rozmowy o tym, jak zapewnić kontrolę przy następnej publikacji. Nie udajemy, że obydwa zespoły stworzyły ten sam problem dla odbiorców.
+
+[Autorska infografika statyczna SVG — cztery sytuacje](odpowiedzialnosc-wybor-i-wynik.svg) zestawia staranność i skutek w dwóch osiach. Tekstową alternatywą jest powyższa tabela wraz z opisem A–D. Kolory nie ustanawiają oceny osoby, oznaczenia w każdej komórce są tekstowe.
+
+### 8.3. Nowa informacja i korekta oceny
+
+Załóż teraz, że przekazano autoryzowany w ramach fikcyjnego scenariusza zapis: zespół A otrzymał informację o nowej sali przed publikacją, ale nie odnotował jej i wysłał dawną wersję. Co zmienia ten fakt? Nie tylko wynik folderu, który był już znany, lecz ocenę dostępnej wcześniej wiedzy i wykonanej kontroli. Wcześniejszy wniosek o braku podstaw do stwierdzenia pominięcia może wymagać korekty. Należy ją powiązać z nową informacją, nie przepisywać bez śladu wcześniejszej analizy.
+
+Przyjmijmy z kolei, że tylko część członków A otrzymała wiadomość, a osoba przygotowująca tekst jej nie widziała. W tym wariancie dochodzi inna kwestia: rozdzielenie informacji dostępnej organizacji od informacji dostępnej konkretnemu człowiekowi. Nie przesądzamy, kto miał obowiązek przekazania wiadomości; potrzebne są dodatkowe dane. Ocena odpowiedzialności nie może opierać się jedynie na tym, że wszyscy występują pod nazwą jednego zespołu. Również takie zastrzeżenie stanowi część szacunku dla prawdy i godności.
+
+```mermaid
+flowchart TD
+ A["Opisz decyzję i jej moment"] --> B["Sprawdź dostępną wiedzę i możliwość kontroli"]
+ B --> C["Ustal wybrany środek i jego rzeczywisty zakres"]
+ C --> D["Oddzielnie opisz późniejszy skutek"]
+ D --> E{"Czy potrzebna jest korekta lub pomoc?"}
+ E -->|Tak| F["Zaproponuj proporcjonalny krok naprawczy"]
+ E -->|Nie| G["Zachowaj uzasadnienie i otwartość na nowe dane"]
+ F --> H["Nie oceniaj godności człowieka na podstawie wyniku"]
+ G --> H
+```
+
+**Tekst alternatywny i podpis:** autorski diagram. Najpierw odtwórz moment decyzji i dostępną wtedy wiedzę, sprawdź środek działania; następnie ustal późniejszy skutek i ewentualny krok naprawczy. Nie zamieniaj oceny działania w ocenę godności osoby.
+
+### 8.4. 📝 Praca samodzielna
+
+A. Fikcyjna redaktorka sprawdziła tytuł książki i wydała poprawną wersję folderu, ale inna osoba później podmieniła plik bez jej wiedzy. Rozdziel wcześniejszą czynność, późniejszą niezgodność i brak danych o przyczynie zmiany. Zapisz propozycję neutralnego sprostowania bez oskarżania.
+
+B. Fikcyjny recenzent świadomie pominął uzgodnione sprawdzenie bibliografii. Wszystkie odniesienia przypadkowo są jednak poprawne. Co można powiedzieć o wykonanej kontroli i o skutku? Czy istnieje potrzeba poprawy praktyki organizacyjnej mimo braku błędnej treści?
+
+C. Dwaj członkowie zespołu działali na podstawie różnych wersji dokumentu, ale obie wersje wyglądały identycznie i nie podano daty. Nie wiadomo, czy mogli uzyskać nowszy zapis. Wymień pytania, które pozwolą uczciwie ocenić dostępność wiedzy. Nie klasyfikuj pracowników jako winnych.
+
+D. Prowadzący przeczytał fikcyjny komentarz: „Osoba, która nie osiągnęła celu, ma mniejszą wartość niż osoba, której się powiodło”. Popraw to zdanie, korzystając z wcześniejszych lekcji o godności i niniejszego rozróżnienia skutku oraz dobrowolnego działania.
+
+**Klucz:** A: kontrola była wykonana, późniejszy plik nie odpowiada wcześniejszej pracy, brak danych o motywie podmiany; sprostowanie dotyczy treści i aktualnej wersji. B: pominięto uzgodnioną kontrolę mimo prawdziwych odniesień, więc można poprawić proces bez niepotrzebnego sprostowania prawdziwego tekstu. C: sprawdź dostępność aktualnej karty, moment przekazania, uzgodniony zakres kontroli i możliwość rozpoznania wersji; ocena pozostaje ograniczona. D: wynik może wpływać na sytuację, ale nie decyduje o godności; oceniaj konkretne działania i następstwa, nie wartość człowieka.
+
+Rubryka: 12 pkt, po 3 pkt za zadanie (fakty, rozróżnienie odpowiedzialności i skutku, ograniczenie lub propozycja odpowiedzi). Cel 10/12 służy wyłącznie samokontroli. Nie zmieniono formalnego oceniania.
+
+### 8.5. 🎨 Interaktywna infografika H5P — storyboard nieoperacyjny
+
+Istniejący pakiet sekcji 03 zawiera QuestionSet 1.21 i MultiChoice 1.16, ale odczytany manifest nie zawiera biblioteki H5P.Image; pole media w lokalnym pytaniu nie zawiera obrazu ani przykładu animacji. Nie potwierdzono zgodnego formatu dla interaktywnej grafiki i progresywnego odsłaniania. Dlatego nie przedstawiamy zwykłego quizu jako animacji ani nie dodajemy niezweryfikowanej biblioteki. Zamiast tego powstała rzeczywista statyczna infografika oraz następująca **kompletna specyfikacja** przyszłego Course Presentation / interaktywnego obrazu, jeśli format zostanie zweryfikowany.
+
+| Ekran / akcja | Progresywne ujawnienie | Feedback dostępny tekstowo |
+|---|---|---|
+| 1. Użytkownik wybiera „warunki przed publikacją” | Odsłonięcie osi kontroli przed wyborem, bez skutków | „Najpierw odtwórz dostępną wiedzę”; przy wyborze skutku: „Skutek pojawi się później”. |
+| 2. Użytkownik wybiera porównanie A/B | Kolejno odsłaniają się dwie komórki z wykonaną kontrolą i odmiennym skutkiem | „Podobny wybór, odmienny skutek”; błędne utożsamienie: „Sprawdź dwa oddzielne wiersze”. |
+| 3. Użytkownik wybiera porównanie C/D | Odsłaniają się dwie komórki z pominiętą kontrolą, błędem lub poprawną treścią | „Poprawny wynik nie dowodzi wykonania kontroli”. |
+| 4. Użytkownik dopasowuje korektę do wyniku A/C | Podświetlenie komórek z błędnym adresem i etykieta „sprostowanie” | „Naprawiamy faktyczne następstwo; nie jest to ocena wartości osób”. |
+| 5. Użytkownik ujawnia późniejszą kartę A | Pojawia się dodatkowa ramka „nowa wiedza o chwili decyzji” | „Zaktualizuj wcześniejszy wniosek, podaj nową rację”; pytanie końcowe: czy godność zależy od wyniku? Nie. |
+
+Pięć akcji głównych i jedno pytanie końcowe, razem sześć interakcji. Pięć punktów maksymalnie, ostatni ekran łączy odsłonięcie z pytaniem; orientacyjny wynik samokontroli 4/5. Użytkownik sam kontroluje kolejne odsłonięcia, bez automatycznego ruchu, dźwięku, migotania, presji czasu. Plan wizualny: duże podpisy, kontrastowe tło, etykiety niezależne od koloru, możliwość Wstecz/Dalej/Reset i bezruchowy widok całości. Przed ewentualnym wdrożeniem sprawdzić format, manifest, klawiaturę, czytnik, tryb ograniczonego ruchu, zawijanie treści na telefonie, dostęp do odkrytych informacji i powiązanie komentarzy. Papierowa alternatywa: przejrzeć po kolei pięć wierszy storyboardu, zakrywając feedback, odczytując odpowiednie komórki opisanej tabeli; zaznaczyć odpowiedź końcową i samodzielnie porównać. Nie wykonano animacji, importu ani uruchomienia H5P.
+
+### 8.6. 🌍 Źródła i materiały uzupełniające
+
+- [Arystoteles, Etyka nikomachejska, księga III](https://classics.mit.edu/Aristotle/nicomachaen.3.iii.html), przekład EN, źródło historyczne o dobrowolności.
+- [KKK 1734–1737](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.index.html) i [1750–1754](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.index.html), oficjalna nauka katolicka, EN.
+- [The Problem of Moral Luck](https://www.wi-phi.com/videos/the-problem-of-moral-luck/), Victor Kumar, Wireless Philosophy, EN, około 2015 według indeksu, akademickie omówienie problemu. [Khan Academy](https://www.khanacademy.org/partner-content/wi-phi/wiphi-value-theory/wiphi-ethics/v/the-problem-of-moral-luck) udostępnia to samo wideo i tekst, nie jest niezależnym źródłem.
+- [Moral Luck: Crash Course Philosophy #39](https://www.youtube.com/watch?v=DpDSPVv8lUE), Crash Course, około 2016, EN, popularnonaukowe przedstawienie problemu. Analizuj strukturę, nie odtwarzaj opisanych zdarzeń.
+- [Moral Luck, Neil Sinhababu, TEDxNTU](https://www.youtube.com/watch?v=RQ7j7TD8PWc), 2013, EN, Singapur, wykład filozofa według opisu. Materiał do krytycznego porównania, nie norma prawna.
+- [Moral Luck](https://philosophytalk.org/shows/moral-luck/), Philosophy Talk, około 2016, EN, audycja filozoficzna z opisem różnych stanowisk. Nie przenosimy omawianych tam realnych historii do ćwiczenia.
+
+Publiczne adresy i metadane zweryfikowano 26.12.2026. Nie odtworzono treści, nie sprawdzono napisów, języka mówionego ani licencji do kopiowania. Nie dołączamy cudzych grafik, filmów, dźwięku i muzyki. Diagram oraz infografika są autorskie; nie potwierdzono renderu w Moodle. Brak trafnego zweryfikowanego materiału PL/CZ/SK/RU/ZH dla tej konkretnej debaty nie został zastąpiony fikcją.
