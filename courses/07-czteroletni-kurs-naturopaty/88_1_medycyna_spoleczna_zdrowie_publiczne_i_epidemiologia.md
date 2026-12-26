@@ -32,6 +32,116 @@ Na początku roku było 1000 mieszkańców, w tym 100 osób z chorobą X. W cią
 
 Nie wnioskuj o chorobowości końcowej bez wiedzy o zgonach, wyzdrowieniach, migracji i innych zmianach. Wykorzystanie danych z wielu rejestrów wymaga deduplikacji osób i jawnej definicji zdarzenia.
 
+
+
+### 2.2. 📊 Pracownia niepewności oszacowania: odsetek, liczebność i przedział
+
+**Cel:** rozszerzyć krótką pracownię A 2.1 o odrębną kompetencję, jaką jest czytanie precyzji odsetków w modelu próby losowej. Nie powtarzamy porównań nierówności i standardyzacji (§3), kontroli rejestrów (§6.1–6.3), różnicy zmian (§6.4) ani ćwiczeń części wspólnej. Uczestnik odróżni obserwowany odsetek od niepewności oszacowania, obliczy przedział Wilsona dla skrajnego i nieskrajnego odsetka, rozpozna warunki zastosowania i ograniczenia interpretacji. Wszystkie liczby odnoszą się wyłącznie do fikcyjnych papierowych kart programów bibliotecznych. Nie są danymi medycznymi, żadnym wskaźnikiem ryzyka choroby, zaleceniem klinicznym lub podstawą decyzji o realnym programie. Nie zbieramy danych od ludzi.
+
+#### 1. Teoria: co jest znane, co oszacowane?
+
+Jeżeli w spisie 20 wymyślonych kart osiem spełnia określony warunek, obserwowany odsetek wynosi 8/20 = 0,4, czyli 40%. Jest to fakt o tej kolekcji, pod warunkiem właściwego zliczenia i niezmienionej definicji warunku. Jeżeli te 20 kart jest losową próbką z większej populacji i interesuje nas udział cechy w całej populacji, 0,4 staje się także estymatą punktową nieznanego parametru p. W wielu hipotetycznych powtórzeniach losowania można by otrzymać inne wartości. Model statystyczny pomaga uczciwie opisać część tej niepewności. Nie usuwa jednak błędów klasyfikacji, selekcji lub niejasności tego, co uznano za spełnienie warunku.
+
+CDC w podręczniku epidemiologii odróżnia miarę punktową od przedziałowej i wskazuje, że szerokość przedziału informuje o precyzji oszacowania przy danej metodzie. W tutorialu NCHS dotyczącym rzetelności oszacowań opisano również znaczenie schematu próby, efektywnej liczebności i ograniczenia prostych przedziałów dla proporcji. W naszej pracowni nie wdrażamy zasad publikowania rzeczywistych danych NCHS. Przyjmujemy uproszczony matematyczny model niezależnych prób Bernoullego z tym samym parametrem p. Taki model ma dwa rozłączne wyniki: karta spełnia warunek albo nie. Nie jest wystarczający dla każdej rzeczywistej ankiety, zwłaszcza gdy mamy grupowanie obserwacji, złożone wagi albo zależność wyników.
+
+W modelu klasycznym parametr p jest stały, choć nieznany. Przedział obliczony na podstawie próby zmienia się przy kolejnych losowaniach. Nominalny 95-procentowy przedział ufności ma na celu długookresowe pokrywanie prawdziwego parametru w około 95% powtórzeń procedury, gdy spełniono przyjęte założenia. Konkretna metoda może mieć rzeczywiste pokrycie inne od wartości nominalnej, szczególnie przy małej próbie. Nie interpretujemy klasycznego przedziału po uzyskaniu danych jako 95-procentowego prawdopodobieństwa, że stały parametr znajduje się w jednym obliczonym zakresie. Takie zdanie miesza inne porządki probabilistyczne. Nie jest to także przedział zawierający wyniki 95% kart.
+
+NIST przedstawia przedziały Wilsona i inne metody estymacji proporcji. Korzystamy z zaokrąglonej wartości z = 1,96 dla nominalnego poziomu 95%. Dla x kart z cechą wśród n kart, p̂ = x/n:
+
+- a = 1 + z²/n;
+- c = (p̂ + z²/(2n))/a;
+- h = z × √(p̂(1 − p̂)/n + z²/(4n²))/a;
+- dolny kraniec L = c − h, górny U = c + h.
+
+Wyniki są ułamkami od zera do jednego; do prezentacji procentowej mnożymy je przez 100. Zaokrąglamy dopiero końcowe wyniki. Środek c nie musi być identyczny z p̂, dlatego nie zakładamy symetrii przedziału wokół obserwowanego odsetka. W tych ćwiczeniach wykorzystujemy metodę Wilsona nie dlatego, że jest uniwersalną receptą dla badań populacyjnych, lecz dlatego, że model papierowych prób jest jawnie określony. Nie podajemy klinicznych progów decyzyjnych. Liczba 95% jest własnością konwencji statystycznej, nie medycznym kryterium.
+
+| Wielkość | Pytanie | Nie wynika z niej |
+|---|---|---|
+| x/n | Jaki udział odnotowano w kolekcji? | Że populacja ma identyczny udział. |
+| n | Ile niezależnych jednostek wykorzystano w modelu? | Że próba jest reprezentatywna. |
+| L–U | Jaką precyzję ma oszacowanie przy przyjętej metodzie? | Że usunięto systematyczne błędy. |
+| Kontekst | Czego dotyczy definicja i dobór jednostek? | Przyczynowość, jeżeli opis badania jej nie uzasadnia. |
+
+```mermaid
+flowchart LR
+ A["📊 Licznik i mianownik"] --> B["Estymata punktowa"]
+ A --> C["Projekt próby i jednostka"]
+ C --> D{"Czy model niepewności jest uzasadniony?"}
+ D -- "Tak" --> E["Przedział i metoda"]
+ D -- "Nie" --> F["Opis obserwacji i ograniczeń"]
+ B --> G["Wniosek z granicami"]
+ E --> G
+ F --> G
+```
+
+**Tekst alternatywny:** sprawdź licznik, mianownik oraz projekt próby. Oblicz odsetek opisowy. Jeżeli model niepewności ma określone uzasadnienie, wyznacz przedział z podaniem metody. Jeśli nie, pozostań przy opisie obserwacji i ograniczeń. W obu przypadkach końcowy wniosek musi zachować zakres danych i nie może przypisywać samej precyzji znaczenia przyczynowego.
+
+#### 2. Praktyka — cztery rozwiązane stanowiska
+
+**Stanowisko I. Identyczny odsetek i różna liczebność.** W dwóch niezależnych, w pełni fikcyjnych próbach kartek A i B badamy, czy karta zawiera uzgodnioną etykietę. W modelu próby A jest 20 kart, z których osiem ma etykietę. W B jest 200 kart, z których 80 ma etykietę. Zakładamy na potrzeby rachunku prosty niezależny dobór z odpowiednich populacji modelowych. Najpierw porównaj odsetki, następnie przedziały Wilsona i ich szerokość. Wskaż, czy równość odsetków oznacza również równość precyzji.
+
+| Próba | x | n | p̂ | Przedział nominalny 95%, Wilson |
+|---|---:|---:|---:|---|
+| A | 8 | 20 | 40% | 21,88–61,34% |
+| B | 80 | 200 | 40% | 33,46–46,92% |
+
+**Rozwiązanie krok po kroku.** Dla A p̂ = 8/20 = 0,4. Podstawiamy z² ≈ 3,8416, a = 1,19208. Środek c wynosi około 0,4161, półszerokość h ≈ 0,1973. Dolny kraniec 0,2188, górny 0,6134. Dla B p̂ również wynosi 0,4, lecz a ≈ 1,019208, c ≈ 0,4019, h ≈ 0,06728. Krańce wynoszą około 0,3346 i 0,4692. Szerokość A to 39,46 punktu procentowego, B około 13,46 punktu procentowego. Nie odejmujemy krańców w procentach względnych; różnica dwóch wartości procentowych jest wyrażana w punktach procentowych.
+
+Wniosek brzmi: obie próby mają identyczny udział obserwowany, ale w założonym modelu większa próba zapewnia węższy przedział. Nie potwierdza to idealnej reprezentatywności B. Gdyby B została zebrana z jednego zamkniętego podzbioru, model mógłby nie opisywać populacji, którą chcemy poznać. W raporcie kameralnego projektu liczbowy wynik można zatem opisać jako odsetek i precyzję w wyznaczonym modelu. Niedopuszczalne byłoby ogłoszenie, że A i B mają na pewno identyczny parametr populacyjny, albo że wynik B jest koniecznie bardziej prawdziwy. Równe estymaty nie są dowodem dokładnej równości nieznanych parametrów.
+
+**Stanowisko II. Zero obserwacji, nie zero możliwości.** Próba C ma 20 kart. Żadna nie spełnia abstrakcyjnego warunku E. Nie dotyczy to choroby, działania niepożądanego ani bezpieczeństwa preparatu. Fikcyjna instrukcja redaktora brzmi: „Skoro nie było kart E, to parametr prawdziwy wynosi dokładnie zero; nie potrzeba żadnego przedziału”. Oceniający ma sprawdzić, czy chodzi o opis tej kolekcji, czy wnioskowanie o większej populacji.
+
+**Rozwiązanie.** Odsetek obserwowany wynosi 0/20 = 0%. To poprawna informacja o zliczonej próbie. Jeżeli jednak opracowujemy estymację modelowego parametru p, przedział Wilsona dla x = 0 i n = 20 wynosi w przybliżeniu od 0 do 16,11%. W rachunku c = z²/(2n)/(1+z²/n) ≈ 0,08057. Półszerokość h przy p̂ = 0 także wynosi około 0,08057. Zatem L = 0, U ≈ 0,16113. Niewielka ujemna wartość na skutek zaokrąglania maszynowego nie jest ujemnym udziałem; w dokładnej algebrze dolny kraniec jest zerem. Nie obcinamy dowolnego niepoprawnego przedziału tak, aby sprawiał wrażenie poprawnego. Wiemy, jaki wzór był stosowany.
+
+Dla ilustracji popularny uproszczony przedział p̂ ± z√(p̂(1−p̂)/n) dawałby w tym skrajnym przypadku dwa zera, ponieważ podstawia się za parametr obserwowaną wartość zero. To pokazuje ograniczenie takiego przybliżenia, a nie dokładne poznanie parametru. Nie mylimy przedziału Wilsona z przedziałem wynikającym z braku odpowiedzi: tutaj wszystkie karty zostały odczytane w modelu próby. Wniosek modelowy powinien mówić „Nie zaobserwowano cechy w 20 kartach; przy zadanym uproszczonym modelu losowania nominalny przedział Wilsona wynosi 0–16,11%”. Nie podajemy tego jako miernika bezpieczeństwa jakiegokolwiek rzeczywistego działania. Brak kart E w tej próbie nie ustanawia braku cechy w większej populacji.
+
+**Stanowisko III. Pełny spis i próba wygodna.** Fikcyjna kolekcja P składa się dokładnie ze 100 kart. Odczytano wszystkie; 40 spełnia określony warunek. Kolekcja Q jest dużo większa, ale redaktor wziął wyłącznie pierwsze 100 wygodnie dostępnych kart; także 40 spełnia warunek. Chcemy osobno opisać udział w odczytanych kartach i ewentualny udział w całej kolekcji. W zadaniu nie zakładamy losowości Q. Nie ma informacji o innych kartach Q.
+
+| Zbiór | Znany mianownik odczytu | Dobór | Co można opisać |
+|---|---:|---|---|
+| P | 100 | pełny spis całej zdefiniowanej kolekcji | 40% w tej kolekcji |
+| Q | 100 | wygodny podzbiór | 40% w odczytanym podzbiorze |
+
+**Rozwiązanie.** Dla P przedmiotem pytania jest zamknięta kolekcja 100 znanych kart. Jeżeli wszystkie sklasyfikowano bez błędu, nie ma niepewności z losowania w odniesieniu do udziału tych konkretnych stu kart. Nadal mogą istnieć inne błędy, np. niejednoznaczność definicji warunku. Dla Q obserwowany udział w próbie wynosi 40%, lecz nie wiadomo, w jakim stopniu wygodny podzbiór reprezentuje całą kolekcję. Sam fakt, że matematycznie możemy włożyć 40 i 100 do wzoru Wilsona, nie czyni wyniku uzasadnionym w odniesieniu do celu badania. Nie zakładamy niezależnego doboru, gdy opis go nie potwierdza.
+
+Wyobraźmy sobie, że nieodczytane karty Q są przechowywane w odrębnej części katalogu. Z samej treści zadania nie wynika kierunek różnicy udziału w tej części. Nie dopisujemy, że nieodczytane karty wszystkie spełniają albo nie spełniają warunku, jeśli nie określono ich liczby. Można natomiast odnotować sposób doboru i ograniczyć wniosek do opisanej części. Raport powinien zawierać zdanie „W P pełny spis wykazał udział 40%; w Q ten sam udział dotyczy dogodnego podzbioru 100 odczytanych kart. Brakuje przesłanek do estymacji odsetka dla całej kolekcji Q”. Właściwe pytanie do dalszego planowania dotyczy projektu próby, nie magicznego wyboru innego wzoru. Większy n nie rozwiązuje samodzielnie problemu niereprezentatywnego doboru.
+
+**Stanowisko IV. Dwa przedziały i różnica odsetków.** W dwóch niezależnych abstrakcyjnych próbach D i E zebrano po 50 kart, z których odpowiednio 20 i 30 spełnia warunek. Przyjmujemy ten sam sposób doboru i tę samą definicję. Odsetki wynoszą 40% i 60%; różnica E−D wynosi 20 punktów procentowych. D ma nominalny przedział Wilsona 27,61–53,82%, E 46,18–72,39%. Zakresy częściowo się nakładają. Pytanie redaktora: czy to oznacza, że parametry są na pewno równe?
+
+**Rozwiązanie.** Nie. Każdy przedział dotyczy odrębnego parametru proporcji. Samo stwierdzenie, że przedziały się nakładają, nie jest formalnym testem równości i nie jest przedziałem dla różnicy. Ich proste odejmowanie nie jest automatycznie prawidłowym przedziałem różnicy z określonym poziomem ufności. Chcąc oszacować precyzję różnicy, trzeba dobrać metodę odpowiadającą strukturze danych i pytaniu. Jeżeli próby byłyby sparowane, konieczna byłaby wiedza o zależności porównywanych wyników. Konstrukcja przedziału dla różnicy jest więc innym zadaniem niż odczyt dwóch przedziałów marginalnych.
+
+W naszym ćwiczeniu nie wykonujemy pełnego wnioskowania porównawczego. Właściwy wynik to „W próbach D i E odnotowano 40% i 60%; różnica obserwowana wynosi 20 punktów procentowych. Odrębne przedziały Wilsona częściowo się pokrywają. Nie obliczono przedziału dla samej różnicy”. Nie twierdzimy, że brak odrębnego wnioskowania oznacza brak różnicy, ani że obserwowane 20 punktów procentowych dowodzi przyczyny. Zestawienie ma charakter statystyczny i dokumentacyjny. Wnioski o skutkach realnych programów wymagałyby odpowiedniego projektu oraz kwalifikacji badawczych, których nie zastępuje niniejsze ćwiczenie.
+
+#### 3. Zadania samodzielne, klucz i rubryka
+
+1. Próby F i G zawierają 16/40 oraz 160/400 kart z cechą umowną. Oblicz odsetki i porównaj przedziały Wilsona. Czy węższy przedział dowodzi braku błędów doboru?
+2. W 20 kartach nie znaleziono żadnej cechy. Rozróżnij odsetek zaobserwowany i zakres w modelu Wilsona. Wyjaśnij, dlaczego w modelu nie przyjmujemy dwóch zer jako przedziału ufności.
+3. Porównaj pełny spis 100 kart z wygodnym podzbiorem 100 kart. W obu 40 spełnia warunek. Sformułuj dwa wnioski o odpowiednich zbiorach oraz jedno ograniczenie.
+4. Dwa przedziały oszacowań częściowo się pokrywają. Czy jest to test równości? Wskaż potrzebne dodatkowe pytanie o strukturę danych.
+
+**Klucz:** 1. 40% w obu; F 26,35–55,40%, G 35,32–44,87%. Przy tym samym modelu G ma węższy przedział; nie dowodzi to braku błędów doboru. 2. Zaobserwowano 0%; przy modelu próby nominalny Wilson 0–16,11%. Skrajny odsetek ma niepewność oszacowania mimo zerowej liczby zaobserwowanych kart. 3. Dla pełnego spisu 40% w całej zamkniętej kolekcji, dla wygodnego podzbioru 40% w odczytanej części. Nie ma podstaw do przeniesienia wyniku podzbioru na całość. 4. Nie; należy sprecyzować, czy pytanie dotyczy różnicy parametrów oraz czy próby są niezależne, sparowane czy jeszcze inaczej powiązane.
+
+Rubryka: 3 pkt za każde zadanie (poprawna jednostka, obliczenie lub interpretacja, granica wnioskowania), maksymalnie 12. Nie ocenia się osób ani rzeczywistych populacji. Wymaga korekty mylenie precyzji z reprezentatywnością, interpretowanie zakresu jako rozkładu wyników osób albo twierdzenie o zerowym ryzyku na podstawie modelowej próby z zerowym licznikiem.
+
+#### 4. Interaktywna pracownia H5P
+
+[Mapa niepewności odsetków](h5p/88_1_mapa_niepewnosci_odsetkow.h5p) — pakiet do pilotażu, cztery punkty odkrywania, cztery ręcznie przełączane plansze: próby 20 i 200, zero obserwacji, pełny spis i wygoda, dwa przedziały. Autorski dodatkowy GIF czterostanowy bez pętli. Trzy pytania z feedbackiem oraz pełna alternatywa tekstowa. Animacja nie jest potrzebna do zaliczenia; można korzystać z tabel i rozwiązań powyżej. Nie potwierdzono importu lub działania w Moodle.
+
+#### 5. Źródła i materiały międzynarodowe
+
+- NIST, [Confidence intervals for a binomial proportion](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm), EN – metoda Wilsona, ograniczenia prostych przybliżeń.
+- CDC, [Principles of Epidemiology, Lesson 2 Section 7](https://archive.cdc.gov/www_cdc_gov/csels/dsepd/ss1978/lesson2/section7.html), EN – oszacowania punktowe i przedziałowe.
+- NCHS/CDC, [NHANES Reliability of Estimates](https://wwwn.cdc.gov/nchs/NHANES/tutorials/ReliabilityOfEstimates.aspx), EN – uwarunkowania złożonych prób, nie instrukcja stosowania realnych progów.
+
+| Publiczny materiał | Autor, data i język | Pytanie |
+|---|---|---|
+| [Estatística – Aula 24](https://www.youtube.com/watch?v=08wNJSnUx4o) | UNIVESP, André Leme Fleury, 30.03.2015, opis PT, Brazylia | Jak rozpoznać proporcję próby i parametr? |
+| [AP Statistics: Confidence Intervals for Proportions](https://www.youtube.com/watch?v=Vwv5M-CV3C8) | Michael Porinchak, 03.02.2016, opis EN | Sprawdź jawność modelu i metody. |
+| [Intervalo de confianza para la proporción](https://www.youtube.com/watch?v=pJnR4tETl0M) | Universitaty, 30.12.2023, opis ES, region niepotwierdzony | Porównaj sposób opisu oszacowania oraz przedziału. |
+
+Sprawdzono publicznie dostępne opisy 26.12.2026, bez odtwarzania i bez potwierdzania licencji do kopiowania. Nie kopiujemy filmów ani grafik, pakiet zawiera własne schematy kart. Materiał do recenzji statystycznej i dydaktycznej; brak importu Moodle.
+
+
 ## 3. Pracownia B: nierówności i interpretacja porównań
 
 W fikcyjnych osiedlach przeprowadzono identyczne badanie pod kątem udziału w programie. Wyniki rozdzielono według wieku, aby sprawdzić, czy porównanie surowych odsetków jest wystarczające.
