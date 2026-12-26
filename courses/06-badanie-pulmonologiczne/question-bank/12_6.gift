@@ -1,0 +1,71 @@
+::PULM_12_6_01::Karta otrzymała propozycję zakresu. Co jest potwierdzone {
+=Istnieje propozycja#Propozycja jest odrębnym dowodem
+~Zakres wykonano#Nie wykazano produktu
+~Produkt zaakceptowano#Nie wykazano recenzji
+}
+
+::PULM_12_6_02::Odbiorca napisał jedynie widzę wiadomość. Co wiadomo {
+=Odbiorca dostrzegł komunikat#Odczyt nie oznacza przejęcia
+~Odbiorca przejął cały zakres#Brakuje ustalenia zakresu
+~Zakończono pracę#Brakuje dowodu produktu
+}
+
+::PULM_12_6_03::B przyjmuje opis lecz nie podpis. Co przyjął {
+=Tylko opis#Jawne ograniczenie obowiązuje
+~Opis i podpis#Podpis wyłączono
+~Wyłącznie podpis#Opis został przyjęty
+}
+
+::PULM_12_6_04::Dziesięć wpisów dotyczy czterech kart. Ile kart jest w zbiorze {
+=Cztery#Jednostką jest odrębna karta
+~Dziesięć#To liczba wpisów
+~Czternaście#Nie sumujemy odmiennych jednostek
+}
+
+::PULM_12_6_05::Trzy z czterech kart mają potwierdzony zakres. Jaki to odsetek {
+=75 procent#Trzy podzielone przez cztery
+~30 procent#Mianownikiem nie są wpisy
+~25 procent#To jedna z czterech
+}
+
+::PULM_12_6_06::Dodano kopię wcześniejszej odpowiedzi. Co pozostaje niezmienne {
+=Liczba odrębnych kart#Kopia nie tworzy nowej karty
+~Liczba wpisów#Wpisów przybyło
+~Liczba kopii#Kopii przybyło
+}
+
+::PULM_12_6_07::Do opisu v1 dodano tabelę v2. Co potwierdza istniejący opis v1 {
+=Istnienie opisu v1#Dowód ma określony zakres
+~Istnienie tabeli v2#Tabeli nie wykazano
+~Akceptację całości v2#Nowej recenzji nie wykazano
+}
+
+::PULM_12_6_08::Poprawiono nazwę katalogu lecz nie wiadomo czy nazwa jest na produkcie. Co stwierdzić {
+=Związek zmiany z produktem nieustalony#Brakuje informacji o polu produktu
+~Produkt na pewno unieważniono#Nie wynika z danych
+~Produkt na pewno poprawiono#Nie wynika z danych
+}
+
+::PULM_12_6_09::Produkt v1 ma recenzję v1 ale uzgodniono v2. Który fakt jest wykazany {
+=Recenzja v1#Wersje trzeba rozróżnić
+~Recenzja v2#Recenzja ma inny zakres
+~Zgodność v2#Brak dowodu produktu v2
+}
+
+::PULM_12_6_10::Karta ma grafikę lecz bez uzgodnienia zakresu. Co można potwierdzić {
+=Istnienie grafiki#Istnienie to odrębny fakt
+~Uzgodnienie zakresu#Brak potwierdzenia
+~Ukończenie uzgodnionego zakresu#Nie znamy uzgodnionego zakresu
+}
+
+::PULM_12_6_11::Dwanaście potwierdzonych kart w zbiorze dwudziestu daje {
+=60 procent#Mianownik to wszystkie dwadzieścia kart
+~80 procent#To wynik podzbioru piętnastu
+~12 procent#Dzielimy przez liczbę kart
+}
+
+::PULM_12_6_12::W rejestrze 4 kart dwie mają zgodny produkt a jedna jego recenzję. Ile recenzji wśród wszystkich kart {
+=Jedna z czterech#Mianownik to wszystkie karty
+~Dwie z czterech#To liczba produktów
+~Jedna z dwóch#To inny mianownik
+}
