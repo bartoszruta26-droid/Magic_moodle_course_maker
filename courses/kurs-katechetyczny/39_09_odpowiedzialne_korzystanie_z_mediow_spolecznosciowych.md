@@ -57,11 +57,58 @@ W fikcyjnym modelu 20 komunikatów, 15 ma ustalone źródło, 10 spośród nich 
 
 Po dwa punkty za poprawną atrybucję źródła, rozpoznanie kontekstu, respektowanie godności oraz prywatności, uzasadnioną decyzję i właściwy sposób sprostowania. Błędem krytycznym jest proponowanie rozpowszechnienia niepotwierdzonych oskarżeń, przemocy słownej lub odkładania koniecznej pomocy. Ocenie podlega fikcyjny przypadek, nie przekonania uczestnika. Materiał w rozbudowie do minimum 2500 słów.
 
+## 7. Pracownia C — rozpoznanie niezależności źródeł
+
+Zadanie przygotowuje katechetę do rozmowy z grupą, w której kilka osób powtarza ten sam komunikat. Weryfikacja nie zaczyna się od pytania, czy wiemy, kto ma rację, lecz od ustalenia, co dokładnie zostało stwierdzone. [Moduł edukacji medialnej UNESCO, jednostka 5](https://www.unesco.org/mil4teachers/en/module4/unit5) [5] proponuje analizę sprawdzalnych twierdzeń i dokumentowanie sposobu weryfikacji. W tym ćwiczeniu nie analizujemy rzeczywistych osób.
+
+Na kartach fikcyjnego wydarzenia znajdują się cztery wersje wiadomości. Wersja A jest opatrzona datą i podpisem organizatora: spotkanie przełożono z wtorku na środę. Wersja B jest krótką kopią A, bez daty. Wersja C przywołuje B jako rzekomy drugi dowód. Wersja D to notatka niezależnej osoby, która widziała zmianę na tablicy informacyjnej, ale nie potrafi wskazać daty. Zadanie nie polega na ocenianiu wiarygodności osób na podstawie ich poglądów; dotyczy powiązań między dokumentami i granic informacji.
+
+| Czynność | Zapis ucznia | Uzasadnienie |
+|---|---|---|
+| Ustal tezę | Zmieniono dzień konkretnego spotkania | Wąskie twierdzenie można sprawdzić. |
+| Odtwórz zależność | B kopiuje A; C powtarza B | Trzy komunikaty mogą pochodzić z jednego źródła. |
+| Ustal datę | D nie podaje daty obserwacji | Nie wiadomo, czy odnosi się do tego samego spotkania. |
+| Podaj zastrzeżenie | Istnieje jeden datowany komunikat organizatora | Liczba powtórzeń nie potwierdza niezależności dowodów. |
+| Zapisz decyzję | W ćwiczeniu przyjmujemy A jako punkt odniesienia | W rzeczywistości zweryfikowalibyśmy aktualność i uprawnienie nadawcy. |
+
+Następnie prowadzący zmienia jedną informację: A okazuje się pierwszą wersją komunikatu sprzed dwóch miesięcy, a brak aktualnego ogłoszenia. Grupa ponownie ocenia wszystkie karty. Nie wybiera wygodniejszej odpowiedzi tylko dlatego, że dało się ją uzasadnić poprzednim zestawem informacji. Wynik może pozostać niewiadomą. To praktyczna lekcja pokory poznawczej: odpowiedzialność wymaga gotowości do poprawienia własnego sądu, a nie zwycięstwa w sporze.
+
+## 8. Pracownia D — czy można wykorzystać ilustrację?
+
+W czasie przygotowania fikcyjnego plakatu kursanci otrzymują pięć kart zasobów. Żaden nie jest rzeczywistym plikiem do pobrania. Porównujemy warunki użycia z zamierzoną czynnością, a nie popularnością platformy. [Creative Commons opisuje licencje i ich warunki](https://creativecommons.org/share-your-work/use-remix/cc-licenses/) [6]. W szczególności przy licencji zawierającej ND nie wolno na jej podstawie rozpowszechniać adaptacji; warunek SA dotyczy licencjonowania udostępnianej adaptacji. Weryfikujemy pełne warunki i ewentualne inne prawa, zanim użyjemy realnego materiału.
+
+| Karta | Modelowy zasób | Plan | Rozstrzygnięcie |
+|---|---|---|---|
+| L1 | Ilustracja z CC BY 4.0 i podanym autorem | Przeróbka podpisu i wykorzystanie w kursie | Ustal warunki, odnotuj zmianę i podaj atrybucję. |
+| L2 | Film publicznie dostępny bez informacji o licencji | Kopia i ponowne wgranie | Nie zakładaj uprawnienia; wybierz odsyłacz do legalnego oryginału. |
+| L3 | Ilustracja CC BY-SA 4.0 | Rozpowszechnienie zmodyfikowanej grafiki | Sprawdź zgodność licencji adaptacji z warunkiem SA. |
+| L4 | Obraz CC BY-ND 4.0 | Rozpowszechnienie zmienionego obrazu | Nie korzystaj z tej licencji do udostępnienia adaptacji; wybierz inny zasób lub odpowiednie zezwolenie. |
+| L5 | Fotografia oznaczona CC BY-NC 4.0 | Plan kursu o nieustalonym charakterze odpłatności | Nie rozstrzygaj na podstawie etykiety instytucji; wyjaśnij warunki albo wybierz materiał bez NC. |
+
+Zapis atrybucji można ćwiczyć według wskazówek [Creative Commons dotyczących tytułu, autora, źródła i licencji](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution) [7]. Dodaj informację o zmianach. Fikcyjna karta L1 powinna zawierać miejsce na tytuł, autora, odsyłacz do oryginału oraz warunki; w zadaniu nie wpisujemy wymyślonego adresu URL, by nie sugerować rzeczywistej weryfikacji. Warto zapytać również, czy zdjęcie nie narusza prywatności, a jego podpis nie sugeruje poparcia autora dla kursu. Otwarta licencja nie rozstrzyga wszystkich tych kwestii.
+
+## 9. Sześć dodatkowych przypadków — od kliknięcia do decyzji
+
+| Karta | Nowy problem | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| MS7 | Cztery konta powtarzają identyczny tekst z jednej notatki. | Zapisz cztery nośniki, ale jedno źródło pierwotne. |
+| MS8 | Opinia o jakości spotkania została opisana jako potwierdzony fakt. | Nazwij ją oceną; zweryfikuj oddzielnie ewentualne dane. |
+| MS9 | Komunikat z poprawną datą wskazuje inne miasto niż miejsce grupy. | Nie przenoś ustalenia poza jego zakres. |
+| MS10 | Modelowy post o małym zasięgu ma pełną dokumentację, popularny wpis jej nie ma. | Porównaj dowody niezależnie od zasięgu. |
+| MS11 | Licencja udziela prawa do adaptacji grafiki, lecz na obrazie widnieją dane osoby. | Wstrzymaj wykorzystanie i oceń odrębne kwestie prywatności; w ćwiczeniu wybierz grafikę autorską. |
+| MS12 | Korekta komunikatu jest poprawna, ale tytuł wyśmiewa wcześniejszych czytelników. | Oddziel korektę twierdzenia od poniżania osoby i zaproponuj rzeczowy tytuł. |
+
+Na koniec sporządź dwa krótkie projekty informacji: jeden stwierdzający wyłącznie to, co potwierdzono, drugi wyjaśniający, jakiego dowodu brakuje. W obu unikaj określenia „kłamstwo”, jeśli nie ustalono zamiaru wprowadzania w błąd. W katechezie może to pomóc rozwijać wierność prawdzie, roztropność i miłość bliźniego bez wymuszania publicznych deklaracji, zawstydzania lub wystawiania na próbę osobistego życia uczestników. Prace są omawiane wyłącznie w bezpiecznej grupie dydaktycznej; nie publikujemy ich w serwisach społecznościowych.
+
 ## Źródła
 
 1. KKK. [The Use of the Social Communications Media](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/v_the_use_of_the_social_communications_media.index.html), 2493–2497, EN.
 2. Franciszek. [Fratelli tutti](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), 42–46, PL.
 3. Dykasteria ds. Komunikacji. [Ku pełnej obecności](https://www.vatican.va/roman_curia/dpc/documents/20230528_dpc-verso-piena-presenza_pl.html), 2023, PL.
 4. Dykasteria ds. Komunikacji. [Towards Full Presence](https://www.vatican.va/roman_curia/dpc/documents/20230528_dpc-verso-piena-presenza_en.html), EN.
+
+5. UNESCO. [Unit 5: Media and Information Literacy and Misinformation](https://www.unesco.org/mil4teachers/en/module4/unit5), aktualizacja 11.04.2024, EN; odsyłacz.
+6. Creative Commons. [Creative Commons Licenses](https://creativecommons.org/share-your-work/use-remix/cc-licenses/), EN; strona wskazuje CC BY 4.0 z wyjątkami; odsyłacz.
+7. Creative Commons. [Recommended practices for attribution](https://wiki.creativecommons.org/wiki/Recommended_practices_for_attribution), EN; odsyłacz.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.

@@ -2360,7 +2360,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.9. Odpowiedzialne korzystanie z mediów społecznościowych
 - Plik: `39_09_odpowiedzialne_korzystanie_z_mediow_spolecznosciowych.md`
-- Status: materiał praktyczny w rozbudowie (662 słów treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1372 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](39_09_odpowiedzialne_korzystanie_z_mediow_spolecznosciowych.md)
 - [H5P do pilotażu](h5p/39_09_mapa_odpowiedzialnych_mediow.h5p)
 
