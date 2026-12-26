@@ -1,0 +1,71 @@
+::ENDO_FORM_12_04_KOLO_01::Jaka pozycja następuje dwa kroki naprzód po P7 {
+=P1#Dziewięć ma resztę jeden
+~P4#To inny kierunek
+~P7#Po dwóch krokach pozycja się zmienia
+}
+
+::ENDO_FORM_12_04_KOLO_02::Najkrótszy łuk P7 do P2 ma ile kroków {
+=Trzy#Przejście przez P0 daje trzy
+~Pięć#Pięć to drugi łuk
+~Osiem#Osiem to pełny obrót
+}
+
+::ENDO_FORM_12_04_KOLO_03::Która para ma oba łuki równe {
+=P2 i P6#Pozycje są przeciwległe
+~P7 i P1#Łuki mają dwa i sześć
+~P5 i P5#Krótsza odległość wynosi zero
+}
+
+::ENDO_FORM_12_04_KOLO_04::Co wiadomo z identycznego początku i końca {
+=Najkrótsza odległość zero#Historia nie została ustalona
+~Na pewno brak ruchu#Pełny obrót daje ten sam koniec
+~Na pewno osiem kroków#Możliwa jest także inna historia
+}
+
+::ENDO_FORM_12_04_KOLO_05::Kierunek sumy P7 i P1 {
+=P0#Składowe pionowe się znoszą
+~P4#To średnia etykiet
+~Nieokreślony#Suma nie jest zerowa
+}
+
+::ENDO_FORM_12_04_KOLO_06::Kierunek sumy P0 i P4 {
+=Nieokreślony#Suma to wektor zerowy
+~P0#Zero nie jest etykietą P0
+~P2#Średnia etykiet nie daje kierunku
+}
+
+::ENDO_FORM_12_04_KOLO_07::Długość wektora średniego L {
+=Jedna trzecia#Suma to jeden, liczność trzy
+~Jeden#Jeden to długość sumy
+~Zero#Suma jest niezerowa
+}
+
+::ENDO_FORM_12_04_KOLO_08::Nowa etykieta starej P0 gdy P6 to Q0 {
+=Q2#Przesunięcie słownika o dwa
+~Q0#Q0 to P6
+~Q6#P4 otrzymuje Q6
+}
+
+::ENDO_FORM_12_04_KOLO_09::Co zachowuje zmiana początku koła {
+=Odległość krótkim łukiem#Wspólny obrót nie zmienia odległości
+~Wszystkie numery etykiet#Etykiety zostały zmienione
+~Średnią numerów#Średnia etykiet może się zmienić
+}
+
+::ENDO_FORM_12_04_KOLO_10::Co oznacza równa zerowa suma X i Y {
+=Zgodność jednej statystyki#Rozkłady mogą być inne
+~Identyczne rozkłady#X ma osiem, Y dwa odczyty
+~Identyczna liczba odczytów#Liczby odczytów są różne
+}
+
+::ENDO_FORM_12_04_KOLO_11::Czy Y samodzielnie potwierdza pełną sekwencję {
+=Nie#Istnieją inne historie
+~Tak zawsze#Potrzeba dodatkowej reguły
+~Tak przy zerowej sumie#Zero nie rozstrzyga historii
+}
+
+::ENDO_FORM_12_04_KOLO_12::Co zachowujemy po zmianie słownika {
+=Wartość źródłową i regułę konwersji#Ślad pozwala sprawdzić przeliczenie
+~Tylko nowy numer#Znika informacja o pochodzeniu
+~Tylko średnią numerów#Średnia nie opisuje źródłowych kart
+}
