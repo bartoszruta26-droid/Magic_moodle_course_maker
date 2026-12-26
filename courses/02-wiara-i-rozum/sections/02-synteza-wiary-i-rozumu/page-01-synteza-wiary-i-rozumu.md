@@ -180,7 +180,20 @@ Rozwiązanie ćwiczenia może polegać również na przyznaniu, że brakuje uzas
 
 Uczestnik sporządza trzy krótkie notatki: co można zobaczyć na obrazie, co można ustalić z informacji muzeum i czego obraz nie dowodzi o konkretnym argumencie filozoficznym. Następnie wybiera jeden artykuł *Summy* i podaje jego lokalizację obok ryciny, zaznaczając, że nie pochodzi on z przedstawienia wizualnego. Zestawienie ma wartość dydaktyczną tylko wtedy, gdy odbiorca nie myli świadectwa kulturowej recepcji autora z tekstowym źródłem jego twierdzeń. Osoba korzystająca z czytnika ekranu wykonuje zadanie na podstawie opisu i danych katalogowych. Ocena dotyczy jakości rozróżnienia, nie umiejętności patrzenia na obraz.
 
-**Kontrola przekrojowa:** przygotuj cztery samodzielne odpowiedzi do kart T1–T6, jedną poprawioną wersję argumentu z pracowni VI i jedną kartę analizy źródła. Własny projekt H5P Single Choice Set może wykorzystać sześć decyzji z pracowni V i informację zwrotną według trzech typów błędu. Dotychczasowy tekst jest pełną wersją ćwiczenia bez interaktywnego odtwarzacza. Plik H5P i test importu pozostają do wykonania.
+**Kontrola przekrojowa:** przygotuj cztery samodzielne odpowiedzi do kart T1–T6, jedną poprawioną wersję argumentu z pracowni VI i jedną kartę analizy źródła. [Interaktywny sprawdzian syntezy (H5P)](h5p/sprawdzian_syntezy.h5p) zawiera sześć decyzji T1–T6, każdą z trzema odpowiedziami i indywidualnym objaśnieniem, cztery hotspoty, cztery wybierane etapy oraz autorski GIF (4 klatki, 3,2 s, bez zapętlenia) wyróżniający pojęcia: teza, źródło, racja i granica wniosku. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę, a import i działanie w Moodle pozostają do weryfikacji. Tekstowa alternatywa znajduje się w pracowni V.
+
+## 12. Warsztat VIII: oddzielenie zarzutu od odpowiedzi autora
+
+Rozdaj uczestnikom [Summa Theologiae I, q. 46, a. 2](https://www.newadvent.org/summa/1046.htm) w angielskim przekładzie [5], bez sugerowania odpowiedzi. Każda osoba zaznacza na swojej karcie części tekstu: zarzuty, argument przeciwny, główną odpowiedź i odpowiedzi na poszczególne zarzuty. W tym artykule pierwsze obiekcje próbują uzasadnić, że początek świata można wykazać na gruncie rozumu; nie należy przypisywać tych tez Tomaszowi jako końcowego stanowiska. W odpowiedzi autor rozróżnia przyjęcie początku świata w wierze od możliwości jego filozoficznego wykazania. To rekonstrukcja tekstu historycznego, nie rozstrzygnięcie współczesnej kosmologii.
+
+| Etap | Produkt pracy | Kryterium |
+|---|---|---|
+| 1 | Zapis pytania artykułu | Zachowanie właściwego zakresu |
+| 2 | Jedno zdanie rekonstruujące zarzut | Wyraźne oznaczenie, że jest to zarzut |
+| 3 | Parafraza głównej odpowiedzi | Nie utożsamia stanowiska z argumentem oponenta |
+| 4 | Krótkie wyjaśnienie granicy dowodu | Wskazuje, czego analizowany tekst nie dowodzi |
+
+Wybierz kartę T4 z H5P i po rozwiązaniu zapisz konkretną lokalizację w źródle. Następnie przeczytaj [Fides et ratio, nr 43–44](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [3] i porównaj zadanie filozoficzne z motywem dialogu opisywanym przez Jana Pawła II. Nie wymagamy deklaracji wiary. Ocenie podlega wierność tekstowi i argumentacji. Oba źródła ponownie sprawdzono 26.12.2026.
 
 ## Bibliografia
 
