@@ -1,0 +1,71 @@
+::NAT4_24_01_FORM_JEZYK_01::Co należy wyróżnić w pierwszej części ogłoszenia {
+=Główną informację#Czytelnik powinien szybko zidentyfikować cel informacji.
+~Stopkę#Stopka nie zastępuje istotnej treści.
+~Nieokreśloną ikonę#Ikona bez nazwy nie wystarcza do opisu celu.
+}
+
+::NAT4_24_01_FORM_JEZYK_02::Karta Z jest potrzebna wyłącznie do zamówienia papieru. Czy brak Z wyklucza wejście {
+=Nie#Warunek dotyczy tylko dodatkowej opcji.
+~Tak#Rozszerza zakres warunku bez podstawy.
+~Nie wiadomo, ponieważ papier jest obowiązkowy#Źródło nie ustanawia obowiązkowego papieru.
+}
+
+::NAT4_24_01_FORM_JEZYK_03::Która etykieta odsyłacza jest czytelniejsza {
+=Otwórz program P4#Określa czynność i dokument docelowy.
+~Tutaj#Nie wskazuje celu.
+~Więcej#Nie rozróżnia rodzaju szczegółów.
+}
+
+::NAT4_24_01_FORM_JEZYK_04::Czy krótszy komunikat może zmienić znaczenie {
+=Tak#Usunięcie ograniczającego warunku może rozszerzyć znaczenie.
+~Nie#Prostota nie gwarantuje zachowania faktów.
+~Tylko w przypadku liczb#Znaczenie dotyczy także zakresu i dobrowolności.
+}
+
+::NAT4_24_01_FORM_JEZYK_05::Czy deklaracja łatwości dowodzi poprawnego odczytu warunku {
+=Nie#Ocena odczucia i odpowiedź na konkretne pytanie są odrębne.
+~Tak#Nie ustala tego poprawność odpowiedzi.
+~Tak, jeśli deklarację złożono szybko#Szybkość nie dowodzi rozumienia.
+}
+
+::NAT4_24_01_FORM_JEZYK_06::W ośmiu kartach siedem deklaracji łatwości lub trudności. Jaki mianownik dla odsetka deklaracji łatwości {
+=Siedem#Liczymy wyłącznie karty z odpowiedzią na to pytanie.
+~Osiem#Ta liczba obejmuje kartę bez deklaracji.
+~Cztery#Cztery to licznik łatwych odpowiedzi, nie mianownik.
+}
+
+::NAT4_24_01_FORM_JEZYK_07::Zamknięcie podglądu nie wysyła deklaracji. Która etykieta najwierniej opisuje czynność {
+=Zamknij podgląd#Opisuje rzeczywisty skutek z fikcyjnego opisu.
+~Potwierdzam udział#Przypisuje decyzję, której nie wysłano.
+~Zgłoś mnie#Sugeruje działanie sprzeczne z opisem.
+}
+
+::NAT4_24_01_FORM_JEZYK_08::Czy dwie redakcje mogą mieć różną kolejność zdań i zachować znaczenie {
+=Tak#Wierność wymaga zachowania faktów i ograniczeń, nie identycznego stylu.
+~Nie#Kolejność może być dostosowana do odbiorcy.
+~Tylko gdy mają identyczną liczbę znaków#Długość nie dowodzi równoważności.
+}
+
+::NAT4_24_01_FORM_JEZYK_09::Brak deklaracji prostoty w karcie H. Czy można zachować jej poprawną odpowiedź w odrębnym zestawieniu odczytu {
+=Tak#Obie informacje są niezależnymi polami dokumentu.
+~Nie#Usunięto by istniejącą odpowiedź bez podstawy.
+~Wyłącznie po dopisaniu deklaracji#Brak nie upoważnia do zgadywania.
+}
+
+::NAT4_24_01_FORM_JEZYK_10::Odbiorca pomylił warunek rejestracji. Jaki jest cel następnego ćwiczenia {
+=Sprawdzić sformułowanie i poprawić komunikat#To zadanie redakcyjne o odczycie określonych faktów.
+~Ocenić inteligencję czytelnika#Wniosek o osobie nie jest uzasadniony.
+~Usunąć warunek bez pytania#Usunięcie warunku może zmienić znaczenie.
+}
+
+::NAT4_24_01_FORM_JEZYK_11::Fikcyjna wersja P2 to {
+=Oznaczenie źródła szczegółów#Wersja pomaga zweryfikować właściwy dokument.
+~Dowód skuteczności zdrowotnej#Oznaczenie nie jest dowodem efektu.
+~Obowiązek uczestnictwa#Nie zmienia dobrowolności.
+}
+
+::NAT4_24_01_FORM_JEZYK_12::Które stwierdzenie podsumowuje prosty język {
+=Zachowuje istotne fakty i warunki, daje czytelne działanie#Łączy czytelność z zachowaniem treści.
+~Zawsze usuwa zastrzeżenia#Zastrzeżenia mogą być kluczowe dla znaczenia.
+~Zastępuje ocenę specjalisty#Redakcja komunikatu nie jest poradą kliniczną.
+}
