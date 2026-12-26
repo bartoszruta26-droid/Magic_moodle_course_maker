@@ -210,3 +210,169 @@ Rubryka dodatkowa (nie zmienia wcześniejszego zaliczenia na 20 pkt): po 0–3 p
 - [Crash Course Psychology #14: Remembering and Forgetting](https://www.youtube.com/watch?v=HVWbrNls-Kw), USA, Hank Green, 2014, angielski, YouTube — materiał popularyzatorski; porównaj pojęcia z otwartym podręcznikiem. Nie odtwarzaj eksperymentów na uczestnikach.
 
 Najważniejszy wniosek: uczciwe opisanie różnicy między treścią, wersją dokumentu i źródłem informacji wspiera komunikację. Nie służy klasyfikowaniu ludzi, ocenie ich wspomnień ani rozpoznawaniu zaburzeń. Recenzja psychologiczna i medyczna, podobnie jak import do Moodle, pozostają otwarte.
+
+
+## 10. 🧭 Perspektywa rozwojowa: przebieg indywidualny, moment obserwacji i różnice między grupami
+
+**Cel:** uczestnik potrafi odróżnić badanie przekrojowe od podłużnego i sekwencyjnego, wskazać różnicę między okresem, momentem powstania grupy i czasem od jej rozpoczęcia oraz rozpoznać, kiedy obserwowana różnica nie pozwala ustalić jej przyczyny. Potrafi opracować prosty arkusz z fikcyjnymi zapisami, zachować identyfikatory i ograniczenia, a następnie sformułować neutralną notatkę, która nie zamienia porównania grup w ocenę indywidualną.
+
+**Organizacja i bezpieczeństwo:** 120 minut. Potrzebne są papierowe tabele fikcyjnych katalogów ilustracji, ołówek i ewentualnie kalkulator. Wszystkie wartości, nazwy zbiorów, terminy i relacje są zmyślone. Nie bada się prawdziwych osób ani ich zachowania; nie wykonuje się testów psychologicznych, nie gromadzi danych osobowych, nie ustala rozpoznań, etapów rozwoju konkretnych osób, terapii ani ocen zdolności. Punkty oznaczają wyłącznie cechę umownej karty katalogowej; nie są pomiarami psychologicznymi. Celem jest metodologia badania i krytyczny odczyt informacji.
+
+### 10.1. 🧠 Trzy odrębne osie badania rozwoju
+
+W psychologii rozwojowej ważne jest rozumienie różnic obserwowanych na przestrzeni życia, ale również sposobu uzyskania danych o tych różnicach. Dwa opracowania mogą porównywać podobnie nazwane grupy i wykazywać inne wyniki, ponieważ posługują się odmiennymi projektami badawczymi. Uczestnik nie powinien rozpoczynać lektury artykułu od pytania, który wykres jest bardziej przekonujący. Najpierw ustala, do jakiej populacji i okresu odwołuje się obserwacja, jakie są jednostki porównania i czy zaobserwowano zmiany tych samych osób w kolejnych momentach, czy różnice między odrębnymi grupami. W naszym ćwiczeniu nie wykorzystujemy realnych danych psychologicznych.
+
+Podręcznik OpenStax *Lifespan Development*, rozdział 1.5, rozróżnia między innymi projekty przekrojowe, podłużne i sekwencyjne. W badaniu przekrojowym porównuje się grupy w ustalonym momencie. W badaniu podłużnym następują kolejne obserwacje odnoszące się do tego samego zbioru osób; w praktyce część informacji może zostać utracona w czasie. Badania sekwencyjne łączą elementy obu podejść, obejmując więcej niż jedną kohortę obserwowaną przez okres badania. Takie projekty pomagają rozważać różnice rozwojowe i wpływ warunków historycznych, lecz nie gwarantują prostego i całkowitego rozdzielenia wszystkich możliwych przyczyn. Artykuł przeglądowy Susan Krauss Whitbourne z 2019 roku opisuje wspólne ograniczenia dotyczące wieku, kohorty i momentu pomiaru.
+
+**Pierwsza oś to czas od początku** (w badaniach rozwojowych często wiek). W papierowym modelu jest to liczba umownych edycji od momentu rozpoczęcia publikacji katalogu. **Druga oś to kohorta**, czyli grupa zdefiniowana przez wspólny punkt początkowy, np. rok pierwszej edycji. Nie chodzi o uznanie wszystkich elementów grupy za identyczne; wspólny punkt początkowy jest jedynie cechą definicji. **Trzecia oś to moment obserwacji**, czyli okres, w którym odczytano dane. Dwie kolekcje w tym samym czasie mogą mieć różny czas istnienia, a kolekcje o tej samej długości historii mogą być obserwowane w różnych okresach.
+
+W naszym kalendarzu umownym zachodzi zależność: czas od rozpoczęcia = edycja obserwacji − edycja początkowa. Znajomość dwóch wartości określa trzecią. To nie jest psychologiczny wzór rozwojowy, lecz własność kalendarza fikcyjnego katalogu. Oznacza, że trzy osie nie są dowolnie niezależne. Jeżeli porównamy dwie grupy w jednym momencie, to różnica długości ich historii wiąże się z różnicą punktu początkowego. Nie można z pary liczb samodzielnie odtworzyć, jaki był osobny wpływ każdej z tych własności.
+
+| Projekt | Co porównuje | Potrzebna informacja | Czego sam nie ustanawia |
+|---|---|---|---|
+| Przekrojowy | różne grupy w tym samym momencie | definicje grup i zgodność zakresu | przebiegu konkretnej jednostki |
+| Podłużny | te same jednostki w kolejnych momentach | tożsamość par, kompletność i porównywalność | niezależnej przyczyny zmiany |
+| Sekwencyjny | kolejne obserwacje więcej niż jednej kohorty | momenty, kohorty, definicje i wspólne punkty porównania | całkowitego wykluczenia wpływu kontekstu |
+
+Rozróżnienie stanowi podstawę rzetelnej komunikacji w nauce psychologii. Osoba może należeć do grupy określonej wiekiem, ale wynik średni grupy nie jest jej indywidualnym wynikiem. Nie wolno przenosić różnic pokoleniowych, średnich wartości ani opisów typowego przebiegu na konkretną osobę bez właściwych danych i kompetencji. W przygotowanych tutaj zagadkach nie badamy niczyich prawdziwych możliwości.
+
+### 10.2. 📚 Warsztat A — dwa katalogi w jednym roku edycji
+
+Archiwum fikcyjnej wystawy porównuje dwie serie kart katalogowych: seria A rozpoczęła się w edycji 0, seria B w edycji 2. Obydwie są opisane w edycji 4. Wartość przypisana karcie oznacza w tej zagadce liczbę umownych znaczników dekoracyjnych, bez żadnego związku z wiekiem lub funkcjonowaniem człowieka.
+
+| Seria | Edycja początkowa | Edycja obserwacji | Czas od początku | Znaczniki |
+|---|---:|---:|---:|---:|
+| A | 0 | 4 | 4 | 18 |
+| B | 2 | 4 | 2 | 12 |
+
+**Krok 1 — określ rodzaj porównania.** Obie wartości odnoszą się do tego samego momentu, czyli edycji 4, ale do różnych serii. Mamy model przekrojowy. Seria A ma dłuższą historię niż B, lecz wartości nie wynikają z obserwacji tej samej serii w dwóch momentach.
+
+**Krok 2 — wykonaj rachunek.** Różnica bieżących zapisów A i B wynosi 18 − 12 = 6 znaczników. Nie jest to różnica między wartością serii B i jej przyszłym wynikiem. Nie wiemy, ile znaczników będzie miała seria B w edycji 6, kiedy osiągnie taki sam czas istnienia jak A obecnie. Nie znamy też wcześniejszej wartości A po dwóch edycjach istnienia.
+
+**Krok 3 — rozpoznaj, czego nie można ustalić.** Żeby wykazać zmianę A w kolejnych edycjach, potrzebujemy zapisów A z tych edycji. Żeby porównać obie serie przy tej samej długości historii, potrzebujemy co najmniej innej obserwacji jednej z nich. Nawet przy równym czasie istnienia moment obserwacji będzie różny, więc mogą obowiązywać inne warunki katalogowania. Nie przypisujemy różnicy wyłącznie historii istnienia serii.
+
+**Krok 4 — napisz notatkę.** „W edycji 4 seria A miała 18, a B 12 znaczników, różnica wyniosła 6. Serie rozpoczęto odpowiednio w edycjach 0 i 2. Nie znamy ich indywidualnych wcześniejszych lub przyszłych przebiegów”. To notatka węższa niż stwierdzenie „liczba znaczników zwiększa się z wiekiem katalogu”, ale lepiej odpowiada dostępnej informacji.
+
+W psychologii rozwojowej podobny błąd logiczny polegałby na myleniu porównania grup z przebiegiem rozwoju jednostki. Nie wyprowadzamy z tej analogii żadnego wniosku o ludziach, lecz zachowujemy zasadę metodologiczną dotyczącą statusu danych.
+
+### 10.3. 📋 Warsztat B — obserwacja tych samych serii
+
+Tym razem archiwum przedstawia trzy serie kart, każdą z umownym identyfikatorem, oraz zapis z dwóch kolejnych edycji.
+
+| Identyfikator | Edycja 4 | Edycja 5 | Status |
+|---|---:|---:|---|
+| K1 | 12 | 16 | dwa zapisy |
+| K2 | 18 | 15 | dwa zapisy |
+| K3 | 10 | brak | brak następnego zapisu |
+| K4 | brak | 20 | pierwszy dostępny zapis w edycji 5 |
+
+W pierwszej edycji dostępne wartości to 12, 18 i 10, więc średnia wynosi 40/3, około 13,33. W drugiej wydaniu dostępne są 16, 15 i 20, czyli średnia 51/3 = 17. Różnica średnich wszystkich dostępnych zapisów wynosi około 3,67. Czy jest to przeciętna zmiana tych samych serii? Nie, ponieważ zestaw identyfikatorów w obu okresach nie jest identyczny. W pierwszej edycji uwzględniono K3, w drugiej K4.
+
+Dla dwóch kompletnych par K1 i K2 można obliczyć różnice: K1 +4, K2 −3, średnia różnic = (+4 − 3)/2 = +0,5. Równoważnie średnia pary w edycji 4 to (12+18)/2 = 15, w edycji 5 (16+15)/2 = 15,5, różnica wynosi +0,5. Ta równość zachodzi tu dlatego, że zestaw porównywanych jednostek jest ten sam, a wagi równe. Nie dowodzi, że K3 i K4 zachowały się tak samo, ani że zmiany obu kompletnych par mają tę samą przyczynę.
+
+To przykład istotnego ograniczenia badań podłużnych: brak kolejnego zapisu nie jest równoważny obserwacji wartości zerowej, a nowo zarejestrowana jednostka nie uzupełnia automatycznie brakującej pary. Zbiór przekrojowy może być liczny mimo małej liczby kompletnych par. W realnej pracy badawczej przyczyny braku danych mogą mieć wpływ na interpretację wyników, dlatego nie należy traktować danych dostępnych jako automatycznie reprezentatywnych dla wszystkich jednostek wyjściowych.
+
+**Wariant kontrolny:** załóż dla celów arytmetycznej demonstracji, że w umownym raporcie K3 w edycji 5 mogła mieć wartość 7 albo 20. Nie wprowadzaj żadnej z nich do tabeli jako faktu. Jeżeli K3 miała 7, jej zmiana wyniosłaby −3; jeżeli miała 20, +10. Obydwie scenariuszowe liczby pokazują, że nieznany zapis może zmienić wniosek o kompletnym zbiorze. Brakuje danych, aby wybrać właściwą możliwość. Nie próbujemy szacować prawdopodobieństwa tych scenariuszy.
+
+**Notatka:** „Średnie wszystkich dostępnych zapisów wynoszą 13,33 i 17; różni się skład zestawów. Dwie kompletne pary mają średnią zmianę +0,5. K3 brak kolejnej obserwacji, K4 brak wcześniejszej; nie przypisujemy im różnicy”. Taki zapis umożliwia odbiorcy rozpoznanie, co dokładnie podsumowano.
+
+### 10.4. 🗓️ Warsztat C — trzy osie i niejednoznaczność przyczyny
+
+Dla papierowej zagadki przyjmujemy kalendarz edycji oraz dwie serie katalogów. Obserwacje wyglądają następująco:
+
+| Seria | Start | Obserwacja | Czas od startu | Punkty |
+|---|---:|---:|---:|---:|
+| R | 0 | 2 | 2 | 8 |
+| R | 0 | 4 | 4 | 12 |
+| S | 2 | 4 | 2 | 10 |
+| S | 2 | 6 | 4 | 14 |
+
+Można wykonać trzy różne porównania. W obrębie serii R czas od początku wzrósł z dwóch do czterech edycji, a zapis punktowy wzrósł z 8 do 12. W obrębie S ten sam przyrost czasu odpowiada zmianie z 10 do 14. Porównując serie w chwili jednakowego czasu od startu, R i S różnią się o 2: przy czasie 2 wartości to 8 i 10, przy czasie 4 wartości to 12 i 14. Porównując serie w tym samym momencie edycji 4, otrzymujemy R=12, S=10. Trzy porównania odpowiadają na różne pytania, chociaż wykorzystują te same cztery karty.
+
+Czy możemy stwierdzić, że różnica przy równym czasie od początku wynika z kohorty? Niekoniecznie. Każda para o równym czasie jest obserwowana w innych momentach: R w edycji 2 i 4, S w edycji 4 i 6. Mogły zmienić się zasady katalogowania, dogodność dostępu do materiału, styl oznaczania albo inne uwarunkowania. Zadanie nie podaje ich wpływu. Można nadać różnicy nazwę opisową, np. „różnica przy równym czasie od początku”, ale nie przypisywać jej określonej przyczynie.
+
+~~~mermaid
+flowchart TD
+    A["Wynik papierowej karty"] --> B["Punkt początkowy serii"]
+    A --> C["Moment obserwacji"]
+    B --> D["Czas od początku"]
+    C --> D
+    A --> E["Warunki i definicja zapisu"]
+    D --> F["Porównanie zgodne z pytaniem"]
+    E --> F
+    F --> G["Opis różnicy bez nieudowodnionej przyczyny"]
+~~~
+
+*Rysunek 3. Autorski schemat kontroli osi czasu w fikcyjnym archiwum.* Alternatywa tekstowa: dla każdej karty określa się punkt rozpoczęcia serii i moment obserwacji, z których wynika czas od początku. Osobno zachowuje się definicję zapisu i jego warunki. Porównanie dobiera się do pytania, a opis różnicy nie rozstrzyga przyczyny. Schemat nie jest modelem biologicznego lub psychologicznego rozwoju człowieka.
+
+**Kontrprzykład dwóch modeli:** instruktor zapisuje na tablicy dwie fikcyjne reguły tworzenia liczby: Model A — 4 + dwa razy czas od początku + 2, jeśli seria S. Model B — 6 + czas od początku + edycja obserwacji. Sprawdź każdy model na czterech kartach. Dla R czas 2 i edycja 2 daje w obu modelach wartość 8? W modelu A: 4 + 4 = 8. W modelu B: 6 + 2 + 2 = 10. Zatem model B w tej postaci nie odpowiada danym. Poprawmy jego stałą do 4: M_B = 4 + czas od początku + edycja obserwacji. Teraz dla R przy obserwacji 2: 4+2+2=8; przy obserwacji 4: 4+4+4=12. Dla S przy obserwacji 4: 4+2+4=10, a przy obserwacji 6: 4+4+6=14. Obie fikcyjne reguły A i poprawiona B dają identyczne cztery zapisy, chociaż inaczej przypisują składniki. To ilustracja niejednoznaczności modelu przy związanych ze sobą osiach czasu. Żadna reguła nie jest wzorem psychologicznym. Nie można na ich podstawie przewidywać rozwoju rzeczywistych osób.
+
+Ćwiczenie jest wartościowe dlatego, że nawet zgodność obliczeń z wszystkimi czterema kartami nie dowodzi jedynego prawdziwego wyjaśnienia. Dopasowanie modelu do danych i identyfikacja przyczyny to różne zadania. Uczestnik uczący się czytać artykuły powinien rozpoznawać, kiedy autor jedynie opisuje obserwowany układ, a kiedy formułuje hipotezę wymagającą dalszej weryfikacji.
+
+### 10.5. 🧩 Warsztat D — powtarzanie materiału i zmiana sposobu zapisu
+
+W fikcyjnym archiwum zestaw kart jest opracowywany według reguły V1, w której każde z czterech pól ma samodzielne oznaczenie. W edycji następnej wprowadzono V2, według której dwa pola zostały połączone. Zapis „trzy pola oznaczone” występuje w obu wersjach. Nie wiemy jednak, czy jednostka liczenia jest taka sama. Gdy porównujemy tylko liczby, możemy mylnie przypisać zmianie katalogu cechę wynikającą ze zmienionej definicji.
+
+| Dokument | Wersja | Zapis | Status |
+|---|---|---|---|
+| T1 | V1 | 3 pola | podsumowanie przed zmianą |
+| T2 | V2 | 3 pola | podsumowanie po zmianie definicji |
+| T3 | V1 | 4 pola | ponowny zapis według wcześniejszej reguły |
+| T4 | brak | 4 pola | brak definicji |
+
+Wniosek nie może brzmieć „T1 i T2 są identyczne”. Równa liczba może mieć inne znaczenie w obu wersjach. T1 i T3 mają identyczne oznaczenie wersji, lecz nadal należy ustalić, czy odnoszą się do tej samej karty i porównywalnego momentu, zanim uznamy je za kolejne odczyty. Dla T4 jawnie brakuje informacji o sposobie zapisu. Nie wolno dopisać jej z pozostałych dokumentów.
+
+Ćwiczenie dodatkowe: w pierwszym zestawie uczestnik widzi instrukcję tylko raz, w drugim zestawie tę samą treść już zna. Zanim porówna wyniki, prowadzący rozpoznaje, że warunki papierowego zadania są odmienne. Nie badamy rzeczywistych efektów uczenia ani nie klasyfikujemy uczestników. Pracujemy na fikcyjnym opisie sytuacji. W psychologicznych badaniach powtarzanych pomiarów także istotne jest rozumienie kontekstu zadania i metod, lecz nie wyprowadzamy stąd żadnych wskazówek do wykonania testów na realnych osobach.
+
+### 10.6. ✍️ Praca własna
+
+1. Seria L rozpoczęła się w edycji 1, seria M w edycji 3; obie obserwowane w edycji 5. Wylicz czas od początku oraz nazwij typ porównania przy jednej obserwacji każdej serii. Czy znamy wcześniejszy przebieg M?
+2. Karty A1 mają wartości 7 i 10, A2 wartości 9 i 8, A3 ma jedynie pierwszy zapis 12, A4 jedynie drugi zapis 18. Oblicz średnią różnic kompletnych par oraz różnicę średnich dostępnych przekrojów. Wyjaśnij różne znaczenie.
+3. Dwa katalogi mają identyczny czas od rozpoczęcia, ale obserwowano je w różnych edycjach. Wskaż jedną możliwą różnicę kontekstu oraz podaj neutralne zdanie bez przypisywania przyczyny.
+4. Odwołaj się do tabeli R/S: podaj różnicę pomiędzy nimi przy czasie od początku 4, następnie różnicę w edycji obserwacji 4. Wskaż, czym są odmienne pytania stojące za tymi różnicami.
+5. Dokumenty T1 i T2 mają równą wartość liczbową, lecz odmienną wersję definicji. Jakie dwa pytania zadamy autorowi, zanim porównamy liczby?
+6. Zredaguj krótkie podsumowanie dla fikcyjskiego raportu, który mówi „grupa z dłuższą historią ma więcej znaczników, więc każda grupa zyska ich tyle samo w przyszłości”. Zachowaj potwierdzony wynik i wyraźnie ogranicz przewidywanie.
+
+**Klucz:** 1. L: 4, M: 2; model przekrojowy w edycji 5, nie znamy wcześniejszego przebiegu M. 2. Kompletne pary: +3 i −1, średnia zmiana +1. Pierwszy przekrój (7+9+12)/3 = 28/3; drugi (10+8+18)/3 = 36/3 = 12. Różnica średnich = 8/3, ok. +2,67. Skład przekrojów jest różny. 3. Na przykład w obu edycjach mogły obowiązywać różne reguły katalogowania. „Serie o jednakowym czasie od startu obserwowano w odmiennych edycjach; brak danych o przyczynie różnicy”. 4. Przy czasie 4: S 14 minus R 12 = +2; w edycji 4: S 10 minus R 12 = −2. Pierwsze porównuje równy czas od początku, drugie równy moment. 5. „Co dokładnie liczono w każdej wersji?” oraz „Czy oba zapisy dotyczą tego samego obiektu i porównywalnych warunków?”. 6. „W dostępnym przekroju grupa z dłuższą historią ma większą wartość. Nie odnotowano przyszłych indywidualnych przebiegów, zatem nie można prognozować identycznej zmiany dla wszystkich”.
+
+| Rubryka, maksymalnie 12 pkt | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Czas i typ projektu | obie długości i projekt poprawne | częściowo | utożsamienie osi |
+| Pary i przekroje | obie średnie zmian poprawne z wyjaśnieniem | jeden wynik | pomylenie składów |
+| Kontekst | neutralny opis i konkretna możliwość | opis niepełny | bezpodstawna przyczyna |
+| Różne pytania | oba rachunki i sens poprawne | częściowo | jedna różnica jako odpowiedź na oba |
+| Definicje | dwa właściwe pytania | jedno | automatyczna porównywalność |
+| Podsumowanie | potwierdzony zakres oraz brak podstaw do prognozy | częściowo | nieuprawniona prognoza |
+
+### 10.7. 🎮 Specyfikacja H5P — treść do wdrożenia, nie działający pakiet
+
+Nie potwierdzono manifestu ani zgodnych bibliotek H5P w katalogu kursu. Poniżej podano specyfikację, nie pakiet .h5p. Docelowy typ: Question Set z sześcioma Multi Choice, tytuł „Czas, kohorta i moment obserwacji”, PL, po jednym poprawnym wyborze i punkcie, brak kar i limitu czasu, możliwość ponowienia, feedback przy każdej odpowiedzi i równoważny wariant tekstowy. Nie wymaga kolorów, przeciągania ani słuchania.
+
+| Pytanie | Trzy opcje (poprawna pogrubiona) | Feedback |
+|---|---|---|
+| Porównano dwie serie w edycji 5. | podłużne zawsze; **przekrojowe, jeśli każda ma jeden zapis**; nowy test psychologiczny | Różnica dotyczy grup w jednym momencie. |
+| Brak drugiej obserwacji serii. | wartość zero; wynik ujemny; **brak pary** | Nie można ustalić różnicy bez drugiego punktu. |
+| Średnie dostępnych zbiorów mają inny skład. | to średnia zmian par; **osobny opis przekrojów**; tylko błąd rachunkowy | Skład jednostek ma znaczenie. |
+| Ten sam czas od startu, różny moment. | identyczny kontekst; **możliwe odmienne warunki**; przyczyna na pewno znana | Osie należy rozróżniać. |
+| Równe liczby w różnych wersjach definicji. | automatycznie równoważne; zawsze nieprawdziwe; **sprawdź porównywalność** | Jednostka zapisu może być inna. |
+| W przekroju jedna grupa ma więcej punktów. | każdy jej członek tyle zyska; **opis różnicy grup**; prognoza jednostki | Przekrój nie ustala indywidualnego przebiegu. |
+
+Każdy wybór wyświetla odpowiedni feedback, błędna odpowiedź pozwala ponownie odczytać pytanie. Wynik edukacyjny nie jest oceną psychologiczną. Przyszłe sprawdzenie obejmuje klawiaturę, odczyt przez czytnik, poprawność klucza i możliwość ponowienia. Nie wykonano testu ani importu.
+
+### 10.8. 🌍 Źródła i multimedia
+
+- OpenStax, [Lifespan Development as a Science: Research Methods](https://openstax.org/books/lifespan-development/pages/1-5-lifespan-development-as-a-science-research-methods), USA, EN, 2024. Pojęcia projektów przekrojowych, podłużnych i sekwencyjnych.
+- Susan Krauss Whitbourne, [Longitudinal, Cross-Sectional, and Sequential Designs in Lifespan Developmental Psychology](https://academic.oup.com/edited-volume/62246/chapter-abstract/550946930), Oxford Research Encyclopedia, 2019, EN, dostęp do publicznego abstraktu, nie do pełnej płatnej treści.
+- Concordia University, [Research Involving Time-Spans](https://opentextbooks.concordia.ca/lifespandevelopment/chapter/1-9-research-involving-time-spans/), Kanada, EN. Ograniczenia związków czasu i kohorty.
+- American Psychological Association, [Life Development — teaching material](https://www.apa.org/ed/precollege/topss/lessons/life-development.pdf), USA, EN. Materiał dydaktyczny o ostrożnym wnioskowaniu z różnic grupowych.
+
+| Publiczne multimedia | Autor, region, język, data | Zadanie |
+|---|---|---|
+| [Adult Development](https://ocw.mit.edu/courses/9-00sc-introduction-to-psychology-fall-2011/pages/adult-development/) | MIT OpenCourseWare, John Gabrieli, USA, EN, kurs 2011 | Rozróżnij pytania o różnice grupowe i przemiany w czasie, bez stosowania obserwacji do realnych osób. |
+| [Psychological Research: Crash Course Psychology #2](https://www.youtube.com/watch?v=hFV71QPvX2I) | Hank Green / Crash Course, USA, EN, 11.02.2014 | Rozpoznaj odróżnienie opisu od wyjaśnienia przyczyn. |
+| [Dev Chapter 1: Longitudinal, Cross-Sectional, Cross-Sequential Designs](https://www.youtube.com/watch?v=WiqMfgWAeCk) | YouTube, EN, ok. 2021, autor instytucjonalny niepotwierdzony | Porównaj publiczny opis z podręcznikiem OpenStax; sam film nie jest źródłem rozstrzygającym. |
+
+Adresy i publiczne opisy sprawdzono 26.12.2026. Nie odtworzono pełnych nagrań i nie potwierdzono licencji pozwalającej kopiować, tłumaczyć lub osadzać je w kursie. Podajemy odnośniki. Nie potwierdzono adekwatnych polskich, czeskich, słowackich, rosyjskojęzycznych, chińskich ani japońskich nagrań w tym przebiegu; nie dodajemy przypadkowych materiałów. Diagram jest autorski, bez cudzej grafiki. Wymagana niezależna recenzja dydaktyczna i psychologiczna przed użyciem.
+
+**Podsumowanie:** obserwacja grup w określonym momencie i obserwacja tych samych jednostek w czasie odpowiadają na odmienne pytania. Zachowanie tożsamości zapisów, punktów początkowych, momentów obserwacji, warunków i wersji opisu jest podstawą rzetelnej interpretacji. Nawet dobrze dopasowany model nie dowodzi automatycznie przyczyny, a różnica średnich nie pozwala określać indywidualnych możliwości.
+
