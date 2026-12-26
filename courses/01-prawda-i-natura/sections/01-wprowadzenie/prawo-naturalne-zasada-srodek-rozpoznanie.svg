@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Prawo naturalne: zasada, środek i rozpoznanie</title>
+<desc id="desc">W fikcyjnym katalogu zasada Z, prawdziwy opis, pozostaje stała. Oznaczenie D zostało uzupełnione o I i B. Wynik późniejszej weryfikacji: 19 D, 7 I i 4 B z 30. Zmiana środka i wiedzy nie jest zmianą zasady.</desc>
+<rect width="960" height="630" rx="20" fill="#f3f6fa"/>
+<rect width="960" height="100" rx="20" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" fill="white" font-weight="bold">Co się zmieniło: zasada, środek czy wiedza?</text>
+<text x="35" y="76" font-size="18" fill="white">Fikcyjny katalog · ćwiczenie filozoficzne</text>
+<rect x="30" y="122" width="900" height="70" rx="12" fill="#e1edf0" stroke="#71839a" stroke-width="2"/>
+<text x="50" y="151" font-size="22" font-weight="bold">Zasada Z: nie wprowadzać w błąd</text>
+<text x="50" y="176" font-size="19">Pozostaje taka sama w obu wersjach.</text>
+<rect x="30" y="211" width="442" height="118" rx="12" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="488" y="211" width="442" height="118" rx="12" fill="white" stroke="#71839a" stroke-width="2"/>
+<text x="50" y="247" font-size="23" font-weight="bold">Wersja 1</text>
+<text x="50" y="288" font-size="22">D = dostępna</text>
+<text x="508" y="247" font-size="23" font-weight="bold">Wersja 2</text>
+<text x="508" y="279" font-size="19">D = tutaj · I = gdzie indziej</text>
+<text x="508" y="306" font-size="19">B = brak ustalenia</text>
+<rect x="30" y="352" width="292" height="134" rx="12" fill="white" stroke="#183c62" stroke-width="2"/>
+<text x="50" y="386" font-size="24" font-weight="bold">D · Tutaj</text>
+<text x="50" y="442" font-size="42" font-weight="bold">19 / 30</text>
+<rect x="334" y="352" width="292" height="134" rx="12" fill="white" stroke="#183c62" stroke-width="2"/>
+<text x="354" y="386" font-size="24" font-weight="bold">I · Gdzie indziej</text>
+<text x="354" y="442" font-size="42" font-weight="bold">7 / 30</text>
+<rect x="638" y="352" width="292" height="134" rx="12" fill="white" stroke="#183c62" stroke-width="2"/>
+<text x="658" y="386" font-size="24" font-weight="bold">B · Nieustalone</text>
+<text x="658" y="442" font-size="42" font-weight="bold">4 / 30</text>
+<rect x="30" y="511" width="900" height="91" rx="12" fill="#183c62"/>
+<text x="51" y="548" font-size="23" font-weight="bold" fill="white">Zmiana środka ≠ zmiana zasady</text>
+<text x="51" y="579" font-size="19" fill="white">Brak ustalenia ≠ niedostępność · nie orzekamy o uchyleniu prawa.</text>
+</g></svg>
