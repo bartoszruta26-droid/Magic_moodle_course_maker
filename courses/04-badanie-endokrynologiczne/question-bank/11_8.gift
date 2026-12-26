@@ -1,0 +1,71 @@
+::ENDO_11_08_01_rola::E oznacza zdarzenie, I udostępnienie wersji. Co opisuje I? {
+=Kiedy dana wersja stała się dostępna#Nie jest automatycznie chwilą zdarzenia.
+~Kiedy zdarzenie musiało wystąpić#To rola E, nie I.
+~Czas samego przesyłu#Brakuje informacji o wysłaniu.
+}
+
+::ENDO_11_08_02_porzadek::A ma E 10 i R 17, B ma E 12 i R 13. Który wcześniej dotarł? {
+=B#Czas R jest wcześniejszy mimo późniejszego E.
+~A#Wcześniejszy E nie oznacza wcześniejszego R.
+~Nie wiadomo#Oba R są podane na wspólnej osi.
+}
+
+::ENDO_11_08_03_luka::C ma E nieznany oraz R 14. Czy R zastępuje E? {
+=Nie#To odrębna rola znacznika.
+~Tak, chronologia pozostanie poprawna#Nie znamy E.
+~Tak, jeśli zapis E będzie zerem#Zero to fałszywy odczyt.
+}
+
+::ENDO_11_08_04_przesuniecie::Model t s+10. Dla s 15 jakie t? {
+=25#Dodajemy jawne przesunięcie.
+~15#Pominięto przesunięcie.
+~5#Zastosowano przeciwny znak.
+}
+
+::ENDO_11_08_05_tempo::Punkty s0,t10 oraz s20,t34. Jaki współczynnik b? {
+=1,2#Różnica t wynosi 24, s wynosi 20.
+~1#To ignoruje różne tempo przebiegu.
+~10#To przesunięcie a.
+}
+
+::ENDO_11_08_06_kontrola::Model z dwóch punktów przewiduje t50, trzeci punkt podaje 54. Co wnioskować? {
+=Stwierdzono niezgodność, przyczyna nieustalona#Potrzeba odróżnienia modelu i zapisów.
+~Trzeci punkt na pewno błędny#Nie znamy źródła rozbieżności.
+~Model potwierdzony#Przewidywanie różni się od zapisu.
+}
+
+::ENDO_11_08_07_przedzial::P ma przedział 10–14, Q 12–16. Co wynika ze znaczników? {
+=Nie ma ścisłego porządku z samych przedziałów#Zakresy pokrywają się.
+~P zawsze wcześniejsze#Może mieć 14, Q 12.
+~Q zawsze wcześniejsze#Może mieć 16, P 10.
+}
+
+::ENDO_11_08_08_domkniecie::U 14–16, V 16–18, końce włączone. Co wiadomo? {
+=U niepóźniejsze niż V, możliwa równość#Oba mogą mieć 16.
+~U zawsze ściśle wcześniejsze#Wartości mogą być równe.
+~V może być ściśle wcześniejsze#Najniższe V to 16, najwyższe U to 16.
+}
+
+::ENDO_11_08_09_kopia::P i później R to oryginał oraz jego kopia. Co daje relacja? {
+=Ustala porządek tej pary#Nie nadaje czasu innym obiektom.
+~Ustala wszystkie czasy na osi#Nie określa wartości liczbowych.
+~Tworzy drugie niezależne zdarzenie#Kopia jest wpisem obiegu.
+}
+
+::ENDO_11_08_10_liczniki::7 przesyłek dla 4 obiektów, 5 różnych par obiekt-wersja. Ile obiektów? {
+=Cztery#Identyfikator obiektu jest jednostką liczenia.
+~Siedem#To liczba przesyłek.
+~Pięć#To liczba różnych par.
+}
+
+::ENDO_11_08_11_pokrycie::Porównywalne E mają 2 z 4 obecnych, oczekiwano 5. Jaki udział wśród oczekiwanych? {
+=40 procent#Mianownik to pięć.
+~50 procent#To udział wśród obecnych.
+~80 procent#To kompletność obecności obiektów.
+}
+
+::ENDO_11_08_12_wersja::Dochodzi nowa wersja istniejącego obiektu. Co musi wzrosnąć? {
+=Liczba odrębnych wersji#Liczba obiektów nie musi się zmienić.
+~Liczba niezależnych obiektów#Wersja to nie nowy obiekt.
+~Liczba oczekiwanych obiektów#Wykaz pierwotny nie został zmieniony.
+}
