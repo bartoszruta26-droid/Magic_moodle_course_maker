@@ -133,6 +133,62 @@ Nie zamieniamy tych wartości w indywidualne prawdopodobieństwo choroby; rachun
 
 Grupa porównuje dwa hipotetyczne raporty o tej samej proporcji osób z cechą, ale różnym wieku obserwacji. Nie stwierdza równoważności ryzyka u rzeczywistych osób, ponieważ wiek, sposób doboru próby, definicja fenotypu i kontekst mogą zmieniać interpretację. Wykonanie ćwiczenia nie uprawnia do porad reprodukcyjnych, decyzji genetycznych ani zmiany terapii.
 
+
+## 10. Pracownia F — trzy wymiary wiarygodności testu
+
+[MedlinePlus – ocena trafności i użyteczności testu](https://medlineplus.gov/genetics/understanding/testing/validtest/) [10] pozwala odróżnić trzy pytania, które w reklamie łatwo zlać w jedno. Trafność analityczna dotyczy poprawnego wykrywania oznaczanego wariantu, trafność kliniczna związku wyniku z określonym stanem zdrowia, a użyteczność kliniczna konsekwencji zastosowania wyniku w opiece. Nie są to synonimy. Uczestnicy przygotowują trzy kolorowe arkusze i na każdym wpisują inny rodzaj dowodu. W ćwiczeniu nie wykonuje się badania ani nie ocenia rzeczywistych ofert laboratoryjnych.
+
+| Arkusz | Pytanie do źródła | Co pozostaje nierozstrzygnięte po samej odpowiedzi |
+| --- | --- | --- |
+| A | Czy w zadanym materiale metoda odróżnia wariant obecny od nieobecnego? | Czy w konkretnym wskazaniu wariant ma znaczenie kliniczne? |
+| B | Czy wykazano związek określonej cechy genomowej z określonym wynikiem zdrowotnym? | Czy postępowanie oparte na wyniku przynosi korzyść? |
+| C | Czy strategia wykorzystująca wynik poprawia istotne wyniki opieki w odpowiedniej populacji? | Czy korzyść dotyczy tej samej osoby, warunków i wskazania? |
+
+Prowadzący rozdaje trzy fikcyjne streszczenia. Pierwsze opisuje zgodność oznaczeń w powtarzanych pomiarach. Drugie przedstawia badanie związku określonej cechy z zachorowaniem. Trzecie porównuje strategie postępowania w grupach o jasno zdefiniowanych kryteriach włączenia. Zadaniem jest przyporządkowanie streszczeń do arkuszy oraz zapisanie jednego pytania na temat ograniczeń każdego badania. Nie przyznajemy jakości badaniu tylko dlatego, że obejmowało dużą próbę. Interesuje nas również dobór osób, sposób porównania, brakujące obserwacje i rzeczywisty cel badania.
+
+### 10.1. Rachunki na kartach z modelowymi mianownikami
+
+Na karcie laboratoryjnej A widnieje 80 obiektów oznaczonych jako mające umowną cechę referencyjną. Metoda modelowa zgadza się z tym oznaczeniem u 76 z nich. Druga karta zawiera 120 obiektów bez cechy referencyjnej, wśród których metoda poprawnie rozpoznaje 114. Student oblicza 76/80 = 95% oraz 114/120 = 95%. Zgodność całkowita to (76 + 114)/200 = 95%. To dane umowne, nie parametry istniejącej metody i nie uzasadnienie zamówienia testu. W szczególności nie obliczamy prawdopodobieństwa konkretnej choroby u pacjenta na podstawie tych kart: przedmiotem porównania jest oznaczenie cechy, a nie stan chorobowy.
+
+Następna karta pokazuje dwie hipotetyczne populacje. U 4 spośród 100 osób z grupy X i u 2 spośród 100 osób z grupy Y zaobserwowano w modelu pewien wynik w tym samym czasie. Różnica wynosi dwa punkty procentowe; iloraz proporcji to dwa. Samo hasło „dwukrotnie częściej” nie przekazuje wielkości różnicy, nie uwzględnia niepewności i nie dowodzi przyczynowości. Uczestnik formułuje jedno zdanie neutralne dla obu grup. Nie wolno przedstawiać tych liczb jako prognozy dla słuchacza kursu.
+
+### 10.2. Dyskusja o ryzyku wielogenowym
+
+W [słowniku NHGRI – Polygenic Risk Score](https://www.genome.gov/genetics-glossary/Polygenic-Risk-Score-PRS) [11] opisano wskaźnik wykorzystujący wiele informacji genomowych. Nie jest on wyczerpującą prognozą zdrowia. W fikcyjnym modelu dwa obiekty mają ten sam wynik wskaźnika, ale różny kontekst środowiskowy i wiek obserwacji. Student wyjaśnia, dlaczego samo porównanie wyniku nie pozwala obliczyć indywidualnego ryzyka. W dokumentacji zajęć odnotowuje populację, horyzont czasowy i brak informacji o dopasowaniu modelu. Nie wyprowadza rekomendacji suplementacyjnej ani rozpoznania z liczby podanej bez opisu metody.
+
+## 11. Pracownia G — przekład wyniku na uczciwy komunikat
+
+W poradnictwie genetycznym profesjonalny zespół pomaga zrozumieć możliwości, ograniczenia i następstwa badania. [CDC – Genetic Counseling](https://www.cdc.gov/genomics-and-health/counseling-testing/genetic-counseling.html) [12] opisuje zarówno wsparcie przed wyborem badania, jak i po uzyskaniu wyniku. Ten warsztat nie jest szkoleniem do samodzielnego poradnictwa genetycznego. Uczy natomiast przygotowania bezpiecznej rozmowy z osobą, która chce zrozumieć otrzymany dokument, i rozpoznawania granicy własnych kompetencji.
+
+### 11.1. Sześć nowych kart komunikacyjnych
+
+| Nr | Fikcyjna sytuacja | Oczekiwana odpowiedź i następny krok |
+| --- | --- | --- |
+| G1 | Raport marketingowy przedstawia wysoką zgodność techniczną jako dowód skuteczności diety. | Rozdzielić wykrywanie wariantu, jego związek z cechą i dowody korzyści ze strategii; nie rekomendować produktu. |
+| G2 | Wskaźnik wielogenowy podano bez populacji odniesienia i okresu prognozy. | Zapisać oba braki, nie przekładać wyniku na rokowanie; zachęcić do omówienia z właściwym specjalistą. |
+| G3 | Osoba żąda zapewnienia, że wynik ujemny wyklucza wszystkie rodzinne choroby. | Wyjaśnić zakres badania i granice wnioskowania oraz pozostawić ocenę dalszych wskazań zespołowi medycznemu. |
+| G4 | Uczestnik chce przesłać otrzymany raport do grupowego komunikatora. | Nie przesyłać dokumentu; do zajęć użyć niepowiązanej karty syntetycznej, omówić prywatność. |
+| G5 | Osoba obawia się, że niepewny wynik oznacza obowiązek powiadomienia wszystkich krewnych. | Nie stwierdzać takiego obowiązku na podstawie samego wyniku; omówić wątpliwość z uprawnionym zespołem, uszanować prywatność. |
+| G6 | Raport podaje dwa różne wyniki z różnych laboratoriów, bez wskazania porównywalności metod. | Zachować oba dokumenty i ich daty oraz pytania o zakres; nie wybierać samodzielnie wyniku „prawdziwego”. |
+
+W parach student A czyta kartę, student B odpowiada czterema krótkimi zdaniami: czego dotyczy wynik, czego nie wiemy, czego nie należy z niego wyprowadzać i jakie pytanie pozostawić kompetentnemu zespołowi. Obserwator odnotowuje, czy odpowiedź była zrozumiała bez odwoływania się do specjalistycznego słownictwa. Zamiana ról odbywa się z nową kartą; nie ujawniamy własnych historii rodzinnych. W rzeczywistej rozmowie należy respektować decyzję osoby o zakresie ujawnianych informacji, a nie wymuszać opowiadania o krewnych czy testach.
+
+### 11.2. Formularz zakończenia stacji
+
+- Identyfikator fikcyjnej karty i data zadania.
+- Główne pytanie, na które miał odpowiadać dokument; dokładny opis zakresu i rodzaju wyniku.
+- Jedno potwierdzone ograniczenie oraz jedna informacja potrzebna przed dalszą interpretacją.
+- Neutralny komunikat dla osoby zainteresowanej, bez obietnicy efektu leczenia.
+- Pytanie do właściwego specjalisty, bez wymogu udostępniania surowego pliku osobom postronnym.
+- Oznaczenie „nie rozstrzygnięto” tam, gdzie brakuje dowodów.
+
+Ocena 0–2 dla każdego z pięciu elementów: poprawność rozróżnienia trzech wymiarów, rachunki z właściwym mianownikiem, adekwatność języka, prywatność i granice kompetencji. Próg ćwiczeniowy 8/10 punktów, bez błędu krytycznego. Za krytyczne uznajemy zmianę postępowania medycznego zaleconą na podstawie karty fikcyjnej albo ujawnienie rzeczywistych danych. Po błędzie uczestnik powtarza zadanie na innej karcie, uzyskując informację zwrotną odnoszącą się do konkretnego zdania, nie do jego cech osobistych. To zaliczenie dydaktyczne, nie uprawnienie do wykonywania badań.
+
+
+### 11.3. Powtórzenie przy ograniczonym czasie rozmowy
+
+Na zakończenie prowadzący prosi o streszczenie karty G2 w ciągu pół minuty. Modelowa odpowiedź brzmi: „Ten dokument podaje wskaźnik, ale nie opisuje jego populacji odniesienia ani czasu prognozy. Nie wystarczy to do oceny ryzyka dla konkretnej osoby. Przygotujmy pytanie o te ograniczenia do osoby uprawnionej do interpretacji”. Następnie uczestnik dostaje informację, że poprzednie ustalenie było niepełne, i ma uzupełnić zapis, zamiast usuwać wcześniejszą adnotację. W ten sposób ćwiczy odpowiedzialne poprawianie dokumentacji bez fałszywego poczucia pewności.
+
 ## Bibliografia
 
 1. National Human Genome Research Institute. Talking Glossary of Genetic Terms [Internet]. https://www.genome.gov/genetics-glossary
@@ -145,5 +201,9 @@ Grupa porównuje dwa hipotetyczne raporty o tej samej proporcji osób z cechą, 
 
 8. National Library of Medicine. [If a genetic disorder runs in my family, what are the chances that my children will have the condition?](https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/), EN, dostęp 26.12.2026.
 9. National Library of Medicine. [What are reduced penetrance and variable expressivity?](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/), EN, dostęp 26.12.2026.
+
+10. National Library of Medicine. [How can I be sure a genetic test is valid and useful?](https://medlineplus.gov/genetics/understanding/testing/validtest/), EN, dostęp 26.12.2026.
+11. National Human Genome Research Institute. [Polygenic Risk Score (PRS)](https://www.genome.gov/genetics-glossary/Polygenic-Risk-Score-PRS), EN, dostęp 26.12.2026.
+12. Centers for Disease Control and Prevention. [Genetic Counseling](https://www.cdc.gov/genomics-and-health/counseling-testing/genetic-counseling.html), EN, dostęp 26.12.2026.
 
 Źródła sprawdzono 24 i 26.12.2026. **Status:** opracowanie do recenzji genetyka medycznego, weryfikacji obowiązujących przepisów ochrony danych i próbnego importu Moodle. Nie analizowano rzeczywistych genomów.
