@@ -5864,8 +5864,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/101_05_mapa_sakramentow_uzdrowienia.h5p)
 
 #### 101.6. Sakramenty służby komunii
-- Plik: `101_06_sakramenty_sluzby_komunii.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Plik: [101_06_sakramenty_sluzby_komunii.md](101_06_sakramenty_sluzby_komunii.md)
+- Status: materiał praktyczny w rozbudowie (752 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/101_06_mapa_sakramentow_sluzby.h5p)
 
 #### 101.7. Prawo kanoniczne
 - Plik: `101_07_prawo_kanoniczne.md`
