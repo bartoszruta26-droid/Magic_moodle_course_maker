@@ -1,0 +1,71 @@
+::PULM_9_10_ZNACZENIE_01::Ile kartek spełnia I w A {
+=3#A1 A5 A8 mają oba pola
+~7#Siedem spełnia L
+~4#Cztery spełniają J
+}
+
+::PULM_9_10_ZNACZENIE_02::Ile kartek spełnia J w A {
+=4#A2 A3 A6 A7 mają dokładnie jedno
+~3#Trzy mają oba
+~7#Siedem posiada co najmniej jedno
+}
+
+::PULM_9_10_ZNACZENIE_03::Jaka karta nie ma żadnego oznaczenia w A {
+=A4#Oba pola są oznaczone nie
+~A1#A1 ma oba
+~A2#A2 ma numer
+}
+
+::PULM_9_10_ZNACZENIE_04::Jak zaprzeczyć zdaniu każda ma numer {
+=Co najmniej jedna nie ma numeru#Wystarczy jeden wyjątek
+~Żadna nie ma numeru#To za mocne zaprzeczenie
+~Każda ma podpis#Dotyczy innego pola
+}
+
+::PULM_9_10_ZNACZENIE_05::Która karta obala zdanie każda ma co najmniej jedno {
+=A4#A4 nie ma żadnego
+~A5#A5 ma oba
+~A7#A7 ma numer
+}
+
+::PULM_9_10_ZNACZENIE_06::Które kartki są w R1 w C {
+=C1 C2 C3#Wymagany opis i przynajmniej jedna cecha
+~C1 C2 C3 C5 C7#To zbiór R2
+~C1 C2 C3 C4 C5#To zbiór R3
+}
+
+::PULM_9_10_ZNACZENIE_07::Które kartki różnią R2 od R1 {
+=C5 C7#Zakładka wystarcza w R2
+~C2 C3#Obie należą do R1 i R2
+~C1 C8#C1 spełnia oba, C8 żadne
+}
+
+::PULM_9_10_ZNACZENIE_08::Czy C4 spełnia R3 {
+=Tak#Opis wystarcza w R3
+~Nie#Opis ma wartość tak
+~Nie wiadomo#Wszystkie pola są znane
+}
+
+::PULM_9_10_ZNACZENIE_09::Czy D1 spełnia L w każdym uzupełnieniu {
+=Tak#Numer jest potwierdzony
+~Nie#Numer spełnia alternatywę
+~Nie wiadomo#Podpis nie rozstrzyga tego zdania
+}
+
+::PULM_9_10_ZNACZENIE_10::Czy D2 ma oba oznaczenia {
+=Fałszywe we wszystkich uzupełnieniach#Brak numeru wyklucza oba
+~Tak w każdym uzupełnieniu#Numer ma potwierdzony brak
+~Nierozstrzygnięte#Sam nieznany podpis nie zmienia tego wniosku
+}
+
+::PULM_9_10_ZNACZENIE_11::Co oznacza pytajnik w V1 {
+=Brak danych o własności#Wartość nieznana
+~Potwierdzony brak#To inne znaczenie
+~Potwierdzone istnienie#To inne znaczenie
+}
+
+::PULM_9_10_ZNACZENIE_12::Jak uprościć tekst bez utraty wspólnego warunku {
+=Wyraźnie zapisać go przed opcjami#Zachowuje zakres reguły
+~Usunąć wspólny warunek#Zmienia znaczenie
+~Zastąpić nie każda słowem żadna#To za mocne twierdzenie
+}
