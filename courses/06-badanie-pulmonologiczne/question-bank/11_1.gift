@@ -1,0 +1,71 @@
+::PULM_11_01_01::Ile pełnych par w stacji A {
+=Pięć#K1 K2 K3 K5 K8
+~Osiem#Osiem to cały zbiór
+~Trzy#Trzy to zgodne pary
+}
+
+::PULM_11_01_02::Ile zgodnych par w A przed korektą {
+=Trzy#K1 K3 K5
+~Pięć#Pięć to pełne pary
+~Siedem#Nie sumujemy odpowiedzi P
+}
+
+::PULM_11_01_03::Jaki możliwy zakres zgodnych par wśród ośmiu kart {
+=Trzy do sześciu#Trzy U mogą być zgodne
+~Pięć do siedmiu#Nie odpowiada tabeli
+~Dokładnie osiem#Dwie pary są rozbieżne
+}
+
+::PULM_11_01_04::Po potwierdzeniu D w K4 ile pełnych par {
+=Sześć#K4 staje się pełna
+~Pięć#To pierwotna liczba
+~Osiem#K6 i K7 pozostają niepełne
+}
+
+::PULM_11_01_05::Ile możliwości wypowiedzi W potwierdzonych w B {
+=Sześć#L1 L2 L3 L5 L7 L8
+~Cztery#Cztery to odpowiedzi R
+~Dwie#Dwie to pełne F
+}
+
+::PULM_11_01_06::Ile udostępnionych własnych odpowiedzi R potwierdzonych w B {
+=Cztery#L1 L2 L5 L7
+~Sześć#Sześć to możliwości W
+~Dwie#Dwie to F
+}
+
+::PULM_11_01_07::Po zmianie potwierdzeniu F dla L7 ile F wśród czterech odpowiedzi {
+=Trzy z czterech#Trzy rozstrzygają zakres
+~Dwie z czterech#To stan przed zmianą
+~Trzy z ośmiu#To mianownik całego zbioru
+}
+
+::PULM_11_01_08::Czy kopia R1 jest nowym własnym głosem {
+=Nie#To kopia tego samego zapisu
+~Tak#Nie zmienia pochodzenia
+~Tak gdy wydrukowano ponownie#Druk nie tworzy nowego głosu
+}
+
+::PULM_11_01_09::Dlaczego R3 nie rozstrzyga pełnego pytania C {
+=Inny czas#R3 dotyczy t1 nie t2
+~Brak litery B#Pytanie dotyczy A w t2
+~Źródło D jest gorsze#Nie oceniamy źródła przez rolę
+}
+
+::PULM_11_01_10::Dlaczego R4 nie rozstrzyga pełnego pytania C {
+=Inna wersja#R4 dotyczy V2 nie V1
+~Brak autora#Rola O jest podana
+~Brak odpowiedzi#Treść jest dostępna
+}
+
+::PULM_11_01_11::Co oznacza brak odpowiedzi D {
+=Brak rozstrzygnięcia#Nie znamy treści odpowiedzi
+~Odmowę całej współpracy#Nie wynika odmowa
+~Brak zdolności#Nie oceniamy zdolności
+}
+
+::PULM_11_01_12::Czy wypowiedź D o B w t4 odwołuje automatycznie A {
+=Nie#Aktualność A nieznana
+~Tak zawsze#Zakres B nie rozstrzyga A
+~Tak jeśli O woli B#Odrębne głosy
+}
