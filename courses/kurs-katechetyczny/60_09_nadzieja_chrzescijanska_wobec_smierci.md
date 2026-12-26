@@ -84,6 +84,80 @@ Przygotuj fikcyjny plan wsparcia zawierający uzgodniony cel, preferowaną form�
 
 [Bank sześciu pytań GIFT](question-bank/60_09.gift) stanowi ćwiczenie samokontroli. H5P pozostaje do przygotowania: proponowana forma Single Choice Set z objaśnieniem wyboru i alternatywą tekstową.
 
+## 8. Pracownia E: pamięć o zmarłych bez domniemania o ich losie
+
+Katecheza o nadziei chrześcijańskiej może pomagać w rozumieniu liturgii pogrzebu, ale sama lekcja nie jest liturgią ani nie udziela uczestnikom jakichkolwiek uprawnień do jej sprawowania. KKK 1684–1690 [6] przedstawia pogrzeb w perspektywie paschalnej. Wśród uczestników mogą być także osoby o różnym stopniu znajomości chrześcijańskiego języka wiary lub niewierzące. Dobór słów w materiale edukacyjnym powinien uwzględniać tę różnorodność bez zacierania treści nauczania Kościoła. Ważne jest odróżnienie modlitwy i powierzenia osoby Bogu od kategorycznego twierdzenia o jej ostatecznym losie.
+
+**Czas:** 35 minut. Uczestnicy przygotowują tekst fikcyjnej tablicy informacyjnej dotyczącej znaczenia pogrzebu chrześcijańskiego. Nie piszą obrzędów, nie odgrywają zmarłych, nie posługują się danymi rzeczywistej rodziny i nie przygotowują homilii do rzeczywistego pogrzebu. Prowadzący daje cztery hasła: nadzieja zmartwychwstania, wspólnotowa modlitwa, towarzyszenie w żałobie oraz pamięć o zmarłym. Każde hasło należy objaśnić jednym lub dwoma zdaniami, oddzielając oficjalne nauczanie od sposobu jego duszpasterskiego zastosowania.
+
+| Błędne zdanie na fikcyjnej tablicy | Zadanie redakcyjne |
+| --- | --- |
+| „Pogrzeb gwarantuje określony stan duszy osoby zmarłej” | Odróżnić modlitwę i nadzieję od twierdzenia o wyniku sądu Bożego |
+| „Każda osoba uczestnicząca przeżywa żałobę jednakowo” | Usunąć narzucenie uczuć i uznać indywidualny charakter przeżywania |
+| „Kto nie uczestniczy w nabożeństwie, nie zasługuje na pomoc” | Oddzielić dobrowolny udział w praktykach religijnych od troski o człowieka |
+| „Katecheta wykonuje wszystkie czynności związane z pogrzebem” | Określić zakres dydaktyki, pozostawiając obrzędy kompetentnym osobom |
+
+Przykładowy poprawiony podpis: pogrzeb chrześcijański ukazuje nadzieję w świetle zmartwychwstania Chrystusa, a wspólnota powierza zmarłego Bogu i może towarzyszyć bliskim. Nie określa indywidualnego losu osoby zmarłej. Uczestnicy sprawdzają, czy opis zachowuje treść katechizmu, a jednocześnie jest zrozumiały dla odbiorcy nieznającego terminologii teologicznej. W razie dyskusji uczestnik może powiedzieć, że nie podziela określonego przekonania; oceniana jest poprawność przedstawienia stanowiska, nie jego osobista deklaracja.
+
+## 9. Pracownia F: lektura opowieści o uczniach w drodze
+
+Przeczytany wcześniej fragment Ewangelii Jana można zestawić z opowiadaniem o uczniach idących do Emaus (Łk 24). Uczniowie przedstawieni są w drodze, rozmawiają o minionych wydarzeniach i stopniowo rozpoznają towarzyszącego im Chrystusa. Z perspektywy katechetycznej ważne jest zwrócenie uwagi na przebieg rozmowy i znaczenie tekstu, nie na wyprowadzanie uniwersalnej instrukcji psychologicznej z pojedynczej sceny biblijnej.
+
+[Grafika źródłowa: Rembrandt van Rijn, *Christ at Emmaus – the Larger Plate*, 1654](https://commons.wikimedia.org/wiki/File%3ARembrandt_van_Rijn%2C_Christ_at_Emmaus_-_the_Larger_Plate%2C_1654%2C_NGA_43415.jpg), National Gallery of Art, Wikimedia Commons, CC0 1.0, karta licencyjna zweryfikowana 26.12.2026. **Opis alternatywny:** grafika przedstawia Chrystusa i uczniów przy stole, w kompozycji wykorzystującej światło i cień. Odsyłacz do źródła, pliku nie kopiowano.
+
+Zadanie składa się z trzech rund:
+1. Odczytać ewangeliczną narrację i zidentyfikować jej postacie oraz kolejność wybranych wydarzeń.
+2. Przyjrzeć się grafice albo przeczytać jej opis. Wskazać, które elementy mają charakter wizualnej interpretacji autora i dlaczego nie wolno utożsamiać wszystkich szczegółów obrazu z dosłowną treścią tekstu.
+3. Przygotować neutralny komentarz dydaktyczny o uważnym słuchaniu i rozpoznawaniu potrzeb, nie odgrywając sceny religijnej ani nie udając liturgicznego łamania chleba.
+
+W fikcyjnej sytuacji grupa opisała uczniów jako osoby, w których nie występowały żadne trudne emocje. Uczestnik powinien powrócić do tekstu, zamiast przyjmować dogodną interpretację tylko dlatego, że temat lekcji dotyczy nadziei. Drugą pułapką jest przekonanie, że po jednej rozmowie trudne przeżycia każdej osoby powinny natychmiast ustąpić. Tekst ewangeliczny nie jest badaniem skuteczności wsparcia dla osób w żałobie. Nie należy przenosić jego przebiegu na określony harmonogram zmian emocji.
+
+## 10. Pracownia G: rzeczywisty plan pomocy bliskim
+
+W audiencji z 17 czerwca 2015 r. Franciszek rozważa doświadczenie śmierci w rodzinie i potrzebę współczucia [7]. Wskazuje na możliwość przeżywania smutku bez podważania chrześcijańskiej nadziei. W ćwiczeniu uczestnik nie przywołuje własnej straty, ale przygotowuje plan wsparcia dla anonimowych fikcyjnych osób. Materiał NHS [8] opisuje zróżnicowanie reakcji na żałobę i możliwości szukania pomocy; dotyczy informacji o zdrowiu, nie doktryny religijnej. Brytyjskie numery i tryb pomocy nie zastępują odpowiednich polskich służb.
+
+Prowadzący przedstawia fikcyjną rodzinę, w której trzy osoby zgłaszają różne potrzeby: jedna chce rozmawiać z kimś zaufanym, druga prosi o pomoc w zorganizowaniu codziennych zakupów, trzecia nie chce w tej chwili kontaktu. Zespół ma przyporządkować każdej potrzebie możliwy rodzaj odpowiedzi. Nie tworzy się wspólnego obowiązkowego harmonogramu żałoby. Gdy ktoś odmawia kontaktu, należy przyjąć decyzję i nie publikować informacji o powodach tej odmowy.
+
+| Potrzeba fikcyjnej osoby | Możliwa odpowiedź | Warunek |
+| --- | --- | --- |
+| Wysłuchanie | Krótka rozmowa z osobą wybraną przez zainteresowanego | Zgoda i możliwość zakończenia rozmowy |
+| Wsparcie w zwykłych czynnościach | Oferta konkretnej pomocy organizacyjnej | Uzgodniony zakres i wykonalność |
+| Kontakt duchowy | Przekazanie możliwości rozmowy z duszpasterzem | Wola osoby, potwierdzony termin |
+| Potrzeba specjalistycznego wsparcia | Informacja o drodze kontaktu z właściwym specjalistą | Rzetelna informacja, brak obietnic wyniku |
+| Bezpośrednie zagrożenie | Natychmiastowe zapewnienie właściwej pomocy | Nie czekać na dalsze ustalenia duszpasterskie |
+
+W drugim kroku zespół dobiera realistyczne daty wykonania uzgodnionych czynności. Na karcie zapisano trzy zaproponowane rozmowy, z których dwie potwierdzono, ale odbyła się jedna. Liczba wykonanych rozmów wynosi 1, czyli 1/3 wszystkich propozycji i 1/2 potwierdzonych terminów. Te proporcje nie mierzą stanu duchowego, jakości więzi ani nasilenia żałoby. Służą jedynie sprawdzeniu statusu planu organizacyjnego. Jeżeli osoba rezygnuje z rozmowy, nie oznacza to niepowodzenia wsparcia. Należy w dokumentacji odróżnić dobrowolną rezygnację od braku możliwości wykonania uzgodnionej pomocy.
+
+### Krótka karta rozmowy
+
+Uczestnik zapisuje: wyrażona potrzeba, słowa proponowanego wsparcia, potwierdzona zgoda, ograniczenie, uzgodniony kolejny krok. Nie zbiera historii chorób ani treści osobistej spowiedzi. Oceniający sprawdza czy odpowiedź jest proporcjonalna i czy nie stwarza fałszywego zobowiązania. W każdym ćwiczeniu można zmienić temat na neutralną organizację pomocy, jeżeli uczestnik nie chce pracować z przykładem dotyczącym śmierci.
+
+## 11. Pracownia H: język wyjaśnienia dla różnych odbiorców
+
+Przygotuj trzy krótkie opisy pojęcia nadziei chrześcijańskiej: dla osoby rozpoczynającej kurs, dla osoby znającej Katechizm i dla osoby, która nie utożsamia się z chrześcijaństwem, ale chce zrozumieć jego nauczanie. Wszystkie trzy powinny przekazywać tę samą zasadniczą treść, różnią się jednak zakresem terminologii. Przy odbiorcy nieznającym języka religijnego wyjaśnij, że zmartwychwstanie stanowi przedmiot wiary, a nie twierdzenie o aktualnym wyniku leczenia. Przy odbiorcy znającym doktrynę można odwołać się do numerów Katechizmu. Nie ocenia się osób na podstawie ich akceptacji tekstu.
+
+Zadanie końcowe: napisz jedno zdanie, które stanowi informację teologiczną, jedno będące propozycją towarzyszenia i jedno zawierające prawdziwe ograniczenie możliwości osoby pomagającej. Prowadzący zaznacza je trzema oznaczeniami tekstowymi, a nie samymi kolorami. Obserwator sprawdza, czy uczestnik nie pomylił wypowiedzi o wierze z przewidywaniem medycznym oraz czy propozycja pomocy zostawia możliwość odmowy.
+
+## 12. Próba redakcyjna: karta informacyjna dla wspólnoty
+
+Uczestnicy przygotowują krótki, fikcyjny komunikat o dobrowolnym spotkaniu edukacyjnym dotyczącym nadziei chrześcijańskiej. Ma być jasne, że spotkanie nie jest terapią lub poradą medyczną, nie jest obrzędem i nie wymaga opowiadania o własnej stracie. Zaproszenie powinno zawierać cel, orientacyjny czas oraz informację, że uczestnik może opuścić zajęcia lub skorzystać z neutralnej alternatywy. Nie obiecujemy zmiany przeżyć po jednej lekcji. Nie umieszczamy zdjęć lub historii osób pogrążonych w żałobie.
+
+W drugim etapie partner przegląda język komunikatu. Wyróżnia zdania, które przekazują treść chrześcijańskiego nauczania, oraz zdania, które określają realną organizację zajęć. Jeśli tekst sugeruje, że udział jest nakazany dla osób wierzących lub że odmowa dowodzi określonej kondycji duchowej, należy go przepisać. Jeżeli w materiale znalazła się obietnica bezpieczeństwa emocjonalnego, zastępuje się ją opisem konkretnych środków ochrony i możliwością przerwania udziału. Nie gwarantujemy indywidualnych reakcji.
+
+| Pole przeglądu | Pytanie kontrolne |
+| --- | --- |
+| Cel | Czy wiadomo, czego można się nauczyć i czego spotkanie nie zapewnia? |
+| Dobrowolność | Czy możliwe jest odmówienie udziału lub ujawniania przeżyć? |
+| Źródła | Czy twierdzenia doktrynalne mają rzeczywiste odsyłacze? |
+| Bezpieczeństwo | Czy opisano adekwatną reakcję na zagrożenie bez opóźniania pomocy? |
+| Dostępność | Czy tekst jest zrozumiały bez obrazu, nagrania i kolorów? |
+
+**Samoocena:** uczestnik oddaje dwie wersje komunikatu i notatkę o jednej istotnej zmianie. Przykład: błędne zdanie sugerujące natychmiastową ulgę zastąpiono opisem kontaktu, który można zaproponować, ale nie obiecywać jego efektu. Prowadzący ocenia poprawność podanych źródeł i zgodność z granicami roli, nie pyta o doświadczenie religijne osoby. Jeśli w toku zajęć ktokolwiek zgłasza potrzebę rzeczywistej pomocy, należy potraktować ją odrębnie od zadania i umożliwić uzyskanie właściwego wsparcia.
+
+**Zadanie domowe:** przygotować anonimowy opis różnicy między pamięcią o zmarłych, treścią katolickiej nadziei i pomocą organizacyjną żyjącym. Do każdej części przypisać źródło lub nazwać ją własną propozycją działania. Nie organizować prawdziwej wizyty ani kontaktu z rodziną w ramach zaliczenia.
+
+Wszystkie prace można oddać w formie tekstowej. Osoba korzystająca z alternatywnego zadania analizuje wyłącznie język i atrybucję źródeł; wymagania merytoryczne pozostają takie same, bez obowiązku ujawniania przeżyć.
+
 ## Źródła
 
 1. KKK. [Zmartwychwstanie ciała](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_11.index.html), 988–991, EN.
@@ -91,5 +165,10 @@ Przygotuj fikcyjny plan wsparcia zawierający uzgodniony cel, preferowaną form�
 3. KKK. [Ostatnia Pascha chrześcijanina](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_2/i_the_christians_last_passover.index.html), 1681–1683, EN.
 4. Benedykt XVI. [Spe salvi](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html), 30.11.2007, nr 35–39, PL.
 5. WHO. [Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care), EN.
+
+6. KKK. [Celebration of Funerals](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_2/ii_the_celebration_of_funerals.html), 1684–1690, EN.
+7. Franciszek. [Audiencja: The family – Death](https://www.vatican.va/content/francesco/en/audiences/2015/documents/papa-francesco_20150617_udienza-generale.html), 17.06.2015, EN.
+8. NHS. [Get help with grief after bereavement or loss](https://www.nhs.uk/mental-health/feelings-symptoms-behaviours/feelings-and-symptoms/grief-bereavement-loss/), EN, poradnik informacyjny.
+9. Rembrandt van Rijn. [Christ at Emmaus – the Larger Plate](https://commons.wikimedia.org/wiki/File%3ARembrandt_van_Rijn%2C_Christ_at_Emmaus_-_the_Larger_Plate%2C_1654%2C_NGA_43415.jpg), 1654, NGA, CC0.
 
 Dostęp 26.12.2026. Materiał do dalszego pogłębienia oraz niezależnej recenzji; rzeczywisty H5P i import Moodle nie zostały wykonane.
