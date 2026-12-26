@@ -1,0 +1,71 @@
+::ENDO_FORM_11_10_SKALA_01::Sześcian a 2u ma pole {
+=24u²#Sześć ścian po 4u²
+~8u²#To liczba objętości
+~12u²#Pominięto część powierzchni
+}
+
+::ENDO_FORM_11_10_SKALA_02::Wzrost każdej krawędzi dwukrotnie zwiększa objętość {
+=Ośmiokrotnie#Objętość skaluje się sześciennie
+~Dwukrotnie#To długość
+~Czterokrotnie#To pole
+}
+
+::ENDO_FORM_11_10_SKALA_03::Iloraz S/V ma wymiar {
+=Odwrotności długości#Pole dzielimy przez objętość
+~Procentu#Nie jest bezwymiarowy
+~Pola#Iloraz ma inny wymiar
+}
+
+::ENDO_FORM_11_10_SKALA_04::W E3 suma objętości wynosi {
+=216u³#27 brył po 8u³
+~648u³#To wartość sumy pól
+~27u³#To liczba modeli
+}
+
+::ENDO_FORM_11_10_SKALA_05::Pole sumaryczne E3 w porównaniu z E1 jest {
+=Trzykrotnie większe#648 podzielone przez 216
+~27 razy większe#To liczba elementów
+~Niezmienione#Objętość jest niezmieniona, nie pole
+}
+
+::ENDO_FORM_11_10_SKALA_06::Przy 64 sześcianach i objętości 216u³ krawędź to {
+=1,5u#Pierwiastek sześcienny z 216/64
+~3u#To krawędź E2
+~4u#Nie spełnia warunku objętości
+}
+
+::ENDO_FORM_11_10_SKALA_07::Jedna para pełnego styku modeli 1u odejmuje {
+=2u²#Dwie ściany po 1u²
+~1u²#Pominięto drugą ścianę
+~2u³#To jednostka objętości
+}
+
+::ENDO_FORM_11_10_SKALA_08::W układzie R o 12 parach S_ext wynosi {
+=24u²#48 minus 24
+~48u²#To suma pól rozłącznych
+~12u²#To liczba par
+}
+
+::ENDO_FORM_11_10_SKALA_09::Sama liczba styków częściowych pozwala {
+=Nie wyznaczamy pola bez wielkości styku#Potrzeba zakresu kontaktu
+~Zawsze obliczyć pole zewnętrzne#Brak pól kontaktu
+~Ustalić objętość rzeczywistą#Nie wynika z liczby par
+}
+
+::ENDO_FORM_11_10_SKALA_10::X i Y mają średnią krawędź 2u, co wynika {
+=Nie muszą mieć tej samej sumy pól#Wykładniki powodują zależność od rozkładu
+~Mają identyczne pola#X i Y stanowią kontrprzykład
+~Mają identyczne objętości#32 i 56 są różne
+}
+
+::ENDO_FORM_11_10_SKALA_11::Dla Y średnia indywidualnych ilorazów to {
+=4/u#Każda bryła ma równą wagę
+~15/7/u#To iloraz sum
+~2/u#To iloraz większej bryły
+}
+
+::ENDO_FORM_11_10_SKALA_12::Poprawne twierdzenie o E3 dotyczy {
+=Suma pól idealnych modeli wynosi 648u²#Wniosek pozostaje w zakresie geometrii
+~Udowodnione działanie kliniczne#Brak dowodów klinicznych
+~Gwarantowane właściwości materiału#Brak dowodu innych własności
+}
