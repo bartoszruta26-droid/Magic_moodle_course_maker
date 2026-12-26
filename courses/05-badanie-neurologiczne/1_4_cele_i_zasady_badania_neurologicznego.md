@@ -914,6 +914,25 @@ Przygotuj krótkie wyjaśnienie dla pacjenta, które obejmuje:
 
 ---
 
+
+### 20.6. Zadanie praktyczne 5 – zamknięta pętla komunikacji
+
+W narzędziu [AHRQ TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) (EN) opisano potwierdzanie poprawnego odbioru komunikatu poprzez odpowiedź zwrotną. Odbiorca powtarza kluczowe informacje, a nadawca potwierdza ich zgodność albo poprawia rozbieżność. W fikcyjnym zadaniu nie wykonujemy badania pacjenta i nie ustalamy rozpoznania. Ćwiczymy przekazanie obserwacji, czasu, źródła i ograniczeń z zachowaniem pilności.
+
+| Karta | Wiadomość nadawcy i odpowiedź zwrotna | Co trzeba poprawić |
+|---|---|---|
+| Z1 | „Nowe osłabienie po prawej”; odbiorca powtarza „po lewej” | Natychmiast sprostuj stronę, nie opóźniając pilnej ścieżki. |
+| Z2 | „Ostatni raz bez zgłaszanych zmian o 08:00, objaw zauważono o 09:10”; odbiorca mówi „początek o 09:10” | Oddziel ostatni znany stan bez objawu od czasu zauważenia; dokładny początek nieustalony. |
+| Z3 | „Nie oceniono słuchu”; odpowiedź „słuch prawidłowy” | Brak badania nie jest wynikiem prawidłowym. |
+| Z4 | „Odczyt pochodzi z poprzedniej wizyty”; odpowiedź „dzisiejszy wynik” | Powtórz datę i ograniczenie aktualności. |
+| Z5 | „Przekazano prośbę o ocenę”; odpowiedź „badanie zakończono” | Odbiór komunikatu nie jest wykonaniem czynności. |
+| Z6 | Nasilający się objaw alarmowy; odbiorca proponuje najpierw zakończenie tabeli | Właściwa pilna pomoc ma pierwszeństwo. |
+
+W karcie Z2 różnica pomiędzy godzinami wynosi 70 minut. Nie jest to potwierdzony czas trwania objawu ani wskazanie do określonej terapii. Uczestnik przekazuje oba czasy wraz z ich znaczeniem i źródłem. W warunkach rzeczywistego podejrzenia udaru konieczne jest natychmiastowe uruchomienie właściwej pomocy; nie czeka się na odtwarzanie osi czasu.
+
+**Ilustracja źródłowa:** [AHRQ, Closed-Loop Communication](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/loop.html), EN, oficjalny schemat trzech etapów; odsyłacz, nie kopia, warunki ponownego użycia konkretnej ilustracji niepotwierdzone. **Opis alternatywny:** nadawca przekazuje wiadomość, odbiorca potwierdza jej znaczenie, nadawca sprawdza poprawność odbioru. Na karcie zaliczenia każdy z tych etapów ma odrębne pole. Jeśli odpowiedzi brak, zapisz to wprost i postępuj według odpowiedniej ścieżki, nie oznaczaj przekazania jako zakończonego.
+
+
 ## 21. Najważniejsze zasady do zapamiętania
 
 - Badanie neurologiczne zaczyna się od oceny bezpieczeństwa i określenia problemu.
@@ -969,6 +988,8 @@ Poniższe źródła służą do dalszego pogłębiania wiedzy. Wytyczne należy 
 
 11. NICE. **Rationale: recommendations for adults aged over 16 – NG127**.  
     https://www.nice.org.uk/guidance/ng127/chapter/rationale-recommendations-for-adults-aged-over-16
+
+12. Agency for Healthcare Research and Quality. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) i [Closed-Loop Communication](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/loop.html). EN, dostęp 26.12.2026.
 
 ### Uwagi do korzystania ze źródeł
 
