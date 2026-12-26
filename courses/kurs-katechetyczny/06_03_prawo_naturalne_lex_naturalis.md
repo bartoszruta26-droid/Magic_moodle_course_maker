@@ -71,6 +71,27 @@ Wypełnij kartę przypadku: (1) co jest potwierdzonym faktem; (2) jakie dobro wy
 
 Obserwator ocenia 0–2 pkt za każde z sześciu pól. Próg roboczy 10/12. Usprawiedliwienie krzywdzenia przez częstość zachowania, wymuszanie deklaracji wiary albo przypisywanie sobie niepotwierdzonej władzy jest błędem wymagającym poprawy niezależnie od sumy. Zaliczenie oznacza umiejętność analizy w symulacji dydaktycznej, nie formalne uprawnienie do wydawania orzeczeń.
 
+## 6. Pracownia D — powszechna zasada a różnorodne okoliczności
+
+[KKK 1957–1960](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html) [2] wyjaśnia, że stosowanie prawa naturalnego wymaga namysłu nad warunkami życia i okolicznościami, a rozpoznaniu zasad mogą towarzyszyć ograniczenia poznania człowieka. W polskiej wersji dokumentu Międzynarodowej Komisji Teologicznej [W poszukiwaniu etyki uniwersalnej: nowe spojrzenie na prawo naturalne (2009)](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html) [7] można rozważyć związek wspólnych wartości z różnorodnością kulturowych i historycznych sposobów realizacji. Refleksja teologiczna komisji nie rozstrzyga indywidualnych spraw prawnych i nie jest dokumentem o identycznej randze co Katechizm.
+
+Fikcyjna wspólnota prowadzi dwa ośrodki edukacyjne. Jeden ma dostęp do transportu publicznego, drugi ma ograniczoną liczbę połączeń. Przyjęto wspólną zasadę rzetelnej dostępności, lecz konkretne działania organizacyjne mogą się różnić. Uczestnik wskazuje jedno uzasadnienie wspólnego dobra i dwa środki stosowne do różnych warunków. Nie ogłasza, że forma zastosowana w jednym ośrodku jest niezmiennym przykazaniem dla wszystkich innych. Nie wprowadza również na podstawie różnicy środków wniosku, że godność osób nie wymaga ochrony.
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| PN7 | Różnica godzin otwarcia została uznana za dowód odmiennych zasad moralnych. | Odróżnić dobro od sposobu organizacji. |
+| PN8 | Zasłyszany opis potrzeb uznano za potwierdzone dane. | Ustalić źródło oraz brakującą informację. |
+| PN9 | W imię dostępności zaproponowano ujawnianie prywatnych danych wszystkim uczestnikom. | Rozważyć właściwy środek i proporcjonalność informacji. |
+| PN10 | Z popularności zwyczaju wyprowadzono pewność jego słuszności. | Odróżnić opis od normy. |
+| PN11 | Nowe dane wskazują barierę, lecz regulaminu nie poddano weryfikacji. | Sprawdzić możliwość korekty stosowania zasady. |
+| PN12 | Własną intuicję nazwano bezpośrednio nieomylnym rozstrzygnięciem. | Przedstawić uzasadnienie i właściwą granicę kompetencji. |
+
+W modelu A z dziesięciu zaplanowanych materiałów osiem udostępniono w dwóch formatach, w B sześć. Różnica wynosi 20 punktów procentowych, nie dowodzi jednak, że każdy potrzebujący uzyskał dostęp. Właściwa kontrola obejmuje także przydatność formatu i możliwość korekty. Te liczby nie są oceną godności ani stanu moralnego człowieka.
+
+## 7. H5P — od faktu do korekty
+
+[Interaktywna infografika H5P do pilotażu](h5p/06_03_mapa_prawa_naturalnego.h5p) łączy cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela §6 i wcześniejszy schemat. Nie rozstrzyga osobistych spraw sumienia ani nie nadaje uprawnień. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Ćwiczenie nie zmienia wcześniejszych kryteriów zaliczenia.
+
 ## Bibliografia
 
 1. Tomasz z Akwinu. *Summa theologiae*, I-II, q. 91, a. 2. https://www.newadvent.org/summa/2091.htm
@@ -80,4 +101,6 @@ Obserwator ocenia 0–2 pkt za każde z sześciu pól. Próg roboczy 10/12. Uspr
 5. Międzynarodowa Komisja Teologiczna. In Search of a Universal Ethic: A New Look at the Natural Law. 2009. https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_en.html
 6. Tomasz z Akwinu. *Summa theologiae*, I-II, q. 95, a. 2. https://www.newadvent.org/summa/2095.htm
 
-Status: opracowanie praktyczne do recenzji; nie spełnia jeszcze całego standardu objętości lekcji, wymaga rozwinięcia, multimediów, walidacji diagramu i próbnego importu Moodle.
+7. Międzynarodowa Komisja Teologiczna. [W poszukiwaniu etyki uniwersalnej: nowe spojrzenie na prawo naturalne](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html), 2009, PL; dostęp 26.12.2026. Ponownie odczytano [2], bez reprodukcji.
+
+Status: opracowanie praktyczne do recenzji; nie spełnia jeszcze całego standardu objętości lekcji, wymaga dalszego rozwinięcia, recenzji H5P, walidacji diagramu i próbnego importu Moodle.
