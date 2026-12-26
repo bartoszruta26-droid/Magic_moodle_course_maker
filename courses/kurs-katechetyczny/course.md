@@ -355,7 +355,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.15. Porównanie pojęć: Kościół domowy, parafia, diecezja, subdiecezja i wspólnota sui iuris
 - Plik: `05_15_porownanie_pojec_kosciol_domowy_parafia_diecezja_subdiecezja_i_wspolnota_sui_iuris.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (774 słów treści); do porównania z oryginałem i recenzji
+- [Materiał praktyczny](05_15_porownanie_pojec_kosciol_domowy_parafia_diecezja_subdiecezja_i_wspolnota_sui_iuris.md)
+- [Pakiet H5P do pilotażu](h5p/05_15_mapa_pojec.h5p)
 
 ## Moduł 2. Prawo Boże, naturalne, rodowe, rodzinne i osobowe
 
