@@ -124,6 +124,38 @@ Zadanie końcowe: opracuj cztery fikcyjne karty przekazu na podstawie stacji i z
 
 **Projekt H5P (tekstowy, nie pakiet):** osiem pytań opartych na przypadkach z 7.11.9, trzy możliwości wyboru następnego kroku. Przykład: „Odbiorca prawidłowo powtórzył treść, lecz nie przejął zadania. Co zapisujesz?”. Prawidłowa odpowiedź: odbiór i zrozumienie potwierdzone, odpowiedzialność nadal do ustalenia. Odpowiedź „zadanie zamknięte” myli dwa różne stany. Kolejne pytania powinny odróżniać wynik oczekiwany, skorygowany, nieporównywalny i brak pomiaru. Przed tworzeniem ćwiczenia w Moodle należy sprawdzić dostępność klawiaturową, poprawność informacji zwrotnej oraz zgodność terminologii z placówką.
 
+
+## 7.11.12. Pracownia E: zgodność listy leków i suplementów przy przekazie
+
+Przejście między zespołami jest okazją do wykrycia rozbieżności w informacjach o stosowanych preparatach. Lista przepisana z dawnego dokumentu nie musi opisywać tego, co osoba rzeczywiście stosuje obecnie. Z kolei deklaracja pacjenta nie jest tożsama z potwierdzeniem aktualnego zlecenia. W raporcie WHO [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) podkreślono potrzebę uporządkowanych działań, jakości informacji i współpracy z pacjentami. W warsztacie nie uzgadniamy decyzji terapeutycznych, lecz dokumentujemy różnice i przekazujemy je osobie uprawnionej do rozstrzygnięcia.
+
+Uczestnicy otrzymują trzy fikcyjne karty: listę ze skierowania, relację pacjenta oraz nowszy plan specjalistyczny. Nazwy preparatów są oznaczone literami, żaden przykład nie zawiera dawkowania. Każda karta ma datę oraz autora lub źródło. Zadaniem jest zidentyfikowanie zgodności, niewiadomych i rozbieżności. Nie wolno usunąć rozbieżnej pozycji tylko po to, aby dwie listy pasowały do siebie.
+
+| Karta | Skierowanie | Relacja pacjenta | Następna czynność w symulacji |
+|---|---|---|---|
+| A | Preparat A | Pacjent potwierdza stosowanie | Zatrzymać oba źródła i przekazać do oceny |
+| B | Preparat B | Pacjent nie jest pewien aktualności | Zaznaczyć niewiadomą, nie deklarować odstawienia |
+| C | Brak wpisu | Pacjent wymienia suplement C | Udokumentować relację i przekazać informację zespołowi |
+| D | Preparat D w dawnej liście | Nowszy dokument zawiera odmienny plan | Przekazać rozbieżność do wyjaśnienia |
+
+Podczas omawiania karty C zwróć uwagę na informacje o suplementach, również tych przyjmowanych bez recepty. FDA opisuje możliwość zakłócenia wyników niektórych badań laboratoryjnych przez biotynę. Nie oznacza to, że każdy wynik jest błędny ani że suplement trzeba samodzielnie odstawić. W konkretnej sytuacji osoba uprawniona ustala znaczenie preparatu, metodę oznaczenia oraz dalsze postępowanie. Źródło: [FDA — Biotin Interference with Troponin Lab Tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference); strona dotyczy między innymi oznaczeń troponiny, dlatego nie należy przenosić wymienionych tam testów automatycznie na oznaczenia hormonalne.
+
+Przećwicz trzyczęściowy zapis: co wynika z każdego źródła, co pozostało nierozstrzygnięte, komu zgłoszono problem. W przypadku stanu nagłego nie zatrzymuj przekazu w celu porównania wszystkich kart. Zgłoszenie bezpośrednio zaobserwowanego stanu ma pierwszeństwo, a dane o lekach przekazujemy w miarę dostępności zgodnie z procedurą.
+
+## 7.11.13. Pracownia F: informacja o przygotowaniu do badania
+
+W ćwiczeniu nie wykonuje się żadnego badania ani nie modyfikuje zachowania żywieniowego kursantów. Pacjent otrzymał fikcyjne zaproszenie na badanie planowe, ale nie jest pewien, czy obowiązują go konkretne warunki przygotowania. Recepcja przekazała termin, a w dokumentacji widnieje osobna instrukcja wymagająca sprawdzenia. Uczestnik identyfikuje dokument obowiązujący w danej sytuacji, nie ustala sam czasu postu, nie zaleca pominięcia leków. Jeżeli instrukcja jest nieczytelna albo sprzeczna, kieruje pytanie do odpowiedzialnego zespołu.
+
+AHRQ w [Health Literacy Universal Precautions Toolkit, wyd. 3, narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) omawia sprawdzanie zrozumienia także w organizacji kolejnych wizyt. **Ilustracja źródłowa:** [schemat metody teach-back w podręczniku AHRQ](https://www.ahrq.gov/sites/default/files/wysiwyg/health-literacy/3rd-edition-toolkit/health-literacy-toolkit-third-edition.pdf), opis wersji trzeciej. **Opis alternatywny:** proces obejmuje przekaz krótkiej informacji, odtworzenie własnymi słowami oraz zmianę sposobu objaśnienia, jeśli zrozumienie jest niepełne. Odsyłacz do oficjalnej publikacji w języku angielskim, bez kopiowania grafiki; warunków redystrybucji konkretnej ilustracji nie potwierdzono.
+
+Przygotuj fikcyjną rozmowę, w której pierwsza instrukcja jest zbyt ogólna. Odbiorca może odpowiedzieć, że nie wie, do kogo się zwrócić. Nie traktuj takiej odpowiedzi jako nieprzestrzegania zaleceń. Wyjaśnij części organizacyjne, a kwestie kliniczne pozostaw właściwemu specjaliście. Na koniec poproś o opis następnego kroku własnymi słowami. Zapisz, czy wiadomo, do kogo skierować pytanie i kiedy oczekuje się odpowiedzi, ale nie deklaruj zakończenia konsultacji, gdy jej jeszcze nie wykonano.
+
+### Kontrola jakości przekazów
+
+Zespół analizuje dziesięć fikcyjnych przypadków. W ośmiu potwierdzono odbiór wiadomości, w sześciu przejęto zadanie, w czterech potwierdzono wykonanie. Uczestnicy obliczają trzy osobne wskaźniki: 80%, 60% i 40% wszystkich przypadków. Wskaźnik wykonania wśród przejętych zadań wynosi 4/6, około 66,7%; nie jest to 40%. Każdy wskaźnik wymaga podania mianownika i definicji stanu. W przypadku zaległych czynności nie należy tworzyć sztucznych potwierdzeń, aby osiągnąć pożądany wynik. Dane to pomoc w uczeniu się procedury, nie ocena bezpieczeństwa prawdziwej placówki.
+
+[Bank ośmiu pytań GIFT](question-bank/7_11.gift) stanowi tekstową wersję sprawdzianu. Uczestnik powinien potrafić nazwać brakujące dane i właściwy sposób przekazu, nawet gdy nie może postawić rozpoznania. H5P pozostaje projektem do późniejszego przygotowania i testów.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Zasady wezwania pomocy w Polsce](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).
@@ -131,3 +163,6 @@ Zadanie końcowe: opracuj cztery fikcyjne karty przekazu na podstawie stacji i z
 3. Agency for Healthcare Research and Quality. TeamSTEPPS: Check-Back (or Repeat-Back) [Internet; cyt. 4 gru 2026]. [Instrukcja metody](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html).
 
 4. AHRQ. [Communication: Overview of Key Concepts and Tools](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html); [SBAR in Inpatient Medical Teams](https://www.ahrq.gov/teamstepps-program/resources/additional/sbar.html). Dostęp 26.12.2026. Narzędzia szkoleniowe w kontekście amerykańskim.
+5. WHO. [Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9). 2019.
+6. FDA. [Biotin interference with troponin lab tests](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference). Dostęp 26.12.2026.
+7. AHRQ. [Health Literacy Universal Precautions Toolkit: Use the Teach-Back Method](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). Wyd. 3. Dostęp 26.12.2026.

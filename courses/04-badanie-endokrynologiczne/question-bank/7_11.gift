@@ -1,0 +1,40 @@
+::END_07_11_01::Raport oczekujący nie został jeszcze udostępniony. Jak to zapisać? {
+=Oczekujący, z odpowiedzialnością za sprawdzenie#Brak raportu nie oznacza prawidłowego wyniku.
+~Wynik prawidłowy#Nie znamy wartości.
+~Zadanie wykonane#Brak potwierdzenia zakończenia.
+}
+::END_07_11_02::Odbiorca powtórzył treść, lecz nie przejął zadania. Co potwierdzono? {
+=Poprawny odbiór informacji#Przejęcie wymaga odrębnego ustalenia.
+~Wykonanie zadania#Odbiór nie oznacza wykonania.
+~Rozpoznanie choroby#Nie wynika z odczytu.
+}
+::END_07_11_03::W raporcie skorygowano jednostkę. Jak postąpić? {
+=Przekazać korektę właściwemu odbiorcy i zachować wersje#Korekta powinna być odtwarzalna.
+~Usunąć poprzedni ślad#Zaciera przebieg przekazu.
+~Zignorować korektę#Może mieć znaczenie dla interpretacji.
+}
+::END_07_11_04::Próbkę pobrano o 23:40, raport dostępny następnego dnia o 00:25. Jaki odstęp? {
+=45 minut#20 minut do północy i 25 po północy.
+~25 minut#Pominięto czas przed północą.
+~85 minut#Błędny rachunek.
+}
+::END_07_11_05::Zgłoszono nagłe pogorszenie bez dostępnego pomiaru. Co ma pierwszeństwo? {
+=Zgłoszenie według pilności i procedury#Brak pomiaru nie wyklucza zagrożenia.
+~Oczekiwanie na pełny raport#Nie opóźniaj pilnej pomocy.
+~Samodzielna zmiana leczenia#Nie wynika z opisu ani zakresu roli.
+}
+::END_07_11_06::Pacjent wymienia suplement niewidoczny na liście. Co zrobić? {
+=Zachować źródło informacji i przekazać do oceny#Rozbieżność wymaga wyjaśnienia.
+~Samodzielnie zalecić odstawienie#Decyzja wymaga kompetencji.
+~Pominąć relację pacjenta#Może mieć znaczenie.
+}
+::END_07_11_07::Pacjent nie rozumie instrukcji przygotowania. Jaki krok? {
+=Wyjaśnić zakres organizacyjny i skierować kwestie kliniczne do uprawnionej osoby#Sprawdź zrozumienie bez zawstydzania.
+~Ustalić własny czas postu#Nie wolno zastępować procedury.
+~Zanotować brak współpracy#Nieporozumienie nie dowodzi odmowy.
+}
+::END_07_11_08::Cztery z dziesięciu zadań wykonano, sześć przejęto. Jaki udział wykonanych wśród przejętych? {
+=Około 66,7 procent#4 podzielone przez 6.
+~40 procent#To udział względem wszystkich dziesięciu.
+~60 procent#To udział przejętych wśród wszystkich.
+}
