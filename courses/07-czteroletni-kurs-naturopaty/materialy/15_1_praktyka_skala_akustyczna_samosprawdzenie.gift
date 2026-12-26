@@ -1,0 +1,71 @@
+::NATU_FORM_15_01_01_skala::W modelu r rośnie z 1 do 10. Co dzieje się z poziomem L? {
+=Wzrasta o 10#Logarytm ilorazu 10 wynosi jeden.
+~Wzrasta o jeden#Czynnik 10 jest częścią definicji.
+~Staje się dziesięć razy poprzedni#Początkowy poziom zero pozostaje nieodpowiednią podstawą mnożenia.
+}
+
+::NATU_FORM_15_01_02_zero::Karta ma poziom L równy zero. Co wynika? {
+=r wynosi jeden#Wartość liniowa jest równa wzorcowi.
+~r wynosi zero#Logarytm z zera nie ma skończonej wartości.
+~r jest ujemne#Ujemny argument nie należy do tej dziedziny.
+}
+
+::NATU_FORM_15_01_03_wzorzec::Odniesienie rośnie dziesięć razy bez zmiany M. Co zmienia się w L? {
+=Maleje o 10#Iloraz zmalał dziesięciokrotnie.
+~Rośnie o 10#Większy mianownik zmniejsza r.
+~Nie zmienia się#Zmienia się opis względem nowego wzorca.
+}
+
+::NATU_FORM_15_01_04_suma::Dwa niezależne addytywne wkłady r po jednym. Poziom sumy to około? {
+=3,01#Najpierw dodajemy liniowe r do dwóch.
+~Zero#To suma poziomów poszczególnych wkładów.
+~Dwa#To liniowa suma r, nie jej poziom.
+}
+
+::NATU_FORM_15_01_05_logarytmy::Co odpowiada dodaniu logarytmów dwóch dodatnich ilorazów? {
+=Iloczyn argumentów#Jest to własność logarytmów.
+~Suma argumentów#Logarytm sumy nie jest sumą logarytmów.
+~Różnica argumentów#Nie wynika z tej operacji.
+}
+
+::NATU_FORM_15_01_06_oddzialywanie::Dwa wkłady r to 2 i 4, ale człon S jest nieznany. Co wolno zapisać? {
+=Suma w modelu S równym zero wynosi 6#Dla nieznanego S wynik rozszerzony nie jest wyznaczony.
+~Wynik zawsze wynosi 6#To zakłada zerowy człon bez danych.
+~Wynik zawsze wynosi 8#Nie ma takiego założenia.
+}
+
+::NATU_FORM_15_01_07_amplituda::W stałym modelu M proporcjonalnym do kwadratu A amplituda rośnie dwa razy. M rośnie? {
+=Cztery razy#Kwadrat dwóch wynosi cztery.
+~Dwa razy#To iloraz amplitud, nie kwadratów.
+~O cztery jednostki zawsze#Mowa o ilorazie, nie różnicy.
+}
+
+::NATU_FORM_15_01_08_czynniki::W modelu M równe kwadratowi A, gdy A rośnie dwukrotnie, poziom M obliczamy jako? {
+=Dziesięć logarytmów z czterech#Równoważnie dwadzieścia logarytmów z dwóch.
+~Dziesięć logarytmów z dwóch#Argumentem energetycznym jest cztery.
+~Dwadzieścia logarytmów z czterech#Czynnik został zastosowany podwójnie.
+}
+
+::NATU_FORM_15_01_09_wspolczynnik::Dwie karty mają takie samo A i nieznane różne k w M jako k razy kwadrat A. Czy M są równe? {
+=Nie można tego ustalić z A#Współczynnik należy do warunków modelu.
+~Zawsze tak#Różne k mogą dawać różne M.
+~Zawsze M wynosi A#Nie jest to zależność liniowa.
+}
+
+::NATU_FORM_15_01_10_czas::r jeden trwa dwa odcinki, r cztery jeden odcinek. Średnia liniowa wynosi? {
+=Dwa#Suma sześciu przez trzy odcinki.
+~Dwa i pół#To średnia nieważona dwóch wartości.
+~Sześć#To suma żetonoodcinków.
+}
+
+::NATU_FORM_15_01_11_srednia::Czy logarytm średniej liniowej i średnia logarytmów są zawsze równe? {
+=Nie#To inne operacje, jak pokazuje model D.
+~Tak#Logarytm nie zachowuje średnich arytmetycznych.
+~Tak pod warunkiem różnych wartości#Różne wartości zwykle dają rozbieżność.
+}
+
+::NATU_FORM_15_01_12_okno::Ostatnia karta ma nieznane r, ale znany czas. Co raportować? {
+=Średnią widocznego okna z jego zakresem#Nieznany wkład uniemożliwia obliczenie pełnej średniej.
+~Średnią całego okresu po wstawieniu zera#Nieznane nie jest zerem.
+~Średnią wszystkich kart bez czasu jako pełną czasową#Brak wag zmienia funkcję.
+}

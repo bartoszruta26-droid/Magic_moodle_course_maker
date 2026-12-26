@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="t d">
+<title id="t">Cztery rozróżnienia skali akustycznej</title>
+<desc id="d">A ilorazy 1, 10, 100 odpowiadają poziomom 0, 10, 20. B dwa addytywne wkłady po 1 mają sumę r 2. C amplituda 2 daje kwadrat 4. D czas 2 razy r 1 i czas 1 razy r 4 dają sumę 6 i średnią 2. Abstrakcyjne liczby, nie rzeczywiste odczyty.</desc>
+<rect width="900" height="500" fill="#f3f6fa"/>
+<text x="40" y="46" font-family="sans-serif" font-size="26" fill="#172f47" font-weight="bold">Od ilorazu do poziomu: model papierowy</text>
+<g font-family="sans-serif" fill="#172f47">
+<rect x="36" y="72" width="405" height="170" rx="14" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<text x="58" y="105" font-size="22" font-weight="bold">A · Iloraz a poziom</text>
+<rect x="70" y="130" width="40" height="52" fill="#93c5fd"/><rect x="175" y="130" width="40" height="52" fill="#93c5fd"/><rect x="280" y="130" width="40" height="52" fill="#93c5fd"/>
+<text x="67" y="153" font-size="16">1</text><text x="175" y="153" font-size="16">10</text><text x="284" y="153" font-size="16">100</text>
+<text x="67" y="204" font-size="18">L: 0</text><text x="172" y="204" font-size="18">10</text><text x="284" y="204" font-size="18">20</text>
+<rect x="459" y="72" width="405" height="170" rx="14" fill="#fef3c7" stroke="#92400e" stroke-width="2"/>
+<text x="481" y="105" font-size="22" font-weight="bold">B · Suma liniowa</text>
+<rect x="487" y="129" width="54" height="54" rx="6" fill="white"/><rect x="581" y="129" width="54" height="54" rx="6" fill="white"/>
+<text x="507" y="163" font-size="24">1</text><text x="553" y="163" font-size="24">+</text><text x="600" y="163" font-size="24">1</text>
+<text x="650" y="163" font-size="24">= 2</text>
+<text x="481" y="211" font-size="17">L sumy ≈ 3,01 (nie 0 + 0)</text>
+<rect x="36" y="258" width="405" height="170" rx="14" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="58" y="291" font-size="22" font-weight="bold">C · Amplituda i kwadrat</text>
+<rect x="72" y="322" width="44" height="44" fill="#86efac" stroke="#166534"/><rect x="151" y="310" width="88" height="88" fill="#86efac" stroke="#166534"/>
+<path d="M195 310 V398 M151 354 H239" stroke="#166534" stroke-width="2"/>
+<text x="258" y="340" font-size="18">A: 1 → 2</text><text x="258" y="369" font-size="18">M: 1 → 4</text>
+<rect x="459" y="258" width="405" height="170" rx="14" fill="#ede9fe" stroke="#5b21b6" stroke-width="2"/>
+<text x="481" y="291" font-size="22" font-weight="bold">D · Wagi czasu</text>
+<rect x="490" y="340" width="70" height="30" fill="#a78bfa"/><rect x="560" y="340" width="70" height="30" fill="#a78bfa"/><rect x="630" y="310" width="70" height="60" fill="#8b5cf6"/>
+<text x="506" y="362" font-size="18">1</text><text x="579" y="362" font-size="18">1</text><text x="649" y="348" font-size="18">4</text>
+<text x="481" y="405" font-size="17">Suma 6 · średnia 6/3 = 2</text>
+<text x="40" y="467" font-size="17">Wyłącznie abstrakcyjne znaczniki · brak dźwięku i realnych pomiarów</text>
+</g>
+</svg>
