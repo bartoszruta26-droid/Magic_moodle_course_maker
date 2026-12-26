@@ -143,3 +143,135 @@ flowchart TD
 Sprawdzono publiczne opisy i adresy 25.12.2026. Nie odtwarzano materiałów audiowizualnych. Nie potwierdzono osobnej czeskojęzycznej relacji z tej audiencji; nie podajemy fikcyjnego linku. Relacje PL/SK/RU i film EN dotyczą jednego wydarzenia i nie są niezależnymi rozstrzygnięciami. Schemat i karta pracy są autorskimi pomocami dydaktycznymi, a nie oficjalnymi formularzami władzy kościelnej czy państwowej.
 
 **Podsumowanie:** pomaganie z poszanowaniem godności wymaga zarówno gotowości zapewnienia potrzebnego wsparcia, jak i zachowania udziału osoby w decyzjach, które jej dotyczą. Oceniamy nie tylko to, czy przekazano zasób, lecz także czy został wykorzystany zgodnie z uzgodnionym celem i czy nie odebrano niepotrzebnie sprawczości.
+
+## 8. ⚖️ Pracownia skutków pomocy: czy ograniczamy przeszkodę, czy tylko przenosimy ciężar?
+
+W poprzednim przykładzie ustalaliśmy zakres wsparcia, odróżniając brak zasobu od braku kompetencji. Ten warsztat rozwija inny etap: sprawdzenie konsekwencji już zaproponowanej pomocy dla różnych osób i grup. Dobre rozwiązanie jednej przeszkody może bowiem stworzyć nową przeszkodę w innym miejscu. Nie oznacza to, że każda forma pomocy musi być pozbawiona nakładów albo że wszystkie skutki da się wyrazić jedną liczbą. Chodzi o to, by nie traktować zmniejszenia widocznego problemu w jednym miejscu jako pełnego dowodu słuszności i skuteczności całej decyzji.
+
+Po wykonaniu lekcji uczestnik potrafi sporządzić wielostronny opis pomocy, porównać obciążenie przed i po zmianie, odróżnić czas zaoszczędzony od czasu przeniesionego na inny podmiot, rozpoznać nieuwzględniony głos i zaproponować kryterium przeglądu. Analizujemy wyłącznie wymyślone arkusze pracowni edukacyjnych. Nie organizujemy rzeczywistej pomocy ani nie pozyskujemy od uczestników informacji o ich rodzinie, zdrowiu czy zasobach finansowych. Materiał nie jest wykładnią prawa i nie nadaje żadnej instytucji kompetencji do zarządzania cudzymi sprawami.
+
+### 8.1. 📚 Podstawy: zasada a metoda porównania
+
+*Kompendium nauki społecznej Kościoła* 185–188 przedstawia pomocniczość w kontekście ochrony inicjatywy osób i wspólnot oraz ich wspierania odpowiednimi zasobami. Numer 189 wiąże tę zasadę z uczestnictwem, czyli rzeczywistym przyczynianiem się ludzi do życia wspólnotowego. Solidarność, omawiana w numerach 192–196, podkreśla społeczną naturę osoby i wspólną odpowiedzialność. W części 160–163 dokument wyraźnie nakazuje rozważać trwałe zasady nauki społecznej we wzajemnym powiązaniu. Nie są to niezależne hasła, które wolno dowolnie przeciwstawiać sobie w zależności od interesu konkretnej grupy.
+
+Katechizm Kościoła Katolickiego 1883–1885 wskazuje zarówno na niebezpieczeństwo nadmiernej ingerencji większych wspólnot, jak i potrzebę pomocy oraz koordynacji ukierunkowanej na dobro wspólne. Franciszek w audiencji z 23 września 2020 r. łączy solidarność, pomocniczość i uczestnictwo, zwracając uwagę, że także mniejsze i pomijane wspólnoty posiadają wiedzę oraz zdolności potrzebne do budowania wspólnoty. To oficjalne nauczanie katolickie, które stanowi punkt odniesienia do oceny wartości społecznych. Wykorzystana w tym warsztacie metoda zapisu obciążenia jest natomiast autorskim ćwiczeniem analitycznym, nie częścią Katechizmu, ścisłym algorytmem moralnym czy normą prawa.
+
+Przykład: sieć czytelni dostarcza uczestnikom drukowane materiały. Po zastosowaniu nowego rozwiązania kolejka w głównym punkcie skraca się o dziesięć minut, lecz osoby korzystające z innego punktu muszą przejść dodatkową drogę, pracownicy spędzają więcej czasu na rozdzielaniu paczek, a wolontariusze otrzymują nowe zadanie. Można powiedzieć, że kolejka się skróciła, jeśli takie są dane. Nie wolno jednak od razu napisać, że system jako całość oszczędza czas każdej osoby albo że nie obciąża już nikogo. Trzeba wiedzieć, jakie elementy opisano, kto rzeczywiście przyjął dodatkową rolę i czy zachowano dostęp do wspólnego dobra.
+
+Wprowadzamy pojęcie **przeniesienia ciężaru** w znaczeniu dydaktycznym. To sytuacja, kiedy zmiana organizacji redukuje określony nakład lub przeszkodę po jednej stronie, a zwiększa nakład, koszt organizacyjny albo barierę po innej stronie. Samo przeniesienie nie musi być niesprawiedliwe: ktoś może dobrowolnie przyjąć większy udział w zadaniu dzięki odpowiednim zasobom, podczas gdy inna grupa uzyskuje dostęp do czegoś wcześniej nieosiągalnego. Problem pojawia się, gdy dodatkowego ciężaru nie rozpoznajemy, przypisujemy go bez uzgodnienia, wykluczamy jego nosiciela z decyzji albo błędnie ogłaszamy zniknięcie nakładu.
+
+W analizie rozróżniamy trzy niezależne wymiary. **Wynik** opisuje wykonane zadanie i dostępność jego rezultatu. **Nakład** to czas lub inne zasoby potrzebne do wykonania zadania przez poszczególne podmioty. **Sprawczość** dotyczy wpływu osób na działania, które ich dotyczą, oraz możliwości wyrażenia sprzeciwu i dokonywania odpowiednich wyborów. Jedna godzina nie stanowi jednostki sprawczości. Liczba wydrukowanych stron nie stanowi miary godności. Nawet przy równym łącznym czasie wartość rozwiązania może się zmienić przez inną dostępność materiału albo możliwość dobrowolnego udziału w pracy.
+
+![Infografika: trzy strony pomocy — odbiorcy, wykonawcy i inne grupy; osobno wynik, nakład oraz sprawczość](solidarnosc-przeniesienie-ciezaru.svg)
+
+*Rysunek 2. Autorska grafika warsztatowa. Karty wskazują różnicę między wynikiem i nakładem oraz potrzebę spojrzenia na trzy grupy. Treść dostępna także w tabelach i opisie poniżej.*
+
+```mermaid
+flowchart TD
+ A["Cel pomocy i jej zakres"] --> B["Porównaj stan przed i po"]
+ B --> C["Beneficjent: dostęp i sprawczość"]
+ B --> D["Wykonawca: nakład i możliwość odmowy"]
+ B --> E["Inni: skutki przesunięcia zasobów"]
+ C --> F["Oddziel wynik od kosztów"]
+ D --> F
+ E --> F
+ F --> G["Sprawdź, czego nie udokumentowano"]
+ G --> H["Uzgodnij zmianę i termin przeglądu"]
+```
+
+**Opis alternatywny:** zacznij od celu i porównania przed zmianą oraz po niej. Oddzielnie zbadaj dostęp i sprawczość odbiorcy, nakład i dobrowolność wykonawcy, oraz wpływ przesunięcia zasobów na inne grupy. Nie utożsamiaj kosztu z wynikiem. Wskaż brakujące dane i zaplanuj uzgodniony przegląd. Zapis pomaga w namyśle, ale nie rozstrzyga mechanicznie decyzji moralnej.
+
+### 8.2. 🧪 Praktyka — cztery fikcyjne stacje
+
+#### Stacja A. Kolejka zniknęła z jednego miejsca
+
+Pracownia „Kartka” przekazuje puste zeszyty pięciu fikcyjnym grupom. Wariant 1 polega na przygotowaniu materiałów przez lokalnych koordynatorów i wydaniu w jednym wspólnym punkcie. Wariant 2 przewiduje dostarczanie do dwóch punktów, zaś kompletowanie paczek przekazuje się odrębnemu zespołowi. Otrzymujesz następujące dane o całkowitym nakładzie czasu w tej samej fikcyjnej turze:
+
+| Strona | Wariant 1, minuty | Wariant 2, minuty |
+|---|---:|---:|
+| Odbiorcy łącznie | 40 | 20 |
+| Koordynatorzy łącznie | 35 | 25 |
+| Zespół kompletowania | 5 | 35 |
+| Razem | 80 | 80 |
+
+W każdym wariancie chodzi o przekazanie takiego samego zestawu zeszytów tym samym grupom. W przykładzie przyjmujemy, że wszystkie wymienione czasy są rozłączne, dotyczą tej samej tury i zostały zapisane w porównywalny sposób. Nie są pomiarami rzeczywistych osób.
+
+Oblicz zmianę dla każdej strony, używając konsekwentnie różnicy wariant 2 minus wariant 1. Odbiorcy zużywają dwadzieścia minut mniej, koordynatorzy dziesięć mniej, zespół kompletowania trzydzieści więcej. Suma różnic jest równa zero. Oznacza to, że w granicach tych danych nie zmniejszono łącznego nakładu czasu. Zmieniono jego rozkład. Wniosek nie mówi, że rozwiązanie jest bezsensowne. Wariant 2 może być lepszy dla odbiorców, którzy zyskują czas, jeżeli dodatkowe zadanie dla zespołu jest dobrowolne, zapewniono potrzebne zasoby i nie odbywa się kosztem innych obowiązków tego zespołu.
+
+**Rozwiązany przykład:** raport powinien głosić: „Dla tej samej tury zapisano 80 minut w obu wariantach. Nakład odbiorców i koordynatorów zmniejszył się łącznie o 30 minut, a zespół kompletowania przejął dodatkowe 30 minut. Nie sprawdzono jeszcze, czy zespół ma możliwość przyjęcia tego dodatkowego zadania”. Nie pisz „zaoszczędzono 30 minut w całym systemie”, ponieważ pomijałoby to drugą część bilansu. Nie pisz również „nic się nie poprawiło”, gdyż zmniejszenie bariery dostępu może być istotnym dobrem niezależnie od sumy minut.
+
+Praca ucznia: w dodatkowym wierszu wprowadź hipotetyczny wariant 3, w którym zespół kompletowania zużywa 25 zamiast 35 minut, a pozostałe wartości są identyczne jak w wariancie 2. Oblicz nową sumę nakładów, porównaj ją z wariantem 1, a następnie wymień dwie informacje, których nadal potrzebujesz przed oceną. Poprawna kalkulacja daje 70 minut, czyli 10 mniej w porównaniu z 80. Nadal nie wiadomo, czy dostęp do obu punktów jest równy i czy wykonawcy przyjęli zadanie bez nieuzgodnionego obciążenia. Wynik obliczenia nie zastępuje odpowiedzi na te pytania.
+
+#### Stacja B. Skuteczna dostawa a niepełny dostęp
+
+Pracownia „Skrypt” deklaruje przygotowanie dwunastu zestawów dokumentów dla dwunastu fikcyjnych stanowisk. W wariancie A osiem stanowisk otrzymało zestaw w uzgodnionej formie, cztery nie otrzymały żadnego. Wariant B oznacza dwanaście dostarczonych zestawów, jednak tylko dziewięć ma formę uzgodnioną z odbiorcami. Pozostałe trzy mają nieodpowiedni dla danego stanowiska format. Czy twierdzenie „zrealizowano sto procent pomocy” jest wystarczające?
+
+| Stan | Wariant A | Wariant B |
+|---|---:|---:|
+| Dostarczono jakikolwiek zestaw | 8 | 12 |
+| Dostarczono uzgodnioną formę | 8 | 9 |
+| Bez uzgodnionej formy | 4 | 3 |
+| Planowana liczba stanowisk | 12 | 12 |
+
+Zapisz zakres, dla którego twierdzenie o pełnym dostarczeniu jest prawdziwe. W wariancie B dwanaście zestawów z dwunastu rzeczywiście przekazano. Nie oznacza to pełnego wykonania wymagania uzgodnionej formy. Dla tej drugiej osi uzyskano dziewięć na dwanaście, a nie dwanaście na dwanaście. Sama liczba dostarczonych zestawów jest poprawnym wskaźnikiem pewnego rodzaju działania, lecz nie obejmuje wszystkich warunków uczestnictwa.
+
+**Rozwiązanie modelowe:** „Pokrycie dostaw zwiększyło się z 8/12 do 12/12. Pokrycie uzgodnioną formą zwiększyło się z 8/12 do 9/12. Trzy stanowiska mają zestaw bez uzgodnionej formy, więc istnieje nadal nierozwiązana przeszkoda”. Nie oznacza to automatycznie, że osoby z trzech stanowisk nie korzystają z żadnej informacji. Nie przekazano takiego odczytu. Nie wolno też zakładać, że brak odpowiedniej formy jest nieważny, ponieważ wydano już dokument. Właściwy zakres oceny wynika z celu uzgodnionego przed zmianą.
+
+Praca ucznia: zaproponuj kartę przeglądu dla pozostałych trzech zestawów. Powinna zawierać osobno przyjęty wymóg, stwierdzony stan i pytanie o ewentualną zmianę formy. Nie wymaga podania przyczyn osobistych przez użytkowników. Wyjaśnij, dlaczego samo dostarczenie następnych trzech identycznych zestawów nie rozwiązywałoby wskazanego problemu. Karta powinna wskazywać cechę brakującego zasobu, a nie domyślać się wartości lub motywacji odbiorcy.
+
+#### Stacja C. Nowa funkcja nie jest przydzielona przez samą potrzebę
+
+Fikcyjna pracownia „Półka” wprowadziła prostą listę materiałów z uzupełnianiem danych po każdym spotkaniu. Lokalni uczestnicy wcześniej nie mieli dostępu do zbiorczego katalogu. Zespół A deklaruje możliwość opisania ośmiu wybranych materiałów jednorazowo. Zespół B ma narzędzie do redagowania katalogu, ale nie przyjął stałego zadania jego obsługi. Koordynacja zapewniła miejsce do przechowywania dokumentów. Po pierwszym tygodniu powstaje osiem wpisów, a koordynator ogłasza, że B będzie aktualizował katalog co tydzień, ponieważ ma narzędzie i jest naturalnym opiekunem przedsięwzięcia.
+
+W arkuszu rozdziel elementy: ukończone działanie, dostępny zasób, przyjęta odpowiedzialność oraz nieuzgodniona ciągłość. A wykonał osiem jednorazowych opisów. B posiada narzędzie, z czego nie wynika zgoda na regularną pracę. Koordynacja zapewniła miejsce, z czego nie wynika, że każda późniejsza funkcja jest przypisana któremukolwiek zespołowi. Ogłoszenie nie ustanawia w tym fikcyjnym przypadku uzgodnionego zadania. Nie rozstrzygamy żadnej rzeczywistej umowy.
+
+**Rozwiązany przykład:** Zapisz: „Osiem wpisów jest gotowych. Dostępne miejsce i narzędzie. Regularna aktualizacja pozostaje bez przyjętego wykonawcy; wymaga sprecyzowania zakresu i dobrowolnego uzgodnienia”. Uzasadnienie odwołuje się zarówno do sprawczości B, jak i solidarności względem odbiorców katalogu. Nie wystarczy bowiem wykreślić zespołu B i pozostawić wszystkich bez informacji, czy katalog nadal będzie wiarygodny. Uczciwy komunikat powinien wskazać datę aktualności ośmiu istniejących opisów i status kolejnych wpisów.
+
+Praca ucznia: zaproponuj trzy możliwe warianty organizacyjne, bez przypisywania któregokolwiek jako przyjętego. Mogą to być zakończenie projektu po pierwszym wydaniu, jednorazowy przegląd w określonym terminie lub dobrowolnie uzgodnione regularne aktualizacje. Dla każdego wariantu wypisz jego możliwą korzyść i jeden rodzaj niepotwierdzonego nakładu. Następnie wybierz wariant do dalszego rozważenia, wyraźnie warunkując go zgodą wykonawców i dostępem odbiorców. Nie chodzi o wywieranie nacisku na wolontariuszy. Wartość osoby pozostaje niezależna od rodzaju decyzji.
+
+#### Stacja D. Ocena zbiorcza bez głosu jednej strony
+
+Sieć „Mosty” zebrała fikcyjne arkusze akceptacji po zmianie sposobu przekazywania materiałów. Spośród ośmiu odbiorców wypowiedziało się sześć osób, wszystkie pozytywnie oceniły dostęp. Spośród czterech wykonawców wypowiedziały się dwie osoby; jedna pozytywnie oceniła organizację, druga wskazała dodatkowy nakład. Pozostali nie złożyli odpowiedzi. Raport głosi: „Siedem z ośmiu odpowiedzi jest pozytywnych. Wszyscy zainteresowani akceptują rozwiązanie”.
+
+Zidentyfikuj, jaka jednostka jest zliczana w pierwszym zdaniu: odpowiedzi, nie wszyscy zainteresowani. Siedem pozytywnych wypowiedzi wystąpiło wśród ośmiu zapisanych wypowiedzi, ale wszystkie dwanaście osób nie ma zarejestrowanego stanowiska. Co więcej, pytanie o dostęp odbiorcy i pytanie o organizację wykonawcy dotyczą innych aspektów. Nie należy łączyć obu bez wyjaśnienia, do czego służy taka suma. Nawet poprawne obliczenie nie daje dowodu jednomyślności.
+
+**Rozwiązanie modelowe:** „Odbiorcy: 6/8 odpowiedzi, sześć pozytywnych ocen dostępu. Wykonawcy: 2/4 odpowiedzi, jedna ocena pozytywna i jedna informacja o dodatkowym nakładzie. Na podstawie arkuszy nie można stwierdzić stanowiska czterech osób, które nie odpowiedziały”. Dodatkowy nakład pozostaje konkretną informacją wymagającą rozważenia; nie znika tylko dlatego, że większość zapisanych opinii jest pozytywna. Uczestnictwo ma znaczenie także wtedy, gdy zgłaszana uwaga nie odpowiada oczekiwaniom koordynatora.
+
+Praca ucznia: skonstruuj notatkę przeglądu z trzema częściami: fakty potwierdzone, obszar niewiadomy i decyzja wymagająca uzgodnienia. Nie traktuj braku odpowiedzi jako odmowy, poparcia ani dowodu utrudnionego udziału. Możesz natomiast zaproponować odrębny, dostępny sposób zgłoszenia uwagi, który nie wymaga ujawnienia sytuacji osobistej. W tej fikcyjnej sytuacji wystarczy opisać możliwość, nie prowadzić rzeczywistego kontaktu.
+
+Dodatkowa kontrola tabeli A: wyobraź sobie, że koordynator i zespół kompletowania przez część zadania pracują równocześnie. Czy suma ich minut teraz opisuje czas oczekiwania odbiorcy? Nie. Suma nakładów opisuje łączne zaangażowanie poszczególnych stron, a czas kalendarzowy wykonania wymaga odrębnego zapisu początku i końca. Jeśli dwa działania trwają po dziesięć minut i odbywają się równocześnie, mogą zajmować dziesięć minut na osi kalendarza, ale angażować dwadzieścia osobominut. Uczestnik powinien zachować tę jednostkę i opisać, czy porównuje nakład zasobu, długość procesu czy czas oczekiwania. Nie należy dodawać osobominut do minut oczekiwania jako jednego wyniku bez ustalenia, co ma on oznaczać. W raporcie pozostaw trzy odrębne wiersze z jednostkami i oznacz nieuzyskane dane jako brak. Taka korekta nie unieważnia informacji o poprawie dostępności, lecz zapobiega zbyt szerokiej deklaracji oszczędności.
+
+### 8.3. ✍️ Ćwiczenia i klucz
+
+1. **Bilans czasu:** podaj zmiany trzech grup A i całkowitą zmianę oraz granicę wniosku. Klucz: −20, −10, +30, suma zero; różnica rozkładu bez przesądzenia oceny etycznej.
+2. **Pokrycie rezultatu:** podaj dwa wskaźniki dla wariantu B w stacji B i brakującą informację. Klucz: 12/12 dostaw i 9/12 uzgodnionych form; stan trzech stanowisk i ewentualne uzgodnienie korekty.
+3. **Zasób i zadanie:** zapisz stan z C bez domniemywania zgody B. Klucz: osiem wpisów, narzędzie dostępne, stałe zadanie nieprzyjęte; pozostaje sprawa aktualizacji.
+4. **Różne perspektywy:** popraw zdanie podsumowujące D. Klucz: 6/8 i 2/4 odpowiedzi, różne pytania, jedna konkretna uwaga o nakładzie; nie znamy stanowiska czterech osób.
+
+Rubryka: 3 pkt za każdą stację, 12 łącznie. A — trzy różnice, suma, ograniczony wniosek. B — oba wskaźniki, rozróżnienie wymogów, adekwatna niewiadoma. C — ukończone działanie, zasób, nieuzgodniona odpowiedzialność. D — osobne mianowniki, rozróżnienie pytań, brak nieuzasadnionej jednomyślności. Uczeń może odpowiedzieć tabelą lub tekstem; nie oceniamy zaangażowania w rzeczywiste działania dobroczynne.
+
+### 8.4. 📱 Storyboard H5P — NIEOPERACYJNA SPECYFIKACJA
+
+Czytelne lokalne manifesty to QuestionSet; pozostałe kompresowane manifesty nie są zweryfikowane. Nie deklarujemy działającego bogatego H5P. Proponujemy Interactive Book albo Course Presentation z odkrywaniem kart, po sprawdzeniu zależności w środowisku docelowym, bez wymyślania wersji.
+
+| Ekran | Ręczne odsłonięcie / wybór | Informacja zwrotna |
+|---|---|---|
+| 1 | Zobacz cel i trzy strony pomocy na SVG | Wynik, nakład i sprawczość nie są jedną liczbą |
+| 2 | Wypełnij trzy różnice czasu A | Suma zero, ciężar zmienił miejsce |
+| 3 | Wybierz właściwe mianowniki B | 12 dostaw nie oznacza 12 uzgodnionych form |
+| 4 | Odsłoń statusy zasobu i roli C | Narzędzie nie jest przyjętym zobowiązaniem |
+| 5 | Rozdziel odpowiedzi D między grupy | Nie myl odpowiedzi z liczbą wszystkich |
+| 6 | Porównaj notatkę przeglądu z kluczem | Uwzględnij wynik, koszt i brak danych |
+
+To sekwencja proponowanych ręcznych przejść, nie animacja odtworzona. Rzeczywista grafika SVG jest statyczna. Tekstowy odpowiednik stanowią tabele i ćwiczenia, nawigacja zaprojektowana dla klawiatury, z opisami zamiast polegania na samym kolorze. Nie sprawdzono renderu ani działania w Moodle.
+
+### 8.5. 🌍 Źródła i materiały
+
+- [Kompendium nauki społecznej Kościoła 160–163, 185–196](https://www.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_pl.html), dokument oficjalny, PL, także [EN](https://press.vatican.va/roman_curia/pontifical_councils/justpeace/documents/rc_pc_justpeace_doc_20060526_compendio-dott-soc_en.html).
+- [KKK 1883–1885](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1/i_human-vocation.index.html), EN, nauczanie oficjalne.
+- [Franciszek, audiencja 23.09.2020](https://press.vatican.va/content/francesco/pl/audiences/2020/documents/papa-francesco_20200923_udienza-generale.html), PL, także [FR](https://www.vatican.va/content/francesco/fr/audiences/2020/documents/papa-francesco_20200923_udienza-generale.html). Podstawa refleksji o uczestnictwie.
+- [Catholic Social Teaching: Subsidiarity | CAFOD](https://www.youtube.com/watch?v=62l2IHXNz2w), 26.08.2022, EN, Anglia/Walia, animacja edukacyjna. Zidentyfikuj rodzaj pomocy, nie oceniaj jej tylko na podstawie nakładu.
+- [CARITAS CST](https://www.youtube.com/watch?v=gb1EABWb7Hk), Caritas Australia, 18.06.2015, EN, wprowadzenie do powiązania zasad.
+- [Principio de subsidiariedad según la Doctrina social de la Iglesia: su compleja puesta en práctica](https://www.youtube.com/watch?v=07h2Myvwqas), 2020 według indeksu, ES, materiał wykładowy kierowany do studentów Universidad Católica de Córdoba, Argentyna; autor kanału niepotwierdzony w dostępnym opisie. Porównaj zakres wyjaśnienia z dokumentem oficjalnym.
+
+Publiczne adresy i metadane sprawdzono 26.12.2026. Nie odtworzono nagrań, nie potwierdzono indywidualnych licencji i napisów. Są to linki pomocnicze, nie kopie. Wszystkie schematy, tabele i stacje są autorskie; nie stanowią norm prawa ani procedur rzeczywistej interwencji.
