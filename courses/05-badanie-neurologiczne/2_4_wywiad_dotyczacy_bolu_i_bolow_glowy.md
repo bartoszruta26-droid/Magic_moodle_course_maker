@@ -771,6 +771,25 @@ Wyniki skal należy interpretować zgodnie z instrukcją konkretnego narzędzia.
 
 ---
 
+### 12.5. Warsztat: nakładanie się dni z lekami i brakujące dane
+
+W praktyce dokumentacyjnej każdy wiersz dzienniczka odpowiada jednej dacie, nie jednej tabletce. NICE CG150 zaleca, jeśli narzędzie jest używane do wspomagania rozpoznania pierwotnego bólu głowy, co najmniej osiem tygodni zapisu. Kryterium czasu w ICHD-3 dla bólu głowy z nadużywania leków jest odrębne: ponad trzy miesiące. Nie należy utożsamiać czasu prowadzenia dzienniczka z czasem rzeczywistej ekspozycji. 
+
+| Fikcyjna karta | Dane | Zadanie i rozwiązanie |
+| --- | --- | --- |
+| D1 | A: 1, 2, 4; B: 2, 3, 5 | 3 dni każdej klasy, 5 unikalnych dni razem. |
+| D2 | A: 1–8; B: 5–12 | 8 i 8; wspólne 4; razem 12. |
+| D3 | 18 dni bólu, 10 dni stosowania dwóch klas w miesiącu, tylko jeden miesiąc dokumentacji | Oznaczyć brak potwierdzenia wymaganego czasu; nie rozpoznawać automatycznie MOH. |
+| D4 | 4 dni bez żadnego wpisu | Nie zaliczać jako dni bez bólu; wyjaśnić przy następnym kontakcie. |
+| D5 | 6 dni paracetamolu oraz 10 dni NLPZ, bez wspólnych dat | 16 dni jednej grupy nieopioidowych analgetyków według ICHD-3; klasyfikacja wymaga także pozostałych kryteriów. |
+| D6 | Rozpoczęty dzienniczek, dziś nagły nowy ból maksymalny w krótkim czasie | Nie czekać na dalsze zapisy; pilna ścieżka ratunkowa. |
+
+**Weryfikacja rachunku:** w D2 zbiór A ma osiem dat, B osiem, a część wspólna obejmuje daty 5–8. Suma wynosi 8 + 8 − 4 = 12. W D5 ICHD-3 traktuje nieopioidowe analgetyki jako jedną klasę. W przypadku różnych klas, z których żadna nie jest nadużywana indywidualnie, ICHD-3 8.2.6 stosuje odrębne kryterium całkowitej ekspozycji. To ćwiczenie nie upoważnia do odstawiania lub zmieniania leków.
+
+**Praca z interaktywną infografiką:** [Dzienniczek bólu: dzień nie jest dawką (H5P)](h5p/02_04_dni_leku.h5p). Cztery pola przedstawiają oddzielnie dni bólu, dni leków, daty wspólne i brak zapisu. Animacja wyróżnia kolejne pola, a pytania sprawdzają liczenie dat i interpretację niepełnych danych. Tekstowa alternatywa znajduje się w powyższej tabeli. Pakiet zawiera autorskie grafiki i animację, wymaga testu importu w docelowym Moodle.
+
+**Źródła do ćwiczenia, dostęp 26.12.2026:** [NICE CG150, rekomendacje 1.1.3–1.1.4](https://www.nice.org.uk/guidance/cg150/chapter/Recommendations); [ICHD-3, 8.2.3](https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-3-simple-analgesic-overuse-headache/); [ICHD-3, 8.2.6](https://ichd-3.org/8-headache-attributed-to-a-substance-or-its-withdrawal/8-2-medication-overuse-headache-moh/8-2-6-medication-overuse-headache-attributed-to-multiple-drug-classes-not-individually-overused/). Publiczne odsyłacze, nie potwierdzono licencji na reprodukcję.
+
 ## 13. Metodyka prowadzenia wywiadu – procedura krok po kroku
 
 ### Krok 1. Ustal pilność
