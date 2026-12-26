@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+  <title id="title">Odkryj źródło – cztery wpisy, dwa źródła</title>
+  <desc id="desc">Cztery karty edukacyjne. A1 i A2 dotyczą EDU-47 v1, A2 jest kopią. A3 ma odrębne źródło EDU-52 i epizod E2. A4 jest korektą EDU-47 v2. Łącznie cztery wpisy, dwa źródła i jedno źródło dla E1. Statyczna infografika.</desc>
+  <rect x="0" y="0" width="1000" height="580" rx="22" fill="#F1F5F9"/>
+  <rect x="0" y="0" width="1000" height="116" rx="22" fill="#172554"/>
+  <text x="34" y="44" font-family="sans-serif" font-size="29" font-weight="700" fill="#FFFFFF">ODKRYJ ŹRÓDŁO</text>
+  <text x="34" y="79" font-family="sans-serif" font-size="19" fill="#E0E7FF">Papierowy model • cztery wpisy, dwa źródła</text>
+  <g font-family="sans-serif" fill="#111827">
+    <rect x="34" y="141" width="298" height="135" rx="13" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3"/>
+    <text x="54" y="174" font-size="21" font-weight="700">1 · A1 / Karta P</text>
+    <text x="54" y="208" font-size="19">EDU-47 v1</text>
+    <text x="54" y="239" font-size="18">E1 · źródło pierwotne</text>
+    <rect x="358" y="141" width="298" height="135" rx="13" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3"/>
+    <text x="378" y="174" font-size="21" font-weight="700">2 · A2 / Karta M</text>
+    <text x="378" y="208" font-size="19">EDU-47 v1</text>
+    <text x="378" y="239" font-size="18">E1 · kopia A1</text>
+    <rect x="682" y="141" width="284" height="135" rx="13" fill="#FFFFFF" stroke="#0F766E" stroke-width="3"/>
+    <text x="702" y="174" font-size="21" font-weight="700">2 · A3 / Karta Q</text>
+    <text x="702" y="208" font-size="19">EDU-52 v1</text>
+    <text x="702" y="239" font-size="18">E2 · inne źródło</text>
+    <path d="M183 276 V320 H507 V276" fill="none" stroke="#1D4ED8" stroke-width="4"/>
+    <rect x="270" y="299" width="150" height="34" rx="7" fill="#DBEAFE"/>
+    <text x="345" y="322" text-anchor="middle" font-size="16" font-weight="600">kopia</text>
+    <path d="M183 320 V363" fill="none" stroke="#7C3AED" stroke-width="4" stroke-dasharray="9 7"/>
+    <rect x="34" y="363" width="622" height="115" rx="13" fill="#FFFFFF" stroke="#7C3AED" stroke-width="3" stroke-dasharray="9 6"/>
+    <text x="54" y="395" font-size="21" font-weight="700">4 · A4 / Karta K</text>
+    <text x="54" y="429" font-size="19">EDU-47 v2 · korekta etykiety, nadal E1</text>
+    <text x="54" y="455" font-size="17">Rewizja A1; zachowaj historię</text>
+    <rect x="682" y="363" width="284" height="115" rx="13" fill="#D1FAE5"/>
+    <text x="702" y="397" font-size="20" font-weight="700">4 karty</text>
+    <text x="702" y="427" font-size="19">2 źródła łącznie</text>
+    <text x="702" y="455" font-size="19">1 źródło w E1</text>
+  </g>
+  <text x="34" y="530" fill="#334155" font-family="sans-serif" font-size="17">Ekrany 1 / 2 / 4: kolejne odsłony są projektem, nie działającą animacją.</text>
+  <text x="34" y="554" fill="#475569" font-family="sans-serif" font-size="15">Autorski rysunek edukacyjny • fikcyjne etykiety • wersja statyczna SVG</text>
+</svg>
