@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title desc">
+<title id="title">Prawda i prywatność: cztery pola decyzji</title><desc id="desc">Treść, cel, odbiorca i zakres. W razie braku ustaleń zatrzymaj albo zmień komunikat. Zagrożenie wymaga właściwej pomocy.</desc>
+<rect width="1000" height="680" fill="#f7fafc"/><text x="40" y="58" font-family="sans-serif" font-size="33" font-weight="bold" fill="#17344a">Prawda i prywatność</text>
+<text x="40" y="94" font-family="sans-serif" font-size="19" fill="#334e60">Cztery pytania przed udostępnieniem informacji</text>
+<rect x="40" y="130" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="85" cy="175" r="26" fill="#116e65"/><text x="85" y="184" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">T</text>
+<text x="126" y="183" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Treść</text>
+<text x="62" y="241" font-family="sans-serif" font-size="19" fill="#17344a">Co chcę powiedzieć lub pokazać?</text>
+<text x="62" y="275" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Prawdziwe ≠ potrzebne publicznie</text>
+<rect x="510" y="130" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="555" cy="175" r="26" fill="#116e65"/><text x="555" y="184" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">C</text>
+<text x="596" y="183" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Cel</text>
+<text x="532" y="241" font-family="sans-serif" font-size="19" fill="#17344a">Po co przekazuję informację?</text>
+<text x="532" y="275" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Organizacja ≠ życie prywatne</text>
+<rect x="40" y="325" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="85" cy="370" r="26" fill="#116e65"/><text x="85" y="379" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">O</text>
+<text x="126" y="378" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Odbiorca</text>
+<text x="62" y="436" font-family="sans-serif" font-size="19" fill="#17344a">Kto naprawdę jej potrzebuje?</text>
+<text x="62" y="470" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Znajomy ≠ każdy odbiorca</text>
+<rect x="510" y="325" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="555" cy="370" r="26" fill="#116e65"/><text x="555" y="379" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">Z</text>
+<text x="596" y="378" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Zakres</text>
+<text x="532" y="436" font-family="sans-serif" font-size="19" fill="#17344a">Co dokładnie uzgodniono?</text>
+<text x="532" y="470" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Dwie osoby ≠ publiczna galeria</text>
+<rect x="40" y="535" width="920" height="105" rx="18" fill="#17344a"/>
+<text x="65" y="575" font-family="sans-serif" font-size="23" font-weight="bold" fill="#fff">Zatrzymaj lub zmień komunikat, gdy zakres jest niejasny.</text>
+<text x="65" y="609" font-family="sans-serif" font-size="19" fill="#fff">W razie zagrożenia priorytetem jest właściwa pomoc.</text></svg>
