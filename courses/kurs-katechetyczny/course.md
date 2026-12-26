@@ -336,7 +336,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.12. Zasada komunii, kolegialności i synodalności
 - Plik: `05_12_zasada_komunii_kolegialnosci_i_synodalnosci.md`
-- Status: do opracowania
+- Status: materiał praktyczny rozpoczęty, do pogłębienia i recenzji
+- [Materiał praktyczny](05_12_zasada_komunii_kolegialnosci_i_synodalnosci.md)
+- [Bank pytań GIFT](question-bank/05_12.gift)
 
 #### 5.13. Odpowiedzialność pasterska i granice władzy religijnej
 - Plik: `05_13_odpowiedzialnosc_pasterska_i_granice_wladzy_religijnej.md`
