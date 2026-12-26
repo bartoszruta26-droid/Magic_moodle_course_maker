@@ -1301,6 +1301,23 @@ Najważniejsze zasady:
 
 Wywiad ma służyć lepszemu rozumieniu pacjenta i bezpieczniejszej opiece, a nie narzucaniu jednego modelu życia. Najbardziej użyteczne są informacje konkretne, osadzone w czasie i powiązane z problemem klinicznym.
 
+## 28.1. Laboratorium metryki dziennika snu
+
+[NHLBI: Sleep Deprivation and Deficiency – Diagnosis](https://www.nhlbi.nih.gov/health/sleep-deprivation/diagnosis-treatment) [26] oraz [CDC: About Sleep](https://www.cdc.gov/sleep/about/) [6] odróżniają potrzebę opisu jakości i ilości snu oraz warunków funkcjonowania w dzień. [Dziennik NHLBI](https://www.nhlbi.nih.gov/resources/sleep-diary) [27] jest odsyłaczem do rzeczywistego formularza źródłowego po angielsku; nie kopiujemy jego układu ani nie wykorzystujemy do indywidualnej oceny uczestników. Pracujemy na fikcyjnych danych, oddzielając okres w łóżku od szacowanego snu. Nie rozpoznajemy zaburzeń snu, hormonalnych przyczyn objawów ani nie zmieniamy leczenia.
+
+| Karta | Dane modelowe | Właściwa notatka |
+|---|---|---|
+| WS1 | 22:30 dzień A – 06:30 dzień B; zasypianie 30 min i czuwanie nocne 30 min, wstanie przy końcu okresu | 8 h w łóżku, oszacowany sen 7 h. |
+| WS2 | 23:00–07:00, brak informacji o czuwaniu | 8 h pobytu w łóżku; czas snu nieustalony. |
+| WS3 | Dodatkowo odnotowana drzemka 20 min w tym samym zdefiniowanym okresie | Przy danych WS1 łączny szacunek 7 h 20 min, jeśli drzemka nie jest liczona podwójnie. |
+| WS4 | Zmieniono dzień roboczy na wolny | Zachować kontekst; nie przypisywać samodzielnie zmiany stanowi hormonalnemu. |
+| WS5 | Aplikacja i relacja osoby różnią się | Oddzielić metody i źródła, nie wybierać arbitralnie liczby. |
+| WS6 | Dane wskazują znużenie, a osoba zgłasza nowy stan alarmowy | W realnym przypadku priorytet właściwej pomocy, nie zakończenie obliczeń. |
+
+W parach porównaj WS1, WS2 i WS3. Odejmowanie czasu zasypiania i czuwania ma podstawę tylko w kompletnym zapisie o wspólnych granicach okresu. Średnia z niekompletnych danych nie jest średnią faktycznego snu. Zapisz datę, rodzaj dnia, źródło i ograniczenie, bez oceniania osoby i bez wyznaczania jej planu snu.
+
+[H5P — cztery pola dziennika snu](h5p/02_05_cztery_pola_dziennika_snu.h5p): klikalna infografika, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet wymaga testu importu, odtwarzania i dostępności Moodle oraz niezależnej recenzji klinicznej.
+
 ## 29. Bibliografia i źródła
 
 Poniższe źródła stanowią podstawę edukacyjną. Przed wykorzystaniem zaleceń w praktyce należy sprawdzić aktualne wersje dokumentów, lokalne procedury i wskazania dotyczące konkretnego pacjenta.
@@ -1330,6 +1347,9 @@ Poniższe źródła stanowią podstawę edukacyjną. Przed wykorzystaniem zalece
 23. National Institute on Alcohol Abuse and Alcoholism. **Alcohol and the Endocrine System** oraz materiały dotyczące wpływu alkoholu na zdrowie. Dostęp: https://www.niaaa.nih.gov/
 24. World Health Organization. **Guidelines on mental health at work.** Geneva: WHO; 2022. Dostęp: https://www.who.int/publications/i/item/9789240053052
 25. World Health Organization. **Social determinants of health.** WHO; materiały programowe. Dostęp: https://www.who.int/health-topics/social-determinants-of-health
+
+26. NHLBI. [Sleep Deprivation and Deficiency – Diagnosis](https://www.nhlbi.nih.gov/health/sleep-deprivation/diagnosis-treatment), EN, dostęp 26.12.2026.
+27. NHLBI. [Sleep Diary](https://www.nhlbi.nih.gov/resources/sleep-diary), 2019, EN, dostęp 26.12.2026. Odsyłacz bez reprodukcji.
 
 **Data przeglądu odnośników internetowych:** 25 listopada 2026 r.  
 **Uwaga bibliograficzna:** strony internetowe i materiały instytucjonalne mogą być aktualizowane. W dokumentacji kursu należy okresowo weryfikować dostępność i wersję wskazanych publikacji.
