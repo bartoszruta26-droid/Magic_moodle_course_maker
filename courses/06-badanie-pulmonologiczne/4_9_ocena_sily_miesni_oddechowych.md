@@ -90,10 +90,39 @@ flowchart TD
 
 Ocena ćwiczenia: 20 pkt, po 4 za rozpoznanie metody, kompletność metryki, obliczenia, ograniczenia i bezpieczeństwo. Minimum 16/20 oraz brak błędu krytycznego (opóźnianie pomocy, wymuszanie manewru, zastąpienie MIP innym parametrem bez zaznaczenia, nieuzasadnione rozpoznanie). Błąd krytyczny oznacza powtórzenie stacji z omówieniem. 
 
+## 8. Pracownia V — dwa różne parametry na tym samym typie wykresu
+
+W [tabeli charakterystyk metod w stanowisku ERS 2019](https://publications.ersnet.org/content/erj/53/6/1801214.full.pdf#page=8) [1] zwrócono uwagę na konieczność standaryzowania m.in. objętości płuc, interfejsu i definicji raportowanej wartości ciśnienia. Do analizy wykorzystujemy dwa całkowicie abstrakcyjne przebiegi wielkości ciśnienia w kolejnych chwilach modelowych. Nie są to dane z urządzenia medycznego, wzorce diagnostyczne ani instrukcja wykonywania manewru. Oś pionowa przedstawia wielkość w jednostkach umownych (bez znaku), oś pozioma kolejne chwile, a nie rzeczywistą długość próby.
+
+| Przebieg | Syntetyczne punkty A–H | Wartość szczytowa | Modelowe plateau |
+| --- | --- | ---: | ---: |
+| A | 0, 35, 75, 75, 75, 75, 20, 0 | 75 | 75 |
+| B | 0, 90, 55, 55, 55, 55, 20, 0 | 90 | 55 |
+
+[H5P — ciśnienie w raporcie: szczyt a plateau](h5p/04_09_szczyt_i_plateau.h5p) przedstawia klikaną infografikę, cztery ręcznie wybierane etapy graficzne oparte na parze syntetycznych wykresów, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z objaśnieniami. Etapy wyróżniają modelowe plateau A i szczyt B, odrębne parametry oraz kontekst metody. Nie pokazują sposobu oddychania ani wykonania testu. Alternatywa tekstowa: tabela syntetycznych punktów. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
+### 8.1. Rachunki i ograniczenia
+
+Wybór maksimum z ośmiu liczb nie jest tym samym co wybranie wartości utrzymanej w określonym odcinku. Umowne porównanie szczytów A i B daje 90 − 75 = 15 jednostek, czyli 20% względem A. Porównanie plateau daje 55 − 75 = −20 jednostek, czyli około −26,7% względem A. Różnica pomiędzy szczytem a plateau B wynosi 90 − 55 = 35 jednostek. Rozbieżne kierunki dwóch poprawnie policzonych różnic wynikają z wyboru parametru. Nie wolno ich interpretować jako rzeczywistej poprawy lub pogorszenia funkcjonowania mięśni oddechowych. Także porównanie dwóch wartości tego samego rodzaju nie stanowi oceny klinicznej bez sprawdzenia warunków i jakości.
+
+| Karta | Modelowy opis raportu | Właściwe pytanie |
+| --- | --- | --- |
+| P1 | Raport A podaje plateau, B maksimum | Jak zdefiniowano obie wartości? |
+| P2 | Metoda nie wskazuje objętości początkowej | Czy porównanie warunków mechanicznych jest uzasadnione? |
+| P3 | Dwa wyniki opisano podobnymi liczbami, lecz jeden to SNIP | Czy te metody rzeczywiście są porównywalne? |
+| P4 | Brak informacji o odrzuconych próbach | Co wiadomo o jakości serii? |
+| P5 | Inny operator zastosował odmienne równanie odniesienia | Czy zmiana procentu dotyczy wartości surowej czy odniesienia? |
+| P6 | Zgłoszono nagłe ciężkie pogorszenie w trakcie procedury | Pilna właściwa pomoc, nie dalsze obliczenia lub powtarzanie manewru. |
+
+W [przeglądzie ERS dotyczącym dysfunkcji przepony](https://publications.ersnet.org/content/breathe/21/1/240218) [4] opisano znaczenie różnych metod w odpowiednim kontekście. Tekst służy wyłącznie lekturze uzupełniającej. Student kończy ćwiczenie wskazując źródło, parametr, jakość i granicę wniosku. Nie stawia rozpoznania ani nie proponuje ustawień urządzenia lub terapii.
+
+
 ## Bibliografia
 
 1. Laveneziana P, i wsp. ERS statement on respiratory muscle testing at rest and during exercise. Eur Respir J. 2019;53(6):1801214. https://doi.org/10.1183/13993003.01214-2018
 2. American Thoracic Society/European Respiratory Society. ATS/ERS Statement on respiratory muscle testing [Internet; dostęp 2026-12-23]. https://www.thoracic.org/statements/resources/respiratory-disease-adults/respmuscle.pdf
 3. National Institute for Health and Care Excellence. Motor neurone disease: assessment and management. NG42. Recommendations, respiratory function [Internet; dostęp 2026-12-23]. https://www.nice.org.uk/guidance/ng42/chapter/Recommendations
+
+4. ERS. [Diaphragm dysfunction: how to diagnose and how to treat?](https://publications.ersnet.org/content/breathe/21/1/240218). Breathe, 2025, EN; dostęp 26.12.2026. Odsyłacz do źródła, bez reprodukcji rycin.
 
 **Przed publikacją:** niezależna weryfikacja kliniczna, zgodność z lokalną procedurą aparatury i grupą badaną, kontrola redakcyjna, renderowanie diagramu i import Moodle. To materiał do czytania raportów, nie instrukcja wykonania maksymalnych prób na pacjentach.
