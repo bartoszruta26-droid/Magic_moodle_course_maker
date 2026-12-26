@@ -94,6 +94,44 @@ Student przygotowuje jedno zdanie o potwierdzonych danych i jedno o tym, czego n
 
 [Pakiet do pilotażu](h5p/43_01_cztery_pola_zadania_ruchowego.h5p): klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: sekcje 3 i 7. Pakiet content-only wymaga bibliotek z manifestu; import i test renderowania w Moodle pozostają otwarte. Materiał do recenzji fizjoterapeutycznej.
 
+## 9. Pracownia E — dwa segmenty, jeden cel i różne konfiguracje
+
+W [OpenStax Anatomy and Physiology 2e, §9.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements) [7] omówiono nazewnictwo ruchów w różnych stawach i płaszczyznach. Dodatkowo rozróżnienie czynności i warunków jej wykonywania w [ICF](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=19) [8] pomaga dostrzec, że osiągnięcie celu i sposób dojścia do niego nie są tym samym. W tej pracowni nie mierzymy zakresów ruchu człowieka i nie planujemy terapii. Posługujemy się dwiema figurami geometrycznymi na papierze, z których każda składa się z dwóch prętów o długości trzech umownych jednostek. Nie mają one proporcji anatomicznych, masy, oporu ani właściwości biologicznych.
+
+Na siatce współrzędnych oznacz punkt początkowy O = (0,0) i umowny cel C = (3,3). W modelu A pierwsze połączenie biegnie od O do P = (3,0), a drugie od P do C. W modelu B pierwsze połączenie biegnie od O do Q = (0,3), a drugie od Q do C. Obie konstrukcje są dwuprętowe, każdy pręt ma tę samą długość; końcowy punkt C jest identyczny. Z położenia C nie można ustalić jedynej konfiguracji obu segmentów. Schemat nie odpowiada wprost stawom barkowemu i łokciowemu człowieka ani nie uwzględnia ograniczeń zakresu, obciążenia i stabilizacji.
+
+| Model | Punkt początkowy | Punkt pośredni | Punkt końcowy | Długość geometrycznej drogi po prętach |
+|---|---|---|---|---:|
+| A | (0,0) | (3,0) | (3,3) | 3 + 3 = 6 |
+| B | (0,0) | (0,3) | (3,3) | 3 + 3 = 6 |
+
+Odległość prosta od O do C wynosi √(3² + 3²) = √18 ≈ 4,24 jednostki. Jest mniejsza niż suma długości prętów. Nie jest to droga przebyta przez koniec rzeczywistej kończyny: rysunek przedstawia konfigurację, nie ruch w czasie. Aby opisać trajektorię, potrzeba kolejnych położeń i ich czasu. Wartość 6 nie jest wysiłkiem, kosztem energetycznym ani wynikiem pomiaru zakresu. 
+
+~~~mermaid
+flowchart LR
+ O["O (0,0)"] --> P["P (3,0)"]
+ O --> Q["Q (0,3)"]
+ P --> C["C (3,3)"]
+ Q --> C
+~~~
+
+Opis alternatywny: dwie różne geometryczne konfiguracje dwóch prętów prowadzą od wspólnego początku do wspólnego końca. Diagram pokazuje model połączeń, nie animację ruchu. 
+
+| Karta | Modelowy błąd lub zmiana | Rozwiązanie |
+|---|---|---|
+| G1 | Końce A i B są identyczne, więc stwierdzono identyczny przebieg. | Odróżnij położenie końcowe od trajektorii i konfiguracji. |
+| G2 | Sumę długości nazwano wykonaną drogą końcówki w czasie. | Brakuje danych czasowych i pośrednich położeń. |
+| G3 | Odległość O–C nazwano zakresem jednego stawu. | To wielkość geometryczna innego rodzaju. |
+| G4 | Konfiguracja B daje ten sam rezultat, uznano ją za klinicznie gorszą. | Model nie wystarcza do oceny celowości i bezpieczeństwa. |
+| G5 | Zmieniono współrzędne punktu C, zachowując starą kartę wyniku. | Oznacz wersję i przelicz tylko spójne dane. |
+| G6 | Pojawia się propozycja wykonania ruchu na osobie, aby sprawdzić model. | Odrzuć; pracownia dotyczy modelu papierowego. |
+
+## 10. Pracownia F — od opisu geometrycznego do pytania o funkcję
+
+Rozważmy dwa fikcyjne opisy tego samego celu: przemieszczenie przedmiotu w bezpiecznych warunkach ustalonych przez specjalistę. Opis pierwszy podaje jedynie wynik końcowy; drugi wskazuje także warunki środowiska, możliwość wsparcia i obserwowalny sposób działania. W praktycznej pracy rozróżnienie tych pól może pomóc w przekazaniu specjalistom rzetelnej informacji. Nie rozstrzygamy, który sposób ruchu jest lepszy dla rzeczywistej osoby. [NICE NG252](https://www.nice.org.uk/guidance/ng252/chapter/rehabilitation-to-maintain-improve-or-support-function) [3] odnosi rehabilitację do celów i potrzeb człowieka, a nie do mechanicznego narzucania jednego rozwiązania każdej osobie.
+
+Na modelowej karcie oznacz jedno zaobserwowane zdarzenie, jedno pole, którego brak, i jedno pytanie do właściwej osoby. W drugiej rundzie prowadzący dopisuje informację o zmianie środowiska. Student powinien zaktualizować wniosek o porównywalności, nie sugerować nowego ćwiczenia. W trzeciej rundzie grupa analizuje wyłącznie opis przypadku, w którym osoba nie chce dalszej czynności. Nie uznaje tego za dowód braku motywacji ani nie próbuje przekonywać do kontynuacji. W rzeczywistej sytuacji pierwszeństwo ma bezpieczeństwo oraz odpowiednia ocena kompetentnego zespołu. Wszystkie materiały pozostają do niezależnego przeglądu fizjoterapeutycznego.
+
 ## Bibliografia
 
 1. WHO. *WHO guidelines on physical activity and sedentary behaviour*. Geneva: WHO; 2020. [WHO](https://www.who.int/publications/i/item/9789240015128).
@@ -104,4 +142,7 @@ Student przygotowuje jedno zdanie o potwierdzonych danych i jedno o tym, czego n
 
 6. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, dostęp 26.12.2026.
 
-Źródła [4,6] sprawdzone 26.12.2026, pozostałe 24.12.2026. Przed wdrożeniem dydaktycznym wymagana recenzja fizjoterapeutyczna.
+7. OpenStax. [Anatomy and Physiology 2e: Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN.
+8. WHO. [International Classification of Functioning, Disability and Health – pełny dokument](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=19), EN.
+
+Źródła [4,6–8] sprawdzone 26.12.2026, pozostałe 24.12.2026. Przed wdrożeniem dydaktycznym wymagana recenzja fizjoterapeutyczna.
