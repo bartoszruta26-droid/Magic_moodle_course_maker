@@ -170,6 +170,30 @@ W tygodniu modelowym zaplanowano dwadzieścia kontaktów edukacyjnych. Materiał
 Uczestnik opisuje dwa różne wskaźniki o tej samej wartości 75% i wyjaśnia, dlaczego nie są tożsame. Następnie wskazuje jedno działanie organizacyjne, np. potwierdzenie dostępności kanału lub zapewnienie wersji papierowej. Nie przypisuje braku potwierdzenia do odmowy. Kategorie dotyczą liczby kontaktów, nie liczebności unikalnych osób. Ćwiczenie kończy się notatką, czy informacji udzielono, czy potwierdzono dostęp i czy sprawdzono jej zrozumienie. W rzeczywistej opiece nagłe zagrożenie ma pierwszeństwo przed każdą dokumentacją.
 
 
+## 10. Pracownia trzecia — spójność wersji i dostęp do informacji
+
+W źródle [NICE NG243 – zalecenia dotyczące przekazywania informacji](https://www.nice.org.uk/guidance/ng243/chapter/Recommendations) [3] znaczenie ma edukacja osób z niewydolnością nadnerczy i dostęp do właściwych informacji dotyczących sytuacji awaryjnych. Dokument pochodzi z brytyjskiego systemu opieki. W ćwiczeniu nie wykorzystujemy jego zaleceń jako indywidualnych instrukcji leczenia ani podstawy do wydawania brytyjskich kart w Polsce. Analizujemy jedynie sposób przekazywania zatwierdzonego planu. [AHRQ TeamSTEPPS – Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html) [9] pozwala prześledzić rolę sprawdzenia zrozumienia w komunikacji zespołu. Uczestnik ma upewnić się, że nie wprowadza własnych modyfikacji informacji medycznych.
+
+Przygotuj trzy makiety dokumentu, każdą oznaczoną napisem „FIKCYJNY MATERIAŁ – NIE DO UŻYTKU KLINICZNEGO”. Nie wpisuj nazw leków, dawek, numerów telefonów udających rzeczywiste kontakty ani progów medycznych. Wersja A ma datę wcześniejszą, wersja B późniejszą, wersja C nie ma potwierdzenia pochodzenia. Uczestnik porównuje pola: identyfikator wersji, data, rola odpowiedzialna za zatwierdzenie i sposób dotarcia do właściwego zespołu. Nie rozstrzyga, która treść kliniczna jest prawidłowa na podstawie samej daty.
+
+| Karta | Problem w obiegu dokumentu | Modelowe rozwiązanie |
+| --- | --- | --- |
+| W1 | Dwie wersje planu oznaczone taką samą datą | Ustalić aktualny dokument z uprawnionym zespołem, nie wybierać losowo. |
+| W2 | Materiał zawiera niejasny skrót | Zapytać o znaczenie u właściwego źródła, nie dopowiadać znaczenia samodzielnie. |
+| W3 | Odbiorca potrzebuje innego języka | Uzgodnić dostęp do odpowiedniej pomocy językowej i sprawdzić zrozumienie. |
+| W4 | Wersję papierową i elektroniczną aktualizowano niezależnie | Oznaczyć rozbieżność, ustalić wersję zatwierdzoną. |
+| W5 | Nie potwierdzono możliwości skorzystania z kanału cyfrowego | Zaproponować równoważny dostęp, nie wnioskować o odmowie współpracy. |
+| W6 | Na karcie pojawia się nagłe zagrożenie zdrowia | Priorytet ma pilna właściwa pomoc, nie ukończenie porównania wersji. |
+
+### 10.1. Audyt komunikacji w dwóch rundach
+
+Na dwudziestu fikcyjnych materiałach występuje osiemnaście identyfikatorów wersji, wśród nich piętnaście potwierdzonych dat i dwanaście potwierdzeń zatwierdzenia. Są to podzbiory zagnieżdżone. Student oblicza 18/20 = 90%, 15/18 ≈ 83,3%, 12/15 = 80% oraz 12/20 = 60%. Wnioski dotyczą dokumentacji, nie jakości leczenia. W drugim przebiegu prowadzący podaje dwie nowe informacje o brakujących datach, ale bez potwierdzenia zatwierdzenia: wówczas liczba potwierdzonych dat wzrasta do 17, natomiast potwierdzenia zatwierdzenia pozostają na poziomie 12. Kursant sprawdza rachunek 17/18 ≈ 94,4% oraz 12/17 ≈ 70,6%. Nie oznacza to pogorszenia liczby potwierdzonych zatwierdzeń, lecz inny mianownik. Oceniający sprawdza, czy uczestnik zachował rozróżnienie między aktualnością i zatwierdzeniem, potrafi wskazać brakujące dane i nie proponuje żadnej zmiany leczenia. Braki w potwierdzeniu nie powinny być uzupełniane wymyślonymi danymi.
+
+
+### 10.2. Test odtworzenia informacji
+
+Prowadzący przekazuje studentowi uproszczony opis fikcyjnej karty z oznaczeniem wersji i pytaniem organizacyjnym. Druga osoba ma wskazać wyłącznie to, co zrozumiała z przekazu, oraz miejsce, w którym należy uzyskać potwierdzenie. Jeśli brakuje istotnego elementu, pierwszy student modyfikuje język, a nie treść planu. Oceniający sprawdza poprawność odtworzenia faktów w kolejnej rundzie. Zadanie nie obejmuje demonstracji podawania leków, korzystania z rzeczywistych dokumentów medycznych ani oceny zdolności pacjenta do leczenia. Wszelką niepewność dotyczącą treści klinicznej przekazuje się właściwemu zespołowi.
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026. *Diabetes Care*. 2026;49(Suppl 1):S89 i nast. [Rozdział 5](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932).
@@ -181,5 +205,7 @@ Uczestnik opisuje dwa różne wskaźniki o tej samej wartości 75% i wyjaśnia, 
 6. American Diabetes Association. [Summary of Revisions: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes). EN.
 7. GIS. [Program Szczepień Ochronnych na 2027 rok](https://www.gov.pl/web/gis/program-szczepien-ochronnych-na-2027-rok), PL.
 8. GIS. [Komunikat z 28 października 2026 r. w sprawie PSO na rok 2027](https://www.gov.pl/attachment/96b4ec81-5c17-4486-a02c-6bd59e34c5c8), PL.
+
+9. Agency for Healthcare Research and Quality. [TeamSTEPPS: Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html). EN, dostęp 26.12.2026.
 
 Źródła sprawdzono 23 i 26 grudnia 2026 r. Edycja ADA 2026 pozostaje źródłem wcześniejszej wersji; aktualizację 2027 opisano w §8. Materiał jest autorskim opracowaniem dydaktycznym. Nie zawiera indywidualnych dawek, progów ani schematów leczenia. Recenzja kliniczna i import Moodle pozostają do wykonania.
