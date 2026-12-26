@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Reguła ogólna, przypadek szczególny i cel</title>
+<desc id="desc">Reguła R wymaga porównywalności trzech pól: tytuł T, autor A i uzasadnienie U. W przypadku szczególnym G1 zachowuje T A U; G2 powtarza T i pomija A. Oba mają trzy zapisy. Właściwy fikcyjny zespół Z rozważa propozycje, nie następuje automatyczne uchylenie reguły.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="84" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="36" y="37" font-size="26" fill="#fff" font-weight="bold">Słuszność: środek, cel i szczególny przypadek</text>
+<text x="36" y="64" font-size="17" fill="#fff">Fikcyjna reguła R • propozycje do oceny, nie nadanie kompetencji</text>
+<rect x="36" y="108" width="888" height="90" rx="14" stroke="#71839a" stroke-width="2" fill="#fff"/>
+<text x="54" y="140" font-size="22" font-weight="bold">Cel R: porównywalność opisów</text>
+<text x="54" y="174" font-size="20">Wymagane pola: T — tytuł, A — autor, U — uzasadnienie</text>
+<text x="36" y="239" font-size="23" font-weight="bold">Dwie propozycje: identyczna liczba zapisów</text>
+<g stroke="#71839a" stroke-width="2" fill="#fff"><rect x="36" y="260" width="432" height="215" rx="14"/><rect x="492" y="260" width="432" height="215" rx="14"/></g>
+<g font-size="22" font-weight="bold"><text x="54" y="298">G1: trzy różne pola</text><text x="510" y="298">G2: powtórzenie pola</text></g>
+<g stroke="#183c62" stroke-width="2" fill="#e1edef"><rect x="64" y="320" width="110" height="69" rx="8"/><rect x="196" y="320" width="110" height="69" rx="8"/><rect x="328" y="320" width="110" height="69" rx="8"/>
+<rect x="520" y="320" width="110" height="69" rx="8"/><rect x="652" y="320" width="110" height="69" rx="8"/><rect x="784" y="320" width="110" height="69" rx="8"/></g>
+<g font-size="32" font-weight="bold" text-anchor="middle"><text x="119" y="364">T</text><text x="251" y="364">A</text><text x="383" y="364">U</text><text x="575" y="364">T</text><text x="707" y="364">T</text><text x="839" y="364">U</text></g>
+<text x="54" y="425" font-size="20">Komplet pól: TAK</text><text x="510" y="425" font-size="20">Komplet pól: NIE — brak A</text>
+<text x="54" y="451" font-size="17">Możliwa propozycja równoważności</text><text x="510" y="451" font-size="17">Sama liczba 3 nie wystarcza</text>
+<rect x="36" y="513" width="888" height="91" rx="12" fill="#183c62"/>
+<text x="54" y="548" font-size="22" font-weight="bold" fill="#fff">Cel → istotna okoliczność → porównanie → propozycja</text>
+<text x="54" y="577" font-size="18" fill="#fff">Rozpatruje właściwa rola Z; nie ma automatycznego uchylenia reguły.</text>
+</g></svg>

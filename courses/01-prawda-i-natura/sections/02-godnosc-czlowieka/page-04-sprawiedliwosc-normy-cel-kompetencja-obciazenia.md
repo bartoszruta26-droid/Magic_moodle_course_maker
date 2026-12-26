@@ -116,3 +116,112 @@ flowchart TD
 Publiczne adresy i opisy zweryfikowano 25.12.2026 bez odtwarzania filmu i bez kopiowania materiału audiowizualnego. Nie potwierdzono odrębnej czeskiej relacji dotyczącej wskazanego przesłania; nie dodano niesprawdzonego adresu. Relacje PL/RU/ZH odnoszą się do wspólnego źródła pierwotnego. Wszystkie karty i obliczenia są autorskimi pomocami edukacyjnymi.
 
 **Podsumowanie:** krytyka normy wymaga rozpoznania jej celu, zakresu kompetencji autora i uzasadnienia obciążeń. Zrozumienie tych kryteriów pomaga uznać podmiotowość innych i dążyć do dobra wspólnego, ale nie upoważnia do arbitralnego przejmowania cudzych funkcji ani zastępowania obowiązujących procedur prywatnym osądem.
+
+
+## 8. 🧭 Warsztat dodatkowy: ogólność reguły i wyjątkowa sytuacja — epieikeia
+
+Poprzednie ćwiczenie badało, czy norma posiada uzasadniony cel, jest ustanowiona w odpowiednim zakresie i rozkłada ciężary w sposób rozumny. Teraz przyjmujemy na potrzeby modelu, że zwykła reguła ma uzasadniony cel i została przyjęta przez uprawnioną w fikcyjnej organizacji rolę. Pojawia się jednak inny problem: ogólne sformułowanie nie odpowiada w pełni rzadkiej sytuacji. Czy krytyka zastosowania normy w tej sytuacji jest tym samym co krytyka jej ustanowienia? Jak odróżnić wyjątkową trudność od chęci uzyskania przywileju? Nie rozstrzygamy spraw prawnych, nie nakłaniamy do niestosowania przepisów, nie przyznajemy sobie ani uczestnikom kursu władzy państwowej lub kościelnej. Model dotyczy wyłącznie fikcyjnego klubu czytelniczego i papierowych propozycji zmian jego reguł.
+
+### 8.1. Ogólność i przypadek szczególny
+
+Arystoteles w *Etyce nikomachejskiej*, księga V, rozdział 10 (1137b–1138a), omawia pojęcie epieikeia: rozumną słuszność pozwalającą dostrzec trudność powstającą, gdy norma ujęta ogólnie nie uwzględnia określonej okoliczności. Nie twierdzi, że każda reguła ogólna jest przez to wadliwa. Ogólność jest potrzebna do organizowania wspólnego życia, lecz nie gwarantuje, że wszystkie szczegóły przyszłych przypadków zostały przewidziane. Jest to tekst filozoficzny antyczny, nie źródło współczesnych kompetencji.
+
+W *Summa theologiae* II–II, q. 120, a. 1–2, Tomasz rozwija to pojęcie jako cnotę powiązaną ze sprawiedliwością. Odróżnia rozważenie szczególnej sytuacji od wydawania sądu, że cała norma została źle ustanowiona. W odpowiedzi na trzeci zarzut w a. 1, oraz w I–II, q. 96, a. 6, rozpatruje również granice ustalania wyjątku w przypadkach wątpliwych. Ten szczegół jest istotny: z powołania się na dobrą intencję lub własne przekonanie o słuszności nie można wyprowadzać uprawnień, których się nie posiada. Nie przypisujemy historycznemu tekstowi statusu obowiązującego aktu dzisiejszego prawa ani nie interpretujemy na jego podstawie rzeczywistych zarządzeń.
+
+W oficjalnym KKK 1902–1903, przywołanym wcześniej, moralny sens władzy pozostaje związany z rozumem i dobrem wspólnym. KKK nie ustanawia tym samym dla każdego czytelnika kompetencji proceduralnej do rozstrzygania sporów organizacyjnych, publicznych ani kościelnych. W lekcji epieikeia i rozumowanie o wyjątku są tematami filozoficznymi, a nie metodą samodzielnego uchylania przepisów. Autorska macierz służy wyłącznie przygotowaniu uzasadnionej propozycji do właściwego fikcyjnego zespołu.
+
+### 8.2. Rozwiązany przykład: klub „Zeszyt”
+
+Zespół prowadzi fikcyjny konkurs ćwiczebny na opis trzech książek. Jego pisemna reguła R brzmi: „Opisy należy przekazywać na formularzu F; w ten sposób każdy tekst ma te same trzy pola, co umożliwia porównanie”. Ustanowienie reguły zostało uzgodnione. Za rozpatrywanie trudności organizacyjnych odpowiada wyłącznie powołany w modelu zespół Z; uczestnicy mogą przedstawiać sugestie, lecz nie mają prawa jednostronnie modyfikować reguły lub cudzych zgłoszeń.
+
+Pojawiają się cztery karty:
+
+| Karta | Formularz F | Możliwość podania tych samych trzech pól | Dodatkowy kontekst |
+|---|---|---|---|
+| A | dostępny | tak | uczestnik preferuje własny wygląd tekstu |
+| B | niedostępny w uzgodnionym formacie | tak, na kartce G o identycznych polach | zgłoszono problem z formą |
+| C | niedostępny | nieustalone | nie wiemy, czy G zachowa porównywalność |
+| D | dostępny | tak | ulga ma zostać przyznana wyłącznie znajomemu |
+
+Odróżnijmy cztery elementy. **Cel** porównywalności jest jawny. **Okoliczność szczególna** B dotyczy niedostępności formularza. **Proponowany odpowiednik** zachowuje wszystkie trzy pola. Ostatecznie **właściwa rola** pozostaje Z, nie osoba zgłaszająca trudność. W tej sytuacji B przedstawia merytoryczną rację, aby właściwy zespół rozważył przyjęcie odpowiednika G. Nie oznacza to, że G został już formalnie dopuszczony. D z kolei nie wskazuje warunku istotnego dla sprawiedliwości reguły: osobista znajomość nie uzasadnia arbitralnie uprzywilejowanego dostępu. Przy C trzeba nazwać brak informacji, a nie domniemywać równoważności. A może zgłosić preferencję, lecz nie przedstawił jeszcze okoliczności, która uniemożliwia realizację celu reguły.
+
+Rozważ trzy możliwe wypowiedzi osoby B:
+
+- „Mogę samodzielnie uchylić formularz i przyjąć wszystkie zgłoszenia innych osób”.
+- „Skoro formularz jest słuszny na ogół, nikt nie powinien mówić o jego barierach”.
+- „Formularz w tej sytuacji jest niedostępny. Mogę przedstawić G zawierający te same pola, a zespół Z niech sprawdzi porównywalność i zdecyduje o uzasadnionej zmianie”.
+
+Pierwsza wypowiedź przypisuje kompetencję, której w opisie nie ma. Druga zamyka poznawczą możliwość zweryfikowania problemu. Trzecia rozróżnia problem, cel i rolę; nie deklaruje już dokonanego wyjątku. W tym ćwiczeniu nie wykonujemy żadnej propozycji. Współczesny stan prawny rzeczywistej instytucji nie może być zastąpiony fikcyjnym modelem.
+
+### 8.3. Test równoważności: nie myl środka z celem
+
+Reguła R wymaga trzech pól: tytuł T, autor A, uzasadnienie U. Sprawdzamy pięć ołówkowych propozycji zastępczych. Znak T w tabeli „zachowano wszystkie pola” oznacza potwierdzenie, N zaprzeczenie, B brak danych. Nie jest oceną uczestnika.
+
+| Propozycja | Zawartość | Pól obecnych | Zachowano wszystkie pola? |
+|---|---|---:|---|
+| G1 | T, A, U | 3 | T |
+| G2 | T, T, U | 3 zapisy, 2 różne pola | N |
+| G3 | T, A | 2 | N |
+| G4 | T, A, U, P (pole dodatkowe) | 4 | T, lecz dodatkowe pole wymaga osobnego uzasadnienia |
+| G5 | opis „trzy pola”, bez ich nazw | nieustalone | B |
+
+G1 i G2 mają identyczną liczbę zapisów równą trzy, ale tylko G1 zawiera wszystkie wymagane, różne pola. Sam stosunek 3/3 nie dowodzi równoważności, jeśli licznik zlicza powtórzenia. G4 nie jest automatycznie lepsze dzięki czwartej informacji. Dodatkowe pole P może nie służyć celowi; właściwy zespół powinien rozważyć, czy jest potrzebne, pamiętając o godności i prywatności osób. Nie wpisujemy żadnych rzeczywistych danych. G5 nie potwierdza i nie zaprzecza równoważności, lecz wskazuje na brak danych.
+
+Wniosek: przy szczególnej okoliczności najpierw opisujemy dobro chronione przez regułę, następnie proponujemy konkretny odpowiednik i porównujemy jego właściwości, nie jedynie liczbę znaków. Równoważność jako narzędzie oceny nie zastępuje wymaganej decyzji właściwego zespołu. Również uzyskanie zgody na jeden wyjątek nie nadaje osobie uprawnień do decydowania o każdym innym przypadku.
+
+### 8.4. Praca własna: cztery zadania
+
+**H. Przypadek podobny i niepodobny.** Karta B2 jest identyczna z B, z wyjątkiem tego, że autorem formularza alternatywnego jest nowa osoba. Karta B3 jest taka sama jak B, lecz formularz G nie zawiera uzasadnienia U. Która różnica dotyczy celu normy? Napisz po jednym zdaniu do fikcyjnego zespołu Z, nie przyznając ani nie odmawiając wyjątku samodzielnie. Pamiętaj, że tożsamość znajomego nie jest dowodem równoważności, a pominięcie pola może wpływać na porównywalność.
+
+**I. Zmiana celu.** Zespół rozważa nową regułę R2, w której celem ma być nie tylko porównanie opisów, lecz także jednoznaczne przypisanie wersji. Do poprzednich trzech pól dodano V, numer wersji. Sprawdź propozycje G1–G5 z nowym zbiorem wymagań. Czy ocena G1 względem R pozostaje prawdziwa historycznie, nawet jeśli nie spełnia R2? Czy dodatkowe pole P w G4 musi być numerem wersji? Wyjaśnij różnicę między zmianą reguły a oceną wyjątkowego przypadku w obrębie istniejącej reguły.
+
+**J. Dwa wyjaśnienia, jedno żądanie.** Fikcyjna osoba prosi o inny format. W pierwszej wersji jej uzasadnienie zawiera informację o niedostępności F oraz propozycję identycznych pól. W drugiej zawiera wyłącznie pragnienie, aby tekst miał wyróżniony wygląd. Zapisz dwa zdania: co rzeczywiście wynika z każdego opisu i jakiej informacji potrzebuje zespół. Nie przypisuj osobie ukrytej intencji ani nie dowodź, że musi używać F; decyzja nie została jeszcze podjęta.
+
+**K. Argument z autorytetu.** Ktoś w ćwiczebnej rozmowie twierdzi, że samo przeczytanie ST II–II q.120 czyni go uprawnionym do ostatecznego zniesienia R. Wskaż dwie odrębne luki: rodzaj źródła i źródło kompetencji. Zapisz neutralny wniosek: można rozważyć moralne uzasadnienie wyjątku, nie potwierdzając automatycznie prawnej lub organizacyjnej mocy własnego osądu.
+
+### 8.5. Klucz i rubryka
+
+H: tożsamość autora przy tych samych istotnych cechach nie zmienia porównywalności. Brak U jest istotny. B2: „Proszę sprawdzić G według tych samych kryteriów jak B”. B3: „W G nie ma pola U; proszę sprawdzić, czy brak jest istotny dla celu porównania”. W obu tekstach ostateczna decyzja jest przypisana Z.
+
+I: G1 spełnia dawny zbiór trzech pól, ale nie potwierdza V; G2 i G3 także nie potwierdzają kompletu; G4 zawiera pole P, którego znaczenia nie utożsamiono z V. G5 pozostaje nieustalone. Historyczna ocena G1 jako równoważnego względem R nie staje się fałszywa po zmianie warunku odniesienia. Nowa reguła wymaga odrębnego uzasadnienia i ustanowienia w odpowiednim trybie.
+
+J: pierwsza wersja wskazuje związek bariery z proponowanym odpowiednikiem, druga jedynie preferencję wyglądu; w obu przypadkach warto znać cechy G. Nie wolno obwiniać osoby za zgłoszenie pytania. K: tekst filozoficzny uzasadnia namysł moralny, jednak nie jest aktem nadania mandatu. Z fikcyjnego przydziału uprawnień wynika, że decyzja należy do Z. Rzetelna krytyka i uzasadniona sugestia nie są równoznaczne z wydaniem prawnie skutecznego aktu.
+
+Po 0–2 pkt za każde zadanie H–K (8 pkt): 2 za poprawne rozróżnienie i jego uzasadnienie, 1 za odpowiedź częściową, 0 za pominięcie różnicy lub nieuprawniony wniosek. To samoocena, bez zmiany zasad kursu. Nie ocenia się poglądów ani rzeczywistych kompetencji.
+
+### 8.6. Wizualizacja i storyboard H5P
+
+```mermaid
+flowchart LR
+ A["R: cel i ogólny środek"] --> B["Szczególna okoliczność"]
+ B --> C["Porównanie pól G z wymaganiami"]
+ C --> D["Uzasadniona propozycja"]
+ D --> E["Ocena właściwej roli Z"]
+```
+
+Alternatywa: najpierw odczytaj cel reguły i środek; rozpoznaj konkretną okoliczność, porównaj zawartość alternatywnego formularza i przedstaw uzasadnioną propozycję do oceny właściwemu fikcyjnemu zespołowi.
+
+[Autorska infografika statyczna SVG](norma-wyjatek-cel-rownowaznosc.svg). Dolny schemat porównuje G1: T,A,U oraz G2: T,T,U. Oba mają trzy zapisy, ale tylko pierwszy zachowuje trzy wymagane różne pola.
+
+**Scenariusz H5P, nie gotowa paczka:** w tej sekcji nie ma zweryfikowanego kompatybilnego bogatego formatu. Zaplanowano pięć ekranów odsłaniających kolejne warstwy na żądanie, bez dźwięku, bez automatycznego ruchu i bez limitu czasu.
+
+| Ekran / akcja | Odsłonięcie | Feedback |
+|---|---|---|
+| 1 — wybierz cel R | porównywalność trzech pól | sam format nie jest celem |
+| 2 — wybierz B lub D | okoliczność albo znajomość | cecha istotna dla celu, nie przywilej |
+| 3 — zestaw G1/G2 | T,A,U versus T,T,U | taka sama liczba nie znaczy ta sama treść |
+| 4 — dodaj V | nowy zbiór wymagań | dawny wynik zależy od dawnej reguły |
+| 5 — wskaż rolę Z | projekt propozycji | namysł moralny nie jest mandatem |
+
+Statyczna alternatywa: przeczytaj tabelę, wykonaj H–K, sprawdź klucz. Projekt wymaga w docelowej platformie sterowania klawiaturą, widocznego fokusu, tekstu zamiast oznaczeń wyłącznie kolorem oraz możliwości cofnięcia. Nie potwierdzono animacji, wykonania ani renderowania w Moodle.
+
+### 8.7. Literatura i multimedia
+
+Arystoteles, [*Etyka nikomachejska* V.10](https://pressbooks.library.torontomu.ca/nicomacheanethics/chapter/10-of-equity/), tekst udostępniony przez bibliotekę Toronto Metropolitan University; [wersja angielska MIT](https://classics.mit.edu/Aristotle/nicomachaen.5.v.html). Tomasz z Akwinu, [ST II–II q.120](https://www.newadvent.org/summa/3120.htm), [Corpus Thomisticum — tekst łaciński](https://www.corpusthomisticum.org/sth3109.html), oraz [I–II q.96 a.6](https://www.newadvent.org/summa/2096.htm). Nie są to teksty współczesnego prawa. Materiały multimedialne pomocnicze:
+
+1. Polska, ZPE, [Etyka Arystotelesa — prezentacja TED](https://zpe.gov.pl/a/prezentacja-ted/Dy9XQRv7p), PL, data nieustalona; przydatna do odróżnienia celu od środka.
+2. Polska, ZPE, [Relacja mistrz–uczeń — animacja](https://zpe.gov.pl/a/animacja/D103DNDeP), PL, data nieustalona; dwa filmy o różnych ujęciach cnoty. Nie utożsamiamy stanowisk filozofów.
+3. USA, Thomistic Institute, [Justice (Aquinas 101)](https://www.youtube.com/watch?v=udblbZNrPhc), EN, około 2020 r.; kontekst tomistycznej cnoty sprawiedliwości.
+4. USA, Thomistic Institute, [The Natural Law (Aquinas 101)](https://www.youtube.com/watch?v=XjlmnqcJuO8), EN, około 2020 r.; tło teorii prawa naturalnego.
+
+Adresy i publiczne opisy sprawdzono 26.12.2026 bez odtwarzania i bez potwierdzania licencji do powielania. Materiały PL/EN są tylko odnośnikami; nie kopiujemy grafiki, muzyki ani nagrań, nie wymyślamy wersji w innych językach. Autorski schemat i zadania pozostają samodzielną alternatywą. Wszystkie opisane decyzje są fikcyjne i dydaktyczne, bez wykonywania działań na rzeczywistych dokumentach i bez przypisywania sobie cudzych kompetencji.
