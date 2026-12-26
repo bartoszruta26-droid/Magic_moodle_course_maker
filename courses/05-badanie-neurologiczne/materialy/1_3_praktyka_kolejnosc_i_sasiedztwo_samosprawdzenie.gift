@@ -1,0 +1,71 @@
+::NEURO_01_03_FORM_SASIEDZTWO_01::Histogram pojedynczych liter w A A B B i A B A B jest {
+=Taki sam#W obu rzędach są dwa A i dwa B, więc histogram nie zachowuje kolejności.
+~Różny w liczbie A#Liczba A wynosi dwa w obu modelach.
+~Różny w liczbie B#Liczba B również wynosi dwa w obu modelach.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_02::Ile par sąsiednich ma lista otwarta długości sześć {
+=Pięć#Pary powstają na pięciu połączeniach sąsiednich pozycji.
+~Sześć#Sześć par wymagałoby połączenia końca z początkiem.
+~Dwanaście#Nie liczymy wszystkich możliwych dowolnych połączeń.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_03::Czy para AB jest w zadaniu tą samą uporządkowaną parą co BA {
+=Nie#Kolejność obu znaków jest częścią definicji pary.
+~Tak#Zamiana kolejności zmienia etykietę pary.
+~Tak, jeśli histogram liter jest ten sam#Histogram liter nie rozstrzyga kierunku sąsiedztwa.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_04::Czy identyczne histogramy par zawsze wystarczą do rekonstrukcji sekwencji {
+=Nie#W zadaniu F istnieją dwa różne pełne rzędy o identycznych liczebnościach par.
+~Tak#To nie wynika z liczebności par, potrzebne mogą być inne dane.
+~Tak, jeśli wartości są małe#W tym ćwiczeniu nie ma realnych wartości fizycznych.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_05::Pytajnik oznacza brak zapisu. Czy można go dowolnie zastąpić literą A {
+=Nie#Brak zapisu pozostaje brakiem, dopuszczalne uzupełnienia są wariantami.
+~Tak#Taki wybór dopisywałby niepotwierdzoną informację.
+~Tak, jeśli po obu stronach jest A#Sąsiedztwo nie wyznacza brakującej litery bez dalszej reguły.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_06::W rzędzie A B pytajnik A B, przy alfabecie A i B, ile AB występuje w każdym wariancie {
+=Dwa#W obu uzupełnieniach pary 1-2 i 4-5 to AB, pozostałe nie są AB.
+~Jeden#Pomija co najmniej jedną znaną parę.
+~Trzy#Trzecia para AB nie występuje w żadnym dopuszczalnym wariancie.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_07::Zamknięcie rzędu A A B A B dodaje parę {
+=BA#Łączymy ostatni B z pierwszym A.
+~AB#To odwrócony kierunek połączenia.
+~AA#Ostatni znak to B, nie A.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_08::Czy zamiana miejsc dwóch różnych liter zmienia histogram pojedynczych liter {
+=Nie#Zamiana zmienia pozycje, nie liczebność oznaczeń.
+~Tak#Nie dodajemy ani nie usuwamy litery.
+~Tylko gdy obie są na środku#Położenie zmienianych kart nie wpływa na liczebności.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_09::Czy pierwszy znak wystarcza do rozróżnienia dwóch kandydatów zaczynających się odpowiednio A i B {
+=Tak#Dla tych dwóch konkretnych kandydatów pierwszy znak jest rozstrzygający.
+~Nie#Kandydaci mają różne pierwsze oznaczenia.
+~Tylko gdy istnieje pięć pozycji#Długość nie zmienia tej konkretnej różnicy.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_10::Czy pierwszy znak oraz histogram A2 B2 odtwarzają zawsze pełny rząd {
+=Nie#AABB i ABAB mają ten sam histogram i pierwszy A.
+~Tak#Kontrprzykład wykazuje niejednoznaczność.
+~Tak, gdy zaczyna się A#Właśnie dwa przykłady zaczynające się A pozostają różne.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_11::Co odróżnia zapis listy otwartej od cyklu {
+=Cykl zawiera parę zamykającą ostatni znak z pierwszym#To jawna konwencja tworzenia sąsiedztw.
+~Cykl ma inne liczebności liter zawsze#Znaki pozostają te same.
+~Lista otwarta ma dodatkową parę#Dodatkową parę wprowadzamy w cyklu, nie na liście otwartej.
+}
+
+::NEURO_01_03_FORM_SASIEDZTWO_12::Które stwierdzenie prawidłowo ogranicza wniosek {
+=Przykład dotyczy reprezentacji papierowych znaków#Opis nie przedstawia rzeczywistej czynności biologicznej.
+~Histogram dowodzi mechanizmu działania mózgu#Nie przeprowadzono żadnego doświadczenia.
+~Rząd znaków jest wynikiem badania osoby#Wszystkie symbole są fikcyjne.
+}
