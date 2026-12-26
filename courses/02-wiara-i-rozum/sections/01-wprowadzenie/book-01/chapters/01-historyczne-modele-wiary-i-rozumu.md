@@ -114,3 +114,109 @@ Ocena (20 pkt): poprawne przypisanie źródła 4, rekonstrukcja argumentu 4, kon
 5. Benedykt XVI. General Audience. 20 IX 2006 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html
 
 **Status:** nowy rozdział planowanej książki, treść ćwiczeń i źródła; bez twierdzenia o imporcie Moodle, renderowaniu diagramu czy ukończeniu całej książki. Recenzja merytoryczna oraz powiązanie z manifestami kursu pozostają do wykonania.
+
+
+## 8. 🌍 Stacja E. Majmonides i Tomasz z Akwinu: granice demonstracji a interpretacja tekstu
+
+### 8.1. Cele i kontekst
+
+Dotychczasowe cztery stacje porównywały autorów chrześcijańskich. Wprowadzamy teraz odrębne zadanie z historii dialogu rozumu i religii, którego nie można właściwie zrozumieć bez uwzględnienia źródeł żydowskiej filozofii średniowiecznej. Mojżesz Majmonides (Mosze ben Majmon, Rambam, XII–XIII w.) był żydowskim filozofem, znawcą Tory i lekarzem. Jego *Przewodnik błądzących* (*Guide for the Perplexed*) powstał w środowisku intelektualnym, w którym spotykały się filozofia arystotelesowska, tradycje religijne i różne języki uczonych. Dzieło nie jest dokumentem katolickiego Magisterium ani podręcznikiem współczesnej kosmologii. W zestawieniu z Tomaszem analizujemy konkretny rodzaj uzasadnienia i podobieństwo pytań, nie utożsamiamy odrębnych tradycji.
+
+W zajęciach student nauczy się odróżniać: twierdzenie o możliwości dokonania interpretacji, twierdzenie o uzasadnieniu konkretnej interpretacji, twierdzenie o prawdziwości wybranej teorii oraz wskazanie przesłanek przyjmowanych na gruncie tradycji religijnej. Potrafi też zrekonstruować pytanie o początek czasowy bez mylenia go z pytaniem o metafizyczną zależność istnienia. To historyczne rozszerzenie zajęć, nie metoda wyznaczania wieku Wszechświata. Wszystkie osoby, dokumenty i modele ćwiczebne są fikcyjne. Uczestnik nie musi deklarować, czy przyjmuje którąkolwiek tezę religijną. Nie przypisujemy przekonań całym społecznościom na podstawie pojedynczego autora.
+
+### 8.2. 📖 Majmonides: argument za teorią nie jest jeszcze jej demonstracją
+
+W II części *Przewodnika błądzących*, rozdział 25, Majmonides porównuje problemy interpretacji wypowiedzi dotyczących Boga oraz początku świata. W odniesieniu do bezcielesności Boga przyjmuje, że została ona wykazana; wypowiedzi biblijne, które przy dosłownym odczytaniu mogłyby temu przeczyć, wymagają odpowiedniej interpretacji. W odniesieniu do poglądu o wieczności świata uważa natomiast, że nie przedstawiono koniecznej demonstracji. Sama możliwość figuratywnego odczytania tekstów o początku nie jest według niego wystarczającym powodem, aby przyjąć określoną teorię wieczności świata. W dalszej lekturze okazuje się, że obok kwestii siły uzasadnienia Majmonides rozważa również konsekwencje poszczególnych modeli dla rozumienia Bożego działania i objawienia.
+
+Warunkiem uczciwego odczytania tekstu jest więc odróżnienie dwóch pytań. Po pierwsze: czy możliwa jest interpretacja inna niż ta przyjmowana dotychczas? Po drugie: czy przedstawiono rację, która wymaga jej przyjęcia? Odpowiedź twierdząca na pierwsze pytanie nie rozstrzyga drugiego. Jeżeli autor przedstawia pewną interpretację jako językowo możliwą, nie oznacza to automatycznie, że uważa ją za najlepiej uzasadnioną. Jeżeli odrzuca twierdzenie jako niedowiedzione, nie musi twierdzić, że dowiódł jego dokładnego zaprzeczenia. Ocena stanowiska dotyczy treści rozumowania oraz standardu dowodu, który przyjmuje autor.
+
+W rozdziale 25 Majmonides rozróżnia również rozważane koncepcje pochodzenia rzeczywistości. W różnych modelach idea wieczności występuje w odmiennym związku z pytaniami o prawidłowości przyrody, możliwość działania Boga i znaczenie tekstów religijnych. Nie przypisujmy mu całego zespołu tez Arystotelesa tylko dlatego, że korzysta z jego pojęć. Nie utożsamiamy też rozróżnień Majmonidesa ze współczesnymi hipotezami przyrodniczymi. Ich język i zakres wymagają osobnego historycznego studium.
+
+### 8.3. Tomasz: zależność od Stwórcy i początek czasowy
+
+Tomasz z Akwinu w *Summa theologiae* I, q. 46, a. 2 rozważa, czy początek czasowy świata daje się wykazać filozoficzną demonstracją. Przyjmuje prawdę o początku świata w porządku wiary, ale nie uważa, że rozum jest w stanie samodzielnie przedstawić ostateczny dowód tego początku z konieczności. W krótkim dziele *De aeternitate mundi* stawia odrębne pytanie: czy samo pojęcie stworzenia oraz założenie o braku początku czasowego są logicznie sprzeczne? Rozważa różnicę między czymś istniejącym niezależnie od Boga i tym, co całkowicie zależałoby w istnieniu od Stwórcy, nawet gdyby hipotetycznie nie miało pierwszej chwili czasu.
+
+Używamy tej różnicy na poziomie analizy pojęciowej. Nie przypisujemy Tomaszowi twierdzenia, że rzeczywisty świat na pewno nie miał początku. Nie przedstawiamy jego rozważań jako nowoczesnej teorii wieku kosmosu. Logiczna dopuszczalność rozważania hipotetycznego nie jest tożsama z przyjęciem, że rzeczywiście tak było. Trzeba też odróżnić utożsamienie pojęć od wskazania związku racji: „zależność” nie znaczy automatycznie „wcześniejsza chwila”.
+
+| Pytanie | Majmonides, Przewodnik II.25 | Tomasz, ST I q.46 a.2 / De aeternitate mundi |
+|---|---|---|
+| Czy figuratywny odczyt jest możliwy? | Sama możliwość nie stanowi wystarczającej racji jego przyjęcia | Odrębnie rozpoznajemy interpretację i demonstrację |
+| Czy wykazano konieczną prawdziwość poglądu o wieczności świata? | Autor nie uznaje przedstawionych racji za wystarczający dowód | Autor nie uznaje początku czasowego za samodzielnie zademonstrowany w filozofii |
+| Co stanowi odrębny problem? | Konsekwencje modeli dla rozumienia Tory i działania Bożego | Różnica metafizycznej zależności i początku czasowego |
+| Czy ich stanowiska są identyczne? | Nie: inna tradycja i cel argumentu | Nie: własny zakres chrześcijańskiej teologii |
+
+Tabela to dydaktyczna synteza, nie cytat z autorów. Oficjalne nauczanie katolickie o stworzeniu przedstawiają m.in. KKK 283–284 i 290–292. Dokument nie pełni funkcji podręcznika kosmologii empirycznej i nie sprowadza stworzenia do opisu jednej zmiany fizycznej. W dialogu katolicko-żydowskim szczególnego znaczenia nabiera szacunek i poznanie wspólnego dziedzictwa, co przypomina *Nostra aetate* 4. Nie wyprowadzamy z tego utożsamienia wszystkich twierdzeń obu tradycji. Nie przypisujemy żydowskiemu filozofowi chrześcijańskiej doktryny ani nie oceniamy jego statusu religijnego.
+
+### 8.4. 🧪 Przykład rozwiązany: trzy karty interpretacyjne
+
+Fikcyjna pracownia historii idei posiada na papierze trzy neutralne karty. Nie są to teksty biblijne, lecz przykłady logicznej struktury rozważania. Karta K1 mówi: „Przyjmijmy, że określony zapis może znaczyć A albo B”. Karta K2: „Obie interpretacje mają pewne racje, ale nie podano dowodu rozstrzygającego”. Karta K3: „W osobnym przypadku podano poprawną demonstrację, która wyklucza znaczenie A”. Nie ustalamy treści A i B; interesuje nas wyłącznie ich rola w zdaniach.
+
+| Krok | Co wiemy? | Poprawny wniosek |
+|---|---|---|
+| K1 | Znane są dwie dopuszczalne parafrazy | Sama dopuszczalność żadnej nie dowodzi jej prawdziwości |
+| K2 | Wskazano wzajemnie konkurencyjne racje | Nie ma jeszcze podstaw do ogłoszenia konieczności jednej parafrazy |
+| K3 | Założono rozstrzygającą demonstrację przeciw A | W zakresie tego osobnego modelu A zostaje wykluczone |
+| Dalsze pytanie | Czy A i B wyczerpują możliwości? | Bez takiej przesłanki nie wolno ogłaszać B jedyną możliwą interpretacją |
+
+Student wnioskuje: „Jeżeli mamy dwie możliwe interpretacje i nie znamy dowodu, obie na pewno są prawdziwe”. To nieuprawnione. Brak dowodu nie czyni konkurencyjnych twierdzeń równocześnie prawdziwymi. Inna osoba mówi: „Jeżeli w osobnym przypadku A zostało wykluczone, B jest jedyną prawdziwą parafrazą”. To wymaga potwierdzenia wyczerpującej listy możliwości oraz przyjętego kryterium odniesienia do rzeczywistości. Jeszcze inna osoba proponuje: „Tekst K1 i K2 można porównać jako historyczne modele bez przyznawania ostatecznej racji któremukolwiek”. To poprawna postawa dydaktyczna, o ile nie przeradza się w twierdzenie, że prawda w ogóle jest niemożliwa do poznania.
+
+[Autorska infografika statyczna SVG — trzy statusy racji](maimonides-tomasz-racje.svg) obrazuje przejście od możliwości interpretacji do racji niewystarczającej i założonej demonstracji. Tabela i powyższy opis stanowią tekstową alternatywę.
+
+### 8.5. 🧩 Rozwiązanie dodatkowe: początek a zależność
+
+Na kartce narysuj dwie abstrakcyjne osie reprezentujące przebiegi Q i R. W Q istnieje pierwszy zaznaczony punkt, w R modelowo nie rozpatrujemy pierwszego punktu. Odrębnie wprowadzamy relację Z oznaczającą zależność każdego rozważanego elementu od umownej racji. Nie tworzymy praw fizyki. Opis Q z pierwszym punktem nie przesądza jeszcze relacji Z, a brak pierwszego punktu R nie przesądza, że Z nie zachodzi. Jest to przykład odrębności dwóch predykatów, nie dowód prawdziwości którejś tezy metafizycznej. Pokazuje, dlaczego samo rozpoznanie początku czasowego nie odpowiada w pełni na pytanie o metafizyczną zależność.
+
+```mermaid
+flowchart TD
+ A["Ustal historyczne twierdzenie"] --> B["Czy dotyczy znaczenia tekstu, czy stanu rzeczy?"]
+ B --> C["Oceń siłę przytoczonych racji"]
+ C --> D{"Czy założono demonstrację?"}
+ D -->|Nie| E["Nazwij wniosek jako nierozstrzygnięty w danym zakresie"]
+ D -->|Tak| F["Sprawdź zakres i przesłanki demonstracji"]
+ E --> G["Oddziel możliwość interpretacji od jej uzasadnienia"]
+ F --> G
+ G --> H["Oddziel początek czasowy od metafizycznej zależności"]
+ H --> I["Przypisz wniosek właściwemu autorowi i tradycji"]
+```
+
+**Tekst alternatywny:** sprawdź, czy twierdzenie dotyczy tekstu, czy rzeczy; oceń racje i status demonstracji. Rozróżnij możliwość interpretacji i uzasadnienie oraz początek czasowy i zależność metafizyczną. Każdy wniosek przypisz odpowiedniemu źródłu. Schemat jest autorski, nie pełne streszczenie dzieł.
+
+### 8.6. ✍️ Praca własna
+
+A. Fikcyjna wypowiedź „Autor dopuścił interpretację S, a więc udowodnił S” zawiera nieuprawnione przejście. Wskaż dwie czynności poznawcze i popraw zdanie.
+
+B. W modelu K2 istnieje argument na rzecz A, lecz nie rozstrzygająca demonstracja. Czy to wystarczy, aby uznać B za koniecznie prawdziwe? Uzasadnij.
+
+C. Wykład fikcyjny przypisuje Tomaszowi tezę: „Świat nie miał początku czasowego, ponieważ rozróżnia zależność od początku”. Popraw to zdanie na podstawie q.46 a.2 i *De aeternitate mundi*. Wskaż odrębnie rzeczywiście przyjmowaną tezę religijną oraz rozważaną hipotetyczną możliwość.
+
+D. Fikcyjny podpis mówi „Obydwa teksty są dokumentami Magisterium Katolickiego”. Określ właściwe autorstwo i rodzaj dwóch źródeł. Napisz jedno zdanie o tym, dlaczego *Nostra aetate* 4 wspiera szacunek dla odmiennej tradycji, a nie jej automatyczne utożsamienie.
+
+**Klucz:** A: dopuszczalny sens i dowód jego prawdziwości to różne kwestie; możliwość S nie oznacza dowodu S. B: nie; brak demonstracji A nie dowodzi B. C: Tomasz przyjmuje początek świata w porządku wiary, bada zaś, czy zależność od Stwórcy sama logicznie wymaga początku czasowego. D: Majmonides jest autorem żydowskiego dzieła filozoficzno-teologicznego, Tomasz autorem chrześcijańskiej refleksji scholastycznej; ani jedno, ani drugie nie jest po prostu współczesnym aktem Magisterium; szacunek dla tradycji nie oznacza zrównania ich tez.
+
+Rubryka: 12 pkt, po trzy za zadanie (trafne rozróżnienie, uzasadnienie źródłowe, ograniczenie wniosku). Cel samokontroli 10/12. Nie ocenia się poglądów uczestnika. Nie zmieniono formalnego oceniania.
+
+### 8.7. 🎨 Infografika interaktywna H5P — storyboard nieoperacyjny
+
+W sekcji 01 nie stwierdzono lokalnego zgodnego formatu dla bogatej grafiki i animacji. Nie przygotowano paczki .h5p. Autorska grafika statyczna została utworzona; opis poniżej stanowi kompletną propozycję pięcioekranowego Course Presentation, jeżeli w przyszłości zostanie potwierdzona zgodna biblioteka.
+
+| Ekran / akcja użytkownika | Ujawnienie krokowe | Feedback |
+|---|---|---|
+| 1. Wskaż „możliwość interpretacji” | Odsłonięcie karty K1 z A i B | „Dopuszczalność nie jest dowodem”. |
+| 2. Wybierz status K2 | Odsłoń dwie racje oraz znak nierozstrzygnięcia | „Brak demonstracji nie dowodzi zaprzeczenia”. |
+| 3. Wybierz status K3 | Odsłoń wykluczenie A w osobnym przykładzie | „Nie zakładaj kompletności listy bez racji”. |
+| 4. Dopasuj dwie osie Q/R do pytania o czas | Odsłoń odrębną ramkę Z, pytanie o zależność | „Początek czasowy i zależność to różne predykaty”. |
+| 5. Wybierz poprawny podpis dwóch autorów | Odsłoń karty Majmonidesa i Tomasza z właściwymi tradycjami i źródłami | „Porównanie nie oznacza utożsamienia”. |
+
+Pięć działań użytkownika, pięć punktów, cel 4/5. Informacje ujawniane po świadomym kliknięciu, przejście Dalej/Wstecz, reset, czytelne podpisy i kontrast, bez samoczynnego ruchu, dźwięku, migotania, limitu czasu. Nie polegamy wyłącznie na kolorze. Tekstowa alternatywa: przejrzeć po kolei pięć wierszy storyboardu, zakrywając feedback, odpowiadając bez interfejsu. Przed ewentualnym wdrożeniem sprawdzić manifest, bibliotekę, klawiaturę, czytnik, ograniczenie ruchu, układ mobilny, dostęp do odsłoniętych informacji, wynik i ponowienie. Brak animacji działającej, importu ani testu Moodle.
+
+### 8.8. 🌍 Źródła i materiały
+
+- Majmonides, [Guide for the Perplexed, II.25](https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_2.25.1), przekład Friedländera 1903, EN; źródło historyczne.
+- Tomasz z Akwinu, [ST I q.46 a.2](https://www.newadvent.org/summa/1046.htm) oraz [De aeternitate mundi, tekst łaciński](https://www.corpusthomisticum.org/ocm.html).
+- [KKK 283–284, 290–292](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_4_the_creator.html) oraz [Dykasteria ds. Popierania Jedności Chrześcijan, kontekst Nostra aetate 4](https://www.christianunity.va/content/unitacristiani/en/commissione-per-i-rapporti-religiosi-con-l-ebraismo/nostra-aetate-n--4/en1.html), oficjalne źródła katolickie.
+- [Maimonides: The Guide of the Perplexed](https://www.youtube.com/watch?v=xSui5OoacKo), Jennifer Speed, University of Dayton, 2014, EN, akademicki wywiad.
+- [Maimonides and The Guide for the Perplexed, Lecture No. 1](https://www.youtube.com/watch?v=QMDrd1oun_M), rabin Yann Boissière, 2014 według indeksu, Francja, język mówiony niepotwierdzony; opis serii o życiu, dziele i myśli żydowskiej.
+- [Guide for the Perplexed: Studies in Maimonides, Lesson 5](https://www.chabad.org/multimedia/video_cdo/aid/1027635/jewish/Guide-for-the-Perplexed.htm), rabin Immanuel Schochet, Chabad.org, EN, data publikacji nieustalona, żydowskie ujęcie kontekstu dzieła.
+- [Maimonides Lectures at the Oxford University Chabad Society](https://www.oxfordchabad.org/templates/articlecco_cdo/aid/3800450/jewish/Maimonides-Lectures-at-the-Oxford-University-Chabad-Society.htm), katalog nagrań, m.in. Peter Adamson (LMU Monachium) o filozofach żydowskich i islamskich oraz stworzeniu; EN, daty poszczególnych nagrań nieustalone.
+
+Publiczne adresy i dostępne metadane zweryfikowano 26.12.2026. Nie odtworzono treści, nie potwierdzono napisów, języka mówionego ani licencji do kopiowania. Nie dołączamy cudzych grafik, filmów, muzyki i dźwięku. Brak trafnych zweryfikowanych nagrań PL/CZ/SK/RU/ZH nie został zastąpiony fikcją. Ćwiczenia, storyboard i graficzne materiały są autorskie; recenzja historyczno-teologiczna i powiązanie planowanej książki z manifestem Moodle nadal pozostają do wykonania.

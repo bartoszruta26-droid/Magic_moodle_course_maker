@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 630" width="960" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Możliwość interpretacji, racje i demonstracja</title>
+<desc id="desc">Trzy fikcyjne karty: K1 dopuszczalne parafrazy A i B, K2 konkurencyjne racje bez rozstrzygnięcia, K3 w osobnym modelu demonstracja wyklucza A. Brak dowodu A nie dowodzi B. Osobno dwie osie: początek czasowy i zależność metafizyczna. Porównanie Majmonidesa i Tomasza nie utożsamia tradycji.</desc>
+<rect width="960" height="630" fill="#f3f6fa" rx="18"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172f47">
+<text x="40" y="58" font-size="29" font-weight="700">Trzy statusy racji, dwa pytania</text>
+<text x="40" y="91" font-size="18">Warsztat historyczny: Majmonides i Tomasz z Akwinu</text>
+<g fill="#ffffff" stroke="#71839a" stroke-width="2">
+<rect x="40" y="120" width="280" height="216" rx="14"/><rect x="340" y="120" width="280" height="216" rx="14"/><rect x="640" y="120" width="280" height="216" rx="14"/>
+</g>
+<g font-size="20" font-weight="700">
+<text x="58" y="154">K1: możliwość</text><text x="358" y="154">K2: racje</text><text x="658" y="154">K3: demonstracja</text>
+</g>
+<g font-size="17">
+<text x="58" y="182">Dopuszczalne A i B</text><text x="358" y="182">Konkurencyjne argumenty</text><text x="658" y="182">Osobny model: wyklucza A</text>
+</g>
+<g fill="#e1eff8" stroke="#285477" stroke-width="2">
+<rect x="60" y="205" width="112" height="48" rx="8"/><rect x="188" y="205" width="112" height="48" rx="8"/>
+<rect x="360" y="205" width="112" height="48" rx="8"/><rect x="488" y="205" width="112" height="48" rx="8"/>
+<rect x="660" y="205" width="112" height="48" rx="8"/><rect x="788" y="205" width="112" height="48" rx="8"/>
+</g>
+<g font-size="20" font-weight="700" text-anchor="middle">
+<text x="116" y="236">A</text><text x="244" y="236">B</text><text x="416" y="236">A?</text><text x="544" y="236">B?</text><text x="716" y="236">nie A</text><text x="844" y="236">B?</text>
+</g>
+<g font-size="16"><text x="58" y="283">Nie przesądza prawdy.</text><text x="58" y="305">Możliwość ≠ dowód.</text><text x="358" y="283">Nierozstrzygnięte.</text><text x="358" y="305">Brak dowodu A ≠ dowód B.</text><text x="658" y="283">Sprawdź zakres i przesłanki.</text><text x="658" y="305">Czy lista jest wyczerpująca?</text></g>
+<rect x="40" y="356" width="880" height="182" rx="14" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<text x="58" y="390" font-size="20" font-weight="700">Dwa odrębne predykaty</text>
+<path d="M75 437H470" stroke="#285477" stroke-width="3"/><circle cx="75" cy="437" r="7" fill="#285477"/>
+<text x="58" y="423" font-size="17">Q — zaznaczony początek</text>
+<path d="M75 500H470" stroke="#285477" stroke-width="3"/><path d="M75 500l12 -7v14z" fill="#285477"/>
+<text x="58" y="484" font-size="17">R — brak pierwszego punktu w modelu</text>
+<rect x="540" y="413" width="346" height="92" rx="10" fill="#e2f0e2" stroke="#285b36" stroke-width="2"/>
+<text x="558" y="443" font-size="19" font-weight="700">Z — relacja zależności</text>
+<text x="558" y="471" font-size="16">Osobne pytanie metafizyczne.</text>
+<text x="558" y="493" font-size="16">Q ani R nie przesądza Z.</text>
+<text x="40" y="577" font-size="17" font-weight="700">Porównanie autorów nie oznacza utożsamiania ich tradycji.</text>
+<text x="40" y="603" font-size="15">Autorski model dydaktyczny · nie jest diagramem fizycznego Wszechświata.</text>
+</g>
+</svg>
