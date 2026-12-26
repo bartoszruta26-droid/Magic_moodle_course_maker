@@ -1,0 +1,35 @@
+::NAT_87_1_01::Czy zgłoszona trudność z zakupami oznacza automatycznie całkowitą niesamodzielność? {
+=Nie, potrzebna jest odpowiednia ocena potrzeb i funkcjonowania.#Nie rozszerzamy pojedynczej relacji na całość życia osoby.
+~Tak, każda trudność oznacza całkowitą zależność.#To nie wynika z danych.
+~Tak, jeżeli osoba ma więcej niż 65 lat.#Sam wiek nie przesądza o sprawności.
+}
+
+::NAT_87_1_02::W wypisie nie ma pozycji istniejącej na wcześniejszej liście leków. Co należy zrobić? {
+=Oznaczyć rozbieżność i przekazać ją właściwemu personelowi bez samodzielnych zmian leczenia.#Brak pozycji nie rozstrzyga przyczyny.
+~Samodzielnie przywrócić dawny schemat.#To decyzja wykraczająca poza rolę.
+~Odrzucić wszystkie dokumenty.#Potrzebne jest zachowanie źródeł.
+}
+
+::NAT_87_1_03::Pięć z ośmiu pierwotnie uzgodnionych działań potwierdzono. Jaki to udział? {
+=62,5 procent.#Pięć dzielimy przez osiem.
+~71,4 procent.#To wynik dla siedmiu nadal obowiązujących zadań.
+~100 procent.#Trzech działań nie potwierdzono w pierwotnym zbiorze.
+}
+
+::NAT_87_1_04::Czy zakup odpowiedniego sprzętu w domu potwierdza samodzielność osoby? {
+=Nie, potrzebna jest właściwa ocena warunków i funkcjonowania.#Zakup wyposażenia nie jest wynikiem pomiaru.
+~Tak, każdy sprzęt gwarantuje samodzielność.#To nieuzasadnione.
+~Tak, jeśli jest nowy.#Wiek wyposażenia nie rozstrzyga sprawności.
+}
+
+::NAT_87_1_05::Odbiorca powtórzył przekazaną informację, ale nie potwierdził realizacji zadania. Co zapisać? {
+=Odbiór potwierdzony, realizacja niepotwierdzona.#Rozróżniamy komunikację i działanie.
+~Zadanie wykonano.#Nie wynika to z powtórzenia.
+~Nie wysłano wiadomości.#Potwierdzenie odbioru wskazuje, że przekaz nastąpił.
+}
+
+::NAT_87_1_06::Czy sam fakt bycia krewnym oznacza dostęp do pełnej dokumentacji zdrowotnej? {
+=Nie, konieczne jest ustalenie właściwych zasad i zakresu dostępu.#Pokrewieństwo nie zastępuje odpowiedniej podstawy.
+~Tak, zawsze.#Nieprawda.
+~Tak, jeśli dokument przesyłany jest w komunikatorze.#Kanał nie stanowi podstawy dostępu.
+}
