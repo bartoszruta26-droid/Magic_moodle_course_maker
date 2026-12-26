@@ -271,6 +271,25 @@ Dwie pomyłki są częste. Pierwsza polega na potraktowaniu badania trafności j
 
 **Trzy pytania na koniec lekcji:** (1) Czy wiem, co było typowe dla tej osoby i w jakich warunkach? (2) Czy ktokolwiek zmierzył lub zaobserwował to, co właśnie zapisuję? (3) Czy zaproponowane następne działanie chroni pacjenta i mieści się w jego sytuacji oraz w uprawnieniach osób, które je podejmą? Przy niepewności bezpieczniej zapisać „nie ustalono” i przekazać konkretny problem niż przedstawiać kompletną, ale fikcyjną historię.
 
+### 16.10.13.A. Warsztat liczb: dodatni przesiew nie jest rozpoznaniem
+
+Włoski zespół Bellellego w 2014 r. porównał 4AT z oceną referencyjną u 234 hospitalizowanych osób starszych [16]. To badanie trafności narzędzia w określonym środowisku, nie gwarancja skuteczności w każdej populacji. W poniższym zadaniu używamy wyłącznie hipotetycznego testu i dwóch syntetycznych zbiorów po 100 osób; nie są to wyniki 4AT z publikacji.
+
+| Stan według oceny referencyjnej | Zbiór A: dodatni | A: ujemny | Zbiór B: dodatni | B: ujemny |
+|---|---:|---:|---:|---:|
+| Zaburzenie obecne | 9 | 1 | 45 | 5 |
+| Zaburzenie nieobecne | 18 | 72 | 10 | 40 |
+
+Zadania z kluczem:
+1. Czułość w A = 9/10 = 90%, w B = 45/50 = 90%.
+2. Swoistość w A = 72/90 = 80%, w B = 40/50 = 80%.
+3. Dodatnia wartość predykcyjna w A = 9/27 ≈ 33,3%, w B = 45/55 ≈ 81,8%.
+4. Ujemna wartość predykcyjna w A = 72/73 ≈ 98,6%, w B = 40/45 ≈ 88,9%.
+5. W obu zbiorach te same właściwości testu, ale inny odsetek osób z zaburzeniem według oceny referencyjnej (10% i 50%); wartości predykcyjne różnią się.
+6. Wynik ujemny z grupy B nadal może wystąpić u osoby z zaburzeniem. W rzeczywistej sytuacji nie wolno ignorować nowego splątania lub pogorszenia świadomości na podstawie pojedynczej liczby.
+
+Źródło do porównania: [The 4AT – Clinical User Guide i FAQ (EN)](https://www.the4at.com/userguide), [FAQ autorów](https://www.the4at.com/4at-faq). Odszukaj wyjaśnienie dotyczące osoby z afazją, która uzyskała wynik dodatni w związku z trudnościami komunikacyjnymi. Zapisz wynik zgodnie z instrukcją, oddzielnie odnotuj barierę i interpretację kliniczną. Nie zmieniaj punktacji, nie przeliczaj powyższych hipotetycznych wartości na indywidualne prawdopodobieństwo i nie opóźniaj właściwej oceny. Warunkiem zaliczenia ćwiczenia jest poprawne nazwanie mianownika każdego ułamka i rozróżnienie dodatniego przesiewu od rozpoznania.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie odnośników: **4 grudnia 2026 r.** Dla nagrań potwierdzono bezpośredni adres, tytuł i kanał z metadanych. Nie potwierdzono odtwarzania, ścieżek dźwiękowych, napisów ani praw do ponownego użycia; plików i transkrypcji nie kopiowano. Podano równoważne zadania tekstowe zamiast obowiązku oglądania. Dla źródeł tekstowych „napisy” nie mają zastosowania, a dostępność pliku nie oznacza uprawnienia do jego adaptacji.
@@ -302,3 +321,4 @@ Sprawdzenie odnośników: **4 grudnia 2026 r.** Dla nagrań potwierdzono bezpoś
 13. Heart and Stroke Foundation of Canada. Canadian Stroke Best Practices: Swallowing (Dysphagia), Nutrition and Oral Care [Internet]. 2025 [dostęp 4 grudnia 2026]. [Zalecenia rehabilitacji udarowej](https://www.strokebestpractices.ca/recommendations/stroke-rehabilitation-delivery/6-swallowing-nutrition-and-oral-care).
 14. Heart and Stroke Foundation of Canada. Canadian Stroke Best Practices: Inpatient Prevention and Management of Complications following Stroke [Internet]. [dostęp 4 grudnia 2026]. [Powikłania szpitalne i ryzyko cichej aspiracji](https://www.strokebestpractices.ca/recommendations/acute-stroke-management/inpatient-prevention-and-management-of-complications-following-stroke/).
 15. World Health Organization. International Classification of Functioning, Disability and Health (ICF) [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis klasyfikacji](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
+16. Bellelli G, Morandi A, Davis DHJ, et al. Validation of the 4AT, a new instrument for rapid delirium screening: a study in 234 hospitalised older people. Age Ageing. 2014;43(4):496–502. doi:10.1093/ageing/afu021. [Pełny tekst EN](https://pmc.ncbi.nlm.nih.gov/articles/PMC4066613/). Odczyt 26 grudnia 2026.
