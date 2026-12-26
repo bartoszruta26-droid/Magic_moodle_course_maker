@@ -124,6 +124,177 @@ Rekonstrukcje osiowe, czołowe i strzałkowe pomagają ocenić:
 
 Okno tkanek miękkich służy ocenie narządów, węzłów, guzów i naczyń. Okno płucne pomaga ocenić miąższ płuc, a okno kostne – kość, zwapnienia i przebudowę struktur kostnych. Jedna seria obrazów może być rekonstruowana w kilku oknach, bez konieczności ponownego napromieniania pacjenta.
 
+#### 3.4.1. 🔲 Pracownia okna: wartość źródłowa, poziom szarości i utrata odwracalności
+
+**Cel:** uczestnik rozumie różnicę między zapisanymi wartościami obrazu TK a sposobem ich wyświetlania. Na fikcyjnych mapach liczbowych potrafi obliczyć zakres widocznych odcieni w uproszczonym modelu okna, rozpoznać obcięcie wartości i sytuacje, w których z obrazu prezentacyjnego nie można odtworzyć pierwotnych danych. Uczy się, dlaczego wygląd tego samego fragmentu na dwóch wydrukach nie stanowi samodzielnego dowodu zmiany anatomicznej, czynności hormonalnej ani różnicy pomiaru.
+
+**Organizacja:** 145 minut, z czego 105 minut pracy na papierowych modelach z kluczem. W tej lekcji nie używa się skanera, przeglądarki rzeczywistych badań, danych pacjentów ani wartości progowych rozpoznania. Symbole x i y są wyłącznie jednostkami arytmetycznymi modelu. Żadna szerokość czy środek okna z tabeli nie jest nastawą przeznaczoną do użycia w obrazowaniu klinicznym. Omawiamy semantykę prezentacji, a nie wykonywanie badań lub decyzje o rozpoznaniu.
+
+##### 🧠 Trzy odrębne warstwy informacji
+
+W tomografii komputerowej zapis źródłowy, przekształcenie wartości oraz wizualizacja mają różne znaczenie. W poprzednim podrozdziale opisano grubość warstw i rekonstrukcje. Teraz rozpatrujemy etap **prezentacji już istniejącego zapisu**, a więc sposób, w jaki wartości przyporządkowuje się do odcieni szarości. Nie jest to zmiana pomiaru ani ponowne obrazowanie. Standard DICOM PS3.3, część C.11.2 [1], opisuje transformację VOI LUT (Value of Interest Look-Up Table) oraz atrybuty definiujące położenie i szerokość okna. Definiuje również odmienne funkcje transformacji. Dlatego nie wolno utożsamiać uproszczonego wzoru szkoleniowego z kompletną normą DICOM.
+
+W podręcznikowym wyobrażeniu okno możemy przedstawić jako odcinek na osi liczbowej. Wartości położone wewnątrz tego odcinka otrzymują inne poziomy szarości, zależnie od funkcji odwzorowania. Wartości znajdujące się poza zakresem mogą mieć ten sam krańcowy wygląd, mimo że ich zapisy źródłowe są różne. Poziom jasności jest zatem wynikiem dwóch elementów: wartości oraz reguły prezentacji. Tego, czego nie widać na konkretnym przedstawieniu, nie należy utożsamiać z brakiem struktury lub właściwości w obrazie pierwotnym.
+
+Standaryzacja danych DICOM uwzględnia m.in. transformację wartości wejściowych i prezentacji. W szczególności przekształcenie VOI nie jest równoznaczne z wcześniejszym przekształceniem wartości zapisanych w obrazie do wartości odpowiadających określonej modalności. Sam poziom szarości odczytany ze zrzutu ekranu zwykle nie niesie wystarczającej informacji do odtworzenia wejścia. Dotyczy to także prezentacji obrazów stosowanych w endokrynologii: przykładowo odrębne mapowanie jasności nie ustala czynności nadnerczy, tarczycy ani innych struktur. Współczesny opis zakresu funkcji VOI znajduje się w części informacyjnej PS3.17 standardu [2]; kliniczna ocena wymaga właściwego oprogramowania i kwalifikacji.
+
+W naszym ćwiczeniu dolną granicę zapisujemy jako L, górną jako H, przy założeniu H > L. Wartość x z modelu przyporządkowujemy do y od 0 do 10 według uproszczonego wzoru:
+
+- x ≤ L: y = 0;
+- L < x < H: y = 10 × (x − L)/(H − L);
+- x ≥ H: y = 10.
+
+Środek C = (L + H)/2; szerokość W = H − L. W razie potrzeby przyjmujemy jawne zaokrąglenie wyniku do liczby całkowitej, lecz robimy to dopiero po odnotowaniu wyniku dokładnego. Skala 0–10 nie jest kliniczną skalą intensywności i nie odpowiada jednostkom HU. W szczególności model nie implementuje konwencji dotyczących położenia środka, półjednostek, funkcji LINEAR/LINEAR_EXACT/SIGMOID ani Presentation LUT ze standardu. Cel to zrozumienie zależności matematycznej, nie budowa przeglądarki.
+
+| Właściwość | Warstwa źródłowa | Warstwa prezentacji |
+|---|---|---|
+| Wartość w polu | x, niezależna w tym modelu od okna | y, zależna od wybranego okna |
+| Zmiana okna | nie zmienia x | może zmienić y |
+| Obcięcie | zachowuje x, jeśli dostępne źródło | wiele x może odpowiadać jednemu y |
+| Brak danych | nie znamy x | nie ustalamy y bez odrębnego źródła |
+| Równa jasność | nie znaczy automatycznie równych x | może wynikać z reguły odwzorowania |
+
+##### 🗺️ Diagram etapów (autorski)
+
+```mermaid
+flowchart TD
+    A["Papierowa karta wartości x"] --> B["Reguła prezentacji: L i H"]
+    B --> C["Obcięcie i odwzorowanie"]
+    C --> D["Poziom y w zakresie 0–10"]
+    D --> E{"Zachowano źródło?"}
+    E -->|Tak| F["Można sprawdzić x bez odgadywania"]
+    E -->|Nie| G["Może brakować informacji o x"]
+    G --> H["Opis ograniczenia, nie rozpoznanie"]
+    F --> H
+```
+
+**Podpis i alt:** autorski diagram pokazuje, że prezentacja wartości na skali jasności jest przekształceniem, które może łączyć wiele różnych wejść w jeden odcień. Zachowanie karty źródłowej umożliwia kontrolowanie wartości. Utrata źródła może uniemożliwić odtworzenie danych. Rysunek nie przedstawia obrazu anatomicznego i nie wskazuje ustawień skanera.
+
+##### ✍️ Pracownia A: jeden zapis, dwa przedstawienia (25 min)
+
+Otrzymujesz siedem pól abstrakcyjnej mapy. Poniższe wartości nie mają żadnego związku z wartościami tkanek. Są dobrane wyłącznie po to, aby łatwo liczyć różnice.
+
+| Pole | x |
+|---|---:|
+| A | 1 |
+| B | 3 |
+| C | 5 |
+| D | 6 |
+| E | 8 |
+| F | 11 |
+| G | 14 |
+
+Model I: L = 2, H = 12. Model II: L = 4, H = 8. 
+
+**Zadanie 1.** Oblicz środek i szerokość obu modeli. Dla każdego pola zapisz y w obu modelach. Jeśli wynik nie jest całkowity, pozostaw go jako ułamek lub zapisz jedną cyfrę po przecinku, jeśli to zapis dokładny. Wartość dokładna powinna być dostępna przy dalszych obliczeniach. Narysuj dwa paski z siedmioma polami, podpisując każdy odcień liczbą, aby diagram był dostępny także bez możliwości rozróżnienia kolorów.
+
+**Zadanie 2.** Wskaż pary pól, które mają ten sam y w modelu II i różne x. Następnie oblicz różnicę y między C i D w obu modelach. Podaj, czy różne różnice y oznaczają zmianę wartości pierwotnej. 
+
+**Rozwiązanie krok po kroku.** Model I ma C = 7 i W = 10; model II ma C = 6 i W = 4. W modelu I dla pól wewnątrz okna y = x − 2; krańce dają 0 lub 10. W modelu II y = 2,5 × (x − 4) tylko wewnątrz zakresu. 
+
+| Pole | x | y: I | y: II |
+|---|---:|---:|---:|
+| A | 1 | 0 | 0 |
+| B | 3 | 1 | 0 |
+| C | 5 | 3 | 2,5 |
+| D | 6 | 4 | 5 |
+| E | 8 | 6 | 10 |
+| F | 11 | 9 | 10 |
+| G | 14 | 10 | 10 |
+
+W modelu II pola A i B mają ten sam poziom 0, ale ich wartości źródłowe są różne. E, F i G mają poziom 10; E leży na górnej granicy, F i G ponad nią. Każde dwa spośród tych trzech pól tworzą parę o tej samej jasności i różnych wartościach x. Różnica między D i C wynosi w I 4 − 3 = 1, w II 5 − 2,5 = 2,5. Różnica wartości źródłowych pozostaje 6 − 5 = 1. Zmiana wyglądu wynika z odmiennej skali prezentacji, a nie ze zmiany danych.
+
+**Wniosek praktyczny:** stwierdzenie „pole B zniknęło” jest nieprecyzyjne, ponieważ istnieje nadal w mapie, lecz jego jasność w drugim modelu została przyporządkowana do tej samej wartości co A. Raportujemy ograniczenie kontrastu w konkretnej prezentacji; nie orzekamy o obecności czy braku tkanki. W zadaniu nie dokonujemy oceny anatomicznej.
+
+##### 🧮 Pracownia B: sprawdzenie odwracalności (25 min)
+
+Na potrzeby kolejnej karty znamy L = 4, H = 8 oraz y przed zaokrągleniem. Nie mamy wartości x. Dopuszczalny zbiór x w tym konkretnym modelu jest zamkniętym przedziałem [0,14]. Przy wszystkich pytaniach należy oddzielić to, co można ustalić dokładnie od tego, co można wyrazić jedynie jako zbiór możliwości.
+
+| Karta | y | Dodatkowy warunek |
+|---|---:|---|
+| B1 | 0 | brak |
+| B2 | 10 | brak |
+| B3 | 5 | brak |
+| B4 | 2,5 | brak |
+| B5 | nieznany | nie zapisano poziomu |
+
+**Polecenia:** dla B1 i B2 wskaż wszystkie dopuszczalne wartości x. Dla B3 i B4 odwróć wzór tylko w zakresie wewnętrznym. Dla B5 uzasadnij, dlaczego bez y nie ma podstawy do wyznaczenia x. Następnie przewidź możliwe y dla B1 po zmianie modelu na L = 2, H = 12. Czy bez źródła możesz odtworzyć wyróżnione pola A i B z pracowni A?
+
+**Klucz:** B1 może odpowiadać dowolnemu x z [0,4], B2 dowolnemu z [8,14]. W B3, ponieważ y = 5 znajduje się pomiędzy krańcami, x = 4 + 5/10 × 4 = 6. B4: x = 4 + 2,5/10 × 4 = 5. B5 nie posiada y, więc dostępny jest jedynie ogólny przedział [0,14] jako właściwość założonego modelu, a nie wynik pojedynczego pola. Po zmianie na L = 2 i H = 12 wartość y dla B1 może wynosić od 0 do 2: x od 0 do 2 daje 0, x między 2 a 4 daje odpowiednio y od 0 do 2. Nie da się wybrać pojedynczego rozwiązania na podstawie samego starego poziomu szarości.
+
+**Kontrola błędu:** jeśli uczestnik dla B1 użył prostego odwrócenia x = 4 i pominął pozostałe wartości, wskazuje się, że obliczył jedynie wartość graniczną, nie jedyny możliwy wynik. Dla B2 podobny błąd dawałby x = 8 jako jedyne rozwiązanie. Granice przedziałów wynikają tutaj z podanego wcześniej ograniczenia [0,14]. Gdyby go nie było, nie mielibyśmy takich samych zamkniętych zbiorów wartości.
+
+##### 🧩 Pracownia C: zaokrąglenie i porównanie kopii (30 min)
+
+W modelu III przyjmujemy L = 0 i H = 20. Po obliczeniu y dokładnego zastosowano zapis całkowity, zaokrąglając do najbliższej liczby, a dokładne połówki w górę. Sprawdź najpierw, czy znasz zasady zaokrąglania: 3,49 daje 3, 3,50 daje 4. Nie przenosimy tej reguły do standardu DICOM; stanowi ona konwencję na papierowej karcie.
+
+| Kod pola | x źródłowe w kopii S | y dokładne w kopii S | y zapisane |
+|---|---:|---:|---:|
+| C1 | 6,8 | ? | ? |
+| C2 | 7,0 | ? | ? |
+| C3 | 7,8 | ? | ? |
+| C4 | 8,8 | ? | ? |
+| C5 | 9,0 | ? | ? |
+
+**Etap 1.** Oblicz wartości dokładne i zapisane. Wskaż, które pola mają taki sam zapis całkowity. **Etap 2.** Załóż, że z innego dokumentu pozostała tylko liczba 4. Wyznacz przedział x, który mógł odpowiadać tej liczbie, jeśli wiadomo, że użyto modelu III i podanej reguły zaokrąglania. Uwzględnij zasadę dotyczącą dokładnych połówek. **Etap 3.** Druga kopia ma zapis 5 dla pola o identyfikatorze C2, lecz brakuje jej informacji o modelu i regule zaokrąglenia. Napisz, czy z tej różnicy można ustalić zmianę x. 
+
+**Klucz:** model III wewnątrz okna daje y = x/2. C1 = 3,4 → 3; C2 = 3,5 → 4; C3 = 3,9 → 4; C4 = 4,4 → 4; C5 = 4,5 → 5. Pola C2, C3, C4 otrzymały identyczny zapis 4, choć mają różne x. Zapis 4 powstaje dla dokładnych wartości y od 3,5 włącznie do 4,5 wyłącznie, więc x należy do [7,9). Górna granica 9 jest wyłączona, gdyż daje dokładnie 4,5, które zaokrąglamy do 5. Pierwsze pole 6,8 nie należy do zakresu; ostatnie 9 również nie. 
+
+Druga kopia o nieznanej transformacji nie pozwala obliczyć różnicy x. Zmiana prezentacji, inna reguła zaokrąglania, przekształcenie eksportu lub niezgodność pól są w tej sytuacji możliwymi wyjaśnieniami, lecz na podstawie kart nie wolno wybierać żadnego z nich jako ustalonej przyczyny. Podsumowanie „w C2 źródłowo przybyła 1 jednostka” jest niepoprawne: porównano wartości końcowe o nieznanej relacji do wejścia.
+
+Prowadzący prosi uczestnika o utworzenie dwóch kolumn: fakty (wartości dostępne, przyjęte reguły) oraz wnioski ograniczone (dopuszczalny przedział, nieustalony parametr). Wszystkie nieznane wartości muszą pozostać oznaczone. Nie przypisujemy brakującej transformacji na podstawie wyglądu zrzutu, podobieństwa tytułu dokumentu lub najczęstszej konwencji.
+
+##### 📝 Pracownia D: zgodność źródeł i audyt karty prezentacji (25 min)
+
+Trzy dokumenty fikcyjnej mapy narządów zbudowane są wyłącznie z liter, bez przedstawiania anatomii. W pierwszym dokumencie zapisano wartości źródłowe; drugi jest prezentacją, a trzeci kopią wtórną, która straciła metadane. Wszystkie informacje niezbędne do zadania są w tabeli.
+
+| Dokument | Karta źródłowa | Zakres | Identyfikator mapy | Zachowane pola |
+|---|---|---|---|---|
+| D1 | źródło X | nie dotyczy | M1 | x w czterech polach, metadane |
+| D2 | odsyła do X | L=4, H=8 | M1 | poziomy y, reguła |
+| D3 | nieustalone | nieustalone | wpis „M1?” | poziomy szarości, brak reguły |
+| D4 | źródło Z | nie dotyczy | M2 | x w czterech polach, metadane |
+| D5 | odsyła do Z | L=4, H=8 | M2 | poziomy y, reguła |
+
+Opracuj pary: które dokumenty można powiązać ze źródłem wprost na podstawie karty? Których relacji nie da się ustalić? Czy zgodność zakresu D2 i D5 gwarantuje, że odpowiadają temu samemu obiektowi i temu samemu zapisowi? Jak udokumentujesz D3? Przygotuj formularz na jedną stronę z polami identyfikatora, źródła, typu dokumentu, reguły, zakresu, stanu danych i niepewności.
+
+**Rozwiązanie:** D2 odsyła do źródła X w D1, D5 do Z w D4. Oba przedstawienia mają tę samą jawnie zapisaną regułę okna, lecz inny identyfikator mapy i inne źródło. D3 nie ma pewnego powiązania ani zapisanej reguły; wzmianka „M1?” jest sygnałem niepewności, nie potwierdzeniem tożsamości. W raporcie pozostaje samodzielną kopią o nieustalonym pochodzeniu. Nie łączy się jej automatycznie z D1 po podobieństwie jasności. 
+
+**Wzorcowa nota:** „D1 jest kartą źródłową X dla M1; D2 stanowi jej prezentację według podanego modelu. D4 opisuje inną mapę M2, D5 jest jej prezentacją. D3 ma nieustalone pochodzenie i niepełne metadane; nie służy do obliczania zmian wartości x. W ćwiczeniu różnice jasności mogą być opisane, lecz nie są podstawą wniosków o chorobie ani zmianach hormonalnych”.
+
+##### ✅ Rubryka
+
+Po 2 pkt za każdy element: poprawne obliczenia obu okien; rozpoznanie obcięcia i równych odcieni; wyznaczenie przedziału odwracalności; poprawne zaokrąglenie i granice przedziału; zachowanie źródła i metadanych w audycie; nieprzypisywanie znaczeń klinicznych fikcyjnym liczbom. Przy 1 pkt część rozumowania wymaga korekty, 0 pkt oznacza brak lub błędne utożsamienie pojęć. Maksimum 12, zaliczenie dydaktyczne 10/12 oraz 2/2 za ostatnie kryterium.
+
+##### 🎬 Multimedia do dalszej nauki
+
+Sprawdzone publiczne metadane 26.12.2026; bez odtworzenia, pobrania lub kopiowania materiału. Licencje ponownego użycia niepotwierdzone. Linki prowadzą do oryginalnego wydawcy lub publicznego opisu. Materiały nie są instrukcją wyboru nastaw w badaniu: wykorzystujemy jedynie wprowadzenie do pojęć źródła i prezentacji, a prowadzący przed zajęciami sprawdza aktualny dostęp i przydatność fragmentu.
+
+| Materiał | Język, autor, data | Pytanie do refleksji |
+|---|---|---|
+| [CT windows, levels and densities SHORT VERSION](https://www.youtube.com/watch?v=4pb1f79h7_I) | EN, Petra Lewis (identyfikacja z katalogu dydaktycznego), dokładna data publikacji nieustalona | czym różni się skala danych od obrazu prezentacyjnego? |
+| [Window Width and Level (CT Physics)](https://www.youtube.com/watch?v=HaL-G43kwKA) | EN, How Radiology Works, 29.03.2022 | jak odróżnić szerokość zakresu od jego środka? |
+| [Tomografia komputerowa](https://www.youtube.com/watch?v=TI5pZPlrLtI) | PL, materiał na podstawie prezentacji dla studentów AGH z kwietnia 2020, dokładny autor i data publikacji niepotwierdzeni | czym ogólnie zajmuje się rekonstrukcja, a czym prezentacja? |
+| [Dicas e Truques em TC](https://gnssn.iaea.org/main/bonn-toolkit1/tools/Lists/Toolscustomlist/DispForm.aspx?ContentTypeId=0x0100D0E3DF335B9A874DB3623D91DC7768B3&ID=93) | PT, IAEA/Bonn Call for Action Toolkit, 2018, metadane nagranego webinaru | odróżnij jakość obrazowania od sposobu wyświetlania dostępnego obrazu |
+
+W razie braku odtwarzania uczestnicy otrzymują tekstowe źródła [1–3] oraz diagram powyżej. Nie korzystamy z klinicznych nastaw podanych w materiałach ani nie udostępniamy chronionych zdjęć. Własne diagramy i papierowe mapy nie przedstawiają prawdziwej anatomii.
+
+##### H5P – specyfikacja kompletna, nieoperacyjna
+
+Question Set, identyfikator ENDO5-4-OKNO, pięć zadań jednokrotnego wyboru po 1 pkt, próg szkoleniowy 4/5, informacja zwrotna po odpowiedzi, powtórzenie bez limitu, bez zegara. Wszystkie diagramy posiadają alternatywy tekstowe.
+
+| Pytanie | Trzy warianty | Poprawna odpowiedź i informacja zwrotna |
+|---|---|---|
+| L=4, H=8. Jaka szerokość w modelu? | A 4; B 6; C 12 | A; H−L |
+| Czy zmiana L/H zmienia zapis x na tej samej karcie? | A zawsze; B nie; C tylko przy obcięciu | B; transformacja dotyczy y |
+| Dla L=4, H=8 oraz dopuszczalnego [0,14] otrzymano y=10. Jakie x są możliwe? | A dokładnie 8; B [8,14]; C [0,4] | B; krańcowa jasność obejmuje przedział |
+| Model III oraz zaokrąglony zapis 4. Jaki przedział x? | A [7,9); B dokładnie 4; C [7,9] | A; granica 9 daje zaokrąglenie do 5 |
+| Kopia bez identyfikatora źródła i reguły prezentacji. Czy można wyliczyć różnicę x? | A tak z jasności; B tak z nazwy; C brak wystarczających danych | C; konieczne są właściwe dane źródłowe |
+
+Przyszła walidacja techniczna obejmuje manifest, wersje zależności H5P, działające pięć ekranów, pojedynczy klucz, wynik 0–5, objaśnienia, powtórkę, dostępność klawiaturą i czytnikiem. Nie utworzono ani nie zaimportowano działającego pliku .h5p: kurs nie zawierał zweryfikowanego zgodnego pakietu, więc zapisano specyfikację i pełną wersję tekstową.
+
+**Źródła techniczne i edukacyjne:** [1] [DICOM PS3.3 C.11.2 VOI LUT Module, edycja 2024e](https://dicom.nema.org/Medical/dicom/2024e/output/chtml/part03/sect_C.11.2.html), reguły przekształcenia prezentacji; [2] [DICOM PS3.17, Annex Y VOI LUT Functions, edycja 2026a](https://dicom.nema.org/medical/dicom/2026a/output/chtml/part17/chapter_Y.html), omówienie rodzajów transformacji; [3] [WUM – Podstawy fizyczne wybranych metod obrazowania](https://zrs.wum.edu.pl/elektroradiologia/podstawy-fizyczne-wybranych-metod-obrazowania), kontekst dydaktyczny fizyki medycznej. Źródła nie dostarczają w tej pracowni klinicznych progów, metod badania ani podstaw oceny indywidualnych przypadków.
+
 ### 3.5. Artefakty i błędy pomiarowe
 
 | Artefakt lub problem | Możliwy skutek | Znaczenie praktyczne |
