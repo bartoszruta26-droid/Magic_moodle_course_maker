@@ -1,0 +1,36 @@
+// 39.4 Odwaga cywilna; import nieprzetestowany.
+::KAT3904_01 Raport::Zauważono rozbieżność w raporcie. Co jest właściwe? {
+=Wskazać fakt i potrzebę wyjaśnienia.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
+~Przypisać autorowi celowe oszustwo.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
+~Usunąć zapis bez potwierdzenia.#To nie jest odpowiedzialny sposób działania.
+}
+
+::KAT3904_02 Bezpieczeństwo::Istnieje bezpośrednie zagrożenie. Co ma pierwszeństwo? {
+=Uzyskanie właściwej pilnej pomocy.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
+~Dokończenie rozmowy o winie.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
+~Fizyczne narażanie się w konfrontacji.#To nie jest odpowiedzialny sposób działania.
+}
+
+::KAT3904_03 Pogłoska::Informację o naruszeniu prawa usłyszano od znajomego. Co zapisać? {
+=Oznaczyć źródło i ograniczenie wiedzy.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
+~Przedstawić ją jako własną obserwację.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
+~Opublikować zarzut jako potwierdzony fakt.#To nie jest odpowiedzialny sposób działania.
+}
+
+::KAT3904_04 Ochrona::Osoba obawia się odwetu. Jak reagować? {
+=Wskazać bezpieczną drogę uzyskania informacji o ochronie.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
+~Obiecać całkowitą ochronę bez podstawy.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
+~Wymusić publiczne wystąpienie.#To nie jest odpowiedzialny sposób działania.
+}
+
+::KAT3904_05 Godność::Osoba nie podziela zdania grupy. Co wynika z różnicy? {
+=Sama różnica stanowiska nie dowodzi naruszenia prawa.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
+~Osoba utraciła godność.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
+~Grupa powinna wymusić deklarację.#To nie jest odpowiedzialny sposób działania.
+}
+
+::KAT3904_06 Potwierdzenie::14 z 20 osób potwierdziło odebranie wiadomości. Co wiadomo? {
+=70% zaproszonych potwierdziło odbiór.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
+~Wszystkie osoby otrzymały wiadomość.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
+~Pozostałe 30% odmówiło uczestnictwa.#To nie jest odpowiedzialny sposób działania.
+}

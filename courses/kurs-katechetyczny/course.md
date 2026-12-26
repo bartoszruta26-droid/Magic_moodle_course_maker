@@ -2307,7 +2307,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.4. Odwaga cywilna
 - Plik: `39_04_odwaga_cywilna.md`
-- Status: do opracowania
+- Status: materiał praktyczny do dalszej rozbudowy i recenzji
+- [Materiał praktyczny](39_04_odwaga_cywilna.md)
+- [Bank pytań GIFT](question-bank/39_04.gift)
 
 #### 39.5. Pokora i uzasadniona duma
 - Plik: `39_05_pokora_i_uzasadniona_duma.md`
