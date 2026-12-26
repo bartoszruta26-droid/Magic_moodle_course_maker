@@ -308,6 +308,191 @@ Cisza może dawać czas na przemyślenie, przypomnienie sobie informacji lub wyr
 
 U pacjenta z bradykinezją, afazją, zaburzeniami uwagi lub spowolnieniem przetwarzania informacji odpowiedź może wymagać dłuższego czasu. Przedwczesne powtarzanie pytania, kończenie zdania za pacjenta albo udzielanie odpowiedzi w jego imieniu może utrudniać samodzielne uczestnictwo.
 
+#### 6.5.1. Pracownia ciszy: czas odpowiedzi, prawo do korekty i możliwość zabrania głosu
+
+**Cel pracowni:** uczestnik potrafi odróżnić przerwę w zapisie rozmowy od braku odpowiedzi, ustalić, czy rozmówca otrzymał rzeczywistą możliwość wypowiedzi, rozpoznać przejęcie głosu przez inną osobę oraz udokumentować potwierdzenie komunikatu bez dopisywania intencji.
+
+**Organizacja:** 145 minut, z czego 105 minut to praca na kartach fikcyjnych rozmów i omówienie odpowiedzi. Materiały: wydruk poniższych tabel, ołówek, czyste kartki, zegar wyłącznie do organizowania zajęć. Nie badamy uczniów, nie ćwiczymy na osobach z zaburzeniami komunikacji, nie imitujemy objawów ani nie ustanawiamy progów czasu dla żywych rozmówców. Przykładowe znaczniki czasu są elementami sztucznego zapisu, nie normami klinicznymi.
+
+##### 🧠 Dwa wymiary pauzy
+
+W cytowanym wyżej opisie ciszy jako części aktywnego słuchania ważne są dwa niezależne aspekty. Jeden dotyczy organizacji kolejności wypowiedzi: kiedy pytanie rzeczywiście się skończyło i komu oddano głos. Drugi dotyczy informacji: czy odpowiedź została sformułowana, zrozumiana przez odbiorcę, podsumowana i w miarę potrzeb sprawdzona z jej autorem. Można zachować długą ciszę, a mimo to nie udostępnić rozmówcy sposobu przekazania odpowiedzi. Można też szybko uzgodnić konkretną kwestię, jeśli każda strona miała możliwość wypowiedzi i potwierdzenia jej znaczenia. Nie da się na podstawie samej długości pauzy rozstrzygnąć, która rozmowa jest lepsza.
+
+Model wspieranej rozmowy dla dorosłych z afazją, opisany przez kanadyjski Aphasia Institute [1], podkreśla uznanie kompetencji osoby oraz tworzenie warunków do tego, by mogła je ujawnić. Z tej perspektywy ważne jest nie tyle policzenie sekund, ile sprawdzenie, czy komunikacja niezależnie od sposobu wyrażenia informacji jest możliwa. Świadectwo uczestnika rozmowy nie musi być wypowiedziane płynnym zdaniem. W praktyce komunikacyjnej czas potrzebny do odpowiedzi zależy od sytuacji, rodzaju informacji, preferencji osoby i dostępnego kanału przekazu. Nie jest samodzielnym wskaźnikiem sprawności poznawczej, zrozumienia, intencji, współpracy ani zdolności decyzyjnej.
+
+W niniejszym autorskim modelu posługujemy się pojęciami roboczymi dotyczącymi wyłącznie kart fikcyjnych dialogów. **Okno odpowiedzi** zaczyna się, gdy osoba otrzymała zakończony komunikat, a kończy się, kiedy zapis odnotowuje jej odpowiedź, zmianę tematu, przejęcie głosu lub zakończenie obserwacji. Okno jest właściwością przebiegu rozmowy, a nie cechą człowieka. **Potwierdzenie** odnosi się do określonej treści w konkretnej wersji zapisu. Nie przenosimy go na inną wypowiedź, inne pytanie czy decyzję o świadczeniu. **Otwartość okna** i **status informacji** są odrębnymi polami.
+
+| Znak na karcie | Znaczenie dydaktyczne |
+|---|---|
+| Q | zakończone pytanie |
+| O | zarejestrowana odpowiedź autora |
+| K | korekta jego wcześniejszej odpowiedzi |
+| P | wypowiedź partnera lub innej osoby |
+| T | zmiana tematu bez zamknięcia poprzedniego |
+| V | sprawdzenie konkretnego podsumowania przez autora |
+| U | brak udokumentowanej informacji |
+| E | koniec dostępnej części zapisu |
+
+Warto rozróżnić odpowiedź odmowną, odłożenie odpowiedzi i brak informacji. Negatywna odpowiedź ma treść; „wolę wrócić jutro” jest osobnym komunikatem; brak śladu odpowiedzi pozostawia niewiadomą. Przypisanie sześciu znaków U do kategorii „nie” jest błędem źródłowym niezależnie od tego, jak uprzejmie prowadzono spotkanie.
+
+##### 🗺️ Diagram organizacji wymiany informacji (autorski)
+
+```mermaid
+flowchart TD
+    A["Zakończone pytanie na karcie"] --> B["Sprawdź, komu oddano głos"]
+    B --> C{"Czy zapis zawiera wypowiedź autora?"}
+    C -->|Tak| D["Oznacz treść i sposób przekazu"]
+    C -->|Nie| E["Zapisz U lub zdarzenie przerywające"]
+    D --> F{"Czy było sprawdzenie podsumowania?"}
+    F -->|Tak| G["Zapisz wersję i zakres potwierdzenia"]
+    F -->|Nie| H["Zaznacz brak potwierdzenia"]
+    E --> I["Nie przypisuj zgody, odmowy ani przyczyny"]
+    H --> I
+    G --> J["Zachowaj korekty wraz z kolejnością"]
+```
+
+**Podpis i tekst alternatywny:** schemat od zakończenia pytania prowadzi do ustalenia, czy rzeczywiście zapisano informację pochodzącą od autora. Jeśli jej nie ma, wynik pozostaje nieznany. Jeśli jest, odnotowujemy treść i kanał, a potwierdzenie podsumowania wymaga oddzielnego zdarzenia. Wszystkie późniejsze korekty zachowujemy chronologicznie. Diagram własny, bez zapożyczonych grafik. Nie jest narzędziem oceny klinicznej ani schematem podejmowania decyzji zdrowotnych.
+
+##### ✍️ Pracownia A: czyja odpowiedź i na które pytanie? (25 min)
+
+W archiwum fikcyjnego centrum zajęć ustalano wyłącznie organizację odbioru materiałów informacyjnych. Cztery rozmowy dotyczą wyboru między kartą drukowaną a plikiem tekstowym. Nie ma decyzji medycznej. Kody R1–R4 nie odpowiadają ludziom.
+
+| Karta | Czas umowny | Zdarzenia zapisane w porządku |
+|---|---|---|
+| R1 | 00, 04, 07, 10 | Q: „Którą wersję wolisz?”; P: „On zawsze bierze papier”; O: wskazanie napisu „plik”; V: potwierdzenie podsumowania wyboru pliku |
+| R2 | 00, 09, 12 | Q: „Papier czy plik?”; T: „Przejdźmy do terminu”; E: koniec zapisu |
+| R3 | 00, 03, 05, 08 | Q: „Jaką wersję wybierasz?”; O: karta „papier”; K: karta „plik”; V: potwierdzenie podsumowania wyboru pliku |
+| R4 | 00, 04, 08 | Q: „Papier czy plik?”; O: „Nie wybieram jeszcze”; E: koniec |
+
+**Zadanie 1.** Narysuj dla każdej karty oś zdarzeń. Pod ostatnim zdarzeniem wpisz, czy wybór nośnika był udokumentowany i jaka była jego ostatnia wersja. Zapisz osobno informację o tym, czy sprawdzono podsumowanie, oraz informację, czy wystąpiło przejęcie głosu.
+
+**Zadanie 2.** Wyobraź sobie, że zastano następujący raport: „Wszyscy zdecydowali, że chcą papier albo plik, przy czym jedna osoba nie wybrała niczego”. Zastąp go opisem zachowującym rozróżnienie między niewiadomą a odłożoną decyzją. Nie zmieniaj słów autorów i nie przypisuj wyboru na podstawie głosu partnera. Dodaj jedno zdanie, czego nie da się ustalić bez dodatkowego zapisu.
+
+**Rozwiązanie krok po kroku.** R1 zawiera wypowiedź partnera, która nie jest odpowiedzią autora. Kolejny zapis zawiera własne wskazanie autora, a ostatni potwierdzenie podsumowania. Raportuje się „plik, potwierdzony”, notując wcześniejszą wypowiedź partnera jako odrębne zdarzenie. R2 kończy się zmianą tematu; w dostępnym fragmencie nie ma odpowiedzi. Wybór pozostaje nieznany, nie ma podstawy do odnotowania odmowy. R3 zawiera korektę. Pierwsze wskazanie „papier” jest prawdziwym zapisem wcześniejszego zdarzenia, choć nie stanowi już aktualnej informacji. Raportuje się „plik po korekcie, potwierdzony”. R4 zawiera określoną treść: pozostawienie decyzji otwartej. Nie znamy przyszłego wyboru materiału, ale wiemy, że autor go teraz odłożył. Nie ma potwierdzenia osobnego podsumowania, choć istnieje własna wypowiedź.
+
+| Karta | Aktualny status | Potwierdzenie podsumowania | Przejęcie głosu / zmiana tematu |
+|---|---|---|---|
+| R1 | plik | tak, dotyczy pliku | wypowiedź partnera przed odpowiedzią autora |
+| R2 | nieznany | nie odnotowano | zmiana tematu |
+| R3 | plik po zmianie poprzedniego wyboru | tak, dotyczy pliku | nie odnotowano |
+| R4 | odłożenie decyzji | nie odnotowano | nie odnotowano |
+
+Właściwy raport: „W dwóch zapisach odnotowano potwierdzony wybór pliku. W jednym autor odłożył decyzję, a w jednym nie zapisano wyboru przed zmianą tematu. Nie wiadomo, jaką wersję te dwie osoby ewentualnie wybrały później”. Raport nie ocenia osób i nie ustala przyczyn ciszy. Karta R1 wskazuje konkretny problem z przypisaniem głosu, a nie cechę partnera.
+
+**Dyskusja dydaktyczna.** Kolejność O, K i V jest ważniejsza od ilości słów wypowiedzianych w rozmowie. Jeśli karta R3 miałaby V przed K, potwierdzenie dotyczyłoby papieru, nie pliku. Zastanów się, jak łatwo skrót w notatce „potwierdzono wybór” ukrywa zmianę znaczenia. W prawidłowym raporcie każde potwierdzenie posiada przedmiot i wersję.
+
+##### ⏱️ Pracownia B: ograniczone okna i przerwania (25 min)
+
+Karty poniżej symulują zapis spotkania, na którym uzgadniano sposób przeczytania regulaminu fikcyjnych zajęć pozamedycznych. Każda liczba jest umowną jednostką na osi kartki. Uczestnik nie mierzy czasu reakcji innych osób.
+
+| Kod | Koniec pytania | Pierwsze następne zdarzenie | Czas tego zdarzenia | Co odnotowano później |
+|---|---:|---|---:|---|
+| A | 2 | O | 8 | V przy 11 |
+| B | 4 | P | 7 | O przy 10 |
+| C | 1 | E | 6 | nic |
+| D | 5 | O | 8 | V przy 12 |
+| E | 2 | T | 3 | brak |
+| F | 3 | O | 9 | K przy 15 |
+
+**Polecenia.** Oblicz długość pierwszego otwartego okna w każdym wierszu jako różnicę między czasem pierwszego zdarzenia a końcem pytania. Następnie rozdziel karty według rodzaju zdarzenia zamykającego to pierwsze okno. Oblicz średnią długość okna wyłącznie dla kart, w których pierwszym następnym zdarzeniem była własna odpowiedź autora. Nie traktuj jej jako wskaźnika osoby; nazwij poprawnie statystykę. W osobnej kolumnie odnotuj karty, które jednak zawierają odpowiedź późniejszą. Wskaż, w których zapisach nie ma potwierdzenia aktualnej wersji treści.
+
+**Klucz:** A: 6, B: 3, C: 5, D: 3, E: 1, F: 6. Pierwszym zamknięciem okna poprzez odpowiedź są A, D, F; średnia ich długości to (6 + 3 + 6)/3 = 5 umownych jednostek. Jest to wyłącznie średnia dla trzech wybranych kart z odpowiedzią jako pierwszym zdarzeniem. B zawiera wypowiedź innego rozmówcy, ale również późniejszą odpowiedź autora; nie wolno jej oznaczać jako pozbawionej wszelkiej odpowiedzi. C i E nie zawierają odpowiedzi w dostępnym fragmencie. W A i D odnotowano weryfikację. W B jej nie ma, a w F brak potwierdzenia wersji po korekcie. W C i E nie mamy treści do potwierdzenia. 
+
+Gdyby ktoś uśrednił wszystkie sześć pierwszych okien, otrzymałby (6 + 3 + 5 + 3 + 1 + 6)/6 = 4. To liczba arytmetycznie poprawna, ale opisująca mieszaninę odpowiedzi, przejęć głosu, zmiany tematu i zakończenia zapisu. Nazwanie jej „średnim czasem odpowiedzi” byłoby niepoprawne. Porównanie 4 i 5 nie dowodzi, że jakaś osoba potrzebuje więcej lub mniej czasu. Wybranie tylko kart z własną odpowiedzią również może zniekształcać obraz organizacji rozmowy, jeśli pominiemy informację o pozostałych zdarzeniach.
+
+Praca z takim materiałem uczy przede wszystkim określania mianownika: liczby kart oraz kryterium włączenia. Jeśli w przyszłej dokumentacji brakuje końca pytania, długości okna nie obliczamy. Jeśli znacznik czasu końcowego odnosi się do karty sporządzonej później, a nie do rozmowy, nie odejmujemy go od czasu pytania. Prawidłowa odpowiedź może brzmieć „nie da się policzyć z tych danych”.
+
+##### 🧩 Pracownia C: wersje podsumowania i różna dostępność (30 min)
+
+Na potrzeby ćwiczenia audytor otrzymał siedem opisów przekazania planu organizacyjnego. Każda karta dotyczy jednej osoby oznaczonej kodem. Nie ma informacji o jej zdrowiu ani rzeczywistej tożsamości. Wszystkie nazwy dokumentów są fikcyjne. Współpracownik ma tekst do udostępnienia, ale nie zawsze jest jasne, co osoba mogła z nim zrobić.
+
+| Karta | Dostępność materiału | Własny komunikat | Podsumowanie zapisane przez pracownika | Dalszy zapis |
+|---|---|---|---|---|
+| S1 | dokument cyfrowy, czytelność nieznana | „chcę wersję papierową” | papier | autor potwierdził |
+| S2 | papier z tekstem | „wolę odebrać później” | odbiór teraz | autor skorygował: później |
+| S3 | rozmowa głosowa | brak | zgoda na plik | brak |
+| S4 | dwa warianty tekstowe, osoba wskazała oznaczenie B | wskazanie B | „wariant B” | po potwierdzeniu A zmieniono etykiety, brak nowego potwierdzenia B |
+| S5 | karta z miejscem na własne słowa | własna notatka „potrzebuję wersji z większym tekstem” | wersja z większym tekstem | realizacji nie udokumentowano |
+| S6 | opis słowny i kartka | „jeszcze o tym nie wiem” | nie chce materiału | brak |
+| S7 | treści nie udostępniono w zapisie | opis wyboru przesłał partner | partner wskazał papier | brak własnej wypowiedzi |
+
+W parach, bez odgrywania pacjentów, uczestnicy pełnią role dwóch redaktorów. Pierwszy zapisuje ciąg wiadomości w pięciu osobnych polach: kanał, autor, treść, wersja, zakres potwierdzenia. Drugi sprawdza, czy stwierdzenie końcowe dotyczy właściwego źródła i czy nie wykracza poza to, co zapisano. Nie modyfikujcie pierwotnych kart, lecz przygotujcie aneks korygujący.
+
+**Przykładowy aneks do S2:**
+
+- Źródło: wypowiedź autora, zapis na karcie S2.
+- Późniejsze zdarzenie: pracownik podsumował odbiór teraz; autor sprostował to na odbiór później.
+- Aktualna treść: odbiór później.
+- Status: własna korekta udokumentowana; nie ma osobnego sprawdzenia kolejnego podsumowania po korekcie.
+- Zakres: wyłącznie sposób organizacji odbioru. Data i wykonanie odbioru pozostają nieznane.
+
+**Pytania do pozostałych kart.** Czy S1 ustala, że osoba umiała odczytać dokument cyfrowy? Czy S3 zawiera dowód zgody? Czy w S4 wolno po zmianie etykiet użyć wcześniejszego potwierdzenia A do nowego B? Czy zapis S5 potwierdza dostarczenie żądanego materiału, czy wyłącznie zgłoszenie potrzeby? Jak opisać S6 bez dopisywania odmowy? Czy S7 pozwala ustalić wybór autora?
+
+**Klucz z uzasadnieniem.** S1 potwierdza preferencję papieru, nie poziom umiejętności czytania. S3 zawiera interpretację pracownika bez własnego komunikatu, więc zgodę na plik należy oznaczyć jako nieustaloną. S4 ma niejasną relację między etykietami i chronologią potwierdzeń; można zachować informację o wskazaniu B, ale nie przenosić potwierdzenia A na B. Zadaniem redaktora jest wskazanie niejasności, nie samodzielne odtworzenie, co autor prawdopodobnie miał na myśli. S5 stanowi zapis preferencji dostępności, lecz realizacja nie jest potwierdzona. S6 dokumentuje aktualną niewiedzę autora, nie odmowę. S7 dokumentuje wypowiedź partnera, wobec braku własnego przekazu wybór autora nie jest ustalony.
+
+Uczestnik powinien stworzyć osobną kolumnę „co pozostaje niewiadomą”. Dla S1 jest to dostępność dokumentu cyfrowego; dla S2 termin i rzeczywiste wykonanie; dla S3 treść pochodząca od osoby; dla S4 powiązanie wersji i znaczenie zmienionej etykiety; dla S5 wykonanie; dla S6 przyszły wybór; dla S7 stanowisko autora. To ćwiczenie ważniejsze niż zapamiętywanie sztywnych reguł rozmowy: chroni przed nadinterpretacją dokumentacji.
+
+##### 📋 Pracownia D: projekt karty obecności głosu i audyt (25 min)
+
+Zaprojektuj kartę na jedną stronę A4, służącą wyłącznie analizie fikcyjnego zapisu rozmowy. Pola obowiązkowe: identyfikator karty, cel pytania, źródło komunikatu, wersja treści, zdarzenie następne, podsumowanie, zakres potwierdzenia, późniejsza korekta, sprawa otwarta. Dodaj pole opisujące warunki przekazu oraz możliwość zapisania własnej instrukcji lub preferencji autora bez konieczności przyjęcia gotowego wariantu odpowiedzi. Nie umieszczaj pola „szybkość normalna/nieprawidłowa”, skali punktowej człowieka ani automatycznego wniosku o zdolności decyzyjnej.
+
+Zastosuj kartę do następującego zapisu: pytanie o termin odbioru; partner mówi „rano”; autor później wskazuje „po południu”; zapis pracownika brzmi „rano lub po południu”; autor dopisuje „tylko po południu”; podsumowania nie sprawdzono później; odbioru nie odnotowano. Przygotuj wersję krótką dla czytelnika raportu oraz pełny zapis źródłowy.
+
+**Wzorcowa odpowiedź krótka:** „Autor wskazał odbiór po południu i doprecyzował, że tylko o tej porze. Partner wcześniej wymienił poranek. Brak odnotowania weryfikacji poprawionego podsumowania i realizacji odbioru”. **Pełny zapis** musi rozdzielać pięć zdarzeń: pytanie, źródło partnerskie, pierwsze wskazanie autora, podsumowanie pracownika, korektę autora. Dwa brakujące zdarzenia nie są „niepowodzeniem osoby”; są lukami obserwacji.
+
+Prowadzący zamienia kartę z kartą drugiej pary. Sprawdzając, czyta zapisy tak, jakby nie znał wcześniejszej rozmowy. Jeśli opis pozwala pomylić partnera z autorem albo preferencję z wykonaniem, zwraca go do korekty. Każda poprawka musi otrzymać oznaczenie wersji oraz krótkie uzasadnienie. Pojedyncze słowo „odmowa”, użyte do opisu ciszy, trzeba zastąpić opisem rzeczywiście dostępnego zdarzenia.
+
+##### ✅ Rubryka i informacja zwrotna
+
+Punktacja ocenia poprawność pracy z materiałem szkoleniowym, nigdy człowieka będącego rozmówcą. Przyznaj 0, 1 lub 2 pkt w każdej kategorii; maksimum 12. Błędu polegającego na przypisaniu zgody bez danych nie można zrekompensować samymi obliczeniami.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Kolejność | wszystkie zdarzenia i korekty zachowane | jedno pominięcie | wynik zastąpił historię |
+| Autorstwo | wyraźnie oddzielone źródła | jeden niejasny opis | cudzy komunikat przypisany autorowi |
+| Okno | właściwe różnice i mianownik | drobny błąd rachunkowy | zmieszano odpowiedzi z przerwaniami |
+| Niepewność | rozróżniono brak, odłożenie i odmowę | niepełna klasyfikacja | dopisano przyczynę lub odmowę |
+| Weryfikacja | zakres i wersja potwierdzenia zachowane | jeden brak | przeniesiono potwierdzenie |
+| Karta | zachowuje dostępność, preferencję i realizację osobno | brak jednego pola | sugeruje ocenę osoby |
+
+Jeżeli uczestnik popełnił błąd, prowadzący prosi go o wskazanie zdarzenia źródłowego, które uzasadnia dane zdanie. Jeśli źródła nie można wskazać, stwierdzenie trzeba zawęzić. Celem nie jest wymuszanie jednolitych wypowiedzi, lecz umożliwienie korekty.
+
+##### 🎬 Multimedia do porównania
+
+Linki i publiczne metadane sprawdzono 26.12.2026; materiałów nie odtwarzano w tej pracowni. Podane daty pochodzą z metadanych lub strony instytucji; gdy ich nie ma, oznaczono brak. Nie pobieramy nagrań, portretów, muzyki ani transkrypcji. O ile jawna licencja nie została potwierdzona, odsyłamy wyłącznie do oryginalnej strony. Obecność filmu w serwisie nie ustanawia zgody na jego kopiowanie.
+
+| Materiał | Pochodzenie, język, data | Zadanie analityczne |
+|---|---|---|
+| [Czego potrzebuje osoba z afazją?](https://afazja.amu.edu.pl/2023/01/24/jak-rozmawiac/) | UAM, Polska, polski, 24.01.2023 | odróżnij deklarowaną preferencję od wypowiedzi osoby trzeciej |
+| [Afazja](https://tv.pionier.net.pl/wideo/w-prostych-slowach/afazja/) | PIONIER TV, dr Aleksandra Załustowicz, Polska, polski z napisami PL, dokładnej daty nie zweryfikowano | rozpoznaj, co jest wyjaśnieniem terminu, a co informacją o konkretnej rozmowie |
+| [Example of SCA: Gerry, Pre & Post SCA Training](https://www.aphasia.ca/example-of-sca/) | Aphasia Institute, Kanada, angielski, data nieustalona, dwie demonstracje | porównaj w osobnych fragmentach dostępność głosu i sposób sprawdzania treści; bez oceniania uwidocznionej osoby |
+| [Aphasia Series (Communication): Introduction](https://www.youtube.com/watch?v=VQYd2spaFkI) | Heart & Stroke, Kanada, Joanne Winckel i Karen Mallet, angielski, 11.06.2020 | zanotuj pytanie, które chcesz zadać po materiale; nie zapisuj danych uczestników |
+| [Profesor Zsolt Cséfalvay hovoril v Štúdiu TA3 o zriedkavom ochorení reči](https://www.fedu.uniba.sk/detail-aktuality/browse/11/back_to_page/aktuality-27/article/profesor-zsolt-csefalvay-hovoril-v-studiu-ta3-o-zriedkavom-ochoreni-reci/) | Uniwersytet Komeńskiego, Słowacja, słowacki, emisja 08.01.2026 | użyj relacji o rozmowie telewizyjnej do rozróżnienia opisu problemu od indywidualnych potrzeb komunikacyjnych |
+
+Prowadzący przed zajęciami sprawdza dostępność, napisy i warunki wyświetlania. W razie problemu uczestnik pracuje na kartach A–D bez zależności od serwisów. Nie analizujemy stanu zdrowia występujących osób; materiał publiczny jest kontekstem komunikacji, nie dokumentacją kliniczną. Nie wymagamy kopiowania scen ani odgadywania treści niewyraźnych wypowiedzi.
+
+##### 🧪 H5P – kompletna specyfikacja aktywności (nie jest pakietem działającym)
+
+Typ: Question Set z pięcioma zadaniami jednokrotnego wyboru, po 1 pkt. Identyfikator projektu NEU14-03-CISZA. Wyświetlanie kolejno, informacja zwrotna po odpowiedzi, możliwość powtórki bez limitu, bez zegara, próg szkoleniowy 4/5. Wszystkie scenariusze tekstowe, dostępna klawiatura i pełne etykiety. Nie dodano manifestu ani bibliotek; wymagana późniejsza realizacja i sprawdzenie zgodności z instalacją H5P/Moodle przez uprawnionego administratora.
+
+| Pytanie | Odpowiedzi | Klucz i informacja zwrotna |
+|---|---|---|
+| Zapis kończy się zmianą tematu przed odpowiedzią. Co odnotować? | A odmowę; B brak ustalonej odpowiedzi; C zgodę | B: zapis nie ustala stanowiska. A/C przypisują treść, której nie ma. |
+| Partner wskazuje papier, autor plik. Co jest własnym komunikatem autora? | A papier; B oba; C plik | C: partner jest innym źródłem. |
+| Pytanie kończy się przy 2, partner zabiera głos przy 5. Co opisuje 3? | A długość pierwszego okna zakończonego wypowiedzią partnera; B czas odpowiedzi autora; C stan zdrowia | A: liczba opisuje zapis, B/C nie wynikają z danych. |
+| Po potwierdzeniu A autor zmienia wybór na B. Co jest aktualne? | A B, bez odnotowanego potwierdzenia nowego podsumowania; B niezmiennie A; C oba potwierdzone | A: korekta zmienia aktualną treść, lecz wcześniejsze potwierdzenie nie przenosi się. |
+| Osoba zgłasza potrzebę dużego tekstu. Czy wiadomo, że go dostarczono? | A zawsze; B nie, jeśli realizacji nie zapisano; C nigdy | B: potrzeba i wykonanie to osobne zdarzenia. |
+
+Test odbioru przyszłej implementacji: sprawdzić pięć ekranów, pojedynczy prawidłowy wariant, wynik 0–5, objaśnienia dla odpowiedzi dobrych i błędnych, nawigację klawiaturą, odczyt przez czytnik ekranowy, brak polegania na kolorze, powtórkę z wyzerowaniem, zachowanie identyfikatora oraz zgodność manifestu i zależności. Obecnie materiał stanowi pełną specyfikację i alternatywę tekstową, a nie zweryfikowany plik .h5p. 
+
+##### Źródła i granice
+
+1. Aphasia Institute, [Communication Tools: Communicative Access & Supported Conversation for Adults With Aphasia](https://www.aphasia.ca/communication-tools-communicative-access-sca/), materiał instytucjonalny; wspieranie dostępu do komunikacji i sprawdzanie znaczenia. 
+2. UAM, [Afazja – Czego potrzebuje osoba z afazją?](https://afazja.amu.edu.pl/2023/01/24/jak-rozmawiac/), głos uczestników, kontekst do refleksji.
+3. NICE, [Shared decision making NG197](https://www.nice.org.uk/guidance/ng197/chapter/recommendations), kontekst dostępnej informacji i uczestnictwa, nie źródło arbitralnych progów ani oceny zdolności. 
+
+Opisane karty, dane, symbolika i ćwiczenia są własnymi, fikcyjnymi modelami. W sytuacji rzeczywistej priorytet ma odpowiednia pomoc wykwalifikowanego personelu i indywidualne warunki porozumiewania się. Nie należy przenosić wzorców z kart na interpretację nagłej zmiany mowy, stanu świadomości lub innych objawów. Takie zdarzenia nie są zadaniem zajęć i wymagają odpowiedniej profesjonalnej pomocy; uzupełnianie dokumentacji nie powinno jej opóźniać.
+
 ### 6.6. Podsumowanie
 
 Podsumowanie łączy najważniejsze informacje i umożliwia korektę nieporozumień. Dobrze jest rozdzielić:
