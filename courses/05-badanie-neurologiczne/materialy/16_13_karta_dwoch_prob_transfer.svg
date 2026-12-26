@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Trzy ślady dydaktyczne: korekta, odtworzenie i zastosowanie</title>
+<desc id="desc">P: korekta po ujawnieniu klucza, zapis zgodny. Q: znany przykład bez klucza, zapis zgodny. R: nowy przykład tej samej zasady bez klucza, zapis niezgodny. Nie są to trzy równoważne oceny kompetencji.</desc>
+<rect width="960" height="630" rx="20" fill="#f3f6fa"/>
+<rect width="960" height="100" rx="20" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="34" y="46" font-size="29" fill="white" font-weight="bold">Korekta, odtworzenie, zastosowanie zasady</text>
+<text x="34" y="75" font-size="18" fill="white">Papierowe sceny organizacyjne · nie ocena kliniczna</text>
+<rect x="30" y="138" width="292" height="290" rx="16" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="30" y="138" width="292" height="62" rx="14" fill="#183c62"/>
+<text x="50" y="177" fill="white" font-weight="bold" font-size="25">P · Korekta</text>
+<text x="50" y="239" font-size="22">Klucz pokazano</text>
+<text x="50" y="282" font-size="22">Znany przykład</text>
+<rect x="49" y="324" width="254" height="64" rx="8" fill="#e1edf0"/>
+<text x="62" y="364" font-size="22" font-weight="bold">Zapis zgodny</text>
+<rect x="334" y="138" width="292" height="290" rx="16" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="334" y="138" width="292" height="62" rx="14" fill="#183c62"/>
+<text x="354" y="177" fill="white" font-weight="bold" font-size="25">Q · Odtworzenie</text>
+<text x="354" y="239" font-size="22">Bez klucza</text>
+<text x="354" y="282" font-size="22">Znany przykład</text>
+<rect x="353" y="324" width="254" height="64" rx="8" fill="#e1edf0"/>
+<text x="366" y="364" font-size="22" font-weight="bold">Zapis zgodny</text>
+<rect x="638" y="138" width="292" height="290" rx="16" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="638" y="138" width="292" height="62" rx="14" fill="#183c62"/>
+<text x="658" y="177" fill="white" font-weight="bold" font-size="25">R · Zastosowanie</text>
+<text x="658" y="239" font-size="22">Bez klucza</text>
+<text x="658" y="282" font-size="22">Nowy przykład</text>
+<rect x="657" y="324" width="254" height="64" rx="8" fill="#e1edf0"/>
+<text x="670" y="364" font-size="22" font-weight="bold">Zapis niezgodny</text>
+<rect x="30" y="457" width="900" height="114" rx="14" fill="#183c62"/>
+<text x="51" y="493" font-size="23" fill="white" font-weight="bold">Trzy ślady odpowiadają na różne pytania.</text>
+<text x="51" y="526" font-size="20" fill="white">Zapisz materiał, dostęp do rozwiązania i warunki.</text>
+<text x="51" y="554" font-size="19" fill="white">Nie orzekaj kompetencji zawodowych na podstawie tej karty.</text>
+<text x="36" y="607" font-size="17">Grafika autorska; pełna alternatywa w treści ćwiczenia.</text>
+</g></svg>
