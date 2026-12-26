@@ -121,4 +121,33 @@ Przedstaw krótki modelowy post, w którym autor zapisał: „Jeśli badanie sto
 
 W podsumowaniu uczestnik wskazuje jeden poprawiony błąd oraz jedno pytanie otwarte. Prowadzący ocenia argumentację, nie zmianę stanowiska religijnego. W razie pomyłki link do źródła należy skorygować; nie wystarcza odwołanie do nazwy instytucji. Nowe źródła NHGRI i obie wersje *Gaudium et spes* sprawdzono 26.12.2026.
 
+## 9. Runda dodatkowa — różne linie dowodów, wspólne pytanie
+
+W [Smithsonian Human Origins Program: Human Evolution Evidence](https://humanorigins.si.edu/evidence), EN, oraz w [NHGRI Comparative Genomics Fact Sheet](https://www.genome.gov/about-genomics/fact-sheets/Comparative-Genomics-Fact-Sheet), EN, przedstawiono różne rodzaje danych służących badaniu pochodzenia i pokrewieństwa organizmów. Materiał Smithsonian pozwala odróżnić informacje pochodzące ze szczątków kopalnych, datowania, śladów aktywności i porównań materiału genetycznego. NHGRI objaśnia porównawczą analizę genomów. Nie są to dwa sposoby udowadniania wartości osoby ani dwa samodzielne argumenty metafizyczne. Wersja tekstowa zadania nie wymaga pobierania ilustracji, próbek ani pozyskiwania danych o genomie uczestnika.
+
+### 9.1. Pracownia moderatora: co wnosi każdy rodzaj źródła?
+
+W fikcyjnym modelu porównujemy wyłącznie trzy abstrakcyjne zbiory danych. Zbiór A zawiera rysunki fragmentarycznych obiektów oznaczone datami i miejscem w modelu. Zbiór B zawiera porównanie cech w różnych rekordach. Zbiór C oznacza zestaw umownych sekwencji liter. Żaden nie jest rzeczywistym materiałem paleontologicznym lub genetycznym. Wszystkie osoby otrzymują identyczne karty. Prowadzący prosi o wskazanie, która informacja jest bezpośrednio obserwowana, która wynika z porównania, a która stanowi hipotezę wymagającą dalszej oceny. Nie tworzymy własnej klasyfikacji żyjących ludzi na podstawie cech.
+
+| Karta | Modelowe twierdzenie | Zadanie recenzenta |
+|---|---|---|
+| C1 | Uznano brak jednego fragmentu za dowód braku całej historii. | Oddziel ograniczenie materiału od dowodu przeciw każdemu twierdzeniu. |
+| C2 | Podobieństwo dwóch umownych sekwencji potraktowano jako kompletny obraz ich historii. | Zapytaj o zakres danych i metodę porównania. |
+| C3 | Spór naukowców o szczegół drzewa uznano za odrzucenie wszelkich dowodów pokrewieństwa. | Wskaż przedmiot sporu, nie rozszerzaj go automatycznie. |
+| C4 | Wykres rozgałęzień przedstawiono jako nieuchronną linię postępu. | Odróżnij zależności genealogiczne od narracji o nieuchronnej hierarchii. |
+| C5 | Z biologicznego opisu człowieka wyprowadzono moralny ranking osób. | Rozpoznaj dodatkową przesłankę normatywną i jej niezależny problem. |
+| C6 | Przekonanie o wartości osoby uznano za powód odrzucenia danych bez analizy. | Oddziel etyczny wniosek od oceny dowodów empirycznych. |
+
+### 9.2. Dwa teksty i dwie różne funkcje
+
+W [włoskim tekście przesłania Jana Pawła II z 22 października 1996 r.](https://www.vatican.va/content/john-paul-ii/it/messages/pont_messages/1996/documents/hf_jp-ii_mes_19961022_evoluzione.html), IT, i w [Komisji Teologicznej Międzynarodowej: Communion and Stewardship, 2004](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20040723_communion-stewardship_en.html), EN, przedstawiono z perspektywy katolickiej zagadnienie relacji wiedzy o ewolucji do filozoficznej i teologicznej refleksji nad człowiekiem. Drugi tekst nie jest tym samym dokumentem co pierwszy i ma odmienny charakter. Nie wolno przypisywać każdemu z nich identycznej rangi. Zestawienie ma pomóc odróżnić opis dowodów empirycznych od interpretacji filozoficznej i teologicznej, nie ustanawia konkurencyjnego modelu genetycznego.
+
+Przygotuj trzy rubryki: wniosek naukowy oparty na wskazanym materiale, pytanie o interpretację oraz argument dotyczący godności człowieka. Oznacz źródło każdej wypowiedzi. Gdy używasz własnego tłumaczenia, nazwij je parafrazą, nie oficjalnym przekładem. W odpowiedzi na kartę C5 zaproponuj sposób rozmowy, w którym wartość osoby nie zależy od cechy biologicznej, a odrębny argument etyczny ma jawne przesłanki. W przypadku C3 wskaż, w którym miejscu źródło mówi o niepewności szczegółu i w którym o podstawowym zakresie wniosku. Nie żądaj, aby rozmówca zmienił przekonania religijne przed podjęciem dyskusji.
+
+Końcowy krok polega na recenzji własnej wypowiedzi przed zamieszczeniem na forum. Zaznacz, gdzie wypowiedź dotyczy danych, gdzie interpretacji i gdzie oceny normatywnej. Jeżeli przywołujesz przykład naukowy, określ, czy jest syntetyczny, czy pochodzi z rzeczywistych badań; nie przedstawiaj fikcyjnych danych jako źródłowych. W ramach kursu nie publikujemy materiałów w mediach społecznościowych i nie zbieramy informacji o przekonaniach uczestników. Pracownia zastępuje jeden z fikcyjnych wpisów w rundzie ćwiczeniowej, bez zmiany wymagań formalnych, liczby odpowiedzi lub wagi forum. Cztery odsyłacze w sekcji 9 zweryfikowano 26.12.2026.
+
+### 9.3. Kryterium niezależności argumentów
+
+Dwa artykuły omawiające tę samą obserwację mogą używać identycznego zbioru danych. W modelu recenzent zapisuje, czy drugi tekst przedstawia nowe informacje, odrębną metodę, czy tylko inną interpretację tych samych rekordów. Liczba publikacji nie jest automatycznie liczbą niezależnych linii dowodów. W odpowiedzi moderatora warto wskazać konkretne powiązanie źródeł i granicę uzasadnienia. Taką korektę ocenia się według dotychczasowej rubryki, a nie liczby cytowanych tytułów.
+
 *Materiał i przypadki autorskie. Źródła z §1 sprawdzone 24.12.2026; nowe odsyłacze w §6 sprawdzone 26.12.2026. Niezależna recenzja merytoryczna i import Moodle pozostają otwarte.*
