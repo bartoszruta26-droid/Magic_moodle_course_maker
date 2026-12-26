@@ -1,0 +1,35 @@
+::KAT3905_01::Czy pokora wymaga zaprzeczenia rzeczywistemu osiągnięciu? {
+=Nie, można uznać swój wkład i zasługi innych.#Pokora nie jest samoponiżaniem.
+~Tak, każde osiągnięcie trzeba ukryć.#Nie wynika z pojęcia pokory.
+~Tak, jeśli ktoś dziękuje.#Podziękowanie można przyjąć uczciwie.
+}
+
+::KAT3905_02::W projekcie cztery osoby wykonały różne zadania. Jak opisać zasługi? {
+=Rzetelnie według rzeczywistego wkładu.#Nie przypisujemy sobie cudzej pracy.
+~Przypisać całość osobie prezentującej.#Może to zniekształcać fakty.
+~Pominąć wszystkich oprócz osoby najbardziej popularnej.#Popularność nie określa wkładu.
+}
+
+::KAT3905_03::Odkryto błędny link. Co jest właściwe? {
+=Opisać fakt, poprawić i zweryfikować odsyłacz.#Odpowiedzialność polega na korekcie.
+~Ukryć błąd dla zachowania uznania.#To nierzetelne.
+~Ocenić wartość całej osoby według pomyłki.#Nie mylimy błędu z godnością.
+}
+
+::KAT3905_04::Krytyka zawiera wyzwiska i krzywdzenie. Czy pokora wymaga milczenia? {
+=Nie, można postawić granicę i uzyskać pomoc.#Pokora nie uzasadnia przemocy.
+~Tak, w każdej sytuacji.#Nie wolno wymuszać milczenia.
+~Tak, o ile krytykuje osoba starsza.#Wiek nie daje prawa krzywdzenia.
+}
+
+::KAT3905_05::Co potwierdza historyczny drzeworyt nawiedzenia Elżbiety? {
+=Artystyczne przedstawienie tematu, nie fotograficzny zapis wydarzenia.#Odróżniamy źródło sztuki i tekst.
+~Dokładny stan psychiczny każdej postaci.#Obraz tego nie potwierdza.
+~Każde zdanie wypowiedziane w czasie wydarzenia.#Nie jest zapisem audio.
+}
+
+::KAT3905_06::Czy plan korekty oznacza, że wykonano już poprawę? {
+=Nie, trzeba odróżnić obietnicę i sprawdzony wynik.#Rzetelny zapis oddaje stan pracy.
+~Tak, jeśli plan brzmi przekonująco.#Brak wykonania.
+~Tak, gdy osoba jest pochwalona.#Pochwała nie potwierdza zapisu.
+}
