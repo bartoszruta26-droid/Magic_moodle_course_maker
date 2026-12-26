@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<title id="title">Cztery warstwy obserwacji</title><desc id="desc">Okazja, definicja, zgodność i zapis to odrębne warstwy. Wspólne pola A C F H dają trzy zgodne zapisy z czterech.</desc>
+<rect width="1000" height="500" rx="24" fill="#eef5f7"/>
+<text x="50" y="58" font-family="sans-serif" font-size="32" fill="#142b42" font-weight="bold">OKAZJA • DEFINICJA • ZGODNOŚĆ</text>
+<g font-family="sans-serif" fill="#fff">
+<rect x="45" y="100" width="430" height="140" rx="18" fill="#23536e"/><text x="70" y="145" font-size="26" font-weight="bold">1 OKAZJA</text><text x="70" y="182" font-size="22">O1: okazja 6/8, znane 5/8</text><text x="70" y="211" font-size="18">U nie jest N</text>
+<rect x="525" y="100" width="430" height="140" rx="18" fill="#275f61"/><text x="550" y="145" font-size="26" font-weight="bold">2 DEFINICJA</text><text x="550" y="182" font-size="22">X wszystkie kwadraty</text><text x="550" y="211" font-size="18">Y tylko wypełnione</text>
+<rect x="45" y="270" width="430" height="140" rx="18" fill="#5a477f"/><text x="70" y="315" font-size="26" font-weight="bold">3 ZGODNOŚĆ</text><text x="70" y="352" font-size="22">A,C,F,H: 3/4 zgodne</text><text x="70" y="381" font-size="18">Źródło potrzebne do ustalenia błędu</text>
+<rect x="525" y="270" width="430" height="140" rx="18" fill="#8b4d37"/><text x="550" y="315" font-size="26" font-weight="bold">4 ZAPIS</text><text x="550" y="352" font-size="22">4 wpisy P, 2 różne pola P</text><text x="550" y="381" font-size="18">Wersja planszy musi być znana</text>
+</g>
+<text x="50" y="460" font-family="sans-serif" font-size="18" fill="#142b42">Papierowy katalog symboli • bez badania osób • opracowanie własne</text>
+</svg>
