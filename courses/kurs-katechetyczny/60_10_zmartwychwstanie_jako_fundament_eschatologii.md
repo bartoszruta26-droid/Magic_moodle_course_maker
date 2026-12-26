@@ -89,11 +89,76 @@ W fikcyjnej scenie znajomy mówi, że nie chce teraz rozmawiać o śmierci. Ucze
 
 Pary przygotowują dwa zdania wspierające i jeden wykonalny sposób pomocy, bez oceniania wiary, emocji czy moralności osoby. Nie wykorzystują własnych historii strat ani nie wymuszają ich na innych. Prowadzący ocenia zgodność z zasadami szacunku, granic kompetencji i prawdziwości wypowiedzi.
 
+## 6.1. Pracownia E: trzy różne znaczenia słowa „powrót”
+
+W polszczyźnie potocznej termin „zmartwychwstanie” bywa używany jako metafora odnowienia jakiejś instytucji lub odzyskania nadziei. W wykładzie teologicznym nie wystarczy powtarzać słowa bez określenia jego znaczenia. Katechizm, w numerach 645–647, rozróżnia zmartwychwstanie Jezusa od powrotu do życia ziemskiego, który opisują ewangeliczne opowiadania o wskrzeszeniach. Zmartwychwstanie Chrystusa nie jest też w nauczaniu Kościoła jedynie przeżyciem psychicznym uczniów po Jego śmierci. W odniesieniu do przyszłości człowieka należy zachować zarówno rzeczywistość ciała, jak i przemieniony sposób istnienia.
+
+**Lektura źródłowa:** [KKK 645–647 (EN)](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_5/paragraph_2_on_the_third_day_he_rose_from_the_dead.index.html), J 11,17–44; Łk 24,36–43; 1 Kor 15,35–44. Pracujemy na tekstach, nie odgrywamy wskrzeszenia, śmierci, resuscytacji ani obrzędów. Prowadzący prosi o zaznaczenie, o którym wydarzeniu mówi każdy tekst, jak opisano jego następstwa i która część interpretacji wykraczałaby poza tekst.
+
+| Karta | Opis | Klucz interpretacyjny |
+|---|---|---|
+| E1 | W opowiadaniu J 11 Łazarz wychodzi z grobu | Wskrzeszenie do życia ziemskiego; nie jest to gotowy opis przyszłego ciała uwielbionego. |
+| E2 | W Łk 24 uczniowie spotykają Jezusa, którego znali | Tekst podkreśla tożsamość Zmartwychwstałego i rzeczywistość spotkania; nie opisuje laboratoryjnego mechanizmu. |
+| E3 | W materiale prasowym opisano przywrócenie czynności krążenia dzięki pomocy ratunkowej | Termin medyczny ma własne znaczenie; nie należy na podstawie takiego opisu rozstrzygać prawdy teologicznej. |
+| E4 | Autor mówi o odrodzeniu wspólnoty po okresie zaniedbań | Metafora społeczna; nie jest to dosłowne zmartwychwstanie człowieka. |
+| E5 | W KKK 997–1000 rozważa się zmartwychwstanie ciała | Nadzieja dotyczy całej osoby, a nie tylko trwania duszy; sposób spełnienia przekracza możliwości wyobrażenia. |
+
+Nie wartościujemy osób, których język jest inaczej ukształtowany. Jeżeli uczeń mówi „powrócił do życia”, pytamy, czy ma na myśli powrót do wcześniejszych warunków biologicznych, wyrażenie metaforyczne czy treść nadziei chrześcijańskiej. Dopiero po rozpoznaniu znaczenia możemy zaproponować poprawniejszą terminologię.
+
+**Porównanie grafik:** Jan Lievens, [The Resurrection of Lazarus](https://www.metmuseum.org/art/collection/search/747592), The Metropolitan Museum of Art, XVII w., domena publiczna. Opis alternatywny: rycina przedstawiająca ewangeliczną scenę wskrzeszenia Łazarza. W zestawieniu z Dürerem z pracowni B zwróć uwagę na dwa odrębne tematy ikonograficzne. Muzealny angielski tytuł używa słowa *Resurrection*; polskie słowo „wskrzeszenie” może lepiej wyrazić rozróżnienie omawiane w tym podrozdziale. Tytuł dzieła nie jest punktem Katechizmu. Odsyłacz do źródła, pliku nie kopiowano.
+
+## 6.2. Pracownia F: od tekstu biblijnego do tezy, bez nadinterpretacji
+
+W katechezie o zmartwychwstaniu ciała Franciszek 4 grudnia 2013 r. [7] wiąże chrześcijańską nadzieję z wiernością Boga Stwórcy i ze zmartwychwstaniem Jezusa. W szerszej lekturze należy dostrzec, że chrześcijańska afirmacja ciała nie polega na obietnicy nieograniczonego zdrowia podczas życia ziemskiego. Celem zajęć jest nauczenie się odpowiedzialnego przekazu tej treści bez mieszania poziomów uzasadnienia.
+
+Uczestnicy wypełniają kartę z trzema rubrykami: **źródło – twierdzenie – zakres**. Najpierw odczytują 1 Kor 15,35–44 i odnotowują, w jaki sposób Paweł odpowiada na pytanie o przyszłe ciało. Następnie ustalają, jak Katechizm 999–1000 opisuje przemianę. Ostatnim krokiem jest wyjaśnienie polskiemu odbiorcy, dlaczego obrazy używane przez apostoła nie stanowią technicznego opisu tego, co dokona się u każdego człowieka.
+
+| Przykładowy wpis | Ocena |
+|---|---|
+| „Paweł posługuje się obrazem ziarna w argumentacji” | Wypowiedź o tekście, można wskazać konkretne wersety. |
+| „Zatem poszczególne etapy biologicznego wzrostu rośliny odpowiadają etapom przemiany ciała” | Bezpodstawna dosłowna ekstrapolacja obrazu. |
+| „Według KKK 1000 sposób zmartwychwstania przekracza nasze możliwości wyobrażeniowe” | Parafraza oficjalnego nauczania; należy podać numer. |
+| „Możemy umówić się na konkretną datę tej przemiany” | Nie wynika z żadnego z przywołanych źródeł. |
+
+Na drugiej karcie uczestnik samodzielnie wybiera jeden werset i przygotowuje zweryfikowaną parafrazę, nie cytując długiego fragmentu współczesnego przekładu. Jeżeli nie rozumie danego terminu, zaznacza go jako wymagający wyjaśnienia. Prowadzący nie uzupełnia luk własnym objawieniem ani nie sugeruje, że brak odpowiedzi jest winą ucznia.
+
+**Materiały w innych językach:** [Franciszek, General Audience, 4 December 2013 (EN)](https://www.vatican.va/content/francesco/en/audiences/2013/documents/papa-francesco_20131204_udienza-generale.html) oraz [Compendium KKK (EN)](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html), część dotycząca wyznania wiary, pytania 129 i 202–205. Odpowiedź w języku polskim może być własną parafrazą, nie tłumaczeniem całego dokumentu. Oba materiały mają publiczne odsyłacze; nie ustalono licencji reprodukcji.
+
+## 6.3. Pracownia G: przegląd scenariusza lekcji i korekta języka
+
+Poniższy fikcyjny scenariusz jest celowo wadliwy: „Przedstaw uczniom obraz, zapewnij, że jest fotograficznie wiernym zapisem zmartwychwstania, poproś o podanie doświadczeń rodzinnych związanych ze śmiercią. Potem uzależnij zaliczenie od deklaracji, że każdy uczeń wierzy w zmartwychwstanie. Dla ucznia sceptycznego przewidź dodatkową karę”. Zadaniem grupy jest poprawa scenariusza, a nie jego przeprowadzenie.
+
+Przygotuj trzy warianty przeprowadzenia jednego celu: dla osoby zaczynającej naukę, dla osoby znającej tekst biblijny i dla osoby, która nie uczestniczy w praktykach religijnych. We wszystkich wariantach cel brzmi: należy odróżnić treść chrześcijańskiego wyznania wiary od metafory, a następnie wskazać źródło opisujące tę różnicę. Zadanie nie powinno sprawdzać, czy uczeń należy do wspólnoty, w której organizuje się kurs.
+
+- Wariant podstawowy: podaj dwa krótkie neutralne opisy i możliwość wyboru właściwego pojęcia. Zapewnij tekstowy odpowiednik obrazu.
+- Wariant pogłębiony: uczeń przygotowuje krótką argumentację na podstawie 1 Kor 15 i KKK 645–647; wskazuje jedno ograniczenie objaśnienia.
+- Wariant dla odbiorcy niewierzącego: zapytaj, co określona tradycja twierdzi, i jakie źródła są podstawą tego twierdzenia. Nie wymagaj deklaracji, że rozmówca sam podziela tę treść.
+
+Prowadzący odpowiada za równoważne kryteria. Przygotowuje możliwość ukończenia ćwiczenia bez oglądania filmu, bez wypowiadania się publicznie i bez przywoływania własnych doświadczeń. Ocena jest oparta na kompetencjach, nie na prywatnych przeżyciach. Korektę tytułów, przypisów i formułowań zapisujemy w notatce do recenzji, tak aby zmiana nie znikała przy kolejnym imporcie.
+
+## 6.4. Pracownia H: przełożenie nadziei na działania wspólnoty
+
+Wybierz jeden z trzech fikcyjnych przypadków i w grupie przygotuj plan wsparcia na tydzień. Nie używaj prawdziwych danych osobowych. Osoba A ma ograniczoną możliwość poruszania się i prosi o pomoc w dotarciu do spotkania; osoba B nie jest zdolna uczestniczyć w długim spotkaniu z powodu zmęczenia; osoba C po stracie bliskiego nie chce rozmów religijnych, ale potrzebuje pomocy w drobnych codziennych sprawach. Określ, jakie wsparcie jest rzeczywiście zgodne z prośbą, jak uzyskać zgodę na konkretną pomoc i w jaki sposób można wycofać ustalenie. Nie obiecujemy wyzdrowienia, nie oceniamy wiary na podstawie ograniczeń ciała, nie narzucamy nieproszonych praktyk religijnych.
+
+Karta planu zawiera potrzeby, uzgodnioną pomoc, odpowiedzialną osobę, termin i sposób bezpiecznego kontaktu. Nie wpisuj obietnicy pomocy jako już wykonanej. W scenariuszu C uwzględnij możliwość odmowy wizyty i propozycję alternatywy. W scenariuszu A sprawdź realną dostępność transportu i pomocy; nie planuj niesprawdzonych transferów ani czynności medycznych. W scenariuszu B przygotuj krótkie materiały w formie tekstowej. Gdy pojawia się nowe zagrożenie zdrowia, osoba odpowiedzialna ma uruchomić właściwą procedurę, a nie rozstrzygać problem duchowo.
+
+Prowadzący ocenia plan według czterech kryteriów: adekwatność do wskazanej potrzeby, poszanowanie zgody, realność wykonania i zgodność języka z nauczaniem o godności osoby. Każde kryterium maksymalnie dwa punkty. Najważniejsza jest poprawa braków, nie liczba zadań do wykonania. Nadzieja chrześcijańska nie usprawiedliwia nieuwzględnienia fizycznych potrzeb człowieka.
+
+### 6.5. Próbna recenzja odpowiedzi i poprawka materiału
+
+Prowadzący przekazuje trzy anonimowe, fikcyjne odpowiedzi. Pierwsza zawiera poprawne rozróżnienie między wskrzeszeniem i zmartwychwstaniem, ale przypisuje je niewłaściwemu numerowi Katechizmu. Druga podaje właściwy numer, lecz mówi o „odtworzeniu organizmu” tak, jakby znano mechanizm biologiczny. Trzecia używa prawidłowej terminologii, ale proponuje osobie w żałobie rozmowę mimo wyraźnej odmowy. W każdym zadaniu znajdź rzecz wartą zachowania, następnie element wymagający korekty i przygotuj jedną propozycję poprawionego zdania.
+
+Przykład pierwszej odpowiedzi: „Rozróżnienie jest trafne, sprawdź odwołanie do KKK 645–647”. Druga wymaga odrzucenia nieuprawnionego opisu mechanizmu, a nie odrzucenia nauczania o ciele. Trzecią popraw przez pozostawienie decyzji odbiorcy i zaoferowanie uzgodnionego sposobu kontaktu. Nie przedstawiaj błędu merytorycznego jako moralnej winy ucznia. Nie wpisuj też obietnicy, że po korekcie każda osoba poczuje natychmiastową ulgę.
+
+Na zakończenie grupa porównuje pierwotne i skorygowane wersje materiału. W karcie recenzji podaje tytuł, konkretny fragment, charakter błędu, źródło korekty i stan sprawdzenia. Jeżeli nie odszukano wiarygodnego źródła, zostawia oznaczenie do recenzji. Najlepszy wynik to taki, w którym odpowiedzi są zarazem precyzyjne, czytelne i dostępne dla różnorodnych odbiorców. Nie chodzi wyłącznie o zwiększenie długości tekstu.
+
+Jako zadanie na następny dzień uczeń wybiera jeden z fikcyjnych przypadków i sprawdza poprawioną odpowiedź w świetle dwóch różnych rodzajów źródeł: tekstu doktrynalnego i autorskiego scenariusza. Wyjaśnia, dlaczego drugie źródło nie uzyskuje automatycznie rangi pierwszego.
+
 ## 7. Sprawdzian
 
 Po 0–2 punkty za poprawność źródeł, rozróżnienie pojęć, odróżnienie doktryny od interpretacji, nieprzymuszający język i zaproponowanie konkretnej pomocy. Maksymalnie 10 punktów, wyłącznie jako ocena wykonanego zadania. Uczestnik, który przypisał sobie uprawnienie do przepowiadania losu konkretnej osoby lub zlekceważył potrzebę pomocy, powtarza odpowiednią część po korekcie.
 
-- [Bank pytań GIFT](question-bank/60_10.gift): sześć decyzji w fikcyjnych sytuacjach, z objaśnieniami. Import nieprzetestowany.
+- [Bank pytań GIFT](question-bank/60_10.gift): dwanaście decyzji w fikcyjnych sytuacjach, z objaśnieniami. Import nieprzetestowany.
 - Projekt H5P Single Choice Set: pytania o odróżnienie doktryny od interpretacji, z informacją zwrotną. Pakiet binarny i weryfikacja dostępności pozostają do wykonania.
 
 ## Piśmiennictwo i ilustracje
@@ -103,6 +168,9 @@ Po 0–2 punkty za poprawność źródeł, rozróżnienie pojęć, odróżnienie
 3. Benedykt XVI. [General Audience, 12 November 2008: The Expectation of the Parusia](https://www.vatican.va/content/benedict-xvi/en/audiences/2008/documents/hf_ben-xvi_aud_20081112.html). EN.
 4. Benedykt XVI. [Spe salvi](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html). 2007. PL.
 5. Dürer A. [The Resurrection](https://www.nga.gov/artworks/6630-resurrection). 1512. NGA, media domeny publicznej.
-6. Pismo Święte: 1 Kor 15,1–23; Rz 8,11; 1 Tes 4,13–18.
+6. Pismo Święte: 1 Kor 15,1–44; Rz 8,11; 1 Tes 4,13–18; J 11,17–44; Łk 24,36–43.
+7. Franciszek. [General Audience, 4 December 2013](https://www.vatican.va/content/francesco/en/audiences/2013/documents/papa-francesco_20131204_udienza-generale.html). EN.
+8. Katechizm Kościoła Katolickiego. [645–647, Zmartwychwstanie Chrystusa](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_two/article_5/paragraph_2_on_the_third_day_he_rose_from_the_dead.index.html). EN.
+9. Lievens J. [The Resurrection of Lazarus](https://www.metmuseum.org/art/collection/search/747592). XVII w., The Met, domena publiczna.
 
 Weryfikacja odsyłaczy i licencji grafiki: 26.12.2026. Nie przeprowadzono recenzji, importu Moodle ani testu odtwarzania multimediów.
