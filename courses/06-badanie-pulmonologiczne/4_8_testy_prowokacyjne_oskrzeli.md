@@ -152,11 +152,41 @@ Na potrzeby oceny jakości dokumentacji przygotowano fikcyjną zbiorczą tabelę
 Zadanie końcowe: napisz notatkę audytową zawierającą liczebność zbioru, okres, definicje czterech kategorii, ustalony priorytet poprawy kompletności i informację o braku możliwości wyciągania wniosków diagnostycznych. Odnotuj, czy wszystkie raporty rozłącznie przydzielono do kategorii. Prowadzący zwraca uwagę na to, że aktualizacja wcześniejszego raportu nie powinna automatycznie zwiększyć liczby badanych osób. Nie posługujemy się raportami rzeczywistych pacjentów i nie oceniamy wiarygodności klinicznej pracowni z tak małego modelowego zbioru.
 
 
+
+## 10. Czwarta stacja: wywiad zawodowy i różne cele badań
+
+[CDC/NIOSH – Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/) [5] przedstawia znaczenie historii zawodowej, narażeń i przebiegu objawów w połączeniu z właściwą oceną medyczną. Czas wystąpienia dolegliwości nie zawsze pokrywa się dokładnie z czasem wykonywania zadania w pracy. Objawy mogą pojawiać się z opóźnieniem, a ich zmiana poza miejscem pracy może wymagać szerszego kontekstu. [CDC/NIOSH – Information for Clinicians](https://www.cdc.gov/niosh/asthma/hcp/clinical-guidance/index.html) [6] rozróżnia między innymi nowo powstałą astmę związaną z narażeniem zawodowym i pogorszenie istniejącej astmy związane z pracą. Są to zagadnienia do oceny przez właściwy zespół, nie etykiety, które można ustalić na podstawie jednego opisu.
+
+W tej stacji student otrzymuje fikcyjny wywiad i raport z pracowni. W wywiadzie odnotowano zmienność zgłaszanych dolegliwości w różnych okresach, dokument czynnościowy zawiera wyłącznie określony wynik i nazwę metody. Zadaniem jest zachowanie odrębności dwóch informacji: pytania o reaktywność dróg oddechowych oraz pytania o możliwy związek dolegliwości z narażeniem. Dodatni wynik nieswoistej prowokacji nie identyfikuje automatycznie czynnika zawodowego. Nie planujemy celowego ponownego narażenia osoby na czynnik, który może wywoływać objawy. W prawdziwej sytuacji istotne jest bezpieczeństwo i właściwy kontakt z zespołem medycznym.
+
+| Karta | Fikcyjna informacja | Odpowiedź modelowa |
+| --- | --- | --- |
+| BP13 | Wcześniejsza astma, później zmiana miejsca pracy i pogorszenie | Zachować chronologię; nie przesądzać o nowej przyczynie choroby |
+| BP14 | Objawy pojawiają się po zakończeniu pracy | Nie wykluczać związku z pracą z samego powodu opóźnienia |
+| BP15 | Nieswoista prowokacja dodatnia, brak opisu ekspozycji | Zachować wynik i brakujące dane; nie wskazywać konkretnego czynnika |
+| BP16 | W dokumentacji powołano pojedynczą nazwę substancji bez danych o kontakcie | Nie uznawać samej nazwy za potwierdzenie ekspozycji |
+| BP17 | Osoba zgłasza poprawę w okresie bez pracy, ale nie znamy innych zmian | Odnotować obserwację bez wniosku o przyczynowości |
+| BP18 | Osoba chce odtworzyć narażenie w domu, żeby sprawdzić przyczynę | Nie proponować samodzielnej prowokacji; właściwa konsultacja |
+
+Do każdej karty dopisz dwa pytania: jakie informacje pozwoliłyby właściwemu lekarzowi ocenić kontekst i jakie ograniczenie musi znaleźć się w przekazaniu. Nie pobieramy kart pracowniczych, rzeczywistych dokumentów medycznych ani list substancji z miejsca pracy kursanta. W modelu nie rozstrzygamy postępowania zawodowego, odpowiedzialności pracodawcy ani decyzji o leczeniu.
+
+### 10.1. Różnice czułości i swoistości w modelu edukacyjnym
+
+[Standard ERS dotyczący testów pośrednich](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01033-2018) [3] wskazuje, że użyteczność bezpośrednich i pośrednich prób zależy od ich celu i badanej populacji. Przy jednym rodzaju testu dodatni wynik może dostarczać innej informacji niż przy drugim. Nie istnieje prosty przelicznik pozwalający zamienić wyniki różnych metod. W tym zadaniu oddzielamy właściwość badania od indywidualnej interpretacji.
+
+Użyj dwóch abstrakcyjnych zestawów kart. W modelu A wykryto cechę referencyjną u 18 z 20 obiektów oznaczonych jako posiadające tę cechę, a w modelu B u 14 z 20. Proporcje wynoszą 90% i 70%. Z kolei wśród 20 obiektów bez cechy odpowiednie rozpoznanie udokumentowano w 12 z 20 dla modelu A i 18 z 20 dla modelu B, czyli 60% i 90%. Wartości są sztuczne; nie są parametrami metacholiny, mannitolu, wysiłku ani żadnej metody medycznej. Pokazują jedynie, że dwa typy miar mogą różnić się między modelami. Do obliczenia rzeczywistej wartości predykcyjnej potrzebne byłyby inne informacje i właściwy kontekst.
+
+Zapisz w notatce osobno definicję mianowników, wyniki rachunków i ograniczenia. Ocena 0–2 za poprawne mianowniki, rozróżnienie celów i właściwy zakres wniosku. Zaliczenie nie jest kwalifikacją do badania. Nie wykorzystujemy podanych proporcji do podejmowania decyzji medycznych, a przy aktualnym zagrożeniu zdrowia właściwa pomoc ma pierwszeństwo przed zadaniem.
+
+
 ## Bibliografia
 
 1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. 2026 update. [Raport GINA 2026](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf), część dotycząca testów prowokacyjnych, s. 34 raportu.
 2. Coates AL, Wanger J, Cockcroft DW, et al. ERS technical standard on bronchial challenge testing: general considerations and performance of methacholine challenge tests. *Eur Respir J*. 2017;49:1601526. [DOI 10.1183/13993003.01526-2016](https://publications.ersnet.org/content/erj/49/5/1601526).
 3. Hallstrand TS, Leuppi JD, Joos G, et al. ERS technical standard on bronchial challenge testing: pathophysiology and methodology of indirect airway challenge testing. *Eur Respir J*. 2018;52:1801033. [DOI 10.1183/13993003.01033-2018](https://publications.ersnet.org/content/erj/52/5/1801033).
 4. Louis R, Satia I, Ojanguren I, et al. European Respiratory Society guidelines for the diagnosis of asthma in adults. *Eur Respir J*. 2022;60:2101585. [Publikacja ERS](https://publications.ersnet.org/index.php/content/erj/60/3/2101585).
+
+5. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), EN, dostęp 26.12.2026.
+6. CDC/NIOSH. [Information for Clinicians – Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/clinical-guidance/index.html), EN, dostęp 26.12.2026.
 
 Źródła sprawdzono 23 i ponownie GINA oraz standard ERS i wytyczne ERS 26 grudnia 2026 r. Diagram, karty i zadania stanowią opracowanie autorskie. Niezależna recenzja merytoryczna i pilotaż Moodle nie zostały wykonane.
