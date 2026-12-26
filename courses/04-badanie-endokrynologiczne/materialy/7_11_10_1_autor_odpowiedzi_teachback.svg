@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Autor odpowiedzi a droga przekazu</title><desc id="dsc">Zespół przekazuje informację przez tłumacza osobie. Osoba odpowiada własnymi słowami, tłumacz przekazuje jej odpowiedź zespołowi. Osoba wspierająca może odpowiedzieć o własnej roli, ale nie jest autorem odpowiedzi pacjenta. Zapis oddziela autora, drogę i zakres potwierdzenia.</desc>
+<rect width="1000" height="650" rx="20" fill="#f3f6fa"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#142436">Kto jest autorem odpowiedzi?</text>
+<text x="35" y="80" font-family="sans-serif" font-size="18" fill="#34495e">Papierowy model komunikacji, nie schemat leczenia</text>
+<rect x="30" y="115" width="265" height="110" rx="12" fill="#e1eff8" stroke="#24698b"/>
+<rect x="365" y="115" width="270" height="110" rx="12" fill="#fff1d9" stroke="#a46413"/>
+<rect x="705" y="115" width="265" height="110" rx="12" fill="#e4f3e8" stroke="#2e7752"/>
+<text x="50" y="152" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">Zespół</text><text x="50" y="190" font-family="sans-serif" font-size="17" fill="#142436">Treść organizacyjna</text>
+<text x="385" y="152" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">Tłumacz</text><text x="385" y="190" font-family="sans-serif" font-size="17" fill="#142436">Przekaz znaczenia</text>
+<text x="725" y="152" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">Osoba</text><text x="725" y="190" font-family="sans-serif" font-size="17" fill="#142436">Własna wypowiedź</text>
+<path d="M295 147 H365 M635 147 H705" stroke="#142436" stroke-width="4"/><path d="M350 139 L365 147 L350 155 M690 139 L705 147 L690 155" fill="none" stroke="#142436" stroke-width="4"/>
+<path d="M705 209 H635 M365 209 H295" stroke="#24698b" stroke-width="4"/><path d="M650 201 L635 209 L650 217 M310 201 L295 209 L310 217" fill="none" stroke="#24698b" stroke-width="4"/>
+<text x="40" y="264" font-family="sans-serif" font-size="17" fill="#142436">Powrót przez tłumacza: autorem nadal jest osoba, jeśli przekazano jej odpowiedź.</text>
+<rect x="30" y="310" width="420" height="130" rx="12" fill="white" stroke="#7186a1"/>
+<text x="50" y="349" font-family="sans-serif" font-size="23" font-weight="bold" fill="#142436">Osoba wspierająca</text>
+<text x="50" y="381" font-family="sans-serif" font-size="17" fill="#142436">Może opisać własne zadanie.</text>
+<text x="50" y="409" font-family="sans-serif" font-size="17" fill="#142436">To osobne źródło odpowiedzi.</text>
+<rect x="510" y="310" width="460" height="235" rx="12" fill="white" stroke="#7186a1"/>
+<text x="530" y="349" font-family="sans-serif" font-size="23" font-weight="bold" fill="#142436">Zapis potwierdzenia</text>
+<text x="530" y="387" font-family="sans-serif" font-size="18" fill="#142436">1. Kto odpowiedział?</text>
+<text x="530" y="421" font-family="sans-serif" font-size="18" fill="#142436">2. Przez jaki kanał?</text>
+<text x="530" y="455" font-family="sans-serif" font-size="18" fill="#142436">3. Który element wyjaśnił?</text>
+<text x="530" y="489" font-family="sans-serif" font-size="18" fill="#142436">4. Co wymaga ponownego wyjaśnienia?</text>
+<path d="M450 375 H510" stroke="#80540d" stroke-width="4"/><path d="M495 367 L510 375 L495 383" fill="none" stroke="#80540d" stroke-width="4"/>
+<text x="40" y="603" font-family="sans-serif" font-size="20" font-weight="bold" fill="#142436">Odbiór informacji ≠ zrozumienie ≠ zgoda ≠ wykonanie</text>
+<text x="40" y="628" font-family="sans-serif" font-size="15" fill="#34495e">Autorski diagram, wszystkie role i wypowiedzi wyłącznie fikcyjne.</text>
+</svg>

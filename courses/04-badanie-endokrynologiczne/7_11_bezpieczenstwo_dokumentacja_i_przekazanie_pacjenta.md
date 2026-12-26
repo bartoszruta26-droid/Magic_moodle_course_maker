@@ -118,6 +118,164 @@ Nie wszyscy uczestnicy mogą sprawdzić wynik w serwisie internetowym. W fikcyjn
 
 Zaproponuj zdanie teach-back: „Chcę sprawdzić, czy dobrze wyjaśniłam sposób otrzymania informacji. Jak Pani opisze następny krok?”. W razie niezgodności popraw wyjaśnienie i ponownie sprawdź jego zrozumienie. Nie jest to egzamin sprawności intelektualnej osoby. Oceniamy jakość przekazu, nie inteligencję czy znajomość języka pacjenta.
 
+### 7.11.10.1. 🗣️ Teach-back z udziałem tłumacza: autor wypowiedzi, zakres potwierdzenia i rola osoby wspierającej
+
+**Cel pracowni.** Uczestnik odróżnia wypowiedź osoby od wypowiedzi tłumacza i osoby wspierającej, rozpoznaje różnicę między fizycznym przekazaniem informacji a sprawdzeniem jej zrozumienia, potrafi przeprowadzić ćwiczenie z powtórnym wyjaśnieniem i zanotować zakres potwierdzenia. Krótki dotychczasowy podrozdział o dostępnej informacji uzupełniamy konkretnym zadaniem wieloosobowym. W badaniu endokrynologicznym część wyników może być udostępniona później, a kontakt z zespołem odbywa się w kilku formach. Dlatego komunikat organizacyjny powinien zachować swoją treść przy przejściu między językami i uczestnikami. W warsztacie wyłącznie czytamy i redagujemy wymyślone karty, nie przekazujemy rzeczywistych wyników, nie wykonujemy rozmów z chorymi, nie ujawniamy danych, nie uzyskujemy zgody na postępowanie medyczne i nie ćwiczymy dawkowania ani interwencji. Jeżeli w rzeczywistej sytuacji występuje zagrożenie zdrowia, nie odkłada się odpowiedniej fachowej pomocy, żeby dokończyć zadanie komunikacyjne.
+
+#### Teoria: przekaz, odwzorowanie znaczenia i samodzielna wypowiedź
+
+Teach-back jest sposobem sprawdzenia, czy przekazana informacja została zrozumiana. Zamiast prosić osobę wyłącznie o odpowiedź „tak” lub „nie”, zespół prosi ją o opis własnymi słowami tego, co uzgodniono w danym, jasno wskazanym zakresie. Jeżeli odpowiedź ujawnia rozbieżność, ponownie wyjaśnia się informację, a potem sprawdza jeszcze raz. Nie jest to egzamin językowy, badanie zdolności intelektualnej ani test posłuszeństwa. AHRQ w materiałach dotyczących kompetencji zdrowotnych i bezpieczeństwa komunikacji przedstawia teach-back jako sposób oceny jakości wyjaśnienia i podkreśla potrzebę dostępnych form informacji [S1, S2].
+
+W rozmowie przez tłumacza pojawia się dodatkowe rozróżnienie: ktoś może wypowiadać słowa w imieniu innej osoby, przekazując wyłącznie ich znaczenie, lub wyrażać własną opinię. Kiedy tłumacz przekazuje znaczenie samodzielnej odpowiedzi osoby, autorem tej odpowiedzi pozostaje osoba, nie tłumacz. Jeżeli natomiast tłumacz samodzielnie odpowiada na pytanie o to, co zrozumiała inna osoba, nie jest to dowód jej wypowiedzi. Warto mówić o rolach, a nie o konkretnych językach, akcentach lub pochodzeniu. Bariera może istnieć również w rozmowie po polsku, gdy język dokumentu jest zbyt złożony lub gdy forma przekazu nie odpowiada potrzebom osoby.
+
+Tłumacz mający odpowiednie przygotowanie może ułatwiać wzajemne zrozumienie, wskazać niejasność terminu i pomóc zespołowi znaleźć bardziej zrozumiałe sformułowanie. Nie powinno się jednak przypisywać mu automatycznie rozstrzygnięcia klinicznego, autorstwa odpowiedzi ani zgody w imieniu osoby. Materiały AHRQ dotyczące bezpieczeństwa osób z ograniczoną znajomością dominującego języka [S2] oraz narzędzie z zakresu przejścia między placówką a domem [S3] podkreślają znaczenie profesjonalnego wsparcia językowego i zrozumiałych materiałów. Są to opracowania amerykańskie, nie wykładnia polskiego prawa; rzeczywiste zasady doboru kanału, upoważnień i poufności ustalają właściwe instytucje i uprawniony zespół.
+
+Rola osoby towarzyszącej jest odrębnym zagadnieniem. Może zapewniać wsparcie emocjonalne lub organizacyjne, ale jej obecność nie oznacza automatycznej zgody na dostęp do informacji. Jeśli jej zadanie zostało właściwie uzgodnione, może wyjaśnić własnym zdaniem, na czym polega jej udział. Zapis ten pozostaje osobną odpowiedzią. Przykładowo „osoba wspierająca potrafi opisać godzinę kontaktu” nie jest równoznaczne z „osoba otrzymująca informację potrafi opisać godzinę kontaktu”. To rozróżnienie respektuje samodzielność i zapobiega domniemaniu, że ktoś nie może się komunikować tylko dlatego, że potrzebuje wsparcia językowego lub korzysta ze wspomagającej metody komunikacji.
+
+W badaniu randomizowanym Griffeya i współautorów [S4] oceniono zrozumienie informacji podczas wypisu z amerykańskiego oddziału ratunkowego przez osoby z ograniczoną sprawnością w posługiwaniu się informacjami zdrowotnymi. Teach-back wiązał się z lepszym zrozumieniem części obszarów przekazu niż standardowe wyjaśnienie; nie wykazano zmiany zadowolenia ani subiektywnej oceny zrozumienia. Wynik nie dowodzi wszystkich późniejszych rezultatów zdrowotnych. Analiza błędów w tłumaczeniach Flores i współautorów [S5] w dwóch amerykańskich pediatrycznych oddziałach ratunkowych wskazuje, że jakość tłumaczenia i status tłumacza mogą mieć znaczenie dla bezpieczeństwa przekazu. Dobór szczegółowego modelu pracy w rzeczywistości wymaga kompetencji i miejscowej procedury. Nasz model nie imituje tłumaczenia specjalistycznego ani nie sprawdza biegłości językowej uczestnika.
+
+| Status w karcie | Co wolno zapisać | Czego nie dopowiadać |
+|---|---|---|
+| Przekazano | Treść została dostarczona wskazanym kanałem | Że ją odczytano lub zrozumiano |
+| Odpowiedziała osoba | Zapis jej odpowiedzi, także za pośrednictwem tłumacza | Że wyraziła zgodę na inny, nieomawiany zakres |
+| Tłumacz przekazał odpowiedź | Kanał i rola tłumacza, jeśli autor wypowiedzi jest pewny | Że tłumacz jest autorem rozumienia lub decyzji |
+| Osoba wspierająca wyjaśniła własną rolę | Jej własny, uzgodniony zakres | Że zastąpiła odpowiedź osoby |
+| Rozbieżność | Element wymagający ponownego wyjaśnienia | Że osoba jest niezdolna do podejmowania decyzji |
+| Brak odpowiedzi | Nie ustalono zrozumienia w danym zakresie | Że osoba odmówiła lub zgodziła się |
+
+![Zespół przekazuje treść przez tłumacza, osoba odpowiada własnymi słowami, tłumacz przekazuje jej odpowiedź zespołowi. Osoba wspierająca może odpowiedzieć o własnej roli; karta odnotowuje autora, kanał, zakres i niewiadome.](materialy/7_11_10_1_autor_odpowiedzi_teachback.svg)
+
+*Rysunek 7.11.10-A. Autorska infografika statyczna. Strzałki opisują drogę informacji; podpisy na kartach oznaczają rolę i autorstwo, nie uprawnienia zawodowe.*
+
+```mermaid
+flowchart TD
+A["Przekaz organizacyjny od zespołu"] --> I["Tłumacz: przekaz znaczenia"]
+I --> P["Osoba: odpowiedź własnymi słowami"]
+P --> I2["Tłumacz: odwzorowanie odpowiedzi osoby"]
+I2 --> Z["Zespół: porównanie znaczenia"]
+Z -->|Rozbieżność| A
+Z -->|Zgodność w sprawdzonym zakresie| R["Zapis zakresu i autora odpowiedzi"]
+K["Osoba wspierająca"] --> S["Własna odpowiedź: osobne źródło"]
+S --> R
+```
+
+Alternatywa tekstowa: zespół przekazuje informację organizacyjną przez tłumacza. Osoba odpowiada samodzielnie, a tłumacz oddaje jej wypowiedź zespołowi. Zespół porównuje znaczenie odpowiedzi z treścią ograniczoną do sprawdzanego elementu. Gdy stwierdza rozbieżność, ponownie wyjaśnia. Gdy uzyskuje zgodność, zapisuje zakres i autora. Odrębna wypowiedź osoby wspierającej nie jest odpowiedzią osoby otrzymującej informację.
+
+#### 🧩 Przykład rozwiązany: trzy elementy kontaktu organizacyjnego, nie dane kliniczne
+
+W fikcyjnej karcie K zespół zapisuje: (a) raport jest nadal nieudostępniony, (b) uzgodniono kontakt pisemny w dostępnym dla osoby kanale autoryzowanym w ramach modelu, (c) w razie niejasności osoba może zwrócić się do wskazanego punktu informacyjnego X. Nie podano terminu ukończenia raportu, nie ma żadnych wyników ani zaleceń klinicznych. Tłumacz modelowy reprezentuje przekaz między dwoma wymyślonymi językami. Wszyscy czytają karty zapisane po polsku; uczestnik nie ma obowiązku znać dodatkowego języka.
+
+Zespół prosi: „Sprawdźmy, czy jasno wyjaśniliśmy sposób otrzymania informacji. Jak Pani/Pan własnymi słowami opisze status raportu, drogę kontaktu i możliwość zwrócenia się o wyjaśnienie?” Na pierwszej karcie odpowiedzi tłumacz odczytuje słowa osoby: „Raport jeszcze nie jest dostępny. Kiedy się pojawi, szukam go w uzgodnionym dostępnym kanale. Jeśli nie zrozumiem informacji, nie wiem, z kim mam się skontaktować”. To częściowe, rzetelne potwierdzenie, nie powód do oceniania osoby. Sprawdzono dwa elementy, trzeci pozostaje do wyjaśnienia. Prowadzący przekazuje krótszą wersję: „Punkt X odpowiada na pytania organizacyjne”. W drugim teach-back osoba odpowiada: „Gdy kontakt będzie niejasny, wiem, że w sprawie organizacyjnej mogę zwrócić się do punktu X”.
+
+W tym momencie zapisujemy: „Osoba samodzielnie wyjaśniła status raportu, uzgodnioną drogę i możliwość zwrócenia się z pytaniem; odpowiedź przekazano przez tłumacza modelowego; w drugim obiegu uzupełniono trzeci element. Nie ustalano terminu raportu, nie udostępniono wyników i nie sprawdzano innych informacji”. W pierwszym obiegu nie potwierdzono wszystkich trzech elementów. W drugim osobno potwierdzono element c. Nie liczymy go jako powtórnego sprawdzenia a i b, których ponownie nie omawiano. Rozumiemy zakres na poziomie poszczególnych pól, a nie znak „wszystko omówione”.
+
+| Element | Pierwszy obieg | Drugi obieg | Status modelowy |
+|---|---|---|---|
+| a: status raportu | zgodna wypowiedź osoby | nie powtarzano | sprawdzono w pierwszym |
+| b: droga kontaktu | zgodna wypowiedź osoby | nie powtarzano | sprawdzono w pierwszym |
+| c: punkt organizacyjny | nieustalony | zgodna wypowiedź osoby | sprawdzono w drugim |
+| termin raportu | nie przekazano | nie omawiano | niedostępny, nie dopisywać |
+
+Osoba wspierająca dodatkowo odpowiada: „Jeśli będzie trzeba, mogę pomóc znaleźć informację, zgodnie z uzgodnioną rolą w modelu”. To jej osobna wypowiedź, nie zastępuje odpowiedzi osoby i nie stanowi udzielenia prawa dostępu do raportu. Prowadzący zaznacza zakres udziału tak, aby nie pomylić pomocy organizacyjnej z udostępnianiem prywatnych danych.
+
+#### ✏️ Stacja 1. Kto mówi, za kogo i w jakim zakresie?
+
+Trzy role: Z — fikcyjny zespół, T — tłumacz modelowy, O — osoba otrzymująca informację. Czwarta rola W — osoba wspierająca, pojawia się tylko tam, gdzie model jawnie przewiduje jej udział. Obserwator otrzymuje sześć kart dialogu, zapisuje autorstwo odpowiedzi, kanał i zakres. Nie wpisuje realnych nazwisk, języków ani danych pacjentów.
+
+| Karta | Dialog na papierze |
+|---|---|
+| A1 | O odpowiada własnymi słowami; T przekazuje dokładnie znaczenie tej odpowiedzi |
+| A2 | T mówi „wydaje mi się, że O rozumie”, choć O nie odpowiedziała |
+| A3 | W opisuje własną rolę w organizacji kontaktu, bez wypowiedzi O |
+| A4 | W mówi „O wszystko zrozumiała”; nie odnotowano odpowiedzi O |
+| A5 | T zgłasza niejasność słowa w pierwszym wyjaśnieniu; O odpowiada po doprecyzowaniu |
+| A6 | O odpowiada przez zapis pisemny; T tłumaczy zapis, wskazano autora i zakres |
+
+Zadanie: oznacz autora potwierdzonego znaczenia, sposób komunikacji oraz to, czego nie ustalono. Przedyskutuj A2 i A4: dlaczego zapewnienie osoby trzeciej różni się od odpowiedzi osoby, nawet gdy zapewnienie jest szczere? W A5 trzeba dodatkowo zachować fakt korekty terminu, nie uznać samego sprostowania tłumacza za potwierdzenie przez osobę. W A6 forma pisemna nie pomniejsza wartości autorstwa, jeśli przekaz jest rzeczywiście dostępny i jednoznaczny. Nie wolno w wyniku zadania oceniać zdolności osoby do podejmowania decyzji.
+
+#### 🗂️ Stacja 2. Zamknięcie wyłącznie sprawdzanego pola
+
+W tabeli B podano trzy elementy komunikatu organizacyjnego: S — status dokumentu, K — kanał kontaktu, P — punkt pytań. Uczestnik oznacza przy każdym polu jeden z trzech statusów: potwierdzono odpowiedź osoby, odpowiedź rozbieżna, brak sprawdzenia. Zapis dotyczy tylko fikcyjnej karty.
+
+| Przebieg | S | K | P |
+|---|---|---|---|
+| B1 | „raport oczekujący”, zgodna wypowiedź | „pójdę do innego punktu”, rozbieżność | nie pytano |
+| B2 (korekta K) | nie powtarzano | zgodna wypowiedź osoby | W opisuje własną rolę, O nie pytano |
+| B3 (korekta P) | nie powtarzano | nie powtarzano | O wyjaśnia punkt pytań, T przekazuje jej słowa |
+
+Uczestnik przygotowuje trzy linijki, po jednej dla każdej sesji, a potem zestawienie końcowe: które pole i kiedy sprawdzono, które poprawiono, które w tamtym czasie pozostawało otwarte. W B2 nie oznaczaj całego komunikatu jako sprawdzony; w B3 nie dopisuj terminu, którego nie ustalano. Obserwator prosi o przeczytanie odpowiedzi, a gdy słyszy „wszystko zostało powtórzone”, pyta, który przebieg potwierdza każde konkretne pole. W ten sposób uczymy się odróżniać wynik jednego teach-back od wyniku całego procesu komunikacji.
+
+W drugiej turze dodaj kartę B4: „Sformułowanie o drodze K zmieniono po B3”. Nie jest to nowy teach-back o tej zmienionej informacji. Uczeń wpisuje „K po zmianie nie sprawdzono ponownie”, nie znaczy automatycznie, że poprzednie wyjaśnienie było błędne. Nie ocenia też skutków klinicznych ani uprawnień. Raport powinien pokazać, że nowe brzmienie i wcześniejsza wypowiedź dotyczą odmiennych stanów informacji.
+
+#### 🧠 Stacja 3. Neutralne przeformułowanie zamiast egzaminowania
+
+Rozdaj cztery kartoniki C. Każdy zawiera niekorzystne sformułowanie osoby przekazującej informację organizacyjną. Zastąp je otwartym, prostym pytaniem, bez sugerowania odpowiedzi i bez zawstydzania. Następnie odczytaj alternatywę w modelowej rozmowie z T, który ma tylko jedną funkcję: przekazać znaczenie odpowiedzi z karty O, a nie ją stworzyć.
+
+| Karta | Sformułowanie wymagające poprawy |
+|---|---|
+| C1 | „Rozumie Pani, prawda?” |
+| C2 | „Powtórz dokładnie mój tekst; inaczej nie zaliczyła Pani rozmowy.” |
+| C3 | „Niech tłumacz powie, co Pani myśli.” |
+| C4 | „Skoro osoba towarzysząca zna termin, Pani już nie trzeba pytać.” |
+
+Wybierz dla każdej karty zakres, do którego nawiąże pytanie: status dokumentu, droga kontaktu, możliwość zadania pytania, własna uzgodniona rola. Prowadzący wręcza następnie fikcyjne odpowiedzi: „nie wiem”, „nie mogę odczytać tego tekstu”, „potrzebuję innej formy”, „wiem, gdzie znaleźć uzgodnioną informację”. Nie przypisujemy odpowiedziom automatycznych kodów zgody lub odmowy. Uczestnik potrafi zaproponować ponowne, krótsze wyjaśnienie organizacyjne w formie dostępnej dla osoby, a jeśli dostępna forma nie jest w modelu ustalona, zapisuje niewiadomą. Nie wybiera zewnętrznego tłumacza, komunikatora ani usługi bez upoważnienia właściwego zespołu.
+
+#### 📝 Stacja 4. Ocena gotowej notatki i zakres danych
+
+Fikcyjna notatka brzmi: „Tłumacz potwierdził zrozumienie wszystkich zaleceń. Osoba towarzysząca wszystko przyjęła. Dokument gotowy. Nie ma już dalszych pytań”. Tymczasem karta źródłowa D ujawnia: dokument oczekuje; O samodzielnie wyjaśniła tylko kanał kontaktu w przekazie przez T; osoba wspierająca opisała tylko własną rolę; nie omówiono punktu pytań, a data ukończenia nie została podana. Uczestnik wykreśla z notatki cztery twierdzenia niewynikające ze źródła i przygotowuje poprawną wersję.
+
+W parze sprawdźcie, czy każde zdanie można przypisać konkretnej karcie. Oddziel „brak pytań w danym momencie” od „osoba nie ma żadnych pytań”, ponieważ w modelu tego nie ustalono. Oznacz niewiadome organizacyjne, nie rozstrzygaj klinicznej pilności na podstawie dostępności dokumentu. Uzasadnij, dlaczego samo potwierdzenie zrozumienia drogi kontaktu nie jest zgodą na przesłanie dokumentu osobie towarzyszącej. Karta powinna mieć minimalny zakres i nie zawierać informacji, które nie służą opisywanemu ćwiczeniu. Nie wymaga się od kursanta przekazywania realnych danych.
+
+#### ✅ Klucz odpowiedzi
+
+- A1: autorem O, T pośredniczy; sprawdzony wyłącznie zakres jej odpowiedzi. A2: wypowiedź T o przekonaniu T, nie odpowiedź O. A3: własny zakres W, status O nieustalony. A4: opinia W, nie ma bezpośrednio lub pośrednio przekazanej odpowiedzi O. A5: T wskazał problem z terminem, po korekcie odpowiedź O stanowi właściwe źródło sprawdzenia w konkretnym zakresie. A6: O jest autorem, przekaz pisemny i tłumaczenie są kanałami.
+- B1: S potwierdzono, K rozbieżny, P nie sprawdzano. B2: S zachowuje status z B1, K po korekcie potwierdzono, P nadal nie potwierdzono przez O. B3: P potwierdzono przez O, wcześniejszych pól nie powtarzano; zestaw obejmuje różne sesje. B4: zmienionego K nie sprawdzono; nie wolno przenosić automatycznie wcześniejszego potwierdzenia na nową treść.
+- C1: „Jak własnymi słowami opisze Pani/Pan ustalony kanał kontaktu?”. C2: „Chcę sprawdzić, czy jasno to wyjaśniłem. Jak można uzyskać informację według tej karty?”. C3: „Co oznacza dla Pani/Pana zapis o punkcie X? Proszę przekazać odpowiedź przez tłumacza w dostępny sposób”. C4: „Czy możemy osobno omówić Pani/Pana własny sposób kontaktu i rolę osoby wspierającej?”. Odpowiedzi „nie wiem” lub „potrzebuję innej formy” nie stanowią dowodu braku kompetencji ani zgody na inną czynność.
+- D: „Dokument oczekuje. O własnymi słowami wyjaśniła kanał kontaktu, odpowiedź przekazał T. W opisała własną rolę. Punkt pytań i data ukończenia pozostają nieustalone w tym zapisie.” Nie wolno napisać „dokument gotowy”, „wszyscy zrozumieli wszystko”, „nie ma pytań” ani przypisać autorstwa W lub T osobie O. Nie ustalono faktycznego wykonania ani zgody na dalsze czynności.
+
+| Rubryka | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Autorstwo | przypisuje cudzą odpowiedź O | częściowo | prawidłowo rozróżnia role |
+| Zakres potwierdzeń | wszystko/nie wszystko | pojedyncze pola | pola, sesje i nieustalone |
+| Korekta | pomija ponowne wyjaśnienie | częściowo | zachowuje zmianę i nowe sprawdzenie |
+| Język | pytanie zamknięte lub zawstydzające | częściowo dostępny | otwarty, neutralny i jasny |
+| Notatka | dopisane fakty | część źródeł | wszystkie fakty i ograniczenia |
+| Bezpieczeństwo | narusza poufność lub opóźnia pomoc | częściowe granice | respektuje autonomię i pilność |
+
+Punkty są informacją zwrotną w nauce. Błędem krytycznym jest przejęcie decyzji klinicznej, opóźnienie fachowej pomocy, dopisanie zgody lub przekazanie danych do nieuprawnionej osoby. Ćwiczenie nie certyfikuje tłumaczy ani personelu.
+
+#### 🎞️ Scenariusz H5P — NIEOPERACYJNA SPECYFIKACJA
+
+Rzeczywista autorska grafika SVG jest statyczna. Nie zweryfikowano kompatybilnego bogatego wzorca H5P dla tej pracowni, dlatego storyboard nie jest działającym pakietem ani przetestowaną animacją. Docelowe karty mają czytelne podpisy, osobne pola autorstwa, drogi przekazu i znaczenia. Na telefonie układają się kolejno pionowo, bez automatycznego odtwarzania i bez wymagania przesuwania elementów.
+
+1. „Kto przekazuje?” Odkryj kartę Z i T; działanie: wskaż, czy tłumacz jest autorem treści. Feedback: przekazuje znaczenie, nie zastępuje właściwego źródła.
+2. „Kto odpowiada?” Odsłoń odpowiedź O przekazaną przez T. Działanie: wybierz autora i kanał. Błędna ścieżka przywraca podpisy ról, prawidłowa odsłania pole notatki.
+3. „Wsparcie”: pokaż dodatkową odpowiedź W o własnej roli. Działanie: zdecyduj, czy ta odpowiedź potwierdza zrozumienie O. Feedback: nie, to osobny zakres.
+4. „Sprawdź pole”: ujawnij tabelę B1, następnie B2 i B3 na żądanie. Działanie: oznacz K i P; informacja zwrotna pokazuje, czego nie sprawdzono w poszczególnych sesjach.
+5. „Napisz opis”: uczestnik samodzielnie poprawia D, odsłania klucz dopiero po próbie. Wariant tekstowy zawiera wszystkie karty.
+
+Przyciski z opisami, opcja poprzedniego/następnego stanu, brak migotania, znaczenia niezależne od koloru, dostępny opis alternatywny i pełna wersja papierowa. Nie deklarujemy dostępności technicznej, której nie przetestowano. Nie wykonano importu.
+
+#### Źródła i odsyłacze multimedialne
+
+- [S1] AHRQ TeamSTEPPS, *Tool: Teach-Back*, https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html . Oficjalny opis sprawdzania zrozumienia i powtórnego wyjaśnienia.
+- [S2] AHRQ, *Improving Patient Safety Systems for Patients With Limited English Proficiency: A Guide for Hospitals*, rozdział 2: https://www.ahrq.gov/health-literacy/professional-training/lepguide/chapter2.html .
+- [S3] AHRQ, *Tool 4: How To Deliver the Re-Engineered Discharge to Diverse Populations*, https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool4.html . Organizacja bezpiecznej komunikacji, nie polskie zasady prawne.
+- [S4] Griffey i wsp., randomizowane badanie zrozumienia informacji podczas wypisu, 2015: https://pubmed.ncbi.nlm.nih.gov/26617669/ .
+- [S5] Flores i wsp., *Errors of medical interpretation and their potential clinical consequences*, 2012: https://pubmed.ncbi.nlm.nih.gov/22424655/ . Analiza błędów przekazu w określonym środowisku, nie uniwersalne wskaźniki.
+
+Publiczne multimedia, metadane sprawdzono 26.12.2026; nie odtwarzano materiałów, nie sprawdzano licencji i napisów, nie pobierano chronionych treści. Niektóre przykłady dotyczą klinicznych czynności: uczymy się wyłącznie organizacji komunikacji, nie tych czynności.
+
+| Materiał | Autor/instytucja, rok, język | Link i ograniczenie |
+|---|---|---|
+| Edukacja pacjenta i sprawdzenie zrozumienia zaleceń (teach-back, health literacy) | Małgorzata Wywrot, ok. 2026, PL | https://www.youtube.com/watch?v=k9dFOtBapfY — język i komunikacja |
+| Teach-Back Strategy: Video | AHRQ, Kelly Smith, ok. 2017, EN | https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback-video.html — publiczny materiał instytucjonalny |
+| Using professional interpreters with teach-back | zespół Teach-back Australia, Andrew Murray i inni, strona ok. 2023, opis EN | https://teachback.org/teach-back-standalone-videos/ — materiał 10, formy przekazu |
+| What Is Teach-Back? | Connie Davis, Centre for Collaboration, Motivation, and Innovation, ok. 2016, EN | https://www.youtube.com/watch?v=bzpJJYF_tKY — znaczenie własnej odpowiedzi |
+
+Zadania można wykonać bez odtwarzania nagrań. Autorskie tabele, diagramy i tekst dostarczają wszystkich wymaganych informacji. Przed użyciem w kursie wymagana recenzja specjalisty bezpieczeństwa komunikacji i odpowiedniego lekarza.
+
+
 ## 7.11.11. Podsumowanie i projekt interaktywny
 
 Zadanie końcowe: opracuj cztery fikcyjne karty przekazu na podstawie stacji i zaznacz w każdej, co pozostaje otwarte. Rubryka obejmuje 0–4 punkty za poprawność faktów i jednostek, 0–4 za priorytet bezpieczeństwa, 0–4 za identyfikację odbiorcy, 0–4 za rozróżnienie stanów zadania i 0–4 za dostępność komunikacji. Błędem krytycznym jest opóźnienie pilnej pomocy, dopisanie nieistniejącego wyniku lub potwierdzenie niewykonanego działania. Wysoka punktacja z pozostałych kryteriów nie kompensuje tych uchybień.
