@@ -5014,8 +5014,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/84_08_mapa_ochrony_przed_przemoca.h5p)
 
 #### 84.9. Wzajemne obowiązki
-- Plik: `84_09_wzajemne_obowiazki.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Plik: [84_09_wzajemne_obowiazki.md](84_09_wzajemne_obowiazki.md)
+- Status: materiał praktyczny w rozbudowie (681 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/84_09_mapa_wzajemnych_obowiazkow.h5p)
 
 #### 84.10. Granice posłuszeństwa
 - Plik: `84_10_granice_posluszenstwa.md`
