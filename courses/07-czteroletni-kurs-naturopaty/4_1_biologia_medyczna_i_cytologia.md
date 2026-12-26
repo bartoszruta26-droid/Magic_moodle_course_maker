@@ -129,6 +129,47 @@ Zadaj dodatkowe pytanie: gdyby w modelu były trzy jednakowe jednostki objętoś
 Uczestnik przedstawia jedną poprawną obserwację, jedno ograniczenie i jedną hipotezę wymagającą dalszej informacji. Przykład: „Łączna liczba żetonów wynosi 100; animacja nie pozwala obliczyć współczynnika dyfuzji; do takiego obliczenia byłyby potrzebne parametry fizyczne oraz odpowiednia metoda pomiaru”. Nie prowadzimy badań na materiałach biologicznych i nie ustalamy dawkowania na podstawie tych danych.
 
 
+## 8. Warsztat mikroskopii: rozróżnienie wielkości obrazu, rozdzielczości i kontrastu
+
+Celem stanowiska jest udokumentowanie, dlaczego samo zwiększenie obrazu nie oznacza odkrycia nowej struktury. Uczestnicy korzystają z dwóch przygotowanych przez instruktora schematów punktów i linii, bez materiału biologicznego. Wprowadzenie do pojęć mikroskopii znajduje się w [OpenStax Biology 2e, 4.1 Studying Cells](https://openstax.org/books/biology-2e/pages/4-1-studying-cells) [8]. W karcie ćwiczenia rozdzielamy powiększenie, zdolność odróżnienia dwóch blisko położonych szczegółów oraz kontrast. Każde z tych pojęć odpowiada na inne pytanie. Nie należy oznaczać wyostrzonego cyfrowo obszaru jako nowego dowodu istnienia organellum, jeżeli w danych źródłowych nie było podstaw do jego rozróżnienia.
+
+### 8.1. Przebieg stanowiska
+
+Prowadzący przygotowuje trzy wersje autorskiego obrazu: oryginał z dwoma rozdzielonymi punktami, obraz o celowo połączonych punktach i powiększoną kopię drugiego obrazu. Studenci otrzymują je w losowej kolejności, bez nazw plików zdradzających wersję. Na każdym obrazie umieszczają znacznik wskazujący centrum obszaru, odnotowują liczbę rozróżnialnych struktur, opisują widoczny kontur i określają pewność. Jeżeli nie potrafią odróżnić dwóch obiektów, zaznaczają wynik niejednoznaczny, zamiast wymuszać odpowiedź.
+
+W drugim podejściu instruktor ujawnia wersję źródłową. Grupa porównuje wynik uzyskany z każdego obrazu oraz omawia przyczynę rozbieżności. Celem jest nie tylko rozpoznanie błędu, ale również opisanie możliwości jego naprawy. Jeżeli wersja źródłowa jest dostępna, należy ją zachować i powtórzyć odczyt na niej. Jeżeli brakuje źródła, ograniczenie pozostaje w dokumentacji. Nie można domniemywać niewidocznego szczegółu na podstawie rozmiaru powiększonego piksela.
+
+| Sytuacja syntetyczna | Zadanie | Oczekiwany wynik |
+|---|---|---|
+| Dwa punkty są rozdzielone na oryginale | Wskaż granicę pomiędzy nimi | Odróżnialne, zgodnie z przyjętym kryterium modelu |
+| Powiększenie rozmytej kopii nie odsłania przerwy | Opisz, czego brakuje | Brak informacji umożliwiającej rozdzielenie |
+| Obraz poprawiono przez lokalne wzmocnienie kontrastu | Porównaj z oryginałem | Opisać przetworzenie, nie traktować go jako nowego pomiaru |
+| W podziałce zapisano 0,025 mm | Przelicz jednostkę | 25 µm |
+| Podziałka 25 µm ma 50 pikseli, obiekt 80 pikseli | Oblicz wymiar w tym samym pliku | 80/50 × 25 = 40 µm |
+| Obraz poddano nierównomiernemu przeskalowaniu osi | Oceń poprawność wymiaru | Potrzebna skala odpowiadająca kierunkowi pomiaru |
+
+Dwie ostatnie sytuacje uczą, że przeliczenie działa tylko wtedy, gdy podziałka i obiekt mają wspólną, właściwą orientację kalibracji. Na potrzeby warsztatu wykorzystuje się umowne obrazy; rzeczywiste przygotowanie systemu mikroskopowego do pomiaru wymaga zweryfikowanej procedury i wyposażenia.
+
+## 9. Warsztat interpretacji cyklu komórkowego
+
+Student otrzymuje kolorowe karty z oznaczeniami G1, S, G2, M i G0, a następnie do każdej wybiera opis procesu oraz informację, jakiej nie można uzyskać z pojedynczego statycznego obrazu. Źródło pomocnicze: [OpenStax Biology 2e, 10.2 The Cell Cycle](https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle) [9]. Pracujemy na uproszczonej reprezentacji jądrowej komórki somatycznej, nie na materiale pacjenta.
+
+| Karta | Czynność poznawcza |
+|---|---|
+| G1 | Wyjaśnij różnicę między wzrostem komórki a kopiowaniem DNA. |
+| S | Wskaż, że ilość DNA wzrasta; nie utożsamiaj jej automatycznie z liczbą chromosomów. |
+| G2 | Odnotuj przygotowanie do podziału, nie zakładaj że każdy proces zakończył się prawidłowo. |
+| M | Rozdziel opis segregacji chromosomów od procesu podziału cytoplazmy. |
+| G0 | Wyjaśnij, dlaczego brak aktywnego podziału nie oznacza śmierci komórki. |
+
+W modelu A instruktor przyznaje 200 losowo wybranym kartom przypisane wcześniej stany: 110 G1, 40 S, 30 G2 i 20 M. Uczestnik oblicza odsetek kart w stanie M: 20/200 = 10%. W modelu B specjalnie wybiera 50 kart, w których znalazło się 20 kart M. Odsetek wynosi 40%, lecz różnica wynika z doboru kart, a nie zmiany biologicznej. Nie da się na tej podstawie wyznaczyć długości mitozy, szybkości namnażania komórek w organizmie ani ryzyka nowotworowego. 
+
+Na zakończenie student porównuje dwa opisy wyniku: „w zestawie B odsetek kart M wyniósł 40%” oraz „w organizmie tempo rozwoju nowotworu wzrosło czterokrotnie”. Pierwsze zdanie odnosi się do znanego modelu i ma poprawny mianownik. Drugie wprowadza organizm, rozpoznanie i tempo procesu, których w zadaniu w ogóle nie mierzono. Prowadzący ocenia, czy uczestnik potrafi wskazać wszystkie trzy nieuprawnione przeskoki i przeformułować zdanie w sposób zgodny z danymi.
+
+Przy powtórzeniu ćwiczenia drugi zespół koduje stany bez wglądu w odpowiedzi pierwszego. Niezgodności rejestruje w osobnej kolumnie; obu wyników nie uśrednia się automatycznie. Przykładowo karta X może być oznaczona jako G2 przez jeden zespół, a jako nieokreślona przez drugi. W takim przypadku uczestnicy odczytują definicję zadania, uzgadniają kryterium albo pozostawiają stan nieokreślony. To kontrola spójności kodowania, nie ocena jakości klinicznej preparatu.
+
+**Karta końcowa:** zapisz metodę wyboru kart, liczebność, licznik, mianownik, wynik i ograniczenie. Wskaż jeden dodatkowy rodzaj danych potrzebny do odpowiedzi na pytanie o przebieg procesu w czasie. Zalicz stanowisko po poprawnym rozwiązaniu obu rachunków i wskazaniu ryzyka błędu selekcji, bez formułowania rozpoznania klinicznego.
+
 ## Bibliografia
 
 1. National Human Genome Research Institute. Talking Glossary of Genetic Terms [Internet]. [dostęp 24.12.2026]. https://www.genome.gov/genetics-glossary
@@ -139,5 +180,8 @@ Uczestnik przedstawia jedną poprawną obserwację, jedno ograniczenie i jedną 
 
 6. OpenStax. Biology 2e. 5.2 Passive Transport. [Internet, EN; dostęp 26.12.2026]. https://openstax.org/books/biology-2e/pages/5-2-passive-transport
 7. OpenStax. Biology 2e. 5.3 Active Transport. [Internet, EN; dostęp 26.12.2026]. https://openstax.org/books/biology-2e/pages/5-3-active-transport
+
+8. OpenStax. Biology 2e. 4.1 Studying Cells [Internet, EN; dostęp 26.12.2026]. https://openstax.org/books/biology-2e/pages/4-1-studying-cells
+9. OpenStax. Biology 2e. 10.2 The Cell Cycle [Internet, EN; dostęp 26.12.2026]. https://openstax.org/books/biology-2e/pages/10-2-the-cell-cycle
 
 **Status:** autorski podrozdział praktyczny do recenzji biologa medycznego, weryfikacji procedur pracowni oraz importu próbnego Moodle. Obliczenia nie pochodzą z badań pacjentów.
