@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="ty de">
+<title id="ty">Trzy role w grafach i wybór kart</title>
+<desc id="de">A: L ma strzałki do X oraz Y. B: X ma strzałkę do M, M do Y. C: X oraz Y mają strzałki do S. D: pełna pula to cztery komórki po cztery karty; teczka usuwa cztery karty X0 Y0. Wnioski dotyczą różnych zbiorów.</desc>
+<rect width="900" height="510" fill="#eff4fa"/>
+<text x="24" y="34" font-family="sans-serif" font-size="21" font-weight="bold" fill="#123046">Trzy role i selekcja: papierowe karty</text>
+<g font-family="sans-serif" font-size="16" fill="#123046">
+<rect x="22" y="52" width="272" height="185" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="77" font-weight="bold">A. Wspólna przyczyna</text>
+<rect x="126" y="94" width="62" height="34" rx="4" fill="#cfe4fc"/><text x="151" y="117">L</text>
+<path d="M142 128 L92 176 l3 -12 m-3 12 l12 -4 M172 128 L223 176 l-12 -4 m12 4 l-3 -12" fill="none" stroke="#123046" stroke-width="3"/>
+<rect x="56" y="178" width="60" height="32" fill="#d9e7f2"/><text x="80" y="200">X</text><rect x="192" y="178" width="60" height="32" fill="#d9e7f2"/><text x="216" y="200">Y</text>
+<rect x="314" y="52" width="272" height="185" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="331" y="77" font-weight="bold">B. Łańcuch</text>
+<rect x="331" y="137" width="50" height="38" fill="#d9e7f2"/><text x="351" y="162">X</text><rect x="424" y="137" width="50" height="38" fill="#fbe8b6"/><text x="442" y="162">M</text><rect x="517" y="137" width="50" height="38" fill="#d9e7f2"/><text x="536" y="162">Y</text>
+<path d="M381 155 H419 l-11 -7 m11 7 l-11 7 M474 155 H512 l-11 -7 m11 7 l-11 7" fill="none" stroke="#123046" stroke-width="3"/>
+<rect x="606" y="52" width="272" height="185" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="623" y="77" font-weight="bold">C. Wspólny skutek</text>
+<rect x="641" y="94" width="60" height="32" fill="#d9e7f2"/><text x="664" y="116">X</text><rect x="780" y="94" width="60" height="32" fill="#d9e7f2"/><text x="804" y="116">Y</text>
+<path d="M675 126 L729 175 l-12 -4 m12 4 l-3 -12 M807 126 L753 175 l3 -12 m-3 12 l12 -4" fill="none" stroke="#123046" stroke-width="3"/>
+<rect x="711" y="178" width="62" height="32" fill="#d0eddd"/><text x="735" y="200">S</text>
+<rect x="22" y="260" width="856" height="223" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="287" font-weight="bold">D. Pełny zbiór i podzbiór S=1</text>
+<text x="112" y="320">Pełna pula (16)</text><text x="557" y="320">Teczka (12)</text>
+<g stroke="#123046" stroke-width="1"><rect x="75" y="335" width="90" height="50" fill="#d9e7f2"/><rect x="165" y="335" width="90" height="50" fill="#d9e7f2"/><rect x="75" y="385" width="90" height="50" fill="#d9e7f2"/><rect x="165" y="385" width="90" height="50" fill="#d9e7f2"/><rect x="520" y="335" width="90" height="50" fill="#fff"/><rect x="610" y="335" width="90" height="50" fill="#d0eddd"/><rect x="520" y="385" width="90" height="50" fill="#d0eddd"/><rect x="610" y="385" width="90" height="50" fill="#d0eddd"/></g>
+<text x="90" y="365">0/0: 4</text><text x="180" y="365">0/1: 4</text><text x="90" y="415">1/0: 4</text><text x="180" y="415">1/1: 4</text>
+<text x="535" y="365">0/0: 0</text><text x="625" y="365">0/1: 4</text><text x="535" y="415">1/0: 4</text><text x="625" y="415">1/1: 4</text>
+<path d="M315 385 H459 l-18 -9 m18 9 l-18 9" fill="none" stroke="#123046" stroke-width="3"/><text x="323" y="368">wybór S=1</text>
+<text x="39" y="465">Kolejność etykiet: X/Y. Porównujemy symbole, nie dane kliniczne.</text>
+</g>
+</svg>
