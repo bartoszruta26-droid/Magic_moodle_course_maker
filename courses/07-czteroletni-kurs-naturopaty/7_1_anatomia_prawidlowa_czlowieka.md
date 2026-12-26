@@ -110,6 +110,74 @@ Zespół otrzymuje sześć fikcyjnych kart z opisami. Popraw błąd lub wskaż, 
 
 Na końcu zamieńcie się opisami i wykonajcie kontrolę bez dostępu do pierwotnego rysunku. Czy drugi uczestnik jest w stanie odtworzyć typ projekcji i orientację? Jeśli nie, dopisz brakującą informację, nie poprawiaj niepewności zgadywaniem. Zapisz nazwę i wydanie źródła, ograniczenie modelu oraz wersję poprawioną. Celem jest promocja jednoznacznego, odtwarzalnego języka anatomicznego i rzetelnej dokumentacji, nie rozpoznawanie zaburzeń zdrowotnych.
 
+## 7. Pracownia VI — od modelu warstwowego do mapy jam ciała
+
+W [OpenStax Anatomy and Physiology 2e, §1.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology) [2] opisano główne jamy ciała i ich podział. Celem tej pracowni jest odtworzenie podstawowych zależności przestrzennych na własnym schemacie, bez stosowania wiedzy do oceny rzeczywistego stanu zdrowia. Słowo „jama” w określonym kontekście anatomicznym nie oznacza pustej przestrzeni w prostym sensie geometrycznym. Narządy, błony oraz ich wzajemne ułożenie tworzą układ warstw i różnych relacji. Model z tworzywa lub uproszczona grafika mogą ich nie oddawać. Z tego względu zawsze podajemy rodzaj modelu, orientację i źródło nazwy. Nie wykorzystujemy preparatów, nie wykonujemy palpacji, nie interpretujemy obrazów pacjentów i nie przeprowadzamy zabiegów.
+
+| Oznaczenie na własnym schemacie | Przykładowa relacja anatomiczna | Ograniczenie modelu |
+|---|---|---|
+| Jama czaszki | Umiejscowienie mózgowia. | Rysunek bez warstw nie obrazuje opon i naczyń. |
+| Kanał kręgowy | Przestrzeń związana m.in. ze strukturami układu nerwowego. | Sam kształt kanału nie dowodzi stanu rdzenia. |
+| Klatka piersiowa | Dwie przestrzenie opłucnowe po bokach śródpiersia. | Schemat uproszczony nie określa dokładnych granic narządów. |
+| Przepona | Oddziela główne przestrzenie klatki piersiowej i brzucha. | Linia nie oddaje kształtu przestrzennego ani funkcji mięśnia. |
+| Jama brzuszna i miednica | Powiązane części przestrzeni brzuszno-miednicznej. | Nie należy rysować nieistniejącej szczelnej przegrody między nimi. |
+
+### 7.1. Zaliczenie topografii na fikcyjnej karcie
+
+Prowadzący przekazuje trzy schematy własnego autorstwa: model bez oznaczeń stron, model z oznaczeniami i widok warstwowy. Zadaniem pierwszego uczestnika jest podpisać widoki, odtworzyć jedną relację przestrzenną z podręcznika i wskazać, którego elementu nie uwzględniono. Drugi uczestnik sprawdza jego podpisy na podstawie tych samych określeń i źródeł. Trzeci przekazuje poprawkę w formie zdania, np. „Rysunek przedstawia widok przedni; śródpiersie położone jest między przestrzeniami opłucnowymi. Nie pokazano wszystkich błon ani naczyń”. Nie dopisujemy cech zdrowotnych osoby lub patologii. 
+
+| Karta | Opis modelowy | Klucz do poprawki |
+|---|---|---|
+| JA1 | Podpis „śródpiersie” umieszczono przy jednej przestrzeni opłucnowej. | Sprawdzić relację położenia między przestrzeniami opłucnowymi. |
+| JA2 | Linia oddzielająca okolice brzucha i miednicy została opisana jako szczelna błona. | Odróżnić użyteczne topograficznie wydzielenie obszarów od fizycznej przegrody. |
+| JA3 | W płaskim widoku brak oznaczenia głębokości. | Nie wnioskować o relacji przednio-tylnej bez dodatkowego widoku lub źródła. |
+| JA4 | W modelu kanału kręgowego pominięto większość struktur miękkich. | Nie traktować modelu jako kompletnego odwzorowania. |
+| JA5 | Karta używa dwóch różnych nazw tego samego obiektu. | Ustalić równoważność terminologiczną w atlasie, nie zgadywać. |
+| JA6 | Uczestnik wyprowadza rozpoznanie choroby z położenia narządu na rysunku. | Odróżnić edukację anatomiczną od oceny klinicznej uprawnionego specjalisty. |
+
+## 8. Pracownia VII — szkielet osiowy, kończyny i relacje warstw
+
+[OpenStax §7.1, Divisions of the Skeletal System](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system) [6] przedstawia podział szkieletu na osiowy i szkielet kończyn wraz z obręczami. [§8.1 o obręczy kończyny górnej](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle) [7] pozwala prześledzić typowe relacje łopatki, obojczyka, mostka i kości ramiennej. W zadaniu nie wyznaczamy miejsc dotykania, testowania lub leczenia konkretnej osoby. Przygotuj schematyczne etykiety, przyporządkuj je do grupy, a następnie sprawdź relację przestrzenną na dwóch widokach modelu. 
+
+| Struktura | Grupa w typowej anatomii | Pytanie kontrolne |
+|---|---|---|
+| Czaszka | Szkielet osiowy | Jakie ogólne znaczenie ochronne ma jej budowa? |
+| Kręg | Szkielet osiowy | Czego nie pokazuje sam model kostny? |
+| Mostek | Szkielet osiowy | Jak określić jego położenie względem kręgosłupa? |
+| Obojczyk | Obręcz kończyny górnej | Jaką relację przedstawia model obręczy? |
+| Łopatka | Obręcz kończyny górnej | Czy podpisać ją jako kość ramienną? |
+| Kość ramienna | Kość kończyny górnej | Jak odróżnić jej nazwę od grupy szkieletowej? |
+
+**Kontrola spójności opisów:** jeśli na rysunku przy mostku widnieje etykieta „łopatka”, nie wystarczy uznać, że oba elementy należą do klatki piersiowej. Należy poprawić nazwę konkretnej struktury, a później sprawdzić, czy nie zmieniły się strony i orientacja rysunku. Podczas badania modelu nie przypisuj ustawieniu kostnych elementów rzeczywistego zakresu ruchomości człowieka. Obiekt nie przedstawia wszystkich tkanek, przeciwwskazań do ruchu ani indywidualnych odmienności budowy. 
+
+## 9. Pracownia VIII — odróżnij przekrój, projekcję i skalę
+
+W [OpenStax §1.7](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging) [8] opisano różne sposoby obrazowania. W tej pracowni wykorzystujemy jedynie pojęcia dotyczące przekroju i projekcji; nie korzystamy z rzeczywistych zdjęć medycznych. Przyjmij fikcyjny model z trzema kolejnymi przekrojami o oznaczeniach T1, T2, T3. Na pierwszym widnieje umowne koło, na drugim prostokąt, na trzecim dwa osobne pola. Sam opis nie pozwala określić, czy elementy łączą się poza daną płaszczyzną. Student porównuje modele, umieszcza na kartce podpis dotyczący płaszczyzny i kolejności oraz określa, jakich informacji brakuje do rekonstrukcji przestrzennej. Nie proponuje rozpoznania z geometrycznych kształtów.
+
+### 9.1. Przykład kontroli skali
+
+Na fikcyjnym rysunku odcinek o długości 4 cm odpowiada czterem jednostkom modelowym, w drugiej wersji taki sam odcinek narysowano w długości 8 cm. Samo powiększenie grafiki nie oznacza dwukrotnego zwiększenia modelowej wielkości. Jeśli z pierwszego rysunku odcinek ma 3 cm, odpowiada 3 jednostkom. W drugiej wersji, przy zachowaniu proporcji 2 cm na jednostkę, odcinek 6 cm nadal odpowiada 3 jednostkom. Analogicznie pole na dwukrotnie powiększonym rysunku będzie czterokrotnie większe na kartce, jeżeli zachowano jednolite powiększenie obu osi. Nie jest to dowód większej objętości narządu. Prowadzący sprawdza rachunek i wyraźne wskazanie, że skala jest umowna, a nie odczytana z aparatury medycznej. 
+
+**Próba odbioru:** przygotuj opis rysunku, podając typ modelu, płaszczyznę, orientację, jednostkę, źródło nazewnictwa i ograniczenia. Drugi uczestnik powinien móc odtworzyć relację bez oglądania samej grafiki. Jeżeli nie jest to możliwe, należy uzupełnić opis zamiast dopowiadać cechy anatomiczne. W zadaniu nie wykorzystuje się danych pacjenta i nie ustala możliwości stosowania jakiegokolwiek zabiegu.
+
+### 9.2. Karta kontrolna: relacje zamiast samotnych nazw
+
+W ramach końcowego ćwiczenia korzystamy z [OpenStax §1.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology) oraz wykazu terminologii IFAA/FIPAT [1,5]. Nazwa podana bez kontekstu może być poprawna, ale nie wystarczać do wskazania konkretnej struktury. Uczestnik przygotowuje modelowy opis relacji dystalnie/proksymalnie, przyśrodkowo/bocznie i powierzchownie/głęboko. Każdy zapis zawiera dwie struktury albo strukturę i ustalony punkt odniesienia. Niedopuszczalne jest zamienienie strony osoby na stronę obserwatora bez uwzględnienia projekcji. W ćwiczeniu nie wykonuje się żadnych badań ani ruchów na człowieku.
+
+| Zadanie | Odpowiedź modelowa |
+|---|---|
+| Podpisano „bocznie”, nie określając względem czego. | Ustal punkt odniesienia, nie uzupełniaj go domysłem. |
+| Opisano nadgarstek jako proksymalny względem łokcia. | W typowej orientacji anatomicznej nadgarstek leży dystalnie względem łokcia. |
+| Mostek opisano jako położony tylnie względem kręgosłupa. | W typowej anatomii mostek leży przednio względem kręgosłupa. |
+| W modelu układu kostnego nie odwzorowano powięzi. | Nie można ocenić relacji kostnej do wszystkich struktur miękkich. |
+| Obraz został odwrócony, lecz etykiety stron pozostały bez zmian. | Zweryfikuj relacje do faktycznego modelu i zastosowanej projekcji. |
+
+Przygotuj dla dwóch kart zapis przed korektą i po korekcie, pozostawiając widoczny powód zmiany. Prowadzący może dodać przykład, w którym nazwa łacińska i polska wydają się różne. Weryfikacja słownikowa powinna wskazać konkretne hasło i kontekst, nie zastępować go automatycznym tłumaczeniem. Jeżeli w atlasie uwzględniono wariant budowy, opis powinien zaznaczyć, czy dotyczy anatomii typowej, konkretnej reprezentacji czy wariantu. Nie przypisujemy wariantowi znaczenia patologicznego bez właściwych danych medycznych.
+
+Ocenę końcową uzyskuje opis zawierający poprawne nazwy, orientację, punkt odniesienia oraz uczciwie wskazane ograniczenie schematu. Jeśli drugiemu studentowi trudno odtworzyć relację, prosi o doprecyzowanie, zamiast uznawać niejasność za błąd jego rozumowania. To przygotowanie do precyzyjnego języka anatomicznego, nie kwalifikowanie uczestnika do samodzielnej pracy medycznej.
+
+**Odbiór karty końcowej:** zaznacz, czy użyta ilustracja jest autorska, czy pochodzi z wydawcy atlasu. W drugim przypadku podaj odsyłacz i sprawdź warunki licencji, zanim zaplanujesz reprodukcję. Nie przedstawiaj uproszczonego rysunku jako zweryfikowanego obrazu anatomii konkretnego człowieka.
+
 ## Źródła
 
 1. IFAA/FIPAT. [Anatomical Terminology](https://ifaa.net/committees/anatomical-terminology-fipat/), w tym Terminologia Anatomica 2.
@@ -119,4 +187,8 @@ Na końcu zamieńcie się opisami i wykonajcie kontrolę bez dostępu do pierwot
 
 5. IFAA/FIPAT. [The IFAA Terminologies](https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa%20terminologies/), EN, Terminologia Anatomica 2.
 
-Źródła sprawdzono 24.12.2026; 1, 2 i 5 zweryfikowano 26.12.2026. Odsyłacze prowadzą do wydawców; grafiki w H5P są autorskie. Diagram, karty i ćwiczenia autorskie. Nie dołączono cudzych atlasów ani preparatów; recenzja i próbny import Moodle pozostają otwarte.
+6. OpenStax. Anatomy and Physiology 2e. [7.1 Divisions of the Skeletal System](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-1-divisions-of-the-skeletal-system), EN.
+7. OpenStax. Anatomy and Physiology 2e. [8.1 The Pectoral Girdle](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-1-the-pectoral-girdle), EN.
+8. OpenStax. Anatomy and Physiology 2e. [1.7 Medical Imaging](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-7-medical-imaging), EN.
+
+Źródła 6–8 sprawdzono 26.12.2026. Źródła sprawdzono 24.12.2026; 1, 2 i 5 zweryfikowano 26.12.2026. Odsyłacze prowadzą do wydawców; grafiki w H5P są autorskie. Diagram, karty i ćwiczenia autorskie. Nie dołączono cudzych atlasów ani preparatów; recenzja i próbny import Moodle pozostają otwarte.
