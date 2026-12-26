@@ -252,6 +252,27 @@ Przy granicznej wartości sprawdź nazwę równania, zgodność serii przed lub 
 
 **Ćwiczenie:** [karta MPS (CSV)](materialy/4_2_karta_fvc_i_svc.csv). W MPS1 policz oba ilorazy i podpisz ich mianowniki. W MPS2 zapisz jedno pytanie do pracowni, a w MPS3 oznacz niedostępny iloraz bez podstawiania innego pomiaru. To ćwiczenie odczytu raportu; nie wykonuj ani nie interpretuj badania konkretnej osoby.
 
+<a id="zmiana-w-czasie-a-roczna-szybkosc"></a>
+
+### 4.2.N. Porównanie w czasie: różnica dwóch pomiarów nie jest udokumentowanym trendem
+
+**Cel:** odróżnić zmianę zaobserwowaną między dwiema sesjami od oszacowania szybkości zmiany w dłuższym czasie. Standard ERS/ATS [2] wskazuje, że interpretacja kolejnych pomiarów uwzględnia m.in. jakość techniczną, odstęp czasu, wynik początkowy i okoliczności kliniczne. W pracowniach medycyny pracy dodatkową rolę odgrywają wszystkie dostępne pomiary oraz warunki ich wykonania [3]. Żadna z tych zasad nie pozwala zastąpić oceny zmienności jednym przelicznikiem. Nie przenosimy progów opisanych dla populacji pracowników na wszystkich pacjentów.
+
+W zadaniu najpierw licz różnicę w litrach: wynik późniejszy minus wcześniejszy. Następnie zapisz rzeczywisty odstęp. Dzieląc różnicę przez liczbę lat (lub przeliczony ułamek roku), otrzymujesz iloraz opisujący tę parę liczb, a nie potwierdzenie stałego tempa pogarszania. Nie zakładaj liniowości ani nie przewiduj przyszłego wyniku na tej podstawie. Wszystkie karty mają syntetyczne dane dla dorosłych, bez pacjentów i bez rzeczywistego wykonywania spirometrii.
+
+| Karta | Fikcyjne pomiary FEV₁ | Rachunek i granica wnioskowania |
+|---|---|---|
+| ZC1 | 3,00 l → 2,90 l po 2 latach | −0,10 l; −50 ml/rok dla tych dwóch punktów. Nie znamy przebiegu pomiędzy nimi. |
+| ZC2 | 3,00 l → 2,90 l po 3 miesiącach | −0,10 l; arytmetyczny iloraz −400 ml/rok przy umownych 0,25 roku. Nie wolno prognozować takiego spadku w ciągu roku. |
+| ZC3 | 3,00 l, 2,80 l, 2,98 l w odstępach rocznych | Pierwsza różnica −200 ml, druga +180 ml; od początku −20 ml. Dwa wybrane punkty mogą zniekształcić obraz całej serii. |
+| ZC4 | 2,40 l przed lekiem i 2,55 l po leku, tego samego dnia | +150 ml w dwóch różnych warunkach; nie jest to obserwacja rocznego trendu i nie stosuje się dzielenia przez zerowy czas. |
+| ZC5 | 2,60 l i 2,40 l po roku; drugi raport oznaczony jako ograniczony technicznie | Różnica arytmetyczna −200 ml, ale porównanie wymaga oceny jakości; rachunek nie usuwa tego ograniczenia. |
+| ZC6 | 2,80 l i 2,70 l w dokumentach bez dat | Różnica −100 ml przy założeniu poprawnej kolejności; nie można obliczyć tempa bez odstępu czasu. |
+
+**Ćwiczenie w parach:** w ZC1 i ZC2 sprawdź, dlaczego identyczna bezwzględna różnica daje inny iloraz. W ZC3 narysuj wykres punktowy z trzema znanymi momentami, nie interpoluj brakujących pomiarów. Osoba odczytująca zapis sprawdza oznaczenia osi i wyraźnie odróżnia pomiar od obliczenia. W ZC5 sformułuj pytanie o warunki pomiaru, nie o potwierdzenie założonej choroby. Zadanie nie służy wyznaczaniu progów istotności, diagnozy ani kwalifikacji do leczenia.
+
+**Materiał źródłowy:** [standard ATS spirometrii w medycynie pracy, dostępny w archiwum CDC Stacks](https://stacks.cdc.gov/view/cdc/200547) [3], EN. Przeczytaj opis wpływu jakości pomiarów i czasu obserwacji na szacowanie zmiany. CDC Stacks oznacza rekord jako Public Domain; nie kopiujemy tabel ani grafik. Publikacja z 2014 r. służy wyłącznie omawianej analizie szeregu, nie wyborowi współczesnych równań referencyjnych. W kursie stosujemy własne fikcyjne dane.
+
 ## 4. Warsztat: przeczytaj liczby i napisz jedno zdanie
 
 Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.csv). W każdej fikcyjnej sytuacji zapisz po jednym elemencie z trzech pól: **zestaw i parametr**, **jakość lub jej brak**, **granica interpretacji**. W SP2 nie wybieraj wspólnego mianownika spośród dwóch różnych zestawów. W SP4 napisz jedno konkretne pytanie do pracowni. Nie wykonuj rzeczywistej próby na osobie podczas tego ćwiczenia.
@@ -262,5 +283,7 @@ Pracuj na [karcie odczytu spirometrii](materialy/4_2_karta_odczytu_spirometrii.c
 
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
+
+3. Redlich CA, Tarlo SM, Hankinson JL, et al. Official American Thoracic Society technical standards: spirometry in the occupational setting. Am J Respir Crit Care Med. 2014;189(8):983–993. [CDC Stacks, tekst źródłowy](https://stacks.cdc.gov/view/cdc/200547/cdc_200547_DS1.pdf#page=5), odczyt 26 XII 2026; kontekst nadzoru zawodowego.
 
 **Do uzupełnienia:** odczyt komentarza pracowni i ograniczeń poszczególnych serii, następnie niezależna recenzja. Wymienione standardy międzynarodowe nie określają uprawnień klinicznych w Polsce.
