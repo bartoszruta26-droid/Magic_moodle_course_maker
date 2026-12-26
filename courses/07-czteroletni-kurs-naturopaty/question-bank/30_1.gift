@@ -1,0 +1,71 @@
+::NATU_30_1_01_ZAKRES::Karta opisuje tylko sektor X. Jaki jest zakres wniosku? {
+=Sektor X#Opis dotyczy wskazanej części.
+~Cały obiekt#Nie opisano pozostałych części.
+~Każdy podobny obiekt#Tożsamość innych obiektów nie jest ustalona.
+}
+
+::NATU_30_1_02_NIEODCZYT::Pole Q nie zostało ocenione. Co wiadomo? {
+=Brak oceny Q#Nie jest to stwierdzenie obecności ani nieobecności.
+~Q nie występuje#Nie odnotowano takiego wniosku.
+~Q występuje#Nie odnotowano takiego wniosku.
+}
+
+::NATU_30_1_03_BRAK::W zestawie dostarczonych kart nie ma sektora Y. Co zapisujemy? {
+=Brak informacji w otrzymanym zestawie#Nie rozstrzyga to istnienia innych dokumentów.
+~Y nie istnieje#Brak dokumentu nie dowodzi braku części.
+~Y jest kompletnie opisany#Nie ma dowodu kompletności.
+}
+
+::NATU_30_1_04_KOPIA::Dwie karty mają ten sam obiekt i fragment, lecz różne numery kopii. Co ustalono? {
+=Wspólny fragment i odrębne kopie#Zachowujemy oba poziomy identyfikacji.
+~Ten sam egzemplarz kopii#Numery kopii są różne.
+~Różny fragment#Identyfikator fragmentu jest zgodny.
+}
+
+::NATU_30_1_05_NIEWIADOMA::Numer fragmentu jednej karty jest nieczytelny. Co wynika? {
+=Brak potwierdzenia tożsamości fragmentu#Niewiadoma nie jest rozbieżnością ani zgodnością.
+~Numery są zgodne#Nie odczytano jednego numeru.
+~Numery są sprzeczne#Nie odczytano jednego numeru.
+}
+
+::NATU_30_1_06_WARSTWA::Opis układu i opis kopii centrum mają różne zakresy. Co zrobić? {
+=Zachować zakres obu zapisów#Nie utożsamiamy odmiennych jednostek opisu.
+~Połączyć jako tę samą obserwację#Nie ma dowodu tożsamości obserwacji.
+~Usunąć opis fragmentu#Odrębny zakres nie unieważnia dokumentu.
+}
+
+::NATU_30_1_07_DODATEK::Dodatek jawnie uzupełnia pole C. Co wynika? {
+=Zmiana zakresu C#Nie zadeklarowano zastąpienia pozostałych pól.
+~Zastąpiono cały zapis#Dodatek ma określony zakres.
+~Unieważniono pierwotny dokument#Nie ma takiej deklaracji.
+}
+
+::NATU_30_1_08_KOREKTA::Dokument koryguje pole B z wartości R na T. Jak zachować zapis? {
+=T aktualne, R w historii#Korekta dotyczy wskazanego pola.
+~R nadal aktualne#Wymieniono wartość zastępującą.
+~Usunąć historię R#Historia pozwala odtworzyć zmianę.
+}
+
+::NATU_30_1_09_WERSJA::Późniejszy dokument nie wskazuje relacji do wcześniejszego. Co ustalono? {
+=Relacja wersji nieustalona#Data nie zastępuje deklaracji zakresu.
+~Całe wcześniejsze zastąpiono#Nie zadeklarowano tego.
+~Dokument jest kopią#Nie ma dowodu pochodzenia.
+}
+
+::NATU_30_1_10_DOSTEP::Kartę utworzono 8 marca, udostępniono 11 marca. Czy była dostępna 10 marca? {
+=Nie według podanych danych#Data dostępności różni się od utworzenia.
+~Tak, bo istniała#Istnienie nie dowodzi dostępu.
+~Tak, bo później ją przeczytano#Późniejszy dostęp nie zmienia historii.
+}
+
+::NATU_30_1_11_ZALEZNOSC::F4 jest kopią F2. Ile niezależnych źródeł opisu potwierdzają te karty? {
+=Jedno źródło opisane w dwóch rekordach#Kopia nie jest nową obserwacją.
+~Dwie niezależne obserwacje#Dane są zależne od wspólnego źródła.
+~Żadne źródło w ogóle#W modelu istnieje F2.
+}
+
+::NATU_30_1_12_PRZEKAZ::Druga karta wymienia inną lokalizację, lecz nieustaloną tożsamość fragmentu. Jak sformułować przekaz? {
+=Zachować oba zapisy i nieustaloną relację#Zakres rozbieżności pozostaje niewyjaśniony.
+~Wybrać późniejszą bez uzasadnienia#Data nie potwierdza tożsamości fragmentu.
+~Uśrednić lokalizacje#Lokalizacje nie są liczbami do uśrednienia.
+}
