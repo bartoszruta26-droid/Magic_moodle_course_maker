@@ -1391,6 +1391,23 @@ Co należy zrobić, gdy podczas wykonywania skali pacjent nagle traci przytomno�
 
 ---
 
+### Stacja 5. Kontrola kompletności i wersji danych
+
+W oficjalnym [FAQ Glasgow Coma Scale](https://www.glasgowcomascale.org/faq/) [26] wskazano, że gdy jedna składowa jest nieocenialna (NT), nie należy raportować sumy. W [oficjalnym opisie MDS-UPDRS](https://www.movementdisorders.org/MDS/MDS-Rating-Scales/MDS-Unified-Parkinsons-Disease-Rating-Scale-MDS-UPDRS.htm) [27] znajdują się informacje o wersjach i zasadach uzyskiwania zgód. W tej stacji nie wykonujemy badania neurologicznego, nie nadajemy punktacji rzeczywistym osobom ani nie odtwarzamy zastrzeżonych skal. Ocenie podlegają jedynie fikcyjne metadane. 
+
+| Karta | Zapis modelowy | Korekta |
+|---|---|---|
+| SK1 | Jedną składową GCS oznaczono NT, system dopisał sumę. | Usuń z fikcyjnego podsumowania nieuzasadnioną sumę, zachowaj dostępne składowe i NT. |
+| SK2 | W sprawozdaniu jest puste pole, ale nie opisano przyczyny. | Zapisz brak informacji, nie stwierdzaj nieocenialności bez podstawy. |
+| SK3 | Dwa wyniki liczbowo takie same, lecz zapisano inne wersje narzędzia. | Sprawdź porównywalność, nie przeliczaj bez podstawy. |
+| SK4 | Fikcyjna kategoria porządkowa zmieniła się z 4 na 2. | Nie określaj tego jako zmiany nasilenia o 50%. |
+| SK5 | W raporcie pominięto warunki oceny. | Ustal datę, wersję, warunki i ograniczenia z właściwą osobą. |
+| SK6 | W trakcie rzeczywistej oceny występuje ciężkie nagłe pogorszenie. | Priorytetem jest pilna pomoc, nie ukończenie skali. |
+
+**[H5P — wersja, kontekst, status i trend](h5p/09_07_wersja_kontekst_status_trend.h5p)**: klikalna autorska infografika, cztery wybierane etapy pojęciowe, GIF (4 klatki, 3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: ustal wersję, kontekst, status elementu i dopiero możliwość porównania. Pakiet content-only wymaga bibliotek z manifestu, nie zawiera formularzy klinicznych. Import i działanie Moodle pozostają otwarte. 
+
+Student przygotowuje neutralną notatkę o nieporównywalnym wyniku. Nie przekształca braku danych w wynik punktowy ani nie przyjmuje, że różnica punktów na skali porządkowej oznacza proporcjonalną zmianę funkcjonowania. Nie używa H5P jako kalkulatora klinicznego i nie przypisuje sobie kwalifikacji do stosowania narzędzi.
+
 ## 26. Słownik pojęć
 
 | Pojęcie | Definicja |
@@ -1467,6 +1484,9 @@ Co należy zrobić, gdy podczas wykonywania skali pacjent nagle traci przytomno�
 25. World Health Organization. **International Classification of Functioning, Disability and Health (ICF).** Dostęp: https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
 
 ---
+
+26. Glasgow Coma Scale. [FAQ — Not Testable](https://www.glasgowcomascale.org/faq/), EN, dostęp 26.12.2026.
+27. International Parkinson and Movement Disorder Society. [MDS-UPDRS — informacje i zgody](https://www.movementdisorders.org/MDS/MDS-Rating-Scales/MDS-Unified-Parkinsons-Disease-Rating-Scale-MDS-UPDRS.htm), EN, dostęp 26.12.2026.
 
 ## 29. Materiały edukacyjne i narzędzia do dalszej nauki
 
