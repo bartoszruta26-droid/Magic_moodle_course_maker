@@ -1,0 +1,31 @@
+// 28.6 Miłość bezwarunkowa i poczucie bezpieczeństwa. Import Moodle nieprzetestowany.
+::KAT2806_01 Obserwacja::Dziecko nie odpowiedziało od razu. Co jest właściwe? {
+=Sprawdzić, czy rozumie polecenie i ma czas na odpowiedź.#Nie znamy jeszcze przyczyny zachowania.
+~Uznać je za złośliwe.#Obserwacja nie przesądza motywu.
+~Zawstydzić publicznie.#Poniżenie narusza godność.
+}
+::KAT2806_02 Wybór::Który wybór jest rzeczywisty? {
+=Dwie dostępne i bezpieczne możliwości.#Każda odpowiedź może zostać przyjęta.
+~Jedna dopuszczalna możliwość i groźba.#To pozór wyboru.
+~Opcja niemożliwa do realizacji.#Nie należy stwarzać fałszywych oczekiwań.
+}
+::KAT2806_03 Plan::Dwa z czterech spotkań odbyły się. Co wynika z danych? {
+=Zrealizowano połowę planu; nie jest to ocena więzi.#Wskaźnik ma ograniczony zakres.
+~Więź jest w połowie prawidłowa.#Liczba spotkań nie diagnozuje więzi.
+~Wykonano wszystkie cztery.#Plan nie jest wykonaniem.
+}
+::KAT2806_04 Granice::Dziecko odmawia uścisku. Jak postąpić? {
+=Uszanować odmowę i zaproponować inną formę kontaktu.#Bliskość nie wymaga wymuszania dotyku.
+~Wymusić uścisk.#Nie należy naruszać granic ciała.
+~Odmówić dalszej opieki.#Podstawowa troska nie zależy od odpowiedzi.
+}
+::KAT2806_05 Ochrona::Dziecko zgłasza bezpośrednie zagrożenie. Co ma pierwszeństwo? {
+=Ochrona i właściwa pomoc, w Polsce w sytuacji alarmowej 112.#Nie odkładamy reakcji na zagrożenie.
+~Wymuszona konfrontacja.#Może zwiększyć zagrożenie.
+~Warunek przebaczenia przed pomocą.#Ochrona nie jest zależna od pojednania.
+}
+::KAT2806_06 Naprawa::Opiekun popełnił błąd. Co najlepiej wspiera relację? {
+=Przyznać się do czynu, przeprosić i zmienić postępowanie.#Odpowiedzialność nie obciąża dziecka.
+~Zażądać od dziecka pocieszenia.#Dziecko nie odpowiada za emocje dorosłego.
+~Zaprzeczyć faktom.#Utrudnia to odbudowę zaufania.
+}
