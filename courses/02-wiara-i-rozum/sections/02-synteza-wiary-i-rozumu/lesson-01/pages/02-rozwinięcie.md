@@ -7,7 +7,7 @@ Strona 2: sprawdzanie zarzutów i granic analogii
 
 # Lekcja interaktywna: Odpowiedź na zarzut i granice analogii
 
-Czas pracy: 30–40 minut. Przed rozpoczęciem ukończ [stronę pierwszą](01-start.md) i przygotuj [materiał główny sekcji 02](../../page-01-synteza-wiary-i-rozumu.md). Zajęcia mają charakter filozoficzno-teologiczny; ocena dotyczy analizy argumentu, a nie osobistych przekonań religijnych. Poniższe przejścia można wykonać samodzielnie jako ćwiczenia tekstowe. Nie są jeszcze skonfigurowanymi przyciskami i regułami Moodle Lesson.
+Czas pracy: 60–80 minut z warsztatem dodatkowym. Przed rozpoczęciem ukończ [stronę pierwszą](01-start.md) i przygotuj [materiał główny sekcji 02](../../page-01-synteza-wiary-i-rozumu.md). Zajęcia mają charakter filozoficzno-teologiczny; ocena dotyczy analizy argumentu, a nie osobistych przekonań religijnych. Poniższe przejścia można wykonać samodzielnie jako ćwiczenia tekstowe. Nie są jeszcze skonfigurowanymi przyciskami i regułami Moodle Lesson.
 
 ## Krok 1. Najpierw uczciwie rozpoznaj zarzut
 
@@ -70,10 +70,68 @@ Napisz krótki argument, sformułuj możliwie mocny zarzut bez zniekształcania 
 
 Rubryka 0–2 pkt w pięciu obszarach: rozpoznanie zarzutu, analiza przesłanki, granica analogii, poprawność wniosku, rzetelne wskazanie źródeł. Proponowany próg ćwiczenia 8/10. Jeżeli uczeń pomylił analogię z utożsamieniem albo odpowiedział na inny zarzut, powinien wykonać nowy przypadek. Nie zmienia to zasad formalnej oceny kursu.
 
+
+## Krok 6. Warsztat: sprawdzenie argumentu przed odpowiedzią
+
+Zamiast od razu zgadzać się z tezą lub zaprzeczać, uczestnik przygotowuje trzy kolumny notatnika: co dokładnie zostało powiedziane, jakie warunki muszą zachodzić, aby wniosek wynikał, oraz czego jeszcze nie wiadomo. Tak powstaje widoczny ślad pracy, który druga osoba może skorygować. Na tym etapie nie należy przypisywać rozmówcy ukrytych przekonań. Można je zaproponować jako pytanie: czy dobrze rozumiem, że przyjmujesz również tę przesłankę?
+
+### Stacja A. Przesłanka domyślna i zakres wniosku
+
+Materiał: trzy zdania na osobnych kartach, kartka z miejscem na wniosek i jeden długopis w innym kolorze. Czas: osiem minut. Uczestnik otrzymuje stwierdzenie „Pojęcia religijne nie dają się sprawdzić w laboratorium, więc nie możemy o nich racjonalnie rozmawiać”. Najpierw przepisuje je bez komentarza. Potem zaznacza przejście od kryterium laboratoryjnego do kryterium racjonalności. W osobnej ramce dopisuje brakującą przesłankę, według której każdy racjonalny sąd wymaga testu laboratoryjnego.
+
+Wskazuje następnie przykład rozumowania matematycznego lub oceny logicznej, którego prawdziwości nie ustala sam eksperyment. Zadanie nie polega na tym, by z niego wyprowadzić istnienie Boga, lecz na sprawdzeniu ogólnego kryterium. Jeżeli po wstawieniu dodatkowej przesłanki argument ma poprawną strukturę, nadal trzeba ustalić, czy przesłanka jest prawdziwa. Nie wystarczy zmienić jej kolor na czerwony i uznać za obaloną.
+
+Oddaj kartę zawierającą oryginalną wypowiedź, domyślną przesłankę, przykład kontrolny oraz jedno otwarte pytanie. Partner zaznacza, czy rekonstrukcja nie przypisała autorowi więcej, niż faktycznie powiedział.
+
+### Stacja B. Analogia na dwóch poziomach
+
+W grupach dwuosobowych opracujcie trzy krótkie porównania: nauczyciel pomaga uczniowi poznawać prawdę; źródło zasila strumień; światło umożliwia zobaczenie przedmiotu. W każdym przykładzie nazwijcie relację, którą porównanie obrazuje, i granicę, której nie wolno przekroczyć. Nie wystarcza odpowiedź, że porównanie jest niedoskonałe. Trzeba wskazać konkretną cechę, która nie przechodzi z przykładu na opisywany przedmiot.
+
+Porównajcie potem rezultat z łacińskim tekstem *Summa Theologiae*, I, q. 13, a. 5, w [Corpus Thomisticum](https://www.corpusthomisticum.org/sth1003.html) [4]. Wyszukajcie artykuł według numeracji, nie tylko według wyrazu występującego w tekście. Zapiszcie własnymi słowami różnicę między orzekaniem analogicznym a czystą wieloznacznością. Jeżeli nie znacie łaciny, skorzystajcie równolegle z tłumaczenia [2] i oznaczcie, która wersja była podstawą interpretacji.
+
+[Ilustracja źródłowa: rękopis *Summa theologiae*, Bazylea, A I 14, karta 1r](https://commons.wikimedia.org/wiki/File%3ABasel%2C_Universit%C3%A4tsbibliothek%2C_A_I_14%2C_f._1r_%E2%80%93_Thomas_Aquinas%2C_Summa_theologiae_%28prima_pars.JPG). Biblioteka Uniwersytetu w Bazylei, udostępnienie przez e-codices; oznaczenie Public Domain Mark 1.0 w rekordzie Commons. Opis alternatywny: pierwsza karta rękopisu pierwszej części dzieła, służąca do obserwacji historycznego formatu tekstu. Nie jest to dowód, że dany artykuł o analogii znajduje się właśnie na tej karcie. Praktyczne zadanie: odróżnij świadectwo istnienia rękopisu od świadectwa treści konkretnego artykułu. Nie trzeba pobierać obrazu; można pracować na opisie i rekordzie bibliotecznym.
+
+### Stacja C. Próba odpowiedzi w trzech wersjach
+
+Każdy uczestnik otrzymuje ten sam zarzut: skoro człowiek poznaje przez doświadczenie świata, wypowiedzi dotyczące rzeczywistości przekraczającej bezpośrednie doświadczenie są pozbawione znaczenia. Pierwszą odpowiedź napisz w dwóch zdaniach, drugą w formie argumentu z przesłankami, trzecią jako pytanie o kryterium znaczenia. Oceń, która najlepiej odpowiada na zastrzeżenie i dlaczego. Nie oceniaj osoby podnoszącej zarzut. Zaznacz, że odpowiedź podważająca zbyt szerokie kryterium nie musi rozstrzygać całej metafizyki.
+
+~~~mermaid
+flowchart TD
+ A["Zapis zarzutu"] --> B["Sprawdzenie znaczeń"]
+ B --> C["Ustalenie przesłanek"]
+ C --> D{"Czy wniosek wynika?"}
+ D -->|Nie| E["Wskazanie brakującego kroku"]
+ D -->|Tak| F["Ocena uzasadnienia przesłanek"]
+ E --> G["Odpowiedź i granica odpowiedzi"]
+ F --> G
+~~~
+
+Opis diagramu: od wiernego zapisu zarzutu przechodzimy przez znaczenia i przesłanki do oceny wynikania; brak wynikania i sporna prawdziwość przesłanki wymagają innych odpowiedzi. Obie drogi kończą się wskazaniem granic rozwiązania.
+
+## Krok 7. Sześć dodatkowych kart korekty
+
+| Karta | Wypowiedź do analizy | Oczekiwany ruch |
+|---|---|---|
+| G | „Czasami analogia jest błędna, zatem wszystkie analogie są błędne” | Rozróżnij pojedynczy kontrprzykład wobec reguły od uzasadnienia twierdzenia ogólnego. |
+| H | „Dwie osoby użyły słowa doskonałość, zatem mają identyczne pojęcie” | Poproś o opis znaczenia i przykład graniczny dla obu wypowiedzi. |
+| I | „Nie znajduję uzasadnienia tego wniosku, zatem wniosek jest z pewnością fałszywy” | Oddziel brak uzasadnienia od dowodu fałszu. |
+| J | „Badanie wykazało zmianę zachowania, zatem udowodniło intencję wszystkich uczestników” | Zaznacz różnicę między obserwacją a interpretacją motywacji. |
+| K | „Przyjęto przesłankę na podstawie objawienia, więc każdy uczestnik musi przyjąć ją jako wynik doświadczenia” | Określ warunkowy charakter wniosku i różne podstawy poznania. |
+| L | „Odpowiedź filozofa na jeden zarzut wyklucza wszelkie dalsze pytania” | Zapisz zakres odpowiedzi i odrębne pytanie pozostające otwarte. |
+
+Nie ograniczaj się do odczytania prawej kolumny. Do każdej karty dopisz zmodyfikowaną wypowiedź, w której błąd nie występuje. Na przykład w karcie I prawidłowy komunikat może informować, że na podstawie dostępnych przesłanek nie potrafimy dotychczas rozstrzygnąć prawdziwości wniosku. Z kolei w karcie K odpowiedź warunkowa powinna precyzować, co wynika dla osoby akceptującej podstawę teologiczną, bez przypisywania takiej akceptacji pozostałym uczestnikom.
+
+### Protokół informacji zwrotnej
+
+Zapisz po jednej obserwacji w czterech rubrykach: wierność rekonstrukcji, rozróżnienie znaczeń, poprawność przejścia do wniosku i uczciwe wskazanie ograniczeń. Każda ocena ma dotyczyć fragmentu tekstu, nie cechy autora. Jeżeli partner nie zgadza się z rekonstrukcją, pozwól mu najpierw wskazać zdanie, które należy poprawić. Dopiero wtedy ponów analizę. W razie sporu o źródło zapisz dokładny numer kwestii i artykułu; nie rozstrzygaj sporu przez głosowanie. Prowadzący może przewidzieć dodatkowe dziesięć minut na drugą wersję odpowiedzi.
+
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. https://www.newadvent.org/summa/1001.htm
 2. Tomasz z Akwinu. Summa Theologiae I, q. 13, a. 5. https://www.newadvent.org/summa/1013.htm
 3. Jan Paweł II. Fides et ratio, nr 43–44. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 
-Źródła sprawdzono 24.12.2026. Opracowanie autorskie. Recenzja filozoficzno-teologiczna oraz konfiguracja i próbny import Moodle Lesson pozostają otwarte.
+4. Tomasz z Akwinu. Corpus Thomisticum, Summa Theologiae I, q. 3–14; tekst łaciński, q. 13, a. 5. https://www.corpusthomisticum.org/sth1003.html
+
+Źródła [4] i rekord ilustracji sprawdzono 26.12.2026; [1–3] sprawdzono 24.12.2026. Opracowanie autorskie. Ilustracja dostępna jako odsyłacz; bez kopiowania pliku. Ćwiczenia są projektem tekstowym dla Lesson, nie gotowym pakietem H5P. Recenzja filozoficzno-teologiczna oraz konfiguracja i próbny import Moodle Lesson pozostają otwarte.
