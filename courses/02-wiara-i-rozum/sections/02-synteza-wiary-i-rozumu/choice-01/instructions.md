@@ -68,6 +68,23 @@ W odrębnym, całkowicie fikcyjnym przykładzie 24 osoby miały dostęp do pytan
 
 [Mapa czterech kroków](h5p/mapa_analizy.h5p) to odrębne ćwiczenie, które nie zastępuje głosowania Choice. Klikalna infografika, ręcznie przechodzone etapy, autorski GIF oraz trzy pytania sprawdzają rozpoznanie błędów logicznych i interpretacyjnych, nie preferencje światopoglądowe. Alternatywa tekstowa: pojęcie, źródło, wniosek, granica. W głosowaniu nadal nie ma punktowanego „właściwego” pierwszego pytania. Pakiet wymaga testu Moodle i recenzji dydaktycznej.
 
+## Trzecia runda: stworzenie a początek czasowy w tekście Tomasza
+
+Przeczytaj [Summa theologiae I, q. 46, a. 2](https://www.newadvent.org/summa/1046.htm) [4] oraz odpowiadający mu [tekst łaciński](https://www.corpusthomisticum.org/sth1044.html) [5]. Tomasz rozważa, czy początek czasowy świata można wykazać demonstracyjnie. W swoim ówczesnym kontekście filozoficznym uważa, że nie można dowieść go w taki sposób, w jaki dowodzi się koniecznych wniosków z właściwych przesłanek; przyjmuje go w perspektywie wiary. Nie jest to twierdzenie o tym, że nie można badać historii Wszechświata metodami przyrodniczymi. Nie jest też odrzuceniem pojęcia stworzenia i nie należy przypisywać średniowiecznemu autorowi znajomości współczesnej kosmologii. Rozróżnienie jest punktem wyjścia dla analizy, nie pełnym argumentem w aktualnym sporze naukowym.
+
+| Karta | Zdanie w fikcyjnym sporze | Pytanie do analizy |
+|---|---|---|
+| T1 | Początek czasowy jest tym samym co zależność metafizyczna. | Czy zdefiniowano oba pojęcia i uzasadniono ich utożsamienie? |
+| T2 | Tomasz opisuje teorię Wielkiego Wybuchu. | Czy przypisanie jest historycznie poprawne? |
+| T3 | Autor odróżnia dowód filozoficzny i przyjęcie określonej prawdy wiary. | Czy odczytano zakres artykułu i jego kontekst? |
+| T4 | Współczesny model fizyczny ma zastąpić wszystkie pytania metafizyczne. | Jakiej dodatkowej przesłanki wymaga ten wniosek? |
+| T5 | Wybór pytania B zamiast A oznacza odrzucenie wiary. | Czy oceniono metodę analizy zamiast przekonań osoby? |
+| T6 | Uczestnik zauważył, że jego parafraza poszła dalej niż tekst. | Jak poprawić rekonstrukcję bez zmiany przypisania autorstwa? |
+
+Po przeczytaniu źródła odpowiedz ponownie na pierwotne pytanie Choice, **bez zmiany konfiguracji głosowania**. Drugą odpowiedź zapisz wyłącznie w fikcyjnym arkuszu. Uzasadnij, czy zmieniła się kolejność czynności analitycznych i dlaczego. Nie oceniamy zmiany jako nawrócenia lub utraty wiary. 
+
+Jeżeli w przykładowym modelu 12 odpowiedzi ma potwierdzenie odczytania całego wskazanego fragmentu, a 8 spośród nich zawiera zmianę pierwszego pytania, odsetek zmian wynosi 8/12 ≈ 66,7%. Nie wiemy, co wybrali inni uczestnicy ani czy zmieniły się poglądy. To wskaźnik odpowiedzi na zadanie metodyczne. W grupie kursowej nie ma obowiązku ujawniać prywatnych przekonań. Głosowanie pozostaje formacyjne, a trzy pytania istniejącego H5P pozostają bez zmian.
+
 ## Uwagi wdrożeniowe
 
 Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Przy rzeczywistej konfiguracji nie publikować nazw osób przy odpowiedziach, nie obiecywać pełnej anonimowości wobec prowadzących; sposób dostępu do wyników zależy od ustawień i ról Moodle [3]. Omówienie udostępnić po oddaniu odpowiedzi. Test importu i konfiguracja nie zostały wykonane.
@@ -77,5 +94,8 @@ Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Prz
 1. Tomasz z Akwinu. *Summa theologiae*, I, q. 1, a. 1, 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
 2. Jan Paweł II. Encyklika *Fides et ratio*, 1998, nr 43–44. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
 3. MoodleDocs. Choice activity, dokumentacja 5.0.3. [Opis aktywności](https://docs.moodle.org/503/en/mod/choice/view).
+
+4. Tomasz z Akwinu. [Summa theologiae I, q. 46 a. 2](https://www.newadvent.org/summa/1046.htm), EN, dostęp 26.12.2026.
+5. Tomasz z Akwinu. [Summa theologiae I, qq. 44–49](https://www.corpusthomisticum.org/sth1044.html), LA, dostęp 26.12.2026.
 
 Status: treść do recenzji i wdrożenia; bez deklaracji istniejącej konfiguracji ani importu Moodle.
