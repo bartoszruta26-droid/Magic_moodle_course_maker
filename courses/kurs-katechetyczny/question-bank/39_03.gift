@@ -1,0 +1,35 @@
+::39_03_Zrodlo::Czy powtórzenie tego samego komentarza na trzech stronach jest trzema niezależnymi potwierdzeniami? {
+=Nie, trzeba ustalić pochodzenie informacji #Powtórzenia tej samej wypowiedzi nie dowodzą niezależności źródeł.
+~Tak, niezależnie od pochodzenia #Sprawdź rozróżnienia w tekście.
+~Tak, jeśli strony mają wielu odbiorców #Wróć do źródła i granic odpowiedzialności.
+}
+
+::39_03_Obmowa::Co może być obmową? {
+=Niepotrzebne ujawnienie rzeczywistego uchybienia dla rozrywki #Prawdziwość szczegółu nie rozstrzyga potrzeby jego rozpowszechnienia.
+~Każde zgłoszenie zagrożenia do właściwej osoby #Sprawdź rozróżnienia w tekście.
+~Rzeczowe sprostowanie błędnego oskarżenia #Wróć do źródła i granic odpowiedzialności.
+}
+
+::39_03_Naprawa::Co zrobić, jeśli błędny komunikat dotarł do grupy? {
+=Przekazać proporcjonalną korektę właściwym odbiorcom #Korekta służy naprawie, nie wymuszeniu przebaczenia.
+~Żądać przebaczenia przed poprawieniem komunikatu #Sprawdź rozróżnienia w tekście.
+~Powtórzyć oskarżenie wszystkim niezwiązanym ze sprawą #Wróć do źródła i granic odpowiedzialności.
+}
+
+::39_03_Bezpieczenstwo::Czy poufność oznacza zakaz zgłoszenia zagrożenia właściwej osobie? {
+=Nie, ochrona i adekwatne przekazanie informacji pozostają istotne #Nie wolno wykorzystywać tajemnicy do uniemożliwiania ochrony.
+~Tak, zawsze #Sprawdź rozróżnienia w tekście.
+~Tak, jeżeli zgłoszenie może spowodować dyskusję #Wróć do źródła i granic odpowiedzialności.
+}
+
+::39_03_Wykonanie::Z pięciu zadań trzy wykonano, a dwa zweryfikowano. Jaki udział jest zweryfikowany? {
+=40% #2/5 to 40%. Wykonanie i weryfikacja mają różne znaczenie.
+~60% #Sprawdź rozróżnienia w tekście.
+~100% #Wróć do źródła i granic odpowiedzialności.
+}
+
+::39_03_Wizerunek::Co można wywnioskować z reprodukcji obrazu Bruegla? {
+=Zaobserwować przedstawienie i sprawdzić jego opis źródłowy #Dzieło artystyczne ma określony gatunek i zakres interpretacji.
+~Ocenić moralną winę rzeczywistych ludzi na podstawie samego obrazu #Sprawdź rozróżnienia w tekście.
+~Traktować wszystkie przedstawione sytuacje jako udokumentowane wydarzenia #Wróć do źródła i granic odpowiedzialności.
+}
