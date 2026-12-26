@@ -55,7 +55,7 @@ Opis alternatywny: rozpoznaj bezpieczeństwo, zapewnij pilną pomoc w razie zagr
 
 ## 6. Zaliczenie
 
-Po dwa punkty za rozróżnienie zagrożenia od zwykłego konfliktu, właściwe źródło, poszanowanie prywatności, wskazanie odpowiedniego wsparcia i nieodraczanie pilnej pomocy. Błędem krytycznym jest proponowanie przymusu, obwinianie osoby doznającej przemocy lub nacisk na spotkanie z osobą stwarzającą zagrożenie. Materiał w rozbudowie do minimum 2500 słów.
+Po dwa punkty za rozróżnienie zagrożenia od zwykłego konfliktu, właściwe źródło, poszanowanie prywatności, wskazanie odpowiedniego wsparcia i nieodraczanie pilnej pomocy. Błędem krytycznym jest proponowanie przymusu, obwinianie osoby doznającej przemocy lub nacisk na spotkanie z osobą stwarzającą zagrożenie. Materiał osiągnął minimalny cel objętościowy; recenzja pozostaje otwarta.
 
 ## 7. Pracownia C — ochrona małoletnich w działalności edukacyjnej i religijnej
 
@@ -117,6 +117,47 @@ Prowadzący przygotowuje zestaw neutralnych kart do analizy na papierze. Pierwsz
 
 Przygotuj autorską kartę wyłącznie z informacją ogólną: czym jest bezpłatne wsparcie dla młodych osób, gdzie znaleźć oficjalne informacje, jakie są granice poufności w działalności edukacyjnej i kiedy bezpieczeństwo wymaga pilnego działania. Nie podawaj nazwisk osób uczestniczących w kursie. Recenzent sprawdza aktualność kontaktów u wydawcy, prostotę języka i to, czy odpowiedzialność za krzywdę nie została przerzucona na dziecko. Nie wysyłamy fikcyjnych zgłoszeń. W zadaniu nie wymagamy od nikogo opisania osobistych doświadczeń.
 
+## 11. Pracownia G — ochrona prywatności i odpowiedzialność instytucji
+
+[Standardy ochrony małoletnich w Biurze Rzecznika Praw Dziecka, 2.10.2026](https://brpd.gov.pl/2026/10/02/standardy-ochrony-maloletnich-w-biurze-rpd/) [11] są przykładem rzeczywistego dokumentu organizacyjnego, który został poddany aktualizacji. Rzecznik wskazuje znaczenie ochrony prywatności, właściwej komunikacji, odpowiedzialności oraz dostępności informacji dla dzieci. Rozwiązania konkretnego urzędu nie są automatycznie standardami każdej parafii, szkoły lub innego organizatora. Można je wykorzystać do rozpoznania rodzaju pytań, które trzeba stawiać przy lekturze lokalnego dokumentu, z uwzględnieniem odpowiednich przepisów. [Konwencja o prawach dziecka, art. 16](https://www.unicef.org/child-rights-convention/convention-text) [6] odnosi się do ochrony prywatności i korespondencji dziecka. Nie jest to powód do zaniechania wymaganych działań ochronnych.
+
+W fikcyjnym modelu A dokument zawiera procedurę zgłaszania niepokojących sytuacji, ale autor nie określił wersji ani daty przeglądu. Model B zawiera datę i wersję, jednak nie wiadomo, czy informacje są dostępne w formie zrozumiałej dla dzieci. Model C wskazuje możliwość kontaktu elektronicznego, ale nie opisuje odpowiedzialnej roli i sposobu właściwego przekazania zgłoszenia. Grupa nie pracuje na realnym dokumencie własnej parafii czy placówki i nie rozstrzyga indywidualnej sprawy prawnej. Nie wywołuje próbnych zgłoszeń ani nie weryfikuje zachowań konkretnych osób.
+
+Przygotuj trzy kartoniki. Na pierwszym napisz „zapisano regułę”, na drugim „zapewniono dostęp do reguły”, na trzecim „sprawdzono działanie”. Każdy student wybiera jeden model i ustala, do którego kartonika odnosi się potwierdzona informacja. Nie przypisuje skuteczności samej wersji dokumentu. Jeśli nie ma danych o dostępności, zapisuje brak, a nie twierdzenie o nieistnieniu ochrony. W rzeczywistej sytuacji nie wolno jednak odwlekać właściwego działania ochronnego tylko dlatego, że dokumentacji nie udało się natychmiast uzupełnić.
+
+| Pole przeglądu | Pytanie do fikcyjnego dokumentu | Granica wniosku |
+|---|---|---|
+| Wersja i aktualność | Czy podano datę i zakres modyfikacji? | Nie dowodzi to aktualności wszystkich rozwiązań. |
+| Dostępność | Czy przewidziano zrozumiałą informację dla młodych odbiorców? | Nie zakładać faktycznej dostępności bez sprawdzenia. |
+| Kontakt | Czy wskazano właściwą rolę i bezpieczny sposób uzyskania pomocy? | Nie dopisywać tych danych z pamięci. |
+| Ochrona informacji | Czy uwzględniono prywatność i właściwy zakres przekazania? | Nie utożsamiać poufności z milczeniem w sprawie zagrożenia. |
+| Przegląd | Czy odpowiedzialna osoba może ustalić braki? | Nie orzekać spełnienia wymogów prawa na podstawie krótkiej karty. |
+
+W drugim kroku recenzent wskazuje jeden konkretny brak, a nie przypuszczenie dotyczące intencji autora dokumentu. W trzecim podaje role, które powinny rozstrzygnąć właściwy zakres aktualizacji. Nie podpisuje za nie wniosku o zgodności i nie ujawnia danych. 
+
+## 12. Pracownia H — różne formy wsparcia i granice katechezy
+
+Oficjalny [portal Gov.pl dotyczący pomocy dla osób pokrzywdzonych przestępstwem](https://www.gov.pl/web/nieodplatna-pomoc/nieodplatna-pomoc-dla-osob-pokrzywdzonych-przestepstwem) [12] opisuje formy specjalistycznego wsparcia, w tym ośrodki interwencji kryzysowej i ośrodki pomocy osobom doznającym przemocy. Jest to informacja o możliwościach pomocy, nie podstawa do ustalania statusu danej osoby ani automatycznego wyboru instytucji. W ćwiczeniu nie kontaktujemy się z rzeczywistymi instytucjami. Nie obiecujemy natychmiastowego przyjęcia, jeśli nie ma takiego potwierdzenia. Przy bezpośrednim zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo. Troska duszpasterska może towarzyszyć pomocy instytucjonalnej, ale nie zastępuje działań ochronnych i pomocy specjalistycznej.
+
+| Karta | Modelowy problem | Kierunek korekty |
+|---|---|---|
+| OP19 | Opisano jeden kanał wsparcia jako odpowiedni dla każdego problemu. | Rozróżnić rodzaje pomocy i właściwe role. |
+| OP20 | Informację o poszukiwaniu pomocy utożsamiono z faktem jej uzyskania. | Zachować różne statusy, nie przypisywać końcowego rezultatu. |
+| OP21 | Karta wymaga podpisania deklaracji wiary przed otrzymaniem informacji. | Usunąć nieuzasadniony warunek. |
+| OP22 | Uznano, że wsparcie duszpasterskie zastępuje profesjonalną pomoc. | Nie zastępować właściwych kompetencji. |
+| OP23 | Wersję instrukcji dla dzieci pozostawiono bez przeglądu dostępności. | Wskazać potrzebę właściwego przeglądu i poprawy. |
+| OP24 | Prowadzący chce samodzielnie ustalić całą historię przed przekazaniem problemu. | Nie prowadzić dochodzenia; stosować właściwe procedury, prymat ochrony. |
+
+Zespoły analizują wyłącznie powyższe karty. Opracuj zwięzły komunikat zawierający odsyłacz do rodzaju wsparcia, zastrzeżenie o odpowiedniej roli i informację o pierwszeństwie ochrony przy zagrożeniu. Weryfikator bada, czy nie ma w nim żądania ujawnienia sytuacji prywatnej, obietnicy określonych skutków ani nacisku na mediację lub przebaczenie. Uczestnik może wykonać zadanie samodzielnie i pisemnie, bez podawania osobistych doświadczeń. Kryterium poprawności stanowi trafne rozróżnienie pilnej pomocy, wsparcia specjalistycznego, edukacji i duszpasterstwa, nie wydawanie sądu o ludziach.
+
+### 12.1. Karta końcowa — odpowiedzialne przekazanie a zakończenie sprawy
+
+Przygotuj trzy kartoniki z fikcyjnymi zapisami: „przekazano informację o możliwości wsparcia”, „właściwa osoba potwierdziła odbiór” i „rozwiązanie oceniono jako skuteczne przez odpowiedzialną rolę”. Uczestnik odpowiada, które zdanie opisuje wyłącznie czynność komunikacyjną, które opisuje przyjęcie zgłoszenia i które dotyczy późniejszego rezultatu. Nie uzupełniamy brakującego potwierdzenia na podstawie dobrych zamiarów. Nie wpisujemy żadnego rzeczywistego zgłoszenia, nazwiska czy danych kontaktowych osoby doznającej przemocy. Gdy w ćwiczeniu informacja nie jest kompletna, zaznaczamy niepewność i wskazujemy właściwą rolę, nie próbując samodzielnie wyjaśnić krzywdy.
+
+W drugim przebiegu porównaj odsyłacz do telefonu wsparcia z informacją o numerze alarmowym. Napisz dwa zdania, które jasno rozróżniają funkcję obu kanałów. Numer alarmowy służy sytuacjom bezpośredniego zagrożenia, a dostęp do porad i dalszego wsparcia wymaga właściwego, bezpiecznego kontaktu. Nie przedstawiaj niepotwierdzonego kontaktu jako zrealizowanej pomocy. W realnej sytuacji obowiązek ochrony i pilnego działania nie może być uzależniony od ukończenia ćwiczenia, zgody grupy, wyjaśnienia wszystkich szczegółów lub deklaracji religijnej. 
+
+Końcowa recenzja odnosi się do prawdziwości wypowiedzi, zakresu źródła i zachowania bezpieczeństwa oraz prywatności. Nie wymaga samodzielnego opisu własnej historii ani przyznawania się do przeżyć. Skorzystaj z wcześniej przygotowanego H5P §5 i tekstowej alternatywy, a w razie niejasności oznacz pytanie do niezależnego recenzenta zamiast konstruować z niego indywidualne rozstrzygnięcie.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 241–242, PL.
@@ -131,5 +172,8 @@ Przygotuj autorską kartę wyłącznie z informacją ogólną: czym jest bezpła
 8. WHO Europe. [First-line support — LIVES](https://carecouragechange.euro.who.int/lives), EN.
 9. WHO. [Postępowanie kliniczne — materiały PL, s. 19](https://iris.who.int/bitstream/handle/10665/367834/WHO-EURO-2023-235-39970-69361-pol.pdf?sequence=5#page=19), PL.
 10. RPD. [Telefon Zaufania RPD — rozmowy z uczniami](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 9.12.2026, PL.
+
+11. RPD. [Standardy ochrony małoletnich w Biurze RPD](https://brpd.gov.pl/2026/10/02/standardy-ochrony-maloletnich-w-biurze-rpd/), PL, 2.10.2026.
+12. Gov.pl. [Nieodpłatna pomoc dla osób pokrzywdzonych przestępstwem](https://www.gov.pl/web/nieodplatna-pomoc/nieodplatna-pomoc-dla-osob-pokrzywdzonych-przestepstwem), PL.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
