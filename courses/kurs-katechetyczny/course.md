@@ -374,7 +374,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 6.2. Prawo Boże objawione (lex divina)
 - Plik: [06_02_prawo_boze_objawione_lex_divina.md](06_02_prawo_boze_objawione_lex_divina.md)
-- Status: opracowanie praktyczne do recenzji
+- Status: materiał praktyczny w rozbudowie (1436 słów treści), do niezależnej recenzji
+- [H5P do pilotażu](h5p/06_02_mapa_prawa_objawionego.h5p)
 
 #### 6.3. Prawo naturalne (lex naturalis)
 - Plik: [06_03_prawo_naturalne_lex_naturalis.md](06_03_prawo_naturalne_lex_naturalis.md)

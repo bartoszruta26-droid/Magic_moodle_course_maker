@@ -77,6 +77,31 @@ Karta ćwiczenia obejmuje: zdanie z tekstu źródłowego (własne streszczenie i
 
 Sześć kryteriów ocenianych 0–2 pkt: poprawność rozróżnień, weryfikacja tekstu źródłowego, katolickie rozumienie nowego prawa, adekwatność przykładu, szacunek dla osoby oraz rozpoznanie granic kompetencji. Autorski próg ćwiczenia 10/12 przy braku niepoprawionego błędu doktrynalnego lub praktycznego naruszenia godności. Ocenia się pracę z argumentem, nie stan duchowy uczestnika.
 
+## 6. Pracownia D — źródło publicznego Objawienia, interpretacja i norma organizacyjna
+
+W [Dei verbum, nr 4 i 10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) [7] Sobór Watykański II przedstawia pełnię Objawienia w Chrystusie oraz służebną funkcję Urzędu Nauczycielskiego względem słowa Bożego. [KKK 66–67](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1/iii_christ_jesus_mediator_and_fullness_of_all_revelation.index.html) [8] odróżnia publiczne Objawienie od tak zwanych objawień prywatnych. Nawet przy uznaniu określonej praktyki przez właściwy autorytet Kościoła nie nadaje się objawieniu prywatnemu roli uzupełniania bądź poprawiania definitywnego Objawienia Chrystusa. W ujęciu katolickim istnieje potrzeba pogłębiania rozumienia Objawienia, co jest odrębnym zagadnieniem od twierdzenia o nowym, wiążącym wszystkich nakazie. Nie rozstrzygamy autentyczności doświadczeń uczestników ani nie przyznajemy im osobistych uprawnień wynikających z powołania się na natchnienie.
+
+Przygotuj trzy kartoniki. Na pierwszym wpisz odsyłacz do tekstu biblijnego omówionego w sekcji 2, na drugim odsyłacz do właściwego tekstu Katechizmu, na trzecim zapisz fikcyjną decyzję organizacyjną dotyczącą sposobu prowadzenia zajęć. Celem jest odróżnienie źródła, jego nauczania i zastosowania. Prowadzący nie wymaga od ucznia wskazywania osobistych doświadczeń religijnych. W modelu może posłużyć się przykładem, który zaznacza jako własny, bez przypisywania go autorowi tekstu źródłowego.
+
+| Karta | Modelowy błąd | Pytanie do korekty |
+|---|---|---|
+| LD1 | Projekt organizacji zajęć nazwano bezpośrednio częścią Objawienia. | Które twierdzenie pochodzi ze źródła, a które jest zastosowaniem? |
+| LD2 | Oznaczono prywatne doświadczenie jako wiążące wszystkich niezależnie od innych okoliczności. | Czy KKK 66–67 przypisuje mu tę rolę? |
+| LD3 | Uzyskano dwa odmienne przekłady tekstu i uznano, że istnieją dwie różne normy. | Czy rzeczywiście chodzi o odrębne źródła, czy o interpretację tłumaczenia? |
+| LD4 | Ktoś powołuje się na przykazanie miłości jako uzasadnienie nieujawniania istotnego błędu. | Jak odróżnić miłość od dowolności w wyborze środka? |
+| LD5 | Uznano, że każda dobra propozycja wymaga przypisania autorowi nadprzyrodzonej pewności. | Czy można ją ocenić na podstawie faktów, racji i właściwego zakresu odpowiedzialności? |
+| LD6 | Prowadzący wymaga osobistego wyznania jako warunku zaliczenia. | Jak ocenić wiedzę na podstawie materiału fikcyjnego, bez przymusu? |
+
+## 7. Pracownia E — prawo miłości, łaski i wolności
+
+W [KKK 1968–1972](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/iii_the_new_law_or_the_law_of_the_gospel.html) [3] nowe prawo omawiane jest w odniesieniu do Ewangelii, łaski i miłości. Uczestnik przygotowuje trzyzdaniową notatkę: pierwszy element dotyczy rozumienia wymagań moralnych, drugi działania łaski w perspektywie katolickiej, trzeci praktycznego wyboru odpowiedzialnego środka. Nie przypisujemy własnemu działaniu nieomylności. Nie traktujemy również wolności jako dowodu, że każdy możliwy środek jest moralnie właściwy.
+
+W modelu A fikcyjna grupa deklaruje pomoc, lecz prosi odbiorców o zgodę na publikację nieistotnych prywatnych informacji. W modelu B zapewniono możliwość uzyskania wsparcia bez takiego warunku. Student odróżnia dobrowolność od nacisku i omawia zakres obu propozycji w świetle zasady miłości bliźniego. W przypadku rzeczywistego zagrożenia należy zapewnić właściwą ochronę i pomoc; nie uzależnia się ich od religijnej deklaracji. Zadanie nie służy klasyfikowaniu osób pod względem wiary ani formułowaniu indywidualnych ocen sumienia.
+
+## 8. H5P — cztery pola lektury prawa objawionego
+
+[Interaktywny H5P do pilotażu](h5p/06_02_mapa_prawa_objawionego.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela w sekcji 6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Ćwiczenie nie zastępuje niezależnej recenzji teologicznej ani nie potwierdza żadnego osobistego natchnienia.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, nr 1950–1953 [Internet]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.html
@@ -86,4 +111,7 @@ Sześć kryteriów ocenianych 0–2 pkt: poprawność rozróżnień, weryfikacja
 5. Sobór Watykański II. Nostra aetate, nr 4 [Internet]. 1965. https://press.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html
 6. United States Conference of Catholic Bishops. Matthew, chapter 5 [Internet]. https://bible.usccb.org/bible/matthew/5
 
-Źródła sprawdzono 24.12.2026. **Status:** autorski szkic praktyczny, nie pełna lekcja zgodna z docelową objętością kursu. Wymagane: rozbudowa, niezależna recenzja oraz weryfikacja diagramu i import próbny Moodle.
+7. Sobór Watykański II. [Dei verbum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), nr 4 i 10, EN.
+8. KKK. [Christ Jesus – Mediator and Fullness of All Revelation](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1/iii_christ_jesus_mediator_and_fullness_of_all_revelation.index.html), 66–67, EN.
+
+Źródła [3,7–8] sprawdzono 26.12.2026, pozostałe 24.12.2026. **Status:** autorski szkic praktyczny, nie pełna lekcja zgodna z docelową objętością kursu. Wymagane: rozbudowa, niezależna recenzja oraz weryfikacja diagramu i import próbny Moodle.
