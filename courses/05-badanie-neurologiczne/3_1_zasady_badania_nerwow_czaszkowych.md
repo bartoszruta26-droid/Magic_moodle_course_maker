@@ -1092,6 +1092,23 @@ Rzetelne badanie wymaga cierpliwości, precyzji i pokory wobec ograniczeń włas
 
 ---
 
+## 27.1. Laboratorium zapisu zakresu badania
+
+Wskazówki [NICE NG127 – dorośli](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) [16] przypominają o konieczności pilnej oceny przy nagłych zaburzeniach mowy lub osłabieniu. [ACR Appropriateness Criteria: Cranial Neuropathy](https://acsearch.acr.org/docs/69509/Narrative/) [17] przedstawia odrębne warianty kliniczne do rozważania obrazowania. Podstawą dydaktyczną jest rozróżnienie objawu, rzeczywistego zakresu zbadania i hipotezy; nie dobieramy badania obrazowego do rzeczywistej osoby ani nie wykonujemy prób nerwów czaszkowych.
+
+| Karta | Modelowy zapis | Właściwa korekta |
+|---|---|---|
+| NC1 | Zgłoszenie podwójnego widzenia bez wyniku oceny | Opisać zgłoszenie; nie przypisywać samodzielnie uszkodzenia konkretnego nerwu. |
+| NC2 | Nie wykonano oceny słuchu, lecz zapisano „w normie” | Zaznaczyć „nie oceniono”. |
+| NC3 | Ocenę przerwano z powodu dyskomfortu | Zachować opis zakresu i powodu przerwania; nie wymuszać ponownej próby. |
+| NC4 | Dawny wynik opisano jako nową obserwację | Oznaczyć źródło, datę i niepewność bieżącego stanu. |
+| NC5 | Utrudniony kontakt z osobą uznano za deficyt nerwu czaszkowego | Sprawdzić dostępność komunikacji i odnotować ograniczenie. |
+| NC6 | Nagła zmiana mowy oraz asymetria twarzy | W realnym przypadku pilna właściwa pomoc, bez oczekiwania na komplet badania. |
+
+W parach uczestnicy otrzymują wyłącznie powyższe dokumentacyjne modele. Jedna osoba zaznacza zakres faktycznie dokonanej oceny, druga wskazuje niewiadomą i źródło. Nie wykonuje się odruchów, prób połykania ani rzeczywistych badań na uczestnikach. W fikcyjnym rejestrze 12 pól osiem odnotowano jako ocenione, zaś cztery pozostają nieocenione. Kompletność zapisu ocenionych pól wynosi 8/12 ≈ 66,7%; liczba ta nie określa funkcji nerwów ani klinicznej jakości wszystkich obserwacji.
+
+[Interaktywna infografika H5P](h5p/03_01_zakres_badania_nerwow_czaszkowych.h5p) zawiera cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet wymaga testu importu, odtwarzania i dostępności Moodle oraz niezależnej recenzji klinicznej.
+
 ## 28. Bibliografia i materiały źródłowe
 
 Poniższe pozycje dobrano z uwzględnieniem podręczników neuroanatomii klinicznej, recenzowanych publikacji, materiałów edukacyjnych i źródeł medycznych o charakterze referencyjnym. Linki prowadzą do stron wydawców, baz bibliograficznych lub instytucji udostępniających treść.
@@ -1111,6 +1128,9 @@ Poniższe pozycje dobrano z uwzględnieniem podręczników neuroanatomii klinicz
 13. Ohio State University College of Medicine. Neurologic Physical Examination – Cranial Nerves. Materiał dydaktyczny dla badania klinicznego. [https://ogg.osu.edu/media/documents/lp-preceptors/Neurologic_Physical_Examination_Cranial_Nerves.pdf](https://ogg.osu.edu/media/documents/lp-preceptors/Neurologic_Physical_Examination_Cranial_Nerves.pdf).
 14. University of New South Wales, Medicine and Health. Clinical and Communication Skills in Phase 1 – Student Guide 2025. [https://medprogram.med.unsw.edu.au/sites/default/files/_local_upload/others/Ph1%20CS_GES_StudentGuide_2025%20Finalv2.pdf](https://medprogram.med.unsw.edu.au/sites/default/files/_local_upload/others/Ph1%20CS_GES_StudentGuide_2025%20Finalv2.pdf).
 15. Warwick Medical School. Cranial Nerve Examination. Materiał wideo dydaktyczny. [https://www.youtube.com/watch?v=16c-YL51b6s](https://www.youtube.com/watch?v=16c-YL51b6s).
+
+16. NICE. [NG127 – Recommendations for adults aged over 16](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN, dostęp 26.12.2026.
+17. American College of Radiology. [Appropriateness Criteria: Cranial Neuropathy](https://acsearch.acr.org/docs/69509/Narrative/), EN, dostęp 26.12.2026. Odsyłacze bez reprodukcji.
 
 ### Zalecane materiały do samokształcenia
 
