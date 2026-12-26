@@ -27,3 +27,33 @@
 =Zapisano większy dystans; o zmianie funkcjonowania w domu brak danych.#Każda obserwacja ma własny zakres.
 ~Funkcjonowanie w domu na pewno się nie zmieniło.#Brak danych nie dowodzi braku zmiany.
 }
+
+::PULMO_03_09_06::Raport 6MWT i ISWT podał ten sam dystans. Co zrobić? {
+=Odróżnić protokoły i opisać wyniki osobno.#Różne próby wymagają własnej interpretacji.
+~Przeliczyć wynik na jeden wspólny bez danych.#Wniosek nie wynika z danych.
+~Uznać wyniki za identyczne klinicznie.#Wniosek nie wynika z danych.
+}
+
+::PULMO_03_09_07::Dystans wzrósł z 320 do 360 m. Jaka jest różnica? {
+=40 m, 12,5% względem 320 m.#40 podzielone przez 320 daje 0,125.
+~40 m, 40%.#Wniosek nie wynika z danych.
+~80 m, 25%.#Wniosek nie wynika z danych.
+}
+
+::PULMO_03_09_08::Pierwszy raport zawiera zero metrów, drugi 300. Co z procentem? {
+=Nie jest określony względem zera; ustal znaczenie pierwszego zapisu.#Nie można dzielić przez zero.
+~Wzrost wynosi 300%.#Wniosek nie wynika z danych.
+~Wzrost wynosi 100%.#Wniosek nie wynika z danych.
+}
+
+::PULMO_03_09_09::W odczycie pulsoksymetru brakuje fragmentu. Jak opisać minimum? {
+=Najniższy z dostępnych odczytów, z ograniczeniem.#Nieznany fragment nie pozwala określić rzeczywistego minimum.
+~Dokładne minimum całej próby.#Wniosek nie wynika z danych.
+~Brak danych oznacza stałe wartości.#Wniosek nie wynika z danych.
+}
+
+::PULMO_03_09_10::Wiadomość wysłano, ale nie otrzymano odpowiedzi. Co jest potwierdzone? {
+=Wysłanie, nie odbiór ani przejęcie opieki.#Potwierdzenie odbioru jest odrębnym etapem.
+~Przejęcie opieki przez odbiorcę.#Wniosek nie wynika z danych.
+~Zakończenie konsultacji.#Wniosek nie wynika z danych.
+}
