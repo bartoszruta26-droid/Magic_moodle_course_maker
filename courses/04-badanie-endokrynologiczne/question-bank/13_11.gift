@@ -1,0 +1,71 @@
+::ENDO_13_11_01::Ile etykiet dziedzin zawiera X {
+=7#Trzy D, dwie P i dwie R.
+~5#To liczba pól z oznaczeniem.
+~8#To rozmiar całego okna.
+}
+
+::ENDO_13_11_02::Ile różnych dodatnich pól zawiera X {
+=5#Pola od 1 do 5.
+~7#To suma etykiet.
+~6#To liczba pól znanych.
+}
+
+::ENDO_13_11_03::Ile różnych dodatnich pól zawiera Y {
+=5#Pola 1, 2, 3, 5 i 6.
+~7#To liczba znanych pól.
+~8#To rozmiar pełnego okna.
+}
+
+::ENDO_13_11_04::Granice liczby dodatnich pól X dla wszystkich ośmiu pól {
+=5 do 7#Dwa pola pozostają nierozstrzygnięte.
+~5 do 5#Nie zastępuj nieznanych zerami.
+~7 do 8#Znane zero ogranicza górną granicę.
+}
+
+::ENDO_13_11_05::Część wspólna okien W1 i W2 {
+=4 i 5#Te pola występują w obu kartach.
+~2 i 3#Te pola są tylko w W1.
+~6 i 8#Te pola są tylko w W2.
+}
+
+::ENDO_13_11_06::Liczba różnych pól P gdy W2 nie unieważnia W1 {
+=5#Unia obejmuje 2, 4, 5, 6 i 8.
+~6#Pole 4 byłoby policzone dwukrotnie.
+~3#To liczba pojedynczej karty.
+}
+
+::ENDO_13_11_07::Co oznacza U w karcie {
+=Nie rozstrzygnięto statusu#Brak informacji nie jest zerem.
+~Zawsze zero#To nieuzasadnione założenie.
+~Zdarzenie potwierdzone#Nie ma podstawy potwierdzenia.
+}
+
+::ENDO_13_11_08::Które karty mają dostępność M i preferencję T {
+=A i H#Obie mają zgodne dwa pola.
+~A i E#Preferencja E jest nieznana.
+~B i F#Obie wskazują inną preferencję.
+}
+
+::ENDO_13_11_09::Która karta potwierdza dostępność, preferencję T i udział {
+=A#Wszystkie trzy kolumny są potwierdzone.
+~H#H ma potwierdzony brak udziału.
+~E#Preferencja E pozostaje nieznana.
+}
+
+::ENDO_13_11_10::Jak brzmi poprawny opis karty H {
+=Potwierdzono dostęp i preferencję oraz brak udziału#Nie ustala to przyczyny.
+~Osoba nie chciała uczestniczyć#Preferencja T nie uzasadnia tego wniosku.
+~Forma była niedostępna#M oznacza potwierdzoną dostępność.
+}
+
+::ENDO_13_11_11::Co oznacza zmiana wyniku po korekcie raportu {
+=Zmianę opisu dokumentacji#Nie dowodzi zmiany doświadczenia.
+~Zmianę zdrowia#Model nie zawiera wyniku zdrowotnego.
+~Nowe zdarzenie zawsze#Korekta może dotyczyć tego samego pola.
+}
+
+::ENDO_13_11_12::Jaki warunek umożliwia użycie diagramu bez widzenia grafiki {
+=Równoważny opis tekstowy i wybór słowny#Te same cele i informacja zwrotna.
+~Wymóg rozpoznania koloru#Kolor nie może być jedyną wskazówką.
+~Odpowiedź tylko myszą#To ogranicza dostępność.
+}
