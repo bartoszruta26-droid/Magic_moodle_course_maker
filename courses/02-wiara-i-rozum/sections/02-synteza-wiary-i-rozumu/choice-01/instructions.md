@@ -45,6 +45,29 @@ W fikcyjnej grupie odpowiada 20 osób: A – 9, B – 4, C – 3, D – 2, E –
 
 **Ocena formacyjna:** uczestnik uzasadnia pierwszy krok, poprawnie odróżnia rodzaj pytania i wskazuje granicę wniosku. Nie oceniaj wybranej litery jako wyznania wiary. Głosowanie jest ćwiczeniem, nie egzaminem punktowanym.
 
+## Druga runda: wybór pytania nie jest wynikiem dowodu
+
+Prowadzący przygotowuje neutralną kartę dialogu. W pierwszej wypowiedzi rozmówca używa słowa „początek” na określenie historii procesu, w drugiej słowo to dotyczy racji istnienia. Nie wiadomo jeszcze, czy obie osoby odnoszą się do tego samego twierdzenia. Uczestnik wybiera pytanie otwierające rozmowę, a następnie zapisuje odpowiedź, która mogłaby zmienić jego dalszy sposób analizy. Jeśli wybierze sprawdzenie źródeł, powinien podać, którego zdania źródło ma dotyczyć. Jeśli wybierze analizę wnioskowania, powinien wskazać przesłankę i wniosek. Jeśli wybierze doprecyzowanie terminu, nie musi rozstrzygać całej debaty.
+
+| Fikcyjna karta | Właściwy kierunek analizy |
+|---|---|
+| D1 | Dwie strony stosują różne znaczenia słowa „wyjaśnienie”. Ustal zakres obu znaczeń. |
+| D2 | W rozmowie zestawiono twierdzenie o danych obserwacyjnych z wnioskiem metafizycznym bez dodatkowej przesłanki. Wskaż lukę. |
+| D3 | Przytoczono fragment encykliki, lecz nie podano numeru. Poproś o odtwarzalne źródło, nie przypisuj autorowi pamiętanej wersji. |
+| D4 | Rozmówca zmienił zdanie o pierwszym pytaniu po wyjaśnieniu pojęć. Zapisz zmianę uzasadnienia, nie traktuj jej jako porażki. |
+| D5 | Część uczestników nie odpowiedziała. Oznacz liczbę odpowiedzi i brak danych, nie przypisuj milczącym konkretnej opinii. |
+| D6 | Większość wskazała jedną opcję. Nie przedstawiaj wyniku jako dowodu prawdziwości wniosku filozoficznego. |
+
+Przeczytaj [łaciński tekst *Summa theologiae* I, q. 1, a. 8](https://www.corpusthomisticum.org/sth1001.html) oraz [Fides et ratio, nr 43–44](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Wybierz jedno zdanie, które należy koniecznie odczytać w kontekście rodzaju argumentacji. Nie zamieniaj określenia teologicznego w wynik eksperymentu. To dwa publiczne teksty źródłowe, odczytane 26.12.2026; nie kopiowano materiałów ani nie deklarujemy prawa ponownego hostowania.
+
+### Kontrola mianowników w omówieniu
+
+W odrębnym, całkowicie fikcyjnym przykładzie 24 osoby miały dostęp do pytania, a 18 oddało głos. Sześć z nich wskazało A, pięć B, trzy C, dwie D i dwie E. Odsetek A wśród odpowiadających wynosi 6/18 ≈ 33,3%; udział odpowiedzi A wśród wszystkich 24 osób wynosi 6/24 = 25%. Wskaźnik odpowiedzi wynosi 18/24 = 75%. Pozostałe sześć osób nie ma zarejestrowanej odpowiedzi i nie może zostać doliczone do E. To przykład interpretacji danych dydaktycznych, nie oceny wiedzy kursantów. Wynik może pomóc wybrać dalsze objaśnienia, ale nie pozwala określić wyznania osób.
+
+## Uzupełniające H5P: mapa analizy argumentu
+
+[Mapa czterech kroków](h5p/mapa_analizy.h5p) to odrębne ćwiczenie, które nie zastępuje głosowania Choice. Klikalna infografika, ręcznie przechodzone etapy, autorski GIF oraz trzy pytania sprawdzają rozpoznanie błędów logicznych i interpretacyjnych, nie preferencje światopoglądowe. Alternatywa tekstowa: pojęcie, źródło, wniosek, granica. W głosowaniu nadal nie ma punktowanego „właściwego” pierwszego pytania. Pakiet wymaga testu Moodle i recenzji dydaktycznej.
+
 ## Uwagi wdrożeniowe
 
 Treść jest przygotowana jako jedna aktywność Choice z pięcioma opcjami. Przy rzeczywistej konfiguracji nie publikować nazw osób przy odpowiedziach, nie obiecywać pełnej anonimowości wobec prowadzących; sposób dostępu do wyników zależy od ustawień i ról Moodle [3]. Omówienie udostępnić po oddaniu odpowiedzi. Test importu i konfiguracja nie zostały wykonane.
