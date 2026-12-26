@@ -1,0 +1,71 @@
+::ENDO_11_11_01::W K wartości 2,4,5,7 dają D {
+=0#Obie różnice są równe dwa
+~2#To d0 i d1
+~3#To kontrast wierszy
+}
+
+::ENDO_11_11_02::W L wartości 2,4,5,9 dają D {
+=2#d1 cztery minus d0 dwa
+~4#To d1
+~0#Różnice są odmienne
+}
+
+::ENDO_11_11_03::W M wartości 2,6,5,4 dają D {
+=Minus 5#Minus jeden minus cztery
+~Plus 5#Odwrócony znak
+~Minus 1#To d1
+}
+
+::ENDO_11_11_04::P i Q mają różnicę średnich kolumn {
+=2 w obu#Średnie kolumn to cztery i sześć
+~0 w obu#To D tylko P
+~Minus 8 w obu#To D tylko Q
+}
+
+::ENDO_11_11_05::Dla Q wartości 2,8,6,4 D wynosi {
+=Minus 8#Minus dwa minus sześć
+~2#To średni kontrast
+~0#Komórki nie mają jednakowych kontrastów
+}
+
+::ENDO_11_11_06::W P2 ważona średnia B0 wynosi {
+=20/6#Cztery razy dwa plus dwa razy sześć
+~4#To średnia równo ważona
+~40/6#To średnia B1
+}
+
+::ENDO_11_11_07::W R brakuje y11 t. D jest {
+=t minus 10#Odejmujemy jeszcze d0
+~t minus 7#To d1
+~3#To d0
+}
+
+::ENDO_11_11_08::Jeśli t jest 13, w modelu R D wynosi {
+=3#Trzynaście minus dziesięć
+~6#To d1
+~0#Zerowy dla t dziesięć
+}
+
+::ENDO_11_11_09::Karta o niepotwierdzonej wersji daje {
+=Wynik warunkowy#Trzeba potwierdzić pochodzenie
+~Rozstrzygnięcie bezwarunkowe#Wersja jest nieznana
+~Automatyczną korektę spisu#Nie zmieniamy źródła na podstawie domysłu
+}
+
+::ENDO_11_11_10::W S wartości 2,4,3,6 stosunki obu wierszy {
+=Oba równe 2#Cztery przez dwa i sześć przez trzy
+~Pierwszy 2 i drugi 3#Mylisz iloraz z różnicą
+~Oba równe 1#Nie jest to równość licznika i mianownika
+}
+
+::ENDO_11_11_11::Dla T A0 ma wartości 0 i 2. Stosunek B1/B0 {
+=Niezdefiniowany#Dzielnik zero nie ma definicji ilorazu
+~0#To nie jest zero
+~2#To różnica
+}
+
+::ENDO_11_11_12::Niezerowe D w fikcyjnej tablicy potwierdza {
+=Różnicę kontrastów w przyjętej skali#Wniosek dotyczy opisowego rachunku
+~Dowód działania klinicznego#Brak danych klinicznych
+~Wiarygodność realnych danych#Fikcyjna tablica nie waliduje rzeczywistości
+}
