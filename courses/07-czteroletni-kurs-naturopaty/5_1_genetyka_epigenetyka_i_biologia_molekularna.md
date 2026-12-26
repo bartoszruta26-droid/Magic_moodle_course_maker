@@ -103,6 +103,36 @@ Uczestnik powinien odmówić wgrywania surowych danych genetycznych osoby do prz
 
 Sześć obszarów 0–2: pojęcia molekularne, obliczenia modelu, wyjaśnienie epigenetyki, odczyt zakresu i ograniczeń raportu, ochrona danych i bezpieczne przekazanie informacji. Proponowany próg 10/12 bez błędu krytycznego. Błędem krytycznym jest m.in. ujawnienie rzeczywistych danych bez zgody, wnioskowanie o konieczności zmiany terapii z VUS lub wykonywanie nieautoryzowanych badań biologicznych. Po omawianiu uczestnik otrzymuje nowy zestaw kart.
 
+## 8. Pracownia D — prawdopodobieństwo genotypu a obserwacja cechy
+
+Tabela z czterema polami z §2 jest modelem pojedynczego losowania, nie terminarzem przyszłych zdarzeń. [MedlinePlus Genetics – ryzyko dziedziczenia](https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/) [8] opisuje różne typy dziedziczenia i niezależność kolejnych zdarzeń w prostym modelu. Na potrzeby zajęć nie przypisujemy umownym allelom cech rzeczywistych chorób. Studenci otrzymują 4 ponumerowane karty i zapisują wynik odpowiadający każdej z nich.
+
+| Karta | Układ | Prawdopodobieństwo w modelu |
+| --- | --- | ---: |
+| 1 | AA | 1/4 |
+| 2 | Aa | 1/4 |
+| 3 | aA | 1/4 |
+| 4 | aa | 1/4 |
+
+Karty 2 i 3 to dwa uporządkowane wyniki, lecz odpowiadają temu samemu genotypowi heterozygotycznemu. W [interaktywnym H5P – cztery konfiguracje](h5p/05_01_cztery_konfiguracje.h5p) (639812 B) klikana infografika, ręczny wybór czterech stanów, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z objaśnieniami służą rozpoznaniu rozkładu. Grafika numeruje pola, a w tekście rozróżniamy wielkość litery A i a. Animacja nie pokazuje biologicznego procesu zapłodnienia ani nie przewiduje kolejności prawdziwych zdarzeń. Alternatywa tekstowa: tabela czterech konfiguracji. Pakiet content-only wymaga bibliotek z manifestu; nie testowano jeszcze działania w Moodle.
+
+### 8.1. Sprawdzenie rachunków
+
+| Fikcyjne zadanie | Rozwiązanie |
+| --- | --- |
+| Jakie jest prawdopodobieństwo Aa lub aA w jednej próbie? | 1/4 + 1/4 = 1/2 = 50%. |
+| Jakie jest prawdopodobieństwo dwóch wyników aa w dwóch niezależnych próbach? | 1/4 × 1/4 = 1/16 = 6,25%. |
+| Jakie jest prawdopodobieństwo braku aa w dwóch niezależnych próbach? | 3/4 × 3/4 = 9/16 = 56,25%. |
+| Jakie jest prawdopodobieństwo co najmniej jednego aa w dwóch próbach? | 1 − 9/16 = 7/16 = 43,75%. |
+
+Nie zamieniamy tych wartości w indywidualne prawdopodobieństwo choroby; rachunki obowiązują tylko przy przyjętych założeniach modelu. Prowadzący prosi studenta o wyjaśnienie, skąd bierze się działanie na dopełnieniu zbioru. Odpowiedź nie wymaga wymieniania chorób ani analizowania historii rodzinnej.
+
+## 9. Pracownia E — penetracja i ekspresywność w danych syntetycznych
+
+[MedlinePlus – reduced penetrance and variable expressivity](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/) [9] rozróżnia występowanie cech u osób z wariantem od zróżnicowanego obrazu cech. W fikcyjnym modelu 100 obiektów oznaczono jako mające pewien genotyp. U 60 model przedstawia cechę w założonym okresie obserwacji. U 20 z tych 60 cechę oznaczono jako łagodniejszą. Odsetek obiektów z cechą wynosi w modelu 60%, a odsetek wariantu łagodniejszego wśród obiektów z cechą to 20/60, czyli około 33,3%. Jeżeli pytamy o udział tej łagodniejszej cechy w całej grupie, wynosi 20/100 = 20%. Różnica polega na wyborze mianownika.
+
+Grupa porównuje dwa hipotetyczne raporty o tej samej proporcji osób z cechą, ale różnym wieku obserwacji. Nie stwierdza równoważności ryzyka u rzeczywistych osób, ponieważ wiek, sposób doboru próby, definicja fenotypu i kontekst mogą zmieniać interpretację. Wykonanie ćwiczenia nie uprawnia do porad reprodukcyjnych, decyzji genetycznych ani zmiany terapii.
+
 ## Bibliografia
 
 1. National Human Genome Research Institute. Talking Glossary of Genetic Terms [Internet]. https://www.genome.gov/genetics-glossary
@@ -113,4 +143,7 @@ Sześć obszarów 0–2: pojęcia molekularne, obliczenia modelu, wyjaśnienie e
 6. National Human Genome Research Institute. Direct-to-Consumer Genetic Testing FAQ for Healthcare Professionals [Internet]. https://www.genome.gov/For-Health-Professionals/Provider-Genomics-Education-Resources/Healthcare-Provider-Direct-to-Consumer-Genetic-Testing-FAQ
 7. National Human Genome Research Institute. Privacy in Genomics [Internet]. https://www.genome.gov/about-genomics/policy-issues/Privacy
 
-Źródła sprawdzono 24.12.2026. **Status:** opracowanie do recenzji genetyka medycznego, weryfikacji obowiązujących przepisów ochrony danych i próbnego importu Moodle. Nie analizowano rzeczywistych genomów.
+8. National Library of Medicine. [If a genetic disorder runs in my family, what are the chances that my children will have the condition?](https://medlineplus.gov/genetics/understanding/inheritance/riskassessment/), EN, dostęp 26.12.2026.
+9. National Library of Medicine. [What are reduced penetrance and variable expressivity?](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/), EN, dostęp 26.12.2026.
+
+Źródła sprawdzono 24 i 26.12.2026. **Status:** opracowanie do recenzji genetyka medycznego, weryfikacji obowiązujących przepisów ochrony danych i próbnego importu Moodle. Nie analizowano rzeczywistych genomów.
