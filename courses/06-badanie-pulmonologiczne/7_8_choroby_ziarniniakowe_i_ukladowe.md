@@ -123,6 +123,50 @@ Wszystkie liczby są sztuczne; nie są progami diagnostycznymi ani wskazaniem do
 Oceń każdą parę: czy dane pozwalają wykonać arytmetykę, czy pozwalają też na kliniczne porównanie, jakich informacji brakuje? Poprawne przeliczenie nie zastępuje odpowiedzi na drugie pytanie. Przykładowa notatka brzmi „różnica −0,25 L, arytmetycznie −10%; porównywalność pomiarów do sprawdzenia”. Jeżeli występują alarmowe objawy, sprawdzenie porównywalności nie może opóźniać pilnej oceny.
 
 
+## 8. Warsztat: różne źródła wiedzy o funkcjonowaniu osoby z CTD-ILD
+
+### Przygotowanie dokumentacji modelowej
+
+Celem jest odróżnienie zmiany odczuwanej przez osobę od zmiany mierzonej aparaturą i zmiany opisywanej w obrazowaniu. Uczestnik otrzymuje trzy fikcyjne raporty sporządzone w różnych terminach, każdy opatrzony oznaczeniem ćwiczenia, nie danymi osobowymi. Pierwszy dotyczy wyników czynnościowych, drugi opisu radiologa, trzeci codziennych problemów zgłaszanych przez osobę. Nie ma możliwości przeprowadzania badań, zbierania danych medycznych od innych uczestników ani nakłaniania ich do wysiłku. Prowadzący ocenia wyłącznie czytelność pisemnej analizy.
+
+Wytyczne ERS/EULAR [4] łączą ocenę obrazu, funkcji, czynników ryzyka i wyników zgłaszanych przez pacjenta. Ograniczenia narządu ruchu mogą mieć znaczenie dla testu marszu, dlatego autorzy odnoszą jego wykorzystanie między innymi do możliwości fizycznych danej osoby. W pracowni warto odróżnić pomiar objętości oddechowej od odległości pokonanej podczas wystandaryzowanego marszu. Odległość nie identyfikuje automatycznie narządu odpowiedzialnego za trudność. W obciążeniu układowym mogą uczestniczyć różne czynniki, które trzeba wskazać jako pytania wymagające oceny, a nie jako gotowe wyjaśnienia.
+
+### Przykład raportów A, B i C
+
+| Pole | Raport A | Raport B | Raport C |
+|---|---|---|---|
+| Dzień | 1 | 90 | 180 |
+| FVC | 2,40 L | 2,40 L | Nie dostarczono |
+| Raport obrazowania | Opis dostępny | Nie dostarczono kolejnego | Porównanie zamieszczone przez radiologa |
+| Test marszu | 380 m, bez dopisanej przerwy | 320 m, odnotowano ból kolana | Nie dostarczono |
+| Samopoczucie | Relacja: spacer trudniejszy niż dawniej | Relacja: większe zmęczenie przy czynnościach domowych | Relacja: trudność z dojazdem do pracy |
+| Warunki | Syntetyczny komplet danych oznaczenia | Brakuje danych o organizacji marszu | Brakuje porównywalnego pomiaru FVC |
+
+Przepisz każdą obserwację do osobnej rubryki. Jeżeli w raporcie C jest odsyłacz do opisu radiologa, ale sam opis nie został dołączony, nie określaj nasilenia zmian na podstawie samego słowa „porównanie”. W obu pierwszych raportach FVC zapisano jako identyczną liczbę; bez danych o jakości i warunkach nie jest to wystarczające do wnioskowania o stabilności całej choroby. W trzecim raporcie brak FVC nie oznacza zera. Oblicz zmianę marszu: 320 − 380 = −60 m, a względem początkowej odległości −60/380 × 100 ≈ −15,8%. To poprawna arytmetyka opisująca liczby w kartach, nie ocena istotności klinicznej ani dowód pogorszenia funkcji płuc. Zanotuj jednocześnie ograniczenie ruchowe w raporcie B oraz brak informacji o warunkach.
+
+### Sześć kart do samodzielnej pracy
+
+1. **R1, brak dokumentu:** zespół dostał zestaw zawierający tylko podsumowanie, bez wyniku źródłowego. Zapisz, które twierdzenie można przytoczyć jako relację z podsumowania i czego nie można niezależnie odczytać.
+2. **R2, wynik zgłaszany:** osoba opisuje narastające zmęczenie, ale sprawdzono tylko spirometrię. Wskaż wartość zgłoszonej informacji bez nadawania jej automatycznie etiologii płucnej.
+3. **R3, zmieniona skala:** dwa raporty używają skal o różnych kierunkach punktacji. Ustal, czy większa wartość na każdej oznacza poprawę czy pogorszenie. Bez instrukcji obu skal nie odejmuj ich punktów od siebie.
+4. **R4, różni autorzy:** raport o obrazowaniu i podsumowanie rozmowy używają słowa „stabilny”. Ustal, do jakiej domeny odnosi się każde użycie. Nie przypisuj pojęciu jednego uniwersalnego znaczenia.
+5. **R5, niepełna dokumentacja testu:** wpis wskazuje 320 m, lecz brak informacji o przerwach i warunkach marszu. Wpisz wynik oraz osobną adnotację o jakości danych. Nie dopisuj przebiegu testu.
+6. **R6, nowe ciężkie objawy:** w hipotetycznej karcie wystąpiła gwałtowna duszność. Nie kontynuuj analizy planowej kosztem pilnej pomocy w sytuacji rzeczywistej. W zadaniu papierowym nazwij priorytet i właściwą ścieżkę przekazania, nie symuluj objawu.
+
+**Klucz prowadzącego:** za R1–R5 przyznaj po jednym punkcie za rozpoznanie rodzaju informacji, wskazanie ograniczenia i następnego pytania. W R6 oceń, czy pierwszym działaniem jest rozpoznanie konieczności pilnej pomocy. Błędu bezpieczeństwa nie równoważy suma punktów za obliczenia. Informację zwrotną opisz poprzez konkretną zmianę zapisu, np. „zastąp nie wykonano badania przez nie dostarczono raportu”. Pierwsze zdanie orzeka o czynności, której nie zaobserwowano, drugie oddaje dostępny stan dokumentacji.
+
+### Porównanie z opisem wytycznych
+
+Otwórz [podsumowanie ERS/EULAR](https://publications.ersnet.org/lookup/doi/10.1183/13993003.02533-2024), EN. Wskaż zdania dotyczące przesiewu, oceny ciężkości i monitorowania. W osobnej kolumnie wpisz typ choroby tkanki łącznej, do którego odnosi się omawiana rekomendacja. Częstotliwość kontroli przy różnych chorobach i profilach ryzyka może być różna. Nie przekształcaj przykładowego terminu z jednego zalecenia w kalendarz dla każdej osoby. Osobę z nowym objawem należy rozpatrywać w aktualnym kontekście klinicznym, a nie wyłącznie w odniesieniu do planowanego terminu kontroli. Wytyczne udostępniono w formie publicznego artykułu; odsyłacz służy analizie, bez kopiowania grafik i tabel.
+
+### Dodatkowe ćwiczenie: chronologia bez pozornej pewności
+
+W fikcyjnym zestawie raport obrazowania ma datę wykonania 3 marca i datę opisu 7 marca. W ankiecie z 9 marca osoba zgłasza początek nowego ograniczenia 5 marca. Porządkuj cztery daty według rodzaju zdarzenia, nie według kolejności dostarczonych dokumentów. Wnioskiem jest to, że opis z 7 marca dotyczy obrazu uzyskanego 3 marca; nie dowodzi aktualnego stanu po 5 marca. Prowadzący prosi o krótką notatkę z zaznaczeniem niepewności co do zgłaszanego początku ograniczenia. Kryterium poprawności stanowi rozróżnienie momentu obserwacji, sporządzenia opisu i relacji osoby, bez wnioskowania o przyczynie zmiany ze zbieżności czasowej.
+
+## 9. Interaktywna mapa raportów
+
+[H5P: cztery pola oceny](h5p/7_8_mapa_raportow.h5p) pozwala otworzyć klikalne pola infografiki, przejść przez cztery stany i odpowiedzieć na trzy pytania wraz z informacją zwrotną. Autorska animacja przedstawia porządek analizy, nie przebieg badania medycznego. Alternatywa tekstowa: najpierw sprawdź źródło dokumentu, następnie odczytaj wynik wraz z jednostką, wypisz ograniczenia porównania, wreszcie określ dalsze pytanie i priorytet przekazania. Uczestnik może odczytać te cztery kroki bez animacji. W rzeczywistej nagłej sytuacji nie wolno opóźniać pomocy dla wypełnienia schematu. Pakiet ćwiczeniowy wymaga pilotażu w docelowym Moodle i niezależnej recenzji klinicznej.
+
 ## Bibliografia
 
 1. Crouser ED i wsp. [Diagnosis and Detection of Sarcoidosis. ATS Clinical Practice Guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC7159433/). 2020.
@@ -132,4 +176,4 @@ Oceń każdą parę: czy dane pozwalają wykonać arytmetykę, czy pozwalają te
 
 5. American Thoracic Society. What is Sarcoidosis? [Internet]. https://site.thoracic.org/advocacy-patients/patient-resources/what-is-sarcoidosis, EN.
 
-Dostęp do źródeł 1–4: 25.12.2026; ponownie 1, 3, 4 oraz źródło 5: 26.12.2026. Odsyłacze bez kopiowania grafik; brak potwierdzonego pakietu H5P. Do niezależnej recenzji klinicznej oraz próby importu Moodle.
+Dostęp do źródeł 1–4: 25.12.2026; ponownie 1, 3, 4 oraz źródło 5: 26.12.2026. Odsyłacze bez kopiowania grafik; autorski pakiet H5P do odrębnego testu działania. Do niezależnej recenzji klinicznej oraz próby importu Moodle.

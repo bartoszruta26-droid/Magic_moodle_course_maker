@@ -422,6 +422,8 @@
 - Nadwrażliwościowe zapalenie płuc
 - Uszkodzenia związane z zanieczyszczeniami powietrza
 ### 7.8. Choroby ziarniniakowe i układowe
+
+[Materiał praktyczny](7_8_choroby_ziarniniakowe_i_ukladowe.md) · [H5P: cztery pola oceny](h5p/7_8_mapa_raportow.h5p)
 - Sarkoidoza
 - Ziarniniakowatość z zapaleniem naczyń
 - Choroby tkanki łącznej z zajęciem płuc
