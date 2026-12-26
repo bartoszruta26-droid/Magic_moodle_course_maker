@@ -102,6 +102,84 @@ W fikcyjnym rejestrze 12 raportów: osiem ma pełną metrykę materiału i metod
 
 [H5P: mapa raportu onkologicznego](h5p/7_9_mapa_raportu.h5p) przedstawia klikalną infografikę, cztery graficzne etapy, autorski GIF oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: źródło materiału, rozpoznanie histologiczne, status zaawansowania, biomarkery i ich zakres. Pakiet nie zawiera obrazów pacjentów i nie służy klasyfikacji klinicznej ani wyborowi terapii. Wymaga recenzji oraz testu działania w Moodle.
 
+
+## 8. Pracownia porównywania raportów w czasie: pomiar, stadium i odpowiedź
+
+Opis zaawansowania choroby i opis zmiany rozmiarów zmian podczas obserwacji odpowiadają na różne pytania. TNM dotyczy rozległości choroby według właściwej klasyfikacji, natomiast RECIST 1.1 opisuje ustandaryzowane zasady oceny odpowiedzi mierzalnych guzów litych, szczególnie w badaniach klinicznych. [RECIST Working Group, EORTC](https://recist.eortc.org/recist-1-1/) [7] zwraca uwagę na zdefiniowany zbiór zmian docelowych, oddzielną ocenę zmian niedocelowych i nowych zmian oraz znaczenie najniższej dotychczasowej sumy wymiarów. Nie wolno przenosić arytmetycznego wyniku na indywidualne rozpoznanie ani decyzję o kontynuacji terapii. W tym warsztacie nie wybieramy zmian docelowych ani nie oceniamy rzeczywistych badań obrazowych. Wszystkie wymiary są wcześniej przyjętymi syntetycznymi danymi.
+
+### Dane z trzech fikcyjnych raportów
+
+| Raport | Zmiana A | Zmiana B | Podana suma |
+|---|---:|---:|---:|
+| R0 – wyjściowy | 40 mm | 30 mm | 70 mm |
+| R1 – późniejszy | 24 mm | 16 mm | 40 mm |
+| R2 – najnowszy | 29 mm | 19 mm | 48 mm |
+
+W zadaniu oba elementy są przedstawione jako wcześniej opisane, te same zmiany docelowe niewęzłowe i mają porównywalną metodę pomiarową. Nie jest to rzeczywista kwalifikacja zmian do RECIST. Student oblicza kolejno:
+
+1. R1 względem R0: (40−70)/70 × 100% ≈ −42,9%; bezwzględna różnica wynosi −30 mm.
+2. R2 względem R0: (48−70)/70 × 100% ≈ −31,4%; bezwzględna różnica wynosi −22 mm.
+3. R2 względem R1, czyli w tym modelu najniższej wcześniej zapisanej sumy: (48−40)/40 × 100% = +20%; bezwzględna różnica wynosi +8 mm.
+
+Trzy obliczenia są równocześnie poprawne, ponieważ odnoszą się do innych punktów odniesienia. Ostatni pomiar pozostaje niższy niż pomiar wyjściowy, a równocześnie wyższy niż najmniejszy wcześniejszy. Właściwa notatka wskazuje oba porównania, nie traktując ich jako sprzecznych. W protokole RECIST 1.1 wzrost ocenia się względem najniższej sumy, z uwzględnieniem kryteriów zmiany względnej i bezwzględnej oraz innych cech raportu. Oceny całościowej nie zastępuje zwykły rachunek. Nie nadajemy w tym zadaniu kategorii odpowiedzi całej choroby i nie interpretujemy konieczności zmiany leczenia.
+
+### Sześć przypadków nieporównywalności
+
+| Karta | Modelowy problem | Pytanie do właściwego zespołu |
+|---|---|---|
+| R3 | W jednym raporcie mierzono inną zmianę pod tym samym skrótem. | Czy identyfikatory i lokalizacja rzeczywiście dotyczą tych samych zmian? |
+| R4 | Wymiar węzła zapisano bez informacji o osi pomiaru. | Jaka oś została zmierzona i w jakim celu? |
+| R5 | Wstępny raport nie zawiera oceny zmian niedocelowych. | Czy dostępny jest pełny, zatwierdzony opis? |
+| R6 | W nowszej notatce opisano podejrzaną nową zmianę, ale brak potwierdzenia jej charakteru. | Czy została oceniona przez właściwy zespół i według jakich zasad? |
+| R7 | Dwie wartości zapisano bez dat. | Który wynik jest punktem wyjściowym, a który następnym? |
+| R8 | Dokument posługuje się iRECIST, a porównywany raport RECIST 1.1. | Czy oba zapisy wykonano w tym samym protokole i jak interpretować ich odrębne kategorie? |
+
+W [iRECIST](https://recist.eortc.org/irecist/) [8] opisano szczególny schemat oceny odpowiedzi w badaniach immunoterapii, odrębny od RECIST 1.1. Różnice dotyczą m.in. sposobu dokumentowania początkowej niepotwierdzonej i późniejszej potwierdzonej progresji. Nie należy mechanicznie podstawiać kategorii jednej klasyfikacji w miejsce drugiej. Podanie nazwy protokołu nie stanowi rekomendacji jego wyboru do indywidualnego przypadku. Również w sytuacji klinicznego pogorszenia nie opóźnia się właściwej pomocy dla odtworzenia klasyfikacji.
+
+### Karta jakości rachunku
+
+Uczestnik zapisuje sumę, punkt odniesienia, różnicę w milimetrach, różnicę względną, okres i założenie o zgodności danych. W osobnym polu wpisuje, jakie informacje pozostają niewiadome. Jeżeli suma z pojedynczego raportu nie zgadza się z wymiarami, zgłasza rozbieżność do sprawdzenia, zamiast cicho poprawiać dokument kliniczny. W realnej dokumentacji o zmianie klasyfikacji, dalszym obrazowaniu lub terapii decyduje uprawniony zespół.
+
+## 9. Pracownia ścieżki diagnostycznej: dodatni przesiew nie jest rozpoznaniem
+
+National Cancer Institute [9] podkreśla, że badania przesiewowe mogą przynosić korzyść określonym grupom, ale mogą też prowadzić do wyników fałszywie dodatnich, dodatkowych badań i nadrozpoznawalności. Edukacja nie zastępuje kwalifikacji do programu przesiewowego. W polskich realiach należy sprawdzać aktualne zasady obowiązujących programów, zamiast przenosić kryteria z amerykańskiego źródła.
+
+| Karta | Fikcyjna informacja | Wniosek do notatki |
+|---|---|---|
+| S1 | Osoba bez objawów otrzymała wynik przesiewu wymagający dalszej oceny. | Zapisać status przesiewu i właściwy kontakt, nie potwierdzać rozpoznania. |
+| S2 | Osoba ma nowe ciężkie objawy i powołuje się na wcześniejszy ujemny przesiew. | Nie zastępować pilnej diagnostyki wynikiem przesiewu. |
+| S3 | Raport obrazowania wykonano z powodu objawów, ale opisano go jako przesiewowy. | Sprawdzić cel badania i źródło dokumentu; nie utożsamiać dwóch ścieżek. |
+| S4 | Wpis z poradni informuje o planowanym badaniu uzupełniającym. | Zapisać jako plan, nie jako już wykonany i potwierdzony etap. |
+
+Uczestnik przygotowuje modelowy komunikat bez obietnic wyniku. Przykład: „W raporcie przesiewowym opisano wynik wymagający dalszego wyjaśnienia. To nie jest jeszcze rozpoznanie. W dokumentacji należy potwierdzić uzgodniony kontakt z zespołem”. W przypadku nowych nagłych objawów zagrażających zdrowiu pierwszeństwo należy do właściwej pomocy.
+
+**Źródła uzupełniające:** [7] EORTC RECIST 1.1; [8] EORTC iRECIST; [9] NCI Lung Cancer Screening. Odsyłacze poniżej, wszystkie sprawdzone 26.12.2026.
+
+
+## 10. Pracownia przekazania sprawy między osobami odpowiedzialnymi
+
+W [NICE NG122](https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging) [1] uwzględniono omawianie opieki osób z roboczym rozpoznaniem raka płuca na spotkaniach zespołu wielodyscyplinarnego. Dla uczestnika kursu oznacza to przede wszystkim konieczność rozpoznania, czy zapis jest wynikiem badania, roboczym podsumowaniem czy uzgodnieniem zespołu. Nie każda notatka w dokumentacji ma ten sam status. Nie można deklarować, że spotkanie się odbyło lub że decyzja jest ostateczna, gdy jedynie zaplanowano naradę.
+
+### Uzgodniony następny krok
+
+Przygotuj fikcyjną kartę przekazania zawierającą datę dokumentu, autora, jego status, elementy oczekujące na wyjaśnienie i rzeczywiście potwierdzony kolejny kontakt. Oceniaj kompletność informacji, nie medyczną trafność decyzji podejmowanej bez pełnych danych. W karcie nie potrzebujemy nazwiska, PESEL ani rzeczywistych dokumentów pacjentów. Każdy student pracuje na tej samej fikcyjnej historii.
+
+| Karta | Dane wejściowe | Modelowy zapis |
+|---|---|---|
+| K1 | W opisie badania widnieje robocze podejrzenie, a spotkanie zespołu dopiero wpisano w terminarz. | Spotkanie planowane; rozpoznanie pozostaje weryfikowane. |
+| K2 | W dokumentacji są dwa raporty patomorfologii dotyczące odrębnych materiałów. | Zachować odrębne identyfikatory i daty; nie rozstrzygać ich relacji bez fachowej oceny. |
+| K3 | W podsumowaniu lista badań została uzupełniona, ale brak wyników części badań. | Oddziel wykonanie, dostępność raportu i fachowy odczyt. |
+| K4 | Zespół potwierdził przyjęcie pytania dotyczącego niejasnego raportu, lecz nie udzielił jeszcze odpowiedzi. | Pytanie przyjęte, odpowiedź oczekiwana; nie oznaczać jako rozstrzygnięte. |
+| K5 | Po sporządzeniu notatki pojawiły się ciężkie duszności. | Pilna profesjonalna pomoc niezależnie od toczących się uzgodnień diagnostycznych. |
+| K6 | Osoba chce porozmawiać o treści raportu, której nie rozumie. | Pomóc zebrać pytania do właściwego specjalisty, nie przypisywać samodzielnie rokowania. |
+
+W K3 i K4 poproś o wskazanie informacji potrzebnej do zmiany statusu. W K3 jest nią odczyt dostępnego dokumentu, ale nie musi być to jeszcze zakończona fachowa interpretacja. W K4 potrzebna jest rzeczywista odpowiedź lub decyzja. Nie używamy statusu „zamknięte” tylko dlatego, że informacja została wysłana. Praktyka pomaga zachować spójność między raportami, a także uniknąć dublowania pracy bez upewnienia się, czy wcześniej uzyskano wynik.
+
+### Zaliczenie części praktycznej
+
+Przed punktowaniem sprawdź, czy data podana na stronie raportu jest datą badania, podpisania, czy udostępnienia. Przy braku potwierdzenia nie przypisuj jej automatycznie do momentu zmiany stanu choroby. Przyznaj po dwa punkty za poprawne źródło dokumentu, poprawne wyliczenia i punkty odniesienia, odróżnienie przesiewu od rozpoznania, zachowanie granic zakresu oraz uwzględnienie pilności. Błędem krytycznym jest proponowanie samodzielnego doboru terapii na podstawie rachunku, przypisywanie rozpoznania na podstawie przesiewu bez weryfikacji albo odraczanie pilnej pomocy dla wypełnienia karty. Po korekcie uczestnik otrzymuje nowy modelowy zestaw danych i wyjaśnia, dlaczego jego wniosek jest ograniczony. Ćwiczenie nie stanowi potwierdzenia umiejętności klinicznej oceny obrazu ani sprawowania opieki onkologicznej.
+
+
 ## Bibliografia
 
 1. NICE. [NG122: Lung cancer – diagnosis and staging](https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging).
@@ -111,5 +189,9 @@ W fikcyjnym rejestrze 12 raportów: osiem ma pełną metrykę materiału i metod
 
 5. IASLC. Staging Cards in Thoracic Oncology, 9th Edition. https://www.iaslc.org/research-education/publications-resources-guidelines/staging-cards-thoracic-oncology-9th-edition, EN.
 6. CAP, AMP, IASLC, PPS, LUNGevity Foundation. PD-L1 and TMB testing of patients with lung cancer for selection of immune checkpoint inhibitor therapies. 2024. https://www.cap.org/cap-guidelines/pd-l1-and-tmb-testing-of-patients-with-lung-cancer-for-immunooncology-therapies/, EN.
+
+7. RECIST Working Group, EORTC. [RECIST 1.1 guidelines for solid tumors](https://recist.eortc.org/recist-1-1/), EN.
+8. RECIST Working Group, EORTC. [iRECIST](https://recist.eortc.org/irecist/), EN.
+9. National Cancer Institute. [Lung Cancer Screening – PDQ](https://www.cancer.gov/types/lung/patient/lung-screening-pdq), EN.
 
 Dostęp 25.12.2026; źródła 1, 5–6 odczytano 26.12.2026. Do niezależnej recenzji klinicznej i próby importu Moodle.
