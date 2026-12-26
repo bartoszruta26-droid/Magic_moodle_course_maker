@@ -1,0 +1,71 @@
+::ENDO_10_12_FORM_JEDNOSTKA_01::Etykietę przypisano kopercie z sześcioma kartami. Ile przydziałów opisuje ta koperta {
+=Jeden#Jednostką przydziału jest koperta.
+~Sześć#Sześć to liczba kart, nie przydziałów.
+~Dwanaście#Brak podstawy do podwojenia liczby.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_02::Czy odrębne wiersze z jednej koperty dowodzą niezależności obserwacji {
+=Nie#Wspólna koperta może oznaczać zależność kontekstową.
+~Tak#Oddzielne zapisy nie dowodzą niezależności.
+~Tak, gdy wiersze mają numery#Numer identyfikuje, ale nie rozstrzyga zależności.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_03::Kopia karty tworzy {
+=Dodatkowy dokument, nie nowy przydział#Kopiowanie nie zmienia jednostki przydziału.
+~Nowy przydział koperty#Etykieta koperty już została nadana.
+~Nową kopertę#Kopia nie jest nową grupą.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_04::Średnia średnich dwóch kopert nadaje równą wagę {
+=Kopertom#Każda koperta wnosi jedną średnią.
+~Wszystkim kartkom bezwarunkowo#Przy nierównych rozmiarach kartki mają nierówne wagi.
+~Wszystkim etykietom we wszystkich możliwych badaniach#To tylko określony sposób opisowego podsumowania.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_05::W kopercie A są 2 kartki, w B sześć. Średnia wszystkich kart nada większą wagę {
+=B#B zawiera większą część wszystkich kart.
+~A#A jest mniej liczebna.
+~Obu kopertom dokładnie taką samą#Równe ważenie kopert to inny opis.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_06::Brak odebranej koperty oznacza w dokumentach {
+=Brak jej obserwacji, nie wartość zero#Historia przydziału i brak obserwacji to odrębne fakty.
+~Trzy wartości zero#Brak nie jest liczbą.
+~Brak wcześniejszego przydziału#O przydziale informuje odrębny zapis.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_07::Dwie koperty po jednej na X i Y. Czy 40 kartek tworzy 40 przydziałów {
+=Nie#Przydzielono tylko dwie koperty.
+~Tak#Liczba kartek jest inną jednostką.
+~Tak przy równych liczebnościach#Równe rozmiary nie zmieniają poziomu przydziału.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_08::G-1 oraz H-1 to w modelu {
+=Dwie karty w różnych kopertach#Numer karty jest lokalny w obrębie koperty.
+~Jedna karta#Pominięto oznaczenie koperty.
+~Dwie kopie tego samego zapisu na pewno#Nie podano relacji kopiowania.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_09::Karta G-1 ma dwa zapisy. Czy liczba kart zwiększa się z jednego do dwóch {
+=Nie#Powtórzenia tej samej karty pozostają odrębnymi zapisami.
+~Tak#To myli poziom zapisów z poziomem kart.
+~Tylko gdy oba zapisy mają ten sam znak#Wartości nie decydują o tożsamości karty.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_10::Czy średnie kart i średnie kopert mogą być różne bez błędu arytmetycznego {
+=Tak#Różne wagi mogą dać różne poprawne opisy.
+~Nie#Nie uwzględnia nierównych rozmiarów kopert.
+~Tylko przy pomyłce identyfikatora#Różne wagi wystarczą.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_11::Przy jednakowej liczbie kartek we wszystkich porównywanych kopertach średnia kopert i kartek {
+=Są takie same przy kompletnych danych#Równa liczebność oznacza równe wagi w obu rachunkach.
+~Zawsze są różne#Nie wynika to z jednakowych wag.
+~Nie da się ich obliczyć#Do obliczenia wystarczą podane wartości.
+}
+
+::ENDO_10_12_FORM_JEDNOSTKA_12::Który wniosek jest poprawny {
+=Wynik jest opisem fikcyjnej tabeli#Nie wychodzisz poza zdefiniowaną umowę papierową.
+~Różnica średnich dowodzi wpływu hormonalnego#W danych nie ma żadnych obserwacji biologicznych.
+~Liczba wierszy dowodzi istotności statystycznej#Liczba wierszy sama nie przesądza o analizie.
+}
