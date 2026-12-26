@@ -1688,7 +1688,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.8. Znaczenie relacji ojca i matki
 - Plik: `28_08_znaczenie_relacji_ojca_i_matki.md`
-- Status: materiał praktyczny w rozbudowie (1122 słów treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny, cel objętości osiągnięty (2513 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](28_08_znaczenie_relacji_ojca_i_matki.md)
 - [Bank pytań GIFT](question-bank/28_08.gift)
 

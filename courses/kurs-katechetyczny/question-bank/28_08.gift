@@ -33,3 +33,39 @@
 ~Tak, każda dostępna strona jest CC0.#To nieprawda.
 ~Tak, jeśli dodano polski tytuł.#Tytuł nie zmienia praw.
 }
+
+::KAT_28_08_07::Które działanie odpowiada szacunkowi wobec dziecka przy korekcie błędnego oskarżenia? {
+=Przyznać błąd i sprostować go wobec osób, które słyszały oskarżenie.#Odpowiedzialność dorosłego jest praktycznym wzorem.
+~Uzależnić sprostowanie od natychmiastowego przebaczenia.#Przebaczenie nie może być wymuszane.
+~Milczeć, żeby zachować autorytet.#Milczenie nie naprawia krzywdy.
+}
+
+::KAT_28_08_08::Cztery z pięciu odbiorów nastąpiły według planu podstawowego, piąty według bezpiecznego zastępstwa. Jaki jest udział zapewnionych odbiorów? {
+=100 procent, czyli pięć z pięciu.#Wskaźnik obejmuje oba uzgodnione warianty, nie ocenia więzi.
+~80 procent.#To udział zgodny wyłącznie z planem podstawowym.
+~20 procent.#To udział odbiorów według zastępstwa.
+}
+
+::KAT_28_08_09::Czy analogia ojcostwa Boga wymaga wspominania doświadczeń z własnym ojcem? {
+=Nie, można objaśnić sens teologiczny bez prywatnych wspomnień.#Zachowuje się treść i granice osoby.
+~Tak, każda katecheza musi zacząć się od prywatnego zwierzenia.#Nie ma takiego wymogu.
+~Tak, nawet gdy wspomnienie powoduje cierpienie.#Należy chronić osobę, nie wywierać przymusu.
+}
+
+::KAT_28_08_10::Co poprawić w komunikacie po rozlaniu wody? {
+=Opisać fakt i zaproponować wykonalną czynność porządkową.#Korekta dotyczy zdarzenia, nie wartości dziecka.
+~Nazwać dziecko bezwartościowym.#To upokorzenie, nie wychowanie.
+~Zagrozić utratą miłości.#Więź nie jest nagrodą za posłuszeństwo.
+}
+
+::KAT_28_08_11::Który zapis może znaleźć się w zwykłej ewaluacji kursu? {
+=Anonimowa uwaga dotycząca nieczytelnej instrukcji.#Nie zawiera danych dziecka ani historii rodziny.
+~Dane dziecka ujawniającego zagrożenie.#Wymagają odpowiedniej ochrony i właściwego trybu.
+~Pełna dokumentacja konfliktu rodzinnego.#Nie jest potrzebna do oceny kursu.
+}
+
+::KAT_28_08_12::Kursant nie może odczytać obrazu. Co zachowuje cel lekcji? {
+=Opis tekstowy i równoważne pytanie o treść i interpretację.#Zmienia się dostęp, nie cel dydaktyczny.
+~Obniżenie oceny za brak rozpoznania obrazu.#To ocena przeszkody zamiast rozumienia.
+~Podanie gotowych odpowiedzi na wszystkie pytania.#To zmienia warunki samodzielności.
+}
