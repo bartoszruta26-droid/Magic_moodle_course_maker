@@ -1,0 +1,71 @@
+::ENDO_FORM_09_10_01_struktury::PQR i PQQR znajdują się w jednym pudełku. Ile jest struktur i kopii Q? {
+=Dwie struktury, trzy Q#Q występuje dwa razy na drugiej i raz na pierwszej.
+~Trzy struktury, trzy Q#Liczba Q nie jest liczbą tasiemek.
+~Dwie struktury, dwa Q#Dodatkowe Q należy policzyć.
+}
+
+::ENDO_FORM_09_10_02_fragment::Czym różnią się PQR / PQR i PQQR / PQR? {
+=Liczbą Q przy tej samej liczbie struktur#Powielenie fragmentu w modelu nie dodaje całej tasiemki.
+~Liczbą struktur#W obydwu są po dwie.
+~Wyłącznie nazwą pudełka#Treść drugiego ma dodatkowe Q.
+}
+
+::ENDO_FORM_09_10_03_kolejnosc::PQR / PQR i PQR / RQP. Co pozostaje takie samo? {
+=Liczebności segmentów i struktur#Kolejność znaków jest jednak odmienna.
+~Kolejność obu tasiemek#Druga ma odwrócone znaki.
+~Liczba Q ulega zmianie#Q występuje dwa razy w obu.
+}
+
+::ENDO_FORM_09_10_04_wersja::Dwie tasiemki mają po P₀. Ile kopii i różnych wersji P? {
+=Dwie kopie, jedna wersja#Powtórzenia tej samej wersji zwiększają liczbę kopii.
+~Jedna kopia, jedna wersja#Liczymy oba wystąpienia.
+~Dwie kopie, dwie wersje#Oba symbole P₀ są identyczną wersją.
+}
+
+::ENDO_FORM_09_10_05_faza::P₀Q₀ / P₁Q₁ i P₀Q₁ / P₁Q₀. Co jest różne? {
+=Powiązanie wersji na jednej tasiemce#Marginesy są identyczne.
+~Liczba wszystkich P#W obu są dwa.
+~Liczba Q₀#W obu jest jeden.
+}
+
+::ENDO_FORM_09_10_06_margines::Co można wywnioskować z posortowanej listy P₀, P₁, Q₀, Q₁ bez grupowania? {
+=Marginesy, ale nie jednoznaczną fazę#Utracono przynależność do tasiemek.
+~Jedyną możliwą fazę#Istnieją co najmniej dwa układy.
+~Liczbę pudełek w całym archiwum#Podano tylko listę znaków.
+}
+
+::ENDO_FORM_09_10_07_srednia::Trzy pudełka mają Q odpowiednio 1, 2 i 3. Jaka średnia? {
+=Dwa#Suma sześciu przez trzy.
+~Trzy#To maksimum, nie średnia.
+~Sześć#To suma.
+}
+
+::ENDO_FORM_09_10_08_rozklad::Dwa zestawy mają wartości Q 1,3 oraz 2,2. Co jest prawdziwe? {
+=Ta sama średnia, różny rozkład#Oba dają sumę cztery przy dwóch pudełkach.
+~Ten sam rozkład#Pierwszy nie ma pudełka z dwoma Q.
+~Różna średnia#W obu wynosi dwa.
+}
+
+::ENDO_FORM_09_10_09_udzial::Jedno pudełko ma 1 Q, drugie 3 Q. Jaki udział wszystkich Q pochodzi z drugiego? {
+=Trzy czwarte#Trzy spośród czterech Q.
+~Jedna druga#To udział pudełek, a nie Q.
+~Wszystkie#Pierwsze zawiera także Q.
+}
+
+::ENDO_FORM_09_10_10_zakres::Dwa pola Q nieznane, w modelu każde może być od 0 do 4. Jaki zakres ich sumy? {
+=Od zera do ośmiu#Oba pola mogą przyjmować skrajności.
+~Wyłącznie zero#Brak informacji nie oznacza zera.
+~Od jednego do czterech#Nie uwzględnia dwóch pól.
+}
+
+::ENDO_FORM_09_10_11_nieznane::Zapis P–?–R. Co oznacza znak zapytania? {
+=Nieustaloną treść według przyjętej konwencji#Nie przesądza braku odcinka.
+~Zawsze usunięcie segmentu#Nieznane nie jest ubytkiem.
+~Rzeczywistą diagnozę#To wyłącznie symbol papierowy.
+}
+
+::ENDO_FORM_09_10_12_wniosek::Średnia Q równa dwa dla sześciu pudełek. Co wynika bez dodatkowych danych? {
+=Suma Q wynosi dwanaście#Średnia razy liczba pudełek, nie rozkład.
+~Każde pudełko ma dwa Q#Średnia nie oznacza identycznych elementów.
+~Zawsze sześć tasiemek#Nie podano liczby tasiemek na pudełko.
+}
