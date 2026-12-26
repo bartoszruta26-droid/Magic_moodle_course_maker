@@ -263,6 +263,23 @@ GCS ocenia trzy składowe: reakcję otwierania oczu (E), odpowiedź słowną (V)
 
 Jeżeli elementu nie można ocenić, należy oznaczyć go jako niemożliwy do zbadania i podać przyczynę, np. intubację, obrzęk powiek lub barierę językową. Nie należy przypisywać wartości 1 elementowi, którego ocena jest niewykonalna, ani obliczać pozornie wiarygodnej sumy, jeżeli składowa jest nieocenialna.
 
+#### 7.3.1. Pracownia odczytu GCS: identyczna suma nie oznacza identycznego stanu
+
+Oficjalne materiały Glasgow Coma Scale [16] zalecają zachowanie poszczególnych odpowiedzi i składowych, a przy elementach niemożliwych do oceny oznaczenie NT (*not testable*) z wyjaśnieniem. Suma liczb jest skrótem informacji i może ukryć istotną zmianę jednej składowej. NICE NG232 [17] dotycząca urazu głowy również uwzględnia zmiany poszczególnych składowych, a nie tylko całkowity wynik. Wytyczna dotyczy określonej sytuacji klinicznej i obserwacji prowadzonej przez kompetentne osoby. Nie przenosimy jej automatycznie na wszystkie rozpoznania ani nie wyznaczamy na jej podstawie szkolnej częstotliwości badania.
+
+W pracowni otrzymujesz gotowe, fikcyjne zapisy. Nie wykonujesz bodźców uciskowych ani prób na drugiej osobie. Oblicz sumę tylko wtedy, gdy wszystkie trzy składowe są ocenialne, i zaznacz zmianę ich wartości.
+
+| Karta | Dwa fikcyjne wpisy | Odczyt |
+|---|---|---|
+| GS1 | E3 V4 M6 → E4 V4 M5 | 13 → 13; wzrost E i spadek M. Suma maskuje zmianę odpowiedzi ruchowej. |
+| GS2 | E4 V4 M6 → E4 V3 M6 | 14 → 13; różnica dotyczy V. Nie określaj przyczyny z liczby. |
+| GS3 | E4 VNT M6 → E4 V4 M6 | Pierwsza suma nieokreślona, druga 14; nie zapisuj różnicy jako wzrostu o trzy punkty. |
+| GS4 | E3 V4 M6 → E3 V4 M6, w drugim wpisie nowa asymetria kończyn | 13 → 13; nowe ogniskowe objawy nadal wymagają właściwej reakcji. |
+| GS5 | E4 V5 M6 → tylko liczba 14 | Pierwszy zapis ma sumę 15. Drugi nie pozwala ustalić, która składowa uległa zmianie. |
+| GS6 | E2 VNT M4 z adnotacją o intubacji | Nie wyliczaj sumy ani nie wstawiaj V1. Zachowaj składowe ocenione i przyczynę NT. |
+
+W GS1 zgłoś samą zmianę odpowiedzi ruchowej oraz czas, nie czekając na spadek sumy. W GS4 uwzględnij nową obserwację niezależnie od punktacji. Przy pogorszeniu stanu w rzeczywistych warunkach priorytetem jest pilna ocena i odpowiednia pomoc, bez odkładania w celu dokończenia skali. [Oficjalna karta objaśnień GCS](https://www.glasgowcomascale.org/gcs-aid/) jest odsyłaczem EN do materiału edukacyjnego; nie kopiujemy grafiki ani formularza. Zadanie pozostaje analizą zapisów, nie potwierdzeniem uprawnień do stosowania GCS ani protokołem obserwacji po urazie.
+
 ### 7.4. Ocena źrenic i reakcji
 
 W zależności od sytuacji ocenia się wielkość, symetrię i reakcję źrenic na światło. Nowa anizokoria, zwłaszcza z pogorszeniem świadomości, silnym bólem głowy lub objawami ogniskowymi, wymaga pilnej oceny. Trzeba uwzględnić wcześniejsze różnice źrenic, urazy oka, leki i zabiegi okulistyczne.
@@ -1127,6 +1144,9 @@ Uczestnik powinien ocenić, czy potrafi:
 14. World Health Organization. *International Classification of Functioning, Disability and Health (ICF)*. https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
 
 15. World Health Organization. *WHO Disability Assessment Schedule 2.0 (WHODAS 2.0)*. https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule
+
+16. Glasgow Coma Scale. [Recording the GCS](https://www.glasgowcomascale.org/recording-gcs/), [FAQ](https://www.glasgowcomascale.org/faq/) i [GCS Aid](https://www.glasgowcomascale.org/gcs-aid/). EN, odczyt 26.12.2026.
+17. National Institute for Health and Care Excellence. [Head injury: assessment and early management, NG232](https://www.nice.org.uk/guidance/ng232/chapter/Recommendations). 2023 z aktualizacjami, §1.9; EN, odczyt 26.12.2026. Kontekst szpitalnej obserwacji urazu głowy.
 
 ### Uwagi do korzystania ze źródeł
 
