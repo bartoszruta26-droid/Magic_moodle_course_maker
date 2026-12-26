@@ -135,6 +135,32 @@ Udział ważony wynosi 136/200 = 68%. Nieważona średnia udziałów wynosi (80%
 
 Zespoły mają przygotować jednozdaniowy podpis pod tabelą z oznaczeniem „model dydaktyczny”, jednostką, mianownikiem i ograniczeniem interpretacji. Ćwiczenie jest zaliczone po poprawnym rozróżnieniu HLY i HALE, obliczeniu obu średnich i wskazaniu wątpliwości metodologicznej. Nie prowadzi do rekomendacji terapii ani „protokołu długowieczności”.
 
+## 11. Pracownia H — marker zastępczy i wynik ważny dla człowieka
+
+[National Institute on Aging: Research in Context — Can we slow aging?](https://www.nia.nih.gov/news/research-context-can-we-slow-aging) [6] przedstawia badania nad metodami opisu procesów starzenia, w tym biomarkerami i różnymi modelami wieku biologicznego. W [kierunkach badań NIA 2026–2030](https://www.nia.nih.gov/sites/default/files/2026-12/NIA_Strategic_Directions_2026-2030_final_508.pdf#page=11) [13] podkreślono potrzebę dalszych badań podłużnych oraz walidacji markerów. Dokument opisuje priorytety badawcze, a nie zalecenie stosowania eksperymentalnych interwencji. [Cochrane Handbook, rozdział 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) [14] zwraca uwagę na pośredniość dowodów, jeżeli dostępny jest wynik zastępczy zamiast wyniku ważnego dla osoby.
+
+W ćwiczeniu nie wykonujemy analizy biologicznego wieku, nie zlecamy badań i nie przedstawiamy zaleceń dietetycznych czy suplementacyjnych. Uczestnik otrzymuje fikcyjny opis dwóch badań. Pierwsze obserwuje związek określonego zachowania z wynikiem umownego markera. Drugie porównuje przydzielone losowo strategie, mierząc marker i zgłoszony wynik funkcjonalny. Informacja o losowaniu jest ważna dla wnioskowania przyczynowego, ale nie wystarcza do uznania każdego wyniku za dowód skuteczności klinicznej. Wskaźnik biologiczny oraz funkcjonowanie są odrębnymi wielkościami. Nie zakładamy, że zmiana pierwszego oznacza automatycznie zmianę drugiego w przewidywanym kierunku.
+
+| Karta | Modelowy opis | Właściwe pytanie |
+|---|---|---|
+| DL13 | Związek obserwacyjny zmiany markera z zachowaniem nazwano dowodem przyczynowym. | Jak oceniono inne czynniki i sposób doboru porównania? |
+| DL14 | Marker zmienił się, lecz nie mierzono codziennego funkcjonowania. | Czy istnieje dowód odnoszący się do ważnego rezultatu? |
+| DL15 | Poprawa markera w komórkach modelowych ma uzasadniać stosowanie preparatu u wszystkich ludzi. | Czy dowody dotyczą odpowiedniej populacji i bezpieczeństwa? |
+| DL16 | Zgodne wyniki markera z różnych metod potraktowano jako tożsame oszacowania. | Sprawdzić metryki, wersje i walidację, nie uśredniać bez podstaw. |
+| DL17 | Nie podano skutków niepożądanych, lecz reklamuje się bezpieczeństwo. | Wskazać lukę w raportowaniu, nie zapewniać o braku szkód. |
+| DL18 | Z krótkotrwałej obserwacji wyprowadzono liczbę lat życia. | Nie przeliczać biomarkera na indywidualną prognozę. |
+
+## 12. Pracownia I — dwa różne wyniki w tym samym czasie
+
+W całkowicie modelowym zestawieniu po 30 osób w każdej grupie odnotowano umowną korzystną zmianę markera u 18 osób z grupy A i 12 z B. Dla odrębnego rezultatu funkcjonalnego liczby wynoszą odpowiednio 9 i 10. Uczestnicy nie są rzeczywistą próbą kliniczną, a wyniki nie opisują żadnej interwencji zdrowotnej.
+
+| Rodzaj modelowego wyniku | A | B | Różnica odsetków A minus B |
+|---|---:|---:|---:|
+| Marker | 18/30 = 60% | 12/30 = 40% | +20 pkt proc. |
+| Funkcja | 9/30 = 30% | 10/30 ≈ 33,33% | −3,33 pkt proc. |
+
+Nie znamy niepewności oszacowań ani zależności między wynikami u tych samych fikcyjnych osób. Nie można stwierdzić, że różnica pierwszego wyniku powoduje różnicę drugiego. Nie obliczamy odsetka osób, które osiągnęły obie zmiany, z samych sum brzegowych. Nie przypisujemy też różnicy ujemnej rzeczywistej szkodliwości metody. Zadaniem jest zachowanie właściwego wyniku i mianownika. W drugiej rundzie student przygotowuje neutralną odpowiedź dla osoby pytającej o „odmładzanie”: wskazuje, co rzeczywiście zmierzono, czego nie ustalono i czemu nie jest to podstawa zapewnienia o przedłużaniu życia.
+
 ## Bibliografia
 
 1. WHO. Healthy ageing and functional ability. https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability
@@ -151,5 +177,8 @@ Zespoły mają przygotować jednozdaniowy podpis pod tabelą z oznaczeniem „mo
 
 11. Eurostat. [Healthy life years by sex (hlth_hlye): metadane](https://ec.europa.eu/eurostat/cache/metadata/en/hlth_hlye_esms.htm), EN.
 12. Eurostat. [Glossary: Sullivan method](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3ASullivan_method), EN.
+
+13. NIA. [Strategic Directions for Research 2026–2030](https://www.nia.nih.gov/sites/default/files/2026-12/NIA_Strategic_Directions_2026-2030_final_508.pdf#page=11), EN, grudzień 2026.
+14. Cochrane. [Handbook, chapter 14: certainty of the evidence](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), EN.
 
 Nowe źródła sprawdzono 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Pierwotne sprawdzenie: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej oraz próbnego importu Moodle.
