@@ -1,0 +1,71 @@
+::PULM_06_02_01_A1::W A1 T wynosi 15 a E wynosi 7. Ile wynosi T minus E? {
+=8 żetonów#Tak, odejmujemy poziom E od całkowitej pojemności.
+~12 żetonów#To T minus R, inna wielkość.
+~7 żetonów#To sam poziom E.
+}
+
+::PULM_06_02_02_A2::W A2 T wynosi 15 a E wynosi 10. Co zmieniło się względem A1? {
+=Przestrzeń T minus E zmalała#T jest stałe a E wzrosło.
+~Całkowita pojemność wzrosła#T wynosi 15 w obu.
+~R wzrosło#R wynosi 3 w obu.
+}
+
+::PULM_06_02_03_A3::Co wynika z braku V w A3? {
+=Nie można ustalić T minus E minus V#Nieznanego V nie zastępujemy zerem.
+~V wynosi zero#Brak danych nie jest zerem.
+~Nie można ustalić T minus E#T i E podano.
+}
+
+::PULM_06_02_04_A4::Dlaczego nie dodaje się R osobno do E? {
+=R jest w modelu częścią obszaru do E#Dodanie zliczałoby R podwójnie.
+~R zawsze jest zerowe#W kartach R podano jako 3.
+~R to nazwa T minus E#To odrębne pojęcia.
+}
+
+::PULM_06_02_05_B1::B1 ma T 16 i E 8, B2 ma T 18 i E 10. Jaki jest wynik? {
+=T minus E pozostaje równe 8#Obie składowe zmieniły się o tyle samo.
+~T minus E spada o 2#Pominięto zmianę T.
+~T minus E rośnie o 2#Pominięto zmianę E.
+}
+
+::PULM_06_02_06_B2::B2 i B3 mają taką samą T minus E. Co różni je w modelu? {
+=T minus R#R jest różne przy identycznym T.
+~T minus E#W obu wynosi 8.
+~T#W obu wynosi 18.
+}
+
+::PULM_06_02_07_B3::B4 ma R i E, ale brak T. Których różnic nie można ustalić? {
+=Zarówno T minus R jak i T minus E#Obie wymagają T.
+~Tylko T minus R#T jest potrzebne także do T minus E.
+~Żadnej#Nie można odtworzyć T z R i E.
+}
+
+::PULM_06_02_08_B4::Korekta mówi że B2 dotyczy innego modelu. Co zachowujemy? {
+=Rachunek B2 ale nie wniosek o zmianie jednego modelu#Tożsamość obiektu wpływa na porównanie chronologiczne.
+~Wniosek o zmianie modelu M#Korekta wyklucza założenie ciągłości.
+~Usuwamy liczby wejściowe B2#Same liczby nie uległy zmianie.
+}
+
+::PULM_06_02_09_C1::C1 i C2 mają profesjonalny opis przepływu. Co wolno z tego wywnioskować? {
+=Opisy istnieją lecz nie znamy ich treści liczbowej#Dostępność nie potwierdza identyczności wyników.
+~Przepływ w obu przypadkach identyczny#Brak danych do porównania.
+~Funkcjonowanie ma tę samą przyczynę#Opis przepływu nie rozstrzyga etiologii.
+}
+
+::PULM_06_02_10_C2::C3 zawiera odmowę rozmowy o funkcji. Jak ją zapisać? {
+=Nie omawiano tego obszaru na życzenie osoby#Odmowa nie oznacza braku objawów.
+~Brak ograniczeń funkcji#Nie ma takiej relacji.
+~Nie wykryto POChP#Odmowa nie jest oceną kliniczną.
+}
+
+::PULM_06_02_11_C3::C4 zawiera wcześniejszy opis przepływu i nową relację o Y. Co zachować? {
+=Odrębne czasy i źródła#Stary raport nie jest aktualną oceną funkcji.
+~Obie informacje dotyczą jednej chwili#Czasy są różne.
+~Nowa relacja potwierdza zmianę przepływu#Nie przedstawiono aktualnego wyniku.
+}
+
+::PULM_06_02_12_D1::Karta opisuje nagłą ciężką duszność i zmianę świadomości. Priorytet? {
+=Natychmiastowa profesjonalna pomoc#Arkusz nie może opóźniać pomocy.
+~Dokończyć obliczenia#To niebezpieczna zwłoka.
+~Ustalić typ POChP#Rozpoznanie nie warunkuje pomocy.
+}
