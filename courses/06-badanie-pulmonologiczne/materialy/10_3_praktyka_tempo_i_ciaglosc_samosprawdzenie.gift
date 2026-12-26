@@ -1,0 +1,71 @@
+::PULM_FORM_10_03_01_SUMA::P i Q różnią się kolejnością tych samych odcinków. Jaka jest ich wspólna suma? {
+=Dwanaście#Kolejność nie zmienia sumy
+~Osiem#To całkowita długość
+~Sześć#To dodatnia długość
+}
+
+::PULM_FORM_10_03_02_SRED::Średnia całkowita P wynosi ile? {
+=1,5#Dwanaście przez osiem
+~Dwa#To średnia dodatnia
+~Trzy#To najwyższe tempo
+}
+
+::PULM_FORM_10_03_03_CIAG::Najdłuższy dodatni fragment Q ma ile kroków? {
+=Sześć#Zmiany dodatniego tempa nie przerywają go
+~Dwa#To długość jednego odcinka
+~Osiem#Dwa ostatnie są zerowe
+}
+
+::PULM_FORM_10_03_04_CEL::Kiedy Q po raz pierwszy osiąga co najmniej siedem żetonów? {
+=Krok trzy#Po dwóch jest sześć, po trzech osiem
+~Krok dwa#Jest tylko sześć
+~Krok osiem#To koniec zapisu
+}
+
+::PULM_FORM_10_03_05_WAGA::Dlaczego R i S mają różne średnie ważone? {
+=Długości przypisano różnym tempom#Wagi zmieniły się
+~Etykiety są różne#Są identyczne
+~Liczba odcinków inna#Obie mają trzy
+}
+
+::PULM_FORM_10_03_06_R::Jaka jest suma R? {
+=Szesnaście#Pięć plus sześć plus pięć
+~Trzy#To średnia etykiet
+~Osiem#To długość zapisu
+}
+
+::PULM_FORM_10_03_07_BRAK::Czy brak B można zastąpić zerem jako obserwacją? {
+=Nie#Tempo jest nieznane
+~Tak#Brak oznacza zero
+~Tak jeśli nie ma koloru#Kolor nie jest dowodem
+}
+
+::PULM_FORM_10_03_08_MIN::Najmniejsza całkowita suma w C wynosi ile? {
+=Siedem#Znane odcinki już dają siedem
+~Zero#Znane są dodatnie
+~Szesnaście#To górna granica
+}
+
+::PULM_FORM_10_03_09_MAX::Największa suma w C wynosi ile według reguły gry? {
+=Szesnaście#Siedem plus trzy razy trzy
+~Siedem#To dolna granica
+~Dwadzieścia cztery#Nie wszystkie kroki mogą mieć trzy
+}
+
+::PULM_FORM_10_03_10_U::Średnia U jest większa niż T. Jaki jest wniosek? {
+=Inny zakres tej samej taśmy#U obejmuje fragment
+~Powstała nowa taśma#To pochodna T
+~Tempo całej T wzrosło#Nie zmieniono źródła
+}
+
+::PULM_FORM_10_03_11_KOPIA::V zawiera lokalne kroki od 1 do 4, pochodzące z U. Ile nowych kroków źródła? {
+=Zero#Zmieniła się numeracja kopii
+~Cztery#To te same cztery miejsca
+~Dziesięć#To pełna długość T
+}
+
+::PULM_FORM_10_03_12_CELW::W ma dziesięć kroków z tempem dwa. Moment celu dwanaście? {
+=Krok sześć#Sześć razy dwa
+~Krok dwa#To tempo
+~Krok dziesięć#To koniec zapisu
+}
