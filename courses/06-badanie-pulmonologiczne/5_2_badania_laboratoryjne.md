@@ -138,6 +138,27 @@ Modelowe liczby pozbawione znaczenia klinicznego: rekord A z umownego aparatu X 
 
 Uczestnik sporządza kartę przekazania: nazwa analitu, metoda i jednostka, moment pobrania, czas wystąpienia objawów jeśli znany, relacja o obecnym stanie, ograniczenie, osoba odpowiedzialna za dalszą ocenę. W drugiej rundzie partner sprawdza, czy odróżniono brak danych od wyniku prawidłowego i czy obliczenia nie są przedstawione jako rozpoznanie. W realnej sytuacji alarmowej w Polsce 112/999 i właściwe postępowanie według instrukcji dyspozytora. Nie odwlekamy pomocy w celu uzyskania pełnej dokumentacji. Dotychczasowy H5P czasu pobrań pozostaje pomocą w utrwaleniu chronologii; nie jest kalkulatorem troponiny ani narzędziem podejmowania decyzji klinicznych.
 
+## 5.2.11. Pracownia H — krytyczne oznaczenie, jakość próbki i potwierdzenie przekazania
+
+[WHO LQSI: powiadamianie o wynikach wymagających natychmiastowej uwagi](https://extranet.who.int/lqsi/node/144) [9] oraz [lista kontrolna zarządzania informacją](https://extranet.who.int/lqsi/checklist/14) [10] rozróżniają walidację, autoryzację raportu, terminowe przekazanie i udokumentowanie odbioru. W pulmonologii komunikacja o wyniku może być szczególnie istotna dla ciągłości oceny chorego z dusznością. Nie ustalamy własnych progów wartości krytycznych: różnią się zależnie od analitu, populacji, laboratorium i przyjętej procedury. Nie wykonujemy żadnych oznaczeń ani nie kontaktujemy się z rzeczywistymi podmiotami medycznymi.
+
+Na stanowisku student otrzymuje sześć fikcyjnych kart z osobnymi polami: status raportu, uwaga o jakości próbki, czas przekazania, potwierdzenie odbioru i ograniczenia. Nie zastępuje wartości krytycznej wynikiem z wcześniejszego raportu i nie usuwa uwagi o jakości próbki. Celem jest odróżnienie procesu dokumentacyjnego od rozstrzygnięcia klinicznego. W realnym przypadku aktualne objawy zagrożenia wymagają właściwej pomocy niezależnie od stanu formularza; nie czekamy na potwierdzenie wszystkich pól.
+
+| Karta | Modelowy zapis | Właściwe rozróżnienie |
+|---|---|---|
+| BL13 | Raport autoryzowany, oznaczenie krytyczne, brak potwierdzenia odbioru. | Wydanie raportu to nie potwierdzenie przekazania; właściwa procedura powiadomienia i dokumentacja. |
+| BL14 | Raport zawiera flagę jakości i oznaczenie krytyczne. | Zachować obie informacje; nie unieważniać zagrożenia na podstawie flagi. |
+| BL15 | Dwie wersje tego samego raportu, druga zawiera korektę. | Rozróżnić wersję aktualną i poprzednią; nie traktować ich jako dwóch pobrań. |
+| BL16 | Zapis „wysłano” bez wskazania potwierdzenia. | Nie wpisywać „odebrano”; odnotować brak dowodu. |
+| BL17 | Brak jednoznacznego powiązania raportu z rekordem modelowym. | Nie przypisywać samodzielnie wyniku; zgłosić niezgodność uprawnionej osobie. |
+| BL18 | Nagła ciężka duszność podczas oczekiwania na autoryzację. | W realnym zdarzeniu natychmiast właściwa pomoc, niezależnie od statusu raportu. |
+
+## 5.2.12. Pracownia I — kontrola kompletności obiegu raportów
+
+W fikcyjnym modelu spośród 10 raportów wymagających przekazania 8 ma zapis próby kontaktu, a 6 z tych 8 zawiera potwierdzenie odbioru. Oblicz 8/10 = 80%, 6/10 = 60% oraz 6/8 = 75%. Wskaźniki odnoszą się do dokumentacji, nie do skuteczności leczenia ani bezpieczeństwa poszczególnych osób. Brak potwierdzenia nie dowodzi, że informacja nie dotarła, ale też nie pozwala uznać jej odbioru za zweryfikowany.
+
+Zespół tworzy trzyzdaniową notatkę o niezgodności: co odnotowano, czego nie ustalono i kto zgodnie z przyjętą procedurą powinien wyjaśnić sytuację. Ocena obejmuje właściwy mianownik, oddzielenie faktu od przypuszczenia, respektowanie kompetencji i ochronę prywatności. Nie wprowadzamy prawdziwych danych medycznych. Kryterium bezpieczeństwa pozostaje nadrzędne: w realnym zagrożeniu w Polsce 112/999, bez czekania na wynik czy potwierdzenie odbioru. Zachowany H5P czasu badań wspiera odrębną pracownię chronologii. Nie wykorzystujemy go jako systemu powiadamiania o rzeczywistych wynikach.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD: 2027 report. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -151,4 +172,7 @@ Uczestnik sporządza kartę przekazania: nazwa analitu, metoda i jednostka, mome
 7. ESC. [Fifth Universal Definition of Myocardial Infarction, educational slides](https://dam-assets.escardio.org/download/b2e827b89baa11f1879e62eac143aa37#page=30), s. 30, EN, 2026.
 8. ACC. [JACC State-of-the-Art Review Supports hs-cTn Classification in Clinical Practice](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/10/27/15/01/JACC-State-of-the-Art-Review-Supports-hs-cTn-Classification), 28.10.2026, EN; odsyłacz do omówienia przeglądu.
 
-Nowe odsyłacze odczytano 26.12.2026. Pierwotny dostęp do źródeł 23.12.2026. Materiał przed publikacją wymaga niezależnej recenzji pulmonologicznej, laboratoryjnej i kardiologicznej oraz próby importu Moodle. Przykłady liczbowe są autorskie i nie stanowią algorytmu leczenia.
+9. WHO. [Laboratory Quality Stepwise Implementation: Immediate notification](https://extranet.who.int/lqsi/node/144), EN.
+10. WHO. [Checklist Information Management](https://extranet.who.int/lqsi/checklist/14), EN.
+
+Odsyłacze [9–10] sprawdzono 27.12.2026. Nowe odsyłacze odczytano 26.12.2026. Pierwotny dostęp do źródeł 23.12.2026. Materiał przed publikacją wymaga niezależnej recenzji pulmonologicznej, laboratoryjnej i kardiologicznej oraz próby importu Moodle. Przykłady liczbowe są autorskie i nie stanowią algorytmu leczenia.
