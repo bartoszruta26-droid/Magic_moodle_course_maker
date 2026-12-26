@@ -177,3 +177,70 @@ Za każdą kartę można zdobyć trzy punkty: za prawidłowe rozpoznanie problem
 - WHO, [Management and Safe Use of Medical Devices](https://www.who.int/teams/health-product-policy-and-standards/assistive-and-medical-technology/medical-devices/management-use); otwarty materiał anglojęzyczny dotyczący bezpieczeństwa i zarządzania wyrobami w systemach zdrowia.
 
 Źródła zweryfikowano 25 grudnia 2026 r. na poziomie dostępnych opisów stron, bez sprawdzania każdej klatki wideo. Daty aktualizacji, gdy nie ustalono ich jednoznacznie, pozostawiono nieoznaczone. Nie skopiowano materiałów chronionych. W kolejnych zajęciach warto uzupełnić kwerendę o aktualne materiały chińskie, słowackie, rosyjskojęzyczne i innych regionów; nie zastępowano brakujących zweryfikowanych źródeł przypadkowymi reklamami. Recenzja kliniczna i sprawdzenie renderowania w środowisku testowym Moodle pozostają konieczne przed wykorzystaniem lekcji.
+
+
+## 10. 🎓 Pracownia interaktywna: rozróżnienie przeznaczenia i źródła informacji
+
+**Cel:** sporządzić poprawną notatkę o zakresie dowodu, gdy różne urządzenia wykorzystują pokrewne zjawisko fizyczne. Nie oceniamy parametrów fizykoterapii, nie wydajemy decyzji klinicznych. Poniższe nazwy i karty są fikcyjne. W rzeczywistej sytuacji kwalifikacja należy do kompetentnego zespołu.
+
+### 10.1. Rozwiązany przykład – technologia nie definiuje wyniku
+
+| Karta | Opis metadanych | Deklarowany cel dokumentu | Stan informacji |
+|---|---|---|---|
+| A1 | Materiał edukacyjny o obrazowaniu | Informacja o pozyskiwaniu obrazu | Autor i data potwierdzone |
+| A2 | Streszczenie publikacji o metodzie terapeutycznej | Ocena wyniku funkcjonalnego | Komparator niepodany |
+| A3 | Reklama urządzenia | Ogólna obietnica korzyści | Nie podano badania |
+| A4 | Wersja robocza materiału szkoleniowego | Wprowadzenie do klasyfikacji technologii | Brak recenzji |
+
+Redaktor zamierza połączyć A1–A3 pod nagłówkiem „badania potwierdzają skuteczność sonoterapii”. Zidentyfikujmy trzy błędy: A1 dotyczy obrazowania, nie oceny efektu terapeutycznego; A2 jest streszczeniem, które nie podaje komparatora; A3 jest reklamą. Nie wiadomo, czy dokumenty odnoszą się do tej samej technologii, populacji albo deklarowanego rezultatu. A4 nie pozwala zastąpić braków, ponieważ jest materiałem roboczym. 
+
+Poprawiona notatka brzmi: „W zestawie występują odrębne materiały opisujące obrazowanie, badanie nad rezultatem funkcjonalnym i deklarację reklamową. Brak danych do wspólnej oceny skuteczności. Wymagana odrębna recenzja źródeł”. Zwróć uwagę, że ograniczenie sformułowania nie oznacza zaprzeczenia wszystkim potencjalnym zastosowaniom. Oznacza jedynie, że przedstawiona dokumentacja nie uzasadnia tak szerokiej tezy.
+
+### 10.2. H5P – kompletny scenariusz do przygotowania w edytorze (specyfikacja, nie gotowy pakiet)
+
+**Typ:** Branching Scenario, [oficjalny opis H5P](https://h5p.org/branching-scenario). Kurs w sprawdzonym drzewie nie ma zweryfikowanej biblioteki ani wzorcowego pakietu H5P. Nie potwierdzono manifestu i zgodności zależności z instalacją Moodle. Poniżej podano całą treść scenariusza, którą można odtworzyć w zweryfikowanym edytorze; jest także pełnowartościowym ćwiczeniem papierowym. Nie ma tu pliku .h5p ani działającej aktywności.
+
+**Start N0.** „Zespół przygotowuje stronę edukacyjną o technologiach fizykalnych. Otrzymałeś karty A1–A4. Twoim zadaniem jest kontrola zakresu informacji. Nie wybierasz metody dla pacjenta i nie uruchamiasz urządzenia. Przejdź do N1”.
+
+| Węzeł i pytanie | Wariant odpowiedzi | Informacja zwrotna pokazywana po wyborze | Następny węzeł |
+|---|---|---|---|
+| N1: „Czy A1 dowodzi efektu terapeutycznego?” | Tak, pokrewne zjawisko fizyczne | Zjawisko fizyczne nie ustala celu ani wyniku badania. | N1 ponownie |
+| N1 | Nie, opisuje pozyskiwanie obrazu | Prawidłowo. Zachowano różnicę celu dokumentu. | N2 |
+| N2: „Czego brakuje w A2?” | Informacji o komparatorze | Prawidłowo. Bez niej zakres interpretacji jest ograniczony. | N3 |
+| N2 | Wystarczającej obietnicy reklamowej | Reklama nie uzupełnia informacji metodologicznej. | N2 ponownie |
+| N3: „Co można powiedzieć o A3 i A4?” | Oba są niezależnymi badaniami | Nie. Reklama i projekt szkoleniowy mają inne funkcje. | N3 ponownie |
+| N3 | Mają odrębne funkcje, nie potwierdzają skuteczności | Prawidłowo. | N4 |
+| N4: „Którą notatkę przekazujesz?” | Wszystkie technologie o tej nazwie mają wspólny dowód | Nie ustalono tożsamości technologii ani wyników. | N4 ponownie |
+| N4 | Brak podstaw do wspólnej deklaracji; potrzebna ocena źródeł | Prawidłowo. Zakończenie. | E |
+| E | „Zakończyłeś audyt. Wyjaśnij różnicę między zakresem dokumentu a oceną produktu.” | Zakończenie tekstowe, bez oceny klinicznej. | Koniec |
+
+```mermaid
+flowchart TD
+ N0[Start: cztery karty] --> N1[Zakres A1]
+ N1 -->|Poprawnie| N2[Brak w A2]
+ N1 -->|Korekta| N1
+ N2 -->|Poprawnie| N3[Funkcje A3 i A4]
+ N2 -->|Korekta| N2
+ N3 -->|Poprawnie| N4[Wniosek redakcyjny]
+ N3 -->|Korekta| N3
+ N4 -->|Poprawnie| E[Zakończenie]
+ N4 -->|Korekta| N4
+```
+
+**Rycina 2.** Autorski schemat dydaktyczny przepływu odpowiedzi; nie przedstawia procedury medycznej. Alternatywa: każdy węzeł zawiera dwa wybory; poprawny prowadzi dalej, niewłaściwy wyświetla objaśnienie i wraca do pytania. Po czterech poprawnych wyborach następuje zakończenie.
+
+Plan walidacji przed publikacją: sprawdzić w edytorze typ i wersję biblioteki Branching Scenario oraz zgodność zależności z docelowym Moodle; przejść wszystkie osiem odpowiedzi, powroty i zakończenie; zapewnić tekstowy odpowiednik kart, nawigację klawiaturą, widoczne etykiety, brak oparcia informacji tylko na kolorze. Sprawdzić eksport wraz z manifestem i zależnościami oraz ponowny import wyłącznie w środowisku testowym po uzyskaniu zgody. Ustawienie punktów w aktywności pozostawiamy autorowi po recenzji; w wersji papierowej cztery odpowiedzi po jednym punkcie oraz dwa punkty za uzasadnienie w E. Nie zmieniono ocen Moodle.
+
+### 10.3. Zadanie rozszerzone i klucz
+
+Otrzymujesz kartę B1: oficjalny film placówki o diagnostycznym obrazowaniu; kartę B2: opis świadczenia fototerapii w placówce; kartę B3: ogłoszenie o wyrobie domowym. Napisz trzy oddzielne zdania, każde dotyczące wyłącznie funkcji jednego materiału. Klucz: B1 objaśnia kontekst obrazowania, B2 informuje o świadczeniu w określonym ośrodku, B3 przedstawia deklarację nadawcy. Nie wyprowadzamy wspólnej oceny efektu. Po jednym punkcie za każde trafne zdanie i trzy za zachowanie granic zastosowania.
+
+### 10.4. 🌍 Multimedia – trzy dodatkowe materiały z publicznych źródeł
+
+Poniższe odsyłacze służą wyłącznie porównaniu celu komunikatu, nie są instrukcjami praktycznymi. Zweryfikowano publiczne opisy i adresy 26.12.2026, bez odtwarzania i bez potwierdzania licencji na kopiowanie.
+
+- Bristol NHS Foundation Trust (Wielka Brytania, EN), [What is TLO1 Phototherapy?](https://www.youtube.com/watch?v=ihnfkkCZJGw), 2018; informacja dla pacjentów o kontekście korzyści i ryzyka. Rozpoznaj cel materiału i odrębność od reklamy.
+- Torbay and South Devon NHS Foundation Trust (Wielka Brytania, EN), [General Ultrasound](https://www.torbayandsouthdevon.nhs.uk/services/radiology/support-videos/general-ultrasound/), data publikacji nieustalona; strona z filmem przygotowanym dla pacjentów. Określ różnicę między obrazowaniem a terapią.
+- Children's Health Queensland (Australia, EN), [Having an ultrasound](https://www.childrens.health.qld.gov.au/resources/health-services/medical-imaging/having-an-ultrasound), data publikacji nieustalona; materiał wideo dla dzieci i opiekunów o kontekście badania, z dostępnym tekstem. Pytanie: jaki jest odbiorca i funkcja dokumentu?
+
+Wraz z wymienionym wcześniej filmem Bristol materiały stanowią cztery odsyłacze multimedialne. W tym przebiegu nie potwierdzono odpowiednich filmów z Polski, Czech, Słowacji, Rosji, Chin i Japonii; pozostają do kolejnej kwerendy. Korzystamy z oryginalnego diagramu i odsyłaczy, nie kopiujemy grafiki, audio ani filmów. Uczestnik może wykonać zadanie bez multimediów, korzystając z opisów kart.
