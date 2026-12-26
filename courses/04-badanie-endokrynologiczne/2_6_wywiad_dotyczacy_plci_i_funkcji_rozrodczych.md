@@ -1340,6 +1340,23 @@ flowchart TD
 11. Dokumentacja ma być neutralna, rzeczowa i proporcjonalna do celu klinicznego.
 12. Wywiad nie zastępuje badania fizykalnego, diagnostyki ani konsultacji specjalistycznej.
 
+### 33.1. Dodatkowa pracownia — cel pytania, prywatność i nieustalone dane
+
+[Rzecznik Praw Pacjenta: prawo do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi) [26] omawia m.in. odpowiednią organizację rozmowy i możliwość wsparcia przez osobę bliską. [RODO, art. 5 i 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL) [22] wskazuje na minimalizację danych i szczególną ochronę danych o zdrowiu oraz życiu seksualnym. Nie oznacza to, że wypełnienie formularza jest zawsze podstawą do przetwarzania wszystkich informacji. W dokumentacji rzeczywistej należy respektować obowiązujące przepisy i uprawnienia. W pracowni nie zbieramy danych intymnych uczestników; wszystkie karty są fikcyjne.
+
+| Karta | Modelowy problem | Właściwa notatka |
+|---|---|---|
+| PRW1 | Brak odpowiedzi na pytanie o funkcję rozrodczą | „Nie ustalono”; nie zapisywać jako zaprzeczenia. |
+| PRW2 | Osoba odmawia omawiania tematu w obecności nieuprawnionych osób | Respektować prywatność i właściwy zakres informacji. |
+| PRW3 | Formularz przypisuje cechy anatomiczne na podstawie wyglądu | Nie wyprowadzać takiego wniosku z wyglądu; ustalić wyłącznie klinicznie uzasadnione dane. |
+| PRW4 | Celem wywiadu jest ocena objawu, a pytanie nie ma związku z tym celem | Nie żądać informacji z ciekawości. |
+| PRW5 | Fikcyjna karta zawiera życzenie obecności osoby bliskiej | Rozróżnić preferencję, warunki prywatności i odpowiednio stosowane przepisy. |
+| PRW6 | Nowy poważny objaw i brak dalszych informacji | Zapewnić właściwą pilną ocenę; nie uzależniać pomocy od kompletności wywiadu. |
+
+Student przygotowuje neutralną informację o celu pytania, warunkach prywatności i granicach roli. Nie wykonuje badania, nie przypisuje rozpoznania ani nie rozstrzyga sytuacji prawnej konkretnego pacjenta.
+
+[Interaktywny H5P do pilotażu](h5p/02_06_cztery_pola_wywiadu_rozrodczego.h5p): cztery hotspoty, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela PRW1–PRW6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Recenzja kliniczna i prawna otwarte.
+
 ## 34. Bibliografia i źródła
 
 Poniższe źródła stanowią podstawę aktualizacji treści. Zalecenia należy stosować z uwzględnieniem populacji, daty publikacji, lokalnych procedur i aktualnych zmian. Dostęp do stron sprawdzono 25 listopada 2026 r.
@@ -1395,6 +1412,8 @@ Poniższe źródła stanowią podstawę aktualizacji treści. Zalecenia należy 
 25. International Society for the Study of Women's Sexual Health. **Clinical practice resources and consensus statements on women's sexual health.** Dostęp: https://www.isswsh.org/
 
 ---
+
+26. Rzecznik Praw Pacjenta. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL; dostęp 26.12.2026. Ponownie odczytano [22], art. 5 i 9, odsyłacze bez reprodukcji.
 
 ## 35. Nota o aktualizacji i wykorzystaniu materiału
 
