@@ -1183,6 +1183,23 @@ Oceniane elementy:
 
 ---
 
+### Stacja 5. Cztery źródła wiedzy o rozwoju — lista obserwacyjna nie jest rozpoznaniem
+
+[CDC: Key Points about Developmental Milestone Checklists](https://www.cdc.gov/act-early/milestones/key-points.html) (przegląd 15.12.2026) wyraźnie oddziela listy pomocne w rozmowie o rozwoju od zwalidowanych narzędzi przesiewowych i diagnostycznych. Podany przez CDC sposób doboru kamieni milowych nie ustanawia uniwersalnej normy rozwoju ani uprawnienia do kończenia świadczeń. [NICE NG127: zalecenia dla dzieci poniżej 16 lat](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-children-aged-under-16) wskazuje potrzebę kierowania dzieci z regresem ruchowym do właściwego specjalistycznego zespołu. W tej stacji czytamy wyłącznie fikcyjne rekordy, nie badamy dzieci i nie wypełniamy prawdziwych kwestionariuszy.
+
+| Karta | Dane modelowe | Właściwe rozróżnienie |
+|---|---|---|
+| PR1 | Opiekun podaje, że umiejętność występuje w domu, nie zaobserwowano jej podczas krótkiej wizyty | Odrębnie zapisać źródła, nie uznać samego braku obserwacji za regres. |
+| PR2 | W liście CDC nie zaznaczono jednego działania | Rozpoznać podstawę rozmowy i dalszej oceny, nie diagnozę. |
+| PR3 | Lista nie zawiera pytania o zgłoszoną przez rodzinę trudność | Uwzględnić obawę niezależnie od listy. |
+| PR4 | W raporcie przesiewowym wynik budzi obawę, brak oceny diagnostycznej | Rozpoznać potrzebę właściwej dalszej oceny, nie przypisywać rozpoznania. |
+| PR5 | W modelu wcześniej utrwalona umiejętność ruchowa przestała występować | Przekazać informację o możliwym regresie do właściwej pilnej oceny, bez czekania na następny test. |
+| PR6 | Nagła ciężka zmiana stanu neurologicznego, brak karty rozwoju | W rzeczywistej sytuacji natychmiastowa odpowiednia pomoc jest ważniejsza od dokumentacji. |
+
+Uczestnik oznacza, czy informacja pochodzi z bieżącej obserwacji, relacji o wcześniejszej funkcji, narzędzia przesiewowego czy oceny specjalistycznej. Nie zapisuje danych dziecka. W przypadku zgłoszenia utraty umiejętności zachowuje opis osi czasu i nie nakłania do wymuszenia ruchu w celu potwierdzenia.
+
+[H5P — cztery źródła wiedzy o rozwoju](h5p/10_02_cztery_zrodla_wiedzy_o_rozwoju.h5p): klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Recenzja kliniczna otwarta.
+
 ## 20. Algorytm postępowania w przypadku obawy o rozwój dziecka
 
 ~~~mermaid
@@ -1470,6 +1487,8 @@ Rzetelne badanie pediatryczne łączy wiedzę neuroanatomiczną, obserwację roz
 
 20. World Health Organization. **International Classification of Functioning, Disability and Health – Children and Youth Version (ICF-CY).** WHO; 2007.  
     https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
+
+21. CDC. **Key Points about CDC's Developmental Milestone Checklists.** Przegląd merytoryczny 15.12.2026. https://www.cdc.gov/act-early/milestones/key-points.html
 
 ### Materiały wideo i demonstracje edukacyjne
 
