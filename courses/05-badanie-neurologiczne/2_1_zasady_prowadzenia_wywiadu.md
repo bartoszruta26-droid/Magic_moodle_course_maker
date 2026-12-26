@@ -1041,6 +1041,27 @@ Jeśli wywiad jest kontynuowany przez inną osobę, należy przekazać:
 
 Wprowadzanie danych do systemu nie powinno powodować utraty kontaktu z pacjentem. Jeśli to możliwe, należy wyjaśnić, dlaczego sporządza się notatki, okresowo odwracać uwagę od ekranu i sprawdzać, czy pacjent może swobodnie kontynuować wypowiedź. Nie należy kopiować niezweryfikowanych danych z poprzednich wpisów.
 
+
+### 20.5. Informacja przed wizytą przekazana kanałem asynchronicznym
+
+W warsztacie papierowym zdarzenie, sporządzenie wiadomości, jej dostarczenie i odczyt przez właściwego pracownika to cztery różne fakty. Wpis o godzinie wysłania nie określa automatycznie początku objawów ani aktualnego stanu pacjenta. Odczyt wiadomości nie potwierdza jeszcze, że przekazano ją osobie odpowiedzialnej i uzyskano odpowiednią reakcję. Nie wykorzystujemy rzeczywistych portali pacjentów, kont ani wiadomości.
+
+NICE NG127, zalecenie 1.13.1 [15], wskazuje konieczność niezwłocznej oceny przy nagłych zaburzeniach mowy lub języka u dorosłych w odpowiednim trybie podejrzenia udaru. Polski portal [pacjent.gov.pl: Udar? Reaguj szybko](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko) [16] kieruje w takiej sytuacji do pilnej pomocy (112 lub 999). Nie należy oczekiwać na zwykłą odpowiedź z portalu, wypełniać dodatkowych ankiet ani próbować samodzielnie wykluczyć udaru na podstawie wiadomości. W stacji nie ustalamy rozpoznania ani nie symulujemy udaru.
+
+| Karta | Fikcyjna informacja | Wzorcowy zakres zapisu |
+|---|---|---|
+| A1 | Wiadomość wysłana 9:15 opisuje zdarzenie bez podanej godziny. | 9:15 to czas wysłania; początek nieznany. |
+| A2 | Przy wiadomości widnieje 9:18 jako czas dostarczenia. | Nie jest to dowód odczytu ani oceny klinicznej. |
+| A3 | Pracownik otworzył wiadomość, nie potwierdzono przekazania. | Oddziel odczyt od przekazu i odpowiedzi. |
+| A4 | W opisie nagłe zaburzenia mowy obecne teraz. | Pilna profesjonalna pomoc; nie czekać na obsługę wiadomości. |
+| A5 | Wiadomość została przesłana przez członka rodziny w imieniu osoby. | Wskaż nadawcę jako źródło; nie przypisuj wypowiedzi pacjentowi automatycznie. |
+| A6 | Uzupełnienie koryguje godzinę wcześniej podaną jako przybliżona. | Oznacz datę korekty, jej źródło i nadal nieustalone elementy. |
+
+Ćwiczenie: zrekonstruuj kolejność czterech znaczników czasu, przygotuj jednozdaniowy przekaz oraz podaj, czego nie można wywnioskować. Oceniający sprawdza poprawność statusu i rozpoznanie pilności. Nie należy zapisywać jako wykonanej konsultacji jedynie dlatego, że wiadomość jest oznaczona jako przeczytana.
+
+**[H5P: cztery pola wywiadu i pilność](h5p/02_01_wywiad_cztery_pola.h5p)**: pakiet content-only do pilotażu, cztery hotspoty, cztery graficzne stany z ręcznym przewijaniem oraz trzy decyzje z informacją zwrotną. Alternatywa tekstowa: czas zdarzenia, treść relacji, status odbioru i pilność to odrębne pola. Nie wyprowadzaj jednego z drugiego. Archiwum wymaga zgodnych bibliotek H5P i testu w docelowym Moodle; nie potwierdzono działania przejść, klawiatury ani importu.
+
+
 ## 21. Praktyczny formularz pomocniczy – karta źródeł informacji
 
 Poniższy wzór można dostosować do formularza placówki. Nie zastępuje on obowiązującej dokumentacji medycznej.
@@ -1205,6 +1226,9 @@ Maksymalnie 12 punktów. Próg zaliczenia powinien być określony przez organiz
 12. Rzecznik Praw Pacjenta. *Prawo pacjenta do informacji – fundament świadomego leczenia*. 6.11.2025. https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia
 13. Rzecznik Praw Pacjenta. *Prawo do dokumentacji medycznej*. https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej
 14. Pacjent.gov.pl. *Prawo do informacji*. https://pacjent.gov.pl/aktualnosc/prawo-do-informacji
+
+15. NICE. [Suspected neurological conditions: recognition and referral NG127](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), zal. 1.13.1; EN, dostęp 26.12.2026.
+16. Pacjent.gov.pl. Udar? Reaguj szybko. https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko, PL, dostęp 26.12.2026.
 
 ### 26.5. Uwagi do korzystania ze źródeł
 
