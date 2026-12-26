@@ -129,11 +129,43 @@ Rozwiąż trzy zadania bez patrzenia na wcześniejsze odpowiedzi:
 2. Początkowy zarzut w artykule scholastycznym przeczy temu, co autor stwierdza w odpowiedzi. Czy wystarczy to do uznania jego stanowiska za sprzeczne? Nie, najpierw trzeba rozróżnić role obu wypowiedzi.
 3. Dwa źródła zawierają różne sformułowania podobnej tezy. Czy jest to dowód sprzeczności? Nie, należy ustalić znaczenie, kontekst i odnoszące się do nich przesłanki.
 
-Każde zadanie ma dwa kryteria: poprawne rozpoznanie problemu i rzetelne uzasadnienie w jednym lub dwóch zdaniach. Proponowany próg to pięć na sześć punktów. Jeżeli nie rozróżniłeś zarzutu od stanowiska autora, wróć do kroku 7 nawet przy dobrym wyniku sumarycznym. Następnie przejdź do [strony drugiej](02-rozwinięcie.md). To tekstowy mechanizm autokontroli, a nie działający test Moodle czy H5P.
+Każde zadanie ma dwa kryteria: poprawne rozpoznanie problemu i rzetelne uzasadnienie w jednym lub dwóch zdaniach. Proponowany próg to pięć na sześć punktów. Jeżeli nie rozróżniłeś zarzutu od stanowiska autora, wróć do kroku 7 nawet przy dobrym wyniku sumarycznym. Następnie wykonaj krok 9. To tekstowy mechanizm autokontroli, a nie działający test Moodle czy H5P.
+
+## Krok 9. Pracownia pojęć: czy to samo słowo znaczy to samo w obu przesłankach?
+
+Argument może być pozornie przejrzysty, a mimo to wykorzystywać słowo w dwóch różnych znaczeniach. W takim przypadku powtórzenie wyrazu nie zapewnia logicznego związku między zdaniami. Zanim ocenisz wniosek, podkreśl wyrażenie wspólne obu przesłankom i zapisz jego definicję w każdym zastosowaniu. Jeżeli definicje się różnią, zmień oznaczenia, np. P₁ i P₂. Nie wystarczy powiedzieć, że autor rozumuje błędnie: wskaż, w którym miejscu znaczenie się zmieniło oraz jak można poprawić wypowiedź.
+
+W kontekście Tomaszowym przydatne jest zestawienie tej praktyki z dyskusją o nazwach wypowiadanych o Bogu i stworzeniach w *Summa Theologiae*, I, q. 13, a. 5 [3]. Tomasz rozważa tam m.in. różnicę między jednoznacznością, wieloznacznością i analogią. Nie zakłada, że wyraz użyty wobec Boga i stworzenia zawsze funkcjonuje dokładnie tak samo jak nazwa dwóch rzeczy należących do jednego rodzaju. Nie wynika z tego również, że teologiczna wypowiedź nie ma żadnego zrozumiałego znaczenia. Zadanie nie polega na udowodnieniu całej teorii analogii, lecz na kontroli znaczenia konkretnych wypowiedzi.
+
+| Karta | Dwie wypowiedzi | Wzorcowy komentarz |
+|---|---|---|
+| J1 | Świadectwo szkolne potwierdza zakończenie nauki. Świadek opisuje zdarzenie. | Dokument edukacyjny i relacja osoby mają inne warunki wiarygodności; nie zastępują się automatycznie. |
+| J2 | Prawo w sensie przepisu określa obowiązki ludzi. Prawo przyrody opisuje prawidłowości. | Różnica funkcji pojęcia: norma i opis. Nie wyprowadza się wprost obowiązku moralnego z samej prawidłowości. |
+| J3 | Można mieć wiarę w sensie zaufania informatorowi. Chrześcijaństwo mówi o wierze w Boga. | W obu sytuacjach można badać rolę zaufania, ale nie utożsamiać wszystkich podstaw i treści tych aktów. |
+| J4 | W zwykłej rozmowie ktoś nazywa dobrym narzędzie, które dobrze spełnia funkcję. W teologii pojawia się twierdzenie o dobroci Boga. | Wskazać zmieniony kontekst. To nie jest automatycznie ten sam rodzaj orzekania dobra. |
+| J5 | „Dowód” w matematyce uzasadnia twierdzenie dedukcyjnie. „Dowód” w dyskusji historycznej to źródło wspierające rekonstrukcję. | Nie oceniać obu metod wyłącznie tym samym kryterium bez wyjaśnienia zakresu działania. |
+| J6 | Autor twierdzi, że teza jest pewna, a rozmówca mówi, że sam czuje pewność. | Własne przekonanie o pewności nie musi przesądzać o stopniu uzasadnienia tezy. |
+
+### 9.1. Popraw zasady argumentu bez zmiany tematu
+
+Dla J2 przygotuj dwa zdania: „Reguła prawna ustanawia normę w określonym systemie” oraz „Opis prawidłowości przyrodniczej wymaga odpowiedniej podstawy empirycznej”. Sprawdź, czy wniosek o obowiązku zawiera rację normatywną, a nie tylko odwołanie do zwyczaju lub procesu w naturze. Dla J4 wybierz jedno sformułowanie z tekstu Tomasza i ustal jego funkcję w odpowiedzi artykułu piątego. Zamiast objaśniać dobroć Boga przez dosłowne przeniesienie właściwości narzędzia, wskaż, że takie przeniesienie wymaga osobnego uzasadnienia.
+
+W J5 uczestnicy mają dodatkowe zadanie: dokonują korekty fikcyjnego tekstu popularnonaukowego, który nazywa jedno badanie „dowodem absolutnym”. Zachowują sens opisu wyniku, usuwając nieuzasadnione twierdzenie o jego nieomylności. Wersja poprawiona powinna określać badaną zależność oraz ograniczenia źródła, nie zastępować jednej przesady inną. Jeżeli brak danych pozwalających ustalić warunki badania, zapisuje się ten brak.
+
+### 9.2. Dwie autonomiczne metody i wspólne pytanie
+
+W *Fides et ratio* 75–76 [4] Jan Paweł II omawia uprawnioną samodzielność dociekań filozoficznych i różne związki filozofii z wiarą chrześcijańską. W ćwiczeniu nie utożsamiamy autonomii metody z twierdzeniem, że wszelka rozmowa o objawieniu jest niemożliwa. Uczestnik wybiera filozoficzne pytanie o odpowiedzialność, a następnie proponuje dwa odrębne uzasadnienia: jedno na podstawie przyjętej racji moralnej, drugie w odniesieniu do określonej tradycji teologicznej. W obu przypadkach opisuje reguły argumentacji i nie narzuca akceptacji przesłanek.
+
+**Klucz:** dwa argumenty mogą prowadzić do podobnej decyzji praktycznej, ale niekoniecznie opierają się na identycznych przesłankach. Jeżeli rozmówca odrzuca rację teologiczną, należy ocenić drugi argument samodzielnie. Podobieństwo wniosku nie potwierdza prawdziwości wszystkich przesłanek obu rozumowań. Również odrębność metod nie jest jeszcze dowodem sprzeczności.
+
+Na zakończenie wymień się kartą z inną osobą. Przyznaj po jednym punkcie za rozpoznanie terminu, jego definicji, zmiany znaczenia, wskazanie potrzebnej racji i uczciwą korektę. Słuchacz nie ocenia przekonań autora, lecz możliwość odtworzenia jego rozumowania. Próg czterech punktów ma charakter ćwiczeniowy. Współczesny rozmówca może formułować własne zastrzeżenia do teorii scholastycznej; przed krytyką powinien jednak poprawnie odtworzyć przedmiot sporu. Następnie przejdź do [strony drugiej](02-rozwinięcie.md).
 
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
 2. Jan Paweł II. Fides et ratio, nr 43–44. 14 września 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
+
+3. Tomasz z Akwinu. Summa Theologiae I, q. 13, a. 5. [Corpus Thomisticum, tekst łaciński](https://www.corpusthomisticum.org/sth1003.html), oznaczenia artykułu piątego.
+4. Jan Paweł II. Fides et ratio, nr 75–76. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Odczyt 26.12.2026.
 
 Zadania i diagram autorskie. Źródła sprawdzone 24–26.12.2026. Niezależna recenzja filozoficzno-teologiczna, sprawdzenie renderu i konfiguracja Moodle Lesson pozostają otwarte.
