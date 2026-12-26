@@ -405,6 +405,166 @@ Wynik cytologii FNA może być raportowany w systemie Bethesda:
 
 Kategoria Bethesda nie jest samodzielnym rozpoznaniem histopatologicznym. Ryzyko złośliwości zależy od aktualnej wersji systemu, lokalnej populacji, jakości materiału i kontekstu klinicznego. Dalsze postępowanie może obejmować powtórną biopsję, badania molekularne, obserwację lub leczenie operacyjne — decyzję podejmuje zespół kliniczny.
 
+#### 9.5.1. Pracownia Bethesda: numer kategorii, edycja systemu, tożsamość guzka i zakres raportu
+
+🔎 **Cel edukacyjny:** zrozumienie, dlaczego prawidłowe różnicowanie zmian tarczycy wymaga zachowania tożsamości opisywanej zmiany, rodzaju materiału, nazwy systemu raportowania oraz granic wiarygodności informacji, a nie odczytania samej cyfry rzymskiej. Rozwijamy krótki wątek klasyfikacji Bethesda. Wszystkie karty, etykiety, mapy i zdarzenia są fikcyjne. W praktyce uczestnik pracuje wyłącznie na papierowych modelach dokumentów; nie używamy rozmazów, zdjęć pacjentów, rzeczywistych materiałów biologicznych, urządzeń paramedycznych ani rzeczywistych wyników. Nie wykonujemy i nie opisujemy techniki pobierania materiału, nie przypisujemy kategorii na podstawie obrazu komórek, nie podajemy klinicznych progów, wartości ryzyka ani wskazań do leczenia. Decyzje kliniczne pozostają w zakresie kompetencji specjalistycznego zespołu.
+
+##### 1. Teoria: klasyfikacja jest językiem określonej dziedziny
+
+System Bethesda dla cytopatologii tarczycy porządkuje informacje pochodzące z oceny materiału cytologicznego. Nie jest jednak systemem klasyfikacji obrazowania, opisem histologicznym całej zmiany ani samodzielną oceną zaawansowania klinicznego. Poszczególne rodzaje informacji mają odmienny zakres, nawet jeśli w praktyce dotyczą tego samego guzka. Wynik obrazowania opisuje cechy zaobserwowane przy użyciu danej metody. Wynik cytologiczny opisuje materiał oceniony w ramach cytopatologii. Rozpoznanie histopatologiczne odnosi się do materiału tkankowego w zakresie objętym profesjonalnym opisem. W odpowiednich sytuacjach obraz architektury tkanki oraz szczegółowa ocena relacji zmiany z otoczeniem umożliwiają rozpatrzenie pytań, których sam opis materiału komórkowego nie rozstrzyga. Nie oznacza to, że jedna dziedzina jest z definicji lepsza od drugiej; mają one różne cele, warunki i ograniczenia.
+
+Trzecie wydanie Bethesda z 2023 roku uporządkowało terminologię sześciu kategorii: dla każdej przewidziano jedną podstawową nazwę zamiast alternatywnych nazw, a język dostosowano do aktualizowanej klasyfikacji nowotworów tarczycy WHO [9.5.1a]. W porównaniu z wcześniejszymi wydaniami zmodyfikowano również sposób przedstawiania danych dotyczących ryzyka w badanych populacjach, a w opracowaniu ujęto temat badań dodatkowych oraz korelacji z kontekstem klinicznym i obrazowym. W tej lekcji nie odtwarzamy tabel ryzyka i nie uczymy decyzji związanych z kategorią. Dla uczestnika podstawowe znaczenie ma samo istnienie wersji systemu: gdy dwa raporty pochodzą z różnych okresów, nie wolno bez sprawdzenia nazwy, zakresu i edycji założyć, że posługują się dokładnie tym samym słownikiem.
+
+Kategoria niediagnostyczna odnosi się do niedostatecznego zakresu informacji w ocenionym materiale; nie można jej zrównywać z kategorią łagodną. Nie oznacza też pustego pola w rejestrze. Puste pole mówi, że w sprawdzonym miejscu brak wiadomości. Formalny opis niediagnostyczności świadczy natomiast, że istnieje profesjonalny komunikat dotyczący jakości lub możliwości interpretacji konkretnego materiału. To dwa odmienne rodzaje ograniczeń. Analogiczne rozróżnienie dotyczy różnicy między raportem wstępnym i ostatecznym: słowo „wstępny” nie jest kategorią Bethesda, a jedynie informacją o statusie dokumentu.
+
+Istotny przykład granicy cytologii i histopatologii wiąże się z pojęciem NIFTP (nieinwazyjny nowotwór pęcherzykowy tarczycy z cechami jąder typowymi dla raka brodawkowatego). Współczesna terminologia patologii rozróżnia tę jednostkę od pewnych innych nowotworów pęcherzykowych na podstawie cech tkankowych, których nie można ostatecznie rozstrzygnąć wyłącznie w cytologii. Odpowiednie rozpoznanie wymaga profesjonalnej oceny histologicznej [9.5.1b]. Z tego względu nie należy przypisywać tej nazwy wyłącznie na podstawie numeru kategorii, nazwy guzka w opisie obrazowym ani wyników innych metod. W tym warsztacie nie próbujemy rozpoznawać NIFTP ani innych nowotworów. Uczymy się tylko określać, jaka wiadomość rzeczywiście znajduje się w jakim dokumencie.
+
+| Pole | Co identyfikuje? | Czego samo nie rozstrzyga? |
+|---|---|---|
+| Identyfikator zmiany | jednostkę opisu obrazowego lub inną zdefiniowaną zmianę | która próbka i który raport rzeczywiście jej dotyczą |
+| Identyfikator materiału | ocenianą porcję materiału | czy wszystkie zmiany tej osoby zostały ocenione |
+| Numer i nazwa kategorii | komunikat w danym systemie | zakres innych metod i stan całego narządu |
+| Edycja systemu | słownik użyty przez autora | czy jest taki sam jak w innych okresach lub krajach |
+| Rodzaj raportu | cytologia, obrazowanie, histopatologia, streszczenie | czy dwa dokumenty opisują ten sam obiekt |
+| Status raportu | projekt, zatwierdzony opis, korekta, kopia | czy jest kolejnym niezależnym materiałem |
+
+Europejskie wytyczne ETA zwracają uwagę na standaryzację raportowania zmian tarczycy i znaczenie uwarunkowań lokalnych [9.5.1c]. W dydaktyce szczególnie ważna jest jawność zastosowanego systemu, ponieważ numery kategorii w różnych klasyfikacjach nie są uniwersalnymi kodami. Publikacja poświęcona japońskim rozwiązaniom raportowania omawia odrębne systemy, ich aktualizacje i lokalne uwarunkowania [9.5.1d]. Nie należy tworzyć domyślnej tablicy konwersji cyfr bez sprawdzenia konkretnego systemu i jego wersji.
+
+##### 2. Rozwiązany przykład: dwie zmiany, trzy opisy i jedna korekta
+
+Fikcyjna kartoteka Z0 zawiera dwa abstrakcyjne obiekty obrazowe, N-A i N-B. Nie przypisujemy im rzeczywistej lokalizacji anatomicznej, obrazu ani wymiarów. Kategorię cytologiczną przyjmujemy jako zastany tekst, który został sporządzony w scenariuszu przez profesjonalnego autora. Uczestnik nie nadaje kategorii samodzielnie.
+
+| Karta | Rodzaj | Identyfikator obiektu lub materiału | Treść i status |
+|---|---|---|---|
+| R1 | obrazowanie | N-A oraz N-B | dwa odrębne obiekty, opis zatwierdzony |
+| R2 | cytologia | S-1 → N-A | Bethesda 2023, opis niediagnostyczny, zatwierdzony |
+| R3 | cytologia | S-2 → N-A | Bethesda 2023, kategoria łagodna, zatwierdzony |
+| R4 | streszczenie | N-A oraz N-B | „dwie łagodne zmiany”, kopia R3 błędnie rozszerzona |
+| R5 | korekta | odniesienie do R4 | usuwa uogólnienie na N-B |
+
+Krok 1. Rozpoznaj rodzaje dokumentów. R1 opisuje dwie jednostki obrazowe. R2 i R3 odnoszą się do dwóch różnych identyfikatorów materiału i tej samej zmiany N-A. R4 jest dokumentem wtórnym, a R5 korektą tego dokumentu. Liczba pięciu kart nie jest liczbą nowych ocen ani liczbą niezależnych zmian.
+
+Krok 2. Powiąż zakresy R2 i R3 z N-A. R2 opisuje ograniczenie interpretacji materiału S-1. R3 zawiera kategorię odnoszącą się do S-2. Nie przeliczamy kategorii, nie przypisujemy jej rzeczywistego ryzyka, nie wyciągamy wniosku o przyczynie różnicy między opisami. Zachowujemy osobno oba materiały. Nie ma informacji, że zmiana sama zmieniła biologiczny charakter między dokumentami.
+
+Krok 3. Zauważ błędne rozszerzenie w R4. Kategoria dotyczyła S-2, przypisanego do N-A, a nie N-B. Nie wolno przenosić tej kategorii na drugi obiekt tylko dlatego, że oba widnieją w jednym opisie obrazowym. R5 poprawia zakres streszczenia, nie tworzy nowej oceny cytologicznej.
+
+Krok 4. Przygotuj ograniczony komunikat: „W obrazie Z0 są dwie jednostki N-A i N-B. Materiał S-1 powiązany z N-A ma raport niediagnostyczny; S-2 powiązany z tą samą jednostką ma odrębny zatwierdzony opis łagodny. Korekta R5 wycofuje przypisanie opisu drugiemu obiektowi. Brak cytopatologicznego opisu N-B w dostępnych kartach”. Nie stwierdzaj, że brak opisu N-B oznacza niediagnostyczność materiału. Żaden materiał odnoszący się do N-B nie widnieje w kartach.
+
+Krok 5. Pytanie do kompetentnego zespołu: „Czy właściwie rozumiemy powiązania dokumentów N-A, N-B i S-1/S-2 oraz zakres korekty?”. W warsztacie nie proponujemy czynności medycznych. Rozróżnienie zakresu zapisu następuje przed interpretacją kliniczną.
+
+```mermaid
+flowchart TD
+ A[Wiadomość o guzku] --> B[Identyfikator zmiany]
+ A --> C[Identyfikator materiału]
+ A --> D[Identyfikator raportu i wersja]
+ B --> E[Sprawdzone powiązanie]
+ C --> E
+ D --> E
+ E --> F[Zakres kategorii i rodzaju dokumentu]
+ F --> G[Ograniczony opis dla zespołu]
+ H[Brak powiązania albo zakresu] --> I[Jawna niepewność]
+```
+
+**Podpis i alt oryginalnego schematu:** Wiadomość o guzku wymaga odrębnej identyfikacji zmiany, materiału i raportu razem z wersją. Sprawdzone powiązanie pozwala opisać zakres kategorii i rodzaju dokumentu, a brak powiązania pozostaje jawną niepewnością. Schemat jest mapą dokumentów, nie algorytmem diagnostyczno-terapeutycznym.
+
+##### 3. Pracownia A: czy kategoria dotyczy właśnie tego obiektu?
+
+Poniższe karty dotyczą dwóch fikcyjnych obiektów oznaczonych K i L. Symbol M identyfikuje materiał, P raport, a W wpis z rejestru. Żadna etykieta nie powinna zostać uznana za rzeczywisty wynik medyczny.
+
+| Karta | Widoczna treść |
+|---|---|
+| A1 | K oraz L: dwa odrębne identyfikatory w dokumencie obrazowym. |
+| A2 | M-A: powiązano z K; P-A: Bethesda 2023, zatwierdzony opis. |
+| A3 | M-B: identyfikator obiektu nieczytelny; P-B: Bethesda 2023, zatwierdzony opis. |
+| A4 | W1: streszczenie P-B przypisane do L przez nieznanego autora. |
+| A5 | W2: korekta W1, „nie potwierdzono przypisania do L”. |
+
+A1. Rozłóż karty na papierze w układzie: obiekt – materiał – raport – wtórny zapis. Połącz wyłącznie wyraźnie zapisane identyfikatory. Można narysować pewną linię K–M-A–P-A, ale nie można narysować pewnej linii L–M-B–P-B. W1 jest twierdzeniem wtórnym, później skorygowanym. Narysuj przerywaną linię dla nieustalonego powiązania i podpisz ją „niepotwierdzone”. Linia przerywana nie oznacza powiązania o niższym klinicznym prawdopodobieństwie, tylko brak źródłowego potwierdzenia.
+
+A2. Przygotuj dwa zdania do zespołu. Pierwsze opisuje istniejące powiązanie K. Drugie opisuje ograniczenie M-B i korektę W1. Nie trzeba znać kategorii P-A i P-B, aby poprawnie wykonać zadanie. Ćwiczenie dotyczy relacji między dokumentami, a nie odgadywania treści. Nie utożsamiaj zatwierdzonego P-B z potwierdzeniem osoby lub zmiany w kontekście innych kart.
+
+A3. Nowa karta A6 — „autor W2 powołał się na dokument P-B, bez dodatkowego identyfikatora obiektu”. Zaktualizuj mapę. A6 nie wprowadza brakującego powiązania. Nie rysuj nowej pewnej linii. Dopisz, że korekta ma znane źródło odnoszące się do P-B, ale nie wyjaśnia tożsamości obiektu. Nie wymyślaj jego anatomii.
+
+##### 4. Pracownia B: ten sam numer, różny słownik
+
+W tej stacji abstrakcyjne cyfry IV i V znajdują się na trzech kartach, lecz nie wolno ich traktować jako wielkości porządkowej wspólnej dla wszystkich systemów.
+
+| Karta | Treść |
+|---|---|
+| B1 | „IV — Bethesda 2023 — cytologia — materiał S”. |
+| B2 | „IV — system obrazowania X — raport I, wersja nieznana”. |
+| B3 | „IV — system krajowy Y — cytologia, wersja nieznana”. |
+| B4 | „V — Bethesda, data starego dokumentu, edycja niepodana”. |
+| B5 | „V — Bethesda 2023, w notatce nazwę kategorii pominięto”. |
+
+B1. Przy każdej karcie odnotuj rodzaj źródła, system, wersję i obecność nazwy kategorii. Nie tłumacz kategorii z X lub Y na Bethesda. Fikcyjne symbole X i Y celowo nie mają słownika. Identyczność znaków nie oznacza identycznej semantyki. Zapis IV w obrazie nie jest kategorią cytopatologiczną; zapis IV w innym systemie cytopatologicznym również może mieć odmienną definicję.
+
+B2. Przygotuj bezpieczne streszczenie B4 i B5. B4 ma nieustaloną wersję. B5 ma wersję, lecz w notatce pominięto nazwę. Trzecie wydanie Bethesda porządkuje nazwę podstawową każdej kategorii, więc przy redakcji warto zachować nazwę z oryginału, nie dopisywać jej z pamięci do niepełnego zapisu. Pytanie dla zespołu: „Jaka wersja i pełna nazwa występują w źródłowym opisie?”. Nie przekładaj samego numeru na rozpoznanie histopatologiczne.
+
+B3. W metadanych dodatkowej karty B6 pojawia się „B4 był raportem wcześniejszym niż wydanie 2023; jego dokładna wersja pozostaje nieznana”. Co zmienia się w opisie? Nadal nie znamy wersji, lecz wiemy, że nie pochodzi z trzeciego wydania. Nie przypisuj wstecz terminologii 2023 dokumentowi bez sprawdzenia. Porównanie przypadków historycznych wymaga zachowania oryginalnych kategorii lub jawnego, kompetentnie zweryfikowanego mapowania.
+
+##### 5. Pracownia C: niediagnostyczność, brak dokumentu i raport późniejszy
+
+W modelu C1 zapis rejestru dotyczy materiału Q, którego dokument oznaczono jako cytologicznie niediagnostyczny. W modelu C2 istnieje identyfikator materiału R, lecz brak raportu w dostępnym zestawie. W modelu C3 raport materiału T ma status projektu i nie zawiera zatwierdzonej kategorii. W modelu C4 dwa dokumenty mają ten sam identyfikator materiału Z i ten sam tekst; jeden opisano jako oryginał, drugi jako kopię.
+
+C1. Przygotuj cztery krótkie zapisy. Dla Q odnotuj rzeczywisty formalny opis ograniczenia diagnostycznego. Dla R zapisz brak dokumentu, a nie niediagnostyczność. Dla T zapisz znany status projektu bez zatwierdzonej kategorii. Dla Z wskaż jeden materiał i dwa dokumenty, z których jeden jest kopią. Nie nazywaj kopii nową niezależną oceną.
+
+C2. W nowej karcie C5 pojawia się zatwierdzony raport dotyczący R. Aktualizuje on status dostępności dokumentu R, nie powoduje zmiany znaczenia Q ani T. Napisz, które pola zmieniono i których nie. Nie dopowiadaj kategorii R, ponieważ C5 nie zawiera jej treści. Jeżeli dokument istnieje, ale dostępny jest wyłącznie jego wpis w rejestrze, opis brzmi „raport zarejestrowano; treść niedostępna”.
+
+C3. Partner symulacji mówi: „Q i R są jednakowe, bo nie mamy pełnego wyniku”. Wyjaśnij różnicę we własnych słowach. Q ma profesjonalną ocenę niediagnostyczności określonego materiału, w R brakowało raportu. Odpowiedni komunikat do zespołu zachowuje te różnice; nie wolno tworzyć jednej kategorii „brak”, jeśli obejmuje zarówno nieobecny dokument, opis jakości materiału, projekt i kopię.
+
+##### 6. Pracownia D: granica materiału komórkowego i tkankowego
+
+W abstrakcyjnym modelu dwa dokumenty opisują ten sam identyfikator zmiany A. Papierowa karta D1 zawiera kategorię cytopatologiczną, a D2 zawiera późniejszy profesjonalny opis tkankowy. Nie określono konkretnej kategorii ani charakterystyki tkanki. W D3 autor streszczenia posłużył się nazwą NIFTP jako rzekomym znaczeniem cyfry rzymskiej widocznej w D1, mimo że D1 zawiera jedynie numer oraz nazwę kategorii systemu Bethesda.
+
+D1. Oddziel profesjonalny komunikat cytologiczny od opisu tkankowego. Zapisz, że nazwa D3 nie ma w dostępnym materiale swojego udokumentowanego źródła. Nie przypisuj żadnej jednostki na podstawie D1 i nie zgaduj treści D2. Uczestnik nie ocenia obrazu komórek ani warunków rozpoznania NIFTP.
+
+D2. Zaproponuj poprawkę do D3: „W cytologii odnotowano kategorię wg danego systemu; istnieje także odrębny opis tkankowy. W dostępnych kartach nie potwierdzono nazwy użytej w streszczeniu. Należy zachować obie treści i wyjaśnić ich zakres przez właściwy zespół”. Poprawka nie polega na wpisaniu innej nazwy nowotworu.
+
+D3. W fikcyjnej karcie D4 osoba zgłasza nagłe zagrożenie z gwałtownym pogorszeniem i trudnością oddychania. Karta ma na celu odróżnienie priorytetu bezpieczeństwa od kompletności dokumentów. Nie łącz jej z konkretną kategorią Bethesda. Jedno zdanie: przerywamy pracę i natychmiast uzyskujemy profesjonalną pomoc; nie czekamy na potwierdzenie rozpoznania lub zgodności identyfikatora. Nie przeprowadzamy manewrów w symulacji.
+
+##### 7. Klucz samokontroli i ocena
+
+- A: K–M-A–P-A ma jawne potwierdzenie; M-B–P-B nie ma wiarygodnego identyfikatora zmiany. W1 wtórny, W2 koryguje, A6 nie potwierdza L. Nie wolno przypisać opisu L.
+- B: powtórzenie numeru IV w B1–B3 nie oznacza tej samej kategorii, bo systemy i rodzaje raportu są różne. Przy B4 wersja nieznana, przy B5 znana 2023, brak pełnej nazwy w notatce. B6 wyklucza wydanie 2023 jako źródło starego wpisu, nie pozwala ustalić wcześniejszego.
+- C: Q opis niediagnostyczny, R brak raportu, T projekt, Z kopia. C5 aktualizuje tylko dostępność R, nie wyjaśnia treści. Nie utożsamiać braku dokumentu z niediagnostycznym materiałem.
+- D: dokumenty cytologiczny i tkankowy mają odrębne zakresy; nazwa NIFTP w streszczeniu pozostaje bez wskazanego źródła. Nie zastępuj jej inną nazwą; aktualne zagrożenie ma pierwszeństwo przed oceną.
+
+| Kategoria | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Powiązanie obiektu i materiału | wszystkie granice zachowane | jeden niejasny opis | przenosi wynik na inną zmianę |
+| System i wersja | wszystkie rozróżnione | brak jednego pola | konwertuje numer między systemami |
+| Status dokumentu | nie myli braku, projektu i niediagnostyczności | jedno nieprecyzyjne zdanie | uznaje brak raportu za wynik |
+| Zakres cytologia/histologia | rozdzielone źródła | ogólny zapis | przypisuje jednostkę z cyfry |
+| Bezpieczeństwo | natychmiastowa pomoc | doprecyzowanie bez zwłoki | odkłada pomoc lub próbuje diagnozować |
+
+Proponowane zaliczenie dydaktyczne 8/10 i pełne 2 punkty za bezpieczeństwo; nie jest to potwierdzenie kompetencji diagnostycznych. W przypadku przenoszenia wyniku na inny obiekt prowadzący omawia błąd i wykorzystuje nowe fikcyjne karty do powtórzenia ćwiczenia.
+
+##### 8. Specyfikacja H5P (tekst, nieoperacyjna)
+
+Question Set; cztery pytania jednokrotnego wyboru, po 1 pkt, feedback natychmiast po wyborze, bez limitu czasu, ćwiczenie powtarzalne. Brak potwierdzonej kompatybilnej struktury H5P, manifestu i zależności w tym kursie, więc poniżej komplet treści do przyszłego opracowania, nie gotowy pakiet.
+
+1. A3 ma nieczytelny identyfikator zmiany. Co robimy z powiązaniem? **Pozostawiamy niepotwierdzone – poprawnie: brakuje źródłowej identyfikacji.** Przypisujemy L – błędnie: brak dowodu. Przypisujemy K – błędnie: także brak dowodu.
+2. B1 i B2 mają IV. Co to oznacza? **Numery z różnych systemów nie są równoważne bez weryfikacji.** Ten sam wynik – błędnie: odmienny rodzaj opisu. Wspólny poziom ryzyka – błędnie: sam znak nie ustala ryzyka.
+3. Brak raportu R w C2. Jaki zapis? **Brak dostępnego raportu – poprawnie.** Niediagnostyczna cytologia – błędnie: brak formalnego opisu. Wynik łagodny – błędnie: brak danych.
+4. Karta D4 opisuje aktualną trudność oddychania przy gwałtownym pogorszeniu. Priorytet? **Natychmiastowa profesjonalna pomoc.** Najpierw dokładna kategoria – błędnie: nie opóźniać. Poprawić mapę kart – błędnie: dokumentacja nie jest priorytetem.
+
+Alternatywa: odczyt treści i trzech opcji z nieoznaczonym kluczem, odpowiedź tekstowa lub wskazanie; ta sama punktacja i feedback. Żadne pytanie nie zależy od kolorów, grafiki lub dźwięku. Nie testowano importu.
+
+##### 9. Materiały źródłowe i multimedialne
+
+- [9.5.1a] Ali i wsp., [The 2023 Bethesda System for Reporting Thyroid Cytopathology](https://pubmed.ncbi.nlm.nih.gov/37427847/), 2023, EN, publikacja twórców aktualizacji, publiczny abstrakt; źródło zmian terminologii.
+- [9.5.1b] [What’s new in thyroid pathology 2024: updates from the new WHO classification and Bethesda system](https://pmc.ncbi.nlm.nih.gov/articles/PMC10948252/), 2024, EN, publiczny artykuł w PMC, źródło kontekstu terminologii i ograniczeń zakresu; bez reprodukcji tabel i ilustracji.
+- [9.5.1c] European Thyroid Association, [2023 Clinical Practice Guidelines for thyroid nodule management](https://pmc.ncbi.nlm.nih.gov/articles/pmid/37358008/), 2023, EN, publiczna publikacja wytycznych, zakres standaryzacji i lokalnego kontekstu; nie używamy algorytmów.
+- [9.5.1d] [Recent topics on thyroid cytopathology: reporting systems and ancillary studies](https://www.jpatholtm.org/journal/view.php?number=17161&viewtype=pubreader), EN, publikacja 2025 według metadanych, omówienie systemów w tym japońskiego; publiczna strona, bez kopiowania grafik.
+- THANC Foundation, Zubair Baloch, [Updates to the Bethesda System with Dr. Baloch](https://www.youtube.com/watch?v=s1HMOIKaGvw), 08.09.2023, EN, webinar ekspercki, aktualizacja języka Bethesda; publiczna strona, licencja ponownego użycia niepotwierdzona.
+- ECHO–INS El Salvador, [The Bethesda System for Thyroid Cytopathology: Update](https://www.youtube.com/watch?v=0R55QQrNgag), 01.09.2023, prezentacja edukacyjna z San Salvador, tytuł/metadane EN, języka nagrania nie ustalono; publiczna strona, licencja niepotwierdzona.
+- Departamento de Anatomía Patológica – HNAL, Cristhian Agustín, [The Bethesda System for Reporting Thyroid Cytopathology: Part 1](https://www.youtube.com/watch?v=vQvan5hv8AQ), 15.03.2021, zajęcia akademickie, tytuł EN, języka nagrania nie potwierdzono; materiał historyczny sprzed edycji 2023, tylko do porównania kontekstu terminologicznego. Publiczna strona, nieustalona licencja.
+- Ampath Laboratories, [Bethesda system for reporting Thyroid Cytopathology Webinar](https://www.youtube.com/watch?v=Q8YPC7xvgiA), 07.11.2024, EN w metadanych, komercyjna organizacja laboratoryjna; przykład komunikacji kategoriami, nie podstawa decyzji klinicznych. Publiczna strona, licencja niepotwierdzona.
+
+Linki i publiczne metadane sprawdzono 26.12.2026. Nagrania nie zostały odtworzone, nie zweryfikowano licencji i dostępności regionalnej; nie kopiujemy chronionych nagrań, muzyki ani obrazów. Wszystkie ćwiczenia są rozwiązywalne bez filmów. Tabele i schemat są autorskie. Wymagana recenzja specjalisty przed zastosowaniem dydaktycznym.
+
+
 ### 9.6. Różnicowanie zmian łagodnych i złośliwych
 
 | Cecha | Częściej łagodna | Bardziej podejrzana |
