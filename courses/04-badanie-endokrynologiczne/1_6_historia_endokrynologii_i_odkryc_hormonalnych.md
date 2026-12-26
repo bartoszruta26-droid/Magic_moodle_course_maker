@@ -742,6 +742,23 @@ Uwzględnij:
 
 Wybierz jeden narząd dokrewny i przygotuj mapę: obserwacja kliniczna → odkrycie fizjologiczne → identyfikacja hormonu → poznanie receptora → opracowanie testu → terapia → współczesne monitorowanie.
 
+### Ćwiczenie 6. Krytyczna oś czasu — publikacja, wystąpienie i decyzja regulacyjna
+
+Zespół korzysta z trzech źródeł pierwotnych lub instytucjonalnych: artykułu Yalow i Bersona z lipca 1960 r. [16], wykładu noblowskiego Yalow z 1977 r. [17] i rejestru FDA Purple Book dotyczącego konkretnej insuliny ludzkiej z datą pierwszej licencji w USA 28.10.1982 [18]. Kontekst początku zastosowań klinicznych przedstawia materiał historyczny FDA [10]. Nie odtwarzaj eksperymentów, nie wyciągaj wniosków o współczesnym dawkowaniu i nie interpretuj rzeczywistych wyników badań.
+
+| Karta | Twierdzenie do sprawdzenia | Wniosek modelowy |
+|---|---|---|
+| HI1 | Pierwsze badania kliniczne opisane w materiale FDA należy utożsamić z datą publikacji RIA. | Nie; to różne zdarzenia. FDA omawia prace kliniczne w 1922 r. |
+| HI2 | Data JCI 1960 określa także zatwierdzenie wszystkich testów insulinowych. | Artykuł opisuje konkretną metodę, nie stanowi rejestracji wszystkich testów. |
+| HI3 | Wykład Yalow z 1977 r. dowodzi, że praca badawcza zaczęła się dopiero w tym roku. | Wykład opisuje wcześniejsze badania; sprawdź jego chronologię. |
+| HI4 | W rejestrze FDA podano 28.10.1982 jako datę pierwszej licencji produktu. | Zapisz nazwę produktu, jurysdykcję USA i typ zdarzenia. |
+| HI5 | Historyczne dane można bez dodatkowej oceny stosować jako dzisiejsze wartości referencyjne. | Nie; ustal aktualną metodę, populację, jednostkę i źródło kliniczne. |
+| HI6 | Nagroda lub duża liczba cytowań dowodzą braku ograniczeń metody. | Ocena jakości i zakresu dowodu jest odrębnym zadaniem. |
+
+**[H5P — cztery daty historii insuliny](h5p/01_06_cztery_daty_historii_insuliny.h5p)**: klikalna infografika z datami 1922, 1960, 1977, 1982, cztery ręcznie wybierane etapy, GIF (4 klatki, 3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: początki kliniczne, publikacja metodologiczna, wykład historyczny, licencja konkretnego produktu. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie w Moodle pozostają otwarte. Wszystkie grafiki autorskie, bez reprodukcji dokumentów.
+
+Oblicz różnice lat kalendarzowych: 1960−1922 = 38, 1977−1960 = 17, 1982−1977 = 5. Nie są to dokładne okresy między zdarzeniami, jeśli nie znamy pełnych dat. Prowadzący ocenia poprawne przypisanie wydarzenia do źródła, ograniczenie zakresu wniosku i zdolność odróżnienia historii od aktualnego standardu klinicznego.
+
 ## 1.6.23. Pytania kontrolne
 
 1. Dlaczego historia endokrynologii nie może być przedstawiana wyłącznie jako lista odkrytych gruczołów?
@@ -972,6 +989,12 @@ Poniższe źródła obejmują przeglądy historyczne, publikacje naukowe i mater
 13. The Nobel Prize. The Nobel Prize in Physiology or Medicine 1923. Informacje o wyróżnieniu Fredericka Bantinga i Johna Macleoda. Dostęp: https://www.nobelprize.org/prizes/medicine/1923/summary/
 14. Medvei VC. A History of Clinical Endocrinology: A Comprehensive Account of Endocrinology from Earliest Times to the Present Day. Carnforth: Parthenon Publishing; 1993.
 15. Rolleston HD. The Endocrine Organs in Health and Disease, with an Historical Review. London: Oxford University Press; 1936.
+
+16. Yalow RS, Berson SA. Immunoassay of endogenous plasma insulin in man. J Clin Invest. 1960;39(7). doi:10.1172/JCI104130. [Artykuł pierwotny](https://www.jci.org/articles/view/104130).
+17. Yalow RS. [Nobel Lecture 1977](https://www.nobelprize.org/uploads/2018/06/yalow-lecture.pdf), EN.
+18. FDA. [Purple Book, Humulin R U-100, BLA 018780](https://purplebooksearch.fda.gov/index.cfm?blaNo=018780&event=productdetails), data pierwszej licencji produktu w USA 28.10.1982, EN.
+
+Źródła 10 oraz 16–18 sprawdzono 26.12.2026; publiczne odsyłacze bez reprodukcji.
 
 ## Nota o aktualizacji wiedzy
 
