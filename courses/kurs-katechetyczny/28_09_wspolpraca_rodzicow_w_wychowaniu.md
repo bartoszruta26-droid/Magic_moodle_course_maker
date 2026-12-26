@@ -69,7 +69,55 @@ Ocenie podlega sposób sformułowania notatki, nie sprawność organizacyjna rze
 
 ## 5. Sprawdzenie zrozumienia
 
-Uczestnik oddaje wspólny plan, dwie odpowiedzi na kartę konfliktu oraz poprawny zapis przebiegu lektury. Kryteria: realność ustalenia, nieobciążanie dziecka odpowiedzialnością dorosłych, poszanowanie różnic, bezpieczeństwo i zgodność zapisu z faktami. Jeśli uczestnik proponuje wymuszenie niebezpiecznego kontaktu, wymagana jest korekta niezależnie od punktacji. [Bank sześciu pytań GIFT](question-bank/28_09.gift) stanowi tekstową autokontrolę. H5P, recenzja oraz rzeczywisty import Moodle pozostają otwarte.
+Uczestnik oddaje wspólny plan, dwie odpowiedzi na kartę konfliktu oraz poprawny zapis przebiegu lektury. Kryteria: realność ustalenia, nieobciążanie dziecka odpowiedzialnością dorosłych, poszanowanie różnic, bezpieczeństwo i zgodność zapisu z faktami. Jeśli uczestnik proponuje wymuszenie niebezpiecznego kontaktu, wymagana jest korekta niezależnie od punktacji. [Bank sześciu pytań GIFT](question-bank/28_09.gift) stanowi tekstową autokontrolę. Pakiet H5P do pilotażu opisano w §8; recenzja, test działania i import Moodle pozostają otwarte.
+
+
+## 6. Pracownia czwarta: dziecko ma głos, a dorośli zachowują odpowiedzialność
+
+Konwencja o prawach dziecka, art. 12 i 18 [6], rozróżnia znaczenie wysłuchania poglądu dziecka i wspólnej odpowiedzialności rodziców za wychowanie. Dziecko ma prawo do uwzględnienia jego stanowiska odpowiednio do wieku i dojrzałości. Nie oznacza to przeniesienia na nie decyzji, których skutków nie powinno dźwigać. Na zajęciach konwencja jest podstawą do analizy pojęć, nie podstawą wydawania orzeczeń o konkretnej władzy rodzicielskiej. Szczególne sytuacje prawne oraz problemy bezpieczeństwa wymagają właściwego postępowania.
+
+Prowadzący przygotowuje trzy fikcyjne opisy. W pierwszym dziecko chce wybrać książkę do wspólnej lektury. W drugim mówi, że jest przemęczone po zajęciach, ale dorośli już przygotowali plan. W trzecim jeden opiekun oczekuje, że dziecko przekaże drugiemu trudną informację o zmianie ustalenia. Uczestnicy mają ustalić, które decyzje można podejmować razem z dzieckiem, które wymagają odpowiedzialności dorosłych i gdzie występuje nieadekwatne obciążenie. Nie odgrywa się roli realnego dziecka ani nie wymaga od uczestnika podawania własnych historii rodzinnych.
+
+| Karta | Możliwość udziału dziecka | Odpowiedzialność dorosłych |
+|---|---|---|
+| P1 – wybór lektury | Zaproponować tytuł lub formę aktywności | Zapewnić treść odpowiednią do wieku, czas i spokój |
+| P2 – zmęczenie | Powiedzieć o własnym samopoczuciu i potrzebie przerwy | Uwzględnić sygnał i dopasować wykonalny plan |
+| P3 – przekaz konfliktu | Nie wymagać bycia pośrednikiem w sporze | Uzyskać właściwą komunikację bez obciążania dziecka |
+| P4 – wątpliwość | Zadać pytanie i wyrazić brak zrozumienia | Wysłuchać, odpowiedzieć bez ośmieszania i nacisku |
+
+Na końcu stacji zapisz pytanie, które nie sugeruje pożądanej odpowiedzi. Zamiast „Przecież chcesz teraz czytać, prawda?” można zapytać „Wolisz krótkie czytanie, spokojną rozmowę, czy teraz potrzebujesz przerwy?”. Nie musimy traktować tych opcji jako jedynych właściwych dla każdej rodziny. Celem jest pozwolenie dziecku na wypowiedź, z zachowaniem odpowiedzialności dorosłych i adekwatnych granic bezpieczeństwa.
+
+### Stacja słuchania bez używania oceny jako narzędzia nacisku
+
+[UNICEF, wskazówki skutecznej komunikacji z małym dzieckiem](https://www.unicef.org/parenting/child-care/9-tips-for-better-communication) [7] (EN) opisuje znaczenie słuchania, zrozumiałych oczekiwań i pomocy w nazywaniu uczuć. W pracowni dorośli uczestnicy analizują przykładowe wypowiedzi wyłącznie na papierze. Pierwszy zapisuje komunikat o fakcie, drugi odczytuje własnymi słowami jego znaczenie, trzeci odnotowuje, czy nie dodano interpretacji. Przykład: „Dziecko mówi, że obrazki w książce są dla niego ciekawsze niż tekst”. Nie jest to dowód lenistwa, niechęci do nauki ani odrzucenia rodzica.
+
+Prowadzący przedstawia fikcyjny wariant, w którym dorośli różnie zapamiętali wypowiedź. Jeden zapisał „nie chce żadnych książek”, drugi „chce dziś oglądać ilustracje”. Uczestnicy zaznaczają, że te zdania mają różny zakres i że dostępny materiał nie pozwala zastąpić jednej wersji drugą. Wzorcowy zapis mówi o rozbieżności, następnie proponuje ponowne, spokojne wysłuchanie dziecka, o ile jest ono gotowe rozmawiać. Nie zmuszamy do powtarzania odpowiedzi tylko po to, aby uzyskać potwierdzenie wersji dorosłego.
+
+## 7. Pracownia piąta: plan awaryjny bez nakładania ciężaru sporu na dziecko
+
+W fikcyjnym tygodniu rodzina ma cztery uzgodnione krótkie aktywności. Dwie wymagają obecności dorosłego A, jedna dorosłego B, czwarta nie ma jeszcze potwierdzonego wykonawcy. Należy odróżnić plan możliwy do realizacji od listy oczekiwań. Jeśli dorosły otrzymał informację, lecz nie potwierdził przyjęcia zadania, nie przypisuje mu się odpowiedzialności na potrzeby przykładu. Nie planujemy odbioru rzeczywistego dziecka ani nie modyfikujemy rzeczywistych uzgodnień opiekunów.
+
+| Karta | Nowa okoliczność | Wzorcowe postępowanie |
+|---|---|---|
+| W7 | Dorośli zaplanowali więcej czynności, niż mogą wykonać. | Wybrać minimum potrzebne dla dziecka i usunąć zbędne oczekiwania. |
+| W8 | Jeden dorosły wyraził gotowość pomocy bez określenia terminu. | Oznaczyć gotowość, nie potwierdzać terminu. |
+| W9 | Plan zmienił się tuż przed rozpoczęciem aktywności. | Ustalić aktualny wariant i przekazać dziecku jasną informację. |
+| W10 | Dorośli chcą opublikować szczegółowy plan dziecka jako dowód dobrej organizacji. | Nie publikować zbędnych danych; oceniać plan na fikcyjnej karcie. |
+| W11 | Dziecko chce zrezygnować z niepilnej aktywności na rzecz odpoczynku. | Wysłuchać i dostosować plan do potrzeb; nie oceniać moralności dziecka. |
+| W12 | Bezpośrednie uzgodnienia nie są bezpieczne. | Priorytet ochrony i właściwe kanały pomocy, bez przymusowego spotkania. |
+
+Kursant tworzy dwa warianty planu: podstawowy i zastępczy, stosowany po potwierdzeniu odpowiednich ustaleń. Nie proponuje dziesiątek dodatkowych zadań, które obciążają rodziców i dziecko. Jeżeli oboje dorośli mają ograniczone możliwości, zapisuje to jako okoliczność organizacyjną, a nie dowód braku troski. Sprawdza, czy dziecko nie odpowiada za pamiętanie, komu przypadła dana czynność. Żaden plan szkoleniowy nie wyłącza potrzeby ustalenia zasad bezpieczeństwa w rzeczywistej placówce.
+
+### Kontrola wyniku
+
+Załóżmy, że z sześciu planowanych aktywności cztery przeprowadzono w ustalonym kształcie, jedną zamieniono na uzgodnioną alternatywę, a o jednej brak danych. Wynik 4/6 ≈ 66,7% oznacza potwierdzoną realizację pierwotnych aktywności; po uwzględnieniu jednej potwierdzonej alternatywy mamy 5/6 ≈ 83,3% potwierdzonych działań, nie sześć pełnych oryginalnych aktywności. Brak danych nie jest ani wykonaniem, ani potwierdzonym zaniechaniem. Nie są to miary jakości więzi. W ocenie sprawdza się, czy uczestnik właściwie definiuje mianownik oraz status działania.
+
+## 8. Mapa współpracy – ćwiczenie interaktywne do pilotażu
+
+[Pakiet H5P – Potrzeba, plan, zgoda, wykonanie](h5p/28_09_mapa_wspolpracy.h5p) (640029 B) zawiera mapę z czterema hotspotami, cztery graficzne etapy wybierane przez ucznia, autorską czteroklatkową animację GIF trwającą 3,2 sekundy bez pętli oraz trzy zadania z wyjaśnieniem odpowiedzi. Animacja wyróżnia kolejno cztery etapy i nie zawiera fotografii dzieci, dźwięku ani gwałtownego migotania. Wariant tekstowy: ustal potrzeby dziecka, wybierz realny plan i odpowiedzialność dorosłego, potwierdź zmianę w bezpiecznych warunkach, udokumentuj faktyczne wykonanie. Uczestnik może ominąć obraz i przejść do odpowiedzi tekstowych.
+
+Pakiet content-only wymaga zgodnych bibliotek H5P na platformie. Struktura ZIP, sumy kontrolne plików i cztery klatki pliku GIF zostały sprawdzone programowo. Działanie przejść, odtwarzanie GIF w docelowym rendererze, klawiatura, czytnik ekranu i import Moodle pozostają do pilotażu. Nie jest to potwierdzenie rzeczywistego uruchomienia aktywności.
+
 
 ## Źródła
 
@@ -78,3 +126,6 @@ Uczestnik oddaje wspólny plan, dwie odpowiedzi na kartę konfliktu oraz poprawn
 3. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, nn. 260–267, PL.
 4. UNICEF Pacific. [Foundational Parenting Knowledge and Practice, Activity 3](https://www.unicef.org/pacificislands/media/6271/file#page=25), EN, publiczny odsyłacz bez reprodukcji dokumentu.
 5. John Everett Millais. Reading with Children, reprodukcja w domenie publicznej; odsyłacz w §4. Źródła zweryfikowano 26.12.2026.
+
+6. Konwencja o prawach dziecka, art. 12, 18. [Tekst UNICEF](https://www.unicef.org/child-rights-convention/convention-text), EN.
+7. UNICEF. How to communicate effectively with your young child. Odsyłacz w §6, EN. Źródła 6–7 odczytano 26.12.2026.
