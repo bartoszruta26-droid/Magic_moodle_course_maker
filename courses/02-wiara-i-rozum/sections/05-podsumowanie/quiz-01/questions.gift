@@ -7,95 +7,97 @@
 // KKK 156–159 — https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
 // MoodleDocs — https://docs.moodle.org/403/en/GIFT
 // Źródła odszukane 24.12.2026. Nie oceniać osobistych przekonań.
+// Audyt 26.12.2026: 20 zachowanych identyfikatorów; 12 zmienionych scenariuszy i dystraktorów, usunięto cykliczny układ poprawnych odpowiedzi. Konfiguracja tasowania, próg i import wymagają weryfikacji.
 
-::WR05-01 Interpretacja historii::W referacie autor używa współczesnej kategorii do opisania dzieła średniowiecznego. Co powinien zrobić? {
-=Wskazać tekst i odróżnić współczesną interpretację od słów autora#Pozwala to uniknąć anachronizmu.
-~Przypisać kategorię dawnemu autorowi#Nie dowodzi tego sam opis.
-~Odrzucić wszystkie nowe pojęcia#Mogą służyć analizie.
-~Pominąć źródło#Nie da się zweryfikować interpretacji.
+
+::WR05-01 Interpretacja historii::Referat określa średniowieczne dzieło mianem modelu dialogu, lecz nie znajduje tego terminu u autora. Jak poprawić przypis? {
+~Zostawić nazwę modelu jako parafrazę autora bez wskazania miejsca#Parafraza wymaga podstawy w określonym fragmencie.
+~Podać źródło współczesnej typologii zamiast dzieła średniowiecznego#To wyjaśnia kategorię, ale nie odtwarza stanowiska autora.
+=Wskazać fragment dzieła i uzasadnić własną kategorię jako późniejsze narzędzie analizy#Pozwala to stosować kategorię bez anachronicznego przypisania słów.
+~Przypisać autorowi model na podstawie epoki, w której żył#Chronologia nie wystarcza do ustalenia jego argumentu.
 }
 
-::WR05-02 Porządki poznania::W dyskusji pada wynik pomiaru i sąd o sensie istnienia. Jak je porównać? {
-~Przyjąć oba na podstawie pomiaru#Pomiar nie rozstrzyga metafizyki.
-=Ustalić właściwe metody i zakres twierdzeń#Można następnie wskazać rzeczywiste punkty styczne.
-~Uznać oba za gust#Nie wszystkie twierdzenia są preferencjami.
-~Ogłosić konflikt bez analizy#Brakuje porównania treści.
+::WR05-02 Porządki poznania::Raport opisuje pomiar temperatury, a komentarz stwierdza, że istnienie świata ma cel. Jak przygotować porównanie? {
+=Rozdzielić metodę pomiaru od argumentu o celu i wskazać uzasadnione punkty styczne#Twierdzenia wymagają adekwatnych metod uzasadnienia.
+~Uznać twierdzenie o celu za ukryty parametr pomiaru#Raport nie mierzy tego parametru metafizycznego.
+~Rozważyć twierdzenie o celu wyłącznie jako ocenę rzetelności termometru#To nie odpowiada jego zakresowi.
+~Z wartości temperatury wyprowadzić cel świata, jeżeli pomiar powtórzono#Powtarzalność pomiaru nie dostarcza brakującej przesłanki metafizycznej.
 }
 
-::WR05-03 Popularność a prawda::Teza metafizyczna zostaje uzasadniona tym, że podoba się większości. Co brakuje? {
-~Większej liczby głosów#Nadal mierzymy opinię.
-~Atrakcyjniejszej grafiki#Grafika nie zastąpi dowodu.
-=Przesłanek odnoszących się do rzeczywistości#Popularność nie wystarcza do uzasadnienia.
-~Deklaracji pewności#Pewność nie przesądza prawdziwości.
+::WR05-03 Popularność a prawda::W ankiecie 72 ze 100 osób zgadza się z tezą metafizyczną. Który opis jest uzasadniony? {
+~Teza jest prawdziwa w 72%#Odsetek opinii nie jest stopniem prawdziwości.
+~Teza obowiązuje całą populację, ponieważ większość badanych ją przyjęła#Nie wykazano reprezentatywności, a popularność nie dowodzi prawdy.
+~Teza jest mniej wiarygodna, ponieważ część uczestników jej nie podziela#Rozbieżność opinii nie zastępuje analizy przesłanek.
+=72% badanych zadeklarowało zgodę; ocena prawdziwości tezy wymaga własnego uzasadnienia#Mianownik dotyczy badanych, nie prawdziwości sądu.
 }
 
-::WR05-04 Tomasz a demonstracja::Student sądzi, że każdą prawdę wiary można dowieść filozoficznie. Jak skorygować tezę według Summa contra Gentiles I, 3? {
-~Zrezygnować z myślenia#Rozróżnienie nie zakazuje rozumu.
-~Uznać filozofię za objawienie#To różne źródła poznania.
-~Zastąpić dowód deklaracją#Nie jest to demonstracja.
-=Odróżnić prawdy dostępne rozumowi od tajemnic ponad jego naturalnymi możliwościami#Wiara nie sprowadza się do demonstracji.
+::WR05-04 Tomasz a demonstracja::W streszczeniu Summa contra Gentiles I, 3 napisano, że każda prawda wiary jest dostępna demonstracji. Jaką korektę uzasadnia źródło? {
+~Wszystkie tajemnice można dowieść, o ile opracowano dostatecznie długie rozumowanie#Nie zachowuje rozróżnienia autora.
+=Rozum naturalny może według Tomasza poznawać pewne prawdy o Bogu; inne przekraczają jego naturalne możliwości#Autor rozróżnia zakresy poznania.
+~Każdą prawdę o Bogu trzeba przyjąć bez jakiegokolwiek rozumowania#Rozdział wyraźnie wskazuje zakres poznania naturalnego.
+~Prawdy wiary i rozumu są dla Tomasza z definicji sprzeczne#Nie odpowiada to rozdziałom I, 3 i 7.
 }
 
 ::WR05-05 Wiara i pytanie::Ktoś uznaje zadawanie pytań o treść nauczania za automatyczny brak wiary. Jak odpowiedzieć zgodnie z KKK 158? {
-=Wyjaśnić, że pragnienie rozumienia należy do dynamiki wiary#Namysł może pogłębiać wiarę.
 ~Zakazać pytań#Utrudnia to rozumienie.
+=Wyjaśnić, że pragnienie rozumienia należy do dynamiki wiary#Namysł może pogłębiać wiarę.
 ~Sprowadzić wiarę do definicji#Akt wiary nie jest samą wiedzą.
 ~Ocenić sumienie według liczby pytań#Nie jest to miara duchowości.
 }
 
-::WR05-06 Hermeneutyka::Osoba czyta biblijną poezję jak sprawozdanie z eksperymentu. Jak postąpić zgodnie z Dei Verbum 12? {
-~Zamienić metafory na pomiary#Nie są danymi eksperymentalnymi.
-=Sprawdzić gatunek, kontekst, intencję i miejsce tekstu w całości Pisma#Interpretacja zależy także od formy wypowiedzi.
-~Odrzucić poezję jako fałsz#Forma nie przesądza prawdziwości.
-~Uznać wszystkie odczytania za trafne#Odczytanie wymaga uzasadnienia.
+::WR05-06 Hermeneutyka::Prowadzący wybiera obraz poetycki z Biblii do lekcji kosmologii. Który sposób interpretacji najlepiej odpowiada Dei Verbum 12? {
+~Odczytać sens zgodnie z pierwszym skojarzeniem współczesnego czytelnika#Subiektywne skojarzenie nie wystarcza do ustalenia sensu.
+~Rozpoznać gatunek, ale wyprowadzić z metafory parametry fizyczne bez dodatkowych podstaw#Samo rozpoznanie gatunku nie usuwa błędu zakresu.
+~Ustalić kontekst, lecz pominąć powiązanie z całością Pisma#Dokument uwzględnia również szerszy kontekst interpretacji.
+=Rozpoznać gatunek, kontekst i sens tekstu w całości Pisma, nie traktując obrazu automatycznie jako danych pomiarowych#Metoda uwzględnia charakter wypowiedzi i kontekst teologiczny.
 }
 
-::WR05-07 Kosmologia::Podpis wystawy głosi, że model rozszerzania wszechświata sam rozstrzyga pytanie o stworzenie. Jak go poprawić? {
-~Dodać grafikę bez zmiany tezy#Nie naprawia błędu zakresu.
-~Zanegować badania kosmologiczne#Mają sprawdzalne konsekwencje.
-=Opisać zakres modelu i osobno pytanie metafizyczne#Model nie rozstrzyga samodzielnie zależności istnienia.
-~Zastąpić wyniki świadectwem#To nie jest metoda pomiaru.
+::WR05-07 Kosmologia::Podpis wystawy o kosmologii łączy obserwację przesunięć ku czerwieni i tezę o stworzeniu. Jak przywrócić rzetelność? {
+=Osobno opisać dane, ich interpretację kosmologiczną i pytanie o zależność istnienia#Każda część wymaga właściwego uzasadnienia.
+~Nazwać obserwacje bezpośrednim pomiarem aktu stworzenia#Dane nie mierzą takiego aktu metafizycznego.
+~Z faktu, że obserwacje nie rozstrzygają stworzenia, wyprowadzić nieistnienie Stwórcy#Brak rozstrzygnięcia pomiarowego nie dowodzi negacji.
+~Zastąpić model kosmologiczny odpowiedzią teologiczną#Odpowiedź teologiczna nie zastępuje sprawdzalnej interpretacji danych.
 }
 
-::WR05-08 Ewolucja::Rozmówca wywodzi z mechanizmu zmian biologicznych brak jakiegokolwiek sensu życia. Co jest nieuzasadnione? {
-~Obecność danych biologicznych#Dane mają znaczenie w swojej dziedzinie.
-~Brak słowa sens w pomiarach#Nie jest warunkiem metodologicznym.
-~Brak oświadczenia religijnego naukowca#Nie jest warunkiem prawdziwości badań.
-=Przejście z opisu biologicznego do sądu filozoficznego#Wymaga dodatkowej argumentacji.
+::WR05-08 Ewolucja::Autor prezentacji opisuje mechanizm ewolucji populacji, a w podsumowaniu orzeka, że życie nie może mieć sensu. Której przesłanki brakuje? {
+~Dodatkowego przykładu mechanizmu doboru naturalnego#Kolejny przykład biologiczny nadal nie rozstrzyga sensu.
+~Większej liczby obserwowanych pokoleń#Więcej danych biologicznych nie dostarcza automatycznie argumentu metafizycznego.
+=Argumentu uzasadniającego przejście od opisu biologicznego do sądu filozoficznego#Wniosek zmienia zakres twierdzenia.
+~Deklaracji, że autor rozumie metodę biologiczną#Kompetencja metodologiczna nie zastępuje argumentu o sensie.
 }
 
-::WR05-09 Autonomia nauk::Prowadzący chce zmienić pomiary, bo nie odpowiadają jego interpretacji teologicznej. Co zrobić w świetle Gaudium et spes 36? {
-=Zachować dane i sprawdzić metodę oraz interpretację#Autonomia badań wymaga integralności danych.
-~Poprawić liczby w dobrej intencji#Fałszowanie podważa wiarygodność.
-~Uznać urząd za dowód#Nie zastępuje pomiaru.
-~Zaniechać etyki badań#Autonomia metod nie usuwa odpowiedzialności.
+::WR05-09 Autonomia nauk::Zespół zauważa, że wynik pomiaru nie pasuje do interpretacji teologicznej prowadzącego. Jak postąpić w duchu Gaudium et spes 36? {
+~Pominąć dane jako nietypowe, bez zastosowania ustalonego kryterium#Usuwanie wyników wymaga jawnego uzasadnienia metodologicznego.
+~Uznawać wszystkie wyniki za rozstrzygające także kwestie teologiczne#Autonomia metody nie oznacza nieograniczonego zakresu wniosków.
+~Skorygować liczby do przewidywanej wartości teologicznej#Zmienione wartości nie są pomiarami źródłowymi.
+=Zachować pierwotne dane i zbadać zarówno metodę, jak i zakres interpretacji#Rzetelność badań i właściwa autonomia nie wykluczają namysłu etycznego.
 }
 
-::WR05-10 Status hipotezy::Nagłówek popularnonaukowy nazywa niepotwierdzoną hipotezę ostatecznym dowodem. Co zrobić? {
-~Powtórzyć nagłówek#Nie zastępuje źródła.
-=Ustalić status hipotezy i warunki jej sprawdzenia#Nagłówek nie dowodzi prawdziwości.
-~Odrzucić każdą hipotezę#Hipotezy mogą kierować badaniami.
-~Uznać ją za dogmat#To różne kategorie.
+::WR05-10 Status hipotezy::Wstępny raport przedstawia hipotezę i plan jej weryfikacji. W komunikacie prasowym nazwano ją ostatecznym dowodem. Jak poprawić komunikat? {
+~Użyć słowa model, pozostawiając twierdzenie o ostatecznym dowodzie#Zmiana etykiety nie usuwa błędnej pewności.
+~Nazwać hipotezę odrzuconą, ponieważ nie ma jeszcze danych#Brak potwierdzenia nie dowodzi jej fałszu.
+=Opisać status hipotezy, dostępne dane i nierozstrzygnięte pytanie#Rozróżnienie planu i wyniku chroni przed nadinterpretacją.
+~Przytoczyć plan weryfikacji jako zrealizowany eksperyment#Plan nie jest wynikiem pomiaru.
 }
 
 ::WR05-11 Fideizm::Uczestnik zakazuje sprawdzania źródła relacji, powołując się na wiarę. Jak odpowiedzieć w świetle Fides et ratio? {
+=Uszanować przekonanie i zachęcić do oceny świadectwa#Wiara nie wyklucza rozumnego badania.
 ~Uznać wiarę za zawsze irracjonalną#To nadmierne uogólnienie.
 ~Przyjąć relację za fakt z samego zakazu#Zakaz nie jest przesłanką.
-=Uszanować przekonanie i zachęcić do oceny świadectwa#Wiara nie wyklucza rozumnego badania.
 ~Nadać wszystkim źródłom równą wagę#Wymagają oceny wiarygodności.
 }
 
-::WR05-12 Racjonalizm::Rozmówca uznaje każdy sąd, którego nie może dowieść sam, za fałszywy. Jak wskazać błąd? {
-~Uznać każdy niedowiedziony sąd za prawdziwy#To odwrotny błąd.
-~Porzucić ocenę prawdziwości#Nie wynika z ograniczenia dowodu.
-~Uwierzyć w subiektywną pewność#Pewność nie przesądza prawdy.
-=Brak dowodu sądu nie jest dowodem jego negacji#Rozróżnia to stan wiedzy i prawdziwość.
+::WR05-12 Racjonalizm::Dwie osoby spierają się o twierdzenie, którego żadna z nich jeszcze nie uzasadniła. Jedna wnioskuje z tego, że twierdzenie jest fałszywe. Jak odpowiedzieć? {
+~Uznać twierdzenie za niepodważalne właśnie dlatego, że nikt go nie dowiódł#To przenosi brak wiedzy na nieuzasadnioną pewność.
+=Odróżnić brak potwierdzenia od dowodu fałszu i wskazać potrzebę adekwatnej argumentacji#Stan wiedzy nie jest automatycznie stanem rzeczy.
+~Traktować każdą przyszłą przesłankę za równie wiarygodną#Dowody i argumenty wymagają oceny.
+~Przypisać rozmówcy prawdziwość twierdzenia, jeśli deklaruje pewność#Pewność jednostki nie rozstrzyga prawdziwości.
 }
 
 ::WR05-13 Scjentyzm::Ktoś mówi, że sens mają wyłącznie twierdzenia mierzalne. Jak zbadać tę zasadę? {
-=Rozpoznać założenie filozoficzne i zapytać o jego uzasadnienie#Nie jest wynikiem pojedynczego pomiaru.
 ~Dodać ją do tabeli pomiarów#To nie wartość pomiarowa.
 ~Odrzucić każdą naukę#Krytyka scjentyzmu nie oznacza odrzucenia badań.
+=Rozpoznać założenie filozoficzne i zapytać o jego uzasadnienie#Nie jest wynikiem pojedynczego pomiaru.
 ~Ocenić charakter rozmówcy#Nie analizuje to tezy.
 }
 
@@ -109,15 +111,15 @@
 ::WR05-15 Pozorna sprzeczność::Dwa teksty używają słowa natura w różnych znaczeniach. Co zrobić przed orzeczeniem sprzeczności? {
 ~Założyć identyczność znaczeń z pisowni#Wyraz może mieć wiele znaczeń.
 ~Wykluczyć sprzeczność bezwarunkowo#Rzeczywisty spór może pozostać.
-=Ustalić znaczenia, zakres i dokładne sądy#Sprzeczność dotyczy sądów w tym samym znaczeniu.
 ~Ominąć definicje#Są tu kluczowe.
+=Ustalić znaczenia, zakres i dokładne sądy#Sprzeczność dotyczy sądów w tym samym znaczeniu.
 }
 
-::WR05-16 Korekta źródła::Student odkrywa, że źródło nie zawiera przytoczonej tezy. Co powinien zrobić? {
-~Zachować cytat, bo brzmi dobrze#Nie wystarcza do uzasadnienia.
-~Zastąpić przypis ogólnikiem#Nie naprawia błędu.
-~Odrzucić całą dyscyplinę#Wada jednego cytatu tego nie dowodzi.
-=Poprawić atrybucję i argument oraz zapisać korektę#Rzetelność wymaga rewizji stanowiska.
+::WR05-16 Korekta źródła::W przypisie w eseju student odkrywa jedynie późniejszy komentarz zamiast przytoczonej tezy dawnego autora. Co zrobić? {
+=Oznaczyć autora komentarza, sprawdzić właściwy tekst i skorygować argument#Źródło musi odpowiadać rzeczywistemu twierdzeniu.
+~Pozostawić cytat, jeśli komentarz ma podobne znaczenie#Podobieństwo nie czyni komentarza cytatem z dzieła.
+~Zamienić cudzysłów na kursywę bez poprawy przypisu#Zmiana formatu nie naprawia atrybucji.
+~Usunąć datę, by uniknąć różnicy między źródłami#Chronologia jest ważna dla interpretacji.
 }
 
 ::WR05-17 Świadectwo::Osoba mówi o własnym doświadczeniu religijnym. Jak ująć relację w pracy? {
@@ -127,23 +129,23 @@
 ~Wymagać ujawnienia życia prywatnego#Nie jest to potrzebne do oceny argumentu.
 }
 
-::WR05-18 Granica wniosku::Autor wykazał zgodność dwóch poglądów w jednym przykładzie, lecz ogłosił zgodność we wszystkich sporach. Co poprawić? {
-~Rozszerzyć go jeszcze dalej#Przykład tego nie uzasadnia.
-=Zawęzić wniosek do zbadanego przypadku i wskazać pytania otwarte#Wniosek nie powinien przekraczać przesłanek.
-~Usunąć przykład#Może pozostać wartościowy.
-~Dodać słowo pewne#Nie zmienia uzasadnienia.
+::WR05-18 Granica wniosku::W pracy wykazano zgodność dwóch poglądów w opisie jednego zjawiska. Co autor może zasadnie napisać? {
+~Wszystkie twierdzenia obu tradycji są zgodne, ponieważ znaleziono wspólny przykład#Pojedynczy przypadek nie uzasadnia ogólnej tezy.
+~Zgodność nie ma żadnego znaczenia, dopóki nie przeanalizowano wszystkich sporów#Uzasadniony wniosek lokalny pozostaje wartościowy.
+~Można przypisać obu autorom identyczne pojęcia bez dalszej lektury#Zbieżność jednego wniosku nie dowodzi tożsamości metod.
+=W tym przypadku wykazano zgodność; inne przypadki wymagają odrębnego sprawdzenia#Wniosek odpowiada zakresowi przesłanek.
 }
 
 ::WR05-19 Etyka oceny::Prowadzący chce oceniać osobiste deklaracje światopoglądowe zamiast pracy. Jakie kryterium jest właściwe? {
 ~Nagradzać lojalność wobec prowadzącego#To nie ocena akademicka.
-~Odstąpić od oceny argumentów#Można oceniać je z szacunkiem.
 =Ocenić źródła, argumentację i spełnienie zadania bez oceniania sumienia#Kurs weryfikuje umiejętności.
+~Odstąpić od oceny argumentów#Można oceniać je z szacunkiem.
 ~Żądać osobistych historii#Nie są konieczne.
 }
 
 ::WR05-20 Synteza końcowa::Który zestaw elementów najlepiej odróżnia samodzielną syntezę od kompilacji? {
 ~Zbiór cytatów bez omówienia#Cytaty nie zastępują argumentacji.
 ~Wyznanie przekonań bez uzasadnienia#Nie pokazuje toku myślenia.
-~Lista autorów bez odwołań#Nie pozwala sprawdzić treści.
 =Teza, przesłanki, źródła, kontrargument, odpowiedź i granica wniosku#Umożliwia to ocenę rzetelności myślenia.
+~Lista autorów bez odwołań#Nie pozwala sprawdzić treści.
 }
