@@ -342,7 +342,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.13. Odpowiedzialność pasterska i granice władzy religijnej
 - Plik: `05_13_odpowiedzialnosc_pasterska_i_granice_wladzy_religijnej.md`
-- Status: do opracowania
+- Status: materiał praktyczny do dalszej rozbudowy i recenzji
+- [Materiał praktyczny](05_13_odpowiedzialnosc_pasterska_i_granice_wladzy_religijnej.md)
+- [Bank pytań GIFT](question-bank/05_13.gift)
 
 #### 5.14. Kościół Królestwa Niebieskiego w ujęciu autorskiego kodeksu
 - Plik: `05_14_kosciol_krolestwa_niebieskiego_w_ujeciu_autorskiego_kodeksu.md`

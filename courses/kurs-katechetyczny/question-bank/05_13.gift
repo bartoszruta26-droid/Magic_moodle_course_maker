@@ -1,0 +1,36 @@
+// 5.13 Odpowiedzialność pasterska i granice władzy religijnej; import nieprzetestowany
+::KAT0513_01::Czy tytuł religijny samodzielnie przesądza o zakresie władzy biskupa diecezjalnego? {
+=Nie, należy ustalić właściwy urząd, mandat i podstawę prawną.#Kan. 381 dotyczy określonej funkcji i zakresu.
+~Tak, wszystkie tytuły mają identyczne skutki.#Nie wynika to z prawa.
+~Tak, jeśli osoba publicznie deklaruje misję.#Deklaracja nie potwierdza powierzenia urzędu.
+}
+
+::KAT0513_02::Czy równość godności z kanonu 208 znosi wszystkie odrębności urzędów? {
+~Tak, wszystkie funkcje są jednakowe.#Równość godności nie jest tożsamością funkcji.
+=Nie, godność jest równa przy różnych zadaniach i funkcjach.#Rozróżniamy godność i kompetencje.
+~Nie, godność zależy od urzędu.#Kan. 208 wskazuje równość godności.
+}
+
+::KAT0513_03::Co zrobić, jeśli osoba twierdzi, że jej osobiste doświadczenie nadało jej urząd? {
+~Przypisać urząd bez dokumentu.#Do skutku instytucjonalnego potrzebna jest właściwa podstawa.
+~Odrzucić każdą relację osoby jako fałsz.#Nie rozstrzygamy osobistego doświadczenia.
+=Rozróżnić osobistą relację i kanoniczne powierzenie funkcji.#Weryfikacja dotyczy podstawy urzędowej.
+}
+
+::KAT0513_04::Przełożony żąda ujawnienia całej historii osobistej w grupie. Jak postąpić? {
+=Nie przekazywać zbędnych danych; zastosować właściwą procedurę ochrony.#Ranga nie znosi prawa do prywatności.
+~Ujawnić wszystkie informacje dla dobra grupy.#Brak podstawy do tak szerokiego ujawnienia.
+~Wymagać od osoby ujawnienia sekretów jako warunku udziału.#To przymus do ujawnienia.
+}
+
+::KAT0513_05::Karta wskazuje bezpośrednie niebezpieczeństwo życia. Co jest najważniejsze? {
+~Najpierw ustalić wszystkie kompetencje kościelne.#Nie wolno opóźniać pilnej ochrony.
+=Uruchomić właściwą pomoc alarmową.#Ochrona człowieka ma pierwszeństwo.
+~Wymusić wspólną rozmowę zainteresowanych.#Konfrontacja może zwiększyć zagrożenie.
+}
+
+::KAT0513_06::Czy zasady zgłoszeń kościelnych zastępują obowiązki wynikające z prawa państwowego? {
+~Tak, gdy sprawa dotyczy duchownego.#Nie zwalnia to z właściwych obowiązków cywilnych.
+~Tak, jeśli zgłoszenie przyjęła wspólnota.#Odbiór nie zastępuje postępowania państwowego.
+=Nie, trzeba odróżnić obie ścieżki i respektować prawo miejscowe.#Vos estis lux mundi uwzględnia właściwe obowiązki w prawie państwowym.
+}
