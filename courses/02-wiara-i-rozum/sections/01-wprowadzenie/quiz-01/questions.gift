@@ -1,4 +1,4 @@
-// Wiara i Rozum — sekcja 01, 16 pytań wyboru z feedbackiem; UTF-8.
+// Wiara i Rozum — sekcja 01, 22 pytania wyboru z feedbackiem; UTF-8.
 // Pytania ćwiczebne po stronie i książce historyczne modele; nie egzamin końcowy.
 // Każde pytanie ma dokładnie jedną odpowiedź prawidłową. Dobór punktów i próg 65% zgodnie z planem kursu wymagają konfiguracji Moodle.
 // Źródła: Augustyn, De doctrina christiana II, 40 — https://www.newadvent.org/fathers/12022.htm
@@ -120,3 +120,39 @@
 ~Zmienić temat, żeby uniknąć odpowiedzi#Zmiana tematu nie rozwiązuje zarzutu.
 }
 
+::WR01-17 Przesłanka i wniosek::Argument ma prawidłowy schemat, lecz pierwsza przesłanka jest niezweryfikowana. Co należy uczynić? {
+=Sprawdzić przesłankę oddzielnie od formalnej poprawności#Poprawność wnioskowania nie rozstrzyga prawdziwości przesłanek.
+~Uznać wniosek za potwierdzony#Brak uzasadnienia przesłanki pozostaje problemem.
+~Odrzucić każdą logikę#To nie wynika z sytuacji.
+~Ocenić godność autora#Nie jest to kryterium argumentu.
+}
+::WR01-18 Świadectwo artystyczne::Renesansowy fresk przedstawia filozofów starożytnych. Czego dowodzi sam obraz? {
+=Stanowi świadectwo późniejszej recepcji filozofii#Nie jest zapisem rzeczywistego spotkania postaci.
+~Dowodzi autentycznego spotkania wszystkich postaci#Obraz nie stanowi takiego dowodu.
+~Podaje dosłowne słowa filozofów#Potrzebne jest źródło tekstowe.
+~Rozstrzyga prawdziwość wszystkich przedstawionych stanowisk#Ilustracja nie rozstrzyga argumentów.
+}
+::WR01-19 Zastosowanie źródła::Autor używa dokumentu z 1870 roku do omówienia współczesnych badań. Co należy oznaczyć? {
+=Odrębnie tekst historyczny i własne współczesne zastosowanie#Zapobiega anachronizmowi.
+~Przypisać autorom historycznym znajomość nowych danych#To nieuzasadnione.
+~Pominąć datę#Kontekst jest istotny.
+~Zmienić cytat, aby pasował do nowych badań#Cytaty wymagają wierności.
+}
+::WR01-20 Wniosek z obrazu świata::Badanie przedstawia zmianę mierzonej wielkości. Czy rozstrzyga samo cel istnienia świata? {
+=Nie, dodatkowa teza wymaga adekwatnego uzasadnienia#Badanie ma określony zakres.
+~Tak, każda liczba rozstrzyga metafizykę#To przekroczenie zakresu danych.
+~Nie ma potrzeby czytać raportu#Dane należy rzetelnie ocenić.
+~Wynik nie może mieć znaczenia dla żadnego dialogu#Autonomia metod nie wyklucza dialogu.
+}
+::WR01-21 Wolność w dialogu::Prowadzący wymaga deklaracji wiary do oceny argumentu logicznego. Co jest właściwe? {
+=Ocenić rozumowanie niezależnie od osobistej deklaracji#Godność i wolność wyznania nie zależą od oceny zadania.
+~Wymusić deklarację#Przymus nie stanowi oceny argumentu.
+~Odmówić oceny rozumowania#Rozumowanie można ocenić.
+~Uznać każdą tezę za równie uzasadnioną#Wolność dialogu nie wyklucza oceny argumentów.
+}
+::WR01-22 Weryfikacja argumentu::Dwa teksty używają słowa prawda. Jaki krok jest uzasadniony? {
+=Sprawdzić znaczenie pojęcia w każdym tekście#Wspólny wyraz nie przesądza identyczności definicji.
+~Z góry uznać identyczność definicji#Możliwe są odmienne znaczenia.
+~Uznać sprzeczność bez czytania#Nie ustalono treści tez.
+~Ocenić przekonania autorów bez odczytu źródła#Nie zastępuje analizy tekstu.
+}

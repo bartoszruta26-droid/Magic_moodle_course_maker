@@ -8,7 +8,7 @@ Kurs: Wiara i Rozum
 
 # Wprowadzenie: Historyczne modele relacji wiary i rozumu
 
-**Status:** materiał przyrostowy do recenzji filozoficznej i teologicznej. Uczestnika ocenimy za rozumowanie, analizę źródeł i kulturę dialogu; nie za deklarację wyznania.
+**Status:** materiał rozbudowany do recenzji filozoficznej i teologicznej. Uczestnika ocenimy za rozumowanie, analizę źródeł i kulturę dialogu; nie za deklarację wyznania.
 
 ## 1. Cel strony i definicje podstawowe
 
@@ -94,6 +94,71 @@ Przeczytaj [Fides et ratio, rozdział I oraz nr 34, 43 i 48](https://www.vatican
 
 Kryteria: po 0–4 punkty za rozróżnienie typów twierdzeń, rzetelną analizę źródła, rozpoznanie rzeczywistego sporu, dobór uzasadnienia i szacunek dla rozmówców. Przypisanie niezweryfikowanego cytatu wymaga korekty. Projekt H5P będzie oparty na wyborze właściwego rodzaju twierdzenia oraz rozpoznaniu granic wnioskowania; w tej wersji nie utworzono pakietu.
 
+
+## 7. Pracownia D: argument, którego źródło nie rozstrzyga
+
+W rozważaniach nad wiarą i rozumem nie wystarczy wskazać stanowisko zbliżone do własnego. Ważne jest określenie, z czego wynika konkretny wniosek. Uczestnik może dobrze znać sens tezy religijnej, ale nie mieć odpowiedniego uzasadnienia dla dodatkowej interpretacji filozoficznej. Może również poprawnie opisać wynik badania empirycznego, a następnie przypisać mu większe znaczenie, niż pozwala metoda badania. Ćwiczenie polega na przydzieleniu określonych funkcji przesłankom, zamiast uznawania wszystkich przytoczonych informacji za jeden niepodzielny dowód.
+
+Prowadzący przekazuje trzy fikcyjne wypowiedzi dotyczące tej samej sytuacji: zgodności twierdzeń. Pierwsza zawiera obserwację przyrodniczą, druga zasadę interpretacji źródła religijnego, trzecia przedstawia wniosek filozoficzny. Żadna nie jest fragmentem rzeczywistej publikacji. Należy samodzielnie zaznaczyć początek i koniec każdej tezy, określić jej zakres oraz ustalić, czy potrzebuje dodatkowej przesłanki. W zespole jedna osoba odgrywa rolę autora argumentu, druga recenzenta, a trzecia dokumentuje obszar zgody i nierozstrzygnięte pytanie.
+
+| Fikcyjna wypowiedź | Co jest uzasadnione | Czego nie rozstrzyga samodzielnie |
+|---|---|---|
+| Obserwacja pokazała zmianę mierzonej wielkości | Zapis wyniku w danych warunkach | Cel istnienia świata |
+| W tekście religijnym występuje określone przedstawienie | Treść tekstu z uwzględnieniem gatunku i kontekstu | Wartość wielkości fizycznej |
+| Założona zasada prowadzi do określonego wniosku | Możliwa poprawność rozumowania przy przyjętej zasadzie | Prawdziwość każdej przesłanki |
+| Dwie osoby podają odmienne interpretacje | Istnienie rozbieżności | Zamiar wprowadzenia w błąd którejkolwiek z nich |
+
+W praktyce często potrzeba więcej niż jednego rodzaju świadectwa. Rozpoznanie ograniczeń nie jest sprzeciwem wobec rozumu ani odmową wiary. Polega na uczciwym wskazaniu, jaka droga poznawcza odpowiada na które pytanie i czy przytoczony argument rzeczywiście sięga proponowanego wniosku. Zapisz przykład dodatkowej przesłanki, bez której rozumowanie pozostaje niewystarczające. Nie wymyślaj wyniku badania, aby obronić wybrany model. Jeżeli kwestia dotyczy interpretacji tekstu, sprawdź jego brzmienie i kontekst; nie przypisuj autorowi współczesnego aparatu pojęciowego jako jego własnych słów.
+
+## 8. Pracownia E: formalna poprawność a prawdziwość przesłanek
+
+Rozumowanie może być formalnie poprawne, chociaż jedna z jego przesłanek jest fałszywa. Może też zawierać prawdziwy wniosek, który nie wynika z wymienionych przesłanek. W tym warsztacie odróżniamy poprawność inferencji od pytania o podstawę przyjęcia twierdzeń. Nie analizujemy rozbudowanych dowodów metafizycznych w oderwaniu od właściwych tekstów. Korzystamy z prostych przykładów edukacyjnych.
+
+### Karta argumentu
+
+Przykład pierwszy: wszystkie teksty nakreślone na niebiesko w fikcyjnym katalogu są zapisane po łacinie. Tekst A jest nakreślony na niebiesko. Zatem A zapisano po łacinie. Jeżeli obie przesłanki są prawdziwe, wniosek wynika z nich zgodnie z przyjętym sposobem rozumowania. Jeżeli w katalogu występuje choć jeden niebieski tekst w języku polskim, pierwsza przesłanka jest fałszywa. Uczestnik nie może uznać argumentu za wystarczające potwierdzenie języka tekstu A bez sprawdzenia przesłanek.
+
+Przykład drugi: niektóre teksty filozoficzne zawierają argumenty dotyczące Boga. Tekst B zawiera argument dotyczący Boga. Zatem B jest tekstem filozoficznym. Wniosek nie wynika w podany sposób: tekst B może być również utworem literackim lub opracowaniem teologicznym. Sam wspólny element nie pozwala rozstrzygnąć klasyfikacji. Wypowiedź może być prawdziwa w konkretnym przypadku, lecz potrzebujemy dodatkowego uzasadnienia.
+
+Przykład trzeci: każdy autor uczestniczący w danej dyskusji używa jakiegoś pojęcia prawdy. Dwie osoby używają słowa „prawda”. Zatem przyjmują tę samą definicję. Tutaj problemem jest utożsamienie słowa z pojęciem. Poprawa rozpoczyna się od odczytania, w jaki sposób każda osoba określa prawdziwość, dostęp rozumu do rzeczywistości i kryteria uzasadnienia. Nie wystarczy porównywanie pojedynczych słów bez kontekstu.
+
+### Ćwiczenie samodzielne
+
+Zapisz argument w formie przesłanka pierwsza, przesłanka druga, wniosek. W następnym kroku wskaż, czy wniosek wynika z przesłanek. Dopiero potem zaplanuj sprawdzenie prawdziwości przesłanek. W trzecim kroku przygotuj możliwy kontrprzykład, który byłby istotny dla oceny argumentu. W każdej rundzie drugi uczestnik ocenia poprawność zapisu, nie stanowisko światopoglądowe autora. Ocena logicznej poprawności nie zastępuje znajomości treści filozoficznej i historycznej, ale pozwala dostrzec błędy uczynione podczas jej przedstawiania.
+
+## 9. Pracownia F: tradycja intelektualna i współczesna typologia
+
+**Ilustracja źródłowa:** [Rafael Santi, Szkoła ateńska](https://commons.wikimedia.org/wiki/File:Escola_de_Atenas.jpg), fresk z lat 1509–1511, karta Wikimedia Commons wskazuje domenę publiczną. **Opis alternatywny:** w rozległym wnętrzu architektonicznym ukazano grupy postaci związanych z tradycją filozoficzną, prowadzących rozmowy i wykonujących czynności intelektualne. Odsyłacz do reprodukcji, bez kopiowania pliku; weryfikacja 26.12.2026.
+
+Rycina jest ważnym świadectwem recepcji filozofii antycznej w sztuce renesansu. Nie stanowi sprawozdania z rzeczywistego spotkania wszystkich przedstawionych filozofów ani dowodu, że autorzy przyjmowali współczesne modele relacji nauki i religii. Uczestnik opisuje dwie obserwowalne cechy obrazu, następnie proponuje interpretację jego znaczenia dla refleksji nad dialogiem. Każde zdanie oznacza jako obserwację albo interpretację. Jeżeli chce przypisać konkretnym postaciom określone stanowiska, musi podać odpowiednie źródło historyczne.
+
+Porównaj następnie oficjalny [katalog dokumentów Soboru Watykańskiego I](https://www.vatican.va/archive/hist_councils/i-vatican-council/index.htm), z którego można przejść do konstytucji *Dei Filius*, z encykliką *Fides et ratio*. Odczytaj datę, rodzaj dokumentu oraz zakres zagadnień, których dotyczy. Nie przedstawiaj konstytucji z 1870 roku jako komentarza do badań publikowanych w XXI wieku. Można wykorzystywać wnioski do współczesnego namysłu, pod warunkiem wyraźnego rozróżnienia tekstu źródłowego i własnego zastosowania.
+
+Przydatnym opracowaniem współczesnym jest [Stanford Encyclopedia of Philosophy, Evolutionary Approaches to Religion](https://plato.stanford.edu/entries/religion-evolutionary/), artykuł anglojęzyczny. Typologię Barboura przedstawiono tam jako jedno z narzędzi badania złożonych relacji, a nie klasyfikację obowiązującą wszystkie tradycje religijne i okresy historii. Materiał udostępniamy jako odsyłacz do strony, bez kopiowania treści i bez deklaracji otwartej licencji. Wypisz po jednym pytaniu, którego dana typologia pomaga dotknąć, oraz po jednym problemie, dla którego sama etykieta nie wystarcza do rozstrzygnięcia.
+
+## 10. Sześć rozszerzonych przypadków i klucz
+
+1. **Dane i interpretacja:** kursant otrzymuje dwa opisy tego samego wyniku, z których jeden zawiera dodatkową tezę metafizyczną. Zaznacz, gdzie zaczyna się interpretacja. **Klucz:** dodatkowa teza wymaga dodatkowego uzasadnienia; nie przypisuj jej automatycznie badaniu.
+2. **Autorytet tekstu:** uczestnik posługuje się renesansowym obrazem jako dowodem opinii filozofa antycznego. **Klucz:** obraz dokumentuje przede wszystkim późniejszą recepcję. Pogląd autora należy sprawdzić w adekwatnym tekście.
+3. **Dobre źródło, błędne zastosowanie:** w dokumencie religijnym przedstawiono zasadę ogólną, a kursant formułuje na jej podstawie szczegółowy wniosek z dziedziny biologii. **Klucz:** sprawdź, jakie przesłanki są potrzebne, aby przejść od jednego zagadnienia do drugiego.
+4. **Różne stanowiska jednej osoby:** dyskutant rozróżnia odmienne metody dwóch dyscyplin, a jednocześnie uważa dialog za możliwy. **Klucz:** odpowiedź nie musi zamykać całej osoby w jednej kategorii. Opisz stanowiska w ich konkretnym zakresie.
+5. **Sporna interpretacja:** uczestnicy różnią się w odczytaniu tekstu, który obaj uznają za ważny. **Klucz:** rozpoznaj, gdzie faktycznie powstaje różnica; może dotyczyć znaczenia pojęć, kontekstu lub zakresu stosowania.
+6. **Przymus w dyskusji:** organizator oczekuje wyznania określonej wiary przed oceną pracy z logiki. **Klucz:** ocena argumentu i osobista deklaracja wiary są różnymi sprawami. [Dignitatis humanae, nr 2](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) wskazuje wagę wolności w sprawach religijnych. W kursie nie wymuszamy wyznania.
+
+## 11. Portfolio porównawcze
+
+Wybierz dwie karty. Przygotuj krótką notatkę, która zawiera twierdzenie, źródło, przesłanki, wniosek, możliwe zastrzeżenie i pytanie otwarte. Jeżeli określona teza jest częścią wyznania wiary lub normatywnego nauczania Kościoła, określ jej charakter wprost. Nie sprowadzaj tego źródła do wyniku badania eksperymentalnego. Również odwołanie do rozumu nie przesądza, że każdy argument jest poprawny. Przy ocenie można zaznaczyć różnicę między formalną poprawnością rozumowania, prawdziwością przesłanek i adekwatnością źródła do problemu.
+
+Uzupełnij notatkę po otrzymaniu uwag drugiej osoby. Wskaż jedną rzecz, którą zmieniono, i dlaczego. Jeżeli nie ma podstaw do zmiany tezy, opisz powody jej zachowania bez przypisywania recenzentowi nieznanej motywacji. Przygotowanie odpowiedzi na rzeczowy kontrargument jest ważniejsze niż samo zadeklarowanie zgodności lub niezgody z wybranym modelem. Nie wymagamy osobistych zwierzeń, publicznych deklaracji wiary ani oceny godności osób prezentujących odmienne stanowiska.
+
+### Karta kontroli twierdzeń w prezentacji
+
+Przed zaliczeniem przeczytaj własną prezentację jeszcze raz jako niezależny odbiorca. Podkreśl słowa wskazujące, że wniosek jest pewny, konieczny lub jedynie prawdopodobny. Zastanów się, czy stopień pewności rzeczywiście wynika z przytoczonych przesłanek. Jeżeli fragment referuje coś, czego autor wprost nie powiedział, zamień formułę przypisującą mu konkretną tezę na wyraźnie oznaczoną własną interpretację. Sprawdź również, czy zdanie o jednej konkretnej tradycji nie zostało rozszerzone bez uzasadnienia na religię jako taką, całą naukę albo wszystkich niewierzących. 
+
+W ostatnim kroku zaproponuj słuchaczom pytanie, które będzie można wspólnie rozważyć, niezależnie od ich poglądów. Pytanie powinno być wystarczająco konkretne, aby można było wskazać źródło, przesłanki i wątpliwości. Wyjaśnij, jakie informacje mogłyby zmienić twoją odpowiedź. Uczestnik może korzystać ze źródeł i notatek. Ocenie podlega dokładność analizy, a nie szybkość udzielenia odpowiedzi ani deklaracja przynależności do określonej tradycji. Zapis umożliwia powrót do problemu w późniejszych rozdziałach kursu.
+
+[Quiz sekcji 01](quiz-01/questions.gift) zawiera rozszerzoną pulę pytań GIFT. Nowe karty utrwalają poprawność argumentacji, charakter świadectwa historycznego oraz wolność dialogu. Jest to tekstowy bank do przyszłego importu, nie gotowy plik H5P.
+
 ## Źródła
 
 1. KKK [155–165, The Characteristics of Faith](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html).
@@ -103,4 +168,8 @@ Kryteria: po 0–4 punkty za rozróżnienie typów twierdzeń, rzetelną analiz�
 5. Benedykt XVI. [Audiencja 20 września 2006](https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html).
 6. [Stanford Encyclopedia of Philosophy: Religion and Science](https://plato.stanford.edu/entries/religion-science/), kontekst typologii Barboura.
 
-Dostęp 26.12.2026. Usunięto niezweryfikowany cytat przypisany Akwinacie i uproszczone etykiety stanowisk; zachowano cztery modele oraz perspektywę tomistyczną. Dalsze pogłębienie, H5P i import Moodle pozostają otwarte.
+7. Sobór Watykański I. [Katalog dokumentów, Dei Filius](https://www.vatican.va/archive/hist_councils/i-vatican-council/index.htm), 1870.
+8. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2.
+9. Rafael. [Szkoła ateńska, domena publiczna](https://commons.wikimedia.org/wiki/File:Escola_de_Atenas.jpg).
+
+Dostęp 26.12.2026. Usunięto niezweryfikowany cytat przypisany Akwinacie i uproszczone etykiety stanowisk; zachowano cztery modele oraz perspektywę tomistyczną. Materiał do niezależnej recenzji; rzeczywisty H5P i import Moodle pozostają otwarte.
