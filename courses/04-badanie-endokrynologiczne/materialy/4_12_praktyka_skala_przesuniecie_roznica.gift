@@ -1,0 +1,71 @@
+::ENDO_FORM_4_12_SKALA_01::A 3 i A 8 w B V1 dają różnicę {
+=10#Różnicę mnożymy przez dwa
+~20#Nie dodawaj przesunięcia
+~5#To różnica A
+}
+
+::ENDO_FORM_4_12_SKALA_02::A 0 odpowiada B V1 wartości {
+=10#Skala ma przesunięcie plus dziesięć
+~0#Początki skal nie są wspólne
+~2#Współczynnik nie jest wynikiem
+}
+
+::ENDO_FORM_4_12_SKALA_03::A 5 i A 12 w C dają iloraz {
+=12/5#Wspólny mnożnik trzy upraszcza się
+~7/5#To różnica podzielona przez A1
+~34/20#To iloraz w B
+}
+
+::ENDO_FORM_4_12_SKALA_04::B 18 V1 odpowiada A {
+=4#Odejmujemy 10 i dzielimy przez 2
+~2#To V2
+~8#Niepoprawne odwrócenie
+}
+
+::ENDO_FORM_4_12_SKALA_05::B 18 V2 odpowiada A {
+=2#Odejmujemy 14 i dzielimy przez 2
+~4#To V1
+~9#Nie uwzględniono przesunięcia
+}
+
+::ENDO_FORM_4_12_SKALA_06::B 22 przy nieznanej wersji V1 albo V2 pozwala zapisać {
+=A 6 albo 4, warunkowo#Oba wzory dają różne wartości
+~A 5 bezwarunkowo#Średnia nie rozstrzyga wersji
+~A 22#Nie odwrócono wzoru
+}
+
+::ENDO_FORM_4_12_SKALA_07::A 2,4,6 daje średnią B V1 {
+=18#Średnia wyników 14,18,22
+~34#To przekształcenie sumy A
+~54#To suma B
+}
+
+::ENDO_FORM_4_12_SKALA_08::A 2,4,6 daje sumę B V1 {
+=54#Dwa razy 12 plus trzy razy 10
+~34#Przesunięcie zastosowano tylko raz
+~18#To średnia
+}
+
+::ENDO_FORM_4_12_SKALA_09::W P2 n 4 i suma A 16, suma B V1 {
+=72#Dwa razy 16 plus 40
+~42#Przesunięcie użyto raz
+~32#Pominięto przesunięcia
+}
+
+::ENDO_FORM_4_12_SKALA_10::A 2 i 4 dają zmianę procentową w B V1 {
+=Około 28,57 procent#Cztery przez czternaście razy sto
+~100 procent#To wynik A lub C
+~4 procent#To różnica punktów
+}
+
+::ENDO_FORM_4_12_SKALA_11::A 0 i 3 dają iloraz A2/A1 {
+=Niezdefiniowany#Dzielenie przez zero nie jest określone
+~0#Zero nie rozwiązuje dzielenia
+~3#To różnica
+}
+
+::ENDO_FORM_4_12_SKALA_12::Zapis po przekształceniu powinien zachować {
+=Oryginał, wersję, wzór i wynik#Pozwala zweryfikować pochodzenie
+~Tylko nową liczbę#Tracimy informację źródłową
+~U jako zero#Brak danych nie jest zerem
+}
