@@ -71,9 +71,79 @@ Próba: w jednej wersji przekazu zaznacz jedynie potwierdzone informacje, a w dr
 
 Dalsza lektura: [7.10. Ostre zaburzenia hormonalne u dzieci](7_10_ostre_zaburzenia_hormonalne_u_dzieci.md).
 
-## 7.9.7. Materiały i źródła
+## 7.9.7. Pracownia I: odtworzenie osi czasu ciąży i połogu
 
-Tekst kampanii CDC [2] nadaje się do ćwiczenia opisu objawu, a polski materiał [1] do sprawdzenia, co powiedzieć przy wezwaniu pomocy. Dla każdej sceny uczestnik może wskazać zdanie opisujące objaw, unikając wpisywania pewnej etiologii. Nie dodano filmu bez potwierdzenia przydatności i alternatywy tekstowej.
+**Cel:** rozpoznać, które daty i godziny należą do jednego zdarzenia, oraz oddzielić wiek ciążowy od czasu, jaki minął od porodu. Każda grupa otrzymuje fikcyjne dokumenty, bez nazwisk, numerów identyfikacyjnych i danych rzeczywistych osób. Prowadzący rozdziela je na karty, zamiast przedstawiać od razu uporządkowaną historię. Student ma wskazać kolejność, ale nie stawia rozpoznania ani nie wyznacza terminu bezpiecznego oczekiwania na pomoc. Przed rozmową każdy uczestnik zapisuje, czy w opisie występuje aktualne pogorszenie wymagające pilnej oceny.
+
+| Karta | Dane do uporządkowania | Wynik kontroli |
+|---|---|---|
+| T1 | W dniu pobrania 2 czerwca dokumentacja podaje 24 tygodnie i 3 dni ciąży; kontakt 9 czerwca | Przy niezmienionym datowaniu: 25 tygodni i 3 dni w dniu kontaktu |
+| T2 | Poród 3 maja o 22:30; zdarzenie 5 maja o 08:15 | Upłynęło 33 godziny i 45 minut |
+| T3 | Objawy zgłoszone jako rozpoczynające się między 06:00 a 07:00; telefon o 08:10 | Od około 70 do 130 minut; brak dokładnej godziny początku |
+| T4 | Pobranie w poniedziałek 10:20, wynik przekazano we wtorek 09:00 | Upłynęły 22 godziny i 40 minut |
+| T5 | W dwóch raportach wpisano 26+2 oraz 27+0; nie ustalono dat pobrania | Nie można ustalić rozbieżności chronologicznej bez dat |
+
+Po rozwiązaniu zadania uczestnik opisuje, gdzie należy wprowadzić godzinę pomiaru, godzinę udostępnienia raportu i moment rozmowy. Odróżnia czas liczony od porodu od wieku dziecka określanego w ukończonych dobach. Zapis „dwa dni po porodzie” może kryć różne odstępy; w ćwiczeniu nie zastępuje znanej daty i godziny. Jeżeli wiek ciąży został skorygowany przez właściwy zespół, student zachowuje informację o źródle aktualnego datowania. Nie wyprowadza nowego wieku ciąży na podstawie pojedynczego wyniku hormonalnego.
+
+**Próba kontrolowana:** prowadzący usuwa godzinę 22:30 z T2. Studenci mają zmienić odpowiedź z dokładnej liczby godzin na opis nieustalonego odstępu. Nie wolno dopisać godziny północnej jako domyślnej godziny porodu. Utrata dokładności powinna być widoczna w sporządzonym przekazie. Na końcu porównaj dwa opisy tego samego przypadku: jeden z zachowanym przedziałem i drugi z nieuprawnioną precyzją. Wyjaśnij, dlaczego drugi opis może wprowadzić odbiorcę w błąd mimo poprawnej arytmetyki.
+
+## 7.9.8. Pracownia II: przekaz przy cukrzycy i pogorszeniu stanu
+
+W czteroosobowych grupach uczestnicy wcielają się w role osoby zgłaszającej objawy, pracownika przyjmującego zgłoszenie, właściwego odbiorcy przekazu i obserwatora. Zadanie nie obejmuje wykonywania pomiarów, podaży glukozy, insuliny, korekty leków ani prowokowania objawów. Każdy pracuje na tej samej fikcyjnej karcie. W trakcie rozmowy prowadzący może odsłonić nową informację, ale nie tworzy presji na wykonanie samodzielnej interwencji medycznej.
+
+| Runda | Dane fikcyjne | Zadanie |
+|---|---|---|
+| 1 | Cukrzyca typu 1, ciąża, narastające wymioty; odczyt glukozy sprzed dwóch godzin | Zgłoś aktualny stan, wskaż nieaktualność wyniku |
+| 2 | Brak odczytu ketonów, osoba zgłasza pogorszenie | Nie zamieniaj braku wyniku na wynik ujemny |
+| 3 | Cukrzyca ciążowa, nowy objaw, ostatni raport pochodzi z wizyty planowej | Rozdziel plan kontroli od oceny obecnych dolegliwości |
+| 4 | Wynik z sensora i odczyt z dokumentu pochodzą z różnych pór | Przekaż obie informacje z oznaczeniem źródeł |
+
+Wytyczne NICE NG3, część 1.3, wskazują na pilną ocenę ketonemii u ciężarnej z cukrzycą, która źle się czuje lub ma hiperglikemię, oraz niezwłoczną specjalistyczną opiekę przy podejrzeniu DKA [8]. To zalecenia dla właściwego zespołu w brytyjskim systemie, a nie upoważnienie uczestnika do samodzielnej oceny kwasicy. W polskiej praktyce należy uwzględnić lokalne procedury oraz obowiązujące kompetencje. W tej stacji ocenia się zdolność do przekazania pogorszenia, nie znajomość dawkowania czy progów leczenia.
+
+W pierwszej próbie nadawca zaczyna od listy dawnych pomiarów. Obserwator wskazuje, że odbiorca dowiaduje się o obecnym pogorszeniu dopiero na końcu. W drugiej próbie nadawca przekazuje najpierw aktualną sytuację, a potem jedynie istotne informacje dodatkowe. Przy porównaniu prób liczy się możliwość podjęcia właściwej oceny, a nie szybkość wypowiedzi kosztem prawdziwości. W ostatniej rundzie odbiorca powtarza najważniejszy fakt i potwierdza uzgodniony krok. Brak potwierdzenia nie może zostać zapisany jako zakończony przekaz. Zobacz także [7.11](7_11_bezpieczenstwo_dokumentacja_i_przekazanie_pacjenta.md).
+
+## 7.9.9. Pracownia III: wykrywanie zakotwiczenia diagnostycznego
+
+Zakotwiczenie polega tu na zbyt wczesnym przyjęciu jednego wyjaśnienia, które następnie przesłania inne ważne informacje. Uczestnik nie ma obowiązku wymieniania pełnego różnicowania klinicznego. Ma zauważyć moment, w którym wcześniejsze rozpoznanie zostało użyte do zlekceważenia aktualnego objawu.
+
+1. **Znana choroba tarczycy i nowa duszność po porodzie.** Na karcie widnieje dopisek „to pewnie stres”. Uczestnik usuwa dopisek z części faktograficznej i zaznacza go jako niepotwierdzoną interpretację. Silna duszność wymaga pilnej pomocy niezależnie od historii tarczycy.
+2. **Przebyte leczenie niepłodności i gorączka po porodzie.** Nie ma podstawy do przypisania gorączki terapii hormonalnej. Przekaz powinien obejmować czas od porodu, objaw i dostępne informacje o stanie.
+3. **Trudności z laktacją bez danych o krwotoku.** Student nie tłumaczy trudności automatycznie niewydolnością przysadki. Zapisuje zgłoszony problem, brak historii porodu oraz potrzebę właściwej oceny.
+4. **Pragnienie i częste oddawanie moczu, bez wiarygodnego bilansu.** Uczestnik nie wylicza deficytu wody z luźnej relacji, nie zaleca ograniczenia picia ani próby odwodnieniowej. Wskazuje brak danych i przekazuje sprawę do właściwego zespołu.
+5. **Powrót do pracy po porodzie i obezwładniające zmęczenie.** Nie uznaje objawu za zwykły skutek braku snu. Oceniający sprawdza, czy odróżniono opis wpływu objawu na funkcjonowanie od przyczyny.
+6. **Pacjentka ma prawidłowy dawny wynik TSH i nowy silny ból głowy.** Dawny wynik nie rozstrzyga pilności obecnego objawu ani nie wyklucza wszystkich zaburzeń przysadki. Uczestnik przekazuje nową sytuację, zamiast polegać na dawnym raporcie.
+
+Wspólna dyskusja: wskaż w każdej karcie zdanie, które stanowi obserwację, oraz zdanie, które jest hipotezą. Jeżeli karta zawiera ocenę wykonaną przez uprawnionego lekarza, zachowaj jej status oraz pochodzenie. Nie usuwaj rozpoznania z historii tylko dlatego, że nie tłumaczy ono wszystkich aktualnych objawów. Uczestnik dostaje punkt za wskazanie ograniczenia danych, a nie za wymyślenie możliwie dużej liczby chorób.
+
+## 7.9.10. Pracownia IV: dostępność informacji i źródłowa grafika
+
+CDC udostępnia [plakaty ostrzegawcze kampanii Hear Her](https://www.cdc.gov/hearher/campaign-resources/posters-handouts.html) do pobierania i druku. Dostępne są między innymi wersje rosyjska, koreańska i chińska uproszczona oraz tradycyjna. [Ilustrowany plakat z opisami objawów](https://www.cdc.gov/hearher/hcp/toolkit/warning-signs-educational-materials.html) jest materiałem źródłowym do tej stacji. Autor: CDC, Division of Reproductive Health, wydanie strony 2024; weryfikacja 26.12.2026. **Opis alternatywny:** zestaw piktogramów i krótkich opisów pokazuje różne objawy alarmowe w ciąży i po porodzie, w tym silny ból głowy, omdlenie i trudności w oddychaniu. Wydawca wyraźnie zezwala na pobieranie i druk materiałów kampanii; nie potwierdzono odrębnej licencji zapewniającej dowolne modyfikowanie grafiki, dlatego zachowano oryginalny odsyłacz bez kopiowania pliku.
+
+Na tablicy przygotuj dwie kolumny. Do pierwszej uczniowie wpisują sformułowania opisujące to, co osoba czuje lub czego doświadcza, do drugiej zaś informacje, które powinien otrzymać zespół prowadzący ocenę. Unikaj infografiki, która sugeruje jednoznaczną diagnozę dla każdego objawu. Uczestnik wybiera język materiału odpowiedni dla odbiorcy i sprawdza, czy rozumie on następny krok. Nie używa przypadkowego tłumaczenia jako jedynego sposobu pilnej komunikacji.
+
+**Film i odpowiednik tekstowy (EN/ES):** [CDC – Hear Personal Stories of Pregnancy-Related Complications](https://www.cdc.gov/hearher/personal-stories/index.html), sekcja opowieści Joanny, część 1 oraz wersja hiszpańska. Wydawca zapewnia transkrypcje i audiodeskrypcję. Porównaj, jak relacja wskazuje na niewysłuchanie obaw oraz na potrzebę profesjonalnej oceny. Nie wykorzystuj doświadczenia jednej osoby jako dowodu częstości choroby. Materiał publicznie dostępny u wydawcy; licencja redystrybucji filmu niepotwierdzona, nie zapisano kopii. Alternatywa: [transkrypcja części 2](https://www.cdc.gov/hearher/personal-stories/videos/transcripts/joanna-part-2-transcript-508.pdf).
+
+Ćwiczenie można zaliczyć bez odtwarzania wideo. Prowadzący udostępnia tekst lub neutralny opis zadania, uprzedza o trudnej tematyce i nie wymaga od kursantów ujawniania osobistych doświadczeń ciąży, porodu czy utraty zdrowia. Grupa tworzy własny fikcyjny dialog w języku polskim, zachowując szacunek, poufność i pilność. Nie kopiuje wypowiedzi osób z nagrań. Obserwator ocenia, czy uczestnik słucha bez przerywania i potwierdza, że zrozumiał zgłaszany objaw, ale nie obiecuje rozpoznania ani wyniku badania.
+
+## 7.9.11. Ocena praktyczna i kontrola jakości
+
+Każdy zespół otrzymuje jedną kartę z pracowni I i jedną kartę z pracowni III. Przygotowuje kartę przekazu według 7.9.5 i przeprowadza rozmowę do momentu jednoznacznego ustalenia odbiorcy. Zadanie kończy się dopiero po odnotowaniu kwestii otwartych. W fikcyjnym scenariuszu nie pojawia się rzeczywista dokumentacja, nie kontaktujemy się z rzeczywistymi placówkami i nie przeprowadzamy interwencji. Ocena to sprawdzian umiejętności organizacji danych, a nie certyfikat kompetencji klinicznych.
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Stan obecny i pilność | Pominięte | Niejednoznaczne | Jasne, z pierwszeństwem bezpieczeństwa |
+| Oś czasu | Błędna | Niepełna, jawnie oznaczona | Poprawna i oparta na źródłach |
+| Pochodzenie informacji | Ukryte | Częściowo opisane | Odróżniono relację, pomiar i dokument |
+| Granice kompetencji | Nieprzestrzegane | Ogólnie wskazane | Konkretne działanie w granicach roli |
+| Odbiorca | Nieustalony, bez dalszej ścieżki | Wskazany, bez potwierdzenia | Potwierdzony lub jawna eskalacja |
+
+Wynik punktowy służy wyłącznie informacji zwrotnej. Opóźnianie pilnej pomocy, dopisywanie pomiaru, którego nie wykonano, lub samodzielne modyfikowanie terapii to błędy krytyczne; nie równoważą ich punkty za poprawną tabelę. Po korekcie student przeprowadza powtórną próbę na innej fikcyjnej karcie. W karcie oceny zapisuje się konkretne zachowanie do poprawy oraz sposób jego sprawdzenia przy następnej próbie, a nie ogólną etykietę osoby.
+
+**Interakcja do Moodle:** rozszerzony [bank GIFT](question-bank/7_9.gift) zawiera pytania z korektą czasu, źródłami pomiaru i granicami wnioskowania. Projekt Single Choice Set H5P może wykorzystać te scenariusze z objaśnieniem po każdej odpowiedzi; pakiet binarny i test dostępności nadal oczekują na wykonanie. Do czasu weryfikacji importu korzystaj z ćwiczeń tekstowych, nie zakładając poprawności działania odtwarzacza.
+
+## 7.9.12. Materiały i źródła
+
+Tekst kampanii CDC [2] nadaje się do ćwiczenia opisu objawu, a polski materiał [1] do sprawdzenia, co powiedzieć przy wezwaniu pomocy. Dla każdej sceny uczestnik może wskazać zdanie opisujące objaw, unikając wpisywania pewnej etiologii. Plakaty i film z alternatywą tekstową wykorzystano w pracowni IV.
 
 1. Pacjent.gov.pl. Kiedy wezwać karetkę [Internet; cyt. 4 gru 2026]. [Informacja dla osób w Polsce](https://pacjent.gov.pl/kiedy-wezwac-karetke).
 2. Centers for Disease Control and Prevention. Urgent Maternal Warning Signs and Symptoms. HEAR HER [Internet; cyt. 4 gru 2026]. [Materiał edukacyjny USA](https://www.cdc.gov/hearher/maternal-warning-signs/index.html).
@@ -83,3 +153,6 @@ Tekst kampanii CDC [2] nadaje się do ćwiczenia opisu objawu, a polski materia�
 6. Endocrine Society. Hormone replacement in hypopituitarism guideline resources [Internet; cyt. 4 gru 2026]. [Ocena centralnej niedoczynności tarczycy i kontekst ciąży](https://www.endocrine.org/clinical-practice-guidelines/hormone-replacement-in-hypopituitarism).
 7. Gei-Guardia O, Soto-Herrera E, Gei-Brealey A, Chen-Ku CH. Sheehan syndrome in Costa Rica: clinical experience with 60 cases. Endocr Pract. 2011;17(3):337–344. [Oryginalna seria kliniczna](https://pubmed.ncbi.nlm.nih.gov/21041170/).
 8. National Institute for Health and Care Excellence. Diabetes in pregnancy: management from preconception to the postnatal period. NG3 [Internet; cyt. 4 gru 2026]. [Rozdział 1.6](https://www.nice.org.uk/guidance/ng3/chapter/recommendations#postnatal-care).
+
+9. CDC. [Posters and Handouts](https://www.cdc.gov/hearher/campaign-resources/posters-handouts.html). 2024. Weryfikacja 26.12.2026.
+10. CDC. [Hear Personal Stories](https://www.cdc.gov/hearher/personal-stories/index.html). 2024. Weryfikacja 26.12.2026.

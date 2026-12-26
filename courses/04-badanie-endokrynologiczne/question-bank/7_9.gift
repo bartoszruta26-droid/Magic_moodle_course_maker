@@ -45,3 +45,27 @@
 ~Wystarczy znać nazwę poradni#Nazwa poradni nie potwierdza stanu przekazu.
 ~Potwierdzenia nie zapisuje się przy współpracy zespołów#Status odbioru ma znaczenie dla ciągłości opieki.
 }
+
+::END_07_09_09::Wiek ciąży w dniu 2 czerwca wynosi 24 tygodnie i 3 dni. Jaki wiek wynika w dniu 9 czerwca przy niezmienionym datowaniu? {
+=25 tygodni i 3 dni#Minęło siedem dni.
+~24 tygodnie i 3 dni#Pominięto upływ czasu.
+~26 tygodni i 3 dni#Dodano dwa tygodnie zamiast jednego.
+}
+
+::END_07_09_10::Poród nastąpił 3 maja o 22.30, kontakt 5 maja o 08.15. Ile czasu upłynęło? {
+~24 godziny#Pominięto dodatkowy odstęp.
+=33 godziny i 45 minut#Od 3 do 4 maja minęła doba, potem 9 godzin i 45 minut.
+~48 godzin#Nie uwzględniono godzin zdarzeń.
+}
+
+::END_07_09_11::Na karcie widnieje znana choroba tarczycy, a obecnie nasilona duszność po porodzie. Jak rozumieć dopisek, że to stres? {
+~Jako potwierdzenie rozpoznania#Dopisek nie potwierdza etiologii.
+~Jako powód do odroczenia pomocy#Nowy objaw wymaga pilnej oceny.
+=Jako niepotwierdzoną interpretację, która nie zmniejsza pilności#Historia nie wyjaśnia automatycznie nowego objawu.
+}
+
+::END_07_09_12::Osoba zgłasza początek objawów między 06.00 a 07.00, kontakt o 08.10. Jaki przedział należy udokumentować? {
+=Od około 70 do 130 minut#Nie znamy dokładnego początku.
+~Dokładnie 70 minut#To tylko najkrótszy możliwy odstęp.
+~Dokładnie 130 minut#To tylko najdłuższy możliwy odstęp.
+}
