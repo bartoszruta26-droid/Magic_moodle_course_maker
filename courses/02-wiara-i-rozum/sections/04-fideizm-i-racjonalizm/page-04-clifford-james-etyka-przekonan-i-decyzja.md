@@ -161,3 +161,123 @@ Rubryka nie służy ocenie przekonań osobistych ani zmianie ocen w Moodle.
 Adresy i opisy sprawdzono 25.12.2026. Nie poświadczamy obejrzenia pełnych nagrań. Rosyjskie, czeskie i słowackie materiały wymagają osobnej weryfikacji. Nie kopiujemy zasobów. Wszystkie zadania można wykonać z wykorzystaniem niniejszej strony oraz tekstów źródłowych.
 
 **Wniosek:** odpowiedzialna wiara i odpowiedzialne myślenie wymagają uczciwego rozróżnienia racji, rodzajów decyzji, granic wiedzy i wpływu przekonań na innych. Nie każde działanie wymaga pewności, lecz żądanie pewności nie może być zastąpione deklaracją bez podstaw.
+
+## 9. 🧪 Pracownia granic rzeczywistej opcji: komu, w jakim zakresie i na jak długo?
+
+Ten warsztat rozwija warunki Jamesa z sekcji 3, nie zastępując przykładu z sekcji 6. Wcześniejsza lekcja podała definicje i jeden przypadek porównania z Cliffordem. Tutaj rozważamy trudniejsze zagadnienie: po czym poznać, czy możliwość jest rzeczywiście doniosła i wymuszona dla określonej osoby, a nie tylko nazwana tak przez organizatora? Kiedy niepodjęcie działania powoduje utratę okazji, czy oznacza to już utratę możliwości zachowania otwartego sądu? Jak odróżnić twierdzenie o praktycznym wyborze od twierdzenia o cudzym obowiązku?
+
+Cele: odtworzyć przestrzeń możliwości z fikcyjnego opisu; wykryć ukrytą trzecią drogę lub zmianę pytania; odróżnić doniosłość dla danej osoby od samej wyjątkowości okazji; zidentyfikować, co może zostać poznane dopiero poprzez dobrowolny udział; wskazać, kiedy ktoś zmienia filozoficzne przyzwolenie na niedopuszczalny nacisk wobec innej osoby. Ocena dotyczy rozumowania, nie oceny religijności, przekonań, odwagi ani charakteru ucznia. Nie wykonujemy żadnych rzeczywistych zapisów, deklaracji lub działań na zewnątrz.
+
+### 9.1. Krótka teoria: węższy zakres pytania
+
+James w części I eseju [The Will to Believe](https://www.gutenberg.org/files/26659/26659-h/26659-h.htm) określa żywość hipotezy względem osoby, do której jest skierowana. To ważne: możliwość logicznie opisywalna nie musi być realną możliwością przyjęcia dla każdego człowieka. Również duża waga wydarzenia nie oznacza, że istnieją tylko dwie możliwości. Trzy cechy — żywość, wymuszenie i doniosłość — należy badać łącznie, względem dokładnie określonej opcji. W części IV James przedstawia swoją tezę o roli pozaintelektualnych aspektów życia w decyzji dotyczącej rzeczywistej opcji, która nie daje się rozstrzygnąć samymi racjami intelektualnymi. Jego stanowisko jest przedmiotem sporu filozoficznego. Nie jest uniwersalną regułą, zgodnie z którą dowolny brak pewności upoważnia do przyjęcia dowolnego sądu.
+
+Wymuszenie ma dwa znaczenia, których w tym kontekście nie wolno mieszać. Po pierwsze, przymus ze strony innej osoby może być niesprawiedliwy i nie jest argumentem poznawczym. Po drugie, ograniczenie możliwości przez nieodwracalną sytuację może sprawić, że niewybranie działania także ma skutki. W drugim znaczeniu ktoś nie musi być zmuszany przez człowieka. Dlatego istotne jest dokładne zdanie, które stanowi przedmiot decyzji. Zapytać, czy wejść do sali przed jej zamknięciem, to nie to samo, co zapytać, czy teza wygłaszana w tej sali jest prawdziwa. W obu przypadkach zegar jest ten sam, ale przedmiot i konsekwencje sądu są różne.
+
+W części IX–X James omawia okoliczności, w których nasze zaufanie lub współdziałanie mogą mieć udział w powstaniu pewnych relacji społecznych. W takim przypadku racje za dobrowolnym podjęciem współpracy mogą różnić się od racji za twierdzeniem, że jej powodzenie już zostało udowodnione. Udział tworzy warunek uzyskania niektórych doświadczeń, lecz nie gwarantuje ich wyniku. Nie wolno przenosić tej zależności na fakty, których istnienie nie zależy od decyzji osoby. Otwarcie nieznanej książki umożliwia poznanie treści, ale nie powoduje powstania wcześniej wydrukowanego zdania. Wspólne napisanie nowego tekstu jest inną sytuacją.
+
+Cliffordowska odpowiedzialność nadal przypomina o nieignorowaniu dostępnych dowodów, zwłaszcza gdy wypowiedź dotyczy innych. W części II–III jego eseju [The Ethics of Belief](https://ifac.univ-nantes.fr/IMG/pdf/clifford_ethics.pdf) znaczenie ma także krytyczna ocena podstaw świadectwa i granic wnioskowania. Dydaktycznie łączymy te pytania w kartę analizy: czyj wybór, jaki przedmiot, jakie alternatywy, jakie dostępne racje, jaka nieodwracalna konsekwencja i czego wybór wciąż nie dowodzi. Nie jest to wspólna teoria obu autorów, lecz autorskie narzędzie do porównania ich argumentów.
+
+Katolicka nauka o wolności wiary stanowi osobny poziom źródłowy. Deklaracja Soboru Watykańskiego II [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), szczególnie nr 2–3 i 10, wiąże wolność religijną z godnością osoby oraz dobrowolnym charakterem odpowiedzi wiary. KKK 156–160 wyjaśnia znaczenie autorytetu Boga objawiającego i racji wiarygodności. To nauczanie Kościoła, a nie pogląd sformułowany przez Jamesa. Nasz warsztat nie orzeka o osobistym sumieniu, statusie religijnym ani uprawnieniach konkretnej organizacji. Nie wyprowadza z dokumentów żadnej normy prawa państwowego i nie wymaga od uczestnika złożenia deklaracji.
+
+### 9.2. Cztery stanowiska praktyczne — karty graniczne
+
+Pracujemy na fikcyjnych komunikatach z nieistniejącej „Pracowni Racji”. Rozdaj kartonik z polami: osoba P, pytanie Q, opis alternatyw, skutek czekania, dostępna informacja, granica wniosku. Przy pracy w parach jedna osoba czyta tekst karty, druga sprawdza poprawność rekonstrukcji. Nie opisują swoich rzeczywistych przekonań. Każde stanowisko kończy się krótkim zdaniem o tym, czego nie wykazano. Nie wolno wpisywać do tabeli informacji o czyjejś psychice, intencjach lub osobistym światopoglądzie na podstawie samego zachowania.
+
+**A. Zegar nie zmienia pytania.**
+
+Karta A1: „W fikcyjnym archiwum można dziś odczytać rękopis Z. Jutro będzie dostępna jego pełna kopia. Osoba X chce ustalić brzmienie jednego akapitu”. Karta A2: „W innym modelu archiwum dziś umożliwiono jedyne spotkanie z twórcą nowej wystawy. Nie zaplanowano ponownego spotkania ani rejestracji. Nie wiadomo, czy spotkanie przyniesie odpowiedź na konkretne pytanie X”. Karta A3: „Organizator wymaga, aby chcący wysłuchać wykładu uznali jego główną tezę za prawdziwą przed wysłuchaniem argumentów”.
+
+Dla A1 oddziel okazję zobaczenia oryginalnego nośnika od celu odczytania akapitu. Jeżeli ten sam akapit będzie zawarty w kompletnej kopii, to niewykorzystanie okazji dzisiaj nie musi uniemożliwić uzyskania informacji jutro. Załóżmy, że X nie interesuje się materialnymi cechami rękopisu. Wtedy nie ma podstawy do ogłoszenia, że musi podjąć decyzję o prawdziwości akapitu w chwili dostępu do oryginału. Gdyby jego cel dotyczył papieru, tuszu lub cech egzemplarza nieuchwytnych w kopii, wniosek o utracie okazji mógłby być inny. Uczestnik ma jawnie zapisać ten warunek, a nie zmieniać go w trakcie dyskusji.
+
+Dla A2 odróżnij utratę tego konkretnego spotkania od utraty każdej przyszłej możliwości zbadania pytania. Pierwszą konsekwencję przewiduje opis karty; drugiej nie potwierdza. Doniosłość pozostaje zależna od celu i sytuacji X, a udział nie dowodzi prawdziwości odpowiedzi. Jeśli X traktuje spotkanie jako mało istotne, nie wolno narzucić mu etykiety doniosłości. Jeżeli natomiast bardzo zależy mu na osobistym poznaniu autora, możliwość jest dla niego ważniejsza. To nadal pytanie o praktyczny wybór dotyczący wydarzenia, nie rozstrzygnięcie każdego pytania o prawdę.
+
+A3 analizujemy oddzielnie. Warunek postawiony przez organizatora nie stanowi racji na rzecz prawdziwości tezy. Zaproponuj alternatywę edukacyjną: wysłuchać argumentu bez deklarowania zgody, jeśli organizator to umożliwia, albo przeanalizować dobrowolnie dostępny materiał tekstowy. Jeżeli organizator odmawia, praktyczna możliwość udziału może zniknąć, ale z tego nie wynika obowiązek przyjęcia sądu. 
+
+**Modelowy zapis:** „Nieodwracalna utrata okazji do spotkania nie daje dowodu prawdziwości tezy. W A1 cel poznawczy może być zachowany poprzez kopię, w A2 wygasa konkretna okazja, w A3 warunek deklaracji jest odrębnym wymogiem organizatora”. Zespół ma przypisać do każdego zdania zakres, w którym jest ono prawdziwe w modelu. Następnie opracowuje jeden kontrprzykład pokazujący, że zmiana celu (np. poznanie cechy egzemplarza zamiast treści zdania) może zmienić klasyfikację tej samej sytuacji.
+
+**B. Trzecia droga ukryta w formie pytania.**
+
+Na tablicy fikcyjnego seminarium widnieje: „Czy popierasz tezę T? TAK / NIE”. Osoba Y nie chce jej przyjąć przed lekturą źródła, ale też nie ma wystarczających racji, aby uznać ją za fałszywą. Zespół przygotowuje trzy karty: przyjmuję T, przyjmuję zaprzeczenie T, wstrzymuję się od sądu. Rozróżnienie między twierdzeniem a zaprzeczeniem dotyczy treści zdania; wymienione karty dotyczą postawy wobec treści. Nie ma sprzeczności między tym, że T może być prawdziwa albo fałszywa, a tym, że Y nie przyjmuje aktualnie żadnego z tych dwóch sądów.
+
+Przygotuj drugą tabelę opisującą decyzje o udziale w wydarzeniu: uczestniczę, nie uczestniczę, pytam o termin kolejnego wydarzenia. Jeżeli wydarzenie jest jednorazowe i nadszedł moment rozpoczęcia, brak udziału jest praktycznie jedną z możliwości. Nadal nie dowodzi, że Y przyjęła zaprzeczenie tezy. Jeśli natomiast zaproszenie dotyczy udziału dopiero za miesiąc i wcześniej dostępne będą źródła, można odroczyć obie decyzje. W tej sytuacji formularz o dwóch polach nie jest argumentem, że faktycznie wyczerpano wszystkie możliwości poznawcze. Wątpliwość dotyczy układu opcji, nie obowiązywania zasady niesprzeczności.
+
+| Pytanie | Możliwości w modelu | Czego nie wnioskujemy |
+|---|---|---|
+| Czy Y przyjmuje T? | tak, zaprzeczenie T, brak rozstrzygnięcia | Brak rozstrzygnięcia nie jest afirmacją zaprzeczenia. |
+| Czy Y dziś uczestniczy? | uczestniczy, nie uczestniczy | Nieuczestniczenie nie ustala sądu o T. |
+| Czy Y może wrócić do źródeł? | opis karty przewiduje dostęp | Dostęp do tekstu nie potwierdza automatycznie jego tezy. |
+
+**Rozwiązanie modelowe:** „Pytanie o sąd nie jest identyczne z pytaniem o obecność. Jeżeli termin dotyczy wydarzenia, może wymagać praktycznej decyzji. Wypowiedź o prawdziwości T pozostaje nierozstrzygnięta, dopóki brak odpowiednich racji”. Poproś drugą parę, by spróbowała podważyć tę odpowiedź poprzez zmianę jednego założenia: źródło przestaje być dostępne lub wydarzenie okazuje się powtarzalne. Po zmianie trzeba ponownie sprawdzić strukturę możliwości, nie przepisywać bez namysłu pierwszej odpowiedzi.
+
+**C. Możliwość uzyskania doświadczenia a powstanie przedmiotu.**
+
+W fikcyjnej pracowni są dwa zamknięte, wcześniej przygotowane arkusze i jeden pusty arkusz wspólnej pracy. Karta C1: osoba Z otwiera przygotowany arkusz, aby odczytać znajdujący się tam tekst. Karta C2: dwie osoby wspólnie piszą nowy tekst, każda samodzielnie podejmuje decyzję o uczestnictwie. Karta C3: osoba Z chce zapewnić pozostałych, że wspólny tekst będzie dobry, choć nie został jeszcze napisany. Rozrysuj dwa modele: w C1 tekst → odczyt; w C2 dobrowolny udział i wspólna praca → możliwość powstania nowego tekstu. Następnie dopisz w C3 oddzielną ramkę z twierdzeniem o przyszłej jakości.
+
+W C1 decyzja o otwarciu nie jest przyczyną wcześniejszej zawartości. Otwierający uzyskuje sposobność sprawdzenia, co przygotowano. W C2 dobrowolna praca może być jednym z warunków powstania konkretnego tekstu. Bez niej ten tekst nie powstanie w tej formie, ale nie możemy zagwarantować, jaki będzie rezultat. Każda osoba zachowuje własną decyzję dotyczącą współpracy. Jeżeli jedna chce odstąpić, druga nie nabywa z tego powodu prawa do wymuszania udziału. W C3 obietnica jakości wykracza poza to, co potwierdza sam fakt rozpoczęcia. Zapis „zamierzamy pracować nad wspólnym tekstem” jest skromniejszy i sprawdzalny, niż „tekst na pewno dowiedzie naszej tezy”.
+
+Zaznacz na obu schematach miejsce, w którym pojawiają się nowe racje: odczyt przygotowanego arkusza może potwierdzić jego zawartość; ocena stworzonego razem tekstu może dopiero ujawnić jego cechy. W drugim przypadku wynik nie był dostępny w tej postaci przed działaniem. To przybliżony model służący do rozróżnienia dwóch typów sytuacji omawianych przez Jamesa. Nie oznacza, że sama wiara tworzy dowolny fakt, ani nie jest dowodem ontologicznym dotyczącym Boga. To granica analogii, którą każda grupa musi umieścić w swoim rozwiązaniu.
+
+**D. Czy wolno przekształcić dopuszczenie w nakaz?**
+
+Fikcyjna karta D1: „Autor filozoficzny przedstawia argument, że w niektórych szczególnych warunkach nierozstrzygnięta przez intelekt opcja może dopuścić udział w decyzji innych aspektów życia”. D2: „Organizator twierdzi, że każdy uczestnik ma zatem obowiązek wybrać jego pogląd”. D3: „Drugi organizator uważa, że skoro każdy ma wolność wyboru, wszystkie twierdzenia są w tym samym stopniu uzasadnione”. Zadanie polega na wpisaniu do trzech kolumn: twierdzenie o uprawnieniu, twierdzenie o przymusie, twierdzenie o racjach. D1 dotyczy filozoficznego uprawnienia w sprecyzowanych warunkach. D2 pomija te warunki i przenosi rozstrzygnięcie na innych. D3 miesza wolność z oceną epistemiczną.
+
+**Modelowy komunikat:** „Argument Jamesa nie przyznaje organizatorowi prawa do wymagania deklaracji. Wolność uczestnika nie eliminuje pytania o racje. Katolickie nauczanie o wolności religijnej, omawiane osobno na podstawie Dignitatis humanae, nie jest tożsame z filozoficzną teorią warunków uprawnionego przekonania”. Napisz alternatywną wersję zaproszenia: „Analizujemy argumenty z dwóch źródeł. Możesz przedstawić krytykę, odtworzyć argument bez zgody lub zawiesić sąd. Ocena dotyczy wierności rekonstrukcji”. Nie publikujemy zaproszenia; jest ćwiczeniem papierowym. Następnie wskaż, w którym miejscu zapis chroni wolność wypowiedzi i w którym utrzymuje kryterium argumentacyjne.
+
+### 9.3. Ćwiczenia samodzielne, klucz i rubryka
+
+1. Na kartce X można poznać odpowiedź dziś albo w poniedziałek. Dziś dostępny jest wyłącznie oryginalny nośnik, w poniedziałek pełna kopia treści. Wskaż dwa odrębne cele, dla których doniosłość utraty okazji może być różna.
+2. Fikcyjna osoba rezygnuje z udziału w jednorazowym wydarzeniu, lecz nie rozstrzyga tezy wykładu. Rozpisz dwa pytania i ich możliwe odpowiedzi. Czy można z rezygnacji wywnioskować przyjęcie zaprzeczenia tezy?
+3. Porównaj odkrycie wcześniej wydrukowanego zdania z napisaniem nowej notatki we współpracy. Zaznacz, gdzie działanie może tworzyć warunek powstania przedmiotu, a gdzie umożliwia dostęp do istniejącej treści. Podaj ograniczenie analogii.
+4. Redaktor fikcyjnego materiału pisze: „James uzasadnił, że wszyscy muszą przyjąć wybrane przekonanie bez dowodu”. Popraw to zdanie i objaśnij różnicę między filozoficznym uprawnieniem a katolicką nauką o dobrowolności aktu wiary.
+
+**Klucz:** 1. Poznanie materialnej własności jedynego oryginału może wymagać obecności dziś; poznanie zdania może być możliwe poprzez kopię w poniedziałek. Nie przesądzamy doniosłości dla osoby bez wskazania jej celu. 2. Pytanie praktyczne: uczestniczyć albo nie. Pytanie epistemiczne: przyjmować tezę, przyjmować jej zaprzeczenie lub wstrzymać się. Rezygnacja nie dowodzi zaprzeczenia. 3. Otwarcie gotowego arkusza umożliwia odczytanie; wspólne pisanie może współtworzyć nowy tekst. Żaden przypadek nie dowodzi, że przyjęcie sądu może dowolnie zmieniać istniejące fakty. 4. James rozpatruje szczególne rzeczywiste opcje nierozstrzygnięte dostępnymi racjami intelektualnymi, nie znosi znaczenia dowodów ani nie ustanawia przymusu. Katolicka nauka odnosi wolność odpowiedzi do Objawienia i godności osoby. Podobieństwo w trosce o wolność nie jest identycznością podstaw.
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt | 3 pkt |
+|---|---|---|---|---|
+| A: cel i okazja | brak | jeden cel | oba | oba i granica doniosłości |
+| B: dwa pytania | miesza | jedno | oba | oba i poprawny wniosek |
+| C: dwa modele | brak | jeden | oba | oba oraz ograniczenie analogii |
+| D: status źródła | miesza | rozpoznaje problem | poprawny opis Jamesa | James i odrębna doktryna |
+
+Razem 12 punktów. Ocena dotyczy poprawności rekonstrukcji. Uczestnik może wykonać zadanie bez ujawniania osobistych poglądów w formie tabeli, ustnie lub w czterech krótkich akapitach. Prowadzący nie zmienia kryterium w zależności od deklarowanej tożsamości.
+
+### 9.4. Wizualizacja i scenariusz dostępnej interakcji
+
+```mermaid
+flowchart TD
+ A["Czyje pytanie i jakie hipotezy?"] --> B["Sprawdz alternatywy i co znika po odroczeniu"]
+ B --> C["Oddziel nieodwracalna okazje od trwałej prawdy"]
+ C --> D["Czy racje rozstrzygaja pytanie teraz?"]
+ D --> E["Zapisz zakres dopuszczenia lub zawieszenia"]
+ E --> F["Nie zmieniaj uprawnienia w nakaz dla innych"]
+```
+
+**Tekst alternatywny:** kolejno identyfikujemy osobę i przedmiot, alternatywy oraz konsekwencję odroczenia, odróżniamy utratę okazji od prawdziwości, sprawdzamy racje dostępne obecnie, zapisujemy zakres dopuszczenia lub zawieszenia, nie przekształcamy uprawnienia w cudzy nakaz.
+
+![Cztery karty granic rzeczywistej opcji: okazja, postawa, przedmiot i wolność](james-granice-opcji.svg)
+
+*Podpis:* autorska plansza w czterech panelach, opracowana dla przykładów A–D. Tekstowy odpowiednik znajduje się na kartach powyżej i w tabeli scenariusza.
+
+**H5P — NIEOPERACYJNA SPECYFIKACJA.** Proponowany typ bogatszej aktywności: Course Presentation z stopniowym odsłanianiem paneli i pytaniami wyboru; dodatkowo Image Hotspots, jeżeli właściwy wariant jest dostępny na platformie. Nie potwierdzono lokalnego zgodnego wzoru tych bibliotek, więc nie zapisano pliku .h5p, nie deklaruje się animacji ani renderu. Poniższe sześć ekranów stanowi pełną specyfikację do przyszłej realizacji wraz z oryginalną planszą SVG.
+
+| Ekran i faza | Działanie uczestnika | Feedback poprawny / błędny | Równoważnik tekstowy |
+|---|---|---|---|
+| 1. Cel — panel A | Wybiera treść albo nośnik jako cel. | Pełna kopia może zachować treść / Nie przyjmuj, że kopia zachowuje każdą materialną cechę. | Karta A1. |
+| 2. Oś czasu | Odsłania dzisiejszą i przyszłą okazję, wskazuje co wygasa. | Wygasa konkretne spotkanie / Nie utożsamiaj z utratą każdej przyszłej informacji. | Karty A1–A2. |
+| 3. Dwa pytania — panel B | Rozdziela karty sądu od kart uczestnictwa. | Brak udziału nie jest zaprzeczeniem / Formularz dwóch odpowiedzi nie wyczerpuje postaw epistemicznych. | Tabela B. |
+| 4. Dwa modele — panel C | Wybiera, gdzie powstaje tekst, a gdzie jest odczytywany. | Działanie ma odmienne role / Nie przypisuj mu mocy zmiany wszystkich faktów. | Karty C1–C3. |
+| 5. Granice — panel D | Wybiera komunikat bez nakazu wiary. | Uprawnienie nie jest przymusem / Wolność nie dowodzi równości uzasadnień. | Karty D1–D3. |
+| 6. Synteza | Wpisuje dwa rozróżnienia i jedno ograniczenie. | Zgodne z kluczem / Wróć do właściwej karty i uzupełnij zakres. | Klucz 9.3. |
+
+Progresywne przejścia powinny odsłaniać odrębne pytania, a nie polegać na ozdobnym ruchu. Każdy etap wybierany ręcznie, bez migotania, bez wymogu czasowego i bez automatycznego dźwięku. Wersja klawiaturowa wymaga sprawdzenia kolejności fokusu, komunikatów i przycisku powrotu. Jeśli karta jest niedostępna, uczniowi wystarcza równoważny tekst i klucz powyżej. Test importu i faktyczne działanie pozostają do wykonania.
+
+### 9.5. Uzupełniające źródła i materiały wielojęzyczne
+
+Tekst źródłowy Jamesa i Clifforda oraz oficjalny dokument soborowy są wskazane w 9.1. Poniżej pomocnicze publiczne multimedia, wyłącznie odsyłacze (metadane sprawdzone 26.12.2026). Nie odtwarzano pełnych filmów; nie potwierdzono licencji otwartej, napisów ani dostępności regionalnej. Nie kopiujemy nagrania, głosu, muzyki, grafiki lub przekładów.
+
+- [William James His Life and Philosophy](https://www.youtube.com/watch?v=qSJnEFEtGJc) — Wesley Cecil, wykład Peninsula College, USA, 2012 (dokładnej daty nie zweryfikowano), EN według tytułu/opisu. Pytanie: gdzie kontekst historyczny wspiera zrozumienie autora, a gdzie pozostaje interpretacją?
+- [William James, aula 7, pragmatismo](https://www.youtube.com/watch?v=01S6qKbWDgs) — Rogério P. Severo, seminarium filozoficzne UFRGS, Brazylia, 03.07.2024, publikacja 07.07.2024, PT według metadanych. Pytanie: jak odróżnić kontekst pragmatyzmu od ścisłego warunku rzeczywistej opcji w tekście źródłowym?
+- [William James and the Sick Soul](https://www.hds.harvard.edu/news/2023/3/3/video-william-james-and-sick-soul) — Harvard Divinity School, John Kaag, USA, zapis wykładu opublikowany 03.03.2023, EN. Materiał poszerza kontekst filozoficzny; nie jest poradą zdrowotną ani źródłem szczegółowej definicji opcji. Pytanie: jak oddzielić analizę wartości życia od oceny prawdziwości zdania?
+
+**Wniosek warsztatu:** w analizie rzeczywistej opcji należy chronić zakres pytania oraz wolność osoby, której ono dotyczy. Możliwość utracenia konkretnego doświadczenia, dostępność racji, praktyczny udział i prawdziwość twierdzenia nie są tym samym. Dobra odpowiedź pokazuje warunki swojego wniosku, a nie wymusza cudzą zgodę.

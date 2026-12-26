@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Cztery karty granic rzeczywistej opcji</title>
+<desc id="desc">Panel A oddziela okazję dziś od dostępu jutro do kopii; B rozdziela decyzję o udziale od sądu tak, nie lub zawieszenie; C odróżnia odczyt gotowego tekstu od wspólnego tworzenia tekstu; D przeciwstawia uprawnienie do decyzji nakazowi dla innej osoby. Cztery panele nie stanowią dowodu prawdziwości wybranego sądu.</desc>
+<rect width="1000" height="620" rx="24" fill="#f3f6fa"/>
+<rect width="1000" height="90" rx="24" fill="#18354b"/>
+<g font-family="system-ui, sans-serif" fill="#fff"><text x="35" y="41" font-size="29" font-weight="700">Rzeczywista opcja: cztery kontrole</text><text x="35" y="70" font-size="17">Zmień jedno założenie, sprawdź zakres wniosku</text></g>
+<g font-family="system-ui, sans-serif" fill="#18354b">
+<rect x="28" y="110" width="460" height="214" rx="16" fill="#fff" stroke="#7993a5" stroke-width="2"/>
+<text x="48" y="143" font-size="24" font-weight="700">A · Cel i okazja</text>
+<rect x="50" y="161" width="172" height="66" rx="10" fill="#d5e9f6"/><rect x="288" y="161" width="172" height="66" rx="10" fill="#daeede"/>
+<text x="65" y="189" font-size="19" font-weight="700">DZIŚ</text><text x="65" y="213" font-size="16">oryginał</text>
+<path d="M225 194 H281 l-9 -7 M281 194 l-9 7" fill="none" stroke="#18354b" stroke-width="3" stroke-linecap="round"/>
+<text x="303" y="189" font-size="19" font-weight="700">JUTRO</text><text x="303" y="213" font-size="16">kopia treści</text>
+<text x="50" y="267" font-size="18">Czego dotyczy cel: nośnika czy treści?</text><text x="50" y="294" font-size="16">Kopia nie zachowuje każdej cechy egzemplarza.</text>
+<rect x="512" y="110" width="460" height="214" rx="16" fill="#fff" stroke="#7993a5" stroke-width="2"/>
+<text x="532" y="143" font-size="24" font-weight="700">B · Dwa pytania</text>
+<rect x="534" y="165" width="416" height="54" rx="10" fill="#d5e9f6"/>
+<text x="547" y="188" font-size="16" font-weight="700">UDZIAŁ</text><text x="655" y="188" font-size="18">tak / nie</text><text x="547" y="208" font-size="14">decyzja o wydarzeniu</text>
+<rect x="534" y="230" width="416" height="60" rx="10" fill="#f5e6be"/>
+<text x="547" y="253" font-size="16" font-weight="700">SĄD</text><text x="655" y="253" font-size="18">T / nie-T / zawieszenie</text><text x="547" y="277" font-size="14">postawa wobec zdania</text>
+<rect x="28" y="344" width="460" height="248" rx="16" fill="#fff" stroke="#7993a5" stroke-width="2"/>
+<text x="48" y="377" font-size="24" font-weight="700">C · Odczyt lub tworzenie</text>
+<rect x="50" y="397" width="125" height="51" rx="8" fill="#d5e9f6"/><rect x="291" y="397" width="168" height="51" rx="8" fill="#daeede"/>
+<text x="62" y="428" font-size="17">gotowy tekst</text><path d="M186 423 H280 l-9 -7 M280 423 l-9 7" fill="none" stroke="#18354b" stroke-width="3"/>
+<text x="305" y="428" font-size="17">odczyt</text>
+<rect x="50" y="464" width="125" height="51" rx="8" fill="#d5e9f6"/><rect x="291" y="464" width="168" height="51" rx="8" fill="#daeede"/>
+<text x="62" y="495" font-size="17">współpraca</text><path d="M186 490 H280 l-9 -7 M280 490 l-9 7" fill="none" stroke="#18354b" stroke-width="3"/>
+<text x="305" y="495" font-size="17">nowy tekst</text><text x="50" y="552" font-size="16">Udział nie gwarantuje wyniku ani prawdy.</text>
+<rect x="512" y="344" width="460" height="248" rx="16" fill="#fff" stroke="#7993a5" stroke-width="2"/>
+<text x="532" y="377" font-size="24" font-weight="700">D · Wolność i racje</text>
+<rect x="534" y="397" width="416" height="67" rx="8" fill="#daeede"/>
+<text x="548" y="423" font-size="18" font-weight="700">UPRAWNIENIE</text><text x="548" y="446" font-size="16">określona osoba, określone warunki</text>
+<rect x="534" y="477" width="416" height="67" rx="8" fill="#f5e6be"/>
+<text x="548" y="503" font-size="18" font-weight="700">NIE JEST NAKAZEM</text><text x="548" y="526" font-size="16">dla cudzej deklaracji lub sumienia</text>
+<text x="534" y="571" font-size="15">Wolność nie usuwa pytania o uzasadnienie.</text>
+</g></svg>
