@@ -159,7 +159,7 @@ Nie wystawiaj punktów za wyznanie religijne, przekonanie filozoficzne ani posł
 
 Zanim oddasz esej, wpisz w kartę pięć konkretnych decyzji redakcyjnych: jaki wniosek był początkowo zbyt szeroki, na czym polega jego zawężenie, które źródło pozwoliło wykryć problem, jaki kontrargument pozostaje nierozstrzygnięty i jaka umiejętność może zostać zastosowana w następnym projekcie. W przypadku braku zmiany nie wymyślaj korekty tylko po to, aby wypełnić kartę. Wskaż realny element, którego nie udało się jeszcze zweryfikować, oraz zaplanuj następny krok.
 
-Sześć końcowych pytań do samokontroli: czy różnica metod dowodzi sprzeczności sądów; czy wyjaśnienie mechanizmu automatycznie wyklucza pytanie metafizyczne; czy z niepełności modelu wynika prawdziwość dowolnego światopoglądu; czy metafora w źródle religijnym może wymagać oceny rodzaju literackiego; czy reprodukcja obrazu potwierdza wszystkie przypisywane mu informacje historyczne; czy niezgoda recenzenta oznacza niezaliczenie pracy. Odpowiedzi: nie, nie, nie, tak, nie, nie. Każde rozstrzygnięcie ma być uzupełnione uzasadnieniem wskazującym odpowiednią różnicę pojęć. Zestaw może posłużyć jako projekt H5P; rzeczywisty pakiet pozostaje do przygotowania, nie wpływa na formalne kryteria egzaminu.
+Sześć końcowych pytań do samokontroli: czy różnica metod dowodzi sprzeczności sądów; czy wyjaśnienie mechanizmu automatycznie wyklucza pytanie metafizyczne; czy z niepełności modelu wynika prawdziwość dowolnego światopoglądu; czy metafora w źródle religijnym może wymagać oceny rodzaju literackiego; czy reprodukcja obrazu potwierdza wszystkie przypisywane mu informacje historyczne; czy niezgoda recenzenta oznacza niezaliczenie pracy. Odpowiedzi: nie, nie, nie, tak, nie, nie. Każde rozstrzygnięcie ma być uzupełnione uzasadnieniem wskazującym odpowiednią różnicę pojęć. Zestaw rozwinięto w interaktywnym H5P w §12; nie wpływa na formalne kryteria egzaminu.
 
 
 ## 11. Pracownia G: porównanie dwóch wersji tej samej tezy
@@ -176,6 +176,23 @@ Zespół przygotowuje krótką rozmowę dwóch fikcyjnych osób, które mają od
 
 Dokument końcowy zawiera wyłącznie fikcyjne oznaczenia, trzy twierdzenia, ich uzasadnienia i otwarte pytanie. Nie ocenia się osób na podstawie przyjętej roli. Prowadzący sprawdza poprawność rekonstrukcji, wystarczalność przesłanek i sposób oznaczenia granic wniosku. Wiedza z kursu staje się w ten sposób ćwiczoną umiejętnością: rozpoznawaniem, czy rzeczywiście wiemy, na jakiej podstawie wypowiadamy określone zdanie.
 
+
+## 12. Pracownia H: przegląd argumentacji przed oddaniem projektu
+
+[Interaktywny H5P – przegląd argumentacji](h5p/przeglad_syntezy.h5p) (648620 B) obejmuje klikaną infografikę, cztery ręcznie wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz sześć pytań opartych na końcowych kartach z §10. Każda odpowiedź otrzymuje indywidualne objaśnienie. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu działania w Moodle. Tabela stanowi alternatywę tekstową dla grafiki i animacji.
+
+| Pole | Zadanie |
+| --- | --- |
+| Pytanie | Zdefiniuj problem i zakres pojęć |
+| Dowody | Określ właściwe źródło, przesłanki i rodzaj twierdzenia |
+| Synteza | Zapisz wniosek oraz uczciwie przedstaw zastrzeżenie |
+| Refleksja | Wskaż dalsze pytanie, respektując wolność rozmówcy |
+
+Dodatkowe ćwiczenie polega na porównaniu [NASA – Universe Glossary, hasło big bang](https://science.nasa.gov/universe/glossary-3/a-g/) [6] z nr 48 [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Pierwsze źródło objaśnia model kosmologiczny, drugie dotyczy głębokiej relacji wiary i filozofii przy zachowaniu autonomii. Student zapisuje po jednym pytaniu, na które dany tekst odpowiada, i po jednym, którego sam tekst nie rozstrzyga. Nie musi przyjmować określonej tezy religijnej. Następnie tworzy zdanie pomostowe, wyraźnie oznaczone jako jego własna propozycja, oraz wskazuje dodatkową przesłankę niezbędną do jego obrony. W ramach recenzji drugi student ma sprawdzić, czy zdanie pomostowe nie zostało przypisane autorowi któregokolwiek ze źródeł.
+
+Na końcu zapisz poprawioną tezę, stosowny kontrargument i źródło weryfikacji. Nie musisz rozstrzygnąć każdej wątpliwości; ważne jest jasne odróżnienie wiedzy, interpretacji i otwartego problemu. Ukończenie ćwiczenia H5P nie zastępuje wymagań projektu końcowego.
+
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
@@ -184,5 +201,7 @@ Dokument końcowy zawiera wyłącznie fikcyjne oznaczenia, trzy twierdzenia, ich
 
 4. NASA. [Universe Overview](https://science.nasa.gov/universe/overview/), EN; [Webb Telescope & The Big Bang – Q&A z Johnem Matherem](https://science.nasa.gov/mission/webb/big-bang-q-and-a/), EN.
 5. Wikimedia Commons. [Drzeworyt Flammariona](https://commons.wikimedia.org/wiki/File:Flammarion.jpg), pierwsza publikacja 1888; domena publiczna.
+
+6. NASA. [Universe Glossary A–G, Big Bang](https://science.nasa.gov/universe/glossary-3/a-g/), EN, dostęp 26.12.2026.
 
 Dostęp do źródeł: 24–26.12.2026. Materiał wymaga niezależnej recenzji filozoficznej i teologicznej oraz próby importu Moodle. Nie dodano niesprawdzonych nagrań ani deklaracji wykonania egzaminu.
