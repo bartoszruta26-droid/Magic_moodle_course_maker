@@ -1,0 +1,83 @@
+::NATU991_01_Osie::Wszystkie plansze mają A w O1 i B w O2. Co jest nierozdzielone?
+{
+=Składnik i okno.#Układ nie rozdziela składnika od okresu.
+~Tylko liczba plansz.#Liczba plansz nie wyjaśnia tego problemu.
+~Jedynie etykieta planszy.#Identyfikator nie rozdziela warunków.
+}
+
+::NATU991_02_Kontrast::Średnie O1 4, O2 6,5 przy pełnych parach. Jaka średnia różnica?
+{
+=2,5.#6,5 minus 4 wynosi 2,5.
+~6,5.#To średnia O2, nie różnica.
+~4.#To średnia O1, nie różnica.
+}
+
+::NATU991_03_BA::Kolejność BA. Który składnik jest w O2?
+{
+=A.#BA oznacza B, potem A.
+~B.#B jest w O1.
+~Oba jednocześnie.#To dwa osobne okna.
+}
+
+::NATU991_04_Znak::BA: O1 5, O2 6. Kontrast B minus A?
+{
+=Minus 1.#B jest 5, A 6.
+~Plus 1.#To O2 minus O1.
+~11.#To suma, nie kontrast.
+}
+
+::NATU991_05_Równowaga::Czy trzy AB i trzy BA same dowodzą braku wpływu poprzedniego kroku?
+{
+=Nie.#Równowaga kolejności nie dowodzi stanu.
+~Tak zawsze.#Trzeba ocenić odrębne informacje.
+~Tak, jeśli średnia O2 rośnie.#Wzrost nie określa mechanizmu.
+}
+
+::NATU991_06_Nowe::O2 8, R 4. Ile nowych żetonów?
+{
+=4.#O2 minus R.
+~8.#O2 obejmuje także zachowane.
+~12.#Nie dodajemy R.
+}
+
+::NATU991_07_Netto::O1 5, O2 8, R 4. Jaka zmiana netto?
+{
+=3.#O2 minus O1.
+~4.#To liczba nowych.
+~1.#To liczba niezachowanych.
+}
+
+::NATU991_08_BrakR::Nie znam R; znam O1 i O2. Czy znam jednoznacznie nowe żetony?
+{
+=Nie.#Potrzeba części wspólnej.
+~Tak, równe O2.#O2 może zawierać zachowane.
+~Tak, zawsze równe netto.#Netto nie jest zawsze liczbą nowych.
+}
+
+::NATU991_09_Brak::W O2 symbol pytajnik. Czy wstawiam zero?
+{
+=Nie, oznaczam brak.#Brak nie jest zerem.
+~Tak, bez względu na okoliczności.#Brak nie jest wynikiem.
+~Tak, jeżeli O1 istnieje.#O1 nie dostarcza O2.
+}
+
+::NATU991_10_Pary::R1,R3,R4 to pełne pary spośród sześciu. Mianownik średniej różnic par?
+{
+=3.#Trzy kompletne pary.
+~6.#To wszystkie plansze.
+~12.#To liczba potencjalnych pól.
+}
+
+::NATU991_11_Nierównowaga::Wśród pełnych par pozostają dwie AB i jedna BA. Czy zachowano równowagę 3 do 3?
+{
+=Nie.#Zrealizowany podzbiór różni się od planu.
+~Tak, bo plan ją zakładał.#Plan nie jest wynikiem.
+~Tak, bo trzy pary.#Trzy pary nie oznaczają równego podziału.
+}
+
+::NATU991_12_Granica::Co pozwala ocenić model sortowania papieru?
+{
+=Wyłącznie opis porównania fikcyjnych plansz.#Nie zawiera danych zdrowotnych.
+~Skuteczność terapii.#Żetony nie są wynikiem klinicznym.
+~Gotowość do praktyki klinicznej.#Gra nie nadaje uprawnień.
+}
