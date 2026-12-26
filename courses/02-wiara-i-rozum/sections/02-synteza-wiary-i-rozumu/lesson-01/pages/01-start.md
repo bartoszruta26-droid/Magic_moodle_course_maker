@@ -160,6 +160,22 @@ W *Fides et ratio* 75–76 [4] Jan Paweł II omawia uprawnioną samodzielność 
 
 Na zakończenie wymień się kartą z inną osobą. Przyznaj po jednym punkcie za rozpoznanie terminu, jego definicji, zmiany znaczenia, wskazanie potrzebnej racji i uczciwą korektę. Słuchacz nie ocenia przekonań autora, lecz możliwość odtworzenia jego rozumowania. Próg czterech punktów ma charakter ćwiczeniowy. Współczesny rozmówca może formułować własne zastrzeżenia do teorii scholastycznej; przed krytyką powinien jednak poprawnie odtworzyć przedmiot sporu. Następnie przejdź do [strony drugiej](02-rozwinięcie.md).
 
+## Krok 10. Interaktywny sprawdzian argumentu i porównanie źródła
+
+[H5P — od przesłanki do wniosku](../h5p/szesc_kontroli_argumentu.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez automatycznego zapętlenia) oraz sześć pytań (18 odpowiedzi z indywidualnymi objaśnieniami). Alternatywa tekstowa: ustal tezę, przesłanki, znaczenie terminu, wynikanie i granicę wniosku. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i rzeczywistego odtwarzania Moodle. Jest odrębny od mechanizmu przejść lekcji i nie zmienia jej ustawień. Udzielenie odpowiedzi nie jest deklaracją światopoglądową.
+
+Otwórz [tekst łaciński Summa Theologiae I, q. 1, a. 8](https://www.corpusthomisticum.org/sth1001.html) [5] oraz przekład wskazany w [1]. Odszukaj w obu wersjach strukturę artykułu: zarzuty, argument przeciwny, odpowiedź i odpowiedzi na poszczególne zarzuty. Nie kopiuj długich fragmentów. Zapisz własnymi słowami funkcję dwóch elementów i porównaj ją z treścią poprzednich pracowni. Nie jest konieczna znajomość łaciny; można korzystać ze sprawdzonego przekładu i zaznaczyć, z której wersji pochodzi interpretacja.
+
+| Karta | Fikcyjna sytuacja | Model odpowiedzi |
+| --- | --- | --- |
+| D1 | Komentarz przytacza zarzut jak stanowisko autora | Zweryfikować funkcję fragmentu w strukturze artykułu. |
+| D2 | Dwie wersje językowe używają słów o nieco innym zakresie | Sprawdzić kontekst i zaznaczyć niepewność przekładu. |
+| D3 | Rozmówca nie przyjmuje przesłanki religijnej | Ujawnić sporne założenie; rozważyć odrębne uzasadnienie. |
+| D4 | Wniosek łączy fakt empiryczny z obowiązkiem moralnym, ale brakuje racji normatywnej | Wskazać brak przesłanki zamiast oceniać osobę. |
+
+Prowadzący prosi o korektę jednego zdania po porównaniu źródeł. Ocenia odtworzenie argumentu, oznaczenie wersji źródła i granicę własnego wniosku. Student może przejść do następnej strony także bez H5P, korzystając z tekstowej alternatywy. Nie utożsamiamy poprawnej rekonstrukcji stanowiska autora z obowiązkiem przyjęcia tego stanowiska.
+
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. [Tekst źródłowy w przekładzie angielskim](https://www.newadvent.org/summa/1001.htm).
@@ -168,4 +184,6 @@ Na zakończenie wymień się kartą z inną osobą. Przyznaj po jednym punkcie z
 3. Tomasz z Akwinu. Summa Theologiae I, q. 13, a. 5. [Corpus Thomisticum, tekst łaciński](https://www.corpusthomisticum.org/sth1003.html), oznaczenia artykułu piątego.
 4. Jan Paweł II. Fides et ratio, nr 75–76. [PL](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), [EN](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Odczyt 26.12.2026.
 
-Zadania i diagram autorskie. Źródła sprawdzone 24–26.12.2026. Niezależna recenzja filozoficzno-teologiczna, sprawdzenie renderu i konfiguracja Moodle Lesson pozostają otwarte.
+5. Tomasz z Akwinu. [Summa Theologiae I, q. 1, a. 8, Corpus Thomisticum](https://www.corpusthomisticum.org/sth1001.html), LA, dostęp 26.12.2026.
+
+Zadania, diagram i grafiki H5P autorskie. Źródła sprawdzone 24–26.12.2026. Niezależna recenzja filozoficzno-teologiczna, sprawdzenie renderu i konfiguracja Moodle Lesson pozostają otwarte.
