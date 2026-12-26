@@ -89,6 +89,37 @@ W [wyjaśnieniu PIP na temat powstrzymania się od wykonywania pracy](https://ww
 
 Zaliczenie pracowni wymaga rozpoznania co najmniej dwóch braków informacji, wskazania odpowiedzialnej roli i podania źródła. Nie wykonuje się rzeczywistych napraw, kontroli ani formalnych ocen ryzyka.
 
+## 9. Pracownia F — hierarchia ograniczania zagrożeń
+
+W ćwiczeniu posługujemy się wyłącznie papierowym planem fikcyjnej przestrzeni. [NIOSH: Hierarchy of Controls](https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html) [7] (aktualizacja 28.10.2026) przedstawia preferowaną kolejność rozwiązań: usunięcie zagrożenia, zastąpienie go rozwiązaniem mniej niebezpiecznym, środki techniczne, organizacyjne i środki ochrony indywidualnej. To model profilaktyki zawodowej, nie polski przepis ani instrukcja instalowania zabezpieczeń. Odpowiednie rozwiązania i stan faktyczny oceniają kompetentne osoby zgodnie z prawem i warunkami pracy.
+
+Na początku prowadzący rozkłada pięć kart na stole. Każda oznacza oddzielny poziom. Studenci uzasadniają, dlaczego samo przypomnienie pracownikom o ostrożności nie wystarcza do wykazania skuteczności ochrony. Nie należy przerzucać na człowieka odpowiedzialności za nieusunięte organizacyjne źródło problemu. Nie oznacza to, że szkolenie i środki ochrony są zbędne: mogą stanowić dodatkowe warstwy, a w określonych warunkach są niezbędne. Nie wolno ich pomijać bez właściwej oceny.
+
+| Poziom | Przykład wyłącznie w modelu | Dowód, którego brakuje |
+|---|---|---|
+| Usunięcie zagrożenia | Wariant planu bez zbędnego, stwarzającego problem elementu | Czy źródło problemu rzeczywiście zniknęło? |
+| Zastąpienie | Na karcie proponowany mniej ryzykowny sposób organizacji zadania | Czy alternatywa nie wprowadza innego zagrożenia? |
+| Ochrona techniczna | W schemacie przewidziano rozwiązanie ograniczające kontakt | Czy właściwa osoba oceniła bezpieczeństwo i działanie? |
+| Organizacja | Rozdzielenie zadań w fikcyjnym planie | Czy plan jest dostępny i wykonalny dla wszystkich? |
+| Ochrona indywidualna | Karta wyposażenia ochronnego bez wskazania konkretnego produktu | Czy dobór i zastosowanie odpowiadają ocenie uprawnionej osoby? |
+
+Student otrzymuje sześć informacji i przyporządkowuje je do powyższych poziomów albo oznacza „nie jest dowodem ograniczenia zagrożenia”.
+
+| Karta | Dane modelowe | Rozwiązanie |
+|---|---|---|
+| KB13 | Zamiast niepotrzebnego przedmiotu w planie jest wolna przestrzeń | Potencjalne usunięcie źródła; potrzebna ocena rzeczywistego stanu. |
+| KB14 | Wybór alternatywnej metody bez porównania jej skutków | Kandydat na zastąpienie, skuteczność nieznana. |
+| KB15 | Zapisano propozycję bariery, nie ma oceny wykonania | Plan rozwiązania technicznego; nie dowód ochrony. |
+| KB16 | Przekazano nowy harmonogram zadań | Działanie organizacyjne; nie dowód braku ryzyka. |
+| KB17 | Wskazano wyłącznie potrzebę indywidualnej ostrożności | Brak kompletnej oceny i kontroli źródła. |
+| KB18 | Dostawca wysłał potwierdzenie zamówienia wyposażenia | Zakup nie oznacza wdrożenia ani właściwego doboru. |
+
+## 10. Pracownia G — ocena dowodów bez narracji sukcesu
+
+W modelu A z dziesięciu zaplanowanych działań sześć wykonano, a tylko cztery poddano sprawdzeniu. W modelu B cztery działania wykonano i sprawdzono wszystkie cztery. Jeżeli w obu przypadkach grupy są zagnieżdżone, A ma 4/6 = około 66,7% sprawdzeń wśród wykonanych, B ma 4/4 = 100%. W A i B liczba sprawdzeń jest identyczna; nie wiadomo, czy porównywane działania usuwają te same zagrożenia. Nie wolno ogłaszać B bezpieczniejszym na podstawie tych liczb. Wartość wskaźnika zależy od tego, co mierzono, a wynik sprawdzenia wymaga osobnego pola.
+
+W parach uczestnicy przygotowują dwa zdania: jedno zawierające liczbę i właściwy mianownik, drugie wskazujące granicę interpretacji. Następnie zamieniają kartę z inną parą i wykrywają nieuprawnione zwroty, np. „zagrożenie zniknęło” tam, gdzie udokumentowano tylko realizację zadania. Ocena (0–6): dwa punkty za poprawną klasyfikację kontroli, dwa za rozróżnienie realizacji i efektu, dwa za obliczenia oraz brak nieuprawnionego wniosku. Przy pracy na kartach nie dotykamy urządzeń, nie dokonujemy oceny ryzyka rzeczywistego miejsca ani nie naśladujemy zabiegów. Dodatkowy materiał: [NIOSH — moduł dydaktyczny o hierarchii](https://www.cdc.gov/niosh/learning/safetyculturehc/module-3/2.html) [8], EN, z graficznym przedstawieniem poziomów; odsyłacz do źródła, nie kopia grafiki.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -98,6 +129,9 @@ Zaliczenie pracowni wymaga rozpoznania co najmniej dwóch braków informacji, ws
 4. EU-OSHA. [OiRA: Roles and responsibilities](https://oira.osha.europa.eu/en/roles-and-responsibilities), EN.
 5. EU-OSHA. [Worker Participation in Occupational Safety and Health](https://osha.europa.eu/sites/default/files/hwc2012-13_prac_guide_workers_en.pdf#page=11), EN, s. 11.
 6. PIP. [Kiedy pracownik ma prawo powstrzymać się od wykonywania pracy?](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy), PL.
+
+7. NIOSH. [Hierarchy of Controls](https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html), EN, 28.10.2026.
+8. NIOSH. [Hierarchy of Controls — module 3](https://www.cdc.gov/niosh/learning/safetyculturehc/module-3/2.html), EN.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
 
