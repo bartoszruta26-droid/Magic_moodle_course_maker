@@ -1,0 +1,71 @@
+::PULM_7_8_01::Co oznacza profil w modelu? {
+=Przecięcie bryły płaszczyzną#Płaszczyzna ujawnia tylko przekrój.
+~Całą bryłę#Bryła jest przestrzenna.
+~Przyczynę powstania bryły#Przyczyna nie wynika z kształtu.
+}
+
+::PULM_7_8_02::Który profil kuli R ma promień 12? {
+=P5#Pierwiastek z różnicy 169 i 25 daje 12.
+~P0#P0 ma promień 13.
+~P12#P12 ma promień 5.
+}
+
+::PULM_7_8_03::Co oznaczają P0 i P5 przy wspólnym R? {
+=Dwa profile jednej bryły#Identyfikator modelu jest wspólny.
+~Dwie bryły#Profil nie jest bryłą.
+~Dwa momenty czasu#Odległość od środka nie jest datą.
+}
+
+::PULM_7_8_04::Czy dwa okrągłe profile dowodzą dwóch brył? {
+=Nie, może istnieć połączenie poza płaszczyzną#Oba modele są możliwe.
+~Tak, zawsze#Kształt U stanowi kontrprzykład.
+~Nie, zawsze jedna bryła#Model dwóch walców również pasuje.
+}
+
+::PULM_7_8_05::Ile wystąpień X wyświetlono w trzech widokach C? {
+=12#Każdy z trzech widoków zawiera cztery.
+~5#Pięć to liczba unikatowych pozycji.
+~8#Osiem pomija kopię.
+}
+
+::PULM_7_8_06::Ile unikatowych kratek X ma C? {
+=5#Pozycje 2, 5, 6, 8, 11.
+~12#Dwanaście obejmuje powtórzenia.
+~4#Cztery to liczba w pojedynczym widoku.
+}
+
+::PULM_7_8_07::Co zmienia dodanie kopii V-C? {
+=Liczbę prezentacji, nie zakres#Kopia nie wnosi nowych kratek.
+~Zakres unii o osiem#Kratki były już w V-A.
+~Liczbę brył o cztery#Nie mamy relacji do brył.
+}
+
+::PULM_7_8_08::Które pola są odczytane w D? {
+=14, w tym 8 z X#Sześć jawnie nie ma X, osiem go ma.
+~Wszystkie 20#Sześć pól jest nieznanych.
+~Tylko 8 z X#Odczytany brak to informacja.
+}
+
+::PULM_7_8_09::Jakie granice udziału X ma pełna siatka D? {
+=40 do 70 procent#Nieznanych jest sześć, znanych X osiem.
+~Dokładnie 57 procent#57 procent dotyczy tylko odczytanych.
+~0 do 100 procent#Osiem X jest pewnych, sześć nie-X również.
+}
+
+::PULM_7_8_10::Co oznacza wzrost obwodu z 16 do 32 na kartce E1? {
+=Powiększenie tego samego profilu#Dane określają ten sam profil i powiększenie.
+~Zmianę rzeczywistej bryły#Nie ma zmiany modelu.
+~Nową płaszczyznę#Płaszczyzna jest zachowana.
+}
+
+::PULM_7_8_11::Co wiadomo z dwóch profili tego samego J w E2? {
+=Płaszczyzny są różne#Q i W mają różne płaszczyzny.
+~Bryła na pewno zmieniła stan#Czas nie został określony.
+~Powstała nowa bryła#Identyfikator J jest wspólny.
+}
+
+::PULM_7_8_12::Co wolno napisać w raporcie F? {
+=Trzy X w pięciu profilach jednego źródła, relacja do brył nieznana#Zakres wynika z danych.
+~Trzy niezależne bryły X#Liczba profili nie jest liczbą brył.
+~Znak X dowodzi przyczyny Z#Obserwacja nie wyznacza przyczyny.
+}
