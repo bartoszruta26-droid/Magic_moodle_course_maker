@@ -1,0 +1,71 @@
+::ENDO_11_03_01_SAME::Dwie maski mają po cztery pola, żadnego wspólnego. Co wynika? {
+=Równe rozmiary, pokrycie zero#Zbiory mogą mieć jednakową liczebność i różne położenie.
+~Pełne pokrycie#Liczebność nie wyznacza części wspólnej.
+~Obie maski są nieocenialne#Mianowniki są dodatnie i dane pełne.
+}
+
+::ENDO_11_03_02_UNION::A ma 4 pola, B ma 4 pola, I wynosi 2. Ile wynosi U? {
+=6#Wspólnych pól nie liczymy podwójnie.
+~8#To suma liczebności bez korekty o część wspólną.
+~2#To liczebność części wspólnej.
+}
+
+::ENDO_11_03_03_DICE::W parze A/B oba rozmiary 4, I wynosi 2. Jaki jest Dice? {
+=0,5#Podwójny I dzielimy przez sumę rozmiarów 8.
+~1/3#To Jaccard.
+~1#Identyczne rozmiary nie oznaczają pełnego pokrycia.
+}
+
+::ENDO_11_03_04_JACCARD::W parze A/B U wynosi 6, I wynosi 2. Jaki jest Jaccard? {
+=1/3#Iloraz części wspólnej i sumy.
+~0,5#To Dice dla tego przykładu.
+~0#Istnieją dwa wspólne pola.
+}
+
+::ENDO_11_03_05_SUBSET::A ma 4 pola, D ma 2, oba D należą do A. Jaki jest Dice? {
+=2/3#Dwa razy 2 dzielimy przez 6.
+~1/2#To Jaccard dla tej pary.
+~1#Podzbiór nie oznacza identyczności.
+}
+
+::ENDO_11_03_06_EMPTY::Dwie maski są potwierdzone jako puste, bez specjalnej konwencji. Jaki jest status ilorazu? {
+=Niezdefiniowany#Oba wzory mają mianownik i licznik zero.
+~Automatycznie 1#To mogłaby być odrębna konwencja, nie wynik dzielenia.
+~Automatycznie 0#Nie istnieje dodatni mianownik.
+}
+
+::ENDO_11_03_07_ONEEMPTY::Jedna maska jest potwierdzona jako pusta, druga ma dwa pola. Jaki jest Dice? {
+=0#Licznik zero, mianownik dodatni.
+~1#Maski nie są identyczne.
+~Niezdefiniowany#Mianownik wynosi 2.
+}
+
+::ENDO_11_03_08_MISSING::Brak pierwszego pliku, druga maska ma dwa pola. Co można zapisać? {
+=Nie obliczono z braku pierwszego zbioru#Brak pliku nie oznacza pustej maski.
+~Dice 0#Nie znamy części wspólnej.
+~Dice 1#Brak nie dowodzi pełnej zgodności.
+}
+
+::ENDO_11_03_09_GRID::Dwa zapisy o identycznych symbolach pochodzą z niepotwierdzonych różnych siatek i etykiet. Co zrobić? {
+=Oznaczyć brak potwierdzenia porównywalności#Tekst współrzędnych nie wystarcza do utożsamienia.
+~Uznać Dice 1#Nie wykazano wspólnego odniesienia.
+~Uznać Dice 0#Brak potwierdzenia nie dowodzi braku pokrycia.
+}
+
+::ENDO_11_03_10_MEAN::Dwie pary mają Dice 0,5 i 1. Jaka jest ich średnia po parach? {
+=0,75#Każda para ma identyczną wagę.
+~0,90#Może to być inny sposób agregacji.
+~0,5#Pomija drugą parę.
+}
+
+::ENDO_11_03_11_POOLED::S i L mają część wspólną 1 i 8, rozmiary 2/2 oraz 8/8. Jaki jest zbiorczy Dice? {
+=0,90#Podwójna suma 9 dzielona przez 20.
+~0,75#To średnia po dwóch parach.
+~9/11#To zbiorczy Jaccard.
+}
+
+::ENDO_11_03_12_LIMIT::Dice równe 1 dla dwóch jednakowych papierowych masek dowodzi czego? {
+=Pełnego pokrycia w danej siatce#Nie jest dowodem walidacji klinicznej.
+~Skuteczności metody medycznej#Nie ma danych do takiego wniosku.
+~Poprawności wszystkich przyszłych przypadków#Jedna para nie ustala innych przypadków.
+}
