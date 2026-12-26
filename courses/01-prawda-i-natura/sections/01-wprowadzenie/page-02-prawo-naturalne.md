@@ -93,11 +93,92 @@ Każdy przypadek rozwiąż w trzech krokach: zasada, znane fakty i proponowane d
 
 Jakie dobro moralne jest ważne w wybranej sytuacji? Na jakiej podstawie przypisujesz jej określone znaczenie? Czy wniosek wynika z faktów i źródła? Jak odróżnisz ocenę moralną od normy obowiązującej w konkretnym systemie prawnym? W pracy można analizować przypadki fikcyjne zamiast opisywać własne konflikty. Oceniane są źródła, argumentacja, rozróżnienia, granice wniosku i poszanowanie osób, każde 0–2 punkty. Nie ocenia się sumienia autora.
 
+## 8. Pracownia D: zasada podstawowa, reguła szczegółowa i argument
+
+W dokumencie Międzynarodowej Komisji Teologicznej z 2009 r. *W poszukiwaniu etyki uniwersalnej* [5] przedstawiono różnicę między podstawowymi zasadami moralnymi i wnioskami uzyskiwanymi poprzez dalszą pracę rozumu praktycznego. Dokument jest teologicznym opracowaniem, nie kodeksem prawa państwowego. Jego wersje językowe pozwalają porównywać terminologię, a nie nakazują uznawać poszczególnych przekładów za odrębne stanowiska. Otwórz wersję [polską](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html) i [angielską](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_en.html). Na stronie dokumentu znajdują się także wersje czeska, rosyjska i koreańska; nie trzeba znać wszystkich tych języków. Wybierz dostępny język i zaznacz, w której wersji czytasz.
+
+**Czas:** 35 minut. Prowadzący przekazuje trzy fikcyjne argumenty. Pierwszy dotyczy zobowiązania do rzetelnej informacji, drugi sposobu organizowania pomocy, trzeci sytuacji, w której nie znamy wszystkich faktów. Każda grupa rozpoznaje zasadę oraz przesłanki potrzebne do sformułowania wniosku. Nie należy traktować ogólnej zasady jako uzasadnienia dowolnego szczegółowego rozwiązania, jeżeli można wykazać, że prowadziłoby ono do niepotrzebnej krzywdy lub przekracza zakres odpowiedzialności.
+
+| Zasada | Fikcyjna sytuacja | Pytanie otwarte |
+| --- | --- | --- |
+| Uczciwość | Zespół odkrywa błąd w publicznym zestawieniu | Jak skorygować informację i powiadomić odbiorców odpowiednią drogą? |
+| Sprawiedliwość | Dwie osoby nie mają równego dostępu do ogłoszenia | Jaką barierę można usunąć bez naruszania prywatności? |
+| Ochrona życia | Uczestnik zgłasza niebezpieczną sytuację | Jak zapewnić właściwą ochronę bez czekania na zgodę grupy? |
+| Odpowiedzialność | Nie wiemy, kto ma wykonać określone działanie | Kto jest właściwy i czego brakuje do uzgodnienia? |
+
+W pierwszej rundzie każda grupa zapisuje zasadę i jeden argument, którego przesłanki musiałyby zostać potwierdzone. Przykład: jeśli zestawienie zawiera błąd i jest nadal udostępniane, należy poprawić dokument oraz zapewnić odpowiednią informację o korekcie. Samo odnotowanie faktu, że błąd odkryto, nie potwierdza jeszcze korekty ani poinformowania odbiorców. W drugiej rundzie prowadzący podaje dodatkową wiadomość: dokument jest częścią procedury, której uczestnik nie może samodzielnie zmienić. Nie zmienia to wartości uczciwości, ale wpływa na sposób właściwego postępowania. Potrzebny jest kontakt z odpowiedzialną osobą, nie samowolna ingerencja w cudzą dokumentację.
+
+## 9. Pracownia E: sprawiedliwość w dystrybucji wspólnego dobra
+
+W poprzednim zadaniu rozważano ograniczoną liczbę miejsc. W tej pracowni badamy inny problem: dostępność informacji w społeczności. Fikcyjna organizacja ogłasza dwa identyczne spotkania w różnych godzinach, lecz publikuje zaproszenie wyłącznie w aplikacji, z której korzysta część zainteresowanych. Nie mamy jeszcze pełnej wiedzy o liczbie potrzebujących alternatywnej formy informacji. Nie należy z góry przypisywać im bierności albo braku zainteresowania.
+
+Wydano 30 drukowanych ulotek i wysłano 45 wiadomości elektronicznych. Suma wynosi 75 komunikatów, ale nie wiadomo, ile różnych osób je otrzymało, ponieważ te same osoby mogły otrzymać oba rodzaje informacji. Nie wolno uznać, że dotarto do 75 odrębnych odbiorców. Jeżeli po sprawdzeniu fikcyjnych danych wiadomo, że 10 osób otrzymało oba rodzaje komunikatu i każdy kolejną wiadomość jednego rodzaju tylko raz, wówczas liczba odrębnych odbiorców wynosi 30 + 45 − 10, czyli 65. To wskaźnik zasięgu informacji, nie miara sprawiedliwości lub dobroci uczestników.
+
+Zaproponuj dwa dostępne rozwiązania: możliwość uzyskania tej samej informacji inną drogą oraz jasny opis kryteriów i terminu zapisów. Uczestnicy mają porównać, które istniejące bariery mogą zostać usunięte bez nadmiernego gromadzenia danych. Jeżeli potrzebna jest zmiana reguły organizacyjnej, trzeba ustalić właściwego decydenta. Nie reklamujemy procesu jako w pełni równego wyłącznie dlatego, że zwiększyła się liczba wysłanych wiadomości.
+
+| Element oceny | Co sprawdza grupa |
+| --- | --- |
+| Dostęp do informacji | Czy istnieje równoważna droga niezależna od urządzenia? |
+| Kryteria | Czy są zrozumiałe i rzeczywiście stosowane? |
+| Dane | Czy znamy liczbę odrębnych osób, a nie jedynie wiadomości? |
+| Ograniczenia | Czy wiadomo, które bariery pozostały nierozwiązane? |
+| Odpowiedzialność | Czy działanie znajduje się w zakresie kompetencji organizatora? |
+
+## 10. Pracownia F: etyka życia w nauczaniu i w działaniu ochronnym
+
+W *Evangelium vitae* Jana Pawła II, nr 43–48 [6], występuje refleksja dotycząca szacunku dla życia, jego godności oraz odpowiedzialności w relacjach. Ćwiczenie nie rozstrzyga osobistych dylematów medycznych. Rozróżniamy treść nauczania religijnego od czynności organizacyjnej, jaką można podjąć w celu ochrony osoby potrzebującej pomocy. W sytuacji faktycznego zagrożenia życia nie należy odkładać wezwania właściwej pomocy dla dokończenia analizy moralnej.
+
+**Fikcyjna sytuacja:** zespół przygotowuje wydarzenie, podczas którego jedna osoba zgłasza nagłe niepokojące objawy. Organizator obawia się przerwania programu. Uczestnicy mają odróżnić trzy pytania: jakie dobro wymaga ochrony, co jest znaną okolicznością i jakie działania należą do właściwych osób. W razie bezpośredniego zagrożenia życia lub zdrowia w Polsce trzeba uruchomić odpowiednią pilną pomoc, numer 112 lub 999; nie odgrywamy rzeczywistych zagrożeń na zajęciach.
+
+W drugiej rundzie grupa analizuje fikcyjną decyzję o udostępnieniu miejsca odpoczynku osobie, która go potrzebuje. Nie trzeba poznawać jej szczegółowej diagnozy, aby rozważyć bezpieczną możliwość wsparcia organizacyjnego. Jeżeli dana potrzeba wymaga profesjonalnej oceny, należy wskazać właściwą drogę, zamiast oceniać moralną wartość osoby na podstawie jej stanu zdrowia. 
+
+## 11. Pracownia G: dobra społeczne, dostęp i odpowiedzialność
+
+Benedykt XVI w *Caritas in veritate* nr 27–29 [7] rozważa integralny rozwój człowieka i powiązanie kwestii życia, etyki społecznej oraz odpowiedzialności za osoby w trudnej sytuacji. W tej lekcji wykorzystujemy dokument do rozpoznania zasady troski o dobro innych. Nie przenosimy wszystkich jego tez bez uzasadnienia na odmienny kontekst i nie traktujemy encykliki jako aktu ustawowego państwa.
+
+Fikcyjna organizacja planuje pomoc w uzyskaniu informacji o dostępnych usługach i chce korzystać z jednego kanału kontaktu. Uczestnicy mają wykazać, dlaczego sam wzrost ogólnej dostępności usługi nie rozstrzyga, czy osoba pozbawiona konkretnego sposobu komunikacji może z niej skorzystać. Nie organizujemy rzeczywistych świadczeń ani nie dokonujemy oceny potrzeb zdrowotnych. Projekt ma zawierać odrębną możliwość zapytania o konieczne informacje, bez wymogu deklarowania poglądów i bez zbierania zbędnych danych.
+
+| Wypowiedź w fikcyjnej karcie | Proponowana korekta |
+| --- | --- |
+| „Większość korzysta z kanału, więc potrzeby pozostałych nie mają znaczenia” | Zbadać barierę i rozważyć równoważny sposób |
+| „Nasz cel jest dobry, więc wszystkie środki są dopuszczalne” | Osobno ocenić cel, sposób działania i bezpieczeństwo |
+| „Przyjęcie propozycji oznacza, że ją już wykonano” | Rozróżnić zamiar, decyzję i wykonanie |
+| „Kto potrzebuje pomocy, musi ujawnić wszystkie przekonania” | Ograniczyć zakres informacji do potrzebnych dla konkretnej pomocy |
+
+Każdy zespół zapisuje jeden wniosek praktyczny i jedną granicę. Jeżeli proponowane działanie wymaga decyzji innej osoby lub instytucji, wpisuje się je jako propozycję, nie zrealizowane świadczenie. Jeżeli okazuje się, że nie znamy rzeczywistej bariery, najpierw potrzebna jest rzetelna informacja, zamiast narzucania własnego wyobrażenia o potrzebach innych osób.
+
+## 12. Pracownia H: próba rzetelnej odpowiedzi na kontrargument
+
+Prowadzący przygotowuje fikcyjny spór o regułę przydziału miejsc. Osoba X proponuje kolejność zgłoszeń, ponieważ uważa ją za łatwą do sprawdzenia. Osoba Y wskazuje, że osoby bez dostępu do internetu mogą mieć mniejszą szansę terminowego zgłoszenia. Trzeci argument dotyczy ograniczeń organizacyjnych, których nie można zignorować. Nie przedstawiamy uczestników jako ludzi o różnych poziomach godności. Każdy może wysłuchać argumentu drugiej strony, nie rezygnując automatycznie z własnego stanowiska.
+
+W pierwszej rundzie student rekonstruuje propozycję X. Zapisuje przesłankę o przejrzystości, a następnie wskazuje warunek, bez którego ocena przejrzystości byłaby niepełna: istnienie równego lub odpowiednio uwzględnionego sposobu uzyskania informacji. W drugiej rundzie student rekonstruuje propozycję Y, uwzględniając cel i konkretną barierę. Nie może jednak założyć, że każda osoba bez dostępu do internetu rzeczywiście zgłosiłaby się do programu. Należy odnotować, czego jeszcze nie wiadomo.
+
+W trzeciej rundzie obie osoby wspólnie formułują trzy warianty, z których każdy ma osobno opisany koszt, zaletę i ryzyko. Żaden wariant nie wymaga ujawniania prywatnych danych ani deklaracji światopoglądowej. Jeżeli grupa uważa, że odpowiednie reguły powinny zostać zmienione, wskazuje właściwego decydenta i uzasadnia propozycję. W rzeczywistej sytuacji nie należy wprowadzać reguły poza zakresem własnych uprawnień. Karta ćwiczenia nie jest regulaminem.
+
+| Pole rekonstrukcji | Pytanie |
+| --- | --- |
+| Twierdzenie | Co rzeczywiście proponuje drugi rozmówca? |
+| Przesłanka | Dlaczego jego zdaniem propozycja służy wybranemu dobru? |
+| Ograniczenie | W których warunkach argument może być niewystarczający? |
+| Kontrargument | Jaka jest odpowiedź na twierdzenie, a nie na charakter osoby? |
+| Korekta | Czego dowiedzieliśmy się po porównaniu obu stanowisk? |
+
+## 13. Zaliczenie rozszerzone i poprawa pracy
+
+Uczestnik sporządza krótką notatkę z jednego z powyższych przypadków. Podaje zasadę moralną, sprawdzalne fakty, brakujące informacje, dwie możliwości oraz zakres kompetencji podmiotu, który mógłby podjąć decyzję. Oceniający sprawdza poprawność atrybucji, adekwatność wniosku, uwzględnienie ograniczeń i zdolność sformułowania kontrargumentu. W razie pomyłki uczestnik koryguje konkretne zdanie. Nie zmusza się go do zmiany wszystkich przekonań, aby zaliczył zadanie. Dopuszczalny jest dalszy spór, jeżeli argumentowanie jest rzetelne i nie poniża osób.
+
+**Projekt H5P:** pojedynczy wybór w sześciu przypadkach z sekcji 6, z objaśnieniem różnicy pomiędzy oceną moralną, normą i faktami. Właściwy pakiet oraz test importu pozostają do wykonania. Aby nie zmieniać ustawień istniejących quizów, zadania pozostają w tej wersji jako tekstowe ćwiczenia z rozwiązaniami. Zajęcia można ukończyć bez obrazu oraz bez dostępu do wszystkich wersji językowych dokumentów.
+
+W oddawanej pracy wskazuj daty dostępu do dokumentów. Jeśli źródło nie rozstrzyga określonej kwestii, jawnie oznacz brak i nie przypisuj autorowi własnego wniosku.
+
 ## Źródła
 
 1. Tomasz z Akwinu. [Summa theologiae I–II, q. 90–92](https://www.corpusthomisticum.org/sth2090.html); [q. 94](https://www.corpusthomisticum.org/sth2094.html); [q. 95–97](https://www.corpusthomisticum.org/sth2095.html), LA.
 2. KKK. [Prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html), 1954–1960, EN.
 3. KKK. [Władza](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/i-authority.index.html), 1902–1903; [Poszanowanie osoby ludzkiej](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), 1929–1933, EN.
-4. W programie kursu przewidziano również lekturę Jana Pawła II, *Evangelium vitae* 43–48 i Benedykta XVI, *Caritas in veritate* 27–29; wymagają dalszego szczegółowego omówienia w toku pogłębiania.
+4. KKK. [Dobro wspólne – podsumowanie](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/in_brief.html), 1924–1927, EN.
+5. Międzynarodowa Komisja Teologiczna. [W poszukiwaniu etyki uniwersalnej: nowe spojrzenie na prawo naturalne](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html), 2009, PL; także EN, CS, RU, KO.
+6. Jan Paweł II. [Evangelium vitae](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), 43–48, 1995, PL.
+7. Benedykt XVI. [Caritas in veritate](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html), 27–29, 2009, PL.
 
-Dostęp 26.12.2026. Wersja przyrostowa, do dalszego pogłębienia i recenzji. H5P i test importu Moodle pozostają otwarte.
+Dostęp 26.12.2026. Materiał rozbudowany, do niezależnej recenzji. H5P i test importu Moodle pozostają otwarte.
