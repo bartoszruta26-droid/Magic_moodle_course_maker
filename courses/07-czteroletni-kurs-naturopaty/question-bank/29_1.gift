@@ -1,0 +1,71 @@
+::NATU_29_1_01_ZEGAR::Raport opisuje okres 1–5 kwietnia i został udostępniony 8 kwietnia. Co oznacza data 8 kwietnia? {
+=Datę udostępnienia raportu#Nie należy utożsamiać jej z czasem danych.
+~Datę ostatniego zdarzenia#Zdarzenia dotyczą okresu wskazanego w raporcie.
+~Datę wszystkich czterech znaczników#Data przekazania nie ustanawia daty znaczników.
+}
+
+::NATU_29_1_02_KOPIA::A3 jest kopią A2 bez zmiany danych. Co to oznacza? {
+=Nie jest nową niezależną obserwacją#Kopia zachowuje pochodzenie zestawienia.
+~Stanowi nowy punkt#Nowy dokument nie oznacza nowego zdarzenia.
+~Unieważnia A2 jako źródło#Nie podano, że A2 unieważniono.
+}
+
+::NATU_29_1_03_PUNKTY::Dwa porównywalne punkty katalogowe mają wartości 18 oraz 9. Ile wynosi ostatni minus pierwszy? {
+=Minus 9 punktów#Dziewięć minus osiemnaście daje minus dziewięć.
+~Plus 9 punktów#Odwrócono kolejność odejmowania.
+~Minus 27 punktów#To nie jest różnica tych wartości.
+}
+
+::NATU_29_1_04_SREDNIA::Teczki mają wartości 2, 4, 12, 14 oraz 14, 12, 4, 2. Co jest takie samo? {
+=Średnia arytmetyczna#Obie sumy wynoszą 32, więc średnie wynoszą 8.
+~Kolejność#Porządek wartości jest odmienny.
+~Różnica ostatni minus pierwszy#Przeciwne uporządkowanie zmienia znak.
+}
+
+::NATU_29_1_05_KRANCE::Wartości w teczce mają kolejność 14, 12, 4, 2. Ile wynosi ostatnia minus pierwsza? {
+=Minus 12#Dwa minus czternaście daje minus dwanaście.
+~Plus 12#Odwrócono kolejność odejmowania.
+~8#Osiem jest średnią, nie różnicą krańcową.
+}
+
+::NATU_29_1_06_WAGA::W modelu papierowym wartość 4 trwa jedną jednostkę, a 10 trzy jednostki. Ile wynosi średnia ważona? {
+=8,5#Suma iloczynów wynosi 34, łączna długość 4.
+~7#To średnia prosta, która nie uwzględnia długości.
+~5,5#Taki wynik odpowiada odwrotnym wagom.
+}
+
+::NATU_29_1_07_BRAK_WAG::W modelu znane są wartości 4 i 10 oraz łączna długość 4. Długości części są nieznane. Czy znamy dokładną średnią ważoną? {
+=Nie, brakuje wag obu części#Różne długości odpowiadają różnym średnim.
+~Tak, zawsze wynosi 7#Siedem wymaga założenia równych wag.
+~Tak, zawsze wynosi 10#Brak danych nie ustanawia dłuższej części.
+}
+
+::NATU_29_1_08_NAKLADKA::W zagadce nakładka N dodaje dwa punkty do wyświetlanej liczby. Wyświetlono 11. Ile wynosi fikcyjna wartość wyjściowa? {
+=9#W tym modelu 11 minus 2 daje 9.
+~13#Należy odjąć umowny dodatek, nie dodać.
+~11#To liczba wyświetlona, nie wyjściowa w regule modelu.
+}
+
+::NATU_29_1_09_NIEZNANA::Wyświetlono 11, ale nie wiadomo, czy nakładka dodaje dwa punkty, czy nie dodaje nic. Co można ustalić? {
+=Dwie możliwości 9 lub 11 bez rozstrzygnięcia#Oba scenariusze są zgodne z podanymi regułami.
+~Na pewno 9#Nie potwierdzono rodzaju nakładki.
+~Na pewno 11#Nie potwierdzono braku dodatku.
+}
+
+::NATU_29_1_10_CZESC::Z czterech znaczników znane są 2, 6, 8. Co oznacza średnia 16 podzielone przez 3? {
+=Średnią trzech znanych wartości#Czwarta wartość nie jest udokumentowana.
+~Dokładną średnią wszystkich czterech#Nie znamy czwartej liczby.
+~Potwierdzenie, że czwarta liczba to zero#Brak wpisu nie oznacza zera.
+}
+
+::NATU_29_1_11_GRANICE::Czwarty fikcyjny znacznik w zagadce może mieć od 0 do 10 punktów, a pozostałe sumują się do 16. Jakie są skrajne średnie czterech? {
+=4 oraz 6,5#Dzielimy skrajne sumy 16 i 26 przez cztery.
+~0 oraz 10#To zakres pojedynczego brakującego znacznika.
+~5,33 oraz 5,33#To średnia trzech zapisów, nie granice całości.
+}
+
+::NATU_29_1_12_WNIOSEK::Ostatni znacznik jest wyższy od średniej zawierającej ten znacznik. Co wynika z porównania? {
+=Różnica punktu i podsumowania, bez dowodu przyczyny#Średnia nie jest odrębnym wcześniejszym zdarzeniem.
+~Dowód przyczyny zmiany#Przyczynę trzeba ustalić odrębnymi informacjami.
+~Dowód wykonania nowego zadania#Różnica liczb nie potwierdza odrębnego zdarzenia.
+}
