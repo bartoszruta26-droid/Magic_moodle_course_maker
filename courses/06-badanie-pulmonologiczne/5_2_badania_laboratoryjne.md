@@ -117,6 +117,27 @@ W materiałach GOLD z 2027 r. [6] omówiono związek liczby eozynofilów z ocen�
 
 [H5P — cztery pola czasu wyników](h5p/05_02_cztery_pola_czasu_badania_laboratoryjnego.h5p): klikalna infografika, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela §5.2.7. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Materiał do recenzji klinicznej.
 
+## 5.2.9. Pracownia F — porównywalność oznaczeń troponiny
+
+[ESC: Fifth Universal Definition of Myocardial Infarction, 2026](https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/universal-definition-myocardial-infarction/) [4] oraz [materiały edukacyjne ESC dotyczące interpretacji troponiny](https://dam-assets.escardio.org/download/b2e827b89baa11f1879e62eac143aa37#page=30) [7] podkreślają znaczenie oceny klinicznej i seryjnych oznaczeń w odpowiednich sytuacjach. Nie należy odczytywać pojedynczej wartości jako samodzielnego rozpoznania zawału. W materiałach 2026 uwzględniono m.in. odpowiednie dla metody granice odniesienia i możliwość zakłóceń analitycznych. W pulmonologii oznaczenie ma znaczenie w szerszej ocenie osoby z dusznością, lecz nie wolno utożsamiać wszystkich przyczyn uszkodzenia mięśnia sercowego z ostrym zespołem wieńcowym.
+
+[ACC: omówienie przeglądu interpretacji hs-cTn z 28.10.2026](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/10/27/15/01/JACC-State-of-the-Art-Review-Supports-hs-cTn-Classification) [8] wskazuje, że cTnI i cTnT są odrębnymi białkami i że wyniki różnych platform nie są zamienne. Przed przeliczeniem różnicy trzeba więc rozpoznać analit, metodę, jednostkę, moment pobrania i okoliczności. Nie stosujemy rzeczywistych progów, algorytmu wykluczania zawału ani nie kwalifikujemy do wypisu. Wszystkie rekordy są wymyślone.
+
+| Karta | Dane modelowe | Właściwe rozróżnienie |
+|---|---|---|
+| BL7 | Jedna karta cTnI, druga cTnT; identyczna liczba | To różne anality; nie utożsamiać wyników. |
+| BL8 | Wartości tej samej troponiny z dwóch nieopisanych metod | Brak informacji potrzebnych do oceny porównywalności. |
+| BL9 | Zmieniła się liczba z zachowaniem jednostki i metody | Można opisać zmianę liczbową; jej znaczenie ocenia specjalista. |
+| BL10 | Pierwsze pobranie z nieznanym czasem względem początku objawów | Nie uznawać za wystarczającą serię na podstawie daty wydruku. |
+| BL11 | Wynik nie odpowiada opisanemu obrazowi klinicznemu | Zasygnalizować rozbieżność do wyjaśnienia, nie usuwać wyniku. |
+| BL12 | Nagłe ciężkie pogorszenie i jeszcze niedostępny raport | W realnym przypadku zapewnić pilną pomoc; nie czekać na oznaczenie. |
+
+## 5.2.10. Pracownia G — arytmetyka różnicy nie rozstrzyga etiologii
+
+Modelowe liczby pozbawione znaczenia klinicznego: rekord A z umownego aparatu X zawiera 20 jednostek, drugi 25 w niezmienionym sposobie wyrażenia. Różnica bezwzględna wynosi 5 jednostek, względna 25%. W modelu B aparaty X i Y mają po 25 jednostek, lecz nie podano identyfikatora metody i rodzaju analitu. Równa liczba nie potwierdza pełnej porównywalności. W modelu C drugi raport stanowi kopię pierwszego; nie ma nowego oznaczenia. Nie wolno używać żadnego z tych przykładów jako modelu granic decyzji klinicznej. Nie wyznaczamy stosunku ryzyka ani nie rozstrzygamy, czy występuje uszkodzenie ostre lub przewlekłe.
+
+Uczestnik sporządza kartę przekazania: nazwa analitu, metoda i jednostka, moment pobrania, czas wystąpienia objawów jeśli znany, relacja o obecnym stanie, ograniczenie, osoba odpowiedzialna za dalszą ocenę. W drugiej rundzie partner sprawdza, czy odróżniono brak danych od wyniku prawidłowego i czy obliczenia nie są przedstawione jako rozpoznanie. W realnej sytuacji alarmowej w Polsce 112/999 i właściwe postępowanie według instrukcji dyspozytora. Nie odwlekamy pomocy w celu uzyskania pełnej dokumentacji. Dotychczasowy H5P czasu pobrań pozostaje pomocą w utrwaleniu chronologii; nie jest kalkulatorem troponiny ani narzędziem podejmowania decyzji klinicznych.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD: 2027 report. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -126,5 +147,8 @@ W materiałach GOLD z 2027 r. [6] omówiono związek liczby eozynofilów z ocen�
 
 5. NICE. [NG250 – Evidence review H: monitoring biomarkers](https://www.nice.org.uk/guidance/ng250/evidence/h-clinical-and-cost-effectiveness-of-monitoring-biomarkers-to-determine-when-to-deescalate-or-change-place-of-care-for-people-in-hospital-with-cap-or-hap-pdf-15432554133#page=52), 2025, EN.
 6. GOLD. [2027 report, wersja 1.0, s. 44](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf#page=55), EN; starsza wersja dokumentu z 2027 r., odsyłacz do omówienia zależności biomarkera, nie instrukcji terapii.
+
+7. ESC. [Fifth Universal Definition of Myocardial Infarction, educational slides](https://dam-assets.escardio.org/download/b2e827b89baa11f1879e62eac143aa37#page=30), s. 30, EN, 2026.
+8. ACC. [JACC State-of-the-Art Review Supports hs-cTn Classification in Clinical Practice](https://www.acc.org/Latest-in-Cardiology/Journal-Scans/2026/10/27/15/01/JACC-State-of-the-Art-Review-Supports-hs-cTn-Classification), 28.10.2026, EN; odsyłacz do omówienia przeglądu.
 
 Nowe odsyłacze odczytano 26.12.2026. Pierwotny dostęp do źródeł 23.12.2026. Materiał przed publikacją wymaga niezależnej recenzji pulmonologicznej, laboratoryjnej i kardiologicznej oraz próby importu Moodle. Przykłady liczbowe są autorskie i nie stanowią algorytmu leczenia.
