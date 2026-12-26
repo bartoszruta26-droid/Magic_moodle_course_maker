@@ -107,6 +107,51 @@ Przyznaj 0–2 punkty w każdym kryterium: prawidłowa identyfikacja metody, zac
 3. Czy dwie metody prowokacyjne mogą dawać różne wyniki? **Tak**, odpowiadają na różne aspekty reaktywności dróg oddechowych.
 4. Czy pacjent powinien samodzielnie odstawić przepisane leczenie dla lepszej wykrywalności zmian? **Nie**, przygotowanie musi być ustalone przez odpowiedni zespół.
 
+
+## 8. Druga stacja: czy raport odpowiada na pytanie dotyczące objawów?
+
+[Wytyczne ERS dla diagnostyki astmy u dorosłych](https://publications.ersnet.org/lookup/pmid/35169025) [4] umieszczają test prowokacyjny w specjalistycznej diagnostyce, gdy wcześniejsza ocena nie pozwoliła ustalić rozpoznania. Na stacji pracujemy nad przekazaniem informacji, nie nad wyborem metody dla rzeczywistej osoby. Uczestnik otrzymuje fikcyjne skierowanie z pytaniem, opis dotychczasowych objawów i dwa raporty. Zaznacza, czy dokumenty dotyczą tej samej sytuacji klinicznej, jakie są daty oraz czy badania mają ten sam cel. Zamiast automatycznie uzgadniać sprzeczne wyniki zapisuje różnice i pytanie do odpowiedniego lekarza.
+
+### 8.1. Cztery pola dokumentacji
+
+W [ćwiczeniu H5P – cztery pola raportu](h5p/04_08_cztery_pola_raportu.h5p) (640388 B) klikana infografika prowadzi do metody, jakości, statusu i kontekstu. Uczestnik wybiera kolejność pól, porównuje cztery widoki, rozwiązuje trzy pytania decyzyjne z objaśnieniami. Autorski GIF (4 klatki, 3,2 s, bez automatycznego zapętlenia) wyróżnia kolejne pola, nie przedstawia podawania substancji ani sekwencji pomiarowej. Alternatywa tekstowa to poniższa tabela. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania w Moodle.
+
+| Pole | Co przenieść z oryginalnego raportu | Przykład nieuprawnionego dopowiedzenia |
+| --- | --- | --- |
+| Metoda | Zapis rodzaju badania i jego celu, data | Dowolny test wysiłkowy to prowokacja oskrzeli |
+| Jakość | Wnioski pracowni o możliwości interpretacji, nieuzyskane dane | Brak adnotacji jest dowodem prawidłowej jakości |
+| Status | Status raportowany, oznaczenie i jednostka punktu końcowego, jeśli dostępne | Brak liczby oznacza wartość zero |
+| Kontekst | Informacja o przygotowaniu, leczeniu i ograniczeniach, jeżeli podana przez właściwy zespół | Osoba musi zmienić leczenie w celu poprawienia wiarygodności wyniku |
+
+Prowadzący wręcza następnie kartę, w której pierwsza wersja raportu nie zawierała informacji o określonym przygotowaniu; w wersji uzupełnionej pracownia potwierdziła przygotowanie, lecz nie zmieniła statusu wyniku. Dokumentując nowy raport, student pozostawia datę i oznaczenie starej wersji jako zastąpionej. Nie wykonuje obliczeń z danych, których nie otrzymał. Rozróżnienie między aktualizacją kontekstu a zmianą wyniku jest szczególnie ważne, gdy informacje przekazywane są między zespołami.
+
+### 8.2. Sześć kart porównania
+
+| Nr | Fikcyjna sytuacja | Odpowiedź modelowa |
+| --- | --- | --- |
+| BP7 | Wynik wstępny i uzupełniony mają ten sam status, lecz różnią się opisem jakości. | Zachować najnowszy dokument i historię jego uzupełnienia, nie przypisywać samodzielnie nowego statusu. |
+| BP8 | Dokument B opisuje ogólną wydolność, dokument A reaktywność oskrzeli. | Rozdzielić pytania badawcze; nie traktować ich jako powtórzeń tej samej metody. |
+| BP9 | W raporcie dodatnim zapisano równocześnie ograniczenie interpretacyjne związane z jakością. | Przekazać oba elementy, zamiast usuwać ograniczenie podczas streszczania. |
+| BP10 | Wydruków nie można powiązać z datą i metodą. | Nie tworzyć sztucznych danych; zapytać pracownię o pełną wersję dokumentacji. |
+| BP11 | Wynik ujemny pochodzi z innego okresu występowania objawów niż aktualne zgłoszenie. | Odnotować kontekst czasowy i skierować pytanie do zespołu; nie rozciągać wniosku na każdy okres. |
+| BP12 | Opis objawów obejmuje trudności w oddychaniu niezależne od miejsca i rodzaju wysiłku. | Zachować opis bez rozpoznawania przyczyny. Dalsza ocena należy do właściwego zespołu. |
+
+W analizie BP9 obserwator sprawdza, czy uczestnik potrafił sformułować zdanie złożone, które jednocześnie zawiera wniosek pracowni i jego ograniczenie. W analizie BP11 student odróżnia czas obserwacji objawów od daty raportu. W BP12 nie proponujemy domowej próby wysiłkowej ani narażenia na czynnik podejrzewany o wywołanie objawów. W każdym przypadku czynnikiem decydującym o dalszym postępowaniu jest indywidualna ocena właściwego zespołu, a nie liczba rozwiązanych kart.
+
+## 9. Trzecia stacja: audyt liczby raportów, nie interpretacja kliniczna
+
+Na potrzeby oceny jakości dokumentacji przygotowano fikcyjną zbiorczą tabelę dwudziestu raportów z jednego okresu. Nie są to dane medyczne ani wyniki badań realnych osób. Wśród raportów dwanaście opisano jako interpretowalne i pełne, trzy jako interpretowalne z brakiem pewnego pola administracyjnego, dwa jako niediagnostyczne, a trzy jako przerwane. Dwa ostatnie rodzaje są osobnymi statusami. Uczeń oblicza proporcje dokumentów, nie częstość astmy ani zdolność testu do wykrywania choroby.
+
+| Rachunek | Rozwiązanie | Granica wnioskowania |
+| --- | --- | --- |
+| Pełne dokumenty wśród wszystkich | 12/20 = 60% | To miara kompletności zbioru |
+| Raporty uznane za interpretowalne | (12 + 3)/20 = 75% | Nie znamy rozkładu poszczególnych wyników |
+| Niediagnostyczne lub przerwane | (2 + 3)/20 = 25% | Nie są wspólną kategorią ujemnych |
+| Pełne wśród interpretowalnych | 12/15 = 80% | Inny mianownik niż w pierwszym wierszu |
+
+Zadanie końcowe: napisz notatkę audytową zawierającą liczebność zbioru, okres, definicje czterech kategorii, ustalony priorytet poprawy kompletności i informację o braku możliwości wyciągania wniosków diagnostycznych. Odnotuj, czy wszystkie raporty rozłącznie przydzielono do kategorii. Prowadzący zwraca uwagę na to, że aktualizacja wcześniejszego raportu nie powinna automatycznie zwiększyć liczby badanych osób. Nie posługujemy się raportami rzeczywistych pacjentów i nie oceniamy wiarygodności klinicznej pracowni z tak małego modelowego zbioru.
+
+
 ## Bibliografia
 
 1. Global Initiative for Asthma. Global Strategy for Asthma Management and Prevention. 2026 update. [Raport GINA 2026](https://ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf), część dotycząca testów prowokacyjnych, s. 34 raportu.
@@ -114,4 +159,4 @@ Przyznaj 0–2 punkty w każdym kryterium: prawidłowa identyfikacja metody, zac
 3. Hallstrand TS, Leuppi JD, Joos G, et al. ERS technical standard on bronchial challenge testing: pathophysiology and methodology of indirect airway challenge testing. *Eur Respir J*. 2018;52:1801033. [DOI 10.1183/13993003.01033-2018](https://publications.ersnet.org/content/erj/52/5/1801033).
 4. Louis R, Satia I, Ojanguren I, et al. European Respiratory Society guidelines for the diagnosis of asthma in adults. *Eur Respir J*. 2022;60:2101585. [Publikacja ERS](https://publications.ersnet.org/index.php/content/erj/60/3/2101585).
 
-Źródła sprawdzono 23 grudnia 2026 r. Diagram, karty i zadania stanowią opracowanie autorskie. Niezależna recenzja merytoryczna i pilotaż Moodle nie zostały wykonane.
+Źródła sprawdzono 23 i ponownie GINA oraz standard ERS i wytyczne ERS 26 grudnia 2026 r. Diagram, karty i zadania stanowią opracowanie autorskie. Niezależna recenzja merytoryczna i pilotaż Moodle nie zostały wykonane.
