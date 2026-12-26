@@ -103,6 +103,68 @@ W fikcyjnej karcie zapisz datę, rodzaj zdarzenia, fakty, podjęte czynności, p
 
 Rubryka: 0–4 punkty za rozpoznanie zagrożenia, wybór zabezpieczenia, granice kompetencji, reakcję na wycofanie zgody lub zagrożenie oraz odtwarzalność zapisu. Krytycznym błędem jest umyślne pominięcie zagrożenia, wykonanie czynności po odmowie lub zastąpienie pilnej pomocy zabiegiem. Projekt przyszłego H5P powinien zaoferować wybór następnego kroku w przypadkach 1–8 z objaśnieniem, nie ocenę indywidualnych kompetencji zawodowych.
 
+
+## 9. Pracownia E: karta oceny ryzyka przed otwarciem stanowiska
+
+Celem pracowni jest ćwiczenie sposobu rozpoznawania przyczyn zagrożeń i sprawdzania efektów zabezpieczeń. Ocena ryzyka nie jest jednorazową formalnością podpisaną przed rozpoczęciem zatrudnienia. Stan wyposażenia, organizacja pracy, rodzaj zadań i potrzeby osób korzystających z gabinetu mogą się zmieniać. W fikcyjnym przykładzie pracownik zastępujący kolegę znajduje nowe wyposażenie ustawione w miejscu dotychczasowej drogi dojścia do stołu. Nie wystarczy, że w ocenie sprzed zmiany wyposażenia droga była wolna. Najpierw należy określić rzeczywiste warunki, następnie zaproponować rozwiązanie i sprawdzić, czy problem został usunięty.
+
+Przygotuj trzy kartki: plan stanowiska przed zmianą, opis zmiany i kartę stanu po zmianie. Na podstawie tych materiałów wypełnij rejestr przykładowych niezgodności. Użyj neutralnej numeracji, nie nazwisk pracowników. Celem nie jest znalezienie osoby winnej wystąpienia problemu, tylko ustalenie, co należy bezpiecznie zmienić. Dla każdej pozycji wskaż narażone osoby, możliwe następstwa i warunek rozpoczęcia pracy. Zależnie od sytuacji mogą to być pracownicy, klienci, osoby sprzątające, inne osoby wykonujące zadania lub osoby o ograniczonej mobilności.
+
+| Pozycja w fikcyjnej karcie | Wykryte zagrożenie | Kiedy można uznać działanie za potwierdzone |
+|---|---|---|
+| R1 | Zmieniony układ mebli utrudnia przejście | Odpowiednia osoba sprawdziła przywróconą drożność |
+| R2 | Brak aktualnej instrukcji nowego wyposażenia | Ustalono model, instrukcję i wymagania użytkowania |
+| R3 | Materiał czysty i użyty odkładane są w jednym miejscu | Zmieniono obieg i sprawdzono jego zrozumienie |
+| R4 | Nie wyznaczono zastępstwa przy wymaganej pomocy | Uzgodniono dostępność kompetentnego wsparcia |
+| R5 | Zmiana grafiku usuwa czas na przygotowanie stanowiska | Przeorganizowano grafik bez pomijania obowiązków |
+
+Nie przypisuj ryzyka na podstawie samego wyniku mnożenia dowolnie wybranych punktów. Metodę oceny, kryteria akceptowalności i wymagane działania określa właściwa organizacja z uwzględnieniem przepisów. Nawet przy potencjalnie małej częstości poważne następstwa wymagają odpowiedniej uwagi. [PIP — ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego) przedstawia znaczenie rozpoznawania zagrożeń, narażenia i właściwych środków zapobiegawczych. Kursant nie zastępuje osoby odpowiedzialnej za formalną ocenę.
+
+### Sprawdzenie wskaźników
+
+Na fikcyjnej liście wprowadzono dziesięć działań korygujących. Osiem zgłoszono właściwej osobie, sześć ma potwierdzone przejęcie, cztery zostały wykonane i trzy niezależnie sprawdzone. Oblicz odsetek względem całej listy dla każdego stanu: zgłoszone 80%, przejęte 60%, wykonane 40%, sprawdzone 30%. Jeśli chcemy ocenić udział sprawdzonych wśród wykonanych, wynik wynosi 3/4, czyli 75%. Nie porównuj odsetków bez wskazania mianownika. W każdym przypadku pozostaje jedna wykonana pozycja bez potwierdzonego sprawdzenia. Ani wskaźnik procentowy, ani liczba zgłoszeń nie dowodzi gotowości do pracy, jeżeli istotne zagrożenie pozostaje otwarte.
+
+## 10. Pracownia F: odczyt informacji o produkcie, bez kontaktu z chemikaliami
+
+Przed użyciem środka do utrzymania higieny trzeba ustalić jego rzeczywistą tożsamość i przeznaczenie, a także wymagania dotyczące bezpieczeństwa. Karta charakterystyki jest ważnym źródłem informacji o zagrożeniach substancji lub mieszaniny, kiedy jej sporządzenie i udostępnienie jest wymagane. Nie zastępuje instrukcji użycia konkretnego produktu ani właściwej oceny ryzyka. Prowadzący przygotowuje fikcyjne etykiety, które nie zawierają przepisów wykonania preparatów, stężeń ani czasów dezynfekcji. Wszystkie opakowania są wyłącznie ilustracjami na papierze.
+
+Przeczytaj [EU-OSHA — Safety Data Sheet](https://oshwiki.osha.europa.eu/en/themes/safety-data-sheet), angielski materiał dotyczący roli kart charakterystyki. Zwróć uwagę na powiązanie informacji o produkcie z zagrożeniami i potrzebą oceny warunków pracy. Nie przenoś danych z karty jednego środka na drugi tylko dlatego, że oba mają podobny kolor opakowania albo podobną nazwę handlową. Jeżeli w dokumentach nie uda się potwierdzić, że dotyczą rzeczywiście używanego preparatu, wstrzymaj jego użycie i ustal właściwą drogę wyjaśnienia.
+
+| Informacja z przykładowych dokumentów | Zadanie uczestnika |
+|---|---|
+| Nazwa produktu i oznaczenie wersji | Porównać, czy etykieta i dokument dotyczą tego samego środka |
+| Zastosowanie deklarowane przez producenta | Sprawdzić zgodność z zamierzonym zastosowaniem |
+| Oznaczenia zagrożeń i zalecenia bezpieczeństwa | Zidentyfikować źródło właściwego postępowania |
+| Warunki przechowywania | Wskazać odpowiedzialną osobę, jeśli nie są zapewnione |
+| Postępowanie w przypadku zdarzenia | Ustalić obowiązującą procedurę i drogę pomocy |
+
+Pracownik nie powinien wykonywać improwizowanych prób sprawdzania tożsamości nieznanej cieczy przez wąchanie, dotykanie, mieszanie lub obserwowanie jej reakcji z innym środkiem. Takich prób nie wykonujemy również szkoleniowo. Odbywają się jedynie symulacje decyzji na kartach. W razie kontaktu z nieznanym produktem pierwszeństwo ma odpowiednia procedura bezpieczeństwa i uzyskanie pomocy, nie zapełnienie formularza. Zespół nie tworzy własnych uniwersalnych zaleceń ratunkowych dla wszystkich substancji, ponieważ właściwe postępowanie zależy od rodzaju narażenia i fachowych instrukcji.
+
+## 11. Pracownia G: ergonomia, dostępność i organizacja pomocy
+
+Nie wszystkie problemy ergonomiczne można rozwiązać przez polecenie pracownikowi, aby przyjął odpowiednią postawę. Znaczenie ma również układ wyposażenia, rodzaj czynności, częstotliwość, dostępność przerw i pomocy. W fikcyjnym gabinecie dwie osoby opisują trudność z bezpiecznym przemieszczaniem się. Jedna korzysta z własnej pomocy mobilnej, druga potrzebuje odpowiednio przygotowanego wsparcia. Kursanci nie wykonują podnoszenia ani transferu drugiej osoby. Mają zidentyfikować bariery, zasoby i granice kompetencji.
+
+[NIOSH — About Safe Patient Handling and Mobility](https://www.cdc.gov/niosh/healthcare/sphm/index.html) przedstawia znaczenie rozwiązań organizacyjnych i odpowiednich urządzeń wspomagających. Jest to materiał amerykański dotyczący sektora opieki, a nie norma techniczna dla wszystkich gabinetów w Polsce. Przeczytaj również [NIOSH — Ergonomics and Work-Related Musculoskeletal Disorders](https://www.cdc.gov/niosh/ergonomics/about/), język angielski.
+
+Na planie zaznacz drogę wejścia, miejsce pozostawienia pomocy mobilnej zgodnie z uzgodnieniem oraz możliwe przeszkody. Następnie zapisz, czy organizacja dysponuje właściwym wyposażeniem i osobami z potrzebnymi kwalifikacjami. Jeżeli brakuje któregoś elementu, nie zastępuj go improwizowaną czynnością. Rozważ z właściwym zespołem bezpieczną alternatywę i nie nakładaj na pacjenta obowiązku akceptowania rozwiązania, które budzi jego uzasadnione obawy. Wymagania dostępności i bezpieczeństwa rozpatruje się łącznie, nie przeciwstawia ich sobie.
+
+## 12. Sześć rozszerzonych przypadków i wnioski
+
+1. **Nowe wyposażenie bez instrukcji.** Zidentyfikuj model, skontaktuj się wewnętrznie z uprawnioną osobą, nie uruchamiaj go w celach testowych bez odpowiedniego przygotowania.
+2. **Wyciek przy miejscu przechowywania.** Podejmij właściwe kroki ochronne zgodnie z procedurą. Nie próbuj rozpoznawać nieznanej substancji zmysłami i nie dopuść innych do zagrożenia.
+3. **Grafik zbyt ciasny na przygotowanie.** Przeorganizuj zadania z odpowiedzialnym zespołem; nie uznawaj pośpiechu za usprawiedliwienie pominięcia kontroli.
+4. **Osoba nie rozumie instrukcji organizacyjnej.** Zaproponuj dostępne objaśnienie i sprawdzenie zrozumienia. Nie myl bariery komunikacyjnej z odmową współpracy.
+5. **Powtarzające się drobne incydenty w tym samym przejściu.** Sprawdź wspólną przyczynę, oznacz odpowiedzialność za działanie i zanotuj efekt. Nie oceniaj programu wyłącznie na podstawie liczby urazów.
+6. **Pracownik zgłasza, że zadanie wykracza poza jego kompetencje.** Uznaj zgłoszenie za informację bezpieczeństwa i określ inną właściwą drogę wykonania albo wstrzymania czynności. Nie wymuszaj realizacji przez odwołanie do harmonogramu.
+
+W każdym przypadku przygotuj krótki zapis w formie: fakt, zagrożenie, przyczyna wymagająca sprawdzenia, możliwe działanie, odpowiedzialność i dowód wykonania. Prowadzący nie zalicza warsztatu na podstawie samego podpisu. Ocena sprawdza poprawność uzasadnienia, granice kompetencji i sposób ochrony osób. Jeżeli zespół proponuje nieuprawnioną próbę sprzętu lub wykonanie czynności mimo wycofania zgody, należy poprawić rozwiązanie. Temat stanowi materiał przygotowany do recenzji, nie uprawnienie do pracy ani dowód ukończenia formalnego szkolenia BHP.
+
+### Przekaz niezgodności przy zmianie pracownika
+
+Na zakończenie ćwiczenia osoba A kończy fikcyjną zmianę, a osoba B rozpoczyna pracę. W rejestrze pozostają dwa problemy: jeden został rozwiązany i sprawdzony, drugi tylko zgłoszono. Osoba A przekazuje oznaczenia obu spraw, rzeczywisty stan oraz dane potrzebne do ustalenia kolejnego działania. Osoba B powtarza najważniejszą informację, aby potwierdzić jej zrozumienie. Nie podpisuje potwierdzenia gotowości całego stanowiska, jeśli któregokolwiek niezbędnego warunku jeszcze nie sprawdzono. 
+
+Przygotuj trzy zdania przekazu: co ustalono, co pozostaje otwarte i kto zgodnie z przydzieloną rolą podejmuje następny krok. Nie zapisuj nazwiska osoby, która nie przyjęła odpowiedzialności. Jeżeli nie ma właściwego odbiorcy, skorzystaj z procedury zgłaszania problemu i nie rozpoczynaj czynności wymagającej bezpiecznego rozwiązania. Sprawdź również, czy informacja jest dostępna dla następnej zmiany i nie ujawnia niepotrzebnych danych klientów. W ten sposób kursant ćwiczy ciągłość organizacji pracy, a nie tylko zapamiętywanie reguł. Rzeczywista kontrola stanowiska wymaga odpowiedniej wiedzy, aktualnych instrukcji i właściwych procedur.
+
 ## Źródła
 
 1. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego).
@@ -110,6 +172,9 @@ Rubryka: 0–4 punkty za rozpoznanie zagrożenia, wybór zabezpieczenia, granice
 3. CDC. [About Hand Hygiene for Patients in Healthcare Settings](https://www.cdc.gov/clean-hands/about/hand-hygiene-for-healthcare.html); [Wash your hands, poster](https://stacks.cdc.gov/view/cdc/92525).
 4. EU-OSHA. [Prevention strategies for MSDs in the healthcare sector](https://oshwiki.osha.europa.eu/en/themes/prevention-strategies-msds-healthcare-sector).
 
-Dostęp 26.12.2026. Zachowano praktyczne zagadnienia przygotowania, zgody, kontroli, dokumentowania i ergonomii; usunięto uniwersalne zalecenia po zabiegu oraz niezwiązane z tematem przykłady technik. Dalsza rozbudowa i H5P są zadaniami otwartymi. Import Moodle i test zawodowy nie zostały wykonane.
+5. EU-OSHA. [Safety Data Sheet](https://oshwiki.osha.europa.eu/en/themes/safety-data-sheet).
+6. NIOSH. [Safe Patient Handling and Mobility](https://www.cdc.gov/niosh/healthcare/sphm/index.html); [Ergonomics and WMSDs](https://www.cdc.gov/niosh/ergonomics/about/).
+
+Dostęp 26.12.2026. Zachowano praktyczne zagadnienia przygotowania, zgody, kontroli, dokumentowania i ergonomii; usunięto uniwersalne zalecenia po zabiegu oraz niezwiązane z tematem przykłady technik. Rozbudowa praktyczna do recenzji; rzeczywisty H5P pozostaje zadaniem otwartym. Import Moodle i test zawodowy nie zostały wykonane.
 
 <!-- subch-v2 -->
