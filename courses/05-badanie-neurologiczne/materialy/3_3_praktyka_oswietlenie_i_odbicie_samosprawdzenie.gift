@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NEURO_03_03_FORM_OSWIETLENIE_01::Ile wynosi S przy E2 i R4? {
+=8#Tak, iloczyn.
+~6#To suma.
+~2#To E.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_02::Czy 2 razy 4 i 4 razy 2 mają to samo S? {
+=Tak#Tak, oba 8.
+~Nie zawsze w tym modelu#Reguła jest mnożeniem.
+~Nie#Oba dają 8.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_03::Czy identyczne S dowodzi identycznego R? {
+=Nie#Tak, czynniki mogą się różnić.
+~Tak zawsze#B1 i B2 są kontrprzykładem.
+~Tak, bez E#Potrzeba E.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_04::Ile wynosi delta przy G6 i T8? {
+=-2#Tak, 6 minus 8.
+~2#To wartość bezwzględna.
+~14#To suma.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_05::Jaki jest Q przy G6 i T0? {
+=Niezdefiniowany#Tak, nie dzielimy przez zero.
+~0#Nie.
+~6#To różnica.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_06::Co zachowuje wspólne podwojenie G i T? {
+=Stosunek#Tak, czynnik się skraca.
+~Różnicę#Różnica rośnie dwukrotnie.
+~Średnią#Średnia rośnie.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_07::Co zachowuje dodanie 3 do obu pól? {
+=Różnicę#Tak, składnik się odejmuje.
+~Stosunek zawsze#Stosunek może się zmienić.
+~Liczby wejściowe#Pola się zmieniają.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_08::W D1 która karta ma większe R? {
+=Y#Tak, 6 przewyższa 4.
+~X#X ma większe S, nie R.
+~Obie takie samo#R się różni.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_09::Kiedy porządek S odpowiada porządkowi R w tym modelu? {
+=Przy wspólnym dodatnim E#Tak, mnożenie zachowuje porządek.
+~Zawsze#D1 jest kontrprzykładem.
+~Przy nieznanym E#Brak podstaw.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_10::S12 i E3. Ile wynosi R? {
+=4#Tak, 12 przez 3.
+~6#To przy E2.
+~9#To różnica.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_11::S12, E3 i R2 dla jednego stanu. Co stwierdzasz? {
+=Niespójność#Tak, 3 razy 2 daje 6.
+~Zgodność#Iloczyn nie jest 12.
+~Równość wszystkich danych#Kody się nie zgadzają.
+}
+
+::NEURO_03_03_FORM_OSWIETLENIE_12::Czy wynik S ustala doświadczenie wzrokowe J osoby? {
+=Nie, nie ma takiej obserwacji#Tak, J nie mierzono.
+~Tak zawsze#Model nie opisuje osoby.
+~Tak, przy dużym S#Liczby są umowne.
+}
