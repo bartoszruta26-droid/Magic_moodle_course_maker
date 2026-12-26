@@ -191,9 +191,54 @@ W S1 uczeń ma możliwość określenia, czy chodzi np. o otwarcie mechaniczne d
 
 Każde z trzech pól ma funkcję odrębną od innych. Jeżeli chcesz zestawić dzieło artystyczne z dziełem filozoficznym Arystotelesa, odnotuj datę obu źródeł, ich rodzaj i pochodzenie. Nie wnioskuj, że późniejszy obraz jest naocznym świadectwem wydarzenia opisanego przez starożytnego autora. Zamiast tego możesz wykazać, jakie wyobrażenie o filozofii przedstawia artysta w późniejszym okresie, o ile opierasz się na odpowiednio zidentyfikowanym materiale. Rezultatem warsztatu ma być mapa racji, nie zbiór atrakcyjnych ilustracji pozbawionych kontekstu.
 
+
+## 5.6. Pracownia I: prawda przesłanek i poprawność wynikania
+
+Argument może mieć poprawną budowę, chociaż jego przesłanki są fałszywe; może też zawierać prawdziwe zdania i mimo to nie uzasadniać wniosku. Zbadanie wynikania nie zastępuje kontroli treści przesłanek. Arystoteles w *Analitykach pierwszych*, księga I [11], zajmuje się strukturą sylogizmu. W tej pracowni wykorzystujemy proste autorskie przykłady, nie reprodukując wykładu starożytnego filozofa. Celem jest umiejętność oddzielenia dwóch pytań: czy wniosek musi zachodzić, jeśli przesłanki są prawdziwe, oraz czy same przesłanki rzeczywiście są prawdziwe.
+
+### Stacja A. Przesłanki i wnioski
+
+Na osobnych kartach zapisano trzy zdania: wszystkie kwadraty są prostokątami; figura X jest kwadratem; figura X jest prostokątem. Dwa pierwsze stanowią przesłanki, ostatnie jest wnioskiem. Jeśli przyjęto zwykłe definicje figur geometrycznych, argument ma poprawną strukturę. Teraz zmodyfikuj pierwsze zdanie na „wszystkie prostokąty są kwadratami” i sprawdź, czy podano warunek wystarczający do prawdziwości tego twierdzenia. Znalezienie prostokąta o bokach różnej długości jest kontrprzykładem do zmodyfikowanego zdania ogólnego. Wniosek o konkretnej figurze mógłby mimo tego być prawdziwy, ale przesłanka nie byłaby rzetelnym uzasadnieniem.
+
+W wariancie drugim fikcyjny organizator oświadcza: wszystkie potwierdzone wydarzenia mają wyznaczoną godzinę. Wydarzenie A ma godzinę w projekcie terminarza. Zatem A zostało potwierdzone. Nie wynika to z podanych zdań: posiadanie wpisu godzinowego nie stanowi dowodu, że wydarzenie uzyskało status potwierdzonego. Prowadzący prosi o zaproponowanie możliwej sytuacji, w której pierwsze dwie przesłanki mogą być zgodne z faktami, lecz wniosek pozostaje nieprawdziwy. Taki kontrprzykład dotyczy struktury rozumowania, nie oceny intencji organizatora.
+
+| Karta | Argument | Wynik kontroli |
+|---|---|---|
+| I1 | Wszystkie kwadraty są prostokątami. X jest kwadratem. Zatem X jest prostokątem. | Poprawny przy przyjętych definicjach i prawdziwej przesłance o X. |
+| I2 | Wszystkie prostokąty są kwadratami. X jest prostokątem. Zatem X jest kwadratem. | Forma poprawna, ale pierwsza przesłanka fałszywa. |
+| I3 | Każdy potwierdzony termin widnieje w terminarzu. Termin widnieje w terminarzu. Zatem jest potwierdzony. | Wniosek nie wynika; w terminarzu mogą być również terminy planowane. |
+| I4 | Każdy zapis w danej tabeli jest oznaczony datą. Wiersz Y należy do tabeli. Zatem jest oznaczony datą. | Poprawna struktura; prawdziwość pierwszej przesłanki trzeba sprawdzić. |
+| I5 | Niektóre osoby przygotowały notatki. Wszyscy czytelnicy notatek uczestniczą w kursie. Zatem wszyscy uczestnicy przygotowali notatki. | Nieuzasadnione uogólnienie. |
+| I6 | Informacja nie została potwierdzona. Zatem osoba mówiąca o niej celowo kłamie. | Brakuje uzasadnienia intencji; brak potwierdzenia nie rozstrzyga również prawdziwości. |
+
+W parach każdy uczeń wybiera jedną kartę, wypisuje przesłanki odrębnie od wniosku i przygotowuje kontrprzykład, jeśli forma jest niepoprawna. Partner sprawdza następnie, czy proponowany kontrprzykład rzeczywiście spełnia przesłanki, ale nie spełnia wniosku. Samo podanie sytuacji, w której nie zachodzi pierwsza przesłanka, nie wystarcza do wykazania niepoprawności argumentu jako formy logicznej.
+
+### Stacja B. Gdy poprawna forma nie wystarcza do podjęcia działania
+
+W modelowym przypadku organizator planuje udostępnienie materiału edukacyjnego osobom zapisanym na zajęcia. Przygotowuje następujące rozumowanie: każda osoba z listy otrzymała zgodę administratora na dostęp; osoba X znajduje się na liście; zatem ma zgodę. Konstrukcja jest poprawna, lecz pierwsza przesłanka wymaga rzeczywistego potwierdzenia. Być może lista zawiera osoby oczekujące na zatwierdzenie. Nie wolno na potrzeby zajęć testować cudzego konta ani publikować danych, żeby sprawdzić ten przypadek. Wystarczy fikcyjna dokumentacja stanów.
+
+Zadaniem uczestnika jest zapisanie dwóch niezależnych wniosków: forma logiczna jest poprawna; prawdziwość przesłanki dotyczącej listy nie została jeszcze potwierdzona. Następnie proponuje krok bezpieczny na tym etapie, czyli weryfikację dokumentu właściwego dla uprawnienia, a nie samodzielne wykonanie czynności w oparciu o przypuszczenie. Praca uczy ostrożności w komunikacji i odróżniania sprawdzenia argumentu od działania w realnej sprawie.
+
+### Stacja C. Rzetelna prezentacja niepewności w grupie
+
+W trzeciej rundzie nauczyciel podaje fikcyjny zestaw kart: pierwsza opisuje zdarzenie, druga podaje odsyłacz do dokumentu, trzecia przedstawia wniosek, czwarta odnotowuje brak informacji. Uczniowie układają je w czytelną mapę racji. Nie można zastąpić ostatniej karty poprzez domyślną zgodę z wnioskiem. Jeżeli w dokumencie nie ma informacji o danym szczególe, nie przypisujemy mu czynności, której nie opisuje.
+
+Przykładowy wpis: „Dokument D potwierdza rezerwację sali, lecz nie odbycie wydarzenia. Pytanie otwarte: czy istnieje osobna dokumentacja przebiegu?” Wpis pozwala podjąć kolejną pracę, choć nie rozstrzyga wszystkiego. Uczeń może również ustalić, że nie ma podstawy do dalszego działania w danej chwili. Zawieszenie sądu jest czym innym niż zaniechanie zbierania danych, kiedy odpowiednia informacja rzeczywiście jest dostępna. Prowadzący nie żąda całkowitej pewności w każdej sprawie, ale prosi o oznaczenie zakresu uzasadnienia.
+
+## 5.7. Mapa pracy z tezą – ćwiczenie interaktywne do pilotażu
+
+[Pakiet H5P: Fakt, źródło, wniosek, brak](../../h5p-01/mapa-weryfikacji.h5p) rozszerza istniejące ćwiczenie sekcji, nie zastępując jego pierwotnego pliku. Zawiera mapę z czterema numerowanymi punktami, serię obrazów wyróżniających kolejne pola oraz trzy pytania decyzyjne z informacją zwrotną. Odbiorca może przechodzić przez etapy w swoim tempie, a równoważne teksty pozwalają pominąć wizualne przejścia.
+
+Wariant bez obrazu: najpierw ustal treść faktu podawanego przez dokument, następnie zidentyfikuj źródło i zakres twierdzenia, sprawdź wynikanie z dokładnie tych przesłanek, a brak informacji zachowaj jako osobne pole. Pytania odnoszą się do różnicy między rezerwacją a potwierdzeniem, pochodzenia powielanych relacji i oceny niepotwierdzonej tezy. Objaśnienia wyjaśniają odpowiedź, zamiast oceniać przekonania ucznia.
+
+Pakiet wykorzystuje standardowy format H5P content-only i wymaga odpowiednich bibliotek na platformie. Struktura ZIP i grafiki podlegają kontroli zapisu; rzeczywiste renderowanie, działanie przejść, dostępność przy użyciu klawiatury oraz import Moodle wymagają pilotażu. Nie jest to potwierdzenie uruchomienia zespołowego kursu.
+
+
+W zadaniu końcowym uczestnik otrzymuje odpowiedź partnera na jedną kartę, sprawdza poprawność jej przesłanek i wybiera jedno zdanie wymagające doprecyzowania. W informacji zwrotnej opisuje konkretną rozbieżność, przedstawia możliwy kontrprzykład i pozostawia rozmówcy możliwość korekty. Po ponownej, samodzielnej próbie porównuje obie wersje argumentu, zaznaczając, czy zmieniła się tylko forma wypowiedzi, czy również jej przesłanka albo wniosek.
+
 ## 6. Kontrola i dalsze pytania
 
-Przygotuj kartę interpretacji złożoną z pola źródła, treści zdania, zakresu, racji, nieustalonego elementu i wniosku. Przyznaj po 0–2 punkty za poprawność twierdzenia, lokalizację źródła, uzasadnienie, granice i odpowiedzialność w przekazie. Wynik dotyczy zadania, nie osobistych przekonań. Tekstowy projekt ćwiczenia H5P może opierać się na sześciu kartach z pracowni A; pakiet binarny i weryfikacja dostępności pozostają do wykonania. Istniejący quiz sekcji nie został zmieniony.
+Przygotuj kartę interpretacji złożoną z pola źródła, treści zdania, zakresu, racji, nieustalonego elementu i wniosku. Przyznaj po 0–2 punkty za poprawność twierdzenia, lokalizację źródła, uzasadnienie, granice i odpowiedzialność w przekazie. Wynik dotyczy zadania, nie osobistych przekonań. Tekstowy projekt ćwiczenia H5P może opierać się na kartach z pracowni A; dodatkowy pakiet binarny opisano w §5.7, a weryfikacja dostępności pozostaje do wykonania. Istniejący quiz sekcji nie został zmieniony.
 
 ## Bibliografia
 
@@ -211,3 +256,5 @@ Przygotuj kartę interpretacji złożoną z pola źródła, treści zdania, zakr
 10. Library of Congress. [Getting Started with Primary Sources](https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/), EN. Materiał do projektowania ćwiczeń; własne karty nie reprodukują formularza wydawcy.
 
 Odsyłacze i oznaczenie licencji grafiki sprawdzono 26.12.2026. Rozdział wymaga dalszej rozbudowy do objętości syntetycznej, niezależnej recenzji i testu importu Moodle. Skorygowano lokalizację tomistycznej definicji, zastępując niezweryfikowany dosłowny cytat z *Veritatis splendor* parafrazą z oznaczeniem źródła.
+
+11. Arystoteles. [Analityki pierwsze, księga I](https://classics.mit.edu/Aristotle/prior.1.i.html), EN, MIT Internet Classics Archive, dostęp 26.12.2026.

@@ -70,3 +70,7 @@ C. Nie; trzeba rozważyć cel, przedmiot i okoliczności. — Poprawna. Tak. Wol
 A. Odróżnić tekst źródłowy, własne zastosowanie i jego niepewność. — Poprawna. Tak. Czytelne oznaczenie wniosku chroni rzetelność pracy.
 B. Przypisać autorowi własne rozwiązanie. — Niepoprawna. Nie wolno nadawać własnej interpretacji pozoru cytatu.
 C. Usunąć wszystkie informacje o ograniczeniach. — Niepoprawna. Ograniczenia pomagają czytelnikowi ocenić siłę wniosku.
+
+## Dodatkowy moduł wizualny – mapa weryfikacji
+
+[mapa-weryfikacji.h5p](mapa-weryfikacji.h5p) – osobny pakiet content-only (506015 B); pierwotny quiz content.h5p bez zmian. Wykorzystuje Column 1.22, ImageHotspots 1.11, ImageSlider 1.1, ImageSlide 1.1, MultiChoice 1.16 i zależności w manifeście. Cztery klikane pola, cztery graficzne stany sterowane przez użytkownika, trzy decyzje z informacją zwrotną. Autorskie grafiki. Wariant tekstowy w [rozdziale książki](../book-01/chapters/01-chapter.md#57-mapa-pracy-z-tezą--ćwiczenie-interaktywne-do-pilotażu). ZIP/CRC oraz odczyt binarny kontrolowane; nie przeprowadzono importu ani testu działania w Moodle. Przed udostępnieniem sprawdzić zgodność bibliotek, przejścia, sterowanie klawiaturą i czytnik ekranu. Animacja przejścia nie została potwierdzona na rendererze.
