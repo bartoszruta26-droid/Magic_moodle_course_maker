@@ -103,7 +103,7 @@ flowchart TD
 
 ## 11. Monitorowanie i bezpieczeństwo
 
-Częstotliwość oznaczeń zależy od ciężkości, dynamiki zmian, drogi leczenia i funkcji nerek. W ciężkiej hiperkaliemii UKKA zaleca kontrolę K co najmniej po 1, 2, 4, 6 i 24 godzinach od identyfikacji i leczenia; glikemię po insulinie kontroluje się według protokołu przez co najmniej sześć godzin. W hipokalcemii kontroluje się Ca zjonizowany, EKG i objawy; w hiperkalcemii bilans, funkcję nerek i opóźnione działanie leków antyresorpcyjnych. W hipokaliemii należy unikać kumulacji suplementacji przy pogorszeniu filtracji.
+Częstotliwość oznaczeń zależy od ciężkości, dynamiki zmian, drogi leczenia i funkcji nerek. W umiarkowanej lub ciężkiej hiperkaliemii UKKA 2026 sugeruje kontrolę K co najmniej po 1, 2, 4, 6 i 24 godzinach od identyfikacji i leczenia; glikemię po insulinie kontroluje się według protokołu przez co najmniej sześć godzin. W hipokalcemii kontroluje się Ca zjonizowany, EKG i objawy; w hiperkalcemii bilans, funkcję nerek i opóźnione działanie leków antyresorpcyjnych. W hipokaliemii należy unikać kumulacji suplementacji przy pogorszeniu filtracji.
 
 Osoba bez uprawnień do farmakoterapii rozpoznaje czerwone flagi, przerywa zabieg, wzywa pomoc, monitoruje w granicach kompetencji i przekazuje informacje. Nie wykonuje prób prowokacyjnych, masażu ani wysiłku u niestabilnego pacjenta. Przy utracie przytomności i braku prawidłowego oddechu rozpoczyna postępowanie BLS/AED zgodnie z przeszkoleniem. Dokumentacja powinna zawierać czas, jednostki, źródło wyniku, objawy, EKG, podane leki i odpowiedź oraz osobę przejmującą opiekę.
 
@@ -127,6 +127,41 @@ Osoba bez uprawnień do farmakoterapii rozpoznaje czerwone flagi, przerywa zabie
 4. Zaprojektuj kartę monitorowania bilansu i elektrolitów dla przypadku A.
 5. Wskaż błędy w planie: szybki bolus KCl, brak kontroli glikemii po insulinie, rutynowy diuretyk u odwodnionego pacjenta.
 6. Przeprowadź symulację wezwania pomocy podczas zabiegu fizjoterapeutycznego u pacjenta z tężyczką.
+
+### 13.1. Stacja laboratoryjna: rozbieżne wyniki potasu
+
+Pracujemy na fikcyjnych danych. Uczestnik odczytuje raporty, nie pobiera krwi ani nie prowadzi leczenia. Najpierw porównaj identyfikator pacjenta i czas pobrania, następnie materiał, jednostkę, wskaźnik hemolizy i komentarz laboratorium. Dopiero wtedy oceń, czy różnica może wynikać z metody. Zgodnie z aktualizacją UKKA z lipca 2026 r., istotną wskazówką w diagnostyce pseudohiperkaliemii jest przewaga wyniku surowicy nad osoczem przekraczająca 0,4 mmol/l przy prawidłowym wyniku osocza. Nie jest to kryterium samodzielnego wykluczenia zagrożenia. Sprawdź równoczesność próbek, ich transport i sposób oznaczenia; porównywanie niejednoczesnych próbek nie daje tej samej informacji.
+
+| Raport | Surowica | Osocze | Kontekst |
+|---|---:|---:|---|
+| KP-01 | 5,9 | 4,6 | Równoczesne prawidłowo pobrane próbki, trombocytoza |
+| KP-02 | 6,8 | 6,6 | Osłabienie, pogorszenie funkcji nerek |
+| KP-03 | 5,8 | 4,9 | Druga próbka po kilku godzinach i interwencji |
+| KP-04 | 6,7 | brak | Hemoliza, kołatanie serca |
+
+**Klucz:** KP-01 różnica 1,3 mmol/l, możliwy artefakt surowicy; wymaga oceny przez laboratorium i lekarza. KP-02 różnica 0,2 mmol/l, oba wyniki poważnie podwyższone; pilna pomoc. KP-03 arytmetycznie 0,9 mmol/l, lecz nie wolno uznać jej za porównanie pary z tej samej chwili. KP-04 nie wyliczamy różnicy; hemoliza nie wyjaśnia automatycznie objawów ani nie znosi alarmu. W każdym przypadku zapis obejmuje także stan kliniczny i osobę, która przejmie ocenę.
+
+**Źródło do pracy z tekstem:** [UK Kidney Association, wytyczne 2026, EN, zalecenia 15.1–15.3](https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf#page=74). Wskaż, jakie dane pomagają odróżnić artefakt od rzeczywistej nieprawidłowości. Dla ucznia bez dostępu do pliku odpowiedzią tekstową jest powyższa karta; dostępność PDF nie przesądza o licencji na reprodukcję.
+
+### 13.2. Stacja: jednostki i aktywna frakcja wapnia
+
+Prowadzący przygotowuje trzy hipotetyczne wyniki: Ca całkowity 10 mg/dl, Ca całkowity 7,2 mg/dl oraz Ca zjonizowany 0,90 mmol/l. Pierwsze dwa można przeliczyć przyjmując masę molową wapnia około 40,08 g/mol, co daje mnożnik około 0,2495. Wyniki to odpowiednio 2,50 i 1,80 mmol/l. Trzeciego nie porównuj z zakresem referencyjnym wapnia całkowitego. Sama konwersja jednostek nie przelicza frakcji.
+
+Rozważ osobę ze zmniejszonym stężeniem albuminy i Ca całkowitym 1,95 mmol/l oraz prawidłowym wynikiem zjonizowanym według zakresu laboratorium. Zapis „niskie Ca całkowite” jest poprawny, natomiast „ciężka hipokalcemia zjonizowana” nie wynika z danych. Drugi rekord zawiera Ca całkowity 2,4 mmol/l, Ca zjonizowany 0,90 mmol/l oraz podwyższone pH i objawy neuromięśniowe. Tu prawidłowe stężenie całkowite nie powinno zakończyć oceny. Nie próbujemy wywoływać hiperwentylacji ani tężyczki podczas warsztatu.
+
+### 13.3. Stacja EKG: opis nie jest pomiarem elektrolitu
+
+Otwórz [ECG in hyperkalemia, Mikael Häggström, 2010, domena publiczna](https://commons.wikimedia.org/wiki/File:ECG_in_hyperkalemia.png). Opis alternatywny: schematyczne zapisy odprowadzeń przedsercowych ilustrujące możliwe zmiany w hiperkaliemii. Wskaż na ilustracji załamek T i zespół QRS. Nie wnioskuj o dokładnym stężeniu K z amplitudy lub kształtu. To ilustracja, nie zapis konkretnego pacjenta ani obowiązkowa sekwencja zmian. Zasób pozostaje odsyłaczem.
+
+Symulacja: laboratorium zgłasza K 6,6 mmol/l, pacjent mówi, że czuje się dobrze, opis EKG nie wskazuje typowych zmian. Osoba szkoląca się ma przekazać wynik w trybie pilnym, a nie odsyłać pacjenta do domu. Drugie powiadomienie dotyczy K 6,1 mmol/l, nieprawidłowego rytmu i narastającego osłabienia. Uczestnik wskazuje, że objawy zmieniają pilność niezależnie od formalnej kategorii liczbowej.
+
+### 13.4. Stacja: zamknięta pętla przekazu i plan kontroli
+
+Przypadek szkoleniowy: o 09:20 uprawniony zespół rozpoczął leczenie umiarkowanej lub ciężkiej hiperkaliemii. Na osi czasu wpisz punkty kontroli potasu po 1, 2, 4, 6 i 24 godzinach: 10:20, 11:20, 13:20, 15:20 i następnego dnia 09:20. Jest to ćwiczenie rachunkowe oparte na zaleceniu UKKA 17.1.2, a nie sztywny harmonogram dla rzeczywistego pacjenta. Kontrola glikemii po insulinie stanowi oddzielną ścieżkę. Wpisz właściciela każdej kontroli, informację o wyniku i sposób eskalacji. Nie zaznaczaj planowanego badania jako wykonanego. Brak wyniku przy przekazaniu trzeba nazwać i uzgodnić odpowiedzialność.
+
+**Ocena:** 4 punkty za odczyt raportów, 4 za dwa przeliczenia, odróżnienie frakcji i kontekstu, 2 za EKG, 2 za przekaz i oś czasu. Błąd polegający na zignorowaniu alarmu z powodu poprawnego EKG, hemolizy lub braku objawów wymaga powtórzenia stacji. Pytania powtórkowe znajdują się w [banku GIFT](question-bank/7_7.gift); to tekstowe zadania do późniejszej walidacji Moodle, nie gotowy pakiet H5P.
+
+**Opis tekstowy diagramu z rozdziału 10:** po otrzymaniu alarmu oceniamy natychmiast stan pacjenta i przekazujemy sprawę zespołowi. Przy niestabilności stabilizacja ma pierwszeństwo, przy stabilności potwierdzamy wynik bez opóźniania pomocy. Obie ścieżki prowadzą do kontroli wyników i udokumentowania odpowiedzialności.
 
 ## 14. Pytania kontrolne
 
@@ -169,12 +204,12 @@ Klucz: 1A, 2B, 3B, 4B, 5A, 6B, 7A, 8A, 9B, 10A. Uzasadnienia wynikają z fizjolo
 
 ## 17. Bibliografia i dalsza lektura
 
-1. UK Kidney Association. Clinical Practice Guideline: Management of Hyperkalaemia in Adults. 2023. https://guidelines.ukkidney.org/hyperkalaemia/
+1. UK Kidney Association. Clinical Practice Guideline: Management of Hyperkalaemia in Adults. Aktualizacja: lipiec 2026. https://guidelines.ukkidney.org/wp-content/uploads/2026/06/FINAL-VERSION-UKKA-CLINICAL-PRACTICE-GUIDELINE-MANAGEMENT-OF-HYPERKALAEMIA-IN-ADULTS-UPDATED-JULY-2026.pdf
 2. Walsh J, Gittoes N, Selby P. Society for Endocrinology emergency guidance: emergency management of acute hypercalcaemia in adult patients. Endocr Connect. 2016;5:G9–G11. https://doi.org/10.1530/EC-16-0055
 3. Turner J, Gittoes N, Selby P. Society for Endocrinology emergency guidance: emergency management of acute hypocalcaemia in adult patients. Endocr Connect. 2016;5:G7–G8. https://doi.org/10.1530/EC-16-0056
 4. El-Hajj Fuleihan G i wsp. Treatment of Hypercalcemia of Malignancy in Adults: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2023;108:507–528. https://doi.org/10.1210/clinem/dgac621
 5. Bornstein SR i wsp. Diagnosis and Treatment of Primary Adrenal Insufficiency. J Clin Endocrinol Metab. 2016;101:364–389. https://doi.org/10.1210/jc.2015-1710
-6. Endocrine Society. Primary Aldosteronism. https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism
+6. Endocrine Society. Primary Aldosteronism. https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2 (2025; przy ujemnym przesiewie i hipokaliemii zespół rozważa ponowne badanie po wyrównaniu potasu).
 7. European Resuscitation Council. Guidelines. https://www.erc.edu/
 
 Przed zastosowaniem klinicznym należy sprawdzić aktualną wersję wytycznych, charakterystyki produktów i procedury lokalne. Materiał nie zastępuje konsultacji specjalistycznej.

@@ -1,0 +1,37 @@
+// 7.7. Ostre zaburzenia wapniowe i potasowe – przypadki szkoleniowe
+
+::ENDO_7_7_01::Surowica 5,9, równoczesne osocze 4,6 mmol/l. Co wynika z różnicy? {
+=Możliwy artefakt, wymagana ocena kontekstu i próbek.#Różnica 1,3 mmol/l nie rozstrzyga sama o bezpieczeństwie.
+~Potwierdzono ciężką hiperkaliemię.#Osocze jest niepodwyższone w tym przykładzie.
+~Można zignorować wszystkie objawy.#Objawy wymagają niezależnej oceny.
+}
+
+::ENDO_7_7_02::K 6,8 w surowicy i 6,6 w osoczu, osłabienie. Co jest priorytetem? {
+=Pilna ocena i pomoc medyczna.#Oba odczyty są poważnie podwyższone.
+~Planowa rozmowa za miesiąc.#Istnieje zagrożenie ostre.
+~Rozpoznanie artefaktu na podstawie różnicy.#Różnica nie wyjaśnia podwyższonych obu wyników.
+}
+
+::ENDO_7_7_03::Ca całkowity 10 mg/dl odpowiada w przybliżeniu ilu mmol/l? {
+=2,50.#Mnożnik to około 0,2495.
+~0,25.#Błąd rzędu wielkości.
+~4,01.#Odwrócono przelicznik.
+}
+
+::ENDO_7_7_04::Ca całkowity prawidłowy, Ca zjonizowany niski, występują objawy. Co uczynić? {
+=Przekazać do odpowiedniej pilnej oceny.#Wynik całkowity nie wyklucza zaburzenia frakcji aktywnej.
+~Uznać oba wyniki za prawidłowe.#To różne oznaczenia.
+~Samodzielnie wywołać objawy próbą prowokacyjną.#Niebezpieczne działanie.
+}
+
+::ENDO_7_7_05::K 6,6 mmol/l, EKG bez typowych zmian. Co należy zrobić? {
+=Przekazać sprawę pilnie do zespołu medycznego.#Brak typowych zmian nie wyklucza zagrożenia.
+~Wykluczyć hiperkaliemię.#EKG ma ograniczoną czułość.
+~Zalecić wysiłek zamiast oceny.#Nie rozwiązuje zagrożenia.
+}
+
+::ENDO_7_7_06::W symulacji leczenie rozpoczęto 09:20. Kiedy upływają cztery godziny? {
+=13:20.#Należy doliczyć cztery godziny do czasu odniesienia.
+~12:20.#To trzy godziny.
+~15:20.#To sześć godzin.
+}
