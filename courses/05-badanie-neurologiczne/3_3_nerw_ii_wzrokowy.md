@@ -1034,4 +1034,21 @@ Poniższe pozycje stanowią punkt wyjścia do dalszej nauki. Zalecenia dotycząc
 
 **Uwaga dydaktyczna i kliniczna:** rozdział służy kształceniu w zakresie badania neurologicznego. Nie jest samodzielnym protokołem leczenia okulistycznego ani udarowego. Rozpoznanie i decyzje terapeutyczne wymagają uwzględnienia pełnego obrazu klinicznego, kompetencji osoby badającej, aktualnych wytycznych i lokalnych procedur. W przypadku nagłej utraty widzenia lub objawów sugerujących udar należy niezwłocznie uruchomić odpowiednią pomoc medyczną.
 
+## 26. Pracownia dokumentacyjna: zgłoszenie zmiany widzenia, a wynik badania
+
+W ćwiczeniu posługujemy się wyłącznie fikcyjnymi zapisami, nie wykonujemy badania oka ani nie stawiamy rozpoznania. Rozróżniamy godzinę początku objawu od godziny zgłoszenia i sporządzenia notatki. W [informacji NHS o utracie widzenia](https://www.nhs.uk/conditions/vision-loss/) nagła utrata widzenia jest wskazaniem do pomocy w trybie nagłym. [AHA, stanowisko dotyczące CRAO](https://professional.heart.org/en/science-news/management-of-central-retinal-artery-occlusion) również podkreśla nagły charakter tego stanu. Nie oznacza to, że każdy opis zmiany widzenia jest rozpoznaniem CRAO. W rzeczywistym przypadku nagłej utraty widzenia pilna pomoc medyczna ma pierwszeństwo przed uzupełnianiem danych; w Polsce w nagłym zagrożeniu można wezwać pomoc pod 112 lub 999.
+
+| Karta | Fikcyjna informacja | Wzorcowy zapis lub wniosek |
+|---|---|---|
+| NW1 | Zapis o 12:00, godzina początku nieznana. | Godzina zapisu 12:00; początek nieustalony. |
+| NW2 | Zgłoszenie dotyczy lewej części obrazu, bez określenia oka. | Zgłoszona lewa część obrazu; oko nieokreślone. |
+| NW3 | Zapisano „nie wykonano oceny”. | Brak wyniku, nie wynik prawidłowy. |
+| NW4 | W notatce „brak bólu” bez pozostałych danych. | Jeden ustalony element; nie wyklucza nagłego zagrożenia. |
+| NW5 | Dwa zapisy z różnych terminów, jednego nie można odczytać. | Ocena zmiany niepełna; nie przypisywać nieznanemu zapisowi wartości. |
+| NW6 | Nagła utrata widzenia i niepełny formularz. | Niezwłoczna pomoc; pozostałe pola nie mogą opóźniać jej uruchomienia. |
+
+Student zaznacza cztery pola: czas, stronę, zgłoszoną zmianę oraz dane brakujące. Następnie wskazuje, które zapisy są relacją o objawie, a które wynikiem pomiaru. Nie sprawdza widzenia innej osoby. Ocena: jeden punkt za każde rozróżnienie i jeden za zasadę bezpieczeństwa; przypisanie rozpoznania bez danych wymaga korekty.
+
+[H5P: cztery pola opisu zmiany widzenia](h5p/03_03_cztery_pola_opisu_widzenia.h5p) — cztery hotspoty, cztery ręcznie wybierane etapy infografiki, autorski GIF (4 klatki, 3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis powyżej. Pakiet content-only wymaga bibliotek z manifestu; import, odtwarzanie i test dostępności Moodle nie zostały wykonane. Źródła sprawdzono 27.12.2026; odsyłacze bez reprodukcji. Opracowanie i pakiet do niezależnej recenzji klinicznej i dydaktycznej.
+
 **Stan opracowania:** 26 listopada 2026 r.
