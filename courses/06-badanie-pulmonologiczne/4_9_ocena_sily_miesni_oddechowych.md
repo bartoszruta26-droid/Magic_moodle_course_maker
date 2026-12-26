@@ -117,6 +117,48 @@ Wybór maksimum z ośmiu liczb nie jest tym samym co wybranie wartości utrzyman
 W [przeglądzie ERS dotyczącym dysfunkcji przepony](https://publications.ersnet.org/content/breathe/21/1/240218) [4] opisano znaczenie różnych metod w odpowiednim kontekście. Tekst służy wyłącznie lekturze uzupełniającej. Student kończy ćwiczenie wskazując źródło, parametr, jakość i granicę wniosku. Nie stawia rozpoznania ani nie proponuje ustawień urządzenia lub terapii.
 
 
+## 9. Pracownia VI — porównywalność zapisów w różnych warunkach
+
+Stanowisko [ERS 2019](https://publications.ersnet.org/content/erj/53/6/1801214) [1] opisuje znaczenie objętości płuc i zależności między warunkami badania i uzyskanym ciśnieniem. Z tego powodu z raportu zawierającego samą liczbę nie można wyprowadzić informacji o objętości początkowej. Dla tej pracowni przyjmijmy, że dwie fikcyjne pracownie stosują odmienne sposoby zapisu i raportowania. Nie wykonujemy żadnych manewrów, nie ustawiamy urządzeń i nie tworzymy klinicznego algorytmu akceptacji. Celem jest odtworzenie metryki oraz rozpoznanie, co można i czego nie można porównywać.
+
+| Raport | Zapis źródłowy | Parametr i warunki | Problem porównania |
+|---|---|---|---|
+| R1 | MIP −72 cmH₂O | Konwencja algebraiczna, metoda A, objętość początkowa opisana jako RV | Brak informacji o jakości serii. |
+| R2 | MIP 72 cmH₂O | Wielkość bezwzględna, metoda A, RV | Taka sama wielkość nie oznacza jeszcze porównywalnej jakości. |
+| R3 | MIP −72 cmH₂O | Konwencja algebraiczna, metoda B, FRC | Różnica warunków mechanicznych; nie utożsamiać parametrów. |
+| R4 | SNIP 72 cmH₂O | Metoda C, bez informacji o warunkach i akceptowalności | Inny sposób pomiaru, nie zastępuje MIP. |
+| R5 | MEP 72 cmH₂O | Metoda A, kierunek wydechowy | Inne znaczenie funkcjonalne mimo tej samej jednostki. |
+| R6 | MIP 72 | Nieznana jednostka i sposób zapisu | Nie konwertować ani nie przypisywać znaku. |
+
+Student wybiera parę raportów. Najpierw wypisuje dane, które są identyczne, potem dane różne, a na końcu niewiadome. W przypadku R1 i R2 można stwierdzić zgodność liczbową wielkości bezwzględnych; nie potwierdza to równoważności testów z uwagi na brak udokumentowanej jakości. W przypadku R1 i R3 zmienił się kontekst objętości płuc. W przypadku R1 i R4 dodatkowo zmieniła się metoda, której nie wolno utożsamić z MIP. W przypadku R1 i R5 sam kierunek funkcjonalny oceny jest inny. Wreszcie R6 nie posiada odpowiedniej metryki, aby wyprowadzić wniosek. Zastosuj sformułowanie „porównanie nieuzasadnione na podstawie dostępnych danych” zamiast „wynik błędny”, gdy brak informacji nie pozwala rozstrzygnąć jakości.
+
+### 9.1. Rachunki na zaakceptowanych zapisach modelowych
+
+W symulacji laboratorium oznaczyło trzy wartości jako zaakceptowane technicznie: 64, 68 i 70 jednostek. Czwarta wartość 120 została odrzucona z powodu wskazanego przez pracownię artefaktu. Zgodnie z umowną regułą dydaktyczną z §4, różnica między największą i najmniejszą z zaakceptowanych wielkości wynosi 6 jednostek, a stosunek do największej to 6/70 × 100% ≈ 8,57%. Jeśli do obliczeń nieprawidłowo dołączy się 120, rozstęp wyniesie 56/120 × 100% ≈ 46,67%. Obliczenie w obu przypadkach jest arytmetycznie wykonalne, natomiast druga selekcja nie zachowuje statusu danych. Wnioski kliniczne, w tym wybór reprezentatywnego wyniku, pozostają w kompetencji odpowiedniego zespołu.
+
+W drugim raporcie zamieszczono tylko trzy liczby 64, 68 i 70, bez statusów technicznych. Nie można domniemywać, że wszystkie są akceptowalne tylko dlatego, że wartości odpowiadają poprzedniej karcie. Poproś o uzupełnienie metryki. Jeśli w trzecim raporcie dwie wartości są zaakceptowane, a o trzeciej brak informacji, pozostaje niepewność o spełnieniu deklarowanego kryterium serii. Nie zmieniaj statusu braku informacji na odrzucenie lub akceptację.
+
+## 10. Pracownia VII — objętość życiowa i kontekst pozycji
+
+ERS 2019 [1] omawia użyteczność porównywania VC w pozycji wyprostowanej i leżącej jako element szerszej oceny funkcji mięśni oddechowych. Pojemność życiowa jest wynikiem złożonego działania mięśni oraz mechaniki układu oddechowego, a nie izolowanym pomiarem przepony. W [NICE NG42](https://www.nice.org.uk/guidance/ng42/chapter/Recommendations) [3] przedstawiono wykorzystanie FVC lub VC oraz SNIP lub MIP w określonym kontekście choroby neuronu ruchowego. Tego nie należy przenosić na inne populacje bez właściwego uzasadnienia klinicznego. Ćwiczenie dotyczy wyłącznie czytania fikcyjnych raportów i liczb; nie polega na zmianie pozycji osoby ani wykonywaniu jakiegokolwiek badania.
+
+| Karta | Dane modelowe | Weryfikacja |
+|---|---|---|
+| VC1 | VC 3,2 L w jednej pozycji i 2,8 L w drugiej, obydwa odczyty opisane jako VC. | Różnica −0,4 L; względem pierwszej −12,5%, ale potrzebna weryfikacja jakości i warunków. |
+| VC2 | FVC 3,2 L i VC 2,8 L, określono odmienne metody. | Nie przedstawiaj wyliczonego spadku jako efektu samej zmiany pozycji. |
+| VC3 | VC 3,2 L poprzednio i 2,8 L teraz, nieznana pozycja w obu dokumentach. | Brak podstaw do przypisania różnicy konkretnemu czynnikowi. |
+| VC4 | Tylko 78% wartości należnej, później 82% przy innym równaniu. | Cztery punkty procentowe różnicy nie są automatycznie poprawą objętości. |
+| VC5 | Podano względny spadek 12,5%, brak wartości wyjściowej. | Nie można ustalić zmiany w litrach bez wartości początkowej. |
+| VC6 | Osoba zgłasza ciężką nową duszność, a wcześniej wykonany raport ma dobre wskaźniki jakości. | W sytuacji faktycznego zagrożenia priorytetem jest pilna pomoc, nie obliczenia. |
+
+Odróżnij dwie obserwacje: pozycję jako warunek raportu oraz dolegliwości opisywane przez osobę w danej pozycji. Jeżeli w fikcyjnej karcie zapisano, że wynik uzyskano siedząc, nie można dopisać, że osoba nie zgłasza dolegliwości w pozycji leżącej. Taka informacja wymagałaby odrębnego wywiadu. Podobnie sam zapis trudności kontaktu nie jest dowodem słabej współpracy. W dokumentacji należy zachować obie informacje z oznaczeniem źródła i czasu.
+
+**Zaliczenie pracowni:** uczestnik przekazuje jeden syntetyczny raport do fikcyjnego zespołu klinicznego, wskazując w maksymalnie czterech zdaniach parametr, porównywalność, niepewność i właściwy sposób dalszego wyjaśnienia. Przykład: „Dwa dokumenty podają VC w litrach, ale drugi nie zawiera informacji o pozycji. Różnica surowa wynosi 0,4 L. Nie potwierdzono porównywalności warunków i jakości. Wymaga to wyjaśnienia z właściwą pracownią”. Żadna notatka nie ustala etiologii, nie proponuje dodatkowych manewrów ani nie zmienia terapii. Prowadzący ocenia wyłącznie spójność arytmetyki, uwzględnienie metadanych i granice wniosku.
+
+### 10.1. Kontrola jakości notatki po przekazaniu
+
+W przykładowym protokole odbiorca zapisuje „spadek o 12,5%” i pomija informację, że wielkości to dane z modelu VC1. Porównaj to z pierwotną kartą i przywróć jednostkę litra, wartości źródłowe, mianownik oraz ograniczenia. Drugi odbiorca otrzymuje zapis „test nieprawidłowy”, chociaż pierwotnie nie podano informacji o akceptowalności. Wskaż, że brak oceny jakości jest innym statusem niż negatywna ocena. Ostatni krok polega na sprawdzeniu, czy odbiorca nie uznał samej liczby za rozpoznanie. Wspólny formularz ma zachować ślad źródła i rozróżniać korektę zapisu od nowego pomiaru. Nie wymagamy dodatkowego badania na uczestniku, nie uzupełniamy braków przez generowanie sztucznych wyników w prawdziwej dokumentacji.
+
 ## Bibliografia
 
 1. Laveneziana P, i wsp. ERS statement on respiratory muscle testing at rest and during exercise. Eur Respir J. 2019;53(6):1801214. https://doi.org/10.1183/13993003.01214-2018
@@ -124,5 +166,7 @@ W [przeglądzie ERS dotyczącym dysfunkcji przepony](https://publications.ersnet
 3. National Institute for Health and Care Excellence. Motor neurone disease: assessment and management. NG42. Recommendations, respiratory function [Internet; dostęp 2026-12-23]. https://www.nice.org.uk/guidance/ng42/chapter/Recommendations
 
 4. ERS. [Diaphragm dysfunction: how to diagnose and how to treat?](https://publications.ersnet.org/content/breathe/21/1/240218). Breathe, 2025, EN; dostęp 26.12.2026. Odsyłacz do źródła, bez reprodukcji rycin.
+
+Źródła 1 i 3 ponownie zweryfikowano 26.12.2026.
 
 **Przed publikacją:** niezależna weryfikacja kliniczna, zgodność z lokalną procedurą aparatury i grupą badaną, kontrola redakcyjna, renderowanie diagramu i import Moodle. To materiał do czytania raportów, nie instrukcja wykonania maksymalnych prób na pacjentach.
