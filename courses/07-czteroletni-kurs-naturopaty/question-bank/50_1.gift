@@ -1,0 +1,71 @@
+::NAT4_50_01_OCENA_CYKL_01::Ile odrębnych obiektów Z jest w rejestrze A? {
+=5#Tak, Z1 do Z5.
+~7#To liczba spraw.
+~2#To liczba materiałów.
+}
+
+::NAT4_50_01_OCENA_CYKL_02::Jaki jest najnowszy wynik Z1? {
+=U#Tak, S4.
+~R#R jest wcześniejsze.
+~C#C dotyczy Z4.
+}
+
+::NAT4_50_01_OCENA_CYKL_03::Czy zamknięcie sprawy oznacza potwierdzoną dostępność? {
+=Nie#Tak, to odrębne pola.
+~Tak zawsze#Nie wynika z dokumentu.
+~Tak, gdy brak wyniku#U pozostaje nieokreślone.
+}
+
+::NAT4_50_01_OCENA_CYKL_04::Ile potwierdzeń P wśród 5 obiektów? {
+=1#Tak, tylko Z2.
+~3#To liczba kart P ocenialnych.
+~5#Nie wszystkie P są tak.
+}
+
+::NAT4_50_01_OCENA_CYKL_05::Jaki jest mianownik wśród ocenialnych P? {
+=3#Tak, jeden tak i dwa nie.
+~5#To cała lista.
+~2#To liczba braków.
+}
+
+::NAT4_50_01_OCENA_CYKL_06::Co oznacza konflikt S8 i S9 w modelu? {
+=Wymaga wyjaśnienia i zachowania historii#Tak, potrzebne źródło korekty.
+~Należy skasować S8#Nie wolno usuwać historii.
+~Należy automatycznie zmienić Z8 na Z9#Brak podstaw przed korektą.
+}
+
+::NAT4_50_01_OCENA_CYKL_07::Ile obiektów wycofano w stacji D? {
+=2#Tak, Z10 i Z11.
+~4#To jednostki M.
+~1#To liczba nowych kart.
+}
+
+::NAT4_50_01_OCENA_CYKL_08::Czy cztery jednostki M pozwalają obliczyć odzyskaną masę? {
+=Nie, brak wartości masy#Tak, liczba nie jest masą.
+~Tak, masa cztery#Nie podano jednostki masy.
+~Tak, gdy dwa Z#Liczba obiektów nie ustala masy.
+}
+
+::NAT4_50_01_OCENA_CYKL_09::Ile U jest w okresie II? {
+=3#Tak, trzy z ośmiu.
+~1#To liczba U w I.
+~2#To liczba O i C w II.
+}
+
+::NAT4_50_01_OCENA_CYKL_10::Jaka jest maksymalna liczba różnych Z dla R i O w okresie I w modelu? {
+=6#Tak, sześć spraw może mieć różne Z.
+~8#Dwie sprawy C i U nie są R lub O.
+~3#To maksymalna liczba w II.
+}
+
+::NAT4_50_01_OCENA_CYKL_11::Co potwierdza wpis O bez pola wydania? {
+=Odnowienie w modelu#Tak, tylko zapis O.
+~Wydanie nowemu odbiorcy#Brak pola wydania.
+~Sprawność rzeczywistego wyrobu#To ćwiczenie papierowe.
+}
+
+::NAT4_50_01_OCENA_CYKL_12::Co oznacza brak odbioru w zapisie? {
+=Nieokreślony status, jeśli pole jest puste#Tak, brak nie jest odmową.
+~Wyraźną odmowę zawsze#Nie podano odmowy.
+~Zakończoną naprawę#To inne zdarzenie.
+}
