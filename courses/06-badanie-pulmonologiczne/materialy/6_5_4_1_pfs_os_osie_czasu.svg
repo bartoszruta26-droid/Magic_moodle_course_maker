@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="640" viewBox="0 0 1000 640" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Ta sama karta, dwa końce obserwacji</title><desc id="dsc">Trzy fikcyjne osie czasu: A postęp P w takcie 2 i D w 5, B D w 4 bez udokumentowanego P, C brak P i D przy końcu obserwacji w 3. PFS kończy się zdarzeniem P lub D, OS tylko D, karta C cenzorowana dla obu.</desc>
+<rect width="1000" height="640" rx="20" fill="#f3f6fa"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#142436">Jedna historia, różne punkty końcowe</text>
+<text x="35" y="80" font-family="sans-serif" font-size="18" fill="#34495e">Umowne takty • żadna karta nie opisuje rzeczywistej osoby</text>
+<rect x="30" y="105" width="940" height="440" rx="16" fill="white" stroke="#7186a1"/>
+<text x="60" y="140" font-family="sans-serif" font-size="19" font-weight="bold" fill="#142436">Karta</text>
+<text x="700" y="140" font-family="sans-serif" font-size="19" font-weight="bold" fill="#142436">PFS</text>
+<text x="830" y="140" font-family="sans-serif" font-size="19" font-weight="bold" fill="#142436">OS</text>
+<path d="M170 165 H650 M170 180 V190 M266 180 V190 M362 180 V190 M458 180 V190 M554 180 V190 M650 180 V190" stroke="#7186a1" stroke-width="2"/>
+<g font-family="sans-serif" font-size="16" fill="#34495e"><text x="165" y="161">0</text><text x="260" y="161">1</text><text x="356" y="161">2</text><text x="452" y="161">3</text><text x="548" y="161">4</text><text x="644" y="161">5</text></g>
+<text x="60" y="245" font-family="sans-serif" font-size="22" font-weight="bold" fill="#142436">A</text>
+<path d="M170 240 H650" stroke="#8da0b2" stroke-width="5"/>
+<circle cx="362" cy="240" r="13" fill="#1d5e83"/><text x="356" y="246" font-family="sans-serif" font-size="16" fill="white">P</text>
+<rect x="637" y="227" width="26" height="26" rx="3" fill="#8f3552"/><text x="644" y="246" font-family="sans-serif" font-size="16" fill="white">D</text>
+<text x="700" y="246" font-family="sans-serif" font-size="18" fill="#142436">2 · P</text><text x="830" y="246" font-family="sans-serif" font-size="18" fill="#142436">5 · D</text>
+<text x="60" y="347" font-family="sans-serif" font-size="22" font-weight="bold" fill="#142436">B</text>
+<path d="M170 340 H554" stroke="#8da0b2" stroke-width="5"/>
+<rect x="541" y="327" width="26" height="26" rx="3" fill="#8f3552"/><text x="548" y="346" font-family="sans-serif" font-size="16" fill="white">D</text>
+<text x="700" y="346" font-family="sans-serif" font-size="18" fill="#142436">4 · D</text><text x="830" y="346" font-family="sans-serif" font-size="18" fill="#142436">4 · D</text>
+<text x="60" y="447" font-family="sans-serif" font-size="22" font-weight="bold" fill="#142436">C</text>
+<path d="M170 440 H458" stroke="#8da0b2" stroke-width="5"/>
+<path d="M458 424 V456 M445 440 H471" stroke="#80540d" stroke-width="5"/>
+<text x="700" y="446" font-family="sans-serif" font-size="18" fill="#142436">3 · C</text><text x="830" y="446" font-family="sans-serif" font-size="18" fill="#142436">3 · C</text>
+<text x="60" y="505" font-family="sans-serif" font-size="16" fill="#142436">P = postęp, D = zgon, C = cenzorowanie; symbol i litera mają znaczenie niezależnie od koloru.</text>
+<text x="40" y="585" font-family="sans-serif" font-size="19" font-weight="bold" fill="#142436">PFS: pierwsze P lub D • OS: D • C: nie jest zdarzeniem</text>
+<text x="40" y="614" font-family="sans-serif" font-size="16" fill="#34495e">Autorski diagram dydaktyczny, nie prognoza kliniczna.</text>
+</svg>
