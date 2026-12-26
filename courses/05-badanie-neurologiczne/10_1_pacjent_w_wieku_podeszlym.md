@@ -1061,6 +1061,23 @@ Czy brak samodzielnego chodu oznacza brak możliwości rehabilitacji?
 - pilna eskalacja zgodnie z procedurą;
 - unikanie przypisywania objawów otępieniu.
 
+### 24.A. Pracownia dokumentacyjna: aktualizacja stanu wyjściowego i dostęp do informacji
+
+[NICE CG103, 1.3.1](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations) [31] wskazuje znaczenie niedawnych zmian i wahań funkcjonowania u osób zagrożonych majaczeniem w szpitalu i opiece długoterminowej. [WHO ICOPE, wydanie drugie, 2025](https://www.who.int/publications/i/item/9789240103726) [32] przedstawia podejście do oceny funkcjonowania z uwzględnieniem potrzeb i kontekstu osoby starszej. W modelowych kartach student nie wykonuje testu poznawczego, nie bada pacjenta i nie ustala rozpoznania. Rozróżnia czas obserwacji, wcześniejszy stan, warunki komunikacji i właściwą potrzebę dalszej oceny.
+
+| Karta | Fikcyjna informacja | Właściwy zapis |
+|---|---|---|
+| OS1 | Krewny opisuje nowe spowolnienie odpowiedzi od wczoraj. | Zapisz relację, czas i zmianę wobec zwykłego stanu; odpowiednia ocena. |
+| OS2 | Osoba od dawna korzysta z aparatu słuchowego, a w modelu nie miała do niego dostępu. | Uwzględnij warunki komunikacji, nie interpretuj braku odpowiedzi w oderwaniu od nich. |
+| OS3 | Wczorajsza karta opisuje sprawność samodzielną; dzisiejsza wymaga wyjaśnienia nowej trudności. | Rozdziel daty i zakres, nie uznawaj dawnego zapisu za aktualny. |
+| OS4 | Dwie relacje dotyczą różnego środowiska życia. | Zachowaj obie i ustal faktyczny kontekst. |
+| OS5 | Fikcyjny formularz pomija osobisty cel osoby. | Zapisz jej preferencję, nie zastępuj głosu osoby wiekiem ani skalą. |
+| OS6 | Pojawia się nowe ciężkie pogorszenie. | W realnym przypadku zapewnij właściwą pilną pomoc. |
+
+Student przygotowuje zwięzłe przekazanie w czterech polach. Nie nadaje arbitralnego punktu skali, nie zmienia farmakoterapii, nie wykonuje prób chodu. Nie utożsamia ograniczenia dostępu z zaburzeniem poznawczym. 
+
+[H5P: stan wyjściowy i nowa zmiana](h5p/10_01_stan_wyjsciowy_i_nowa_zmiana.h5p) — klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela. Pakiet content-only wymaga bibliotek z manifestu; recenzja kliniczna, import i działanie w Moodle pozostają otwarte.
+
 ## 25. Podsumowanie kliniczne
 
 Badanie neurologiczne osoby starszej powinno być jednocześnie precyzyjne, ostrożne i zorientowane na człowieka. Precyzja oznacza lokalizowanie objawów, ocenę dynamiki, porównanie stron i dokumentowanie konkretnych funkcji. Ostrożność oznacza uwzględnianie kruchości, leków, chorób współistniejących, ryzyka upadku i ograniczeń sensorycznych. Podejście zorientowane na człowieka oznacza poznanie wcześniejszego funkcjonowania, celów, wartości, potrzeb i preferencji pacjenta.
@@ -1173,6 +1190,9 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych organizacji międzynaro
 
 30. **World Health Organization.** International Classification of Functioning, Disability and Health (ICF).  
     https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
+
+31. NICE. [Delirium: prevention, diagnosis and management](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations), CG103, 1.3.1, EN, dostęp 26.12.2026.
+32. WHO. [ICOPE: person-centred assessment and pathways in primary care, 2nd ed.](https://www.who.int/publications/i/item/9789240103726), 2025, EN, dostęp 26.12.2026.
 
 ### Uwagi do korzystania z bibliografii
 
