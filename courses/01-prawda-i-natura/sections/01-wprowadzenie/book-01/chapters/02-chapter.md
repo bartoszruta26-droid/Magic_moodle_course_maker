@@ -2,9 +2,9 @@
 
 ## Definicja prawa naturalnego
 
-Prawo naturalne to zespół norm moralnych wpisanych w naturę człowieka, dostępnych poznaniu rozumowemu. Jest to prawo uniwersalne, niezmienne i obowiązujące wszystkich ludzi niezależnie od czasu i miejsca.
+W ujęciu klasycznej tradycji katolickiej prawo naturalne to zespół norm moralnych wpisanych w naturę człowieka, dostępnych poznaniu rozumowemu. Jest to prawo uniwersalne, niezmienne i obowiązujące wszystkich ludzi niezależnie od czasu i miejsca.
 
-> „Prawo naturalne jest niczym innym jak światłem rozumu złożonym w nas przez Boga; dzięki niemu poznajemy, co należy czynić, a czego unikać." – *św. Tomasz z Akwinu*
+Prawo naturalne to światło rozumu otrzymanego od Boga, pozwalające rozpoznawać właściwe i niewłaściwe działanie (polska parafraza myśli św. Tomasza z Akwinu, por. [Veritatis splendor, §40](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html)).
 
 ## Źródła prawa naturalnego
 
@@ -22,7 +22,7 @@ Prawo naturalne to zespół norm moralnych wpisanych w naturę człowieka, dost�
 
 ## Prawo naturalne a prawo stanowione
 
-Prawo stanowione (ludzkie) powinno wynikać z prawa naturalnego i być z nim zgodne. Gdy prawo ludzkie sprzeciwia się prawu naturalnemu, przestaje być prawdziwym prawem:
+Prawo stanowione (ludzkie) powinno wynikać z prawa naturalnego i być z nim zgodne. W tradycji filozoficznej niesprawiedliwy przepis może nie spełniać moralnego ideału prawa. Nie wynika z tego automatycznie jego nieważność w obowiązującym porządku prawnym:
 
 > „Lex iniusta non est lex" – *Niesprawiedliwe prawo nie jest prawem*
 
@@ -36,6 +36,59 @@ Prawo naturalne znajduje zastosowanie w wielu obszarach życia:
 | Społeczeństwo | Poszanowanie władzy i wspólne dobro |
 | Gospodarka | Sprawiedliwość w umowach i wynagrodzeniach |
 | Polityka | Obrona praw człowieka i demokracji |
+
+## Pracownia I. Odróżnij normę moralną, twierdzenie o faktach i obowiązujący przepis
+
+Prawo naturalne w tradycji tomistycznej i katolickiej należy do refleksji nad rozumnym działaniem i dobrem. Nie jest opisem praw przyrody, jak prawa mechaniki, ani gotowym katalogiem wszystkich współczesnych przepisów. Dla prowadzącego istotna jest różnica między prawdziwością zdania opisowego a oceną powinności. Zdanie „w danej organizacji trzy osoby zostały pominięte” wymaga ustalenia faktów. Zdanie „każdy ma prawo do uczciwego rozpatrzenia swojej sprawy” wyraża sąd normatywny. Jeszcze innym pytaniem jest to, jaki konkretny przepis reguluje daną sprawę i jak jest stosowany przez właściwe instytucje.
+
+[KKK 1954–1960](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html) przedstawia prawo naturalne jako związane z ludzką zdolnością rozpoznawania dobra za pomocą rozumu. Przyjmuje powszechność podstawowych zasad, a zarazem rozróżnia ich trwałość od trudności praktycznego poznania w zmiennych okolicznościach. Oznacza to, że nie wystarczy powołać się na własne poczucie słuszności i uznać każdą indywidualną interpretację za bezbłędną. Nie każda etyczna zasada jest też identyczna z normą państwową.
+
+| Płaszczyzna | Przykład fikcyjny | Pytanie do weryfikacji |
+|---|---|---|
+| Fakt | Uczestnika nie dopuszczono do spotkania. | Co rzeczywiście się wydarzyło i na jakiej podstawie to wiemy? |
+| Zasada | Należy szanować godność osoby. | Jak rozumiemy godność i czy zasada ma zastosowanie do sprawy? |
+| Ustalenie praktyczne | Należy zapewnić równoważny format materiału. | Jakie potrzeby stwierdzono i czy proponowana forma umożliwia udział? |
+| Przepis | Regulamin zawiera określony wymóg. | Kto ustanowił przepis, jakie jest jego aktualne brzmienie i zakres? |
+
+Nie posługujemy się tabelą do rozstrzygania realnych sporów prawnych. Jeżeli w życiu występuje konflikt sumienia z obowiązującymi normami, potrzebna może być profesjonalna konsultacja dotycząca konkretnych środków ochrony prawnej. Nie wywodzimy z moralnej dezaprobaty automatycznego braku mocy obowiązującej przepisu ani prawa do samowolnego naruszania praw innych osób.
+
+## Pracownia II. Od zasady do uzasadnionej decyzji
+
+W [Sumie teologicznej I–II, q. 94](https://www.corpusthomisticum.org/sth2094.html) Tomasz z Akwinu odróżnia podstawowe zasady od dalszych wniosków, których zastosowanie może wymagać uwzględnienia okoliczności. W [q. 95–97](https://www.corpusthomisticum.org/sth2095.html) omawia m.in. relacje prawa ludzkiego do naturalnego oraz ograniczenia stanowienia prawa. Współczesny czytelnik musi zachować kontekst historyczny i odróżnić tekst filozoficzno-teologiczny od aktualnego prawa konkretnego państwa.
+
+W ćwiczeniu wybierz jedną kartę, wskaż fakt i zasadę, nazwij brakujące informacje, przygotuj propozycję działania bez przymusu. Jeżeli nie masz podstaw do decyzji, zaznacz to jako niewiadomą. Rozpatrujemy przypadki na papierze, nie podejmujemy działań wobec rzeczywistych osób.
+
+| Karta | Fikcyjna sytuacja | Wzorcowy zakres odpowiedzi |
+|---|---|---|
+| P1 | Osoba zgłasza, że nie rozumie treści regulaminu. | Ustalić potrzebę i udostępnić zrozumiałe objaśnienie; nie przypisywać jej braku dobrej woli. |
+| P2 | Dwie osoby otrzymały odmienne wyniki w identycznej sprawie. | Sprawdzić kryteria i fakty; nie przesądzać od razu motywu. |
+| P3 | Organizator chce zapewnić pomoc tylko osobom składającym deklarację religijną. | Oddzielić pomoc od dobrowolnej decyzji wiary; chronić wolność. |
+| P4 | Uczestnik mówi, że własne przekonanie unieważnia każdy przepis. | Odróżnić sąd moralny i odpowiednią ścieżkę prawną; nie uczyć samowoli. |
+| P5 | W dyskusji cytat przypisano Tomaszowi bez wskazania miejsca. | Zweryfikować źródło, a polskie brzmienie oznaczyć jako przekład lub parafrazę. |
+| P6 | Zespół twierdzi, że jeden udany projekt dowodzi moralnej słuszności wszystkich jego założeń. | Oddzielić skuteczność konkretnego działania od pełnej oceny etycznej. |
+
+Prowadzący prosi o zapis składający się z czterech krótkich elementów. Fakty oznacz w jednej kolumnie, zasady w drugiej, możliwe rozwiązanie w trzeciej, a niewiadome w czwartej. Na końcu podaj kryterium sprawdzenia działania. W P2 może to być ustalenie, czy podjęto decyzje według tej samej wersji regulaminu, a nie liczba osób, które podzielają pogląd prowadzącego. Nie wymagamy deklaracji religijnych jako dowodu prawidłowej analizy.
+
+~~~mermaid
+flowchart TD
+ A["Ustal fakty i źródła"] --> B["Nazwij zasadę moralną"]
+ B --> C["Ustal granice wniosku i aktualne ramy"]
+ C --> D["Rozważ nieszkodliwe rozwiązania"]
+ D --> E["Sprawdź godność i dobrowolność"]
+ E --> F["Zapisz wniosek wraz z ograniczeniami"]
+~~~
+
+Opis tekstowy: wniosek praktyczny wymaga udokumentowania faktów, nazwania zasady i sprawdzenia zakresu zastosowania. Weryfikujemy rozwiązania pod względem godności i wolności, a następnie zapisujemy ograniczenia.
+
+## Pracownia III. Wolność sumienia i rozmowa
+
+Jan Paweł II w [Veritatis splendor, §§40–53](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html) rozważa relację ludzkiego rozumu, wolności i prawdy moralnej. W deklaracji [Dignitatis humanae, nr 2 i 10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) Sobór Watykański II uzasadnia wolność religijną i odrzucenie wymuszania aktu wiary. Nie należy rozumieć tego jako zakazu uczciwego przedstawiania racji moralnych; oznacza natomiast, że rozmowa i dobrowolne przekonanie różnią się od przymusu. W fikcyjnej rozmowie uczestnik może powiedzieć, dlaczego uważa daną zasadę za słuszną, a jego rozmówca może nie podzielać stanowiska.
+
+Zaproponuj pierwsze zdanie, które zaprasza do wspólnego namysłu. Następnie zapisz zdanie, które mogłoby wywierać nacisk, i popraw je. Prowadzący sprawdza, czy argument został skierowany do twierdzenia, nie przeciw godności człowieka. Nie zbiera historii osobistych ani nie ocenia religijności uczestników. Wartością ćwiczenia jest zdolność do przedstawienia argumentu, przyjęcia pytania i sprostowania błędu bez upokarzania rozmówcy.
+
+## Pracownia interaktywna
+
+[H5P: mapa uzasadnienia](../../h5p-01/mapa_prawa_naturalnego.h5p) łączy klikalną infografikę, cztery etapy i trzy zadania decyzyjne z objaśnieniami. Autorska animacja przedstawia porządek analizy, nie ilustruje oddziaływania nadprzyrodzonego. Alternatywa tekstowa: fakt, zasada, zakres, wniosek. Uczestnik może przeczytać objaśnienia bez animacji. Wcześniejszy plik H5P sekcji pozostaje zachowany. Pakiet wymaga testu działania w Moodle i recenzji teologicznej.
 
 ## Podsumowanie
 
