@@ -75,9 +75,51 @@ Nie zapisuj samego „PEF 80%”, jeśli notatka nie pozwala ustalić, do czego 
 
 **Ćwiczenie:** [karta PKT (CSV)](materialy/4_4_karta_kontekstow_procentu_pef.csv) i [bank GIFT](question-bank/4_4.gift). W PKT2 zapisz kategorię zmiany bez kopiowania wzoru z §2. W PKT3 sprawdź rachunek: 100 × 80 ÷ 400 = 20% dla jednej pary, a nie dla dwóch tygodni. Dopisz, czym różni się wynik tej pary od nieopisanego procentu w PKT4. Wartości są fikcyjne. Nie stosuje się ich do samodzielnej interpretacji pomiarów lub modyfikacji leczenia. Źródła sprawdzono 8 XII 2026.
 
+
+### 3.4. Pracownia rachunkowa: średnia z odsetków a odsetek z zagregowanych liczb
+
+GINA 2026 [1] opisuje średnią z wartości obliczanych osobno dla kolejnych dni. To nie jest automatycznie iloraz sumy wszystkich rozstępów i sumy wszystkich średnich dziennych. Oba sposoby mogą dawać różne rezultaty, ponieważ poszczególne dni mają inne wartości mianownika. W tej stacji wykonujemy wyłącznie rachunki na fikcyjnych danych, nie wykorzystujemy pomiarów uczestników ani nie próbujemy diagnozować astmy.
+
+| Dzień | Dwie wartości, l/min | Rozstęp | Średnia pary | Amplituda względem średniej |
+|---|---:|---:|---:|---:|
+| A | 180 i 220 | 40 | 200 | 20% |
+| B | 380 i 420 | 40 | 400 | 10% |
+| C | 500 i brak | nieobliczalny | nieobliczalna | brak |
+| D | 310 i 350, różne urządzenia | nie obliczamy wspólnej miary | — | nieporównywalne |
+
+Średnia z dwóch prawidłowo przypisanych odsetków wynosi (20 + 10)/2 = 15%. Jeżeli ktoś zsumował rozstępy i średnie par, otrzymałby 100 × (40 + 40)/(200 + 400) ≈ 13,33%. Nie są to identyczne procedury rachunkowe: w drugim przypadku większe mianowniki mają większy wpływ na wynik. Nauczyciel nie porównuje żadnej z wartości z klinicznym progiem. To tylko dwa porównywalne dni z czterech przykładowych, nie pełen dzienniczek potrzebny do decyzji klinicznej.
+
+Wariant z wyjaśnieniem dla ucznia: jeżeli oblicza się najpierw miarę dla każdego dnia, a następnie średnią arytmetyczną tych miar, każdy ocenialny dzień ma taki sam udział w średniej. Nie wolno zastąpić tego wyniku ilorazem sum bez sprawdzenia, czy jest to miara opisana w danym dokumencie. W [GINA Strategy Report 2026](https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=30) [3] oraz skróconym przewodniku [1] odczytaj opis wzoru i zakresu serii. Porównaj to z celem zapisu w NG245 [2]; nie utożsamiaj dwóch ścieżek oceny tylko dlatego, że oba dokumenty używają słowa „zmienność”.
+
+#### Karty kontroli arkusza
+
+| Karta | Błąd w syntetycznym eksporcie | Wzorcowy zakres naprawy |
+|---|---|---|
+| AR1 | Liczba 20 wpisana w arkuszu bez jednostki lub znaku procentu | Ustalić definicję kolumny. Nie przyjmować automatycznie procentu. |
+| AR2 | Średnia z dwóch odsetków zastąpiona przez iloraz sum | Przeliczyć zgodnie z opisem wybranej miary; podać oba rachunki jako niezamienne. |
+| AR3 | Dzień bez odczytu wieczornego oznaczono jako 0% | Zastąpić nieprawidłowy status informacją o braku drugiego wyniku. |
+| AR4 | Dwa wyniki pochodzą z różnych urządzeń | Oznaczyć ograniczenie porównywalności, nie stosować wymyślonej korekty. |
+| AR5 | W raporcie zamieniono PEF w l/min na objętość w litrach | Ustalić rzeczywistą wielkość fizyczną i jednostkę. |
+| AR6 | Nagłe pogorszenie stanu, a formularz jest niekompletny | Nie opóźniać właściwej pomocy dla wypełnienia obliczeń. |
+
+Uczestnik otrzymuje wydruk tabeli, kalkulator i pustą kartę kontroli. Najpierw przepisuje liczby bez zaokrąglania, następnie zaznacza kolumny potrzebne do ustalenia porównywalności. Oblicza dzienną miarę tylko dla dostępnych, porównywalnych par. W ostatniej kolumnie zapisuje status: ocenialna, niepełna lub porównywalność do ustalenia. W syntetycznej serii celowo nie uzupełniamy brakujących liczb. Przed przekazaniem wyniku sprawdzamy, czy obliczono średnią z tych miar, które zostały wcześniej prawidłowo określone, oraz jawnie podajemy liczbę par.
+
+### 3.5. Pracownia korekty po przekazaniu błędnej miary
+
+Na fikcyjnej karcie zapisano, że przekazano wynik 13,33% jako średnią dobowej zmienności. Dalsza kontrola ukazuje, że był to iloraz sum, a nie średnia odsetków. Kursant zapisuje źródło poprzedniego wyniku, rodzaj błędu i skorygowany opis. Nie usuwa mechanicznie informacji o wcześniejszym przekazie ani nie przypisuje osobie celowego fałszowania. Odpowiedzialny odbiorca powinien wiedzieć, którego wyniku dotyczy korekta; na zajęciach nie wysyła się rzeczywistych wiadomości.
+
+Notatka wzorcowa: „W próbce czterech fikcyjnych dni ocenialne są dwie pary. Dzienna amplituda wyniosła 20% oraz 10%, a ich średnia 15%. Wartość 13,33% wynikała z innej procedury agregacji i nie powinna być opisana jako średnia dobowych odsetków. Brak podstaw do wnioskowania o całej serii klinicznej.” Zapis zawiera zarówno wynik, jak i mianownik oraz ograniczenia. Nauczyciel ocenia poprawność obliczenia, rzetelną korektę i umiejętność wyjaśnienia różnicy prostym językiem.
+
+
+### 3.6. Interaktywna mapa rachunku do pilotażu
+
+[Pakiet H5P – Pary, miara, średnia, brak](h5p/4_4_mapa_pef.h5p) (639489 B) zawiera mapę z czterema hotspotami, cztery graficzne etapy wybierane przez użytkownika, autorską animację GIF (4 klatki, 3,2 sekundy, bez pętli) oraz trzy pytania obliczeniowe z objaśnieniami. Alternatywa tekstowa: sprawdź parę, oblicz odsetek względem właściwego mianownika, uśrednij wartości dobowe i oznacz braki. Nie jest to narzędzie diagnostyczne ani plan leczenia. Pakiet content-only wymaga zgodnych bibliotek wskazanych w manifeście. Struktura ZIP, sumy kontrolne i klatki GIF zostały sprawdzone programowo; odtwarzanie, dostępność, animacje przejścia i import Moodle pozostają do pilotażu.
+
 ## 4. Źródła i wariant tekstowy
 
 1. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tab. 1, przypisy b–c, s. 8](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8). Wydawca: GINA, wersja EN; odczyt 6 XII 2026. Wariant PL: obliczenia i ich ograniczenia w §§2–3.
 2. British Thoracic Society; National Institute for Health and Care Excellence; Scottish Intercollegiate Guidelines Network. Asthma: diagnosis, monitoring and chronic asthma management. [NG245, zalecenia dotyczące obiektywnych testów u dorosłych](https://www.nice.org.uk/guidance/ng245/chapter/recommendations). NICE; 2024. Wersja EN, brytyjski kontekst organizacyjny; odczyt 6 XII 2026.
+
+3. GINA. Strategy Report 2026, odsyłacz w §3.4; EN, odczyt 26 XII 2026.
 
 **Do uzupełnienia:** nadzorowana metodyka i dostępność narzędzi, strefy indywidualnego planu, niezależna recenzja kliniczna oraz pilotaż Moodle. Nie weryfikowano materiału na danych pacjentów.
