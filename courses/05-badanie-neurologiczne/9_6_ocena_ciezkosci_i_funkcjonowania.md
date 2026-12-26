@@ -1354,6 +1354,22 @@ Co jest najważniejsze, gdy podczas testu funkcjonalnego pojawia się nagła dus
 
 ---
 
+### 24.A. Pracownia dokumentacyjna: zdolność, wykonanie i otoczenie
+
+[WHO, ICF](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=19) [20] rozróżnia wykonanie (*performance*) w aktualnym środowisku i zdolność (*capacity*) w warunkach standardowych. Dodatkowe informacje mogą opisywać używanie pomocy osobistej lub sprzętu. [NICE NG236, 1.2.7](https://www.nice.org.uk/guidance/ng236/chapter/Recommendations) [12] uwzględnia aktywność i uczestnictwo w ustalaniu celów rehabilitacji po udarze. W pracowni nie przeprowadzamy rzeczywistych prób funkcjonalnych, nie odejmujemy pomocy ani nie przypisujemy kodów ICF konkretnym osobom. 
+
+| Karta | Fikcyjna informacja | Wniosek modelowy |
+| --- | --- | --- |
+| K1 | W domu osoba wykonuje czynność z pomocą, brak danych z warunków standardowych | Opisać wykonanie i wsparcie; zdolność nieustalona. |
+| K2 | W gabinecie zanotowano wynik próby, brak danych z życia codziennego | Nie przesądzać o wykonaniu w domu. |
+| K3 | Raporty dotyczą różnych urządzeń pomocniczych | Opisać zmianę warunków; nie przypisywać różnicy wyłącznie funkcji organizmu. |
+| K4 | Zwiększyła się liczba wykonanych czynności, ale zmienił się cel osoby | Oddzielić zmianę wskaźnika i aktualny cel. |
+| K5 | Brak odpowiedniej formy komunikacji podczas oceny | Odnotować barierę, nie utożsamiać jej z deficytem poznawczym. |
+| K6 | Fikcyjna karta zawiera nowe nagłe pogorszenie | Priorytetem jest właściwa pilna pomoc, nie ukończenie formularza. |
+
+[H5P — funkcjonowanie w kontekście](h5p/09_06_funkcjonowanie_w_kontekscie.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy pytania decyzyjne z informacją zwrotną. Alternatywa tekstowa: zdolność, wykonanie, czynniki środowiskowe, cel osoby oraz tabela K1–K6. Content-only; strukturę archiwum sprawdzono, import, rzeczywiste odtwarzanie Moodle i recenzja kliniczna pozostają otwarte. Brak danych nie jest podstawą do wpisania zerowej zdolności.
+
+
 ## 25. Słownik pojęć
 
 | Termin | Znaczenie |
