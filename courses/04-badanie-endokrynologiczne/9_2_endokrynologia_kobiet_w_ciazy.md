@@ -1,6 +1,6 @@
 # 9.2. Endokrynologia kobiet w ciąży — praktyka badania, oceny raportów i współpracy z zespołem położniczym
 
-**Moduł 9: Specjalne grupy pacjentów w endokrynologii.** Materiał praktyczny do recenzji klinicznej i pilotażu Moodle, z uwzględnieniem wytycznych dostępnych 23.12.2026. Czas: 4 godziny dydaktyczne. Wszystkie przypadki i wartości są fikcyjne. Zajęcia na kartach symulacyjnych, bez pobierania krwi, obciążeń glukozą i wykonywania badań na ciężarnych. Leczenie, rozpoznanie i dobór badań należą do zespołu mającego odpowiednie kompetencje.
+**Moduł 9: Specjalne grupy pacjentów w endokrynologii.** Materiał praktyczny do recenzji klinicznej i pilotażu Moodle, z uwzględnieniem wytycznych dostępnych 26.12.2026. Czas: 4 godziny dydaktyczne. Wszystkie przypadki i wartości są fikcyjne. Zajęcia na kartach symulacyjnych, bez pobierania krwi, obciążeń glukozą i wykonywania badań na ciężarnych. Leczenie, rozpoznanie i dobór badań należą do zespołu mającego odpowiednie kompetencje.
 
 ## 1. Efekty uczenia się
 
@@ -25,9 +25,9 @@ U osoby bez wcześniejszego rozpoznania choroby i u osoby już leczonej dokładn
 
 ## 3. Stacja I. Gospodarka węglowodanowa — analiza raportu OGTT
 
-W polskim kontekście korzystamy z zaleceń Polskiego Towarzystwa Diabetologicznego 2026 [1]. Dodatkowo ADA 2026 opisuje strategię jednostopniową i dwustopniową diagnostyki cukrzycy ciążowej [2]. Nie wolno łączyć kryteriów różnych schematów ani automatycznie stosować kryteriów standardowego OGTT z 24–28 tygodnia do wcześniejszego okresu ciąży. Wczesny nieprawidłowy wynik wymaga postępowania zgodnego z aktualnym lokalnym protokołem. 
+W polskim kontekście korzystamy z zaleceń Polskiego Towarzystwa Diabetologicznego 2026 [1]. Dodatkowo ADA 2027 opisuje strategię jednostopniową i dwustopniową diagnostyki cukrzycy ciążowej [2]. Nie wolno łączyć kryteriów różnych schematów ani automatycznie stosować kryteriów standardowego OGTT z 24–28 tygodnia do wcześniejszego okresu ciąży. Wczesny nieprawidłowy wynik wymaga postępowania zgodnego z aktualnym lokalnym protokołem. 
 
-Na potrzeby ćwiczenia przyjmujemy fikcyjny, prawidłowo opisany diagnostyczny test jednostopniowy 75 g, wykonany między 24. a 28. tygodniem, u osoby bez wcześniejszego rozpoznania cukrzycy. Kryterium ADA 2026 dla tego schematu: glukoza w osoczu żylnym na czczo co najmniej 92 mg/dl, po godzinie co najmniej 180 mg/dl lub po dwóch godzinach co najmniej 153 mg/dl [2, tab. 2.8]. Wystarczy spełnienie jednego kryterium. W Polsce obowiązuje także potrzeba odróżnienia cukrzycy w ciąży od GDM, szczególnie przy wartościach spełniających kryteria jawnej cukrzycy; nie przenosimy poniższego prostego ćwiczenia na skrajnie podwyższone wyniki. 
+Na potrzeby ćwiczenia przyjmujemy fikcyjny, prawidłowo opisany diagnostyczny test jednostopniowy 75 g, wykonany między 24. a 28. tygodniem, u osoby bez wcześniejszego rozpoznania cukrzycy. Kryterium ADA 2027 dla tego schematu: glukoza w osoczu żylnym na czczo co najmniej 92 mg/dl, po godzinie co najmniej 180 mg/dl lub po dwóch godzinach co najmniej 153 mg/dl [2, tabela diagnostyki GDM]. Wystarczy spełnienie jednego kryterium. W Polsce obowiązuje także potrzeba odróżnienia cukrzycy w ciąży od GDM, szczególnie przy wartościach spełniających kryteria jawnej cukrzycy; nie przenosimy poniższego prostego ćwiczenia na skrajnie podwyższone wyniki. 
 
 | Karta | Czczo (mg/dl) | 60 min | 120 min | Odczyt ćwiczebny |
 |---|---:|---:|---:|---|
@@ -42,7 +42,7 @@ W karcie B nie obliczaj średniej trzech pomiarów, ponieważ kryteria nie dotyc
 
 ## 4. Stacja II. Monitorowanie glikemii a diagnostyka
 
-Na karcie widnieją trzy informacje: wynik laboratoryjny OGTT 75 g, wpis w dzienniczku samokontroli po śniadaniu i wykres CGM. Zadanie polega na opisaniu źródła każdego odczytu oraz celu, w jakim jest wykorzystywany. Wynik OGTT odnosi się do ściśle określonego testu; glukometr i CGM są narzędziami monitorowania w odpowiednich sytuacjach, wymagającymi interpretacji zgodnie z zaleceniami zespołu opiekującego. ADA 2026 opisuje rolę CGM w ciąży z cukrzycą, szczególnie typu 1, oraz konieczność indywidualnego doboru postępowania [3].
+Na karcie widnieją trzy informacje: wynik laboratoryjny OGTT 75 g, wpis w dzienniczku samokontroli po śniadaniu i wykres CGM. Zadanie polega na opisaniu źródła każdego odczytu oraz celu, w jakim jest wykorzystywany. Wynik OGTT odnosi się do ściśle określonego testu; glukometr i CGM są narzędziami monitorowania w odpowiednich sytuacjach, wymagającymi interpretacji zgodnie z zaleceniami zespołu opiekującego. ADA 2027 opisuje rolę CGM w ciąży z cukrzycą, szczególnie typu 1, oraz konieczność indywidualnego doboru postępowania [3].
 
 Nie ustawiaj alarmów urządzenia ani nie zmieniaj podaży insuliny na podstawie pojedynczego odczytu. Przy rozbieżności danych i objawów postępuj według uzgodnionej procedury pacjentki i zaleceń specjalisty. W karcie odnotuj, czy jest to pomiar z osocza żylnego, krwi włośniczkowej, czy odczyt systemu mierzącego glukozę w płynie śródtkankowym; nie dopisuj nieznanej metody.
 
@@ -93,11 +93,34 @@ Zadanie: na fikcyjnej karcie wypisu znajdź termin wizyty, rodzaj zleconych bada
 
 Ocena 20 pkt: kontekst 4, prawidłowe rozróżnienie testów 4, właściwy odczyt progów 4, rozpoznanie alarmów 4, kompletne przekazanie 4. Minimum 16/20 i bez krytycznego opóźniania pomocy, błędnego przypisywania wyniku do niewłaściwego tygodnia/protokołu lub samodzielnego leczenia.
 
+## 9. Pracownia VII — kontekst czasowy: ciąża i okres po porodzie
+
+W aktualizacji [ADA 2027, rozdział 2](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) [2] utrzymano kryteria schematu jednostopniowego z §3, a jednocześnie podkreślono, że tych kryteriów nie należy przenosić do badań wykonywanych we wczesnej ciąży, ponieważ nie zostały wyprowadzone dla tego okresu. W [ADA 2027, rozdział 15, zalecenia 15.28–15.29](https://diabetesjournals.org/care/article-split/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards) [3] przewidziano kontrolę po GDM z użyciem testu 75 g w okresie 4–12 tygodni po porodzie, interpretowaną według kryteriów dla osób niebędących w ciąży; opisano także dalszą ocenę w okresach 1–3 lat. Dokument ADA odnosi się do własnych zaleceń i nie zastępuje polskiego protokołu, lokalnych ścieżek ani indywidualnych decyzji zespołu. Ćwiczenie nie polega na zlecaniu lub przeprowadzaniu testu. Na karcie nie podajemy wartości referencyjnych dla okresu po porodzie, ponieważ ważne jest ustalenie zakresu zastosowania właściwego dokumentu, a nie mechaniczna klasyfikacja.
+
+| Karta | Fikcyjna sytuacja | Modelowa decyzja |
+|---|---|---|
+| CZ1 | 10. tydzień, wpis „krzywa cukrowa”, brak wskazania protokołu. | Ustalić kontekst i schemat z zespołem; nie stosować tabeli z 24–28 tygodnia. |
+| CZ2 | 26. tydzień, opis jednostopniowego OGTT, trzy wartości i jednostki. | Sprawdzić warunki, rodzaj próbki i właściwy dokument, przekazać wynik do oceny. |
+| CZ3 | 27. tydzień, raport jedynie z 60. minuty, brak danych o rodzaju testu. | Nie utożsamiać go z kompletnym testem jednostopniowym. |
+| CZ4 | 8 tygodni po porodzie po GDM, dokument podaje ciążowe progi. | Zwrócić uwagę zespołu na inny kontekst diagnostyczny, bez samodzielnej kwalifikacji. |
+| CZ5 | Ocena poporodowa była prawidłowa, zapisano „kontrola niepotrzebna do końca życia”. | Zweryfikować długoterminowy plan zgodnie z odpowiednimi zaleceniami. |
+| CZ6 | Nowa ciężka duszność w okresie po porodzie. | Pilna właściwa pomoc; nie czekać na planową ocenę hormonalną. |
+
+### Interaktywny H5P — cztery konteksty czasowe
+
+[Pakiet H5P do pilotażu](h5p/09_02_cztery_konteksty_glikemii.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: wczesny okres ciąży, 24–28 tygodni, okres po porodzie, dalsza obserwacja. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Materiał nie jest automatycznym kalkulatorem rozpoznania ani instrukcją wykonywania badań.
+
+### 9.1. Sprawdzenie kompletności przekazania
+
+W modelowym rejestrze 12 fikcyjnych dokumentów wypisowych po GDM, w 10 wpisano plan kontroli, 8 spośród 10 posiada określoną odpowiedzialną rolę, a 6 spośród 8 potwierdzenie realizacji przewidzianego w planie działania. Oblicz 10/12 ≈ 83,3%, 8/10 = 80%, 6/8 = 75% i 6/12 = 50%. Odsetki dotyczą dokumentacji, nie ryzyka zdrowotnego ani skuteczności leczenia. Brak wpisu nie dowodzi, że nie wykonano badań. W modelu, w którym dwie osoby nie mogły skorzystać z proponowanego terminu, nie uznajemy ich za „niewspółpracujące”; właściwy zespół powinien rozważyć możliwości i uzgodnić plan. Wynik ćwiczenia to uporządkowana notatka z terminem wynikającym z dokumentu, statusem i odpowiedzialną rolą. Nie wprowadzamy prawdziwych danych i nie dokonujemy samodzielnych zmian w zaleceniach.
+
+W [ADA 2027, rozdział 15](https://diabetesjournals.org/care/article-split/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards) [3] zwrócono ponadto uwagę na ograniczenia HbA1c w pierwszym okresie poporodowym, w tym wpływ zmian obrotu krwinek czerwonych i utraty krwi. Na fikcyjnej karcie zapisano HbA1c bez informacji o warunkach i terminie, a w innym dokumencie wynik OGTT. Student nie zestawia tych wyników jako dwóch równoważnych pomiarów, lecz wskazuje różne metody, okresy i potrzebę właściwej oceny. Nie dokonujemy indywidualnego rozpoznania ani decyzji o zleceniu testu.
+
 ## Bibliografia
 
 1. Polskie Towarzystwo Diabetologiczne. Zalecenia kliniczne dotyczące postępowania u osób z cukrzycą – 2026, rozdz. 24 [Internet; dostęp 2026-12-23]. https://ptdiab.pl/zalecenia-ptd/zalecenia-kliniczne-dotyczace-postepowania-u-osob-z-cukrzyca-2026
-2. American Diabetes Association. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1):S27 i nast., tab. 2.8 [Internet]. https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926
-3. American Diabetes Association. Section 15: Management of Diabetes in Pregnancy. Standards 2026 [Internet]. https://diabetesjournals.org/docm-care/article/doi/10.2337/doc26-a015/164617/Section-15-Management-of-Diabetes-in-Pregnancy
+2. American Diabetes Association. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S27 i nast. [Internet; dostęp 26.12.2026]. https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
+3. American Diabetes Association. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl. 1):S362–S382 [Internet; dostęp 26.12.2026]. https://diabetesjournals.org/care/article-split/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards
 4. American Thyroid Association. 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum [Internet]. DOI: 10.1177/10507256261445624. https://journals.sagepub.com/doi/full/10.1177/10507256261445624
 5. Centers for Disease Control and Prevention. Urgent Maternal Warning Signs and Symptoms [Internet; dostęp 2026-12-23]. https://www.cdc.gov/hearher/maternal-warning-signs/index.html
 
