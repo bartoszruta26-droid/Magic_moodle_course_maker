@@ -73,6 +73,91 @@ W grupie zidentyfikuj jedną cechę przedstawienia przestrzeni wspólnotowej ora
 
 Warunkami zaliczenia są prawidłowe rozróżnienie pomocy sakramentalnej i klinicznej, wskazanie uprawnionego szafarza, poszanowanie decyzji chorego i rzetelne oznaczenie stanu przekazu. Każde kryterium oceniane jest odrębnie; pominięcie pilnej pomocy lub propozycja samodzielnego udzielenia sakramentu wymagają korekty niezależnie od wyniku punktowego. [Pytania GIFT](question-bank/61_01.gift) stanowią tekstowy bank do sprawdzenia wiedzy. H5P, recenzja treści i rzeczywisty import Moodle pozostają do wykonania.
 
+
+## 8. Pracownia czwarta: prawo do opieki duszpasterskiej i wolność wyboru
+
+W polskim systemie ochrony zdrowia prawo do opieki duszpasterskiej nie jest uzależnione od tego, czy pacjent należy do wyznania większościowego. Rzecznik Praw Pacjenta omawia to prawo w odniesieniu do szpitali i innych podmiotów udzielających stacjonarnych i całodobowych świadczeń zdrowotnych; szczególne znaczenie ma możliwość kontaktu z duchownym własnego wyznania w razie pogorszenia się zdrowia lub zagrożenia życia [8]. Prawo nie jest jednak obowiązkiem przyjęcia wizyty. Na zajęciach odróżniamy organizowanie możliwości od presji na wykorzystanie tej możliwości.
+
+### Stacja dokumentacji prośby
+
+Prowadzący przygotowuje trzy fikcyjne formularze z takim samym identyfikatorem sprawy, ale różnymi datami i stanami wykonania. Pierwszy potwierdza jedynie zgłoszenie potrzeby, drugi przekazanie prośby właściwemu pracownikowi, trzeci otrzymanie odpowiedzi, że duszpasterz może skontaktować się w ustalonym terminie. Nie ma informacji o odbyciu spotkania. Zadanie polega na napisaniu podsumowania dla kolejnej zmiany personelu w dwóch zdaniach.
+
+Odpowiedź wzorcowa: prośba została zgłoszona i przekazana właściwym kanałem, a odbiorca potwierdził możliwość późniejszego kontaktu. Nie uzyskano jeszcze informacji o wykonaniu wizyty. Nie należy wpisywać do formularza „sakrament udzielony”, ponieważ dokumenty nie potwierdzają tego zdarzenia. Warto także odróżnić datę sporządzenia notatki od daty czynności, której dotyczy.
+
+Następnie prowadzący dodaje fikcyjny komunikat o zmianie decyzji pacjenta. Kursant powinien zmienić status sprawy i przekazać aktualizację odpowiedzialnemu odbiorcy zgodnie z uzgodnioną procedurą. Nie usuwa mechanicznie wcześniejszego zapisu, jeżeli w ćwiczeniu służy on udokumentowaniu rzeczywistej kolejności zdarzeń. W rzeczywistej dokumentacji obowiązują konkretne zasady jej poprawiania i przechowywania; ćwiczenie nie upoważnia do przeglądania kartotek.
+
+### Stacja warunków spotkania
+
+Na schemacie fikcyjnego oddziału zaznacz dostęp do miejsca umożliwiającego rozmowę z zachowaniem prywatności, drogi komunikacyjne i miejsce, w którym personel ustala terminy czynności leczniczych. Zespół ma zaproponować rozwiązanie, które nie narusza bezpieczeństwa innych chorych i nie wyklucza prośby przez automatyczne zastosowanie nieistniejącego zakazu. Prowadzący podaje jako dodatkowy warunek, że w godzinie proponowanego spotkania zaplanowano niezbędną czynność medyczną. Oczekuje się kontaktu z odpowiedzialnym personelem w celu uzgodnienia możliwości, a nie samodzielnego odwołania świadczenia.
+
+W wersji indywidualnej uczestnik przygotowuje krótką notatkę z trzema pytaniami do pracownika placówki: czy miejsce jest dostępne i bezpieczne, czy chory nadal chce kontaktu, kto jest właściwym odbiorcą prośby. Nie ustala samodzielnie, jakie wymogi epidemiologiczne lub medyczne są aktualne.
+
+| Stan | Co wiadomo | Co pozostaje do potwierdzenia |
+|---|---|---|
+| Prośba | Osoba wyraziła potrzebę | Zasady kontaktu i aktualna wola |
+| Przekaz | Adresat otrzymał informację | Możliwość i termin kontaktu |
+| Uzgodnienie | Wybrano dopuszczalny sposób i termin | Czy spotkanie się odbyło |
+| Zakończenie | Potwierdzono uzgodnioną czynność | Nie wyciągać wniosków o treści rozmowy |
+| Zmiana decyzji | Osoba nie chce dalszego kontaktu | Aktualizacja przekazu, jeśli był już uzgodniony |
+
+### Sześć przypadków organizacyjnych
+
+1. **N7 – różne wyznania w jednej sali.** Jedna osoba prosi o kontakt z duchownym katolickim, druga z duchownym własnego wyznania. Uczestnik sporządza dwa odrębne zgłoszenia i nie traktuje drugiego jako mniej ważnego. Nie wypytuje o motywy wiary ani nie wymaga deklaracji przed pozostałymi pacjentami.
+2. **N8 – trudności w komunikowaniu się.** Osoba ma trudność ze słyszeniem i prosi o informację w formie pisemnej. Kursant przygotowuje jasny tekst, zawierający możliwość wyboru i odmowy, bez założenia, że osoba nie rozumie treści. Nie utożsamia trudności słuchowych z brakiem zdolności rozumienia lub decyzji.
+3. **N9 – wiadomość na grupie.** Uczestnik otrzymuje propozycję zamieszczenia informacji o chorobie oraz prośbie o sakrament w publicznym kanale wspólnoty. Odróżnia potrzebę kontaktu od publikacji danych. Proponuje prywatny, uzgodniony kanał, nie tworzy rzeczywistej grupy i nie wysyła wiadomości.
+4. **N10 – zmiana terminu.** Kontakt nie doszedł do skutku, ponieważ zmienił się plan czynności leczniczych. Kursant odnotowuje fakt, nie obarcza personelu winą bez ustalenia okoliczności i prosi o wyjaśnienie dopuszczalnej alternatywy. Dopiero potwierdzenie pozwala wpisać nowy termin.
+5. **N11 – brak możliwości odpowiedzi chorego.** Bliski informuje, że nie zna preferencji duchowych osoby. Nie należy samodzielnie rozstrzygać kwestii sakramentalnych ani zastępować nieznanej woli przypuszczeniem. Uczestnik przekazuje pytanie właściwemu zespołowi i duszpasterzowi z zaznaczeniem niepewności, bez zaniedbania pomocy medycznej.
+6. **N12 – niechciana wizyta po wcześniejszej zgodzie.** Osoba zmieniła zdanie. Pracownik w scenariuszu ma wyjaśnić zmianę statusu właściwemu odbiorcy. Zadanie zalicza się tylko wtedy, gdy decyzja jest respektowana bez wielokrotnego przekonywania lub sugerowania duchowej winy.
+
+## 9. Pracownia piąta: język nadziei bez składania obietnic
+
+Wypowiedź o nadziei chrześcijańskiej może być prawdziwa w sensie teologicznym i jednocześnie wymagać powściągliwości w odniesieniu do rokowania zdrowotnego. KKK 1520–1525 [3] przedstawia skutki sakramentu w porządku życia duchowego; KKK 1532 [9] zawiera ich zwięzłe zestawienie. Uczeń powinien wskazać, z czego pochodzi każde twierdzenie, i odróżnić je od własnej interpretacji. Nie można z opisu sakramentalnej łaski wyprowadzić przewidywania, że konkretna osoba wyzdrowieje do określonej daty.
+
+### Redakcja trudnych komunikatów
+
+| Zdanie wymagające korekty | Proponowana odpowiedź edukacyjna |
+|---|---|
+| „Jeśli nie czujesz poprawy, zrobiłeś coś źle” | Nie możemy utożsamiać wyniku leczenia lub samopoczucia z oceną wiary człowieka. |
+| „Nie musisz już mówić lekarzowi o objawach” | Potrzeby medyczne zgłaszaj odpowiedniemu personelowi; troska duchowa może jej towarzyszyć. |
+| „Każda osoba powinna przeżyć tę samą wewnętrzną przemianę” | Nie oceniamy ani nie wymuszamy określonych emocji, reakcji lub deklaracji. |
+| „Wymagana jest obecność całej rodziny podczas rozmowy” | Warunki rozmowy uzgadniamy z osobą zainteresowaną i właściwym pracownikiem. |
+| „Skoro ktoś odmówił, to nie zasługuje na naszą pomoc” | Pomoc i szacunek dla godności człowieka nie zależą od udziału w praktykach religijnych. |
+
+W ćwiczeniu każdy kursant otrzymuje jeden komunikat, formułuje alternatywę i dopisuje uzasadnienie z numerem konkretnego fragmentu Katechizmu albo właściwego źródła dotyczącego praw pacjenta. Dopiero wtedy porównuje odpowiedź z modelem. Za prawidłowe uznaje się także odmienne sformułowanie, jeżeli zachowuje zakres roli, nie narusza wolności i nie przypisuje skutków, których nie można dowieść. Prowadzący nie wymaga od uczestnika osobistego wyznania wiary jako elementu odpowiedzi.
+
+### Lektura porównawcza: język historyczny i aktualne nauczanie
+
+W [Sacrosanctum Concilium, nr 73](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html) [10] Sobór Watykański II wskazał, że namaszczenie nie jest przeznaczone jedynie dla osób znajdujących się u kresu życia. Porównaj to z KKK 1514 i z kartą źródłową dzieła Rogiera z §6. Przygotuj trzy kolumny: co dzieło przedstawia, co dokument soborowy rozstrzyga i czego sama reprodukcja obrazu nie pozwala ustalić. Rozdziel opis przykładu artystycznego od normy i od konkretnej decyzji duszpasterskiej. Nie odtwarzaj historycznych gestów ani formuł.
+
+## 10. Karta końcowa dla ucznia i ocena pracy
+
+Wypełnij kartę na przykładzie fikcyjnej osoby dorosłej, która chce uzyskać informację o znaczeniu sakramentu, ale nie podjęła jeszcze decyzji o kontakcie z kapłanem. Zapisz: wyrażoną potrzebę, jedno spokojne wyjaśnienie, źródło wyjaśnienia, możliwe dalsze kroki, granicę swojego działania i sposób zapewnienia prywatności. Użyj neutralnego identyfikatora, nie imienia, danych zdrowotnych ani kontaktu do prawdziwej osoby.
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Źródło teologiczne | Brak lub błędna atrybucja | Ogólny dokument | Precyzyjny numer i właściwa interpretacja |
+| Rozróżnienie pomocy | Utożsamia sakrament z terapią | Zastrzeżenie bez konsekwencji | Jasny podział kompetencji |
+| Wolność osoby | Wywiera presję | Wspomina o zgodzie | Uwzględnia odmowę i zmianę decyzji |
+| Stan sprawy | Nieprawdziwe potwierdzenie | Nieprecyzyjny zapis | Oddziela prośbę, przekaz i wynik |
+| Prywatność | Zbędne dane | Ogólna deklaracja | Minimalny zakres i właściwy kanał |
+| Bezpieczeństwo | Opóźnia pomoc medyczną | Nie określa priorytetu | Wyraźnie respektuje pilną opiekę |
+
+Proponowany wynik ćwiczenia to przynajmniej 10 z 12 punktów, przy braku ocen zerowych z bezpieczeństwa, wolności i prywatności. Nie jest to egzamin uprawniający do posługi kapłańskiej ani wykonywania zawodu medycznego. Uczestnik poprawia niezaliczone kryterium na innym fikcyjnym przykładzie, a prowadzący zaznacza wynik ponownej pracy zamiast oceniać duchową kondycję osoby.
+
+
+
+### Dziennik audytu zajęć
+
+Prowadzący przed rozpoczęciem sesji przygotowuje zestaw źródeł dostępnych także w wersji tekstowej. Kto nie ma dostępu do ilustracji, powinien otrzymać jej opis, a kto nie zna języka angielskiego, może korzystać z polskiego omówienia skontrolowanego z numeracją Katechizmu. Nie ocenia się zdolności uczestnika do odszukania informacji w warunkach niedostępnego dla niego narzędzia. W pracach porównawczych należy wskazać język wykorzystanego materiału.
+
+Po sesji nauczyciel zestawia trzy wskaźniki wyłącznie dotyczące wykonania zadania edukacyjnego: liczbę kart z rozróżnieniem prośby od potwierdzenia, liczbę kart z właściwym wskazaniem szafarza i liczbę kart z pełnym opisem granic wsparcia. Załóżmy, że z dwunastu prac dziewięć rozróżnia statusy, jedenaście wskazuje kapłana, a osiem poprawnie przedstawia kompetencje opiekuna. Odpowiednie odsetki wynoszą 75%, około 91,7% oraz około 66,7%. Nie wolno ich sumować ani interpretować jako procentu osób posiadających wszystkie trzy umiejętności, ponieważ nie znamy przecięcia zbiorów. Do takiego wniosku potrzebna jest wspólna karta oceny każdej pracy.
+
+Jeśli najwięcej trudności dotyczy granicy kompetencji, kolejna sesja rozpoczyna się od nowej karty, na której uczestnik sam zaznacza role i wybiera właściwy kontakt. Powtórzenie nie powinno sprowadzać się do ponownego odczytania prawidłowej odpowiedzi. Nauczyciel zapisuje, na czym polegała rzeczywista poprawa między wersjami, a nie tylko różnicę punktów. Przykładowa notatka brzmi: w drugiej wersji uczestnik wyraźnie wskazał, że świecki może pomóc zorganizować spotkanie, lecz nie udziela sakramentu. Taki zapis opisuje nauczoną umiejętność, nie uprawnienie do wykonywania posługi.
+
+W razie pojawienia się na zajęciach osobistej historii choroby lub żałoby prowadzący nie wykorzystuje jej bez zgody jako zadania dla pozostałych. Może zaproponować przerwę, rozmowę po zajęciach lub skierowanie do odpowiedniego wsparcia. Nie wymaga podawania szczegółów. Ocena uczestnika nie zależy od gotowości do ujawniania prywatnych przeżyć. Do dalszej nauki wystarczają przygotowane wcześniej neutralne karty.
+
+W dodatkowej karcie kontrolnej prowadzący podaje, że jedna praca uzyskała pełny wynik mimo braku wskazania konkretnego dokumentu. Uczestnicy sprawdzają zgodność przyznanych punktów z tabelą, odnotowują rozbieżność i proponują korektę. Nie zmieniają kryteriów w trakcie oceniania po to, aby uzyskać oczekiwaną średnią. Własną ocenę uzasadniają obserwowalnym elementem oddanej pracy.
+
 ## Źródła
 
 1. KKK 1420–1421. [The Sacraments of Healing](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two.html), EN.
@@ -82,3 +167,7 @@ Warunkami zaliczenia są prawidłowe rozróżnienie pomocy sakramentalnej i klin
 5. [Codex Iuris Canonici, kan. 998–1007](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), EN, prawo Kościoła łacińskiego.
 6. Kongregacja Nauki Wiary. [Note on the Minister of the Sacrament of the Anointing of the Sick](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20050211_unzione-infermi_en.html), 2005, EN.
 7. KMSKA, The Seven Sacraments; Wikimedia Commons, reprodukcja w domenie publicznej, odsyłacze w §6. Nie zapisano kopii grafiki. Źródła zweryfikowano 26.12.2026.
+
+8. Rzecznik Praw Pacjenta. [Prawo pacjenta do opieki duszpasterskiej](https://www.gov.pl/web/rpp/prawo-pacjenta-do-opieki-duszpasterskiej), PL, dostęp 26.12.2026.
+9. KKK 1526–1532. [In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), EN, dostęp 26.12.2026.
+10. Sobór Watykański II. Sacrosanctum Concilium, nr 73, 1963, odsyłacz w §9; EN, dostęp 26.12.2026.
