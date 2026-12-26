@@ -88,6 +88,35 @@ W [wersji Konwencji objaśnionej dzieciom przez UNICEF](https://www.unicef.org/c
 
 W drugiej rundzie recenzent wskazuje jeden element karty, który mógł niezamierzenie utrudnić kontakt, np. zbyt skomplikowany język lub brak alternatywy tekstowej. Proponuje poprawkę, która nie wymaga ujawnienia sytuacji osobistej uczestników. W trzeciej rundzie zapisuje osobno informację potwierdzoną, nieustaloną i przekazaną właściwej osobie. Nie tworzymy rejestru rzeczywistych zdarzeń ani nie podejmujemy indywidualnych rozstrzygnięć prawnych. Podsumowanie odróżnia miłość, zaufanie i przebaczenie od narzucania kontaktu oraz zaniedbywania ochrony.
 
+## 9. Pracownia E — wysłuchanie i skierowanie do wsparcia
+
+[WHO: First-line support (LIVES)](https://carecouragechange.euro.who.int/lives) [8] opisuje model pierwszego wsparcia kobiet doznających przemocy, opracowany przede wszystkim dla opieki zdrowotnej. W polskojęzycznych materiałach WHO dotyczących postępowania klinicznego [9] także podkreślono potrzebę słuchania, rozpoznania potrzeb, uznania doświadczenia, ochrony i dostępu do dalszej pomocy. W katechezie nie przenosimy klinicznych kompetencji na prowadzącego zajęcia. Wykorzystujemy jedynie ogólną zasadę komunikacji z poszanowaniem godności i prywatności. Nie odgrywamy przemocy i nie prosimy uczestników o ujawnienie rzeczywistych wydarzeń.
+
+Prowadzący przygotowuje zestaw neutralnych kart do analizy na papierze. Pierwsza zawiera propozycję odpowiedzi, która zaczyna się od żądania szczegółów. Druga przyznaje rozmówcy prawo do otrzymania pomocy bez wcześniejszego udowadniania krzywdy grupie. Trzecia przenosi uwagę z osoby potrzebującej wsparcia na samą reputację instytucji. Zadanie nie polega na osobistym odgrywaniu rozmowy. Student wybiera zapis respektujący osobę i wyjaśnia, jakie elementy należy poprawić. Nie organizujemy wspólnego spotkania osób pozostających w relacji przemocy. W rzeczywistej sytuacji obowiązki ochronne i pilna pomoc są nadrzędne.
+
+| Element odpowiedzi | Pytanie do autokontroli |
+|---|---|
+| Uznanie problemu | Czy tekst nie obwinia i nie minimalizuje zgłoszenia? |
+| Potrzeby | Czy pytanie dotyczy potrzebnej pomocy, bez przymusu opowiadania? |
+| Poufność | Czy granice poufności są uczciwe i czy dane mają właściwy zakres? |
+| Bezpieczeństwo | Czy odpowiedź nie nakłania do kontaktu z osobą stwarzającą zagrożenie? |
+| Odpowiedzialność | Czy zapis wskazuje właściwą rolę i nie zastępuje działań ochronnych? |
+
+## 10. Pracownia F — informacja dla młodego odbiorcy i kontrola dokumentu
+
+[Rzecznik Praw Dziecka, informacja z 9 grudnia 2026](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/) [10] potwierdza całodobowy telefon dla dzieci i młodzieży 800 12 12 12 i czat na 800121212.pl. To dodatkowe miejsce wsparcia, a nie odpowiednik numeru alarmowego 112. Kontakt powinien odbywać się w sposób bezpieczny dla dziecka, bez nakłaniania do ukrywania ważnych problemów przed właściwymi osobami odpowiedzialnymi za ochronę. W realnym przypadku bezpośredniego zagrożenia życia lub zdrowia nie czekamy na rozmowę konsultacyjną.
+
+| Karta | Modelowy problem | Korekta |
+|---|---|---|
+| OP13 | Notatka stawia reputację instytucji ponad bezpieczeństwem osoby | Ochrona i właściwe procedury mają pierwszeństwo. |
+| OP14 | Informacja o pomocy ma nieznaną datę aktualizacji | Sprawdzić usługę u źródła i zapisać datę weryfikacji. |
+| OP15 | W instrukcji numer konsultacyjny zastępuje numer alarmowy | Rozróżnić funkcje, nie opóźniać pilnej pomocy. |
+| OP16 | Uczestnika zachęca się, by uzasadnił przed grupą prawo do wsparcia | Nie wymuszać opowieści ani osobistej deklaracji. |
+| OP17 | Na karcie zapisano, że dziecko musi samo rozstrzygnąć, kto ponosi odpowiedzialność | Działania ochronne należą do właściwych dorosłych i instytucji. |
+| OP18 | Odpowiedź wymaga od osoby rezygnacji z prywatności jako warunku pomocy | Udzielać wsparcia bez zbędnych danych; uwzględnić obowiązki ochronne. |
+
+Przygotuj autorską kartę wyłącznie z informacją ogólną: czym jest bezpłatne wsparcie dla młodych osób, gdzie znaleźć oficjalne informacje, jakie są granice poufności w działalności edukacyjnej i kiedy bezpieczeństwo wymaga pilnego działania. Nie podawaj nazwisk osób uczestniczących w kursie. Recenzent sprawdza aktualność kontaktów u wydawcy, prostotę języka i to, czy odpowiedzialność za krzywdę nie została przerzucona na dziecko. Nie wysyłamy fikcyjnych zgłoszeń. W zadaniu nie wymagamy od nikogo opisania osobistych doświadczeń.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 241–242, PL.
@@ -98,5 +127,9 @@ W drugiej rundzie recenzent wskazuje jeden element karty, który mógł niezamie
 5. Ministerstwo Sprawiedliwości. [Kto ma obowiązek wprowadzenia standardów ochrony małoletnich?](https://www.gov.pl/web/sprawiedliwosc/kto-ma-obowiazek-wprowadzenia-standardow-ochrony-maloletnich), PL.
 6. UNICEF. [Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text), art. 12 i 19, EN.
 7. UNICEF. [Children’s version of the Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text-childrens-version), EN; odsyłacz.
+
+8. WHO Europe. [First-line support — LIVES](https://carecouragechange.euro.who.int/lives), EN.
+9. WHO. [Postępowanie kliniczne — materiały PL, s. 19](https://iris.who.int/bitstream/handle/10665/367834/WHO-EURO-2023-235-39970-69361-pol.pdf?sequence=5#page=19), PL.
+10. RPD. [Telefon Zaufania RPD — rozmowy z uczniami](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 9.12.2026, PL.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
