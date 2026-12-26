@@ -55,10 +55,67 @@ Kursant przygotowuje neutralną informację dla rodziny fikcyjnej osoby chorej: 
 
 [Interaktywny materiał do pilotażu](h5p/61_03_mapa_pociechy.h5p) (639748 B) obejmuje cztery hotspoty, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: słuchaj, uszanuj wybór, zapewnij właściwą pomoc, nie odbieraj nadziei. Pakiet content-only wymaga bibliotek z manifestu; strukturę sprawdzono, import i działanie w Moodle pozostają otwarte.
 
+
+## 6. Pracownia D — dobry Samarytanin: od zauważenia do pomocy
+
+W liście apostolskim [Salvifici doloris, nr 28–29](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html) [4] Jan Paweł II podejmuje interpretację przypowieści o dobrym Samarytaninie. Akcent pada na odpowiedź człowieka na cierpienie bliźniego, która nie ogranicza się do współczucia; obejmuje gotowość do konkretnego, odpowiedzialnego działania. Tekst nie uprawnia katechety do przypisywania przyczyn cierpienia konkretnego człowieka jego grzechom, ani do stwierdzenia, że brak odczuwanej pociechy jest brakiem łaski. W zajęciach odczytujemy nauczanie o miłości bliźniego i odnosimy je do umiejętności słuchania, organizacji pomocy oraz respektowania granic odpowiedzialności.
+
+Czytając tekst, wypełnij trzy rubryki: jaki problem człowieka zostaje dostrzeżony, jaki rodzaj odpowiedzi jest stosowny i w jakiej sytuacji konieczne jest włączenie innych osób. Przytoczone kategorie są narzędziem dydaktycznym, nie dosłownym podziałem dokumentu. Nie przedstawiamy uczestnikowi cierpienia jako obowiązkowej drogi duchowego postępu. Prowadzący ocenia wierność tekstowi oraz rozpoznanie potrzeb, a nie stopień religijnego zaangażowania.
+
+| Fikcyjna sytuacja | Działanie odpowiadające potrzebie | Czego unikać |
+| --- | --- | --- |
+| Chory przez dłuższy czas nie ma odwiedzin, ale chce krótkiego kontaktu | Zaproponować uzgodnioną rozmowę lub kontakt z wybraną osobą | Wchodzić bez pytania lub narzucać częstotliwość wizyt |
+| Opiekun zgłasza zmęczenie obowiązkami | Zapytać, jaka pomoc organizacyjna jest możliwa i potrzebna | Przedstawiać wypoczynek jako brak miłości |
+| Osoba prosi o spokojną obecność bez słów | Uzgodnić czas oraz miejsce, respektować zmianę decyzji | Wypełniać ciszę niezamówionymi pouczeniami |
+| Rozmówca chce wyjaśnienia pojęcia cierpienia w nauczaniu katolickim | Wskazać odpowiedni tekst i rozróżnić jego charakter od interpretacji osobistej | Twierdzić, że zna się nadprzyrodzoną przyczynę konkretnej choroby |
+| Osoba zgłasza potrzebę praktyczną, a nie religijną | Pomóc znaleźć uzgodnione wsparcie w granicach własnej roli | Uzależniać pomoc od uczestnictwa w katechezie |
+| Rozmówca odmawia dalszego kontaktu | Zakończyć spotkanie z szacunkiem, o ile nie ma potrzeby pilnej interwencji | Wywoływać poczucie winy lub ponawiać nacisk |
+
+### 6.1. Uważne słuchanie bez przypisywania znaczenia
+
+W parach jedna osoba czyta fikcyjną kartę, druga w dwóch zdaniach odtwarza potrzebę, którą usłyszała. Następnie formułuje pytanie sprawdzające, czy dobrze zrozumiała wypowiedź. Używa zwrotów mówiących o wypowiedzianym doświadczeniu, a nie o domniemanej intencji. Nie wyjaśnia rozmówcy, co powinien czuć. W razie pomyłki pozwala poprawić swoje streszczenie. Cisza, odmienna opinia i niechęć do dalszej rozmowy nie oznaczają błędu uczestnika.
+
+Obserwator zapisuje cztery elementy: czy rozmowa rozpoczęła się od pytania o zgodę, czy odtworzono treść bez dopowiedzeń, czy zaproponowano stosowną pomoc i czy można było z niej zrezygnować. Po dwóch minutach zespół omawia jedną dobrze wykonaną czynność oraz jedną konkretną poprawkę. Nie wymagamy używania osobistej historii rodzinnej, ujawniania informacji medycznych ani odgrywania osoby duchownej.
+
+## 7. Pracownia E — współpraca z zespołem opieki
+
+Dokument [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_pl.html) [5] dotyczy opieki nad osobami w krytycznych i końcowych fazach życia. Zwraca uwagę między innymi na obecność ludzi bliskich i profesjonalną pomoc. Rozpoznanie wartości towarzyszenia nie daje katechecie kompetencji do rozstrzygania wskazań medycznych. [WHO – Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care) [6] przedstawia opiekę paliatywną jako interdyscyplinarne wsparcie odpowiadające na różne rodzaje cierpienia. W kursie porównujemy funkcję źródła teologicznego i medycznego: pierwsze wyjaśnia perspektywę Kościoła, drugie opisuje organizację opieki zdrowotnej. Nie mieszamy ich w jeden katalog rzekomych uprawnień katechety.
+
+| Zgłoszenie fikcyjne | Osoba lub zespół właściwy do ustalenia dalszej pomocy |
+| --- | --- |
+| Niekontrolowane objawy fizyczne | Zespół medyczny, pilność ocenia właściwy personel |
+| Potrzeba rozmowy o nauczaniu religijnym | Właściwy duchowny lub inna kompetentna osoba wybrana przez rozmówcę |
+| Potrzeba odpoczynku opiekuna | Uzgodnione wsparcie społeczne, bliscy, właściwe służby i placówka |
+| Trudność psychiczna lub silne przygnębienie | Kompetentny specjalista zdrowia psychicznego; pomoc duchowa tylko zgodnie z życzeniem |
+| Prośba dotycząca sakramentu | Właściwy kapłan; katecheta nie udziela sakramentu |
+| Prośba o obecność przy łóżku | Osoba wybrana przez chorego, zgodnie z zasadami placówki |
+
+Nie nazywamy opieki duchowej terapią medyczną. Jeżeli występuje realne bezpośrednie zagrożenie zdrowia lub życia, należy bez zwłoki zapewnić odpowiednią pilną pomoc. Ćwiczenie dokumentacyjne nie powinno być jej przeszkodą. Uczestnik nie prowadzi samodzielnego badania psychicznego czy somatycznego i nie interpretuje objawów jako duchowych oznak.
+
+### 7.1. Neutralna karta przekazania
+
+Na fikcyjnym formularzu zapisz czas zgłoszenia i rodzaj potrzebnej pomocy, bez danych identyfikujących. Zaznacz, co osoba powiedziała, co zostało uzgodnione, czego nie udało się potwierdzić i do jakiej właściwej roli skierowano prośbę. Przykład: „Osoba prosiła o możliwość krótkiej rozmowy z duszpasterzem. Uzgodniono przekazanie prośby za jej zgodą. Nie zgłaszano tej prośby innym osobom na zajęciach”. Nie wpisujemy oceny stanu wiary, rozpoznania ani obietnic wyniku. Nie używamy realnych danych. W rzeczywistej placówce zasady ewidencji, poufności i bezpieczeństwa określa właściwa organizacja i obowiązujące przepisy.
+
+Prowadzący przekazuje drugą kartę, w której osoba zmienia decyzję. Uczeń odróżnia wcześniejsze uzgodnienie od bieżącej woli; aktualizuje notatkę, nie przekreślając sensu pierwszej rozmowy. Wątpliwość dotyczącą zdolności do wyrażenia decyzji pozostawia uprawnionemu zespołowi. Nie zakłada samodzielnie zgody, nie interpretuje milczenia jako przyzwolenia.
+
+## 8. Wolny wybór a szacunek dla nadziei
+
+Deklaracja [Dignitatis humanae, nr 2](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) [7] przypomina znaczenie wolności religijnej i ochrony przed przymusem. W pracy wspierającej konsekwencją jest sposób formułowania zaproszeń: jasno mówimy, co proponujemy, dajemy możliwość odmowy i nie ograniczamy zwykłej pomocy z powodu różnicy przekonań. Rozmowa z cierpiącym nie jest sprawdzianem wyznania. Jeżeli potrzebuje informacji o swojej tradycji religijnej, pomagamy znaleźć odpowiednie wsparcie w sposób zgodny z jego wyborem.
+
+W miniwarsztacie zamień trzy zdania nakłaniające na trzy propozycje respektujące wolność. Zamiast „musisz porozmawiać z duchownym” sformułuj pytanie, czy osoba chciałaby takiej rozmowy. Zamiast „nie przejmuj się, wszystko będzie dobrze” zaproponuj wysłuchanie i pomoc w ustaleniu najbliższego kroku bez gwarancji. Zamiast „jeśli nie czujesz pokoju, za mało się starasz” przyjmij, że różne przeżycia mogą współistnieć. Nie oceniamy czyjejś relacji z Bogiem przez prostą skalę samopoczucia.
+
+Ocenę warsztatową przeprowadza się w czterech kategoriach: adekwatne użycie dokumentów, wierność zgłoszonej potrzebie, poszanowanie wyboru oraz prawidłowe rozpoznanie granic roli. Każda kategoria otrzymuje 0–2 punkty. Proponowany próg 6/8 bez błędu krytycznego. Po niepowodzeniu student otrzymuje nową fikcyjną kartę i powtarza zadanie. Wynik nie świadczy o zdolności do prowadzenia opieki medycznej ani o osobistej wierze.
+
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. [Skutki sakramentu namaszczenia chorych, 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html). EN.
 2. KKK. [Podsumowanie, 1532](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html). EN.
 3. Kodeks prawa kanonicznego. [Kan. 998–1007](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), Kościół łaciński, EN.
+
+4. Jan Paweł II. [Salvifici doloris, nr 28–29](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html), 1984, EN.
+5. Kongregacja Nauki Wiary. [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_pl.html), 2020, PL.
+6. WHO. [Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care), EN; dostęp także w innych wersjach językowych z menu strony.
+7. Sobór Watykański II. [Dignitatis humanae, nr 2](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), 1965, EN.
 
 Dostęp 26.12.2026. Publiczne źródła, nie potwierdzono licencji na reprodukcję; treść ćwiczeń jest autorska.
