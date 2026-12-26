@@ -114,6 +114,25 @@ Oceny pośrednie 1 lub 3 można zastosować na podstawie konkretnych cech pracy.
 - Nie wymagamy ujawnienia światopoglądu ani cudzych danych osobowych.
 - Nie mylę tej pracy z końcowym esejem syntetycznym o długości 2000 słów.
 
+
+## 8. Autokontrola rozumowania przed oddaniem
+
+Rozwiąż poniższe zadanie na materiale neutralnym, zanim przejdziesz do własnego tematu. W logice poprawność przejścia od przesłanek do wniosku nie jest samodzielnym dowodem prawdziwości przesłanek. Dla przykładu: „Jeżeli wszystkie elementy zbioru A należą do zbioru B, a obiekt x należy do A, to x należy do B”. Poprawność przejścia zależy od struktury, natomiast twierdzenie o tym, że x rzeczywiście należy do A, trzeba uzasadnić oddzielnie. Nie należy przenosić tej abstrakcyjnej formy bezpośrednio na całe rozumowanie Tomasza; służy wyłącznie odróżnieniu dwóch czynności analitycznych.
+
+W [Summa theologiae I, q. 1, a. 8](https://www.newadvent.org/summa/1001.htm) [2] Tomasz rozpatruje m.in. argumentowanie na podstawie zasad przyjętych w danej dyscyplinie oraz sposób odnoszenia się do zarzutów osoby nieprzyjmującej wszystkich przesłanek wiary. Porównaj to z [Fides et ratio, nr 34, 43–44](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [3]. Pytaj, czy wybrany fragment dotyczy logicznej poprawności, zakresu poznania, czy też teologicznego uzasadnienia jedności prawdy. Nie zastępuj każdego z tych zagadnień jednym twierdzeniem.
+
+| Karta | Błąd w roboczej pracy | Poprawka, którą należy uzasadnić |
+|---|---|---|
+| A1 | Autor cytowany w przypisie jest inny niż autor przypisanej tezy. | Oddziel źródła i wskaż, któremu autorowi przysługuje dane twierdzenie. |
+| A2 | Przyjęto teologiczne P, a następnie przedstawiono Q jako niezależne od P. | Ujawnij zależność wniosku od przesłanki. |
+| A3 | Rozmówca odrzuca P, więc jego argument uznano z góry za błędny. | Oceń zarzut względem przesłanki i przejścia bez oceniania osoby. |
+| A4 | Wniosek mówi o całej nauce, choć źródło opisuje wybrany typ poznania. | Ogranicz jego zakres do tego, co uzasadnia tekst. |
+
+[Interaktywna autokontrola H5P](h5p/recenzja_argumentu.h5p) (639932 B) zawiera klikalną infografikę, cztery wybierane etapy recenzji, krótki autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: wskaż tezę, ustal status przesłanki, rozważ zarzut i określ granicę uzasadnienia. Pakiet content-only wymaga bibliotek z manifestu; strukturę archiwum sprawdzono, działania, dostępności interakcji ani importu Moodle nie potwierdzono.
+
+Ćwiczenie jest przygotowaniem, nie dodatkowym składnikiem oceny ani gotową pracą zaliczeniową. Wybierz następnie własny fragment, przygotuj kartę rekonstrukcji i popraw jeden błąd na podstawie rubryki z §6. Źródła [1]–[3] ponownie odczytano 26.12.2026.
+
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
