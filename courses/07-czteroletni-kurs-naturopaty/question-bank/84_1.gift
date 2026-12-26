@@ -1,0 +1,36 @@
+// 84.1. Geriatria i gerontologia; import Moodle nieprzetestowany.
+::NAT_84_1_01::Osoba starsza odpowiada wolniej niż wcześniej. Co zrobić? {
+=Odróżnić nową zmianę od dotychczasowego stanu i przekazać do właściwej oceny.#Wniosek odpowiada zasadom bezpieczeństwa i zakresowi danych.
+~Uznać zmianę za zwykły wiek.#Wniosek nie wynika z opisu.
+~Samodzielnie ustalić rozpoznanie.#Wniosek nie wynika z opisu lub jest niebezpieczny.
+}
+
+::NAT_84_1_02::W fikcyjnej karcie 2 z 8 modyfikacji wykonano. Co znaczy 25%? {
+=Udział wykonanych modyfikacji, nie redukcję ryzyka upadku.#Wniosek odpowiada zasadom bezpieczeństwa i zakresowi danych.
+~Ryzyko upadku zmalało o 25%.#Wniosek nie wynika z opisu.
+~Osoba uzyskała 25% sprawności.#Wniosek nie wynika z opisu lub jest niebezpieczny.
+}
+
+::NAT_84_1_03::Dwie osoby opisują ten sam lek inną nazwą. Co zrobić? {
+=Zachować zapis i zweryfikować rozbieżność z lekarzem lub farmaceutą.#Wniosek odpowiada zasadom bezpieczeństwa i zakresowi danych.
+~Samodzielnie odstawić oba preparaty.#Wniosek nie wynika z opisu.
+~Przyjąć, że to ten sam lek bez weryfikacji.#Wniosek nie wynika z opisu lub jest niebezpieczny.
+}
+
+::NAT_84_1_04::Uczestnik nie może odczytać małej czcionki. Co jest właściwe? {
+=Zapewnić dostępną formę informacji.#Wniosek odpowiada zasadom bezpieczeństwa i zakresowi danych.
+~Ocenić zdolność do decydowania jako utraconą.#Wniosek nie wynika z opisu.
+~Wymagać, aby rodzina odpowiadała zawsze za niego.#Wniosek nie wynika z opisu lub jest niebezpieczny.
+}
+
+::NAT_84_1_05::Osoba zgłasza nagłą ciężką duszność. Co pierwsze? {
+=Uruchomić właściwą pilną pomoc.#Wniosek odpowiada zasadom bezpieczeństwa i zakresowi danych.
+~Dokończyć kartę planu.#Wniosek nie wynika z opisu.
+~Sprawdzić reakcję na ćwiczenie oddechowe.#Wniosek nie wynika z opisu lub jest niebezpieczny.
+}
+
+::NAT_84_1_06::Wysłano informację do zespołu, brak potwierdzenia. Jak zapisać? {
+=Wysłano; odbiór i przejęcie odpowiedzialności niepotwierdzone.#Wniosek odpowiada zasadom bezpieczeństwa i zakresowi danych.
+~Zespół przejął opiekę.#Wniosek nie wynika z opisu.
+~Konsultacja zakończona.#Wniosek nie wynika z opisu lub jest niebezpieczny.
+}

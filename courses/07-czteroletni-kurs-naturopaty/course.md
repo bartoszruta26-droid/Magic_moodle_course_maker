@@ -214,7 +214,7 @@
 - **Moduł 83:** Medycyna człowieka dorosłego i medycyna pracy
   - [83.1. Medycyna człowieka dorosłego i medycyna pracy – profilaktyka i funkcjonowanie](83_1_medycyna_czlowieka_doroslego_i_medycyna_pracy.md) – opracowanie praktyczne do recenzji.
 - **Moduł 84:** Geriatria i gerontologia
-  - [84.1. Geriatria i gerontologia – funkcjonowanie, bezpieczeństwo i koordynacja wsparcia](84_1_geriatria_i_gerontologia.md) – opracowanie praktyczne do recenzji.
+  - [84.1. Geriatria i gerontologia – funkcjonowanie, bezpieczeństwo i koordynacja wsparcia](84_1_geriatria_i_gerontologia.md) – opracowanie praktyczne do recenzji. · [Bank GIFT](question-bank/84_1.gift).
 - **Moduł 85:** Medycyna rehabilitacyjna i opieka nad osobami z niepełnosprawnością
   - [85.1. Medycyna rehabilitacyjna i opieka nad osobami z niepełnosprawnością – cele funkcjonalne, dostępność i współpraca](85_1_medycyna_rehabilitacyjna_i_opieka_nad_osobami_z_niepelnosprawnoscia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 86:** Medycyna paliatywna, hospicyjna i opieka długoterminowa
