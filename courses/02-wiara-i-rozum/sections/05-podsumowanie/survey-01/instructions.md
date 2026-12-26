@@ -39,10 +39,54 @@ Zapisz trzy działania: jeden element wart zachowania, jeden możliwy do poprawi
 
 Nie obiecuj pełnej anonimowości bez weryfikacji: w niektórych konfiguracjach nawet tryb nazywany anonimowym nie wyklucza dostępu administracyjnego do identyfikatorów [3]. Zanim uruchomisz ankietę, poinformuj o celu, dostępie i zakresie danych. Nie łącz odpowiedzi z oceną egzaminu w sposób nieprzewidziany przez program.
 
+
+## 5. Karta odbioru ankiety przed udostępnieniem
+
+Poniższe czynności są projektem testu w środowisku testowym z fikcyjnymi kontami, nie zapisem faktycznie przeprowadzonej kontroli. Prowadzący odróżnia ustawienia widoczne na formularzu od uprawnień użytkowników i rzeczywistej zawartości eksportowanych raportów. W [MoodleDocs: Viewing Feedback responses](https://docs.moodle.org/403/en/Viewing_Feedback_responses) (EN, dokumentacja 4.3) opisano odrębne widoki zestawień i pojedynczych odpowiedzi oraz sposób oznaczania braków w polach opcjonalnych. Nie wolno z samego widoku podsumowania wywnioskować, że nikt nie ma dostępu do danych jednostkowych.
+
+| Próba fikcyjna | Co sprawdzić w przyszłym teście | Oczekiwane kryterium |
+|---|---|---|
+| Uczestnik odmawia podania odpowiedzi na pytanie dodatkowe | Czy pole faktycznie jest opcjonalne | Brak odpowiedzi nie powoduje nieprzewidzianej kary. |
+| Osoba loguje się z innego urządzenia | Czy formularz jest czytelny i możliwy do obsługi | Nie wymagamy konkretnego urządzenia bez uzasadnienia. |
+| Prowadzący pobiera raport | Jakie role widzą poszczególne dane | Zakres zgodny z informacją przekazaną uczestnikowi. |
+| Osoba korzysta z klawiatury | Czy może przejść między polami i zakończyć | Każdy element ma zrozumiałą etykietę i widoczny stan. |
+| Uczestnik nie kończy formularza | Jak platforma odnotowuje ukończenie | Nie zamieniać rozpoczęcia w potwierdzoną odpowiedź. |
+
+Zasady dostępności opisane w [W3C WAI – Form Instructions](https://www.w3.org/WAI/tutorials/forms/instructions/) i [Labeling Controls](https://www.w3.org/WAI/tutorials/forms/labels/) (EN) wskazują znaczenie czytelnych instrukcji oraz właściwych etykiet pól. Użytkownik powinien rozumieć pytanie, sposób udzielenia odpowiedzi i konsekwencję jej pominięcia. Podczas przyszłego testu zweryfikuj także, czy komunikat potwierdzenia wysłania jest odróżnialny od informacji o błędzie. Nie deklaruj zgodności z WCAG bez przeprowadzenia odpowiedniego audytu.
+
+~~~mermaid
+flowchart TD
+ A[Określ cel i zakres danych] --> B[Wybierz Survey lub odrębne Feedback]
+ B --> C[Zweryfikuj wersję i uprawnienia]
+ C --> D[Przetestuj formularz na fikcyjnych danych]
+ D --> E{Potwierdzono warunki?}
+ E -->|Nie| F[Zapisz problem i popraw projekt]
+ E -->|Tak| G[Projekt gotowy do odrębnej decyzji o publikacji]
+ F --> C
+~~~
+
+**Opis alternatywny:** wybór narzędzia następuje po ustaleniu celu zbierania danych; przed udostępnieniem sprawdza się wersję, uprawnienia i działanie na fikcyjnych danych. W razie błędu poprawia się projekt. Schemat nie stanowi wykonanej konfiguracji.
+
+## 6. Praktyczne odczytanie wskaźników i plan zmiany
+
+Przykładowa grupa liczy 20 osób. Na ankietę odpowiedziało 12 osób. Na opcjonalne pytanie o czytelność źródeł odpowiedziało 9, w tym 7 pozytywnie. Frekwencja ankiety wynosi 12/20 = 60%. Udział odpowiedzi na pytanie wśród odpowiadających na ankietę wynosi 9/12 = 75%. Udział pozytywnych odpowiedzi wśród odpowiadających na to pytanie wynosi 7/9, czyli około 77,8%. Nie należy deklarować, że 77,8% wszystkich uczestników ocenia źródła pozytywnie. Nie znamy opinii pozostałych osób. Wskaźniki służą ocenie procesu edukacyjnego i nie są wynikiem pomiaru religijności.
+
+| Fikcyjna informacja zwrotna | Możliwa korekta | Kryterium weryfikacji |
+|---|---|---|
+| Trudno odróżnić tezę autora od parafrazy | Ujednolicić oznaczenia cytatów i interpretacji | Na karcie testowej uczestnik rozpoznaje oba typy tekstu. |
+| Odsyłacz do źródła nie działa | Sprawdzić adres i zastąpić poprawnym źródłem | Odczytać działający dokument właściwego wydawcy. |
+| Porównanie różnych metod jest niejasne | Dodać przykład obserwacja–model–interpretacja | Pytanie próbne pozwala odróżnić poziomy. |
+| Formę przerywa limit czasu | Sprawdzić ustawienia i dostępny wariant | Osoba może skorzystać z instrukcji bez nieprzewidzianego przymusu czasowego. |
+
+Nie przepisujemy osobistego komentarza do publicznego raportu, jeśli zawiera informacje pozwalające rozpoznać autora. Przygotuj zamiast tego neutralny opis problemu. Każda korekta powinna mieć datę, wersję zmienianego materiału, odpowiedzialność i kryterium odczytu. Warto rozdzielić propozycję od faktycznego zapisu zmiany, a jej zapis od późniejszej oceny efektu. W przypadku braku odpowiedzi po zmianie wciąż nie można ogłosić poprawy doświadczenia uczestników.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
 2. MoodleDocs. [Survey settings](https://docs.moodle.org/400/en/Adding/editing_a_survey).
-3. MoodleDocs. [Feedback module FAQ](https://docs.moodle.org/403/en/Feedback_module_FAQ).
+3. MoodleDocs. [Feedback module FAQ](https://docs.moodle.org/400/en/Feedback_FAQ).
 
-Źródła sprawdzone 24.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
+4. MoodleDocs. [Viewing Feedback responses](https://docs.moodle.org/403/en/Viewing_Feedback_responses), EN.
+5. W3C WAI. [Form Instructions](https://www.w3.org/WAI/tutorials/forms/instructions/) oraz [Labeling Controls](https://www.w3.org/WAI/tutorials/forms/labels/), EN.
+
+Źródła sprawdzone 24–26.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
