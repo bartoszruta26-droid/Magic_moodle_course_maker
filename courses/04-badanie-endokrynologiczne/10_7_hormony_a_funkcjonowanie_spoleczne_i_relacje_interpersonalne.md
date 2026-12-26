@@ -72,6 +72,139 @@ Przykładowa kontrola: jeżeli zaplanowano pięć spotkań, ale odbyły się trz
 
 Poprawność oceny dowodów 0–3, wieloczynnikowe rozumowanie 0–3, poszanowanie prywatności i brak stygmatyzacji 0–2, właściwa droga pomocy 0–2. Próg 8/10. Zalecanie manipulacji hormonalnej lub odstawienia leczenia, ignorowanie zagrożenia i deterministyczne osądy wymagają poprawy niezależnie od wyniku.
 
+## 7. 🤝 Warsztat rozszerzony: struktura kontaktów, funkcja wsparcia i doświadczenie relacji
+
+**Czas pracy: 135 minut**, w tym 30 minut teorii, 80 minut pracy z kartami, 15 minut komunikacji oraz 10 minut podsumowania. Rozwijamy praktyczne rozróżnienia dotyczące życia społecznego w kontekście endokrynologii: liczby relacji, możliwości uzyskania określonej pomocy i doświadczenia osoby. Wszystkie karty i osoby są fikcyjne. Nie oceniamy rzeczywistych relacji uczestników, nie pytamy o intymność, własny stan zdrowia ani dane kontaktowe. Nie wykonujemy badań hormonalnych, eksperymentów, terapii ani interwencji psychologicznych. Zajęcia nie umożliwiają rozpoznania zaburzenia, oceny bezpieczeństwa relacji ani przewidywania zachowania na podstawie hormonu. Przy rzeczywistym nagłym zagrożeniu pierwszeństwo ma odpowiednia fachowa pomoc.
+
+### 7.1. Cele szczegółowe
+
+Uczestnik odróżnia liczebność kontaktów od wzajemności, rodzaj działań wspierających od ich faktycznej dostępności oraz ocenę doświadczenia od obiektywnego zapisu udziału w wydarzeniu. Umie zapisać kierunek informacji, odróżnić brak kontaktu od braku obserwacji, a także rozpoznać, kiedy jedna osoba mówi o własnym doświadczeniu, a kiedy przedstawia opinię o kimś innym. Potrafi formułować neutralne pytania o preferencje i granice, nie zakładając, że każdy potrzebuje takiej samej częstotliwości spotkań lub formy pomocy. W końcowym raporcie wyjaśnia, dlaczego prosta liczba nie pozwala wnioskować o hormonalnej przyczynie problemów.
+
+### 7.2. Teoria: trzy odrębne wymiary kontaktów
+
+WHO w materiałach dotyczących więzi społecznych wyróżnia strukturę kontaktów, ich funkcję oraz jakość [A]. Struktura obejmuje typy relacji, ich liczebność oraz charakter interakcji. Funkcja dotyczy rodzaju wymienianego wsparcia. Jakość odnosi się do tego, jak osoby doświadczają kontaktu. Nie są to trzy nazwy jednego wyniku. Można często spotykać wiele osób, ale nie mieć dostępu do poszukiwanej pomocy lub nie czuć się wysłuchanym. Można też preferować małą liczbę bliskich kontaktów. Nie wolno automatycznie utożsamiać dobrowolnego pozostawania samemu z samotnością odczuwaną jako problem.
+
+Raport Komisji WHO ds. więzi społecznych z 2025 r. [B] opisuje znaczenie otoczenia społecznego dla zdrowia i samopoczucia. W kontekście endokrynologicznym zasadne jest zwrócenie uwagi na doświadczenie osoby, ograniczenia wynikające z objawów lub organizacji opieki, a także dostęp do odpowiedniego wsparcia. Nie należy jednak zastępować oceny klinicznej prostą mapą relacji. Związki pomiędzy procesami biologicznymi a funkcjonowaniem społecznym są złożone, uwarunkowane różnymi czynnikami i nie pozwalają przypisać pojedynczemu wynikowi hormonalnemu określonego zachowania moralnego, intencji lub wartości człowieka.
+
+Wytyczne ESHRE dotyczące wsparcia psychospołecznego w niepłodności [C] uwzględniają potrzebę rozpoznawania potrzeb pacjentów w określonym kontekście. Nie można z nich wyprowadzić uniwersalnego planu dla innych sytuacji ani przesądzić, że dana osoba powinna włączyć konkretną osobę bliską do opieki. W praktyce dydaktycznej pytamy o to, czego osoba chce, jakie wsparcie uważa za odpowiednie i czy można je uzyskać w akceptowanej formie. Nie wymagamy udziału partnera, rodziny lub znajomych. Nie przypisujemy komuś roli wspierającej tylko dlatego, że utrzymuje kontakt z osobą.
+
+W naszym modelu papierowym strzałka A→B oznacza zgłoszenie przez A, że w umownie ustalonym okresie doszło do wymiany wiadomości skierowanej do B. Nie jest to dowód, że B ją odebrał, prawidłowo zrozumiał lub uznał kontakt za pomocny. Relacja kierunkowa nie zawsze jest wzajemna w danych. Brak strzałki może oznaczać, że nie oczekiwano takiej relacji albo jej nie odnotowano; w każdej karcie z góry definiujemy regułę. Odróżniamy liczbę zapisanych kierunków od liczby unikatowych par osób. Nie jest to zwalidowana miara izolacji czy jakości więzi.
+
+### 7.3. 📋 Pracownia I – rozwiązany przykład dwóch map
+
+W fikcyjnym kole bibliotecznym istnieją cztery symbole A, B, C i D, reprezentujące wymyślone postacie. Prowadzący przekazuje dwie alternatywne mapy zapisanych wiadomości, w umownym okresie tygodnia. Obie mają dokładnie sześć kierunkowych wpisów. W modelu każdy kierunek liczony jest raz niezależnie od liczby wiadomości; nie oznacza on rzeczywistej częstotliwości. Nie ma połączeń postaci z samą sobą.
+
+| Mapa M | Mapa N |
+|---|---|
+| A→B | A→B |
+| B→A | A→C |
+| A→C | A→D |
+| C→A | B→C |
+| A→D | B→D |
+| D→A | C→D |
+
+**Krok 1 – policz kierunki.** M i N mają po sześć odnotowanych kierunków. Jeśli porównamy jedynie tę liczbę, obie mapy wydają się takie same. Dla każdej pary symboli możliwe są w modelu dwa kierunki. Bez odrębnej obserwacji nie możemy przyjąć, że zapis A→B oznacza także B→A.
+
+**Krok 2 – policz pary bez kierunku.** W M wpisy dotyczą trzech par: A–B, A–C, A–D. Każda ma dwa zapisane kierunki. W N wpisy dotyczą sześciu par: A–B, A–C, A–D, B–C, B–D, C–D. W każdej parze odnotowano tylko jeden kierunek. Liczba unikatowych par wynosi więc trzy dla M, sześć dla N. Nie świadczy to o jakości kontaktów. W M odnotowano wzajemność zapisów w trzech z trzech obecnych par, w N w żadnej z sześciu. Przyjmujemy jawnie, że chodzi o wzajemne odnotowanie wiadomości, a nie wzajemność uczuć, wsparcia lub zgody.
+
+**Krok 3 – zestaw różne pytania.** Jeśli pytamy o liczbę kierunków, obie mapy mają tę samą wartość. Jeśli pytamy o liczbę par, wartości są różne. Jeśli pytamy o faktyczną dostępność konkretnej pomocy, żaden z tych rachunków nie daje odpowiedzi. Jeśli pytamy, czy postać jest zadowolona z kontaktu, potrzebna byłaby jej odrębna wypowiedź. Dlatego nie wolno przenosić wyniku jednej rubryki do innej. Nie stwierdzamy, że wszystkie postacie w M są zadowolone, a wszystkie w N samotne. Dane o doświadczeniu nie zostały podane.
+
+```mermaid
+flowchart TD
+    K["Zapisane kierunki wiadomości"] --> A["Liczba kierunków"]
+    K --> B["Pary bez kierunku"]
+    B --> C["Pary z dwoma kierunkami"]
+    S["Osobny zapis dostępnej pomocy"] --> W["Opis funkcji"]
+    D["Osobna wypowiedź postaci"] --> Q["Opis doświadczenia"]
+    A --> R["Raport odrębnych wymiarów"]
+    B --> R
+    C --> R
+    W --> R
+    Q --> R
+```
+
+**Podpis i alternatywa tekstowa:** autorski diagram dydaktyczny. Z zapisów kierunkowych można policzyć kierunki, pary oraz wzajemne wpisy. Dostępność pomocy i doświadczenie relacji wymagają osobnych informacji. Raport zachowuje wszystkie wymiary oddzielnie i nie wskazuje diagnozy.
+
+### 7.4. 🧩 Pracownia II – brak kierunku czy brak obserwacji?
+
+Prowadzący wprowadza trzecią kartę dotyczącą pięciu par: A–B, A–C, B–C, B–D i C–D. Są to jedyne pary przewidziane do raportu. Dla każdej z nich dwa pola mają odrębny status. P oznacza potwierdzony wpis w danym kierunku, N oznacza potwierdzony brak wpisu w zadanym rejestrze, U brak informacji. To jest ćwiczenie o fikcyjnej dokumentacji, nie klasyfikacja relacji.
+
+| Para | Pierwszy kierunek | Drugi kierunek |
+|---|---|---|
+| A–B | P | P |
+| A–C | P | N |
+| B–C | P | U |
+| B–D | N | N |
+| C–D | U | P |
+
+**Zadanie:** policz liczbę potwierdzonych kierunków, liczbę par z przynajmniej jednym potwierdzonym kierunkiem i liczbę par z potwierdzoną wzajemnością zapisów. Następnie podaj możliwy zakres liczby par wzajemnych przy założeniu, że każde pole U mogłoby w modelu przyjąć status P lub N. Czy potrafisz przypisać każdej parze rzeczywistą jakość relacji?
+
+**Klucz:** jest pięć potwierdzonych kierunków (A–B dwa, A–C jeden, B–C jeden, C–D jeden). Cztery pary mają co najmniej jeden potwierdzony kierunek: A–B, A–C, B–C, C–D. W jednej potwierdzono dwa kierunki (A–B). B–C oraz C–D mogą mieć dwa, zależnie od nieznanych pól; zakres wzajemnych par to od jednej do trzech. Przy pięciu przewidzianych parach jest to 20–60% w sztucznym modelu. Nie jest to przedział ufności ani ocena samotności. B–D ma dwa potwierdzone N, lecz nadal dotyczy to wyłącznie określonego rejestru i okresu. Nie wiem, co postacie myślą o relacji i czy brak wpisu jest przez nie uznawany za problem.
+
+Następnego dnia odkryto wcześniejszą kartę źródłową: w B–C drugi kierunek był N, w C–D pierwszy P. Po korekcie wzajemność jest udokumentowana dla dwóch z pięciu par (40%). To nowa wiedza o poprzednim okresie, nie nowe zdarzenie społeczne w dniu znalezienia karty. Nie przechodzi automatycznie w ocenę satysfakcji ani potrzeb osoby.
+
+### 7.5. 🗂️ Pracownia III – oczekiwana pomoc a dostępność i doświadczenie
+
+Cztery fikcyjne postacie uczestniczą w spotkaniu dotyczącym przygotowania papierowych materiałów bibliotecznych. Każda ma jedno zadanie uznane przez nią za istotne. Kartę czytamy w trzech wymiarach: cel zadania, potwierdzona dostępność preferowanej formy pomocy, własna zgłoszona ocena doświadczenia. Nie badamy psychiki i nie rozwiązujemy rzeczywistych konfliktów.
+
+| Postać | Preferencja | Dostępność formy | Relacja postaci |
+|---|---|---|---|
+| E | Chce uzyskać wydruk | Tak | „Wydruk mi odpowiada” |
+| F | Chce zadać pytanie indywidualnie | Nieustalona | „Nie chcę pytać przy grupie” |
+| G | Nie chce dodatkowej pomocy | Oferowano inną formę | „Wolę własny sposób” |
+| H | Chce korzystać z większego tekstu | Nie | Brak odrębnej relacji |
+
+Zadania: wskaż, dla których kart można potwierdzić dostępność preferowanej formy, gdzie istnieje bariera organizacyjna, a gdzie trzeba uszanować rezygnację z pomocy. Wyjaśnij różnicę między brakiem odpowiedzi H a potwierdzoną negatywną oceną. Nie oceniaj osoby za odmowę dodatkowej pomocy.
+
+**Klucz:** E ma potwierdzoną dostępność preferowanej formy i pozytywną wypowiedź. F zgłasza preferencję indywidualnego kontaktu, ale nie ustalono dostępności. G nie chce dodatkowej pomocy, zatem nie klasyfikujemy oferty jako osiągnięcia celu osoby. H ma potwierdzoną niedostępność wybranej formy, lecz brak informacji o ocenie doświadczenia. Nie należy dopisywać H niezadowolenia, a F diagnozy lęku. Poprawnym pytaniem organizacyjnym jest: „Czy dostępna jest wskazana przez osobę forma i czy nadal chce z niej skorzystać?”. Nie narzucamy sposobu kontaktu i nie traktujemy wyboru jako stałej cechy człowieka.
+
+### 7.6. 🗣️ Pracownia IV – poprawa komunikatu bez deterministycznego osądu
+
+Prowadzący odczytuje zdanie z fikcyjnego plakatu: „Osoba ma niewiele kontaktów, więc jej hormony muszą działać niewłaściwie”. Uczestnik wskazuje trzy błędy: brak dowodów o stanie klinicznym, utożsamienie liczebności kontaktów z ich jakością oraz nieuprawnione wyprowadzenie przyczyny. Następnie proponuje neutralny komunikat:
+
+„Informacja o liczbie kontaktów dotyczy jednego wymiaru życia społecznego. Nie wiem, czy taka liczba jest zgodna z preferencją osoby, czy dostępny jest właściwy rodzaj wsparcia. Nie można z tego ustalić stanu hormonalnego. Jeśli osoba zgłasza ograniczenia lub cierpienie, warto uszanować jej potrzeby i umożliwić odpowiednią profesjonalną ocenę”. W realnej sytuacji zagrożenia nie analizujemy mapy kontaktów zamiast pilnej pomocy.
+
+### 7.7. Rubryka i informacja zwrotna
+
+| Kryterium | Punkty |
+|---|---:|
+| Rozróżnienie struktury, funkcji i jakości | 4 |
+| Poprawne rachunki kierunków i par | 4 |
+| Jawne pola U, granice i korekty | 4 |
+| Rozróżnienie preferencji od dostępności i relacji | 3 |
+| Komunikacja bez deterministycznego wnioskowania | 3 |
+| Prywatność i bezpieczeństwo | 2 |
+
+Razem 20 pkt, lokalny próg zaliczenia 15 pkt. W przypadku stygmatyzacji, narzucania relacji lub wnioskowania o stanie hormonalnym na podstawie papierowych kart konieczna jest ponowna analiza. Nie jest to sprawdzian uprawnień klinicznych ani ocena rzeczywistych relacji uczestników.
+
+### 7.8. H5P – kompletna specyfikacja edukacyjna do wdrożenia
+
+**Status:** nie utworzono działającego pakietu; nie potwierdzono bibliotek i manifestu docelowej instalacji. Proponowany typ Question Set, 5 pytań Single Choice, kolejność stała, po każdej odpowiedzi tekstowa informacja zwrotna, wynik 0–5, lokalne zaliczenie 4/5, dobrowolne powtórzenie.
+
+| Pytanie | Odpowiedzi | Klucz i informacja zwrotna |
+|---|---|---|
+| M i N mają po 6 kierunków. Czy mają tyle samo par? | Tak; Nie; Zawsze nie wiadomo | Nie, 3 i 6. |
+| Czy jeden kierunek dowodzi wzajemności? | Tak; Nie; Jeśli wystąpił w tym tygodniu | Nie, brak odrębnego potwierdzenia. |
+| U oznacza? | Brak informacji; Złą relację; Zerowy wynik | Brak informacji. |
+| Czy oferta pomocy zawsze odpowiada preferencji osoby? | Tak; Nie; Jeśli pochodzi od bliskiego | Nie, trzeba znać preferencję. |
+| Czy liczba relacji pozwala rozpoznać stan hormonalny? | Tak; Nie; Jeśli przekracza pewną liczbę | Nie, to odmienna dziedzina danych. |
+
+Warunki przyszłego odbioru: sprawdzenie manifestu i zależności, zgodność pięciu pytań z kluczem, poprawny wynik pełnego klucza 5/5, tekstowa informacja zwrotna oraz nawigacja klawiaturą; brak danych osobowych. Do weryfikacji zadanie pozostaje dostępne jako tabela.
+
+### 7.9. 🌍 Źródła i materiały multimedialne
+
+- [A] WHO, Social connection, angielski: https://www.who.int/news-room/questions-and-answers/item/social-connection .
+- [B] WHO Commission on Social Connection, raport 2025, angielski: https://www.who.int/publications/i/item/978240112360/ .
+- [C] ESHRE, Routine psychosocial care in infertility and medically assisted reproduction, angielski: https://www.eshre.eu/guidelines-and-legal/guidelines/psychosocial-care-guideline.aspx .
+
+| Materiał | Autor, data, język | Zadanie |
+|---|---|---|
+| [The Social Connection Series: Maria's Story](https://www.youtube.com/watch?v=HAN8S0BfTuM) | WHO, ok. 2024 wg indeksu, angielski opis; języka audio nie sprawdzono | Odróżnij relację doświadczenia od wyniku badania. |
+| [Science in 5: Social isolation](https://www.who.int/podcasts/episode/science-in-5/episode--120---social-isolation) | WHO, ok. 2024, EN | Porównaj cel popularyzacji z wymiarami kontaktów. |
+| [Jak budować relacje z bliskimi osobami?](https://strefawiedzy.swps.pl/artykuly/jak-budowac-relacje-z-bliskimi-osobami) | Uniwersytet SWPS, ok. 2024, PL, wideo/podcast | Wskaż rolę preferencji i granic na podstawie opisu. |
+
+Adresy i publiczne metadane sprawdzono 26.12.2026. Nie odtwarzano materiałów ani nie potwierdzano licencji na reprodukcję; pozostają odnośnikami. Wszystkie diagramy i karty są autorskie. Nie korzystamy z rzeczywistych historii ani nie wymagamy ujawnienia prywatnych doświadczeń. Przed wykorzystaniem w dydaktyce klinicznej wymagana jest niezależna recenzja.
+
 ## Bibliografia
 
 1. The herding hormone: oxytocin stimulates in-group conformity. 2012. [PubMed PMID 22991128](https://pubmed.ncbi.nlm.nih.gov/22991128/).
