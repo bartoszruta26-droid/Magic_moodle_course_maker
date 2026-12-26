@@ -810,6 +810,23 @@ D. Pominąć dokumentację
 | Wywiad zorientowany na pacjenta | Rozmowa uwzględniająca doświadczenia, wartości, cele i kontekst życia pacjenta. |
 | Oś hormonalna | Układ wzajemnie regulujących się struktur podwzgórza, przysadki i gruczołu obwodowego lub innych elementów. |
 
+## 21A. Pracownia dokumentacyjna: od relacji o lekach do wyjaśnienia różnic
+
+[NICE NG5, część 1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations#medicines-reconciliation) [19] opisuje uzgadnianie listy przy przejściu między miejscami opieki, porównanie dostępnych informacji, rozpoznanie rozbieżności i udokumentowanie ich rozwiązania. Obejmuje także produkty dostępne bez recepty oraz preparaty uzupełniające. Jest to zadanie kompetentnego personelu, nie samodzielna decyzja osoby zbierającej dane o zmianie leków. W wywiadzie endokrynologicznym istotne jest odróżnienie informacji historycznej od aktualnej, także wtedy, gdy preparat może wpływać na objawy lub wynik badania.
+
+| Karta | Fikcyjna rozbieżność | Modelowy zapis |
+|---|---|---|
+| U1 | Wypis sprzed miesiąca wymienia preparat A; relacja nie potwierdza aktualności. | A: wpis historyczny, status do uzgodnienia. |
+| U2 | Osoba zgłasza preparat B bez recepty; brak na liście. | Zgłoszenie i źródło, nazwa oraz pozostałe dane do potwierdzenia. |
+| U3 | Dwa dokumenty wskazują różną postać C. | Obie wersje, daty dokumentów i rozbieżność. |
+| U4 | Wpis D nie zawiera informacji o czasie ostatniego użycia. | Nieustalona pora, bez domyślnych wartości. |
+| U5 | Osoba nie pamięta, kiedy rozpoczęto stosowanie E. | Początek nieustalony; nie dopisuj daty. |
+| U6 | Prośba o wyjaśnienie wysłana, brak odpowiedzi. | Status otwarty; osoba odpowiedzialna i dalsza weryfikacja. |
+
+W parze rozdzielcie karty na trzy kolumny: co zgłoszono, co potwierdza dokument, co nadal wymaga uzgodnienia. Czwarta kolumna zawiera status wyjaśnienia. Przedstawcie wynik w krótkim przekazaniu ustnym, zachowując neutralny język; nie utożsamiajcie różnicy z błędem pacjenta, celowym niestosowaniem zaleceń ani działaniem niepożądanym. Nie analizujcie realnych recept i nie sugerujcie odstawienia ani zmiany dawkowania. W realnej sytuacji alarmowej właściwa pilna pomoc ma pierwszeństwo przed kompletowaniem listy.
+
+[H5P: cztery pola uzgadniania listy](h5p/02_01_cztery_pola_listy_lekow.h5p) — klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela i opis powyżej. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Materiał do recenzji klinicznej.
+
 ## 22. Literatura i źródła do dalszej nauki
 
 1. Bickley LS. *Bates' Guide to Physical Examination and History Taking*. Wolters Kluwer. Aktualne wydanie.
@@ -830,6 +847,8 @@ D. Pominąć dokumentację
 16. Polskie Towarzystwo Diabetologiczne. Zalecenia kliniczne dotyczące postępowania u osób z cukrzycą. https://ptdiab.pl/
 17. European Society of Endocrinology. Wytyczne i stanowiska dotyczące chorób hormonalnych. https://www.ese-hormones.org/
 18. European Society of Paediatric Endocrinology. Materiały dotyczące endokrynologii dziecięcej. https://www.eurospe.org/
+
+19. NICE. Medicines optimisation. NG5, §1.3. [Recommendations](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations#medicines-reconciliation), EN, odczyt 26.12.2026.
 
 **Uwaga bibliograficzna:** przed formalnym wykorzystaniem materiału w programie szkoleniowym należy sprawdzić aktualne wydania podręczników, daty aktualizacji wytycznych i zgodność z polskimi przepisami. Wytyczne dotyczące stanów nagłych powinny być stosowane w wersji aktualnej i zgodnej z lokalnymi procedurami.
 
