@@ -89,11 +89,39 @@ Przykładowa notatka przekazania: „O godz. 10:12 uczestnik zgłosił świeżą
 
 Oceniamy sześć obszarów od 0 do 2 pkt: bezpieczeństwo, decyzja o pilności, rozpoznanie niepewności źródła, prawidłowy opis ilości, przekazanie danych i poszanowanie kompetencji. Proponowany autorski próg to 10/12 bez błędu krytycznego. Błędem krytycznym jest opóźnianie alarmu z powodu szacowania ilości krwi, prowadzenie ćwiczeń mimo zagrożenia lub samodzielne zmienianie leczenia. Korekta odbywa się przez omówienie i ponowną symulację na nowej karcie.
 
+## 8. Pracownia C — informacja o objawie, a nie odgadywanie przyczyny
+
+[NHS: Coughing up blood](https://www.nhs.uk/symptoms/coughing-up-blood/) [5] wskazuje potrzebę szybkiej oceny krwioplucia, a w przypadku krwioplucia z trudnością oddychania lub innymi objawami alarmowymi natychmiastowej pomocy. W Polsce [Pacjent.gov.pl: kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke) [6] opisuje użycie numerów 112 i 999 w sytuacjach nagłego zagrożenia. Źródło brytyjskie jest materiałem edukacyjnym, nie instrukcją organizacji polskiego systemu ratunkowego. Nie ustalamy rozpoznania z kart, nie wyznaczamy progu objętości i nie wykonujemy żadnych technik na człowieku.
+
+Prowadzący rozdaje sześć fikcyjnych zapisów. Zadanie polega na podkreśleniu informacji potwierdzonej i zaznaczeniu braków. Zapis zgłoszenia „pojawiła się krew” nie przesądza jeszcze o anatomicznym źródle. Nie powinno się też na tej podstawie wyciągać wniosku, że chodzi o konkretną chorobę płuca. Osoba może opisywać trudność oddychania względem swojego wcześniejszego stanu. W nowej ciężkiej duszności należy niezwłocznie wezwać odpowiednią pomoc.
+
+| Karta | Modelowy zapis | Wzorcowy kierunek odpowiedzi |
+|---|---|---|
+| OK1 | Opis objawu jest późniejszy niż moment jego rozpoczęcia. | Rozdzielić oba momenty, nie przypisywać godziny początku na podstawie daty dokumentu. |
+| OK2 | Świadek nie umie ustalić ilości ani źródła krwi. | Zachować niewiadome oraz inne zgłoszone fakty. Nie czekać na dodatkowy pomiar przy zagrożeniu. |
+| OK3 | Poprzedni raport pochodzi sprzed kilku miesięcy. | Zachować datę i nie uznać go za ocenę aktualnego stanu. |
+| OK4 | Zgłoszenie obejmuje kilka epizodów, ale opisano tylko jeden. | Nie utożsamiać liczby udokumentowanych epizodów z ich całkowitą liczbą. |
+| OK5 | Opisano ciężką duszność bez pomiarów. | W realnym przypadku priorytet natychmiastowej pomocy, nie kompletność formularza. |
+| OK6 | W zapisie zaznaczono przekazanie informacji, brak potwierdzenia dalszego działania. | Nie przedstawiać przyjęcia lub rozwiązania sprawy jako potwierdzonego faktu. |
+
+## 9. Pracownia D — odczyt chronologii bez opóźniania pomocy
+
+W modelu zgłoszono osiem umownych epizodów, z których pięć ma udokumentowaną godzinę. Spośród tych pięciu dla trzech istnieje informacja o stanie osoby w chwili zgłoszenia. Oblicz 5/8 = 62,5%, 3/8 = 37,5% i 3/5 = 60%. Wskaźniki odnoszą się do kompletności fikcyjnych zapisów, nie są miarą ciężkości krwawienia ani ryzyka. Brak danych nie oznacza braku zagrożenia. W rzeczywistym stanie nagłym nie czekamy na sporządzenie notatki.
+
+Wybierz kartę i napisz trzyzdaniową informację: zgłoszone fakty, brakujące dane i właściwy priorytet. Nie ćwiczymy wywoływania krwioplucia, nie kopiujemy dokumentów pacjentów i nie wykonujemy rzeczywistych połączeń alarmowych. Ocena obejmuje poprawność opisu, zachowanie niepewności i zasadę pierwszeństwa pomocy. Nie ocenia się zdolności uczestnika do samodzielnego prowadzenia ratownictwa.
+
+## 10. H5P — cztery pola bezpiecznego przekazania
+
+[Interaktywny H5P do pilotażu](h5p/08_05_cztery_pola_opisu_krwioplucia.h5p): cztery hotspoty, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela i opis §§8–9. Pakiet nie przedstawia procedur inwazyjnych ani nie jest algorytmem kwalifikacji. Content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle.
+
 ## Bibliografia
 
 1. Expert Panel on Thoracic Imaging. ACR Appropriateness Criteria Hemoptysis. J Am Coll Radiol. 2020;17(5S):S148–S159. https://pubmed.ncbi.nlm.nih.gov/32370959/
 2. American College of Radiology. ACR Appropriateness Criteria Hemoptysis [Internet]. [dostęp 24.12.2026]. https://acsearch.acr.org/list/TopicNarrativePdf?topicId=107
 3. European Respiratory Society. “Massive” haemoptysis. Breathe. 2025. https://publications.ersnet.org/lookup/doi/10.1183/20734735.0045-2025
 4. Society of Chest Imaging and Interventions. Consensus Guidelines for the Interventional Radiology Management of Hemoptysis. 2023. https://pmc.ncbi.nlm.nih.gov/articles/PMC10289864/
+
+5. NHS. [Coughing up blood](https://www.nhs.uk/symptoms/coughing-up-blood/), EN.
+6. Pacjent.gov.pl. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), PL. Odsyłacze [5–6] odczytano 27.12.2026.
 
 **Bramka jakości:** wymagana niezależna recenzja pulmonologa i instruktora ratownictwa, weryfikacja diagramu w docelowym środowisku oraz próbny import do Moodle. Nie przeprowadzono ćwiczeń na rzeczywistych pacjentach.
