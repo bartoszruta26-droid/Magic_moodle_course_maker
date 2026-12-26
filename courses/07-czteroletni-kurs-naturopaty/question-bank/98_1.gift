@@ -1,0 +1,71 @@
+::NATU_98_01_01_maksimum::D wymaga dwóch zakończonych kart w 5 i 7. Najwcześniejszy start? {
+=7#Czekamy na obie obowiązkowe karty.
+~5#Druga karta jeszcze nie została ukończona.
+~12#Nie dodajemy równoległych czasów końcowych.
+}
+
+::NATU_98_01_02_sciezka::Drogi od początku do odbioru mają 9 i 10 jednostek. Model bez ograniczeń zasobów. Termin? {
+=10#Najdłuższa kompletna droga wyznacza termin.
+~9#Krótsza droga nie obejmuje drugiej zależności.
+~19#To suma dróg, nie termin.
+}
+
+::NATU_98_01_03_rezerwa::ES wynosi 2, LS wynosi 3. Całkowita rezerwa? {
+=1#Różnica najpóźniejszego i najwcześniejszego startu.
+~5#Rezerwa nie jest sumą startów.
+~3#To najpóźniejszy start.
+}
+
+::NATU_98_01_04_minimum::Poprzednik dwóch zadań z LS 3 i 5. Jaki LF poprzednika? {
+=3#Musi zakończyć się przed najwcześniejszym z ich dopuszczalnych startów.
+~5#Jedno zadanie zostałoby opóźnione.
+~8#Nie dodajemy terminów następców.
+}
+
+::NATU_98_01_05_remis::Dwie ścieżki mają po 10 jednostek. Skrócono jedną do 9. Termin? {
+=10#Druga ścieżka pozostaje krytyczna.
+~9#Skrócenie jednej nie skróciło drugiej.
+~19#Suma ścieżek nie jest terminem.
+}
+
+::NATU_98_01_06_wspolna::Dwie kolejne karty jednej gałęzi mają po 2 całkowitej rezerwy. Czy łącznie dają cztery? {
+=Nie#Ta sama rezerwa może zostać zużyta przez pierwszy krok.
+~Tak#To błędne podwójne liczenie rezerwy.
+~Zawsze dają zero#Rezerwa zależy od grafu.
+}
+
+::NATU_98_01_07_zasob::B i C są niezależne logicznie, ale wykonuje je jedna osoba. Czy zawsze mogą być równolegle? {
+=Nie#Wspólny ograniczony zasób to dodatkowy warunek.
+~Tak#Niezależność logiczna nie zapewnia zasobów.
+~Nie, bo B zawsze jest poprzednikiem C#To sztucznie zmienia logikę treści.
+}
+
+::NATU_98_01_08_wariant::A trwa 2, B i C po A trwają 4 i 3, D po obu trwa 2. Jeden wykonawca B/C. Termin? {
+=11#Siedem jednostek pracy po A, potem D.
+~8#To wariant równoległy.
+~9#Pominięto D.
+}
+
+::NATU_98_01_09_oczekiwanie::Obie karty gotowe w 6, D dostępne od 10. Czas oczekiwania? {
+=4#Różnica dostępności i gotowości.
+~6#To moment gotowości.
+~10#To moment dostępności.
+}
+
+::NATU_98_01_10_kontrola::Dodano obowiązkową E przed D. W raporcie D gotowe, E brak. Co wiadomo? {
+=Zapis D istnieje, zgodność zależności nieustalona#Brak E nie może zostać pominięty.
+~D jest na pewno poprawnie wykonane#Brakuje dowodu E.
+~E musi na pewno być wykonane#Nie można tego domniemywać.
+}
+
+::NATU_98_01_11_wersja::Nowa wersja zawiera 6 kart, wpisy wykonania obejmują 4. Jaki odsetek wpisów? {
+=Około 66,7 procent#Mianownik nowej wersji to sześć.
+~80 procent#To odsetek z dawnego pięcioelementowego wykazu.
+~100 procent#Brak potwierdzenia wszystkich kart.
+}
+
+::NATU_98_01_12_odbior::Punkt X ma zerowy czas wykonania. Co oznacza? {
+=Modelowy kamień milowy, status odrębny#Zero nie przesądza o faktycznym odbiorze.
+~Brak obowiązkowej kontroli#Kamień milowy nadal może wymagać warunków.
+~Dowód zakończenia projektu#Status trzeba potwierdzić.
+}
