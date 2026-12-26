@@ -17,7 +17,7 @@
 }
 
 ::ENDO_08_05_04::Dostępna jest wyłącznie bieżąca masa ciała, a osoba zgłasza niezamierzoną zmianę masy i trudności z jedzeniem. Jaki zapis jest właściwy? {
-~Współczesny pojedynczy wynik wyklucza potrzebę oceny.#Wartość bieżąca nie opisuje przebiegu zmian ani spożycia.
+~Bieżący pojedynczy wynik wyklucza potrzebę oceny.#Wartość bieżąca nie opisuje przebiegu zmian ani spożycia.
 =Zachować zgłoszenie oraz brak wcześniejszego pomiaru i przekazać je do dalszej oceny.#Relacja i zweryfikowany pomiar muszą pozostać rozdzielone.
 ~Wpisać samodzielnie ustalone rozpoznanie.#Brak pełnej oceny i dokumentu potwierdzającego nie pozwala dodać rozpoznania.
 }
@@ -62,4 +62,30 @@
 ~Co osoba podała w wywiadzie.#Wywiad można opisać wraz ze źródłem.
 =Jak składniki są wchłaniane.#Podaż i wchłanianie nie są tym samym; ocena należy do zespołu.
 ~Że pytanie o warunki pomiaru można przekazać zespołowi.#Przekazanie nie wymaga wydawania rozpoznania.
+}
+
+::ENDO_08_05_12::Fikcyjna etykieta podaje 12 g węglowodanów w 100 g produktu. Użyto 150 g. Ile wynika z przeliczenia? {
+=18 g#12 razy 1,5; to rachunek, nie zalecenie żywieniowe.
+~12 g#Pominięto zmianę masy produktu.
+~30 g#Niepoprawne przeliczenie proporcji.
+}
+::ENDO_08_05_13::Etykieta informuje o 8 g składnika w 100 g. Zgłoszono 200 ml bez informacji o gęstości. Co można obliczyć? {
+~Na pewno 16 g#Nie znamy masy odpowiadającej objętości.
+=Nie można przeliczyć składnika bez masy lub właściwego przelicznika#Gramy i mililitry nie są jednostkami zamiennymi.
+~8 g#Nie wiadomo, czy użyto 100 g.
+}
+::ENDO_08_05_14::Opakowanie zawiera trzy porcje po 5 g błonnika, ale brakuje informacji o użytej ilości. Co wiadomo? {
+~Osoba na pewno zjadła 15 g#Ilość w opakowaniu nie jest ilością rzeczywiście spożytą.
+~Osoba zjadła zawsze dokładnie jedną porcję#Brak danych.
+=Całe opakowanie zawiera 15 g błonnika; rzeczywiste spożycie nieustalone#Trzeba oddzielić deklarację od faktycznego użycia.
+}
+::ENDO_08_05_15::Osoba zgłasza brak dostępu do posiłku podczas zmiany w pracy. Jak postąpić? {
+=Odnotować barierę i skierować pytanie o dostosowanie planu do zespołu#Warunki życia nie dowodzą braku motywacji.
+~Samodzielnie zmienić leczenie#To wymaga właściwych kompetencji.
+~Uznać, że osoba celowo łamie zalecenia#Nie wynika to z relacji.
+}
+::ENDO_08_05_16::W dokumentacji jest potwierdzenie przekazania planu, ale nie ma dalszych informacji. Co jest uzasadnione? {
+~Potwierdzono poprawę laboratoryjną#Nie ma pomiaru ani porównania.
+=Plan przekazano; zrozumienie i realizacja pozostają nieustalone#Przekazanie, zrozumienie i wynik to różne informacje.
+~Plan na pewno wdrożono#Nie potwierdzono wykonania.
 }

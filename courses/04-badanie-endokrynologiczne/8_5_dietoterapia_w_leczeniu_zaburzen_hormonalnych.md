@@ -1,6 +1,6 @@
 # 8.5. Dietoterapia w leczeniu zaburzeń hormonalnych
 
-**Status:** roboczy moduł o wywiadzie żywieniowym w cukrzycy typu 1 i 2. Materiał uczy zbierania informacji i współpracy z zespołem, nie układania indywidualnej diety, modyfikacji leków ani rozpoznawania przyczyny objawów.
+**Status:** roboczy moduł o wywiadzie żywieniowym w cukrzycy, odżywieniu, preparatach i kościach. Materiał uczy zbierania informacji i współpracy z zespołem, nie układania indywidualnej diety, modyfikacji leków ani rozpoznawania przyczyny objawów.
 
 ## 1. Cel ćwiczenia: rozróżnij wywiad, cel i plan leczenia
 
@@ -93,6 +93,46 @@ Uczestnik odróżnia **spożycie zgłoszone w wywiadzie** od **wykorzystania sk�
 
 **Ćwiczenie:** uzupełnij [kartę żywienia i kości (CSV)](materialy/8_5_karta_zywienia_i_kosci.csv) albo zanotuj **źródło / czego dotyczy dowód / brakujący element / co przekazać**. W B2 rozdziel zawartość na etykiecie od użycia, w B3 podaż od wchłaniania, w B4 suplement od oceny ryzyka. [Pytania 10–11 GIFT](question-bank/8_5.gift) sprawdzają, czy zachowano te granice. Bez dawek, przepisywania preparatów i stosowania fikcyjnych danych do osób rzeczywistych.
 
+### 3.5. Pracownia A: etykieta, ilość rzeczywiście użyta i granice rachunku
+
+Rozporządzenie (UE) nr 1169/2011 [8] zawiera między innymi zasady deklarowania wartości odżywczej na 100 g lub 100 ml, a w określonych warunkach również na porcję. Sprawdzając informację o produkcie, trzeba zachować podstawę przeliczenia. Nie porównuj ilości przypadającej na jedną porcję z ilością przypadającą na 100 gramów innego produktu bez sprowadzenia miar do porównywalnego zakresu. W tej stacji uczestnik otrzymuje wyłącznie umowne etykiety, nie przynosi produktów i nie dokonuje wyboru żywieniowego dla siebie lub innej osoby. Zadanie nie służy obliczaniu dawek insuliny, zapotrzebowania kalorycznego ani nowych limitów składników.
+
+| Karta | Dane z fikcyjnej etykiety i relacji | Rachunek |
+|---|---|---|
+| ET1 | 12 g węglowodanów w 100 g; użyto 150 g | 12 × 1,5 = 18 g |
+| ET2 | 4 g białka w 100 ml; użyto 250 ml | 4 × 2,5 = 10 g |
+| ET3 | 0,6 g soli w 100 g; użyto 50 g | 0,6 × 0,5 = 0,3 g soli |
+| ET4 | 5 g błonnika w porcji 40 g; opakowanie zawiera 3 takie porcje | 15 g w całym opakowaniu; nie znamy rzeczywistego spożycia |
+| ET5 | 100 mg składnika w 100 ml; użyto 180 ml | 100 × 1,8 = 180 mg, czyli 0,18 g |
+| ET6 | 8 g składnika w 100 g; objętość spożycia 200 ml, brak masy i gęstości | Nie przeliczamy ml na g bez potrzebnego przelicznika |
+
+Przy ET1 zachowaj nazwę wielkości „węglowodany”, nie nazwij ich całkowicie cukrami prostymi. Przy ET3 nie zamieniaj automatycznie masy soli na masę sodu. W ET4 nie przypisuj całej zawartości opakowania osobie, która nie podała, ile użyła. W ET5 przeliczenie jednostki służy porównaniu składu, nie ocenie jego przydatności dla danej osoby. W ET6 podanie jakiejkolwiek liczby gramów byłoby oparte na nieustalonym założeniu. Pracownia uczy pozyskiwania brakujących danych; prawidłowa odpowiedź może brzmieć „nie da się obliczyć”.
+
+**Grafika źródłowa:** [Nutritionfacts.png](https://commons.wikimedia.org/wiki/File:Nutritionfacts.png), FDA, historyczna amerykańska grafika wyjaśniająca czytanie etykiety, domena publiczna w USA jako praca federalna, weryfikacja 26.12.2026. **Opis alternatywny:** anglojęzyczne zestawienie rubryk etykiety wartości odżywczej z objaśnieniami dotyczącymi porcji i składników. Nie jest bieżącym polskim wzorem etykiety. Używamy jej wyłącznie do wskazania, jak układ może wpływać na odczyt jednostki. Odsyłacz do źródła, pliku nie kopiowano. Odbiorcy korzystający z tekstu wykonują identyczne zadanie rachunkowe z powyższej tabeli.
+
+### 3.6. Pracownia B: wykonalność planu, nie ocena moralna osoby
+
+ADA w [Standards of Care 2027, rozdziale 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well) uwzględnia indywidualnie dostosowane wsparcie edukacyjne i terapię żywieniową. W [rozdziale 1](https://diabetesjournals.org/care/article/50/Supplement_1/S12/173029/1-Improving-Care-and-Promoting-Health-in/) podkreślono potrzebę oceny uwarunkowań społecznych, w tym dostępności żywności i barier finansowych. Są to amerykańskie wytyczne, nie polski schemat postępowania administracyjnego. W kursie wykorzystujemy je do ustalenia, jakie informacje pomagają zespołowi dostosować plan, a nie do zalecania określonego programu pomocy lub diety.
+
+Przygotuj trzy kartki: dostęp do żywności, dostęp do przygotowania posiłku oraz możliwość realizacji planu podczas pracy. Z fikcyjnej relacji wybierz fakty dotyczące każdej z tych kategorii. Następnie zaproponuj neutralne pytanie uzupełniające. Nie proś uczestników o ujawnienie własnych dochodów, historii leczenia lub masy ciała. Gdy nie znamy zasobów danej placówki lub gminy, nie obiecujemy konkretnej formy wsparcia.
+
+| Scena | Co warto zapytać | Co przekazać dalej |
+|---|---|---|
+| W1. Osoba często nie ma dostępu do posiłku o zakładanej porze | Co zwykle uniemożliwia realizację tego elementu planu? | Opis warunków pracy i pytanie o możliwe dostosowanie przez zespół |
+| W2. Osoba zgłasza trudność finansową | Czy chce uzyskać informację o dostępnych możliwościach wsparcia? | Potrzebę konsultacji, nie zobowiązanie do kupna produktu |
+| W3. Zalecenie z dokumentu jest niezrozumiałe | Który fragment wymaga wyjaśnienia? | Treść pytania i źródło dokumentu, bez samodzielnej reinterpretacji |
+| W4. Osoba korzysta z pomocy przy zakupach | Czy plan uwzględnia jej preferencje i rzeczywiste warunki? | Pytanie do osoby prowadzącej, w uzgodnionym zakresie danych |
+
+Po rozmowie zaproponuj powtórzenie następnego kroku własnymi słowami. Jeśli uczestnik odpowiada niezgodnie z oczekiwaniem, najpierw sprawdź sposób wyjaśnienia. Nie przypisuj winy za brak zrozumienia. Jeżeli w fikcyjnej karcie wystąpi nagłe pogorszenie zdrowia, uruchomienie właściwej pomocy zgodnie z pilnością ma pierwszeństwo, poza placówką w Polsce 112 lub 999; nie odraczamy oceny, aby dokończyć ankietę.
+
+### 3.7. Pracownia C: wybór rodzaju udokumentowanego wyniku
+
+Dwie osoby mogą opisać ten sam cel w odmienny sposób: jedna wymienia liczbę z raportu, druga trudność w codziennej organizacji. W analizie najpierw rozdziel dane laboratoryjne, informacje o wykonaniu planu i relację osoby o samopoczuciu. Przykładowo brak dostępu do zaplanowanego posiłku nie jest automatycznie potwierdzeniem nieprawidłowego wyniku laboratoryjnego. Zmiana jednego raportu nie dowodzi sama w sobie wykonania wskazanej interwencji żywieniowej.
+
+Na fikcyjnej karcie A wpisano, że osoba otrzymała plan, ale nie wiadomo, czy go zrozumiała. Na karcie B odnotowano omówienie planu, bez danych o zastosowaniu. Na karcie C osoba zgłasza nową przeszkodę, chociaż ostatni raport pochodzi z poprzedniego okresu. Dla każdej przygotuj zapis rozdzielający potwierdzony stan od celu. W końcowym ćwiczeniu sprawdź, czy wniosek nie przekracza zakresu danych: „przekazano”, „zrozumienie sprawdzono”, „osoba zgłasza realizację” i „wynik oceniono” oznaczają odrębne informacje.
+
+Uczestnik otrzymuje po dwa punkty za poprawny odczyt etykiety, jawny brak danych, wskazanie bariery, respektowanie zakresu kompetencji i wykonalny przekaz. Wynik nie świadczy o kwalifikacji do komponowania diety. [Bank GIFT, pytania 12–16](question-bank/8_5.gift) stanowi uzupełnienie wcześniejszych kart. Projekt H5P Single Choice Set może porównywać decyzje i wyświetlać indywidualne objaśnienia; pakiet binarny i test importu nadal oczekują na wykonanie.
+
 ## 4. Źródła i materiały
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932/5-Facilitating-Positive-Health-Behaviors-and-Well-being-to-Improve-Health-Outcomes-Standards-of-Care-in-Diabetes-2026). Diabetes Care. 2026;49(Suppl 1). Rozdział 5, ocena żywienia i indywidualizacja. Wytyczne USA, EN; odczyt 5 gru 2026.
@@ -105,5 +145,9 @@ Uczestnik odróżnia **spożycie zgłoszone w wywiadzie** od **wykorzystania sk�
 6. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management. NG145, zalecenia dotyczące badania czynności tarczycy](https://www.nice.org.uk/guidance/ng145/chapter/recommendations). Zalecenie dotyczące wywiadu o biotynie, Wielka Brytania, EN; odczyt 5 gru 2026. Nie przyjęto czasu odstawienia ani instrukcji powtórzenia badania.
 
 7. National Osteoporosis Guideline Group. [NOGG 2024, Section 5: Non-pharmacological management of osteoporosis](https://www.nogg.org.uk/full-guideline/section-5-non-pharmacological-management-osteoporosis). Wytyczne brytyjskie, EN; odczyt 5 gru 2026. Przywołano kontekst wywiadu i oceny podaży, nie dawki ani polskie zasady kwalifikacji.
+
+8. Rozporządzenie (UE) nr 1169/2011. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2011/1169/oj/eng?locale=pl), art. 32–33; weryfikacja 26.12.2026. Przed zastosowaniem prawnym sprawdzić aktualną wersję.
+9. ADA Professional Practice Committee. [Standards of Care in Diabetes—2027, rozdz. 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well); [rozdz. 1](https://diabetesjournals.org/care/article/50/Supplement_1/S12/173029/1-Improving-Care-and-Promoting-Health-in/). Diabetes Care. 2027;50(Suppl 1); opublikowane w grudniu 2026. EN, weryfikacja 26.12.2026.
+10. FDA. [Nutritionfacts.png](https://commons.wikimedia.org/wiki/File:Nutritionfacts.png). Domena publiczna w USA; historyczny materiał EN, weryfikacja 26.12.2026.
 
 Nie dodano nagrania; tabelę, schemat i sceny można wykonać bez odtwarzacza. Niezależna recenzja kliniczna i test Moodle pozostają otwarte.
