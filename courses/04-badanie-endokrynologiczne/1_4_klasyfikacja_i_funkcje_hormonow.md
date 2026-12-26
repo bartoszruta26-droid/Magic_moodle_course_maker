@@ -1146,6 +1146,23 @@ Przedstawiono wynik hormonu całkowitego poza typowym zakresem, ale brak objawó
 
 ---
 
+
+### Ćwiczenie 6 — Pracownia porównawcza: pochodzenie związku a położenie receptora
+
+[OpenStax, 17.2 Hormones](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones) [2] oraz [NCBI Bookshelf, Biochemistry, Hormones](https://www.ncbi.nlm.nih.gov/sites/books/NBK541112/) [1] opisują zróżnicowanie chemiczne hormonów i odmienność klasycznych dróg działania katecholamin oraz hormonów tarczycy. W szczególności pochodzenie T3 od tyrozyny nie oznacza identycznej drogi sygnałowej jak adrenaliny. Połączenie z białkami transportowymi w krążeniu i transport hormonów tarczycy do komórki są odrębnymi zagadnieniami. Uproszczone modele receptorów wewnątrzkomórkowych nie powinny sugerować, że wychwyt T3 odbywa się wyłącznie swobodną dyfuzją.
+
+| Karta | Model i pytanie | Odpowiedź dydaktyczna |
+| --- | --- | --- |
+| HR1 | Insulina – gdzie zaczyna się klasyczna odpowiedź? | Receptor błonowy, wewnątrzkomórkowy szlak sygnałowy |
+| HR2 | Adrenalina – jaki jest charakter chemiczny? | Katecholamina, głównie receptory błonowe |
+| HR3 | Kortyzol – jaki model klasycznego działania? | Steroid, receptor wewnątrzkomórkowy i regulacja ekspresji |
+| HR4 | T3 – jak odróżnić od adrenaliny? | Pochodna tyrozyny o odmiennej drodze transportu i receptorze jądrowym |
+| HR5 | Dwa hormony o tej samej klasie, inne receptory | Sama klasa nie rozstrzyga wszystkich efektów |
+| HR6 | Zmieniło się stężenie całkowite, nie znamy frakcji wolnej | Nie wnioskować samodzielnie o zmienionej aktywności tkankowej |
+
+[Interaktywny H5P – cztery drogi rozpoznania sygnału](h5p/01_04_cztery_drogi_hormonow.h5p) (640610 B): klikana infografika, cztery wybierane autorskie schematy receptorów błonowych i wewnątrzkomórkowych, GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z odpowiedziami i objaśnieniami. Alternatywa tekstowa: powyższa tabela. Grafika przedstawia uproszczone drogi, nie symulację molekularną ani wynik badania pacjenta. Oznaczenie jądra i błony oraz transport T3 są orientacyjne; nie wszystkie mechanizmy i transportery uwzględniono. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Źródła ponownie sprawdzono 26.12.2026.
+
+ 
 ## 19. Najczęstsze błędy i nieporozumienia
 
 ### 1.4.75. Błędy wymagające korekty
