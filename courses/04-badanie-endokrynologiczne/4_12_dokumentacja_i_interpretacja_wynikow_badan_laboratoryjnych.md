@@ -495,6 +495,156 @@ Różnica między dwoma wynikami może wynikać z:
 
 W miarę możliwości wyniki monitorujące należy wykonywać w tym samym laboratorium, tą samą metodą i w podobnych warunkach. Jeśli laboratorium zmienia platformę lub kalibrację, powinno udostępnić informację o porównywalności i ewentualnym wpływie na interpretację.
 
+
+#### 10.1.1. 📏 Niepewność różnicy wyników a wspólne i odrębne składowe pomiaru
+
+**Cel dydaktyczny:** uczestnik potrafi oddzielić niepewność pojedynczego wyniku od niepewności różnicy dwóch wyników, wyjaśnić znaczenie współzależności oraz wskazać w dokumentacji, czy założono wspólne źródło kalibracji, odrębne źródła, czy nie ma na ten temat informacji. Rozumie, dlaczego samo porównanie pól z symbolami „±” nie rozstrzyga o zmianie biologicznej. Pracujemy na fikcyjnych kartach metrologicznych z abstrakcyjnymi jednostkami J; liczby nie są rzeczywistymi stężeniami ani granicami klinicznymi. Nie przeprowadzamy żadnych pomiarów, pobrań, testów dynamicznych, kalibracji urządzeń ani decyzji dotyczących pacjenta.
+
+##### A. Teoria: wynik, niepewność i zależność
+
+W metrologii wynikowi towarzyszy informacja o tym, jak precyzyjnie można przypisać wartość określonej wielkości mierzonej. Niepewność standardowa u jest wyrażana jako odchylenie standardowe w modelu przypisania wartości. Nie jest różnicą między wynikiem a nieznanym stanem prawdziwym. Nie oznacza też ryzyka wystąpienia choroby ani rozkładu wyników w populacji. Niepewność rozszerzona U powstaje przez zastosowanie współczynnika rozszerzenia k do niepewności standardowej lub zgodnie z odpowiednią metodą wyznaczenia przedziału pokrycia. Odczyt zapisu „±” wymaga zatem znajomości jego definicji, jednostki, współczynnika oraz zakresu stosowania [M1–M3].
+
+Gdy z dwóch wyników wyliczamy różnicę, otrzymujemy nową wielkość zależną od obu. Jej niepewność nie jest po prostu niepewnością pierwszej liczby, drugiej liczby ani sumą obu liczb. W szczególności nie zawsze można założyć niezależność. Jeżeli ten sam wzorzec pomiarowy uczestniczy w wyznaczeniu obu wyników, składnik opisujący niepewność wzorca może wpływać na obie wartości. Jeżeli wpływ ten jest zgodny co do znaku i wielkości, część wspólna niepewności może nie wpływać na różnicę, mimo że nadal wpływa na niepewność każdego wyniku osobno.
+
+Dla dwóch abstrakcyjnych wielkości X, Y, wyrażonych w tej samej jednostce J, definiujemy D = Y − X. Jeżeli znamy ich standardowe niepewności u(X), u(Y) oraz kowariancję cov(X,Y), otrzymujemy zgodnie z liniowym modelem:
+
+u(D)² = u(Y)² + u(X)² − 2 × cov(X,Y).
+
+Kowariancję można opisać jako r × u(X) × u(Y), gdzie r jest współczynnikiem korelacji między składnikami modelu. Jest bezwymiarowy i przyjmuje wartości od −1 do +1, podczas gdy kowariancja ma jednostkę J². Współczynnik dodatni zmniejsza niepewność różnicy w porównaniu ze scenariuszem bez zależności; ujemny ją zwiększa. Nie oznacza to, że dwa wyniki z tego samego laboratorium automatycznie mają r = +1. W modelu mogą współwystępować składniki wspólne, odrębne i takie, których zależności nie ustalono.
+
+Zasadniczy problem pojawia się, gdy mylimy zakres niepewności metrologicznej z pełną zmiennością biologiczną. Jeżeli w kolejnych chwilach zmienia się obiekt pomiaru, różnica dotyczy również rzeczywistej zmiany wielkości mierzonej w czasie. Zjawisko to nie zostaje usunięte tylko dlatego, że użyto tego samego systemu pomiarowego. Model dwóch kart nie obejmuje wewnątrzosobniczej zmienności ani okoliczności przedanalitycznych. Nie daje zatem podstaw do wyznaczania RCV, granic istotności klinicznej, diagnozy czy odpowiedniego postępowania. Są to osobne problemy, o których traktują pozostałe fragmenty rozdziału.
+
+| Pojęcie | Co opisuje | Czego nie rozstrzyga |
+| --- | --- | --- |
+| u(X) | Niepewność standardowa wyniku X w określonym modelu | Niepewność różnicy z dowolnym Y |
+| Cov(X,Y) | Wspólność zmian przewidywanych w modelu obu wielkości | Zgodności metod w sensie klinicznym |
+| D | Znak i wielkość różnicy samych zapisanych liczb | Przyczyny różnicy |
+| u(D) | Niepewność różnicy przy znanych założeniach | Czy stan osoby uległ zmianie wymagającej działań |
+| Zmienność biologiczna | Własności rozkładu biologicznego w określonym modelu | Czy dwie metody technicznie mierzą to samo |
+
+W ostatnim wierszu mówimy o koncepcji zmienności biologicznej, a nie o samodzielnym oszacowaniu jej przez kursanta. Nie przenosimy wartości niepewności między różnymi analitami, matrycami, metodami czy zakresami stężenia bez informacji o ich zgodności. W przypadku dokumentacji hormonalnej dodatkowe znaczenie ma określenie dokładnego obiektu raportowania, np. czy raport odnosi się do określonej postaci hormonu lub do całej grupy form. Wspólna jednostka nie czyni dwóch różnych wielkości porównywalnymi. Wzór na różnicę nie rozstrzyga błędnie określonej tożsamości przedmiotu pomiaru.
+
+##### B. Schemat modelu addytywnego
+
+```mermaid
+flowchart TD
+ A["Wspólna składowa S"] --> X["X = x + S + eX"]
+ A --> Y["Y = y + S + eY"]
+ B["Składowa odrębna eX"] --> X
+ C["Składowa odrębna eY"] --> Y
+ X --> D["D = Y - X"]
+ Y --> D
+ D --> E["Wspólna składowa addytywna znosi się w różnicy"]
+ D --> F["Odrębne składniki pozostają"]
+```
+
+**Podpis i alt:** autorski diagram. Dwie wartości X i Y zawierają wspólny składnik S oraz odrębne składniki eX i eY. Przy założeniu dokładnie tego samego addytywnego wpływu S w obu równaniach składnik ten znika z różnicy. Wpływy odrębne pozostają. To model algebraiczny, nie schemat urządzenia, kalibracji ani postępowania laboratoryjnego. Nie przedstawia wszystkich rzeczywistych źródeł niepewności.
+
+W innych sytuacjach wspólny składnik może działać proporcjonalnie, mieć inne współczynniki w obu równaniach lub zmienić się między pomiarami. Wówczas może pozostać część wspólnej niepewności. Nie wolno usuwać jej z obliczeń tylko dlatego, że w metadanych obu kart pojawia się taka sama nazwa wzorca.
+
+##### C. ✍️ Rozwiązany przykład: dwie kartki z tą samą liczbą niepewności
+
+Odczytaj fikcyjny zestaw M. Karta X zawiera wartość 20 J, karta Y wartość 26 J. Model dydaktyczny przewiduje niepewność standardową wspólnego składnika S równą 3 J i dwóch odrębnych składników eX oraz eY równą 4 J każdy. Składniki S, eX i eY traktujemy zgodnie z zadaniem jako wzajemnie niezależne. Są to założenia autora zadania, nie wartości z rzeczywistego laboratorium.
+
+| Wielkość | Zapis | Niepewność składowa |
+| --- | --- | ---: |
+| X | x + S + eX | S: 3 J; eX: 4 J |
+| Y | y + S + eY | S: 3 J; eY: 4 J |
+| D | Y − X | Wspólny S redukuje się algebraicznie |
+
+**Krok 1.** Oblicz różnicę wartości. D = 26 J − 20 J = 6 J. Znaki odnoszą się do odejmowania, nie do kierunku procesu chorobowego. Nie przypisujemy punktom żadnej daty biologicznej.
+
+**Krok 2.** Oblicz niepewność standardową każdego wyniku. Dla X mamy u(X) = √(3² + 4²) J = 5 J. Dla Y analogicznie u(Y) = 5 J. Każda liczba z osobna zawiera udział niepewności wspólnego składnika.
+
+**Krok 3.** Wstaw model do różnicy. D = y + S + eY − x − S − eX = y − x + eY − eX. Niepewność standardowa różnicy wynosi √(4² + 4²) J = √32 J, czyli około 5,66 J. Wyłącznie dla tego modelu znosi się S; nie oznacza to, że znika niepewność wyników X i Y.
+
+**Krok 4.** Zweryfikuj wynik drugim sposobem. Kowariancja w modelu powstaje wskutek wystąpienia tej samej zmiennej S z takim samym współczynnikiem. Wynosi 9 J². Podstawiając do wzoru, mamy u(D) = √(25 + 25 − 18) J = √32 J. Zapis r = 9/25 = 0,36 dobrze pokazuje, dlaczego wspólny składnik nie oznacza pełnej korelacji wszystkich źródeł niepewności.
+
+**Krok 5.** Zmień tylko założenie o źródłach niepewności. W innej fikcyjnej karcie zapisano, że każde z X i Y ma własny odrębny składnik o niepewności standardowej 3 J. Pozostałe wartości są identyczne. W tym modelu kowariancja wynosi zero. u(D) = √(25 + 25) J = √50 J, około 7,07 J. Zapisane wartości 20 J i 26 J oraz pojedyncze u = 5 J nie zmieniły się, natomiast niepewność różnicy już tak. Same u(X) i u(Y) nie określają więc jednoznacznie niepewności różnicy.
+
+**Krok 6.** Zredaguj notatkę. „Na podstawie jawnego modelu M różnica wynosi 6 J, niepewność standardowa w modelu wspólnym około 5,66 J, a w wariancie rozłącznych źródeł około 7,07 J. Porównanie dotyczy wielkości matematycznych. Nie ustalono żadnego stanu biologicznego”. Gdyby nie podano informacji o wspólności składnika, należałoby wskazać, że niepewność różnicy nie została rozstrzygnięta. Wolno przedstawić obydwa warianty jako scenariusze, ale nie jeden jako ustalony fakt.
+
+##### D. 🧩 Samodzielna praktyka: cztery stacje papierowe
+
+**Stacja 1. Znak w modelu.** Karta A zawiera X = 30 J, u(X) = 4 J i Y = 36 J, u(Y) = 4 J. Przedstawiono trzy alternatywne modele: r = 0, r = +0,5, r = −0,5. Oblicz D, a następnie u(D) w każdej opcji. Ułóż modele od najmniejszej do największej niepewności różnicy. Wyjaśnij, dlaczego zmiana znaku kowariancji prowadzi do innego wyniku, mimo że dodawane wariancje X i Y pozostają takie same. Powtórz rozumowanie dla sumy Z = Y + X. W zadaniu nie przypisuje się żadnego modelu rzeczywistemu procesowi analitycznemu.
+
+**Stacja 2. Nie każda wspólność znika.** Poniżej dwa modele kartek. W obu S jest jedną wspólną, abstrakcyjną wielkością o u(S) = 2 J; niezależne składniki eX i eY mają po 3 J. Wszystkie niewymienione zależności między składnikami są zerowe.
+
+| Model | X | Y |
+| --- | --- | --- |
+| B1 | x + S + eX | y + S + eY |
+| B2 | x + S + eX | y + 2S + eY |
+
+Rozpisz D w każdym wariancie, policz u(D) i objaśnij, co stało się ze składnikiem S. Jaki błąd popełniałaby osoba, która usunęłaby S w obu przypadkach, bo „skoro jest wspólny, to znika”? Następnie zapisz dwa pytania do autora fikcyjnego raportu: czy współczynnik wpływu wspólnej wielkości jest równy i czy model obejmuje tę samą fazę pomiaru. Nie przedstawiaj tych pytań jako gotowej procedury ustalania niepewności w laboratorium.
+
+**Stacja 3. Co znaczy symbol ±?** Dwa fikcyjne raporty P i Q dotyczą tej samej abstrakcyjnej wielkości w tej samej jednostce. P podaje 12 J ± 4 J z opisem „niepewność rozszerzona, k = 2”. Q podaje 16 J ± 3 J z opisem „niepewność standardowa”. Trzecia kartka R zawiera 16 J ± 3 J bez informacji, co znaczy ±. W zadaniu przyjmujemy, że dla P zastosowano U = k × u. W obliczeniu dotyczącym P i Q autor modelu wyraźnie zakłada niezależność.
+
+1. Przelicz u(P) i u(Q) na te same typy niepewności.
+2. Oblicz różnicę Q − P i jej u wyłącznie w podanym modelu.
+3. Oceń, czy R może zastąpić Q bez dodatkowych informacji.
+4. Napisz, dlaczego taki sam wygląd pola w raporcie nie gwarantuje równoważności definicji.
+5. Wyjaśnij, czy nakładanie się przedziałów P i Q, wykreślonych bez ujednolicenia rodzaju niepewności, może być rozstrzygającym dowodem o zmianie biologicznej.
+
+**Stacja 4. Raporty identyczne i kopia.** W fikcyjnym folderze znajduje się tabela:
+
+| Raport | Wartość i niepewność standardowa | Identyfikator obserwacji | Źródło |
+| --- | --- | --- | --- |
+| K1 | 25 J, 4 J | O-A | Karta pierwotna |
+| K2 | 25 J, 4 J | O-A | Kopia tej samej karty |
+| K3 | 30 J, 4 J | O-B | Druga obserwacja; zależność niepewności od O-A nieustalona |
+| K4 | 30 J, 4 J | O-C | Inna wielkość mierzona, mimo tej samej jednostki |
+
+Wybierz prawidłowe stwierdzenia: czy K1 i K2 stanowią dwa niezależne pomiary? Czy K1 i K3 można odejmować w modelu tej samej wielkości, jeśli nie ustalono kowariancji? Czy K1 i K4 można porównywać wyłącznie na podstawie wspólnej jednostki? Przygotuj trzyzdaniową notatkę, która oddzieli identyfikator zdarzenia od identyfikatora dokumentu, różnicę liczbową od niepewności różnicy i tożsamość wielkości od zgodności jednostek.
+
+Dopisek scenariusza „osoba wymaga natychmiastowej fachowej pomocy” oznacza, że kończenie ćwiczenia i uzupełnianie brakujących pól nie ma pierwszeństwa. Nie podejmuj żadnej decyzji klinicznej i nie wskazuj sposobów samodzielnej interwencji.
+
+##### E. ✅ Klucz odpowiedzi
+
+**Stacja 1:** D = 6 J. Przy niezależności u(D) = √32 J, około 5,66 J. Przy r = +0,5 kowariancja wynosi 8 J², więc u(D) = √16 J = 4 J. Przy r = −0,5 kowariancja wynosi −8 J², zatem u(D) = √48 J, około 6,93 J. Dodatnia kowariancja daje najmniejszą, ujemna największą niepewność różnicy. W sumie znak wyrazu kowariancji jest przeciwny: u(Z)² = u(Y)² + u(X)² + 2cov(X,Y). Zatem odpowiednio 5,66 J, 6,93 J, 4 J. Nie istnieje ogólna zasada, że korelacja zawsze zwiększa lub zawsze zmniejsza niepewność wyniku złożonego. Zależy to od modelu.
+
+**Stacja 2:** B1: D = y − x + eY − eX, u(D) = √18 J, około 4,24 J. B2: D = y − x + S + eY − eX, u(D) = √(4 + 9 + 9) J = √22 J, około 4,69 J. Składnik S znika całkowicie tylko w B1. W B2 jego współczynniki są różne, dlatego pozostaje jeden udział. Pytanie o wspólne źródło bez pytania o współczynnik wpływu jest niewystarczające.
+
+**Stacja 3:** u(P) = 4 J/2 = 2 J, u(Q) = 3 J. Q − P = 4 J, u(Q − P) = √13 J, około 3,61 J przy założeniu niezależności. Nie znamy definicji ± w R, więc nie możemy utożsamiać jej z u(Q). Nie można rozstrzygać zmiany biologicznej na podstawie położenia nakreślonych przedziałów, nawet gdyby oba miały tę samą konwencję, ponieważ model nie zawiera informacji o zmienności biologicznej i okolicznościach klinicznych. Dopuszczalny wniosek ogranicza się do matematycznego przykładu.
+
+**Stacja 4:** K1 i K2 są tą samą obserwacją zapisaną w dwóch dokumentach, nie dwoma niezależnymi danymi. Gdy potwierdzono tożsamość wielkości mierzonej, różnica między K1 i K3 wynosi 5 J, ale niepewność różnicy pozostaje nieustalona na podstawie dostępnych metadanych. K4 odnosi się do odrębnej wielkości, więc wspólna jednostka nie wystarcza do porównania. Poprawna notatka: „K2 jest kopią O-A, nie stanowi odrębnego pomiaru. Dla O-A i O-B można opisać różnicę liczbową przy zachowanej definicji wielkości, lecz zależność składników niepewności nie została ustalona. O-C dotyczy innej wielkości i nie włączono jej do porównania”. W sytuacji nagłej priorytet ma fachowa pomoc.
+
+| Kryterium | Punkty |
+| --- | ---: |
+| Stacja 1: cztery poprawne obliczenia oraz wpływ znaku w różnicy i sumie | 6 |
+| Stacja 2: oba modele, wyniki, uzasadnienie i pytania | 6 |
+| Stacja 3: właściwe typy niepewności, różnica, ograniczenie R, brak wniosków klinicznych | 6 |
+| Stacja 4: odrębność obserwacji, model, jednostka, notatka i pierwszeństwo bezpieczeństwa | 6 |
+| Razem | 24 |
+
+Punkty dotyczą wyłącznie wiedzy z modelu papierowego. Stwierdzenie, że fikcyjne obliczenie umożliwia diagnozę, wymaga poprawienia zadania niezależnie od punktacji.
+
+##### F. 🎮 Specyfikacja H5P (nieoperacyjna)
+
+Question Set, cztery pytania jednokrotnego wyboru z tekstową alternatywą, po 1 punkcie, możliwość powtórki po feedbacku, bez limitu czasu. Nie potwierdzono zgodnego wzorca pakietu i manifestu w tym kursie, dlatego poniższa tabela jest pełną specyfikacją merytoryczną, nie działającą treścią H5P. Nie tworzono pliku .h5p ani nie importowano do Moodle.
+
+| Pytanie | Poprawna odpowiedź i feedback | Dystraktor 1 i feedback | Dystraktor 2 i feedback |
+| --- | --- | --- | --- |
+| Co dzieje się ze wspólnym addytywnym S w D = Y − X, gdy oba współczynniki wynoszą 1? | Znosi się w D; nadal wpływa na X i Y | Znika ze wszystkich wyników; mylisz wynik i różnicę | Zwiększa się dwukrotnie; taki model dotyczyłby sumy |
+| Czy taka sama platforma gwarantuje r = +1? | Nie, potrzebna jest wiedza o składnikach modelu | Tak, platforma gwarantuje pełną zależność; brak uzasadnienia | Nie, zatem r = 0; nieznana zależność nie oznacza zera |
+| Czy każda wartość ± jest u? | Nie, trzeba znać definicję i k, jeśli stosowano U | Tak, zapis zawsze oznacza u; nie uwzględnia różnych konwencji | Tak, jeśli jednostka jest ta sama; jednostka nie definiuje typu niepewności |
+| Co daje model D i u(D) bez danych biologicznych? | Opis różnicy w modelu metrologicznym | Rozpoznanie choroby; model nie obejmuje stanu zdrowia | Wniosek o konieczności leczenia; brak uprawnionego uzasadnienia |
+
+##### G. Źródła, grafiki i multimedia
+
+- [M1] JCGM 100:2008, *Guide to the expression of uncertainty in measurement*, § 5.2 [model ze skorelowanymi wejściami](https://www.iso.org/sites/JCGM/GUM/JCGM100/C045315e-html/C045315e_FILES/MAIN_C045315e/05_e.html). Publikacja międzynarodowych organizacji metrologicznych. Link do oficjalnej treści; nie kopiujemy grafiki ani tekstu.
+- [M2] JCGM GUM-1:2023, [wprowadzenie do GUM](https://www.bipm.org/documents/20126/2071204/JCGM_GUM-1.pdf/74e7aa56-2403-7037-f975-cd6b555b80e6?version=2.1). Znaczenie jawnych zależności w modelu oraz rodzaju niepewności.
+- [M3] JCGM 200:2012, [International Vocabulary of Metrology (VIM)](https://www.bipm.org/documents/20126/2071204/JCGM_200_2012.pdf/f0e1ad45-d337-bbeb-53a6-15fe649d0ff1?download=true&version=1.8). Terminologia niepewności standardowej i złożonej oraz budżetu; publiczny dokument, prawa do treści zastrzeżone.
+
+Autorski diagram i przykłady nie odtwarzają ilustracji źródłowych. Metadane publicznych multimediów sprawdzono 26.12.2026; materiałów nie odtwarzano, nie potwierdzono licencji do powtórnego wykorzystania całych nagrań. Poniższe odnośniki są uzupełnieniem terminologii metrologicznej, nie instrukcjami pracy klinicznej.
+
+| Autor i materiał | Język, data | Zastosowanie |
+| --- | --- | --- |
+| Piotr Burnos, [AGH – Metrologia – Ćw. 2: Niepewność pomiaru](https://www.youtube.com/watch?v=wn1y7Y1q8bY) | PL, publikacja 01.12.2018 | Pojęcia błędu i niepewności; publiczny wykład, licencja niepotwierdzona. |
+| Eurachem, Ricardo Bettencourt da Silva (Universidade de Lisboa), [Evaluating the recovery component of measurement uncertainty](https://www.youtube.com/watch?v=fcPd8IbVT7U) | EN, Portugalia, 11.12.2022 | Kontekst składowych niepewności, nie praktyka laboratoryjna kursanta; publiczne nagranie webinaru, licencja całości niepotwierdzona. |
+| Eurachem, Michael Koch (Universität Stuttgart), [Implementing Measurement Uncertainty in Excel](https://www.youtube.com/watch?v=vA86CeCoZqQ) | EN, Niemcy, 14.12.2022 | Przykład prezentowania budżetu niepewności; publiczne nagranie, licencja całości niepotwierdzona. Nie trzeba instalować ani pobierać oprogramowania, aby rozwiązać ćwiczenia. |
+
+Prowadzący sprawdza aktualność źródeł metrologicznych, znaczenie stosowanych terminów, dostępność linków i poprawność renderowania przed wykorzystaniem fragmentu na zajęciach.
+
 ### 10.2. Zmienność biologiczna
 
 Zmienność biologiczna obejmuje:
