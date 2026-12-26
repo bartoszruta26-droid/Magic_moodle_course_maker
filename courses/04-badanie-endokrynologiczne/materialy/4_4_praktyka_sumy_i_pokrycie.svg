@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580" role="img" aria-labelledby="t d">
+<title id="t">Nakładają się zakresy A+B oraz B+C</title>
+<desc id="d">A 5, B 4, C 3. S1 A+B=9, S2 B+C=7, pełna suma 12. S1+S2=16 odjąć 12 daje B=4.</desc>
+<rect width="900" height="580" rx="20" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#142436">
+<text x="40" y="52" font-size="30" font-weight="bold">Suma dokumentów a pokrycie pól</text>
+<text x="40" y="82" font-size="18">Model fikcyjnych papierowych kopert</text>
+<rect x="70" y="116" width="240" height="136" rx="14" fill="#e1eff8"/>
+<rect x="330" y="116" width="240" height="136" rx="14" fill="#fff1d9"/>
+<rect x="590" y="116" width="240" height="136" rx="14" fill="#e4f3e8"/>
+<text x="90" y="152" font-size="24">A</text><text x="350" y="152" font-size="24">B</text><text x="610" y="152" font-size="24">C</text>
+<text x="175" y="211" font-size="46">5</text><text x="435" y="211" font-size="46">4</text><text x="695" y="211" font-size="46">3</text>
+<path d="M70 282H570" stroke="#24698b" stroke-width="8"/>
+<text x="75" y="307" font-size="22">S1: A+B = 9</text>
+<path d="M330 335H830" stroke="#a46413" stroke-width="8"/>
+<text x="335" y="360" font-size="22">S2: B+C = 7</text>
+<path d="M70 390H830" stroke="#2e7752" stroke-width="8"/>
+<text x="75" y="416" font-size="22">T: A+B+C = 12</text>
+<rect x="70" y="450" width="760" height="84" rx="12" fill="#fff"/>
+<text x="90" y="485" font-size="25">S1+S2−T = 16−12 = B = 4</text>
+<text x="90" y="515" font-size="18">Wspólne pole B zostało policzone dwukrotnie.</text>
+<text x="40" y="558" font-size="15">Autorski diagram dydaktyczny • 2026</text>
+</g>
+</svg>

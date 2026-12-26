@@ -1,0 +1,71 @@
+::ENDO_FORM_04_04_01_POKRYCIE::A+B oraz B+C dodano. Co otrzymano? {
+=A plus dwa B plus C#Wspólny składnik liczony dwa razy
+~A plus B plus C#Pomija nadmiar B
+~Dwa A plus dwa C#B nie jest usunięte
+}
+
+::ENDO_FORM_04_04_02_ZERO::Co oznacza 0 w tabeli pokrycia? {
+=Zakres nie obejmuje pola#To współczynnik, nie liczba żetonów
+~Liczba żetonów zero#To nie wynika z zakresu
+~Błąd raportu#Nieobecność w zakresie może być zamierzona
+}
+
+::ENDO_FORM_04_04_03_A::P ma A+B równe 10 i B+C równe 8. Czy B jest wyznaczone? {
+=Nie#Wiele wariantów spełnia obie sumy
+~Tak, osiem#To górna granica
+~Tak, osiemnaście#To suma raportów
+}
+
+::ENDO_FORM_04_04_04_SUMA::P dodatkowo ma pełną sumę 13. Ile wynosi B? {
+=Pięć#Osiemnaście minus trzynaście
+~Trzy#To C
+~Dwa#To B w innym wariancie
+}
+
+::ENDO_FORM_04_04_05_B::R ma A+B równe 7 oraz C+D równe 11. Pełna suma? {
+=Osiemnaście#Zakresy rozłączne i pełne
+~Jedenaście#To część
+~Cztery#Różnica nie jest pełną sumą
+}
+
+::ENDO_FORM_04_04_06_V::R ma też B+C równe 8. Ile A+D? {
+=Dziesięć#Osiemnaście minus osiem
+~Osiem#To B+C
+~Nie można ustalić#Suma jest wyznaczona mimo nieznanych składowych
+}
+
+::ENDO_FORM_04_04_07_T::T: A+B 7, B+C 5, A+C 8. Pełna suma? {
+=Dziesięć#Suma raportów podzielona przez dwa
+~Dwadzieścia#Każde pole policzono dwa razy
+~Osiem#To częściowa suma
+}
+
+::ENDO_FORM_04_04_08_DZIEDZINA::T prim ma rozwiązanie 5,5 i 1,5 i 3,5. Co wynika? {
+=Nie spełnia całkowitości żetonów#Równania rzeczywiste są spełnione
+~Równania są sprzeczne w rzeczywistych#Rozwiązanie istnieje
+~Zaokrąglenie rozwiązuje problem#Zmienia sumy
+}
+
+::ENDO_FORM_04_04_09_Z::T wymaga pełnej sumy 10. Czwarta karta mówi 11. Co wynika? {
+=Sprzeczność warunków#Nie można spełnić obu
+~Wiele odpowiedzi#Nie istnieje wspólne rozwiązanie
+~Wiadomo która karta błędna#Przyczyna nie jest podana
+}
+
+::ENDO_FORM_04_04_10_ZALEZNA::Karta W podaje dwa razy pierwsze równanie. Co dodaje? {
+=Zależny zapis#Nie rozdziela składowych
+~Jednoznaczność A i B#Ten sam warunek nie wystarcza
+~Nowe pole#Zakres jest już znany
+}
+
+::ENDO_FORM_04_04_11_WERSJA::T ma nieznaną wersję. Co wolno z niej obliczyć? {
+=Warunkowy wariant#Najpierw trzeba potwierdzić zgodność
+~Bezwarunkowo składowe#Wersje mogą się różnić
+~Nic nawet hipotetycznie#Możliwe jest jawne założenie
+}
+
+::ENDO_FORM_04_04_12_KOPIA::R jest kopią karty A+B. Co pozostaje wspólne? {
+=Identyfikator źródłowy i zakres#Dokument może mieć inny numer
+~Nowy niezależny zakres#To kopia
+~Nic#Pochodzenie musi pozostać opisane
+}
