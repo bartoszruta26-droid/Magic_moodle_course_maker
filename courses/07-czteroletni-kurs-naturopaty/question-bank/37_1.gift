@@ -1,0 +1,71 @@
+::NATU_37_01_01::Ile elementów ma potwierdzone D O T w A {
+=Siedem#Suma przecięć sześciu kart
+~Osiem#To suma T
+~Sześć#To potwierdzone F
+}
+
+::NATU_37_01_02::Ile kart ma choć jeden możliwy plan w A {
+=5/6#A3 nie ma przecięcia
+~7/6#Siedem to liczba elementów
+~6/6#A3 nie ma dostępności P
+}
+
+::NATU_37_01_03::Ile wykonanych elementów potwierdzono w A {
+=Sześć#Suma potwierdzonych F
+~Siedem#To potwierdzony plan
+~Osiem#To suma wyborów
+}
+
+::NATU_37_01_04::Czemu A3 nie ma potwierdzonego planu P {
+=Brak dostępności P#P jest oferowane i wybrane ale nie D
+~Odmowa P#P wybrano
+~Brak wyboru P#P ma T
+}
+
+::NATU_37_01_05::Ile kart wybrało cały S w B v1 {
+=1/5#B1 wybrała K i R
+~4/5#To przynajmniej jeden element S
+~0/5#B1 wybrała oba
+}
+
+::NATU_37_01_06::Czy v1 potwierdza S prim {
+=Nie w żadnej karcie#Nowe W nie zostało wybrane
+~Tak w B1#B1 ma tylko K i R
+~Tak we wszystkich#Brak W
+}
+
+::NATU_37_01_07::Ile kart ma komplet S prim po v2 {
+=0/5#Nikt nie wybrał K R W razem
+~3/5#To co najmniej dwa
+~4/5#To dowolny element
+}
+
+::NATU_37_01_08::Kto wybrał W w v2 B {
+=B2#B2 wybrała K W
+~B1#B1 W niewybrane
+~B5#B5 ma U
+}
+
+::NATU_37_01_09::Jaki status ma R w t2 C {
+=Wycofane#Jawnie wycofano R
+~Nadal potwierdzone#T1 nie obowiązuje bez zmiany
+~Nieustalone#Jest informacja o wycofaniu
+}
+
+::NATU_37_01_10::Jaki status ma W w t2 C {
+=Nieustalone#Brak deklaracji
+~Potwierdzone#Propozycja nie jest wyborem
+~Jawnie niewybrane#Brak odmowy
+}
+
+::NATU_37_01_11::Co oznacza W w t3 F {
+=Wpis wykonania poza potwierdzonym wyborem#F i wybór są różnymi stanami
+~Dowód wyboru W#Brakuje deklaracji
+~Automatyczna odmowa W#Brak zapisu odmowy
+}
+
+::NATU_37_01_12::Jak traktować t4 C {
+=Nierozstrzygnięty konflikt zapisu#Brak autora i statusu korekty
+~Automatyczną korektę t3#Nie potwierdzono zakresu
+~Usunąć t3#Historia jest potrzebna
+}

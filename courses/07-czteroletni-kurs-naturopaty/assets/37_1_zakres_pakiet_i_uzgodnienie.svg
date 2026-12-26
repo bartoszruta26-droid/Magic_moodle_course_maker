@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<title id="title">Cztery warstwy wyboru</title><desc id="desc">Dostęp, propozycja, wybór i wykonanie to różne stany. S prim zawiera nowy element, wykonanie nie potwierdza wyboru.</desc>
+<rect width="1000" height="500" rx="24" fill="#eef5f7"/>
+<text x="50" y="58" font-family="sans-serif" font-size="32" fill="#142b42" font-weight="bold">DOSTĘP • WYBÓR • WYKONANIE</text>
+<g font-family="sans-serif" fill="#fff">
+<rect x="45" y="100" width="430" height="140" rx="18" fill="#23536e"/><text x="70" y="145" font-size="26" font-weight="bold">1 DOSTĘP</text><text x="70" y="182" font-size="22">A3: P wybrane, brak D</text><text x="70" y="211" font-size="18">Nie oznacza odmowy</text>
+<rect x="525" y="100" width="430" height="140" rx="18" fill="#275f61"/><text x="550" y="145" font-size="26" font-weight="bold">2 OFERTA</text><text x="550" y="182" font-size="22">S = K,R; S′ = K,R,W</text><text x="550" y="211" font-size="18">Nowy element ≠ wcześniejszy wybór</text>
+<rect x="45" y="270" width="430" height="140" rx="18" fill="#5a477f"/><text x="70" y="315" font-size="26" font-weight="bold">3 WYBÓR</text><text x="70" y="352" font-size="22">C t2: K potwierdzone</text><text x="70" y="381" font-size="18">R wycofane; W nieustalone</text>
+<rect x="525" y="270" width="430" height="140" rx="18" fill="#8b4d37"/><text x="550" y="315" font-size="26" font-weight="bold">4 WYKONANIE</text><text x="550" y="352" font-size="22">F t3 i t4: konflikt</text><text x="550" y="381" font-size="18">Zachowaj ślad i brak rozstrzygnięcia</text>
+</g>
+<text x="50" y="460" font-family="sans-serif" font-size="18" fill="#142b42">Papierowa gra plastyczna • opracowanie własne</text>
+</svg>
