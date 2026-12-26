@@ -243,6 +243,23 @@ Pytanie o znaczenie zmiany dla osoby jest inne niż pytanie, czy mała różnica
 
 Bank roboczy: 12 pytań GIFT z informacją zwrotną **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**. Pytania dotyczą interpretacji obserwacji, jednostek i decyzji o bezpieczeństwie; nie zastępują kompetencji klinicznych.
 
+## 16.9.16. Zadanie podwójne: wynik ruchowy i poznawczy należy zapisać osobno
+
+Jednoczesna aktywność poznawcza może zmieniać sposób chodu. Nie oznacza to, że każdą osobę trzeba poddać dodatkowej próbie. W badaniu Lee i Park (Korea Południowa, 2018) porównano m.in. różnie określone priorytety zadania u ośmiu osób z łagodnymi zaburzeniami poznawczymi i ośmiu osób bez takich zaburzeń.¹⁶ Mała próba i konkretny sposób badania ograniczają uogólnianie. Kanadyjskie opracowanie CCNA zwraca uwagę na potrzebę uwzględnienia zmian zarówno wyniku ruchowego, jak i poznawczego.¹⁷ W tej stacji analizujemy wyłącznie fikcyjne, zapisane już dane; nie wykonujemy chodu z dodatkowym obciążeniem, nie odbieramy pomocy i nie ustalamy progów diagnostycznych.
+
+| Karta | Dane syntetyczne | Klucz interpretacyjny |
+|---|---|---|
+| DP1 | Prędkość pojedynczego zadania 1,00 m/s; podwójnego 0,80 m/s | Względna różnica względem pojedynczego wynosi 20% |
+| DP2 | 10 poprawnych odpowiedzi w zadaniu pojedynczym, 8 w podwójnym, jednakowy czas i zasady | Względna różnica liczby poprawnych odpowiedzi 20%; nie jest wynikiem chodu |
+| DP3 | W obu sytuacjach 0,80 m/s, ale odpowiedzi poprawnych jest mniej | Brak różnicy prędkości nie dowodzi braku zmiany wykonania poznawczego |
+| DP4 | Prędkości jednakowe, lecz w jednej karcie nie podano instrukcji dotyczącej priorytetu | Nie potwierdzono porównywalności warunków |
+| DP5 | W zadaniu pojedynczym nie uzyskano żadnej wartości | Nie wyliczaj względnego kosztu zadania bez właściwego mianownika |
+| DP6 | Dodatkowe zadanie przerwano ze względu na bezpieczeństwo | Zachowaj status przerwania i nie przypisuj wyniku całej próbie |
+
+Przy DP1 stosujemy w ćwiczeniu konwencję dodatniego kosztu pogorszenia: (1,00 − 0,80)/1,00 × 100% = 20%. Dla wyniku poznawczego DP2 (10 − 8)/10 × 100% = 20%. Wartości są równe liczbowo, ale nie opisują tej samej wielkości. Zawsze podawaj definicję miary i znak; inne publikacje mogą stosować odmienną konwencję. Nie wyliczaj ilorazu dla mianownika równego zero. Nie uśredniaj dwóch procentów jako uniwersalnego wyniku neurologicznego. Obserwator potwierdza, czy uczestnik odróżnił czas, liczbę odpowiedzi, prędkość i warunki zadania.
+
+Na karcie przekazu wpisz osobno zastosowaną instrukcję, stan ukończenia oraz dostępność każdego wyniku. Nie przeprowadzaj powtórki bardziej wymagającej próby jedynie w celu uzyskania brakującej liczby. Gdy pojawia się nagłe pogorszenie, stosujemy bramkę bezpieczeństwa z 16.9.2. Ocena uczestnika dotyczy rzetelnej interpretacji zapisu, nie diagnozy zaburzeń poznawczych lub ryzyka upadku.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Natural Gait](https://neurologicexam.med.utah.edu/adult/html/gait_normal.html#02), University of Utah i współtwórcy, *Adult NeuroLogic Exam*. Sprawdzono indywidualną sekcję i angielski opis 4 grudnia 2026 r. W opisie odróżnij krok zwykły od warunków porównywania. Wariant tekstowy: przykład A–B i tabela w 16.9.3. Nie jest to polska norma tempa, wskazanie do próby ani próg samodzielności. Odtwarzanie, napisy i język ścieżki niesprawdzone; materiał podlinkowano bez kopiowania.⁴
@@ -273,3 +290,6 @@ Bank roboczy: 12 pytań GIFT z informacją zwrotną **(plik źródłowy dla prow
 13. Bendszus M, Wessig C, Reiners K, Bartsch AJ, Solymosi L, Koltzenburg M. MR imaging in the differential diagnosis of neurogenic foot drop. AJNR Am J Neuroradiol. 2003;24(7):1283–1289. [PubMed](https://pubmed.ncbi.nlm.nih.gov/12917113/). Badanie specjalistycznej grupy, bez ekstrapolacji do przesiewu.
 14. Stanford Medicine 25. Gait Abnormalities; Gaits Examination [Internet; cyt. 2026 gru 4]. [Publikacja i tekst wystąpienia](https://stanfordmedicine25.stanford.edu/the25/gait.html), [YouTube](https://www.youtube.com/watch?v=FFki8FtaByw). Przykłady dydaktyczne, bez traktowania ich jako samodzielnych kryteriów diagnostycznych.
 15. Cheng DKY, Dagenais M, Alsbury-Nealy K, Legasto JM, Scodras S, Aravind G, et al. Distance-limited walk tests post-stroke: a systematic review of measurement properties. NeuroRehabilitation. 2021;48(4):413–439. doi:10.3233/NRE-210026. [PubMed](https://pubmed.ncbi.nlm.nih.gov/33967070/), [errata](https://pubmed.ncbi.nlm.nih.gov/36120794/).
+
+16. Lee J, Park S. Effects of a priority-based dual task on gait velocity and variability in older adults with mild cognitive impairment. J Exerc Rehabil. 2018;14(6):993–997. doi:10.12965/jer.1836402.201. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30656160/). Korea Południowa, abstrakt EN; weryfikacja 26.12.2026.
+17. Canadian Consortium on Neurodegeneration in Aging. Guidelines for Gait Assessments in the CCNA. [Pełny tekst PMC](https://pmc.ncbi.nlm.nih.gov/articles/PMC6028168/). EN, 2018; weryfikacja 26.12.2026. Użyto do rozróżnienia domen wyniku, nie jako instrukcji samodzielnej próby.
