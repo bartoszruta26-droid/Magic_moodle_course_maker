@@ -5839,7 +5839,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 101.4. Sakramenty inicjacji
 - Plik: `101_04_sakramenty_inicjacji.md`
-- Status: materiał praktyczny w rozbudowie (911 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- Status: materiał praktyczny w rozbudowie (1505 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](101_04_sakramenty_inicjacji.md)
 - [H5P do pilotażu](h5p/101_04_mapa_inicjacji.h5p)
 
