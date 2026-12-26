@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Cztery pola odniesienia informacji</title>
+<desc id="desc">K kontekst K1, O materiał B, C opis liniowy L, W status T. Zdanie: w katalogu K1, materiał B ma potwierdzony opis liniowy. Sama litera T nie określa obiektu ani cechy, a brak odpowiedzi nie oznacza odmowy.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="84" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="36" y="37" font-size="26" font-weight="bold" fill="#fff">Od komórki do jednoznacznego zdania</text>
+<text x="36" y="64" font-size="17" fill="#fff">Fikcyjny katalog K1 — nie dokument medyczny</text>
+<g stroke="#71839a" stroke-width="2" fill="#fff"><rect x="36" y="112" width="212" height="142" rx="14"/><rect x="261" y="112" width="212" height="142" rx="14"/><rect x="486" y="112" width="212" height="142" rx="14"/><rect x="711" y="112" width="212" height="142" rx="14"/></g>
+<g font-size="23" font-weight="bold"><text x="54" y="151">K — kontekst</text><text x="279" y="151">O — obiekt</text><text x="504" y="151">C — cecha</text><text x="729" y="151">W — wartość</text></g>
+<g font-size="20"><text x="54" y="188">Katalog K1</text><text x="279" y="188">Materiał B</text><text x="504" y="188">Opis liniowy</text><text x="729" y="188">T</text></g>
+<g font-size="16"><text x="54" y="222">Jaka wersja?</text><text x="279" y="222">Który materiał?</text><text x="504" y="222">Która właściwość?</text><text x="729" y="222">Potwierdzono</text></g>
+<rect x="36" y="278" width="888" height="106" rx="14" fill="#e1edef" stroke="#71839a" stroke-width="2"/>
+<text x="56" y="320" font-size="24" font-weight="bold">K1 — materiał B — opis liniowy — T</text>
+<text x="56" y="352" font-size="19">W katalogu K1, materiał B ma potwierdzony opis liniowy.</text>
+<rect x="36" y="406" width="888" height="102" rx="14" fill="#fff" stroke="#71839a" stroke-width="2"/>
+<text x="56" y="442" font-size="23" font-weight="bold">Sama litera T nie zachowuje odniesienia.</text>
+<text x="56" y="472" font-size="19">Nie wiadomo, którego materiału, cechy ani wersji dotyczy.</text>
+<rect x="36" y="536" width="888" height="68" rx="12" fill="#183c62"/>
+<text x="56" y="565" fill="#fff" font-weight="bold" font-size="21">B = brak danych, nie odmowa ani brak zdolności.</text>
+<text x="56" y="589" fill="#fff" font-size="17">Oceniaj przekaz, nie osobę.</text>
+</g></svg>
