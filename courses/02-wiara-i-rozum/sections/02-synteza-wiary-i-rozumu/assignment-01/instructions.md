@@ -133,6 +133,21 @@ W [Summa theologiae I, q. 1, a. 8](https://www.newadvent.org/summa/1001.htm) [2]
 Ćwiczenie jest przygotowaniem, nie dodatkowym składnikiem oceny ani gotową pracą zaliczeniową. Wybierz następnie własny fragment, przygotuj kartę rekonstrukcji i popraw jeden błąd na podstawie rubryki z §6. Źródła [1]–[3] ponownie odczytano 26.12.2026.
 
 
+## 9. Pracownia: kontrola zakresu argumentu i dwóch języków źródłowych
+
+W [Summa contra Gentiles, I, rozdział 7](https://www.corpusthomisticum.org/scg1001.html) [1] odszukaj akapity 1–3. Zapisz własnymi słowami, kiedy autor odwołuje się do zasad poznania naturalnego, a kiedy do przekonania o Bożym źródle prawdy. Nie przedstawiaj drugiego poziomu jako poglądu, który rozmówca musi podzielać, aby móc sprawdzić strukturę wywodu. Zestaw to z polską wersją [Fides et ratio, nr 34 i 43–44](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [3]. Łaciński tekst i encyklika po polsku reprezentują odmienne gatunki i epoki; nie są dwoma przekładami jednego utworu. Osoba bez znajomości łaciny może posłużyć się wskazanym przez prowadzącego przekładem, zapisując jego autora i wydanie, bez tworzenia pozornej kompetencji językowej.
+
+| Karta | Fragment modelowego szkicu | Zadanie recenzenta |
+|---|---|---|
+| T1 | Wniosek przypisano rozdziałowi 7, cytat pochodzi z rozdziału 3. | Ustal miejsce i zakres, nie zgaduj. |
+| T2 | Autor mówi o pewnym rodzaju poznania, student o każdym twierdzeniu naukowym. | Zawęź kwantyfikację. |
+| T3 | Własną polską parafrazę oznaczono jako cytat z łaciny. | Zmień oznaczenie i wskaż odczytany tekst. |
+| T4 | Dwa teksty mówią o jedności prawdy, lecz przyjmują różne punkty wyjścia. | Wyjaśnij podobieństwo bez utożsamiania argumentów. |
+| T5 | Kontrargument kwestionuje tylko jedną przesłankę. | Oceń właśnie tę przesłankę, nie zmieniaj tematu. |
+| T6 | Recenzent żąda deklaracji wiary przed oceną. | Przywróć kryteria merytoryczne, bez oceniania osoby. |
+
+Przygotuj trzyzdaniową notatkę recenzencką: jedno zdanie o tym, co źródło rzeczywiście uzasadnia, drugie o ograniczeniu, trzecie z pytaniem wymagającym dalszej argumentacji. W drugim przebiegu oznacz w notatce osobno rekonstrukcję autora i własny wniosek. Użyj §8 i istniejącego H5P, aby przećwiczyć kryteria; nie zastępuj samodzielnej pracy gotowym tekstem. Prowadzący ocenia zgodnie z rubryką §6, bez zmiany wagi czy konfiguracji ocen.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
