@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="500" viewBox="0 0 960 500" role="img" aria-labelledby="title desc">
+<title id="title">Ta sama wartość, dwie legendy</title><desc id="desc">Wartości 0,1,2,3. K1 daje J,J,C,C. K2 daje J,S,S,C. J i C w K1 obejmują po dwie wartości; K2 rozdziela 0, parę 1 i 2, oraz 3.</desc>
+<rect width="960" height="500" fill="#f3f6fa"/><rect width="960" height="80" fill="#183c62"/>
+<g font-family="sans-serif" font-size="26" fill="#172f47"><text x="35" y="52" fill="white" font-size="32" font-weight="bold">Te same dane – dwie legendy</text>
+<text x="35" y="145">Dane D</text><text x="35" y="235">K1</text><text x="35" y="325">K2</text>
+<g stroke="#71839a" stroke-width="2" fill="white"><rect x="250" y="100" width="145" height="65"/><rect x="420" y="100" width="145" height="65"/><rect x="590" y="100" width="145" height="65"/><rect x="760" y="100" width="145" height="65"/></g>
+<g stroke="#71839a" stroke-width="2"><rect x="250" y="190" width="145" height="65" fill="#e1f3f1"/><rect x="420" y="190" width="145" height="65" fill="#e1f3f1"/><rect x="590" y="190" width="145" height="65" fill="#183c62"/><rect x="760" y="190" width="145" height="65" fill="#183c62"/><rect x="250" y="280" width="145" height="65" fill="#e1f3f1"/><rect x="420" y="280" width="145" height="65" fill="#47767b"/><rect x="590" y="280" width="145" height="65" fill="#47767b"/><rect x="760" y="280" width="145" height="65" fill="#183c62"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="322" y="142">0</text><text x="492" y="142">1</text><text x="662" y="142">2</text><text x="832" y="142">3</text><text x="322" y="232">J</text><text x="492" y="232">J</text><text x="662" y="232" fill="white">C</text><text x="832" y="232" fill="white">C</text><text x="322" y="322">J</text><text x="492" y="322" fill="white">S</text><text x="662" y="322" fill="white">S</text><text x="832" y="322" fill="white">C</text></g>
+<text x="35" y="405">K1: J = 0 lub 1; C = 2 lub 3.</text><text x="35" y="448">K2: J = 0; S = 1 lub 2; C = 3.</text>
+<text x="35" y="480" font-size="20">Zmiana symboli nie dowodzi zmiany danych.</text></g></svg>

@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_05_07_FORM_LEGENDA_01::Co może zmienić wygląd mapy mimo identycznych danych? {
+=Reguła kodowania#Tak, K jest odrębną warstwą.
+~Wyłącznie zmiana danych#A pokazuje kontrprzykład.
+~Wartość osoby#Nie oceniamy ludzi.
+}
+
+::ENDO_05_07_FORM_LEGENDA_02::Czy J w K1 wyznacza dokładną wartość? {
+=Nie, może to być 0 lub 1#Tak, legenda dopuszcza dwie.
+~Tak, zawsze 0#Nie wykluczono 1.
+~Tak, zawsze 1#Nie wykluczono 0.
+}
+
+::ENDO_05_07_FORM_LEGENDA_03::Czy zmiana 0 na 1 w K1 zmienia symbol? {
+=Nie, symbol J pozostaje#Tak, jedna kategoria.
+~Tak, zawsze C#Obie wartości są J.
+~Tak, zawsze S#K1 nie ma S.
+}
+
+::ENDO_05_07_FORM_LEGENDA_04::Czy nazwy działów mają automatyczny porządek? {
+=Nie#Tak, nominalne etykiety.
+~Tak, według barwy#Barwa nie wyznacza porządku.
+~Tak, zawsze liczbowy#Brak skali.
+}
+
+::ENDO_05_07_FORM_LEGENDA_05::Jaki jest wynik po zamianie kolumn K2 w stacji C? {
+=1,0,3,2#Tak, otrzymano lustrzany układ.
+~0,1,2,3#To układ oryginalny.
+~Same zera#Nie wynika z przecięć.
+}
+
+::ENDO_05_07_FORM_LEGENDA_06::Czy zgodność symboli dowodzi poprawnego położenia? {
+=Nie#Tak, C jest kontrprzykładem.
+~Tak#Można pomylić pola.
+~Tak, gdy są dwie mapy#Dwie mapy nie wystarczą.
+}
+
+::ENDO_05_07_FORM_LEGENDA_07::Jaki jest pierwszy element E2 przy K3? {
+=3#Tak, J oznacza 3.
+~0#To K2.
+~2#To jedna wartość S.
+}
+
+::ENDO_05_07_FORM_LEGENDA_08::Brak legendy. Co wiesz? {
+=Znam symbole, nie ich znaczenie#Tak, nie znamy reguły.
+~Znam wszystkie wartości#Legenda jest potrzebna.
+~Znam mechanizm danych#Mapa nie ustala mechanizmu.
+}
+
+::ENDO_05_07_FORM_LEGENDA_09::Czy T1 daje położenia J i C? {
+=Nie, tylko liczbę jasnych i ciemnych pól#Tak, agregacja nie określa układu.
+~Tak, zawsze J,J,C,C#Inne układy są możliwe.
+~Tak, dokładne liczby#Brak liczb.
+}
+
+::ENDO_05_07_FORM_LEGENDA_10::Czy T2 daje dokładne D? {
+=Nie, podaje kategorie i legendę#Tak, kategoria może zawierać różne wartości.
+~Tak, zawsze 0,1,2,3#Nie rozróżniono elementów kategorii.
+~Tak, gdy barwy są różne#Barwa nie odtwarza liczby.
+}
+
+::ENDO_05_07_FORM_LEGENDA_11::Co należy dodać do koloru dla dostępności? {
+=Czytelne etykiety i równoważny tekst#Tak, informacja nie zależy od samego koloru.
+~Więcej barw bez opisów#Więcej barw nie rozwiązuje problemu.
+~Usunąć legendę#Legenda pomaga.
+}
+
+::ENDO_05_07_FORM_LEGENDA_12::Czy rozstęp wyglądu określa proporcję danych? {
+=Nie bez jawnej skali#Tak, potrzeba reguły.
+~Tak zawsze#Nie ustalono liniowości.
+~Tak, gdy kolor jest jasny#Jasność nie ustala skali.
+}
