@@ -363,6 +363,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 ### Rozdział 6. Pojęcie prawa w teologii i filozofii
 - Plik: `06_00_pojecie_prawa_w_teologii_i_filozofii.md`
+- Status: rozdział syntetyczny w rozbudowie (684 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](06_00_pojecie_prawa_w_teologii_i_filozofii.md)
+- [H5P do pilotażu](h5p/06_00_mapa_prawa.h5p)
 
 #### 6.1. Prawo wieczne (lex aeterna)
 - Plik: [06_01_prawo_wieczne_lex_aeterna.md](06_01_prawo_wieczne_lex_aeterna.md)
