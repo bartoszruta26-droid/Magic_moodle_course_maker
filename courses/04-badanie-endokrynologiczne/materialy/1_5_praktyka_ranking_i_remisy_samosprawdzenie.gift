@@ -1,0 +1,71 @@
+::ENDO_FORM_01_05_01_PARY::Cztery X i trzy Y dają ile różnoklasowych par? {
+=Dwanaście#Cztery razy trzy
+~Siedem#To liczba kart
+~Dwadzieścia cztery#Nie liczymy odwróconych duplikatów
+}
+
+::ENDO_FORM_01_05_02_REMIS::Ile punktów w grze ma remis? {
+=Pół#Taka jest jawna konwencja
+~Jeden#To zgodna para
+~Zero#To niezgodna para
+}
+
+::ENDO_FORM_01_05_03_A::P ma sześć zgodnych, dwa remisy i cztery niezgodne. Średnia? {
+=7/12#Dodajemy połowę remisów
+~6/12#Pominięto remisy
+~7/7#To liczba kart, nie par
+}
+
+::ENDO_FORM_01_05_04_KIERUNEK::Jaki jest wynik P po odwróceniu kierunku? {
+=5/12#Niezgodne stają się zgodne, remisy zostają
+~7/12#Odwrócenie zmienia wynik
+~6/12#Nie wynika z liczebności
+}
+
+::ENDO_FORM_01_05_05_SKALA::Co zachowuje wspólna ściśle rosnąca zamiana? {
+=Porządek i remisy#Relacje większe, równe, mniejsze pozostają
+~Wszystkie liczby#Skala się zmienia
+~Wszystkie różnice liczbowe#Mogą się zmienić
+}
+
+::ENDO_FORM_01_05_06_GRUPA::Co może zrobić grupowanie? {
+=Stworzyć nowe remisy#Łączy różne wartości
+~Zawsze zwiększać średnią#Zależy od par
+~Zawsze zachować punktację#Może ją zmienić
+}
+
+::ENDO_FORM_01_05_07_B::Po V w Q trzy zgodne, trzy remisy, trzy niezgodne. Średnia? {
+=Jedna druga#4,5 przez 9
+~Jedna trzecia#Bez połowy remisów
+~Dwie trzecie#Remisy nie dają pełnego punktu
+}
+
+::ENDO_FORM_01_05_08_C::Ile par połączonego R? {
+=Szesnaście#Cztery X razy cztery Y
+~Osiem#To tylko pary wewnętrzne
+~Cztery#To jedna podgrupa
+}
+
+::ENDO_FORM_01_05_09_ZAKRES::R2 usuwa obie X z V, wynik rośnie. Co wynika? {
+=Zmiana zakresu kolekcji#Nie zmieniono reguły punktów
+~Reguła poprawiona#Nie zmieniła się
+~Nowe niezależne źródła#Usunięto karty
+}
+
+::ENDO_FORM_01_05_10_BRAK::X3 ma nieznaną punktację. Co oznacza brak? {
+=Nieznane porównania#Nie są zerami
+~Wszystkie przegrane#To jeden hipotetyczny wariant
+~Wszystkie wygrane#To inny wariant
+}
+
+::ENDO_FORM_01_05_11_D::S ma trzy punkty w znanych parach, X3 może dodać od zera do dwóch. Zakres pełnej średniej? {
+=Od 1/2 do 5/6#Dzielimy przez sześć par
+~Od 3/4 do 1#Mianownik błędny
+~Dokładnie 3/4#To średnia znanych par
+}
+
+::ENDO_FORM_01_05_12_KOPIA::Kopiujemy X1. Ile odrębnych znanych X nadal jest? {
+=Dwie#Kopia nie tworzy nowej karty
+~Trzy#To liczba wierszy
+~Sześć#To liczba nowych par w tabeli
+}

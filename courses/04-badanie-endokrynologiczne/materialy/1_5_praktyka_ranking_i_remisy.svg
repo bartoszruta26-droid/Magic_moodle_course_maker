@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="570" viewBox="0 0 900 570" role="img" aria-labelledby="t d">
+<title id="t">Macierz par różnoklasowych w grze</title>
+<desc id="d">X4 i X6 względem Y2, Y4, Y7. Macierz: 1, połowa, 0; 1,1,0. Trzy zgodne, jeden remis, dwie niezgodne, wynik 7/12.</desc>
+<rect width="900" height="570" rx="20" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#142436">
+<text x="40" y="52" font-size="30" font-weight="bold">Sześć par, pięć różnych kart</text>
+<text x="40" y="80" font-size="18">Fikcyjna gra porządkowania — nie dane kliniczne</text>
+<text x="300" y="152" font-size="25">Y1 · 2</text><text x="480" y="152" font-size="25">Y2 · 4</text><text x="660" y="152" font-size="25">Y3 · 7</text>
+<text x="60" y="222" font-size="25">X1 · 4</text><text x="60" y="342" font-size="25">X2 · 6</text>
+<rect x="260" y="175" width="160" height="100" rx="12" fill="#e4f3e8"/>
+<rect x="440" y="175" width="160" height="100" rx="12" fill="#fff1d9"/>
+<rect x="620" y="175" width="160" height="100" rx="12" fill="#dfe8f1"/>
+<rect x="260" y="295" width="160" height="100" rx="12" fill="#e4f3e8"/>
+<rect x="440" y="295" width="160" height="100" rx="12" fill="#e4f3e8"/>
+<rect x="620" y="295" width="160" height="100" rx="12" fill="#dfe8f1"/>
+<text x="325" y="233" font-size="35">1</text><text x="492" y="233" font-size="35">½</text><text x="685" y="233" font-size="35">0</text>
+<text x="325" y="353" font-size="35">1</text><text x="505" y="353" font-size="35">1</text><text x="685" y="353" font-size="35">0</text>
+<text x="40" y="445" font-size="23">3 zgodne + ½ za remis + 2 niezgodne</text>
+<text x="40" y="486" font-size="24">Suma punktów 3,5; 6 par; średnia 7/12.</text>
+<text x="40" y="521" font-size="20">Liczba par nie jest liczbą niezależnych kart.</text>
+<text x="40" y="550" font-size="15">Autorska ilustracja dydaktyczna • 2026</text>
+</g>
+</svg>
