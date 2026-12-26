@@ -148,6 +148,49 @@ W modelu istnieje 30 egzemplarzy drukowanych materiałów, wśród których 5 wy
 W drugiej rundzie naprawiono 5 egzemplarzy. Wzrost liczby czytelnych egzemplarzy z 25 do 30 wynosi 5/25 = 20%. Nie można z tego wyprowadzić dwudziestoprocentowej poprawy sprawiedliwości lub dobrostanu ludzi. Praktyczne zadanie polega na wskazaniu jednej zmiany zwiększającej dostępność, jednej informacji o brakujących danych i jednej granicy odpowiedzialności grupy. Jeśli organizator nie ma kompetencji do zmiany warunków, może przygotować udokumentowaną propozycję, nie deklarować, że decyzja została podjęta. Za poprawne obliczenia oraz rozróżnienie zasady od wskaźnika przyznaje się po dwa punkty.
 
 
+## 11. Pracownia H: wolność i odpowiedzialność – nie to samo co dowolność
+
+[KKK 1731–1738](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html) [12] ukazuje wolność człowieka w związku z rozumem, wolą, odpowiedzialnością i odniesieniem do innych osób. W pracy katechetycznej nie redukujemy wolności do dowolności ani nie utożsamiamy odpowiedzialności z wymuszeniem wewnętrznego przekonania. Znajomość twierdzenia moralnego nie oznacza jeszcze kompetencji do nakładania obowiązku prawnego na określone osoby. Odpowiedzialne działanie wymaga rozpoznania właściwego zakresu norm, celu oraz skutków dla człowieka. 
+
+W [Dignitatis humanae, nr 2](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) [13] wolność religijną odniesiono do godności człowieka i ochrony przed przymusem w sprawach religijnych. Dokument ma określony charakter teologiczny i społeczny. Nie zastępuje indywidualnej interpretacji prawa krajowego. [Konstytucja RP, art. 53](https://www.sejm.gov.pl/prawo/konst/Polski/2.htm) [9] dotyczy wolności sumienia i religii oraz m.in. ochrony przed przymuszaniem do uczestnictwa lub nieuczestniczenia w praktykach religijnych. W ćwiczeniu nie przesądzamy indywidualnych przypadków prawnych. Rozróżniamy wskazania moralne, zakres normy, ochronę wolności oraz konkretne działania organizacyjne.
+
+| Karta | Fikcyjna sytuacja | Modelowy zakres analizy |
+| --- | --- | --- |
+| W1 | Uczestnik chce zadać pytanie o treść nauczania, ale nie deklaruje stanowiska | Odnieść się do pytania i jego źródeł; nie wymagać publicznej deklaracji. |
+| W2 | Ktoś uważa, że zgoda większości nadaje mu prawo do narzucenia praktyki religijnej | Odróżnić opinię grupy od kompetencji i ochrony wolności jednostki. |
+| W3 | Organizator dostrzega potrzebę zapewnienia ciszy podczas zajęć | Ustalić proporcjonalną regułę organizacyjną, nie wywodzić z niej obowiązku wyznania. |
+| W4 | W fikcyjnej karcie zamieszczono zbyt ogólny obowiązek ujawniania prywatnych informacji | Sprawdzić podstawę, cel i potrzebny zakres; nie wymuszać zwierzeń. |
+| W5 | Uczestnik przekazuje informację o zagrożeniu zdrowia | Priorytet właściwej pomocy, nie rozstrzyganie stanowiska światopoglądowego. |
+| W6 | Dwie osoby reprezentują odmienne uzasadnienia tej samej propozycji | Odtworzyć racje każdej bez przypisywania im własnych wniosków. |
+
+### 11.1. Runda korekty języka
+
+Wynik pracowni to dwa zdania: pierwsze wskazuje, jak rozumiemy przedstawioną zasadę, drugie mówi o tym, czego nie możemy na jej podstawie nakazać. Przykład modelowy w W1: można proponować rozważenie argumentów teologicznych i uzasadniać określone stanowisko, lecz nie wolno utożsamiać przyjęcia tego stanowiska z warunkiem oceny jakości argumentu uczestnika. W W3 można zorganizować przestrzeń sprzyjającą spokojnemu słuchaniu, jednak nie wynika z tego prawo oceniania nastroju lub sumienia wszystkich obecnych. Zapis powinien zachować konkretne ograniczenie, a nie zastępować je ogólnym wezwaniem do poszanowania zasad.
+
+W drugiej rundzie prowadzący przedstawia fikcyjną zmianę brzmienia propozycji. Uczestnik ma wykazać, czy nowe sformułowanie usuwa element przymusu, czy tylko zmienia słowa, pozostawiając ten sam mechanizm nacisku. Na przykład „poprośmy wszystkich o osobiste świadectwo, jeśli chcą uzyskać zaliczenie” nie jest dobrowolnością z samego powodu użycia słowa „poprośmy”. Realna możliwość odmowy pozostaje istotnym warunkiem. Obserwator wskazuje konkretny fragment propozycji, nie ocenia religijności jej autora.
+
+## 12. Pracownia I: prawa i obowiązki w kontekście Kościoła
+
+W [KPK, kan. 208–223](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html) [14] opisano prawa i obowiązki wiernych w Kościele łacińskim. Kanon 208 odnosi się do równości w godności i współdziałaniu odpowiednio do stanu i funkcji; kanon 212 uwzględnia określone warunki wyrażania potrzeb, opinii i odniesienia do pasterzy; kanon 221 dotyczy ochrony praw w odpowiednim trybie. Nie należy utożsamiać równej godności z identycznością urzędów lub kompetencji. Z drugiej strony odmienność funkcji nie oznacza niższej wartości osoby. Uczestnicy nie oceniają rzeczywistych spraw o urząd, sakramenty, jurysdykcję ani sankcje. Analizują wyłącznie publiczne źródło i fikcyjne zadania.
+
+W pierwszej rundzie student wybiera trzy twierdzenia: dotyczące godności, dotyczące współpracy i odnoszące się do właściwego trybu ochrony praw. Do każdego przypisuje numer kanonu i jedno zdanie o zakresie. Prowadzący sprawdza, czy uczestnik nie przeszedł od opisu uprawnienia do nieuzasadnionego przypisania władzy. W drugiej rundzie grupa otrzymuje niepełną informację o kompetencji organizatora. Jej zadaniem jest wskazać brak, pytanie do odpowiedniej roli i możliwe działanie ochronne. Nie tworzymy prawdziwych pism skargowych ani nie prowadzimy rzeczywistego postępowania.
+
+| Karta | Fikcyjna wypowiedź | Odpowiedzialna analiza |
+| --- | --- | --- |
+| K1 | „Skoro każdy ma równą godność, każdy może sam ustanowić urząd” | Rozróżnić godność i kompetencje; nie wyprowadzać uprawnień z samej równości. |
+| K2 | „Kto pełni funkcję, ma zawsze rację także poza swoim zakresem” | Sprawdzić przedmiot decyzji, podstawę i ograniczenie funkcji. |
+| K3 | „Zgłoszenie potrzeby oznacza samodzielne ustanowienie reguły” | Odróżnić wypowiedź, propozycję i akt właściwej władzy. |
+| K4 | „Ochrona uprawnienia zależy wyłącznie od opinii grupy” | Ustalić właściwą normę i dostępny tryb ochrony, zamiast urządzać głosowanie o prawach osoby. |
+| K5 | „Nie wiadomo, jaki przepis się stosuje, więc dowolny wniosek jest prawidłowy” | Odnotować brak, nie przesądzać sprawy; w rzeczywistym sporze uzyskać kompetentną konsultację. |
+| K6 | „Wspólnota chce połączyć organizację pomocy z wymaganiem deklaracji religijnej” | Rozróżnić cel pomocy i wolność osoby; nie uzależniać ochrony od deklaracji. |
+
+### 12.1. Karta porównania
+
+Na jednej kartce umieść trzy kolumny: zasada, norma i działanie. Pierwszą wypełnij pojęciem wynikającym z lektury KKK, np. godność osoby lub odpowiedzialność; drugą właściwą jednostką redakcyjną jednego z analizowanych aktów; trzecią możliwą odpowiedzią na fikcyjne zdarzenie. Sprawdź, czy działanie mieści się w kompetencji modelowej osoby. Jeżeli nie znamy zakresu, zapisz pytanie zamiast rozstrzygnięcia. Każda kolumna ma inną funkcję: uzasadnienie moralne nie tworzy automatycznie normy prawnej, a odczytanie normy nie oznacza jeszcze potwierdzenia jej zastosowania w konkretnej sprawie. 
+
+W ostatniej rundzie jeden z zespołów przekazuje uzasadniony kontrargument, np. zwraca uwagę na inną wersję źródła lub na brak istotnej informacji. Drugi koryguje swój wniosek, nie nadpisując bez śladu wcześniejszej wersji. Przejrzysta poprawka jest wyrazem intelektualnej rzetelności, nie porażką w debacie. Oceniamy źródło, rozróżnienia, granice wniosku i szacunek dla osób. Zaliczenie nie jest potwierdzeniem uprawnień prawnych lub kościelnych.
+
+
 ## Bibliografia
 
 1. KKK. [The Moral Law](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.html), 1950–1954, EN.
@@ -159,9 +202,13 @@ W drugiej rundzie naprawiono 5 egzemplarzy. Wzrost liczby czytelnych egzemplarzy
 6. KKK. [To Choose in Accord With Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), EN.
 7. KPK. [Cann. 7–22](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), Kościół łaciński, EN.
 8. Konstytucja RP. [Rozdział I, art. 7](https://www.sejm.gov.pl/prawo/konst/polski/1.htm), PL.
-9. Konstytucja RP. [Rozdział II, art. 30–31](https://www.sejm.gov.pl/prawo/konst/polski/2.htm), PL.
+9. Konstytucja RP. [Rozdział II, art. 30–31 i 53](https://www.sejm.gov.pl/prawo/konst/polski/2.htm), PL.
 
 10. KPK. [Liber I, can. 16–19](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html), LA.
 11. Międzynarodowa Komisja Teologiczna. [W poszukiwaniu etyki uniwersalnej: nowe spojrzenie na prawo naturalne](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html), 2009, PL; [wersja EN](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_en.html).
+
+12. KKK. [Freedom and Responsibility](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), 1731–1738, EN.
+13. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, EN.
+14. KPK. [Cann. 208–329](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), zwłaszcza 208, 212, 221, Kościół łaciński, EN.
 
 Dostęp 26.12.2026; publiczne odsyłacze, nie potwierdzono licencji na reprodukcję.
