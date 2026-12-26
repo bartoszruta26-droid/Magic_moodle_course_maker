@@ -1,0 +1,71 @@
+::ENDO_FORM_5_08_DWIE_ETYKIETY_01::Gra A U to suma X i Y. V to dwa X plus Y. U8 V11. Ile X {
+=3#Odejmowanie V minus U daje 3
+~5#To liczba Y
+~8#To suma X i Y
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_02::Ile par nieujemnych całkowitych X i Y daje U6 bez drugiej etykiety {
+=7#Od X zero do X sześć włącznie
+~6#Pominięto parę z zerem
+~1#Sam warunek nie rozdziela
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_03::Gra A U4 V10. Czy dopuszczalna jest para {
+=Nie ponieważ Y wynosi minus dwa#Formalne rozwiązanie wykracza poza dziedzinę
+~Tak ponieważ X jest dodatnie#Obie liczby muszą być nieujemne
+~Tak Y wynosi cztery#Nie spełnia obu równań
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_04::Gdy V równa się trzy razy U jako reguły co wnosi druga zgodna etykieta {
+=Nie wnosi nowego niezależnego ograniczenia#To wielokrotność pierwszej reguły
+~Zawsze wyznacza X i Y#Liczba rozwiązań może pozostać bez zmian
+~Zawsze powoduje sprzeczność#Zgodna wielokrotność nie jest sprzeczna
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_05::Gra B U4 V11 przy V trzy razy U. Co wynika {
+=Brak rozwiązania#V powinno wynieść 12
+~X wynosi 3 i Y 1#Ta para daje V12
+~Wszystkie pary są zgodne#Żadna para z U4 nie daje V11
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_06::Gra B U0 V0 i nieujemne całkowite żetony. Ile par {
+=Jedna#Tylko obie liczby zero spełniają nieujemną sumę zero
+~Nieskończenie wiele#Rzeczywista nieograniczona dziedzina byłaby inna
+~Zero#Para zero zero jest dopuszczalna
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_07::Gra B U5 V15 i W równe X plus dwa Y wynosi 8. Ile Y {
+=3#W minus U daje 3
+~2#To X
+~5#To suma X i Y
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_08::Czy dwa układy o takim samym niezerowym wyznaczniku muszą jednakowo reagować na zmianę jednego zapisu {
+=Nie#Wrażliwość zależy od współczynników i konkretnej zmiany
+~Tak zawsze#Wyznacznik gwarantuje tu jednoznaczność a nie jednakową wrażliwość
+~Tak przy dowolnej wersji#Reguły mogą mieć inne skale
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_09::W dwóch grach U8 V11 ale różne reguły. Czy para X i Y musi być ta sama {
+=Nie#Znaczenie etykiet zależy od wersji reguł
+~Tak#Inne współczynniki mogą dać inną parę
+~Tak jeżeli U jest całkowite#Całkowitość nie identyfikuje wersji
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_10::Gra D U8 V11 z trzema klasami. Co wynika po odjęciu {
+=X wynosi 3 a Y i Z mają sumę 5#Pozostały jeden warunek dla Y i Z
+~Y i Z mają po 3#Suma nie spełnia U
+~X wynosi 8#8 jest sumą wszystkich klas
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_11::W grze D dodano W7 równe Y plus dwa Z. Jakie Z {
+=2#W minus suma Y i Z daje 2
+~5#To suma Y i Z
+~7#To etykieta W
+}
+
+::ENDO_FORM_5_08_DWIE_ETYKIETY_12::Czy formalne rozwiązanie z ujemną liczbą żetonów może być wynikiem dopuszczalnym {
+=Nie w zadanej dziedzinie#Trzeba sprawdzić zarówno oba równania jak i dziedzinę
+~Tak gdy spełnia jedno równanie#Jedno równanie i brak dziedziny nie wystarczą
+~Tak zawsze#Model wymaga nieujemności
+}
