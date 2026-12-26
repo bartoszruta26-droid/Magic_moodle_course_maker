@@ -147,6 +147,38 @@ Przykładowy model: grupa chce zwiększyć uczestnictwo w spotkaniach. Z 20 fikc
 
 **Karta końcowa do eseju 1500 słów:** wybierz jeden fikcyjny konflikt, zapisz odrębnie sprawdzalny fakt i wniosek, określ rodzaj dokumentu źródłowego, nazwij dobro i granice proponowanego środka, uczciwie zrekonstruuj zastrzeżenie, a następnie zaproponuj sposób sprawdzenia skutków. Zadanie końcowe i pierwotna rubryka pozostają bez zmian. Ćwiczenie jest dodatkową próbą argumentacji. Nie wymaga zobowiązania do uczestnictwa w konkretnej wspólnocie, podania danych osobistych czy przedstawienia prywatnej sytuacji. Wykorzystaj zachowaną infografikę H5P jako autokontrolę; nowe karty służą osobnej pracy pisemnej.
 
+## 11. Pracownia VIII. Roztropność i trzy aspekty czynu
+
+[KKK 1750–1756](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html) [9] wraz z następującą częścią o czynach dobrych i złych [10] przedstawia przedmiot wybranego czynu, intencję oraz okoliczności jako elementy jego moralnej oceny. Nie wystarczy określenie szlachetnego celu, aby uznać dowolny środek za słuszny. [KKK 1806–1807](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html) [11] omawia roztropność i sprawiedliwość w odniesieniu do rozumnego wyboru środków i szanowania praw innych ludzi. W tej lekcji analizujemy fikcyjne czyny i argumenty, a nie indywidualną winę, sumienie lub życie duchowe osób. Nie jest to podstawa prawnego rozstrzygnięcia sporu.
+
+### 11.1. Przedmiot działania, cel i warunki
+
+Fikcyjna instytucja otrzymuje środki na zakup pomocy dydaktycznych. Prowadzący opisuje dwa warianty. W A koordynator zamierza uczciwie wykazać zakup, wskazać niepewność dotyczącą dostawy i poinformować zainteresowanych o dalszych krokach. W B koordynator chce zachować zaufanie sponsorów, ale proponuje wpisanie do dokumentacji, że dostawa dotarła, mimo że nie ma na to dowodu. Cel ochrony zaufania nie powoduje, że wpis niezgodny z faktami staje się uczciwy. Jednocześnie nie wolno z samego braku potwierdzenia dostawy wyprowadzać twierdzenia, że konkretna osoba celowo dopuściła się oszustwa. Oceniane są warunki i świadomie proponowany czyn, a nie cała osoba.
+
+| Pole | Model A | Model B |
+|---|---|---|
+| Wybrane działanie | Uczciwy zapis stanu informacji | Zapis potwierdzenia nieznanego zdarzenia |
+| Deklarowany cel | Właściwe rozliczenie i informacja | Ochrona zaufania |
+| Okoliczności | Dostawy jeszcze nie potwierdzono | Ten sam brak potwierdzenia |
+| Wniosek praktyczny | Zawęzić komunikat do tego, co wiadomo | Nie przedstawiać niewiadomej jako faktu |
+
+Student przygotowuje trzyzdaniową notatkę, która odróżnia intencję od przedmiotu działania. Następnie proponuje inny środek ochrony wspólnego dobra: datowany komunikat o faktycznym stanie i późniejszą aktualizację po otrzymaniu dowodu. Nie publikuje rzeczywistej informacji ani nie rozstrzyga niczyjej odpowiedzialności prawnej. Nie każda pomyłka oznacza celowy akt kłamstwa. Jeśli nie znamy okoliczności i procesu działania, nie możemy przypisywać osoby konkretnym intencjom. Możemy jednak wskazać konieczność poprawienia informacji.
+
+## 12. Pracownia IX. Ocena skutków i naprawa bez osądzania osoby
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| PN13 | Dobre następstwo uznano za dowód poprawności każdego wcześniejszego środka. | Odróżnić rezultat od moralnej oceny działania. |
+| PN14 | Błąd ujawniono po podjęciu decyzji; nie wiadomo, co organizator wiedział wcześniej. | Rozróżnić informacje dostępne przed i po decyzji, nie przypisywać intencji. |
+| PN15 | Korzyść organizacyjna wymaga publicznego ujawnienia prywatnej informacji. | Poszukać środka respektującego prawa osoby i uzasadniony zakres. |
+| PN16 | Rozmówca podał własną intuicję jako nieomylną ocenę każdego przypadku. | Zapytać o przesłanki, źródło oraz zakres kompetencji. |
+| PN17 | Wskazano nieprawidłowość, lecz odmawia się jej korekty ze względu na reputację. | Przedłożyć rzetelność i naprawę nad pozory. |
+| PN18 | W modelu istnieje zgłoszone zagrożenie bezpieczeństwa, ale zaproponowano tylko dalszy spór. | W sytuacji faktycznego zagrożenia zapewnić właściwą ochronę, bez zwłoki. |
+
+Fikcyjna karta audytu zawiera osiem komunikatów, sześć z oznaczeniem źródła i cztery z tych sześciu z potwierdzoną aktualizacją. Wskaźniki 6/8 = 75%, 4/8 = 50% i 4/6 ≈ 66,67% dotyczą dokumentowania informacji. Nie dowodzą, że pozostałe komunikaty są fałszywe lub że ich autorzy działali nieuczciwie. W pierwszej rundzie student sprawdza rachunki. W drugiej opisuje, którą informację trzeba uzupełnić, komu i w jaki sposób przedstawić poprawkę. W trzeciej proponuje sposób zapobieżenia podobnej pomyłce. Nie wymusza pojednania ani zwierzenia.
+
+**Zadanie do syntezy:** wybierz jedną kartę, wskaż dobro chronione przez proponowaną decyzję, wyjaśnij różnicę między celem i wybranym środkiem oraz odnotuj ograniczenie wiedzy. Przygotuj kontrargument, który bada rzeczywiście wyrażony wniosek. Użyj istniejącego animowanego H5P jako autokontroli. Objętość planowanego eseju studenta i rubryka pozostają bez zmian. Dalsza rozbudowa całej syntezy ma na celu pogłębienie praktycznych przykładów, nie zwiększenie wymogów dotyczących prywatnych deklaracji uczestnika.
+
 ## Bibliografia — źródła do samodzielnego odczytu
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 1954–1960: Prawo naturalne [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
@@ -159,6 +191,10 @@ Przykładowy model: grupa chce zwiększyć uczestnictwo w spotkaniach. Z 20 fikc
 7. Leon XIV. [Audiencja generalna, wspólnota ludzka](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260916-udienza-generale.html), 16.09.2026, PL. Nowe odsyłacze sprawdzono 26.12.2026, bez reprodukcji.
 
 8. Franciszek. [Fratelli tutti](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), nr 198–207, PL, 2020; dostęp 26.12.2026. Ponownie odczytano [2], nr 16–17.
+
+9. KKK. [The Sources of Morality](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), 1750–1754, EN.
+10. KKK. [Good Acts and Evil Acts](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), 1755–1756, EN.
+11. KKK. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), 1806–1807, EN; dostęp 26.12.2026, odsyłacze bez reprodukcji.
 
 **Status:** treść i diagram w Markdown, pytania z kluczem tekstowym. Nie zastępuje odrębnego pakietu H5P, ankiety Moodle ani egzaminu. Niezależna recenzja i import nie zostały wykonane.
 
