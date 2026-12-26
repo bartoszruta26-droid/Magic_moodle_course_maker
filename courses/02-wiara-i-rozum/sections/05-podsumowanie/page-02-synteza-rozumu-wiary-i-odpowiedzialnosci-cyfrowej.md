@@ -131,3 +131,92 @@ Po dwa punkty za kompletne rozwiązanie każdego zadania (12 punktów), jeden za
 9. Vatican News, [Pápež o umelej inteligencii: Múdrosť je viac než prístup k dátam](https://www.vaticannews.va/sk/papez/news/2025-06/papez-o-umelej-inteligencii-mudrost-je-viac-nez-pristup-k-datam.html), słowacki materiał medialny o późniejszej refleksji papieskiej. Traktuj go jako komentarz o wypowiedzi, a nie zamiennik pełnego dokumentu.
 
 Odnośniki sprawdzono 25 grudnia 2026 r. Nie zweryfikowano w tej iteracji równie dobrze dopasowanych materiałów rosyjsko- ani chińskojęzycznych; nie uzupełniamy wykazu przypadkowymi filmami. Wszystkie materiały medialne pozostają odsyłaczami, bez kopiowania nagrań. Autorskie przykłady nie są oficjalnymi kościelnymi decyzjami ani dowodami efektywności technologii. Recenzja i kontrola importu Moodle pozostają do wykonania.
+
+
+## 8. 🔍 Warsztat syntezy: prawdziwy dokument nie jest jeszcze podstawą każdej przypisanej mu tezy
+
+Celem dodatkowego warsztatu jest odróżnienie istnienia źródła od zakresu racji, które możemy z niego uczciwie wydobyć. Nie wystarczy sprawdzić, czy dokument o podanym tytule istnieje. Trzeba także sprawdzić, czy właściwy fragment rzeczywiście niesie treść przypisaną mu przez autora streszczenia, a następnie rozpoznać, czy wniosek jest cytatem, parafrazą, interpretacją, czy nową tezą autora. To praktyka odpowiedzialnego używania narzędzi cyfrowych, zarówno automatycznych, jak i zwykłych wyszukiwarek czy katalogów. Pracujemy na kartach fikcyjnych, nie generujemy niczyich wypowiedzi, nie tworzymy ani nie publikujemy fałszywych dokumentów.
+
+Nota *Antiqua et nova* w nr 85–89 rozwija problem treści fałszywych lub wprowadzających w błąd oraz odpowiedzialności za prawdziwość rozpowszechnianych informacji [10]. Jest to refleksja antropologiczna i moralna należąca do oficjalnego nauczania katolickiego. Techniczny profil NIST AI 600-1, §2.2, opisuje m.in. ryzyko wytworzenia pozornie przekonującego uzasadnienia lub odsyłacza nieopartego na rzeczywistym źródle [11]. Te źródła wzajemnie wspierają pytanie o odpowiedzialność prowadzącego, ale nie są dwoma pomiarami tego samego wskaźnika. Nie stanowią też wspólnych dowodów na prawdziwość wszystkich stanowisk filozoficznych o inteligencji.
+
+W pracy akademickiej stosujmy cztery odrębne oznaczenia, będące tutaj autorską metodą ćwiczenia, nie oficjalnym formularzem któregokolwiek dokumentu:
+
+| Pole | Pytanie | Przykładowe rozstrzygnięcie |
+|---|---|---|
+| D | Czy wskazany dokument zidentyfikowano? | znany tytuł i właściwa wersja |
+| F | Czy odpowiedni fragment odczytano? | ustęp wraz z kontekstem |
+| R | Jaka relacja łączy fragment z tezą? | wspiera, jest sprzeczny, nie rozstrzyga |
+| A | Kto odpowiada za dodatkowy argument? | autor streszczenia lub komentator |
+
+Rzetelna parafraza zachowuje zakres twierdzenia. Zmiana „w określonych warunkach” na „zawsze” może być zmianą merytoryczną nawet wtedy, gdy pozostałe słowa brzmią podobnie. Uczciwa interpretacja może wykraczać poza tekst źródłowy, lecz wtedy należy ujawnić, że jest interpretacją, oraz przedstawić własne przesłanki. Dodatkowy argument nie staje się wypowiedzią źródła tylko dlatego, że umieszczono po nim odsyłacz. Sprawdzenie istnienia dokumentu nie daje jeszcze potwierdzenia jego związku z tezą; brak odnalezienia właściwego ustępu nie dowodzi fałszu samego twierdzenia. Oznacza, że w aktualnym zestawie racji nie wykazaliśmy jego uzasadnienia.
+
+[Autorska infografika statyczna SVG – cztery pola rzetelnej atrybucji](ai-zrodlo-i-zakres-tezy.svg).
+
+```mermaid
+flowchart LR
+ D["D: dokument"] --> F["F: odczytany fragment"]
+ F --> R{"R: wspiera tezę?"}
+ R -->|Wspiera| W["Wniosek w odpowiednim zakresie"]
+ R -->|Nie rozstrzyga| N["Otwarta kwestia"]
+ R -->|Sprzeczny| S["Korekta przypisania"]
+ W --> A["A: jawny autor argumentu"]
+ N --> A
+ S --> A
+```
+
+Alternatywa: najpierw ustal dokument i właściwy fragment, następnie sprawdź relację fragmentu do precyzyjnie sformułowanej tezy. Jeżeli fragment ją wspiera, zachowaj zakres; jeśli nie rozstrzyga, nie przypisuj źródłu twierdzenia; jeśli jest sprzeczny, popraw przypisanie. Każdy dodatkowy wniosek oznacz jako argument jego rzeczywistego autora.
+
+### Przykład rozwiązany II: ten sam dokument, trzy różne roszczenia
+
+W fikcyjnym Centrum Dialogu nauczyciel posiada umyśloną kartę P1: „W grupie A uczestnicy wykonali ćwiczenie z pomocą komentarza. Nie prowadzono odrębnego sprawdzenia odtwarzania argumentu bez komentarza”. Karta P2 z tej samej fikcyjnej broszury opisuje cel kształcenia: samodzielna rekonstrukcja racji. Karta K1 to osobny tekst komentatora, który uważa, że komentarz może wspierać przygotowanie do samodzielnego zadania. Nie jest to oficjalny dokument ani wypowiedź realnej osoby.
+
+| Teza | Odsyłacz | Relacja | Uzasadnienie |
+|---|---|---|---|
+| Grupa A wykonuje ćwiczenie z komentarzem | P1 | wspiera | bezpośrednio odpowiada treści |
+| W grupie A sprawdzono odtwarzanie bez komentarza | P1 | sprzeczny | P1 podaje brak takiego sprawdzenia |
+| Komentarz zwiększył samodzielność każdego uczestnika | P1 | nie rozstrzyga | nie wykonano wskazanej kontroli |
+| Samodzielność jest celem kształcenia | P2 | wspiera | jest to cel, nie pomiar |
+| Komentarz może być pomocą przygotowawczą | K1 | wspiera jako stanowisko autora | nie dowodzi efektu empirycznego |
+
+Karta P1 ma znane pochodzenie w ramach umowy ćwiczenia i może zostać dwukrotnie zacytowana przez różne osoby. Nie daje to dwóch niezależnych potwierdzeń tej samej tezy. P2 jest częścią tej samej fikcyjnej broszury, ale wnosi inny rodzaj informacji: normatywny cel, nie obserwację. K1 wskazuje opinię komentatora. Wersja końcowa notatki powinna brzmieć: „Model P1 opisuje wykonanie zadania z komentarzem. Brakuje danych o samodzielnym wykonaniu. P2 określa cel edukacyjny, a K1 proponuje możliwość użycia komentarza jako pomocy. Wniosek o skuteczności pozostawiamy otwarty”. Wniosek nie przypisuje autorowi P1 opinii komentatora, nie ocenia godności ani zdolności uczestników.
+
+### Zadania dodatkowe G–J
+
+**G. Zakres parafrazy.** Karta fikcyjna T3 mówi: „W jednej grupie po przeczytaniu objaśnienia cztery osoby poprawnie zidentyfikowały wniosek; nie opisano przesłanek”. T4 mówi: „Trzy inne osoby zaznaczyły, że wolą czytać tekst samodzielnie”. Sprawdź te trzy zdania: (a) cztery osoby zidentyfikowały wniosek w opisanej grupie; (b) wszystkie osoby poprawnie zrekonstruowały całe rozumowanie; (c) trzy osoby zgłosiły preferencję samodzielnej lektury. Oznacz wspiera, sprzeczny lub nie rozstrzyga. Popraw zdanie b, nie dopisując informacji o przesłankach.
+
+**H. Właściwy autor.** Fikcyjna karta F1 zawiera zasadę „nauczyciel zachowuje odpowiedzialność za treść”. F2 to komentarz: „Proponuję, by każdą notatkę czytała dodatkowo druga osoba”. F3 to zgoda konkretnego fikcyjnego zespołu na taką praktykę przez tydzień. Zapis „F1 wymaga zawsze dwóch redaktorów” jest przesunięciem atrybucji. Przepisz go na trzy zdania przypisujące treści właściwym kartom. Ustal, czy zgoda zespołu jest oficjalną regułą wszystkich uczelni.
+
+**I. Granica potwierdzenia.** Karta M1 z fikcyjnego katalogu umożliwia zidentyfikowanie broszury S7. M2 to jej spis treści; M3 to fragment o celu kształcenia. Nie uzyskano fragmentu o liczbie ukończonych zadań. Utwórz dwa wpisy do tabeli D/F/R/A: teza o celu i teza o liczbie uczestników. W jednym wpisie wolno uznać źródło za właściwe po odczytaniu M3; drugi pozostaje nieustalony. Wyjaśnij dlaczego wystąpienie numeru S7 na dwóch kartach nie potwierdza jeszcze odpowiedniej liczby.
+
+**J. Własne uzasadnienie.** Na podstawie kart T3–T4 zaproponuj warunkową decyzję fikcyjnego organizatora, która zachowuje dobrowolność obu form nauki i pozwala zadać pytanie o samodzielne odtworzenie argumentu. Podaj jedną normę, jeden fakt, jedną niewiadomą i jedno ograniczone zalecenie czysto organizacyjne dotyczące fikcyjnego materiału. Wskaż jawnie autora ostatniego wniosku. Nie przypisuj decyzji oficjalnej tradycji religijnej ani rzeczywistej instytucji.
+
+### Klucz i rubryka warsztatu
+
+G: a wspiera T3, b nie rozstrzyga T3 (brak danych o przesłankach nie dowodzi, że ich nie rozpoznano), c wspiera T4. Poprawka: „Cztery osoby z jednej grupy wskazały wniosek; nie mamy opisu ich rozpoznania przesłanek”. H: F1 zawiera zasadę odpowiedzialności, F2 własną propozycję komentatora, F3 ograniczone ustalenie zespołu. Żadna z tych kart nie ustanawia powszechnego obowiązku dwóch redaktorów. I: D jest zidentyfikowany w obu wpisach, F jedynie dla celu, R wspiera tę tezę, lecz nie rozstrzyga liczebności. M1 i M2 odnoszą się do jednego dokumentu, nie do dwóch niezależnych obserwacji. J: np. norma – szanuj samodzielność; fakt – trzy osoby wolą tekst bez komentarza; niewiadoma – rekonstrukcja przesłanek; propozycja autora ćwiczenia – zachować obie formy i zapytać o argument po ich użyciu. Nie jest to obowiązująca decyzja.
+
+Za każde zadanie dwa punkty: jeden za poprawną atrybucję lub relację, drugi za zachowanie zakresu wniosku. Maksymalnie osiem punktów samooceny, niezależnych od obowiązującej konfiguracji kursu. Nie wymaga się akceptacji doktryny religijnej.
+
+### Wizualny H5P – NIEOPERACYJNA SPECYFIKACJA
+
+W przydzielonych sekcjach 04–05 nie ma zweryfikowanego zgodnego lokalnego wzorca bogatego wizualnego H5P. Nie tworzono pakietu ani działającej animacji. Autorski SVG jest statyczny; następująca prezentacja jest scenariuszem do przyszłego wdrożenia po potwierdzeniu bibliotek.
+
+| Ekran | Działanie ucznia | Faza odsłaniania i feedback |
+|---|---|---|
+| 1 | wybierz dokument P1 | pokaż D; znany dokument nie jest jeszcze dowodem |
+| 2 | wskaż fragment o komentarzu | odsłoń F; poprawnie – konkretne zdanie; błędnie – sprawdź zakres |
+| 3 | wybierz relację dla tezy o samodzielności | odsłoń trzy opcje R; brak pomiaru to nieustalone, nie fałsz |
+| 4 | przypisz cel P2 i komentarz K1 | odsłoń A; cel i opinia mają odrębne role |
+| 5 | napisz końcowy podpis | porównaj z przykładem; sprawdź cztery pola, nie sam wynik |
+
+Proponowany tryb: prezentacja z przewijanymi kartami i punktami odkrywania, bez automatycznego ruchu, migotania, dźwięku lub limitu czasu. Widoczny przycisk „dalej” i „wstecz”, sterowanie klawiaturą, równoległa lista tekstowa zawierająca wszystkie treści, feedback oraz klucz. Każde odsłonięcie pokazuje kolejną relację na statycznej mapie, pełna wersja pozostaje dostępna bez ruchu. Nie zmieniano Moodle ani oceniania.
+
+### Uzupełniające źródła
+
+10. [Nota Antiqua et nova, nr 85–89 (28.01.2025), biuletyn Stolicy Apostolskiej](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2025/01/28/250128b.html), EN, oficjalny tekst.
+11. [NIST AI 600-1, §2.2](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), EN, 2024, profil ryzyka technicznego.
+12. [Andrea Tornielli – AI: A tool that cannot replace the richness of humanity](https://www.vaticannews.va/en/vatican-city/news/2025-01/ai-an-instrument-that-cannot-replace-the-richness-of-humanity.html), Vatican News, EN, styczeń 2025, komentarz redakcyjny.
+13. [Wyzwania sztucznej inteligencji – seminarium w Watykanie](https://www.vaticannews.va/pl/watykan/news/2026-03/jak-zarzadzac-sztuczna-inteligencja-w-skali-globalnej.html), Vatican News, PL, 03.03.2026, relacja medialna.
+14. [Benanti – un documento che aiuta a farci le domande giuste](https://www.vaticannews.va/it/vaticano/news/2025-01/benanti-intervista-intelligenza-artificiale-antiqua-et-nova.html), Vatican News, IT, styczeń 2025, wywiad i komentarz.
+15. [AI Hallucinations – Fact-Check AI Before You Hit Submit](https://www.youtube.com/watch?v=4S5rnN3meFw), EN, projekt edukacyjny dla studentów Texas State University według opisu nagrania, 2026, materiał wideo; data dokładna i licencja niepotwierdzone.
+
+Zweryfikowane publiczne opisy i adresy 26.12.2026. Nie odtwarzano nagrań, nie kopiowano treści ani nie potwierdzono indywidualnych licencji; źródła medialne nie zastępują dokumentów oficjalnych. Wykorzystano własną grafikę.
