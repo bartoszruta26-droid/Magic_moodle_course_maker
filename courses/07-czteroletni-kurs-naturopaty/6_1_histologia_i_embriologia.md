@@ -113,6 +113,46 @@ W ćwiczeniu posługujemy się wyłącznie umownymi prostokątami z nadrukowaną
 Dodatkowe zadanie polega na porównaniu [UNSW – Carnegie stages](https://embryology.med.unsw.edu.au/embryology/index.php/Carnegie_Stages) [8] z opisem wieku w istniejącym §4. Student odróżnia klasyfikację morfologiczną od umownej osi czasu. Nie rozpoznaje stadium rzeczywistego zarodka, nie przeprowadza analizy prenatalnego badania obrazowego i nie wyprowadza z modelu wniosku na temat konkretnej ciąży. Przy opracowaniu notatki zachowuje zakres źródła, nazwę modelu i ograniczenia rachunków. Ocena dotyczy poprawnego odczytu danych, nie umiejętności samodzielnego badania.
 
 
+## 9. Pracownia E — jedno włókno, różne płaszczyzny przekroju
+
+W [OpenStax, Muscle Tissue and Motion](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-4-muscle-tissue-and-motion) [9] można porównać cechy tkanki mięśniowej szkieletowej, sercowej i gładkiej. Rozmieszczenie jąder, kształt i układ komórek są użyteczne dydaktycznie, jednak ich widoczność zależy od kierunku przekroju i jakości obrazu. W przekroju poprzecznym długiego włókna nie obserwujemy całego przebiegu jego osi, a w przekroju podłużnym nie obserwujemy całej struktury otoczenia wzdłuż obwodu. Z tego powodu brak widocznego prążkowania w pojedynczym obszarze nie rozstrzyga o typie mięśnia.
+
+Otwórz [Histology Guide, MH-055a Skeletal Muscle](https://histologyguide.com/slideview/MH-055a-skeletal-muscle/04-slide-1.html) [10]. Podręcznikowy preparat umożliwia porównanie pól z przekrojem poprzecznym i podłużnym. Opis alternatywny linku: wirtualny preparat mięśnia szkieletowego, z oznaczonymi obszarami pokazującymi profil poprzeczny włókien i ich przebieg wzdłuż osi. Materiał udostępniamy wyłącznie jako odsyłacz do edukacyjnej kolekcji, nie pobieramy ani nie odtwarzamy jej grafik. W pracowni nie korzystamy z własnych próbek, nie pobieramy materiału biologicznego, nie wykonujemy barwień ani nie badamy uczestników.
+
+### 9.1. Model geometryczny
+
+Przygotuj trzy kartoniki z rysunkiem walca: przekrój prostopadły do osi, przekrój wzdłuż osi i przecięcie skośne. Jeśli walec jest idealny, jego przekrój prostopadły ma obrys koła, a przekrój skośny może mieć obrys elipsy. Przekrój podłużny przechodzący przez oś ma umowny kształt prostokąta. Jest to model geometrii, nie dokładny kształt rzeczywistego włókna mięśniowego. Prowadzący prosi ucznia, aby wyjaśnił, dlaczego samo porównanie największego wymiaru dwóch profili nie wystarcza do ustalenia średnicy włókna.
+
+| Karta | Dane modelowe | Wniosek modelowy |
+| --- | --- | --- |
+| M1 | Profil prostopadły do osi, prawidłowa podziałka | Można obliczyć modelową średnicę na podstawie skali. |
+| M2 | Profil skośny jest dłuższy w jednym kierunku | Długość większej osi nie jest automatycznie średnicą walca. |
+| M3 | W podłużnym schemacie widnieją regularne linie | Linie ilustrują uporządkowanie, nie upoważniają do diagnozy tkanki. |
+| M4 | Oceniono tylko fragment z niepełnymi granicami | Nie przypisywać samodzielnie typu komórki na podstawie nieczytelnej części. |
+| M5 | W dwóch polach tej samej grafiki inaczej pokazano jądra | Sprawdzić orientację, zakres przekroju i kontekst. |
+| M6 | Dwa preparaty mają różny kontrast | Ustal warunki obrazu przed porównaniem liczby widocznych struktur. |
+
+W modelu A profil kołowy ma średnicę 24 jednostek. Model B jest ukośnym przecięciem tego samego idealnego walca, przy którym oś krótka elipsy pozostaje równa 24 jednostkom, a długa ma 36 jednostek. Długa oś jest o 12 jednostek większa od krótkiej, czyli 36/24 = 1,5; 12/24 = 50%. Te obliczenia nie dowodzą zwiększenia rozmiaru rzeczywistego włókna, ponieważ porównywane przekroje różnią się orientacją. Jeżeli obwód modelu kołowego liczymy przy założeniu średnicy 24, otrzymujemy 24π ≈ 75,4 jednostki. Nie wolno przenosić tej liczby na rzeczywisty preparat bez skalowania i weryfikacji geometrii. Uczestnik zapisuje, które dane są założeniem matematycznym i które wyniki wynikają z tego założenia.
+
+### 9.2. Porównanie dwóch opisów tego samego pola
+
+Pierwszy student otrzymuje zadanie opisania profilu bez używania nazwy tkanki; drugi otrzymuje tę samą kartę z dodatkową informacją o orientacji. Obydwaj zapisują, co dostrzegają w modelu, a nie cechy, które powinny występować w idealnym preparacie. Następnie porównują zakres swoich wniosków. Jeżeli jeden z opisów używa wyrażenia „brak jąder”, a drugi „jądra niewidoczne w tym polu”, prowadzący prosi o wskazanie, która wypowiedź odróżnia obserwację od wniosku. Brak widoczności nie jest dowodem nieobecności struktury. Nie dopisujemy cech nieprzedstawionych na materiale.
+
+## 10. Pracownia F — tkanka łączna jako otoczenie i część narządu
+
+[OpenStax, Connective Tissue Supports and Protects](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects) [11] przedstawia różnorodność tkanek łącznych, znaczenie komórek i składników macierzy zewnątrzkomórkowej. W kontekście mięśnia szkieletowego można porównać ogólną organizację powłok łącznotkankowych, pęczków i pojedynczego włókna. Nie należy jednak przekładać prostego schematu na twierdzenia o przyczynach bólu, sztywności czy włóknienia u konkretnej osoby. Do tego potrzebna jest odpowiednio fachowa ocena, której w tym kursie nie prowadzimy.
+
+Przygotuj rysunek trzech zagnieżdżonych obrysów z umownymi włóknami. Pierwszy obrys reprezentuje cały mięsień, drugi pojedynczy pęczek, trzeci otoczenie pojedynczego włókna. Oznacz na poziomie modelu pojęcia: namięsna (epimysium), omięsna (perimysium), śródmięsna (endomysium). Rysunek nie przedstawia rzeczywistej grubości warstw, unaczynienia ani unerwienia. Wskazujemy hierarchię organizacji, nie przygotowujemy demonstracji technik manualnych. 
+
+W modelu cztery pęczki zawierają odpowiednio 6, 8, 7 i 9 umownych włókien. Liczba przedstawionych włókien wynosi 30, średnia 30/4 = 7,5. Średnia nie oznacza, że istnieje pęczek o ułamkowej liczbie włókien. Gdy w drugim modelu pokazano tylko dwa pierwsze pęczki, widzimy 14 jednostek, a pozostałe nie są przedstawione. Nie wnioskujemy o rzeczywistym zaniku, liczbie włókien w narządzie ani zmianie średniej poza zakresem obrazu. Student otrzymuje cztery punkty za rozróżnienie poziomów organizacji i dwa za prawidłowe rachunki. Błędem wymagającym korekty jest przypisanie modelowi indywidualnego rozpoznania patologii. 
+
+
+### 10.1. Ćwiczenie kontroli anotacji
+
+W modelach łącznotkankowych przygotuj sześć etykiet: cały narząd, pęczek, włókno, otoczenie narządu, otoczenie pęczka i otoczenie włókna. Dwie osoby niezależnie przypisują etykiety, a następnie porównują wyniki. Nie wolno uznać dwóch identycznych odpowiedzi za potwierdzenie prawidłowości, jeśli obie osoby korzystały z błędnego opisu. W razie rozbieżności trzeba wrócić do źródła i ustalić, który poziom opisuje każda nazwa. Na fikcyjnej karcie zapisano, że obydwaj uczniowie przypisali cztery etykiety tak samo, ale tylko trzy z tych czterech są zgodne z kluczem. Wskaźnik zgodności ich odpowiedzi wynosi 4/6 ≈ 66,7%; udział odpowiedzi zgodnych z kluczem wśród zgodnych odpowiedzi to 3/4 = 75%. To dwa różne pytania. Nie jest to ocena wiarygodności klinicznej preparatu, a jedynie rachunek na wymyślonych danych.
+
+Grupa kończy pracę korektą jednej mylącej etykiety i krótką notatką, czy problem wynikał z nieczytelnej grafiki, niejednoznacznego terminu, czy z nieustalonego kontekstu. Jeśli nie da się ustalić przyczyny, wpisuje się brak. Prowadzący sprawdza poprawność źródła, nazwę modelu, mianownik oraz granicę wniosku. Przy pracy na obrazach z atlasów obowiązuje odsyłanie do legalnego źródła bez kopiowania chronionej treści. Nie wykonuje się żadnego rodzaju oceny materiału od rzeczywistej osoby ani nie nadaje uprawnień diagnostycznych.
+
 ## Bibliografia
 
 1. Sorenson RL, Brelje TC. Histology Guide – Virtual Microscopy Laboratory. https://www.histologyguide.com/slidebox/slidebox.html
@@ -124,5 +164,9 @@ Dodatkowe zadanie polega na porównaniu [UNSW – Carnegie stages](https://embry
 6. OpenStax. [Anatomy and Physiology 2e – Epithelial Tissue](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue), EN.
 7. OpenStax. [Preface, licencja wydania 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/preface), EN. 
 8. UNSW Embryology. [Carnegie Stages](https://embryology.med.unsw.edu.au/embryology/index.php/Carnegie_Stages), EN; dostęp 26.12.2026.
+
+9. OpenStax. [Anatomy and Physiology 2e, 4.4 Muscle Tissue and Motion](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-4-muscle-tissue-and-motion), EN, CC BY-NC-SA 4.0 zgodnie z przedmową wydania; odsyłacz.
+10. Histology Guide. [MH-055a Skeletal Muscle](https://histologyguide.com/slideview/MH-055a-skeletal-muscle/04-slide-1.html), EN; odsyłacz bez reprodukcji, dostęp 26.12.2026.
+11. OpenStax. [4.3 Connective Tissue Supports and Protects](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects), EN, dostęp 26.12.2026; odsyłacz bez reprodukcji.
 
 Status: rozbudowane praktyczne opracowanie modułu 6, do recenzji merytorycznej i próbnego importu Moodle.
