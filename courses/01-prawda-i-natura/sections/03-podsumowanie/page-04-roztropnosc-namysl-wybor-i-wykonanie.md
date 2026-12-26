@@ -66,6 +66,124 @@ Męstwo nie oznacza braku lęku, a umiarkowanie nie jest mechanicznym wyborem po
 
 W katolickiej refleksji moralnej KKK nr 1789 wskazuje zasadę, że nie wolno czynić zła po to, aby uzyskać dobro. Dlatego nie należy mylić roztropności z przebiegłością. Można osiągnąć zaplanowany efekt dzięki przekłamaniu lub manipulacji, ale skuteczność nie stanowi dowodu, że zastosowano moralnie dopuszczalny środek. I odwrotnie: niespodziewana awaria może utrudnić rezultat mimo rzetelnego przygotowania. Ocena rozumu praktycznego uwzględnia informacje dostępne przed wyborem, sposób wykonania i reakcję na nowe dane, nie jedynie wynik poznany później.
 
+### 4.1. Uczenie się od innych: docilitas i odpowiedzialność za przyjętą radę
+
+W namyśle praktycznym istotna jest szczególna postawa wobec wiedzy innych ludzi. Tomasz z Akwinu w *Summa theologiae*, II-II, q. 49, a. 3, rozważa *docilitas*: gotowość uczenia się od innych jako jeden ze składników potrzebnych do pełnej roztropności. Ponieważ sytuacje działania są różnorodne, człowiek nie przewidzi wszystkich ich szczegółów samodzielnie. Może korzystać z doświadczenia i osądu osób rozumiejących daną dziedzinę. Akwinata podkreśla też własny wysiłek uczącego się, a nie wyłącznie bierne przejmowanie cudzych sądów.
+
+Praktycznie istotne jest odróżnienie gotowości do uczenia się od łatwowierności. Przyjęcie pomocy w rozumowaniu nie oznacza zrzeczenia się odpowiedzialności za wybór. W szczególności nie oznacza, że osoba umiejąca dobrze wykonać jedno zadanie uzyskuje automatycznie kompetencję do rozstrzygania wszystkich spraw moralnych, prawnych czy organizacyjnych. W cytowanej kwestii Tomasz omawia składniki roztropności jako cnoty; nie ustanawia współczesnej procedury administracyjnej. Interpretujemy jej znaczenie pedagogicznie, odwołując się także do KKK 1806 o rozeznawaniu prawdziwego dobra i doborze odpowiednich środków.
+
+Rozpoznanie ograniczenia własnej wiedzy nie jest porażką praktycznej rozumności. Jeżeli człowiek nie zna lokalnych warunków działania, może zadać pytanie, porównać informacje i uczyć się. Ważne jest jednak rozpoznanie, co otrzymał: wiadomość o konkretnych faktach, radę na podstawie doświadczenia, ocenę celu lub decyzję osoby mającej określoną kompetencję. Te funkcje mogą być połączone w jednej wypowiedzi, ale należy je rozróżnić. Na przykład osoba dobrze znająca salę może podać liczbę dostępnych miejsc. Nie oznacza to jeszcze, że może rozstrzygnąć, kto zostanie dopuszczony do wydarzenia.
+
+Zachowanie szacunku dla radzącego nie wymaga przypisywania mu nieomylności. Jeżeli dwie osoby mówią coś innego, nie należy natychmiast uznać jednej za nieuczciwą. Mogą odnosić się do innych okresów, innych obiektów lub innego znaczenia słowa. Rada może być uzasadniona w warunkach, które przestały obowiązywać. Dlatego pytamy o zakres racji. Nie chodzi wyłącznie o wyszukanie błędu, ale również o uczciwe zachowanie tego, co należy odróżnić od błędu.
+
+| Rodzaj wypowiedzi | Co pomaga ustalić | Czego samodzielnie nie ustanawia |
+|---|---|---|
+| Opis obserwacji | Co osoba rzeczywiście widziała, kiedy i gdzie | Pełnego obrazu sytuacji poza zakresem obserwacji |
+| Rada z doświadczenia | Możliwe rozwiązania i znane trudności | Obowiązku wykonania każdej zaproponowanej czynności |
+| Argument moralny | Racje związane z celem, osobą i środkami | Automatycznej zgodności z faktami, których nie sprawdzono |
+| Decyzja | Wybór dokonany przez odpowiedzialną osobę w danym zakresie | Nowych uprawnień, których nie ustalono |
+| Informacja zwrotna | Jak działanie zostało odebrane lub co się wydarzyło | Pełnego osądu intencji ani charakteru człowieka |
+
+W warsztacie przyjmujemy cztery pytania do rady: **od kogo**, **o czym**, **na jakiej podstawie**, **co dalej**. Ten model jest autorską instrukcją uczenia się, nie częścią samej *Summa theologiae* ani doktrynalnym przepisem. Pytanie „od kogo?” nie ma służyć klasyfikowaniu wartości człowieka według zawodu albo wieku. Oznacza ustalenie relacji osoby do danej sprawy. „O czym?” wyznacza zakres wypowiedzi; „na jakiej podstawie?” sprawdza jej istotne racje; „co dalej?” ustala, czy potrzebne jest wyjaśnienie, wybór warunkowy czy zwrócenie się do osoby odpowiedzialnej.
+
+![Mapa uczenia się z rady: osoba i zakres, racje, wspólne pytanie, odpowiedzialny wybór](roztropnosc-docilitas-rada.svg)
+
+```mermaid
+flowchart TD
+ A["Otrzymana rada"] --> B["Osoba i zakres doświadczenia"]
+ B --> C["Obserwacje, założenia, racje"]
+ C --> D["Porównanie z aktualną sytuacją"]
+ D --> E{"Czy wystarcza do odpowiedzialnego sądu?"}
+ E -->|Nie| F["Doprecyzuj lub sprawdź"]
+ F --> C
+ E -->|Tak| G["Wybierz w granicach odpowiedzialności"]
+ G --> H["Informacja zwrotna i dalsza nauka"]
+```
+
+Alternatywa tekstowa: otrzymaną radę rozpatrujemy w świetle doświadczenia jej autora, zakresu i podstawy. Porównujemy ją z aktualną sytuacją; jeśli czegoś brakuje, pytamy o to. Dopiero na tej podstawie formułujemy odpowiedzialny wybór, bez przypisywania sobie lub radzącemu nieustalonych uprawnień. Po wykonaniu powracamy do informacji zwrotnej.
+
+#### ✅ Rozwiązany przykład: dwie rady o tym samym wydarzeniu?
+
+Fikcyjna pracownia „Latarnia” rozważa udostępnienie własnego zestawu kart edukacyjnych na jeden dzień. Uczestnicy chcą pracować z kartami w różnych formatach, a jedna osoba koordynuje przestrzeń. Otrzymano dwie wypowiedzi.
+
+Ada, która przygotowywała wcześniejsze zajęcia, mówi: „Przy podobnej liczbie osób ustawiłam trzy stoliki, to wystarczyło”. Borys, który dzisiaj sporządził spis wyposażenia, mówi: „Mamy tylko dwa stoliki w tej sali”. Ktoś proponuje, aby zaufać Adzie, ponieważ pracuje w grupie dłużej. Inna osoba mówi, że Ada na pewno kłamie, skoro Borys podaje inną liczbę. Obie reakcje wykraczają poza dostępny opis.
+
+1. Wypowiedź Ady dotyczy wcześniejszego wydarzenia. Może być cenna jako przykład organizacji, ale nie jest spisem dzisiejszego wyposażenia. Wypowiedź Borysa dotyczy dzisiejszej sali. Pytamy każdego o okres i miejsce jego obserwacji.
+2. Ustalamy zgodność: wcześniej można było mieć trzy stoliki, obecnie są dwa. Nie ma koniecznie sprzeczności. Zachowujemy doświadczenie Ady i aktualną informację Borysa, bez oceny ich charakterów.
+3. Rozpatrujemy pytanie właściwe: czy przy dwóch stolikach da się zorganizować zadanie, uwzględniając cel i uczestników? Można np. zmienić sposób rozłożenia materiałów w granicach fikcyjnego modelu. Nie przedstawiamy rozwiązania jako zatwierdzonego.
+4. Informację o aktualnej organizacji przekazuje osoba odpowiedzialna za to wydarzenie. Zapisujemy „rozważono”; nie „uzgodniono”, jeśli decyzji jeszcze nie ma.
+
+Gotowość uczenia się od Ady nie oznacza ignorowania aktualnego spisu. Gotowość uczenia się od Borysa nie uprawnia do obwiniania Ady. Roztropny sąd dochodzi do właściwego pytania, zachowując obie trafne informacje.
+
+#### ✍️ Warsztat 1. Która rada dotyczy tego, czego potrzebujemy?
+
+Pracownia „Latarnia” otrzymuje kolejne fikcyjne wiadomości: C „W zeszłym roku przygotowanie jednej planszy zajęło mi godzinę”, D „Obecnie jest sześć gotowych plansz”, E „Wszystkie plansze powinny znaleźć się w dostępnej przestrzeni”. F „Już zdecydowano: zajęcia będą zorganizowane zgodnie z obecnym spisem”. Nie znamy autora F, ani podanej mu kompetencji.
+
+- Nadaj każdej z czterech wiadomości status: doświadczenie, obserwacja, racja normatywna lub niepotwierdzona informacja o decyzji. Uzasadnij.
+- Ułóż dwa pytania doprecyzowujące C, gdyby ktoś na jej podstawie chciał ustalić obecny czas przygotowania kolejnych plansz.
+- Opisz, czemu E może być ważną propozycją moralną mimo braku informacji o wymiarach sali. Jakiej informacji nie zastępuje?
+- Przygotuj krótkie podsumowanie, w którym F nie zostanie uznana za ostateczne zatwierdzenie, lecz zachowasz treść jej zgłoszenia.
+
+**Klucz:** C opisuje doświadczenie w określonym czasie; D aktualny spis; E uzasadnienie celu dostępności; F twierdzi, że dokonano decyzji, lecz nie mamy jej podstawy. Do C można zapytać, czy chodzi o taki sam format i warunki przygotowania. E wskazuje dobro uczestnictwa, lecz nie dostarcza fizycznych wymiarów przestrzeni. Przykładowe podsumowanie: „Jest sześć gotowych plansz; znamy wcześniejszy czas przygotowania jednej, lecz nie ustalono obecnych warunków. Wskazano potrzebę dostępności. Według wiadomości F decyzję podjęto, ale nie potwierdzono jej autora i zakresu”. Taka notatka nie zmienia informacji F w fakt zweryfikowany.
+
+#### ✍️ Warsztat 2. Więcej wypowiedzi czy więcej niezależnych racji?
+
+Fikcyjny zespół ma trzy wiadomości popierające przeniesienie zajęć do drugiego pomieszczenia. G to relacja osoby widzącej je wczoraj. H jest wiernym streszczeniem G. I powołuje się na H, ale nie zawiera nowej obserwacji. J jest dzisiejszą relacją innej osoby, opisującą przeszkodę, której wczoraj nie było.
+
+- Narysuj strzałki G→H→I i osobną kartę J. Policz odrębne podstawy obserwacyjne w tak zdefiniowanym modelu.
+- Wyjaśnij, czy stosunek trzech wiadomości do jednej ustanawia stosunek trzech niezależnych racji do jednej.
+- Napisz pytanie, które skierowałbyś do autora J, by ustalić zakres aktualnej przeszkody. Nie obwiniaj G za wcześniejszy opis.
+- Zapisz możliwy plan warunkowy bez ogłaszania przeniesienia jako wydarzenia już dokonanego.
+
+**Klucz:** G, H i I tworzą jeden łańcuch zależny; J jest drugą, odrębną relacją w podanych założeniach. Trzy wiadomości nie oznaczają trzech niezależnych obserwacji. Warto zapytać J o miejsce oraz moment zaobserwowania przeszkody. Plan może mówić: „Rozważamy przeniesienie po sprawdzeniu, czy druga przestrzeń jest dostępna; jeżeli nie, pozostają inne możliwości”. Nie zgadujemy ich wykonalności. Roztropność wymaga uwzględnienia jakości racji, nie tylko liczby popierających osób.
+
+#### ✍️ Warsztat 3. Zmiana stanowiska po informacji zwrotnej
+
+Fikcyjna Marta zaproponowała podział dwudziestu kart na dwa zestawy po dziesięć. Karta zwrotna wskazuje, że jedna grupa potrzebuje dwunastu kart. Marta rezygnuje ze swojego pierwszego pomysłu. Ktoś mówi: „Gdyby była roztropna, od początku wszystko wiedziałaby najlepiej”.
+
+- Rozdziel trzy elementy: informację dostępną przed propozycją, później poznany fakt i możliwość zmiany planu.
+- Wyjaśnij, dlaczego na podstawie samej korekty nie można uznać charakteru Marty za wadliwy, ale również nie należy bez dalszych danych orzekać, że pierwotny plan był najlepszy.
+- Napisz krótkie sprostowanie w imieniu fikcyjnego zespołu, które zachowuje autorstwo pierwotnej propozycji i powód zmiany.
+- Ułóż pytanie, które pozwoli po zmianie planu sprawdzić, czy dostępność kart rzeczywiście odpowiada potrzebom, zamiast polegać na deklaracji dobrych intencji.
+
+**Klucz:** przed propozycją nie podano w zadaniu liczby 12; po uzyskaniu informacji plan wymaga ponownego namysłu. Korekta może być oznaką uczenia się, lecz nie pozwala sama ocenić całej dotychczasowej pracy lub motywów Marty. Sprostowanie: „Pierwsza propozycja Marty dzieliła karty po 10. Ustalono dodatkową potrzebę dwunastu w jednej grupie i rozważamy odpowiedni podział. Dotychczas nie zatwierdzono nowej liczby”. Sprawdzenie powinno dotyczyć osiągniętej dostępności, np. czy przyjęty zestaw umożliwił wykonanie zadania obu grupom. 
+
+#### ✍️ Warsztat 4. Życzliwa odmowa nieadekwatnej rady
+
+Fikcyjny doświadczony organizator proponuje, by dla przyspieszenia pracy oznaczyć wszystkie materiały jako sprawdzone, choć dwa nie zostały jeszcze przeczytane. Inny uczestnik zgłasza, że rada narusza cel rzetelnej dokumentacji, ale boi się, że jej odrzucenie zostanie uznane za brak szacunku.
+
+- Napisz zdanie uznające doświadczenie organizatora bez przyjęcia nieprawdziwego poświadczenia.
+- Rozdziel cel (szybsza praca), środek (fałszywy status) i możliwy uczciwy odpowiednik.
+- Zaproponuj dwie neutralne etykiety, które pozwolą zachować informację o pracach ukończonych i oczekujących.
+- Wskaż, co można zrobić, jeśli w fikcyjnej organizacji autor propozycji naciska na przyjęcie niezgodnego z danymi statusu. Nie twórz nieustalonych procedur prawnych.
+
+**Klucz:** „Dziękuję za wcześniejsze wskazówki organizacyjne, ale nie potwierdzę sprawdzenia materiałów, które pozostają nieprzeczytane”. Cel szybkości nie usprawiedliwia fałszu. Uczciwy odpowiednik to status „sprawdzone” dla ukończonych, „oczekuje na odczyt” dla dwóch pozostałych. Można zwrócić się do odpowiedzialnej osoby i przedstawić obie informacje bez przymusu lub odwetu. Postawa uczenia się nie oznacza obowiązku zgodzenia się z każdą radą. 
+
+#### Rubryka samokontroli i wizualna aktywność
+
+| Kompetencja | Odpowiedź uzasadniona |
+|---|---|
+| Zakres rady | Odróżnia aktualną obserwację od doświadczenia z innego kontekstu |
+| Niezależność | Rozpoznaje łańcuch zależnych przekazów i nowe źródło |
+| Korekta | Zachowuje wcześniejszy zakres wiedzy oraz przyczynę zmiany |
+| Odpowiedzialność | Odróżnia szacunek od zgody; nie przyjmuje nieprawdziwego statusu |
+
+Porównaj rozwiązania z kluczem. W razie trudności powtórz odpowiednią stację, a nie oceniaj siebie lub radzących na podstawie wyniku.
+
+**H5P — nieoperacyjna specyfikacja interaktywnej mapy.** W sekcji istnieją pakiety quizowe, ale nie potwierdzono zgodnej biblioteki bogatej wizualnej prezentacji; nie tworzymy pozornego pakietu ani nie deklarujemy animacji w Moodle. Autorski SVG i opis dostępny są rzeczywistymi zasobami. Poniższe ekrany zamierzono jako stopniowe odsłanianie czterech kart; wersja tekstowa zawiera tę samą treść bez animacji.
+
+| Ekran | Działanie uczestnika | Po wyborze | Feedback i dostępna alternatywa |
+|---|---|---|---|
+| 1 — Ada/Borys | Wybierz, która relacja dotyczy dzisiaj | Odsłonięcie dwóch różnych okresów | Borys opisuje dziś; Ada wcześniej. Obie mogą być prawdziwe |
+| 2 — G/H/I/J | Połącz wiadomości zależne | Pokazanie strzałek G→H→I oraz J osobno | Dwa źródła, nie cztery; odczytaj listę tekstową |
+| 3 — korekta | Wybierz raport „rozważamy” lub „zatwierdzono” | Odsłonięcie nowej informacji i granicy decyzji | Korekta nie jest sama w sobie dowodem winy; status zależy od potwierdzenia |
+| 4 — rada nieadekwatna | Wybierz uczciwe etykiety | Odsłonięcie „sprawdzone” oraz „oczekuje” | Szacunek dla doświadczenia nie usprawiedliwia nieprawdziwej deklaracji |
+| 5 — podsumowanie | Ułóż krótki odpowiedzialny zapis | Przykład klucza po własnej próbie | Można pominąć interakcję i przeczytać stacje 1–4 |
+
+Dla realizacji przewidziano nawigację krok po kroku, możliwość cofnięcia i rezygnacji z animacji, tekstową etykietę każdego działania i zrozumiałe oznaczenie wyboru niezależne od barwy. Nie zweryfikowano runtime, sterowania klawiaturowego ani importu.
+
+**Dodatkowe źródła:** Tomasz z Akwinu, [Summa theologiae II-II, q. 49, a. 3](https://www.newadvent.org/summa/3049.htm), tekst źródłowy w przekładzie angielskim, oraz [łacińsko-angielska prezentacja tekstu Aquinas 101](https://aquinas101.thomisticinstitute.org/summa/second-part-of-the-second-part/q-49-of-each-quasi-integral-part-of-prudence). [KKK 1806](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), oficjalna wersja angielska — roztropność, nie przepis administracyjny. Materiały medialne: [Thomistic Institute, Prudence (Aquinas 101)](https://www.youtube.com/watch?v=exO3YH45UZU), 2020, angielski, USA; [Sr Mary Christa Nutt RSM, Knowing How to be Happy](https://www.youtube.com/watch?v=NnTAEu7pSf8), 2022, angielski, data przybliżona na podstawie publicznej metadanej; [Canal Aquinate, A relação da prudência com as virtudes morais](https://www.youtube.com/watch?v=1nZrHKvE_14), 8.08.2020, portugalski, Brazylia; [Arquidiócesis de Florencia Caquetá, Catequesis del Papa Francisco: La Prudencia](https://www.youtube.com/watch?v=h9axawiSMrQ), 20.03.2024, hiszpański, Kolumbia. Wykłady i relacje są materiałami pomocniczymi, zróżnicowanymi co do statusu; nie utożsamiamy komentarza medialnego z oficjalnym brzmieniem źródła. Sprawdzono adresy i publiczne opisy, bez odsłuchania filmów. Nie kopiowano nagrań, grafik, muzyki ani przekładów; prawa do dalszego wykorzystania należy potwierdzić u wydawcy.
+
 ## 5. 🗺️ Schemat dydaktyczny
 
 ```mermaid
