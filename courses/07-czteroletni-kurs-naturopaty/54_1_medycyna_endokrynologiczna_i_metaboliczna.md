@@ -102,3 +102,124 @@ Rubryka zawiera sześć kryteriów od 0 do 2: zakres kompetencji, odtworzenie ak
 5. Endocrine Society. Primary Adrenal Insufficiency Guideline Resources [Internet]. [dostęp 24.12.2026]. https://www.endocrine.org/clinical-practice-guidelines/primary-adrenal-insufficiency
 
 **Status:** opracowanie do niezależnej recenzji medycznej, weryfikacji lokalnych zakresów kompetencji i próbnego importu Moodle. Nie przeprowadzono żadnych świadczeń na pacjentach.
+
+
+## 8. 🧭 Warsztat organizacyjny: dostęp do edukacji diabetologicznej i rozróżnienie jej etapów
+
+### 8.1. Po co rozdzielać etapy?
+
+Osoba z chorobą przewlekłą może otrzymać informację o dostępności edukacji, lecz nie mieć możliwości udziału. Może również uczestniczyć w spotkaniu, lecz potrzebować wyjaśnień w bardziej dostępnej formie. Zrozumienie informacji nie jest równoznaczne z wyrażeniem zgody na kolejne działania, wykonaniem planu ani osiągnięciem wyniku metabolicznego. Celem tego warsztatu jest nauczenie się, jak opisać te różnice w sposób użyteczny dla zespołu prowadzącego.
+
+Wszystkie przedstawione poniżej karty są fikcyjnymi zapisami organizacyjnymi. Nie odnoszą się do rzeczywistych osób, parametrów hormonalnych, glikemii, wskazań do leczenia ani praktyk medycznych. Nie udzielamy instrukcji leczenia, nie modyfikujemy planu medycznego i nie dokonujemy oceny ryzyka na podstawie tych kart. Kursant podejmuje decyzje wyłącznie dotyczące jakości dokumentacji i dostępności materiału dydaktycznego. W razie rzeczywistej sytuacji nagłej organizacja pomocy przez uprawniony zespół ma pierwszeństwo przed zajęciami.
+
+Warto wyróżnić kilka niezależnych informacji:
+
+| Pole | Co oznacza | Czego nie potwierdza samo w sobie |
+|---|---|---|
+| Oferowano edukację | Osobie przedstawiono możliwość kontaktu z zespołem | Dostępności dogodnego terminu i formy |
+| Uzgodniono formę | Forma została zaakceptowana w konkretnych warunkach | Faktycznego odbycia spotkania |
+| Uczestniczono | Dostępny zapis udziału | Zrozumienia treści i zgody na dalsze działania |
+| Sprawdzono rozumienie | Odbyła się określona rozmowa edukacyjna | Posłuszeństwa, rezultatu klinicznego lub pełnego zrozumienia wszystkich tematów |
+| Pozostało pytanie | Zapisano nierozstrzygnięte zagadnienie | Braku motywacji |
+| Uzgodniono dalszy kontakt | Znane są zakres i odpowiedzialność | Że ustalenia już wykonano |
+
+W metodyce teach-back, omawianej przez AHRQ, to prowadzący sprawdza skuteczność własnego wyjaśnienia, prosząc rozmówcę o przedstawienie usłyszanej informacji własnymi słowami. Nie jest to egzamin sprawdzający posłuszeństwo. NICE NG197 podkreśla potrzebę wspólnego podejmowania decyzji oraz uwzględniania preferencji i zrozumienia osoby. Odpowiedzialne planowanie wsparcia nie zaczyna się więc od oceny człowieka, lecz od ustalenia, jaką informację mu przekazano, w jakiej formie i czy może z niej skorzystać.
+
+### 8.2. Rozwiązany przykład – osiem kart edukacji
+
+Fikcyjna poradnia organizuje warsztat o korzystaniu z materiałów edukacyjnych i przygotowywaniu pytań do zespołu diabetologicznego. W arkuszu nie ma danych zdrowotnych. Karty A–H opisują wyłącznie status dostępu do informacji. W modelu „niepotwierdzone” oznacza brak dokumentu potwierdzającego etap, a nie stwierdzenie, że wydarzenie nie zaszło.
+
+| Karta | Oferta | Uzgodniona forma | Udział | Sprawdzenie rozumienia | Dodatkowa informacja |
+|---|---|---|---|---|---|
+| A | Tak | Tak | Tak | Tak | Bez otwartych pytań w danym zakresie |
+| B | Tak | Tak | Tak | Tak | Jedno pytanie wymaga konsultacji |
+| C | Tak | Tak | Tak | Niepotwierdzone | Brak zapisu rozmowy |
+| D | Tak | Tak | Niepotwierdzone | Niepotwierdzone | Termin po zakończeniu bieżącego zestawienia |
+| E | Tak | Nie | Niepotwierdzone | Niepotwierdzone | Niedostępny tryb spotkania |
+| F | Tak | Nie | Niepotwierdzone | Niepotwierdzone | Osoba wybrała inną formę kontaktu |
+| G | Niepotwierdzone | Niepotwierdzone | Niepotwierdzone | Niepotwierdzone | Brak dokumentacji oferty |
+| H | Tak | Tak | Tak | Niepotwierdzone | Materiały nie były dostępne w preferowanej formie |
+
+Z ośmiu kart siedem ma potwierdzoną ofertę, pięć uzgodnioną formę, cztery potwierdzony udział, a dwie potwierdzoną rozmowę o rozumieniu. Obliczając wskaźnik udziału wśród wszystkich kart, otrzymujemy 4/8 = 50%. Jeżeli pytanie dotyczy tylko kart z potwierdzoną ofertą, mianownik wynosi siedem i otrzymujemy 4/7, około 57,1%. Jeśli pytamy o udział wśród kart, dla których uzgodniono formę, otrzymujemy 4/5 = 80%. Żadna z tych liczb nie ma znaczenia jako miara odsetka osób wyleczonych lub poprawy parametrów metabolicznych.
+
+Pytanie prowadzącego: czy A i B mogą mieć identyczny status „sprawdzono rozumienie”, mimo że B ma nierozstrzygnięte zagadnienie? Tak, ponieważ etap rozmowy faktycznie odnotowano w obu kartach. Różnią się zakresem dalszej pracy, nie samym faktem odbycia rozmowy. B wymaga odrębnego zapisu otwartego pytania, bez przypisywania kursantowi prawa do jego rozstrzygnięcia.
+
+Czy F należy przypisać brak zainteresowania? Nie, karta informuje o wyborze innego kanału. W modelu nie wiadomo, czy ten kanał był później dostępny. W E zapisano barierę organizacyjną; zadaniem jest odnotowanie możliwości dostosowania formy przez właściwy zespół, nie wywieranie nacisku na udział. G ma status oferty niepotwierdzony; nie można jej wstecznie uznać ani za złożoną, ani za odmówioną.
+
+Poprawna notatka brzmi: „W ośmiu fikcyjnych kartach potwierdzono siedem ofert i pięć uzgodnionych form; cztery karty mają potwierdzenie udziału, dwie zapis rozmowy o rozumieniu. W jednej z tych rozmów pozostało pytanie do zespołu. Należy odrębnie wyjaśnić bariery dostępności i braki dokumentacji. Dane nie opisują skuteczności klinicznej”.
+
+```mermaid
+flowchart TD
+ A[8 kart] --> B[7 potwierdzonych ofert]
+ A --> C[1 oferta niepotwierdzona]
+ B --> D[5 uzgodnionych form]
+ B --> E[2 formy nieuzgodnione]
+ D --> F[4 potwierdzone udziały]
+ D --> G[1 udział niepotwierdzony]
+ F --> H[2 rozmowy o rozumieniu]
+ F --> I[2 rozmowy niepotwierdzone]
+ H --> J[1 pytanie otwarte]
+ H --> K[1 brak otwartego pytania w danym zakresie]
+```
+
+**Rycina 1.** Autorski schemat przepływu potwierdzonych zapisów organizacyjnych, bez danych klinicznych. Alternatywa: z ośmiu kart siedem ma potwierdzoną ofertę, pięć uzgodnioną formę, cztery udział, dwie rozmowę o rozumieniu. Jedna z dwóch rozmów pozostawia otwarte pytanie, druga nie zgłasza otwartego pytania w danym zakresie.
+
+### 8.3. Rozmowa modelowa i karta przekazowa
+
+Ćwiczenie w parach prowadzi się bez znajomości danych rzeczywistych. Jedna osoba odgrywa rolę uczestnika fikcyjnej edukacji, druga rolę osoby wspierającej organizacyjnie. Skrypt nie dotyczy zaleceń terapeutycznych. Zamiast pytać o konkretne wyniki, odtwarzamy trzy czynności administracyjne: przygotowanie pytania, ustalenie formy materiału i potwierdzenie źródła odpowiedzi.
+
+- Uczestnik: „Mam trzy broszury, każda napisana inaczej. Nie wiem, która dotyczy mojego spotkania”.
+- Osoba wspierająca: „Możemy zanotować ich tytuły i daty. Który materiał otrzymałeś od zespołu prowadzącego? Jeśli nie wiemy, poprosimy zespół o wskazanie właściwego dokumentu”.
+- Uczestnik: „Chciałbym dostać krótkie wyjaśnienie w wersji tekstowej”.
+- Osoba wspierająca: „Zapiszę preferencję. Czy dobrze rozumiem, że wolisz tekst dostępny przed spotkaniem? Nie oznacza to jeszcze, że zespół potwierdził możliwość przygotowania takiej formy”.
+- Uczestnik: „Tak. Mam też jedno pytanie, którego nie umiem rozstrzygnąć”.
+- Osoba wspierająca: „Zapiszmy pytanie w Twoich słowach. Odpowiedź dotyczącą leczenia pozostawiamy właściwemu specjaliście”.
+
+W przykładzie najważniejsze jest zakończenie rozmowy z dokładnie opisanym pytaniem i preferencją. Osoba wspierająca nie obiecuje dostarczenia materiału, jeśli nie ma potwierdzenia jego dostępności. Nie zapisuje, że osoba otrzymała odpowiedź, ponieważ ustalono dopiero potrzebę odpowiedzi.
+
+Szablon notatki: kod karty | tytuł i wersja materiału | zadeklarowana preferencja | potwierdzenie dostępności | otwarte pytanie | przewidywana osoba odpowiedzialna | status: oczekuje / potwierdzono / nieustalone. Nie wprowadzamy nazwisk, parametrów zdrowotnych ani kontaktów rzeczywistych. 
+
+### 8.4. 🧩 Praca własna i rubryka
+
+Drugi zbiór obejmuje sześć kart. Pięć ma potwierdzoną ofertę, cztery uzgodnioną formę. Trzy mają zapis uczestnictwa, lecz tylko jedna zapis rozmowy o rozumieniu. Dwie karty, na których nie ma potwierdzenia udziału, różnią się powodem: w pierwszej wyraźnie zapisano przeszkodę transportową, w drugiej nie ma żadnej informacji. Rozmowa o rozumieniu zawiera dwa nierozstrzygnięte pytania.
+
+1. Oblicz udział potwierdzonych spotkań w całym zbiorze i wśród kart z potwierdzoną ofertą.
+2. Oblicz udział rozmów o rozumieniu pośród kart z potwierdzonym uczestnictwem.
+3. Zapisz osobno informację o przeszkodzie transportowej i brak informacji w drugiej karcie.
+4. Wyjaśnij, dlaczego dwie otwarte kwestie nie oznaczają niepowodzenia całej rozmowy edukacyjnej.
+5. Przygotuj krótką notatkę o dalszej pracy, wskazując odpowiedzialność i status pytań.
+
+**Klucz:** 3/6 i 3/5; drugi wskaźnik 1/3. Pierwszą kartę opisujemy jako potwierdzoną barierę transportową, drugą jako brak danych o przyczynie. Otwarte pytania dokumentują granice zrozumienia danego zagadnienia i wskazują możliwość dalszego wyjaśnienia; nie są wynikiem pomiaru zdrowia. Notatka może brzmieć: „Dwie kwestie wymagają odpowiedzi właściwego zespołu. Status odpowiedzi oczekuje. Potrzebne jest ustalenie dostępności formy spotkania; w jednej karcie brak danych o przyczynie niepotwierdzonego udziału”. Nie podejmujemy żadnej decyzji terapeutycznej.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Rachunki | Trzy poprawne ułamki | Jedna pomyłka | Mianowniki nieznane |
+| Statusy | Odróżnia brak danych i barierę | Częściowy opis | Utożsamia oba |
+| Pytania | Odrębnie odnotowane | Niepełny zapis | Zgaduje odpowiedź |
+| Preferencje | Szanowane | Niepełna informacja | Presja na udział |
+| Odpowiedzialność | Właściwy zespół i status | Brak statusu | Samodzielna decyzja kliniczna |
+| Wniosek | Proces, nie efekt zdrowotny | Nieprecyzyjny | Fałszywa deklaracja efektu |
+
+### 8.5. H5P – pełna specyfikacja aktywności (nieoperacyjna)
+
+W sprawdzonym drzewie kursu nie ma potwierdzonego pakietu ani biblioteki H5P. Nie można zweryfikować manifestu i zależności instalacji Moodle. Poniższe oryginalne treści są gotowe do przeniesienia do edytora H5P Single Choice Set, po weryfikacji typu i wersji. To specyfikacja i papierowa alternatywa, nie działający pakiet.
+
+| Pytanie | Odpowiedzi | Klucz i informacja zwrotna |
+|---|---|---|
+| W zbiorze ośmiu kart potwierdzono cztery udziały. Jaki jest udział w całym zbiorze? | 4/8; 4/7; 2/8 | 4/8. 4/7 dotyczy innego mianownika, a 2/8 rozmów. |
+| Co oznacza niepotwierdzony udział? | Brak udokumentowania; odmowę; niepowodzenie terapii | Brak udokumentowania. Inne interpretacje wymagają danych. |
+| Karta B zawiera rozmowę i pytanie otwarte. Czy rozmowę odnotowano? | Tak; nie; nie wiadomo | Tak. Pytanie zapisuje się niezależnie. |
+| Co zrobić z prośbą o dostosowany materiał? | Zapisać preferencję i sprawdzić dostępność; obiecać gotowy plik; zmusić do dostępnej formy | Pierwsza odpowiedź. Preferencja nie przesądza dostępności. |
+| Kto odpowiada za nierozstrzygnięte pytanie kliniczne? | Kompetentny zespół; redaktor kursu; przypadkowy komentator | Kompetentny zespół. Kursant pomaga w przekazaniu pytania. |
+
+Instrukcja otwierająca: „Wybierz po jednej odpowiedzi. Każde pytanie ma jeden prawidłowy wariant. Po błędzie przeczytaj informację zwrotną. Nie dotyczy to leczenia”. Jeden punkt dydaktyczny za prawidłowy wybór, zero za pozostałe; podsumowanie wskazuje liczbę odpowiedzi i zachęca do poprawy. Wersja papierowa używa dokładnie tych kart i klucza. Test przed publikacją: wymagania biblioteki, manifest i ponowny import testowy, pięć poprawnych i dziesięć błędnych wyborów, klawiatura/czytnik, dostępność tabel, tekst zamiast zależności od wideo. Nie zmieniano ocen ani importu Moodle.
+
+### 8.6. 🌍 Źródła i multimedia
+
+- [AHRQ Teach-Back Strategy](https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback-video.html) (USA, EN): materiał szkoleniowy Kelly Smith, publikacja ok. 2017 na podstawie metadanych. Pytanie: co sprawdza prowadzący?
+- [TeamSTEPPS: Applying CUS and Teach Back in Inpatient Setting](https://www.youtube.com/watch?v=M-w9wFEuPFc), AHRQ Patient Safety, materiał University of Rochester Medical Center, 28.08.2023, USA, EN (scenariusz uwzględnia język hiszpański). Omów rolę dostępnego języka.
+- [Codzienna profilaktyka cukrzycy](https://www.youtube.com/watch?v=4hNU3knBmXI), Akademia NFZ, PL, nagranie ok. 2021; data dzienna nieustalona, materiał informacyjny. Określ różnicę między ogólną edukacją a indywidualnym planem.
+- [Videos for your patients](https://www.diabetes.org.uk/for-professionals/improving-care/resources/diabetes-self-management-education/videos-for-patients), Diabetes UK, EN, data nieustalona. Porównaj funkcję publicznego materiału z rozmową indywidualną.
+- [NICE NG197 – Shared decision making](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making-pdf-66142087186885), 2021, źródło wytycznych o komunikacji, nie materiał wideo.
+
+Publiczne opisy i adresy sprawdzono 26.12.2026; nie odtwarzano nagrań, nie potwierdzono licencji na ich kopiowanie, linki mogą wymagać dostępu do platformy. Nie kopiowano grafiki, audio ani filmów. Nie znaleziono właściwych zweryfikowanych multimediów czeskich, słowackich, rosyjskich, chińskich i japońskich; nie zastępowano braków reklamami. Przed wykorzystaniem wymagana jest recenzja dydaktyczna i kliniczna.
