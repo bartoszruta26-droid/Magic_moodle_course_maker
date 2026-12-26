@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Jedna granica, trzy powroty echa</title><desc id="dsc">Po lewej trzy drogi o długości 2d, 4d i 6d pomiędzy jedną powierzchnią a nadajnikiem. Po prawej model wyświetlacza pokazuje trzy kreski na d, 2d i 3d. Dwie dalsze kreski nie odpowiadają dodatkowym granicom.</desc>
+<rect width="1000" height="650" rx="18" fill="#f3f6fa"/>
+<text x="40" y="46" font-family="sans-serif" font-size="27" font-weight="bold" fill="#142436">Jedna granica — wiele powrotów echa</text>
+<text x="40" y="76" font-family="sans-serif" font-size="17" fill="#34495e">Model idealny: droga i położenie na ekranie to różne wielkości</text>
+<rect x="30" y="105" width="525" height="475" rx="12" fill="#fff" stroke="#7186a1"/>
+<rect x="575" y="105" width="395" height="475" rx="12" fill="#fff" stroke="#7186a1"/>
+<text x="55" y="140" font-family="sans-serif" font-size="22" font-weight="bold" fill="#142436">Droga w modelu</text>
+<text x="595" y="140" font-family="sans-serif" font-size="22" font-weight="bold" fill="#142436">Zapis pozornej głębokości</text>
+<path d="M75 190 H520 M75 355 H520" fill="none" stroke="#142436" stroke-width="5"/>
+<text x="75" y="175" font-family="sans-serif" font-size="17" fill="#142436">Nadajnik/odbiornik</text>
+<text x="75" y="380" font-family="sans-serif" font-size="17" fill="#142436">Jedna granica odbijająca</text>
+<path d="M100 190 L130 355 L160 190" fill="none" stroke="#21618c" stroke-width="5"/>
+<path d="M210 190 L230 355 L250 190 L270 355 L290 190" fill="none" stroke="#975a08" stroke-width="5"/>
+<path d="M340 190 L365 355 L390 190 L415 355 L440 190 L465 355 L490 190" fill="none" stroke="#633c90" stroke-width="5"/>
+<text x="95" y="425" font-family="sans-serif" font-size="24" fill="#21618c">2d</text>
+<text x="215" y="425" font-family="sans-serif" font-size="24" fill="#975a08">4d</text>
+<text x="380" y="425" font-family="sans-serif" font-size="24" fill="#633c90">6d</text>
+<text x="75" y="480" font-family="sans-serif" font-size="17" fill="#142436">Schemat zygzaka to symbol kolejności,</text>
+<text x="75" y="505" font-family="sans-serif" font-size="17" fill="#142436">a nie rzeczywista geometria wiązki.</text>
+<path d="M620 190 H915" stroke="#7186a1" stroke-width="2"/>
+<path d="M620 275 H915" stroke="#21618c" stroke-width="6"/>
+<path d="M620 360 H915" stroke="#975a08" stroke-width="6" stroke-dasharray="16 8"/>
+<path d="M620 445 H915" stroke="#633c90" stroke-width="6" stroke-dasharray="16 8"/>
+<text x="625" y="263" font-family="sans-serif" font-size="18" fill="#142436">d · pierwszy powrót</text>
+<text x="625" y="348" font-family="sans-serif" font-size="18" fill="#142436">2d · kolejne echo</text>
+<text x="625" y="433" font-family="sans-serif" font-size="18" fill="#142436">3d · kolejne echo</text>
+<text x="600" y="500" font-family="sans-serif" font-size="17" fill="#142436">Kreski przerywane nie są</text>
+<text x="600" y="525" font-family="sans-serif" font-size="17" fill="#142436">następnymi granicami.</text>
+<text x="40" y="620" font-family="sans-serif" font-size="16" fill="#34495e">Autorski diagram papierowy; nie jest obrazem badania ani instrukcją obsługi aparatu.</text>
+</svg>
