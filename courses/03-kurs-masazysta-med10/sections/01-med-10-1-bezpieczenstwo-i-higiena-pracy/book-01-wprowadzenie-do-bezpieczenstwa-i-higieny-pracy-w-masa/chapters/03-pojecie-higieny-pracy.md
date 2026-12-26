@@ -118,6 +118,44 @@ Oceniający przyznaje po 0–2 punkty za pięć kryteriów: poprawne rozróżnie
 
 Projekt interakcji H5P: wybór jednej najlepszej decyzji w sześciu sytuacjach H1–H6, z objaśnieniem i dostępną wersją tekstową. Nie utworzono pakietu binarnego ani wpisu importowego.
 
+## 6.3. Pracownia E: czytanie etykiety i karty charakterystyki
+
+Zadanie trwa 25 minut i wykorzystuje wyłącznie papierowe karty. Nie przynosimy koncentratów, nie otwieramy opakowań i nie wykonujemy mieszanin. Rozróżniamy etykietę środka od dokumentu opisującego jego zagrożenia i warunki bezpiecznego stosowania. Europejska Agencja Chemikaliów (ECHA) udostępnia polski przewodnik po [piktogramach CLP](https://echa.europa.eu/pl/regulations/clp/clp-pictograms) oraz objaśnienie roli [kart charakterystyki](https://echa.europa.eu/pl/safety-data-sheets). Materiały te pomagają zorientować się w strukturze informacji. Nie zastępują etykiety ani karty charakterystyki rzeczywiście używanej substancji lub mieszaniny.
+
+**Grafika źródłowa:** [GHS-pictogram-exclam.svg](https://commons.wikimedia.org/wiki/File:GHS-pictogram-exclam.svg), symbol systemu GHS, źródło UNECE, adaptacja SVG opisana na Commons, oznaczenie domeny publicznej. Weryfikacja 26.12.2026. **Opis alternatywny:** czarny wykrzyknik na białym tle ujętym w czerwoną ramę w kształcie rombu. Sama grafika nie rozstrzyga o rodzaju czynności, którą można wykonać z konkretnym preparatem. Odsyłacz do źródła, pliku nie kopiowano.
+
+| Karta | Informacja znaleziona przez pracownika | Oczekiwany następny krok |
+| --- | --- | --- |
+| E1 | Piktogram jest widoczny, ale brak dalszej informacji o produkcie | Wstrzymać użycie do ustalenia tożsamości i właściwych instrukcji |
+| E2 | Dokument odnosi się do innego wariantu produktu | Nie stosować go w zastępstwie właściwej wersji |
+| E3 | W dokumentacji lokalnej wymieniono nieaktualną nazwę dostawcy | Zgłosić rozbieżność osobie odpowiedzialnej i uzyskać bieżącą informację |
+| E4 | Warunki przechowywania na karcie nie odpowiadają miejscu przygotowanemu w gabinecie | Nie dopuszczać do używania niezgodnego ze wskazaniami |
+| E5 | Instrukcja jest w języku niezrozumiałym dla wykonawcy | Ustalić z odpowiedzialną osobą zrozumiałe informacje i szkolenie przed pracą |
+
+Każdy zespół przedstawia jedną kartę, wskazując źródło informacji, czego nadal brakuje oraz kto odpowiada za rozstrzygnięcie. Nie ocenia samodzielnie bezpieczeństwa narażenia na podstawie zapachu, barwy czy wielkości opakowania. W ostatniej rundzie prowadzący podaje fikcyjny scenariusz zgłoszenia niewłaściwego narażenia. Uczestnik wskazuje właściwą procedurę awaryjną i źródło instrukcji; nie proponuje neutralizacji środka innym preparatem. W razie nagłego zagrożenia zdrowia lub życia pomoc zgodnie z pilnością ma pierwszeństwo, w Polsce poza placówką 112 lub 999. To ćwiczenie nie zastępuje instrukcji pierwszej pomocy przy narażeniu na konkretną substancję.
+
+## 6.4. Pracownia F: ergonomia i organizacja stanowiska
+
+Obciążenie zawodowe zależy nie tylko od pojedynczego ruchu, lecz także od organizacji pracy i warunków, w których ruchy są powtarzane. [EU-OSHA](https://osha.europa.eu/pl/themes/musculoskeletal-disorders) omawia wieloczynnikowy charakter dolegliwości mięśniowo-szkieletowych oraz potrzebę działań odnoszących się do wyposażenia, organizacji pracy i pracowników. Polska [Państwowa Inspekcja Pracy](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego) wyjaśnia rolę oceny i dokumentowania ryzyka zawodowego. Pracownia nie wyznacza indywidualnie bezpiecznej wysokości stołu, siły nacisku, liczby zabiegów ani czasu odpoczynku. Służy sprawdzeniu, czy uczestnik zauważa możliwe zagrożenia i potrafi wskazać wykonalną drogę ograniczenia ryzyka.
+
+Narysuj plan hipotetycznego gabinetu. Użyj oznaczeń tekstowych dla stołu, przejść, wyposażenia czystego i używanego oraz miejsca dokumentacji. Nie ustawiaj osób na stole i nie ćwicz na nich technik masażu. W pierwszej rundzie uczestnik zaznacza czynności wymagające sięgania, przenoszenia przedmiotu lub utrzymywania pozycji. W drugiej proponuje zmianę położenia wyposażenia albo kolejności działań. W trzeciej sprawdza, czy nowy wariant nie pogarsza drożności przejść ani rozdzielenia stref. Prowadzący wykorzystuje wyłącznie fikcyjne wymiary, nie zatwierdza w ten sposób rzeczywistego stanowiska pracy.
+
+| Karta | Fikcyjna obserwacja | Działanie organizacyjne do rozważenia |
+| --- | --- | --- |
+| R1 | Pracownik wielokrotnie przemieszcza wyposażenie między odległymi strefami | Sprawdzić możliwość bezpiecznego rozmieszczenia przy zachowaniu obiegu |
+| R2 | Wózek blokuje drogę dojścia do wyposażenia | Zgłosić i usunąć przeszkodę zgodnie z zasadami obiektu |
+| R3 | Regulacja stołu nie działa prawidłowo | Wstrzymać użycie, zgłosić usterkę; nie improwizować naprawy |
+| R4 | W grafiku nie przewidziano czasu na czynności przygotowawcze | Zmienić organizację, nie przyspieszać kosztem bezpieczeństwa |
+| R5 | Zgłoszono niepokojące dolegliwości przy powtarzalnej pracy | Zapewnić możliwość zgłoszenia i odpowiedniej oceny, nie przypisywać samodzielnie rozpoznania |
+
+Zadanie ilościowe: w modelu pierwotnym przygotowanie wyposażenia wiąże się z sześcioma przejściami po cztery metry, a w nowym wariancie z czterema przejściami po trzy metry. Suma długości wynosi odpowiednio 24 i 12 metrów. Różnica to 12 metrów, czyli 50% pierwszej wartości. Wynik dotyczy całkowicie fikcyjnej drogi i nie dowodzi zmniejszenia ryzyka zawodowego o 50%. Po zmianie trzeba zweryfikować jakość działania, drożność, dostępność oraz higienę. Oceniający sprawdza, czy student potrafi wskazać te ograniczenia i nie wyciąga wniosku zdrowotnego na podstawie samego rachunku.
+
+## 6.5. Pracownia G: kontrola warunków i zamknięcie niezgodności
+
+[PIP – Pomieszczenia pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/pomieszczenia-pracy) omawia wymagania związane z pomieszczeniami, wentylacją i organizacją stanowisk. W fikcyjnym modelu pracownik odnotowuje nietypowe warunki, lecz nie występuje jako osoba wykonująca urzędowy pomiar narażenia. Prowadzący przygotowuje trzy karty: awaria wentylacji, nieczytelne oznaczenie opakowania i niesprawna regulacja wyposażenia. Każda zawiera osobny czas zgłoszenia i pole na informację o dalszym stanie. Zadaniem jest nazwanie osoby odpowiedzialnej za ocenę, ustalenie co pozostaje wstrzymane i jakie potwierdzenie będzie wymagane przed ponownym dopuszczeniem.
+
+W drugiej rundzie fikcyjny odbiorca wiadomości odpowiada „przyjąłem zgłoszenie”. Uczestnik odróżnia przyjęcie od usunięcia problemu. Nie wpisuje „gotowe do pracy” tylko dlatego, że informacja dotarła do odpowiedniej osoby. Przy braku odpowiedzi stosuje uzgodnioną ścieżkę eskalacji. Każda grupa następnie poprawia jedno błędne zdanie z karty. Ocena dotyczy prawdziwości zapisu i tego, czy w okresie niepewności nie dopuszczono do używania wyposażenia lub środka wbrew procedurze.
+
 ## 7. Pytania utrwalające i słowniczek
 
 - Kiedy potrzebne jest mycie rąk, a kiedy dobiera się odpowiednią metodę higieny zgodnie z procedurą?
@@ -125,6 +163,19 @@ Projekt interakcji H5P: wybór jednej najlepszej decyzji w sześciu sytuacjach H
 - Czym obieg czystych tekstyliów różni się od obiegu używanych?
 - Dlaczego brak wpisu nie jest potwierdzeniem braku zdarzenia?
 - Jakie informacje wymagają konsultacji z właściwą osobą odpowiedzialną za BHP lub ochronę przed zakażeniami?
+
+### Sprawdzian decyzji z pracowni E–G
+
+Rozwiąż samodzielnie sześć krótkich zadań, a dopiero później porównaj odpowiedzi. Każdy punkt wymaga nazwania braku, właściwego działania oraz jego uzasadnienia.
+
+1. Widoczny jest znak ostrzegawczy, ale nazwa preparatu jest nieczytelna. Czy znak pozwala zidentyfikować produkt?
+2. Karta charakterystyki wskazuje inny wariant środka niż etykieta. Czy można uznać ją za właściwą?
+3. Fikcyjna długość drogi zmieniła się z 24 do 12 metrów. Co dokładnie zmniejszyło się o połowę?
+4. Odbiorca komunikatu o awarii potwierdził przyjęcie. Czy stanowisko jest już gotowe?
+5. Pracownik zgłasza uciążliwość powtarzanych ruchów. Czy można na tej podstawie wpisać rozpoznanie choroby?
+6. Wariant ustawienia wyposażenia skraca drogę, ale blokuje przejście. Czy należy go wdrożyć?
+
+**Klucz:** 1. Nie; wstrzymaj użycie do ustalenia informacji. 2. Nie; zweryfikuj właściwy dokument. 3. Suma podanych fikcyjnych odległości, nie ryzyko zdrowotne. 4. Nie; konieczne potwierdzenie usunięcia niezgodności. 5. Nie; potrzebna właściwa ocena. 6. Nie; zachowanie bezpiecznego przejścia jest warunkiem zmiany. Zaliczenie próby wymaga poprawienia każdej odpowiedzi mogącej prowadzić do niebezpiecznego działania.
 
 **Słowniczek:** narażenie – kontakt z czynnikiem mogącym oddziaływać na zdrowie; czyszczenie – usuwanie zabrudzeń; dezynfekcja – proces ograniczający drobnoustroje w określonym zakresie; sterylizacja – odrębny, zwalidowany proces; czas kontaktu – warunek stosowania konkretnego preparatu. Definicje dydaktyczne nie zastępują przepisów i szczegółowych norm.
 
@@ -137,6 +188,11 @@ Projekt interakcji H5P: wybór jednej najlepszej decyzji w sześciu sytuacjach H
 5. CDC. [Laundry and Bedding](https://www.cdc.gov/infection-control/hcp/environmental-control/laundry-bedding.html). EN.
 6. CDC. [Clean Hands in Healthcare Training](https://www.cdc.gov/clean-hands/hcp/training/index.html). EN.
 7. CDC. [Wash your hands poster](https://commons.wikimedia.org/wiki/File%3AWash-your-hands-poster-english-508.pdf). Domena publiczna.
+
+8. ECHA. [Piktogramy CLP](https://echa.europa.eu/pl/regulations/clp/clp-pictograms) i [Karty charakterystyki](https://echa.europa.eu/pl/safety-data-sheets). PL.
+9. EU-OSHA. [Zaburzenia układu mięśniowo-szkieletowego](https://osha.europa.eu/pl/themes/musculoskeletal-disorders). PL.
+10. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego) i [Pomieszczenia pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/pomieszczenia-pracy). PL.
+11. UNECE/Wikimedia Commons. [GHS-pictogram-exclam.svg](https://commons.wikimedia.org/wiki/File:GHS-pictogram-exclam.svg). Domena publiczna.
 
 Odsyłacze sprawdzono 26.12.2026. H5P, audyt sanitarny i import Moodle pozostają do wykonania. Zachowano powiązanie z programem, usunięto szablon przypadków klinicznych nieadekwatnych do higieny oraz nieuzasadnione uogólnienia o parametrach środowiska i temperaturze prania.
 
