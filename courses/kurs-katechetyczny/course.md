@@ -3679,7 +3679,10 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.2. Łaska umocnienia w chorobie
 - Plik: `61_02_laska_umocnienia_w_chorobie.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (915 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](61_02_laska_umocnienia_w_chorobie.md)
+- [Bank pytań GIFT](question-bank/61_02.gift)
+- [H5P do pilotażu](h5p/61_02_mapa_umocnienia.h5p)
 
 #### 61.3. Duchowa pociecha
 - Plik: `61_03_duchowa_pociecha.md`
