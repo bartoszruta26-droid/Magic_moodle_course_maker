@@ -241,6 +241,176 @@ Etykiety powinny być tworzone według jawnych kryteriów. W miarę możliwości
 
 Podział powinien odpowiadać pytaniu badawczemu. W wielu zastosowaniach neurologicznych należy dzielić dane na poziomie pacjenta, a nie pojedynczego obrazu czy fragmentu sygnału. Wskazane jest również testowanie na danych z innego ośrodka, producenta, okresu lub systemu akwizycji.
 
+
+
+#### 5.5.1. 🗂️ Niezależność zbioru oceny: kopie, grupy pochodzenia i informacja dostępna dopiero później
+
+**Cel dydaktyczny:** uczestnik potrafi odróżnić zbiór użyty do opracowania reguły od zbioru służącego do jej wyboru i od niezależnego zestawu oceny. Rozpoznaje, kiedy pozornie różne rekordy mają wspólne pochodzenie, a ich rozdzielenie między zestawy nie zapewnia niezależności. Potrafi wskazać sytuację, w której informacja potrzebna do oceny nie była dostępna w deklarowanym momencie, oraz wyjaśnić, dlaczego na podstawie takiego opisu nie wolno oceniać zdolności uogólniania.
+
+**Organizacja i bezpieczeństwo:** 110–120 minut. Potrzebne są wyłącznie papierowe karty fikcyjnego archiwum pocztówek, ołówek i ewentualnie kalkulator. Wartości dotyczą kategorii kolekcjonerskich, nie stanu zdrowia. Nie tworzymy, nie trenujemy i nie uruchamiamy modelu komputerowego, nie korzystamy z rzeczywistych dokumentów lub danych osobowych, nie wykonujemy analizy obrazów neurologicznych, nie obliczamy progów klinicznych i nie ustalamy decyzji zdrowotnych. Pracownia uczy krytycznego odczytu opisu badania i kompletności raportowania.
+
+##### 5.5.1.A. Teoria — o jaką niezależność pytamy?
+
+W lekturze publikacji dotyczących sztucznej inteligencji łatwo pomylić liczbę rekordów z liczbą niezależnych jednostek obserwacji. Przykładowo jeden obiekt źródłowy może zostać przedstawiony w kilku plikach, kopiach, wersjach lub fragmentach. Jeżeli autor analizy oznacza wszystkie te zapisy jako osobne rekordy, nie zmienia to ich pochodzenia. Z tego względu autorzy metod badawczych zwracają uwagę na poziom grupowania oraz sposób podziału danych, a nie tylko proporcje rozdzielenia rekordów.
+
+Wytyczne CLAIM 2024 dotyczą raportowania zastosowań AI w obrazowaniu medycznym. W szczególności punkty 19–20 wskazują potrzebę wyjaśnienia sposobu przypisywania danych do rozłącznych zbiorów oraz poziomu tej rozłączności. TRIPOD+AI (2024) odnosi się do kompletnego raportowania badań nad modelami predykcji. Oba dokumenty wspomagają autorów i czytelników publikacji, ale spełnienie wymagań raportowych nie jest dowodem bezpieczeństwa lub skuteczności narzędzia. W pracowni nie stosujemy ich jako algorytmu wdrażania technologii. Wykorzystujemy wyłącznie ogólną zasadę, że ocena powinna być zrozumiała w świetle pochodzenia danych, sposobu podziału oraz przeznaczenia narzędzia.
+
+Pojęcia zbioru treningowego, walidacyjnego i testowego bywają stosowane różnie w zależności od publikacji. Najważniejsza jest funkcja zbioru, nie jego nazwa. Zbiór używany do dopracowywania reguły lub jej ustawień pełni rolę rozwojową. Zbiór używany do wyboru jednej z kilku propozycji uczestniczy pośrednio w kształtowaniu ostatecznego rozwiązania. Zbiór przeznaczony do sprawdzenia z góry ustalonego rozwiązania pełni rolę oceny. Jeżeli po poznaniu jego wyników wybiera się nowe rozwiązanie i ponownie raportuje wynik na tych samych danych, ich funkcja faktyczna ulega zmianie. Samo zachowanie nazwy „test” w tabeli nie przywraca niezależności.
+
+Przeciek informacyjny (*data leakage*) jest tu rozumiany jako nieuprawnione uwzględnienie informacji w określonym etapie opracowywania lub oceniania reguły z punktu widzenia deklarowanego pytania. Może chodzić o wspólne pochodzenie rekordów, wykorzystanie odpowiedzi, które miały być niewidoczne podczas wyboru reguły, lub użycie informacji dostępnej dopiero po momencie, którego dotyczy deklarowana ocena. To nie jest pojęcie tożsame z incydentem naruszenia poufności. Dane mogą pozostać wewnątrz jednego projektu, a mimo to naruszyć metodologiczną niezależność zbiorów. Z kolei nieuprawnione ujawnienie prywatnej informacji może wystąpić nawet w projekcie, który prawidłowo rozdziela dane do celów metodologicznych. Nie utożsamiamy jakości badania z bezpieczeństwem informacji.
+
+| Pytanie do raportu | Potrzebna informacja | Błędne uproszczenie |
+|---|---|---|
+| Jaka jednostka jest oceniana? | obiekt, grupa, dokument lub rekord zgodnie z opisem | każdy plik to niezależny przypadek |
+| Jak rozdzielono zbiory? | role zestawów, reguła i pochodzenie | różne nazwy gwarantują rozłączność |
+| Kiedy wybrano regułę? | etap poznania odpowiedzi i wyboru propozycji | nazwa testu zapewnia niezależność |
+| Kiedy powstała informacja? | moment zdarzenia i jego dostępności | późniejszy zapis był zawsze znany wcześniej |
+| Co pozwala ustalić wynik? | zakres, ograniczenia i warunki oceny | dowód skuteczności całego systemu |
+
+##### 5.5.1.B. Warsztat 1 — osiem kart i cztery obiekty źródłowe
+
+Fikcyjne archiwum ma osiem kart o czterech pocztówkach. Każda pocztówka ma dwa zapisy: oryginał katalogowy i kopię z późniejszą etykietą. Autor fikcyjnej oceny przydzielił karty do dwóch przegród. Przegroda R zawiera cztery karty służące do opracowania papierowej reguły przyporządkowania, E zawiera cztery karty, na których reguła ma być sprawdzona. Zadanie nie obejmuje tworzenia rzeczywistego algorytmu; wyłącznie porównujemy ich pochodzenie.
+
+| Karta | Pocztówka źródłowa | Wersja | Przegroda |
+|---|---|---|---|
+| A1 | A | oryginał | R |
+| A2 | A | kopia | E |
+| B1 | B | oryginał | R |
+| B2 | B | kopia | R |
+| C1 | C | oryginał | E |
+| C2 | C | kopia | E |
+| D1 | D | oryginał | E |
+| D2 | D | kopia | R |
+
+**Krok 1 — liczba kart.** W R są A1, B1, B2, D2; w E A2, C1, C2, D1. Zbiory mają po cztery karty. Nie mają wspólnych identyfikatorów kart. Gdyby raport podawał wyłącznie liczebności i unikatowość nazw plików, można by sądzić, że problem niezależności rozwiązano.
+
+**Krok 2 — liczba obiektów źródłowych.** W R występują pocztówki A, B i D. W E występują A, C i D. Wspólna jest zatem para obiektów A i D. To, że przyjęto inne oznaczenia kart A1 i A2, nie zmienia ich wspólnego pochodzenia.
+
+**Krok 3 — zakres pytania.** Jeśli pytanie dotyczy odtworzenia klasyfikacji karty pochodzącej od pocztówki już widzianej w zestawie R, taki rodzaj oceny mógłby odpowiadać określonemu, wąskiemu celowi. Nie wolno jednak przedstawiać go jako sprawdzenia na całkiem nowych pocztówkach. Jeżeli celem jest ocena reguły na nieznanych obiektach, przedstawiony podział jest niewystarczający. Znaczenie wynika z deklarowanego pytania i pochodzenia jednostek. Nie wybieramy jednego podziału jako uniwersalnie właściwego dla wszystkich analiz.
+
+**Krok 4 — alternatywny papierowy układ.** Przenieśmy w zagadce całe grupy: A i B do R, C i D do E. Teraz nadal w każdej przegrodzie są cztery karty, ale nie mają wspólnych obiektów źródłowych. Ta konkretna operacja pokazuje różnicę między rozdzielaniem kart a rozdzielaniem grup. Nie gwarantuje sama w sobie, że zestaw E będzie reprezentatywny dla wszystkich możliwych pocztówek ani że wynik pozostanie taki sam w innej kolekcji. Potwierdza jedynie brak wskazanego rodzaju nakładania się w tym zdefiniowanym zbiorze.
+
+~~~mermaid
+flowchart TD
+    A["Karty A1 i A2"] --> G["Obiekt A"]
+    B["Karty B1 i B2"] --> H["Obiekt B"]
+    C["Karty C1 i C2"] --> I["Obiekt C"]
+    D["Karty D1 i D2"] --> J["Obiekt D"]
+    G --> R["Przegroda R"]
+    H --> R
+    I --> E["Przegroda E"]
+    J --> E
+~~~
+
+*Rysunek 6. Autorski schemat umownego podziału pocztówek według pochodzenia.* Alternatywa tekstowa: po dwie karty A1/A2, B1/B2, C1/C2 i D1/D2 należą do obiektów A, B, C i D. Całe grupy A oraz B umieszczono w R, całe grupy C oraz D w E. W modelu nie ma obiektu obecnego w obu przegrodach. Nie oznacza to automatycznie reprezentatywności, skuteczności lub bezpieczeństwa jakiegokolwiek systemu.
+
+**Notatka:** „Osiem kart reprezentuje cztery obiekty. W pierwotnym układzie dwie z czterech pocztówek pojawiają się w obu przegrodach, mimo braku wspólnych nazw kart. W układzie alternatywnym cztery karty R i cztery karty E pochodzą z odrębnych grup”. W raporcie należy zachować obie liczebności i wyjaśnienie poziomu rozłączności.
+
+##### 5.5.1.C. Warsztat 2 — kopia potrafi mieć inny identyfikator
+
+Kolejne archiwum zawiera pocztówki pochodzące z dwóch wydawnictw. W tabeli A-101 i A-307 mają zupełnie inne identyfikatory, ale opis pochodzenia mówi, że pierwsza została zeskanowana z tego samego wzoru, z którego drugą utworzono przez zmianę etykiety. Trzeci dokument ma identyfikator B-200 i nie zawiera informacji o wzorze. Czwarty B-201 pochodzi z odrębnego, zidentyfikowanego wzoru.
+
+| Id wpisu | Pochodzenie opisane w karcie | Status |
+|---|---|---|
+| A-101 | wzór P | oryginalny zapis |
+| A-307 | wzór P | inna etykieta |
+| B-200 | brak opisu wzoru | pochodzenie nieustalone |
+| B-201 | wzór Q | odrębny wzór |
+
+Rozwiązanie: możemy od razu zgrupować A-101 i A-307 jako pochodzące z tego samego wzoru P. B-201 ma wskazane pochodzenie Q, różne od P. B-200 nie daje podstaw do potwierdzenia tożsamości ani odmienności względem pozostałych wzorów. Nie wolno przyjąć, że odmienny identyfikator zastępuje brak informacji o pochodzeniu. Nie usuwamy także B-200 jako duplikatu bez dowodu. Zachowujemy osobno stan „pochodzenie nieustalone”.
+
+Prowadzący prosi o uzupełnienie karty w dwa pola: „identyfikator rekordu” i „identyfikator grupy źródłowej”. Każdy student ma oznaczyć drugi identyfikator jako „nieznany” dla B-200. Następnie należy odpowiedzieć, czy można na podstawie pełnej tabeli potwierdzić, iż wszystkie wpisy z prefiksem B stanowią odrębne grupy. Odpowiedź brzmi: nie. Prefiks może być przydzielony w innym systemie administracyjnym, a opis wzoru dla B-200 nie został podany.
+
+**Wariant z dwoma źródłami:** A-307 dodatkowo zawiera kartę metryczną C-9, dołączoną przez innego redaktora. Nie wiemy, czy karta C-9 pochodzi z tej samej pocztówki, czy opisuje niezależne zdarzenie dotyczące tekstu etykiety. Nie można automatycznie uznać dwóch dokumentów w jednej teczce ani za dwie niezależne jednostki, ani za identyczny materiał. Właściwe pytanie dotyczy zakresu i pochodzenia każdego elementu dokumentacji.
+
+Ten warsztat ćwiczy język odczytu artykułu: raport powinien pozwolić ustalić, czy jednostka pochodzenia ma znaczenie dla deklarowanej oceny. Samo stwierdzenie „rekordy podzielono losowo” nie odpowiada na pytanie o to, czy grupy wspólnego pochodzenia były rozłączne.
+
+##### 5.5.1.D. Warsztat 3 — kiedy odpowiedź stała się dostępna?
+
+W fikcyjnej pracowni celem jest ocena, czy papierowa reguła przyporządkowywania pocztówek działa na podstawie informacji dostępnych przed decyzją redaktora. Nie klasyfikujemy rzeczywistych dokumentów. Autorzy zagadki przedstawiają tabelę z czterema elementami informacji:
+
+| Pole karty | Zdarzenie opisane | Chwila dostępności w fikcyjnym modelu |
+|---|---|---|
+| Kod wystawy | przypisany przy przyjęciu pocztówki | przed oceną |
+| Tytuł pocztówki | odczytany przez redaktora | przed oceną |
+| Kategoria końcowa | zatwierdzona po ocenie | po ocenie |
+| Adnotacja o poprawności | uzupełniona na podstawie kategorii końcowej | po ocenie |
+
+Załóżmy, że autor przedstawia regułę, która w praktyce odtwarza zatwierdzoną kategorię z ostatniej kolumny. Po zakończeniu redakcji może to poprawnie odczytywać istniejący dokument. Jednak gdy ten sam rezultat jest przedstawiany jako dowód działania reguły przed zatwierdzeniem kategorii, mamy problem zgodności z momentem deklarowanej oceny. Adnotacji nie było jeszcze wtedy. Niemożliwe jest użycie jej jako informacji dostępnej przed zdarzeniem w tak zdefiniowanej zagadce.
+
+**Krok 1:** jawnie określ moment pytania: przed decyzją redaktora. **Krok 2:** zaznacz dostępne elementy: kod i tytuł. **Krok 3:** odrębnie oznacz kategorię końcową i adnotację jako informacje późniejsze, które mogą służyć do późniejszego porównania, ale nie odpowiadają na pytanie o to, co było znane wcześniej. **Krok 4:** zapisz ograniczenie wyniku: „Raport wskazuje na wykorzystanie informacji dostępnej po deklarowanym momencie. Nie potwierdzono zatem działania reguły na informacjach wcześniejszych”.
+
+Gdyby celem była wyłącznie kontrola kompletności archiwum po zakończeniu procesu, dostępność późniejszej adnotacji nie stanowiłaby tego samego problemu. Dlatego nie należy mówić, że określone pole jest niedozwolone w każdym możliwym zadaniu. Problem wynika z rozbieżności między deklarowanym celem i momentem dostępności. To ważne szczególnie podczas lektury artykułów dotyczących technologii: czas zebrania informacji i czas jej faktycznej dostępności dla deklarowanego zastosowania to odrębne kwestie.
+
+**Drugi przykład:** karta źródłowa została sporządzona przed decyzją, ale udostępniono ją redaktorowi dopiero po decyzji. Data sporządzenia nie dowodzi, że informacja była znana w wymaganym momencie. W ćwiczeniu nie próbujemy odtwarzać faktycznej dostępności na podstawie samej daty pliku. Zachowujemy oba znaczniki czasu, a gdy jednego brakuje, oznaczamy status jako nieustalony.
+
+##### 5.5.1.E. Warsztat 4 — ocena reguły a wybór jej na podstawie wyniku
+
+Fikcyjna pracownia porównuje reguły K1, K2 i K3 przyporządkowania pocztówek do kategorii. Na papierze zapisano wyniki na zestawie W:
+
+| Reguła | Liczba zgodnych przyporządkowań na W |
+|---|---:|
+| K1 | 6 z 10 |
+| K2 | 8 z 10 |
+| K3 | 7 z 10 |
+
+Autor wybrał K2 na podstawie najwyższej liczby zgodnych przyporządkowań w W. Następnie napisał, że K2 uzyskała 8/10 w niezależnej ocenie, za którą uznał ponownie W. W tym modelu W zostało już użyte jako źródło informacji służących wyborowi reguły. Wynik osiem z dziesięciu jest prawidłowym opisem wyniku na W, ale nie stanowi niezależnego sprawdzenia propozycji po jej wyborze. Problem nie polega na tym, że liczba została źle podzielona. Polega na zmianie roli zbioru.
+
+W kolejnym fikcyjnym dokumencie zapisano wynik K2 na zestawie Z: 5 zgodnych przyporządkowań z 10. Autor twierdzi, że Z nie był wykorzystany do wyboru reguły i że obiekty źródłowe są odrębne od W. Jeśli przyjmiemy te reguły jako jawne założenia zagadki, wynik na Z opisuje odrębne sprawdzenie K2. Nie dowodzi jednak niczego o innych zbiorach, a różnica pomiędzy ośmioma i pięcioma zgodnymi kategoriami nie rozstrzyga swojej przyczyny. Mogły zmienić się cechy zbioru, skład kart, reprezentatywność, sposób zapisu lub inne niewskazane warunki. Zadanie nie zawiera danych, które pozwalałyby przypisać tę różnicę określonemu mechanizmowi.
+
+**Ćwiczenie redakcyjne:** zastąp zdanie „K2 jest niezawodna, bo uzyskała 8/10 w teście” sformułowaniem „K2 uzyskała 8 zgodnych przyporządkowań z 10 w zestawie W użytym do wyboru reguły. W odrębnym zestawie Z odnotowano 5/10 zgodnych przyporządkowań. Zakres wniosku dotyczy tych papierowych danych i deklarowanych reguł oceny”. Nie tworzymy warunku dopuszczenia modelu na podstawie liczby punktów. Wartości dotyczą tylko pocztówek, nie decyzji klinicznych.
+
+##### 5.5.1.F. ✅ Praca samodzielna przed kluczem
+
+1. Karty J1, J2 mają grupę J; K1, K2 grupę K; L1, L2 grupę L. R zawiera J1, K1 i L1, E zawiera J2, K2 i L2. Wskaż liczebności rekordów, wspólne grupy i ograniczenie takiego opisu.
+2. Nowe karty A-1 i B-2 mają odmienny kod, ale wspólny wzór źródłowy V. C-3 ma nieustalone pochodzenie. Ułóż notatkę, która odróżnia identyfikatory od grupy źródłowej i nie przypisuje C-3 pochodzenia bez dowodu.
+3. Reguła ma być oceniona na podstawie informacji przed decyzją. Pole X powstało dzień przed, ale zostało udostępnione dzień po decyzji. Pole Y było dostępne przed. Pole Z ma nieznaną chwilę udostępnienia. Wskaż status każdego pola w papierowym zadaniu.
+4. Reguły M1 i M2 uzyskały na W odpowiednio 7/10 i 9/10. Wybrano M2. Czy 9/10 na W jest oceną niezależną po wyborze? Uzasadnij.
+5. Przygotowano dwa zestawy z odrębnymi grupami. W jednym jest po dwa zapisy każdego obiektu, w drugim od jednego do pięciu. Czy rozłączność grup sama świadczy o reprezentatywności? Podaj dwa pytania dotyczące składu i jednostki.
+6. Zredaguj krótką notatkę recenzenta fikcyjnego badania pocztówek. Autor podał tylko „podział 50/50”, nie określił jednostki grupowania i nie opisał, czy wynik oceny wykorzystano do wyboru reguły. Wskaż, czego brakuje, bez wymyślania wyniku lub zarzutu świadomego oszustwa.
+
+**Klucz:** 1. R i E po trzy rekordy, lecz wszystkie grupy J, K i L występują w obu. Nie potwierdza to oceny na nowych grupach. 2. A-1 i B-2 to różne rekordy jednego wzoru V; C-3 ma nieustalone pochodzenie, nie można potwierdzić jego rozłączności lub wspólnego źródła. 3. X nie było dostępne w deklarowanym momencie, Y dostępne, Z nieustalone. Nie zastępujemy daty dostępności datą powstania. 4. 9/10 jest wynikiem zbioru użytego do wyboru M2, nie niezależnym sprawdzeniem po wyborze. 5. Rozłączność grup nie potwierdza reprezentatywności, a liczba kart nie odpowiada automatycznie liczbie obiektów. Pytania: „Jakie typy obiektów zawiera każdy zbiór?” i „Czy raportowane liczby dotyczą rekordów, grup czy obiektów?”. 6. „Podano proporcję 50/50. Nie wiadomo, czy podział dotyczył odrębnych obiektów źródłowych, ani czy wynik zestawu wpływał na wybór reguły. Wymaga to doprecyzowania przed interpretacją niezależności oceny”. Nie dowodzimy intencji autora.
+
+| Rubryka, maksymalnie 12 pkt | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Grupowanie | poprawne liczebności i wszystkie wspólne grupy | częściowo | rekord = obiekt |
+| Pochodzenie | grupy i status nieustalony oddzielone | częściowo | wymyślona tożsamość |
+| Dostępność | poprawne trzy statusy | część poprawna | pomylenie dat |
+| Wybór | poprawna rola W i uzasadnienie | częściowo | zestaw wyboru = niezależny test |
+| Reprezentatywność | rozróżnienie i dwa pytania | jedno pytanie | rozłączność = reprezentatywność |
+| Notatka | konkretne luki bez przypisania zamiaru | niepełna | bezpodstawne oskarżenie |
+
+##### 5.5.1.G. 🎮 Specyfikacja H5P — treść do wdrożenia, nie działający pakiet
+
+Nie potwierdzono manifestu ani zgodnych bibliotek H5P w katalogu kursu. Poniżej pełna specyfikacja, nie plik .h5p. Docelowy typ: Question Set z sześcioma Multi Choice, tytuł „Niezależność danych: pocztówki i ich kopie”, język PL, pojedynczy prawidłowy wybór, jeden punkt za pytanie, brak limitu czasu i kar, feedback przy każdej odpowiedzi i możliwość ponowienia. Pytania nie wymagają obrazów, dźwięku ani przeciągania.
+
+| Pytanie | Trzy opcje (poprawna pogrubiona) | Feedback |
+|---|---|---|
+| Dwie kopie mają inne kody i jeden wzór. | dwa niezależne obiekty; **dwa rekordy jednej grupy**; brak dokumentów | Kod rekordu i pochodzenie to inne pola. |
+| Zbiory nie mają wspólnych nazw plików. | zawsze niezależne; zawsze zależne; **sprawdź grupy źródłowe** | Rozłączność nazw nie dowodzi rozłączności grup. |
+| Pole powstało przed, udostępniono je po decyzji. | było dostępne wcześniej; **nie było dostępne w deklarowanym momencie**; data bez znaczenia | Rozdziel moment powstania i dostępu. |
+| W posłużył do wyboru reguły. | niezależny test po wyborze; **zbiór użyty do wyboru**; nie ma żadnego wyniku | Rola wynika z faktycznego wykorzystania. |
+| Grupy są rozłączne. | zawsze reprezentatywne; **reprezentatywność to odrębne pytanie**; nie można opisać składu | Rozłączność nie ustanawia składu. |
+| Autor podał tylko 50/50. | znamy poziom grupowania; oszustwo; **brak opisu poziomu podziału** | Nie dopisujemy faktów ani zamiaru. |
+
+Po wyborze wyświetlany jest odpowiedni komentarz; odpowiedź błędna daje możliwość ponownego odczytania zadania, poprawna — potwierdzenie punktu. Wynik dotyczy rozumienia pojęć metodologicznych w zagadce, nie umiejętności klinicznej ani gotowości do wdrożenia programu. Przyszłe sprawdzenie obejmuje nawigację klawiaturą i czytnikiem, poprawność sześciu odpowiedzi oraz ponowienie. Nie przeprowadzono importu lub testu.
+
+##### 5.5.1.H. 🌍 Źródła i multimedia
+
+- [TRIPOD+AI statement](https://www.bmj.com/content/385/bmj-2023-078378), *BMJ*, 2024, EN, międzynarodowe wytyczne raportowania modeli predykcji. Służą ocenie kompletności opisu, nie ustanawiają uprawnień do stosowania modelu.
+- [CLAIM: 2024 Update](https://pmc.ncbi.nlm.nih.gov/articles/PMC11304031/), *Radiology: Artificial Intelligence*, 2024, EN; [RSNA CLAIM — Item 20](https://rsna.github.io/claim/item-20.html), EN. Poziom rozłączności zbiorów i jawność podziału.
+- Stanford University, [Splitting into train, dev and test sets](https://cs230.stanford.edu/blog/split/), USA, EN. Ogólna teoria funkcji odrębnych zestawów; zajęcia nie wymagają korzystania z zamieszczonych przykładów komputerowych.
+
+| Publiczny materiał | Autor, region, język, data | Zadanie |
+|---|---|---|
+| [Lecture 8 — Data Splits, Models & Cross-Validation](https://www.youtube.com/watch?v=rjbkWSTjHzM) | Stanford Online, USA, EN, kurs 2018 | Rozpoznaj cel zestawu użytego do wyboru i do odrębnej oceny. |
+| [16. Splitting data in train/val/test splits](https://www.youtube.com/watch?v=_kp19PIVuXc) | YouTube, EN, ok. 2022, autor instytucjonalny niepotwierdzony | Porównaj publiczny opis ostrzeżenia o przecieku danych z dokumentem RSNA; nagranie pomocnicze. |
+| [CLAIM 2024: Standardizing AI Reporting in Medical Imaging](https://www.youtube.com/watch?v=C2h2HNsMfIE) | YouTube, EN, ok. 2026, autor instytucjonalny niepotwierdzony | Odczytaj opis tematyki raportowania; pierwszeństwo ma publikacja CLAIM. |
+
+Adresy i publiczne opisy sprawdzono 26.12.2026. Pełnych nagrań nie odtwarzano; nie potwierdzono licencji na reprodukcję, tłumaczenie lub osadzanie. Podano jedynie linki. Nie potwierdzono w tej rundzie trafnych materiałów polskich, czeskich, słowackich, rosyjskojęzycznych, chińskich ani japońskich, które odpowiadałyby dokładnie zakresowi ćwiczenia. Nie dodano przypadkowych adresów. Diagram jest autorski, bez cudzej grafiki. Wymagana niezależna recenzja przed użyciem materiału dydaktycznego.
+
+**Podsumowanie:** niezależność oceny zależy od pochodzenia danych i faktycznej funkcji ich użycia. Unikatowe nazwy nie wystarczają do potwierdzenia rozłączności grup, a późniejsza informacja nie może być automatycznie przypisana do wcześniejszego momentu. Rzetelny raport opisuje te warunki, zamiast sprowadzać wynik do jednej liczby lub deklaracji skuteczności.
+
 ### 5.6. Etap szósty – trening i dostrajanie
 
 Trening wymaga kontroli nadmiernego dopasowania, wyboru hiperparametrów, równowagi klas i stabilności wyników. Zwiększanie złożoności modelu nie gwarantuje poprawy uogólniania. Należy porównać model z prostym punktem odniesienia, na przykład oceną kliniczną, modelem regresyjnym lub dotychczasowym procesem pracy.
