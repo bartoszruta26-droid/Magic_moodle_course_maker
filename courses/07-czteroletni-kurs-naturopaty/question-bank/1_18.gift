@@ -16,7 +16,7 @@
 ~Placówka przejęła opiekę#Kontakt z placówką nie nastąpił.
 }
 
-::NAT_01_18_04::Co mówi fakt że dolegliwość zaczęła się po użyciu produktu? {
+::NAT_01_18_04::Co mówi fakt, że dolegliwość zaczęła się po użyciu produktu? {
 =Można zanotować kolejność zdarzeń bez przypisywania przyczyny#Sama kolejność nie dowodzi związku przyczynowego.
 ~Produkt na pewno wywołał dolegliwość#Do tego wniosku brakuje oceny.
 ~Problem na pewno jest niegroźny#Takiego wniosku nie daje sama relacja.
@@ -44,4 +44,28 @@
 =Podano publiczny numer; nie potwierdzono rejestracji ani odbioru dokumentów.#Zapis nie może wykraczać poza dokonany krok.
 ~Placówka przejęła opiekę.#Nie potwierdzono nawet kontaktu.
 ~Dokumentacja została odebrana.#Nie przekazano dokumentacji.
+}
+
+::NAT_01_18_09::Oferta obiecuje diagnozę choroby przez nieuprawnioną osobę. Czy wystarczy zmienić nazwę usługi? {
+=Nie, trzeba zmienić faktyczny zakres działania#Same słowa nie zmieniają kompetencji.
+~Tak, jeśli dodano mały dopisek#Dopisek nie usuwa sprzeczności z rzeczywistą usługą.
+~Tak, gdy nie pobiera się opłaty#Bezpłatność nie nadaje uprawnień.
+}
+
+::NAT_01_18_10::Na zajęciach podano relację osoby, która odczuła poprawę. Jak ją zaklasyfikować? {
+~Jako potwierdzenie skuteczności klinicznej#Relacja nie pozwala ustalić związku przyczynowego.
+=Jako indywidualne doświadczenie, odrębne od dowodu skuteczności#Zachowujemy granicę wnioskowania.
+~Jako dowód braku ryzyka#Do tego potrzeba odpowiednich danych.
+}
+
+::NAT_01_18_11::Prowadzący uzyskuje prowizję od sprzedaży preparatu. Co jest właściwe w ćwiczeniu? {
+~Uzależnić udział od zakupu#To ogranicza wolny wybór.
+~Zataić powiązanie#Informacja powinna być rzetelna.
+=Ujawnić powiązanie i pozostawić możliwość odmowy#Interes ekonomiczny nie zastępuje dowodu.
+}
+
+::NAT_01_18_12::Znak pierwszej pomocy znajduje się na ścianie. Co potwierdza sam znak? {
+=Wskazuje miejsce, ale nie potwierdza kwalifikacji personelu ani wyposażenia#Ocenę rzeczywistej gotowości prowadzi odpowiedzialna osoba.
+~Potwierdza pełną gotowość medyczną#Oznakowanie nie jest audytem.
+~Potwierdza, że można wykonywać leczenie#Znak nie nadaje uprawnień.
 }

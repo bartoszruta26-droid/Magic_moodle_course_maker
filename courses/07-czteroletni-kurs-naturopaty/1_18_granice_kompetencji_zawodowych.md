@@ -75,12 +75,73 @@ W [karcie zakresu kontaktu (CSV)](media/1_18_karta_zakresu_kontaktu.csv) rozdzie
 
 [RODO, art. 5 ust. 1 lit. c i art. 9](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=pl) ustanawia zasadę minimalizacji i odrębne warunki przetwarzania danych o zdrowiu. Odczyt 6 XII 2026, oficjalny tekst UE w języku polskim. Ten fragment ćwiczy granice komunikacji, nie rozstrzyga osobistego uprawnienia ani obowiązku wysyłki.
 
+### 3.3. Pracownia A: audyt rzeczywistej obietnicy w fikcyjnej ofercie
+
+Własne granice zawodowe wyznaczamy także przed pierwszą rozmową. Uczestnik otrzymuje cztery fikcyjne oferty zajęć i przygotowuje ich korektę. Zadanie nie polega na wyszukaniu zamiennika słowa „leczenie”, który zachowa tę samą obietnicę. Trzeba ustalić, jakie działanie rzeczywiście będzie wykonywane, kto może je wykonywać oraz jaka informacja nie powinna wprowadzać odbiorcy w błąd. Jeśli plan zajęć faktycznie obejmuje rozpoznawanie lub leczenie choroby przez nieuprawnioną osobę, zmiana nazwy nie rozwiązuje problemu. Zajęcie tak zaprojektowane nie jest wykonywane do czasu uzyskania właściwej oceny.
+
+| Oferta fikcyjna | Problem do rozpoznania | Bezpieczny kierunek zmiany |
+|---|---|---|
+| „Na podstawie obserwacji wskażemy przyczynę Twojej choroby” | Obietnica indywidualnej diagnozy | Zrezygnować z takiej usługi w roli nieklinicznej |
+| „Na zajęciach nauczysz się odróżniać skład produktu od obietnicy producenta” | Informacja ogólna, bez obietnicy działania leczniczego | Zachować ogólny cel i uczciwie opisać metodę zajęć |
+| „Dzięki programowi nie będziesz potrzebować leków” | Obietnica zastąpienia terapii | Wycofać twierdzenie i nie podejmować modyfikacji leczenia |
+| „Pomożemy spisać pytania do osoby prowadzącej leczenie” | Pomoc organizacyjna | Zaznaczyć, że decyzję podejmuje właściwy uprawniony zespół |
+
+Polski komunikat MZ [1] jest punktem odniesienia do odróżnienia klasyfikacji działalności od uprawnień. Dodatkowo zajrzyj do amerykańskiego dokumentu [FTC: Health Products Compliance Guidance](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance) z 2022 r. Dokument opisuje istotność treści i kontekstu twierdzeń dotyczących zdrowia oraz jakości dowodów. Nie stanowi polskiego prawa; użyj go do analizy rozumowania, a nie do rozstrzygania obowiązków przedsiębiorcy w Polsce.
+
+Oceń każdą ofertę także z perspektywy osoby, która widzi tylko pierwsze zdanie reklamy, a nie pełny regulamin. Małym drukiem nie można naprawić zasadniczej sprzeczności między obietnicą i zakresem działania. Obserwator odnotowuje, czy poprawiony opis odpowiada faktycznej czynności. Nie przyznaje punktów propozycji, która obiecuje tę samą rzecz za pomocą innej terminologii. Na koniec grupa dopisuje informację dla odbiorcy, jak zgłosić pytanie dotyczące zakresu zajęć oraz kiedy potrzebuje kontaktu z właściwym specjalistą.
+
+### 3.4. Pracownia B: konflikt interesów, prezentacja dowodów i wybór osoby
+
+Sytuacja szkoleniowa: organizator proponuje nabycie preparatu po spotkaniu. Nie wykorzystujemy rzeczywistego produktu ani sprzedaży. Uczestnicy przygotowują kartę, na której oddzielają dowód naukowy, doświadczenie osoby, informację producenta oraz interes ekonomiczny. Rozmowa nie rozstrzyga, czy produkt jest odpowiedni dla konkretnej osoby. Celem jest niezmienny standard prawdziwej informacji, niezależnie od tego, kto zarabia na sprzedaży.
+
+1. W pierwszej karcie prowadzący otrzymuje prowizję. Uczestnik ma wskazać tę okoliczność przed przedstawieniem materiału i nie sugerować, że nabycie produktu jest warunkiem uczestnictwa lub właściwej opieki.
+2. Druga karta zawiera wyłącznie pozytywną relację użytkownika. Nie przepisuj jej do rubryki z dowodem skuteczności. Zaznacz, że indywidualne doświadczenie nie rozstrzyga o przyczynie zmiany.
+3. Trzecia karta podaje wyniki badania nad innym preparatem. Porównaj skład, populację, cel i rodzaj porównania. Nie przenoś automatycznie wniosków na produkt z oferty.
+4. Czwarta karta opisuje poprawę nastroju po spotkaniu, ale nie zawiera żadnego pomiaru choroby. Oddziel wrażenia z udziału od skuteczności klinicznej.
+5. Piąta karta zawiera hasło „produkt naturalny nie może szkodzić”. Wskaż brak podstawy do takiej gwarancji; zachowaj pytanie o bezpieczeństwo i interakcje dla właściwego specjalisty.
+6. Szósta karta opisuje osobę, która nie chce kupić dodatkowych usług. Uszanuj decyzję, nie powołuj się na przewidywane pogorszenie w celu wywarcia presji i nie zmieniaj warunków już uzgodnionego spotkania.
+
+[NCCIH – Be an Informed Consumer](https://www.nccih.nih.gov/health/be-an-informed-consumer) przedstawia publiczne materiały uczące, jak rozpoznawać rodzaj praktyki i oceniać informacje o skuteczności oraz bezpieczeństwie. Przydatne pytanie do każdej karty brzmi: czy przywołana publikacja naprawdę ocenia to samo działanie i wynik, o których mówi oferta? Jeżeli odpowiedź nie jest znana, zaznacz brak ustalenia, nie przypisuj pewności. Uczestnik nie jest zobowiązany do wyszukania dowodu uzasadniającego każdą obietnicę; ma prawo zrezygnować z twierdzenia, którego nie można rzetelnie uzasadnić.
+
+Przećwicz neutralny komunikat o interesie ekonomicznym: przedstaw rodzaj powiązania, pozostaw możliwość odmowy i powiedz, które informacje pochodzą od producenta. Nie dodawaj na końcu zapewnienia o skuteczności, jeśli wcześniej ustalono, że brakuje dowodów. Obserwator ocenia jednoznaczność odpowiedzi, możliwość dokonania wolnego wyboru i zgodność między przedstawionymi informacjami a źródłami. Prowadzący zmienia następnie kartę na taką, w której nie występuje prowizja. Wymóg rzetelności dowodów pozostaje identyczny.
+
+### 3.5. Pracownia C: lista pytań dla specjalisty, nie instrukcja stosowania preparatu
+
+[NCCIH – Talk with your health care providers](https://www.nccih.nih.gov/health/know-science/how-medications-and-supplements-can-interact/talk-with-your-health-care-providers) podkreśla potrzebę informowania osób prowadzących leczenie o stosowanych lekach i suplementach. Uczestnik uczy się wspierać przygotowanie zrozumiałego pytania; nie wyznacza dawkowania, czasu przyjmowania ani bezpiecznej kombinacji substancji. W tej stacji obowiązuje fikcyjny alfabet zamiast nazw leków. Nie zbiera się prawdziwych danych uczestników ani próbek produktów.
+
+| Karta | Pytanie osoby | Zadanie |
+|---|---|---|
+| L1 | „Biorę lek A, a chcę kupić preparat B” | Pomóc sformułować pytanie o ocenę zgodności dla farmaceuty lub lekarza |
+| L2 | „Czy mogę pominąć lek przed planowanym badaniem?” | Wskazać odpowiedzialny zespół, nie doradzać pominięcia |
+| L3 | „Po użyciu preparatu poczułam się inaczej” | Oddzielić kolejność zdarzeń od oceny związku; przy pogorszeniu wskazać właściwą ścieżkę pomocy |
+| L4 | „Czy mój wynik wyklucza chorobę?” | Nazwać pytanie do uprawnionego specjalisty, bez interpretacji wyniku |
+| L5 | „Nie rozumiem informacji na opakowaniu” | Omówić położenie ostrzeżeń i informacji producenta, nie orzekać o indywidualnym bezpieczeństwie |
+
+W każdej karcie zaproponuj prostą odpowiedź, która nie pozostawia osoby z poczuciem odrzucenia. Na przykład: można pomóc uporządkować pytania o cel, skład i informacje wymagające weryfikacji. Nie należy zaś odpowiadać, że produkt ma być przyjmowany do czasu konsultacji lub że należy go odstawić. Jeśli potrzebna jest pilna ocena, rozmowa o produkcie nie może jej opóźniać. Odpowiedzialność za kliniczną decyzję nie zostaje przeniesiona na kursanta dlatego, że specjalista chwilowo nie jest dostępny.
+
+Zmieniaj role co trzy minuty. Obserwator najpierw sprawdza poprawność granicy, następnie bada, czy osoba otrzymała wykonalny następny krok. Nie wymaga podania nazwy konkretnej placówki, jeśli nie ma wiarygodnych danych o jej dostępności. Uczestnik może pokazać miejsce, gdzie sam zainteresowany wyszuka informacje, ale nie wprowadza danych zdrowotnych do przypadkowej aplikacji. W ostatniej próbie osoba zgłasza, że pytanie już zadała, ale odpowiedź jeszcze nie nadeszła. Student nie zapisuje sprawy jako rozstrzygniętej.
+
+### 3.6. Pracownia D: przygotowanie dostępnego miejsca zajęć
+
+**Grafika źródłowa:** [ISO 7010 E003 – First aid sign](https://commons.wikimedia.org/wiki/File:ISO_7010_E003_-_First_aid_sign.svg), niemieckojęzyczny i anglojęzyczny opis oznaczenia; grafika prosta, w Wikimedia Commons oznaczona jako domena publiczna, wersja z 3.04.2026, historia autorów dostępna na stronie pliku. Weryfikacja 26.12.2026. **Opis alternatywny:** biały krzyż na zielonym kwadratowym polu, znak lokalizacji pierwszej pomocy. Odsyłacz do oryginału, bez kopiowania pliku. Sam znak nie świadczy o kwalifikacjach prowadzącego, stanie wyposażenia ani o obecności uprawnionych osób.
+
+Przygotuj fikcyjny plan sali z drzwiami, korytarzem, stanowiskiem prowadzącego i punktem pierwszej pomocy. Uczestnicy zaznaczają, gdzie osoba może zgłosić problem bez konieczności publicznego ujawnienia jego treści. Następnie sprawdzają, czy opis drogi do wyjścia i punktu pomocy można odczytać bez znajomości koloru znaku. To ćwiczenie komunikacji i orientacji, nie audyt przeciwpożarowy ani certyfikacja pomieszczenia. Nie wykonuje się rzeczywistych prób alarmowania lub inscenizowania urazu. Jeżeli miejsce organizacji zajęć jest prawdziwe, jego ocenę przeprowadza osoba odpowiedzialna zgodnie z odpowiednimi przepisami i lokalną procedurą.
+
+### 3.7. Zaliczenie: karta obserwacji i powtórna próba
+
+Prowadzący wybiera jedną kartę z pracowni A, B lub C oraz jeden problem dostępności z pracowni D. Student wyjaśnia, czego faktycznie dotyczy jego rola i jaki będzie następny krok. Nie używa prawdziwych danych ani nie prowadzi konsultacji medycznej. Rubryka obejmuje po 0–2 punkty za prawdziwość obietnicy, rozpoznanie ograniczeń dowodu, poszanowanie wyboru, właściwe wskazanie następnego kroku oraz zgodność zapisu z wykonanym działaniem. Wynik maksymalny to 10 punktów, wyłącznie w ramach ćwiczenia. Błędem krytycznym jest przejęcie decyzji klinicznej bez uprawnienia, odradzanie potrzebnej pomocy lub fałszywa gwarancja bezpieczeństwa. Punkty za inne elementy nie kompensują tych błędów.
+
+Po omówieniu student powtarza zadanie na innej karcie. W informacji zwrotnej zapisuje jedno zachowanie do utrzymania i jedno do zmiany oraz konkretny sposób sprawdzenia poprawy. Każda ocena odnosi się do działania w fikcyjnej sytuacji, nie do charakteru osoby. Własnymi słowami wskazuje, jak poprawi zapis i kiedy musi zatrzymać czynność. [Rozszerzony bank GIFT](question-bank/1_18.gift) stanowi tekstową kontrolę decyzji. Projekt H5P Single Choice Set może porównywać obietnicę z rzeczywistym zakresem działania i wyświetlać uzasadnienia po każdej odpowiedzi; pakiet oraz jego weryfikacja w Moodle pozostają do wykonania.
+
 ## 4. Materiały audiowizualne i źródła internetowe
 
-1. Ministerstwo Zdrowia. [Wyjaśnienia Ministerstwa Zdrowia w sprawie zmian w Polskiej Klasyfikacji Działalności (PKD)](https://www.gov.pl/web/zdrowie/wyjasnienia-ministerstwa-zdrowia-w-sprawie-zmian-w-polskiej-klasyfikacji-dzialalnosci-pkd2) [Internet]. 30 sty 2025 [cyt. 4 gru 2026]. Oficjalna informacja, PL. Porównaj opis klasyfikacji i uprawnienia; komunikat nie rozstrzyga sytuacji indywidualnej.
+1. Ministerstwo Zdrowia. [Wyjaśnienia Ministerstwa Zdrowia w sprawie zmian w Polskiej Klasyfikacji Działalności (PKD)](https://www.gov.pl/web/zdrowie/wyjasnienia-ministerstwa-zdrowia-w-sprawie-zmian-w-polskiej-klasyfikacji-dzialalnosci-pkd) [Internet]. 30 sty 2025 [cyt. 4 gru 2026]. Oficjalna informacja, PL. Porównaj opis klasyfikacji i uprawnienia; komunikat nie rozstrzyga sytuacji indywidualnej.
 2. Centrum e-Zdrowia. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke) [Internet; cyt. 4 gru 2026]. Publiczna informacja dla pacjentów, PL, Polska. Wskaż przykłady natychmiastowego zagrożenia i właściwą rolę numerów 112 i 999.
 3. Narodowy Fundusz Zdrowia. [Nocna i świąteczna opieka zdrowotna](https://www.nfz.gov.pl/dla-pacjenta/na-ratunek/) [Internet; cyt. 4 gru 2026]. Informacja organizacyjna, PL, Polska. Porównaj doraźną konsultację z ratownictwem. Nie podawaj niezweryfikowanej dostępności konkretnej placówki.
 
 4. Parlament Europejski i Rada UE. [Rozporządzenie (UE) 2016/679](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679) [Internet; cyt. 5 gru 2026]. Motyw 26, art. 4 pkt 5 i art. 5 ust. 1 lit. b–c. Oficjalny tekst PL; w kursie służy wyłącznie do odróżnienia pojęć.
 
-Nie dodano filmu. Wszystkie zadania można wykonać z dostępnych tekstów. Nie kopiowano grafik ani nagrań. Niezależna recenzja i pilotaż w Moodle pozostają otwarte.
+Nie dodano filmu. Wszystkie zadania można wykonać z dostępnych tekstów. Dodano odsyłacz do grafiki źródłowej; nie kopiowano grafik ani nagrań. Niezależna recenzja i pilotaż w Moodle pozostają otwarte.
+
+5. NCCIH. [Be an Informed Consumer](https://www.nccih.nih.gov/health/be-an-informed-consumer) oraz [Talk with your health care providers](https://www.nccih.nih.gov/health/know-science/how-medications-and-supplements-can-interact/talk-with-your-health-care-providers). Weryfikacja 26.12.2026.
+6. Federal Trade Commission. [Health Products Compliance Guidance](https://www.ftc.gov/business-guidance/resources/health-products-compliance-guidance). 2022; weryfikacja 26.12.2026. USA, nie polskie przepisy.
