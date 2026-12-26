@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="700" viewBox="0 0 1000 700" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Trzy warstwy oceny materiału dydaktycznego</title>
+<desc id="dsc">Trzy karty: geneza, widoczna treść i dodatkowe warstwy. Jeśli geneza jest rzeczywista lub nieznana, materiał nie jest używany w tym kursie. Wyłącznie autorski, w pełni fikcyjny przykład jest przeznaczony do ćwiczenia.</desc>
+<rect width="1000" height="700" rx="18" fill="#f3f6fa"/>
+<text x="50" y="58" font-family="sans-serif" font-size="31" font-weight="700" fill="#122842">Trzy warstwy prywatności</text>
+<text x="50" y="93" font-family="sans-serif" font-size="17" fill="#36506b">Ocena wyłącznie fikcyjnego materiału szkoleniowego</text>
+<g font-family="sans-serif">
+<rect x="50" y="125" width="900" height="125" rx="15" fill="#ffffff" stroke="#b8cad9" stroke-width="2"/>
+<circle cx="100" cy="170" r="25" fill="#235c77"/><text x="100" y="178" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">1</text>
+<text x="145" y="164" font-size="23" font-weight="700" fill="#122842">Geneza</text>
+<text x="145" y="195" font-size="18" fill="#30495d">Czy przykład wymyślono od podstaw, bez źródła osobowego?</text>
+<text x="145" y="221" font-size="17" fill="#735000">Nieznana lub rzeczywista geneza: nie używaj w ćwiczeniu.</text>
+<rect x="50" y="266" width="900" height="125" rx="15" fill="#fff" stroke="#b8cad9" stroke-width="2"/>
+<circle cx="100" cy="311" r="25" fill="#235c77"/><text x="100" y="319" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">2</text>
+<text x="145" y="305" font-size="23" font-weight="700" fill="#122842">Widoczna treść</text>
+<text x="145" y="337" font-size="18" fill="#30495d">Tekst, tabela, podpis, etykiety, opis kontekstu.</text>
+<text x="145" y="363" font-size="17" fill="#735000">Brak nazwiska nie stanowi dowodu anonimowości.</text>
+<rect x="50" y="407" width="900" height="125" rx="15" fill="#fff" stroke="#b8cad9" stroke-width="2"/>
+<circle cx="100" cy="452" r="25" fill="#235c77"/><text x="100" y="460" font-size="22" text-anchor="middle" fill="#fff" font-weight="700">3</text>
+<text x="145" y="446" font-size="23" font-weight="700" fill="#122842">Dodatkowe warstwy</text>
+<text x="145" y="478" font-size="18" fill="#30495d">Metadane, załączniki, wersje, zakres przyszłego dostępu.</text>
+<text x="145" y="504" font-size="17" fill="#735000">Niepotwierdzony zakres nie jest pustym zakresem.</text>
+<rect x="50" y="560" width="900" height="85" rx="14" fill="#e1f3ea" stroke="#35795a" stroke-width="2"/>
+<text x="80" y="594" font-size="21" font-weight="700" fill="#184b35">Wniosek dydaktyczny</text>
+<text x="80" y="623" font-size="18" fill="#184b35">Przy niepewności wybierz nowy, w pełni fikcyjny przykład.</text>
+</g></svg>
