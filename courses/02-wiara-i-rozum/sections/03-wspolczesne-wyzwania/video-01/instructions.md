@@ -133,6 +133,21 @@ Różnice są zerowe dla A i D, a przeciwnego znaku dla B i C. Wartość średni
 
 Na koniec wyjaśnij różnicę między pytaniem „jak odczytać związek w danych?” a pytaniem „dlaczego istnieje rzeczywistość, w której taki związek można badać?”. Ocenie podlega jasność argumentacji i uzasadnienie granicy metody, nie wyznanie uczestnika. Zachowujemy dotychczasowe dwa animowane pakiety H5P; można skorzystać z modelu widma obok nowego zadania, natomiast wykres czterech umownych punktów jest zadaniem odrębnym, tekstowo dostępnym. Nie odtworzono filmu ani nie wykorzystano z niego nowych cytatów.
 
+## 3.7. Pracownia świadectw niezależnych — promieniowanie tła po wywiadzie
+
+W wywiadzie z 1964 r. Lemaître przedstawia swoje rozważania u kresu życia. Historyczne źródło nie zastępuje badań, których wyniki ogłoszono później. [Robert W. Wilson, wykład noblowski z 1978 r.](https://www.nobelprize.org/uploads/2018/06/wilson-lecture-1.pdf#page=1) [11] opisuje okoliczności badań nad promieniowaniem mikrofalowym i potrzebę rozróżnienia sygnału pochodzącego z kosmosu od innych składników odbieranych przez instrument. Z kolei [NASA Science — nauka misji COBE](https://science.nasa.gov/mission/cobe/science/) [12] przedstawia późniejsze pomiary widma oraz niejednorodności temperatury mikrofalowego promieniowania tła. Nie kopiujemy ilustracji ani tekstów wykładu. Uczestnik porównuje funkcje dokumentów i ich daty.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| L17 | Wyniki misji COBE przypisano wypowiedzi z 1964 r. | Sprawdzić datę i rodzaj źródła. |
+| L18 | Odkrycie promieniowania utożsamiono z końcowym wyjaśnieniem każdej kwestii kosmologicznej. | Odróżnić zakres obserwacji od otwartych problemów. |
+| L19 | Historyczny wykład potraktowano jako współczesną tabelę parametrów. | Zachować kontekst czasowy i sprawdzić aktualne dane osobno. |
+| L20 | Opis sygnału i interpretację fizyczną zapisano jako identyczne zdania. | Określić treść obserwacji oraz jej modelową interpretację. |
+| L21 | Zgodność modelu z różnymi rodzajami danych uznano za jedną obserwację. | Odnotować źródła każdego rodzaju informacji i ich ograniczenia. |
+| L22 | Na podstawie metadanych wykładu przypisano uczonemu osobistą deklarację wiary. | Nie wnioskować o przekonaniach bez odpowiedniego świadectwa. |
+
+W drugiej rundzie przygotuj trzy datowane kartoniki: wywiad, późniejszy historyczny wykład oraz opis współczesnej misji. Wpisz pytanie, na które każdy dokument może odpowiedzieć, i przynajmniej jedno pytanie, którego nie rozstrzyga. Nie utożsamiaj daty opisanej obserwacji, daty publikacji i daty internetowego udostępnienia. Zadanie końcowe i rubryka pozostają bez zmian, oba animowane H5P zachowano. Odtwarzania filmu i Moodle nadal nie testowano.
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
@@ -168,5 +183,8 @@ Wykonaj po lekturze [03.01 – Nauka, ewolucja i kosmologia](../page-01-nauka-ew
 
 9. Hubble E. A Relation Between Distance and Radial Velocity Among Extra-Galactic Nebulae. Proc Natl Acad Sci U S A. 1929;15(3):168–173. [PubMed rekord](https://pubmed.ncbi.nlm.nih.gov/16577160), EN.
 10. NASA Science. [Tekst źródłowy publikacji Hubble'a z 1929 r.](https://science.nasa.gov/apod/a-relation-between-distance-and-radial-velocity-among-extra-galactic-nebulae/), EN, dostęp 26.12.2026. Odsyłacz bez reprodukcji.
+
+11. Wilson RW. [Nobel Lecture, 8 December 1978](https://www.nobelprize.org/uploads/2018/06/wilson-lecture-1.pdf#page=1), EN.
+12. NASA Science. [COBE: Science](https://science.nasa.gov/mission/cobe/science/), EN, dostęp 26.12.2026; odsyłacze bez reprodukcji.
 
 **Status:** karta edukacyjna do recenzji i konfiguracji Moodle; nie zawiera kopii filmu ani obietnicy dostępności zewnętrznej usługi.
