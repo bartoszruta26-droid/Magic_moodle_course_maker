@@ -64,7 +64,7 @@ Opis alternatywny: rozpoznaj rodzaj wypowiedzi, sprawdź źródło i rację, okr
 
 ## 5. Kryteria i dalsza praca
 
-Każdy z czterech obszarów (źródło, rodzaj twierdzenia, uzasadnienie i granica) otrzymuje 0–2 punkty. Poprawy wymaga wniosek przypisujący komuś władzę bez odpowiedniej podstawy lub wymuszający deklarację przekonania. Rozdział syntetyczny będzie rozszerzany w kolejnych przebiegach, a podrozdziały 6.1–6.12 stanowią uzupełniające materiały do osobnego pogłębiania.
+Każdy z czterech obszarów (źródło, rodzaj twierdzenia, uzasadnienie i granica) otrzymuje 0–2 punkty. Poprawy wymaga wniosek przypisujący komuś władzę bez odpowiedniej podstawy lub wymuszający deklarację przekonania. Rozdział syntetyczny osiągnął dolny cel objętości i wymaga niezależnej recenzji, a podrozdziały 6.1–6.12 stanowią uzupełniające materiały do osobnego pogłębiania.
 
 
 ## 6. Pracownia C: cztery elementy rozumienia prawa u Tomasza z Akwinu
@@ -191,6 +191,46 @@ Na jednej kartce umieść trzy kolumny: zasada, norma i działanie. Pierwszą wy
 W ostatniej rundzie jeden z zespołów przekazuje uzasadniony kontrargument, np. zwraca uwagę na inną wersję źródła lub na brak istotnej informacji. Drugi koryguje swój wniosek, nie nadpisując bez śladu wcześniejszej wersji. Przejrzysta poprawka jest wyrazem intelektualnej rzetelności, nie porażką w debacie. Oceniamy źródło, rozróżnienia, granice wniosku i szacunek dla osób. Zaliczenie nie jest potwierdzeniem uprawnień prawnych lub kościelnych.
 
 
+## 13. Pracownia J: prawo ludzkie, dobro wspólne i granice moralnej oceny
+
+W [Sumie teologicznej I–II, q. 96, a. 4](https://www.newadvent.org/summa/2096.htm) [15] Tomasz z Akwinu rozważa związek praw ludzkich z obowiązkiem sumienia, odróżniając m.in. cel, kompetencję i sprawiedliwość rozłożenia obciążeń. W [KKK 1902–1904](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2.html) [16] przedstawiono moralne znaczenie ukierunkowania władzy na dobro wspólne i godziwych środków jej działania. Punkty [KKK 2238–2242](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html) [17] dotyczą odpowiedzialności obywateli i granic moralnego posłuszeństwa. Te źródła należy analizować w kontekście całego nauczania: nie upoważniają kursanta do samodzielnego uchylania przepisów państwowych, wymuszania własnych interpretacji ani ogłaszania, że każda nieprzyjemna reguła jest niesprawiedliwa. Wymaga to rzetelnej analizy konkretnego przypadku, a w rzeczywistych sprawach również kompetentnej konsultacji prawnej. Nie wydajemy orzeczeń i nie nakłaniamy do łamania prawa.
+
+### 13.1. Cztery pytania kontrolne o normę
+
+Na karcie fikcyjnej instytucji „Biblioteka A” zapisano regułę korzystania z dostępnej sali. Prowadzący daje dwa warianty: w pierwszym opisano ograniczoną liczbę miejsc i ustalono zrozumiały sposób rezerwacji; w drugim organizator posługuje się tą samą informacją o liczbie miejsc, lecz może przydzielić je wyłącznie osobom wyróżnionym przez niego osobiście, bez kryteriów i wyjaśnienia. Przed rozstrzygnięciem trzeba sprawdzić, jaki podmiot działa, jaką ma kompetencję, jakie są cele oraz środki. Nasze zadanie nie polega na wydaniu opinii prawnej o bibliotece, lecz na porównaniu struktury obu uzasadnień.
+
+| Pole | Pytanie do każdej karty | Czego unikać |
+|---|---|---|
+| Cel | Jakie dobro wspólne ma realizować propozycja? | Zastępowania celu partykularną wygodą. |
+| Kompetencja | Czy podano podstawę właściwej roli i zakres decyzji? | Przyznawania urzędu na podstawie własnej deklaracji. |
+| Środek | Czy sposób działania szanuje godność, bezpieczeństwo i prawa osób? | Oceny samego celu bez sprawdzenia środka. |
+| Obciążenie | Jak rozłożone są obowiązki i jakie dokumenty to uzasadniają? | Domyślania się równości bez opisu warunków. |
+
+Uczestnik przygotowuje dwie notatki. Pierwszą sporządza po odczytaniu celu proponowanej reguły, drugą po otrzymaniu informacji o sposobie jej stosowania. Sprawdza, czy odmienna informacja o środku działania wpływa na moralną ocenę podczas zachowania tego samego celu. Następnie zapisz, które pytanie wymaga konsultacji prawnej, a które należy do analizy filozoficznej. Uzasadnienie moralne nie stanowi orzeczenia o ważności aktu. Normy w fikcyjnej karcie pozostają wyłącznie przedmiotem ćwiczenia dydaktycznego.
+
+### 13.2. Karty — rzetelny sprzeciw i ograniczenia wniosku
+
+| Karta | Modelowe twierdzenie | Oczekiwana analiza |
+|---|---|---|
+| N1 | „Jeżeli norma jest niewygodna, na pewno nie obowiązuje”. | Odnaleźć właściwe źródło, odróżnić trudność od moralnej i prawnej oceny normy. |
+| N2 | „Cel jest dobry, więc wszystkie metody jego osiągnięcia są dopuszczalne”. | Zgodnie z analizą KKK 1903 badać również środki działania. |
+| N3 | „Organizator sam określił własne kompetencje, zatem ma uprawnienie do każdej decyzji”. | Wskazać rzeczywistą podstawę i granice właściwej funkcji. |
+| N4 | „Jedna osoba zgłosiła zastrzeżenie, a grupa uznaje ją za niewierną”. | Oddzielić rzetelny zarzut od oceny godności i osobistej wiary. |
+| N5 | „Nie znamy szczegółowej podstawy procedury, ale mamy moralne przekonanie o rezultacie”. | Nie zastępować własnym przekonaniem obowiązującego trybu; ustalić brak i właściwą konsultację. |
+| N6 | „W razie zagrożenia najpierw trzeba rozwiązać spór o interpretację reguły”. | Priorytet właściwej ochrony i pilnej pomocy, nie odraczanie reakcji. |
+
+Przy każdej karcie student tworzy uzasadnienie i możliwy kontrargument. W przypadku N2 może wskazać, że wartość celu nie rozstrzyga jeszcze proporcjonalności, moralności i zgodności z kompetencją danego środka. W przypadku N5 nie próbuje wykreować źródła normy, którego nie ma w materiałach. W razie rzeczywistego sporu należy posługiwać się właściwymi, bezpiecznymi i zgodnymi z prawem sposobami ochrony praw, stosownie do sytuacji. W ćwiczeniu nie wystawia się decyzji, nie składa pism procesowych i nie podejmuje działań wobec prawdziwych osób.
+
+## 14. Pracownia K: synteza dwunastu podrozdziałów — od źródła do odpowiedzialnego wniosku
+
+Zespół wybiera z tabeli w §1 trzy podrozdziały: jeden związany z podstawami moralnego rozumowania, drugi z prawem ustanowionym, trzeci z interpretacją lub odpowiedzialnością. Przygotowuje kartę syntezy zawierającą: temat, źródło, jedno precyzyjne twierdzenie, granicę jego zastosowania i modelową decyzję. Nie kopiujemy pełnej treści podrozdziałów. Rolą rozdziału syntetycznego jest wykazanie związku między nimi oraz dostrzeżenie istotnych różnic w ich przedmiotach.
+
+Fikcyjna karta pierwsza dotyczy rozumienia dobra wspólnego. Druga dotyczy dokumentu organizacyjnego, nie posiadającego ustalonej podstawy. Trzecia opisuje pytanie osoby o informację i możliwość zgłoszenia uwag. Uczestnik powinien zachować odrębne odpowiedzi: prawo moralne pozwala rozważać racje, analiza aktu wymaga wiedzy o zakresie i autorze, a rzetelna organizacja zapewnia odpowiedni sposób uzyskania informacji i szanuje godność. Nie można z pierwszej karty bezpośrednio wyprowadzić kompetencji z drugiej i nie wolno potraktować trzeciej jako dowodu, że osoba zaakceptowała regułę.
+
+**Karta odbioru syntezy.** Student przedstawia trzy wskazane źródła, dwie istotne różnice i jedno nierozstrzygnięte pytanie. Obserwator sprawdza poprawność atrybucji, zgodność wniosku z zasadą, właściwe granice normy i szacunek wobec zainteresowanych osób. Jedna osoba może odwołać się do nauczania katolickiego, inna formułować argument filozoficzny; kryterium oceny pozostaje zrozumiałość i poprawność podanych racji. Nie ma obowiązku ujawniania prywatnych przekonań. W obliczu błędu poprawiamy twierdzenie, a nie deprecjonujemy autora.
+
+**Ostatnia kontrola rozdziału.** W karcie syntezy zaznacz, czy przy każdym twierdzeniu podano źródło o właściwym znaczeniu i zakresie. Jeżeli odsyłacz prowadzi do przekładu lub innej wersji dokumentu, nazwij język oraz miejsce, które rzeczywiście sprawdzono. Jeżeli twierdzenie jest autorską propozycją, nie przypisuj go Magisterium ani prawodawcy. Jeśli nierozstrzygnięte pozostaje pytanie prawne, nie zastępuj go oceną moralności osoby. Dopuszczalne jest zakończenie odpowiedzi informacją o potrzebnych dalszych danych. Te trzy zabezpieczenia pozwalają uczestnikowi odróżnić wiedzę o pojęciu prawa od kompetencji do wydawania orzeczeń. W ćwiczeniu nie przydzielamy rzeczywistych urzędów, nie wydajemy decyzji i nie ustanawiamy żadnych struktur kościelnych.
+
 ## Bibliografia
 
 1. KKK. [The Moral Law](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.html), 1950–1954, EN.
@@ -210,5 +250,9 @@ W ostatniej rundzie jeden z zespołów przekazuje uzasadniony kontrargument, np.
 12. KKK. [Freedom and Responsibility](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), 1731–1738, EN.
 13. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, EN.
 14. KPK. [Cann. 208–329](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), zwłaszcza 208, 212, 221, Kościół łaciński, EN.
+
+15. Tomasz z Akwinu. [Summa theologiae I–II, q. 96, a. 4](https://www.newadvent.org/summa/2096.htm), EN.
+16. KKK. [Participation in Social Life](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2.html), 1902–1904, EN.
+17. KKK. [Authorities in Civil Society](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/v_the_authorities_in_civil_society.html), 2238–2242, EN.
 
 Dostęp 26.12.2026; publiczne odsyłacze, nie potwierdzono licencji na reprodukcję.
