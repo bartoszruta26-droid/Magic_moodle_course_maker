@@ -1,0 +1,83 @@
+::PULM1010_01_Kontakt K::Wszystkie sześć kart ma K. Co wiadomo?
+{
+=Odnotowano kontakt na sześciu kartach.#K nie dowodzi odpowiedzi.
+~Potwierdzono poprawne P dla wszystkich.#P wymaga osobnego świadectwa.
+~Potwierdzono realną samoopiekę.#Model nie ocenia zdrowia.
+}
+
+::PULM1010_02_Brak::E nie ma O mimo K. Jaki status O?
+{
+=Nieocenialna.#Brak odpowiedzi nie jest błędem.
+~Błędna.#Nie istnieje odpowiedź do oceny.
+~Poprawna.#Kontakt nie potwierdza odpowiedzi.
+}
+
+::PULM1010_03_Mianownik::Cztery poprawne O spośród pięciu dostępnych odpowiedzi. Wynik wśród ocenialnych?
+{
+=4/5.#Mianownik to dostępne odpowiedzi.
+~4/6.#6 oznacza wszystkie karty.
+~5/6.#5 oznacza dostępność, nie poprawność.
+}
+
+::PULM1010_04_Pary::A,D,F mają poprawne O i P dostępne, tylko A poprawne P. Jaki udział zachowania?
+{
+=1/3.#Trzy karty są w zakresie pytania.
+~1/4.#Czwarta para nie miała poprawnego O.
+~1/6.#Sześć to inny mianownik.
+}
+
+::PULM1010_05_Zbiory::O poprawne 1,2,3,4; P poprawne 3,4,5,6. Część wspólna?
+{
+=3 i 4.#Te dwa identyfikatory są w obu.
+~1 i 2.#To elementy tylko O.
+~5 i 6.#To elementy tylko P.
+}
+
+::PULM1010_06_Agregat::Dwa zestawy mają po 4/6 w obu oknach. Czy pary muszą być identyczne?
+{
+=Nie, trzeba sprawdzić identyfikatory.#Agregat nie określa par.
+~Tak, bo mianowniki równe.#Równe mianowniki nie określają składu.
+~Tak, bo ułamek ten sam.#Równa wartość nie dowodzi tożsamości.
+}
+
+::PULM1010_07_Wersja::W W1 kwadrat bez kreski trafia do Y, w W2 do X. R1 zmienia Y na X z W1 na W2. Wniosek?
+{
+=Obie odpowiedzi odpowiadają swoim wersjom.#Warunek zmienił się między oknami.
+~R1 utracił poprawność.#Zmiana litery nie oznacza błędu.
+~W2 należy ocenić według W1.#Nie mieszamy różnych wersji.
+}
+
+::PULM1010_08_Metadana::R5 ma odpowiedź X, ale nie wiadomo według której wersji. Co zapisujesz?
+{
+=X, wersja nieustalona, ocena wstrzymana.#Brakuje podstawy oceny.
+~X poprawna.#Nie wiadomo czy X jest poprawne.
+~X błędna.#Brak wersji nie dowodzi błędu.
+}
+
+::PULM1010_09_Pełność::S3 ma dwie poprawne z dwóch dostępnych, wymagane trzy. Co można potwierdzić?
+{
+=Dwa poprawne przypadki, karta niepełna.#Wymagany trzeci przypadek nieobecny.
+~Pełny transfer.#Niepełność ogranicza wniosek.
+~Brak wszystkich odpowiedzi.#Dwie odpowiedzi są obecne.
+}
+
+::PULM1010_10_Pola::11 poprawnych pól spośród 14 ocenialnych. Czy to udział w pełni poprawnych kart?
+{
+=Nie, to udział pól.#Pole i karta są różnymi jednostkami.
+~Tak, bo wszystkie pola są kartami.#Karta ma wiele pól.
+~Tak, bo karty są ocenialne.#Nie każda karta jest pełna.
+}
+
+::PULM1010_11_Korekta::Diagram pomija drugi warunek. Jak postąpić?
+{
+=Zachować wersję, skorygować diagram i zaoferować nowe zadanie.#Historia i korekta pomagają ocenić przekaz.
+~Usunąć stare wyniki.#Usunięcie ułatwia utratę śladu.
+~Przypisać uczestnikowi brak predyspozycji.#Wada materiału nie jest cechą osoby.
+}
+
+::PULM1010_12_Granica::Poprawny transfer w papierowej grze pozwala stwierdzić co?
+{
+=Poprawność w zakresie pokazanego zadania.#Nie wykracza poza opisany model.
+~Gotowość do klinicznej samoopieki.#Brak podstaw klinicznych.
+~Skuteczność rehabilitacji.#Model nie mierzy efektu leczenia.
+}
