@@ -112,3 +112,120 @@ flowchart TD
 **Materiały językowe Vatican News:** [PL – tekst i omówienie](https://www.vaticannews.va/pl/watykan/news/2024-04/deklaracja-dignitas-infinita.html), [CZ](https://www.vaticannews.va/cs/vatikan/news/2024-04/soupis-zavaznych-poruseni-lidske-dustojnosti.html), [SK](https://www.vaticannews.va/sk/vatikan/news/2024-04/vatikan-zverejnil-zoznam-zavaznych-poruseni-ludskej-dostojnost.html), [RU](https://www.vaticannews.va/ru/vatican-city/news/2024-04/novaya-deklaracia-departamenta-verouchenia.html), [ZH](https://www.vaticannews.va/zht/vatican-city/news/2024-04/human-dignity-ddf-document-migration-gender-surrogacy-war-theolo.html). Wersje różnych języków jednego nadawcy nie stanowią osobnych dowodów. Media społecznościowe: [Vatican News – konferencja prasowa Dignitas infinita, 8.04.2024](https://www.youtube.com/watch?v=rJOlHolIRTo). Porównaj charakter relacji i prezentacji dokumentu z samym tekstem źródłowym. Materiał popularny nie zastępuje źródła oficjalnego ani prawa krajowego.
 
 Sprawdzono publiczne teksty i opisy 25.12.2026. Nie odtwarzano ani nie kopiowano nagrań. Lekcja nie zastępuje pomocy psychologicznej, porad prawnych ani duszpasterstwa. Wymaga niezależnej recenzji filozoficzno-teologicznej oraz ewentualnego próbnego importu Moodle.
+
+
+## 8. 📊 Warsztat: wskaźnik procesu, wynik i relacja osoby
+
+### 8.1. Co właściwie mierzy raport o traktowaniu ludzi?
+
+Rozróżnienie czterech znaczeń godności staje się szczególnie ważne, kiedy instytucja chce pokazać, że udoskonaliła swoje postępowanie. Posiadanie regulaminu, wykonanie określonego działania oraz doświadczenie osoby są trzema różnymi przedmiotami obserwacji. Nie należy traktować punktów przyznanych organizacji jako punktów opisujących wartość ludzi. W ujęciu *Dignitas infinita* nr 7–8 podstawowa godność osoby nie zależy od stanu jej życia; nawet bardzo niekorzystne warunki nie odbierają jej tej godności. Ocena warunków może jednak wykazać istotny problem, który powinien być rozważony. Podobnie pozytywna relacja osoby nie przesądza, że wszystkich potraktowano odpowiednio.
+
+W poradniku Biura Wysokiego Komisarza ONZ ds. Praw Człowieka (*Human Rights Indicators*, 2012) przedstawiono odrębne kategorie wskaźników odnoszących się do zobowiązań instytucjonalnych, wykonywania działań oraz osiąganych wyników. Tę inspirację metodologiczną wykorzystujemy w uproszczonym, autorskim modelu edukacyjnym. Nie utożsamiamy jego międzynarodowej funkcji i podstaw z nauczaniem katolickim. Nie przedstawiamy również wyników symulacji jako prawnego audytu rzeczywistej instytucji. Model pomaga zrozumieć prawdę opisu, nie definiuje wartości ontologicznej człowieka.
+
+Wprowadzamy trzy osobne poziomy dokumentowania:
+
+- S – istnieje udokumentowane zobowiązanie lub zasada organizacyjna; nie wiadomo jeszcze, w ilu przypadkach zastosowano ją poprawnie.
+- P – potwierdzono wykonanie czynności w jasno określonym przypadku; nie jest to dowód, że czynność rozwiązała problem.
+- W – ustalono rezultat dotyczący określonej cechy warunków życia lub uczestnictwa, przy jawnych ograniczeniach danych.
+
+Oddzielamy dodatkowo R – relację osoby o doświadczeniu. Nie musi być ona identyczna z obserwowanym W, choć może objaśniać jego znaczenie. Wskaźniki S/P/W są etykietami opisu organizacji, nie odpowiednikami czterech rodzajów godności. Kategorie nie tworzą sumy punktów, która wskazywałaby, że ktoś jest bardziej lub mniej godny szacunku. W ćwiczeniu nie zbieramy prawdziwych deklaracji ani nie próbujemy rozstrzygać cudzych przeżyć.
+
+### 8.2. Rozwiązany przykład I: poprawa procedury i zmiana rezultatu
+
+Fikcyjna pracownia edukacyjna wprowadziła zasadę, że każdemu, kto przesłał zgłoszenie, oferuje się czytelną informację o wyniku i możliwość zadania pytania. Na potrzeby zadania przyjmujemy konkretne definicje: P oznacza potwierdzoną próbę udostępnienia informacji w uzgodnionym kanale, W – potwierdzoną możliwość odnalezienia właściwego uzasadnienia w zadaniu papierowym. Obydwa wskaźniki odnoszą się do dwudziestu fikcyjnych zgłoszeń w każdej rundzie. Zadanie nie dotyczy żadnej rzeczywistej osoby ani danych.
+
+| Kategoria | Runda A | Runda B |
+|---|---:|---:|
+| S: zasada organizacyjna | istnieje | istnieje |
+| Liczba zgłoszeń | 20 | 20 |
+| P: udokumentowana czynność | 12 | 18 |
+| W: potwierdzona możliwość odnalezienia informacji | 10 | 11 |
+| R: liczba dobrowolnych odpowiedzi o doświadczeniu | 8 | 12 |
+| R: osoby z pozytywną odpowiedzią | 6 | 7 |
+
+Proporcja P wynosi 12/20 = 60 procent i 18/20 = 90 procent. Wzrost o 30 punktów procentowych dotyczy wykonania czynności. Proporcja W wynosi 10/20 = 50 procent i 11/20 = 55 procent: wzrost o pięć punktów procentowych w potwierdzonym rezultacie. Runda B ma zatem znacznie lepszy wskaźnik udokumentowanych działań, ale znacznie mniejszą poprawę potwierdzonego rezultatu. Nie musi to wynikać z jednego błędu; możemy nie znać powodów braków, czasu weryfikacji ani różnic między grupami. Z tabeli zbiorczej nie wynika także, że konkretne osoby posiadają zarówno P, jak i W.
+
+W rundzie A 6 z 8 osób odpowiadających pozytywnie oceniło doświadczenie, czyli 75 procent odpowiadających. W rundzie B 7 z 12, czyli około 58,3 procent. Liczba pozytywnych wypowiedzi wzrosła o jeden, podczas gdy odsetek wśród odpowiadających zmalał. Nie dowodzi to pogorszenia przeżywanej sytuacji wszystkich osób. Wskaźniki odpowiedzi odnoszą się do różnego zbioru osób; nie wiadomo, kto udzielił odpowiedzi w obu rundach ani jak wypowiedziałyby się pozostałe osoby. Zmiana odsetka może mieć wiele przyczyn.
+
+Odpowiedzialny opis: „W modelu runda B zwiększyła odnotowane wykonanie czynności z 60 do 90 procent; potwierdzona możliwość odnalezienia informacji wzrosła z 50 do 55 procent. Wśród dobrowolnie odpowiadających udział wypowiedzi pozytywnych zmalał, ale udział odpowiadających i ich liczba różniły się między rundami”. Nie należy zmieniać tego w zdanie „uczestnicy stali się bardziej godni” albo „wszyscy czują się gorzej”. Nie uznajemy odpowiedzi niepozytywnych za dowód wady moralnej osoby. 
+
+### 8.3. Rozwiązany przykład II: kiedy tabela łączy dwie cechy, a kiedy jedynie ich sumy?
+
+W drugim modelu mamy sześć fikcyjnych kart A–F. P oznacza potwierdzone przekazanie zaproszenia, W potwierdzoną możliwość odnalezienia uzasadnienia, R odpowiedź o doświadczeniu (T = pozytywna, N = niepozytywna, B = brak odpowiedzi). Brak odpowiedzi pozostaje brakiem, nie negatywnym świadectwem. 
+
+| Karta | P | W | R |
+|---|---|---|---|
+| A | T | T | T |
+| B | T | T | N |
+| C | T | N | B |
+| D | T | N | T |
+| E | N | T | B |
+| F | N | N | B |
+
+Dla P mamy 4/6, dla W 3/6. Wspólny stan P=T i W=T występuje tylko dla A i B, zatem 2/6. Dane zbiorcze P=4, W=3 nie wystarczają do wywnioskowania tej liczby, dopóki nie znamy powiązania kart. W kartach C i D odnotowano zaproszenie bez potwierdzonej możliwości odnalezienia uzasadnienia. Karta E pokazuje odwrotną kombinację: potwierdzono możliwość, mimo braku udokumentowanego zaproszenia. Z tego nie wynika jeszcze, czy zaproszenie naprawdę nie zostało przekazane; etykieta N odnosi się do zdefiniowanego w modelu braku potwierdzenia.
+
+Pozytywne relacje A i D są przypisane do odmiennych stanów W. B ma potwierdzony W, ale niepozytywną relację. Nie unieważniamy jej wypowiedzi na podstawie tabeli. Można na papierze sformułować uzasadnione pytanie o różnicę między zakresem potwierdzonego rezultatu a zakresem relacji. Nie wymagamy jednak wyjaśniania prywatnych przeżyć. Nie przypisujemy żadnym kartom klinicznych cech ani poziomu moralności.
+
+### 8.4. 📝 Zadania do samodzielnego rozwiązania
+
+**A. Zmiana mianownika.** Fikcyjna organizacja ma 30 zgłoszeń w pierwszej rundzie i 40 w drugiej. Udokumentowała P w 18 i 24 przypadkach. Potwierdziła W w 15 i 18. Odpowiedziało 10 osób w pierwszej rundzie (7 pozytywnie) i 20 w drugiej (12 pozytywnie). Oblicz P i W dla obu rund oraz odsetki pozytywnych odpowiedzi wśród odpowiadających. Czy wzrost każdej liczby absolutnej dowodzi poprawy odpowiedniego odsetka? Ułóż zdanie uwzględniające odmienne zbiory respondentów.
+
+**B. Dane wspólne.** W sześciu fikcyjnych kartach K1–K6 stany P są T,T,T,T,N,N; stany W są N,T,N,T,T,N. Zidentyfikuj karty o obu potwierdzonych stanach, oblicz odsetek i wskaż te, w których P=T, W=N. Wyjaśnij, dlaczego samo 4/6 P nie jest 4/6 potwierdzonych rezultatów. Nie określaj wartości ludzi.
+
+**C. Brak odpowiedzi.** W grupie dziesięciu fikcyjnych kart cztery osoby dobrowolnie wypowiedziały się o doświadczeniu: trzy pozytywnie, jedna niepozytywnie. Napisz ustalenie odnoszące się do odpowiadających i oddzielny opis pokrycia odpowiedzi. Co jest błędnego w zwrocie „siedmiu niezadowolonych”, jeśli wiemy wyłącznie powyższe dane? Nie proponuj przymusu udzielenia wypowiedzi.
+
+### 8.5. Klucz i rubryka
+
+A: P = 18/30 = 60 procent i 24/40 = 60 procent. W = 15/30 = 50 procent i 18/40 = 45 procent. R pozytywne = 7/10 = 70 procent i 12/20 = 60 procent. W obu rundach P ma taki sam odsetek, W maleje o pięć punktów procentowych, odsetek pozytywnych odpowiedzi wśród odpowiadających maleje o dziesięć punktów procentowych. Wiemy mniej o wszystkich osobach, ponieważ odpowiedzi są częściowe i nieporównane indywidualnie.
+
+B: K2 i K4 obydwa T, czyli 2/6 = około 33,3 procent. K1 i K3 mają P=T oraz W=N. Dokumentacja czynności nie jest równoznaczna z potwierdzeniem skutku. K5 ma potwierdzony W mimo braku P; nie wyjaśnia to przyczyny.
+
+C: trzy z czterech odpowiedzi są pozytywne (75 procent); pokrycie odpowiedzi 4/10, czyli 40 procent. Jedna osoba odpowiedziała niepozytywnie, pozostałych sześciu nie oceniamy. Nie wolno ich doliczać do niezadowolonych tylko z powodu braku odpowiedzi.
+
+| Kryterium | Punkty |
+|---|---:|
+| A: trzy poprawne pary odsetków, właściwe mianowniki | 0–3 |
+| A: zakres porównania i nieuprawnione uogólnienie | 0–2 |
+| B: poprawna część wspólna i rozróżnienie P/W | 0–3 |
+| C: odsetek respondentów i odpowiedzi, brak domysłu | 0–2 |
+
+Maksimum 10 punktów, wyłącznie samokontrola. Wynik nie opisuje godności studenta, jego przekonań ani uczuć.
+
+```mermaid
+flowchart TD
+ A["Zasada S"] --> B["Dokumentacja procesu P"]
+ B --> C["Osobno potwierdzony wynik W"]
+ C --> D["Porownaj mianowniki i powiazanie kart"]
+ D --> E["Relacja R dobrowolna"]
+ E --> F["Brak odpowiedzi pozostaje brakiem"]
+ F --> G["Raport o dzialaniu, nie o wartosci osoby"]
+```
+
+Alternatywa: najpierw ustal zasadę, wykonanie i potwierdzony wynik; sprawdź mianowniki i powiązanie kart. Dobrowolne relacje osób analizuj osobno. Brak odpowiedzi nie dowodzi negatywnego doświadczenia. 
+
+### 8.6. Wizualizacja i storyboard H5P
+
+[Autorska infografika statyczna SVG](godnosc-proces-wynik-relacja.svg). Tekst równoważny: dla rundy A/B wskaźnik potwierdzonych czynności 60/90 procent, rezultatu 50/55 procent, pozytywnych odpowiedzi 6/8 i 7/12; żadna z liczb nie ocenia godności osoby.
+
+**Projekt nieoperacyjny:** w sekcji 02 nie potwierdzono formatu bogatego wizualnego H5P. Nie utworzono pakietu ani animacji. Proponowana prezentacja z progresywnym odsłanianiem składa się z pięciu działań:
+
+| Ekran | Działanie | Informacja zwrotna |
+|---|---|---|
+| 1 | Wskaż zobowiązanie S | Sama zasada nie potwierdza wykonania |
+| 2 | Odsłoń P w obu rundach | 60→90% |
+| 3 | Odsłoń W w obu rundach | 50→55%, inna zmiana |
+| 4 | Rozpoznaj właściwe mianowniki R | 6/8, 7/12 |
+| 5 | Wybierz adekwatny wniosek | Mierzymy działania i relacje, nie wartość człowieka |
+
+Kliknięcie i klawiatura powinny uruchamiać pojedyncze odsłonięcia, bez dźwięku, migotania, limitu czasu czy automatycznego przewijania. Osoba wybierająca zmniejszony ruch otrzyma nieruchome stany. Tabela i tekst zapewniają równoważne zadanie; samokontrola 0–5 po jednym punkcie za działanie, bez ingerencji w ocenianie Moodle.
+
+### 8.7. Źródła i materiały uzupełniające
+
+- [Dignitas infinita](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), nr 7–8, 2.04.2024, oficjalne nauczanie katolickie.
+- OHCHR, [Human Rights Indicators: A Guide to Measurement and Implementation](https://waps.ohchr.org/sites/default/files/documents/issues/HRIndicators/AGuideMeasurementImplementationChapterIV_en.pdf), rozdział IV, 2012, EN. Model zobowiązania, procesu i wyniku stosujemy jako inspirację metodologiczną; nie przypisujemy ONZ naszej punktacji.
+- 🌍 UN Human Rights, [Universal Declaration of Human Rights](https://www.youtube.com/watch?v=5RR4VXNX3jA), 15.05.2017, EN, kontekst historyczny dokumentu.
+- 🇮🇹 Vatican News, [Conferenza Stampa di presentazione della Dichiarazione Dignitas infinita](https://www.youtube.com/watch?v=rJOlHolIRTo), 8.04.2024, IT, konferencja, nie osobny akt prawny.
+- 🇩🇪 edeos digital education, [Human Rights](https://www.youtube.com/watch?v=kbul3hxYGNU), 22.07.2011, EN; według opisu także napisy chińskie i rumuńskie, których nie sprawdzano w odtwarzaczu. Edukacyjny materiał popularny, odróżniany od dokumentu źródłowego.
+- 🇵🇱 Vatican News, [Deklaracja Dignitas infinita](https://www.vaticannews.va/pl/watykan/news/2024-04/deklaracja-dignitas-infinita.html), 04.2024, PL; kontekst medialny, nie niezależne potwierdzenie norm.
+
+Metadane i opisy sprawdzono 26.12.2026 bez odtwarzania filmów i kopiowania nagrań. Licencje do ponownej publikacji niepotwierdzone; korzystamy z linków i autorskiego schematu. Nie ustalono odpowiednich zweryfikowanych filmów w CZ/SK/RU; wcześniejsze odsyłacze językowe zachowano. Odczytywanie wskaźników w tym warsztacie nie jest poradą prawną ani pomiarem prywatnych doświadczeń.
