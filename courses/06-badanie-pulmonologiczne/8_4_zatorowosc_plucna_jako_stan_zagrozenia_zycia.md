@@ -96,6 +96,31 @@ Opis diagramu: u osoby z nowymi objawami pierwszeństwo ma rozpoznanie konieczno
 
 Po 0–4 pkt za rozpoznanie czerwonych flag, bezpieczeństwo, czytelność przekazania, interpretację ograniczeń badań i dokumentację. Wymagane 16/20 oraz brak błędu krytycznego: np. dalszy wysiłek przy objawach alarmowych, samodzielne zalecenie leku przeciwkrzepliwego albo wstrzymanie wezwania pomocy do czasu wyniku testu. Symulację powtarza się z nową kartą, nie na osobie z rzeczywistymi objawami.
 
+## 7. Pracownia czwarta — czas oceny i dynamiczna zmiana stanu
+
+W [materiałach AHA dla pacjentów z 2026 r.](https://professional.heart.org/-/media/PHD-Files-2/Science-News/k/Key-Patient-Messages-Guideline-Acute-PE-in-Adults.pdf) [4] wyjaśniono, że kategoria ciężkości może się zmieniać w czasie kolejnych ocen medycznych. [Infografika kliniczna AHA/ACC](https://professional.heart.org/en/-/media/PHD-Files-2/Science-News/a/AHA-ACC-Acute-PE-Clinical-Categories-Figure-Inforgraphic.pdf#page=1) [6] przedstawia system kategorii i podkategorii. Jest odsyłaczem do grafiki źródłowej po angielsku; nie powielamy jej, nie przyznajemy kategorii ani nie podejmujemy decyzji o leczeniu w ramach pracy dydaktycznej.
+
+Na stole umieszczono cztery rekordy fikcyjne. Karta R1 obejmuje obserwację z dnia A, 09:00; R2 przyjęcie raportu z tego samego dnia o 11:00; R3 zapis nowej obserwacji z dnia B, 08:00; R4 powtórzenie tekstu R1 w innej notatce. Zadaniem jest ułożenie chronologii bez przyjmowania, że czas otrzymania wydruku jest czasem oceny klinicznej. W modelu R4 nie jest nową obserwacją. W przypadku aktualnego ciężkiego pogorszenia nie oczekujemy na aktualizację klasyfikacji, lecz zapewniamy właściwą pilną pomoc. Nie wykonujemy testów wysiłkowych ani nie oceniamy parametrów rzeczywistej osoby.
+
+| Karta | Dane modelowe | Właściwe przekazanie |
+|---|---|---|
+| ZP1 | Wydruk z wczoraj, nowa ciężka duszność dzisiaj | Pilna pomoc przy aktualnym zagrożeniu; dawny raport nie stanowi bieżącej oceny. |
+| ZP2 | W karcie nazwa kategorii AHA/ACC bez daty oceny | Odnotować źródło i brak daty; nie nadawać kategorii samodzielnie. |
+| ZP3 | Wynik badania przekazano dwie godziny po obserwacji | Rozdzielić oba momenty; nie przypisywać obserwacji chwili odczytu. |
+| ZP4 | Nowy wydruk jest kopią poprzedniego | Nie uznawać za dowód nowego badania. |
+| ZP5 | Zapis „brak danych” zmieniono na „brak objawów” | Przywrócić informację o niewiadomej. |
+| ZP6 | Osoba zgłasza nowe ciężkie objawy, brak pomiaru saturacji | Pilna pomoc odpowiednia do stanu; nie opóźniać jej w oczekiwaniu na pomiar. |
+
+## 8. Pracownia piąta — rozpoznanie, ciężkość i dalsza informacja
+
+[NICE NG158](https://www.nice.org.uk/guidance/ng158/chapter/Recommendations) [3] odnosi się do oceny prawdopodobieństwa przed rozpoznaniem, diagnostyki i dalszego leczenia. W materiałach AHA z 2026 r. kategorie kliniczne służą ocenie ciężkości w kontekście ostrej PE. To różne pytania. Nie konstruuj połączonego kalkulatora ani nie zamieniaj jednej skali na drugą. W fikcyjnym formularzu zaznacz osobno status rozpoznania, źródło klasyfikacji, czas i aktualne okoliczności. Jeżeli nie ma wyniku, napisz „nie udostępniono”, a nie „wynik prawidłowy”. W razie alarmowych objawów pierwszeństwo ma bezpieczeństwo.
+
+W modelu 12 dokumentów dziewięć zawiera datę obserwacji, a sześć z tych dziewięciu również datę raportu. Wskaźniki kompletności to 9/12 = 75%, 6/12 = 50% oraz 6/9 ≈ 66,7% wśród zapisów z datą obserwacji. Są to obliczenia dotyczące dokumentacji, nie miara częstości PE, nie prognoza przebiegu choroby. W parze skontroluj mianownik oraz rodzaj faktu, do którego odnosi się każde obliczenie. Nie wykorzystuj realnych rekordów.
+
+### 8.1. H5P — przekazanie informacji w czterech polach
+
+[H5P do pilotażu](h5p/08_04_cztery_pola_przekazania_informacji.h5p): cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela §7. Nie jest narzędziem kwalifikacji klinicznej ani symulatorem terapii. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
 ## Bibliografia
 
 1. AHA, ACC i towarzystwa współpracujące. 2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. [AHA](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism).
@@ -104,4 +129,6 @@ Po 0–4 pkt za rozpoznanie czerwonych flag, bezpieczeństwo, czytelność przek
 4. AHA. Key Patient Messages: Acute Pulmonary Embolism in Adults. 2026. [PDF](https://professional.heart.org/-/media/PHD-Files-2/Science-News/k/Key-Patient-Messages-Guideline-Acute-PE-in-Adults.pdf).
 5. NFZ. Kiedy wezwać karetkę. [Pacjent.gov.pl](https://pacjent.gov.pl/node/2575).
 
-Źródła sprawdzone 23.12.2026. Przypadki i diagram autorskie. Niezależny przegląd kliniczny, walidacja diagramu i import Moodle pozostają otwarte.
+6. AHA/ACC. [Acute PE Clinical Categories Infographic](https://professional.heart.org/en/-/media/PHD-Files-2/Science-News/a/AHA-ACC-Acute-PE-Clinical-Categories-Figure-Inforgraphic.pdf#page=1), EN, 2026; odsyłacz do grafiki źródłowej bez reprodukcji, dostęp 26.12.2026.
+
+Sprawdzenie nowych źródeł: 26.12.2026, ponowny odczyt [3] i [4]. Pierwotne sprawdzenie: 23.12.2026. Przypadki i diagram autorskie. Niezależny przegląd kliniczny, walidacja diagramu i import Moodle pozostają otwarte.
