@@ -82,10 +82,100 @@ Przygotuj fikcyjny plan tygodnia z określeniem celów, warunków uczestnictwa, 
 
 [Bank sześciu pytań GIFT](question-bank/100_09.gift) stanowi ćwiczenie samokontroli. H5P pozostaje do przygotowania jako zestaw przypadków.
 
+## 8. Pracownia E: rytm rodzinny, który można zmieniać
+
+W *Amoris laetitia* nr 223–225 [2] Franciszek omawia znaczenie budowania relacji przez wspólny czas i codzienne praktyczne działania. W papieskiej homilii wygłoszonej 14 października 2026 r. Leon XIV odnosi się do rodzinnej duchowości i solidarności, przywołując nr 223 tej adhortacji [4]. Są to źródła nauczania katolickiego; nie należy na ich podstawie wyznaczać każdej rodzinie identycznego rozkładu czasu ani wymuszać na uczestnikach praktyk religijnych. Wspólne planowanie powinno umożliwiać troskę o wszystkich, a nie podporządkowanie ich arbitralnym oczekiwaniom.
+
+Materiały edukacyjne UNICEF [5] dotyczą praktycznych sposobów wprowadzania przewidywalnych zajęć w rodzinie, uwzględniających możliwości dzieci. Nie są dokumentem Magisterium Kościoła ani podstawą stawiania diagnozy dziecku. W ćwiczeniu studenci odróżniają to, czego uczą źródła religijne, od proponowanej organizacji zajęć. Nie każda rodzina musi mieć możliwość jednoczesnego spożywania posiłków lub wypoczynku, szczególnie gdy opieka, praca zmianowa albo dojazdy istotnie wpływają na czas.
+
+**Czas:** 30 minut. Przygotuj trzy kartki opisujące fikcyjne warianty tygodnia. W pierwszej rodzice pracują w różnych godzinach, w drugiej zmienił się czas opieki nad osobą starszą, w trzeciej dziecko potrzebuje więcej czasu na przygotowanie do szkoły. Każda grupa układa dwa możliwe warianty jednej wspólnej czynności oraz uwzględnia, ile pomocy można realistycznie oczekiwać od różnych osób, bez przekazywania dziecku odpowiedzialności dorosłych.
+
+| Cel uzgodniony | Propozycja organizacyjna | Granica |
+| --- | --- | --- |
+| Wspólny posiłek | Ustalenie dogodnego czasu lub alternatywnej formy spotkania | Nie obciążać osoby niemożnością uczestnictwa z powodu pracy |
+| Przygotowanie dnia | Krótka lista potrzebnych czynności i odpowiedni zapas czasu | Nie używać planu do ciągłego nadzorowania |
+| Odpoczynek | Uzgodnić dla każdej osoby realną możliwość odpoczynku | Nie traktować odpoczynku jako nagrody za posłuszeństwo |
+| Opieka | Rozpoznać dostępne wsparcie i czego nie można samodzielnie zapewnić | Zadania wymagające kwalifikacji przekazać właściwym osobom |
+
+**Grafika źródłowa:** [Jan Steen, Family Meal, ok. 1658–1666](https://commons.wikimedia.org/wiki/File%3AJan_Steen_-_Family_Meal.jpg), reprodukcja obrazu w domenie publicznej, Wikimedia Commons; karta zweryfikowana 26.12.2026. **Opis alternatywny:** obraz o tematyce rodzinnego posiłku, przedstawiający scenę codziennego życia. Nie uznajemy sceny artystycznej za model obowiązującego podziału obowiązków. Jej zadaniem jest przypomnienie, że wspólny czas ma także uwarunkowania materialne i organizacyjne. Odsyłacz źródłowy, pliku nie kopiowano.
+
+## 9. Pracownia F: budżet organizacyjny i wybór realnych działań
+
+Kursant otrzymuje fikcyjny budżet w wysokości 600 jednostek pieniężnych na dobrowolne aktywności rodzinne i zakupy potrzebne do ich organizacji. Zapisano 200 na transport, 150 na materiały edukacyjne, 100 na wspólne wydarzenie i 150 na rezerwę. Suma trzech planowanych wydatków wynosi 450; pozostałe 150 stanowi 25% całego budżetu. Nie jest to zalecany udział wydatków ani wzór sytuacji finansowej każdej rodziny. Nie analizujemy rzeczywistych zarobków, długów i rachunków uczestników.
+
+Prowadzący zmienia okoliczność: koszt transportu zwiększa się o 40 jednostek. Jeżeli pozostałe wydatki pozostają bez zmian, suma wyniesie 490, a rezerwa zmniejszy się do 110. Grupa może zaproponować inny wariant lub odroczyć dobrowolne wydarzenie. Nie przeznacza pieniędzy na działania naruszające potrzeby innych osób. Każdy wariant ma zawierać opis ograniczenia i podstawę wspólnego uzgodnienia, jeśli dotyczy wspólnego budżetu.
+
+| Karta | Co sprawdzamy |
+| --- | --- |
+| Budżet wyjściowy | Czy liczby sumują się do zaplanowanej kwoty? |
+| Zmiana wydatku | Czy odnotowano przyczynę i nową przewidywaną sumę? |
+| Rezerwa | Czy nie traktuje się jej jako już wykorzystanych pieniędzy? |
+| Potrzeba osobista | Czy proponowany podział respektuje podstawowe potrzeby i granice? |
+| Decyzja | Czy faktycznie uzyskano odpowiednie uzgodnienie? |
+
+W drugiej rundzie prowadzący podaje, że jedna osoba potrzebuje uzgodnionego wsparcia w dojeździe do specjalisty. Nie wolno oceniać zasadności terapii albo rezygnować z opieki w ramach analizy abstrakcyjnego budżetu. Można rozważyć, jakie dostępne informacje o pomocy organizacyjnej należałoby uzyskać i kto może je potwierdzić. Nie dokonujemy zakupu, nie zamawiamy transportu, nie pobieramy danych kart płatniczych. Oceniający sprawdza rachunek, a także czy grupa nie czyni z budżetu narzędzia kontroli pozostałych osób.
+
+## 10. Pracownia G: delegowanie zadań a odpowiedzialność dorosłych
+
+W fikcyjnej karcie zapisano, że dziecko ma wykonać trzy czynności: uprzątnąć własne materiały, przygotować plecak według uzgodnionej listy, a także rozstrzygnąć, kto poniesie konsekwencje nieporozumienia dorosłych. Pierwsze dwa zadania mogą być dostosowanymi czynnościami wychowawczymi zależnie od wieku, możliwości i bezpieczeństwa. Trzecie przypisuje dziecku odpowiedzialność przekraczającą jego rolę. W ćwiczeniu uczestnik zastępuje tę pozycję działaniem adresowanym do dorosłych i przygotowuje dla dziecka neutralną informację, która nie obarcza go sporem.
+
+W drugi zestaw kart wpisano zadanie pomocy osobie starszej. Uczestnicy odróżniają drobną uzgodnioną pomoc organizacyjną od czynności wymagającej właściwego przygotowania i oceny. Nie tworzą grafiku rzeczywistych świadczeń opiekuńczych. Przy problemie zdrowotnym należy poszukiwać właściwej pomocy. Dziecko nie staje się zastępcą opiekuna klinicznego tylko dlatego, że rodzina ma ograniczony czas.
+
+| Treść zadania | Pytanie do planu |
+| --- | --- |
+| Własny porządek w materiałach | Czy sposób wykonania jest dostępny i adekwatny do wieku? |
+| Pomoc przy organizacji | Czy osoba może wykonać zadanie bez nieuzasadnionego ryzyka? |
+| Rozstrzygnięcie sprawy dorosłych | Czy nie przeniesiono nieodpowiedzialnie decyzji na dziecko? |
+| Czynność związana z opieką zdrowotną | Czy należy ją przekazać właściwie przygotowanemu zespołowi? |
+
+## 11. Pracownia H: przerwanie planu przy nowym zagrożeniu
+
+Nie wszystkie problemy rodzinne wymagają wspólnej narady i podziału odpowiedzialności. Jeżeli pojawia się przemoc, groźba, wymuszanie dostępu do danych lub uzależnianie podstawowej pomocy od posłuszeństwa, nie należy przedstawiać tego jako zwykłego konfliktu dotyczącego grafiku. Oficjalny portal Gov.pl [6] podaje informacje o drogach pomocy osobom doznającym przemocy domowej, w tym bezpłatną Niebieską Linię 800 120 002 i numer alarmowy 112 w sytuacji bezpośredniego zagrożenia. Informację o aktualnej dostępności należy weryfikować u źródła. Nie kontaktujemy się z rzeczywistymi służbami podczas fikcyjnej lekcji.
+
+Grupa dostaje trzy sceny: zwykła zmiana godzin spotkania; groźba odebrania niezbędnych środków, jeśli ktoś odmówi uczestnictwa; bezpośrednie zagrożenie dla bezpieczeństwa. W pierwszej można ponownie ustalić plan, w drugiej potrzebna jest bezpieczna możliwość uzyskania niezależnego wsparcia, a w trzeciej właściwa pilna pomoc. Nie organizujemy przymusowej rozmowy z osobą wywierającą nacisk, nie obiecujemy tajemnicy uniemożliwiającej ochronę i nie uzależniamy pomocy od praktyk religijnych. Plan rodzinny nie jest zastępczą metodą interwencji w przemocy.
+
+## 12. Pracownia I: przegląd miesiąca zamiast rejestru posłuszeństwa
+
+W fikcyjnym planie na miesiąc zapisano trzy cele: więcej dostępnego wspólnego czasu, bardziej przewidywalną organizację obowiązków i uzgodnioną pomoc w jednej trudnej czynności. Prowadzący daje kolejno karty z czterech tygodni. Uczestnicy identyfikują informacje, które świadczą o wykonaniu, oraz propozycje, które nigdy nie zostały potwierdzone. Nie przypisujemy członkom rodziny punktów za religijność, stopień podporządkowania lub wykonywanie cudzych poleceń.
+
+| Tydzień | Uzgodnione zadania | Wykonane | Niewiadome |
+| --- | ---: | ---: | --- |
+| 1 | 4 | 3 | Przyczyna niewykonania jednego zadania |
+| 2 | 5 | 4 | Czy ostatnie zadanie przełożono? |
+| 3 | 3 | 3 | Czy forma spotkania była dogodna wszystkim? |
+| 4 | 4 | 2 | Status dwóch zadań wymaga wyjaśnienia |
+
+Suma wynosi 16 uzgodnionych i 12 wykonanych zadań; udział wykonanych wśród uzgodnionych to 75%. Nie należy liczyć czterech brakujących pozycji jako świadomej odmowy. W tygodniu trzecim wszystkie zadania wykonano, lecz nie mamy informacji o odczuciach uczestników. Wartość 100% wykonania nie rozstrzyga, czy plan rzeczywiście służył dobrostanowi i celom każdej osoby. Grupa tworzy dwa pytania dotyczące wygody planu i trudności w jego realizacji. Jeśli określona osoba nie chce odpowiadać, wybór ten należy uszanować.
+
+W planie na następny miesiąc pozostawimy jedynie te działania, które są potrzebne, możliwe i uzgodnione. Dla każdej nowej propozycji należy ustalić, czy ma charakter dobrowolny i czy nie obciąża nadmiernie jednej osoby. Jeżeli w fikcyjnym przykładzie ktoś zachorował, należy odróżnić zadania, które można przełożyć, od sytuacji wymagających pomocy. Nie ocenia się osób według dostosowania do harmonogramu.
+
+## 13. Pracownia J: zasady prywatności planu
+
+Rodzinny plan może zawierać informacje o godzinach, wydatkach albo potrzebach. Nie oznacza to, że każdemu członkowi grupy edukacyjnej wolno je udostępnić. Prowadzący przygotowuje fikcyjny plik z trzema rodzajami danych: wspólny termin spotkania, indywidualna informacja niezwiązana z zadaniem oraz szczegół dotyczący stanu zdrowia. Zadanie polega na wskazaniu, czy dana informacja jest konieczna w planie i komu powinna być dostępna. W arkuszach kursowych nie gromadzi się rzeczywistych danych osobowych, zdrowotnych lub religijnych. 
+
+| Pole | Zasada |
+| --- | --- |
+| Potwierdzony wspólny termin | Udostępnić tylko osobom, których uzgodnienie dotyczy |
+| Niezwiązane prywatne informacje | Nie przenosić do wspólnego harmonogramu bez uzasadnienia |
+| Potrzeba specjalistycznego wsparcia | Ustalić odpowiednią drogę pomocy, nie publikować historii zdrowia |
+| Brak odpowiedzi | Oznaczyć brak potwierdzenia, nie zgadywać motywacji |
+| Wersja szkoleniowa | Użyć fikcyjnych identyfikatorów i danych |
+
+W końcowej próbie uczestnik przygotowuje jedną kartę na miesiąc, zawierającą cel, odpowiedzialność, ograniczenie, datę przeglądu i warunek wymagający zmiany planu. Osoba oceniająca sprawdza poprawność arytmetyczną i sposób podejmowania decyzji, nie bada relacji rodzinnych uczestnika. Wersja dostępna na telefonie może wykorzystywać pięć krótkich akapitów zamiast tabeli. Jeżeli uczestnik nie chce pracować z przykładem rodzinnym, pozostawiamy możliwość przeanalizowania analogicznego fikcyjnego projektu wspólnotowego, bez oceniania jego życia osobistego. H5P pozostaje projektem ćwiczeń z decyzjami i informacją zwrotną w tekście; nie utworzono pakietu.
+
+**Sprawdzenie końcowe:** przygotuj krótką wiadomość do fikcyjnej rodziny, która wyjaśni trzy rzeczy: jakie działanie zostało uzgodnione, jaki jest jego orientacyjny termin oraz kiedy warto ponownie omówić plan. Nie nazywaj braku odpowiedzi zgodą i nie przypisuj wszystkim uczestnikom tego samego stanowiska. Po otrzymaniu uwagi o zbyt dużym obciążeniu jednej osoby zmień organizacyjną propozycję, pozostawiając jej możliwość przedstawienia własnych potrzeb. W przypadku aktualnego zagrożenia nie proponuj negocjacji grafiku jako rozwiązania problemu bezpieczeństwa. Prowadzący porównuje gotową wiadomość z kartami źródłowymi i zaznacza konkretne brakujące informacje. Uczestnik poprawia tylko nieprawidłowe fragmenty oraz podaje powód korekty. Celem jest uczciwe i adekwatne dokumentowanie uzgodnień, a nie narzucenie wszystkim tej samej wizji rozwoju. Nie zbiera się notatek zawierających prywatne wspomnienia. W razie wątpliwości dotyczącej sytuacji rzeczywistej można wskazać właściwe niezależne wsparcie, unikając deklaracji, których osoba prowadząca nie ma podstaw spełnić.
+
+Każdy uczestnik ma prawo zrezygnować z ćwiczenia i wybrać równoważne zadanie tekstowe.
+
 ## Źródła
 
 1. KKK. [Rodzina w zamyśle Boga](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.index.html), 2205–2206, EN.
 2. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 136–141, PL.
 3. KKK. [Rodzina i społeczeństwo](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/ii_the_family_and_society.html), 2207–2213, EN.
 
-Dostęp 26.12.2026. Wersja przyrostowa, do dalszego pogłębienia i recenzji. Nie wykonano importu Moodle.
+4. Leon XIV. [Homilia z okazji 10. rocznicy Amoris laetitia](https://www.vatican.va/content/leo-xiv/pl/homilies/2026/documents/20261014-messa-amoris-laetitia.html), 14.10.2026, PL.
+5. UNICEF. [The Art of Parenting – Training Guide](https://www.unicef.org/lac/media/27656/file/The%20Art%20of%20Parenting.pdf#page=205), EN; fragment o codziennych zajęciach rodziny.
+6. Gov.pl. [Pomoc osobom doznającym przemocy domowej](https://www.gov.pl/web/gov/skorzystaj-z-pomocy-dla-osob-dotknietych-przemoca-w-rodzinie), PL.
+7. Steen J. [Family Meal](https://commons.wikimedia.org/wiki/File%3AJan_Steen_-_Family_Meal.jpg), domena publiczna.
+
+Dostęp 26.12.2026. Materiał rozbudowany do niezależnej recenzji. Nie wykonano importu Moodle.
