@@ -1,0 +1,71 @@
+::ENDO_2_11_01::Ile pytań ma P w A {
+=3/8#S1 i S3 potwierdzają trzy pytania
+~8/8#To liczba pól
+~6/8#To liczba dokumentów a nie pytań
+}
+
+::ENDO_2_11_02::Jaki status ma Q4 w A {
+=U#S4 dotyczy O2
+~P#Q4 wymaga O1
+~R#S4 nie jest relacją
+}
+
+::ENDO_2_11_03::Jaki status ma Q8 w A {
+=U#Brak karty o H
+~P jako brak H#Nie dowiedziono braku H
+~R#Nie ma relacji o H
+}
+
+::ENDO_2_11_04::Ile oryginalnych rodzin zapisów opisano w A {
+=Pięć#S2 kopiuje S1
+~Sześć#To liczba dokumentów
+~Osiem#To liczba pytań
+}
+
+::ENDO_2_11_05::Ile wskazań mają X Y Z w B {
+=Dziesięć#Cztery plus trzy plus trzy
+~Siedem#To liczba różnych pytań
+~Czternaście#To po dodaniu K
+}
+
+::ENDO_2_11_06::Ile pytań pokrywają X Y Z {
+=7/8#Unia obejmuje pytania od jeden do siedem
+~10/8#To suma wskazań
+~8/8#Brakuje pytania ósmego
+}
+
+::ENDO_2_11_07::Ile pytań pokrywają co najmniej dwa niezależne źródła w B {
+=2/8#Q3 i Q4
+~4/8 po K#K jest kopią
+~3/8#Tylko dwa pytania
+}
+
+::ENDO_2_11_08::Czy W zapewnia pokrycie ósmego pytania {
+=Tak w modelu gry#W niezależnie obejmuje Q8
+~Nie bo już istnieje K#K obejmuje Q1 do Q4
+~Nie bo W ma jedno pytanie#Jedno pytanie wystarczy do uzupełnienia unii
+}
+
+::ENDO_2_11_09::Jaka jest rola V dla Q8 {
+=Trop bez potwierdzonego pochodzenia#Nieznane źródło wzmianki
+~Niezależna obserwacja#Brak potwierdzenia
+~Kopia W#Nie podano pochodzenia z W
+}
+
+::ENDO_2_11_10::Ile niezależnych rodzin tworzą D1 D2 D3 {
+=Jedną#D2 i D3 są pochodne
+~Trzy#Liczba dokumentów nie jest liczbą rodzin
+~Dwie#Oba dokumenty pochodzą z D1
+}
+
+::ENDO_2_11_11::Co wynika z D1 i D4 po identyfikacji fragmentów {
+=T widoczny w L i niewidoczny w M#Zakresy są różne
+~T nie istnieje nigdzie#D1 potwierdza L
+~T jest widoczny wszędzie#D4 opisuje niewidoczność w M
+}
+
+::ENDO_2_11_12::Jak traktować D8 {
+=Nowy wpis z nieustalonym pochodzeniem#Etykieta nie potwierdza źródła
+~Automatycznie prawdziwy#Brak danych o weryfikacji
+~Usunąć poprzednie karty#Historia jest potrzebna
+}
