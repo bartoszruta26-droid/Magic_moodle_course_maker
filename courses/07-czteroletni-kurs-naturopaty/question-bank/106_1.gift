@@ -1,0 +1,71 @@
+::NATU_106_01_01::Ile żetonów jest potwierdzonych w t1 {
+=12#Trzy obietnice pozostają oddzielnie.
+~15#To suma potwierdzeń i obietnic.
+~17#To nieuzasadnione podwójne liczenie.
+}
+
+::NATU_106_01_02::Ile żetonów jest zużytych w t1 {
+=4#Trzy A i jeden B.
+~5#To pozostała rezerwa.
+~9#To początkowe przypisania.
+}
+
+::NATU_106_01_03::Ile żetonów nadal jest zarezerwowanych w t1 {
+=5#Jeden A, dwa B, dwa C.
+~4#To zużycie.
+~8#To niezużyta pula razem z wolnymi.
+}
+
+::NATU_106_01_04::Potwierdzony zasób łącznie w t2 {
+=14#Dwa dodatkowe żetony potwierdzono.
+~15#Jedna obietnica jeszcze niepotwierdzona.
+~13#Zwolnienie C nie zmienia sumy.
+}
+
+::NATU_106_01_05::Bieżące rezerwacje w t2 {
+=4#Jeden A, dwa B, jeden C.
+~6#To zużycie narastająco.
+~5#To rezerwacje w t1.
+}
+
+::NATU_106_01_06::Liczba potwierdzonych osobopól {
+=8#Trzy A, trzy B, dwa C.
+~12#To deklarowane osobopola.
+~5#To pokrycie różnych pól.
+}
+
+::NATU_106_01_07::Ile różnych pól pokryto potwierdzoną osobą {
+=5#Od 1 do 5.
+~6#Pole 6 niepotwierdzone.
+~8#To osobopola.
+}
+
+::NATU_106_01_08::Czy deklaracja C w polu 6 wystarcza do potwierdzonego pokrycia {
+=Nie#Deklaracja różni się od potwierdzenia.
+~Tak zawsze#W grze są dwa odrębne stany.
+~Tak jeżeli pozostałe pola są pełne#Przydziały innych pól nie potwierdzają pola 6.
+}
+
+::NATU_106_01_09::Ile potwierdzonych opcji X i Y zawiera tabela C {
+=7#Trzy X plus cztery Y.
+~6#To unia różnych kart.
+~8#To liczba wszystkich kart.
+}
+
+::NATU_106_01_10::Ile kart ma co najmniej jedną potwierdzoną formę {
+=6#Jedna karta A ma dwie opcje, liczona jest raz.
+~7#To suma opcji.
+~5#Pominięto potwierdzoną kartę.
+}
+
+::NATU_106_01_11::Granice logiczne liczby kart z odpowiednią formą {
+=6 do 7#G może być rozstrzygnięte dodatnio lub ujemnie, F jest N.
+~6 do 8#F ma dwa znane N.
+~7 do 7#G nie zostało rozstrzygnięte.
+}
+
+::NATU_106_01_12::Czy liczba opcji potwierdza zadowolenie odbiorców {
+=Nie#Nie znamy udziału ani zadowolenia.
+~Tak#To odrębna informacja.
+~Tylko gdy suma opcji wynosi osiem#Wartość licznika nie rozstrzyga zadowolenia.
+}
