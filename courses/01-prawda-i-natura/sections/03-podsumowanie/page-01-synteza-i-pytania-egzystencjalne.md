@@ -179,6 +179,35 @@ Fikcyjna karta audytu zawiera osiem komunikatów, sześć z oznaczeniem źródł
 
 **Zadanie do syntezy:** wybierz jedną kartę, wskaż dobro chronione przez proponowaną decyzję, wyjaśnij różnicę między celem i wybranym środkiem oraz odnotuj ograniczenie wiedzy. Przygotuj kontrargument, który bada rzeczywiście wyrażony wniosek. Użyj istniejącego animowanego H5P jako autokontroli. Objętość planowanego eseju studenta i rubryka pozostają bez zmian. Dalsza rozbudowa całej syntezy ma na celu pogłębienie praktycznych przykładów, nie zwiększenie wymogów dotyczących prywatnych deklaracji uczestnika.
 
+## 13. Pracownia X. Solidarność jako odpowiedzialność, a nie warunkowa pomoc
+
+[KKK 1939–1942](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html) [12] ukazuje solidarność jako wyraz braterstwa ludzkiego i chrześcijańskiego. Nie sprowadza się ona do jednorazowego gestu, lecz obejmuje także sposób organizacji życia społecznego. [Gaudium et spes, nr 30–31](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html) [13] podkreśla społeczne wymiary odpowiedzialności, uzależnione od możliwości osoby i potrzeb innych. W syntezie zestawiamy te treści z zasadami prawdy i godności. Nie wymuszamy udziału uczestnika w rzeczywistej działalności, darowizny ani publicznej deklaracji światopoglądu.
+
+### 13.1. Od pomocy proponowanej do faktycznego dostępu
+
+W fikcyjnym centrum edukacyjnym przygotowano trzy rodzaje wsparcia: dostępny materiał tekstowy, wyjaśnienie instrukcji i możliwość indywidualnej konsultacji z prowadzącym. Każda z tych propozycji ma inny cel. Prowadzący prosi o określenie, czy oferta rzeczywiście dociera do osoby, która jej potrzebuje. Nie ustalamy potrzeby z góry na podstawie jej wyglądu, wieku, używanego języka lub przynależności do określonej grupy. Jeśli sama osoba przekazuje preferencję, traktujemy tę informację rzetelnie i nie wymuszamy używania jednej formy wbrew jej potrzebom.
+
+Fikcyjna karta opisuje sytuację, w której organizator udostępnia materiały tylko osobom, które obiecają publiczne poparcie jego organizacji. Wspólne dobro nie oznacza, że każdy korzystający powinien zostać zobowiązany do identycznej deklaracji. Uczestnik wskazuje ryzyko zależności i podaje przykład jawnego kryterium przyznania wsparcia, związanego z celem konkretnego projektu. Sprawdza też, czy kryterium respektuje podstawowe prawa i nie narusza prywatności. Nie tworzymy rzeczywistego regulaminu świadczeń ani nie rozstrzygamy indywidualnej sytuacji prawnej.
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| PN19 | Wsparcie wymaga publicznego oświadczenia o osobistych przekonaniach. | Odróżnić cel pomocy od wymuszania deklaracji. |
+| PN20 | Organizator uznaje własne przypuszczenie o potrzebie osoby za fakt. | Zaznaczyć granicę wiedzy i możliwość poznania preferencji. |
+| PN21 | Wolontariusz został zobowiązany do działania przekraczającego jego kompetencje. | Rozpoznać granice roli i potrzebę właściwego wsparcia. |
+| PN22 | Oferowany materiał ma nieczytelny format dla części odbiorców. | Sprawdzić dostępność i równoważne sposoby korzystania. |
+| PN23 | Samą liczbę wydanych materiałów utożsamiono z usunięciem bariery. | Porównać czynność organizacyjną z rzeczywistym efektem. |
+| PN24 | W modelu chciano upublicznić prywatny opis osoby jako dowód skuteczności pomocy. | Nie ujawniać zbędnych danych; stosować fikcyjne lub zbiorcze informacje. |
+
+## 14. Pracownia XI. Wspólny cel, różny wkład i kontrola możliwości
+
+Wyobraźmy sobie trzy fikcyjne grupy, które przygotowują materiały dla zajęć. W grupie A zrealizowano cztery z pięciu zaplanowanych elementów, w B sześć z dziesięciu, a w C jeden z dwóch. Surowe liczby nie opisują warunków pracy ani trudności. Udziały wynoszą odpowiednio 80%, 60% i 50%. Łączny udział wykonanych elementów to 11/17 ≈ 64,71%, nie nieważona średnia trzech odsetków (około 63,33%). Wskaźniki odnoszą się do modelu organizacyjnego, nie dowodzą gorliwości, miłości bliźniego ani wartości osób. W razie różnic nakładu pracy również same jednostki „element” mogą być niewspółmierne.
+
+Student wybiera jeden z trzech opisów i przedstawia dwa możliwe źródła różnic, używając języka wskazującego na niepewność. Nie ma podstaw do oceny intencji człowieka na podstawie rozmiaru wkładu. Następnie proponuje sposób sprawdzenia, czy przygotowane materiały są faktycznie użyteczne, a nie tylko zaznaczone jako ukończone. Nie wykorzystuje prywatnych danych i nie wymaga od innych opisywania osobistych doświadczeń.
+
+W [KKK 1929–1933](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html) [14] sprawiedliwość społeczną powiązano z szacunkiem dla transcendentnej godności osoby i jej praw. Z tego względu nawet wysokiej ocenie wykonania zadania nie można przeciwstawić czyjegoś bezpieczeństwa lub prawa do prywatności. W sytuacji faktycznego zagrożenia właściwa ochrona ma pierwszeństwo, niezależnie od wskaźników projektu.
+
+**Próba syntezy:** w trzech akapitach opisz wspólny cel, ograniczenia wiedzy i sposób uzyskania rzetelnej informacji zwrotnej. Zakończ zdaniem o granicach własnej kompetencji. Recenzent sprawdza poprawność argumentacji i rachunku, nie ocenia światopoglądu. Można wykorzystać zachowany H5P jako autokontrolę. Nie zwiększamy długości eseju kursanta ani nie zmieniamy jego rubryki.
+
 ## Bibliografia — źródła do samodzielnego odczytu
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 1954–1960: Prawo naturalne [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
@@ -195,6 +224,10 @@ Fikcyjna karta audytu zawiera osiem komunikatów, sześć z oznaczeniem źródł
 9. KKK. [The Sources of Morality](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), 1750–1754, EN.
 10. KKK. [Good Acts and Evil Acts](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), 1755–1756, EN.
 11. KKK. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), 1806–1807, EN; dostęp 26.12.2026, odsyłacze bez reprodukcji.
+
+12. KKK. [Human Solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), 1939–1942, EN.
+13. Sobór Watykański II. [Gaudium et spes](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), nr 30–31, EN.
+14. KKK. [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), 1929–1933, EN; nowe odsyłacze sprawdzono 27.12.2026.
 
 **Status:** treść i diagram w Markdown, pytania z kluczem tekstowym. Nie zastępuje odrębnego pakietu H5P, ankiety Moodle ani egzaminu. Niezależna recenzja i import nie zostały wykonane.
 
