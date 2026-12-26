@@ -1,0 +1,71 @@
+::ENDO_FORM_2_02_FILTR_01::W V1 Q1 N i Q2 puste oznacza {
+=ND#Pole nie dotyczy tej ścieżki
+~W/B#Q2 nie jest właściwe
+~P#Brak odpowiedzi
+}
+
+::ENDO_FORM_2_02_FILTR_02::W V1 Q1 T i Q2 puste oznacza {
+=W/B#Pole właściwe, brak odpowiedzi
+~ND#Filtr T je włącza
+~S#Nie zapisano przerwania
+}
+
+::ENDO_FORM_2_02_FILTR_03::W V1 Q1 U oznacza dla Q2 {
+=Właściwość nieustalona#Brak potwierdzenia warunku
+~Niedotyczące#U nie jest N
+~Zapisany kolor#Nie ma informacji o kolorze
+}
+
+::ENDO_FORM_2_02_FILTR_04::A5 ma N i wpis zielony. Status {
+=ND z konfliktem K#Wpis niezgodny z filtrem wymaga wyjaśnienia
+~W/P bez zastrzeżenia#Q2 nie jest właściwe w V1
+~S#Nie ma przerwania
+}
+
+::ENDO_FORM_2_02_FILTR_05::W A kompletność koloru w potwierdzonych właściwych kartach {
+=2/4#Dwie z czterech właściwych kart zawierają kolor
+~3/8#Licznik i zakres błędne
+~2/8#Osiem to wszystkie karty
+}
+
+::ENDO_FORM_2_02_FILTR_06::Kompletność Q3 w A po wyłączeniu przerwania {
+=6/7#Siedem niezatrzymanych i sześć numerów
+~6/8#Włączono przerwaną kartę
+~2/4#To Q2
+}
+
+::ENDO_FORM_2_02_FILTR_07::B5 V2 Q0 N i Q1 T daje {
+=ND#Oba warunki T są wymagane
+~W/B#Q0 nie spełnia warunku
+~W/P#Nie ma koloru
+}
+
+::ENDO_FORM_2_02_FILTR_08::B8 nieznana wersja i Q1 T daje {
+=Warunkowo W/B lub nieustalone#Trzeba ustalić wersję i Q0
+~Automatycznie W/B#V2 ma dodatkowy warunek
+~Automatycznie ND#Nie wykazano niedotyczącego
+}
+
+::ENDO_FORM_2_02_FILTR_09::C1 zmiana N na T przy pustym Q2 daje {
+=W/B po korekcie#Zmieniła się właściwość, nie treść pola
+~W/P po korekcie#Koloru nie wpisano
+~ND nadal#Q1 T włącza Q2
+}
+
+::ENDO_FORM_2_02_FILTR_10::C2 po korekcie T na N, dawny kolor {
+=Zachowany historycznie, aktualne ND#Ślad i aktualna właściwość są odrębne
+~Aktualna odpowiedź W/P#Aktualny filtr N wyklucza pole
+~Należy wymazać historię#Utracono ślad korekty
+}
+
+::ENDO_FORM_2_02_FILTR_11::W fikcyjnej karcie R oznacza {
+=Zakończenie udziału#Szanujemy odmowę
+~Przymus uzupełnienia#Nie wolno wymuszać
+~Przeczącą odpowiedź N#Odmowa nie jest N
+}
+
+::ENDO_FORM_2_02_FILTR_12::Właściwy raport Q2 musi zawierać {
+=Wersję, właściwość, zapis i ograniczenie#Zakres i treść to różne informacje
+~Tylko liczbę pustych pól#Nie odróżnia statusów
+~Ocenę osoby#Ćwiczenie nie dotyczy osób
+}
