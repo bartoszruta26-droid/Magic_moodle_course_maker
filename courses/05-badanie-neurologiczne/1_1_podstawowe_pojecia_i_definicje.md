@@ -650,6 +650,180 @@ Wynik badania klinicznego zmienia prawdopodobieństwo poszczególnych rozpoznań
 
 W dokumentacji należy używać sformułowań adekwatnych do stopnia pewności. „Stwierdzono” powinno odnosić się do danych rzeczywiście uzyskanych, a „może sugerować” do interpretacji, która wymaga weryfikacji.
 
+
+#### 1.1.41.1. 🔍 Prawdopodobieństwo warunkowe: kierunek wnioskowania i zależność dowodów
+
+**Cel:** uczestnik potrafi odróżnić prawdopodobieństwo wystąpienia obserwacji w określonej grupie od prawdopodobieństwa pochodzenia z tej grupy po uzyskaniu obserwacji. Rozpoznaje rolę informacji początkowej, zmianę po uwzględnieniu dodatkowego warunku, zależność kilku dowodów oraz granicę uzasadnionego wniosku. Ćwiczenie służy wyłącznie matematycznemu rozumieniu niepewności, nie szacowaniu ryzyka choroby, interpretacji badań osób, ustalaniu progów, rozpoznaniom lub decyzjom klinicznym. Wszystkie dane to fikcyjne papierowe karty z geometrycznymi znakami w umownym archiwum. Nie są danymi medycznymi, wynikami żadnego testu neurologicznego ani modelami postępowania z pacjentem.
+
+##### A. Teoria: kierunek warunku jest częścią twierdzenia
+
+W języku potocznym łatwo zamienić zdanie „wiele kart grupy A ma znak S” na „większość kart ze znakiem S należy do grupy A”. Oba zdania mówią o tych samych nazwach, lecz nie mają tej samej logiki. W pierwszym warunkiem jest grupa A: interesują nas wyłącznie jej karty. W drugim warunkiem jest znak S: interesują nas karty noszące znak, niezależnie od grupy.
+
+Podstawowe pojęcie matematyczne to prawdopodobieństwo warunkowe. Gdy losujemy równomiernie jedną kartę z jawnie zdefiniowanego zbioru i ograniczamy się do kart spełniających B, prawdopodobieństwo A w ramach B wynosi liczba kart spełniających oba warunki podzielona przez liczbę kart spełniających B. Ten sam licznik można dzielić przez liczbę kart spełniających A, otrzymując inne prawdopodobieństwo. Jeśli B nie zawiera żadnej karty, nie można dzielić przez zero; warunkowy odsetek pozostaje nieokreślony w tym zbiorze. Brak kart objętych warunkiem nie oznacza prawdopodobieństwa równego zero.
+
+Twierdzenie Bayesa pozwala powiązać te kierunki przez uwzględnienie częstości początkowej i częstości obserwacji. W najprostszym skończonym modelu z kartami zapis ma postać:
+
+P(A przy S) = P(S przy A) × P(A) / P(S),
+
+jeżeli P(S) jest większe od zera. P(A) opisuje udział grupy A przed uwzględnieniem S, natomiast P(A przy S) uwzględnia informację o znaku. Nie jest to dowód, że obserwacja S spowodowała przynależność do A. W ćwiczeniu przynależność jest wcześniejszą cechą karty, a znak umownym elementem wzoru. Oczekujemy poprawnego rozumowania w obrębie zdefiniowanego zbioru, nie wniosku o przyczynowości poza nim.
+
+OpenStax przedstawia tabele kontyngencji jako sposób czytania prawdopodobieństw i ich warunków. Pennsylvania State University omawia odwrotny kierunek prawdopodobieństwa warunkowego w wykładzie o twierdzeniu Bayesa. Korzystamy z tych źródeł wyłącznie w zakresie matematycznych definicji, a własne przykłady pozostają całkowicie abstrakcyjne.
+
+| Pojęcie | Pytanie w modelu | Typowa pułapka |
+|---|---|---|
+| P(A) | Jaka część wszystkich kart należy do A? | Mylenie pełnego zbioru z kartami ze znakiem |
+| P(S przy A) | Ile kart A ma S? | Odwrócenie kierunku warunku |
+| P(A przy S) | Ile kart S należy do A? | Uznanie, że to samo co poprzednia wielkość |
+| P(A i S) | Ile kart spełnia oba warunki w pełnym zbiorze? | Pomijanie zmiany zbioru odniesienia |
+| P(A przy S i T) | Ile kart z oboma znakami należy do A? | Automatyczne założenie niezależności znaków |
+| P(A przy R), gdy brak kart R | Czy można obliczyć warunkowy odsetek? | Przypisanie wartości zero mimo braku mianownika |
+
+Zapis dwóch nazw bez określenia kierunku służy czasem za sprytny skrót, lecz utrudnia sprawdzenie wnioskowania. W dokumentacji dydaktycznej zawsze zapisujemy pełne pytanie słowami. Sam symbol „P” nie chroni przed zmianą znaczenia. Uczestnik powinien potrafić nazwać zbiór, z którego wybiera kartę, nawet bez posługiwania się wzorem.
+
+##### B. Pracownia 1: dwa prawidłowe wyniki z tej samej tabeli
+
+Fikcyjna biblioteka ma 100 papierowych kart. Należą one do dwóch grup A lub B, rozłącznych i wyczerpujących całe archiwum. Znak S jest zwykłym elementem graficznym. W każdym wierszu znamy obecność lub nieobecność znaku.
+
+| Grupa | Znak S | Bez znaku S | Razem |
+|---|---:|---:|---:|
+| A | 16 | 4 | 20 |
+| B | 16 | 64 | 80 |
+| Razem | 32 | 68 | 100 |
+
+**Rozwiązanie krok po kroku.** Zanim spojrzymy na kolumnę znaku, udział grupy A wynosi 20/100 = 20%. Gdy ograniczamy zbiór do grupy A, znamy 20 kart, z czego 16 ma znak. P(S przy A) wynosi więc 16/20 = 80%. Gdy ograniczamy zbiór do znaku S, znamy 32 karty, z czego 16 należy do A. P(A przy S) wynosi 16/32 = 50%. Licznik jest w obu przytoczonych ułamkach taki sam, ale zmienił się zbiór odniesienia. Obie liczby są prawidłowe, jeśli odpowiadają właściwemu pytaniu.
+
+Zauważmy też, że P(A i S) wynosi 16/100 = 16%. Jest to udział obu cech w całym archiwum. Wszystkie trzy wyniki 80%, 50%, 16% opisują ten sam obszar przecięcia, ale względem różnych zakresów. Żaden nie jest błędem arytmetycznym. Błędem byłoby wskazanie 80% jako odpowiedzi na pytanie o grupę A wśród kart S.
+
+Weryfikacja wzoru Bayesa w tym przykładzie: 0,80 × 0,20 / 0,32 = 0,50. Czy liczba 0,50 wynika tylko z częstości znaku w A? Nie; uwzględnia również udział A w całym zbiorze oraz częstość znaku S we wszystkich grupach. Jeżeli dysponujemy wyłącznie wierszem A, możemy obliczyć 80%, lecz nie wiadomo, ile kart B ma znak. Bez tego nie wyznaczymy z tabeli udziału A wśród wszystkich kart S.
+
+Prowadzący prosi teraz o napisanie dwóch zdań bez symboli matematycznych. Wzór odpowiedzi: „Spośród 20 kart grupy A znak S mają 16. Spośród 32 kart oznaczonych S do grupy A należy 16”. Dzięki temu czytelnik widzi, że każde zdanie zawiera osobny zbiór odniesienia. To szczególnie przydatne, gdy omawiano wielkość opisową bez pełnej tabeli.
+
+**Wariant:** osoba przygotowująca slajd usuwa wiersz B, aby skrócić prezentację. Z wiersza A nadal można odczytać 16/20, ale nie odtworzymy 16/32. Autor slajdu nie powinien powoływać się na drugą liczbę tak, jakby wynikała z nowej, skróconej tabeli. Jeżeli pozostawia ją z poprzedniego źródła, musi wskazać, z czego pochodziła. Uczymy się zachowania pochodzenia i warunku — nie używania jednego procentu jako uniwersalnej oceny prawdopodobieństwa.
+
+##### C. Pracownia 2: taki sam sposób oznaczania, inny skład archiwum
+
+Drugie archiwum zawiera również 100 papierowych kart, lecz ma inny początkowy rozkład grup. W obu grupach odsetek znaku S pozostaje umownie taki sam jak poprzednio. W grupie A wynosi 80%, w grupie B 20%. Dla drugiego archiwum prowadzący podaje:
+
+| Grupa | Znak S | Bez znaku S | Razem |
+|---|---:|---:|---:|
+| A | 48 | 12 | 60 |
+| B | 8 | 32 | 40 |
+| Razem | 56 | 44 | 100 |
+
+Porównujemy dwa niezależne, fikcyjne zbiory o identycznym sposobie oznaczania wewnątrz grup. W nowym archiwum P(S przy A) znów wynosi 48/60 = 80%, a P(S przy B) 8/40 = 20%. Jednak P(A przy S) wynosi 48/56, czyli około 85,7%, zamiast 50% w pierwszym archiwum. Różnica wynika z innego udziału grupy A w pełnym zbiorze: 60% zamiast 20%. Nie zmieniono umownych proporcji oznaczania w grupach.
+
+**Przykład rozwiązania:** dla dwóch archiwów zapisujemy te same dwa odsetki wewnątrz grup i oddzielnie odsetek A wśród kart S. W pierwszym z 32 kart S połowa należy do A; w drugim z 56 aż 48 należy do A. Dopiero uwzględnienie składu całego zbioru wyjaśnia różnicę. Gdyby ktoś wyciągnął pojedynczy wynik z drugiego archiwum i przeniósł go bez dodatkowych danych do pierwszego, otrzymałby liczbowo niepoprawne twierdzenie dla pierwszego zbioru.
+
+W ćwiczeniu warunki ustalono z góry. W obserwacyjnych danych poza takim modelem nie zawsze można zapewnić identyczność sposobu oznaczania, definicji grup lub dostępnych kart. Dlatego nie należy zakładać, że różnica wyników jest wyjaśniona wyłącznie początkowym składem, jeżeli nie pokazano odpowiednich danych. W tym przykładzie znamy wszystkie liczebności i możemy sprawdzić to arytmetycznie.
+
+**Wariant ze zbiorem małym:** trzecie archiwum ma 10 kart, z czego 8 ze znakiem S należy do A, a 1 do B. Odsetek A wśród kart ze znakiem wynosi 8/9 ≈ 88,9%, ale liczba kart jest niewielka. To dokładny opis tego skończonego archiwum, a nie oszacowanie o nieograniczonym zakresie. Nie dodajemy do niego arbitralnie pewności statystycznej ani twierdzenia o przyszłych archiwach. Liczba kart, zakres, definicja i sposób uzyskania danych są elementami znaczenia liczby.
+
+##### D. Pracownia 3: dwie kopie znaku i niezależna informacja
+
+Wracamy do pierwszego archiwum. Każda karta ma oryginalny znak S albo jego brak. W dokumentach katalogowych autor utworzył drugi symbol T jako wierną kopię informacji o S. Na wszystkich kartach, gdzie jest S, istnieje T; tam, gdzie S brak, T również brak.
+
+| Grupa | S i T | S bez T | T bez S | Bez obu |
+|---|---:|---:|---:|---:|
+| A | 16 | 0 | 0 | 4 |
+| B | 16 | 0 | 0 | 64 |
+
+W tej tabeli 32 karty mają oba znaki i dokładnie te same 32 mają S. Z tego wynika P(A przy S i T) = 16/32 = 50%, czyli tyle samo co P(A przy S). Obecność T nie zmienia zbioru odniesienia, ponieważ T powstało jako kopia S. Dwie zgodne deklaracje nie tworzą tutaj dwóch niezależnych źródeł informacji.
+
+Teraz w całkowicie odrębnym modelu, z tym samym rozkładem S w grupach, prowadzący dostarcza trzeci znak U. Nie wiemy, czy powstał niezależnie. Mamy jednak pełną tabelę współwystępowania:
+
+| Grupa | S i U | S bez U | U bez S | Bez obu |
+|---|---:|---:|---:|---:|
+| A | 12 | 4 | 1 | 3 |
+| B | 4 | 12 | 12 | 52 |
+
+Wśród 16 kart z S i U jest 12 kart grupy A, czyli 12/16 = 75%. Wśród kart z S nadal jest 16/32 = 50% grupy A. Dodatkowy warunek U zmienił odpowiedni zbiór. Nie oznacza to, że U jest niezależnym źródłem, tylko że jego faktyczne współwystępowanie w podanej tabeli jest inne niż dla kopii T. W modelu dostępna jest bezpośrednio liczebność przecięcia, więc nie musimy zgadywać relacji między symbolami.
+
+Warto zauważyć, dlaczego samo wyliczenie dwóch odsetków marginalnych nie daje automatycznie odsetka wspólnego. W pierwszej grupie 16 kart ma S, a 13 ma U. Gdyby nie podano tabeli wspólnej, nie wiedzielibyśmy, ile dokładnie ma oba symbole. Z faktu, że jest 20 kart, wynikają jedynie logiczne ograniczenia przecięcia: co najmniej 9, najwyżej 13. Nie można automatycznie założyć iloczynu 16/20 i 13/20 tylko dlatego, że nazywamy je odrębnymi symbolami.
+
+W praktyce dokumentacyjnej można spotkać dwie notatki o tym samym zdarzeniu, ale pochodzące z jednego źródła. W tym ćwiczeniu analogię przedstawia wyłącznie kopia T. Nie wyprowadzamy żadnego modelu interpretacji klinicznej ani zasad łączenia rzeczywistych badań. Pojęcie wspólnego źródła służy unikaniu podwójnego liczenia dowodów, a nie ocenie zdrowia osoby.
+
+##### E. Pracownia 4: brak grupy porównawczej i granice wniosku
+
+W papierowym katalogu otrzymano 40 kart grupy M, z których 30 ma symbol K. Redaktor wie, że w archiwum jest jeszcze 60 kart grupy N, ale nie otrzymał informacji o symbolu K w tej grupie. P(M)=40/100; P(K przy M)=30/40. Chce ustalić P(M przy K).
+
+Nie wystarczy podać 75%, ponieważ pytanie ma odwrotny kierunek. Liczba kart z K w grupie N może wynosić od 0 do 60. W pierwszym skrajnym przypadku wszystkie karty K należałyby do M, czyli P(M przy K)=30/30=100%. W drugim 30 z 90 kart K należałoby do M, co daje 30/90 ≈ 33,3%. Oba skrajne przypadki są zgodne z posiadanymi danymi o grupie M; brak informacji o N nie pozwala wybrać między nimi.
+
+To są logiczne granice umownego skończonego modelu, nie przedział ufności ani ocena rzeczywistego prawdopodobieństwa poza kartami. Przykład pokazuje, jak mocno zakres wniosku może ograniczać brak części danych. Uczestnik nie ma obowiązku uzupełnić brakującej liczby; poprawna odpowiedź polega na opisaniu, czego nie wiadomo.
+
+Gdy w późniejszym momencie otrzymamy informację, że 15 kart N ma K, nowy wynik wyniesie 30/45, czyli około 66,7%. Wcześniejsza odpowiedź, wskazująca granice, nie staje się błędna tylko dlatego, że później zawężono niewiadomą. Trzeba odróżnić aktualizację wiedzy od bezpodstawnego przypisania wcześniejszej osobie informacji uzyskanej później. Odpowiedź należy zawsze wiązać z tym, jakie dane były dostępne w momencie formułowania wniosku.
+
+##### F. 🧭 Schemat czytania informacji
+
+~~~mermaid
+flowchart TD
+ A["Zdefiniowane papierowe archiwum"] --> B["Pytanie i właściwy warunek"]
+ B --> C["Licznik oraz zbiór odniesienia"]
+ C --> D{"Czy dostępne są wszystkie wymagane dane?"}
+ D -->|Tak| E["Oblicz odsetek w tym zbiorze"]
+ D -->|Nie| F["Nazwij niewiadomą i ograniczenia"]
+ E --> G["Sprawdź pochodzenie dodatkowej informacji"]
+ F --> G
+ G --> H["Wniosek ograniczony do danych"]
+~~~
+
+**Opis alternatywny własnego diagramu:** najpierw ustala się zbiór kart i pytanie warunkowe. Następnie określa się licznik i właściwy zbiór odniesienia; przy braku danych zachowuje się niewiadomą. Przy dodatkowych informacjach sprawdza się, czy są odrębne od już dostępnego źródła. Wniosek dotyczy tylko zdefiniowanych kart i nie jest algorytmem decyzji klinicznych.
+
+##### G. 📝 Sześć ćwiczeń samodzielnych
+
+1. Wśród 50 kart grupy A symbol S znajduje się na 20. Wśród 100 kart grupy B symbol znajduje się na 80. Oblicz P(S przy A) i P(A przy S). Zapisz oba pytania słowami.
+2. W dwóch archiwach proporcja S w A wynosi po 1/2, a proporcja S w B po 1/4. W pierwszym mamy 20 kart A i 80 B, w drugim 80 A i 20 B. Oblicz udział A wśród kart S w obu archiwach.
+3. W archiwum z ćwiczenia 1 stworzono symbol T jako dosłowną kopię informacji o S. Czy P(A przy S i T) różni się od P(A przy S)? Wyjaśnij.
+4. W grupie 20 kart 12 ma jeden znak, 14 ma drugi. Nie podano przecięcia. Oblicz najmniejszą i największą możliwą liczbę kart z oboma symbolami. Wyjaśnij, dlaczego nie wolno podać dokładnego przecięcia.
+5. Jedna osoba twierdzi „80% kart grupy A nosi znak”, druga „80% kart ze znakiem należy do A”. Co trzeba odczytać, by porównać obie wypowiedzi? Czy identyczny procent wystarczy?
+6. W dostarczonym zbiorze nie ma żadnej karty z symbolem Z. Autor chce wpisać P(A przy Z)=0. Oceń zapis i zaproponuj właściwy komunikat.
+
+##### H. ✅ Klucz i rubryka
+
+1. P(S przy A)=20/50=40%; P(A przy S)=20/(20+80)=20%. Pierwszy odsetek dotyczy kart A, drugi wszystkich kart ze znakiem.
+2. W pierwszym archiwum jest 10 kart S w A i 20 w B, więc udział A wśród S to 10/30 ≈ 33,3%. W drugim 40 i 5, czyli 40/45 ≈ 88,9%. Sposób znakowania wewnątrz grup nie zmienił się, ale skład archiwum jest inny.
+3. Nie różni się. T jest kopią; warunek S i T wyznacza ten sam zbiór co S. Pozostaje 20%.
+4. Co najmniej 12+14−20=6, najwyżej 12. Bez tabeli wspólnej dokładna wartość pozostaje nieustalona; niezależności nie podano.
+5. Potrzebne są kierunek warunku, liczba kart A, liczba kart ze znakiem i wspólne przecięcie. Identyczność liczby nie oznacza tożsamości pytania.
+6. Zapis jest nieokreślony w tym zbiorze, ponieważ zbiór warunku jest pusty. „Nie można wyznaczyć udziału A wśród kart Z, gdyż nie ma takich kart”.
+
+Rubryka: po 2 pkt za poprawny rachunek lub rozróżnienie wraz z uzasadnieniem; 1 pkt za częściową poprawność; 0 za pominięcie warunku, nieuzasadnione założenie lub błędny wniosek. Maksimum 12 pkt, wyłącznie dla tej pracowni. W razie pomyłki uczestnik może opisać inną tabelę słowami, zamiast zapamiętywać wynik. Nie ocenia się rozpoznawania chorób.
+
+##### I. 🌍 Źródła i multimedia
+
+Źródła matematyczne, adresy i zakres sprawdzone 26.12.2026:
+
+- [Penn State STAT 414, Lesson 4: Conditional Probability](https://online.stat.psu.edu/stat414/Lesson04), USA, EN, akademicki materiał dydaktyczny o definicji.
+- [Penn State STAT 414, Lesson 6: Bayes’ Theorem](https://online.stat.psu.edu/stat414/Lesson06), USA, EN, omówienie odwrotnego kierunku warunku. Korzystamy z abstrakcyjnych zasad matematycznych, nie przykładów medycznych.
+- [OpenStax, Introductory Business Statistics 2e, Contingency Tables and Probability Trees](https://openstax.org/books/introductory-business-statistics-2e/pages/3-4-contingency-tables-and-probability-trees), USA, EN, tabele i drzewa prawdopodobieństwa.
+
+Publiczne multimedia — potwierdzono metadane, nie odtworzono pełnych nagrań, nie pobierano i nie kopiowano materiałów:
+
+| Autor i tytuł | Region, język, data, typ | Wartość i prawa |
+|---|---|---|
+| [Harvard University, Lecture 4: Conditional Probability, Statistics 110](https://www.youtube.com/watch?v=P7NE4WF8j-Q) | USA, EN, 29.04.2013, YouTube | Prawdopodobieństwo warunkowe i niezależność; prawa do redystrybucji niepotwierdzone |
+| [MIT OpenCourseWare, Sam Watson: Conditional Probability](https://www.youtube.com/watch?v=JGeTcRfKgBo) | USA, EN, 21.01.2014, YouTube | Wprowadzenie matematyczne; metadane wskazują CC BY-NC-SA, użyto tylko linku |
+| [NPTEL-NOC IITM, Conditional Probability, Introduction to Probability and Statistics](https://www.youtube.com/watch?v=2O3fm8Owrk0) | Indie, EN, 06.05.2019, YouTube | Akademicki wykład o prawdopodobieństwie i twierdzeniu Bayesa; licencja niepotwierdzona |
+
+Nie potwierdzono równie trafnych polskich, czeskich, słowackich, rosyjskojęzycznych, chińskich i japońskich nagrań w tym wyszukiwaniu. Tabele i schemat są autorskie, nie wykorzystano zewnętrznych ilustracji ani dźwięku.
+
+##### J. 🎮 Specyfikacja H5P (nie jest działającym pakietem)
+
+Question Set, język polski, 6 jednokrotnych wyborów, 1 pkt za odpowiedź, feedback do wyboru, ponowna próba i odpowiednik tekstowy. Nie znaleziono kompatybilnego pakietu w drzewie tego kursu; brak zweryfikowanego manifestu i zależności.
+
+| Pytanie | Opcje, prawidłowa pogrubiona | Komunikat |
+|---|---|---|
+| W zbiorze A znak ma 16 z 20 kart. Co wynosi 80%? | **Udział znaku w A** / A wśród znaków / A w całości | Warunek wskazuje grupę, z której wybieramy. |
+| Udział A wśród znaków może zmienić się mimo stałego znakowania w grupach? | Nie / **Tak, jeśli zmienia się skład archiwum** / Tylko przy błędnej arytmetyce | Skład początkowy wpływa na odwrócone pytanie. |
+| T jest kopią S. Czy oba warunki zawężają zbiór bardziej niż S? | Tak zawsze / **Nie** / Tylko przy małej grupie | Te same karty spełniają oba warunki. |
+| Dwa znaki mają znane oddzielne liczebności. Czy znamy przecięcie? | Zawsze / Przy dużym zbiorze / **Nie zawsze** | Potrzebna jest dodatkowa informacja wspólna. |
+| Brak danych grupy B. Co robimy? | Zakładamy zero / **Zachowujemy niewiadomą** / Podajemy dowolną średnią | Nie można dopisywać brakujących kart. |
+| Brak kart spełniających warunek. Czy odsetek warunkowy wynosi zero? | Tak / **Nie jest określony w tym zbiorze** / Wynosi jeden | Nie można dzielić przez zero. |
+
+Przed przyszłą realizacją po odrębnej autoryzacji należy potwierdzić manifest, wersje bibliotek, sześć pytań, trzy odpowiedzi z jedną prawidłową, informację zwrotną, punktację, ponowienie oraz nawigację klawiaturową. Alternatywą jest tekstowa pracownia G i klucz H. Nie importowano do Moodle.
+
+**Podsumowanie:** prawdopodobieństwo warunkowe jest odpowiedzią na konkretne pytanie o konkretny zbiór. Odwrócenie warunku, zmiana początkowego składu, nieuwzględnienie zależnego źródła lub niepełne dane mogą zmienić zakres wniosku. Pracownia uczy rozumienia arytmetyki niepewności, a nie podejmowania decyzji medycznych.
+
+
 ### 1.1.42. Badanie neurologiczne a badania dodatkowe
 
 Badania dodatkowe obejmują między innymi neuroobrazowanie, badania laboratoryjne, elektroencefalografię, elektromiografię, elektroneurografię, badania płynu mózgowo-rdzeniowego, badania genetyczne i testy neuropsychologiczne. Każde z nich odpowiada na inne pytanie i ma własne ograniczenia.
