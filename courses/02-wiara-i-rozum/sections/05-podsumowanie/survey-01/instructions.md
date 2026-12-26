@@ -80,6 +80,27 @@ Przykładowa grupa liczy 20 osób. Na ankietę odpowiedziało 12 osób. Na opcjo
 
 Nie przepisujemy osobistego komentarza do publicznego raportu, jeśli zawiera informacje pozwalające rozpoznać autora. Przygotuj zamiast tego neutralny opis problemu. Każda korekta powinna mieć datę, wersję zmienianego materiału, odpowiedzialność i kryterium odczytu. Warto rozdzielić propozycję od faktycznego zapisu zmiany, a jej zapis od późniejszej oceny efektu. W przypadku braku odpowiedzi po zmianie wciąż nie można ogłosić poprawy doświadczenia uczestników.
 
+## 7. Odbiór formularza: przerwane połączenie, ponowne wysłanie i różne role
+
+Projekt przyszłej kontroli dotyczy oddzielnego autorskiego Feedback, nie zmiany pytań standaryzowanego Survey. Dokumentacja Moodle 4.3 [6,7] opisuje opcje dotyczące zapisywania nazw użytkowników i komunikatu po zakończeniu. Tryb anonimowy w widocznym raporcie i faktyczne nieprzechowywanie identyfikatora w systemie nie są równoważne. Dokumentacja tej wersji wskazuje, że w niektórych trybach identyfikator pozostaje w bazie. Bez sprawdzenia konkretnej wersji, ról, ustawień i raportów nie obiecujemy anonimowości. Do testów nie potrzebujemy odpowiedzi rzeczywistych studentów.
+
+| Karta odbioru | Przyszła próba na fikcyjnym koncie | Co trzeba rzeczywiście sprawdzić |
+|---|---|---|
+| T1 | Wysłano formularz i wyświetlono komunikat potwierdzenia. | Czy odpowiedź została zapisana i jest widoczna we właściwym raporcie? |
+| T2 | Po wysłaniu utracono połączenie przed komunikatem. | Czy zapis istnieje? Nie zakładać sukcesu ani nie nakazywać ponownego wysłania w ciemno. |
+| T3 | Formularz zawiera pole opcjonalne bez odpowiedzi. | Czy zachowano brak, a nie automatyczną wartość neutralną? |
+| T4 | Dwa testowe konta mają różne role. | Czy różnica zakresu dostępu odpowiada dokumentacji i informacjom przekazanym uczestnikom? |
+| T5 | Pojawił się błąd podczas wypełniania. | Czy komunikat wskazuje przyczynę, sposób poprawy oraz miejsce w formularzu także bez polegania na samym kolorze? |
+| T6 | Użytkownik rezygnuje z ankiety. | Czy rezygnacja nie wpływa na ocenę merytoryczną i czy pokazano prawdziwy status odpowiedzi? |
+
+[W3C WAI, User Notification](https://www.w3.org/WAI/tutorials/forms/notifications/) [8] zawiera wizualne i tekstowe przykłady komunikatów o błędzie i potwierdzeniu. W zadaniu prowadzący przygotowuje własne, krótkie komunikaty testowe. Porównuje tekst „Zapis potwierdzony” z „Nie można teraz potwierdzić zapisu; sprawdź status”. To dwa odrębne stany, nie alternatywne formy podziękowania. Publiczna dokumentacja nie oznacza, że udowodniono zgodność naszego kursu z WCAG. Nie kopiowano grafik ani kodu.
+
+## 8. Porównanie ankiet w dwóch edycjach kursu
+
+W fikcyjnej edycji A na pytanie o czytelność źródeł odpowiedziało 9 z 12 osób, które wysłały ankietę, z czego 7 pozytywnie. W edycji B na to samo pytanie odpowiedziało 8 z 16, z czego 7 pozytywnie. Wskaźniki wśród osób odpowiadających na pytanie to 77,8% i 87,5%. Liczba pozytywnych odpowiedzi jest identyczna; zmienił się mianownik i udział odpowiedzi na pytanie (75% wobec 50%). Różnica około 9,7 punktu procentowego nie wystarcza do stwierdzenia poprawy kursu. Brakuje analizy porównywalności grup, warunków oraz odpowiedzi nieuzyskanych. Nie imputujemy ocen przez wpisanie zera osobom, które nie odpowiedziały.
+
+Prowadzący odnotowuje możliwy problem z dostępnością pytania i sprawdza jego sformułowanie oraz funkcjonowanie w przyszłym teście. Nie rozsyła ponownych próśb o ujawnienie poglądów; dobrowolność ma pierwszeństwo przed zwiększaniem frekwencji.
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -88,5 +109,9 @@ Nie przepisujemy osobistego komentarza do publicznego raportu, jeśli zawiera in
 
 4. MoodleDocs. [Viewing Feedback responses](https://docs.moodle.org/403/en/Viewing_Feedback_responses), EN.
 5. W3C WAI. [Form Instructions](https://www.w3.org/WAI/tutorials/forms/instructions/) oraz [Labeling Controls](https://www.w3.org/WAI/tutorials/forms/labels/), EN.
+
+6. MoodleDocs. [Feedback settings](https://docs.moodle.org/403/en/Adding/editing_a_feedback_form), EN, wersja 4.3.
+7. MoodleDocs. [Feedback FAQ](https://docs.moodle.org/403/en/Feedback_module_FAQ), EN, wersja 4.3; zakres technicznego zapisu identyfikatora.
+8. W3C WAI. [User Notification](https://www.w3.org/WAI/tutorials/forms/notifications/), EN.
 
 Źródła sprawdzone 24–26.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
