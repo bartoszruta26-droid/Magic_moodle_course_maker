@@ -123,6 +123,52 @@ Zapisz w modelowej karcie: identyfikator pomiaru, wersję raportu, pole przed ko
 
 [Otwórz pakiet H5P do pilotażu](h5p/04_10_cztery_warstwy_raportu.h5p): klikalna infografika, cztery ręcznie wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: sekcje 1 i 7. Pakiet zawiera treść i grafiki, wymaga bibliotek z manifestu; import oraz działanie w Moodle pozostają do sprawdzenia.
 
+## 9. Pracownia piąta — powiązanie objętości i metody pomiaru
+
+W [ERS/ATS 2023](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01519-2022) [3] przedstawiono sposoby pomiaru FRC i wyznaczania pozostałych objętości z powiązanych pomiarów spirometrycznych. Pletyzmografia i metody rozcieńczenia lub wypłukiwania gazów mają różne właściwości, a ich wyniki nie zawsze są równe. Raport powinien zachować informację o metodzie, kontroli jakości i powiązaniu czynności. Różnice wyników mogą odzwierciedlać rzeczywiste właściwości mierzonego układu, ograniczenia metody lub warunki pomiaru. Nie wybieramy największej liczby jako automatycznie poprawnej ani nie przypisujemy różnicy konkretnej chorobie bez oceny klinicznej.
+
+Poniższa tabela jest wyłącznie zestawem syntetycznych, spójnych algebraicznie danych. W obu kartach przyjęto na potrzeby rachunku, że IC i ERV zostały odpowiednio powiązane z FRC w ramach danej metody. Nie są to dane rzeczywistych badań ani wartości normatywne. Przy tych założeniach TLC = FRC + IC, RV = FRC − ERV, VC = IC + ERV. Gdy raport wykorzystuje inne dane wejściowe lub nie ma potwierdzonego powiązania, samo odtworzenie sumy nie dowodzi poprawności pomiaru.
+
+| Karta | FRC [l] | IC [l] | ERV [l] | TLC [l] | RV [l] | VC [l] |
+|---|---:|---:|---:|---:|---:|---:|
+| L1 | 3,00 | 2,10 | 1,20 | 5,10 | 1,80 | 3,30 |
+| L2 | 2,60 | 2,00 | 1,10 | 4,60 | 1,50 | 3,10 |
+
+W karcie L1 suma RV + VC wynosi 1,80 + 3,30 = 5,10 l; w L2 1,50 + 3,10 = 4,60 l. Jeśli ktoś błędnie przeniesie IC z L1 do L2, otrzyma TLC 4,70 l zamiast 4,60 l. Wynik może wyglądać wiarygodnie, ale opiera się na nieuprawnionym połączeniu danych. W raporcie kontrolujemy nie tylko wynik matematyczny, lecz identyfikator serii, metodę i pochodzenie składników. W modelu, w którym L1 i L2 dotyczą odmiennych metod, różnica FRC to 0,40 l. Nie stanowi sama przez się dowodu klinicznego pogorszenia albo poprawy.
+
+| Karta | Problem raportu | Właściwe działanie |
+|---|---|---|
+| M1 | FRC w L1 i L2 mają różne metody, pominięto metrykę. | Zachować obie nazwy metod i ograniczyć porównanie. |
+| M2 | W L1 błędnie wpisano TLC 4,10 l. | Sprawdzić sumę i pochodzenie liczb, zgłosić rozbieżność. |
+| M3 | W L2 brakuje ERV. | Nie wyliczać RV przez zastępowanie braku zerem. |
+| M4 | IC pochodzi z innej sesji, bez potwierdzonego związku. | Nie łączyć automatycznie wartości. |
+| M5 | W raporcie FRC podano jako VA z próby DLCO. | Wyjaśnić znaczenie parametrów, nie utożsamiać objętości. |
+| M6 | Pomiędzy raportami pojawiło się ciężkie pogorszenie stanu. | W realnym przypadku zapewnić pilną pomoc, nie czekać na rachunki. |
+
+W ćwiczeniu jedna osoba sprawdza rachunki, druga odczytuje identyfikatory źródłowe, a trzecia tworzy notatkę z niezgodności. Ustalenie błędu arytmetycznego jest innym wynikiem audytu niż stwierdzenie nieporównywalności dwóch poprawnych rachunków. Nie wykonujemy żadnych manewrów pomiarowych na uczestnikach; archaiczny lub niekompletny raport nie stanowi podstawy do samodzielnego powtarzania badań.
+
+## 10. Pracownia szósta — DLCO, VA i KCO pochodzące z odpowiednich prób
+
+[ERS/ATS 2017, tabela raportowania](https://publications.ersnet.org/content/erj/49/1/1600016) [4] wskazuje, że dla DLCO, VA, KCO oraz innych wymienionych parametrów raportuje się średnie danych z prób akceptowalnych i powtarzalnych. Weryfikacja obejmuje więc również spójność zestawu prób, nie tylko odrębne liczby w kolumnach. W ćwiczeniu nie wykonujemy prób wdechowych ani kontaktu z gazami. Poniżej podano dwie zaakceptowane fikcyjne próby i jedną odrzuconą; statusy nadano wcześniej na potrzeby zadania.
+
+| Próba | DLCO [ml/min/mmHg] | VA [l] | KCO [ml/min/mmHg/l] | Status |
+|---|---:|---:|---:|---|
+| D1 | 20,0 | 4,0 | 5,0 | Akceptowalna |
+| D2 | 21,0 | 5,0 | 4,2 | Akceptowalna |
+| D3 | 30,0 | 6,0 | 5,0 | Odrzucona |
+
+D1 i D2 różnią się pod względem DLCO o 1,0 w podanej jednostce; zgodnie z przyjętym opisem modelu są powtarzalne. Średnia DLCO = 20,5, średnia VA = 4,5, średnia KCO = 4,6. Iloraz średniej DLCO i średniej VA wynosi około 4,56. Nie jest dokładnie równy średniej indywidualnych ilorazów. Zjawisko matematyczne oznacza, że automatyczna kontrola raportu nie może wymagać ścisłej identyczności tych dwóch różnych konstrukcji liczbowych. Trzeba ustalić, jakie wartości raportowano i jak je uśredniono. Wartości są starannie dobrane do rachunku, nie przedstawiają rzeczywistych badań ani typowej zmienności VA. 
+
+W modelu błędnego eksportu uwzględniono D3 wyłącznie w kolumnie VA. Student wskazuje, że średnia (4 + 5 + 6)/3 = 5 l nie odpowiada zestawowi prób użytemu do raportowania DLCO. Korekta polega na sprawdzeniu spójności grupy prób i statusu każdego parametru zgodnie z metodą, bez wydawania orzeczenia o rzeczywistym badaniu. Nie zastępuj DLCO wartością KCO ani VA całkowitą pojemnością płuc.
+
+**Podsumowanie pracowni:** zapisz trzy odrębne uwagi: o jednostce, o właściwym zestawie danych i o ograniczeniu interpretacji. Jeżeli w realnym kontekście istnieje pilne zagrożenie, uruchom właściwą pomoc bez czekania na kontrolę tabeli. Wynik pracowni nie jest kwalifikacją do badania ani samodzielną oceną kliniczną.
+
+### 10.1. Audyt formularza zbiorczego
+
+Przygotuj trzyosobowy zespół kontrolny na syntetycznych formularzach. Pierwszy recenzent sprawdza metrykę sesji i wskazuje, które pola mają wspólne źródło. Drugi odtwarza rachunki wyłącznie na podstawie zatwierdzonych w modelu danych. Trzeci czyta wnioski opisowe i wskazuje miejsca, w których autor zbyt szeroko wyjaśnił przyczyny. Po zamianie arkuszy każdy recenzent sprawdza, czy poprzednik rozróżnił brak pola, niezgodność, nieporównywalność oraz potwierdzoną korektę. 
+
+W rejestrze 12 fikcyjnych raportów osiem ma pełną metrykę serii. Z tych ośmiu sześć zawiera poprawne powiązanie wszystkich wymaganych pól w modelu. Odsetek pełnej metryki wynosi 8/12 ≈ 66,7%, udział poprawnego powiązania w tej grupie 6/8 = 75%, w całym zbiorze 6/12 = 50%. Liczby opisują model dokumentacji, nie częstość choroby ani skuteczność badania. Nie zakładamy, że każdy brak wpisu oznacza nieprawidłowo przeprowadzony manewr. Wyjaśnienie należy do właściwych osób w pracowni. W przypadku aktualnego zagrożenia stan człowieka i właściwa pomoc mają pierwszeństwo, niezależnie od wskaźników dokumentacyjnych.
+
 ## Bibliografia
 
 1. Graham BL, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200:e70–e88. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/).
@@ -131,4 +177,4 @@ Zapisz w modelowej karcie: identyfikator pomiaru, wersję raportu, pole przed ko
 4. Graham BL, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. Eur Respir J. 2017;49:1600016. [Pełny tekst](https://publications.ersnet.org/lookup/pmid/28049168).
 5. GOLD. Global Strategy for Prevention, Diagnosis and Management of COPD. Pocket Guide 2027; v1.1, 20 listopada 2026. [PDF](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf).
 
-Źródła [1–2] ponownie sprawdzone 26.12.2026, pozostałe 23.12.2026. Dane, przypadki i diagram autorskie; niezależna recenzja kliniczna, render diagramu i próba importu Moodle pozostają otwarte.
+Źródła [1–4] ponownie sprawdzone 26.12.2026, pozostałe 23.12.2026. Dane, przypadki i diagram autorskie; niezależna recenzja kliniczna, render diagramu i próba importu Moodle pozostają otwarte.
