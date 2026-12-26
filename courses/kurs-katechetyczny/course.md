@@ -3639,7 +3639,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.9. Nadzieja chrześcijańska wobec śmierci
 - Plik: `60_09_nadzieja_chrzescijanska_wobec_smierci.md`
-- Status: do opracowania
+- Status: materiał praktyczny rozpoczęty, do pogłębienia i recenzji
+- [Materiał praktyczny](60_09_nadzieja_chrzescijanska_wobec_smierci.md)
+- [Bank pytań GIFT](question-bank/60_09.gift)
 
 #### 60.10. Zmartwychwstanie jako fundament eschatologii
 - Plik: `60_10_zmartwychwstanie_jako_fundament_eschatologii.md`
