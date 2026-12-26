@@ -120,6 +120,39 @@ W modelu A z dziesięciu zaplanowanych działań sześć wykonano, a tylko czter
 
 W parach uczestnicy przygotowują dwa zdania: jedno zawierające liczbę i właściwy mianownik, drugie wskazujące granicę interpretacji. Następnie zamieniają kartę z inną parą i wykrywają nieuprawnione zwroty, np. „zagrożenie zniknęło” tam, gdzie udokumentowano tylko realizację zadania. Ocena (0–6): dwa punkty za poprawną klasyfikację kontroli, dwa za rozróżnienie realizacji i efektu, dwa za obliczenia oraz brak nieuprawnionego wniosku. Przy pracy na kartach nie dotykamy urządzeń, nie dokonujemy oceny ryzyka rzeczywistego miejsca ani nie naśladujemy zabiegów. Dodatkowy materiał: [NIOSH — moduł dydaktyczny o hierarchii](https://www.cdc.gov/niosh/learning/safetyculturehc/module-3/2.html) [8], EN, z graficznym przedstawieniem poziomów; odsyłacz do źródła, nie kopia grafiki.
 
+## 11. Pracownia H — dostępność instrukcji i kanału zgłaszania
+
+[OSHA: Education and Training](https://www.osha.gov/safety-management/education-training) [9] oraz [Worker Participation](https://www.osha.gov/safety-management/worker-participation) [10] opisują znaczenie zrozumiałego przekazywania informacji, odpowiedniego przygotowania osób wykonujących zadania i udziału pracowników w programach ochrony. Są to amerykańskie materiały wspomagające edukację o bezpieczeństwie, nie polskie przepisy ani zamiennik szkolenia wymaganego przez prawo. W pracowni nie dokonujemy oceny prawnej rzeczywistego miejsca pracy. Analizujemy wyłącznie czytelność i kompletność fikcyjnego komunikatu.
+
+W modelu A pracownik otrzymuje instrukcję w formie skanu, którego nie może odczytać. W modelu B formularz zgłoszenia zagrożenia jest dostępny wyłącznie po zalogowaniu do systemu, do którego nowa osoba nie ma dostępu. W modelu C przełożony zapewnia, że w razie trudności zawsze można „jakoś sobie poradzić”, lecz nie wskazuje rzeczywistego kanału zgłoszenia i odpowiedniej roli. Wszystkie trzy sytuacje dotyczą organizacji przepływu informacji, nie stanu zdrowia lub kompetencji konkretnej osoby. Przygotowanie dokumentu nie dowodzi jeszcze, że odpowiednie osoby mogą go wykorzystać.
+
+Student analizuje problem w czterech krokach. Najpierw zapisuje fakt dostępny w karcie, np. brak dostępu do formularza. Następnie wskazuje możliwą konsekwencję organizacyjną, nie przypisując winy osobie. W trzecim kroku określa, która rola powinna rozpatrzyć zgłoszenie i przywrócić właściwy dostęp. Na końcu opisuje sposób sprawdzenia, czy uzgodniony kanał rzeczywiście działa. Nie kontaktuje się z realnym pracodawcą i nie wykonuje testów obowiązujących w konkretnym gabinecie. W rzeczywistym zagrożeniu właściwe powiadomienie i ochrona nie mogą być opóźniane przez niedostępność formularza.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KB19 | Nieczytelny skan instrukcji | Zapewnić możliwość zrozumienia treści w właściwej formie. |
+| KB20 | Brak dostępu do elektronicznego kanału zgłoszenia | Ustalić rzeczywiście dostępny kanał i właściwą rolę. |
+| KB21 | Formularz wysłano, lecz nie ma potwierdzenia odbioru | Zachować otwarty status, nie ogłaszać zapewnienia ochrony. |
+| KB22 | Zgłoszenie zniechęca się ze względu na premię za brak zdarzeń | Nie traktować braku raportów jako sukcesu; wspierać uczciwe zgłaszanie. |
+| KB23 | Oceniono osobę za trudność językową zamiast poprawić komunikat | Skupić się na dostępności informacji i właściwym przygotowaniu. |
+| KB24 | W modelu istnieje bezpośrednie zagrożenie, a formularz jest niedostępny | W realnym przypadku priorytet właściwej ochrony i pilnego powiadomienia. |
+
+## 12. Pracownia I — przekazanie otwartego problemu między zmianami
+
+W [WHO: Communication During Patient Hand-Overs](https://tdr.who.int/home/our-work/global-engagement/patient-safety-solution-communication-during-patient-handovers) [11] opisano zagrożenia związane z przekazywaniem opieki w systemie medycznym. Źródło z 2007 r. wykorzystujemy jedynie jako przykład potrzeby precyzyjnego przekazywania informacji. Nie jest ono procedurą gabinetu masażu, a ćwiczenie nie dotyczy przekazywania prawdziwych danych pacjentów.
+
+Fikcyjna karta zmiany A zawiera trzy otwarte kwestie organizacyjne, z których dwie przekazano właściwej osobie, a dla jednej z tych dwóch potwierdzono odbiór. W zmianie B jest pięć kwestii, cztery przekazane i dwie z potwierdzeniem odbioru, przy założeniu zagnieżdżonych grup. W zmianie A udział przekazanych wynosi 2/3 ≈ 66,7%, a w B 4/5 = 80%. W obu zmianach wśród przekazanych potwierdzenie odbioru wynosi 50%. Nie oznacza to, że poziom ryzyka jest równy. Nie wykonujemy porównania prawdziwych stanowisk pracy. 
+
+Uczestnik przygotowuje dwuzdaniowy komunikat: „W modelu istnieją dwie nierozwiązane kwestie, jedna ma potwierdzony odbiór. Nie otrzymano jeszcze informacji o skuteczności działań”. Następnie druga osoba sprawdza, czy odróżniono zgłoszenie, odbiór i ostateczne rozwiązanie. W trzecim przebiegu zapisuje konkretną rolę odpowiedzialną w fikcyjnym modelu, stan otwarty oraz termin przeglądu. Przy realnym bezpośrednim zagrożeniu nie czeka się na koniec zmiany ani na formalną odprawę. 
+
+### 12.1. Powtórzenie praktyczne
+
+Porównaj karty KB19–24 z hierarchią ochrony z §9. Wskaż, dlaczego doprecyzowanie informacji jest ważne, lecz nie zastępuje kontroli źródła zagrożenia. Sprawdź dwie odpowiedzi w animowanym H5P przy §5, korzystając także z tekstowej alternatywy. Rubryka §6 pozostaje podstawą oceny, a zadania te są dodatkowym treningiem dokumentacyjnym. Nie są obowiązkowym szkoleniem BHP ani certyfikacją kompetencji.
+
+### 12.2. Zmiana statusu bez nieuprawnionego zamknięcia
+
+W trzecim, niezależnym przykładzie modelowym zarejestrowano jedną kwestię jako „przekazano”, a w kolejnym zapisie omyłkowo oznaczono ją „rozwiązano”. Uczestnik wskazuje, że potrzebna jest weryfikacja dokumentu źródłowego i właściwy zapis, zamiast tworzenia domyślnego potwierdzenia. Jeżeli nie ma dowodu wykonania działania lub jego kontroli, należy zachować odpowiedni status otwarty. W notatce roboczej nie usuwa się informacji o wcześniejszej rozbieżności: odnotowuje się, co poprawiono i na jakiej podstawie. Rozwiązanie zadania ocenia się według rzetelności i zakresu odpowiedzialności, nie liczby zamkniętych wpisów. Nie stanowi to instrukcji rzeczywistego prowadzenia dokumentacji pracowniczej.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -133,6 +166,10 @@ W parach uczestnicy przygotowują dwa zdania: jedno zawierające liczbę i wła�
 7. NIOSH. [Hierarchy of Controls](https://www.cdc.gov/niosh/hierarchy-of-controls/about/index.html), EN, 28.10.2026.
 8. NIOSH. [Hierarchy of Controls — module 3](https://www.cdc.gov/niosh/learning/safetyculturehc/module-3/2.html), EN.
 
-Dostęp 26.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
+9. OSHA. [Education and Training](https://www.osha.gov/safety-management/education-training), EN.
+10. OSHA. [Worker Participation](https://www.osha.gov/safety-management/worker-participation), EN.
+11. WHO. [Communication During Patient Hand-Overs](https://tdr.who.int/home/our-work/global-engagement/patient-safety-solution-communication-during-patient-handovers), 2007, EN.
+
+Dostęp 26.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał osiągnął minimalny cel objętościowy, niezależna recenzja i test Moodle otwarte.
 
 <!-- subch-v2 -->
