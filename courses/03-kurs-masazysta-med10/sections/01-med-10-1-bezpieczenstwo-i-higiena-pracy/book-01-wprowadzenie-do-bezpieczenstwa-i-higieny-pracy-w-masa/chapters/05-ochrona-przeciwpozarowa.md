@@ -70,6 +70,55 @@ Zapis karty obejmuje datę, miejsce, konkretną obserwację, osobę odpowiedzial
 
 Przygotuj mapę fikcyjnego gabinetu, jeden komunikat alarmowy, kartę problemu i rachunek realizacji poprawek. Oceniane są: rozpoznanie zagrożenia, właściwa kolejność priorytetów, rozróżnienie uprawnień, poprawność informacji oraz odnotowanie faktycznego stanu. Pominięcie alarmowania, wejście do zadymionej strefy albo ryzykowne przenoszenie człowieka stanowią błędy krytyczne. Nie zalicza się zadania do prowadzenia realnej ewakuacji przez samodzielną osobę bez właściwego przygotowania.
 
+
+## 6. Pracownia D: przygotowanie dostępnej informacji o bezpieczeństwie
+
+Gabinet może obsługiwać osoby z różnymi potrzebami komunikacyjnymi i ruchowymi. Przygotowanie organizacyjne nie powinno być pozostawione na chwilę, w której pojawia się zagrożenie. [Komenda Miejska PSP w Słupsku, zasady ewakuacji osób z niepełnosprawnościami](https://www.gov.pl/web/kmpsp-slupsk/zasady-ewakuacji-osob-z-niepelnosprawnosciami) [7] omawia m.in. uwzględnienie sytuacji osób o ograniczonej możliwości bezpiecznego przemieszczania się i konieczność właściwego przekazu. Lekcja nie zastępuje instrukcji obiektu ani przygotowanej procedury pomocy danej osobie. Nie uczymy improwizowanych sposobów transferu i nie organizujemy ćwiczeń z udziałem rzeczywistych klientów.
+
+### Stacja przed rozpoczęciem usługi
+
+Na schemacie fikcyjnego gabinetu prowadzący oznacza poczekalnię, pomieszczenie usługowe, dostępne informacje bezpieczeństwa i miejsce uzyskiwania pomocy. Następnie rozdaje cztery karty potrzeb. Czytamy je bez odgrywania niepełnosprawności. Nie zasłaniamy nikomu oczu, nie ograniczamy ruchu i nie umawiamy się na testy obciążeniowe sprzętu. Zadaniem kursanta jest wskazanie, która informacja powinna zostać ustalona odpowiednio wcześnie przez właściwe osoby.
+
+| Potrzeba modelowa | Organizacyjne pytanie przed rozpoczęciem | Granica ćwiczenia |
+|---|---|---|
+| Ograniczony słuch | Czy komunikat bezpieczeństwa będzie dostępny dla tej osoby? | Nie uruchamiamy ani nie wyciszamy alarmu. |
+| Ograniczony wzrok | Czy istnieje dostępny sposób objaśnienia planu i uzyskania pomocy? | Nie przeprowadzamy uczestnika z zasłoniętymi oczami. |
+| Ograniczona mobilność | Kto według procedury odpowiada za przygotowanie i bezpieczną pomoc? | Nie próbujemy samodzielnych chwytów i transferów. |
+| Trudność w rozumieniu komunikatu | Czy informacja może być przekazana krótko, w dostępnym języku? | Nie przypisujemy człowiekowi niezdolności do decyzji. |
+
+Uczestnik sporządza arkusz zawierający konkretną potrzebę, przewidzianą formę informacji, wskazane źródło procedury i osobę odpowiedzialną za potwierdzenie. Pole dotyczące pomocy może pozostać nieustalone w fikcyjnym zadaniu, ale należy jasno zaznaczyć ten brak zamiast przypisywać sobie gotowość, której nie potwierdzono. Nie zapisujemy diagnoz zdrowotnych ani danych rzeczywistych osób.
+
+### Stacja informacji alarmowej
+
+W [opisie reagowania na pożary](https://www.gov.pl/web/kgpsp/pozary) [8] Komenda Główna PSP rozróżnia alarmowanie osób zagrożonych i powiadomienie odpowiednich służb. Prowadzący przygotowuje trzy fikcyjne zapisy: pracownik przekazał informację odbiorcy, odbiorca potwierdził przyjęcie, oraz później uzyskano wiadomość, że pomoc jest organizowana. Uczestnik wskazuje, że żaden z tych zapisów nie dowodzi jeszcze zakończonej bezpiecznej ewakuacji wszystkich osób. Nie czeka z reakcją na zagrożenie do chwili, gdy będzie miał wszystkie rubryki. Nie wykonuje połączeń z numerem 112 w ramach zajęć.
+
+| Przykład | Co można odnotować | Czego nie należy deklarować |
+|---|---|---|
+| Komunikat został przekazany | Treść i czas nadania | Że wszyscy adresaci go odebrali |
+| Odbiorca potwierdził | Otrzymane potwierdzenie | Że pomoc zakończyła się powodzeniem |
+| W miejscu bezpiecznym zgłoszono niepewność o jednej osobie | Brak potwierdzenia jej aktualnego stanu i przekaz służbom | Że wszystkie osoby opuściły obiekt |
+| Informacja z anonimowej notatki | Nieznane pochodzenie i treść | Że jest to potwierdzenie przez osobę odpowiedzialną |
+
+Ćwiczenie kończy się dwuzdaniowym podsumowaniem. W pierwszym zdaniu wymień rzeczywiście dostępne informacje o sytuacji i osobach. W drugim zapisz, komu je przekazano, oraz czego nie można ustalić na kartach. Nie wracaj na potrzeby sprawdzenia do strefy zagrożenia. W modelu jedyną czynnością jest praca na dokumentach, nie odtwarzanie realnego zdarzenia.
+
+## 7. Pracownia E: priorytety korekt organizacyjnych
+
+W fikcyjnym przeglądzie zapisano sześć pozycji. Trzy mają potwierdzenie poprawy, dwie są zgłoszone do oceny, a przy jednej brakuje informacji. Odsetek potwierdzonych poprawek względem listy wynosi 3/6 = 50%. Po otrzymaniu dokumentu potwierdzającego zamknięcie jednej z dwóch spraw wartość wzrośnie do 4/6 ≈ 66,7%. Nie wynika z tego, że ryzyko w gabinecie zmalało o 16,7 punktu procentowego. Jest to zmiana odsetka udokumentowanych korekt. Waga poszczególnych problemów może być różna. Niepewność związana z drogą bezpiecznego wyjścia wymaga odpowiedniej reakcji niezależnie od liczby pozostałych zamkniętych pozycji.
+
+| Karta | Zapis początkowy | Poprawny krok dokumentacyjny |
+|---|---|---|
+| O1 | „Ostatnio sprawdzano gaśnicę”, brak daty i źródła | Ustalić rzeczywisty zapis lub zgłosić niepewność odpowiedzialnej osobie. |
+| O2 | „Przejście zawsze wolne”, ale fikcyjny plan wskazuje przeszkodę | Odnieść notatkę do określonej obserwacji i daty. |
+| O3 | Zmieniło się przeznaczenie pomieszczenia | Zgłosić potrzebę właściwej ponownej oceny, nie zatwierdzać samodzielnie planu. |
+| O4 | Procedura została udostępniona nowemu pracownikowi | Nie utożsamiać dostępności dokumentu z uzyskaniem kwalifikacji. |
+| O5 | Problem zgłoszono, odpowiedzi brak | Zarejestrować status i właściwy kanał dalszej kontroli. |
+| O6 | Stwierdzono rzeczywiste pilne zagrożenie w scenariuszu | Priorytet odpowiedniej pomocy, bez czekania na cykliczne statystyki. |
+
+Uczestnicy przygotowują listę kontrolną z polami: obserwacja, źródło, stan, właściwy odbiorca i potwierdzenie. Nie odhaczają „wykonano”, jeżeli znane jest jedynie zlecenie. W fikcyjnym wariancie po zmianie warunków pojawia się nowa wersja dokumentacji. Należy odnotować jej metrykę i zgłosić potrzebę oceny zgodności przez właściwe osoby; sama zmiana daty dokumentu nie dowodzi poprawności procedury.
+
+W dniu 26.12.2026 ponownie potwierdzono istnienie aktu zmieniającego z 28.09.2026 [5], ale odczyt pełnego tekstu przez przegląd dostępnego źródła nie powiódł się. Dlatego nie dodajemy szczegółów zmian ani nie twierdzimy, że zweryfikowano aktualne brzmienie wszystkich przytoczonych paragrafów. To ważne w nauczaniu: rozróżniamy odnalezienie metryki aktu od przeczytania jego pełnej treści i jej fachowego zastosowania.
+
+
 ## Źródła
 
 1. Komenda Główna PSP. [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja), PL.
@@ -79,7 +128,10 @@ Przygotuj mapę fikcyjnego gabinetu, jeden komunikat alarmowy, kartę problemu i
 5. Polska. [Dz.U. 2026 poz. 1276, rozporządzenie zmieniające](https://eli.gov.pl/eli/DU/2026/1276/ogl); potwierdzono istnienie aktu, pełne brzmienie i zastosowanie wymaga odrębnej kontroli.
 6. Wikimedia Commons. [ISO 7010 E001.svg](https://commons.wikimedia.org/wiki/File:ISO_7010_E001.svg), domena publiczna, odsyłacz poglądowy. Źródła sprawdzono 26.12.2026.
 
-**H5P:** projekt ćwiczeń tekstowych; pakiet binarny i import Moodle pozostają do wykonania.
+7. Komenda Miejska PSP w Słupsku. [Zasady ewakuacji osób z niepełnosprawnościami](https://www.gov.pl/web/kmpsp-slupsk/zasady-ewakuacji-osob-z-niepelnosprawnosciami), PL; dostęp 26.12.2026.
+8. Komenda Główna PSP. [Pożary](https://www.gov.pl/web/kgpsp/pozary), PL; dostęp 26.12.2026.
+
+**H5P do pilotażu:** [Alarm, pomoc, wyjście, zapis](../h5p/1_1_4_mapa_ppoz.h5p) (640253 B). Cztery hotspoty, cztery etapy sterowane przez użytkownika, autorski GIF 4 klatki/3,2 s bez pętli i trzy decyzje z objaśnieniami. Alternatywa tekstowa: przerwij planową pracę, alarmuj, uzyskaj właściwą pomoc oraz ewakuuj się zgodnie z sytuacją i procedurą; odróżniaj przekaz od potwierdzonego wyniku. Nie wykonujemy testów alarmu ani rzeczywistej ewakuacji w ramach tej aktywności. Pakiet content-only wymaga zgodnych bibliotek; strukturę ZIP, CRC i cztery klatki GIF sprawdzono programowo. Odtwarzanie, dostępność i import Moodle wymagają pilotażu.
 
 ---
 
