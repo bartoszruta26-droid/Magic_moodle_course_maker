@@ -124,6 +124,52 @@ Wykorzystanie aplikacji, portalu lub przypomnień może ułatwić planowanie, al
 
 Oceń po 0–2 pkt: potwierdzone źródło informacji, dobranie języka, sprawdzenie zrozumienia, respektowanie kompetencji, rozpoznanie braków bezpieczeństwa oraz uzgodnienie dalszego kroku. Maksimum 12 punktów. Jeżeli uczestnik samodzielnie zmienia leczenie lub ignoruje zagrożenie, stacja wymaga powtórzenia po korekcie. Nie jest to narzędzie do oceny pacjenta ani potwierdzenia jego zdolności do decyzji.
 
+
+## 8. Drugi warsztat: cel edukacji a wynik kliniczny
+
+W opublikowanej edycji [ADA Standards of Care 2027, rozdział 5](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well) [5] rozpatruje się wsparcie zachowań zdrowotnych, cele i niwelowanie barier w opiece nad osobami z cukrzycą. W [podsumowaniu zmian na rok 2027](https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes) [6] wskazano aktualizację zalecenia 5.8 dotyczącą uwzględniania celów behawioralnych przy wizytach obok innych aspektów oceny. Nie zastępujemy wyniku klinicznego informacją, że edukacja została przeprowadzona. Nie tworzymy też instrukcji leczenia na podstawie ćwiczeniowego celu edukacyjnego.
+
+| Rodzaj informacji | Przykład fikcyjny | Czego sam zapis nie rozstrzyga |
+| --- | --- | --- |
+| Cel edukacyjny | Osoba wie, gdzie szukać zatwierdzonego planu | Czy plan jest wykonywany |
+| Cel zachowania | Osoba chce uzgodnić sposób przypominania o terminach | Czy został osiągnięty |
+| Obserwacja wykonania | Potwierdzono dwa z trzech zaplanowanych kontaktów | Czy niepotwierdzony kontakt się odbył |
+| Wynik kliniczny | Zespół opisał zmianę wyniku w raporcie | Czy spowodowała ją konkretna aktywność edukacyjna |
+| Samopoczucie | Osoba zgłasza, że łatwiej jej zadawać pytania | Czy zmieniły się wszystkie problemy zdrowotne |
+
+Student losuje dwie karty. Pierwszą opisuje zdaniem wskazującym, co jest mierzone, a drugą zdaniem, czego nadal nie wiadomo. Następnie proponuje neutralne pytanie do osoby prowadzącej opiekę. Jeżeli w fikcyjnym planie pojawia się termin „co tydzień”, trzeba ustalić, czy dotyczy kontaktu edukacyjnego czy pomiaru medycznego. Nie zapisujemy uniwersalnej częstotliwości ani nie zalecamy jej osobom rzeczywistym.
+
+### 8.1. Interaktywna pętla zrozumienia
+
+[H5P – teach-back, cztery kroki](h5p/08_11_petla_zrozumienia.h5p) (640205 B) zawiera klikaną infografikę, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: potwierdź plan, wyjaśnij jedną część, sprawdź zrozumienie, w razie potrzeby powtórz wyjaśnienie i uzgodnij dalszy krok. [AHRQ, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) [2] udostępnia też odsyłacze do materiałów szkoleniowych dotyczących teach-back. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
+Sześć nowych kart służy ćwiczeniu przekazywania informacji, a nie kwalifikacji do leczenia:
+
+| Karta | Zapis fikcyjny | Odpowiedź modelowa |
+| --- | --- | --- |
+| E7 | Uczestnik odtworzył instrukcję słowo w słowo, lecz nie potrafi wskazać następnego kroku. | Wyjaśnić sens w inny sposób, ponownie sprawdzić. |
+| E8 | Materiał przesłano na portal, brak potwierdzenia odbioru. | Rozdzielić wysłanie, dostarczenie i zrozumienie; uzgodnić dostępny kanał. |
+| E9 | Osoba prosi o prostszy język, ale nie chce publicznie omawiać choroby. | Zaproponować dostępną formę indywidualnie, uszanować prywatność. |
+| E10 | Zapisano osiągnięty cel edukacyjny, lecz nie ma aktualnego wyniku klinicznego. | Nie zastępować jednego wskaźnika drugim; odnotować brak. |
+| E11 | Instrukcja postępowania pochodzi z wcześniejszej wersji planu. | Wskazać datę i poprosić właściwy zespół o potwierdzenie. |
+| E12 | Fikcyjna karta szczepienia dotyczy stycznia 2027 i wskazuje PSO 2026. | Sprawdzić nowy program w odpowiednim roku; nie ustalać schematu bez kwalifikacji. |
+
+W E12 korzystamy z [komunikatu GIS o PSO na 2027 rok](https://www.gov.pl/web/gis/program-szczepien-ochronnych-na-2027-rok) [7] i [tekstu Dziennika Urzędowego](https://www.gov.pl/attachment/96b4ec81-5c17-4486-a02c-6bd59e34c5c8) [8]. Ogłoszenie z 28.10.2026 dotyczy kolejnego roku; trzeba odróżnić datę ogłoszenia i okres stosowania programu. Nie zastępujemy decyzji osoby kwalifikującej prostym odczytaniem rocznika dokumentu.
+
+## 9. Audyt realizacji edukacji na syntetycznej próbie
+
+W tygodniu modelowym zaplanowano dwadzieścia kontaktów edukacyjnych. Materiał udostępniono w szesnastu, odbiór potwierdzono w dwunastu, a sprawdzenie zrozumienia udokumentowano w dziewięciu spośród dwunastu potwierdzonych kontaktów. To liczby pochodzące z ćwiczenia, nie rzeczywista ocena opieki. Nie wnioskujemy nic o inteligencji ani motywacji osób, z którymi nie ma potwierdzonego kontaktu.
+
+| Wskaźnik | Rachunek |
+| --- | --- |
+| Materiał udostępniono | 16/20 = 80% zaplanowanych kontaktów |
+| Odbiór potwierdzono wśród udostępnień | 12/16 = 75% |
+| Sprawdzenie zrozumienia wśród potwierdzonych kontaktów | 9/12 = 75% |
+| Udokumentowane sprawdzenie wśród wszystkich kontaktów | 9/20 = 45% |
+
+Uczestnik opisuje dwa różne wskaźniki o tej samej wartości 75% i wyjaśnia, dlaczego nie są tożsame. Następnie wskazuje jedno działanie organizacyjne, np. potwierdzenie dostępności kanału lub zapewnienie wersji papierowej. Nie przypisuje braku potwierdzenia do odmowy. Kategorie dotyczą liczby kontaktów, nie liczebności unikalnych osób. Ćwiczenie kończy się notatką, czy informacji udzielono, czy potwierdzono dostęp i czy sprawdzono jej zrozumienie. W rzeczywistej opiece nagłe zagrożenie ma pierwszeństwo przed każdą dokumentacją.
+
+
 ## Bibliografia
 
 1. American Diabetes Association Professional Practice Committee. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026. *Diabetes Care*. 2026;49(Suppl 1):S89 i nast. [Rozdział 5](https://diabetesjournals.org/care/article/49/Supplement_1/S89/163932).
@@ -131,4 +177,9 @@ Oceń po 0–2 pkt: potwierdzone źródło informacji, dobranie języka, sprawdz
 3. National Institute for Health and Care Excellence. Adrenal insufficiency: identification and management. NG243. 2024. [Recommendations](https://www.nice.org.uk/guidance/ng243/chapter/Recommendations).
 4. Pacjent.gov.pl. Kalendarze szczepień dla dorosłych; aktualny program należy sprawdzić w roku kwalifikacji. [Portal publiczny](https://pacjent.gov.pl/kalendarze-szczepien-dla-doroslych). Główny Inspektor Sanitarny. Program Szczepień Ochronnych na rok 2026. [Komunikat](https://dziennikmz.mz.gov.pl/DUM_MZ/2025/85/akt.pdf).
 
-Źródła sprawdzono 23 grudnia 2026 r. Materiał jest autorskim opracowaniem dydaktycznym. Nie zawiera indywidualnych dawek, progów ani schematów leczenia. Recenzja kliniczna i import Moodle pozostają do wykonania.
+5. American Diabetes Association. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well). Diabetes Care. 2027;50(Suppl 1):S95 i nast. DOI: 10.2337/dc27-S005. EN.
+6. American Diabetes Association. [Summary of Revisions: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes). EN.
+7. GIS. [Program Szczepień Ochronnych na 2027 rok](https://www.gov.pl/web/gis/program-szczepien-ochronnych-na-2027-rok), PL.
+8. GIS. [Komunikat z 28 października 2026 r. w sprawie PSO na rok 2027](https://www.gov.pl/attachment/96b4ec81-5c17-4486-a02c-6bd59e34c5c8), PL.
+
+Źródła sprawdzono 23 i 26 grudnia 2026 r. Edycja ADA 2026 pozostaje źródłem wcześniejszej wersji; aktualizację 2027 opisano w §8. Materiał jest autorskim opracowaniem dydaktycznym. Nie zawiera indywidualnych dawek, progów ani schematów leczenia. Recenzja kliniczna i import Moodle pozostają do wykonania.
