@@ -1,0 +1,71 @@
+::PULM_2_01_01::Które pytanie jest naprowadzające {
+=K2 była w X prawda#Sugeruje odpowiedź X
+~Co wiesz o K2#Pozostawia przestrzeń na opis
+~Czy opis dotyczy t2#Doprecyzowuje czas
+}
+
+::PULM_2_01_02::Co oznacza brak czasu we wpisie W4 {
+=Niepełny zakres#Nie znamy czasu
+~Potwierdzony t2#Nie wolno dopisać czasu
+~Zaprzeczenie t2#Brak nie jest zaprzeczeniem
+}
+
+::PULM_2_01_03::Ile pełnych zgodnych wpisów w tabeli W1 do W8 {
+=Cztery#W1 W2 W6 W7
+~Dwa#Dwa to liczba ujawnionych źródeł
+~Osiem#Osiem to wszystkie wpisy
+}
+
+::PULM_2_01_04::Ile odrębnych źródeł pełnego potwierdzenia ujawniono {
+=Dwa#A oraz E
+~Cztery#Cztery zawiera kopie
+~Jedno#Pominięto E
+}
+
+::PULM_2_01_05::W9 ma pełną treść i nieznane pochodzenie. Jaki zakres źródeł {
+=Od dwóch do trzech#Niezależność W9 nieustalona
+~Pięć#Pięć to liczba wpisów
+~Dokładnie trzy#Nie znamy pochodzenia
+}
+
+::PULM_2_01_06::Co oznacza W5 z czasem t3 wobec pytania o t2 {
+=Nie rozstrzyga#Inny czas
+~Zaprzecza#Nie odpowiada na t2
+~Potwierdza#Nie odpowiada na t2
+}
+
+::PULM_2_01_07::Ile zespołów potwierdziło pełną regułę w C {
+=Dwa z sześciu#Z1 i Z5
+~Trzy z sześciu#Z3 nie potwierdził obu członów
+~Pięć z sześciu#Pięć tekstów nie oznacza pięciu potwierdzeń
+}
+
+::PULM_2_01_08::Jaki udział P wśród rozstrzygniętych odpowiedzi C {
+=Dwa z trzech#P i N to trzy odpowiedzi
+~Dwa z sześciu#To inny mianownik
+~Pięć z sześciu#To dostępność tekstu
+}
+
+::PULM_2_01_09::Zakres możliwego udziału P po korekcie Z3 {
+=Trzy do pięciu z sześciu#Jedno N pozostaje
+~Pięć z sześciu pewne#Dwa U nie są potwierdzone
+~Trzy do sześciu#N nie może dać P
+}
+
+::PULM_2_01_10::Jak opisać V1 gdy autor nie ma informacji {
+=Status U#Nie wiadomo
+~Potwierdzony brak#Nie jest to zaprzeczenie
+~Potwierdzona obecność#Nie jest to potwierdzenie
+}
+
+::PULM_2_01_11::Jak postąpić z pierwszym za szerokim streszczeniem {
+=Zachować zapis i oznaczyć korektę#Jawny ślad zmiany
+~Usunąć historię#Tracimy pochodzenie
+~Przedstawić jako potwierdzone#Zakres jest nadmierny
+}
+
+::PULM_2_01_12::Czy otrzymanie pytania oznacza potwierdzenie jego sensu {
+=Nie#To odrębne zdarzenia
+~Tak zawsze#Brak potwierdzenia
+~Tak przy krótkim pytaniu#Długość nie rozstrzyga
+}
