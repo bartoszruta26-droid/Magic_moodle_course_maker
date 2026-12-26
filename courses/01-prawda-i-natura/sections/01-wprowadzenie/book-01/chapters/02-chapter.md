@@ -138,6 +138,58 @@ Sześciu spośród dziesięciu ma potwierdzony dostęp do pierwszego formatu. Je
 
 Wybierz dwie realnie możliwe alternatywy w fikcyjnym projekcie. Porównaj ich skutki dla dostępności, wyjaśnij kryteria wyboru oraz opisz niewiadome. Nie wymagamy deklaracji religijnej w celu uzyskania wsparcia. Zastanów się też, jak można wyjaśnić przyjęte kryteria osobie, która nie podziela przesłanek teologicznych prowadzącego. Nie musimy rezygnować z uczciwego przedstawienia źródła chrześcijańskiej refleksji, ale powinniśmy rozróżnić rację wspólnie dyskutowaną od twierdzenia, które jest przyjmowane na gruncie wiary.
 
+
+## Pracownia VI. Zasada, wniosek i szczegółowe ustalenie
+
+W [Sumie teologicznej I–II, q. 95, a. 2](https://www.corpusthomisticum.org/sth2095.html) Tomasz z Akwinu opisuje dwa sposoby, w jakie prawo ludzkie może wywodzić się z prawa naturalnego: przez wnioskowanie z zasad i przez doprecyzowanie ogólniejszych wymagań w określonym porządku. Rozróżnienie nie jest tożsame z twierdzeniem, że każda decyzja ustanawiającego prawo jest moralnie słuszna. Oznacza, że niektóre konkretne ustalenia wymagają rozumnej decyzji właściwych osób lub instytucji i mogą mieć więcej niż jedną dopuszczalną postać. W [KKK 1956–1959](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html) odróżniono powszechność norm od różnorodności warunków ich stosowania.
+
+Wprowadzamy tę różnicę w neutralnym przykładzie fikcyjnej biblioteki. Jednym z celów jest dostępność zasobów dla wszystkich uprawnionych użytkowników. Z tego celu nie wynika samo przez się określona godzina otwarcia biblioteki, dokładny okres wypożyczenia ani jeden sposób ogłaszania zmian. Wybór tych ustaleń wymaga informacji o dostępności pracowników, potrzebach użytkowników i zasobach instytucji. Powinien uwzględniać sprawiedliwość oraz obowiązujące przepisy i uprawnienia. Jeśli ustalony regulamin budzi wątpliwość, można ją poddać ocenie właściwym trybem; nie wnioskujemy automatycznie, że każdy uczestnik może samodzielnie unieważnić dowolne postanowienie.
+
+| Poziom | Przykład roboczy | Co trzeba dodatkowo ustalić? |
+|---|---|---|
+| Zasada moralna | Należy szanować godność ludzi i dobro wspólne. | Zakres zastosowania zasady do sytuacji. |
+| Wniosek praktyczny | Dostęp do materiału nie powinien wynikać z arbitralnej niechęci do osoby. | Fakty dotyczące przyczyny odmowy i dostępnych możliwości. |
+| Szczegółowe ustalenie | Biblioteka czynna w określonych godzinach. | Potrzeby, zasoby, kompetencja organizatora i obowiązujące warunki. |
+| Wykonanie | Użytkownik otrzymał informację o alternatywnym terminie. | Czy informacja dotarła i czy termin był realnie dostępny? |
+
+Nie przedstawiamy tej tabeli jako definicji obowiązujących przepisów. Służy wyłącznie lekturze tekstów etycznych oraz przemyśleniu praktycznych rozwiązań. Wartość zasady nie zależy od jednej formy jej wdrożenia. Jednocześnie wybór szczegółowego rozwiązania nie jest dowolny: powinien być rzetelnie uzasadniony i nie może pomijać nawet osób, których potrzeby są mniej widoczne.
+
+### Sześć kart do analizy
+
+| Karta | Fikcyjna sytuacja | Model rozróżnienia |
+|---|---|---|
+| D1 | Dwie biblioteki mają różne godziny pracy. | Różnica ustaleń sama w sobie nie dowodzi sprzeczności zasad moralnych. |
+| D2 | Regulamin pomija dostęp osób, które nie mogą korzystać z jednego formatu. | Zbadaj rzeczywistą przeszkodę, możliwe alternatywy i właściwy tryb zmiany. |
+| D3 | Organizator przywołuje swoje przekonanie jako dowód, że może samodzielnie zmienić każdą normę. | Oddziel rację moralną od kompetencji i prawnego trybu działania. |
+| D4 | Regulamin opisuje równe kryteria, lecz nie stosuje się ich jednolicie. | Odróżnij treść ustalenia, stan wykonania i dowody różnic. |
+| D5 | Uczestnik przytacza fragment q. 95, a następnie własną propozycję godzin otwarcia. | Oznacz propozycję jako autorskie zastosowanie, nie słowa Tomasza. |
+| D6 | Organizator zmienia jedno ustalenie po sprawdzeniu rzeczywistych potrzeb. | Oceń podstawę zmiany, zgodność z zasadami i jej skutki; nie zakładaj, że zmiana sama w sobie jest sprzeczna z prawem naturalnym. |
+
+Wybierz dwie karty. Prowadzący prosi o zapisanie po jednym zdaniu na czterech poziomach: obserwacja, zasada, możliwe ustalenie i granica kompetencji. W D1 dwa rozwiązania mogą być uzasadnione różnymi warunkami, jednak nie wystarczy wskazać ich różnorodności. Trzeba jeszcze rozważyć, czy odpowiadają potrzebom. W D4 nie należy przypisywać nieznanych motywów osobom, które odpowiadają za decyzję. Oddziel ustalenie nierówności w wykonaniu od wniosku o przyczynie tej nierówności.
+
+## Pracownia VII. Krytyczna kontrola uzasadnienia w rozmowie z osobą o innym światopoglądzie
+
+W argumentacji dotyczącej norm moralnych można odróżnić racje, które wspólnota religijna przyjmuje na podstawie wiary, od racji przedstawianych w rozmowie jako dostępne wspólnemu namysłowi. W [studium Międzynarodowej Komisji Teologicznej o prawie naturalnym](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_en.html) (2009, EN) znajduje się refleksja nad możliwością poszukiwania zasad etycznych w dialogu z różnymi tradycjami. Nie oznacza to, że każda osoba już przyjmuje te same szczegółowe wnioski. Dokument jest źródłem katolickiej refleksji teologicznej; nie jest orzeczeniem o poglądach wszystkich kultur.
+
+W fikcyjnym seminarium jedna osoba podaje jako rację moralną przekonanie o stworzeniu człowieka na obraz Boży. Druga jej nie przyjmuje, lecz podkreśla potrzebę ochrony ludzi przed arbitralnym traktowaniem. Prowadzący nie musi przedstawiać tych wypowiedzi jako identycznych. Może wskazać wspólny obszar pytania o sprawiedliwe traktowanie, a jednocześnie uczciwie nazwać różnicę filozoficzną i teologiczną. Rozmowa nie wymaga, by jedna osoba ukryła własne przekonanie albo by druga zadeklarowała przynależność do wspólnoty.
+
+### Karta przekładu racji na argument
+
+| Pole | Model zadania |
+|---|---|
+| Własne przekonanie | Przedstaw je w jednym zdaniu, zaznaczając jego rodzaj. |
+| Wspólne pytanie | Wskaż kwestię, którą obie osoby mogą rzeczywiście rozważać. |
+| Fakty wymagające sprawdzenia | Zapisz co najmniej jedną informację istotną dla rozstrzygnięcia praktycznego. |
+| Kontrargument | Przedstaw rzeczywisty zarzut, nie oceniaj rozmówcy. |
+| Granica | Wyjaśnij, czego nie dowodzi osiągnięcie zgody w jednej sprawie. |
+
+Opracuj dwie możliwe odpowiedzi: jedną wobec osoby, która akceptuje przesłankę teologiczną, drugą wobec osoby, która jej nie przyjmuje. Nie twórz argumentu pozornego w celu wymuszenia zgodności. W obu wariantach ocenia się poprawność wnioskowania oraz poszanowanie godności. Jeżeli nie uzyskano porozumienia, można odnotować zakres różnicy i zakończyć rozmowę bez negatywnego oceniania rozmówcy. W sytuacji faktycznego konfliktu prawnego nie zastępujemy odpowiednich instytucji rozstrzygających.
+
+### Autokontrola
+
+W trzech fikcyjnych notatkach wpisano odpowiednio: „argument popiera siedmiu uczestników”, „dokument wskazuje określoną zasadę” oraz „zmiana umożliwiła dostęp do materiału dwóm dodatkowym osobom”. Te informacje odpowiadają na różne pytania. Pierwsza opisuje poparcie, druga treść źródła, trzecia działanie organizacyjne. Nie wolno ich sumować w jeden wskaźnik „prawdziwości” zasady. Własny wniosek moralny wymaga przedstawienia racji oraz odrębnego sprawdzenia faktów. Prowadzący może wskazać poprawną formę argumentacji, nie potwierdzając automatycznie wszystkich osobistych przekonań uczestnika.
+
+
 ## Podsumowanie
 
 - Prawo naturalne jest wpisane w naturę człowieka
