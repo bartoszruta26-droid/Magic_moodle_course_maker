@@ -64,6 +64,29 @@ Opis alternatywny: rozpoznanie faktów i barier prowadzi do ustalenia odpowiedzi
 
 Po dwa punkty za poprawne źródło, rozróżnienie godności i jednakowej formy, rozpoznanie bariery, granice kompetencji i ochronę prywatności. Błędem krytycznym jest proponowanie wykluczenia lub przymusu na podstawie cechy, żądanie osobistego wyznania albo odraczanie pilnej ochrony. Ocenia się argument i pracę, nie osobę ani stan jej sumienia. Rozdział pozostaje w rozbudowie do minimum 2500 słów.
 
+## 8. Pracownia D — bezpośredniość, neutralna reguła i zakres prawa
+
+W [tekście jednolitym ustawy o równym traktowaniu opublikowanym w Dz.U. 2026 poz. 1196](https://eli.gov.pl/api/acts/DU/2026/1196/text/T/D20261196L.pdf) [7] (stan ujęty w obwieszczeniu na 31.08.2026) art. 3 zawiera definicje dyskryminacji bezpośredniej i pośredniej. Pierwsza dotyczy mniej korzystnego traktowania z określonej przyczyny w sytuacji nadającej się do porównania. Druga może wynikać z reguły, która na pozór jest neutralna, ale powoduje szczególną niekorzystną sytuację lub dysproporcję dla osób ze względu na daną cechę. Wymaga rozważenia także prawnie uzasadnionego celu i właściwości oraz konieczności zastosowanego środka. Nie należy rozstrzygać stosowania tych definicji bez ustalenia obszaru i pozostałych przepisów. Artykuły 2, 4 i 5 dotyczą zakresu oraz wyłączeń, a dalsze przepisy różnicują ochronę w poszczególnych dziedzinach. Katecheza nie przejmuje roli prawnika ani sądu.
+
+[Dyrektywa 2000/78/WE](https://eur-lex.europa.eu/legal-content/PL/ALL/?uri=CELEX%3A32000L0078) [8], zwłaszcza art. 1–2, jest przykładem regulacji dotyczącej zatrudnienia i pracy. Nie stanowi uniwersalnego aktu odnoszącego wszystkie te same wymagania do każdej sytuacji życia prywatnego czy religijnego. W pierwszej rundzie student przypisuje dokumentowi właściwy zakres. W drugiej rozważa etyczne zagadnienie godności, które nie musi być tożsame z kwalifikacją prawną. Nie wolno formułować sądu o konkretnych osobach na podstawie hipotetycznych przypadków.
+
+| Karta | Modelowy opis | Pytanie do analizy |
+|---|---|---|
+| PD7 | Dwie fikcyjne osoby w podobnej sytuacji otrzymały odmienne warunki z powodu wskazanej cechy. | Jak ustalić porównywalność sytuacji i właściwą normę? |
+| PD8 | Wspólny wymóg techniczny utrudnia korzystanie określonej grupie. | Jaki cel ma wymóg, jakie są mniej wykluczające rozwiązania? |
+| PD9 | Osoba otrzymuje dostosowanie pozwalające korzystać z zajęć. | Czy zachowano wspólny cel zamiast odmawiania dostępu? |
+| PD10 | Zapisano różnicę w rezultatach, lecz nie znamy warunków ani reguł. | Jakie informacje są niezbędne przed przypisaniem przyczyny? |
+| PD11 | Powołano przepis dotyczący zatrudnienia w dyskusji o zupełnie innej dziedzinie. | Sprawdzić zakres prawny, osobno ocenić problem moralny. |
+| PD12 | Ktoś żąda identyfikacji i publicznego ujawnienia danych osoby zgłaszającej trudność. | Ograniczyć zakres informacji i zapewnić właściwą drogę pomocy. |
+
+## 9. Pracownia E — od deklaracji do rzetelnej kontroli
+
+W modelu A z dziesięciu fikcyjnych materiałów osiem udostępniono w dwóch formatach; w modelu B takich materiałów jest sześć z dziesięciu. Wynik wynosi 80% wobec 60%, czyli różnica 20 punktów procentowych. Porównanie dotyczy jedynie konkretnej cechy organizacyjnej materiału. Liczby nie są pomiarem dyskryminacji, skuteczności dostosowania ani liczby osób, które doświadczyły wykluczenia. Zapisz, czy porównywane materiały były przeznaczone do tego samego rodzaju zajęć, czy format był rzeczywiście użyteczny oraz czy inne bariery zostały uwzględnione.
+
+Przygotuj drugą tabelę z trzema polami: zgłoszone ograniczenie, uzgodniona możliwość dostępu, potwierdzenie działania. W grupie A wpisano, że dostosowanie jest planowane; w grupie B istnieje już sprawdzony wariant, lecz nie wiadomo, czy został zaoferowany wszystkim zainteresowanym. Nie podmieniaj danych nieznanych na „brak bariery”. Zamiast przypisywać komuś nieuzasadnione motywy, opisz potrzebę weryfikacji. W rzeczywistej sytuacji osoba dotknięta nieodpowiednim traktowaniem nie musi samodzielnie przed grupą udowadniać swojego doświadczenia, aby otrzymać informacje o odpowiedniej drodze pomocy. Przy zagrożeniu bezpieczeństwo ma pierwszeństwo, niezależnie od etapu sprawdzania formalnych okoliczności.
+
+Ocena dwóch pracowni: poprawnie określ zakres dokumentu, rozpoznaj cel i skutki środka, oblicz wskaźnik z właściwym mianownikiem i podaj jedno otwarte pytanie. Refleksję teologiczną oprzyj na godności osoby, a nie na deklaracji osobistej winy czy intencji. Nie twórz rzeczywistego rejestru cech chronionych. Wybierz fikcyjne dane i zastosuj równoważne kryteria oceny dla wszystkich uczestników.
+
 ## Źródła
 
 1. KKK. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html), 1934–1935, EN.
@@ -72,5 +95,8 @@ Po dwa punkty za poprawne źródło, rozróżnienie godności i jednakowej formy
 4. [Ustawa o wdrożeniu niektórych przepisów UE w zakresie równego traktowania](https://eli.gov.pl/eli/DU/2026/1196/ogl), tekst jedn. Dz.U. 2026 poz. 1196, PL; metryka aktu.
 5. ONZ. [CRPD art. 5](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-5-equality-and-non-discrimination.html), EN.
 6. ONZ. [CRPD art. 2](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html), EN.
+
+7. [Dz.U. 2026 poz. 1196: tekst jednolity ustawy](https://eli.gov.pl/api/acts/DU/2026/1196/text/T/D20261196L.pdf), art. 2–5, PL, stan ujęty w obwieszczeniu 31.08.2026.
+8. UE. [Dyrektywa 2000/78/WE](https://eur-lex.europa.eu/legal-content/PL/ALL/?uri=CELEX%3A32000L0078), art. 1–2, PL.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
