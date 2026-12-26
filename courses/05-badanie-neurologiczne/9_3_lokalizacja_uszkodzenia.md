@@ -1138,6 +1138,21 @@ Schemat jest narzędziem dydaktycznym, a nie algorytmem wykluczającym. W rzeczy
 
 ---
 
+### Stacja 5. Zmiana priorytetu po otrzymaniu kolejnej informacji
+
+W tej stacji kursant pracuje wyłącznie na kartach z fikcyjnymi informacjami. Instruktor odsłania kolejno dwa wiersze danego przypadku. W pierwszej odpowiedzi należy opisać rozkład oraz niepewność, w drugiej ocenić, czy nowy fakt zmienia pilność. Za przedwczesne rozpoznanie choroby nie przyznaje się punktów. [NICE NG127, rekomendacje 1.7.1–1.7.3](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) podkreśla potrzebę rozpoznania sytuacji pilnych także przy ograniczonym obszarze niedowładu i natychmiastowej oceny szybko postępującej symetrycznej słabości oraz podejrzenia zespołu ogona końskiego.
+
+| Karta | Pierwsza informacja | Druga informacja | Odczyt dydaktyczny |
+|---|---|---|---|
+| L1 | Osłabienie tylko dłoni | Początek nagły | Nie rozstrzygać lokalizacji obwodowej; uruchomić pilną ścieżkę udarową. |
+| L2 | Obustronna słabość | Szybko narasta, pojawiła się trudność oddychania | Natychmiastowa pomoc, bez czekania na pełną lokalizację. |
+| L3 | Silny ból lędźwiowy promieniuje do kończyny | Nowe drętwienie krocza | Natychmiastowa ocena pod kątem zespołu ogona końskiego. |
+| L4 | Udokumentowana przewlekła neuropatia | Dziś pojawił się nowy nagły deficyt | Nie przypisywać automatycznie nowego objawu poprzedniemu rozpoznaniu. |
+| L5 | Podano osłabienie kończyny | Brak oceny odruchów | Oznaczyć brak danych, nie wpisać wyniku ujemnego. |
+| L6 | Ból uniemożliwia uzyskanie wiarygodnej oceny siły | Nie wykonano kompletnego badania | Opisać ograniczenie; nie utożsamiać go z wynikiem pomiaru siły. |
+
+[Interaktywna mapa lokalizacji i pilności (H5P)](h5p/09_03_lokalizacja_i_pilnosc.h5p) pozwala wybrać cztery pola: wzorzec, czas, braki i pilność. Krótki autorski GIF (4 klatki, 3,2 s, bez zapętlenia) wyróżnia kolejne pojęcia, nie jest symulacją badania. Trzy zadania z odpowiedziami pozwalają sprawdzić, czy uczestnik rozróżnia hipotezę anatomiczną od pilnej reakcji. Alternatywa tekstowa: tabela L1–L6. Strukturę pakietu zweryfikowano, wymagane biblioteki opisano w manifeście; test Moodle pozostaje otwarty. Źródło NICE sprawdzono 26.12.2026. Przy objawach alarmowych w rzeczywistej sytuacji należy wezwać właściwą pomoc, nie wykonywać kolejnych zadań kursu.
+
 ## 20. Pytania kontrolne z odpowiedziami
 
 ### Pytanie 1
