@@ -77,6 +77,42 @@ System stadiów Carnegie obejmuje 23 stadia właściwego okresu zarodkowego, kla
 
 Oceń po 0–2 pkt: orientację w preparacie, rozpoznanie struktury i funkcji, adekwatność pomiaru, rozdzielenie obserwacji od interpretacji, zrozumienie rozwoju oraz granice kompetencji. Próg roboczy 10/12. Fałszywy pomiar lub samodzielne rozpoznanie kliniczne wymagają powtórki niezależnie od sumy.
 
+
+## 7. Pracownia C — architektura nabłonka w autorskim modelu
+
+Zanim wyciągniemy wniosek o liczbie warstw komórek, ustalamy położenie podłoża, powierzchni oraz relacje komórek do obu tych elementów. [OpenStax – Epithelial Tissue](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue) [6] wyjaśnia podstawowe kryteria klasyfikacji kształtu i ułożenia nabłonków. W uproszczonej reprezentacji jednowarstwowy nabłonek płaski i walcowaty różnią się wysokością komórek; nabłonek wielowarstwowy ma więcej niż jeden poziom komórek, a w wielorzędowym pozorne uwarstwienie nie odpowiada kilku rzeczywistym warstwom. To rozróżnienie wymaga oceny budowy, nie samej pozycji jąder.
+
+W [interaktywnym H5P – cztery modele architektury nabłonka](h5p/06_01_cztery_modele_nablonka.h5p) (640136 B) klikana mapa prowadzi do czterech ręcznie wybieranych autorskich schematów tkanki. GIF (4 klatki, 3,2 s, bez automatycznego zapętlenia) pokazuje cztery różne modele, nie przemianę jednej tkanki w drugą. W schematach widoczna jest strefa podłoża, umowne komórki i jądra; wszystkie obrazy są bez skali. Trzy zadania decyzyjne mają informację zwrotną. Alternatywa tekstowa jest w tabeli. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
+| Model | Architektura uproszczona | Ograniczenia |
+| --- | --- | --- |
+| Jednowarstwowy płaski | Niskie komórki w jednym rzędzie przylegające do podłoża | Brak skali i cech konkretnego narządu |
+| Jednowarstwowy walcowaty | Wysokie komórki, również w jednej warstwie | Schemat nie pokazuje wszystkich możliwych specjalizacji |
+| Wielowarstwowy | Przedstawiono kilka poziomów, najniższe komórki przylegają do podłoża | Nie opisuje pełnego różnicowania nabłonka |
+| Wielorzędowy | Wszystkie komórki dotykają podłoża, nie wszystkie powierzchni | Umowne kształty nie zastępują preparatu |
+
+W [rozdziale 4.2 OpenStax](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue) można porównać schematy dotyczące liczby warstw oraz kształtu komórek. Według [przedmowy do wydania 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/preface) [7] wydanie to objęto CC BY-NC-SA 4.0, z warunkami niekomercyjnego ponownego użycia; mogą istnieć także odrębne oznaczenia rycin. Nie kopiujemy więc obrazów, szczególnie gdy nie ustalono zasad wykorzystania kursu. Podajemy odsyłacz z opisem alternatywnym: materiał przedstawia różne sposoby ułożenia komórek tworzących nabłonek. Grafiki H5P wykonano niezależnie jako proste modele edukacyjne.
+
+### 7.1. Karty pracy i sprawdzenie wyników
+
+| Karta | Dane modelowe | Wniosek |
+| --- | --- | --- |
+| H1 | W warstwie wysokich komórek wszystkie dotykają podłoża i powierzchni | Model jednowarstwowy; nie przydzielamy mu narządu na podstawie samego kształtu |
+| H2 | Komórki mają różną wysokość, wszystkie dotykają podłoża | Cechy uproszczonego modelu wielorzędowego |
+| H3 | Trzy rzędy jąder, lecz nie udało się prześledzić granic komórek | Liczba rzeczywistych warstw pozostaje nieustalona |
+| H4 | Model pokazuje trzy odrębne poziomy komórek | Rozpoznaj model wielowarstwowy, nie diagnozę kliniczną |
+| H5 | Zachowano jedynie fragment preparatu bez powierzchni i podłoża | Wskaż ograniczenia oceny architektury |
+| H6 | Schemat bez podziałki zawiera umowne szerokości | Nie dokonuj rzeczywistych pomiarów komórek |
+
+Prowadzący prosi o opis dwóch kart, w których kształt nie wystarcza do ustalenia struktury. Uczestnik wybiera punkt, od którego należy rozpocząć analizę, i uzasadnia, dlaczego samo kolorowe przedstawienie nie rozstrzyga klasyfikacji. Nie wykonuje pracy na materiale pobranym od człowieka.
+
+## 8. Pracownia D — podziałka a powiększenie obrazu
+
+W ćwiczeniu posługujemy się wyłącznie umownymi prostokątami z nadrukowaną podziałką. Model A: odcinek o długości 50 µm odpowiada 100 pikselom, szerokość elementu to 40 pikseli. Obliczenie: 40/100 × 50 = 20 µm. Model B: cały obraz zwiększono dwukrotnie i wraz z nim prawidłową podziałkę; odpowiednie wartości wynoszą 200 oraz 80 pikseli. Wynik nadal jest równy 20 µm. Jeżeli w modelu C skopiowano zamiast tego podziałkę z innej grafiki, rachunek nie ma wiarygodnej podstawy nawet wtedy, gdy przypadkiem prowadzi do tej samej liczby.
+
+Dodatkowe zadanie polega na porównaniu [UNSW – Carnegie stages](https://embryology.med.unsw.edu.au/embryology/index.php/Carnegie_Stages) [8] z opisem wieku w istniejącym §4. Student odróżnia klasyfikację morfologiczną od umownej osi czasu. Nie rozpoznaje stadium rzeczywistego zarodka, nie przeprowadza analizy prenatalnego badania obrazowego i nie wyprowadza z modelu wniosku na temat konkretnej ciąży. Przy opracowaniu notatki zachowuje zakres źródła, nazwę modelu i ograniczenia rachunków. Ocena dotyczy poprawnego odczytu danych, nie umiejętności samodzielnego badania.
+
+
 ## Bibliografia
 
 1. Sorenson RL, Brelje TC. Histology Guide – Virtual Microscopy Laboratory. https://www.histologyguide.com/slidebox/slidebox.html
@@ -85,4 +121,8 @@ Oceń po 0–2 pkt: orientację w preparacie, rozpoznanie struktury i funkcji, a
 4. OpenStax. Anatomy and Physiology 2e. 28.2 Embryonic Development. https://openstax.org/books/anatomy-and-physiology-2e/pages/28-2-embryonic-development
 5. UNSW Embryology. Carnegie stage table. https://embryology.med.unsw.edu.au/embryology/index.php/Carnegie_stage_table
 
-Status: pierwsze praktyczne opracowanie modułu 6, do recenzji merytorycznej i próbnego importu Moodle.
+6. OpenStax. [Anatomy and Physiology 2e – Epithelial Tissue](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-2-epithelial-tissue), EN.
+7. OpenStax. [Preface, licencja wydania 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/preface), EN. 
+8. UNSW Embryology. [Carnegie Stages](https://embryology.med.unsw.edu.au/embryology/index.php/Carnegie_Stages), EN; dostęp 26.12.2026.
+
+Status: rozbudowane praktyczne opracowanie modułu 6, do recenzji merytorycznej i próbnego importu Moodle.
