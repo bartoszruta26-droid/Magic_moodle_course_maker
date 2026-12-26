@@ -1696,7 +1696,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.9. Współpraca rodziców w wychowaniu
 - Plik: `28_09_wspolpraca_rodzicow_w_wychowaniu.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (1097 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](28_09_wspolpraca_rodzicow_w_wychowaniu.md)
+- [Bank pytań GIFT](question-bank/28_09.gift)
 
 #### 28.10. Wychowanie dziecka w rodzinie niepełnej
 - Plik: `28_10_wychowanie_dziecka_w_rodzinie_niepelnej.md`
