@@ -148,10 +148,38 @@ W [Summa contra Gentiles, I, rozdział 7](https://www.corpusthomisticum.org/scg1
 
 Przygotuj trzyzdaniową notatkę recenzencką: jedno zdanie o tym, co źródło rzeczywiście uzasadnia, drugie o ograniczeniu, trzecie z pytaniem wymagającym dalszej argumentacji. W drugim przebiegu oznacz w notatce osobno rekonstrukcję autora i własny wniosek. Użyj §8 i istniejącego H5P, aby przećwiczyć kryteria; nie zastępuj samodzielnej pracy gotowym tekstem. Prowadzący ocenia zgodnie z rubryką §6, bez zmiany wagi czy konfiguracji ocen.
 
+## 10. Pracownia: rozpoznaj, kto mówi w artykule
+
+W [łacińskim tekście Summa theologiae I, q. 1, a. 8](https://www.corpusthomisticum.org/sth1001.html) [4] Tomasz buduje artykuł w charakterystycznej formie scholastycznej. Przed odpowiedzią pojawiają się zarzuty oraz przeciwstawne stanowisko; dalej wyjaśnienie autora oraz odpowiedzi na poszczególne zarzuty. Odczytanie pierwszego zdania jako ostatecznego stanowiska Tomasza może odwrócić sens całego artykułu. Dla tej pracowni wystarcza zidentyfikowanie roli fragmentu w strukturze. Osoba nieznająca łaciny korzysta również z odpowiedniego miejsca w przekładzie [2]. Nie trzeba sporządzać własnego przekładu.
+
+| Miejsce w artykule | Rola w strukturze | Pytanie do autokontroli |
+|---|---|---|
+| Argumentum / arg. | Rozważany zarzut | Czy stanowisko rzeczywiście jest przyjęte przez autora? |
+| Sed contra | Argument przeciw przedstawionej trudności | Czy to już kompletna rekonstrukcja odpowiedzi? |
+| Respondeo | Odpowiedź główna | Które terminy i zależności wyjaśnia autor? |
+| Ad primum / ad secundum | Odpowiedź na konkretny zarzut | Któremu wcześniejszemu argumentowi odpowiada fragment? |
+
+Przygotuj trzy kartoniki. Na pierwszym wskaż miejsce w tekście, na drugim opisz jego funkcję, na trzecim zapisz polską parafrazę, nie cytat. W drugim przebiegu zmień kolejność kart i poproś recenzenta o przyporządkowanie funkcji. Szczególnie istotne jest odróżnienie zarzutu dotyczącego użycia rozumu od odpowiedzi autora odnoszącej się do zasad właściwych danej dyscyplinie. Rozważ, czy poprawienie błędnego przypisania zmienia tezę twojej pracy. Nie zakładaj jednak, że każdy fragment średniowiecznego dzieła ma identyczną budowę.
+
+| Karta | Modelowy błąd podczas analizy | Oczekiwana poprawka |
+|---|---|---|
+| A5 | Pierwszy zarzut oznaczono jako końcową tezę autora | Odszukaj główną odpowiedź, zachowaj głos i funkcję zarzutu. |
+| A6 | Odpowiedź na drugi zarzut przypisano pierwszemu | Porównaj numerację akapitów i przedmiot obu trudności. |
+| A7 | Przytoczono fragment po angielsku, ale odsyłacz podano tylko do łacińskiej wersji | Wskaż rzeczywiście użyty przekład oraz odpowiadające mu miejsce w łacinie. |
+| A8 | Krótki kontrargument został opisany jako dowód negacji całej doktryny | Zawęź zakres do konkretnego twierdzenia, które argument podważa. |
+| A9 | Student przypisał swojemu rozmówcy zarzut, którego ten nie sformułował | Oznacz go jako własną hipotetyczną trudność; nie wkładaj słów w usta rozmówcy. |
+| A10 | Recenzent podaje numer artykułu, lecz nie wskazuje błędnego miejsca | Poproś o konkretny akapit i powód poprawki, nie o osobistą ocenę tekstu. |
+
+### 10.1. Kalibracja rubryki
+
+W dwóch fikcyjnych arkuszach przyznano za pięć kryteriów odpowiednio A: 4, 3, 3, 2, 4 oraz B: 3, 3, 4, 4, 2. Obie sumy wynoszą 16/20, ale profile są różne. W A warto rozwinąć kontrargument, a w B poprawić komunikację i wskazać, czego konkretnie brakuje dla pełnej oceny źródłowej. Równa suma nie oznacza identycznych mocnych i słabych stron. Przy wadze zadania 25% każdy arkusz odpowiada 20 punktom procentowym całego kursu. Nie zmieniamy konfiguracji Moodle. Uczestnik wykorzystuje różnicę w profilu jako wskazówkę do pracy, a nie do porównywania osób.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
 2. Tomasz z Akwinu. Summa theologiae, I, q. 1, a. 8. Przekład angielski [Internet; dostęp 2026-12-23]. https://www.newadvent.org/summa/1001.htm
 3. Jan Paweł II. Fides et ratio. 14 IX 1998, nr 34, 43–44 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+
+4. Tomasz z Akwinu. [Summa theologiae, I, q. 1, a. 8, tekst łaciński](https://www.corpusthomisticum.org/sth1001.html), Corpus Thomisticum [dostęp 26.12.2026].
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
