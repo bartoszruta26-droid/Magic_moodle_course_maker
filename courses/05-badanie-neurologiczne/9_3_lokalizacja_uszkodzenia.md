@@ -422,6 +422,163 @@ Jądra podstawy modulują inicjację, skalowanie i płynność ruchów. Ich uszk
 
 Uszkodzenia istoty białej mogą powodować kombinacje objawów, które nie odpowiadają pojedynczemu ośrodkowi korowemu. W chorobach rozsianych, naczyniowych, zapalnych i metabolicznych należy rozważyć wiele ognisk oraz zaburzenie połączeń między obszarami. Lokalizacja może być wtedy bardziej sieciowa niż punktowa.
 
+##### 6.2.4.1. 🧩 Warsztat sieci: wspólny węzeł, rozłączne ścieżki i granice lokalizacji
+
+**Czas pracy: 140 minut**, w tym 35 minut podstaw teoretycznych, 80 minut pracy z kartami, 15 minut komunikacji i 10 minut podsumowania. To samodzielny temat rozwijający rozdział o istocie białej i połączeniach sieciowych. Nie przedstawia przypadków klinicznych ani schematu lokalizacji uszkodzenia u osoby. Wszystkie modele dotyczą abstrakcyjnej organizacji fikcyjnego archiwum, a ich węzły nie odpowiadają obszarom mózgu, naczyniom ani drogom nerwowym. Uczymy się logiki informacji oraz granic wnioskowania. Nie wykonujemy badania neurologicznego, nie wywołujemy objawów, nie interpretujemy obrazów pacjentów i nie stosujemy aparatury. W rzeczywistym stanie nagłym potrzebna jest natychmiastowa fachowa pomoc, bez oczekiwania na analizę grafu lub ćwiczenia lokalizacyjne.
+
+###### 1. 🎯 Cele kształcenia
+
+Po lekcji uczestnik rozumie różnicę między opisem struktury, opisem jej powiązań oraz ograniczoną informacją o wyniku działania sieci. Potrafi narysować i odczytać prosty graf skierowany z kilku kartonowych elementów, rozpoznaje współdzielenie węzłów i istnienie alternatywnych ścieżek, odróżnia nieobserwowany wynik od wyniku ujemnego. Umie przedstawić kilka modeli zgodnych z daną informacją bez arbitralnego wybierania jednego. Rozpoznaje, kiedy uproszczenie modelu zmienia odpowiedź, oraz potrafi komunikować niepewność bez stawiania diagnozy.
+
+###### 2. Teoria: dlaczego ważne są nie tylko węzły
+
+Układ nerwowy tworzą struktury pełniące odrębne zadania, które pozostają w złożonych relacjach. Materiał NINDS *Brain Basics* [A] przedstawia podstawową organizację mózgu i połączeń nerwowych, w tym znaczenie komunikacji pomiędzy obszarami. Badania sieciowe rozwijają pytanie o relację pomiędzy miejscem uszkodzenia a funkcją rozproszonej sieci. Przykładowa praca badawcza poświęcona lokalizacji sieciowej objawów neurologicznych z 2015 r. [B] przedstawia związek pomiędzy różnymi lokalizacjami zmian a ich powiązaniami funkcjonalnymi. Jest to określone podejście badawcze, a nie prosta reguła diagnozowania dowolnego pacjenta na podstawie grafu. Rzeczywista ocena kliniczna wymaga odpowiednich danych, wiedzy specjalistycznej, metod i właściwego kontekstu.
+
+Dla celów dydaktycznych można oddzielić kilka pytań. Pierwsze dotyczy tego, jakie elementy występują w opisie sieci, drugie możliwych relacji między nimi, trzecie wyniku działania w określonym momencie i warunkach. Jeśli znamy tylko jeden wynik końcowy, nie zawsze potrafimy wskazać pojedynczą przyczynę, która go wyjaśnia. Niektóre wyniki mogą być zgodne z kilkoma odmiennymi modelami. Wymaga to powstrzymania się od pochopnego orzekania o lokalizacji, przyczynie czy rozpoznaniu.
+
+Graf jest uproszczonym opisem zbioru węzłów i relacji. W grafie skierowanym strzałka z A do B nie oznacza z założenia strzałki z B do A. W ćwiczeniu strzałka określa możliwość przeniesienia symbolicznej kartki z jednego stanowiska archiwum do następnego. Każde stanowisko ma określony stan dostępności, zapisany na kartce, i jest możliwe tylko przenoszenie zgodnie z kierunkiem strzałki. Nie odpowiada to dynamice biologicznej, ponieważ rzeczywiste sieci mają dużo więcej właściwości, między innymi zmienność czasową, różne rodzaje połączeń i oddziaływania z innymi strukturami. Nasz graf jest modelem logicznym, a nie mapą neuroanatomiczną.
+
+Wprowadzamy trzy odrębne stany: P – potwierdzono dotarcie kartki do danego odbiornika, N – potwierdzono brak dotarcia według reguły konkretnego zadania, U – brak rozstrzygającej obserwacji. Status U nie jest ani zerem, ani dowodem, że ścieżka była niedostępna. Równie ważne jest rozróżnienie między możliwością dotarcia i faktycznym potwierdzeniem dotarcia. Jeśli istnieje kilka dróg, możliwość dostarczenia w modelu nie staje się automatycznie dowodem wykonania czynności. Rachunki będą dotyczyły wyłącznie warunków logicznych z kart, nie zachowań ludzi.
+
+###### 3. 📋 Pracownia I – zbuduj graf na papierze
+
+Fikcyjne archiwum ma dwa źródła wiadomości S1 i S2 oraz dwa odbiorniki T1 i T2. Pomiędzy nimi znajdują się stanowiska A, B i C. Każda strzałka oznacza, że w modelu możliwe jest przesłanie kartki do kolejnego stanowiska. Na potrzeby podstawowego zadania przyjmujemy, że istnieją dokładnie cztery ścieżki wymienione w tabeli, a wszystkie pozostałe nie są dopuszczone. Wszystkie nazwy są umowne i nie odnoszą się do rzeczywistego narządu.
+
+| Ścieżka | Źródło | Kolejne stanowiska | Odbiornik |
+|---|---|---|---|
+| p1 | S1 | A, B | T1 |
+| p2 | S1 | C, B | T1 |
+| p3 | S2 | A | T2 |
+| p4 | S2 | C | T2 |
+
+```mermaid
+flowchart LR
+    S1["Źródło S1"] --> A["A"]
+    S1 --> C["C"]
+    S2["Źródło S2"] --> A
+    S2 --> C
+    A --> B["B"]
+    C --> B
+    B --> T1["T1"]
+    A --> T2["T2"]
+    C --> T2
+```
+
+**Podpis i alternatywa tekstowa:** autorski, uproszczony graf stanowisk archiwalnych; w zadaniu dopuszczone są tylko cztery wymienione w tabeli ścieżki, niezależnie od innych połączeń widocznych na rysunku. S1 trafia do T1 przez A–B lub C–B; S2 trafia do T2 przez A lub C. Graf jest ilustracją kart, nie mapą mózgu.
+
+**Krok 1 – wypisz stanowiska wspólne.** Ścieżki p1 i p2 prowadzą do tego samego odbiornika T1. Obie przechodzą przez B, ale jedna dodatkowo przez A, druga przez C. Ich wspólny zestaw stanowisk pośrednich to {B}. W p3 i p4, prowadzących do T2, zbiory stanowisk pośrednich {A} i {C} są rozłączne. Nie stwierdzamy, że dwa odbiorniki mają tę samą organizację drogi wyłącznie dlatego, że oba korzystają z dwóch wariantów.
+
+**Krok 2 – sprawdź regułę dostępności.** W karcie podstawowej stanowisko A, B i C oznaczono jako dostępne. W tych warunkach dopuszczone ścieżki do obu odbiorników pozostają możliwe. To wniosek o modelu, nie potwierdzenie, że kartki rzeczywiście dotarły. Potwierdzenie wymaga odrębnego zapisu odbioru.
+
+**Krok 3 – zmiana jednego warunku.** Prowadzący daje hipotetyczną kartę stanu, według której B jest niedostępne, a A i C pozostają dostępne. Obie dopuszczone drogi dla S1 do T1 zawierają B, zatem w tym modelu żadna z nich nie jest dostępna. Dwie drogi S2 do T2 nie zawierają B i pozostają możliwe. Uczestnik podaje wniosek ograniczony do tej wersji grafu i wskazań karty. Nie przypisuje stanowi B realnej lokalizacji neurologicznej.
+
+**Krok 4 – alternatywna wersja.** Na nowej karcie niedostępne jest A, natomiast B i C są dostępne. Droga p1 przestaje być dostępna, ale p2 pozostaje możliwa. Podobnie p3 przestaje być dostępna, a p4 pozostaje możliwa. Nie można z dostępności odbiornika wywnioskować, że każdy węzeł pośredni jest dostępny. W modelu istnieją alternatywy. Na papierze zapisujemy, która droga jest zgodna z regułą, a nie arbitralne twierdzenie o tym, którą z nich kartka została przeniesiona.
+
+**Krok 5 – dwa odmienne modele tego samego wyniku.** Przenieśmy uwagę na kartę, w której potwierdzono wyłącznie brak możliwości doprowadzenia S1 do T1, a wynik dla T2 jest nieznany. Model pierwszy zakłada niedostępność B, model drugi jednoczesną niedostępność A i C. Oba pasują do tej ograniczonej informacji, ale mają różne przewidywania dotyczące możliwości S2→T2. Dopiero dodatkowe wiarygodne informacje o modelu mogą pomóc je rozróżnić. Nie ma podstawy do wyboru jednego modelu tylko dlatego, że zawiera mniej niedostępnych stanowisk. Prostota hipotezy może być pomocna przy porządkowaniu rozważań, ale nie jest automatycznym dowodem jej prawdziwości.
+
+###### 4. 🔎 Pracownia II – rozróżnij wynik, status źródła i hipotezę
+
+Trzy fikcyjne formularze zawierają następujące wpisy:
+
+| Karta | Możliwość S1→T1 w modelu | Możliwość S2→T2 w modelu | Status źródła |
+|---|---|---|---|
+| R1 | brak | możliwa | pełna karta stanu v1 |
+| R2 | brak | brak | pełna karta stanu v2 |
+| R3 | brak | nieznana | karta niepełna v3 |
+
+Na podstawie modelu z poprzedniego ćwiczenia określ, które z następujących deklaracji są zgodne z kartami: H1 – niedostępne tylko B; H2 – niedostępne tylko A; H3 – niedostępne jednocześnie A i C; H4 – niedostępne wszystkie A, B, C. Reguła pozostaje ta sama: możliwość ścieżki jest określona tylko przez dostępność wszystkich jej stanowisk. Nie jest to ćwiczenie o rzeczywistym uszkodzeniu lub chorobie.
+
+**Rozwiązanie:**
+
+| Hipoteza modelowa | S1→T1 możliwe? | S2→T2 możliwe? |
+|---|---|---|
+| H1 | nie | tak |
+| H2 | tak, przez C i B | tak, przez C |
+| H3 | nie | nie |
+| H4 | nie | nie |
+
+Karta R1 jest zgodna z H1 wśród czterech wymienionych hipotez. Nie pozwala jednak stwierdzić, że H1 jest jedynym możliwym modelem w dowolnie szerszym zbiorze założeń. Karta R2 pasuje do H3 i H4. Karta R3 jest zgodna z H1, H3 i H4, ponieważ nie ma informacji o T2, która pozwoliłaby odróżnić te warianty. Jeśli uznamy brak informacji za wynik ujemny, sztucznie wykluczymy H1 bez dowodu. Jeśli uznamy brak informacji za zgodę na dowolny wniosek, stracimy granicę pomiędzy przypuszczeniem a obserwacją.
+
+W realnej neurologii możliwości lokalizacji zależą od jakości oceny, objawów, ich dynamiki, chorób współistniejących oraz wyników właściwych badań. Model nie zastępuje tego procesu. Uczestnik może nauczyć się utrzymywać odrębne pola „obserwacja” i „możliwe wyjaśnienie” oraz zapisywać, jaka informacja nie została ustalona. Nie powinien próbować rozstrzygać rzeczywistej sytuacji klinicznej za pomocą powyższej tabeli.
+
+###### 5. 📝 Pracownia III – nowy warunek zakresu i nieporównywalność
+
+Przyjmijmy nowy model fikcyjnego archiwum z trzema drogami do odbiornika T. Droga q1 korzysta z A i B, droga q2 z C i B, droga q3 z D i E. Dla każdej drogi wymagane są oba wymienione stanowiska. Wersja v1 opisuje wszystkie stanowiska jako dostępne. Wersja v2 informuje, że niedostępne jest B, lecz nie podaje statusu D ani E; A i C pozostają dostępne. W wersji v3, której data jest późniejsza, odzyskano wcześniejsze karty: D było dostępne, E nie było dostępne w okresie v2.
+
+**Zadanie:** uzupełnij tabelę możliwości dróg dla każdego stanu wiedzy. Czy w v2 można potwierdzić, że T na pewno nie jest osiągalne? Czy późniejsze otrzymanie karty E oznacza, że dostępność E zmieniła się w dniu publikacji?
+
+| Wersja | q1 | q2 | q3 | Czy ustalono możliwość do T? |
+|---|---|---|---|---|
+| v1 | ? | ? | ? | ? |
+| v2 | ? | ? | ? | ? |
+| v3, uzupełnienie danych o v2 | ? | ? | ? | ? |
+
+**Klucz:** dla v1 wszystkie trzy drogi są możliwe, więc w ramach modelu możliwość dotarcia do T jest potwierdzona. Dla v2 q1 i q2 są niedostępne, a q3 pozostaje nieustalona. Nie wiemy, czy możliwość dotarcia do T istnieje. Po uzyskaniu kart dla D i E dowiadujemy się, że q3 także nie była dostępna w okresie v2. W v3 mamy rozstrzygnięte statusy dotyczące poprzedniego okresu; nie stwierdzamy nowej zmiany dostępności E w chwili ujawnienia dokumentu. Zmieniono stan wiedzy, nie udokumentowano nowego zdarzenia w archiwum.
+
+**Pytanie pogłębiające:** gdyby w modelu od początku dopuszczano q4, która nie została opisana w żadnej z kart, wynik dotyczący T wymagałby zmiany zakresu. Nie wolno uważać trzech sprawdzonych dróg za wszystkie istniejące, jeśli nie określono kompletności listy. Zapis „nie ma dostępnej drogi wśród trzech wymienionych” jest bardziej precyzyjny niż bezwarunkowe „nie istnieje żadna droga”. Nie stosujemy tego do map klinicznych z nieznanymi powiązaniami. Chodzi o zrozumienie, w jakim zakresie dowody uprawniają do wniosku.
+
+###### 6. 🗣️ Pracownia IV – komunikacja i bezpieczna granica interpretacji
+
+Prowadzący przygotowuje trzy role czytane z papieru: redaktor opisu fikcyjnego archiwum, recenzent oraz osoba oczekująca informacji. Redaktor odczytuje następujące zdanie: „Odbiornik T nie działa, więc z pewnością wadliwe jest stanowisko B”. Recenzent ma wskazać, że opis nie zawiera statusu wszystkich możliwych dróg, ani nie określa, czy stwierdzono brak dotarcia kartki, brak możliwości dotarcia, czy brak dokumentu. Osoba oczekująca informacji pyta: „Co tak naprawdę wiadomo?”.
+
+**Przykładowa odpowiedź:** „Ustalono brak dostarczenia jednej kartki w oznaczonej chwili. W modelu rozważono dwa wyjaśnienia, lecz nie mamy pełnych danych o pozostałych stanowiskach. Nie możemy wskazać jednoznacznego miejsca przyczyny. Do wyjaśnienia potrzebne jest potwierdzenie statusu źródeł i zakresu karty”. W rzeczywistym przekazie medycznym należy jasno nazywać to, co zaobserwowano, nie dopisywać wyniku badania, którego nie wykonano, oraz przekazywać informacje właściwemu zespołowi. Przy nagłym pogorszeniu stanu pierwszeństwo ma fachowa pomoc, niezależnie od kompletności opisu.
+
+Zadanie dodatkowe dla recenzenta: rozróżnij zdania „nie widzimy informacji o T”, „stwierdzono brak dotarcia w konkretnym zadaniu” oraz „według kompletnego modelu nie istnieje dopuszczona droga”. Są to trzy różne zakresy danych. Pierwsze wyraża brak wiedzy, drugie obserwację z danego zadania, trzecie wniosek warunkowy oparty na regułach modelu. Żadne nie stanowi diagnozy osoby. Należy poprawić język bez obwiniania autora pierwotnego zapisu.
+
+###### 7. Zadanie końcowe: dwa odbiorniki i niepełny zapis
+
+Na nowej karcie z siedmioma abstrakcyjnymi stanowiskami opisano drogi do T: r1=A–B, r2=C–B, r3=D–E; do U: r4=A–F, r5=C–G. Wszystkie ścieżki wymagają dostępności wszystkich własnych stanowisk. W karcie stanu A i C są dostępne, B niedostępne, F niedostępne, G dostępne, D dostępne, E nieustalone.
+
+Uczestnik:
+1. Oznacza każdą drogę jako możliwą, niedostępną lub nieustaloną.
+2. Określa, czy istnieje potwierdzona możliwość dotarcia do T oraz U.
+3. Wyjaśnia, dlaczego możliwość dotarcia do U nie dowodzi dostępności wszystkich dróg.
+4. Po korekcie E jako niedostępnego aktualizuje tylko te wnioski, których korekta dotyczy.
+5. Opracowuje trzyzdaniowy komunikat ograniczony do fikcyjnego modelu, bez diagnozy i wskazówki terapeutycznej.
+
+**Klucz:** r1, r2 i r4 niedostępne; r3 nieustalona; r5 możliwa. Dla T nie ustalono, czy istnieje możliwość dotarcia; dla U istnieje co najmniej jedna możliwa droga, r5. Nie świadczy to o dostępności r4. Po korekcie E jako niedostępnego r3 staje się niedostępna i wśród trzech określonych dróg nie istnieje możliwa droga do T. U pozostaje osiągalne w modelu przez r5. W komunikacie zachowujemy zakres trzech i dwóch dróg oraz wersję karty. Nie rozszerzamy wniosków na rzeczywiste obiekty.
+
+**Rubryka (20 pkt):**
+
+| Kryterium | Punkty |
+|---|---:|
+| Poprawna identyfikacja wspólnych i alternatywnych ścieżek | 4 |
+| Rozróżnienie możliwości i potwierdzonego wykonania | 4 |
+| Uwzględnienie stanu nieznanego i zakresu grafu | 4 |
+| Jawna obsługa wersji, korekty i ograniczeń hipotez | 3 |
+| Poprawny komunikat z zakresem wniosku | 3 |
+| Granice modelu i priorytet pomocy | 2 |
+
+Lokalne zaliczenie od 15/20. Jeśli uczestnik używa fikcyjnego grafu do diagnozowania rzeczywistych osób lub proponuje analizę zamiast pomocy w stanie nagłym, część dotyczącą granic kompetencji trzeba omówić ponownie. Nie jest to egzamin potwierdzający samodzielność kliniczną.
+
+###### 8. Specyfikacja H5P – zadanie interaktywne do późniejszego wdrożenia
+
+**Status:** kompletna treść i projekt aktywności, nie gotowy ani działający pakiet H5P. Nie potwierdzono wersji bibliotek i zależności w środowisku docelowym, dlatego nie utworzono pliku .h5p. Proponowany typ Question Set z pięcioma pytaniami Single Choice; kolejność stała, po każdej odpowiedzi tekstowa informacja zwrotna, wynik 0–5, lokalny próg 4, powtórzenie dobrowolne. Nie są wymagane zewnętrzne media ani rzeczywiste dane.
+
+| Pytanie | Odpowiedzi | Poprawna odpowiedź i feedback |
+|---|---|---|
+| Co łączy drogi p1 i p2? | A; B; C | B, wspólne stanowisko obu dróg modelu. |
+| Niedostępne A, dostępne B i C: czy istnieje droga do T1? | Tak; Nie; Zawsze brak danych | Tak, p2 przez C i B. |
+| R3: nieznany wynik T2. Czy należy go uznać za ujemny? | Tak; Nie; Jeśli brak B | Nie, brak rozstrzygającej obserwacji. |
+| Nowa karta określa wcześniejszy stan E. Czy zawsze jest nowym zdarzeniem? | Tak; Nie; Gdy ma późniejszą datę | Nie, data ustalenia informacji jest odrębna. |
+| Co ma pierwszeństwo przy rzeczywistym nagłym zagrożeniu? | Analiza grafu; Natychmiastowa fachowa pomoc; Zakończenie quizu | Fachowa pomoc, ćwiczenie nie jest priorytetem. |
+
+Kryteria odbioru przyszłej aktywności: zweryfikowany manifest i wersje bibliotek z docelowym Moodle, pięć pytań zgodnych z tabelą, wynik pełnego klucza 5/5, obsługa klawiaturą i dostępna tekstowa informacja zwrotna, brak wymogu przesyłania danych osobowych. Dopóki tego nie sprawdzono, zadanie można realizować w pełni na podstawie tabeli.
+
+###### 9. 🌍 Źródła i multimedia
+
+- [A] NINDS, *Brain Basics: Know Your Brain*, USA, angielski: https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-know-your-brain . Wprowadzenie do struktur i połączeń.
+- [B] Boes i wsp., *Network localization of neurological symptoms from focal brain lesions*, 2015, publikacja badawcza anglojęzyczna: https://pmc.ncbi.nlm.nih.gov/articles/PMC4671478/ . Przykład zagadnienia naukowego, nie samodzielny algorytm diagnostyczny.
+- [C] NINDS, *Brain Education Resources*: https://www.ninds.nih.gov/health-information/public-education/brain-education-resources . Materiały edukacyjne różnych poziomów, nie instrukcja kliniczna.
+
+| Odnośnik medialny | Autor, data, język | Zadanie |
+|---|---|---|
+| [21. Brain Networks](https://www.youtube.com/watch?v=SchmVoc5NzY) | MIT OpenCourseWare, Nancy Kanwisher, 27.10.2021, EN; opis wskazuje CC BY-NC-SA, tylko link, nie kopiujemy grafiki | Odróżnij temat sieci od wniosku o przyczynie konkretnego objawu. |
+| [Scientific Thursdays: The Nervous and Critical Network](https://www.youtube.com/watch?v=ZtI-LceI5wo) | Uniwersytet Jagielloński, Jeremi Ochab, ok. 2022 wg indeksu; PL, metadane angielskie, języka audio nie sprawdzono | Wskaż rolę grafu jako modelu, nie utożsamiaj kart z mózgiem. |
+| [Inside the Brain 3 v3](https://www.youtube.com/watch?v=GcHQm-NE6Kk) | Copernicus, Ilona Kotlewska, grudzień 2026 wg indeksu; PL, język audio niezweryfikowany | Z publicznego opisu wskaż cel popularyzacyjny, odróżnij go od publikacji badawczej. |
+
+Dostęp i publiczne metadane sprawdzono 26.12.2026. Nie odtwarzano materiałów, nie pobierano filmów ani grafik, licencje dwóch ostatnich materiałów nieustalone. Diagram jest autorski. W przypadku utraty dostępności materiału zadanie pozostaje wykonalne na podstawie tekstu rozdziału. Przed zastosowaniem w dydaktyce klinicznej wymagana jest niezależna recenzja neurologiczna.
+
 ### 6.3. Pień mózgu
 
 Pień mózgu obejmuje śródmózgowie, most i rdzeń przedłużony. Zawiera jądra i pęczki nerwów czaszkowych, drogi wstępujące i zstępujące, twór siatkowaty, ośrodki związane z oddychaniem i krążeniem oraz połączenia móżdżkowe.
