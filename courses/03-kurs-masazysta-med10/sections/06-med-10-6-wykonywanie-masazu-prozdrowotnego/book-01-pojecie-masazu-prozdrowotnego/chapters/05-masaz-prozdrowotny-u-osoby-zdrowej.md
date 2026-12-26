@@ -79,6 +79,77 @@ Zaprojektuj notatkę, która odróżnia „osoba zgłasza…” od „zaobserwow
 
 Przyznaj po dwa punkty za przygotowanie bezpiecznego stanowiska, właściwy zakres informacji, rozpoznanie ograniczeń, uszanowanie zgody oraz rzetelny zapis. Brak przerwania po wycofaniu zgody lub przy alarmie wymaga korekty niezależnie od sumy. W ramach kursu odgrywamy rozmowę organizacyjną, nie rzeczywisty masaż na osobie. Kolejne etapy praktyki zawodowej wymagają właściwego instruktora i odpowiednich warunków.
 
+
+## 5. Pracownia D: projekt stanowiska z uwzględnieniem godności i dostępności
+
+Przed rozpoczęciem ćwiczenia prowadzący przygotowuje plan pomieszczenia bez danych prawdziwej placówki. Na planie znajdują się wejście, miejsce rozmowy, puste stanowisko pracy, szafka na czyste materiały i miejsce dla materiałów użytych. Nie umieszcza się postaci pacjenta na stanowisku. Uczestnik ma wskazać rozwiązanie organizacyjne, które pozwoli osobie swobodnie wejść, zadać pytanie, odmówić i zachować prywatność. Nie proponuje zmian infrastruktury bez sprawdzenia wymagań właściwych dla działalności. Ćwiczenie nie jest odbiorem sanitarnym pomieszczenia ani sprawdzeniem bezpieczeństwa sprzętu.
+
+### Stacja ochrony intymności
+
+Rzecznik Praw Pacjenta w [opisie prawa do godności i intymności](https://www.gov.pl/web/rpp/prawo-do-poszanowania-intymnosci-i-godnosci) [5] omawia m.in. zagwarantowanie właściwych warunków podczas świadczeń zdrowotnych. W kursie odróżniamy obowiązki prawne właściwe dla świadczeń zdrowotnych od ogólnych zasad poszanowania prywatności, stosownych również do usług niemedycznych. W obydwu kontekstach nie powinno się wykorzystywać trudności organizacyjnych jako powodu wymuszania dotyku lub ekspozycji ciała. Z zadania nie wynika zgoda na przeprowadzanie zajęć z udziałem rzeczywistych klientów.
+
+| Element planu | Pytanie kontrolne | Odpowiedź modelowa |
+|---|---|---|
+| Miejsce rozmowy | Czy osoba może mówić bez przypadkowych słuchaczy? | Zaplanować spokojną i właściwie odseparowaną rozmowę. |
+| Wejście do pomieszczenia | Czy przypadkowe wejście może naruszyć prywatność? | Ustalić dopuszczalne zasady wejścia bez utrudniania bezpieczeństwa. |
+| Przygotowanie | Czy instrukcja zakłada odsłonięcie więcej niż jest potrzebne? | Ograniczyć zakres i wyjaśnić alternatywy, respektować odmowę. |
+| Kontakt z osobą wspierającą | Czy jej udział wynika z decyzji osoby? | Nie zakładać powszechnego dostępu do informacji. |
+| Przerwanie czynności | Czy sposób zgłoszenia sprzeciwu jest zrozumiały? | Ustalić słowny lub inny dostępny sygnał przerwania. |
+
+Kursant projektuje dwa krótkie komunikaty: przed rozpoczęciem i w razie zmiany decyzji. Pierwszy powinien pozostawiać osobie możliwość zadania pytania i odstąpienia. Drugi potwierdza uszanowanie decyzji bez nalegania na kontynuację. Partner ocenia, czy informacja jest zrozumiała także dla osoby, która nigdy wcześniej nie korzystała z tego typu usługi. Jeśli komunikat zawiera niejasne nazwy fachowe, uczestnik zastępuje je prostszym wyjaśnieniem. Nie zachęca się do testowania granic poprzez fizyczny kontakt.
+
+### Stacja przebiegu kolejnych wizyt
+
+W fikcyjnym planie pracy obsługiwane są trzy różne osoby. Po każdej wizycie potrzebny jest czas na organizację stanowiska według rzeczywiście obowiązujących wymogów. [WHO, przewodnik o higienie rąk w opiece ambulatoryjnej i domowej](https://www.who.int/publications/i/item/9789241503372) [6] przedstawia kontekst praktycznego stosowania zasad higieny w opiece. Nie jest to uniwersalny instruktaż dezynfekcji stołów, nie określa czasu kontaktu każdego preparatu i nie zastępuje procedury placówki. W szkoleniu na pustym stanowisku uczymy się identyfikować źródło instrukcji i odróżniać materiały gotowe od użytych. Nie używa się preparatów chemicznych w sposób demonstracyjny bez odpowiedniego nadzoru.
+
+Na kartach planu są trzy pola: stan przed przygotowaniem, czynności przewidziane w procedurze i kontrola wykonania. Trzeba odróżnić plan od faktycznego zapisu czynności. Pracownik, który jedynie sprawdził obecność opakowania, nie powinien deklarować, że preparat zastosowano. Prowadzący modelowo zmienia informację: brakuje właściwego opisu środka. Uczestnik określa, którego etapu nie można potwierdzić i komu zgłosić problem. Nie zastępuje produktu inną substancją na podstawie wyglądu lub zapachu.
+
+Ćwiczenie obliczeniowe: do planu dnia wpisano pięć hipotetycznych wizyt po 40 minut oraz pięć dziesięciominutowych bloków organizacyjnych po wizytach, wliczając ostatni blok. Łącznie 5 × 40 + 5 × 10 = 250 minut, czyli 4 godziny 10 minut. Jeżeli w planie znajduje się dodatkowo 20 minut przerwy, całość zajmuje 270 minut, czyli 4 godziny 30 minut. Liczby są wyłącznie przykładem planowania czasu; nie stanowią rekomendowanej długości zabiegu, przerw ani okresu dezynfekcji. Jeżeli rzeczywista procedura wymaga dłuższego czasu, plan należy dostosować, a nie skracać czynności bezpieczeństwa dla wykonania większej liczby usług.
+
+## 6. Pracownia E: porównanie celu usługi, odczuć i ryzyka
+
+W tej stacji kursant tworzy formularz z trzema niezależnymi rubrykami. Pierwsza opisuje oczekiwany cel uczestnika, druga jego rzeczywiście zgłoszone odczucia, a trzecia istotną zmianę stanu lub niepożądaną reakcję. Nie wpisuje w nie wniosków o rzekomym usunięciu toksyn, poprawie konkretnego hormonu czy zapobiegnięciu chorobie. Materiał NCCIH [1] jest punktem odniesienia do oceny ograniczeń badań, nie sposobem na udowodnienie skuteczności każdej indywidualnej sesji.
+
+| Karta | Sytuacja w dokumentacji | Oczekiwany zapis |
+|---|---|---|
+| M7 | Osoba wyjaśnia, że chce przerwy od obowiązków, bez celu klinicznego | Zapisz cel własnymi słowami tej osoby, nie przypisuj rozpoznania. |
+| M8 | Jedna rubryka mówi o komforcie, druga o nowym objawie | Zachowaj oba wpisy; komfort nie wyklucza potrzeby reakcji. |
+| M9 | Brak odpowiedzi po sesji | Nie wpisuj poprawy ani pogorszenia bez danych. |
+| M10 | Pojawił się sprzeciw wobec zmiany obszaru pracy | Uszanuj sprzeciw i zapisz rzeczywisty zakres. |
+| M11 | Prowadzący chce wpisać „pełna tolerancja” po samym przygotowaniu stanowiska | Odnotuj przygotowanie; nie deklaruj nieprzeprowadzonej czynności. |
+| M12 | Osoba pyta, czy usługa zapobiegnie przewlekłej chorobie | Wyjaśnij ograniczenia; nie udzielaj indywidualnej gwarancji profilaktyki. |
+
+Przy każdej karcie zapisz, czy informacja pochodzi z relacji osoby, obserwacji, dokumentu czy hipotezy. Jeżeli w karcie nie ma odpowiedzi, pozostaw pole „nie ustalono”. W M8 nowe niepokojące objawy wymagają odpowiedniej reakcji niezależnie od deklarowanego komfortu. Nie ćwiczy się sytuacji alarmowych przez rzeczywiste wywoływanie objawów.
+
+### Ćwiczenie z mianownika
+
+W fikcyjnym rejestrze 12 osób otrzymało kartę odczuć, osiem wypełniło oba pola przed i po, trzy podały tylko wartość początkową, a jedna nie odpowiedziała. Wśród ośmiu kompletnych par pięć osób wskazało większy komfort. Odsetek kompletnych obserwacji to 8/12 ≈ 66,7%; odsetek poprawy w kompletnych parach to 5/8 = 62,5%. Potwierdzona poprawa dotyczy 5/12 wszystkich zaproszonych, czyli około 41,7%. Żadne z tych obliczeń nie dowodzi skuteczności usługi, ponieważ nie ma grupy kontrolnej ani odpowiednio zwalidowanej miary. Wartości odnoszą się do różnych mianowników. Nie wolno ich dodawać ani wybierać najwyższej bez opisania, czego dotyczy. Dla ochrony prywatności nie zapisuje się indywidualnych odpowiedzi uczestników rzeczywistej grupy.
+
+## 7. Sprawdzenie przygotowania do dalszej praktyki pod nadzorem
+
+Wybierz kartę M7–M12. Przygotuj na papierze sposób przyjęcia zgłoszenia i listę niezbędnych warunków, które przed ewentualną czynnością sprawdzi odpowiednio przygotowany prowadzący. Wskaż, czy rozpoznanie sytuacji wymaga właściwej pomocy medycznej, czy wystarczy omówienie granic organizacyjnych w ramach scenariusza. Zakończ zapisem tego, co uzgodniono, oraz tego, czego nie wykonano.
+
+| Punkt oceny | Nie zaliczono | Zaliczenie |
+|---|---|---|
+| Cel | Obietnica efektu medycznego | Konkretny uzgodniony cel i jego granice |
+| Stanowisko | Brak rozróżnienia stanu i planu | Jednoznaczny zapis weryfikacji organizacyjnej |
+| Zgoda | Przypisana bez podstawy | Rozpoznana dobrowolność i możliwość odmowy |
+| Wsparcie | Opóźnienie pilnej pomocy | Właściwa reakcja i granice kompetencji |
+| Dane | Brak odpowiedzi zamieniony na wynik | Jawną niepewność zapisano oddzielnie |
+| Prywatność | Zbędne dane i odsłonięcie | Minimalny zakres i poszanowanie intymności |
+
+Kursant poprawia niezaliczone punkty na innej fikcyjnej karcie. Ocena przygotowania nie jest świadectwem umiejętności wykonywania masażu ani podstawą uzyskania uprawnień, a tym bardziej nie dokumentuje przeprowadzenia zabiegu. Do przyszłego pakietu H5P nadaje się wybór odpowiedzi z objaśnieniem na temat zgody, zmiany statusu i mianownika. Na tym etapie jest to projekt dydaktyczny, nie działający pakiet.
+
+
+
+### Dziennik wersji planu usługi
+
+Uczestnik otrzymuje dokument z trzema fikcyjnymi zapisami: pierwotna rezerwacja, późniejsza rozmowa o ograniczonym zakresie, korekta decyzji tuż przed rozpoczęciem. Obok każdego wpisu notuje rzeczywistą kolejność i źródło informacji. W pierwszej wersji zapisano plan, w drugiej ustalenia, w trzeciej zmianę ustalenia. W żadnej wersji nie podano dowodu wykonania zabiegu. Oczekiwany wynik zadania to wskazanie, że czynność pozostaje niewykonana oraz że pierwotny zakres nie obowiązuje po uzgodnieniu zmiany. Nie należy zastępować całej dokumentacji zdaniem „klient zadowolony”, mimo że formularz zawiera deklarację zadowolenia z rozmowy.
+
+W drugim ćwiczeniu prowadzący podaje nieprecyzyjną notatkę „sprawdzono wszystko”. Kursanci zamieniają ją na cztery jednoznaczne zdania: co rzeczywiście sprawdzono na pustym stanowisku, co uzgodniono w rozmowie, czego nie oceniano i jaki był następny planowany krok. Nie dopisują przeciwwskazań wyłącznie z ogólnej listy. Jeżeli w scenariuszu nie ma danych pozwalających na ocenę bezpieczeństwa określonej osoby, nie deklarują kwalifikacji do usługi. Nie wolno traktować planu jako przeprowadzonej oceny.
+
+Na koniec grupa wymienia dwie okoliczności, które powinny doprowadzić do zmiany pierwotnego harmonogramu: pojawienie się nowego niepokojącego objawu albo wycofanie zgody. Dodaje trzecią okoliczność organizacyjną, na przykład brak potwierdzonego przygotowania stanowiska. W każdej sytuacji wyjaśnia, dlaczego bezpieczeństwo i autonomia osoby mają pierwszeństwo przed realizacją rezerwacji. Prowadzący sprawdza poprawność zapisu, nie wymaga odgrywania objawu ani badania osoby. Wniosek z ćwiczenia dotyczy wyłącznie zdolności rozróżnienia etapów dokumentacji i odpowiedzialnej organizacji usługi. Nie stanowi potwierdzenia jakości techniki masażu, skuteczności klinicznej ani spełnienia wymagań dla konkretnej placówki.
+
 ## Pytania utrwalające
 
 1. Dlaczego deklarowany dobry stan zdrowia nie jest wynikiem badania?
@@ -102,7 +173,11 @@ Nie są to pytania w działającym H5P. Projekt pakietu i walidacja Moodle pozos
 1. NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN; znaczenie ograniczeń dowodów i bezpieczeństwa.
 2. WHO. [Key resources on hand hygiene](https://www.who.int/campaigns/world-hand-hygiene-day/key-resources-on-hand-hygiene), EN; materiały metodyczne do wglądu, nie kopiowano plików.
 3. Rzecznik Praw Pacjenta. [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych), PL.
-4. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL. Źródła sprawdzono 26.12.2026.
+4. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL. 
+5. Rzecznik Praw Pacjenta. Prawo do poszanowania intymności i godności. https://www.gov.pl/web/rpp/prawo-do-poszanowania-intymnosci-i-godnosci, PL.
+6. WHO. Hand hygiene in outpatient and home-based care and long-term care facilities. 2012. https://www.who.int/publications/i/item/9789241503372, EN; odsyłacz bez kopiowania dokumentu.
+
+Źródła sprawdzono 26.12.2026.
 
 ---
 
