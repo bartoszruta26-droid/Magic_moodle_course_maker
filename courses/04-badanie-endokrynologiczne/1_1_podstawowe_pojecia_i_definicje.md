@@ -826,3 +826,23 @@ Poniższe pozycje stanowią punkt wyjścia do pogłębiania wiedzy. W praktyce k
 ## 22. Kluczowe przesłanie
 
 Rzetelna endokrynologia zaczyna się od precyzyjnych pojęć. Hormon nie działa w oderwaniu od receptora, narządu docelowego, mechanizmu regulacji i całego organizmu. Wynik laboratoryjny nie zastępuje pacjenta, a terminologia nie może zastępować rozumowania klinicznego. Właściwe rozumienie podstawowych definicji stanowi fundament bezpiecznego badania, dobrej komunikacji i odpowiedzialnej współpracy między zawodami medycznymi.
+
+
+## 23. Pracownia interaktywna – gdzie w łańcuchu sygnału znajduje się obserwacja?
+
+W ćwiczeniu posługujemy się symbolem H oznaczającym umowny hormon oraz fikcyjnymi informacjami, które nie pochodzą z badań pacjentów. Celem jest odróżnianie źródła, transportu, receptora i efektu biologicznego, bez ustalania rozpoznania lub decyzji terapeutycznej. [OpenStax, Anatomy and Physiology 2e, §17.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones) opisuje zależność między receptorem a dalszymi mechanizmami odpowiedzi. Konkretne szlaki różnią się zależnie od hormonu, receptora i komórki; np. [Endotext: The Insulin Receptor and Its Signal Transduction Network](https://www.ncbi.nlm.nih.gov/sites/books/NBK378978/) przedstawia zróżnicowane efekty działania insuliny, nie tylko transport glukozy.
+
+| Karta | Informacja modelowa | Właściwa granica wniosku |
+|---|---|---|
+| S1 | Komórka A uwolniła mediator H. | Obserwacja wydzielania; nie potwierdza odpowiedzi tkanki B. |
+| S2 | H wykryto w krążeniu. | Informacja o stężeniu, nie bezpośredni pomiar aktywności wszystkich tkanek. |
+| S3 | Model komórki nie ma receptora H. | Brak wskazanego swoistego mechanizmu rozpoznania; nie rozpoznajemy choroby. |
+| S4 | H związał receptor, ale w modelu brak opisanej odpowiedzi. | Należy odróżnić wiązanie od dalszej aktywacji; brak obserwacji to nie dowód braku efektu. |
+| S5 | Dwie komórki z różnymi mechanizmami wewnętrznymi reagują różnie. | Nie można utożsamiać wszystkich efektów jednego hormonu. |
+| S6 | W jednym raporcie podano wynik całkowity, w drugim frakcję wolną. | Nie traktuj parametrów jako tej samej wielkości; sprawdź nazwę oznaczenia i metodę. |
+
+Uczestnik wybiera po jednej karcie dotyczącej stężenia i odpowiedzi, wskazuje oddzielnie to, co zaobserwowano, oraz to, czego nie zmierzono. Prowadzący ocenia poprawność rozróżnienia, a nie trafność hipotetycznej diagnozy. Jeżeli w opisie występują rzeczywiste niepokojące objawy, priorytetem jest odpowiednia pomoc, nie odtwarzanie modelu.
+
+[H5P: sygnał hormonalny i odpowiedź](h5p/01_01_sygnal_i_odpowiedz.h5p) (640443 B) zawiera klikalną mapę czterech pojęć, cztery wybierane grafiki schematyczne, animację GIF sygnału przemieszczającego się od źródła do receptora i wyodrębnionego symbolu odpowiedzi (4 klatki, 3,2 s, bez zapętlenia), trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: wydzielanie → transport → rozpoznanie przez swoisty receptor → mechanizmy odpowiedzi. Grafika nie przedstawia przejścia hormonu do wnętrza komórki w każdym szlaku, jego kinetyki ani ilościowego pomiaru efektu. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę, nie renderer, dostępność interakcji ani import Moodle. Pracownia do recenzji klinicznej i dydaktycznej.
+
+Źródła uzupełniające (EN, odczyt 26.12.2026): [OpenStax §17.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones) oraz [Endotext – receptor insulinowy](https://www.ncbi.nlm.nih.gov/sites/books/NBK378978/). Odsyłacze wskazują materiały publicznie dostępne; nie kopiowano ich rycin.

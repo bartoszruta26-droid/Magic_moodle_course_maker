@@ -16,6 +16,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Pojęcia: gruczoł dokrewny, komórka endokrynna, narząd docelowy, receptor hormonalny
 - Sygnalizacja endokrynna, parakrynna, autokrynna i neuroendokrynna
 - Endokrynopatia, niedoczynność, nadczynność i oporność hormonalna
+- [H5P: sygnał hormonalny i odpowiedź](h5p/01_01_sygnal_i_odpowiedz.h5p) (do pilotażu)
 
 ### 1.2. Anatomia i fizjologia układu hormonalnego
 - Gruczoły dokrewne: lokalizacja i funkcje
