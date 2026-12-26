@@ -129,6 +129,32 @@ Przygotuj jednozdaniowy wynik z mianownikiem, drugie zdanie opisujące niepełno
 W ostatniej rundzie jeden uczestnik odgrywa autorstwo fikcyjnej notatki, a drugi sprawdza zapis czasu, mianownika i warunków. W razie pomyłki zachowujemy historię korekty i podajemy prawidłowe działanie. Punktacja po 0–2 za poprawne mianowniki, obliczenia, odróżnienie obserwacji od wniosku przyczynowego i właściwy zakres przekazania. Wynik poniżej 6/8 oznacza konieczność powtórzenia kart, a wskazanie niedozwolonego zabiegu wymaga ponownego omówienia granic kompetencji niezależnie od punktacji.
 
 
+## 11. Pracownia VI — cel osoby a łatwo mierzalny wskaźnik
+
+[WHO – Rehabilitation](https://www.who.int/news-room/fact-sheets/detail/rehabilitation) [8] opisuje rehabilitację jako działanie ukierunkowane na funkcjonowanie człowieka w jego otoczeniu. Nie należy utożsamiać celu osoby z wynikiem pomiaru jednego parametru. Z kolei [NICE NG197, 1.2.9–1.2.14](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11) [9] dotyczy wspólnego podejmowania decyzji, także możliwości rezygnacji z interwencji. Wykorzystujemy te źródła do ćwiczenia przejrzystej komunikacji. Nie przeprowadzamy rzeczywistych prób ruchowych, nie układamy programów leczenia, nie określamy technik manualnych, dawkowania ani wskazań dla indywidualnych osób.
+
+Każdy zespół dostaje kartę z trzema polami: opis czynności istotnej dla osoby, dostępne obserwacje i dodatkowy kontekst. Student przeformułowuje wynik w neutralne pytanie do odpowiednio uprawnionego zespołu. Jeżeli informacje nie odpowiadają na pytanie o funkcjonowanie albo zmienił się cel, nie uzupełnia ich przewidywaniami. Prowadzący ocenia wyłącznie czytelność opisu i rozpoznanie ograniczeń, a nie trafność doboru terapii.
+
+| Karta | Fikcyjna sytuacja | Modelowa interpretacja |
+| --- | --- | --- |
+| C1 | Zapisano dłuższy czas wykonywania czynności, lecz osoba potrzebowała więcej pomocy. | Czas nie opisuje samodzielności; zachować oba pola. |
+| C2 | Zapisano krótszy czas, ale osoba wskazuje mniejszą uciążliwość. | Nie utożsamiać krótszego czasu z pogorszeniem; opisać cel i kontekst. |
+| C3 | Zespół porównuje wynik wykonany z pomocą z wynikiem bez pomocy. | Warunki różnią się, nie przypisywać różnicy jednej interwencji. |
+| C4 | Osoba zmieniła priorytet z pracy domowej na udział w spotkaniu. | Wyraźnie oznaczyć nowy cel; poprzedniego nie uznawać automatycznie za nieosiągnięty. |
+| C5 | Wykonanie opisano wyłącznie w cichym miejscu, a cel dotyczy zatłoczonego otoczenia. | Nie uogólniać jednego kontekstu na drugi. |
+| C6 | W fikcyjnej karcie zapisano odmowę dalszego kontaktu. | Uszanować decyzję, odróżnić ją od wyniku funkcjonalnego; ewentualne potrzeby zdrowotne przekazać właściwej roli zgodnie z zasadami. |
+
+### 11.1. Rachunek porównywalności
+
+W dwudziestu fikcyjnych kartach zaplanowano ponowną rozmowę o celu. Osiemnaście zawiera zapis tej rozmowy, czternaście potwierdza niezmieniony cel, a spośród tych czternastu dwanaście zawiera porównywalny opis warunków. Wszystkie grupy są zagnieżdżone. Student oblicza kolejno: kompletność rozmów 18/20 = 90%, udział kart nadal z tym samym celem wśród zapisanych rozmów 14/18 ≈ 77,8%, udział porównywalnych kart wśród kart o tym samym celu 12/14 ≈ 85,7%, a wśród wszystkich 12/20 = 60%. Żaden wynik nie przedstawia skuteczności zabiegu. Gdy ktoś poda 85,7% jako odsetek wszystkich kart, należy poprawić mianownik i dopisać, czego pozostałe karty nie pozwalają ustalić.
+
+Na zakończenie student sporządza krótki protokół korekty fikcyjnego raportu: wskazuje cel, opis warunków, rzeczywiście zmierzone lub odnotowane wartości oraz pytanie wymagające profesjonalnej oceny. Jeśli cel zmieniono, dokumentuje rozbieżność bez wydawania negatywnej oceny osoby. Po jednym punkcie za każde pole i dwa za prawidłowe mianowniki. Zaliczenie ćwiczenia nie nadaje uprawnień medycznych. Dodatkowo każdy zespół sprawdza, czy opisana karta nie sugeruje, że odmowa jest niepowodzeniem terapeutycznym. To odrębna kontrola szacunku dla decyzji i jakości dokumentacji.
+
+
+### 11.2. Korekta niejednoznacznego zapisu
+
+Porównaj zdania „osoba potrzebowała pomocy przy czynności” i „zmienił się czas jej wykonania”. Pierwsze nie określa zakresu pomocy, drugie nie określa kierunku zmiany. Poproś o doprecyzowanie wyłącznie w ramach fikcyjnej karty, na podstawie danych przekazanych przez prowadzącego; nie dopisuj odpowiedzi samodzielnie. Brak danych pozostaje brakiem, nie wartością zerową. Obserwator wskazuje każdą nieuprawnioną interpretację i proponuje jedno przejrzyste zdanie zastępujące ją w raporcie.
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Low back pain and sciatica in over 16s: assessment and management. NG59, zalecenie 1.2.7. [NICE](https://www.nice.org.uk/guidance/NG59/chapter/Recommendations).
@@ -139,5 +165,8 @@ W ostatniej rundzie jeden uczestnik odgrywa autorstwo fikcyjnej notatki, a drugi
 6. International Federation of Orthopaedic Manipulative Physical Therapists. International Framework for Examination of the Cervical Region for potential of vascular pathologies of the neck prior to OMT Intervention. 2020, uzupełnienie 2023. [IFOMPT](https://www.ifompt.org/news-resources/resources/frameworks-research-and-clinical-resources/).
 
 7. National Center for Complementary and Integrative Health. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN, dostęp 26.12.2026.
+
+8. WHO. [Rehabilitation](https://www.who.int/news-room/fact-sheets/detail/rehabilitation), EN, dostęp 26.12.2026.
+9. NICE. [Shared decision making, NG197, 1.2.9–1.2.14](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11), EN, dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału.
 
 Stan weryfikacji źródeł: 24.12.2026; NICE i WHO ponownie oraz NCCIH 26.12.2026. Recenzja niezależna i próba importu Moodle pozostają otwarte.
