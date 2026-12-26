@@ -1,0 +1,71 @@
+::N1031_A01::Pięć wierszy A11–A15 zawiera E101, E102, E103, kopię E101 oraz brak E. Ile znanych odrębnych identyfikatorów E? {
+=3#Tak. Liczymy trzy różne identyfikatory E.
+~5#Nie. Pięć to liczba wierszy.
+~4#Nie. Cztery to liczba dokumentów D.
+}
+
+::N1031_A02::A14 jest identyczną kopią A11. Co można stwierdzić? {
+=Nie zwiększa liczby odrębnych egzemplarzy ani dokumentów.#Tak. Kopię ujmujemy w liczbie wierszy, nie zasobów.
+~Tworzy nowy egzemplarz.#Nie. Powtórzenie nie tworzy nowej jednostki.
+~Potwierdza sprawność zasobu.#Nie. Kopia dokumentu niczego takiego nie dowodzi.
+}
+
+::N1031_A03::D4 dotyczy typu T2, ale brak identyfikatora E. Jak sklasyfikować? {
+=Dokument typu bez potwierdzonego egzemplarza.#Tak. Typ nie identyfikuje jednostki.
+~Dokument E103, bo ma ten sam typ.#Nie. Brak dowodu powiązania z E103.
+~Nowy egzemplarz E104.#Nie. Identyfikatora nie wolno wymyślać.
+}
+
+::N1031_B01::B3 opisuje zdarzenie dnia 2, lecz został wpisany dnia 3 po B4. Jaki wniosek? {
+=Czas wpisu i zdarzenia są różnymi osiami.#Tak. Odtwórz obie kolejności osobno.
+~B3 jest najnowszym zdarzeniem.#Nie. B3 opisuje dzień 2.
+~B4 został wykonany, bo wpisano go wcześniej.#Nie. Kolejność wpisu nie dowodzi wykonania.
+}
+
+::N1031_B02::W danych dostępnych do dnia 3 godz. 09.30 są B1, B2 i B4. Co odnotować? {
+=Ostatni opis lokalizacji L1, plany L2 i L3 bez dostępnego odbioru.#Tak. B3 nie jest jeszcze dostępny.
+~Potwierdzony odbiór L2 z B3.#Nie. B3 wpisano dopiero o 10.00.
+~Potwierdzony odbiór L3.#Nie. B4 to propozycja.
+}
+
+::N1031_B03::Po odnotowaniu B3, a przy braku odbioru L3, jaki stan zapisu? {
+=Odnotowano odbiór L2; propozycja L3 pozostaje niepotwierdzona.#Tak. Odbiór i dalsza propozycja są rozdzielne.
+~L3 potwierdzony.#Nie. Brak dokumentu odbioru.
+~Fizyczne położenie E201 zawsze L2.#Nie. Zapis odbioru nie dowodzi każdego późniejszego położenia.
+}
+
+::N1031_C01::R2 dotyczy E302, ale status wersji nieustalony. Jaki zapis? {
+=Jednoznaczne przypisanie, aktualność nieustalona.#Tak. Tożsamość nie rozstrzyga wersji.
+~Dokument na pewno aktualny.#Nie. Brak podstawy do takiego potwierdzenia.
+~Dokument na pewno nieaktualny.#Nie. Nieustalone nie oznacza nieaktualne.
+}
+
+::N1031_C02::R5 zawiera E305, ale jest w folderze E304. Co wynika? {
+=Nie ma podstawy do przypisania go E304.#Tak. Niezgodność wymaga wyjaśnienia.
+~Folder zmienia identyfikator.#Nie. Miejsce przechowywania nie zmienia treści.
+~Oba egzemplarze są identyczne.#Nie. Wspólne miejsce nie dowodzi tożsamości.
+}
+
+::N1031_C03::W E301 wpis aktywny w ewidencji. Co to potwierdza? {
+=Status rekordu, nie stan techniczny.#Tak. To ćwiczenie o dokumentacji.
+~Sprawność urządzenia.#Nie. Status ewidencyjny nie jest oceną techniczną.
+~Dopuszczenie do konkretnego użycia.#Nie. Karta nie nadaje uprawnień.
+}
+
+::N1031_D01::Dzień 1 zawiera 6 różnych E na 8 w populacji i 2 kopie. Pokrycie? {
+=75%#Tak. 6/8 odrębnych identyfikatorów.
+~100%#Nie. Osiem wierszy obejmuje kopie.
+~50%#Nie. 50% dotyczy jednoznacznego pola lokalizacji w całej populacji.
+}
+
+::N1031_D02::Dzień 2\: 7 dostępnych kart, 4 jednoznaczne lokalizacje. Odsetek wśród dostępnych? {
+=około 57,1%#Tak. 4/7 dostępnych kart.
+~50%#Nie. 50% to 4/8 wszystkich w populacji.
+~87,5%#Nie. 87,5% to pokrycie spisu.
+}
+
+::N1031_D03::Między dniami pokrycie wzrosło, a jednoznaczne lokalizacje pozostały 4. Jaki wniosek? {
+=Poprawiło się pokrycie dokumentacją; 4/8 całej populacji bez zmiany.#Tak. Wskaźniki odnoszą się do dokumentów i jednostek.
+~Ubyło urządzeń.#Nie. Wydruk nie rozstrzyga fizycznego stanu zasobów.
+~Wszystkie zasoby stały się sprawne.#Nie. Nie przeprowadzano oceny technicznej.
+}
