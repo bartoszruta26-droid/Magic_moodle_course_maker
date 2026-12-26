@@ -156,10 +156,40 @@ Zapisuj minimum danych potrzebnych do analizy. Nie wpisuj prawdziwych nazwisk an
 
 Rubryka oceny (0–2 pkt w każdym kryterium): poprawne wskazanie faktów; rozróżnienie godności i oceny czynu; adekwatność alternatyw; rzetelne i zrozumiałe uzasadnienie; wykonalny sposób sprawdzenia wyniku. Maksimum 10 punktów; rubryka jest formacyjna i nie zastępuje systemu oceniania całego kursu.
 
+## 10. Pracownia: równość dostępu do informacji i decyzji
+
+Celem pracowni jest odróżnienie formalnego zaproszenia od rzeczywistej możliwości udziału. Konwencja ONZ o prawach osób niepełnosprawnych w art. 9 odnosi dostępność także do informacji i komunikacji, zaś art. 21 uwzględnia rozmaite sposoby porozumiewania się [4–5]. Są to zobowiązania państw-stron; ustalenie konkretnych obowiązków danej instytucji wymaga odrębnej analizy prawa krajowego. Na zajęciach stosujemy je jako punkt odniesienia do projektowania włączających spotkań. Nie będziemy symulować niepełnosprawności ani oceniać sprawności uczestników.
+
+**Instrukcja pracy:** wylosuj fikcyjną kartę, wskaż barierę, zapisz pytanie o preferencje, przygotuj dwa rozwiązania i mierzalne kryterium sprawdzenia. Porównaj propozycję z modelowym rozwiązaniem. Jeśli uczestnik nie chce odpowiadać na głos, zapewnij możliwość pracy pisemnej. Oceniamy argument, a nie osobistą historię.
+
+| Karta | Zdarzenie | Zadanie dla zespołu |
+|---|---|---|
+| A | Film instruktażowy bez napisów | Zaproponuj równoważny sposób poznania treści i odpowiedzi. |
+| B | Formularz przyjmuje odpowiedzi wyłącznie w formie rozmowy telefonicznej | Zmień sposób zgłoszenia, zachowując potrzebne informacje. |
+| C | Materiał PDF zawiera tylko skan obrazów bez tekstu | Zaplanuj dostępny dokument lub równoważną wersję tekstową. |
+| D | Osoba odpowiada wolniej za pomocą wybranego narzędzia komunikacji | Zaprojektuj czas i organizację dyskusji. |
+| E | Uczestnika poinformowano o głosowaniu dopiero po jego zakończeniu | Odróżnij korektę informacji od przywrócenia możliwości współdecydowania. |
+| F | Kierownik wymaga publicznego uzasadnienia każdej potrzeby dostępności | Zaproponuj dyskretny kontakt i ustalenie minimum informacji. |
+
+**Klucz do kart.** A: napisy lub rzetelna transkrypcja z opisem informacji wizualnych; jeśli uczestnictwo obejmuje debatę, zadbaj również o dostępny kanał zadawania pytań. B: zaproponuj tekstowy formularz dostępny w alternatywnym terminie; sprawdź, czy zgłoszenie trafia do tego samego rejestru. C: udostępnij dokument z poprawną strukturą nagłówków i czytelnym tekstem, sprawdzając kolejność odczytu; automatyczne rozpoznanie tekstu może wymagać korekty. D: ustal z uczestnikiem sposób komunikacji, pozostaw czas, nie zakładaj, że osoba towarzysząca ma prawo odpowiadać w jego imieniu. E: podanie wyniku nie zastępuje dostępu do procesu; rozważ możliwość ponownego rozpatrzenia decyzji w granicach właściwych procedur. F: nie żądaj publicznej prezentacji stanu zdrowia; zapytaj o potrzebne rozwiązanie i odnotuj wyłącznie dane konieczne do jego zapewnienia.
+
+### Interaktywna infografika i ćwiczenie decyzyjne
+
+[Otwórz pakiet H5P — Godność i dostępność: cztery decyzje](h5p-01/mapa_godnosci_i_dostepnosci.h5p).
+
+Pakiet zawiera autorską klikaną infografikę z czterema polami, ręczne porównanie czterech etapów, krótką animację GIF (4 klatki, 3,2 sekundy, jednokrotne odtworzenie) oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: najpierw opisz przeszkodę, następnie zapytaj o preferencje, porównaj wykonalne możliwości, a wreszcie sprawdź rzeczywisty udział. Osoba korzystająca z samego tekstu wykonuje dokładnie te same karty A–F. Pakiet zawiera wyłącznie autorskie ilustracje i pytania; ZIP i ścieżki zasobów podlegają kontroli technicznej, natomiast import, odtwarzanie i test dostępności w Moodle wymagają osobnego sprawdzenia.
+
+**Sprawdzenie efektu.** Wymyślony organizator zarejestrował 12 zgłoszeń potrzeb dostępności, na 9 odpowiedział przed wydarzeniem. Oblicz odsetek odpowiedzi na czas: 9/12 × 100% = 75%. Pozostałe trzy wymagają wyjaśnienia, a sama odpowiedź nie dowodzi usunięcia bariery. Nie utożsamiaj liczby zgłoszeń z liczbą osób. W kolejnym fikcyjnym przykładzie pięć osób przesłało łącznie dziewięć zgłoszeń: oba mianowniki odpowiadają różnym pytaniom i nie wolno ich zamieniać. Zaplanuj dwa wskaźniki: odpowiedzi udzielone w terminie oraz rozwiązania potwierdzone przez zainteresowanych. Brak odpowiedzi osoby na ankietę nie jest automatycznie zgodą ani dowodem zadowolenia. 
+
+**Kryterium zakończenia pracowni:** uczestnik potrafi wskazać konkretną barierę, propozycję działania i sposób sprawdzenia rezultatu bez naruszania prywatności. W sytuacji faktycznego sporu o prawa trzeba skierować sprawę do właściwego specjalisty, nie rozstrzygać jej na podstawie fikcyjnego zadania.
+
 ## Bibliografia i zakres wykorzystania źródeł
 
 1. Dykasteria Nauki Wiary. Deklaracja *Dignitas infinita* o godności człowieka. 2 kwietnia 2024; zwłaszcza nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
 2. Kościół katolicki. Katechizm Kościoła Katolickiego. Nr 1954–1960, Prawo naturalne. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html).
 3. Kościół katolicki. Katechizm Kościoła Katolickiego. Nr 1929–1933, poszanowanie osoby ludzkiej. [Tekst oficjalny](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html).
 
-Dostęp do źródeł sprawdzono 23 grudnia 2026 r. Przykłady, schemat, rubryka i karta pracy są autorskim opracowaniem dydaktycznym, a nie fragmentem dokumentów kościelnych. Materiał wymaga niezależnego przeglądu merytorycznego i sprawdzenia wyświetlania przy imporcie do Moodle przed publikacją.
+4. ONZ. Convention on the Rights of Persons with Disabilities, art. 9, dostępność. [Oficjalny tekst EN](https://www.un.org/disabilities/documents/convention/convention_accessible_pdf.pdf#page=8).
+5. ONZ. Convention on the Rights of Persons with Disabilities, art. 21, komunikacja i informacja. [Oficjalny tekst EN](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html).
+
+Źródła 1–3 sprawdzono 23 grudnia 2026 r., źródła 1, 4–5 ponownie lub po raz pierwszy 26 grudnia 2026 r. Odsyłacze prowadzą do tekstów urzędowych; nie pobierano materiałów zewnętrznych. Przykłady, schemat, rubryka i karta pracy są autorskim opracowaniem dydaktycznym, a nie fragmentem dokumentów kościelnych. Materiał wymaga niezależnego przeglądu merytorycznego i sprawdzenia wyświetlania przy imporcie do Moodle przed publikacją.
