@@ -8,7 +8,7 @@
 // MoodleDocs — https://docs.moodle.org/403/en/GIFT
 // Źródła odszukane 24.12.2026. Nie oceniać osobistych przekonań.
 // Audyt 26.12.2026: 20 zachowanych identyfikatorów; 12 zmienionych scenariuszy i dystraktorów, usunięto cykliczny układ poprawnych odpowiedzi. Konfiguracja tasowania, próg i import wymagają weryfikacji.
-
+// Drugi audyt: 6 scenariuszy (11–15, 19), bardziej prawdopodobne dystraktory; WR05-12 sprawdza autonomię i samowystarczalność rozumu wg Fides et ratio 75. Zachowano wszystkie identyfikatory oraz pozycje poprawnych odpowiedzi.
 
 ::WR05-01 Interpretacja historii::Referat określa średniowieczne dzieło mianem modelu dialogu, lecz nie znajduje tego terminu u autora. Jak poprawić przypis? {
 ~Zostawić nazwę modelu jako parafrazę autora bez wskazania miejsca#Parafraza wymaga podstawy w określonym fragmencie.
@@ -80,39 +80,39 @@
 ~Przytoczyć plan weryfikacji jako zrealizowany eksperyment#Plan nie jest wynikiem pomiaru.
 }
 
-::WR05-11 Fideizm::Uczestnik zakazuje sprawdzania źródła relacji, powołując się na wiarę. Jak odpowiedzieć w świetle Fides et ratio? {
-=Uszanować przekonanie i zachęcić do oceny świadectwa#Wiara nie wyklucza rozumnego badania.
-~Uznać wiarę za zawsze irracjonalną#To nadmierne uogólnienie.
-~Przyjąć relację za fakt z samego zakazu#Zakaz nie jest przesłanką.
-~Nadać wszystkim źródłom równą wagę#Wymagają oceny wiarygodności.
+::WR05-11 Fideizm::W dyskusji o wierze jedna osoba uznaje, że tekst objawiony jest dla niej źródłem prawdy, lecz druga twierdzi, że z tego powodu nie wolno badać spójności komentarza do tekstu. Która odpowiedź odpowiada rozróżnieniu w KKK 156–159 i Fides et ratio? {
+=Odróżnić podstawę aktu wiary od racjonalnej analizy komentarza i jego argumentów#Przyjęcie określonej podstawy wiary nie usuwa potrzeby rozumienia jej treści.
+~Uzasadnić obowiązek analizy komentarza przez twierdzenie, że objawienie jest ważne dopiero po empirycznej weryfikacji każdej jego treści#Zmienia to charakter podstawy aktu wiary opisany w KKK 156.
+~Odczytać komentarz jako interpretację z założenia równie pewną jak sam tekst objawiony#Nie odróżnia stopnia i rodzaju uzasadnienia komentarza.
+~Ograniczyć ocenę do sprawdzenia, czy komentarz wydano w oficjalnej publikacji#Status wydania pomaga w atrybucji, ale nie zastępuje analizy argumentu.
 }
 
-::WR05-12 Racjonalizm::Dwie osoby spierają się o twierdzenie, którego żadna z nich jeszcze nie uzasadniła. Jedna wnioskuje z tego, że twierdzenie jest fałszywe. Jak odpowiedzieć? {
-~Uznać twierdzenie za niepodważalne właśnie dlatego, że nikt go nie dowiódł#To przenosi brak wiedzy na nieuzasadnioną pewność.
-=Odróżnić brak potwierdzenia od dowodu fałszu i wskazać potrzebę adekwatnej argumentacji#Stan wiedzy nie jest automatycznie stanem rzeczy.
-~Traktować każdą przyszłą przesłankę za równie wiarygodną#Dowody i argumenty wymagają oceny.
-~Przypisać rozmówcy prawdziwość twierdzenia, jeśli deklaruje pewność#Pewność jednostki nie rozstrzyga prawdziwości.
+::WR05-12 Racjonalizm::Student czyta Fides et ratio 75. Pisze, że samodzielna praca rozumu oznacza uznanie każdego pytania o objawienie za bezsensowne. Która korekta najlepiej odpowiada źródłu? {
+~Zrezygnować z metod właściwych filozofii zawsze, gdy rozważane jest zagadnienie religijne#Dokument nie przekreśla uprawnionej autonomii metody.
+=Odróżnić uprawnioną autonomię filozofii od tezy o pełnej samowystarczalności rozumu, a konkretne twierdzenie ocenić na podstawie argumentów#Fides et ratio 75 różnicuje te stanowiska.
+~Zastąpić uzasadnienie filozoficzne argumentem z autorytetu w każdej dyskusji z rozmówcą nieznającym tradycji#To nie odpowiada odrębności przesłanek i metod.
+~Zrównać autonomię metody z niezależnością każdej tezy od oceny jej konsekwencji etycznych#Zakres poznania metodycznego nie rozstrzyga wszystkich kwestii etycznych.
 }
 
-::WR05-13 Scjentyzm::Ktoś mówi, że sens mają wyłącznie twierdzenia mierzalne. Jak zbadać tę zasadę? {
-~Dodać ją do tabeli pomiarów#To nie wartość pomiarowa.
-~Odrzucić każdą naukę#Krytyka scjentyzmu nie oznacza odrzucenia badań.
-=Rozpoznać założenie filozoficzne i zapytać o jego uzasadnienie#Nie jest wynikiem pojedynczego pomiaru.
-~Ocenić charakter rozmówcy#Nie analizuje to tezy.
+::WR05-13 Scjentyzm::Autor raportu stwierdza, że metoda pomiarowa nie ma narzędzia do rozstrzygania wartości moralnej czynu. Recenzent wnioskuje, że wartości moralne nie mogą istnieć. Jak rozpoznać przejście między tymi zdaniami? {
+~Uznać oba zdania za wnioski tej samej metody, jeśli pomiar wykonano dokładnie#Dokładność pomiaru nie rozszerza automatycznie jego zakresu.
+~Potraktować brak narzędzia pomiarowego jako wystarczające uzasadnienie prawdziwości każdego sądu moralnego#Przekroczenie zakresu pomiaru nie potwierdza dowolnej alternatywnej tezy.
+=Rozpoznać pierwsze zdanie jako ograniczenie metody, drugie jako dodatkowe stanowisko filozoficzne wymagające własnego uzasadnienia#Krytyka scjentyzmu dotyczy nieuprawnionego rozszerzenia zakresu metody.
+~Przypisać każde twierdzenie o ograniczeniu metody stanowisku negującym wartość nauki#Uznanie granic metody może być elementem jej rzetelnego stosowania.
 }
 
-::WR05-14 Kontrargument::Autor eseju przypisuje oponentowi tezę, której nie wypowiedział. Co poprawić? {
-~Wybrać jeszcze słabszą tezę#Pogłębia problem.
-=Zrekonstruować rzeczywisty argument ze źródła i odpowiedzieć na niego#Rzetelność wymaga uczciwej rekonstrukcji.
-~Usunąć wszystkie różnice#Nie musimy pozorować zgody.
-~Policzyć zwolenników#Nie rozwiązuje sporu logicznego.
+::WR05-14 Kontrargument::W źródle oponent akceptuje obserwacje, ale kwestionuje interpretację. Student streszcza to jako zakwestionowanie obserwacji i odpowiada nowymi pomiarami. Co powinien zmienić? {
+~Zachować odpowiedź, ponieważ dodatkowy pomiar zawsze rozstrzyga o interpretacji#Może wspierać interpretację, lecz trzeba podać sporne założenie i związek z danymi.
+=Odtworzyć akceptowane obserwacje i rzeczywiście kwestionowaną interpretację, a następnie odpowiedzieć na jej uzasadnienie#Odpowiedź powinna odnosić się do rzeczywistej tezy rozmówcy.
+~Przyjąć, że skoro oponent uznaje dane, musi akceptować każdą ich interpretację#Zgoda co do obserwacji nie rozstrzyga wszystkich modeli i wniosków.
+~Zmienić jedynie tytuł odpowiedzi na pytanie o interpretację, bez analizy przesłanek#Sama zmiana nazwy nie naprawia nieadekwatnego argumentu.
 }
 
-::WR05-15 Pozorna sprzeczność::Dwa teksty używają słowa natura w różnych znaczeniach. Co zrobić przed orzeczeniem sprzeczności? {
-~Założyć identyczność znaczeń z pisowni#Wyraz może mieć wiele znaczeń.
-~Wykluczyć sprzeczność bezwarunkowo#Rzeczywisty spór może pozostać.
-~Ominąć definicje#Są tu kluczowe.
-=Ustalić znaczenia, zakres i dokładne sądy#Sprzeczność dotyczy sądów w tym samym znaczeniu.
+::WR05-15 Pozorna sprzeczność::Jeden autor używa słowa natura w znaczeniu zjawisk przyrodniczych, drugi w rozważaniu o ludzkim dobru i działaniu. Jak sprawdzić, czy ich twierdzenia są sprzeczne? {
+~Sprowadzić obie wypowiedzi do wspólnej ogólnej kategorii natury i ocenić zgodność na podstawie słowa#Wspólny termin nie gwarantuje identycznego przedmiotu sądu.
+~Przyjąć brak sprzeczności na podstawie różnych dziedzin bez sprawdzenia treści twierdzeń#Odrębne metody nie wykluczają rzeczywistego sporu.
+~Zbadać tylko poprawność definicji pierwszego autora i przenieść ją na drugi tekst#Nie uwzględnia znaczenia terminu w drugim źródle.
+=Odtworzyć znaczenia i dokładne twierdzenia obu tekstów, a następnie sprawdzić, czy ich zakresy oraz sądy faktycznie są przeciwstawne#Rozróżnienie sensów zapobiega zarówno pozornej sprzeczności, jak i pozornej zgodzie.
 }
 
 ::WR05-16 Korekta źródła::W przypisie w eseju student odkrywa jedynie późniejszy komentarz zamiast przytoczonej tezy dawnego autora. Co zrobić? {
@@ -136,11 +136,11 @@
 =W tym przypadku wykazano zgodność; inne przypadki wymagają odrębnego sprawdzenia#Wniosek odpowiada zakresowi przesłanek.
 }
 
-::WR05-19 Etyka oceny::Prowadzący chce oceniać osobiste deklaracje światopoglądowe zamiast pracy. Jakie kryterium jest właściwe? {
-~Nagradzać lojalność wobec prowadzącego#To nie ocena akademicka.
-=Ocenić źródła, argumentację i spełnienie zadania bez oceniania sumienia#Kurs weryfikuje umiejętności.
-~Odstąpić od oceny argumentów#Można oceniać je z szacunkiem.
-~Żądać osobistych historii#Nie są konieczne.
+::WR05-19 Etyka oceny::Dwie osoby przedstawiają różne stanowiska filozoficzne. Pierwsza rzetelnie dokumentuje źródła i ograniczenia, druga zgadza się z prowadzącym, ale nie przedstawia uzasadnienia. Co powinno przesądzać o ocenie pracy? {
+~Stopień zgodności wniosku z przekonaniami prowadzącego, jeśli oba teksty mają podobną długość#Podobna objętość nie zastępuje kryteriów merytorycznych.
+=Zastosowanie tej samej rubryki: wierność źródłom, argumentacja, kontrargument i granica wniosku#Oceniamy wykonanie zadania, nie osobiste przekonania.
+~Jedynie liczba źródeł, bez sprawdzenia ich związku z argumentem#Ilość odsyłaczy nie dowodzi rzetelności rozumowania.
+~Wyłącznie styl i uprzejmość wypowiedzi, bez uwzględnienia źródeł i racji#Kultura dialogu jest istotna, lecz nie zastępuje jakości argumentu.
 }
 
 ::WR05-20 Synteza końcowa::Który zestaw elementów najlepiej odróżnia samodzielną syntezę od kompilacji? {
