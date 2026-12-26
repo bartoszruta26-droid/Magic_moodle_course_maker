@@ -201,6 +201,150 @@ Zweryfikowane publiczne metadane 26.12.2026; nagrań nie odtwarzano i nie potwie
 
 Przed wykorzystaniem na zajęciach prowadzący sprawdza aktualność źródeł, dostępność mediów i poprawność merytoryczną. Wszystkie ćwiczenia są autorskimi fikcyjnymi modelami tekstowymi.
 
+
+### 2.10.5.2. 🗣️ Głos osoby, relacja obserwatora i odpowiedź zastępcza: nie wymieniaj źródeł bez zaznaczenia
+
+**Cel:** uczestnik potrafi odróżnić autora wypowiedzi od osoby technicznie zapisującej odpowiedź, opis obserwowalnego zdarzenia od interpretacji cudzej perspektywy oraz odpowiedź zastępczą od samooceny. Po zakończeniu utworzy kartę porównawczą dwóch fikcyjnych rozmów i uzasadni, które zapisy można rozważać razem, a które muszą pozostać osobne. Uzupełniamy poprzednią pracownię zmiany znaczenia odpowiedzi: nawet przy niezmienionym pytaniu zmiana źródła odpowiedzi może prowadzić do zmiany sensu wyniku. Nie przeprowadzamy rzeczywistych wywiadów ani pomiarów, nie korzystamy z własnych doświadczeń zdrowotnych. Karty dotyczą wymyślonej wystawy i katalogu papierowych znaków, a nie osób rzeczywistych, objawów, terapii lub stanu klinicznego.
+
+#### A. Teoria: trzy rodzaje głosu i jeden wykonany produkt
+
+W metodologii pomiarów związanych z doświadczeniem pacjenta używa się pojęć *patient-reported outcome* (PRO), *observer-reported outcome* (ObsRO), *clinician-reported outcome* (ClinRO) oraz *performance outcome* (PerfO). FDA omawia je w kontekście badań i oceny produktów medycznych. Ważny jest przedmiot pomiaru, sposób jego uzyskania i to, od kogo pochodzi wynik. PRO ma zachować bezpośrednią odpowiedź osoby bez zamiany jej na interpretację innego respondenta. Pomoc w fizycznym zapisaniu lub odczytaniu pytania, bez ingerowania w odpowiedź, nie musi zmieniać jej autorstwa. ObsRO dotyczy informacji o możliwych do zaobserwowania zdarzeniach i zachowaniach pochodzących od obserwatora, a nie jego domysłu o cudzym doświadczeniu. Odpowiedź zastępcza (proxy) to inna sytuacja: inna osoba odpowiada z perspektywy przypisywanej osobie, której dotyczy wynik. ClinRO i PerfO także nie są tożsame z samooceną. Same definicje nie oznaczają, że dowolny formularz spełnia wymogi walidacji.
+
+Konsensus ISOQOL dotyczący dorosłych respondentów zastępczych zwraca uwagę na potrzebę wcześniejszego określenia, czy i w jakiej sytuacji wykorzystuje się takie odpowiedzi oraz jak się je interpretuje. Nie wystarczy oznaczyć kolumny „opiekun”, ponieważ ten sam obserwator może opisać zdarzenie, podać własny pogląd na jego znaczenie albo próbować odpowiedzieć tak, jak uczyniłaby to druga osoba. To odmienne zadania poznawcze. W codziennym opisie funkcjonowania zachowanie rozróżnienia perspektyw pozwala nie zagłuszać własnej oceny osoby, nawet gdy istnieją dodatkowe i wartościowe informacje od innych.
+
+W ćwiczeniu nie tworzymy prawdziwych PRO, ObsRO, ClinRO ani PerfO. Używamy tylko analogii papierowych, aby zrozumieć strukturę informacji. Symbole S (samoopis), W (wspomagany technicznie zapis własnej odpowiedzi), O (obserwacja), Z (odpowiedź zastępcza), I (interpretacja) i P (produkt zadania) są autorskimi znakami warsztatu, nie kodami klinicznymi. Jedna osoba może dostarczyć kilka rodzajów informacji; oznaczamy każde zdanie osobno.
+
+| Rodzaj | Przykład kartkowy | Granica wniosku |
+|---|---|---|
+| S | „Podobała mi się wystawa” | Perspektywa mówiącego |
+| W | Asystent zapisuje dokładnie tę wypowiedź | Odpowiedź nadal pochodzi od mówiącego |
+| O | „Widziałem, że wypełniła trzy karty” | Obserwacja wykonania, nie ocena przeżycia |
+| Z | „Gdybym odpowiadał za nią, wybrałbym etykietę zadowolona” | Odpowiedź zastępcza, nie własna relacja osoby |
+| I | „Moim zdaniem wyglądała na zadowoloną” | Ocena obserwatora, nie bezpośredni zapis odczucia |
+| P | Zachowany komplet trzech kart | Istnienie produktu, nie automatycznie jego autorstwo |
+
+Własna wypowiedź może być niezwykle ważna właśnie dlatego, że dotyczy czegoś dostępnego przede wszystkim mówiącemu. Nie należy rozstrzygać jej prawdziwości przez proste liczenie produktów. Z drugiej strony deklaracji o zadowoleniu nie używamy jako dowodu wykonania każdego zadania. Obserwacja i samoopis mogą odpowiadać na różne pytania, nawet jeżeli dotyczą tego samego dnia oraz rzeczywiście tej samej osoby. Nie potrzeba uzgadniać ich w jeden wynik, aby zachować wartość obu informacji.
+
+~~~mermaid
+flowchart TD
+ A["Jedno fikcyjne zdarzenie"] --> B["Osoba wybiera odpowiedź"]
+ A --> C["Obserwator opisuje zdarzenie"]
+ B --> D["Zapis własny lub pomoc techniczna"]
+ C --> E["Obserwacja albo własna interpretacja"]
+ A --> F["Odpowiedź zastępcza: jak odpowiedziałaby osoba?"]
+ D --> G["Oddzielne pola raportu"]
+ E --> G
+ F --> G
+~~~
+
+**Opis alternatywny własnego diagramu:** jedno zdarzenie może mieć kilka opisów. Osoba może odpowiedzieć sama lub z pomocą techniczną, obserwator może opisać zdarzenie albo dodać interpretację, a respondent zastępczy może odpowiedzieć tak, jak jego zdaniem odpowiedziałaby osoba. W raporcie pozostają osobne pola, bez automatycznych strzałek zmieniających jedną perspektywę w drugą. Dodatkowa [autorska infografika statyczna SVG](materialy/2_10_glos_i_zapis.svg) przedstawia trzy ścieżki z ich podpisami. Opis tekstowy i powyższa tabela są równoważne dla celu ćwiczenia.
+
+#### B. 🗃️ Pracownia I — kto wybrał odpowiedź, kto ją zapisał?
+
+W fikcyjnym klubie katalogów przygotowano arkusz z trzema wymyślonymi etykietami opisującymi doświadczenie z wystawy: „jasne”, „niejasne”, „nie mam zdania”. Nie jest to kwestionariusz psychometryczny. Karty A–D pokazują cztery sposoby uzyskania wpisu.
+
+| Karta | Opis | Zapis |
+|---|---|---|
+| A | Rola X samodzielnie wybiera etykietę | jasne |
+| B | Rola X wybiera słowo, asystent zapisuje je bez zmiany | niejasne |
+| C | Asystent wybiera słowo, które jego zdaniem wskazałaby X | jasne |
+| D | Asystent informuje, że X oddała trzy karty | 3 karty |
+
+Rozwiązanie krok po kroku. Karta A to S: wybór oraz zapis należą do X. Karta B to W: wybór nadal należy do X, zmienia się wyłącznie techniczny sposób jego utrwalenia. Karta C to Z: inna osoba podjęła decyzję o odpowiedzi, niezależnie od tego, czy robiła to w dobrej wierze. Karta D to O, jeśli asystent opisuje to, co rzeczywiście zaobserwował; liczba kart nie odpowiada pytaniu o odbiór wystawy.
+
+Wniosek nie opiera się na odczytaniu samego słowa „jasne”. Karty A i C mają tę samą etykietę, lecz inną podstawę. A i B mają różne etykiety, ale obie są przypisane właściwemu autorowi. W porównaniu A i B trzeba dodatkowo uwzględnić warunki, pytanie i znaczenie etykiet. Sam fakt autorstwa nie gwarantuje porównywalności każdej oceny. Nie modyfikuj karty B wyłącznie dlatego, że asystent trzymał ołówek. Nie przedstawiaj karty C jako odpowiedzi X, tylko dlatego, że jest zapisana w polu nazwanym jej symbolem.
+
+Przygotuj dla każdej karty trzy pola: autor treści, osoba zapisująca, zakres udokumentowanej informacji. Jeśli pierwszy i drugi identyfikator są różne, ustal na podstawie treści, czy pomiędzy nimi wystąpiła reinterpretacja. W ćwiczeniu niczego nie dopowiadamy, dlatego „pomoc opisano bez zmiany treści” nie staje się twierdzeniem o jakości rzeczywistej komunikacji. Jest właściwością fikcyjnej karty.
+
+Dodatkowy wariant: asystent w B podał dwie etykiety, ale w pierwotnej makiecie były trzy. X wybrała jedną z dwóch. Czy nadal mamy taki sam zakres odpowiedzi jak w A? Nie; autor wyboru jest X, ale zmieniono dostępny zestaw opcji. Wpisz odrębnie „autor treści: X; pula opcji odmienna”. To dwa niezależne zagadnienia: zachowanie autorstwa oraz zgodność formatu. Nie klasyfikujemy zmodyfikowanego wyboru automatycznie jako odpowiedzi zastępczej, ale także nie potwierdzamy pełnej równoważności wyniku.
+
+#### C. 👁️ Pracownia II — co można było zobaczyć, a co zinterpretowano?
+
+Fikcyjna karta obserwacji stolika wystawy zawiera kursywnie cztery zdania: „Y zatrzymała się przy planszy numer dwa”; „Y obejrzała podpis i wybrała kartę A”; „Y wydawała się zadowolona”; „jeśli zapytać Y, prawdopodobnie odpowiedziałaby jasne”. Zapisujący nie uzyskał żadnej wypowiedzi Y. Uczestnik ma oddzielić informacje o zdarzeniach od dwóch wniosków o doświadczeniu.
+
+Pierwsze dwa zdania są relacją o obserwowalnych zachowaniach. Nie dowodzą, że cała wystawa została zrozumiana. Trzecie to interpretacja obserwatora wyrażona z właściwą ostrożnością w formie „wydawała się”. Obserwator nie twierdzi, że cytuje Y, dlatego zapis nie jest samoopisem. Czwarte zdanie ma charakter próby oszacowania cudzej odpowiedzi; nie jest bezpośrednim raportem Y. Jeśli autor zapisze wszystkie cztery zdania pod jednym nagłówkiem „samoocena”, odbiorca nie będzie mógł ustalić pochodzenia danych.
+
+Napisz nową kartę w postaci:
+
+- Obserwacja: zatrzymanie przy planszy, skierowanie uwagi na podpis i wybór karty A według relacji obserwatora.
+- Interpretacja: obserwator odniósł wrażenie zadowolenia.
+- Odpowiedź zastępcza: obserwator przypuszcza, że Y wybrałaby „jasne”.
+- Bezpośrednia wypowiedź: nieudokumentowana.
+
+Wybierz teraz jedno zdanie, które chcesz wykorzystać w zestawieniu liczby oddanych kart. Właściwa jest informacja o wybraniu karty A, jeżeli definicja zestawienia dotyczy właśnie tego wyboru, nie oddania dokumentu. Zwróć uwagę na jeszcze jedno rozróżnienie: wybranie karty nie przesądza oddania jej do archiwum. Makieta nie zawiera informacji o oddaniu. Wnioski o zadowoleniu nie mogą uzupełnić brakującego potwierdzenia administracyjnego.
+
+Drugie zadanie: w późniejszym dokumencie zapisano własne zdanie Y „plansza była niejasna”. Czy trzeba usunąć wcześniejsze wrażenie obserwatora? Nie. Oba zdania mogą pozostać obok siebie z oznaczeniem perspektywy i chwili. Wcześniejsza interpretacja została zestawiona z bezpośrednią wypowiedzią, która może jej nie odpowiadać. Nie musimy rozstrzygnąć, kto „ma rację” w sensie ogólnym; odpowiadamy na pytanie o pochodzenie treści i jej zakres. Nie używamy tej rozbieżności jako podstawy do oceny wiarygodności rzeczywistej osoby.
+
+#### D. 🧮 Pracownia III — tabela dwóch rozmów i niewymienialność perspektyw
+
+W archiwum projektu zapisano etykiety z fikcyjnego pytania o przejrzystość wystawy. Każda rola ma dwie daty dokumentu. Informacje pochodzą z różnych źródeł.
+
+| Rola | Dzień 1 | Dzień 2 |
+|---|---|---|
+| R1 | S: jasne | S: niejasne |
+| R2 | S: jasne | W: jasne |
+| R3 | S: niejasne | Z: jasne |
+| R4 | O: oddano kartę | S: jasne |
+| R5 | S: jasne | brak |
+| R6 | W: niejasne | S: niejasne |
+
+Krok 1. Jeżeli celem jest porównanie własnych odpowiedzi, R1, R2 i R6 mają dwie odpowiedzi własne; zapis wspomagany W zachowuje autorstwo przy założeniu niezmienionej treści. R3 ma własny opis i odpowiedź zastępczą, R4 obserwację oraz własny opis, R5 nie ma drugiej odpowiedzi. Nie wstawiamy „niejasne” w miejsce braku i nie uznajemy obserwacji oddania karty za etykietę zadowolenia.
+
+Krok 2. W jedynych trzech parach z własnymi odpowiedziami jedna zmienia etykietę z jasne na niejasne, dwie są takie same. Tę informację można zapisać jako opis trzech kart, nie jako wynik badania jakości życia. Pozostałe trzy role nie są kompletnymi parami własnych odpowiedzi. Nie wyliczamy globalnej zmiany poprzez zastępowanie ich wartości odpowiedziami z innych źródeł.
+
+Krok 3. Zobacz, co stałoby się w syntezie uproszczonej: R3 wyglądałaby jak zmiana z niejasne na jasne, gdyby pominąć Z. W rzeczywistości zmiana etykiety łączy się tu ze zmianą osoby odpowiadającej. Nie wiemy, jak R3 odpowiedziałaby w dniu 2. R4 także nie pozwala obliczyć zmiany, bo pierwsza karta dotyczy zdarzenia, druga oceny. W R5 brak drugiej wartości nie oznacza, że ocena została utrzymana. Każdy z tych braków ma inny charakter.
+
+Krok 4. Nawet dla R1–R2–R6 zachowanie źródła jest jednym z warunków porównania, nie jedynym. W dwóch datach należy rozpoznać, czy pytanie, wersja arkusza, czas odniesienia i znaczenie etykiety są wystarczająco podobne. Poprzedni warsztat 2.10.5.1 omawiał zmianę punktu odniesienia. Tutaj źródło jest dodatkową osią, która nie zastępuje tamtego zagadnienia.
+
+Przygotuj dwa zdania raportu. Przykład: „Trzy z sześciu kart zawierają pary własnych wypowiedzi, w tym zapis wspomagany bez ingerencji w wybór. W pozostałych kartach stwierdzono brak odpowiedzi, zmianę respondenta lub zmianę typu informacji”. „W trzech pełnych parach jedna etykieta różniła się między datami; nie oceniono niezmienności znaczenia i warunków zadania”. Nie nazywamy tego wynikiem pomiaru klinicznego ani wnioskiem o skuteczności.
+
+#### E. 📋 Pracownia IV — neutralna synteza bez głosowania większościowego
+
+Fikcyjny projekt ma cztery dokumenty odnoszące się do tego samego pokazu. Własny zapis A: „dla mnie pokaz był niejasny”. Obserwator B: „A wybrała kartę poprawnie”. Interpretacja C: „A wydawała się zadowolona”. Odpowiedź zastępcza D: „sądzę, że A odpowiedziałaby jasne”. Autor skróconego raportu mówi, że trzy dokumenty są pozytywne, a tylko jeden negatywny; chce przyjąć pozytywną ocenę osoby.
+
+To nie są cztery głosy w głosowaniu nad jednym zjawiskiem. B opisuje poprawny wybór, C własne wrażenie, D przewidywanie odpowiedzi, A bezpośrednią ocenę. Każdy wpis można zachować zgodnie z wartością informacyjną. Kandydat na notatkę: „A określiła pokaz jako niejasny. Obserwator B odnotował poprawny wybór karty. C odniósł wrażenie zadowolenia; D przewidywał odpowiedź jasne. Wypowiedź A nie została zastąpiona interpretacją pozostałych dokumentów”. Druga część notatki może zawierać „Nie ustalono zakresu zrozumienia poza wyborem karty”. Tak powstaje opis nie redukujący osoby do jednego wyniku.
+
+Wariant papierowy: trzy kopie karty D dostarczono w trzech pakietach. Czy daje to trzy niezależne głosy? Nie; jest jedna wypowiedź zastępcza w trzech kopiach. Gdyby pojawiła się druga niezależna wypowiedź, mogłaby wnieść dodatkową perspektywę, ale nadal nie stałaby się wypowiedzią A. Zauważ różnicę między wielokrotnością źródła i typem źródła. Liczba powtórzeń nie rozwiązuje problemu niewymienialności informacji.
+
+#### F. ✍️ Zadania samodzielne, klucz i rubryka
+
+1. Asystent zapisuje dokładnie wybraną przez osobę etykietę. Wskaż autora odpowiedzi i odróżnij jego rolę od osoby zapisującej.
+2. Asystent wybiera odpowiedź, ponieważ sądzi, że tak odpowiedziałaby osoba. Jaki to rodzaj informacji i czego nie ustalono?
+3. Obserwator zapisuje „oddano kartę; moim zdaniem wystawa była dla osoby jasna”. Rozdziel oba elementy i wskaż ich zakres.
+4. W tabeli R1–R6 wymień pary własnych odpowiedzi i wskaż trzy powody niepełności pozostałych.
+5. W dwóch dniach zachowano autora odpowiedzi, lecz jednego dnia dostępne były trzy etykiety, drugiego dwie. Co należy odnotować przed porównaniem?
+6. W raporcie są dwie kopie odpowiedzi zastępczej i jedna własna odpowiedź sprzeczna z tym przypuszczeniem. Napisz neutralną syntezę, która zachowuje oba typy informacji.
+
+**Klucz:** 1. Autor wyboru to osoba odpowiadająca; asystent jest zapisującym, o ile nie zmienił odpowiedzi. 2. Z, odpowiedź zastępcza; brakuje własnej wypowiedzi. 3. Oddanie karty to relacja o obserwowalnym zdarzeniu, druga część to interpretacja obserwatora, nie samoopis. 4. R1, R2 i R6; R3 zmieniony respondent, R4 odmienny typ informacji, R5 brak drugiego wpisu. 5. Zachowanie autorstwa i zmiana zestawu opcji to odrębne właściwości; nie potwierdzono porównywalności. 6. Jedna wypowiedź własna i jedna zastępcza w dwóch kopiach, różniące się treścią; zachowujemy źródła i nie rozstrzygamy własnej oceny na podstawie liczby kopii.
+
+Rubryka: 12 pkt, po 2 za każdą stację poprawnie rozpoznaną z uzasadnieniem; 1 pkt za częściową odpowiedź, 0 za pomieszanie zakresów. To uzupełniająca ocena edukacyjna, nie skala kliniczna. Informacja zwrotna ma nazwać dokładnie pominięty element — autora wyboru, źródło, typ treści albo brak porównywalności. Nie wymaga ujawniania osobistych doświadczeń.
+
+#### G. 🌍 Źródła i multimedia
+
+- [FDA: Clinical Outcome Assessments in Medical Device Decision Making](https://www.fda.gov/about-fda/division-patient-centered-development/clinical-outcome-assessments-coas-medical-device-decision-making), USA, EN, opis czterech źródeł wyników.
+- [FDA: Selecting, Developing or Modifying Fit-for-Purpose Clinical Outcome Assessments](https://www.fda.gov/media/159500/download), USA, EN, metodologiczne wytyczne, załącznik dotyczący odpowiedzi obserwatorów i rozróżnienia pomocy technicznej.
+- [ISOQOL task force: Development of consensus-based considerations for use of adult proxy reporting](https://link.springer.com/article/10.1186/s41687-023-00588-6), 2023, EN, oryginalna publikacja na temat odpowiedzi zastępczych.
+- [FDA Guidance Recap Podcast: Selecting, Developing or Modifying Fit-for-Purpose Clinical Outcomes Assessments](https://www.fda.gov/drugs/guidances-drugs/guidance-recap-podcast-selecting-developing-or-modifying-fit-purpose-clinical-outcomes-assessments), USA, EN, podcast instytucjonalny z transkrypcją, metadane wskazują 2025 r.; odróżnienie źródeł COA.
+- [PRO patient reported outcomes – Prof. T. Moreau](https://www.youtube.com/watch?v=ZDaXrnTyhX4), Thibault Moreau, Dijon University Hospital, Francja, marzec 2022, metadane EN, język odtwarzania niepotwierdzony; analiza znaczenia perspektywy osoby.
+- [Keeping the Patient in the Picture: Patient Reported Outcome Measures](https://www.youtube.com/watch?v=YUa44YR4-Zs), materiał prezentujący prace naukowców Oxford University, Wielka Brytania, EN, metadane wskazują 2017 r.; dokładny dzień i nadawca kanału niepotwierdzeni. Kontekst badań i perspektywy pacjenta, nie wskazówki terapeutyczne.
+
+Sprawdzono publiczne adresy i dostępne metadane 26.12.2026. Nagrania nie zostały odtworzone w całości; brak potwierdzenia prawa do kopiowania, napisów i dostępności regionalnej. Linki są materiałami pomocniczymi i nie zastępują źródeł metodologicznych. Wszystkie analogie, diagram i SVG są autorskimi modelami papierowymi.
+
+#### H. 🎨 Interaktywna infografika — NIEOPERACYJNA SPECYFIKACJA H5P
+
+Brak zweryfikowanego zgodnego pakietu i bibliotek w strukturze kursu. Projekt 6-ekranowy z pięcioma decyzjami i progresywnym odsłanianiem własnego schematu SVG. Nie jest działającą prezentacją H5P ani zweryfikowaną animacją. Proponowane karty mają jasne tło, granatowe tytuły, osobne podpisy źródła, oszczędne turkusowe i pomarańczowe akcenty; kolory zawsze wspierają, a nie zastępują tekst. Na telefonie karty stają jedna pod drugą. Użytkownik sam odsłania kolejne fazy, bez automatycznego odtwarzania i limitu czasu.
+
+| Ekran | Wizualizacja i działanie | Feedback / ścieżka błędna |
+|---|---|---|
+| 1 — cel | Jedna karta zdarzenia „wystawa”; instrukcja odczytania autorstwa | Nie oceniany, pełny tekst otwierany przyciskiem |
+| 2 — wybór | Odsłania się karta osoby i karta asystenta. Wskaż, kto wybrał treść odpowiedzi B | Osoba; wybór asystenta byłby innym źródłem. Błąd daje objaśnienie i ponowienie |
+| 3 — obserwacja | Odsłania się ścieżka O. Dopasuj „oddano kartę” do obserwacji | To zdarzenie, nie odczucie. Nieprawidłowe przypisanie do zadowolenia otrzymuje wyjaśnienie |
+| 4 — zastępstwo | Odsłoń ścieżkę Z i wybierz właściwy opis „odpowiedź nie pochodzi od osoby” | Zachowaj źródło; nie zastępuj samoopisu |
+| 5 — dwie daty | Dwie kolumny z R1–R6; zaznacz trzy pary własnych wypowiedzi | R1, R2, R6; pozostałe obejmują zmianę źródła, typu lub brak |
+| 6 — synteza | Złóż trzy podpisane pola notatki z oddzielnych ścieżek, następnie zapisz własne zdanie | Pokazanie poprawnego wzorca i uzasadnienie, nie głosowanie większościowe |
+
+Przewidziana progresja nie jest odtwarzanym ruchem; początkowo pola są zakryte, potem odsłaniane na polecenie i utrzymane do końca. Tekstowy odpowiednik: tabela, sekcje B–E i opisy alt; wybór przez przyciski klawiaturą, bez wymogu przeciągania. Pięć działań po 1 pkt w przyszłym ćwiczeniu, z możliwością powtórzenia i feedbackiem, niezależnie od rubryki. Test przyszłego wdrożenia obejmuje odczyt SVG, kolejność fokusu, pełne opisy, znaczenie bez koloru, działanie odsłaniania oraz zgodność zależności i manifestu. Import i render pozostają nieprzetestowane.
+
 ## Bibliografia (Vancouver)
 
 1. World Health Organization. International Classification of Functioning, Disability and Health (ICF) [Internet; cyt. 4 gru 2026]. [Klasyfikacja WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="740" viewBox="0 0 960 740" role="img" aria-labelledby="title desc">
+<title id="title">Głos osoby i źródło zapisu</title><desc id="desc">Trzy podpisane ścieżki od jednego fikcyjnego zdarzenia: własna odpowiedź, obserwacja i odpowiedź zastępcza. Każda prowadzi do osobnego pola raportu. Pomoc techniczna nie zmienia autora wyboru. Nie łączyć źródeł w głosowanie.</desc>
+<rect width="960" height="740" rx="28" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#17283c">
+<text x="42" y="52" font-size="31" font-weight="700">Jedno zdarzenie, różne źródła</text>
+<text x="42" y="85" font-size="18">Model fikcyjnej wystawy — zachowaj autorstwo i zakres wypowiedzi.</text>
+<rect x="310" y="118" width="340" height="76" rx="16" fill="#dbe8f5" stroke="#516c88" stroke-width="2"/>
+<text x="480" y="153" font-size="22" text-anchor="middle" font-weight="700">Wystawa: karta zdarzenia</text><text x="480" y="178" font-size="16" text-anchor="middle">ten sam pokaz, wiele opisów</text>
+<g stroke="#516c88" stroke-width="3" fill="none"><path d="M480 194 V220 H175 V251"/><path d="M480 194 V251"/><path d="M480 220 H785 V251"/></g>
+<rect x="35" y="251" width="280" height="177" rx="18" fill="#e1f3f0" stroke="#357972" stroke-width="2"/>
+<rect x="340" y="251" width="280" height="177" rx="18" fill="#fff1d9" stroke="#92713d" stroke-width="2"/>
+<rect x="645" y="251" width="280" height="177" rx="18" fill="#e9e9f4" stroke="#67648d" stroke-width="2"/>
+<text x="175" y="288" text-anchor="middle" font-size="23" font-weight="700">1. Własny głos</text><text x="175" y="325" font-size="17" text-anchor="middle">„Dla mnie niejasne”</text><text x="175" y="359" font-size="16" text-anchor="middle">Zapis własny albo pomoc</text><text x="175" y="383" font-size="16" text-anchor="middle">bez zmiany odpowiedzi.</text>
+<text x="480" y="288" text-anchor="middle" font-size="23" font-weight="700">2. Obserwacja</text><text x="480" y="325" font-size="17" text-anchor="middle">„Oddano kartę”</text><text x="480" y="359" font-size="16" text-anchor="middle">Opis zdarzenia, nie</text><text x="480" y="383" font-size="16" text-anchor="middle">cudzego odczucia.</text>
+<text x="785" y="288" text-anchor="middle" font-size="22" font-weight="700">3. Zastępstwo</text><text x="785" y="325" font-size="17" text-anchor="middle">„Sądzę, że: jasne”</text><text x="785" y="359" font-size="16" text-anchor="middle">Przewidywana odpowiedź,</text><text x="785" y="383" font-size="16" text-anchor="middle">nie własna relacja osoby.</text>
+<g stroke="#516c88" stroke-width="3" fill="none"><path d="M175 428 V470"/><path d="M480 428 V470"/><path d="M785 428 V470"/></g>
+<rect x="35" y="470" width="890" height="142" rx="18" fill="#ffffff" stroke="#516c88" stroke-width="2"/>
+<text x="480" y="505" text-anchor="middle" font-size="24" font-weight="700">Raport: trzy odrębne pola</text>
+<text x="175" y="549" text-anchor="middle" font-size="18">Autor własnego wyboru</text><text x="480" y="549" text-anchor="middle" font-size="18">Zakres obserwacji</text><text x="785" y="549" text-anchor="middle" font-size="18">Źródło zastępcze</text>
+<text x="480" y="589" text-anchor="middle" font-size="18">Nie zastępuj własnego głosu większością innych dokumentów.</text>
+<text x="42" y="660" font-size="19" font-weight="700">Granica wniosku:</text><text x="42" y="688" font-size="17">brak wypowiedzi pozostaje brakiem; zdarzenie i odczucie to różne informacje.</text>
+</g></svg>
