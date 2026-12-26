@@ -1,0 +1,71 @@
+::NATU95_1_NAPISY_01::Czy komplet słów wystarcza do zachowania całego znaczenia? {
+=Nie, istotne są też role i zdarzenia#Napisy mogą obejmować istotne zdarzenia i mówiących
+~Tak, zawsze#Same słowa nie przekazują wszystkich informacji
+~Nie, trzeba odtwarzać wszystkie dźwięki#Nie wszystkie odgłosy muszą być istotne
+}
+
+::NATU95_1_NAPISY_02::Czym jest błędna etykieta nadawcy? {
+=Sprzecznym przypisaniem#Przypisano niewłaściwego nadawcę
+~Brakiem zapisu#Brak nie jest błędnym przypisaniem
+~Poprawną parafrazą#Parafraza nie uzasadnia zamiany nadawcy
+}
+
+::NATU95_1_NAPISY_03::Kiedy umowny sygnał należy opisać? {
+=Gdy przekazuje istotną informację#Liczy się znaczenie w scenariuszu
+~Tylko gdy głośny#Głośność nie definiuje znaczenia
+~Nigdy, bo nie jest słowem#Istotne zdarzenia pozawerbalne też mają znaczenie
+}
+
+::NATU95_1_NAPISY_04::Czy kolejność napisów zmienia sens słowa teraz? {
+=Tak, może zmieniać odniesienie#Faza może określać odniesienie
+~Nie, słowa są te same#Kolejność ma znaczenie
+~Tylko w nagraniu muzyki#To dotyczy zwykłej wypowiedzi
+}
+
+::NATU95_1_NAPISY_05::Co zrobić przy skracaniu warunku? {
+=Zachować obie gałęzie reguły#Chroni to znaczenie
+~Usunąć wyjątek#Usunięcie wyjątku zmienia regułę
+~Przestawić przeczenie#Zmienia znaczenie wypowiedzi
+}
+
+::NATU95_1_NAPISY_06::Czy kolor sam wystarcza do oznaczenia nadawcy? {
+=Nie, warto zachować jawne etykiety#Tekst daje dodatkową wskazówkę
+~Tak, zawsze#Nie każdy odbiera kolor jednakowo
+~Tylko czerwony i zielony#Same barwy nie wystarczają
+}
+
+::NATU95_1_NAPISY_07::Co dopisać do samodzielnej transkrypcji gdy plansza zmienia liczbę? {
+=Opis zmiany liczby#Opis zachowuje informację obrazu
+~Przypuszczalną emocję prowadzącego#Emocji nie ustalono
+~Dowolną liczbę#Nie należy wymyślać treści
+}
+
+::NATU95_1_NAPISY_08::Jak oznaczyć treść planszy? {
+=Jako informację wizualną#Oddziela obraz od słów
+~Jako wypowiedź A bez źródła#Nikt tego nie wypowiedział
+~Jako diagnozę#Zadanie jest niekliniczne
+}
+
+::NATU95_1_NAPISY_09::Czy status nieustalonego nadawcy pozwala przypisać A? {
+=Nie bez źródła#Potrzeba dowodu przypisania
+~Tak przez domysł#Domysł nie jest źródłem
+~Tak na podstawie koloru karty#Kolor karty nie identyfikuje głosu
+}
+
+::NATU95_1_NAPISY_10::Dlaczego zachować v1 i v2? {
+=Aby udokumentować korektę#Wersje pokazują różnice
+~Aby zliczyć podwójnie zdarzenia#Kopie nie są nowymi zdarzeniami
+~Aby uznać wszystkie napisy za poprawne#Historia nie dowodzi poprawności
+}
+
+::NATU95_1_NAPISY_11::Co potwierdza audyt papierowego modelu? {
+=Zgodność zapisów z podanym scenariuszem#To dokładny zakres ćwiczenia
+~Pełną zgodność prawną serwisu#Ocena całości wymaga dalszej weryfikacji
+~Wynik badania słuchu#Nie wykonywano badań
+}
+
+::NATU95_1_NAPISY_12::Czy do wykonania zadania potrzeba prawdziwych nagrań? {
+=Nie, wystarcza scenariusz papierowy#Dane fikcyjne wystarczą
+~Tak, należy nagrać uczestników#Nie należy nagrywać ludzi
+~Tak, należy ograniczyć słuch#Nie symulujemy ograniczenia zmysłów
+}
