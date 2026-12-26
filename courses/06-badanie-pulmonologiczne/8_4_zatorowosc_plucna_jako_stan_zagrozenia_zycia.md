@@ -152,6 +152,21 @@ W [informacji AHA o PE dla pacjentów](https://www.heart.org/en/health-topics/pu
 
 Fikcyjny audyt obejmuje dwadzieścia kart. Piętnaście zawiera termin planowanej kontroli, dziewięć z tych piętnastu zawiera także potwierdzenie odbycia konsultacji. Wskaźniki 15/20 = 75%, 9/20 = 45% oraz 9/15 = 60% opisują kompletność określonych informacji. Pozostałe jedenaście kart bez potwierdzenia nie dowodzi jedenastu nieodbytych wizyt: część informacji może być niedostępna. Liczby nie są oceną skuteczności opieki ani ryzyka klinicznego. Zaliczenie warsztatu wymaga odróżnienia faktu od braku informacji, bez opóźniania pomocy i bez zalecania zmian leczenia. Prowadzący ocenia notatki papierowe, nie prawdziwe historie choroby.
 
+## 11. Pracownia ósma — bezpieczeństwo informacji o leczeniu i alarmie
+
+[NHS: Anticoagulant medicines — side effects](https://www.nhs.uk/medicines/anticoagulants/side-effects/) [9] opisuje ryzyko nadmiernego krwawienia podczas stosowania leków przeciwkrzepliwych oraz potrzebę natychmiastowej pomocy w razie ciężkiego lub nawracającego krwawienia. [AHA, 2026](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults) [1] uwzględnia bezpieczeństwo opieki w szerszym kontekście PE. W tej pracowni nie zmieniamy leczenia, nie określamy dawkowania, nie oceniamy rzeczywistych przeciwwskazań do leczenia ani nie przeprowadzamy zabiegów. Rozdzielamy informację o zaleceniu, aktualnym stanie oraz potrzebie profesjonalnej pomocy.
+
+| Karta | Modelowy problem | Właściwe rozróżnienie |
+|---|---|---|
+| ZP13 | Dawny wydruk wskazuje lek, ale aktualnego stosowania nie potwierdzono. | Nie utożsamiać historycznej listy z aktualną terapią. |
+| ZP14 | Zapis o leku bez nazwy lub dokumentu źródłowego. | Przekazać niewiadomą do wyjaśnienia, nie dobierać preparatu. |
+| ZP15 | Zgłoszenie ciężkiego krwawienia podczas leczenia. | Niezwłoczna pomoc medyczna, w zagrożeniu życia 112/999. |
+| ZP16 | Osoba pyta o postępowanie po pominięciu dawki. | Uzyskać właściwą poradę lekarza lub farmaceuty, nie stosować uniwersalnej instrukcji. |
+| ZP17 | W karcie pojawia się nowe zalecenie od innego specjalisty. | Zachować źródło i czas; ewentualne rozbieżności wyjaśnić z odpowiedzialnym zespołem. |
+| ZP18 | Gdy pojawia się nowa ciężka duszność, uczestnik chce zakończyć audyt dokumentów. | Przerwać; w realnym zdarzeniu bezpieczeństwo i pilna pomoc są ważniejsze. |
+
+Student przygotowuje modelowy komunikat obejmujący zgłoszony objaw, czas, znaną informację o leczeniu i brakujące dane. Nie wpisuje diagnozy bez podstawy. W ćwiczeniu nie wykonuje telefonu do służb ani nie prosi o prywatne historie. Zaliczenie obejmuje rozróżnienie stanu aktualnego od dawnych wpisów i brak opóźniania właściwej pomocy. W razie alarmu nie czekamy na potwierdzenie wszystkich informacji o leczeniu.
+
 ## Bibliografia
 
 1. AHA, ACC i towarzystwa współpracujące. 2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. [AHA](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism).
@@ -164,5 +179,7 @@ Fikcyjny audyt obejmuje dwadzieścia kart. Piętnaście zawiera termin planowane
 
 7. AHA. [Top Take-Home Messages for the Emergency Physician](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/-/media/4D8C4841372445D18D8B2CB31CF4A94E.ashx#page=2), 2026, EN.
 8. AHA. [Pulmonary Embolism — informacje dla pacjentów](https://www.heart.org/en/health-topics/pulmonary-embolism/), EN.
+
+9. NHS. [Anticoagulant medicines: side effects](https://www.nhs.uk/medicines/anticoagulants/side-effects/), EN, dostęp 26.12.2026.
 
 Sprawdzenie nowych źródeł: 26.12.2026, ponowny odczyt [3] i [4]. Pierwotne sprawdzenie: 23.12.2026. Przypadki i diagram autorskie. Niezależny przegląd kliniczny, walidacja diagramu i import Moodle pozostają otwarte.
