@@ -131,10 +131,56 @@ Każdy zespół przedstawia krótki zapis chronologii z dwoma zdarzeniami: pierw
 Na dziesięciu kartach dokumentacyjnych osiem zawiera potwierdzenie wezwania pomocy, sześć spośród tych ośmiu zawiera najnowszą obserwację stanu, a cztery spośród sześciu zawierają potwierdzenie przekazu tej aktualizacji. Są to umowne dane do rachunku i nie przedstawiają jakości rzeczywistej opieki. Uczestnik oblicza: 8/10 = 80%, 6/8 = 75%, 4/6 ≈ 66,7% i 4/10 = 40%. Brak potwierdzenia w zapisie nie dowodzi, że działanie nie nastąpiło. W realnym przypadku priorytetem jest natychmiastowa właściwa pomoc, niezależnie od kompletności formularza. Zaliczenie polega na poprawnym przypisaniu liczby do właściwego mianownika i zaproponowaniu przejrzystego oznaczenia braku danych, nie na ocenie medycznej osoby.
 
 
+## 8. Pracownia III — niezgodność między odczytem a obserwowanym stanem
+
+[Food and Drug Administration, Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics) [4] wskazuje, że pulsoksymetry szacują wysycenie tlenem, a wiarygodność pomiaru może być ograniczona przez różne czynniki, m.in. zaburzenia krążenia obwodowego, temperaturę skóry, jej pigmentację oraz właściwości urządzenia. W sytuacji nagłego pogorszenia nie można traktować pojedynczego odczytu jako rozstrzygnięcia o bezpieczeństwie osoby. W ćwiczeniu nie wykonuje się żadnych pomiarów, nie wywołuje duszności, nie zmienia podaży tlenu ani ustawień sprzętu. Analizujemy dokumentację i rozpoznajemy granicę wniosku. Przy alarmowych objawach odpowiednia pilna pomoc ma pierwszeństwo, niezależnie od kompletności odczytu.
+
+Prowadzący przygotowuje sześć fikcyjnych raportów zawierających status urządzenia, opis obserwacji i czas otrzymania informacji. Nie umieszczamy w kartach wartości granicznych jako samodzielnych wyznaczników postępowania. Student ma wskazać, która informacja jest bezpośrednio obserwowana, która pochodzi z urządzenia i której jeszcze nie ustalono. Jeżeli występuje nagłe zagrożenie, nie odracza się pomocy w celu uzyskania lepszego wykresu. W realnej opiece dane przekazuje się właściwemu zespołowi, który ocenia ich znaczenie.
+
+| Karta | Fikcyjna informacja | Wniosek modelowy |
+| --- | --- | --- |
+| O1 | Urządzenie pokazuje liczbę, lecz brak potwierdzenia aktualności odczytu | Odnotować liczbę ze źródłem i czasem jako niepotwierdzone; nie deklarować stabilności stanu. |
+| O2 | Raport zawiera wynik opatrzony uwagą o niepewnym sygnale | Nie przyjmować go bezwarunkowo jako miarodajnego; uwzględnić stan i przekazać ograniczenie. |
+| O3 | W chwili poprzedniego pomiaru nie było opisanych ciężkich objawów, teraz nastąpiło gwałtowne pogorszenie | Priorytet właściwej pilnej pomocy; stary raport nie rozstrzyga aktualnej sytuacji. |
+| O4 | W dokumentacji zanotowano zastosowanie tlenu, nie podano warunków odczytu | Nie przenosić wyniku na oddychanie powietrzem; przekazać brak informacji. |
+| O5 | Dwa urządzenia wyświetlają niespójne wartości | Nie wybierać wyniku bardziej uspokajającego tylko z powodu liczby; zespół kliniczny ustala wiarygodność. |
+| O6 | Dane z urządzenia są niedostępne, osoba przestaje reagować | Bez zwłoki uruchomić właściwą pomoc zgodnie z BLS i instrukcjami dyspozytora. |
+
+Przy karcie O2 nie uzupełniamy wyniku na podstawie domysłu o przyczynie nieprawidłowego sygnału. Przy O4 nie modyfikujemy tlenoterapii. Przypisanie błędu do określonej cechy skóry lub do określonej choroby wymagałoby właściwej oceny. Nie obliczamy przelicznika korygującego odczyt na podstawie cech osoby. Osoba kontrolująca wyniki sprawdza jedynie, czy student jawnie oznaczył źródło, ograniczenie pomiaru i aktualny stan obserwowany.
+
+## 9. Pracownia IV — przekaz w zamkniętej pętli
+
+[AHRQ, TeamSTEPPS – Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [5] przedstawia metodę zwrotnego potwierdzenia informacji w komunikacji zespołu. W sytuacji klinicznej właściwie przeszkolony zespół może w ten sposób ograniczać ryzyko nieporozumień. W warsztacie każda karta dotyczy tylko fikcyjnej informacji organizacyjnej. Zamknięcie pętli w zadaniu nie oznacza potwierdzenia wykonania pomocy medycznej. Nie uzależniamy wezwania ratownictwa od odtworzenia całej procedury komunikacyjnej.
+
+### 9.1. Dwie rundy sprawdzenia przekazu
+
+W pierwszej rundzie osoba zgłaszająca otrzymuje fikcyjną lokalizację, opis aktualnego pogorszenia oraz informację, że pomoc ma zostać wezwana bez zwłoki. Formułuje zwięzły komunikat do innego członka zespołu. Odbiorca odtwarza istotną treść, a nadawca potwierdza ją lub poprawia. W drugiej rundzie prowadzący podaje dodatkową wiadomość: zmieniono oznaczenie wejścia albo pojawiło się nowe pogorszenie. Zespół ma przekazać aktualizację i odnotować, że poprzedni opis jest nieaktualny. Nie ćwiczy połączenia z numerem ratunkowym, nie używa rzeczywistych adresów i nie przeprowadza czynności fizycznych.
+
+| Karta | Status fikcyjny | Dokumentacja |
+| --- | --- | --- |
+| P1 | Nadawca przekazał informację, odbiorca jej nie potwierdził | Odbiór niepotwierdzony; w sytuacji alarmowej nie czekać z właściwą pomocą. |
+| P2 | Odbiorca powtórzył nieaktualną lokalizację | Skorygować informację i potwierdzić jej właściwe zrozumienie. |
+| P3 | Potwierdzono odbiór informacji o stanie | Nie utożsamiać odbioru z wykonaniem działania. |
+| P4 | Otrzymano aktualizację po wcześniejszym przekazie | Oznaczyć jej czas i przekazać odpowiedniej roli. |
+
+### 9.2. Rachunek dokumentacyjny, nie pomiar jakości ratowania
+
+W modelowym rejestrze 20 komunikatów, 16 ma potwierdzony odbiór, a 12 spośród tych 16 zawiera zapis sprawdzenia zrozumienia. Proste wskaźniki to 16/20 = 80%, 12/16 = 75% i 12/20 = 60%. Jeżeli po uzgodnieniu poprawiono dwa z czterech niepotwierdzonych odbiorów, liczba potwierdzeń wynosi 18/20 = 90%, natomiast liczba potwierdzonych odtworzeń nie zmieniła się bez nowych danych. Wzrost liczby potwierdzeń nie rozstrzyga, czy osoba otrzymała skuteczną pomoc. Uczestnik odróżnia status komunikacji od rzeczywistego stanu zdrowia. 
+
+Na zakończenie przygotuj krótką notatkę z trzema polami: najnowsza potwierdzona informacja, brak lub ograniczenie oraz aktualna odpowiedzialna rola. Prowadzący ocenia rzetelność zapisu, zachowanie chronologii i priorytetu bezpieczeństwa. Wynik nie świadczy o kwalifikacji do pracy ratownika, realizacji rzeczywistych zabiegów ani szkoleniu z resuscytacji.
+
+
+### 9.3. Rozpoznanie rozbieżności bez powtarzania rozmowy kosztem pomocy
+
+Oceniający przekazuje dwie fikcyjne notatki: pierwsza opisuje stan przed pogorszeniem, druga zawiera najnowszą obserwację, lecz brak ustalonego czasu jej przekazania. Uczestnik wskazuje, że informacje nie muszą sobie przeczyć, ponieważ dotyczą odmiennych chwil. Następnie odróżnia czas obserwacji od czasu wpisania notatki i potwierdzenia odbioru. Nie dopisuje brakujących godzin na podstawie kolejności kart. W raporcie należy zachować obie obserwacje, oznaczyć aktualność i odpowiedzialność za przekaz. Jeżeli nie da się ustalić daty wcześniejszego wyniku, pozostaje on nieporównywalny czasowo. W realnej sytuacji alarmowej nie opóźnia się właściwej pomocy dla odtworzenia chronologii. Każdy student kończy pracę jednym zdaniem wyjaśniającym, dlaczego kompletność formularza nie jest warunkiem uruchomienia pomocy, i jednym zdaniem wskazującym, że niepotwierdzonego kontaktu nie można zapisać jako potwierdzonego. Pomyłkę poprawiamy na nowej fikcyjnej karcie, bez odtwarzania rzeczywistego zagrożenia.
+
 ## Bibliografia
 
 1. Pacjent.gov.pl. Pogotowie i numer alarmowy. [Informacje publiczne, Polska](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Adult Basic Life Support. [Pełny dokument](https://www.erc.edu/media/wrhj5sye/gl2025-04-bls-e.pdf).
 3. Resuscitation Council UK. The ABCDE Approach. Aktualizacja 2024. [Wytyczne organizacji](https://www.resus.org.uk/library/abcde-approach).
+
+4. FDA. [Pulse Oximeter Basics](https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics). EN, dostęp 26.12.2026.
+5. AHRQ. [TeamSTEPPS – Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html). EN, dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału.
 
 Źródła sprawdzono 23 i ponownie 26 grudnia 2026 r. Schematy oraz karty są autorskim opracowaniem dydaktycznym i nie zastępują aktualnych procedur klinicznych. Przed użyciem w kursie wymagany niezależny przegląd merytoryczny i kontrola importu Moodle.
