@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="570" viewBox="0 0 960 570" role="img" aria-labelledby="title desc">
+<title id="title">Repertuar i liczebność papierowych kart</title><desc id="desc">Z1 ma A2 B3 C1, razem sześć kart i trzy typy. Z2 ma A6 B3 C1, razem dziesięć i trzy typy. W A sześć kart: cztery E i dwie M.</desc>
+<rect width="960" height="570" fill="#f3f6fa"/><rect width="960" height="78" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47" font-size="26">
+<text x="35" y="52" fill="white" font-size="33" font-weight="bold">Repertuar i liczebność kart</text>
+<text x="35" y="128" font-weight="bold">Z1 – 6 kart, 3 typy</text><text x="35" y="295" font-weight="bold">Z2 – 10 kart, 3 typy</text>
+<g stroke="#71839a" stroke-width="2" fill="#e1f3f1"><rect x="55" y="150" width="150" height="100"/><rect x="55" y="317" width="450" height="100"/></g>
+<g stroke="#71839a" stroke-width="2" fill="#183c62"><rect x="215" y="150" width="225" height="100"/><rect x="515" y="317" width="225" height="100"/></g>
+<g stroke="#71839a" stroke-width="2" fill="white"><rect x="450" y="150" width="75" height="100"/><rect x="750" y="317" width="75" height="100"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="130" y="210">A2</text><text x="327" y="210" fill="white">B3</text><text x="487" y="210">C1</text><text x="280" y="377">A6</text><text x="627" y="377" fill="white">B3</text><text x="787" y="377">C1</text></g>
+<text x="35" y="460">A6 = 4 E + 2 M: role papierowych kart, nie nowe typy.</text>
+<text x="35" y="507">R pozostaje 3; N wzrasta z 6 do 10; U(A) z 2/6 do 6/10.</text>
+<text x="35" y="548" font-size="20">Wyłącznie abstrakcyjny model, bez wniosków o odporności.</text>
+</g></svg>

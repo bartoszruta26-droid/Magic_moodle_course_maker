@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_12_01_FORM_REPERTUAR_01::Ile typów jest przy 2 A,3 B,1 C? {
+=3#Tak, trzy różne oznaczenia.
+~6#To liczba kart.
+~2#To liczba A.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_02::Czy 6 A,3 B,1 C zwiększa repertuar względem 2 A,3 B,1 C? {
+=Nie, nadal trzy typy#Tak, wzrosła liczba egzemplarzy.
+~Tak, o cztery typy#Nie dodano nowych liter.
+~Tak, o sześć typów#A nadal reprezentuje jeden typ.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_03::Jaki jest udział B w zbiorze 6 A,3 B,1 C? {
+=3/10#Tak, ogółem 10 kart.
+~3/6#To mianownik pierwszego zbioru.
+~6/10#To udział A.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_04::Czy spadek udziału B dowodzi zmiany jego liczby? {
+=Nie#Tak, mianownik może się zmienić.
+~Tak zawsze#B może pozostać 3.
+~Tak, gdy A rośnie#Wzrost A może zmienić sam udział.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_05::A ma 4 E i 2 M. Ile jest A? {
+=6#Tak, suma etykiet.
+~2#To M.
+~4#To E.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_06::Czy E i M to dwa nowe typy modelowe? {
+=Nie, role w obrębie typu#Tak, typ pozostaje A.
+~Tak#R jest odrębne.
+~Tak, jeśli etykiety są różne#Etykieta roli nie zmienia typu.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_07::Zbiór ma 8 E w 12 A i ogółem 16 kart. Jaki udział E w A? {
+=8/12#Tak, mianownik A.
+~8/16#To A z E w całym zbiorze.
+~12/16#To udział A.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_08::Czy kopia listy z identycznymi identyfikatorami dowodzi nowych egzemplarzy? {
+=Nie#Tak, dokument nie jest obiektem.
+~Tak#Nie wykazano zmiany listy.
+~Tak, jeśli nowa nazwa pliku#Nazwa nie wystarcza.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_09::Dwa M w 7 A i dwa M w 3 A. Co się zmieniło? {
+=Udział M#Tak, z 2/7 do 2/3.
+~Liczba M#Liczba nadal dwa.
+~Tożsamość M ustalona#Nie podano identyfikatorów.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_10::Czy 4,4,4 i 10,1,1 mają równe R? {
+=Tak, oba trzy#Tak, rozkłady są inne.
+~Nie, drugi ma jeden#B i C nadal obecne.
+~Nie, drugi ma dziesięć#To liczba A.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_11::Co oznacza brak pola B w tabeli? {
+=Nieznaną wartość#Tak, brak różni się od zera.
+~Zawsze zero#Zero to wartość.
+~Brak typu bez wyjątku#Nie można ustalić obecności.
+}
+
+::NAT4_12_01_FORM_REPERTUAR_12::Czy rozkład papierowych kart określa ochronę kliniczną? {
+=Nie#Tak, model nie zawiera danych klinicznych.
+~Tak, przy dużej M#To tylko etykiety.
+~Tak, gdy R równe trzy#To abstrakcyjna liczba typów.
+}
