@@ -86,11 +86,49 @@ Przy każdej decyzji podaj jeden fakt, jedną zasadę i jeden sposób weryfikacj
 
 **Robocza samoocena:** 0–2 pkt dla każdego przypadku za rozpoznanie faktów i dóbr, 0–2 za bezpieczne i wykonalne działanie. Maksymalnie 12 pkt. Nie jest to skonfigurowana ocena kursu; samodzielnie porównaj odpowiedzi z informacją zwrotną. Jeśli wskazałeś dobra, ale wybrałeś działanie krzywdzące, wróć do przypadku i zaproponuj inny środek.
 
+## 6. Punkt decyzyjny D – uzasadniony cel i niedopuszczalny środek
+
+W [KKK 1750–1756](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.index.html) [3–4] przedmiot czynu, intencja i okoliczności mają odrębne znaczenie w moralnej ocenie działania. W praktycznym przykładzie fikcyjna organizacja gromadzi fundusze na materiały edukacyjne. Jej pracownik proponuje zmyślenie informacji o już uzyskanych rezultatach, ponieważ chce przekonać większą liczbę osób do wsparcia celu. Oceniając propozycję, należy oddzielić zamierzone dobro od sposobu osiągnięcia go. Nie przygotowujemy rzeczywistych kampanii ani nie podajemy informacji o prawdziwych darczyńcach.
+
+- D1: zgódź się na zmyślenie wyników, bo organizacja ma dobry cel.
+- D2: zachowaj prawdziwe dane, opisz potrzebę i wyraźnie odróżnij prognozy od osiągniętych rezultatów.
+- D3: zakończ wszystkie działania pomocowe, ponieważ jeden z zaproponowanych sposobów jest niewłaściwy.
+
+**Informacja zwrotna:** D1 pomija moralną ocenę wybranego środka. D2 umożliwia działanie na rzecz dobra bez zniekształcania faktów. D3 zastępuje korektę jednego sposobu działania nieuzasadnionym wnioskiem o całym celu. Przygotuj krótką alternatywną informację, która opisuje realną fikcyjną potrzebę i nie podaje niepotwierdzonych osiągnięć.
+
+## 7. Punkt decyzyjny E – zabezpieczenie dostępu do informacji
+
+W fikcyjnej karcie zapisano, że dokument organizacyjny został wysłany do wszystkich zainteresowanych. Jedna osoba sygnalizuje, że nie może odczytać go w podanej formie. Organizator chce uznać działanie za zakończone. Zauważ, że przekazanie dokumentu, możliwość jego odczytania i zrozumienie treści stanowią różne etapy. Nie należy ustalać wartości człowieka na podstawie szybkości czy sposobu czytania. Przeczytaj również [Dignitas humanae 2](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) [5] w kontekście wolności i ochrony przed przymusem w sprawach religijnych. Dokument ma określony zakres teologiczny, nie jest technicznym standardem dostępności.
+
+- E1: zachowaj status „zrealizowano” bez dodatkowego sprawdzenia.
+- E2: uzgodnij równoważny sposób odczytu informacji i ustal faktyczny rezultat, nie wymagając ujawniania prywatnych danych.
+- E3: uznaj trudność użytkownika za osobistą winę.
+
+**Informacja zwrotna:** E1 myli wysyłkę z potwierdzonym skutkiem, E2 uwzględnia sprawczość osoby i wymaga sprawdzenia działania, E3 przenosi problem organizacyjny na ocenę człowieka. Nie przypisujemy rozmówcy diagnoz i nie prosimy uczestników o odgrywanie niepełnosprawności. 
+
+## 8. Punkt decyzyjny F – uczciwy zapis niepewności
+
+Zespół ma zakończyć rozliczenie fikcyjnej akcji. W rejestrze 18 zaplanowanych działań, 15 otrzymało potwierdzenie rozpoczęcia, a 12 spośród tych piętnastu potwierdzenie zakończenia. Oblicz 15/18 ≈ 83,3%, 12/15 = 80%, 12/18 ≈ 66,7%. Różne mianowniki odpowiadają różnym pytaniom i nie dowodzą wartości osób wykonujących zadania. Nie dopisujemy danych, których brakuje.
+
+- F1: uznaj wszystkie rozpoczęte czynności za zakończone.
+- F2: podaj oddzielnie statusy, mianowniki i brakujące potwierdzenia.
+- F3: zalicz niepotwierdzone czynności na podstawie przypuszczenia, że prawdopodobnie zostały wykonane.
+
+**Informacja zwrotna:** F2 jest odpowiedzialnym wyborem, ponieważ nie ukrywa niepewności. F1 i F3 nie zachowują informacji o faktycznym statusie. W prawdziwej sytuacji osoba odpowiedzialna musi mieć możliwość korekty, a zainteresowani powinni otrzymać rzetelne informacje. 
+
+## 9. Sprawdzian interaktywny — sześć decyzji
+
+[Pakiet H5P — Godność w decyzjach](../h5p/szesc_decyzji_godnosci.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, GIF (4 klatki, 3,2 s, bez zapętlenia) oraz sześć pytań, po trzy warianty odpowiedzi z indywidualnymi objaśnieniami. Alternatywa tekstowa: fakty, cel, środek i sprawdzenie skutku; punkty A–F można również opracować pisemnie. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, nawigacji Lesson i testu odtwarzania Moodle. Ćwiczenie jest dodatkowe i nie zmienia roboczej samooceny z §5.
+
 ## Źródła do samodzielnego sprawdzenia
 
 1. Dykasteria Nauki Wiary. *Dignitas infinita*, 2024, nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
 2. Katechizm Kościoła Katolickiego, 1954–1960. [Prawo naturalne](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html).
 3. Katechizm Kościoła Katolickiego, 1750–1754. [Źródła moralności](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html).
 4. Katechizm Kościoła Katolickiego, 1755–1756. [Czyny dobre i złe](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.index.html).
+
+5. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, EN.
+
+Źródła 1, 3–5 sprawdzono 26.12.2026.
 
 Status: materiał pierwszej strony Lesson, do recenzji i konfiguracji rzeczywistej nawigacji, punktacji oraz importu Moodle.
