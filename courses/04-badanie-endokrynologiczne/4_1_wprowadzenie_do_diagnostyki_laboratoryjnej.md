@@ -464,6 +464,125 @@ W przypadku niezgodności nie należy „ratować” próbki przez samodzielne z
 
 Wskaźniki interferencji i dopuszczalne progi są zależne od platformy. Wynik może być raportowany z komentarzem, wstrzymany lub wymagać nowego pobrania. Decyzję podejmuje laboratorium zgodnie z procedurą.
 
+#### 9.5.1. 🧪 Wskaźniki HIL: cecha materiału, interferencja oznaczenia i status raportu
+
+**Cel dydaktyczny:** uczestnik potrafi odróżnić informację o hemolizie, ikterii i lipemii od potwierdzenia wpływu na konkretne oznaczenie; wyjaśnia znaczenie metody, materiału i zakresu walidacji; umie na fikcyjnej karcie prześledzić status każdego oznaczenia i sporządzić bezpieczny przekaz do specjalisty, bez wykonywania rzeczywistych badań. Czas przewidziany: 100–120 minut z przerwą. Materiał do recenzji diagnosty laboratoryjnego. Cała praktyka polega na analizie kart papierowych, umownych oznaczeń A–F i odczycie źródeł. Nie używamy krwi, odczynników, próbek, aparatury laboratoryjnej ani rzeczywistych raportów. Nie wykonujemy pobierania, rozcieńczania, ponownego oznaczania, przygotowania materiału, korekty wyniku, autoryzacji lub działań klinicznych. Żadna liczba poniżej nie jest rzeczywistym indeksem, dopuszczalnym limitem interferencji ani progiem klinicznym.
+
+##### A. Teoria: trzy rodzaje informacji, których nie wolno utożsamiać
+
+Skrót HIL odnosi się do trzech często rozpatrywanych właściwości materiału w diagnostyce laboratoryjnej: hemolizy (H), ikterii (I) oraz lipemii (L). W odniesieniu do próbki hemoliza oznacza uszkodzenie krwinek i uwolnienie ich zawartości do otaczającego płynu. Może występować zarówno w organizmie, jak i poza nim. Sam zapis wskaźnika H w raporcie nie ustala mechanizmu powstania hemolizy ani nie rozpoznaje choroby związanej z rozpadem krwinek. Ikteria w opisach laboratoryjnych wiąże się z cechami materiału, na które wpływać może bilirubina. Lipemia dotyczy obecności składników lipidowych powodujących między innymi zmętnienie i rozpraszanie światła. Nie są to trzy odmiany jednego analitu, a ich występowanie może się pokrywać. Nie należy traktować litery H, I lub L jako samodzielnego klinicznego rozpoznania ani wyciągać z niej oceny zachowania osoby.
+
+Wskaźniki jakościowe lub półilościowe HIL mogą pomagać laboratorium w rozpoznawaniu potencjalnych zakłóceń analitycznych. Nie każde urządzenie dostarcza wyniki w takiej samej skali. Nawet przy podobnym nazewnictwie nie należy zakładać, że wartość raportowana jednym systemem oznacza identyczną ilość substancji zakłócającej w drugim. Wartość wskaźnika jakościowego może być przydatna do oceny materiału, ale nie musi być równoważna zwalidowanemu oznaczeniu stężenia hemoglobiny, bilirubiny, triglicerydów lub innych składników. W dokumentacji ważna jest jawna nazwa parametru oraz metoda, a nie sam kształt cyfry na wydruku.
+
+Zjawisko zakłócenia można rozpatrywać na kilku poziomach. Pierwszy to właściwość materiału, na przykład obecność składnika absorbującego lub rozpraszającego światło. Drugi to reakcja konkretnej metody na tę właściwość. Trzeci to konsekwencja jakościowa dla raportu z uwzględnieniem zasad przyjętych przez laboratorium. Wskaźnik materiału nie jest wynikiem oznaczenia hormonalnego. Reakcja metody nie jest uniwersalną miarą dla wszystkich hormonów, a laboratoryjny status raportu nie jest decyzją terapeutyczną. Uczestnik powinien potrafić nazwać poziom informacji, zanim zacznie porównywać dokumenty.
+
+Interferencje mogą wiązać się z różnymi mechanizmami. W jednym przypadku zmienia się skład chemiczny materiału w wyniku uwolnienia składnika komórek, w innym istotne jest zjawisko optyczne: absorpcja, rozpraszanie lub wpływ na odczyt. W metodach wykorzystujących odmienne zasady detekcji wpływ danego składnika może wyglądać inaczej. Występowanie kilku interferentów jednocześnie może komplikować interpretację. Nie jest uprawnione przyjęcie, że wszystkie wyniki z materiału oznaczonego flagą H są zawyżone albo że wszystkie wyniki z flagą L wymagają identycznego postępowania. Kierunek i zakres zmiany zależą od konkretnej metody i warunków jej walidacji. Kurs nie podaje mapy rzeczywistych metod podatnych na określone interferenty ani instrukcji wpływania na odczyt.
+
+Europejska grupa robocza EFLM zajmująca się fazą przedanalityczną zwracała uwagę, że praktyki dotyczące indeksów HIL oraz raportowania nie są w pełni ujednolicone. Podkreślono potrzebę jednoznacznego opisu deklaracji interferencji przez producentów. Badanie niezależne opublikowane w 2023 r. dotyczące interferencji HIL w immunoanalizach wykazało, że zakres wpływu różni się między poszczególnymi oznaczeniami. Nie przenosimy wniosku z jednej konkretnej metody na wszystkie laboratoria. Badania pediatryczne opisywały również zróżnicowane efekty HIL w analizach chemicznych. Te obserwacje wspierają zasadę czytania statusu konkretnego oznaczenia zamiast podejmowania decyzji na podstawie samego wskaźnika materiału.
+
+| Poziom dokumentacji | Pytanie, na które odpowiada | Pytanie, na które sam nie odpowiada |
+|---|---|---|
+| Cecha materiału H/I/L | Czy odnotowano określony potencjalny interferent? | Czy każdy analit został zmierzony z błędem? |
+| Zakres metody | Czy w dokumentacji określono wpływ danej cechy na to oznaczenie? | Czy osoba ma chorobę lub potrzebuje zmiany leczenia? |
+| Status raportu | Co o udostępnieniu wyniku stwierdziło odpowiedzialne laboratorium? | Czy wynik jest samodzielnym dowodem określonego rozpoznania? |
+| Komentarz jakościowy | Jakie ograniczenie wskazał autor raportu? | Czy wolno automatycznie skorygować liczbę? |
+
+##### B. Pierwszy warsztat – trzy poziomy w jednym pakiecie dokumentów
+
+Prowadzący przygotowuje trzy zestawy kart: M oznaczający umowny obiekt źródłowy, O oznaczający opis jednego oznaczenia i R oznaczający raport. Nie używamy nazw hormonów ani rzeczywistych materiałów. Każdy zestaw dotyczy wyłącznie fikcyjnych danych archiwalnych; symbol X lub Y nie może zostać przeliczony na żaden kliniczny analit. Zadaniem kursanta jest odtworzenie relacji między dokumentami, a nie ustalenie, czy rzeczywisty wynik należy udostępnić.
+
+W obiekcie M1 odnotowano cechę H. Oznaczenie X1 i oznaczenie Y1 odnoszą się do M1, lecz różnią się nazwą metody. W fikcyjnym raporcie R1 laboratorium źródłowe zapisało: „X1 – wynik udostępniony z komentarzem dotyczącym ograniczenia”. Raport R2 zawiera: „Y1 – oczekuje na wyjaśnienie”. Oba raporty mają wspólne źródło M1. Nie można z tego powodu przypisać im identycznego statusu. Przyjmujemy statusy podane przez autora, nie tworzymy ich od nowa i nie formułujemy zaleceń o wydaniu lub ponowieniu testu. Raport R3 jest kopią R1, a nie odrębnym oznaczeniem X2. W archiwum istnieją trzy dokumenty, dwa unikatowe oznaczenia i jeden obiekt źródłowy. Jeżeli ktoś policzy raporty jako próbki, zmieni znaczenie wskaźnika jakościowego.
+
+Pytanie pierwsze: czy cecha H jest potwierdzona dla M1? Tak, w ramach modelu jest odnotowana. Pytanie drugie: czy z samej flagi wiadomo, że Y1 ma błąd w określonym kierunku? Nie. Wiemy tylko, że odpowiedzialne laboratorium zapisało status „oczekuje na wyjaśnienie”. Pytanie trzecie: czy X1 można przepisać bez komentarza? Nie, ponieważ pominięcie komentarza usunęłoby część informacji, którą wskazał autor raportu. Pytanie czwarte: czy R3 potwierdza niezależność wyniku? Nie, jest kopią. Te odpowiedzi wynikają z dokumentacji, nie z fizycznych właściwości wymyślonych oznaczeń. Nie uczymy żadnej rzeczywistej reguły laboratoryjnej o H.
+
+Teraz analogiczny zestaw M2, z zapisem I i L jednocześnie, ma tylko jeden dokument O2 zawierający nazwę analitu oraz odczyt. Brakuje raportu określającego status jakościowy. W takim przypadku uczestnik pozostawia status jako nieznany. Nie może przepisać statusu X1 z M1, ponieważ dotyczy innego obiektu, innego zestawu cech i innego oznaczenia. Gdy w dokumencie źródłowym nie podano zastosowanej wersji metody, nie zastępujemy jej wersją widoczną w innej karcie. Właściwy zapis: „M2 ma odnotowane I i L; dla O2 brak powiązanej decyzji jakościowej, dlatego nie ustalono zakresu interpretacji”. W realnej opiece taki problem przekazuje się właściwemu laboratorium, a pilna pomoc nie może być opóźniona przez oczekiwanie na wyjaśnienie.
+
+##### C. Drugi warsztat – wynik udostępniony, wstrzymany i brak danych
+
+W kolejnej fikcyjnej stacji wykorzystujemy tabelę, w której każdy wiersz odpowiada jednemu oznaczeniu w archiwum. Nazwy metod są abstrakcyjne. Pole HIL zawiera wyłącznie symbole, nie rzeczywiste liczby. Pole „status raportu” stanowi treść dostarczoną przez autora karty. Nie podejmujemy własnych decyzji na podstawie tabeli.
+
+| Wiersz | Źródło | Cecha materiału | Oznaczenie i metoda | Status w dokumencie |
+|---|---|---|---|---|
+| 1 | K1 | H | X, mA | udostępniony z komentarzem |
+| 2 | K1 | H | Y, mB | wstrzymany przez autora |
+| 3 | K2 | I + L | X, mA | brak dokumentu statusu |
+| 4 | K2 | I + L | Z, mB | udostępniony z komentarzem |
+| 5 | K3 | brak cech w ocenionym zakresie | X, mA | udostępniony |
+| 6 | K4 | brak danych HIL | Y, mB | brak dokumentu statusu |
+| 7 | K2 | I + L | Z, mB, kopia 4 | kopia udostępnionego z komentarzem |
+
+Najpierw usuń z licznika powtórzenie dokumentu, ale nie usuwaj go z archiwum. Wiersz 7 jest kopią 4. Pozostaje sześć unikatowych oznaczeń. Cztery mają znany status jakościowy, w tym trzy oznaczenia udostępnione i jedno wstrzymane. Dwa oznaczenia mają brak informacji. Udział udokumentowanych statusów wynosi 4/6, a udział udostępnionych wśród oznaczeń z ustalonym statusem 3/4. Gdy raport dotyczy liczby udostępnionych w całym zbiorze, licznik 3 odnosi się do sześciu unikatowych oznaczeń, czyli 3/6. Nie znamy ostatecznego statusu dwóch pozostałych. Te liczby opisują kompletność papierowej ewidencji; nie są miernikiem bezpieczeństwa klinicznego lub zalecanej częstości wstrzymywania wyników.
+
+Zwróć uwagę na wiersz 5: „brak cech w ocenionym zakresie” oznacza inny stan dokumentacji niż „brak danych HIL” w wierszu 6. W pierwszym odnotowano ocenę, w drugim nie ma o niej informacji. Również wiersze 1 i 2 dotyczą tego samego obiektu i tej samej cechy, a jednak mają różne statusy oznaczeń. Zestawienie tych dwóch przypadków jest głównym celem stacji. Nie można orzec, że próbka jako całość jest „dobra” albo „zła” wyłącznie z jednego statusu. W praktyce rzeczywista decyzja zależy od zwalidowanych procedur laboratorium i należy do jego uprawnionego personelu.
+
+W ramach dodatkowego zadania prowadzący podaje kartę K5, na której HIL oznaczono jako „nie dotyczy tego sposobu raportowania”. Nie wolno zamienić tego zapisu na „wszystkie trzy wskaźniki ujemne”. Oznacza on jedynie, że pole nie zostało zdefiniowane w tym dokumencie. Uczestnik zapisuje „nie dotyczy”, odróżniając od pola pustego i od oceny negatywnej. Każdy z tych statusów może wymagać innego wyjaśnienia organizacyjnego. W papierowej zabawie statusy są opisane wprost, nie odtwarzamy rzeczywistych zasad testowania.
+
+**Mermaid – własny schemat dydaktyczny, nie instrukcja autoryzacji:**
+
+```mermaid
+flowchart TD
+A["Raport cech materialu H I L"] --> B["Sprawdz zakres i metode"]
+B --> C["Odczytaj status konkretnego analitu"]
+C --> D{"Czy laboratorium potwierdzilo interpretacje?"}
+D -->|Tak| E["Zachowaj wynik i komentarz"]
+D -->|Nie| F["Zachowaj status nieustalony"]
+E --> G["Przekaz informacje bez samodzielnej korekty"]
+F --> G
+```
+
+**Podpis i alt:** autorski schemat HIL przedstawia odróżnienie opisu cech materiału, metody, statusu konkretnego oznaczenia oraz komentarza laboratorium. Przy braku potwierdzenia zachowuje status nieustalony. Obie ścieżki kończą się przekazem informacji bez samodzielnej korekty. Diagram nie zawiera progów ani zasad postępowania z materiałem.
+
+##### D. Trzeci warsztat – etykiety, zakresy i korekty raportu
+
+W archiwum A zarejestrowano cechę „H – poziom X”, w archiwum B „H – poziom X”. Nie wiemy, czy X oznacza na obu kartach tę samą skalę, metodę czy zakres. Nawet identyczny zapis nie uzasadnia automatycznego porównania. Prowadzący dodaje opis metody A, w którym używa się kategorii tekstowych, oraz dokument B, w którym symbol X jest identyfikatorem serii, a nie poziomu. W ten sposób pokazuje, że symbol nie jest wielkością, zanim nie zdefiniuje się jego znaczenia. Uczestnik ma wpisać osobne pola: nazwa parametru, jednostka lub kategoria, określenie metody, data i wersja, zakres oznaczenia oraz status. Nie zaokrągla, nie konwertuje i nie wnioskuje o stężeniu interferentu.
+
+Drugi zestaw kart zawiera raport J z tekstem „udostępniono wynik X wraz z komentarzem C”. Następnego dnia pojawia się J2 z informacją „dodano korektę zapisu jednostki; bez nowego oznaczenia”. Uczestnik zachowuje pierwotny zapis i jego następcę. Nie przedstawia J2 jako potwierdzenia nowego badania. Szczególnej uwagi wymaga sytuacja, kiedy wynik liczbowy z J został przepisany do innej tabeli bez komentarza C. W archiwum kursowym uczestnik tworzy adnotację „kopiowanie nie zachowało komentarza”, zamiast zmieniać oryginalny raport. W realnym środowisku taka niezgodność podlega wyjaśnieniu przez osoby odpowiedzialne za dokumentację.
+
+Następnie prowadzący przedstawia fikcyjną rozmowę administracyjną. Osoba przekazująca notatkę mówi: „Wynik jest na wydruku, więc wszystko jest zatwierdzone”. Druga osoba odpowiada: „Przy tym obiekcie widzę H, więc nic nie powinno być wydane”. Oba stwierdzenia zawierają nieuprawnione skróty. Kursant koryguje je: „Wydruk nie potwierdza wszystkich statusów; należy zachować podane komentarze. Cecha materiału nie przesądza decyzji dla każdego oznaczenia”. Dalszy komunikat może brzmieć: „Dla K1 status X określono odrębnie od Y. Dokument Y wymaga wyjaśnienia. Proszę właściwe laboratorium o ustalenie zakresu raportu”. Nie wysyłamy takiego komunikatu do żadnej realnej instytucji i nie zmieniamy czyjegoś leczenia.
+
+##### E. Czwarty warsztat – jak ocenić źródło edukacyjne
+
+Podziel trzy kartki na źródło naukowe, materiał szkoleniowy i informację handlową. Pierwsza reprezentuje publikację o interferencjach w określonych immunoanalizach. Druga reprezentuje wykład poświęcony ogólnemu rozumieniu HIL. Trzecia reprezentuje prezentację producenta. Wszystkie mogą dostarczyć użytecznych pojęć, lecz nie mają automatycznie identycznej wagi dowodowej. W publikacji naukowej czytamy, jak określono zakres badania, co porównywano i jakie ograniczenia wskazali autorzy, bez odtwarzania protokołu. W materiale szkoleniowym identyfikujemy autora, datę, język i przeznaczenie. W materiale producenta zauważamy interes handlowy oraz zakres informacji dotyczącej konkretnych produktów. Nie stosujemy żadnych parametrów pobierania lub oznaczania zaprezentowanych w źródłach.
+
+Rozwiązany przykład: ktoś odnajduje film z ogólnym omówieniem wskaźników HIL, ale nie ma daty i informacji o tym, czy przedstawiona metoda odpowiada dokumentowi X. Czy taki film wystarczy do decyzji o wyniku? Nie. Może służyć do nauki słownictwa, ale nie jest aktualną, zwalidowaną procedurą laboratorium. W materiałach kursowych korzystamy z własnych schematów i linków. Nie kopiujemy slajdów, grafiki lub materiałów filmowych, jeśli praw do tego nie potwierdzono.
+
+##### F. Zadania samodzielne i klucz
+
+1. Obiekt P ma flagę L; raport X określono jako „udostępniony z komentarzem”, raport Y jako „status nieznany”. Podaj dwa niezależne statusy i wyjaśnij, dlaczego nie wolno przyznać statusu X raportowi Y.
+2. Zbiór zawiera osiem dokumentów, w tym dwie kopie. Z sześciu unikatowych oznaczeń pięć posiada status udokumentowany, dwa z nich są udostępnione. Oblicz udział znanych statusów oraz udział udostępnionych wśród znanych; wskaż, czego nie wiemy.
+3. W karcie Q nie wpisano HIL, w karcie R zapisano „cechy nieobecne w ocenionym zakresie”. Czy zapis jest równoważny? Podaj argument i właściwy sposób uzupełnienia tabeli.
+4. Metoda A używa kategorii tekstowych, a metoda B skali nieopisanej w dostarczonym dokumencie. Obie mają etykietę H. Wypisz trzy brakujące informacje potrzebne do porównania. Nie próbuj konwertować kategorii.
+5. Oryginał raportu zawiera komentarz, a kopia go nie ma. Co należy zachować w dokumentacji i jak opisać rozbieżność?
+6. Materiał edukacyjny producenta opisuje przykładową interferencję. Ułóż dwa zdania oddzielające wartość szkoleniową od decyzji dotyczącej rzeczywistych badań.
+7. Przygotuj krótkie fikcyjne przekazanie do specjalisty dla obiektu z I+L, jednym raportem udostępnionym z komentarzem oraz drugim bez potwierdzonego statusu. Nie proponuj procedury lub zmiany leczenia.
+
+**Odpowiedzi:** 1. X – udostępniony z komentarzem, Y – nieznany; wspólna cecha materiału nie jest wspólną decyzją jakościową. 2. 5/6 oraz 2/5; jedno oznaczenie bez statusu, liczba dokumentów nie odpowiada liczbie oznaczeń, nie wiadomo czy brakujące oznaczenie udostępniono. 3. Nie; Q pozostaje nieznane, R ma udokumentowaną ocenę ograniczoną do opisanego zakresu. 4. Definicja skali, metoda i wersja oraz zakres i jednostka; bez nich nie porównujemy kategorii. 5. Zachowujemy oba dokumenty i relację kopii, wskazujemy nieprzeniesiony komentarz. 6. Przykład: „Materiał może wyjaśniać pojęcie interferencji. Nie stanowi zwalidowanego opisu każdej metody i nie uzasadnia decyzji o rzeczywistym wyniku”. 7. „W fikcyjnym obiekcie odnotowano I oraz L; pierwszy raport udostępniono z komentarzem, a dla drugiego brak statusu. Proszę właściwe laboratorium o wyjaśnienie zakresu i niepewności”.
+
+**Rubryka (14 pkt):** po dwa punkty za każde zadanie, jeden za poprawny rezultat i drugi za wyjaśnienie ograniczenia. Aby zaliczyć bezpieczeństwo uczestnik musi zachować niezależność statusów, nie proponować samodzielnej korekty lub autoryzacji ani opóźnienia pomocy. Błąd krytyczny skutkuje powtórnym omówieniem stacji, niezależnie od wyniku punktowego.
+
+##### G. 🎮 Specyfikacja ćwiczenia H5P (do przygotowania, nie pakiet działający)
+
+W aktualnym fizycznym drzewie tego kursu nie odnaleziono istniejącej struktury H5P ani jego bibliotek, a narzędzie do budowania i sprawdzania pakietów nie jest dostępne w tym przebiegu. Poniżej zapisana jest kompletna treść projektu ćwiczenia **H5P Question Set**, z układem, pytaniami i informacją zwrotną. Nie jest to działający pakiet, nie ma zweryfikowanego manifestu, zależności, wersji bibliotek ani importu.
+
+- Tytuł: „HIL – trzy zakresy dokumentacji”; język polski; cztery pytania jednokrotnego wyboru, po 1 punkcie; bez limitu czasu, możliwość ponowienia po zakończeniu.
+- Ekran wprowadzający: odczytuj wyłącznie status autora raportu. Odpowiedzi nie stanowią instrukcji laboratorium.
+- Pytanie 1: „H jest zapisane dla M1. Czy ustala status X i Y?” A: „Nie, odczytujemy odrębne statusy” (poprawna: cecha nie jest decyzją); B: „Oba wyniki wstrzymane” (błędna: brak takiego zapisu); C: „Oba bez ograniczeń” (błędna: brak dowodu).
+- Pytanie 2: „I+L odnotowano, lecz nie ma dokumentu statusu”. A: „Nieznany” (poprawna); B: „Ujemny” (brak nie jest wartością); C: „Udostępniony” (brak potwierdzenia).
+- Pytanie 3: „Kopia nie zawiera komentarza oryginału”. A: „Zachowaj źródło i odnotuj rozbieżność” (poprawna); B: „Usuń komentarz” (utrata informacji); C: „Uznaj kopię za nowy pomiar” (brak nowej obserwacji).
+- Pytanie 4: „Dwie metody mają H w skali nieznanej”. A: „Wymagana definicja i wersja” (poprawna); B: „Wartości zawsze zamienne” (niepotwierdzony zakres); C: „H rozpoznaje chorobę” (nie jest to diagnoza).
+- Wynik 0–2: wróć do tabeli poziomów; 3: przejrzyj błędną odpowiedź; 4: poprawne rozróżnienia w modelu. Równoważna wersja tekstowa: powyższe pytania w kolejności, z wyjaśnieniem po wybraniu odpowiedzi; pełna treść dostępna dla czytników ekranu, bez obowiązku rozróżniania kolorów. Przyszłe przygotowanie wymaga sprawdzenia kompatybilnych bibliotek H5P.QuestionSet i H5P.MultiChoice, manifestu, zależności, danych i podglądu przez opiekuna kursu. Nie przeprowadzano tej weryfikacji ani importu.
+
+##### H. 🌍 Źródła i materiały multimedialne
+
+- [EFLM, European survey on preanalytical sample handling – Part 2](https://pmc.ncbi.nlm.nih.gov/articles/PMC6559623/) – europejskie badanie praktyk laboratoryjnych, 2019, angielski.
+- [Evaluation of hemolysis, lipemia, and icterus interference with common clinical immunoassays](https://pubmed.ncbi.nlm.nih.gov/36635939/) – publikacja pierwotna 2023, angielski; zakres zależny od analitu i metody.
+- [Call for more transparency in manufacturers declarations on serum indices](https://www.sciencedirect.com/science/article/pii/S0009898118301591) – stanowisko grupy EFLM, 2018, angielski; transparentność deklaracji.
+- 🎬 [Utility of HIL in Clinical Chemistry](https://myadlm.org/Science-and-Research/Clinical-Chemistry/Clinical-Chemistry-Trainee-Council/Pearls-of-Laboratory-Medicine-in-English/2018/Utility-of-HIL-in-Clinical-Chemistry) – ADLM, Yachana Kataria, 10.01.2018, oficjalna strona wykładu w angielskiej i hiszpańskiej wersji; publiczny opis i transkrypt dostępne, przydatne do terminologii. Licencji reprodukcji nie potwierdzono; nie kopiujemy slajdów, nie odtwarzano wideo.
+- 🎬 [Greiner Bio-One Talks: In-vitro hemolysis in laboratory medicine, Episode 7](https://www.youtube.com/watch?v=6IewGAdW4eo) – Greiner Bio-One, prof. Gian Luca Salvagno i Ana-Maria Šimundić, ok. 2025, angielski; publiczny podcast producenta, do dyskusji o ograniczeniach porównywania systemów. Materiał handlowo-edukacyjny, nie niezależne wytyczne; licencji reprodukcji nie potwierdzono, nie odtwarzano nagrania.
+- 🎬 [CSCC: Hemolysis, Icterus and Lipemia: New approaches to dealing with old foes](https://cscc-sccc.ca/courses/february-22-2024-hemolysis-icterus-and-lipemia-new-approaches-to-dealing-with-old-foes/) – Canadian Society of Clinical Chemists, 22.02.2024, angielski; strona szkolenia, publiczny opis wykładu; dostęp do pełnego nagrania i jego licencja niepotwierdzone. Nie zakładamy dostępności nagrania, materiał służy wyłącznie do identyfikacji tematu.
+ 
+Źródła zweryfikowano przez publiczne indeksy 26 grudnia 2026 r. Nie pobierano i nie kopiowano chronionych multimediów. Grafika Mermaid jest własnym schematem z alternatywą tekstową. Przed wykorzystaniem w nauczaniu klinicznym potrzebna jest recenzja odpowiedniego specjalisty.
+
 ---
 
 ## 10. Metody immunochemiczne
