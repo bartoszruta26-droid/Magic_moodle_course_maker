@@ -140,3 +140,84 @@ Strony i dostępne opisy sprawdzono 25.12.2026. Multimedia tylko jako linki, bez
 ## 8. Podsumowanie
 
 Newman pomaga dostrzec, że uznanie twierdzenia za prawdziwe nie wyczerpuje się w opisie formalnej poprawności rozumowania, a konkretne sprawy wymagają oceny racji. Zarazem wyrazistość wewnętrznego przekonania nie daje sama gwarancji prawdy. Krytyczna lektura polega na jasnym odróżnieniu treści, przesłanek, warunków uznania i ograniczeń wniosku. Z takiego rozróżnienia może korzystać zarówno człowiek wierzący, jak i rozmówca, który nie przyjmuje wyjściowych twierdzeń religijnych.
+ 
+
+## 9. 🔍 Warsztat rozszerzony: przeświadczenie, pewność i uprawniona ponowna analiza
+
+W poprzednich przykładach rozważaliśmy niezależność relacji. Teraz przedmiotem pracy jest sytuacja następująca **po sformułowaniu wniosku**: co znaczy rozpoznać własną pewność w danym twierdzeniu, a jednocześnie dopuścić sprawdzenie argumentu przez inną osobę? Materiał nie wymaga ujawniania osobistych przekonań. Rozdziały 6 i 7 *Grammar of Assent* z 1870 roku traktują pewność jako coś więcej niż sam akt uznania. Newman wiąże ją z refleksją nad prawdziwością uznawanego zdania i odróżnia trafną pewność od przekonania błędnego. Rozważa też trwałość pewności oraz możliwość podjęcia ponownej analizy kwestii. To nie jest teoria nieomylności każdej osoby pewnej siebie. W jego rozdziale 7 znajduje się rozróżnienie pomiędzy pewnością już osiągniętej prawdy a zdolnością nieomylnego zdobywania następnych prawd. Dydaktycznie możemy zatem odróżnić deklarowany stan umysłu od rozstrzygnięcia co do konkretnej treści, a następnie od odpowiedzialności za jej publiczne uzasadnienie.
+
+Nie przypisujemy Newmanowi niżej proponowanej karty kontroli argumentu ani współczesnego standardu redakcji. Nie zakładamy również, że jego pojęcie pewności jest identyczne z doktrynalnym pojęciem pewności wiary w KKK 157. Nasz warsztat opisuje ograniczoną sytuację nauki pracy z dokumentami. Wymaga od studenta jawnego wskazania, jaką przesłankę podważa nowa informacja, zamiast wymuszania zmiany przekonań lub udowadniania czyjejś dobrej woli.
+
+### 9.1. 📋 Pracownia wydawnicza: poprawka, która nie dotyczy wszystkiego
+
+Fikcyjna redakcja albumu o dziejach miejscowości „Wierzbowice” przyjmuje trzy zdania. Dane są wymyślone, nie imitują istniejących urzędowych dokumentów.
+
+| Teza | Treść | Racje przed korektą |
+|---|---|---|
+| T1 | Wystawa grafik była otwarta w sobotę | Księga dyżurów, oddzielna relacja organizatora |
+| T2 | Na wystawie znajdowała się grafika zatytułowana „Most” | Spis dzieł oznaczony jako lista ekspozycji |
+| T3 | Grafika „Most” była własnością autora | Domniemanie redaktora na podstawie podpisu autora |
+
+Po wydrukowaniu próbnego egzemplarza uczestnicy otrzymują kartę U1: spis dzieł sporządzono przed otwarciem wystawy i nie zawiera potwierdzenia rozwieszenia każdego dzieła. Kartę U2 tworzy fotografia sali z tego okresu, na której nie widać całej ekspozycji. Kartę U3 stanowi niezależna informacja, że podpis pod dziełem oznacza twórcę, a nie właściciela. Wszystkie karty traktujemy jako założenia fikcyjnego ćwiczenia, nie jako opisy rzeczywistych wydarzeń.
+
+Początkowa reakcja redaktora brzmi: „Skoro odkryliśmy jeden błąd, nie wiemy już nic”. Korektorka odpowiada: „Przecież przez lata byliśmy pewni wszystkich trzech zdań, więc nie ma czego zmieniać”. Student powinien uniknąć zarówno globalnego sceptycyzmu, jak i mechanicznego zachowania poprzedniej wersji. Narysuj tabelę czterech kolumn: teza, podstawa, nowa informacja, ograniczony wniosek. Nie klasyfikuj charakteru rozmówców; klasyfikuj zdania.
+
+**Rozwiązanie:**
+
+- T1 zachowuje dotychczasowe racje. U1–U3 nie dotyczą daty ani faktu otwarcia. Nie zamieniaj uzasadnionego twierdzenia w przypuszczenie tylko dlatego, że inne twierdzenie w albumie wymaga korekty.
+- T2 wymaga zmiany opisu zakresu. Lista świadczy o planowanym udziale grafiki, fotografia nie stanowi kompletnej inwentaryzacji ekspozycji. Nie rozstrzygnięto, czy grafika rzeczywiście była pokazana. Wydruk należy opisać jako zapis planu.
+- T3 nie miała wystarczającej podstawy już przed otrzymaniem U3. Pojęcie twórcy nie jest tożsame z pojęciem właściciela. Nowa informacja ujawnia błąd w pierwotnym rozumowaniu. Nie zastępuj nieuzasadnionej tezy przeciwną tezą o własności innej osoby.
+
+Przykładowy poprawiony podpis brzmi: „W sobotę otwarto wystawę grafik. W zachowanym spisie planowanych prac znalazła się grafika »Most«. Nie ustalono jej rzeczywistej obecności na ekspozycji ani własności”. Takie zdanie zachowuje to, co nadal zasadne, i oddziela nieustalone elementy. Korekta nie polega na deklarowaniu mniejszego entuzjazmu dla projektu. Polega na uzgodnieniu treści z dostępnymi racjami.
+
+```mermaid
+flowchart TD
+    A["Nowa informacja U"] --> B["Przypisz do konkretnego twierdzenia"]
+    B --> C{"Czy zmienia podstawę tej tezy?"}
+    C -->|Nie| D["Zachowaj uzasadnienie w dotychczasowym zakresie"]
+    C -->|Tak| E["Sprawdź zakres i siłę zmiany"]
+    E --> F{"Czy rozstrzyga tezę przeciwną?"}
+    F -->|Nie| G["Zawęź opis lub pozostaw otwarte pytanie"]
+    F -->|Tak| H["Uzasadnij korektę"]
+    D --> I["Udokumentuj decyzję"]
+    G --> I
+    H --> I
+```
+
+**Alternatywa tekstowa i podpis ilustracji:** autorski schemat kontroli skutku nowej informacji. Najpierw przypisz informację do konkretnej tezy. Jeżeli jej podstawa pozostaje bez zmian, zachowaj dotychczasowe uzasadnienie. Jeżeli podstawa się zmienia, sprawdź, czy zachodzi podstawa przeciwnego twierdzenia, czy jedynie brak rozstrzygnięcia. Zapisz odpowiednią decyzję. Schemat nie jest cytatem z Newmana.
+
+### 9.2. 🧩 Samodzielna praktyka: trzy spory o nowe racje
+
+**A. Zmiana nazwy:** fikcyjny plakat A opisuje pociąg turystyczny jako „Jutrzenka”, a zapis B wskazuje numer T-11. Późniejsze sprostowanie informuje, że nazwę zmieniono tydzień po publikacji A. Student ma napisać dwa zdania: jedno o pierwotnej nazwie, drugie o późniejszej nazwie; jeśli drugiej nie podano, zaznaczyć brak. Czy zmiana nazwy potwierdza zmianę numeru? Na podstawie czego mógłbyś skorygować identyfikację?
+
+**B. Ocena argumentu na forum:** w fikcyjnej grupie profesor uznał P za prawdziwe na podstawie dokumentu R. Uczestniczka znalazła dokument S, który podważa tylko datę sporządzenia R, a nie wprost twierdzenie P. Moderator pyta, czy wystarczy stwierdzić, że autorytet profesora nie zmienił się. Napisz odpowiedź składającą się z trzech części: uznanie kompetencji bez automatycznego rozstrzygnięcia, pytanie o znaczenie daty dla argumentu, możliwe dalsze sprawdzenie. Nie przypisuj profesorowi kłamstwa ani uczestniczce niewiary.
+
+**C. Dwa sposoby ujmowania treści:** dwie osoby przyjęły zdanie „Pracownia była dostępna w środę”. Pierwsza zna plan budynku, druga pamięta pobyt w sali. Później obie dowiadują się, że wejście oznaczone na planie było zamknięte. Czy obrazowe wspomnienie musi być błędne? Czy znajomość planu rozstrzyga faktyczną dostępność? Podaj możliwą inną drogę wejścia jako hipotezę wymagającą sprawdzenia, nie jako potwierdzony fakt. Następnie zapisz, czym różnią się ujęcie treści i jej sprawdzenie.
+
+**Klucz:** A: nazwa historyczna i obecna mają odrębne zakresy czasowe, nieznana nazwa pozostaje nieznana; brak podstaw do wniosku o numerze. B: kompetencja profesora może mieć znaczenie dla wiarygodności, ale trzeba ocenić rolę daty; bez tego nie wiadomo, czy S podważa P. C: zamknięcie jednego wejścia nie obala samo wspomnienia ani nie potwierdza pełnej dostępności; proponowane inne wejście pozostaje hipotezą. Wyrazistość przedstawienia i rozstrzygnięcie faktu oceniamy odrębnie.
+
+**Rubryka warsztatu (12 pkt):** A, B, C po 4 pkt: po jednym punkcie za dokładną tezę, identyfikację istotnej informacji, ograniczony wniosek i uzasadnienie. Nie przyznajemy punktów za deklarowaną pewność ani stanowisko religijne. W ramach samooceny student sam zaznacza, gdzie nie zna jeszcze odpowiedzi, ale potrafi wskazać potrzebną informację.
+
+### 9.3. 🎮 H5P – kompletna specyfikacja do wykonania, NIE działająca paczka
+
+W sekcji 04 nie stwierdzono istniejącego kompatybilnego pakietu H5P ani jego bibliotek. Propozycja pięciu pytań Single Choice Set, bez uruchamiania i zmian ocen:
+
+| Pytanie | Trzy odpowiedzi (poprawna pogrubiona) | Informacja zwrotna |
+|---|---|---|
+| U1 zmienia listę planów. Co z T1? | **Pozostaje w swoim zakresie** / Upada / Staje się tezą o właścicielu | Data otwarcia ma niezależne podstawy. |
+| Co oznacza U2? | Nie było grafiki / **Brak rozstrzygnięcia ekspozycji** / Właściciel nieznany z fotografii to nowa odpowiedź o ekspozycji | Niepełny obraz nie jest pełną inwentaryzacją. |
+| Co poprawiamy w T3? | Datę / Tytuł / **Utożsamienie twórcy z właścicielem** | Podpis autora nie przesądza własności. |
+| Czy pewność deklarowana wystarcza do sprawdzenia? | Tak / **Nie** / Tylko przy jednomyślności | Potrzebne jest uzasadnienie danego twierdzenia. |
+| Jak odczytać ponowne rozważenie kwestii? | Odrzucić wszystkie prawdy / Zakazać pytań / **Sprawdzić wpływ racji na określoną tezę** | Nie wnioskujemy globalnie z lokalnej korekty. |
+
+Przy błędnej odpowiedzi wyświetl informację zwrotną z tabeli i pozwól ponowić próbę, przy poprawnej wyświetl tę samą rację jako utrwalenie. Jeden punkt za pytanie, 5 pkt maksymalnie, orientacyjny cel 4/5, bez zapisu oceny kursowej. Pokaż wszystkie odpowiedzi tekstowo, kolejność pytań zachowaj, opcje można mieszać wraz z przypisaną informacją zwrotną; nie uzależniaj rozpoznania odpowiedzi od koloru. Przed ewentualną realizacją trzeba sprawdzić dostępność bibliotek w środowisku testowym, działanie klawiaturą i czytnikiem, wersję językową, wynik 0–5, ponowienie próby i poprawność powiązania feedbacku. Wersja papierowa: zakryj wyróżnienia, zaznacz odpowiedź i samodzielnie porównaj z kluczem. Nie zgłaszamy gotowego pliku ani importu.
+
+### 9.4. 🎧 Materiały do krytycznego porównania
+
+- [Newman, Grammar of Assent, rozdział 6 część 2](https://newmanreader.org/works/grammar/chapter6-2.html) oraz [rozdział 7](https://newmanreader.org/works/grammar/chapter7.html), 1870, EN. Źródła pierwotne. Przeczytaj fragmenty o przekonaniu i trafnej pewności oraz o ponownym rozważeniu kwestii.
+- [The Legitimacy of Certainty in John Henry Newman's Grammar of Assent](https://www.youtube.com/watch?v=1Txi_mu0BwA), Alejandro Sada, 6.06.2017, angielski według tytułu/opisu, YouTube. Wykład filozoficzny; porównaj interpretację z tekstem źródłowym.
+- [Rozgryźć Kościół: rozmowa o Newmanie](https://rdn.pl/389944/czlowiek-ktory-przez-cale-zycie-poszukiwal-prawdy-sw-john-henry-newman-bedzie-doktorem-kosciola/), RDN, rozmowa z ks. dr. Piotrem Cebulą, 23.10.2025 według strony nagrania, PL. Strona zawiera link audio; odróżnij biografię od argumentacji.
+- [PODCAST Lev XIV.: Kardinál Newman učitelem církve i světlem do budoucna](https://www.vaticannews.va/cs/papez/news/2025-11/lev-xiv-kardinal-newman-ucitelem-cirkve-i-svetlem-do-budoucna.html), Vatican News, listopad 2025, CZ. Materiał o recepcji kościelnej; nie jest streszczeniem rozdziałów 6 i 7.
+- [Allerheiligen: Papst erhebt Newman zum Kirchenlehrer](https://www.vaticannews.va/de/papst/news/2025-11/papst-messe-leo-xiv-newman-kirchenlehrer-allerheiligen-bildung.html), Vatican News, 1.11.2025, DE, materiał z opcją odsłuchu. Porównaj z czeską relacją jako przekazami dotyczącymi tego samego wydarzenia, a nie dwoma odrębnymi dowodami filozoficznymi.
+
+Weryfikacja 26.12.2026: publiczne strony, tytuły i opisy/metadane; nie odsłuchano zawartości ani nie potwierdzono napisów, języka mówionego wykładu lub licencji otwartej. Wyłącznie odsyłacze, nie pobieramy ani nie odtwarzamy nagrań, muzyki czy cudzych grafik. Brak odpowiednio zweryfikowanego materiału RU/ZH/SK nie został zastąpiony fikcyjnym adresem. Diagram autorski, tekst alternatywny powyżej.
