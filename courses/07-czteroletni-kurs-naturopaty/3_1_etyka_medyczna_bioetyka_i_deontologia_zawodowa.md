@@ -143,7 +143,32 @@ Wybierz jedną kartę konfliktu interesów i jedną kartę dotyczącą dowodu. Z
 
 ## 10. Wariant interaktywny do pilotażu
 
-[Pakiet H5P – Cel, zgoda, ryzyko, zapis](h5p/3_1_mapa_etyczna.h5p) (505954 B) zawiera autorską mapę z czterema hotspotami, cztery graficzne etapy sterowane przez użytkownika i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: rozpoznaj cel i ograniczenia dowodu, uzyskaj dobrowolną decyzję, oceń ryzyko i konflikt interesów, a następnie zapisz fakty oraz niepewność. Nie odgrywamy czynności klinicznych. Pakiet typu content-only wymaga zgodnych bibliotek H5P. Sprawdzono strukturę ZIP i sumy kontrolne; działanie interakcji, animacje przejścia, dostępność i import w docelowym Moodle pozostają do pilotażu.
+[Pakiet H5P – Cel, zgoda, ryzyko, zapis](h5p/3_1_mapa_etyczna.h5p) (630334 B) zawiera autorską mapę z czterema hotspotami, cztery graficzne etapy sterowane przez użytkownika, krótki autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy zachowane pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: rozpoznaj cel i ograniczenia dowodu, uzyskaj dobrowolną decyzję, oceń ryzyko i konflikt interesów, a następnie zapisz fakty oraz niepewność. Nie odgrywamy czynności klinicznych. Pakiet typu content-only wymaga zgodnych bibliotek H5P. Sprawdzono strukturę ZIP i sumy kontrolne; działanie interakcji, odtwarzanie GIF, animacje przejścia, dostępność i import w docelowym Moodle pozostają do pilotażu.
+
+## 11. Pracownia szósta: incydent, naruszenie i odpowiedzialność za reakcję
+
+Zasada poufności nie kończy się w chwili podpisania formularza. W praktyce trzeba też rozpoznać, kiedy błąd wymaga zatrzymania dalszego udostępniania, rzetelnej dokumentacji i zgłoszenia odpowiedniej osobie. Artykuł 9 deklaracji UNESCO [1] dotyczy poszanowania prywatności i poufności informacji. W prawie Unii Europejskiej [RODO, art. 33–34](https://eur-lex.europa.eu/legal-content/pl/ALL/?uri=CELEX%3A32016R0679) [5] rozróżnia obowiązki administratora wobec organu nadzorczego i osób, których dane dotyczą. UODO [9] omawia termin reakcji oraz ocenę ryzyka. Rozpoznanie incydentu w modelowym zadaniu nie oznacza samodzielnego rozstrzygnięcia odpowiedzialności prawnej.
+
+Pracownia używa fikcyjnych danych, jedynie kodów literowych. Nie odtwarzamy rzeczywistego naruszenia i nie wysyłamy wiadomości na prawdziwe adresy. Prowadzący przekazuje opis błędu i kartę czynności. Kursant zapisuje to, co wiadomo, oraz niewiadome, nie powiększa kręgu osób mających dostęp do informacji.
+
+### Sześć kart decyzji
+
+| Karta | Zdarzenie modelowe | Właściwy kierunek reakcji |
+|---|---|---|
+| I1 | Plik z niepotrzebnymi informacjami o zdrowiu znalazł się w nieodpowiednim folderze | Zatrzymać dalszy dostęp w granicach roli; sprawdzić, komu go udostępniono. |
+| I2 | Osoba zgłasza pomyłkę adresata, brak potwierdzenia odczytu | Nie utożsamiać braku potwierdzenia z pewnością, że wiadomości nie odczytano. |
+| I3 | Pracownik chce usunąć wszystkie ślady błędu | Nie ukrywać zdarzenia; zachować niezbędną dokumentację w bezpiecznym miejscu. |
+| I4 | Uczestnik proponuje publicznie pokazać przykładową historię pacjenta | Zastąpić ją całkowicie fikcyjnym opisem, nie zakładać anonimowości po samym usunięciu nazwiska. |
+| I5 | Nie ustalono, kto jest administratorem danych | Uzupełnić ścieżkę odpowiedzialności; nie wstrzymywać przekazania informacji o ryzyku. |
+| I6 | Pojawia się informacja o kolejnej kategorii danych po pierwszym zgłoszeniu | Przekazać aktualizację właściwej osobie, oddzielić znane fakty od przypuszczeń. |
+
+### Ćwiczenie z chronologii
+
+W fikcyjnym scenariuszu pracownik zauważa sygnał w poniedziałek o 9:00, przekazuje go odpowiedzialnej osobie o 9:20, a administrator stwierdza naruszenie o 11:00. Założenie zadania: stwierdzenie nastąpiło rzeczywiście o 11:00, bez zmiany strefy czasowej. Po 72 godzinach od tego momentu przypada czwartek 11:00. W myśl art. 33 ust. 1 RODO, jeśli obowiązek zgłoszenia występuje, zgłoszenie powinno nastąpić bez nieuzasadnionej zwłoki, w miarę możliwości w tym czasie; istnieje wyjątek dotyczący małego prawdopodobieństwa ryzyka dla praw lub wolności osób. Nie jest to zezwolenie na oczekiwanie do ostatniej godziny. Artykuł 34 dotyczy odmiennej kwestii zawiadamiania osób przy wysokim ryzyku, z warunkami określonymi w przepisie. Właściwa ocena należy do administratora, nie do kursanta.
+
+Zadanie końcowe: napisz notatkę, która oddziela czas sygnału, przekazania informacji, stwierdzenia i dalszych decyzji. Nie podawaj nazwy konkretnej osoby ani danych zdrowotnych. Oceń, czy w karcie znajduje się informacja o zabezpieczeniu dostępu, a jeśli jej nie ma, oznacz „nie ustalono”. Wnioski oznacz jako szkoleniowe, nie prawne rozstrzygnięcie sprawy. Oceniający sprawdza poprawność chronologii, zakres ujawnienia i zdolność do szybkiego przekazania informacji bez ukrywania błędu.
+
+W arkuszu rozróżnij także osobę, która przyjęła zgłoszenie, od osoby odpowiedzialnej za ocenę ryzyka; przyjęcie informacji nie dowodzi wykonania wszystkich dalszych czynności.
 
 ## Bibliografia
 
@@ -156,5 +181,7 @@ Wybierz jedną kartę konfliktu interesów i jedną kartę dotyczącą dowodu. Z
 
 7. World Medical Association. WMA International Code of Medical Ethics, 2022. https://www.wma.net/policies-post/wma-international-code-of-medical-ethics/, EN.
 8. Główny Inspektorat Sanitarny. Suplementy diety vs. produkty lecznicze. https://www.gov.pl/web/gis/suplementy-diety-vs-produkty-lecznicze2, PL.
+
+9. Urząd Ochrony Danych Osobowych. [W jakim terminie należy zgłosić naruszenie Prezesowi UODO?](https://uodo.gov.pl/pl/525/2584), PL, 26.12.2026.
 
 Źródła 1–6 sprawdzone 23.12.2026; 1, 7–8 odczytano 26.12.2026. Autorskie przypadki, formularze i diagram. Niezależna recenzja bioetyczno-prawna, render diagramu i import Moodle pozostają otwarte.
