@@ -1,0 +1,71 @@
+::NATU_33_1_01_OTOCZENIE::Dostępna jest wersja powiększona ogłoszenia. Co ustalono? {
+=Cecha otoczenia istnieje#To nie dowodzi wpływu na każdego odbiorcę
+~Każdy przeczytał ogłoszenie#Dostępność nie potwierdza wykonania
+~Wszyscy byli na spotkaniu#Udział wymaga odrębnego dowodu
+}
+
+::NATU_33_1_02_WPLYW::L odczytała godzinę dzięki większemu drukowi. Jaki jest zakres? {
+=Wpływ formatu na konkretne zadanie#Nie rozszerzaj go na wszystkie aktywności
+~Wpływ na wszystkie zadania#Karta dotyczy jednego zadania
+~Brak jakiegokolwiek wpływu#Zapis podaje konkretny wpływ
+}
+
+::NATU_33_1_03_NIEUSTALONE::M nie widziała tablicy. Jak ocenić wpływ druku w tej sytuacji? {
+=Nieustalony#Nie zebrano informacji o wpływie
+~Na pewno ułatwienie#Nie ma dowodu kontaktu
+~Na pewno bariera#Brak kontaktu nie określa bariery
+}
+
+::NATU_33_1_04_ZAKRES::Na tym samym blacie odnotowano dwa różne wyniki zadań. Co zrobić? {
+=Opisać wyniki odrębnie#Każdy wynik ma własny zakres
+~Uśrednić oba jako jedną zdolność#Różne zadania nie są jedną miarą
+~Przyjąć wyłącznie lepszy wynik#Wybór usuwa drugi udokumentowany fakt
+}
+
+::NATU_33_1_05_PRZYCZYNA::Nie odczytano małego podpisu i nie ustalono przyczyny. Jak to zapisać? {
+=Rezultat oraz przyczyna nieustalona#Brak wiedzy o przyczynie zachowujemy
+~Przyczyną jest na pewno blat#Karta nie potwierdza przyczyny
+~Przyczyną jest na pewno osoba#Taki wniosek nie wynika z karty
+}
+
+::NATU_33_1_06_FORMAT::W drugim dniu poprawnie wskazano tytuł w innym formacie. Co potwierdzono? {
+=Wynik konkretnego zadania w drugim kontekście#Nie ustalono zmiany właściwości osoby
+~Odczytano całą wystawę#Tytuł to nie całość
+~Poprawiło się zdrowie#Karty nie zawierają danych zdrowotnych
+}
+
+::NATU_33_1_07_PREFERENCJA::T wybrała katalog zamiast stoiska. Co opisuje wybór? {
+=Preferencję roli#Wybór nie jest wynikiem próby
+~Brak zdolności do stoiska#Nie wykonano oceny zadania
+~Pełną zdolność do stoiska#Nie ma odpowiedniego dowodu
+}
+
+::NATU_33_1_08_DOSTEPNOSC::Organizator przygotował miejsce i instrukcję. Czy to dowód samodzielnego wykonania? {
+=Nie, to opis dostępności#Faktyczne wykonanie opisuje osobny zapis
+~Tak, miejsce potwierdza umiejętność#Myli dostęp i wykonanie
+~Tak, instrukcja jest wynikiem zadania#Myli materiał i rezultat
+}
+
+::NATU_33_1_09_PRODUKT::Zespół przygotował plakat. Co wiemy o każdej osobie? {
+=Indywidualny wkład wymaga odrębnego dowodu#Produkt zbiorowy nie potwierdza każdej czynności
+~Każdy zrobił cały plakat#Brak takiego dowodu
+~Każdy wykonał identyczny wkład#Wkład może być różny
+}
+
+::NATU_33_1_10_OBECNOSC::S podpisała listę obecności bez karty czynności. Co wiemy? {
+=Obecność, wkład nieustalony#Nie wiadomo, co wykonano
+~S nie wykonała nic#Brak karty nie dowodzi braku wkładu
+~S wykonała cały plakat#Lista nie wykazuje takiego rezultatu
+}
+
+::NATU_33_1_11_WYBOR::D wybrała transkrypcję. Co można napisać? {
+=D wybrała tę formę#Nie oceniono innych możliwości
+~D nie może korzystać z nagrania#Wybór nie dowodzi ograniczenia
+~D zrozumiała całość materiału#Nie ma dowodu pełnego zrozumienia
+}
+
+::NATU_33_1_12_RAPORT::D poprawnie wskazała godzinę. Co pozostaje nieustalone? {
+=Pełne zrozumienie i obecność#Wynik jednego zadania nie potwierdza tych etapów
+~Sam poprawny odczyt#Karta potwierdza ten wynik
+~Istnienie wszelkich formatów#Nie wynika z odpowiedzi na pytanie
+}
