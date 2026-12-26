@@ -112,6 +112,42 @@ Rozważ trzy fikcyjne dokumenty. Pierwszy to decyzja organizatora zajęć o przy
 W grupach sporządź dwa krótkie opisy: pierwszy wyjaśnia źródło normy bez interpretacji, a drugi przedstawia pytanie o jej stosowanie. W recenzji inny zespół sprawdza, czy opis wskazuje właściwy dokument i czy nie zawiera wniosku, którego tekst nie rozstrzyga. Jeśli odczytano jedynie fragment, wyraźnie zaznacz jego zakres. Przy rzeczywistym sporze konieczna jest kompetentna konsultacja, nie szkoleniowa karta.
 
 
+## 9. Pracownia F: od tekstu normy do pytania o interpretację
+
+W poprzedniej pracowni porównywano zakres dwóch porządków prawnych. Teraz uczymy się odróżniać lekturę normy od jej wiążącej interpretacji lub zastosowania przez właściwy organ. W [KPK, kan. 16–18](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html) [7] znajdują się m.in. zagadnienia interpretacji autentycznej, znaczenia słów w kontekście oraz ścisłej interpretacji ustaw dotyczących kar, ograniczenia swobodnego wykonywania uprawnień lub wyjątków. Wersja [łacińska](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html) [10] pozwala zestawić oryginalną terminologię z tłumaczeniem. Warto zauważyć, że nie każdy komentarz do kanonu ma charakter normatywny. Nie każde zdanie kanonisty ani prowadzącego zajęcia jest autentyczną interpretacją prawa. Tekst kanonu służy analizie; czytanie go w grupie nie ustanawia żadnego urzędu, nie nadaje jurysdykcji i nie upoważnia do wymierzania kar.
+
+### 9.1. Karta tekstu i kontekstu
+
+Prowadzący przygotowuje trzy hipotetyczne reguły organizowania zajęć, wyraźnie oznaczone jako autorskie przykłady, a nie przepisy kościelne. Pierwsza dotyczy udostępnienia plików, druga korzystania z sali, trzecia terminu zgłaszania uwag. Wydaje także karty, na których znajdują się niepełne objaśnienia. Student ma wskazać, gdzie kończy się treść reguły, gdzie zaczyna się komentarz, a gdzie pojawia się jego własny wniosek. Zastosujemy przy tym ogólny dydaktyczny schemat badania źródła, nie będziemy stosować KPK do regulaminu świeckiej instytucji bez podstawy. 
+
+| Karta | Fikcyjna sytuacja | Modelowa analiza |
+| --- | --- | --- |
+| T1 | Reguła dotyczy wyłącznie udziału w zajęciach lokalnych, komentarz rozszerza ją na całe życie uczestnika | Nie rozszerzać zakresu wbrew dostępnym informacjom; ustalić adresatów i cel. |
+| T2 | Prowadzący opisał swoją preferencję jako decyzję obowiązującą wszystkie grupy | Odróżnić opinię, propozycję i akt właściwego decydenta. |
+| T3 | Reguła wymienia termin i warunek, w objaśnieniu pominięto warunek | Przywrócić kontekst, nie dopisywać konsekwencji, których tekst nie potwierdza. |
+| T4 | Dwie wersje tłumaczenia używają słowa o nieco innym znaczeniu | Wskazać odpowiednie źródło, porównać zakres; nie uznawać różnicy za automatycznie nową normę. |
+| T5 | Komentarz interpretuje brak odpowiedzi jako zgodę na ujawnienie prywatnej informacji | Nie wywodzić zgody z milczenia bez podstawy; sprawdzić właściwą ochronę danych i decyzje osoby. |
+| T6 | W dokumencie nie ustalono skutku określonej sytuacji | Odnotować lukę i zwrócić się do właściwego decydenta; nie wymyślać sankcji. |
+
+Przy T6 rozważ także [kan. 19 KPK](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html) [7], który dotyczy wskazanych podstaw rozstrzygnięcia w określonym przypadku braku normy i wyłącza sprawy karne. Nie stosujemy tego kanonu do fikcyjnego świeckiego regulaminu. Używamy go jako przykładu pokazującego, że sam brak dosłownego uregulowania nie daje dowolności interpretatorowi. W razie rzeczywistej sprawy właściwe są porządek prawny, kompetencje oraz procedury, których kurs nie zastępuje.
+
+### 9.2. Kryterium odpowiedzialnego komentarza
+
+Zapisz w notatce dosłownie nazwę dokumentu, numer jednostki redakcyjnej i wersję językową, bez kopiowania długich fragmentów. Następnie własnymi słowami wskaż, co tekst rozstrzyga i czego nie rozstrzyga. Ostatnie pole to pytanie, które skierowano by do odpowiednio właściwej osoby. W ćwiczeniu nie wykonuje się żadnych rzeczywistych kontaktów. Prowadzący przekazuje drugą kartę z uzupełnionym warunkiem, a student koryguje wcześniejszy wniosek. Oceniający sprawdza poprawność atrybucji, wierność pełnemu zakresowi informacji i jawne przyznanie, że w razie niejasności konieczna jest dalsza weryfikacja. Nie ocenia się sumienia autora ani stopnia jego posłuszeństwa.
+
+## 10. Pracownia G: podstawowa zasada i różnorodność rozwiązań
+
+[Katechizm Kościoła Katolickiego, 1957–1959](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.html) [3] przedstawia zarówno wspólne podstawowe zasady, jak i potrzebę namysłu uwzględniającego warunki, w których są stosowane. [Międzynarodowa Komisja Teologiczna, W poszukiwaniu etyki uniwersalnej](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html) [11] podejmuje zagadnienie zastosowania wspólnych zasad w zmiennych okolicznościach. Można je porównać z [wersją angielską](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_en.html), pamiętając, że to ten sam dokument, nie niezależne źródło dowodowe. Wykorzystujemy go jako opracowanie Komisji, a nie jako tekst kodeksu prawa lub samodzielny akt jurysdykcji.
+
+Zadanie dotyczy fikcyjnej społeczności, która organizuje dostęp do materiałów edukacyjnych. Istotna zasada to troska o osobę i dobro wspólne, a praktyczny problem to ograniczony czas, liczba materiałów i różne potrzeby organizacyjne. Prowadzący daje dwa warianty: w pierwszym materiały są dostępne w jednej porze, w drugim są dwie krótsze sesje. Oba mają ten sam cel, ale różnią się warunkami wykorzystania przestrzeni. Student powinien ocenić wykonalność i sposób traktowania uczestników, nie przypisywać innym niższej wartości z powodu zdolności uczestniczenia.
+
+### 10.1. Rachunek zasobów bez utożsamiania go z oceną moralną
+
+W modelu istnieje 30 egzemplarzy drukowanych materiałów, wśród których 5 wymaga wymiany z powodu nieczytelności. Jest także 20 dostępów elektronicznych. Nie wiadomo, czy odbiorcy tych dwu form się pokrywają. Liczba czytelnych egzemplarzy wynosi 25. Jeżeli umowny rejestr potwierdzi, że każdy czytelny egzemplarz i każdy dostęp przypisano dokładnie jednej osobie, 8 osób otrzymało obie formy i żadna osoba nie otrzymała powtórnie tej samej formy, można obliczyć 25 + 20 − 8 = 37 osób objętych co najmniej jedną formą. Nie oznacza to 37 osób zaspokojonych w każdej potrzebie. Przed potwierdzeniem danych suma 45 mówi o formach udostępnienia, nie liczbie unikalnych odbiorców.
+
+W drugiej rundzie naprawiono 5 egzemplarzy. Wzrost liczby czytelnych egzemplarzy z 25 do 30 wynosi 5/25 = 20%. Nie można z tego wyprowadzić dwudziestoprocentowej poprawy sprawiedliwości lub dobrostanu ludzi. Praktyczne zadanie polega na wskazaniu jednej zmiany zwiększającej dostępność, jednej informacji o brakujących danych i jednej granicy odpowiedzialności grupy. Jeśli organizator nie ma kompetencji do zmiany warunków, może przygotować udokumentowaną propozycję, nie deklarować, że decyzja została podjęta. Za poprawne obliczenia oraz rozróżnienie zasady od wskaźnika przyznaje się po dwa punkty.
+
+
 ## Bibliografia
 
 1. KKK. [The Moral Law](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.html), 1950–1954, EN.
@@ -124,5 +160,8 @@ W grupach sporządź dwa krótkie opisy: pierwszy wyjaśnia źródło normy bez 
 7. KPK. [Cann. 7–22](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), Kościół łaciński, EN.
 8. Konstytucja RP. [Rozdział I, art. 7](https://www.sejm.gov.pl/prawo/konst/polski/1.htm), PL.
 9. Konstytucja RP. [Rozdział II, art. 30–31](https://www.sejm.gov.pl/prawo/konst/polski/2.htm), PL.
+
+10. KPK. [Liber I, can. 16–19](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html), LA.
+11. Międzynarodowa Komisja Teologiczna. [W poszukiwaniu etyki uniwersalnej: nowe spojrzenie na prawo naturalne](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html), 2009, PL; [wersja EN](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_en.html).
 
 Dostęp 26.12.2026; publiczne odsyłacze, nie potwierdzono licencji na reprodukcję.
