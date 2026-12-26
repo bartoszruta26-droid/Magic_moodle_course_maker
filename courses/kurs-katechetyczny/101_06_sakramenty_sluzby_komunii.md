@@ -48,6 +48,34 @@ Ocena: sześć punktów za poprawną lekturę źródeł, sześć za rozróżnien
 
 [Interaktywny H5P do pilotażu](h5p/101_06_mapa_sakramentow_sluzby.h5p): cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele i karty w §§1–5. Infografika nie przedstawia obrzędów, nie symuluje sakramentu ani nie stwierdza ważności. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle.
 
+## 7. Pracownia D — odpowiedzialność, a nie stopniowanie godności
+
+Zaczynamy od trzech osobnych pytań: jaki sakrament opisuje tekst, o jakiej posłudze mówi i jakie zadanie powierzone konkretnej osobie można rzeczywiście udokumentować? [KKK 1554–1556, 1559–1560](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_6/iii_the_three_degrees_of_the_sacrament_of_holy_orders.html) [7] pozwala odróżnić stopnie święceń oraz odniesienie posługi biskupiej do komunii hierarchicznej. Nie jest to katalog osobistych przywilejów. Zespół nie nadaje nikomu rangi ani nie ocenia rzeczywistych święceń.
+
+Na arkuszu przygotuj trzy kolumny. Do pierwszej wpisz wyłącznie określenia dotyczące sakramentu obecne w dokumencie, do drugiej zadania wymienione w jego kontekście, do trzeciej pytania o podstawę kompetencji w konkretnej sytuacji. Przykład: organizator spotkania umieszcza w ogłoszeniu informację o zaproszonym prelegencie i nie przypisuje mu funkcji, której nie potrafi potwierdzić. Uczestnik może umieć przedstawić nauczanie Kościoła, ale sama wiedza nie stanowi dowodu, że otrzymał urząd. Prowadzący sprawdza poprawność tekstu, nie deklaracje osobistej świętości.
+
+| Fikcyjna informacja | Właściwe pytanie kontrolne | Wynik ćwiczenia |
+|---|---|---|
+| A: opis trzech stopni święceń | Czy tekst rozróżnia stopnie jednego sakramentu? | Sprawdzić §1554; nie tworzyć trzech odrębnych sakramentów. |
+| B: opis pomocy charytatywnej | Czy źródło opisuje służbę, czy też ustanawia urząd? | Nie wyprowadzać urzędu z samego wykonywania zadania. |
+| C: program spotkania wspólnoty | Czy tytuł uczestnika został właściwie zweryfikowany? | Usunąć niepotwierdzone określenie i zostawić neutralny opis roli. |
+
+Każdy zespół przedstawia jedną poprawioną informację, wskazuje podstawę źródłową i zaznacza zakres niewiedzy. Dopuszczalna jest odpowiedź „nie można ustalić na podstawie tych danych”. Nie przyznajemy dodatkowych punktów za obfitość tytułów.
+
+## 8. Pracownia E — wspólna odpowiedzialność małżonków
+
+W części o skutkach małżeństwa [KPK, kan. 1135–1136](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html) [8] odnosi wzajemne prawa i obowiązki do wspólnoty życia małżeńskiego, a troskę o wychowanie dzieci do odpowiedzialności rodziców. Tekst dotyczy prawa Kościoła łacińskiego. Nie zastępuje postanowień prawa państwowego i nie upoważnia katechety do rozstrzygania sporów rodzinnych. Wykorzystaj też [rosyjskie wydanie KPK](https://www.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_russian.pdf#page=444) [9], porównując sens tych dwóch kanonów według numeracji, nie przypadkowej strony drukowanej książki.
+
+Wymyślona rodzina planuje tydzień wspólnego życia. Zamiast przypisywać wszystkim te same zadania według płci, grupa układa listę potrzeb: posiłki, odpoczynek, czas z dziećmi, czynności domowe i możliwość rozwoju każdej osoby. Uczestnicy nie podają własnej historii ani danych bliskich. Na karcie planu zapisują, które działania wymagają uzgodnienia, kto odpowiedzialnie wykona przyjęte zadanie i kiedy należy plan ponownie omówić. Równy status małżonków nie wymaga matematycznie identycznego rozdziału każdej pojedynczej czynności, lecz wyklucza traktowanie jednego z nich jako pozbawionego praw uczestnika wspólnoty.
+
+| Karta | Sytuacja modelowa | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| SC7 | Obowiązki domowe opisano z góry jako przysługujące tylko jednej osobie. | Sprawdzić założenie o wspólnej odpowiedzialności; zaproponować dobrowolne uzgodnienie bez przymusu. |
+| SC8 | Wspólny plan opieki nie uwzględnia odpoczynku jednej osoby. | Zidentyfikować pominiętą potrzebę i otworzyć możliwość zmiany planu; nie żądać osobistych wyjaśnień. |
+| SC9 | W materiałach wychowanie religijne zastępuje wszelkie inne aspekty troski o dziecko. | Odczytać zakres kan. 1136 i uwzględnić wszystkie wymienione w nim dziedziny wychowania. |
+
+**Kryterium praktyczne:** prawidłowe rozróżnienie normy, przykładu organizacyjnego i pytania wymagającego specjalistycznej pomocy. W sytuacji faktycznego zagrożenia bezpieczeństwa nie stosuje się tej karty jako narzędzia wymuszania rozmowy ani pojednania. 
+
 ## Bibliografia
 
 1. KKK. [The Sacraments at the Service of Communion](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three.html), 1534–1535, EN.
@@ -56,5 +84,9 @@ Ocena: sześć punktów za poprawną lekturę źródeł, sześć za rozróżnien
 4. KKK. [Matrimonial Consent](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/iii_matrimonial_consent.index.html), 1625–1628, EN.
 5. KKK. [Matrimony: In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/in_brief.html), 1661–1662, EN.
 6. KKK. [The Celebration of Marriage](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/ii_the_celebration_of_marriage.html), 1621–1623, EN.
+
+7. KKK. [Three Degrees of the Sacrament of Holy Orders](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_6/iii_the_three_degrees_of_the_sacrament_of_holy_orders.html), 1554–1556, 1559–1560, EN.
+8. KPK. [Księga IV, skutki małżeństwa](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), kan. 1135–1136, EN.
+9. KPK. [Кодекс канонического права](https://www.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_russian.pdf#page=444), kan. 1135–1136, RU; odsyłacz do oficjalnej publikacji, bez kopiowania tekstu.
 
 Sprawdzenie odsyłaczy 26.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Materiał w rozbudowie do minimum 2500 słów; niezależna recenzja teologiczno-kanoniczna oraz pilotaż Moodle pozostają otwarte.
