@@ -83,6 +83,40 @@ W przygotowaniu wyjaśnienia do SU10 pomocne jest [KKK 1516](https://www.vatican
 
 Prowadzący wybiera jedną kartę, sprawdza poprawność odsyłacza, zaznacza, czy twierdzenie dotyczy teologii, normy prawa łacińskiego czy organizacji nauczania. Następnie weryfikuje język: czy nie sugeruje przymusu, nie obiecuje efektu zdrowotnego i nie żąda ujawnienia sytuacji osobistej. Zapisuje propozycję jednej poprawki. Ocenę można przeprowadzić anonimowo na fikcyjnej karcie; nie oceniamy decyzji religijnych. 
 
+## 9. Pracownia D — teologia sakramentu a różne porządki kanoniczne
+
+W katolickich Kościołach wschodnich istnieją właściwe tradycje liturgiczne i odrębne przepisy kanoniczne. [Kodeks kanonów Kościołów wschodnich (CCEO)](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [9] dotyczy w omawianej części między innymi pokuty (kan. 718–736) i namaszczenia chorych (kan. 737–742). Nie wolno przedstawiać Kodeksu prawa kanonicznego Kościoła łacińskiego jako jedynego zbioru norm wszystkich katolickich Kościołów sui iuris. Różnice przepisów nie oznaczają dowolności ani uprawnienia katechety do samodzielnego rozstrzygania konkretnej sytuacji. Czytamy dokumenty źródłowe dla rozumienia ich zakresu, nie dla wykonywania czynności sakramentalnych. Należy uwzględnić aktualność przepisów, prawo partykularne oraz właściwe konsultacje.
+
+| Przedmiot | KPK | CCEO | Zadanie dydaktyczne |
+|---|---|---|---|
+| Znaczenie pokuty | Kan. 959 | Kan. 718 | Wyjaśnić pojednanie z Bogiem i Kościołem. |
+| Szczególna ochrona informacji | Kan. 983–984 | Kan. 733–734 | Rozróżnić tajemnicę sakramentalną od zwykłej poufności. |
+| Szafarz namaszczenia | Kan. 1003 | Kan. 739 | Wskazać właściwe źródło, nie przypisywać tej roli katechecie. |
+| Troska o osoby chore | Kan. 1001, 1004 | Kan. 737–738 | Wyjaśnić odpowiedzialność duszpasterską bez wydawania orzeczeń. |
+
+Kan. 737 § 2 CCEO odnosi się do zachowania praktyki wspólnego sprawowania sakramentu przez kilku kapłanów w tych Kościołach, w których taki zwyczaj występuje, jeśli jest to możliwe. Nie jest to dowód, że w każdym przypadku trzeba przyjąć identyczną liczbę szafarzy w każdym Kościele. Nie rozstrzygamy indywidualnie ważności obrzędów, nie odtwarzamy ich formuł ani gestów. W [KKK 1480–1481](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/xi_the_celebration_of_the_sacrament_of_penance.index.html) [10] uwzględniono również odmienności liturgiczne, czego nie należy mylić z niejednolitym znaczeniem całego sakramentu.
+
+W pierwszej rundzie student odszukuje w CCEO dwa numery odpowiadające podanym zagadnieniom. Druga osoba sprawdza, czy odsyłacz prowadzi do właściwego tekstu. Trzecia przygotowuje własnymi słowami krótką notatkę o zakresie normy. Osoba, która nie zna łaciny, może pracować z odpowiednią pomocą i jasno wskazać wykorzystany przekład. Nie przedstawia roboczej parafrazy jako autorytatywnego przekładu prawniczego. W kolejnej rundzie każdy zaznacza jedno nieuprawnione uogólnienie, np. przypisanie prawa partykularnego bez sprawdzenia właściwego Kościoła. Przy realnym pytaniu należy umożliwić właściwą konsultację.
+
+## 10. Pracownia E — od skutku duchowego do odpowiedzialnego wyjaśnienia
+
+W [KKK 1496](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/in_brief.html) [11] przedstawiono skutki duchowe sakramentu pokuty, w tym pojednanie z Bogiem i Kościołem oraz umocnienie życia chrześcijańskiego. Analogicznie [KKK 1532](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html) [5] podsumowuje właściwą łaskę namaszczenia chorych. Odpowiedzi w katechezie nie powinny sprowadzać tych treści do pomiaru samopoczucia lub oczekiwanego wyniku medycznego. Nie oceniamy też stanu sumienia innej osoby.
+
+| Karta | Modelowy problem | Kierunek rozróżnienia |
+|---|---|---|
+| SU13 | Przeniesiono normę KPK do wszystkich katolickich Kościołów sui iuris. | Odszukać właściwy zakres KPK i CCEO. |
+| SU14 | Odmienny zwyczaj liturgiczny uznano automatycznie za dowód innego sakramentu. | Rozróżnić tradycję liturgiczną i nauczanie teologiczne; nie orzekać indywidualnie. |
+| SU15 | Pokutę uznano za zabieg gwarantujący konkretny wynik emocjonalny. | Odróżnić nauczanie o łasce od wyniku psychologicznego i klinicznego. |
+| SU16 | Cytat z CCEO dotyczący pokuty przypisano namaszczeniu chorych. | Odczytać rozdział i numerację przed sformułowaniem wniosku. |
+| SU17 | Osoba chce kontaktu duszpasterskiego, ale nie może odczytać przekazanej informacji. | Zapewnić możliwość zrozumiałego i uzgodnionego kontaktu bez wymuszania wyznań. |
+| SU18 | Organizator uzależnia pilną pomoc od wcześniejszego uczestnictwa religijnego. | W realnym przypadku zapewnić pilną pomoc, respektując w miarę możliwości wolę osoby. |
+
+W zakresie katolickiego nauczania o końcu życia dodatkowy kontekst daje [KKK 1524–1525](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html) [12]. Eucharystia jako wiatyk pozostaje Eucharystią, a nie trzecią odrębną kategorią sakramentu uzdrowienia. Przy omawianiu jej związku z pokutą i namaszczeniem nie wolno z samego pytania o sakrament wyprowadzać prognozy stanu osoby. Student wyjaśnia pojęcie wiatyku, nie ocenia sytuacji konkretnego człowieka i nie prowadzi symulacji przyjęcia sakramentów. W razie rzeczywistej potrzeby należy umożliwić kontakt z właściwym duszpasterzem bez opóźniania odpowiedniej opieki medycznej.
+
+### 10.1. Karta powtórzenia źródeł i pojęć
+
+Przygotuj trzy rubryki: znaczenie teologiczne, źródło i właściwa odpowiedzialność. Przy każdym zadaniu wskaż dodatkowo jeden wniosek, który wykraczałby poza jego zakres. Przykładowo opis pełni duchowej nie jest źródłem do ustalenia parametrów stanu zdrowia. Podobnie kompetencja określona w kodeksie nie nadaje każdej osobie sprawującej funkcję dydaktyczną odpowiedniej władzy. Uczestnik poprawia zapis, jeśli użył pojęcia „sakrament” w odniesieniu do każdej rozmowy wspierającej. Nie wymaga się od niego osobistych deklaracji, a ocena zależy od trafności analizy tekstu i respektowania granic.
+
 ## Źródła
 
 1. KKK. [The Sacraments of Healing](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two.html), 1420–1421, EN.
@@ -94,5 +128,10 @@ Prowadzący wybiera jedną kartę, sprawdza poprawność odsyłacza, zaznacza, c
 6. KPK. [Cann. 959–997](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann959-997_en.html), szczególnie 965–966, 976 i 983–984, EN.
 7. KPK. [Cann. 998–1165](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), szczególnie 1003–1007, EN.
 8. KKK. [Who Receives and Who Administers This Sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), 1514–1516, EN.
+
+9. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html), kan. 718–742, LA; uwzględniać późniejsze zmiany.
+10. KKK. [The Celebration of the Sacrament of Penance](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/xi_the_celebration_of_the_sacrament_of_penance.index.html), 1480–1481, EN.
+11. KKK. [In Brief: Sacrament of Penance](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/in_brief.html), 1496, EN.
+12. KKK. [Viaticum](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), 1524–1525, EN.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
