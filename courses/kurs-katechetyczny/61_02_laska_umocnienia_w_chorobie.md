@@ -80,11 +80,52 @@ Zaprojektuj dwa komunikaty wspierające, opis uzgodnionego kroku i jeden przypad
 Ćwiczenie nie symuluje sakramentu ani porady medycznej. Pakiet typu content-only wymaga zgodnych bibliotek wskazanych w manifeście; struktura GIF, ZIP i sumy kontrolne zostały zweryfikowane programowo. Odtwarzanie, dostępność, animacje przejścia i import Moodle pozostają do pilotażu.
 
 
+## 7. Pracownia C: nadzieja nie wyklucza lamentu i trudnych uczuć
+
+W katolickim ujęciu łaska umocnienia nie musi być rozpoznawalna na podstawie zachowania zewnętrznego. Osoba może wierzyć, modlić się i zarazem przeżywać lęk, smutek albo zmęczenie. Kursant rozróżnia wypowiedź o nauczaniu Kościoła od stwierdzenia o stanie konkretnego człowieka. Nie przypisujemy komuś łaski lub jej braku na podstawie obserwacji, zwłaszcza gdy nie znamy jego doświadczenia. W źródle [KKK 1520–1523](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html) [1] opis skutków sakramentu obejmuje umocnienie duchowe i odniesienie do zbawienia. Nie jest to obietnica określonej zmiany wskaźnika zdrowotnego.
+
+Jan Paweł II w [Salvifici doloris](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html) [2] przywołuje doświadczenie Hioba jako ostrzeżenie przed pochopnym przypisywaniem cierpienia konkretnym zawinieniom. W dalszej lekturze łączymy tę ostrożność z wezwaniem do pomocy bliźniemu. Nie interpretujemy choroby fikcyjnej osoby jako kary za jej postępowanie, nie rozstrzygamy prywatnej relacji z Bogiem. Celem jest nauczenie się odpowiedzi, która może otworzyć przestrzeń rozmowy bez etykietowania i bez pozornego rozstrzygnięcia problemu.
+
+| Karta | Fikcyjna wypowiedź otoczenia | Korekta |
+|---|---|---|
+| U7 | „Jeśli się boisz, widocznie twoja wiara jest za słaba”. | Nie oceniamy wiary na podstawie uczuć. Wysłuchujemy obawy i przedstawiamy odpowiednie wsparcie. |
+| U8 | „Dobry chrześcijanin powinien zawsze być pogodny”. | Nie wymagamy określonego wyrazu emocji jako dowodu duchowego umocnienia. |
+| U9 | „Skoro modliliśmy się o poprawę, nie trzeba zgłaszać nowych dolegliwości”. | Wsparcie duchowe nie zastępuje odpowiedniej opieki medycznej. |
+| U10 | „Inna osoba wyzdrowiała, więc to samo stanie się tutaj”. | Nie przenosimy doświadczenia jednej osoby na rokowanie drugiej ani nie obiecujemy wyniku. |
+| U11 | „Nie wolno pytać, dlaczego jest ci trudno”. | Osoba może wyrazić pytania lub nie chcieć o nich rozmawiać. |
+| U12 | „Każdy musi opowiedzieć o swoim cierpieniu, aby grupa mogła się uczyć”. | Stosujemy przypadki fikcyjne; nie wymagamy osobistych wyznań. |
+
+Uczestnik wybiera dwa zdania i zapisuje alternatywę z wyraźnym rozdzieleniem teologii i informacji o stanie osoby. Dobry komunikat nie powinien przypominać obietnicy terapii. Przykład: „Nie musisz udowadniać swojego zaufania przez ukrywanie bólu. Jeśli chcesz, możemy porozmawiać lub pomóc przekazać twoją potrzebę odpowiedniej osobie”. Nie naciskamy na przyjęcie określonej praktyki, nie proponujemy rezygnacji z leczenia i nie sprawdzamy skuteczności modlitwy przez ocenianie stanu pacjenta na zajęciach.
+
+## 8. Pracownia D: współpraca osób udzielających różnych rodzajów wsparcia
+
+W opisie [WHO dotyczącym opieki paliatywnej](https://www.who.int/news-room/fact-sheets/detail/palliative-care) [5] uwzględniono potrzeby fizyczne, psychiczne, społeczne i duchowe osób z chorobami zagrażającymi życiu oraz ich bliskich. WHO podkreśla pracę różnych specjalistów i uwzględnianie potrzeb oraz preferencji osoby. W katechezie wykorzystujemy ten materiał wyłącznie do odróżnienia rodzajów wsparcia. Nie oznacza to, że każda osoba omawiana w tym rozdziale wymaga opieki paliatywnej, ani że zadanie przyznaje uczestnikowi kwalifikacje kliniczne.
+
+### Karta podziału odpowiedzialności
+
+| Potrzeba modelowa | Właściwe pytanie organizacyjne | Granica roli kursanta |
+|---|---|---|
+| Ból lub nowa dolegliwość | Czy odpowiednio poinformowano osoby odpowiedzialne za opiekę zdrowotną? | Nie proponuje dawki, procedury ani rozpoznania. |
+| Potrzeba kontaktu z duchownym | Czy osoba o to prosi i jaki kontakt jest właściwy? | Nie zastępuje duchownego ani nie podejmuje czynności sakramentalnych. |
+| Trudność w organizacji codzienności | Jakie bezpieczne, uzgodnione wsparcie jest rzeczywiście dostępne? | Nie przejmuje decyzji za osobę i nie obiecuje pomocy innych. |
+| Potrzeba prywatności | Jak przekazać minimalną informację bez ujawniania osobistych szczegółów? | Nie zapisuje treści spowiedzi ani prywatnych przeżyć. |
+
+[Materiały Rzecznika Praw Pacjenta o opiece duszpasterskiej](https://www.gov.pl/web/rpp/prawo-do-opieki-duszpasterskiej) [6] podkreślają także dyskrecję i organizację z uwzględnieniem bezpieczeństwa zdrowotnego oraz rytmu pracy placówki. W fikcyjnym przykładzie dorosła osoba chciałaby przyjąć wizytę w warunkach prywatności. Uczestnik ma wskazać potrzebę i uzgodnić ją z właściwymi osobami, nie organizować rzeczywistej wizyty. Jeżeli nie ma odpowiedniego miejsca albo potwierdzenia terminu, oznaczamy niewiadomą. Potrzeba duchowa nie usprawiedliwia ujawniania informacji bez właściwej podstawy.
+
+### Przećwiczenie rzetelnej komunikacji
+
+W modelowym rejestrze trzy prośby o wsparcie zostały przekazane, w dwóch uzyskano potwierdzenie przyjęcia, a w jednej z tych dwóch potwierdzono wykonanie. Uczestnik odróżnia 3/3 przekazanych (100%), 2/3 przyjętych (około 66,7%) oraz 1/3 wykonanych (około 33,3%). Wśród przyjętych jedna z dwóch została wykonana, czyli 50%. Nie są to wskaźniki poziomu duchowej łaski lub skuteczności medycznej. W zapisie nie zamykamy prośby tylko dlatego, że ją przekazano. Nie uzależniamy dalszego wsparcia od wyrażenia odpowiedniego nastroju przez chorego.
+
+Na zakończenie kursant formułuje jedno zdanie o wyrażonej potrzebie, jedno o rzeczywistym stanie organizacji wsparcia i jedno o tym, czego nie ustalono. Praca odbywa się bez podawania danych pacjentów. Ocena dotyczy jakości komunikatu i rozróżnienia ról. Gdy możliwe jest pilne zagrożenie zdrowia, nie spowalniamy pomocy przez wypełnianie kart szkoleniowych.
+
 ## Źródła
 
 1. KKK 1520–1523. [Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
 2. Jan Paweł II. [Salvifici doloris](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html), 1984, nn. 28–29, EN.
 3. Leon XIV. [34th World Day of the Sick, 2026](https://press.vatican.va/content/leo-xiv/en/messages/sick/documents/20260113-messaggio-giornata-malato.html), EN.
 4. Rzecznik Praw Pacjenta. [Prawo pacjenta do opieki duszpasterskiej](https://www.gov.pl/web/rpp/prawo-pacjenta-do-opieki-duszpasterskiej), PL.
+
+5. World Health Organization. [Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care), EN; publiczny odsyłacz do zakresu pojęcia.
+6. Rzecznik Praw Pacjenta. [Prawo do opieki duszpasterskiej](https://www.gov.pl/web/rpp/prawo-do-opieki-duszpasterskiej), PL, organizacja i prywatność.
 
 Źródła zweryfikowano 26.12.2026. Szkic do recenzji, nie publikowano i nie importowano do Moodle.
