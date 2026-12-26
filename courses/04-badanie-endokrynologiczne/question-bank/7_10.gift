@@ -45,3 +45,30 @@
 ~Wyłącznie nazwę rozpoznania#Rozpoznanie może być nieustalone.
 ~Listę wszystkich szczegółów bez priorytetu#Utrudnia to wychwycenie informacji najpilniejszej.
 }
+
+
+::END_07_10_09::Czy opis zachowania, oddychania i koloru skóry sam ustala etiologię hormonalną? {
+=Nie, pomaga rozpoznać pilność#Etiologia wymaga odpowiedniej oceny.
+~Tak, każdorazowo#Obserwacje są nieswoiste.
+~Nie ma znaczenia dla pilności#Nowa zmiana może mieć istotne znaczenie.
+}
+::END_07_10_10::Odczyt czujnika o 10:15 i glukometru o 10:17. Ile czasu między nimi? {
+=2 minuty#To odstęp pomiędzy zapisami, nie czas dopuszczalnego oczekiwania.
+~5 minut#Błędny rachunek.
+~17 minut#Godzina zegarowa nie jest odstępem.
+}
+::END_07_10_11::Raport nie zawiera jednostki glukozy. Co zapisać? {
+=Brak jednostki i potrzeba wyjaśnienia#Nie należy zgadywać jednostki.
+~Domniemaną jednostkę#Może zafałszować wynik.
+~Zero#Brak dokumentu nie oznacza zera.
+}
+::END_07_10_12::Czy indywidualny plan awaryjny dowodzi podania leku? {
+=Nie, podanie wymaga odrębnego potwierdzenia lub oznaczonej relacji#Plan to nie wykonanie.
+~Tak, zawsze#Dokument planu nie potwierdza realizacji.
+~Tak, jeśli jest aktualny#Aktualność nie dowodzi wykonania.
+}
+::END_07_10_13::Stan dziecka pogarsza się, a czujnik ma pozornie prawidłowy odczyt. Co jest właściwe? {
+=Zgłosić aktualny stan według pilności i przekazać ograniczenia pomiaru#Odczyt nie gwarantuje bezpieczeństwa.
+~Odłożyć pomoc do następnego odczytu#Nie wolno opóźniać reakcji.
+~Zignorować objawy#Objawy wymagają oceny.
+}
