@@ -5854,7 +5854,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 101.5. Sakramenty uzdrowienia
 - Plik: `101_05_sakramenty_uzdrowienia.md`
-- Status: materiał praktyczny w rozbudowie (641 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- Status: materiał praktyczny w rozbudowie (1220 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](101_05_sakramenty_uzdrowienia.md)
 - [H5P do pilotażu](h5p/101_05_mapa_sakramentow_uzdrowienia.h5p)
 

@@ -46,6 +46,43 @@ Przygotuj dla dwóch kart trzyzdaniową odpowiedź: przywołana zasada, właści
 
 Po dwa punkty za poprawne źródło, rozróżnienie sakramentów, wyjaśnienie sensu teologicznego, zachowanie granic odpowiedzialności i bezpieczeństwa. Krytycznym błędem jest wymuszanie wyznań, obietnica wyzdrowienia, przypisywanie sobie kompetencji sakramentalnej albo opóźnianie pomocy. Nie ocenia się życia religijnego uczestnika. Materiał w rozbudowie do co najmniej 2500 słów.
 
+## 7. Pracownia B — porównanie norm i nauczania
+
+Uczestnicy otrzymują dwie tablice odsyłaczy źródłowych. Pierwsza zawiera Katechizm 1420–1424 i 1466–1467, druga — [Kodeks prawa kanonicznego, kan. 959–997](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann959-997_en.html) [6] oraz [kan. 998–1007](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html) [7]. W prawie kościelnym zwracamy uwagę na zakres kodeksu łacińskiego. Nie przenosimy automatycznie jego szczegółowych norm do katolickich Kościołów wschodnich. Celem jest odróżnienie wypowiedzi o sensie sakramentu od przepisu dotyczącego warunków jego sprawowania.
+
+| Zadanie źródłowe | Odsyłacz | Wniosek do zeszytu |
+|---|---|---|
+| Określ ministerium pokuty | Kan. 965–966 | Szafarz, władza święceń oraz upoważnienie to pojęcia, które trzeba odróżnić. |
+| Odszukaj normę dotyczącą tajemnicy | Kan. 983–984 | Informacje ze spowiedzi mają szczególną ochronę; nie służą ocenie szkolnej ani zarządzaniu grupą. |
+| Wyjaśnij właściwy czas | KKK 1514–1515; kan. 1004 | Namaszczenie nie jest ograniczone do chwili śmierci. |
+| Rozpoznaj uwarunkowania powtórzenia | Kan. 1004 § 2 | Prawo przewiduje powtórzenie przy określonej zmianie stanu. |
+| Oddziel kompetencje | Kan. 1003 | Kontakt z chorymi jest szerszą posługą niż udzielanie sakramentu. |
+
+W tabeli nie ma instrukcji dokonywania obrzędu. Przy omawianiu kan. 965–966 prowadzący zaznacza, że istnieją szczególne normy, w tym przewidziana w kan. 976 sytuacja niebezpieczeństwa śmierci. Nie ocenia ważności sakramentu na podstawie krótkiego opisu ani nie wydaje orzeczeń. Uczniowie zapisują numer kanonu oraz własnymi słowami jego przedmiot, a gdy pojawia się trudność, zaznaczają potrzebę konsultacji specjalistycznej. 
+
+### 7.1. Dwie różne funkcje tajemnicy
+
+Warto zadać grupie pytanie, czy poufność rozmowy szkoleniowej oznacza to samo co tajemnica sakramentalna. Odpowiedź jest przecząca. Kanony 983–984 nakładają ścisłe obowiązki odnoszące się do wiedzy ze spowiedzi, również obowiązek zachowania tajemnicy przez określonych innych odbiorców tej wiedzy. Nie tworzą ogólnej zasady, według której wszystkie rozmowy z osobą prowadzącą katechezę są spowiedzią. Poufność konsultacji edukacyjnej i obowiązki ochrony osób podlegają własnym zasadom. W klasie nie wymagamy deklaracji dotyczących życia osobistego, nie obiecujemy bezwzględnego milczenia w sprawach bezpieczeństwa, nie przedstawiamy hipotetycznych doniesień jako materiału do publicznego rozpatrywania. Udzielenie rzeczywistej pomocy osobie zagrożonej ma pierwszeństwo przed zadaniem warsztatowym.
+
+## 8. Pracownia C — scenariusze komunikacji bez odgrywania sakramentu
+
+Każdy zespół opracowuje odpowiedzi pisemne do sześciu abstrakcyjnych kart. Nie przydzielamy ról penitenta, spowiednika, chorego czy szafarza; analizujemy wyłącznie dokumenty dydaktyczne. Zamiast osobistego świadectwa dopuszczamy analizę wskazanego akapitu.
+
+| Karta | Pytanie do analizy | Oczekiwane rozróżnienie |
+|---|---|---|
+| SU7 | Czy sam fakt, że osoba nosi strój duchowny, rozstrzyga wszystkie kwestie kompetencji? | W pokucie rozróżnić święcenia i upoważnienie; nie weryfikować statusu konkretnej osoby w klasie. |
+| SU8 | Czy wpis w zeszycie może dokumentować treść spowiedzi ucznia? | Nie; zeszyt służy wyłącznie dokumentacji wiedzy i realizacji zadań. |
+| SU9 | Czy osoba może ponownie otrzymać namaszczenie po zmianie stanu? | Prawo przewiduje określone sytuacje powtórzenia; nie orzekamy indywidualnie. |
+| SU10 | Czy odwiedziny wspólnoty i udzielenie namaszczenia to identyczne działania? | Rozróżnić zwykłą troskę, wsparcie i właściwą posługę sakramentalną. |
+| SU11 | Czy niepełna informacja o życzeniu osoby daje katechecie prawo do podejmowania decyzji za nią? | Zasadą jest ochrona jej woli i właściwy kontakt duszpasterski w granicach kompetencji. |
+| SU12 | Czy ocena udziału w kursie może zależeć od przyjęcia sakramentu? | Oceniać wiedzę, nie praktykę religijną uczestnika. |
+
+W przygotowaniu wyjaśnienia do SU10 pomocne jest [KKK 1516](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html) [8], który odróżnia rolę kapłanów i troskę całej wspólnoty. Zadanie pisemne polega na opisaniu sposobu przekazania informacji o możliwości kontaktu bez ingerowania w decyzje osoby. Nie wprowadzamy modelu zastępującego opiekę zdrowotną ani sugestii, że cierpienie dowodzi braku wiary. Współczująca obecność może oznaczać również uszanowanie odmowy rozmowy, danie czasu i zapewnienie dostępnej, czytelnej informacji. 
+
+### 8.1. Sprawdzenie przygotowanego materiału
+
+Prowadzący wybiera jedną kartę, sprawdza poprawność odsyłacza, zaznacza, czy twierdzenie dotyczy teologii, normy prawa łacińskiego czy organizacji nauczania. Następnie weryfikuje język: czy nie sugeruje przymusu, nie obiecuje efektu zdrowotnego i nie żąda ujawnienia sytuacji osobistej. Zapisuje propozycję jednej poprawki. Ocenę można przeprowadzić anonimowo na fikcyjnej karcie; nie oceniamy decyzji religijnych. 
+
 ## Źródła
 
 1. KKK. [The Sacraments of Healing](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two.html), 1420–1421, EN.
@@ -53,5 +90,9 @@ Po dwa punkty za poprawne źródło, rozróżnienie sakramentów, wyjaśnienie s
 3. KKK. [The Minister of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/viii_the_minister_of_this_sacrament.html), 1466–1467, EN.
 4. KKK. [The Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), 1520–1523, EN.
 5. KKK. [In Brief: Anointing of the Sick](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), 1528–1532, EN.
+
+6. KPK. [Cann. 959–997](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann959-997_en.html), szczególnie 965–966, 976 i 983–984, EN.
+7. KPK. [Cann. 998–1165](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), szczególnie 1003–1007, EN.
+8. KKK. [Who Receives and Who Administers This Sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), 1514–1516, EN.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
