@@ -104,6 +104,53 @@ W P7 uczestnik wskazuje oryginalny tekst CCEO i nie przepisuje treści kanonu wy
 
 W polskim tekście przywołujemy termin łaciński i dosłownie wskazujemy kanon. Parafrazę opisujemy jako pomocnicze ujęcie dydaktyczne. Jeżeli nie znamy oficjalnego polskiego przekładu bieżącej wersji, nie oznaczamy własnego przekładu jako cytatu urzędowego. Porównaj w kilku zdaniach kan. 369 KPK i kan. 177 CCEO, a następnie wskaż jedno podobieństwo oraz jedną kwestię, której podobieństwo definicji nie rozstrzyga. Nie wyprowadzaj z niego indywidualnych kompetencji.
 
+## 7. Pracownia IV: porównanie struktur terytorialnych i personalnych
+
+Wykorzystajmy kan. 368–374 oraz 515–519 KPK [2,3], ale porównanie rozpocznijmy od pytań, a nie od przydzielenia kategorii. W pierwszej kolejności ustalamy, czy opis dotyczy wspólnoty wiernych, terytorium, urzędu, budynku lub zadania duszpasterskiego. Następnie ustalamy, czy jest to pojęcie istniejące w obowiązującym prawie, czy określenie użyte przez autora tekstu. Pojęcia mogą mieć ze sobą związek bez pozostawania w prostej relacji nadrzędności. Nazwa „wspólnota” nie pozwala sama ustalić osobowości prawnej ani zakresu władzy.
+
+W kan. 368 KPK wskazano, że obok diecezji prawu znane są inne formy Kościołów partykularnych, z nimi zrównane zgodnie z normą tego kanonu. Należą do nich m.in. prałatura terytorialna, opactwo terytorialne, wikariat apostolski, prefektura apostolska oraz administratura apostolska ustanowiona w sposób stały. Nie są to kolejne szczeble pomiędzy parafią i diecezją. Nie należy odnajdywać w ich nazwach domniemanej definicji autorskiej „subdiecezji”. Dokumentacja powinna wskazywać konkretną formę prawną i właściwe źródło, nie przypisywać jej podobnego statusu na podstawie analogii brzmienia.
+
+### 7.1. Parafia terytorialna i personalna
+
+Zasada terytorialna znajduje oparcie w kan. 518 KPK [2]. Ten sam kanon dopuszcza ustanowienie parafii personalnych ze względu na okoliczności wskazane w prawie, np. ryt, język lub narodowość wiernych, gdy jest to właściwe. Uczestnik powinien zachować rozróżnienie między kryterium organizacji duszpasterstwa a istnieniem odrębnego Kościoła sui iuris. Sama informacja, że działalność jest wykonywana dla osób mówiących określonym językiem, nie dowodzi prawnego ustanowienia parafii personalnej. Potrzeba właściwej podstawy.
+
+| Karta | Dane w fikcyjnym opisie | Pytanie do dokumentacji | Odpowiedź modelowa |
+|---|---|---|---|
+| T1 | Wspólnota działa w granicach dzielnicy | Czy istnieje akt ustanowienia parafii? | Terytorium nie zastępuje potwierdzenia kategorii. |
+| T2 | Grupa uczestniczy w spotkaniach w języku innym niż miejscowy | Czy chodzi o duszpasterstwo językowe czy ustanowioną parafię personalną? | Nie przydzielać statusu bez dokumentu. |
+| T3 | W opisie występuje prałatura terytorialna | Czy nazwa odpowiada właściwej normie? | Odczytać kan. 368 i 370; nie traktować jej automatycznie jako części diecezji. |
+| T4 | Kilka parafii organizuje wspólny projekt pomocy | Czy ich współdziałanie opisuje strukturę kanoniczną? | Sama działalność nie ustanawia nowego Kościoła partykularnego. |
+| T5 | Dokument mówi o wyznaczonym obszarze pracy duszpasterskiej | Czy opisuje akt ustanowienia, czy zakres określonej posługi? | To pytania odrębne. |
+| T6 | W projekcie autorskim mowa o własnym podziale wspólnot | Czy istnieje źródło definicji projektu? | Oznaczyć brak; nie łączyć automatycznie z katalogiem kanonicznym. |
+
+Prowadzący przydziela po jednej karcie i wymaga wskazania konkretnego kanonu lub rodzaju dokumentu, którego brakuje. W przypadku T3 nie wymaga od kursanta wymieniania kompetencji konkretnego przełożonego. Do wykazania takich kompetencji potrzebowałby szerszych informacji o prawie i jego zastosowaniu. Uczestnik opisuje tylko to, co wynika z wybranego źródła. Nie sporządza aktów, nie podpisuje się jako urzędnik kościelny ani nie próbuje powoływać realnej instytucji.
+
+## 8. Pracownia V: od definicji do praktycznego języka katechezy
+
+W nauczaniu o Kościele pożyteczne jest wykazywanie związku teologii z życiem wspólnoty bez utożsamiania wszystkich pojęć prawnych i obrazów duchowych. Praca katechety może służyć wyjaśnianiu, jak współdziała rodzina, wspólnota parafialna oraz szersza struktura kościelna. Nie polega natomiast na przydzielaniu ludziom statusów, urzędów lub uprawnienia do działania w imieniu innych. KKK 1657–1658 [1] uwzględnia znaczenie życia chrześcijańskiej rodziny oraz troskę o osoby samotne, które także należą do obszaru odpowiedzialności duszpasterskiej.
+
+### 8.1. Warsztat sformułowań
+
+| Wypowiedź robocza | Zastrzeżenie | Poprawiona wypowiedź |
+|---|---|---|
+| „Rodzice otrzymują władzę proboszcza nad domem” | Przeniesienie statusu prawnego na obraz teologiczny | Rodzice pełnią odpowiedzialną rolę wychowawczą; norma o proboszczu dotyczy urzędu w parafii. |
+| „Wierni z innego języka tworzą od razu własny Kościół sui iuris” | Pominięcie przesłanki uznania prawnego | Język może być istotny dla duszpasterstwa, ale wymaga odrębnego ustalenia statusu organizacyjnego. |
+| „Brak danych o akcie dowodzi braku jakiegokolwiek statusu” | Wniosek przekracza zakres informacji | Nie potwierdzono statusu w analizowanym materiale. |
+| „W każdej diecezji nazwy jednostek mają identyczne znaczenie historyczne” | Pominięcie prawa partykularnego, czasu i kontekstu | Nazwy należy czytać w odpowiednim kontekście i aktualnej podstawie. |
+| „Człowiek samotny nie uczestniczy w życiu Kościoła” | Krzywdzące utożsamienie uczestnictwa z określonym stanem życia | Wspólnota obejmuje osoby żyjące w różnych sytuacjach, wymagające szacunku i troski. |
+
+Uczestnik ma przygotować trzy własne objaśnienia pojęć w języku odpowiednim dla osoby, która nigdy nie studiowała prawa kanonicznego. W każdym wyjaśnieniu powinien znaleźć się przykład oraz granica analogii. Dopuszczalne jest odwołanie do doświadczenia wychowawczego lub wspólnotowego, ale nie wolno wymagać, aby rozmówca ujawniał własną sytuację rodzinną. Jeśli nie zgadza się z podstawą teologiczną, może nadal wykonać rzetelną analizę historyczną i pojęciową.
+
+### 8.2. Karta sprawdzania tłumaczenia
+
+Wykorzystaj łaciński tekst [kan. 518](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberII_la.html) oraz angielskie tłumaczenie kan. 518 [2]. Wersję rosyjską można porównać w [Kodeksie opublikowanym w serwisie Watykanu, s. 150 i dalsze](https://www.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_russian.pdf) [7]; odszukaj numer kanonu w dokumencie, bez zakładania identycznej paginacji. Nie kopiujemy długich fragmentów i nie określamy własnej parafrazy jako autorytatywnego przekładu. Sprawdzamy, czy zachowano rozróżnienie między terytorialnością i personalnością. Jeśli tłumaczenie nie pozwala ustalić sensu pojęcia, dokumentujemy wątpliwość.
+
+W zadaniu końcowym każda osoba zapisuje: nazwę pojęcia, podstawę i język źródła, parafrazę po polsku, przykład neutralny, ograniczenie oraz jedno pytanie do dalszego przeglądu przez kompetentnego kanonistę. Prowadzący stosuje sześć kryteriów w skali 0–2: adekwatność źródła, rozróżnienie płaszczyzn, właściwy zakres normy, rzetelność parafrazy, neutralność przykładu i ochrona godności. Dydaktyczny próg 10/12. Błędem krytycznym jest przedstawienie osobistej deklaracji jako potwierdzonego aktu kanonicznego lub przyznawanie nieuprawnionych kompetencji.
+
+Przed zaliczeniem zespół wykonuje krótką kontrolę odsyłaczy. Jedna osoba weryfikuje, czy wskazany dokument rzeczywiście pochodzi od zadeklarowanego wydawcy, druga odnajduje numer normy, trzecia sprawdza zgodność parafrazy z fragmentem. Nie rozstrzygamy sprawy na podstawie samego adresu internetowego ani nazwy pliku. Zapis „odczytano nazwę dokumentu” nie jest równoważny z odczytem konkretnego aktu. Gdy numer kanonu w przekładzie nie odpowiada tekstowi źródłowemu, uczestnik zaznacza niezgodność, nie poprawia dowolnie numeracji i nie wykorzystuje go jako podstawy do dalszego wniosku.
+
+Wróć do już zapisanej mapy H5P z pracowni I. Wybierz na niej kolejno pojęcie rodziny, parafii, diecezji i sui iuris, a następnie dokonaj powtórnej klasyfikacji kart T1–T6. Sprawdź, czy umiesz uzasadnić każdą odpowiedź przy pomocy źródła, zamiast polegać wyłącznie na zapamiętanej nazwie. Animacja ma wspierać zrozumienie różnic, nie przedstawiać ceremonii ani dawać wrażenia ustanowienia kompetencji.
+
 ## Źródła
 
 1. KKK 1655–1658. [The Domestic Church](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/vi_the_domestic_church.html), EN.
@@ -113,5 +160,7 @@ W polskim tekście przywołujemy termin łaciński i dosłownie wskazujemy kanon
 5. Leon XIV. [Audiencja 16.12.2026, Orientalium Ecclesiarum](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), EN.
 
 6. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), 1964, nr 2–3, EN; odsyłacz do dokumentu, nie akt ustanowienia indywidualnej struktury.
+
+7. KPK. [Tekst łaciński, księga II](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberII_la.html), LA; [wersja rosyjska udostępniona przez Watykan](https://www.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_russian.pdf), RU. Kan. 368, 518; odsyłacze zweryfikowane 26.12.2026, nie potwierdzono licencji na reprodukcję.
 
 Źródła odczytano 26.12.2026. Odsyłacze bez kopiowania grafik; niezależna recenzja teologiczna i prawna, weryfikacja oryginalnej koncepcji subdiecezji oraz pilotaż Moodle pozostają otwarte.
