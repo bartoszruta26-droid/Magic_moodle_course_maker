@@ -238,6 +238,35 @@ Nie mylimy powyższych pytań z obowiązującą definicją nieważności aktu. W
 
 W pierwszej odpowiedzi student nazywa wskazane w źródle rozróżnienia, w drugiej rekonstruuje modelowy problem, w trzeciej proponuje wykonalną korektę. Należy oznaczyć, które zdanie jest opisem filozoficznym Tomasza, które autorską parafrazą, a które własnym wnioskiem dotyczącym fikcyjnego przypadku. Źródła q. 94, q. 96 i KKK 1957–1958 sprawdzono 26.12.2026. Ocena po 0–2 punkty za poprawność atrybucji, jawność przesłanek, sprawdzenie okoliczności, szacunek dla rozmówcy i granicę prawnego wniosku. Zaliczenie nie jest uzależnione od deklaracji osobistej religijności.
 
+
+## Pracownia X. Trwałość zasady a odpowiedzialna zmiana szczegółowego rozwiązania
+
+W [Sumie teologicznej I–II, q. 97, a. 1–2](https://www.newadvent.org/summa/2097.htm) Tomasz z Akwinu rozważa zmianę prawa ludzkiego oraz okoliczności, w których zmiana może być uzasadniona. Refleksja dotyczy między innymi napięcia między możliwością poprawy organizacji życia społecznego a znaczeniem trwałości norm i przyzwyczajeń. W rozdziale z prawa naturalnego rozpatrujemy tę kwestię jako zagadnienie filozoficzne. Nie uznajemy na tej podstawie, że każdy uczestnik może samodzielnie uchylać normy lub zastępować obowiązujące przepisy własnym projektem.
+
+Przygotuj trzy fikcyjne wersje regulaminu dostępu do materiałów szkoleniowych. W pierwszej zapewniono jedną porę udostępniania materiałów dla wszystkich, a w drugiej wprowadzono możliwość wyboru dwóch terminów. W trzeciej proponuje się dodatkową formę dostępu dostosowaną do potrzeb osób, dla których pierwotny format nie był użyteczny. Zadaniem kursanta jest odróżnienie zasady sprawiedliwości dostępu od konkretnych środków służących jej realizacji. Ustal, czy proponowana zmiana zachowuje założony cel, kto ma kompetencję do jej wprowadzenia, jak zainteresowani mogą poznać nowe warunki oraz jakie koszty lub obciążenia mogą wystąpić.
+
+### Trzy rundy porównania
+
+| Etap | Informacja fikcyjna | Oczekiwana czynność |
+| --- | --- | --- |
+| A | Pierwotne rozwiązanie było znane wszystkim, lecz część grupy nie mogła korzystać z materiału | Opisać zarówno zaletę przewidywalności, jak i rzeczywisty problem |
+| B | Dodatkowy termin zwiększył dostępność, ale nie odnotowano warunków jego organizacji | Zbadać warunki, nie ogłaszać sukcesu wyłącznie na podstawie deklaracji |
+| C | Jedna z propozycji wymaga zasobów, których organizator nie ma | Wskazać ograniczenie i rozważyć inne środki realizacji wspólnego celu |
+| D | Zmieniono regulamin, ale nie wszyscy otrzymali informację o nowym terminie | Oddzielić treść decyzji od komunikowania jej zainteresowanym |
+| E | Rozwiązanie lokalne omyłkowo nazwano obowiązującym wszędzie | Skorygować zakres i wskazać źródło konkretnej decyzji |
+| F | Uczestnik krytykuje organizację, pozostając przy pierwotnym celu | Odróżnić sprzeciw wobec środka od odrzucenia samej zasady |
+
+W fikcyjnym modelu grupa liczy dwadzieścia osób. W pierwszym okresie dwanaście uzyskało dostęp do materiału, w drugim szesnaście. Porównanie 12/20 = 60% i 16/20 = 80% daje różnicę dwudziestu punktów procentowych. W obu okresach zachowano ten sam mianownik, a liczby dotyczą organizacji dostępu, nie jakości moralnej uczestników. Nie rozstrzygają też, że druga wersja regulaminu była jedyną przyczyną poprawy. Należy sprawdzić, czy warunki pomiaru były podobne i czy nie zmieniły się inne okoliczności.
+
+W [KKK 1905–1912](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/ii_the_common_good.html) refleksja o dobru wspólnym obejmuje m.in. warunki umożliwiające rozwój osób i wspólnot. W modelu nie utożsamiamy poprawy jednego wskaźnika z pełnym osiągnięciem dobra wspólnego. Jeżeli dostęp uzyskało szesnaście osób, musimy nadal rozpoznać bariery dotyczące pozostałych czterech. Uczestnik może zaproponować rozwiązanie, lecz powinien także dostrzec, że istnieją inne potrzeby lub prawa, których tabela nie obejmuje. Nie jest to ćwiczenie w wydawaniu wiążących rozstrzygnięć.
+
+### Odpowiedzialne przedstawienie propozycji
+
+Uczeń opracowuje krótką notatkę: cel, stwierdzony problem, dane, proponowana zmiana, zakres kompetencji i pytanie otwarte. W notatce wskazuje także, jakie skutki niepożądane trzeba uwzględnić przy ponownym przeglądzie. Druga osoba recenzuje propozycję, nie jej autora; może wskazać potrzebę dodatkowego sprawdzenia. Jeżeli nie da się ustalić właściwej kompetencji, kończymy na przedstawieniu uzasadnionego pytania właściwej osobie lub instytucji. W realnej sprawie stosowanie norm prawnych wymaga odpowiedniej oceny, a nie odgrywania urzędu na zajęciach.
+
+
+Przegląd końcowy powinien odróżniać racje moralne od faktycznej skuteczności organizacyjnej. Zapisz jedną informację, która mogłaby zmienić proponowane rozwiązanie, oraz sposób jej uzyskania z poszanowaniem prywatności zainteresowanych.
+
 ## Podsumowanie
 
 - Prawo naturalne jest wpisane w naturę człowieka
