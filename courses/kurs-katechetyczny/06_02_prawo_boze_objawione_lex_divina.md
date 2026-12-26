@@ -123,6 +123,37 @@ Odczytaj [KKK 1961–1964](https://www.vatican.va/content/catechism/en/part_thre
 
 Przygotuj trzy kartoniki: „opis katolickiej interpretacji”, „źródło i kontekst” oraz „szacunek dla rozmówcy”. W każdej fikcyjnej wypowiedzi podkreśl, czy dotyczy własnego nauczania katolickiego, czy nieuprawnienie przypisuje pogląd drugiej wspólnocie. Wyjaśnij różnicę bez wymogu rezygnacji z przekonań przez żadną stronę. Dobra katecheza może być jasna co do swojego wyznania, a równocześnie unikać obrażania i nadawania uczniom rzekomych kompetencji do osądzania innych osób. Kryterium zaliczenia: precyzja co do źródła, rodzaju twierdzenia i granicy wniosku. 
 
+## 11. Pracownia H — przykazania i rady ewangeliczne
+
+W [KKK 1973–1974](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/iii_the_new_law_or_the_law_of_the_gospel.html) [3] przedstawiono różnicę między tymi wymaganiami nowego prawa, które dotyczą zgodności czynów z miłością, a radami prowadzącymi do coraz pełniejszego życia miłością. Rady ewangeliczne nie stanowią prostego katalogu dodatkowych obowiązków narzucanych identycznie wszystkim wiernym. Ich praktyka uwzględnia rzeczywiste powołanie, możliwości, okoliczności i dobro bliźnich. [Lumen gentium, nr 40–42](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) [13] podkreśla powszechne powołanie do świętości oraz różnorodność sposobów życia. W katolickiej perspektywie nie można więc mierzyć świętości osób samą liczbą wyrzeczeń. Prowadzący kurs nie rozpoznaje indywidualnych powołań, nie przyjmuje ślubów ani nie nadaje uprawnień duchownych w ramach ćwiczenia.
+
+Przeczytaj [Mt 19,16–22](https://bible.usccb.org/bible/matthew/19) [14]. Przygotuj notatkę o kolejnych elementach rozmowy Jezusa z człowiekiem pytającym o życie wieczne. Wskaż odrębnie odniesienie do przykazań, wezwanie do pełniejszego naśladowania Chrystusa i opisaną odpowiedź rozmówcy. Nie traktuj opowiadania jako technicznego przepisu nakazującego wszystkim uczestnikom zajęć rozdanie posiadanych środków. Uczestnik może przedstawić katolicką interpretację tekstu bez osobistej deklaracji, bez ujawniania stanu majątkowego i bez podejmowania jakiejkolwiek rzeczywistej decyzji finansowej.
+
+W zespołach przyporządkuj poniższe fikcyjne przypadki do odmiennych zagadnień: podstawowe wymaganie moralne, dobrowolny sposób służby, konkretne zobowiązanie osoby wynikające z jej sytuacji, organizacja pracy grupy. Jeśli opis nie wystarcza do ustalenia kategorii, zaproponuj właściwe pytanie zamiast zgadywać. Nie ocenia się osób w odniesieniu do ich prywatnego życia.
+
+| Karta | Modelowa decyzja | Właściwe rozróżnienie |
+|---|---|---|
+| LD13 | Fikcyjna osoba zastanawia się, czy może nieuczciwie rozliczyć zobowiązanie, ponieważ chce potem pomóc ubogim. | Odróżnić obowiązek uczciwości od dobrowolnego sposobu pomocy. |
+| LD14 | Grupa chce narzucić wszystkim jeden rodzaj wyrzeczenia, bez uwzględniania obowiązków rodzinnych. | Ustalić różnicę między radą a obowiązkiem; chronić osoby zależne i wolność wyboru. |
+| LD15 | Uczestnik uznaje każdą pracę na rzecz rodziny za mniej wartościową niż działanie we wspólnocie. | Rozważyć powszechne powołanie do świętości i różne obowiązki życiowe. |
+| LD16 | Dwie osoby służą potrzebującym w odmienny sposób, stosownie do możliwości. | Nie tworzyć rankingu świętości według liczby wykonanych czynności. |
+| LD17 | Koordynator zakazuje wszelkich pytań o sposób wykorzystania środków, przywołując posłuszeństwo. | Rozróżnić odpowiedzialność organizacyjną, uczciwość i granice kompetencji. |
+| LD18 | Osoba myli deklarację dobrowolnej pomocy z ogólnym obowiązkiem wszystkich członków grupy. | Ustalić źródło oraz zakres zobowiązania, pozostawić miejsce na wolną decyzję. |
+
+## 12. Pracownia I — sprawiedliwość przed pozorną dobroczynnością
+
+[KKK 2446–2447](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.html) [15] łączy troskę o potrzebujących z rozpoznaniem tego, co należy się drugiej osobie z racji sprawiedliwości. Nie przedstawia wykonania istniejącego obowiązku jako dowodu nadzwyczajnej hojności. Omawia uczynki miłosierdzia odnoszące się do materialnych i duchowych potrzeb człowieka. W praktyce nie zastępujemy jednak pomocy specjalistycznej ani praw przysługujących osobie dowolnie formułowanym nakazem religijnym.
+
+Na kartach modelowych organizator dysponuje fikcyjną pulą 100 jednostek. W modelu A 40 jednostek jest już przeznaczonych na wykonanie wcześniej przyjętego zobowiązania, a 60 pozostaje do rozważenia w zgodzie z właściwym zakresem decyzji. W modelu B organizator wydaje z puli 90 jednostek na widowiskową pomoc, ignorując wcześniejsze zobowiązanie. Brakuje 30 jednostek do pokrycia sumy 130. Rachunek nie stanowi rzeczywistej porady finansowej ani prawnego rozstrzygnięcia długu. Służy jedynie pokazaniu, że dobry cel nie rozwiązuje automatycznie konfliktu obowiązków. Jeżeli w życiu rzeczywistym wystąpi spór o zobowiązanie, potrzebna jest właściwa ocena faktów i kompetentna pomoc, a nie osąd katechety.
+
+Zadanie końcowe: napisz objaśnienie w dwóch częściach. Pierwsza opisuje wymaganie uczciwego wykonania istniejącego zobowiązania. Druga wskazuje przestrzeń dobroczynności bez przymusu, bez naruszania podstawowych praw oraz bez przypisywania decyzji organizacyjnej autorytetu Objawienia. Przygotuj również jedno zdanie, które zaprasza do dobrowolnego uczestnictwa, nie uzależniając pomocy od deklaracji religijnej. Trzeci uczestnik sprawdza, czy wypowiedź odróżnia moralną ocenę modelowego czynu od sądu o godności konkretnego człowieka.
+
+W ostatniej rundzie wróć do KKK 1973–1974. Opracuj porównanie czterech sformułowań: przykazanie, rada, indywidualne zobowiązanie, regulamin. Wyjaśnij, dlaczego żadne z nich nie jest automatycznie synonimem pozostałych. Ocenę oprzyj na prawidłowej lekturze, uzasadnieniu i szacunku dla wolności. Nie przyznaje się punktów za deklarację osobistej gotowości do wyrzeczeń, ślubu czy złożenia darowizny. Dodatkowy warsztat stanowi uzupełnienie wcześniejszej infografiki, nie zmienia jej treści ani kryteriów oceny katechezy.
+
+### Dodatkowe ćwiczenie — od tekstu do odpowiedzialnego zastosowania
+
+Uczestnik otrzymuje fikcyjną propozycję: „każdy ma pomagać, więc każdy musi wybrać dokładnie ten sam dzień i rodzaj wsparcia”. Wskaż, które zdanie opisuje ogólny obowiązek miłości, a które jest szczegółowym rozwiązaniem organizacyjnym. Napisz dwa możliwe warianty realizacji celu, uwzględniając osobę opiekującą się bliskim i osobę, która może pomóc tylko zdalnie. Kryterium poprawności nie jest liczba przepracowanych godzin, lecz rozpoznanie różnicy między wartością moralną a formą jej realizacji oraz zachowanie dobrowolności i odpowiedzialności za wcześniejsze obowiązki.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, nr 1950–1953 [Internet]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.html
@@ -140,4 +171,8 @@ Przygotuj trzy kartoniki: „opis katolickiej interpretacji”, „źródło i k
 11. KKK. [To Choose in Accord with Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), 1786–1789, EN.
 12. Leon XIV. [Obchody 60. rocznicy Nostra aetate](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/october/documents/20251028-nostra-aetate.html), PL, 28.10.2025.
 
-Źródła [2–3,7–12] sprawdzono 26.12.2026, pozostałe 24.12.2026. **Status:** autorski szkic praktyczny, nie pełna lekcja zgodna z docelową objętością kursu. Wymagane: rozbudowa, niezależna recenzja oraz weryfikacja diagramu i import próbny Moodle.
+13. Sobór Watykański II. [Lumen gentium](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html), nr 40–42, EN.
+14. USCCB. [Matthew 19](https://bible.usccb.org/bible/matthew/19), 16–22, EN.
+15. KKK. [Love for the Poor](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.html), 2446–2447, EN.
+
+Źródła [2–3,7–15] sprawdzono 26.12.2026, pozostałe 24.12.2026. **Status:** opracowanie praktyczne osiąga dolny cel objętości; nadal wymaga niezależnej recenzji, weryfikacji diagramu i próbnego importu Moodle.
