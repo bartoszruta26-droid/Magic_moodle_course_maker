@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="730" viewBox="0 0 1000 730" role="img" aria-labelledby="title desc">
+<title id="title">Unerwienie skóry: dwa pola i dwie odpowiedzi w czasie</title>
+<desc id="desc">Trzy panele fikcyjnego modelu. Po lewej pola X obejmuje A B C D, Y obejmuje C D E F, ich część wspólna CD. Na dole dwie osie czasu z fikcyjnymi sygnałami modelu S i R: S występuje także w środku, R występuje przy zmianie. Trzeci panel przypomina, że sygnał nie jest relacją o odczuciu.</desc>
+<rect width="1000" height="730" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#18324a">
+<text x="40" y="46" font-size="29" font-weight="bold">Od pola odbioru do odpowiedzi w czasie</text>
+<text x="40" y="76" font-size="17">Model papierowy • symbole nie są pomiarami biologicznymi</text>
+<rect x="36" y="100" width="928" height="252" rx="18" fill="#fff" stroke="#486580" stroke-width="2"/>
+<text x="62" y="140" font-size="23" font-weight="bold">1. Pola odbiorcze – osobno i razem</text>
+<rect x="75" y="168" width="552" height="96" rx="8" fill="#e1eff8" stroke="#24547b" stroke-width="4"/>
+<rect x="351" y="184" width="552" height="96" rx="8" fill="none" stroke="#755216" stroke-width="4" stroke-dasharray="10 5"/>
+<g text-anchor="middle" font-size="25" font-weight="bold"><text x="139" y="230">A</text><text x="277" y="230">B</text><text x="415" y="230">C</text><text x="553" y="230">D</text><text x="691" y="230">E</text><text x="829" y="230">F</text></g>
+<text x="76" y="300" font-size="18">X: A B C D (linia ciągła)</text><text x="351" y="326" font-size="18">Y: C D E F (linia przerywana) · wspólne: C D</text>
+<rect x="36" y="370" width="928" height="230" rx="18" fill="#fff" stroke="#486580" stroke-width="2"/>
+<text x="62" y="409" font-size="23" font-weight="bold">2. Dwie odpowiedzi na taki sam modelowy przebieg</text>
+<g font-size="18" text-anchor="middle"><text x="263" y="447">początek</text><text x="480" y="447">środek</text><text x="700" y="447">koniec zmiany</text></g>
+<text x="65" y="492" font-size="22" font-weight="bold">S</text><path d="M170 500 L220 500 L220 469 L300 469 L300 480 L610 480 L610 500 L800 500" fill="none" stroke="#24547b" stroke-width="4"/>
+<text x="65" y="553" font-size="22" font-weight="bold">R</text><path d="M170 565 L220 565 L220 534 L300 534 L300 565 L640 565 L640 534 L720 534 L720 565 L800 565" fill="none" stroke="#755216" stroke-width="4" stroke-dasharray="10 5"/>
+<text x="62" y="589" font-size="16">S: utrzymuje modelową aktywność; R: odpowiada na zmianę.</text>
+<rect x="36" y="620" width="928" height="74" rx="14" fill="#dce8f1" stroke="#486580" stroke-width="2"/>
+<text x="62" y="651" font-size="20" font-weight="bold">3. Sygnał w modelu ≠ subiektywna relacja o odczuciu</text>
+<text x="62" y="678" font-size="18">Brak znaku nie dowodzi braku bodźca ani bezpieczeństwa dotyku.</text>
+</g></svg>
