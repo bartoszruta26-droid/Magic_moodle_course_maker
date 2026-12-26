@@ -1,0 +1,74 @@
+// 4.1 – oryginalny bank kursowy. Fikcyjne odcinki i skala; nie dane kliniczne.
+// Źródła terminologii: https://openstax.org/books/biology-2e/pages/4-1-studying-cells ; https://www.microscopyu.com/glossary/scale-bar
+
+::NAT4_1_Skala01::Pasek 20 px oznacza 8 µm. Jaki jest współczynnik skali w tym kierunku? {
+=0,4 µm/px#Dzielimy 8 przez 20.
+~2,5 µm/px#To odwrotność stosunku.
+~8 µm/px#Wartość etykiety nie jest współczynnikiem na piksel.
+}
+
+::NAT4_1_Skala02::Przy współczynniku 0,4 µm/px odcinek ma 60 px. Jaką długość reprezentuje? {
+=24 µm#Mnożymy 60 przez 0,4.
+~150 µm#Nie dzielimy przez współczynnik.
+~0,4 µm#To nie długość odcinka.
+}
+
+::NAT4_1_Skala03::Dwa papierowe obrazy mają odcinki 60 i 120 px, a ich paski 20 i 40 px oznaczają po 8 µm. Czy reprezentowane długości się różnią? {
+=Nie, oba przedstawiają 24 µm.#Stosunek odcinka do paska nie uległ zmianie.
+~Tak, drugi jest dwukrotnie większy.#Większa liczba pikseli nie wystarcza.
+~Nie da się obliczyć żadnej długości.#Mamy oba prawidłowe paski.
+}
+
+::NAT4_1_Skala04::Pasek ma 50 px, ale brak jego podpisu w µm. Co można ustalić? {
+=Nie można ustalić skali fizycznej z tych danych.#Brak wartości etykiety.
+~Skala wynosi 50 µm/px.#To jedynie liczba pikseli.
+~Skala wynosi zero.#Brak informacji nie oznacza zera.
+}
+
+::NAT4_1_Skala05::Prawidłowo zachowany pasek i odcinek przeskalowano 2x w tej samej osi. Co dzieje się z obliczoną reprezentowaną długością? {
+=Pozostaje taka sama.#Iloraz obu długości pozostaje niezmienny.
+~Podwaja się.#Pasek również się podwoił.
+~Zmniejsza się o połowę.#Zmienia się współczynnik na piksel, nie reprezentowana długość.
+}
+
+::NAT4_1_Skala06::Po zmianie rozmiaru obrazu wklejono pasek ze starszej wersji. Co należy odnotować? {
+=Pochodzenie paska i nieprawidłowość niezależnego przeliczenia.#Stary pasek nie opisuje automatycznie nowego obrazu.
+~Użyć paska bez sprawdzenia.#Może dać błędny wynik.
+~Zmienić etykietę na dowolną.#Nie należy wymyślać wartości.
+}
+
+::NAT4_1_Skala07::Kadrowanie wycina część grafiki, bez zmiany rozmiarów paska i odcinka. Co wynika z opisu? {
+=Proporcja odcinka i paska pozostaje niezmieniona.#Nie wykonano skalowania.
+~Utracony fragment znika z reprezentowanego świata.#Kadrowanie zmienia widoczny zakres, nie obiekt.
+~Każde kadrowanie podwaja długość.#Nie podano takiej transformacji.
+}
+
+::NAT4_1_Skala08::Pasek poziomy 80 px oznacza 20 µm. Odcinek poziomy ma 160 px. Co przedstawia? {
+=40 µm.#160 razy 20/80 daje 40.
+~80 µm.#To błędne zastosowanie skali.
+~20 µm.#To długość paska, nie odcinka.
+}
+
+::NAT4_1_Skala09::Obraz rozciągnięto tylko poziomo. W obecnej wersji znamy jedynie poziomy pasek. Czy wolno automatycznie przeliczyć odcinek pionowy? {
+=Nie, potrzebujemy skali pionowej lub dodatkowych przesłanek.#Osie mogą mieć różne współczynniki.
+~Tak, każdy pasek opisuje każdą oś.#Nie przy różnym skalowaniu osi.
+~Tak, ustawiając pion na zero.#Brak skali nie oznacza zerowej długości.
+}
+
+::NAT4_1_Skala10::H1 jest zwykłą powiększoną kopią H0, na której widnieje jeden złączony znak. Czy sama kopia ujawnia dwa odrębne szczegóły? {
+=Nie, nie dostarcza niezależnych informacji.#Wielkość grafiki i rozróżnianie cech są inne.
+~Tak, jeśli ma więcej pikseli.#Piksele kopii są pochodne.
+~Tak, jeśli podpisano ją jako nową.#Tytuł nie jest niezależnym źródłem.
+}
+
+::NAT4_1_Skala11::Współczynnik 0,2 µm/px, umowne warianty odcinka 95–105 px. Jaki zakres wynika z rachunku? {
+=19–21 µm.#Mnożymy obie granice przez 0,2.
+~95–105 µm.#Nie przeliczono pikseli.
+~20–20 µm.#Pomija podane warianty.
+}
+
+::NAT4_1_Skala12::Czy wyliczenie fikcyjnej długości pozwala rozpoznać rodzaj rzeczywistej tkanki? {
+=Nie, to umowny model bez danych biologicznych.#Rachunek nie stanowi diagnozy ani identyfikacji.
+~Tak, jeśli długość jest całkowita.#Wartość liczbowa nie rozpoznaje tkanki.
+~Tak, jeśli obraz jest duży.#Rozmiar wyświetlania nie rozpoznaje struktury.
+}

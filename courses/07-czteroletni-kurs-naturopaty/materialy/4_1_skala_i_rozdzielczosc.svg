@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-labelledby="t d">
+<title id="t">Skala, odcinek, kopia i szczegół w papierowym modelu</title><desc id="d">Cztery karty. Pasek 20 pikseli oznacza 10 mikrometrów. Odcinek 60 pikseli odpowiada 30 mikrometrom. Po powiększeniu 2x obu długości 40 i 120 pikseli zachowują proporcję. Powiększona kopia jednego znaku nie wnosi niezależnych szczegółów.</desc>
+<rect width="1040" height="580" rx="20" fill="#f3f6fa"/><text x="42" y="52" font-family="sans-serif" font-size="32" fill="#17283c" font-weight="bold">Skala i rozdzielczość – trzy różne własności</text>
+<g fill="#fff" stroke="#326ea2" stroke-width="2"><rect x="36" y="90" width="472" height="200" rx="16"/><rect x="532" y="90" width="472" height="200" rx="16"/><rect x="36" y="315" width="472" height="200" rx="16"/><rect x="532" y="315" width="472" height="200" rx="16"/></g>
+<g font-family="sans-serif" fill="#17283c" font-size="25" font-weight="bold"><text x="60" y="135">1. SKALA</text><text x="556" y="135">2. ODCINEK</text><text x="60" y="360">3. KOPIA 2x</text><text x="556" y="360">4. SZCZEGÓŁ</text></g>
+<path d="M66 183 h60" stroke="#326ea2" stroke-width="10"/><path d="M562 183 h180" stroke="#00847e" stroke-width="10"/>
+<path d="M66 397 h120" stroke="#326ea2" stroke-width="10"/><path d="M66 436 h360" stroke="#00847e" stroke-width="10"/>
+<rect x="565" y="395" width="32" height="32" rx="12" fill="#326ea2"/><rect x="688" y="380" width="64" height="64" rx="24" fill="#326ea2"/>
+<g font-family="sans-serif" fill="#17283c" font-size="22"><text x="60" y="235">20 px → 10 µm</text><text x="60" y="264">c = 0,5 µm/px</text><text x="556" y="235">60 px → 30 µm</text><text x="556" y="264">60 × 0,5 = 30</text><text x="60" y="478">40 / 120 px → nadal 30 µm</text><text x="556" y="478">Kopia ≠ nowe niezależne szczegóły</text></g>
+<text x="42" y="553" font-family="sans-serif" font-size="19" fill="#17283c">Fikcyjne odcinki i wartości · nie preparat, nie obraz kliniczny</text></svg>
