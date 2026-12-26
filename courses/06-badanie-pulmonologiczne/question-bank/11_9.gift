@@ -1,0 +1,71 @@
+::PULM_11_09_01::Dwa bloki [10,40) i [30,60) należą do jednej osoby. {
+=Ich unia ma długość 50#Część wspólna ma długość 10.
+~Ich unia ma długość 60#To suma długości bez odjęcia przecięcia.
+~Ich unia ma długość 10#To tylko przecięcie.
+}
+
+::PULM_11_09_02::W wariancie P suma bloków wynosi 95 a unia 80. {
+=Nakładanie skróciło unię o 15#Nie wynika z tego wykonanie zadań.
+~Czas pracy zawsze skrócił się o 15#Unia kalendarza nie jest dowodem wykonania.
+~Usunięto jedno świadczenie#Liczba bloków nie uległa zmianie.
+}
+
+::PULM_11_09_03::Wariant Q ma unię 95 i rozpiętość 100. {
+=Przerwa ma długość 5#Rozpiętość uwzględnia przerwę.
+~Przerwa wynosi 95#To unia.
+~Przerwa wynosi 100#To rozpiętość.
+}
+
+::PULM_11_09_04::Przedziały [0,20) i [20,30) są półotwarte. {
+=Przecięcie nie ma dodatniej długości#Bloki stykają się końcem i początkiem.
+~Przecięcie ma długość 1#Punkt styku nie tworzy odcinka.
+~Przecięcie ma długość 10#To długość jednego bloku.
+}
+
+::PULM_11_09_05::Unia okresów P wynosi 65 a O wynosi 50. {
+=Osobominuty wynoszą 115#Sumujemy odrębne osoby.
+~Osobominuty wynoszą 65#To tylko czas P.
+~Osobominuty wynoszą 50#To tylko czas O.
+}
+
+::PULM_11_09_06::Wspólne okresy mają długość 45 a osobominuty wynoszą 115. {
+=Unia obu osób wynosi 70#Od sumy odejmujemy jedno zliczenie wspólnego czasu.
+~Unia obu osób wynosi 115#To osobominuty.
+~Unia obu osób wynosi 45#To wspólny okres.
+}
+
+::PULM_11_09_07::P bez O wynosi 20 a O bez P wynosi 5 i wspólne wynosi 45. {
+=Osobominuty wynoszą 115#Dwie osoby w części wspólnej dają 90 osobominut.
+~Osobominuty wynoszą 70#To unia okresów obu osób.
+~Osobominuty wynoszą 25#Pominięto czas wspólny.
+}
+
+::PULM_11_09_08::W stacji C planowana unia wynosi 100 a udokumentowane wykonanie 40. {
+=Obie miary należy podać osobno#Plan i wykonanie to inny status danych.
+~Wykonano na pewno 100#Plan nie potwierdza wykonania.
+~Na pewno nie wykonano całych 60#C3 ma stan nieustalony.
+}
+
+::PULM_11_09_09::Status C3 nieustalony a C4 nieodbyte według karty. {
+=C3 i C4 są różnymi statusami#Brak informacji nie jest dowodem niewykonania.
+~Obie karty dowodzą niewykonania#C3 nie rozstrzyga.
+~Obie dowodzą wykonania#C4 jawnie opisuje nieodbycie zadania.
+}
+
+::PULM_11_09_10::Założono dwa scenariusze C3 i uzyskano 40 oraz 60. {
+=To wyniki jawnych modeli a nie pełny zakres rzeczywistości#Nie znamy faktycznego odcinka C3.
+~Na pewno wykonanie wynosi 60#Nie ma takiego dowodu.
+~Na pewno wykonanie wynosi 40#To tylko jeden założony wariant.
+}
+
+::PULM_11_09_11::Wariant K skraca unię P o 5 lecz brak uzgodnienia. {
+=To propozycja organizacyjna z nieustalonym statusem#Arytmetyka nie dowodzi akceptacji.
+~Wariant ma automatyczną zgodę P#Zgody nie odnotowano.
+~O ma obowiązek wsparcia#Dostępności O nie ustalono.
+}
+
+::PULM_11_09_12::Czy mniejsza unia hipotetycznego kalendarza rozstrzyga potrzebę świadczenia? {
+=Nie#Rachunek nie zastępuje indywidualnej oceny zespołu.
+~Tak zawsze#Miara organizacyjna nie ocenia potrzeby.
+~Tak przy tej samej liczbie bloków#Nadal nie wynika z niej medyczna potrzeba.
+}
