@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Wiek, okres i kohorta – trzy osie</title>
+<desc id="desc">Tablica A od zero do dwa, P od dwa do cztery. C2 łączy A0 P2, A1 P3, A2 P4 po przekątnej. P równe A plus C. Wiersz ma stałe A, kolumna stałe P, przekątna stałe C.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/><rect width="960" height="85" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47" font-size="26">
+<text x="35" y="52" fill="white" font-size="33" font-weight="bold">Trzy osie czasu: P = A + C</text>
+<text x="310" y="126">P2</text><text x="510" y="126">P3</text><text x="710" y="126">P4</text>
+<text x="50" y="200">A0</text><text x="50" y="300">A1</text><text x="50" y="400">A2</text>
+<g stroke="#71839a" stroke-width="2" fill="white">
+<rect x="260" y="145" width="180" height="80"/><rect x="460" y="145" width="180" height="80"/><rect x="660" y="145" width="180" height="80"/>
+<rect x="260" y="245" width="180" height="80"/><rect x="460" y="245" width="180" height="80"/><rect x="660" y="245" width="180" height="80"/>
+<rect x="260" y="345" width="180" height="80"/><rect x="460" y="345" width="180" height="80"/><rect x="660" y="345" width="180" height="80"/>
+</g>
+<g stroke="#47767b" stroke-width="5" fill="#e1f3f1"><rect x="260" y="145" width="180" height="80"/><rect x="460" y="245" width="180" height="80"/><rect x="660" y="345" width="180" height="80"/></g>
+<g text-anchor="middle" font-weight="bold"><text x="350" y="195">C2</text><text x="550" y="195">C3</text><text x="750" y="195">C4</text><text x="350" y="295">C1</text><text x="550" y="295">C2</text><text x="750" y="295">C3</text><text x="350" y="395">C0</text><text x="550" y="395">C1</text><text x="750" y="395">C2</text></g>
+<text x="50" y="482">Wiersz: stałe A • kolumna: stałe P • przekątna: stałe C</text>
+<text x="50" y="529">C2: A0/P2 → A1/P3 → A2/P4</text>
+<text x="50" y="575" font-size="22">Tożsamość czasu nie rozstrzyga mechanizmu zmian.</text>
+</g></svg>

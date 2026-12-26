@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_84_01_FORM_APC_01::Przy A2 i P5 jaki jest kod C? {
+=3#Tak, P minus A.
+~7#To suma zamiast różnicy.
+~2#To A.
+}
+
+::NAT4_84_01_FORM_APC_02::Co oznacza przekątna C2? {
+=Ta sama kohorta przy zmiennych A i P#Tak, oba kody rosną razem.
+~Stały okres#Okres się zmienia.
+~Stały wiek#Wiek modelowy się zmienia.
+}
+
+::NAT4_84_01_FORM_APC_03::Karta ma niezgodne trzy kody. Co robisz? {
+=Oznaczam sprzeczność i zachowuję oryginał#Tak, nie ustalono błędnego pola.
+~Poprawiam zawsze wiek#Brak podstaw.
+~Usuwam oryginał#Historia jest potrzebna.
+}
+
+::NAT4_84_01_FORM_APC_04::Jak porównać różne A przy tym samym P? {
+=W jednej kolumnie#Tak, P stałe.
+~W jednej przekątnej#Tu stałe C.
+~W jednym wierszu A#Tu stałe A.
+}
+
+::NAT4_84_01_FORM_APC_05::Jaki jest wynik M dla A1 P3 C2? {
+=13#Tak, 6 plus 1 plus 6.
+~10#Brakuje składnika.
+~16#To wynik innego punktu.
+}
+
+::NAT4_84_01_FORM_APC_06::Co oznacza brak komórki? {
+=Nieobserwowana wartość#Tak, brak jest odrębny.
+~Wartość zero#Zero to wartość.
+~Wartość średnia#Średnia to oszacowanie.
+}
+
+::NAT4_84_01_FORM_APC_07::Czy dodatkowe zgodne punkty usuwają tożsamość trzech osi? {
+=Nie#Tak, zależność pozostaje.
+~Tak zawsze#Liczba punktów jej nie zmienia.
+~Tak po zapisaniu przekątnej#Przekątna nadal spełnia tożsamość.
+}
+
+::NAT4_84_01_FORM_APC_08::Czy identyczne przewidywania oznaczają te same współczynniki? {
+=Nie#Tak, parametr może się różnić.
+~Tak zawsze#Modele M i N są kontrprzykładem.
+~Tak przy dodatnich składnikach#Znak nie rozwiązuje problemu.
+}
+
+::NAT4_84_01_FORM_APC_09::Konwencja Z nieznana. Co robisz? {
+=Pozostawiam nierozstrzygnięte#Tak, nie znamy reguły.
+~Przeliczam identycznie jak Y#Wygląd nie określa konwencji.
+~Oznaczam Z jako zero#Nie ma takiej podstawy.
+}
+
+::NAT4_84_01_FORM_APC_10::Czym jest założenie zerowego składnika kohorty? {
+=Ograniczeniem modelu#Tak, trzeba je jawnie podać.
+~Wynikiem każdego pomiaru#Nie wynika z samych punktów.
+~Dowodem indywidualnym#Nie oceniamy osoby.
+}
+
+::NAT4_84_01_FORM_APC_11::Co daje średnia dwóch skrajnych pól po utracie środka? {
+=Wartość obliczoną, nie odczyt środka#Tak, konieczne założenie interpolacji.
+~Zawsze prawdziwy środek#Brak odczytu.
+~Nową kohortę#Kohortę wyznaczają kody.
+}
+
+::NAT4_84_01_FORM_APC_12::Co wolno wnioskować o indywidualnej osobie z samej tablicy? {
+=Nie ustalono jej własnego przebiegu zmian#Tak, opis grupowy nie jest indywidualny.
+~Na pewno zmienia się jak średnia#To nieuprawnione uogólnienie.
+~Kohorta dowodzi jej sprawności#Brak danych indywidualnych.
+}
