@@ -105,6 +105,55 @@ Przygotuj cztery karty porównawcze według poniższego wzoru:
 
 Ocena (20 pkt): poprawne przypisanie źródła 4, rekonstrukcja argumentu 4, kontekst 4, uzasadniony kontrargument 4, własna korekta 4. Nie przyznaje się punktów za deklarację światopoglądową. Błędne przypisanie cytatu wymaga stwierdzenia i poprawy, nawet jeżeli pozostałe punkty są wysokie.
 
+
+## 8. Laboratorium źródła: tekst, wydanie, tłumaczenie i komentarz
+
+Dzieło historyczne jest dostępne czytelnikowi w określonym wydaniu. Nie zawsze numeracja rozdziałów i podział tekstu w różnych publikacjach są identyczne. Nie każdy tekst w języku autora stanowi zachowany autograf i nie każde tłumaczenie jest współczesnym opracowaniem. Gdy kursant posługuje się odsyłaczem do edycji elektronicznej, najpierw ustala, do jakiego dzieła, księgi i fragmentu prowadzi. Następnie odróżnia autora pierwotnego od tłumacza, redaktora i osoby udostępniającej materiał. Ćwiczenie nie wymaga znajomości krytyki tekstu na poziomie specjalistycznym; uczy jawnego wskazywania pochodzenia wykorzystywanej informacji.
+
+**Źródło wizualne:** [Augustinus Opera, Burgerbibliothek Bern, Cod. 162, f. 59v](https://commons.wikimedia.org/wiki/File:Bern,_Burgerbibliothek,_Cod._162,_f._59v_%E2%80%93_Augustinus_Opera.JPG), rękopis zawierający różne dzieła Augustyna, pismo z XI wieku; karta Commons wskazuje domenę publiczną. **Opis alternatywny:** fotografia strony średniowiecznego rękopisu zawierającej zapis tekstu w historycznym układzie. Nie jest to autograf św. Augustyna ani potwierdzony rękopis omawianego De doctrina christiana. Zob. również [opis kodeksu w e-codices](https://www.e-codices.unifr.ch/en/list/one/bbb/0162). Odsyłacze sprawdzono 26.12.2026; kopii nie wgrywano.
+
+Prowadzący przygotowuje trzy stanowiska. Pierwsze obejmuje informacje o rękopisie z karty źródłowej; drugie zawiera [angielski przekład De doctrina christiana, księga II](https://www.newadvent.org/fathers/12022.htm); trzecie przedstawia współczesny komentarz do idei korzystania z wartościowej wiedzy. Zadaniem kursanta jest wybrać odpowiednie źródło do konkretnego pytania. Fotografia kodeksu ułatwia refleksję nad materialną transmisją tekstów, lecz nie należy z niej wyprowadzać znaczenia fragmentu nieobecnego w tym rękopisie. W razie nieczytelności zapisu nie dopowiadamy słów.
+
+| Pytanie badawcze | Najbardziej odpowiedni rodzaj źródła | Granica |
+|---|---|---|
+| Jak wyglądał średniowieczny zapis tekstu? | Reprodukcja rękopisu i metadane | Nie jest bezpośrednim świadectwem intencji autora z wcześniejszej epoki |
+| Co wynika z rozdziału II, 40? | Odpowiednie wydanie dzieła Augustyna | Przekład może wymagać porównania językowego |
+| Jak później oceniano korzystanie z filozofii? | Wyraźnie wskazane późniejsze opracowanie | Nie jest automatycznie wypowiedzią Augustyna |
+| Jak zastosować argument obecnie? | Własna rekonstrukcja wraz ze źródłem | Należy zaznaczyć jej współczesny charakter |
+
+Zadanie końcowe: zapisz trzy zdania z osobnymi oznaczeniami: metadane, parafraza fragmentu, własna interpretacja. Łączenie tych informacji w jedno zdanie bez podania ich pochodzenia utrudnia sprawdzenie argumentu. Jeżeli partner wskazuje, że określony rękopis nie zawiera badanego fragmentu, popraw podpis obrazu i źródło. Nie trzeba usuwać trafnego materiału ilustracyjnego, jeśli właściwie opisano jego funkcję.
+
+## 9. Pracownia tłumaczeń: zakres pojęcia i różnica przekładu
+
+Otwórz [Corpus Thomisticum – Summa contra Gentiles, księga I, rozdziały 1–9](https://www.corpusthomisticum.org/scg1001.html). Wybierz fragment z rozdziału 3 lub 7. Na potrzeby zadania nie trzeba samodzielnie tłumaczyć długiego tekstu łacińskiego. Uczestnicy identyfikują nagłówek, miejsce wywodu, użyte kluczowe pojęcia oraz zakres rozumowania. Jeżeli korzystają z pomocy tłumacza lub komentarza, zaznaczają to. Nie należy przedstawiać tekstu wygenerowanego przez program tłumaczący jako opublikowanego przekładu dzieła.
+
+Szczególne znaczenie mają różnice między pojęciami związanymi z prawdą, rozumem, wiarą i możliwością demonstracji. Dzisiejszy termin „dowód naukowy” może sugerować określony sposób badania empirycznego, którego nie wolno bez uzasadnienia utożsamiać ze średniowiecznym pojęciem demonstracji. Jeśli tłumaczenie sprawia wrażenie, że autor mówi o współczesnym eksperymencie laboratoryjnym, należy zapytać, czy interpretacja zachowuje jego kontekst problemowy. Współczesny przykład dydaktyczny warto wyraźnie oddzielić od historycznego argumentu.
+
+### Trzy karty kontroli tłumaczenia
+
+- Karta T1: fikcyjny polski tłumacz używa słowa „udowodnić”, a drugi „wykazać rozumowo”. Ustal, czy różnica jest w danym miejscu istotna dla rekonstrukcji.
+- Karta T2: autor notatki zastępuje określenie ograniczonych możliwości rozumu twierdzeniem, że rozum nie jest w ogóle zdolny do poznawania prawdy. Wskaż rozszerzenie zakresu wniosku.
+- Karta T3: parafraza przedstawia wniosek teologiczny, ale nie zawiera założenia, które przyjmuje autor. Dopisz założenie z oznaczeniem jego funkcji.
+
+Wszystkie karty stanowią fikcyjne problemy redakcyjne. Nie przypisujemy ich rzeczywistym tłumaczom. Zamiast uznawać każdy przekład za idealny lub odrzucać wszystkie przekłady, sprawdźmy konkretne rozbieżności. Jeśli nie znamy języka, uczciwa adnotacja o ograniczeniu jest wartościowym wynikiem zadań źródłowych.
+
+## 10. Pracownia gatunku: traktat, encyklika i wykład
+
+Teksty używane w kursie powstały w różnych okolicznościach. Traktat filozoficzno-teologiczny może systematycznie przedstawiać przedmiot sporu, przesłanki i odpowiedź na zarzuty. Encyklika przekazuje oficjalne nauczanie papieskie, ale również przywołuje historię i argumenty. Wykład akademicki może stosować przykłady, retorykę i cytaty. Znajomość rodzaju wypowiedzi nie daje automatycznej odpowiedzi na pytanie o prawdziwość każdego zdania. Pozwala jednak poprawniej zrozumieć funkcję danego fragmentu i uniknąć przypisywania tekstowi funkcji, której nie ma.
+
+Weź pod uwagę cztery źródła z wcześniejszych stacji. Przy każdym zapisz jedną czynność kontrolną typową dla jego lektury. Przy traktacie ustal miejsce argumentu w większej strukturze wywodu. Przy encyklice rozróżnij przytoczenie historii od nauczania autora dokumentu oraz zakres rozważanej kwestii. Przy wykładzie sprawdź, czy fragment jest cytatem, przykładem, pytaniem lub własną tezą mówcy. W późniejszym wyjaśnieniu określ, do jakiego zdarzenia i sposobu interpretacji autor się odnosi.
+
+W fikcyjnej karcie epoki wpisano cztery daty: 400, 1260, 1998 i 2006. Pierwsze dwie są jedynie przybliżonymi oznaczeniami kontekstu starożytnego i średniowiecznego, a nie potwierdzonymi datami powstania poszczególnych omawianych rozdziałów. Ostatnie dwie można zweryfikować bezpośrednio w oficjalnych dokumentach. Oblicz różnicę między latami 1998 i 2006: osiem lat. Nie oznacza to, że argument z późniejszego wykładu jest bardziej prawdziwy z samej racji daty ani że chronologia przesądza o jego autorytecie. Podobnie odejmowanie przybliżonych dat wymaga oznaczenia wyniku jako orientacyjnego.
+
+### Cztery nowe przypadki źródłowe
+
+1. **Komentarz umieszczono w przypisie do dzieła jako rzekomy cytat autora.** Rozdziel dosłowną wypowiedź od streszczenia i podaj rzeczywiste źródło.
+2. **Ilustrację rękopisu innego dzieła opisano jako stronę z omawianego rozdziału.** Sprawdź sygnaturę i popraw podpis. Obraz może pozostać ilustracją historii piśmiennictwa.
+3. **Fragment późniejszego dokumentu nazwano jedynym możliwym przekładem tekstu łacińskiego.** Oznacz rodzaj źródła i nie utożsamiaj interpretacji z tłumaczeniem.
+4. **Cytat z wykładu przypisano osobie cytującej, choć przedstawiała on cudzą wypowiedź.** Sprawdź funkcję cytatu i kontekst; nie podważaj godności odbiorców, którzy mogli inaczej zrozumieć wypowiedź.
+
+Uczestnik przygotowuje jedną kartę korekty. Zawiera ona pierwotne twierdzenie, skorygowany zapis, źródło i uzasadnienie. Oceniający sprawdza poprawność tekstu, nie zgodność światopoglądową. Uczciwa korekta może stanowić ważny efekt pracy, nawet jeśli nie potwierdza wszystkich pierwotnych założeń.
+
 ## Bibliografia
 
 1. Augustyn z Hippony. De doctrina christiana. Lib. II, cap. 40. Przekład angielski [Internet; dostęp 2026-12-23]. https://www.newadvent.org/fathers/12022.htm
@@ -113,4 +162,6 @@ Ocena (20 pkt): poprawne przypisanie źródła 4, rekonstrukcja argumentu 4, kon
 4. Benedykt XVI. Meeting with the representatives of science in the Aula Magna of the University of Regensburg. 12 IX 2006 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/benedict-xvi/en/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html
 5. Benedykt XVI. General Audience. 20 IX 2006 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html
 
-**Status:** nowy rozdział planowanej książki, treść ćwiczeń i źródła; bez twierdzenia o imporcie Moodle, renderowaniu diagramu czy ukończeniu całej książki. Recenzja merytoryczna oraz powiązanie z manifestami kursu pozostają do wykonania.
+6. Burgerbibliothek Bern. [Augustinus Opera, Cod. 162, f. 59v, domena publiczna](https://commons.wikimedia.org/wiki/File:Bern,_Burgerbibliothek,_Cod._162,_f._59v_%E2%80%93_Augustinus_Opera.JPG). Dostęp 26.12.2026.
+
+**Status:** rozbudowany rozdział planowanej książki, treść ćwiczeń i źródła; bez twierdzenia o imporcie Moodle, renderowaniu diagramu czy ukończeniu całej książki. Recenzja merytoryczna oraz powiązanie z manifestami kursu pozostają do wykonania.
