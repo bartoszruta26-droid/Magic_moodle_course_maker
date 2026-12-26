@@ -141,6 +141,21 @@ Wynik punktowy służy wyłącznie informacji zwrotnej. Opóźnianie pilnej pomo
 
 **Interakcja do Moodle:** rozszerzony [bank GIFT](question-bank/7_9.gift) zawiera pytania z korektą czasu, źródłami pomiaru i granicami wnioskowania. Projekt Single Choice Set H5P może wykorzystać te scenariusze z objaśnieniem po każdej odpowiedzi; pakiet binarny i test dostępności nadal oczekują na wykonanie. Do czasu weryfikacji importu korzystaj z ćwiczeń tekstowych, nie zakładając poprawności działania odtwarzacza.
 
+### 7.9.11a. Pracownia V: kontrola poporodowa po cukrzycy ciążowej nie jest oceną nagłego objawu
+
+Ustal trzy osobne osie czasu: poród i zdarzenia okołoporodowe, planową kontrolę po cukrzycy ciążowej (GDM) oraz nowe objawy. W standardach ADA 2027 [11] planową ocenę po GDM w okresie 4–12 tygodni po porodzie oparto na doustnym teście tolerancji glukozy (75-g OGTT) z kryteriami dla osób niebędących w ciąży. W tym okresie HbA1c może nie odzwierciedlać dokładnie aktualnej glikemii m.in. z powodu zmian obrotu erytrocytów, utraty krwi i wpływu poprzednich tygodni. Przywołany standard dotyczy opieki diabetologicznej w USA; nie zastępuje polskiej organizacji badań ani indywidualnej oceny lekarza. Nie wykonujemy testu, nie kwalifikujemy do obciążenia i nie zmieniamy leczenia.
+
+| Karta | Fikcyjna dokumentacja | Wzorcowy zakres przekazu |
+|---|---|---|
+| PO1 | Karta wypisu wymienia GDM i plan kontrolny; poród przed czterema tygodniami. | Zapisać plan i ustalić jego organizację z zespołem, nie rozpoznawać aktualnego stanu glikemii z samej historii. |
+| PO2 | W piątym tygodniu po porodzie uzyskano HbA1c, brak OGTT; wypis odnotowuje znaczną utratę krwi. | Zaznaczyć metodę, czas i okoliczność mogącą ograniczać interpretację. Nie zamieniać jednego badania w drugie. |
+| PO3 | Wizyta planowa jest za dwa tygodnie, a dziś pojawiło się nagłe pogorszenie kontaktu. | Priorytetem jest pilna pomoc; termin kontroli nie jest powodem do oczekiwania. |
+| PO4 | Osoba opisuje dawny prawidłowy OGTT wykonany już po porodzie. | Zachować datę i charakter dawnej oceny. Nie wyprowadzać z niej wykluczenia późniejszych zaburzeń glikemii. |
+| PO5 | W raporcie nie podano daty porodu, podano jedynie datę pobrania. | Nie ustalono odstępu od porodu; nie klasyfikować wyniku w konkretnej fazie na podstawie domysłu. |
+| PO6 | W jednym pliku opisano kryteria GDM w ciąży, w innym wynik poporodowy. | Rozdzielić kontekst zastosowanych kryteriów; nie kopiować progu ciążowego do interpretacji poporodowej bez właściwej podstawy. |
+
+**Próba rachunkowa na datach:** jeśli poród w fikcyjnym przykładzie nastąpił 1 listopada, a kontrola 13 grudnia tego samego roku, odstęp wynosi 42 dni, czyli sześć tygodni. Inny raport z 22 listopada dotyczyłby 21 dni, czyli trzech tygodni od tego samego porodu. Nie utożsamiamy odczytu daty z kwalifikacją do badania. W obu przypadkach nowe alarmowe objawy wymagają niezależnej, właściwej pomocy. W parach przygotuj odrębne zdania dla planowej kontroli i pogorszenia obecnego stanu; nie obiecuj, że prawidłowy wynik przesiewowy wykluczy wszystkie ostre powikłania.
+
 ## 7.9.12. Materiały i źródła
 
 Tekst kampanii CDC [2] nadaje się do ćwiczenia opisu objawu, a polski materiał [1] do sprawdzenia, co powiedzieć przy wezwaniu pomocy. Dla każdej sceny uczestnik może wskazać zdanie opisujące objaw, unikając wpisywania pewnej etiologii. Plakaty i film z alternatywą tekstową wykorzystano w pracowni IV.
@@ -156,3 +171,4 @@ Tekst kampanii CDC [2] nadaje się do ćwiczenia opisu objawu, a polski materia�
 
 9. CDC. [Posters and Handouts](https://www.cdc.gov/hearher/campaign-resources/posters-handouts.html). 2024. Weryfikacja 26.12.2026.
 10. CDC. [Hear Personal Stories](https://www.cdc.gov/hearher/personal-stories/index.html). 2024. Weryfikacja 26.12.2026.
+11. American Diabetes Association Professional Practice Committee for Diabetes. 15. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S362–S382. [Special Postpartum Considerations for Individuals With Gestational Diabetes Mellitus](https://diabetesjournals.org/care/article-split/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards), EN, odczyt 26.12.2026.
