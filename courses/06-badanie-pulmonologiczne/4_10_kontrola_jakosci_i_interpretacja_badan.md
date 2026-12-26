@@ -98,6 +98,31 @@ W karcie przekazania wpisz: identyfikator badania, cel, metodę, datę i warunki
 
 Punktacja po 0–4 za metrykę, jakość techniczną, rachunki, opis wzorca i bezpieczne przekazanie. Próg pracowni 16/20 bez błędu krytycznego. Błąd krytyczny: przymuszenie pacjenta do kontynuacji mimo objawów alarmowych, świadome ukrycie nieakceptowalnego wyniku lub wydanie rozpoznania choroby wyłącznie z tych danych.
 
+## 7. Pracownia czwarta — niezależna ocena parametrów i wersji raportu
+
+W [tabeli 10 standardu ATS/ERS 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/#T10) [1] ocenia się osobno FEV1 oraz FVC, a także osobno serie przed i po leku. Stopień jakości wyraża zaufanie do wyniku, nie stopień choroby. W poniższych kartach oceny zostały nadane przez fikcyjną pracownię; student nie odtwarza manewrów ani nie interpretuje surowych krzywych klinicznych. Ma wykryć błędne przeniesienie statusu pomiędzy kolumnami.
+
+| Karta | Dane w raporcie źródłowym | Błąd eksportu | Korekta |
+|---|---|---|---|
+| Q1 | FEV1 A; FVC U | Oba A | Zachowaj osobne oceny. |
+| Q2 | FEV1 B przed lekiem; A po leku | Jedna wspólna ocena A | Rozdziel serie i warunki. |
+| Q3 | Trzy akceptowalne FVC 3,21; 3,28; 3,30 l | Różnica 0,09 l | Dwie największe dają 0,02 l. |
+| Q4 | Dwa zaakceptowane FEV1 2,10 i 2,18 l; odrzucony 2,31 l | Największy wynik 2,31 l | Dwa zaakceptowane różnią się o 0,08 l. |
+| Q5 | FVC ocena U, brak w pełni akceptowalnej próby | Opis: wszystkie dane bezużyteczne | U nie jest F; wyjaśnij ograniczenia z pracownią. |
+| Q6 | Pole jakości nie zostało wyeksportowane | Dopisano A na podstawie podobnych liczb | Wpisz brak, poproś o oryginalną wersję. |
+
+Kursant pracuje w parze: pierwsza osoba czyta raport błędny, druga ma tabelę źródłową. Każda poprawka ma mieć przypisaną konkretną podstawę i miejsce w dokumencie. Na końcu zamieniają się rolami. W karcie Q3 użycie rozstępu wszystkich trzech wartości zamiast dwóch największych może prowadzić do błędnego przypisania oceny. W karcie Q4 nie wolno włączać odrzuconego manewru wyłącznie dlatego, że zwiększa raportowany wynik. Oceny jakości nie ustalamy na podstawie samej różnicy: potrzebna jest informacja o liczbie prób i przydatności każdej z nich.
+
+### 7.1. Dwie wersje tego samego wyniku
+
+Fikcyjna pracownia wydała raport R1, a następnie poprawiony R2 po sprawdzeniu wersji równań odniesienia. Oba zawierają zmierzoną FVC 3,20 l. W modelu R1 przypisano z-score −1,70, w R2 −1,55. Wartości z są nadane na potrzeby zadania; nie obliczamy ich z samych litrów. Różnica z-score wynosi +0,15, lecz różnica FVC to 0 l. Nie można opisać tej zmiany jako poprawy funkcji płuc: zmieniła się interpretacja tego samego pomiaru. Zgodnie z [ERS/ATS 2022](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01499-2021) [2] wynik trzeba rozpatrywać wraz z niepewnością, zmiennością biologiczną i adekwatnością grupy odniesienia.
+
+Zapisz w modelowej karcie: identyfikator pomiaru, wersję raportu, pole przed korektą, pole po korekcie, podstawę i osobę uprawnioną do jej zatwierdzenia. Rozróżnij przyczynę techniczną od wniosku medycznego. Jeżeli w innym przypadku FVC rzeczywiście zmieni się z 3,20 do 3,10 l, obliczona różnica wynosi −0,10 l; sama nie stanowi dowodu klinicznie istotnego pogorszenia. Nie używamy kryterium powtarzalności wewnątrz sesji jako uniwersalnej granicy zmian pomiędzy terminami.
+
+## 8. H5P — cztery warstwy wiarygodnego raportu
+
+[Otwórz pakiet H5P do pilotażu](h5p/04_10_cztery_warstwy_raportu.h5p): klikalna infografika, cztery ręcznie wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: sekcje 1 i 7. Pakiet zawiera treść i grafiki, wymaga bibliotek z manifestu; import oraz działanie w Moodle pozostają do sprawdzenia.
+
 ## Bibliografia
 
 1. Graham BL, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200:e70–e88. [Pełny tekst](https://pmc.ncbi.nlm.nih.gov/articles/PMC6794117/).
@@ -106,4 +131,4 @@ Punktacja po 0–4 za metrykę, jakość techniczną, rachunki, opis wzorca i be
 4. Graham BL, et al. 2017 ERS/ATS standards for single-breath carbon monoxide uptake in the lung. Eur Respir J. 2017;49:1600016. [Pełny tekst](https://publications.ersnet.org/lookup/pmid/28049168).
 5. GOLD. Global Strategy for Prevention, Diagnosis and Management of COPD. Pocket Guide 2027; v1.1, 20 listopada 2026. [PDF](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf).
 
-Źródła sprawdzone 23.12.2026. Dane, przypadki i diagram autorskie; niezależna recenzja kliniczna, render diagramu i próba importu Moodle pozostają otwarte.
+Źródła [1–2] ponownie sprawdzone 26.12.2026, pozostałe 23.12.2026. Dane, przypadki i diagram autorskie; niezależna recenzja kliniczna, render diagramu i próba importu Moodle pozostają otwarte.
