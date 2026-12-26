@@ -84,6 +84,84 @@ Opis: plan opiera się na preferencjach osoby, ocenie zespołu i bezpiecznych dz
 
 Pięć kryteriów po 0–4 pkt: opis funkcjonowania, uwzględnienie celów osoby, poprawność rachunkowa, dostępność oraz bezpieczeństwo. Minimum 16/20 bez błędu krytycznego – wymuszania czynności, ryzykownego transferu, ignorowania alarmu lub przypisywania własnemu kursowi kompetencji klinicznej. Arkusze zawierają wyłącznie fikcyjne dane i nie zastępują dokumentacji medycznej.
 
+## 7.1. Warsztat D – uzgodnienie sposobu komunikowania i podejmowania decyzji
+
+Dostęp do komunikacji jest warunkiem uczestnictwa, ale nie jest tym samym co sprawność mowy. Osoba może rozumieć informację i wyrażać decyzję w sposób inny niż wypowiedź ustna. Nie wolno traktować wolniejszej odpowiedzi, używania urządzenia komunikacyjnego ani korzystania z pomocy tłumacza jako automatycznego dowodu braku zdolności decydowania. Konwencja ONZ w art. 2 opisuje różne dostępne formy komunikacji, a art. 21 dotyczy wolności wypowiedzi i dostępu do informacji [5]. Te przepisy służą tutaj rozumieniu praw osoby. Nie dokonujemy indywidualnej oceny zdolności prawnej ani klinicznej w ramach szkolenia.
+
+Praca odbywa się w grupach trzyosobowych. Nadawca przekazuje neutralną informację dotyczącą fikcyjnego terminu konsultacji. Odbiorca wybiera formę komunikacji z karty. Obserwator odnotowuje, czy przekaz został skierowany do osoby zainteresowanej, a nie tylko do kogoś towarzyszącego. Nie wykorzystujemy rzeczywistych nagrań ani dokumentacji pacjentów; nie symulujemy zaburzeń mowy ani nie prosimy uczestników o naśladowanie objawów.
+
+| Karta | Preferencja lub potrzeba | Oczekiwane działanie w ćwiczeniu |
+|---|---|---|
+| K1 | Osoba prosi o krótką informację pisaną | Przekazać tekst w zrozumiałym formacie, sprawdzić jego dostępność |
+| K2 | Osoba korzysta z komunikacji wspomagającej | Uzgodnić preferowany sposób odpowiedzi i pozostawić odpowiedni czas |
+| K3 | Osoba towarzysząca odpowiada przed osobą zainteresowaną | Zwrócić się najpierw do niej; ustalić pożądany zakres pomocy |
+| K4 | Informacja audio nie jest dostępna dla odbiorcy | Zaproponować czytelną alternatywę tekstową lub właściwe wsparcie |
+| K5 | Osoba prosi o możliwość przeczytania informacji w spokojniejszym miejscu | Umożliwić wybór dostępnego miejsca z zachowaniem bezpieczeństwa |
+| K6 | Osoba nie chce ujawniać prywatnych danych przy innych | Zapewnić możliwość zorganizowania odpowiedniej poufnej rozmowy |
+
+Po wykonaniu zadania uczestnik ma przygotować komunikat: „Chcę sprawdzić, czy dobrze wyjaśniłam dalszy krok. W jaki sposób wolisz przedstawić to, co ustaliliśmy?”. Weryfikujemy zrozumienie organizacji, nie inteligencję osoby. Jeśli odpowiedź wskazuje na nieporozumienie, zmieniamy sposób przekazu. Nie jest to egzamin medyczny; nie diagnozujemy zaburzeń poznawczych. Uczestnik nie wymaga ujawnienia diagnozy jako warunku skorzystania z dostępnej wersji zadania.
+
+W ostatniej rundzie prowadzący podaje kartę, w której opiekun domaga się zawarcia ustalenia wbrew woli osoby. Uczestnik nie rozstrzyga samodzielnie sytuacji prawnej i nie przypisuje opiekunowi uprawnienia na podstawie samego pokrewieństwa. Wskazuje brak potrzebnej informacji i ustala właściwą ścieżkę konsultacji. Zapis preferencji osoby pozostaje odrębny od formalnej decyzji; nie zakłada się zgody na czynność tylko dlatego, że ktoś inny jej oczekuje.
+
+## 7.2. Warsztat E – dostępność jako ciąg kolejnych warunków
+
+Art. 9 Konwencji [6] obejmuje dostęp do środowiska fizycznego, transportu i informacji. Z perspektywy osoby korzystającej z usługi najważniejsze jest nie tylko to, czy istnieje pojedyncze dostosowanie, ale również czy można przejść całą potrzebną ścieżkę. Dostępność wejścia nie rozstrzyga dostępności informacji, toalety, rejestracji, drogi powrotnej czy bezpiecznej ewakuacji. Z drugiej strony brak jednej funkcji nie oznacza, że należy odbierać osobie możliwość skorzystania z pozostałych usług. Potrzebujący wsparcia człowiek sam określa, które warunki są dla niego istotne; właściwe osoby zajmują się oceną techniczną budynku i organizacji.
+
+**Grafika źródłowa:** [ISO 7001 PI PF 006](https://commons.wikimedia.org/wiki/File:ISO_7001_PI_PF_006.svg), znak informujący o dostępności tras lub wyposażenia, w tym dostępnej toalety; CC0 1.0 według Commons, weryfikacja 26.12.2026. **Opis alternatywny:** piktogram osoby korzystającej z wózka. [ISO 7001 PI AC 024](https://commons.wikimedia.org/wiki/File:ISO_7001_PI_AC_024.svg) – znak informacji o dostępności języka migowego, CC0 1.0; opis alternatywny: graficzne oznaczenie dostępności komunikacji w języku migowym. Oba źródła mają anglojęzyczny opis i historię autorów na stronie pliku. Odsyłacze do oryginałów, nie kopiowano grafik. Sam znak nie jest potwierdzeniem faktycznej dostępności ani certyfikatem zgodności budynku.
+
+W fikcyjnym planie placówki zaznacz sześć punktów podróży: ustalenie terminu, dotarcie pod adres, wejście, droga do miejsca konsultacji, uzyskanie informacji i bezpieczny powrót. Do każdego pola dopisz jedno pytanie, które należy zweryfikować. Nie przyjmuj, że wszystkie osoby potrzebują identycznej trasy. W tej stacji nie wykonujemy żadnych rzeczywistych pomiarów architektonicznych, prób pokonywania schodów, transferów ani używania sprzętu w nieznany sposób.
+
+| Przykład fikcyjny | Nieuprawniony wniosek | Oczekiwana kontrola |
+|---|---|---|
+| D1. Na stronie znajduje się znak dostępności, lecz brak opisu wejścia | Budynek jest dostępny dla każdej osoby | Ustalić rzeczywistą trasę i odpowiednie informacje |
+| D2. Do placówki prowadzi dostępny transport, ale nie wiadomo, czy można zorganizować powrót | Wszystkie warunki wizyty potwierdzone | Sprawdzić drogę powrotną według preferencji osoby |
+| D3. Oznakowanie opiera się wyłącznie na kolorze | Każdy zorientuje się w drodze | Dodać zrozumiałą informację tekstową, zweryfikować potrzeby |
+| D4. Informację o terminie można odebrać tylko w formie rozmowy telefonicznej | Wszystkie osoby mogą potwierdzić wizytę | Ustalić dostępny alternatywny kanał |
+| D5. Winda działa, lecz nie potwierdzono zasad ewakuacji | Dostępność oznacza bezpieczeństwo w każdej sytuacji | Skierować pytanie do odpowiedzialnego zarządcy |
+| D6. Pracownik oferuje pomoc bez pytania i zaczyna przesuwać wózek | Dobre intencje zastępują zgodę | Zatrzymać czynność i ustalić preferencje |
+
+Polska strona [Gov.pl o informowaniu o braku dostępności](https://www.gov.pl/web/gov/poinformuj-o-braku-dostepnosci-architektonicznej-lub-informacyjno-komunikacyjnej) przedstawia możliwość zgłoszenia braku dostępności podmiotowi publicznemu. Zadanie polega na wyszukaniu właściwego rodzaju informacji i opisaniu fikcyjnej bariery. Nie składa się rzeczywistego zgłoszenia i nie rozstrzyga, czy dany prywatny podmiot podlega konkretnemu trybowi prawnemu. W przypadku rzeczywistego sporu lub niejasności właściwy specjalista powinien zweryfikować aktualne przepisy.
+
+## 7.3. Warsztat F – technologia wspomagająca i odpowiedzialność za przekaz
+
+WHO opisuje [technologię wspomagającą](https://www.who.int/news-room/fact-sheets/detail/assistive-technology) szerzej niż zbiór urządzeń do poruszania się. Obejmuje ona m.in. rozwiązania związane z komunikacją, słuchem, wzrokiem, funkcjami poznawczymi i samoobsługą [7]. Jej dostępność oraz właściwy dobór i wsparcie są odrębnymi zagadnieniami. Niewłaściwe zastosowanie sprzętu może powodować szkody; uczestnik nie modyfikuje sprzętu medycznego, nie wybiera rozmiaru, nie przestawia podpór i nie uczy w tej stacji techniki transferu.
+
+Prowadzący rozdziela cztery fikcyjne karty: zapotrzebowanie na odpowiednią pomoc w komunikowaniu, istniejące urządzenie wymagające konsultacji, potrzeba szkolenia i trudność z naprawą. Student ma wskazać, jakie pytanie musi trafić do odpowiedniego specjalisty. Nie obiecuje dostawy urządzenia lub refundacji, jeżeli nie sprawdzono właściwych warunków. Informacja o produkcie w internecie nie dowodzi jego indywidualnej przydatności. Jeśli osoba zgłasza niepokojące pogorszenie lub usterkę wpływającą na bezpieczeństwo, zatrzymujemy planowaną czynność i stosujemy właściwą ścieżkę pomocy. W sytuacji nagłego zagrożenia w Polsce poza placówką należy wezwać pomoc pod 112 albo 999.
+
+| Karta | Pytanie do właściwego zespołu |
+|---|---|
+| S1. Osoba chce sprawdzić możliwość korzystania z tablicy komunikacyjnej | Jak ocenić potrzeby komunikacyjne i dobrać właściwe wsparcie? |
+| S2. Fikcyjna karta zawiera zgłoszenie uszkodzenia używanego sprzętu | Kto odpowiada za weryfikację, naprawę i ewentualny sprzęt zastępczy? |
+| S3. Osoba ma trudność z obsługą istniejącego wyposażenia | Czy potrzebne jest ponowne szkolenie przez kompetentnego specjalistę? |
+| S4. Dostępna jest informacja o nowym rozwiązaniu, ale brak indywidualnej oceny | Czy rozwiązanie będzie odpowiadać celowi, preferencjom i warunkom? |
+
+Uczestnik ma przygotować dwie wersje przekazu: pierwszą do osoby zainteresowanej, drugą do właściwego specjalisty, podając tylko potrzebny zakres informacji. Dla każdej karty zaznacza, czy problem jedynie zgłoszono, czy potwierdzono przyjęcie do oceny, czy wykonano uzgodnioną czynność. Nie używa cudzych danych ani nie kontaktuje się w ramach symulacji z rzeczywistymi instytucjami.
+
+## 7.4. Warsztat G – mierniki funkcjonowania i uczestnictwa
+
+Do wcześniejszych obliczeń z warsztatu C dodaj cztery sytuacje, w których zmieniły się warunki lub zakres danych. Nie przeprowadzamy rzeczywistych pomiarów; liczby są syntetyczne. Cel został ustalony z fikcyjną osobą, ale żadna pojedyncza miara nie stanowi podstawy do zmiany terapii.
+
+| Karta | Dane do odczytu | Klucz |
+|---|---|---|
+| M1 | 3 z 5 zaplanowanych spotkań było dostępnych; uczestnictwo potwierdzono w 2 | Dostępność 60% wszystkich planów; uczestnictwo 40%. Nie są to te same miary |
+| M2 | Czas zadania A = 60 s bez pomocy, B = 45 s z odmienną pomocą | Różnica surowa 15 s, ale warunki nieporównywalne |
+| M3 | W 8 z 10 kart zapisano preferencje, w 6 z 10 źródło oceny funkcji | 80% i 60%; nie znamy liczby kart ze zgodnością obu pól |
+| M4 | Ustalono 4 cele, dwa zmieniono za zgodą osoby, jeden ukończono, jeden pozostaje otwarty | Nie nazywaj zmiany celu niepowodzeniem; zapisz stany osobno |
+
+W pierwszej rundzie student dokonuje arytmetycznej kontroli. W drugiej wskazuje, jakie znaczenie ma mianownik. Dla M1 udział wśród dostępnych spotkań to 2/3, około 66,7%, a nie 40%; obie liczby mają sens tylko z opisem różnych mianowników. Przy M2 nie odejmujemy potrzebnej pomocy w celu uzyskania porównywalnego pomiaru. W M3 na podstawie dwóch sum nie odtwarzamy pełnej tabeli. Dla M4 poprawa może polegać również na uzgodnieniu bardziej istotnego celu, nie musi oznaczać tylko osiągnięcia pierwotnego wyniku.
+
+Zadanie kończymy zapisem dla fikcyjnego zespołu: co zmierzono, co zgłosiła osoba, który cel pozostaje ważny oraz co wymaga dalszej oceny. NICE NG252 w rozdziale dotyczącym uczestnictwa społecznego podkreśla potrzebę rozpoznawania barier i odwoływania się do rzeczywistych codziennych aktywności [4]. To przykład zaleceń dla określonej grupy klinicznej, nie cały program rehabilitacji dla każdej osoby.
+
+## 7.5. Sprawdzian przekrojowy
+
+Uczestnik losuje kartę z zakresu komunikacji, jedną dotyczącą środowiska i jedną rachunkową. Opracowuje pisemny plan rozmowy oraz wskazuje brakujące informacje i właściwego odbiorcę, bez wykonywania zabiegów. Oceniający stosuje wcześniejszą rubrykę, z naciskiem na zgodę oraz rozróżnienie mierników. Nie przyznaje uprawnień klinicznych ani prawa do doboru sprzętu. [Bank sześciu pytań GIFT](question-bank/85_1.gift) stanowi tekstową kontrolę decyzji. Projekt H5P Single Choice Set może wykorzystać scenariusze i indywidualne uzasadnienia; plik binarny i weryfikacja importu pozostają do wykonania.
+
+### Próba przeglądu celu z osobą
+
+W ostatniej części prowadzący podaje fikcyjną kartę, w której pierwotny cel dotyczył dotarcia do klubu książki, lecz osoba po miesiącu informuje, że woli rozmowy indywidualne i spotkania w mniej hałaśliwym miejscu. Kursant nie ocenia tej decyzji jako porażki rehabilitacji. Pyta, co zmieniło się w preferencjach, czy występuje nowa przeszkoda i jakie warunki są ważne dla kolejnego celu. Osobę zainteresowaną należy wysłuchać, a zmianę planu klinicznego uzgadnia odpowiedzialny zespół. W ćwiczeniu nie przyznajemy sobie prawa do ustalania zakresu terapii.
+
+Druga karta opisuje poprawę dostępności do budynku, jednak osoba woli nadal korzystać z uzgodnionego wsparcia asystenta. Nie cofamy pomocy, żeby wymusić samodzielność. Uczestnik rozróżnia możliwość wyboru od obowiązku wykonania działania bez pomocy. W końcowym zapisie oznacza preferowany sposób wsparcia, potwierdzony stan dostępności i elementy do ponownego sprawdzenia. Wartość zmiany ocenia w kontekście celu osoby, nie wyłącznie wyniku pomiaru czasu. Obserwator wskazuje, czy w odniesieniu do każdej karty wypowiedź studenta zachowuje zgodę, odpowiedzialność i granicę zawodową. Prowadzący daje informację zwrotną odnoszącą się do konkretnego zachowania, nie oceny charakteru uczestnika.
+
 ## 8. Bibliografia (Vancouver)
 
 1. WHO. Rehabilitation [Internet]. https://www.who.int/news-room/fact-sheets/detail/rehabilitation/
@@ -91,4 +169,10 @@ Pięć kryteriów po 0–4 pkt: opis funkcjonowania, uwzględnienie celów osoby
 3. United Nations. Convention on the Rights of Persons with Disabilities, article 26. https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-26-habilitation-and-rehabilitation.html
 4. NICE. Rehabilitation for chronic neurological disorders including acquired brain injury. NG252. https://www.nice.org.uk/guidance/NG252/chapter/rehabilitation-to-maintain-improve-or-support-function
 
-Źródła sprawdzono 24.12.2026. Opracowanie do niezależnej recenzji i importu Moodle. Nie wykonano rzeczywistych zabiegów ani oceny klinicznej.
+5. United Nations. [CRPD: Article 2](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html) i [Article 21](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html). EN.
+6. United Nations. [CRPD: Article 9 – Accessibility](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with%20-disabilities/article-9-accessibility.html). EN.
+7. WHO. [Assistive technology](https://www.who.int/news-room/fact-sheets/detail/assistive-technology). EN.
+8. Gov.pl. [Poinformuj o braku dostępności architektonicznej lub informacyjno-komunikacyjnej](https://www.gov.pl/web/gov/poinformuj-o-braku-dostepnosci-architektonicznej-lub-informacyjno-komunikacyjnej). PL.
+9. Wikimedia Commons. [ISO 7001 PI PF 006](https://commons.wikimedia.org/wiki/File:ISO_7001_PI_PF_006.svg), [ISO 7001 PI AC 024](https://commons.wikimedia.org/wiki/File:ISO_7001_PI_AC_024.svg). CC0 1.0.
+
+Źródła sprawdzono 24 i 26.12.2026. Opracowanie do niezależnej recenzji i importu Moodle. Nie wykonano rzeczywistych zabiegów ani oceny klinicznej.

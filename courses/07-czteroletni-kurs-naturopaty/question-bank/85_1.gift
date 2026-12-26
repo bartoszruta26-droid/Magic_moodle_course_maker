@@ -1,0 +1,31 @@
+// 85.1 Cele funkcjonalne, dostępność i współpraca. Import Moodle nieprzetestowany.
+::NAT_85_1_01::Osoba korzysta z komunikacji wspomagającej i odpowiada wolniej. Co jest właściwe? {
+=Ustalić preferowany sposób komunikowania i pozostawić czas.#Forma wypowiedzi nie rozstrzyga zdolności decydowania.
+~Przyjąć odpowiedź opiekuna bez zwrócenia się do osoby.#Nie ustalono zakresu pomocy ani preferencji.
+~Wymagać wyłącznie odpowiedzi ustnej.#To może stanowić barierę dostępu.
+}
+::NAT_85_1_02::W fikcyjnym planie budynku oznaczono dostępne wejście. Czy oznacza to pełną dostępność wizyty? {
+~Tak, każda dalsza droga jest na pewno dostępna.#Jedno oznaczenie nie potwierdza wszystkich warunków.
+=Nie, należy sprawdzić także dalszą trasę, informacje i inne potrzeby osoby.#Dostępność jest ciągiem warunków.
+~Nie, więc należy odmówić wizyty.#Potrzebna jest ocena i usunięcie barier.
+}
+::NAT_85_1_03::Osoba zgłasza usterkę używanego urządzenia wspomagającego. Co robi kursant? {
+~Samodzielnie modyfikuje sprzęt medyczny.#Brak kompetencji do takiej naprawy.
+~Kontynuuje czynność niezależnie od ryzyka.#Należy uwzględnić bezpieczeństwo.
+=Wstrzymuje niebezpieczną czynność i kieruje problem do właściwej osoby.#Zachowuje granice roli.
+}
+::NAT_85_1_04::Dwa z pięciu zaplanowanych spotkań odbyły się, trzy były dostępne. Jaki udział wśród dostępnych spotkań? {
+=Około 66,7 procent#2 podzielone przez 3; mianownik to spotkania dostępne.
+~40 procent#To udział wśród wszystkich pięciu planów.
+~60 procent#To odsetek dostępnych spotkań.
+}
+::NAT_85_1_05::Czas zadania zmienił się z 60 s bez pomocy na 45 s z odmienną pomocą. Co wynika? {
+~Potwierdzono poprawę kliniczną o 25 procent#Warunki nie są porównywalne.
+=Różnica czasu to 15 s, ale zmieniono warunki pomocy.#Różnica surowa nie przesądza skuteczności.
+~Należy odebrać potrzebną pomoc, aby wynik porównać#Bezpieczeństwo jest ważniejsze od porównania.
+}
+::NAT_85_1_06::Osoba po poprawie dostępu do usługi chce nadal korzystać z pomocy asystenta. Co jest właściwe? {
+~Wycofać wsparcie bez uzgodnienia.#Samodzielność nie jest obowiązkiem narzucanym osobie.
+~Uznać zmianę dostępności za porażkę.#Wybór pomocy nie przekreśla znaczenia dostępności.
+=Uszanować wybór i uzgodnić plan z właściwym zespołem.#Wsparcie może umożliwiać uczestnictwo.
+}
