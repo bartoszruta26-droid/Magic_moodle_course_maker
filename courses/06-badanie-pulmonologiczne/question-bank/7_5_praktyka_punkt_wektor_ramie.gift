@@ -1,0 +1,71 @@
+::PULM_FORM_7_05_RAMIE_01::A1 P 2,0 i F 0,3 daje moment {
+=Plus 6#Dwa razy trzy
+~Plus 3#To wartość strzałki
+~Zero#Ramię nie jest zerowe
+}
+
+::PULM_FORM_7_05_RAMIE_02::A3 P minus 2,0 i F 0,3 daje moment {
+=Minus 6#Położenie zmienia znak
+~Plus 6#To wartość bezwzględna
+~Zero#Prosta nie przechodzi przez O
+}
+
+::PULM_FORM_7_05_RAMIE_03::A4 ma moment zero, ponieważ {
+=Prosta strzałki przechodzi przez O#Ramię jest zerowe
+~Wektor jest zerowy#F ma wartość 3
+~P jest równe O#P to 2,0
+}
+
+::PULM_FORM_7_05_RAMIE_04::A5 pionowa prosta x 2 ma d {
+=2#Odległość prostopadła do pionowej prostej
+~Pierwiastek z 8#To odległość do P
+~4#Nie wynika z położenia
+}
+
+::PULM_FORM_7_05_RAMIE_05::B2 P 3,4 i F 5,0 daje M {
+=Minus 20#Minus cztery razy pięć
+~Plus 15#To B1
+~Plus 20#Znak jest przeciwny
+}
+
+::PULM_FORM_7_05_RAMIE_06::B5 ma zerową strzałkę, co można zapisać {
+=M równe zero, d nieokreślone#Iloczyn jest zerem, dzielenie przez zero nieokreślone
+~M i d zawsze zero#Prosta zerowej strzałki nie jest wyróżniona
+~M nieokreślone, d zawsze pięć#Moment da się obliczyć
+}
+
+::PULM_FORM_7_05_RAMIE_07::W C1 suma momentów i wektorów wynosi {
+=M zero, F 0,6#Momenty przeciwne, wektory zgodne
+~M zero, F 0,0#To C2 dla sumy F
+~M 12, F 0,6#Momenty się znoszą
+}
+
+::PULM_FORM_7_05_RAMIE_08::W C3 suma momentów wynosi {
+=Plus 12#Dwa dodatnie po sześć
+~Zero#Wektory się znoszą, momenty nie
+~Minus 12#Oba momenty są dodatnie
+}
+
+::PULM_FORM_7_05_RAMIE_09::Przesunięcie tylko O z 0,0 do 1,0 w D1 daje {
+=9#Względne x trzy razy Fy trzy
+~12#To pierwotne O
+~0#To O3
+}
+
+::PULM_FORM_7_05_RAMIE_10::Jednoczesne przesunięcie P i O o ten sam wektor {
+=Nie zmienia względnego położenia#Różnica współrzędnych zostaje
+~Zawsze zeruje moment#Nie ma takiej reguły
+~Zmienia sam wektor F#Wektor nie został zmieniony
+}
+
+::PULM_FORM_7_05_RAMIE_11::B4 jest prostopadły do OP. Ramię wynosi {
+=5#Odległość OP jest ramieniem w tym przypadku
+~3#To jedna składowa
+~0#Prosta nie przechodzi przez O
+}
+
+::PULM_FORM_7_05_RAMIE_12::Prawidłowy wniosek z papierowego modelu dotyczy {
+=Relacji geometrycznej i umownych wartości#Model opisuje tylko własne założenia
+~Wyniku klinicznego#Nie ma danych medycznych
+~Instrukcji działania na osobie#Nie wykonywano rzeczywistych czynności
+}
