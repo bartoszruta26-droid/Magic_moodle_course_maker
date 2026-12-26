@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+<title id="title">Cztery warstwy obrony projektu</title><desc id="desc">Cztery pola: twierdzenie, zakres, materiał, odpowiedź. Trzy karty potwierdzone, trzy wykluczone, dwie nierozstrzygnięte.</desc>
+<rect width="1000" height="580" fill="#ecf2f5"/><rect width="1000" height="84" fill="#17344a"/>
+<text x="36" y="52" font-family="sans-serif" font-size="31" font-weight="bold" fill="#fff">Obrona projektu: od tezy do odpowiedzi</text>
+<g font-family="sans-serif" fill="#17344a"><rect x="34" y="111" width="450" height="170" rx="18" fill="#fff" stroke="#226b80" stroke-width="3"/><text x="58" y="155" font-size="26" font-weight="bold">1. Twierdzenie</text><text x="58" y="193" font-size="22">„Co najmniej pięć kart spełnia A i B”</text><text x="58" y="232" font-size="19">Zapisz całe zdanie.</text>
+<rect x="516" y="111" width="450" height="170" rx="18" fill="#fff" stroke="#226b80" stroke-width="3"/><text x="540" y="155" font-size="26" font-weight="bold">2. Zakres</text><text x="540" y="193" font-size="22">K1–K8, wersja V1</text><text x="540" y="232" font-size="19">Nie mieszaj V1 i V2.</text>
+<rect x="34" y="304" width="450" height="168" rx="18" fill="#fff" stroke="#226b80" stroke-width="3"/><text x="58" y="348" font-size="26" font-weight="bold">3. Materiał</text><text x="58" y="388" font-size="22">3 potwierdzone • 3 wykluczone</text><text x="58" y="430" font-size="20">2 nierozstrzygnięte</text>
+<rect x="516" y="304" width="450" height="168" rx="18" fill="#fff" stroke="#226b80" stroke-width="3"/><text x="540" y="348" font-size="26" font-weight="bold">4. Odpowiedź</text><text x="540" y="388" font-size="22">Zakres: 3–5 z 8 kart</text><text x="540" y="430" font-size="20">Pięć możliwe, niepotwierdzone.</text>
+<text x="36" y="530" font-size="20">Model fikcyjny • status nieznany nie jest wynikiem negatywnym.</text></g></svg>
