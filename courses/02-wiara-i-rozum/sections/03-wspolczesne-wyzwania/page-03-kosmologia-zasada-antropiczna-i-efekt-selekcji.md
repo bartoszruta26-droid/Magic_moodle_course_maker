@@ -127,3 +127,78 @@ Strony i dostępne opisy sprawdzono 25.12.2026. Pełny odczyt materiału Cartera
 ## 8. Podsumowanie
 
 Warunki obserwowania i mechanizm ich powstania to odrębne pytania. Model prawdopodobieństwa wymaga zdefiniowanego zbioru możliwości i sposobu wyboru. W dialogu nauki, filozofii i wiary można uczciwie pytać o rację istnienia, nie przedstawiając niezweryfikowanej liczby jako pomiaru, a argumentu metafizycznego jako eksperymentu.
+
+
+## 9. 📐 Warsztat rozszerzony: zmiana skali a zmiana rozkładu możliwości
+
+W poprzedniej pracowni różne szuflady miały odmienne częstości komunikatu V. Tutaj pytamy o coś wcześniejszego: dlaczego pozornie bezstronny wybór „jednostajnego” rozkładu może zależeć od sposobu opisania parametru? To element analizy wrażliwości, nie nowe oszacowanie prawdopodobieństwa powstania kosmosu. W matematyce zmiana współrzędnej może zachować zdarzenia i ich prawdopodobieństwa, ale zmienić wygląd rozkładu. Narzucenie jednostajnego rozkładu na nowej osi może natomiast stworzyć odmienny model. W kosmologii wybór odpowiedniej miary stanów wymaga osobnego uzasadnienia fizycznego; sama symetria rysunku lub wyboru nazwy nie wystarcza.
+
+Wszystkie liczby poniżej dotyczą fikcyjnej tablicy warsztatowej, nie praw fizyki, rzeczywistych stałych czy rozmiarów Wszechświata. Autor nie przypisuje prawdopodobieństw stworzeniu ani istnieniu Boga. Przyjęty model uczy poprawnej interpretacji matematyki w ramach celów sekcji 03. Katolicka nauka o stworzeniu w KKK 283–284 zostaje omówiona odrębnie, tak jak w części wcześniejszej.
+
+### 9.1. 🧪 Rozwiązany przykład: dwie osie tej samej tablicy
+
+Na papierze narysuj odcinek od 0 do 1. Niech współrzędna x oznacza dowolne położenie w abstrakcyjnym modelu X. Załóżmy rozkład jednostajny X na tym odcinku. Interesuje nas zdarzenie A: x ograniczone do zakresu od 0 do 1/2. Na odcinku o długości 1 połowa ma długość 1/2. Stąd P(A) = 1/2. Następnie wprowadzamy nową współrzędną y = x². Każde położenie x od 0 do 1 ma dokładnie jedną odpowiadającą wartość y w tym samym zakresie; funkcja jest rosnąca i odwracalna przez pierwiastek. Zdarzenie A w nowej współrzędnej to y od 0 do 1/4.
+
+| Położenie x | Nowa współrzędna y = x² |
+|---:|---:|
+| 0 | 0 |
+| 1/4 | 1/16 |
+| 1/2 | 1/4 |
+| 3/4 | 9/16 |
+| 1 | 1 |
+
+Narysuj drugą oś, na której połączysz pięć odpowiadających sobie punktów. Przedziały równej długości na osi x nie są jednakowo długie na osi y. Nie oznacza to, że zmieniły się badane zdarzenia. Gdy najpierw losujemy X zgodnie z rozkładem jednostajnym i następnie przeliczamy wynik Y = X², częstość uzyskania y do 1/4 pozostaje 1/2. To ten sam zbiór wyników losowania, tylko inaczej opisanych.
+
+Inaczej działa model Y': losujemy bezpośrednio jednostajny punkt na osi y od 0 do 1. Wtedy prawdopodobieństwo uzyskania y do 1/4 wynosi 1/4. Jeżeli przeliczymy wynik na x, otrzymamy P(x do 1/2) = 1/4. Nie wywołała tego zmiana oznaczenia; zmieniliśmy sposób wyboru. Dwa modele przypisują różne masy prawdopodobieństwa odpowiadającym sobie zakresom. Żaden nie jest automatycznie lepszy tylko dlatego, że na swojej osi wygląda jednostajnie.
+
+Wzorcowa notatka recenzenta: „W modelu A jednostajny jest X, a Y stanowi jego transformację. W modelu B jednostajny jest Y', a X' jest jego transformacją odwrotną. Dla tej samej klasy stanów otrzymano odpowiednio 1/2 i 1/4. Należy uzasadnić sposób wyboru przed porównaniem prawdopodobieństw”. Obie wartości są poprawne w swoich modelach. Nie wolno ich uśredniać, jeśli nie określono sensu takiego uśrednienia, ani uważać różnicy za eksperymentalny pomiar rzeczywistej częstotliwości.
+
+### 9.2. 🗂️ Sprawdzenie papierowe bez rachunku ciągłego
+
+Przygotuj dziesięć równych kart. Oznacz je identyfikatorami K1–K10. Na każdej napisz odpowiednio liczby x = 1, 2, ..., 10. Ustal klasę B zawierającą pierwszych pięć kart. Przy jednostajnym wyborze jednej karty szansa B wynosi 5/10. Następnie na odwrocie kart wpisz kwadraty liczb: 1, 4, 9, 16, 25, 36, 49, 64, 81, 100. Odwróć wszystkie karty. Oblicz szansę wylosowania karty o liczbie nie większej niż 25. Wciąż jest to 5/10, gdyż nie zmieniłeś ani liczby kart, ani ich wybieralności.
+
+Druga osoba przygotowuje nowy zestaw stu jednakowych kart z liczbami od 1 do 100. W jej zestawie 25 kart zawiera liczbę nie większą niż 25, więc szansa wynosi 25/100. Zestaw drugi nie jest odwróconą talią pierwszą. Nie zawiera wyłącznie kwadratów liczb od 1 do 10; obejmuje również inne wartości. W tym modelu dyskretnym zmiana zbioru możliwości jest szczególnie wyraźna. Analogia nie reprodukuje dokładnie modelu ciągłego, ale pozwala dostrzec błąd w utożsamieniu zmiany etykiet z utworzeniem nowej talii.
+
+Pytanie kontrolne: czy uczciwość tasowania rozstrzyga, który zbiór kart należy wybrać? Nie. Tasowanie może być uczciwe w obu zestawach, a uzasadnienie, dlaczego któryś zestaw odpowiada analizowanemu problemowi, pozostaje odrębne. Właśnie dlatego w dyskusji o dostrojeniu trzeba jawnie rozważać zarówno zakres stanów, jak i sposób przypisania im miary. Wniosek nie mówi, że żaden kosmologiczny argument nie może być uzasadniony, lecz że propozycja wymaga konkretnych racji.
+
+```mermaid
+flowchart TD
+ A["Ustal zdarzenie i pierwotny rozkład"] --> B["Zmień współrzędną"]
+ B --> C{"Czy zachowano ten sam sposób wyboru?"}
+ C -->|Tak| D["Przekształć zdarzenie; zachowaj jego prawdopodobieństwo"]
+ C -->|Nie| E["Nazwij odmienny model rozkładu"]
+ E --> F["Uzasadnij wybór rozkładu"]
+ D --> G["Oblicz i opisz zakres wniosku"]
+ F --> G
+ G --> H["Nie przypisuj modelowym liczbom statusu danych kosmologicznych"]
+```
+
+**Podpis i tekst alternatywny:** autorski diagram. Ustal zdarzenie i rozkład, a potem sprawdź, czy zmiana współrzędnej zachowała sposób dokonywania wyboru. Jeśli tak, odpowiednie zdarzenie ma to samo prawdopodobieństwo. Jeśli nie, rozpatrujesz inny model wymagający uzasadnienia. W obu przypadkach obliczenia są warunkowe wobec założeń, nie stanowią pomiaru kosmosu.
+
+### 9.3. 📝 Ćwiczenia
+
+**A. Zmiana progu:** w modelu X jednostajnym na [0,1] rozważ C: x do 1/4. Wyznacz odpowiadający zakres y = x² i prawdopodobieństwo C przed oraz po przeliczeniu wyników. Następnie podaj prawdopodobieństwo, gdy bezpośrednio wybieramy Y' jednostajnie na [0,1].
+
+**B. Zmiana jednostki:** X jednostajny na [0,1] zapisano jako Z = 100X na [0,100]. Czy dziesięć jednostek Z opisujących początek osi stanowi inny zbiór stanów niż jedna dziesiąta X? Podaj prawdopodobieństwo w obu opisach. Dlaczego ta transformacja różni się od kwadratowej?
+
+**C. Odmienna talia:** cztery karty x z liczbami 1–4 przepisano jako y = 2ˣ, czyli 2, 4, 8, 16. Ile kart ma y nie większe niż 8? Oblicz szansę w oryginalnym zestawie po odwróceniu kart. Następnie wyjaśnij, dlaczego nie wolno podzielić 8 przez 16 bez sprawdzenia, jakie wyniki są możliwe.
+
+**D. Komunikat publiczny:** fikcyjny plakat informuje: „Zaznaczony obszar w nowym układzie zajmuje małą część osi; dlatego prawdopodobieństwo jego istnienia jest małe”. Napisz trzyzdaniową odpowiedź: oddziel geometrie osi od przyjętej miary, wskaż niezbędny sposób wyboru i ogranicz wniosek do modelu. Nie przedstawiaj osobistych przekonań jako odpowiedzi z klucza.
+
+### ✅ Klucz i rubryka
+
+A: zakres y do 1/16; P(C) = 1/4 w pierwotnym rozkładzie i jego transformacji, 1/16 przy bezpośrednim jednostajnym Y'. B: opis tego samego zakresu; P = 1/10; transformacja liniowa skaluje wszystkie długości jednakowo. C: trzy karty, P = 3/4; mianownik stanowi liczba jednakowo wybieralnych kart, nie największa zapisana liczba. D: długość przedziału jest tylko informacją geometryczną; prawdopodobieństwo wymaga określenia rozkładu; obliczone liczby obowiązują w modelu, nie automatycznie w kosmologii.
+
+12 punktów: A–D po trzy (identyfikacja zdarzenia, uzasadniona kalkulacja lub argument, granica wniosku). Wynik wspiera samoocenę, nie zmienia ocen Moodle.
+
+### 9.4. 🎮 Interaktywna samokontrola i materiały wielojęzyczne
+
+Pięć pytań znajduje się w [H5P — zmiana współrzędnej i rozkład](h5p-03/instructions.md). Pakiet content-only statycznie zweryfikowany; wymaga zgodnych bibliotek, instrukcja zawiera papierową alternatywę i ograniczenia.
+
+- [MIT OpenCourseWare, Introduction to Probability, wykłady wideo 08.2–08.3 oraz 11](https://ocw.mit.edu/courses/res-6-012-introduction-to-probability-spring-2018/resources/lecture-videos/), MIT, wiosna 2018, EN, USA. Sprawdź język gęstości i transformacji.
+- [Introduction to Probability: Transformed Distribution](https://www.youtube.com/watch?v=8_XQ6pwJRzU), Wolfram, 2024 według indeksu, EN według tytułu/opisu, YouTube. Porównaj zmianę nieliniową, nie kopiując materiału.
+- [Example: Transforming a discrete random variable](https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/transforming-random-variable/v/example-transforming-a-discrete-random-variable), Khan Academy, EN, data niepotwierdzona. Rozróżnij zmianę etykiet od prawdopodobieństwa wyników.
+- [L05.5 Uniform Random Variables](https://www.youtube.com/watch?v=JoQDJMZA7F8), MIT OpenCourseWare, kurs wiosna 2018, EN. To nagranie z tego samego kursu co pierwszy zasób, a nie niezależne potwierdzenie.
+- [Wykład 4: Transformacje zmiennej losowej](https://alfa.im.pwr.edu.pl/~agniesz/rachunek_prawd_MAP1181/files/R_Pr_MAP1181_wyklad4_transformacje_zmiennej_losowej.pdf), Politechnika Wrocławska, PL, materiały akademickie; tekst dodatkowy, nie wideo.
+
+Publiczne strony i metadane zweryfikowano 26.12.2026. Nagrania nie zostały odtworzone, nie zweryfikowano napisów, języka mówionego i uprawnień do kopiowania. Nie użyto cudzych grafik, filmów ani muzyki, wyłącznie odsyłacze oraz własny diagram. Obcojęzycznych materiałów CZ/SK/RU/ZH trafnych dla tego ćwiczenia nie potwierdzono; nie dodano fikcyjnych linków.
