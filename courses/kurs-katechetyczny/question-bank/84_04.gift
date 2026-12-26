@@ -1,0 +1,35 @@
+::KAT_84_04_01::Czy udział w katechezie oznacza ogólną zgodę na publikowanie danych uczestnika? {
+=Nie, cele i podstawy przetwarzania trzeba rozpatrywać osobno.#Sam udział nie upoważnia do dowolnej publikacji.
+~Tak, każda wspólnota może publikować wszystkie dane.#Prywatność pozostaje chroniona.
+~Tak, jeśli zdjęcie jest atrakcyjne.#Wartość promocyjna nie rozstrzyga podstawy.
+}
+
+::KAT_84_04_02::Czy zamazanie nazwiska w dokumencie zapewnia anonimowość? {
+=Nie zawsze; inne pola, warstwy i metadane mogą ujawniać osobę.#Trzeba ocenić całość informacji.
+~Tak, bez względu na inne dane.#To nieprawda.
+~Tak, jeśli nazwa pliku nadal zawiera nazwisko.#To dodatkowa informacja identyfikująca.
+}
+
+::KAT_84_04_03::Które działanie najbezpieczniej demonstruje pracę z dokumentacją na kursie? {
+=Zastosowanie całkowicie fikcyjnych danych i przykładowego dokumentu.#Cel szkolenia nie wymaga rzeczywistych danych uczestników.
+~Wgranie prywatnych wiadomości wszystkich uczestników.#To zbędne ujawnienie.
+~Opublikowanie cudzej korespondencji do analizy.#Nie jest konieczne do nauki.
+}
+
+::KAT_84_04_04::Co dowodzi symbol kłódki lub oznaczenie pliku jako prywatnego? {
+=Jedynie obecności symbolu lub oznaczenia; trzeba zweryfikować dostęp.#Ikona nie stanowi dowodu rzeczywistego zabezpieczenia.
+~Szyfrowanie i wyłączenie wszystkich kopii.#Nie wynika to z grafiki.
+~Automatyczną zgodę na publikację.#Symbol nie określa podstawy prawnej.
+}
+
+::KAT_84_04_05::Co zrobić po zauważeniu wysłania dokumentu do niewłaściwego odbiorcy? {
+=Odnotować fakty i zgłosić sprawę zgodnie z odpowiednią procedurą.#Nie powielać dokumentu i nie twierdzić, że wszystkie kopie usunięto.
+~Opublikować plik wszystkim jako dowód.#Zwiększyłoby to zakres ujawnienia.
+~Ukryć zdarzenie dla reputacji grupy.#Nie służy bezpieczeństwu osób.
+}
+
+::KAT_84_04_06::Czy poszanowanie prywatności wyklucza odpowiednią reakcję na krzywdę? {
+=Nie, ochronę osoby realizuje się właściwym bezpiecznym kanałem.#Dyskrecja nie może oznaczać ukrywania zagrożenia.
+~Tak, nie wolno nigdy zgłosić krzywdy.#To myli prywatność z bezwarunkowym milczeniem.
+~Nie, więc wszystkie dane powinny być publiczne.#Ochrona wymaga proporcjonalności i właściwych odbiorców.
+}

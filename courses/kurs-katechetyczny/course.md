@@ -4943,7 +4943,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.4. Prawo do prywatności
 - Plik: `84_04_prawo_do_prywatnosci.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1111 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- [Materiał praktyczny](84_04_prawo_do_prywatnosci.md)
+- [Bank pytań GIFT](question-bank/84_04.gift)
 
 #### 84.5. Dobrowolność relacji intymnych
 - Plik: `84_05_dobrowolnosc_relacji_intymnych.md`
