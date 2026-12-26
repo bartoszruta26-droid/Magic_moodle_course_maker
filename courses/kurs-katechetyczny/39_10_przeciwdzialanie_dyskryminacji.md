@@ -87,6 +87,34 @@ Przygotuj drugą tabelę z trzema polami: zgłoszone ograniczenie, uzgodniona mo
 
 Ocena dwóch pracowni: poprawnie określ zakres dokumentu, rozpoznaj cel i skutki środka, oblicz wskaźnik z właściwym mianownikiem i podaj jedno otwarte pytanie. Refleksję teologiczną oprzyj na godności osoby, a nie na deklaracji osobistej winy czy intencji. Nie twórz rzeczywistego rejestru cech chronionych. Wybierz fikcyjne dane i zastosuj równoważne kryteria oceny dla wszystkich uczestników.
 
+## 10. Pracownia F — dostępność cyfrowa jako konkretne zadanie wspólnoty
+
+W [Konwencji ONZ o prawach osób niepełnosprawnych, art. 9](https://www.un.org/disabilities/documents/convention/convention_accessible_pdf.pdf#page=8) [9] dostępność odnosi się nie tylko do wejścia do budynku, ale także do informacji i komunikacji. Projektowanie materiału powinno uwzględniać dostępność od początku; nie usuwa to potrzeby indywidualnych dostosowań. W ramach katechezy ocenimy przygotowany fikcyjny zasób, a nie możliwości konkretnego człowieka. Wystarczą papierowe opisy przykładowych ekranów, bez zakładania kont na platformach i bez wykorzystywania danych uczestników.
+
+Zadanie 1: przygotować specyfikację krótkiej prezentacji zawierającej symboliczny diagram rozmowy i trzy pytania. W [omówieniu WCAG 2.2, kryterium 1.1.1](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html) [10] wskazano rolę alternatywy tekstowej przekazującej znaczenie treści nietekstowej. Podpis „obrazek” nie wyjaśnia zależności przedstawionej na grafice. Opis powinien przekazać najważniejsze informacje, z których wynikają odpowiedzi do ćwiczenia. Jeśli grafika pełni wyłącznie funkcję dekoracyjną, nie przydzielamy jej znaczenia, którego nie ma.
+
+Zadanie 2: zaprojektować równoważne sterowanie ćwiczeniem. [Omówienie WCAG 2.2, kryterium 2.1.1](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html) [11] wyjaśnia potrzebę możliwości obsługi za pomocą interfejsu klawiatury, z wyjątkiem czynności zależnych od samego przebiegu ruchu. Jeśli uczestnik musi połączyć pojęcia, cel sprawdza poprawne przypisanie, nie zręczność przesuwania elementów. Można przewidzieć wybór z listy dla tego samego zestawu par. To projekt techniczny, nie stwierdzenie zgodności całej platformy ze standardem.
+
+| Karta | Model prototypu | Kryterium odbioru rozwiązania |
+|---|---|---|
+| PD13 | Diagram zawiera cztery decyzje, opis brzmi tylko „grafika”. | Alternatywa przekazuje kolejność, warunki i możliwe wyniki. |
+| PD14 | Zadanie wymaga przeciągnięcia trzech pojęć. | Równoważny sposób wyboru i przypisania bez wymogu sprawności manualnej. |
+| PD15 | Dwie wersje materiału zawierają różne pytania oceniane według innych kryteriów. | Wersje prowadzą do tego samego celu i odpowiadają wspólnym kryteriom oceniania. |
+
+Zespoły odczytują przygotowane opisy, wyszukują brakujące informacje i formułują sprawdzalne warunki odbioru. Nie deklarują, że prototyp jest dostępny na podstawie samego projektu. W rzeczywistym wdrożeniu konieczne byłyby testy właściwymi urządzeniami i możliwość uzyskania informacji od użytkowników, z poszanowaniem ich prywatności.
+
+## 11. Pracownia G — bezpieczne zgłoszenie problemu
+
+Dostępność obejmuje także możliwość przekazania uwagi. Grupy otrzymują model fikcyjnego formularza: opis bariery, zasób lub miejsce, preferowany sposób odpowiedzi i pole opcjonalne z dodatkowymi informacjami. Nie ma obowiązkowego pola diagnozy, wyznania, pokrewieństwa ani historii życia. Nie tworzymy prawdziwego formularza ani bazy danych. W ocenie rozróżniamy zgłoszenie, potwierdzony fakt oraz zaplanowaną korektę. Osoba zgłaszająca trudność nie ma obowiązku uczestniczenia w publicznej dyskusji o swoim doświadczeniu. 
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie |
+|---|---|---|
+| PD16 | Formularz zgłoszenia bariery działa wyłącznie przy użyciu niedostępnego elementu. | Zaprojektować równoważny kanał kontaktu i sprawdzić jego faktyczne działanie. |
+| PD17 | Zgłoszenie ma status „odebrano”, lecz korekta nie została wykonana. | Oddzielić potwierdzenie wpływu od rozwiązania problemu. |
+| PD18 | Raport zawiera zbędne dane pozwalające rozpoznać osobę. | Przygotować zbiorczy opis problemu bez identyfikatorów; stosować właściwe procedury ochrony. |
+
+W modelowym rejestrze 12 zgłoszeń dotyczy 8 zasobów, zakończono korektę 5 zasobów, a 7 zgłoszeń otrzymało potwierdzenie wpływu. Oblicz 5/8 = 62,5% poprawionych zasobów oraz 7/12 ≈ 58,3% potwierdzonych zgłoszeń. Nie wolno zamienić drugiego wskaźnika na liczbę usuniętych barier. Jedno zgłoszenie może odnosić się do tego samego materiału co inne. Nie jest to miara wartości osoby ani ocena prawna. Warunkiem zaliczenia jest wskazanie mianownika, poprawny opis statusu i zaproponowanie realnej kontroli rozwiązania. Przy zagrożeniu nie czeka się na zamknięcie kolejki zgłoszeń.
+
 ## Źródła
 
 1. KKK. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html), 1934–1935, EN.
@@ -99,4 +127,8 @@ Ocena dwóch pracowni: poprawnie określ zakres dokumentu, rozpoznaj cel i skutk
 7. [Dz.U. 2026 poz. 1196: tekst jednolity ustawy](https://eli.gov.pl/api/acts/DU/2026/1196/text/T/D20261196L.pdf), art. 2–5, PL, stan ujęty w obwieszczeniu 31.08.2026.
 8. UE. [Dyrektywa 2000/78/WE](https://eur-lex.europa.eu/legal-content/PL/ALL/?uri=CELEX%3A32000L0078), art. 1–2, PL.
 
-Dostęp 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
+9. ONZ. [Convention on the Rights of Persons with Disabilities](https://www.un.org/disabilities/documents/convention/convention_accessible_pdf.pdf#page=8), art. 9, EN.
+10. W3C WAI. [Understanding WCAG 2.2: SC 1.1.1](https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html), EN.
+11. W3C WAI. [Understanding WCAG 2.2: SC 2.1.1](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html), EN.
+
+Dostęp 26.12.2026; nowe odsyłacze sprawdzone 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
