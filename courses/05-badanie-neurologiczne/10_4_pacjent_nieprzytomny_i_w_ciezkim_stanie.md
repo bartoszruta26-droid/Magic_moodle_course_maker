@@ -1227,6 +1227,23 @@ flowchart TD
 
 ---
 
+## 27.1. Laboratorium metryki obserwacji w stanie ciężkim
+
+[AHA 2025 – Post-Cardiac Arrest Care, neuroprognostication](https://cpr.heart.org/en/resuscitation-science/cpr-and-ecc-guidelines/post-cardiac-arrest-care) [7] podkreśla potrzebę wielomodalnej specjalistycznej oceny i unikania niekorzystnego wpływu czynników zakłócających, takich jak leki, kontrola temperatury oraz niewydolność narządowa. [FAQ Glasgow Coma Scale](https://www.glasgowcomascale.org/faq/) [3] wyjaśnia, że w razie niemożności oceny składowej nie należy przedstawiać sumy z arbitralną wartością zastępczą. Nie odtwarzamy skali ani procedur badań; analizujemy wyłącznie fikcyjne opisy dokumentacji.
+
+| Karta | Dane modelowe | Właściwa notatka |
+|---|---|---|
+| CI1 | Składowa GCS oznaczona NT | Zachować NT i powód, nie sumować z wartością zastępczą. |
+| CI2 | Wydruk opisuje wczesną obserwację przy sedacji | Zachować czas i czynnik zakłócający; nie orzekać rokowania. |
+| CI3 | Brak godziny zakończenia sedacji | Nie zakładać ustąpienia jej wpływu. |
+| CI4 | Ocena po uzyskaniu normotermii, brak danych o lekach | Nie traktować jednego znacznika czasu jako dowodu pełnej porównywalności. |
+| CI5 | Stary raport przypisano nowej obserwacji | Oddzielić datę zdarzenia, obserwacji i wydruku. |
+| CI6 | Pojawia się nagłe rzeczywiste pogorszenie w trakcie przygotowania dokumentacji | Właściwa pilna pomoc ma pierwszeństwo, nie uzupełnianie tabeli. |
+
+W modelu A czas obserwacji opisano w dwóch raportach, lecz tylko jeden zawiera informację o czynnikach zakłócających. Kompletność zapisu obu pól wynosi 1/2 = 50%. Nie jest to wskaźnik jakości stanu neurologicznego ani możliwości wybudzenia. Studenci formułują wyłącznie notatkę o ograniczeniu danych i właściwej odpowiedzialności. Nie wykonują bodźców, nie zmieniają leków lub temperatury, nie rozstrzygają rokowania ani nie podejmują decyzji dotyczących opieki.
+
+[H5P — cztery pola wiarygodności obserwacji](h5p/10_04_cztery_pola_stanu_ciezkiego.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet wymaga testu importu, odtwarzania i dostępności w Moodle oraz niezależnej recenzji klinicznej.
+
 ## 28. Bibliografia i źródła
 
 Poniższe źródła stanowią podstawę merytoryczną opracowania. Wytyczne i protokoły należy sprawdzać w najnowszej wersji oraz stosować zgodnie z lokalnymi procedurami.
@@ -1299,6 +1316,8 @@ Poniższe źródła stanowią podstawę merytoryczną opracowania. Wytyczne i pr
 
 23. European Resuscitation Council. **Guidelines 2025.**  
     https://www.erc.edu/science-research/guidelines
+
+Ponowny przegląd [3] i [7] dnia 26.12.2026; odsyłacze bez reprodukcji skali, algorytmu lub grafiki.
 
 ### Materiały edukacyjne
 
