@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Sześć dokumentów, dwie rozpoznane linie źródłowe</title><desc id="dsc">A to zapis z 1980. B z 1990 cytuje A, C z 2005 cytuje B, D z 2020 kopiuje C. E z 2010 jest niezależnym zapisem, F bez wskazanej genezy. Cztery publikacje A–D stanowią jedną linię, E drugą, a status F jest nieustalony.</desc>
+<rect width="1000" height="650" rx="20" fill="#f3f6fa"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#142436">Liczba publikacji ≠ liczba niezależnych relacji</text>
+<text x="35" y="80" font-family="sans-serif" font-size="18" fill="#34495e">Fikcyjne archiwum • jeden przekaz i jego pochodne</text>
+<rect x="30" y="115" width="940" height="230" rx="14" fill="#e1eff8" stroke="#24698b"/>
+<text x="50" y="153" font-family="sans-serif" font-size="23" font-weight="bold" fill="#142436">Linia 1: udokumentowane następstwo źródeł</text>
+<g fill="white" stroke="#24698b" stroke-width="2"><rect x="60" y="184" width="175" height="110" rx="9"/><rect x="290" y="184" width="175" height="110" rx="9"/><rect x="520" y="184" width="175" height="110" rx="9"/><rect x="750" y="184" width="175" height="110" rx="9"/></g>
+<g font-family="sans-serif" fill="#142436"><text x="80" y="221" font-size="24" font-weight="bold">A · 1980</text><text x="80" y="259" font-size="17">zapis relacji</text><text x="310" y="221" font-size="24" font-weight="bold">B · 1990</text><text x="310" y="259" font-size="17">cytuje A</text><text x="540" y="221" font-size="24" font-weight="bold">C · 2005</text><text x="540" y="259" font-size="17">przekład B</text><text x="770" y="221" font-size="24" font-weight="bold">D · 2020</text><text x="770" y="259" font-size="17">kopia C</text></g>
+<path d="M235 238 H290 M465 238 H520 M695 238 H750" stroke="#24698b" stroke-width="4"/><path d="M275 230 L290 238 L275 246 M505 230 L520 238 L505 246 M735 230 L750 238 L735 246" fill="none" stroke="#24698b" stroke-width="4"/>
+<rect x="30" y="375" width="450" height="150" rx="14" fill="#e4f3e8" stroke="#2e7752"/>
+<rect x="510" y="375" width="460" height="150" rx="14" fill="#fff1d9" stroke="#a46413"/>
+<text x="50" y="417" font-family="sans-serif" font-size="23" font-weight="bold" fill="#142436">Linia 2: E · 2010</text>
+<text x="50" y="455" font-family="sans-serif" font-size="19" fill="#142436">Osobny, niezależny zapis</text>
+<text x="50" y="490" font-family="sans-serif" font-size="16" fill="#142436">w zakresie fikcyjnych danych</text>
+<text x="530" y="417" font-family="sans-serif" font-size="23" font-weight="bold" fill="#142436">F · geneza nieustalona</text>
+<text x="530" y="455" font-family="sans-serif" font-size="19" fill="#142436">Brak informacji o pochodzeniu</text>
+<text x="530" y="490" font-family="sans-serif" font-size="16" fill="#142436">nie zaliczaj jako niezależnej relacji.</text>
+<text x="35" y="575" font-family="sans-serif" font-size="21" font-weight="bold" fill="#142436">6 rekordów • 2 rozpoznane linie • 1 geneza nieustalona</text>
+<text x="35" y="625" font-family="sans-serif" font-size="16" fill="#34495e">Autorski diagram dydaktyczny, nie dokument rzeczywistej społeczności.</text>
+</svg>

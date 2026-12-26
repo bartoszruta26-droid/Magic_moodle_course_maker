@@ -177,6 +177,152 @@ Przed oddaniem pracy odhacz pięć punktów: zapisano język i pochodzenie źró
 
 W notatce końcowej rozróżnij także datę publikacji od daty weryfikacji. Starszy dokument historyczny może być odpowiedni do opisu tradycji, lecz nie zastępuje aktualnych źródeł dotyczących ryzyka. Przy każdym zdaniu o skutku zdrowotnym zapytaj, czy jego podstawa jest rzeczywiście odpowiednia dla populacji, produktu oraz wyniku, o których mowa. Jeśli odpowiedź pozostaje niepewna, zmień zdanie na pytanie badawcze zamiast formułować rekomendację.
 
+### 9.1. 📚 Czas i genealogia źródeł: od relacji do kolejnych publikacji bez fikcyjnej ciągłości
+
+**Cel pracowni.** Uczestnik odróżnia czas zdarzenia wspominanego w relacji, datę sporządzenia zapisu, datę publikacji i datę udostępnienia kopii. Uczy się odtwarzać genealogię źródeł, rozpoznawać wtórne opracowania, wskazywać zakres niezależnego potwierdzenia i formułować ostrożne wnioski o przekazie tradycji. Dotychczasowy rozdział wyjaśniał rodzaje źródeł, znaczenie zgody, problemy przekładu i ograniczenia dowodów klinicznych. Tutaj pogłębiamy jedno osobne zagadnienie: wiele dostępnych dokumentów może przedstawiać tę samą relację, a brak dokumentu z pewnego okresu nie oznacza braku żywej praktyki. Nie wyznaczamy daty powstania żadnej rzeczywistej tradycji. Wszystkie karty archiwalne, daty, symbole i opisy obiegu dokumentów są wymyślone. Nie pozyskujemy relacji od realnych społeczności, nie nagrywamy uczestników, nie odtwarzamy rytuałów, nie wyszukujemy receptur, nie przygotowujemy preparatów i nie formułujemy zaleceń zdrowotnych. Wyłącznie porządkujemy papierowe informacje o fikcyjnym dziedzictwie.
+
+#### Teoria — żywy przekaz i dokument to nie to samo
+
+W rozważaniu tradycyjnych systemów medycznych i troski społeczności o zdrowie spotykamy zarówno źródła pisane, jak i pamięć ustną, zbiory muzealne, opracowania etnograficzne, filmy, wpisy na listach dziedzictwa oraz współczesne komentarze. Każdy z tych typów materiału ma własny cel, własny zakres i odmienny sposób powstania. Uczestnik kursu powinien umieć oddzielić to, o czym źródło świadczy bezpośrednio, od tego, co autor opracowania wnioskuje na podstawie dodatkowych przesłanek. Nie przyjmuje automatycznie, że pierwszy dostępny zapis stanowi początek tradycji. Nie zakłada również, że najnowsza kopia jest najnowszą obserwacją praktyki.
+
+Konwencja UNESCO z 2003 r. dotycząca ochrony niematerialnego dziedzictwa kulturowego podkreśla uznawanie dziedzictwa przez społeczności, jego przekaz międzypokoleniowy i ciągłe odtwarzanie w związku z otoczeniem, historią i życiem wspólnot [D1]. Strona UNESCO poświęcona transmisji podkreśla, że różne wykonania tej samej tradycji nie muszą być identyczne, a przekaz może opierać się na metodach ustnych, nie tylko pisanych [D2]. Zmienność sama w sobie nie jest dowodem zaniku praktyki. Z kolei brak dostępnego archiwum nie znaczy, że określona społeczność nie posiadała wiedzy albo że nie była zdolna jej przekazywać. Uogólnienie na temat braku kultury na podstawie ubogiego zasobu dokumentów jest nieuzasadnione i może prowadzić do stereotypów. W tej lekcji nie oceniamy autentyczności konkretnej społeczności ani nie przyznajemy sobie prawa do definiowania jej dziedzictwa.
+
+Metodologia historii mówionej wyróżnia kontekst relacji, sposób jej zarejestrowania, pytania badawcze, późniejszą redakcję, archiwalny opis i status dostępu. Oral History Association w zasadach i przewodnikach dotyczących archiwizacji wskazuje na znaczenie dokumentowania genezy projektu oraz czynników kształtujących relację [D3, D4]. Są to zasady zawodowe konkretnej organizacji, pomocne w analizie metodologicznej; nie stanowią automatycznej normy prawnej dla wszystkich państw. Świadectwo ustne nie jest gorsze tylko dlatego, że jest ustne; odpowiada na określone pytania, wymaga znajomości okoliczności i odpowiedzialnej interpretacji. Przykładowo może udokumentować pamięć i perspektywę osoby w dacie rozmowy, a zarazem odnosić się do innego okresu. Nie należy traktować daty zapisania wspomnienia jako bezpośredniej daty obserwowanego zdarzenia.
+
+W warsztacie wprowadzamy pojęcie **linii źródłowej**. Jest to autorskie narzędzie do przedstawienia udokumentowanej zależności między tekstami: czy późniejszy dokument powstał w wyniku świadomego wykorzystania wcześniejszej relacji, czy jest niezależnym zapisem, czy też jego geneza pozostaje nieustalona. Nie jest to genealogia osób ani społeczności. Gdy trzy późniejsze publikacje cytują ten sam wywiad, możemy policzyć cztery dokumenty, łącznie z pierwotnym zapisem, lecz nie otrzymujemy czterech niezależnych relacji. To nie oznacza, że opracowania są bezwartościowe. Mogą przedstawiać historię recepcji, zmianę terminologii, sposób przekładu, ponowne zainteresowanie zagadnieniem lub różną interpretację. Trzeba jednak nazywać to, czego rzeczywiście dowodzą, bez mnożenia liczby pierwotnych świadectw.
+
+W drugą stronę, dwie relacje mogą być niezależne pod względem sposobu zbierania informacji, lecz opisywać wspólne doświadczenia lub korzystać z podobnego przekazu kulturowego. Nie trzeba utożsamiać niezależności dokumentacyjnej z całkowitą niezależnością kultury, motywacji czy pamięci osób. W fikcyjnym modelu status „osobna linia” oznacza jedynie jawnie udokumentowaną genezę zapisu, która nie polega na kopiowaniu wcześniejszej karty. Nie dowodzi prawdziwości wszystkich wypowiedzianych twierdzeń ani tego, że relacja dotyczy skuteczności jakiejś metody zdrowotnej.
+
+| Pole metryki | Co oznacza w pracowni | Czego nie oznacza automatycznie |
+|---|---|---|
+| Czas zdarzenia opisywanego | okres wskazany w treści relacji | bezpośredniej obserwacji prowadzącego |
+| Data zapisu | moment utrwalenia informacji | początku praktyki |
+| Data publikacji | moment opublikowania danego opracowania | nowego niezależnego zdarzenia |
+| Data udostępnienia kopii | moment dostarczenia wersji archiwalnej lub cyfrowej | nowej obserwacji praktyki |
+| Geneza udokumentowana | wyraźnie wskazane źródło, przekład lub osobny zapis | gwarancji kompletności i prawdziwości wszystkich twierdzeń |
+| Geneza nieustalona | brak podstaw do ustalenia zależności | niezależności albo dowodu fałszu |
+
+Rozróżnienie jest ważne zwłaszcza w edukacji o tradycjach związanych ze zdrowiem. Dokument kulturoznawczy może być wartościowym świadectwem sposobu rozumienia zdrowia, przestrzeni społecznej lub relacji międzypokoleniowych. Nie staje się jednak dowodem skuteczności klinicznej tylko przez wiek, liczbę wersji, cytowań albo uznanie w instytucjonalnym opisie dziedzictwa. Globalna strategia WHO dotycząca medycyny tradycyjnej na lata 2025–2034 [D5] uwzględnia znaczenie wiedzy, kultury i potrzebę rzetelnej bazy dowodowej. Nie traktujemy jej jako aprobaty dowolnej praktyki. Właściwe pytania metodologiczne zależą od przedmiotu: historia przekazu, recepcja tekstu i efekt zdrowotny są trzema różnymi przedmiotami badań.
+
+![Sześć fikcyjnych rekordów: A to zapis z 1980; B cytuje A, C przekłada B, D kopiuje C. E to osobny zapis z 2010. Geneza F nieustalona. Cztery dokumenty A–D stanowią jedną rozpoznaną linię.](materialy/78_1_geneza_i_czas_zrodel.svg)
+
+*Rysunek 9.1-A. Własna statyczna infografika. Strzałki oznaczają udokumentowaną zależność między dokumentami, nie relację między realnymi osobami i nie dowód skuteczności.*
+
+```mermaid
+flowchart TD
+A["A: zapis relacji 1980"] --> B["B: publikacja 1990 cytuje A"]
+B --> C["C: przekład 2005 cytuje B"]
+C --> D["D: kopia 2020 cytuje C"]
+E["E: niezależna relacja 2010"] --> F["Osobna linia źródłowa"]
+G["F: zapis bez wskazanej genezy"] --> H["Status zależności nieustalony"]
+D --> I["Jedna rozpoznana linia A"]
+I --> J["Pięć opisów nie oznacza pięciu niezależnych relacji"]
+F --> J
+H --> J
+```
+
+Alternatywa tekstowa: A jest pierwszym dostępnym zapisem w tym fikcyjnym zestawie, B powołuje się na A, C jest przekładem B, D kopią C. Łącznie są to cztery dokumenty związane jedną rozpoznaną linią. E to osobny, niezależnie udokumentowany zapis. F ma nieustaloną genezę. Sześć dokumentów nie stanowi sześciu niezależnych potwierdzeń; w tym zestawie rozpoznano dwie linie i jeden przypadek nieustalony.
+
+#### 🧩 Przykład rozwiązany — sześć dokumentów i dwie odrębne linie
+
+Prowadzący przekazuje całkowicie fikcyjny katalog dotyczący symbolicznej praktyki X w zmyślonej społeczności Y. Nie podano zawartości praktyki, sekwencji rytuałów ani składników. Wszystkie daty służą wyłącznie ćwiczeniu. Karta A powstała w 1980 roku jako zapis relacji o okresie określanym w dokumencie jako lata sześćdziesiąte. B opublikowano w 1990 roku i wyraźnie wskazano A jako źródło. C jest przekładem B opublikowanym w 2005 roku. D to cyfrowa kopia przekładu udostępniona w 2020 roku. E powstała w 2010 roku jako osobna fikcyjna relacja; w metryce odnotowano odmienny proces gromadzenia danych, bez kopiowania kart A–D. F opublikowano w 2025 roku bez wskazania genezy.
+
+| Dokument | Rok zapisu lub publikacji zgodnie z kartą | Rodzaj | Linia |
+|---|---:|---|---|
+| A | 1980 | zapis relacji o wcześniejszym okresie | 1 |
+| B | 1990 | publikacja cytująca A | 1 |
+| C | 2005 | przekład B | 1 |
+| D | 2020 | udostępniona kopia C | 1 |
+| E | 2010 | niezależny zapis według metryki | 2 |
+| F | 2025 | publikacja bez podanej genezy | nieustalona |
+
+Wniosek modelowy: sześć rekordów, dwie rozpoznane linie źródłowe i jeden rekord o nieustalonej genezie. Nie można liczyć F jako trzeciej niezależnej relacji bez dodatkowej podstawy. Karty A–D pokazują następstwo dokumentów, podczas gdy E wnosi osobny zapis. Rok 1980 jest datą zapisu A, nie początkiem X; A odnosi się do wcześniej wspominanego okresu, którego w modelu nie zweryfikowano innym dokumentem. Rok 2020 dotyczy udostępnienia D, a nie odnotowania nowej praktyki. Jeśli F jest późniejszą kopią D, zmieni się klasyfikacja źródła, ale liczba rekordów i data jego publikacji pozostaną takie same.
+
+Twierdzenie „tradycja ma dokładnie 45 lat udokumentowanej ciągłości” nie wynika z różnicy 2025 − 1980. Arytmetycznie dokumenty dzieli określony odstęp czasu, ale nie ma rejestru praktyki rok po roku. Nie wiadomo, czy pomiędzy zapisami X była kontynuowana bez zmian, przekształcała się, przerywała ani jak była rozumiana. Nie można tego ustalić wyłącznie na podstawie ciągu publikacji. Prawidłowa notatka brzmi: „Dostępny fikcyjny katalog obejmuje zapisy i publikacje od 1980 do 2025, w tym jeden dokument odnoszący się pamięcią do wcześniejszego okresu. Rozpoznano dwie linie źródeł, a geneza F pozostaje nieustalona. Materiał nie pozwala określić początku ani nieprzerwanej ciągłości praktyki”. To zdanie dotyczy dokumentacji, nie wydaje oceny społeczności Y.
+
+#### ✏️ Stacja 1. Cztery daty zamiast jednej
+
+Wydrukuj cztery fikcyjne metryki. W każdym przypadku rozdziel pola: czas zdarzenia przedstawionego w źródle, data zapisu, data publikacji, data udostępnienia kopii. Jeśli pole nie występuje, wpisz „nieustalone”, a nie inną z dostępnych dat. Prowadzący nie uzupełnia materiału rzeczywistymi zapisami kulturowymi.
+
+| Karta | Zapis modelowy |
+|---|---|
+| T1 | Wspomnienie o okresie 1970–1975, utrwalone w 1990, opublikowane w 2001 |
+| T2 | Kopia dokumentu opublikowanego w 1990, udostępniona w 2024; brak daty zdarzenia i zapisu |
+| T3 | Opis współczesnej fikcyjnej inicjatywy z 2015, odnotowanej w tym roku, publikacja w 2018; data kopii nieustalona |
+| T4 | Wpis z 2025 zawiera słowa „od dawna”, bez czasu zdarzenia, daty zapisu pierwotnego i genealogii |
+
+Po uzupełnieniu tabeli wybierz kartę, która bezpośrednio przedstawia zdarzenie określone w roku sporządzenia zapisu. Wskaż kartę, w której data wcześniejszego okresu jest wyłącznie elementem wspomnienia. Wyjaśnij, dlaczego samo określenie „od dawna” nie pozwala przeliczyć trwania na lata. W parze odczytajcie swoje notatki bez pokazywania tabeli. Jeżeli druga osoba zrozumiała „opublikowano” jako „zdarzyło się”, popraw sformułowanie. Przedstawianie źródła w sposób pozwalający odbiorcy odtworzyć czas jest częścią rzetelnej edukacji.
+
+#### 🗂️ Stacja 2. Ile linii, ile kopii?
+
+W osobnym fikcyjnym zestawie Z są następujące dokumenty. Z1 to zapis relacji. Z2 go przywołuje. Z3 cytuje Z1 bezpośrednio, niezależnie od Z2, ale nie przedstawia nowej relacji. Z4 przekłada Z3. Z5 ma własną, udokumentowaną genezę. Z6 nie podaje, skąd pochodzi zawarte w nim twierdzenie. Z7 zawiera opracowanie Z5, bez nowego zapisu. Narysuj graf skierowany od dokumentu źródłowego do pochodnego.
+
+Zadanie: policz liczbę rekordów, liczbę rozpoznanych linii i liczbę rekordów o nieustalonej genezie. Wypisz wiersze przypadające do każdej linii. Czy Z2 i Z3 stanowią odrębne teksty? Tak, ale czy są nowymi niezależnymi relacjami? Odpowiedz na podstawie ich genezy. W drugiej części prowadzący dopisuje hipotetyczną kartę, że Z6 jawnie cytuje Z3. Uaktualnij graf i liczby, zachowując pierwotną notatkę jako wcześniejszy stan wiedzy. Nie zmieniaj daty, autora ani liczby dokumentów. Uczestnik nie pozyskuje żadnego realnego źródła w tym zadaniu.
+
+#### 🧠 Stacja 3. Luka archiwalna nie oznacza braku praktyki
+
+Fikcyjna kartoteka L ma trzy odnotowane relacje z lat 1985, 2000 i 2020. W modelu dostępności archiwum między 1986 a 1999 nie dostarczono materiału, a z okresu 2001–2019 przedstawiono tylko późniejszą retrospektywną relację o bliżej nieokreślonych latach. Nie ustalono, czy inne dokumenty istnieją w osobnych zbiorach. Zestaw nie podaje żadnego konkretnego zastosowania zdrowotnego.
+
+Narysuj oś czasu z trzema znanymi punktami oraz obszarami oznaczonymi jako brak dostępnej informacji. Uczestnik wpisuje dwa wnioski: „w dostarczonym zestawie nie ma zapisów między wskazanymi datami” i „nie można na podstawie tego ustalić, czy praktyka była wykonywana w tym okresie”. Następnie oceń tezę „tradycja wygasła w 1986 i została wynaleziona ponownie w 2000”. Nie jest uzasadniona, bo brakuje obserwacji zakresu. Oceń tezę przeciwną „tradycja na pewno pozostawała niezmienna”. Ona także wykracza poza opis. Zachowanie niewiadomej nie jest sceptycyzmem wobec istnienia tradycji, lecz precyzyjnym określeniem granic źródeł.
+
+Dodatkowe pytanie: gdy w kolejnej karcie zapisano, że członkowie fikcyjnej społeczności określają X jako żywą tradycję, co to wnosi? Właściwy zapis to „według relacji w karcie…” w oznaczonym okresie. Nie stanowi to automatycznie odtworzenia każdej przerwy archiwalnej ani ustalenia skuteczności metody. Nie dajemy prowadzącemu prawa klasyfikowania takiej praktyki za społeczność.
+
+#### 📝 Stacja 4. Redakcja artykułu o dziedzictwie bez wykraczania poza źródło
+
+Fikcyjny kursant przygotował zdanie: „Sześć publikacji niezależnie dowodzi skuteczności X od 1960 roku, dzięki czemu tradycja nigdy nie zanikła. Kopia dokumentu z 2020 potwierdza nową obserwację, a jej zapis dostępny publicznie oznacza możliwość odtwarzania praktyki bez dalszych ustaleń”. Skoryguj każde twierdzenie z osobna, wykorzystując przykład A–F. Oddziel potencjalną wartość dokumentu historycznego od twierdzenia klinicznego i od statusu dostępu. Uczestnik przygotowuje neutralny akapit na maksymalnie sześć zdań. Nie dopisuje opisów receptury, instrukcji wykonania, sugestii terapeutycznych ani rzeczywistych danych osobowych.
+
+Kluczowe pytanie kontrolne brzmi: „Czy ten tekst pozwala odbiorcy odtworzyć, co wiemy z poszczególnych dokumentów, bez przypisywania im nieistniejącej mocy dowodowej?”. Druga osoba w parze ma podkreślić słowa wskazujące status relacji, datę zapisu, genezę, niewiadomą i ograniczenie wnioskowania. Jeżeli notatka zawiera ocenę danej kultury, usuń ją, chyba że jest rzetelnie przypisana do określonego źródła i potrzebna dla analizy. Jeśli karta nie podaje warunków rozpowszechniania, nie przypisuj otwartej licencji. Nie podejmuj kontaktu z żadną społecznością w ramach ćwiczenia.
+
+#### ✅ Klucz odpowiedzi
+
+- T1: czas wspominany 1970–1975, zapis 1990, publikacja 2001, kopia niewiadoma. T2: czas zdarzenia i zapis niewiadome, publikacja 1990, kopia 2024. T3: zdarzenie 2015, zapis 2015, publikacja 2018, kopia niewiadoma. T4: wpis 2025, określenie czasu nieprecyzyjne, nie ma podstawy do datowania zapisu pierwotnego ani źródła. T1 przekazuje wspomnienie o wcześniejszym okresie, T3 zawiera udokumentowaną datę opisanego zdarzenia zgodną z datą zapisu.
+- Z1–Z4: jedna rozpoznana linia. Z5 i Z7: druga linia. Z6: nieustalona. Łącznie siedem rekordów, dwie rozpoznane linie i jeden rekord nieustalony. Po dodatkowym potwierdzeniu Z6 należy do linii Z1–Z4, nadal siedem rekordów i dwie rozpoznane linie, nieustalonych zero. Osobne opracowania nie są nowymi pierwotnymi relacjami.
+- L: trzy daty zapisów; brak udostępnionego materiału obejmuje okresy między nimi, nie rozstrzyga stanu praktyki. Tezy zarówno o całkowitym zaniku, jak i niezmienności są zbyt mocne. Retrospektywna relacja pozostaje relacją z perspektywy zapisującego i nie daje automatycznie punktów dla każdego roku.
+- Przykładowy poprawiony akapit: „W fikcyjnym katalogu znajduje się sześć dokumentów i dwie rozpoznane linie źródłowe. Geneza jednego materiału pozostaje nieustalona. Zapis z 1980 odnosi się do wcześniejszego okresu, a udostępnienie kopii w 2020 nie jest nową obserwacją. Dokumentacja nie pozwala ustalić początku ani nieprzerwanej ciągłości praktyki. Nie zawiera danych, które potwierdzałyby efekt zdrowotny. Status wykorzystania materiału wymaga odrębnej weryfikacji.” Nie ocenia się osobistych przekonań uczestnika.
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Daty | myli zdarzenie i zapis | częściowo | prawidłowe cztery pola |
+| Genealogia | liczy kopie jako relacje | częściowo | linie i niewiadome |
+| Luka czasowa | dopisuje ciągłość/zanik | część ograniczeń | odróżnia brak zapisu od praktyki |
+| Aktualizacja kart | zmienia fakty bez podstawy | częściowo | aktualizuje tylko poznany status |
+| Rodzaje dowodu | dziedzictwo = skuteczność | częściowo | oddziela pytania badawcze |
+| Granice i szacunek | ujawnia lub odtwarza praktykę | część granic | neutralne dane, żadnej interwencji |
+
+Rubryka stanowi informację zwrotną w nauce. Błędem krytycznym jest proponowanie odtwarzania nieznanego środka lub praktyki, ujawnianie zastrzeżonej wiedzy, przedstawianie fikcyjnego katalogu jako rzeczywistego dokumentu kulturowego lub przypisywanie mu uprawnień klinicznych.
+
+#### 🎞️ Wizualny warsztat H5P
+
+Własna statyczna infografika SVG prezentuje genealogię A–F. [Rzeczywisty pakiet treści H5P do pilotażu](h5p/78_1_geneza_i_czas_zrodel.h5p) zawiera mapę z czterema punktami, cztery oryginalne plansze PNG 600×320 oraz trzy pytania z informacją zwrotną. Dołączono oryginalny GIF 300×160 z czterema klatkami (1,8 s każda, bez pętli). Zweryfikowano zgodny lokalny wzorzec 3.1 tego kursu, jego biblioteki, ZIP, CRC, ścieżki, tekstowe alternatywy oraz piksele wszystkich odczytanych klatek. Układ kart z czterema etapami odsłaniania: osobny zapis, późniejsze opracowania tej samej linii, niezależny zapis i rekord o nieznanej genezie. W wersji dostępnej każda karta ma odpowiednik tekstowy, litery i strzałki niezależne od użytych kolorów. Nie wymaga się odtwarzania ruchu. 
+
+1. „A — zapis”: odsłoń jedno źródło. Działanie: określ, czy data zapisu jest datą początku praktyki. Feedback wyjaśnia różnicę między zapisem a opisywanym okresem.
+2. „B–D — opracowania”: odkryj następne dokumenty pochodne. Działanie: policz dokumenty i linie. Feedback rozdziela cztery rekordy od jednej linii.
+3. „E — osobny zapis”: odsłoń E. Działanie: wskaż zmianę liczby rozpoznanych linii. Feedback: jest druga udokumentowana geneza, lecz nie automatyczny dowód kliniczny.
+4. „F — nieustalone”: odsłoń rekord bez genezy. Działanie: wybierz, czy liczyć jako niezależne potwierdzenie. Feedback: brak danych wymaga jawnego oznaczenia.
+5. „Notatka”: napisz modelowy akapit ze stacji 4, następnie przeczytaj klucz. Nie ocenia się przekonań ani praktyk osoby.
+
+Pakiet ma podpisane karty, alternatywy tekstowe obrazów i przyciski opisane po polsku; statycznie zweryfikowano format, zasoby i informacje zwrotne. Przejrzysta hierarchia i statyczny odpowiednik pozwalają ominąć animację. Piąta faza jest osobnym zadaniem prowadzącego, nie dodatkowym działającym ekranem pakietu. Nie deklarujemy działania ani dostępności technicznej bez sprawdzenia renderu. Nie prowadzimy importu.
+
+#### Źródła i materiały multimedialne rozszerzenia
+
+- [D1] UNESCO, *Convention for the Safeguarding of the Intangible Cultural Heritage*, 17.10.2003, https://ich.unesco.org/convention — oficjalny tekst konwencji, pojęcie żywego dziedzictwa, nie rekomendacja kliniczna.
+- [D2] UNESCO, *Transmission*, https://ich.unesco.org/en/transmission-00078 — instytucjonalne wyjaśnienie przekazu, zmian i problemów dokumentacji.
+- [D3] Oral History Association, *Core Principles*, 2018, https://oralhistory.org/oha-core-principles/ — zasady metodologiczne organizacji, kontekst wywiadu i relacji.
+- [D4] Oral History Association, *Archiving Oral History: Manual of Best Practices*, 2019, https://oralhistory.org/archives-principles-and-best-practices-complete-manual/ — geneza, metadane, zasób archiwalny.
+- [D5] WHO, *Global traditional medicine strategy 2025–2034*, 2025, https://www.who.int/publications/i/item/9789240113176 — oddzielna ocena dowodów i szacunek dla kultury.
+
+Publiczne multimedia, metadane sprawdzono 26.12.2026. Nagrania nie zostały odtworzone, nie potwierdzono licencji, napisów ani dostępności regionalnej; nie kopiujemy chronionych nagrań. Zasoby przedstawiają dokumentowanie żywego dziedzictwa, nie są materiałem do naśladowania rytuałów czy stosowania substancji.
+
+| Tytuł / instytucja | Rok / język według metadanych | Link i ograniczenie |
+|---|---|---|
+| Inventorying ICH in Cabo Verde and Mozambique: a documentary – part 2 | UNESCO Intangible Cultural Heritage Section, ok. 2015–2016, opis EN, audio niepotwierdzone | https://www.youtube.com/watch?v=kwrkZiiMBIw — dokumentacja wspólnot i tożsamości |
+| Safeguarding Intangible Cultural Heritage in Egypt for Sustainable Development | UNESCO, ok. 2020, opis EN, audio niepotwierdzone | https://www.unesco.org/archives/multimedia/document-5612 — inwentaryzacja i edukacja, nie praktyka medyczna |
+| Bearers of Folk Craft Tradition Programme | UNESCO i National Institute of Folk Culture, Czechy, rok filmu niepotwierdzony, opis EN | https://www.unesco.org/archives/multimedia/document-6086 — dokumentacja przekazu rzemiosła, analogia kulturowa, nie medycyna |
+| ichLinks Video Competition Winners (Timor-Leste) | UNESCO, 2026, opis EN, języki filmów niepotwierdzone | https://www.unesco.org/en/articles/ichlinks-video-competition-winners-timor-leste?hub=394 — strona pięciu filmów o dziedzictwie, w tym przekazie wiedzy; nie odtwarzamy metod |
+
+Wszystkie zadania można wykonać bez korzystania z tych materiałów: autorskie karty i alternatywy tekstowe zawierają pełny zakres wymaganej wiedzy. Moduł wymaga recenzji kulturoznawczej przed użyciem w nauce, nie stanowi oceny praktyk żadnej rzeczywistej wspólnoty.
+
+
 ## Bibliografia
 
 1. World Health Organization. Global traditional medicine strategy 2025–2034 [Internet]. 2025. https://www.who.int/publications/i/item/9789240113176
