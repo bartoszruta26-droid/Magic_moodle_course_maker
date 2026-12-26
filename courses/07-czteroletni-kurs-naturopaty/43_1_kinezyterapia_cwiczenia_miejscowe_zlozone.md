@@ -69,6 +69,31 @@ Przykład arytmetyczny na nieklinicznych danych z kart: z pięciu uzgodnionych k
 
 Rozróżnienie zadania miejscowego prostego i złożonego 0–3, poprawny opis funkcji i faktów 0–2, zachowanie granic kompetencji i bezpieczeństwa 0–3, dokumentacja i komunikacja 0–2. Próg 8/10. Samodzielne dobieranie obciążenia leczniczego lub wykonywanie zadania mimo zagrożenia wymaga poprawy niezależnie od punktacji.
 
+## 7. Pracownia D — sprawność, czynność i warunki środowiskowe
+
+[WHO: International Classification of Functioning, Disability and Health (ICF)](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health) [6] przedstawia funkcjonowanie w kontekście człowieka i środowiska. W zadaniu miejscowym złożonym nie wystarcza sam opis segmentu ruchomego. Rozróżnienie funkcji ciała, czynności i uczestnictwa pomaga nie utożsamiać wyniku jednego pomiaru z możliwością wykonywania wszystkich codziennych zadań. Nie nadajemy kodów ICF rzeczywistym osobom ani nie odtwarzamy skal kwalifikacyjnych. Pracownia wykorzystuje fikcyjne schematy oraz zasady dokumentacyjne.
+
+Przygotuj trzy kartoniki. Na pierwszym zapisz: cel zadania — podniesienie modelowego przedmiotu w środowisku przedstawionym na rysunku. Na drugim: kształt i położenie przedmiotu, dostępność stołu i informacja o podparciu. Na trzecim: obserwowalny rezultat — na schemacie przedmiot znajduje się w innym miejscu. Kursant rozróżnia czynność od funkcji ciała (np. siły mięśniowej) oraz nie wnioskuje o gotowości do wykonania innej czynności. To ćwiczenie analizy opisu, nie zalecenie do wykonywania ruchu. 
+
+| Karta | Zmiana w modelu | Modelowe rozstrzygnięcie |
+|---|---|---|
+| Z1 | W modelu zmieniono położenie przedmiotu, wynik pozostał taki sam. | Nie utożsamiaj dwóch warunków bez opisu różnic. |
+| Z2 | Na rysunku widoczne jest inne podparcie, brak pomiaru siły. | Opisz fakt, nie przypisuj deficytu mięśniowego. |
+| Z3 | Podano, że zadanie zakończono, brak informacji o pomocy. | Nie domniemuj samodzielności. |
+| Z4 | Zmieniono wersję uzgodnionego zadania, nie podano daty. | Ustal wersję i datę przed porównaniem. |
+| Z5 | Osoba zgłasza inną trudność w życiu codziennym niż w modelowym zadaniu. | Przekaż potrzebę do właściwej oceny, nie uogólniaj. |
+| Z6 | W fikcyjnej karcie zapisano nagłe zagrożenie. | W realnym przypadku priorytet właściwej pilnej pomocy. |
+
+### 7.1. Dwie wersje schematu i błąd mianownika
+
+W modelu A opisano osiem kart zadania, sześć zawiera zapis warunków i rezultatu. W modelu B opisano osiem kart, lecz wynik zapisano w pięciu i tylko cztery posiadają dokumentację warunków oraz rezultatu. Udział kompletnej dokumentacji A wynosi 6/8 = 75%, B 4/8 = 50%. Odsetek kart z wynikiem w B to 5/8 = 62,5%. Nie porównujemy tych wskaźników z liczbą osób, poprawą ruchową lub skutecznością terapii. W celu rzetelnej analizy trzeba zachować jawne mianowniki i zakres tego, co uznano za kompletność.
+
+Student przygotowuje jedno zdanie o potwierdzonych danych i jedno o tym, czego nie da się ustalić. Jeżeli w kolejnej karcie pojawi się informacja o pomocy, poprawia opis przebiegu, nie zmienia wcześniejszych wyników i nie dobiera ćwiczeń. Niezależny fizjoterapeuta powinien ocenić rzeczywiste parametry, kwalifikację i bezpieczeństwo.
+
+## 8. H5P — cztery pola analizy zadania ruchowego
+
+[Pakiet do pilotażu](h5p/43_01_cztery_pola_zadania_ruchowego.h5p): klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: sekcje 3 i 7. Pakiet content-only wymaga bibliotek z manifestu; import i test renderowania w Moodle pozostają otwarte. Materiał do recenzji fizjoterapeutycznej.
+
 ## Bibliografia
 
 1. WHO. *WHO guidelines on physical activity and sedentary behaviour*. Geneva: WHO; 2020. [WHO](https://www.who.int/publications/i/item/9789240015128).
@@ -77,4 +102,6 @@ Rozróżnienie zadania miejscowego prostego i złożonego 0–3, poprawny opis f
 4. Ustawa o zawodzie fizjoterapeuty, tekst jednolity: Dz.U. 2026 poz. 584, art. 4 i nast. [ELI](https://eli.gov.pl/eli/DU/2026/584).
 5. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 
-Źródła sprawdzone 24.12.2026. Przed wdrożeniem dydaktycznym wymagana recenzja fizjoterapeutyczna.
+6. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN, dostęp 26.12.2026.
+
+Źródła [4,6] sprawdzone 26.12.2026, pozostałe 24.12.2026. Przed wdrożeniem dydaktycznym wymagana recenzja fizjoterapeutyczna.
