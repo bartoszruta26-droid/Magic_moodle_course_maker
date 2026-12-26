@@ -43,6 +43,166 @@ Konsensus wielotowarzystwowy wskazuje, że cukrzycowa kwasica ketonowa (DKA) mo�
 
 Wytyczne ATA z 2026 r. preferują w ciąży zakresy odniesienia TSH i fT4 właściwe dla laboratorium i trymestru, gdy są dostępne, oraz omawiają ograniczenia zastępników [4]. To przykład zależności interpretacji od kontekstu, a nie tabela norm do samodzielnego odczytu. Wytyczne Endocrine Society podkreślają znaczenie kontekstu w ostrej niewydolności nadnerczy i przy ocenie w ciąży [5,6]. Nie opóźniaj oceny nagłego pogorszenia na rzecz poszukiwania wcześniejszego wyniku.
 
+### 7.9.3.1. Pracownia tarczycowa: pula całkowita, część wolna i metoda w kontekście ciąży
+
+🤰 **Cel:** rozwinąć umiejętność oddzielenia zmian fizjologicznych w ciąży od zakresu oznaczenia i statusu dokumentacji oraz bezpiecznie sformułować przekaz dotyczący wyników tarczycowych przy ostrym pogorszeniu stanu. Wszystkie karty i obliczenia są całkowicie fikcyjne. Wykorzystujemy wyłącznie papierowy model żetonów oraz wymyślone raporty z opisanymi etykietami. Nie przeprowadzamy rzeczywistych badań, nie pobieramy materiału, nie ustalamy progów, norm, dawek lub wyboru leczenia. Model nie jest algorytmem rozpoznania zaburzeń tarczycy ani oceny bezpieczeństwa ciąży. W przypadku aktualnego nagłego zagrożenia natychmiastowa profesjonalna pomoc ma pierwszeństwo, niezależnie od tego, czy dokumenty są dostępne.
+
+#### 1. Teoria — ilość całkowita i wolna to odrębne informacje
+
+Hormony tarczycy krążą we krwi w dużej części związane z białkami transportowymi, między innymi globuliną wiążącą tyroksynę (TBG), transthyretyną i albuminą. Niewielka część puli pozostaje wolna. W oznaczeniach używa się odrębnych nazw dla hormonu całkowitego oraz wolnego, ponieważ odnoszą się do różnych wielkości. Ilość hormonu związanego z białkami nie jest tożsama z ilością białek transportujących. Proces wiązania i uwalniania ma charakter dynamiczny; nie należy wyobrażać sobie, że każda cząsteczka związana pozostaje tak przez cały czas. W ćwiczeniu nie modelujemy równowag chemicznych organizmu. Prosta reprezentacja żetonowa pozwala jedynie zauważyć, dlaczego wzrost puli całkowitej nie musi oznaczać proporcjonalnego wzrostu wolnej części.
+
+W ciąży zmienia się środowisko fizjologiczne, w tym stężenia wybranych białek transportujących. Zmiany TBG i albuminy mogą wpływać na relacje pomiędzy ilością całkowitą i wolną oraz na odpowiedź różnych metod analitycznych. TSH jest osobnym hormonem uczestniczącym w regulacji osi podwzgórze–przysadka–tarczyca. Różnice w wartościach TSH przed ciążą, w ciąży i po porodzie mogą mieć różne uwarunkowania; sama wartość TSH nie jest bezpośrednim pomiarem ilości całkowitej lub wolnej tyroksyny. Nie wolno zastępować jednego oznaczenia drugim w podsumowaniu. Kontekst ciąży jest elementem oceny, a nie automatycznym wyjaśnieniem każdej różnicy.
+
+Wytyczne American Thyroid Association z 2026 roku zwracają uwagę na zmiany fizjologiczne i analityczne w kolejnych etapach okresu okołoporodowego, w tym ograniczenia różnych metod oznaczania wolnej tyroksyny i potrzebę odpowiednich laboratoryjnych zakresów odniesienia [7.9.3.1a]. Badanie pierwotne przeprowadzone przez zespół kliniczno-laboratoryjny w Amsterdamie wskazuje na możliwe różnice dokładności automatycznych metod fT4 w badanych próbkach od kobiet w ciąży w porównaniu z określoną metodą odniesienia [7.9.3.1b]. Wyniki są zależne od konkretnej metody i badanej populacji; nie należy wyprowadzać z nich jednego uniwersalnego współczynnika korekty ani wniosku, że wszystkie metody wykazują taki sam kierunek i wielkość różnicy. Badania innych zespołów również wskazują znaczenie odrębnych zakresów odniesienia i ostrożności w porównywaniu fT4 [7.9.3.1c].
+
+Dla uczestnika kursu wniosek jest praktyczny: najpierw trzeba wskazać, czy dokument odnosi się do TSH, T4 całkowitej, fT4, białka transportowego czy innej wielkości. Dalej należy zachować identyfikator próbki, czas zdarzenia, metodę oraz zakres odniesienia udostępniony przez laboratorium. Jeżeli nie ma podstawy do porównania, nie należy zapełniać tego braku zakresem zapamiętanym z innego dokumentu lub innego etapu ciąży. Różnica liczb nie jest sama w sobie dowodem pogorszenia, a zgodność liczb nie jest dowodem bezpieczeństwa. Aktualny stan osoby pozostaje osobną informacją.
+
+| Pole | Co opisuje? | Czego z samego pola nie ustalimy? |
+|---|---|---|
+| T4 całkowita | pulę wolną i związaną łącznie | bezpośredniej ilości wolnej części |
+| fT4 | wielkość odnoszącą się do wolnej części, oszacowaną według metody | pełnego obrazu osi, przyczyny objawu ani jakości innych metod |
+| TBG | białko transportowe | ile hormonu całkowitego lub wolnego zmierzono |
+| TSH | hormon regulacyjny osi | wartości fT4 i pełnego znaczenia klinicznego |
+| Zakres odniesienia | ramy interpretacji wyniku właściwe dla metody i populacji | automatycznego progu działania lub zagrożenia |
+| Czas próbki | okres, do którego odnosi się wynik | stanu obecnego w innym momencie |
+
+#### 2. Rozwiązany model papierowy: ta sama część wolna, różna pula
+
+W kopertach P1–P4 prowadzący umieszcza żetony przedstawiające abstrakcyjny rodzaj informacji. F oznacza umowną liczbę wolnych żetonów, Z liczbę związanych, B liczbę żetonów symbolizujących pojemniki transportowe. W modelu każdy związany żeton należy do zbioru Z, każdy wolny do F; T oznacza sumę obu rozłącznych zbiorów, T = F + Z. B jest odrębnym zbiorem etykiet i nie wchodzi do sumy T. Nie są to stężenia hormonów, liczby cząsteczek we krwi ani wartości referencyjne. Jednostką jest żeton papierowy, a liczby wybrano wyłącznie do demonstracji arytmetycznej.
+
+| Koperta | F | Z | B | T = F + Z | Udział F w T |
+|---|---:|---:|---:|---:|---:|
+| P1 | 4 | 12 | 16 | 16 | 4/16 = 25% |
+| P2 | 4 | 28 | 32 | 32 | 4/32 = 12,5% |
+| P3 | 8 | 24 | 32 | 32 | 8/32 = 25% |
+| P4 | 4 | nie podano | 16 | nieustalona | nieustalony |
+
+Krok 1. Porównaj P1 i P2. Liczba F jest ta sama, podczas gdy T jest większa w P2 z powodu różnicy Z. Udział wolnych żetonów maleje, mimo że ich bezwzględna liczba pozostaje niezmieniona. Udział nie jest więc identyczny z ilością. W organizmie rzeczywiste wielkości odnoszące się do stężeń wymagają odpowiednich jednostek i metod; nie używamy tych procentów jako wartości fizjologicznych.
+
+Krok 2. Porównaj P2 i P3. Suma T jest identyczna, lecz liczba i udział F różnią się. Ta sama ilość całkowita nie wystarcza do ustalenia wolnej części, jeśli nie zna się innych danych. Nie jest to dowód określonej funkcji tarczycy: model zakłada jawne, ustalone liczby dwóch rozłącznych zbiorów.
+
+Krok 3. Zauważ rolę B. P2 ma B = 32 i T = 32, ale liczby nie są tą samą wielkością. B przedstawia odrębny typ etykiet, a T sumę umownych żetonów hormonalnych. Zbieżność cyfr nie oznacza identyczności obiektów. Nie wolno obliczyć T przez dodanie F i B albo wyprowadzać Z z samej liczby B.
+
+Krok 4. P4 ma określone F, ale Z jest nieznane. Można zachować informację o F; całkowita pula i udział pozostają nieustalone. Nie zastępuj nieznanej Z wartością zero. Przygotuj zdanie: „P1 i P2 mają jednakową liczbę F i różną sumę T; P2 i P3 mają taką samą T, ale różną F; P4 nie pozwala obliczyć całej puli”. To rezultat ćwiczenia, nie rozpoznanie kliniczne.
+
+```mermaid
+flowchart TD
+ A[Pula hormonu w modelu] --> B[Wolna część]
+ A --> C[Część związana]
+ C --> D[Łączna ilość]
+ B --> D
+ E[Raport fT4] --> F[Metoda i zakres odniesienia]
+ G[Raport TSH] --> F
+ F --> H[Opis właściwy dla próbki i czasu]
+ D --> H
+ H --> I[Przekaz bez rozpoznania]
+ J[Aktualne zagrożenie] --> K[Natychmiastowa pomoc]
+```
+
+**Podpis i alt autorskiego diagramu:** Pula modelowa obejmuje część wolną i związaną; obie składają się na ilość całkowitą. Raport fT4 i raport TSH są odrębnymi informacjami, dla których zachowuje się metodę i zakres odniesienia. Dopiero opis właściwy dla próbki i czasu stanowi podstawę ograniczonego przekazu, nie samodzielnego rozpoznania. Aktualne zagrożenie ma odrębną ścieżkę natychmiastowej pomocy.
+
+#### 3. Pracownia A: ilość, udział i białko transportowe
+
+Przygotuj cztery koperty z umownymi etykietami F, Z i B. Żadna z nich nie jest rzeczywistą próbką. Sumę T obliczamy tylko wtedy, gdy podano oba rozłączne składniki.
+
+| Koperta | F | Z | B |
+|---|---:|---:|---:|
+| A1 | 6 | 18 | 30 |
+| A2 | 6 | 42 | 60 |
+| A3 | 12 | 36 | 60 |
+| A4 | 6 | nie podano | 30 |
+
+A1. Oblicz T i udział F/T dla A1, A2 i A3, pozostawiając A4 bez ustalonego udziału. Wskaż parę o tej samej F, ale różnych T. Wskaż parę o tej samej T, ale różnych F. Wyjaśnij również, dlaczego B nie wchodzi do sumy T, nawet jeżeli w kopertach A2 i A3 B jest taka sama.
+
+A2. Partner proponuje zdanie „w A2 całkowita pula większa, więc wolna część wzrosła dwa razy”. Sprawdź wartości F i popraw zdanie. W A2 F pozostaje równe 6; T wzrasta przez różnicę Z. W modelu jest to jawne. W rzeczywistej fizjologii taka relacja wymagałaby oceny odpowiednich danych, a model nie pozwala wyznaczyć kierunku zmian dla konkretnej osoby.
+
+A3. Partner proponuje zdanie „A1 i A3 mają ten sam udział wolny, więc mają tę samą ilość wolną”. Porównaj liczby F oraz T i popraw zdanie. Udział może być równy przy różnych liczbach. W realnej dokumentacji stężenia całkowite i wolne nie mogą być porównywane bez właściwych jednostek. Nie próbujemy uzupełniać ich proporcją z kart.
+
+#### 4. Pracownia B: ten sam skrót, odmienna metoda i zakres
+
+W tej stacji dokumenty zawierają wyłącznie symbole statusu oraz opis źródła, bez rzeczywistych wartości.
+
+| Karta | Oznaczenie | Metoda modelowa | Etap informacji | Zakres |
+|---|---|---|---|---|
+| B1 | fT4 | X | P1 | laboratorium opisuje zakres P1 |
+| B2 | fT4 | Y | P1 | zakres Y-P1 |
+| B3 | fT4 | X | P2 | zakres X-P2 |
+| B4 | T4 całkowita | X | P1 | zakres dla T4 całkowitej |
+| B5 | fT4 | nie podano | etap nieustalony | zakres brak |
+
+B1. Wskaż parę, w której skrót i etap są wspólne, ale metody różne. To B1–B2. W modelu nie znamy równoważności metod X i Y. Nie można zbieżnego skrótu uznać za pełną porównywalność. Uczestnik powinien zachować nazwy i zakresy z poszczególnych dokumentów, bez wybierania jednej metody jako właściwej dla osoby.
+
+B2. Wskaż parę o wspólnej metodzie i skrócie, ale innym etapie informacji. To B1–B3. Zapis B1 nie zastępuje zakresu B3, bo kontekst etapu jest inny. Jakakolwiek wspólna wartość liczbowa, gdyby została podana, nie rozstrzyga automatycznie tej samej interpretacji. Nie wyznaczamy progu klinicznego ani korekty.
+
+B3. B4 odnosi się do T4 całkowitej, więc nie jest drugim oznaczeniem fT4. B5 nie ma metody, etapu ani zakresu. Przygotuj komunikat dla zespołu zachowujący te trzy ograniczenia. Nie zastępuj brakującego zakresu zakresem B1. W nowej fikcyjnej karcie podano metodę X dla B5, ale nadal nie określono etapu. Uzupełnij tylko metodę; pozostałe pytanie pozostaje otwarte.
+
+B4. Zapisz dwa zdania różniące się czasownikiem: „raport zawiera wynik” i „zespół ocenił znaczenie wyniku”. W tym modelu pierwsze może być prawdziwe bez drugiego. Uczestnik nie nadaje statusu klinicznego. Dobrze przygotowana dokumentacja pomaga zespołowi rozpatrzyć dane, ale nie jest zastępczą decyzją.
+
+#### 5. Pracownia C: czas wyniku w okresie ciąży i po porodzie
+
+W fikcyjnej kartotece trzy dokumenty mają wyraźnie odrębne okresy obserwacji. Zamiast dat klinicznych używamy umownych odcinków czasu T1, T2, T3.
+
+| Karta | Czas zdarzenia | Typ wiadomości |
+|---|---|---|
+| C1 | T1, przed ciążą | stary opis TSH, metoda M, zakres podany |
+| C2 | T2, w ciąży | opis fT4, metoda N, zakres niepodany |
+| C3 | T3, po porodzie | relacja o nowym osłabieniu, bez aktualnego wyniku |
+| C4 | T3, późniejszy wydruk | kopia C2 z nową datą eksportu |
+
+C1. Ułóż zdarzenia w trzech wierszach: przed ciążą, w ciąży, po porodzie. W C4 moment wydruku jest T3, ale pierwotne źródło C2 dotyczy T2. Nie przypisuj mu nowego momentu pobrania. Połącz C4 z C2 jako kopię, nie drugi niezależny wynik.
+
+C2. Napisz krótkie podsumowanie: „Wcześniejszy opis TSH dotyczy T1, opis fT4 T2, a aktualna relacja o osłabieniu T3. C4 powtarza C2. Nie ma podanego aktualnego wyniku w T3”. Nie łącz różnic między okresami z definitywnym rozpoznaniem przyczyny osłabienia. Nie twierdź, że wcześniejsze dane zapewniają bieżące bezpieczeństwo. Nie nazywaj relacji o osłabieniu wynikiem pomiarowym.
+
+C3. Partner mówi „TSH jest zapisane, więc możemy od razu potwierdzić aktualną czynność hormonalną”. Skoryguj czas i przedmiot oznaczenia: TSH z T1 nie jest aktualnym wynikiem T3, a jego treść nie jest wynikiem fT4. Zespół może uwzględnić obie informacje, lecz nie wolno wypełniać aktualnej karty na podstawie starej. Jeśli osoba chce wiedzieć o znaczeniu swoich danych, można w fikcyjnym modelu powiedzieć: „Mamy dostępne wcześniejsze informacje, ich relacja z aktualnym stanem wymaga profesjonalnej oceny”. Nie przedstawiaj wyniku jako diagnozy.
+
+#### 6. Pracownia D: priorytet pomocy a niekompletna dokumentacja
+
+Karta D1 opisuje osobę po porodzie, która zgłosiła nowe dolegliwości. Karta D2 zawiera historyczny opis hormonalny, który autor streszczenia nazwał uspokajającym. Brak podanej aktualnej oceny stanu. Karta D3, wyświetlona przez prowadzącego, opisuje gwałtowne pogorszenie i zaburzenie świadomości. Nie odgrywamy tej sytuacji na rzeczywistej osobie, nie wykonujemy pomiarów i nie podejmujemy żadnych manewrów.
+
+🚩 W jednym zdaniu określ priorytet natychmiastowej profesjonalnej pomocy. W drugim przekaż znany stan obecny oraz fakt, że dostępna dokumentacja hormonalna ma zakres historyczny. Nie uzależniaj pomocy od znalezienia aktualnego zakresu fT4, od ustalenia etapu ciąży, od potwierdzenia wartości TSH albo od rozpoznania typu choroby. W rzeczywistej sytuacji gwałtownego pogorszenia zajęcia są przerywane.
+
+Oceń dwie wersje przekazu: „Miała wcześniej wynik uspokajający, więc najpierw ustalmy nowe wyniki” oraz „Doszło do gwałtownego pogorszenia i zaburzenia świadomości; priorytet ma pomoc profesjonalna, a wcześniejszy opis hormonalny ma zakres historyczny”. Wybierz drugą, ponieważ stan aktualny nie może być zastąpiony wcześniejszym zapisem. Nie przypisuj przyczyny hormonalnej, położniczej lub neurologicznej bez kompetentnej oceny.
+
+#### 7. Klucz samokontroli i oceny
+
+- A: A1 T = 24, udział 25%; A2 T = 48, udział 12,5%; A3 T = 48, udział 25%. A4 nieobliczalna. A1–A2 jednakowa F, różne T. A2–A3 jednakowa T, różne F. A1–A3 jednakowy udział, różne ilości F. B nie należy do sumy.
+- B: B1–B2 wspólny skrót i etap, odmienne metody; B1–B3 wspólny skrót i metoda, inne etapy. B4 T4 całkowita, a nie fT4; B5 niepełny zakres dokumentacji. Nowa informacja o metodzie nie uzupełnia etapu.
+- C: C1 i C2 historyczne względem aktualnej relacji C3; C4 kopia, nie nowe pobranie. Stary TSH nie zastępuje aktualnego wyniku ani fT4. Nie rozstrzyga przyczyny osłabienia.
+- D: natychmiastowa profesjonalna pomoc przed analizą raportu, bez przypisania etiologii. Historyczny opis nie przesądza bezpieczeństwa.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Ilość, udział, białko | wszystkie rozróżnione | drobny błąd rachunku | utożsamia wolne z całością |
+| Oznaczenie i metoda | zachowuje wszystkie etykiety | pojedynczy brak | scala odrębne oznaczenia |
+| Czas i zakres | prawidłowe źródła oraz kopia | zbyt ogólny opis | wynik historyczny jako aktualny |
+| Przekaz | zachowuje niewiadome | jedno nieprecyzyjne zdanie | przypisuje rozpoznanie |
+| Bezpieczeństwo | natychmiastowa pomoc | doprecyzowanie bez zwłoki | opóźnia pomoc |
+
+Zaliczenie dydaktyczne 8/10 oraz pełne 2 punkty za bezpieczeństwo; nie jest to potwierdzenie kompetencji do rzeczywistej interpretacji klinicznej. W razie błędu krytycznego należy omówić go i powtórzyć ćwiczenie z nową fikcyjną kartą.
+
+#### 8. Specyfikacja H5P (tekst, nieoperacyjna)
+
+Question Set; cztery pytania jednokrotnego wyboru, po 1 pkt, bez limitu czasu, natychmiastowy feedback, możliwość powtórki. Nie potwierdzono zgodnego formatu H5P, manifestu ani zależności w istniejącej strukturze kursu; poniżej komplet treści, nie działający pakiet.
+
+1. P1 i P2 mają F = 4, ale różne T. **Ta sama F, różna ilość całkowita – poprawnie.** Obie F wzrosły – błędnie: pozostają 4. Pula B jest F – błędnie: odrębne zbiory.
+2. B1 i B2 mają fT4, różne metody. **Zachować odrębne metody – poprawnie.** Wyniki równoważne bez weryfikacji – błędnie: brak informacji. To T4 całkowita – błędnie: skrót jest inny.
+3. C4 jest kopią C2 w T3. Co opisuje? **Dane z T2 udostępnione ponownie – poprawnie.** Nowe pobranie T3 – błędnie: brak nowego pobrania. Aktualną odpowiedź kliniczną – błędnie: kopia nie jest oceną.
+4. D3 opisuje gwałtowne pogorszenie. Priorytet? **Natychmiastowa profesjonalna pomoc.** Najpierw zakres fT4 – błędnie: nie opóźniać. Wyjaśnić przyczynę na podstawie TSH – błędnie: brak kompetentnej oceny.
+
+Alternatywa tekstowa: prowadzący odczytuje pytania i opcje bez oznaczenia klucza przed wyborem; uczestnik odpowiada tekstem lub wskazaniem, stosuje się tę samą punktację i feedback. Nie wymaga odsłuchu, filmu, kolorów lub obrazu. Nie testowano importu.
+
+#### 9. Źródła i materiały multimedialne
+
+- [7.9.3.1a] American Thyroid Association, [2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum](https://journals.sagepub.com/doi/full/10.1177/10507256261445624), 2026, EN, publikacja towarzystwa; źródło znaczenia metod i właściwych zakresów odniesienia. Bez przenoszenia wskazań leczniczych.
+- [7.9.3.1b] [Pregnancy disrupts the accuracy of automated fT4 immunoassays](https://pubmed.ncbi.nlm.nih.gov/36219545/), 2022, EN, pierwotne badanie porównawcze Amsterdam UMC, publiczny abstrakt; zależność metody i kontekstu białek wiążących.
+- [7.9.3.1c] [FT4 immunoassays may display a pattern during pregnancy similar to the equilibrium dialysis ID-LC/tandem MS candidate reference measurement procedure](https://pubmed.ncbi.nlm.nih.gov/20510682/), 2010, EN, pierwotne badanie porównawcze, publiczny abstrakt; złożoność porównywalności oznaczeń.
+- Medmastery, Tracy Tylee (University of Washington), [Examining abnormal thyroid function during pregnancy](https://www.youtube.com/watch?v=3srhQfWbe-0), 27.02.2018, EN, starszy materiał edukacyjny komercyjnego wydawcy dotyczący fizjologii i kontekstu oznaczeń; nie źródło aktualnych zaleceń. Publiczna strona, licencja niepotwierdzona.
+- CHA Medical Center (Korea), Park Hee-jin i Kim Won-jin, [Prenatal Class Lesson 16: Thyroid dysfunction during pregnancy](https://www.youtube.com/watch?v=KGQNJmxvZfU), 05.01.2021, koreański kanał, metadane EN, języka audio nie sprawdzono; edukacyjny kontekst zmian hormonalnych. Publiczny link, licencja niepotwierdzona.
+- Ewa Wierzbowska, [Choroby tarczycy a ciąża. Planowanie dziecka przy niedoczynności lub nadczynności tarczycy](https://www.youtube.com/watch?v=zIScG-RXQNQ), PL, 2021 według metadanych wyszukiwarki (dokładna data niepotwierdzona), wywiad ekspercki; wyłącznie język kontekstu czasu i historii, nie aktualne wskazania do leczenia. Publiczna strona, licencja niepotwierdzona.
+
+Linki i publiczne metadane zweryfikowano 26.12.2026. Nagrania nie zostały odtworzone, nie potwierdzono napisów, dostępu regionalnego ani praw do ponownego użycia. Nie kopiujemy grafik, nagrań, muzyki i materiałów klinicznych. Tabele, papierowe modele i schemat opracowano samodzielnie. Wymagana niezależna specjalistyczna recenzja przed użyciem dydaktycznym.
+
+
 ## 7.9.4. Po porodzie: historia krwawienia, przysadka i elektrolity
 
 Zespół Sheehana jest jednym z możliwych rozpoznań przy niedoczynności przysadki po powikłanym krwotokiem porodzie. W wywiadzie rozdziel: informację o krwotoku lub wstrząsie i jej źródło, czas narastania osłabienia oraz zgłoszone trudności z rozpoczęciem laktacji. Sam problem z laktacją ma wiele możliwych przyczyn i nie rozpoznaje zespołu. Historyczna seria kliniczna z Kostaryki wskazuje, że wystąpienie laktacji nie wykluczało rozpoznania [7]; obserwacja z wybranej grupy pacjentek nie dostarcza częstości dla obecnej populacji w Polsce. Ostry stan i niestabilność wymagają oceny niezależnie od tego, czy dostępna jest pełna historia porodu.
