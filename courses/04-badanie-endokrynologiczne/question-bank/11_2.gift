@@ -1,0 +1,71 @@
+::ENDO_11_02_01_OGRANICZENIE::Który etap ma najmniejszą nominalną pojemność w A0? {
+=B#B ma 3 karty na okres wobec 6 i 5.
+~A#A ma pojemność 6.
+~C#C ma pojemność 5.
+}
+
+::ENDO_11_02_02_ROZRUCH::Ile kart opuszcza C podczas pierwszego okresu A0? {
+=0#Karty muszą przejść poprzednie etapy w innych okresach.
+~5#To nominalna pojemność C, nie faktyczne wyjście.
+~3#To nominalna pojemność B, nie wyjście w T1.
+}
+
+::ENDO_11_02_03_A1::Jaki jest maksymalny stan bufora A–B w A1? {
+=9 kart#Po T2 wcześniejsze 8 plus 4 minus 3 daje 9.
+~8 kart#To stan po T1, nie maksimum.
+~12 kart#B ukończyło już trzy przed maksymalnym stanem.
+}
+
+::ENDO_11_02_04_SREDNIA::Jaki jest średni czas ukończenia C w stanowisku B? {
+=3,75 okresu#Suma 30 kartookresów podzielona przez 8 kart.
+~6 okresów#To średnia do publikacji w S.
+~10 okresów#Nie sumujemy momentów grup bez wag.
+}
+
+::ENDO_11_02_05_PUBLIKACJA::Ile kart udostępniono do T3 w scenariuszu S? {
+=0#Wszystkie zostają udostępnione dopiero w T6.
+~4#Cztery są dostępne w R, nie S.
+~8#Osiem jest dostępne w S dopiero w T6.
+}
+
+::ENDO_11_02_06_WIERSZE::Ile odrębnych zdarzeń B jest w tabeli C? {
+=5#Jest sześć wierszy, ale p1 występuje jako kopia.
+~6#To liczba wierszy.
+~4#To liczba kart, nie zdarzeń.
+}
+
+::ENDO_11_02_07_WYJSCIA::Ile różnych kart ukończyło C w tabeli C? {
+=3#X1 X3 X4 ukończyły C.
+~4#X2 do końca okna nie opuściła C.
+~5#To liczba zdarzeń B.
+}
+
+::ENDO_11_02_08_X2::Co wiadomo o pełnym czasie obiegu X2? {
+=Nie jest znany#Nie ma wyjścia C do końca okna ani czasów wejścia i zamknięcia.
+~Wynosi dwa okresy#Dwa wpisy o czynnościach nie są czasem.
+~Wynosi zero#Brak wyjścia nie oznacza zerowego czasu.
+}
+
+::ENDO_11_02_09_OKNO::Ile kart pozostaje w układzie po T4 w rozgrzewce? {
+=6#Dwanaście weszło, sześć wyszło.
+~0#Układ opróżnia się dopiero po T6.
+~9#To stan po T3.
+}
+
+::ENDO_11_02_10_L::Jaki jest średni stan kart przez pierwsze cztery okresy D? {
+=11,25 kart#Suma 45 kartookresów podzielona przez cztery.
+~5,25 kart#To część średniego stanu przypadająca na ukończone karty.
+~6 kart#To stan końcowy, nie średni w czasie.
+}
+
+::ENDO_11_02_11_CZESC::Ile kartookresów wniosły karty nadal pozostające po T4? {
+=24#Sześć kart przebywało cztery okresy.
+~21#To czas ukończonych kart.
+~45#To całkowita suma czasu wszystkich kart.
+}
+
+::ENDO_11_02_12_JEDNOSTKA::Co opisuje iloczyn tempa wyjścia w czterech okresach i średniego czasu ukończonych kart w D? {
+=Część średniego stanu przypadającą na ukończone karty#Niezakończone karty wniosły dodatkowy czas.
+~Pełny średni stan całego układu#Brakuje czasu kart nieukończonych.
+~Nominalną pojemność C#To iloczyn dwóch miar obserwowanych, nie nominalna pojemność.
+}

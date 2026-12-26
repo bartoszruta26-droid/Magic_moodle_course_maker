@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="tit des">
+<title id="tit">Kolejka i czas obiegu papierowych kart</title>
+<desc id="des">Trzy stacje A, B i C o nominalnych pojemnościach 6, 3 i 5. Bufor A–B po okresach 1–6: 6 9 6 3 0 0. Wyjścia: 0 0 3 3 3 3. Stan na początku okresów: 12 12 12 9 6 3, suma 54 kartookresy. Wszystkie karty fikcyjne.</desc>
+<rect width="900" height="510" fill="#eff4fa"/>
+<text x="24" y="34" font-family="sans-serif" font-size="21" font-weight="bold" fill="#123046">Papierowa linia i cztery ujęcia</text>
+<g font-family="sans-serif" font-size="16" fill="#123046">
+<rect x="22" y="54" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="82" font-weight="bold">A. Pojemność stacji</text>
+<rect x="53" y="114" width="90" height="77" fill="#cfe4fc" stroke="#123046"/><text x="76" y="143">A: 6</text><text x="64" y="176">kart/okres</text>
+<rect x="184" y="114" width="90" height="77" fill="#fbe8b6" stroke="#123046"/><text x="208" y="143">B: 3</text><text x="195" y="176">kart/okres</text>
+<rect x="315" y="114" width="90" height="77" fill="#d0eddd" stroke="#123046"/><text x="338" y="143">C: 5</text><text x="326" y="176">kart/okres</text>
+<path d="M143 152 H181 l-10 -6 m10 6 l-10 6 M274 152 H312 l-10 -6 m10 6 l-10 6" fill="none" stroke="#123046" stroke-width="3"/>
+<rect x="462" y="54" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="82" font-weight="bold">B. Stan bufora A–B po okresie</text>
+<g fill="#e1a74f" stroke="#123046"><rect x="500" y="150" width="40" height="54"/><rect x="556" y="123" width="40" height="81"/><rect x="612" y="150" width="40" height="54"/><rect x="668" y="177" width="40" height="27"/></g>
+<path d="M490 204 H849" fill="none" stroke="#123046"/>
+<text x="512" y="143">6</text><text x="569" y="116">9</text><text x="626" y="143">6</text><text x="680" y="170">3</text><text x="737" y="196">0</text><text x="794" y="196">0</text>
+<text x="512" y="226">1</text><text x="569" y="226">2</text><text x="626" y="226">3</text><text x="682" y="226">4</text><text x="737" y="226">5</text><text x="794" y="226">6</text>
+<rect x="22" y="264" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="292" font-weight="bold">C. Faktyczne wyjścia</text>
+<g fill="#71ad91" stroke="#123046"><rect x="164" y="349" width="40" height="64"/><rect x="220" y="349" width="40" height="64"/><rect x="276" y="349" width="40" height="64"/><rect x="332" y="349" width="40" height="64"/></g>
+<path d="M40 413 H408" fill="none" stroke="#123046"/>
+<text x="64" y="405">0</text><text x="120" y="405">0</text><text x="176" y="342">3</text><text x="232" y="342">3</text><text x="288" y="342">3</text><text x="344" y="342">3</text>
+<text x="64" y="437">1</text><text x="120" y="437">2</text><text x="176" y="437">3</text><text x="232" y="437">4</text><text x="288" y="437">5</text><text x="344" y="437">6</text>
+<rect x="462" y="264" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="292" font-weight="bold">D. Stan na początku okresów</text>
+<g fill="#a8bfdb" stroke="#123046"><rect x="500" y="323" width="40" height="90"/><rect x="556" y="323" width="40" height="90"/><rect x="612" y="323" width="40" height="90"/><rect x="668" y="346" width="40" height="67"/><rect x="724" y="368" width="40" height="45"/><rect x="780" y="390" width="40" height="23"/></g>
+<text x="508" y="317">12</text><text x="564" y="317">12</text><text x="620" y="317">12</text><text x="681" y="340">9</text><text x="737" y="363">6</text><text x="793" y="385">3</text>
+<text x="490" y="438">54 kartookresy / 6 = 9 kart średnio</text>
+<text x="22" y="485">Pojemność ≠ stan bufora ≠ wyjście ≠ czas pobytu.</text>
+</g>
+</svg>
