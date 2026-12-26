@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Historia abstrakcyjnej reprezentacji</title>
+<desc id="desc">Źródła A B C i B A C są różne, lecz uproszczenie obu to X X C. Odwracalny zapis 2X 1C odczytuje się jako X X C, nie przywracając rozróżnienia A B. Papierowy model, nie obraz medyczny.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="84" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="36" y="37" font-size="26" font-weight="bold" fill="#fff">Odwracalny ostatni zapis ≠ odzyskane źródło</text>
+<text x="36" y="64" font-size="17" fill="#fff">Fikcyjne symbole na papierze • bez danych medycznych</text>
+<g stroke="#71839a" stroke-width="2" fill="#fff"><rect x="36" y="112" width="432" height="100" rx="14"/><rect x="492" y="112" width="432" height="100" rx="14"/></g>
+<g font-size="22" font-weight="bold"><text x="56" y="150">Źródło S1: A B C</text><text x="512" y="150">Źródło S2: B A C</text></g>
+<g font-size="18"><text x="56" y="181">Inna kolejność A/B</text><text x="512" y="181">Ta sama liczba znaków</text></g>
+<g stroke="#183c62" stroke-width="3" fill="none"><path d="M252 212 L252 244 L480 244 L480 272"/><path d="M708 212 L708 244 L480 244"/><path d="M472 262 L480 272 L488 262"/></g>
+<rect x="180" y="275" width="600" height="95" rx="12" fill="#e1edef" stroke="#71839a" stroke-width="2"/>
+<text x="202" y="313" font-size="24" font-weight="bold">Uproszczenie U: X X C</text><text x="202" y="342" font-size="18">Nie wiadomo, gdzie wcześniej było A, a gdzie B.</text>
+<path d="M480 370 L480 409 M472 399 L480 409 L488 399" fill="none" stroke="#183c62" stroke-width="3"/>
+<rect x="180" y="412" width="600" height="91" rx="12" fill="#fff" stroke="#71839a" stroke-width="2"/>
+<text x="202" y="449" font-size="24" font-weight="bold">Zapis R: 2X, 1C → odczyt X X C</text>
+<text x="202" y="479" font-size="18">Odtworzono U, nie pełne S1 lub S2.</text>
+<rect x="36" y="536" width="888" height="68" rx="12" fill="#183c62"/>
+<text x="56" y="564" font-size="21" font-weight="bold" fill="#fff">Porównanie z wejściem i historia źródła są niezależne.</text>
+<text x="56" y="588" font-size="17" fill="#fff">Brak dokumentacji wcześniejszego etapu nie dowodzi jego bezstratności.</text>
+</g></svg>
