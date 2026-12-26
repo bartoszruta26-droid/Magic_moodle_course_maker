@@ -1,61 +1,90 @@
 # 6.1.7. Edukacja pacjenta/klienta
 
-*Rozdział szczegółowy (podrozdział) tematu 6.1 — Pojęcie masażu prozdrowotnego*
+*Rozdział szczegółowy tematu 6.1 — Pojęcie masażu prozdrowotnego*
 
-## Dlaczego to ważne
+> Projekt dydaktyczny do niezależnej recenzji klinicznej, prawnej i metodycznej. Materiał nie stanowi programu nadającego kwalifikację MED.10. Zgodnie z [informacją MEN o zawodzie technik masażysta](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14) [1] kwalifikacji nie można uzyskać przez kwalifikacyjny kurs zawodowy ani egzamin eksternistyczny. Ćwiczenia dotyczą wyłącznie fikcyjnych kart i komunikacji, bez wykonywania zabiegów, rozpoznawania choroby lub samodzielnego doboru leczenia.
 
-Promocja zdrowia i edukacja pacjenta: przekaz 3 informacji max. na wizytę (respekt, zrozumienie, zapamiętanie), materiały piśmienne, demonstracja ćwiczeń domowych, nawyki (nawodnienie, ergonomia, aktywność 150 min/tydz. wg WHO). Masażysta jako doradca stylu życia— nie moralizator; sprawiedliwość: ta sama jakość edukacji dla każdego, niezależnie od statusu.
+## 1. Promocja zdrowia i granice edukacji
 
-Promocja zdrowia wg Karty Ottawskiej (WHO 1986): proces umożliwiający ludziom zwiększenie kontroli nad swoim zdrowiem — zdrowa polityka publiczna, przyjazne środowiska, wzmocnienie społeczności, reorientacja usług, zdrowe wybory osobiste. Profilaktyka masażysty: pierwszorzędowa (edukacja ergonomii, aktywności, snu), wtórna (wczesne wykrywanie czerwonych flag → skierowanie), trzeciorzędowa (zapobieganie powikłaniom unieruchomienia, przykurczom, obrzękom limfatycznym, odleżynom). Narzędzia: materiały piśmienne, demonstracja ćwiczeń, follow-up w ramach regulaminu; 3 max. przekazy na wizytę (respekt, zrozumienie, zapamiętanie).
+[Karta Ottawska WHO](https://www.who.int/publications/i/item/ottawa-charter-for-health-promotion) [2] wskazuje, że promocja zdrowia dotyczy nie tylko wyborów jednostki, ale również warunków społecznych, środowiska i dostępu do informacji. W gabinecie masażu zastosowanie tej perspektywy oznacza poszanowanie podmiotowości człowieka i unikanie obwiniania go za okoliczności, nad którymi nie ma kontroli. Omawiamy zagadnienia ogólne, np. znaczenie dostępnych warunków pracy, odpoczynku i rzetelnej informacji. Działania profilaktyczne nie są obietnicą zapobiegania wszystkim chorobom. Nie można również rozpoznać choroby na podstawie pojedynczego objawu albo na podstawie reakcji na masaż.
 
-## Rozwinięcie zagadnienia
+W polskim prawie zakres czynności zawodowych technika masażysty określa m.in. [rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r., Dz.U. 2025 poz. 626, załącznik 12](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=29) [3]. Należy odczytywać szczegółowe warunki poszczególnych czynności. Wykaz uwzględnia m.in. naukę ćwiczeń w określonym kontekście wskazań, przeciwwskazań lekarskich, stanu pacjenta i zaleceń fizjoterapeuty. Nie oznacza to dowolnego dobierania ćwiczeń leczniczych przez uczestnika kursu. W razie wątpliwości potrzebna jest właściwa konsultacja. Edukacja ogólna nie jest diagnozowaniem, przepisywaniem terapii ani samodzielną zmianą planu leczenia.
 
-Promocja zdrowia wg Karty Ottawskiej (WHO 1986): proces umożliwiający ludziom zwiększenie kontroli nad swoim zdrowiem — zdrowa polityka publiczna, przyjazne środowiska, wzmocnienie społeczności, reorientacja usług, zdrowe wybory osobiste. Profilaktyka masażysty: pierwszorzędowa (edukacja ergonomii, aktywności, snu), wtórna (wczesne wykrywanie czerwonych flag → skierowanie), trzeciorzędowa (zapobieganie powikłaniom unieruchomienia, przykurczom, obrzękom limfatycznym, odleżynom). Narzędzia: materiały piśmienne, demonstracja ćwiczeń, follow-up w ramach regulaminu; 3 max. przekazy na wizytę (respekt, zrozumienie, zapamiętanie).
+### 1.1. Cele kształcenia
 
-## Istota zagadnienia — ujęcie systematyczne
+Po wykonaniu ćwiczeń student powinien odróżniać informację ogólną od indywidualnego zalecenia medycznego, określać granice swojej roli, komunikować niepewność, proponować dostępne formy wyjaśnień i dokumentować przekazaną informację bez ujawniania zbędnych danych. W ocenie bierze się pod uwagę argument, formę komunikacji i bezpieczeństwo. Nie bada się gotowości do wykonywania zawodu ani nie wystawia poświadczenia uprawnień.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## 2. Pracownia A — cel rozmowy i właściwa informacja
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Wprowadzenie do zajęć obejmuje trzy krótkie zasady: zapytać o potrzebę, wybrać wiarygodne źródło i sprawdzić, czy rozmówca otrzymał zrozumiałą odpowiedź. Trzy zasady są propozycją organizacji, nie przepisem określającym maksymalną liczbę informacji w rzeczywistej wizycie. W rzeczywistej sytuacji należy uwzględniać złożoność i pilność. Nie można pomijać ważnych informacji tylko po to, aby zmieścić się w arbitralnym limicie.
 
-## Metodyka postępowania — krok po kroku
+| Fikcyjna karta | Cel rozmowy | Odpowiedź w granicach roli |
+| --- | --- | --- |
+| A1 | Osoba pyta o ogólne znaczenie odpoczynku w pracy | Wskazać wiarygodne źródło publiczne; nie przepisywać leczenia. |
+| A2 | Klient chce ustalić przyczynę nowego bólu | Nie stawiać rozpoznania z tej karty, wskazać właściwą konsultację odpowiednią do sytuacji. |
+| A3 | Rozmówca oczekuje gwarancji wyleczenia | Wyjaśnić ograniczenia i nie składać gwarancji. |
+| A4 | Osoba prosi o zmianę wcześniejszych zaleceń specjalisty | Nie modyfikować ich samodzielnie; właściwy zespół powinien rozstrzygnąć pytanie. |
+| A5 | Osoba nie czyta małego druku | Uzgodnić dostępną formę informacji, nie oceniać zdolności rozumienia. |
+| A6 | Osoba nie chce rozmawiać o dodatkowych tematach | Uszanować decyzję; w sytuacji zagrożenia zapewnić właściwą pomoc. |
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Dla każdej karty zapisz jedno neutralne pytanie uzupełniające oraz jedno zdanie odróżniające informację od rozstrzygnięcia klinicznego. Obserwator wskazuje, czy student określił, czego nie wie. W A2 nie szkolimy się w przeprowadzaniu testów i nie proponujemy zabiegów. Nie prosimy uczestników o opis własnych dolegliwości. W A4 nie próbujemy odtwarzać treści indywidualnego planu bez jego właściwego źródła.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 3. Pracownia B — sprawdzanie zrozumienia bez egzaminowania osoby
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+[AHRQ, Teach-Back, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) [4] omawia metodę pozwalającą sprawdzić jasność przekazu przez odtworzenie informacji własnymi słowami. Jeśli słuchacz nie potrafi odtworzyć jej znaczenia, zadaniem osoby przekazującej jest poprawienie wyjaśnienia. Nie jest to miara inteligencji ani samodzielności klinicznej. W kursie ćwiczenie dotyczy treści organizacyjnych, bez rzeczywistych instrukcji ruchowych, lekowych i zabiegowych.
 
-## Najczęstsze błędy początkujących
+~~~mermaid
+flowchart TD
+ A[Ustal potrzebę informacji] --> B[Sprawdź źródło i zakres]
+ B --> C[Wyjaśnij jasno]
+ C --> D{Czy sens został odtworzony?}
+ D -->|Nie| E[Zmień sposób wyjaśnienia]
+ E --> D
+ D -->|Tak| F[Uzgodnij dalszy krok]
+~~~
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Opis alternatywny: rozpoznaj potrzebę, sprawdź źródło oraz zakres roli, wyjaśnij informację i sprawdź zrozumienie. Jeżeli przekaz jest niejasny, popraw go. W razie zagrożenia pilna pomoc ma pierwszeństwo, niezależnie od stanu diagramu.
 
-## Pytania utrwalające
+W parach jedna osoba otrzymuje fikcyjną informację o miejscu, gdzie znajduje się zatwierdzony materiał edukacyjny. Druga ma wyjaśnić, jak go odnaleźć, a następnie poprosić o odtworzenie istotnego kroku. W drugiej rundzie prowadzący zmienia dostępność materiału: użytkownik nie ma Internetu lub nie czyta drobnego druku. Student proponuje inną formę, zachowując sens przekazu. Zadanie nie polega na ocenianiu osoby za szybkość odpowiedzi. Nie wymaga ujawniania danych zdrowotnych.
 
-1. Omów mechanizmy leżące u podstaw: Edukacja pacjenta/klienta. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+[H5P — Edukacja bez obietnic](../h5p/6_1_7_mapa_edukacji.h5p) zawiera klikaną infografikę, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: cel, źródło, język, sprawdzenie zrozumienia. Pakiet content-only wymaga bibliotek z manifestu; import i rzeczywiste odtwarzanie Moodle pozostają otwarte. Uzupełnia warsztat, nie zastępuje zajęć praktycznych pod fachowym nadzorem.
 
-## Słowniczek minimalny
+## 4. Pracownia C — dokumentacja i rozróżnienie wyników
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+Na fikcyjnej karcie zapisano, że materiał przekazano dwunastu z piętnastu zaplanowanych kontaktów, odbiór potwierdzono w dziewięciu, a zrozumienie sprawdzono w sześciu z tych dziewięciu. Wynik obliczamy oddzielnie dla poszczególnych etapów:
 
----
+| Wskaźnik | Rachunek |
+| --- | --- |
+| Materiał przekazany wśród wszystkich kontaktów | 12/15 = 80% |
+| Potwierdzony odbiór wśród przekazań | 9/12 = 75% |
+| Sprawdzenie zrozumienia wśród potwierdzonych odbiorów | 6/9 ≈ 66,7% |
+| Udokumentowane sprawdzenie wśród wszystkich kontaktów | 6/15 = 40% |
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Są to fikcyjne liczby czynności, nie unikalnych osób ani pomiar skuteczności zabiegów. Brak potwierdzenia nie dowodzi odmowy, a potwierdzenie zrozumienia nie dowodzi wykonania czynności. Wpis powinien odróżniać informację udostępnioną od odtworzonego rozumienia i od późniejszego wyniku. Nie należy zapisywać rozpoznań, które nie zostały ustalone przez właściwego specjalistę.
+
+### 4.1. Karta informacji, a nie karta rozpoznania
+
+W tym zadaniu student otrzymuje niepełny zapis: „omówiono zalecenia”. Brakuje informacji o tym, czego dotyczyło wyjaśnienie, skąd pochodziło, czy odbiorca miał dostęp do materiału i czy poprosił o kolejne wyjaśnienie. Kursant nie może uzupełnić rzeczywistych niewiadomych na podstawie domysłu. Zamiast tego tworzy pusty model formularza i zaznacza osobno dane do ustalenia. W fikcyjnym formularzu powinny znajdować się: rodzaj informacji, identyfikator i data źródła, forma przekazu, potwierdzenie odbioru, zapis niejasności i uzgodniony kolejny krok. Nie wpisuj nazwisk ani informacji medycznych. W rzeczywistej praktyce zakres informacji i zasady dokumentacji należy ustalić według rodzaju świadczenia i obowiązujących przepisów.
+
+Przygotuj trzy zapisy modelowe. Pierwszy: udostępniono wykaz publicznych źródeł informacji, bez potwierdzenia ich odczytu. Drugi: osoba otrzymała dostępną wersję materiału i poprawnie odtworzyła, gdzie go znaleźć. Trzeci: zgłoszono niejasność w treści dotyczącej indywidualnego planu; pytanie wymaga ustalenia z właściwym specjalistą. Żaden zapis nie stanowi rozpoznania ani kwalifikacji do masażu. W porównaniu kart należy wskazać, która czynność została wykonana, a która pozostaje niepotwierdzona. Obserwator przyznaje po jednym punkcie za rozróżnienie stanu informacji, braków i odpowiedzialności.
+
+### 4.2. Pracownia D — analiza języka reklamy
+
+Dwie fikcyjne ulotki dotyczą tego samego rodzaju usługi. Pierwsza zawiera sformułowanie o gwarantowanym efekcie zdrowotnym, druga opisuje ogólny cel oraz wskazuje ograniczenia informacji. Student podkreśla twierdzenia wymagające dowodów, a nie obietnice reklamowe. Jeśli ulotka powołuje się na wytyczne WHO, sprawdza, czy dokument faktycznie dotyczy tego rodzaju usługi i przedmiotu twierdzenia. Sama obecność nazwy organizacji nie potwierdza skuteczności metody. 
+
+W drugiej rundzie prowadzący podaje zdanie, że po rozmowie liczba pytań osoby zmniejszyła się. Przyczyną może być lepsze wyjaśnienie, ale także brak czasu, niezrozumienie, zmęczenie lub niechęć do dalszego kontaktu. Nie wybieramy przyczyny bez danych. Zadaniem kursanta jest zaproponowanie neutralnej możliwości ponownego zadania pytania i sprawdzenia dostępności materiału. Jeżeli rozmówca tego nie chce, decyzję należy uszanować. Nie przedstawiamy odmowy jako braku troski o własne zdrowie.
+
+## 5. Zaliczenie i najczęstsze błędy
+
+Zaproponowana punktacja: po 0–2 punkty za rozpoznanie celu, jakość źródła, język informacji i poszanowanie granic roli, cztery punkty za rachunki. Błędem krytycznym jest proponowanie samodzielnej zmiany leczenia, gwarantowanie wyleczenia, wymuszanie zgody lub opóźnianie pomocy w sytuacji nagłej. Student powtarza wówczas zadanie na nowej fikcyjnej karcie po omówieniu błędu. Nie symulujemy wykonania zabiegu, nie określamy parametrów dotyku i nie zastępujemy kwalifikacji klinicznej listą pytań. 
+
+## Źródła
+
+1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14). PL.
+2. WHO. [Ottawa Charter for Health Promotion](https://www.who.int/publications/i/item/ottawa-charter-for-health-promotion). 1986, EN.
+3. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. [Dz.U. 2025 poz. 626, załącznik 12](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=29). PL.
+4. AHRQ. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). EN.
+
+Dostęp 26.12.2026. Odsyłacze bez reprodukcji chronionego materiału; ćwiczenia i grafika H5P autorskie. Stan: materiał w rozbudowie, niezależna weryfikacja kliniczna, prawna i Moodle pozostaje otwarta.
 
 <!-- subch-v2 -->
