@@ -28,7 +28,7 @@ Po ukończeniu rozdziału uczestnik powinien umieć:
 4. Zebrać opis fazy przedzdarzeniowej, samego zdarzenia i okresu powrotu do stanu wyjściowego.
 5. Prawidłowo zapytać o pozycję ciała, sytuację, objawy zwiastunowe, kolor skóry, ruchy, oddychanie, uraz, przygryzienie języka i czas trwania epizodu.
 6. Rozpoznać cechy zwiększające prawdopodobieństwo napadu padaczkowego, omdlenia odruchowego, hipotensyjnego lub kardiogennego, nie traktując ich jako pojedynczych testów rozstrzygających.
-7. Uwzględnić klasyfikację napadów według ILAE, w tym początek ogniskowy, uogólniony i nieznany oraz zachowaną lub zaburzoną świadomość w napadach ogniskowych.
+7. Uwzględnić klasyfikację napadów ILAE 2025, cztery główne klasy oraz ocenę świadomości i reaktywności, z wyraźnym oznaczeniem brakujących danych.
 8. Odróżnić napad padaczkowy od ostrego napadu objawowego związanego z zaburzeniem metabolicznym, toksycznym, zakaźnym lub ostrym uszkodzeniem mózgu.
 9. Zebrać dane o wcześniejszych epizodach, czynnikach prowokujących, lekach, substancjach, chorobach serca i neurologicznych oraz obciążeniach rodzinnych.
 10. Rozpoznać czerwone flagi wymagające pilnej oceny medycznej.
@@ -245,23 +245,13 @@ W dokumentacji należy zapisać, czy:
 
 Nie należy używać określenia „padaczka” jako synonimu każdego epizodu drgawkowego.
 
-### 4.3. Klasyfikacja ILAE – początek napadu
+### 4.3. Klasyfikacja ILAE – aktualizacja 2025
 
-Klasyfikacja operacyjna ILAE z 2017 r. rozróżnia:
-- napady o początku ogniskowym;
-- napady o początku uogólnionym;
-- napady o początku nieznanym.
+[ILAE 2025](https://www.ilae.org/guidelines/definition-and-classification/updated-classification-of-epileptic-seizures-2025) [13] aktualizuje klasyfikację z 2017 r. [3,4,11]. Zmiany obejmują cztery główne klasy: ogniskową, uogólnioną, nieustaloną (czy ogniskowa, czy uogólniona) oraz niesklasyfikowaną. W starszej dokumentacji można spotkać określenia dotyczące początku napadu; trzeba odnotować wersję klasyfikacji, a nie automatycznie przypisywać nowe rozpoznanie. W 2025 r. odróżniono klasyfikatory od deskryptorów oraz podkreślono chronologiczny opis semiologii. Klasyfikacja dotyczy napadów padaczkowych, nie uzasadnia uznania każdego epizodu napadowego za padaczkowy.
 
-Jeżeli początek nie był obserwowany, należy to uczciwie zaznaczyć. Brak danych nie upoważnia do arbitralnego przypisania początku ogniskowego lub uogólnionego.
+### 4.4. Świadomość i reaktywność w aktualizacji ILAE 2025
 
-### 4.4. Świadomość w napadach ogniskowych
-
-W napadach ogniskowych można opisać:
-- zachowaną świadomość;
-- zaburzoną świadomość;
-- świadomość nieustaloną, gdy dane są niewystarczające.
-
-Zachowana świadomość oznacza świadomość siebie i otoczenia podczas napadu, nawet jeżeli pacjent nie może wykonać ruchu lub mówić. Zaburzenie świadomości w dowolnym momencie napadu ogniskowego wpływa na klasyfikację. Należy oddzielić niemożność ruchu, afazję lub niedowład od rzeczywistego braku świadomości.
+W klasach ogniskowej i nieustalonej stan świadomości (zachowany lub zaburzony) stanowi klasyfikator, definiowany operacyjnie przez ocenę świadomości zdarzenia (ang. awareness) i reaktywności [13,14]. Przy nieustalonym stanie świadomości pozostaje się przy odpowiedniej klasie nadrzędnej, bez określania podklasy. Wywiad powinien oddzielać pamięć zdarzenia od obserwowanej reakcji oraz uwzględniać możliwe ograniczenia ruchowe i językowe. Sam brak odpowiedzi słownej nie rozstrzyga o stanie świadomości. Nie dokonujemy klasyfikacji klinicznej w fikcyjnych ćwiczeniach.
 
 ### 4.5. Początkowa manifestacja a najbardziej widoczny objaw
 
@@ -1667,6 +1657,21 @@ Młody mężczyzna opisuje krótkie osłabienie mięśni twarzy i kolan podczas 
 
 ---
 
+### 26.A. Pracownia dokumentacyjna: chronologia i brak potwierdzenia
+
+[NICE NG217, 1.2.1–1.2.6](https://www.nice.org.uk/guidance/ng217/chapter/diagnosis-and-assessment-of-epilepsy) [2] uwzględnia relację świadków i dostępne nagrania, a jednocześnie wskazuje, że EEG nie służy wykluczaniu padaczki. [ILAE 2025, tabela 3](https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf#page=14) [14] zestawia zmianę terminologii i znaczenie chronologii. Analizujemy wyłącznie fikcyjne opisy. Nie wykonujemy żadnych prób, nie wywołujemy zdarzeń i nie tworzymy nagrań rzeczywistych osób.
+
+| Karta | Dane w fikcyjnym opisie | Oczekiwana dokumentacja |
+| --- | --- | --- |
+| C1 | Nagranie zaczyna się po zauważeniu ruchów | Pierwsza widoczna manifestacja, wcześniejsza faza nieustalona. |
+| C2 | Świadek opisuje brak odpowiedzi słownej; innych reakcji nie sprawdzono | Opisać znany fakt, nie klasyfikować całej świadomości. |
+| C3 | Osoba pamięta fragment przed zdarzeniem i kolejny po nim | Nie utożsamiać luki pamięci z potwierdzoną utratą świadomości. |
+| C4 | Dwa opisy różnią się co do czasu rozpoczęcia | Zapisać oba źródła i rozbieżność. |
+| C5 | W poprzednim raporcie użyto terminologii z 2017 r. | Odnotować wersję; nie zmieniać dokumentacji klinicznej bez właściwej oceny. |
+| C6 | Podczas fikcyjnej rozmowy pojawia się informacja o nowym braku reakcji i nieprawidłowym oddechu | W rzeczywistym zagrożeniu natychmiastowa pomoc zgodnie z BLS i dyspozytorem; nie czekać na wypełnienie karty. |
+
+[H5P: cztery pola wywiadu napadowego](h5p/02_07_chronologia_zdarzenia.h5p) — klikana infografika, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: przed zdarzeniem, w trakcie, po zdarzeniu, braki i źródła; tabela scenariuszy C1–C6. Content-only; sprawdzono strukturę archiwum, test Moodle i niezależna recenzja kliniczna pozostają otwarte. 
+
 ## 27. Pytania kontrolne
 
 1. Czym różni się świadomość od reaktywności?
@@ -1678,8 +1683,8 @@ Młody mężczyzna opisuje krótkie osłabienie mięśni twarzy i kolan podczas 
 7. Dlaczego krótkie ruchy kończyn mogą wystąpić w omdleniu?
 8. Jakie znaczenie ma przygryzienie bocznej powierzchni języka?
 9. Jakie cechy sugerują omdlenie sercowe?
-10. Jak klasyfikuje się napady według początku w klasyfikacji ILAE?
-11. Co oznacza napad o początku nieznanym?
+10. Jakie cztery klasy wyróżnia aktualizacja ILAE 2025 i czym różni się klasyfikator od deskryptora?
+11. Jak rozróżnić klasę nieustaloną (czy ogniskowa, czy uogólniona) od braku potwierdzenia, że zdarzenie było napadem padaczkowym?
 12. Dlaczego prawidłowe rutynowe EEG nie wyklucza padaczki?
 13. Kiedy napad toniczno-kloniczny wymaga pilnej interwencji z powodu czasu trwania?
 14. Jakie czynniki zwiększają ryzyko nawrotu po pierwszym napadzie nieprowokowanym?
@@ -1744,10 +1749,13 @@ Poniższe źródła stanowią podstawę merytoryczną rozdziału. Zalecenia nale
 12. American Academy of Neurology (AAN) i American Epilepsy Society (AES). **Management of an unprovoked first seizure in adults – evidence-based guideline.**  
     https://journals.sagepub.com/doi/full/10.5698/1535-7597-15.3.144
 
+13. International League Against Epilepsy. [Updated classification of epileptic seizures (2025)](https://www.ilae.org/guidelines/definition-and-classification/updated-classification-of-epileptic-seizures-2025). EN, dostęp 26.12.2026.
+14. ILAE. [Updated classification of epileptic seizures: position paper](https://www.ilae.org/files/dmfile/updated-classification-of-epileptic-seizures-2025.pdf), 2025, s. 5–7 i tabela 3. EN; odsyłacz do źródłowej grafiki bez reprodukcji.
+
 ### Materiały do dalszej nauki
 
-- ILAE – klasyfikacja napadów, materiały i grafiki edukacyjne:  
-  https://www.ilae.org/guidelines/definition-and-classification/operational-classification-2017
+- ILAE – aktualizacja 2025, źródłowe grafiki edukacyjne:  
+  https://www.ilae.org/guidelines/definition-and-classification/updated-classification-of-epileptic-seizures-2025
 - NICE – pełne zalecenia dotyczące pierwszego napadu i diagnostyki padaczki:  
   https://www.nice.org.uk/guidance/ng217
 - NICE – pełne zalecenia dotyczące przemijającej utraty świadomości:  
