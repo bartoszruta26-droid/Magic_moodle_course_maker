@@ -566,6 +566,133 @@ Najczęściej spotyka się:
 
 SUV nie jest bezpośrednim pomiarem liczby komórek nowotworowych ani stężenia receptora. Wartość zależy od wielu czynników technicznych i biologicznych.
 
+#### 13.1.1. 🔢 SUVmax, SUVmean, SUVpeak i SUL: definicja liczby przed porównaniem raportów
+
+**Cel:** uczestnik potrafi odróżnić maksimum, średnią całego obszaru, średnią lokalną i sposób normalizacji wartości wychwytu w dokumentacji PET. Wyjaśnia, dlaczego identyczna liczba może pochodzić z odmiennych definicji, a różnica pomiędzy liczbami nie musi opisywać zmiany biologicznej. Przećwiczy odczytywanie metadanych i formułowanie bezpiecznego przekazu do specjalisty medycyny nuklearnej. Czas przewidziany 100–120 minut z przerwą. Wszystkie tablice, liczby i raporty w warsztacie są fikcyjnymi układami papierowych pól. Nie odpowiadają rzeczywistym obrazom, wartościom SUV, rozmiarom zmian, radiofarmaceutykom ani parametrom akwizycji. Nie obsługujemy aparatury, nie dobieramy znacznika, nie wykonujemy segmentacji obrazów pacjentów, nie obliczamy parametrów klinicznych i nie ustalamy rozpoznań, leczenia ani progów odpowiedzi.
+
+##### A. Teoria: co oznacza nazwa mierzonej wielkości?
+
+PET obrazuje rozmieszczenie radioznacznika i dostarcza informacji związanych z jego właściwościami biologicznymi oraz fizycznymi. Powstały obraz ma określoną rozdzielczość i jest wynikiem pomiaru, rekonstrukcji oraz korekcji. Wartość SUV (standardized uptake value) jest znormalizowaną ilościową charakterystyką wychwytu w określonym kontekście. Nie stanowi bezpośredniego licznika komórek nowotworowych, liczby receptorów, szybkości syntezy hormonu czy ilości określonego białka. Ten sam radioznacznik może wykazywać wychwyt wynikający z różnych procesów, a wartości liczbowe zależą również od warunków pomiaru i modelu normalizacji. Nie istnieje bezpośrednie przejście od samej liczby do rozpoznania lub decyzji terapeutycznej.
+
+W literaturze medycyny nuklearnej rozróżnia się kilka rodzajów opisu SUV. SUVmax jest największą wartością w określonym obszarze, zwracając uwagę na pojedynczy element reprezentacji obrazu. SUVmean jest średnią w zdefiniowanym obszarze; jej znaczenie zależy od tego, jakie elementy zaliczono do tego obszaru. SUVpeak odnosi się do lokalnej średniej w określonym, standaryzowanym regionie, przy czym szczegóły jego definicji zależą od przyjętej metody. Nie należy utożsamiać SUVpeak z wartością maksymalną pojedynczego elementu lub średnią całej zmiany. W rzeczywistym opisie medycznym region jest przestrzenny, a jego definicję określa odpowiedni protokół. Nasze papierowe okna nie reprezentują klinicznej wielkości regionu ani standardu pomiaru peak.
+
+Każda z tych wielkości może odnosić się do innej normalizacji. W PET rozróżnia się między innymi normalizację do masy ciała oraz do beztłuszczowej masy ciała; ta druga bywa określana jako SUL. Sam skrót SUV w nagłówku nie zawsze identyfikuje całą definicję wykorzystanej liczby. Gdy porównuje się raporty, należy zachować jednocześnie nazwę miary, sposób normalizacji, opis obszaru, radioznacznik, wersję metody i datę badania. Nie uzupełniamy brakującego sposobu normalizacji, opierając się na tym, że poprzedni raport wyglądał podobnie. W ćwiczeniu nie podajemy wzorów do przeliczania wartości rzeczywistych, aktywności czy parametrów osób.
+
+| Rodzaj informacji | Co streszcza? | Czego sam nie rozstrzyga? |
+|---|---|---|
+| SUVmax | najwyższą wartość w określonym obszarze | średniej, wielkości lub jednorodności całego obszaru |
+| SUVmean | średnią wartości w określonym zbiorze | czy występuje pojedyncze ekstremum |
+| SUVpeak | lokalną średnią według określonej definicji okna | średniej wszystkich elementów i kształtu całego obszaru |
+| SUL | wynik wg normalizacji do beztłuszczowej masy ciała | zgodności z innym sposobem normalizacji bez wyjaśnienia |
+
+Rozdzielenie tych pojęć jest szczególnie ważne przy analizie zmian w czasie. Maksimum może być bardziej zależne od pojedynczego elementu, a średnia zależy silnie od definicji obszaru. Lokalna średnia uwzględnia zbiór wartości zamiast pojedynczej, lecz nie jest pozbawiona ograniczeń. Badania powtarzalności między pomiarami oraz profil QIBA dotyczący FDG PET/CT pokazują, że ilościowe wyniki mają określone warunki porównywalności i niepewność. Nie można stosować ustaleń dotyczących konkretnego profilu, populacji lub znacznika jako uniwersalnej normy dla wszystkich metod PET, a zwłaszcza dla różnych rodzajów obrazowania receptorowego. W literaturze EANM zasady ilościowego opisu FDG są przedstawiane wraz z kontekstem określonych celów medycznych. Uczestnik kursu nie przenosi ich na automatyczną klasyfikację odpowiedzi.
+
+##### B. Pierwszy warsztat – ta sama średnia nie oznacza tego samego maksimum
+
+Przygotuj trzy kartki A, B i C, z których każda przedstawia cztery równe pola abstrakcyjnej tabeli. Liczby są punktami szkolnymi, nie wartościami wychwytu, aktywności lub stężenia. Nie tworzą obrazu medycznego. Prowadzący wybiera na papierze dwa okna K1 i K2: pierwsze obejmuje pola 1–2, drugie 3–4. W realnej medycynie definicja przestrzennego regionu jest zupełnie inna; te okna służą wyłącznie ilustracji różnicy pomiędzy maksimum a średnią.
+
+| Karta | Pole 1 | Pole 2 | Pole 3 | Pole 4 |
+|---|---:|---:|---:|---:|
+| A | 12 | 2 | 2 | 4 |
+| B | 5 | 5 | 5 | 5 |
+| C | 8 | 8 | 2 | 2 |
+
+Oblicz najpierw maksimum i średnią całej kartki. Dla A maksimum wynosi 12, suma 20, średnia 5. Dla B maksimum wynosi 5, suma 20, średnia 5. Dla C maksimum wynosi 8, suma 20, średnia 5. Wszystkie trzy tablice mają tę samą średnią i różne maksima. Nie ma sprzeczności: miary streszczają inny aspekt rozkładu. Gdyby dokument zawierał wyłącznie średnią, nie odróżnimy A, B i C na jej podstawie. Gdyby dokument zawierał wyłącznie maksimum, nie odtworzymy pozostałych wartości. Dla tablicy A nie można wywnioskować, że cały zbiór ma wartość 12.
+
+Teraz oblicz lokalne średnie ustalonych okien. W A okno K1 ma średnią (12+2)/2 = 7, a K2 (2+4)/2 = 3. W B oba okna mają średnią 5. W C K1 ma średnią 8, a K2 średnią 2. Największa lokalna średnia wynosi zatem dla A 7, B 5 i C 8. Największe maksimum pojedynczego pola występuje w A, lecz największa lokalna średnia w C. W A pojedyncza wartość jest większa niż w C, natomiast oba elementy K1 w C są większe niż średnia lokalna A. Zauważ, że wybór miary zmienił kolejność kart, mimo że wszystkie mają identyczną średnią całkowitą. Nie oznacza to żadnej różnicy klinicznej, bo tablice nie odpowiadają zmianom biologicznym. Pokazuje jednak, dlaczego nazwa miary stanowi nieodzowną część raportu.
+
+Uczestnik ma przełożyć opis na prosty komunikat: „Wartość maksymalna na karcie A jest większa niż na C, lecz największa lokalna średnia jest większa na C. Nie jest to sprzeczność, ponieważ zdefiniowano różne statystyki. Sama liczba nie pozwala odtworzyć pełnej tablicy”. Taki sam sposób logicznego rozróżnienia stosuje się przy czytaniu nazwy miary w medycznym dokumencie, bez samodzielnego obliczania interpretacji obrazu.
+
+##### C. Drugi warsztat – zmiana definicji obszaru i niepełny zakres dokumentacji
+
+W papierowej karcie D zapisano cztery widoczne pola: 3, 5, 7, 9. Średnia całej karty wynosi 6. W raporcie D1 opisano jedynie dwa pierwsze pola, średnia 4. W raporcie D2 opisano dwa ostatnie pola, średnia 8. Oba raporty są sporządzone na podstawie tej samej karty, nie dwóch nowych obserwacji. Różnica pomiędzy 4 i 8 nie jest zmianą w czasie; wynika z wyboru odmiennego zbioru. Porównanie D1 i D2 wymaga zachowania informacji o maskach, czyli w tym modelu listach pól objętych obliczeniem. Rzeczywista maska obrazu medycznego jest specjalistycznym obiektem, którego nie tworzymy ani nie modyfikujemy.
+
+Prowadzący dokłada kartę E z polami 3, 5, brak, 9. Nie wiadomo, czy trzecie pole zostało pominięte w eksporcie czy nie było odczytane. Średnia trzech zapisanych liczb wynosi (3+5+9)/3 = 17/3, około 5,67. Nie jest to automatycznie średnia całej karty, bo jedna wartość pozostaje nieznana. Uczestnik powinien zachować mianownik trzy oraz adnotację „średnia zapisanych pól, niepełny zakres”. Nie należy podać 17/4 jako średniej pełnej karty, gdyż takie działanie przypisałoby brakującemu polu wartość zero. Zero w tabeli jest określoną wartością liczbową. Brak danych nie jest jej odpowiednikiem.
+
+W raporcie medycznym obszar może zależeć od definicji celu, sposobu wyznaczenia regionu oraz dostępności danych. Nie jest rolą kursanta poprawianie czy dobieranie obszaru tak, aby liczba była bardziej korzystna, ani odtwarzanie brakującej części obrazu. W papierowej zabawie rozumiemy znaczenie sprawozdania: określono albo nie określono, jakie elementy wchodzą do średniej. Dwa podobne odczyty mogą pochodzić z odmiennych zakresów. Nawet przy równych liczbach ich porównywalność wymaga udokumentowanej zgodności definicji i źródła.
+
+##### D. Trzeci warsztat – właściwa nazwa miary i normalizacja
+
+Przyjmijmy, że archiwum zawiera pięć raportów fikcyjnych. Litera N opisuje umowną normalizację A lub B, bez jakiejkolwiek relacji do masy ciała lub rzeczywistych danych. Raporty mogą zawierać różne nazwy statystyk. Uczestnik nie dokonuje żadnego przeliczania pomiędzy normalizacjami.
+
+| Dokument | Karta, czas | Miara | Normalizacja | Liczba | Dodatkowa informacja |
+|---|---|---|---|---:|---|
+| P1 | Z, t1 | maksimum | A | 8 | pełny opis zakresu |
+| P2 | Z, t2 | średnia lokalna | A | 8 | inne kryterium miary |
+| P3 | Z, t2 | maksimum | B | 10 | zmieniono normalizację |
+| P4 | Z, t2 | maksimum | A | 10 | zgodny zakres w zabawie |
+| P5 | W, t2 | maksimum | A | 10 | inny obiekt |
+
+Porównując P1 i P2, liczby są równe, ale miara odmienna. Nie można uznać, że wartość parametru pozostała niezmienna. P1 i P3 mają taką samą nazwę statystyki, lecz odmienną normalizację. Różnica dwóch punktów nie stanowi uzasadnionej zmiany jednej, spójnie zdefiniowanej miary. W P1 i P4 oba zapisy dotyczą Z, tej samej nazwy miary i tej samej normalizacji, a w fikcyjnym modelu zakres jest potwierdzony. Można obliczyć różnicę arytmetyczną 10 − 8 = 2 punkty, względnie 2/8 = 25%. Nie jest to ocena odpowiedzi biologicznej, ponieważ model nie dotyczy biologii i nie uwzględnia niepewności medycznej. P1 i P5 nie tworzą natomiast serii jednego obiektu, mimo zgodnej miary i normalizacji. 
+
+Prowadzący następnie podaje P6, kopię P4 z późniejszą datą dokumentu. Nie jest to nowe odczytanie obiektu Z. Jeśli P6 zawiera poprawioną pisownię nazwy obszaru bez nowego pomiaru, zachowujemy historię wersji, lecz nie liczymy niezależnego pomiaru. Jeśli P6 zamiast tego zawiera nową definicję statystyki na tych samych danych, jest to nowa analiza poprzedniego materiału, nie kolejna akwizycja. Te trzy rodzaje zdarzeń – wydruk, analiza i akwizycja – nie są równoważne. 
+
+Bezpieczny komunikat do fikcyjnego specjalisty może brzmieć: „Dla Z dostępne są P1–P4; P2 używa lokalnej średniej, P3 innej normalizacji. Jedynie P1 i P4 mają w modelu zgodne definicje, a różnica arytmetyczna wynosi dwa punkty. Nie ustalono znaczenia klinicznego i nie klasyfikujemy zmiany”. Uczestnik ćwiczy zachowanie ograniczeń zamiast automatycznego wyboru największego odczytu.
+
+**Mermaid – własny schemat dydaktyczny:**
+
+```mermaid
+flowchart TD
+A["Papierowa tablica wartosci"] --> B["Maksimum: pojedyncza komorka"]
+A --> C["Srednia: ustalony zbior"]
+A --> D["Lokalna srednia: opis okna"]
+B --> E["Zapis definicji, obszaru i wersji"]
+C --> E
+D --> E
+E --> F{"Czy definicje obu zapisow sa zgodne?"}
+F -->|Nie| G["Nie obliczaj zmiany jako jednej serii"]
+F -->|Tak| H["Opisz arytmetyke i ograniczenia"]
+G --> I["Przekaz do specjalisty"]
+H --> I
+```
+
+**Podpis i alt:** autorski schemat pokazuje trzy sposoby streszczania papierowej tablicy: maksimum pojedynczego pola, średnią określonego zbioru oraz lokalną średnią. Każdy wymaga definicji obszaru, wersji i sposobu normalizacji. Jeśli definicje dwóch zapisów różnią się, nie obliczamy ich zmiany jako jednej serii. Gdy są zgodne, można opisać arytmetykę i jej ograniczenia, a interpretację medyczną pozostawia się specjaliście.
+
+##### E. Czwarty warsztat – raport ilościowy i różne pytania kliniczne
+
+Prowadzący przygotowuje trzy hipotetyczne zlecenia administracyjne, bez danych pacjentów i bez rzeczywistych opisów choroby. Pierwsze pyta o to, czy raport zawiera opis największej wartości. Drugie pyta o średnią całego wykazanego obszaru. Trzecie pyta o porównywalność dwóch dokumentów ilościowych. Dla każdego należy wskazać, której informacji brakuje, zamiast uznać jedną miarę za zawsze najlepszą. Nie dobieramy rzeczywistego rodzaju PET lub radiofarmaceutyku; pracujemy wyłącznie z dokumentacją.
+
+Przykład pierwszy: dokument zawiera wyłącznie „średnia 6 punktów, zakres pełny”. Z tego zapisu nie można określić maksimum. Przykład drugi: dokument podaje „maksimum 12 punktów”. Nie znamy średniej ani rozkładu. Przykład trzeci: w dwóch raportach zapisano „maksimum 12” i „maksimum 10”, ale jeden pomija sposób normalizacji i opis okna. Nie wolno zastąpić braków założeniem zgodności. Komunikat może mieć postać: „Nie ma pełnych metadanych niezbędnych do porównania. Zachowano obie wartości; różnicy nie przypisano znaczenia”. To konkretne ćwiczenie profesjonalnego odczytu danych, nie zadanie o obliczaniu wskaźników odpowiedzi onkologicznej.
+
+W literaturze dotyczącej PET istnieją rozmaite definicje ilościowe, a techniki dynamiczne mogą mieć odmienne cele od opisu statycznego. Nie należy utożsamiać statycznego SUV z bezpośrednią szybkością procesu biologicznego bez dodatkowych założeń i zwalidowanego modelu. Czeska publikacja przeglądowa autorstwa Gregora Horňáka, Jaroslava Ptáčka i Libuše Quinn omawia między innymi ograniczenia takiego uproszczenia. W kursie odwołujemy się do tej pracy w celu czytania terminologii, nie odtwarzania metod obliczeniowych lub rekonstrukcji. Wykorzystanie medycznej miary wymaga specjalistycznego kontekstu i recenzji.
+
+##### F. Zadania samodzielne i klucz
+
+1. Tablica U zawiera 3, 3, 9, 9, tablica V 6, 6, 6, 6. Oblicz średnią i maksimum; podaj, czego nie można odtworzyć z samej średniej.
+2. Dla U i V użyj szkolnych okien (1–2) i (3–4). Oblicz obie lokalne średnie oraz ich maksimum. Czy to kliniczny SUVpeak?
+3. Karta W zawiera 2, 4, brak, 6. Oblicz średnią zapisanych pól i opisz mianownik. Wyjaśnij dlaczego nie wolno podzielić sumy przez cztery.
+4. Raport X zawiera nazwę „maksimum”, raport Y „średnia lokalna”; oba podają 9 i mają ten sam obiekt. Czy równość liczb dowodzi równości miary?
+5. Raport Z ma tę samą nazwę miary co W, ale nie opisano sposobu normalizacji. Sporządź krótkie zdanie zachowujące niepewność.
+6. W dwóch dokumentach ten sam obiekt ma 8 i 12 punktów, zgodna fikcyjna definicja miary i obszaru. Oblicz różnicę i względną zmianę względem pierwszej karty. Wyjaśnij, dlaczego to nie ustala klinicznego progu odpowiedzi.
+7. Dokument J2 jest kopią J1; J3 nową analizą tych samych papierowych danych. Ile dokumentów i ile pierwotnych obserwacji opisano? Jak zachować różnicę między kopią a analizą?
+
+**Klucz:** 1. Obie średnie 6, maksima U = 9 i V = 6; średnia nie zachowuje pełnego rozkładu ani ekstremów. 2. U: lokalnie 3 i 9, V: 6 i 6; maksima średnich 9 i 6; abstrakcyjne okna nie są kliniczną definicją SUVpeak. 3. 12/3 = 4, trzy dostępne pola, brak czwartego, którego nie wolno zastępować zerem. 4. Nie; miary są inne, a liczba nie ustala znaczenia. 5. „Nazwa miary jest zgodna, ale zakres normalizacji niepotwierdzony, nie ustalono porównywalności”. 6. 4 punkty, względnie 4/8 = 50%; to rachunek na fikcyjnych punktach, nie dowód zmiany biologicznej lub klinicznej. 7. Trzy dokumenty, jedna pierwotna obserwacja; J2 oznaczyć jako kopię, J3 jako nową analizę tego samego źródła.
+
+**Rubryka (14 pkt):** po dwa punkty za każde zadanie, za poprawny rezultat oraz uzasadnienie i zachowanie zakresu. Błędem krytycznym jest przełożenie modelu na rozpoznanie, leczenie, wybór radioznacznika lub próba modyfikacji danych rzeczywistego obrazu. Kurs nie nadaje uprawnień do opisywania PET.
+
+##### G. 🎮 Specyfikacja H5P (projekt treści, nie pakiet działający)
+
+W aktualnym drzewie kursu nie znaleziono struktury H5P ani bibliotek, a narzędzie do budowania i sprawdzania pakietów nie jest dostępne. Poniżej znajduje się pełna treść projektu H5P Question Set, nie działający pakiet. Nie zweryfikowano manifestu ani zależności, nie importowano do Moodle.
+
+- Tytuł „SUV – rozpoznaj miarę”; cztery pytania jednokrotnego wyboru po 1 punkcie, bez limitu czasu, możliwość powtórki po informacji zwrotnej. Tekst wprowadzający: wszystkie pytania dotyczą papierowych kart, nie badań osób.
+- Pytanie 1: „Tablice mają identyczną średnią i różne maksima. Co to oznacza?” A: „Miary opisują inne właściwości” (poprawna, średnia nie określa ekstremum); B: „Jedna tablica jest błędna” (brak podstaw); C: „Obie mają identyczny rozkład” (średnia go nie określa).
+- Pytanie 2: „Jednego pola brakuje”. A: „Zachowaj brak i licznik dostępnych pól” (poprawna); B: „Wpisz zero” (brak nie jest zerem); C: „Skopiuj poprzednie pole” (brak podstaw).
+- Pytanie 3: „Jeden raport podaje maksimum, drugi średnią lokalną”. A: „Nie traktuj jako jednej miary” (poprawna); B: „Zawsze porównuj bezpośrednio” (różna definicja); C: „Wybierz większą wartość” (nie rozwiązuje zakresu).
+- Pytanie 4: „Drugi dokument ma inną normalizację”. A: „Zachowaj odmienność i zapytaj o zakres” (poprawna); B: „Normalizacja nigdy nie wpływa na liczby” (nieuprawnione); C: „Rozpoznaj progresję” (nie jest to celem).
+- Wynik 0–2: powtórz stację A–C; 3: omów błędną odpowiedź; 4: poprawne rozróżnienia na papierze. Równoważna wersja tekstowa: powyższe pytania z informacją zwrotną po wyborze; dostęp dla czytników ekranu, bez konieczności rozróżniania kolorów. Przyszłe przygotowanie wymaga sprawdzenia kompatybilnych bibliotek H5P.QuestionSet i H5P.MultiChoice, manifestu, zależności treści i podglądu w odrębnym, zatwierdzonym środowisku.
+
+##### H. 🌍 Źródła i materiały multimedialne 
+
+- [EANM 2025, FDG PET/CT procedure guidelines v3.0](https://www.sciencedirect.com/science/article/pii/S3051292125000065) – stanowisko europejskie, angielski; definicje miar ilościowych w kontekście FDG, bez przenoszenia ich na wszystkie znaczniki.
+- [QIBA Profile for FDG PET/CT](https://pmc.ncbi.nlm.nih.gov/articles/PMC7053216/) – angielski, 2019/2020; warunki powtarzalności, nie uniwersalne progi kliniczne.
+- [Variation and repeatability of measured standardized uptake values depending on actual values](https://pmc.ncbi.nlm.nih.gov/articles/PMC5698613/) – pierwotne badanie fantomowe 2017, angielski; różnica właściwości maksimum i średniej lokalnej, bez odtwarzania badania.
+- [Horňák, Ptáček, Quinn, Dynamický PET/CT na prahu klinické praxe](https://cesradiol.cz/en/artkey/rad-202503-0004_dynamic-pet-ct-on-the-brink-of-clinical-application.php?l=en) – Czeskie czasopismo radiologiczne, 2025; czeski artykuł i angielski abstrakt; licencja CC BY 4.0 wskazana w opisie wydawcy. Nie kopiujemy zdjęć; własny diagram zastępuje grafikę źródłową.
+- 🎬 [KCORwOZ, wykłady projektu IAEA TC POL9027 – Quantification in hybrid imaging](https://www.kcor.gov.pl/en/lectures) i [relacja z wykładów](https://www.kcor.gov.pl/relacja-sympozjum-zamykajace-pol9027) – instytucjonalny katalog publicznych nagrań, Polska, 2025; m.in. prezentacje Johna Dicksona i Eleny De Ponti, oryginał angielski i tłumaczenie polskie. Użyteczne do słownictwa ilościowego. Publiczny dostęp potwierdzony przez organizatora, licencji kopiowania nie potwierdzono; nie odtwarzano materiałów.
+- 🎬 [Zdrowo Rozgadani #8 – Medycyna nuklearna – promieniowanie, które leczy](https://www.youtube.com/watch?v=7pKttj9eITQ) – podcast polski, ok. 2025, Akademickie Radio Luz i współpraca Wydziału Medycznego PWr; rozmowa o interdyscyplinarności i kontekście PET. Zweryfikowany indeks i opis, nie materiał do interpretacji SUV; licencji reprodukcji nie potwierdzono, nie odtwarzano.
+- 🎬 [PET-CT for Cancer Metastasis: Why Do You Need It and How to Read the Results?](https://www.youtube.com/watch?v=kPMYewifLI8) – Chung-Ang University Hospital, Korea Południowa, 2026; publiczny tytuł i indeksowany opis angielski, język ścieżki niepotwierdzony. Przykład edukacji pacjentów o pojęciu SUV, nie podstawa decyzji klinicznych. Nie odtwarzano filmu, nie potwierdzono licencji reprodukcji.
+
+Odsyłacze sprawdzono w publicznych indeksach 26 grudnia 2026 r. Nie kopiowano materiałów źródłowych i nie pobierano nagrań. Lekcja wymaga recenzji specjalisty medycyny nuklearnej przed wykorzystaniem w dydaktyce klinicznej.
+
 ### 13.2. Czynniki wpływające na SUV
 
 - masa ciała i skład ciała;
