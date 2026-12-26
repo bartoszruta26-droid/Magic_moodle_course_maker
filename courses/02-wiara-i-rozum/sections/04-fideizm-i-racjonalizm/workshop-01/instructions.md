@@ -130,6 +130,21 @@ W [Workshop FAQ](https://docs.moodle.org/500/en/Workshop_FAQ) opisano ustawienia
 
 To projekt testów, nie potwierdzenie ich wykonania. Weryfikacja rzeczywistej wersji i konfiguracji Moodle jest konieczna przed publikacją. Do czasu jej przeprowadzenia zadanie może być wykonywane z wykorzystaniem powyższych kart i tabel.
 
+## Etap 7. Kalibracja z H5P i kontrola zgodności punktacji z komentarzem
+
+[Interaktywna mapa kalibracji recenzji (H5P)](h5p/kalibracja_recenzji.h5p) (639139 B) zawiera cztery klikalne pola, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnym objaśnieniem. Tekstowa alternatywa: wskaż fragment, nazwij kryterium, uzasadnij ocenę, zaproponuj poprawkę. Zasób ma przygotować do pracy w Workshop, nie zastępuje jego rubryki ani nie zapisuje ocen do dziennika kursu. Struktura pakietu content-only sprawdzona; test Moodle pozostaje do wykonania.
+
+Prowadzący wybiera fikcyjną krótką pracę, w której odróżniono założenia filozoficzne od teologicznych, ale nie opisano ukrytej przesłanki. Pierwszy recenzent przypisuje ocenę 2 za przesłanki, mimo że w komentarzu stwierdza ich niepełność. Drugi przyznaje 1 i wskazuje konkretne zdanie. Grupa porównuje komentarze z rubryką, nie wybiera automatycznie niższej lub wyższej oceny. W pierwszej recenzji trzeba wyjaśnić rozbieżność między opisem a wartością punktową. W drugiej sprawdzić, czy wskazany fragment rzeczywiście odpowiada kryterium.
+
+| Sytuacja | Zadanie recenzenta |
+| --- | --- |
+| Wynik liczbowy i komentarz są sprzeczne | Skorygować ocenę albo wyjaśnić komentarz. |
+| Dwa kryteria opisano jednym ogólnym zdaniem | Rozdzielić racje oceny. |
+| Praca ma ograniczony wniosek zgodny z pytaniem | Nie obniżać oceny za brak odpowiedzi na pytanie, którego nie postawiono. |
+| Recenzent sugeruje inne źródło bez wyjaśnienia | Wskazać, jaki konkretny problem nowe źródło pomoże rozstrzygnąć. |
+
+Weryfikacja dokumentacji [Using Workshop](https://docs.moodle.org/500/en/Workshop_grading) z 26.12.2026 potwierdza, że metoda Comparison with the best assessment porównuje odpowiedzi na poziomie poszczególnych kryteriów, a nie wyłącznie końcowe sumy. W ćwiczeniu nie odtwarzamy jej algorytmu i nie zmieniamy konfiguracji kursu. Po zakończeniu uczestnicy sami poprawiają jeden uzasadniony komentarz i zapisują jego poprzednią oraz poprawioną wersję.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
