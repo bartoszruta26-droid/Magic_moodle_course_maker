@@ -1,0 +1,71 @@
+::1051_Czas_01::K1 udostępniono dnia 6, stosuje się od 9. Który dokument dotyczy A dnia 7? {
+=K0#K0 pozostaje właściwy przed dniem 9.
+~K1#Data udostępnienia K1 nie jest początkiem stosowania.
+~P3#P3 nie ustanawia reguł.
+}
+
+::1051_Zakres_02::Który symbol dotyczy B dnia 9? {
+=Koło#K1 dotyczy tylko A, B nadal opisuje K0.
+~Kwadrat#Kwadrat dotyczy A.
+~Romb#Romb dotyczy A od dnia 16.
+}
+
+::1051_Brak_03::Rekord R7 nie ma daty. Co zapisać? {
+=Do wyjaśnienia dnia zdarzenia#Brak daty uniemożliwia przypisanie wersji.
+~Romb, bo odczytano dnia 20#Dzień odczytu nie jest dniem zdarzenia.
+~Koło, bo jest starsze#Typ A nie daje podstaw do wyboru koła.
+}
+
+::1051_Granica_04::Która karta A jest pierwsza z rombem spośród R5 i R6? {
+=R6 dnia 16#K3 stosujemy od 16.
+~R5 dnia 15#R5 poprzedza początek stosowania.
+~Obie, bo K3 wydano dnia 12#Publikacja nie wystarcza.
+}
+
+::1051_Komplet_05::Ile spośród sześciu notatek N ma komplet I/T/Z? {
+=3 z 6#N1–N3 mają trzy pola.
+~2 z 6#To liczba kompletnych i poprawnych.
+~6 z 6#N4–N6 mają braki.
+}
+
+::1051_Poprawnosc_06::N2 ma wszystkie pola i symbol kwadrat dnia 7. Jak ocenić? {
+=Kompletna, lecz sprzeczna z regułą czasu#K1 zaczyna się dnia 9.
+~Niepełna#Pola są obecne.
+~Poprawna, bo ma wszystkie pola#Wartości trzeba odrębnie sprawdzić.
+}
+
+::1051_Mianownik_07::Udział kompletnych i poprawnych w całej puli sześciu wynosi? {
+=2 z 6#Licznik N1 i N3, mianownik pełna pula.
+~2 z 3#To udział wśród kompletnych.
+~3 z 6#To udział kompletnych.
+}
+
+::1051_Zbiory_08::Wersja A i B mają po trzy P. Które karty zmieniły stan? {
+=2 oraz 3#2 utraciła P, 3 uzyskała P.
+~1 oraz 5#1 i 5 pozostają potwierdzone.
+~Żadne#Równe sumy nie oznaczają równych zbiorów.
+}
+
+::1051_Zrodlo_09::Dlaczego P2 nie wystarcza do oceny A dnia 16? {
+=Opisuje stan na dzień 10 i nie jest regułą gry#Trzeba uwzględnić K3 od 16.
+~Jest plikiem z datą 14, więc wystarcza#Data udostępnienia nie jest zakresem opisu.
+~Zawiera symbol, zatem ma moc prawną#Fikcyjne symbole nie mają znaczenia prawnego.
+}
+
+::1051_Pytanie_10::Co powinien zawierać komunikat o R8? {
+=Brakuje typu planszy; pytanie o typ#To brakujące pole Z.
+~Żądanie nazwiska autora#Dane osobowe nie są potrzebne.
+~Potwierdzenie symbolu bez typu#Nie można ustalić zakresu.
+}
+
+::1051_Raport_11::Osiem kart, sześć ocenionych i poprawnych. Jak przedstawić wynik? {
+=6/8 całej puli i 6/6 ocenionych#Podaj oba mianowniki.
+~100 procent całej puli#Dwie pozycje nie są ocenione.
+~2 nieocenione są błędne#Nie znamy ich poprawności.
+}
+
+::1051_Granice_12::Co potwierdza zaliczenie modelu? {
+=Umiejętność odczytu reguł gry#Zakres wyłącznie dydaktyczny.
+~Uprawnienia do świadczeń zdrowotnych#Kurs nie nadaje uprawnień zawodowych.
+~Obowiązywanie rzeczywistej ustawy#Wymyślone karty nie są aktami prawnymi.
+}
