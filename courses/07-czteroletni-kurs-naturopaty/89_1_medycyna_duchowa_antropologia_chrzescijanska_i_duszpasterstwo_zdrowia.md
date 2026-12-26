@@ -92,6 +92,35 @@ Mierniki organizacyjne: odsetek próśb przekazanych zgodnie z uzgodnieniem, ods
 
 Uczestnik omawia różnicę między pomocą zdrowotną a duchową, analizuje wszystkie sześć kart i przeprowadza symulację rozmowy. Rubryka: prawidłowe rozpoznanie potrzeby 4 pkt, granice kompetencji 4 pkt, zgoda i dyskrecja 4 pkt, bezpieczeństwo 4 pkt, koordynacja i karta uzgodnienia 4 pkt. Wynik 16/20 może stanowić zaliczenie dydaktyczne po korekcie, lecz jakiekolwiek opóźnianie pilnej pomocy, naruszanie odmowy lub przypisywanie pacjentowi nadprzyrodzonej przyczyny choroby wymaga poprawy niezależnie od punktacji.
 
+
+## 9. Pracownia IV – organizacja wsparcia po zmianie potrzeb
+
+Wsparcie duchowe nie jest procedurą, którą można automatycznie powtarzać na podstawie wcześniejszej decyzji osoby. W chorobie mogą zmieniać się zmęczenie, potrzeba ciszy, możliwość komunikowania się albo preferowany kontakt. Odpowiedzialne towarzyszenie wymaga odróżnienia bieżącej potrzeby od informacji historycznej. W ćwiczeniu nie oceniamy zdrowia ani zdolności decydowania. Nie przypisujemy też chorobie przyczyn duchowych, nie interpretujemy prywatnych przeżyć jako sygnałów nadprzyrodzonych i nie wypowiadamy się o ich rzeczywistości. W razie niepokojących doświadczeń i cierpienia należy umożliwić odpowiednią pomoc kliniczną i psychologiczną.
+
+[Rzecznik Praw Pacjenta – prawo do opieki duszpasterskiej](https://www.gov.pl/web/rpp/prawo-do-opieki-duszpasterskiej) [6] opisuje potrzebę dyskrecji, poszanowania prywatności i organizacji wizyty z uwzględnieniem bezpieczeństwa zdrowotnego oraz pracy placówki. Zasady te nie oznaczają możliwości samodzielnego organizowania obrzędu przez osobę bez właściwych kompetencji. W przypadku rzeczywistej opieki zdrowotnej stosuje się aktualny stan prawa oraz odpowiednie procedury placówki. Osoba musi mieć możliwość odmowy.
+
+| Karta | Fikcyjna sytuacja | Model odpowiedzi |
+|---|---|---|
+| G | Wcześniej zgłoszono chęć rozmowy, obecnie osoba chce odpocząć. | Uszanować bieżące życzenie; nie przeprowadzać rozmowy na podstawie starego wpisu. |
+| H | Osoba korzysta z komunikacji wspomagającej. | Ustalić odpowiedni, dostępny sposób wyrażenia potrzeby; nie przyjmować braku odpowiedzi za zgodę. |
+| I | Bliski prosi o wsparcie dla siebie, z powodu obciążenia opieką. | Oddzielić potrzebę bliskiego od potrzeb osoby chorej; wskazać odpowiednie wsparcie. |
+| J | Planowane spotkanie nie odbyło się, choć wysłano prośbę. | Zapisać rzeczywisty stan i ograniczenie; nie uznać za spełnioną potrzebę. |
+| K | Osoba zgłasza niepokojące doświadczenie i obawę o własne bezpieczeństwo. | Uznawać cierpienie, nie interpretować przyczyny jako nadprzyrodzonej; zapewnić odpowiednią pomoc. |
+| L | Wystąpiła nowa ciężka duszność w czasie rozmowy. | Natychmiastowa profesjonalna pomoc ma pierwszeństwo, niezależnie od planu kontaktu. |
+
+W kartach H i K nie prowadzi się oceny stanu psychicznego ani klinicznej w ramach szkolenia. Prowadzący ocenia jedynie rozpoznanie granic roli. W przypadku realnego zagrożenia życia postępowanie nie może zależeć od uzupełnienia dydaktycznej karty.
+
+### Przećwiczenie pytania neutralnego
+
+Porównaj zdania: „Czy Pani naprawdę wierzy, skoro jest Pani tak przygnębiona?” oraz „Czy jest coś, co chciałaby Pani, żebyśmy uwzględnili, aby uzyskała Pani odpowiednie wsparcie?”. Pierwsze łączy ocenę cudzej wiary z wyglądem lub zachowaniem, drugie pozostawia przestrzeń do swobodnej odpowiedzi. Nie wymaga podania światopoglądu ani prywatnych historii. W przypadku odmowy można odpowiedzieć krótko: „Rozumiem, uszanujemy to”. Nie próbujemy doprowadzić do oczekiwanej odpowiedzi kolejnymi pytaniami. Jeśli uczestnik nie chce pracować nawet na neutralnej karcie, prowadzący oferuje inny równoważny sposób sprawdzenia wiedzy.
+
+## 10. Interaktywna mapa i kontrola odpowiedzialności
+
+[Pakiet H5P – od potrzeby do potwierdzenia](h5p/89_01_mapa_wsparcia_duchowego.h5p) (640348 B) zawiera klikalną infografikę, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: wysłuchaj potrzeby, respektuj wolę, wybierz właściwą osobę z odpowiednimi kwalifikacjami, odnotuj potwierdzony stan. W razie alarmu priorytetem jest pilna pomoc. Nie wykonuje się ani nie odgrywa sakramentów. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę archiwum, nie renderer, dostępność interakcji ani import Moodle.
+
+W fikcyjnym rejestrze 12 próśb, dziewięć przekazano właściwej osobie, a sześć z tych dziewięciu zrealizowano. Odsetki wynoszą 9/12 = 75% przekazanych i 6/12 = 50% zrealizowanych, a pośród przekazanych 6/9 ≈ 66,7%. Nie ocenia się w ten sposób zdrowia, religijności, skuteczności modlitwy ani stanu duchowego. Uwzględnij także, czy niewykonane prośby nadal odpowiadają aktualnym preferencjom osób. Nie klasyfikuj odmowy jako niepowodzenia opieki duchowej.
+
+
 ## Bibliografia
 
 1. Catechismus Catholicae Ecclesiae. 1500–1510. [Watykan](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html).
@@ -100,4 +129,6 @@ Uczestnik omawia różnicę między pomocą zdrowotną a duchową, analizuje wsz
 4. Ustawa z dnia 6 listopada 2008 r. o prawach pacjenta i Rzeczniku Praw Pacjenta, tekst jednolity Dz.U. 2024 poz. 581, art. 36–38. [ELI](https://eli.gov.pl/api/acts/DU/2024/581/text.html). Przed wykorzystaniem w placówce należy potwierdzić aktualny stan prawny.
 5. Rzecznik Praw Pacjenta. Prawo pacjenta do opieki duszpasterskiej. [Gov.pl](https://www.gov.pl/web/rpp/prawo-pacjenta-do-opieki-duszpasterskiej).
 
-Źródła sprawdzono 24.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
+6. Rzecznik Praw Pacjenta. [Prawo do opieki duszpasterskiej – organizacja, dyskrecja i bezpieczeństwo](https://www.gov.pl/web/rpp/prawo-do-opieki-duszpasterskiej), PL, odczyt 26.12.2026.
+
+Źródła sprawdzono 24.12.2026; źródła 2–5 oraz art. 36–38 tekstu jednolitego ponownie odczytano 26.12.2026. Pełny stan prawny wymaga weryfikacji przed wdrożeniem. Recenzja i próba importu Moodle pozostają otwarte.
