@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+<title id="title">Droga, nie obrys — dwa typy tras</title>
+<desc id="desc">W umownym narządzie N źródło A prowadzi przez przedział I do C i celu Z. Źródło B prowadzi przez P do powierzchni L. Kreskowane połączenie od P pokazuje nieznany dalszy odcinek. Rozmiary kart nie odzwierciedlają anatomii.</desc>
+<rect width="1000" height="580" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="52" font-size="32" font-weight="700">Droga, nie obrys</text>
+<text x="35" y="81" font-size="17">Model papierowy • dwa źródła i różne relacje • nie przekrój anatomiczny</text>
+<rect x="35" y="117" width="515" height="333" rx="20" fill="#ffffff" stroke="#71859d" stroke-width="2" stroke-dasharray="10 5"/>
+<text x="55" y="151" font-size="20" font-weight="700">Fikcyjny narząd N</text>
+<g stroke="#355c9a" stroke-width="2">
+<rect x="65" y="180" width="180" height="84" rx="13" fill="#dbeafe"/>
+<rect x="325" y="180" width="180" height="84" rx="13" fill="#dbeafe"/>
+<rect x="610" y="180" width="140" height="84" rx="13" fill="#dbeafe"/>
+<rect x="825" y="180" width="140" height="84" rx="13" fill="#dbeafe"/>
+</g>
+<g font-size="20" font-weight="700" text-anchor="middle">
+<text x="155" y="214">Źródło A</text><text x="155" y="241" font-size="16">trasa E</text>
+<text x="415" y="227">Przedział I</text>
+<text x="680" y="227">Przedział C</text><text x="895" y="227">Cel Z</text>
+</g>
+<g stroke="#355c9a" stroke-width="4" fill="none">
+<path d="M245 222 H325 M313 214 L325 222 L313 230"/>
+<path d="M505 222 H610 M598 214 L610 222 L598 230"/>
+<path d="M750 222 H825 M813 214 L825 222 L813 230"/>
+</g>
+<g stroke="#8b5921" stroke-width="2">
+<rect x="65" y="315" width="180" height="84" rx="13" fill="#ffedd5"/>
+<rect x="325" y="315" width="180" height="84" rx="13" fill="#ffedd5"/>
+<rect x="610" y="315" width="140" height="84" rx="13" fill="#ffedd5"/>
+</g>
+<g font-size="20" font-weight="700" text-anchor="middle">
+<text x="155" y="349">Źródło B</text><text x="155" y="376" font-size="16">trasa X</text>
+<text x="415" y="362">Przedział P</text><text x="680" y="362">Pow. L</text>
+</g>
+<g stroke="#8b5921" stroke-width="4" fill="none">
+<path d="M245 357 H325 M313 349 L325 357 L313 365"/>
+<path d="M505 357 H610 M598 349 L610 357 L598 365"/>
+</g>
+<path d="M505 388 Q550 465 727 461" fill="none" stroke="#40576c" stroke-width="3" stroke-dasharray="8 6"/>
+<rect x="727" y="430" width="238" height="60" rx="11" fill="#fff" stroke="#52647a" stroke-dasharray="6 4"/>
+<text x="746" y="455" font-size="17" font-weight="700">? Nieznany odcinek</text><text x="746" y="476" font-size="15">Nie dopisuj celu.</text>
+<text x="35" y="530" font-size="17" font-weight="700">Strzałka ciągła: połączenie modelowe • kreskowana: brak rozstrzygnięcia</text>
+<text x="35" y="554" font-size="16">Rozmiar pola nie opisuje liczby komórek ani ilości produktu.</text>
+</g></svg>

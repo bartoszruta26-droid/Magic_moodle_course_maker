@@ -114,6 +114,130 @@ Nie każdy narząd, który wpływa na stężenie hormonu we krwi, jest gruczołe
 
 Podział ma charakter funkcjonalny. Niektóre narządy łączą oba typy aktywności, dlatego nie należy utożsamiać całego narządu wyłącznie z jedną funkcją.
 
+#### 1.1.9.1. 🧭 Dwie drogi wydzielania w jednym narządzie — warsztat mapy przedziałów i granic pojęcia
+
+**Czas pracy: 145 minut (105 minut z modelami i zadaniami).** Podrozdział rozwija krótkie porównanie gruczołów dokrewnych i zewnątrzwydzielniczych. Nie jest opisem diagnostycznym ani instrukcją postępowania z organizmem człowieka. Wszystkie schematy, liczby i karty w pracowniach są autorskimi, fikcyjnymi modelami na papierze. Nie używamy próbek biologicznych, aparatury, rzeczywistych zdjęć, technik badania, leków ani danych uczestników. Przez jednostkę rozumiemy żeton o określonej tożsamości, nie ilość rzeczywistej substancji.
+
+**Cele:** uczestnik wyjaśnia funkcjonalny sens klasyfikacji, odróżnia przedział źródła od przedziału docelowego, analizuje model narządu o funkcjach mieszanych, rozróżnia liczbę tras, liczbę żetonów oraz liczbę zapisów w dokumentacji. Umie też wskazać, w którym miejscu schemat zawiera niewiadomą, zamiast uzupełniać ją nieuprawnionym założeniem. Na końcu przygotowuje ilustrację z tekstową alternatywą, która może posłużyć do sprawdzenia wiedzy bez korzystania z grafiki.
+
+##### Teoria: co jest klasyfikowanym obiektem?
+
+W nauce o układzie hormonalnym termin *dokrewny* dotyczy sposobu wydzielania, a nie samego położenia narządu. W typowej komunikacji endokrynnej sygnał chemiczny jest uwalniany do otoczenia komórki i może być przeniesiony przez krążenie do odległych komórek docelowych. W klasycznym ujęciu gruczołu zewnątrzwydzielniczego jego produkt dociera do powierzchni nabłonkowej, zwykle poprzez układ przewodów. Światło narządu może być wewnątrz jego granic geometrycznych, nie jest jednak tym samym przedziałem co płyn śródmiąższowy. Z tego względu nie należy rozumieć przedrostków „endo” i „egzo” jako prostego polecenia sprawdzenia, czy strzałka na rysunku prowadzi w lewo albo w prawo, czy też czy znajduje się wewnątrz obrysu narządu.
+
+Dla potrzeb lekcji porównaj dwa poziomy opisu: komórkę lub zespół komórek oraz cały narząd. Trzustka stanowi znany przykład współistnienia funkcji dokrewnej i zewnątrzwydzielniczej. Komórki wysp trzustkowych mają funkcje endokrynne, natomiast część zewnątrzwydzielnicza uczestniczy w wytwarzaniu wydzieliny kierowanej do światła przewodów. To nie znaczy, że każdy element narządu pełni identyczne funkcje. Rozpoznawanie obu składowych jest ćwiczeniem rozumienia budowy i funkcji; nie jest oceną działania trzustki konkretnej osoby.
+
+Dobrze zorganizowany schemat ma rozdzielone poziomy: źródło produktu, granicę przedziału, odcinek trasy oraz osiągnięcie celu. Trasa nie powinna zastępować opisu produktu, a etykieta produktu nie powinna zastępować wiedzy o trasie. To istotne nawet na najprostszym rysunku, ponieważ dwa produkty mogą przebyć wspólny fragment trasy pochodzącej z różnych źródeł. Na schemacie może także istnieć połączenie, dla którego nie ma udokumentowanego przepływu. Narysowana strzałka może więc oznaczać możliwość przejścia, znak w tabeli może oznaczać faktyczne przejście żetonu w grze, a opis pod ilustracją może być jeszcze inną reprezentacją tych samych danych. Wykonujemy rozliczenia tych trzech poziomów niezależnie.
+
+W klasyfikacji funkcjonalnej „narząd mieszany” wskazuje, że występują różne funkcje. Nie informuje, ile komórek wykazuje konkretną funkcję ani jak duża jest objętość danej części. Niedopuszczalny jest wniosek, że jeżeli rysunek przedstawia dwie równej wielkości prostokątne części, rzeczywiste tkanki mają taką samą masę. Oznaczenia E i X w naszym modelu to odpowiednio typy tras odnoszących się do uproszczonej analogii dokrewnej i zewnątrzwydzielniczej. Nie oznaczają rzeczywistych tkanek, produktów ani przedziałów organizmu. W sytuacji, w której informacja jest niedostępna, stosujemy symbol U i zachowujemy go w zestawieniu.
+
+![Dwie trasy: odrębne przedziały E i X na mapie papierowego modelu](assets/1_1_9_przedzialy_i_trasy.svg)
+
+**Rysunek 1.** Autorska schematyczna infografika, nie skala ani przekrój anatomiczny. E: źródło A do przedziału I, następnie C i Z. X: źródło B do przedziału P i L. Strzałka kreskowana kończy się pytajnikiem, ponieważ model nie rozstrzyga dalszej drogi. Tekst na kartach odróżnia węzły i typy połączeń; kolor jest dodatkowym oznaczeniem.
+
+```mermaid
+flowchart LR
+ subgraph N["Fikcyjny narząd N"]
+ A["Źródło A"] --> I["Przedział I"]
+ B["Źródło B"] --> P["Przedział P"]
+ end
+ I --> C["Przedział C"] --> Z["Cel Z"]
+ P --> L["Powierzchnia L"]
+ P -.-> U["Nieznany dalszy odcinek"]
+```
+
+Alternatywa: model N ma dwa źródła A i B. A prowadzi przez I i C do Z. B prowadzi przez P do L. Dla B zaznaczono też odcinek o nieznanym dalszym przebiegu, bez twierdzenia, że zakończył się w konkretnym miejscu. W klasyfikacji węzły odpowiadają obiektom modelu, a nie konkretnym osobom ani narządom. Diagram nie przedstawia rzeczywistych anatomicznych wymiarów i nie pozwala obliczać przepływów w organizmie.
+
+##### Przykład rozwiązany: schemat to nie potwierdzenie wykorzystanej drogi
+
+W miniaturowej grze istnieją dwa wyjścia źródła A: E i X. Źródło B ma tylko wyjście E. Ogłoszono osiem żetonów: a1–a5 oraz b1–b3. W dokumentacji gry potwierdzono E dla a1, a2, b1 i b2. Dla a3 i a4 potwierdzono X. Dla a5 oraz b3 nie odnotowano końca trasy. W powtórzonym zestawieniu widzimy też a1 i a4, ale nie są to nowe żetony. Łącznie mamy osiem żetonów, osiem pierwszych zapisów oraz dwa dodatkowe zapisy kopii.
+
+Potwierdzone E obejmuje cztery żetony, X dwa, a U dwa. Wśród sześciu znanych zakończeń udział E wynosi 4/6, ale udział w całym zbiorze może wynieść od 4/8 do 6/8. Jeśli dodatkowo znamy regułę, że B ma wyłącznie E i że każdy żeton zawsze kończy na dozwolonej trasie, b3 musi należeć do E. Wówczas granice zawężają się do 5/8–6/8. To warunkowe rozumowanie, które zależy od twierdzenia o obligatoryjnym zakończeniu. Sama mapa B → E nie wystarcza do ustalenia, że b3 dotarł do E; może pokazywać jedynie osiągalność potencjalną. Wniosek należy więc zapisać osobno dla obu wersji założeń.
+
+Przykładowa poprawna notatka brzmi: „W sześciu rozstrzygniętych kartach z ośmiu cztery mają zakończenie E, dwie X. W modelu istnieje ograniczenie tras dla B, jednak zakończenie b3 nie zostało zapisane. Jeżeli przyjmiemy regułę całkowitego przydziału żetonów, b3 musi mieć E; bez niej pozostaje U”. Nie ma tu odpowiednika oceny zdrowotnej. Model uczy konieczności jawnego rozróżnienia trasy potencjalnej, zakończenia udokumentowanego i przypisania wynikającego wyłącznie z założenia.
+
+##### Pracownia A (25 minut) — zbuduj mapę granic przedziałów ✏️
+
+Ułóż cztery kartki z napisami „źródło”, „przedział przejściowy”, „przewód modelowy” i „cel”. Skorzystaj wyłącznie z dwóch papierowych pasków oznaczonych E i X. Narysuj mapę fikcyjnego narządu F z dwoma źródłami S1 i S2. S1 prowadzi do I, I do C, C do Z1. S2 prowadzi do P i dalej do L1. Dla źródła S3, dodatkowo wpisanego na innym arkuszu, znamy tylko pierwszą strzałkę do I. W arkuszu nie podano połączeń między Z1 i L1. Przepisz mapę do tabeli, w której każdy wiersz to uporządkowana para węzłów. Zaznacz, czy droga jest pełna czy fragmentaryczna według treści zadania; nie zakładaj brakujących strzałek. Nie potrzebujesz rzeczywistych ilustracji anatomicznych ani modeli tkanek.
+
+A1. Wskaż, które źródła mają zapisaną kompletną trasę E/X. A2. Oblicz liczbę połączeń w dwóch kompletnych trasach. A3. Wyjaśnij różnicę między zdaniem „S1 i S3 mają taki sam pierwszy przedział” a zdaniem „S1 i S3 mają tę samą udokumentowaną trasę”. A4. Przenieś obrys modelowego narządu tak, aby obejmował także L1. Czy zmiana granicy obrysu zmienia w modelu typ X na E? Uzasadnij nie przez położenie geometryczne, ale przez zachowanie relacji źródło–przewód–powierzchnia. A5. Zaproponuj dwa podpisy pod rysunkiem: jeden dla osoby uczącej się samodzielnie, drugi dla jej kolegi, który korzysta z czytnika ekranowego. Oba mają tę samą treść pojęciową.
+
+Dodatkowe pytanie dla grup: jeżeli ktoś zbudował mapę wykorzystując tylko pojedynczą linię między S1 i Z1, czy jego zapis jest równoważny z dokładniejszą mapą trzyelementowej trasy? Wybierz, jakiemu celowi dydaktycznemu służy każda wersja. Pierwsza może być wystarczająca do przedstawienia docelowego przedziału, druga zawiera dodatkową informację o kolejności połączeń. Nie należy uznawać uproszczenia za błąd bez określenia zadania, jakie rysunek miał rozwiązać.
+
+##### Pracownia B (25 minut) — policz źródła, produkty i trasy
+
+| Żeton | Źródło | Udokumentowana trasa |
+|---|---|---|
+| Q1 | A | E |
+| Q2 | A | X |
+| Q3 | A | E |
+| Q4 | B | E |
+| Q5 | B | U |
+| Q6 | C | X |
+| Q7 | C | X |
+| Q8 | C | U |
+
+B1. Wypisz liczbę żetonów dla każdego źródła i liczbę różnych źródeł. Następnie wypisz liczbę E, X i U. B2. Wyjaśnij, dlaczego występowanie E i X dla A nie oznacza, że każdy żeton pochodzący z A ma jednocześnie oba zakończenia. B3. Oblicz udział E wśród rozstrzygniętych kart oraz granice logiczne dla całego zbioru. B4. Dodaj kopię Q2 z napisem „przepisano do zestawienia”. Pokaż różnicę między liczbą zapisów a liczbą żetonów. B5. Prowadzący informuje, że C posiada jedynie dozwoloną trasę X. Wskaż, jak zmienią się granice E, jeżeli dodatkowo przyjmiemy obowiązkowe przypisanie każdego żetonu. Bez nowego założenia o zakończeniu pozostaw Q8 w stanie U. Przekonaj grupę, że nieznany status nie jest ani błędem estetycznym, ani automatycznym zerem. Nie wolno podstawiać liczb rzeczywistych substancji lub komórek.
+
+##### Pracownia C (25 minut) — jedna granica, dwie perspektywy
+
+W fikcyjnym atlasie uczeń przypisał każdej z pięciu kart pojęcie E, X lub U. Drugi uczeń odtworzył mapę przy użyciu innych obrysów, zachowując połączenia. Trzeci natomiast zmienił jedno połączenie. W poniższej tabeli X i E opisują jedynie trasy modelowe, nie cechy osoby.
+
+| Karta | Mapa pierwotna | Mapa z innym obrysem | Mapa z inną relacją |
+|---|---|---|---|
+| A | E | E | E |
+| B | X | X | E |
+| C | U | U | U |
+| D | E | E | E |
+| F | X | X | X |
+
+C1. Ustal, ile etykiet uległo zmianie po przesunięciu obrysu, a ile po zmianie relacji. C2. Wypisz dowolną parę kart, która kończy się tą samą etykietą, lecz nie musi mieć tej samej drogi. C3. Wymyśl model ścieżki dla B przed i po zmianie, przy założeniu, że nie zmienia się nazwa źródła. Nie uzasadniaj tego żadną zmianą anatomii człowieka. W tabeli rozlicz przykład K: element pierwotny, element po zmianie, opis różnicy, informacja o tym, czego nie wiemy. C4. Zapisz krótki dialog dwóch fikcyjnych redaktorów. Jeden mówi: „Przesunąłem prostokąt, więc B stało się E”. Drugi objaśnia, dlaczego zmianę klasyfikacji uzasadnia zmiana relacji, a nie dekoracji graficznej. Przedstaw argument bez odwoływania się do autorytetu lub oceniania rozmówcy. C5. Dodaj do arkusza przypis, co oznacza U i dlaczego kolega korzystający z opisu tekstowego powinien mieć tę samą informację.
+
+##### Pracownia D (30 minut) — opracuj wniosek oraz infografikę
+
+Redaktor podręcznika proponuje podpis: „W narządzie F występują dwie drogi, dlatego oba rodzaje wydzielania zachodzą w takim samym zakresie. Zmiana obrysu wskazuje zmianę funkcji, a dwie kopie schematu potwierdzają istnienie dwóch odrębnych źródeł”. Zredaguj ten podpis, używając relacji z pracowni A i liczb z B. Przedstaw wyraźnie trzy niezależne osie: liczba kompletnych tras, liczba potwierdzonych żetonów, liczba różnych reprezentacji. Wypisz w tabeli każdą wadliwą tezę, powód korekty oraz lepsze zdanie. Współpracując w parach, niech jedna osoba przygotuje notatkę, a druga sprawdzi jej treść wyłącznie na podstawie danych. Można zamienić role w celu przećwiczenia obu kompetencji, lecz nie oceniamy szybkości ani sprawności manualnej.
+
+D1. Przygotuj prostokątny rysunek z dwoma źródłami, strzałką ciągłą i kreskowaną, legendą oraz podpisami tekstowymi dla każdego węzła. Wyznacz oddzielną ramkę dla trasy nieznanej. D2. Sporządź tekstową alternatywę z zachowaniem kolejności i znaczenia strzałek. D3. Wyjaśnij, jak unikniesz fałszywego wrażenia równych proporcji: na przykład zaznaczysz, że wszystkie pola mają rozmiar umowny, a schemat nie pokazuje liczby komórek. D4. Sprawdź, czy istnieje choć jedno zdanie, które nie ma podstawy w danych. Jeżeli istnieje, oznacz je jako hipotezę i opisz, czego wymagałoby jego rozstrzygnięcie wyłącznie w papierowej grze. D5. Przedstaw wnioski słuchaczowi, który nie zna nazewnictwa biologicznego, bez rezygnowania z poprawności pojęciowej. Nie odwołuj się do rzeczywistych rozpoznań, terapii ani praktycznych czynności na człowieku.
+
+##### Klucz odpowiedzi i ocena
+
+A: S1 ma pełną E (trzy odcinki), S2 pełną X (dwa odcinki), S3 tylko udokumentowany pierwszy odcinek. Razem pięć odcinków pełnych tras, szósty należy do fragmentu S3. Wspólny pierwszy przedział nie przesądza o wspólnej pełnej trasie. Włączenie L1 do obrysu nie zmienia relacji, wobec czego nie stanowi podstawy zmiany klasyfikacji. Zapis S1–Z1 zawiera mniej szczegółów niż zapis wszystkich trzech połączeń.
+
+B: A ma trzy żetony, B dwa, C trzy, czyli trzy źródła i osiem żetonów. E: Q1, Q3, Q4; X: Q2, Q6, Q7; U: Q5, Q8. Wśród sześciu znanych zakończeń E wynosi 3/6. W całym zbiorze granice E wynoszą 3/8–5/8, a kopia Q2 zwiększa liczbę zapisów do dziewięciu, nie liczbę żetonów. Po uwzględnieniu dodatkowej reguły o obowiązkowym zakończeniu Q8 musi być X, zatem granice E wynoszą 3/8–4/8. Bez tej reguły Q8 pozostaje nierozstrzygnięte. Nie porównujemy ich z wartościami hormonalnymi. Dopuszczalna notacja obejmuje liczebności albo proporcje, jeśli mianownik jest jawny.
+
+C: przesunięcie obrysu nie zmienia żadnej etykiety, zmiana relacji zmienia jedną: B. Karty A i D mają E, lecz etykieta nie gwarantuje identyczności całej drogi. Przykładowo B może początkowo przechodzić przez P do L, później w zmienionej fikcyjnej mapie przez I i C do Z. Jest to wyłącznie porównanie dwóch schematów. U pozostaje U. Nie przypisujemy alternatywnych tras na podstawie samego kształtu kartki.
+
+D: przykładowy skorygowany podpis: „Model F przedstawia dwie kompletne trasy o odmiennych właściwościach oraz jeden niekompletny fragment. Liczba tras nie jest miarą ilości wydzieliny. W odrębnym modelu B potwierdzono trzy zakończenia E i trzy X spośród ośmiu żetonów; dwa są nierozstrzygnięte. Zmiana obrysu nie zmieniła relacji, a kopia opisu nie tworzy kolejnego źródła”. Tabela ma wykazać trzy odrębne błędy: zamianę liczby typów na wielkość aktywności, zamianę położenia graficznego na funkcję i utożsamienie kopii z nowym źródłem. Dobra alternatywa tekstowa zawiera nazwy wszystkich węzłów i kierunek połączeń.
+
+**Rubryka (12 pkt):** A — 3 pkt za pełne i niepełne trasy, liczbę odcinków i granicę geometryczną; B — 3 pkt za poprawne mianowniki, granice i jawne założenie o C; C — 3 pkt za wynik porównania, kontrprzykład i czytelne uzasadnienie; D — 3 pkt za korektę trzech pomyłek, ilustrację z równoważnym opisem i neutralną granicę wniosku. Przyznaj częściowe punkty za poprawne elementy, poproś o odtworzenie toku pracy, nie oceniaj stanu zdrowia ani sprawności ucznia.
+
+##### 🎨 H5P — storyboard „Droga, nie obrys”
+
+Nie znaleziono w aktualnym drzewie tego kursu lokalnego, zgodnego i zweryfikowanego pakietu H5P. Poniższe to kompletny projekt ekranów, a nie plik .h5p, działająca animacja ani potwierdzenie importu do Moodle. Załączony SVG jest oryginalnym statycznym rysunkiem. Projekt przewiduje stopniowe odsłanianie warstw ilustracji po aktywacji przycisku, nie samoczynną animację.
+
+| Ekran | Działanie | Feedback / następny krok |
+|---|---|---|
+| 1 — dwa źródła | Odsłoń strzałki i wybierz, czy I/C oraz P/L to jedna czy dwie relacje. | Dwie: poprawnie; jedna: odróżnij przedziały. |
+| 2 — granica | Przełącz widok z obrysem wokół F lub z obrysem obejmującym L. | Typ trasy nie zmienia się bez zmiany połączeń. |
+| 3 — trzy kartki | Wybierz liczbę kompletnych tras 1, 2, 3. | 2 poprawnie; trzeci zapis to fragment, a nie pełna droga. |
+| 4 — nieznane | Wybierz przedział E: 3–5 lub 3–3 dla B bez dodatkowych reguł. | 3–5 poprawnie; drugi wariant nie uznaje dwóch U. |
+| 5 — warunek | Przejdź do slajdu „obowiązkowe zakończenie” albo „brak tej reguły”. | 3–4 przy dodatkowej regule o C, 3–5 bez niej. |
+| 6 — odtworzenie | Wpisz zdanie korygujące jeden błąd i porównaj z kluczem. | Sprawdź obiekt, relację, mianownik i ograniczenie. |
+
+Stylistyka: jasne tło, regularna siatka, duże oznaczenia literowe, czytelne kształty obiektów i kontrast. Każdy slajd ma równoważną wersję tekstową w tabeli, wybory słowne lub numerowane, feedback dostępny bez odtwarzania dźwięku i bez limitu czasu. Docelowo każda funkcja powinna być obsługiwalna klawiaturą; w tej wersji uczestnik korzysta z papieru, a nie z nieistniejącej interakcji. Projekt nie wymaga przeciągania ani rozpoznawania koloru. Prowadzący może zastosować odrębne wydruki kolejnych faz, w tym dla osób, które nie korzystają z ekranu.
+
+##### Źródła i multimedia 🌍
+
+- OpenStax, [An Overview of the Endocrine System](https://openstax.org/books/anatomy-and-physiology/pages/17-1-an-overview-of-the-endocrine-system) i [Epithelial Tissue](https://openstax.org/books/anatomy-and-physiology/pages/4-2-epithelial-tissue?query=glycolysis), źródła akademickie do podstawowych definicji, EN; wyłącznie linki, bez kopiowania grafik.
+- Khan Academy, Ryan Scott Patton, [Gruczoły endokrynne — film z polskimi napisami](https://pl.khanacademy.org/science/health-and-medicine/advanced-endocrine-system/endocrine-system-introduction/v/endocrine-gland-hormone-review), PL napisy/EN materiał, data publikacji nieustalona, strona wskazuje CC BY-NC-SA, dlatego tylko link; wskaż, w których zdaniach opisywana jest funkcja, a w których narząd.
+- Universitat Politècnica de València, [Glandular tissues | 6/50 | UPV](https://www.youtube.com/watch?v=aK1wpQXABJc), ok. 2014 według indeksu, tytuł EN, język audio niezweryfikowany; rozpoznaj w metadanych temat klasyfikacji tkanek.
+- Universitat Politècnica de València, [Glandular epithelium, generalities. Endocrine and exocrine glands](https://www.youtube.com/watch?v=rwgKV__gyWA), ok. 2023 według indeksu, tytuł EN, język audio niezweryfikowany; porównaj zakres zadeklarowanego tematu z poprzednim materiałem.
+- Česká televize, [Byl jednou jeden život: Hormony](https://edu.ceskatelevize.cz/video/17836-byl-jednou-jeden-zivot-hormony), CZ, data nieustalona, link do materiału edukacyjnego; wyłącznie dyskusja, czym różni się uproszczona narracja od mapy funkcji.
+- H5P, [Course Presentation](https://h5p.org/presentation), EN; opis typu treści i interakcji. Zobacz, czym różni się specyfikacja slajdu od zrealizowanego pakietu.
+
+Metadane publicznych stron sprawdzono 26.12.2026. Nagrania nie zostały odtworzone, pobrane, skopiowane ani osadzone w kursie. Nie potwierdzono praw ponownego użycia nagrań innych niż deklaracja licencji na stronie Khan Academy; żadnego nie reprodukujemy. Jeśli link nie działa, zadania praktyczne pozostają w pełni wykonalne na podstawie oryginalnych kart i schematów. Nie używamy fragmentów chronionych animacji, dźwięku ani muzyki.
+
+**Najważniejsze rozróżnienie:** typ wydzielania opisuje funkcjonalną relację między źródłem i przedziałami docelowymi. Obrys, liczba dróg oraz liczba zapisów o drodze nie stanowią zastępczych miar rzeczywistej czynności narządu.
+
 ---
 
 ## 4. Komórka endokrynna
