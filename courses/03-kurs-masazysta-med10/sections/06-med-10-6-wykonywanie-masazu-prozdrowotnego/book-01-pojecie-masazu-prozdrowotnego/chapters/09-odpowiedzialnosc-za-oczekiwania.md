@@ -74,12 +74,45 @@ Po dwa punkty za odpowiedź z uzasadnieniem; błędy krytyczne to nakłanianie d
 
 **Pamiętaj:** prawda — uczciwie opisuj dowody; piękno — szanuj godność człowieka; sprawiedliwość — nie uzależniaj bezpieczeństwa od ceny, wieku, płci ani stanu zdrowia.
 
+## 7. Pracownia D — audyt obietnicy w informacji o usłudze
+
+W [ustawie o przeciwdziałaniu nieuczciwym praktykom rynkowym, art. 5–6](https://eli.gov.pl/api/acts/DU/2023/845/text/U/D20230845Lj.pdf) [5] rozróżniono działania i zaniechania mogące wprowadzać konsumenta w błąd. Właściwe stosowanie ustawy zależy od charakteru działalności, okoliczności i aktualnych przepisów. Nie rozstrzygamy indywidualnie, czy określony gabinet naruszył prawo. Zajęcia mają pomóc wskazać nieuzasadnione twierdzenia, które mogą kształtować nierealistyczne oczekiwania. W [NCCIH: Finding Health Information Online](https://www.nccih.nih.gov/health/know-science/finding-and-evaluating-online-resources/finding-health-information-online/how-do-you-know-the-information-is-accurate) [6] podkreślono potrzebę sprawdzania dowodów stojących za twierdzeniami zdrowotnymi i odróżniania ich od świadectw oraz opinii.
+
+W fikcyjnym modelu zakład usługowy przygotował materiał informacyjny. W nagłówku wskazał pewny rezultat, a w przypisie umieścił niejasne zastrzeżenie, że wynik może być różny. Zadaniem kursanta jest odczyt całości, nie wyłącznie małego fragmentu, który wydaje się poprawny. Jeżeli dominująca obietnica nie ma podstawy, samo zastrzeżenie nie rozstrzyga o rzetelności całego przekazu. W ćwiczeniu nie tworzymy ani nie publikujemy rzeczywistej reklamy, lecz analizujemy wymyślone zdania oraz ich możliwy odbiór.
+
+| Karta | Modelowy problem | Kierunek korekty |
+|---|---|---|
+| AR1 | Nagłówek gwarantuje wynik, przypis sugeruje niepewność. | Usuń niepotwierdzoną gwarancję, wyjaśnij ograniczenia czytelnym językiem. |
+| AR2 | Świadectwo jednej osoby przedstawiono jako dowód skuteczności klinicznej. | Oddziel relację osoby od badania; nie uogólniaj. |
+| AR3 | Podano nazwę kwalifikacji, której osoba nie może udokumentować. | Nie przypisuj tytułów bez podstawy. |
+| AR4 | Zatajono informacje o zakresie usługi, istotne dla decyzji. | Przekaż rzeczywisty zakres, bez wymuszania akceptacji. |
+| AR5 | Twierdzi się, że brak poprawy oznacza niewłaściwą postawę klienta. | Nie obwiniaj osoby za niepotwierdzony efekt. |
+| AR6 | Osoba zgłasza nowe objawy; reklama sugeruje, że powinna zrezygnować z konsultacji. | Nie zastępuj właściwej opieki, a w realnym zagrożeniu zapewnij pilną pomoc. |
+
+Student przygotowuje jedną neutralną wersję komunikatu do AR1. Powinna określać charakter usługi, ograniczenie wiedzy o indywidualnym rezultacie i właściwą rolę w przypadku dolegliwości. Nie wymienia gwarantowanego zakresu ruchu, ustąpienia bólu ani przypuszczalnej liczby potrzebnych wizyt. Druga osoba recenzuje tekst z perspektywy odbiorcy, który nie zna terminów medycznych. Trzecia sprawdza, czy odtworzono zakres odpowiedzialności i bezpieczeństwa. 
+
+## 8. Pracownia E — nowe informacje, aktualizacja decyzji i zrozumienie
+
+W [wytycznych Rzecznika Praw Pacjenta dotyczących wyrażania świadomej zgody](https://nawigatorpacjenta.rpp.gov.pl/wp-content/uploads/2024/02/RPP_Zgoda_pacjenta.pdf#page=19) [7] omówiono potrzebę uwzględnienia zmian okoliczności mogących wpłynąć na decyzję o świadczeniu zdrowotnym. Ćwiczenie nie dotyczy ustalania formy zgody w konkretnym przypadku ani rzeczywistych dokumentów. Uczymy się rozpoznawać, że rozmowa o oczekiwaniach nie może być zamknięta raz na zawsze i nie zastępuje odpowiedniej kwalifikacji, wyrażenia woli oraz aktualnego bezpieczeństwa.
+
+Na fikcyjnej karcie zapisano propozycję usługi i jej planowany zakres. Po wyjaśnieniu osoba zgłasza dodatkowe pytanie o różnicę między rozluźnieniem a leczeniem choroby. Kursant zapisuje jej pytanie i przygotowuje prostą odpowiedź, zamiast uznawać je za dowód braku współpracy. W kolejnym modelu osoba zgłasza, że nie zrozumiała jednej informacji. Należy ją wyjaśnić inaczej, bez żądania podpisu zastępującego zrozumienie. Jeżeli pojawiają się nowe objawy, w rzeczywistej sytuacji właściwy specjalista powinien ocenić potrzebę dalszego działania, a w zagrożeniu należy zapewnić odpowiednią pilną pomoc.
+
+### 8.1. Dwie wersje informacji i kontrola potwierdzeń
+
+W modelowym rejestrze 12 osób otrzymało kartę informacyjną; 10 spośród nich ma potwierdzenie odbioru, 7 spośród 10 potwierdzony zapis omówienia, a 5 spośród 7 potwierdzone zrozumienie określonej części w fikcyjnym zadaniu. Udział potwierdzonych odbiorów to 10/12 ≈ 83,3%; omówień wśród odbiorów 7/10 = 70%; potwierdzonych wśród omówień 5/7 ≈ 71,4%. Całościowy udział kart z potwierdzonym polem zrozumienia wynosi 5/12 ≈ 41,7%. Nie jest to rzeczywista ocena zdolności pacjentów, skuteczności usługi ani prawnej ważności zgód. W modelu pokazuje rozróżnienie statusów dokumentacji.
+
+W drugim przebiegu prowadzący podaje poprawioną wersję treści. Nie wiadomo, czy odbiorcy wcześniejszej wersji otrzymali aktualizację. Kursant przygotowuje neutralny zapis różnicy oraz wskazuje, które potwierdzenia trzeba uaktualnić. Nie przesyłamy rzeczywistych informacji, nie używamy osobistych danych i nie przeprowadzamy zabiegów. Nie nakłaniamy do kontynuacji mimo zgłoszonego braku zgody.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
 2. RPP. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL.
 3. NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN.
 4. [Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta, Dz.U. 2024 poz. 581](https://eli.gov.pl/api/acts/DU/2024/581/text.html), z późniejszymi zmianami, PL.
+
+5. [Ustawa o przeciwdziałaniu nieuczciwym praktykom rynkowym, Dz.U. 2023 poz. 845, tekst ujednolicony](https://eli.gov.pl/api/acts/DU/2023/845/text/U/D20230845Lj.pdf), art. 5–6, PL.
+6. NCCIH. [Finding Health Information Online](https://www.nccih.nih.gov/health/know-science/finding-and-evaluating-online-resources/finding-health-information-online/how-do-you-know-the-information-is-accurate), EN.
+7. RPP. [Wytyczne dotyczące wyrażania świadomej zgody](https://nawigatorpacjenta.rpp.gov.pl/wp-content/uploads/2024/02/RPP_Zgoda_pacjenta.pdf#page=19), PL.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
 
