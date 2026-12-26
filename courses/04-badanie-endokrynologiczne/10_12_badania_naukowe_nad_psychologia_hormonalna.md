@@ -200,6 +200,115 @@ Metadane i adresy zweryfikowano 26.12.2026, nie odtwarzano nagrań. Publiczna do
 
 Z każdej karty przygotuj trzyzdaniowe podsumowanie: obserwacja, ograniczenie i warunek dalszego badania. Nie przypisuj osobom cech psychicznych na podstawie hormonów, płci ani jednego wyniku; unikaj stygmatyzacji. W zespole klinicznym znaczenie wyniku i ewentualną potrzebę diagnostyki ocenia właściwy specjalista, uwzględniając stan pacjenta.
 
+### 4.1. 📊 Pracownia wielokrotnych porównań: jak ujawnić rodzinę testów, zamiast liczyć tylko „dodatnie” wyniki
+
+**Cel:** nauczyć się odróżniać pojedynczą wartość p od rodziny porównań, jedną pomyłkę od ryzyka przynajmniej jednej pomyłki, porównanie opisane przed obejrzeniem danych od wyboru po ich obejrzeniu oraz korektę statystyczną od oszacowania wielkości zjawiska. Ćwiczenie rozwija odrębny problem z mini-recenzji w punkcie 4: wiele porównań i jeden wyeksponowany wynik. Poprzednie pracownie dotyczyły powtórzeń i warstw, selekcji kart przez wspólny skutek. Tutaj mamy kompletny zbiór fikcyjnych porównań, a problem polega na tym, że jedna rodzina daje wiele okazji do przypadkowego wyróżnienia. Nie są to dane psychologiczne, hormonalne ani kliniczne. Wszystkie wartości p zostały wymyślone jako napisy na kartach, nie wyliczone z obserwacji ludzi. Każdy próg poniżej jest parametrem gry statystycznej, nigdy progiem klinicznym.
+
+#### 📚 Teoria: zdarzenie pojedyncze i zdarzenie w rodzinie
+
+W badaniach nad psychologią hormonalną badacz może mieć do opisania wiele wymiarów konstruktu i wiele punktów czasowych. Pytanie o jedną określoną zależność różni się od pytania, czy gdziekolwiek w dużym zestawie pojawi się wynik wyróżniony według przyjętej reguły. Raport powinien pokazać, jakie porównania przeprowadzono, jakie rodziny i reguły ustalono przed analizą, co wykonano później i co było podstawą wyboru wyróżnionego wyniku. Stanowisko ASA [10] podkreśla, że same wartości p ani ich przekraczanie umownej granicy nie wystarczają do oceny twierdzeń naukowych.
+
+Przy prawidłowo skalibrowanym teście pod hipotezą zerową wartość p informuje o zachowaniu statystyki przy określonych założeniach metodologicznych, a nie o prawdopodobieństwie, że hipoteza zerowa jest prawdziwa. Nie jest miarą ważności zjawiska, jego rozmiaru ani prawdopodobieństwa powtórzenia wyniku. W naszej grze traktujemy wartości p jako gotowe liczby, bez oceniania ważności konkretnego testu statystycznego. Nie określamy żadnego zjawiska jako realnego tylko na podstawie tych liczb. Właściwa rodzina porównań wynika z pytań i zamierzonego zakresu wnioskowania, a nie z liczby wyników, które podobają się redaktorowi.
+
+Rozważ pięć karteczek z hipotetycznymi testami H1–H5. Załóżmy na chwilę, że wszystkie hipotezy zerowe są prawdziwe, a testy niezależne, z prawdopodobieństwem fałszywego wyróżnienia równym 0,05 każdy. Prawdopodobieństwo, że żadna z pięciu karteczek nie otrzyma znacznika, wynosi 0,95 do potęgi piątej, czyli około 0,7738. Ryzyko przynajmniej jednej takiej pomyłki to dopełnienie, około 0,2262 (22,62%). Nie dodajemy mechanicznie pięciu prawdopodobieństw jako dokładnego wyniku, ponieważ zdarzenia mogą się nakładać. Dla dwudziestu niezależnych testów analogiczna liczba wyniosłaby około 64,15%. Zależność między testami zmienia sposób obliczenia tej dokładnej wartości; nie przenosimy formuły potęgowej na dowolny zestaw korelujących wyników.
+
+Jedną z prostych metod kontroli prawdopodobieństwa przynajmniej jednego odrzucenia prawdziwej hipotezy w rodzinie jest korekta Bonferroniego. Jej uzasadnienie odwołuje się do ograniczenia prawdopodobieństwa unii zdarzeń sumą ich prawdopodobieństw; nie wymaga niezależności, jeżeli poszczególne wartości p są ważne. Dla m porównań i wybranego w grze poziomu α każdy próg wynosi α/m. Skorygowana wartość p dla pojedynczej karty wynosi min(1, m×p). Metoda Holma wykorzystuje uporządkowanie wartości p i porównania krokowe; także zapewnia kontrolę tego typu błędu przy ważnych wartościach p, bez założenia niezależności [7–9]. Nie oznacza to, że skorygowanie wyników rozwiązuje problem złego pomiaru, niepełnych danych, mylnego projektu, doboru rodziny po obejrzeniu wyników ani selektywnego raportowania. Te metody są statystycznymi regułami dla wcześniej opisanej rodziny, nie „certyfikatem prawdy”.
+
+| Pojęcie | Pytanie metodologiczne | Co nie wynika automatycznie |
+|---|---|---|
+| Surowa wartość p | Jak zachowuje się statystyka w określonym modelu dla pojedynczego testu? | Prawdopodobieństwo prawdziwości hipotezy |
+| Rodzina porównań | Dla jakiego zestawu wspólnie formułujemy wnioski? | Wyłącznie porównania wyróżnione po analizie |
+| FWER | Jakie jest ryzyko przynajmniej jednego fałszywego odrzucenia w rodzinie? | Udział pomyłek wśród wszystkich zgłoszonych wyników |
+| Korekta Bonferroniego | Jak rozdzielono limit błędu między porównania? | Wielkość i znaczenie efektu |
+| Metoda Holma | Jak przebiega uporządkowana sekwencja i zatrzymanie? | Prawo wybierania dowolnego kolejnego wyniku po zatrzymaniu |
+
+#### 🔢 Przykład rozwiązany: pięć kart, dwa sposoby opisania decyzji
+
+Dane są celowo skonstruowane, aby pokazać różnicę między metodami. W fikcyjnym protokole zadeklarowano jedną rodzinę pięciu testów, poziom błędu rodziny α=0,05 oraz jawny wybór metody do porównania w tym ćwiczeniu. Żaden wynik nie reprezentuje badania osoby. Decyzja „oznacz kartę” oznacza jedynie przejście reguły statystycznej gry. Nie jest wnioskiem o zdrowiu, terapii ani działaniu hormonu.
+
+| Identyfikator | Etykieta p surowa | Bonferroni: p skorygowana | Holm: p skorygowana |
+|---|---:|---:|---:|
+| A | 0,006 | 0,030 | 0,030 |
+| B | 0,012 | 0,060 | 0,048 |
+| C | 0,024 | 0,120 | 0,072 |
+| D | 0,080 | 0,400 | 0,160 |
+| E | 0,400 | 1,000 | 0,400 |
+
+W Bonferronim dla m=5 próg wynosi 0,05/5=0,010. Przechodzi tylko karta A, a karty B i C, choć mają surowe liczby mniejsze od 0,05, nie przechodzą w tej rodzinie tej reguły. Dla E iloczyn pięć razy 0,400 wyniósłby 2,0; skorygowana wartość p nie przekracza 1.
+
+W metodzie Holma porządkujemy liczby rosnąco razem z identyfikatorami. Na pierwszym stopniu porównujemy 0,006 z 0,010. Na drugim porównujemy 0,012 z 0,0125. Obie karty przechodzą. Na trzecim porównujemy 0,024 z 0,05/3 ≈ 0,0167; karta nie przechodzi i sekwencja zatrzymuje się. Nie sprawdzamy kolejnych pozycji w celu „odzyskania” osobnych pozytywnych decyzji; reguła jest krokowa. Skorygowane wartości uzyskujemy przez kolejne mnożniki od m do 1 i running maximum dotychczasowych iloczynów, ograniczone do 1. Dla pierwszych trzech pozycji iloczyny wynoszą 5×0,006=0,030; 4×0,012=0,048; 3×0,024=0,072. Dla dwóch ostatnich wynoszą odpowiednio 0,160 i 0,400. W przykładzie ciąg jest już niemalejący, ale w innym zestawie może być konieczny wybór większej wartości wygenerowanej w wcześniejszym kroku. Przypisujemy każdą skorygowaną liczbę pierwotnemu identyfikatorowi, aby sortowanie nie pomyliło tematów porównań.
+
+W notatce do tego przykładu napisz: „W zadeklarowanej rodzinie pięciu fikcyjnych testów A przechodzi obie reguły, B tylko regułę Holma; C–E nie przechodzą odpowiedniej procedury. Różnica wynika z wybranych procedur kontroli błędu; nie dowodzi różnej wielkości zjawisk”. Nie wybieramy metody na podstawie tego, która daje więcej znaków; obydwie zostały tutaj wskazane z góry jako przedmiot nauki. Rzeczywista analiza może mieć inną konstrukcję, model i sposób kontroli błędów, których ten arkusz nie rozstrzyga.
+
+```mermaid
+flowchart LR
+ A["Rodzina 5 porównań"] --> B["Sortowanie p: 0.006, 0.012, 0.024, 0.080, 0.400"]
+ B --> C["Bonferroni: każdy próg 0.010"]
+ B --> D["Holm: 0.010, 0.0125, 0.0167, 0.025, 0.050"]
+ C --> E["Jeden znacznik decyzji"]
+ D --> F["Dwa znaczniki, stop na trzecim"]
+ E --> G["Raportuj całą rodzinę i założenia"]
+ F --> G
+```
+
+**Tekst alternatywny:** pięć wartości p uporządkowano od 0,006 do 0,400. Bonferroni stosuje jednakową granicę 0,010 i oznacza A. Holm stosuje 0,010, następnie 0,0125, następnie około 0,0167; A i B przechodzą, na C reguła zatrzymuje się. W obu przypadkach raport zawiera wszystkie pięć porównań. Są to przykładowe liczby statystyczne, nie dane kliniczne.
+
+![Pięć kart z wartościami p oraz dwie reguły odmiennego porównywania, z wyraźnie oznaczonym zatrzymaniem.](materialy/10_12_wielokrotnosc_i_rodzina.svg)
+
+*Rycina autorska do tego warsztatu — bez kopiowania grafiki z cytowanych źródeł.*
+
+#### 🧩 Stanowisko A. Ryzyko pomyłki w całej rodzinie
+
+Na kartce wpisano liczbę 0,05 jako umowne prawdopodobieństwo fałszywego wyróżnienia pojedynczego testu w fikcyjnych, idealnych warunkach wszystkich prawdziwych hipotez zerowych. Oblicz prawdopodobieństwo co najmniej jednego fałszywego znacznika dla jednej, czterech i dziesięciu niezależnych prób. Następnie rozważ odmienny model: wszystkie cztery testy są dokładnymi kopiami tego samego wyniku (w pełni współzależne). Znak w jednym oznacza znak we wszystkich, ale wszystkie noszą różne etykiety drukarskie. Ile wyniesie prawdopodobieństwo przynajmniej jednej pomyłki w tym drugim, skrajnym modelu? Napisz, czy da się w nim użyć tego samego działania potęgowego.
+
+**Klucz A:** dla jednego testu 0,05. Cztery niezależne: 1−0,95⁴≈0,1855. Dziesięć niezależnych: 1−0,95¹⁰≈0,4013. Dla czterech identycznych kopii prawdopodobieństwo dowolnego fałszywego znacznika jest takie samo jak pierwszej karty, 0,05. Współzależność zmienia wartości prawdopodobieństwa; nie używamy formuły niezależnej potęgi w modelu idealnych kopii. Prowadzący ocenia zarówno obliczenia, jak i umiejętność wskazania konkretnego założenia modelu. Nie opisuj tych prawdopodobieństw jako ryzyka zdrowotnego.
+
+#### 📝 Stanowisko B. Krok w przód i stop
+
+Rodzina testów ma cztery etykiety, zapisane w celowo nieuporządkowanej kolejności: K 0,021; M 0,040; J 0,009; L 0,020. Przyjęty poziom α=0,05 dotyczy wyłącznie statystycznej reguły gry. Uporządkuj liczby z etykietami. Wyznacz próg Bonferroniego i jego skorygowane wartości dla wszystkich kart. Następnie wykonaj regułę Holma krokowo i pokaż, gdzie kończy się. Oblicz skorygowane wartości Holma, zachowując niemalejący ciąg. Czy pojedyncza pozycja później w kolejności ma prawo przejść tylko dlatego, że jej indywidualnie wyliczony próg jest większy? Zapisz krótki wniosek wraz z pełną rodziną.
+
+**Klucz B:** kolejność J 0,009, L 0,020, K 0,021, M 0,040. Jednakowy próg Bonferroniego 0,0125, wartości skorygowane J 0,036, L 0,080, K 0,084, M 0,160, przechodzi tylko J. Progi Holma w kolejności to 0,0125, około 0,0167, 0,025 i 0,05. J przechodzi, L nie przechodzi na drugim kroku, więc kończymy; nie przechodzą K ani M mimo wyższych progów dalszych kroków. Iloczyny: J 0,036, L 0,060, K 0,042, M 0,040. Running maximum daje 0,036, 0,060, 0,060, 0,060. Metoda Holma nie pozwala przecinać sekwencji ani cofać wcześniej osiągniętej wartości skorygowanej. W tym zestawie obie metody oznaczają tylko J. Zapisz redakcyjnie, że nieprzejście pozostałych reguł nie dowodzi równości ani braku jakiegokolwiek rzeczywistego efektu.
+
+#### 🗃️ Stanowisko C. Pełna lista i dokument przed analizą
+
+W archiwum fikcyjnego badania istnieją dwa dokumenty. Dokument D0 ma datę wcześniejszą niż udostępnienie liczb i wskazuje jedno pytanie główne, Q1, trzy pytania wtórne Q2–Q4 oraz cztery jeszcze niewyznaczone pytania eksploracyjne. Dokument D1 powstał później: pokazuje Q3, Q6 i Q8 jako „trzy główne odkrycia” oraz pomija Q1, Q2, Q4, Q5, Q7. Istnieje niezależny plik rejestru pokazujący, że Q1–Q8 zostały rzeczywiście wykonane. Prowadzący nie podaje, które z liczb były mniejsze od 0,05 — nie potrzeba ich do rozpoznania problemu sprawozdawczego.
+
+Twoje zadanie: utwórz tabelę z ośmioma etykietami, ich pierwotnym statusem, statusem opublikowanym i informacją „pokazano/pominięto”. Wskaż, które karty zyskały nowy status po ujawnieniu wyników. Sformułuj trzy pytania do autorów o zmianę protokołu, rodzinę porównań i dostępność pełnego zestawu wyników. Osobno zaznacz, że pytania eksploracyjne są dopuszczalne naukowo, ale nie powinny być przedstawiane jako wcześniej zaplanowane tylko dlatego, że zwróciły uwagę. Czy przemnożenie trzech pokazanych wartości p przez trzy ujawnia proces wyboru z ośmiu? Wyjaśnij dlaczego nie, bez proponowania retrospektywnego sposobu nadania wynikom statusu potwierdzającego.
+
+**Klucz C:** Q1 było główne i zostało pominięte. Q2–Q4 były wtórne; Q3 przedstawiono później jako główne, pozostałe pominięto. Q5–Q8 należą do udokumentowanych eksploracyjnych prac, spośród nich Q6 i Q8 pojawiły się w D1 pod nową etykietą, Q5 i Q7 pominięto. Potrzebujemy wersji datowanych przed analizą, rejestru wykonanych porównań, jawnego uzasadnienia zmian, pełnego opisu rodzin i wyników, a nie wyłącznie trzech wybranych kart. Przemnożenie trzech wyselekcjonowanych liczb przez trzy nie uwzględnia niewidocznego procesu wyboru. Nie imputujemy ukrytych wartości ani nie rozstrzygamy, jaka konkretna korekta byłaby właściwa bez znajomości całego projektu. Pytanie główne, rodzina i transparentność raportu są różnymi własnościami.
+
+#### ✉️ Stanowisko D. Pojedynczy wynik nie jest wielkością zjawiska
+
+Dwa fikcyjne raporty opisują ten sam wcześniej określony kontrast punktowy w jednostkach gry. R1 ma oszacowanie 0,2, przedział [0,1; 0,3] i surową wartość p=0,004, natomiast R2 wartości 4,0, [−1,0; 9,0] i p=0,12. Dane zostały wymyślone dla zilustrowania odrębności rozmiaru i precyzji; nie zakładaj tożsamości metod ani nie identyfikuj ich dokładnych testów wyłącznie z podanych liczb. Redaktor wybiera R1 jako „większe zjawisko”, bo ma mniejszą wartość p. Czy taki wniosek wynika z samej tabeli? Który raport ma większą wartość oszacowania punktowego? Który podaje węższy przedział? Jakie pytania należy zadać o znaczenie obu oszacowań, zgodność kontekstu i plan porównań?
+
+**Klucz D:** R2 ma większą wartość punktową (4,0 wobec 0,2), lecz znacznie szerszy przedział (10 jednostek wobec 0,2). R1 ma mniejszą surową wartość p i węższą podaną niepewność. Nie dowodzi to, że R1 dotyczy ważniejszego lub większego zjawiska, a nieprzejście arbitralnej reguły p w R2 nie dowodzi braku zjawiska. Aby zestawić raporty, trzeba znać definicję i jednostkę kontrastu, populację w modelu, sposób wyznaczenia przedziału, informacje o rodzinie testów i planie analizy. Nie przedstawiamy tych liczb jako danych o człowieku ani rozstrzygnięć klinicznych.
+
+#### ✅ Rubryka i produkt końcowy
+
+Po 0–3 pkt za każde stanowisko: A obliczenie zdarzenia rodzinnego i założenie o zależności; B poprawne sortowanie, metoda zatrzymania i wartości skorygowane; C dokumentacja statusów, rodziny i wyboru; D interpretacja oszacowania i niepewności bez utożsamiania ich z p. Łącznie 12 pkt. Trzy punkty oznaczają poprawne działanie i uzasadnienie, dwa drobną nieścisłość, jeden częściowe rozpoznanie problemu, zero odwrócenie sensu miary albo brak odpowiedzi. Przy zadaniu B szczególnie istotne jest zachowanie identyfikatora oraz niedopuszczenie do przerwania reguły zatrzymania. Przy C kluczowym błędem jest wyliczenie korekty tylko z pozytywnie wybranych testów. Przy D nie zastępuj niepewności wnioskiem o osobie.
+
+Na zakończenie uczestnik tworzy jednozdaniowy nagłówek dla fikcyjnego raportu i czterowierszową kartę metodologiczną: rodzina, wybrana z góry reguła, dostępny komplet wyników i ograniczenia oszacowania. Nagłówek nie może brzmieć „udowodniono mechanizm” tylko dlatego, że karta przeszła statystyczną regułę.
+
+#### 🎞️ Infografika H5P
+
+[Pakiet: rodzina i kolejność porównań](h5p/10_12_wielokrotnosc_i_rodzina.h5p). Cztery punkty odkrywania: komplet pięciu kart, Bonferroni, uporządkowana sekwencja Holma, zatrzymanie i pełny raport. Cztery ręcznie przełączane plansze prezentują kolejno wartości, jednakowy próg, zmienny próg i jawny wynik. Autorska animacja czterech klatek 1,8 s bez zapętlenia ilustruje kolejne etapy. Niezależnie od niej pozostają statyczna rycina, tabela i opis tekstowy. Trzy pytania ze sprzężeniem zwrotnym utrwalają pojęcie rodziny, stopu i zakresu p. Nie importowano pakietu ani nie sprawdzano renderu Moodle.
+
+#### 🌍 Literatura i publiczne multimedia
+
+7. Sture Holm, *A Simple Sequentially Rejective Multiple Test Procedure*, Scandinavian Journal of Statistics 1979;6:65–70. [Oryginalny artykuł, DOI](https://doi.org/10.2307/4615733); [kopia udostępniona przez USP](https://www.ime.usp.br/~abe/lista/pdf4R8xPVzCnX.pdf#page=2). Podstawa procedury krokowej; nie kopiujemy tekstu ani rycin.
+8. NIST, [How can we make multiple comparisons?](https://www.itl.nist.gov/div898/handbook/prc/section4/prc47.htm), oficjalny podręcznik metodologiczny, dostęp 26.12.2026.
+9. NIST, [Bonferroni's method](https://www.itl.nist.gov/div898/handbook/prc/section4/prc473.htm), dostęp 26.12.2026. Znaczenie rodziny porównań, równoczesnej kontroli błędu i uzasadnienia metody.
+10. Wasserstein RL, Lazar NA, *The ASA Statement on p-Values: Context, Process, and Purpose*, 2016, [DOI](https://doi.org/10.1080/00031305.2016.1154108). Właściwy zakres interpretacji wartości p i kompletność raportowania.
+
+| Materiał publiczny | Autor, data, język/region | Zastosowanie i zastrzeżenia |
+|---|---|---|
+| [Statistical Learning: 13.R.1 Bonferroni and Holm](https://www.youtube.com/watch?v=3pelOJpcnxA) | Stanford Online, Trevor Hastie, Robert Tibshirani, Jonathan Taylor (kurs), 07.10.2022, EN/USA | Rozróżnienie procedur; tylko link, licencja niepotwierdzona. |
+| [Statistical Learning: 13.R.1 Bonferroni and Holm II](https://www.youtube.com/watch?v=BLDCLw4ke-Q) | Stanford Online, 07.10.2022, EN/USA | Kontynuacja wykładu, metoda uporządkowana; tylko link, licencja niepotwierdzona. |
+| [20180709 Tabb 06 Multiple Testing Correction](https://www.youtube.com/watch?v=8-YFfbubSLc) | David Tabb, seria szkoleniowa University of Malawi College of Medicine, 2018 wg tytułu/opisu, EN/Malawi | Wykład o wielokrotnych testach i pojęciu FDR, odrębnym od FWER; tylko link, licencja niepotwierdzona. |
+
+Zweryfikowano publiczne metadane 26.12.2026, nagrań nie odtwarzano. Dostęp i licencję materiałów trzeba sprawdzić przed ich ponownym użyciem. Nie kopiowano chronionych nagrań ani grafiki. Wszystkie ćwiczenia, ryciny i dane symboliczne są autorskie; materiał do niezależnej recenzji dydaktycznej i statystycznej.
+
+
 ## 5. Karta oceny końcowej
 
 W formularzu zapisz: pytanie, projekt, populację, wynik główny, moment pomiaru, czynnik zakłócający, sposób obsługi braków, miarę efektu z niepewnością (jeśli podana), ograniczenie uogólnienia i zdanie o zastosowaniu. Wspólne omówienie powinno rozdzielać obserwację od hipotezy. Po 0–2 punkty za każde z pięciu kryteriów: projekt, jakość pomiaru, obliczenia, krytyka oraz granice praktyczne. Dla zaliczenia przykładowo 8/10, bez błędu przyczynowego i bez propozycji samodzielnego leczenia. Badania z udziałem ludzi wymagają właściwych procedur etycznych, ochrony danych i uprawnionego zespołu; kurs ich nie zastępuje.

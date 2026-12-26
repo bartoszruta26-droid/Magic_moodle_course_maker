@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="tit des">
+<title id="tit">Rodzina pięciu fikcyjnych porównań</title>
+<desc id="des">Pięć kart surowych A .006, B .012, C .024, D .080, E .400. Bonferroni próg .010 i przechodzi A. Holm kroki .010, .0125, .0167, .025, .050; A i B przechodzą, stop na C. Pełny raport obejmuje pięć kart.</desc>
+<rect width="900" height="510" fill="#eff4fa"/>
+<text x="24" y="34" font-family="sans-serif" font-size="21" font-weight="bold" fill="#123046">Rodzina porównań — pięć kart, dwie reguły</text>
+<g font-family="sans-serif" font-size="16" fill="#123046">
+<rect x="22" y="54" width="856" height="100" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="40" y="80" font-weight="bold">A. Pełna rodzina, uporządkowane wartości p</text>
+<g fill="#e1edf8" stroke="#123046"><rect x="54" y="94" width="136" height="44"/><rect x="213" y="94" width="136" height="44"/><rect x="372" y="94" width="136" height="44"/><rect x="531" y="94" width="136" height="44"/><rect x="690" y="94" width="136" height="44"/></g>
+<text x="83" y="121">A 0,006</text><text x="242" y="121">B 0,012</text><text x="401" y="121">C 0,024</text><text x="560" y="121">D 0,080</text><text x="719" y="121">E 0,400</text>
+<rect x="22" y="170" width="415" height="172" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="198" font-weight="bold">B. Bonferroni: jednakowa granica</text>
+<text x="39" y="225">Każda karta: 0,010</text>
+<g stroke="#123046"><rect x="40" y="244" width="65" height="64" fill="#d0eddd"/><rect x="114" y="244" width="65" height="64" fill="#f3f5f7"/><rect x="188" y="244" width="65" height="64" fill="#f3f5f7"/><rect x="262" y="244" width="65" height="64" fill="#f3f5f7"/><rect x="336" y="244" width="65" height="64" fill="#f3f5f7"/></g>
+<text x="63" y="266">A</text><text x="137" y="266">B</text><text x="211" y="266">C</text><text x="285" y="266">D</text><text x="359" y="266">E</text>
+<text x="53" y="290">TAK</text><text x="127" y="290">NIE</text><text x="201" y="290">NIE</text><text x="275" y="290">NIE</text><text x="349" y="290">NIE</text>
+<rect x="461" y="170" width="417" height="172" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="198" font-weight="bold">C. Holm: sekwencja i zatrzymanie</text>
+<g stroke="#123046"><rect x="477" y="244" width="70" height="64" fill="#d0eddd"/><rect x="555" y="244" width="70" height="64" fill="#d0eddd"/><rect x="633" y="244" width="70" height="64" fill="#fbe8b6"/><rect x="711" y="244" width="70" height="64" fill="#f3f5f7"/><rect x="789" y="244" width="70" height="64" fill="#f3f5f7"/></g>
+<text x="480" y="233" font-size="13">0,010</text><text x="558" y="233" font-size="13">0,0125</text><text x="636" y="233" font-size="13">0,0167</text><text x="714" y="233" font-size="13">0,025</text><text x="792" y="233" font-size="13">0,050</text>
+<text x="502" y="266">A</text><text x="580" y="266">B</text><text x="658" y="266">C</text><text x="736" y="266">D</text><text x="814" y="266">E</text>
+<text x="492" y="290">TAK</text><text x="570" y="290">TAK</text><text x="643" y="290">STOP</text><text x="726" y="290">---</text><text x="804" y="290">---</text>
+<rect x="22" y="360" width="856" height="114" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="40" y="390" font-weight="bold">D. Pełny raport: wszystkie karty, niezależnie od znacznika</text>
+<text x="40" y="418">Rodzina: 5. Reguła zadeklarowana. Wyniki A–E jawne.</text>
+<text x="40" y="446">Wartość p nie jest wielkością zjawiska ani jego znaczeniem.</text>
+<text x="22" y="495">Dydaktyczne liczby statystyczne, nie dane i nie progi kliniczne.</text>
+</g>
+</svg>
