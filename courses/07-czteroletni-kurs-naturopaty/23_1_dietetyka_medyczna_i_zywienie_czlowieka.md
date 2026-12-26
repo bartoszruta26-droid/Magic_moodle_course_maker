@@ -181,6 +181,187 @@ Etykieta może dostarczać wartościowych danych, ale wymaga odczytania zgodnie 
 W tym przebiegu nie dodawano niesprawdzonych materiałów słowackich, rosyjskojęzycznych, chińskich ani z pozostałych regionów. Uczestnik może wykonać cały warsztat bez oglądania filmu, ujawniania danych lub kupowania produktów.
 
 
+
+### 4.2. 🏷️ Data na etykiecie, zakres deklaracji i identyfikacja partii — pracownia czytania informacji
+
+**Cel:** po zakończeniu pracowni uczestnik potrafi ustalić, do jakiej informacji odnosi się data przedstawiona na reprodukcji etykiety, odróżnić datę od numeru partii oraz sporządzić neutralną kartę edukacyjną, w której zachowuje zakres i warunki pierwotnego komunikatu. Nie klasyfikuje przydatności rzeczywistej żywności ani nie podejmuje decyzji o spożyciu, przechowywaniu, sprzedaży lub obróbce. W pracowni są wyłącznie papierowe makiety, bez otwierania produktów, degustacji, pomiarów, doświadczeń mikrobiologicznych i rzeczywistych danych osobowych.
+
+#### 4.2.1. Data nie jest samodzielną wypowiedzią
+
+Data na opakowaniu jest elementem zdania. Sam zapis 18.02.2031 nie mówi, czy chodzi o dzień produkcji, termin przydatności do spożycia, datę minimalnej trwałości, datę wydruku etykiety czy datę wpisaną przez autora archiwum. Uczestnika interesuje przede wszystkim to, co faktycznie wyraża autor komunikatu i do jakiej jednostki odnosi swoje stwierdzenie.
+
+W Unii Europejskiej rozporządzenie 1169/2011 rozróżnia datę minimalnej trwałości i termin przydatności do spożycia. Pierwsza dotyczy zachowania określonych właściwości żywności w odpowiednich warunkach, drugi odnosi się do bezpieczeństwa żywności szybko psującej się z punktu widzenia mikrobiologicznego. EFSA przedstawia tę różnicę w kampanii edukacyjnej Safe2Eat. Zasadnicze rozróżnienie nie może zniknąć w tłumaczeniu jednego zwrotu na drugi. Tu uczymy się tylko semantyki drukowanego komunikatu. Z żadnej makiety nie wynika ocena konkretnego produktu, indywidualna porada żywieniowa ani kwalifikacja towaru do obrotu. Aktualne informacje w tym zakresie pochodzą z właściwych organów i przepisów, a nie z tego zestawu kart.
+
+W szkoleniu warto oddzielać również trzy osie czasu: datę, której dotyczy deklaracja, datę utworzenia dokumentu i chwilę jego pozyskania. Fotografia wykonana w marcu może przedstawiać etykietę z lutego. Data z pliku nie zastępuje daty z obrazu. Jeżeli fotografia dostępna jest w późniejszym katalogu, nadal może odnosić się do poprzedniego wariantu opakowania. Oznacza to, że dwa dokumenty przygotowane w różnym czasie mogą przedstawiać ten sam egzemplarz, a dwa dokumenty wykonane tego samego dnia nie muszą przedstawiać tej samej wersji.
+
+Warto przeczytać również informacje GIS o czytelności oznaczeń. Napis może odsyłać do innego miejsca opakowania. Odczytanie samego odsyłacza nie jest jeszcze odczytaniem jego treści; odczytanie oddzielnych cyfr nie zawsze pozwala połączyć je z właściwym napisem. Tę prostą zależność wykorzystamy w pracowni z awersami i rewersami papierowych kart.
+
+| Element | Co oznacza w dokumentacji kursowej | Czego nie rozstrzyga |
+|---|---|---|
+| Rodzaj deklaracji | Słowa identyfikujące kategorię informacji | Czy informacje o konkretnym rzeczywistym produkcie są prawdziwe |
+| Data | Zapis oznaczenia we wskazanym polu | Znaczenia pola bez jego nazwy i kontekstu |
+| Numer partii | Identyfikator grupy określonej przez podmiot | Tożsamości każdego egzemplarza lub jego historii |
+| Identyfikator reprodukcji | Numer karty używanej na zajęciach | Partii ani daty rzeczywistego produktu |
+| Wersja etykiety | Wariant informacji i układu dokumentu | Tożsamości wszystkich opakowań z podobnym wyglądem |
+| Stan odczytu | Czy napis odczytano, częściowo odczytano lub nie odczytano | Tego, czego nie pokazuje materiał |
+
+**Przykładowa pułapka:** jeśli kursant wpisuje „data ważności” bez wskazania oryginalnego sformułowania, usuwa istotną cechę informacji. W tabeli archiwalnej można oczywiście nazwać kolumnę „data na etykiecie”, lecz obok musi być oddzielna kolumna „rodzaj oznaczenia”. Pole może zawierać „nieustalony”, jeżeli reprodukcja nie pokazuje nagłówka. Nie należy dopuścić, by taki status został technicznie lub językowo zamieniony na jedną z dwóch właściwych kategorii.
+
+#### 4.2.2. Model odniesienia do źródła
+
+~~~mermaid
+flowchart TD
+ A["Papierowa karta etykiety"] --> B["Dosłowny odczyt słów i cyfr"]
+ B --> C["Powiązanie oznaczenia z właściwym polem"]
+ C --> D["Identyfikacja partii, wariantu i źródła"]
+ D --> E{"Czy odczyt oraz powiązanie są kompletne?"}
+ E -->|Tak| F["Zapis kategorii z zakresem źródła"]
+ E -->|Nie| G["Zapis niewiadomej i brakującego pola"]
+ F --> H["Neutralna karta dydaktyczna"]
+ G --> H
+~~~
+
+**Opis alternatywny własnego schematu:** papierową reprodukcję odczytuje się słowo po słowie. Następnie ustala się, jakie pole opisuje dany napis, oraz identyfikuje pochodzenie reprodukcji. Pełny odczyt umożliwia zapis kategorii; niepełny wymaga jawnego oznaczenia nieustalonego elementu. Obie drogi prowadzą do karty dydaktycznej, nie do orzeczenia o rzeczywistym produkcie. Kolor strzałek ani położenie bloków nie kodują znaczenia.
+
+#### 4.2.3. Pracownia A: jeden napis, cztery możliwe rekordy
+
+Prowadzący drukuje poniższe fikcyjne etykiety. Używa prostokątów z tekstem, nie opakowań handlowych. Wszystkie numery, nazwy i przyszłe daty są wymyślone. Na każdą kartę przeznacza dwie minuty samodzielnego odczytu, następnie uczestnicy porównują uzasadnienia w parach.
+
+| Karta | Pole widoczne na reprodukcji | Informacja archiwisty |
+|---|---|---|
+| A1 | Najlepiej spożyć przed: 18.02.2031 | Reprodukcja R1, pole ciągłe |
+| A2 | Należy spożyć do: 18.02.2031 | Reprodukcja R2, pole ciągłe |
+| A3 | L 18-02-31 | Reprodukcja R3, brak legendy kodu |
+| A4 | 18.02.2031 | Reprodukcja R4, obcięty lewy margines |
+| A5 | Najlepiej spożyć przed: patrz pole K | Reprodukcja R5, pole K poza kadrem |
+| A6 | K: 18.02.2031; awers z napisem jak w A5 | Reprodukcja R6, obie strony tej samej makiety |
+
+**Rozwiązanie krok po kroku.** Najpierw przepisujemy wyłącznie tekst widoczny na materiale. Wszystkie sześć rekordów pozostaje rozłącznych. A1 i A2 mają taki sam zapis kalendarzowy, ale różnią się jego kategorią. Dla A3 nie ma podstawy do odkodowania ciągu cyfr; litera L pomaga rozpoznać możliwy identyfikator partii, lecz bez legendy uczestnik nie przypisuje mu kalendarzowego znaczenia. W A4 widzimy datę bez określenia; podanie kategorii byłoby zgadywaniem.
+
+W A5 odczytano kategorię, ale nie odczytano daty. Nie wpisujemy więc „brak jakiejkolwiek informacji”. Kategoria jest ustalona i może zostać zachowana. W A6 otrzymano powiązane strony tej samej makiety; odniesienie do pola K jest w ćwiczeniu jednoznaczne, więc można zestawić słowa z cyframi.
+
+| Karta | Kategoria deklaracji | Odczyt daty jako elementu deklaracji | Uzasadnienie |
+|---|---|---|---|
+| A1 | Minimalna trwałość | 18.02.2031 | Widoczny pełny napis |
+| A2 | Termin przydatności | 18.02.2031 | Inny pełny napis |
+| A3 | Nieustalona | Nieustalony | Brak znaczenia kodu |
+| A4 | Nieustalona | Niepowiązana liczba kalendarzowa | Brak nagłówka |
+| A5 | Minimalna trwałość | Nieodczytana | Pole wskazane poza kadrem |
+| A6 | Minimalna trwałość | 18.02.2031 | Powiązane strony jednej makiety |
+
+Omówienie: w A5 i A4 brakuje różnych elementów i różne pytania trzeba postawić archiwiście. W pierwszej sytuacji potrzebujemy reprodukcji wskazanego pola; w drugiej potrzebujemy nagłówka lub innego potwierdzonego kontekstu. W obu sytuacjach odpowiedź „nie wiadomo” byłaby formalnie ostrożna, ale mało użyteczna. Dobre opisanie niewiadomej wskazuje, co jest już znane i jaki fragment nie został pokazany.
+
+**Miniaturowa korekta słownika:** zaproponowane przez fikcyjnego redaktora wspólne tłumaczenie „expiry date” dla wszystkich powyższych kart nie zachowuje informacji kategorii. Kursant zapisuje raczej angielski termin odpowiadający udokumentowanemu rodzajowi oznaczenia, a polski tekst zachowuje obok. Przy A3–A4 nie przypisuje angielskiej kategorii. Nie tłumaczy niewiadomej na pewność.
+
+#### 4.2.4. Pracownia B: kiedy zdjęcie rewersu nie jest rewersem właściwego awersu
+
+W fikcyjnym archiwum edukacyjnym znajdują się cztery papierowe karty. Nauczyciel zasłania ilustrację produktu, bo obrazek nie jest identyfikatorem. Na dwóch awersach widnieją niemal identyczne grafiki. Dokumentowana jest wyłącznie metodologiczna tożsamość reprodukcji.
+
+| Reprodukcja | Strona | Makieta | Partia | Wersja | Odczyt |
+|---|---|---|---|---|---|
+| B1 | Awers | P7 | K2 | V1 | Napis odsyła do pola D |
+| B2 | Rewers | P7 | K2 | V1 | D zawiera datę A |
+| B3 | Rewers | P7 | K8 | V2 | D zawiera datę B |
+| B4 | Rewers | P7 | nieczytelna | V1 | D zawiera datę C |
+
+Nauczyciel przedstawia trzy propozycje połączenia: B1+B2, B1+B3, B1+B4. Zadanie nie polega na wskazaniu najbardziej prawdopodobnej daty, lecz na wyjaśnieniu, jaki jest stopień potwierdzenia tożsamości. W schemacie pracowni „makieta” identyfikuje wzór, a „partia” i „wersja” są osobnymi cechami. Artykuł szkoleniowy nie ustanawia prawnych reguł znakowania partii; używa umownych pól karty.
+
+B1+B2 jest jedyną udokumentowaną parą według wszystkich trzech identyfikatorów w modelu. B1+B3 ma tylko wspólną nazwę makiety. Partia i wersja są inne, więc przepisanie daty z B3 do B1 tworzyłoby nowy, nieuzasadniony rekord. B1+B4 ma tę samą makietę i wersję, ale nie można potwierdzić partii. To nie jest udokumentowana sprzeczność numerów partii: numer z B4 jest nieczytelny. Nie można też uznać, że numery są zgodne.
+
+Następnie uczestnicy otrzymują nową notatkę B5: „B4 i B1 sfotografowano tego samego dnia”. Czy pomaga ona rozstrzygnąć tożsamość? Nie, bo tego samego dnia można wykonać reprodukcje wielu kart. Potrzebne jest powiązanie dotyczące konkretnego obiektu, nie zdarzenia wspólnego dla wielu obiektów. Uczestnik zapisuje: „brak potwierdzenia partii rewersu B4; wspólna data pozyskania obrazu nie rozstrzyga parowania”. W raporcie pozostają wszystkie identyfikatory źródłowe.
+
+**Wariant rozszerzony:** prowadzący dodaje notatkę archiwalną mówiącą jednoznacznie, że B1 i B4 stanowią dwa widoki tej samej makiety, przy czym B4 ma nieczytelne pole partii. Czy nadal brak potwierdzenia łączenia? Nie: pojawił się niezależny dowód tożsamości na poziomie egzemplarza. Można aktualizować status parowania, zachowując uwagę, że kodu z B4 nadal nie odczytano. W tym rozróżnieniu tkwi sens dokumentowania źródeł: potwierdzenie tożsamości nie jest tym samym co potwierdzenie każdego pola odczytanego z obiektu.
+
+#### 4.2.5. Pracownia C: jak redagować dwujęzyczny materiał edukacyjny
+
+Fikcyjna wystawa w bibliotece przygotowuje trzy obok siebie umieszczone tablice. Każda zawiera materiał w innym języku i z innego regionu. Celem jest porównanie terminologii, a nie opracowanie uniwersalnego przepisu. Na tablicy P znajduje się tekst GIS o dwóch rodzajach oznaczenia; tablica U odsyła do brytyjskiego filmu instytucjonalnego, natomiast tablica A do filmu australijskiej administracji. Sam fakt, że oba filmy posługują się angielskim, nie oznacza wspólnego systemu prawa żywnościowego.
+
+Zadaniem dwóch zespołów jest stworzenie opisu tablic dla osoby, która nie zna angielskiego. Pierwszy zespół proponuje nagłówek „Wszystkie daty oznaczają to samo na całym świecie”. Drugi zespół proponuje „Wprowadzenie do dwóch kategorii dat: przykład UE, Wielkiej Brytanii i Australii; szczegółowy kontekst prawny jest odrębny”. Wybieramy drugi nagłówek, bo umożliwia porównanie pojęć bez rozciągania kompetencji jednej instytucji na inną jurysdykcję.
+
+Każdemu materiałowi przypisujemy kraj, organizację, datę publikacji, język i typ zasobu. Krótki film może mieć dobrą wartość edukacyjną, ale dopóki dostępna jest wyłącznie jego strona z metadanymi, nie potwierdzamy kompletności wszystkich wypowiedzianych w nim twierdzeń. Nie przepisujemy napisów z nagrania, nie pobieramy elementów graficznych ani dźwiękowych. Własne omówienie opiera się tutaj na pierwotnym źródle właściwym dla tematu.
+
+Zespół sporządza wzór notatki:
+
+| Pole karty | Przykładowy wpis |
+|---|---|
+| Cel | Pokazać, że kategoria daty jest częścią znaczenia |
+| Źródło podstawowe | UE, rozporządzenie 1169/2011, art. 24 i załącznik X |
+| Źródło edukacyjne | EFSA, polska strona kampanii Safe2Eat |
+| Materiał dodatkowy | Brytyjski film Food Standards Agency |
+| Zakres | Terminologia, nie kwalifikowanie produktu |
+| Ograniczenia | Film nie jest prawnym źródłem dla Polski |
+
+Własna tablica biblioteczna mówi tylko o znaczeniu informacji. Nie umieszcza procentów ryzyka, terminów dodatkowego przechowywania, porównań stanów zdrowia ani rekomendacji co do rzeczywistego jedzenia. Także pytania osoby odwiedzającej wystawę mogą mieć różne cele: prośba o tłumaczenie słowa to co innego niż pytanie o bezpieczeństwo konkretnego produktu. Pierwsza mieści się w zadaniu dydaktycznym, druga nie wynika z papierowej makiety.
+
+#### 4.2.6. Pracownia D: projekt czytelnego materiału bez utraty treści
+
+Zespół musi zmieścić sześć kart A1–A6 na jednej stronie przewodnika. W projekcie pierwszym umieszcza tylko daty, a różnicę kategorii wyraża kolorem niebieskim i zielonym; brak informacji oznacza pusty wiersz. W projekcie drugim umieszcza pełną nazwę kategorii, czytelną datę i oddzielny status odczytu. Wprowadzono też tekst „pole poza kadrem” dla A5. Oba projekty można zmieścić na stronie, ale tylko drugi zachowuje rozróżnienia opisane w pracowni A.
+
+Prowadzący symuluje sytuację, w której czytelnik otrzymuje tekst bez formatowania kolorystycznego. Prosi o odczyt pierwszego projektu, następnie drugiego. W pierwszym nie da się ustalić, czym jest data A1 lub A2, bez znajomości legendy koloru. W drugim nazwa kategorii pozostaje czytelna także bez koloru. Tekst stanowi podstawową warstwę informacji, a kolor może jedynie wspierać orientację.
+
+W trzecim, poprawionym projekcie uczestnik dodaje krótką legendę słowną i wskazanie pochodzenia danych. Używa nagłówków tabeli, a nie samych skrótów. Przy wierszu A3 zapisuje „kod partii: widoczny; znaczenie daty: nieustalone”, a przy A4 „cyfry: widoczne; rodzaj daty: nieustalony”. Uczestnik może ukończyć całe ćwiczenie bez konieczności widzenia zdjęcia, rozpoznawania kolorów lub korzystania z żywności. Nie wymaga się od niego dzielenia prawdziwych informacji o nawykach żywieniowych.
+
+Test koleżeński: osoba nieuczestnicząca w projektowaniu dostaje wyłącznie tekst przewodnika. Jej zadaniem jest wskazanie różnicy między A4 i A5 oraz powiązanie B1 z właściwą stroną w pracowni B. Jeżeli odpowiedzi są prawidłowe, tekst przekazuje główną część wymaganej informacji. Nie jest to dowód dostępności dla wszystkich potrzeb, ale jawny test konkretnego celu dydaktycznego. Na końcu zespół dopisuje datę wersji przewodnika, żeby odróżnić datę publikacji od dat widniejących na reprodukcjach.
+
+#### 4.2.7. 📝 Praktyka samodzielna: sześć niezależnych kart
+
+Wszystkie poniższe sytuacje są fikcyjnymi zadaniami redaktora wystawy edukacyjnej. Odpowiedź powinna zawierać krótkie zdanie i nazwanie pola, którego nie można ustalić.
+
+1. Na reprodukcji C1 widać datę 17.03.2031 bez tekstu. Katalog opisuje ją jako „termin przydatności”. Czy opis katalogu można traktować jako odczyt z etykiety? Rozdziel źródła informacji.
+2. C2 zawiera pełny napis minimalnej trwałości oraz numer partii F4. C3 zawiera pełny napis terminu przydatności oraz numer partii G7. Daty kalendarzowe są takie same. Czy zapis „identyczne informacje” w tabeli jest uzasadniony?
+3. C4 wskazuje miejsce D1, ale fotografia nie obejmuje tego miejsca. C5 obejmuje D1 z innej wersji makiety. Jaką kategorię można już odnotować i jakiego potwierdzenia brakuje?
+4. Archiwista poprawił kategorię w katalogu na podstawie nowej reprodukcji. W dniu wcześniejszego ćwiczenia reprodukcja nie była znana. Jak opisać wcześniejszą odpowiedź i aktualną wersję?
+5. Film z zagranicznego urzędu, opublikowany pięć lat przed przygotowaniem lekcji, ilustruje dwa pojęcia. Redaktor wpisuje „aktualny przepis polski” jako typ filmu. Wskaż dwa odrębne błędy.
+6. Przewodnik rozróżnia typ oznaczenia jedynie tłem dwóch kolorów. Zaproponuj neutralne poprawki, które zachowują datę, kategorię, status odczytu i pochodzenie. Nie oceniaj przydatności żadnego produktu.
+
+#### 4.2.8. ✅ Klucz i rubryka
+
+1. Katalog to odrębna relacja; oryginalna reprodukcja dokumentuje jedynie cyfry. Kategorię opisujemy jako deklarację katalogu, nie odczyt z etykiety. Brakujący fragment to nagłówek reprodukcji.
+2. Identyczność dat nie oznacza identyczności kategorii, partii ani historii obiektu. W tabeli można zaznaczyć zgodność daty kalendarzowej przy rozbieżności pozostałych pól.
+3. Jeżeli C4 wskazuje rodzaj oznaczenia, zapisujemy go wraz z odsyłaczem D1; nie uzupełniamy z C5. Brak potwierdzenia, że pole D1 należy do tej samej wersji i jednostki.
+4. Starszą odpowiedź oceniamy na podstawie danych dostępnych wtedy, nowy opis oznaczamy datą i dowodem korekty. Nie przepisujemy późniejszego dowodu do wcześniejszego arkusza jako dostępnego wcześniej.
+5. Materiał edukacyjny nie jest przepisem, a organ zagraniczny nie jest źródłem polskiego prawa tylko dlatego, że używa rozpoznawalnych terminów. Aktualność normy wymaga niezależnego sprawdzenia.
+6. Tekst kategorii obok daty, słowny status odczytu, identyfikator reprodukcji oraz legenda niezależna od koloru. Przepisanie „nieczytelne” nie może zmienić niewiadomej w twierdzenie o produkcie.
+
+Rubryka: 0 punktów za pominięcie lub błędne utożsamienie pojęć; 1 punkt za rozpoznanie bez uzasadnienia lub niewłaściwie przypisane źródło; 2 za poprawne rozróżnienie i uzasadnienie na podstawie karty. Maksimum 12 punktów. Zadania dotyczą kolejno źródła, rodzaju deklaracji, związku z egzemplarzem, wersji czasowej, kontekstu materiału i czytelności. Uczestnik może poprawić własny wpis po otrzymaniu klucza. Kryterium dotyczy zapisu danych, a nie zachowań żywieniowych ani uprawnień zawodowych.
+
+#### 4.2.9. 🔗 Materiały i źródła
+
+Źródła podstawowe, sprawdzone pod kątem dostępności i tematu 26.12.2026:
+
+- [Rozporządzenie UE 1169/2011, tekst po polsku, EUR-Lex](https://eur-lex.europa.eu/eli/reg/2011/1169/oj?locale=pl), art. 24 i załącznik X; akt prawny, którego zakres należy odróżnić od przykładów innych państw.
+- [EFSA, Data ważności żywności, Safe2Eat](https://www.efsa.europa.eu/pl/safe2eat/food-date-labelling) — polska wersja materiału edukacyjnego instytucji UE, terminologia dwóch rodzajów oznaczeń.
+- [GIS, Czytelne oznaczanie daty minimalnej trwałości i terminu przydatności do spożycia](https://www.gov.pl/web/gis/czytelne-oznaczanie-daty-minimalnej-trwalosci-i-terminu-przydatnosci-do-spozycia---ulotka-dla-przedsiebiorcow) — polski materiał informacyjny, 2026, pomoc przy analizie czytelności; link zamiast kopiowania ilustracji.
+- [Komisja Europejska, Food Waste Resources Library](https://food.ec.europa.eu/food-safety/food-waste/resources-library_en) — międzynarodowy katalog materiałów i badań, nie źródło uprawnień do kopiowania zawartych tam materiałów.
+
+Materiały uzupełniające — sprawdzono publicznie dostępne metadane, nie odtworzono całych filmów, nie potwierdzono licencji pozwalającej na redystrybucję; używa się odsyłaczy:
+
+| Autor i tytuł | Region, język, data | Wartość dydaktyczna i ograniczenie |
+|---|---|---|
+| [Food Standards Agency: Use by vs best before dates](https://www.youtube.com/watch?v=CDIpDupYPiY) | Wielka Brytania, EN, 04.07.2016, YouTube | Instytucjonalne wyjaśnienie rozróżnienia; nie traktować jako przepisu polskiego |
+| [NSW Food Authority: Food labels: Date marks](https://www.youtube.com/watch?v=eLjgVvsgKfo) | Australia, EN, 21.06.2023, YouTube | Porównanie słownictwa; oddzielić jurysdykcję australijską |
+| [Carolyn Beans, TED-Ed: Food expiration dates don't mean what you think](https://www.youtube.com/watch?v=jDg8DQl7ZeQ) | USA, EN, 06.06.2023, YouTube | Edukacyjny przykład problemu niejednolitego oznakowania i marnowania; nie jest źródłem normy UE ani podstawą decyzji o spożyciu |
+
+Nie potwierdzono odpowiednio trafnych zweryfikowanych filmów czeskich, słowackich, rosyjskojęzycznych, chińskich lub japońskich dla tego podtematu. Nie dodano przypadkowych odsyłaczy. Diagram i makiety tabelaryczne są autorskie; nie wykorzystano zewnętrznych grafik.
+
+#### 4.2.10. 🎮 Specyfikacja ćwiczenia H5P (nie jest działającym pakietem)
+
+Proponowany typ Question Set, język pl, 6 jednokrotnych wyborów, po 1 punkcie; informacja zwrotna po odpowiedzi, możliwość powtórzenia i odczyt tekstowy. Nie wykryto kompatybilnego pakietu H5P w drzewie tego kursu; brak manifestu oraz potwierdzonych zależności wykonawczych. Nie importowano do Moodle.
+
+| Pytanie | Opcje, prawidłowa pogrubiona | Komunikat dla poprawnej i błędnej odpowiedzi |
+|---|---|---|
+| Na karcie widnieją jedynie cyfry daty. Co wiadomo? | **Zapis cyfr** / Kategoria daty / Numer partii | Tak, znamy cyfry; pozostałych pól nie ustalono. |
+| Awers odsyła do niewidocznego pola. Jaki status daty? | Data identyczna z inną kartą / **Nieodczytana** / Niezgodna | Dobrze, odsyłacz nie jest wynikiem odczytu. |
+| Dwie daty są takie same, kategorie różne. Co jest zgodne? | **Data kalendarzowa** / Cały komunikat / Tożsamość obiektu | Tak, tylko jedno pole jest zgodne. |
+| Rewers ma inną partię. Czy można go przypisać do awersu? | Tak po nazwie / **Brak potwierdzenia** / Tak po wyglądzie | Numer i wersja pozostają odrębnymi cechami w modelu. |
+| Film zagraniczny wyjaśnia termin. Co stanowi? | Polski przepis / **Pomoc dydaktyczną z własnym kontekstem** / Badanie produktu | Dobrze, typ i jurysdykcję należy zachować. |
+| Kolor jest jedynym nośnikiem kategorii. Jak poprawić? | Zwiększyć nasycenie / Usunąć status / **Dodać tekst kategorii** | Tekst zachowuje informację bez zależności od koloru. |
+
+Plan walidacji przyszłego pakietu: po wyborze obsługiwanej wersji biblioteki sprawdzić manifest, sześć zadań, trzy odpowiedzi z jedną poprawną, punktację, komunikaty, obsługę klawiaturą i tekstowy zamiennik. Przejść wszystkie ścieżki poprawne i błędne w środowisku testowym tylko po odrębnej autoryzacji. Alternatywą bez H5P są pracownia A i zadania z kluczem powyżej.
+
+**Podsumowanie:** zapis etykiety jest twierdzeniem w konkretnym kontekście. Zachowanie jego rodzaju, źródła, zakresu i nieustalonych elementów jest umiejętnością edukacyjną, której nie zastępuje pojedyncza data.
+
+
 ## 5. Dietetyka kliniczna i sygnały wymagające konsultacji
 
 Niepokojące zmiany obejmują między innymi utrzymującą się trudność jedzenia, niezamierzone pogorszenie stanu odżywienia, częste wymioty, narastające zaburzenia połykania czy niemożność przyjmowania płynów. W takich sytuacjach zamiast proponować restrykcyjny sposób żywienia należy wspomóc kontakt z właściwym zespołem medycznym. NICE opisuje przesiewową ocenę ryzyka niedożywienia i postępowanie przy dysfagii oraz podkreśla rolę odpowiednio przygotowanego personelu [5]. W razie poważnych objawów, w tym zaburzeń świadomości, duszności lub zadławienia, należy pilnie wezwać pomoc.
