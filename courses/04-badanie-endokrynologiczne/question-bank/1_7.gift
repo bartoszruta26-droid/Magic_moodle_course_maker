@@ -1,0 +1,71 @@
+::ENDO_01_07_01_T0::Ile kart ma znak w T0 w tabeli stanowiska A? {
+=2 z 10#K1 i K2 mają znak w migawce T0.
+~4 z 10#Cztery karty mają znak w T3, nie w T0.
+~6 z 10#Sześć różnych kart ma znak w całym okresie.
+}
+
+::ENDO_01_07_02_T3::Jaka jest wartość stanu punktowego w T3 w A? {
+=4 z 10#K3 K4 K5 K6 należą do migawki T3.
+~6 z 10#To unia okresowa, nie stan punktowy.
+~4 z 8#Osiem jest mianownikiem pierwszych wejść.
+}
+
+::ENDO_01_07_03_UNIA::Jaka jest liczba różnych kart ze znakiem w całym A? {
+=6#Unia obejmuje K1 do K6, każdą kartę raz.
+~11#To suma liczników migawek z powtórzeniami.
+~4#To stan w T3, nie unia.
+}
+
+::ENDO_01_07_04_NOWE::Który iloraz opisuje udział pierwszych wejść w A? {
+=4 z 8#Cztery pierwsze wejścia wśród ośmiu początkowo bez znaku.
+~4 z 10#Pełna pula zawiera dwie karty już ze znakiem.
+~6 z 10#To zakres okresowy.
+}
+
+::ENDO_01_07_05_WZNOWIENIE::Jak policzyć K3 w T3 w liczniku pierwszych wejść? {
+=Nie dodawać drugi raz#K3 miała pierwsze wejście w T1.
+~Dodać jako następne pierwsze wejście#Po przerwie jest wznowienie, nie pierwsze.
+~Usunąć jej pierwsze wejście T1#Wznowienie nie usuwa historii pierwszego wejścia.
+}
+
+::ENDO_01_07_06_CZAS::Ile kartookresów wynosi suma w rejestrze C? {
+=7#Suma to 1 plus 1 plus 2 plus 3.
+~12#Nie każda karta pozostaje w obserwacji do T3.
+~2#To licznik wejść, nie suma czasu.
+}
+
+::ENDO_01_07_07_BRAK::Dlaczego w C udział 2 z 4 nie opisuje bez zastrzeżenia całego T0 do T3? {
+=Jedna karta bez wejścia kończy obserwację przed T3#Nie znamy późniejszego stanu B3.
+~W C są trzy wejścia#Tabela zawiera dwa wejścia.
+~Mianownik czasu jest większy niż w D#Suma czasu w C jest mniejsza; problemem jest nieznany stan końcowy.
+}
+
+::ENDO_01_07_08_KLUCZE::Ile odrębnych kluczy zdarzeń znajduje się w pliku C? {
+=6#Klucze e1 do e6; dwie kopie nie tworzą nowych zdarzeń.
+~8#Osiem jest liczbą wierszy.
+~4#Cztery jest liczbą różnych kart.
+}
+
+::ENDO_01_07_09_Q3::Co wynika o Q3 z wiersza w7? {
+=Zarejestrowano usunięcie znaku, nie czas pierwszego nadania#Wiersz nie mówi o wcześniejszej pełnej historii.
+~Q3 ma pierwsze nadanie w T2#Wpis to usunięcie, nie nadanie.
+~Q3 nie miała znaku w całym okresie#Zapis usunięcia wskazuje wcześniejszy znak według reguły gry.
+}
+
+::ENDO_01_07_10_STAN::Który nagłówek pasuje do migawki T1 w D? {
+=P częstsze niż Q w T1#P ma 42 ze 100 i Q 22 ze 100.
+~Q częstsze niż P w T1#Q ma mniejszy stan punktowy.
+~Oba znaki mają ten sam stan#Migawki pokazują różne wartości.
+}
+
+::ENDO_01_07_11_UDZIAL::Jaki jest udział pierwszych wejść Q w D? {
+=20 z 90#Dziewięćdziesiąt kart początkowo nie ma Q.
+~20 ze 100#Cała pula zawiera dziesięć kart z Q w T0.
+~30 ze 100#To unia okresowa Q.
+}
+
+::ENDO_01_07_12_PRZECIECIE::Co wiadomo o zdaniu 70 procent kart ma co najmniej jeden znak w całym okresie D? {
+=Jest możliwe, ale nie wynika z danych#Przedział unii wynosi 48 do 78; potrzebne przecięcie.
+~Jest na pewno prawdziwe#Nie znamy nakładania się znaków.
+~Jest niemożliwe także w całym okresie#W całym okresie unia może osiągnąć 78 kart.
+}

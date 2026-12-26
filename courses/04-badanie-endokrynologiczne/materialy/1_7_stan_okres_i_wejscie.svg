@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="tit des">
+<title id="tit">Różne widoki papierowego rejestru</title>
+<desc id="des">A: migawka T0: 2 kartoniki z ośmiu; B: trzy pierwsze wejścia wśród sześciu kart początkowo bez znaku i dziesięć kartookresów; C: migawka T2 trzy z ośmiu; D: pięć różnych kart w całym okresie. To fikcyjny model bez danych ludzi.</desc>
+<rect width="900" height="510" fill="#eff4fa"/>
+<text x="24" y="34" font-family="sans-serif" font-size="21" font-weight="bold" fill="#123046">Papierowy rejestr: cztery widoki, różne pytania</text>
+<g font-family="sans-serif" font-size="16" fill="#123046">
+<rect x="22" y="54" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="82" font-weight="bold">A. T0: 2/8</text>
+<g stroke="#123046"><rect x="56" y="109" width="56" height="48" fill="#cfe4fc"/><rect x="120" y="109" width="56" height="48" fill="#cfe4fc"/><rect x="184" y="109" width="56" height="48" fill="#fff"/><rect x="248" y="109" width="56" height="48" fill="#fff"/><rect x="56" y="165" width="56" height="48" fill="#fff"/><rect x="120" y="165" width="56" height="48" fill="#fff"/><rect x="184" y="165" width="56" height="48" fill="#fff"/><rect x="248" y="165" width="56" height="48" fill="#fff"/></g>
+<text x="70" y="139">1</text><text x="134" y="139">1</text><text x="198" y="139">0</text><text x="262" y="139">0</text><text x="70" y="195">0</text><text x="134" y="195">0</text><text x="198" y="195">0</text><text x="262" y="195">0</text>
+<rect x="462" y="54" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="82" font-weight="bold">B. Pierwsze wejścia: 3/6</text>
+<g stroke="#123046"><rect x="488" y="110" width="53" height="44" fill="#fbe8b6"/><rect x="550" y="110" width="53" height="44" fill="#fbe8b6"/><rect x="612" y="110" width="53" height="44" fill="#fbe8b6"/><rect x="674" y="110" width="53" height="44" fill="#fff"/><rect x="736" y="110" width="53" height="44" fill="#fff"/><rect x="798" y="110" width="53" height="44" fill="#fff"/></g>
+<text x="506" y="138">1</text><text x="568" y="138">2</text><text x="630" y="138">1</text><text x="690" y="138">0</text><text x="752" y="138">0</text><text x="814" y="138">0</text>
+<text x="480" y="182">Czas: 1 + 2 + 1 + 2 + 2 + 2 = 10</text>
+<text x="480" y="213">Strumień: 3/10 kartookresów</text>
+<rect x="22" y="264" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="39" y="292" font-weight="bold">C. T2: 3/8</text>
+<g stroke="#123046"><rect x="56" y="314" width="56" height="48" fill="#fff"/><rect x="120" y="314" width="56" height="48" fill="#fff"/><rect x="184" y="314" width="56" height="48" fill="#d0eddd"/><rect x="248" y="314" width="56" height="48" fill="#d0eddd"/><rect x="56" y="370" width="56" height="48" fill="#d0eddd"/><rect x="120" y="370" width="56" height="48" fill="#fff"/><rect x="184" y="370" width="56" height="48" fill="#fff"/><rect x="248" y="370" width="56" height="48" fill="#fff"/></g>
+<text x="70" y="344">0</text><text x="134" y="344">0</text><text x="198" y="344">1</text><text x="262" y="344">1</text><text x="70" y="400">1</text><text x="134" y="400">0</text><text x="198" y="400">0</text><text x="262" y="400">0</text>
+<rect x="462" y="264" width="415" height="190" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="479" y="292" font-weight="bold">D. Cały okres: 5/8</text>
+<g stroke="#123046"><rect x="496" y="314" width="56" height="48" fill="#d9e7f2"/><rect x="560" y="314" width="56" height="48" fill="#d9e7f2"/><rect x="624" y="314" width="56" height="48" fill="#d9e7f2"/><rect x="688" y="314" width="56" height="48" fill="#d9e7f2"/><rect x="496" y="370" width="56" height="48" fill="#d9e7f2"/><rect x="560" y="370" width="56" height="48" fill="#fff"/><rect x="624" y="370" width="56" height="48" fill="#fff"/><rect x="688" y="370" width="56" height="48" fill="#fff"/></g>
+<text x="510" y="344">1</text><text x="574" y="344">1</text><text x="638" y="344">1</text><text x="702" y="344">1</text><text x="510" y="400">1</text><text x="574" y="400">0</text><text x="638" y="400">0</text><text x="702" y="400">0</text>
+<text x="22" y="483">Stan ≠ unia okresowa ≠ pierwsze wejście ≠ wejścia na jednostkę czasu.</text>
+</g>
+</svg>
