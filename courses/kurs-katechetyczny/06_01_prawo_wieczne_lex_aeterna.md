@@ -98,6 +98,29 @@ Pytania kontrolne:
 4. Co odróżnia zasadę moralną od decyzji roztropnej? **Zasada wyznacza rację działania; decyzja uwzględnia rzeczywiste okoliczności.**
 5. Jak reagować na twierdzenie rozmówcy o bezpośrednim otrzymaniu nakazu Bożego? **Z uszanowaniem wysłuchać, nie potwierdzać automatycznie jego autorytetu, badać racje, zakres i właściwe procedury.**
 
+## 7. Warsztat źródłowy: prawo wieczne a określenie konkretnego działania
+
+W [Summa theologiae I-II, q. 91, a. 2](https://www.corpusthomisticum.org/sth2090.html) [5] Tomasz rozróżnia udział rozumnego stworzenia w prawie wiecznym poprzez ogólne zasady od pełnej znajomości szczegółowych rozstrzygnięć. W [q. 93, a. 3](https://www.corpusthomisticum.org/sth2093.html) [6] analizuje związek innych postaci prawa z prawem wiecznym. Punktem odniesienia nie jest bezwarunkowa aprobata każdego nakazu ludzkiego. W [Veritatis splendor 43](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html) [7] Jan Paweł II podejmuje wątek udziału rozumu w Bożej mądrości i odpowiedzialnej wolności. W ćwiczeniu nie utożsamiamy tomistycznej analizy prawa z treścią współczesnego regulaminu, normy państwowej ani aktu kościelnego.
+
+Student czyta wskazany łaciński fragment oraz angielski przekład q. 93 [2]. Następnie zapoznaje się z polskim tekstem encykliki [7]. Jeżeli nie zna łaciny, może odwołać się do wskazanego przekładu z podaniem jego źródła. Nie przedstawia własnej parafrazy jako autorytatywnego przekładu. Uczestnik ma wskazać dwa odrębne zdania: jakie znaczenie prawa wiecznego uzasadnia dane źródło oraz czego tekst nie pozwala ustalić o danym fikcyjnym sporze.
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| PW1 | Boży porządek jest rozumny, zatem każda preferencja prowadzącego jest wiążąca. | Ujawnij nieuprawnione przejście od zasady do kompetencji osoby. |
+| PW2 | Prawo wieczne jest niezmienne, zatem nie można zmienić sposobu udostępniania materiałów. | Odróżnij dobro chronione i zmienny środek organizacyjny. |
+| PW3 | Człowiek poznaje pewne zasady, zatem zna wszystkie szczegóły. | Wskaż ograniczenie ludzkiego poznania z q. 91 a. 2. |
+| PW4 | Wyrażenie lex aeterna przypisano komentarzowi zamiast traktatowi źródłowemu. | Skoryguj metrykę, oddziel tekst i interpretację. |
+| PW5 | Różnica w rozumieniu sposobu pomocy ma dowodzić braku wiary rozmówcy. | Oceniaj propozycję i jej racje, nie duchowy stan osoby. |
+| PW6 | Nowa informacja wskazuje na brak ochrony człowieka. | W realnym zagrożeniu właściwa pomoc nie czeka na analizę teologiczną. |
+
+### 7.1. Karta przekładu i interpretacji
+
+Przygotuj trzy pola: miejsce w dziele, parafraza własna, zakres wniosku. Zapisz także język i datę dostępu. W pierwszej rundzie student próbuje ująć zasadę moralną własnymi słowami. W drugiej sprawdza, czy nie rozszerzył jej na wszystkie decyzje organizacji. W trzeciej proponuje korektę fikcyjnego argumentu z tabeli, zaznaczając dodatkowe przesłanki, których nadal potrzebuje. Nie żądamy osobistych deklaracji, nie rozstrzygamy kompetencji prawnych realnych osób. 
+
+## 8. H5P — źródło, zasada, norma i decyzja
+
+[Interaktywny H5P do pilotażu](h5p/06_01_mapa_prawa_wiecznego.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela w §2 i przypadki w §7. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 1950–1954 [Internet]. [dostęp 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.html
@@ -105,4 +128,8 @@ Pytania kontrolne:
 3. Jan Paweł II. Veritatis splendor, nr 43 [Internet]. 1993 [dostęp 24.12.2026]. https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html
 4. Kościół katolicki. Katechizm Kościoła Katolickiego, 1954–1960 [Internet]. [dostęp 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
 
-**Status redakcyjny:** praktyczny szkic dydaktyczny, nie pełna lekcja spełniająca docelową objętość standardu. Wersje angielskie źródeł wskazano do lektury porównawczej; nie potwierdzono materiałów audiowizualnych ani renderowania Mermaid w Moodle. Pozostają niezależna recenzja teologiczna, rozbudowa zgodnie ze standardem i import próbny.
+5. Tomasz z Akwinu. [Summa theologiae I-II q. 90–92](https://www.corpusthomisticum.org/sth2090.html), LA, q. 91 a. 2, dostęp 26.12.2026.
+6. Tomasz z Akwinu. [Summa theologiae I-II q. 93](https://www.corpusthomisticum.org/sth2093.html), LA, dostęp 26.12.2026.
+7. Jan Paweł II. [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), nr 43, PL, dostęp 26.12.2026.
+
+**Status redakcyjny:** praktyczny szkic dydaktyczny, nie pełna lekcja spełniająca docelową objętość standardu. Wersje angielskie źródeł wskazano do lektury porównawczej; autorski H5P zapisano; nie potwierdzono renderowania H5P ani Mermaid w Moodle. Pozostają niezależna recenzja teologiczna, rozbudowa zgodnie ze standardem i import próbny.
