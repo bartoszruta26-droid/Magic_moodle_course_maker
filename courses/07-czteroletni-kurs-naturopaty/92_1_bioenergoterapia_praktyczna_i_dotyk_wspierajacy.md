@@ -89,6 +89,31 @@ W modelowym rejestrze 16 osób zapytano o komfort, odpowiedziało 12, z których
 
 [Pakiet do pilotażu](h5p/92_01_relacja_dowod_zgoda_ochrona.h5p): klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: sekcje 2–3 i 7. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Nie jest to instrukcja zabiegowa.
 
+## 10. Pracownia F — trafność narzędzia i granice mierzonego pojęcia
+
+W [COSMIN Manual](https://www.cosmin.nl/wp-content/uploads/COSMIN-manual-V2_final.pdf) [7] rozróżnia się między innymi trafność, rzetelność i zdolność narzędzia do odzwierciedlania zmian w mierzonym konstrukcie. Każda z tych właściwości wymaga innego podejścia badawczego. W ćwiczeniu nie opracowujemy narzędzia do pomiaru „energii życiowej”, nie wykonujemy praktyk bioenergoterapii i nie próbujemy diagnozować rzeczywistych osób. Przedmiotem analizy jest wyłącznie poprawne odnoszenie się do znanego wyniku i wykrywanie nieuprawnionych twierdzeń. W odniesieniu do Reiki ważne pozostaje stanowisko [NCCIH](https://www.nccih.nih.gov/health/reiki) [1]: postulowane pole nie ma potwierdzenia naukowego, zaś skuteczności metody w celach zdrowotnych nie wykazano jednoznacznie.
+
+Przyjmijmy na kartce hipotetyczne urządzenie A pokazujące liczbę, którego dokumentacja nie podaje wielkości fizycznej ani sposobu kalibracji. Urządzenie B w fikcyjnej karcie pokazuje temperaturę w stopniach Celsjusza, a odpowiednia dokumentacja określa, jakiego typu pomiar ma wykonywać. Nawet jeśli dwie liczby z A są identyczne, nie wynika z tego, co naprawdę zmierzono. Nawet gdy B jest poprawnie skalibrowane, temperatura nie jest pomiarem postulowanego pola energetycznego. Nie testujemy rzeczywistych urządzeń ani nie sugerujemy badań osób. Rozpoznajemy różnicę między powtarzalnością zapisu, właściwym znaczeniem mierzonej wielkości i interpretacją kliniczną.
+
+| Karta | Modelowy opis | Kontrola argumentu |
+|---|---|---|
+| TR1 | Dwa odczyty niewyjaśnionej skali są identyczne. | Nie dowodzi to trafności ani znaczenia mierzonego pojęcia. |
+| TR2 | Termometr pokazuje różnicę temperatury. | Temperatura jest określoną wielkością fizyczną, nie dowodem pola leczniczego. |
+| TR3 | Osoba zgłasza większy komfort; reklamę opisano jako wynik badania narządu. | Rozróżnij odczucie i pomiar funkcji ciała. |
+| TR4 | Dwa kwestionariusze mają różne znaczenie pytań, używają tych samych liczb. | Nie porównuj wyników bez sprawdzenia właściwości i wersji. |
+| TR5 | Brak odpowiedzi przepisano jako szczególny wynik na skali. | Zachowaj status nieustalony. |
+| TR6 | Uznano nowy objaw alarmowy za „reakcję energetyczną”. | W realnym przypadku zapewnij właściwą pilną pomoc, nie opóźniaj jej. |
+
+W pierwszej rundzie student wypisuje definicję mierzonej wielkości i rzeczywiście odczytaną informację. W drugiej sprawdza, czy z tej informacji można wyprowadzić proponowane twierdzenie. W trzeciej omawia, jakiego rodzaju źródło byłoby potrzebne do oceny twierdzenia zdrowotnego. Nie opracowujemy protokołu potwierdzania niezweryfikowanej praktyki, nie zamawiamy urządzeń i nie wykorzystujemy realnych danych. 
+
+## 11. Pracownia G — analiza przekazu zdrowotnego w internecie
+
+[NCCIH: Finding Health Information Online](https://www.nccih.nih.gov/health/know-science/finding-and-evaluating-online-resources/finding-health-information-online/how-do-you-know-the-information-is-accurate) [8] wskazuje potrzebę odróżniania dowodów od opinii, świadectw i twierdzeń bez uzasadnienia. W fikcyjnym modelu jeden serwis podaje link do badań dotyczących relaksacji, a następnie obiecuje wynik innej metody, której w przywołanym badaniu nie oceniano. Uczestnik powinien wyjaśnić nieuprawnione przeniesienie dowodu. Poprawna informacja o jednej metodzie nie uzasadnia automatycznie kolejnej. 
+
+Przygotuj trzy pola: twierdzenie, rzeczywiście dostępne źródło i granica wniosku. Przy braku odpowiedniego dokumentu zaznacz „nie potwierdzono”, nie dopisuj nazwy publikacji. Jeśli źródło opisuje wyłącznie krótkotrwałą relację uczestników, nie przedstawiaj go jako długoterminowego badania skuteczności. Jeśli podano komercyjny przekaz o właściwościach leczniczych, oceń jego podstawę, nie powtarzaj go w ogłoszeniu. Gdy rzeczywista osoba rozważa zastąpienie leczenia, ważna jest rozmowa z właściwym zespołem medycznym, nie udzielanie obietnic.
+
+**Ocena ćwiczenia:** rozróżnienie mierzonej wielkości od interpretacji, wskazanie adekwatnego źródła, ograniczenie zakresu wniosku i poszanowanie bezpieczeństwa. Zajęcia mają charakter krytyczny, nie są nauką wykonywania Reiki lub innych niepotwierdzonych technik. Właściwe wsparcie niemedyczne nie zastępuje leczenia i nie zależy od zgody na dotyk.
+
 ## Bibliografia
 
 1. National Center for Complementary and Integrative Health. Reiki. https://www.nccih.nih.gov/health/reiki
@@ -99,4 +124,7 @@ W modelowym rejestrze 16 osób zapytano o komfort, odpowiedziało 12, z których
 5. NCCIH. [Know the Science: Design of the Study](https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/methods/design-of-the-study), EN.
 6. WHO. [Psychologiczna Pierwsza Pomoc](https://www.who.int/poland/pl/publications/i/item/9789241548205), PL.
 
-Źródła [1,5,6] sprawdzono 26.12.2026; pozostałe 24.12.2026. Materiał czteroletniego kursu: do niezależnej recenzji merytorycznej i próbnego importu Moodle.
+7. COSMIN. [Manual V2 – measurement properties](https://www.cosmin.nl/wp-content/uploads/COSMIN-manual-V2_final.pdf), EN.
+8. NCCIH. [Finding Health Information Online: How Do You Know the Information Is Accurate?](https://www.nccih.nih.gov/health/know-science/finding-and-evaluating-online-resources/finding-health-information-online/how-do-you-know-the-information-is-accurate), EN.
+
+Źródła [1,5–8] sprawdzono 26.12.2026; pozostałe 24.12.2026. Materiał czteroletniego kursu: do niezależnej recenzji merytorycznej i próbnego importu Moodle.
