@@ -1528,6 +1528,23 @@ Przypadki są dydaktyczne. Nie stanowią gotowych algorytmów rozpoznawania chor
 
 ---
 
+### 25.6. Stacja dodatkowa — porównaj źródła i daty bez przypisania etiologii
+
+W tej stacji pracujemy wyłącznie na fikcyjnych notatkach. [NICE NG97, zalecenia dotyczące wstępnej oceny](https://www.nice.org.uk/guidance/ng97/resources/dementia-assessment-management-and-supportfor-people-living-with-dementiaand-their-carers-pdf-1837760199109/#page=15) wskazują znaczenie wywiadu i informacji osoby znającej pacjenta oraz przestrzegają przed wykluczeniem otępienia wyłącznie z powodu prawidłowego wyniku narzędzia poznawczego. [NICE CG103, pkt 1.3.1–1.3.2](https://www.nice.org.uk/guidance/cg103/chapter/Recommendations) uwzględnia świeże zmiany lub fluktuacje oraz potrzebę czujności wobec postaci hipoaktywnej majaczenia (źródła 1–2, sprawdzone 26.12.2026). Nie odtwarzamy arkuszy testowych.
+
+| Karta | Zapis fikcyjny | Odpowiedź modelowa |
+|---|---|---|
+| WP1 | Osoba opisuje nowe trudności w organizacji pracy; bliski widuje ją raz w miesiącu. | Odnotuj oba źródła i różny dostęp do obserwacji. |
+| WP2 | Długotrwałe trudności pamięciowe, dzisiaj nagłe wycofanie i spowolnienie. | Oddziel przewlekły stan od nowej zmiany; potrzebna pilna ocena profesjonalna. |
+| WP3 | Czytelnik wczoraj rozumiał tekst, dzisiaj nie zrozumiał pytania w hałaśliwej sali. | Ustal warunki komunikacji; nie przesądzaj przyczyny. |
+| WP4 | Informator twierdzi, że objaw był od miesiąca, ale nie zna daty początku. | Zapisz przybliżony okres według informatora, nie dokładną datę rozpoczęcia. |
+| WP5 | Wynik krótkiego badania opisano jako prawidłowy, nadal występują nowe trudności w codziennym funkcjonowaniu. | Nie wykluczaj zaburzenia jedynie na podstawie wyniku; właściwa ocena nadal potrzebna. |
+| WP6 | Zapis „brak danych o samodzielności” przepisano jako „samodzielny”. | Przywróć status nieustalony; brak informacji nie oznacza prawidłowego funkcjonowania. |
+
+**[H5P: cztery pola wywiadu poznawczego](h5p/02_08_cztery_pola_wywiadu_poznawczego.h5p)**: klikalna infografika, cztery wybierane etapy pojęciowe, autorska animacja GIF (4 klatki, 3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: wcześniejszy stan, czas i dynamika zmiany, kontekst oraz źródło informacji. Pakiet content-only przeznaczony do pilotażu, działanie w Moodle niepotwierdzone. Nie jest to narzędzie diagnostyczne ani test poznawczy.
+
+W podsumowaniu uczestnik zapisuje trzy odrębne zdania: relację osoby, informację dodatkową i zakres niepewności. Nagłe zmiany wymagają pilnego przekazania do właściwej pomocy; ćwiczenie nie zastępuje konsultacji, nie dotyczy prawdziwego pacjenta i nie ustala rozpoznania ani leczenia.
+
 ## 26. Najczęstsze błędy i sposoby ich unikania
 
 ### 26.1. Skupienie wyłącznie na pamięci

@@ -1059,7 +1059,7 @@ NICE NG127, zalecenie 1.13.1 [15], wskazuje konieczność niezwłocznej oceny pr
 
 Ćwiczenie: zrekonstruuj kolejność czterech znaczników czasu, przygotuj jednozdaniowy przekaz oraz podaj, czego nie można wywnioskować. Oceniający sprawdza poprawność statusu i rozpoznanie pilności. Nie należy zapisywać jako wykonanej konsultacji jedynie dlatego, że wiadomość jest oznaczona jako przeczytana.
 
-**[H5P: cztery pola wywiadu i pilność](h5p/02_01_wywiad_cztery_pola.h5p)**: pakiet content-only do pilotażu, cztery hotspoty, cztery graficzne stany z ręcznym przewijaniem oraz trzy decyzje z informacją zwrotną. Alternatywa tekstowa: czas zdarzenia, treść relacji, status odbioru i pilność to odrębne pola. Nie wyprowadzaj jednego z drugiego. Archiwum wymaga zgodnych bibliotek H5P i testu w docelowym Moodle; nie potwierdzono działania przejść, klawiatury ani importu.
+**[H5P: cztery pola wywiadu i pilność](h5p/02_01_wywiad_cztery_pola.h5p)**: pakiet content-only do pilotażu, cztery hotspoty, cztery graficzne stany z ręcznym przewijaniem, autorski GIF z dotychczasowych czterech grafik (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z informacją zwrotną. Alternatywa tekstowa: czas zdarzenia, treść relacji, status odbioru i pilność to odrębne pola. Nie wyprowadzaj jednego z drugiego. Archiwum wymaga zgodnych bibliotek H5P i testu w docelowym Moodle; nie potwierdzono odtwarzania GIF, działania przejść, klawiatury ani importu.
 
 
 ## 21. Praktyczny formularz pomocniczy – karta źródeł informacji
