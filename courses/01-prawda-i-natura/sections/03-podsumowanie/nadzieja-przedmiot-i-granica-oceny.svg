@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="title desc">
+<title id="title">Przedmiot nadziei i granica oceny</title>
+<desc id="desc">Wypowiedź rozdziela się na dwa przedmioty: dobro doczesne wymaga danych o możliwości i przeszkodzie, dobro wieczne wymaga analizy źródła teologicznego. Obie ścieżki kończą się oceną tezy bez orzekania o sumieniu.</desc>
+<rect width="920" height="520" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="34" y="46" font-size="26" font-weight="bold">Przedmiot nadziei i granica oceny</text>
+<rect x="310" y="72" width="300" height="56" rx="12" fill="#fff" stroke="#64748b" stroke-width="2"/>
+<text x="460" y="107" text-anchor="middle" font-size="22" font-weight="bold">Zdanie o nadziei</text>
+<path d="M460 128 V150 H235 V172 M460 150 H685 V172" stroke="#172f47" stroke-width="3" fill="none"/>
+<rect x="34" y="172" width="402" height="198" rx="12" fill="#dbeafe"/>
+<text x="56" y="207" font-size="22" font-weight="bold">Dobro doczesne</text>
+<rect x="56" y="222" width="358" height="120" rx="8" fill="#fff"/>
+<text x="72" y="249" font-size="18">Możliwość i przeszkoda</text>
+<text x="72" y="281" font-size="18">Dane i zakres terminu</text>
+<text x="72" y="313" font-size="18">Ocena argumentu organizacyjnego</text>
+<rect x="484" y="172" width="402" height="198" rx="12" fill="#fef3c7"/>
+<text x="506" y="207" font-size="22" font-weight="bold">Dobro wieczne</text>
+<rect x="506" y="222" width="358" height="120" rx="8" fill="#fff"/>
+<text x="522" y="249" font-size="18">KKK 1817, 2091–2092</text>
+<text x="522" y="281" font-size="18">Treść nauczania i jej przedmiot</text>
+<text x="522" y="313" font-size="18">Ocena tezy, nie przeżycia człowieka</text>
+<path d="M235 370 V396 H460 V420 M685 370 V396 H460" stroke="#172f47" stroke-width="3" fill="none"/>
+<rect x="232" y="420" width="456" height="56" rx="12" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<text x="460" y="454" text-anchor="middle" font-size="22" font-weight="bold">Nie orzekaj o sumieniu</text>
+<text x="34" y="503" font-size="14">Autorska infografika; nie skala wiary ani narzędzie kliniczne.</text>
+</g>
+</svg>
