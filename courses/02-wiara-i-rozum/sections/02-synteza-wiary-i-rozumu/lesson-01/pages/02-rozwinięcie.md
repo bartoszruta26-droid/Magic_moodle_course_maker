@@ -126,6 +126,57 @@ Nie ograniczaj się do odczytania prawej kolumny. Do każdej karty dopisz zmodyf
 Zapisz po jednej obserwacji w czterech rubrykach: wierność rekonstrukcji, rozróżnienie znaczeń, poprawność przejścia do wniosku i uczciwe wskazanie ograniczeń. Każda ocena ma dotyczyć fragmentu tekstu, nie cechy autora. Jeżeli partner nie zgadza się z rekonstrukcją, pozwól mu najpierw wskazać zdanie, które należy poprawić. Dopiero wtedy ponów analizę. W razie sporu o źródło zapisz dokładny numer kwestii i artykułu; nie rozstrzygaj sporu przez głosowanie. Prowadzący może przewidzieć dodatkowe dziesięć minut na drugą wersję odpowiedzi.
 
 
+
+## Krok 8. Warsztat: odpowiedź warunkowa a ogólne rozstrzygnięcie
+
+Nie każda odpowiedź na zarzut ma prowadzić do wykazania całego rozbudowanego stanowiska. Czasem wystarczy wykazać, że konkretny wniosek nie wynika z przesłanek, że są one niejasne lub że zarzut dotyczył innego pytania. W *Analitykach pierwszych*, księga I, Arystoteles [5] rozpatruje strukturę wynikania. W niniejszym ćwiczeniu nie utożsamiamy jego sylogistyki z całą nowoczesną logiką, lecz wykorzystujemy prostą zasadę dydaktyczną: odróżniamy rację za przyjęciem przesłanek od samej struktury argumentu.
+
+### Stacja D. Czy wniosek jest konieczny?
+
+Prowadzący przygotowuje argument o fikcyjnej działalności biblioteki: każdy tekst opublikowany po zatwierdzeniu recenzji pojawia się w wykazie publikacji; tekst X pojawia się w wykazie; zatem X został zatwierdzony w recenzji. Z podanych przesłanek taki wniosek nie wynika. Wykaz mógł zawierać także inne publikacje. Uczestnik przedstawia możliwy kontrprzykład, w którym obie przesłanki są prawdziwe, a wniosek fałszywy. To wystarcza do wykazania problemu ze strukturą tej argumentacji, ale nie dowodzi, czy w rzeczywistości X został zrecenzowany.
+
+Następnie grupa przenosi tę samą umiejętność na rozmowę filozoficzną. Wypowiedź hipotetyczna brzmi: „Jeśli dane stanowisko zostało poprawnie uzasadnione, może być przedmiotem uzasadnionej akceptacji. Wiele osób akceptuje stanowisko P. Zatem stanowisko P zostało poprawnie uzasadnione”. Należy odróżnić fakt akceptacji od jej uzasadnienia. Dalsza dyskusja może obejmować konkretne racje, ale nie wystarczy powołanie się na samą liczbę osób.
+
+| Karta | Argument do omówienia | Przykładowy kierunek odpowiedzi |
+|---|---|---|
+| M | Jakieś uznane dzieła mają problematyczne translacje; tekst A jest uznanym dziełem; więc jego przekład jest problematyczny. | Twierdzenie o niektórych dziełach nie daje wniosku dotyczącego każdej publikacji. |
+| N | Ktokolwiek rozumie określony argument, musi podzielać jego wniosek. Uczestnik nie podziela wniosku. Zatem nie rozumie argumentu. | Sprawdź sporną pierwszą przesłankę; rozumienie nie musi oznaczać uznania prawdziwości przesłanek. |
+| O | Jeśli badanie pozwala rozstrzygnąć pytanie empiryczne, to wszystkie pytania o sens są rozstrzygnięte. | Przejście wymaga dodatkowego uzasadnienia; nie wynika z definicji badania. |
+| P | Autor podaje pewny przykład; zatem jego ogólna teoria jest prawdziwa w każdym przypadku. | Sprawdź, czy przykład wystarcza do uogólnienia. |
+| R | Wniosek został wypowiedziany przez osobę cenioną w grupie; zatem każdy musi go przyjąć. | Zaufanie może mieć rolę w poznaniu, lecz potrzebne jest właściwe uzasadnienie i wolność wyboru. |
+| S | W tekście teologicznym podano określoną przesłankę; zatem udowodniono ją eksperymentalnie. | Ustal typ źródła i podstawę przesłanki; nie zamieniaj ich. |
+
+Każdy uczestnik wybiera dwa przykłady i wpisuje oddzielnie: wniosek, przesłanki, ocenę wynikania oraz to, czego nie rozstrzyga kontrola formy. Jeśli zarzut jest skierowany przeciw konkretnej przesłance, odpowiedź ma dotyczyć jej, a nie samego wniosku. Jeśli wykazano już błąd formalny, nie należy dodawać oceny charakteru osoby, która posłużyła się argumentem.
+
+### Stacja E. Uściślenie sensu terminu analogicznego
+
+Wracamy do tekstu Tomasza z Akwinu, *Summa Theologiae* I, q. 13, a. 5 [2,4]. W ramach omawianej tradycji pojęcie używane w odniesieniu do różnych rzeczy może zachowywać uporządkowane odniesienie, choć nie oznacza identycznej cechy w identyczny sposób. Zadanie nie polega na budowaniu dowolnych porównań z wykorzystaniem podobnych słów. Trzeba wskazać konkretne odniesienie, rację jego przyjęcia oraz ograniczenie. Teologia nie rezygnuje tutaj z pytania o sens słów, lecz nie redukuje opisu Boga do opisu skończonych rzeczy.
+
+Prowadzący przygotowuje przykład z codziennego języka: zdrowy człowiek i zdrowa dieta. Słowo „zdrowy” nie oznacza identycznego stanu organizmu człowieka i sposobu żywienia. Odnosi się w drugim wypadku do określonej relacji z dobrem zdrowotnym. Nie wnioskujemy z tego, że każda dieta nazywana zdrową faktycznie wywoła spodziewany skutek ani że porównanie jest dowodem któregokolwiek twierdzenia klinicznego. Uczestnik zaznacza zakres relacji, a następnie odczytuje przykład zawarty w artykule Tomasza. Wyjaśnia go własnymi słowami, nie przepisując tłumaczenia.
+
+| Porównanie | Zachowane odniesienie | Nieuprawnione rozszerzenie |
+|---|---|---|
+| Nauczyciel i książka pomagają w nauce | Oba mogą uczestniczyć w procesie poznania | Książka posiada takie same intencje jak człowiek |
+| Mapa i drogowskaz prowadzą do celu | Umożliwiają orientację | Są identycznym rodzajem przedmiotu i mają tę samą funkcję w każdej sytuacji |
+| Woda i pocieszenie pokrzepiają | Oba przykłady mogą obrazować odzyskanie siły w odmiennych sensach | Pocieszenie jest dosłownie płynem |
+
+Wynik stacji polega na przygotowaniu własnego przykładu. Uczestnik starannie wyjaśnia, co porównanie pozwala zrozumieć i gdzie przestaje być użyteczne. Następnie partner formułuje jedno pytanie kontrolne; nie wymaga od rozmówcy deklaracji wiary. Jeśli analogia nie wnosi jasnej treści, można ją odrzucić bez odrzucania opisywanego przedmiotu. W *Fides et ratio* 43–44 [3] Jan Paweł II przedstawia znaczenie rozumowej uczciwości Tomasza i niezależnej pracy rozumu w spotkaniu z wiarą. Kontekstu tego nie należy przytaczać jako argumentu zwalniającego ucznia z samodzielnego uzasadniania jego wypowiedzi.
+
+## Krok 9. Karta powtórki i samokontroli
+
+Uczestnik wybiera jeden zarzut z poprzednich stacji i przygotowuje dwie wersje odpowiedzi. Pierwszą formułuje spontanicznie, drugą po wypełnieniu tabeli: treść zarzutu, znaczenie słów, przesłanka, forma wniosku, odpowiedź i granica odpowiedzi. Porównanie obu wersji ma pokazać zmianę w sposobie argumentacji, nie wymuszać zmianę przekonań. Prowadzący sprawdza, czy korekta rzeczywiście dotyczy pierwotnego zarzutu, i zaznacza, czy dodatkowa przesłanka jest twierdzeniem akceptowanym przez rozmówcę, czy tylko założeniem opracowanego modelu. Na zakończenie uczestnik sam wskazuje jedno pytanie, które pozostaje nadal otwarte.
+
+
+
+## Krok 10. Interaktywna ścieżka weryfikacji argumentu
+
+[Pakiet H5P – Zarzut, sens, racje, granice](../h5p/mapa_analogii.h5p) (639946 B) zawiera autorską infografikę z czterema punktami, cztery graficzne etapy wybierane strzałkami, animację GIF o czterech klatkach (3,2 sekundy, bez pętli) oraz trzy decyzje z indywidualnym objaśnieniem. Pakiet content-only wymaga zgodnych bibliotek na platformie. Struktura GIF i ZIP oraz sumy kontrolne zostały zweryfikowane programowo; odtwarzanie interakcji i animacji, dostępność oraz import Moodle wymagają dalszego pilotażu.
+
+Wariant tekstowy: zapisz zarzut, ustal znaczenie terminu, oceń przesłanki i wynikanie, wskaż granicę odpowiedzi. Każdy punkt można opracować niezależnie od grafiki. Krańcowy test polega na porównaniu odpowiedzi przed i po lekturze. Jeśli poprawiono formę, ale nadal nie ustalono przesłanki, obie informacje należy zachować odrębnie. Nie traktujemy zmiany deklaracji religijnej jako celu ćwiczenia. Uczestnik może wykonać całość bez oglądania animacji; prowadzący ocenia te same cztery kryteria. Wynik nie zastępuje niezależnej recenzji filozoficznej ani nie potwierdza prawdziwości wszystkich przesłanek przyjętych w danym przykładzie.
+
+
+Dodatkowo zaznacz, czy użyty przykład był źródłowy, czy autorski, oraz zapisz dokładny numer artykułu, do którego odsyłasz czytelnika. Dzięki temu druga osoba może samodzielnie sprawdzić, czy interpretacja odpowiada dokumentowi.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. https://www.newadvent.org/summa/1001.htm
@@ -134,4 +185,6 @@ Zapisz po jednej obserwacji w czterech rubrykach: wierność rekonstrukcji, rozr
 
 4. Tomasz z Akwinu. Corpus Thomisticum, Summa Theologiae I, q. 3–14; tekst łaciński, q. 13, a. 5. https://www.corpusthomisticum.org/sth1003.html
 
-Źródła [4] i rekord ilustracji sprawdzono 26.12.2026; [1–3] sprawdzono 24.12.2026. Opracowanie autorskie. Ilustracja dostępna jako odsyłacz; bez kopiowania pliku. Ćwiczenia są projektem tekstowym dla Lesson, nie gotowym pakietem H5P. Recenzja filozoficzno-teologiczna oraz konfiguracja i próbny import Moodle Lesson pozostają otwarte.
+Źródła [4] i rekord ilustracji sprawdzono 26.12.2026; [1–3] sprawdzono 24.12.2026. Opracowanie autorskie. Ilustracja dostępna jako odsyłacz; bez kopiowania pliku. Ćwiczenia tekstowe Lesson są niezależne od dodatkowego pakietu H5P do pilotażu opisanego w kroku 10. Recenzja filozoficzno-teologiczna oraz konfiguracja i próbny import Moodle Lesson pozostają otwarte.
+
+5. Arystoteles. [Analityki pierwsze, księga I](https://classics.mit.edu/Aristotle/prior.1.i.html), EN, MIT Internet Classics Archive, dostęp 26.12.2026.
