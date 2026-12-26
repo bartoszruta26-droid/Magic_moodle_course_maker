@@ -1196,3 +1196,165 @@ W badaniu klinicznym należy dążyć do rzetelności i pokory diagnostycznej: o
 - Skale i mapy segmentarne należy stosować zgodnie z procedurą placówki oraz przyjętym podręcznikiem.
 - Publikacje dotyczące mielopatii i odruchów odwróconych opisują wartość objawów w określonych populacjach; nie wolno przenosić ich parametrów diagnostycznych bez uwzględnienia kontekstu.
 - Materiał ma charakter dydaktyczny i nie zastępuje badania lekarskiego, diagnostyki różnicowej ani lokalnych procedur ratunkowych.
+
+
+## 26. 📊 Warsztat metodologiczny: zgodność interpretacji tej samej obserwacji a zgodność odrębnych obserwacji
+
+### 26.1. Dwie różne kwestie badawcze
+
+W opisie odruchów głębokich znaczenie ma nie tylko zastosowana skala i nazwa odruchu, lecz także to, co rzeczywiście porównano. Zgodność dwóch osób czytających ten sam zapis nie odpowiada dokładnie temu samemu pytaniu, co zgodność dwóch niezależnych obserwacji wykonanych w innych warunkach. Pierwsze porównanie koncentruje się na sposobie odczytywania wspólnego materiału, drugie obejmuje także różnice pomiędzy zdarzeniami, źródłami lub okolicznościami obserwacji. Rozróżnienie jest istotne w nauczaniu odpowiedzialnej dokumentacji, ponieważ zapobiega traktowaniu wszystkich podobnych liczb jako dowodów tego samego zjawiska.
+
+Badania metodologiczne dotyczące ocen odruchów, m.in. prace Litvana i wsp. (1996) oraz Manschota i wsp. (1998), porównywały powtarzalność ocen różnych osób i stosowanych skal. Nie należy przenosić ich oszacowań automatycznie na każdą populację, każdą skalę czy metodę dokumentowania. Zalecenia GRRAS (Guidelines for Reporting Reliability and Agreement Studies) wskazują wagę jawnego opisu warunków pomiaru, projektu badania, doboru materiału i analizy. Sama liczba opisująca zgodność bez informacji o tym, czego dotyczyła, stwarza ryzyko nieporozumienia.
+
+W niniejszym dodatku posługujemy się wyłącznie kartami symbolicznego archiwum. Nie są to wyniki badań neurologicznych, nie ma pacjentów, nagrań, odruchów rzeczywistych, jednostek skali klinicznej ani danych o stanie zdrowia. Nie wykonuje się żadnej próby odruchowej, nie dobiera bodźca, nie powtarza badania, nie przypisuje lokalizacji uszkodzenia ani nie ustala rozpoznania. Symbole X, Y, Z oznaczają fikcyjne etykiety, które nie odpowiadają kategoriom skali NINDS ani Mayo. Nie istnieje tu kliniczna wartość odcięcia. W sytuacji faktycznego zagrożenia pomoc właściwego zespołu ma pierwszeństwo przed kompletowaniem dokumentacji i ćwiczeniami metodologicznymi.
+
+### 26.2. Co jest jednostką obserwacji?
+
+Można zapisać tę samą informację w dwóch różnych tabelach: jedna grupuje wiersze według oceniającego, druga według materiału, z którego pochodzi zapis. Jeśli analogiczne wyniki są identyczne, wciąż trzeba ustalić, czy odnoszą się do tego samego zdarzenia. W modelu archiwalnym karta T1 może być źródłem dwóch odczytów, natomiast karty T2a oraz T2b oznaczają dwa różne zapisy o ile autor scenariusza tak ustalił. Dwa odczyty tego samego materiału nie zwiększają liczby niezależnych zdarzeń.
+
+| Cecha | Pytanie do dokumentacji | Błąd przy pominięciu |
+|---|---|---|
+| Identyfikator materiału | Czy obie etykiety przypisano temu samemu zapisowi? | Utożsamianie podobnych nazw z tym samym materiałem |
+| Identyfikator okna | Czy zapisy opisują tę samą sytuację czasową modelu? | Pomijanie zmiany warunków |
+| Oceniający | Czy etykiety pochodzą od tej samej czy od różnych osób? | Mieszanie różnych rodzajów zgodności |
+| Dostęp do informacji | Czy jedna osoba znała rezultat drugiej? | Nazywanie oceny niezależną bez podstawy |
+| Wynik | Czy jest jawnie określona etykieta, czy status nieustalony? | Kodowanie pustego pola jako odpowiedzi negatywnej |
+| Mianownik | Które porównania były dopuszczalne w zadaniu? | Łączenie wszystkich wierszy w jeden wskaźnik |
+
+Oceniający w rzeczywistych badaniach nad zgodnością mogą różnić się zakresem doświadczenia lub interpretacją skali. Zadanie nie pozwala przypisać konkretnej pomyłki żadnej osobie. Różnica etykiet nie oznacza sama z siebie, że jeden oceniający jest niekompetentny, a zgodność nie dowodzi, że obydwaj są nieomylni. Ważne jest oddzielenie rozpoznania różnicy od jej wyjaśnienia. Bez odpowiedniej, niezależnej informacji nie wiemy, która etykieta lepiej opisuje dany materiał. 
+
+### 26.3. Rozwiązany przykład I – dwa odczyty tych samych kart
+
+Prowadzący przygotował osiem całkowicie fikcyjnych kart A1–A8. Każda oznacza jeden symboliczny zapis, bez skojarzeń z danymi medycznymi. Dwie osoby, P i Q, wpisały etykiety niezależnie, to znaczy zgodnie z regułą scenariusza żadna nie znała wcześniej odpowiedzi drugiej. Osiem kart istnieje fizycznie w modelu; ich etykiety można odczytać z gotowej tabeli.
+
+| Karta | Materiał P | Etykieta P | Materiał Q | Etykieta Q |
+|---|---|---|---|---|
+| A1 | A1 | X | A1 | X |
+| A2 | A2 | Y | A2 | Y |
+| A3 | A3 | Z | A3 | Y |
+| A4 | A4 | X | A4 | X |
+| A5 | A5 | Y | A5 | X |
+| A6 | A6 | Z | A6 | Z |
+| A7 | A7 | Y | A7 | brak |
+| A8 | A8 | X | A8 | Y |
+
+Najpierw rozdzielamy liczbę kart od liczby pełnych par etykiet. W modelu występuje osiem kart i siedem pełnych par. Karta A7 nie ma etykiety Q. Nie należy automatycznie przypisać jej X, Y ani Z. W czterech pełnych parach etykiety są identyczne: A1, A2, A4 i A6. W trzech są odmienne: A3, A5 i A8.
+
+Udział identycznych etykiet wśród pełnych par wynosi 4/7, około 57,1%. Jeśli pytamy o udział kart z udokumentowaną zgodną parą w całym zbiorze, otrzymujemy 4/8 = 50%. Liczby mają różne mianowniki. Druga nie oznacza, że w pozostałych czterech kartach zaobserwowano niezgodność, ponieważ jedna para jest niekompletna. Prawidłowy opis powinien zawierać obydwie liczebności i oddzielny status A7.
+
+Zatem jednostką porównania w pierwszym zadaniu jest karta stanowiąca wspólny materiał dla P i Q. Dwa identyczne odczyty jednej karty zwiększają liczbę zgodnych par o jeden, nie liczbę obserwacji o dwa. Nie wolno obliczać zgodności jako stosunku liczby identycznych etykiet do wszystkich pojedynczych wpisów, ponieważ pojedynczy wpis nie jest jednostką porównania. 
+
+Notatka modelowa: „W ośmiu kartach tego samego materiału porównanie obu niezależnych odczytów było możliwe dla siedmiu kart. Cztery pary były identyczne, trzy odmienne, jedna niekompletna. Wskaźnik zgodności pełnych par wynosi 4/7. Brak danych o przyczynie różnic ani o prawdziwości którejkolwiek etykiety”. Żadne zdanie nie zawiera oceny klinicznej.
+
+### 26.4. Rozwiązany przykład II – dwa odrębne zapisy
+
+Prowadzący przygotowuje sześć zestawów, ale każdy zestaw zawiera dwie osobne karty. P ocenia materiał z okna T1, Q materiał z okna T2. Nadal nie ma pacjentów ani rzeczywistych obserwacji; T1 i T2 to tylko znaczniki z fikcyjnego archiwum.
+
+| Zestaw | Materiał P | Etykieta P | Materiał Q | Etykieta Q |
+|---|---|---|---|---|
+| B1 | B1a, T1 | X | B1b, T2 | X |
+| B2 | B2a, T1 | Y | B2b, T2 | Y |
+| B3 | B3a, T1 | Z | B3b, T2 | X |
+| B4 | B4a, T1 | Y | B4b, T2 | Y |
+| B5 | B5a, T1 | X | B5b, T2 | Z |
+| B6 | B6a, T1 | Z | B6b, T2 | Z |
+
+W tym przykładzie występują cztery identyczne pary spośród sześciu: B1, B2, B4 i B6. Arytmetycznie 4/6 to około 66,7%. Jednak nie jest to wskaźnik tej samej właściwości, którą opisano w poprzednim modelu. Oceny dotyczą odrębnych kart, mogą więc różnić się zarówno ze względu na interpretację, jak i sam materiał. Nie możemy zakładać, że różnica w B3 pochodzi od Q, ponieważ w modelu Q otrzymał inną kartę niż P. Nie ustalono zgodności odczytu wspólnego materiału.
+
+Co zrobić, jeśli autor arkusza stwierdzi „P i Q lepiej oceniają odruch, ponieważ 66,7% jest większe od 57,1%”? Uczestnik powinien odrzucić taki wniosek. Po pierwsze, obie konstrukcje mają odmienne jednostki i warunki. Po drugie, wyniki dotyczą niewielkiego sztucznego zbioru, bez informacji o prawdziwej trafności etykiet. Po trzecie, konstrukcja nie opisuje odruchów klinicznych. Różnica dwóch liczb nie ma odpowiedniego zakresu do takiej tezy. Poprawiona notatka brzmi: „W pierwszym modelu opisano zgodność odczytów tego samego materiału, a w drugim zgodność etykiet przypisanych odrębnym materiałom. Obu wartości nie interpretuje się jako bezpośrednio porównywalnego oszacowania”.
+
+### 26.5. 🔎 Pracownia wykrywania ukrytego powtórzenia
+
+Trzeci arkusz powstał w wyniku połączenia dwóch plików. Jest to scenariusz organizacyjny, nie rzeczywista baza danych. W arkuszu wiersze C1–C6 zostają przedstawione jako sześć pełnych porównań. Uczestnik sprawdza ich identyfikatory źródłowe:
+
+| Wiersz | Kod materiału P/Q | Etykiety P/Q | Adnotacja autora |
+|---|---|---|---|
+| C1 | U1/U1 | X/X | Pierwsza para |
+| C2 | U2/U2 | Y/Z | Pierwsza para |
+| C3 | U1/U1 | X/X | Kopia C1, jawnie potwierdzona |
+| C4 | U3a/U3b | Y/Y | Dwa oddzielne zapisy |
+| C5 | U4/U4 | Z/brak | Niepełna para |
+| C6 | U2/U2 | Y/Z | Kopia C2, jawnie potwierdzona |
+
+C3 i C6 są jawnie oznaczonymi kopiami, więc nie należy traktować ich jako niezależnych par. C4 ma ten sam wynik obydwu etykiet, ale inny materiał źródłowy. C5 ma prawidłowo zachowany brak jednej etykiety. W zestawie porównań wspólnego materiału pozostają U1, U2 i U4, w tym dwie pełne pary i jedna niepełna. Z pełnych par jedna jest zgodna, druga odmienna. C4 należy opisać osobno jako porównanie dwóch materiałów.
+
+Jeśli ktoś policzy wszystkie pełne wiersze C1–C4 i C6, otrzyma trzy zgodne etykiety na pięć pełnych wierszy. Rachunek jest liczbowo poprawny dla tak zdefiniowanego widoku; jednak nazwanie go zgodnością niezależnych odczytów tego samego materiału byłoby wadliwe. Poprawiona analiza wymaga jawnego opisania kopii, odrębnego zestawu i braków. Nie wolno samodzielnie usuwać realnych dokumentów na podstawie podobieństwa treści; w ćwiczeniu nie ma realnej dokumentacji i powiązania zostały jawnie podane przez autora.
+
+```mermaid
+flowchart TD
+ A[Wiersze fikcyjnego arkusza] --> B[Sprawdź identyfikatory źródeł]
+ B --> C{Czy potwierdzono kopię?}
+ C -->|Tak| D[Opisz kopię bez liczenia jako nowej pary]
+ C -->|Nie| E{Czy to ten sam materiał?}
+ E -->|Nie| F[Porównanie odrębnych materiałów]
+ E -->|Tak| G{Czy etykiety są kompletne?}
+ G -->|Nie| H[Para niepełna]
+ G -->|Tak| I[Porównaj etykiety]
+ D --> J[Opis przepływu i zakresu]
+ F --> J
+ H --> J
+ I --> J
+```
+
+**Rycina 1.** Autorski schemat kontroli jednostki porównania. Alternatywa: najpierw sprawdzić identyfikatory, następnie jawne kopie, wspólne lub odrębne materiały i kompletność etykiet. Każdy typ porównania jest odrębnie opisany. Schemat nie stanowi instrukcji badania odruchów.
+
+### 26.6. 🧩 Praca własna i klucz
+
+Nowe archiwum zawiera pięć zapisów:
+
+| Karta | Źródło P | Źródło Q | Etykiety | Uwagi |
+|---|---|---|---|---|
+| K1 | V1 | V1 | X/X | Dwa odczyty wspólnej karty |
+| K2 | V2 | V2 | Z/Y | Dwa odczyty wspólnej karty |
+| K3 | V3a | V3b | Y/Y | Dwa zapisy z innych okien |
+| K4 | V4 | V4 | X/brak | Druga etykieta nieustalona |
+| K5 | V1 | V1 | X/X | Potwierdzona kopia K1 |
+
+1. Podaj liczbę unikalnych zestawów i liczbę kompletnych par dotyczących wspólnego materiału.
+2. Ile pełnych par odnoszących się do tego samego materiału ma identyczną etykietę? Podaj licznik i mianownik.
+3. Wyjaśnij, dlaczego K3 i K5 nie zwiększają liczby pełnych niezależnych par wspólnego materiału.
+4. Redaktor wpisuje w K4 kategorię Y. Wskaż, na czym polega problem i jak zmieniłoby to mianownik.
+5. Opracuj krótką notatkę o ograniczeniach porównania, bez wniosków dotyczących rozpoznawania choroby.
+
+**Klucz:** cztery unikalne zestawy po odrębnym oznaczeniu kopii K5. Dwie pełne pary wspólnego materiału: K1 i K2, w tym jedna zgodna. Rachunek 1/2 = 50% dotyczy wyłącznie tych pełnych par. K3 to odrębne materiały, K5 jest kopią. K4 nie ma drugiej etykiety; dopisanie Y zwiększyłoby liczbę pełnych par z dwóch do trzech poprzez stworzenie nieudokumentowanej informacji. Nie ma podstaw do takiej zmiany. Notatka: „W czterech unikalnych zestawach są dwie pełne pary wspólnego materiału, z których jedna jest zgodna. Jedna para dotyczy odrębnych zapisów, jedna pozostaje niepełna. K5 to kopia. Nie ustalono przyczyn rozbieżności ani trafności etykiet”.
+
+**Zadanie rozszerzone:** czytelnicy T i U przydzielają etykiety po wspólnej rozmowie. W karcie autor zaznacza, że uzgodniono końcową decyzję po wymianie opinii. Student nie może opisać tej pary jako dwóch niezależnych ocen przed uzgodnieniem. Powinien zachować odrębnie ewentualne wcześniejsze zapisy i decyzję końcową. Jeśli wcześniejszych zapisów nie ma, nie znamy zgodności przed rozmową. To przykład różnicy pomiędzy osiągnięciem konsensusu a pomiarem niezależnej zgodności. Każdy z tych celów jest użyteczny, ale odpowiada innemu pytaniu. 
+
+| Kryterium | 2 punkty | 1 punkt | 0 punktów |
+|---|---|---|---|
+| Jednostka | Wspólny i odrębny materiał rozdzielone | Jedna niejasność | Wszystkie wiersze utożsamione |
+| Kopie | Oznaczone bez fałszywej niezależności | Częściowy opis | Kopie jako nowe zdarzenia |
+| Rachunek | Prawidłowy licznik i mianownik | Jedna pomyłka | Wynik bez związku z kartami |
+| Braki | Niepełna para zachowana | Niejasny status | Wymyśla etykietę |
+| Niezależność | Konsensus odróżniony od ocen | Niepełne rozróżnienie | Konsensus uznany za niezależny |
+| Ograniczenia | Wniosek tylko metodologiczny | Jedna niejasność | Wniosek kliniczny |
+
+Rubryka nie potwierdza kompetencji wykonywania badania odruchów. W obrębie tego warsztatu wszystkie działania polegają na interpretacji gotowych, abstrakcyjnych kart. Nie wykonujemy żadnych rzeczywistych procedur.
+
+### 26.7. H5P – specyfikacja do edytora (nieoperacyjna)
+
+W zweryfikowanym drzewie tego kursu nie potwierdzono kompatybilnego pakietu i bibliotek H5P. Nie weryfikowano manifestu ani docelowej instalacji Moodle. Poniżej podano komplet własnych treści do typu Single Choice Set oraz ich wersję papierową. Nie utworzono działającego pliku .h5p.
+
+| Pytanie | Trzy opcje | Klucz i informacja zwrotna |
+|---|---|---|
+| K1 i K5 zawierają to samo źródło, K5 potwierdzono jako kopię. Jak opisać? | Jedna unikalna para; dwie niezależne; dwa odrębne materiały | Jedna. Kopia nie tworzy nowej obserwacji. |
+| K3 zawiera V3a i V3b. Czy to zgodność odczytu wspólnego materiału? | Nie; tak; zawsze jeśli etykiety zgodne | Nie. Materiał jest odrębny. |
+| Ile pełnych par wspólnego materiału pozostaje w przykładzie K? | Dwie; cztery; pięć | Dwie: K1 i K2. |
+| Co oznacza brak etykiety Q w K4? | Para niepełna; etykieta Y; niezgodność potwierdzona | Para niepełna. Nie znamy etykiety Q. |
+| Czy wspólna decyzja po rozmowie jest zgodnością niezależnych ocen? | Nie; tak; zależy tylko od liczby kart | Nie. Konsensus to odrębny cel. |
+
+Instrukcja początkowa: „Wybierz po jednej odpowiedzi. Każde pytanie dotyczy wyłącznie fikcyjnego archiwum. Po odpowiedzi przeczytaj komentarz”. Jeden punkt za odpowiedź poprawną, zero za pozostałe. Podsumowanie: „Powtórz jednostkę porównania, niezależność i niepełną parę”. Plan walidacji przed użyciem: zweryfikować typ i wersję biblioteki, manifest i zależności; przejść pięć poprawnych i dziesięć błędnych wyborów oraz nawigację klawiaturą i czytnikiem; potwierdzić tekstowy odpowiednik kart, eksport i ponowny import testowy wyłącznie w uprawnionym środowisku. Nie zmieniano formalnych ocen ani Moodle.
+
+### 26.8. 🌍 Źródła i multimedia publiczne
+
+- Litvan I i wsp., [Reliability of the NINDS Myotatic Reflex Scale](https://pubmed.ncbi.nlm.nih.gov/8857728/), 1996, EN – oryginalne badanie zgodności, nie algorytm do indywidualnej interpretacji.
+- Manschot S i wsp., [Mayo and NINDS scales for assessment of tendon reflexes: between observer agreement and implications for communication](https://pmc.ncbi.nlm.nih.gov/articles/PMC2169960/), 1998, EN – odrębność skal i kontekst badania porównawczego.
+- Kottner J i wsp., [Guidelines for Reporting Reliability and Agreement Studies](https://pubmed.ncbi.nlm.nih.gov/21130355/), 2011, EN – zasady klarownego raportowania.
+- Dr Matt & Dr Mike, [Spinal Reflex (Simple Reflex Arc)](https://www.youtube.com/watch?v=EqsNHbbJQJ4), 12.11.2019, EN – materiał o ogólnej koncepcji łuku, nie o analizowanych kartach.
+- Khan Academy, [Muscle stretch reflex](https://www.khanacademy.org/test-prep/mcat/behavior/biological-basis-of-behavior-ner/v/muscle-stretch-reflex), EN, data nieustalona – materiał koncepcyjny o odruchu.
+- University of Texas at Austin, Neuromuscular Physiology Research Laboratory, [Videos](https://sites.edb.utexas.edu/nmus/videos/), USA, EN, data nieustalona; lista multimediów fizjologicznych, w tym „Muscle Spindles Animation” i „Stretch Reflex BMED 2806”. Nie przypisujemy uczelni autorstwa wszystkich zewnętrznych filmów.
+- Kenhub, [Reflex arcs](https://www.kenhub.com/en/videos/reflex-arcs), EN, data i indywidualny autor nieustalone, publiczny opis filmu; dostęp do pełnego materiału może wymagać konta.
+
+Cztery odsyłacze multimedialne służą wyłącznie poznaniu pojęcia odruchu i kontekstu nauczania; nie zawierają danych do obliczeń z niniejszej pracowni. Zweryfikowano metadane 26.12.2026, bez odtwarzania i bez potwierdzania licencji na reprodukcję; nie kopiowano grafik, audio ani muzyki. Oglądanie nie jest konieczne. Nie potwierdzono trafnych wersji PL/CZ/SK/RU/ZH/JA o tej szczególnej tematyce. Wymagana niezależna recenzja neurologiczna, metodologiczna i dydaktyczna.
+
+**Powtórzenie praktyczne:** zamień role recenzenta oraz autora tabeli. Recenzent powinien odtworzyć z notatki dokładny sposób liczenia, a autor odpowiedzieć wyłącznie na podstawie fikcyjnych danych. Jeśli nie jest to możliwe, popraw opis zakresu i nie dodawaj nowych etykiet. Powtórzenie sprawdza czytelność dokumentacji, nie umiejętność badania.
