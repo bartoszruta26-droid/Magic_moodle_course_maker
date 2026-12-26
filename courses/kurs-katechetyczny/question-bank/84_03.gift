@@ -34,3 +34,39 @@
 =Nie, może stanowić sygnał przemocy wymagający właściwej oceny.#Zwracamy uwagę również na przewagę ekonomiczną.
 ~Tak, jeśli nie opisano obrażeń.#Przemoc nie ogranicza się do krzywdy fizycznej.
 }
+
+::KAT8403_07::Złożono wniosek o ochronę, brak decyzji. Jaki jest status? {
+=Złożenie wniosku potwierdzone, rozstrzygnięcie nieustalone.#Nie przewidujemy decyzji.
+~Ochrona została przyznana.#Nie wynika z karty.
+~Wniosek na pewno odrzucono.#Nie podano rozstrzygnięcia.
+}
+
+::KAT8403_08::Katecheta chce sam wydać zakaz kontaktowania. Co skorygować? {
+~Może to zrobić po uzgodnieniu z grupą.#Grupa nie nadaje uprawnień.
+=Uprawnienia należą do właściwego organu, katecheta informuje o pomocy.#Oddzielamy role.
+~Zakaz można wydać wpisem w prywatnym notatniku.#Nie jest to decyzja organu.
+}
+
+::KAT8403_09::Czy pierwsze wsparcie LIVES wymaga wymuszenia określonej decyzji? {
+=Nie, odpowiada na potrzeby, chroni bezpieczeństwo i wspiera dostęp do pomocy.#Nie zastępuje postępowania specjalistycznego.
+~Tak, każdą decyzję podejmuje osoba słuchająca.#To odbiera podmiotowość.
+~Tak, jeśli osoba jest małżonkiem.#Stan cywilny nie uzasadnia przymusu.
+}
+
+::KAT8403_10::Prowadzący zajęcia otrzymuje sygnał o krzywdzeniu małoletniego. Czego nie powinien robić? {
+~Poznać właściwej drogi interwencji.#To element ochrony.
+=Organizować własnego przesłuchania i wymuszać pełnej relacji.#Nie zastępujemy właściwych organów.
+~Uruchomić pilnej pomocy w nagłym zagrożeniu.#To może być konieczne.
+}
+
+::KAT8403_11::Czy symbole informacji i telefonu alarmowego dowodzą, że specjalistyczna pomoc jest dostępna na miejscu? {
+=Nie, trzeba sprawdzić rzeczywiste informacje i przeznaczenie punktu.#Symbol nie jest potwierdzeniem działania służb.
+~Tak, zawsze.#Nie wynika to z oznaczenia.
+~Tak, jeśli znak jest w domenie publicznej.#Licencja nie określa dostępności usług.
+}
+
+::KAT8403_12::Czy poufność oznacza bezwarunkowy nakaz zaniechania właściwej interwencji ochronnej? {
+~Tak, zawsze.#Nie pomijamy obowiązków ochrony.
+=Nie, należy wyjaśnić granice poufności i działać według prawa i procedur.#Chronimy prywatność i bezpieczeństwo.
+~Nie, więc należy publikować wszystkie informacje.#Udostępniamy wyłącznie właściwym osobom w odpowiednim zakresie.
+}

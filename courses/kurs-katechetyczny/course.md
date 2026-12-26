@@ -4933,7 +4933,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.3. Prawo do bezpieczeństwa
 - Plik: `84_03_prawo_do_bezpieczenstwa.md`
-- Status: materiał praktyczny do dalszej rozbudowy i recenzji; rekonstrukcja robocza do porównania z oryginałem
+- Status: rozbudowany materiał praktyczny (2503 słów treści), do recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [Materiał praktyczny](84_03_prawo_do_bezpieczenstwa.md)
 - [Bank pytań GIFT](question-bank/84_03.gift)
 
