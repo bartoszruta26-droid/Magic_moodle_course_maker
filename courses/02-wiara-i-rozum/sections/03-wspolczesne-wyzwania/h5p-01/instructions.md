@@ -32,3 +32,31 @@ Współczynnik z = (długość obserwowana − długość wzorcowa) / długość
 Oryginalny Question Set pozostaje bez zmian. W [MoodleDocs: H5P activity](https://docs.moodle.org/502/en/H5P_activity) opisano odrębne raportowanie prób H5P i ustawień ocen/ukończenia aktywności Moodle. Wewnętrzny próg 65% nie jest automatycznie progiem zaliczenia kursu; jeśli każde z dziesięciu pytań ma jeden punkt, siedem poprawnych odpowiedzi odpowiada 70%, sześć 60%. W realnym pilotażu należy sprawdzić wynik, informację zwrotną oraz relacje ustawień aktywności. Nie publikujemy wyników prób jako oceny światopoglądu.
 
 Dla obu animowanych ćwiczeń sprawdź później: poprawne ładowanie zasobów, otwieranie hotspotów, ręczne przejście przez wszystkie cztery stany, GIF oraz równoważne opisy tekstowe, klawiaturę i czytnik ekranu. Nie wymagamy oglądania animacji do zaliczenia. Nowa animacja pokazuje zmianę położenia linii względem stałej skali, nie tylko wyróżnianie kart. Strukturę i zawartość ZIP, PNG oraz cztery klatki GIF sprawdzono programowo. Odtwarzanie w Moodle, dostępność i import nie zostały potwierdzone. Nie modyfikuj istniejącego quizu przy dodawaniu osobnej aktywności.
+
+
+## Pracownia pilotażowa — oddzielna kontrola formatu, treści i wyniku
+
+Celem jest odróżnienie rzeczywiście zapisanej struktury pliku od uruchomienia ćwiczenia i jego wartości dydaktycznej. [Dokumentacja manifestu H5P](https://h5p.org/documentation/developers/json-file-definitions) określa wymagane pola pakietu, w tym bibliotekę główną, zależności i język. Zgodność podstawowych danych nie dowodzi, że środowisko ma odpowiednie biblioteki ani że dostępna jest klawiaturowa obsługa każdej interakcji. [WCAG 2.2, omówienie kryterium 2.1.1](https://www.w3.org/WAI/WCAG22/Understanding/keyboard.html) wyjaśnia znaczenie równoważnej obsługi za pomocą interfejsu klawiatury. W ramach tej instrukcji przygotowujemy wyłącznie scenariusze do późniejszego pilotażu, bez zmian na serwerze i bez wykonywania prób na kontach uczniów.
+
+| Obiekt kontroli | Oczekiwany rezultat w przyszłym pilotażu | Dowód wymagany przed oznaczeniem „zaliczono” |
+|---|---|---|
+| Oryginalny Question Set | 10 pytań, trzy odpowiedzi, wyjaśnienia, zachowany próg | Zapis wyniku prób w osobnym środowisku testowym |
+| Mapa świadectwa | 4 pola pojęciowe, alternatywa tekstowa | Możliwość odczytania i zamknięcia każdego pola |
+| Przesunięcie widma | 4 stany zgodne z tabelą; GIF bez pętli | Potwierdzenie odtwarzania, odczyt każdej linii i ręczne przejście |
+| Dostępność | Równoważna praca bez domyślnego odtwarzania animacji | Sprawdzenie klawiatury, czytnika ekranu i tekstowej alternatywy |
+| Ocena | Wynik ćwiczenia odrębny od oceny kursu | Porównanie z rzeczywistymi ustawieniami aktywności |
+
+[MoodleDocs: H5P activity, wersja 5.2](https://docs.moodle.org/502/en/H5P_activity) informuje, że raport prób H5P i ustawienia oceny lub ukończenia aktywności mają odrębne znaczenie. Nie zakładamy, że wersja Moodle właściciela jest identyczna z dokumentacją 5.2. Przy późniejszym pilotażu trzeba sprawdzić używaną wersję i konfigurację, bez domyślnej zmiany oceny.
+
+### Sześć kart decyzyjnych dla prowadzącego
+
+| Karta | Modelowy problem | Kierunek kontroli |
+|---|---|---|
+| HP1 | Archiwum ma poprawne CRC, ale nie otwiera się w rendererze. | Oddzielić integralność od zgodności bibliotek i wykonania. |
+| HP2 | GIF i statyczna tabela pokazują odmienne wartości. | Porównać dane modelowe i skorygować materiał przed użyciem. |
+| HP3 | Student nie może obsłużyć hotspotów klawiaturą. | Nie uznawać pakietu za zweryfikowany pod kątem dostępności. Zapewnić równoważną instrukcję. |
+| HP4 | Poprawna odpowiedź ma niezgodne z nią objaśnienie. | Oceniać zgodność merytoryczną klucza i feedbacku osobno. |
+| HP5 | Student uzyskał 7/10, lecz ustawienia kursu nie zostały sprawdzone. | 70% w modelu punktacji nie jest automatycznie zaliczeniem kursu. |
+| HP6 | Rejestr wskazuje zakończony upload pakietu, ale nie wykonano importu. | Zapisać weryfikację pliku i pozostawić stan uruchomienia jako nieprzetestowany. |
+
+Rozpisz dla każdej karty warunek kontroli i spodziewany wynik, bez udawania wykonania próby. Przykładowo 8 z 10 odpowiedzi to 80%, 6 z 10 to 60%; różnica 20 punktów procentowych nie stanowi miary zmiany światopoglądu ani dowodu trwałej poprawy kompetencji. W przypadku braku danych z testu nie wpisuj zera ani zaliczenia. Przed wykorzystaniem w rzeczywistym kursie przeprowadź niezależną recenzję, a po odrębnej zgodzie pilotaż. Nie zmieniaj oryginalnego quizu, progu, kategorii oceny ani ustawień ukończenia. Nowe odsyłacze sprawdzono 27.12.2026.
