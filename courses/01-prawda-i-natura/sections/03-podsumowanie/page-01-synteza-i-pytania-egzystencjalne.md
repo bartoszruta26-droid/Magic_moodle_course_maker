@@ -99,12 +99,37 @@ Jeżeli uczestnik nie chce wypowiadać się na forum, może przedstawić streszc
 
 Ocena warsztatu (20 pkt): analiza faktów 4; rozumowanie moralne 4; uwzględnienie godności i ryzyka szkody 4; kontrargument i granica kompetencji 4; precyzyjny język, źródła i propozycja korekty 4. Krytycznym błędem jest wykorzystanie cudzych danych bez potrzeby, groźba lub odmawianie pomocy z powodu odmowy deklaracji światopoglądu. Takie zadanie należy poprawić po omówieniu. Ankieta samooceny: „Czy potrafię wskazać, czego nie wiem?” „Czy odróżniam dobro osoby od własnej wygody?” „Czy wiem, jak skorygować błąd?”. Ankieta nie jest narzędziem diagnozy psychologicznej.
 
+## 8. Pracownia V. Wspólne dobro a jawność i prywatność
+
+W [Gaudium et spes, nr 26–27](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html) [5] dobro wspólne wiąże się z warunkami umożliwiającymi pełniejszy rozwój osób i wspólnot. [Powszechna Deklaracja Praw Człowieka, art. 12, 19 i 29](https://www.un.org/en/about-us/universal-declaration-of-human-rights/) [6] przedstawia prywatność, wolność wyrażania poglądów i odpowiedzialność wobec wspólnoty. Dokumenty mają odmienny charakter: pierwszy jest konstytucją soborową, drugi deklaracją międzynarodową, nie należy utożsamiać wszystkich ich podstaw ani traktować pojedynczych akapitów jako gotowego rozstrzygnięcia prawnego. W ćwiczeniu poszukujemy uzasadnionych warunków jawności i ochrony osoby.
+
+Fikcyjna grupa chce wyjaśnić przyczyny zmiany programu wsparcia. Dysponuje danymi osobowymi niepotrzebnymi do wyjaśnienia reguł. Wspólne dobro może wymagać zrozumiałego poinformowania o decyzji, lecz nie usprawiedliwia publikacji zbędnych informacji. W pierwszych pięciu minutach uczestnicy przygotowują listę faktów niezbędnych do wyjaśnienia decyzji. Następnie proponują osobno treść komunikatu ogólnego oraz zagadnienia wymagające wyjaśnienia w odpowiednim, niepublicznym miejscu. Nie opracowują prawdziwej dokumentacji ani nie przesyłają informacji. Jeśli ujawnia się realne zagrożenie, trzeba zapewnić właściwą ochronę, a nie kontynuować ćwiczenie.
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| PN1 | Uzasadnienie zawiera prywatne informacje niezwiązane z decyzją | Zachować prawdziwe uzasadnienie i właściwy zakres informacji. |
+| PN2 | Nikt nie może poznać kryteriów, bo organizator powołuje się na prywatność | Odróżnić informacje ogólne od poufnych danych jednostek. |
+| PN3 | Od pomocy uzależniono publiczną pochwałę projektu | Usunąć nieuzasadniony nacisk na osobę. |
+| PN4 | Krytykę działania przedstawiono jako ocenę godności wykonawcy | Skupić się na konkretnym działaniu, dowodach i korekcie. |
+| PN5 | Komunikat zawiera nieścisłość, której sprostowania odmówiono | Przywrócić właściwe dane i uczciwie oznaczyć korektę. |
+| PN6 | Osoba odmawia publicznego wypowiedzenia się o przekonaniach | Dopuścić równoważne zadanie merytoryczne, bez uszczerbku za odmowę. |
+
+W drugiej rundzie wybierz jedną kartę, wskaż dobro, które chce chronić każda strona i zaproponuj rozwiązanie proporcjonalne do uzasadnionego celu. Następnie recenzent wskazuje jeden możliwy kontrargument oraz niepewność, która pozostaje. W [audiencji Leona XIV z 16.09.2026](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260916-udienza-generale.html) [7] omówiono związek dobra wspólnego i ochrony godności; materiał po polsku pomaga odczytać perspektywę katolicką. Nie trzeba utożsamiać własnego przekonania z każdym elementem nauczania, aby poddać analizie jego argumentację.
+
+### 8.1. H5P — cztery pola decyzji
+
+[Nowe interaktywne H5P do pilotażu](h5p-01/mapa_syntezy_dobro_wspolne.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela §8. Stosuj jako dodatkową autokontrolę bez odgrywania prywatnych sytuacji. Nie zastępuje istniejącego zestawu dziesięciu pytań ani nie zmienia konfiguracji Moodle. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
 ## Bibliografia — źródła do samodzielnego odczytu
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 1954–1960: Prawo naturalne [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html
 2. Sobór Watykański II. Gaudium et spes; 7 XII 1965, nr 12–22 [Internet; dostęp 2026-12-23]. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html
 3. Organizacja Narodów Zjednoczonych. Universal Declaration of Human Rights; 1948, art. 1–2 [Internet; dostęp 2026-12-23]. https://www.un.org/en/about-us/universal-declaration-of-human-rights
 4. Jan Paweł II. Fides et ratio; 14 IX 1998, nr 26–27 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+
+5. Sobór Watykański II. [Gaudium et spes](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html), nr 26–27, EN.
+6. ONZ. [Universal Declaration of Human Rights](https://www.un.org/en/about-us/universal-declaration-of-human-rights/), art. 12, 19, 29, EN.
+7. Leon XIV. [Audiencja generalna, wspólnota ludzka](https://press.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260916-udienza-generale.html), 16.09.2026, PL. Nowe odsyłacze sprawdzono 26.12.2026, bez reprodukcji.
 
 **Status:** treść i diagram w Markdown, pytania z kluczem tekstowym. Nie zastępuje odrębnego pakietu H5P, ankiety Moodle ani egzaminu. Niezależna recenzja i import nie zostały wykonane.
 
