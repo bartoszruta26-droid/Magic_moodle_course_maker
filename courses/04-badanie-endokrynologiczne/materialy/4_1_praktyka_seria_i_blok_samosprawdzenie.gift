@@ -1,0 +1,71 @@
+::ENDO_FORM_04_01_01_POKRYCIE::P ma po dwa wpisy A i B, lecz w innych blokach. Co wynika? {
+=Brak wspólnego kontrastu#Suma wpisów nie gwarantuje pokrycia
+~Wspólny kontrast jest dwanaście#To różnica brzegowa
+~A i B są identyczne#Równa liczebność nie znaczy równość wartości
+}
+
+::ENDO_FORM_04_01_02_ZERO::W komórce X/B P nie ma kart. Jaka jest średnia? {
+=Nieznana#Brak wartości to nie średnia zero
+~Zero#To liczebność wpisów
+~Jedenaście#To średnia innej komórki
+}
+
+::ENDO_FORM_04_01_03_R::R ma w X wartości 10 i 12, w Y 22 i 24. Kontrast B minus A? {
+=Dwa w obu#Porównanie odbywa się w każdym bloku
+~Dwanaście w obu#To różnica bloków
+~Osiem#Nie odpowiada żadnej parze
+}
+
+::ENDO_FORM_04_01_04_MODEL::Dwa różne modele pasują do P. Co można stwierdzić? {
+=Nie można rozstrzygnąć przesunięcia#Brakuje wspólnego bloku
+~Pierwszy jest jedyny#Drugi także pasuje
+~Przesunięcie wynosi zero#To tylko jeden z wariantów
+}
+
+::ENDO_FORM_04_01_05_S::Surowa średnia A w S wynosi 25, B 17. Różnica B minus A? {
+=Minus osiem#Właściwy kierunek odejmowania
+~Osiem#Odwrócono znak
+~Dwa#To kontrast wewnątrz bloków
+}
+
+::ENDO_FORM_04_01_06_WAGA::Dlaczego różnica brzegowa S ma przeciwny znak do kontrastu blokowego? {
+=A i B mają różne udziały bloków#Nie porównują wspólnego rozkładu
+~Niepoprawnie policzono średnie#Obie są poprawne
+~B ma zawsze niższą wartość#W obu blokach ma wyższą
+}
+
+::ENDO_FORM_04_01_07_WSPOLNA::W S oba kontrasty wynoszą dwa. Wspólne wagi sumują się do jedności. Ich średnia? {
+=Dwa#Ważona średnia stałej jest stałą
+~Minus osiem#To inne wagi
+~Cztery#Nie uwzględnia wag
+}
+
+::ENDO_FORM_04_01_08_T::T ma kontrasty 2 i 4 i brak Z. Co znaczy średnia trzy? {
+=Opis X i Y#Z nie ma kontrastu
+~Wynik Z#Nie ma obserwacji B/Z
+~Stałe przesunięcie#Kontrasty są różne
+}
+
+::ENDO_FORM_04_01_09_POCHODNA::W T dopisano B/Z 28 jako model. Jaki status ma ta wartość? {
+=Pochodna modelowa#Nie jest nowym źródłem
+~Nowa niezależna karta#Nie zaobserwowano jej
+~Zero#Brak nie jest zerem
+}
+
+::ENDO_FORM_04_01_10_KOLEJ::K1 ma B minus A równe 5, K2 minus 1. Średnia? {
+=Dwa#Dodajemy kontrasty o tej samej definicji
+~Trzy#To średnia pozycji druga minus pierwsza
+~Sześć#To różnica dwóch kontrastów
+}
+
+::ENDO_FORM_04_01_11_KOPIA::Kopiujemy K1. Ile różnych obiektów K1 i K2 nadal istnieje? {
+=Dwa#Kopia zachowuje identyfikator obiektu
+~Trzy#Tyle dokumentów, nie obiektów
+~Jeden#K2 jest odrębnym obiektem
+}
+
+::ENDO_FORM_04_01_12_K3::K3 nie spełnia przewidywanego kontrastu 5. Co wynika? {
+=Model nie odtwarza K3#Nie rozstrzyga to przyczyny
+~K3 nie istnieje#To obserwacja w fikcji
+~Model zawsze działa#K3 stanowi kontrprzykład
+}
