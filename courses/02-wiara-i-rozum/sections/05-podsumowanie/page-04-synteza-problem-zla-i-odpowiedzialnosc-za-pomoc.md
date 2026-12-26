@@ -129,3 +129,98 @@ flowchart TD
 **Media i wersje regionalne:** [Vatican News PL](https://www.vaticannews.va/pl/papiez/news/2025-05/leon-xiv-w-przypowiesci-o-dobrym-samarytaninie-jezus-uczy-nas-w.html), [CZ – podcast Kdo je můj bližní?](https://www.vaticannews.va/cs/papez/news/2026-10/podcast-slova-papezu-kdo-je-muj-blizni.html), [SK – temat Światowego Dnia Chorego 2026](https://www.vaticannews.va/sk/vatikan/news/2025-09/papez-vybral-temu-ku-dnu-chorych-2026-sucit-samaritana-milova.html), [RU](https://www.vaticannews.va/ru/pope/news/2025-05/papa-nastoyashaya-lyubov-ne-prohodit-mimo.html), [ZH](https://www.vaticannews.va/zht/pope/news/2025-05/papa-udienza-generale-parabola-samaritano-compassione-fretta.html). Są to materiały językowe jednego nadawcy, nie pięć niezależnych potwierdzeń określonej tezy filozoficznej. Media społecznościowe: [Vatican News, audiencja 28.05.2025](https://www.youtube.com/watch?v=iNjaQbS3VDk), oraz popularnonaukowe [Crash Course Philosophy: The Problem of Evil](https://www.youtube.com/watch?v=9AzNEG1GB-k), USA, do porównania formy nauczania, nie jako dokument doktrynalny. 
 
 Sprawdzono publiczne teksty i opisy mediów 25.12.2026, bez odtwarzania lub pobierania nagrań. Lekcja nie zastępuje konsultacji, pomocy psychologicznej ani duszpasterstwa. Wymaga niezależnej recenzji filozoficzno-teologicznej oraz ewentualnego próbnego importu do Moodle.
+
+
+## 9. 🧭 Warsztat rozszerzony: zaniechanie, możliwość pomocy i odpowiedzialność
+
+Pytanie o problem zła nie znika, kiedy człowiek podejmuje próbę naprawienia szkody. Pojawia się jednak dodatkowa trudność: jak uczciwie oceniać brak działania, skoro czasem ktoś nie podjął działania dlatego, że nie posiadał odpowiedniej informacji albo realnej możliwości, a czasem dlatego, że świadomie odrzucił przyjęte zobowiązanie? Sam wynik nie pozwala tych sytuacji rozróżnić. Powróćmy do fikcyjnej biblioteki, tym razem rozważając wyłącznie papierowy obieg informacji o zastępczych materiałach. Nie będziemy rozpatrywać osobistych doświadczeń uczestników, udzielać porad prawnych, medycznych ani oceniać czyjejkolwiek wiary.
+
+### 9.1. Dwie płaszczyzny zaniechania
+
+W *Summa theologiae* I–II, q. 6, a. 3, Tomasz z Akwinu pyta, czy dobrowolność może istnieć również bez zewnętrznego działania. W odpowiedzi mówi o pośrednim przypisaniu tego, co wiąże się z niepodjęciem czynności możliwej i należnej. To szczególnie ważne: istnienie niewykonanej czynności oraz sam fakt, że jej wykonanie mogłoby zmienić bieg wydarzeń, nie wyczerpują pytania o dobrowolność. Rozważamy również zakres powierzonego zadania oraz realną możliwość działania. W II–II, q. 79, a. 3–4, autor analizuje zaniechanie jako problem powiązany z czynieniem należnego dobra i okolicznościami, w których obowiązek jest aktualny. Nie sprowadza tego do prostego podliczania brakujących czynności.
+
+W oficjalnym nauczaniu katolickim KKK 1868 wymienia między innymi odpowiedzialność wynikającą z powstrzymania się od ujawnienia lub zapobiegania złu, gdy istnieje powinność takiego działania. Nie znaczy to, że każdy człowiek odpowiada jednakowo za każdy skutek, któremu hipotetycznie można było zapobiec. Nauczanie o odpowiedzialności moralnej wymaga rozeznawania okoliczności; kurs nie rozstrzyga też rzeczywistych zarzutów prawnych ani winy konkretnej osoby. Filozoficzna analiza Tomasza i doktrynalna wypowiedź Katechizmu są odmiennymi rodzajami źródeł. Poniższe oznaczenia są natomiast autorską metodą edukacyjną, a nie treścią żadnego z tych dokumentów.
+
+Przyjmijmy cztery odrębne pytania o okoliczności fikcyjnej decyzji:
+
+| Kod | Pytanie | Jaki zapis jest potrzebny? |
+|---|---|---|
+| K | Czy wiadomość dotarła przed chwilą decyzji? | dowód dostępności odpowiedniej informacji dla danej roli |
+| O | Czy istniało zobowiązanie tej roli? | papierowa umowa organizacyjna, z zakresem i czasem |
+| M | Czy zadanie pozostawało realnie wykonalne? | informacja o dostępności odpowiedniego zasobu |
+| W | Czy ustalono decyzję lub działanie? | odrębny zapis wykonanego, niewykonanego lub nieustalonego zadania |
+
+K, O i M nie rozstrzygają automatycznie W. W nie pozwala wnioskować wstecz o trzech wcześniejszych polach. Dobrowolności nie sprowadzamy do mechanicznego iloczynu czterech wartości. Zestaw pytań ma służyć odkrywaniu nieuzasadnionych przejść, a nie klasyfikowaniu moralnej wartości osób. Ważne jest też ustalenie, czy brak wiadomości był po prostu brakiem, czy też wynikał z niespełnienia osobnego, możliwego obowiązku wcześniejszego sprawdzenia informacji. Ten drugi problem wymaga nowej analizy, a nie dopisania odpowiedzi do pierwszej karty.
+
+### 9.2. Rozwiązany przykład: cztery identyczne wyniki
+
+W pracowni „Mostowa” przygotowano cztery niezależne, fikcyjne karty obiegu jednokartkowego informatora o dostępności zastępczych tekstów. Nie ma podziału na osoby bardziej i mniej zasługujące na pomoc. Jednostką jest zadanie organizacyjne, nie osoba. Zapis T oznacza potwierdzenie warunku, N jego zaprzeczenie, B brak rozstrzygającej informacji. Na wszystkich kartach W jest N: przydzielony lub rozważany informator nie został udostępniony w badanym oknie zadania.
+
+| Karta | K | O | M | W | Dodatkowy zapis |
+|---|---|---|---|---|---|
+| A | T | T | T | N | osoba świadomie postanowiła nie przekazać tekstu |
+| B | T | T | N | N | jedyny materiał był niedostępny w rozważanym oknie |
+| C | N | T | T | N | informacja dotarła dopiero po zamknięciu okna |
+| D | T | B | T | N | nie ustalono, do kogo należało zadanie |
+
+Skoro każda z czterech kart pokazuje brak udostępnienia, można obliczyć, że w czterech z czterech przypadków zadanie nie zostało wykonane. Nie wynika z tego, że na wszystkich czterech kartach rozpoznano jednakowe zaniechanie moralne. A zawiera dodatkową informację pozwalającą rozważyć dobrowolne odrzucenie znanego, przyjętego i możliwego zadania. W B właśnie wykonalność stanowi problem; należy ustalić ewentualne inne możliwości, lecz nie wolno dopisać ich do danych. W C informacja dotarła zbyt późno; należałoby osobno zbadać, czy wcześniej istniał obowiązek i możliwość jej pozyskania. W D status powinności jest nieustalony. Nie można potraktować B jako dowodu, że obowiązek nie istniał, ani jako dowodu, że istniał.
+
+Na karcie A można teraz zaproponować inny, konstruktywny tekst do fikcyjnego protokołu: „Potwierdzono dostęp do informacji, zakres przydziału i materiału. Zapis wskazuje na decyzję o nieprzekazaniu. W kolejnej analizie należy rozważyć racje decyzji oraz przyszłe możliwości udostępnienia”. Jest to opis dokumentacyjny, nie ocena osoby w całym jej życiu ani orzeczenie o jej wewnętrznej winie. Karta B zasługuje na inny język: „W rozważanym oknie wskazane zadanie nie było wykonalne przy opisanym zasobie; nie ustalono, czy istniała inna droga”. Nie odmawiamy jednak odbiorcom pomocy z powodu różnicy między A i B. Problem dostępu istnieje na obu kartach. Ocena wcześniejszej decyzji i poszukiwanie następnej możliwości są odrębnymi przedsięwzięciami.
+
+### 9.3. Zadania samodzielne: odpowiedzialność bez pochopnego osądu
+
+**E. Zmiana jednego warunku.** Utwórz kopię karty C. W nowej wersji C2 informację udostępniono wcześniej, zatem K = T, lecz pole W pozostaje N i nie znamy motywacji. Co zmieniło się w opisie, co pozostało takie samo, a jakiej przesłanki nadal brakuje? Czy można powiedzieć, że C2 dowodzi dokładnie tej samej decyzji co A? Wskaż powód, dla którego unikniesz utożsamienia warunków działania z samym świadomym wyborem.
+
+**F. Dwa zadania zamiast jednego.** Na karcie E1 tekst był niedostępny, ale istniała osobno przyjęta możliwość przekazania odbiorcom wiadomości o tym braku. Na karcie E2 nie ustalono, czy ktoś otrzymał takie zadanie. Sporządź osobną macierz dla udostępnienia tekstu i osobną dla poinformowania o jego niedostępności. Zaznacz B tam, gdzie danych nie podano. Dlaczego niemożność wykonania pierwszej czynności nie rozstrzyga automatycznie, czy druga była możliwa i należna? Nie projektuj rzeczywistej interwencji, pracuj tylko na papierowym modelu.
+
+**G. Dwa porównania hipotetyczne.** Fikcyjna instrukcja układu X stanowi, że pojedyncza informacja zostanie przekazana, jeśli zrobi to L lub P. W układzie Y obie role muszą wykonać różne, uzupełniające się kroki. W obu układach w badanym przebiegu zapisano L=N i P=N. Uzupełnij tabelę z czterema kombinacjami L, P (N,N; T,N; N,T; T,T) oraz hipotetycznym wynikiem obu układów. Który model zawiera dwie alternatywne drogi, a który współzależne kroki? Wyjaśnij, dlaczego samo zaobserwowanie N,N nie dowodzi, który układ reprezentuje rzeczywisty przypadek. Nie przypisuj roli moralnej na podstawie hipotetycznego skutku; pola K/O/M nie zostały podane.
+
+**H. Sformułowanie syntezy.** Napisz cztery zdania: jedno o pytaniu filozoficznym dotyczącym zła, jedno o granicy wiedzy na temat zdarzenia, jedno o możliwości i powinności ludzkiego działania oraz jedno o pomocy w dalszym etapie. Nie używaj domniemanego zamiaru Boga jako dowodu czyjejś winy. Można cytować własne parafrazy źródeł; wyznanie osobiste nie jest wymagane.
+
+### 9.4. Klucz i informacja zwrotna
+
+E: K w C2 zmienia się z N na T, pozostałe opisane warunki są takie same. Nie znamy decyzji wewnętrznej ani powodów braku działania; C2 nie zawiera dodatkowego zapisu A. Rozróżnienie między możliwością i przypisaniem decyzji jest konieczne.
+
+F: E1 dla tekstu ma M=N, lecz dla odrębnej informacji o niedostępności O=T i M=T zgodnie z opisem. K i W nie zostały podane; w E2 O=B dla drugiej czynności. Nie uzupełniamy tych pól domysłem. Osoba może nie mieć możliwości wykonania zadania pierwszego i nadal posiadać inną możliwość, która ma osobny zakres oraz odrębne zobowiązanie. Nie oznacza to automatycznie winy na karcie E2.
+
+G: X kolejno N,T,T,T, a Y N,N,N,T. W X alternatywna droga wystarcza, w Y oba kroki są potrzebne. N,N daje ten sam wynik w obu modelach. Obserwacja samego wyniku nie rozstrzyga struktury zależności. Nawet przy znajomości struktury nie ustalono jeszcze człowiekowi realnej możliwości, wiedzy ani powinności. Jest to prosty model logiczny, nie opis Opatrzności.
+
+H: przykładowa synteza: „Pytanie o spójność teizmu wymaga argumentów filozoficznych. Nie ustaliliśmy szczególnego sensu ani pełnej przyczyny zdarzenia. W ocenie ludzkiego zaniechania trzeba odróżnić wiedzę, należne zobowiązanie, możliwość i decyzję. Możemy szukać przyszłego rozwiązania problemu dostępu, nie przesądzając moralnej winy osób”. Ocena czterech ćwiczeń po 0–2 pkt (maks. 8): pełny punktowy wynik wymaga odróżnienia danych od hipotez oraz poprawnego uzasadnienia; nie oceniamy wyznania ani przeżyć. Rubryka jest dodatkową samooceną, bez zmiany egzaminu i Moodle.
+
+### 9.5. Autorska infografika i scenariusz H5P
+
+```mermaid
+flowchart LR
+ K["K: wiedza"] --> A["Opis warunków"]
+ O["O: powinność"] --> A
+ M["M: możliwość"] --> A
+ W["W: wykonanie i decyzja"] --> B["Zapis przebiegu"]
+ A --> C["Wniosek ograniczony do danych"]
+ B --> C
+```
+
+Alternatywa: zestaw wiedzę, powinność i możliwość w trzech polach. Oddzielny zapis wykonania i decyzji dołącz do opisu warunków. Wniosek opiera się na obu zbiorach, nie wyłącznie na wyniku.
+
+[Otwórz statyczną infografikę SVG](problem-zla-zaniechanie-cztery-warunki.svg). Opis tekstowy: cztery pola K, O, M i W przedstawiają wiedzę, powinność, możliwość i decyzję. W dolnym wierszu A ma potwierdzone pierwsze trzy pola; B ma niedostępną możliwość; każda karta ma jednak identyczny wynik braku udostępnienia.
+
+Proponowana aktywność H5P (Course Presentation lub obraz z interaktywnymi punktami, zależnie od dostępnych bibliotek) jest kompletnym **scenariuszem, nie działającą paczką ani uruchomioną animacją**. Statyczny SVG przygotowano oryginalnie. Nie potwierdzono kompatybilnego bogatego formatu w sekcji 05. Bez dźwięku, migotania, limitu czasu i obowiązku interakcji ruchowej.
+
+| Ekran / akcja | Stopniowe odsłanianie | Informacja zwrotna |
+|---|---|---|
+| 1. wybierz K | odkryj źródło wiadomości | bez dostępności informacji nie dopisuj wiedzy |
+| 2. odkryj O | pokaż zakres przydziału | możliwość nie ustala zobowiązania |
+| 3. odkryj M | porównaj A i B | identyczny wynik W, odmienna wykonalność |
+| 4. wybierz W | pokaż zapis o decyzji A | sam brak wykonania nie rozstrzyga motywacji |
+| 5. porównaj X i Y | odsłoń tabelę zadania G | identyczne N,N nie identyfikuje modelu |
+
+Wersja bez ruchu: tekst kolejnych ekranów i tabela są dostępne powyżej; po ich odczytaniu wykonaj E–G. W wersji interaktywnej odsłanianie powinno reagować na świadome kliknięcie lub klawisz Enter, nie uruchamiać się automatycznie; każdy stan ma stały tekst, widoczny fokus, możliwość powrotu i powtórki. To wymagania projektowe do przyszłego wdrożenia, a nie deklaracja przetestowanej dostępności.
+
+### 9.6. Źródła i materiały multimedialne rozszerzenia
+
+- Tomasz z Akwinu, [ST I–II, q. 6, a. 3](https://www.newadvent.org/summa/2006.htm), oraz [II–II, q. 79, a. 3–4](https://www.newadvent.org/summa/3079.htm), teksty filozoficzno-teologiczne. KKK [1868](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_8/v_the_proliferation_of_sin.index.html), oficjalna nauka katolicka. Macierz K/O/M/W to metoda autora kursu, nie cytat.
+- USA, Thomistic Institute, [Human Action (Aquinas 101)](https://www.youtube.com/watch?v=g0DCNxtvWNw), EN, około 2020 r.; materiał dydaktyczny o działaniu ludzkim.
+- USA, Thomistic Institute, [The Moral Virtues (Aquinas 101)](https://www.youtube.com/watch?v=6eLuZRxFUyw), EN, około 2020 r.; pomocniczy wykład o cnotach, nie odrębne rozstrzygnięcie doktrynalne.
+- Włochy, Radio Vaticana, [Papale papale — Samaritano](https://www.vaticannews.va/it/podcast/rvi-programmi/papale-papale/2024/06/papale-papale-samaritano-04-06-2024.html), IT, 04.06.2024; podcast o odpowiedzialności za bliźniego.
+- Czechy, Vatican News, [Slova papežů — Kdo je můj bližní?](https://www.vaticannews.va/cs/papez/news/2026-10/podcast-slova-papezu-kdo-je-muj-blizni.html), CS, październik 2026; porównaj modelowe zdanie o pomocy z tematyką opisu audycji.
+
+Sprawdzono publiczne adresy i opisy 26.12.2026; nie odtwarzano materiałów ani nie potwierdzono licencji na reprodukcję. Linki są dobrowolnym uzupełnieniem tekstu, bez pobierania cudzych grafik, nagrań lub muzyki; dwie publikacje Vatican News nie są niezależnymi potwierdzeniami tezy metafizycznej. Nie wymyślamy odnośników z innych regionów. Wnioski filozoficzne i doktrynalne należy każdorazowo odnieść do rodzaju źródła, a przyszłe działania w realnych instytucjach do ich rzeczywistych kompetencji i zasad.

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Zaniechanie: cztery niezależne warunki opisu</title>
+<desc id="desc">K wiedza, O powinność, M możliwość, W wykonanie. Karta A ma K, O i M potwierdzone, W niewykonane. Karta B ma K i O potwierdzone, M niepotwierdzone jako niedostępne, W niewykonane. Ten sam wynik nie przesądza tych samych warunków ani winy.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="84" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="36" y="37" font-size="26" font-weight="bold" fill="#fff">Zaniechanie: wynik nie jest całym opisem</text>
+<text x="36" y="64" font-size="17" fill="#fff">Cztery odrębne pola informacji • przypadki fikcyjne</text>
+<g stroke="#71839a" stroke-width="2" fill="#fff">
+<rect x="36" y="108" width="212" height="142" rx="14"/>
+<rect x="261" y="108" width="212" height="142" rx="14"/>
+<rect x="486" y="108" width="212" height="142" rx="14"/>
+<rect x="711" y="108" width="212" height="142" rx="14"/>
+</g>
+<g font-size="24" font-weight="bold"><text x="54" y="145">K — wiedza</text><text x="279" y="145">O — powinność</text><text x="504" y="145">M — możliwość</text><text x="729" y="145">W — wykonanie</text></g>
+<g font-size="18"><text x="54" y="179">Czy wiadomość</text><text x="54" y="203">była dostępna?</text>
+<text x="279" y="179">Czy rola miała</text><text x="279" y="203">zobowiązanie?</text>
+<text x="504" y="179">Czy zadanie</text><text x="504" y="203">było wykonalne?</text>
+<text x="729" y="179">Co zapisano</text><text x="729" y="203">o decyzji?</text></g>
+<text x="36" y="292" font-size="23" font-weight="bold">Dwie karty, ten sam brak udostępnienia</text>
+<g stroke="#71839a" stroke-width="2"><rect x="36" y="313" width="888" height="92" rx="12" fill="#fff"/><rect x="36" y="419" width="888" height="92" rx="12" fill="#fff"/></g>
+<g font-size="22" font-weight="bold"><text x="54" y="350">A</text><text x="54" y="456">B</text></g>
+<g font-size="19"><text x="120" y="350">K: TAK</text><text x="294" y="350">O: TAK</text><text x="468" y="350">M: TAK</text><text x="665" y="350">W: NIE</text>
+<text x="120" y="456">K: TAK</text><text x="294" y="456">O: TAK</text><text x="468" y="456" font-weight="bold">M: NIE</text><text x="665" y="456">W: NIE</text>
+<text x="120" y="380" font-size="16">Zapis wskazuje decyzję o nieprzekazaniu.</text><text x="120" y="486" font-size="16">Zasób był niedostępny w rozważanym oknie.</text></g>
+<rect x="36" y="536" width="888" height="68" rx="12" fill="#183c62"/>
+<text x="54" y="564" font-size="21" font-weight="bold" fill="#fff">Wynik W jest identyczny, lecz warunek M się różni.</text>
+<text x="54" y="588" font-size="18" fill="#fff">Nie przypisuj konkretnej winy na podstawie samego wyniku.</text>
+</g></svg>
