@@ -3649,7 +3649,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.10. Zmartwychwstanie jako fundament eschatologii
 - Plik: `60_10_zmartwychwstanie_jako_fundament_eschatologii.md`
-- Status: do opracowania
+- Status: materiał praktyczny do dalszej rozbudowy i recenzji
+- [Materiał praktyczny](60_10_zmartwychwstanie_jako_fundament_eschatologii.md)
+- [Bank pytań GIFT](question-bank/60_10.gift)
 
 ### Rozdział 61. Teologia namaszczenia chorych
 - Plik: `61_00_teologia_namaszczenia_chorych.md`
