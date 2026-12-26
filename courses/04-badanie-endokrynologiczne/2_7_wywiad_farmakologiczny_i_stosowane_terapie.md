@@ -1314,3 +1314,20 @@ Szczególnej ostrożności wymagają:
 - podejrzenie interferencji laboratoryjnej.
 
 Najważniejszą zasadą jest rzetelne ustalenie rzeczywistej ekspozycji na preparaty, zachowanie neutralności wobec pacjenta, dokumentowanie niepewności i przekazywanie informacji właściwym osobom. Dobry wywiad farmakologiczny nie polega na zapamiętaniu wszystkich nazw handlowych, lecz na systematycznym zbieraniu danych, rozumieniu możliwych mechanizmów i rozpoznawaniu sytuacji, w których potrzebna jest dalsza ocena.
+
+## 37. Pracownia dokumentacyjna — rozbieżność list leków przy zmianie miejsca opieki
+
+W [NICE NG5, §1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations#medicines-reconciliation) omówiono uzgadnianie informacji o lekach jako zadanie kompetentnego personelu. [WHO: Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) wskazuje potrzebę ciągłości informacji podczas zmian miejsca opieki. W tej pracowni nie zbieramy wywiadu od prawdziwego pacjenta i nie zmieniamy leczenia. Analizujemy wymyślone dokumenty z neutralnymi identyfikatorami preparatów, bez dawek i instrukcji stosowania. Rozbieżność sama nie przesądza, czy nastąpił błąd albo uzgodniona zmiana.
+
+| Karta | Modelowy zapis | Właściwe rozróżnienie |
+|---|---|---|
+| WF1 | Starsza lista zawiera P1; nowsza relacja o nim nie wspomina. | Opisać obie informacje, nie zakładać odstawienia. |
+| WF2 | Dwie listy mają inną datę i nie podano daty faktycznej zmiany. | Nie utożsamiać daty dokumentu z początkiem zmiany. |
+| WF3 | P2 wymieniono jako preparat dostępny bez recepty. | Uwzględnić zgłoszoną ekspozycję w informacji dla zespołu. |
+| WF4 | W opisie „nie ustalono” przy P3. | Pozostawić brak informacji, nie zastępować przez „nie stosuje”. |
+| WF5 | Wpisano przekazanie rozbieżności, brak potwierdzenia wyjaśnienia. | Nie oznaczać jako rozwiązana. |
+| WF6 | Dwa dokumenty zawierają różne identyfikatory, których powiązania nie potwierdzono. | Nie ustalać samodzielnie tożsamości preparatów; zwrócić uwagę właściwej osobie. |
+
+Uczestnik sporządza notatkę z czterech pól: źródło, czas, różnica i status. W kolejnej rundzie partner sprawdza, czy nie ma w niej rozstrzygnięcia dotyczącego stosowania, odstawienia lub zmiany leku. Nie wykorzystujemy danych osób, kont pacjentów ani rzeczywistych recept. W nagłym zagrożeniu właściwa pomoc nie może czekać na uzupełnienie listy. Zaliczenie wymaga rozpoznania niepewności i właściwej roli w zespole.
+
+[H5P: cztery pola uzgadniania informacji](h5p/02_07_cztery_pola_uzgadniania_informacji.h5p) — cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only wymaga bibliotek z manifestu; import i test odtwarzania oraz dostępności w Moodle nie zostały wykonane. Źródła odczytano 27.12.2026; materiał i pakiet do niezależnej recenzji klinicznej i farmaceutycznej.
