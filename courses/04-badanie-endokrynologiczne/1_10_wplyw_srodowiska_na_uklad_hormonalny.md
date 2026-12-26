@@ -438,6 +438,165 @@ Dostęp 25.12.2026. Multimedia stanowią odsyłacze, nie samodzielny dowód klin
 - wielokrotne testowanie hipotez i selektywne raportowanie;
 - różnice między modelami eksperymentalnymi a warunkami życia człowieka.
 
+
+### 4.2.A. 🧭 Trzy różne role trzeciej zmiennej: wspólna przyczyna, pośrednik i wspólny skutek
+
+**Cel:** uczestnik potrafi odróżnić trzy proste struktury relacji przyczynowych w modelu graficznym: wspólną przyczynę, zmienną pośredniczącą i wspólny skutek. Potrafi wyjaśnić, dlaczego samo wydzielenie podgrupy lub uwzględnienie dodatkowej cechy nie ma zawsze identycznego znaczenia, oraz oddzielić opis związku od hipotezy o przyczynie. Zajęcia dotyczą wyłącznie statycznych, wymyślonych danych papierowego archiwum kart geometrycznych. Wszystkie litery i liczby są symbolami, nie stężeniami hormonów, substancji, dawkami, progami, wynikami badań ludzi ani informacjami medycznymi. Nie przeprowadzamy żadnych eksperymentów środowiskowych, biologicznych lub klinicznych. Nie uczymy stosowania modeli do rozpoznawania przyczyny choroby, oceny bezpieczeństwa substancji lub indywidualnych zaleceń.
+
+#### 1. Dlaczego więcej danych nie oznacza automatycznie lepszego wniosku?
+
+W badaniach nad czynnikami środowiskowymi rozpatruje się różne właściwości, między innymi czas, współwystępowanie czynników, pochodzenie informacji i odmienności badanych grup. NIEHS opisuje szeroki zakres badań czynników wpływających na układ hormonalny oraz złożoność mieszanin środowiskowych. Nie wystarczy jednak stwierdzić, że dwie rzeczy często współwystępują, aby ustalić kierunek ich relacji. Wcześniejsza część rozdziału wprowadziła współwystępowanie, źródła niepewności i ograniczenia prostych porównań. Obecny warsztat skupia się na dodatkowym pytaniu: jaką rolę w hipotetycznej strukturze zależności może pełnić trzecia zmienna.
+
+W języku grafów przyczynowych węzeł oznacza konkretnie zdefiniowaną cechę. Strzałka przedstawia przyjętą relację kierunkową. Sama strzałka nie jest dowodem: reprezentuje założenie modelu, które wymaga niezależnego uzasadnienia. Uczymy się czytać trzy proste struktury bez rozbudowanych modeli i bez obliczania efektów zdrowotnych. Źródło akademickie Hernána i Robinsa, *Causal Inference: What If*, rozróżnia między innymi wspólną przyczynę i wspólny skutek oraz opisuje konsekwencje warunkowania w hipotetycznych grafach przyczynowych. Na papierowych kartach poznajemy jedynie ich podstawową logikę.
+
+- **Wspólna przyczyna (potencjalny czynnik zakłócający):** Z prowadzi do A i do B. A i B mogą współwystępować z powodu Z, nawet bez bezpośredniego wpływu A na B. Nie każda zmienna związana z A i B jest automatycznie taką przyczyną. Ważny jest założony kierunek relacji i niezależnie ustalone znaczenie Z.
+- **Pośrednik:** A prowadzi do M, a M do B. M leży na jednej z przyjętych dróg między A i B. Jeżeli interesujący nas efekt obejmuje całą tę drogę, utrzymanie M w tej samej kategorii może zmienić sam zakres pytania.
+- **Wspólny skutek (kolider):** A i B prowadzą do K. Przyjęcie warunku K może wytworzyć w podzbiorze zależność między cechami, które w całym zbiorze były rozłączne pod względem mechanizmu i niezależne statystycznie. Nie należy traktować każdego wyniku podgrupy jako dowodu nowo odkrytej przyczyny.
+
+W rzeczywistych badaniach jedna zmienna może pełnić różne role na różnych ścieżkach złożonego grafu. Trzy proste struktury nie obejmują całej rzeczywistości. W pracowni każdy model jest jawnie określony, a zakres grafu jest umowny. Nie należy nazywać konkretnego czynnika biologicznego wspólną przyczyną, pośrednikiem czy koliderem wyłącznie na podstawie jego nazwy albo samej korelacji.
+
+~~~mermaid
+flowchart TD
+ subgraph W["Wspólna przyczyna"]
+ Z["Cecha Z"] --> A1["Cecha A"]
+ Z --> B1["Cecha B"]
+ end
+ subgraph P["Pośrednik"]
+ A2["Cecha A"] --> M["Etap M"]
+ M --> B2["Cecha B"]
+ end
+ subgraph K["Wspólny skutek"]
+ A3["Cecha A"] --> K1["Wybór K"]
+ B3["Cecha B"] --> K1
+ end
+~~~
+
+**Opis alternatywny własnego diagramu:** pierwszy graf ma węzeł Z z dwiema strzałkami wychodzącymi do A i B. Drugi przedstawia łańcuch od A przez M do B. Trzeci ma dwie strzałki wychodzące z A oraz B i spotykające się we wspólnym węźle K. Są to trzy różne zestawy założeń o papierowych kartach, nie wykres mechanizmów endokrynologicznych. Kierunki strzałek można odczytać z tekstu bez rozpoznawania kolorów lub obrazu.
+
+| Struktura | Pytanie do autora grafu | Nieuprawniony skrót |
+|---|---|---|
+| Z → A i Z → B | Skąd wiadomo, że Z poprzedza obie cechy i wpływa na nie? | „Każda wspólna cecha jest przyczyną” |
+| A → M → B | Czy pytanie obejmuje cały łańcuch, czy konkretny jego fragment? | „Zawsze trzeba usunąć wpływ M” |
+| A → K ← B | Czy dane obejmują całość, czy osoby/obiekty wybrane według K? | „Wydzielenie każdej podgrupy usuwa błąd” |
+
+#### 2. Pracownia A: wspólna przyczyna w dwóch działach archiwum
+
+Fikcyjna pracownia kataloguje dwa rozłączne działy: jasny J i ciemny C. Reguła projektu przydziela w obu działach dwa niezależnie kodowane elementy graficzne A i B, lecz prawdopodobieństwa ich wystąpienia różnią się między działami. Zbieramy pełny wykaz znaków z 200 papierowych kart. W modelu przyjęto, że sam znak A nie wywołuje znaku B; oba rozkłady zależą od działu. Prowadzący podaje następujące dane:
+
+| Dział | A i B | A bez B | B bez A | Bez obu | Razem |
+|---|---:|---:|---:|---:|---:|
+| J | 64 | 16 | 16 | 4 | 100 |
+| C | 4 | 16 | 16 | 64 | 100 |
+
+**Rozwiązanie krok po kroku.** W dziale J wśród 80 kart A znak B ma 64, czyli 80%. Wśród 20 kart bez A ma go 16, czyli także 80%. W dziale C wśród 20 kart A znak B mają 4 (20%); wśród 80 kart bez A ma go 16 (20%). W każdym dziale odsetki B są równe niezależnie od A. W obrębie tego jawnie określonego modelu nie ma związku zależnego od A, jeżeli porównujemy karty z tego samego działu.
+
+Po połączeniu działów otrzymujemy 100 kart A, z czego 68 ma B. W pozostałych 100 kartach B mają 32. Odsetki wynoszą więc 68% i 32%. Skąd różnica? W zbiorze kart A jest znacznie więcej kart działu J, w którym ogólnie częściej występuje B. Nie zmieniono żadnej karty ani jej znaku. Samo połączenie zróżnicowanych działów zmieniło skład porównywanych kategorii. To nie jest twierdzenie o tym, że jedna cecha wywołuje drugą.
+
+Uczestnik zapisuje trzy odrębne wyniki: odsetek w J, odsetek w C i odsetek łączny. Wszystkie są arytmetycznie poprawne. Nie można jednak zamienić opisowej różnicy 68% wobec 32% na dowód, że A powoduje B, ponieważ w modelu przyjęto wspólną przyczynę w postaci działu. Należy zachować informację o tym, jak powstały grupy.
+
+**Wariant:** sprawozdawca usuwa informację o pochodzeniu kart z działów J i C. Otrzymujemy tylko ich łączną tabelę. Czy można z samego odsetka wskazać wspólną przyczynę Z? Nie. Znajomość jej roli pochodziła z opisu modelu, którego teraz brakuje. Łączna tabela może być zgodna z wieloma hipotetycznymi strukturami. Rysunek strzałek nie powinien powstać wyłącznie przez przepisywanie wysokiej różnicy odsetków.
+
+#### 3. Pracownia B: pośrednik i zmiana pytania po ustaleniu warunku
+
+Inna pracownia z papierowych wzorów przygotowuje karty w dwóch etapach. Umowna reguła A oznacza, czy kartę skierowano do folderu P. Reguła mówi wprost, że skierowanie do folderu wpływa na to, czy karta otrzymuje dodatkowy znacznik M; M następnie wpływa na umowny znak końcowy B. Nie ma w tym uproszczonym modelu innej ścieżki A do B. Są to wyłącznie fikcyjne reguły katalogowania, nie testowanie procesu w rzeczywistości.
+
+| Karty | M obecne | M nieobecne | Razem |
+|---|---:|---:|---:|
+| Z A | 60 | 40 | 100 |
+| Bez A | 20 | 80 | 100 |
+
+Wśród wszystkich kart z M 3/4 ma B, wśród kart bez M 1/4 ma B. Te proporcje zostały z góry zdefiniowane jako takie same w obu grupach A. Zatem wśród kart A mamy 45 z B w grupie M i 10 z B bez M, razem 55. Wśród kart bez A mamy 15 z B w grupie M i 20 bez M, razem 35. Całe grupy różnią się udziałem B: 55% i 35%.
+
+| Karty | B wśród M | B wśród bez M | B razem |
+|---|---:|---:|---:|
+| Z A | 45/60 | 10/40 | 55/100 |
+| Bez A | 15/20 | 20/80 | 35/100 |
+
+Wydzielając tylko karty z M, otrzymujemy 45/60 i 15/20, czyli w obu przypadkach 75%. Wydzielając tylko karty bez M, uzyskujemy 25% w każdej grupie. Ktoś mógłby stwierdzić: „po uwzględnieniu M różnica znikła, więc A w naszym modelu w ogóle nie miało znaczenia”. To błędne zdanie. Model od początku zakładał ścieżkę A → M → B. Zatrzymanie analizy na porównaniu w grupach o jednakowym M nie odpowiada pytaniu o całą ścieżkę z udziałem M.
+
+W odróżnieniu od pracowni A tu M jest następstwem A, a nie wspólną przyczyną A i B. Choć matematyczne dzielenie na podgrupy prowadzi do podobnego wyniku (równość odsetków w obrębie podgrup), interpretacja jest inna z powodu innego grafu. W pracowni A wspólny dział poprzedzał obie cechy. W pracowni B zmiana M była częścią umownie przyjętej drogi z A do B. Sama arytmetyka nie wystarcza do rozróżnienia tych dwóch ról.
+
+Zadanie dla uczestnika: przygotuj jedno zdanie o różnicy ogólnej i osobne zdanie o różnicy w ramach ustalonego M. W pierwszym zaznacz 55/100 wobec 35/100, w drugim odsetki równe w porównywalnych kategoriach M. Dobrze jest wyjaśnić, że porównanie wewnątrz M odpowiada innemu zakresowi pytania. Nie należy rozszerzać tego na rzeczywiste ustalenie skutku bezpośredniego — do takiej interpretacji potrzebny byłby znacznie bogatszy zestaw założeń i danych niż papierowy model.
+
+#### 4. Pracownia C: wspólny skutek — co zmienia wybór kart do gabloty?
+
+W trzecim archiwum 100 kart podzielono równomiernie na cztery grupy, według obecności znaków A i B. Znaki są niezależne w tym zamkniętym zbiorze. Reguła wystawowa mówi, że do gabloty K włączamy każdą kartę, która ma A lub B (co najmniej jeden znak).
+
+| A | B | Liczba kart | W gablocie K |
+|---|---|---:|---|
+| Tak | Tak | 25 | Tak |
+| Tak | Nie | 25 | Tak |
+| Nie | Tak | 25 | Tak |
+| Nie | Nie | 25 | Nie |
+
+W pełnym zbiorze wśród kart A znak B ma 25/50=50%. Wśród kart bez A jest również 25/50=50% B. W gablocie pozostało 75 kart, ponieważ wszystkie karty bez obu znaków pozostały poza ekspozycją. Wśród kart A umieszczonych w gablocie 25/50=50% ma B. Wśród kart bez A w gablocie wszystkie 25 mają B, czyli 25/25=100%. Różnica powstała po zastosowaniu reguły wyboru.
+
+Nie zaszła zmiana rysunków ani nowych relacji między znakami. Gablota K jest wspólnym skutkiem dwóch możliwych dróg kwalifikacji: A albo B powoduje włączenie karty według jawnej reguły przygotowanego modelu. Po ograniczeniu danych do gabloty, brak A wiąże się z koniecznością posiadania B. To wynika z selekcji, nie z fizycznego związku między znakami. Nie można przedstawiać wartości 50% wobec 100% jako cechy wszystkich kart archiwum.
+
+Prowadzący pyta, czy wystarczy porównać jeszcze tylko karty poza gablotą. W tej grupie wszystkie karty nie mają ani A, ani B. Nie jest możliwe porównanie odsetka B wśród A, bo tej grupy tam nie ma. Brak takiej możliwości jest cechą zastosowanej selekcji, nie wynikiem pomiaru równego zero. Ograniczony dostęp do zróżnicowanych kategorii może uniemożliwić odpowiedź na wybrane pytanie nawet w całkowicie znanym modelu.
+
+**Druga reguła selekcji:** do innej gabloty K2 włączamy tylko karty z oboma znakami. W gablocie znajdują się 25 kart A i B; nie istnieje w niej porównywalna grupa bez A lub bez B. Zatem „wszystkie karty K2 mają oba znaki” jest prawdziwym opisem definicji selekcji, nie nowym odkryciem przyczynowym. Uczestnik ćwiczy rozpoznanie sytuacji, w której sposób doboru danych sam określa część wyników.
+
+#### 5. Pracownia D: te same dane, odmienne hipotezy
+
+Fikcyjny recenzent dostaje tabelę z trzema anonimowymi kolumnami A, B i X bez opisu pochodzenia. Po rozdzieleniu rekordów według X odsetki A i B zmieniają się. Recenzent pierwszy rysuje X → A i X → B. Drugi rysuje A → X → B. Trzeci rysuje A → X ← B.
+
+Każdy z recenzentów posługuje się trzema identycznymi nazwami, lecz proponuje inne kierunki relacji. W pierwszym modelu X jest wspólną przyczyną. W drugim należy do zakładanej ścieżki od A do B. W trzecim jest wspólnym skutkiem. Sama tabela odsetków nie daje bez dodatkowych informacji uzasadnienia dla wybrania jednego z tych grafów. Tabela może w pewnych szczególnych warunkach pozwalać odrzucić niektóre modele, ale w pracowni nie mamy dostatecznie zdefiniowanych relacji i założeń, by to rozstrzygać.
+
+Zadanie redaktora polega na przygotowaniu matrycy pytań, nie na wyborze „najlepszej” hipotezy: czy X poprzedza A i B; czy X jest częścią z góry ustalonego procesu; czy obecność X wyznaczała włączenie do zbioru; czy są dostępne dane poza wybraną podgrupą; jakie źródło opisuje każdą relację. Odpowiedź „nie podano” jest prawidłowa, jeśli informacja nie znajduje się w materiale.
+
+Wniosek neutralny brzmi: „Dostarczone dane opisują zależności między symbolami w określonym zbiorze. Nie podano dowodów, które pozwalałyby uzasadnić kierunki wszystkich strzałek. Rola X pozostaje nieustalona; interpretacje grafów są warunkowe wobec ich założeń”. To pełnowartościowy wynik pracy dydaktycznej, nie brak umiejętności. Dobra analiza metodologiczna bywa właśnie nazwanie niewiadomej, której nie rozstrzyga dostępny materiał.
+
+#### 6. 📝 Sześć ćwiczeń z kluczem
+
+1. W umownym grafie dział Z wpływa na znaczniki A i B. Jak nazwać rolę Z? Czy współwystępowanie A i B dowodzi kierunku A → B?
+2. W dwóch działach odsetki B w grupie A i bez A wynoszą odpowiednio po 90% w pierwszym i po 10% w drugim. W kartach A przeważa pierwszy dział. Czy łączny odsetek B musi być taki sam w obu grupach, mimo równości wewnątrz działów?
+3. Model katalogowania zakłada A → M → B. Porównanie całych grup różni się, a porównanie w ramach M nie. Czy oba porównania muszą odpowiadać temu samemu pytaniu? Wyjaśnij.
+4. W grupie 100 kart 25 ma oba znaki, 25 tylko A, 25 tylko B, 25 żadnego. Do gabloty trafiają karty z co najmniej jednym znakiem. Oblicz odsetek B wśród kart bez A w całości i w gablocie.
+5. W tej samej gablocie pozostawiono teraz tylko karty, które mają oba znaki. Czy można obliczyć odsetek B wśród kart bez A? Wyjaśnij.
+6. Tabelę podzielono według X, lecz nie podano pochodzenia X ani kierunku relacji. Sformułuj ograniczenie wniosku oraz dwa pytania do autora założeń.
+
+**Klucz:** 1. Z jest przyjętą wspólną przyczyną; związek A i B nie dowodzi bezpośredniej drogi. 2. Nie. Udział działów w porównywanych grupach może być różny, wpływając na sumaryczne odsetki. 3. Nie. M jest założonym pośrednikiem; porównanie wewnątrz ustalonego M nie obejmuje automatycznie całej drogi A przez M do B. 4. W całości 25/50=50%, w gablocie 25/25=100%; różnicę wytwarza reguła selekcji. 5. Nie ma kart bez A, więc odsetek jest nieokreślony; nie wpisujemy 0 ani 100%. 6. „Rola X nieustalona”. Pytania: czy X poprzedza A i B oraz czy X stanowiło warunek włączenia kart? Dopuszczalne także inne pytania dotyczące źródeł i kierunku strzałek.
+
+**Rubryka:** po 2 pkt za prawidłową interpretację z uzasadnieniem, 1 za poprawne częściowe rozpoznanie, 0 za utożsamienie związku z przyczyną albo bezpodstawne przyjęcie kierunku relacji. Maksimum 12 pkt, tylko na powyższym modelu. Uzasadnienie jest ważniejsze niż odtworzenie nazw z pamięci; można posłużyć się tekstowym opisem grafu.
+
+#### 7. 🌍 Źródła i multimedia
+
+Źródła zweryfikowane pod kątem zakresu i adresu 26.12.2026:
+
+- M.A. Hernán, J.M. Robins, [Causal Inference: What If](https://www.hsph.harvard.edu/miguel-hernan/wp-content/uploads/sites/1268/2024/01/hernanrobins_WhatIf_2jan24.pdf), podręcznik akademicki, wydanie online 2024, EN, szczególnie część o grafach i strukturach zależności; tutaj wyłącznie abstrakcyjna logika, nie metody estymacji efektów klinicznych.
+- Harvard T.H. Chan School of Public Health, [CAUSALab](https://hsph.harvard.edu/research/causalab/), EN, instytucjonalny kontekst badań metodologicznych.
+- NIEHS, [Endocrine Disruptors](https://www.niehs.nih.gov/research/supported/exposure/endocrine), USA, EN, opis obszaru badań.
+- NIEHS, [Chemical Mixtures](https://www.niehs.nih.gov/health/topics/science/chemical-mixtures), USA, EN, kontekst złożoności badań środowiskowych; nie pobierano ani nie wykonywano opisanych badań.
+
+Publiczne multimedia — sprawdzono metadane; nie odtworzono pełnych nagrań, nie potwierdzono licencji redystrybucyjnych, używamy wyłącznie linków:
+
+| Autor i tytuł | Region, język, data, typ | Wartość dydaktyczna |
+|---|---|---|
+| [HarvardX/edX: Causal Diagrams — Draw Your Assumptions Before Your Conclusions](https://www.youtube.com/watch?v=Gi7D1NB-8fU) | USA, EN, 16.08.2017, YouTube | Wprowadzenie do zapisu założeń |
+| [Ohio State University Libraries, Peter W.G. Tennant: Introduction to Causal Inference and Directed Acyclic Graphs](https://www.youtube.com/watch?v=AnlVBLwC418) | USA/Wielka Brytania, EN, 27.06.2023, YouTube | Odróżnienie opisu, przewidywania i przyczynowości |
+| [Berlin Epidemiological Methods Colloquium, William Lowe: Collider bias](https://www.youtube.com/watch?v=m56YEkkWYzI) | Niemcy, EN, 19.11.2024, YouTube | Rola wspólnego skutku i selekcji w interpretacji danych |
+
+Nie potwierdzono dostatecznie trafnych filmów PL/CZ/SK/RU/ZH/JA dla tego wąskiego podtematu. Diagram i tabele są autorskie; nie powielano cudzych grafik, nagrań ani muzyki.
+
+#### 8. 🎮 Specyfikacja H5P (nie jest działającym pakietem)
+
+Proponowany Question Set, język polski, 6 jednokrotnych wyborów, 1 pkt za odpowiedź, feedback do wyboru, ponowna próba oraz równoważny tekst. W drzewie kursu nie zidentyfikowano kompatybilnego pakietu; manifest i zależności niepotwierdzone.
+
+| Pytanie | Opcje, prawidłowa pogrubiona | Komunikat |
+|---|---|---|
+| Z wpływa na A i B. Jaka jest rola Z w tym modelu? | **Wspólna przyczyna** / Pośrednik / Wspólny skutek | Obie strzałki wychodzą z Z. |
+| A → M → B. Czy M jest tym samym co wspólna przyczyna? | Tak / **Nie** / Zawsze przy równych odsetkach | M leży na zadeklarowanej ścieżce. |
+| A i B powodują wybranie karty do gabloty K. Jaką rolę ma K? | Przyczyna obu / **Wspólny skutek** / Niezależny znak | Strzałki spotykają się w K. |
+| Warunek gabloty to przynajmniej jeden znak. Czy brak A w gablocie może oznaczać konieczność B? | **Tak według reguły wyboru** / Nie / Oznacza przyczynę B | Zależność może wynikać z selekcji. |
+| Brak kart bez A w gablocie. Czy odsetek B przy braku A jest obliczalny? | Tak, 0 / Tak, 100 / **Nie w tym zbiorze** | Brakuje mianownika warunku. |
+| Tabela pokazuje związek, bez kierunku relacji. Co można wnioskować? | Przyczyna ustalona / **Opis związku, graf jest hipotezą** / Rola trzeciej cechy pewna | Tabela nie dowodzi przyjętych strzałek. |
+
+Plan przyszłej walidacji po odrębnej autoryzacji: manifest i biblioteki kompatybilne z wersją kursu, sześć unikalnych pytań, po trzy opcje z jedną poprawną, punktacja, komunikaty, możliwość ponowienia, odczyt klawiaturą i tekstowy zamiennik. Alternatywą jest pracownia 6 wraz z kluczem. Nie importowano do Moodle.
+
+**Podsumowanie:** matematycznie podobne porównania podgrup mogą odpowiadać odmiennym pytaniom zależnie od roli trzeciej zmiennej. Zapis założeń, pochodzenie danych i sposób doboru zbioru mają takie samo znaczenie jak poprawny rachunek. Papierowy model nie daje podstaw do indywidualnego wnioskowania zdrowotnego.
+
+
 ### 4.3. Zasada ostrożnego wnioskowania
 
 W dokumentacji należy rozdzielać cztery poziomy wypowiedzi:
