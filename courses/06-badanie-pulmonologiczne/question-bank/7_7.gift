@@ -39,3 +39,27 @@
 ~Tak, jeśli osoba jest zatrudniona.#To niewystarczające.
 ~Tak, po jednym pomiarze PEF.#Nieprawda.
 }
+
+::PUL_07_07_08::Czy dodatnie swoiste IgG dowodzi, że dany antygen spowodował HP? {
+=Nie, może wspierać ocenę narażenia, a rozpoznanie wymaga innych danych.#Narażenie i etiologia nie są tym samym.
+~Tak, każda dodatnia serologia rozpoznaje HP.#Parametry testu mają ograniczenia.
+~Nie, dodatni wynik wyklucza HP.#Nieprawda.
+}
+
+::PUL_07_07_09::W modelu jest 83 prawdziwie dodatnich i 32 fałszywie dodatnich wyników. Jaka jest wartość predykcyjna dodatnia? {
+=Około 72,2 procent.#83 podzielone przez 115.
+~83 procent.#To byłaby czułość przy innym mianowniku.
+~32 procent.#To nie jest udział prawdziwie dodatnich w wynikach dodatnich.
+}
+
+::PUL_07_07_10::Czy brak poprawy po zakończeniu potencjalnego narażenia wyklucza HP? {
+=Nie, potrzebna jest ocena całokształtu danych.#Przebieg po ekspozycji nie stanowi samodzielnego testu wykluczającego.
+~Tak, zawsze.#To zbyt szerokie twierdzenie.
+~Tak, należy celowo ponownie narazić osobę.#To niedopuszczalne w ćwiczeniu.
+}
+
+::PUL_07_07_11::Czy prognoza stężenia PM2,5 dla regionu jest wynikiem pomiaru indywidualnego? {
+=Nie, prognoza modelowa i pomiar indywidualny są różnymi danymi.#Sprawdź obszar, czas i metodę.
+~Tak, jeśli jednostka się zgadza.#Wspólna jednostka nie zastępuje metody.
+~Tak, jeśli wartość jest publikowana przez urząd.#Źródło nie zmienia rodzaju danych.
+}

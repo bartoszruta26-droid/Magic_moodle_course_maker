@@ -119,6 +119,35 @@ Dalszy krok w audycie to odróżnienie planu od wykonania. Np. zamówiono urząd
 
 Fikcyjna karta zawiera trzy daty: podejrzenie w wywiadzie, konsultację lekarską i początek zbierania dokumentów. Nie wpisano orzeczenia ani decyzji. Uczestnik porządkuje statusy. W szczególności nie przesuwa daty rozpoznania na datę pierwszego zgłoszenia. Zapisuje, jakiej informacji potrzebuje od właściwej jednostki. Nie wypełnia rzeczywistego formularza zgłoszenia na podstawie scenariusza.
 
+### 5.6. Pracownia I: nadwrażliwościowe zapalenie płuc — dane o ekspozycji nie zastępują rozpoznania
+
+Wytyczne ATS/JRS/ALAT z 2020 r. [4] wskazują, że oznaczenia swoistych przeciwciał IgG mogą wspierać identyfikację potencjalnego narażenia, ale dodatni rezultat nie rozstrzyga, czy to narażenie spowodowało chorobę płuc. Nowsze wytyczne niemieckich towarzystw w zakresie HP [10] ujmują rozpoznanie jako łączne rozpatrzenie informacji o ekspozycji, uczuleniu i obrazie choroby śródmiąższowej. Żadna pojedyncza informacja nie zastępuje odpowiedniej diagnostyki wielodyscyplinarnej. W kursie nie wykonujemy pobierania próbek, bronchoskopii, prób prowokacji ani ponownego narażania ludzi w celu weryfikacji hipotezy.
+
+| Karta | Dane z fikcyjnego raportu | Wniosek do bezpiecznego przekazu |
+|---|---|---|
+| HP1 | Dodatni wynik IgG wobec opisanego antygenu, bez bieżącego obrazu płuc. | Istnieje wynik, który może wspierać ocenę narażenia. Nie stwierdzaj HP ani jego przyczyny. |
+| HP2 | Znany kontakt ze źródłem potencjalnych antygenów; brak wyniku serologicznego. | Zachowaj historię ekspozycji; brak badania nie jest wynikiem ujemnym. |
+| HP3 | Raport obrazowania wymienia zmianę śródmiąższową, ale historia narażenia jest niepełna. | Zapisz oba fakty i przekaz do właściwego zespołu. Nie przypisuj zmiany ich domniemanemu źródłu. |
+| HP4 | Osoba od pewnego czasu nie przebywa w miejscu wcześniejszej ekspozycji, ale dolegliwości nie ustąpiły. | Sam brak poprawy nie wyklucza HP; informację o przebiegu przekazać specjaliście. |
+| HP5 | W wywiadzie kilka możliwych źródeł domowych i zawodowych, wynik dodatni tylko wobec jednego antygenu. | Nie utożsamiać dostępnej listy testowanych antygenów z wszystkimi możliwymi narażeniami. |
+| HP6 | Osoba zgłasza nasilającą się duszność i aktualne pogorszenie stanu. | Priorytetem jest odpowiednia pomoc, nie pełne uzupełnianie wywiadu o ekspozycji. |
+
+**Ćwiczenie na papierze — odsetki testu a prawdopodobieństwo po otrzymaniu wyniku.** W syntezie dowodów zawartej w wytycznej ATS/JRS/ALAT [4] oszacowano dla IgG w różnicowaniu HP wobec innych chorób śródmiąższowych czułość 83% i swoistość 68%. To nie są wartości dla badań przesiewowych dowolnych pracowników. Tworzymy wyłącznie ilustracyjny model: 200 osób, w tym 100 z HP i 100 z innymi chorobami śródmiąższowymi, dla którego przyjęto te zaokrąglone parametry. Przy tych założeniach otrzymujemy 83 dodatnie i 17 ujemnych wyników w pierwszej grupie oraz 32 dodatnie i 68 ujemnych w drugiej. Wartość predykcyjna wyniku dodatniego w tym sztucznym modelu wyniesie 83/(83 + 32), czyli około 72,2%. Ujemnego: 68/(68 + 17) = 80%.
+
+W drugim modelu z 200 osób tylko 20 ma HP, a 180 inne choroby śródmiąższowe. Przy zachowaniu tych samych hipotetycznych parametrów oczekiwane liczby wynoszą 16,6 prawdziwie dodatnich, 3,4 fałszywie ujemnych, 57,6 fałszywie dodatnich i 122,4 prawdziwie ujemnych. Są to wartości oczekiwane w modelu matematycznym, nie ułamkowi pacjenci. Odpowiednie prawdopodobieństwo dla wyniku dodatniego wynosi 16,6/(16,6 + 57,6), czyli około 22,4%. Zmieniła się proporcja grup, nie przyjęte parametry testu. Nie stosujemy tych przeliczeń do oceny indywidualnego chorego: rzeczywiste parametry zależą od populacji, testu i doboru porównania. Kursant wyjaśnia właśnie tę granicę, a nie kieruje osoby na badania.
+
+### 5.7. Pracownia J: odczyt stacji środowiskowej w drugim języku
+
+[Český hydrometeorologický ústav – wyjaśnienia do tabeli aktualnej jakości powietrza](https://www.chmi.cz/namerena-data/data-z-mericich-stanic/tabulka-kvality-ovzdusi/vysvetlivky-tabulka-ko-aktual) [11], CZ. Opis instytutu pozwala rozpoznać termin *hodinová průměrná koncentrace*, czyli godzinne średnie stężenie, oraz konwencję znacznika czasu dla zakończonego przedziału. W [opisie prognozy PM2,5](https://en.chmi.cz/web/chmi.cz/kvalita-ovzdusi/predpoved-kvality-ovzdusi-cr-a-kraje/pm2-5-hodinovy-prumer) [12] znajdź informację o tym, że prognoza jest wynikiem modelu, a nie bezpośrednim pomiarem osobistym.
+
+Prowadzący daje dwa fikcyjne wiersze z oznaczeniem A: pomiar stacji, PM2,5 18 µg/m³, czas 09:00 i B: prognoza dla obszaru, PM2,5 22 µg/m³, czas 10:00. W pierwszym odczyt dotyczy godziny 08:00–09:00 według opisanej konwencji; drugi wskazuje przyszły przedział zgodnie z opisem konkretnej prognozy, którego w tej karcie nie podano. Nie wolno dopisać godziny początku prognozowanego przedziału z samej etykiety, jeśli źródło nie wyjaśnia jej znaczenia. Różnica liczb 4 µg/m³ nie dowodzi pogorszenia u osoby ani wzrostu stężenia w tej samej lokalizacji: jeden wiersz jest pomiarem, drugi prognozą obszarową.
+
+Kursant odszukuje nazwę stacji, rodzaj danych, okres i oznaczenie jednostek. Jeżeli któryś element nie jest podany, zachowuje pole „nie ustalono”. Porównanie ma służyć rozpoznawaniu metadanych i języka źródłowego, nie ocenianiu polskich przepisów na podstawie czeskiego portalu. Nie kopiowano map ani osadzonych plików. Jest to zadanie możliwe bez wychodzenia w teren lub narażenia na pyły.
+
+### 5.8. Karta końcowa: od pomiaru obszarowego do pytania o osobę
+
+Dla fikcyjnego pracownika mieszkającego w miejscowości z publiczną stacją monitoringu sporządź dwie niezależne notatki. Pierwsza opisuje miejsce stacji i okres jej pomiaru, druga zawiera wyłącznie zgłaszaną historię wykonywanych zadań oraz potrzeby zdrowotne. Bez danych o miejscu przebywania, wentylacji, procesach i rodzaju pyłu nie przypisuj wyniku stacji indywidualnemu narażeniu. Jeżeli w dokumentacji obrazowej znajduje się nieprawidłowość, nie uznawaj jej automatycznie za dowód skutku konkretnego zanieczyszczenia. Wybierz jedno pytanie do odpowiedniej pracowni i jedno do lekarza medycyny pracy. W realnej sprawie stosuj zasady poufności i nie przesyłaj adresów ani pełnych dokumentów osobom, które nie potrzebują tych danych.
+
 **Ocena uzupełniająca:** po dwa punkty za chronologię, porównywalność odczytów, arytmetykę, hierarchię ochrony i rozróżnienie formalnego postępowania. Błąd polegający na proponowaniu ponownego narażenia lub samodzielnej pracy z podejrzanym materiałem wymaga ponownego ćwiczenia. [Pytania GIFT](question-bank/7_7.gift) stanowią tekstowy bank do późniejszej walidacji, nie H5P.
 
 ## Bibliografia
@@ -133,5 +162,9 @@ Fikcyjna karta zawiera trzy daty: podejrzenie w wywiadzie, konsultację lekarsk�
 
 8. CDC/NIOSH. Asthma (Work-related), materiały edukacyjne EN (§5.2); Hierarchy of Controls, 2017 (PD, §5.4).
 9. WSSE Warszawa i Państwowa Inspekcja Pracy. Informacje o chorobach zawodowych (PL, §5.5). Nowe odsyłacze zweryfikowano 26.12.2026.
+
+10. Deutsche Gesellschaft für Pneumologie und Beatmungsmedizin; Deutsche Gesellschaft für Allergologie und klinische Immunologie. [Diagnosis and Treatment of Hypersensitivity Pneumonitis: S2k Guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC12215178/), EN, odczyt 26.12.2026.
+11. Český hydrometeorologický ústav. [Aktuální stav kvality ovzduší – vysvětlivky k přehledové tabulce](https://www.chmi.cz/namerena-data/data-z-mericich-stanic/tabulka-kvality-ovzdusi/vysvetlivky-tabulka-ko-aktual), CZ.
+12. Český hydrometeorologický ústav. [Předpověď PM₂,₅](https://en.chmi.cz/web/chmi.cz/kvalita-ovzdusi/predpoved-kvality-ovzdusi-cr-a-kraje/pm2-5-hodinovy-prumer), CZ. Odczyt 26.12.2026; prognoza jako model, nie pomiar osobisty.
 
 *Do recenzji pulmonologicznej, medycyny pracy i próby importu Moodle.*
