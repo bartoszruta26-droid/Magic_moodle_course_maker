@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<title id="title">Cztery warstwy informacji o parach</title><desc id="desc">Lista X i Y mają te same średnie, para wymaga klucza, różnica odróżnia wartość od kierunku, korekta ujawnia wiedzę.</desc>
+<rect width="1000" height="500" rx="24" fill="#eef5f7"/>
+<text x="50" y="58" font-family="sans-serif" font-size="32" fill="#142b42" font-weight="bold">LISTA ≠ PARA ≠ ZGODNOŚĆ</text>
+<g font-family="sans-serif" fill="#fff">
+<rect x="45" y="100" width="430" height="140" rx="18" fill="#23536e"/><text x="70" y="145" font-size="26" font-weight="bold">1 LISTA</text><text x="70" y="182" font-size="22">2, 4, 6, 8, 10, 12</text><text x="70" y="211" font-size="18">Średnia 7 bez znajomości par</text>
+<rect x="525" y="100" width="430" height="140" rx="18" fill="#275f61"/><text x="550" y="145" font-size="26" font-weight="bold">2 PARA</text><text x="550" y="182" font-size="22">Klucz tożsamości</text><text x="550" y="211" font-size="18">Y1: 6/6; Y2: 0/6</text>
+<rect x="45" y="270" width="430" height="140" rx="18" fill="#5a477f"/><text x="70" y="315" font-size="26" font-weight="bold">3 RÓŻNICA</text><text x="70" y="352" font-size="22">Kierunek nie oznacza równości</text><text x="70" y="381" font-size="18">B−R = 3 w każdej parze</text>
+<rect x="525" y="270" width="430" height="140" rx="18" fill="#8b4d37"/><text x="550" y="315" font-size="26" font-weight="bold">4 KOREKTA</text><text x="550" y="352" font-size="22">Ujawnienie klucza</text><text x="550" y="381" font-size="18">v1: 3–5/6; v2: 3/6</text>
+</g>
+<text x="50" y="460" font-family="sans-serif" font-size="18" fill="#142b42">Papierowa gra liczbowa • bez danych zdrowotnych • opracowanie własne</text>
+</svg>

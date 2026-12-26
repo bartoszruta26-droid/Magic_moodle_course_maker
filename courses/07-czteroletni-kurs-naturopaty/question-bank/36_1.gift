@@ -1,0 +1,71 @@
+::NATU_36_01_01::Co określa parę {
+=Potwierdzony klucz#Klucz łączy właściwe karty
+~Podobna liczba#Podobieństwo nie dowodzi tożsamości
+~Kolejność posortowanej listy#Sortowanie może zmieniać pary
+}
+
+::NATU_36_01_02::Ile równych par ma Y1 {
+=6/6#Każda para jest równa
+~0/6#To Y2 lub Y3
+~3/6#Wszystkie sześć jest równych
+}
+
+::NATU_36_01_03::Średnia bezwzględna różnica Y2 {
+=6#Suma 36 na sześć par
+~0#To średnia podpisana
+~2#To Y3
+}
+
+::NATU_36_01_04::Średnie list w A {
+=Wszystkie wynoszą 7#Permutacja nie zmienia listy
+~Y2 ma średnią 0#To różnica podpisana
+~Y3 ma średnią 2#To różnica bezwzględna
+}
+
+::NATU_36_01_05::Ile wynosi B minus R w każdej parze {
+=3#B ma stałe przesunięcie
+~0#To C
+~6#Nie jest różnicą pojedynczej pary
+}
+
+::NATU_36_01_06::Co odróżnia B od C {
+=B jest przesunięte mimo rosnącej linii#Kierunek nie oznacza równości
+~Oba mają wszystkie pary równe#B ma zero równych
+~B maleje#B rośnie
+}
+
+::NATU_36_01_07::Ile równych par ma D {
+=0/6#Wszystkie różnice są niezerowe
+~6/6#To C
+~2/6#To E
+}
+
+::NATU_36_01_08::Ile równych par ma E {
+=2/6#Równe są pierwsza i ostatnia
+~6/6#Środkowe są zamienione
+~4/6#Cztery środkowe się różnią
+}
+
+::NATU_36_01_09::Ile par równych możliwych w C v1 {
+=3–5/6#Trzy są znane a K6 nie może być równe
+~6/6#Brakuje żetonu jedenaście
+~0–6/6#Trzy pary są potwierdzone
+}
+
+::NATU_36_01_10::Ile par równych potwierdzono w C v2 {
+=3/6#K2 K4 K6 są nierówne
+~5/6#To jedna z wcześniejszych możliwości
+~3/3 jako pełny zbiór#Obecnie znamy wszystkie pary
+}
+
+::NATU_36_01_11::Średnia bezwzględna C v2 {
+=7/3#Czternaście podzielone przez sześć
+~0#Trzy pary są nierówne
+~14#To suma
+}
+
+::NATU_36_01_12::Jak traktować wiadomość t3 {
+=Konflikt wymagający wyjaśnienia#Nie ustalono wersji i kompletności
+~Automatyczną korektę#Brakuje potwierdzenia
+~Dowód zmiany żetonów#Nie zmieniono wartości
+}
