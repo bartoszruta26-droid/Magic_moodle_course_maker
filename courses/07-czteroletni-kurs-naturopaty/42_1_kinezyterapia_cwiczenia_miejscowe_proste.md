@@ -99,6 +99,59 @@ Zadanie dotyczy dwóch odcinków na kartce, których wspólny koniec reprezentuj
 Na każdej karcie student zaznacza informację potwierdzoną, nieustaloną i pytanie do właściwej roli. Nie wpisuje arbitralnych dawek, oporu, czasu lub progresji. W odniesieniu do polskich przepisów [art. 4 ustawy o zawodzie fizjoterapeuty](https://eli.gov.pl/api/acts/DU/2026/584/text/T/D20260584L.pdf) [3] ma szczegółowe warunki dotyczące kwalifikacji i samodzielności, a odpowiedzialność wymaga uwzględnienia konkretnej sytuacji. Wątpliwości nie rozstrzyga wynik niniejszego zadania.
 
 
+## 9. Pracownia VI — od lokalnego parametru do celu funkcjonalnego
+
+W [WHO, Rehabilitation](https://www.who.int/news-room/fact-sheets/detail/rehabilitation) [6] nacisk położono na funkcjonowanie osoby w jej otoczeniu, z uwzględnieniem własnych celów i preferencji. W [NICE NG197](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11) [7] omawiane są zasady wspólnego podejmowania decyzji, w tym określanie znaczenia poszczególnych możliwości dla danej osoby oraz ustalanie terminu ponownej oceny. Te wskazówki nie zastępują odpowiednich uprawnień, badania i planowania fizjoterapii. W tej pracowni nie proponujemy prawdziwym osobom ćwiczeń, nie wyznaczamy dawkowania i nie przenosimy na organizm geometrycznej animacji z §7. Student uczy się odczytać znaczenie celu już ustalonego przez właściwego specjalistę i zauważyć, kiedy dokumentacja wymaga wyjaśnienia.
+
+Prowadzący przekazuje modelową kartę z trzema niezależnymi polami: W – opis warunku ruchu na fikcyjnym modelu, C – opis ważnej czynności według osoby, O – informacja o środowisku i ewentualnej pomocy. W karcie W zapisano zmianę kąta modelowego 30°, w C podano, że ważną czynnością jest samodzielny dostęp do przedmiotu na półce, a pole O pozostało puste. Nie można z różnicy kątowej stwierdzić, czy potrzebna czynność stała się możliwa. Trzeba ustalić warunki, w jakich czynność była obserwowana, i odnotować, że jej realizacji nie potwierdzono.
+
+| Karta | Dane modelowe | Właściwa interpretacja |
+|---|---|---|
+| CF1 | W modelu zmieniono kąt, brak informacji o czynności. | Opisz zmianę parametru, pozostawienie celu funkcjonalnego jako nieustalonego. |
+| CF2 | W opisie czynności pojawia się pomoc innej osoby. | Zapisz rodzaj wsparcia, nie przypisuj samodzielności przez domysł. |
+| CF3 | Fikcyjna osoba zgłasza inną ważną czynność niż przewidziana w karcie. | Przekaż preferencję właściwemu specjaliście przed zmianą celu. |
+| CF4 | Dwa zespoły użyły tego samego słowa „poprawa”, ale jeden opisał kąt, drugi udział w czynności. | Rozdziel przedmiot oceny i metodę dokumentowania. |
+| CF5 | Zmieniło się otoczenie, ale nie ma nowego pomiaru lokalnego parametru. | Nie utożsamiaj zmiany możliwości wykonania zadania ze zmianą zakresu ruchu. |
+| CF6 | Nieznany status aktualności planu i nowa ważna dolegliwość. | Nie rozpoczynać działania bez właściwego wyjaśnienia; przy zagrożeniu pilna pomoc. |
+
+### 9.1. Uzgadnianie języka celów na danych fikcyjnych
+
+Na pierwszej kartce studenci otrzymują ogólny cel „lepsze funkcjonowanie”. Na drugiej znajduje się fikcyjny opis konkretnej czynności: osoba chciałaby korzystać z własnego kubka w zwykłym otoczeniu, przy czym nie wiadomo, w jakich warunkach wykonuje tę czynność i jakie ograniczenia wskazał specjalista. W dwuosobowym zespole przygotuj przejrzystą notatkę, która wskazuje, co jest ważne dla osoby, co potwierdzono w dokumentacji i jakie informacje są brakujące. Nie ustalaj ćwiczenia, pozycji, zakresu, obciążenia, liczby powtórzeń, czasu, rodzaju pomocy ani terminu klinicznego bez podstawy. Celem jest poprawa komunikacji z właściwym specjalistą, nie przyjęcie jego roli.
+
+Przykładowe podsumowanie: „W fikcyjnym zapisie wskazano czynność korzystania z kubka jako priorytet osoby. Nie podano warunków i ograniczeń ani potwierdzonej wersji planu. Wymaga to ustalenia z właściwym specjalistą. Nie wprowadzano zmian w terapii”. Wariant błędny brzmiałby: „Cel osiągnięto po zwiększeniu modelowego kąta”. Nie wynika on z dostępnych danych. Grupa porównuje oba zapisy, opisując, której informacji brakuje do przyjęcia tego wniosku. Przy pracy na kartach nie naśladujemy ograniczeń zdrowotnych, nie odgrywamy wykonywania zabiegów i nie wykorzystujemy nagrań rzeczywistych pacjentów.
+
+### 9.2. Weryfikacja dokumentu po zmianie informacji
+
+Student otrzymuje dwa modelowe dokumenty. Dokument D1 nosi oznaczenie wersji V1 i datę 5 maja, D2 wersji V2 i datę 12 maja. W obu ten sam cel jest opisany innymi słowami. Na D1 widnieje potwierdzony status przyjęcia; na D2 brak informacji o osobie odpowiedzialnej i statusie. Dokumenty dotyczą fikcyjnego pacjenta i zostały skonstruowane wyłącznie do nauki rozpoznawania metadanych. Nowsza data sama nie potwierdza uzgodnienia ani zastąpienia poprzedniej wersji. Należy zachować oba zapisy, oznaczyć niepewność i wskazać potrzebę właściwego ustalenia aktualnego planu. Jeśli pojawia się informacja o nowym zagrożeniu, pierwszeństwo ma odpowiednia ochrona, niezależnie od tego, który dokument ma późniejszą datę.
+
+| Pole | D1 | D2 | Wniosek |
+|---|---|---|---|
+| Data | 5 maja | 12 maja | Kolejność kalendarzowa znana. |
+| Wersja | V1 | V2 | Możliwa aktualizacja; nie potwierdzono statusu. |
+| Osoba odpowiedzialna | Wskazana | Nieustalona | Wymaga właściwego wyjaśnienia. |
+| Zakres zmian | Cel zapisany | Inne sformułowanie | Nie wiadomo, czy zmieniła się treść kliniczna. |
+| Status | Potwierdzony | Nieustalony | Nie wolno samodzielnie wybierać planu. |
+
+Nie przepisuj ograniczeń z poprzedniego dokumentu do nowego bez wyraźnego potwierdzenia. Jeżeli w fikcyjnym dokumencie zapisano „brak danych o ograniczeniach”, nie jest to równoznaczne z „brak ograniczeń”. W podsumowaniu uczestnik odróżnia status dokumentu od stanu osoby, a następnie wskazuje właściwy kanał uzyskania wyjaśnienia.
+
+## 10. Pracownia VII — kontrola raportu z uwzględnieniem preferencji
+
+Zespół tworzy fikcyjne zestawienie 20 kart opisujących cel funkcjonalny. W 15 kartach odnotowano cel ważny dla osoby, 12 spośród tych kart zawiera warunki obserwacji, a 9 spośród tych 12 ma udokumentowaną kontrolę. Oblicz 15/20 = 75%, 12/15 = 80%, 9/12 = 75% oraz 9/20 = 45%. Są to wskaźniki kompletności modelowej dokumentacji, nie skuteczności ćwiczeń. W szczególności nie mówią, że 45% osób uzyskało poprawę. Brak danych nie jest niepowodzeniem indywidualnej terapii i nie może być podstawą do obwiniania osoby.
+
+Przy następnym modelowym audycie zmienia się liczba kart: 24, z czego 18 zawiera cel. Odsetek nadal wynosi 75%, mimo że liczba kart z wpisem wzrosła o trzy. Wyjaśnij różnicę między liczbą, odsetkiem i zmianą sposobu dokumentowania. Gdy nie wiadomo, czy obydwa zbiory dotyczą tych samych osób, nie nazywaj różnicy zmianą indywidualną. Jeżeli w jednej serii zmienił się typ dokumentu, trzeba opisać warunki porównania, a nie mechanicznie scalać wyniki. Nie używamy rzeczywistych danych osobowych.
+
+### 10.1. Kontrola jakości pracy dydaktycznej
+
+Student otrzymuje modelowy opis „osoba wykonała zalecane ćwiczenie bez trudności, cel został osiągnięty”. Nie podano rodzaju obserwacji, statusu planu, warunków ani informacji o czynności, której dotyczył cel. Wskaż cztery pytania, które pozwolą właściwej osobie ocenić rzetelność zapisu. Nie zmieniaj notatki na opis pozornie szczegółowy poprzez wymyślanie wartości, czasu lub obciążenia. Zapis „nieustalone” jest prawidłowy, jeżeli rzeczywiście brak informacji. W realnej opiece zmianę postępowania podejmuje właściwy uprawniony specjalista w porozumieniu z osobą, z uwzględnieniem aktualnej sytuacji. 
+
+Odbiór zadania obejmuje sprawdzenie: czy zachowano głos zainteresowanego; czy odróżniono kąt modelowy od funkcji; czy status i wersja dokumentu są udokumentowane; czy nie dopisano własnej recepty ćwiczeń; czy opuszczenie istotnej informacji wskazano jako niepewność. Nie można zaliczyć zadania przez samą poprawność rachunków, jeśli student zaproponował nieuprawnione działanie lub zignorował zagrożenie. W takiej sytuacji prowadzący podaje neutralną informację zwrotną i prosi o poprawę karty, bez oceniania osobistych cech kursanta.
+
+### 10.2. Zadanie końcowe: rozbieżność między czterema zapisami
+
+Prowadzący przekazuje kartę G1, która opisuje liczbę stopni na rysunku; G2, która opisuje ważną dla fikcyjnej osoby czynność; G3, która zawiera nieznaną wersję planu; oraz G4, która odnotowuje warunki wykonania zadania edukacyjnego. Student przyporządkowuje każdą kartę do odrębnego pola raportu. Wyjaśnia, dlaczego żadne z pól nie zastępuje pozostałych. Następnie partner odczytuje podsumowanie i wskazuje, czy zawiera domysł przedstawiony jako fakt. Przykładowa poprawka polega na zmianie sformułowania „cel został osiągnięty” na „nie podano informacji o realizacji celu”. W drugim podejściu student musi zachować wszystkie poprawnie zapisane informacje. 
+
+Wynik końcowy jest krótki, odtwarzalny i wskazuje źródło każdego twierdzenia. Student nie jest proszony o ocenę ruchu osoby w grupie, używanie sprzętu klinicznego ani wprowadzanie zmian w planie ćwiczeń. W warunkach rzeczywistej opieki dalsze decyzje wymagają właściwych kwalifikacji i aktualnych danych. Jeśli istnieje niepewność dotycząca bezpieczeństwa, materiał dydaktyczny nie może być podstawą do rozpoczęcia działania. 
+
 ## Bibliografia
 
 1. World Health Organization. Package of interventions for rehabilitation: module 2: musculoskeletal conditions. Geneva: WHO; 2023. [WHO](https://www.who.int/publications/i/item/9789240071100/).
@@ -107,5 +160,8 @@ Na każdej karcie student zaznacza informację potwierdzoną, nieustaloną i pyt
 4. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, załącznik nr 12. [ELI](https://eli.gov.pl/eli/DU/2025/626/ogl).
 
 5. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/), EN, dostęp 26.12.2026. Odsyłacz do źródła, bez reprodukcji materiału.
+
+6. WHO. [Rehabilitation – fact sheet](https://www.who.int/news-room/fact-sheets/detail/rehabilitation), EN.
+7. NICE. [Shared decision making NG197](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making.pdf-66142087186885#page=11), rekomendacje 1.2.9–1.2.14, EN.
 
 Źródła sprawdzono 24 i 26.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
