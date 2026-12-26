@@ -5003,7 +5003,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.8. Ochrona przed przemocą
 - Plik: `84_08_ochrona_przed_przemoca.md`
-- Status: materiał praktyczny w rozbudowie (676 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- Status: materiał praktyczny w rozbudowie (1204 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](84_08_ochrona_przed_przemoca.md)
 - [H5P do pilotażu](h5p/84_08_mapa_ochrony_przed_przemoca.h5p)
 
