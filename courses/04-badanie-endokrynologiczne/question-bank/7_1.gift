@@ -1,0 +1,71 @@
+::ENDO_07_01_01::W karcie znajduje się jedynie zapis wysłania zawiadomienia. {
+=Ustalono wysłanie zawiadomienia#Karta nie potwierdza jeszcze odbioru.
+~Ustalono wykonanie całej pomocy#Wysłanie nie jest wykonaniem.
+~Ustalono przyjęcie odpowiedzialności#Potrzebny jest odrębny zapis zakresu.
+}
+
+::ENDO_07_01_02::W zestawie A2 zapisano że ktoś powinien zgłosić sprawę. {
+=Właściciel nie jest wskazany#Ogólny apel nie przydziela zadania roli.
+~Z jest na pewno właścicielem#Przekonanie Y nie jest przydziałem.
+~Y potwierdził wykonanie#Nie ma zapisu wykonania.
+}
+
+::ENDO_07_01_03::W A3 odbiorca najpierw podał błędny kod A2. {
+=Potwierdzenie poprawionej treści wymaga zapisu dotyczącego A3#Zakres potwierdzenia musi odpowiadać wersji.
+~Pierwszy odbiór automatycznie potwierdził A3#Pierwszy odbiór dotyczył innego oznaczenia.
+~Potwierdzono całą opiekę#Nie wynika to z karty.
+}
+
+::ENDO_07_01_04::A1 kończy się bez zapisu wykonania. {
+=Wykonanie jest nieustalone w tym wyciągu#Brak informacji nie dowodzi zaniechania.
+~Pomocy na pewno nie udzielono#Nie ma takiego dowodu.
+~Pomoc na pewno zakończono#Przyjęcie zakresu nie oznacza zakończenia.
+}
+
+::ENDO_07_01_05::Jedna rola K została przypisana do B1 i B2. {
+=Nie wiadomo czy oba zadania wykonano równocześnie#Przydział nie przesądza o wykonaniu.
+~Oba zadania wykonano w tej samej chwili#Karty tego nie wskazują.
+~Jedno zadanie jest nieważne#Wspólny właściciel nie usuwa zadania.
+}
+
+::ENDO_07_01_06::W dwóch z czterech kart B zapisano nowy fakt w drugim odczycie. {
+=50 procent kart ma nowy odnotowany fakt#Mianownik to cztery karty.
+~50 procent ludzi otrzymało pomoc#Nie liczono osób ani wyników opieki.
+~100 procent zadań wykonano#Nowy fakt nie zawsze oznacza wykonanie.
+}
+
+::ENDO_07_01_07::B5 jest kopią B1 i nie opisuje nowego działania. {
+=Cztery odrębne działania i pięć kart#Dokument i działanie to różne jednostki.
+~Pięć odrębnych działań#Kopia nie tworzy nowego działania.
+~Trzy odrębne działania#Pierwotne cztery nadal istnieją.
+}
+
+::ENDO_07_01_08::Partner mówi że pogorszenie prawdopodobnie wynika z hormonów. {
+=To hipoteza partnera#Nie ustalono przyczyny alarmu.
+~To potwierdzone rozpoznanie#Brak podstawy do takiej tezy.
+~To dowód wykonania pomocy#Hipoteza nie dokumentuje działania.
+}
+
+::ENDO_07_01_09::Odbiorca potwierdził informację o pogorszeniu ale nie przyczynę. {
+=Potwierdzono odbiór określonej informacji#Nie ustalono etiologii.
+~Potwierdzono rozpoznanie endokrynologiczne#Taki wniosek wykracza poza komunikat.
+~Przyjęto całą odpowiedzialność#Zakres przyjęcia nie jest zapisany.
+}
+
+::ENDO_07_01_10::Karta D1 zawiera korektę miejsca bez potwierdzenia jej odbioru. {
+=Status odbioru korekty pozostaje nieznany#Wysłanie wcześniejszej wersji nie potwierdza aktualnej.
+~Korekta jest z pewnością odebrana#Nie odnotowano takiego zdarzenia.
+~Korekta dowodzi zakończenia działania#Korekta jest zmianą informacji.
+}
+
+::ENDO_07_01_11::W rzeczywistym zagrożeniu zdrowia karta organizacyjna jest niepełna. {
+=Profesjonalna pomoc ma pierwszeństwo#Nie uzależniamy pomocy od dokumentacji.
+~Najpierw należy uzupełnić wszystkie pola#To może opóźniać pomoc.
+~Najpierw należy ustalić oś hormonalną#Nie czekamy na etiologię.
+}
+
+::ENDO_07_01_12::Jaki jest cel punktacji w tej pracowni? {
+=Ocena rozumowania na fikcyjnych dokumentach#Punktacja nie przyznaje uprawnień klinicznych.
+~Potwierdzenie gotowości do samodzielnej opieki#Zadanie nie mierzy kompetencji klinicznych.
+~Ocena prawdziwych stanów zdrowia#W danych nie ma rzeczywistych osób.
+}
