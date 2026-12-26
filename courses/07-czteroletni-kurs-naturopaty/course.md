@@ -34,7 +34,7 @@
 - **Moduł 2:** Antropologia medyczna i filozofia człowieka
   - [2.1. Od rozumienia osoby do praktyki spotkania](2_1_antropologia_medyczna_i_filozofia_czlowieka.md) — szkic do recenzji; [6 pytań GIFT](question-bank/2_1.gift).
 - **Moduł 3:** Etyka medyczna, bioetyka i deontologia zawodowa
-  - [3.1. Etyka medyczna, bioetyka i deontologia zawodowa – warsztat odpowiedzialnej praktyki](3_1_etyka_medyczna_bioetyka_i_deontologia_zawodowa.md) – opracowanie praktyczne do recenzji.
+  - [3.1. Etyka medyczna, bioetyka i deontologia zawodowa – warsztat odpowiedzialnej praktyki](3_1_etyka_medyczna_bioetyka_i_deontologia_zawodowa.md) – opracowanie praktyczne do recenzji; [H5P do pilotażu](h5p/3_1_mapa_etyczna.h5p).
 - **Moduł 4:** Biologia medyczna i cytologia
   - [4.1. Biologia medyczna i cytologia – od modelu komórki do krytycznej oceny obserwacji](4_1_biologia_medyczna_i_cytologia.md) – opracowanie praktyczne do recenzji.
 - **Moduł 5:** Genetyka, epigenetyka i biologia molekularna

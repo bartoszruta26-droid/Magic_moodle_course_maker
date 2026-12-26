@@ -98,6 +98,53 @@ Ocena po 0–4 pkt za rozpoznanie problemu etycznego, ocenę granic kompetencji,
 
 Ostateczny rezultat zajęć nie polega na opanowaniu retoryki, ale na nawyku sprawdzania czynu w świetle godności człowieka, prawdy, bezpieczeństwa i sprawiedliwości. Wartości duchowe można traktować jako osobistą motywację do służby, jeśli nie narzuca się ich osobie korzystającej z pomocy i nie zastępuje nimi oceny klinicznej.
 
+
+## 8. Pracownia czwarta: rozpoznanie konfliktu interesów przed przedstawieniem materiału
+
+Deklaracja UNESCO o bioetyce i prawach człowieka, art. 18 [1], wskazuje znaczenie uczciwości, przejrzystości, ujawniania konfliktów interesów i odpowiedzialnego dzielenia się wiedzą w podejmowaniu decyzji. W odniesieniu do lekarzy podobne kwestie omawia międzynarodowy kodeks etyki lekarskiej WMA z 2022 r. [7]. WMA jest źródłem dotyczącym określonego zawodu medycznego; nie należy automatycznie przypisywać absolwentowi naturopatii obowiązków i uprawnień lekarza ani uznawać tej deklaracji za polski akt prawny. Można natomiast odczytać z niej znaczenie uczciwego rozpoznania własnego interesu i ochrony osoby potrzebującej pomocy.
+
+### Stacja dokumentacji zależności
+
+Fikcyjna osoba przedstawia treści edukacyjne i jednocześnie otrzymuje wynagrodzenie za reklamowanie produktu. Prowadzący przygotowuje cztery karty: umowę przewidującą prowizję, wiadomość zawierającą propozycję sponsorowania spotkania, streszczenie badania z deklaracją finansowania oraz neutralny raport instytucjonalny. Uczestnik oznacza, które dokumenty opisują możliwy interes finansowy, a które twierdzenia wymagają niezależnej kontroli. Samo istnienie konfliktu interesów nie dowodzi fałszowania danych, podobnie jak jego brak nie jest dowodem poprawnego badania. Trzeba odróżniać informację o zależnościach od oceny metody i wyników.
+
+| Karta | Informacja | Następny krok redakcyjny |
+|---|---|---|
+| K1 | Prowizja od każdej sprzedaży | Ujawnić interes i oddzielić edukację od nacisku na zakup. |
+| K2 | Sponsor chce skontrolować wyłącznie pozytywny przekaz | Nie przedstawiać materiału jako bezstronnego; nie ukrywać ograniczeń. |
+| K3 | Autor badania ujawnił finansowanie | Ocenić zarówno deklarację, jak i metodę badania oraz raportowanie wyników. |
+| K4 | Finansowanie nie zostało określone | Nie zakładać jego braku; odnotować niepewność. |
+| K5 | Osoba bez związku finansowego wyciąga wniosek z jednej historii | Ujawnić ograniczenia dowodu, niezależnie od braku prowizji. |
+
+Uczestnik przygotowuje komunikat dla fikcyjnej osoby, która pyta, czy prowadzący jest związany ze sprzedawcą. Komunikat ma być jednoznaczny, zrozumiały i nie może zawierać zapewnień o skuteczności produktu, którego nie zbadano. Przykład: „Otrzymuję wynagrodzenie za współpracę z producentem. Nie jest ono dowodem działania produktu. Decyzję o ewentualnym stosowaniu należy podjąć na podstawie rzetelnej informacji i właściwej oceny, a nie mojej korzyści finansowej”. W tym zadaniu nie tworzy się rzeczywistych materiałów reklamowych.
+
+### Stacja kontroli twierdzeń o produkcie
+
+Główny Inspektorat Sanitarny w materiale [Suplementy diety vs. produkty lecznicze](https://www.gov.pl/web/gis/suplementy-diety-vs-produkty-lecznicze2) [8] rozróżnia przeznaczenie suplementów i produktów leczniczych oraz wskazuje ograniczenia informacji o właściwościach leczniczych żywności. Nie każdy produkt bioaktywny jest lekiem. Sposób opisania produktu nie ustanawia jego kategorii prawnej. Nie próbujemy ustalać składu rzeczywistego preparatu ani zmieniać sposobu leczenia osób.
+
+| Fikcyjna reklama | Działanie korekcyjne |
+|---|---|
+| „Produkt jest naturalny, dlatego nie może zaszkodzić” | Usunąć gwarancję braku szkód; ocena bezpieczeństwa wymaga odpowiednich danych. |
+| „Suplement leczy każdą chorobę” | Nie przypisywać żywności działania leczniczego; zweryfikować charakter i dopuszczalne informacje. |
+| „Zgłoszenie produktu oznacza potwierdzenie skuteczności klinicznej” | Rozróżnić obowiązki formalne i dowody kliniczne. |
+| „Wynik jednego użytkownika dowodzi skuteczności u wszystkich” | Oddzielić świadectwo od badań porównawczych. |
+| „Oferta ważna godzinę, potem bez niej pogorszysz zdrowie” | Nie stosować nacisku opartego na lęku i nieuzasadnionej prognozie. |
+
+Kursant odszukuje w publicznym materiale GIS opis różnicy kategorii. Zapisuje własnymi słowami, dlaczego dopuszczalność konkretnego oświadczenia zależy od obowiązujących warunków oraz charakteru produktu. Nie tworzy tekstu, który miałby omijać wymagania reklamowe przez zastępowanie słowa „leczenie” eufemizmem. Jeśli nie potrafi zweryfikować oświadczenia, oznacza je jako wymagające fachowej oceny i nie rekomenduje publikacji.
+
+## 9. Pracownia piąta: czy rejestr odczuć jest dowodem skuteczności?
+
+Przygotowano fikcyjne dane o spotkaniu edukacyjnym: zapisano 25 osób, 20 wypełniło ankietę końcową, 14 podało większy deklarowany komfort, dwie zgłosiły niepożądane odczucie. Nie wiadomo, czy obie informacje dotyczą innych osób. Pierwszą obliczaną wielkością jest 20/25 = 80% dostępnych odpowiedzi. Drugi odsetek to 14/20 = 70% wśród odpowiadających lub 14/25 = 56% osób zapisanych z potwierdzoną poprawą. Pięć nieuzyskanych odpowiedzi nie jest automatycznie pięcioma przypadkami braku poprawy. Odsetek zgłoszonych niepożądanych odczuć wśród odpowiadających wynosi 2/20 = 10%; nie jest to potwierdzone ryzyko działające przyczynowo w populacji. Nie można dodawać tych wartości ani odejmować dwóch zgłoszeń od 14 bez informacji, czy zbiory się pokrywają.
+
+Zadaniem ucznia jest redakcja zdania reklamowego „70% osób uzyskuje poprawę bez skutków ubocznych”. Wzorcowy zapis: 14 z 20 osób, które odpowiedziały, deklarowało większy komfort; brakujące wyniki i zgłoszenia innych odczuć wymagają osobnego opisania. Nie ma kontrolowanego porównania ani danych pozwalających przypisać zmianę tej czynności. Nie ma też podstawy do deklarowania braku szkody. Ćwiczenie nie wymaga pozyskiwania rzeczywistych relacji pacjentów.
+
+### Karta końcowa
+
+Wybierz jedną kartę konfliktu interesów i jedną kartę dotyczącą dowodu. Zapisz osobno informację potwierdzoną, nieustaloną zależność oraz działanie zgodne z zakresem roli. Prowadzący ocenia poprawność rozróżnienia, uczciwość komunikatu i ochronę osoby. Nie ocenia lojalności wobec wskazanego producenta ani poglądów uczestnika. W razie pomyłki przygotowuje kolejną fikcyjną kartę, nie domaga się danych o własnym zdrowiu kursanta.
+
+## 10. Wariant interaktywny do pilotażu
+
+[Pakiet H5P – Cel, zgoda, ryzyko, zapis](h5p/3_1_mapa_etyczna.h5p) (505954 B) zawiera autorską mapę z czterema hotspotami, cztery graficzne etapy sterowane przez użytkownika i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: rozpoznaj cel i ograniczenia dowodu, uzyskaj dobrowolną decyzję, oceń ryzyko i konflikt interesów, a następnie zapisz fakty oraz niepewność. Nie odgrywamy czynności klinicznych. Pakiet typu content-only wymaga zgodnych bibliotek H5P. Sprawdzono strukturę ZIP i sumy kontrolne; działanie interakcji, animacje przejścia, dostępność i import w docelowym Moodle pozostają do pilotażu.
+
 ## Bibliografia
 
 1. UNESCO. Universal Declaration on Bioethics and Human Rights. 2005, art. 3–10. [UNESCO](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights).
@@ -107,4 +154,7 @@ Ostateczny rezultat zajęć nie polega na opanowaniu retoryki, ale na nawyku spr
 5. Parlament Europejski, Rada UE. Rozporządzenie (UE) 2016/679, art. 5, 6, 9, 32–34. [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL).
 6. Rzecznik Praw Pacjenta. Prawo do tajemnicy informacji. [Gov.pl](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji).
 
-Źródła sprawdzone 23.12.2026. Autorskie przypadki, formularze i diagram. Niezależna recenzja bioetyczno-prawna, render diagramu i import Moodle pozostają otwarte.
+7. World Medical Association. WMA International Code of Medical Ethics, 2022. https://www.wma.net/policies-post/wma-international-code-of-medical-ethics/, EN.
+8. Główny Inspektorat Sanitarny. Suplementy diety vs. produkty lecznicze. https://www.gov.pl/web/gis/suplementy-diety-vs-produkty-lecznicze2, PL.
+
+Źródła 1–6 sprawdzone 23.12.2026; 1, 7–8 odczytano 26.12.2026. Autorskie przypadki, formularze i diagram. Niezależna recenzja bioetyczno-prawna, render diagramu i import Moodle pozostają otwarte.
