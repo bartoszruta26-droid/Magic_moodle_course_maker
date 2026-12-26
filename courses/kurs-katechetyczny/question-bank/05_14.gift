@@ -1,0 +1,35 @@
+::KAT_05_14_01::Czy nazwa autorskiego projektu potwierdza status diecezji? {
+=Nie, potrzebna jest odrębna właściwa podstawa i dokument.#Nazwa nie nadaje statusu prawnego.
+~Tak, każda nazwa religijna oznacza diecezję.#To nie wynika z samego określenia.
+~Tak, jeśli projekt jest opisany szczegółowo.#Objętość tekstu nie nadaje jurysdykcji.
+}
+
+::KAT_05_14_02::Jak traktować przypowieść o ziarnie? {
+=Jako tekst do interpretacji biblijnej, nie dokument nadania urzędu.#Obraz nie stanowi aktu prawnego.
+~Jako akt nominacyjny.#To pomieszanie płaszczyzn.
+~Jako miarę władzy konkretnej osoby.#Nie ma do tego podstawy.
+}
+
+::KAT_05_14_03::Czy KKK 669–677 utożsamia pełnię Królestwa z sukcesem projektu politycznego? {
+=Nie, rozróżnia obecność misterium Królestwa i przyszłe spełnienie.#Nie wolno utożsamiać zbawienia z doczesną przewagą grupy.
+~Tak, dowolny sukces oznacza spełnienie.#Nie jest to nauczanie katechizmu.
+~Tak, jeśli sukces został opisany w kodeksie autorskim.#Tekst autorski nie zmienia doktryny.
+}
+
+::KAT_05_14_04::Co zrobić, gdy nie przekazano pełnej definicji autorskiego pojęcia? {
+=Oznaczyć brak i przygotować metodę analizy, nie dopisywać tez autora.#Rzetelność wymaga zachowania granic źródła.
+~Wymyślić brakujące postanowienia.#To fałszowanie źródła.
+~Nadać pojęciu automatycznie oficjalną rangę.#Nie ma podstawy.
+}
+
+::KAT_05_14_05::Jak postąpić, gdy osoba nie chce uczestniczyć w praktykach religijnych, ale potrzebuje pomocy? {
+=Szanować wolność i nie uzależniać pomocy od religijnej deklaracji.#Dobrowolność jest warunkiem odpowiedzialnego działania.
+~Wymagać deklaracji wiary.#To presja.
+~Uznać odmowę za dowód braku godności.#Godność osoby pozostaje nienaruszalna.
+}
+
+::KAT_05_14_06::Czy własne przekonanie o powołaniu ustanawia uprawnienie do sprawowania sakramentów? {
+=Nie, kwestie uprawnień wymagają właściwych norm i potwierdzeń.#Szacunek dla przekonań nie zastępuje odpowiedniej podstawy.
+~Tak, jeśli jest silne.#Nie jest to dowód jurysdykcji.
+~Tak, jeśli zapisano je w prywatnym kodeksie.#Prywatny tekst nie nadaje uprawnień.
+}
