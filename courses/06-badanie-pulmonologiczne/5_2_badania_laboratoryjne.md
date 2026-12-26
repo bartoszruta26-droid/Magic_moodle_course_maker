@@ -96,6 +96,27 @@ Student ma wskazać, dlaczego równa liczba D i E nie oznacza równego nasilenia
 
 Zapisz identyfikator symulacji, datę, analit, jednostkę, zakres odniesienia, flagi analityczne, pomiary porównawcze, warunki pobrania, zgłoszone objawy i osobę, której przekazano informację. Oddziel wartość liczbową od interpretacji i od zaleceń medycznych. Ocena obejmuje pięć kryteriów po 4 pkt: poprawność jednostek, rachunek, ocena porównywalności, adekwatna reakcja na pogorszenie i przestrzeganie kompetencji. Proponowany próg 16/20; ignorowanie alarmu lub samodzielna zmiana leku w oparciu o pojedynczy parametr wymaga ponownego zaliczenia stacji.
 
+## 5.2.7. Pracownia D — czas pobrania i czas względem leczenia
+
+[NICE NG250, 1.11.7–1.11.8](https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=38) [2] odnosi się do rozważenia CRP lub PCT w szpitalu w określonym czasie od rozpoczęcia terapii przy klinicznych obawach o niepowodzenie. W [uzasadnieniu rekomendacji – przegląd dowodów H](https://www.nice.org.uk/guidance/ng250/evidence/h-clinical-and-cost-effectiveness-of-monitoring-biomarkers-to-determine-when-to-deescalate-or-change-place-of-care-for-people-in-hospital-with-cap-or-hap-pdf-15432554133#page=52) [5] przedstawiono ograniczenia dowodów i kontekst monitorowania. W ćwiczeniu nie wskazujemy indywidualnie terminu pobrania, nie zlecamy badań i nie zmieniamy leczenia. Analizujemy, do którego zdarzenia odnosi się czas zawarty w dokumentacji.
+
+W fikcyjnym modelu A czas przyjęcia to poniedziałek 08:00, początek terapii poniedziałek 14:00, czas pobrania środa 14:00, a udostępnienie raportu środa 17:00. Od przyjęcia do pobrania upłynęły 54 h, od początku terapii do pobrania 48 h, a od pobrania do raportu 3 h. Nie mylimy tych trzech odcinków. Wynik otrzymany w środę nie dowodzi, że wykonano go trzy doby po rozpoczęciu terapii.
+
+| Karta | Modelowy problem | Właściwe rozróżnienie |
+|---|---|---|
+| BL1 | Wydruk z datą środa, pobranie we wtorek | Nie przypisywać wyniku środzie bez oznaczenia obu dat. |
+| BL2 | Początek leczenia nastąpił po przyjęciu | Ustalić osobny moment odniesienia. |
+| BL3 | Zapis „3. doba” nie określa zdarzenia początkowego | Ustalić, czy chodzi o przyjęcie, objawy czy leczenie. |
+| BL4 | Raport zawiera CRP z jednego dnia, PCT z drugiego | To różne anality; nie tworzyć jednej serii. |
+| BL5 | Brak godziny pobrania i czasu rozpoczęcia leczenia | Zachować niewiadomą zamiast zgadywać czas. |
+| BL6 | Nagła ciężka duszność mimo spadku CRP | W realnym przypadku priorytet właściwej pilnej pomocy. |
+
+## 5.2.8. Pracownia E — odsetek komórek i kontekst liczby
+
+W materiałach GOLD z 2027 r. [6] omówiono związek liczby eozynofilów z oceną odpowiedzi na określone leczenie POChP, wskazując ograniczenia indywidualnej prognozy zaostrzeń. Nie należy traktować biomarkera jako samodzielnej podstawy rozpoznania lub kwalifikacji do leczenia. W fikcyjnym modelu D WBC 10 × 10⁹/l i 3% eozynofilów odpowiada 300 komórkom/µl. Model E: WBC 5 × 10⁹/l oraz 6% daje również 300 komórek/µl. Równa liczba bezwzględna nie oznacza identycznego całego rozmazu ani równoważności klinicznej obu sytuacji. W parach zapisz równocześnie odsetek, liczbę bezwzględną, datę, rodzaj próbki i ograniczenia. Rozpatruj dane jako jedynie materiał dydaktyczny.
+
+[H5P — cztery pola czasu wyników](h5p/05_02_cztery_pola_czasu_badania_laboratoryjnego.h5p): klikalna infografika, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela §5.2.7. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Materiał do recenzji klinicznej.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global strategy for prevention, diagnosis and management of COPD: 2027 report. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -103,4 +124,7 @@ Zapisz identyfikator symulacji, datę, analit, jednostkę, zakres odniesienia, f
 3. European Society of Cardiology. 2026 ESC Guidelines for the management of heart failure. 28.08.2026. https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/heart-failure
 4. ESC, ACC, AHA, WHF. Fifth Universal Definition of Myocardial Infarction. 2026. https://www.escardio.org/guidelines/clinical-practice-guidelines/all-esc-practice-guidelines/universal-definition-of-myocardial-infarction/
 
-Dostęp do źródeł 23.12.2026. Materiał przed publikacją wymaga niezależnej recenzji pulmonologicznej, laboratoryjnej i kardiologicznej oraz próby importu Moodle. Przykłady liczbowe są autorskie i nie stanowią algorytmu leczenia.
+5. NICE. [NG250 – Evidence review H: monitoring biomarkers](https://www.nice.org.uk/guidance/ng250/evidence/h-clinical-and-cost-effectiveness-of-monitoring-biomarkers-to-determine-when-to-deescalate-or-change-place-of-care-for-people-in-hospital-with-cap-or-hap-pdf-15432554133#page=52), 2025, EN.
+6. GOLD. [2027 report, wersja 1.0, s. 44](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.0-15Nov2026_Reduced_WMV.pdf#page=55), EN; starsza wersja dokumentu z 2027 r., odsyłacz do omówienia zależności biomarkera, nie instrukcji terapii.
+
+Nowe odsyłacze odczytano 26.12.2026. Pierwotny dostęp do źródeł 23.12.2026. Materiał przed publikacją wymaga niezależnej recenzji pulmonologicznej, laboratoryjnej i kardiologicznej oraz próby importu Moodle. Przykłady liczbowe są autorskie i nie stanowią algorytmu leczenia.
