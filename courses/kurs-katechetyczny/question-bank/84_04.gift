@@ -33,3 +33,28 @@
 ~Tak, nie wolno nigdy zgłosić krzywdy.#To myli prywatność z bezwarunkowym milczeniem.
 ~Nie, więc wszystkie dane powinny być publiczne.#Ochrona wymaga proporcjonalności i właściwych odbiorców.
 }
+
+
+::KAT_84_04_07::Administrator w zadaniu stwierdził naruszenie w poniedziałek o 16.30. Kiedy upływa modelowe 72 godziny? {
+=Czwartek o 16.30.#To wynik arytmetyczny przy określonym założeniu; wymóg działania bez zbędnej zwłoki pozostaje aktualny.
+~Środa o 16.30.#To 48 godzin.
+~Piątek o 16.30.#To 96 godzin.
+}
+
+::KAT_84_04_08::Ograniczono dalszy dostęp do wcześniej udostępnionego dokumentu. Co wynika z tej czynności? {
+=Ograniczono dostęp od danego momentu; wcześniejsze kopie pozostają nieustalone.#Nie wolno deklarować usunięcia kopii, których stanu nie potwierdzono.
+~Wszystkie kopie odbiorców zostały usunięte.#Ograniczenie dostępu tego nie dowodzi.
+~Adresaci nigdy nie odczytali dokumentu.#Bieżące ustawienie nie rozstrzyga wcześniejszych odczytów.
+}
+
+::KAT_84_04_09::Czy 72 godziny oznaczają, że każdy uczestnik ma publicznie powiadomić wszystkich o incydencie? {
+=Nie; niezwłoczne przekazanie wewnętrzne i ocena obowiązków administratora to różne czynności.#Stosuj właściwy tryb i nie rozszerzaj zakresu ujawnienia.
+~Tak, każdy powinien rozesłać cały dokument.#To zwiększa możliwe naruszenie.
+~Tak, nie wolno kontaktować się wcześniej niż po 72 godzinach.#Termin nie jest okresem oczekiwania.
+}
+
+::KAT_84_04_10::W małej grupie usunięto nazwiska, a opis pozwala rozpoznać jedyną osobę z daną cechą. Co ocenić? {
+=Ryzyko identyfikacji na podstawie całego kontekstu.#Nie ma automatycznej anonimowości po skasowaniu nazwiska.
+~Wyłącznie liczbę znaków w nazwie pliku.#To nie rozstrzyga identyfikowalności.
+~Tylko obecność ikonki kłódki.#Symbol nie zmienia zawartości ani możliwości identyfikacji.
+}

@@ -70,7 +70,86 @@ Dyskrecja nie może służyć wywieraniu nacisku na osoby zgłaszające przemoc 
 
 ## 7. Sprawdzenie zrozumienia
 
-Uczestnik oddaje trzy arkusze: zredukowany formularz, opis bezpiecznej wersji materiału cyfrowego oraz kartę reakcji na błędnego odbiorcę. Ocena obejmuje cel i minimalizację informacji, adekwatną identyfikację odbiorcy, dostrzeżenie ryzyka pośredniej identyfikacji, poprawny status faktycznego zdarzenia i ochronę osoby. Zaniedbanie ostatniego warunku wymaga korekty niezależnie od punktacji. [Bank sześciu pytań GIFT](question-bank/84_04.gift) stanowi tekstową autokontrolę. Nie jest gotowym pakietem H5P; import i recenzja pozostają do wykonania.
+Uczestnik oddaje trzy arkusze: zredukowany formularz, opis bezpiecznej wersji materiału cyfrowego oraz kartę reakcji na błędnego odbiorcę. Ocena obejmuje cel i minimalizację informacji, adekwatną identyfikację odbiorcy, dostrzeżenie ryzyka pośredniej identyfikacji, poprawny status faktycznego zdarzenia i ochronę osoby. Zaniedbanie ostatniego warunku wymaga korekty niezależnie od punktacji. [Bank dziesięciu pytań GIFT](question-bank/84_04.gift) stanowi tekstową autokontrolę. Nie jest gotowym pakietem H5P; import i recenzja pozostają do wykonania.
+
+
+## 8. Pracownia czwarta: przygotowanie materiału do wydania w kilku wersjach
+
+Organizator szkolenia może przygotować ten sam temat jako plik dla prowadzącego, ćwiczenie dla uczestników i krótką informację publiczną. Nie powinny one automatycznie zawierać identycznych informacji. W arkuszu dla nauczyciela mogą być klucze odpowiedzi do fikcyjnych przypadków, których nie ma w wersji egzaminacyjnej. Informacja publiczna powinna być możliwie neutralna i nie zawierać danych, które nie są konieczne do wyjaśnienia przebiegu zajęć. Samo ukrycie kolumny w arkuszu nie jest tym samym co przygotowanie oddzielnego pliku z właściwą zawartością.
+
+### Stacja A. Macierz odbiorców
+
+Na potrzeby ćwiczenia prowadzący przygotowuje trzy sztuczne wersje arkusza wydarzenia. Każda zawiera osobny identyfikator, temat spotkania, termin, dane fikcyjne i rubrykę informującą o szczególnej potrzebie dostępności. Kursant rysuje macierz odbiorców. Przy każdym polu wpisuje cel jego wykorzystania i proponowany zakres dostępu, a następnie zaznacza miejsca wymagające decyzji administratora. Nie przypisuje uprawnień samym sobie.
+
+| Pole | Organizacja spotkania | Wersja dydaktyczna | Publiczna relacja |
+|---|---|---|---|
+| Temat i termin | Według potrzeb organizacji | Tak, jako element scenariusza | W niezbędnym zakresie |
+| Identyfikator konta | Tylko gdy potrzebny w obsłudze | Wymyślony identyfikator | Niepotrzebny |
+| Szczególna potrzeba | Warunkowo, właściwym osobom | Fikcyjna karta | Nie ujawniać szczegółów osoby |
+| Rezultat zadania | Według zasad oceny | Przykład bez danych | Zbiorcza ilustracja, jeżeli nie identyfikuje |
+| Nazwa konta publikującego | Ustalenie odpowiedzialności | Nie jest konieczna | Według zasad organizacji |
+
+W kolejnym kroku grupa wyjaśnia, dlaczego zbiorczy wynik nie zawsze wyklucza identyfikację. Jeśli w jednej małej grupie jest tylko jedna osoba z określoną cechą, samo usunięcie jej nazwiska może nie wystarczyć. Nie tworzymy w tej pracowni uniwersalnej liczbowej granicy anonimowości. Sprawdzamy, czy odbiorca może połączyć dane z innymi dostępnymi informacjami, oraz czy w ogóle potrzebny jest publiczny wynik.
+
+### Stacja B. Stan dostępu a stan pobrania
+
+Prowadzący wręcza trzy karty: dokument ma ustawiony dostęp dla nauczyciela; dokument został wysłany osobom z grupy ćwiczeniowej; dokument został przez jednego odbiorcę pobrany. Uczestnik porządkuje informacje na osi czasu i proponuje opis tego, co wiadomo. Odebranie uprawnienia do późniejszego otwierania pliku nie dowodzi usunięcia kopii, które wcześniej znalazły się na urządzeniach odbiorców. Nie należy zapisywać jako wykonanej czynności, której nie potwierdzono.
+
+Przykład: o 10:00 udostępniono plik czterem fikcyjnym kontom, o 10:12 wykryto błąd, o 10:15 ograniczono dalszy dostęp. Brak danych, które konta otworzyły plik lub zapisały kopię. Modelowa notatka brzmi: ograniczono dostęp od godziny 10:15; nie ustalono dotychczas pełnego zakresu wcześniejszych odczytów i kopiowania. Nie należy twierdzić, że problem zakończył się o 10:15. Realna sytuacja wymagałaby oceny zgodnie z procedurą danej organizacji.
+
+## 9. Pracownia piąta: rozpoznanie naruszenia i odpowiedzialność za reakcję
+
+W odniesieniu do danych osobowych objętych RODO naruszenie może dotyczyć nie tylko ujawnienia informacji, ale także ich utraty, niezaplanowanej zmiany lub niedostępności wynikającej ze zdarzenia bezpieczeństwa. Administrator odpowiada za ocenę okoliczności i obowiązków wynikających z art. 33 i 34. [UODO opisuje termin zgłoszenia](https://www.uodo.gov.pl/pl/525/2584) [9]: co do zasady działanie ma nastąpić bez zbędnej zwłoki, w miarę możliwości w ciągu 72 godzin od stwierdzenia naruszenia, z wyjątkiem sytuacji, w której ryzyko dla praw lub wolności osób jest mało prawdopodobne. Nie jest to automatyczny termin publikowania informacji wszystkim uczestnikom zajęć. Osobno ocenia się warunki zawiadomienia osób, których dane dotyczą, w tym wysoki poziom ryzyka i właściwe wyjątki przewidziane w przepisach.
+
+Wszystkie przykłady w tej części są fikcyjne. Nikt nie wysyła formularza zgłoszenia i nie sprawdza realnych kont uczestników. Rolą kursanta jest terminowe poinformowanie właściwej osoby oraz dokładny zapis tego, co zaobserwował, nie samodzielna kwalifikacja prawna w cudzej organizacji.
+
+### Oś czasu
+
+Załóżmy, że w ćwiczeniu nieuprawniony dostęp mógł rozpocząć się w poniedziałek o godzinie 9:00, ale administrator uzyskał dostateczną pewność o wystąpieniu naruszenia dopiero w poniedziałek o 16:30, co podano w karcie jako założenie. Arytmetyczne 72 godziny od poniedziałku 16:30 upływają w czwartek o 16:30. Jeśli odpowiedzialna osoba otrzyma kolejną informację we wtorek o 12:00, nie oznacza to automatycznego rozpoczęcia nowego okresu 72 godzin. Obliczenie w modelu nie rozstrzyga faktycznego momentu stwierdzenia w realnej sprawie. Nie wolno też czekać do ostatniej godziny tylko dlatego, że istnieje granica czasowa.
+
+Zapisz w trzech odrębnych rubrykach: czas podejrzewanego początku zdarzenia, czas przekazania informacji właściwej osobie, czas stwierdzenia naruszenia przyjęty w zadaniu. Wskaż, której rubryki nie da się ustalić samodzielnie. Źródłowy formularz [UODO](https://www.uodo.gov.pl/pl/492/2278) [10] służy wyłącznie lekturze zakresu odpowiedzialności administratora. Nie wprowadzaj do niego przykładowych danych, nie klikaj przycisku zgłoszenia i nie pobieraj danych innych osób.
+
+| Karta | Opis fikcyjny | Właściwy zapis i reakcja |
+|---|---|---|
+| N1 | Ujawniono nieuprawnionej osobie plik zawierający dane o zdrowiu. | Odnotować rodzaj i zakres dostępnych informacji; nie rozsyłać pliku dalej, zgłosić odpowiedzialnej osobie. |
+| N2 | W notatce publicznej przypadkowo umieszczono stary komentarz redakcyjny. | Ocenić, czy komentarz może identyfikować człowieka i komu był dostępny; nie zakładać, że samo usunięcie rozwiązało problem. |
+| N3 | Utracono jedną kopię dokumentu, a status pozostałych kopii jest nieznany. | Oddzielić fakt utraty od hipotez o dostępności; przekazać sprawę odpowiedzialnej osobie. |
+| N4 | Inny pracownik informuje o możliwości naruszenia, bez pełnych danych. | Odnotować czas i źródło, przekazać niezwłocznie we właściwym trybie; nie przedstawiać hipotezy jako pewności. |
+| N5 | Dostęp został ograniczony, lecz odbiorca wcześniej mógł pobrać plik. | Rozróżnić ograniczenie dalszego dostępu od niepotwierdzonego usunięcia kopii. |
+| N6 | Administrator stwierdził naruszenie, lecz nie zna jeszcze pełnego zakresu. | Zapisać rzeczywisty stan wiedzy; nie utożsamiać braku kompletu informacji z brakiem obowiązku działania. |
+
+Przy każdej karcie wskaż, kto jest odbiorcą odnotowanego zgłoszenia wewnętrznego oraz czego nie można obiecać osobom zainteresowanym. W szczególności nie obiecuj nieistnienia kopii, których nie widziałeś. Nie podawaj nazwisk domniemanych sprawców w publicznej wiadomości. W ćwiczeniu nie ma potrzeby wskazywania rzeczywistej osoby ani opisywania jej zachowania.
+
+### Stacja C. Ćwiczenie z naprawienia błędu
+
+W fikcyjnym scenariuszu nauczyciel przez pomyłkę użył dokumentu zawierającego niepotrzebne informacje, a potem przygotował nową wersję. Zespół ma rozdzielić dwa zadania: ochronę osób i poprawę materiału. Pierwsze dotyczy odpowiedniej reakcji na incydent; drugie obejmuje przygotowanie neutralnego materiału, sprawdzenie zawartości i ponowne ustalenie zakresu dostępu. Nie uznaje się wymiany pliku za pełne naprawienie krzywdy. Odpowiedzialność jest również tematem moralnym: KKK 2487 wskazuje potrzebę naprawienia szkody związanej z naruszeniem prawdy i sprawiedliwości [2].
+
+Kursant przygotowuje plik tekstowy zawierający wyłącznie zmyślone dane. Na poziomie projektu weryfikuje z prowadzącym, czy nowy wariant osiąga cel dydaktyczny bez przenoszenia komentarzy, historii zmian i nazw rzeczywistych osób. Nie wykonuje się rzeczywistych testów dostępu wobec cudzego konta, nie prosi się kolegów o hasła i nie próbuje odzyskiwać informacji objętych ograniczeniem.
+
+## 10. Rubryka oceny i plan dalszego szkolenia
+
+Na zakończenie uczestnik wybiera jedną kartę z §9 i składa krótki protokół: zapis zdarzenia, zakres pewności, właściwy kanał reakcji, bezpieczna wersja materiału oraz opis tego, czego nie wolno obiecywać. Prowadzący ocenia pracę według poniższej tabeli.
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Fakty | Zgaduje lub dopisuje czynność | Wskazuje część faktów | Oddziela fakty, hipotezy i czas |
+| Cel | Zachowuje zbędne dane | Ogranicza część zakresu | Dobiera minimalny zakres |
+| Odbiorcy | Wybiera dowolny kanał | Nazwany kanał bez kontroli | Właściwy odbiorca i zakres uprawnień |
+| Reakcja | Ukrywa zdarzenie | Zgłasza bez określenia stanu | Właściwy tryb i rzetelny status |
+| Ochrona osób | Ignoruje ryzyko | Wskazuje je ogólnie | Uwzględnia rzeczywistą ochronę |
+| Wersja dydaktyczna | Powiela dane | Częściowa korekta | Całkowicie fikcyjny materiał |
+
+Zalecane kryterium warsztatu to co najmniej 10/12 punktów, bez zera w ochronie i reakcji. W razie pomyłki uczestnik rozwiązuje inną kartę z tym samym celem edukacyjnym. Nie wymaga się, by opisywał rzeczywiste zdarzenia z własnego otoczenia. Prawidłowa ocena kursu nie przyznaje uprawnień administratora danych ani nie zwalnia organizacji z własnych obowiązków.
+
+
+
+### Dziennik decyzji redakcyjnych
+
+Na dodatkowej kartce zapisz cztery kolejne wersje planu materiału. W pierwszej wersji zadanie wymaga opisania fikcyjnego przypadku rodzinnego. W drugiej dodano zdjęcie osoby, chociaż cel zadania nie zmienił się. W trzeciej zdjęcie zastąpiono własnym schematem. W czwartej przetestowano czytelność schematu na podstawie jego tekstowego opisu, bez dostępu do danych uczestników. Przeanalizuj każdą zmianę pod kątem celu. Podkreśl fragmenty, które nie dodają potrzebnej informacji, lecz zwiększają ryzyko niezamierzonego ujawnienia.
+
+W arkuszu końcowym umieść także kolumnę z datą następnego przeglądu. Dla realnego projektu okres przechowywania wynikałby z jego celu i właściwych wymagań prawnych, a nie z jednolitego terminu wymyślonego przez prowadzącego. Nie zaleca się mechanicznego usuwania dokumentacji, która może być potrzebna do rozliczenia obowiązków prawnych lub ochrony osoby pokrzywdzonej. W tym ćwiczeniu nie wykonuje się żadnego usuwania rzeczywistych danych. Nauczyciel ocenia jedynie, czy kursant potrafi wskazać odpowiedzialną osobę, powód dalszej oceny i planowany sposób przygotowania bezpiecznej kopii.
+
+Wersję publiczną przekaż wyłącznie w postaci papierowej karty modelowej. Partner nieznający pierwotnego scenariusza ocenia, czy tekst nadal pozwala zrozumieć problem i wykonać zadanie. Jeśli bez prywatnych informacji zadanie pozostaje zrozumiałe, cel został osiągnięty bez niepotrzebnego ujawnienia. Jeśli brakuje istotnego elementu, dopisz nowy detal fikcyjny zamiast przywracać dane, których nie potrzeba do osiągnięcia celu. Ostatecznie zapis powinien wskazywać, że sprawdzono przydatność dydaktyczną, a nie zgodność całego projektu z prawem lub skuteczność rzeczywistego zabezpieczenia technicznego.
 
 ## Źródła
 
@@ -82,3 +161,6 @@ Uczestnik oddaje trzy arkusze: zredukowany formularz, opis bezpiecznej wersji ma
 6. UODO. [Prawo do prywatności a wizerunki dzieci w internecie. Poradnik](https://www.uodo.gov.pl/pl/138/3215), PL.
 7. UODO. [Przywiązujmy większą wagę do wizerunku dzieci w internecie](https://www.uodo.gov.pl/pl/138/3720), PL.
 8. Open Clip Art Library. [Privacy icon.svg](https://commons.wikimedia.org/wiki/File:Privacy_icon.svg), CC0. Odsyłacz do źródła, bez kopii. Źródła sprawdzono 26.12.2026.
+
+9. UODO. W jakim terminie należy zgłosić naruszenie Prezesowi UODO? https://www.uodo.gov.pl/pl/525/2584, PL, odczyt 26.12.2026.
+10. UODO. Zgłoszenie naruszenia ochrony danych. https://www.uodo.gov.pl/pl/492/2278, PL, odczyt 26.12.2026; odsyłacz informacyjny, bez wysyłania zgłoszenia.
