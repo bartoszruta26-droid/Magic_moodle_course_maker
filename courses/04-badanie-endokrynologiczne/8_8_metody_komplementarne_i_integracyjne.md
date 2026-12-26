@@ -117,6 +117,23 @@ Otwórz [kartę suplementu i wyniku (CSV)](materialy/8_8_karta_suplementu_i_wyni
 
 [Bank GIFT dla prowadzącego](question-bank/8_8.gift).
 
+### 3.1. Audyt bezpieczeństwa komunikatu o suplemencie
+
+Zespół dydaktyczny otrzymuje cztery fikcyjne etykiety, nie rzeczywiste produkty. Na pierwszej jest nazwa handlowa bez składu, na drugiej pojedynczy wynik laboratoryjny bez wartości wyjściowej, na trzeciej obietnica zastąpienia leczenia, na czwartej informacja o odczuwanej poprawie bez porównania. W każdym przypadku wpisuje oddzielnie: co jest twierdzeniem producenta, co obserwacją osoby, jaki wynik został naprawdę zmierzony i jakie pytanie pozostaje otwarte.
+
+| Karta | Czego nie wolno wnioskować? | Dalsze pytanie |
+|---|---|---|
+| A: brak składu | O bezpieczeństwie po samej nazwie | Czy dostępna jest aktualna etykieta? |
+| B: wynik bez punktu wyjścia | O zmianie wyniku pod wpływem preparatu | Jakie były metoda, jednostka, kontekst i wcześniejsze dane? |
+| C: obietnica zastąpienia leczenia | O udowodnionej skuteczności | Jaki jest wynik porównawczy i zakres dowodów? |
+| D: lepsze samopoczucie | O poprawie glikemii albo przyczynie zmiany | Czy mierzono osobno samopoczucie i glikemię? |
+
+Na podstawie komunikatu [FDA o interferencji biotyny z troponiną](https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference) wskaż, dlaczego bezpieczeństwo wymaga oceny konkretnej metody, a podejrzenie interferencji nie zastępuje pilnej oceny klinicznej. FDA opisuje ryzyko niektórych oznaczeń, nie wszystkich urządzeń. Następnie przeczytaj [NCCIH: cukrzyca i suplementy](https://www.nccih.nih.gov/health/diabetes-and-dietary-supplements-what-you-need-to-know). Wskaż ograniczenia badań związane z różnymi preparatami, populacjami i okresem obserwacji. Oba źródła EN, publiczne odsyłacze, nie rekomendują samodzielnej zmiany leczenia ani nie ustalają polskich uprawnień.
+
+W czysto fikcyjnej tabeli 12 opisów preparatów, 8 zawiera skład, a 5 z tych 8 zawiera także godzinę ostatniego użycia. Pięć pełnych zapisów na dwanaście daje 41,7% (zaokrąglenie do jednego miejsca); pięć na osiem to 62,5% podzbioru. Żaden odsetek nie wyraża skuteczności lub bezpieczeństwa suplementów. Trzy karty ze składem wymagają uzupełnienia godziny, cztery bez składu wymagają odrębnego pytania o etykietę.
+
+[H5P: cztery pytania o preparat](h5p/8_8_cztery_pytania.h5p) łączy klikalną infografikę, cztery etapy i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: skład i ekspozycja, wynik, szkody/interakcje, wiarygodność pomiaru. Autorska animacja wskazuje kolejność tych pytań; nie przedstawia procedury leczenia. Pakiet wymaga testu importu i dostępności. Wszystkie karty są fikcyjne.
+
 ## Bibliografia
 
 1. Campi I, Feldt-Rasmussen U, Gruson D, et al. 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. Eur Thyroid J. 2026;15(4):ETJ260011. [doi:10.1530/ETJ-26-0011](https://doi.org/10.1530/ETJ-26-0011).
