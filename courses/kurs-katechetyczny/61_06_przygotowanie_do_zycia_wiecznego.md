@@ -48,6 +48,32 @@ Ocena obejmuje poprawność dwóch rozróżnień sakramentalnych, weryfikację �
 
 [Interaktywny H5P do pilotażu](h5p/61_06_mapa_przygotowania_do_zycia_wiecznego.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabele §§2 i 5. Nie przedstawia obrzędów, nie symuluje sakramentu i nie ocenia stanu duchowego. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle.
 
+## 7. Pracownia C — troska o człowieka i odrębne zadania opieki
+
+W [KKK 2276–2279](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html) [6] katolickie nauczanie podkreśla powinność troski o osoby słabe i chore. Rozróżnia moralną ocenę zamierzonego powodowania śmierci od decyzji dotyczących proporcjonalności postępowania medycznego; podkreśla też wartość opieki paliatywnej. Nie jest to kompetencja katechety do wskazywania, jak leczyć konkretną osobę lub kiedy zmieniać zakres opieki. W [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_pl.html) [7] troskę o osobę w krytycznej lub końcowej fazie życia ukazano w związku z odpowiedzialnością, współczuciem i obecnością. Nie wolno przekładać tego na obowiązek znoszenia cierpienia bez odpowiedniego wsparcia albo uzależniania pomocy od deklaracji religijnej.
+
+Na papierowych kartach oddziel cztery zakresy: znaczenie teologiczne, zgłoszoną potrzebę osoby, działania właściwego zespołu opieki oraz możliwość kontaktu duszpasterskiego. Człowiek może pragnąć informacji o sakramentach, jednocześnie potrzebując wsparcia w innych dziedzinach. Katechetyczna odpowiedź może pomóc zrozumieć nauczanie, ale nie zastępuje konsultacji medycznej czy decyzji uprawnionego szafarza. Nie rozstrzygamy fikcyjnych przypadków przez ustalanie, jakie leczenie ma być kontynuowane lub zakończone. Nie przypisujemy nikomu winy ani nie przewidujemy przebiegu choroby.
+
+| Karta | Modelowy opis | Kierunek odpowiedzi |
+|---|---|---|
+| ZW7 | W notatce troskę o ulgę w cierpieniu uznano za przeciwieństwo nadziei. | Rozróżnić nadzieję teologiczną i potrzebę właściwej opieki; przeczytać KKK 2279. |
+| ZW8 | Organizator mówi, że katecheta ma podejmować decyzje medyczne w imieniu chorej osoby. | Przywrócić granice kompetencji i odpowiedzialność uprawnionych osób. |
+| ZW9 | Pomoc duchowa ma być oferowana wyłącznie w zamian za publiczne świadectwo. | Poszanować wolność i prywatność; nie warunkować troski deklaracją. |
+
+W kolejnej rundzie grupa zapisuje krótkie neutralne wyjaśnienie pojęcia towarzyszenia. Odróżnia propozycję rozmowy od obowiązku przyjęcia propozycji oraz od rzeczywiście udzielonej pomocy. W sytuacji faktycznego zagrożenia nie czeka się na rozmowę duszpasterską, aby uzyskać odpowiednią pilną pomoc.
+
+## 8. Pracownia D — troska o bliskich i osoby towarzyszące
+
+[Franciszek, audiencja generalna z 9 lutego 2022 r.](https://www.vatican.va/content/francesco/pl/audiences/2022/documents/20220209-udienza-generale.html) [8] wiąże chrześcijańską nadzieję w perspektywie śmierci z troską i szacunkiem dla osób umierających. [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_en.html) [9], w wersji angielskiej, przypomina także o potrzebie wsparcia ludzi sprawujących opiekę. W ramach kursu nie prowadzimy terapii żałoby ani rozmów z rzeczywistymi rodzinami. Uczymy się redagować materiał szanujący osobę i rozpoznawać granice własnego zadania.
+
+| Karta | Modelowy opis | Rozwiązanie |
+|---|---|---|
+| ZW10 | Program spotkania wymaga publicznego opisu śmierci bliskiego. | Zaproponować neutralną analizę fikcyjnego tekstu, bez utraty punktów. |
+| ZW11 | Fikcyjna osoba towarzysząca potrzebuje odrębnej pomocy. | Nie utożsamiać jej potrzeb z potrzebami osoby chorej; wskazać możliwość odpowiedniego wsparcia. |
+| ZW12 | W opisie projektu zaplanowano kontakt duszpasterski, ale nie ustalono preferencji osoby. | Nie uznawać zgody za domyślną; szanować wolę i prywatność. |
+
+Kryteria oceny: prawidłowe rozróżnienia na podstawie źródeł, język bez przymusu, poszanowanie roli zespołu oraz prawdziwy opis tego, co potwierdzono. Uczestnik może wykonać pracę indywidualnie, w swoim tempie, bez dzielenia się osobistym doświadczeniem. Chronimy jego prawo do odmowy udziału w zadaniu wymagającym prywatnych wyznań. Animowany H5P pozostaje powtórzeniem pojęć §§1–6, a nowe karty służą osobnej pracy źródłowej.
+
 ## Źródła
 
 1. KKK. [Dying in Christ Jesus](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_11/ii_dying_in_christ_jesus.html), 1005–1014, EN.
@@ -56,4 +82,9 @@ Ocena obejmuje poprawność dwóch rozróżnień sakramentalnych, weryfikację �
 4. KKK. [Viaticum](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/v_viaticum_the_last_sacrament_of_the_christian.index.html), 1524–1525, EN.
 5. WHO. [Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care), EN.
 
-Dostęp 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja teologiczna i test Moodle otwarte.
+6. KKK. [Respect for Human Life](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html), 2276–2279, EN.
+7. Kongregacja Nauki Wiary. [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_pl.html), 14.07.2020, PL.
+8. Franciszek. [Św. Józef — patron dobrej śmierci](https://www.vatican.va/content/francesco/pl/audiences/2022/documents/20220209-udienza-generale.html), 9.02.2022, PL.
+9. Kongregacja Nauki Wiary. [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_en.html), 14.07.2020, EN.
+
+Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja teologiczna i test Moodle otwarte.
