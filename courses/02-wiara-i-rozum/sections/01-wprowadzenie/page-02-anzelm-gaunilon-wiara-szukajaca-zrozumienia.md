@@ -167,3 +167,95 @@ Rubryka nie zmienia ocen Moodle ani nie ocenia wiary uczestnika.
 Adresy i publiczne opisy sprawdzono 25.12.2026. Nie poświadczamy obejrzenia filmów ani pełnej dostępności odtwarzania. Rosyjskie i słowackie materiały wymagają osobnej weryfikacji. Nie kopiujemy przekładów ani nagrań. Wszystkie zadania mają alternatywę tekstową wykorzystującą niniejszą stronę.
 
 **Wniosek:** historia wiary i rozumu obejmuje nie tylko poszukiwanie argumentów, lecz także ich krytyczną analizę, odpowiedź na zarzuty i uczciwe wyznaczanie granic wniosków.
+
+## 10. 🧩 Pracownia rozszerzona: możliwość, konieczność i zakres założenia
+
+**Czas:** 110 minut, z czego 80 minut praktyki. Dotychczasowa lekcja przedstawiła argument z rozdziałów II–III *Proslogionu* i kontrargumentację Gaunilona. Teraz skupiamy się na odrębnej kompetencji: odróżnieniu twierdzenia o tym, co jest konieczne według określonych założeń, od twierdzenia o tym, co faktycznie istnieje. Nie przypisujemy Anzelmowi współczesnej formalizacji modalnej. Wszystkie tabele poniżej są konstrukcjami dydaktycznymi, nie rzeczywistymi światami ani dowodami istnienia lub nieistnienia Boga.
+
+### 10.1. Dwie lektury i jedna ważna ostrożność
+
+W rozdziale III *Proslogionu* Anzelm rozwija myśl o czymś, czego nie można pojmować jako nieistniejącego. W rozdziale IV podejmuje trudność związaną z możliwością wypowiedzenia zaprzeczenia, rozróżniając rozumienie wypowiadanych słów i pojęcie samego przedmiotu. W oficjalnej edycji źródłowej udostępnionej przez Fordham University można odnaleźć te dwa kolejne argumentacyjne kroki. Nie wynika z nich, że sam fakt wyobrażenia czegokolwiek jest dowodem jego rzeczywistej obecności. Rozumowanie Anzelma dotyczy określonej koncepcji Boga; odpowiedzialna rekonstrukcja wymaga wskazania, jaką rolę pełni pojęcie tego, ponad co nic większego nie można pomyśleć. 
+
+Współczesny język logiczny często odróżnia możliwe, faktyczne i konieczne. Dla tej pracowni przyjmijmy skończony model czterech kart scenariuszy, z których jedna jest umownie oznaczona jako aktualna. Zdanie P jest prawdziwe w karcie, jeśli w jej opisie zapisano P. „Możliwe w modelu” znaczy: jest prawdziwe na co najmniej jednej dopuszczonej karcie. „Konieczne w modelu” znaczy: jest prawdziwe na każdej dopuszczonej karcie. Prawdziwość aktualna dotyczy jednej wybranej karty. Ograniczony zestaw kart nie jest zbiorem wszystkich metafizycznie możliwych światów. To tylko pomoc do czytania zakresu kwantyfikacji. Nie rozstrzyga też, czy dany przedmiot jest logicznie możliwy poza tym modelem.
+
+| Rodzaj twierdzenia | Znaczenie w grze |
+|---|---|
+| P aktualne | P zapisano na wyróżnionej karcie |
+| P możliwe | Przynajmniej jedna dopuszczona karta zawiera P |
+| P konieczne | Wszystkie dopuszczone karty zawierają P |
+| P niemożliwe | Żadna dopuszczona karta nie zawiera P |
+
+Ważne jest rozróżnienie konieczności zdania warunkowego od konieczności jego następstwa. Jeśli na każdej karcie zachodzi „jeżeli M, to N”, nie wynika z tego, że na każdej karcie zachodzi N. Możliwe jest bowiem, że M nie zachodzi. Jeżeli dodatkowo M jest konieczne w tym modelu, wtedy N jest konieczne. Jeżeli M jest prawdziwe tylko na aktualnej karcie, to N można stwierdzić na aktualnej karcie, ale nie automatycznie we wszystkich. To różnica między zakresem całej reguły i zakresem jej poszczególnych członów.
+
+### 10.2. 🧪 Rozwiązany przykład: katalog fikcyjnej wystawy
+
+Na potrzeby modelu przyjmujemy cztery możliwe karty fikcyjnej galerii. M oznacza, że w wykazie pojawia się papierowy model „Most”, N że wykaz zawiera odpowiadający mu numer. Karta W2 jest aktualna wyłącznie w ramach gry.
+
+| Karta | M | N | M→N |
+|---|---|---|---|
+| W1 | tak | tak | prawda |
+| W2 aktualna | tak | tak | prawda |
+| W3 | nie | tak | prawda |
+| W4 | nie | nie | prawda |
+
+Reguła M→N jest prawdziwa na wszystkich czterech kartach. M i N są zarazem prawdziwe na W2. Nie są jednak konieczne, bo W4 jest dopuszczoną kartą z obiema odpowiedziami „nie”. Gdyby ktoś dopisał „N musi istnieć, ponieważ reguła M→N jest konieczna”, myliłby konieczność warunku z koniecznością następstwa. Mógłby natomiast poprawnie powiedzieć: „W modelu zawsze wtedy, gdy jest M, jest N; na aktualnej karcie rzeczywiście jest M, więc jest również N”. To nie jest twierdzenie o faktycznej galerii; wszystkie symbole należą do fikcyjnego zadania.
+
+W odmianie gry organizator zakazuje kart bez M. Pozostają W1 oraz W2. Teraz M i N są konieczne w zmniejszonym zbiorze dlatego, że zmienił się zbiór dopuszczonych scenariuszy. Warto zapytać, czy dodatkowy warunek został uzasadniony, czy jedynie zadeklarowany. W logice argumentacji warunkowe rozstrzygnięcie może być poprawne nawet wtedy, gdy nie ustalono zasadności dodatkowej przesłanki. Nie wolno przenosić wyniku z zawężonego modelu na wszystkie metafizycznie możliwe sytuacje bez odrębnego argumentu.
+
+### 10.3. ✍️ Pracownia A: podaj zakres sądu (25 min)
+
+Względem pełnego zbioru W1–W4 rozstrzygnij, czy M, N oraz M→N są aktualne, możliwe i konieczne. Następnie sprawdź, czy możliwe jest zaprzeczenie N i czy możliwe jest jednoczesne M oraz nie-N. Nie dodawaj nowej karty ani nie zmieniaj statusu W2.
+
+**Klucz:** M i N są aktualne oraz możliwe, ale nie konieczne. M→N jest aktualne, możliwe i konieczne w modelu. Zaprzeczenie N jest możliwe dzięki W4; koniunkcja M i nie-N jest niemożliwa w tym zbiorze, ponieważ żadna karta jej nie spełnia. Z faktu, że ¬N jest możliwe, nie wynika, że możliwe jest M i ¬N razem. W tym ćwiczeniu nie wystarczy wskazać karty z M i osobnej karty z ¬N, ponieważ koniunkcja wymaga tej samej karty.
+
+### 10.4. ✍️ Pracownia B: sprawdź nieuwzględnioną przesłankę (25 min)
+
+Fikcyjny seminarzysta twierdzi, że „w każdym dopuszczonym wykazie, jeśli występuje Most, znajduje się również jego numer. A zatem numer Mostu istnieje koniecznie”. Dopisz brakującą przesłankę, która uczyniłaby to rozumowanie poprawnym w tym modelu. Następnie przedstaw kontrprzykład z oryginalnego zbioru oraz skorygowany wniosek warunkowy. 
+
+**Klucz:** potrzeba przesłanki „Most występuje w każdym dopuszczonym wykazie”. W4 pokazuje, że nie zachodzi ona w pełnym zbiorze. Skorygowany wniosek: przy koniecznej regule M→N i koniecznym M, N jest konieczne; bez drugiej przesłanki konieczny jest tylko warunek. Nie wolno uznać samej możliwości M za równoważną jego konieczności. Wyjaśnienie to nie rozstrzyga argumentu Anzelma, lecz ujawnia jeden możliwy błąd w próbach rekonstrukcji argumentów o konieczności.
+
+### 10.5. ✍️ Pracownia C: uczciwa lektura źródła (30 min)
+
+Przeczytaj opis rozdziałów III i IV *Proslogionu* pod wskazanym linkiem. Zapisz dwa zdania: pierwsze o pytaniu Anzelma o szczególny sposób istnienia tego, co najwyższe; drugie o tym, czego nie można automatycznie wydedukować z samego potocznego wyobrażenia. Podaj, jaki dodatkowy krok wymagałby uzasadnienia przy przejściu od rozumienia pojęcia do jego rzeczywistego odniesienia. Następnie odróżnij własną formalizację od historycznego tekstu. 
+
+**Klucz modelowy:** rozdział III rozwija argument dotyczący tego, czego nie można pojmować jako nieistniejące; rozdział IV odnosi się do różnicy między wypowiadaniem słów a rozumieniem przedmiotu. Samo zaznajomienie z wyrażeniem nie rozstrzyga automatycznie istnienia rzeczy opisywanej. Współczesna tabela scenariuszy to przykład zakresu zdań modalnych, nie metoda zapisana przez Anzelma. Wskazanie trudności nie jest automatycznie pełną refutacją ani dowodem doktrynalnego błędu. Katolickie nauczanie o możliwości poznawania Boga rozumem, przedstawione m.in. w KKK 31–35, nie ustanawia przy tym obowiązku akceptacji każdej rekonstrukcji konkretnego argumentu filozoficznego.
+
+Rubryka formacyjna: 3 pkt za poprawne trzy zakresy sądu, 3 za kontrprzykład, 3 za brakującą przesłankę i wniosek warunkowy, 3 za historyczną rzetelność i odróżnienie autorskiego modelu od doktryny. Nie ocenia się osobistych przekonań.
+
+### 10.6. 🗺️ Infografika i H5P
+
+![Cztery karty modelu i zakres konieczności reguły.](anzelm-karty-mozliwosc-koniecznosc.svg)
+
+*Diagram autorski, statyczny.* Alternatywa: W1/W2 zawierają M,N, W3 tylko N, W4 żadnego. Reguła M→N obowiązuje we wszystkich, ale N nie obowiązuje w W4.
+
+```mermaid
+flowchart LR
+ A["Reguła M→N na wszystkich kartach"] --> B{"M na wszystkich?"}
+ B -->|Tak| C["N na wszystkich"]
+ B -->|Nie| D["Sprawdź zakres N"]
+ D --> E["W4: brak M i N"]
+```
+
+H5P **NIEOPERACYJNA SPECYFIKACJA**: brak potwierdzonego bogatego lokalnego pakietu w sekcji 01. Autorska grafika jest rzeczywista i statyczna. Projekt interakcji przewiduje cztery fazy odkrywania kart, nawigację ręczną, bez wymogu animacji lub dźwięku.
+
+| Faza | Działanie | Feedback |
+|---|---|---|
+| 1 | Wybierz aktualną kartę | W2 zgodnie z regułą gry, nie twierdzenie o świecie realnym |
+| 2 | Oznacz karty zawierające N | W1/W2/W3, W4 jej nie zawiera |
+| 3 | Wybierz, czy warunek M→N jest konieczny | Tak w czterech kartach; nie-N istnieje tylko przy nie-M |
+| 4 | Rozważ, czy N jest konieczne | Nie: W4 jest kontrprzykładem |
+| 5 | Dopisz brakującą przesłankę | M konieczne, nie jedynie możliwe |
+| 6 | Porównaj własny podpis z kluczem | Zaznacz różnicę między modelem a historycznym tekstem |
+
+Pełne odpowiedniki można rozwiązać tekstowo, przyciski dalej/wróć oraz alternatywa klawiaturowa pozostają wymaganiami projektu. Nie wygenerowano działającego H5P ani animowanego pliku.
+
+### 10.7. 🌍 Źródła i materiały
+
+- Anzelm, *Proslogion*, rozdz. III–IV, [Fordham Medieval Sourcebook](https://sourcebooks.web.fordham.edu/basis/anselm-proslogium.asp), publiczny tekst źródłowy, EN, dzieło XI w. Link bez kopiowania przekładu.
+- [Chinese University of Hong Kong, Anselm – Proslogion 3 and 4](https://www.cuhk.edu.hk/crs/tobias/primary_docs_ch13.html), HK, EN, źródło akademickie; data strony niepotwierdzona.
+- [KKK 31–35 – drogi prowadzące do poznania Boga](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_one/ii_ways_of_coming_to_know_god.html), oficjalny tekst katolicki, EN; odróżniony od autorskiej pracowni.
+- [Why Study the Proslogion of St Anselm with Karen Kilby](https://www.youtube.com/watch?v=HmDtGihlln0), Karen Kilby i Tom O’Loughlin, UK/EN, dokładna data publikacji niepotwierdzona. Pytanie: dlaczego interpretacji historycznego dzieła nie należy redukować do jednego formalnego schematu?
+- [Anselm of Canterbury, the Proslogion, ch. 2–4](https://www.youtube.com/watch?v=lklrRKxmXG0), materiał akademicki z zajęć Marist College, USA/EN, semestr jesienny 2011; data publikacji niepotwierdzona. Pytanie: które rozdziały mają różne funkcje?
+- [Dowód ontologiczny Anzelma z Canterbury](https://zpe.gov.pl/b/dowod-ontologiczny-anzelma-z-canterbury/PJn64E6t4), ZPE/Englishsquare, PL, publiczny pakiet dydaktyczny ze schematem, data niepotwierdzona. Porównaj kontekst wiary i rekonstrukcji argumentu.
+
+Publiczne adresy i opisy sprawdzono 26.12.2026; nagrań nie odtwarzano, prawa ponownego użycia niepotwierdzone, tylko linki. Tekst wymaga recenzji historyczno-filozoficznej i teologicznej.
