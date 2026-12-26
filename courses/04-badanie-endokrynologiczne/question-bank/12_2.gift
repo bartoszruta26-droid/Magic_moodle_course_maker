@@ -1,0 +1,71 @@
+::ENDO_12_02_SKLAD_01::Co oznacza udział A w rozłącznych klasach {
+=Ilość A podzieloną przez M#Udział jest ilorazem składnika i całości
+~Ilość A dodaną do M#Suma nie jest udziałem
+~Masę M bez A#To inna ilość
+}
+
+::ENDO_12_02_SKLAD_02::Jak zmieniają się udziały po podwojeniu wszystkich klas {
+=Nie zmieniają się#Licznik i mianownik rosną tym samym współczynnikiem
+~Podwajają się#Podwaja się ilość a nie proporcja
+~Maleją dwa razy#Iloraz pozostaje
+}
+
+::ENDO_12_02_SKLAD_03::K1 ma A12 i M60. Ile A na sto {
+=20#12 podzielone przez 60 razy 100 daje 20
+~12#To ilość A
+~60#To masa całkowita
+}
+
+::ENDO_12_02_SKLAD_04::K3 ma A12 i M40. Jak zmienił się A względem K1 {
+=Udział wzrósł a ilość bez zmian#Zmiana M zmienia udział
+~Ilość A wzrosła#A nadal wynosi 12
+~Udział pozostał ten sam#Udział wynosi 30 zamiast 20
+}
+
+::ENDO_12_02_SKLAD_05::W1 M40 A8 i W2 M160 A64. Udział A w ich sumie {
+=36 procent#72 dzielimy przez 200
+~30 procent#To średnia nieważona etykiet
+~72 procent#To ilość A w jednostkach
+}
+
+::ENDO_12_02_SKLAD_06::Kiedy zwykła średnia udziałów dwóch woreczków zawsze odpowiada składowi ich sumy {
+=Gdy masy są jednakowe i zasoby rozłączne#Wagi mas są wtedy równe
+~Gdy jeden woreczek jest większy#Różne masy wymagają ważenia
+~Gdy udziały są nieznane#Brak danych nie pozwala liczyć
+}
+
+::ENDO_12_02_SKLAD_07::R1 A30 B20 C25. Jaki jest stosunek A do B {
+=3 do 2#30 do 20 skraca się do 3 do 2
+~2 do 3#Odwrócono stosunek
+~40 do 100#To inna podstawa
+}
+
+::ENDO_12_02_SKLAD_08::Z całego Z 80 jednostek wyłączono w wydruku klasę D o ilości 8. Suma pozostałych udziałów całej M {
+=90 procent#8 z 80 to 10 procent niepokazane
+~100 procent#Udziały odnoszą się do całej M
+~8 procent#To ilość nie udział
+}
+
+::ENDO_12_02_SKLAD_09::Gdy A16 B24 C32 po wyłączeniu D jaka jest nowa podstawa {
+=72#Sumujemy trzy pozostawione klasy
+~80#To stara podstawa
+~100#To skala procentowa
+}
+
+::ENDO_12_02_SKLAD_10::D jest podklasą C i C już ją obejmuje. Czy można dodać D jako rozłączną klasę {
+=Nie#Powstałoby podwójne zliczenie
+~Tak zawsze#Klasy nie są rozłączne
+~Tak gdy D jest mniejsze od C#Wielkość podklasy nie usuwa nakładania
+}
+
+::ENDO_12_02_SKLAD_11::E1 ma M120 i A20 procent. Ile A {
+=24#0,2 razy 120 daje 24
+~20#To udział na sto
+~120#To cała masa
+}
+
+::ENDO_12_02_SKLAD_12::E4 ma M120 A24 B36 i nieznane C oraz D. Co wiadomo {
+=C i D sumują się do 60#Pozostała suma jest określona lecz podział nie
+~C zawsze wynosi 60#D może być niezerowe
+~D zawsze wynosi zero#Brak danych nie oznacza zera
+}
