@@ -89,3 +89,126 @@ Obserwator ocenia sześć umiejętności od 0 do 2 punktów: zgoda i prywatnoś�
 4. National Institute for Health and Care Excellence. Cirrhosis in over 16s: assessment and management. NG50 [Internet]. Aktualizacja 8 IX 2023 [cyt. 24 XII 2026]. Dostępne: https://www.nice.org.uk/guidance/NG50/chapter/Recommendations
 
 Status: pierwsze opracowanie praktyczne podrozdziału 55.1. Do niezależnej recenzji klinicznej i próbnego importu Moodle.
+
+
+## 10. 🧭 Pracownia IBD: dostęp do toalety i uczestnictwo w pracy lub edukacji
+
+### 10.1. Dostępność nominalna a rzeczywista
+
+W opiece wspierającej osoby z nieswoistymi chorobami zapalnymi jelit jednym z ważnych tematów może być dostęp do toalety, możliwość przerwy oraz uczestnictwo w zwykłych zajęciach. Potrzeba wsparcia nie musi wynikać z widocznej zmiany wyglądu ani z pojedynczego wyniku medycznego. Organizacje pacjenckie Crohn's & Colitis UK oraz Crohn's & Colitis Foundation opisują znaczenie dostosowanego środowiska pracy, w tym dostępności sanitariatów i elastyczności organizacyjnej. Są to użyteczne materiały do refleksji nad barierami, lecz ich opisy praw i obowiązków odnoszą się do odpowiednich jurysdykcji. Nie należy przenosić ich automatycznie na polskie prawo pracy ani wydawać zapewnień o konkretnych uprawnieniach.
+
+W tej pracowni nie zbieramy informacji o rzeczywistych zwyczajach toaletowych, nie prosimy uczestników o dane intymne, nie analizujemy objawów ani nie ustalamy wielkości lub częstości przerw na podstawie diagnozy. Nie zalecamy ograniczenia jedzenia lub picia, nie tworzymy planu terapii, nie oceniamy rzeczywistych tras ani potrzeby medycznej. Kody i bloki czasu służą wyłącznie modelowi organizacyjnemu. Ich długość jest umowna, nie stanowi zalecenia dotyczącego oczekiwania na dostęp do toalety. W przypadku rzeczywistego pogorszenia potrzebna jest właściwa opieka, nie przeprowadzanie zajęć.
+
+Dostępność można opisać na kilku odrębnych osiach:
+
+| Oś | Przykład w fikcyjnym modelu | Ryzyko błędnego wniosku |
+|---|---|---|
+| Istnienie miejsca | Sanitariat znajduje się na planie budynku | Istnienie utożsamione z dostępnością |
+| Dostęp w czasie | Otwarcie potwierdzono w określonym bloku | Jedna godzina rozciągnięta na cały dzień |
+| Możliwość wejścia | Reguła dostępu jest znana i uzgodniona | Zakładanie, że zamknięte drzwi zawsze można otworzyć |
+| Prywatność | Potwierdzono możliwość samodzielnego korzystania | Utożsamianie dostępności miejsca z poszanowaniem prywatności |
+| Organizacja zajęć | Możliwe jest opuszczenie stanowiska lub sali bez konfliktu z uzgodnionymi zasadami | Wnioskowanie, że bliska toaleta sama usuwa barierę organizacyjną |
+| Preferencja | Osoba wyraziła preferowany wariant | Przypisanie jej zgody na wszystkie inne warianty |
+
+Posiadanie toalety w budynku nie wystarcza do stwierdzenia, że środowisko jest dostępne w każdym momencie. Z drugiej strony brak potwierdzenia konkretnego warunku nie oznacza, że sanitariat nie istnieje. Zadanie służy wykrywaniu takich różnic bez oceniania osoby, która zgłasza potrzebę. W realnej organizacji zakres dostosowań i odpowiedzialność uzgadniają zainteresowana osoba i właściwe podmioty; kursant nie orzeka o uprawnieniach.
+
+### 10.2. Rozwiązany przykład – trzy miejsca i cztery bloki
+
+W modelowym ośrodku edukacyjnym plan zajęć obejmuje cztery umowne bloki B1–B4. Osoba X wyraziła preferencję korzystania z dostępnego sanitariatu bez konieczności publicznego tłumaczenia powodów i bez ujawniania informacji medycznych. To fikcyjna deklaracja na potrzeby zadania. Na planie znajdują się trzy miejsca T1, T2, T3.
+
+| Blok | T1 | T2 | T3 | Reguła opuszczenia sali |
+|---|---|---|---|---|
+| B1 | Otwarte i dostępne | Zamknięte | Niepotwierdzone | Uzgodniona |
+| B2 | Otwarte i dostępne | Niepotwierdzone | Otwarte i dostępne | Nieuzgodniona |
+| B3 | Zamknięte | Otwarte, warunek wejścia nieustalony | Zamknięte | Uzgodniona |
+| B4 | Niepotwierdzone | Otwarte i dostępne | Zamknięte | Uzgodniona |
+
+Rozwiązanie wymaga rozdzielenia miejsc od warunków uczestnictwa. W B1 istnieje potwierdzona alternatywa T1, a reguła opuszczenia sali została uzgodniona. W B2 istnieją nawet dwa miejsca z potwierdzoną dostępnością wejścia, ale reguła opuszczenia sali pozostaje nieuzgodniona. Nie można zatem wnioskować, że cały zestaw warunków został spełniony. W B3 T2 jest otwarte, lecz nie znamy warunku wejścia, a pozostałe miejsca są zamknięte. W B4 potwierdzono T2 i regułę opuszczenia sali. T1 ma stan niepotwierdzony; nie można dopisać jej ani do miejsc dostępnych, ani zamkniętych.
+
+Na tej podstawie dwa z czterech bloków, B1 i B4, mają potwierdzenie obu warunków modelu: co najmniej jednego dostępnego miejsca i uzgodnionej reguły opuszczenia sali. Rachunek 2/4 = 50% opisuje wyłącznie pokrycie bloków dwoma warunkami organizacyjnymi. Nie jest oceną potrzeb osoby X, miarą aktywności choroby, wskaźnikiem medycznym ani kryterium zdolności do nauki lub pracy. Nie rozstrzyga też prywatności korzystania z sanitariatu, ponieważ tabela nie zawiera takiego pola.
+
+Prowadzący zmienia informację: w B3 potwierdzono wejście do T2, lecz w B4 nieaktualna stała się informacja o jego dostępności. Teraz B1 i B3 spełniają warunki modelu. Odsetek pozostaje identyczny, choć są to inne bloki. Jest to ważna pułapka: nie wolno utożsamiać niezmienionego procentu z niezmienioną organizacją dnia. Konieczne jest ustalenie, które konkretnie sytuacje mają potwierdzoną dostępność. Nie można zalecać „poczekania do następnego bloku”; model nie jest harmonogramem fizjologicznych potrzeb.
+
+Modelowa notatka brzmi: „B1 i B4 mają potwierdzenie obu warunków w pierwszej wersji tabeli. B2 nie ma potwierdzonej reguły opuszczenia sali, B3 nie ma potwierdzonego wejścia do żadnego miejsca. Po zmianie informacji warunki potwierdzono w B1 i B3; udział dwóch bloków nie zmienił się. Jeśli potrzebna jest prywatność, wymaga to odrębnego sprawdzenia. Uzgodnienie powinno respektować preferencję X”. W ćwiczeniu nie wykonuje się żadnego kontaktu z rzeczywistym pracodawcą ani ośrodkiem.
+
+```mermaid
+flowchart TD
+ A[Blok fikcyjnego planu] --> B{Dostępne miejsce potwierdzone?}
+ B -->|Nie lub nie wiadomo| C[Oznacz barierę lub niewiadomą]
+ B -->|Tak| D{Reguła opuszczenia uzgodniona?}
+ D -->|Nie lub nie wiadomo| E[Oznacz barierę organizacyjną]
+ D -->|Tak| F[Potwierdzono dwa warunki modelu]
+ C --> G[Zapisz potrzebę wyjaśnienia]
+ E --> G
+ F --> H[Odrębnie rozważ prywatność i preferencję]
+ G --> H
+```
+
+**Rycina 1.** Autorski schemat dydaktyczny dostępności dwóch warunków: miejsce i organizacja. Alternatywa: najpierw sprawdź stan miejsca; następnie ustalenie dotyczące opuszczenia sali. Brak lub niepewność zapisuje się osobno. Nawet przy dwóch potwierdzonych warunkach pozostają pytania o prywatność i preferencję. Schemat nie stanowi procedury medycznej ani kontroli zachowania osoby.
+
+### 10.3. Rozmowa modelowa – preferencja i nieujawnianie intymnych szczegółów
+
+Dwie osoby w grupie odgrywają role X i koordynatora fikcyjnego szkolenia. Nie deklarują rzeczywistego rozpoznania ani potrzeby. Trzecia osoba notuje jedynie jakość komunikacji.
+
+- X: „Chciałabym móc opuścić salę, gdy będzie mi to potrzebne, bez tłumaczenia tego przy całej grupie”.
+- Koordynator: „Rozumiem preferencję. Sprawdźmy reguły w naszym fikcyjnym planie. W B2 nie mamy potwierdzonej możliwości wyjścia – zapiszę tę niewiadomą”.
+- X: „Nie chcę opowiadać o powodach przed wszystkimi”.
+- Koordynator: „Nie potrzebujemy szczegółów do ćwiczenia. Do ustalenia organizacyjnego wystarczy wskazać potrzebę i preferowany sposób kontaktu”.
+- X: „Czy w każdym bloku jest potwierdzone miejsce?”
+- Koordynator: „Nie, według tabeli B3 wymaga wyjaśnienia warunków wejścia. Nie obiecuję dostępności, której nie potwierdzono”.
+
+W rozmowie nie zapewniono jeszcze rozwiązania wszystkich barier. Uczestnik powinien umieć odróżnić uszanowanie preferencji od uzgodnienia dostosowania i jego faktycznej dostępności. Nie należy sugerować osobie konieczności tłumaczenia się ze wszystkich wyjść ani interpretować niewiedzy o przyczynie jako braku potrzeby.
+
+### 10.4. 🧩 Praca własna i rubryka
+
+Drugi fikcyjny grafik obejmuje pięć bloków. Tabela:
+
+| Blok | Potwierdzone dostępne miejsce | Uzgodnione opuszczenie sali |
+|---|---|---|
+| K1 | Tak | Tak |
+| K2 | Niepotwierdzone | Tak |
+| K3 | Tak | Niepotwierdzone |
+| K4 | Nie, obydwa miejsca zamknięte | Tak |
+| K5 | Tak | Tak |
+
+1. Ile bloków ma jednoczesne potwierdzenie obu warunków? Podaj licznik i mianownik.
+2. Ile ma potwierdzone miejsce niezależnie od reguły wyjścia?
+3. Wyjaśnij różnicę między brakiem danych w K2 a potwierdzonym zamknięciem w K4.
+4. Redaktor chce wpisać „K3 dostępny dla każdej osoby”. Wskaż brakujące przesłanki.
+5. Przygotuj krótką notatkę o stanie organizacji, prywatności i otwartych pytaniach, bez decyzji zdrowotnych.
+
+**Klucz:** dwa bloki z pięciu (K1 i K5) mają oba potwierdzone warunki. Trzy bloki z pięciu mają potwierdzone miejsce. K2 oznacza brak potwierdzenia, K4 potwierdzone zamknięcie. W K3 nie uzgodniono reguły wyjścia; nie dysponujemy także informacjami o wszystkich potrzebach i preferencjach, więc nie da się orzekać o dostępności dla każdej osoby. Notatka: „W dwóch blokach potwierdzono miejsce oraz regułę opuszczenia sali. W K2 potrzebne jest wyjaśnienie stanu miejsca, w K3 reguł organizacyjnych, w K4 dostępnej alternatywy. Potrzeby prywatności rozpatruje się odrębnie i z poszanowaniem preferencji”. 
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Liczby | Oba ułamki prawidłowe | Jeden poprawny | Wynik bez mianownika |
+| Kontekst | Rozdziela dwa warunki | Częściowy opis | Utożsamia warunki |
+| Niepewność | Odróżnia brak danych i zamknięcie | Niepełny opis | Zgaduje stan |
+| Prywatność | Respektuje preferencję | Niejasny zakres | Żąda szczegółów |
+| Wniosek | Nie uogólnia na zdrowie ani prawa | Jedna niejasność | Wniosek kliniczny/prawny |
+| Komunikacja | Notatka zgodna z tabelą | Niepełny zapis | Przypisuje fikcyjne potwierdzenie |
+
+### 10.5. H5P – specyfikacja Single Choice Set (nieoperacyjna)
+
+W sprawdzonym drzewie tego kursu nie potwierdzono biblioteki i wzorcowego pakietu H5P. Nie zweryfikowano manifestu ani zgodności zależności instalacji Moodle. Poniżej podano kompletne własne treści do zweryfikowanego edytora. To specyfikacja i papierowy odpowiednik, nie działający plik .h5p. 
+
+| Pytanie | Trzy opcje | Klucz i informacja zwrotna |
+|---|---|---|
+| W K3 miejsce jest potwierdzone, reguła wyjścia nie. Czy oba warunki spełniono? | Nie potwierdzono obu; tak; miejsce nie istnieje | Pierwsza. To odrębne warunki. |
+| Ile bloków ma oba warunki? | 2/5; 3/5; 5/5 | 2/5, K1 i K5. |
+| K2 niepotwierdzony, K4 zamknięty. Czy to to samo? | Nie; tak; zawsze traktujemy jako otwarte | Nie. Brak danych nie jest potwierdzonym stanem. |
+| Czy podany procent opisuje zdrowie osoby? | Nie; tak; tak, gdy znamy diagnozę | Nie. To miara pokrycia warunków w modelu. |
+| Osoba nie chce ujawniać szczegółów. Co robimy w ćwiczeniu? | Respektujemy preferencję; żądamy historii; odmawiamy całego wsparcia | Respektujemy preferencję. Ćwiczenie wymaga tylko danych fikcyjnych. |
+
+Start: „Wybierz po jednej odpowiedzi. Każda odnosi się do fikcyjnego grafiku. Odpowiedź zwrotna wyjaśni zakres wniosku”. Jeden punkt za poprawną odpowiedź, zero za pozostałe. Ekran końcowy: „Powtórz rozróżnienie miejsca, czasu, reguły i preferencji”. Przed publikacją: sprawdzić wersję biblioteki, manifest i zależności; przejść pięć poprawnych i dziesięć błędnych wyborów; sprawdzić klawiaturę, czytnik i tekstowy odpowiednik, eksport/ponowny import testowy wyłącznie za zgodą. Nie zmieniano formalnych ocen ani Moodle.
+
+### 10.6. 🌍 Źródła i materiały multimedialne
+
+- Crohn's & Colitis UK (Wielka Brytania, EN), [A guide for employers](https://www.crohnsandcolitis.org.uk/employment-a-guide-for-employers) – potrzeba dostępności miejsca i organizacji pracy.
+- Crohn's & Colitis Foundation (USA, EN), [Tips for Requesting IBD Work Accommodations](https://www.crohnscolitisfoundation.org/patientsandcaregivers/managing-the-cost-of-ibd/tips-requesting-ibd-work-accommodations) – przykłady barier. Nie przenosimy przepisów USA/UK na Polskę.
+- Crohn's & Colitis UK, [A guide for employees](https://www.crohnsandcolitis.org.uk/info-support/information-about-crohns-and-colitis/all-information-about-crohns-and-colitis/employment-and-education/employment-a-guide-for-employees), przegląd 01.2026, EN; strona z filmem rozmowy o pracy i IBD. 
+- Crohn's & Colitis UK, [Films for young people](https://www.crohnsandcolitis.org.uk/info-support/information-about-crohns-and-colitis/all-information-about-crohns-and-colitis/children-young-adults-and-students/films-for-young-people), EN, data nieustalona; materiały o edukacji i rozmowie z pracodawcą.
+- Crohn's & Colitis Foundation, [Taking IBD to School](https://www.crohnscolitisfoundation.org/es/node/4886), USA, opis EN mimo wersji adresu ES, język filmu i data nieustalone; strona z filmem, kontekst organizacji szkoły.
+- Crohn's & Colitis UK, [Living with IBD: New videos launched!](https://www.crohnsandcolitis.org.uk/news-stories/news-items/living-with-ibd-new-videos-launched), 22.08.2014, EN; archiwalne materiały o komunikowaniu potrzeb, nie aktualne wskazówki terapeutyczne.
+
+Cztery odsyłacze multimedialne zweryfikowano na poziomie publicznych opisów 26.12.2026, bez odtwarzania i bez potwierdzania licencji na reprodukcję; nie kopiowano grafiki, audio ani muzyki. W tym przebiegu nie potwierdzono właściwych filmów PL/CZ/SK/RU/ZH/JA o tej szczególnej tematyce. Nie zastępujemy ich przypadkowymi reklamami. Całe zadanie dostępne bez wideo. Konieczna niezależna recenzja kliniczna i dydaktyczna.
