@@ -300,6 +300,172 @@ Niespójność nie jest powodem do arbitralnego odrzucenia jednego wyniku. Nale�
 | Farmakoterapia | Nazwa, dawka, droga, czas, adherencja | Niepełna lista, leki bez recepty, preparaty nieznanego składu |
 | Dokumenty zewnętrzne | Autor, data, źródło i kompletność | Brak oryginału, nieczytelność, brak jednostek lub kontekstu |
 
+
+#### 5.6.1. 🧩 Macierz pochodzenia informacji: od korekty źródła do zakresu ponownego przeglądu
+
+**Cel:** uczestnik potrafi odtworzyć zależności między źródłem, wyprowadzonym zdaniem i późniejszym podsumowaniem. Potrafi wskazać, które fragmenty podsumowania zależą od skorygowanego pola, a które pochodzą z odrębnych źródeł. Odróżnia oznaczenie potrzeby ponownego przeglądu od automatycznej zmiany wniosku. W każdej pracowni używamy wyłącznie statycznych, wymyślonych kart archiwum papierowych reprodukcji: litery i liczby oznaczają wzory i identyfikatory, nie dane zdrowotne, stężenia, wartości referencyjne ani klasyfikacje kliniczne. Nie przeprowadzamy badań, nie odczytujemy rzeczywistych dokumentów medycznych, nie rozpoznajemy chorób ani nie ustalamy decyzji o leczeniu i konsultacjach. Ćwiczenie dotyczy tylko śladu informacji i jego logicznych ograniczeń.
+
+##### 1. Teoria: dokument to nie zawsze jednostka wnioskowania
+
+W poprzedniej części rozdziału macierz korelacji przedstawia różne klasy źródeł i ich ograniczenia. Aby dobrze udokumentować wypowiedź, czasami potrzeba wskazania konkretnego pola, nie tylko tytułu dokumentu. Jeden dokument może zawierać wiele danych, a każde z nich może mieć inne pochodzenie. Dwuzdaniowe podsumowanie może w pierwszym zdaniu korzystać z jednego źródła, w drugim z innego. Przy korekcie jednego pola nie należy automatycznie uznawać wszystkich zdań za zmienione, ani wszystkich za nadal aktualne bez sprawdzenia zakresu ich zależności.
+
+Ślad pochodzenia informacji (ang. *provenance*) opisuje między innymi, z czego pochodzi dany zapis, za pośrednictwem jakiego działania został utworzony i kto odpowiadał za jego sporządzenie. W3C w *PROV Model Primer* przedstawia ogólne pojęcia obiektu informacyjnego, działania i sprawcy oraz relację wyprowadzenia jednego obiektu z innego. W dokumentacji dydaktycznej używamy tylko tej idei, bez implementowania standardu informatycznego. HL7 w opisie FHIR Provenance podkreśla rolę pochodzenia, identyfikacji i wersji informacji. Nie jest to przepis prawa dotyczący polskiej dokumentacji; tabela poniżej stanowi autorski model papierowy, a nie formularz szpitalny lub konfigurację systemu.
+
+Warto odróżnić cztery typy relacji, które w prostym streszczeniu bywają spłaszczane:
+
+- **Przytoczenie:** zdanie przepisano z określonego pola konkretnej wersji źródła.
+- **Przekształcenie:** zdanie powstało przez umowne obliczenie, połączenie lub inne opracowanie danych.
+- **Kontekst:** źródło opisuje warunki, znaczenie lub zakres informacji, ale samo nie podaje ocenianej wartości.
+- **Wniosek:** zdanie jest interpretacją autora, a nie dosłowną treścią źródła.
+
+Nie wszystkie odsyłacze mają jednakową funkcję. Link do dokumentu nie dowodzi, że każde zdanie z niego pochodzi. Dwa podsumowania mogą z kolei mieć niezależnych autorów, lecz korzystać z tego samego pierwotnego pola. Ich zgodność nie musi wtedy stanowić dwóch niezależnych obserwacji. Ważny jest łańcuch pochodzenia, a nie liczba dokumentów. Analogicznie, jeżeli jedno źródło się zmieni, przegląd dotyczy twierdzeń korzystających właśnie z tego pola. Twierdzenia oparte wyłącznie na innych danych nie stają się automatycznie nieprawdziwe.
+
+W pracowni „do przeglądu” oznacza, że istnieje jawna zależność od zmienionej informacji, albo że brakuje możliwości zweryfikowania jej zakresu. Nie oznacza automatycznie „błędne”. Wniosek oparty na kilku przesłankach może pozostać aktualny po zmianie jednej, jeśli inne wciąż go uzasadniają. Może też wymagać całkowitej zmiany. Odpowiada za to ponowna ocena uzasadnienia, nie sam algorytm wskazywania zależności. W tym rozdziale nie udzielamy żadnych zaleceń klinicznych; ćwiczenie kończy się neutralnym oznaczeniem zakresu logicznego przeglądu.
+
+| Typ zapisu | Pytanie kontrolne | Przykład w archiwum |
+|---|---|---|
+| Źródło pole W | Jaki dokument i jaka wersja? | R1.v1, pole W = 4 |
+| Kopia pola | Czy to nowa obserwacja czy powtórzenie istniejącego zapisu? | T1 przepisuje W |
+| Przekształcenie | Z jakich pól je wyprowadzono? | T2 dodaje W i Z |
+| Wniosek interpretacyjny | Jaką regułę przyjął autor? | T3 opisuje T2 według umownej legendy |
+| Korekta | Które pole zmienia i czego dotyczy relacja wersji? | R1.v2 poprawia W |
+| Status przeglądu | Czy zależność dotyczy właśnie zmienionego pola? | T1 i T2 wymagają porównania |
+
+##### 2. Pracownia A: jeden dokument, dwa niezależne pola
+
+Fikcyjna pracownia przygotowuje katalog kart geometrycznych. Źródło A w wersji A.v1 zawiera informacje dotyczące karty P7: pole X = 4, pole Y = 6. Źródło B.v1 dotyczy tej samej karty i zawiera umowny identyfikator wzoru Z = 9. Prowadzący przygotował cztery papierowe podsumowania:
+
+| Podsumowanie | Treść | Dokładne pochodzenie |
+|---|---|---|
+| S1 | X wynosi 4 | A.v1/X |
+| S2 | Y wynosi 6 | A.v1/Y |
+| S3 | Suma X i Y wynosi 10 | A.v1/X oraz A.v1/Y |
+| S4 | Identyfikator wzoru Z wynosi 9 | B.v1/Z |
+
+Po zakończeniu redakcji A.v2 wprost koryguje pole X z 4 na 5, potwierdzając, że Y nie zmieniono. B.v1 pozostaje bez zmian. Uczestnik ma wskazać podsumowania wymagające przeglądu, nie przepisywać całego katalogu.
+
+**Rozwiązanie krok po kroku.** Najpierw ustalamy, jakie pole zmieniono: X w źródle A. Następnie sięgamy do kolumny pochodzenia. S1 korzysta z X bezpośrednio, więc wymaga ponownego odczytu. S3 korzysta z X oraz Y, a więc także od niego zależy. S2 korzysta tylko z Y, którego nie zmieniono. S4 korzysta z B, którego korekta nie dotyczy. To, że S1 i S2 zostały przygotowane z tego samego dokumentu A, nie oznacza identycznej zależności od każdego pola.
+
+W kolejnym etapie przeliczamy umowną sumę, ale tylko w zamkniętym modelu papierowym. Poprawiona wartość X wynosi 5, a Y pozostaje 6. Nowa suma to 11. Zapis S3.v1 „suma wynosi 10” zachowujemy jako rezultat wcześniejszej wersji, natomiast S3.v2 odsyła do A.v2/X i A.v2/Y. Zmiana tekstu bez zachowania relacji źródłowych utrudniłaby odtworzenie, dlaczego wcześniej pojawiła się inna liczba.
+
+| Podsumowanie | Czy wymaga ponownego odczytu w tym modelu? | Powód |
+|---|---|---|
+| S1 | Tak | Pole X zmieniono bezpośrednio |
+| S2 | Nie na podstawie tej korekty | Y potwierdzono bez zmian |
+| S3 | Tak | Suma zależy od X |
+| S4 | Nie na podstawie tej korekty | Inne źródło i pole |
+
+Nie oznacza to, że S2 i S4 są w pełni prawdziwe we wszystkich aspektach. Jedynie korekta X nie stanowi dowodu, że ich zapis wymaga zmiany. Wyrażenie „nie dotyczy tej korekty” ma węższy zakres niż „sprawdzono wszystko”. Jest to istotna różnica między oceną konkretnego wpływu i ogólnym potwierdzeniem jakości.
+
+##### 3. Pracownia B: zależność pośrednia i odsyłacze wieloźródłowe
+
+Druga pracownia ma dwie papierowe mapy wzoru. M1 zawiera pole A, M2 pole B. Redaktor przygotowuje kartę R, w której powtarza pole A, następnie kartę T, w której opisuje R oraz B. Na końcu powstaje streszczenie K, które korzysta z T, i karta niezależna N oparta wyłącznie na M2.
+
+~~~mermaid
+flowchart TD
+ M1["M1: pole A"] --> R["R: przytoczenie A"]
+ M2["M2: pole B"] --> T["T: podsumowanie R i B"]
+ R --> T
+ T --> K["K: streszczenie T"]
+ M2 --> N["N: opis B"]
+~~~
+
+**Opis alternatywny własnego diagramu:** M1 zasila bezpośrednio R. R i M2 są podstawą T, które następnie zasila K. M2 niezależnie zasila N. Jeżeli zmieniono pole A w M1, jego zależność prowadzi przez R do T, następnie do K; nie prowadzi do N. Strzałki oznaczają jawnie zadeklarowane pochodzenie informacji, nie związki mechanistyczne ani przyczynowe dotyczące zdrowia.
+
+Rozwiązanie: przy korekcie A w M1 trzeba oznaczyć do przeglądu R, T i K. T jest zależne od A pośrednio przez R, a K przez T. Gdybyśmy sprawdzili tylko odwołania bezpośrednie, znaleźlibyśmy jedynie R. Gdybyśmy sprawdzili wszystkie dokumenty w archiwum bez rozróżnienia, uwzględnilibyśmy także N, którego treść w tym modelu nie korzysta z A. Ślad pochodzenia pozwala określić właściwy zakres pytania.
+
+Przy korekcie B w M2 przegląd dotyczy T i K, ale także N. R nie korzysta z B. Dwie różne korekty mogą mieć część wspólnych dokumentów wynikowych, lecz nie należy z tego wnosić, że zasięg obu jest identyczny. T może zawierać elementy związane osobno z A i B; po ustaleniu zależności na poziomie dokumentu warto doprecyzować, których zdań w T dotyczy każda zmiana.
+
+Zadanie uzupełniające: do diagramu dodano kartę Q, która zawiera listę istniejących rekordów: „M1, M2, R, T, K, N”. Czy sama obecność nazw w Q stanowi dowód, że Q zawiera merytoryczne wnioski z M1? Nie. Q informuje o istnieniu rekordów. Zmiana treści A nie musi zmieniać tej listy. Zależność od istnienia identyfikatora różni się od zależności od jego wartości. Jeżeli M1 nie został usunięty ani nie zmieniono jego identyfikatora, lista może pozostać identyczna. Treść związku musi być opisana, nie tylko przedstawiona kreską.
+
+#### 4. Pracownia C: wiele źródeł, jeden wniosek — korekta nie przesądza wyniku
+
+Fikcyjny formularz klasyfikacji papierowego plakatu zawiera dwie osobne karty pochodzenia. W1 stwierdza, że plakat ma ramę E; W2 opisuje liczbę znaków. Umowna reguła R mówi, że plakat trafia do działu roboczego A, jeżeli ma ramę E **lub** co najmniej trzy znaki. Jest to wyłącznie fikcyjna reguła katalogowania, bez odniesienia do zdrowia lub wyników.
+
+W pierwszej wersji plakat miał ramę E i cztery znaki. Oba źródła wspierały przypisanie do A. Następnie autor W1 poprawia odczyt: ramka nie jest typu E. Czy plakat automatycznie zostaje przeniesiony do innego działu? Nie. Według zadanej reguły W2 nadal wystarcza do przypisania do A. Wniosek może zostać zachowany, ale uzasadnienie musi teraz wskazywać tylko W2. Dydaktyczny status „do przeglądu” był właściwy, ponieważ zmienił się jeden z dowodów, a nie przesądzał, że końcowa klasyfikacja jest inna.
+
+Rozważmy odrębny wariant, w którym W2 koryguje liczbę znaków z czterech do dwóch, W1 nadal potwierdza ramę E. Znów klasyfikacja pozostaje taka sama według reguły „lub”, ale zmienia się uzasadnienie. Jeżeli oba źródła poprawiono odpowiednio na brak E i dwa znaki, to w zamkniętej makiecie żadna przesłanka nie wystarcza do przypisania do A. Ta ostatnia zmiana dotyczy obu warunków konkretnie zdefiniowanej reguły, która nie ma zastosowania do rzeczywistych decyzji.
+
+| Stan | W1: rama E | W2: co najmniej 3 znaki | Reguła „lub” | Które dane uzasadniają wynik? |
+|---|---|---|---|---|
+| Początkowy | Tak | Tak | A | W1 i W2 |
+| Korekta W1 | Nie | Tak | A | W2 |
+| Osobna korekta W2 | Tak | Nie | A | W1 |
+| Obie korekty | Nie | Nie | Nie A w tej makiecie | Brak obu przesłanek |
+
+W innym modelu, w którym używamy słowa „i”, warunki są wspólnie konieczne. Początkowo oba spełniono, ale poprawienie nawet jednego może zmienić końcową klasyfikację. Nie możemy określić skutku korekty, zanim nie rozumiemy, jaka jest umowna reguła wniosku. To prosta ilustracja różnicy między źródłem informacji a interpretacyjnym przekształceniem, nie algorytm rozpoznawania jakiegokolwiek stanu zdrowia.
+
+##### 5. Pracownia D: niepełna korekta, rozbieżne wersje i granica odtworzenia
+
+Prowadzący przygotowuje cztery kartki:
+
+- D1: „Wzór A ma podpis K. Dodatkowe pole L = 2”.
+- D2: „Streszczenie D1: podpis K”.
+- D3: „Korekta D1: pole L = 3; pozostałych pól nie zmieniono”.
+- D4: „Podpis M”, z tą samą nazwą wzoru, lecz bez informacji o wersji i źródle.
+
+D3 wprost określa zakres korekty L, nie podpisu K. Nie należy z niego wyprowadzać zmiany D2, ponieważ D2 odnosi się do podpisu. D4 przedstawia inną treść, lecz nie deklaruje relacji do D1. Podobna nazwa wzoru nie wystarcza do potwierdzenia tożsamości dokumentu, wersji lub konkretnego egzemplarza. Można zachować informację o dwóch odmiennych zapisach i nieustalonym związku, bez przypisywania D4 pierwszeństwa tylko z powodu późniejszej daty.
+
+W drugim wariancie nauczyciel dostarcza kopię D5: „Korekta całego D1”, ale czytelny jest wyłącznie nagłówek. Znana jest deklarowana relacja, lecz brak treści nowych pól. Nie można odtworzyć nowego podpisu ani wartości L. Równie ważne jest rozróżnienie między posiadaniem informacji, że korektę wydano, a posiadaniem jej kompletnej treści. Dopóki brakuje treści, nie przypisujemy jej do pytań, na które nie mamy odpowiedzi.
+
+Trzecia sytuacja dotyczy starszej notatki odsyłającej tylko do całego D1. Nie wiadomo, czy autor korzystał z podpisu, L, czy z obu pól. Po poprawce L można wskazać potrzebę ustalenia relacji, ale nie rozstrzygać, że notatka w całości zawiera błędny wniosek. Gdy jej autor udokumentuje dokładnie, którego pola użył, można zawęzić przegląd. Brak śladu powiązania jest samodzielnym ograniczeniem jakości dokumentacji, nie dowodem fałszywości całego wpisu.
+
+**Wytwór pracowni:** uczestnik przygotowuje trzyzdaniową notatkę, która oddziela korektę potwierdzoną, zapis rozbieżny o nieustalonej relacji i niedostępną treść nowej wersji. Przykład: „D3 poprawia pole L w D1 i wprost pozostawia podpis bez zmian. D4 podaje odmienny podpis, lecz brak potwierdzenia jego związku z D1. D5 sygnalizuje korektę całego dokumentu, ale nie otrzymano czytelnej treści nowych pól”. Taki opis można zrozumieć bez tabeli, a zarazem odtworzyć zakres każdej niewiadomej.
+
+##### 6. 📝 Sześć ćwiczeń samodzielnych
+
+1. A.v2 koryguje pole X. Podsumowanie J powtarza X, a K powtarza Y z A.v1. W korekcie potwierdzono, że Y pozostaje bez zmian. Wskaż zakres przeglądu.
+2. Źródło M1 zasila R, R zasila T, T zasila K. M2 zasila N. Które rekordy są objęte jawną zależnością, gdy zmienił się M1?
+3. Karta Q zawiera tylko wykaz nazw istniejących rekordów. M1 zmienił jedno pole, identyfikator M1 pozostał ten sam. Czy lista Q musi się zmienić? Uzasadnij.
+4. Reguła modelu „lub” przypisuje kartę do działu, jeśli jest spełniony co najmniej jeden z dwóch warunków. Korekta usuwa pierwszy warunek, drugi nadal jest spełniony. Czy wynik musi się zmienić? Co trzeba zaktualizować w uzasadnieniu?
+5. Późniejszy dokument zawiera napis „korekta całego źródła”, ale brak treści nowych pól. Co można odnotować i czego nie można odtworzyć?
+6. Dwie notatki powtarzają to samo pole z jednej wersji źródła. Trzecia opiera się na odrębnej karcie. Ile pierwotnych źródeł występuje w modelu? Czy trzy dokumenty oznaczają trzy niezależne informacje?
+
+##### 7. ✅ Klucz i rubryka
+
+1. J wymaga przeglądu, bo korzysta z X. K jest poza zakresem tej korekty, gdyż Y jawnie pozostawiono bez zmian. Nie oznacza to niezależnego audytu całego K.
+2. R, T oraz K, przy czym T i K zależą pośrednio od M1. N korzysta z M2.
+3. Nie, ponieważ Q odwołuje się do istnienia rekordu pod nazwą M1, a nie do jego zmienionego pola. Wniosek dotyczy tylko opisanego modelu.
+4. Nie; drugi warunek nadal wystarcza. Przegląd dotyczy zakresu uzasadnienia, które nie może już wymieniać pierwszej przesłanki jako spełnionej.
+5. Można zapisać deklarowany typ relacji wersji, ale nie odtworzyć wartości nowych pól bez czytelnej treści.
+6. Dwa źródła pierwotne. Powielenie pierwszego w dwóch notatkach nie tworzy trzeciej niezależnej informacji.
+
+Rubryka: 2 pkt za właściwe rozróżnienie i uzasadnienie, 1 pkt za częściową poprawność, 0 za nieuzasadnione przypisanie źródła, zakresu lub wartości. Maksimum 12 pkt. Nie ocenia się zdolności rozpoznawania choroby, leczenia ani kwalifikacji zawodowych. Oceniający sprawdza dowód logiczny na fikcyjnej karcie.
+
+##### 8. 🌍 Źródła i materiały uzupełniające
+
+- W3C, [PROV Model Primer](https://www.w3.org/TR/prov-primer/), 30.04.2013, EN; ogólne pojęcia pochodzenia danych, obiektów informacyjnych i wytwarzania kolejnych zapisów.
+- W3C, [PROV Data Model](https://www.w3.org/TR/prov-dm/), 30.04.2013, EN; pojęcie wyprowadzenia danych. Używamy jedynie idei, bez implementowania modelu.
+- HL7, [FHIR R5 — Provenance](https://fhir.hl7.org/fhir/provenance.html), EN, oficjalna dokumentacja wersji R5; przykład znaczenia wskazania konkretnej wersji i źródła, nie przepis prawa ani narzędzie w tej pracowni.
+
+Publiczne multimedia — metadane sprawdzono 26.12.2026, nie odtworzono pełnych filmów i nie potwierdzono licencji redystrybucyjnych; używamy wyłącznie odsyłaczy:
+
+| Autor i tytuł | Region, język, data, typ | Wartość dydaktyczna |
+|---|---|---|
+| [Jeff Moon, SciNet HPC University of Toronto: Research Data Management for Reproducibility](https://www.youtube.com/watch?v=kqRIR4XuWyM) | Kanada, EN, 07.02.2024, YouTube | Pochodzenie, metadane i odtwarzalność informacji |
+| [Aalto Research Services: Introduction to Research Data Management](https://www.youtube.com/watch?v=jZn1d2DZpro) | Finlandia, EN, 22.03.2023, YouTube | Organizacja informacji i ich dokumentowanie |
+| [CSC – IT Center for Science: Manage your research data – towards publishing data](https://www.youtube.com/watch?v=zifdDx2sYsM) | Finlandia, EN, 25.03.2024, YouTube | Znaczenie wersji i dokumentacji; bez publikowania danych w pracowni |
+
+Nie potwierdzono odpowiednio trafnych zweryfikowanych materiałów PL/CZ/SK/RU/ZH/JA dla tego wąskiego podtematu. Diagram i tabele są autorskie; nie powielano cudzych grafik, nagrań ani muzyki.
+
+##### 9. 🎮 Specyfikacja H5P (nie jest działającym pakietem)
+
+Proponowany Question Set, język pl, 6 jednokrotnych wyborów, po 1 pkt, feedback do opcji, ponowienie i równoważny tekst. Nie ma zweryfikowanego kompatybilnego pakietu w drzewie tego kursu; brak potwierdzonego manifestu i zależności.
+
+| Pytanie | Opcje, prawidłowa pogrubiona | Komunikat |
+|---|---|---|
+| Skorygowano X, zachowano Y. Co sprawdzamy? | Wszystkie zdania bez różnicy / **Zdania zależne od X** / Tylko Y | Zasięg korekty określa pole. |
+| M1 zasila R, R zasila T. Czy T może zależeć od M1? | **Tak, pośrednio** / Nie / Tylko jeśli kopia jest identyczna | Ślad może mieć kilka etapów. |
+| Q wymienia tylko nazwę M1. Czy zmiana treści M1 zmienia nazwę? | Zawsze / **Nie wynika to z korekty pola** / Nazwa znika | Odsyłacz do obiektu różni się od odsyłacza do treści. |
+| Reguła „lub”: druga przesłanka aktualna. Co wnioskujemy? | Wynik zawsze się zmienia / **Wniosek wymaga ponownego uzasadnienia, niekoniecznie zmiany** / Nie trzeba nic sprawdzać | Korekta wpływa na dowód, a zakres skutku wymaga przeglądu. |
+| Znamy nagłówek korekty, nie znamy treści. Co wiadomo? | Wszystkie nowe wartości / **Typ relacji korekty** / Brak korekty | Nie odtwarzamy brakujących pól. |
+| Dwie kopie jednego pola to dwa niezależne dowody? | Tak / **Nie** / Tylko przy różnych autorach | Wspólne źródło pozostaje wspólne. |
+
+Plan przyszłej walidacji po odrębnej autoryzacji: manifest i biblioteki kompatybilne z wersją kursu, sześć zadań, trzy opcje z jedną poprawną, punktacja, komunikaty po wyborze, możliwość ponowienia, odczyt klawiaturą i tekstowy zamiennik. Alternatywa to ćwiczenia 6 i klucz 7. Nie importowano do Moodle.
+
+**Podsumowanie:** korekta źródła ma zakres określony przez powiązania informacji. Powiązanie pozwala wyznaczyć konieczny przegląd, lecz nie przesądza jego wyniku. Im dokładniej wiemy, które pole i wersja stanowiły podstawę zdania, tym łatwiej odróżnić dokument, którego treść się zmienia, od dokumentu, który tylko do niego odsyła.
+
+
 ---
 
 ## 6. Dokumentowanie argumentów za i przeciw rozpoznaniu
