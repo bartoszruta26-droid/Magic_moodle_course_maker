@@ -377,6 +377,125 @@ Komórki docelowe mogą reagować inaczej na sygnał pulsacyjny i ciągły. Przy
 
 W praktyce laboratoryjnej pojedyncza próbka może zostać pobrana w szczycie impulsu, w jego opadaniu albo między impulsami. Wynik nie zawsze odzwierciedla średnią ekspozycję tkanek.
 
+#### 1.3.33.1. ⏱️ Impulsy, tło i czas trwania: model papierowy tej samej sumy w różnych przebiegach
+
+Pulsacyjność jest ważnym aspektem regulacji hormonalnej. Rozdziały Endotext opisują m.in. epizodyczny charakter wydzielania ACTH i GH oraz zmianę charakterystyki impulsów LH w zależności od kontekstu fizjologicznego [P1–P2]. Nie wszystkie hormony zachowują się tak samo, a przebiegi poziomów substancji odzwierciedlają więcej procesów niż samo wydzielanie. W tym miejscu potrzebne jest precyzyjne odróżnienie liczby impulsów, wysokości impulsu, czasu jego trwania, tła i całkowitej ekspozycji opisanej w określonym modelu. Równa suma nie gwarantuje zachowania kolejności zdarzeń ani kształtu przebiegu.
+
+Niniejsza pracownia posługuje się w całości fikcyjną sekwencją papierowych żetonów. Wartości nie są stężeniami hormonów, jednostkami laboratoryjnymi, czasem fizjologicznym, wielkościami stosowanymi u ludzi, normami, próbkami ani wynikami badań. Próg tła 1 zdefiniowano wyłącznie w arytmetycznej zabawie. Nie jest to próg medyczny czy operacyjny. Nie pobieramy materiału, nie stosujemy urządzeń, nie wyznaczamy czasu rzeczywistych badań, nie przeprowadzamy testów dynamicznych, nie proponujemy jakichkolwiek zmian leczenia. Model nie jest algorytmem wykrywania wydzielania hormonalnego w rzeczywistych pomiarach. Ułatwia zrozumienie, że opis czasu ma więcej niż jeden wymiar.
+
+### Cele i organizacja
+
+Po ćwiczeniu uczestnik potrafi:
+- z odczytanej listy fikcyjnych wartości odróżnić tło, maksymalną wysokość, długość wyspy dodatnich przyrostów i jej sumę;
+- policzyć średnią całego przebiegu oraz średnią przyrostów wyłącznie w zajętych polach, zachowując odpowiednie mianowniki;
+- wyjaśnić, dlaczego równa całkowita suma i równy szczyt nie określają liczby impulsów ani ich kolejności;
+- porównać opis dwóch okien z uwzględnieniem tego, czy wszystkie pola zostały odczytane;
+- wskazać logiczne ograniczenia i możliwe alternatywy, gdy brak pola może połączyć lub rozdzielić dwie wyspy;
+- zredagować neutralny komentarz o źródle i wersji opisu bez przypisywania papierowym liczbom wniosków klinicznych.
+
+Czas 145 minut: 20 wprowadzenie, 30 pracownia A, 25 B, 25 C, 25 D, 20 omówienie i indywidualny sprawdzian. Praktyka to 105 minut. Do wykonania potrzebne są wydruki, długopis i kartki; opcjonalnie papierowe żetony. Nie używamy żywych modeli, sprzętu medycznego ani materiałów biologicznych. Osoba, która nie odczytuje wykresów wzrokowo, może otrzymać identyczne sekwencje jako listy tekstowe i wykonywać te same rachunki. Nie stosujemy koloru jako jedynego sposobu zaznaczenia impulsu.
+
+### Definicje modelu i odrębne mianowniki
+
+Osiem pól ma oznaczenia t1 do t8, każde ma jednakową umowną długość jednego kroku papierowego. W polu znajduje się liczba żetonów x. Ustalone tło b=1 odejmujemy od x, otrzymując e=x−1, gdzie wszystkie x≥1. Pole o e>0 nazywamy zajętym; jedną wyspą jest maksymalny ciąg kolejnych zajętych pól. Nie ma połączenia pomiędzy t8 i t1. To jawna konwencja ćwiczebna, nie wykrywanie impulsów w organizmie. Granice wyspy zależą tu wyłącznie od sąsiedztwa na kartce, a nie od jakiejkolwiek fizjologii. Jeżeli w innym modelu zastosowano by odmienną definicję wyspy, wyniki mogłyby się różnić.
+
+| Oznaczenie | Znaczenie w modelu | Mianownik albo zakres |
+|---|---|---|
+| S | suma x | osiem pól |
+| E | suma nadwyżek e | osiem pól |
+| M | maksimum x | wszystkie dostępne pola |
+| A | maksimum e, wysokość ponad tłem | wszystkie dostępne pola |
+| N | liczba wysp w obrębie okna | okno od t1 do t8 |
+| T | liczba zajętych pól | osiem pól |
+| S/8 | średnia całego przebiegu | wszystkie pola |
+| E/T | średnia nadwyżek w zajętych polach | tylko T, jeśli T>0 |
+
+S jest równa E+8, bo tło wnosi jeden żeton w każdym z ośmiu pól. Długość zajętego przebiegu T nie musi pokrywać się z liczbą wysp N: jedna wyspa może zajmować więcej niż jedno pole. M uwzględnia tło, A jest wysokością ponad tłem. S nie jest liczbą wysp ani ich łącznym czasem, a N nie określa wysokości. Średnia S/8 i E/T odpowiadają na zupełnie inne pytania; nie można ich bezpośrednio podstawiać do tej samej tabeli jako dwóch zamiennych wartości ogólnego poziomu. W razie T=0 średnia nadwyżek na zajęte pole jest nieokreślona, ponieważ mianownik jest zerem. Nie wynika z tego żadna diagnoza.
+
+### 🧮 Pracownia A. Taka sama suma, inna liczba wysp i czas
+
+| Karta | t1 | t2 | t3 | t4 | t5 | t6 | t7 | t8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 1 | 5 | 1 | 1 | 5 | 1 | 1 | 1 |
+| A2 | 1 | 9 | 1 | 1 | 1 | 1 | 1 | 1 |
+| A3 | 1 | 3 | 3 | 1 | 3 | 3 | 1 | 1 |
+| A4 | 1 | 5 | 5 | 1 | 1 | 1 | 1 | 1 |
+| A5 | 1 | 3 | 1 | 3 | 1 | 3 | 1 | 3 |
+
+**Rozwiązany przykład A1.** E=(0,4,0,0,4,0,0,0). E=8, S=16, średnia S/8=2. Maksimum surowej liczby x=5, A=4. Dwie wyspy to t2 oraz t5, T=2. Średnia E/T=4. W A2 E=8 również, S=16, średnia całego okna 2, ale jedna wyspa zajmuje jedno pole, A=8 i E/T=8. Nie doszło do zmiany ilości żetonów w całym oknie. Zmieniło się ich rozmieszczenie i opis wysokości. W A3 dwie wyspy zajmują łącznie cztery pola, zatem E=8, T=4 i E/T=2. Ilość w każdej wyspie wynosi 4, jak w A1, lecz wyspa ma inny kształt i czas trwania.
+
+**Zadanie 1.** Policz dla A2–A5 wszystkie oznaczenia S,E,M,A,N,T, średnią całej serii i średnią nadwyżek na zajęte pole. Wypisz położenie początku i końca każdej wyspy. Znajdź parę o takich samych S,E,M,T i innej N. Znajdź parę o takich samych S,E,N, lecz innej wysokości oraz T. Wyjaśnij, dlaczego informacja o liczbie wysp nie może zastąpić ich czasu trwania. Prowadzący prosi o pełną tabelę, nie tylko o wskazanie par.
+
+**Klucz:**
+
+| Karta | S | E | M | A | N | T | S/8 | E/T |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| A1 | 16 | 8 | 5 | 4 | 2 | 2 | 2 | 4 |
+| A2 | 16 | 8 | 9 | 8 | 1 | 1 | 2 | 8 |
+| A3 | 16 | 8 | 3 | 2 | 2 | 4 | 2 | 2 |
+| A4 | 16 | 8 | 5 | 4 | 1 | 2 | 2 | 4 |
+| A5 | 16 | 8 | 3 | 2 | 4 | 4 | 2 | 2 |
+
+A1 ma wyspy t2,t5; A2 t2; A3 t2–t3 i t5–t6; A4 t2–t3; A5 t2,t4,t6,t8. A1 i A4 mają takie same S,E,M,T, lecz N różne (2,1). A1 i A3 mają tę samą S,E,N, ale A oraz T różne. A3 i A5 mają identyczne S,E,M,A,T i średnie, a mimo to odmienną N i kolejność. Nawet rozbudowana lista cech podsumowujących nie musi odtwarzać całej sekwencji. Uczestnik powinien zachować osiem wartości, jeżeli pytanie dotyczy położenia wysp.
+
+### 🔎 Pracownia B. Okna i częściowa obserwacja
+
+Nowa karta B ma sekwencję x=(1,3,3,1,1,3,3,1). Wyspy znajdują się w t2–t3 oraz t6–t7, więc pełne N=2, T=4, E=8, S=16. Wydruk X pokazuje wyłącznie pola t1–t4, wydruk Y tylko t3–t6. Nie są to dwa niezależne procesy, lecz dwa zakresy tej samej fikcyjnej kartki. Ustalamy osobno liczbę wysp widocznych w oknie i informację o ich początku i końcu. Jeśli zajęte pole graniczne styka się z niewidocznym polem poza oknem, nie zakładamy, że cała wyspa zaczęła się lub skończyła przy granicy. W tym ćwiczeniu znamy pełną kartę na etapie sprawdzenia, ale podczas pierwszej odpowiedzi należy ukryć pola spoza rozważanego okna.
+
+**Zadanie 1.** Oblicz S,E,N widoczne w X i Y. Przepisz odrębnie widoczne fragmenty wysp i wskaż, w których nie można ustalić granic w obrębie dostępnego wydruku. Oblicz arytmetyczną różnicę średniej x obydwu okien. Jeżeli średnie są równe, czy oba okna mają identyczny opis zdarzeń? Jeśli dwa fragmenty na Y mają długość jednego pola, czy udowodniono dwie całe wyspy o długości jeden?
+
+**Klucz.** X=(1,3,3,1), S=8,E=4,N widoczne=1, obie granice wyspy t2–t3 widoczne, ponieważ obok są t1 i t4 z tłem. Y=(3,1,1,3), S=8,E=4,N widoczne=2. Pierwsza wyspa zaczyna się przed widoczną granicą lub na niej, druga kończy się poza prawym brzegiem lub na nim. Nie można ustalić pełnej długości z samego Y. Średnia obu okien 2, różnica 0, ale liczba fragmentów wysp odmienna. Gdy wracamy do pełnej karty, wiemy, że obie wyspy trwały po dwa pola; to nowa informacja względem samego Y, której nie wolno dopisać do wcześniejszego opisu jako dostępnej od początku.
+
+**Zadanie 2.** Połącz X i Y bez podwójnego liczenia nakładających się pól t3,t4. Ile różnych pozycji czasu obejmuje suma zbiorów? Jaka jest ich łączna S i E? Czy to daje całe okno t1–t8? Uzasadnij, dlaczego proste zsumowanie S obu okien daje inną wartość. Potem zaznacz fragment wyspy, którego koniec nadal nie jest znany.
+
+Klucz: unia zakresów t1–t6 ma sześć pozycji, wartości (1,3,3,1,1,3), S=12,E=6. S(X)+S(Y)=16, lecz nakładające się pola t3 i t4 mają łączną wartość 4; trzeba je odjąć raz. Dla E nakładka t3,t4 wnosi 2, stąd 4+4−2=6. Niepokryte t7,t8 pozostają poza dostępnością, a wyspa rozpoczynająca się t6 jest obcięta z prawej. Zbieżność surowej sumy okien z pełną sumą 16 jest przypadkowa w tym przykładzie i nie potwierdza pełnego pokrycia. Arytmetyczne zachowanie wartości nie oznacza poprawnej reprezentacji chronologii.
+
+### 🧩 Pracownia C. Nieznane pole może łączyć lub rozdzielać
+
+Karta C to x=(1,3,U,3,1,1,3,1), gdzie U oznacza brak jednej liczby. Na wydruku opisano jawnie, że brak może przyjąć tylko wartość 1 albo 3 w tym konkretnym zadaniu. Nie zastępujemy braku automatycznie wartością tła. Nie interpretujemy U jako nieobecności realnego hormonu. Pominięcie pola lub dopisanie jego wartości może zmienić opis bez jakiejkolwiek zmiany źródłowej kartki; istotne jest rozdzielenie faktu od hipotetycznego uzupełnienia.
+
+**Zadanie.** Sporządź dwie możliwe pełne wersje karty. Oblicz S,E,N,T oraz średnią S/8 dla obu, a następnie ograniczenia logiczne tych liczb. Który wariant łączy t2 i t4 w jedną wyspę? Który rozdziela? Ile wysp składa się z widocznych zajętych pól w pełnej wersji z U=1? Czy można opisać jednocześnie N=2 i S=14 jako jeden możliwy wariant? Podpisz, która wartość dotyczy jakiej konfiguracji. Nie konstruuj hipotetycznego wyniku przez dowolne łączenie oddzielnie możliwych wartości.
+
+**Klucz.** U=1 daje (1,3,1,3,1,1,3,1), S=14,E=6,N=3,T=3, średnia 1,75. U=3 daje (1,3,3,3,1,1,3,1), S=16,E=8,N=2,T=4, średnia 2. Brzegi t2 i t4 łączą się przez t3 tylko w drugim wariancie. Zakres S: 14–16 z dopuszczonymi jedynie 14 i 16; N: 2–3, T: 3–4. Para N=2,S=14 nie występuje w żadnym dopuszczonym przebiegu, choć każda z tych wartości jest oddzielnie możliwa. To ważne przy pracy z kilkoma nieznanymi aspektami jednej historii: pojedyncze granice nie zastępują wspólnej konfiguracji. Nie są to przedziały ufności ani ocena biologiczna.
+
+**Dodatkowe zadanie o tle.** Niezależny wydruk F ma osiem liczb (2,4,4,2,2,4,4,2), a na marginesie napisano, że umowne tło zmieniono na b=2. Oblicz wszystkie nadwyżki i porównaj je z kartą B. Czy suma surowych wartości jest nadal 16? Czy liczba wysp i całkowita nadwyżka są takie same? Jeżeli kolejny porównujący pominął etykietę tła i porównał jedynie sumy surowe, jakiego rodzaju różnicę faktycznie wykaże? Klucz: F ma S=24, nadwyżki ponad b=2 wynoszą (0,2,2,0,0,2,2,0), E=8, T=4, N=2, tak jak B. Surowa suma wzrosła o 8 wskutek umownej zmiany tła o jeden w każdym polu. Nie da się wpisać zmiany surowej sumy jako przyrostu nadwyżek bez wskazania definicji. To zadanie uczy porównania dwóch reprezentacji z jawnie określonymi tłami, nie jest metodą odejmowania wartości stosowaną wobec rzeczywistych hormonów. Wspólna etykieta powinna zawierać zarówno pełną sumę, jak i deklarowane tło, gdy celem jest porównanie właśnie nadwyżek.
+
+### 🗣️ Pracownia D. Korekta źródła i komunikat
+
+W raporcie szkolnym R1 dotyczącym karty C widnieje wpis: „pełny przebieg, 2 wyspy, suma 14”. Wersja źródłowa z U znana jest uczestnikom. R1 nie podaje, w jaki sposób uzupełniono t3. Uczestnik przygotowuje neutralną notatkę z trzema częściami: fakty o dostępności, dwie możliwości rachunkowe, pytanie do fikcyjnego autora. Następnie prowadzący odsłania kartę R2, w której potwierdzono t3=3. Należy odnotować korektę raportu, nie wymazywać wcześniejszej wersji. Wyjaśnij, dlaczego R1 nie był uzasadniony nawet wtedy, gdy później liczba wysp 2 okazała się zgodna z potwierdzoną kartą. Której wielkości dotyczył trafny fragment i której nietrafny? Czy trafienie jednego parametru było wystarczającym sprawdzeniem spójności?
+
+Klucz: przed R2 brak jednej wartości; możliwe są dokładnie dwie konfiguracje z pracowni C, żadna nie daje N=2 i S=14. Po R2 należy zapisać N=2,S=16,E=8,T=4. R1 przypadkowo podawał prawidłowy N, ale nieprawidłową sumę dla tej konfiguracji i parę wyników niemożliwą w modelu. Pytanie do autora dotyczy pochodzenia liczby 14 oraz sposobu uzupełnienia t3, nie żadnego badania. Zachowanie wersji pozwala sprawdzić, co wynikało z dokumentów w danym momencie i co później uzupełniono.
+
+```mermaid
+flowchart TD
+ A["Osiem pól papierowych"] --> B["Tło i nadwyżka"]
+ B --> C["Suma, szczyt, długość"]
+ B --> D["Położenie wysp"]
+ C --> E["Jawny zakres okna"]
+ D --> E
+ E --> F{"Czy istnieje U?"}
+ F -->|Tak| G["Możliwe wspólne konfiguracje"]
+ F -->|Nie| H["Opis pełnego modelu"]
+ G --> I["Korekta z zachowaniem historii"]
+```
+
+*Rysunek 1.3-P. Schemat autorski, alt:* osiem papierowych pól rozdziela się na tło i nadwyżkę. Sumy i położenie wysp opisują różne cechy. Przy nieznanej wartości zapisujemy możliwe wspólne konfiguracje; po korekcie zachowujemy historię. Nie jest to algorytm medyczny.
+
+### Sprawdzian, źródła i H5P
+
+Rubryka: 0–2 pkt każde za poprawną tabelę S,E,M,A,N,T oraz mianowniki; porównanie A1/A4 i A3/A5; zakresy X,Y i ich unię; dwa wspólne warianty C; rozpoznanie niemożliwej pary R1; neutralną korektę i granice modelu. Razem 12 pkt, 9/12 do zaliczenia szkolnego po korekcie błędów przypisywania modelowi znaczenia klinicznego. Dwa punkty to rozwiązanie z uzasadnieniem, jeden częściowe, zero brak rozpoznania pojęcia.
+
+Nie potwierdzono zgodnego wzorca H5P w kursie. Specyfikacja nieoperacyjna: Question Set 5 pytań, po 1 pkt, 4/5 zalicza, stała kolejność, możliwość ponowienia, feedback tekstowy. (1) A1 i A4 mają tę samą liczbę wysp? **nie** / tak / każda ma 4; feedback: N=2 i N=1. (2) E/T A3? **2** / 4 / 8; feedback: 8/4. (3) Unia X,Y ile pól? **6** / 8 / 4; feedback: dwa pola wspólne. (4) C, U=3, N? **2** / 3 / 4; feedback: t2–t4 tworzy jedną wyspę. (5) R2 daje sumę? **16** / 14 / brak możliwości obliczenia; feedback: uzupełniono t3=3. Takie same komentarze wyjaśniają dystraktory. Obsługa klawiaturą, wszystkie sekwencje tekstowe, wynik opisany słowami. Przed przyszłą implementacją sprawdzić manifest, zainstalowane biblioteki i wersje zależności, zgodność klucza, wynik, powtórzenie i dostępność. Papierowy wariant jest pełny.
+
+- [P1] Endotext, [Normal Physiology of ACTH and GH Release in the Hypothalamus and Anterior Pituitary in Man](https://www.ncbi.nlm.nih.gov/books/NBK279116/), EN, instytucjonalny dostęp NCBI, kontekst pulsacyjności fizjologicznej.
+- [P2] Endotext, [Physiology of GnRH and Gonadotrophin Secretion](https://www.ncbi.nlm.nih.gov/sites/books/NBK279070/), EN, źródło profesjonalne dotyczące zmienności wzorca.
+- 🎬 Khan Academy, Ryan Scott Patton, [Stężenie hormonów i negatywne sprzężenie zwrotne](https://pl.khanacademy.org/test-prep/mcat/organ-systems/endocrine-system/v/hormone-concentration-metabolism-negative-feedback), EN z polskimi napisami, data niepotwierdzona; opis licencji Creative Commons BY-NC-SA, tylko link.
+- 🎬 Biblioteka im. N.A. Niekrasowa, Anton Terentyev, [How Hormones Control Our Lives](https://www.youtube.com/watch?v=BPn7iHE2nns), 24.06.2025, RU, publiczny wykład popularnonaukowy, nie wytyczne kliniczne.
+- 🎬 Medizi, [Endocrine Physiology – Hypothalamic-Pituitary Axis](https://www.youtube.com/watch?v=xM-TXkjS7Bo), 08.10.2020, brazylijski kanał edukacyjny, dokładny język ścieżki niepotwierdzony; opis tematów obejmuje regulację podwzgórza i przysadki.
+- 🎬 Ninja Nerd, Zach Murphy, [Endocrinology – Hypothalamus: Anterior Pituitary Connection](https://www.youtube.com/watch?v=iLmwWF3aYgA), EN, ok. 2017 r., dokładny dzień publikacji niepotwierdzony; kontekst hierarchii i pulsów, nie źródło wzorów modelowych.
+
+Metadane i opisy sprawdzono 26.12.2026, bez odtwarzania i bez potwierdzenia licencji na reprodukcję (wyjątkiem jest jawna licencja opisana przy Khan Academy, której nie wykorzystujemy do kopiowania). Nie pobierano filmów, dźwięku, transkryptów ani grafik; jedynie linki, dostęp może zależeć od regionu i napisów. Wszystkie liczby, tabele i schemat są autorskie; zadania można wykonać bez multimediów, a profesjonalny kontekst źródeł nie oznacza dopuszczenia działań klinicznych.
+
 ### 1.3.34. Przykłady
 
 **GnRH.** Pulsacyjność GnRH jest konieczna do prawidłowej regulacji LH i FSH. Częstotliwość impulsów wpływa na względny wzorzec wydzielania gonadotropin, choć zależność jest modulowana przez steroidy płciowe i stan fizjologiczny.
