@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title desc">
+<title id="title">Model A: dwie powierzchnie pod przebiegiem</title>
+<desc id="desc">Punkty modelu Z 0,2,6 i żetony 2,6,2. Trapezy 8 i 16 dają G 24. Prostokąt bazowy wysokości 2 i szerokości 6 ma pole 12. Pole ponad bazą I to 12, choć koniec i początek mają tę samą wysokość.</desc>
+<rect width="900" height="510" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#173047">
+<text x="34" y="46" font-size="26" font-weight="bold">Model A · G oraz I</text>
+<rect x="34" y="76" width="530" height="354" rx="12" fill="#fff"/>
+<path d="M92 360 L532 360 M92 360 L92 106" stroke="#173047" stroke-width="3" fill="none"/>
+<path d="M92 360 L92 280 L232 120 L512 280 L512 360 Z" fill="#dbeafe" stroke="#1d4ed8" stroke-width="2"/>
+<rect x="92" y="280" width="420" height="80" fill="#dcfce7" stroke="#166534" stroke-width="2"/>
+<path d="M92 280 L232 120 L512 280 Z" fill="#fef3c7" stroke="#92400e" stroke-width="3"/>
+<path d="M232 120 V360" stroke="#475569" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="92" cy="280" r="6" fill="#173047"/><circle cx="232" cy="120" r="6" fill="#173047"/><circle cx="512" cy="280" r="6" fill="#173047"/>
+<text x="70" y="366" font-size="16">0</text><text x="70" y="286" font-size="16">2</text><text x="70" y="126" font-size="16">6</text>
+<text x="88" y="389" font-size="16">0</text><text x="227" y="389" font-size="16">2</text><text x="507" y="389" font-size="16">6</text>
+<text x="302" y="412" font-size="17">krok Z</text><text x="42" y="100" font-size="16">żetony</text>
+<text x="265" y="330" font-size="20" font-weight="bold">B = 12</text>
+<text x="236" y="253" font-size="20" font-weight="bold">I = 12</text>
+<rect x="586" y="76" width="280" height="100" rx="12" fill="#dbeafe"/>
+<text x="604" y="108" font-size="22" font-weight="bold">G = 24</text><text x="604" y="144" font-size="17">Trapezy 8 + 16</text>
+<rect x="586" y="190" width="280" height="100" rx="12" fill="#dcfce7"/>
+<text x="604" y="222" font-size="22" font-weight="bold">B = 12</text><text x="604" y="258" font-size="17">Poziom 2 × okno 6</text>
+<rect x="586" y="304" width="280" height="126" rx="12" fill="#fef3c7"/>
+<text x="604" y="336" font-size="22" font-weight="bold">I = 12</text><text x="604" y="372" font-size="17">G − B; znak ma znaczenie</text><text x="604" y="403" font-size="17">Koniec − początek = 0</text>
+<text x="34" y="470" font-size="18" font-weight="bold">Jednostka pola: żeton × krok Z.</text>
+<text x="34" y="495" font-size="15">Autorski model geometryczny; nie protokół ani wynik kliniczny.</text>
+</g></svg>

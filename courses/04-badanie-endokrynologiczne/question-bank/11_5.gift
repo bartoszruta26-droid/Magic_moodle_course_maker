@@ -1,0 +1,71 @@
+::ENDO_11_05_01_G::W modelu A czasy 0,2,6 i żetony 2,6,2. Jakie jest G? {
+=24#Tak, pola 8 i 16 dają 24.
+~12#To I, nie pole względem zera.
+~0#Równe wysokości krańcowe nie zerują pola.
+}
+
+::ENDO_11_05_02_B::W modelu A pierwsza wysokość 2, okno 6. Jakie jest B? {
+=12#Prostokąt ma wysokość 2 i szerokość 6.
+~24#To suma trapezów, nie prostokąt.
+~2#To sama wysokość, nie pole.
+}
+
+::ENDO_11_05_03_I::G wynosi 24, B wynosi 12. Jakie jest I? {
+=12#Odejmujemy prostokąt bazowy.
+~36#Dodawanie zmienia definicję.
+~24#Nie odjęto poziomu bazowego.
+}
+
+::ENDO_11_05_04_SHIFT::Każda wysokość U wzrosła o 3 przez identyczne okno 6. Co stanie się z I? {
+=Pozostanie takie samo#G i B wzrastają o tę samą powierzchnię.
+~Wzrośnie o 18#To wzrost G i B, nie I.
+~Spadnie do zera#Stałe przesunięcie nie usuwa kształtu względem bazy.
+}
+
+::ENDO_11_05_05_SIGN::W modelu W G jest 24, B 36. Co oznacza I? {
+=Minus 12 geometrycznie#Pole netto względem poziomu pierwszego ma znak ujemny.
+~Plus 12 geometrycznie#To wartość bezwzględna innego skrótu.
+~Ujemna liczba żetonów w źródłach#Źródłowe wysokości mogą być całkowicie dodatnie.
+}
+
+::ENDO_11_05_06_SAME::U i W mają identyczne G. Czy z tego wynika identyczne I? {
+=Nie#Poziomy pierwsze mogą być inne.
+~Tak#Nie uwzględniono różnicy B.
+~Tak, jeśli wysokości początkowe różne#Właśnie różne B mogą zmienić I.
+}
+
+::ENDO_11_05_07_TIME::P i Q mają te same wysokości, ale różne położenie środkowego punktu. Co może się zmienić? {
+=Pola ważone szerokością przedziałów#Sama kolejność nie wyznacza czasu.
+~Jedynie etykieta pliku#Zmiana szerokości może zmienić pole.
+~Każda wysokość źródłowa#Nie zmieniono wysokości.
+}
+
+::ENDO_11_05_08_MISSING::Karta zawiera trzy wysokości, lecz nie zawiera żadnych odstępów. Co można podać? {
+=Kolejność i różnice wysokości#Nie ma podstaw do pola ważonego czasem.
+~Pełne G bez jednostki#Brak czasu uniemożliwia ten rachunek.
+~Pełne I po domyślnym rozłożeniu#Domyślne czasy nie są danymi karty.
+}
+
+::ENDO_11_05_09_UNIT::Jaka jest jednostka pola w modelu? {
+=Żeton razy krok Z#Pole łączy wysokość i szerokość.
+~Żeton#To jednostka wysokości.
+~Krok Z#To jednostka czasu modelowego.
+}
+
+::ENDO_11_05_10_NET::W C dodatnie i ujemne fragmenty liczymy do I. Jak należy je zsumować? {
+=Z zachowaniem znaków#I jest polem netto względem bazy.
+~Zawsze jako dodatnie#To odrębna suma wielkości odchyleń.
+~Pominąć fragment poniżej bazy#Zmienia to definicję I.
+}
+
+::ENDO_11_05_11_LABEL::Raport opisuje wyłącznie AUC 24 bez jednostki i definicji. Co wynika? {
+=Znaczenie skrótu jest niepotwierdzone#Trzeba zachować wartość i brak definicji.
+~Na pewno G#Brak danych o odniesieniu.
+~Na pewno I#Brak definicji nie pozwala wybrać.
+}
+
+::ENDO_11_05_12_SHORT::Brakuje pierwszego punktu pełnego okna. Pozostałe punkty mają czasy. Co wolno opisać? {
+=Pole wyłącznie jawnie zdefiniowanego fragmentu#Nie wolno oznaczać go jako pełnego skrótu.
+~Pełne I z nową bazą bez oznaczenia#Zmieniłoby to zakres i odniesienie.
+~Pełne G przez dodanie zera#Brak pierwszej wartości nie oznacza zera.
+}
