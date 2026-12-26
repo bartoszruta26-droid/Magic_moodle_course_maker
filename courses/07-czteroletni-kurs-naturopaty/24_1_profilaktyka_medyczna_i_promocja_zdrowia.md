@@ -227,3 +227,151 @@ Sprawdzono adresy i dostępne metadane 25.12.2026.
 - [CDC — Program Evaluation, YouTube](https://www.youtube.com/watch?v=0GIh2KXattE), EN, 2023, nagranie o ewaluacji zapobiegania ekspozycji na ołów; materiał pomocniczy do rozróżnienia etapów ewaluacji, nie zastępuje aktualnego Framework 2024.
 
 Nagrania nie odsłuchano w całości; metadane i opis potwierdzono. Wersje językowe WHO są źródłami jednego wydawcy, nie niezależnymi badaniami. Nie kopiujemy nagrania. Prace są symulacją edukacyjną, wymagają recenzji merytorycznej i próbnego importu Moodle.
+
+## 15. 🧩 Wierność funkcji programu i adaptacja formy: pracownia projektowania materiałów profilaktycznych
+
+Uzupełnienie warsztatu A i sekcji 10: samo wykazanie, że odbiorcy otrzymali materiał, nie wyjaśnia jeszcze, **co faktycznie zawierała udostępniona wersja materiału**. W tej pracowni punkt ciężkości przesuwa się z liczenia odbiorców na analizę funkcji poszczególnych składników projektu. Uczymy się zachować możliwość skorzystania z informacji również wtedy, gdy forma warsztatu musi się zmienić. Wszystkie karty, nazwy miejsc i wyniki są całkowicie fikcyjne. Ćwiczenie dotyczy papierowych makiet wystawy informacyjnej, nie rzeczywistego programu medycznego, kwalifikowania osób, badań, leczenia ani interwencji środowiskowej.
+
+### 15.1. Cel i model teoretyczny
+
+Po ukończeniu warsztatu uczestnik potrafi wskazać funkcję elementu edukacyjnego, odróżnić zmianę formy od zmiany funkcji oraz sporządzić porównywalny zapis dwóch realizacji projektu. Jego końcowym produktem jest karta adaptacji z uzasadnieniem i testem na fikcyjnych danych. Nie jest nim oświadczenie, że program zapobiega chorobie.
+
+W badaniach nad wdrażaniem **wierność realizacji** odnosi się do zgodności tego, co wykonano, z założonym programem. **Adaptacja** oznacza modyfikację programu lub sposobu jego wdrażania w danym kontekście. Te pojęcia nie muszą oznaczać przeciwieństw w każdym przypadku: możliwa jest zmiana formy, która nadal spełnia zamierzoną funkcję. Pérez i współautorzy (2016) analizują właśnie problem współistnienia adaptacji i wierności w interwencjach zdrowia publicznego. Miller i współautorzy (2021) proponują FRAME-IS, służący dokumentowaniu zmian strategii wdrażania. W pracowni korzystamy z idei tych publikacji, ale nie odtwarzamy ich formularzy i nie twierdzimy, że własna karta jest zwalidowanym instrumentem. CDC w przewodniku ewaluacji z 2024 r. rozróżnia między innymi pytania o proces wykonania i o rezultaty.
+
+Przykład: biblioteka opracowuje fikcyjną wystawę pod tytułem „Jak rozpoznać źródło publicznej informacji”. Zamierzone funkcje to: rozpoznanie wydawcy, rozpoznanie daty, odróżnienie treści reklamy od informacji instytucjonalnej oraz możliwość sprawdzenia własnej odpowiedzi. Papierowy materiał może pełnić te same funkcje, co plansza z nagraniem, jeśli zawiera rzeczywiście równoważne informacje i umożliwia samodzielny wybór. Samo przepisanie kilku zdań z planszy nie gwarantuje równoważności. Z drugiej strony utrzymanie identycznych plakatów nie stanowi dowodu, że wszystkie funkcje były dostępne.
+
+| Termin | Znaczenie w pracowni | Czego nie rozstrzyga |
+|---|---|---|
+| Funkcja | Dlaczego element istnieje i jakie zadanie umożliwia | Czy przyniósł korzyść kliniczną |
+| Forma | Sposób przedstawienia lub wykonania elementu | Czy ma komplet informacji |
+| Adaptacja | Udokumentowana modyfikacja elementu lub organizacji | Czy była skuteczna tylko dlatego, że ją wprowadzono |
+| Wierność | Zgodność faktycznej realizacji z określoną wersją planu | Czy sam plan był poprawny |
+| Rezultat edukacyjny | Wykonanie zdefiniowanego zadania przez uczestnika | Czy zmieniło się zdrowie uczestnika |
+
+~~~mermaid
+flowchart TD
+ A["Projekt: nazwana funkcja i wersja"] --> B["Forma A"]
+ A --> C["Forma B"]
+ B --> D["Dowód dostarczenia funkcji"]
+ C --> E["Dowód dostarczenia funkcji"]
+ D --> F["Porównanie po tym samym kryterium"]
+ E --> F
+ F --> G["Osobna ocena rezultatu edukacyjnego"]
+~~~
+
+**Opis alternatywny własnego schematu:** jeden projekt określa funkcję i wersję. Dwie różne formy mogą realizować tę funkcję. Dla każdej potrzebujemy odrębnego dowodu jej dostarczenia. Dopiero potem porównujemy je według wspólnego kryterium, natomiast rezultat edukacyjny analizujemy osobno. Schemat jest autorski, nie reprodukuje grafiki z publikacji.
+
+### 15.2. 📋 Pracownia I — odróżnienie funkcji od wyglądu
+
+Przygotuj cztery fikcyjne karty wystawowe A, B, C i D. Wszystkie dotyczą tego samego wymyślonego plakatu, na którym instytucja „Muzeum Zatoka” informuje o katalogu wystawy. Nie ma tu rzeczywistych danych osobowych ani żadnych twierdzeń zdrowotnych. Karta A przedstawia nazwę instytucji, datę wydania katalogu i dwie różne etykiety: „komunikat” oraz „ogłoszenie komercyjne”. Pod plakacikiem znajduje się zasłonięty klucz, który uczestnik odkrywa po odpowiedzi. Karta B wykorzystuje inny układ, większe litery, tekst zamiast kolorów, ale zawiera wszystkie trzy informacje i zakryty klucz. Karta C wygląda jak A, lecz pod nagłówkiem nie ma daty. Karta D zawiera wszystkie informacje, ale klucz jest pokazany wprost obok miejsca na odpowiedź.
+
+**Zadanie rozwiązane.** Zdefiniujmy najpierw, co oznacza wykonanie każdego składnika, niezależnie od powszechności danej wersji. F1: odbiorca może wskazać jednoznacznego wydawcę. F2: może wskazać datę wersji. F3: może oddzielić dwa rodzaje etykiet na podstawie ich opisu. F4: może podjąć własną próbę przed odczytaniem klucza. Dopiero po zdefiniowaniu funkcji przypisujemy materiałom statusy.
+
+| Karta | F1 | F2 | F3 | F4 | Wniosek |
+|---|---|---|---|---|---|
+| A | tak | tak | tak | tak | Wzorzec planu |
+| B | tak | tak | tak | tak | Różna forma, zachowane cztery funkcje w makiecie |
+| C | tak | nie | tak | tak | Zniknęła informacja o dacie |
+| D | tak | tak | tak | nie | Informacja zwrotna istnieje, lecz nie zachowano samodzielnej próby |
+
+Kluczowy szczegół: karta D nie jest „bez klucza”. Problemem jest moment jego ujawnienia w relacji do zadania. Gdy uczestnik opisuje ją jako kartę bez informacji zwrotnej, zmienia przedmiot oceny. Poprawna notatka brzmi: „Klucz jest obecny, ale makieta nie oddziela pierwszej próby od wglądu w odpowiedź”.
+
+Krok drugi: napisz zmianę A → B w postaci jednego zdania zawierającego powód i dowód. Przykład: „Zwiększono czytelność przez tekstowe nazwy kategorii oraz inny układ liter, zachowując możliwość wskazania wydawcy i daty, rozróżnienia kategorii oraz samodzielnej próby przed wglądem do klucza”. Takie zdanie nie zawiera oceny klinicznej ani zapewnienia, że każdy odbiorca zrozumie materiał. Jest opisem właściwości makiety.
+
+Krok trzeci: zastanów się, jak sprawdzić, czy funkcja naprawdę pozostała dostępna. Możesz wykonać papierowy przegląd planszy: wskaż w niej dokładne miejsce, z którego pochodzi data, a następnie zasłoń pole odpowiedzi i sprawdź, czy treść zadania nadal jest pełna. W tej symulacji sprawdzasz strukturę przygotowanego artefaktu, nie zachowanie realnych ludzi. Jeżeli nie widzisz jednego składnika w dostarczonym egzemplarzu, ale wiadomo, że istnieje osobna brakująca strona, wpisz „nie wiadomo na podstawie dostępnej kopii”, zamiast „nie istnieje”.
+
+Przygotuj krótki słowniczek statusów: zachowane, zmienione, usunięte, nieustalone. Nie używaj stwierdzenia „zachowane” jedynie dlatego, że plan przewidywał zachowanie elementu. Plan informuje o zamiarze, a egzemplarz pokazuje, co rzeczywiście można zobaczyć. Różnica ma znaczenie zwłaszcza dla wersji, które nazwano „standardową” i „dostosowaną”, bo sama nazwa nie gwarantuje funkcjonalności.
+
+### 15.3. 📚 Pracownia II — adaptacja planowana a zmiana spontaniczna
+
+W fikcyjnym centrum edukacji przygotowano wersję V1 wystawy. Zapis planu wymienia trzy elementy składowe: P1 — plansza źródła, P2 — karta samodzielnej klasyfikacji, P3 — karta objaśnienia po próbie. Na spotkanie w sali F planowano V1. Na spotkanie w sali G przygotowano V2, w której P1 występuje jako duża karta stołowa, P2 bez zmiany zawartości otrzymuje większe pola odpowiedzi, P3 ma czytelniejsze objaśnienie. W obu wersjach wszystkie elementy zaplanowano jako osobne. Zespół ma papierowy dziennik trzech realizacji.
+
+| Realizacja | Wersja planowana | Zapis faktyczny | Dowód |
+|---|---|---|---|
+| F-a | V1 | P1, P2, P3 | Trzy zachowane egzemplarze |
+| G-a | V2 | P1, P2, P3 pokazane oddzielnie | Trzy zachowane egzemplarze V2 |
+| G-b | V2 | P1 i P3 w jednym pakiecie, P2 nieustalona | Dwa zachowane egzemplarze; brak opisu P2 |
+
+Krok 1. Porównaj F-a z G-a. Zmiana wyglądu P1 i P2 była zaplanowana we wcześniejszej wersji. W zachowanych egzemplarzach nadal istnieją funkcje materiału. Możemy zapisać „adaptacja zgodna z planem V2 w zakresie sprawdzonych składników”. Nie używamy zdania „V2 była równie skuteczna”, ponieważ nie mamy wyników zdefiniowanego zadania edukacyjnego. Możemy jedynie wskazać cechy struktury obu zestawów.
+
+Krok 2. Porównaj G-b z planem V2. Połączenie P1 i P3 występuje w materiale, ale brak dokumentu wyjaśniającego powód. Nie wiadomo, czy była to planowana zmiana, przypadkowe połączenie, czy kopia tylko fragmentu. Użyj neutralnej notatki „stwierdzona różnica względem V2, powód nieustalony; dostępność P2 nieustalona”. Nie przypisuj odpowiedzialności fikcyjnemu pracownikowi bez dowodu.
+
+Krok 3. Zdecyduj, co oznacza kompletny raport o zmianie. Karta ma zawierać wersję planu, identyfikator realizacji, nazwę zmienionego składnika, opis różnicy, informację o tym, kiedy zmianę odnotowano, źródło i poziom pewności. Powód, inicjator oraz oczekiwany wpływ są odrębnymi polami: nie można wypełniać ich tylko na podstawie samej różnicy wizualnej.
+
+| Pole | Poprawny przykład dla G-b |
+|---|---|
+| Punkt odniesienia | V2 |
+| Element | Relacja P1–P3, dostępność P2 |
+| Zmiana stwierdzona | Połączenie kart P1 i P3 |
+| Zmiana planowana? | Nieustalona |
+| Źródło | Zachowana kopia pakietu G-b |
+| Funkcja potencjalnie dotknięta | Samodzielna próba przed objaśnieniem |
+| Co wiadomo o efekcie | Brak danych o wyniku zadania |
+| Co pozostaje nieznane | Powód zmiany, dostępność P2 oraz przebieg prezentacji |
+
+Krok 4. Porównaj zapis „P3 dostarczono” z zapisem „P3 przedstawiono po P2”. Pierwsze zdanie dotyczy obecności elementu, drugie kolejności, która może być istotna dla funkcji. Jeżeli dziennik nie zawiera informacji o kolejności, nie przenosimy wiedzy o obecności do pola kolejności. Uczestnik powinien umieć podać dwie odrębne odpowiedzi nawet wtedy, gdy obie dotyczą tego samego papierowego arkusza.
+
+### 15.4. 🧪 Pracownia III — wspólna funkcja, różna miara i różny dowód
+
+Dwa warianty wystawy oznaczone R i S zawierają zadania o odpowiedzialnym rozpoznawaniu źródła. W R pytanie brzmi „Która instytucja wydała kartę?” i odpowiedzi to nazwy trzech fikcyjnych podmiotów. W S pytanie brzmi „Czy widzisz nazwę instytucji?” i odpowiedzi są „tak” oraz „nie”. Oba warianty mogą mieć tę samą planszę z czytelną nazwą.
+
+Fikcyjny autor raportu chce przedstawić obie odpowiedzi jako miarę tej samej umiejętności. Problem polega na tym, że zauważenie istnienia nazwy nie jest identyczne z rozpoznaniem, która nazwa należy do wydawcy. Wybór spośród trzech nazw wymaga dodatkowego odróżnienia wydawcy od innych podmiotów. Gdy zmieniono format, ale również treść pytania, nie można po prostu uznać, że różnica wyników jest skutkiem formatu. To zmiana celu operacyjnego, nie tylko typografii.
+
+Wyobraź sobie trzy hipotetyczne karty odpowiedzi. Karta X wskazuje prawidłowego wydawcę i poprawnie odróżnia go od sponsora. Karta Y rozpoznaje, że na plakacie widnieje nazwa, ale wybiera sponsora jako wydawcę. Karta Z jest pusta. W zadaniu R karta Y zawiera odpowiedź błędną, o ile wybór sponsora jest jasno błędny według klucza. W zadaniu S odpowiedź „tak” może być poprawna, choć uczestnik nie potrafi rozpoznać wydawcy. Karta Z nie zawiera odpowiedzi. Nie ma podstawy do przypisania jej błędu merytorycznego ani poprawności.
+
+**Rozwiązanie projektowe na papierze:** zdefiniuj wspólne kryterium „wskazanie prawidłowej nazwy wydawcy oraz odróżnienie jej od nazwy sponsora”. Następnie zaprojektuj dwa warianty, z których jeden umożliwia wybór przez zakreślenie tekstu, drugi przez dopasowanie etykiety. Oba warianty zawierają wszystkie nazwy, nie dają dodatkowych podpowiedzi i pozwalają przedstawić identyczną informację. Wspólny klucz określa kryterium; forma odpowiedzi pozostaje zmienna. To założenie o projekcie, nie empiryczne potwierdzenie równoważności.
+
+Napisz opis ograniczenia: „Warianty R i S nie mierzą tej samej umiejętności w dotychczasowym brzmieniu. Zaproponowano makietę wspólnego kryterium. Nie oceniono równoważności psychometrycznej ani wyników realnych odbiorców”. W taki sposób raport nie ukrywa luki pod atrakcyjnym hasłem „dostępność”. Dostępność formy i trafność zadania to osobne wymagania. W materiałach profilaktycznych ma to szczególne znaczenie: zrozumienie, że istnieje źródło, nie jest tym samym co umiejętność wskazania konkretnego wydawcy, daty i zakresu odpowiedzialności.
+
+### 15.5. 🗂️ Pracownia IV — mały rejestr decyzji adaptacyjnych
+
+Na papierze zaprojektuj kartę jednej modyfikacji z następującymi kolumnami: identyfikator elementu, stara wersja, nowa wersja, przyczyna, funkcja, dowód zachowania funkcji, różnica w kryterium pomiaru, status weryfikacji. Przykład dotyczy wyłącznie wymyślonej wystawy o źródłach.
+
+- Zmiana A1: zastąpiono kolorową legendę słownymi kategoriami, bez usuwania żadnej informacji. Karta z obiema wersjami pokazuje pełną równoważność kategorii treści. Status: zachowanie funkcji przewidziane i potwierdzone na poziomie makiety.
+- Zmiana A2: usunięto datę publikacji w celu skrócenia tekstu. Funkcja F2 nie jest zachowana w nowym egzemplarzu. Powód skrócenia został udokumentowany, ale sam powód nie sprawia, że informacja jest nadal dostępna.
+- Zmiana A3: zastąpiono zadanie klasyfikacji pytaniem o zadowolenie z planszy. Obie karty dotyczą wystawy, jednak druga dotyczy innego konstruktu. Zmiana nie jest zwykłym dostosowaniem formy; ocena edukacyjna i zadowolenie pozostają różnymi zmiennymi.
+- Zmiana A4: zachowano treść, lecz dostępne jest tylko zdjęcie pierwszej strony. Nie można ustalić obecności klucza. Status: brak podstawy do potwierdzenia F4.
+
+Wybierz dwie karty do połączenia w jeden raport. Gdy A1 i A2 weszły w skład tej samej fikcyjnej wersji, ten sam materiał może jednocześnie polepszyć czytelność legendy i utracić informację o dacie. Nie wpisuj jednej ogólnej oceny „lepsza” ani „gorsza”. Osobno opisz powiązane funkcje. Zwróć uwagę, że korzystna zmiana jednego składnika nie kompensuje automatycznie usunięcia innego, jeżeli oba mają różne cele. Również duża liczba zmian nie oznacza dużej utraty wierności; mogą dotyczyć wyłącznie typografii, ale może też istnieć pojedyncza bardzo istotna zmiana treści.
+
+Na koniec oddziel trzy poziomy dowodu: opis planu, dostępny egzemplarz oraz zapis wykonania zadania edukacyjnego. Plan może wykazać zamiar dostarczenia funkcji, egzemplarz jej obecność, natomiast zapis wyniku dowodzi wyłącznie tego, co zostało zdefiniowane i zarejestrowane w zadaniu. Brak jednego poziomu nie jest naprawiany samym zwiększeniem liczby dokumentów na innym poziomie. Trzy kopie projektu nie zastępują jednej karty wykonania.
+
+### 15.6. ✍️ Samodzielne zadania i klucz
+
+1. Makieta V3 zawiera wydawcę i datę w jednym polu, a nie w dwóch. Obie informacje są jednoznaczne. Czy F1 i F2 zostały utracone? Podaj argument różny od samego stwierdzenia, że wygląd jest nowy.
+2. Dziennik wersji V4 wymienia kartę P3, lecz w zachowanym pakiecie jest tylko P1. Oceń status P3 i nazwij rodzaj dowodu, którego brakuje.
+3. Zadanie pierwotne wymaga odróżnienia reklamodawcy od wydawcy. Wersja uproszczona prosi o zaznaczenie, czy plansza zawiera jakąkolwiek nazwę. Co uległo zmianie?
+4. Wersja V5 ma pełny tekst i klucz na drugiej stronie, jednak karta pierwszej próby nie została zachowana. Rozdziel twierdzenie o strukturze od twierdzenia o faktycznym przebiegu.
+5. Organizator oznaczył wszystkie modyfikacje jako planowane. W dokumentach jednej zmiany nie ma daty ani wcześniejszej decyzji. Jak opisać ten brak bez przypisywania winy?
+6. Wymyśl dostępną formę alternatywną zadania rozróżniania dwóch kategorii źródła. Wymień dwa elementy, które muszą pozostać wspólne, aby można było mówić o zachowaniu zamierzonej funkcji.
+
+**Klucz:** 1. Nie; forma pola jest odmienna, ale obie informacje są dostępne i rozróżnialne. 2. Dostarczenie P3 nieustalone; plan nie jest egzemplarzem realizacji. Potrzebny byłby dokument pokazujący faktyczną dostępność. 3. Zmieniło się kryterium i prawdopodobnie konstrukt: od klasyfikacji roli do identyfikacji obecności napisu. 4. Struktura umożliwia oddzielne pokazanie klucza, ale przebieg pierwszej próby nie jest udokumentowany. 5. „Zmiana stwierdzona, wcześniejsza decyzja i data nieustalone na podstawie dostępnych dokumentów”. 6. Przykładowo zamiast graficznego połączenia dwóch kartek można wpisać obok nazw odpowiednie słowo. Wspólne pozostają zestaw informacji i kryterium poprawnej klasyfikacji, bez dodatkowej podpowiedzi w jednej wersji. To propozycja, nie dowód równoważności.
+
+**Rubryka (12 pkt, lokalne ćwiczenie uzupełniające).** Każde zadanie: 2 pkt za prawidłową klasyfikację i specyficzne uzasadnienie, 1 pkt za poprawne rozpoznanie bez uzasadnienia albo niepełne rozróżnienie, 0 pkt za pomieszanie funkcji z formą, planu z wykonaniem lub brak odpowiedzi. Skala nie zastępuje głównej rubryki kursu. Prowadzący daje komentarz opisujący brakujące rozróżnienie i umożliwia ponowne rozwiązanie na nowych, fikcyjnych kartach.
+
+### 15.7. 🎬 Źródła i materiały multimedialne
+
+Sprawdzenie adresów, tytułów i dostępnych metadanych 26.12.2026. Publikacje metodologiczne służą rozróżnieniu procesu i rezultatu, nie ustalaniu skuteczności konkretnej profilaktyki. 
+- [Pérez i in., A modified theoretical framework to assess implementation fidelity of adaptive public health interventions](https://link.springer.com/article/10.1186/s13012-016-0457-8), Implementation Science, 2016, EN, publikacja otwarta, metodologia adaptacji i wierności.
+- [Miller i in., The FRAME-IS: a framework for documenting modifications to implementation strategies in healthcare](https://link.springer.com/article/10.1186/s13012-021-01105-3), 2021, EN, publikacja otwarta, uzasadnienie odrębnego zapisu zakresu i powodu zmiany.
+- [CDC Program Evaluation Framework, 2024](https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm), USA, EN, 26.09.2024, dokument instytucjonalny dotyczący modelu programu, procesu i rezultatów.
+- [FRAME-IS: Tracking Adaptations to Implementation Strategies](https://www.youtube.com/watch?v=7xTzQukiG6s), Implementation Science Video Library, Ana Baumann, Shannon Wiltsey-Stirman, Christopher Miller, Cassidy Gutner i Miya Barnett, EN, 15.09.2021, prezentacja metodologiczna związana z publikacją FRAME-IS.
+- [TIDIRC: Fidelity & Adaptation of Interventions in Implementation Science](https://www.youtube.com/watch?v=xA4FZhoZvvk), NCI Scientific Events and Resources, USA, EN, 17.10.2019, wykład o zgodności realizacji i modyfikacji.
+- [Fidelity to context: A realist perspective on implementation science](https://www.youtube.com/watch?v=vCL5xve0zpk), Andrew McLachlan, środowisko Australian Evaluation Society, Australia/Aotearoa Nowa Zelandia, EN, metadane wskazują 2025 r. bez potwierdzenia dokładnej daty; dyskusja kontekstu i funkcji programu.
+
+Publiczne linki, bez potwierdzonej odrębnej licencji do powielania nagrań. Zweryfikowano metadane, nie pełne odtworzenie i nie dostępność napisów; żadnego nagrania nie kopiowano. Własny tekst i diagram umożliwiają wykonanie zadań niezależnie od filmów.
+
+### 15.8. 💻 Specyfikacja ćwiczenia H5P (nieoperacyjna)
+
+W strukturze tego kursu nie potwierdzono istniejącego kompatybilnego pakietu H5P. Poniżej znajduje się pełna specyfikacja do późniejszego przygotowania, nie działająca aktywność. Tytuł „Funkcja, forma i dowód”, język PL, typ Question Set z sześcioma pytaniami jednokrotnego wyboru; 1 pkt za odpowiedź właściwą, 0 za pozostałe, informacja zwrotna po odpowiedzi, możliwość powtórzenia całego zestawu bez zmieniania wyniku rubryki. Kolejność odpowiedzi można mieszać; pytania nie zależą od koloru ani dźwięku.
+
+| Pytanie | Odpowiedź poprawna i komentarz | Dystraktor 1 i komentarz | Dystraktor 2 i komentarz |
+|---|---|---|---|
+| Zmieniono układ bez utraty treści. Co wiadomo? | Zachowano funkcję makiety; efekt odbioru jest osobny | Zawsze poprawiono wynik; brak dowodu | Program stracił funkcję; sam układ nie rozstrzyga |
+| Brak strony w kopii. Jaki status? | Nieustalony; brak pełnego egzemplarza | Na pewno jej nie było; kopia nie jest całością | Na pewno była; plan nie wystarcza |
+| Pytanie o nazwę zmieniono na pytanie o satysfakcję. | Zmieniła się mierzona cecha; to nie tylko format | Zmieniono czcionkę; treść się zmieniła | Zachowano identyczne kryterium; satysfakcja jest odrębna |
+| Klucz jest na oddzielnej stronie. Co wiadomo? | Struktura rozdziela próbę i klucz, przebieg osobny | Każdy zrobił próbę; nie wiadomo | Nie ma klucza; jest na stronie |
+| Nie ma daty decyzji o zmianie. | Zmiana i jej planowanie to osobne fakty | Decyzja była wcześniejsza; brak dowodu | Ktoś popełnił błąd; nie ustalono odpowiedzialności |
+| Alternatywna forma tego samego zadania wymaga czego? | Wspólnej funkcji i kryterium; efekt do oceny oddzielnie | Identycznego wyglądu; niekonieczny | Tego samego tytułu; nie wystarcza |
+
+Alternatywa tekstowa: tabela jest kompletną wersją ćwiczenia; po zasłonięciu kolumny odpowiedzi właściwej uczestnik uzasadnia wybór. Plan przyszłej kontroli: zweryfikować sześć pytań, jeden klucz w każdym, wszystkie komentarze, odczyt z klawiatury, poprawność polskiego tekstu, brak zależności od grafiki, powtórzenie i wynik 0–6. Nie przeprowadzono importu ani testu wykonawczego w Moodle. Przed wykorzystaniem kursu potrzebna recenzja dydaktyczna i merytoryczna.
