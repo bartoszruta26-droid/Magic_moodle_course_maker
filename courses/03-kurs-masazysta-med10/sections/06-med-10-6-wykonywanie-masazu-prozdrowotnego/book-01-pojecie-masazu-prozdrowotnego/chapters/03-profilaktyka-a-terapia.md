@@ -95,12 +95,83 @@ W fikcyjnej karcie zapisz przedmiot rozmowy, źródło informacji, granicę komp
 
 **Pamiętaj:** prawda oznacza uczciwe używanie danych, piękno – szacunek i godność osoby, sprawiedliwość – ten sam standard bezpieczeństwa niezależnie od sytuacji materialnej. W ćwiczeniu nie wystawia się zaświadczeń o kwalifikacji ani nie prowadzi zabiegów. Materiał pozostaje do rozbudowy i recenzji.
 
+## 7. Pracownia F: promocja zdrowia i dostęp zamiast przenoszenia odpowiedzialności
+
+Karta Ottawska WHO z 1986 r. oraz aktualne omówienie promocji zdrowia przez WHO [5] podkreślają znaczenie możliwości wpływania na własne zdrowie i czynników środowiskowych. Uczestnik powinien umieć odróżnić ogólną informację o zdrowiu od zapewnienia faktycznych warunków skorzystania z niej. Przykładowo udostępnienie odsyłacza do programu profilaktycznego nie oznacza jeszcze, że osoba umie go znaleźć, odczytać wymagania, umówić się lub dotrzeć do właściwej placówki. Nie jest to wina moralna osoby, która nie ma odpowiedniego dostępu lub czasu.
+
+Prowadzący przygotowuje plan fikcyjnego punktu edukacyjnego dla dorosłych. W planie znajdują się: ulotka, adres oficjalnego programu, możliwość uzyskania informacji ustnie oraz wykaz dostępnych kontaktów. Nie proponuje się rzeczywistych badań ani zabiegów. Uczestnicy identyfikują przeszkody, jakie mogą utrudnić odbiorcy skorzystanie z materiału, i wybierają odpowiednią korektę. Trzeba pozostawić możliwość odmowy i nie wymagać zakupu żadnej usługi.
+
+| Bariera | Przykładowe rozwiązanie organizacyjne | Granica wnioskowania |
+| --- | --- | --- |
+| Brak smartfona | Materiał w druku i informacja o właściwym kontakcie | Nie oznacza braku zainteresowania zdrowiem |
+| Trudność z czytaniem | Uzgodniona prostsza wersja tekstu lub odczytanie informacji | Nie uprawnia do oceny zdolności poznawczych |
+| Ograniczony dostęp czasowy | Wskazanie dostępnych kanałów i możliwości kontaktu | Nie obiecywać konkretnego terminu bez potwierdzenia |
+| Brak środków na płatną usługę | Wskazanie rzeczywiście dostępnej informacji o publicznych programach | Nie nakłaniać do zakupu pod pretekstem profilaktyki |
+| Różne preferencje zdrowotne | Przedstawić informacje i ograniczenia, umożliwić wybór | Nie diagnozować ani stawiać warunków moralnych |
+
+Zadanie końcowe: napisz dwa krótkie komunikaty do tej samej fikcyjnej osoby. Pierwszy zawiera wyłącznie adres strony, drugi objaśnia, czego można się z niej dowiedzieć i jaka jest dostępna droga wyjaśnienia pytań. Porównaj ich przydatność dla osoby, która ma ograniczony dostęp do internetu. Nie wpisuj, że konsultacja została już zorganizowana. Promocja zdrowia w tym przykładzie oznacza zmniejszanie bariery dostępu do informacji, a nie przejęcie przez kursanta decyzji klinicznej.
+
+## 8. Pracownia G: kontrola zrozumienia bez egzaminowania odbiorcy
+
+Metoda teach-back przedstawiona przez AHRQ [6] polega na sprawdzeniu, czy przekazana informacja jest dla odbiorcy zrozumiała. Nie jest to egzamin wiedzy osoby ani ocena jej zdolności intelektualnych. W tej lekcji stosujemy wyłącznie organizacyjny przykład, nie instrukcję przyjmowania leków. Jeżeli informacja okazuje się niejasna, zmieniamy sposób wyjaśnienia i ponownie pytamy, czy odbiorca wie, gdzie szukać dalszych wiadomości.
+
+**Materiał wideo:** [AHRQ Teach-Back Strategy: Video](https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback-video.html), EN, webinar dotyczący komunikacji w podstawowej opiece zdrowotnej. Strona wydawcy została sprawdzona, odsyłacz publiczny; nie potwierdzono licencji pozwalającej na kopiowanie filmu. Zajęcia mają pełną tekstową alternatywę i nie polegają na naśladowaniu instrukcji klinicznych.
+
+W pierwszej rundzie osoba A odczytuje fikcyjną informację o programie i mówi, że należy sprawdzić dostępne sposoby kontaktu w POZ. Osoba B powtarza, że ma już skierowanie i umówioną wizytę, choć w komunikacie nie było takiego potwierdzenia. Osoba A koryguje nieporozumienie i prosi o opisanie kolejnego kroku własnymi słowami. W drugiej rundzie zamieniamy role. W trzeciej rundzie obserwator sprawdza, czy uczestnik nie wprowadził w odpowiedzi niepotwierdzonego terminu, uprawnienia lub zapowiedzi określonego wyniku badania.
+
+| Wypowiedź fikcyjna odbiorcy | Zadanie osoby wyjaśniającej |
+| --- | --- |
+| „Czyli mam już wizytę?” | Wyjaśnić różnicę między wskazaniem kontaktu a rezerwacją |
+| „Czy wynik oznacza, że jestem chory?” | Wskazać konieczność właściwej interpretacji, nie stawiać diagnozy |
+| „Czy masaż może zastąpić badanie?” | Odróżnić cele, nie sugerować rezygnacji z odpowiedniej opieki |
+| „Czy nie muszę już szukać pomocy przy nowym objawie?” | Niezwłocznie skorygować; pilność ocenia właściwy zespół |
+
+## 9. Pracownia H: wskaźnik procesu a wynik zdrowotny
+
+Fikcyjny punkt edukacyjny wydał 80 ulotek. W kolejnej ankiecie 40 osób podało, że zna właściwy adres, a 16 zgłosiło próbę kontaktu z placówką. Prowadzący przekazuje dodatkową informację, że nie zebrano żadnych danych o wynikach badań ani o zmianach stanu zdrowia. Zadaniem kursanta jest nie pomylić zasięgu informacji, jej zrozumienia, podjęcia kontaktu i rzeczywistego efektu zdrowotnego.
+
+Jeżeli założymy, że 80 ulotek otrzymało 80 odrębnych anonimowych osób, a ankietowane odpowiedzi dotyczą tej samej grupy, udział osób wskazujących adres wynosi 40/80 = 50%. Udział zgłoszeń próby kontaktu wynosi 16/80 = 20%. Dla drugiego odsetka nie wolno użyć mianownika 40, dopóki nie ustalono, czy wszystkie próby kontaktu pochodziły z grupy znającej adres. Jeżeli 80 ulotek rozdano mniejszej liczbie osób, nie można na tej podstawie wyliczyć udziału osób bez znajomości rzeczywistego mianownika. Nie twierdzimy, że stan zdrowia poprawił się o 20% lub 50%.
+
+[Grafika źródłowa: j4p4n, Medical chart.svg](https://commons.wikimedia.org/wiki/File%3AMedical_chart.svg), OpenClipart/Wikimedia Commons, CC0 1.0; karta licencji sprawdzona 26.12.2026. **Opis alternatywny:** piktogram karty dokumentacji medycznej. W ćwiczeniu oznacza rodzaj dokumentu, a nie rzeczywisty wynik pacjenta. Na schemacie umieść odrębne oznaczenia dla informacji wydanej, kontaktu podjętego i wyniku rzeczywiście potwierdzonego. Piktogram nie zastępuje czytelnej etykiety tekstowej. Podano odsyłacz, nie kopiowano pliku.
+
+## 10. Pracownia I: przegląd materiałów promocyjnych i reklamowych
+
+Fikcyjny gabinet chce przygotować ulotkę edukacyjną dotyczącą profilaktyki. Na pierwszej stronie opisano masaż jako obowiązkową metodę dla każdego dorosłego. Drugi akapit zapewnia o zapobieganiu chorobom i odkładaniu badań. Trzeci zawiera link do odpłatnej usługi bez wyjaśnienia jej charakteru. Zadanie nie polega na opublikowaniu ogłoszenia. Uczestnik sporządza poprawioną wersję edukacyjną i wskazuje, że ewentualna oferta komercyjna jest odrębną informacją. Nie udzielamy porady prawnej w sprawie reklamy.
+
+| Fragment ogłoszenia | Wersja poprawiona do celów edukacyjnych |
+| --- | --- |
+| „Każdy dorosły powinien kupić ten masaż” | „Informacje o profilaktyce powinny uwzględniać potrzeby i sytuację odbiorcy” |
+| „Zabieg zastępuje konsultacje i badania” | „Masaż nie zastępuje właściwej oceny, badań i zaleceń zespołu” |
+| „Ta usługa zapobiega wszystkim chorobom” | „Nie ma podstaw do gwarantowania takich efektów” |
+| Łącze handlowe przedstawione jako niezależne źródło | Oddzielić bibliografię edukacyjną od oferty; nie warunkować dostępu do informacji od zakupu |
+
+Prowadzący prosi o dopisanie jednego zdania wskazującego, co trzeba zweryfikować przed wykorzystaniem konkretnej publikacji z internetu. Uczestnik wskazuje rodzaj źródła, datę, populację, mierzoną korzyść i ograniczenia dowodów. Jeśli film reklamuje produkt, samo oznaczenie reklamy nie przesądza o jego skuteczności. Jeśli tekst jest dostępny bez opłat, nie oznacza to automatycznie otwartej licencji do kopiowania. W materiałach kursowych podajemy rzeczywisty adres źródła i nie publikujemy cudzych nagrań bez właściwego uprawnienia.
+
+## 11. Zaliczenie rozszerzone i rejestr korekt
+
+Na koniec sporządź dwa akapity dla fikcyjnego odbiorcy: jeden dotyczy promocji zdrowia i dostępnych możliwości informacji, drugi opisuje granicę pomiędzy wsparciem komfortu i opieką medyczną. Każdy akapit powinien mieć osobny cel. Prowadzący ocenia, czy wypowiedź nie nakłada obowiązku korzystania z płatnych usług, czy nie obiecuje wyleczenia i czy w przypadku niepokojącego objawu wskazuje właściwą drogę oceny. Nie gromadzimy danych zdrowotnych kursantów. Ocena dotyczy zadania edukacyjnego, nie uprawnień do pracy z pacjentem.
+
+| Kryterium | Jak je sprawdzić |
+| --- | --- |
+| Cel | Nazwano profilaktykę albo inny uzgodniony cel bez obiecywania wyniku |
+| Źródło | Wskazano aktualnie dostępny, właściwy dokument |
+| Ograniczenia | Uczestnik umie nazwać brak informacji, zamiast go uzupełniać domysłem |
+| Wskaźniki | Poprawnie zdefiniowano mianownik i zmierzoną czynność |
+| Bezpieczeństwo | Odróżniono pilne zagrożenie od planowej edukacji i nie zalecono zmiany terapii |
+
+Po zaliczeniu uczestnik zapisuje jedną konkretną korektę, np. „nie należy opisywać otrzymania ulotki jako wykonania badania”. W przypadku błędu krytycznego dotyczącego bezpieczeństwa trzeba powtórzyć ćwiczenie. Dla każdej karty można korzystać z prostego tekstu zamiast tabeli; jeśli trudno obsłużyć odtwarzacz, równoważne zadanie można wykonać na podstawie opisu materiału. Projekt H5P Single Choice Set może później wykorzystać cztery karty z pracowni G i cztery z pracowni I. Nie wykonano pakietu ani jego importu.
+
+**Dalsza praca własna:** wybierz jeden publiczny materiał profilaktyczny, odczytaj jego tytuł, wydawcę, grupę adresatów i datę aktualizacji. Wskaż jedną sytuację, której ten materiał nie obejmuje, oraz jedno pytanie do właściwego personelu. Nie korzystaj z danych logowania innych osób ani nie wprowadzaj rzeczywistych informacji zdrowotnych do karty szkoleniowej. Jeżeli nie udało się potwierdzić aktualności adresu lub kryteriów programu, zanotuj to w pracy zamiast tworzyć własne kryteria. Zadanie nie wymaga wykonania żadnego badania.
+
 ## Źródła
 
 1. Pacjent.gov.pl. [Programy profilaktyczne](https://pacjent.gov.pl/profilaktyka/programy-profilaktyczne), PL.
 2. WHO. [Screening programmes: a short guide](https://www.who.int/publications/i/item/9789289054782), 2020, EN.
 3. Pacjent.gov.pl. [Program Moje Zdrowie](https://pacjent.gov.pl/program-moje-zdrowie), PL.
 4. NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN.
+5. WHO. [Health promotion](https://www.who.int/health-topics/health-promotion/), EN, dostęp 26.12.2026; omówienie Karty Ottawskiej.
+6. AHRQ. [Teach-Back Strategy: Video](https://www.ahrq.gov/patient-safety/reports/engage/interventions/teachback-video.html), EN, dostęp 26.12.2026.
+7. j4p4n. [Medical chart.svg](https://commons.wikimedia.org/wiki/File%3AMedical_chart.svg), OpenClipart, CC0, dostęp 26.12.2026.
 
 Dostęp 26.12.2026. H5P i import Moodle pozostają do wykonania.
 
