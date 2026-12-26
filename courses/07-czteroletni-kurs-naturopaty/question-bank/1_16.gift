@@ -1,6 +1,6 @@
 ::NAT_01_16_01 Odmowa::Rodzina prosi o wizytę duchownego, ale osoba jej odmawia. Jak odpowiedzieć? {
 =Uszanować odmowę i kontynuować zwykłą opiekę#Prośba rodziny nie zastępuje tej decyzji.
-~Zorganizować wizytę bez uprzedzenia#Brak zaskoczenia nie zastępuje zgody.
+~Zorganizować wizytę bez uprzedzenia#Zorganizowanie wizyty bez uzgodnienia nie zastępuje zgody.
 ~Uzależnić dalsze wsparcie od zgody#Odmowa nie może być karana.
 }
 
@@ -44,4 +44,28 @@
 =Ograniczyć treść i sprawdzić właściwego odbiorcę#Oceniaj każde pole względem celu prośby.
 ~Przekazać cały opis dla kompletności#Kompletna relacja nie musi być potrzebna do przekazania.
 ~Zastąpić opis odgadniętą religią osoby#Nie przypisuj osobie przekonań.
+}
+
+::NAT_01_16_09 Zakres::Czy art. 36 ustawy o prawach pacjenta automatycznie rozciąga obowiązki całodobowego podmiotu leczniczego na każdy gabinet? {
+=Nie, przepis określa zakres podmiotowy#Należy rozróżnić zakres prawny i dobrowolne wsparcie.
+~Tak, bez względu na rodzaj świadczenia#Sprawdź zakres i granice opisane w lekcji.
+~Tak, jeżeli prowadzący kurs tak zdecyduje#Wróć do właściwej procedury i dobrowolności.
+}
+
+::NAT_01_16_10 Wskaznik::Spośród pięciu przekazanych próśb trzy mają potwierdzenie odbioru. Jaki udział to potwierdzenia? {
+=60%#3/5 to 60%; potwierdzenie odbioru nie oznacza zrealizowania wizyty.
+~37,5%#Sprawdź zakres i granice opisane w lekcji.
+~100%#Wróć do właściwej procedury i dobrowolności.
+}
+
+::NAT_01_16_11 Pogorszenie::Pacjent w szpitalu doświadcza pogorszenia zdrowia i prosi o duchownego. Co należy uczynić? {
+=Bez zwłoki przekazać objaw właściwemu zespołowi i umożliwić koordynację kontaktu zgodnie z uprawnieniami pacjenta#Pomoc kliniczna i uprawnienie do kontaktu są odrębne.
+~Czekać na duchownego przed powiadomieniem zespołu#Sprawdź zakres i granice opisane w lekcji.
+~Odmówić dostępu na podstawie samej pory dnia#Wróć do właściwej procedury i dobrowolności.
+}
+
+::NAT_01_16_12 Odmowa i jakosc::Osoba wycofała prośbę przed przekazaniem. Jak opisać wynik? {
+=Uszanowano wycofanie i prośby nie przekazano#Kryterium jakości obejmuje dobrowolność.
+~Odmowa jest automatycznie niepowodzeniem opieki#Sprawdź zakres i granice opisane w lekcji.
+~Wizyta została wykonana#Wróć do właściwej procedury i dobrowolności.
 }

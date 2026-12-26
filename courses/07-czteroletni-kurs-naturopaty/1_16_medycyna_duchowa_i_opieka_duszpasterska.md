@@ -104,7 +104,7 @@ W parach przeczytajcie odpowiedzi i porównajcie z pierwotnymi wypowiedziami. Ni
 ## 8. Sześć przypadków dotyczących koordynacji i granic
 
 1. **Osoba chce chwili samotności, ale krewny nalega na rozmowę religijną.** Uznaj wybór osoby; zapytaj o rzeczywistą możliwość spokojnego miejsca. Nie zobowiązuj jej do rozmowy.
-2. **Placówka ma określone godziny odwiedzin.** Ustal dostępny tryb kontaktu u koordynatora; nie twórz nieautoryzowanego wyjątku. Prawo do opieki duszpasterskiej nie zwalnia z reguł bezpieczeństwa.
+2. **Placówka ma określone godziny odwiedzin.** Ustal dostępny tryb kontaktu u koordynatora; nie twórz nieautoryzowanego wyjątku ani nie traktuj zwykłych godzin odwiedzin jako automatycznej podstawy odmowy prawa do opieki duszpasterskiej. Stosowne rozwiązanie ustala właściwy zespół.
 3. **Pracownik przyjmuje prośbę podczas obchodu.** Przekaż ją właściwą drogą z zachowaniem prywatności, uzgodnij moment niewchodzący w kolizję ze świadczeniami.
 4. **Osoba nie wie, czy chce rozmowy o przekonaniach.** Pozostaw decyzję otwartą. Zgoda na obecność kogoś bliskiego nie oznacza zgody na rozmowę religijną.
 5. **Rozmówca oczekuje wyjaśnienia problemu zdrowotnego na podstawie duchowości.** Uznaj znaczenie przekonań dla niego, lecz nie potwierdzaj etiologii choroby ani skuteczności rytuału. Ułatw konsultację.
@@ -112,9 +112,55 @@ W parach przeczytajcie odpowiedzi i porównajcie z pierwotnymi wypowiedziami. Ni
 
 ## 9. Sprawdzenie jakości i projekt interaktywny
 
-Zespół ocenia trzy momenty: zaproszenie do rozmowy, uzgodnienie prośby oraz potwierdzenie przekazania. Posłuż się skalą dydaktyczną 0–2 punkty za każdy moment oraz 0–2 za bezpieczeństwo i prywatność. Skala nie służy do oceny duchowości, stanu psychicznego ani klinicznej jakości opieki. Jeżeli grupa uzyska 8/10 punktów, wciąż musi poprawić każdy błąd polegający na wymuszeniu kontaktu lub opóźnieniu potrzebnej pomocy. Dobre wyniki w pozostałych kryteriach nie kompensują tych błędów.
+Zespół ocenia trzy momenty: zaproszenie do rozmowy, uzgodnienie prośby oraz potwierdzenie przekazania. Posłuż się skalą dydaktyczną 0–2 punkty za każdy moment oraz 0–2 za bezpieczeństwo oraz osobno 0–2 za prywatność. Skala nie służy do oceny duchowości, stanu psychicznego ani klinicznej jakości opieki. Jeżeli grupa uzyska 8/10 punktów, wciąż musi poprawić każdy błąd polegający na wymuszeniu kontaktu lub opóźnieniu potrzebnej pomocy. Dobre wyniki w pozostałych kryteriach nie kompensują tych błędów.
 
 **Projekt H5P (tekst, nie pakiet):** wybór następnego działania w przypadkach 1–6, po trzy opcje, wyjaśnienie błędnej odpowiedzi i możliwość powtórzenia. Przykładowe pytanie: „Osoba odmówiła dalszej rozmowy. Czy przekazać jej dane, negocjować zgodę czy zakończyć temat?”. Odpowiedź: zakończyć temat, jeśli nie występuje odrębna sytuacja wymagająca działania ochronnego. Odbiorcy z ograniczeniami komunikacji otrzymują równoważny zapis tekstowy. Importu H5P ani wykonania w Moodle nie testowano.
+
+
+## 10. Pracownia K. Rozróżnienie podstawy prawnej i organizacji wsparcia
+
+Na podstawie [ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta, rozdział 10, art. 36–38](https://eli.gov.pl/api/acts/DU/2024/581/text.html) oraz aktualnego [informatora Rzecznika Praw Pacjenta](https://www.gov.pl/web/rpp/prawo-pacjenta-do-opieki-duszpasterskiej) (PL, dostęp 26.12.2026) uczestnicy ustalają zakres prawa do opieki duszpasterskiej. W przepisach jest mowa o pacjentach określonych podmiotów leczniczych udzielających stacjonarnych i całodobowych świadczeń zdrowotnych. Art. 37 dotyczy obowiązku umożliwienia kontaktu z duchownym wyznania pacjenta w sytuacji pogorszenia się zdrowia lub zagrożenia życia. Art. 38 określa ponoszenie kosztów realizacji tych uprawnień przez podmiot leczniczy, z zastrzeżeniem przepisów odrębnych. Nie wynika z tego prawo osoby prowadzącej kurs do wprowadzania własnych zasad kontaktu ani do wyznaczania duchownego bez uwzględnienia decyzji pacjenta. Prawo do właściwej pomocy medycznej pozostaje niezależne.
+
+| Fikcyjna karta | Właściwe pytanie |
+|---|---|
+| Pobyt w szpitalu i zgłoszona potrzeba rozmowy | Jak placówka zapewnia dostęp do opieki duszpasterskiej? |
+| Pogorszenie zdrowia i prośba o kontakt z duchownym | Czy zespół kliniczny został poinformowany bez zwłoki i czy kontakt z duchownym jest organizowany odpowiednią drogą? |
+| Rozmowa w gabinecie niezapewniającym świadczeń całodobowych | Jaka jest właściwa podstawa i dostępna forma dobrowolnego wsparcia, bez automatycznego przenoszenia procedury szpitalnej? |
+| Osoba odmawia wizyty | Czy uszanowano jej wybór i zachowano właściwą opiekę zdrowotną? |
+| Niejasność dotycząca kosztów kontaktu | Czy sprawdzono właściwe przepisy i informacje placówki zamiast obiecywać konkretny sposób rozliczenia? |
+
+W zadaniu jedna osoba przygotowuje zwięzłe wyjaśnienie dla fikcyjnego pacjenta, druga sprawdza jego zgodność z zakresem przepisu. W wyjaśnieniu oddziel prawo od organizacyjnej ścieżki jego realizacji. Jeśli prośba nie może zostać spełniona zwykłą drogą, nie odrzucaj jej automatycznie; trzeba ustalić właściwe rozwiązanie u uprawnionego zespołu. Rzecznik Praw Pacjenta podkreśla potrzebę poufności i uwzględnienia bezpieczeństwa zdrowotnego oraz organizacji świadczeń. Takie uwzględnienie nie jest dowolnym uprawnieniem personelu do ignorowania prawa pacjenta. W prawdziwej sprawie spornej wymagane jest sprawdzenie bieżącego brzmienia przepisów i szczegółowych okoliczności.
+
+## 11. Pracownia L. Kontrola jakości przekazywania próśb
+
+W fikcyjnym zestawieniu szkoleniowym w ciągu jednego tygodnia zgłoszono osiem próśb. Dwie osoby wycofały prośbę przed wysłaniem, pięć próśb przekazano właściwym odbiorcom, a jedna wymagała dodatkowego ustalenia kanału przekazania. Spośród pięciu przekazanych spraw odbiór potwierdzono w trzech. Nie wiadomo, czy każda z tych trzech wizyt się odbyła. Opisujemy oddzielnie każdą czynność, ponieważ samo potwierdzenie odbioru nie jest potwierdzeniem wykonania.
+
+| Wskaźnik szkoleniowy | Wynik | Znaczenie |
+|---|---:|---|
+| Przekazane prośby wśród wszystkich zgłoszonych | 5/8 = 62,5% | Opis organizacji, nie skuteczności opieki |
+| Prośby wycofane przed przekazaniem | 2/8 = 25% | Odnotowanie decyzji, nie niepowodzenie |
+| Potwierdzenia pośród przekazanych próśb | 3/5 = 60% | Odbiór, nie liczba wizyt |
+| Prośba wymagająca ustalenia | 1/8 = 12,5% | Potrzeba właściwego kanału |
+
+Jeżeli grupa uzna wszystkie osiem spraw za niezrealizowane wizyty, myli etapy procesu. Jeżeli uzna wycofanie prośby za błąd osoby, narusza dobrowolność. Uczestnicy uzupełniają kartę tak, by określić dalszą czynność wyłącznie w sytuacjach, w których jest ona rzeczywiście potrzebna i uzgodniona. Nie chcemy zwiększać wskaźnika realizacji poprzez nacisk na osoby, które odmówiły. Nie zapisujemy wyznania, diagnozy i realnych identyfikatorów w zestawieniu szkoleniowym.
+
+W [wytycznych NHS England dla organizacji opieki duszpasterskiej](https://www.england.nhs.uk/wp-content/uploads/2023/08/B1073i-nhs-chaplaincy-guidelines-for-nhs-managers-on-pastoral-spiritual-and-religious-care-august-23.pdf#page=12) (EN, 2023) opisano uwzględnienie informacji zwrotnej oraz ochrony poufności w systemach jakości. W ćwiczeniu przekształcamy to w zasadę: oceniamy sposób dostępu i organizacji, a nie stan duchowy osoby. Jest to zagraniczny przykład organizacyjny, nie polska norma prawna.
+
+## 12. Pracownia M. Karta informacji zwrotnej i bezpieczne zakończenie
+
+Opracuj fikcyjną kartę z trzema pytaniami: czy osoba mogła swobodnie podjąć decyzję, czy rozumiała oferowaną pomoc i czy uzgodniony kontakt miał właściwy przebieg. Odpowiedź może być anonimowa, nieudzielona lub zawierać uwagę o problemie organizacyjnym. Nie pytamy o stopień wiary, ocenę duchownego na podstawie wyznania ani o szczegółową treść rozmowy. Jeżeli uczestnik chce zakończyć ćwiczenie, może to zrobić bez wyjaśniania przyczyny.
+
+Przykład: fikcyjna osoba opisuje, że czuła się wysłuchana, lecz nie otrzymała informacji, kto ma zająć się jej prośbą. Wniosek dotyczy potrzeby wyjaśnienia dalszej drogi. Nie jest to dowód, że poprawił się stan zdrowia albo że określony sposób rozmowy jest skutecznym leczeniem. Druga osoba mówi, że nie chciała kontaktu, a jej odmowa została zaakceptowana. Prawidłowy wynik organizacyjny polega tu na szacunku dla decyzji, nie na wykonaniu wizyty.
+
+Na zakończenie przetestuj fikcyjny komunikat o zakresie dostępnego wsparcia. Poproś innego uczestnika o powtórzenie własnymi słowami informacji o możliwości odmowy i właściwej reakcji na nowy objaw. Jeżeli komunikat jest niejasny, popraw go bez oceniania rozmówcy. Karta końcowa wymaga odrębnego wskazania: kto ma podjąć dalszą czynność, czy została ona uzgodniona oraz na jakiej podstawie można potwierdzić jej wykonanie. Nie wykraczamy poza kompetencje, nie opóźniamy pomocy i nie obiecujemy rezultatów klinicznych.
+
+### Dwa dodatkowe scenariusze organizacyjne
+
+Pierwsza fikcyjna osoba chciałaby rozmawiać z kimś, kto zna jej język, ale nie wskazuje własnego wyznania. Nie zakładaj, że narodowość lub język pozwalają ustalić przekonania. Sprawdź najpierw preferowany sposób rozmowy i właściwe wsparcie komunikacyjne; przekaż wyłącznie uzgodnioną potrzebę. Druga osoba chciałaby porozmawiać z duchownym, lecz informacja o drodze kontaktu jest nieczytelna. Nie obiecuj konkretnego terminu. Wyjaśnij, kto w placówce może pomóc zorganizować kontakt, i odnotuj, czy prośbę faktycznie przekazano.
+
+W każdej z dwóch sytuacji poproś o wskazanie jednego zadania, które można wykonać w granicach roli, i jednego działania, którego nie wolno podjąć na podstawie samego przypuszczenia. Samo zapisanie zadania do realizacji nie potwierdza jeszcze odpowiedzi. Wynik ćwiczenia powinien opisywać rzeczywisty stan sprawy oraz bezpieczną alternatywę w razie braku możliwości wykonania uzgodnionej czynności.
+
+[Bank pytań GIFT](question-bank/1_16.gift) rozwija ocenę decyzji w fikcyjnych przypadkach. 
 
 ## Piśmiennictwo
 
@@ -126,3 +172,5 @@ Zespół ocenia trzy momenty: zaproszenie do rozmowy, uzgodnienie prośby oraz p
 
 6. World Health Organization. [Psychological first aid: guide for field workers](https://iris.who.int/bitstream/handle/10665/44615/9789241548205_eng.pdf). Dostęp 26.12.2026. Zasady ogólnego wsparcia, nie protokół terapii.
 7. Rzecznik Praw Pacjenta. [Prawo do opieki duszpasterskiej](https://www.gov.pl/web/rpp/prawo-do-opieki-duszpasterskiej). Dostęp 26.12.2026.
+
+8. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta. [Tekst jednolity i art. 36–38](https://eli.gov.pl/api/acts/DU/2024/581/text.html), z uwzględnieniem późniejszych zmian. Dostęp 26.12.2026.
