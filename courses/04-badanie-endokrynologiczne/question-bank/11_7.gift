@@ -1,0 +1,71 @@
+::ENDO_11_07_PRZEKAZ_01::Co wynosi S dla źródła 1,3,5 {
+=9#S jest sumą trzech liczb
+~22#22 jest W
+~15#To nie suma pól
+}
+
+::ENDO_11_07_PRZEKAZ_02::Co wynosi W dla źródła 1,3,5 {
+=22#Jeden plus sześć plus piętnaście
+~9#Dziewięć jest S
+~18#Brakuje odpowiednich składników
+}
+
+::ENDO_11_07_PRZEKAZ_03::Co ujawnia A2 {
+=S zgodne, W niezgodne#Przestawione pola zmieniają W
+~S i W identyczne#W kopii wynosi 20
+~Źródło jest fałszywe#Nie znamy prawdziwości treści
+}
+
+::ENDO_11_07_PRZEKAZ_04::Co pokazuje A4 {
+=Obie sumy zgodne mimo różnej trójki#Sumy nie odtwarzają zawsze trójki
+~Trójka identyczna#Porównaj trzy pola
+~Brak danych#Wszystkie trzy pola są podane
+}
+
+::ENDO_11_07_PRZEKAZ_05::Brakujące b w B1 przy podanych założeniach {
+=4#Jedenaście minus dwa minus pięć
+~5#Pięć to c
+~6#Nie spełnia S
+}
+
+::ENDO_11_07_PRZEKAZ_06::Jaka jest sprzeczność B4 {
+=S daje b cztery, W daje b sześć#Dwa równania nie dają wspólnego rozwiązania
+~Obie dają b cztery#W wymaga sześciu
+~Obie dają b sześć#S wymaga czterech
+}
+
+::ENDO_11_07_PRZEKAZ_07::Ile trójek spełnia równania w C {
+=5#a od zera do czterech, c równe a
+~1#Bez informacji o b jest pięć
+~9#Nie wszystkie a mieszczą się w regule
+}
+
+::ENDO_11_07_PRZEKAZ_08::Która trójka zostaje po odczycie b równego 3 {
+=3,3,3#c musi być równe a
+~2,3,4#Nie zachowuje c równe a
+~1,3,5#Nie zachowuje c równe a
+}
+
+::ENDO_11_07_PRZEKAZ_09::Co oznacza D3 {
+=Dane V2, kontrola V1#Wersje są różne
+~Dane V1 i kontrola V1#Trójka jest z V2
+~Prawdziwość danych V2#Nie wnioskuj o prawdziwości
+}
+
+::ENDO_11_07_PRZEKAZ_10::Co potwierdzają sumy D4 obliczone z kopii {
+=Zgodność rachunku na kopii#Kopia jest własnym źródłem obliczenia
+~Niezależną wierność źródłu#Potrzeba odrębnego punktu odniesienia
+~Brak zmiany pól#Trójki D2 i D4 różnią się
+}
+
+::ENDO_11_07_PRZEKAZ_11::Jak opisać wyliczone brakujące pole {
+=Wartość wyliczona warunkowo#Zachowaj źródło rachunku
+~Wartość odczytana bezpośrednio#Brakowało odczytu
+~Wartość pewna bez przesłanek#Rachunek wymaga założeń
+}
+
+::ENDO_11_07_PRZEKAZ_12::Co oznacza zgodność dwóch sum {
+=Zgodność dwóch sprawdzonych relacji#Zakres dowodu jest ograniczony
+~Dowód identyczności wszystkich pól#A4 jest kontrprzykładem
+~Dowód prawdziwości pierwotnego zliczenia#To oddzielne pytanie o treść
+}
