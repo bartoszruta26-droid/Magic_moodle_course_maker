@@ -274,6 +274,23 @@ W ćwiczeniu prowadzimy dwa oddzielne zapisy. **Opis inspirowany ICF** odpowiada
 
 **Ćwiczenie:** uzupełnij [kartę rozdzielania opisu i pomiaru (CSV)](materialy/16_11_icf_whodas_karta.csv). Prowadzący uznaje odpowiedź, jeśli uczestnik odróżnia obserwację od relacji, zachowuje opis pomocy i otoczenia oraz jawnie wskazuje, kiedy nie ma pomiaru. Nie ćwiczymy przechodzenia po schodach ani dokonywania oceny klinicznej; pracujemy na opisach. W razie alarmu pierwszeństwo ma odpowiednia ścieżka opieki, a nie uzupełnianie karty funkcjonowania.
 
+### 16.11.13.2. Zmiana wyniku: błąd pomiaru, ważność kliniczna i cel osoby
+
+Przed interpretacją dwóch punktacji zapisz narzędzie, wersję, warunki badania i kierunek skali. Rozróżnij najmniejszą zmianę wykrywalną z uwzględnieniem błędu pomiaru (SDC, często nazywaną MDC) od najmniejszej zmiany uznawanej za ważną klinicznie (MIC/MCID). Te wielkości odpowiadają na różne pytania. Nie zakładaj, że przekroczenie jednej automatycznie rozstrzyga drugą ani że wskazuje przyczynę zmiany. Przewodnik COSMIN [17] omawia te pojęcia osobno w kontekście właściwości pomiarowych.
+
+Pracujemy na wynikach fikcyjnych, nie wykonujemy testu równowagi. W prospektywnej pracy Beauchamp i wsp. [18], obejmującej 50 osób po udarze korzystających z rehabilitacji ambulatoryjnej, oszacowanie MDC₉₅ dla sumy Mini-BESTest wyniosło 3,2 pkt, a autorzy zaproponowali 4 i 5 pkt jako wielkości odpowiednio małej i znacznej poprawy. W badaniu wystąpiła słaba zgodność ocen poprawy dokonywanych przez terapeutów i pacjentów; nie wyznaczono równoważnych progów dla pogorszenia. Nie przenosimy tych liczb bez weryfikacji na inne populacje, skale czy warunki badania.
+
+| Karta | Dane do odczytu | Wniosek w granicach ćwiczenia |
+|---|---|---|
+| ZW1 | 15 → 18 pkt, porównywalne warunki | +3 pkt, poniżej podanego MDC₉₅. Nie dowodzi to braku ważnej dla osoby zmiany. |
+| ZW2 | 15 → 19 pkt, porównywalne warunki | +4 pkt, powyżej podanego MDC₉₅ i na poziomie proponowanej małej poprawy w opisanej populacji. |
+| ZW3 | 16 → 21 pkt | +5 pkt; odnieś do oszacowania badaczy, ale nie deklaruj automatycznie osiągnięcia indywidualnego celu rehabilitacji. |
+| ZW4 | 20 → 16 pkt | −4 pkt; badanie dostarczało oszacowań poprawy, nie równoważnego progu ważnego pogorszenia. |
+| ZW5 | 15 → 20 pkt, nieznane warunki pomiaru końcowego | +5 pkt arytmetycznie; brak danych o porównywalności ogranicza interpretację. |
+| ZW6 | 17 pkt przy przyjęciu, brak wyniku końcowego | Nie można obliczyć różnicy ani przyjąć wyniku zerowego. |
+
+W parze oblicz różnice ze wszystkich dostępnych kart. Dla ZW3 dopisz fikcyjny cel uczestniczenia (np. samodzielny udział w spotkaniu rodzinnym) i wskaż odrębną informację potrzebną do jego oceny. Nie zastępuj samoopisu człowieka punktacją testu. Jeżeli występuje nowy objaw alarmowy, priorytet ma pilna pomoc, a nie interpretacja prostego rachunku. Publikacja [18] jest dostępna po angielsku na CC BY-NC 4.0; podajemy odsyłacz i własne przykłady, nie kopiujemy jej tabel ani formularza.
+
 ## 16.11.14. Zamknij warsztat i przygotuj się do pełnej symulacji
 
 W [spisie modułu](course.md) odszukaj ćwiczenia pełnego badania z numerem 16.12. Z tej lekcji zabierz trzy decyzje: czy ze względu na stan trzeba przerwać lub zaniechać zadań, jakie dane rzeczywiście zmieniają interpretację oraz co odbiorca ma zrobić po otrzymaniu przekazu. Dobry przebieg symulacji nie musi oznaczać, że wypełniono wszystkie pola lub że każdą próbę warto było wykonać. Zakończenie z bezpiecznym przekazaniem po rozpoznaniu alarmu jest poprawnym wynikiem scenariusza.
@@ -315,3 +332,5 @@ Sprawdzenie odnośników i metadanych: **4 grudnia 2026 r.** Filmy wybrano ze wz
 14. TheAANEM. What to Expect During Nerve Conduction Study and EMG Test [wideo w Internecie]. YouTube; 2013 wrz 17 [dostęp 4 grudnia 2026]. [Nagranie](https://www.youtube.com/watch?v=GalU9SWiYic).
 15. Canadian Red Cross / Croix-Rouge canadienne. How to Recognize and Respond to a Stroke: First Aid Tips [wideo w Internecie]. YouTube; 2025 paź 15 [dostęp 4 grudnia 2026]. [Nagranie](https://www.youtube.com/watch?v=WKGs9qbVugk).
 16. World Health Organization. WHO Disability Assessment Schedule 2.0 [Internet]. Geneva: WHO [dostęp 4 grudnia 2026]. [Opis wersji i sposobów punktowania](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule). Bez reprodukcji formularzy.
+17. COSMIN. [Manual for systematic reviews of PROMs, wersja 2, właściwość pomiarowa 6](https://www.cosmin.nl/wp-content/uploads/COSMIN-manual-V2_final.pdf#page=186). EN, odczyt 26 grudnia 2026; pomiar błędu i rozróżnienie SDC/MIC.
+18. Beauchamp MK, Niebuhr R, Roche P, Kirkwood R, Sibley KM. A prospective study to establish the minimal clinically important difference of the Mini-BESTest in individuals with stroke. Clin Rehabil. 2021;35(8):1207–1215. doi:10.1177/02692155211025131. [Publikacja, CC BY-NC 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC8273365/). Odczyt 26 grudnia 2026.
