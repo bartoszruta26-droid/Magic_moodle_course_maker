@@ -156,6 +156,192 @@ Zespół analizuje dziesięć fikcyjnych przypadków. W ośmiu potwierdzono odbi
 
 [Bank ośmiu pytań GIFT](question-bank/7_11.gift) stanowi tekstową wersję sprawdzianu. Uczestnik powinien potrafić nazwać brakujące dane i właściwy sposób przekazu, nawet gdy nie może postawić rozpoznania. H5P pozostaje projektem do późniejszego przygotowania i testów.
 
+
+## 7.11.14. 🧭 Mapa zasięgu sprostowania: wersja źródłowa, zależne dokumenty i potwierdzony odczyt
+
+**Cel:** uczestnik potrafi prześledzić, do których elementów dokumentacji odnosi się fikcyjne sprostowanie raportu, wskazać różnicę między korektą jednego pola a zastąpieniem całego dokumentu oraz udokumentować, jakie kolejne osoby rzeczywiście potwierdziły odczyt właściwej wersji. Nie interpretuje wyników, nie określa klinicznych skutków sprostowania ani postępowania. Pracuje nad wymyślonym obiegiem kartek zawierających oznaczenia literowe, nie prawdziwy dokument medyczny. Zapis nie stanowi rzeczywistej procedury placówki. Warsztat trwa około 90 minut, z czego nie mniej niż 60 minut przeznacza się na rozwiązanie przykładu, cztery stacje i wykonanie mapy zależności.
+
+### A. Teoria: co jest sprostowane, a co zależy od sprostowanego pola?
+
+W dokumentacji pojedyncza informacja może wystąpić w kilku postaciach. Raport źródłowy, notatka robocza, cytat w przekazie i zestawienie zbiorcze mogą odwoływać się do tego samego zdarzenia, ale niekoniecznie tej samej wersji dokumentu ani tego samego pola. W przypadku korekty samo posiadanie najnowszego raportu nie oznacza, że wszystkie dokumenty pochodne zostały odpowiednio oznaczone lub odczytane. Trzeba odróżnić aktualizację źródła od aktualizacji wiedzy osób, które korzystały z jego wcześniejszej wersji. Badania jakości procesów laboratoryjnych wskazują, że monitorowanie sprostowań i śladów przekazu może ujawniać luki w obiegu informacji [8–10].
+
+Wyobraź sobie, że zbiór R zawiera dwa pola A i B. Pole A zostaje skorygowane, a pole B pozostaje bez zmian. Notatka N przytacza A, a zestawienie Z przytacza wyłącznie B. W takim modelu związek N ze sprostowaniem jest inny niż związek Z. Nie rozstrzygamy, czy zmiana A ma znaczenie kliniczne: uczymy się tylko identyfikować jej zakres i wskazywać, które dokumenty wykorzystały wskazane pole. Dodatkowo musimy wiedzieć, czy kopia K przytaczała N w całości, czy tylko pewien fragment, oraz czy znamy jej odbiorców. Zależność od wcześniejszej wersji może być bezpośrednia lub pośrednia.
+
+| Pojęcie | Co oznacza w ćwiczeniu | Błąd w rozumowaniu |
+| --- | --- | --- |
+| Tożsamość zdarzenia | Którego umownego raportu dotyczy wpis | Uznanie nowej wersji za nowe zdarzenie |
+| Wersja źródła | Które wydanie danego raportu jest przedmiotem odwołania | Uznanie samego identyfikatora za dowód aktualności |
+| Zakres korekty | Które pola zostały jawnie zmienione, zastąpione lub wycofane | Automatyczne anulowanie wszystkich pól |
+| Zależność dokumentu | Której wersji i których pól użyto | Wnioskowanie o treści kopii z samej jej nazwy |
+| Potwierdzony odczyt | Udokumentowana informacja dotycząca konkretnej wersji i odbiorcy | Zapis „wszyscy wiedzą” po wysłaniu wiadomości |
+| Wykonanie późniejszej czynności | Odrębny ślad tego, co uzgodniono i rzeczywiście wykonano | Utożsamianie poprawnego odczytu z zakończeniem sprawy |
+
+Trzy sytuacje wymagają szczególnie uważnego rozdzielenia. Pierwsza to korekta jednego pola przy niezmienionych innych polach. Druga to zastąpienie całego dokumentu, kiedy autor wskazuje, że poprzednie wydanie już nie stanowi aktualnego raportu. Trzecia to odwołanie wynikające z błędnego przypisania dokumentu, przy którym nie wolno podtrzymywać wcześniejszego powiązania tylko dlatego, że inne pola nadal się zgadzają. Kursant nie dokonuje żadnego z tych działań w prawdziwym systemie. Rozpoznaje w fikcyjnym modelu, co jawnie potwierdzono.
+
+Jeżeli dokument N ma charakter historyczny, późniejsze sprostowanie nie oznacza, że trzeba usunąć fakt jego wcześniejszego istnienia. Historia opisuje, którą informacją dysponowano w określonym momencie. Stan aktualny może być inny. W modelu zapis historyczny i aktualny odczyt to dwie różne płaszczyzny. Ceną zacierania historii jest utrata możliwości ustalenia, kiedy i z jakiego źródła powzięto daną informację. Właściwe reguły dokumentacji i dostępu w rzeczywistej placówce należą do kompetentnych osób i jej zatwierdzonych procedur; poniższe stacje nie rozstrzygają wymagań prawnych.
+
+### B. Infografika w trzech stanach: od publikacji do sprawdzenia zasięgu
+
+**Stan 1 — przed korektą.**
+
+```mermaid
+flowchart LR
+ A["Raport R v1<br/>pola A i B"] --> C["Notatka N<br/>użyła pola A"]
+ A --> D["Zestawienie Z<br/>użyło pola B"]
+ C --> E["Kopia K<br/>pochodzi z N"]
+```
+
+**Podpis i alt 1:** raport R v1 zawiera pola A i B. Notatka N zależy od A, zestawienie Z od B, kopia K od N. Zaczynamy od mapy udokumentowanych zależności, nie od listy osób, które mogły otrzymać wynik.
+
+**Stan 2 — ujawniono sprostowanie.**
+
+```mermaid
+flowchart LR
+ A["R v1: historia"] --> B["R v2: korekta tylko A"]
+ A --> C["N: zależy od A v1"]
+ A --> D["Z: zależy od B v1"]
+ C --> E["K: kopia N"]
+ B --> F["Odkryj zakres korekty"]
+ F --> C
+ F --> E
+```
+
+**Podpis i alt 2:** R v2 zmienia tylko pole A. Wersja v1 zostaje na mapie jako historia. N ma zależność bezpośrednią od A, K pośrednią przez N; Z przytacza B, którego korekta nie obejmuje. Strzałki nie oznaczają wykonania kontaktu, lecz obszar sprawdzanego zakresu.
+
+**Stan 3 — zweryfikowano jedną gałąź, druga jest otwarta.**
+
+```mermaid
+flowchart LR
+ A["R v2: aktualne źródło"] --> C["N: potwierdzono ponowny odczyt"]
+ C --> E["K: status nieustalony"]
+ A --> D["Z: B nie zmieniono"]
+ E --> F["Brak dowodu zamknięcia całej sieci"]
+```
+
+**Podpis i alt 3:** ponowny odczyt właściwej wersji przez osobę odpowiedzialną za N potwierdzono; odczytu u odbiorcy kopii K nie potwierdzono. Z dotyczy niezmienionego B. Nie ma podstaw do zamknięcia całej sieci zależności. Trzy diagramy są autorskimi statycznymi stanami graficznymi. Nie jest to działająca animacja ani schemat informatyczny rzeczywistej placówki.
+
+### C. ✍️ Rozwiązany przykład: dwie kartki R, trzy zależne dokumenty
+
+Wymienione dokumenty zawierają wyłącznie fikcyjne etykiety, nie wyniki badań klinicznych. A jest polem kodu opisu, B polem kodu kategorii organizacyjnej. A w wersji pierwszej ma symbol M, w drugiej N. B w obu wersjach pozostaje symbolem T. Wszystkie chwile Q1–Q5 są uporządkowanymi znacznikami kursowej osi czasu, a nie zalecanym czasem reakcji.
+
+| Dokument | Chwila wpisu | Zależność | Stan po Q5 |
+| --- | --- | --- | --- |
+| R v1 | Q1 | A = M, B = T | Wersja historyczna |
+| N1 | Q2 | przytacza A z R v1 | Ustalono autora i zależność |
+| Z1 | Q2 | przytacza B z R v1 | Nie używa A |
+| K1 | Q3 | kopia całej N1 | Potwierdzono wysłanie, nie odczyt |
+| R v2 | Q4 | korekta A z M na N, bez zmiany B | Udokumentowane sprostowanie |
+| O1 | Q5 | potwierdzenie odczytu R v2 przez autora N1 | Brak informacji o K1 |
+
+**Krok 1.** Ustal jedno zdarzenie i dwie wersje źródłowe. R v1 i R v2 dotyczą tego samego umownego raportu. Nie licz ich jako dwóch badań. Zapis „v2” nie oznacza, że w rzeczywistym badaniu wykonano nowe oznaczenie.
+
+**Krok 2.** Rozpoznaj pole objęte zmianą. Z treści R v2 wynika, że zmieniło się A. Nie ma podstaw do przypisywania zmiany B. Nie wiemy, jakie znaczenie miałaby korekta w realnym kontekście, ponieważ kartki nie zawierają żadnych danych klinicznych.
+
+**Krok 3.** Wskaż jawne zależności. N1 cytuje A ze starego źródła. K1 dziedziczy tę informację za pośrednictwem N1. Z1 cytuje wyłącznie B, które się nie zmieniło. W przypadku Z1 można opisać brak zmiany dotyczącego go pola, ale nie przypisuje to automatycznie nowego odczytu przez jego autora.
+
+**Krok 4.** Oddziel zakres i stan odczytu. O1 jest informacją o ponownym odczycie źródła przez autora N1, nie dowodem, że K1 otrzymał sprostowanie lub że odbiorca K1 potwierdził treść. Nie ma też na kartkach potwierdzenia aktualizacji N1 jako odrębnej notatki. Są to osobne czynności i osobne dowody. Status całej sieci pozostaje niepełny.
+
+**Krok 5.** Sformułuj notatkę organizacyjną: „R v2 zastąpił A = M wartością N; B = T bez zmiany. N1 przytoczył A z v1, a K1 jest jego kopią. Z1 wykorzystuje wyłącznie niezmienione B. Potwierdzono odczyt v2 przez autora N1; nie udokumentowano aktualizacji N1 ani potwierdzenia odczytu przez odbiorcę K1”. To opis stanu w ćwiczeniu, a nie decyzja kliniczna.
+
+**Krok 6.** Zauważ granicę odpowiedzialności. Jeżeli w fikcyjnym materiale pojawia się wyraźny komunikat o nagłym zagrożeniu wymagającym niezwłocznej fachowej pomocy, dokończenie mapy zostaje przerwane. Nie trzeba obliczyć zasięgu starego pola, zanim fachowa pomoc uzyska pierwszeństwo. Żaden wynik warsztatu nie ustanawia zasad postępowania medycznego.
+
+### D. 🧩 Samodzielna praktyka na czterech stacjach
+
+**Stacja 1. Mapa bezpośrednich i pośrednich zależności.**
+
+Raport P ma pola X, Y, Z. W v2 skorygowano wyłącznie X, a Y i Z pozostają bez zmian. Dokumenty pochodne powstały przed sprostowaniem.
+
+| Dokument | Wykorzystana informacja |
+| --- | --- |
+| D1 | X z P v1 |
+| D2 | Y i Z z P v1 |
+| D3 | Kopia D1, pełna |
+| D4 | Częściowy wyciąg D2, tylko Z |
+| D5 | Podsumowanie oparte na D3 i D4 |
+| D6 | „Wg raportu P”, pola i wersja nieznane |
+
+Narysuj strzałki od P v1 do właściwych dokumentów i zaznacz, które pośrednio zależą od X. Wybierz trzy klasy: (a) ustalona zależność od zmienionego pola, (b) ustalona zależność wyłącznie od niezmienionych pól, (c) nieustalony zakres. Zwróć uwagę, że D5 łączy dwie gałęzie i nie staje się w całości niezależny od X tylko dlatego, że zawiera również Z. Przy D6 nie przypisuj zakresu domyślnie. Sporządź jedno zdanie o ograniczeniu mapy.
+
+**Stacja 2. Korekta pola a zastąpienie raportu.**
+
+W trzech niezależnych papierowych modelach poprzednia wersja R ma A = X, B = Y. Następnie:
+
+- Q: nowy dokument wskazuje wyraźnie „A zastępuje symbol X symbolem Z; B bez zmian”.
+- W: autor oznaczył całą poprzednią kartę jako zastąpioną, nowa karta nie zawiera B, przyczyna braku nie została określona.
+- E: autor opisuje, że stary dokument nie należał do wskazanego umownego identyfikatora zdarzenia, mimo podobnych pól.
+
+Dla każdego modelu odpowiedz, czy wiadomo, że B pozostało bez zmiany, czy pozostaje nieustalone, czy wymaga rozdzielenia tożsamości dokumentów. W każdym przypadku napisz, co pozostawiasz w historii i co opisujesz jako aktualny stan, bez wykonywania zmian w prawdziwych dokumentach. W szczególności nie traktuj brakującego B w W jako dowodu „B jest zerowe” lub „B na pewno się nie zmieniło”.
+
+**Stacja 3. Potwierdzenie wersji przy zmianie zespołu.**
+
+W fikcyjnej karcie odbiorów istnieje pięć zapisów:
+
+| Ślad | Treść zapisu | Odbiorca |
+| --- | --- | --- |
+| O1 | Potwierdza odczyt v1 | A |
+| O2 | Potwierdza odczyt v2 | A |
+| O3 | Wysłano v2 | B |
+| O4 | „Odczytano raport”; wersja nieznana | C |
+| O5 | Potwierdza odczyt v2 i podsumowuje zakres korekty | D |
+
+Wskaż, których odbiorców można określić jako posiadających potwierdzony odczyt v2. Które ślady nie zawierają tego dowodu? Czy fakt, że A potwierdził odczyt dwóch wersji, stanowi potwierdzenie dwóch różnych osób? Czy O5 dowodzi wykonania późniejszej czynności związanej z dokumentem? Ułóż nową tabelę statusu z czterema wierszami A–D i polami: odczyt v2 potwierdzony / niepotwierdzony / nieustalona wersja. Nie oznaczaj żadnego zadania klinicznego jako wykonane.
+
+**Stacja 4. Nieznana kopia i ograniczony dostęp.**
+
+Nowy fikcyjny scenariusz opisuje, że N2 przekazano wyłącznie jako kartę z dołączonym skrótem. Skrót pochodzi z v1, a załącznik z v2. Odbiorca zna tylko skrót, ponieważ nie ma dostępu do załącznika. Drugi odbiorca ma dostęp do v2, ale nie otrzymał skrótu. Nie ustalono treści trzeciej kopii. Napisz trzyzdaniową notatkę odrębną dla każdego odbiorcy, zachowując dokument, znaną wersję i nieustalone informacje. Nie sugeruj rozszerzenia dostępu, wysyłania poufnych danych innymi kanałami ani zmiany uprawnień. Dodatkowa karta mówi, że nagłe zagrożenie wymaga fachowej pomocy. Wskaż, co ma pierwszeństwo przed pracą nad mapą. Wszystkie role i identyfikatory są fikcyjne.
+
+### E. ✅ Klucz odpowiedzi i rubryka
+
+**Stacja 1:** D1 zależy od X bezpośrednio, D3 pośrednio przez D1, D5 pośrednio przez D3. D2 i D4 dotyczą pól niezmienionych. D6 nie został przypisany do żadnej ustalonej grupy, bo brakuje zakresu i wersji. Poprawne podsumowanie: „Mapa obejmuje potwierdzone zależności D1–D5 od określonych pól; D6 pozostaje nierozstrzygnięte”. Nie wnioskujemy, że każdy dokument z zależnością X został już aktualnie odczytany.
+
+**Stacja 2:** w Q zakres korekty jest jawny; B pozostaje bez zmian. W W autor zastępuje całą kartę, a brak B w nowym dokumencie pozostaje brakiem, nie potwierdzeniem wartości historycznej. W E należy rozdzielić tożsamość dokumentów; podobieństwo treści nie przywraca błędnego przypisania. W każdym modelu historia odróżnia wcześniejszy odczyt od aktualnego stanu, nie zastępując jednego drugim.
+
+**Stacja 3:** A i D mają potwierdzony odczyt v2. B ma jedynie ślad wysłania, a C odczyt bez ustalonej wersji. O1 i O2 dotyczą tej samej osoby A, przy różnych wersjach. O5 potwierdza odczyt zakresu, nie wykonanie odrębnej czynności. To dowód na poziomie przekazu; wnioski o dalszych działaniach są nieuprawnione.
+
+**Stacja 4:** dla pierwszego odbiorcy zapisujemy ślad znajomości skrótu v1 i brak dostępu do v2, nie deklarujemy jego odczytania. Dla drugiego zapisujemy możliwość dostępu do v2, lecz jeśli nie ma osobnego potwierdzenia, nie przyjmujemy rzeczywistego odczytu. Trzecia kopia pozostaje nierozstrzygnięta. Priorytet fachowej pomocy jest niezależny od kompletności mapy. Nie rozwiązujemy problemu przez ujawnienie danych nieuprawnionym osobom.
+
+| Kryterium | Punkty |
+| --- | ---: |
+| Stacja 1: właściwe zależności bezpośrednie i pośrednie | 6 |
+| Stacja 2: zakres korekty, pełne zastąpienie i tożsamość | 6 |
+| Stacja 3: potwierdzenia, wersja, odczyt a wykonanie | 6 |
+| Stacja 4: dostęp, niewiadome, pierwszeństwo fachowej pomocy | 6 |
+| Razem | 24 |
+
+Punkty są przyznawane za wykonanie modelu papierowego. Pominięcie pierwszeństwa pomocy, wpisanie fikcyjnego potwierdzenia wykonania albo ujawnienie informacji osobie nieuprawnionej wymaga poprawienia pracy niezależnie od punktacji.
+
+### F. 🎮 Interaktywna infografika z odsłanianiem zasięgu – NIEOPERACYJNA SPECYFIKACJA H5P
+
+**Proponowana forma:** interaktywna prezentacja z odkrywaniem kolejnych warstw mapy, uporządkowaniem zależności i dwiema ścieżkami wyboru (*rozstrzygnięte* / *nieustalone*). Nie potwierdzono kompatybilnego pakietu, manifestu ani bibliotek H5P w tym kursie, wobec czego nie deklarujemy gotowego typu technicznego ani możliwości renderowania. Poniżej znajduje się storyboard i trzy realne autorskie diagramy Mermaid z części B, nie działająca animacja. Nie importowano do Moodle.
+
+**Kompozycja:** ekran jasny, duże karty z nazwą dokumentu i wersją, granatowe tytuły, turkusowy akcent dla jawnie udokumentowanego pola, bursztynowy dla niewiadomych. Wszystkie statusy mają również tekst i odrębny symbol; kolor nie jest nośnikiem znaczenia. Na telefonie karty układają się pionowo. Menu „Wstecz”, „Dalej”, „Pokaż wersję statyczną” bez automatycznego przełączania. Czytanie ekranu w kolejności tytuł, karta główna, warstwy, działanie, feedback.
+
+| Ekran i faza odsłonięcia | Działanie uczestnika | Ścieżka poprawna i feedback | Ścieżka błędna i feedback |
+| --- | --- | --- | --- |
+| 1. Cel i mapa źródła: stan 1. Najpierw widoczny jedynie R v1, następnie karty N, Z i K | Odsłoń strzałki i wskaż dokument zależny bezpośrednio od A | N; K zależy pośrednio od N | Z, które używa B; przeczytaj podpis strzałki |
+| 2. Korekta: stan 2. Obok v1 pojawia się R v2, widoczna etykieta „zmieniono A” | Wybierz zakres zmiany: wszystko / A / B | A; B pozostaje niezmienione w modelu | Wszystko lub B; zakres podano jawnie, nie rozszerzaj go |
+| 3. Mapa zależności: stan 2 z odsłoniętą gałęzią K | Uporządkuj karty źródło → bezpośredni dokument → kopia | R v1 → N → K; poprawna kolejność zależności, nie oznacza potwierdzonego odczytu | R v1 → K → N; odwrócone pochodzenie. Pokaż wskazówki i ponów |
+| 4. Stan potwierdzeń: stan 3. Najpierw odczyt N, następnie status K | Wybierz wniosek: cała sieć zamknięta / K nieustalone | K nieustalone; potwierdzono tylko odczyt N | Cała sieć zamknięta; nie ma dowodu odczytu K |
+| 5. Zadanie końcowe: układ trzech kolumn „wersja – zakres – stan” | Ułóż trzyzdaniowy opis fikcyjnej mapy D1–D6 ze stacji 1 | Zapisuje D1, D3, D5 jako zależne, D2 i D4 jako inny zakres, D6 jako nieustalone | Dopisuje brakujące potwierdzenia lub wyciąga wniosek kliniczny; wyświetl klucz i wróć do ekranu 3 |
+
+Pięć znaczących działań, każde może być wykonane bez przeciągania, za pomocą listy wyboru lub wpisania numerowanej kolejności. Interakcje nie mają limitu czasu; feedback jest widoczny po działaniu i nie znika automatycznie. Tekstowy odpowiednik pozwala rozwiązać te same zadania na wydruku: przeczytaj kolejno alt 1–3, odpowiedz na pytania z tabeli, porównaj z kluczem. W zamierzonej wersji wizualnej „odsłonięcie” jest zmianą statycznego stanu po wyborze uczestnika, nie migotaniem lub obowiązkową animacją. Brak manifestu i testu renderowania oznacza, że nie przypisujemy storyboardowi działających interakcji.
+
+### G. Źródła i materiały multimedialne
+
+8. Kalt DA. *A Retrospective Analysis of Corrected Laboratory Results in a Large Academic Medical Center*. American Journal of Clinical Pathology, 2019. [PubMed](https://pubmed.ncbi.nlm.nih.gov/30985883/). Badanie jakości procesu sprostowań, nie źródło normy organizacyjnej dla polskiej placówki.
+9. *Corrections of clinical chemistry test results in a laboratory information system*, 2004. [PubMed](https://pubmed.ncbi.nlm.nih.gov/15270613/). Badanie kategorii korekt i rozróżnienia błędu od procesu jego dokumentowania.
+10. AHRQ, [Handoffs](https://psnet.ahrq.gov/primer/handoffs) i [Current State of Diagnostic Safety, wyniki przeglądu](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html). Zasady rozróżniania wymiany informacji i odpowiedzialności; źródła instytucjonalne USA. Nie stanowią instrukcji prawnej lub klinicznej w Polsce.
+
+Metadane publicznych multimediów zweryfikowano 26.12.2026. Nagrania nie zostały odtworzone. Licencje do redystrybucji niepotwierdzone. Prowadzący wybiera wyłącznie kontekst rozróżnienia odczytu, zakresu i potwierdzeń, nie odtwarza instrukcji postępowania klinicznego.
+
+| Autor i materiał | Język, data | Zastosowanie |
+| --- | --- | --- |
+| AHRQ Patient Safety, [TeamSTEPPS: Check Back (Long-Term Care)](https://www.youtube.com/watch?v=dt3j_LXB76M) | EN, USA, 29.04.2015 | Przykład potwierdzenia treści przekazu; publiczny materiał instytucjonalny, nie kopiujemy filmów. |
+| AHA, [Closed-Loop Communication, TeamSTEPPS Video Toolkit](https://www.aha.org/center/project-firstline/teamstepps-video-toolkit/closed-loop-communication) | EN, USA, data publikacji nieustalona w odczytanych metadanych | Przykłady komunikacji zamkniętej pętli; publiczna strona edukacyjna, licencja niepotwierdzona. |
+| Rebecca Wills from Australia, [ISBAR Verbal Clinical Handover Tool](https://www.youtube.com/watch?v=mcmlm63md8U) | EN, Australia, 21.07.2023 | Uzupełniająca terminologia przekazu organizacyjnego, nie wytyczna kliniczna; publiczny materiał, licencja niepotwierdzona. |
+
+Wszystkie diagramy i przykłady są autorskimi materiałami kursowymi, nie kopią zewnętrznych ilustracji ani nagrań. Przed zajęciami wymagana jest weryfikacja merytoryczna, dostępności materiałów i podglądu w docelowym środowisku.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Zasady wezwania pomocy w Polsce](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).
