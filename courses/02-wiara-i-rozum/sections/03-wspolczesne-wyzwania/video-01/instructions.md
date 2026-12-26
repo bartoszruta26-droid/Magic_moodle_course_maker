@@ -2,7 +2,7 @@
 
 **Sekcja 03 – współczesne wyzwania: nauka, ewolucja i kosmologia.**  
 **Forma przewidziana w programie:** Video, z autorską kartą analizy źródła.  
-**Przewidywana praca własna:** około 45–60 minut.  
+**Przewidywana praca własna:** około 45–60 minut wersji podstawowej; dodatkowe karty można rozłożyć na drugi blok.  
 **Status:** link źródłowy i opracowanie dydaktyczne; odtwarzanie w docelowym Moodle nie zostało przetestowane.
 
 ## Materiał wideo i wersja tekstowa
@@ -38,6 +38,39 @@ Zanotuj trzy wybrane fragmenty według czasu filmu albo strony transkrypcji. Nie
 
 Dla porównania przeczytaj oficjalny opis współczesnego programu badań NASA: [How does the universe work?](https://science.nasa.gov/astrophysics/science-questions/how-do-matter-energy-space-and-time-behave-under-the-extraordinarily-diverse-conditions-of-the-cosmos/). Zwróć uwagę na różnicę między ustaleniami o rozszerzaniu się Wszechświata a nadal otwartymi pytaniami. Materiał historyczny nie jest jedynym źródłem współczesnej wiedzy o kosmologii.
 
+## 3.1. Karta chronologii: oddziel publikację naukową od późniejszego świadectwa
+
+Nie wszystkie daty pojawiające się przy filmie mają tę samą funkcję. Poniższe zestawienie służy analizie źródeł, nie odtwarzaniu całej historii kosmologii. Najpierw zasłoń trzecią kolumnę, a następnie przyporządkuj każdemu opisowi właściwą rolę dokumentu.
+
+| Data | Dokument lub zdarzenie | Co można ustalić |
+|---|---|---|
+| 1927 | Pierwsza francuskojęzyczna publikacja Lemaître'a | Historyczny etap formułowania modelu; nie zapis wywiadu z 1964 r. |
+| 1931 | Angielskie wydanie pracy w MNRAS, tom 91, s. 483–490 | Datę i tytuł publikacji oraz powiązanie z wcześniejszym tekstem. |
+| 1964 | Wywiad telewizyjny VRT | Historyczną wypowiedź uczonego pod koniec życia, nie stan całej obecnej wiedzy. |
+| 31.12.2022 | Odzyskanie nagrania z archiwum według artykułu transkrypcyjnego | Zdarzenie archiwalne, nie nową obserwację astronomiczną. |
+| 2023 | Udostępnienie kontekstu, transkrypcji i tłumaczenia | Nowe źródło dostępu do starszej wypowiedzi i jej języków. |
+
+[Georges Lemaître, A Homogeneous Universe of Constant Mass and Increasing Radius…, MNRAS 1931 (EN)](https://academic.oup.com/mnras/article/91/5/483/985165). Katalog wydawcy potwierdza przekład wcześniejszej publikacji francuskojęzycznej, tytuł, datę i strony. Nie zakładaj jednak, że obie wersje są identyczne słowo w słowo. Zadanie dla osób pogłębiających historię nauki: [Jean-Pierre Luminet, Editorial note (2013, EN)](https://arxiv.org/abs/1305.6470) opisuje różnice pomiędzy tekstem z 1927 r. a wersją z 1931 r. Zapisz, czy dany fragment pochodzi z pierwszego artykułu, przekładu czy komentarza historycznego. Dostęp do rekordu wydawniczego nie oznacza prawa do redystrybucji jego treści.
+
+**Grafika źródłowa:** [Lemaitre.jpg, fotografia z 1933 r., Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lemaitre.jpg). Karta oznacza reprodukcję jako domenę publiczną (PDM 1.0; uwzględnij opis terytorialnego zakresu praw). Opis alternatywny: portret Georges'a Lemaître'a, fizyka i duchownego, wykonany w 1933 r. Porównaj datę fotografii z datą wywiadu. Nie przypisuj uczonemu konkretnego poglądu na podstawie stroju lub wyglądu; potrzebny jest tekst wypowiedzi. Odsyłacz do źródła, pliku nie kopiowano.
+
+## 3.2. Karta analizy przekładu i wypowiedzi
+
+W udostępnionej transkrypcji znajdują się zarówno tekst francuski, jak i angielskie tłumaczenie. Uczestnik wybiera dwa krótkie fragmenty i zapisuje lokalizację w źródle (strona i początkowe słowo, bez przepisywania długich cytatów). Dla każdego fragmentu oddziela dosłowne pojęcie, polską parafrazę, rodzaj wypowiedzi i pytanie otwarte. Jeżeli w tłumaczeniu występuje techniczny termin, którego znaczenia nie zna, nie zastępuje go dowolną metaforą. W przypadku wątpliwości wskazuje potrzebę konsultacji językowej lub merytorycznej.
+
+| Karta | Fikcyjna pomyłka redakcyjna | Korekta |
+|---|---|---|
+| L1 | Tekst angielski przypisano bezpośrednio mówcy jako słowa wypowiedziane po angielsku | To przekład; językiem wywiadu był francuski. |
+| L2 | Datę odnalezienia nagrania uznano za datę powstania teorii | Odróżnić zdarzenie archiwalne od historii publikacji. |
+| L3 | Własną interpretację tytułu artykułu zapisano jako cytat z uczonego | Oznaczyć ją jako komentarz, a cytat sprawdzić w źródle. |
+| L4 | Brak odtworzenia wideo potraktowano jako niemożność zaliczenia ćwiczenia | Zapewnić równoważny wariant tekstowy z tymi samymi kryteriami. |
+
+Na koniec przygotuj dwuzdaniowy przypis do wybranego fragmentu: pierwsze zdanie podaje rodzaj i datę dokumentu, drugie zakres, w którym używasz go jako źródła. Nie wpisuj wymyślonego znacznika czasu. Jeżeli znasz tylko stronę transkrypcji, podaj tylko ją. Prowadzący sprawdza poprawność odsyłacza i parafrazy, nie to, czy uczestnik miał możliwość obejrzenia filmu.
+
+## 3.3. Test odbioru przed konfiguracją Moodle
+
+Sprawdź, czy link do oficjalnej publikacji oraz alternatywa tekstowa są widoczne na urządzeniu mobilnym i dostępne bez obowiązkowego uruchomienia zewnętrznego odtwarzacza. W przyszłym pilotażu należy zapisać osobno działanie połączenia, dostępność napisów, możliwość sterowania klawiaturą i zgodność zadanych pytań z materiałem. Jeżeli któryś element nie został przetestowany, status pozostaje „nie sprawdzono”. Uczestnik kursu nie uzyskuje gorszej oceny tylko dlatego, że skorzystał z transkrypcji. Obie drogi kończą się tą samą analizą źródła i rozróżnieniem metod uzasadniania. 
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
@@ -63,5 +96,9 @@ Wykonaj po lekturze [03.01 – Nauka, ewolucja i kosmologia](../page-01-nauka-ew
 1. Berkeley Lab. Lost Video of Georges Lemaître, Father of the Big Bang Theory, Recovered. 26.01.2023 [Internet]. [cyt. 24.12.2026]. https://newscenter.lbl.gov/2023/01/26/georges-lemaitre-video-recovered/
 2. Gontcho A Gontcho S, Kikwaya Eluo JB, Gabor P. Resurfaced 1964 VRT video interview of Georges Lemaître. arXiv:2301.07198; 2023. https://arxiv.org/abs/2301.07198
 3. NASA Science. How does the universe work? [Internet]. [cyt. 24.12.2026]. https://science.nasa.gov/astrophysics/science-questions/how-do-matter-energy-space-and-time-behave-under-the-extraordinarily-diverse-conditions-of-the-cosmos/
+
+4. Lemaître G. A Homogeneous Universe of Constant Mass and Increasing Radius accounting for the Radial Velocity of Extra-galactic Nebulæ. MNRAS. 1931;91(5):483–490. https://doi.org/10.1093/mnras/91.5.483
+5. Luminet JP. Editorial note to the 1927 article of Georges Lemaître. 2013. https://arxiv.org/abs/1305.6470
+6. Wikimedia Commons. Lemaitre.jpg, 1933, PDM 1.0. https://commons.wikimedia.org/wiki/File:Lemaitre.jpg. Nowe odsyłacze sprawdzono 26.12.2026.
 
 **Status:** karta edukacyjna do recenzji i konfiguracji Moodle; nie zawiera kopii filmu ani obietnicy dostępności zewnętrznej usługi.
