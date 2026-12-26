@@ -27,3 +27,33 @@
 ~Tylko liczbę, bez opisu zmiany.#Usuwa to istotną informację o przebiegu sceny.
 ~Tylko własną hipotezę rozpoznania.#Hipoteza nie zastępuje źródłowych obserwacji.
 }
+
+::PULMO_03_08_06::Czy pojedynczy wynik SpO2 opisuje dostarczanie tlenu do wszystkich tkanek? {
+=Nie, nie obejmuje samodzielnie pozostałych istotnych parametrów transportu#Saturacja nie jest równoznaczna z kompletną oceną transportu tlenu.
+~Tak, bez względu na stężenie hemoglobiny i przepływ#Sprawdź zakres informacji i ograniczenia danych.
+~Tak, jeśli wyświetlona liczba jest stabilna#Wróć do właściwej karty ćwiczeniowej.
+}
+
+::PULMO_03_08_07::Dwa syntetyczne odczyty SpO2 to 96% i 94%. Jaka jest różnica w punktach procentowych? {
+=2 punkty procentowe#Różnica arytmetyczna wynosi 2 p.p.; trend wymaga porównywalności.
+~2,08 punktu procentowego#Sprawdź zakres informacji i ograniczenia danych.
+~94 punkty procentowe#Wróć do właściwej karty ćwiczeniowej.
+}
+
+::PULMO_03_08_08::W syntetycznej karcie 128/76 mmHg. Ile wynosi arytmetyczna różnica obu wartości? {
+=52 mmHg#128 minus 76 równa się 52; to nie rozpoznanie kliniczne.
+~204 mmHg#Sprawdź zakres informacji i ograniczenia danych.
+~76 mmHg#Wróć do właściwej karty ćwiczeniowej.
+}
+
+::PULMO_03_08_09::Jak w fikcyjnej karcie użyć struktury SBAR przy nagłym pogorszeniu? {
+=Zgłosić pilność i aktualne obserwacje bez opóźniania na ustalenie mechanizmu#Struktura komunikacji ma wspomagać, nie hamować pilne przekazanie.
+~Zaczekać aż zostanie ustalona przyczyna#Sprawdź zakres informacji i ograniczenia danych.
+~Zastąpić wezwanie pomocy przygotowaniem kompletnego formularza#Wróć do właściwej karty ćwiczeniowej.
+}
+
+::PULMO_03_08_10::Dwa wyniki pochodzą z różnych metod i nie ustalono ich porównywalności. Co zapisać? {
+=Odrębne wartości i warunki oraz ograniczenie#Nieporównywalne wyniki nie potwierdzają trendu.
+~Średnią jako pewny wynik pomiaru#Sprawdź zakres informacji i ograniczenia danych.
+~Jedynie wartość bardziej uspokajającą#Wróć do właściwej karty ćwiczeniowej.
+}

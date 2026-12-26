@@ -172,7 +172,7 @@
 
 ### 3.8. Ocena krążenia i objawów towarzyszących
 
-[Otwórz szkic 3.8: obserwacje krążenia i granice wnioskowania](3_8_ocena_krazenia_i_objawow_towarzyszacych.md) · [Karta obserwacji (CSV)](materialy/3_8_karta_obserwacji_krazenia.csv) · [Karta jakości oksymetrii (CSV)](materialy/3_8_karta_jakosci_oksymetrii.csv) · [5 pytań GIFT](question-bank/3_8.gift)
+[Otwórz szkic 3.8: obserwacje krążenia i granice wnioskowania](3_8_ocena_krazenia_i_objawow_towarzyszacych.md) · [Karta obserwacji (CSV)](materialy/3_8_karta_obserwacji_krazenia.csv) · [Karta jakości oksymetrii (CSV)](materialy/3_8_karta_jakosci_oksymetrii.csv) · [10 pytań GIFT](question-bank/3_8.gift)
 
 - Żyły szyjne i cechy zastoju żylnego
 - Obrzęki obwodowe i sinica
