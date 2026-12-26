@@ -129,6 +129,44 @@ Każda para przygotowuje modelowy komunikat w trzech zdaniach: „Odnotowano… 
 
 **Ocena warsztatu.** Po dwa punkty za rozróżnienie warunków, obliczenia, ostrożne wnioskowanie oraz kompletność przekazania informacji. Skorygować przed zaliczeniem każdy zapis, który przypisuje osobie winę za barierę otoczenia, nakazuje zmianę planu bez uprawnień lub przedstawia modelowy licznik jako dowód skuteczności leczenia.
 
+## 11. Pracownia H — ciągłość informacji między rolami zawodowymi
+
+[WHO: Rehabilitation workforce](https://www.who.int/teams/noncommunicable-diseases/sensory-functions-disability-and-rehabilitation/rehabilitation/workforce) [8] opisuje różne profesje uczestniczące w rehabilitacji, ich funkcje i konieczność współpracy. Nie uzasadnia to zastępowania jednego zawodu drugim. W polskich warunkach obowiązują właściwe przepisy i zasady wykonywania zawodu, dlatego w pracowni nie dokonujemy oceny pacjenta ani nie zlecamy kinezyterapii. Rozpoznajemy natomiast różnicę między zapisaniem potrzeb osoby, informacją o wykonanym działaniu i decyzją terapeutyczną, za którą odpowiada uprawniony specjalista.
+
+Fikcyjna karta przekazania dotyczy osoby korzystającej z uzgodnionego wcześniej planu. W rejestrze pierwszej wizyty zapisano warunki organizacyjne, w drugim wynik funkcjonalny opisany przez specjalistę, w trzecim zaproponowano przegląd celu w późniejszym terminie. Nie ma informacji, że przegląd się odbył. Student ma wskazać, kto sporządził wpis, w jakim celu, kiedy oraz czy jest to plan, obserwacja czy decyzja. Nie rekonstruuje brakującego pomiaru ani nie zmienia zaleconego planu. Dobre przekazanie nie musi zawierać wszystkich szczegółów życia człowieka, lecz te, które są potrzebne i właściwie dostępne uprawnionemu odbiorcy.
+
+| Karta | Modelowy opis | Właściwe pytanie |
+|---|---|---|
+| KOG13 | Zalecono przegląd planu, lecz nie podano odpowiedzialnej osoby. | Kto podejmie decyzję i jak zostanie przekazana? |
+| KOG14 | Wpis z poprzedniego spotkania skopiowano do aktualnej notatki. | Czy są nowe dane, czy tylko powtórzenie tekstu? |
+| KOG15 | Cel funkcjonalny uzgodniono z osobą, ale formularz podaje wyłącznie wskaźnik czasu. | Gdzie zapisano wynik dotyczący celu? |
+| KOG16 | Osoba zgłasza niepewność, czy otrzymała aktualną instrukcję. | Wyjaśnić z odpowiedzialnym zespołem, nie interpretować samodzielnie zaleceń. |
+| KOG17 | Plan zakładał określone dostosowanie miejsca; nie ma potwierdzenia jego przygotowania. | Oddzielić plan od faktycznej dostępności. |
+| KOG18 | Pojawia się nowa ciężka duszność albo omdlenie w trakcie aktywności. | W realnym zdarzeniu przerwać i zapewnić właściwą pilną pomoc, w zagrożeniu życia 112/999. |
+
+## 12. Pracownia I — kontrola usługi a kontrola wyniku
+
+[WHO: Routine health information systems rehabilitation toolkit](https://www.who.int/tools/routine-health-information-systems---rehabilitation-toolkit) [9] rozróżnia wykorzystanie informacji o usługach rehabilitacyjnych i danych o funkcjonowaniu. W ćwiczeniu nie wdrażamy systemu informatycznego ani nie zbieramy informacji zdrowotnych. Wyjaśniamy, dlaczego poprawna rejestracja liczby świadczeń nie zastępuje odpowiedzi na pytanie o zdrowotny lub funkcjonalny rezultat.
+
+Modelowa placówka ma rejestr dwunastu zaplanowanych kontaktów. Dziewięć kontaktów odbyło się, dwa zostały odwołane z przyczyn organizacyjnych, a w przypadku jednego zapis nie pozwala ustalić, czy doszedł do skutku. Wśród dziewięciu zrealizowanych kontaktów pięć posiada odrębny zapis przeglądu funkcjonowania przez właściwą osobę. Nie utożsamiamy pozostałych czterech z brakiem poprawy.
+
+| Pytanie | Licznik/mianownik | Wynik |
+|---|---|---:|
+| Ile zaplanowanych kontaktów ma potwierdzone wykonanie? | 9/12 | 75% |
+| Ile zaplanowanych kontaktów odwołano organizacyjnie? | 2/12 | 16,67% |
+| Ile wszystkich zapisów zawiera potwierdzony kontakt i odrębny przegląd? | 5/12 | 41,67% |
+| Ile wykonanych kontaktów zawiera odrębny przegląd? | 5/9 | 55,56% |
+
+Liczba 5/12 i 5/9 odpowiada różnym pytaniom, mimo identycznego licznika. Informacja „nie wiadomo” dotycząca jednego kontaktu pozostaje osobną kategorią. Nie zgadujemy wyniku i nie zwiększamy licznika na podstawie planu. Obliczenia nie dowodzą efektywności rehabilitacji, a jedynie opisują kompletność modelowej organizacji i dokumentacji. W drugim etapie student przygotowuje podsumowanie, w którym odróżnia odpowiedzialność prowadzącego od potrzeb osoby. Zaliczenie nie jest uzależnione od uzyskania określonego odsetka świadczeń, lecz od prawidłowej interpretacji danych.
+
+### 12.1. Karta końcowa — wspólny cel, bezpieczna decyzja
+
+Zestaw własną kartę złożoną z siedmiu pól: cel ważny dla osoby, ustalone warunki, informacje o wykonaniu, aktualny stan znany ze źródła, ograniczenia i bariery, odpowiedzialna rola oraz termin przeglądu. Przekaż ją partnerowi, który sprawdza każdą pozycję pod kątem odróżnienia planu, zgłoszenia i potwierdzonego zdarzenia. Wybierz potem jedną kartę KOG13–KOG18 i wskaż, w którym miejscu konieczne jest zatrzymanie czynności lub przekazanie informacji uprawnionej osobie. Nie zaleca się doboru obciążeń, prób wysiłkowych ani modyfikacji zleceń. Wykorzystaj zachowany H5P jako autokontrolę pojęć. Samo ćwiczenie kończy się analizą dokumentacji, nie przeprowadzeniem kinezyterapii.
+
+### 12.2. Kryterium jakości przekazania
+
+W ostatniej rundzie jeden uczestnik otrzymuje fikcyjną wiadomość o zmianie organizacji spotkania, drugi wcześniejszą kartę celu. Porównują daty i zakres informacji, zapisując, które elementy pozostają aktualne, a które wymagają potwierdzenia. Następnie tworzą krótkie przekazanie do właściwego zespołu zawierające tylko niezbędne dane. Obserwator punktuje poprawne oznaczenie źródła, czasu i statusu każdego wpisu oraz brak decyzji wykraczającej poza kwalifikacje. Jeżeli dwa zapisy są sprzeczne, nie wybieramy arbitralnie wygodniejszego. Oznaczamy rozbieżność i prosimy odpowiedzialnego specjalistę o wyjaśnienie. W przypadku aktualnego zagrożenia bezpieczeństwa nie odkładamy zapewnienia pomocy do czasu rozstrzygnięcia rozbieżności dokumentacyjnej.
+
 ## Bibliografia
 
 1. WHO. Rehabilitation. https://www.who.int/news-room/fact-sheets/detail/rehabilitation
@@ -140,5 +178,8 @@ Każda para przygotowuje modelowy komunikat w trzech zdaniach: „Odnotowano… 
 
 6. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN.
 7. WHO. [Towards a common language for functioning, disability and health: ICF beginner’s guide](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf?download=true#page=14), EN, s. 14 PDF.
+
+8. WHO. [Rehabilitation workforce](https://www.who.int/teams/noncommunicable-diseases/sensory-functions-disability-and-rehabilitation/rehabilitation/workforce), EN.
+9. WHO. [Routine health information systems rehabilitation toolkit](https://www.who.int/tools/routine-health-information-systems---rehabilitation-toolkit), EN.
 
 Sprawdzenie nowych źródeł: 26.12.2026. Odsyłacze bez reprodukcji. Pierwotne sprawdzenie: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
