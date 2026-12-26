@@ -40,7 +40,7 @@ Uzupełnij [kartę przekazania (CSV)](materialy/3_7_karta_przekazania.csv) albo 
 
 ### 3.1. Samokontrola
 
-[Trzy pytania GIFT](question-bank/3_7.gift) sprawdzają rozpoznanie źródła informacji, odróżnienie chrypki od dźwięku oddechowego i przekazanie nagłego pogorszenia bez opóźniania go na potrzeby klasyfikacji. Wariant tekstowy: wyjaśnij na głos po jednej granicy wnioskowania dla G1, G2 i G3.
+[Pytania GIFT](question-bank/3_7.gift) sprawdzają rozpoznanie źródła informacji, odróżnienie chrypki od dźwięku oddechowego i przekazanie nagłego pogorszenia bez opóźniania go na potrzeby klasyfikacji. Wariant tekstowy: wyjaśnij na głos po jednej granicy wnioskowania dla G1, G2 i G3.
 
 ## 3.2. Pracownia anatomii funkcjonalnej: mapa drogi przepływu
 
@@ -112,9 +112,58 @@ W każdym przypadku oceń własną notatkę według czterech rubryk z karty G1�
 
 ## 3.6. Projekt interaktywnego sprawdzianu i kryteria
 
-Istniejące trzy pytania GIFT pozostają podstawą samokontroli. Dla przyszłego H5P przygotowano projekt ośmiu krótkich kart, po trzy opcje odpowiedzi. Każda wybiera bezpieczny sposób zapisu lub kolejny krok, a nie rozpoznanie choroby. Na przykład: „W relacji słyszymy, że głos zmienił się wczoraj, brak czasu obserwacji oddechu. Czy zapisać prawidłowe oddychanie, stridor czy brak danych?”. Prawidłowe jest zaznaczenie braku danych; pozostałe odpowiedzi dodają informację bez dowodu. W pytaniach alarmowych zawsze ocenia się priorytet wezwania właściwej pomocy. Układ ma być dostępny bez dźwięku i koloru, z pełnymi tekstowymi opisami.
+Pierwsze trzy pytania GIFT pozostają podstawą samokontroli, a pięć kolejnych pogłębia ją w częściach 3.7–3.10. Dla przyszłego H5P przygotowano projekt ośmiu krótkich kart, po trzy opcje odpowiedzi. Każda wybiera bezpieczny sposób zapisu lub kolejny krok, a nie rozpoznanie choroby. Na przykład: „W relacji słyszymy, że głos zmienił się wczoraj, brak czasu obserwacji oddechu. Czy zapisać prawidłowe oddychanie, stridor czy brak danych?”. Prawidłowe jest zaznaczenie braku danych; pozostałe odpowiedzi dodają informację bez dowodu. W pytaniach alarmowych zawsze ocenia się priorytet wezwania właściwej pomocy. Układ ma być dostępny bez dźwięku i koloru, z pełnymi tekstowymi opisami.
 
 Kryteria końcowe: 0–4 punkty za rozróżnienie relacji i obserwacji, 0–4 za zapis czasu i miejsca, 0–4 za oznaczenie braków, 0–4 za właściwą decyzję o kolejnym kroku i 0–4 za bezpieczeństwo. Umyślne wywołanie niedrożności, proponowanie nieuprawnionych prób i opóźnienie pilnej pomocy są błędami krytycznymi. Projekt tekstowy nie jest pakietem H5P i nie potwierdza importu do Moodle.
+
+
+## 3.7. Pracownia D: faza oddechu i granica lokalizacji dźwięku
+
+Celem zajęć jest rozróżnienie opisu dźwięku w trakcie wdechu, wydechu i w obu fazach oraz odróżnienie go od zmiany głosu podczas wypowiedzi. Kursanci otrzymują wyłącznie fikcyjne opisy tekstowe. Nie należy prosić osób o wstrzymywanie oddechu, wykonywanie maksymalnych manewrów, wywoływanie chrypki ani uciskanie okolicy szyi. Nie nagrywamy rzeczywistych pacjentów i nie dokonujemy oceny drożności na podstawie dźwięku wygenerowanego na potrzeby zajęć.
+
+Uczestnik podkreśla w tekście słowa, które rzeczywiście opisują czas występowania dźwięku, a oddzielnie te, które dotyczą możliwego źródła. Stridor może wiązać się z ograniczeniem przepływu w obrębie górnych lub centralnych dróg oddechowych. Faza i miejsce słyszenia pomagają ukierunkować ocenę, ale nie są niezawodnym rozpoznaniem etiologii. Dźwięki mogą być przenoszone, sytuacja objawowa może się dynamicznie zmieniać, a jakość zapisu ma znaczenie. W razie nagłego zagrożenia oddychania nie należy zwlekać z pomocą, aby uzupełnić brakującą fazę.
+
+| Karta | Fikcyjna relacja | Poprawny opis |
+|---|---|---|
+| F1 | Głośny dźwięk przy szyi podczas wdechu, czas znany | Faza wdechu i okolica szyi; przyczyna do właściwej oceny |
+| F2 | Głośny dźwięk przy szyi w obu fazach, bez pełnego opisu stanu | Dwie fazy; nie rozstrzygamy pilności z braku danych |
+| F3 | Zmianę słyszano tylko podczas wypowiadania słów | Opis głosu, a nie automatycznie stridor |
+| F4 | Świadek nie rozróżnił fazy dźwięku | Zachowaj relację i brak ustalenia fazy |
+| F5 | Dźwięk przy szyi wraz z nagłym nasileniem wysiłku oddechowego | Pilna pomoc i przekaz aktualnej zmiany |
+
+Porównaj F1 i F3: pierwsza karta opisuje zdarzenie podczas oddychania, trzecia dotyczące mowy. Zadaniem kursanta jest dostrzec znaczenie tej różnicy, a nie przypisać konkretne rozpoznanie. W karcie F5 priorytet stanowi wezwanie odpowiedniej pomocy; opis dźwięku może zostać uzupełniony bez opóźniania zgłoszenia. Obserwator punktuje poprawne określenie źródła, fazy i aktualnego stanu oraz jawne oznaczenie braków.
+
+**Ilustracja źródłowa:** [OpenStax College, Anatomie obere Atemwege und Kehle](https://commons.wikimedia.org/wiki/File:Anatomie_obere_Atemwege_und_Kehle.jpg), adaptacja z etykietami niemieckimi, CC BY 3.0 według karty Wikimedia Commons. **Opis alternatywny:** przekrój głowy i szyi pokazuje jamę nosową oraz ustną, gardło, krtań i początkowy odcinek tchawicy. Odsyłacz do źródła, sprawdzony 26.12.2026. Nie wgrywano kopii. Dopasuj nazwy struktur do polskich odpowiedników; jeśli nie znasz określenia, skorzystaj z odpowiedniego atlasu zamiast przypisywać rysunkowi własne rozpoznanie.
+
+## 3.8. Pracownia E: czytanie opisu pętli przepływ–objętość
+
+Standard interpretacji badań czynnościowych ERS/ATS z 2022 r. [5] przedstawia typowe kształty pętli przepływ–objętość oraz podkreśla znaczenie jakości i powtarzalności badań. W tej stacji korzystamy z opisów wzorców wydrukowanych jako fikcyjne karty. Nie wykonujemy spirometrii na osobach z objawami, nie instruujemy manewrów i nie wywołujemy zwężenia dróg oddechowych. Rozpoznawanie kształtu pętli może być pomocą w formułowaniu pytania do specjalisty, ale nie jest samodzielnym potwierdzeniem choroby.
+
+| Fikcyjny opis raportu | Wniosek w ćwiczeniu |
+|---|---|
+| Powtarzalne spłaszczenie ramienia wdechowego przy względnie zachowanym wydechu | Wzorzec mogący sugerować zmienną przeszkodę pozaklatkową |
+| Powtarzalne spłaszczenie obu ramion pętli | Wzorzec mogący sugerować stałą przeszkodę dużych/centralnych dróg oddechowych |
+| Niepełne ramię wdechowe | Nie można ocenić jego kształtu jako prawidłowego |
+| Różne kształty przy niepotwierdzonej jakości prób | Najpierw należy przeanalizować jakość i warunki |
+| W dostępnej pętli brak charakterystycznego spłaszczenia | Nie wyklucza wszystkich zaburzeń górnych dróg oddechowych, zwłaszcza epizodycznych |
+
+[ERS/ATS, rycina 9 i część dotycząca centralnych oraz górnych dróg oddechowych](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01499-2021) pozwala porównać schematy. **Opis alternatywny:** zestaw wykresów przedstawia różne zarysy przepływu podczas wdechu i wydechu przy zmianie objętości. Wzorce spłaszczenia mają różne znaczenie zależnie od jakości oraz kontekstu badania. Odsyłacz do oficjalnej publikacji naukowej w języku angielskim, bez kopiowania ryciny; nie potwierdzono swobodnej redystrybucji konkretnego obrazu.
+
+W drugim ćwiczeniu uczestnik otrzymuje raport, w którym podano jedynie wskaźnik FEV₁/FVC. Nie ma informacji o kształcie ramienia wdechowego ani jakości manewrów. Zapisz, dlaczego prawidłowa lub podwyższona wartość wskaźnika nie zastępuje odpowiedniej oceny centralnych dróg oddechowych. Wstępny opis może wskazywać potrzebę dalszego różnicowania, lecz rozpoznanie wymaga całego obrazu klinicznego i odpowiednich badań specjalistycznych. Nie kierujemy się w ćwiczeniu żadnym pojedynczym progiem jako warunkiem wykonania rzeczywistego badania.
+
+## 3.9. Pracownia F: porównanie dostępności i powtarzalności dokumentacji
+
+W fikcyjnym zestawie znajdują się cztery raporty, z których trzy zawierają opis wydechu, dwa opis wdechu, a jeden ma odnotowaną jakość obu ramion pętli. Odpowiednie liczby wynoszą 3/4 = 75%, 2/4 = 50% i 1/4 = 25% wszystkich raportów. Nie wiemy, czy pozostałe raporty nie zawierały prawidłowo wykonanych manewrów; wiemy jedynie, że w przedstawionej tabeli brakuje odpowiednich pól. Nie obliczaj z tych wskaźników odsetka pacjentów z niedrożnością. Wskaźniki odnoszą się do kompletności dokumentacji, nie do stanu zdrowia.
+
+Zadaniem zespołu jest przygotowanie krótkiego pytania o brakujący element raportu. Wskaż nazwę dokumentu, czas i miejsce, gdzie brakuje informacji. Zaznacz, że dokumentacja nie uzasadnia nadania wyniku „prawidłowy” albo „nieprawidłowy”, jeżeli zakres nie został oceniony. W przypadku aktualnego zagrożenia oddychania nie oczekujemy na odszukanie starszego raportu przed wezwaniem pomocy. W sytuacji stabilnej właściwy specjalista może rozważyć dalszą ocenę w kontekście dostępnych danych.
+
+## 3.10. Zaliczenie rozszerzonego ćwiczenia
+
+Uczestnik przygotowuje trzy fikcyjne karty: obserwację dźwięku, opis pętli oraz zgłoszenie nowego pogorszenia. Oceniający sprawdza poprawność rozróżnienia źródeł, faz, jakości raportu oraz pierwszeństwo bezpieczeństwa. Prawidłowym wynikiem scenariusza może być oznaczenie „nie ustalono”. Wysoka punktacja za opis kształtu pętli nie kompensuje opóźnienia pomocy w stanie nagłym. Bank GIFT rozszerzono o pięć przypadków dotyczących fazy, jakości raportu i kompletności danych. Projekt H5P pozostaje tekstowy, nie powstał gotowy pakiet.
+
+### Przekaz dostosowany do możliwości rozmówcy
+
+Jeżeli osoba komunikuje się inaczej niż przez mowę, sam brak wypowiedzi nie stanowi potwierdzenia określonego zaburzenia krtani ani świadomości. Kursant sprawdza, czy przed zdarzeniem ta forma komunikacji była typowa, i zachowuje opis nowej zmiany, jeśli rzeczywiście ją zaobserwowano. W bezpiecznej sytuacji możliwe jest skorzystanie z adekwatnej formy komunikacji alternatywnej. Nie wymagamy głośnego mówienia, aby wykazać gotowość do współpracy. W sytuacji nagłego pogorszenia dostępna forma przekazania nie zastępuje wezwania pomocy. W fikcyjnej karcie zapisujemy obserwacje oraz ich źródło, a nie interpretację nieznanej przyczyny. Prowadzący ocenia, czy uczestnik zachował godność osoby i rozpoznał potrzebę odpowiedniej reakcji.
 
 ## 4. Źródła i materiały
 
@@ -125,3 +174,5 @@ Karty i tekst schematu są samodzielnym ćwiczeniem bez nagrania. Nie przypisano
 
 3. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy). Dostęp 26.12.2026, PL.
 4. Cenveo. [Larynx and vocal cords, English labels](https://commons.wikimedia.org/wiki/File:Anatomytool_larynx_and_vocal_cords_English.jpg). AnatomyTOOL, CC BY 4.0, dostęp 26.12.2026, EN. Odsyłacz do grafiki źródłowej; nie pobierano pliku.
+5. ERS/ATS. [Technical standard on interpretive strategies for routine lung function tests](https://publications.ersnet.org/lookup/doi/10.1183/13993003.01499-2021). Eur Respir J. 2022;60:2101499. Dostęp 26.12.2026.
+6. OpenStax College. [Anatomie obere Atemwege und Kehle, CC BY 3.0](https://commons.wikimedia.org/wiki/File:Anatomie_obere_Atemwege_und_Kehle.jpg). Dostęp 26.12.2026.

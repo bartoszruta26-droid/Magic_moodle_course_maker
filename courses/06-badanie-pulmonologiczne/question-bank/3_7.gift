@@ -15,3 +15,30 @@
 ~Zastąpić pogorszenie w zapisie pewnym rozpoznaniem przyczyny.#Rozpoznania nie wyprowadza się z jednego odgłosu.
 =Przerwać ćwiczenie, zgłosić zmianę ustaloną drogą i podać tylko znane obserwacje.#Pilność w tej scenie nie zależy od nadania dźwiękowi nazwy.
 }
+
+
+::PULMO_03_07_04::Dźwięk słyszano podczas wypowiadania słów, bez danych o oddychaniu. Co zapisać? {
+=Opis głosu i brak danych oddechowych.#Mówienie nie potwierdza stridoru.
+~Potwierdzić stridor.#Brak obserwacji dźwięku w oddychaniu.
+~Potwierdzić drożność.#Nie wynika z opisu.
+}
+::PULMO_03_07_05::Powtarzalne spłaszczenie obu ramion pętli może sugerować co? {
+=Stałą przeszkodę dużych lub centralnych dróg oddechowych, przy odpowiedniej jakości.#To wzorzec, nie ostateczne rozpoznanie.
+~Zawsze konkretną chorobę.#Kształt nie rozstrzyga etiologii.
+~Brak możliwości jakiejkolwiek przeszkody.#Wzorzec może sugerować problem.
+}
+::PULMO_03_07_06::Raport nie zawiera pełnego ramienia wdechowego. Co zrobić? {
+=Oznaczyć ograniczenie oceny.#Brak zapisu nie jest wynikiem prawidłowym.
+~Uznać wdech za prawidłowy.#Nie oceniono całego ramienia.
+~Dopisać wzorzec z domysłu.#To wprowadza fałszywą informację.
+}
+::PULMO_03_07_07::Dwa z czterech raportów zawierają opis wdechu. Jaka jest kompletność tego pola? {
+=50 procent.#2 podzielone przez 4.
+~75 procent.#To 3 z 4.
+~100 procent.#Dwa raporty nie mają opisu.
+}
+::PULMO_03_07_08::W trakcie analizy raportu narasta wysiłek oddechowy. Co ma pierwszeństwo? {
+=Pilne wezwanie właściwej pomocy.#Badania i analiza nie opóźniają pomocy.
+~Obliczenie kolejnego wskaźnika.#Nie jest priorytetem.
+~Próba maksymalnego wdechu.#Nie należy prowokować prób w zagrożeniu.
+}
