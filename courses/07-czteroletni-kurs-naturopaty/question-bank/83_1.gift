@@ -1,0 +1,35 @@
+::83_1_Hierarchia::Która propozycja najlepiej odpowiada najwyższemu poziomowi hierarchii ograniczania zagrożeń? {
+=Ocena możliwości usunięcia zbędnego niebezpiecznego etapu przez kompetentny zespół #Najpierw rozważa się usunięcie zagrożenia, a nie samą ochronę indywidualną.
+~Wyłącznie zwiększenie liczby pouczeń dla pracownika #Sprawdź zakres informacji i bezpieczeństwo w lekcji.
+~Ignorowanie zagrożenia do wystąpienia dolegliwości #Wróć do właściwego źródła i granic kompetencji.
+}
+
+::83_1_Dane::W trzech otrzymanych zapisach są dwa zgłoszenia. Jaki udział zgłoszeń dotyczy otrzymanych zapisów po zaokrągleniu? {
+=67% #2/3 to około 67%; brakujące karty nie są odpowiedziami.
+~40% #Sprawdź zakres informacji i bezpieczeństwo w lekcji.
+~100% #Wróć do właściwego źródła i granic kompetencji.
+}
+
+::83_1_Orzeczenie::Czy dobry wynik bilansu zdrowia automatycznie zastępuje wymagane orzeczenie medycyny pracy? {
+=Nie #Decyzje i orzeczenia podlegają właściwym przepisom i kompetencjom.
+~Tak w każdym przypadku #Sprawdź zakres informacji i bezpieczeństwo w lekcji.
+~Tak, jeśli osoba prowadząca kurs uzna wynik za dobry #Wróć do właściwego źródła i granic kompetencji.
+}
+
+::83_1_Efekt::Trzy z pięciu zaplanowanych działań wykonano. Co opisuje 60%? {
+=Udział wykonanych zadań #Wykonanie zadania nie jest dowodem skuteczności ochrony.
+~Zmniejszenie ryzyka o 60% #Sprawdź zakres informacji i bezpieczeństwo w lekcji.
+~Poprawę zdrowia o 60% #Wróć do właściwego źródła i granic kompetencji.
+}
+
+::83_1_Pilnosc::Nagłe poważne pogorszenie w trakcie pracy wymaga: {
+=Uruchomienia właściwej pomocy zgodnie z pilnością #Pilna pomoc ma pierwszeństwo, niezależnie od kompletności dokumentacji.
+~Oczekiwania na zebranie tygodniowego raportu #Sprawdź zakres informacji i bezpieczeństwo w lekcji.
+~Samodzielnego rozpoznania przyczyny przez kursanta #Wróć do właściwego źródła i granic kompetencji.
+}
+
+::83_1_Zrodlo::Jak traktować amerykański model NIOSH w polskim kursie? {
+=Jako model edukacyjny, odrębny od polskich norm prawnych #Porównanie źródeł nie nadaje kompetencji i nie zastępuje prawa.
+~Jako automatycznie obowiązujące przepisy polskie #Sprawdź zakres informacji i bezpieczeństwo w lekcji.
+~Jako podstawę do wydania orzeczenia przez naturopatę #Wróć do właściwego źródła i granic kompetencji.
+}
