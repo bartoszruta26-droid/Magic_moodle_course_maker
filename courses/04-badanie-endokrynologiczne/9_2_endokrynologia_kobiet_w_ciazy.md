@@ -116,6 +116,37 @@ W modelowym rejestrze 12 fikcyjnych dokumentów wypisowych po GDM, w 10 wpisano 
 
 W [ADA 2027, rozdział 15](https://diabetesjournals.org/care/article-split/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards) [3] zwrócono ponadto uwagę na ograniczenia HbA1c w pierwszym okresie poporodowym, w tym wpływ zmian obrotu krwinek czerwonych i utraty krwi. Na fikcyjnej karcie zapisano HbA1c bez informacji o warunkach i terminie, a w innym dokumencie wynik OGTT. Student nie zestawia tych wyników jako dwóch równoważnych pomiarów, lecz wskazuje różne metody, okresy i potrzebę właściwej oceny. Nie dokonujemy indywidualnego rozpoznania ani decyzji o zleceniu testu.
 
+## 10. Pracownia VIII — zmiana metody laboratoryjnej i zakresu odniesienia w ciąży
+
+[ATA 2026](https://journals.sagepub.com/doi/full/10.1177/10507256261445624) [4] omawia stosowanie przedziałów odniesienia odpowiednich dla okresu ciąży i metody laboratoryjnej. Zwraca uwagę na zmiany białek wiążących hormony i możliwe różnice oznaczeń fT4, szczególnie w drugiej połowie ciąży. W przypadku braku odpowiednich zakresów dokument rozważa alternatywne strategie interpretacji oraz ich ograniczenia; nie oznacza to, że wolno stworzyć własny przedział odniesienia albo przekładać dowolnie wartości z jednej metody na drugą. [Komunikat ATA o wytycznych 2026](https://www.thyroid.org/new-ata-guidelines-for-thyroid-disease-in-preconception-pregnancy-and-postpartum/) [6] potwierdza zakres przedkoncepcyjny, ciążowy i poporodowy dokumentu. Materiał nie jest protokołem zlecania badań ani indywidualnego leczenia.
+
+W poniższych fikcyjnych kartach nie podajemy prawdziwych zakresów laboratoryjnych. Uczymy się rozpoznawać źródło klasyfikacji, a nie kwalifikować osoby do rozpoznania. Symbole L1 i L2 oznaczają dwie modelowe metody oznaczenia; przedziały A i B są hipotetycznymi informacjami metrycznymi, bez przypisania do rzeczywistej aparatury lub populacji.
+
+| Karta | Modelowy raport | Zadanie |
+|---|---|---|
+| T1 | TSH w 10. tygodniu; zakres podany dla populacji ogólnej. | Oznaczyć brak zakresu właściwego dla ciąży i przekazać do oceny. |
+| T2 | fT4 w 26. tygodniu oznaczono metodą L1; poprzedni raport metodą L2. | Zachować obie metody, ograniczyć porównanie. |
+| T3 | Ten sam wynik fT4, w zaktualizowanym raporcie zmienił się przedział A na B. | Odróżnić korektę interpretacji od zmiany biologicznej. |
+| T4 | Wpisano wynik całkowitego T4, pomylono etykietę z wolnym T4. | Ustalić rzeczywisty analit i skorygować metrykę. |
+| T5 | Fikcyjna karta po porodzie posługuje się zakresem z 2. trymestru. | Sprawdzić właściwy okres i zakres odniesienia. |
+| T6 | Raport pochodzi z poprzedniego tygodnia, a dziś pojawił się objaw alarmowy. | W realnej sytuacji zapewnić właściwą pilną pomoc, nie opierać się na dawnym raporcie. |
+
+### 10.1. Dwie wartości — jeden wniosek czy dwa różne pytania?
+
+Na karcie R1 zapisano tę samą fikcyjną wartość liczbową co w późniejszej wersji R2, lecz zmieniono opis metody i przedziału odniesienia. Oznaczenie wyniku w systemie zmieniło się z „w zakresie” na „poniżej”. Nie potwierdzono ponownego pobrania próbki. Różnica pomiędzy zapisanymi wartościami liczbowymi wynosi zero, lecz nie wolno zakładać, że problem nie istnieje. Zmieniła się klasyfikacja raportu, co wymaga ustalenia podstawy korekty. Student rozdziela datę pobrania, czas wystawienia raportu, wersję, analit i oznaczenie zakresu. Nie wybiera arbitralnie korzystniejszego wyniku i nie sugeruje zmiany leczenia.
+
+W drugim modelu uporządkowany zestaw zawiera 10 dokumentów, w 9 podano metodę, w 7 spośród nich właściwy okres, w 6 spośród tych siedmiu również źródło przedziału. Udział raportów z kompletem tych pól wynosi 6/10 = 60%, udział raportów z określonym okresem wśród dokumentów z metodą 7/9, czyli około 77,8%. Udział dokumentów z metodą 9/10 = 90%. Wskaźniki odnoszą się do modelowej kompletności zapisów, a nie do częstości choroby, ryzyka powikłań lub trafności rozpoznania. Brak dokumentacji może mieć wiele przyczyn i nie dowodzi błędu laboratoryjnego. 
+
+## 11. Pracownia IX — rozmowa o wyniku w okresie przedkoncepcyjnym i poporodowym
+
+Osoba na fikcyjnej karcie otrzymuje wynik i nie rozumie, dlaczego komentarz do niego różni się od komentarza z wcześniejszej wizyty. Zaproponuj odpowiedź wskazującą na możliwą różnicę okresu, metody lub celu badania bez przypisywania konkretnej przyczyny. Powiedz, co wiadomo, czego brak i do jakiej właściwej osoby należy dalsza ocena. Nie przekazuj indywidualnych zaleceń i nie obiecuj rezultatu terapii.
+
+Przykład drugiej karty: dokument wspomina o planowaniu kolejnej ciąży, ale nie zawiera aktualnego planu kontroli rozpoznanej wcześniej choroby tarczycy. Nie traktuj informacji o zamiarze zajścia w ciążę jako przesłanki do samodzielnego doboru badań ani leków. Poinformuj właściwy zespół o brakującym planie, uwzględniając prywatność. W tej pracowni nie zbieramy informacji o rzeczywistych ciążach i nie nakłaniamy do ujawniania historii reprodukcyjnej.
+
+Na trzeciej karcie pojawia się nowa informacja o ciężkim bólu głowy i zaburzeniu widzenia w okresie po porodzie. [CDC Hear Her](https://www.cdc.gov/hearher/maternal-warning-signs/) [5] wskazuje, że objawy alarmowe mogą wystąpić również po zakończeniu ciąży i wymagają niezwłocznej oceny. W realnej sytuacji zapewnienie odpowiedniej pilnej pomocy ma pierwszeństwo przed interpretacją TSH, wyszukaniem wcześniejszej wizyty lub uzupełnieniem modelowego formularza; nie utożsamiaj jej z planowym poradnictwem. 
+
+Na zakończenie uczestnik tworzy trzyzdaniowy model przekazania: potwierdzone informacje, niepewność i właściwy dalszy krok. Oceniający sprawdza poprawne rozróżnienie analitów, okresu i zakresu, obliczenia oraz brak arbitralnych zaleceń. W realnej opiece wszystkie decyzje wymagają właściwych kwalifikacji. Rozbudowa dydaktyczna nie zastępuje niezależnej recenzji klinicznej ani pilotażu Moodle.
+
 ## Bibliografia
 
 1. Polskie Towarzystwo Diabetologiczne. Zalecenia kliniczne dotyczące postępowania u osób z cukrzycą – 2026, rozdz. 24 [Internet; dostęp 2026-12-23]. https://ptdiab.pl/zalecenia-ptd/zalecenia-kliniczne-dotyczace-postepowania-u-osob-z-cukrzyca-2026
@@ -123,5 +154,7 @@ W [ADA 2027, rozdział 15](https://diabetesjournals.org/care/article-split/50/Su
 3. American Diabetes Association. Management of Diabetes in Pregnancy: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl. 1):S362–S382 [Internet; dostęp 26.12.2026]. https://diabetesjournals.org/care/article-split/50/Supplement_1/S362/173030/15-Management-of-Diabetes-in-Pregnancy-Standards
 4. American Thyroid Association. 2026 Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum [Internet]. DOI: 10.1177/10507256261445624. https://journals.sagepub.com/doi/full/10.1177/10507256261445624
 5. Centers for Disease Control and Prevention. Urgent Maternal Warning Signs and Symptoms [Internet; dostęp 2026-12-23]. https://www.cdc.gov/hearher/maternal-warning-signs/index.html
+
+6. American Thyroid Association. [New ATA Guidelines for Thyroid Disease in Preconception, Pregnancy, and Postpartum](https://www.thyroid.org/new-ata-guidelines-for-thyroid-disease-in-preconception-pregnancy-and-postpartum/), 2026, EN, dostęp 26.12.2026.
 
 **Status:** szkic merytoryczny, nie zaakceptowany protokół kliniczny. Przed wykorzystaniem konieczna niezależna weryfikacja kliniczna, lokalna zgodność z aktualnymi zaleceniami polskimi oraz pilotaż importu Moodle. Diagram ma alternatywę tekstową; nie potwierdzono renderowania.
