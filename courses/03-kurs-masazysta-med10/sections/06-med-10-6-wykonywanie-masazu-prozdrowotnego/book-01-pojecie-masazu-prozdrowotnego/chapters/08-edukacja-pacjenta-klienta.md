@@ -119,6 +119,37 @@ W przyjętym modelu mamy 20 ulotek, spośród nich 15 zawiera aktualny odsyłacz
 W drugiej rundzie zespół proponuje poprawienie jednej ulotki. Oceniający sprawdza, czy korekta została faktycznie dokonana w fikcyjnym projekcie oraz czy nowe sformułowanie utrzymuje granice kompetencji. Zapis „zaproponowano poprawę” nie jest równoważny „poprawa wdrożona”, a wdrożenie nie przesądza o zrozumieniu informacji przez odbiorcę. Należy odróżniać każde z tych pól. W rzeczywistej organizacji materiał wymaga odpowiedniej akceptacji i sprawdzenia zgodności ze źródłem. 
 
 
+## 8. Pracownia G — dostępna rozmowa i przekazywanie znaczenia
+
+W trzecim wydaniu [AHRQ Health Literacy Universal Precautions Toolkit, Tool 4](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22) [8] wskazano znaczenie jasnej komunikacji oraz odpowiedniego wsparcia językowego. Osoba przekazująca informację powinna dążyć do tego, by rozmówca mógł faktycznie z niej skorzystać. W przypadku świadczenia zdrowotnego trzeba uwzględnić obowiązki i uprawnienia właściwych osób oraz prawo pacjenta do informacji. W naszej pracowni nie zastępujemy tłumacza medycznego, nie tłumaczymy autentycznych zaleceń i nie wprowadzamy prawdziwych danych do zewnętrznych usług. Przykłady dotyczą informacji organizacyjnych, a nie zabiegów.
+
+### 8.1. Karty dostępności i granic przekazu
+
+Prowadzący przygotowuje trzy wersje fikcyjnego ogłoszenia o miejscu udostępnienia materiałów edukacyjnych. Wersja A zawiera tekst zrozumiały tylko dla osoby znającej wewnętrzne skróty. Wersja B wykorzystuje sam obraz bez odpowiednika tekstowego. Wersja C podaje prostą informację, umożliwia dostęp do tekstu i wskazuje rolę właściwą do zadawania pytań. Studenci porównują rozwiązania i zaznaczają, co trzeba doprecyzować. Nie można uznać C za dostępny dla wszystkich wyłącznie dlatego, że ma prostszy język; potrzeby rozmówcy i rzeczywisty sposób użycia mogą wymagać dodatkowego dostosowania.
+
+| Karta | Modelowy problem | Właściwa korekta |
+|---|---|---|
+| KM1 | Informacja zawiera niezrozumiałe skróty. | Rozwinąć skrót i wyjaśnić sens, zachowując potwierdzone fakty. |
+| KM2 | Odbiorca nie może odczytać drobnego druku. | Uzgodnić wygodniejszą wersję i nie zakładać, że problem dotyczy rozumienia. |
+| KM3 | Osoba prosi o przekaz w języku, którego prowadzący nie zna. | Ustalić właściwe kompetentne wsparcie językowe, nie zgadywać znaczenia zaleceń. |
+| KM4 | Osoba pyta o indywidualne zalecenie specjalisty, którego nie ma w karcie. | Wskazać właściwe źródło i potrzebę wyjaśnienia, bez odtwarzania planu. |
+| KM5 | Materiał graficzny ma ładny wygląd, ale pomija ograniczenia. | Przywrócić informację o zakresie zastosowania i ryzyku nadinterpretacji. |
+| KM6 | Brak odpowiedzi odbiorcy zapisano jako dowód zrozumienia. | Oznaczyć brak potwierdzenia, zaproponować dostępną formę sprawdzenia. |
+
+Wybierz kartę KM3 lub KM4 i opracuj krótką odpowiedź, która nie przekracza kompetencji. Przykład: „Nie mam potwierdzonej wersji tej informacji. Potrzebne jest jej wyjaśnienie przez właściwą osobę w dostępnej dla Pani formie”. W zadaniu nie wolno obiecywać konkretnego terminu ani rezultatu, jeśli nie jest znany. Jeżeli rozmówca nie chce dodatkowej edukacji, nie stosuj nacisku. W rzeczywistym zagrożeniu bezpieczeństwa właściwa pomoc ma pierwszeństwo, niezależnie od stanu przekazania informacji.
+
+### 8.2. Karta poprawy przekazu i kontrola dwóch wersji
+
+Przygotuj pustą tabelę porównawczą: tekst wcześniejszy, jego niejasność, poprawiony tekst, źródło potwierdzające treść, stan sprawdzenia zrozumienia. Należy odróżnić korektę formy od zmiany treści. Jeśli oryginalnie zapisano „materiał może zostać udostępniony po sprawdzeniu warunków”, wersja prostsza nie powinna obiecywać, że materiał już udostępniono. Jeśli pierwotne ograniczenie polegało na konieczności właściwej kwalifikacji, usunięcie go tylko dlatego, że zdanie było długie, jest błędem. 
+
+Druga osoba porównuje obie wersje i zaznacza trzy rodzaje usterek: niezrozumiały termin, pominięty fakt wpływający na znaczenie i wniosek wykraczający poza źródło. Następnie pierwsza osoba poprawia wyłącznie fragmenty wymagające korekty. Ten proces można powtórzyć na fikcyjnej karcie, która zawiera instrukcję organizacyjną dotyczącą uzyskania dostępnej kopii materiału. Student potwierdza, czy partner potrafi ją odtworzyć własnymi słowami. Nie wyprowadza z odpowiedzi oceny inteligencji, samodzielności ani stanu zdrowia.
+
+### 8.3. Ocena projektu przed przekazaniem
+
+W modelowym audycie przygotowano osiem komunikatów. Pięć spełnia kryterium prostego języka, a cztery spośród tych pięciu zachowują wszystkie potwierdzone ograniczenia. Ustal odsetek pięciu z ośmiu, czyli 62,5%, oraz czterech z pięciu, czyli 80%. Cztery komunikaty stanowią połowę wszystkich ośmiu. Nie przedstawiaj tych wskaźników jako efektywności leczenia ani przewidywania zachowania odbiorców. Nie licz jednostek, których nie oceniono, jako nieprawidłowych lub prawidłowych bez odpowiedniej informacji. Zadanie kończy się wskazaniem, które poprawki zostały faktycznie wniesione, a które jeszcze czekają na zatwierdzenie. Dopiero właściwa osoba może zaakceptować materiał przeznaczony do realnego świadczenia.
+
+**Warunek bezpiecznego zamknięcia ćwiczenia:** jeżeli partner poprawnie opisał miejsce uzyskania materiału, lecz nadal nie zna jego zakresu, należy odnotować te dwa wyniki oddzielnie. Prowadzący nie oznacza całego przekazu jako zrozumianego na podstawie pojedynczej odpowiedzi. Jeśli partner zrezygnował z dalszego sprawdzania, zachowujemy tę informację neutralnie, bez oceny osoby. Każdy student może zamiast rozmowy przedstawić pisemną wersję komunikatu i uzyskać równoważną ocenę jego rzetelności.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14). PL.
@@ -130,6 +161,8 @@ W drugiej rundzie zespół proponuje poprawienie jednej ulotki. Oceniający spra
 6. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta. [Tekst jednolity Dz.U. 2024 poz. 581, art. 9](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL; sprawdzić późniejsze zmiany przed zastosowaniem.
 7. AHRQ. [Use Health Education Material Effectively: Tool 12](https://www.ahrq.gov/health-literacy/improve/precautions/tool12.html), EN.
 
-Dostęp 26.12.2026. Odsyłacze bez reprodukcji chronionego materiału; ćwiczenia i grafika H5P autorskie. Stan: materiał w rozbudowie, niezależna weryfikacja kliniczna, prawna i Moodle pozostaje otwarta.
+8. AHRQ. [Health Literacy Universal Precautions Toolkit, 3rd ed., Communicate Clearly: Tool 4](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-universal-precautions-toolkit-3rd-edition.pdf#page=22), EN.
+
+Dostęp 26.12.2026. Odsyłacze bez reprodukcji chronionego materiału; ćwiczenia i grafika H5P autorskie. Stan: cel objętości osiągnięty; niezależna weryfikacja kliniczna, prawna i Moodle pozostaje otwarta.
 
 <!-- subch-v2 -->
