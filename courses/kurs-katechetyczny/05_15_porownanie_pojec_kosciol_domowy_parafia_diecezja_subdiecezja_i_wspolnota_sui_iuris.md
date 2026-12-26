@@ -55,6 +55,55 @@ Opis tekstowy: nazwa wymaga rozpoznania właściwej płaszczyzny; ustalenie stru
 
 [H5P: mapa pojęć eklezjologicznych](h5p/05_15_mapa_pojec.h5p) przedstawia cztery klikalne pola, etapy porównania i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: rodzina, parafia, diecezja, sui iuris; subdiecezja wymaga odrębnej weryfikacji. Autorski GIF przedstawia te kategorie, nie ustanowienie instytucji. Pakiet wymaga osobnego testu Moodle.
 
+
+## 5. Pracownia II: kto ustanawia wspólnotę, a kto sprawuje powierzoną posługę?
+
+W praktycznej lekturze prawa kościelnego kluczowe jest oddzielenie trzech pytań: czym jest określona jednostka, kto ma kompetencję do podjęcia konkretnej decyzji i komu powierzono właściwą posługę. Nawet jeśli nazwa jednostki jest zrozumiała, nie wynika z niej automatycznie odpowiedź na pytanie o władzę konkretnej osoby. Przy analizie rzeczywistych dokumentów trzeba ustalić normę, aktualny akt, jego zakres oraz ewentualne zmiany. Nie wystarczy sam podpis pod tekstem, nagłówek lub umieszczony na stronie tytuł.
+
+[KPK, kan. 373](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html) [3] zastrzega ustanawianie Kościołów partykularnych najwyższej władzy Kościoła. W tym samym zbiorze kan. 374 opisuje podział na części oraz możliwość grupowania parafii. W [KPK, kan. 515](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann460-572_en.html) [2] znajduje się norma odnosząca się do ustanawiania parafii przez właściwego biskupa diecezjalnego. Różne jednostki i różne decyzje mają odrębne podstawy prawne. Nie można z faktu istnienia parafii wnioskować, że jej proboszcz dysponuje kompetencją do ustanowienia własnej diecezji.
+
+### Rozdzielenie czterech czynności w fikcyjnej karcie
+
+| Czynność lub informacja | Pytanie do źródła | Granica wnioskowania |
+|---|---|---|
+| Użycie nazwy wspólnoty w programie | Czy to termin teologiczny, nazwa duszpasterska czy określona kategoria prawna? | Program dydaktyczny nie jest aktem ustanawiającym. |
+| Wskazanie właściwej normy kodeksu | Jakiej decyzji dotyczy i kto ma kompetencję? | Odwołanie do normy nie jest dowodem, że wydano konkretny akt. |
+| Odnotowanie aktu ustanowienia | Jaki jest jego przedmiot i zakres? | Nie przypisujemy skutków wykraczających poza treść aktu i prawo. |
+| Wskazanie osoby pełniącej posługę | Jaka jest podstawa i aktualność powierzonego zadania? | Nie uznajemy dowolnego tytułu za ogólne uprawnienie do rządzenia. |
+
+Prowadzący przygotowuje cztery krótkie opisy. Uczestnik nie sporządza fikcyjnego dekretu i nie odgrywa przyjmowania urzędu. Czyta jedynie neutralne karty i określa, którego rodzaju informacji brakuje. W kartach nie ma imion prawdziwych osób ani sugestii, że posiadają określony status. Gdy ktoś przytacza prywatne przekonanie o otrzymaniu zadania, należy odróżnić tę relację od aktu kanonicznego. Nie potwierdzamy na podstawie relacji ani nadania kompetencji, ani jej nadprzyrodzonego pochodzenia.
+
+### Przećwiczenie kolejności czytania
+
+1. Wskaż nazwę dokumentu i jego wydawcę bez przypisywania kompetencji przed sprawdzeniem.
+2. Ustal, czy dokument stanowi tekst normatywny, komentarz, opis działalności czy autorski projekt.
+3. Wyodrębnij istotny fragment odnoszący się do określonego rodzaju jednostki.
+4. Odnotuj, czy jest mowa o ustanowieniu jednostki, powierzeniu posługi, czy jedynie jej opisie.
+5. Oddziel ustalone informacje od kwestii wymagających sprawdzenia aktualnego aktu lub opinii kanonisty.
+
+Nie należy automatycznie uznawać za nieważne wszystkiego, czego nie udało się potwierdzić podczas ćwiczenia. „Nie ustalono” oznacza brak podstaw do konkretnego wniosku, a nie przeprowadzenie fachowego orzeczenia o nieważności.
+
+## 6. Pracownia III: tradycja wschodnia, eparchia i Kościół sui iuris
+
+CCEO używa pojęcia eparchii. [Kan. 177 §1](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html) [4] odnosi ją do części Ludu Bożego powierzonej pasterskiej trosce biskupa przy współpracy prezbiterium. Jest to pojęcie bliskie diecezji łacińskiej pod względem eklezjologicznym, ale nie należy mechanicznie stosować do eparchii wszystkich norm KPK. Prawo katolickich Kościołów wschodnich wymaga ustalenia właściwych kanonów CCEO oraz odnoszącego się do nich prawa partykularnego. Kościół sui iuris, eparchia i ryt nie są trzema nazwami tej samej rzeczy. W szczególności nie można określać każdej eparchii mianem samodzielnego Kościoła sui iuris w znaczeniu kan. 27 CCEO.
+
+W dekrecie Soboru Watykańskiego II [Orientalium Ecclesiarum, nr 2–3](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html) [6] podkreślono wartość autentycznych tradycji Kościołów wschodnich i ich równą godność w ramach jedności katolickiej. Porównanie różnych struktur powinno służyć zrozumieniu i szacunkowi, a nie ocenianiu, które osoby mają większą wartość. W źródłach historycznych trzeba również rozpoznawać język epoki, ponieważ wyrażenie „ryt” może pojawiać się w innym kontekście niż precyzyjna terminologia późniejszego kodeksu.
+
+| Karta | Fikcyjna informacja | Model odpowiedzi |
+|---|---|---|
+| P7 | W programie wspomniano eparchię, ale cytowana podstawa dotyczy parafii łacińskiej. | Sprawdzić właściwy zakres obowiązywania kodeksu; nie przenosić automatycznie normy. |
+| P8 | Wspólnota podaje swój język i dziedzictwo liturgiczne. | Ustalenie tradycji nie rozstrzyga statusu prawnego. |
+| P9 | Dokument wymienia Kościół sui iuris oraz jedną z jego eparchii. | Odróżnić poziomy struktury; nie uznawać ich za nazwy zamienne. |
+| P10 | Opis nadania posługi bez daty i zakresu aktu. | Nie przypisywać współczesnych kompetencji bez weryfikacji podstawy. |
+| P11 | Komentarz historyczny używa słowa ryt dla oznaczenia wspólnoty. | Sprawdzić datę i kontekst, nie zastępować normy późniejszego kodeksu komentarzem. |
+| P12 | Projekt literacki wskazuje strukturę o innej nazwie niż kodeksy. | Oznaczyć ją jako autorską i rozpoznać ograniczenie dostępnych danych. |
+
+W P7 uczestnik wskazuje oryginalny tekst CCEO i nie przepisuje treści kanonu wyłącznie na podstawie przybliżonej polskiej nazwy. W P11 zapisuje, czy w źródle chodzi o dziedzictwo, wspólnotę, oficjalne nazewnictwo czy szerokie użycie historyczne. Odpowiedź nie wymaga oceniania wyznania żyjącej osoby ani kwestionowania jej godności.
+
+### Karta przekładu
+
+W polskim tekście przywołujemy termin łaciński i dosłownie wskazujemy kanon. Parafrazę opisujemy jako pomocnicze ujęcie dydaktyczne. Jeżeli nie znamy oficjalnego polskiego przekładu bieżącej wersji, nie oznaczamy własnego przekładu jako cytatu urzędowego. Porównaj w kilku zdaniach kan. 369 KPK i kan. 177 CCEO, a następnie wskaż jedno podobieństwo oraz jedną kwestię, której podobieństwo definicji nie rozstrzyga. Nie wyprowadzaj z niego indywidualnych kompetencji.
+
 ## Źródła
 
 1. KKK 1655–1658. [The Domestic Church](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/vi_the_domestic_church.html), EN.
@@ -62,5 +111,7 @@ Opis tekstowy: nazwa wymaga rozpoznania właściwej płaszczyzny; ustalenie stru
 3. KPK. [Kan. 368–374](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann368-430_en.html), EN.
 4. CCEO. [Kan. 27–28](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA.
 5. Leon XIV. [Audiencja 16.12.2026, Orientalium Ecclesiarum](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20261216-udienza-generale.html), EN.
+
+6. Sobór Watykański II. [Orientalium Ecclesiarum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decree_19641121_orientalium-ecclesiarum_en.html), 1964, nr 2–3, EN; odsyłacz do dokumentu, nie akt ustanowienia indywidualnej struktury.
 
 Źródła odczytano 26.12.2026. Odsyłacze bez kopiowania grafik; niezależna recenzja teologiczna i prawna, weryfikacja oryginalnej koncepcji subdiecezji oraz pilotaż Moodle pozostają otwarte.
