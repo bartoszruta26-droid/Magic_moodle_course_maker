@@ -130,6 +130,34 @@ Pierwsza osoba potrzebuje zwykłego czasu na zrozumienie informacji. Druga chcia
 
 [WHO – Health promotion](https://www.who.int/health-topics/health-promotion) opisuje znaczenie wspierających środowisk, uczestnictwa oraz możliwości wpływu na własne zdrowie. Z punktu widzenia organizacji usługi warto sprawdzić, czy pomysł rzeczywiście usuwa przeszkodę, zamiast uznawać samą dobrą intencję za efekt. Przykładowy miernik w zadaniu: trzy z czterech zaplanowanych dostosowań wykonano i sprawdzono, czyli 75%. Pozostałe pozostaje do realizacji. Wynik nie jest oceną zdrowia, wartości klienta ani całościowej dostępności.
 
+
+## 10. Pracownia G: sprawdzenie zrozumienia informacji, nie egzamin klienta
+
+W poradnictwie dotyczącym organizacji usługi łatwo uznać, że rozmówca zrozumiał granice wsparcia tylko dlatego, że przytaknął. W praktyce jedno słowo, gest lub podpis nie wystarczają do potwierdzenia, że informacja była zrozumiała. Metoda teach-back, opisana w [narzędziu 5 zestawu AHRQ Health Literacy Universal Precautions Toolkit, wyd. 3](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), służy sprawdzeniu sposobu wyjaśnienia przez poproszenie rozmówcy o przedstawienie ważnej informacji własnymi słowami. Na potrzeby tego kursu stosujemy ją do wyjaśnienia organizacji i granic usługi, nie do instruktażu lekowego albo doboru terapii.
+
+Przykładowa karta dla osoby prowadzącej rozmowę zawiera trzy krótkie komunikaty: celem jest uzgodniony komfort, rodzaj dotyku wymaga zgody, niepokojący nowy objaw wymaga ponownego rozważenia bezpieczeństwa. Kursant wyjaśnia pierwszy komunikat, prosi koleżankę lub kolegę o sparafrazowanie go, następnie słucha odpowiedzi. Jeśli odpowiedź wskazuje na inne rozumienie, zmienia sposób wyjaśnienia, zamiast powtarzać głośniej te same słowa. Nie pyta o rzeczywiste problemy zdrowotne drugiej osoby. Przy odmowie udziału może posłużyć się gotową fikcyjną odpowiedzią na kartce.
+
+| Fikcyjna odpowiedź rozmówcy | Co wymaga doprecyzowania |
+|---|---|
+| „Jeśli jest przyjemnie, to znaczy, że przyczyna choroby została usunięta.” | Różnica między komfortem a potwierdzeniem leczenia. |
+| „Podpisałem formularz, więc nie mogę już poprosić o przerwanie.” | Możliwość wycofania zgody i zatrzymania czynności. |
+| „Osoba prowadząca zawsze będzie wiedziała, jaką mam chorobę.” | Zakres kompetencji i brak zastępstwa diagnostyki. |
+| „Wiem, czym jest komfort, ale kiedy pojawi się nowy objaw, trzeba rozważyć inne postępowanie.” | Odpowiedź zasadniczo odróżnia cele; zapytaj, co oznacza dalszy krok w danej sytuacji. |
+
+**Materiały do pracy własnej:** [plakat AHRQ przedstawiający cykl teach-back](https://www.ahrq.gov/health-literacy/improve/precautions/tool5a.html), język angielski, oficjalny odsyłacz do grafiki, bez kopiowania pliku; warunki ponownego wykorzystania konkretnego obrazu nie zostały potwierdzone. **Opis alternatywny:** schemat powtarzanych etapów wyjaśniania krótkiej informacji, sprawdzania zrozumienia, potwierdzania i ponownego wyjaśniania w razie potrzeby. Uczestnik przygotowuje własną prostą kartę trzech kroków, korzystając z [wskazówek CDC dotyczących czytelnych materiałów](https://www.cdc.gov/health-literacy/php/develop-materials/plain-language.html). Oceniając kartę, sprawdza czytelność nagłówków, kolejność informacji, wielkość tekstu na telefonie oraz możliwość korzystania bez obrazu.
+
+## 11. Pracownia H: kontrola jakości przekazu i kosztu nieporozumień
+
+Na fikcyjnej tablicy znajduje się sześć anonimowych kart rozmów w gabinecie. W czterech wyjaśniono cel i granice, w pięciu odnotowano możliwość odmowy, w trzech sprawdzono zrozumienie, a dwie wymagają ponownego wyjaśnienia. Te zdarzenia mogą dotyczyć tych samych rozmów. Nie wolno ich sumować jako liczby odrębnych klientów. Wskaźniki poszczególnych czynności wynoszą odpowiednio 4/6, 5/6 oraz 3/6, czyli po zaokrągleniu 67%, 83% i 50%. Nie wiemy, ile rozmów spełniło wszystkie trzy kryteria. Żeby to obliczyć, potrzebna jest macierz zdarzeń przypisanych do każdej karty.
+
+Zaprojektuj taką macierz, wpisując tak, nie albo brak danych dla każdego kryterium w każdym z sześciu wierszy. Użyj wymyślonych danych, nie staraj się odtworzyć rzeczywistych klientów. Następnie odróżnij liczbę kart, w których zapisano pełen proces, od liczby samych czynności. Jeżeli w danej karcie brakuje informacji, nie zamieniaj automatycznie braku danych na wynik pozytywny. W rozwiązaniu można zaplanować kontrolę sposobu dokumentowania, a nie nakaz osiągnięcia stu procent zgód na usługę.
+
+### Zadanie końcowe: naprawa materiału informacyjnego
+
+Fikcyjna ulotka obiecuje pełne zdrowie po serii spotkań, nie wyjaśnia granic świadczenia i nie informuje o możliwości odmowy. Uczestnik ma przygotować krótką wersję poprawioną w trzech akapitach. Pierwszy określa, czego dotyczy usługa, bez gwarancji wyleczenia. Drugi wyjaśnia możliwość zadania pytania, odmowy i przerwania czynności. Trzeci wskazuje, że niepokojące objawy i pytania wymagające rozpoznania należy kierować do właściwych specjalistów lub pilnej pomocy zależnie od sytuacji. Wersję odczytuje inny uczestnik i zaznacza tylko to, co faktycznie zrozumiał. Prowadzący porównuje odpowiedź z tekstem, oceniając jakość przekazu, nie inteligencję czy posłuszeństwo odbiorcy.
+
+Wynikiem jest karta korekty z datą, wersją ulotki, wykrytym nieporozumieniem i poprawionym sformułowaniem. Jeżeli nie wykonano sprawdzenia zrozumienia, należy napisać „nie sprawdzono”, nie „zrozumiano”. Zaliczenie obu pracowni wymaga rozróżnienia trzech informacji: co powiedziano, co zostało zrozumiane oraz czego nadal nie ustalono.
+
 ## Źródła
 
 1. WHO. [Constitution](https://www.who.int/about/governance/constitution).
@@ -138,6 +166,9 @@ Pierwsza osoba potrzebuje zwykłego czasu na zrozumienie informacji. Druga chcia
 4. NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know).
 5. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 
-Dostęp 26.12.2026. Przyrost do dalszej rozbudowy; H5P, audyt quizu i recenzja pozostają do wykonania. Nie zamieszczono niezweryfikowanych zaleceń technicznych ani uniwersalnych czynności po zabiegu. Zachowano zasadę prawdy, piękna i sprawiedliwości jako rzetelności, szacunku i jednolitego standardu bezpieczeństwa dla każdej osoby.
+6. AHRQ. [Health Literacy Universal Precautions Toolkit, wyd. 3, narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) oraz [plakat](https://www.ahrq.gov/health-literacy/improve/precautions/tool5a.html), EN.
+7. CDC. [Plain Language Materials & Resources](https://www.cdc.gov/health-literacy/php/develop-materials/plain-language.html), EN.
+
+Dostęp 26.12.2026. Materiał rozbudowany do recenzji; H5P i import Moodle pozostają do wykonania. Nie zamieszczono niezweryfikowanych zaleceń technicznych ani uniwersalnych czynności po zabiegu. Zachowano zasadę prawdy, piękna i sprawiedliwości jako rzetelności, szacunku i jednolitego standardu bezpieczeństwa dla każdej osoby.
 
 <!-- subch-v2 -->
