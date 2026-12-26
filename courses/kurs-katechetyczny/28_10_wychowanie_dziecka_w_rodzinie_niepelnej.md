@@ -99,8 +99,64 @@ Po rozwiązaniu każdej karty grupa wskazuje, jakie informacje są niezbędne do
 
 Instruktor porównuje dwa anonimowe projekty zajęć według wspólnej skali: zgodność celu z treścią, wykonalność dla różnych opiekunów, ochrona danych, brak obwiniania i właściwe granice roli. Każdy punkt ocenia się na podstawie konkretnego fragmentu instrukcji, nie intencji autora. Jeśli projekt jest niedostępny dla osoby bez obecności dorosłego, zespół proponuje zmianę aktywności, a nie obniżenie progu zaliczenia. Wracamy do mapy H5P z sekcji 5 i wskazujemy, które z czterech pól odpowiadają elementom nowego planu.
 
+## 9. Pracownia F: standardy ochrony i bezpieczna organizacja kontaktu
+
+Dostępność katechezy wymaga również właściwych procedur ochrony dziecka. W art. 22b–22c ustawy o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich, której tekst jednolity ogłoszono w [Dz.U. 2026 poz. 110](https://eli.gov.pl/eli/DU/2026/110) [3], wskazano obowiązek standardów ochrony małoletnich dla określonych podmiotów, w tym organizatorów działalności religijnej związanej z małoletnimi. W odpowiednich standardach opisuje się m.in. zasady podejmowania interwencji i odpowiedzialność za przyjmowanie zgłoszeń. Przed zastosowaniem przepisów w konkretnej placówce trzeba zweryfikować pełny aktualny stan ustawy, późniejsze zmiany i obowiązujące procedury. Kurs nie rozstrzyga obowiązków prawnych określonej osoby ani nie nadaje uprawnień do prowadzenia postępowań.
+
+Przed rozpoczęciem fikcyjnych zajęć zespół przygotowuje mapę organizacyjną: kto przyjmuje zgłoszenia dotyczące bezpieczeństwa dziecka, jakie są zatwierdzone kanały komunikacji z opiekunami, gdzie znaleźć standardy oraz co robić w sytuacji bezpośredniego zagrożenia. Nie tworzymy w ten sposób własnej procedury interwencji i nie zastępujemy obowiązującego dokumentu organizatora. Jeżeli nie ma informacji o właściwej osobie lub trybie postępowania, prowadzący oznacza to jako brak do niezwłocznego wyjaśnienia. W realnej sytuacji zagrożenia nie czeka się na zamknięcie pracowni; w bezpośrednim zagrożeniu należy wezwać pomoc pod 112.
+
+| Karta | Fikcyjna sytuacja | Bezpieczna reakcja organizacyjna |
+|---|---|---|
+| O1 | Jeden z dorosłych chce otrzymać informacje o dziecku przez nieuzgodniony kanał | Zweryfikować uprawnienie i właściwą drogę, nie wysyłać danych automatycznie. |
+| O2 | Dziecko sygnalizuje obawę przed kontaktem z konkretną osobą | Potraktować poważnie i korzystać z procedur ochrony, nie organizować konfrontacji. |
+| O3 | Organizator nie ustalił, komu zgłaszać problem bezpieczeństwa | Zapisać brak i zweryfikować procedurę z odpowiedzialną osobą przed zajęciami. |
+| O4 | Uczestnik chce omówić prywatną sytuację innego dziecka na forum | Nie ujawniać danych; użyć neutralnego przykładu fikcyjnego. |
+| O5 | Dorośli przedstawiają sprzeczne informacje o sposobie odbioru dziecka po zajęciach | Skorzystać z właściwych obowiązujących ustaleń organizacyjnych, bez nakładania na dziecko roli arbitra. |
+| O6 | Uczeń chce zrezygnować z opowiadania o rodzinie | Zapewnić równoważny wariant zadania, nie traktować odmowy jako niepowodzenia. |
+
+W karcie O2 nie ustalamy przyczyny obawy w ramach grupowego zadania. Nie prosimy o opis szczegółów krzywdzenia, nie prowadzimy wywiadu śledczego i nie obiecujemy pełnej tajemnicy, jeśli właściwa ochrona wymaga przekazania niezbędnych informacji. Celem jest skierowanie sprawy do odpowiedniego trybu. W O5 nie rozstrzygamy praw opiekuńczych, nie zmieniamy sposobu odbioru na podstawie uznaniowej decyzji katechety i nie uzależniamy oceny ucznia od relacji między dorosłymi.
+
+### 9.1. Karta informacji dla prowadzącego
+
+Zespół ma opisać trzy różne drogi postępowania na podstawie fikcyjnej instrukcji placówki: zwykłe pytanie o termin zajęć, potrzebę indywidualnego dostosowania i zgłoszenie dotyczące bezpieczeństwa. Każda droga powinna prowadzić do właściwego adresata i obejmować tylko informacje konieczne do danego celu. Prowadzący sprawdza, czy osoby odpowiedzialne zostały określone w materiale, a nie odgadnięte przez uczestników. Rzetelna odpowiedź może brzmieć „nie ustalono, wymaga wyjaśnienia”. Nie należy oceniać duchowej dyspozycji dziecka za pomocą danych dotyczących ochrony.
+
+W zadaniu korekcyjnym instruktor zamienia zwykłe pytanie o dostępność na zgłoszenie budzące obawę o bezpieczeństwo. Uczestnik wskazuje, że nie może kontynuować rozmowy wyłącznie w trybie organizacyjnym, jakby nic się nie zmieniło. Rozpoznanie zmiany priorytetu jest ważniejsze niż zakończenie pierwotnego harmonogramu.
+
+## 10. Pracownia G: rzeczywisty udział dziecka bez przerzucania odpowiedzialności
+
+[Konwencja o prawach dziecka, art. 2, 3 i 12](https://www.unicef.org/child-rights-convention/convention-text) [2] odnosi się do ochrony przed dyskryminacją, dobra dziecka i jego możliwości wyrażania poglądów w sprawach, które go dotyczą. W pracowni stosujemy te zasady do przygotowania dostępnych zajęć i komunikacji. Nie wywodzimy z nich prawa dowolnej osoby do decydowania o miejscu pobytu dziecka, ani nie zastępujemy rozstrzygnięcia właściwego organu opinią grupy. Prawo do bycia wysłuchanym nie oznacza obowiązku rozstrzygania sporów dorosłych.
+
+### 10.1. Dwie instrukcje i wspólne kryterium
+
+Projekt A: „Każdy uczestnik opisuje strukturę swojej rodziny, uczestniczy w spotkaniu z opiekunem i prezentuje historię domu na forum”. Projekt B: „Każdy uczestnik wybiera fikcyjną postać z opowieści, wskazuje jedną formę troski o drugą osobę oraz przedstawia rozwiązanie na piśmie lub w rozmowie”. Zespoły porównują wymagania w kontekście celu lekcji o trosce i godności.
+
+Projekt A wymaga ujawnienia prywatnej sytuacji i uczestnictwa osoby dorosłej niezależnie od możliwości dziecka. Nie jest to konieczne do oceny rozumienia wartości. Projekt B umożliwia neutralną formę pracy i podobną trudność intelektualną, ale również należy sprawdzić, czy zapewnia dostęp dla osób z ograniczeniami komunikacyjnymi. Prowadzący może przygotować krótką wersję tekstową, symboliczną ilustrację lub rozmowę na podstawie fikcyjnych kart. Nie przypisuje innej wartości pracy złożonej w formie, która lepiej odpowiada potrzebom ucznia.
+
+| Miernik jakości | Co można sprawdzić | Czego nie należy mierzyć |
+|---|---|---|
+| Zrozumienie treści | Czy osoba wyjaśniła znaczenie troski i dobra? | Stan życia rodzinnego. |
+| Dostępność | Czy zadanie da się wykonać w oferowanych formach? | Liczbę rodziców obecnych w domu. |
+| Prywatność | Czy do rozwiązania nie trzeba ujawniać danych osobowych? | Szczegóły konfliktu między opiekunami. |
+| Wsparcie | Czy można skorzystać z właściwej pomocy? | Oceny moralne przypisywane członkom rodziny. |
+
+W modelowym audycie przygotowano dziesięć zadań, osiem z nich da się wykonać bez ujawniania sytuacji rodzinnej. Wskaźnik wynosi 8/10 = 80%. Po poprawieniu dwóch pozostałych wszystkie dziesięć ma neutralny wariant. Ten rachunek dotyczy właściwości materiałów dydaktycznych, nie poziomu ochrony dziesięciorga rzeczywistych dzieci. Nie możemy z niego wnioskować, że w placówce nie występują zagrożenia. Prowadzący powinien także sprawdzić jakość neutralnego wariantu przed udostępnieniem.
+
+### 10.2. Zakończenie pracowni
+
+Każdy zespół przygotowuje jeden krótki komunikat do opiekunów i jedno zadanie na zajęciach w wersji dostępnej dla różnych sytuacji. W komunikacie nie zwraca się do „kompletnych rodzin”, lecz przekazuje wspólną treść wszystkim zainteresowanym w odpowiednim kanale. W zadaniu nie nakłada obowiązku rozmowy o życiu domowym. Jeżeli rzeczywista sytuacja wymaga pomocy specjalistycznej, nie zastępuje jej dopełnieniem zadań dydaktycznych.
+
+Kryteria końcowe: zgodność z celem katechetycznym, równy dostęp, ochrona prywatności, rozpoznanie sytuacji bezpieczeństwa, właściwa droga kontaktu i poprawne odwołanie do źródła. Nie przyznaje się punktów za deklaracje dotyczące konkretnej osoby, jej rodziców, wiary czy statusu rodzinnego. Błąd krytyczny stanowi próba wymuszenia kontaktu, rozstrzygania spraw opiekuńczych, zlekceważenia zgłoszenia zagrożenia lub zdjęcia z dorosłych odpowiedzialności. Powrót do H5P z §5 może służyć sprawdzeniu czterech elementów wsparcia, a nie ocenie konkretnego dziecka.
+
+### 10.3. Próba dostępności materiału dla różnych odbiorców
+
+Na końcu dwóch recenzentów otrzymuje ten sam neutralny zestaw kart. Pierwszy korzysta z wersji tekstowej, drugi z wersji graficznej. Oboje mają wyjaśnić znaczenie bezpiecznego wsparcia, a nie określać swoje doświadczenia rodzinne. W przypadku gdy jedna wersja zawiera dodatkową informację, której nie ma w drugiej, prowadzący odnotowuje różnicę i uzupełnia materiał. Nie wymaga się od uczniów korzystania z interaktywnego odtwarzacza, jeżeli urządzenie lub sposób komunikacji utrudnia jego używanie. Wersja tekstowa musi pozostawać rzeczywistym odpowiednikiem zadania, nie skrótem pozbawionym kluczowych informacji.
+
+W scenariuszu A uczeń wykonuje zadanie samodzielnie przed spotkaniem. W scenariuszu B wybiera rozmowę w czasie spotkania bez udziału osoby bliskiej. W obu przypadkach ocenia się rozpoznanie godności i właściwego wsparcia, a nie dostępność opiekuna. Prowadzący sprawdza następnie, czy informacja o uzupełnieniu zadania jest dostępna jednakową drogą bez oznaczania osoby jako pochodzącej z konkretnego rodzaju rodziny. To ćwiczenie jakości materiału i organizacji zajęć; nie dowodzi wykonania pilotażu w rzeczywistej placówce.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 2016, nr 241, 245–246, 252, PL. Porównanie językowe: [tekst łaciński, nr 252](https://www.vatican.va/content/francesco/la/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html). Odsyłacze sprawdzone 26.12.2026; publiczny dostęp nie jest potwierdzeniem otwartej licencji.
 
 2. UNICEF. [Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text), arts. 12, 16, EN. [Wersja dla dzieci](https://www.unicef.org/child-rights-convention/convention-text-childrens-version?hl=en_US). Publiczne odsyłacze, dostęp 26.12.2026; nie potwierdzono licencji na reprodukcję.
+
+3. Ustawa z 13.05.2016 r. o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich, tekst jedn. Dz.U. 2026 poz. 110, art. 22b–22c. [ELI](https://eli.gov.pl/eli/DU/2026/110), [tekst opublikowany](https://eli.gov.pl/api/acts/DU/2026/110/text/O/D20260110.pdf#page=10), PL. Metadane i dostępne fragmenty odczytano 26.12.2026; sprawdzić aktualne zmiany i zakres stosowania. Konwencję [2] ponownie zweryfikowano 26.12.2026.
