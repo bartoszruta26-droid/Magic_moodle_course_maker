@@ -275,6 +275,26 @@ Każde stanowisko trwa tylko tyle, ile trzeba do pokazania bezpiecznych warunkó
 
 „**Widziałam/em** [odruch, strona, rodzaj odpowiedzi] w warunkach [pozycja, wariant, wzmocnienie]. **Nie mogłam/em rozstrzygnąć** [konkretna część próby] z powodu [ograniczenie]. **Najważniejszy następny krok** to [bezpieczne badanie w aktualnych granicach, przekazanie lub pilna eskalacja zgodnie z kontekstem].” W rzeczywistej ocenie nagłego objawu zaczyna się od wezwania pomocy, nie od formułowania tych zdań.²
 
+
+## 16.7.17. Karta warunków skierowania i interpretacji zgodności
+
+W zaleceniu NICE NG127 nr 1.10.4 wyróżniono współwystępowanie utrzymujących się, dystalnie dominujących zmian czucia w kończynach oraz żywych odruchów głębokich jako przesłankę do skierowania osoby dorosłej na ocenę możliwej patologii mózgu lub rdzenia.⁷ [Uzasadnienie zalecenia](https://www.nice.org.uk/guidance/ng127/chapter/Rationale-recommendations-for-adults-aged-over-16) przedstawia przesłanki komisji. Nie chodzi o rozpoznawanie zmian ośrodkowych na podstawie samego stopnia odruchu. To przykład brytyjskiego zalecenia dotyczącego kierowania na ocenę, a nie polski przepis lub algorytm diagnostyczny dla kursanta.
+
+| Karta fikcyjna | Co wynika z porównania z zapisem zalecenia |
+|---|---|
+| N1. Utrzymujące się zmiany czucia dystalnie oraz opis żywych odruchów głębokich | Rozpoznaj połączenie przesłanek i potrzebę właściwej oceny, nie przypisuj rozpoznania. |
+| N2. Tylko żywy odruch, bez informacji o czuciu | Nie potwierdzono obu przesłanek; nie wolno wnioskować, że ocena jest zbędna. |
+| N3. Dystalne zmiany czucia, brak wiarygodnej oceny odruchów | Zapisz brak i uwzględnij potrzebę oceny w kontekście całej sytuacji. |
+| N4. Nowe nagłe zaburzenie mowy i jednostronne osłabienie | Pilna ścieżka ratunkowa ma pierwszeństwo, niezależnie od wyniku odruchów. |
+| N5. Dwa różne oznaczenia stopnia przy identycznym opisie słownym | Sprawdź legendę i warunki, nie przeliczaj automatycznie stopni. |
+| N6. Dwa identyczne oznaczenia, ale odrębne warunki oceny | Nie potwierdzono porównywalności; zachowaj oba wyniki i ograniczenia. |
+
+**Ilustracja źródłowa:** [Amiya Sarkar, Patellar tendon reflex arc](https://commons.wikimedia.org/wiki/File:Patellar_tendon_reflex_arc.png), 20.11.2014, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), weryfikacja 26.12.2026. **Opis alternatywny:** schemat odruchu kolanowego, drogi czuciowej i ruchowej oraz połączenia hamującego mięsień antagonistyczny. Jest to schemat edukacyjny, nie mapa uszkodzenia konkretnej osoby. Zaznacz na osobnej kartce, gdzie znajduje się obserwowana odpowiedź, a gdzie hipotetyczny mechanizm. Nie wyprowadzaj lokalizacji uszkodzenia bez całego kontekstu klinicznego.
+
+### Rozróżnienie zgodności od kompletności
+
+Dwie osoby w fikcyjnym zestawie niezależnie opisały osiem kart. W pięciu opisach zgadzają się co do zakresu odpowiedzi, w dwóch różnią się, a w jednej brak drugiej oceny. Wśród siedmiu kart z dwiema ocenami zgodność wynosi 5/7, około 71,4%. Kompletność par w całym zestawie to 7/8, czyli 87,5%. Nie są to współczynniki kappa ani wskaźniki dokładności diagnostycznej, a brak oceny nie jest niezgodnością. Wyniki sztucznego zadania nie są wynikami badania Manschota i wsp.³ ani oszacowaniem zgodności u realnych pacjentów. W karcie zaliczenia odnotuj oddzielnie brak, rozbieżność i zgodność oraz jedno pytanie do odpowiedniego zespołu.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Odruchy głębokie kończyny górnej, wersja demonstracyjna](https://neurologicexam.med.utah.edu/adult/html/motor_normal.html#04). University of Utah, NeuroLogic Examination. Wydawca opisuje wybrane odruchy i podaje własną legendę skali. Na stacji porównaj przede wszystkim sposób podparcia, obserwacji i identyczność warunków, nie przepisuj legendy do innego protokołu.
@@ -300,3 +320,5 @@ W pięciu powyższych pozycjach sprawdzono tytuły i bezpośrednie sekcje na str
 10. Taams NE, Drenthen J, Hanewinckel R, Ikram MA, van Doorn PA. Age-related changes in neurologic examination and sensory nerve amplitude in the general population: aging of the peripheral nervous system. Neurology. 2023;101(13). [DOI:10.1212/WNL.0000000000207665](https://www.neurology.org/doi/10.1212/WNL.0000000000207665).
 11. World Health Organization. International Classification of Functioning, Disability and Health: body functions b730, b750 i b760 [Internet]. [WHO IRIS](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=107).
 12. World Health Organization. WHO Disability Assessment Schedule 2.0 [Internet]. [WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule).
+
+13. NICE. [Uzasadnienie rekomendacji NG127 dla osób powyżej 16 lat](https://www.nice.org.uk/guidance/ng127/chapter/Rationale-recommendations-for-adults-aged-over-16), EN, dostęp 26.12.2026.
