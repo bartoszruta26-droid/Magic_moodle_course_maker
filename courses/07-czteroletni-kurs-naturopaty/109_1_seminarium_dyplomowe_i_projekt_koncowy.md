@@ -188,3 +188,149 @@ Karta nie musi zawierać danych osobowych autorów ani informacji niezwiązanych
 
 Sprawdzenie odnośników 25 grudnia 2026 r. W tej iteracji nie zweryfikowano równoważnej słowackojęzycznej wersji kodeksu 2023, więc nie przypisujemy jej obecności. Linki pozostają odsyłaczami, nie kopiami publikacji i nagrań. Rozdział wymaga niezależnej recenzji dydaktycznej i kontroli importu do Moodle.
 
+
+## 8. 🧭 Warsztat obrony projektu: plan analizy, zmiana protokołu i odkrycie po poznaniu danych
+
+Uzupełnienie pracowni A i B: dziennik korekt źródeł z sekcji 7 rozwiązuje problem zmian *w materiale wejściowym*, natomiast niniejsza pracownia dotyczy zmian *własnego planu interpretacji*. Efektem jest samodzielna karta wersji planu z uzasadnieniem, określeniem momentu poznania informacji i rozdzieleniem wyniku zaplanowanego od dodatkowego. W seminarium naturopaty szczególne znaczenie ma uczciwe używanie metod naukowych bez budowania nadmiernych wniosków z danych. Ćwiczenie jest wyłącznie papierowym modelem katalogowania wymyślonych eksponatów; nie wykorzystuje danych o zdrowiu, nie jest badaniem na osobach, nie posługuje się pomiarami biologicznymi i nie ocenia żadnej terapii.
+
+### 8.1. Teoria w praktyce: co właściwie obiecuje plan?
+
+Plan określa pytanie i sposób pracy wcześniej niż powstaje odpowiedź. Prerejestracja polega na utrwaleniu rozpoznawalnej wersji planu w określonym momencie i umożliwia odróżnienie decyzji wcześniejszych od późniejszych. Nie gwarantuje prawidłowej metody, nie zastępuje recenzji ani nie oznacza obowiązku pozostawienia błędu bez korekty. W tym kursie ćwiczymy tylko papierową kartę planu, nie rejestrujemy rzeczywistego badania w żadnym serwisie. Istniejące dane mogą być częściowo znane osobie planującej: wtedy sama data utworzenia dokumentu nie dowodzi niezależności planu od rezultatów. Istotne jest także udokumentowanie tego, do jakiej informacji miało się dostęp.
+
+Wynik **konfirmacyjny** odpowiada przede wszystkim pytaniu sformułowanemu przed poznaniem odpowiednich danych, przy zachowaniu ustalonego sposobu oceny. Wynik **eksploracyjny** może być próbą zrozumienia nieoczekiwanej cechy, postawienia kolejnego pytania lub opisania nowego wzorca zauważonego w obserwacjach. Obie formy pracy mają wartość. Problem powstaje wtedy, gdy później wybrane pytanie przedstawia się jako wcześniejszą niezależną hipotezę. Również prawdziwa liczba może prowadzić do nierzetelnego wniosku, jeśli nie opisano procesu jej wyboru.
+
+Standard PRISMA 2020 w punkcie 24 obejmuje opis informacji o rejestracji, dostępności protokołu i zmianach względem wcześniejszych ustaleń. Stosujemy ten przykład jako źródło myślenia o przejrzystości, nie nazywając naszego papierowego projektu przeglądem systematycznym. Center for Open Science i centrum otwartej nauki Uniwersytetu Karola podkreślają możliwość jawnego wprowadzania zmian i odróżniania wcześniejszego planu od późniejszej analizy. Przerejestrowanie nie nadaje pracy statusu Registered Report; ta ostatnia forma oznacza także odpowiedni proces recenzji na etapie przed uzyskaniem wyników, co nie jest częścią ćwiczenia.
+
+| Pojęcie | Pytanie do obrony | Przykład nieporozumienia |
+|---|---|---|
+| Plan | Co zamierzano sprawdzić i jak? | Ogólne hasło uznane za szczegółowy plan |
+| Wersja | Który zapis obowiązywał w danym momencie? | Nowy tekst nazywany starym |
+| Wiedza dostępna | Co było już wiadomo przy decyzji? | Data pliku traktowana jako dowód niezależności |
+| Zmiana | Co i dlaczego zmieniono? | Ukrycie różnicy pod określeniem „doprecyzowanie” |
+| Eksploracja | Co odkryto lub wybrano po obejrzeniu danych? | Nowe pytanie przedstawione jako przewidziane |
+| Interpretacja | Jakie twierdzenie odpowiada zakresowi pracy? | Zbyt mocny wniosek z makiety |
+
+~~~mermaid
+flowchart TD
+ A["Wersja P1: pytanie i metoda"] --> B["Zapis tego, co znano w momencie planowania"]
+ B --> C["Przegląd fikcyjnych rekordów"]
+ C --> D["Wynik przewidziany w P1"]
+ C --> E["Nowa obserwacja lub zmiana"]
+ E --> F["Wersja P2: moment, powód, dostęp do informacji"]
+ D --> G["Raport: wyraźnie oddzielone wyniki"]
+ F --> G
+~~~
+
+**Opis alternatywny własnego diagramu:** pierwszy plan określa pytanie i metodę wraz z zapisem wcześniejszej wiedzy. Po przeglądzie fikcyjnych rekordów powstaje wynik przewidziany i może pojawić się nowe pytanie. Zmianę opisuje osobna wersja, wraz z powodem i momentem dostępu do informacji. Raport nie miesza obu typów wyników. Diagram jest autorski.
+
+### 8.2. 📦 Pracownia I — plan dostatecznie szczegółowy, aby można było go wykonać
+
+Wyobraź sobie seminarium, którego tematem jest opis katalogu papierowych kart wystawy „Atlas znaków”. Każda karta może zawierać symbol A, symbol B albo oba. Wersja planu P1 zawiera zdanie „Sprawdzimy występowanie symboli”. Taki zapis nie informuje, czy liczymy karty, pojedyncze symbole, czy wersje jednego eksponatu; nie określa także, co ma się stać z kartą nieczytelną. Dwie osoby mogą wykonać różne rachunki i obie uważać, że wykonały plan.
+
+Rozwiązany przykład: przygotuj P2 tak, aby określał jedno pytanie: „Ile unikatowych kart katalogu papierowego z serii S ma czytelny symbol A?”. Jednostką jest karta z identyfikatorem serii, a nie liczba nadruków. Powtórne kopie tego samego identyfikatora nie zwiększają liczby kart. Pole nieczytelne ma status nieustalony. Wynik podaje liczbę kart z potwierdzonym A, liczbę rozpoznanych pozostałych symboli oraz liczbę kart nieustalonych. P2 obejmuje równocześnie wyraźnie nazwane pytanie, podstawę klasyfikacji, regułę kopii i opis braków. Każde z tych pól może być skontrolowane niezależnie.
+
+| Karta | Pierwszy zapis | Druga kopia | Status według P2 |
+|---|---|---|---|
+| S1 | A | A | A potwierdzony, jedna karta |
+| S2 | B | brak kopii | A nie występuje w czytelnej karcie |
+| S3 | A i B | brak kopii | A potwierdzony, jedna karta |
+| S4 | nieczytelne pole | brak kopii | Status A nieustalony |
+| S5 | B | B | A nie występuje w czytelnej karcie |
+
+Krok 1. Rozpoznaj pięć unikatowych kart, a nie siedem zapisów. Krok 2. Zastosuj klasyfikację zadeklarowaną przed odczytem tabeli: S1 i S3 mają potwierdzony A, S2 i S5 mają czytelne pole bez A, S4 pozostaje nieustalona. Krok 3. Napisz wynik „2 karty z potwierdzonym A, 2 bez A, 1 nieustalona wśród 5 unikatowych kart”. Krok 4. Zachowaj dokładną wersję planu. Odpowiedź nie wymaga zmiany definicji, aby dopasować ją do wyniku.
+
+Prowadzący następnie prosi o odpowiedź na nowe pytanie: ile kart zawierało wyłącznie A bez B? W odczytanej tabeli S1 spełnia to kryterium, S3 nie. Nie jest to jednak pierwotne pytanie P2. Zapisz oddzielnie nową klasyfikację i podaj, że została utworzona w ramach dodatkowej analizy. Nie wystarczy, że oba pytania używają słowa „A”. Raz analizujemy obecność symbolu, drugi raz określoną konfigurację. To właśnie różnica między wspólnym tematem a tożsamością pytania badawczego.
+
+Dodatkowe zadanie praktyczne: dla nowego fikcyjnego katalogu z kartami T1–T8 przygotuj plan bez oglądania jego zawartości. Ogranicz go do czterech zdań: pytanie, jednostka, kryterium klasyfikacji, sposób raportowania braków. Wymień dwa przykłady, które kwalifikowałyby się według planu, i jeden, którego status byłby nieustalony. Nie trzeba tworzyć rzeczywistych dokumentów ani przeszukiwać zewnętrznych baz. Celem jest możliwość zrozumienia reguły przed pojawieniem się wyniku.
+
+### 8.3. 🗓️ Pracownia II — ten sam zapis zmiany, różne momenty wiedzy
+
+Rozważmy cztery scenariusze zmian w projekcie. Każdy dotyczy tego samego fikcyjnego arkusza z dwiema kolumnami, które mają zostać porównane. Plan P1 zawiera błąd redakcyjny: raz podaje nazwę kolumny M, raz N. Zespół w każdym scenariuszu tworzy P2 z jednoznaczną nazwą M. Sama treść obu nowych wersji jest identyczna, lecz sytuacje nie są takie same.
+
+| Scenariusz | Co było wiadomo przed P2? | Ocena zmiany |
+|---|---|---|
+| A | Wyłącznie pusty wzór arkusza i opis pytania | Doprecyzowanie przed poznaniem wartości |
+| B | Rozkład obu kolumn, ale brak odnotowanej decyzji po jego odczycie | Nie można potwierdzić niezależności wyboru |
+| C | Wynik M jest zgodny z oczekiwaniem, N nie; wybór M nastąpił z tej przyczyny | Wybór zależny od poznanego wyniku |
+| D | Dostęp do arkusza miał członek zespołu, nie wiadomo czy przekazał wyniki autorowi P2 | Zakres wcześniejszej wiedzy nieustalony |
+
+Rozwiązanie: w A dokumentacja może wskazać „jednoznaczne oznaczenie zmiennej przed dostępem do wartości”. Nie twierdzimy, że M jest przez to poprawną miarą; to osobna ocena. W B podajemy, że odczyt nastąpił przed zmianą i brakuje potwierdzenia jej niezależności. Nawet jeśli autor pamięta, że wybrał M intuicyjnie, odtwarzana pamięć nie zastępuje wcześniejszego zapisu. W C opisujemy powód bez eufemizmu: M wybrano na podstawie uzyskanego rezultatu. Analiza może być interesująca eksploracyjnie, ale nie jest tym samym, co wcześniejsze pytanie. W D nie zakładamy ani przekazania wyniku, ani jego braku; wpisujemy konkretne ograniczenie wiedzy.
+
+Przygotuj dla A i C dwie karty obrony. Każda ma pola: wersja planu, data, osoba podejmująca decyzję określona fikcyjną rolą, co było jej już wiadomo, zmiana, powód, wpływ na opis wyniku. W A pole „co wiadomo” zawiera strukturę arkusza, a w C także wynik obu kolumn. Obie karty mogą mieć tę samą datę utworzenia P2; dlatego sama data nie wystarcza do rozróżnienia scenariuszy.
+
+Na końcu porównaj wpisy „widziano dane” i „widziano wynik analizy”. Dostęp do metadanych, liczby rekordów, nazw kategorii i konkretnych rezultatów to różne rodzaje informacji. Nie wszystko ma taki sam wpływ na wybór metody. W fikcyjnym projekcie najlepiej rozróżnić te pola, zamiast używać jednego „tak/nie”. Przykład: poznanie liczby nieczytelnych kart może uzasadniać ustalenie, czy plan jest wykonalny. Jeżeli jednak ta liczba zależy od porównywanych kategorii i zespół dobiera regułę po sprawdzeniu, która przynosi oczekiwany wynik, ważna jest jawność nowej decyzji.
+
+### 8.4. 🔎 Pracownia III — warunki przewidziane zawczasu oraz odstępstwo
+
+W wersji P3 plan zawiera warunek: jeżeli karta ma nieczytelny symbol, zostanie ujęta jako nieustalona, bez zastępowania wyniku. Jeżeli opublikowano poprawioną kopię o tym samym identyfikatorze, w tabeli zostaną odnotowane obie wersje, ale do podsumowania wybrana będzie kopia oznaczona jako aktualna. Ten zapis pozwala wykonać różne działania zależnie od właściwości dostępnego katalogu, nie zmieniając samej reguły po poznaniu danych. To przykład jawnego planu warunkowego.
+
+| Zdarzenie | Plan P3 | Wykonanie |
+|---|---|---|
+| Nieczytelna karta Q1 | Status nieustalony | Oznaczona jako nieustalona |
+| Poprawiona karta Q2 | Aktualna wersja, zachowany ślad poprzedniej | Użyto aktualnej, zachowano poprzednią w rejestrze |
+| Dwie kopie Q3 bez statusu | Brak jednoznacznej reguły | Wstrzymano klasyfikację, dopisano pytanie o status |
+| Czytelna karta Q4, niezgodna z oczekiwaniem | Nie ma podstawy do pominięcia | Zespół zaproponował wykluczenie jej po wyniku |
+
+Pierwsze dwa wiersze są realizacją wcześniej zapisanej reguły. Q3 ujawnia rzeczywistą lukę planu. Uzasadnioną zmianą może być dodanie reguły oznaczającej status jako nieustalony, gdy nie można ustalić wersji. Należy odnotować, że regułę wprowadzono po napotkaniu takiego przypadku. Dla Q4 brak uzasadnienia wynikającego z P3; niezgodność z oczekiwaniem nie staje się kryterium wykluczenia tylko dlatego, że wynik jest nieatrakcyjny. Jeśli nowa analiza wykluczająca Q4 została mimo to wykonana w papierowej symulacji, nie można jej opisywać jako niezmienionego wykonania P3.
+
+Zadanie dla uczestnika: przygotuj trzy odrębne zapisy. Pierwszy ma potwierdzać realizację istniejącego planu, drugi jawnie wskazywać nieprzewidzianą sytuację, trzeci opisywać nową analizę zależną od wyniku. W każdym podaj datę i wersję oraz jedną rzecz, której nie rozstrzyga dostępny materiał. Przykładowo przy Q3 zmiana może rozwiązywać organizacyjny problem niejednoznaczności, lecz nie dowodzi, która kopia jest aktualna. Reguła klasyfikacji braków nie uzupełnia nieznanego faktu.
+
+W obronie projektu pokaż oba zapisy P3 i P4, zamiast zastępować pierwszy drugim bez śladu. Takie podejście pozwala recenzentowi zobaczyć, czy różnica wyniku pochodzi ze zmiany zawartości katalogu, czy zmiany procesu wyboru. Nie trzeba przypisywać studentowi intencji; wystarczy ocenić dostępne zapisy i adekwatność wniosku.
+
+### 8.5. 🧾 Pracownia IV — raport wyników z dwóch ścieżek
+
+W fikcyjnym projekcie P5 przewidziano opis wszystkich kart z oznaczeniem „seria I”. Po odczycie autor zauważył, że karty „seria II” mają ciekawą cechę graficzną. Postanowił opracować dodatkowe pytanie o tę cechę. W raporcie pozostawił jednak tylko serię II, ponieważ uznał ją za bardziej interesującą. Taki raport traci możliwość sprawdzenia, co stało się z pierwotnym pytaniem. Nie chodzi o zakaz odkrywania nowego wątku. Chodzi o rozdzielenie wyników i zapis zakresu.
+
+Przykład kompletnej karty raportu:
+
+- P5, pytanie pierwotne: opis kart seria I; wynik przedstawiono w tabeli A, łącznie z statusami nieustalonymi.
+- P6, pytanie dodatkowe: identyfikacja cechy graficznej w serii II; wynik przedstawiono w tabeli B, po wcześniejszym dostrzeżeniu tej cechy w materiale.
+- Ograniczenie: P6 wykorzystuje informację dostępną podczas wyboru pytania. Nie przedstawiamy jej jako niezależnego sprawdzenia wcześniej zaplanowanej hipotezy.
+- Następny etap hipotetyczny: przygotowanie pytania o tę cechę dla odrębnego zestawu fikcyjnych kart, którego wyniki nie były jeszcze oglądane.
+- Status: raport projektu seminaryjnego, nie dowód kliniczny ani wynik rzeczywistego badania.
+
+Ostatni punkt o hipotetycznym następnym etapie nie przekształca już przeprowadzonej eksploracji w potwierdzenie. Dopiero nowy niezależny materiał, adekwatna metoda i faktyczne wykonanie odpowiednio zdefiniowanego zadania pozwoliłyby ocenić osobne pytanie. Na zajęciach nie wykonujemy takiego badania. Uczymy się jedynie warunków rozumowania.
+
+Recenzent pyta teraz: „Czy tabela B jest błędna tylko dlatego, że powstała po odczycie materiału?”. Nie. Może zawierać prawidłowe informacje opisowe, a nawet wartościowe nowe pytania. Błędne byłoby przedstawienie jej jako wcześniej zaplanowanego wyniku bez ujawnienia procesu selekcji. Warto rozdzielić rzetelność liczby i rzetelność interpretacji. Dobra obrona projektu potrafi wskazać oba poziomy jednocześnie, bez obietnic o zastosowaniu zdrowotnym.
+
+### 8.6. ✍️ Praca samodzielna, klucz i rubryka
+
+1. Plan mówi „ocenię czytelność kart”. Przygotuj dokładniejszą definicję jednostki, kryterium i postępowania z brakiem.
+2. Uczestnik zmienił nazwę kolumny w planie przed obejrzeniem wartości, lecz nie potwierdził trafności mierzonego pojęcia. Co wykazuje zapis, a czego nie?
+3. Plan zawiera warunek o oznaczeniu nieczytelnych kart jako nieustalonych. Uczestnik zastosował go do Q1. Czy jest to odstępstwo?
+4. Uczestnik wybrał jedną z dwóch kolumn po sprawdzeniu obydwu, ponieważ dawała oczekiwany rezultat. Jak oznaczy nową analizę?
+5. Prowadzący znalazł trzy niejednoznaczne kopie kart, których wcześniejszy plan nie obejmował. Jak udokumentować zmianę bez przypisywania im statusu, którego nie ustalono?
+6. Projekt zawiera zarówno wynik przewidziany, jak i ciekawe odkrycie dodatkowe. Zaproponuj strukturę raportu i wyjaśnij, dlaczego żaden nie powinien zostać pominięty wyłącznie z powodu atrakcyjności drugiego.
+
+**Klucz:** 1. Np. jedna karta z jednoznacznym identyfikatorem, kryterium czytelności wskazanego pola według jawnej legendy, brak pola oznaczony jako nieustalony. 2. Pokazuje chronologię doprecyzowania, nie waliduje trafności kryterium. 3. Nie, realizuje wcześniejszy warunek. 4. Jako dodatkową analizę zależną od poznanego wyniku, z jawnym powodem. 5. Zapisuje wcześniejszą wersję, stan materiału, nową regułę, moment i ograniczenie wiedzy o tożsamości kopii. 6. Oddzielne działy z pytaniem, wersją planu, informacją o czasie poznania danych, wynikami i ograniczeniami. Selekcja według atrakcyjności ukrywa proces prowadzący do wniosku.
+
+Rubryka (12 pkt): każde zadanie po 2 pkt za prawidłowe rozpoznanie i rzeczowe uzasadnienie, 1 pkt za częściową odpowiedź, 0 za pomieszanie wcześniej przyjętej reguły, zmiany i wyniku. Punktacja stanowi dodatkowe ćwiczenie, nie modyfikuje głównego egzaminu ani nie nadaje kwalifikacji. Informacja zwrotna powinna nazwać jedno konkretne rozróżnienie wymagające poprawy.
+
+### 8.7. 🌍 Źródła i materiały multimedialne
+
+Sprawdzone 26.12.2026, do analizy metodologii, nie do stosowania klinicznego.
+- [PRISMA 2020 statement](https://www.bmj.com/content/372/bmj.n71.full-text.print), Page i współautorzy, 2021, EN, publikacja metodologiczna; punkt 24 i jawność zmian.
+- [Center for Open Science: Preregistration](https://www.cos.io/initiatives/prereg), USA, EN, materiał instytucjonalny; rozróżnienie wcześniejszej wiedzy, planu i późniejszego wyniku.
+- [Charles University Open Science Support Centre: Preregistration](https://openscience.cuni.cz/OSCIEN-160.html), Czechy, EN, materiał akademicki o planie i odstępstwach; nie ustalono daty aktualizacji.
+- [Przewidywanie przyszłości w badaniach naukowych, czyli czym jest prerejestracja](https://www.youtube.com/watch?v=qEIRi9BOxa8), Copernicus, Katarzyna Jaśko i Bartosz Janik, Polska, PL, 11.02.2021, podcast metodologiczny.
+- [Open Science Discussion Forum: Preregistration](https://www.youtube.com/watch?v=JaXHs5oirnc), CIVICA, Lou Safra, Sciences Po, Francja, EN, 20.11.2022, seminarium akademickie.
+- [Preregistration of Secondary Data](https://www.youtube.com/watch?v=fqvJx2_V3zY), Center for Open Science, Tilburg University (Niderlandy) i University of Michigan (USA), EN, 07.07.2021, webinar o danych zastanych.
+
+Nagrania są publicznie linkowane, nie potwierdzono licencji pozwalającej je reprodukować. Zweryfikowano tytuł, nadawcę, opis i datę, nie pełne odtworzenie i dostępność napisów. Autorska lekcja i diagram pozwalają wykonać wszystkie zadania bez oglądania nagrań.
+
+### 8.8. 💻 Specyfikacja H5P (nieoperacyjna)
+
+Nie potwierdzono zgodnego istniejącego pakietu H5P w kursie. Specyfikacja „Plan i moment poznania danych”, PL, Question Set z sześcioma pytaniami jednokrotnego wyboru, jeden punkt za poprawną odpowiedź, zero za pozostałe, informacja zwrotna po odpowiedzi, możliwość powtórzenia. Bez efektów opartych wyłącznie na kolorze, obrazach lub dźwięku.
+
+| Pytanie | Klucz i informacja zwrotna | Dystraktor 1 i informacja zwrotna | Dystraktor 2 i informacja zwrotna |
+|---|---|---|---|
+| Plan określa tylko temat. Co brakuje? | Kryterium, jednostka i reguły; temat nie definiuje metody | Tytułu slajdu; nie rozwiązuje luki | Wyniku; nie powinien zastąpić planu |
+| Zmiana przed poznaniem danych. Co wiadomo? | Moment decyzji; trafność ocenia się osobno | Gwarantowana trafność; brak dowodu | Wynik badania; nie uzyskano go |
+| Zastosowano wcześniejszy warunek. | Realizacja planu; warunek był już zapisany | Odstępstwo; nie zmieniono reguły | Nowa hipoteza; nie zmieniono pytania |
+| Wybrano kolumnę po wyniku. | Eksploracja zależna od danych; jawnie oznacz | Niezależne potwierdzenie; wybór był późniejszy | Błąd rachunku; nie wynika z opisu |
+| Nie ustalono, która kopia aktualna. | Status nieustalony; zapisz zmianę reguły | Najnowsza nazwa zawsze wystarcza; brak dowodu | Odrzuć niekorzystną; niewłaściwe kryterium |
+| Raport ma dwa pytania, wcześniejsze i dodatkowe. | Rozdziel oba; opisuj moment i metodę | Podaj ciekawsze; selekcja ukrywa wynik | Połącz w jedno wcześniejsze; miesza chronologię |
+
+Alternatywa tekstowa: tabela jest pełnym zestawem, uczestnik zasłania klucz i wybiera jedną odpowiedź. Plan przyszłego testu: sześć niepowtarzających się pytań, jeden prawidłowy klucz, trzy komentarze na pytanie, polski tekst odczytywalny klawiaturą i czytnikiem, wynik 0–6, reset i powtórzenie. To dokument projektowy, nie działająca aktywność; nie wykonano importu ani testu Moodle. Wymagana późniejsza recenzja dydaktyczna.
+
+**Storyboarding interaktywny — przyszły ekran rozszerzony (projekt, nie wykonana animacja).** Wizualna oś z kartami P1, dostęp do informacji, P2 i raport. Początkowo widoczne jest tylko P1; kolejne etapy ujawniają się po świadomym uruchomieniu przycisku „Następny”. Po drugim etapie użytkownik wybiera kartę „pytanie wcześniejsze”, „zmiana nieustalona” albo „pytanie po wyniku”. W zakończeniu rozwidlone etykiety prowadzą do dwóch raportów: wcześniejszego i dodatkowego. Informacja zwrotna wyjaśnia, że sam znacznik czasu nie dowodzi niezależności, a każde z dwóch pytań wymaga własnego opisu. Wariant sortowania: uporządkuj cztery karty chronologicznie, następnie zaznacz, gdzie pojawiła się wiedza o wyniku. Alternatywa klawiaturowa i statyczna: lista numerowana z przyciskami „w górę”/„w dół” oraz tekst powyższego diagramu, bez przymusu korzystania z przeciągania. Bez automatycznego odtwarzania lub limitu czasu; użytkownik może otworzyć cały opis. Dobór wspieranego typu H5P, faktyczna obsługa klawiatury oraz realizacja wizualna wymagają weryfikacji przyszłego środowiska; storyboard nie jest gotowym pakietem.
