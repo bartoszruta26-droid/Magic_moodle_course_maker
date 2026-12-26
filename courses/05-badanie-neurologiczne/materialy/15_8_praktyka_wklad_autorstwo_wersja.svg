@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="580" viewBox="0 0 1040 580" role="img" aria-labelledby="t d">
+<title id="t">Cztery warstwy rejestru wkładu W R K V</title><desc id="d">W: D01, uporządkowanie metadanych. R: Data curation, opis wkładu. K: T T ? T, odrębne warunki. V: potwierdzenie v1, brak dla v3. Nie jest to decyzja o autorstwie.</desc>
+<rect width="1040" height="580" rx="20" fill="#f3f6fa"/><text x="42" y="52" font-family="sans-serif" font-size="32" fill="#17283c" font-weight="bold">Cztery warstwy dokumentacji wkładu</text>
+<g fill="#fff" stroke="#326ea2" stroke-width="2"><rect x="36" y="90" width="472" height="200" rx="16"/><rect x="532" y="90" width="472" height="200" rx="16"/><rect x="36" y="315" width="472" height="200" rx="16"/><rect x="532" y="315" width="472" height="200" rx="16"/></g>
+<g font-family="sans-serif" fill="#17283c" font-size="25" font-weight="bold"><text x="60" y="135">W • WKŁAD</text><text x="556" y="135">R • ROLA</text><text x="60" y="360">K • KRYTERIA</text><text x="556" y="360">V • WERSJA</text></g>
+<g font-family="sans-serif" font-size="40" fill="#00847e"><text x="60" y="205">D01</text><text x="556" y="205">Data curation</text><text x="60" y="430">T T ? T</text><text x="556" y="430">v1: T   v3: ?</text></g>
+<g font-family="sans-serif" fill="#17283c" font-size="22"><text x="60" y="250">Uporządkowanie metadanych</text><text x="556" y="250">Opis zadania ≠ autorstwo</text><text x="60" y="467">Warunek 3 nieustalony</text><text x="556" y="467">Starsze potwierdzenie ≠ bieżące</text></g>
+<text x="42" y="553" font-family="sans-serif" font-size="19" fill="#17283c">Fikcyjne symbole i ćwiczenie redakcyjne · nie decyzja o autorstwie</text></svg>
