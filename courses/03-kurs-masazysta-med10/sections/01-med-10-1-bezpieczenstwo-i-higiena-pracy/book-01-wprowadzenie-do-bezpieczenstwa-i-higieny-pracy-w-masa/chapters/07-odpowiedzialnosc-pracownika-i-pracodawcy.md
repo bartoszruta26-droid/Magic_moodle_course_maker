@@ -71,7 +71,7 @@ Opis alternatywny: ochronić osoby i powiadomić właściwe role; nie wznawiać 
 
 W wymyślonym rejestrze 12 zgłoszeń, 10 potwierdzono, 7 spośród 10 posiada zapis planu działania, a 5 spośród 7 potwierdzenie wykonania i kontroli. Wszystkie kategorie są zagnieżdżone. Student oblicza 10/12 ≈ 83,3%, 7/10 = 70%, 5/7 ≈ 71,4% i 5/12 ≈ 41,7%. To wskaźniki kompletności zapisów, nie rzeczywista ocena bezpieczeństwa. Brak zapisu nie przesądza o niewykonaniu, a samo potwierdzenie zgłoszenia nie dowodzi usunięcia zagrożenia. W sytuacji faktycznego zagrożenia pierwszeństwo ma ochrona, nie obliczanie wskaźnika.
 
-Oceń po dwa punkty za rozpoznanie roli, właściwe źródło, interpretację kategorii szkolenia, priorytet ochrony i poprawne mianowniki. Krytycznym błędem jest zachęcanie do kontynuacji pracy mimo bezpośredniego zagrożenia lub do nieuprawnionej naprawy. Wówczas należy poprawić zadanie przed zaliczeniem. Stan: materiał w rozbudowie do minimum 2500 słów, przegląd prawny i test Moodle pozostają otwarte.
+Oceń po dwa punkty za rozpoznanie roli, właściwe źródło, interpretację kategorii szkolenia, priorytet ochrony i poprawne mianowniki. Krytycznym błędem jest zachęcanie do kontynuacji pracy mimo bezpośredniego zagrożenia lub do nieuprawnionej naprawy. Wówczas należy poprawić zadanie przed zaliczeniem. Stan: cel objętościowy osiągnięty; materiał do recenzji, przegląd prawny i test Moodle pozostają otwarte.
 
 ## 6. Pracownia C — ocena ryzyka i konsultacja z pracownikami
 
@@ -120,6 +120,39 @@ W fikcyjnej karcie pomieszczenie jest użytkowane równocześnie przez dwa zespo
 
 **Ćwiczenie obliczeniowe:** w modelu 15 ustaleń organizacyjnych, 12 przekazano właściwym osobom, 10 spośród nich ma potwierdzony odbiór, a 8 posiada potwierdzenie wykonania. Oblicz 12/15 = 80%, 10/12 ≈ 83,3%, 8/15 ≈ 53,3%. Różnica między wysłaniem informacji, jej odbiorem i wykonaniem działania musi pozostać widoczna. Nie traktuj tych liczb jako miernika bezpieczeństwa pracowników ani jako uzasadnienia wznowienia pracy. Ochrona osób nie może być uzależniona od osiągnięcia określonej wartości wskaźnika.
 
+## 8. Pracownia E — od zgłoszenia zdarzenia do działań zapobiegawczych
+
+W [objaśnieniu PIP: Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy) [7] omówiono postępowanie powypadkowe i obowiązek ustalenia okoliczności i przyczyn zdarzenia. W świetle art. 234 Kodeksu pracy [2] priorytetami po wypadku są ochrona osób, odpowiednia pomoc, ograniczenie zagrożenia, wyjaśnienie zdarzenia i zapobieganie ponowieniu. Właściwe zawiadomienia i dokumentowanie wymagają ustalenia rodzaju zdarzenia i obowiązującego trybu. Kursant nie klasyfikuje prawnie prawdziwego wypadku, nie ocenia urazów i nie przeprowadza rzeczywistego postępowania powypadkowego. 
+
+### 8.1. Oś czasu jako dokument, nie domysł
+
+Prowadzący przekazuje fikcyjne kartki: 10:12, zaobserwowano niebezpieczną sytuację; 10:14, osoba obsługująca powiadomiła przełożonego; 10:16, w modelowym rejestrze oznaczono zabezpieczenie miejsca; 10:25, zapisano rozpoczęcie wyjaśnień. Nie podano stanu osób ani przyczyny. Zadanie polega na uporządkowaniu potwierdzonych faktów oraz stworzeniu listy pytań dla odpowiedzialnej osoby. Nie dopisujemy, że nie było nikogo poszkodowanego, nie określamy szkody i nie wybieramy przyczyn na podstawie kolejności kart. 
+
+Czasy wskazują momenty wpisów, a niekoniecznie momenty rzeczywistych czynności. Różnica między pierwszym wpisem a powiadomieniem wynosi dwie minuty, między powiadomieniem a wpisem o zabezpieczeniu kolejne dwie minuty, między pierwszym wpisem i rozpoczęciem wyjaśnień trzynaście minut. Żadna z tych różnic nie dowodzi prawidłowości działań ani tego, że ochrona została skutecznie zapewniona. W realnej sytuacji pierwszeństwo ma odpowiednia pomoc, nie wykonywanie rachunków. 
+
+| Karta | Fikcyjna informacja | Wniosek do rejestru |
+|---|---|---|
+| WP1 | Świadek opisuje zdarzenie, nie widział przyczyny. | Oddziel obserwację od hipotezy. |
+| WP2 | Dwie osoby podają różne godziny. | Zachowaj oba źródła i zaznacz rozbieżność. |
+| WP3 | Potwierdzono wysłanie zawiadomienia, nie ma potwierdzenia odbioru. | Rozróżnij statusy. |
+| WP4 | Nie wiadomo, czy doszło do urazu. | Nie orzekaj, że urazu nie było; skieruj do właściwej oceny. |
+| WP5 | Sugeruje się skasowanie pierwszej wersji zgłoszenia. | Zachowaj ślad korekt i chronione dokumenty. |
+| WP6 | Zaplanowano działanie zapobiegawcze, ale nie ma dowodu wykonania. | Status pozostaje otwarty do potwierdzenia. |
+
+### 8.2. Pracownia F — skuteczność działań, nie samo zamykanie zgłoszeń
+
+Przyjmijmy, że w modelu organizacja naliczyła osiem działań wynikających z analizy zdarzeń. Dla sześciu działań jest zapis wykonania, tylko dla czterech z tych sześciu jest potwierdzenie późniejszej kontroli skuteczności. Wskaźnik wykonania wynosi 6/8 = 75%, a udział pozycji z potwierdzoną kontrolą 4/8 = 50%. Wśród pozycji wykonanych kontrolę udokumentowano dla 4/6, czyli około 66,7%. Ani jeden z tych wskaźników nie jest miarą rzeczywistego ryzyka. Brak zapisu kontroli różni się od negatywnego wyniku kontroli, a brak nowych zgłoszeń nie dowodzi braku zdarzeń. 
+
+W trzech małych grupach przygotujcie fikcyjne arkusze przekazania. Pierwsza grupa wpisuje tylko obserwacje i źródła informacji. Druga opisuje decyzje właściwych ról i oddziela zadania planowane od wykonanych. Trzecia sprawdza dowody kontroli oraz oznacza pozycje, które pozostają otwarte. Następnie każda osoba recenzuje arkusz innej grupy pod kątem niejawnych założeń, przypisania ról i ochrony prywatności. Nie zbiera się danych prawdziwych osób ani nie publikuje treści zgłoszeń.
+
+**Kryteria oceny:** po dwa punkty za poprawną chronologię, rozróżnienie faktu i hipotezy, ochronę osób i danych, właściwą rolę oraz rozróżnienie wykonania i kontroli. Wynik poniżej ośmiu punktów wymaga poprawki. Błędy krytyczne: odkładanie odpowiedniej pomocy z powodu formularza, ukrycie informacji lub arbitralne przypisanie winy. W rzeczywistej organizacji potrzebna jest aktualna procedura i właściwy personel.
+
+### 8.3. Rozmowa po zdarzeniu: język odpowiedzialności
+
+Przygotuj trzy krótkie komunikaty do modelowego zespołu. Pierwszy dotyczy informacji pilnej: opisuje stan znany na chwilę przekazania, bez danych zbędnych dla adresata. Drugi informuje o podjętym działaniu i jego aktualnym statusie. Trzeci dotyczy późniejszego przeglądu, którego termin i właściciel są ustaleni, lecz którego wynik nie jest jeszcze znany. Każdy komunikat powinien jednoznacznie odróżniać „potwierdzono” od „zgłoszono” i „nie ustalono”. W ramach ćwiczenia wszystkie role występują pod fikcyjnymi kodami. 
+
+Prowadzący zmienia informację: jedna z kart została sporządzona na podstawie ustnej relacji, a nie osobistej obserwacji. Uczestnik poprawia źródło informacji, zachowując historię wersji. Druga aktualizacja: zaplanowaną kontrolę przełożono. W rejestrze utrzymuje status otwarty i wpisuje nowy termin, nie zmienia daty już zapisanej czynności. Na zakończenie grupa wyjaśnia, dlaczego rzetelne ujawnienie niepełnej wiedzy pomaga analizować przyczyny i planować zapobieganie, podczas gdy pozornie kompletny formularz utrudnia rozpoznanie rzeczywistych braków.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -129,6 +162,8 @@ W fikcyjnej karcie pomieszczenie jest użytkowane równocześnie przez dwa zespo
 
 5. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
 6. PIP. [Odpowiedzialność i podstawowe obowiązki pracodawcy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy), PL.
+
+7. PIP. [Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy), PL.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia autorskie. Przed wykorzystaniem w rzeczywistej organizacji pracy wymagany przegląd aktualnych przepisów, warunków i właściwych procedur.
 
