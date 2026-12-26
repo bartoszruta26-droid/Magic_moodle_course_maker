@@ -49,6 +49,84 @@ W księdze X, zwłaszcza w rozdziałach 6–8, autor ponownie rozróżnia szczę
 
 Warto zauważyć różnicę między twierdzeniem „działanie uczciwe może być przyjemne” i twierdzeniem „wszystko przyjemne jest uczciwe”. Pierwsze nie implikuje drugiego. Właśnie na podobnych przejściach ćwiczymy krytyczną ocenę przekazów o dobrym życiu.
 
+### 3.1. Kontemplacja, działanie i odpoczynek — odróżnianie celów w praktyce
+
+🧭 **Pytanie pogłębiające:** czy istnieje dobro, którego poszukujemy nie tylko dlatego, że prowadzi do kolejnego wyniku? Jak rozpoznać, kiedy czyn zewnętrzny umożliwia poznanie prawdy, a kiedy stanowi samodzielny wyraz odpowiedzialności? Wyraźne rozróżnienie pozwala uniknąć zarówno aktywizmu traktującego każdą godzinę jako jednostkę produkcji, jak i nieuzasadnionej tezy, że człowiek dążący do poznawania prawdy może lekceważyć swoje zobowiązania wobec innych.
+
+W [Etyce nikomachejskiej X, 7–8](https://classics.mit.edu/Aristotle/nicomachaen.10.x.html) Arystoteles rozważa aktywność teoretycznego rozumu jako szczególną postać spełnionego życia. Nie utożsamia jej z bezczynnością. Rozpoznanie prawdziwości dowodu, rozumienie przyczyny zjawiska czy uchwycenie sensu argumentu to przykłady aktywności, której dobro nie musi być oceniane tylko według późniejszych korzyści. Zarazem w księdze X, 8 uznaje ludzką zależność od dóbr zewnętrznych. Historyczne ujęcie greckiego filozofa nie jest współczesną normą ustanawiającą hierarchię osób; wartość człowieka nie zależy od czasu dostępnego na życie teoretyczne.
+
+Tomasz z Akwinu [ST II–II, q. 179](https://www.newadvent.org/summa/3179.htm) rozróżnia życie czynne i kontemplacyjne, a w [q. 180](https://www.newadvent.org/summa/3180.htm) rozważa kontemplację prawdy; w [q. 182](https://www.newadvent.org/summa/3182.htm) zestawia te formy życia oraz dostrzega możliwość, że zewnętrzna aktywność utrudnia skupienie, ale również się do niego przyczynia. Szczególna wartość kontemplacji nie eliminuje stosowności działania potrzebnego bliźniemu. W warsztacie przyjmujemy stąd pytania, jak odróżnić dobro poznawania od jego warunków oraz jak rozpatrywać obowiązek, gdy pojawia się konflikt czasowy. Nie przypisujemy Tomaszowi poniższych tabel, które są autorskim modelem pedagogicznym.
+
+Dalej [KKK 2709–2719](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_1/iii_contemplative_prayer.html) przedstawia kontemplację w sensie modlitwy chrześcijańskiej. To oficjalne nauczanie katolickie, którego nie należy utożsamiać z każdą czynnością poznawczą, a tym bardziej obiecywać identycznego doświadczenia osobom wykonującym zadanie. Chrześcijańska modlitwa kontemplacyjna i Arystotelesowska *theoria* mają odmienne konteksty i przedmiot; możliwe są porównania, ale nie są pojęciowo wymienne. Nie stwierdzamy jakości czyjejś modlitwy ani jej skuteczności przez obserwację milczenia, czasu lektury lub ruchów ciała. Nikt nie musi wykonywać praktyki religijnej w celu zaliczenia ćwiczenia. Ten kurs nie nadaje uprawnień do posług religijnych ani statusu prawnego.
+
+| Pole | Pytanie o cel | Przykład wyłącznie fikcyjny | Czego sam fakt nie dowodzi |
+|---|---|---|---|
+| K – kontemplacyjna aktywność poznawcza | Czy rozumienie jest cenione samo w sobie? | Rozważenie, dlaczego dowód geometryczny jest prawdziwy. | Że poznanie było pełne, ani że nastąpiła modlitwa. |
+| D – działanie | Co powinno być wykonane dla określonego dobra? | Oddanie umówionego egzemplarza książki. | Że cel wyczerpuje dobro człowieka. |
+| W – warunek | Co umożliwia inny cel? | Zapewnienie czytelnego materiału i czasu na lekturę. | Że sama możliwość została wykorzystana. |
+| O – odpoczynek | Która czynność jest wybrana ze względu na odpoczynek? | Planowana przerwa w fikcyjnym terminarzu. | Że ktoś jest leniwy, ani że odpoczął. |
+
+K, D, W i O nie są hierarchią osób. To skróty odnoszące się do celów określonych czynności. Ta sama zewnętrznie obserwowalna czynność może mieć więcej niż jeden cel: osoba czyta tekst, aby go zrozumieć, oraz by przygotować wykład. Rozpoznanie celu wymaga danych o zamierzeniu; nie starczy widok otwartej książki. Z kolei kategoryzacja odczytana z planu nie może automatycznie stać się opisem rzeczywistego stanu wewnętrznego.
+
+![Infografika: K otwarta książka, D oddanie materiału, W dostępne warunki, O przerwa. Cztery odrębne pola, nie rankingi osób.](kontemplacja-cztery-cele.svg)
+
+*Rycina 3.1. Autorski schemat dydaktyczny, bez zapożyczonych grafik.*
+
+```mermaid
+flowchart TD
+ W["🗝️ W — warunek dostępności"] --> K["📖 K — poznawanie dla prawdy"]
+ W --> D["🤝 D — wykonanie zobowiązania"]
+ O["🌱 O — odpoczynek"] --> W
+ K --> R["🧭 Namysł nad dobrem i granicą"]
+ D --> R
+ R --> J["📝 Uzasadniona wypowiedź o celu czynności"]
+```
+
+**Tekstowy odpowiednik:** Warunki umożliwiają poznawanie i działanie, odpoczynek może wspierać warunki, lecz wszystkie mają odrębne cele. Namysł prowadzi do uzasadnionej wypowiedzi o czynności, nie oceny wnętrza ani godności osoby.
+
+#### Rozwiązany przypadek: plan biblioteki
+
+Fikcyjna opiekunka wystawy ma 60 minut: 20 na rozważenie argumentu o prawdzie, 12 na wygłoszenie uzgodnionego objaśnienia, 8 na przygotowanie dostępnego tekstu dla kolejnej grupy, 10 na oddanie książki w terminie i 10 na przerwę. Są to deklarowane cele pozycji terminarza, a nie rejestr wnętrza opiekunki. K = 20 minut, D = 12 + 10 = 22 minuty, W = 8 minut, O = 10 minut. Suma wynosi 60. Przygotowanie tekstu umożliwia również cudze poznanie, a więc W i D mogą się tu pokrywać, ale w tej tabeli przyjęto główny cel organizacyjny, aby każdą minutę policzyć tylko raz. Podwójne zakwalifikowanie ośmiu minut do D dałoby 68 minut przypisań, nie 68 minut zegarowych.
+
+Nowa informacja: książka powinna być oddana w pierwszych piętnastu minutach, ponieważ następna grupa czeka na nią w ustalonym miejscu. Zmieniamy kolejność: najpierw oddanie książki (10), przygotowanie tekstu (8), przerwa (10), rozważenie (20), objaśnienie (12). Plan nadal wynosi 60 minut. Sama zmiana kolejności nie oznacza obniżenia wartości poznawania. Sytuacja konkretnej osoby, która oczekuje wykonania zobowiązania, uzasadnia wykonanie D wcześniej. Kontemplacja pozostaje cenionym dobrem, lecz nie usprawiedliwia ignorowania uprzednio podjętej odpowiedzialności. Nie ma też podstaw do uznania przerwy za przeszkodę tylko dlatego, że nie wytworzono w niej produktu.
+
+Wersja B przypisuje 30 minut poznawaniu, 12 objaśnieniu, 8 przygotowaniu i 10 oddaniu: razem 60 minut. Usunęła przerwę. Nie da się na tej podstawie wykazać, że nowe rozwiązanie jest lepsze. Jeśli wcześniejszy plan zaproponowano przez konkretną osobę z uzasadnieniem potrzebnego odpoczynku, utrzymanie równowagi jest istotnym warunkiem; jeśli czasu brak, można przełożyć część dobrowolnego poznawania na następne spotkanie, zamiast usuwać wcześniej uzgodnioną potrzebę. W fikcyjnym przypadku obie wersje różnią się rozłożeniem dóbr, nie stopniem godności czy pobożności opiekunki. Obliczenie pomaga porównać plan, nie wprowadza moralnego rankingu wyrażanego minutami.
+
+#### Pięć zadań praktycznych
+
+**A. Identyczność ruchu, odmienność celu.** Cztery fikcyjne karty opisują czytanie tego samego tekstu. A1: chce zrozumieć sens argumentu nawet bez następnego zadania. A2: chce przygotować poprawną odpowiedź dla osoby czekającej na nią. A3: sprawdza czy tekst ma czytelną wielkość i kontrast przed udostępnieniem. A4: czyta dla przyjemności w przeznaczonej na odpoczynek przerwie. Zapisz K, D, W lub O według deklarowanego głównego celu. Następnie dla każdej karty zaproponuj neutralne pytanie, które pozwoliłoby ustalić cel, gdyby nie został opisany. Nie pytaj o prywatne motywy religijne i nie żądaj ich ujawniania. Wyjaśnij, dlaczego A1 nie świadczy automatycznie o prawdziwości rozumowania, A4 zaś nie dowodzi bezczynności. Stwórz piątą kartę z dwoma równoległymi celami i uzasadnij, czy oba można zachować w opisie bez podwójnego liczenia czasu.
+
+**B. Ocena kolejności.** W fikcyjnej czytelni mamy 45 minut. Karta K1 (rozumienie argumentu) wymaga 15, D1 (odniesienie książki) 8, W1 (przygotowanie wersji o większym druku) 10, O1 (przerwa) 7 minut. Zostaje 5 minut rezerwy. W1 musi być gotowa przed rozpoczęciem K1, D1 ma być ukończona nie później niż 12 minut od startu. Ułóż wykonalny harmonogram i wskaż, dlaczego same sumy czasów nie wystarczą. Zmień warunek: D1 wymaga 13 minut. Przelicz sumę, ale odrębnie sprawdź termin. Zaproponuj sposób przedstawienia braku: wcześniejszy początek, nowy uzgodniony termin lub odłożenie zadania, jeśli to dopuszczalne w fikcyjnym scenariuszu. Nie skracaj samowolnie pracy, której czasu nie można zmienić. Nie oceniaj, czy uczestnik powinien wykonywać podobne czynności w życiu prywatnym.
+
+**C. Poznanie i wykonanie.** Grupa ma trzy karty wyjaśniające różnicę celu i środka. C1 zawiera rozpoznanie argumentu, C2 przykład poprawnego zastosowania, C3 oba elementy. Pokaż, który produkt świadczy jedynie o rozumieniu, który o aplikacji, a który łączy oba. Następnie do każdej karty dopisz dowód, jaki pozwalałby sprawdzić prawidłowość jej treści (np. argument lub dane przykładu). Nie traktuj oznaczenia „K” jako synonimu prawdy, ani „D” jako synonimu dobra. Wymyśl błędny przykład D i sposób jego korekty. Zastanów się, jak skomentować poprawne rozumowanie uczestnika bez przypisywania mu określonego stanu duchowego.
+
+**D. Konflikt pozorny i rzeczywisty.** W fikcyjnym projekcie zaplanowano wspólne wyjaśnienie tekstu na wtorek (K) i dostarczenie już uzgodnionego materiału na wtorek przed południem (D). Pierwsza wersja planu zakłada oba działania w tym samym czasie; druga przewiduje dostarczenie materiału rano i czytanie po południu. Trzecia przenosi dostarczenie na czwartek bez potwierdzenia zmiany terminu. Zapisz w każdej wersji, czy konflikt zasobów pozostaje, czy zmienił się jedynie termin, i czy zobowiązanie zostało respektowane. Następnie opisz czwarty wariant: odbiorca dobrowolnie uzgadnia czwartek, a zmiana nie obciąża osób trzecich. Wyjaśnij, dlaczego nie wolno utożsamiać tego wariantu z jednostronnym przełożeniem. Nie obiecuj, że zgoda odbiorcy zawsze usuwa inne obowiązki. Wniosek dotyczy jedynie danych modelu.
+
+**E. Trzy pojęcia kontemplacji.** Fragment E1 streszcza Arystotelesa X,7 jako teorię spełnienia w aktywności rozumu. E2 streszcza Tomasza q. 179–182 jako rozróżnienie nurtów życia z refleksją nad ich relacją. E3 streszcza KKK 2709–2719 jako nauczanie o modlitwie chrześcijańskiej. Utwórz tabelę: przedmiot, typ źródła, granica utożsamienia. Potem popraw zdanie z fikcyjnego plakatu: „Każda osoba, która przez 20 minut czytała tekst, modliła się kontemplacyjnie i osiągnęła pełne szczęście”. Wariant poprawiony ma zachować poznawczy cel zajęć, wskazać jedynie obserwowalną informację i nie ustanawiać wymogu religijnego. Uzasadnij różnicę między badaniem treści źródła i obserwowaniem osoby.
+
+#### Klucz: rozwiązania i granice
+
+A: K, D, W, O zgodnie z deklarowanymi celami. Neutralne pytanie może brzmieć: „Jaki jest cel tej fikcyjnej czynności?”. Nawet identyczny tekst lub czas nie gwarantuje identycznego celu. A5 może łączyć przygotowanie referatu z wartościowym poznaniem. Minuty z dwoma przypisaniami wykazujemy osobno, nie dodając ich ponownie do łącznego czasu. B: D1 0–8, W1 8–18, K1 18–33, O1 33–40; rezerwa 5. Po zmianie suma = 45, ale D1 nie może skończyć się do 12. Trzeba uzgodnić zmianę warunku, ponieważ niemożliwe jest wykonanie czynności 13-minutowej w 12 minut od najwcześniejszego startu. C: sama obecność argumentu lub przykładu nie przesądza poprawności; dowodem jest poprawne uzasadnienie. D: druga wersja godzi oba cele, pierwsza wymaga rozdzielenia zasobów, trzecia nie ma potwierdzenia zmiany zobowiązania, czwarta może spełnić warunek z uwzględnieniem innych obowiązków. E: źródła filozoficzne i doktrynalne pozostają rozróżnione. „W opisie zajęć przewidziano 20 minut lektury; uczymy się analizować pojęcie kontemplacji. Nie ma podstaw do oceny modlitwy lub pełnego szczęścia osób”. 
+
+| Samodzielna kontrola | Wymaga uzupełnienia | Odpowiedź uzasadniona |
+|---|---|---|
+| Rozpoznanie celu | Opis ruchu zastępuje cel | Cel wyjaśniony przez dane |
+| Organizacja | Sama suma czasu | Czas, kolejność i termin |
+| Rozumowanie | Nazwa kategorii wystarcza | Podany dowód, granica |
+| Interpretacja źródła | Pojęcia utożsamione | Wskazany odmienny przedmiot |
+| Godność | Ocena wnętrza osoby | Ocena treści zadania |
+
+#### Multimedia i wizualizacja
+
+[Animacja czterech pól](kontemplacja-cztery-cele.gif) jest autorską jednorazową sekwencją GIF, cztery etapy po jednej sekundzie; zastępuje ją nieruchomy schemat i tekst. **Projekt interaktywnego H5P (nieoperacyjny):** dostępne lokalne pakiety sekcji zawierają quizy, nie zweryfikowano odpowiedniej biblioteki graficznych hotspotów i sekwencji. Dlatego nie przedstawiamy tej specyfikacji jako gotowego pakietu. Pięć ekranów: (1) mapa K,D,W,O; klik lub klawiatura otwiera krótką definicję; (2) wybierz dwie karty z takim samym ruchem i innym celem; feedback: cel nie wynika z widoku; (3) rozłóż 60 minut, dialog pokaże 20/22/8/10; (4) zmień termin książki, feedback wyjaśni zmianę kolejności bez zmiany sumy; (5) wybierz trafną korektę fikcyjnego plakatu, feedback rozdziela poznanie, modlitwę i ocenę. Każdy krok ma statyczny odpowiednik wyżej. Nie ma automatycznego odtwarzania koniecznego do zaliczenia, wygaszania treści ani ograniczenia czasu odpowiedzi. Interfejs powinien mieć tekstowy przycisk „dalej”, widoczny fokus, możliwość cofnięcia, pominięcia animacji i nie kodować informacji wyłącznie kolorem. 
+
+- [Aristotle, Nicomachean Ethics book 10: The Contemplative Life](https://www.youtube.com/watch?v=pHmEj0JG62Q), Gregory B. Sadler, 23.01.2017, EN; komentarz do filozofii Arystotelesa.
+- [Papa Francisco – Catequesis en la Audiencia General del miércoles, 5 de mayo de 2021](https://www.youtube.com/watch?v=5es7mMGLL5w), Camino Católico, 05.05.2021, opis ES; kontekst modlitwy chrześcijańskiej, odrębny od teorii filozoficznej.
+- [Modlitwa kontemplacyjna. Jak zacząć?](https://www.youtube.com/watch?v=oCXS69HT84s), Fundacja Theosis, 04.09.2023, PL; konferencja związana z tematyką modlitwy, wyłącznie do porównania ujęć, nie obowiązkowa praktyka.
+
+Zweryfikowano publiczne tytuły i opisy 26.12.2026, nie sprawdzano odtwarzania ani licencji do ponownego użycia. Linki nie oznaczają kopiowania wideo ani dźwięku. W przypadku braku dostępu przeanalizuj bezpośrednio teksty źródłowe. Podane obliczenia są materiałem dydaktycznym, nie miarą duchowego spełnienia.
+
+
 ## 4. Akwinata: dobra cząstkowe i pytanie o szczęśliwość
 
 W Sumie teologicznej I–II, kwestiach 2 i 3, Tomasz rozróżnia pytanie, w czym człowiek lokuje swoje szczęście, i pytanie o naturę samej szczęśliwości. Rozważa między innymi bogactwo, zaszczyty, sławę, władzę, dobra ciała i przyjemność. Nie twierdzi, że każde z tych dóbr jest pozbawione wartości. Uznaje jednak, że żadne dobro ograniczone nie jest wystarczające do pełnego zaspokojenia dążenia woli do dobra.
