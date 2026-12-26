@@ -1,0 +1,35 @@
+::KAT_101_02_01::Czy język łaciński pozwala jednoznacznie ustalić datę mszału? {
+=Nie, należy odczytać metrykę konkretnego wydania.#Język i data to odrębne informacje.
+~Tak, każda księga po łacinie jest z 1570 roku.#Nie wynika to z języka.
+~Tak, jeśli okładka wygląda staro.#Wygląd nie ustala wydania.
+}
+
+::KAT_101_02_02::Czy historyczna księga w domenie publicznej jest automatycznie aktualnym tekstem liturgicznym? {
+=Nie, dostępność źródła i aktualny status normatywny są odrębne.#Trzeba sprawdzić właściwe dokumenty.
+~Tak, otwarta licencja nadaje moc prawu liturgicznemu.#Licencja dotyczy praw autorskich.
+~Tak, jeśli skan jest czytelny.#Jakość skanu nie rozstrzyga obowiązywania.
+}
+
+::KAT_101_02_03::Jak OWMR ujmuje liturgię słowa i eucharystyczną? {
+=Jako powiązane części jednego aktu kultu.#Nie są dwiema niezależnymi celebracjami.
+~Jako dwie zawsze niezależne celebracje.#Nieprawidłowa interpretacja nr 28.
+~Jako opcjonalne komentarze historyczne.#Obie należą do struktury Mszy.
+}
+
+::KAT_101_02_04::Czy znajomość języka łacińskiego sama upoważnia do zmieniania zatwierdzonych tekstów liturgicznych? {
+=Nie, kompetencje regulują właściwe normy.#Umiejętność językowa nie nadaje uprawnień.
+~Tak, jeśli tłumaczenie jest poprawne.#Nie wynika z tego zgoda właściwej władzy.
+~Tak, jeśli kursant chce ułatwić lekturę.#Cel dydaktyczny nie zmienia normy.
+}
+
+::KAT_101_02_05::Jak korzystać z dokumentów dotyczących starszego mszału? {
+=Sprawdzić datę, zakres, późniejsze rozstrzygnięcia i aktualny kontekst.#Nie wydawać własnej decyzji o zezwoleniu.
+~Używać tylko najstarszego dokumentu.#Może nie odzwierciedlać aktualnych norm.
+~Traktować prywatny komentarz jak zatwierdzoną księgę.#Komentarz nie zastępuje źródła.
+}
+
+::KAT_101_02_06::Czy ukończenie tej lekcji upoważnia do samodzielnego przewodniczenia Mszy? {
+=Nie, lekcja dotyczy rozumienia źródeł i norm.#Posługa ma odrębne warunki.
+~Tak, po rozwiązaniu quizu.#Quiz nie nadaje kompetencji liturgicznych.
+~Tak, po zapamiętaniu diagramu.#Mapa pojęć nie jest ustanowieniem urzędu.
+}
