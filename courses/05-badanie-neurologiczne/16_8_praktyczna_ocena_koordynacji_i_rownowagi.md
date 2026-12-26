@@ -234,6 +234,25 @@ Prowadzący daje wszystkim tę samą, fikcyjną scenę: „W podpartym siedzeniu
 
 **Kontrola przed ponownym pomiarem.** Jeżeli w kolejnej sesji stan pozwala na planową obserwację, przed porównaniem odczytaj zapis poprzedniego ustawienia, uzgodnij instrukcję i odnotuj obecne pomoce. Nie odbieraj pomocy, która stała się potrzebna, tylko po to, aby wrócić do wcześniejszego protokołu. Gdy bezpieczeństwo wymaga zmiany, zachowaj oba opisy, użyj sformułowania „inne warunki” i zrezygnuj z liczbowego wniosku o zmianie. Jeżeli nie ma pewności, czy wcześniejsza asysta podpierała ruch, pozostaw „nie wiadomo” zamiast nadpisywać dawną notatkę. Przy nowym alarmie plan powtórki ustępuje pilnej ocenie.
 
+## 16.8.14. Obawa przed upadkiem a obserwowana równowaga – stacja dokumentacyjna
+
+NICE NG249 [7] (zakres: osoby starsze i osoby od 50. roku życia o podwyższonym ryzyku) wymienia w kompleksowej ocenie m.in. postrzeganą przez osobę zdolność funkcjonalną i jej obawy dotyczące upadków oraz odrębną ocenę chodu, równowagi, mobilności i siły. Wprowadzenie tych rozróżnień do notatki nie oznacza zakwalifikowania każdej osoby do tego samego protokołu. Nie wolno prowokować utraty równowagi, aby zweryfikować deklarowaną obawę.
+
+**Czas:** 20 minut. Uczestnicy czytają sześć fikcyjnych kart, nie wykonują prób na innych osobach. Zaznaczają oddzielnie relację, obserwację, ograniczenie i wykonalny następny krok.
+
+| Karta | Materiał źródłowy | Wzorcowy zapis |
+| --- | --- | --- |
+| OR1 | Osoba zgłasza obawy na schodach, w gabinecie poruszała się po płaskim podłożu | Odnotowano obawę na schodach; nie obserwowano tej czynności |
+| OR2 | Osoba nie zgłasza obaw, odnotowano trudność utrzymania stania | Zachować obie informacje; brak obaw nie wyklucza ryzyka |
+| OR3 | W użyciu znana pomoc do chodzenia, osoba odmawia próby bez niej | Uszanować odmowę; nie oceniać próby niewykonanej |
+| OR4 | Osoba unika wizyt w sklepie, przyczyna niewyjaśniona | Nie przypisywać unikania samej koordynacji lub lękowi |
+| OR5 | W raporcie zamieniono relację o upadku na wynik testu równowagi | Oznaczyć źródło i poprawić rodzaj informacji |
+| OR6 | Pojawia się nagła niestabilność z nowym zaburzeniem mowy | Priorytet pilnej pomocy, nie planowej obserwacji |
+
+W karcie z dziewięcioma zgłoszonymi wyjściami w tygodniu trzy wymagały pomocy. Wskaźnik wynosi 3/9, czyli 33,3% zgłoszonych wyjść. Nie jest to prawdopodobieństwo upadku ani ocena jakości koordynacji. Jeżeli liczba wyjść jest nieznana, nie wylicza się odsetka. Oceniający sprawdza poprawne oznaczenie mianownika i rozróżnienie zgłoszonych czynności od obserwowanych.
+
+**Grafika źródłowa:** [Cerebellum.png – Anatomography, Life Science Databases/BodyParts3D, Database Center for Life Science](https://commons.wikimedia.org/wiki/File%3ACerebellum.png), 2009, Japonia, [CC BY-SA 2.1 JP](https://creativecommons.org/licenses/by-sa/2.1/jp/deed.en). Opis tekstowy: model anatomiczny móżdżku z Anatomography. Pokazuje strukturę, nie stan konkretnej osoby. Zestawienie obrazu z kartami OR1–OR6 przypomina, że relacja o obawach i wynik obserwacji nie pozwalają same w sobie określić lokalizacji uszkodzenia. Zweryfikowano metadane i licencję 26.12.2026, bez kopiowania grafiki. Wariant tekstowy wystarcza do zaliczenia.
+
 ## Materiały audiowizualne i źródła internetowe
 
 - [Finger-to-nose](https://neurologicexam.med.utah.edu/adult/html/coordination_normal.html#06), University of Utah, indywidualna sekcja demonstracji, opis EN.³ Zidentyfikuj, czym jest cel i co zmienia jego przestawienie. Polski odpowiednik: opis i tabela w 16.8.3. Materiał pokazuje przykład, nie bezpieczny zakres dla każdej osoby.
@@ -268,3 +287,5 @@ W trzech oddzielnych sekcjach sprawdzono tytuły i opisy u wydawcy 4 grudnia 202
 12. Bastian AJ, Martin TA, Keating JG, Thach WT. Cerebellar ataxia: abnormal control of interaction torques across multiple joints. J Neurophysiol. 1996;76(1):492–509. doi:10.1152/jn.1996.76.1.492. [PubMed](https://pubmed.ncbi.nlm.nih.gov/8836239/). Małe badanie mechanizmu ruchu, nie zalecenie do stacji.
 13. Bodranghien F, Bastian A, Casali C, Hallett M, Louis ED, Manto M, et al. Consensus paper: revisiting the symptoms and signs of cerebellar syndrome. Cerebellum. 2016;15(3):369–391. [PubMed](https://pubmed.ncbi.nlm.nih.gov/26105056/). Konsensus opisujący zespół, nie wytyczna polskiego postępowania.
 14. University of Utah. Adult NeuroLogic Exam: Coordination, Anatomy [Internet; cyt. 2026 gru 4]. [Opracowanie dydaktyczne wydawcy](https://neurologicexam.med.utah.edu/adult/html/coordination_anatomy.html).
+
+15. Life Science Databases (LSDB), BodyParts3D/DBCLS. [Cerebellum.png](https://commons.wikimedia.org/wiki/File%3ACerebellum.png). 2009, CC BY-SA 2.1 JP; dostęp 26.12.2026.
