@@ -114,6 +114,31 @@ Karta przekazania zawiera: cel wizyty, istotne objawy i ich czas, wyniki z jedno
 
 Ocena warsztatowa: po 0–4 pkt za wywiad, weryfikację wyników, wzorce i ograniczenia, bezpieczeństwo oraz komunikację; zaliczenie od 16/20 przy braku błędu krytycznego. Błędami krytycznymi są opóźnianie pomocy w stanie alarmowym, rozpoznanie z pojedynczego wyniku i zalecanie hormonów poza zakresem kompetencji. Powtórka polega na poprawieniu notatki i przepracowaniu nowego przypadku z instruktorem.
 
+## 8. Pracownia czwarta — powtarzalność pomiaru a niezależność próbki
+
+W [stanowisku Endocrine Society z 16 lipca 2026 r.](https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy) [2] zwrócono szczególną uwagę na ryzyko nieporównywalności oznaczeń zależnie od analizatora i standaryzacji metody. [Wytyczna EAU — Male Hypogonadism](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism) [3] odnosi się do uzyskiwania wiarygodnych wyników na odrębnych okazjach w połączeniu z objawami. Nie rozstrzygamy stanu zdrowia na podstawie poniższych fikcyjnych rekordów.
+
+Prowadzący rozkłada cztery karty. R1 i R2 mają identyfikator próbki P01, pobranie oznaczone dniem A, różnią się metodą. R3 ma identyfikator P02 i pochodzi z dnia B, ale nie opisano warunków pobrania. R4 jest kopią R3 do innego dokumentu. Ile jest odrębnych próbek? Dwie, P01 i P02. Ile z nich można bez dodatkowych danych uznać za reprezentatywne i porównywalne? Nie ma podstaw do takiego stwierdzenia. Uczestnik nie wprowadza rozpoznania z liczby wierszy. Różnice wyników mogą dotyczyć zmienności biologicznej, analitycznej i warunków pobrania; z samego zestawienia nie wyznaczamy ich udziału.
+
+| Karta | Dane modelowe | Właściwa notatka |
+|---|---|---|
+| EM1 | Dwie metody dla P01 | Jedna próbka, dwa oznaczenia. |
+| EM2 | R4 jako kopia R3 | Nie liczyć ponownie jako odrębnego pobrania. |
+| EM3 | Wartości sprowadzono do jednej jednostki, ale nie opisano metod | Brak informacji do oceny pełnej porównywalności. |
+| EM4 | Niejednakowe zakresy odniesienia | Zachować właściwy zakres przy każdej wartości. |
+| EM5 | Brak informacji o ostrym stanie chorobowym podczas pobrania | Nie zakładać, że stan był stabilny. |
+| EM6 | W jednym raporcie oznaczono całkowity, w drugim wolny testosteron | Nie porównywać tych pozycji jako tej samej wielkości. |
+
+## 9. Pracownia piąta — rozdzielenie wyników od pytań o bezpieczeństwo i preferencje
+
+Przykład modelowy: w teczce 10 rekordów laboratoryjnych osiem ma wyraźnie zapisaną metodę, a sześć z tych ośmiu również identyfikator próbki. Wskaźnik kompletności metody to 8/10 = 80%, obu pól 6/10 = 60%, a identyfikatora wśród zapisów z metodą 6/8 = 75%. Żadna z tych liczb nie wskazuje na częstość hipogonadyzmu ani liczbę osób spełniających kryteria diagnostyczne. Student zapisuje mianownik i ograniczenie wnioskowania. Jeżeli w danych rzeczywiście występują braki, ustalenie następnego oznaczenia należy do uprawnionego lekarza.
+
+W [informacji EAU dla pacjentów](https://patients.uroweb.org/condition/male-hypogonadism) [7] (EN; dostęp 26.12.2026) można odróżnić ogólne objaśnienia objawów i badań od zaleceń indywidualnych. Osoba szkoląca się przygotowuje neutralną informację: „Wynik wymaga oceny razem z objawami oraz warunkami pobrania; nie przesądza o przyczynie”. Nie używa języka wartościującego sprawność, wiek ani płodność. Nie proponuje leku ani odstawienia aktualnego leczenia.
+
+### 9.1. H5P — cztery pola wiarygodności raportu
+
+[Interaktywna infografika H5P do pilotażu](h5p/09_04_cztery_pola_oznaczenia_testosteronu.h5p) zawiera cztery klikalne pola, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela §8. Pakiet content-only wymaga bibliotek z manifestu. Import, widoczne odtwarzanie i test dostępności Moodle oraz niezależna recenzja kliniczna pozostają otwarte.
+
 ## Bibliografia
 
 1. Endocrine Society. Testosterone Therapy for Hypogonadism Guideline Resources. 2018. [Wytyczne](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy).
@@ -123,4 +148,6 @@ Ocena warsztatowa: po 0–4 pkt za wywiad, weryfikację wyników, wzorce i ogran
 5. EAU. Guidelines on Sexual and Reproductive Health: Male Infertility. [Uroweb](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility).
 6. ASRM. Diagnostic evaluation of sexual dysfunction in the male partner in the setting of infertility: a committee opinion. 2023. [ASRM](https://www.asrm.org/practice-guidance/practice-committee-documents/diagnostic-evaluation-of-sexual-dysfunction-in-the-male-partner-in-the-setting-of-infertility-a-committee-opinion-2018/).
 
-Źródła sprawdzone 23.12.2026. Przykłady, karta oceny i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle oczekują na wykonanie.
+7. EAU Patient Information. [Male hypogonadism](https://patients.uroweb.org/condition/male-hypogonadism), EN; dostęp 26.12.2026. Odsyłacz bez reprodukcji.
+
+Sprawdzenie nowych źródeł: 26.12.2026, ponowny odczyt [2] i [3]. Pierwotna kontrola: 23.12.2026. Przykłady, karta oceny i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle oczekują na wykonanie.
