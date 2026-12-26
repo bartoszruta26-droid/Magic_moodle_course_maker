@@ -86,6 +86,23 @@ Przygotuj jednozdaniowy podpis pod planszę o początkowym fragmencie wywiadu. P
 
 [H5P: cztery warstwy źródła](../h5p-01/mapa_swiadectwa.h5p) łączy klikalną infografikę, cztery etapy i trzy pytania decyzyjne z wyjaśnieniami. Alternatywa tekstowa: nagranie jako świadectwo, transkrypcja jako zapis, tłumaczenie jako przekład, komentarz jako interpretacja. Autorska animacja przedstawia te warstwy, nie rekonstruuje brakującego nagrania ani nie używa chronionego materiału audiowizualnego. Nie wymaga oglądania filmu do rozwiązania. Odrębny test Moodle pozostaje do wykonania; dotychczasowy pakiet Question Set nie jest zastępowany.
 
+## 3.5. Pracownia porównawcza: udział różnych rodzajów źródeł w uzasadnieniu
+
+W [NASA Science: Hubble Cosmological Redshift](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/) [7] oraz [What is Dark Energy?](https://science.nasa.gov/dark-energy/) [8] opisano odkrywanie związków między odległościami galaktyk, przesunięciem widm i ekspansją Wszechświata. Drugi materiał przedstawia również wcześniejsze prace Lemaître'a i badania nad przyspieszaniem ekspansji. Odczyt obu źródeł nie zastępuje samodzielnej lektury artykułów naukowych. Ustalenie daty i autorstwa konkretnej publikacji wymaga źródła odpowiedniego do historycznego pytania, natomiast porównywanie modeli wymaga danych oraz metod. Nie przypisujemy całego odkrycia jednej osobie bez zaznaczenia, czego konkretnie dokonała. 
+
+W grupie przygotuj cztery fikcyjne kartoniki. Na pierwszym widnieje tytuł publikacji teoretycznej, na drugim opis obserwacji, na trzecim tekst wywiadu, a na czwartym współczesny komentarz edukacyjny. Każdy student porządkuje je według możliwych funkcji, nie wyłącznie ich wieku. Publikacja może wyprowadzać przewidywania modelu, obserwacja dostarcza danych, wywiad pozwala odtworzyć sposób wypowiadania się autora, komentarz może pomóc zrozumieć historyczną i poznawczą rolę poprzednich źródeł. Żadna z tych funkcji nie oznacza, że wszystkie cztery mają ten sam status dowodowy.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| L5 | Współczesny komentarz traktuje się jako oryginalną publikację z 1927 r. | Rozróżnij autora tekstu, datę i typ źródła. |
+| L6 | Oryginalny model matematyczny uznano za bezpośrednio wykonaną obserwację | Oddziel konsekwencję modelu od obserwacyjnego materiału i metody. |
+| L7 | Przesunięcie linii widmowej przedstawiono jako odczyt odległości wprost | Rozróżnij zmierzone widmo oraz wnioskowanie zależne od innych informacji i modelu. |
+| L8 | Z informacji o ekspansji wyprowadzono pewność dotyczącą natury ciemnej energii | Zapisz osobno obserwacje, przyjmowane modele i pytania otwarte. |
+| L9 | Pomyłkę historyczną uznano za dowód fałszywości całej teorii współczesnej | Oceń osobno prawdziwość przypisania historycznego i dowody naukowe. |
+| L10 | Uczestnika oceniono za brak zgody z interpretacją filozoficzną | Wróć do kryteriów jakości argumentu i rzetelnej pracy ze źródłem. |
+
+W drugiej rundzie przygotuj kartę weryfikacji z trzema zdaniami. Pierwsze opisuje informację możliwą do potwierdzenia przez konkretny rodzaj źródła, drugie wskazuje ograniczenie, a trzecie proponuje inne źródło potrzebne do dalszej oceny. Nie podpisuj cudzej wypowiedzi swoim nazwiskiem i nie wpisuj wymyślonych cytatów. Wykorzystaj istniejący [H5P model przesunięcia widma](../h5p-01/przesuniecie_widma.h5p), aby utrwalić różnicę między obserwacją a interpretacją; modelowe liczby nie są pomiarami astronomicznymi. Nie jest to interaktywne wideo z niezweryfikowanymi punktami czasowymi. Zadanie końcowe i rubryka pozostają bez zmian.
+
 ## 4. Zadanie końcowe
 
 Napisz 250–400 słów w trzech częściach: (1) co historyczny wywiad pozwala ustalić, (2) czego sam w sobie nie dowodzi, (3) jak można prowadzić rozmowę naukowca z filozofem lub teologiem bez przypisywania któremukolwiek poglądów, których nie wyraził. 
@@ -115,5 +132,8 @@ Wykonaj po lekturze [03.01 – Nauka, ewolucja i kosmologia](../page-01-nauka-ew
 4. Lemaître G. A Homogeneous Universe of Constant Mass and Increasing Radius accounting for the Radial Velocity of Extra-galactic Nebulæ. MNRAS. 1931;91(5):483–490. https://doi.org/10.1093/mnras/91.5.483
 5. Luminet JP. Editorial note to the 1927 article of Georges Lemaître. 2013. https://arxiv.org/abs/1305.6470
 6. Wikimedia Commons. Lemaitre.jpg, 1933, PDM 1.0. https://commons.wikimedia.org/wiki/File:Lemaitre.jpg. Nowe odsyłacze sprawdzono 26.12.2026.
+
+7. NASA Science. [Hubble Cosmological Redshift](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/), EN, dostęp 26.12.2026.
+8. NASA Science. [What is Dark Energy?](https://science.nasa.gov/dark-energy/), EN, dostęp 26.12.2026. Odsyłacze bez reprodukcji.
 
 **Status:** karta edukacyjna do recenzji i konfiguracji Moodle; nie zawiera kopii filmu ani obietnicy dostępności zewnętrznej usługi.
