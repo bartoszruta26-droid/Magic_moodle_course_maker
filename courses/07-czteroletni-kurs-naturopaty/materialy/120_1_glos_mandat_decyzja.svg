@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title desc">
+<title id="title">Głos, mandat, decyzja i odpowiedź</title>
+<desc id="desc">Cztery karty. A: własny głos. B: mandat tylko uzgodnionego zakresu. C: decyzja może uwzględnić część uwagi. D: odpowiedź i powrót do autora. Milczenie nie jest zgodą.</desc>
+<rect width="900" height="510" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#173047">
+<text x="36" y="46" font-size="26" font-weight="bold">Od głosu do uzasadnionej decyzji</text>
+<rect x="36" y="75" width="382" height="148" rx="12" fill="#dbeafe"/>
+<text x="54" y="104" font-size="22" font-weight="bold">A · Głos własny</text>
+<text x="54" y="140" font-size="18">Kto wypowiedział uwagę?</text>
+<text x="54" y="174" font-size="18">Jedna osoba ≠ cała grupa</text>
+<rect x="482" y="75" width="382" height="148" rx="12" fill="#fef3c7"/>
+<text x="500" y="104" font-size="22" font-weight="bold">B · Ograniczony mandat</text>
+<text x="500" y="140" font-size="18">Jaki zakres uzgodniono?</text>
+<text x="500" y="174" font-size="18">Godzina ≠ wybór formatu</text>
+<rect x="36" y="274" width="382" height="148" rx="12" fill="#dcfce7"/>
+<text x="54" y="304" font-size="22" font-weight="bold">C · Decyzja</text>
+<text x="54" y="340" font-size="18">Co zmieniono i dlaczego?</text>
+<text x="54" y="374" font-size="18">Część ≠ całość; plan ≠ wykonanie</text>
+<rect x="482" y="274" width="382" height="148" rx="12" fill="#ede9fe"/>
+<text x="500" y="304" font-size="22" font-weight="bold">D · Odpowiedź</text>
+<text x="500" y="340" font-size="18">Co autor może doprecyzować?</text>
+<text x="500" y="374" font-size="18">Korekta → kolejna runda</text>
+<path d="M418 149 L482 149 M470 139 L482 149 L470 159 M669 223 L669 248 L227 248 L227 274 M217 262 L227 274 L237 262 M418 348 L482 348 M470 338 L482 348 L470 358" fill="none" stroke="#173047" stroke-width="4"/>
+<text x="36" y="468" font-size="20" font-weight="bold">Brak głosu nie jest zgodą.</text>
+<text x="36" y="492" font-size="14">Autorski model papierowy; nie jest narzędziem klinicznym.</text>
+</g></svg>
