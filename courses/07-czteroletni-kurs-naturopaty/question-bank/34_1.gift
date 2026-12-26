@@ -1,0 +1,71 @@
+::NATU_34_01_01::Zakres źródła dla 3 według reguły R {
+=Od 2,5 włącznie do 3,5 wyłącznie#Dokładna połówka 3,5 daje 4.
+~Dokładnie 3#Wiele źródeł daje 3.
+~Od 3 do 4 włącznie#To inny zakres.
+}
+
+::NATU_34_01_02::Która wartość zaokrągla się do 4 {
+=3,5#Połówki kierujemy w górę.
+~3,4#Ta wartość daje 3.
+~4,5#Ta wartość daje 5.
+}
+
+::NATU_34_01_03::Co czyni dopisanie zer do 3 {
+=Zmienia zapis, nie odzyskuje źródła#Brakujące cyfry pozostają nieznane.
+~Ustala dokładną wartość źródłową#To nieuzasadnione dopowiedzenie.
+~Tworzy nową obserwację#Zmiana formatu nie tworzy zdarzenia.
+}
+
+::NATU_34_01_04::Czy wartości źródłowe dwóch kart z wyświetleniem 3 muszą być identyczne {
+=Nie#Mogą być różne w tym samym zakresie.
+~Tak#Format nie jest odwracalny do jednego x.
+~Tylko gdy zapis jest bez przecinka#Liczba cyfr nie rozstrzyga tożsamości.
+}
+
+::NATU_34_01_05::Wartość R po przeliczeniu źródła X z J na K {
+=14#3,4 razy 4 daje 13,6, R daje 14.
+~12#To przeliczenie już wyświetlonej wartości.
+~16#To nie jest wynik obliczenia X.
+}
+
+::NATU_34_01_06::Wartość przeliczenia już zaokrąglonego J dla Y {
+=16#3,6 po R daje 4, następnie razy 4.
+~14#To R po przeliczeniu źródła.
+~12#To wcześniejszy model X.
+}
+
+::NATU_34_01_07::Która karta ma równy wynik K obu ścieżek {
+=Z#Obie drogi dają 16.
+~X#Drogi dają 14 i 12.
+~Y#Drogi dają 14 i 16.
+}
+
+::NATU_34_01_08::Suma zaokrąglonych składników W {
+=4#Cztery razy 1.
+~6#To zaokrąglona suma źródłowa.
+~8#To suma zaokrąglonych V.
+}
+
+::NATU_34_01_09::Zaokrąglona suma źródłowa W {
+=6#Suma 5,6 daje 6.
+~4#To suma wyświetleń składników.
+~8#To suma oddzielnych wyświetleń V.
+}
+
+::NATU_34_01_10::Możliwa suma czterech źródeł wyświetlonych jako 1 {
+=Od 2 włącznie do 6 wyłącznie#Cztery przedziały od 0,5 do 1,5 bez górnej granicy.
+~Dokładnie 4#Wartości źródłowe nie są znane.
+~Od 2 do 6 włącznie#Górna granica jest wyłączona.
+}
+
+::NATU_34_01_11::Jeśli jeden wpis jest kopią, ile różnych źródeł pozostaje {
+=3#Kopia nie tworzy nowego źródła.
+~4#To liczba wpisów.
+~2#Tylko jeden wpis jest kopią.
+}
+
+::NATU_34_01_12::Jak odnotować korektę raportu {
+=Zachować źródło, regułę, kolejność i wersję#To umożliwia prześledzenie zmiany.
+~Zawsze usunąć wcześniejszy zapis#Traci się historię.
+~Uznać zmianę liczby za nowe zdarzenie#Wersja może dotyczyć tego samego źródła.
+}
