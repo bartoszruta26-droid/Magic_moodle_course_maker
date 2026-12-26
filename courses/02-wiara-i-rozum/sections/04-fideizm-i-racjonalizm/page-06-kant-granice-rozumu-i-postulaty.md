@@ -126,3 +126,100 @@ flowchart TD
 Opisy linków sprawdzono 25 grudnia 2026 r.; nie odtwarzano materiałów wideo. Nie potwierdzono odrębnych słowackich, rosyjsko- i chińskojęzycznych nagrań trafnie omawiających właśnie zestawienie postulatów Kanta z KKK, dlatego nie wpisano przypadkowych odnośników. Tekst do recenzji akademickiej i dydaktycznej; brak testu importu Moodle.
 
 **Podsumowanie:** krytyka rozumu u Kanta stawia pytanie o warunki i zakres poznania. Rozróżnienie możliwości pomyślenia i stwierdzenia istnienia, a także teoretycznego i praktycznego użycia rozumu, pozwala uczciwiej odczytać historyczny spór. Nie znosi rzeczywistych różnic między filozofią Kanta a oficjalną katolicką nauką o naturalnym poznaniu Boga.
+
+
+## 10. 🧩 Pracownia filozofii praktycznej: maksyma, reguła i warunki powszechności
+
+### 10.1. Od racji hipotetycznej do pytania o obowiązek
+
+W sekcji 4 wyjaśniono, że praktyczna racjonalność u Kanta nie jest kalkulacją nagrody, jaką ktoś spodziewa się uzyskać dzięki określonemu przekonaniu. Aby tę różnicę uchwycić w konkretnym sporze, warto odczytać drugą część *Uzasadnienia metafizyki moralności* z 1785 r. Kant rozważa tam różnicę pomiędzy imperatywami hipotetycznymi i kategorycznym (Akademie-Ausgabe 4:414–421), a następnie przedstawia przykłady badania maksym (4:421–424) oraz sformułowanie odnoszące się do człowieczeństwa jako celu (4:429). Odwołujemy się do paginacji Akademie, nie do numerów stron współczesnego polskiego przekładu.
+
+W roboczym ujęciu maksyma to subiektywna zasada, według której osoba zamierza działać. Dla analizy dydaktycznej można ją przedstawić w trzech polach: okoliczność, działanie i cel. To redakcyjny sposób uporządkowania zasady, a nie twierdzenie, że każdą historyczną maksymę Kanta zapisano właśnie w takim formacie. Imperatyw hipotetyczny wskazuje konieczne środki w stosunku do założonego celu: jeśli chcę przygotować dostępny dokument, muszę zadbać o czytelność. Po zmianie celu konkretna konieczność instrumentalna może przestać obowiązywać. Nie wynika z tego, że wszystkie reguły dotyczące traktowania ludzi znikają wraz ze zmianą ich użyteczności.
+
+Imperatyw kategoryczny ma u Kanta charakter bezwarunkowy. Filozof pyta, czy możemy chcieć powszechnego obowiązywania zasady naszego postępowania. Nie jest to sondaż większości ani pytanie, ile osób naprawdę tak postępuje. Powszechność oznacza tutaj formę uzasadnienia normy, a nie aktualną statystykę stosowania normy. Można przeciwstawić się powszechnie akceptowanej praktyce, jeśli argument wskazuje jej niezgodność z prawem moralnym. W analizie Kanta pojawiają się różne typy niepowodzenia testu, między innymi sprzeczność związana z pomyśleniem maksymy jako powszechnej reguły oraz sytuacja, w której regułę można pomyśleć, lecz nie można jej spójnie chcieć jako prawa powszechnego. Szczegółowa rekonstrukcja obu typów pozostaje przedmiotem interpretacji filozoficznej.
+
+### 10.2. Rozwiązany przykład: dwie obietnice przy rezerwacji sali
+
+Fikcyjna rada biblioteki przyznaje sale niezależnym zespołom na podstawie deklaracji, że wybrany termin zostanie wykorzystany i w razie rezygnacji wróci do puli. Zasada organizacji jest publiczna i dotyczy wszystkich; nikt nie jest oceniany ze względu na przekonania religijne. Dwa zespoły chcą zarezerwować tę samą salę i przedstawiają odmienne maksymy.
+
+| Pole | Maksyma P | Maksyma Q |
+|---|---|---|
+| Okoliczność | Chcę zatrzymać atrakcyjną salę, nie planując spotkania | Chcę salę, mam rzeczywisty plan spotkania |
+| Działanie | Składam świadomie nieprawdziwą deklarację użycia | Podaję rzeczywisty plan i informuję o zmianie |
+| Cel | Zablokować konkurencję i zachować przywilej | Uzgodnić wspólne korzystanie z zasobu |
+| Założona instytucja | Deklaracje są traktowane przez komisję jako wiarygodne | Deklaracje są traktowane przez komisję jako wiarygodne |
+
+P nie dotyczy osoby, która szczerze planuje spotkanie, lecz potem musi odwołać je z nieprzewidzianego powodu. Rozpatrujemy świadome przedstawienie fałszywej deklaracji jako zasady. Jeśli każdy w analogicznych warunkach przyjmie tę zasadę, deklaracje służą zatrzymaniu zasobu niezależnie od zamiaru jego użycia. W naszym modelu znika podstawa zaufania potrzebna do funkcji deklaracji. Maksyma P wykorzystuje właśnie tę praktykę, którą jej uogólnienie podważa. Jest to dydaktyczna analogia do Kantowskiego przykładu nieuczciwej obietnicy w 4:422, a nie odrębny dowód wszystkich tez etyki Kanta.
+
+W Q zespół otwarcie ujawnia rzeczywisty zamiar i dopuszcza podobne postępowanie innych. Nie wykazaliśmy jeszcze kompletności całego systemu rezerwacji ani tego, czy w praktyce żadna osoba nie zostanie pominięta. Możemy jednak powiedzieć, że w zdefiniowanym modelu Q nie podważa deklaracyjnego mechanizmu w taki sposób jak P. Kantowski test maksymy nie zastępuje odrębnego pytania o uczciwy podział zasobu, warunki dostępu lub prawa uczestników. Nie wybiera konkretnej godziny spotkania. Pozwala rozpoznać różnicę pomiędzy środkiem użytym dla osobistej korzyści a zasadą, która może być przedstawiona jako dostępna dla wszystkich analogicznie położonych osób.
+
+### 10.3. Druga pracownia: dlaczego „wszyscy to robią” nie jest odpowiedzią
+
+Zmieniamy opis, zachowując obie maksymy. W pierwszej fikcyjnej społeczności osiem osób z dziesięciu popiera zachowanie P. W drugiej tylko dwie osoby z dziesięciu popierają P. Czy wynik moralnej analizy Kantowskiej musi zmienić się z 80% aprobaty na 20%? Nie. Obie liczby opisują stanowiska badanej grupy, a nie odpowiedź na pytanie o powszechność zasady. Zmiana liczebności głosów nie usuwa sprzeczności wynikającej w modelu z wykorzystywania deklaracji, której wiarygodność jest jednocześnie podważana.
+
+Można również rozważyć odmienny model, w którym sala nie jest rozdzielana na podstawie deklaracji, ale wyłącznie losowania. Wtedy nie można bez zastrzeżenia przenieść powyższego argumentu o mechanizmie deklaracji. Należy ustalić nową maksymę i wskazać, jaka praktyka jest rzeczywiście wykorzystywana. Nie oznacza to, że każda forma kłamstwa staje się dozwolona. Oznacza tylko, że dany model i konkretne przejście argumentacyjne trzeba odtworzyć przed ogłoszeniem wniosku. Student nie powinien powtarzać słowa „powszechność” zamiast uzasadnienia.
+
+W warsztacie rozróżniamy też cel i rzeczywiste motywy. Dwie osoby zwróciły salę do puli. Pierwsza w scenariuszu mówi, że zrobiła to wyłącznie ze względu na możliwość otrzymania nagrody. Druga deklaruje, że chodziło jej o poszanowanie zasady obowiązującej wszystkich. Oba zdarzenia są identyczne pod względem widocznego skutku organizacyjnego. Kant rozróżnia zgodność działania z obowiązkiem i działanie z obowiązku (4:397–400). Nie wynika z tego, że obserwator może z zewnątrz nieomylnie rozpoznać wszystkie motywy ludzi. W modelu znamy tylko to, co zapisano na kartach; w realnym dialogu nie przypisujemy innym ukrytych pobudek na podstawie samego zachowania.
+
+### 10.4. 📊 Mapa analizy maksymy
+
+[Autorska infografika statyczna SVG](kant-maksyma-i-powszechnosc.svg). Alternatywa: obie maksymy P i Q korzystają z instytucji wiarygodnej deklaracji. P ją podważa przez powszechną fałszywą deklarację, Q zachowuje zgodność opisu i intencji. Popularność nie jest testem powszechności moralnej, a widoczny skutek nie rozstrzyga motywacji.
+
+~~~mermaid
+flowchart TD
+ A["Okoliczność + działanie + cel"] --> B["Maksyma P lub Q"]
+ B --> C["Powszechne przyjęcie maksymy"]
+ C --> D{"Czy zakładana praktyka pozostaje możliwa?"}
+ D -->|Nie w modelu P| E["Zastrzeżenie do maksymy"]
+ D -->|Tak w modelu Q| F["Brak tej sprzeczności"]
+ E --> G["Sprawdź zakres argumentu"]
+ F --> G
+ G --> H["Oddziel większość i motywację od zasady"]
+~~~
+
+Alternatywa: zidentyfikuj okoliczność, działanie i cel. Zbadaj, co dzieje się z instytucją po uogólnieniu maksymy. Rozpoznaj rodzaj zastrzeżenia oraz sprawdź, czego ono nie rozstrzyga. Nie oceniaj zasady na podstawie samej liczebności zwolenników ani nie przypisuj nieznanych motywów.
+
+### 10.5. 📝 Praca samodzielna i klucz
+
+**Zadanie A.** Fikcyjna osoba twierdzi: „Jeśli chcę wydrukować czytelny program, użyję odpowiedniej wielkości tekstu”. Dodatkowo mówi: „Przestanę podawać prawdziwe informacje, gdy nie będzie z tego osobistej korzyści”. Odróżnij zalecenie środka do określonego celu od maksymy wymagającej moralnej analizy. Nie wydawaj orzeczenia o osobie.
+
+**Zadanie B.** Dwaj projektanci dokumentu zatajają identyczny błąd, aby nie utracić nagrody. Zaproponuj zapis maksymy w trzech polach. Rozważ jej powszechne przyjęcie w modelu, w którym nagroda zależy od deklarowanej rzetelności. Wskaż element mechanizmu, którego wiarygodność zostałaby zakwestionowana.
+
+**Zadanie C.** W modelu 12 osób z 15 popiera zasadę fikcyjnej nieuczciwej obietnicy, a w innej grupie 3 z 15. Oblicz odsetki, a następnie wyjaśnij, dlaczego żaden nie jest odpowiedzią na Kantowskie pytanie o powszechność.
+
+**Zadanie D.** Tekst redakcyjny głosi: „Kantowska autonomia oznacza, że każdy prywatnie ustanawia dla innych niepodważalne obowiązki; to oficjalne stanowisko katolickie”. Popraw to zdanie, korzystając z §10.6 i źródeł.
+
+**Klucz:** A: pierwsze zdanie formułuje instrumentalną zależność między celem a środkiem; drugie jest proponowaną zasadą działania, której przyjęcie wymaga odrębnej moralnej analizy. B: okoliczność — wykrycie błędu i obawa utraty nagrody; działanie — zatajenie; cel — uzyskanie nagrody mimo błędu. Powszechny zwyczaj zatajania podważa wiarygodność deklaracji rzetelności, od której zależy mechanizm nagrody w modelu. C: 12/15=80%, 3/15=20%; to deklaracje uczestników, nie kryterium prawa moralnego. D: autonomia w Kantowskim systemie dotyczy relacji rozumnej woli do powszechnego prawa moralnego, nie dowolnego ustanawiania przywilejów przez jednostkę. Oficjalna katolicka nauka o moralności, sumieniu i prawie moralnym ma odrębne podstawy, które trzeba wskazać osobno.
+
+Rubryka (8 pkt samooceny): typ racji A (2), konstrukcja i uzasadnienie B (2), rozdzielenie statystyki od normy C (2), odrębność stanowisk D (2). Nie oceniamy wiary ani prywatnych motywów ucznia, nie ustanawiamy żadnej normy prawnej.
+
+### 10.6. Odmienność Kantowskiej autonomii i katolickiej nauki o sumieniu
+
+Katolicki Katechizm opisuje sumienie jako sąd rozumu odnoszący się do moralnej jakości konkretnego czynu (KKK 1778), a jego formację wiąże z rozpoznawaniem prawdziwego dobra, nie z dowolnością jednostki (KKK 1783–1789). Te punkty mają własne odniesienie do Boga, Objawienia i nauczania Kościoła. W tym zakresie można porównać obie tradycje: żadna nie sprowadza troski o dobro do sondażu większości ani zwykłej korzyści. Nie jest to jednak dowód ich tożsamości. Kantowskie uzasadnienie autonomii woli i katolickie ujęcie sumienia nie wychodzą od identycznych założeń filozoficznych i teologicznych. Porównanie maksym w lekcji pozostaje interpretacją dydaktyczną, a nie stanowiskiem Magisterium, samodzielnym osądem sumienia innej osoby lub podstawą jakiegokolwiek urzędu.
+
+### 10.7. 🎨 Projekt H5P – storyboard nieoperacyjny
+
+Brak zweryfikowanego zgodnego bogatego pakietu H5P w sekcji 04. Grafika jest samodzielnym statycznym materiałem autorskim. Proponowany typ po sprawdzeniu bibliotek: Course Presentation z odkrywaniem kolejnych warstw; bez udawania działającej animacji.
+
+| Ekran | Działanie | Odsłonięcie i feedback |
+|---|---|---|
+| 1. P | Wybiera trzy pola maksymy | Okoliczność, działanie, cel; nie sama nazwa |
+| 2. Q | Porównuje warunki instytucji | W obu wymagana jest wiarygodna deklaracja |
+| 3. Powszechność | Wybiera konsekwencję przyjęcia P w modelu | Podważenie funkcji deklaracji |
+| 4. Większość | Łączy 80% i 20% z aprobatą | Aprobata nie jest zasadą moralną |
+| 5. Motyw | Wybiera neutralny opis dwóch zgodnych zachowań | Sam skutek nie rozstrzyga pobudki |
+| 6. Doktryna | Odróżnia Kantowskie źródło od KKK | Analiza filozoficzna i oficjalna nauka są rozróżniane |
+
+Sześć działań z opcjonalnym punktem na ekran. Przejścia tylko po aktywacji; możliwy powrót, tekstowe wyjaśnienia, klawiatura i tryb bez ruchu, bez migotania, dźwięku czy limitu czasu. Wersją alternatywną pozostają tabele, ćwiczenia i klucz. Przed wdrożeniem wymagane są sprawdzenie zgodności bibliotek, test dostępności, renderowania oraz oceny. Nie zmieniono Moodle.
+
+### 10.8. 🌍 Źródła i materiały medialne
+
+- Immanuel Kant, *Groundwork for the Metaphysics of Morals*, [tekst akademicki z lokalizatorami Akademie](https://web.stanford.edu/~jsabol/certainty/readings/kant_groundwork.pdf), 4:397–400, 4:414–424, 4:429. Parafrazy, nie kopia przekładu.
+- [KKK 1778 – Sąd sumienia](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html), [KKK 1783–1785 – formacja](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.index.html), [KKK 1786–1789 – wybór](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), oficjalna nauka, porównanie kontekstowe.
+- [Marianne Talbot, Deontology: Kant, duty and the moral law](https://podcasts.ox.ac.uk/deontology-kant-duty-and-moral-law), University of Oxford, Wielka Brytania, angielski, 3.06.2011; materiał CC BY-NC-SA 2.0 UK, jedynie link. Wskaż różnicę pomiędzy obowiązkiem i osiąganiem celu.
+- [Kant & Categorical Imperatives, Crash Course Philosophy #35](https://www.youtube.com/watch?v=8bIys6JoEDw), CrashCourse, USA, angielski, 14.11.2016; porównaj opis hipotetycznego i kategorycznego imperatywu.
+- [Michael Sandel, Justice: Mind Your Motive](https://www.youtube.com/watch?v=8rv-4aUbZxQ), Harvard Justice, USA, angielski, około 2009 wg indeksu; zestaw z autorskim przykładem dwóch obietnic.
+- [Clare Pearson, Some Ways Kant's First Critique Sets Up His Ethics](https://www.youtube.com/watch?v=E_geSh-fRzg), University of Chicago Graham School, USA, angielski, 21.04.2026; nawiąż do §9 i rozróżnienia teoretycznego od praktycznego rozumu.
+- 🇵🇱 [ZPE – Myśl Immanuela Kanta, część 7](https://zpe.gov.pl/a/wprowadzenie/DUHOhlP80), polski materiał edukacyjny, data strony nieustalona; wsparcie terminologii, nie źródło doktryny.
+
+Dostęp i publiczne metadane odsyłaczy sprawdzono 26.12.2026, filmów nie odtwarzano. Nie kopiujemy obrazu, nagrań, przekładów ani muzyki. Celem jest porównanie stanowisk i zastosowanie zasad w fikcyjnych przypadkach, nie wypowiedź o osobistej wierze ucznia.

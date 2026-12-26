@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Maksyma i powszechność: dwa modele deklaracji</title>
+<desc id="desc">P: świadomie fałszywa deklaracja, by zatrzymać salę, podważa przy uogólnieniu zaufanie wymagane przez mechanizm deklaracji. Q: deklaracja rzeczywista i informacja o zmianie nie powoduje w modelu tej sprzeczności. Popularność i widoczny skutek nie rozstrzygają maksymy.</desc>
+<rect width="960" height="630" rx="20" fill="#f3f6fa"/>
+<rect width="960" height="100" rx="20" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="36" y="46" font-size="29" fill="white" font-weight="bold">Maksyma i powszechność: dwie deklaracje</text>
+<text x="36" y="76" font-size="18" fill="white">Fikcyjna rada biblioteki · ćwiczenie filozoficzne</text>
+<rect x="30" y="122" width="900" height="60" rx="12" fill="#e1edf0" stroke="#71839a" stroke-width="2"/>
+<text x="51" y="159" font-size="23" font-weight="bold">Mechanizm obu wariantów: deklaracja przyjęta jako wiarygodna</text>
+<rect x="30" y="206" width="440" height="280" rx="16" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="30" y="206" width="440" height="50" rx="12" fill="#183c62"/>
+<text x="51" y="240" fill="white" font-weight="bold" font-size="24">Maksyma P</text>
+<text x="51" y="295" font-size="22">Nie planuję spotkania</text>
+<text x="51" y="330" font-size="22">Fałszywa deklaracja</text>
+<text x="51" y="365" font-size="22">Zatrzymuję salę</text>
+<rect x="49" y="393" width="402" height="69" rx="8" fill="#e1edf0"/>
+<text x="60" y="434" font-size="19" font-weight="bold">Uogólnienie podważa zaufanie</text>
+<rect x="486" y="206" width="440" height="280" rx="16" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="486" y="206" width="440" height="50" rx="12" fill="#183c62"/>
+<text x="507" y="240" fill="white" font-weight="bold" font-size="24">Maksyma Q</text>
+<text x="507" y="295" font-size="22">Planuję spotkanie</text>
+<text x="507" y="330" font-size="22">Rzeczywista deklaracja</text>
+<text x="507" y="365" font-size="22">Uzgadniam korzystanie</text>
+<rect x="505" y="393" width="402" height="69" rx="8" fill="#e1edf0"/>
+<text x="516" y="434" font-size="19" font-weight="bold">Brak tej sprzeczności w modelu</text>
+<rect x="30" y="511" width="900" height="91" rx="12" fill="#183c62"/>
+<text x="52" y="548" font-size="23" font-weight="bold" fill="white">80% albo 20% aprobaty ≠ powszechne prawo moralne</text>
+<text x="52" y="579" font-size="19" fill="white">Skutek organizacyjny ≠ rozpoznanie rzeczywistej motywacji</text>
+</g></svg>
