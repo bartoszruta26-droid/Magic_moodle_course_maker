@@ -74,11 +74,37 @@ Po posiłku insulina uczestniczy w regulacji stężenia glukozy i magazynowaniu 
 
 Oddaj dwa schematy sprzężeń zwrotnych, tabelę obliczeń i opis co najmniej trzech zależności pomiędzy układami. Kryteria (0–4): poprawność mechanizmu, rozróżnienie procesów, jednostki, ograniczenia modelu i bezpieczeństwo. Próg 16/20, obowiązkowe prawidłowe rozpoznanie sytuacji F. W części dyskusyjnej uczestnik wyjaśnia różnicę między parametrem zmierzonym a wyliczonym z hipotetycznej wartości. Nie przypisuje sobie kompetencji klinicznych.
 
+## 8. Pracownia D — ujemne sprzężenie zwrotne w modelu liczbowym
+
+W [OpenStax Anatomy and Physiology 2e, §1.5](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis) [1] opisano mechanizm ujemnego sprzężenia jako odpowiedź przeciwdziałającą odchyleniu zmiennej. W tym modelu przyjmujemy abstrakcyjną wartość docelową 4 i cztery kolejne wartości 8, 6, 5, 4. Są to bezwymiarowe liczby, nie temperatura, stężenie hormonu, glikemia czy ciśnienie. Nie określają parametrów leczenia, czasu działania regulatora ani żadnego zakresu klinicznego. Wykres przedstawia uproszczone zmniejszanie odchylenia, a nie rzeczywistą dynamikę narządu.
+
+| Etap | Wartość modelowa | Odchylenie od celu | Interpretacja |
+|---|---:|---:|---|
+| 1 | 8 | 8 − 4 = 4 | Odchylenie jest obecne. |
+| 2 | 6 | 6 − 4 = 2 | W modelu odchylenie maleje. |
+| 3 | 5 | 5 − 4 = 1 | Nadal występuje odchylenie. |
+| 4 | 4 | 4 − 4 = 0 | Model osiąga wybraną wartość docelową. |
+
+W pierwszej rundzie student oblicza odchylenia. W drugiej zmienia jedną kartę, w której regulator zareagował przeciwnie: do celów matematycznych wprowadza wartości 8, 9, 10. Ich odchylenia od 4 wynoszą 4, 5, 6. Nie rozpoznajemy mechanizmu fizjologicznego na podstawie tych liczb; odróżniamy jedynie kierunek zmian w dwóch uproszczonych modelach. Dodatnie sprzężenie może mieć właściwy fizjologiczny kontekst i punkt zakończenia, nie jest automatycznie niekorzystne. 
+
+| Karta | Modelowy błąd | Poprawka |
+|---|---|---|
+| H1 | Uznano wartość 8 za rzeczywisty wynik glukozy. | Model nie ma jednostki ani rzeczywistego pomiaru. |
+| H2 | Zapisano odchylenie 6 przy wartości 6 i celu 4. | Odchylenie wynosi 2. |
+| H3 | Odchylenie zmalało, lecz opisano wzmacnianie bodźca. | Sprawdź kierunek względem celu. |
+| H4 | Uzyskano 4, zatem wszystkie mechanizmy przestały działać. | Model nie opisuje całej regulacji ani stałości wartości. |
+| H5 | Brak trzeciej wartości uznano za zero. | Oznacz brak, nie twórz punktu danych. |
+| H6 | Zaproponowano próbę fizjologiczną na uczestniku, aby potwierdzić wykres. | Pracujemy na kartach, nie prowokujemy zmian w organizmie. |
+
+## 9. H5P — model ujemnego sprzężenia
+
+[Interaktywny H5P do pilotażu](h5p/08_01_model_sprzezenia_zwrotnego.h5p) zawiera klikaną infografikę, cztery wybierane etapy oraz autorski animowany wykres słupkowy 8→6→5→4 wobec wartości docelowej 4 (GIF, 4 klatki/3,2 s bez zapętlenia), trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela w sekcji 8. Nie jest to symulator kliniczny. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
 ## Źródła dydaktyczne
 
 Wykorzystano oficjalne, dostępne rozdziały podręcznika akademickiego jako podstawę pojęć; wszystkie tabele, scenariusze i rachunki opracowano odrębnie.
 
-1. OpenStax, Rice University. Anatomy and Physiology 2e. 1.5 Homeostasis [Internet]. [cyt. 24.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis
+1. OpenStax, Rice University. Anatomy and Physiology 2e. 1.5 Homeostasis [Internet]. [cyt. 26.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/1-5-homeostasis
 2. OpenStax, Rice University. Anatomy and Physiology 2e. 17.2 Hormones [Internet]. [cyt. 24.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/17-2-hormones
 3. OpenStax, Rice University. Anatomy and Physiology 2e. 22.4 Gas Exchange [Internet]. [cyt. 24.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange
 4. OpenStax, Rice University. Anatomy and Physiology 2e. 19.4 Cardiac Physiology [Internet]. [cyt. 24.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
