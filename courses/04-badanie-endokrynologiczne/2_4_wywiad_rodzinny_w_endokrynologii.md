@@ -1385,6 +1385,27 @@ Progi mają charakter edukacyjny i mogą być dostosowane do zasad oceniania kur
 11. Informacje o zdrowiu krewnych wymagają szczególnej ochrony i poszanowania prywatności.
 12. Osoba zbierająca wywiad nie powinna przekraczać swoich kompetencji ani formułować niepotwierdzonych rozpoznań.
 
+## 26.1. Laboratorium jakości informacji rodzinnej: cztery pola
+
+Celem jest przygotowanie wiarygodnej notatki dla osoby uprawnionej do dalszej oceny. Nie obliczamy prawdopodobieństwa konkretnej choroby z samego drzewa rodzinnego. [MedlinePlus Genetics — historia zdrowia rodziny](https://medlineplus.gov/genetics/understanding/inheritance/familyhistory/) (EN, odczyt 26.12.2026) wyjaśnia znaczenie informacji z kilku pokoleń oraz wspólnego środowiska. Współwystępowanie nie dowodzi dziedziczenia.
+
+| Karta fikcyjna | Co zapisać | Czego nie wnioskować |
+|---|---|---|
+| A: adopcja, nieznana rodzina biologiczna | dostępność danych ograniczona; nieznane obciążenia | ujemny wywiad |
+| B: ojciec 62 lata, rozpoznanie w wieku 39 lat | dwa odrębne pola wieku, relacja pacjenta | aktualny wiek jako początek choroby |
+| C: opiekunka choruje na cukrzycę, nie jest krewną biologiczną | istotne środowisko opiekuńcze | pokrewieństwo pierwszego stopnia |
+| D: matka opisuje operację „gruczołu”, bez dokumentacji | dosłowny opis, narząd do potwierdzenia | konkretny rodzaj nowotworu |
+| E: dwie sprzeczne relacje o dacie rozpoznania | zachować obie, daty i źródła | średnia arytmetyczna zamiast wyjaśnienia |
+| F: dobrowolnie okazany raport MEN1 z VUS | klasyfikacja niepewna, data i zakres raportu | potwierdzenie lub wykluczenie zespołu |
+
+W przypadku F [GeneReviews — MEN1, ustanawianie rozpoznania](https://www.ncbi.nlm.nih.gov/books/NBK1538/) (EN, dostęp otwarty do czytania, bez powielania tekstu; 26.12.2026) rozróżnia wariant patogenny/prawdopodobnie patogenny od wariantu niepewnego. Niepewność nie jest wynikiem przesiewowym „dodatnim” ani „ujemnym”. Żadna karta nie stanowi wskazania do samodzielnego badania genetycznego.
+
+**Warsztat:** uczestnicy otrzymują wyłącznie powyższe fikcyjne dane. Każdy zapisuje relację biologiczną, wiek zdarzenia, źródło oraz status weryfikacji. Druga osoba zaznacza nieuprawnione dopowiedzenia. Dla B można obliczyć różnicę 62 − 39 = 23 lata od deklarowanego rozpoznania; nie jest to okres objawów ani miara obciążenia genetycznego. Dla E zamiast obliczeń potrzebna jest zgodna informacja źródłowa. W rzeczywistej rozmowie należy szanować odmowę i nie pozyskiwać dokumentów krewnych bez uprawnienia.
+
+**Ocena (0–4):** po jednym punkcie za rozróżnienie czterech pól; warunek konieczny: brak wnioskowania diagnostycznego i zachowanie prywatności.
+
+[Interaktywna infografika H5P — cztery pola wywiadu rodzinnego](h5p/02_04_cztery_pola_wywiadu_rodzinnego.h5p): cztery hotspoty, cztery ręcznie wybierane etapy, autorski GIF 4 klatki/3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet wymaga testu odtwarzania i dostępności w Moodle; materiał do recenzji klinicznej.
+
 ## 27. Bibliografia i źródła wiarygodne
 
 1. American Diabetes Association Professional Practice Committee for Diabetes. **2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026.** Diabetes Care. 2026;49(Suppl 1):S27–S49. DOI: https://doi.org/10.2337/dc26-S002. Dostęp: https://diabetesjournals.org/care/article/49/Supplement_1/S27/163926/2-Diagnosis-and-Classification-of-Diabetes.
