@@ -1,0 +1,71 @@
+::ENDO2_7_PAKIET_01::Czy liczbę kartonów można dodać do liczby kart wewnątrz nich? {
+=Nie, to różne poziomy i jednostki#Nie należy podwójnie liczyć zawartości
+~Tak, zawsze#Jednostki są odmienne
+~Tylko gdy karton ma etykietę#Etykieta nie zmienia jednostki
+}
+
+::ENDO2_7_PAKIET_02::Dwa pełne kartony po trzy wiązki mają ile wiązek? {
+=Sześć#2 razy 3 daje 6
+~Pięć#To niewłaściwe dodawanie
+~Dwie#Dwa to kartony
+}
+
+::ENDO2_7_PAKIET_03::Czy skrócona nazwa określa zawsze wersję opakowania? {
+=Nie, wersję trzeba ustalić#Nazwa może obejmować różne wersje
+~Tak, niezależnie od składu#Nazwa nie wystarcza do ustalenia składu
+~Tylko dla kartonów#Każdy poziom może mieć warianty
+}
+
+::ENDO2_7_PAKIET_04::Trzy pełne wiązki po sześć albo osiem kart dają które liczby? {
+=18,20,22,24#Każda wersja zmienia wynik o 2
+~18,19,20,21,22,23,24#Nie wszystkie całkowite wartości są możliwe
+~Tylko 21#21 nie jest możliwe w tym modelu
+}
+
+::ENDO2_7_PAKIET_05::Czy etykieta pełnego opakowania potwierdza stan otwartego egzemplarza? {
+=Nie#Deklaracja nie potwierdza faktycznej pełności
+~Tak#Stan może być inny
+~Tylko gdy nazwa jest krótka#Długość nazwy niczego tu nie rozstrzyga
+}
+
+::ENDO2_7_PAKIET_06::Czy otwarte opakowanie bez liczby oznacza zero? {
+=Nie, stan jest nieustalony#Brak informacji nie jest zerem
+~Tak#Nie podano zerowego stanu
+~Oznacza zawsze pełne#Otwarcie nie dowodzi pełności
+}
+
+::ENDO2_7_PAKIET_07::Czy taka sama suma potwierdza taki sam skład rodzajów kart? {
+=Nie#Różne rozkłady mogą mieć wspólną sumę
+~Tak#Suma nie zachowuje rozbicia
+~Tylko gdy są kolorowe#Kolor nie rozwiązuje tego problemu
+}
+
+::ENDO2_7_PAKIET_08::Czy 18 czerwonych i 8 niebieskich to 26 kart? {
+=Tak#Dodajemy sztuki tego samego rodzaju jednostki
+~Nie, to 18#Pominięto niebieskie
+~Nie, to 8#Pominięto czerwone
+}
+
+::ENDO2_7_PAKIET_09::Czy równe liczebności dwóch zapisów dowodzą tożsamości egzemplarzy? {
+=Nie, trzeba ustalić relację#Dwa zbiory mogą mieć tę samą liczebność
+~Tak, zawsze#Równość liczb nie zastępuje relacji
+~Tylko gdy etykieta jest otwarta#Otwarcie nie ustala tożsamości
+}
+
+::ENDO2_7_PAKIET_10::Czy sumować dwie listy które mogą opisywać ten sam zestaw? {
+=Nie bez wyjaśnienia relacji#Grozi powtórnym policzeniem
+~Tak, zawsze#Nie ustalono rozłączności
+~Tak i usunąć oryginały#Historia źródła powinna zostać zachowana
+}
+
+::ENDO2_7_PAKIET_11::Co odróżnia obliczenie warunkowe od stanu ustalonego? {
+=Jawne dodatkowe założenie#Warunek ogranicza model
+~Większa liczba cyfr#Precyzja zapisu nie jest warunkiem
+~Kolor etykiety#Kolor nie wyznacza prawdziwości
+}
+
+::ENDO2_7_PAKIET_12::Czy model kart jest instrukcją dawkowania? {
+=Nie, dotyczy wyłącznie papierowych relacji#W ćwiczeniu nie ma leków ani dawek
+~Tak, można go zastosować do leków#Nie wolno przenosić modelu na dawkowanie
+~Tak, do ustalania terapii#Nie jest to materiał terapeutyczny
+}
