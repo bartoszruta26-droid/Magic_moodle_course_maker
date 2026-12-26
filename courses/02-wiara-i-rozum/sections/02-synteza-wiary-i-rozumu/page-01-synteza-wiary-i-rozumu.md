@@ -147,10 +147,49 @@ Wybierz artykuł I, q. 1, a. 8 lub fragment księgi I, rozdziału 7–9 *Summa c
 
 Rubryka formacyjna (0–2 pkt za kryterium): lokalizacja źródła, rzetelne odtworzenie stanowiska, jasne przesłanki i wniosek, rozróżnienie metod argumentacji, rozpatrzenie uczciwego zarzutu i wyjaśnienie ograniczeń. Maksimum 10 pkt. Rubryka nie zastępuje zasad oceny całego kursu.
 
+## 9. Warsztat V: dwa sensy pytania o początek świata
+
+W praktyce dialogu istotne jest odróżnienie zależności istnienia od kolejności zdarzeń w czasie. Tomasz w *Summa Theologiae*, I, q. 45 [4], rozpatruje stworzenie, a w I, q. 46, a. 2 [5], pyta o możliwość demonstracji twierdzenia, że świat zaczął istnieć. W tym drugim artykule wskazuje, że czasowy początek świata jest poznawany na podstawie wiary, a nie wykazany koniecznym dowodem filozoficznym. Odczytanie tego stanowiska nie wymaga przyjęcia filozofii Tomasza jako własnej. Nie należy też przedstawiać średniowiecznej dyskusji jako gotowej teorii współczesnej kosmologii. Rozróżnienie zakresów pytania chroni zarówno filozofię, jak i badania empiryczne przed przypisywaniem im wniosków, których argumentacja nie uzasadnia.
+
+Otwórz dwa przekłady lub wersje językowe tego samego artykułu: [Corpus Thomisticum, I, q. 46, tekst łaciński](https://www.corpusthomisticum.org/sth1044.html) oraz [New Advent, q. 46, a. 2, przekład angielski](https://www.newadvent.org/summa/1046.htm). Ustal, czy odnalazłeś ten sam artykuł. W pierwszej rundzie zapisz problem: czy twierdzenie o początku świata w czasie można wykazać filozoficzną demonstracją? W drugiej rundzie odczytaj rozumowanie autora w odpowiedzi, a nie tylko zdanie z zarzutów. W trzeciej sprawdź, jakie praktyczne znaczenie ma jego przestroga przed przedstawianiem nieprzekonującej racji jako dowodu prawdy wiary.
+
+| Fikcyjna karta | Rodzaj twierdzenia | Co trzeba ustalić |
+|---|---|---|
+| T1. „Każda rzecz istniejąca w chwili t musiała mieć wcześniejszy moment nieistnienia” | Filozoficzne, ogólne | Czy przesłanka jest prawdziwa w zaproponowanym zakresie? |
+| T2. „Pomiar stanowi podstawę konkretnego modelu ewolucji Wszechświata” | Empiryczne i matematyczne | Jakie pomiary i założenia modelu podano? |
+| T3. „Świat zawdzięcza istnienie Bogu” | Twierdzenie metafizyczne i teologiczne, zależnie od uzasadnienia | Czy autor podaje argument filozoficzny, czy przesłankę objawioną? |
+| T4. „W q. 46, a. 2 Tomasz odróżnia rację wiary od demonstracji” | Historyczne i tekstowe | Czy odpowiedź w artykule potwierdza przypisanie? |
+| T5. „Skoro opisano początek pewnej fazy kosmicznej, wyjaśniono już ostateczną rację istnienia” | Przejście od twierdzenia empirycznego do metafizycznego | Jaką dodatkową przesłankę należałoby uzasadnić? |
+| T6. „Skoro określona racja metafizyczna jest kwestionowana, wszystkie modele fizyczne są błędne” | Nieuprawnione rozszerzenie | Czy kwestionowana przesłanka dotyczy w ogóle modeli empirycznych? |
+
+Po wykonaniu tabeli każda osoba wybiera jedną kartę i przygotowuje kontrargument przeciwko własnej pierwszej interpretacji. Nie chodzi o odrzucenie każdego rozumowania, tylko o sprawdzenie, czy nie zastąpiono jednej kwestii inną. Przy T1 należy zachować ostrożność: powszechnego zdania nie uzasadnia pojedynczy przykład rzeczy wytworzonej przez człowieka. Przy T2 nie wyciągamy wniosków o konkretnej teorii, której dowodów nie przeanalizowano. Przy T3 można rozróżniać zastosowanie argumentu filozoficznego od przyjęcia nauczania religijnego, nie sprowadzając całej filozofii do deklaracji wiary. Przy T5 i T6 należy nazwać brakujące połączenie między zakresami. To zadanie dotyczy argumentacji, nie ustalania aktualnych danych kosmologicznych.
+
+## 10. Warsztat VI: rozpoznanie błędnego koła, dwuznaczności i nadmiarowego wniosku
+
+Rozmowa może być logicznie problematyczna nawet wtedy, gdy jej uczestnicy używają poprawnych terminów specjalistycznych. Rozdaj trzy karty i poproś o zapisanie przesłanek w formie zdań możliwych do oceny. Każdy student ma oznaczyć, czy problem polega na powtórzeniu wniosku w przesłance, zmianie znaczenia terminu, czy twierdzeniu większej liczby rzeczy niż uzasadniono.
+
+1. „Stanowisko jest prawdziwe, ponieważ głosi prawdę, a wiemy, że głosi prawdę, ponieważ jest prawdziwe”. Przy takim zapisie nie otrzymujemy niezależnego uzasadnienia. Zaproponuj źródło oceny, które nie zakłada całego wniosku.
+2. „Uzasadniona racja jest przyczyną. Każda przyczyna musi być wcześniejsza w czasie. Zatem wszystkie racje są wcześniejszymi zdarzeniami”. W tym rozumowaniu rozumienie przyczyny mogło zmienić się między przesłankami. Ustal, czy chodzi o zasadę wyjaśniania, czy o konkretny rodzaj przyczynowości czasowej.
+3. „Jeden argument przeciw stanowisku X ma wadę. Zatem X jest prawdziwe i wszystkie pozostałe zarzuty są bezpodstawne”. Odpowiedź na pojedynczy zarzut nie rozstrzyga automatycznie pozostałych. Zmień wniosek na taki, który dotyczy właśnie przeanalizowanej trudności.
+
+Rozwiązanie ćwiczenia może polegać również na przyznaniu, że brakuje uzasadnionych przesłanek i nie ma jeszcze podstaw do formułowania szerszej tezy. Obserwator odnotowuje jedno konkretne nadmiarowe słowo, np. „wszystkie”, „zawsze” albo „koniecznie”, jeżeli właśnie ono zmienia zakres twierdzenia. Nie zastępuje jednak analizy automatycznym wykreślaniem słów. Niekiedy kwantyfikator jest uzasadniony, a problem leży gdzie indziej.
+
+## 11. Pracownia VII: autor, dzieło i reprezentacja wizualna
+
+**Grafika źródłowa:** [Saint Thomas Aquinas, włoskie dzieło z XV wieku](https://www.nga.gov/artworks/47241-saint-thomas-aquinas), National Gallery of Art. Katalog określa media dzieła jako wolne i należące do domeny publicznej. Weryfikacja 26.12.2026. **Opis alternatywny:** postać Tomasza trzymającego księgę, otoczona promieniami; przedstawienie zawiera inskrypcje dotyczące nauczania i mądrości. Zachowano odsyłacz do katalogu, nie pobierano ryciny.
+
+Uczestnik sporządza trzy krótkie notatki: co można zobaczyć na obrazie, co można ustalić z informacji muzeum i czego obraz nie dowodzi o konkretnym argumencie filozoficznym. Następnie wybiera jeden artykuł *Summy* i podaje jego lokalizację obok ryciny, zaznaczając, że nie pochodzi on z przedstawienia wizualnego. Zestawienie ma wartość dydaktyczną tylko wtedy, gdy odbiorca nie myli świadectwa kulturowej recepcji autora z tekstowym źródłem jego twierdzeń. Osoba korzystająca z czytnika ekranu wykonuje zadanie na podstawie opisu i danych katalogowych. Ocena dotyczy jakości rozróżnienia, nie umiejętności patrzenia na obraz.
+
+**Kontrola przekrojowa:** przygotuj cztery samodzielne odpowiedzi do kart T1–T6, jedną poprawioną wersję argumentu z pracowni VI i jedną kartę analizy źródła. Własny projekt H5P Single Choice Set może wykorzystać sześć decyzji z pracowni V i informację zwrotną według trzech typów błędu. Dotychczasowy tekst jest pełną wersją ćwiczenia bez interaktywnego odtwarzacza. Plik H5P i test importu pozostają do wykonania.
+
 ## Bibliografia
 
 1. Thomas de Aquino. *Summa contra Gentiles*. Liber I, cap. 3–9. [Corpus Thomisticum, tekst łaciński](https://www.corpusthomisticum.org/scg1001.html).
 2. Thomas Aquinas. *Summa Theologiae*. Prima Pars, q. 1, aa. 1 i 8. [New Advent, przekład angielski Fathers of the English Dominican Province](https://www.newadvent.org/summa/1001.htm).
 3. Jan Paweł II. *Fides et ratio*. 14 września 1998; nr 43–44, 53. [Watykan, tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
 
-Źródła sprawdzono 23 grudnia 2026 r. Warsztaty, dialog, karta i diagram stanowią autorskie materiały dydaktyczne. Tekst wymaga niezależnego przeglądu merytorycznego i kontroli wyświetlania w Moodle przed publikacją.
+4. Thomas Aquinas. *Summa Theologiae*, I, q. 45. [New Advent, przekład EN](https://www.newadvent.org/summa/1045.htm).
+5. Thomas de Aquino. *Summa Theologiae*, I, q. 46, a. 2. [Corpus Thomisticum, LA](https://www.corpusthomisticum.org/sth1044.html); [New Advent, EN](https://www.newadvent.org/summa/1046.htm).
+6. Italian 15th Century. [Saint Thomas Aquinas](https://www.nga.gov/artworks/47241-saint-thomas-aquinas). NGA, media domeny publicznej.
+
+Źródła pierwotne sprawdzono 23 i 26 grudnia 2026 r. Warsztaty, dialog, karta i diagram stanowią autorskie materiały dydaktyczne. Tekst wymaga niezależnego przeglądu merytorycznego i kontroli wyświetlania w Moodle przed publikacją.
