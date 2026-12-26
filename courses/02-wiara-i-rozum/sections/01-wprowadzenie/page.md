@@ -92,7 +92,7 @@ W parach przygotuj skrócone podsumowanie stanowiska drugiej osoby. Zapytaj, czy
 
 Przeczytaj [Fides et ratio, rozdział I oraz nr 34, 43 i 48](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html). Przygotuj krótkie porównanie czterech modeli z jednym przykładem, argumentem, kontrargumentem i zaznaczeniem granicy. Następnie przejdź do [książki wielostronicowej](book-01/chapters/01-historyczne-modele-wiary-i-rozumu.md), by pogłębić kontekst historyczny. 
 
-Kryteria: po 0–4 punkty za rozróżnienie typów twierdzeń, rzetelną analizę źródła, rozpoznanie rzeczywistego sporu, dobór uzasadnienia i szacunek dla rozmówców. Przypisanie niezweryfikowanego cytatu wymaga korekty. Projekt H5P będzie oparty na wyborze właściwego rodzaju twierdzenia oraz rozpoznaniu granic wnioskowania; w tej wersji nie utworzono pakietu.
+Kryteria: po 0–4 punkty za rozróżnienie typów twierdzeń, rzetelną analizę źródła, rozpoznanie rzeczywistego sporu, dobór uzasadnienia i szacunek dla rozmówców. Przypisanie niezweryfikowanego cytatu wymaga korekty. Ćwiczenie H5P dotyczące rozpoznania granic wnioskowania znajduje się w §12.
 
 
 ## 7. Pracownia D: argument, którego źródło nie rozstrzyga
@@ -134,7 +134,7 @@ Rycina jest ważnym świadectwem recepcji filozofii antycznej w sztuce renesansu
 
 Porównaj następnie oficjalny [katalog dokumentów Soboru Watykańskiego I](https://www.vatican.va/archive/hist_councils/i-vatican-council/index.htm), z którego można przejść do konstytucji *Dei Filius*, z encykliką *Fides et ratio*. Odczytaj datę, rodzaj dokumentu oraz zakres zagadnień, których dotyczy. Nie przedstawiaj konstytucji z 1870 roku jako komentarza do badań publikowanych w XXI wieku. Można wykorzystywać wnioski do współczesnego namysłu, pod warunkiem wyraźnego rozróżnienia tekstu źródłowego i własnego zastosowania.
 
-Przydatnym opracowaniem współczesnym jest [Stanford Encyclopedia of Philosophy, Evolutionary Approaches to Religion](https://plato.stanford.edu/entries/religion-evolutionary/), artykuł anglojęzyczny. Typologię Barboura przedstawiono tam jako jedno z narzędzi badania złożonych relacji, a nie klasyfikację obowiązującą wszystkie tradycje religijne i okresy historii. Materiał udostępniamy jako odsyłacz do strony, bez kopiowania treści i bez deklaracji otwartej licencji. Wypisz po jednym pytaniu, którego dana typologia pomaga dotknąć, oraz po jednym problemie, dla którego sama etykieta nie wystarcza do rozstrzygnięcia.
+Przydatnym opracowaniem współczesnym jest [Stanford Encyclopedia of Philosophy, Religion and Science](https://plato.stanford.edu/entries/religion-science/), artykuł anglojęzyczny. Typologię Barboura przedstawiono tam jako jedno z narzędzi badania złożonych relacji, a nie klasyfikację obowiązującą wszystkie tradycje religijne i okresy historii. Materiał udostępniamy jako odsyłacz do strony, bez kopiowania treści i bez deklaracji otwartej licencji. Wypisz po jednym pytaniu, którego dana typologia pomaga dotknąć, oraz po jednym problemie, dla którego sama etykieta nie wystarcza do rozstrzygnięcia.
 
 ## 10. Sześć rozszerzonych przypadków i klucz
 
@@ -159,6 +159,23 @@ W ostatnim kroku zaproponuj słuchaczom pytanie, które będzie można wspólnie
 
 [Quiz sekcji 01](quiz-01/questions.gift) zawiera rozszerzoną pulę pytań GIFT. Nowe karty utrwalają poprawność argumentacji, charakter świadectwa historycznego oraz wolność dialogu. Jest to tekstowy bank do przyszłego importu, nie gotowy plik H5P.
 
+
+## 12. Pracownia G: kontrola zakresu argumentu i ćwiczenie interaktywne
+
+[H5P – wierność argumentowi](h5p/mapa_kontroli_argumentu.h5p) (648983 B) zawiera klikaną infografikę, cztery ręcznie wybierane etapy kontroli, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i sześć pytań z informacją zwrotną. Animacja wyróżnia kolejne aspekty analizy; poniższa tabela stanowi alternatywę tekstową. Pakiet wymaga dostępności bibliotek podanych w manifeście; jego działanie w Moodle pozostaje do sprawdzenia.
+
+| Pole | Kontrola |
+| --- | --- |
+| Teza | Jakie pytanie rzeczywiście rozstrzygamy i w jakim sensie? |
+| Źródło | Jakie przesłanki i świadectwa przytoczono? |
+| Wniosek | Czy wynika z przesłanek, a jeśli tak, pod jakimi warunkami? |
+| Granica | Jakie zastrzeżenia, założenia i pytania pozostają otwarte? |
+
+Zadanie dla dwóch osób: pierwszy uczestnik analizuje §43 encykliki [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), drugi artykuł 8 pierwszej kwestii [Sumy teologicznej](https://www.newadvent.org/summa/1001.htm). Każdy odtwarza jedno rozróżnienie własnymi słowami. Następnie obie osoby wskazują różnicę między wypowiedzią doktrynalną i sposobem uzasadnienia filozoficznego, bez zakładania, że uzasadnienie jednej tezy pozwala rozstrzygnąć wszystkie problemy. W *Sumie* należy odróżnić zarzut od odpowiedzi autora. W encyklice zaś należy odczytać stanowisko dotyczące relacji wiary i rozumu w ramach jej celu i gatunku.
+
+Porównanie kończymy zaznaczeniem jednego twierdzenia wspólnego i jednego pytania, którego teksty wprost nie rozstrzygają. Prowadzący nie wymaga przyjęcia określonej wiary i nie ocenia osobistych przekonań. Przy zastrzeżeniach do interpretacji student wskazuje konkretne miejsce w źródle, a nie cechę rozmówcy. Karta jest zaliczona, jeżeli przesłanki można odnaleźć w tekście, wnioski mają odpowiedni zakres, a stanowisko drugiej osoby przedstawiono uczciwie.
+
+
 ## Źródła
 
 1. KKK [155–165, The Characteristics of Faith](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html).
@@ -172,4 +189,4 @@ W ostatnim kroku zaproponuj słuchaczom pytanie, które będzie można wspólnie
 8. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2.
 9. Rafael. [Szkoła ateńska, domena publiczna](https://commons.wikimedia.org/wiki/File:Escola_de_Atenas.jpg).
 
-Dostęp 26.12.2026. Usunięto niezweryfikowany cytat przypisany Akwinacie i uproszczone etykiety stanowisk; zachowano cztery modele oraz perspektywę tomistyczną. Materiał do niezależnej recenzji; rzeczywisty H5P i import Moodle pozostają otwarte.
+Dostęp 26.12.2026. Usunięto niezweryfikowany cytat przypisany Akwinacie i uproszczone etykiety stanowisk; zachowano cztery modele oraz perspektywę tomistyczną. Materiał do niezależnej recenzji; pakiet H5P zapisano, a test jego działania i import Moodle pozostają otwarte.
