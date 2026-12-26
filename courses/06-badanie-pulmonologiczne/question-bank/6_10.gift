@@ -1,0 +1,71 @@
+::PULM_6_10_U1::Dwa wydruki mają ten sam identyfikator zdarzenia i różne wersje. Co wolno zliczyć jako unikalne zdarzenie? {
+=Jedno zdarzenie#Wersja zmienia dokument, nie tożsamość zdarzenia.
+~Dwa niezależne zdarzenia#To dwa wydruki jednej tożsamości.
+~Dwie figury#Nie znamy dwóch różnych figur.
+}
+
+::PULM_6_10_U2::Figura B ma dwa unikalne wpisy X. Ile figur spełnia warunek co najmniej jednego X? {
+=Jedna#Warunek dotyczy figury, nie liczby wpisów.
+~Dwie#To licznik zdarzeń, nie figur.
+~Zero#Dostępna figura spełnia warunek.
+}
+
+::PULM_6_10_U3::Dwie figury mają X, trzy jawne N i jedna brak dokumentu. Jaki jest udział X w dostępnych aktach? {
+=2/5#Znanych jest pięć stanów.
+~2/6#To dolna granica pełnej paczki, nie udział dostępnych.
+~3/6#To górna granica pełnej paczki.
+}
+
+::PULM_6_10_U4::Dwie figury X z sześciu oczekiwanych, jedna nieznana. Jaki jest zakres logiczny? {
+=2/6 do 3/6#Brakujący stan może spełniać warunek albo nie.
+~Dokładnie 2/6#Nie znamy stanu szóstej figury.
+~Dokładnie 3/6#Nie ustalono X dla nieznanej figury.
+}
+
+::PULM_6_10_U5::Dwa pierwsze znaki X w dziesięciu figura-okresach. Jaka jest częstość? {
+=0,2 zdarzenia na figura-okres#Mianownik to odcinki czasu.
+~20 procent figur#Nie jest to bezwymiarowa proporcja.
+~2 zdarzenia na figurę#Czas nie został wyrażony liczbą figur.
+}
+
+::PULM_6_10_U6::Jeden odcinek obserwacji ma nieznaną długość. Jak opisać pełny mianownik czasu? {
+=Nie można jednoznacznie ustalić sumy#Można podać tylko udokumentowaną część.
+~Brak zastąpić zerem#Nieznane nie oznacza zera.
+~Brak zastąpić najdłuższym czasem#Nie ma podstaw do takiego przypisania.
+}
+
+::PULM_6_10_U7::Sześć kart z ośmiu oczekiwanych dotarło. Jakie jest pokrycie? {
+=75 procent#6/8 daje trzy czwarte.
+~100 procent#Brakuje dwóch kart.
+~50 procent#Połowa to cztery karty.
+}
+
+::PULM_6_10_U8::W sześciu otrzymanych kartach przewidziano po cztery pola; wypełniono 22. Jaka jest kompletność wewnętrzna? {
+=22/24#Mianownik to pola w otrzymanych kartach.
+~22/32#To inny wskaźnik odnoszący się do wszystkich oczekiwanych.
+~6/8#To pokrycie kart.
+}
+
+::PULM_6_10_U9::Wszystkie pola otrzymanych kart są pełne, ale część kart nie dotarła. Co wiadomo? {
+=Pełna kompletność wewnętrzna nie zapewnia pełnego pokrycia#To dwa odrębne wymiary.
+~Pokrycie musi być pełne#Nie otrzymano całego zbioru.
+~Brakujące karty mają stan N#Brak dokumentu nie określa stanu.
+}
+
+::PULM_6_10_U10::R1 liczy X, R2 liczy X i Y. Jaki warunek jest potrzebny do porównania? {
+=Ujednolicić regułę oraz zakres#Należy utrzymać tę samą definicję.
+~Porównać sam surowy procent#Wskaźniki odnoszą się do innych klas.
+~Wybrać większy licznik#Większy nie oznacza porównywalny.
+}
+
+::PULM_6_10_U11::M3 ma trzy X z dziewięciu dostępnych kart, oczekiwano dwunastu. Jaki opis jest uczciwy? {
+=3/9 w dostępnych kartach, niepewne trzy brakujące#To odpowiada dokumentowanemu zakresowi.
+~Dokładnie 3/12 dla wszystkich#To dolna granica, a nie pewny wynik.
+~Wszystkie trzy brakujące to X#Nie ustalono stanu brakujących kart.
+}
+
+::PULM_6_10_U12::Data aktualizacji wydruku jest późniejsza od okresu zdarzenia. Co oznacza? {
+=Odrębne momenty, które trzeba opisać#Czas informacji i czas zdarzenia mają różne znaczenie.
+~Zdarzenie na pewno nastąpiło w dacie aktualizacji#Aktualizacja nie dowodzi daty zdarzenia.
+~Wszystkie wcześniejsze wpisy są nowymi zdarzeniami#Wersja może dotyczyć tego samego zdarzenia.
+}
