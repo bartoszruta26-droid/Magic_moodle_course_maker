@@ -118,6 +118,61 @@ W modelowym rejestrze trzy prośby o wsparcie zostały przekazane, w dwóch uzys
 
 Na zakończenie kursant formułuje jedno zdanie o wyrażonej potrzebie, jedno o rzeczywistym stanie organizacji wsparcia i jedno o tym, czego nie ustalono. Praca odbywa się bez podawania danych pacjentów. Ocena dotyczy jakości komunikatu i rozróżnienia ról. Gdy możliwe jest pilne zagrożenie zdrowia, nie spowalniamy pomocy przez wypełnianie kart szkoleniowych.
 
+
+## 9. Pracownia E: dostępność wsparcia przy zmiennych możliwościach osoby chorej
+
+O umocnieniu można rozmawiać nie tylko z osobą, która może samodzielnie opisać wszystkie swoje potrzeby. Trudności słuchowe, zmęczenie, ograniczona sprawność ruchowa lub różnice językowe mogą utrudnić skorzystanie z proponowanego wsparcia. Nie należy jednak utożsamiać tych trudności z brakiem chęci do rozmowy ani z niezdolnością do dokonania wyboru. W ćwiczeniu sprawdzamy, czy forma komunikacji została dostosowana do osoby, a nie czy osoba spełnia oczekiwania prowadzącego.
+
+### Dobór formy obecności
+
+Prowadzący daje uczestnikom cztery neutralne, fikcyjne opisy. Każdy student przygotowuje dwie możliwe formy obecności oraz sposób sprawdzenia, czy osoba rzeczywiście chce z nich skorzystać. Jedna możliwość powinna wymagać niewielkiego wysiłku komunikacyjnego. Zadanie nie polega na ocenianiu zdolności decyzyjnej chorego ani na prowadzeniu badania medycznego.
+
+| Karta | Warunki | Rozwiązanie modelowe |
+|---|---|---|
+| U13 | Osoba zgłasza znaczne zmęczenie i nie chce długiej rozmowy. | Zaproponować krótką lub późniejszą obecność; uszanować rezygnację. |
+| U14 | Osoba z trudnością słyszy w hałaśliwym miejscu. | Ustalić preferowany sposób porozumienia i, gdy to możliwe, spokojniejsze warunki. |
+| U15 | Osoba korzysta z komunikacji wspomagającej. | Dać czas na odpowiedź; nie zastępować jej wypowiedzi cudzym domysłem. |
+| U16 | Osoba nie rozumie języka prowadzącego. | Skorzystać z właściwej pomocy językowej zgodnie z zasadami placówki, bez wymuszania rozmowy. |
+
+W U14 obecność bliskiej osoby może być mile widziana, ale nie jest automatycznie wymagana. W U15 brak natychmiastowej reakcji nie oznacza zgody. Jeżeli w rzeczywistej sytuacji nie można ustalić życzenia osoby, należy korzystać z właściwych procedur i wskazań osób odpowiedzialnych, a nie przyjmować dowolnej decyzji na jej miejsce. Nie odgrywamy kontaktu sakramentalnego i nie sprawdzamy przez symulację, czy osoba spełnia warunki przyjęcia sakramentu.
+
+### Analiza dostępności w planie wspólnoty
+
+W fikcyjnym planie spotkań przewidziano wyłącznie godzinne wizyty, ustalone z góry przez organizatora. Przygotuj plan alternatywny uwzględniający krótkie wizyty, zmianę terminu, możliwość rezygnacji i neutralną formę pomocy dla osób, które nie chcą praktyk religijnych. Nie doliczamy wizyt niezrealizowanych do liczby wykonanych tylko dlatego, że znalazły się w planie. Jeżeli dostępność zespołu nie pozwala spełnić wszystkich próśb, rzetelnie zapisujemy ograniczenie i właściwą ścieżkę dalszego kontaktu.
+
+Przykład pełnego zapisu: „Osoba prosiła o możliwość krótkiej rozmowy, ale termin nie został potwierdzony. Nie oczekuje przekazywania szczegółów osobistych. Za ustalenie możliwości rozmowy odpowiada wskazany pracownik”. W zapisie nie trzeba podawać oceny siły wiary, emocji ani prywatnych informacji o zdrowiu, które nie są konieczne do wykonania uzgodnionego kroku.
+
+## 10. Pracownia F: pomoc bliskim bez przejmowania głosu chorego
+
+Bliscy osoby chorej mogą przeżywać znaczne zmęczenie, niepewność i trudności w organizacji codzienności. Towarzyszenie im nie powinno oznaczać, że ich prośby automatycznie uznaje się za prośby chorego. Wspólnota może pomagać zarówno choremu, jak i bliskim, lecz należy odróżniać potrzeby tych osób. Nie zakładamy, że rodzina jest zgodna co do wszystkich praktyk religijnych, ani nie przypisujemy konkretnej osobie obowiązku przyjęcia posługi na podstawie oczekiwań rodziny.
+
+### Rozdziel trzy głosy w opisie
+
+| Karta | Wypowiedź fikcyjna | Co należy zapisać osobno |
+|---|---|---|
+| U17 | Bliski prosi o rozmowę z duszpasterzem dla siebie. | To prośba bliskiego, nie potwierdzona prośba chorego. |
+| U18 | Chory chce odpocząć, a bliski prosi o kolejną wizytę w tym samym czasie. | Własne życzenie chorego i odrębna potrzeba bliskiego; uzgodnić alternatywę. |
+| U19 | Bliski obawia się utraty nadziei. | Uznana obawa i dobrowolny wariant wsparcia; bez obietnicy wyzdrowienia. |
+| U20 | Organizator otrzymuje prośbę o ujawnienie szczegółów choroby grupie modlitewnej. | Nie upubliczniać danych bez właściwej podstawy; zaoferować neutralny sposób intencji. |
+| U21 | Dwie osoby bliskie przedstawiają sprzeczne relacje o życzeniu chorego. | Oznaczyć źródła i rozbieżność; nie rozstrzygać przez domysł. |
+| U22 | Chory wcześniej prosił o obecność, lecz obecnie chce ją zakończyć. | Zaktualizować ustalenie z poszanowaniem bieżącej decyzji. |
+
+Uczestnik odróżnia rolę chorego, bliskiego i organizatora w każdej karcie. Formułuje krótką odpowiedź, która nie przyznaje sobie prawa rozstrzygnięcia stanu duchowego żadnej z osób. W U20 poprawna odpowiedź może odnosić się do ogólnej intencji bez wskazywania imienia, diagnozy czy historii choroby; nie należy jednak sugerować, że sama zmiana imienia zawsze usuwa ryzyko identyfikacji. W U21 nie prowadzi się samodzielnej mediacji w celu wymuszenia wspólnej deklaracji.
+
+### Porównanie pomocy deklarowanej i rzeczywiście uzgodnionej
+
+Grupa studentów analizuje neutralny scenariusz, w którym organizator deklaruje cztery możliwości wsparcia. Jedna osoba wyraziła życzenie rozmowy, druga poprosiła o informację, trzecia nie chce kontaktu, a czwarta nie podjęła jeszcze decyzji. Napisz cztery krótkie zdania określające stan każdej sprawy. Nie opisuj wszystkich jako „objętych wizytą duszpasterską”. Prawidłowy rejestr odróżnia propozycję, zgodę na konkretną czynność, brak decyzji i odmowę. Odmowa nie jest wskaźnikiem niepowodzenia łaski ani powodem do dalszego nacisku.
+
+W chrześcijańskiej perspektywie troska o chorego może być wyrażana w małych czynnościach, których wartość nie zależy od odnotowania spektakularnego efektu. Porównaj [KKK 1532](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html) [7] ze źródłem dotyczącym prawa pacjenta do opieki duszpasterskiej [4,6]. W pierwszym odczytujemy nauczanie Kościoła o skutkach sakramentu. W drugim rozpoznajemy warunki realizacji określonego prawa. Oba źródła odnoszą się do innych porządków; nie używamy ich jako zamienników. Czynności sakramentalne pozostają w kompetencjach właściwego szafarza, a planowanie organizacyjne nie zastępuje odpowiedniej opieki zdrowotnej.
+
+
+
+### Miniwarsztat: poprawa sprawozdania z pomocy
+
+Przeczytaj trzy fikcyjne zdania: „Wszyscy chorzy otrzymali pociechę”; „Spotkanie przeprowadzono, ponieważ wpisano je do harmonogramu”; „Osoba odmówiła, dlatego nie jest już zainteresowana wsparciem”. Każde zawiera inny błąd. Pierwsze przypisuje stan wewnętrzny bez odpowiednich danych. Drugie myli plan z wykonaniem. Trzecie rozciąga odmowę jednej czynności na wszystkie przyszłe możliwości, chociaż osoba może zmienić decyzję lub skorzystać z innej formy pomocy. Zastąp je zdaniami odnoszącymi się do obserwowalnych faktów: „Przekazano informację czterem osobom, które o nią prosiły”; „Termin zaplanowano, nie potwierdzono realizacji”; „Osoba odmówiła tej wizyty; jej decyzję przyjęto”. Wskaż, czy każde zdanie wymaga dodatkowego sprawdzenia.
+
+Po zakończeniu recenzji kursant zapisuje jeden konkretny sposób poprawy dostępności planowanego wsparcia, a także jedną granicę, której nie przekroczy. Nie zapisuje prywatnych przeżyć uczestników. Rubryka ocenia rozdzielenie faktu i interpretacji, a nie stopień religijności ani oczekiwany wygląd osoby chorej.
+
 ## Źródła
 
 1. KKK 1520–1523. [Effects of the Celebration of This Sacrament](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), EN.
@@ -127,5 +182,7 @@ Na zakończenie kursant formułuje jedno zdanie o wyrażonej potrzebie, jedno o 
 
 5. World Health Organization. [Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care), EN; publiczny odsyłacz do zakresu pojęcia.
 6. Rzecznik Praw Pacjenta. [Prawo do opieki duszpasterskiej](https://www.gov.pl/web/rpp/prawo-do-opieki-duszpasterskiej), PL, organizacja i prywatność.
+
+7. KKK 1532. [In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), EN; podsumowanie skutków sakramentu.
 
 Źródła zweryfikowano 26.12.2026. Szkic do recenzji, nie publikowano i nie importowano do Moodle.
