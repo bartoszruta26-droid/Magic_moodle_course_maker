@@ -1,52 +1,85 @@
 # 1.1.4. Ochrona przeciwpożarowa
 
-*Rozdział szczegółowy (podrozdział) tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty*
+*Rozdział szczegółowy tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty*
+
+> Materiał dydaktyczny do recenzji BHP i przeciwpożarowej. Ćwiczenia odbywają się na planach, fikcyjnych komunikatach i pustym stanowisku. Nie wytwarzamy ognia ani dymu, nie uruchamiamy alarmu w rzeczywistym obiekcie, nie odcinamy instalacji i nie ćwiczymy ręcznego przenoszenia osób. Rozdział nie zastępuje instrukcji obiektu ani szkolenia przez właściwe osoby. Ukończenie kursu nie stanowi uzyskania kwalifikacji państwowej MED.10.
 
 ## Dlaczego to ważne
 
-Ochrona przeciwpożarowa opiera się na zasadzie wzajemności: technika (drogi ewakuacyjne, oznakowanie, podręczny sprzęt gaśniczy — kontrola gaśnic co 12 miesięcy, hydrantów wewnętrznych raz w roku; przeglądy instalacji z protokołem) i organizacja (instrukcja bezpieczeństwa pożarowego, wyznaczenie osób do zwalczania pożaru i ewakuacji, szkolenie pracowników w dniu zatrudnienia i następnie co 2 lata). Plan ewakuacji gabinetu musi uwzględniać osoby leżące na stole masażnym: priorytetem jest ewakuacja ludzi, potem mienia; punkt zbiórki weryfikowany listą obecności.
+Gabinet masażu jest miejscem, w którym osoba korzystająca z usługi może pozostawać w pozycji leżącej, z ograniczoną zdolnością poruszania się lub ze sprzętem utrudniającym natychmiastowe opuszczenie pomieszczenia. Zapewnienie bezpieczeństwa nie polega więc wyłącznie na posiadaniu gaśnicy. Obejmuje właściwą organizację dróg ewakuacyjnych, wyposażenia ochronnego i reakcji personelu, znajomość lokalnych zasad oraz uwzględnienie różnorodnych potrzeb klientów. Życie i zdrowie ludzi mają pierwszeństwo przed ochroną wyposażenia oraz dokumentów.
 
-## Istota zagadnienia — ujęcie systematyczne
+Komenda Główna PSP [1–2] podkreśla potrzebę zapoznania się z przebiegiem dróg i wyjść oraz zasadami danego budynku. W rzeczywistym zagrożeniu alarmuje się osoby znajdujące się w niebezpieczeństwie, uruchamia właściwą procedurę, uzyskuje pilną pomoc i ewakuuje się bezpieczną drogą. W Polsce numer alarmowy to 112. Nie wchodzi się do zadymionej lub objętej ogniem strefy, nie ryzykuje zdrowiem dla mienia i nie wraca po rzeczy na własną rękę. Wszelkie działania dostosowuje się do sytuacji i poleceń służb.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## 1. Ramy prawne i rozdzielenie rodzajów kontroli
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+Rozporządzenie dotyczące ochrony przeciwpożarowej budynków, według tekstu jednolitego ogłoszonego w Dz.U. 2023 poz. 822, obejmuje m.in. wymagania dla urządzeń przeciwpożarowych, gaśnic, ewakuacji i instrukcji bezpieczeństwa pożarowego [3]. Należy korzystać z aktu wraz z obowiązującymi nowelizacjami, w tym z 2024 i 2026 r. [4–5]. Nie przesądzamy w tej lekcji, które szczegółowe wymagania mają zastosowanie do konkretnego gabinetu bez poznania jego klasyfikacji, budynku, sposobu użytkowania i zakresu odpowiedzialności.
 
-## Metodyka postępowania — krok po kroku
+W tekście jednolitym §3 ust. 3 rozróżnia terminy wynikające z wymagań producenta urządzeń i gaśnic oraz dolną granicę częstotliwości przeglądów (co najmniej corocznie). §6 ust. 7 odnosi się do okresowej aktualizacji instrukcji bezpieczeństwa pożarowego, jeżeli jest wymagana, i do zmian wpływających na bezpieczeństwo. §17 opisuje praktyczne sprawdzanie organizacji ewakuacji dla określonych obiektów. Nie zamieniaj tych trzech odmiennych zagadnień w jeden uniwersalny cykl szkolenia pracownika. Nie utrzymuj automatycznie, że każdy gabinet musi mieć identyczną instrukcję, hydrant lub taki sam harmonogram prób. Bieżące zastosowanie reguł sprawdza właściciel lub zarządca z osobą mającą odpowiednie kwalifikacje.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+| Dokument lub działanie | Co sprawdza pracownik w ramach swojej roli | Czego nie rozstrzyga |
+|---|---|---|
+| Oznaczenia i plan ewakuacji | Czy zna drogę i zasady, do których został przygotowany. | Projektu i zgodności technicznej całego budynku. |
+| Przegląd gaśnic | Czy jest odpowiedni zapis i dostęp do urządzenia; zgłasza nieprawidłowości. | Samodzielnego badania sprawności lub konserwacji. |
+| Instrukcja obiektu | Czy zna obowiązujący dokument i jego zakres. | Czy każdy lokal ma identyczny obowiązek formalny. |
+| Szkolenie personelu | Czy osoba została przygotowana do właściwej roli i reakcji. | Nie zastępuje specjalistycznego szkolenia tym rozdziałem. |
+| Próba ewakuacji | Czy zorganizowano ją zgodnie z wymogami dla danego obiektu. | Nie przeprowadza jej kursant bez uzgodnienia z odpowiedzialnymi osobami. |
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 2. Pracownia A: mapa pustego gabinetu
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Prowadzący przygotowuje plan fikcyjnego stanowiska o dwóch pomieszczeniach i wyjściach oznaczonych literami. Uczestnik odszukuje przewidziane drogi wyjścia, punkt zbiórki, miejsce zgłoszenia zagrożenia i urządzenia przeciwpożarowe. Nie projektuje rzeczywistych dróg ewakuacyjnych, nie usuwa znaków i nie ingeruje w instalacje. Jeśli na planie nie podano bezpiecznej drogi alternatywnej, nie rysuje jej przez negatywnie ocenioną strefę; wpisuje „nie ustalono” i zadaje pytanie odpowiedzialnej osobie.
 
-## Najczęstsze błędy początkujących
+**Grafika źródłowa:** [ISO 7010 E001.svg, Wikimedia Commons, domena publiczna](https://commons.wikimedia.org/wiki/File:ISO_7010_E001.svg) [6]. Opis alternatywny: zielony znak informacyjny wyjścia ewakuacyjnego z białym symbolem biegnącej osoby przy otworze drzwiowym. Jest to materiał poglądowy do rozpoznawania symbolu, nie projekt oznakowania obiektu. Znak w konkretnej placówce musi być dobrany do właściwych wymagań i rzeczywistych tras. Nie kopiowano grafiki.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+| Karta | Problem na fikcyjnym planie | Właściwe działanie szkolne |
+|---|---|---|
+| E1 | W korytarzu zaznaczono składowanie pudeł. | Zgłosić ograniczenie przejścia i potrzebę właściwego uporządkowania. |
+| E2 | Strzałka na planie wydaje się prowadzić ku nieopisanemu pomieszczeniu. | Nie zgadywać przebiegu; sprawdzić właściwy plan i oznaczenia. |
+| E3 | W kartce nie wskazano miejsca zbiórki. | Oznaczyć brak; ustalić właściwą informację przed rozpoczęciem pracy w obiekcie. |
+| E4 | Przy gaśnicy ustawiono regał utrudniający dostęp. | Wskazać problem i przekazać odpowiedzialnej osobie. |
+| E5 | Dokumentacja zawiera stare rozmieszczenie stanowisk. | Sprawdzić aktualność i potrzebę ponownej oceny przy zmianie warunków. |
+| E6 | Gabinet przewiduje przyjmowanie osób z ograniczoną mobilnością, plan o tym nie wspomina. | Zgłosić potrzebę właściwego przygotowania organizacyjnego; nie improwizować transferu. |
 
-## Pytania utrwalające
+Uczestnik wskazuje problem, miejsce jego stwierdzenia, osobę odpowiedzialną i sposób potwierdzenia korekty. Nie obciąża rzeczywistego sprzętu w celu sprawdzenia jego nośności, nie uruchamia urządzeń ochronnych i nie prowadzi szkolnej kontroli z udziałem pacjentów.
 
-1. Omów mechanizmy leżące u podstaw: Ochrona przeciwpożarowa. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 3. Pracownia B: informacja alarmowa i bezpieczeństwo osoby
 
-## Słowniczek minimalny
+W ćwiczeniu jedna osoba odgrywa pracownika, druga odbiorcę komunikatu, a trzecia sprawdza, czy najważniejsze dane zostały przekazane. Nie dzwoni się do rzeczywistych służb. Prowadzący przygotowuje umowny adres i fikcyjne zdarzenie. Przekaz ma zawierać miejsce, rodzaj zauważonego zagrożenia, potrzebę pomocy ludziom i dostępne informacje o ograniczeniu możliwości ewakuacji. W rzeczywistej sytuacji należy odpowiadać na pytania dyspozytora, zapewniając równocześnie własne bezpieczeństwo [1].
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+```mermaid
+flowchart TD
+ A["Zauważono zagrożenie"] --> B["Przerwij planową czynność i alarmuj"]
+ B --> C["Właściwa pomoc i bezpieczna ewakuacja"]
+ C --> D["Przekaż miejsce i potrzeby osób"]
+ D --> E["Potwierdź dostępne informacje w miejscu bezpiecznym"]
+ E --> F["Nie wracaj na własną rękę"]
+```
+
+Opis tekstowy: priorytetem jest przerwanie rutynowej pracy, alarmowanie, odpowiednia pomoc i ewakuacja zgodna z sytuacją. Informacje o miejscu i osobach wymagających wsparcia przekazuje się właściwym odbiorcom. Nie wraca się do strefy zagrożenia dla mienia. Jeżeli droga jest niedostępna, stosuje się lokalną procedurę i polecenia służb, nie przechodzi samodzielnie przez dym.
+
+Fikcyjna karta: w gabinecie jest osoba, która wymaga pomocy w poruszaniu się. Pracownik ma wskazać dyspozytorowi jej miejsce oraz potrzeby, a także przekazać informację odpowiedzialnym osobom w obiekcie. Nie opóźnia alarmowania do czasu zorganizowania własnego transferu; nie wykonuje nieprzećwiczonych chwytów na rzeczywistym człowieku. Organizacja ewakuacji osób o szczególnych potrzebach wymaga przygotowania planu przed zdarzeniem.
+
+## 4. Pracownia C: dokumentacja i ocena wykonanych działań
+
+W fikcyjnym audycie przygotowano pięć pozycji do sprawdzenia. Trzy mają potwierdzony zapis korekty, jedna oczekuje na ocenę zarządcy, a ostatniej nie zbadano. Udział potwierdzonych korekt względem listy wynosi 3/5 = 60%. Wskaźnik nie jest oceną poziomu bezpieczeństwa budynku. Jedna niezakończona sprawa może mieć zasadnicze znaczenie niezależnie od wyniku procentowego. Brak zapisu kontroli nie jest wynikiem prawidłowym.
+
+Zapis karty obejmuje datę, miejsce, konkretną obserwację, osobę odpowiedzialną za korektę, faktyczny status realizacji i warunek dalszego sprawdzenia. Odróżniamy „zgłoszono problem”, „zlecono usunięcie” oraz „potwierdzono poprawkę”. Przy stwierdzeniu rzeczywistego zagrożenia korzystamy z właściwej procedury i uprawnionych osób, nie odkładamy reakcji do kolejnego audytu.
+
+**Materiały dodatkowe:** [PSP – Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja), PL, zawiera także publiczne materiały filmowe dotyczące ewakuacji i dróg pożarowych. W ćwiczeniu przeczytaj właściwy opis oraz wskaż, w którym momencie nie należy wracać do obiektu. Nie potwierdzono warunków reprodukcji nagrań, nie pobierano kopii.
+
+## 5. Sprawdzenie zrozumienia
+
+Przygotuj mapę fikcyjnego gabinetu, jeden komunikat alarmowy, kartę problemu i rachunek realizacji poprawek. Oceniane są: rozpoznanie zagrożenia, właściwa kolejność priorytetów, rozróżnienie uprawnień, poprawność informacji oraz odnotowanie faktycznego stanu. Pominięcie alarmowania, wejście do zadymionej strefy albo ryzykowne przenoszenie człowieka stanowią błędy krytyczne. Nie zalicza się zadania do prowadzenia realnej ewakuacji przez samodzielną osobę bez właściwego przygotowania.
+
+## Źródła
+
+1. Komenda Główna PSP. [Bezpieczna ewakuacja](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja), PL.
+2. Komenda Główna PSP. [Zasady bezpiecznej ewakuacji](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja-), PL.
+3. Polska. [Dz.U. 2023 poz. 822, tekst jednolity rozporządzenia MSWiA](https://eli.gov.pl/eli/DU/2023/822/ogl); §3, §6, §17, wraz z aktami zmieniającymi.
+4. Polska. [Dz.U. 2024 poz. 1716, rozporządzenie zmieniające](https://eli.gov.pl/eli/DU/2024/1716/ogl).
+5. Polska. [Dz.U. 2026 poz. 1276, rozporządzenie zmieniające](https://eli.gov.pl/eli/DU/2026/1276/ogl); potwierdzono istnienie aktu, pełne brzmienie i zastosowanie wymaga odrębnej kontroli.
+6. Wikimedia Commons. [ISO 7010 E001.svg](https://commons.wikimedia.org/wiki/File:ISO_7010_E001.svg), domena publiczna, odsyłacz poglądowy. Źródła sprawdzono 26.12.2026.
+
+**H5P:** projekt ćwiczeń tekstowych; pakiet binarny i import Moodle pozostają do wykonania.
 
 ---
 
