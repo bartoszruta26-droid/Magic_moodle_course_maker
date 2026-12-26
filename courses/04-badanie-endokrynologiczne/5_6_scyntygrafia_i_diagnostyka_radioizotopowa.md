@@ -737,6 +737,112 @@ Każde zdarzenie należy zgłosić zgodnie z procedurą, udokumentować i przeka
 
 Rozdzielczość scyntygrafii jest zwykle niższa niż w TK i MRI. Małe zmiany mogą być niewidoczne, a dwa blisko położone ogniska mogą zlewać się w jeden obszar aktywności. Zjawisko częściowej objętości może powodować zaniżenie sygnału w małych strukturach.
 
+#### 11.1.1. 🔍 Rozdzielczość i agregacja przestrzenna: pracownia utraconego szczegółu
+
+W obrazowaniu czynnościowym ograniczenie rozdzielczości ma zasadnicze znaczenie dla pytania, czy można odróżnić sąsiadujące obszary. IAEA omawia rozdzielczość przestrzenną w kategoriach możliwości rozróżnienia dwóch blisko położonych źródeł oraz wyjaśnia, że skończona rozdzielczość wpływa na reprezentację drobnych struktur [R1]. W rzeczywistym obrazowaniu zależności są bardziej złożone niż sprowadzenie obrazu do większych pikseli: dotyczą m.in. odpowiedzi przestrzennej systemu, szumu, reprezentacji i przetwarzania danych. Sam fakt, że w jakimś polu widoczne jest skupienie sygnału, nie przesądza o liczbie struktur źródłowych.
+
+Rozdział poświęcony scyntygrafii w endokrynologii wymaga zrozumienia tej różnicy, zanim student zacznie omawiać ograniczenia opisów tarczycy, przytarczyc czy obrazowania receptorowego. Ta pracownia jest jednak całkowicie abstrakcyjna. Nie modeluje fizycznego detektora, promieniowania, geometrii medycznej, radiofarmaceutyku ani rzeczywistego przetwarzania obrazu. Posługujemy się żetonami na papierowych planszach. Ich liczby nie są aktywnością, dawką, wynikami badań lub danymi osób. Nie używamy urządzeń, źródeł biologicznych ani sprzętu pomiarowego; nie proponujemy jakichkolwiek ustawień, modyfikacji aparatury lub decyzji diagnostycznych. Celem jest zrozumienie, dlaczego upraszczająca reprezentacja może utracić informację i dlaczego nie wolno dopowiadać szczegółów tylko na podstawie sum.
+
+Po zajęciach uczestnik rozróżnia liczbę zajętych pól od łącznej liczby żetonów, tworzy prosty model agregacji, podaje więcej niż jedno rozwiązanie odwrotne dla identycznego zgrubnego obrazu, sprawdza skutki innego podziału tej samej planszy i odróżnia zwiększenie wymiarów wydruku od odzyskania detalu. Umie też formułować zdanie o ograniczeniu reprezentacji, nie przekształcając go w twierdzenie o nieobecności lub obecności rzeczywistej zmiany chorobowej.
+
+Czas 145 minut: 20 wprowadzenie, 30 pracownia A, 25 pracownia B, 25 pracownia C, 25 pracownia D, 20 samodzielny test i omówienie. Praktyka obejmuje 105 minut. Materiały: papier, długopis, dowolne nieaktywne żetony z papieru albo same liczby, linijka wyłącznie do narysowania kratownicy na kartce. Można wykonać wszystkie rachunki bez kolorów i bez rysowania; dublowanie danych w tabeli zapewnia równoważny materiał tekstowy.
+
+### Teoria i definicje modelu
+
+Zdefiniujmy planszę jako cztery sąsiadujące kratki, każda ma nieujemną całkowitą liczbę żetonów x1, x2, x3, x4. Funkcja agregacji bierze sumy sąsiednich par: Y1 = x1+x2 i Y2 = x3+x4. Liczba kratek o dodatniej liczbie żetonów określana będzie jako O; liczba dodatnich sum par jako B; suma wszystkich żetonów jako S. S = Y1+Y2, ale O nie jest na ogół równa B. W szczególności funkcja może przypisać tę samą parę sum wielu odmiennym planszom. Matematycznie oznacza to, że nie jest różnowartościowa. Odtworzenie oryginału z samych sum nie jest jednoznaczne, nawet jeśli same sumy zapisano bez błędu.
+
+| Pojęcie | Definicja na kartce | Ograniczenie wniosku |
+|---|---|---|
+| Pole elementarne | jedna z kratek planszy pierwotnej | nie jest pikselem rzeczywistej akwizycji |
+| Blok agregacji | para kratek z jawnym przypisaniem | liczba bloków nie jest liczbą struktur |
+| Suma S | liczba wszystkich żetonów | nie określa ich położenia |
+| O | liczba kratek zajętych przez żetony | nie określa liczby odrębnych obszarów sąsiednich |
+| B | liczba niepustych bloków | nie wyznacza O bez dodatkowych założeń |
+| Odtworzenie | wybór możliwej planszy o danych sumach | nie jest dowodem wyboru prawdziwej planszy |
+
+Warto rozróżnić trzy pytania. Pierwsze: ile informacji o ilości udało się zachować? Drugie: ile wiadomo o rozkładzie przestrzennym? Trzecie: czy obserwacja odpowiada konkretnemu źródłu? Liczby S, O, B mogą być przydatne do zilustrowania odpowiedzi na pierwsze i drugie pytanie, lecz trzeciego nie rozstrzygają nawet w prostym modelu, jeśli nie określono znaczenia każdego żetonu. Żeton nie ma tożsamości biologicznej. Dwie kartki zawierające ten sam wzór mogą reprezentować zupełnie inne abstrakcyjne sytuacje.
+
+### 🧮 Pracownia A. To samo S, inne rozkłady
+
+| Plansza | x1 | x2 | x3 | x4 | Y1 | Y2 | S | O |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| A | 6 | 0 | 0 | 4 | 6 | 4 | 10 | 2 |
+| B | 3 | 3 | 2 | 2 | 6 | 4 | 10 | 4 |
+| C | 0 | 6 | 4 | 0 | 6 | 4 | 10 | 2 |
+| D | 5 | 1 | 0 | 4 | 6 | 4 | 10 | 3 |
+
+**Rozwiązany przykład.** Wszystkie cztery plansze dają tę samą obserwację (6,4). Łącznie każda zawiera dziesięć żetonów. W każdej dwa bloki są zajęte, czyli B=2. Jednak liczba zajętych kratek zmienia się od dwóch do czterech. Plansze A i C mają tę samą S i O, ale inne lokalizacje: A zajmuje krańcowe kratki x1 i x4, C zajmuje środkowe kratki x2 i x3. W A zajęte kratki nie sąsiadują ze sobą, podczas gdy w C sąsiadują. Gdy ktoś patrzy wyłącznie na Y, nie może ich rozróżnić. Jeśli ma zaś dodatkowo O=2, wciąż nie może rozróżnić A od C. Jedno dodatkowe podsumowanie ogranicza możliwości, ale niekoniecznie zapewnia unikalne odtworzenie.
+
+**Zadanie 1.** Narysuj dokładnie dwie inne plansze dające (6,4), których nie ma w tabeli. Jedna powinna mieć trzy zajęte kratki, druga cztery. Porównaj ich sumy i położenia. Napisz jedno zdanie, które będzie prawdziwe dla wszystkich plansz o takiej parze sum i jedno zdanie pasujące tylko do niektórych. Czy z (6,4) wynika, że x1 jest zajęte? Czy wynika, że żetony występują w każdym z dwóch bloków? Wyjaśnij różnicę w sile tych stwierdzeń.
+
+**Zadanie 2.** Wyznacz liczbę wszystkich nieujemnych całkowitych rozkładów dla x1+x2=6 i x3+x4=4, przy założeniu, że nie ma dodatkowych ograniczeń. Zamiast wypisywać wszystkie plansze, wymień możliwe wartości pierwszej kratki w każdej parze i wykaż, że partner jest wtedy wyznaczony jednoznacznie. Połącz obie liczby możliwości. Następnie ustal, ile rozkładów ma O=2, ile O=3, a ile O=4. Upewnij się, że te liczby sumują się do całkowitej liczby plansz.
+
+**Klucz.** Dopuszczalne dodatkowe przykłady to (2,4,0,4) z O=3 i (1,5,1,3) z O=4. S=10 i Y=(6,4) zawsze. Każdy blok ma co najmniej jedną zajętą kratkę, lecz x1 może być pusta, jak w C. Dla pierwszej pary x1 przyjmuje 0,1,2,3,4,5,6, czyli siedem możliwości, druga x3 od 0 do 4, czyli pięć. Iloczyn 7×5=35 plansz. O=2 oznacza po jednej zajętej kratce w każdym bloku: 2×2=4. O=3 oznacza jedną parę wypełnioną w dwóch kratkach i drugą w jednej: 5×2 + 2×3=16. O=4: 5×3=15. Razem 4+16+15=35. Nie są to prawdopodobieństwa: nie ustalono żadnego rozkładu losowania plansz. Samo policzenie możliwości nie uzasadnia, że wszystkie są jednakowo prawdopodobne. Nie można zatem wnioskować, która jest „najbardziej typowa”.
+
+### 🔀 Pracownia B. Inny podział tej samej planszy
+
+Teraz mamy dwa abstrakcyjne wydruki tej samej planszy, z jednoznacznie zgodnymi etykietami x1–x4. Nie chodzi o dwa rzeczywiste badania obrazowe. Pierwszy zapis daje poprzednie sumy par (6,4). Drugi zachowuje osobno krańce i sumę środka: (x1, x2+x3, x4). W poniższej tabeli przyjrzyj się, jak identyczna obserwacja z pierwszego podziału daje odmienne obserwacje z drugiego.
+
+| Plansza | Pierwszy podział: Y1,Y2 | Drugi podział: Z1,Z2,Z3 |
+|---|---|---|
+| A = (6,0,0,4) | 6,4 | 6,0,4 |
+| B = (3,3,2,2) | 6,4 | 3,5,2 |
+| C = (0,6,4,0) | 6,4 | 0,10,0 |
+| D = (5,1,0,4) | 6,4 | 5,1,4 |
+
+Prowadzący zakrywa kolumnę z planszą pierwotną. Uczestnik ma spróbować odtworzyć znane plansze wyłącznie na podstawie obu zapisów, przy jawnym założeniu ich zgodności i braku utraty żetonów. Dla drugiego zapisu (3,5,2) wiemy, że x1=3 i x4=2; z pierwszego x2=6−3=3 oraz x3=4−2=2. Kontrola: x2+x3=5. W tym konkretnym abstrakcyjnym modelu dodatkowa informacja pozwala odtworzyć wszystkie cztery liczby. Nie ma to zastosowania do rzeczywistych obrazów, gdzie nie są zapewnione identyczne operatory ani ścisła zgodność, a liczby nie stanowią prostych sum niezmiennych żetonów.
+
+**Zadanie 1.** Dla pierwszego zapisu (6,4) i drugiego (1,7,2) oblicz hipotetyczną planszę, następnie sprawdź wszystkie pięć sum i wartości krańcowych. Dla dodatkowego drugiego zapisu (5,4,4) wykonaj takie samo sprawdzenie. Czy jest zgodna plansza? Nie pomijaj kontroli środkowego pola. Zapisz precyzyjnie, że ewentualna sprzeczność to niespójność modelowych obserwacji, a nie dowód zmiany konkretnego obszaru.
+
+**Zadanie 2.** Trzecia kartka ma tylko zapis (x1+x3,x2+x4)=(5,5), natomiast pierwszy podział wciąż daje (6,4). Czy same te dwa zapisy wyznaczają cztery liczby jednoznacznie? Podaj co najmniej dwie zgodne plansze. Najpierw wyznacz ich sumy, następnie porównaj położenie oraz O. Wyjaśnij dlaczego dodatkowy zapis także może pozostawić niewiadomą. Nie decyduj arbitralnie, że najrówniej rozłożony wariant jest prawdziwy.
+
+**Klucz.** Pierwsza kombinacja (6,4) i (1,7,2) daje x1=1,x2=5,x4=2,x3=2, środek 7. Dla (5,4,4) sumy par wymuszają x1=5,x2=1,x4=4,x3=0, środek 1; nie odpowiada to 4, więc zapisy sprzeczne. S drugiej obserwacji to 13, podczas gdy pierwszej 10, co stanowi niezależną kontrolę. W drugim zadaniu (3,3,2,2) i (5,1,0,4) spełniają obie pary warunków, mają odpowiednio O=4 i O=3. Mamy dodatkowe ograniczenie, ale nie pełne odtworzenie. Można zapisać „więcej informacji nie zawsze oznacza jednoznaczność”. Przy sprzeczności nie wybieramy bez uzasadnienia jednej kartki jako wiarygodniejszej.
+
+### 📏 Pracownia C. Większy wydruk bez nowej informacji
+
+Dwie uczennice otrzymują wydruk (6,4). Jedna przepisuje każdą sumę do dwóch dużych prostokątów, otrzymując (6,6,4,4); druga rozdziela sumę równomiernie i otrzymuje (3,3,2,2). Obie reprezentacje zawierają cztery elementy. Pierwsza ma S pozornie 20, ponieważ powtórzono liczby; druga zachowuje S=10, lecz przyjęto nieweryfikowalne założenie o równomiernym rozkładzie. Trzecia uczennica sporządza wydruk (6,0,0,4), również zachowujący S, ale odpowiada on tylko jednej spośród wielu zgodnych plansz. Żadna nie odzyskała oryginału z samego powiększenia. Większy wymiar rysunku jest odrębną cechą od informacji źródłowej.
+
+**Ćwiczenie.** Dla obserwacji (8,2) wykonaj na kartce dwa powiększone zapisy: przez powtórzenie liczb i poprzez równy podział każdej sumy. Oblicz S w każdym zapisie oraz liczbę kratek. Wymyśl jeszcze oryginał (bez równomiernego rozkładu) o obserwacji (8,2). Podaj zdanie, które opisze wszystkie trzy przypadki, bez komunikowania nieistniejącej wiedzy o liczbie źródłowych struktur.
+
+**Klucz.** Powtórzenie daje (8,8,2,2), S=20, natomiast równy podział (4,4,1,1), S=10. Przykładowy inny oryginał (0,8,2,0), S=10. Każdy zapis ma cztery kratki. Pierwszy utracił znaczenie S jako liczby unikalnych żetonów, dwa pozostałe są zgodnymi lecz odmiennymi kandydatami. Pojawienie się czterech pól z liczbami nie potwierdza czterech niezależnych źródłowych obserwacji. Nie wolno przenosić tej konstrukcji do opisu rzeczywistego obrazu jako ilościowej metody.
+
+**Dodatkowe sprawdzenie samodzielne.** Wydruk W zawiera cztery liczby 4,4,1,1, ale nie ma identyfikatora papierowej planszy ani legendy. Czy wolno automatycznie przypisać go do obserwacji (8,2)? Zapisz dwa warunki, które musiałyby być spełnione przed takim połączeniem. Następnie załóż, że legenda potwierdza jedynie równy podział dowolnej dwuelementowej obserwacji, a identyfikator nadal jest nieznany. Co możesz stwierdzić o sumie odpowiadającej takiemu podziałowi, a czego nie o tożsamości? Klucz: arytmetycznie sumy par to 8 i 2, lecz bez zgodności identyfikatora oraz jawnej relacji pochodzenia nie można dowieść, że jest to wydruk tej samej planszy. Legenda pozwala odczytać znaczenie matematyczne, nie przypisanie źródła. Gdy student mówi, że „wyniki są zgodne”, musi rozróżnić zgodność wartości od potwierdzonego wspólnego pochodzenia. Ustal w parze, jak nazwać obie sytuacje bez posługiwania się skrótem „te same dane”. 
+
+### 🗣️ Pracownia D. Zakres wniosku i komunikacja ograniczeń
+
+Prowadzący rozdaje dwie karty. Karta P zawiera tylko źródłowe sumy (6,4) z jawnym opisem podziału. Karta Q zawiera cztery wielkie pola (3,3,2,2) i ma nagłówek „szczegółowa rekonstrukcja”; brak wyjaśnienia, czy to nowe dane czy tylko równy podział. Grupa tworzy trzyzdaniową notatkę, która odróżnia obserwację, operację matematyczną i hipotezę. Nie rozstrzygamy na podstawie nazwy nagłówka. Wskazujemy jedno pytanie do fikcyjnego autora: na jakiej podstawie zapisano cztery osobne wartości i czy posiada on źródło ich pochodzenia? Kolejna kopia dokładnie tych samych czterech liczb nie podnosi liczby niezależnych źródeł.
+
+Następnie prowadzący odsłania kartę R: opisuje, że Q jest wydrukiem równego podziału P. Dalsza karta T przedstawia źródłowy drugi podział (5,1,4), zgodny z pierwszym, wraz z jawną deklaracją tożsamości planszy i etykiet. Zapisz aktualizację protokołu, uwzględnij wynik zadania B, zaznacz, że nowe informacje odnoszą się wyłącznie do papierowego modelu, i zachowaj wcześniejsze niewiadome jako ślad rekonstrukcji. Czy Q okazała się fałszywą sumą? Czy okazała się błędną kopią? Czy od początku niepotwierdzoną próbą odtworzenia? Odpowiedz z uzasadnieniem.
+
+Klucz: Q jest matematycznie zgodna z P w granicach przyjętego podziału, ale nie stanowi niezależnej informacji. Karta R tę zależność potwierdza. T z P daje (5,1,0,4), a więc inny oryginał niż przyjęty w Q. Q nie musi być błędnym wydrukiem: jako jawny równy podział jest poprawnym rysunkiem jednej możliwej konfiguracji. Błędem byłoby dopiero traktowanie jej jako potwierdzonego szczegółu źródłowego. Wcześniejsza notatka była poprawna, jeśli informowała, że pochodzenia Q wtedy nie ustalono. Uczestnik powinien zachować tę wersję, a następnie dopisać status po R i T. To nie jest analogia uprawniona do rozstrzygania rozbieżności klinicznych; uczy ostrożności wobec pochodzenia reprezentacji.
+
+```mermaid
+flowchart TD
+ A["Oryginalna papierowa plansza"] --> B["Sumy par"]
+ B --> C["Wiele możliwych rozkładów"]
+ B --> D["Większy wydruk: nie nowa informacja"]
+ E["Dodatkowa zgodna obserwacja modelowa"] --> F["Ograniczenie zbioru kandydatów"]
+ C --> F
+ F --> G["Sprawdź wszystkie warunki"]
+```
+
+*Rysunek 11.1a. Autorski schemat dydaktyczny; alt:* źródłowa plansza staje się sumami par, a wiele plansz ma te same sumy. Większy wydruk nie wnosi dodatkowego źródła. Druga zgodna obserwacja może ograniczyć zbiór kandydatów, po czym trzeba sprawdzić wszystkie warunki. Schemat nie opisuje akwizycji medycznej.
+
+### Ocena, H5P i źródła
+
+Rubryka: 0–2 pkt za poprawne sumy S i O; liczbę 35 oraz 4/16/15; sprawdzenie drugiego podziału; niejednoznaczność trzeciej obserwacji; rozróżnienie wielkości wydruku i źródła; neutralny opis ograniczeń i zachowanie historii. Razem 12 pkt, zaliczenie 9/12 po poprawieniu błędów polegających na nadaniu wyliczeniom znaczenia klinicznego. Dwa punkty oznaczają rozwiązanie z uzasadnieniem, jeden częściowe, zero brak rozpoznania danego pojęcia.
+
+H5P: nie potwierdzono zgodnego wzorca w tym kursie, zatem poniższa kompletna specyfikacja nie jest działającym H5P. Question Set, 5 pytań po 1 pkt, 4/5 zalicza, stała kolejność, możliwość ponowienia, tekstowa informacja zwrotna. 1. Ile możliwych plansz dla (6,4)? **35** / 10 / 24; feedback: iloczyn 7 i 5. 2. Czy O jest stałe? **nie** / tak, zawsze 2 / tak, zawsze 4; feedback: O od 2 do 4. 3. Czy zapis (5,4,4) jest zgodny z (6,4)? **nie** / tak / zawsze gdy trzy pola; feedback: środek 1 zamiast 4 i niezgodne sumy. 4. Powtórzenie liczb (8,8,2,2) odzyskuje detal? **nie** / tak / tylko po powiększeniu; feedback: nowy wydruk nie jest dodatkowym źródłem. 5. Pismo R potwierdza co? **pochodzenie Q z P** / niezależny oryginał Q / konkretną zmianę chorobową; feedback: R opisuje operację matematyczną. Dystraktory otrzymują to samo wyjaśnienie błędu. Obsługa klawiaturą i tekstowy opis wszystkich liczb; przed przyszłym importem sprawdzić manifest, rzeczywiste wersje bibliotek i ich zależności, zgodność klucza, punktację, możliwość powtórzenia i dostępność. Papierowy zestaw tekstowy powyżej jest pełnym zamiennikiem.
+
+- [R1] IAEA, Human Health Reports No. 9, [Quantitative Nuclear Medicine Imaging: Concepts, Requirements and Methods](https://www-pub.iaea.org/MTCD/Publications/PDF/Pub1605_web.pdf), EN; część poświęcona rozdzielczości przestrzennej i efektowi objętości częściowej, oficjalne źródło fizyki medycznej. Model żetonów jest autorski, nie pochodzi z publikacji.
+- [R2] EANM, [ESMIT – European School of Multimodality Imaging & Therapy](https://esmit.eanm.org/), katalog webinarów i materiałów wideo, EN, międzynarodowy, aktualny katalog bez jednej daty publikacji. Prowadzący może sprawdzić tematy dotyczące jakości obrazowania; nie wykorzystujemy instruktażu operacyjnego.
+- 🎬 🇨🇿 Masarykův onkologický ústav, [Scintigrafie](https://www.youtube.com/watch?v=B-KHP0rU-g8), YouTube, 28.07.2014, CZ. Materiał instytucjonalny pokazujący kontekst nazwy badania; w ćwiczeniu nie odtwarzamy ani nie analizujemy czynności.
+- 🎬 🇵🇱 Nukleomed Warszawa, [Scyntygrafia DYNAMICZNA nerek EC](https://www.youtube.com/watch?v=DiP5A8LBes0), YouTube, 31.07.2015, opis informuje o napisach EN/RU; język ścieżki niepotwierdzony. Materiał usługodawcy z innego obszaru narządowego, przykład różnorodności zastosowań terminu scyntygrafia, nie źródło instrukcji.
+- 🎬 🇨🇿 IKEM Praha, [Perfuzní scintigrafie myokardu](https://www.youtube.com/watch?v=f2H_Ep39na4), YouTube, 05.03.2026, CZ, materiał instytucjonalny, również inne zastosowanie narządowe. Porównanie nazw i publicznej prezentacji metody, nie wnioskowanie kliniczne.
+- Uzupełniająco Uniwersytet Karola, [Nukleární medicína – Charles Explorer](https://explorer.cuni.cz/class/B00078), CZ, akademicki opis dyscypliny. 
+
+Publiczne tytuły, autorów, daty i opisy sprawdzono 26.12.2026; nie odtwarzano materiałów ani nie potwierdzono licencji pozwalającej je reprodukować. Podano odnośniki, bez pobierania wideo, zdjęć, dźwięku lub cudzych grafik. Zasoby mogą wymagać napisów i podlegać ograniczeniom dostępu. Wszystkie zadania, diagram i tabele są autorskie; materiały profesjonalne służą wyłącznie prowadzącemu jako kontekst i nie zastępują papierowej pracowni. Nie są przeznaczone do samodzielnej realizacji procedur.
+
 ### 11.2. Nieswoistość wychwytu
 
 Radiofarmaceutyk nie zawsze wiąże się wyłącznie z tkanką chorobową. Wychwyt może być fizjologiczny, zapalny, reaktywny lub związany z innymi zmianami. Nie wolno interpretować pojedynczego ogniska bez znajomości biodystybucji danego preparatu.
