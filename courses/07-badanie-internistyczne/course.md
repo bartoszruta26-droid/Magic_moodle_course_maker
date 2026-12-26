@@ -12,11 +12,15 @@
 
 [Teoria 1.1](modul-01/01-01/rozdzial.md) · [Praktyka](modul-01/01-01/praktyka.md) · [Karta prowadzącego](modul-01/01-01/prowadzacy.md) · [Multimedia i H5P](modul-01/01-01/media.md)
 
+[Studium uzupełniające – duszność i obrzęki](modul-01/01-01/dusznosc.md)
+
 ### 1.2. Historia i rozwój badań internistycznych
 
 - Ewolucja metod badania
 - Wpływ technologii na diagnostykę
 - Przełomowe odkrycia w internie
+
+[Teoria 1.2](modul-01/01-02/rozdzial.md) · [Praktyka](modul-01/01-02/praktyka.md) · [Karta prowadzącego](modul-01/01-02/prowadzacy.md) · [Multimedia i H5P](modul-01/01-02/media.md)
 
 ### 1.3. Rola lekarza internisty
 
