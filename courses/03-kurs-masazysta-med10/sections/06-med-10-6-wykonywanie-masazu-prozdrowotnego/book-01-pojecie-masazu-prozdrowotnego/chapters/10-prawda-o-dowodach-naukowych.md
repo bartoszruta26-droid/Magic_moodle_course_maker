@@ -86,13 +86,52 @@ Modelowe zestawienie zawiera cztery rekordy badania, z których trzy mają dost�
 
 W zespołach student redaguje krótką neutralną odpowiedź dla osoby pytającej o skuteczność masażu. Rozdziela zakres badania, wielkość oszacowania i niepewność, a następnie wskazuje, że indywidualna ocena należy do specjalisty w ramach jego kompetencji. Zaliczenie dodatkowych pracowni wymaga prawidłowej interpretacji czterech z sześciu kart i braku obietnicy wyleczenia, zalecenia zabiegowego czy indywidualnej diagnozy.
 
+## 4.4. Pracownia G — pewność dowodów dotyczy konkretnego rezultatu
+
+[Cochrane Handbook, rozdział 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) [8] opisuje ocenę pewności zbioru dowodów dla określonych wyników. Oceniając wniosek, należy rozważyć m.in. ograniczenia projektu badań, niezgodność wyników, pośredniość danych, nieprecyzyjność oraz możliwe braki związane z publikowaniem wyników. Nie zastępujemy formalnej oceny GRADE prostym dodawaniem kategorii czy przypisywaniem sobie automatycznych ocen. Uczymy się rozpoznawać, o jakie pytanie metodologiczne chodzi. Jedno badanie może dostarczać odmiennie wiarygodnych informacji o różnych rezultatach. Ocena pewności dotycząca odczuwanej dolegliwości nie przenosi się automatycznie na funkcjonowanie, szkody lub długoterminową jakość życia.
+
+W fikcyjnej karcie przeglądu określono cztery wyniki: odczuwana dolegliwość po dwóch tygodniach, codzienna funkcja po ośmiu tygodniach, zdarzenia niepożądane oraz zadowolenie z organizacji wizyty. Pierwszy wynik ma szczegółowy opis metody, drugi jest dostępny dla niewielkiej części osób, trzeci ma niejasny sposób raportowania, a czwarty odnosi się do warunków organizacyjnych. Nie wolno scalić wszystkich pod hasłem „dowód skuteczności zabiegu”. Rozdaj karty czterem zespołom i poleć wskazać konkretny rodzaj rezultatu, zakres dostępnej informacji oraz ograniczenie. W drugim etapie zespoły wymieniają karty i sprawdzają, czy opis nie rozszerzył wniosku na niebadany rezultat.
+
+| Karta | Modelowy problem | Kierunek kontroli |
+|---|---|---|
+| DN13 | Przytoczono wynik dotyczący innej populacji niż podana w twierdzeniu. | Zasygnalizować pośredniość; nie uogólniać bez podstaw. |
+| DN14 | Dwa porównania różnią się co do kierunku i wielkości oszacowanego efektu. | Sprawdzić warunki, metody i możliwą niezgodność, nie wybierać wyłącznie korzystnego wyniku. |
+| DN15 | Wynik po krótkim czasie uznano za dowód wieloletniego efektu. | Zachować okres odniesienia i rozpoznać brak odpowiednich danych. |
+| DN16 | Wąski przedział ufności uznano za dowód braku problemów z projektem. | Odróżnić precyzję od ryzyka błędu systematycznego. |
+| DN17 | Dla jednego rezultatu dostępne są inne badania niż dla drugiego. | Sprawdzić odrębne podstawy oceny obu wyników. |
+| DN18 | Ogólna ocena jakości w przeglądzie została użyta jako gwarancja dla pojedynczej osoby. | Ograniczyć zakres twierdzenia, zachować kompetencje. |
+
+## 4.5. Pracownia H — kto zna przypisaną interwencję?
+
+W [Cochrane Handbook, rozdział 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) [9] rozróżnia się m.in. wpływ znajomości przydziału na przebieg badania oraz problem pomiaru rezultatów przez osoby oceniające. W badaniach interwencji manualnych nie zawsze jest możliwe pełne zaślepienie uczestnika lub wykonawcy. Nie oznacza to automatycznie, że wszystkie wyniki są nieważne, ani że znajomość grupy nie ma znaczenia. Trzeba ustalić właściwości konkretnego wyniku, sposób postępowania w obu grupach i zastosowane zabezpieczenia metodologiczne. Kursant nie przeprowadza rzeczywistego badania, nie przydziela ludzi do grup i nie testuje technik masażu. To ćwiczenie krytycznej lektury fikcyjnych opisów.
+
+Modelowa karta A zawiera informację, że uczestnicy wiedzieli, do której grupy należą, a osoba odczytująca dokumentację nie znała przydziału. Karta B opisuje brak informacji o zaślepieniu obu ról. Karta C zawiera dodatkową informację, że jedna grupa korzystała z więcej niż jednej interwencji, której nie uwzględniono w opisie porównania. Studenci zaznaczają, co zostało opisane, czego nie wykazano i jaki problem może wpływać na wniosek. Nie stwierdzają z góry wystąpienia określonej wielkości błędu.
+
+### 4.6. Sprawdzenie rachunku i jakości przekazu
+
+W fikcyjnym zestawieniu oceniono 16 rekordów badań: 10 zawiera informację o roli oceniającego, osiem z tych dziesięciu podaje również okoliczności ujawnienia przydziału. Ułamki 10/16 = 62,5%, 8/16 = 50% i 8/10 = 80% opisują kompletność modelowego raportowania. Nie są odsetkiem badań bez błędu systematycznego. Nie potwierdzają również skuteczności masażu. W parach opracuj opis jednego rezultatu w dwóch zdaniach: pierwsze wskazuje kierunek wyniku i jego zakres, drugie przynajmniej jedno istotne ograniczenie. Jeśli brakuje informacji o szkodach, zaznacz niewiadomą zamiast gwarancji bezpieczeństwa. Użyj neutralnych pojęć, bez sugestii, że osoba powinna porzucić leczenie lub skorzystać z konkretnego zabiegu.
+
+Zadanie końcowe: recenzent wskazuje jeden wniosek wykraczający poza źródło, a autor poprawia go bez podmieniania danych. Następnie obie osoby określają, jakie źródło lub informacje mogłyby przybliżyć odpowiedź. Kryterium zaliczenia: rzetelne przypisanie twierdzenia, określenie wyniku, poprawny mianownik i zrozumienie ograniczeń. Dotychczasowy H5P pozostaje autokontrolą podstawowych pojęć, nie formalnym narzędziem oceny GRADE. Nie dokonujemy publikacji reklam ani oceny realnych osób.
+
+### Karta przekładu wyniku na język odbiorcy
+
+[Cochrane: guidance for writing a Plain Language Summary](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/guidance-writing-cochrane-plain-language-summary.pdf#page=18) [10] pokazuje, jak komunikować niepewność bez wymogu znajomości terminologii metaanalizy. W ćwiczeniu przetłumacz nazwę ograniczenia metodologicznego na zdanie zrozumiałe dla fikcyjnego odbiorcy.
+
+| Termin | Modelowe objaśnienie |
+|---|---|
+| Pośredniość | Badane osoby lub sytuacje nie w pełni odpowiadają pytaniu, na które chcemy odpowiedzieć. |
+| Nieprecyzyjność | Dostępne wyniki pozostawiają szeroki zakres możliwych efektów. |
+| Ryzyko błędu | Sposób wykonania lub oceny badania może wpływać na wynik. |
+
+Partner ma wskazać, czy zdanie zawiera uzasadnione ograniczenie, czy jedynie ogólny slogan. Następnie zaproponuj neutralne objaśnienie, dlaczego dane opisane w przeglądzie nie pozwalają zagwarantować indywidualnej korzyści. Nie przedstawiaj ograniczonej pewności jako rozpoznania nieskuteczności w każdym przypadku. Nie nazywaj też każdej niepewności dowodem błędu autora. Zadbaj, aby korekta była zrozumiała bez znajomości statystyki. W ostatniej rundzie uczestnik oznacza, które informacje pochodzą ze źródła, a które są wnioskiem modelowym. Nie tworzy obietnicy reklamowej, nie dobiera techniki i nie sugeruje zmian leczenia. Osoba może wybrać formę pisemną zamiast wypowiedzi przed grupą. Ocena dotyczy precyzji i uczciwości przekazu, nie przekonań uczestnika.
+
 ## 5. H5P — cztery pola twierdzenia
 
 [Interaktywna infografika H5P do pilotażu](../h5p/6_1_9_mapa_dowodow.h5p) łączy cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela §2. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
 ## 6. Ocena i dokumentacja
 
-Po dwa punkty za poprawną metrykę źródła, adekwatne porównanie, odczyt efektu, poprawną arytmetykę oraz komunikowanie niepewności i granic kompetencji. Błędem krytycznym jest założenie, że wynik badania daje prawo do samodzielnego diagnozowania, obietnica wyleczenia, ukrywanie niepewności lub odraczanie pilnej pomocy. Uczestnik korzysta z Załączników G, K i M dotyczących terminologii, etyki i granic kompetencji; nie zastępują one właściwych aktualnych źródeł. Pracownia jest w rozbudowie do minimum 2500 słów.
+Po dwa punkty za poprawną metrykę źródła, adekwatne porównanie, odczyt efektu, poprawną arytmetykę oraz komunikowanie niepewności i granic kompetencji. Błędem krytycznym jest założenie, że wynik badania daje prawo do samodzielnego diagnozowania, obietnica wyleczenia, ukrywanie niepewności lub odraczanie pilnej pomocy. Uczestnik korzysta z Załączników G, K i M dotyczących terminologii, etyki i granic kompetencji; nie zastępują one właściwych aktualnych źródeł. Materiał osiągnął dolny cel objętości 2500 słów; nadal wymaga niezależnej recenzji.
 
 **Pamiętaj:** prawda — precyzyjnie przedstawiaj dowody; piękno — szanuj doświadczenie człowieka; sprawiedliwość — nie obiecuj więcej, niż uzasadnia wiedza.
 
@@ -106,6 +145,11 @@ Po dwa punkty za poprawną metrykę źródła, adekwatne porównanie, odczyt efe
 
 6. Cochrane. [Handbook for Systematic Reviews of Interventions, chapter 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15), EN.
 7. Cochrane. [Handbook, chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13), EN.
+
+8. Cochrane. [Handbook, chapter 14: Summary of findings and certainty of the evidence](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), EN.
+9. Cochrane. [Handbook, chapter 8: Assessing risk of bias in a randomized trial](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08), EN.
+
+10. Cochrane. [Guidance for writing a Plain Language Summary](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/guidance-writing-cochrane-plain-language-summary.pdf#page=18), EN.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie. Stan: niezależna recenzja i test Moodle otwarte.
 
