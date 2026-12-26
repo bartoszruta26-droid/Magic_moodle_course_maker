@@ -106,6 +106,42 @@ W §5 rozróżniono okna czasowe wyników HbA1c i GMI. Tu sprawdzamy osobną rze
 
 W [karcie kontekstu HbA1c (CSV)](materialy/8_9_karta_kontekstu_a1c.csv) rozdziel wynik, udokumentowaną okoliczność, niezależne dane oraz wniosek, którego jeszcze nie można postawić. Bez pliku zapisz te cztery pola na kartce. W HA1 można rzetelnie odnotować zmianę HbA1c i transfuzję, lecz nie wolno utożsamić tego ze zweryfikowaną poprawą glikemii. Materiał nie służy wyznaczaniu terminów pobrań, rozpoznawaniu niedokrwistości ani zmianie leczenia.
 
+
+## 9. Aktualizacja: GMI w standardach ADA 2027
+
+Wydanie ADA 2027, opublikowane w grudniu 2026 r., wprowadza w zaleceniu 6.3 formalne wskazanie dotyczące sytuacji, w której laboratoryjne A1c jest niedostępne lub niewiarygodne: GMI z ciągłego monitorowania glukozy może wtedy służyć jako przybliżony wskaźnik oceny w połączeniu z TIR i średnią glukozy [7,8]. Aktualizacja nie oznacza, że GMI staje się wynikiem pomiaru laboratoryjnego. Nie jest samodzielnym kryterium rozpoznania cukrzycy ani podstawą automatycznego przepisywania liczby do pola A1c. Wprowadza ważne rozróżnienie między rolą wskaźnika w monitorowaniu a identycznością metod pomiarowych.
+
+W objaśnieniu GMI w rozdziale 6 [7] autorzy omawiają ograniczenia równania stosowanego do jego obliczania i zmienność dopasowania względem indywidualnych wartości A1c. Uczestnik nie próbuje korygować GMI wzorem opartym na przeciętnej różnicy. Sprawdza natomiast, z jakiego okresu pochodzą dane, jaki jest ich udział i jak określono TIR oraz pozostałe miary. W przypadku brakujących danych zachowuje ich status, nie zastępując ich przewidywaną wartością.
+
+| Karta | Dane modelowe | Właściwy zapis |
+|---|---|---|
+| GM1 | A1c niedostępne; GMI dostępny, ale brak średniej glukozy i TIR. | Oznaczyć brak dwóch wskaźników w kopii raportu; nie nazywać GMI wynikiem laboratoryjnym. |
+| GM2 | Udokumentowana okoliczność ograniczająca wiarygodność A1c; raport CGM zawiera GMI, TIR, średnią glukozy i okres danych. | Przekazać komplet informacji do oceny zespołu; nie zmieniać dawek. |
+| GM3 | A1c wiarygodne i dostępne, GMI różni się liczbowo. | Zachować obie miary; różnica wymaga kontekstu, nie rozstrzyga sama o przyczynie. |
+| GM4 | TIR podano bez granic zakresu, a średnia ma nieustaloną jednostkę. | Ustalić definicje i jednostki przed porównaniem; nie przeliczać domyślnie. |
+
+### Rachunek kompletności, nie interpretacja kliniczna
+
+W syntetycznym zbiorze 14 dni przypisano oczekiwane 336 godzin obserwacji, z których 252 mają dane. Udział zarejestrowanego czasu wynosi 252/336 = 75%. Jeżeli w tym modelu 180 godzin mieściło się w określonym zakresie, ich udział w czasie z danymi wynosi 180/252 ≈ 71,4%, a nie 180/336. Różnica mianowników służy wyjaśnieniu, dlaczego kompletność ma znaczenie i dlaczego czas bez danych nie jest automatycznie czasem poza zakresem. Model nie jest algorytmem raportowania konkretnego urządzenia; rzeczywisty sposób wyliczenia należy odczytać z dokumentacji i raportu. Nie wyznaczamy z tych liczb celu leczenia.
+
+W kontekście rozpoznania nowy standard ADA 2027, rozdział 2 [9], oddzielnie omawia sytuacje z zaburzoną zależnością A1c od glikemii i konieczność wykorzystania właściwych kryteriów diagnostycznych. Rozdział 8.9 dotyczy monitorowania efektów, a nie kwalifikacji do rozpoznania. Rozróżnienie jest obowiązkowe zarówno w notatce, jak i w rozmowie edukacyjnej.
+
+### H5P – mapa źródeł i okresów
+
+[Pakiet do pilotażu](h5p/08_09_mapa_monitorowania.h5p) (640165 B) zawiera klikalną infografikę, cztery ręcznie wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: oddziel laboratoryjne A1c, wskaźnik GMI, TIR oraz średnią glukozy, sprawdź okres i kompletność. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę archiwum, nie renderer, dostępność interakcji ani import Moodle. Ćwiczenie nie zaleca leczenia.
+
+## 10. Kontrola po leczeniu izotopowym: źródło, etap i termin
+
+W zaleceniu [NICE NG145, §1.7.1](https://www.nice.org.uk/guidance/ng145/resources/thyroid-disease-assessment-and-managementpdf-66141781496773#page=23) [1] opisano monitorowanie TSH, FT4 i FT3 w początkowym okresie po leczeniu jodem promieniotwórczym. Zadanie nie polega na samodzielnym wybieraniu badań ani ustalaniu terminów. Słuchacz ma odróżnić datę leczenia od daty pobrania próbki oraz ustalić, czy raport dotyczy wczesnego czy późniejszego okresu kontroli. Nie kopiuje terminów dla odmiennego rodzaju leczenia, grupy pacjentów lub wskazania.
+
+| Karta | Dane modelowe | Właściwy zapis |
+|---|---|---|
+| RI1 | Data leczenia jest znana, ale brak daty pobrania próbki. | Nie można określić etapu kontroli na podstawie daty opublikowania wyniku. |
+| RI2 | W raporcie znajduje się tylko TSH, a zespołowi nie przekazano pozostałych istotnych informacji. | Odnotować dokładny zakres dokumentu i brak danych, nie dopisywać wartości innych parametrów. |
+| RI3 | W dokumentacji opisano nowe ciężkie dolegliwości przed planowaną wizytą. | Nie odraczać właściwej pomocy dla planowanego terminu kontroli. |
+
+Prowadzący prosi o krótką notatkę, która zawiera datę leczenia, czas pobrania, zestaw udostępnionych wyników, nowe objawy oraz rzeczywiście ustaloną odpowiedzialność za kontakt. Nie wykonuje się badania ani nie podaje zaleceń dotyczących leków. Zalecenie NICE stanowi brytyjskie źródło edukacyjne, a nie harmonogram badań konkretnej osoby w Polsce.
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [Zalecenia, §1.4](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations#follow-up-and-monitoring-of-primary-hypothyroidism), sprawdzono 5 gru 2026.
@@ -118,4 +154,8 @@ W [karcie kontekstu HbA1c (CSV)](materialy/8_9_karta_kontekstu_a1c.csv) rozdziel
 
 6. Li D, Ferguson A, Cervinski MA, Lynch KL, Kyle PB. AACC Guidance Document on Biotin Interference in Laboratory Tests. J Appl Lab Med. 2020;5(3):575–587. [doi:10.1093/jalm/jfz010](https://doi.org/10.1093/jalm/jfz010); sprawdzono 5 gru 2026. Zob. również [NICE NG145, §1.2.11](https://www.nice.org.uk/guidance/ng145/chapter/recommendations).
 
-**Dalszy zakres:** monitorowanie po leczeniu izotopowym, funkcjonowanie i bezpieczeństwo, odrębna recenzja kliniczna i import Moodle.
+7. American Diabetes Association. [Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic), rozdział 6, EN; odczyt 26.12.2026.
+8. ADA. [Summary of Revisions: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035), zalecenia 6.1 i 6.3, EN; odczyt 26.12.2026.
+9. ADA. [Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes), zalecenia 2.3–2.4, EN; odczyt 26.12.2026.
+
+**Dalszy zakres:** przegląd kliniczny monitorowania po leczeniu izotopowym i aktualizacji ADA 2027, funkcjonowanie i bezpieczeństwo, test H5P i import Moodle.
