@@ -1106,7 +1106,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Zasady bezpiecznego odstawiania i modyfikacji terapii
 
 ### 8.3. Leczenie operacyjne w endokrynologii
-- [Szkic: dokumentowanie kwalifikacji, przekazanie opieki oraz karty oceny przysadki i przytarczyc](8_3_leczenie_operacyjne_w_endokrynologii.md)
+- [Materiał praktyczny do recenzji: kwalifikacja, narządy, nadzór okołooperacyjny i przekazanie opieki](8_3_leczenie_operacyjne_w_endokrynologii.md) · [14 pytań GIFT](question-bank/8_3.gift)
 - Wskazania do operacji przysadki
 - Leczenie chirurgiczne guzów tarczycy
 - Tyreoidektomia całkowita i częściowa

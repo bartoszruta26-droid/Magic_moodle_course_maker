@@ -1,6 +1,6 @@
 # 8.3. Leczenie operacyjne w endokrynologii
 
-> Pierwszy szkic dydaktyczny: jak przygotować i przekazać informacje do oceny okołooperacyjnej. Nie jest instrukcją kwalifikacji, wykonania zabiegu, zmiany leków ani samodzielnej oceny powikłań. Nie obejmuje jeszcze wszystkich narządów wskazanych w programie.
+> Pierwszy szkic dydaktyczny: jak przygotować i przekazać informacje do oceny okołooperacyjnej. Nie jest instrukcją kwalifikacji, wykonania zabiegu, zmiany leków ani samodzielnej oceny powikłań. Obejmuje podstawowe zagadnienia narządowe z programu w zakresie edukacyjnej analizy dokumentów.
 
 ## 1. Cele ćwiczenia
 
@@ -96,6 +96,55 @@ Przy podejrzeniu pierwotnej nadczynności przytarczyc rozdziel pytanie o podstaw
 
 Przy omawianiu nie stosuje się progów operacji, nie wybiera metody leczenia i nie odtwarza całej ścieżki diagnostycznej. Kiedy w rzeczywistej sprawie pojawia się sprzeczność, ocenę i dalszy tok ustala właściwy zespół zgodnie z lokalną procedurą.
 
+
+### 4.4. Tarczyca: różnica między planowanym zakresem, wykonanym zabiegiem i dalszą kontrolą
+
+Tyreoidektomia całkowita i hemityreoidektomia nie są równoważnymi określeniami zakresu operacji. Po zabiegu trzeba odnotować to, co rzeczywiście wykonano według dokumentacji zespołu, a nie przepisać automatycznie zapis o planie przedoperacyjnym. W [NICE NG230](https://www.nice.org.uk/guidance/ng230/chapter/Recommendations) (EN) dalsze monitorowanie raka tarczycy zależy od cech nowotworu, rodzaju leczenia i odpowiedzi na nie. Nie jest ono identyczne dla wszystkich chorób tarczycy. Nie ustalamy w kursie terminów kontroli ani schematów leczenia.
+
+**Grafika źródłowa:** [TheBartgry, Endocrine glands.png](https://commons.wikimedia.org/wiki/File:Endocrine_glands.png), 14.07.2023, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), zweryfikowano 26.12.2026. **Opis alternatywny:** schemat rozmieszczenia wybranych gruczołów dokrewnych, w tym przysadki, tarczycy, nadnerczy i wysp trzustki. To poglądowa ilustracja anatomiczna, nie mapa cięcia chirurgicznego ani informacja o budowie konkretnego pacjenta. Odczytaj ją jako materiał do odróżniania narządów, bez kopiowania pliku.
+
+Na karcie fikcyjnej osoby w skierowaniu widnieje rozważanie operacji częściowej, a dokument pooperacyjny mówi o operacji całkowitej. Nie ustalaj samodzielnie, dlaczego doszło do zmiany i czy była uzasadniona. Sprawdź, który dokument opisuje plan, który wykonanie i czy potwierdzono aktualną wersję dalszych zaleceń. W drugiej karcie pojawia się wynik badania histopatologicznego, ale wciąż nie ma podpisanej decyzji o dalszej terapii. Nie utożsamiaj wyniku patomorfologii z ustaleniem wszystkich dalszych etapów. W trzeciej karcie brakuje potwierdzenia odbioru planu kontroli przez konkretny zespół. Zapisz brak i przekaż informację właściwemu odbiorcy.
+
+W [zaktualizowanych wytycznych ESE z 2025 r. dotyczących przewlekłej niedoczynności przytarczyc](https://academic.oup.com/ejendo/article/193/5/G83/8321487) (EN) omówiono między innymi hipokalcemię po operacjach tarczycy i możliwość późniejszego odzyskania czynności. [Międzynarodowy konsensus z 2025 r. dotyczący raportowania pooperacyjnej niedoczynności przytarczyc](https://academic.oup.com/bjs/article-pdf/112/11/znaf247/65279500/znaf247.pdf#page=4) wskazuje potrzebę odróżnienia przejściowej dysfunkcji od utrwalonej i dokumentowania czasu. Pojedynczy wczesny nieprawidłowy wynik nie jest sam w sobie potwierdzeniem trwałej choroby. Nie proponujemy modyfikacji suplementów ani leków na podstawie tych kart.
+
+W sytuacji rzeczywistej nowa ciężka duszność, szybko narastający obrzęk szyi lub inne gwałtowne pogorszenie po zabiegu wymaga natychmiastowej fachowej pomocy, nawet gdy wcześniejszy odczyt przyrządu wydawał się uspokajający. W Polsce w razie bezpośredniego zagrożenia życia lub zdrowia poza placówką należy wezwać pomoc 112 lub 999. Zgłoszenie nie może czekać na uzupełnienie zestawienia wyników. Nie wykonujemy żadnych manewrów chirurgicznych, prób uciskowych ani symulacji zabiegów na osobach.
+
+### 4.5. Nadnercze: przygotowanie hormonalne i odrębne zadania po zabiegu
+
+[Wytyczne ESE/ENSAT z 2023 r.](https://academic.oup.com/ejendo/article/189/1/G1/7198474), w tym rekomendacje R.4.7–4.8, dotyczą między innymi postępowania okołooperacyjnego u określonej grupy pacjentów oraz dalszej kontroli czynności osi podwzgórze–przysadka–nadnercza po operacji. Jest to zadanie uprawnionego zespołu. Usunięcie zmiany nie oznacza natychmiastowego potwierdzenia pełnej sprawności hormonalnej. Nie wyprowadzamy z dokumentu uniwersalnego schematu glikokortykosteroidów, nie proponujemy dawek ani zakończenia leczenia.
+
+W symulacji porównujemy karty z raportu przedoperacyjnego, wykonania zabiegu oraz dalszej opieki. W pierwszej odnotowano niekompletną ocenę czynności hormonalnej, w drugiej potwierdzono wykonanie operacji, w trzeciej nie ma informacji o udokumentowanym odzyskaniu czynności osi. Uczestnik ma wskazać daty oraz odrębność tych faktów. Nie odnotowuje wyzdrowienia na podstawie samego przeprowadzenia operacji. Przy rozbieżności w zaleceniach przekazuje ją odpowiedniemu zespołowi zamiast wybierać instrukcję z dokumentu, którego tytuł wydaje się najbardziej aktualny.
+
+### 4.6. Guzy neuroendokrynne: wynik histologiczny, czynność i zakres choroby
+
+[ENETS, guidance 2023 for nonfunctioning pancreatic neuroendocrine tumours](https://onlinelibrary.wiley.com/doi/full/10.1111/jne.13343) (EN) dotyczy dobrze zróżnicowanych nieczynnych hormonalnie guzów neuroendokrynnych trzustki. Nie można stosować tych zaleceń automatycznie do wszystkich guzów neuroendokrynnych, do guzów czynnych hormonalnie ani do raków neuroendokrynnych. Decyzje dotyczące leczenia wymagają oceny wielodyscyplinarnej, z uwzględnieniem odpowiednich danych patomorfologicznych, zakresu choroby, ryzyka i dostępnych możliwości postępowania. Sam stopień zróżnicowania nie wyznacza wszystkich etapów leczenia.
+
+| Karta | Materiał fikcyjny | Odpowiedź dydaktyczna |
+|---|---|---|
+| T1 | W skierowaniu rozważano zabieg częściowy, a protokół określa zakres całkowity | Zachowaj oba dokumenty i sprawdź aktualny plan. |
+| T2 | Wczesny nieprawidłowy wynik pooperacyjny | Zgłoś odpowiednio do pilności; nie ogłaszaj trwałości zaburzenia. |
+| A1 | Adrenalektomia potwierdzona, odzyskanie czynności osi niepotwierdzone | Odróżnij zabieg od kontroli funkcji. |
+| A2 | Dokumenty zawierają dwie różne wersje zalecenia farmakologicznego | Przekaż rozbieżność, bez samodzielnej zmiany leczenia. |
+| N1 | Opis lokalizacji guza, brak kluczowych danych patomorfologicznych | Zaznacz brak, nie kwalifikuj do konkretnej operacji. |
+| N2 | W dokumencie zapisano nieczynny hormonalnie guz trzustki, lecz brak ustalenia zakresu choroby | Sprawdź zakres i źródło dokumentu, nie stosuj automatycznie zaleceń innego rodzaju nowotworu. |
+
+### 4.7. Karta odbioru i ocena ryzyka
+
+W pięciu fikcyjnych sprawach odebrano dokumenty, w trzech potwierdzono również decyzję zespołu, a w dwóch z tych trzech spraw potwierdzono przejęcie dalszej opieki. Wśród pięciu odebranych pakietów 3/5 = 60% ma udokumentowaną decyzję. Wśród trzech spraw z decyzją 2/3 = około 66,7% ma potwierdzone przejęcie opieki. Nie wnioskujemy, że pozostałe osoby na pewno nie otrzymały opieki. To wskaźniki dostępnej dokumentacji, nie skuteczności operacji ani ryzyka klinicznego.
+
+Kursant odtwarza kolejność trzech statusów, sprawdza poprawność danych w karcie i wskazuje jedno uzasadnione pytanie do odpowiedniego członka zespołu. W rzeczywistej sytuacji nie wolno uzależniać pilnej pomocy od kompletności kart. [Bank pytań GIFT](question-bank/8_3.gift) stanowi ćwiczenie samokontroli. H5P pozostaje do przygotowania.
+
+
+### Miniwarsztat: przygotowanie i bezpieczeństwo okołooperacyjne
+
+W fikcyjnym pakiecie znajduje się lista leków pochodząca z wcześniejszej wizyty, nowy opis czynności narządu oraz odrębny zapis oceny przedoperacyjnej. Przygotowanie hormonalne nie polega na skopiowaniu schematu z innego przypadku. Zespół musi mieć odpowiednie informacje o aktualnej terapii i stanie osoby; uczestnik nie wydaje polecenia wstrzymania, zastąpienia ani przyjęcia określonej dawki leku. Jeśli dwa dokumenty różnią się co do aktualnych zaleceń, trzeba wskazać dokładne źródła i przekazać rozbieżność do wyjaśnienia. Potwierdzenie odbioru nie oznacza zatwierdzenia którejkolwiek wersji.
+
+W karcie szkoleniowej odnotuj rodzaj przygotowania, to, kto potwierdził plan, w jakim terminie oraz czego nadal nie wyjaśniono. W pierwszej rundzie osoba odpowiedzialna za dokumentację stwierdza, że plan farmakologiczny oczekuje na ocenę. W drugiej rundzie dodajemy podpis osoby uprawnionej do decyzji, lecz nie mamy potwierdzenia otrzymania informacji przez pacjenta i właściwy zespół. Kursant rozpoznaje odrębne etapy oraz nie dopisuje wykonania czynności. Nie odgrywamy przygotowywania preparatów, monitorowania znieczulenia ani postępowania pooperacyjnego na prawdziwych osobach.
+
+Przed zaliczeniem rozdziału przygotuj krótkie porównanie czterech potencjalnych powikłań: problemu z drogami oddechowymi, zaburzenia gospodarki wapniowej, nieustalonego stanu osi hormonalnej i powikłania dotyczącego rany. Nie podawaj rozpoznania z jednego objawu. W każdej karcie określ, który wynik jest udokumentowany, jakiego kontekstu brakuje i która nowa obserwacja wymaga zgłoszenia. W razie nagłego zagrożenia nie wykonuj dalszych ćwiczeń ani nie czekaj na planową konsultację.
+
+Zaliczenie obejmuje pięć równorzędnych kryteriów po dwa punkty: wierność źródłom, rozróżnienie decyzji, jakość przekazania, właściwe wskazanie ograniczeń i bezpieczeństwo. Błąd polegający na samodzielnym zaleceniu zmiany leczenia lub opóźnieniu pilnej pomocy wymaga bezwzględnej korekty.
+
 ## 5. Materiały internetowe i piśmiennictwo Vancouver
 
 1. Fassnacht M, Tsagarakis S, Terzolo M, Tabarin A, Sahdev A, Newell-Price J, et al. European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors. Eur J Endocrinol. 2023;189(1):G1–G42. [doi:10.1093/ejendo/lvad066](https://academic.oup.com/ejendo/article/189/1/G1/7198474). Wytyczne europejskie, EN, odczyt 4 gru 2026. Zadanie: wskaż, które pytanie w karcie A pozostaje bez odpowiedzi po odczycie samego obrazu.
@@ -108,4 +157,8 @@ Przy omawianiu nie stosuje się progów operacji, nie wybiera metody leczenia i 
 6. Bilezikian JP, Khan AA, Silverberg SJ, El-Hajj Fuleihan G, Marcocci C, Minisola S, et al. Evaluation and management of primary hyperparathyroidism: summary statement and guidelines from the Fifth International Workshop. J Bone Miner Res. 2022;37(11):2293–2314. [doi:10.1002/jbmr.4677](https://doi.org/10.1002/jbmr.4677). Międzynarodowe wytyczne, EN; odczyt 4 gru 2026. Zadanie: znajdź rozróżnienie między rozpoznawaniem a celem przedoperacyjnego obrazowania.
 7. National Institute for Health and Care Excellence. [Hyperparathyroidism (primary): diagnosis, assessment and initial management. NG132](https://www.nice.org.uk/guidance/ng132/chapter/recommendations) [Internet; cyt. 4 gru 2026]. Zalecenia dla Anglii, EN; rozdziały 1.1, 1.3 i 1.4. Zadanie: wskaż, w której części wytycznych jest mowa o planowaniu podejścia chirurgicznego, bez przypisywania wskazań fikcyjnej osobie.
 
-Materiały źródłowe mają alternatywę w postaci polskich kart i opisu diagramu. Nie kopiowano grafik i nie dodano filmu. W dalszej pracy potrzebne są niezależna ocena ćwiczenia dotyczącego przysadki oraz recenzja części o przytarczycach oraz odrębne części o innych wskazaniach oraz niezależna recenzja kliniczna i próba importu Moodle.
+8. ESE. [Revised European Society of Endocrinology Clinical Practice Guideline: Treatment of Chronic Hypoparathyroidism in Adults](https://academic.oup.com/ejendo/article/193/5/G83/8321487). 2025, EN.
+9. ESES, AAES, IAES. [Standardizing the reporting of postoperative hypoparathyroidism following thyroidectomy](https://academic.oup.com/bjs/article-pdf/112/11/znaf247/65279500/znaf247.pdf#page=4). Br J Surg. 2025;112(11):znaf247. EN.
+10. Kos-Kudła B, et al. [ENETS 2023 guidance paper for nonfunctioning pancreatic neuroendocrine tumours](https://onlinelibrary.wiley.com/doi/full/10.1111/jne.13343). J Neuroendocrinol. 2023;35:e13343. EN.
+
+Materiały źródłowe mają alternatywę w postaci polskich kart i opisu diagramu. Nie kopiowano grafik i nie dodano filmu. Dostęp 26.12.2026. Niezależna recenzja kliniczna, H5P i próba importu Moodle pozostają otwarte.

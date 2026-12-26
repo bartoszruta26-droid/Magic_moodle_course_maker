@@ -51,3 +51,33 @@
 ~Odrzucić rozpoznanie wyłącznie dlatego że raporty lokalizacyjne się różnią#Raporty nie odpowiadają na pytanie o podstawę rozpoznania.
 ~Wybrać lokalizację z nowszego pliku bez porównania#Data nie zastępuje wyjaśnienia różnicy.
 }
+
+::ENDO_08_03_10::Czy wczesny nieprawidłowy wynik po tyreoidektomii sam potwierdza trwałą niedoczynność przytarczyc? {
+=Nie, potrzebna jest odpowiednia dalsza ocena i czas#Należy rozdzielić wczesny wynik od utrwalonej choroby.
+~Tak, bez względu na okoliczności#Sprawdź zakres informacji i bezpieczeństwo.
+~Tak, gdy zabieg był całkowity#Wróć do właściwych rozróżnień w materiale.
+}
+
+::ENDO_08_03_11::Po adrenalektomii nie potwierdzono odzyskania czynności osi hormonalnej. Co odnotować? {
+=Potwierdzony zabieg i nieustalony status czynności#Operacja i udokumentowanie odzyskania czynności są odrębne.
+~Pełną sprawność hormonalną#Sprawdź zakres informacji i bezpieczeństwo.
+~Samodzielną decyzję o zakończeniu leczenia#Wróć do właściwych rozróżnień w materiale.
+}
+
+::ENDO_08_03_12::Czy wytyczne ENETS dotyczące nieczynnych guzów trzustki stosuje się automatycznie do wszystkich nowotworów neuroendokrynnych? {
+=Nie, trzeba sprawdzić właściwość populacji i źródła#Zalecenia mają ustalony zakres.
+~Tak, w każdym przypadku#Sprawdź zakres informacji i bezpieczeństwo.
+~Tak, jeśli raport zawiera słowo neuroendokrynny#Wróć do właściwych rozróżnień w materiale.
+}
+
+::ENDO_08_03_13::W fikcyjnej karcie po operacji narasta ciężka duszność. Co ma pierwszeństwo? {
+=Pilna fachowa pomoc zgodnie z pilnością#Nie opóźniaj pomocy dla dokumentacji.
+~Uzupełnienie planowej kontroli#Sprawdź zakres informacji i bezpieczeństwo.
+~Samodzielne wykonanie czynności zabiegowej#Wróć do właściwych rozróżnień w materiale.
+}
+
+::ENDO_08_03_14::Spośród pięciu odebranych pakietów trzy mają potwierdzoną decyzję zespołu. Jaki udział to potwierdzone decyzje? {
+=60%#3/5 to 60%; jest to miara dokumentacji, nie skuteczności operacji.
+~66,7%#Sprawdź zakres informacji i bezpieczeństwo.
+~100%#Wróć do właściwych rozróżnień w materiale.
+}
