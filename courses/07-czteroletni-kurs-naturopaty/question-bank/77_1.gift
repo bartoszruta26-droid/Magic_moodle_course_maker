@@ -1,0 +1,35 @@
+::NAT_77_1_01::Co potwierdza karta tytułowa Zielnika z 1613 roku? {
+=Istnienie historycznego wydania, nie skuteczność konkretnego preparatu.#Zakres dowodu zależy od rodzaju dokumentu.
+~Potwierdzoną skuteczność każdej receptury.#Karta tytułowa nie jest badaniem klinicznym.
+~Aktualne pozwolenie na obrót lekiem.#To odrębna dokumentacja.
+}
+
+::NAT_77_1_02::Czy monografia EMA automatycznie potwierdza zgodność dowolnego produktu o podobnej nazwie? {
+=Nie, należy określić preparat i jego dokumentację.#Nazwa rośliny nie identyfikuje wszystkich produktów.
+~Tak, każda postać jest równoważna.#Postać i skład mogą się różnić.
+~Tak, jeśli produkt ma długą tradycję.#Tradycja nie zastępuje identyfikacji.
+}
+
+::NAT_77_1_03::Wśród 24 ofert dziewięć ma potwierdzony identyfikator i źródło dokumentacji. Jaki to udział całej grupy? {
+=37,5 procent.#Dziewięć dzielimy przez 24; to wskaźnik dokumentacyjny.
+~60 procent.#To byłby wynik dla dziewięciu z piętnastu.
+~62,5 procent.#To udział piętnastu z 24.
+}
+
+::NAT_77_1_04::Co oznacza brak wyniku po jednym haśle w rejestrze? {
+=Brak potwierdzenia tożsamości przy tym wyszukiwaniu.#Trzeba ustalić właściwą nazwę i kategorię produktu.
+~Pewność fałszerstwa.#Sam brak wyniku tego nie dowodzi.
+~Pewność dopuszczalności.#Brak wyniku nie jest decyzją rejestrową.
+}
+
+::NAT_77_1_05::Wzmianka o roślinie występuje w sześciu z dwunastu relacji historycznych. Co można powiedzieć? {
+=Połowa relacji zawiera wzmiankę, nie dowodzi to efektu klinicznego.#Liczba przekazów nie jest liczbą wyleczonych ludzi.
+~Połowa mieszkańców została wyleczona.#Nie badano ani populacji, ani leczenia.
+~Roślina jest bezpieczna dla wszystkich.#Brak danych o bezpieczeństwie.
+}
+
+::NAT_77_1_06::Jak postąpić, gdy brak danych o dokładnym produkcie i stosowanych lekach? {
+=Uporządkować dostępne dane i skierować pytanie do odpowiedniego specjalisty.#Nie ustala się dawkowania ani zamiennika leczenia.
+~Polecić nieznany preparat w małej dawce.#Nawet niewielka dawka nie usuwa ryzyka.
+~Zalecić rezygnację z dotychczasowych leków.#To wykracza poza zakres szkolnej oceny.
+}
