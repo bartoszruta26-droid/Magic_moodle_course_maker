@@ -1509,6 +1509,25 @@ Jeśli objaw jest rozlany lub granice są niepewne, należy to zaznaczyć zamias
 
 ---
 
+
+### 27.6. Stacja 6 — od słów osoby do neutralnego opisu czuciowego
+
+Przeczytaj fikcyjny wywiad i rozróżnij rodzaj doznania od przypuszczenia dotyczącego jego mechanizmu. [IASP – terminologia](https://www.iasp-pain.org/resources/terminology/) [3] oddziela między innymi allodynię od hiperalgezji oraz kliniczny opis zjawiska od interpretacji mechanizmu. Nie wywołujemy bólu, nie wykonujemy bodźców testowych i nie dokonujemy rozpoznania uczestnika.
+
+| Karta | Relacja w modelu | Oczekiwany zapis |
+| --- | --- | --- |
+| WC1 | Nieprzyjemne spontaniczne doznanie | Zachować charakter i spontaniczność, rozważyć termin dysestezja w opisie |
+| WC2 | Ból przy zwykle niebolesnym kontakcie | Opis zgodny z pojęciem allodynii; mechanizm nieustalony |
+| WC3 | Silniejszy niż oczekiwany ból po bodźcu zwykle bolesnym | Opis zgodny z hiperalgezją, bez określania etiologii |
+| WC4 | Pieczenie i jednocześnie zgłaszane gorsze czucie | Zachować objaw dodatni i ubytkowy, nie usuwać żadnego |
+| WC5 | Słowo „drętwienie” bez dalszego opisu | Doprecyzować znaczenie słowa, nie zakładać konkretnej modalności |
+| WC6 | Nagłe przemijające jednostronne drętwienie | Właściwa pilna ocena według ścieżki udaru/TIA, niezależnie od ustąpienia |
+
+[NICE NG127, 1.10.1–1.10.2](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) [1] wskazuje znaczenie nagłych jednostronnych zaburzeń czucia oraz natychmiastowej oceny szybko postępującego obustronnego drętwienia z osłabieniem lub zaburzeniem równowagi. Kursant zapisuje czas, stronę i dynamikę zgłoszenia i nie oczekuje zakończenia ćwiczenia w sytuacji rzeczywistego zagrożenia.
+
+[Interaktywna mapa H5P](h5p/02_06_cztery_pola_wywiadu.h5p) (640065 B): klikana infografika, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: doznanie, bodziec, obszar i czas. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
+
 ## 28. Pytania kontrolne
 
 1. Czym różni się parestezja od dysestezji?
@@ -1562,7 +1581,7 @@ Jeśli objaw jest rozlany lub granice są niepewne, należy to zaznaczyć zamias
 4. **International Association for the Study of Pain (IASP).** Allodynia and Hyperalgesia in Neuropathic Pain. Fact Sheet.  
    https://www.iasp-pain.org/resources/fact-sheets/allodynia-and-hyperalgesia-in-neuropathic-pain/
 
-5. **International Association for the Study of Pain (IASP).** Identifying Neuropathic Pain in the Clinic: A Guide for Clinicians. 2025.  
+5. **International Association for the Study of Pain (IASP).** Identifying Neuropathic Pain in the Clinic: A Guide for Clinicians. 2026.  
    https://www.iasp-pain.org/resources/fact-sheets/identifying-neuropathic-pain-in-the-clinic-a-guide-for-clinicians/
 
 6. **International Association for the Study of Pain (IASP).** An Overview of Neuropathic Pain and Its Impact. 2026.  
@@ -1601,6 +1620,8 @@ Jeśli objaw jest rozlany lub granice są niepewne, należy to zaznaczyć zamias
 
 16. **World Health Organization (WHO).** International Classification of Functioning, Disability and Health (ICF).  
     https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health
+
+Ponownie zweryfikowano NICE NG127 i terminologię IASP 26.12.2026. Materiał IASP z edycji Global Year 2026: [PDF](https://www.iasp-pain.org/wp-content/uploads/2026/04/GY-Neuropathic-Pain-in-the-Clinic-A-Guide-for-Clinicians.pdf), EN.
 
 ### 29.4. Zasady krytycznego korzystania ze źródeł
 
