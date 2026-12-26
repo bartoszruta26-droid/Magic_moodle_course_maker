@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Trzy modele stabilizacji zmiennej</title><desc id="dsc">Trzy karty pokazują kontrolę wyprzedzającą przed zakłóceniem, sprzężenie zwrotne po odchyleniu i bufor ograniczający odchylenie w chwili zakłócenia. Odpowiedź może mieć kilka dróg jednocześnie.</desc>
+<rect width="1000" height="650" rx="20" fill="#f3f6fa"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#142436">Trzy drogi stabilizowania zmiennej</text>
+<text x="35" y="80" font-family="sans-serif" font-size="18" fill="#34495e">Schemat czasu i przyczyn: umowne żetony, nie parametry organizmu</text>
+<rect x="30" y="112" width="940" height="125" rx="12" fill="#e1eff8" stroke="#24698b"/>
+<rect x="30" y="250" width="940" height="125" rx="12" fill="#fff1d9" stroke="#a46413"/>
+<rect x="30" y="388" width="940" height="125" rx="12" fill="#e4f3e8" stroke="#2e7752"/>
+<text x="50" y="145" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">A · wyprzedzanie</text>
+<text x="50" y="179" font-family="sans-serif" font-size="17" fill="#142436">Sygnał przewidywanego zdarzenia</text>
+<text x="50" y="207" font-family="sans-serif" font-size="17" fill="#142436">→ wcześniejsza odpowiedź</text>
+<text x="550" y="145" font-family="sans-serif" font-size="17" fill="#142436">sygnał</text><text x="710" y="145" font-family="sans-serif" font-size="17" fill="#142436">zakłócenie</text>
+<path d="M520 189 H925" stroke="#7186a1" stroke-width="2"/><path d="M580 170 V205 M750 170 V205" stroke="#142436" stroke-width="3" stroke-dasharray="6 4"/>
+<path d="M585 190 H700" stroke="#24698b" stroke-width="8"/><text x="585" y="222" font-family="sans-serif" font-size="16" fill="#142436">odpowiedź A</text>
+<text x="50" y="283" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">B · sprzężenie zwrotne</text>
+<text x="50" y="317" font-family="sans-serif" font-size="17" fill="#142436">Odchylenie → pomiar → korekta</text>
+<text x="710" y="283" font-family="sans-serif" font-size="17" fill="#142436">zakłócenie</text>
+<path d="M520 326 H925" stroke="#7186a1" stroke-width="2"/><path d="M750 309 V343" stroke="#142436" stroke-width="3" stroke-dasharray="6 4"/>
+<path d="M790 326 H910" stroke="#a46413" stroke-width="8"/><text x="790" y="360" font-family="sans-serif" font-size="16" fill="#142436">odpowiedź B</text>
+<text x="50" y="421" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">C · bufor</text>
+<text x="50" y="455" font-family="sans-serif" font-size="17" fill="#142436">Część zmiany zostaje ograniczona</text>
+<text x="50" y="483" font-family="sans-serif" font-size="17" fill="#142436">bez osobnej decyzji po pomiarze</text>
+<text x="710" y="421" font-family="sans-serif" font-size="17" fill="#142436">zakłócenie</text>
+<path d="M520 465 H925" stroke="#7186a1" stroke-width="2"/><path d="M750 448 V482" stroke="#142436" stroke-width="3" stroke-dasharray="6 4"/>
+<rect x="735" y="449" width="65" height="32" rx="6" fill="none" stroke="#2e7752" stroke-width="4"/><text x="815" y="475" font-family="sans-serif" font-size="16" fill="#142436">tłumienie C</text>
+<text x="35" y="575" font-family="sans-serif" font-size="22" font-weight="bold" fill="#142436">Trzy drogi mogą współistnieć. Sam kształt krzywej nie rozstrzyga mechanizmu.</text>
+<text x="35" y="626" font-family="sans-serif" font-size="16" fill="#34495e">Autorski diagram papierowy; nie instrukcja pomiaru, treningu ani leczenia.</text>
+</svg>
