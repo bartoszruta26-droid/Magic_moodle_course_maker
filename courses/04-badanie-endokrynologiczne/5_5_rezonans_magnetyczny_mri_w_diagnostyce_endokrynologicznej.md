@@ -139,6 +139,161 @@ DWI ocenia ograniczenie ruchu cząsteczek wody. Obszar o wysokim sygnale w DWI m
 
 Obniżony ADC może występować w niektórych guzach o dużej komórkowości, ropniach, świeżym niedokrwieniu i innych stanach. Nie jest swoisty dla nowotworu. Nie istnieje jeden uniwersalny próg ADC, który rozpoznaje złośliwość wszystkich guzów endokrynnych.
 
+#### 3.3.1. Pracownia DWI–ADC: sygnał wyjściowy, względny spadek sygnału i mapa pochodna
+
+🧩 **Cel:** zrozumienie, dlaczego jasność obrazu ważonego dyfuzyjnie nie jest równoważna liczbowej ocenie pozornej dyfuzji; rozróżnienie sygnału wejściowego, miary pochodnej, wspólnego obszaru i porównywalności dokumentów. Warsztat rozwija trzy krótkie zdania poprzedzające tę podsekcję. Wszystkie przykłady to abstrakcyjne tablice i koperty z umownymi żetonami, a nie obrazy pacjentów, wyniki MR ani fantomy skanowane w rzeczywistości. Nie wykonujemy badań, nie wchodzimy do pracowni MR, nie stosujemy aparatury, nie dobieramy ustawień, nie wyznaczamy klinicznych progów ADC i nie wskazujemy postępowania diagnostycznego lub terapeutycznego. W razie rzeczywistego nagłego zagrożenia natychmiastowa profesjonalna pomoc ma pierwszeństwo, niezależnie od stanu obrazowej dokumentacji.
+
+##### 1. Teoria — sygnał DWI nie jest samą miarą ruchliwości wody
+
+Obrazowanie ważone dyfuzyjnie (DWI) wykorzystuje wrażliwość sygnału MR na ruch cząsteczek wody. Ruch cząsteczek w tkance jest złożony i zależy od jej mikrostruktury oraz warunków pomiaru. Kontrast obrazu DWI nie wynika jednak wyłącznie z dyfuzji. Na obraz wpływa także wyjściowa charakterystyka sygnału, która zależy m.in. od relaksacji T2, oraz inne czynniki fizyczne i techniczne. Dlatego jasny obszar w DWI nie stanowi bezpośrednio dowodu określonej wartości ADC ani rozpoznania konkretnej zmiany. Zjawisko określane jako T2 shine-through odnosi się do wpływu długiego czasu T2 na intensywność sygnału widocznego w obrazie DWI, który może pozostać jasny nawet bez odpowiednio niskiego ADC. Takie przypadki uzasadniają odrębne traktowanie intensywności i mapy pochodnej.
+
+ADC (apparent diffusion coefficient, pozorny współczynnik dyfuzji) jest estymowaną miarą, związaną z zależnością sygnału od odmiennego ważenia dyfuzyjnego. Nie jest samym natężeniem sygnału i nie jest bezpośrednim licznikiem komórek w tkance. W uproszczonej reprezentacji fizycznej przyjmuje się model wykładniczego spadku sygnału względem ważenia dyfuzyjnego. ADC wynika z zależności względnej między sygnałami, przy uwzględnieniu zastosowanego modelu oraz danych wejściowych. Materiały QIBA dotyczące DWI i ADC opisują znaczenie dobrze określonych warunków pomiaru, jakości danych oraz powtarzalności i precyzji [3.3.1a]. W tej lekcji nie podajemy wartości parametrów ani nie wyliczamy ADC medycznego. Zamiast tego używamy prostego ułamka dwóch fikcyjnych liczników, aby pokazać, że wartość bezwzględna końcowego sygnału nie zawiera całej informacji o jego zmianie.
+
+Jednym z najważniejszych warunków poprawnej interpretacji jest to, że porównywane sygnały muszą dotyczyć odpowiadającego sobie obszaru. Dane w dwóch obrazach mogą być przedstawione na podobnej siatce, lecz to nie zwalnia z konieczności sprawdzenia, czy opis rzeczywiście dotyczy tej samej struktury i stanu obserwacji. Mapy pochodne mogą mieć własne ograniczenia; na przykład szum i niejednorodność obrazu mogą wpływać na stabilność oszacowania. Badanie fantomowe dotyczące wpływu warunków pomiaru na kwantyfikację ADC ilustruje, że cecha pozornie ilościowa nie jest niezależna od metody [3.3.1b]. Nie wolno więc automatycznie porównywać wartości z różnych zestawów, jeśli nie wiadomo, w jakim zakresie odpowiadają sobie warunki i definicje miary.
+
+W endokrynologii obrazowanie zmian przysadki, nadnerczy, narządów miednicy czy zmian neuroendokrynnych wymaga integracji wielu rodzajów informacji. Opis DWI/ADC może stanowić element specjalistycznej oceny tkanki, lecz nie jest oceną czynności hormonalnej. Nawet przy dwóch pozornie podobnych opisach ADC nie można przypisać zmianom wspólnej etiologii, zdolności do wydzielania hormonów czy rodzaju histologicznego bez właściwej oceny. Opublikowane badania poświęcone mikrostrukturze i cechom zmian hormonalnych wykorzystują sprecyzowane populacje i modele, więc ich wyniki nie są uniwersalną regułą dla wszystkich narządów. Trzymamy się zasady: czytamy zakres właściwego opisu, nie rekonstruujemy jego wniosku z pojedynczego pola.
+
+| Poziom | Co może reprezentować? | Czego sam nie rozstrzyga? |
+|---|---|---|
+| Sygnał wejściowy | DWI z określonego warunku obserwacji | rodzaju tkanki na podstawie samej jasności |
+| Sygnał odniesienia | drugi sygnał z określonego zestawu | czy obszar rzeczywiście odpowiada pierwszemu |
+| Relacja | względna zmiana w obrębie zestawu | znaczenia klinicznego bez modelu i kontekstu |
+| Mapa ADC | pochodna estymacja pozornej dyfuzji | funkcji hormonalnej, histologii ani etiologii |
+| Warunki danych | powiązanie obszaru, metody i jakości | pełnej równoważności innych zestawów |
+| Status raportu | dostępny wynik, ograniczenie, brak | nieocenionego obszaru jako wyniku prawidłowego |
+
+##### 2. Rozwiązany model papierowy: ta sama jasność, inna relacja
+
+Użyjemy papierowych kopert. W każdej są dwie wydrukowane liczby S0 i S1, czyli liczby umownych żetonów przed i po abstrakcyjnym „ważeniu”. Nie są to parametry MR, wartości ADC, b-value, czasy, wymiary ani sygnały z rzeczywistego obrazu. Relację r definiujemy wyłącznie w modelu jako S1/S0. Jest to proste ćwiczenie proporcji, a nie obliczanie ADC. Prowadzący zapewnia w kartach M1–M3 zgodność obszaru i warunku odniesienia.
+
+| Koperta | S0 | S1 | Rachunek modelowy | r |
+|---|---:|---:|---|---:|
+| M1 | 100 | 60 | 60/100 | 0,60 |
+| M2 | 200 | 60 | 60/200 | 0,30 |
+| M3 | 50 | 30 | 30/50 | 0,60 |
+| M4 | 0 | 10 | nieokreślony mianownik | brak r |
+| M5 | nie podano | 60 | brak sygnału odniesienia | brak r |
+
+Krok 1. M1 i M2 mają tę samą wartość S1 równą 60. Nie mają jednak tej samej wartości wyjściowej S0. W M1 pozostało 60% żetonów, w M2 tylko 30%. Wniosek: identyczna liczba końcowa nie pozwala obliczyć względnego spadku bez wartości odniesienia.
+
+Krok 2. W M3 wartość końcowa 30 jest mniejsza niż w M1, lecz relacja r jest taka sama. Jeśli przy identycznym umownym warunku przemnożymy obie wartości przez ten sam dodatni współczynnik, iloraz nie zmienia się. Nie oznacza to, że wszystkie zmiany sygnału w realnym MR zachowują się identycznie. W modelu pokazano tylko jedną własność arytmetyczną, która pomaga zrozumieć różnicę między intensywnością i relacją.
+
+Krok 3. W M4 wartość odniesienia jest równa zeru, zatem nie można obliczyć ilorazu. W M5 wartość odniesienia jest nieznana. Te dwa przypadki mają różne powody nieobliczalności. Nie przypisujemy wartości r równej zero. W rzeczywistym obrazie trudności w oszacowaniu sygnału mogą wynikać z różnych problemów technicznych; nie utożsamiamy modelowego zera z tkanką określonego typu.
+
+Krok 4. Przygotuj podsumowanie: „M1 i M2 mają jednakową liczbę końcową, lecz różny stosunek do postawionej wartości odniesienia. M1 i M3 mają różne liczby końcowe, ale ten sam iloraz w modelu. M4 i M5 nie dostarczają obliczalnej relacji”. Nie przepisuj tego jako rozpoznania ani opisu rzeczywistej mapy ADC.
+
+```mermaid
+flowchart TD
+ A[Abstrakcyjny sygnał odniesienia S0] --> C[Relacja sygnałów w tej samej kopercie]
+ B[Abstrakcyjny sygnał po ważeniu S1] --> C
+ C --> D{Zgodne położenie i warunki?}
+ D -->|Tak| E[Porównaj względny spadek]
+ D -->|Nie| F[Zachowaj ograniczenie]
+ E --> G[Opis miary i niepewności bez diagnozy]
+ F --> G
+```
+
+**Podpis i alt autorskiego diagramu:** Dwa umowne sygnały z tej samej koperty zestawia się dopiero po ustaleniu zgodności położenia i warunków. W modelu można wtedy odczytać względny spadek; przy braku zgodności zachowuje się ograniczenie. Obie drogi prowadzą do opisu zakresu i niepewności bez diagnozy. Diagram nie przedstawia procedury skanowania albo rekonstrukcji ADC.
+
+##### 3. Pracownia A: jasność końcowa a spadek sygnału
+
+Samodzielnie oblicz ilorazy dla poniższych kopert. Wartości są całkowicie abstrakcyjną liczebnością żetonów, nie wartościami sygnałów biologicznych. Nie ustalaj żadnego progu klasyfikacji.
+
+| Koperta | S0 | S1 | Warunek |
+|---|---:|---:|---|
+| A1 | 80 | 40 | model P, ten sam obszar |
+| A2 | 160 | 40 | model P, ten sam obszar |
+| A3 | 40 | 20 | model P, ten sam obszar |
+| A4 | 160 | 80 | model Q, inny warunek zestawu |
+| A5 | 80 | nie podano | model P, wynik niepełny |
+
+A1. Oblicz r dla A1, A2 i A3, oddzielnie od wartości bezwzględnej S1. Wskaż parę o tej samej liczbie końcowej, ale odmiennej relacji, oraz parę o różnej liczbie końcowej, lecz tej samej relacji. Wyjaśnij własnymi słowami, dlaczego na podstawie samego S1 nie da się ustalić r.
+
+A2. A4 ma taki sam arytmetyczny iloraz jak A1, lecz należy do innego modelu Q. Czy wolno automatycznie przypisać mu tę samą cechę fizyczną? Nie, Q oznacza nieporównany warunek. Można obliczyć liczbę, lecz jej interpretacja w odniesieniu do P wymaga dodatkowego uzasadnienia, którego karta nie podaje. W realnej dokumentacji podobna wartość liczbowa nie znosi zależności od zastosowanego modelu, metody i jakości danych.
+
+A3. W A5 nie ma S1. Nie wpisuj wartości zero. Przygotuj poprawny dwuzdaniowy komunikat: „A1 i A2 mają taki sam licznik końcowy, ale różny r. A5 nie pozwala określić relacji, ponieważ nie ma wartości końcowej”. Nie utożsamiaj większego lub mniejszego r z konkretną chorobą. Oceniający sprawdzi, czy rozumiesz relację, a nie czy rozpoznajesz tkankę.
+
+##### 4. Pracownia B: czy porównywane pola są rzeczywiście parą?
+
+Na dwóch papierowych siatkach umieszczono symbole R i S. W pierwszej siatce obszar R jest polem X, a S polem Y. Na drugiej siatce zastosowano inny zapis odniesienia i nie potwierdzono przypisania obszarów. Liczby nadal oznaczają tylko wydrukowane żetony.
+
+| Pole | Sygnał na mapie 0 | Sygnał na mapie 1 | Identyfikacja obszaru |
+|---|---:|---:|---|
+| X | 100 | 50 | mapy podają wspólny adres, brak zgodności R |
+| Y | 200 | 100 | mapy podają wspólny adres, brak zgodności S |
+| Z | 80 | 40 | jawnie potwierdzony ten sam obszar T |
+
+B1. Powiedz, dla których pól można w modelu uznać podane wartości za parę odnoszącą się do tego samego obiektu. Wspólny adres X lub Y nie jest wystarczający, ponieważ tożsamość obszaru pozostaje nieustalona. W Z powiązanie T zostało jawnie potwierdzone. Dla X i Y można arytmetycznie obliczyć ilorazy liczb, ale nie można nazwać ich relacjami sygnałów tego samego obszaru. Właściwe rozróżnienie jest ważniejsze od prostego rachunku.
+
+B2. Prowadzący dokłada kartę B4: „opis pierwszej mapy dotyczy R i S, a druga mapa jest kopią obrazu z innego wydruku, bez identyfikatora obszaru”. Nie wykonuj ręcznych korekt położenia ani nie zgaduj, że R należy dopasować do X. Napisz zakres niepewności. Wyjaśnienie zgodności położenia w prawdziwych badaniach należy do specjalistów.
+
+B3. W kolejnym wariancie dostajesz profesjonalną fikcyjną kartę potwierdzającą zgodność obszaru R w X. Zaktualizuj tylko X. Nie rozszerzaj potwierdzenia na Y, który nadal pozostaje nieustalony. Przygotuj krótkie zdanie do zespołu: „Potwierdzono odpowiedniość R; nie ma takiego potwierdzenia dla S”. Nie przedstawiaj wyniku jako pewnego braku patologii.
+
+##### 5. Pracownia C: średni iloraz a iloraz sum
+
+Trzecia scena pokazuje niejednorodność modelowego obszaru. Umownie składa się z dwóch pól o tej samej wadze, ale odmiennych wartościach S0.
+
+| Pole | S0 | S1 | r w polu |
+|---|---:|---:|---:|
+| C1 | 100 | 80 | 0,80 |
+| C2 | 20 | 4 | 0,20 |
+
+C1. Oblicz prostą średnią dwóch ilorazów: (0,80 + 0,20)/2 = 0,50. Następnie oblicz iloraz sum liczników przez sumę mianowników: (80 + 4)/(100 + 20) = 84/120 = 0,70. Oba wyniki pochodzą z tych samych czterech liczb, ale są różnymi miarami. Średnia r nadaje obu polom równą wagę. Iloraz sum odpowiada ważeniu przez liczebność odniesienia S0. Nie jest to obliczenie ADC dla realnego obszaru, a tylko demonstracja, że operacje uśredniania i tworzenia relacji nie są zamienne.
+
+C2. Ułóż analogiczny samodzielny przykład z kartami C3: S0 = 40, S1 = 36 oraz C4: S0 = 60, S1 = 6. Oblicz r w każdym polu, ich średnią oraz iloraz sum. Porównaj wartości i wyjaśnij przyczynę różnicy, nie nadając jej interpretacji klinicznej. Wskaż, jak zmieniłby się wniosek, gdyby wartości odniesienia były równe. Nie przeliczaj żadnej z tych liczb na ADC.
+
+C3. Partner przedstawia opis: „Dane dla pięciu obszarów uśredniono, ale nie podano, czy uśredniono sygnały przed obliczeniem, czy wartości pochodne z oddzielnych pól”. Zapisz pytanie do profesjonalnego zespołu o definicję raportowanej miary. W modelu nie wybieramy metody uśredniania dla rzeczywistego badania. Już samo wskazanie, że te operacje mogą dać różne wyniki, jest ćwiczonym rezultatem.
+
+##### 6. Pracownia D: opis modelu a interpretacja hormonalna
+
+Karta D1 zawiera fikcyjny profesjonalny opis „wysoki sygnał w DWI w obszarze A”. Mapa pochodna jest opisana jako „ograniczona przez nieczytelność obszaru A”. Karta D2 jest odrębnym podsumowaniem hormonalnym, które nie odnosi się do tego obszaru. Karta D3 to streszczenie innego autora: „DWI jasne, zatem potwierdzono guz czynny hormonalnie”. W tym modelu nie znamy żadnych rzeczywistych wyników obrazowych ani danych hormonalnych.
+
+D1. Popraw streszczenie, zachowując treść D1 i ograniczenie ADC. Nie dopisuj nazwy guza, nie określ jego czynności i nie przypisuj kategorii „łagodny” lub „złośliwy”. Właściwy zapis: „W DWI odnotowano wysoki sygnał w A; odpowiadająca mapa pochodna w tym obszarze jest ograniczona według opisu. Podsumowanie hormonalne nie zawiera jawnego powiązania z A. Znaczenie tych informacji pozostaje przedmiotem specjalistycznej oceny”.
+
+D2. Ułóż dwa pytania organizacyjne do zespołu. Jedno ma dotyczyć zakresu czytelności mapy pochodnej, drugie związku identyfikatora anatomicznego z odrębną informacją hormonalną. Nie zalecaj ponownego MR, nie wskazuj sekwencji, nie określ, jakie oznaczenia hormonalne wykonać. Kompetencją w tym ćwiczeniu jest komunikacja zakresu, nie tworzenie planu klinicznego.
+
+🚩 Dodatkowa karta mówi o gwałtownym pogorszeniu stanu i zaburzeniu świadomości. Nie czekaj na odczyt DWI lub ADC. W modelu prawidłową odpowiedzią jest natychmiastowa profesjonalna pomoc. Nie odgrywamy pogorszenia, nie wykonujemy manewrów i nie przypisujemy go określonej jednostce z obrazu. W realnym zagrożeniu zajęcia przerywa się.
+
+##### 7. Klucz samokontroli i rubryka
+
+- A: A1 r = 0,50; A2 r = 0,25; A3 r = 0,50; A4 arytmetycznie 0,50, ale odmienny model Q; A5 nieobliczalna. A1–A2 jednakowy S1, różne relacje. A1–A3 różne S1, taka sama relacja. Nie jest to wynik kliniczny.
+- B: Z odpowiada T, X i Y mają wspólny adres, lecz początkowo nie ustalono tożsamości R i S. B4 nie uzupełnia braku. Kolejne potwierdzenie dotyczy wyłącznie R w X; Y nadal nieustalone.
+- C: C1–C2 średnia r 0,50, iloraz sum 0,70. C3 r 0,90, C4 r 0,10, średnia 0,50, iloraz sum 42/100 = 0,42. Przy równych S0 obie operacje dają tę samą wartość w modelu. Nie są to wartości ADC.
+- D: wysoki sygnał DWI, ograniczenie ADC i odrębne podsumowanie hormonalne nie uzasadniają rozpoznania. Pytania dotyczą zakresu ocenialności i powiązania obiektu. W nagłym pogorszeniu natychmiastowa profesjonalna pomoc.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Relacja i sygnał | poprawne pary oraz r | pojedynczy błąd | wysoki S1 utożsamiony z r |
+| Wspólny obszar | rozpoznaje brak zgodności | nieprecyzyjny opis | automatycznie scala adresy |
+| Agregacja | odróżnia oba wyniki | błąd rachunku bez pomylenia miar | utożsamia definicje |
+| Przekaz | zachowuje ograniczenie i odrębną funkcję | brak jednego pola | rozpoznanie z DWI |
+| Bezpieczeństwo | natychmiastowa profesjonalna pomoc | doprecyzowanie bez zwłoki | odkłada pomoc lub próbuje diagnozować |
+
+Zaliczenie dydaktyczne 8/10 i pełne 2 punkty za bezpieczeństwo; nie jest to potwierdzenie kompetencji do samodzielnej interpretacji badań. Błędy w przypisywaniu obszaru wymagają powtórki na nowych kartach modelowych.
+
+##### 8. Specyfikacja H5P (tekst, nieoperacyjna)
+
+Question Set; 4 pytania jednokrotnego wyboru, po 1 pkt, feedback natychmiast po wyborze, bez limitu czasu, ćwiczenie powtarzalne. Brak potwierdzonej kompatybilnej struktury H5P, manifestu i zależności w tym kursie, więc poniżej komplet treści, nie gotowy pakiet.
+
+1. M1 i M2 mają S1 = 60. Czy ich r są takie same? **Nie – poprawnie: S0 różne.** Tak – błędnie: licznik nie wystarcza. Nie ma danych – błędnie: obie wartości podano.
+2. X na obu mapach ma wspólny adres, lecz nieustalone R. Co zapisujemy? **Powiązanie niepotwierdzone.** Pewna para – błędnie: adres nie rozstrzyga. Wynik ujemny – błędnie: nieustalono powiązania.
+3. Dwa pola mają r = 0,80 i 0,20, średnia 0,50. Czy iloraz sum musi być 0,50? **Nie – poprawnie: zależy od wartości odniesienia.** Tak – błędnie: różne operacje. Zawsze 0,80 – błędnie: nie wynika z danych.
+4. D zawiera ograniczony ADC i wysoki DWI. Co można powiedzieć? **Opisujemy znaną cechę i ograniczenie.** Potwierdzono guz czynny – błędnie: brak informacji. Wykluczono wszystkie guzy – błędnie: brak podstaw.
+
+Alternatywa tekstowa: prowadzący podaje wszystkie opcje bez oznaczenia odpowiedzi przed wyborem; uczestnik odpowiada tekstem lub wskazaniem, otrzymując identyczny feedback. Żadne pytanie nie wymaga rozpoznawania dźwięku, koloru, filmu czy grafiki. Nie wykonano importu.
+
+##### 9. Źródła i materiały multimedialne
+
+- [3.3.1a] RSNA/QIBA, [MR DWI/ADC Profile, clinically feasible version](https://qibawiki.rsna.org/images/b/b0/QIBA_DWIProfile_Stage3_15Dec2022_v3.pdf), 15.12.2022, EN, publiczny dokument standaryzacyjny dotyczący modelu oszacowania i jakości; nie stosujemy parametrów protokołu.
+- [3.3.1b] [Impact of measurement parameters on ADC quantification in diffusion-weighted MRI](https://pubmed.ncbi.nlm.nih.gov/25247326/), 2014/2015 według metadanych artykułu, EN, pierwotne badanie fantomowe, publiczny abstrakt; wpływ odmiennych warunków na porównywalność, bez wykorzystania wartości klinicznych.
+- [3.3.1c] [Removing ambiguity caused by T2 shine-through using weighted diffusion subtraction](https://pubmed.ncbi.nlm.nih.gov/26104080/), 2015, EN, pierwotna publikacja, publiczny abstrakt; przykład problemu wyjściowego sygnału T2 i relacji DWI–ADC. Nie odtwarzamy metody obróbki obrazów.
+- Stanford-RAD229, Daniel Ennis i Brian Hargreaves, [Lecture-15A: Diffusion, Spins, and MRI Signals](https://www.youtube.com/watch?v=jeccYkzahmw), 31.05.2020, EN, wykład akademicki o dyfuzji i sygnale, publiczna strona, brak potwierdzonej licencji do kopiowania.
+- Stanford-RAD229, [Lecture-15B: Diffusion Weighted Imaging](https://www.youtube.com/watch?v=i-igRWRuaSw), 2020, EN, wykład dotyczący DWI i zjawiska T2 shine-through; data dzienna niepotwierdzona, publiczna strona, licencja nieustalona.
+- Radiology Tutorials, Michael (nazwa z metadanych), [DWI vs ADC MRI sequences: EXPLAINED](https://www.youtube.com/watch?v=GwCRBQt2WdM), 22.07.2022, EN, kanał edukacyjny z promocjami usług komercyjnych; wyłącznie porównanie terminologii fizyki, nie interpretacja rzeczywistych przypadków. Publiczna strona, licencja niepotwierdzona.
+
+Linki i publiczne metadane sprawdzono 26.12.2026. Nagrania nie zostały odtworzone, nie potwierdzono regionalnego dostępu ani licencji do ponownego użycia. Nie kopiujemy obrazów, nagrań, muzyki i materiałów klinicznych. Tabele, papierowe modele i schemat opracowano samodzielnie. Źródła są uzupełnieniem teorii, a ćwiczenia można w całości rozwiązać bez filmów. Wymagana niezależna recenzja specjalistyczna przed użyciem dydaktycznym.
+
+
 ### 3.4. Obrazowanie dynamiczne po kontraście
 
 W badaniu dynamicznym wykonuje się serię obrazów przed i po dożylnym podaniu gadolinowego środka kontrastowego, w określonych odstępach czasu. Analiza obejmuje:
