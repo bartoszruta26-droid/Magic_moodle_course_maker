@@ -663,6 +663,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 ## Moduł 9. Dokumentacja i interpretacja wyników
 
 ### 9.1. Standard dokumentacji neurologicznej
+
+[Materiał praktyczny](9_1_standard_dokumentacji_neurologicznej.md) · [H5P: mapa statusu dokumentu](h5p/09_01_mapa_statusu.h5p)
 - Dane identyfikacyjne i data badania
 - Powód badania i istotne informacje z wywiadu
 - Warunki i ograniczenia badania

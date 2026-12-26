@@ -199,7 +199,7 @@ W dokumentacji fizjoterapeutycznej opis stanu funkcjonowania uwzględnia ICF zgo
 
 ### 4.6. Aktualność przepisów
 
-Na dzień opracowania rozdziału (28 listopada 2026 r.) punktem odniesienia dla rozporządzenia Ministra Zdrowia w sprawie rodzajów, zakresu i wzorów dokumentacji medycznej oraz sposobu jej przetwarzania jest tekst jednolity ogłoszony w Dz.U. z 2026 r. poz. 1391. Uwzględnia on zmiany z lat 2025–2026, w tym zmiany wchodzące w życie 1 stycznia i 1 lipca 2026 r. W szczególności nie należy opierać szkolenia wyłącznie na dawnych tekstach jednolitych z 2022 lub 2024 r.
+Na dzień opracowania rozdziału (28 listopada 2026 r.) punktem odniesienia dla rozporządzenia Ministra Zdrowia w sprawie rodzajów, zakresu i wzorów dokumentacji medycznej oraz sposobu jej przetwarzania jest tekst jednolity ogłoszony w Dz.U. z 2026 r. poz. 1391. Uwzględnia on zmiany z lat 2025–2026, w tym zmiany wchodzące w życie 1 stycznia i 1 lipca 2026 r. W szczególności nie należy opierać szkolenia wyłącznie na dawnych tekstach jednolitych z 2022 lub 2024 r. Aktualizacja 26.12.2026: należy uwzględnić rozporządzenie zmieniające Dz.U. 2026 poz. 1573, obowiązujące od 1.12.2026; zakres dotyczący dokumentów konsultacji omawia stacja 5.
 
 Każdy podmiot powinien okresowo weryfikować aktualność formularzy i procedur na podstawie oficjalnego tekstu aktu, a nie tylko materiałów komercyjnych, komentarzy lub starszych wzorów.
 
@@ -1001,6 +1001,21 @@ Podczas badania pacjent nagle traci przytomność.
 
 ---
 
+### Stacja 5. Karta konsultacji a opis konsultacji w e-Konsylium
+
+Aktualizacja z 26.12.2026: rozporządzenie Ministra Zdrowia z 25.11.2026, [Dz.U. poz. 1573](https://eli.gov.pl/eli/DU/2026/1573/ogl), obowiązuje od 1.12.2026. Pełny [tekst urzędowy PDF](https://eli.gov.pl/api/acts/DU/2026/1573/text/O/D20261573.pdf) odczytano. W §1 wprowadzono między innymi dwa rodzaje dokumentów dotyczących e-Konsylium oraz §§68c–68d określające ich zakres. W tej stacji odróżniamy kartę zlecenia konsultacji od opisu przeprowadzonej konsultacji. Dokumenty mają odrębne role i nie można traktować wystawienia pierwszego jako dowodu, że drugi powstał. Nie tworzymy prawdziwych dokumentów medycznych ani identyfikatorów osoby, a modelowa karta nie zastępuje wymogów systemu.
+
+| Fikcyjna karta | Ustalony ślad | Granica wniosku |
+|---|---|---|
+| K1 | W modelu istnieje karta konsultacji wraz z metryką wystawienia | Nie jest to jeszcze potwierdzenie wykonanej konsultacji. |
+| K2 | W modelu istnieje opis, ale nie wiadomo, czy został powiązany z właściwą pozycją | Sprawdzić powiązanie w zatwierdzonym systemie, nie zgadywać tożsamości. |
+| K3 | Do notatki przeniesiono dawny tekst badania, bez ponownej obserwacji | Oznaczyć źródło historyczne; nie nazywać go obecnym wynikiem. |
+| K4 | Zespół potwierdził przyjęcie zgłoszenia o nagłym zagrożeniu | Nie odraczać właściwej pomocy dla kompletowania formalności ani utożsamiać odbioru z wykonaniem. |
+
+Nowelizacja rozróżnia podpis lekarza kierującego w §68c ust. 2 od zasad podpisywania opisu w §68d ust. 3, z określonym wyjątkiem dotyczącym szczególnej sytuacji onkologicznej. Uczestnik odszukuje oba ustępy i zapisuje, na czym polega różnica rodzaju dokumentu. Nie ćwiczy uprawnień lekarza ani nie używa danych pacjentów; przed wdrożeniem rzeczywistego formularza wymagana jest fachowa ocena prawna i organizacyjna. Przepis przejściowy §2 dotyczy informacji o Karcie Opieki Kardiologicznej do momentu uruchomienia odpowiedniego systemu; aktualny stan uruchomienia nie był sprawdzany, więc nie orzekamy jego zastosowania.
+
+Dodatkowo odczytaj [AHRQ PSNet: Copy and Paste Notes and Autopopulated Text in the Electronic Health Records](https://psnet.ahrq.gov/web-mm/copy-and-paste-notes-and-autopopulated-text-electronic-health-record), EN. Wskaż, dlaczego przenoszenie wpisu z dawnych badań nie potwierdza jego aktualności. Nie kopiujemy przypadków z publikacji. [H5P: mapa statusu dokumentu](h5p/09_01_mapa_statusu.h5p) zawiera klikalną infografikę, cztery etapy i trzy pytania wraz z objaśnieniami. Alternatywa tekstowa: źródło, karta, opis, przekaz. Autorski GIF przedstawia rozróżnienie stanów, bez symulowania badania. Pakiet wymaga testu Moodle.
+
 ## 23. Najczęstsze błędy i sposoby zapobiegania
 
 | Błąd | Skutek | Zapobieganie |
@@ -1162,6 +1177,9 @@ Dobra dokumentacja służy pacjentowi, zespołowi i prawdzie klinicznej. Jej cel
 23. European Data Protection Board. **Guidelines and recommendations on data protection.** [EDPB](https://www.edpb.europa.eu/).
 24. HL7 International. **FHIR – Fast Healthcare Interoperability Resources.** [HL7 FHIR](https://www.hl7.org/fhir/).
 25. Digital Imaging and Communications in Medicine. **DICOM Standard.** [DICOM](https://www.dicomstandard.org/).
+
+26. Minister Zdrowia. Rozporządzenie z 25 listopada 2026 r., Dz.U. poz. 1573. [ELI](https://eli.gov.pl/eli/DU/2026/1573/ogl), pełny PDF odczytano 26.12.2026.
+27. AHRQ PSNet. Copy and Paste Notes and Autopopulated Text in the Electronic Health Records. [Źródło](https://psnet.ahrq.gov/web-mm/copy-and-paste-notes-and-autopopulated-text-electronic-health-record), EN, 26.12.2026.
 
 ### Uwagi do bibliografii i aktualizacji
 
