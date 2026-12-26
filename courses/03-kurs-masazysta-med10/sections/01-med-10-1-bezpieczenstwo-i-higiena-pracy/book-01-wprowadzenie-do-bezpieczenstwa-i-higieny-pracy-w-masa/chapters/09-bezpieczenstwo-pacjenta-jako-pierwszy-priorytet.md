@@ -61,6 +61,31 @@ Po dwa punkty za rozpoznanie ograniczeń, autonomię, właściwe reagowanie na z
 
 **Pamiętaj:** prawda — opisuj rzeczywiście wykonane czynności; piękno — szanuj intymność człowieka; sprawiedliwość — stosuj właściwe zasady bezpieczeństwa niezależnie od ceny usługi.
 
+## 7. Pracownia D — rozróżnienie zagrożenia, zdarzenia i jego następstwa
+
+[WHO: Patient safety incident reporting and learning systems](https://www.who.int/publications/i/item/9789240010338) [5] opisuje wykorzystanie informacji o zdarzeniach do uczenia się i poprawy bezpieczeństwa. [Materiały szkoleniowe WHO dotyczące pojęć bezpieczeństwa](https://cdn.who.int/media/docs/default-source/patient-safety/curriculum-guide/resources/ps-curr-handouts/course01a_handout_patient-safety-definitions.pdf#page=3) [6] pomagają odróżnić sytuacje, w których zdarzenie nie dotarło do osoby, od sytuacji, w których dotarło bez dostrzegalnej szkody. W obu przypadkach informacja może ujawnić słabość organizacji. Szkoda jest odrębnym pojęciem od przyczyny, a ustalenie winy osoby nie jest zadaniem uczestnika kursu. Nie reprodukujemy pełnej klasyfikacji WHO; tworzymy własne przykłady oparte na czterech rozróżnieniach.
+
+Na stole umieszczamy fikcyjne opisy dotyczące stanowiska usługowego. Nie ma narzędzi, pacjentów ani danych dotyczących zdrowia. Prowadzący prosi o ustalenie, czy opis wskazuje na potencjalne zagrożenie, zdarzenie zatrzymane przed dotarciem do osoby, zdarzenie bez udokumentowanej szkody czy zdarzenie z opisanym następstwem. Jeśli nie ma danych o następstwie, uczciwy zapis brzmi „nie ustalono”; nie można wówczas automatycznie przypisać zdarzenia do kategorii bez szkody. Własne określenia stosujemy jako ćwiczenie, nie formalną klasyfikację obowiązującą w polskich podmiotach leczniczych.
+
+| Karta | Modelowy opis | Wniosek do ćwiczenia |
+|---|---|---|
+| BP7 | Przed planowaną usługą dostrzeżono potencjalne zagrożenie organizacyjne. Opis nie zawiera zdarzenia. | Zagrożenie, które wymaga właściwego rozwiązania przed działaniem. |
+| BP8 | Pomyłkę w przygotowaniu fikcyjnego rekordu wykryto przed wykorzystaniem go w opiece. | Zdarzenie zatrzymane przed dotarciem do osoby. |
+| BP9 | Opis wskazuje, że zdarzenie dotarło do osoby, a w fikcyjnym modelu potwierdzono brak dostrzegalnej szkody. | Zdarzenie bez stwierdzonej szkody; nadal ważne dla uczenia się. |
+| BP10 | W modelu zdarzenie wiąże się z udokumentowanym szkodliwym następstwem. | Opis szkody i zapewnienie właściwej pomocy; bez ustalania winy. |
+| BP11 | Nie wiadomo, czy zdarzenie dotarło do osoby. | Dane niepełne, potrzebne wyjaśnienie we właściwym trybie. |
+| BP12 | Opis nie zawiera informacji o następstwach. | Nie zastępować braku informacji stwierdzeniem „bez szkody”. |
+
+Podczas oceny uczestnik nie odgrywa osoby poszkodowanej ani nie jest zachęcany do zgłaszania własnych historii. Jeśli rzeczywiście dzieje się coś zagrażającego zdrowiu lub życiu, pierwszeństwo ma odpowiednia ochrona i pomoc medyczna, a nie klasyfikacja. W Polsce w bezpośrednim zagrożeniu właściwe są 112/999 i instrukcje dyspozytora. Nie prowadzimy samodzielnych dochodzeń.
+
+## 8. Pracownia E — od zapisu do weryfikacji poprawy
+
+Na fikcyjnej karcie zapisano trzy różne chwile: moment dostrzeżenia problemu, przekazanie go osobie odpowiedzialnej i potwierdzenie działań naprawczych. Uczestnik rozróżnia statusy: zgłoszone, przekazane, działanie zaplanowane, działanie potwierdzone. Nie przypisujemy zdarzeniu statusu rozwiązania tylko dlatego, że wpis został wysłany. W każdej rubryce ograniczamy zakres informacji do potrzeb zadania i nie wykorzystujemy prawdziwych danych.
+
+W przykładzie 12 fikcyjnych zgłoszeń dotyczy dziesięciu odrębnych problemów organizacyjnych. Sześć problemów ma potwierdzony plan korekty, a cztery z nich mają dodatkowy dowód dokonania sprawdzenia po korekcie. Odsetek problemów z planem: 6/10 = 60%. Odsetek problemów po sprawdzeniu: 4/10 = 40%. Wśród problemów z planem: 4/6 ≈ 66,7%. Nie dzielimy liczby problemów po sprawdzeniu przez liczbę zgłoszeń, jeśli opisujemy udział rozwiązanych problemów. Liczby mówią o etapie dokumentacji, nie o rzeczywistej częstości szkód ani o kwalifikacjach personelu. Zwiększenie liczby zgłoszeń może wynikać z różnych przyczyn i nie jest samo w sobie miernikiem pogorszenia bezpieczeństwa.
+
+Zaliczenie pracowni wymaga rozróżnienia sytuacji i skutku, poprawnej arytmetyki, neutralnego języka oraz wskazania właściwej odpowiedzialności. Nie publikujemy danych o pacjentach. Ochrony nie odkładamy w oczekiwaniu na zakończenie analizy. Zachowany H5P służy powtórzeniu zasad pierwszeństwa bezpieczeństwa, nie klasyfikacji rzeczywistych zdarzeń.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -68,6 +93,9 @@ Po dwa punkty za rozpoznanie ograniczeń, autonomię, właściwe reagowanie na z
 3. RPP. [Prawo do poszanowania intymności i godności](https://www.gov.pl/web/rpp/prawo-do-poszanowania-intymnosci-i-godnosci), PL.
 4. Pacjent.gov.pl. [Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke), PL.
 
-Dostęp 26.12.2026. Odsyłacze bez reprodukcji. Grafikę i ćwiczenia opracowano autorsko. Materiał w rozbudowie do minimum 2500 słów; recenzja i pilotaż Moodle pozostają otwarte.
+5. WHO. [Patient safety incident reporting and learning systems: technical report and guidance](https://www.who.int/publications/i/item/9789240010338), 2020, EN.
+6. WHO. [Patient safety definitions: materiały szkoleniowe](https://cdn.who.int/media/docs/default-source/patient-safety/curriculum-guide/resources/ps-curr-handouts/course01a_handout_patient-safety-definitions.pdf#page=3), EN.
+
+Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Grafikę i ćwiczenia opracowano autorsko. Materiał w rozbudowie do minimum 2500 słów; recenzja i pilotaż Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
