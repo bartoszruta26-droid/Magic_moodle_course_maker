@@ -5756,7 +5756,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 100.9. Plan rozwoju rodziny
 - Plik: `100_09_plan_rozwoju_rodziny.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny rozpoczęty, do pogłębienia i recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](100_09_plan_rozwoju_rodziny.md)
+- [Bank pytań GIFT](question-bank/100_09.gift)
 
 ## Moduł 17. Katecheza porównawcza
 
