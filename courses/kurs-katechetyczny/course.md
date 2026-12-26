@@ -1715,7 +1715,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.11. Rola dziadków i dalszych krewnych
 - Plik: `28_11_rola_dziadkow_i_dalszych_krewnych.md`
-- Status: materiał praktyczny w rozbudowie (666 słów treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1419 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](28_11_rola_dziadkow_i_dalszych_krewnych.md)
 - [H5P do pilotażu](h5p/28_11_mapa_wiezi_pokoleniowych.h5p)
 

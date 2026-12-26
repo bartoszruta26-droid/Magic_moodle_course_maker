@@ -56,6 +56,45 @@ Opis alternatywny: zacznij od potrzeb dziecka oraz właściwych ról. Gdy pojawi
 
 Student przygotowuje fikcyjny plan wspólnej aktywności oraz krótką notatkę o jej granicach. Po 0–2 punkty za rozpoznanie potrzeb, poprawne użycie źródeł, dostępność, właściwe role oraz bezpieczeństwo. Krytycznym błędem jest wymuszanie kontaktu z osobą stwarzającą zagrożenie lub przypisywanie jej automatycznie nieudokumentowanych uprawnień. Zaliczenie nie jest oceną osobistej sytuacji rodzinnej.
 
+## 7. Pracownia D — wzajemność między pokoleniami bez stereotypów
+
+[WHO, Connecting generations: planning and implementing interventions for intergenerational contact](https://www.who.int/publications/i/item/9789240070264) [6] przedstawia wskazówki organizowania kontaktu między pokoleniami służącego ograniczaniu stereotypów wieku. Źródło to dotyczy działań społecznych i edukacyjnych, a nie obowiązku uczestniczenia w spotkaniach rodzinnych. W połączeniu z refleksją [Amoris laetitia, 191–193](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [1] można rozważyć, jak organizować przestrzeń dla osób o różnym doświadczeniu, zachowując ich podmiotowość. Nie sprowadzamy osób starszych do roli opiekunów ani dzieci do roli odbiorców pouczeń. Każdy może posiadać umiejętności istotne dla innych, a udzielanie pomocy powinno wynikać z rzeczywistych możliwości i odpowiedzialnych uzgodnień.
+
+W typowym ćwiczeniu projektowym prowadzący przedstawia fikcyjną lokalną bibliotekę, która chce zorganizować rodzinne spotkanie o historii miejscowości. Dzieci i seniorzy mogą przygotować propozycje, wybrać role albo nie brać udziału. Nie zakładamy, że każdy uczestnik ma dziadków, utrzymuje kontakt z rodziną lub chce mówić o przeszłości. Tematem może być fikcyjna postać, legenda, historyczna mapa lub publicznie dostępna fotografia, której warunki użycia wcześniej ustalono. Nie żądamy prawdziwych danych, zdjęć mieszkań, nazwisk krewnych ani informacji o relacjach domowych.
+
+| Karta | Modelowy problem | Propozycja respektująca godność |
+| --- | --- | --- |
+| W1 | Organizator zakłada, że osoby starsze nie nauczą się obsługi urządzenia | Zapytać o rzeczywiste umiejętności i potrzebę pomocy, nie przypisywać deficytu na podstawie wieku. |
+| W2 | Dzieci mają wyłącznie słuchać, seniorzy wyłącznie opowiadać | Przewidzieć role dobrowolne i wymienne, w tym wspólne zadania. |
+| W3 | Plan zakłada wielogodzinne obecności dorosłych, ale część osób może uczestniczyć krótko | Zaproponować dostępną formę lub krótszy czas bez stygmatyzacji. |
+| W4 | Uczestnik nie chce opowiadać o rodzinie | Umożliwić wybór fikcyjnego tematu lub rezygnację bez uszczerbku dla oceny. |
+| W5 | Dziecko ma odpowiadać za pogodzenie skłóconych dorosłych | Nie przypisywać mu takiej roli; sprawy dorosłych rozwiązuje się właściwą drogą. |
+| W6 | Rodzina chce włączyć do spotkania osobę, z którą kontakt budzi obawy o bezpieczeństwo | Nie wymuszać kontaktu; wykorzystywać odpowiednie procedury ochrony. |
+
+### 7.1. Projekt spotkania na danych fikcyjnych
+
+Na pierwszym etapie grupa określa cel edukacyjny, np. poznawanie historii miejsca i współpracę przy opracowaniu fikcyjnego archiwum. Na drugim przygotowuje plan dostępności: materiał tekstowy łatwy do odczytu, możliwość krótkiej rozmowy w uzgodnionych warunkach, alternatywną aktywność bez publicznego wystąpienia. W trzecim opisuje, kto odpowiada za organizację, za bezpieczeństwo uczestników i za sprawdzenie źródeł. Nie tworzymy sytuacji samodzielnych, niekontrolowanych kontaktów z dziećmi. W rzeczywistej organizacji należy przestrzegać stosownych zasad ochrony małoletnich, prywatności i odpowiedzialności opiekunów.
+
+Zadanie kończy się dwoma projektami programu: dla osób chcących rozmawiać oraz dla osób wolących pracę z materiałem tekstowym. Oba warianty mają ten sam cel edukacyjny. W modelu uczestnicy mogą wspólnie ułożyć chronologię zdarzeń na podstawie fikcyjnego opowiadania, porównać opisy przedmiotów dawnych i współczesnych albo ułożyć pytania, które służą poznaniu historii, a nie wypytywaniu o osobiste konflikty. Dorosły odpowiada za odpowiednią organizację i bezpieczeństwo. Dziecko nie jest odpowiedzialne za wykonanie zadań, które należą do opiekuna.
+
+## 8. Pracownia E — pamięć rodziny i ochrona prywatności dziecka
+
+W rozmowie o przekazywaniu historii ważne jest rozróżnienie między zachowaniem wspomnień i publicznym udostępnianiem informacji. [Konwencja o prawach dziecka, art. 16](https://www.unicef.org/child-rights-convention/convention-text) [3] przewiduje ochronę dziecka przed arbitralną lub bezprawną ingerencją w prywatność. [Wersja UNICEF dla dzieci](https://www.unicef.org/child-rights-convention/convention-text-childrens-version) [4] daje przykład przystępnego objaśnienia. Tekst konwencji służy analizie praw i odpowiedzialności państw, a nie rozstrzyganiu konkretnej sprawy o publikację wizerunku czy kontakt rodzinny. W razie rzeczywistej wątpliwości trzeba sprawdzić właściwe przepisy i uprawnienia. Sam fakt pokrewieństwa nie przesądza, że dowolne upublicznienie informacji jest dopuszczalne.
+
+W ćwiczeniu przygotuj neutralny tekst o fikcyjnej pamiątce. Zamiast podawać rzeczywiste nazwiska i konkretne adresy, użyj wymyślonych danych lub opisu przedmiotu bez identyfikowania osoby. Następnie zaprojektuj trzy wersje prezentacji: wyłącznie do odczytu przez autora, dla ustalonego zamkniętego grona i publiczną wersję edukacyjną. Zastanów się, jakiej zgody, podstawy i oceny bezpieczeństwa wymaga rzeczywiste udostępnianie. Nie publikuj żadnych plików ani nie zapisuj prawdziwych danych w narzędziu ćwiczeniowym. 
+
+| Karta | Fikcyjna sytuacja | Modelowa decyzja |
+| --- | --- | --- |
+| P1 | Krewny chce zamieścić zdjęcie z podpisem umożliwiającym rozpoznanie dziecka | Wstrzymać publikację do właściwego ustalenia podstawy, bezpieczeństwa oraz zakresu. |
+| P2 | Uczestnik chce opowiedzieć o miejscowości bez historii własnej rodziny | Zapewnić możliwość wybrania tematu publicznego lub fikcyjnego. |
+| P3 | Na karcie opowieści znajdują się cudze prywatne informacje | Wycofać je z materiału grupowego; nie cytować w publicznym raporcie. |
+| P4 | Osoba zmieniła decyzję o udostępnieniu fikcyjnego materiału | W projekcie odnotować aktualną wolę i sprawdzić, jakie działania są możliwe w danej sytuacji. |
+| P5 | Organizator uważa brak sprzeciwu za zgodę na publikację | Nie wywodzić zgody z milczenia bez właściwej podstawy. |
+| P6 | Zgłoszenie dotyczy krzywdzenia dziecka | Pierwszeństwo ma odpowiednia ochrona, nie kompletowanie albumu ani publiczna dyskusja. |
+
+Każdy zespół przedstawia jedną poprawkę językową, np. zastępuje wezwanie „pokaż rodzinne zdjęcie” propozycją „wybierz fikcyjny lub publiczny eksponat”. Prowadzący ocenia dostępność i granice organizacji, nie prywatne doświadczenia. Zaliczenie ćwiczeń nie wymaga pokazywania zdjęć rodzinnych, zgody na kontakt ani deklarowania jakichkolwiek przekonań.
+
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 191–193, PL.
@@ -63,5 +102,7 @@ Student przygotowuje fikcyjny plan wspólnej aktywności oraz krótką notatkę 
 3. UNICEF. [Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text), art. 3, 12, EN.
 4. UNICEF. [Children's version of the Convention](https://www.unicef.org/child-rights-convention/convention-text-childrens-version), EN.
 5. Kodeks rodzinny i opiekuńczy, tekst jedn. Dz.U. 2026 poz. 236, [art. 113⁶](https://eli.gov.pl/api/acts/DU/2026/236/text/T/D20260236L.pdf#page=22), PL.
+
+6. WHO. [Connecting generations: planning and implementing interventions for intergenerational contact](https://www.who.int/publications/i/item/9789240070264), 2023, EN; odsyłacz do oficjalnej publikacji.
 
 Dostęp 26.12.2026. Odsyłacze publiczne, bez reprodukowania materiału; niezależna recenzja i test Moodle pozostają otwarte.
