@@ -177,6 +177,129 @@ Przed oddaniem pracy odhacz pięć punktów: zapisano język i pochodzenie źró
 
 W notatce końcowej rozróżnij także datę publikacji od daty weryfikacji. Starszy dokument historyczny może być odpowiedni do opisu tradycji, lecz nie zastępuje aktualnych źródeł dotyczących ryzyka. Przy każdym zdaniu o skutku zdrowotnym zapytaj, czy jego podstawa jest rzeczywiście odpowiednia dla populacji, produktu oraz wyniku, o których mowa. Jeśli odpowiedź pozostaje niepewna, zmień zdanie na pytanie badawcze zamiast formułować rekomendację.
 
+
+
+### 9.1. 🗺️ Pracownia inwentarza porównawczego: nazwa, jednostka, domena i relacja
+
+**Zakres i cel:** porównać opisy niematerialnego dziedzictwa dotyczącego tradycyjnych sposobów troski o dobrostan bez utożsamiania nazwy, praktyki, domeny katalogowej i produktu. Podrozdział dotyczy jedynie pracy redakcyjnej z wymyślonymi kartami A–H, nie praktyk leczniczych, rzeczywistych zwyczajów ani wypowiedzi żyjących ludzi. Cel różni się od wcześniejszej pracowni pochodzenia i historii źródeł: tutaj sprawdzamy, co jest jednostką spisu oraz jakie relacje między rekordami są rzeczywiście uzasadnione. Nie tworzymy rankingu systemów medycznych. Nie wykonujemy zabiegów, rytuałów, badań, nie odtwarzamy przepisów, nie pytamy uczestników o zdrowie i nie zbieramy informacji od społeczności.
+
+#### 1. Teoria: jedna nazwa nie zawsze znaczy jeden element
+
+UNESCO w przewodnikach dotyczących inwentaryzacji niematerialnego dziedzictwa podkreśla udział społeczności i możliwość dostosowywania klasyfikacji do lokalnych warunków. Wspólnoty mogą różnie definiować zakres elementu, a ten sam element może być przypisany do więcej niż jednej domeny. Katalog służy rozpoznaniu i ochronie dziedzictwa, nie dowodzeniu skuteczności klinicznej ani wyznaczaniu jednolitej hierarchii tradycji. Różne jednostki opisu mogą obejmować wspólną nazwę, powiązane przejawy, lokalne odmiany, różne sposoby przekazu lub element rozumiany jako szerszy zespół praktyk. Na potrzeby kursu nie ustalamy samodzielnie tożsamości rzeczywistej tradycji; ćwiczymy rozpoznawanie zakresu tego, co zapisano w modelowym rejestrze.
+
+Można na przykład spotkać dwie karty z nazwą „Przekaz A”. To nie jest jeszcze dowód, że dotyczą jednej praktyki. Nazwa może być wieloznaczna, tłumacz mógł użyć podobnego terminu do dwóch różnych pojęć, albo publiczny katalog może przedstawiać pod tą nazwą szerszy zbiór. Dwa rekordy mogą zarazem mieć odmienne nazwy lokalne, lecz wspólnoty w określonym kontekście uznają opisywaną praktykę za wspólną. Nawet przy uzasadnionym powiązaniu nie kasujemy nazw lokalnych, jeśli są ważnym elementem opisu. Wspólna etykieta klasyfikacyjna ułatwia wyszukiwanie, ale nie zastępuje odrębności ludzi, języka, historii i zakresu treści.
+
+Zdefiniujmy cztery odrębne właściwości karty:
+
+| Pole | Co opisuje | Czego nie rozstrzyga |
+|---|---|---|
+| N | nazwę oryginalną i nazwę roboczą w języku kursu | pełnej tożsamości praktyki |
+| J | jednostkę i zakres opisu: element, wariant, zbiór, przejaw | liczby produktów lub osób |
+| D | klasyfikację jednej lub więcej domen | rzeczywistej liczby niezależnych elementów |
+| R | udokumentowaną relację do innych kart | skuteczności, wyłącznego pochodzenia lub wyższości |
+
+Rozróżniamy trzy kategorie relacji: zgodność zakresu, częściowe nakładanie i nieustalony związek. Są to etykiety dydaktyczne, nie formalne kategorie prawne. Jeżeli dwa opisy obejmują identyczny zakres w określonych warunkach, można powiązać je jako zgodne w tym właśnie zakresie. Jeżeli jeden opis dotyczy zbioru działań, a drugi jednego jego aspektu, związek ma charakter „część–całość”, nie pełnej równoważności. Jeśli opisy nie dostarczają wystarczających danych, pozostawiamy relację otwartą. To szczególnie ważne, gdy źródła korzystają z odmiennych języków. Brak potwierdzonej równoważności to nie dowód braku związku.
+
+Katalog może podawać jednocześnie domenę wiedzy o środowisku i domenę praktyk społecznych. W takim przypadku jeden element pojawia się pod dwoma filtrami. Liczenie wpisów według filtrów daje liczbę przypisań, która może przewyższać liczbę elementów. Jeżeli istnieją też karty związane relacją całość–część, nie mieszamy liczby jednostek niższego szczebla ze zbiorami nadrzędnymi. Każdy odsetek powinien mieć wskazaną jednostkę oraz zakres rejestru. W ćwiczeniach obliczenia są wyłącznie ilustracją porządku dokumentacyjnego, nie miarą popularności w rzeczywistej populacji.
+
+```mermaid
+flowchart LR
+ A["🗂️ Rekord"] --> B["Nazwa lokalna"]
+ A --> C["Jednostka opisu"]
+ C --> D["Domeny i warianty"]
+ B --> E["Karta porównania"]
+ D --> E
+ E --> F{"Równoważność uzasadniona?"}
+ F -- "Tak, w danym zakresie" --> G["Powiązanie bez utraty nazw"]
+ F -- "Nie lub brak danych" --> H["Odrębne rekordy i jawna niewiadoma"]
+```
+
+**Tekst alternatywny:** zacznij od istniejącego rekordu. Odczytaj osobno nazwę lokalną, jednostkę opisu, klasyfikację domen i warianty. Zestaw je w karcie porównawczej. Jeśli źródła uzasadniają zgodność zakresu, powiąż rekordy z zachowaniem nazw. Jeśli nie, pozostaw je odrębne i odnotuj niewiadomą. Nie wnioskuj o skuteczności ani o wspólnej historii na podstawie kategorii.
+
+#### 2. Praktyka – cztery rozwiązane stanowiska
+
+**Stanowisko I. Dwie nazwy, trzy opisy.** W fikcyjnej społeczności P istnieje katalog przekazu wiedzy o otoczeniu. Karty A i B sporządzono w odmiennych językach. A ma nazwę lokalną „Koło P”, B nazwę „Krąg R”. Obydwie karty w tej symulacji zawierają jawnie odnotowane wskazanie uczestniczących wspólnot, że opisują ten sam element P-R w uzgodnionym, ograniczonym zakresie narracji edukacyjnej. Trzecia karta C używa polskiego tłumaczenia „krąg”, lecz dotyczy elementu S i innego rodzaju dokumentu. Nie ma informacji o powiązaniu S z P-R.
+
+| Karta | Nazwa lokalna lub zapis | Jednostka | Status relacji |
+|---|---|---|---|
+| A | Koło P | element P-R | uzgodniona z B |
+| B | Krąg R | element P-R | uzgodniona z A |
+| C | krąg | element S | nieustalony z A i B |
+
+Polecenie: wyznacz liczbę rekordów, liczbę rozpoznanych jednostek i liczbę nazw. Przygotuj krótką notatkę dla redaktora. Wskaż, której cechy nie ustalamy z samych słów.
+
+**Rozwiązanie.** Mamy trzy rekordy, dwie jednostki opisane w modelu i trzy zapisane postaci nazw. Nie utożsamiamy nazw językowych z jednostkami i nie redukujemy różnych lokalnych nazw wyłącznie do jednego polskiego tłumaczenia. Relacja A–B opiera się na informacji jawnie umieszczonej na kartach, nie na podobieństwie brzmienia. C pozostaje osobną jednostką w rejestrze, a rzeczywisty związek z P-R jest nieustalony. W raporcie piszemy: „Rejestr zawiera trzy karty odnoszące się do dwóch identyfikowanych jednostek. Nazwy Koło P i Krąg R zachowano zgodnie z opisem materiału; nie potwierdzono związku jednostki S z P-R”. Z modelu nie wynika nic o liczbie rzeczywistych wspólnot, rozpowszechnieniu praktyki, pierwszeństwie historycznym ani korzyściach zdrowotnych. Nie wolno też uznać C za błędnie nazwaną tylko dlatego, że dwie karty mają podobne tłumaczenie. To ważne rozróżnienie między możliwością wyszukiwania po słowie a poprawnym grupowaniem według jednostki.
+
+**Stanowisko II. Jednostki i przypisania do domen.** W wymyślonym katalogu są cztery identyfikatory: P, Q, R, S. Domenę X opisano jako wiedzę o otoczeniu, Y jako przekaz społeczny. Kategorie są fikcyjnie nazwane, bez odtwarzania konkretnej klasyfikacji narodowej. Nie dotyczą produktów ani osób.
+
+| Jednostka | Domena X | Domena Y |
+|---|---|---|
+| P | tak | tak |
+| Q | tak | nie |
+| R | nie | tak |
+| S | tak | tak |
+
+Zadaniem uczestnika jest policzyć osobno jednostki, przypisania i część wspólną domen, a potem poprawić nagłówek „W zbiorze znajduje się sześć tradycji, trzy środowiskowe i trzy społeczne”. Obliczenia wykonuje wyłącznie na kartach. Nie ma potrzeby odwiedzania rzeczywistej społeczności.
+
+**Rozwiązanie.** Cztery jednostki mają sześć przypisań, ponieważ P i S znajdują się w obu domenach. Domena X zawiera trzy identyfikatory P, Q, S; Y zawiera P, R, S. Część wspólna to P i S, czyli dwie jednostki. Suma zbiorów wynosi 3 + 3 − 2 = 4. Jeżeli poda się odsetek rekordów przypisanych do X wśród jednostek, wyniesie on 3/4 = 75%. Dla Y również 75%. Dwa odsetki sumują się do 150%, co nie oznacza błędu arytmetycznego: domeny nie są rozłączne. Jeśli zamiast tego pytamy o udział przypisań X wśród wszystkich przypisań, licznik wynosi trzy, mianownik sześć, wynik 50%. Odsetek 50% odpowiada teraz innemu pytaniu. Zapis „75% tradycji należy wyłącznie do X” byłby również błędny, ponieważ wyłącznie do X przypisano jeden identyfikator Q.
+
+Uczciwy nagłówek brzmi: „Cztery jednostki opisano za pomocą sześciu przypisań do dwóch nakładających się domen”. To przykład mechanizmu spotykanego w wieloetykietowych zbiorach. Wniosek nie dotyczy udziału tradycji w życiu mieszkańców. Rejestr może przecież obejmować wybraną kolekcję materiałów; nie wiadomo, czy reprezentuje całą społeczność. Prowadzący ocenia poprawność rozróżnienia, a nie preferencje względem domeny X lub Y.
+
+**Stanowisko III. Zbiór, wariant i brak danych.** Na papierze jest karta Z opisująca zbiór dwóch wariantów Z1 i Z2. W źródle opisano ogólny cel dokumentacyjny kolekcji i dwa odrębne przejawy. Dodatkowa karta W podaje fragment podobny do Z1, ale nie posiada informacji, czy jest częścią Z1, kopią czy niezależnym opisem innej jednostki. Nazwa W brzmi tak samo jak jeden z terminów Z2. Redaktor zamierza opracować tabelę porównawczą wymienionych jednostek i chce usunąć Z1 oraz Z2, aby katalog był krótszy.
+
+| Karta | Rola w modelu | Dane o relacji |
+|---|---|---|
+| Z | zbiór nadrzędny | zawiera Z1 i Z2 |
+| Z1 | wariant | część Z |
+| Z2 | wariant | część Z |
+| W | zakres nieustalony | podobieństwo nazwy do Z2, fragmentu do Z1 |
+
+**Rozwiązanie.** Można raportować jeden zbiór nadrzędny, dwa rozpoznane warianty oraz jedną kartę o nieustalonym zakresie. Nie dodajemy do siebie liczby zbiorów i liczby wariantów, jeśli celem tabeli jest policzenie wariantów. Gdy celem jest kontrola dokumentacji, możemy policzyć cztery karty. Nie mamy uzasadnienia do usunięcia kart Z1 ani Z2, gdyż utracilibyśmy zarejestrowane rozróżnienie wariantów. Nie wiemy, czy W reprezentuje jeden z nich, obie karty, odmienną jednostkę czy jedynie opracowanie tekstowe. Nie sprowadzamy tej niepewności do jednej arbitralnej decyzji. Zachowujemy jej opis oraz powiązanie do miejsc, w których można byłoby szukać uzasadnienia. Uczestnik nie kontaktuje się w tym ćwiczeniu z żadnymi prawdziwymi nosicielami wiedzy.
+
+Zależność część–całość nie oznacza również, że twierdzenie dotyczące całego zbioru automatycznie jest prawdziwe dla każdego jego wariantu. W fikcyjnym przykładzie katalog Z może zawierać ogólną informację o przekazie pokoleniowym; nie musi ona określać identycznych sposobów przekazu wszystkich wariantów. Podobnie nazwanie wariantu nie mówi o jego ilościowej popularności. Dobra notatka brzmi „Z1 i Z2 zachowano jako dwa podrekordy; W pozostaje nierozstrzygnięte. Podobieństwo słów nie stanowi dowodu, że W należy do Z2”.
+
+**Stanowisko IV. Crosswalk – mapowanie dwóch katalogów.** Wymyślony katalog A posługuje się polami „opowieść”, „wiedza o otoczeniu” i „zbiór”. Katalog B korzysta z kategorii „przekaz społeczny”, „wiedza środowiskowa”, „wariant”. Mamy opisać relacje pomiędzy słowami, nie stworzyć jednej obowiązującej klasyfikacji. W karcie źródłowej zapisano: X (opowieść) zawiera się w szerszym Y (przekaz społeczny); X2 (wiedza o otoczeniu) i Y2 (wiedza środowiskowa) mają potwierdzoną zgodność wyłącznie dla dwóch wymyślonych kart P i Q; X3 (zbiór) i Y3 (wariant) opisują odrębne poziomy jednostki.
+
+| Relacja | Właściwy zapis | Nieuprawnione uproszczenie |
+|---|---|---|
+| X–Y | X jest węższe od Y w modelu | identyczne domeny |
+| X2–Y2 | zgodność w podanym zakresie P i Q | uniwersalna równoważność |
+| X3–Y3 | różne poziomy opisu | właściwości zamienne |
+
+**Rozwiązanie.** W notatce do katalogu zachowujemy oba oryginalne terminy i dokładnie opisujemy rodzaj relacji. Nie musimy nazywać obu domen jednym słowem, by uczestnik mógł porównać wpisy. Zawężenie X do Y ma kierunek: jeśli X jest węższą kategorią, w modelu każdy X może należeć do Y, ale nie każdy Y musi należeć do X. Odwrócenie tej strzałki zmienia sens twierdzenia. Zgodność X2 i Y2 potwierdzono na P i Q, lecz nie wolno jej ekstrapolować do wszystkich innych wpisów. W trzecim przypadku stanowią różne poziomy organizacji rekordu. Gdy czytelnik chce poznać liczbę wariantów, powinien otrzymać tabelę na poziomie wariantów, a nie automatycznie spis zbiorów.
+
+W końcowym komunikacie oddziel każdy poziom od twierdzeń dotyczących zdrowia. Udokumentowane podobieństwo dwóch tradycyjnych kategorii nie wykazuje jednakowego mechanizmu działania, bezpieczeństwa czy skuteczności jakiejś metody. Nie zmieniamy historycznego porównania w poradę kliniczną. W ćwiczeniu nie ma rzeczywistych produktów, praktyk ani wskazań. Wynik zaliczenia potwierdza jedynie umiejętność uporządkowania dokumentów.
+
+#### 3. Ćwiczenia samodzielne, klucz i rubryka
+
+1. A i B mają różne nazwy, lecz na kartach wskazano zgodność jednostki J. C ma nazwę tłumaczoną tak samo jak A, a jego jednostkę określono jako K. Ile jest kart, nazw odrębnie zapisanych i jednostek? Co uzasadnia powiązanie?
+2. Pięć jednostek należy do domen: X = {1,2,3}, Y = {3,4,5}. Oblicz liczbę przypisań, jednostek i część wspólną. Wyjaśnij różnicę między odsetkiem przypisań X i odsetkiem jednostek X.
+3. Zbiór B obejmuje warianty B1, B2, B3. Karta C zawiera tylko termin podobny do B2, jej jednostka jest nieustalona. Ułóż notatkę, która zachowuje poziomy i nie odgaduje tożsamości.
+4. W katalogu M termin A jest węższy od B. Dwie inne nazwy C i D uznano za zgodne tylko w dwóch rekordach. Napisz dwa zdania do zestawienia i jedno ograniczenie wnioskowania o zdrowiu.
+
+**Klucz:** 1. Trzy karty, trzy odrębne zapisy nazw (dwa zbieżne w tłumaczeniu), dwie jednostki. Powiązanie A–B wynika z jawnie udokumentowanej zgodności jednostki, nie z brzmienia. 2. Sześć przypisań, pięć jednostek, wspólny identyfikator 3. X stanowi 3/6 = 50% przypisań i obejmuje 3/5 = 60% jednostek. 3. Jeden zbiór i trzy warianty; karta C pozostaje nierozstrzygnięta. Nie usuwamy mapy wariantów i nie utożsamiamy C z B2 na podstawie samego słowa. 4. „A zawiera się w B w podanym modelu; odwrotna relacja nie wynika z danych. C i D powiązano w dwóch sprawdzonych rekordach”. Ani podobieństwo ani zgodność opisów kulturowych nie dowodzi jednakowej skuteczności medycznej.
+
+Rubryka: 3 pkt za każde zadanie (jednostka, relacja lub obliczenie, granica wnioskowania), maksymalnie 12. Częściowo poprawny wynik bez wskazania mianownika otrzymuje odpowiednio mniej punktów. Nie oceniamy światopoglądu, wieku, pochodzenia ani wierzeń uczestnika. Odpowiedź zawierająca stereotypizujące uogólnienie na rzeczywistą kulturę, nieuprawnione twierdzenie o leczeniu albo udostępnianie chronionej wiedzy wymaga niezależnej korekty dydaktycznej.
+
+#### 4. Interaktywna pracownia H5P
+
+[Mapa jednostek opisu i domen – H5P](h5p/78_1_mapa_jednostek_i_domen.h5p) to autorski pakiet do pilotażu w lokalnym formacie kursu. Cztery punkty mapy N–J–D–R odsłaniają rozróżnienia, cztery ręcznie przełączane plansze pokazują przejście od rekordów do jednostek, dwóch nachodzących domen, drzewa wariantów i kierunkowej relacji. Dodatkowy autorski GIF ukazuje te same cztery stany bez zapętlenia. Trzy pytania zawierają wyjaśnienia po wyborze odpowiedzi. Alternatywa tekstowa jest w tabelach i rozwiązaniach powyżej, a także w pakiecie. Nie trzeba oglądać animacji, aby wykonać zadanie. Pakiet sprawdzony statycznie w repozytorium; nie potwierdzono importu lub działania w Moodle.
+
+#### 5. Źródła i materiały multimedialne
+
+- UNESCO, [Diverse approaches in inventorying](https://ich.unesco.org/en/diverse-approaches-00081), EN, oficjalny materiał o odmienności zakresów i domen.
+- UNESCO, [Involvement of tradition bearers and practitioners](https://ich.unesco.org/en/tradition-bearers-and-practitioners-00259), EN, udział wspólnot w identyfikacji, nie norma medyczna.
+- UNESCO, [Guidance note for inventorying intangible cultural heritage](https://ich.unesco.org/doc/src/50279-EN.pdf), EN, wskazówki o granicach jednostek i różnych nazwach; materiał metodologiczny, nie opinia prawna.
+
+| Odsyłacz | Autor, data i język | Cel edukacyjny |
+|---|---|---|
+| [Workshop on community-based inventorying in Guatemala](https://www.youtube.com/watch?v=kKt_y68uRyU) | UNESCO, 16.07.2014, opis EN, języka nagrania nie potwierdzono; Gwatemala | Udział społeczności w definiowaniu jednostki spisu. |
+| [Inventarios de Patrimonio Cultural Inmaterial](https://www.youtube.com/watch?v=WmYmZ0srwa8) | Vigias del patrimonio MinCultura, 14.10.2020, opis ES, Kolumbia | Jakie odrębne działania obejmuje inwentarz? |
+| [Methodology for inventorying ITH in biosphere reserves: the experience of Montseny](https://www.youtube.com/watch?v=bZWSVMqEa3Q) | UNESCO, 04.12.2013, © Diputació de Barcelona 2013, opis EN, Hiszpania; język nagrania niepotwierdzony | Związek inwentaryzacji i miejscowego kontekstu. |
+
+Zweryfikowano publiczne opisy 26.12.2026, bez odtwarzania filmów i potwierdzania licencji do kopiowania. Wszystkie linki mają charakter materiału do krytycznego czytania, bez reprodukowania chronionych nagrań lub praktyk. Autorskie grafiki H5P przedstawiają wyłącznie symbole modelowe. Materiał do recenzji kulturoznawczej i dydaktycznej.
+
+
 ## Bibliografia
 
 1. World Health Organization. Global traditional medicine strategy 2025–2034 [Internet]. 2025. https://www.who.int/publications/i/item/9789240113176
