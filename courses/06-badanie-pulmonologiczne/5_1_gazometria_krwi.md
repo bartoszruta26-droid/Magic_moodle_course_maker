@@ -103,6 +103,36 @@ Zapisz datę, godzinę, aktualny stan, rodzaj próbki, pH, PaCO₂, HCO₃⁻, P
 
 Ocena: 20 pkt (4 jakość raportu, 4 jednostki, 4 kierunek zaburzeń, 4 rozdzielenie utlenowania i wentylacji, 4 komunikacja i bezpieczeństwo). Minimum 16/20 i bez krytycznego błędu opóźnienia pomocy, utożsamienia żylnego PO₂ z PaO₂ lub samodzielnej zmiany leczenia. W przypadku błędu należy powtórzyć symulację pod nadzorem.
 
+## 8. Stacja V — nie łącz parametrów z różnych próbek
+
+Materiały [AARC 2013, rozdziały 4.6 i 6.3](https://www.aarc.org/wp-content/uploads/2025/03/davis-et-al-2013-aarc-clinical-practice-guideline-blood-gas-analysis-and-hemoximetry-2013.pdf#page=3) [1] uwzględniają informacje o próbce oraz o warunkach oddychania w dokumentacji. W ćwiczeniu sprawdzamy, czy wartości pochodzą z jednego raportu i czy opis metody pozwala na uzasadnione porównanie. Nie używamy danych osobowych ani rzeczywistych próbek. Każdy identyfikator oznacza abstrakcyjny rekord. 
+
+| Rekord | Czas pobrania | Źródło | pH | PCO₂ (mmHg) | HCO₃⁻ (mmol/l) |
+|---|---|---|---:|---:|---:|
+| A1 | 08:00 | tętnicze | 7,40 | 40 | 24 |
+| A2 | 08:30 | tętnicze | 7,28 | 60 | 27 |
+| B1 | 08:00 | żylne | 7,36 | 45 | 24,5 |
+| C1 | nieustalony | nieustalone | 7,40 | 40 | nieustalone |
+
+Rozwiązanie: w A1 pH ≈ 6,1 + log10(24/(0,03×40)) = 7,401. W A2 to około 7,276. W B1 około 7,359; cyfry są zgodne z przybliżonym równaniem, ale nie czynią próbki żylnej tętniczą. W C1 można na potrzeby modelu obliczyć oczekiwaną hipotetyczną wartość HCO₃⁻, nie można jednak dopisać jej w miejsce brakującej informacji w raporcie. Przeniesienie pH 7,40 z A1 do wiersza zawierającego PCO₂ 60 z A2 nie tworzy nowego wiarygodnego raportu. Przy braku kompletności trzeba zachować źródło i przekazać rozbieżność personelowi odpowiedzialnemu za dane.
+
+### 8.1. Co oznacza spójność matematyczna?
+
+Jeżeli analizator oblicza HCO₃⁻ na podstawie pH i PCO₂, zgodność z równaniem jest oczekiwana. Nie są to wtedy trzy niezależne pomiary. Zgodność wyniku z równaniem nie potwierdza poprawności pobrania, identyfikacji próbki ani jakości urządzenia. Równanie można wykorzystać do rozpoznania oczywistego konfliktu w przykładzie, ale nie do wykluczenia pozostałych błędów. W [materiałach ATS o interpretacji ABG](https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs) [3] przedstawiono systematyczne rozpatrywanie powiązanych parametrów. Przy innych metodach oznaczania składnika należy ustalić, jaka wielkość została rzeczywiście podana; nie porównujemy automatycznie wartości z różnie opisanych analiz. 
+
+| Karta | Problem | Odpowiedź dydaktyczna |
+|---|---|---|
+| G1 | Raport A1 zawiera pH, PCO₂ i HCO₃⁻ wyliczone z pozostałych dwóch parametrów | Rozpoznać zależność matematyczną, nie liczyć tego jako trzech niezależnych potwierdzeń. |
+| G2 | Wpis z A1 połączono z PCO₂ z A2 | Zachować rozdzielne rekordy i czasy. |
+| G3 | B1 ma liczby zbliżone do A1 | Nie zmieniać typu próbki ani oznaczenia parametru. |
+| G4 | C1 ma nieznany rodzaj próbki | Nie przypisywać oznaczenia PaCO₂ bez ustalenia źródła. |
+| G5 | Dwa wyniki opisano z różnymi warunkami korekty temperaturowej | Sprawdzić oznaczenie i metodę, nie porównywać bezwarunkowo. |
+| G6 | Pojawia się ciężkie pogorszenie przed uzupełnieniem danych | W realnym przypadku pilna pomoc jest ważniejsza od zakończenia tabeli. |
+
+### 8.2. H5P — cztery pola wiarygodności raportu
+
+[Interaktywny H5P do pilotażu](h5p/05_01_cztery_pola_gazometrii.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela w sekcji 8.1. Nie jest symulatorem klinicznym. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
 ## Bibliografia
 
 1. Davis MD, Walsh BK, Sittig SE, Restrepo RD. AARC clinical practice guideline: blood gas analysis and hemoximetry: 2013. Respir Care. 2013;58(10):1694–1703. https://doi.org/10.4187/respcare.02786
