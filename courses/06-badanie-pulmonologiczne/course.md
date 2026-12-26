@@ -411,6 +411,7 @@
 - Choroby nerwowo-mięśniowe
 - Niewydolność pompy oddechowej
 ### 7.6. Zaburzenia oddychania podczas snu
+[Otwórz rozbudowany szkic 7.6](7_6_zaburzenia_oddychania_podczas_snu.md) · [8 pytań GIFT](question-bank/7_6.gift)
 - Obturacyjny i centralny bezdech senny
 - Zespół hipowentylacji otyłych
 - Polisomnografia i poligrafia

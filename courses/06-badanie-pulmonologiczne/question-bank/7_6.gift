@@ -1,0 +1,48 @@
+// 7.6. Zaburzenia oddychania podczas snu. Import Moodle nieprzetestowany.
+::PULM_07_06_01::PSG podaje 90 zdarzeń w 300 minutach rzeczywistego snu. Jaki AHI wynika z arytmetyki? {
+=18 na godzinę#300 minut to pięć godzin, 90 podzielone przez 5.
+~30 na godzinę#Nieprawidłowe przeliczenie.
+~15 na godzinę#Przyjęto niewłaściwy mianownik.
+}
+
+::PULM_07_06_02::HSAT zawiera 54 zdarzenia w sześciu godzinach zaakceptowanego monitorowania i nie podaje czasu snu. Jak nazwać wskaźnik? {
+~AHI 9 na godzinę bez względu na metodę#Nie wykazano czasu snu.
+=REI 9 na godzinę według podanej metody#Mianownik to zaakceptowany czas monitorowania.
+~AHI 54 na godzinę#Nie dokonano przeliczenia.
+}
+
+::PULM_07_06_03::W dwóch rozłącznych fragmentach tego samego snu wystąpiły 24 zdarzenia przez 2 h oraz 12 przez 4 h. Jaki łączny wskaźnik? {
+~7,5 na godzinę#To nieważona średnia częściowych wskaźników.
+~36 na godzinę#Nie podzielono sumy przez czas.
+=6 na godzinę#36 zdarzeń podzielone przez 6 godzin.
+}
+
+::PULM_07_06_04::Brakuje wiarygodnego kanału wysiłku. Jak postąpić przy klasyfikacji zdarzeń? {
+=Odnotować brak i przekazać go do właściwej oceny#Nie przypisuj pewnego mechanizmu bez odpowiednich danych.
+~Wszystkie zdarzenia opisać jako centralne#Brak kanału nie dowodzi braku wysiłku.
+~Wszystkie opisać jako obturacyjne#Mechanizm nie został potwierdzony.
+}
+
+::PULM_07_06_05::Osoba zgłasza senność mimo niższego wskaźnika z urządzenia PAP. Co przekazać? {
+~Objawy na pewno ustąpiły#Niższa liczba nie zastępuje relacji.
+=Obie informacje i potrzebę oceny przez zespół#Wskaźnik i objawy to różne źródła.
+~Nakazać zmianę ciśnienia#Nie wynika z pojedynczej informacji.
+}
+
+::PULM_07_06_06::Czy raport saturacji bez wartości CO2 potwierdza prawidłową wentylację? {
+=Nie, są to różne parametry#Pulsoksymetr nie mierzy PaCO2.
+~Tak, każda prawidłowa saturacja wyklucza hipowentylację#Nie ma takiej podstawy.
+~Tak, jeśli raport jest długi#Długość monitorowania nie zastępuje odpowiedniej miary.
+}
+
+::PULM_07_06_07::W fikcyjnym raporcie 18 minut poniżej określonego progu przypada na 360 minut zaakceptowanego monitorowania. Jaki procent? {
+~18 procent#Nie podzielono przez mianownik.
+=5 procent#18 podzielone przez 360 razy sto.
+~20 procent#Błędny rachunek.
+}
+
+::PULM_07_06_08::Osoba zgłasza nagłą nasilającą się duszność przed planowym badaniem snu. Co jest najważniejsze? {
+~Zakończyć wywiad i czekać na PSG#Może to opóźniać pilną pomoc.
+~Samodzielnie ustawić urządzenie#Nie jest to decyzja dla kursanta.
+=Uruchomić właściwą pilną pomoc zgodnie z sytuacją#Aktualne zagrożenie ma pierwszeństwo.
+}
