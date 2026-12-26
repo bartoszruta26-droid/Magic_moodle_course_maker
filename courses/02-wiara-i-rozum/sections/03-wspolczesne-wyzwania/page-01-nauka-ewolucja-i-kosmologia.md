@@ -136,3 +136,106 @@ Wybierz jeden fragment Fides et ratio 34 lub Gaudium et spes 36 i jeden z dwóch
 4. National Aeronautics and Space Administration. Big Bang and the Evolution of the Universe [Internet; dostęp 2026-12-23]. https://science.nasa.gov/astrophysics/programs/physics-of-the-cosmos/big-bang-and-the-evolution-of-the-universe/
 
 **Kontrola redakcyjna:** diagram zapisano jako kod z równoważną treścią tekstową, quiz jako pytania z kluczem (nie H5P ani GIFT). Nie potwierdzono renderowania, importu Moodle ani niezależnej recenzji. Zasoby multimedialne wymagają osobnego sprawdzenia praw i dostępności; nie obiecuje się ich bez weryfikacji.
+
+
+## 9. 🔭 Warsztat: dopasowanie modelu do znanych danych a sprawdzenie nowych przewidywań
+
+### 9.1. Różne funkcje danych
+
+Model naukowy nie jest wyłącznie opisem dokonanych pomiarów. Powinien umożliwiać określenie oczekiwań, które można zestawiać z obserwacjami. Z tego względu warto odróżniać dane służące do ustalenia parametrów modelu od danych wykorzystywanych do oceny jego przewidywań. Podział nie jest jedyną metodą badania teorii i nie wszystkie realne badania przebiegają według idealnego modelu dwóch niezależnych zbiorów. Jest jednak szczególnie przydatny w nauce krytycznego odczytywania komunikatów o zgodności modelu z rzeczywistością.
+
+W kosmologii misje obserwacyjne, takie jak Planck, dostarczają wielu typów informacji. Europejska Agencja Kosmiczna opisuje, jakie właściwości promieniowania mikrofalowego pozwalają badać modele wczesnego wszechświata. Podsumowanie misji z 2018 r. wskazuje także, że zgodność z wieloma obserwacjami nie zamyka pytań o rozbieżności. Wnioskowanie jest tym bardziej interesujące, gdy model uzgodniony z jedną grupą obserwacji pozwala przewidzieć niezależnie badaną właściwość. Nie oznacza to, że pojedyncza rozbieżność konkluduje automatycznie o fałszywości całego systemu wiedzy; trzeba rozpatrzyć założenia, niepewność, metodę i możliwe alternatywy.
+
+W niniejszym ćwiczeniu posługujemy się wyłącznie fikcyjnymi symbolami i liczbami. Nie są to dane misji ESA lub NASA, wyniki kosmologiczne ani próba rekonstrukcji rzeczywistego modelu fizycznego. Służą nauce logicznego rozróżnienia funkcji danych.
+
+| Pojęcie | Rola w modelu dydaktycznym | Pytanie kontrolne |
+|---|---|---|
+| Zbiór D | Dane znane autorowi przed ustaleniem modelu | Czy wykorzystano je do wyboru parametrów? |
+| Zbiór S | Dane odłożone do sprawdzenia przewidywania | Czy autor znał je przed sformułowaniem prognozy? |
+| Reszta | Różnica pomiędzy zapisem przewidywania i obserwacji | Czy rozumiemy jednostkę i znak różnicy? |
+| Założenie pomocnicze | Warunek potrzebny do zestawienia modelu z danymi | Jakie były zasady porównania? |
+| Wniosek | Zakres uzasadnienia wynikający z konkretnej analizy | Czy dotyczy modelu, czy innego rodzaju twierdzenia? |
+
+### 9.2. Rozwiązany przykład – dwa arkusze i dwa modele
+
+Prowadzący przygotowuje sześć symbolicznych kart. Kart D1–D3 użyto do ustalenia parametrów dwóch prostych modeli A i B; po zamknięciu opisu modeli udostępniono karty S1–S3. W każdym wierszu liczba jest abstrakcyjną wartością w umownych jednostkach U. Nie jest to pomiar rzeczywisty.
+
+| Karta | Zbiór | Obserwacja U | Model A U | Model B U |
+|---|---|---:|---:|---:|
+| D1 | D | 2 | 2 | 2 |
+| D2 | D | 4 | 4 | 4 |
+| D3 | D | 6 | 6 | 6 |
+| S1 | S | 9 | 8 | 12 |
+| S2 | S | 10 | 10 | 15 |
+| S3 | S | 13 | 12 | 18 |
+
+Oba modele dokładnie opisują trzy karty D. Dla kart S różnice bezwzględne między obserwacją a przewidywaniem A wynoszą 1, 0 i 1 U, razem 2 U. W przypadku B wynoszą 3, 5 i 5 U, razem 13 U. W tych modelowych danych A daje mniejszą sumę odchyleń od B według wcześniej przyjętego kryterium.
+
+Czy można na tej podstawie ogłosić, że A jest prawdziwy we wszystkich możliwych warunkach? Nie. Mamy trzy symboliczne obserwacje sprawdzające jeden aspekt modeli. Jeżeli w rzeczywistości nie byłyby niezależne, gdyby autor dobrał kryterium dopiero po zobaczeniu wyników albo gdyby przyjęte jednostki nie odpowiadały porównywanemu zjawisku, potrzebna byłaby dodatkowa analiza. W warsztacie wiemy tylko, w jaki sposób skonstruowano karty. Nie obliczamy prawdopodobieństwa prawdziwości modelu ani nie utożsamiamy wyniku z pewnością metafizyczną.
+
+Teraz prowadzący odsłania możliwość zmiany B tak, aby dokładnie dopasował się również do S1–S3. Czy można wtedy napisać, że B przewidział wszystkie sześć kart? Nie, jeśli został dopasowany po ujawnieniu S. Poprawiona wersja może opisywać wszystkie znane dane, ale potrzebuje dalszego, odrębnego sprawdzenia. Ważne jest zachowanie informacji o chronologii. W przeciwnym razie późniejsze dopasowanie wygląda jak wcześniejsze trafne przewidywanie, choć pełniło inną funkcję.
+
+Modelowa notatka brzmi: „Obie konstrukcje odtworzyły D1–D3. W odłożonych kartach S1–S3 uzyskano sumy odchyleń 2 U i 13 U. W kryterium zadania A był bliższy obserwacjom S. Nie jest to dowód uniwersalnej prawdziwości A ani wyjaśnienie metafizyczne”. 
+
+```mermaid
+flowchart TD
+ A[Znane karty D] --> B[Ustal model i kryterium]
+ B --> C[Zachowaj wersję modelu]
+ C --> D[Ujawnij niezależne karty S]
+ D --> E[Porównaj zapisane przewidywania]
+ E --> F{Czy model zostaje zmieniony?}
+ F -->|Nie| G[Opisz zakres sprawdzenia]
+ F -->|Tak| H[Zapisz nową wersję]
+ H --> I[Potrzebne nowe sprawdzenie]
+ G --> J[Wniosek ograniczony do danych]
+ I --> J
+```
+
+**Rycina 1.** Autorski schemat dydaktyczny, nie reprodukcja obrazu astronomicznego. Alternatywa: model i kryterium ustala się przed ujawnieniem kart sprawdzających, zapisuje wyniki i dopiero potem ocenia potrzebę zmiany. Zmodyfikowana wersja wymaga odrębnego sprawdzenia.
+
+### 9.3. Laboratorium dialogu filozoficznego
+
+Fikcyjna gazeta opisuje wynik zadania jako „naukowcy udowodnili, że A wyjaśnia istnienie świata”. Uczestnik ma rozdzielić dwie warstwy. Rachunek porównuje modele w określonym zakresie; wniosek o racji istnienia świata jest twierdzeniem metafizycznym. Potrzeba dodatkowych przesłanek, aby dokonać przejścia między nimi. Odwrotny nagłówek „niewielkie odchylenie A dowodzi, że nauka jest bezsilna” popełnia inny błąd: żąda pełnego braku odchyleń jako warunku wartości poznawczej modelu.
+
+Zadanie grupy: przygotować dwie odpowiedzi moderatora. Pierwsza zachowuje wartość badań nad modelem, lecz odmawia nieuzasadnionego przypisania mu funkcji metafizycznej. Druga przyznaje istnienie ograniczeń modelowych bez generalizacji na wszystkie nauki. Przykład: „Zestaw S przemawia w tym rachunku na korzyść A, ale zakres wniosku nie wykracza poza to porównanie. Pytanie o rację istnienia wymaga odrębnego argumentu”. Druga odpowiedź: „Odchylenia są informacją do dalszego badania, a nie wystarczającym dowodem bezwartościowości metody”.
+
+Katolickie stanowisko o autonomii rzeczywistości ziemskich, omawiane w *Gaudium et spes* 36, należy ustalać z dokumentu teologicznego, nie z sumy reszt. Nie odrzuca ono potrzeby adekwatnego badania przyrody. Nie oznacza jednak, że każdy pogląd metafizyczny filozofa staje się nauczaniem Kościoła. Zadanie warsztatowe jest argumentacją autorską i nie wymaga przyjęcia określonej wiary.
+
+### 9.4. 🧩 Praca własna i klucz
+
+Nowe karty S4–S6 to: obserwacje 4, 7, 9; przewidywania modelu C 5, 6, 9; modelu D 4, 9, 12. Oba modele ustalono przed ujawnieniem kart.
+
+1. Oblicz sumy odchyleń bezwzględnych C i D.
+2. Wskaż, który model jest bliższy obserwacjom w tym kryterium i dlaczego nie jest to dowód jego uniwersalnej prawdziwości.
+3. Autor C zmienia model po ujawnieniu S4–S6. Co należy odnotować?
+4. Rozpoznaj błąd w nagłówku „Model stworzył rzeczywistość, ponieważ dobrze przewidział dane”.
+5. Napisz krótkie streszczenie bez deklaracji światopoglądowej.
+
+**Klucz:** C: 1+1+0=2 U, D: 0+2+3=5 U. C daje niższy wynik w tym zakresie. Zmianę po ujawnieniu danych należy oznaczyć jako nową wersję, nie dawną prognozę. Nagłówek z punktu 4 utożsamia matematyczny opis z przyczyną istnienia opisywanej rzeczywistości. Wzorcowy wniosek: „C uzyskał mniejszą sumę odchyleń dla trzech kart sprawdzających, przy ustalonym kryterium; dalsze uogólnienia wymagają odrębnego uzasadnienia”.
+
+| Kryterium | 2 punkty | 1 punkt | 0 punktów |
+|---|---|---|---|
+| Rachunek | Oba poprawne | Jedna pomyłka | Wynik bez podstawy |
+| Chronologia | Rozróżnia przewidywanie i dopasowanie | Niepełne rozróżnienie | Utożsamia oba |
+| Kryterium | Jawny zakres | Nieprecyzyjny | Fałszywe uogólnienie |
+| Filozofia | Odrębne pytania | Częściowe rozróżnienie | Przeskok logiczny |
+| Doktryna | Odrębna od konstrukcji dydaktycznej | Nieprecyzyjne oznaczenie | Fałszywy autorytet |
+| Komunikacja | Rzetelna, neutralna | Jedna niejasność | Ocena przekonań osoby |
+
+To ćwiczenie nie zmienia systemu oceniania kursu. Oceniana jest analiza, nie deklaracja wiary.
+
+### 9.5. 🌍 Źródła i multimedia publiczne
+
+- ESA (Europa, EN), [Planck and the cosmic microwave background](https://www.esa.int/articles/about-us/directorates/science/planck/planck-and-the-cosmic-microwave-background), 2013, informacje o celu misji.
+- ESA (Europa, EN), [From an almost perfect Universe to the best of both worlds](https://www.esa.int/articles/about-us/directorates/science/planck/from-an-almost-perfect-universe-to-the-best-of-both-worlds), 2018, podsumowanie porównań z innymi danymi i pozostałych pytań.
+- ESA, [Revealing the cosmic microwave background with Planck](https://www.esa.int/ESA_Multimedia/Videos/2013/03/Revealing_the_cosmic_microwave_background_with_Planck), 03.2013, EN opis; animacja o wydobywaniu sygnału, nie nagranie wczesnego wszechświata.
+- ESA Television, [The legacy of Planck](https://www.esa.int/esatv/Videos/2018/07/The_legacy_of_Planck), 07.2018, EN opis; podsumowanie misji.
+- ESA Television, [Jan Tauber, Planck Project Scientist, ESA, English, The Cosmic Microwave Background](https://www.esa.int/esatv/Videos/2013/03/Planck_reveals_an_almost_perfect_Universe/Jan_Tauber_Planck_Project_Scientist_ESA_English_The_Cosmic_Microwave_Background), 03.2013, EN; wywiad ekspercki.
+- NASA, [NASA | The Big Bang](https://www.youtube.com/watch?v=LeUcjqqhNxM), ok. 2007, EN opis, materiał archiwalny; odróżnij wizualizację od obserwacji i nie traktuj dawnych liczb jako aktualnych parametrów.
+
+Zadanie medialne: dla każdego z czterech filmów wskaż, czy jego opis dotyczy obserwacji, opracowania danych, komentarza specjalisty czy wizualizacji. Obejrzenie materiałów nie jest wymagane do wykonania ćwiczeń rachunkowych. Zweryfikowano publiczne opisy i adresy 26.12.2026, bez odtwarzania i bez potwierdzania licencji na reprodukcję; nie kopiowano grafik, audio ani muzyki. Nie potwierdzono trafnych wersji PL/CZ/SK/RU/ZH/JA. Używamy autorskiego diagramu i odsyłaczy. Konieczna recenzja filozoficzna i przyrodnicza.
+
+
+### 9.6. Interaktywna samokontrola H5P
+
+[Ćwiczenie H5P: dopasowanie i sprawdzanie modelu](h5p-02/instructions.md). Opracowano nowy pakiet content-only na podstawie zweryfikowanego formatu istniejącej aktywności 03/h5p-01, z pięcioma pytaniami i indywidualnymi komentarzami. Biblioteki nie są załączone; przed użyciem konieczne sprawdzenie dostępności zależności i import w środowisku testowym. Wersja papierowa wraz z kluczem znajduje się w instrukcji. Nie zmieniono dotychczasowych ocen ani aktywności.
