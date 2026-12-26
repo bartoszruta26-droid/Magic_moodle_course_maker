@@ -70,4 +70,26 @@ Moje pytanie do dyskusji brzmi: jak odróżnić wyjaśnienie mechanizmu powstawa
 
 Prowadzący nie ocenia wyznawanej religii ani stopnia pewności wiary. Jeśli uczestnik wyśmiewa rozmówcę, prosi o poprawienie sformułowania i powrót do argumentu. Jeśli cytat nie odpowiada źródłu, należy wskazać miejsce i umożliwić jego korektę. Pytanie egzystencjalne może pozostać otwarte; jego nierozstrzygnięcie nie jest błędem, jeśli uczestnik jasno wskazuje granice swoich racji.
 
-*Materiał i przypadki autorskie. Źródła sprawdzone 24.12.2026. Niezależna recenzja merytoryczna i import Moodle pozostają otwarte.*
+
+## 6. Runda dodatkowa: czy dwa wyniki naukowe są tym samym twierdzeniem?
+
+Przed publikacją posta dotyczącego przypadku A porównaj dwa opisy danych z misji COBE. Na stronie [NASA o wynikach naukowych COBE](https://science.nasa.gov/mission/cobe/science/) (EN) opisano zarówno pomiar widma promieniowania tła, jak i wykrycie niewielkich różnic jego temperatury na niebie. Pierwszy dotyczy rozkładu natężenia promieniowania w zależności od częstotliwości; drugi dotyczy kierunkowych różnic temperatury. Oba rodzaje obserwacji są ważne dla kosmologii, ale nie są tą samą wielkością i nie można ich bezpośrednio utożsamiać.
+
+[ESA, Planck: mapa promieniowania tła, 2018](https://www.esa.int/media/planck-s-view-of-the-cosmic-microwave-background), EN. Opis alternatywny: mapa całego nieba pokazująca niewielkie różnice temperatury promieniowania tła, opracowana na podstawie końcowego wydania danych misji Planck. Odczytaj podpis i wskaż, dlaczego przestrzenne zróżnicowanie temperatury nie jest tym samym co widmo. Nie trzeba pobierać obrazu; jest to odsyłacz do materiału instytucji, nie deklaracja otwartej licencji reprodukcji.
+
+Zapisz w notatniku trzy twierdzenia, a przy każdym wskaż kategorię: obserwacja, wniosek w modelu fizycznym lub dodatkowy sąd filozoficzny. Jeżeli w zdaniu pojawia się więcej niż jedna kategoria, rozdziel je. Następnie przeczytaj wpis jednej z fikcyjnych osób:
+
+| Karta | Twierdzenie | Zadanie moderatora |
+|---|---|---|
+| A1 | „Skoro mapa jest niemal jednolita, na niebie nie ma mierzalnych różnic” | Poproś o odróżnienie jednolitości przybliżonej od całkowitej. |
+| A2 | „Mapa temperatury pokazuje bezpośrednio widmo promieniowania” | Wskaż różne osie tych dwóch opisów. |
+| A3 | „Mapa jest kolorowa, więc kolory są tym, co zobaczyłby człowiek” | Sprawdź podpis i sposób przedstawienia wielkości. |
+| A4 | „COBE i Planck to nazwy dwóch różnych wersji jednego obrazu” | Porównaj misje oraz ich kontekst czasowy. |
+| A5 | „Nie wszystkie parametry są dokładnie znane, więc żaden model nie wnosi wiedzy” | Odróżnij zakres niepewności od braku jakiegokolwiek uzasadnienia. |
+| A6 | „Wynik pomiaru temperatury sam rozstrzyga o racji istnienia świata” | Poproś o jawną przesłankę filozoficzną i zakres wniosku. |
+
+**Próba korekty posta.** Wybierz A2 lub A6 i odpowiedz w 70–120 słowach. Najpierw wskaż trafny element wypowiedzi, potem doprecyzuj rozróżnienie i zaproponuj miejsce do sprawdzenia w źródle. Nie przypisuj autorowi intencji, których nie wyraził. Przykład A2: mapa i pomiar widma rzeczywiście dotyczą tego samego promieniowania, ale odpowiadają na różne pytania. Warto sprawdzić, czy opis dotyczy rozkładu względem częstotliwości, czy zmian na niebie. Dopiero wtedy oceń zakres przedstawionego wniosku.
+
+Prowadzący prosi o dołączenie do odpowiedzi jednego zdania mówiącego, które twierdzenie uczestnik zmienił po przeczytaniu źródła. Nie punktuje zmiany przekonań religijnych. Punktuje umiejętność poprawienia konkretnego błędu i uzasadnienia korekty. Wersja pisemna jest równoważna wersji wykorzystującej ilustrację. Tę rundę można wykorzystać zamiast jednego z przygotowanych fikcyjnych wpisów w przypadku braku aktywności forum; nie zwiększa ona wymagań formalnych kursu. Sprawdzenie lektur 26.12.2026.
+
+*Materiał i przypadki autorskie. Źródła z §1 sprawdzone 24.12.2026; nowe odsyłacze w §6 sprawdzone 26.12.2026. Niezależna recenzja merytoryczna i import Moodle pozostają otwarte.*
