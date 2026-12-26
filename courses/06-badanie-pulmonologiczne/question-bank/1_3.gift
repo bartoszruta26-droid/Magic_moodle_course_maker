@@ -1,0 +1,71 @@
+::PULM_1_3_01::Pięć przejść A do B i dwa B do A. Jaki wynik netto A do B {
+=Trzy#Odejmujemy przeciwny kierunek
+~Siedem#Siedem to suma wszystkich przejść
+~Minus trzy#Znak ma przeciwną orientację
+}
+
+::PULM_1_3_02::Cztery przejścia w każdą stronę. Jaka suma wszystkich przejść {
+=Osiem#Sumujemy obydwa kierunki
+~Zero#Zero to netto
+~Cztery#To jeden kierunek
+}
+
+::PULM_1_3_03::Czy wynik netto zero dowodzi braku przejść {
+=Nie#Oba kierunki mogą być równe
+~Tak zawsze#Nie wynika z różnicy
+~Tak w każdym układzie zamkniętym#Zamknięcie nie wyklucza ruchu
+}
+
+::PULM_1_3_04::Czy identyczne stany końcowe ujawniają pełną historię zdarzeń {
+=Nie#Różne historie mogą mieć ten sam bilans
+~Tak zawsze#Brak informacji o historii
+~Tak jeśli liczba obiektów jest stała#Suma nie wystarcza
+}
+
+::PULM_1_3_05::Czy trzy zdarzenia przejścia oznaczają trzy odrębne obiekty {
+=Nie zawsze#Jeden obiekt może przejść wielokrotnie
+~Zawsze#Liczba zdarzeń to inna miara
+~Tylko w układzie zamkniętym#Zamknięcie nie rozstrzyga
+}
+
+::PULM_1_3_06::Układ zyskuje cztery z zewnątrz i nie ma wyjścia. Jak zmienia się suma A plus B {
+=Rośnie o cztery#Wystąpiło zewnętrzne wejście
+~Nie zmienia się#Nie jest to tylko transfer wewnętrzny
+~Maleje o cztery#Znak jest odwrotny
+}
+
+::PULM_1_3_07::Cztery wejścia i cztery wyjścia z granicy. Czy suma bez zmian dowodzi zamknięcia {
+=Nie#Zdarzenia zewnętrzne się równoważą
+~Tak#Wystąpiły wejścia i wyjścia
+~Tak gdy A i B istnieją#Liczba części nie definiuje zamknięcia
+}
+
+::PULM_1_3_08::W modelu W równa się A razy G podzielone przez L. Podwojenie A przy stałych G i L {
+=Podwaja W#A występuje w liczniku
+~Zmniejsza W o połowę#To inny kierunek zmiany
+~Nie zmienia W#W nie pozostaje stałe
+}
+
+::PULM_1_3_09::Dwie karty mają identyczne W przy różnych A i L. Co wynika {
+=Równość umownego wskaźnika#Możliwe różne argumenty tej funkcji
+~Równość wszystkich parametrów#Parametry zostały jawnie zmienione
+~Równość rzeczywistej dyfuzji#Model nie daje wyniku fizjologicznego
+}
+
+::PULM_1_3_10::Sześć przejść w czterech jednostkach T. Średnia przejść na T wynosi {
+=Jeden i pół#Dzielimy sześć przez cztery
+~Trzy#To wynik dla dwóch T
+~Sześć#To liczba przejść całego przedziału
+}
+
+::PULM_1_3_11::Czy średnia przejść w czasie ujawnia liczbę zdarzeń w każdej połowie przedziału {
+=Nie#Różne rozkłady dają tę samą średnią
+~Tak zawsze#Brak historii zdarzeń
+~Tak jeśli netto nie zmienia się#Netto nie określa kolejności
+}
+
+::PULM_1_3_12::Model ma umowne kartoniki. Czy jego W wyznacza rzeczywisty wynik wymiany gazów {
+=Nie#Brak jednostek i rzeczywistych parametrów
+~Tak przy równej liczbie kartek#Granica modelu nie pozwala na taki wniosek
+~Tak przy większej liczbie kartoników#Większa liczba nie tworzy pomiaru fizjologicznego
+}
