@@ -999,6 +999,23 @@ Stosuj określenia opisowe: „pacjent zgłasza”, „zaobserwowano”, „pomi
 
 **Oceniane elementy:** poziom uszkodzenia, pomiar ciśnienia, rozpoznanie wzrostu względem wartości wyjściowej, pozycja, poszukiwanie bodźca i uruchomienie protokołu ratunkowego.
 
+### Stacja 6. Nowa zmiana na tle wcześniejszego stanu
+
+[NICE NG127, 1.7.3](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) [17] opisuje konieczność natychmiastowej oceny w określonym kontekście silnego bólu lędźwiowego promieniującego do kończyny i świeżych zaburzeń funkcji pęcherza, jelit, seksualnych lub czucia w okolicy krocza. [NSW Agency for Clinical Innovation](https://aci.health.nsw.gov.au/networks/spinal-cord-injury/resources/autonomic-dysreflexia) [18] wskazuje, że autonomiczna dysrefleksja u osób z uszkodzeniem rdzenia na poziomie T6 lub powyżej może stanowić stan nagły. Pracownia wykorzystuje wyłącznie fikcyjne opisy zgłoszeń. Nie wykonujemy testów ortostatycznych, manewrów prowokacyjnych, badań krocza ani procedur urologicznych.
+
+| Karta | Dane modelowe | Właściwy zapis i reakcja |
+|---|---|---|
+| AU1 | Przewlekły ból kręgosłupa, teraz silny ból promieniujący do nogi i nowe zaburzenie mikcji. | Oddziel przewlekłą dolegliwość od nowej czerwonej flagi; natychmiastowa właściwa ocena. |
+| AU2 | Uszkodzenie rdzenia wysokiego poziomu, nagły silny ból głowy. | Przekaż wcześniejszy stan i nagły objaw; pilna pomoc odpowiednia do zagrożenia. |
+| AU3 | Notatka z godziną zgłoszenia 11:00, czas początku nieznany. | Dwa odrębne pola, bez szacowania początku. |
+| AU4 | Długi wywiad zaparć, nowa trudność połykania. | Odnotuj osobne domeny i dynamikę, nie przypisuj wspólnej przyczyny. |
+| AU5 | Brak danych o dotychczasowym poziomie funkcji. | Zapisz brak, nie traktuj jako stan prawidłowy. |
+| AU6 | Ciężkie nagłe pogorszenie w trakcie planowego wywiadu. | Właściwa pilna pomoc przed dalszą analizą. |
+
+**[H5P — od relacji do pilności](h5p/02_09_od_relacji_do_pilnosci.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: wcześniejszy stan, nowa zmiana, domena i pilność. Pakiet content-only do pilotażu, import i działanie Moodle otwarte; materiał nie jest testem autonomicznym ani narzędziem diagnostycznym.
+
+Wynik stacji: zwięzłe przekazanie aktualnego stanu i niewiadomych, bez odkładania właściwej pomocy. W sytuacji faktycznego bezpośredniego zagrożenia należy wezwać pomoc, postępując według odpowiednich wskazówek. Zaliczenie nie obejmuje wykonywania procedur, rozpoznawania przyczyny ani zalecania leczenia.
+
 ## 27. Najczęstsze błędy w wywiadzie
 
 1. Uznawanie każdego zawrotu głowy za objaw hipotensji.
@@ -1080,6 +1097,8 @@ Dobre badanie podmiotowe nie polega na przypisaniu pacjentowi etykiety diagnosty
 15. NSW Agency for Clinical Innovation. Treatment of autonomic dysreflexia for adults and adolescents with spinal cord injuries: A guide for clinicians in non-specialist units. 2025. [https://aci.health.nsw.gov.au/__data/assets/pdf_file/0007/155149/ACI-Treatment-of-autonomic-dysreflexia-for-adults-and-adolescents-with-spinal-cord-injuries.pdf](https://aci.health.nsw.gov.au/__data/assets/pdf_file/0007/155149/ACI-Treatment-of-autonomic-dysreflexia-for-adults-and-adolescents-with-spinal-cord-injuries.pdf)
 16. American Spinal Injury Association. Resources for autonomic dysreflexia and spinal cord injury. [https://asia-spinalinjury.org/](https://asia-spinalinjury.org/)
 17. National Institute for Health and Care Excellence. Suspected neurological conditions: recognition and referral (NG127). [https://www.nice.org.uk/guidance/ng127](https://www.nice.org.uk/guidance/ng127)
+
+18. NSW Agency for Clinical Innovation. [Autonomic dysreflexia: clinical resource](https://aci.health.nsw.gov.au/networks/spinal-cord-injury/resources/autonomic-dysreflexia), EN, dostęp 26.12.2026. Źródło 17 ponownie zweryfikowano 26.12.2026.
 
 ### Materiały edukacyjne
 
