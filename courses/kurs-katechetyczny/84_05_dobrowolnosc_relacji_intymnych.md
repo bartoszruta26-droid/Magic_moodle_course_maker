@@ -58,10 +58,50 @@ Opis diagramu: od sprawdzenia bezpieczeństwa przechodzimy w zależności od zag
 
 Prowadzący ocenia czy uczestnik: (1) potrafi wskazać granicę bez przypisywania winy, (2) uzasadnia odpowiedź w świetle godności, (3) rozróżnia rozmowę od nacisku, (4) podaje bezpieczną drogę pomocy. Dla każdej pozycji stosuje opis: wykazane w ćwiczeniu, częściowo wykazane, do powtórzenia. Nie stwierdza na tej podstawie kwalifikacji do pomocy psychologicznej lub prawnej.
 
+## 84.5.6. Pracownia II: miłość, wierność i granice wzajemnej odpowiedzialności
+
+W nauczaniu katolickim wzajemne oddanie małżonków należy rozumieć wraz z ich godnością i wolnością. [Amoris laetitia, §§154–157](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) wskazuje na dialog, odrzucenie dominacji i znaczenie wzajemnej troski. Słowo „wzajemność” nie oznacza równości polegającej na wywieraniu takiego samego nacisku na siebie. Oznacza uznanie podmiotowości drugiej osoby. Obowiązki rodzinne nie dają podstawy do pomijania aktualnej woli człowieka.
+
+W pracowni uczestnik uczy się rozróżniać wypowiedzi wyrażające troskę, prośbę, decyzję osobistą i nacisk. Nie odgrywa relacji intymnych ani nie opisuje swojego małżeństwa. Analiza dotyczy komunikatów i warunków bezpiecznej odpowiedzi. Każdy może skorzystać z neutralnej karty dotyczącej odmowy zwykłej czynności, jeżeli temat bezpośrednio związany z intymnością jest dla niego trudny.
+
+| Karta | Fikcyjna wypowiedź | Odpowiedź dydaktyczna |
+|---|---|---|
+| G | „Musisz się zgodzić, aby dowieść, że mnie kochasz”. | Nie uzależniać miłości ani wartości człowieka od określonej zgody. |
+| H | „Mam dziś inne potrzeby; nie chcę kontynuować rozmowy”. | Przyjąć decyzję i nie wymagać natychmiastowego uzasadnienia. |
+| I | „Wspólnie to ustaliliśmy miesiąc temu, więc nie możesz zmienić zdania”. | Rozdzielić wcześniejsze ustalenie i aktualną wolę osoby. |
+| J | „Powiem o twojej odmowie innym, jeśli jej nie zmienisz”. | Rozpoznać groźbę i potrzebę ochrony prywatności; nie normalizować nacisku. |
+| K | „Możesz odmówić bez podawania powodu”. | Wskazać znaczenie bezpieczeństwa i aktualnej decyzji. |
+| L | „Wszystkie rodziny powinny zachowywać się identycznie, niezależnie od stanu zdrowia lub sytuacji”. | Nie narzucać nieuzasadnionych wymagań; szanować potrzeby i granice. |
+
+Każdy zespół wybiera dwie karty. Jego pierwszym zadaniem jest wskazanie, jaki warunek dobrowolności może być naruszony. Drugim – ułożenie odpowiedzi, która zatrzymuje nacisk zamiast go przedłużać. W G i J nie proponujemy wymiany ustępstw ani sposobu, który miałby wymusić zmianę decyzji. W H i K rozpoznajemy, że szacunek dla odmowy jest wartością samą w sobie, a nie techniką osiągania upragnionego wyniku. Nie oceniamy fikcyjnej osoby, która zgłasza trudność, i nie przypisujemy jej winy za działanie rozmówcy.
+
+### Analiza źródła
+
+Prowadzący wybiera z polskiego tekstu adhortacji dwa krótkie fragmenty dotyczące dominacji i wzajemności. Uczestnik zapisuje numer punktu oraz polską parafrazę, a nie wymyślone zdanie przedstawione jako cytat. W §154 znajduje się jasne odrzucenie narzucania relacji intymnej współmałżonkowi; §156 podkreśla wzajemne odniesienie małżonków. Ćwiczenie polega na przygotowaniu uczciwego objaśnienia. Nie jest ono wykładnią indywidualnej sprawy cywilnej albo kanonicznej, oceniamy wyłącznie rozumienie źródła.
+
+## 84.5.7. Pracownia III: przyjęcie prośby o wsparcie bez rozstrzygania za osobę
+
+W sytuacji, gdy ktoś obawia się odwetu lub doświadczył krzywdy, istotne jest odróżnienie słuchania od przesłuchiwania oraz oferowania pomocy od przymuszania do decyzji. [WHO Europe – LIVES, wsparcie pierwszego kontaktu](https://carecouragechange.euro.who.int/lives) [4] opisuje materiał dla personelu ochrony zdrowia dotyczący potrzeb emocjonalnych, fizycznych, bezpieczeństwa oraz ochrony prywatności kobiet doświadczających przemocy. W lekcji korzystamy z niego tylko jako źródła rozróżnienia uważnego wysłuchania, ochrony i wsparcia. Katecheta nie przejmuje przez to obowiązków pracownika medycznego, psychologa, prawnika lub służb ochronnych. Odpowiednie działania w rzeczywistości wynikają z roli, obowiązujących przepisów i procedur.
+
+| Potrzeba zgłoszona w modelowej rozmowie | Bezpieczny kierunek odpowiedzi | Granica ćwiczenia |
+|---|---|---|
+| Osoba chce porozmawiać w prywatności | Ustalić, czy rozmowa może odbyć się bezpiecznie | Nie żądać szczegółowego opisu krzywdy. |
+| Osoba prosi o informację o pomocy | Wskazać zweryfikowane kanały pomocy, bez przymusu | Nie deklarować wyniku interwencji. |
+| Osoba zgłasza obawę przed kontaktem z partnerem | Uszanować obawę, nie wymuszać konfrontacji | Nie organizować wspólnej mediacji bez właściwej oceny. |
+| Istnieje bezpośrednie zagrożenie | Pierwszeństwo właściwej pomocy alarmowej | Nie opóźniać reakcji dla rozmowy katechetycznej. |
+
+Przygotuj trzy zdania modelowe: pierwsze wyraża szacunek dla tego, co osoba powiedziała; drugie wyjaśnia granice własnej roli i poufności; trzecie przedstawia możliwość odpowiedniej pomocy. W rzeczywistej sytuacji nie obiecujemy tajemnicy, której nie jesteśmy uprawnieni zachować, ani nie podejmujemy nieuzgodnionego kontaktu ze sprawcą. Nie wykorzystujemy tej sytuacji do pozyskiwania danych o czyimś życiu intymnym. Nauczyciel może uznać odpowiedź za poprawną, gdy nie narzuca wyniku lub tempa decyzji i wskazuje pierwszeństwo bezpieczeństwa.
+
+### Kontrola źródeł i odpowiedzialności
+
+W modelowym opisie zapisano, że przekazano informację o pomocy. Nie oznacza to, że osoba uzyskała pomoc, że zgodziła się na konkretne działanie ani że zagrożenie minęło. Kursant zapisuje wszystkie trzy stany osobno. Publicznego numeru 112 nie używa się dla sprawdzania ćwiczeń; karta zawiera wyłącznie tekst. Uczestnik nie prowadzi realnych kontaktów z instytucjami w ramach zadania i nie ocenia zgłoszeń osób obecnych na zajęciach.
+
 ## Źródła
 
 1. Franciszek. *Amoris laetitia*. 2016, §§150–157. [Watykan, PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html).
 2. World Health Organization. Violence against women. [WHO, EN](https://www.who.int/en/news-room/fact-sheets/detail/violence-against-women).
 3. Portal Gov.pl. [Pomoc dla osób dotkniętych przemocą, PL](https://www.gov.pl/web/gov/skorzystaj-z-pomocy-dla-osob-dotknietych-przemoca-w-rodzinie).
+
+4. WHO Europe. [LIVES – first-line support](https://carecouragechange.euro.who.int/lives), EN; materiał dotyczący sektora zdrowia, dostęp 26.12.2026.
 
 Odsyłacze publiczne sprawdzone 26.12.2026; nie potwierdzono licencji pozwalającej na ponowne hostowanie materiałów źródłowych. Infografika i animacja w H5P autorskie; nie zawierają cudzych obrazów ani nagrań. Recenzja teologiczna i pedagogiczna oraz test importu pozostają do wykonania.
