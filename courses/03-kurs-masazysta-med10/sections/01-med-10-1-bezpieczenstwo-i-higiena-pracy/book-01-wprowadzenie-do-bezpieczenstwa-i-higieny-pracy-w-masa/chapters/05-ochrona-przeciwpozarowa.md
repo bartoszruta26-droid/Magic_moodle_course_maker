@@ -116,8 +116,37 @@ W fikcyjnym przeglądzie zapisano sześć pozycji. Trzy mają potwierdzenie popr
 
 Uczestnicy przygotowują listę kontrolną z polami: obserwacja, źródło, stan, właściwy odbiorca i potwierdzenie. Nie odhaczają „wykonano”, jeżeli znane jest jedynie zlecenie. W fikcyjnym wariancie po zmianie warunków pojawia się nowa wersja dokumentacji. Należy odnotować jej metrykę i zgłosić potrzebę oceny zgodności przez właściwe osoby; sama zmiana daty dokumentu nie dowodzi poprawności procedury.
 
-W dniu 26.12.2026 ponownie potwierdzono istnienie aktu zmieniającego z 28.09.2026 [5], ale odczyt pełnego tekstu przez przegląd dostępnego źródła nie powiódł się. Dlatego nie dodajemy szczegółów zmian ani nie twierdzimy, że zweryfikowano aktualne brzmienie wszystkich przytoczonych paragrafów. To ważne w nauczaniu: rozróżniamy odnalezienie metryki aktu od przeczytania jego pełnej treści i jej fachowego zastosowania.
+Pierwsza próba odczytu pełnej treści nowelizacji z 28.09.2026 [5] nie powiodła się. W kolejnym przebiegu 26.12.2026 odczytano opublikowany akt w PDF; zakres zmian opisano w §8. Fachowe zastosowanie przepisów do konkretnego obiektu pozostaje odrębnym zadaniem. To ważne w nauczaniu: rozróżniamy odnalezienie metryki aktu od przeczytania jego pełnej treści i jej fachowego zastosowania.
 
+
+## 8. Pracownia F: aktualność przepisów i odróżnienie punktu schronienia od drogi ewakuacyjnej
+
+Pełny [tekst rozporządzenia zmieniającego z 28 września 2026 r., Dz.U. poz. 1276 (PDF)](https://eli.gov.pl/api/acts/DU/2026/1276/text/O/D20261276.pdf) [5] został odczytany w niniejszym przebiegu. Według metryki ELI akt ogłoszono 29 września, a wszedł w życie 30 września 2026 r. Zmiana dotyczy §4 ust. 2 (dodano pkt 7) i nowego załącznika nr 1a, odnoszących się do oznakowania punktów schronienia zidentyfikowanych w rozumieniu art. 84a ustawy o ochronie ludności i obronie cywilnej. Przepis przejściowy §2 dotyczy punktów schronienia zidentyfikowanych przed wejściem nowelizacji w życie: najpóźniejszym terminem ich oznakowania jest 31 grudnia 2026 r. Nowelizacja ta nie zmienia przytoczonych wcześniej §3, §6 ani §17. Nie wywodzimy z niej jednak automatycznie obowiązku stworzenia punktu schronienia w gabinecie. Właściwe osoby sprawdzają, czy dany obiekt rzeczywiście ma punkt o odpowiednim statusie, oraz wszystkie aktualne wymagania.
+
+Prowadzący przygotowuje trzy modelowe opisy: znak wyjścia ewakuacyjnego, opis miejsca zbiórki i rekord punktu schronienia. Oznakowanie punktu schronienia stanowi odrębne zagadnienie od drogi opuszczenia budynku w sytuacji pożaru. Nie kierujemy się w chwili zagrożenia do pomieszczenia tylko dlatego, że ma określony znak. Potrzeba właściwej reakcji zgodnej z rzeczywistym zagrożeniem, instrukcją i poleceniami służb. Ćwiczenie odbywa się na papierze, nie oznakowujemy faktycznego budynku i nie przygotowujemy dokumentu wskazującego rzeczywiste lokalizacje.
+
+| Karta | Materiał modelowy | Właściwy zakres analizy |
+|---|---|---|
+| F1 | Stara karta opisuje tylko znak wyjścia ewakuacyjnego | Nie wnioskuj, że informuje też o punkcie schronienia. |
+| F2 | Rekord zawiera tytuł nowelizacji, ale nie jej tekst | Ustal źródło pełnego aktu; nie przypisuj mu niewymienionych zmian. |
+| F3 | W dokumentacji wymieniono punkt schronienia bez potwierdzonego statusu | Właściwe osoby ustalają status i zakres zobowiązań. |
+| F4 | Dwa dokumenty podają inne daty | Rozdziel datę aktu, ogłoszenia i wejścia w życie. |
+| F5 | Nowa wersja planu jest w toku, ale nie została zatwierdzona | Nie opisuj jej jako obowiązującej instrukcji obiektu. |
+| F6 | W scenariuszu pojawia się rzeczywiste niebezpieczeństwo | Ochrona osób i właściwa pomoc mają pierwszeństwo przed pracą z dokumentami. |
+
+## 9. Pracownia G: kontrola poprawności komunikatu alarmowego
+
+Na stronie [Numer alarmowy 112: jak zgłaszać](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac) [9] opisano znaczenie zwięzłej informacji o miejscu i rodzaju zdarzenia oraz współpracy z operatorem. Uczestnik otrzymuje niepełny fikcyjny komunikat, w którym pomylono miejsce oraz stan osób. Poprawia go, używając jedynie danych modelowych. Miejsce zdarzenia i sytuacja zgłaszającego nie zawsze są identyczne; w razie potrzeby trzeba przekazać właściwe informacje.
+
+W pierwszej karcie zgłaszający określił, że wszystkie osoby na pewno wyszły, choć posiada potwierdzenie tylko od trzech z czterech. Poprawny zapis pozostawia brak potwierdzenia dotyczący czwartej osoby i przekazuje go odpowiednim służbom bez samodzielnego powrotu do niebezpiecznej strefy. W drugiej karcie zmieniła się sytuacja po dokonaniu zgłoszenia. Zgodnie z materiałem [9] aktualna istotna zmiana może wymagać ponownego kontaktu z numerem alarmowym; w modelu ćwiczymy tylko sformułowanie treści, nie wykonujemy połączenia. W trzeciej karcie nie ma żadnego zdarzenia alarmowego, a organizator chce sprawdzić, czy telefon działa. Nie wolno używać do tego numeru 112.
+
+W arkuszu rozdziel dane od czynności: co zaobserwowano, co zgłoszono oraz jakie potwierdzenie otrzymano. Każdy etap ma inny stan, a sama wiadomość nie jest dowodem zakończonego działania. Nie mierz czasu ewakuacji na uczestnikach ani nie symuluj sytuacji fizycznego zagrożenia. Kryterium poprawności stanowi jakość przekazu, dobór dalszego właściwego postępowania i ochrona życia, nie liczba wykonanych formularzy.
+
+### Zadanie końcowe: karta źródeł i statusów
+
+Przygotuj trzy oddzielne wpisy: obowiązujący akt, instrukcja konkretnego obiektu oraz modelowa karta szkoleniowa. Do pierwszego wpisu dodaj datę i odsyłacz do oficjalnej publikacji. Do drugiego dodaj miejsce na potwierdzenie wersji przez osobę odpowiedzialną, ale w fikcyjnym przykładzie pozostaw „do ustalenia”, jeżeli dokumentu nie udostępniono. Do trzeciego wpisu dodaj datę wykonania ćwiczenia i jego ograniczenia. Nie zastępuj żadnego dokumentu drugim.
+
+Na koniec wyobraź sobie fikcyjny wykaz ośmiu pozycji dokumentacyjnych: pięć ma potwierdzoną aktualną wersję, dwie są w trakcie sprawdzania, przy jednej brakuje źródła. Odsetek potwierdzonych wynosi 5/8 = 62,5%. Nie opisuj go jako procentowej zgodności budynku z wymaganiami. Zmiana przepisów może wpływać na znaczenie dokumentów, których kontroli jeszcze nie zakończono. Instruktor ocenia poprawność rozróżnienia i odpowiedzialną reakcję na brak informacji. Nie wykorzystuje wskaźnika do deklarowania gotowości do rzeczywistej ewakuacji.
 
 ## Źródła
 
@@ -125,11 +154,13 @@ W dniu 26.12.2026 ponownie potwierdzono istnienie aktu zmieniającego z 28.09.20
 2. Komenda Główna PSP. [Zasady bezpiecznej ewakuacji](https://www.gov.pl/web/kgpsp/bezpieczna-ewakuacja-), PL.
 3. Polska. [Dz.U. 2023 poz. 822, tekst jednolity rozporządzenia MSWiA](https://eli.gov.pl/eli/DU/2023/822/ogl); §3, §6, §17, wraz z aktami zmieniającymi.
 4. Polska. [Dz.U. 2024 poz. 1716, rozporządzenie zmieniające](https://eli.gov.pl/eli/DU/2024/1716/ogl).
-5. Polska. [Dz.U. 2026 poz. 1276, rozporządzenie zmieniające](https://eli.gov.pl/eli/DU/2026/1276/ogl); potwierdzono istnienie aktu, pełne brzmienie i zastosowanie wymaga odrębnej kontroli.
+5. Polska. [Dz.U. 2026 poz. 1276, rozporządzenie zmieniające](https://eli.gov.pl/eli/DU/2026/1276/ogl); pełny PDF odczytany 26.12.2026, zakres zmian w §8; zastosowanie do konkretnego obiektu wymaga fachowej kontroli.
 6. Wikimedia Commons. [ISO 7010 E001.svg](https://commons.wikimedia.org/wiki/File:ISO_7010_E001.svg), domena publiczna, odsyłacz poglądowy. Źródła sprawdzono 26.12.2026.
 
 7. Komenda Miejska PSP w Słupsku. [Zasady ewakuacji osób z niepełnosprawnościami](https://www.gov.pl/web/kmpsp-slupsk/zasady-ewakuacji-osob-z-niepelnosprawnosciami), PL; dostęp 26.12.2026.
 8. Komenda Główna PSP. [Pożary](https://www.gov.pl/web/kgpsp/pozary), PL; dostęp 26.12.2026.
+
+9. MSWiA. [Numer alarmowy 112 – Jak zgłaszać?](https://www.gov.pl/web/numer-alarmowy-112/jak-zglaszac), PL; dostęp 26.12.2026.
 
 **H5P do pilotażu:** [Alarm, pomoc, wyjście, zapis](../h5p/1_1_4_mapa_ppoz.h5p) (640253 B). Cztery hotspoty, cztery etapy sterowane przez użytkownika, autorski GIF 4 klatki/3,2 s bez pętli i trzy decyzje z objaśnieniami. Alternatywa tekstowa: przerwij planową pracę, alarmuj, uzyskaj właściwą pomoc oraz ewakuuj się zgodnie z sytuacją i procedurą; odróżniaj przekaz od potwierdzonego wyniku. Nie wykonujemy testów alarmu ani rzeczywistej ewakuacji w ramach tej aktywności. Pakiet content-only wymaga zgodnych bibliotek; strukturę ZIP, CRC i cztery klatki GIF sprawdzono programowo. Odtwarzanie, dostępność i import Moodle wymagają pilotażu.
 
