@@ -97,6 +97,38 @@ Na kartach nie ma rzeczywistych danych medycznych. W modelu dwóch rejestrów A 
 
 [Interaktywna infografika H5P](h5p/44_01_cel_wykonanie_kontekst_przeglad.h5p) przedstawia cztery klikalne pola, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela §7 oraz karty §8. Nie jest symulatorem ćwiczeń ani instrukcją terapeutyczną. Pakiet content-only wymaga bibliotek z manifestu; import, odtwarzanie i test dostępności Moodle pozostają otwarte.
 
+## 9. Pracownia F — ta sama czynność w różnych środowiskach
+
+[Klasyfikacja ICF WHO](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health) [6] umożliwia rozpatrywanie funkcjonowania człowieka z uwzględnieniem jego środowiska. W ćwiczeniu nie kodujemy rzeczywistych osób, lecz analizujemy wymyślone opisy. Zespół nie może automatycznie przypisać trudności samemu organizmowi, skoro dostępność otoczenia albo pomoc innej osoby także wpływa na wykonanie czynności.
+
+Rozdaj po dwie karty każdej parze uczestników. Na karcie A wymyślona osoba uczestniczy w spotkaniu grupowym w dostępnej sali. Na karcie B ta sama osoba nie dociera na podobne spotkanie, ponieważ droga do sali jest niedostępna. Nie podano żadnego pomiaru stanu zdrowia. Zadaniem grupy jest wyodrębnienie zdarzenia, warunków, brakującej informacji oraz adresata pytania. Nie zakłada się, że nieobecność oznacza pogorszenie funkcji ruchowej, brak motywacji lub niepowodzenie terapii.
+
+| Obserwacja z fikcyjnego rejestru | Interpretacja dopuszczalna | Czego nie wiemy |
+|---|---|---|
+| A: uczestnictwo w dostępnym miejscu | Cel uczestnictwa zrealizowany w opisanych warunkach | Czy podobny wynik wystąpi w innym otoczeniu |
+| B: brak dojazdu pomimo chęci uczestnictwa | Zgłoszona bariera transportowa | Czy stan funkcjonalny się zmienił |
+| C: pomoc osoby towarzyszącej | Wykonanie ze wsparciem | Jak wyglądałoby wykonanie bez pomocy |
+| D: zmiana preferowanej czynności | Aktualizacja osobistego celu | Czy wcześniejszy cel nadal pozostaje ważny |
+
+Każda para przygotowuje modelowy komunikat w trzech zdaniach: „Odnotowano… w warunkach… . Nie wiadomo… . Do wyjaśnienia z osobą i zespołem pozostaje…”. W następnym kroku zamienia kartę z drugą parą. Partner skreśla tylko te zdania, które przekraczają dane. Na przykład „pacjent przestał się starać” nie wynika z braku transportu. „Potrzebuje dwukrotnie dłuższych ćwiczeń” również nie wynika z tej karty. Nie przeprowadzamy rzeczywistej próby ruchowej ani nie odbieramy nikomu dostępnego wsparcia w celu pomiaru samodzielności.
+
+Źródłowy [przewodnik ICF dla początkujących](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf?download=true#page=14) [7] (EN; strona 14 PDF) omawia rozróżnienie między wykonaniem w aktualnym środowisku a zdolnością ocenianą w określonych warunkach. Nie traktujemy prostego działania na kartach jako formalnej oceny żadnego z tych konstruktów.
+
+## 10. Pracownia G — zgodność celu, wykonanego działania i porównania
+
+| Karta | Informacje modelowe | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| KOG7 | W tygodniu A osoba dotarła na dwa z trzech wybranych spotkań, w B na trzy z czterech. | Odsetki wynoszą odpowiednio 66,67% oraz 75%; mianowniki różnią się i zmiana nie dowodzi wpływu kinezyterapii. |
+| KOG8 | W tygodniu C dwa spotkania odwołał organizator. | Opisać dostępne możliwości, a nie zaliczać odwołania do ograniczeń uczestnika. |
+| KOG9 | Formularz opisuje wykonanie z pomocą, lecz końcowe podsumowanie używa słowa „samodzielnie”. | Poprawić niespójność; nie usuwać informacji o wsparciu. |
+| KOG10 | Ustalono cel dotyczący czynności domowej, ale oceniono tylko obecność na zajęciach. | Zasygnalizować brak informacji o właściwym wyniku. |
+| KOG11 | Cel został osiągnięty zgodnie z preferencją osoby dzięki zmianie organizacji miejsca, mimo niezmienionego czasu sesji. | Zapisać rezultat, warunek i niepewność przypisania przyczyny. |
+| KOG12 | Raport nosi datę ostatniej kontroli, ale nie wiadomo, w jakim okresie obserwowano czynność. | Rozróżnić datę sporządzenia i okres odniesienia; nie wyliczać trendu bez dat. |
+
+**Sprawdzenie rachunku.** Różnica pomiędzy 3/4 i 2/3 wynosi 1/12, czyli około 8,33 punktu procentowego. Łącznie odnotowano pięć przypadków uczestnictwa na siedem dostępnych okazji: 71,43%. Średnia dwóch odsetków bez ważenia wynosi 70,83% i odpowiada innemu sposobowi agregacji. Żadne z tych obliczeń nie jest miarą klinicznej poprawy. Wszystkie dane są wymyślone, mianowniki małe, a warunki niejednakowe. Uczestnik ma umieć podać, jaki rodzaj informacji sumuje, oraz czego nie można z niego wnioskować.
+
+**Ocena warsztatu.** Po dwa punkty za rozróżnienie warunków, obliczenia, ostrożne wnioskowanie oraz kompletność przekazania informacji. Skorygować przed zaliczeniem każdy zapis, który przypisuje osobie winę za barierę otoczenia, nakazuje zmianę planu bez uprawnień lub przedstawia modelowy licznik jako dowód skuteczności leczenia.
+
 ## Bibliografia
 
 1. WHO. Rehabilitation. https://www.who.int/news-room/fact-sheets/detail/rehabilitation
@@ -105,5 +137,8 @@ Na kartach nie ma rzeczywistych danych medycznych. W modelu dwóch rejestrów A 
 
 4. WHO. [Rehabilitation – questions and answers](https://www.who.int/news-room/questions-and-answers/item/rehabilitation), EN.
 5. NICE. [NG252 – Rehabilitation for chronic neurological disorders including acquired brain injury](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=27), zal. 1.9.5–1.9.8, EN.
+
+6. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health), EN.
+7. WHO. [Towards a common language for functioning, disability and health: ICF beginner’s guide](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf?download=true#page=14), EN, s. 14 PDF.
 
 Sprawdzenie nowych źródeł: 26.12.2026. Odsyłacze bez reprodukcji. Pierwotne sprawdzenie: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
