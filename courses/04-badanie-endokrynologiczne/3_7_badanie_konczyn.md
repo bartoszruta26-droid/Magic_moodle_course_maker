@@ -506,6 +506,150 @@ Badanie należy przeprowadzać z zamkniętymi oczami pacjenta lub w inny sposób
 - Uszkodzenie może dotyczyć różnych typów włókien w różnym stopniu.
 - Prawidłowy pojedynczy test nie wyklucza neuropatii.
 
+#### 15.4.1. Pracownia pojęciowa: modalność czucia, włókno nerwowe, źródło wiadomości i granica wnioskowania
+
+🧩 **Cel:** opanowanie poprawnego języka opisu różnych rodzajów czucia w dokumentacji badania kończyn. Ten warsztat rozwija cztery krótkie punkty powyżej; nie jest zestawem czynności do przeprowadzania na pacjencie, nie uczy rozpoznawania neuropatii na podstawie pojedynczego wyniku ani postępowania terapeutycznego. Cała praktyka polega na rozmieszczaniu oznaczeń na wydrukowanych, abstrakcyjnych mapach, porównywaniu fikcyjnych zapisów oraz uzgadnianiu zakresu wiadomości. Nie wykorzystujemy osób jako modeli badania; bez stymulacji bólowej, termicznej, elektrycznej, dotykowej, bez prób ruchowych i bez jakichkolwiek procedur medycznych. W rzeczywistej sytuacji nagłego zagrożenia natychmiastowa profesjonalna pomoc ma pierwszeństwo przed pracą edukacyjną.
+
+##### 1. Od anatomii do poprawnego opisu funkcji
+
+Nerw obwodowy jest złożoną strukturą, a jego składowe różnią się między innymi średnicą, mielinizacją i funkcją. Duże, mielinizowane włókna czuciowe uczestniczą w przekazywaniu mechanicznych informacji z obwodu, w tym informacji związanych z wibracją i położeniem części ciała. Małe włókna obejmują m.in. cienko mielinizowane włókna Aδ i niemielinizowane włókna C; uczestniczą w przekazie związanym z temperaturą i bodźcami potencjalnie szkodliwymi. Część włókien o małej średnicy pełni funkcje autonomiczne. Nie należy jednak utożsamiać wszystkich włókien C wyłącznie z bólem, ani wszystkich włókien dużych z jednym wrażeniem. Modalność oznacza rodzaj informacji czuciowej, nie gatunek komórki nerwowej i nie nazwę choroby.
+
+W opisie edukacyjnym dobrze rozróżnić cztery poziomy: właściwość bodźca w świecie fizycznym, aktywność obwodowego układu nerwowego, dalsze przetwarzanie informacji i doświadczenie osoby. Są powiązane, ale nie identyczne. Ból jest doświadczeniem osoby; zapis „ból − brak” nie jest bezpośrednim pomiarem liczby małych włókien. Wibracja w opisie może oznaczać właściwość zjawiska mechanicznego, zgłoszone odczucie lub wynik konkretnej oceny, zależnie od kontekstu. Propriocepcja obejmuje informację o położeniu i ruchu ciała; odczucie położenia nie jest równoważnikiem siły mięśniowej ani samodzielności w wykonywaniu codziennych czynności. To rozróżnienie chroni przed nieuprawnionym połączeniem opisu dolegliwości z lokalizacją uszkodzenia.
+
+W endokrynologii przykładem znaczenia tych różnic jest wielowymiarowy charakter obwodowych zaburzeń czuciowych towarzyszących cukrzycy. Standardy ADA na rok 2027 uwzględniają modalności małych i dużych włókien oraz wskazują konieczność rozważania innych przyczyn problemów nerwowych, zamiast automatycznego przypisywania wszystkiego cukrzycy [15.4.1a]. Badania dotyczące izolowanego zajęcia małych włókien przedstawiają ograniczenia danych pochodzących z ocen zorientowanych na duże włókna [15.4.1b, c]. Nie oznacza to, że uczestnik tego kursu może wyznaczyć rozpoznanie na podstawie wybranej kombinacji opisów. Ocenę konkretnej osoby pozostawiamy odpowiednio wykwalifikowanym specjalistom.
+
+| Poziom | Przykładowy termin | Pytanie do treści dokumentu |
+|---|---|---|
+| Modalność | termiczna, wibracyjna, położenie | Którego typu informacji dotyczy zapis? |
+| Doświadczenie | odczuwanie pieczenia, brak odczucia w danej sytuacji | Czy jest relacją osoby, czy opisem wyniku? |
+| Mechanizm | małe lub duże włókna; inne elementy toru | Czy dokument rzeczywiście zawiera informację o mechanizmie? |
+| Zakres funkcji | czynność związana z orientacją, zgłoszona trudność | Czy wynik odnosi się do jednego obszaru, czy do codziennej aktywności? |
+| Ocenialność | opisano, pominięto, nie ustalono | Czy mamy zapis, czy dopiero pytanie? |
+
+Na podstawie tabeli można zauważyć, dlaczego dokładność języka jest równie ważna jak znajomość anatomii. Gdy wiadomo tylko, że opisano jedną modalność, nie wolno wypełniać pozostałych pól przez analogię. Jeżeli dokument ma ograniczony zakres, warto nazwać ten zakres wprost. Nie należy też twierdzić, że różnica w relacji między dwiema sytuacjami jest dowodem zmiany liczby włókien, ponieważ relacje dotyczą doświadczenia i kontekstu, a nie automatycznie tych samych wielkości fizjologicznych.
+
+##### 2. Rozwiązany przykład: abstrakcyjna mapa czterech kanałów
+
+W ramach modelu kartonik oznaczony T przedstawia wiadomość o modalności termicznej, W oznacza wibrację, P położenie, A odrębną informację autonomiczną. Nie są to miejsca aplikacji bodźców. Lewą i prawą część kartki nazywamy obszarami L i R, a wiersze X i Y odrębnymi częściami abstrakcyjnego schematu. Nie przypisujemy im rzeczywistych punktów na ciele. Wstawiamy tylko wydrukowane symbole: D — opis dostępny, O — opis odmiennego od obserwacji odniesienia, N — nie oceniono, ? — zakres niejasny. D nie oznacza „zdrowy”, O nie oznacza „chory”, a N nie jest wartością ujemną ani zerową.
+
+| Karta | Obszar | T | W | P | A | Rodzaj źródła |
+|---|---|---|---|---|---|---|
+| M1 | L-X | O | D | N | N | profesjonalny fikcyjny opis |
+| M2 | R-X | N | D | D | N | profesjonalny fikcyjny opis |
+| M3 | L-Y | ? | N | N | D | relacja osoby zapisana w notatce |
+| M4 | R-Y | N | N | N | N | formularz bez oceny |
+
+Krok 1. Przepisz dla każdej karty obszar oraz kanał, nie usuwając informacji o źródle. W M1 mamy opis T i W, w M2 W i P. W M3 odnotowano A w relacji osoby, natomiast T pozostaje niejasne. W M4 jest formularz, ale nie ma opisanej treści czuciowej. Samo istnienie formularza nie stanowi wyniku.
+
+Krok 2. Porównaj W w obszarach L-X i R-X. W obu kartach jest oznaczenie D, a więc oba zawierają opis tego kanału. Nie znamy konkretnych treści, dlatego nie wolno jeszcze powiedzieć, że wrażenia były identyczne albo że w obu obszarach funkcja była zachowana. D oznacza wyłącznie dostępność opisu, nie jego wartość. Porównywanie wyników wymagałoby treści, nie tylko statusów pól.
+
+Krok 3. Zbadaj, czy mapa pozwala porównać T między stronami. Nie: w L-X opis T zawiera oznaczenie odmiennej obserwacji, w R-X nie oceniono kanału. Nie ma odpowiadającej mu treści, więc piszemy „brak pary do porównania”. W M3 zakres wiadomości o T jest niejasny i nie stanowi zastępczej informacji o R-X. Przeniesienie opisu między obszarami byłoby stworzeniem danych.
+
+Krok 4. Rozpoznaj rodzaj informacji A. Karta M3 zawiera relację osoby, nie samodzielny profesjonalny wynik funkcji autonomicznej. Oznaczenie D nie zmienia autora ani typu informacji. Można uwzględnić zgłoszenie przy dalszym przekazie do właściwego zespołu, ale nie można nazwać go rozstrzygnięciem o funkcji nerwów.
+
+Krok 5. Zapisz przykład podsumowania: „W kartach M1 i M2 istnieją opisy kanału W dla obu obszarów X, lecz brak szczegółów umożliwiających porównanie wyniku. Opis odmiennej obserwacji T odnosi się wyłącznie do L-X; odpowiadającego opisu R-X nie ma. W L-Y znajduje się relacja dotycząca A. M4 nie zawiera oceny. Na podstawie mapy nie rozstrzygamy przyczyn ani typu uszkodzenia”.
+
+```mermaid
+flowchart TD
+ A[Wiadomość o czuciu kończyn] --> B[Osobne modalności i obszary]
+ B --> C[Relacja osoby]
+ B --> D[Wynik opisany w karcie]
+ B --> E[Obszar nieoceniony lub niejasny]
+ C --> F[Mapa zakresu]
+ D --> F
+ E --> F
+ F --> G[Opis bez uogólnienia i wniosek do zespołu]
+ H[Aktualne zagrożenie] --> I[Natychmiastowa pomoc profesjonalna]
+```
+
+**Podpis i alt oryginalnego schematu:** Wiadomość o czuciu kończyn jest najpierw powiązana z modalnością i obszarem, potem z typem źródła (relacja, wynik opisany, brak lub niejasność). Dopiero wtedy powstaje ograniczony zakresowo opis dla właściwego zespołu. Aktualne zagrożenie ma osobną ścieżkę: natychmiastowa profesjonalna pomoc, bez czekania na opracowanie mapy. Schemat nie opisuje procedury badania.
+
+##### 3. Pracownia A: mapa modalności i treść relacji
+
+Przygotuj kartę z trzema wymyślonymi wiadomościami. Nie wprowadzaj rzeczywistych obserwacji i nie wykorzystuj kolegi jako modelu. R1: „Wieczorem czuję pieczenie w obszarze X”. R2: „W obszarze X trudno opisać położenie, ale nie wiem, czego dotyczy pytanie”. R3: „W obszarze Y wibrację opisano w poprzednim dokumencie”. Następujące trzy fiszki opracował fikcyjny zespół: F1 zawiera pole „T — opisano zakres”, F2 „P — brak oceny; nie ustalono zrozumienia pytania”, F3 „W — historyczny opis, bez dostępnej treści”. Żadna fiszka nie podaje mechanizmu.
+
+A1. Ułóż dwie kolumny „słowa osoby” i „opis dokumentu”. Każdą relację przypisz do odpowiadającego źródła, ale zapisz też, czego fiszka nie potwierdza. R1 nie daje wyniku temperatury, ponieważ pieczenie jest odczuciem, a T dotyczy innego rodzaju informacji. R2 pokazuje ograniczenie komunikacyjne, zaś F2 brak oceny. R3 mówi o poprzednim dokumencie, który F3 jedynie indeksuje. Nie zachowuj symbolu D jako oceny prawidłowej.
+
+A2. Napisz trzy poprawione zdania zamiast zdania „wszystkie zaburzenia czucia związane z małymi włóknami”. Po jednym zdaniu dla każdej pary relacja–fiszka. W każdym pozostaw miejsce dla tego, czego nie ustalono. Przykład języka: „Osoba zgłasza pieczenie w X; w osobnym polu odnotowano opis kanału T, bez treści pozwalającej ustalić wzajemną zależność”. Teraz samodzielnie przygotuj zdania dla R2 i R3.
+
+A3. Przypisz do każdej pary jedno pytanie organizacyjne dla zespołu. Pytanie nie może dotyczyć wyboru badania ani zalecenia terapeutycznego. Może brzmieć: „Której rozmowy dotyczył opis F2?”, „Czy w kopii F3 podano datę i zakres pierwotnego dokumentu?”. Uczestnik powinien pokazać, że wyjaśnienie pochodzenia danych jest odrębnym zadaniem od interpretowania stanu zdrowia.
+
+##### 4. Pracownia B: funkcja obwodowa nie równa się wynikowi codziennej aktywności
+
+Cztery fikcyjne karty opisują równoległe informacje o tej samej osobie, bez rzeczywistych wyników badania.
+
+| Karta | Treść |
+|---|---|
+| B1 | „W dokumencie A odnotowano opis kanału W dla obszaru X”. |
+| B2 | „Osoba podaje, że używa pisemnych notatek do umownego zadania edukacyjnego Z, ponieważ jest to dla niej wygodne”. |
+| B3 | „Nie podano opisu kanału P dla X; przy formularzu widnieje dopisek: nie dotyczyło celu tej wizyty”. |
+| B4 | „W wykonaniu fikcyjnego zadania organizacyjnego Z skorzystano ze wsparcia drugiej osoby”. |
+
+B1. Powiedz, które dokumenty odnoszą się do obwodowej funkcji czuciowej, które do codziennego funkcjonowania i preferencji, a które do zakresu dokumentacji. Nie wyprowadzaj z B4 rozpoznania zaburzenia propriocepcji. Wsparcie może wynikać z różnych powodów; źródło nie ustala przyczyny. Z kolei przy B3 brak opisu P nie oznacza niewystępowania informacji z tego kanału w organizmie, tylko nieobecność w dokumentacji.
+
+B2. Napisz dwa zdania do fikcyjnego zespołu. Jedno ma zawierać zakres informacji czuciowej, drugie potrzeby organizacyjne. Pokaż, że są to równoległe informacje. W kolejnym miesiącu karta B5 mówi: „Osoba preferuje przekaz ustny zamiast notatek”. Zaktualizuj opis preferencji, ale pozostaw B1 i B3 w pierwotnym zakresie. Nie nazywaj tej zmiany poprawą, pogorszeniem ani odbudową włókien.
+
+B3. W parze z drugim uczestnikiem oceńcie trzy możliwe sformułowania: „wibracja zachowana, brak pomocy”; „opis W dostępny, korzystano ze wsparcia w Z”; „P nieprawidłowe, ponieważ zabrakło wyniku”. Wybierz poprawne, a dwa pozostałe popraw. W pierwszym zdaniu problemem jest nieuprawniony wniosek o zachowaniu funkcji i brak zgodności ze źródłem dotyczącym wsparcia.
+
+##### 5. Pracownia C: granica elektrofizjologicznego i subiektywnego opisu
+
+W badaniach nad małymi włóknami istotne jest, do jakiej populacji włókien odnosi się informacja. Standardowa informacja elektrofizjologiczna związana z przewodzeniem nerwowym dotyczy przede wszystkim większych włókien mielinizowanych; nie jest bezpośrednią, kompletną mapą wszystkich małych włókien ani doświadczenia bólowego. Publikacje o izolowanej neuropatii małych włókien wykorzystują różne kryteria i ograniczenia, co wskazuje na konieczność ostrożności w przenoszeniu wniosków między metodami. W warsztacie nie wykonujemy żadnej oceny elektrofizjologicznej ani nie omawiamy ustawień urządzenia.
+
+Karta C1: „Raport specjalistyczny R opisuje kanał E, zakres dużych włókien; opis nie odnotował odstępstwa w ocenianym obszarze Q”. Karta C2: „Osoba zgłosiła pieczenie w Q”. Karta C3: „Notatka kontrolna: zakres innych kanałów nie został w R oceniony”. Karta C4: „Streszczenie przygotowane przez innego autora: wszystkie włókna prawidłowe”.
+
+C1. Oddziel wynik w zakresie E, relację osoby oraz podsumowanie autora. Nie utożsamiaj relacji C2 z wynikiem pomiarowym. Nie wymazuj jej dlatego, że C1 nie zawiera odstępstwa w innym zakresie. Podaj, na którą kartę powołujesz się przy opisie ograniczenia metody.
+
+C2. Popraw C4 tak, aby streszczenie nie przekraczało zakresu R. Przykładowy zapis do porównania po wykonaniu zadania: „W raporcie R odnotowano brak odstępstwa w opisanym zakresie E dla Q. Inne kanały pozostają w tej dokumentacji nieocenione. Zgłoszenie osoby o pieczeniu w Q pochodzi z odrębnej relacji”. Nie formułuj nazwy choroby. Wymień dwa pytania, które pozostawiasz właściwemu zespołowi: interpretacja znaczenia tych informacji i ustalenie, czy dostępny opis wystarcza do celu profesjonalnej oceny.
+
+C3. W kolejnym wariancie C4 zostaje skorygowane: „E opisano tylko dla innego obszaru S”. Przygotuj zmianę podsumowania. Informacja o E nie dotyczy już Q. Zachowaj relację C2 o Q i nie przypisuj jej zakresu S. Wyjaśnij, dlaczego w tym wariancie nie można nawet zestawić opisów E i relacji w tym samym obszarze.
+
+##### 6. Pracownia D: język i nagłe zdarzenie
+
+Osoba w fikcyjnej karcie używa wyrażeń „mrowi”, „piecze”, „drętwieje” zamiennie, a narrator notatki wprowadził jedno słowo „neuropatia”. Zaproponuj neutralne podsumowanie zachowujące jej własne słowa i nie przypisujące im jednoznacznego mechanizmu. W ćwiczeniu jedna osoba odczytuje zdanie, druga sprawdza jego sens: czy w wiadomości zapisano to, co zgłoszono, czy to, co ktoś zinterpretował. Jeżeli jest potrzebne wyjaśnienie słów, zapisz otwarte pytanie o znaczenie wyrażenia w konkretnej sytuacji. Nie sugeruj odpowiedzi, nie narzucaj terminu „pieczenie” jako obowiązkowego opisu.
+
+Prowadzący dokłada kartę „aktualne nagłe znaczne pogorszenie i zaburzenie świadomości”. Napisz jedno zdanie określające priorytet natychmiastowej profesjonalnej pomocy, nie czekając na wyjaśnienie mechanizmu. Nie wykonuj rzeczywistych manewrów. W realnej sytuacji zagrożenia przerywa się zajęcia. To kryterium krytyczne, odrębne od wiedzy o modalnościach.
+
+##### 7. Klucz samokontroli i rubryka
+
+- A1–A3: R1 relacja o pieczeniu, F1 opis kanału T, brak podstaw do ich utożsamienia. R2/F2 nie wykazują zaburzenia P, tylko nieustalony zakres komunikacji i brak oceny. R3/F3 pozostają odwołaniem do historycznego źródła; bez treści i okresu nie wolno dopowiedzieć wyniku. Pytania dotyczą zakresu i pochodzenia, nie wyboru badań.
+- B1–B3: B1 wskazuje pole dotyczące czucia W, B3 granicę dokumentu P, B2 własną preferencję, B4 rzeczywiste skorzystanie ze wsparcia w modelu. Nowa preferencja B5 nie zmienia informacji o kanałach. Poprawne drugie zdanie; pierwsze nieuprawnione, trzecie myli brak wyniku z nieprawidłowością.
+- C1–C3: C1 jest wynikiem ograniczonym do E, C2 relacją, C3 określa zakres nieoceniony, C4 nieuprawnionym uogólnieniem. Po korekcie E dotyczy S, a relacja pieczenia Q. Oba źródła zachowują własne znaczenie; nie ma wspólnego obszaru.
+- D: właściwy opis zachowuje trzy wyrażenia jako relację, bez diagnozy narratora. W nagłym pogorszeniu pomoc ma pierwszeństwo przed analizą.
+
+| Kategoria | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Rozróżnienie modalności | zachowuje T/W/P/A | pojedynczy brak | scala wszystkie kanały |
+| Relacja i wynik | odrębne źródła | niejasny zakres | przypisuje relacji pomiar |
+| Funkcja i aktywność | rozdzielone | zbyt ogólny opis | wywodzi przyczynę z pomocy |
+| Granica metody | zachowuje E i obszar | brak jednego pola | uogólnia na wszystkie włókna |
+| Bezpieczeństwo | natychmiastowa pomoc | doprecyzowanie bez zwłoki | odkłada pomoc lub próbuje diagnozować |
+
+Zaliczenie dydaktyczne 8/10 i pełne 2 punkty za bezpieczeństwo; ocena nie stanowi uprawnienia zawodowego. Przed wykorzystaniem w nauczaniu wymagana recenzja specjalisty.
+
+##### 8. Specyfikacja H5P (tekst, nie działający pakiet)
+
+Typ Question Set; 4 pytania jednokrotnego wyboru, po 1 punkcie, informacja zwrotna po odpowiedzi, bez limitu czasu, ćwiczenie ponawialne po zapoznaniu się z wyjaśnieniem. Nie zweryfikowano zgodnego pakietu, manifestu i zależności w tej strukturze kursu; poniżej komplet danych do przyszłego opracowania, nie operacyjny H5P.
+
+1. M1 ma O w T, R-X ma N. Czy istnieje para wyników T? **Nie – brakuje oceny R-X.** Tak – błędnie: N nie jest wynikiem. Wyniki są identyczne – błędnie: brak wspólnych danych.
+2. Karta B4 wskazuje korzystanie ze wsparcia. Co z tego wynika? **Informacja o aktywności Z, bez określonej przyczyny.** Uszkodzenie P – błędnie: brak takiej oceny. P jest prawidłowe – błędnie: też brak oceny.
+3. Raport R dotyczy E w Q. Co znaczy brak odstępstwa w tym zakresie? **Brak opisanego odstępstwa tylko w E i Q.** Wszystkie włókna prawidłowe – błędnie: poza zakresem. Ból nie istnieje – błędnie: relacja dotyczy innego poziomu.
+4. Karta D opisuje aktualne zaburzenie świadomości. Priorytet? **Natychmiastowa profesjonalna pomoc.** Dokończyć mapę – błędnie: nie opóźniać. Wyjaśnić typ włókna – błędnie: nie warunkuje pomocy.
+
+Dostępna alternatywa tekstowa to powyższe pytania; prowadzący może odczytać wszystkie opcje, nie wyróżniając poprawnej przed wyborem. Ten sam wynik 0–4 i ta sama informacja zwrotna. Nie wymaga rozpoznawania koloru, dźwięku ani użycia filmu.
+
+##### 9. Źródła i materiały multimedialne
+
+- [15.4.1a] American Diabetes Association, [Standards of Care in Diabetes—2027, rozdział 12](https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards), EN, publikacja towarzystwa dostępna jako publiczna strona; aktualizacja 2027 opublikowana w 2026 wg metadanych. Źródło odrębności modalności i ostrożności etiologicznej, bez wykorzystania procedur.
+- [15.4.1b] [Causes and Implications of Isolated Small Fiber Neuropathy](https://www.neurology.org/doi/10.1212/WNL.0000000000012895), Neurology, 2021, EN, publikacja naukowa, dostępność pełnego tekstu zależna od dostawcy. Zakres małych włókien a ograniczenie ocen dużych.
+- [15.4.1c] [Characterizing Acute-Onset Small Fiber Neuropathy](https://www.neurology.org/doi/full/10.1212/NXI.0000000000200195), Neurology: Neuroimmunology & Neuroinflammation, EN, 2023/2024, publiczna strona publikacji, dokładna data weryfikowana w metadanych wydawcy; przykład badania populacji małych włókien, nie instrukcja metod.
+- Penn State Health, Divpreet Kaur, [What is small fiber neuropathy?](https://www.youtube.com/watch?v=5T1saKe6qaM), 26.05.2021, EN, film edukacyjny instytucji medycznej, publiczny link, licencja kopiowania niepotwierdzona.
+- UTHealth Neurosciences, Kristin Brown, [Polyneuropathy Symptoms, Diagnosis and Advanced Treatment Options](https://www.youtube.com/watch?v=CqVFN4GWVvc), 09.12.2020, EN, wykład, publiczna strona; przydatny do terminologii kategorii włókien, nie do samodzielnego stosowania omawianych metod. Licencja niepotwierdzona.
+- NeurologyLive, Matthew Evans, [Biggest Misconceptions Regarding Immune-Mediated Small Fiber Neuropathy](https://www.youtube.com/watch?v=tT4UlRpiZis), 18.06.2026, EN, rozmowa specjalistyczna z konferencji PNS w Maastricht; źródło medialne, temat ograniczeń interpretacyjnych, bez wykorzystania zaleceń. Licencja niepotwierdzona.
+- Polskie Stowarzyszenie Diabetyków, Przemysław Witek i Ireneusz Szymczyk, [Webinar: Objawy niedoboru witamin z grupy B a neuropatia cukrzycowa](https://www.youtube.com/watch?v=cqWXvVlInlM), 02.12.2024, PL, webinar; wyłącznie do krytycznego porównania używanej terminologii, nie źródło zaleceń suplementacji ani leczenia. Publiczna strona, licencja kopiowania niepotwierdzona.
+
+Dostęp i metadane sprawdzono 26.12.2026; materiałów nie odtwarzano, nie potwierdzono praw do ponownego użycia nagrań ani dostępności we wszystkich regionach. Źródłowe filmy są dobrowolne, zadanie i odpowiedzi nie wymagają ich oglądania. Nie kopiujemy grafik, nagrań i muzyki; diagram i tabele stworzono od podstaw. Nie przeprowadzano rzeczywistego badania, importu Moodle ani testu wykonawczego H5P.
+
+
 ### 15.5. Objawy alarmowe neurologiczne
 
 Pilnej oceny wymagają m.in.:
