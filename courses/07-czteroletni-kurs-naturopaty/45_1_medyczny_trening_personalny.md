@@ -65,6 +65,31 @@ Fikcyjny klient chce łatwiej robić codzienne zakupy. Po miesiącu deklaruje kr
 
 20 punktów za cel funkcjonalny, rozróżnienie kompetencji, dokumentację, obliczenia i bezpieczeństwo (po 4). Minimum 15/20 i brak błędu krytycznego: dopuszczenie do wysiłku wbrew alarmom, zlecenie nieuprawnionego leczenia lub twierdzenie, że zaliczenie nadaje kwalifikacje medyczne. Oceniamy analizę kart i rozumienie granic, nie wydolność fizyczną uczestnika.
 
+## 7. Pracownia D — od celu osoby do granic własnej roli
+
+W [WHO: Rehabilitation, pytania i odpowiedzi](https://www.who.int/news-room/questions-and-answers/item/rehabilitation) [5] rehabilitację opisano w odniesieniu do funkcjonowania na co dzień, a ustalanie celów w powiązaniu z właściwą oceną i udziałem osoby. [WHO Rehabilitation Competency Framework](https://iris.who.int/bitstream/handle/10665/338782/9789240008281-eng.pdf?sequence=1#page=21) [6] przedstawia kompetencje personelu oraz zasady współpracy i poszanowania człowieka. Nie stanowi podstawy uzyskania uprawnień w Polsce poprzez ukończenie niniejszego kursu. W pracowni nie wykonujemy ćwiczeń ruchowych ani testów siły i wydolności. Zajmujemy się wyłącznie czytaniem dokumentu i rozróżnianiem ról.
+
+Przygotuj cztery kartoniki: cel osoby, uzgodniony plan, zapis wykonania i przegląd. Pierwszy dotyczy czynności ważnych dla osoby, a nie liczby powtórzeń stanowiącej cel organizatora. Drugi może zawierać informację, że plan ustalono z właściwym specjalistą, ale w symulacji nie zapisujemy intensywności i nie dobieramy żadnych zadań ruchowych. Trzeci ustanawia miejsce na rzeczywiście odnotowany czas i okoliczności. Czwarty rozróżnia potrzebę omówienia postępu od samodzielnej decyzji o modyfikacji planu. 
+
+| Karta | Modelowy opis dokumentu | Właściwe rozróżnienie |
+|---|---|---|
+| TP1 | W opisie planu znajduje się tylko cel organizacyjny. | Nie utożsamiać go automatycznie z celem osoby. |
+| TP2 | Materiał informacyjny przedstawiono jako zalecenie specjalistycznej rehabilitacji. | Sprawdzić charakter dokumentu i właściwy zakres kompetencji. |
+| TP3 | Wpis oznaczono jako wykonany, lecz nie zapisano żadnych danych o realizacji. | Brak potwierdzenia nie jest dowodem wykonania. |
+| TP4 | Zmieniono warunki realizacji między dwoma zapisami. | Zachować kontekst; nie przypisywać samej różnicy efektowi treningu. |
+| TP5 | Osoba zgłasza niechęć do dalszego udziału w fikcyjnym planie. | Respektować decyzję i możliwość omówienia jej potrzeb, bez nacisku. |
+| TP6 | Zgłoszenie opisuje nagłe ciężkie pogorszenie. | W realnym przypadku przerwać działanie i zapewnić właściwą pilną pomoc. |
+
+## 8. Pracownia E — mierzalny zapis a wniosek o poprawie
+
+W syntetycznym zestawie danych trzy fikcyjne sesje mają status: ukończono, przerwano, brak informacji. Ustalono tylko czas pierwszej wynoszący 25 minut i drugiej wynoszący 10 minut. Suma znanego czasu wynosi 35 minut, a liczba rekordów z potwierdzonym czasem to 2/3, około 66,7%. Nie obliczamy czasu wszystkich trzech sesji z założeniem, że brakujący wpis to zero. Nie jest to zalecany czas ćwiczenia. Liczby wyrażają kompletność modelowej dokumentacji, nie stan zdrowia.
+
+Uczestnik przygotowuje neutralną notatkę o ograniczeniu danych i wskazuje, które informacje mogą być przedmiotem dalszego uzgodnienia z uprawnionymi osobami. Nie interpretuje przerwy jako porażki pacjenta i nie przydziela zadań uzupełniających. W rzeczywistej sytuacji zagrożenia nie czekamy na uzupełnienie rejestru. Kryterium zaliczenia: zgodność rachunku, oznaczenie danych brakujących, odróżnienie celu od planu oraz brak nieuprawnionych zaleceń.
+
+## 9. H5P — cztery pola organizacji i dokumentacji
+
+[Interaktywny H5P do pilotażu](h5p/45_01_cel_plan_zapis_przeglad.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele i opis §§7–8. Pakiet nie przedstawia instrukcji treningu, nie kwalifikuje do wysiłku. Content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności w Moodle. 
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. Prawo wykonywania zawodu – fizjoterapeuci. https://www.gov.pl/web/zdrowie/prawo-wykonywania-zawodu-fizjoterapeuci
@@ -72,4 +97,7 @@ Fikcyjny klient chce łatwiej robić codzienne zakupy. Po miesiącu deklaruje kr
 3. WHO. Guidelines on physical activity and sedentary behaviour. 2020. https://www.who.int/publications/i/item/9789240015128
 4. NICE. Physical activity: exercise referral schemes. PH54. https://www.nice.org.uk/guidance/ph54
 
-Źródła sprawdzono 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
+5. WHO. [Rehabilitation – questions and answers](https://www.who.int/news-room/questions-and-answers/item/rehabilitation), EN.
+6. WHO. [Rehabilitation Competency Framework](https://iris.who.int/bitstream/handle/10665/338782/9789240008281-eng.pdf?sequence=1#page=21), EN.
+
+Źródła sprawdzono 24.12.2026; nowe odsyłacze odczytano 27.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
