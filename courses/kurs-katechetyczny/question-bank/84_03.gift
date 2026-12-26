@@ -1,0 +1,36 @@
+// 84.3 Prawo do bezpieczeństwa, import nieprzetestowany
+::KAT8403_01::Fikcyjna karta wskazuje bezpośrednie zagrożenie zdrowia. Jakie działanie ma pierwszeństwo? {
+=Uruchomienie właściwej pilnej pomocy.#Rozmowa pastoralna nie zastępuje pomocy w nagłym zagrożeniu.
+~Oczekiwanie na uzgodnienie decyzji małżonków.#Nie wolno opóźniać pomocy.
+~Wspólna rozmowa o przyczynach przemocy.#Konfrontacja może zwiększyć zagrożenie.
+}
+
+::KAT8403_02::Czy kanon 1153 jest sam w sobie orzeczeniem nieważności małżeństwa? {
+~Tak, zawsze.#Norma dotyczy uzasadnionej przyczyny oddzielenia, nie automatycznego orzeczenia nieważności.
+=Nie, odnosi się do uzasadnionych przyczyn oddzielenia i bezpieczeństwa.#Rozróżniamy instytucje prawne.
+~Nie, więc zabrania odejścia w nagłym niebezpieczeństwie.#Kanon uwzględnia niebezpieczeństwo zwłoki.
+}
+
+::KAT8403_03::Osoba nie chce otrzymać wiadomości na swój telefon. Jak przekazać informację? {
+=Uszanować prośbę i ustalić bezpieczną alternatywę.#Nie należy zwiększać zagrożenia przez nieuzgodniony kontakt.
+~Wysłać wiadomość mimo odmowy.#To może naruszyć prywatność i bezpieczeństwo.
+~Wymagać wyjaśnienia przy całej grupie.#Nie trzeba ujawniać prywatnych okoliczności.
+}
+
+::KAT8403_04::Podałeś numer instytucji pomocowej, ale nie ma potwierdzenia kontaktu. Co można zapisać? {
+~Instytucja zapewniła ochronę.#Nie potwierdzono żadnego działania instytucji.
+~Pomoc została skutecznie udzielona.#Przekazanie numeru to nie to samo.
+=Podano kontakt, brak potwierdzenia dalszych działań.#Zapis ma odpowiadać rzeczywistości.
+}
+
+::KAT8403_05::Ktoś chce uzależnić wsparcie od wybaczenia i wspólnej rozmowy. Jaka jest właściwa odpowiedź? {
+=Pomoc i bezpieczeństwo nie mogą zależeć od przymusowego pojednania.#Ochrona osoby ma pierwszeństwo.
+~Wspólna rozmowa powinna odbyć się mimo gróźb.#Nie wymuszamy konfrontacji.
+~Odmówić pomocy do czasu pojednania.#To pozbawia osobę dostępu do wsparcia.
+}
+
+::KAT8403_06::Czy kontrola środków finansowych zawsze jest jedynie zwykłą różnicą zdań? {
+~Tak, jeśli dotyczy małżeństwa.#Małżeństwo nie znosi praw osobowych.
+=Nie, może stanowić sygnał przemocy wymagający właściwej oceny.#Zwracamy uwagę również na przewagę ekonomiczną.
+~Tak, jeśli nie opisano obrażeń.#Przemoc nie ogranicza się do krzywdy fizycznej.
+}
