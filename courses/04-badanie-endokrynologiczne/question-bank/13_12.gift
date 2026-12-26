@@ -1,0 +1,71 @@
+::ENDO_13_12_01_A1::Jaki typ informacji zawiera A1? {
+=Relacja F1 o rodzinie#Tak, źródłem jest wypowiedź F1.
+~Potwierdzony raport genetyczny#Raportu nie udostępniono.
+~Własna diagnoza F1#Relacja dotyczy rodziny i nie ustala diagnozy.
+}
+
+::ENDO_13_12_02_A2::A2 powołuje się na A1. Co oznacza? {
+=Zależność obu zapisów#Drugi zapis nie tworzy niezależnego źródła.
+~Drugie niezależne potwierdzenie#Pochodzenie jest jawnie to samo.
+~Nowe rozpoznanie#Notatka organizacyjna nie jest rozpoznaniem.
+}
+
+::ENDO_13_12_03_A3::Jaka jest rola materiału A3? {
+=Materiał edukacyjny o MEN1#Temat materiału nie jest wynikiem odbiorcy.
+~Raport F1#Materiał nie zawiera wyniku.
+~Potwierdzenie MEN2#Etykieta MEN1 nie jest potwierdzeniem żadnego zespołu.
+}
+
+::ENDO_13_12_04_A4::Jak interpretować wpis dotyczący F2? {
+=Raport innej osoby o niedostępnej treści#Nie można przenosić informacji na F1.
+~Dowód diagnozy F1#Inny identyfikator osoby.
+~Dowód że F2 jest krewnym F1#Nie podano powiązania rodzinnego.
+}
+
+::ENDO_13_12_05_A5::Czym różnią się A5 i A6? {
+=A5 dostarczenie a A6 przypisanie opiekuna#Oba są statusami organizacyjnymi.
+~Obie karty dokumentują wynik konsultacji#Nie ma odpowiedzi merytorycznej.
+~A5 oznacza odbytą wizytę#Potwierdzono transmisję.
+}
+
+::ENDO_13_12_06_B1::Czy historyczne podsumowanie R1 jest aktualną oceną rozwoju T1? {
+=Nie, zakres jest historyczny#Status bieżący pozostaje nieustalony.
+~Tak, każda karta jest aktualna#Czas i zakres mają znaczenie.
+~Nie istnieje żaden dokument#R1 jest dostępny.
+}
+
+::ENDO_13_12_07_B2::Co można przekazać krewnemu zgodnie z fikcyjną zgodą T1? {
+=Termin spotkania jeśli zostanie ustalony#Zgoda dotyczy wyłącznie terminu.
+~Cały raport#Prośba krewnego nie poszerza zgody.
+~Pytania o dobrostan#Nie zostały objęte zgodą.
+}
+
+::ENDO_13_12_08_B3::Po wyznaczeniu opiekuna co można potwierdzić? {
+=Wyznaczono opiekuna#Brak potwierdzenia spotkania.
+~Spotkanie odbyło się#Pole pozostało puste.
+~Odpowiedziano na wszystkie pytania#Nie ma takiej informacji.
+}
+
+::ENDO_13_12_09_C1::Jak oznaczyć datę zdarzenia Z? {
+=Nieznana#Nie wolno wprowadzać domyślnej daty.
+~Data korekty A#Korekta jest zdarzeniem informacyjnym.
+~Data wyznaczenia opiekuna B#Nie określa czasu Z.
+}
+
+::ENDO_13_12_10_C2::Jak wprowadzić korektę A? {
+=Zachować historię i ograniczyć aktualny opis do znanego zakresu#Inny epizod nie wyjaśnia związku Z z Q.
+~Usunąć wszystkie poprzednie zapisy#Traci się historię pochodzenia.
+~Potwierdzić związek Z z Q#Korekta nie zawiera takiego wniosku.
+}
+
+::ENDO_13_12_11_C3::Odbiorca mówi że przejął potwierdzenie przyczyny. Jak poprawić komunikat? {
+=Przejął pytanie do rozpatrzenia#Zakres nie obiecuje wyniku.
+~Potwierdził przyczynę#Nie przedstawiono oceny.
+~Zakończył sprawę#Przejęcie nie jest zamknięciem.
+}
+
+::ENDO_13_12_12_D1::Karta opisuje utratę przytomności. Jaki priorytet? {
+=Natychmiastowa profesjonalna pomoc#Kompletność dokumentacji nie może opóźniać pomocy.
+~Dokończenie osi czasu#To niebezpieczna zwłoka.
+~Najpierw ustalenie zespołu MEN#Przyczynę ocenia kwalifikowany zespół.
+}
