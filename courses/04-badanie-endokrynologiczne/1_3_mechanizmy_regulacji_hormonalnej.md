@@ -932,6 +932,21 @@ Oceń poniższe stwierdzenia i popraw je:
 
 ---
 
+### 1.3.82a. Ćwiczenie 7 – różne przebiegi, identyczna średnia próbek
+
+Endotext opisuje pulsacyjne wydzielanie GH oraz ograniczoną przydatność przypadkowego pojedynczego pomiaru do ogólnej oceny wydzielania. [Acromegaly, część o fizjologii GH](https://www.ncbi.nlm.nih.gov/books/NBK279097/?report=reader) i [Normal Physiology of ACTH and GH Release](https://www.ncbi.nlm.nih.gov/books/NBK279116/) stanowią źródła fizjologiczne, odczyt 26.12.2026. W poniższym ćwiczeniu nie wykorzystujemy pomiarów GH, referencji laboratoryjnych ani jednostek klinicznych. Dwa abstrakcyjne sygnały reprezentują umowne liczby w czterech równo odległych momentach.
+
+| Próbka | Model A | Model B |
+|---|---:|---:|
+| T1 | 2 | 5 |
+| T2 | 8 | 5 |
+| T3 | 3 | 5 |
+| T4 | 7 | 5 |
+
+W A suma wynosi 20, a średnia czterech punktów 5; w B również suma 20 i średnia 5. Rozstęp wartości A wynosi 8 − 2 = 6, B wynosi 0. Uczestnik wskazuje, że identyczna średnia nie opisuje różnicy przebiegu. Co więcej, między chwilami T1–T4 nie wykonano pomiarów: średnia z czterech liczb nie jest średnią czasową ciągłego sygnału, całką wydzielania ani wynikiem pomiaru produkcji hormonalnej. Nie wyciągamy wniosków o stanie zdrowia lub wskazaniu do badania.
+
+[H5P – cztery próbki, dwa przebiegi](h5p/01_03_cztery_probki.h5p) zawiera klikalną mapę, cztery wybierane wykresy słupkowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) wyróżniający kolejne pomiary oraz trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela T1–T4. Wykresy przedstawiają wyłącznie próbki, nie ciągłą krzywą fizjologiczną. Struktura content-only sprawdzona; wymagane biblioteki opisano w manifeście, test Moodle pozostaje otwarty.
+
 ## 21. Mini-test sprawdzający
 
 W każdym pytaniu wybierz jedną najlepszą odpowiedź. Klucz wraz z uzasadnieniem znajduje się pod testem.
