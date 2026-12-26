@@ -3726,8 +3726,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/61_05_mapa_odpuszczenia_grzechow.h5p)
 
 #### 61.6. Przygotowanie do życia wiecznego
-- Plik: `61_06_przygotowanie_do_zycia_wiecznego.md`
-- Status: do opracowania
+- Plik: [61_06_przygotowanie_do_zycia_wiecznego.md](61_06_przygotowanie_do_zycia_wiecznego.md)
+- Status: materiał praktyczny w rozbudowie (722 słów treści), do niezależnej recenzji
+- [H5P do pilotażu](h5p/61_06_mapa_przygotowania_do_zycia_wiecznego.h5p)
 
 #### 61.7. Znaczenie oleju chorych
 - Plik: `61_07_znaczenie_oleju_chorych.md`
