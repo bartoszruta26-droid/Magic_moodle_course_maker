@@ -174,6 +174,23 @@ Przygotuj trzy kartoniki. Na pierwszym wskaż miejsce w tekście, na drugim opis
 
 W dwóch fikcyjnych arkuszach przyznano za pięć kryteriów odpowiednio A: 4, 3, 3, 2, 4 oraz B: 3, 3, 4, 4, 2. Obie sumy wynoszą 16/20, ale profile są różne. W A warto rozwinąć kontrargument, a w B poprawić komunikację i wskazać, czego konkretnie brakuje dla pełnej oceny źródłowej. Równa suma nie oznacza identycznych mocnych i słabych stron. Przy wadze zadania 25% każdy arkusz odpowiada 20 punktom procentowym całego kursu. Nie zmieniamy konfiguracji Moodle. Uczestnik wykorzystuje różnicę w profilu jako wskazówkę do pracy, a nie do porównywania osób.
 
+## 11. Pracownia porównawcza: granice demonstracji i autonomia filozofii
+
+Odczytaj [Summa theologiae I, q. 2, a. 2, ad 1](https://www.corpusthomisticum.org/sth1002.html) [5] oraz [Fides et ratio, nr 48–49](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [3]. Pierwszy tekst rozważa m.in. różnicę między tym, co według Tomasza jest dostępne poznaniu naturalnemu, a artykułami wiary. Drugi rozwija relację filozofii i wiary, przy zachowaniu autonomii filozofowania. Nie przypisujemy średniowiecznemu autorowi współczesnej metodologii każdej nauki. Nie wyprowadzamy też z tekstów wniosku, że dowolny argument filozoficzny jest prawdziwy dlatego, iż jest zgodny z przekonaniem religijnym.
+
+Przed rozpoczęciem zadania przygotuj trzy kolumny: „twierdzenie źródłowe”, „warunek lub zakres” i „mój komentarz”. W pierwszej zapisz parafrazę, nie cytat; w drugiej zaznacz rodzaj poznania, którego dotyczy fragment; w trzeciej wyjaśnij jedną różnicę w języku obu autorów. Nie trzeba potwierdzać własnego światopoglądu. Można krytycznie przedstawić obie koncepcje, o ile nie przypisuje się autorom tez spoza analizowanych miejsc.
+
+| Karta | Modelowy problem w pracy | Poprawka |
+|---|---|---|
+| A11 | Student uznaje argument za poprawny dlatego, że podoba mu się konkluzja. | Odtwórz przesłanki i sprawdź zależność między nimi a wnioskiem. |
+| A12 | Rozróżnienie Tomasza opisano jako współczesny podział wszystkich nauk. | Ustal historyczny kontekst i zaznacz, że późniejsza klasyfikacja jest własna. |
+| A13 | Autonomię filozofii zrównano z tezą o nieistnieniu jakichkolwiek relacji z teologią. | Odczytaj nr 48–49 z uwzględnieniem obu pojęć. |
+| A14 | Dwa fragmenty mają podobne słownictwo, lecz nie wskazano różnic w twierdzeniach. | Porównaj szczegółowo przedmiot dyskusji, argument i zakres wniosku. |
+| A15 | Recenzent nie zgadza się z przekonaniem autora, lecz nie wskazuje błędu rozumowania. | Odróżnij spór o przesłankę od oceny argumentu i osoby. |
+| A16 | Praca opiera się na przekładzie, ale deklaruje samodzielną analizę łaciny. | Zapisz wykorzystane wydanie i zakres własnych kompetencji. |
+
+W parach wymieńcie wyłącznie fikcyjne notatki. Każdy recenzent wskazuje jeden poprawnie uzasadniony związek i jeden nierozstrzygnięty problem. Pytanie ma pomagać autorowi uzupełnić analizę, nie przymuszać do zmiany poglądów. W drugim przebiegu zastosuj tę samą procedurę do własnego tematu zaliczeniowego. Wybierz jeden fragment, którego zakres wymaga doprecyzowania, i popraw tylko ten fragment. Opisz, dlaczego poprawka nie zmienia lub zmienia sens tezy. Przed wysłaniem pracy skorzystaj z autokontroli §8. Nie dodano nowego kryterium ani wymogu długości; podstawą oceny pozostaje §6. To dydaktyczna pomoc w przygotowaniu własnej pracy, nie tekst do przepisania.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa contra Gentiles, lib. I, cap. 1–9. Corpus Thomisticum [Internet; dostęp 2026-12-23]. https://www.corpusthomisticum.org/scg1001.html
@@ -181,5 +198,7 @@ W dwóch fikcyjnych arkuszach przyznano za pięć kryteriów odpowiednio A: 4, 3
 3. Jan Paweł II. Fides et ratio. 14 IX 1998, nr 34, 43–44 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 
 4. Tomasz z Akwinu. [Summa theologiae, I, q. 1, a. 8, tekst łaciński](https://www.corpusthomisticum.org/sth1001.html), Corpus Thomisticum [dostęp 26.12.2026].
+
+5. Tomasz z Akwinu. [Summa theologiae I, q. 2, a. 2, ad 1](https://www.corpusthomisticum.org/sth1002.html), Corpus Thomisticum, LA; dostęp 26.12.2026. Odsyłacz do tekstu, bez reprodukcji.
 
 **Status:** brak niezależnej recenzji i testu importu Moodle; diagram ma opis alternatywny.
