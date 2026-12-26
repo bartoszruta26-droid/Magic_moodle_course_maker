@@ -96,6 +96,8 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Uwzględnienie barier językowych, słuchowych i poznawczych
 
 ### 2.2. Główny powód zgłoszenia i charakter dolegliwości
+
+[Materiał praktyczny](2_2_glowny_powod_zgloszenia_i_charakter_dolegliwosci.md) · [H5P: mapa rzetelnego opisu](h5p/02_02_mapa_opisu.h5p)
 - Główna skarga pacjenta
 - Początek, czas trwania i częstotliwość objawów
 - Lokalizacja, promieniowanie i charakter dolegliwości

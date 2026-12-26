@@ -1407,6 +1407,23 @@ Maksymalnie 18 punktów. Próg zaliczenia ustala organizator szkolenia. Pominię
 
 ---
 
+### 23.7. Karta audytu rozbieżności: słowa pacjenta i opis obserwatora
+
+W fikcyjnym zadaniu uczestnik otrzymuje trzy krótkie zapisy tej samej sytuacji. Pierwszy zawiera relację osoby, drugi opis obserwatora, trzeci skrót w notatce przekazania. Nie uzupełniamy brakujących szczegółów za żadną ze stron. Wskaż, czy każde zdanie jest relacją, obserwacją, hipotezą albo informacją nieustaloną. W przypadku aktualnego zagrożenia priorytetem pozostaje właściwa pilna pomoc, a nie ujednolicanie zapisu.
+
+| Karta | Dostępne dane | Rzetelna korekta |
+|---|---|---|
+| A | „Czasem nie mogę utrzymać kubka”; nie ma wyniku badania siły | Zgłoszona trudność czynnościowa; siła nie została ustalona. |
+| B | Oceniający widział przerwanie czynności, nie zna przyczyny | Opis przerwania; nie przypisuj go automatycznie bólowi lub osłabieniu. |
+| C | Dwie relacje podają różne momenty początku nowej dolegliwości | Zachowaj oba źródła i zaznacz rozbieżność; nie uśredniaj czasu. |
+| D | W materiale pojawia się nowa nagła trudność mówienia | W rzeczywistej sytuacji zapewnij właściwą pilną ocenę; nie odkładaj jej do ukończenia formularza. |
+
+W przypadku C warto zapisać osobno początek zgłoszony przez każdą osobę oraz czas sporządzenia notatki. Nie wyprowadzaj dokładnej godziny z ogólnych określeń. W D [NICE NG127, zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) wskazuje natychmiastową ocenę w przypadku nagłych zaburzeń mowy; wykorzystuj źródło porównawczo, z odpowiednią lokalną ścieżką i zakresem kompetencji.
+
+W neutralnej sytuacji szkoleniowej poproś o sprostowanie swojego podsumowania prostym zdaniem: „Czy dobrze rozumiem, że trudności nie zmierzono, tylko zostały zgłoszone?”. Przygotuj alternatywny komunikat, gdy osoba potrzebuje innego sposobu porozumiewania się. [AHRQ Teach-Back, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) dotyczy sprawdzania zrozumiałości informacji; nie stosujemy go jako testu pamięci, mowy ani zdolności decyzyjnej. Brak odpowiedzi wymaga rozpoznania barier komunikacyjnych, nie dopisania odpowiedzi.
+
+[H5P: mapa rzetelnego opisu](h5p/02_02_mapa_opisu.h5p) łączy klikalną infografikę, cztery etapy i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: relacja, obserwacja, niewiadoma, pilność. Autorski GIF przedstawia te cztery pola; nie odgrywa objawów. Pakiet wymaga osobnego sprawdzenia działania w Moodle i recenzji klinicznej.
+
 ## 24. Pytania kontrolne
 
 1. Czym różni się główna skarga od rozpoznania?
