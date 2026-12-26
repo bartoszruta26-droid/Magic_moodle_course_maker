@@ -174,9 +174,9 @@ Dla L1 zapisz krótką kontrpróbę: ktoś przedstawia przesłanki, z których w
 
 Pierwsza dotyczy sytuacji, w której rozmówca czuje się oskarżony o niewiarę z powodu krytyki źródła. Moderator ma zatrzymać przypisywanie intencji i wrócić do jawnych przesłanek. Druga dotyczy wypowiedzi, że każdy człowiek religijny jest niezdolny do myślenia krytycznego. Moderator ma wskazać uogólnienie i poprosić o ocenę konkretnego argumentu. Żaden uczestnik nie musi ujawniać własnego wyznania. W obu przypadkach kończymy zapisem pytania, które pozostaje otwarte.
 
-## 10. Projekt interaktywnego sprawdzianu
+## 10. Interaktywny sprawdzian argumentów
 
-Projekt obejmuje sześć pytań o zastosowanie metody: cztery na podstawie kart L1–L4 oraz dwa dotyczące odróżnienia tezy filozoficznej od twierdzenia o pochodzeniu dokumentu. Przykładowe pytanie: „Czy użycie rozumu przez autora filozoficznego wystarcza do wykazania, że odrzuca on wszelką religię?”. Nie, należy odczytać stanowisko autora, a nie przypisywać mu wniosków z etykiety. Informacja zwrotna wyjaśnia błąd bez stygmatyzacji. Wariant tekstowy to karty z odpowiedziami powyżej. Nie zapisano pakietu H5P ani nie testowano importu.
+[Pakiet H5P – Fideizm i racjonalizm: analiza argumentów](h5p/sprawdzian_argumentow.h5p) (648772 B) realizuje opisany wcześniej projekt. Zawiera cztery klikalne punkty infografiki, cztery wybierane etapy poświęcone kartom L1–L4, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i **sześć pytań decyzyjnych**, każde z trzema odpowiedziami oraz indywidualnym wyjaśnieniem. Cztery pytania dotyczą błędów rozumowania, dwa metod i źródeł. Alternatywa tekstowa: karty L1–L4 oraz pytania o rzeczywiste stanowisko autora i odróżnienie dokumentu teologicznego od dowodu empirycznego. Uczestnik może ominąć animację i skorzystać z opisu. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę archiwum i sześć pytań z jednym kluczem, lecz nie testowano renderowania, dostępności interakcji ani importu Moodle. Nie jest to dodatkowy składnik formalnej oceny.
 
 ## 11. Pracownia G: zakres odpowiedzi i mocny kontrargument
 
@@ -196,6 +196,23 @@ Wersja końcowa notatki powinna zawierać osobno przesłankę argumentu pierwotn
 
 Zadanie domowe: wybierz jeden argument z sekcji 3 lub 9. Porównaj własną pierwszą odpowiedź z poprawioną wersją po analizie źródła i zapisz dwa konkretne miejsca, w których zmieniłeś zakres wniosku. Nie powtarzaj jedynie nowej deklaracji; przedstaw powód korekty.
 
+
+## 12. Pracownia H: kontrprzykład w tabeli prawdziwości
+
+Rozróżnienie błędów L1 i L2 staje się czytelniejsze, gdy najpierw abstrahujemy od treści światopoglądowej. W logice klasycznej zdanie warunkowe P → Q jest fałszywe tylko w sytuacji, w której P jest prawdziwe, a Q fałszywe. [OpenStax, Introduction to Philosophy, §5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences) [7] omawia oba błędne schematy wnioskowania oraz metodę wyszukiwania kontrprzykładów. Formalny model nie stanowi jednak samodzielnej argumentacji o Bogu, wierze lub nauce. Uczymy się rozpoznawania formy wnioskowania, a następnie osobno badamy prawdziwość przesłanek.
+
+| P | Q | P → Q | Czy przesłanki L1 zachodzą? | Czy przesłanki L2 zachodzą? |
+|---|---|---|---|---|
+| Prawda | Prawda | Prawda | Tak; wniosek P prawdziwy | Nie |
+| Prawda | Fałsz | Fałsz | Nie | Nie |
+| Fałsz | Prawda | Prawda | Tak; wniosek P fałszywy | Tak; wniosek nie-Q fałszywy |
+| Fałsz | Fałsz | Prawda | Nie | Tak; wniosek nie-Q prawdziwy |
+
+Trzeci wiersz dostarcza kontrprzykładu dla obydwu schematów: wszystkie ich przesłanki są spełnione, lecz wskazany wniosek jest fałszywy. Dla porównania w poprawnym modus ponens, P → Q i P, nie istnieje wiersz, w którym oba założenia są prawdziwe, a Q fałszywe. Uczestnik samodzielnie zaznacza te wiersze. W dyskusji nie należy mylić logicznej poprawności formy z potwierdzeniem faktów. Argument o poprawnej formie może mieć fałszywe przesłanki. Wniosek oparty na błędnej formie może przypadkowo być prawdziwy, lecz nie został w ten sposób uzasadniony.
+
+W kolejnej rundzie rozważ, czy wyrażenia „przekracza naturalne poznanie” i „jest z nim sprzeczne” mają identyczny zakres. Odczytaj [Dei Filius, rozdział IV](https://www.vatican.va/content/pius-ix/la/documents/constitutio-dogmatica-dei-filius-24-aprilis-1870.html) [5] oraz [Fides et ratio, nr 53](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [1]. Zapisz odrębnie znaczenie w źródle teologicznym i to, jakie dodatkowe przesłanki byłyby potrzebne w próbie samodzielnego argumentu filozoficznego. Ocena dotyczy uczciwości rekonstrukcji, a nie osobistych przekonań.
+
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. 14.09.1998, zwłaszcza części II, IV i V. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -205,5 +222,7 @@ Zadanie domowe: wybierz jeden argument z sekcji 3 lub 9. Porównaj własną pier
 
 5. Sobór Watykański I. [Dei Filius](https://www.vatican.va/content/pius-ix/la/documents/constitutio-dogmatica-dei-filius-24-aprilis-1870.html), 24.04.1870, łacina. Dostęp 26.12.2026.
 6. René Descartes. [A Discourse on Method](https://www.gutenberg.org/files/59/59-h/59-h.htm), angielski przekład, część IV. Dostęp 26.12.2026.
+
+7. OpenStax. [Introduction to Philosophy, 5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN; odsyłacz odczytano 26.12.2026. Własne przykłady i tabela, nie kopiowano rycin wydawcy.
 
 Dostęp do źródeł 23–26.12.2026. Materiał do niezależnej recenzji filozoficznej i teologicznej oraz próbnego importu Moodle. Dodano zweryfikowany odsyłacz do grafiki historycznej; nie dodano niezweryfikowanego nagrania.
