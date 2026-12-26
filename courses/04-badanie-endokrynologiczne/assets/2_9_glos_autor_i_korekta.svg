@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+<title id="title">Czyj głos? Autor, relacja i korekta</title>
+<desc id="desc">N ma własną preferencję, O opisuje swoją obserwację, R zachowuje autorstwo obu relacji w notatce. Korekta N1 do N2 odnosi się do jednego zdarzenia. Wersja wcześniejsza pozostaje w historii, nieznane pola pozostają U.</desc>
+<rect width="1000" height="580" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="52" font-size="32" font-weight="700">Czyj głos?</text>
+<text x="35" y="82" font-size="17">Fikcyjna pracownia plastyczna • osobne źródła i wersje</text>
+<rect x="35" y="116" width="410" height="119" rx="18" fill="#dbeafe" stroke="#355c9a" stroke-width="2"/>
+<text x="55" y="153" font-size="23" font-weight="700">N • własna preferencja</text>
+<text x="55" y="185" font-size="18">N1: wolę ołówek dzisiaj.</text>
+<text x="55" y="210" font-size="16">Autor N, przedmiot preferencja, t2</text>
+<rect x="555" y="116" width="410" height="119" rx="18" fill="#ffedd5" stroke="#8b5921" stroke-width="2"/>
+<text x="575" y="153" font-size="23" font-weight="700">O • własna obserwacja</text>
+<text x="575" y="185" font-size="18">O1: wczoraj widziałem pędzel.</text>
+<text x="575" y="210" font-size="16">Autor O, przedmiot obserwacja, t1</text>
+<path d="M240 235 V274 H470 M460 266 L470 274 L460 282 M760 235 V274 H530 M540 266 L530 274 L540 282" fill="none" stroke="#52647a" stroke-width="3"/>
+<rect x="275" y="298" width="450" height="101" rx="18" fill="#ffffff" stroke="#52647a" stroke-width="2"/>
+<text x="297" y="333" font-size="23" font-weight="700">R • notatka porządkująca</text>
+<text x="297" y="361" font-size="17">Zachowaj N1 i O1 jako osobne źródła.</text>
+<text x="297" y="384" font-size="16">Realizacja dzisiejsza: U</text>
+<rect x="35" y="430" width="930" height="115" rx="18" fill="#172f47"/>
+<g fill="#ffffff">
+<text x="58" y="466" font-size="22" font-weight="700">Korekta • zachowaj historię</text>
+<text x="58" y="497" font-size="18">N1: ołówek → N2: korekta na kredkę</text>
+<text x="58" y="523" font-size="16">Dwie wersje tego samego pytania, nie dwie równoczesne preferencje.</text>
+</g></g></svg>

@@ -161,6 +161,147 @@ Nie zakładaj aktywności seksualnej ani jej braku. Nie zakładaj, że wygląd z
 
 Używaj języka zrozumiałego, krótkich pytań i podsumowań. Zapytaj, czy pacjent chce, aby opiekun pozostał podczas rozmowy. Nie obiecuj bezwarunkowej tajemnicy, jeżeli istnieją prawne lub kliniczne granice poufności.
 
+#### 4.3.1. 🗣️ Głos rozmówcy, autor relacji i możliwość korekty — warsztat dokumentowania różnych perspektyw
+
+**Czas: 145 minut, z czego 105 minut przeznaczamy na analizę fikcyjnych kart, redagowanie notatek i obronę wniosków.** Powiązanie z wywiadem w grupach szczególnych dotyczy roli osoby, której wypowiedź jest opisywana, oraz rozdzielenia perspektyw opiekuna i rozmówcy. W ćwiczeniu nie występują prawdziwe dzieci, młodzież ani pacjenci. Uczestnicy nie podają wieku, informacji o relacjach rodzinnych, zdrowiu ani dotyczących zgody. Nie odgrywają badania, rozmowy klinicznej, terapii ani rzeczywistych sytuacji intymnych. Pracujemy na wymyślonych kartach rozmowy o organizacji zajęć plastycznych. Nie rozstrzygamy prawa dotyczącego poufności, przedstawicielstwa, zgody czy udostępniania dokumentacji. Wszelkie symbole „dozwolone” i „nieudostępnione” w tym modelu są zasadami wyłącznie fikcyjnej gry.
+
+**Efekty uczenia się:** po zajęciach odróżnisz osobę, której dotyczy zdanie, od autora i redaktora wypowiedzi; wskażesz nieznany status oraz odrębne perspektywy; rozróżnisz znaki potwierdzenia, sprostowania i braku informacji; zbudujesz neutralny opis, w którym głos osoby nie zostaje zastąpiony opinią towarzyszącego. Przygotujesz prostą mapę obiegu notatek, w tym dostępne tekstowe wyjaśnienie i rejestr korekt. Wykonasz obliczenia tylko dla dokumentacji fikcyjnego ćwiczenia, bez prób ilościowej oceny podmiotowości człowieka.
+
+##### Teoria: wypowiedź, osoba i treść nie są tym samym
+
+Wieloperspektywiczny wywiad może zawierać zdania odnoszące się do tego samego wydarzenia, ale wypowiedziane z różnych pozycji. Jedna osoba opisuje własne odczucia lub wybór, inna opisuje obserwowany przebieg wydarzenia, a kolejna porządkuje materiał. Te trzy funkcje mogą być pełnione przez odrębne osoby, a czasem jedna osoba pełni więcej niż jedną funkcję. W kontekście edukacji dotyczącej wywiadu endokrynologicznego rozróżnienie jest istotne właśnie dlatego, że dane o doświadczeniu, preferencjach, kontekście codzienności i obserwacjach nie są zamienne. Nie wystarczy, że zdanie brzmi podobnie albo zostało powtórzone przez kilka osób. Trzeba wiedzieć, czy przedstawia tę samą relację, odrębną perspektywę, czy też zmianę wcześniej złożonej wypowiedzi.
+
+Rozważ trzy role: N — osoba opisywana, O — osoba towarzysząca w fikcyjnej grze, R — redaktor notatki. W naszym modelu N może wypowiedzieć własną preferencję, O może opisać, co spostrzegł, R może skrócić zapis dla potrzeb ćwiczenia. Rolą R nie jest ustalenie, co N *naprawdę* czuje. Tożsamość osoby opisywanej nie jest tym samym co tożsamość źródła. Jeżeli O mówi „N wybrał pędzel”, w notatce pojawia się relacja O o N; nie jest to wypowiedź N tylko dlatego, że się do niego odnosi. Jeżeli R przepisuje relację O, drugi dokument nie jest kolejnym niezależnym źródłem. Jeżeli N w innym momencie mówi „wolę ołówek”, obie wypowiedzi mogą być prawdziwymi opisami odmiennych zdarzeń: wcześniejszego wyboru i aktualnej preferencji. Nie musimy automatycznie rozstrzygać ich sprzeczności.
+
+W modelu stosujemy trzy kategorie metadanych. **Autor wypowiedzi** identyfikuje, kto ją złożył. **Przedmiot wypowiedzi** mówi, czego dotyczyła: preferencji, obserwacji, dostępności materiału albo komentarza do wcześniejszego zdania. **Status redakcyjny** pozwala stwierdzić, czy zachowano oryginał, parafrazę, korektę lub nierozstrzygnięcie. U oznacza nieznany status określonego pola, a nie przeczenie i nie brak chęci do rozmowy. Taki zapis jest bardziej uczciwy od pustej rubryki, której znaczenie może być różnie odczytywane.
+
+Ważna jest też różnica pomiędzy słowami a założonym ich skutkiem. Zapis „wolę X” nie oznacza jeszcze „wykonałem X”. Zapis „wykonałem X” nie oznacza „to był mój preferowany wybór”. W języku potocznym obie sytuacje mogą być opisywane jako wybór, ale w arkuszu ćwiczeniowym wprowadzamy oddzielne kolumny. Dzięki temu głos osoby może pozostać widoczny nawet wtedy, gdy organizacyjny przebieg zdarzenia jest inny. Uznanie perspektywy nie wymaga, aby czytelnik zaakceptował każde twierdzenie o faktach jako zweryfikowane. Z kolei brak weryfikacji faktu nie jest podstawą do odebrania podmiotowości osobie, która się wypowiedziała.
+
+UNICEF w materiałach dotyczących uczestnictwa młodzieży podkreśla znaczenie wysłuchania jej perspektywy i możliwości włączenia do działań. W tej lekcji wykorzystujemy tę ogólną ideę w bezpiecznym, nieklinicznym modelu. Nie przedstawiamy żadnego z dokumentów UNICEF jako regulacji rozstrzygającej zgodę lub zakres poufności w realnym świadczeniu. Nie przenosimy zasad papierowej gry na sytuacje medyczne ani prawne. Uczestnicy nie powinni przypisywać innym osobom doświadczeń, które nie zostały przez nie zrelacjonowane.
+
+![Trzy perspektywy notatki: własny głos, relacja towarzyszącego i redakcja](assets/2_9_glos_autor_i_korekta.svg)
+
+**Rysunek 1.** Autorski schemat obrazujący strukturę fikcyjnych kart przy zachowaniu niezależnych źródeł. Nie zawiera danych, wizerunków ani zapisów rzeczywistej rozmowy. Alternatywa: N wypowiada własną preferencję, O przedstawia obserwację, R sporządza notatkę ze wskazaniem autora. Korekta dopisywana jest w nowej wersji, bez usuwania pierwszej wersji. Niewiadoma U pozostaje jawna.
+
+```mermaid
+flowchart TD
+ N["N: własna perspektywa"] --> R["R: porządkuje notatkę"]
+ O["O: osobna obserwacja"] --> R
+ R --> A["Identyfikator i autor relacji"]
+ A --> B["Status: oryginał, parafraza, U"]
+ B --> C["Korekta jako nowa wersja"]
+ C --> D["Raport zachowujący perspektywy"]
+```
+
+Alternatywa tekstowa: wypowiedzi N i O mają oddzielne źródła. R w notatce zapisuje identyfikator zdarzenia, autorstwo i status. Ewentualna korekta tworzy nową wersję, której relację z pierwszą można odtworzyć. Raport nie zastępuje jednej perspektywy drugą.
+
+##### Przykład rozwiązany (20 minut razem z omówieniem)
+
+W fikcyjnej pracowni plastycznej istnieją trzy karty. N1 brzmi: „Dzisiaj wolałbym rysować ołówkiem”. O1 brzmi: „Widziałem, że wczoraj N używał pędzla”. R1 brzmi: „N lubi pędzle”. Mamy trzy dokumenty, lecz dwa źródła oryginalnych wypowiedzi. R1 jest parafrazą, przy czym błędnie przenosi informację z obserwacji zachowania na ogólną preferencję. R1 nie stanowi trzeciego niezależnego potwierdzenia. Karty N1 i O1 nie są też bezpośrednio sprzeczne: dotyczą różnych momentów i różnych przedmiotów relacji. Własna preferencja dzisiejsza może różnić się od użycia materiału wczoraj. Nie wiemy, co osoba preferowała wczoraj ani czego faktycznie użyła dzisiaj.
+
+Poprawiony tekst R2: „N1: dziś preferuje rysowanie ołówkiem. O1: osoba towarzysząca opisała wczorajsze użycie pędzla. Własna preferencja z wczoraj i realizacja dzisiejszego wyboru pozostają nieustalone”. W metryce R2 określamy, że poprawiono parafrazę R1 w celu zachowania rozdzielenia czasu, przedmiotu i autora. Nie twierdzimy, że zmieniła się preferencja: zmieniła się notatka. Uczestnik może porównać obie wersje i samodzielnie wskazać, który element rozszerzenia treści R1 nie miał oparcia w żadnym źródle.
+
+Gdyby z kolei N w karcie N2 później powiedział „Miałem na myśli kredkę, nie ołówek”, byłaby to korekta wypowiedzi N1. Karta N2 ma inne źródłowe oznaczenie, ale odnosi się do tego samego pytania i czasu opisywanego. Zachowujemy N1 jako wcześniej zapisany tekst i N2 jako korektę, zamiast liczyć obie wersje jako dwie równoczesne preferencje. Jeżeli N2 nie zawierałaby informacji, że jest korektą, mogłaby być nową preferencją. Wtedy nie zasłaniamy tej różnicy pewnym stwierdzeniem.
+
+##### Pracownia A — autorstwo i poziom opisu (25 minut)
+
+Poniższe karty dotyczą jedynie wyboru papierowych materiałów. Uczestnicy otrzymują je w losowej kolejności. Prowadzący nie dodaje szczegółów o żadnej rzeczywistej osobie.
+
+| Karta | Autor | Czas opisywany | Treść |
+|---|---|---|---|
+| A1 | N | t1 | wolę kartkę A |
+| A2 | O | t1 | widziałem kartkę B przy stanowisku N |
+| A3 | R | t1 | N wolał kartkę B |
+| A4 | N | t2 | wolę teraz kartkę C |
+| A5 | R | t2 | N od początku wolał C |
+| A6 | O | t2 | nie wiem, którą kartkę wybrano |
+| A7 | R | t1 | przepisano A2 |
+| A8 | N | t1 | korekta A1: miałem na myśli D |
+
+A.1. Rozdziel oryginalne wypowiedzi N i O od parafraz i kopii. Ile dokumentów utworzono? Ile oryginalnych wpisów należy do N, a ile do O? Zaznacz, że liczba wpisów nie jest liczbą osób. A.2. Wypisz osobno aktualnie udokumentowaną preferencję dla t1 oraz dla t2. Nie zacieraj faktu, że preferencja t1 w A1 została skorygowana. A.3. Wskaż po jednym błędzie w A3 i A5. A.4. Zapisz poprawioną wersję notatki po uwzględnieniu A8. Nie dopisuj wykonania czynności, której nie potwierdzono.
+
+A.5. Utwórz tabelę z kolumnami: identyfikator, osoba opisywana, autor, przedmiot, czas opisywany, status i relacja z wcześniejszym wpisem. Przy A7 wpisz relację kopii, przy A8 korekty. Zastanów się, jaką informację można utracić, kiedy ktoś uporządkuje notatki wyłącznie według osoby opisywanej. Następnie zaproponuj tekstową nazwę dla każdej kategorii zamiast polegania tylko na kolorach czerwonym i niebieskim.
+
+##### Pracownia B — pokrycie pytań i odrębne perspektywy (25 minut)
+
+W innej grze N miał sześć neutralnych pytań o materiały, O mógł zapisać osobną obserwację dotyczącą każdego pytania. Symbole T, N, U oznaczają odpowiednio potwierdzenie, jawne zaprzeczenie i brak rozstrzygnięcia **w ramach danej wypowiedzi**, nie stan faktyczny. Niektóre pytania odnoszą się do własnej preferencji, inne do dostępności materiału. Zgodność porównujemy wyłącznie jako zgodność znaków, a nie zgodność doświadczeń.
+
+| Pytanie | N, własna odpowiedź | O, relacja |
+|---|---|---|
+| P1 | T | T |
+| P2 | N | T |
+| P3 | U | T |
+| P4 | T | U |
+| P5 | N | N |
+| P6 | U | U |
+
+B.1. Policz, dla ilu pytań istnieje rozstrzygnięta odpowiedź N, dla ilu rozstrzygnięta relacja O. B.2. Wypisz pytania z obiema rozstrzygniętymi odpowiedziami oraz liczbę zgodnych znaków. Oblicz udział zgodności wśród tych par. Wyjaśnij, dlaczego nie wolno podawać tego ułamka jako miary prawdomówności osoby. B.3. Oblicz logiczne granice liczby zgodnych par spośród wszystkich sześciu pytań, jeżeli każdą nieznaną etykietę można uzupełnić T lub N. Zbuduj konkretne warianty osiągające skrajne wyniki. B.4. Wstaw do tabeli kopię relacji O dla P1. Czy liczba pytań się zmienia? Czy liczba wpisów dokumentacyjnych rośnie? Czy pojawia się niezależna relacja? B.5. Zastąp podpis „O potwierdził cztery odpowiedzi N” bardziej precyzyjnym zdaniem, w którym nie zastępujesz U osoby N cudzą wypowiedzią, nawet jeżeli O posiada rozstrzygniętą relację.
+
+Dodatkowe zadanie: wskaż, w których wierszach sam znak T/N nie uzasadnia istnienia sprzeczności bez porównania dokładnego przedmiotu. Jeżeli N opisuje preferencję, a O dostępność lub wykorzystanie materiału, wówczas nawet różne znaki mogą opisywać odmienne pytania. Zapisz jedno zdanie, które będzie ważne tylko przy założeniu tożsamości przedmiotu obu odpowiedzi. Nie musisz rozstrzygać faktycznego zdarzenia.
+
+##### Pracownia C — zakres udostępnienia w papierowej grze (25 minut)
+
+W grze dydaktycznej obowiązuje jawna reguła: karta ma oznaczenie P — wolno użyć jej w fikcyjnym wspólnym podsumowaniu; Z — zarezerwowano wyłącznie do indywidualnego arkusza; U — zakres nieustalony. Jest to **umowa fikcyjnego ćwiczenia, nie reguła prawna lub kliniczna**. Nikt nie przekazuje prawdziwych informacji o sobie. Arkusz nie zawiera danych umożliwiających identyfikację osoby.
+
+| Karta | Autor | Oznaczenie | Rodzaj |
+|---|---|---|---|
+| C1 | N | P | preferencja |
+| C2 | N | Z | preferencja |
+| C3 | O | P | obserwacja |
+| C4 | O | U | obserwacja |
+| C5 | R | P | parafraza C1 |
+| C6 | R | P | parafraza C2 |
+| C7 | N | P | korekta C1 |
+| C8 | R | U | komentarz |
+
+C.1. Wypisz karty, których własny znak to P. C.2. Sprawdź, czy C6 może być użyta we wspólnym podsumowaniu przy dodatkowej regule gry, że parafraza nie rozszerza zakresu źródła. Nie oceniaj rzeczywistych praw ani obowiązków. C.3. Wyjaśnij, dlaczego oddzielasz znaczenie „można użyć w grze” od znaczenia „jest to prawdziwe i sprawdzone”. C.4. Przygotuj krótkie wspólne podsumowanie, w którym uwzględnisz C7 jako korektę C1, zachowasz osobno C3 i nie przytoczysz C2/C6. Wypisz, które karty pozostają poza tym podsumowaniem, lecz nie zostają usunięte z archiwum ćwiczenia. C.5. Wymyśl neutralną etykietę na zakrytą kartę, która nie ujawnia jej treści, i uzasadnij, dlaczego pozostałe osoby mogą wykonać zadanie bez znajomości treści. Nie próbujemy egzekwować tych umownych oznaczeń w rzeczywistej dokumentacji; rzeczywiste zasady wymagają odrębnego, kompetentnego ustalenia.
+
+##### Pracownia D — korekta i obrona (30 minut)
+
+W notatce redaktora zapisano: „N woli B od zawsze, co potwierdza siedem dokumentów; brak odpowiedzi N został uzupełniony odpowiedzią O. Skoro parafraza nosi znak P, wolno przytoczyć wszystkie informacje ze źródła”. Z wykorzystaniem wcześniejszych kart przygotuj korektę z trzema niezależnymi uzasadnieniami. Zachowaj pierwszą wersję jako materiał do analizy, a na drugiej opisz zmianę: identyfikator pierwotnego wpisu, rodzaj błędu, źródło sprawdzenia, poprawione zdanie, ograniczenie. Nie wykreślaj wcześniejszej wersji i nie przypisuj intencji autorowi.
+
+D.1. W zdaniu o B rozdziel relację O o miejscu kartki od wniosku R o preferencji N. D.2. Przy zestawieniu liczebności odróżnij liczbę kart, autorów, rozstrzygniętych odpowiedzi i zgodnych par. D.3. W umownej grze pokaż przykład, w którym źródło Z nie staje się publiczne przez przepisywanie. D.4. Opracuj informację dla kolegi, który będzie prezentował jedynie podsumowanie, oraz inną dla osoby sprawdzającej ślad redakcyjny. Treści obu wersji nie muszą zawierać wszystkich szczegółów, lecz powinny być zgodne z zakresem przekazanym w zadaniu. D.5. Przeczytaj poprawiony raport i wskaż trzy słowa, które mogłyby niesłusznie sugerować ocenę osoby: na przykład „zawsze”, „odmówił” lub „potwierdził”. Zastąp je sformułowaniami odpowiadającymi konkretnej karcie. Nie przypisujemy psychologicznego motywu milczenia, nie wywieramy nacisku i nie ćwiczymy wydobywania prywatnych informacji.
+
+##### Klucz odpowiedzi
+
+A: osiem dokumentów, w tym trzy wpisy N (A1, A4, A8), dwa O (A2, A6), trzy R (A3, A5, A7). A8 jest korektą A1, nie kolejnym równoczesnym wyborem. Po korekcie t1 to D, a t2 C. A2 mówi o zaobserwowanym położeniu kartki B, nie o preferencji. A5 wprowadza nieuzasadnione „od początku”. A6 to brak rozstrzygniętej obserwacji wyboru. A7 powiela źródło A2. Poprawny raport: „N skorygował preferencję dla t1 z A na D; dla t2 opisał C. O odnotował obecność B przy stanowisku t1, a wybór w t2 nie jest ustalony”. W tabeli podmiotu dla wszystkich tych wpisów można wskazać N, lecz autorzy pozostają różni.
+
+B: rozstrzygnięte N: P1, P2, P4, P5 — 4/6; O: P1, P2, P3, P5 — 4/6. Obie rozstrzygnięte: P1, P2, P5 — trzy. Zgodność znaków P1 i P5 — 2/3. Dla całego zestawu od dwóch do pięciu zgodnych par: P2 pozostaje różna, P3/P4/P6 mogą być zgodne lub niezgodne. Minimum: N w P3=N, O w P4=N i w P6 dwa różne znaki; maksimum: N w P3=T, O w P4=T i w P6 jednakowe dowolne znaki. Są to symbole, nie pomiar jakości rozmowy. Kopia P1 zwiększa liczbę wpisów, nie pytań ani niezależnych relacji. Jeżeli w istocie odpowiadano na różne pytania, zgodność znaków nie ustala zgodności treści.
+
+C: znak P mają C1, C3, C5, C6, C7. C6 jednak zależy od C2 z Z, więc nie spełnia dodatkowej reguły gry. C7 koryguje C1, a C5 jest parafrazą wcześniejszej wersji C1; nie powinna stać się odrębnym aktualnym potwierdzeniem. W podsumowaniu modelowym można zaznaczyć C7 jako aktualnie skorygowaną preferencję i C3 jako niezależną obserwację. C1 i C5 pozostają elementami śladu; C2 i C6 poza wspólnym podsumowaniem; C4 i C8 mają nierozstrzygnięty zakres. Oznaczenie P nie jest potwierdzeniem faktu, jedynie statusem użycia wewnątrz gry.
+
+D: przykładowa korekta: „Relacja O o obecności B nie potwierdza preferencji N. N podał odrębne preferencje dla t1 i t2; pierwsza została skorygowana. Cztery rozstrzygnięte odpowiedzi N i cztery O obejmują tylko trzy wspólne rozstrzygnięte pary, z czego dwie mają zgodny znak. Parafraza C6 nie rozszerza statusu źródła C2 według reguły ćwiczenia”. Każde zdanie wskazuje inny typ błędu, a nie ocenę osoby.
+
+**Rubryka (12 pkt):** A — 3 pkt za autorstwo, korektę, tabelę źródeł; B — 3 pkt za liczbę par, granice i rozróżnienie zgodności znaków od treści; C — 3 pkt za identyfikację P, relację C6/C2 i poprawne podsumowanie gry; D — 3 pkt za ślad korekty, neutralne sformułowania i tekstową alternatywę. Oceniana jest praca na kartach, nie odpowiedzi osobiste.
+
+##### H5P — storyboard „Czyj głos?” 🎨
+
+Drzewo kursu zawiera plik H5P innego tematu, ale nie udało się potwierdzić zgodności jego manifestu i zależności z tym zadaniem. Poniżej znajduje się specyfikacja, nie działający pakiet, animacja ani potwierdzony import do Moodle. Załączony autorski SVG jest statyczny.
+
+| Ekran | Działanie | Feedback |
+|---|---|---|
+| 1 — trzy osoby | Odsłoń N/O/R i wskaż autora relacji o B. | O poprawnie; N jest osobą opisywaną, R redaktorem. |
+| 2 — wersje | Wskaż D lub A po korekcie t1. | D poprawnie; A zachowujemy jako wcześniejszy zapis. |
+| 3 — pary | Wybierz 2/3, 4/6 lub 2/6 jako zgodność rozstrzygniętych par. | 2/3 poprawnie; inne wartości używają nieadekwatnych mianowników. |
+| 4 — brak | Odsłoń trzy pary U, wybierz zakres zgodności 2–5 lub 2–6. | 2–5 poprawnie, P2 pozostaje niezgodne. |
+| 5 — zakres gry | Wybierz C6 jako dozwoloną albo z ograniczeniem źródła. | Z ograniczeniem poprawnie; parafraza nie rozszerza statusu źródła w grze. |
+| 6 — korekta | Wpisz jedno neutralne zdanie i porównaj z kluczem. | Sprawdź autora, przedmiot, czas, wersję i ograniczenie. |
+
+Jasne tło, kontrast, duże oznaczenia, oddzielne ramki dla głosów, kolejne odsłonięcia na żądanie bez automatycznych przejść. Równoważna wersja tekstowa to tabela i opis rysunku. Można odpowiadać słownie, tekstem i — po ewentualnej realizacji kompatybilnego pakietu — klawiaturą. Nie wymagamy rozpoznawania kolorów, przeciągania ani limitu czasu.
+
+##### Źródła i multimedia 🌍
+
+- UNICEF, [Active listening](https://www.unicef.org/adolescentkit/activity-box/activity/active-listening), EN, materiały edukacyjne dotyczące słuchania i perspektyw, bez adaptowania zadań do kontaktu klinicznego.
+- UNICEF Adolescent Mental Health Hub, [Helping Adolescents Thrive Learning Series](https://www.unicef.org/adolescentmentalhealthhub/helping-adolescents-thrive-hat-learning-series), EN, data nieustalona, seria filmów. Link kontekstowy dotyczący komunikacji i słuchania, bez realizacji interwencji.
+- UNICEF Nigeria, [Yes! Girl Podcast](https://www.unicef.org/nigeria/yes-girl-podcast), tytuł EN, język poszczególnych odcinków i data niezweryfikowane; seria dziesięciu podcastów wideo poświęconych głosowi młodzieży. Zwróć uwagę na deklarowaną rolę autorstwa.
+- UNICEF Moldova, [Conversation guide for children and parents](https://www.unicef.org/moldova/en/stories/conversation-guide-children-and-parents), EN opis, języki filmów nieustalone, ok. 2026 według indeksu; materiały dla rodzin i edukatorów. Wyłącznie kontekst wieloperspektywicznej rozmowy.
+- Česká televize, [Práva dětí](https://edu.ceskatelevize.cz/video/12222-prava-deti), CZ, reportaż z 2018; ogólne tło wysłuchania młodych osób, nie wykład aktualnego prawa polskiego.
+- H5P, [Course Presentation](https://h5p.org/presentation), EN; opis typu treści, używany do planowania ekranów.
+
+Metadane sprawdzono 26.12.2026. Nagrania pozostają jedynie linkami: nie zostały odtworzone, pobrane, skopiowane ani osadzone. Licencje ponownego użycia niepotwierdzone. Nie przytaczamy treści, których nie zweryfikowano, nie używamy muzyki ani fragmentów chronionych animacji. Wersja tekstowa pozostaje kompletna bez zewnętrznych mediów.
+
+**Wniosek:** własna wypowiedź, relacja innej osoby, zapis redaktora i zakres udostępnienia to różne informacje. W modelu edukacyjnym można zachować głos rozmówcy bez ustalania za niego treści i bez uznawania czyjejś relacji za niezależny dowód tylko dlatego, że powtórzono ją w kolejnym dokumencie.
+
 ## 5. Wywiad u kobiet w ciąży i w połogu
 
 ### 5.1. Ciąża jako odmienny stan fizjologiczny
