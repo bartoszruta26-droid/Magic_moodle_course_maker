@@ -348,9 +348,10 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.14. Kościół Królestwa Niebieskiego w ujęciu autorskiego kodeksu
 - Plik: `05_14_kosciol_krolestwa_niebieskiego_w_ujeciu_autorskiego_kodeksu.md`
-- Status: materiał praktyczny w rozbudowie (1062 słowa treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1908 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](05_14_kosciol_krolestwa_niebieskiego_w_ujeciu_autorskiego_kodeksu.md)
 - [Bank pytań GIFT](question-bank/05_14.gift)
+- [Pakiet H5P do pilotażu](h5p/05_14_mapa_zrodel.h5p)
 
 #### 5.15. Porównanie pojęć: Kościół domowy, parafia, diecezja, subdiecezja i wspólnota sui iuris
 - Plik: `05_15_porownanie_pojec_kosciol_domowy_parafia_diecezja_subdiecezja_i_wspolnota_sui_iuris.md`

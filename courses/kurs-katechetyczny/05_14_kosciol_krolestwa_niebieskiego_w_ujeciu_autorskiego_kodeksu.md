@@ -80,7 +80,60 @@ Zadanie: wskaż, jak obraz wzrostu pomaga w rozumieniu przypowieści, a następn
 
 ## 6. Podsumowanie i kryteria
 
-Sprawdzamy umiejętność odróżniania źródeł, zakresu wniosków, warunków prawnych i bezpiecznego zastosowania wartości. [Bank GIFT, sześć pytań](question-bank/05_14.gift) stanowi tekstową autokontrolę. Nie jest gotowym pakietem H5P. Nie przypisujemy uczestnikowi szczególnej roli religijnej ani nie oceniamy jego osobistych przekonań. Recenzja, porównanie z autorskim oryginałem i import pozostają otwarte.
+Sprawdzamy umiejętność odróżniania źródeł, zakresu wniosków, warunków prawnych i bezpiecznego zastosowania wartości. [Bank GIFT, sześć pytań](question-bank/05_14.gift) stanowi tekstową autokontrolę. Bank GIFT nie jest pakietem H5P; odrębny pakiet do pilotażu opisano w §9. Nie przypisujemy uczestnikowi szczególnej roli religijnej ani nie oceniamy jego osobistych przekonań. Recenzja, porównanie z autorskim oryginałem i import pozostają otwarte.
+
+
+## 7. Pracownia czwarta: katalog źródeł i bezpieczne stosowanie projektu pojęciowego
+
+Zanim czytelnik będzie mógł porównać autorski kodeks z oficjalnym nauczaniem, potrzebuje rzeczywistej wersji autorskiego tekstu. Prowadzący przygotowuje modelową kartę metryki, ale nie wpisuje do niej numeru rozdziału lub artykułu, którego faktycznie nie otrzymał. Trzeba odróżnić zapis planowanej treści od jej ostatecznego sformułowania oraz od późniejszej interpretacji kursanta. Karta może być użyteczna również w analizie wypowiedzi publicznej, gdy porównujemy oryginale źródło ze skrótem sporządzonym przez inną osobę.
+
+| Pole metryki | Pytanie kontrolne |
+|---|---|
+| Tytuł i wersja | Czy mamy dokładnie ten tekst, do którego odnosi się autor pytania? |
+| Miejsce w tekście | Czy można wskazać stronę, rozdział lub rzeczywisty numer fragmentu? |
+| Treść twierdzenia | Czy oddzielono wypowiedź od streszczenia? |
+| Rodzaj źródła | Czy jest to tekst biblijny, dokument nauczania, autorski projekt czy norma prawna? |
+| Granice wniosku | Czy dokument rzeczywiście rozstrzyga wskazane zagadnienie? |
+| Stan weryfikacji | Czy brakuje tekstu, odrębnej podstawy lub niezależnej recenzji? |
+
+W zadaniu M1 dwie fikcyjne wersje konspektu zawierają tę samą nazwę, ale tylko jedna podaje opis idei pomocy bliźniemu. Nie wiadomo, czy druga jest wersją wcześniejszą. Uczeń nie tworzy definicji, lecz odnotowuje rozbieżność i brak wiedzy o chronologii. W M2 materiał porównawczy zawiera cytat z *Lumen gentium* oraz komentarz autora bez oznaczonej granicy. Wzorcowy wynik pracy to rozdzielenie obu warstw, ustalenie dokładnego miejsca dokumentu soborowego i niezależne oznaczenie komentarza. Nie trzeba od razu zgadzać się z komentarzem, aby opisać jego treść rzetelnie.
+
+### Sześć kart redakcyjnych
+
+| Karta | Fikcyjna sytuacja | Oczekiwany ruch |
+|---|---|---|
+| M3 | W opisie projektu pojawił się tytuł hierarchiczny bez dokumentu nadania. | Oznaczyć brak odrębnego potwierdzenia, nie przedstawiać tytułu jako urzędu. |
+| M4 | Uczeń wybrał dwa podobne słowa z różnych dokumentów i uznał je za identyczne pojęcia. | Porównać kontekst i zakres wypowiedzi. |
+| M5 | Własny komentarz wydrukowano identyczną czcionką jak źródło. | Oddzielić cytat i interpretację przez czytelny układ oraz metrykę. |
+| M6 | Grupa nie może uzyskać dostępu do pełnego tekstu autora. | Zachować pytanie otwarte, bez uzupełniania luki wymyślonym zapisem. |
+| M7 | Opis działalności dobroczynnej zawiera niezweryfikowaną informację o formalnym statusie. | Rozdzielić rzeczywistą czynność od deklaracji prawnej; sprawdzić właściwe dokumenty. |
+| M8 | Uczestnik odmawia udostępnienia prywatnej historii. | Przygotować fikcyjny przykład bez domagania się wyjaśnień. |
+
+W każdej sytuacji partner wskazuje jedną rzecz, którą da się poprawić na podstawie dostępnych dokumentów, oraz jedną, która wymaga dalszej weryfikacji. W szczególności nie wydajemy orzeczeń dotyczących statusu rzeczywistych osób lub wspólnot. Oceniając pracę, nauczyciel sprawdza poprawność atrybucji, nie to, czy uczestnik przyjmuje cały autorski projekt.
+
+## 8. Warsztat zastosowania zasady miłości w działalności dobroczynnej
+
+Benedykt XVI w encyklice [Deus caritas est, nr 31](https://www.vatican.va/content/benedict-xvi/en/encyclicals/documents/hf_ben-xvi_enc_20051225_deus-caritas-est.html) [8] opisuje właściwe cechy chrześcijańskiej działalności charytatywnej, w tym odpowiedzialne przygotowanie oraz zasadę, że pomoc nie może być narzędziem wymuszania przyjęcia wiary. To oficjalne źródło dotyczące działalności charytatywnej Kościoła, a nie akt uznania określonej inicjatywy prywatnej. Można je wykorzystać do oceny projektu pomocy bez przypisywania jego organizatorom niepotwierdzonych kompetencji.
+
+W fikcyjnym programie wsparcia dziesięć osób zgłasza potrzebę rozmowy, a sześć prosi dodatkowo o informację o dobrowolnym spotkaniu religijnym. W czterech pozostałych przypadkach tej prośby nie wyrażono. Uczestnik nie może uzależnić pierwszej usługi od drugiej i nie wysyła rzeczywistych zaproszeń. Przygotowuje dwa osobne pola formularza, w których zapisuje rzeczywisty zakres prośby. Dodatkowo wymienia dostępne alternatywy komunikacyjne, które pomagają osobie odmówić bez konieczności publicznego tłumaczenia powodów.
+
+Modelowe wskaźniki służą ocenie organizacyjnej, nie ocenie wiary: liczba osób, które otrzymały informację o dostępnej pomocy, liczba potwierdzonych kontaktów i liczba otwartych potrzeb. Nie należy traktować liczby osób zainteresowanych spotkaniem religijnym jako dowodu jakości pracy lub moralnej wartości beneficjentów. Praca kończy się pytaniem, czy przyjęte kryteria dostępu mają związek z rzeczywistą potrzebą, a nie z deklarowanymi poglądami.
+
+
+
+## 9. Pracownia interaktywna: mapa czterech płaszczyzn
+
+[Pakiet H5P – Cztery płaszczyzny źródła](h5p/05_14_mapa_zrodel.h5p) jest przygotowany jako wymienny pakiet treści H5P Column z mapą Image Hotspots, galerią Image Slider i trzema pytaniami Multiple Choice. Pakiet nie zawiera kodu bibliotek: wymaga ich odpowiednich wersji zainstalowanych na platformie. Układ i zgodność działania w konkretnej instalacji Moodle należy sprawdzić przed udostępnieniem uczniom. Ilustracje są autorskie; nie kopiowano grafiki Wellcome do pakietu.
+
+1. Uczestnik otwiera cztery ponumerowane punkty obrazu, w dowolnej kolejności. Zapoznaje się z objaśnieniem i zamyka punkt, aby wrócić do mapy.
+2. Przechodzi samodzielnie przez cztery graficzne stany wyróżnienia: Biblia, doktryna, autor i prawo. Przejścia typu slider są przewidziane przez bibliotekę; nie ma odtwarzania samoczynnego. Równoważny opis tekstowy pozwala zrezygnować z przejść wizualnych.
+3. Rozwiązuje trzy zadania jednoznacznego wyboru: status projektu, rozdzielenie źródła od komentarza i odmowa udziału w spotkaniu religijnym. Informacja zwrotna wyjaśnia wybraną odpowiedź, a nie tylko pokazuje wynik.
+4. Wraca do dowolnej karty i zapisuje własne pytanie źródłowe. Nie musi ujawniać własnych przekonań religijnych.
+
+Wariant bez obrazu: Biblia dostarcza tekstu do interpretacji; doktryna wymaga właściwego źródła nauczania; projekt autora wymaga rzeczywistej wersji jego tekstu; status prawny wymaga odrębnej odpowiedniej podstawy. Wszystkie cztery pytania mają inne funkcje. Zbieżność nazwy nie wystarcza do przeniesienia wniosku z jednej płaszczyzny na drugą.
+
+**Stan techniczny:** przygotowano pakiet content-only, zweryfikowano strukturę archiwum i sumy kontrolne plików. Wykorzystano wersje bibliotek i pola z dokumentacji [H5P](https://h5p.org/documentation/developers/json-file-definitions) oraz oficjalnych projektów H5P Column, Image Hotspots, Image Slider i Multiple Choice. Rzeczywiste renderowanie, działanie przejść, obsługa klawiaturą i import Moodle wymagają dalszego pilotażu. Nie należy traktować tego opisu jako potwierdzenia aktualnej zgodności instalacji lub zakończonego importu.
+
 
 ## Źródła
 
@@ -91,3 +144,5 @@ Sprawdzamy umiejętność odróżniania źródeł, zakresu wniosków, warunków 
 5. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), 1965, nr 2 i 10, EN.
 6. Wellcome Library, London. Reprodukcja V0034951, odsyłacz w §5, CC BY 4.0. Źródła zweryfikowano 26.12.2026.
 7. [KPK, kan. 216, 298–300](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), EN; prawo Kościoła łacińskiego, nie potwierdzenie statusu autorskiego projektu.
+
+8. Benedykt XVI. Deus caritas est, nr 31, 2005, EN; odsyłacz w §8, dostęp 26.12.2026.
