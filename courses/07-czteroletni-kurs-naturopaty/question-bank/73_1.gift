@@ -1,0 +1,35 @@
+::NAT_73_1_Forma::Uczestnik używa określonego koloru. Co wolno z tego wywnioskować? {
+=Można opisać wybrany kolor bez przypisywania diagnozy#Wytwór artystyczny nie jest w tym ćwiczeniu testem klinicznym.
+~Wynik testu osobowości#Sprawdź zakres informacji i dobrowolność.
+~Pewne rozpoznanie zaburzenia#Wróć do właściwych rozróżnień w materiale.
+}
+
+::NAT_73_1_Zgoda::Osoba pokazała pracę małej grupie. Czy oznacza to zgodę na publiczne udostępnienie? {
+=Nie, zakres każdej czynności wymaga odrębnego ustalenia#Pokazanie i publiczne rozpowszechnienie to odmienne czynności.
+~Tak, bez względu na okoliczności#Sprawdź zakres informacji i dobrowolność.
+~Tak, jeśli organizator uzna pracę za atrakcyjną#Wróć do właściwych rozróżnień w materiale.
+}
+
+::NAT_73_1_Mianownik::Pięć z sześciu odpowiadających uznało instrukcję za czytelną. Jaki udział to pozytywne odpowiedzi? {
+=83,3%#5/6 równa się około 83,3%; dotyczy odpowiadających.
+~55,6%#Sprawdź zakres informacji i dobrowolność.
+~41,7%#Wróć do właściwych rozróżnień w materiale.
+}
+
+::NAT_73_1_Bezpieczenstwo::Osoba prosi o zakończenie działania. Jak zareagować? {
+=Uszanować wybór i zaproponować tylko pożądane wsparcie#Dobrowolność obejmuje możliwość przerwania.
+~Wymagać wyjaśnienia traumatycznych doświadczeń#Sprawdź zakres informacji i dobrowolność.
+~Uzależnić zaliczenie od kontynuacji#Wróć do właściwych rozróżnień w materiale.
+}
+
+::NAT_73_1_Licencja::Czy Open Access muzeum oznacza automatycznie otwartą licencję wszystkich dzieł? {
+=Nie, trzeba sprawdzić oznaczenie konkretnej reprodukcji#Weryfikacja dotyczy konkretnego zasobu.
+~Tak, bez żadnego sprawdzenia#Sprawdź zakres informacji i dobrowolność.
+~Tak, jeżeli obraz jest użyty na kursie#Wróć do właściwych rozróżnień w materiale.
+}
+
+::NAT_73_1_Granica::Czy kurs prowadzenia zajęć twórczych nadaje kompetencje klinicznej arteterapii? {
+=Nie, to odrębne kompetencje i odpowiednie kwalifikacje#Zwykła aktywność twórcza nie jest sama w sobie psychoterapią.
+~Tak, jeżeli zajęcia wykorzystują farby#Sprawdź zakres informacji i dobrowolność.
+~Tak, jeśli większość grupy lubi zajęcia#Wróć do właściwych rozróżnień w materiale.
+}
