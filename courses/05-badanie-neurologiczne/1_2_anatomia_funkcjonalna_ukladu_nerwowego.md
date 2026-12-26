@@ -910,6 +910,168 @@ BODZIEC / ZMIANA STANU ORGANIZMU
 
 Schemat jest uproszczeniem. Nie każda informacja przechodzi przez wzgórze i korę, ponieważ wiele odruchów i automatycznych regulacji odbywa się na poziomie rdzenia, pnia mózgu lub lokalnych sieci obwodowych.
 
+
+
+#### 13.1.1. 🧠 Trzy opisy sieci: połączenie strukturalne, współzmienność i zakładany wpływ
+
+**Cel dydaktyczny:** uczestnik potrafi odróżnić mapę połączeń od opisu jednocześnie zmieniających się wartości oraz od modelu przypisującego kierunek wpływu. Umie czytać prosty graf: określić węzły, krawędzie, ich kierunek i relacje bezpośrednie lub wieloetapowe; rozpoznaje, dlaczego te własności zależą od poziomu opisu. Potrafi wyjaśnić, że podobny przebieg dwóch obserwacji nie rozstrzyga, czy zachodzi bezpośrednie połączenie, czy mają wspólne źródło lub są powiązane przez pośredni element. Utrwala podstawy anatomii funkcjonalnej bez tworzenia wniosków o stanie zdrowia.
+
+**Organizacja i granice:** 110–120 minut. Potrzebne są tylko kartki z literami A–G, własne rysunki strzałek, ołówek i ewentualnie kalkulator. Wszystkie węzły, liczby i relacje w ćwiczeniach są elementami fikcyjnego katalogu dokumentów. Litery nie oznaczają obszarów mózgu, neuronów ani struktur konkretnej osoby. Nie wykonujemy badań, nie stosujemy aparatury, nie prezentujemy wyników biologicznych, nie modelujemy uszkodzenia ani nie ustalamy rozpoznań, terapii lub interwencji. To ćwiczenie logiczne ułatwia rozumienie języka atlasów i prac naukowych.
+
+##### 13.1.1.A. Teoria — sieć jako sposób reprezentowania organizacji
+
+Anatomia układu nerwowego nie sprowadza się do listy wyodrębnionych części. Znaczenie ma również to, jak struktury są ze sobą powiązane i jak wiele elementów uczestniczy w złożonych funkcjach. Materiały NINDS oraz Society for Neuroscience opisują komórki nerwowe, ich komunikację i organizację obwodów. W badaniach nad organizacją układu nerwowego stosuje się między innymi reprezentacje sieciowe, których sens zależy od sposobu zdefiniowania elementów i połączeń. Sam obraz kilku obszarów połączonych liniami nie informuje jeszcze, jaki rodzaj relacji przedstawiono.
+
+W matematycznej reprezentacji grafowej węzeł oznacza jednostkę przyjętą przez autora mapy. Może być to komórka w jednym rodzaju abstrakcyjnego opisu albo większy obszar w innym. Nie należy traktować grafu zbudowanego na jednym poziomie jako dosłownego obrazu innego poziomu organizacji. Z kolei krawędź oznacza zdefiniowaną przez autora relację: fizyczne połączenie, statystyczną zależność, przyjęty związek modelowy lub zupełnie inne powiązanie. Dwie linie wyglądające identycznie mogą zatem oznaczać odmienne informacje.
+
+W neurobiologii *łączność strukturalna* odnosi się do organizacji połączeń anatomicznych na określonym poziomie opisu. *Łączność funkcjonalna* odnosi się zwykle do statystycznych zależności obserwowanych sygnałów lub aktywności. Nie jest automatycznie mapą bezpośrednich połączeń anatomicznych. Modele *łączności efektywnej* dotyczą wnioskowania o kierunkowym oddziaływaniu w określonym modelu. Różne metody i koncepcje kierunkowej łączności funkcjonalnej oraz efektywnej nie są wzajemnie zamienne. Przegląd opublikowany w *Nature Reviews Neuroscience* w 2024 roku analizuje sposoby uwzględniania informacji strukturalnej w modelach kierunkowych i wskazuje na nadal istniejące ograniczenia dotyczące weryfikacji takich modeli. Uczestnik poznaje tę terminologię, a nie metody przeprowadzania badań neuroobrazowych.
+
+Porównanie z biblioteką jest użyteczne, jeśli pamiętamy, że to tylko analogia. Mapa biblioteki może przedstawiać fizyczne przejścia między salami, obserwowane współwystępowanie wypożyczeń dwóch książek albo model tego, jak decyzje redaktora wpływają na zamówienia. Takie mapy mogą zawierać te same nazwy miejsc i zupełnie odmienne rodzaje linii. Nie wolno na podstawie wspólnego wypożyczania dwóch książek wnioskować, że leżą w tej samej szafie, ani że wypożyczenie jednej spowodowało wypożyczenie drugiej.
+
+| Rodzaj opisu | Odpowiada na pytanie w modelu | Czego sam nie ustanawia |
+|---|---|---|
+| Strukturalny | Jak zdefiniowano rzeczywiste połączenia elementów opisu? | Jak często określona relacja jest wykorzystywana |
+| Funkcjonalny | Jakie zależności występują w zbiorze obserwacji? | Istnienia połączenia bezpośredniego ani kierunku przyczyny |
+| Kierunkowy model wpływu | Jakie oddziaływania przewiduje przyjęty model? | Prawdziwości wszystkich założeń modelu |
+| Brak oznaczenia | Jakiego zapisu nie ma na mapie? | Że relacji na pewno nie ma w świecie rzeczywistym |
+
+##### 13.1.1.B. Warsztat 1 — kierunek krawędzi i długość ścieżki
+
+Fikcyjna pracownia opisuje obieg papierowych kart. Węzły A–E są stanowiskami katalogowania, a strzałka oznacza dozwolone przekazanie karty zgodnie z umownymi zasadami. Przyjęto następujące relacje: A→B, A→C, B→D, C→D, D→E, E→C. Nie zakładamy żadnego dodatkowego przejścia, chyba że jest jawnie zaznaczone. Wartości długości ścieżki to wyłącznie liczba strzałek, a nie odległość fizyczna ani czas. To zamknięta zagadka, nie model przepływu sygnału w rzeczywistym układzie nerwowym.
+
+~~~mermaid
+flowchart LR
+    A["A"] --> B["B"]
+    A --> C["C"]
+    B --> D["D"]
+    C --> D
+    D --> E["E"]
+    E --> C
+~~~
+
+*Rysunek 11. Autorski graf fikcyjnego obiegu kart.* Alternatywa tekstowa: A ma strzałkę do B i C; B ma strzałkę do D; C ma strzałkę do D; D ma strzałkę do E; E ma strzałkę do C. Każda strzałka dotyczy tylko umownego kierunku przekazania karty. Nie przedstawia struktury anatomicznej, sygnału biologicznego ani urządzenia.
+
+**Krok 1 — relacja bezpośrednia.** W grafie A ma dwie bezpośrednie krawędzie wychodzące: do B i C. D ma dwie krawędzie wchodzące z B i C, ale nie występuje bezpośrednie połączenie A→D. Istnieje dojście do D, lecz tylko za pośrednictwem innych węzłów. Gdy w raporcie autor używa wyrażenia „A wiąże się z D”, trzeba wiedzieć, czy mówi o jednej krawędzi, drodze wieloetapowej czy odrębnej statystycznej zależności.
+
+**Krok 2 — droga wieloetapowa.** Dwie najkrótsze ścieżki z A do D mają po dwie strzałki: A→B→D oraz A→C→D. Z A do E najkrótsze znane ścieżki mają po trzy strzałki: A→B→D→E lub A→C→D→E. Rysunek nie wskazuje czasu ani kosztu przejść. „Najkrótsza” oznacza tu najmniejszą liczbę krawędzi, a nie najszybsze przekazanie.
+
+**Krok 3 — kierunek.** W zamkniętym grafie nie ma ścieżki z E do A. E może prowadzić do C, C do D, D do E; ta sekwencja nie prowadzi do A. Gdy rysujemy strzałki jako nieukierunkowane linie, utracimy informację o dozwolonych kierunkach. Nie wolno dlatego dowolnie zmieniać sposobu oznaczania krawędzi i jednocześnie oczekiwać identycznego wniosku.
+
+**Krok 4 — obwód.** C→D→E→C tworzy zamkniętą skierowaną ścieżkę. Nie jest to dowód, że rzeczywiście przekazano jakąkolwiek kartę. Graf zawiera wyłącznie dozwolone przejścia według założonych reguł. Aby potwierdzić faktyczne użycie którejś drogi, potrzebujemy zapisów zdarzeń. Obwód jako własność diagramu i sekwencja zdarzeń to dwie różne informacje.
+
+| Właściwość | Wynik w modelu |
+|---|---|
+| Bezpośrednie dojście z A | B, C |
+| Najkrótsza ścieżka z A do D | 2 krawędzie |
+| Najkrótsza ścieżka z A do E | 3 krawędzie |
+| Ścieżka z E do A | brak w kompletnym grafie zagadki |
+| Przykładowy obwód | C→D→E→C |
+
+W opisie rzeczywistej sieci zakres dostępnych danych może nie być kompletny. Gdy brak pewnej krawędzi, nie zawsze można rozstrzygnąć, czy faktycznie jej nie ma, czy nie została przedstawiona. W zagadce jawnie założono kompletność mapy, dlatego wniosek o braku ścieżki jest uprawniony wyłącznie w jej obrębie. Ta różnica między założeniem matematycznym a statusem danych jest równie ważna jak poprawny rachunek.
+
+##### 13.1.1.C. Warsztat 2 — wspólne źródło podobnych wartości
+
+W pracowni rejestrowane są umowne liczniki kart na czterech posiedzeniach. Stanowiska P i Q w modelu dostają niezależne kopie wspólnej listy wydawanej przez stanowisko R. Nie ma bezpośredniego przekazywania dokumentów między P i Q. To są jawne reguły papierowej zagadki. Liczby nie mają jednostki biologicznej, nie są pomiarami sygnałów ani wartościami zdrowotnymi.
+
+| Posiedzenie | Lista R | Licznik P | Licznik Q |
+|---|---:|---:|---:|
+| 1 | 1 | 2 | 3 |
+| 2 | 3 | 4 | 5 |
+| 3 | 2 | 3 | 4 |
+| 4 | 5 | 6 | 7 |
+
+W każdej obserwacji P jest o jednostkę większe od R, a Q o dwie jednostki większe od R. P i Q mają ten sam wzorzec zmian: od pierwszego do drugiego posiedzenia obie liczby wzrastają o dwa, do trzeciego spadają o jeden, a do czwartego wzrastają o trzy. Na podstawie takiego opisu można stwierdzić zgodność kierunków zmian w pokazanych czterech zapisach. Nie trzeba obliczać współczynnika korelacji, aby zauważyć podobieństwo. Nie jest to jednak dowód bezpośredniego przekazywania informacji z P do Q.
+
+W naszym fikcyjnym modelu znamy jawnie podaną regułę pochodzenia listy: R dostarcza kopie obu stanowiskom. To dodatkowa informacja, której nie ma w samych czterech parach liczników. Gdyby pokazano tylko kolumny P i Q, wiele możliwych wyjaśnień byłoby zgodnych z dostępnymi obserwacjami. Z tego powodu autor raportu nie powinien przypisywać kierunku zależności wyłącznie na podstawie podobnego przebiegu.
+
+**Rozwiązanie notatki:** „P i Q zmieniają się zgodnie w czterech posiedzeniach, przy czym P jest o jeden punkt mniejsze od Q. W zdefiniowanej zagadce oba otrzymują listę R, więc podobieństwo nie oznacza bezpośredniego połączenia między nimi. Bez informacji o regułach pochodzenia wniosek o kierunkowym wpływie byłby nieuzasadniony”. Zauważamy różnicę między własnością liczb a informacją o konstrukcji zagadki.
+
+**Wariant:** Q otrzymuje kopię listy od P, które dostało ją z R. Znowu można otrzymać takie same cztery wartości, jeżeli przyjęto te same umowne reguły zapisu. Teraz model przekazywania różni się od poprzedniego, chociaż pokazane liczby nie muszą się różnić. To nie jest twierdzenie o tym, że jeden model jest bardziej prawdziwy niż drugi poza zadaniem. Jest to kontrprzykład wykazujący, że pewna informacja nie wystarcza do jednoznacznego określenia struktury. Relacje na mapie i wyniki obserwacji należy oznaczać osobno.
+
+##### 13.1.1.D. Warsztat 3 — poziom opisu zmienia liczbę węzłów
+
+Fikcyjny katalog ma sześć stanowisk: A1, A2, B1, B2, C1, C2. W jednym raporcie oznaczono każde stanowisko osobno. W drugim połączono je w trzy działy A, B i C. Strzałka między działami oznacza w tym jednym ćwiczeniu, że istnieje co najmniej jedno przejście między dowolną parą stanowisk w dwóch działach. Reguła grupowania jest jawna; w raporcie naukowym trzeba byłoby sprawdzić, czy autor przyjął właśnie takie, czy inne znaczenie.
+
+| Przejście między stanowiskami | Relacja między działami |
+|---|---|
+| A1→B1 | A→B |
+| A2→B2 | A→B |
+| B1→C1 | B→C |
+| C2→A2 | C→A |
+
+W pierwszej mapie widzimy cztery krawędzie. W drugiej są trzy odrębne relacje między działami, ponieważ dwie różne krawędzie A1→B1 i A2→B2 mają taki sam zapis po grupowaniu. Raport uproszczony nie zachowuje informacji o tym, ile poszczególnych stanowisk tworzy daną relację. Należy więc odróżnić liczbę krawędzi przed uogólnieniem od liczby relacji po uogólnieniu.
+
+**Próba ścieżki.** Na mapie działów istnieje ścieżka A→B→C. Czy wynika z niej, że każde stanowisko w dziale A ma dojście do każdego stanowiska w dziale C? Nie. W pokazanym modelu A1 może prowadzić do B1, a następnie C1; A2 prowadzi do B2, dla którego nie podano dalszej strzałki do C. Mapa działów zawiera relację między grupami, lecz nie gwarantuje każdej konkretnej mikroskopowej ścieżki. Co więcej, istnienie relacji A→B oraz B→C na poziomie grup nie zawsze wystarcza do potwierdzenia połączonej drogi konkretnego obiektu, jeśli wejście i wyjście dotyczą różnych, niepołączonych stanowisk.
+
+To ćwiczenie pokazuje, dlaczego nie wolno interpretować mapy na jednym poziomie jako pełnej listy szczegółów innego poziomu. W pracach neuroanatomicznych skala, definicja obszarów i sposób grupowania mają znaczenie dla interpretacji, a schematy edukacyjne upraszczają rzeczywistość. Nie przekładamy jednak wyników tego zadania na układ nerwowy konkretnej osoby ani nie wykorzystujemy ich w lokalizacji klinicznej.
+
+##### 13.1.1.E. Warsztat 4 — nieobserwowana relacja i legenda mapy
+
+Dwie fikcyjne mapy wydano z różnymi oznaczeniami. Mapa M ma legendę „pełny wykaz umownych przejść”; mapa N „tylko przejścia odnotowane w dwóch raportach”. Obie pokazują A→B i B→D, a nie pokazują przejścia A→C. W przypadku M, przy przyjętej kompletności modelu, brak strzałki A→C oznacza brak takiej bezpośredniej relacji w grafie. W przypadku N brak strzałki oznacza jedynie, że w dwóch raportach jej nie odnotowano. Nie pozwala zaprzeczyć jej istnieniu poza obserwowanym zakresem.
+
+Prowadzący dokłada trzecią kartę: N2 pokazuje A→C, ale ma etykietę „propozycja nowego układu”. Zapis nie stanowi sam przez się obserwacji faktycznego przekazania. Uczestnik ma przypisać każdej mapie typ i odnotować, że mapa projektu oraz mapa obserwacji nie odpowiadają na to samo pytanie.
+
+| Mapa | Legenda | Poprawny wniosek o A→C |
+|---|---|---|
+| M | kompletny wykaz umowny | brak krawędzi w zadanym modelu |
+| N | tylko odnotowane zdarzenia | nie odnotowano w podanym zbiorze |
+| N2 | propozycja | zaproponowano relację, brak potwierdzenia realizacji |
+
+**Notatka:** „Mapy M i N wyglądają podobnie, lecz ich legendy wskazują różny zakres. Brak A→C w M dotyczy kompletnego umownego grafu; w N brak dotyczy zaobserwowanych raportów. N2 opisuje projekt, nie potwierdzenie zdarzenia”. Takie rozróżnienie jest niezwykle użyteczne w nauce czytania schematów: znaczenie linii i ich braku powinno wynikać z legendy, założeń i sposobu zbierania informacji, a nie z domysłu.
+
+##### 13.1.1.F. ✅ Praca samodzielna i klucz
+
+1. Graf papierowy ma A→B, B→C, A→D, D→C. Wskaż wszystkie najkrótsze drogi A do C, ich długość i to, czy istnieje bezpośrednia krawędź A→C.
+2. W grafie E→F, F→G, G→E nie ma innych krawędzi w umownej zamkniętej mapie. Napisz, czy istnieje obwód i czy sama jego obecność dowodzi wykonania serii przekazań kart.
+3. Dwa liczniki X i Y przyjmują kolejno 1, 3, 5 oraz 2, 4, 6. Wymyśl dwa różne schematy pochodzenia kart, które mogą być zgodne z tym zapisem. Wyjaśnij, dlaczego nie wybieramy jednego schematu wyłącznie na podstawie liczb.
+4. Stanowiska A1→B1 oraz A2→B2 połączono w działy A i B, gdzie strzałka oznacza istnienie dowolnego przejścia między grupami. Oblicz liczbę krawędzi przed i po grupowaniu. Czy każdy element A musi być połączony z każdym elementem B?
+5. Mapa Z1 jest kompletnym grafem umownym, Z2 zawiera tylko zdarzenia odnotowane pierwszego dnia. Obie nie pokazują B→C. Napisz dwa zdania oddzielające sens braku linii.
+6. Przygotuj krótkie objaśnienie dla osoby uczącej się anatomii: czym różni się strukturalne połączenie, statystyczna współzmienność i kierunkowy model wpływu? Wskaż po jednym ograniczeniu każdego typu opisu. Nie wykorzystuj realnych danych ani przykładów klinicznych.
+
+**Klucz:** 1. A→B→C i A→D→C, obie po dwie krawędzie, brak bezpośredniej A→C w modelu. 2. Istnieje E→F→G→E. Nie dowodzi to faktycznego obiegu, ponieważ mapa opisuje zdefiniowane przejścia. 3. Przykładowo wspólny nadawca R→X i R→Y albo X→Y z R→X. Dane liczbowe nie rozstrzygają struktury ani przyczyny; modele są hipotetyczne. 4. Dwie krawędzie na poziomie stanowisk, jedna relacja A→B. Wniosek o każdej parze stanowisk jest nieuzasadniony. 5. Z1 nie ma krawędzi w kompletnej umownej mapie, Z2 nie odnotowała danej krawędzi w określonym zbiorze zdarzeń. 6. Przykład: „Opis strukturalny dotyczy organizacji połączeń; nie określa sam ich wykorzystania. Opis funkcjonalny dotyczy statystycznych zależności, nie przesądza połączenia i kierunku przyczyny. Model kierunkowego wpływu przyjmuje określone założenia, które wymagają niezależnej weryfikacji”.
+
+| Rubryka, maksymalnie 12 pkt | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Ścieżki | obie poprawne, długość i brak bezpośredniej | częściowo | pomylenie krawędzi ze ścieżką |
+| Obwód | rozpoznany i odróżniony od zdarzenia | częściowo | obwód jako dowód wykonania |
+| Współzmienność | dwa możliwe modele i ograniczenie | jeden model | bezpodstawne przypisanie przyczyny |
+| Grupowanie | obie liczby i ograniczenie | częściowo | utożsamienie poziomów |
+| Legenda | dwa znaczenia prawidłowe | jedno | brak zawsze jako nieistnienie |
+| Terminologia | trzy odrębne opisy i ograniczenia | częściowo | połączenie = korelacja = przyczyna |
+
+##### 13.1.1.G. 🎮 Specyfikacja H5P, nie pakiet operacyjny
+
+Nie potwierdzono manifestu ani kompatybilnych bibliotek H5P w katalogu kursu. Poniżej pełna specyfikacja treści, nie plik .h5p. Docelowy typ: Question Set z sześcioma Multi Choice, tytuł „Węzły, krawędzie i znaczenie linii”, język PL, pojedynczy prawidłowy wybór, jeden punkt za pytanie, brak limitu czasu i kar, feedback przy każdej odpowiedzi i możliwość ponowienia. Pytania zawierają tekstową alternatywę i nie wymagają rozpoznawania barw, przeciągania ani odtwarzania dźwięku.
+
+| Pytanie | Trzy opcje (poprawna pogrubiona) | Feedback |
+|---|---|---|
+| A→B→C, brak A→C. Jaka długość drogi? | jedna; **dwie krawędzie**; trzy | Liczymy strzałki drogi, nie węzły. |
+| A→B. Czy istnieje B→A? | zawsze; tak przy tej samej literze; **nie wynika z oznaczenia** | Strzałki mają kierunki. |
+| X i Y zmieniają się podobnie. | dowód X→Y; **współzmienność w zbiorze**; dowód Y→X | Podobieństwo nie ustala przyczyny. |
+| Dwie krawędzie A1→B1, A2→B2 po grupowaniu? | zawsze dwie grupowe; **jedna relacja A→B według reguły zadania**; zero | Grupowanie redukuje szczegóły. |
+| Brak linii w mapie obserwacji? | nigdy nie istnieje; **nie odnotowano**; zawsze ukryta | Znaczenie wynika z legendy. |
+| Model kierunkowego wpływu jest | wynikiem klinicznym; dowodem wszystkich połączeń; **reprezentacją zależną od założeń** | Model wymaga odrębnej weryfikacji. |
+
+Po wyborze wyświetlany jest odpowiedni komentarz; przy błędnej odpowiedzi możliwość ponownego odczytu pytania, przy poprawnej potwierdzenie. Wynik dotyczy pojęć matematycznych i języka opisu sieci, nie medycznych kompetencji zawodowych. Przyszły test obejmuje klawiaturę, czytnik ekranu, poprawność sześciu odpowiedzi i ponowienie. Nie wykonano testu ani importu.
+
+##### 13.1.1.H. 🌍 Źródła i materiały multimedialne
+
+- National Institutes of Health, NINDS, [Brain Basics: The Life and Death of a Neuron](https://www.ninds.nih.gov/health-information/public-education/brain-basics/brain-basics-life-and-death-neuron), USA, EN. Podstawowe pojęcia komórki nerwowej i komunikacji.
+- Society for Neuroscience / BrainFacts, [Signaling Within Neural Circuits](https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2022/neural-circuits-113022), 2022, USA, EN; [Communicating Across Neural Networks](https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2022/neural-networks-110822), 2022, EN. Wprowadzenie do pojęć obwodu i sieci.
+- [Structurally informed models of directed brain connectivity](https://pubmed.ncbi.nlm.nih.gov/39663407/), *Nature Reviews Neuroscience*, 2024, EN, publikacja przeglądowa DOI 10.1038/s41583-024-00881-3. Ograniczenia i rozróżnienia metod kierunkowego opisu powiązań, nie instrukcja badania.
+- Uniwersytet Mikołaja Kopernika w Toruniu, [Network Neuroscience](https://ects.umk.pl/en/courses/view?prz_kod=2401-CS-22-NN-s2), Polska, EN. Opis akademickiego przedmiotu o strukturze sieci i poziomach organizacji.
+
+| Multimedia | Autor, region, język, data | Zadanie |
+|---|---|---|
+| [The Connected Brain: Network and Communication](https://www.youtube.com/watch?v=bAD7skT1dig) | Alain Goriely / Gresham College, Wielka Brytania, EN, 4.02.2025 | Rozpoznaj pojęcia węzła i krawędzi oraz rolę założeń grafu. |
+| [Wykład Główny: Katrin Amunts — Mózg, komputer, przetwarzanie informacji](https://www.youtube.com/watch?v=it7LCoCZnyE) | Katrin Amunts / Copernicus Festival, Polska/Niemcy, polskojęzyczny opis, 2023 | Zwróć uwagę na różne poziomy opisu mapy mózgu. |
+| [From whole brain network dynamics to functional connectome](https://neuromod.univ-cotedazur.eu/from-whole-brain-network-dynamics-to-functional-connectome-joana-cabral) | Joana Cabral / Université Côte d’Azur, Francja, EN, ok. 2019 | Odróżnij mapę strukturalną od funkcjonalnej; nie odtwarzaj metod badawczych. |
+| [Informational and topological signatures of individuality](https://www.mathinstitutes.org/videos/21354) | Giovanni Petri, IPAM, USA, EN, ok. 2024 | Zauważ, jakie inne pytanie zadaje się o strukturę i współzmienność. |
+
+Adresy i publiczne opisy sprawdzono 26.12.2026. Nie odtworzono pełnych nagrań ani nie potwierdzono licencji pozwalającej kopiować, osadzać lub tłumaczyć materiały. Używamy wyłącznie linków do źródeł. Nie znaleziono w tym przebiegu wystarczająco potwierdzonych trafnych nagrań CZ, SK, RU, ZH i JA; nie dodajemy przypadkowych materiałów. Diagram jest autorski, bez kopiowania grafik lub muzyki. Przed zastosowaniem w kursie wymagana jest niezależna recenzja merytoryczna i dydaktyczna.
+
+**Podsumowanie:** mapa struktury, opis współzmienności i model wpływu odnoszą się do innych własności. Zanim odczytamy znaczenie linii, ustalamy definicję węzłów, rodzaj krawędzi, poziom reprezentacji i zakres dostępnej informacji. W ten sposób uczymy się ostrożnie rozumieć organizację układu nerwowego, nie przypisując papierowym modelom znaczenia, którego nie mają.
+
 ### 13.2. Układ ruchowy
 
 Ruch dowolny powstaje dzięki współpracy:
