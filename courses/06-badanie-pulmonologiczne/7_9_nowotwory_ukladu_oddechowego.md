@@ -102,6 +102,127 @@ W fikcyjnym rejestrze 12 raportów: osiem ma pełną metrykę materiału i metod
 
 [H5P: mapa raportu onkologicznego](h5p/7_9_mapa_raportu.h5p) przedstawia klikalną infografikę, cztery graficzne etapy, autorski GIF oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: źródło materiału, rozpoznanie histologiczne, status zaawansowania, biomarkery i ich zakres. Pakiet nie zawiera obrazów pacjentów i nie służy klasyfikacji klinicznej ani wyborowi terapii. Wymaga recenzji oraz testu działania w Moodle.
 
+## 8. Pracownia: wspólny obiekt, różne opisy i granica łączenia kart 🧩
+
+**Całkowicie fikcyjny model papierowy – katalog kolekcji ilustracji.** Rozdział 7.9 rozróżnia rodzaje raportów oraz ich zakresy. Poniższe rozszerzenie dotyczy węższego zagadnienia: czy kilka informacji rzeczywiście opisuje ten sam obiekt i tę samą wersję zbioru. Nie ćwiczymy rozpoznawania choroby, interpretacji obrazów pacjentów, wyboru badań, określania stopnia zaawansowania, pobierania materiału, terapii ani decyzji o czyimkolwiek postępowaniu. Litery, liczby i obiekty nie reprezentują danych medycznych. To wyłącznie gra logiczna na papierowych kartach do recenzji dydaktycznej.
+
+### 8.1. Cele i organizacja
+
+Czas: 145 minut. Wprowadzenie i przykład 25 minut, cztery stanowiska praktyczne 105 minut (25, 30, 25, 25), wspólna refleksja 15 minut. Materiały: drukowane karty obiektów, ołówek, papier w kratkę, opcjonalny kalkulator. Pracuje się indywidualnie lub w parach, z osobną kartą odpowiedzi. Interaktywna mapa może wspierać pracę, ale wykonanie żadnego zadania nie zależy od urządzenia, dostępu do sieci ani możliwości obejrzenia animacji.
+
+Uczestnik potrafi:
+- oddzielić tożsamość obiektu od właściwości zapisanej w raporcie i zrozumieć, że istnienie dwóch informacji w jednej teczce nie dowodzi ich wspólnego odniesienia;
+- odtworzyć ślad relacji między identyfikatorem obiektu, podzbiorem właściwości i wersją;
+- wskazać różnicę między niską kompletnością pojedynczego obiektu a wysokim pokryciem całego katalogu;
+- obliczyć możliwe granice liczby obiektów spełniających określony warunek logiczny przy niepełnych zapisach;
+- przekazać wynik w sposób zrozumiały, tak aby odbiorca umiał odróżnić potwierdzone połączenie od domysłu.
+
+### 8.2. Teoria z przykładem rozwiązanym
+
+W opracowaniach dotyczących pochodzenia informacji, takich jak [W3C PROV Model Primer](https://www.w3.org/TR/prov-primer/), odróżnia się dokumenty i ich pochodzenie. To ważne również przy czytaniu wieloczęściowych opracowań. W materiałach NCI o [raportach patomorfologicznych](https://www.cancer.gov/about-cancer/diagnosis-staging/diagnosis/pathology-reports-fact-sheet) wyróżniono pola oraz ich funkcje, ale nie przenosimy tutaj żadnych zasad medycznych. Przedmiotem ćwiczenia jest wyłącznie formalna relacja między pytaniem, identyfikatorem i właściwością. Wymyślone karty są samodzielnymi, autorskimi pomocami dydaktycznymi.
+
+Nie każde zebranie informacji jest poprawnym połączeniem informacji. Załóżmy, że kolekcja rysunków liczy cztery obiekty: A, B, C, D. Jeden wypis podaje, że A i B mają symbol K, drugi, że C i D mają symbol L. Wszystkie cztery obiekty opisano jakimś symbolem, ale żaden nie ma potwierdzonych obu symboli. Jeżeli w innym katalogu K zapisano przy A i B, a L przy A i B, wtedy dwa obiekty mają oba symbole, a C i D pozostają bez opisu. Liczba wpisów o K oraz L jest w obu modelach identyczna. Różne są ich połączenia.
+
+Pytanie „czy istnieje K?” jest inne niż „czy istnieje L?” i inne niż „czy istnieje obiekt mający K i L?”. Zdanie „w zbiorze istnieje K i istnieje L” nie implikuje istnienia jednej rzeczy mającej obie własności. Żeby to wykazać, trzeba znać identyfikatory oraz zakres obu zapisów. W grze używamy wyłącznie dwóch umownych własności X i Y. P oznacza potwierdzoną obecność danej etykiety, N potwierdzoną nieobecność etykiety w wyznaczonym zakresie, U brak rozstrzygnięcia. Brak przypisania etykiety w jednym dokumencie nie daje automatycznie N.
+
+![Mapa obiektów i ich właściwości](assets/7_9_obiekt_przeciecie_i_wersja.svg)
+
+*Rysunek 2. Autorska infografika: identyfikator obiektu, dwa zbiory właściwości, ich część wspólna i wersja. Nie przedstawia danych medycznych.*
+
+```mermaid
+flowchart LR
+ A["Karta X"] --> C["Identyfikator obiektu"]
+ B["Karta Y"] --> C
+ C --> D["Ta sama wersja i zakres?"]
+ D -->|Tak| E["Ocena przecięcia"]
+ D -->|Nieustalone| F["Zachowaj U"]
+ E --> G["Wniosek z identyfikatorem"]
+ F --> G
+```
+
+Alternatywa tekstowa: połącz karty X i Y przez identyfikator obiektu, a nie przez sąsiedztwo na stronie. Sprawdź wspólny zakres i wersję. Jeżeli są zgodne, można określić część wspólną; jeśli pozostaje niepewność, zachowujemy stan U i odnotowujemy ograniczenie. Wniosek zawiera identyfikator i wersję.
+
+### 8.3. Stanowisko A — liczby brzegowe i wspólne obiekty (25 minut)
+
+Dwa katalogi tej samej wielkości zawierają osiem obiektów każdy. Wszystkie statusy w przykładzie są rozstrzygnięte. W pierwszym katalogu X mają A,B,C,D,E; Y mają A,B,C,F. W drugim katalogu X mają A,B,C,D,E, a Y mają E,F,G,H.
+
+| Katalog | Obiekty X | Obiekty Y |
+|---|---|---|
+| K1 | A,B,C,D,E | A,B,C,F |
+| K2 | A,B,C,D,E | E,F,G,H |
+
+1. Narysuj tabelę ośmiu wierszy A–H i zaznacz obie własności. Podaj liczności X, Y, X i Y, X lub Y oraz żadnej własności.
+2. Wyjaśnij, dlaczego proste dodanie 5+4 nie daje dziewięciu odrębnych obiektów. Użyj dwóch katalogów jako kontrprzykładu.
+3. Otrzymałeś jedynie liczebności X=5, Y=4, ogółem=8, bez identyfikatorów. Ile co najmniej i ile co najwyżej może być obiektów z obiema własnościami? Czy liczba wspólnych obiektów może wynosić zero?
+4. Opracuj zwięzły komunikat dla redaktora katalogu, który wcześniej podał liczbę dziewięciu obiektów na podstawie sumy etykiet. Napisz, jakie informacje są konieczne do wyznaczenia konkretnego przecięcia.
+
+**Klucz:** K1 ma 5 X, 4 Y, przecięcie {A,B,C} liczy 3, unia {A,B,C,D,E,F} liczy 6, brak obu {G,H} liczy 2. K2 ma nadal 5 X, 4 Y, ale przecięcie {E} liczy 1, unia wszystkich ośmiu, brak obu 0. Z samej liczebności minimalna część wspólna to 5+4−8=1, maksymalna min(5,4)=4. Liczba dziewięć jest sumą wskazań, nie liczbą obiektów. Przykład osiągnięcia górnej granicy: Y={A,B,C,D}. Wszystkie cztery wartości Y wtedy występują w zbiorze X. Nie ma informacji, że któraś z tych możliwości jest bardziej prawdopodobna, ponieważ nie określono sposobu powstania danych.
+
+### 8.4. Stanowisko B — stan nieustalony (30 minut)
+
+W katalogu R mamy osiem obiektów, o których zebrano różne ilości informacji. Pytanie dotyczy jednoczesnej obecności X i Y w tej samej wersji v1.
+
+| Obiekt | X | Y |
+|---|---|---|
+| R1 | P | P |
+| R2 | P | U |
+| R3 | N | P |
+| R4 | U | P |
+| R5 | U | U |
+| R6 | P | N |
+| R7 | N | U |
+| R8 | P | P |
+
+1. Policz obiekty z potwierdzoną parą P/P, obiekty z przynajmniej jednym N oraz pozostałe bez rozstrzygnięcia. Ułóż listy identyfikatorów. Sprawdź, czy trzy grupy pokrywają wszystkie osiem obiektów bez nakładania się.
+2. Ustal minimalną i maksymalną liczbę obiektów z obiema własnościami. Wymień, które nieustalone wiersze musiałyby uzyskać P/P, aby osiągnąć górną granicę.
+3. Redaktor wybiera tylko wiersze całkowicie rozstrzygnięte dla X i Y: R1,R3,R6,R8. Podaj udział P/P w tej podgrupie. Porównaj z zakresem w całym katalogu. Zapisz, dlaczego nie wolno nazwać podgrupy pełnym katalogiem.
+4. Wersja v2 wyjaśnia R2= P/N, R4=P/P, R5 pozostaje U/U. Policz nowy zakres oraz liczbę obiektów o rozstrzygniętej parze. Nie zakładaj, że nastąpiła zmiana samych rysunków, ponieważ uzupełniono jedynie katalog.
+
+**Rozwiązanie:** w v1 P/P mają R1,R8 czyli 2; co najmniej jedno N ma R3,R6,R7 czyli 3; nierozstrzygnięty wynik wspólny dotyczy R2,R4,R5 czyli 3. Zakres w pełnym zbiorze 2–5/8. Dolna granica oznacza brak dodatkowych P/P, górna wymaga P/P w R2,R4,R5. W podgrupie czterech całkowicie rozstrzygniętych obiektów wynik 2/4, ale R7 ma rozstrzygnięty wspólny wynik negatywny pomimo U w Y. To pokazuje, że pełność dwóch oddzielnych pól oraz rozstrzygnięcie pytania logicznego to dwa różne kryteria. W v2 P/P są R1,R4,R8, nie mają obu R2,R3,R6,R7, R5 nieustalone. Zakres 3–4/8, rozstrzygnięto wspólne pytanie w siedmiu obiektach, oba oddzielne pola są pełne w sześciu (R1,R2,R3,R4,R6,R8). Nie zamieniaj tych dwóch mianowników. To logiczne granice, nie przedział ufności.
+
+### 8.5. Stanowisko C — połączenie dokumentów po wersji (25 minut)
+
+Na oddzielnych kartkach pojawiają się cztery relacje. Identyfikator kolekcji, obiektu i wersji stanowią razem klucz. Każda wersja opisuje inne wydanie katalogu; nie ma reguły automatycznego przenoszenia właściwości pomiędzy wydaniami.
+
+| Dokument | Kolekcja | Obiekt | Wersja | Zapis |
+|---|---|---|---|---|
+| D1 | L | A | v1 | X=P |
+| D2 | L | A | v2 | Y=P |
+| D3 | M | A | v1 | Y=P |
+| D4 | L | B | v1 | X=P,Y=P |
+
+1. Wskaż jedyne potwierdzone X i Y dla wspólnego klucza. Wyjaśnij, dlaczego identyfikator A nie wystarcza do połączenia D1 z D2 ani D3.
+2. Narysuj cztery koperty opisane pełnymi kluczami. Przepisz informacje bez dopowiadania brakujących pól. Opracuj trzy zdania o niekompletnych kopertach.
+3. Dodatkowy D5 dotyczy L,A,v1 i podaje Y=N. Czy zastępuje Y=P z D2? Co zmienia się w wiedzy o L,A,v1?
+4. D6 jest korektą D5 z jawnym identyfikatorem wersji zapisu, potwierdzającą Y=P dla L,A,v1. Zapisz przed i po korekcie, nie nadpisuj D1–D5. Oddziel stan wiedzy od stanu przedmiotu.
+
+**Klucz:** bezpośrednio obie własności potwierdzono wyłącznie D4, L,B,v1. D1 dotyczy L,A,v1, D2 innego wydania L,A,v2, D3 innej kolekcji M,A,v1. D1+D2 i D1+D3 są nieuprawnionymi połączeniami; wspólny znak A nie jest wspólnym pełnym kluczem. D5 rozstrzyga Y=N dla L,A,v1, nie zmienia informacji o L,A,v2. D6, jawna korekta D5, zmienia bieżącą informację o L,A,v1: wcześniej Y=N, po korekcie Y=P, zachowujemy oba dokumenty i wskazujemy przyczynę aktualizacji jako korektę zapisu, nie zmianę właściwości rysunku. Nie przenosimy korekty do M,A,v1.
+
+### 8.6. Stanowisko D — notatka dla redaktora (25 minut)
+
+Przygotuj trzyakapitową notatkę o A, B i C. Każdy akapit powinien zawierać identyfikator katalogu, jednostkę, zakres i ograniczenie. Zastąp błędne zdania:
+- „W katalogu K1 jest dziewięć różnych obiektów”;
+- „Wszystkie obiekty R z nierozstrzygniętymi polami nie mają obu etykiet”;
+- „Każda karta A jest jednym i tym samym obiektem”;
+- „Korekta D6 dowodzi zmiany rysunku”.
+
+Przykładowe rozwiązanie: „W K1 pięć etykiet X i cztery Y daje dziewięć wskazań dla sześciu różnych obiektów; trzy obiekty mają obie cechy. W R v1 dwa obiekty mają P/P, trzy są nierozstrzygnięte, trzy mają co najmniej jedno N. W całym zbiorze możliwa liczba P/P to 2–5/8. W C pełny klucz, a nie sama litera obiektu, decyduje o łączeniu kart. Korekta D6 aktualizuje zapis Y dla L,A,v1; nie znamy żadnej zmiany samego rysunku”. Odbiorcy można przekazać tę informację również bez wykresu. Poproś drugą osobę z grupy o wskazanie w tabeli źródła każdego zdania. Jeżeli nie potrafi wskazać identyfikatora, doprecyzuj notatkę zamiast stawiać mocniejsze twierdzenie.
+
+### 8.7. Rubryka i samokontrola
+
+Rubryka 12 pkt: A po 1 pkt za prawidłowe zbiory, granice i uzasadnienie; B po 1 pkt za statusy, granice i v2; C po 1 pkt za pełne klucze, D5 i jawną D6; D po 1 pkt za poprawne przeformułowania, odwołania do źródeł i język wyraźnie oddzielający obserwację od domysłu. Można odpowiadać tekstowo, w tabeli lub na kartkach. Nie ocenia się zdolności użycia urządzenia. Bank samokontroli w H5P nie zastępuje rubryki. Jeżeli pojawi się błąd, prowadzący może poprosić o drugą wersję odpowiedzi z uzasadnieniem; pierwsza pozostaje zachowana.
+
+### 8.8. Materiały publiczne i interaktywne
+
+- [IASLC Staging Project: 9th Edition TNM](https://www.iaslc.org/iaslc-news/lung-cancer-considered/iaslc-staging-project-9th-edition-tnm), IASLC, podcast Lung Cancer Considered, Stephen Liu i goście, EN, około 2024, dokładna data nagrania niepotwierdzona; wyłącznie kontekst znaczenia wersji opracowania, nie ćwiczenie klasyfikacji.
+- [Jak se reportér připravuje na natáčení?](https://edu.ceskatelevize.cz/video/14818-jak-se-reporter-pripravuje-na-nataceni), Česká televize, CZ, Jakub Szántó, data niepotwierdzona; analogia odróżniania różnych źródeł.
+- [Ověřování informací na internetu](https://edu.ceskatelevize.cz/video/8762-overovani-informaci-na-internetu), Česká televize, CZ, data niepotwierdzona; pytania o pochodzenie informacji.
+- [Dezinformacja ma skłócić społeczeństwo. Nie daj się oszukać](https://www.youtube.com/watch?v=TLzXzivu5H4), Ministerstwo Cyfryzacji/NASK, PL, 22.11.2024, materiał o niezależnym sprawdzaniu źródeł, nie o medycynie.
+
+Metadane sprawdzono 26.12.2026; materiałów nie odtwarzano, prawa reprodukcji niepotwierdzone, tylko linki. Nie są podstawą wniosków klinicznych. Rysunki, tabele, schemat i scenariusz gry są autorskie.
+
+[H5P: cztery warstwy wspólnego obiektu](h5p/7_9_cztery_warstwy_obiektu.h5p) zawiera cztery klikalne hotspoty, cztery graficzne fazy z kolejnymi objaśnieniami, opcjonalny autorski GIF (cztery fazy po 0,8 s, jeden przebieg bez pętli) oraz trzy pytania wielokrotnego wyboru z osobnym feedbackiem. Alternatywa tekstowa: obiekt określa pełny klucz, zbiory mogą się nakładać, U nie oznacza N, korekta dotyczy dokładnej wersji zapisu. Pakiet sprawdzono statycznie; nie uruchomiono Moodle. Przed wykorzystaniem sprawdzić klawiaturę, czytnik ekranu, widoczność informacji zwrotnej i możliwość pominięcia animacji. Każda odpowiedź dostępna jest również w papierowym kluczu.
+
 ## Bibliografia
 
 1. NICE. [NG122: Lung cancer – diagnosis and staging](https://www.nice.org.uk/guidance/ng122/chapter/Diagnosis-and-staging).
