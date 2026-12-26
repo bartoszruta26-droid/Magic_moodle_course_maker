@@ -65,10 +65,45 @@ Wykonanie planu, tolerancja i rezultat funkcjonalny to trzy odrębne elementy. N
 
 Rubryka: 4 punkty za cel, 4 za poprawność dokumentacji, 4 za obliczenia, 4 za bezpieczeństwo, 4 za granice kompetencji. Minimum 15/20 i brak błędu krytycznego: kontynuowanie mimo alarmu, nieuzasadniona zmiana programu, twierdzenie o nabyciu prawa wykonywania zawodu.
 
+## 7. Pracownia D — rezultat ważny dla osoby, a nie licznik sesji
+
+[WHO: Rehabilitation, pytania i odpowiedzi](https://www.who.int/news-room/questions-and-answers/item/rehabilitation) [4] (EN; dostęp 26.12.2026) podkreśla, że przywrócenie, utrzymanie albo poprawa funkcjonowania służą uczestnictwu człowieka w życiu, z uwzględnieniem jego środowiska. W modelu zajęć z kinezyterapii ogólnoustrojowej warto osobno zapisać rezultat ważny dla osoby, formę wsparcia i wykonanie elementów indywidualnego planu. Nie wybieramy za nią celu i nie projektujemy planu terapeutycznego.
+
+Fikcyjna karta zawiera cel: uczestnictwo w spotkaniach rodzinnych. W opisie celu nie ma miernika rezultatu, tylko stwierdzenie „wykonać sesje ruchowe”. Prowadzący prosi o rozróżnienie obu poziomów. Sam fakt odbycia spotkania z fizjoterapeutą jest informacją o wykonaniu świadczenia, a nie dowodem, że dana osoba uczestniczy w spotkaniach na preferowanych warunkach. Nie musi również wymagać całkowitej samodzielności ruchowej. Wspomaganie i zmiana środowiska mogą umożliwiać ważne czynności. To osoba i odpowiednio uprawniony zespół uzgadniają konkretne cele. Uczestnik kursu nie decyduje o leczeniu i nie przeprowadza rzeczywistej oceny zdolności funkcjonalnych.
+
+| Pole | Modelowy zapis | Co trzeba wiedzieć |
+|---|---|---|
+| Cel | Udział w rozmowie z rodziną | Czy jest to cel ważny dla osoby? |
+| Realizacja | Odnotowano trzy sesje | Czy zapis obejmuje rzeczywiste wykonanie? |
+| Kontekst | Dostępne miejsce siedzące, wsparcie osoby towarzyszącej | Czy warunki były zgodne z potrzebami osoby? |
+| Rezultat | Brak informacji o uczestnictwie poza zajęciami | Nie przypisywać osiągnięcia celu na podstawie liczby spotkań. |
+
+## 8. Pracownia E — przegląd celu i zmiany warunków
+
+[NICE NG252, zalecenia 1.9.5–1.9.8](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=27) [5] odnoszą się do uzgadniania i regularnego przeglądu celów w rehabilitacji przewlekłych zaburzeń neurologicznych. Nie uogólniamy specyficznych zaleceń klinicznych na każdą osobę uczestniczącą w zajęciach ruchowych. Przenosimy do ćwiczenia wyłącznie rozróżnienie celu, wykonanego działania i jego przeglądu. Fikcyjne karty nie są rzeczywistą kwalifikacją do kinezyterapii.
+
+| Karta | Dane modelowe | Właściwa odpowiedź |
+|---|---|---|
+| KOG1 | Wszystkie zaplanowane sesje odbyły się, lecz brak ponownej oceny funkcjonalnej | Zapisać wykonanie, nie ogłaszać skuteczności. |
+| KOG2 | W dwóch raportach czynność jest opisana identycznie, ale osoba miała różne wsparcie | Zaznaczyć różnicę warunków, nie porównywać bez zastrzeżenia. |
+| KOG3 | Cel został zmieniony przez osobę podczas przeglądu | Zachować jej preferencję i przekazać odpowiedzialnej osobie. |
+| KOG4 | Przy zmęczeniu osoba realizowała mniej czynności, lecz opis nie podaje okresu odniesienia | Ustalić okres i kontekst, nie wnioskować o zmianie stanu. |
+| KOG5 | W dokumentacji jest deklaracja o możliwości dostępu do pomieszczenia, ale nie ma potwierdzenia | Oddzielić planowane dostosowanie od jego wykonania. |
+| KOG6 | W fikcyjnym modelu zgłoszono niepokojący nowy objaw | W rzeczywistej sytuacji przerwać aktywność i zapewnić właściwą ocenę lub pilną pomoc. |
+
+Na kartach nie ma rzeczywistych danych medycznych. W modelu dwóch rejestrów A i B odnotowano odpowiednio 6 i 4 zrealizowane spotkania. W A trzy spotkania mają późniejszą informację o wyniku w zakresie ważnego celu, w B dwa. Oba ułamki 3/6 i 2/4 wynoszą 50%, ale nie oznaczają takiej samej skuteczności. Są tylko wskaźnikami kompletności zapisu. Brak zapisu nie oznacza braku korzyści ani wystąpienia szkody. W parach opracuj krótkie podsumowanie, w którym podajesz licznik, mianownik, okres i rodzaj zebranej informacji. Następnie zapisz pytanie o warunki potrzebne do uczciwego porównania.
+
+### 8.1. H5P — od celu do przeglądu
+
+[Interaktywna infografika H5P](h5p/44_01_cel_wykonanie_kontekst_przeglad.h5p) przedstawia cztery klikalne pola, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela §7 oraz karty §8. Nie jest symulatorem ćwiczeń ani instrukcją terapeutyczną. Pakiet content-only wymaga bibliotek z manifestu; import, odtwarzanie i test dostępności Moodle pozostają otwarte.
+
 ## Bibliografia
 
 1. WHO. Rehabilitation. https://www.who.int/news-room/fact-sheets/detail/rehabilitation
 2. Ministerstwo Zdrowia. Prawo wykonywania zawodu – fizjoterapeuci. https://www.gov.pl/web/zdrowie/prawo-wykonywania-zawodu-fizjoterapeuci
 3. WHO. Guidelines on physical activity and sedentary behaviour. 2020. https://www.who.int/publications/i/item/9789240015128
 
-Sprawdzenie źródeł: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
+4. WHO. [Rehabilitation – questions and answers](https://www.who.int/news-room/questions-and-answers/item/rehabilitation), EN.
+5. NICE. [NG252 – Rehabilitation for chronic neurological disorders including acquired brain injury](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=27), zal. 1.9.5–1.9.8, EN.
+
+Sprawdzenie nowych źródeł: 26.12.2026. Odsyłacze bez reprodukcji. Pierwotne sprawdzenie: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
