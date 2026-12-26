@@ -1723,7 +1723,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.12. Wychowanie religijne w rodzinie wielowyznaniowej
 - Plik: `28_12_wychowanie_religijne_w_rodzinie_wielowyznaniowej.md`
-- Status: materiał praktyczny w rozbudowie (1897 słów treści), do recenzji i porównania z oryginałem
+- Status: cel objętości osiągnięty (2506 słów treści), do niezależnej recenzji i porównania z oryginałem
 - [Materiał praktyczny](28_12_wychowanie_religijne_w_rodzinie_wielowyznaniowej.md)
 - [H5P do pilotażu](h5p/28_12_mapa_rodziny_wielowyznaniowej.h5p)
 

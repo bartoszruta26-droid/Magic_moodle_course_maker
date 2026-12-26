@@ -102,13 +102,47 @@ Zajęcia polegają na opracowaniu neutralnej instrukcji do modelowej prezentacji
 
 Przygotuj dla każdej karty alternatywne zadanie. Można wykorzystać krótkie porównanie pisemne, wskazanie akapitu ze źródła, uporządkowanie podpisów na schemacie albo ocenę przykładowego zdania pod względem poprawności i szacunku. Zasada dotyczy także dorosłych uczestników, którzy nie chcą ujawniać własnego życia. W ramach podsumowania recenzent wskazuje jeden przypadek, w którym sposób pracy mógł niezamierzenie wymusić deklarację religijną, i proponuje poprawkę. Odpowiedzialność za rozstrzygnięcie spraw rodzinnych pozostaje po stronie właściwych osób i instytucji, nigdy po stronie dziecka.
 
+### 3.5. Pracownia G — prawa i odpowiedzialność rodziców a zadanie katechety
+
+W [Kodeksie rodzinnym i opiekuńczym, tekst jednolity Dz.U. 2026 poz. 236](https://eli.gov.pl/api/acts/DU/2026/236/text/T/D20260236L.pdf#page=17) [11], art. 95 § 4, ujęto potrzebę wysłuchania dziecka przed podjęciem decyzji w ważniejszych sprawach, stosownie do jego rozwoju, stanu zdrowia i dojrzałości. Przepisy dotyczące władzy rodzicielskiej i właściwego trybu podejmowania decyzji, w tym art. 97, muszą być stosowane w aktualnym brzmieniu oraz do konkretnego stanu prawnego. Nie należy z nich wywodzić automatycznej decyzji katechety dotyczącej konkretnej rodziny. Nie są też podstawą do wymagania, aby dziecko samo rozstrzygało trudny spór między dorosłymi. W pracowni odróżniamy omówienie odpowiedniego przepisu od organizacyjnej pomocy w zrozumieniu materiału i od właściwego rozstrzygnięcia prawnego.
+
+W fikcyjnej karcie zapisano, że dwoje dorosłych ma odmienne oczekiwania dotyczące wychowania. Nie wiadomo, czy obojgu przysługuje władza rodzicielska w pełnym zakresie, czy istnieje orzeczenie odnoszące się do określonej sprawy. Student nie wybiera jednej strony na podstawie jej wyznania albo tego, która wcześniej rozmawiała z prowadzącym. Zapisuje, jakich informacji prawnych brakuje i gdzie potrzebna byłaby właściwa konsultacja. Prowadzący nie wykorzystuje danych o rzeczywistych dzieciach, nie kontaktuje się w ich sprawie z instytucjami w ramach ćwiczenia i nie występuje jako pośrednik mediacji.
+
+| Pole | Modelowa informacja | Właściwe rozróżnienie |
+|---|---|---|
+| Prawo cywilne | Zakres odpowiedzialności rodzicielskiej | Ocena zależy od sytuacji i właściwych przepisów. |
+| Prawo kanoniczne | Normy dotyczące małżeństw mieszanych | Nie zastępują regulacji cywilnych. |
+| Wychowanie | Wzajemne poznawanie tradycji | Można przygotować materiał bez rozstrzygania sytuacji prawnej. |
+| Dobro dziecka | Wysłuchanie, bezpieczeństwo i prywatność | Nie wymuszać opowiedzenia się po jednej ze stron. |
+
+### 3.6. Pracownia H — przekazywanie wiary przez świadectwo, nie przez nacisk
+
+W [Familiaris consortio, nr 78](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html) [12] Jan Paweł II podejmuje szczególne potrzeby duszpasterskie rodzin z małżeństw mieszanych oraz poszanowanie wolności religijnej. [Amoris laetitia, 287–288](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [9] dotyczy przekazywania wiary w rodzinie, uwzględnienia zmian związanych z dojrzewaniem oraz wolności dzieci. Dostępny [tekst włoski nr 288](https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [13] można wykorzystać do porównania języka dokumentu bez reprodukowania długich fragmentów. Współczesny materiał katechetyczny musi odróżniać treść wiary od środków wychowawczych. Nie zastępuje indywidualnej oceny sytuacji rodzinnej.
+
+| Karta | Modelowa sytuacja | Odpowiedzialne rozwiązanie |
+|---|---|---|
+| R13 | Dorośli różnią się w interpretacji obowiązków prawnych | Nie rozstrzygać bez właściwych informacji i kompetencji. |
+| R14 | Dziecku pozostawiono pozorny wybór między lojalnością wobec dwóch osób | Nie nakładać takiej odpowiedzialności na dziecko. |
+| R15 | Uczestnik chce poznawać tradycję, lecz preferuje inną formę udziału | Umożliwić wykonanie równoważnego zadania, jeśli to właściwe i bezpieczne. |
+| R16 | Z fragmentu adhortacji wyprowadzono normę cywilną | Odróżnić źródło duszpasterskie od właściwego aktu prawnego. |
+| R17 | Przedstawiono pytanie dziecka jako dowód odrzucenia całej tradycji | Uszanować pytanie i nie przypisywać nieustalonych intencji. |
+| R18 | Osobie grożono z powodu różnicy przekonań | Priorytet właściwej ochrony; nie wymuszać konfrontacji. |
+
+Wybierz kartę R15 lub R17. Przygotuj krótkie zadanie, które pozwoli rozpoznać treść źródła, wskazać pytanie i posłużyć się uzasadnieniem bez obowiązku ujawniania prywatnej religijności. W drugim przebiegu recenzent wskazuje jeden możliwy błąd w doborze słów, np. przypisanie rozmówcy nieznanej motywacji. W trzecim proponuje sposób korekty z zachowaniem zasad szacunku. W sytuacji zgłoszenia zagrożenia w realnym kontekście należy zapewnić właściwą ochronę, a nie odraczać ją na czas zajęć.
+
+### 3.7. Karta końcowa — wspólny materiał, różne uzasadnienia
+
+W fikcyjnej karcie dwóch opisów rodzinnych jeden autor wymienia trzy wspólnie akceptowane zasady dotyczące codziennej troski, drugi przedstawia dwie różne racje religijne. Zadanie nie polega na zsumowaniu zasad i racji jako pięciu identycznych twierdzeń. Student ma wskazać możliwe podobieństwo działania oraz odrębność jego uzasadnienia. Jeżeli grupa przygotowuje podsumowanie, należy powiązać każde twierdzenie o danej tradycji z jej własnym źródłem. 
+
+Następnie sprawdź, czy odbiorca może przeczytać objaśnienie i zadać pytanie bez konieczności publicznego informowania o sytuacji rodziców. W modelu osoba nie chce odpowiedzieć na pytanie o praktykę domową, lecz przygotowała poprawną kartę lektury. Oceniający sprawdza lekturę, nie sytuację osobistą. Przed przyjęciem planu zajęć recenzent wskazuje jeden możliwy sposób poszanowania prywatności każdej osoby i jeden sposób zwiększenia dostępności materiału.
+
 ## 4. H5P — mapa rozmowy i odpowiedzialności
 
 [Interaktywny H5P do pilotażu](h5p/28_12_mapa_rodziny_wielowyznaniowej.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: źródło, role, głos dziecka, ochrona. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
 ## 5. Zaliczenie
 
-Student przygotowuje plan odpowiedzialnej komunikacji dotyczący wybranej fikcyjnej karty. Po 0–2 punkty za właściwe źródło, odróżnienie porządków, uwzględnienie głosu i potrzeb dziecka, poprawne określenie odpowiedzialności oraz bezpieczeństwo. Błędem krytycznym jest proponowanie przymusu, pomijanie zgłoszenia zagrożenia i przypisywanie sobie kompetencji prawnej. Wymaga on nowej analizy po omówieniu. Materiał będzie pogłębiany do minimum 2500 słów, bez wymagania prywatnych deklaracji religijnych.
+Student przygotowuje plan odpowiedzialnej komunikacji dotyczący wybranej fikcyjnej karty. Po 0–2 punkty za właściwe źródło, odróżnienie porządków, uwzględnienie głosu i potrzeb dziecka, poprawne określenie odpowiedzialności oraz bezpieczeństwo. Błędem krytycznym jest proponowanie przymusu, pomijanie zgłoszenia zagrożenia i przypisywanie sobie kompetencji prawnej. Wymaga on nowej analizy po omówieniu. Osiągnięto cel objętości 2500 słów; materiał pozostaje do recenzji, bez wymagania prywatnych deklaracji religijnych.
 
 ## Źródła
 
@@ -124,5 +158,9 @@ Student przygotowuje plan odpowiedzialnej komunikacji dotyczący wybranej fikcyj
 
 9. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 247–248, PL.
 10. Franciszek. [Amoris laetitia, łacina](https://www.vatican.va/content/francesco/la/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 247–248, LA.
+
+11. [Kodeks rodzinny i opiekuńczy, tekst jedn. Dz.U. 2026 poz. 236](https://eli.gov.pl/eli/DU/2026/236), art. 95 § 4 i 97, z późniejszymi zmianami, PL.
+12. Jan Paweł II. [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html), 78, PL.
+13. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/it/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), 288, IT.
 
 Dostęp 26.12.2026. Odsyłacze publiczne, bez reprodukcji materiału; grafiki i ćwiczenia autorskie.
