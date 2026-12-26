@@ -70,6 +70,49 @@ Karta powinna oddzielać zgłoszoną preferencję, dokładne twierdzenie reklamo
 
 Wybierz dwie ulotki i jeden przypadek. Zapisz pytania PICO, ocenę źródeł, realne ryzyko oraz bezpieczny sposób rozmowy. Obserwator ocenia od 0 do 2 punktów: precyzję twierdzenia, dobór źródła, interpretację wyniku, określenie ograniczeń, komunikację z poszanowaniem autonomii oraz bezpieczeństwo. Próg roboczy 10/12. Namawianie do odstawienia leczenia, ignorowanie objawu alarmowego lub nieprawdziwe zapewnienie o skuteczności stanowią błędy krytyczne wymagające powtórzenia pracowni. Ocena nie oznacza nabycia uprawnień do wykonywania metody.
 
+
+## 6.1. Pracownia: uczestnicy ze zdarzeniem a łączna liczba zdarzeń
+
+Ocena szkód wymaga równie starannej pracy jak ocena korzyści. [CONSORT Harms 2022](https://www.bmj.com/lookup/doi/10.1136/bmj-2022-073725) [6] określa elementy potrzebne do przejrzystego raportowania szkód w badaniach randomizowanych, a [CONSORT 2025](https://www.bmj.com/content/389/bmj-2024-081124.full-text.print) [7] uwzględnia m.in. liczbę osób narażonych, osób z przynajmniej jednym zdarzeniem, zdarzeń oraz rezygnacji związanych ze szkodami. Są to wytyczne raportowania, nie automatyczny test, czy metoda jest bezpieczna. Uczestnik nie projektuje własnych eksperymentów na ludziach.
+
+W fikcyjnej karcie porównawczej mamy dwa ramiona po 50 uczestników. W A 6 osób zgłosiło łącznie 10 zdarzeń, w B 4 osoby zgłosiły łącznie 5 zdarzeń. Dla uproszczenia przyjmujemy w zadaniu, że obserwacja obejmowała wszystkie osoby w obu grupach i jeden określony okres. Odsetek osób z przynajmniej jednym zdarzeniem wynosi odpowiednio 6/50 = 12% i 4/50 = 8%. Różnica to 4 punkty procentowe. Natomiast 10 i 5 to liczby zdarzeń, a nie liczby różnych osób. Iloraz liczby zdarzeń nie jest tym samym co ryzyko dla uczestnika.
+
+| Wskaźnik | A | B | Uwaga |
+|---|---:|---:|---|
+| Liczba obserwowanych osób | 50 | 50 | Mianownik dla odsetka osób |
+| Osoby z przynajmniej jednym zdarzeniem | 6 | 4 | 12% wobec 8% |
+| Wszystkie zdarzenia | 10 | 5 | Osoba może mieć wiele zdarzeń |
+| Różnica odsetków osób | 4 p.p. | — | Wynik modelowy, bez oceny precyzji |
+| Iloraz odsetków osób | 1,5 | — | Nie jest ilorazem zdarzeń 10/5 |
+
+Zadanie: popraw zdanie „w A zarejestrowano 20% osób ze skutkiem niepożądanym, bo 10 zdarzeń wystąpiło w grupie 50 osób”. Odpowiedź powinna wskazywać, że liczba 10 dotyczy zdarzeń, a nie różnych uczestników. Sam fakt wystąpienia zdarzenia w danym ramieniu nie dowodzi też, że spowodowała je interwencja. Potrzebne są informacje o rodzaju, ciężkości, czasie, metodzie rejestrowania i sposobie oceny.
+
+### Etap drugi – brak pełnych obserwacji
+
+Prowadzący zmienia założenie: w trzecim, odrębnym wariancie, z 50 przydzielonych osób 40 ma informację o zdarzeniach w całym okresie; u pięciu spośród nich odnotowano co najmniej jedno zdarzenie. Liczba osób z potwierdzonym zdarzeniem względem wszystkich przydzielonych wynosi 5/50 = 10%, podczas gdy odsetek wśród osób z pełną obserwacją to 5/40 = 12,5%. Nie wiadomo, czy pozostałe dziesięć osób doświadczyło zdarzenia. W skrajnych założeniach odsetek dla wszystkich przydzielonych mieściłby się od 5/50 = 10% do 15/50 = 30%; to zakres możliwych wartości przy skrajnej imputacji, nie przedział ufności.
+
+W karcie redakcyjnej oddziel liczbę osób z niepełną informacją od liczby rezygnacji z powodu zdarzeń. Nie należy każdej rezygnacji automatycznie przypisywać szkodzie ani uważać rezygnacji za dowód bezpieczeństwa. Samą liczbę zdarzeń trzeba opatrzyć okresem i sposobem pomiaru. Jeśli źródło ich nie podaje, wniosek o bezpieczeństwie pozostaje ograniczony.
+
+## 6.2. Pracownia: porównywanie twierdzenia z zakresem rekomendacji
+
+[NCCIH – Safe Use of Complementary Health Products and Practices](https://www.nccih.nih.gov/health/safety) [8] wskazuje, że ocena bezpieczeństwa zależy od konkretnego produktu lub praktyki, z uwzględnieniem m.in. interakcji i zanieczyszczeń. To źródło informacyjne USA; nie ustanawia kwalifikacji w Polsce. Kursant sprawdza rekomendację NICE NG193 [5] dotyczącą wybranego kontekstu przewlekłego bólu pierwotnego. Zapisuje nazwę populacji, charakter zalecenia i jego warunki. Nie stosuje tej rekomendacji do każdej metody i każdego bólu.
+
+| Karta | Twierdzenie do korekty | Właściwe pytanie |
+|---|---|---|
+| K1 | Jedna rekomendacja obejmuje wszystkie metody komplementarne. | Jaka interwencja i jaka populacja są rzeczywiście wymienione? |
+| K2 | Ustalenie korzyści oznacza brak szkód. | Gdzie opisano szkody i okres ich obserwacji? |
+| K3 | Dziesięć zdarzeń to dziesięć różnych osób. | Jak dokument definiuje licznik? |
+| K4 | Z badań nie zrezygnował nikt, więc metoda jest bezpieczna. | Czy badano występowanie zdarzeń, także bez rezygnacji? |
+| K5 | W raporcie nie ma tabeli szkód, więc zdarzeń nie było. | Czy źródło określa metodę i wynik rejestracji szkód? |
+| K6 | Osoba zgłasza ciężkie pogorszenie po zastosowaniu praktyki. | Zapewnić pilną pomoc adekwatną do stanu; nie opóźniać jej dla analizy reklamy. |
+
+Przy każdej karcie zapisz, na jakie pytanie źródło odpowiada i czego nie potwierdza. W ocenie względem rekomendacji obowiązuje ta sama ostrożność co w ocenie danych: nie zastępuj rzeczywistej treści samej normy przepisaną z blogu parafrazą, zwłaszcza gdy tekst dotyczy innej populacji. Wszelkie przykłady mają charakter dokumentacyjny. Nie określaj indywidualnych wskazań, procedur fizycznych lub zmian leczenia.
+
+
+## 6.3. Interaktywna mapa oceny szkód do pilotażu
+
+[Pakiet H5P – Osoby, zdarzenia, brak, ryzyko](h5p/79_1_mapa_szkod.h5p) (639765 B) zawiera mapę z czterema hotspotami, cztery graficzne etapy wybierane przez użytkownika, autorską animację GIF (4 klatki, 3,2 sekundy, bez pętli) oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: oddziel uczestników z co najmniej jednym zdarzeniem i łączną liczbę zdarzeń, ujawnij braki obserwacji i nie deklaruj automatycznie bezpieczeństwa. Pakiet typu content-only wymaga zgodnych bibliotek; sprawdzono strukturę ZIP, GIF i sumy kontrolne. Działanie interakcji, animacje przejścia, dostępność oraz import Moodle wymagają pilotażu. Nie jest to zalecenie stosowania metody.
+
 ## 7. Bibliografia
 
 1. World Health Organization. WHO global research priorities and agenda for traditional, complementary and integrative medicine 2025–2034. Geneva: WHO; 2026. Dostępne: https://www.who.int/publications/i/item/9789240124738
@@ -77,5 +120,9 @@ Wybierz dwie ulotki i jeden przypadek. Zapisz pytania PICO, ocenę źródeł, re
 3. National Center for Complementary and Integrative Health. Homeopathy [Internet; cyt. 24 XII 2026]. Dostępne: https://www.nccih.nih.gov/health/homeopathy
 4. National Center for Complementary and Integrative Health. Reiki [Internet; cyt. 24 XII 2026]. Dostępne: https://www.nccih.nih.gov/health/reiki
 5. National Institute for Health and Care Excellence. Chronic pain (primary and secondary) in over 16s. NG193. 2021 [cyt. 24 XII 2026]. Dostępne: https://www.nice.org.uk/guidance/ng193/chapter/Recommendations
+
+6. Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. https://www.bmj.com/lookup/doi/10.1136/bmj-2022-073725, EN.
+7. CONSORT 2025 explanation and elaboration. BMJ. 2025;389:e081124. https://www.bmj.com/content/389/bmj-2024-081124.full-text.print, EN.
+8. NCCIH. Safe Use of Complementary Health Products and Practices. https://www.nccih.nih.gov/health/safety, EN. Źródła 5–8 odczytano 26.12.2026.
 
 Status: opracowanie praktyczne do niezależnej recenzji merytorycznej i próby importu Moodle.
