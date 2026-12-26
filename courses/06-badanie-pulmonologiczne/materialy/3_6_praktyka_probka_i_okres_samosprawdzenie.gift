@@ -1,0 +1,71 @@
+::PULM_FORM_03_06_01_OS::Która oś podaje miejsca pierwotnej taśmy? {
+=Numer oryginału#Jest identyfikatorem kratki
+~Numer wyniku#To odrębna oś
+~Wartość#Nie jest pozycją
+}
+
+::PULM_FORM_03_06_02_PER::Co oznacza okres podstawowy w zdefiniowanym modelu? {
+=Najmniejsze dodatnie przesunięcie zachowujące wzór#Liczy się całość wzorca
+~Największa wartość#Nie określa cyklu
+~Liczba dostępnych pól#Zakres to inna rzecz
+}
+
+::PULM_FORM_03_06_03_A::Modele A i B różnią się na nieparzystych pozycjach. Co pokazuje wspólna karta parzysta? {
+=Oba pasują#Próbki nie rozróżniają modeli
+~A jest jedyny#B także pasuje
+~Obie taśmy są identyczne#Różnią się poza próbkami
+}
+
+::PULM_FORM_03_06_04_B::W karcie P co dwa miejsca okres próbek wynosi cztery. Jaki odstęp taśmy odpowiada okresowi? {
+=Osiem#Cztery kroki po dwa
+~Cztery#To numery próbek
+~Dwa#To odstęp wyboru
+}
+
+::PULM_FORM_03_06_05_FAZA::P i Q różnią się początkiem wyboru. Co zachowują? {
+=Odstęp wyboru#Obie wybierają co dwa miejsca
+~Wszystkie wartości#Pokrywają rozłączne wartości
+~Dokładnie te same miejsca#Start jest inny
+}
+
+::PULM_FORM_03_06_06_R::Karta R ma osiem kroków po trzy. Jaki odpowiadający odstęp taśmy? {
+=Dwadzieścia cztery#To trzy motywy źródła
+~Osiem#To okres źródłowy, nie odstęp wyboru
+~Trzy#To jeden krok
+}
+
+::PULM_FORM_03_06_07_BRAK::Co reprezentuje znak zapytania w M? {
+=Nieznaną wartość#Brak nie jest zerem
+~Zero#Zero jest osobno zapisane
+~Wartość interpolowaną#Nie przyjęto jeszcze modelu
+}
+
+::PULM_FORM_03_06_08_L::Co oznacza linia łącząca punkty w L? {
+=Założenie modelu#Nie odkrywa niezbadanych miejsc
+~Nowe obserwacje#Nie zostały odsłonięte
+~Dowód okresu#Możliwe są inne motywy
+}
+
+::PULM_FORM_03_06_09_SRED::Dlaczego L i K mogą mieć identyczną średnią? {
+=Sumy mogą być równe mimo różnych pól#Średnia nie identyfikuje modelu
+~To identyczne modele#Pola pośrednie się różnią
+~Wszystkie pola są znane#Cztery są założone
+}
+
+::PULM_FORM_03_06_10_KOPIA::Karta M i jej interpolowana kopia mają wspólne źródło. Ile źródeł? {
+=Jedno#Pochodna nie tworzy nowego źródła
+~Dwa#Liczba dokumentów to inna rzecz
+~Czternaście#To mylenie pól ze źródłami
+}
+
+::PULM_FORM_03_06_11_D::Który opis tablicy D jest uzasadniony? {
+=Wzór 6 i 1 powtarza się w dostępnych próbkach#Zakres jest jawny
+~Pełna taśma ma okres dwa#To oś próbek
+~Istnieje jedno źródło#Dwa modele są zgodne
+}
+
+::PULM_FORM_03_06_12_ALT::Co musi zawierać tekstowa alternatywa wykresu? {
+=Wartości, osie i granicę wniosku#Sam kolor nie wystarcza
+~Tylko kolory#Bez legendy tracimy sens
+~Tylko najwyższy punkt#Nie opisuje kolejności
+}

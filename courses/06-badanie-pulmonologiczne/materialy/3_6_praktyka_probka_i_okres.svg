@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="620" viewBox="0 0 900 620" role="img" aria-labelledby="t d">
+<title id="t">Próbki mogą nie odróżniać dwóch taśm</title>
+<desc id="d">A ma motyw 2,0,4,0; B ma 2,6,4,6. Po wyborze parzystych obie dają 2,4,2,4. Nieparzyste odróżniają: 0 i 6.</desc>
+<rect width="900" height="620" rx="20" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#142436">
+<text x="40" y="52" font-size="30" font-weight="bold">Dwie taśmy, te same próbki</text>
+<text x="40" y="82" font-size="18">Model papierowy — nie zapis kliniczny</text>
+<rect x="36" y="108" width="828" height="175" rx="16" fill="#e1eff8"/>
+<text x="55" y="140" font-size="19" font-weight="bold">1. Pełne motywy różnią się</text>
+<text x="55" y="186" font-size="22">A</text>
+<text x="55" y="242" font-size="22">B</text>
+<text x="120" y="186" font-size="24">2 | 0 | 4 | 0 | 2 | 0 | 4 | 0</text>
+<text x="120" y="242" font-size="24">2 | 6 | 4 | 6 | 2 | 6 | 4 | 6</text>
+<rect x="36" y="300" width="828" height="120" rx="16" fill="#fff1d9"/>
+<text x="55" y="331" font-size="20" font-weight="bold">2. Odsłonięte miejsca parzyste: 0, 2, 4, 6</text>
+<text x="55" y="380" font-size="26">A: 2 | 4 | 2 | 4</text>
+<text x="476" y="380" font-size="26">B: 2 | 4 | 2 | 4</text>
+<rect x="36" y="440" width="828" height="127" rx="16" fill="#e4f3e8"/>
+<text x="55" y="473" font-size="20" font-weight="bold">3. Inny zbiór pozycji rozróżnia te dwa modele</text>
+<text x="55" y="514" font-size="24">A: 0 | 0 | 0 | 0</text>
+<text x="476" y="514" font-size="24">B: 6 | 6 | 6 | 6</text>
+<text x="55" y="548" font-size="17">Wspólny zapis nie dowodzi identyczności pełnej taśmy.</text>
+<text x="40" y="599" font-size="15">Autorska ilustracja dydaktyczna • 2026 • bez danych pacjentów</text>
+</g>
+</svg>
