@@ -167,7 +167,11 @@ W trzeciej rundzie obie osoby wspólnie formułują trzy warianty, z których ka
 
 Uczestnik sporządza krótką notatkę z jednego z powyższych przypadków. Podaje zasadę moralną, sprawdzalne fakty, brakujące informacje, dwie możliwości oraz zakres kompetencji podmiotu, który mógłby podjąć decyzję. Oceniający sprawdza poprawność atrybucji, adekwatność wniosku, uwzględnienie ograniczeń i zdolność sformułowania kontrargumentu. W razie pomyłki uczestnik koryguje konkretne zdanie. Nie zmusza się go do zmiany wszystkich przekonań, aby zaliczył zadanie. Dopuszczalny jest dalszy spór, jeżeli argumentowanie jest rzetelne i nie poniża osób.
 
-**Projekt H5P:** pojedynczy wybór w sześciu przypadkach z sekcji 6, z objaśnieniem różnicy pomiędzy oceną moralną, normą i faktami. Właściwy pakiet oraz test importu pozostają do wykonania. Aby nie zmieniać ustawień istniejących quizów, zadania pozostają w tej wersji jako tekstowe ćwiczenia z rozwiązaniami. Zajęcia można ukończyć bez obrazu oraz bez dostępu do wszystkich wersji językowych dokumentów.
+**[H5P: sześć decyzji praktycznych](h5p-01/szesc_decyzji_prawa_naturalnego.h5p)** — klikana infografika, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia), sześć pytań (18 odpowiedzi z indywidualnymi objaśnieniami) dotyczących przypadków z sekcji 6. Alternatywa tekstowa: zasada, fakt, norma i odpowiedzialne działanie; sześć przypadków i klucz znajdują się w sekcji 6. Pakiet content-only wymaga bibliotek z manifestu. Struktura archiwum sprawdzona, import i działanie w Moodle pozostają otwarte. Istniejące ustawienia quizu pozostają bez zmian.
+
+### 13.1. Powtórzenie z innym rozkładem odpowiedzialności
+
+Prowadzący wraca do przypadku błędu w raporcie i dodaje informację, że uczestnik zauważył go w dokumencie dostępnym tylko do odczytu. Zasada uczciwości nie zmienia się, ale wykonanie korekty wymaga właściwego uprawnienia. Modelowa odpowiedź: zachować rzetelny opis rozbieżności, wskazać odpowiedzialną osobę, odróżnić przekazanie uwagi od potwierdzonego poprawienia błędu. Nie należy ujawniać prywatnej dokumentacji dla udowodnienia swojej tezy. Drugi przypadek: osoba chce zmienić regułę przydziału miejsc, ale w chwili dyskusji nie wiadomo, ilu zainteresowanych napotkało daną barierę. Należy odnotować brak, zaproponować dostępny sposób zdobycia informacji oraz zaznaczyć, kto może zatwierdzić zmianę reguły. Oba zadania można rozwiązać bez ujawniania osobistych poglądów uczestników. Ocena dotyczy rozpoznania zasady, rzeczywistych danych, konkretnego ograniczenia i możliwego działania.
 
 W oddawanej pracy wskazuj daty dostępu do dokumentów. Jeśli źródło nie rozstrzyga określonej kwestii, jawnie oznacz brak i nie przypisuj autorowi własnego wniosku.
 
@@ -181,4 +185,4 @@ W oddawanej pracy wskazuj daty dostępu do dokumentów. Jeśli źródło nie roz
 6. Jan Paweł II. [Evangelium vitae](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_25031995_evangelium-vitae.html), 43–48, 1995, PL.
 7. Benedykt XVI. [Caritas in veritate](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html), 27–29, 2009, PL.
 
-Dostęp 26.12.2026. Materiał rozbudowany, do niezależnej recenzji. H5P i test importu Moodle pozostają otwarte.
+Dostęp 26.12.2026. Materiał rozbudowany, do niezależnej recenzji. Pakiet H5P przygotowany; test importu i renderowania Moodle pozostaje otwarty.

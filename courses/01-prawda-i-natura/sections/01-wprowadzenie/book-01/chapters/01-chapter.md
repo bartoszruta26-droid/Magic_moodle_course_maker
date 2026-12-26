@@ -227,7 +227,7 @@ Przykładowy wpis: „Dokument D potwierdza rezerwację sali, lecz nie odbycie w
 
 ## 5.7. Mapa pracy z tezą – ćwiczenie interaktywne do pilotażu
 
-[Pakiet H5P: Fakt, źródło, wniosek, brak](../../h5p-01/mapa-weryfikacji.h5p) rozszerza istniejące ćwiczenie sekcji, nie zastępując jego pierwotnego pliku. Zawiera mapę z czterema numerowanymi punktami, serię obrazów wyróżniających kolejne pola oraz trzy pytania decyzyjne z informacją zwrotną. Odbiorca może przechodzić przez etapy w swoim tempie, a równoważne teksty pozwalają pominąć wizualne przejścia.
+[Pakiet H5P: Fakt, źródło, wniosek, brak](../../h5p-01/mapa-weryfikacji.h5p) rozszerza istniejące ćwiczenie sekcji, nie zastępując jego pierwotnego pliku. Zawiera mapę z czterema numerowanymi punktami, serię obrazów wyróżniających kolejne pola, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z informacją zwrotną. Odbiorca może przechodzić przez etapy w swoim tempie, a równoważne teksty pozwalają pominąć wizualne przejścia.
 
 Wariant bez obrazu: najpierw ustal treść faktu podawanego przez dokument, następnie zidentyfikuj źródło i zakres twierdzenia, sprawdź wynikanie z dokładnie tych przesłanek, a brak informacji zachowaj jako osobne pole. Pytania odnoszą się do różnicy między rezerwacją a potwierdzeniem, pochodzenia powielanych relacji i oceny niepotwierdzonej tezy. Objaśnienia wyjaśniają odpowiedź, zamiast oceniać przekonania ucznia.
 
