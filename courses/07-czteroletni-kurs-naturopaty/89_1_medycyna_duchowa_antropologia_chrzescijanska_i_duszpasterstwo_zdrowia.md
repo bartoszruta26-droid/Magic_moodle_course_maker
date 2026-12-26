@@ -121,6 +121,48 @@ Porównaj zdania: „Czy Pani naprawdę wierzy, skoro jest Pani tak przygnębion
 W fikcyjnym rejestrze 12 próśb, dziewięć przekazano właściwej osobie, a sześć z tych dziewięciu zrealizowano. Odsetki wynoszą 9/12 = 75% przekazanych i 6/12 = 50% zrealizowanych, a pośród przekazanych 6/9 ≈ 66,7%. Nie ocenia się w ten sposób zdrowia, religijności, skuteczności modlitwy ani stanu duchowego. Uwzględnij także, czy niewykonane prośby nadal odpowiadają aktualnym preferencjom osób. Nie klasyfikuj odmowy jako niepowodzenia opieki duchowej.
 
 
+## 11. Pracownia V – indywidualizacja wsparcia i przekazania między zespołami
+
+Współpraca różnych osób nie oznacza, że wszystkie osoby uczestniczące w opiece muszą znać pełną historię pacjenta. Potrzeba duchowa może być nazwana w bardzo prostych słowach, a uzgodnienie kontaktu nieraz wymaga tylko informacji o preferowanej formie spotkania i właściwej drodze organizacji. Przygotowanie dokumentacji powinno służyć określonemu celowi i nie zastępować dobrowolnej rozmowy. Nie interpretujemy milczenia jako odpowiedzi twierdzącej, a zgody na przekazanie prośby jako zgody na opowiedzenie intymnych szczegółów.
+
+W [stanowisku jakościowym NICE QS144, Individualised care](https://www.nice.org.uk/guidance/QS144/chapter/Quality-statement-2-Individualised-care) [7] opisano znaczenie indywidualnych potrzeb, preferencji kulturowych, religijnych i społecznych oraz możliwości komunikacyjnych w opiece nad osobą dorosłą u kresu życia. Jest to brytyjski przykład organizacji opieki, nie polska norma prawna ani instrukcja rozpoznawania fazy umierania. W zestawieniu z opisem opieki WHO [3] pokazuje, że rzeczywista troska nie wymaga jednolitej odpowiedzi duchowej dla wszystkich. Osoba może potrzebować rozmowy z kimś bliskim, tłumacza, ciszy, duchownego, psychologa albo połączenia kilku form pomocy. Uzgodnienie preferencji nie przesądza rozpoznania lub rokowania.
+
+| Karta | Fikcyjna informacja | Weryfikacja przed przekazaniem |
+|---|---|---|
+| M1 | Osoba wyraziła chęć rozmowy, ale nie wskazała jej tematu | Nie dopisywać przekonań; ustalić, czy i komu można przekazać samą prośbę. |
+| M2 | W karcie sprzed tygodnia zapisano chęć kontaktu z kapelanem | Sprawdzić aktualną potrzebę i uzgodnioną formę kontaktu, bez powtarzania automatycznie. |
+| M3 | Osoba potrzebuje dostępnej formy komunikacji | Uzgodnić sposób z właściwym personelem; nie uznawać trudności komunikacyjnej za odmowę lub zgodę. |
+| M4 | Personel ma obecnie zaplanowaną czynność medyczną, osoba prosi o cichą rozmowę | Zorganizować wsparcie z uwzględnieniem bezpieczeństwa i aktualnej organizacji, bez niepotrzebnej zwłoki. |
+| M5 | Bliski oczekuje wglądu w treść rozmowy | Nie udostępniać informacji bez właściwej podstawy; rozróżnić wsparcie dla bliskiego od przekazania danych osoby chorej. |
+| M6 | Doszło do pogorszenia, a oczekiwany kontakt jeszcze się nie odbył | Nie opóźniać pomocy medycznej; umożliwić właściwe wsparcie równolegle, jeśli jest pożądane i bezpieczne. |
+
+### 11.1. Karta minimalnego przekazania
+
+W wersji fikcyjnej osoba wspierająca uzgodniła przekazanie prośby o rozmowę. Na karcie nie ma informacji o przeszłych doświadczeniach ani o powodach wyboru określonego rozmówcy. Są tylko uzgodniony rodzaj wsparcia, potwierdzony zakres zgody, adresat we właściwej procedurze, informacja o przekazaniu i data aktualizacji. Instruktor wprowadza zmianę: po wysłaniu prośby osoba zdecydowała, że woli odpocząć. Studenci opracowują korektę przekazania i opisują, komu w ramach fikcyjnej organizacji trzeba ją zakomunikować. Nie wysyłają rzeczywistych wiadomości.
+
+W drugiej wersji osoba wyraża niepokój dotyczący objawów zdrowotnych, ale nie chce rozmowy o religii. Kursant rozdziela dwie kwestie: respektuje odmowę wsparcia duchowego i umożliwia właściwy kontakt z personelem medycznym. Nie uzależnia pomocy od wcześniejszej deklaracji. Pytanie o wolę uzyskania wsparcia nie może być warunkiem dostępu do leczenia.  
+
+## 12. Pracownia VI – rozróżnianie rezultatu organizacji i dobrostanu
+
+W [WHO – Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care) [3] opieka paliatywna jest przedstawiana jako zespołowa odpowiedź na wielowymiarowe potrzeby osób i rodzin. Codzienna praca organizacyjna powinna zatem zmierzać do zapewnienia odpowiedniej pomocy, nie do obiecywania, że wykonanie jednej czynności duchowej usunie objaw choroby. Wykonanie kontaktu można odnotować jako fakt; poczucie ulgi jest odrębną informacją, którą osoba może, lecz nie musi, samodzielnie przekazać. Nie ocenia się życia duchowego człowieka na podstawie liczby spotkań.
+
+W modelu A zgłoszono osiem próśb o kontakt. Pięć kontaktów odbyło się, jeden pozostaje uzgodniony, dwa odwołano na życzenie osób. W modelu B zgłoszono także osiem próśb, pięć kontaktów odbyło się, trzy nie zostały potwierdzone. W obu wypadkach odsetek wykonanych kontaktów to 5/8 = 62,5%. Nie można jednak uznać, że jakość organizacji jest identyczna. W A odwołanie dwóch spotkań odpowiada wyrażonemu wyborowi, w B nie wiemy, co stanowi przyczynę braku potwierdzenia. Uczestnik odróżnia przypadek uszanowanej decyzji od potencjalnego problemu dostępności.
+
+| Pole kontroli | Model A | Model B |
+|---|---|---|
+| Wykonane | 5 | 5 |
+| Potwierdzony kolejny kontakt | 1 | Nie ustalono |
+| Odwołane z wyboru osoby | 2 | Nie ustalono |
+| Bez wyjaśnienia | 0 | 3 |
+
+Zadanie końcowe: zaproponuj jedno działanie poprawiające jakość w modelu B, bez wymuszania kontaktu. Może to być sprawdzenie, czy prośby dotarły do właściwej osoby i czy wciąż są aktualne. Nie należy ponawiać ich automatycznie wbrew wyrażonej woli. Jeżeli uczestnik proponuje zwiększenie liczby spotkań kosztem wolności osoby, rozwiązanie wymaga zmiany. W realnej placówce dane do oceny jakości muszą pochodzić z autoryzowanych źródeł i powinny służyć określonemu zadaniu.
+
+### 12.1. Sprawdzenie zrozumienia i rozmowa po zajęciach
+
+Wróć do zapisanej mapy H5P i przy każdej z czterech kategorii wskaż pytanie, które zapobiega błędnemu przejściu od prośby do domniemanego rezultatu. Pytanie pierwsze dotyczy potrzeby nazwanej przez osobę, drugie aktualnej zgody, trzecie właściwego adresata, czwarte rzeczywistego stanu realizacji. Gdy ktoś informuje, że wsparcie nie przyniosło odczuwanej ulgi, nie jest to podstawa do oceny jego wiary ani do zmiany farmakoterapii. Można wysłuchać i pomóc zorganizować odpowiednią dalszą konsultację.
+
+Każdy uczestnik sporządza krótką kartę z trzema faktami i jedną niewiadomą. Prowadzący sprawdza poprawność języka i weryfikowalność faktów. Przy rozbieżności ocen prosimy o wskazanie konkretnego fragmentu; brak osobistej deklaracji religijnej nigdy nie obniża wyniku. Nie przeprowadzamy rzeczywistej oceny psychicznej, nie interpretujemy doznań jako zjawisk nadprzyrodzonych ani nie prowadzimy obrzędów. Wszelkie rzeczywiste objawy alarmowe wymagają właściwej pomocy niezależnie od planu wsparcia. Uczestnik wskazuje też, kto według uzgodnionej procedury odpowiada za zmianę terminu, kto może sprawdzić jej realizację oraz kiedy przy braku potwierdzenia niezbędny jest dalszy kontakt. Chodzi o ograniczenie pozostawiania osoby bez uzgodnionej pomocy, a nie o wykonywanie czynności poza jej wolą.
+
 ## Bibliografia
 
 1. Catechismus Catholicae Ecclesiae. 1500–1510. [Watykan](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html).
@@ -130,5 +172,7 @@ W fikcyjnym rejestrze 12 próśb, dziewięć przekazano właściwej osobie, a sz
 5. Rzecznik Praw Pacjenta. Prawo pacjenta do opieki duszpasterskiej. [Gov.pl](https://www.gov.pl/web/rpp/prawo-pacjenta-do-opieki-duszpasterskiej).
 
 6. Rzecznik Praw Pacjenta. [Prawo do opieki duszpasterskiej – organizacja, dyskrecja i bezpieczeństwo](https://www.gov.pl/web/rpp/prawo-do-opieki-duszpasterskiej), PL, odczyt 26.12.2026.
+
+7. NICE. [Care of dying adults in the last days of life, QS144 – individualised care](https://www.nice.org.uk/guidance/QS144/chapter/Quality-statement-2-Individualised-care), EN, kontekst brytyjski. Dostęp 26.12.2026. WHO [3] oraz RPP [5,6] ponownie sprawdzono 26.12.2026.
 
 Źródła sprawdzono 24.12.2026; źródła 2–5 oraz art. 36–38 tekstu jednolitego ponownie odczytano 26.12.2026. Pełny stan prawny wymaga weryfikacji przed wdrożeniem. Recenzja i próba importu Moodle pozostają otwarte.
