@@ -950,6 +950,32 @@ Wzorzec ubytku pola widzenia może sugerować poziom uszkodzenia:
 
 Są to wzorce orientacyjne. Rzeczywisty ubytek zależy od dokładnego położenia i rozległości zmiany.
 
+
+#### 13.4.1. Stacja interpretacji schematów pola widzenia
+
+**Cel:** rozróżnić lewą i prawą połowę przestrzeni widzianej przez pacjenta od lewego i prawego oka, a następnie prześledzić przebieg informacji w modelu neuroanatomicznym. Praca odbywa się na fikcyjnych zapisach i rycinach, bez badania uczestników, bez zasłaniania oczu osobie poruszającej się i bez wykonywania prób mogących narazić ją na upadek. Schemat nie zastępuje perymetrii ani oceny okulistycznej i neurologicznej.
+
+Otwórz [OpenStax, Anatomy and Physiology 2e, 14.2 Central Processing](https://openstax.org/books/anatomy-and-physiology-2e/pages/14-2-central-processing) (angielski; część dotycząca drogi wzrokowej, rycina rozdzielania informacji w skrzyżowaniu). Następnie porównaj [Nooij i wsp., Optic pathway, 2015](https://commons.wikimedia.org/wiki/File:Optic_pathway.png), rycinę z publikacji naukowej dotyczącą promienistości wzrokowej, CC BY 4.0 według karty pliku, sprawdzoną 26.12.2026. **Opis alternatywny:** schemat ukazuje dwa nerwy wzrokowe, częściowe skrzyżowanie włókien, położenie ciał kolankowatych bocznych i przebieg promienistości do kory potylicznej. Numery zostały objaśnione na stronie źródła. Rycina jest odsyłaczem, nie kopią w repozytorium.
+
+Na kartce opisz dwa prostokąty jako pole lewego i prawego oka. W każdym podpisz lewą oraz prawą połowę **z perspektywy badanej osoby**. Nie utożsamiaj strony ekranu z oznaczeniem strony pacjenta. Przyjmij fikcyjne symetryczne pola, w których znak X reprezentuje ubytek, a znak O zachowane pole. Są to symbole dydaktyczne, nie pomiar ostrości ani perymetria.
+
+| Karta | Lewe oko (L / P) | Prawe oko (L / P) | Interpretacja orientacyjna |
+|---|---|---|---|
+| A | X / X | O / O | Jednooczny ubytek; rozważ poziom przed skrzyżowaniem po lewej |
+| B | O / X | O / X | Prawostronny ubytek jednoimienny; lewa droga za skrzyżowaniem |
+| C | X / O | X / O | Lewostronny ubytek jednoimienny; prawa droga za skrzyżowaniem |
+| D | X / O | O / X | Ubytek dwuskroniowy; rozważ skrzyżowanie |
+| E | O / O | O / O | Brak ubytku w tym modelu, nie wyklucza choroby |
+| F | ? / O | X / O | Niepełny zapis; nie rozstrzygaj, czy ubytek jest jednoimienny |
+
+**Klucz rozumowania:** dla karty B połącz prawą połowę przestrzeni obu oczu z lewym pasmem wzrokowym i dalszą lewostronną drogą. W przypadku D włókna z nosowych połówek siatkówek prowadzą informację z pól skroniowych i krzyżują się. Karta A nie odróżnia jednoznacznie choroby siatkówki od uszkodzenia nerwu. Brak danych w karcie F nie może zostać przepisany jako prawidłowy wynik.
+
+W drugim etapie przyjrzyj się dwóm dodatkowym fikcyjnym opisom: „osoba pomija potrawy po lewej stronie talerza” oraz „osoba zgłasza zniknięcie lewej połowy świata widzianego obojgiem oczu”. Pierwszy opis wskazuje na ograniczenie wykonania czynności, ale sam nie rozstrzyga o ubytku pola czy zaburzeniu uwagi przestrzennej. Drugi wymaga wyjaśnienia, czy chodzi o pole obu oczu, czy dolegliwość jednego oka. Zaburzenia te mogą współistnieć. Zapisz obserwację bez nadawania jej pozoru rozpoznania.
+
+Na zakończenie przygotuj krótkie przekazanie informacji z określeniem początku dolegliwości, strony w perspektywie pacjenta, rodzaju objawu, danych nieznanych i pilności. Nagłe lub przemijające zaburzenie widzenia może oznaczać pilny stan neurologiczny albo okulistyczny. Nie odkładaj pomocy dla wykonania kolejnych prób. W razie podejrzenia udaru w Polsce obowiązuje wezwanie pomocy pod numerem 112 lub 999; zob. [Pacjent.gov.pl — Udar? Reaguj szybko](https://pacjent.gov.pl/aktualnosc/udar-reaguj-szybko).
+
+**Samoocena:** przypisz po jednym punkcie za poprawną stronę w sześciu kartach, zaś w F punkt przyznaj za powstrzymanie się od rozstrzygnięcia. Sprawdź również, czy nie utożsamiono wniosku lokalizacyjnego z rozpoznaniem etiologicznym. Wynik sześciu punktów oznacza poprawne rozwiązanie tego ćwiczenia, nie ocenę kompetencji klinicznej.
+
 ### 13.5. Układ słuchowy i przedsionkowy
 
 Droga słuchowa rozpoczyna się w komórkach rzęsatych ślimaka, a następnie biegnie przez nerw ślimakowy, jądra ślimakowe, liczne połączenia pniowe, wzgórek dolny, ciało kolankowate przyśrodkowe i korę słuchową. Ze względu na obustronne połączenia pniowe uszkodzenia powyżej jąder ślimakowych rzadziej powodują całkowitą jednostronną głuchotę niż uszkodzenie obwodowe.
