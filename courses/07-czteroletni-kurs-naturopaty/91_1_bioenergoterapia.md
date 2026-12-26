@@ -96,6 +96,64 @@ W każdym przypadku uczestnik zapisuje jedno pytanie do pełnego tekstu publikac
 [WHO global research priorities and agenda for TCIM 2025–2034](https://www.who.int/publications/i/item/9789240124738) [6] przedstawia ramy priorytetów badań i bezpiecznej, opartej na dowodach integracji. Nie jest listą potwierdzonych metod leczenia. Student odróżnia publikację o planowanym badaniu od publikacji o jego wyniku, a wynik od późniejszej oceny całokształtu dowodów. Prowadzący sprawdza poprawność atrybucji. Sformułowanie „WHO potwierdziło działanie energii” zastępujemy zdaniem o rzeczywistym celu źródła: organizacji badań, bezpieczeństwie i ocenie dowodów. Nie używamy samej nazwy instytucji jako argumentu marketingowego.
 
 
+## 8. Pracownia E — plan badania, wynik i liczba analizowanych osób
+
+W [CONSORT 2025, poz. 14: Outcomes](https://www.consort-spirit.org/item14-outcomes) [7] opisano znaczenie jednoznacznego określenia zmiennej pomiarowej, sposobu analizy, miary podsumowującej i terminu oceny. W [poz. 26: Numbers analysed](https://www.consort-spirit.org/item-26-numbers-analysed) [8] zwrócono uwagę na podawanie liczby osób z danymi w poszczególnych grupach i porównania między nimi. Są to standardy sprawozdawczości badań, nie gwarancja prawidłowej metodologii, nie świadectwo skuteczności bioenergoterapii i nie pozwolenie na organizowanie eksperymentu na uczestnikach kursu. W pracowni czytamy wyłącznie karty ze sztucznie skonstruowanymi danymi. Nie odtwarzamy procedur Reiki ani innych analizowanych działań, nie dobieramy uczestnikom terapii.
+
+Przykładowy fikcyjny dokument zawiera zdanie „uczestnicy odczuli poprawę samopoczucia”. Brakuje informacji o tym, co dokładnie zmierzono, w jakim terminie i jaką grupę porównawczą uwzględniono. Grupa studentów ma przygotować tabelę braków. Jeśli znajdzie w innym modelowym dokumencie wynik zgłaszany przez uczestnika, nie może automatycznie przypisać go innej skali ani innej populacji. W szczególności nie należy przekształcać zgłoszonego komfortu w stwierdzenie o leczeniu choroby lub poprawie dziedziny funkcjonowania, której nie zmierzono.
+
+| Pole | Modelowy wpis | Co trzeba sprawdzić |
+|---|---|---|
+| Zmienna | Samopoczucie według uczestników | Definicja zmiennej i użyte narzędzie. |
+| Miara | Nie podano | Czy chodzi o wynik końcowy, różnicę w czasie czy inne podsumowanie? |
+| Termin | Po zakończeniu obserwacji | Dokładny termin względem początku badania, bez dopisywania danych. |
+| Grupowanie | Dwie grupy | Sposób przydziału i charakter porównania. |
+| Numer populacji | W każdej grupie początkowo 25 | Ilu uczestników faktycznie zawiera analiza określonego wyniku? |
+| Niepewność | Nie podano | Jakie były informacje o zmienności i przedziale ufności? |
+
+Przygotuj jednozdaniowy komentarz: „Oceniono zgłaszane doświadczenie, jednak nie znamy pełnej definicji, terminu, kompletności danych ani właściwego porównania”. W kolejnym zdaniu wskaż, że nie potwierdzono żadnego postulowanego mechanizmu fizycznego ani skuteczności leczniczej. Nie żądaj samodzielnych demonstracji rzekomego pola. Jeżeli porównanie wymaga dostępu do pełnego tekstu, odnotuj to jako brak, nie jako negatywny ani pozytywny wynik badania.
+
+### 8.1. Rachunki — brak danych a mianownik
+
+W całkowicie fikcyjnej karcie, niezwiązanej z dwiema publikacjami z §3, przydzielono po 25 osób do A i B. Przy zakończeniu określonego okresu obserwacji w A dostępne są dane 20 osób, w B 22 osób. Wśród osób z danymi w A 12 zgłosiło modelowe zdarzenie, w B 11. Nie jest ono miarą wyleczenia ani wynikiem rzeczywistej interwencji.
+
+| Obliczenie | Wynik | Znaczenie |
+|---|---|---|
+| Dane dostępne w A | 20/25 = 80% | Brak danych pięciu osób. |
+| Dane dostępne w B | 22/25 = 88% | Brak danych trzech osób. |
+| Zdarzenie wśród dostępnych danych A | 12/20 = 60% | Nie dotyczy wszystkich przydzielonych bez dodatkowych założeń. |
+| Zdarzenie wśród dostępnych danych B | 11/22 = 50% | Inny mianownik niż w A. |
+| Różnica proporcji osób z danymi, które zgłosiły zdarzenie | 60% − 50% = 10 punktów procentowych | Nie jest bezwarunkowo oszacowaniem efektu leczenia. |
+
+[CONSORT 2025, poz. 21c](https://www.consort-spirit.org/item21c-missingdata) [9] dotyczy opisu sposobu postępowania z brakującymi danymi, przyjętych założeń oraz analiz wrażliwości. Nie można z dostępnych informacji ustalić, jakie wyniki miały osoby nieujęte w analizie. W prostym przykładzie arytmetycznym, jeżeli żadna z pięciu brakujących osób A nie miała zdarzenia, udział w całej grupie wyniósłby 12/25 = 48%; jeżeli wszystkie miały zdarzenie, wyniósłby 17/25 = 68%. Dla B odpowiednie skrajne warianty to 11/25 = 44% i 14/25 = 56%. Różnica skrajna może w tym modelu sięgać od 48% − 56% = −8 punktów procentowych do 68% − 44% = 24 punktów procentowych. Nie są to przedziały ufności. Nie są też rekomendowaną metodą uzupełniania danych klinicznych. Pokazują tylko, że przyjęta niewiadoma może zmieniać interpretację, nawet jeśli dostępne proporcje na pierwszy rzut oka wydają się korzystne. 
+
+Student wyjaśnia, dlaczego na podstawie tych kart nie wolno ogłaszać skuteczności praktyki, przewagi przyczynowej ani występowania hipotetycznego pola. Do oceny badania potrzebny byłby pełny projekt, sposób analizy, przedziały niepewności i analiza ryzyka błędu. Nie wolno wypełniać braków rzeczywistych badań dowolnymi wartościami, a już szczególnie kopiować powyższych fikcyjnych liczb do opisu cytowanych publikacji. 
+
+## 9. Pracownia F — precyzja i ryzyko wnioskowania ponad dane
+
+W modelowym raporcie obliczona różnica średnich wynosi −0,3 punktu. W pierwszej karcie jej hipotetyczny przedział ufności 95% obejmuje wartości od −1,1 do 0,5 punktu. W drugiej karcie ten sam wynik punktowy ma hipotetyczny przedział od −0,5 do −0,1. To wyłącznie przykładowe liczby, nie analizowane badania Reiki. Obie karty różnią się podanym zakresem niepewności, a w drugiej przedział nie obejmuje zera. Żaden wynik nie określa znaczenia dla konkretnej osoby bez informacji o skali, jakości projektu, wcześniejszym zdefiniowaniu ważnej zmiany i ograniczeniach interpretacji. Przedział ufności nie jest prawdopodobieństwem, że dana osoba odczuje korzyść. Odróżnij wielkość oszacowania od precyzji i od znaczenia klinicznego.
+
+| Karta | Modelowe twierdzenie | Odpowiedź dydaktyczna |
+|---|---|---|
+| CP1 | „Przedział nie obejmuje zera, więc każdy pacjent na pewno skorzysta”. | Wykluczenie zera w danym modelu nie potwierdza indywidualnej korzyści. |
+| CP2 | „Przedział obejmuje zero, więc udowodniono brak jakiegokolwiek efektu”. | Wynik nie rozstrzyga w ten sposób braku efektu; uwzględnij niepewność. |
+| CP3 | „Dwie publikacje opisują różne wskaźniki, ale można bezpośrednio uśrednić ich punkty”. | Ustal zgodność zmiennych i właściwą metodę syntezy. |
+| CP4 | „Wszystkie osoby, których nie oceniono, nie miały zdarzenia”. | Brak danych nie jest potwierdzonym brakiem zdarzenia. |
+| CP5 | „Nie stwierdzono zgłoszonych szkód, więc można zrezygnować z opieki medycznej”. | Brak zgłoszonych szkód nie uzasadnia zastąpienia leczenia. |
+| CP6 | „Niewielka modelowa różnica dowodzi przepływu postulowanej energii”. | Wynik nie mierzy postulowanego mechanizmu i go nie potwierdza. |
+
+W [CONSORT 2025, poz. 27: Harms](https://www.consort-spirit.org/item27-harms) [10] podkreślono potrzebę odpowiedniego raportowania szkód, mianowników i sposobów oceny. Ryzyko zawodowej niekompetencji, błędnej informacji i opóźniania właściwej opieki nie znika tylko dlatego, że w badaniu nie zapisano działań niepożądanych. [NCCIH, Reiki](https://www.nccih.nih.gov/health/reiki) [1] nie potwierdza skuteczności zdrowotnej tej praktyki ani istnienia postulowanego pola. W komunikacji z osobą należy respektować jej przekonania i doświadczenie, ale nie przedstawiać niepotwierdzonych działań jako leczenia.
+
+### 9.1. Porównanie informacji naukowej i przekazu promocyjnego
+
+Prowadzący przekazuje trzy fikcyjne zdania o identycznym modelowym wyniku: „Różnica średnich wynosi −0,3 punktu”; „Wykazano całkowitą eliminację choroby”; „Zaobserwowano niepewną różnicę w jednym wskaźniku”. Student ma wskazać, które zdanie opisuje liczbę, które bezpodstawnie zamienia ją w obietnicę, a które wymaga sprawdzenia konkretnego przedziału i kryterium klinicznego. Pierwsze zdanie zachowuje wartość punktową, ale bez pełnej metryki jest niekompletne. Drugie nie odpowiada zakresowi danych. Trzecie może być adekwatne, jeżeli źródło jasno określa wskaźnik i niepewność. Nie korzystamy z reklam rzeczywistych osób, nie nawiązujemy do ich historii zdrowotnych i nie powielamy niezweryfikowanych świadectw w celu wzmacniania przekazu.
+
+Zapisz w modelowej karcie cztery informacje, które należałoby odnaleźć w pełnym raporcie: plan głównego wyniku, definicję porównania, liczbę osób z danymi i oszacowanie niepewności. Następnie przygotuj odrębną rubrykę o szkodach i pośrednich konsekwencjach, takich jak ewentualne opóźnienie odpowiedniej diagnostyki lub zastąpienie zaleconej opieki. W przypadku braku danych zapisz „nie podano” i nie przedstawiaj tego jako potwierdzonego zdarzenia. W ćwiczeniu nie sugerujemy próbowania praktyki jako sprawdzianu skuteczności ani nie dokonujemy oceny stanu zdrowia uczestników.
+
+**Zadanie końcowe: komunikat z poszanowaniem osoby.** Modelowy rozmówca mówi, że szczególnie ważna jest dla niego spokojna obecność drugiego człowieka. Odpowiedź może uznać tę potrzebę bez potwierdzania postulowanego pola energii. Jeżeli rozmówca pyta o zastąpienie leczenia bioenergoterapią, należy jasno wskazać, że dowody tego nie uzasadniają, a pytanie o leczenie powinno być omówione z właściwym specjalistą. Nie wypytujemy o szczegóły jego choroby i nie obiecujemy skutku. W przypadku nagłych, ciężkich objawów należy zapewnić właściwą pilną pomoc.
+
+Oceniający sprawdza poprawność arytmetyki, rozróżnienie mianowników, zachowanie zakresu twierdzeń oraz odpowiedzialny sposób komunikowania niepewności. Jeżeli student przedstawia symboliczne przekonanie jako dowiedzioną wielkość fizyczną albo zaleca zaniechanie opieki, powinien otrzymać wyjaśnienie i nową kartę do opracowania. Prawidłowa odpowiedź nie musi zawierać rozstrzygnięcia całej teorii; może ograniczyć się do jednoznacznego wskazania jakości dostępnych dowodów i tego, czego one nie wykazują.
+
 ## Bibliografia
 
 1. NCCIH. [Reiki](https://www.nccih.nih.gov/health/reiki).
@@ -105,5 +163,10 @@ W każdym przypadku uczestnik zapisuje jedno pytanie do pełnego tekstu publikac
 5. NCCIH. [Are You Considering a Complementary Health Approach?](https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach).
 
 6. WHO. [Global research priorities and agenda for traditional, complementary and integrative medicine 2025–2034](https://www.who.int/publications/i/item/9789240124738), EN, dostęp 26.12.2026. Odsyłacz do źródła.
+
+7. CONSORT 2025. [Item 14: Outcomes](https://www.consort-spirit.org/item14-outcomes), EN.
+8. CONSORT 2025. [Item 26: Numbers analysed](https://www.consort-spirit.org/item-26-numbers-analysed), EN.
+9. CONSORT 2025. [Item 21c: Missing data](https://www.consort-spirit.org/item21c-missingdata), EN.
+10. CONSORT 2025. [Item 27: Harms](https://www.consort-spirit.org/item27-harms), EN.
 
 Źródła sprawdzone 24 i 26.12.2026. Materiał wymaga niezależnej recenzji, nie rekomenduje bioenergoterapii jako leczenia.
