@@ -102,6 +102,50 @@ W innym modelu z 20 planowanych kontaktów 15 potwierdzono, 12 faktycznie zreali
 
 Źródła [1], [2], [5], [6] i [8] sprawdzono ponownie 26.12.2026 w zakresie wskazanym w tekście. Publiczny dostęp do materiału nie jest potwierdzeniem zezwolenia na jego redystrybucję.
 
+## 9. Pracownia E: ciągłość opieki nad noworodkiem bez samodzielnej oceny klinicznej
+
+Opieka nad noworodkiem pozostaje odrębnym obszarem kompetencji zdrowotnych, nawet gdy część informacji jest przekazywana jednocześnie matce i rodzinie. Zespół może uwzględniać m.in. potrzeby opieki pediatrycznej, neonatologicznej i położniczej. [Oficjalny polski opis opieki okołoporodowej](https://pacjent.gov.pl/czym-jest-opieka-okoloporodowa) [9] pozwala przygotować mapę specjalistów, którzy posiadają kompetencje właściwe do poszczególnych problemów. Kursant organizuje kontakt i właściwe przekazanie informacji; nie wykonuje badania noworodka, nie przeprowadza oceny odruchów ani nie interpretuje pomiarów jako podstawy do leczenia.
+
+[NICE NG194, część 1.4](https://www.nice.org.uk/guidance/ng194/chapter/recommendations) [7] podkreśla potrzebę uważnego traktowania obaw rodziców, zmiany zachowania młodego niemowlęcia i odmowy karmienia. Pojedynczy objaw lub jego brak nie pozwala skutecznie wykluczyć poważnej choroby. Prowadzący wyjaśnia, że brak odnotowanej gorączki nie jest równoznaczny z wykluczeniem zakażenia. Informację przekazuje się wprost, nie pomniejszając troski opiekuna określeniami rodzaju „na pewno przesadzasz”.
+
+| Karta | Fikcyjna sytuacja zgłoszona przez opiekuna | Bezpieczne rozwiązanie w pracowni |
+|---|---|---|
+| K1 | Noworodek przestał jeść w dotychczasowy sposób i wydaje się znacznie mniej aktywny | Nie uspokajać automatycznie; zapewnić pilną ocenę medyczną. |
+| K2 | Opiekun zgłasza ciężką trudność oddychania lub brak kontaktu | Wezwać natychmiast pomoc 112/999, postępować zgodnie ze wskazaniami dyspozytora. |
+| K3 | Rodzice martwią się sposobem karmienia, nie podano nowych objawów alarmowych | Pomóc w uzyskaniu odpowiedniej konsultacji i zrozumieniu informacji; nie dobierać samodzielnie terapii. |
+| K4 | Informacja o temperaturze w raporcie nie jest potwierdzona | Nie wpisywać wartości prawidłowej; zgłosić niepokojące objawy i brak informacji. |
+| K5 | W dokumencie zapisano wizytę, ale opiekun nie otrzymał potwierdzenia terminu | Sprawdzić ścieżkę kontaktu, nie uznawać wpisu za wykonane świadczenie. |
+| K6 | Osoba z otoczenia proponuje metodę komplementarną zamiast konsultacji | Nie zastępować planu medycznego metodą niesprawdzoną ani nie opóźniać pomocy. |
+
+W K1 zadaniem jest wskazanie znaczenia zmiany zachowania opisanego przez opiekuna, nie określanie przyczyny. W K2 nie prowadzi się w ramach kursu odgrywania resuscytacji lub badania rzeczywistego dziecka. W K3 uczestnik podaje rodzaj zespołu, z którym warto się skontaktować, bez zmieniania zaleceń i bez oceny wyborów dotyczących sposobu karmienia.
+
+### 9.1. Krótka karta przekazania
+
+Prowadzący przydziela każdej grupie jedno fikcyjne zgłoszenie. Odpowiedź składa się z czterech elementów: kto zgłasza obawę, od kiedy występuje zmiana, czego dotyczy oraz jaka pomoc została podjęta lub czego jeszcze brakuje. W sytuacji nagłej nie odkładamy wezwania ratowników, aby przygotować idealną kartę. W Polsce numer 112 lub 999 służy do wezwania pomocy przy nagłym zagrożeniu zdrowia i życia [10]. Nie kontaktujemy się z rzeczywistymi służbami podczas szkolenia.
+
+Jeżeli osoba opisuje kilka objawów, student nie wybiera jednego jako ważnego wyłącznie dlatego, że pasuje do jego wiedzy. W modelu zapisuje pełne zgłoszenie wraz z jego źródłem i czasem, bez przypisywania opiekunowi diagnozy. Gdy ktoś mówi, że „dziecko zachowuje się zupełnie inaczej”, właściwym pytaniem jest, jaka zmiana została zauważona i od kiedy. Nie jest właściwe domyślanie się jej z pojedynczego pomiaru.
+
+## 10. Pracownia F: plan rzeczywistego wsparcia po wypisie
+
+WHO [8] wskazuje, że pozytywne doświadczenie opieki poporodowej obejmuje dostęp do spójnych informacji, wsparcia i świadczeń odpowiednich do potrzeb matki i dziecka. Jest to podstawa refleksji nad organizacją opieki, a nie nakaz, by każda rodzina korzystała z tego samego harmonogramu pomocy nieformalnej. Częstotliwość i zakres rzeczywistych kontaktów ustala właściwy personel zgodnie z kontekstem klinicznym i prawnym.
+
+| Obszar | Fikcyjna proponowana pomoc | Jak sprawdzić, czy jest użyteczna |
+|---|---|---|
+| Informacja | Jedna czytelna karta uzgodnionych kontaktów | Osoba potrafi wskazać właściwe miejsce uzyskania pomocy bez zgadywania. |
+| Odpoczynek | Uzgodnione wsparcie w codziennych obowiązkach | Osoba sama określa, które czynności chce delegować. |
+| Dostęp do wizyty | Pomoc w organizacji transportu lub terminu | Potwierdzono możliwość skorzystania z uzgodnionej formy kontaktu. |
+| Język i dostępność | Przejrzysta wersja informacji, potrzebna pomoc komunikacyjna | Zespół właściwie potwierdził znaczenie przekazanej informacji. |
+| Prywatność | Zgoda na obecność osób bliskich i zakres udostępniania | Nie przekazuje się danych na podstawie samego życzenia innej osoby. |
+| Wsparcie emocjonalne | Dobrowolna rozmowa i kontakt z odpowiednią pomocą | Osoba może przyjąć lub odrzucić propozycję bez konsekwencji dla szacunku. |
+
+W przykładowym planie zespół proponuje trzy formy pomocy. Dwie z nich osoba akceptuje, jedną odrzuca z powodu własnych potrzeb. Zadaniem kursanta nie jest osiągnięcie stuprocentowej akceptacji. Ma odnotować, że wybór został dokonany przez osobę i uzgodnić formę wsparcia, z której rzeczywiście będzie mogła skorzystać. W przypadku ponownego pogorszenia zdrowia nie czeka się na następne zaplanowane spotkanie.
+
+### 10.1. Ćwiczenie końcowe
+
+Przygotuj trzy kartki do wykorzystania w symulacji: kartę informacji organizacyjnej, kartę niejasności do konsultacji oraz kartę działania w sytuacji alarmowej. Każda powinna być czytelna, mieć określony cel, nie zawierać zbędnych danych i wskazywać granicę roli. Prowadzący wskaże po jednej zmianie danych w każdym scenariuszu, np. niepotwierdzony termin, odmowę udostępnienia informacji lub nagłe pogorszenie stanu. Uczestnik aktualizuje tylko te informacje, których dotyczy zmiana, a w sytuacji alarmowej najpierw zapewnia właściwą pomoc. Nie wykonuje się żadnego rzeczywistego badania, oceny klinicznej, zabiegu ani treningu na matce lub dziecku.
+
+W ocenie końcowej zastosuj po 0–2 punkty za kompletność uzgodnionej informacji, poszanowanie wolności decyzji, rozpoznanie własnych ograniczeń, właściwe reagowanie na nagłe zagrożenie i spójność przekazania. Punktacja nie dokłada automatycznie uprawnień do pracy z rodziną. Zaliczenie ćwiczenia jest wyłącznie dydaktyczne. Błąd krytyczny to opóźnienie pilnej pomocy, narzucenie metody zastępczej lub ujawnienie prywatnej informacji osoby bez odpowiedniej podstawy. Karty wymagają przeglądu położniczego i neonatologicznego. Uczestnik powinien umieć podać źródło swojej informacji, a nie tylko przywołać wcześniejsze doświadczenie lub niezweryfikowaną poradę internetową.
+
 ## Bibliografia
 
 1. Standard organizacyjny opieki okołoporodowej. Tekst jednolity, Dz.U. 2026 poz. 1140. https://eli.gov.pl/eli/DU/2026/1140
@@ -112,5 +156,8 @@ W innym modelu z 20 planowanych kontaktów 15 potwierdzono, 12 faktycznie zreali
 6. CDC. Urgent Maternal Warning Signs and Symptoms. https://www.cdc.gov/hearher/maternal-warning-signs/
 7. NICE. Postnatal care. NG194. https://www.nice.org.uk/guidance/ng194/chapter/recommendations
 8. WHO. Recommendations on maternal and newborn care for a positive postnatal experience. 2022. https://www.who.int/publications/i/item/9789240045989
+
+9. Pacjent.gov.pl. [Czym jest opieka okołoporodowa](https://pacjent.gov.pl/czym-jest-opieka-okoloporodowa), PL, dostęp 26.12.2026.
+10. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL, dostęp 26.12.2026. WHO [8] i NICE NG194 [7] ponownie zweryfikowano 26.12.2026.
 
 Status: opracowanie praktyczne do recenzji kliniczno-prawnej i próbnego importu Moodle.
