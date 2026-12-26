@@ -1,0 +1,71 @@
+::PULM_1_2_01::Co oznacza krawędź grafu w zadaniu {
+=Relację zdefiniowaną w legendzie#Znaczenie wynika z legendy
+~Każdorazowo przepływ krwi#Krawędź może oznaczać inną relację
+~Każdorazowo sąsiedztwo#Położenie nie jest koniecznie połączeniem
+}
+
+::PULM_1_2_02::W modelu D0 rozdziela się na D1 i D2. Które są rodzeństwem {
+=D1 i D2#Mają wspólnego bezpośredniego rodzica
+~D0 i D1#To rodzic i potomek
+~D0 i D2#To rodzic i potomek
+}
+
+::PULM_1_2_03::D3 ma rodzica D1 a D6 rodzica D4. Czy mają wspólnego bezpośredniego rodzica {
+=Nie#Rodzice są różni
+~Tak zawsze#Wspólny przodek to inna relacja
+~Tak jeśli są blisko#Położenie nie dowodzi rodzica
+}
+
+::PULM_1_2_04::Litera D8 widnieje bez krawędzi. Co wiadomo {
+=Jej relacja nie została wykazana#Brakuje zapisu połączenia
+~To potomek D7#Sąsiedztwo nie dowodzi połączenia
+~To korzeń modelu#Nie podano relacji
+}
+
+::PULM_1_2_05::P3 i N2 należą do obszaru A. Jaki fakt potwierdzono {
+=Wspólny obszar#Tabela opisuje lokalizację
+~Wspólną krawędź#Nie podano połączenia
+~Wspólnego rodzica#To dwie odrębne sieci
+}
+
+::PULM_1_2_06::G1 figuruje przy dwóch obszarach i ma unikalny identyfikator. Ile oznacza granic {
+=Jedną#Jeden obiekt występuje w dwóch relacjach
+~Dwie#Wpisy nie są obiektami
+~Trzy#Nie dodajemy obszarów do liczby granic
+}
+
+::PULM_1_2_07::Dwa koła o promieniu 3 u mają łączne pole {
+=18 pi u kwadrat#Dwa razy dziewięć pi
+~9 pi u kwadrat#To pole jednego koła
+~6 pi u kwadrat#Promień nie jest polem
+}
+
+::PULM_1_2_08::Cztery koła o promieniu 1 u i jedno koło o promieniu 2 u mają {
+=Taką samą sumę pól#Oba zestawy dają cztery pi
+~Taką samą liczbę kół#Liczby elementów są różne
+~Takie same promienie#Promienie są różne
+}
+
+::PULM_1_2_09::Czy suma pól płaskich kół wyznacza objętość w modelu bez długości {
+=Nie#Brakuje wymiaru przestrzennego
+~Tak zawsze#Pole i objętość są różne
+~Tak po zamianie jednostki#Przeliczenie nie tworzy brakującej geometrii
+}
+
+::PULM_1_2_10::A jest po lewej stronie W1 i po prawej W2 w dwóch widokach. Co zmieniono {
+=Położenie względem obrazu#Widok może zmienić stronę kartki
+~Tożsamość obiektu#Etykieta zachowuje tożsamość
+~Liczbę obiektów#Liczba obiektów nie zmieniła się
+}
+
+::PULM_1_2_11::M2 pokazuje trzy z czterech znanych obszarów. Jaki odsetek pełnej mapy pokazano {
+=75 procent#Trzy podzielone przez cztery
+~100 procent#To odsetek własnego kadru
+~25 procent#To udział niewidocznego obszaru
+}
+
+::PULM_1_2_12::Obszar poza kadrem M2 jest {
+=Niepokazany w tym obrazie#Kadrowanie ogranicza widok
+~Dowodem nieistnienia#Nie wynika z danych
+~Dowodem usunięcia#Nie wynika z danych
+}
