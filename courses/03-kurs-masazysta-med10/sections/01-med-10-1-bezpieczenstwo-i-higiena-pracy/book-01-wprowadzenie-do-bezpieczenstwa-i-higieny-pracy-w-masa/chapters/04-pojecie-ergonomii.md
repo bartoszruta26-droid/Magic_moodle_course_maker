@@ -75,6 +75,81 @@ Uczestnik projektuje bufor, którego wykorzystanie nie zależy od poświęcenia 
 
 [OSHA, Safe Patient Handling](https://www.osha.gov/healthcare/safe-patient-handling) opisuje znaczenie ograniczania ręcznego przenoszenia osób, odpowiednich urządzeń oraz szkolenia. Nie jest to podstawa prawna dla polskiego gabinetu ani instrukcja obsługi urządzenia. Dobór pomocy wymaga oceny osoby odpowiedzialnej, instrukcji producenta i przygotowania personelu. W razie nagłego pogorszenia stanu zdrowia klienta przerywamy zabieg i organizujemy właściwą pomoc zamiast kontynuować ćwiczenie.
 
+## Pracownia II — od obserwacji do weryfikacji poprawki
+
+Wprowadzenie nowego wyposażenia nie kończy oceny ergonomii. Aktualny przewodnik NIOSH dotyczący programów ergonomicznych [5–7] opisuje dobór środków ochrony i sprawdzanie ich skuteczności po wdrożeniu. Europejska Agencja Bezpieczeństwa i Zdrowia w Pracy [8] zwraca uwagę na współwystępowanie czynników biomechanicznych, organizacyjnych i psychospołecznych. W poniższych zadaniach nie stawiamy rozpoznań, nie przeprowadzamy pomiaru klinicznego i nie badamy reakcji pacjentów na zabieg. Uczymy się rozpoznać, czy zaproponowana zmiana rzeczywiście dotyczy wskazanego zagrożenia oraz czy nie zwiększa innego.
+
+### Stanowisko D. Mapa tras i czynności: obciążenie nie wynika wyłącznie z techniki masażu
+
+Prowadzący przygotowuje plan fikcyjnego gabinetu z dwoma miejscami pobierania materiałów, jednym miejscem odkładania użytych ręczników oraz obszarem, w którym stół można obsługiwać z obu stron. Uczestnicy oznaczają kolorami trzy rodzaje ruchów: zbędne przejścia, sięganie po wyposażenie i czynności związane z przygotowaniem oraz sprzątaniem. Papierowy schemat jest równoważny obserwacji pustego stanowiska. Nie przenosimy osób i nie wykonujemy powtarzalnych ruchów do zmęczenia.
+
+Na karcie znajdują się dwa warianty organizacji materiałów. W wariancie A w czasie przygotowania jednej wizyty zanotowano sześć przejść po przedmioty, każde o długości około czterech metrów. W wariancie B po przeniesieniu zapasów do dostępnego miejsca w czystej strefie odnotowano trzy przejścia po dwa metry. Przy tych samych założeniach suma tras zmniejszyła się z 24 do 6 metrów, czyli o 18 metrów (75%). W obu przypadkach liczono wyłącznie przejścia zdefiniowane na karcie, a nie cały ruch osoby wykonującej pracę. Nie ma podstaw do twierdzenia, że o tyle samo zmalało ryzyko urazu. To wskaźnik wybranego problemu organizacyjnego.
+
+| Co opisuje obserwator | Co pozostaje do sprawdzenia |
+|---|---|
+| Po zmianie półki zmalała liczba przejść. | Czy nie pojawiło się częstsze niewygodne sięganie przy nowym jej położeniu? |
+| Materiały czyste znajdują się bliżej stołu. | Czy zachowano właściwe oddzielenie materiałów użytych oraz możliwość sprzątania? |
+| Wykorzystano wolną przestrzeń obok stołu. | Czy przestrzeń naprawdę była wolna, czy potrzebna do przejścia i dostępu osoby korzystającej z usługi? |
+| Pracownik ma mniej czynności przygotowawczych. | Czy nie przeniesiono ich na innego pracownika lub na późniejszą nieujętą część dnia? |
+
+W arkuszu określ początek i koniec każdego liczonego przejścia, dzięki czemu drugi uczestnik może sprawdzić, czy faktycznie porównano ten sam zakres pracy. W realnej placówce warunki obserwacji należy ustalić z osobą odpowiedzialną. Nie filmujemy klientów ani współpracowników bez właściwego uprawnienia. Na potrzeby kursu nie gromadzimy danych zdjęciowych ani nagrań rzeczywistej pracy.
+
+### Stanowisko E. Bilans różnych obciążeń w ciągu dnia
+
+W poradniku NIOSH środki techniczne i organizacyjne mają odzwierciedlać rzeczywiste czynniki ryzyka. Doba, podczas której całkowita liczba minut pracy pozostaje taka sama, może zawierać różne okresy obciążenia dłoni, obręczy barkowej, pleców i wzroku. W poniższej symulacji każda sesja ma ten sam czas, lecz odmienną liczbę minut czynności zaklasyfikowanych przez prowadzącego jako obciążające ręce. Kategorie są wyłącznie fikcyjne; nie są progami szkodliwości ani gotowym algorytmem oceny ryzyka zawodowego.
+
+| Sesja | Minuty czynności zaklasyfikowanych w modelu jako obciążające ręce | Inne minuty sesji |
+|---|---:|---:|
+| 1 | 35 | 25 |
+| 2 | 40 | 20 |
+| 3 | 30 | 30 |
+| 4 | 15 | 45 |
+| 5 | 40 | 20 |
+| 6 | 20 | 40 |
+| Razem | 180 | 180 |
+
+Łącznie w sześciu sesjach model zawiera 360 minut, w tym 180 minut wyróżnionej kategorii, czyli 50%. Jeżeli w grafik wpisano dodatkowo 60 minut przygotowania i sprzątania, wówczas całkowity czas objęty modelem wyniesie 420 minut. Nie wiadomo, czy towarzyszące czynności obciążają ręce. Jeżeli wszystkie 60 minut zawiera zadania z tą samą kategorią obciążenia, otrzymujemy 240/420, czyli około 57,1%. Jeśli żadna minuta nie została do niej zaklasyfikowana, otrzymujemy 180/420, czyli około 42,9%. Nie wpisujemy jednego wyniku bez danych o charakterze pracy.
+
+Uczestnik proponuje zmianę kolejności zadań, zachowując możliwość odmowy lub zakończenia usługi przy pogorszeniu stanu zdrowia. Prowadzący pyta, czy plan jest realny dla osoby, która nie ma regulowanego wyposażenia lub ma ograniczoną dostępność stanowiska. W takiej sytuacji sama zmiana kolejności może nie rozwiązać problemu technicznego. Uzasadnienie powinno wskazywać konkretny środek ochronny, a nie nakaz „pracuj ostrożnie”. Zmianę organizacji i wyposażenia traktujemy jako hipotezę wymagającą kontroli, nie gwarancję profilaktyki.
+
+### Stanowisko F. Ocena skutków zmiany: co zniknęło, co pozostało?
+
+W symulacji osoba odpowiedzialna otrzymuje sześć raportów. W każdym musi nazwać problem, działanie i dowód jego skuteczności lub brak takiego dowodu. Zadanie nie wymaga odgrywania niebezpiecznych czynności.
+
+| Karta | Zapis po zmianie | Wniosek praktyczny |
+|---|---|---|
+| F1 | Dostarczono nowe wyposażenie, ale nie jest ono jeszcze dopuszczone do użytkowania. | Zapis dostawy nie jest potwierdzeniem bezpiecznego użytkowania; stosować właściwe procedury i instrukcję. |
+| F2 | Usunięto zabierający miejsce stolik, a dostęp do strefy obsługi stał się szerszy. | Można odnotować poprawę dostępu na pustym stanowisku; sprawdzić dalszą organizację bez utraty higieny. |
+| F3 | W planie dodano przerwy, ale pracownik w tym czasie uzupełnia dokumentację bez możliwości odpoczynku. | Nie liczyć każdej przerwy zapisanej w grafiku jako faktycznego wypoczynku od danego obciążenia. |
+| F4 | Pracownik zgłasza narastające dolegliwości mimo zmian. | Nie zwiększać obciążenia w celu sprawdzenia efektu. Nazwać potrzebę dalszej oceny i odpowiedniej pomocy. |
+| F5 | Zmniejszono liczbę zbędnych przejść, ale droga ewakuacji została ograniczona. | Nowe zagrożenie ma pierwszeństwo. Nie uznawać zmiany za bezpieczną tylko na podstawie krótszego czasu pracy. |
+| F6 | Zmieniono organizację gabinetu bez konsultacji z osobą, która wykonuje czynności. | Uzupełnić informacje o realnych warunkach i sprawdzić, czy rozwiązanie jest użyteczne oraz dostępne. |
+
+#### Procedura dokumentacyjna w pracowni
+
+```mermaid
+flowchart TD
+ A["Opisz zadanie i zagrożenie"] --> B["Dobierz środek ograniczający narażenie"]
+ B --> C["Sprawdź możliwość bezpiecznego zastosowania"]
+ C --> D{"Czy rozpoznano nowe ryzyko?"}
+ D -->|Tak| E["Wstrzymaj wadliwe rozwiązanie i skoryguj"]
+ D -->|Nie| F["Zapisz obserwację i ograniczenia"]
+ E --> B
+ F --> G["Zaplanuj ponowną ocenę"]
+```
+
+**Opis alternatywny:** rozpoczynamy od zadania i wskazanego zagrożenia. Sprawdzamy proponowany środek bez ryzykownego odtwarzania pracy. Gdy pojawia się nowe zagrożenie, zmiana wymaga korekty. Jeśli dotychczasowe dane nie wykazują nowego problemu, zapisujemy zakres obserwacji i plan dalszego sprawdzenia. Brak danych nie jest równoznaczny z pewnością bezpieczeństwa.
+
+Przydatny jest [materiał NIOSH o hierarchii środków ograniczających narażenie](https://www.cdc.gov/niosh/hierarchy-of-controls/about/) [7]. Na stronie przedstawiono graficznie kolejność rozważania działań. Uczestnik odszukuje ograniczanie zagrożenia u źródła i przykłady zmian technicznych, a następnie przypisuje do nich jedną kartę F. Własny diagram powyżej nie kopiuje grafiki wydawcy; uwzględnia etap kontroli nowych zagrożeń. Opcjonalnie korzysta się z polskojęzycznego opracowania EU-OSHA [8], nie przenosząc bez sprawdzenia porad z innych branż do gabinetu masażu.
+
+#### Karta ponownej obserwacji
+
+W fikcyjnym rejestrze poprawki wpisz cztery daty: zauważenia problemu, zgłoszenia, wykonania zmiany oraz następnej oceny. Nie twórz daty wykonania tylko dlatego, że zakupiono wyposażenie. Zapis „zaplanowano” różni się od „wykonano”, a oba od „skuteczność potwierdzono”. Dla F2 można wpisać informację, że dostęp oceniono wyłącznie na pustym stanowisku. Dla F3 zaznacz, że harmonogram przerw przygotowano, lecz ich realizacja nie jest jeszcze potwierdzona. Obserwator dopisuje nazwę roli odpowiedzialnej za dalsze działanie, bez danych osobowych.
+
+Uczestnik ma również zaprojektować pomiar kontrolny, którego zakres nie rozszerza się po uzyskaniu korzystnego wyniku. Jeżeli w pierwszej obserwacji policzono tylko trasę przygotowania stołu, w drugiej nie dodajemy do mianownika całej wizyty. Jeżeli warunki zmiany stanowiska są różne, należy to zaznaczyć i nie przypisywać każdej różnicy samemu wyposażeniu. Prowadzący sprawdza, czy arkusz zawiera również miejsce na pogorszenie i działania korygujące. To narzędzie nauki dokumentacji, nie formalny protokół oceny ryzyka.
+
+**Ocena końcowa pracowni:** uczestnik oddaje dwa rachunki z zachowaną jednostką i mianownikiem, mapę jednej czynności oraz kartę jednej poprawki. Prowadzący sprawdza poprawność danych, wskazanie ograniczeń i jakość dokumentacji. Przypisuje po jednym punkcie za każde z czterech kryteriów: poprawne obliczenia, porównywalność obserwacji, wybór środka adekwatnego do zagrożenia, uwzględnienie nowych zagrożeń. Bezwarunkowym wymogiem jest ochrona osób i unikanie symulacji obciążeniowych na człowieku. Wynik nie świadczy o kwalifikacji zawodowej ani bezpieczności rzeczywistego stanowiska.
+
 ## Najczęstsze błędy początkujących
 
 - Traktowanie wysokości stołu ustalonej dla jednej osoby jako ustawienia uniwersalnego.
@@ -107,6 +182,11 @@ Uczestnik projektuje bufor, którego wykorzystanie nie zależy od poświęcenia 
 2. OSHA. Ergonomics oraz Healthcare – Safe Patient Handling (EN, § Istota i scenariusze).
 3. NIOSH. Revised Lifting Equation, fig. 5 (PD); Practical Demonstrations of Ergonomic Principles (PD; EN; linki w stacjach B/C).
 4. EU-OSHA. Napo ponownie zwalcza zaburzenia układu mięśniowo-szkieletowego (PL; publiczny link). Źródła zweryfikowano 26.12.2026.
+
+5. NIOSH. [Elements of Ergonomics Programs](https://www.cdc.gov/niosh/ergonomics/ergo-programs/index.html), EN, aktualizacja 28 X 2026; przewodnik programów ergonomicznych.
+6. NIOSH. [Step 4: Implement Your Ergonomic Program](https://www.cdc.gov/niosh/ergonomics/ergo-programs/implement.html) oraz [Step 5: Evaluate Your Ergonomic Program](https://www.cdc.gov/niosh/ergonomics/ergo-programs/evaluate.html), EN.
+7. NIOSH. [Hierarchy of Controls](https://www.cdc.gov/niosh/hierarchy-of-controls/about/), EN, odsyłacz do schematu wydawcy; grafiki nie kopiowano.
+8. EU-OSHA. [Zaburzenia układu mięśniowo-szkieletowego](https://osha.europa.eu/pl/themes/musculoskeletal-disorders), PL. Źródła 5–8 sprawdzono 26.12.2026.
 
 ---
 
