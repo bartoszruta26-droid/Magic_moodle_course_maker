@@ -1,0 +1,71 @@
+::PULM_12_08_01::Ile dokumentów znajduje się w pracowni A {
+=5#D1 do D5.
+~18#To liczba wystąpień żetonów.
+~7#To liczba unikalnych żetonów.
+}
+
+::PULM_12_08_02::Ile wystąpień żetonów ma archiwum D1 do D5 {
+=18#Suma 4 plus 4 plus 4 plus 3 plus 3.
+~11#Tyle jest po oddzieleniu D2 i D5.
+~7#To liczebność unii.
+}
+
+::PULM_12_08_03::Ile unikalnych żetonów zawiera unia D1 do D5 {
+=7#Od a do g.
+~18#To liczba wystąpień.
+~5#To liczba dokumentów.
+}
+
+::PULM_12_08_04::Część wspólna D1 i D3 {
+=c i d#Występują w obu zestawach.
+~e i f#To część wspólna D3 i D4.
+~a i b#Są tylko w D1 i kopii.
+}
+
+::PULM_12_08_05::Czego nie dowodzi pośrednie połączenie D1 i D4 przez D3 {
+=Wspólnego żetonu D1 i D4#Połączenie przez inny zbiór nie oznacza przecięcia wszystkich.
+~Istnienia relacji pośredniej#Relację pośrednią opisano.
+~Istnienia D3#D3 znajduje się w tabeli.
+}
+
+::PULM_12_08_06::Liczebność unii E1 i E2 przy trzech potwierdzonych zgodnościach {
+=6 do 7#Czwarta zgodność jest nierozstrzygnięta.
+~10#Pominięto wspólną część.
+~4 do 6#Unia nie może być mniejsza od większego zbioru.
+}
+
+::PULM_12_08_07::Liczebność unii E1 i E2 bez wiedzy o zgodnościach i przy uniwersum ośmiu {
+=6 do 8#Uniwersum ogranicza maksimum.
+~6 do 10#To zakres bez ograniczenia uniwersum.
+~8 do 10#Nie uwzględnia możliwego pokrycia.
+}
+
+::PULM_12_08_08::Ile plusów ma V1 {
+=2#A i E.
+~4#To liczba w V2.
+~6#To pełny zbiór.
+}
+
+::PULM_12_08_09::Ile plusów ma V2 {
+=4#A, B, D i E.
+~2#To liczba w V1.
+~5#To liczba rozstrzygniętych pól V2.
+}
+
+::PULM_12_08_10::Co wyjaśnia odmienny status B w V1 i V2 {
+=Zmiana definicji#Pytania dotyczą innych pól.
+~Zmiana żetonu#Dane żetonu są stałe.
+~Zmiana stanu zdrowia#Model nie opisuje zdrowia.
+}
+
+::PULM_12_08_11::Czy V2 plus pozwala zawsze odtworzyć V1 {
+=Nie#A i B mają ten sam V2 i odmienny V1.
+~Tak#Wystarczy kontrprzykład A i B.
+~Tylko w późniejszym dokumencie#Data nie zastępuje znajomości pola.
+}
+
+::PULM_12_08_12::Jak zachować poprzednią wersję dokumentu {
+=Jawny ślad wersji i relacji#Umożliwia odtworzenie korekty.
+~Usunąć ją bez zapisu#Traci się ślad decyzji.
+~Liczyć jako nowe badanie#Wersja nie dowodzi niezależności.
+}
