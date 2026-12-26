@@ -1438,3 +1438,25 @@ Szczególną wartość ma rozpoznawanie wzorców napadowych, nawrotowych, fluktu
 Najważniejszym zadaniem osoby prowadzącej wywiad jest zachowanie dokładności bez pozornej pewności. Należy zapisywać to, co wiadomo, wskazywać źródło informacji i ujawniać to, czego nie udało się ustalić. W stanach nagłych pierwszeństwo ma bezpieczeństwo pacjenta i szybkie uruchomienie pomocy.
 
 Rzetelna chronologia służy prawdzie klinicznej. Uważne wysłuchanie pacjenta, sprawiedliwe traktowanie jego relacji, szacunek dla ograniczeń komunikacyjnych i odpowiedzialne przekazanie informacji są częścią dobrej praktyki medycznej. Właściwie zebrana oś czasu może pomóc zespołowi szybciej rozpoznać zagrożenie, uniknąć błędnych założeń i wybrać dalsze postępowanie adekwatne do rzeczywistego stanu człowieka.
+
+
+## 28. Pracownia uzupełniająca – chronologia przy niejednorodnych danych
+
+Poniższe karty są fikcyjną analizą dokumentacji, nie symulacją leczenia. W podejrzeniu udaru pilne wezwanie pomocy ma pierwszeństwo przed kompletowaniem historii. W [NICE NG128](https://www.nice.org.uk/guidance/ng128/chapter/Recommendations) (poz. 2) uwzględniono odrębne przypadki nieznanego początku, w tym objawy odkryte po przebudzeniu. Aktualne informacje edukacyjne [American Stroke Association, wytyczne 2026](https://www.stroke.org/en/about-stroke/types-of-stroke/ischemic-stroke-clots/ais-top-things-to-know) [15] podkreślają znaczenie ustalenia czasu dla zespołu medycznego. Nie stosujemy tutaj progów kwalifikacji do leczenia ani nie oceniamy na ich podstawie możliwości skutecznej pomocy.
+
+### Niejednoznaczność źródła i daty
+
+| Karta | Fikcyjne dane | Zapis modelowy |
+|---|---|---|
+| T1 | Stan wyjściowy potwierdzony 22:30; nowe objawy zauważono nazajutrz o 06:20. | Ostatni potwierdzony stan 22:30 poprzedniej doby; odkrycie 06:20 następnej. Początek nieznany. |
+| T2 | Nieustalony autor wiadomości wysłanej o 05:55. | Metadane nie potwierdzają stanu neurologicznego osoby. |
+| T3 | Świadek podał „około siódmej”, dokumentacja wskazuje 07:04 jako czas rejestracji. | Zachować przybliżony czas obserwacji i odrębny czas rejestracji. |
+| T4 | Opiekun zgłasza dawną asymetrię, a dziś nową trudność w mowie. | Oddzielić stan wyjściowy od zgłaszanego nowego objawu; pilna pomoc. |
+| T5 | Dwa formularze używają odmiennych dat przy tej samej godzinie. | Zachować oba źródła, określić niespójność; nie uśredniać dat. |
+| T6 | Czas połączenia 09:12, nieznany moment początku, objawy już ustąpiły. | Nie utożsamiać czasu połączenia z początkiem; nie rezygnować z pilnej oceny. |
+
+Oblicz nominalną odległość między punktami T1: od 22:30 do północy upływa 1 godzina 30 minut, od północy do 06:20 kolejne 6 godzin 20 minut, razem 7 godzin 50 minut. Rachunek zakłada tę samą strefę czasową i brak zmiany czasu urzędowego. Nie jest to czas trwania objawu ani wskazanie do konkretnego leczenia. W przypadku zmiany strefy lub czasu należy zachować datę i informację o przesunięciu UTC, bez zgadywania. W realnej sytuacji zgłoszenia zagrożenia nie wykonuj obliczeń kosztem wezwania pomocy.
+
+[H5P: oś czasu i niepewność](h5p/02_03_os_czasu.h5p) (640056 B): cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF (4 klatki, 3,2 s, bez zapętlenia), trzy decyzje z objaśnieniami. Alternatywa tekstowa: potwierdź stan wyjściowy i źródło, oddziel odkrycie objawu od jego początku, uruchom pilną pomoc przy objawach alarmowych, przekaż jawnie nieustalone dane. Strukturę pakietu content-only sprawdzono; zgodność z lokalnymi bibliotekami, renderowanie i import do Moodle nie były testowane. Materiał do recenzji klinicznej.
+
+15. American Stroke Association. [Top 10 Things to Know from the 2026 Acute Ischemic Stroke Guideline](https://www.stroke.org/en/about-stroke/types-of-stroke/ischemic-stroke-clots/ais-top-things-to-know), EN, 2026. Odsyłacz sprawdzono 26.12.2026; publiczny dostęp nie jest potwierdzeniem otwartej licencji.
