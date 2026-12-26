@@ -285,6 +285,21 @@ Na [karcie peptydu C i glikemii (CSV)](materialy/8_10_karta_peptydu_c_i_glikemii
 
 W [karcie Tg i TgAb (CSV)](materialy/8_10_karta_tyreoglobuliny_i_przeciwcial.csv) ustal dla TG2, której informacji brakuje dla aktualnego pobrania, a dla TG3, co ogranicza porównanie. Ćwiczenie dotyczy przekazania dokumentacji po leczeniu zróżnicowanego raka tarczycy u dorosłych. Nie jest planem badań, nie obejmuje progów i nie powinno być automatycznie stosowane po innym leczeniu tarczycy.
 
+### 3.20. Audyt rozbieżności: aktualizacja ADA 2027
+
+W nowym wydaniu [ADA Standards of Care 2027, rozdział 6](https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic) omówiono zakłócenia i rozbieżności między A1C a innymi miarami glikemii. [Rozdział 7](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in) opisuje sytuacje, w których odczyt CGM może być niezgodny z glikemią krwi i konieczny jest dostęp do pomiaru glukometrem. Są to aktualne odsyłacze uzupełniające wydanie 2026 wymienione w poprzednich przykładach. Ćwiczenie nie wykorzystuje ich jako instrukcji decyzji o leczeniu.
+
+| Karta | Fikcyjna dokumentacja | Weryfikacja |
+| --- | --- | --- |
+| A1 | A1C i CGM opisują różne okresy obserwacji | Zapisz oba okresy; nie ogłaszaj zgodności lub niezgodności bez kontekstu. |
+| A2 | Przy zmianie sensora nastąpiła przerwa transmisji | Zapisz brakujące dane i zgłoś do oceny; nie interpoluj wyniku domyślnie. |
+| A3 | Rozbieżne A1C z dwóch metod | Ustal metodę, jednostkę, zakres i potencjalne zakłócenia z pracownią. |
+| A4 | W raporcie przyjęto GMI jako równoważne oznaczeniu laboratoryjnemu A1C | Oznacz odrębne pochodzenie wskaźników; nie zamieniaj ich w dokumentacji. |
+| A5 | Zgłoszona trudność z uzyskaniem leków, brak poprawy | Zachowaj neutralny opis dostępu i okresu bez przypisywania winy. |
+| A6 | Nagłe niepokojące objawy i rozbieżne odczyty | Właściwa pilna ocena, bez oczekiwania na warsztatowe ustalenie przyczyny. |
+
+[Interaktywny H5P – mapa pozornej oporności](h5p/08_10_mapa_pozornej_opornosci.h5p) łączy cztery klikalne pola, wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy decyzje z objaśnieniami. Alternatywa tekstowa: wynik, okres, metoda, kontekst. Student przygotowuje krótką notatkę do przekazania zespołowi, w której oddziela dane, braki i pytania, bez decyzji terapeutycznych. Pakiet content-only wymaga bibliotek z manifestu; test działania w Moodle pozostaje do wykonania. Źródła ADA 2027 odczytano 26.12.2026.
+
 ## 4. Źródła i granice zastosowania
 
 1. McEvoy JW, McCarthy CP, Bruno RM, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. Eur Heart J. 2024;45(38):3912–4018. [Część o nadciśnieniu opornym i pozornej oporności](https://academic.oup.com/eurheartj/article/45/38/3912/7741010). Wydanie EN, kontekst europejski; odczyt 6 XII 2026.
@@ -328,3 +343,5 @@ W [karcie Tg i TgAb (CSV)](materialy/8_10_karta_tyreoglobuliny_i_przeciwcial.csv
 
 **Do uzupełnienia:** kolejne przykłady endokrynologiczne, granice konsultacji i niezależna recenzja kliniczna. Nie testowano importu Moodle.
 21. Ringel MD, Sosa JA, Baloch Z, et al. 2025 American Thyroid Association Management Guidelines for Adult Patients with Differentiated Thyroid Cancer. Thyroid. 2025;35(8):841–985. [doi:10.1177/10507256251363120](https://pmc.ncbi.nlm.nih.gov/articles/PMC13090833/). Zalecenie 47 i omówienie metod Tg/TgAb, wydanie EN; odczyt 6 XII 2026. Przywołano porównywalność raportów, nie zalecenia leczenia.
+
+22. American Diabetes Association. Standards of Care in Diabetes—2027, rozdz. [6](https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic), [7](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in). Diabetes Care. 2027;50(Suppl 1). EN; odczyt 26.12.2026. Zakres: porównywalność miar glikemii i ograniczenia techniczne.
