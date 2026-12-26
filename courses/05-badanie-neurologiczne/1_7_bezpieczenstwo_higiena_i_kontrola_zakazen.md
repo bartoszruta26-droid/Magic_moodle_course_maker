@@ -927,6 +927,21 @@ Przykładowe wskaźniki:
 
 Wskaźniki należy interpretować ostrożnie. Mała liczba zgłoszeń ekspozycji nie zawsze oznacza wysoki poziom bezpieczeństwa; może również wskazywać na niedostateczne raportowanie.
 
+#### 18.4.A. Warsztat: właściwy mianownik audytu higieny rąk
+
+W podręczniku WHO dla obserwatorów higieny rąk (2009, rozdział III.5–III.7) rozróżnia się wskazanie do higieny, okazję do jej wykonania i rzeczywiście obserwowaną czynność. Kilka wskazań może wystąpić równocześnie, tworząc jedną okazję. Nie należy mnożyć mianownika przez liczbę powodów wykonania jednej czynności. To ćwiczenie na papierze, nie obserwacja rzeczywistych pacjentów.
+
+| Karta | Dane syntetyczne | Odpowiedź |
+|---|---|---|
+| HH1 | Dwa równoczesne wskazania, jedna zaobserwowana właściwa czynność | Jedna okazja, jedna czynność. |
+| HH2 | Dziesięć w pełni zaobserwowanych okazji, siedem czynności | 7/10 = 70%. |
+| HH3 | Druga sesja: cztery okazje, cztery czynności | 100% w małej próbie, nie pewność stałej zgodności. |
+| HH4 | Połączone sesje HH2 i HH3 | 11/14 ≈ 78,6%, nie średnia 85% z dwóch odsetków. |
+| HH5 | Obserwator nie widzi czynności z powodu zasłonięcia pola obserwacji | Odnotuj ograniczenie zgodnie z metodą audytu; nie dopisuj wykonania ani nie rozstrzygaj na podstawie domysłu. |
+| HH6 | W kolejnym miesiącu zgłoszono więcej ekspozycji | Nie przypisuj zmiany automatycznie pogorszeniu bezpieczeństwa; sprawdź sposób i kompletność zgłoszeń. |
+
+**Źródło i zadanie równoważne:** [WHO, Hand Hygiene Technical Reference Manual, EN, sekcje III.5–III.7](https://www.who.int/publications/i/item/9789241598606) oraz [WHO, materiał szkoleniowy dla koordynatora, slajd 127 (EN)](https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/infection-prevention-and-control/hand-hygiene/training/slides-for-hand-hygiene-coordinator.pdf#page=127). Opis tekstowy schematu: formularz wiąże wiele możliwych wskazań z jedną okazją i osobno oznacza wykonaną lub pominiętą czynność. Link, bez kopiowania grafiki. Wskaźnik zgodności obserwacyjnej nie mierzy sam w sobie jakości techniki, ilości środka, skuteczności dekontaminacji ani częstości zakażeń. Ocena uczestnika: prawidłowy mianownik, obliczenia oraz wskazanie ograniczenia obserwacji. Nie przypisuj osobom winy na podstawie niepełnych zapisów.
+
 ### 18.5. Kultura bezpieczeństwa
 
 Kultura bezpieczeństwa oznacza środowisko, w którym pracownicy mogą zgłaszać błędy i zagrożenia bez nieuzasadnionego strachu przed karą, a kierownictwo analizuje przyczyny i usuwa bariery. Nie oznacza to braku odpowiedzialności za świadome naruszenia procedur. Celem jest rozróżnienie błędu systemowego, pomyłki, niewystarczającego szkolenia i celowego lekceważenia bezpieczeństwa.
