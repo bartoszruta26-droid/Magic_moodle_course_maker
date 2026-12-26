@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+<title id="title">Cztery warstwy formacji intelektualnej</title>
+<desc id="desc">Cztery ponumerowane panele: źródło dokumentu, przekład lub streszczenie, argument, korekta. Każdy zachowuje osobną metrykę. Nie wnioskuj o indywidualnym statusie na podstawie nazwy kursu.</desc>
+<rect width="1000" height="580" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="52" font-size="32" font-weight="700">Cztery warstwy źródła</text>
+<text x="35" y="82" font-size="17">Formacja intelektualna • czytaj, porównuj, argumentuj, koryguj</text>
+<rect x="35" y="119" width="450" height="154" rx="18" fill="#dbeafe" stroke="#52647a" stroke-width="2"/><rect x="55" y="139" width="48" height="48" rx="11" fill="#172f47"/><text x="79" y="172" font-size="25" font-weight="700" fill="#fff" text-anchor="middle">1</text><text x="120" y="172" font-size="24" font-weight="700">ŹRÓDŁO</text><text x="55" y="228" font-size="19">Autor, data, numer i adresaci</text>
+<rect x="515" y="119" width="450" height="154" rx="18" fill="#dcfce7" stroke="#52647a" stroke-width="2"/><rect x="535" y="139" width="48" height="48" rx="11" fill="#172f47"/><text x="559" y="172" font-size="25" font-weight="700" fill="#fff" text-anchor="middle">2</text><text x="600" y="172" font-size="24" font-weight="700">PRZEKŁAD</text><text x="535" y="228" font-size="19">Reprezentacja jednego dokumentu</text>
+<rect x="35" y="299" width="450" height="154" rx="18" fill="#fef3c7" stroke="#52647a" stroke-width="2"/><rect x="55" y="319" width="48" height="48" rx="11" fill="#172f47"/><text x="79" y="352" font-size="25" font-weight="700" fill="#fff" text-anchor="middle">3</text><text x="120" y="352" font-size="24" font-weight="700">ARGUMENT</text><text x="55" y="408" font-size="19">Przesłanka oraz granica wniosku</text>
+<rect x="515" y="299" width="450" height="154" rx="18" fill="#ede9fe" stroke="#52647a" stroke-width="2"/><rect x="535" y="319" width="48" height="48" rx="11" fill="#172f47"/><text x="559" y="352" font-size="25" font-weight="700" fill="#fff" text-anchor="middle">4</text><text x="600" y="352" font-size="24" font-weight="700">KOREKTA</text><text x="535" y="408" font-size="19">Nowa wersja i zachowana historia</text>
+<rect x="35" y="485" width="930" height="63" rx="16" fill="#172f47"/>
+<text x="55" y="522" font-size="18" font-weight="700" fill="#ffffff">Nazwa kursu nie potwierdza urzędu ani nie rozstrzyga o kompetencjach.</text>
+</g></svg>
