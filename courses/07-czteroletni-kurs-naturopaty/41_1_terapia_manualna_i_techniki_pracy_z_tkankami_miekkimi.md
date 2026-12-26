@@ -87,6 +87,48 @@ Schemat komunikacji: problem → bezpieczeństwo → zakres roli → preferencje
 
 Punktacja: 6 przypadków po 2 pkt, zgoda i granice 4 pkt, ocena funkcjonalna wraz z rachunkiem 4 pkt (20 łącznie). Dąż do 16/20; każdą odpowiedź skutkującą zignorowaniem alarmu, wymuszaniem zgody albo przekroczeniem kompetencji należy poprawić przed zaliczeniem. To zaliczenie dydaktyczne, nie kwalifikacja do terapii manualnej.
 
+
+## 9. Pracownia IV — rozpoznanie zakresu zalecenia
+
+Przed wyciągnięciem wniosku z wytycznych należy ustalić populację, interwencję, cel i warunki. [NICE NG59, 1.2.7](https://www.nice.org.uk/guidance/NG59/chapter/Recommendations) [1] dotyczy określonego problemu, a nie każdej dolegliwości mięśniowej. [Wytyczna WHO z 2023 r.](https://www.who.int/publications/i/item/9789240081789) [2] odnosi się do postępowania niechirurgicznego w przewlekłym pierwotnym bólu dolnego odcinka kręgosłupa u dorosłych. W obu przypadkach dokumenty mają służyć odpowiednim zespołom i nie nadają słuchaczowi uprawnień do pracy z pacjentami.
+
+Na pracowni każdy otrzymuje jedną kartę z fikcyjnym opisem reklamy i jedną kartę z oznaczeniem źródła. Najpierw porównuje przedmiot reklamy z zakresem źródła, potem sprawdza, czy nie zmieniono siły zalecenia lub przedmiotu oceny. Na koniec tworzy neutralny opis, który nie sugeruje wyniku leczenia. [NCCIH – Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) [7] pozwala dodatkowo omówić niepewność badań i znaczenie bezpieczeństwa. Korzystamy z niego jako materiału informacyjnego instytucji zdrowotnej, nie jako instrukcji technik.
+
+| Karta | Uproszczone hasło | Bezpieczna korekta |
+| --- | --- | --- |
+| M1 | Masaż jest konieczny przy każdym bólu pleców | Sprawdzić populację i warunki zalecenia oraz rolę innych elementów opieki. |
+| M2 | Zmiana odczucia po kontakcie dowodzi naprawy tkanki | Zachować opis odczucia; nie tworzyć rozpoznania mechanizmu. |
+| M3 | Niska pewność dowodów oznacza całkowity brak możliwości korzyści | Rozróżnić niepewność oszacowania od jednoznacznego dowodu braku efektu. |
+| M4 | Ukończenie kursu pozwala samodzielnie wykonywać manipulacje | Sprawdzić rzeczywiste kwalifikacje i regulacje; zaliczenie dydaktyczne nie wystarcza. |
+| M5 | Brak objawów alarmowych na karcie oznacza pełną kwalifikację | Karta nie zastępuje indywidualnej oceny i pełnego wywiadu. |
+| M6 | Poprawa funkcji podczas kilku działań dowodzi skuteczności jednej metody | Nie wyprowadzać przyczynowości z samej kolejności zdarzeń. |
+
+Każdy zespół przedstawia jedną poprawioną wypowiedź i wskazuje konkretną cechę źródła, z której wynika ograniczenie. Obserwator weryfikuje, czy wyrażenia takie jak „można rozważyć” nie zostały zastąpione nakazem lub gwarancją, a termin „przewlekły pierwotny” nie został rozszerzony na wszystkie jednostki chorobowe. Rozmowa odbywa się bez demonstrowania technik i nie jest kwalifikacją do leczenia.
+
+## 10. Pracownia V — obserwacja funkcji, mianowniki i brakujące dane
+
+[Interaktywny H5P – cztery kontrole obserwacji](h5p/41_01_cztery_kontrole_obserwacji.h5p) (639784 B) zawiera klikaną infografikę, cztery ręcznie wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: cel osoby, dane porównywalne, braki i kontekst, wniosek ograniczony do tego, co wiadomo. To pakiet content-only, wymagający bibliotek z manifestu; import i działanie w Moodle pozostają do sprawdzenia.
+
+Uczeń otrzymuje dwie fikcyjne serie zapisów dotyczące tygodniowej samoobserwacji zwykłej czynności. Seria A obejmuje cztery odnotowane dni, w których zapisano czas 10, 12, 14 i 12 minut. Seria B zawiera wartości 15, 15, 18, 12 i 15 minut. Pozostałe dni nie mają danych. Nie jest to ćwiczenie wykonywania czynności ani test wysiłkowy; wszystkie liczby zostały umownie ustalone dla rachunków.
+
+| Pytanie | Rozwiązanie | Znaczenie |
+| --- | --- | --- |
+| Kompletność A | 4/7 ≈ 57,1% | Nie znamy trzech dni |
+| Kompletność B | 5/7 ≈ 71,4% | Nie znamy dwóch dni |
+| Średnia z dostępnych zapisów A | 48/4 = 12 minut | Nie jest średnią pełnego tygodnia |
+| Średnia z dostępnych zapisów B | 75/5 = 15 minut | Inna liczba dostępnych dni |
+| Różnica tych średnich | 15 − 12 = 3 minuty | Nie jest dowodem przyczynowego efektu zabiegu |
+| Względna różnica A → B | 3/12 × 100% = 25% | Dotyczy wyłącznie średnich z dostępnych zapisów |
+
+Na odrębnej karcie zapisano, że w okresie B osoba fikcyjnie inaczej rozkładała zadania i otrzymała dodatkowe wsparcie. Student wymienia tę informację obok rachunków. Nie uzupełnia braków liczbą zero i nie zakłada, że osoby o pełniejszych zapisach miały większą poprawę. Średnie opisują zebrane obserwacje. Aby rzetelnie porównać indywidualne funkcjonowanie, potrzebna byłaby wiedza o powtarzalności warunków, zmienności objawów oraz istotności zmiany z perspektywy osoby. O dalszej interpretacji klinicznej decyduje odpowiedni specjalista.
+
+### 10.1. Krótkie przekazanie wyników do zespołu
+
+Przygotuj jednozdaniowy wynik z mianownikiem, drugie zdanie opisujące niepełność danych i trzecie zdanie zawierające pytanie do właściwego zespołu. Przykład modelowy: w serii B średnia spośród pięciu dostępnych zapisów wynosiła 15 minut, wobec 12 minut spośród czterech zapisów w serii A. Okresy obejmują po siedem dni; brakuje odpowiednio dwóch oraz trzech wartości. Potrzebne jest ustalenie, czy warunki notowania były porównywalne i jak osoba rozumie zmianę. Nie zastępuj takich zdań stwierdzeniem o procentowym wyleczeniu.
+
+W ostatniej rundzie jeden uczestnik odgrywa autorstwo fikcyjnej notatki, a drugi sprawdza zapis czasu, mianownika i warunków. W razie pomyłki zachowujemy historię korekty i podajemy prawidłowe działanie. Punktacja po 0–2 za poprawne mianowniki, obliczenia, odróżnienie obserwacji od wniosku przyczynowego i właściwy zakres przekazania. Wynik poniżej 6/8 oznacza konieczność powtórzenia kart, a wskazanie niedozwolonego zabiegu wymaga ponownego omówienia granic kompetencji niezależnie od punktacji.
+
+
 ## Bibliografia
 
 1. National Institute for Health and Care Excellence. Low back pain and sciatica in over 16s: assessment and management. NG59, zalecenie 1.2.7. [NICE](https://www.nice.org.uk/guidance/NG59/chapter/Recommendations).
@@ -96,4 +138,6 @@ Punktacja: 6 przypadków po 2 pkt, zgoda i granice 4 pkt, ocena funkcjonalna wra
 5. Rozporządzenie Ministra Zdrowia z dnia 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, załącznik 12. [ELI](https://eli.gov.pl/api/acts/DU/2025/626/text/O/D20250626.pdf).
 6. International Federation of Orthopaedic Manipulative Physical Therapists. International Framework for Examination of the Cervical Region for potential of vascular pathologies of the neck prior to OMT Intervention. 2020, uzupełnienie 2023. [IFOMPT](https://www.ifompt.org/news-resources/resources/frameworks-research-and-clinical-resources/).
 
-Stan weryfikacji źródeł: 24.12.2026. Recenzja niezależna i próba importu Moodle pozostają otwarte.
+7. National Center for Complementary and Integrative Health. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN, dostęp 26.12.2026.
+
+Stan weryfikacji źródeł: 24.12.2026; NICE i WHO ponownie oraz NCCIH 26.12.2026. Recenzja niezależna i próba importu Moodle pozostają otwarte.
