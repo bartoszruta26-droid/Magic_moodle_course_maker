@@ -88,6 +88,32 @@ Karta warsztatowa rozdziela: zasłyszane pytanie dziecka, jego rzeczywistą potr
 
 W audycie modelowym z dziesięciu materiałów osiem ma wyjaśnienie dostosowane do wieku, a pięć z tych ośmiu zawiera również równoważny wariant pracy indywidualnej. Wskaźniki 8/10 = 80%, 5/10 = 50% i 5/8 = 62,5% opisują projekt lekcji, a nie wiarę uczestników. Zaznacz różnicę między deklaracją dostępności a sprawdzeniem działania formatu. Nie wykorzystuj ankiety do badania prywatnych przekonań. Kryterium dodatkowych pracowni: rzetelne źródło, odróżnienie wiedzy od aktu wiary, prawidłowe rozpoznanie zakresu odpowiedzialności i brak przymusu.
 
+## 9. Pracownia F — ocena pracy, a nie stanu sumienia
+
+[Gravissimum educationis, nr 1–2](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_gravissimum-educationis_en.html) [8] łączy prawo do wychowania z godnością człowieka i celem formacji chrześcijańskiej. [KPK, kan. 217, 219–220](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html) [9] dotyczy odpowiednio prawa wiernych do wychowania chrześcijańskiego, wolności od przymusu przy wyborze stanu życia oraz ochrony dobrego imienia i prywatności. Porównaj z [tekstem łacińskim KPK](https://press.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberII_la.html) [10]. Nie rozszerzaj zakresu kan. 219 na wszystkie sytuacje wychowawcze; nie jest to przepis rozstrzygający każdy spór. We wszystkich kartach uczymy się sposobu pracy z normami i treścią, nie oceniamy wiary uczniów i nie ustalamy ich powołania.
+
+Przygotuj instrukcję dla fikcyjnej grupy młodzieżowej: student ma przedstawić nauczanie zawarte w wybranym fragmencie dokumentu, opisać jego kontekst i wskazać przykład zastosowania w działalności edukacyjnej. Zależnie od potrzeb może oddać tekst, nagranie własnego omówienia albo pracę na kartach, bez osobistego wyznania. Prowadzący nie może z samego wyboru formy wyciągać wniosku dotyczącego przekonań. Rozróżnij także prywatność od całkowitego braku odpowiedzialności: nie zapisujemy niepotrzebnych danych o osobie, ale w realnym zagrożeniu stosujemy właściwe procedury ochronne.
+
+| Karta | Modelowy problem | Korekta instrukcji |
+|---|---|---|
+| PR13 | Warunkiem zaliczenia jest wskazanie własnego planu życia duchowego. | Zaproponować opis tekstu i przypadku fikcyjnego; nie wymagać deklaracji powołania. |
+| PR14 | Recenzja pracy zawiera oceny osoby zamiast odpowiedzi na pytania dydaktyczne. | Odnieść informację zwrotną do argumentacji, źródeł i trafności przykładu. |
+| PR15 | Materiał dotyczy prawa do wychowania, ale pomija aktualne możliwości językowe odbiorców. | Zaplanować równoważne wyjaśnienie i sprawdzić, czy realizuje cel. |
+
+W drugim kroku przygotuj model kryteriów. Cztery niezależne rubryki oceniają: zrozumienie źródła, zakres jego stosowania, interpretację przypadku i poszanowanie granic odpowiedzialności. Każda rubryka ma wartość od 0 do 2 punktów: 0 oznacza brak elementu w pracy, 1 odpowiedź częściową, 2 odpowiedź uzasadnioną. Wynik nie określa wartości człowieka ani jego relacji z Bogiem. Nie ma rubryki za przystąpienie do obrzędu lub wygłoszenie osobistej deklaracji.
+
+## 10. Pracownia G — sprawdzanie języka materiału przed zajęciami
+
+Autorzy pracują na trzech fikcyjnych fragmentach regulaminu, których nie używa żadna prawdziwa wspólnota. Ich zadaniem jest wskazanie niejasnego obowiązku, rozdzielenie propozycji pedagogicznej od przywołanej normy oraz zapisanie alternatywy respektującej bezpieczeństwo i prywatność. Nie odgrywają przymusu. Prowadzący bierze odpowiedzialność za jasność instrukcji i nie obarcza ucznia winą za jej niezrozumienie. W przypadkach wymagających pomocy wskazuje odpowiednie role zgodnie z kontekstem i właściwymi procedurami; nie żąda ujawnienia prywatnej sprawy innym uczestnikom.
+
+| Karta | Fragment modelowy | Zmiana |
+|---|---|---|
+| PR16 | „Wyłącznie osoba zgadzająca się publicznie z każdą tezą otrzyma pozytywną ocenę”. | Ocena znajomości treści i argumentacji; bez uzależniania zaliczenia od wyznania. |
+| PR17 | „Zawsze rozstrzygamy pytania o sprawę rodzinną w obecności całej grupy”. | Zabezpieczyć prywatność i właściwy kanał wsparcia; nie prowadzić dochodzenia. |
+| PR18 | „Wszystkie pytania o znaczenie tekstu są przejawem niewłaściwego wychowania”. | Rozróżnić pytanie, trudność językową i zakwestionowanie argumentu; odpowiedzieć rzeczowo. |
+
+W przypadku hipotetycznej lekcji dwie prace uzyskały wyniki: A = 2+2+1+2 = 7/8 (87,5%), B = 2+1+2+2 = 7/8 (87,5%). Identyczny wynik ogólny nie oznacza identycznych potrzeb dydaktycznych: A wymaga wsparcia interpretacji przykładu, B doprecyzowania zakresu źródła. Nie diagnozujemy uczniów ani ich sumienia na podstawie wyniku. Wskaż jedną przydatną uwagę dla każdej pracy. Przy rzeczywistym zagrożeniu wynik rubryki nie jest warunkiem uzyskania pomocy.
+
 ## Źródła
 
 1. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, 5, EN.
@@ -100,4 +126,8 @@ W audycie modelowym z dziesięciu materiałów osiem ma wyjaśnienie dostosowane
 
 7. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 287–289, 2016, PL. Ponownie odczytano [4], art. 95 § 4 i 97.
 
-Dostęp 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
+8. Sobór Watykański II. [Gravissimum educationis](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_gravissimum-educationis_en.html), nr 1–2, EN.
+9. KPK. [Cann. 208–329](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib2-cann208-329_en.html), kan. 217, 219–220, EN.
+10. KPK. [Liber II](https://press.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberII_la.html), kan. 217, 219–220, LA.
+
+Dostęp 26.12.2026; nowe odsyłacze sprawdzone 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.

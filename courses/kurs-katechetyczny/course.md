@@ -1730,7 +1730,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.13. Unikanie przemocy i przymusu religijnego
 - Plik: `28_13_unikanie_przemocy_i_przymusu_religijnego.md`
-- Status: materiał praktyczny w rozbudowie (1455 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- Status: materiał praktyczny w rozbudowie (1953 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](28_13_unikanie_przemocy_i_przymusu_religijnego.md)
 - [H5P do pilotażu](h5p/28_13_mapa_wychowania_bez_przymusu.h5p)
 
