@@ -190,6 +190,54 @@ Opracuj dwie możliwe odpowiedzi: jedną wobec osoby, która akceptuje przesłan
 W trzech fikcyjnych notatkach wpisano odpowiednio: „argument popiera siedmiu uczestników”, „dokument wskazuje określoną zasadę” oraz „zmiana umożliwiła dostęp do materiału dwóm dodatkowym osobom”. Te informacje odpowiadają na różne pytania. Pierwsza opisuje poparcie, druga treść źródła, trzecia działanie organizacyjne. Nie wolno ich sumować w jeden wskaźnik „prawdziwości” zasady. Własny wniosek moralny wymaga przedstawienia racji oraz odrębnego sprawdzenia faktów. Prowadzący może wskazać poprawną formę argumentacji, nie potwierdzając automatycznie wszystkich osobistych przekonań uczestnika.
 
 
+## Pracownia VIII. Powszechność zasady, rzeczywiste okoliczności i ograniczenia wiedzy
+
+W filozofii prawa naturalnego powszechność pierwszych zasad nie jest równoznaczna z przekonaniem, że każda osoba w każdej sytuacji zna wszystkie konkretne wymagania moralne i rozumie je w ten sam sposób. Tomasz z Akwinu w [Sumie teologicznej I–II, q. 94, a. 4–6](https://www.newadvent.org/summa/2094.htm) bada relację między ogólnymi zasadami, bardziej szczegółowymi wnioskami i problemami ich poznania lub stosowania. KKK 1957–1958 uznaje trwałość prawa naturalnego, a zarazem różnorodność warunków jego zastosowania. [Źródło łacińskie](https://www.vatican.va/archive/catechism_lt/p3s1c3a1_lt.htm) i [wersja hiszpańska](https://www.vatican.va/archive/catechism_sp/p3s1c3a1_sp.html) pozwalają porównać objaśnienia bez przypisywania autorom autorskich polskich parafraz.
+
+Nie należy z tej różnorodności wyprowadzać wniosku, że ocena moralna jest całkowicie dowolna. Nie należy też uznawać własnego przekonania o wyniku za dowód pełnego poznania uniwersalnej normy. W pracowni rozważamy fakty, znaczenie pojęć i związek między racją a wnioskiem. Prowadzący może zwrócić uwagę na brakujące przesłanki, lecz nie ocenia wartości uczestnika w zależności od tego, jakie stanowisko podał na początku zajęć.
+
+### Trzy poziomy porównania
+
+| Poziom | Co badamy | Pytanie do ćwiczenia |
+|---|---|---|
+| Powszechna zasada | Uzasadnienie dobra i ochrony człowieka | Czy prawdziwie dotyczy wszystkich osób, nie tylko własnej grupy? |
+| Konkretna sytuacja | Informacje istotne dla zastosowania zasady | Co rzeczywiście wiemy, a czego nie ustaliliśmy? |
+| Wniosek praktyczny | Uzasadnione zastosowanie, alternatywy, zakres odpowiedzialności | Czy wniosek odpowiada zasadzie i dostępnym informacjom? |
+
+W pierwszej karcie fikcyjna grupa przygotowuje ogólnie dostępne materiały dydaktyczne. Dwie osoby chcą się uczyć, lecz tylko jedna może korzystać ze standardowego formatu. Jeżeli obie mają prawo uczestniczyć w zadaniu, samo podanie im identycznego pliku nie gwarantuje rzeczywistej dostępności. Prowadzący odróżnia potrzebę odpowiedniej formy materiału od uprzywilejowania jednej osoby kosztem drugiej. Może rozważyć alternatywną wersję tekstową, ale nauczyciel musi sprawdzić, czy realizuje ona ten sam cel edukacyjny. W ćwiczeniu nie przyznajemy statusu ani nie rozstrzygamy roszczeń prawnych.
+
+W drugiej karcie grupa pracuje nad identyczną zasadą sprawiedliwego dostępu, lecz posiada tylko jeden egzemplarz określonej książki oraz kilka innych, równoważnych źródeł. Zespoły mają określić, czy rzeczywiście wszystkie osoby potrzebują dostępu do tego samego egzemplarza jednocześnie, czy można ustalić kolejność, udostępnić równoważny materiał albo zaplanować dodatkowy termin. Istotna jest dobrowolność przyjętych rozwiązań i odpowiedzialność organizatora. Jeżeli nie da się spełnić potrzeb przy dostępnych zasobach, rozwiązanie wymaga dodatkowego namysłu i uzasadnienia, nie przypisania winy osobie potrzebującej.
+
+| Karta | Pytanie | Odpowiedź dydaktyczna |
+|---|---|---|
+| N1 | Czy identyczny format zawsze zapewnia równe możliwości? | Nie, należy sprawdzić dostępność. |
+| N2 | Czy z braku zasobu wynika, że potrzeba jest niewłaściwa? | Nie, to różne informacje. |
+| N3 | Czy uzgodnienie dwóch odmiennych rozwiązań musi być sprzeczne z powszechną zasadą? | Nie, zbadaj kontekst i odpowiedniość rozwiązań. |
+| N4 | Czy wystarczy deklaracja dobrej intencji organizatora? | Nie, należy zbadać skutki działania i zgodność z zasadą. |
+| N5 | Czy sprzeciw wobec rozwiązania automatycznie świadczy o odrzuceniu całej zasady? | Nie, można kwestionować sposób zastosowania. |
+| N6 | Czy niepełne dane pozwalają wydać ostateczny sąd o motywacji osoby? | Nie, zachować wniosek w zakresie dostępnych informacji. |
+
+Uczestnik musi przeformułować jedną odpowiedź tak, aby jasno wskazywała ograniczenie. Nie wystarczy dodać ogólnego zdania „każdy ma swoją prawdę”. Należy nazwać konkretny brak informacji oraz uzasadnić, dlaczego jego uzupełnienie może zmienić ocenę danego rozwiązania.
+
+## Pracownia IX. Sprawiedliwość ustalenia: cel, podstawa i rozkład obciążeń
+
+W [Sumie teologicznej I–II, q. 96, a. 4](https://www.newadvent.org/summa/2096.htm) Tomasz rozważa moralną ocenę prawa ludzkiego. Odróżnia m.in. pytanie o cel ustalenia, kompetencję ustanawiającego i sposób rozkładania obciążeń. Analiza ma charakter filozoficzny; nie zastępuje obowiązujących procedur prawnych, nie upoważnia do unieważniania aktów i nie stanowi instrukcji niezastosowania się do konkretnego przepisu. Szczegółowe rozwiązania konfliktów prawnych wymagają uwzględnienia właściwych norm oraz profesjonalnej oceny.
+
+Na początek prowadzący przypisuje grupie fikcyjny regulamin wspólnego korzystania z wyposażenia. Wszyscy mogą zgłaszać potrzebę dostępu, a organizator ma ustalić kolejność według jawnych i możliwych do sprawdzenia zasad. W pierwszej wersji regulaminu wskazano wspólny cel, jednak nie określono trybu przydziału. W drugiej określono kolejność, lecz nie wyjaśniono, kto jest właściwy do jej ustalenia. W trzeciej tryb jest znany, ale dostępność zależy w praktyce od trudnych do zweryfikowania prywatnych preferencji prowadzącego. Nie musimy rozstrzygać skutków prawnych tych fikcyjnych procedur, aby dostrzec moralnie istotne pytania.
+
+| Karta kontrolna | Pytanie | Produkt pracy |
+|---|---|---|
+| Cel | Jakie dobro ma chronić ustalenie? | Jedno zdanie zawierające uzasadnienie celu. |
+| Kompetencja | Kto według właściwych reguł może ustalić rozwiązanie? | Oznaczenie źródła lub braku danych, nie przypisanie sobie uprawnienia. |
+| Obciążenia | Czy zasada jest stosowana w sposób jednakowy i uwzględniający rzeczywiste potrzeby? | Porównanie dwóch opisanych przypadków. |
+| Weryfikacja | Jak można zgłosić problem bez naruszania praw innych osób? | Projekt neutralnego pytania lub wniosku do właściwej osoby. |
+
+Nie mylimy powyższych pytań z obowiązującą definicją nieważności aktu. W razie rzeczywistego sporu należy szukać kompetentnej porady i korzystać z istniejących środków ochrony praw. Ćwiczenie nie wymaga odgrywania urzędu. W tekście zgłoszenia używamy sprawdzalnych sformułowań, np. „w dwóch opisanych przypadkach zastosowano różne kryteria, nie znamy przyczyny”, zamiast przesądzać o intencjach osób. Propozycję zmiany uzasadniamy przez dobro wspólne i rzeczywiste potrzeby, a nie poprzez samą dezaprobatę dla prowadzącego.
+
+### Sprawdzenie zrozumienia
+
+W pierwszej odpowiedzi student nazywa wskazane w źródle rozróżnienia, w drugiej rekonstruuje modelowy problem, w trzeciej proponuje wykonalną korektę. Należy oznaczyć, które zdanie jest opisem filozoficznym Tomasza, które autorską parafrazą, a które własnym wnioskiem dotyczącym fikcyjnego przypadku. Źródła q. 94, q. 96 i KKK 1957–1958 sprawdzono 26.12.2026. Ocena po 0–2 punkty za poprawność atrybucji, jawność przesłanek, sprawdzenie okoliczności, szacunek dla rozmówcy i granicę prawnego wniosku. Zaliczenie nie jest uzależnione od deklaracji osobistej religijności.
+
 ## Podsumowanie
 
 - Prawo naturalne jest wpisane w naturę człowieka
