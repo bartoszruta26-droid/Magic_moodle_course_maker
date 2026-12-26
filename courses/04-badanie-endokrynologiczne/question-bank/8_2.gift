@@ -81,3 +81,30 @@
 ~Tak. Każda wytyczna jest bezpośrednio obowiązująca#Zasięg źródła nie rozciąga się automatycznie.
 ~Tak. Pod warunkiem że podano nazwę leku#Nazwa nie wystarcza do przejęcia schematu.
 }
+
+
+::ENDO_08_02_15 Mechanizm::Które rozróżnienie insuliny glargine i semaglutydu jest prawidłowe? {
+=Insulina glargine jest analogiem insuliny, semaglutyd agonistą receptora GLP-1#Wpływ na glikemię nie czyni ich zamiennymi.
+~Obie substancje są insuliną#Mechanizmy i grupy są różne.
+~Każda może zastąpić drugą#Nie wynika to z mechanizmu.
+}
+::ENDO_08_02_16 Postać::Dwa produkty zawierają hydrokortyzon. Co wynika z samej substancji? {
+=Nie przesądza o identycznej postaci ani indywidualnym planie#Potrzebna jest charakterystyka właściwego produktu.
+~Zawsze mają identyczne uwalnianie#Postać może się różnić.
+~Można samodzielnie zamienić produkty#Decyzję podejmuje właściwy zespół.
+}
+::ENDO_08_02_17 Dane::Sześć z ośmiu kart ma potwierdzoną nazwę i postać. Jaki to odsetek? {
+=75 procent#6 podzielone przez 8.
+~62,5 procent#To 5 z 8.
+~37,5 procent#To 3 z 8.
+}
+::ENDO_08_02_18 Niewiadoma::Trzy karty mają potwierdzony plan, pięć źródło, sześć nazwę i postać. Ile spełnia wszystkie warunki? {
+=Nie można tego ustalić bez porównania wierszy#Liczebności nie określają części wspólnej.
+~Na pewno trzy#Nie wiadomo, czy te trzy mają pozostałe pola.
+~Na pewno sześć#Nie wszystkie mają potwierdzony plan.
+}
+::ENDO_08_02_19 Pilność::Osoba z niewydolnością nadnerczy nagle istotnie się pogarsza. Co ma pierwszeństwo? {
+=Odpowiednia pilna pomoc i przekaz dostępnych informacji#Nie odkładaj pomocy dla odczytu ChPL.
+~Samodzielny dobór schematu#Nie jest zadaniem kursanta.
+~Najpierw kompletowanie wszystkich kart#Dokumentacja nie może opóźniać pomocy.
+}

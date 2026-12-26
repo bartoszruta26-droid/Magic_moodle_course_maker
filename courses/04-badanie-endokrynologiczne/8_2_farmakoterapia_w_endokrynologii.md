@@ -116,6 +116,71 @@ Polskie ChPL [6,7] służą tu wyłącznie do odczytu mechanizmu i identyfikacji
 
 [Karta porównawcza (CSV)](materialy/8_2_karta_lekow_tarczycowych.csv) służy powtórzeniu trzech pól: **źródło i sekcja**, **co mówi tekst**, **czego ten tekst nie ustala**. Uczestnik nie dobiera, nie przelicza i nie zmienia terapii. Do sprawdzenia nieznanego zapisu wróć do §5, czyli do uzgodnionego sposobu przekazania pytania zespołowi.
 
+
+## 8. Pracownia A: insulina i agonista receptora GLP-1 — identyfikacja mechanizmu
+
+Celem pracowni jest odróżnienie grup leków, które wpływają na stężenie glukozy różnymi drogami. Uczestnicy nie wybierają preparatu dla osoby, nie uczą się przeliczania dawek i nie wykonują podania żadnego produktu. Pracują z publicznymi informacjami regulatora. Dwa produkty wybrano wyłącznie jako przykłady odczytu dokumentacji. Nie jest to porównanie skuteczności klinicznej w konkretnym przypadku ani rekomendacja zakupowa.
+
+| Zagadnienie | Insulina glargine (przykład Lantus) [9] | Semaglutyd (przykład Ozempic) [10] |
+|---|---|---|
+| Rodzaj substancji | Analog insuliny | Agonista receptora GLP-1 |
+| Cel odczytu mechanizmu | Rozpoznać działanie insuliny, nie ustalać schematu | Rozpoznać aktywację receptora GLP-1 i jej zależności |
+| Pytanie do 5.1 ChPL | Jak opisano właściwości farmakodynamiczne analogu? | Jak opisano zależny od glukozy wpływ na wydzielanie insuliny i glukagonu? |
+| Pytanie do 4.1 ChPL | Jak sformułowano wskazania konkretnego produktu? | Jak sformułowano wskazania konkretnego produktu? |
+| Czego nie wnioskujemy | Nie znamy zasad stosowania przez konkretną osobę | Nie znamy wskazania, bezpieczeństwa ani możliwości zastąpienia innej terapii w konkretnym przypadku |
+
+```mermaid
+flowchart TD
+ A[Potwierdzona substancja] --> B[Insulina glargine]
+ A --> C[Semaglutyd]
+ B --> D[Analog insuliny]
+ C --> E[Agonista receptora GLP-1]
+ D --> F[Odczytaj farmakodynamikę i ograniczenia ze źródła]
+ E --> F
+ F --> G[Indywidualny plan pozostaje odrębnym dokumentem]
+```
+
+**Opis alternatywny:** schemat oddziela analog insuliny od agonisty receptora GLP-1. Odczyt mechanizmu działania każdej substancji prowadzi do sprawdzenia źródła, nie do automatycznego wyboru terapii.
+
+Przeczytaj karty [EMA – Lantus](https://www.ema.europa.eu/en/medicines/human/EPAR/lantus) i [EMA – Ozempic](https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic). Do każdej przypisz trzy informacje: nazwę substancji, miejsce publikacji charakterystyki oraz różnicę mechanizmu działania. Zapoznaj się również z [EMA – GLP-1 medicines](https://www.ema.europa.eu/en/human-regulatory-overview/glp-1-medicines), aby rozpoznać, że informacje o klasie leków nie są identyczne z informacją o pojedynczym produkcie. Źródła anglojęzyczne, publicznie dostępne u regulatora. Nie pobierano kopii dokumentów ani nagrań. Wolnej licencji na redystrybucję konkretnych grafik nie potwierdzono.
+
+W fikcyjnej karcie zapisano, że obydwa leki wpływają na glikemię i dlatego można stosować jeden zamiast drugiego. Celem zadania jest wskazanie błędu rozumowania: wspólny obszar działania nie zapewnia zamienności. Działanie na określony parametr może wynikać z różnych mechanizmów, a wskazania, miejsce w postępowaniu i ryzyko są zależne od konkretnej sytuacji. Nie jest zadaniem uczestnika kursu odstawienie lub zastąpienie leku.
+
+## 9. Pracownia B: informacja o leczeniu zastępczym w chorobie nadnerczy
+
+[EMA – Plenadren](https://www.ema.europa.eu/en/medicines/human/EPAR/plenadren) opisuje hydrokortyzon jako substancję stosowaną w leczeniu zastępczym niewydolności nadnerczy w ramach wskazań tego produktu. W odczycie źródła rozróżnij substancję czynną od określonej postaci produktu. Nie przypisuj wszystkim preparatom hydrokortyzonu automatycznie tych samych właściwości uwalniania lub zasad stosowania. Informacja o leczeniu zastępczym nie oznacza, że każdy przypadek osłabienia jest spowodowany niedoborem kortyzolu.
+
+W przygotowanej historii osoba z rozpoznaną niewydolnością nadnerczy przedstawia dokumentację, która zawiera nazwę preparatu, ale nie zawiera aktualnego potwierdzonego planu postępowania w razie pogorszenia. Kursant zapisuje, co wiadomo i co wymaga wyjaśnienia. Nie tworzy własnego planu awaryjnego ani nie proponuje dawki. Jeżeli w fikcyjnym scenariuszu pojawia się nagłe istotne pogorszenie stanu, pierwszeństwo ma przekazanie informacji według pilności i uruchomienie lokalnej pomocy, nie czytanie charakterystyki w celu samodzielnego doboru leczenia. W Polsce w sytuacji bezpośredniego zagrożenia życia lub zdrowia należy wezwać pomoc 112 lub 999; zob. rozdział [7.11](7_11_bezpieczenstwo_dokumentacja_i_przekazanie_pacjenta.md).
+
+| Pole fikcyjnej notatki | Przykład bezpiecznego zapisu |
+|---|---|
+| Potwierdzony fakt | W dokumentacji wymieniono rozpoznaną niewydolność nadnerczy |
+| Relacja | Osoba podaje, że stosuje preparat hydrokortyzonu |
+| Niewiadoma | Nie potwierdzono tożsamości postaci ani aktualnego planu |
+| Następny krok | Zgłoszenie właściwemu zespołowi i potwierdzenie obowiązującego planu |
+| Zagrożenie | Jeżeli stan jest nagły, pomoc ma pierwszeństwo przed uzupełnianiem kart |
+
+## 10. Sześć przypadków praktycznych i obliczenia kontrolne
+
+1. **Dwa leki wpływające na glikemię opisano jako zamienne.** Wskaż różnicę między grupą, substancją i aktualnym planem. Nie proponuj zamiany.
+2. **Nazwę substancji zapisano prawidłowo, ale nie ustalono postaci.** Oznacz niewiadomą; sprawdź tożsamość z właściwego źródła, zanim przytoczysz informacje o produkcie.
+3. **W wypisie jest dawny plan z innej daty.** Nie uznawaj go za aktualny wyłącznie dlatego, że znajduje się w najnowszym pliku. Zapisz datę samego uzgodnienia.
+4. **Osoba zgłasza niepokojący nowy objaw po zmianie leczenia.** Zabezpiecz dostęp do właściwej oceny zgodnie z pilnością; zgłoszenie podejrzewanej reakcji nie rozstrzyga związku przyczynowego.
+5. **W opisie edukacyjnym zamieszczono rozpoznaną nazwę grupy bez wskazania produktu.** Dopisz granicę wniosku, nie przenoś szczegółowej charakterystyki jednego produktu na całą grupę.
+6. **Pacjent nie rozumie, komu zgłosić rozbieżność.** Sprawdź zrozumienie uzgodnionego sposobu kontaktu, nie zastępując odpowiedzialnego zespołu.
+
+W fikcyjnym audycie przygotowano osiem kart. W sześciu potwierdzono nazwę i postać produktu, w pięciu źródło dokumentu, a w trzech aktualny plan. Wartości wynoszą odpowiednio 75%, 62,5% i 37,5% wszystkich kart. Z podanych liczebności nie można ustalić, ile kart spełnia wszystkie trzy warunki jednocześnie. Wymaga to porównania identyfikatorów wierszy. Uczestnik, który raportuje 37,5% pełnych kart, powinien doprecyzować, że zna tylko liczbę kart z potwierdzonym planem, a nie wspólny przekrój warunków. Żaden wynik nie jest progiem klinicznym.
+
+### Stacja dokumentacji: ślad wersji i różnica między wskazaniem a celem opieki
+
+Prowadzący przygotowuje trzy fikcyjne wycinki dokumentów oznaczone datami. W pierwszym widnieje nazwa handlowa produktu, w drugim nazwa substancji czynnej i informacja o postaci, a w trzecim zapisana jest ogólna intencja leczenia. Trzeci dokument nie zawiera potwierdzonego zlecenia stosowania konkretnego preparatu. Zadaniem kursanta jest połączenie wyłącznie tych pól, których zgodność można ustalić ze źródeł. Jeżeli nazwy pozostają niejednoznaczne, przed przyporządkowaniem produktu potrzebne jest wyjaśnienie. W ćwiczeniu nie wystawia się recept, nie podejmuje decyzji o podaniu ani nie zamienia leków na podstawie przybliżonej nazwy.
+
+Porównaj także dwie fikcyjne daty: dokument udostępniono w systemie drugiego grudnia, a osoba odczytała go dziesiątego grudnia. Między datami jest osiem dni. Nie wiadomo jednak, kiedy treść opracowano lub zatwierdzono, jeśli nie ma osobnej informacji. Data dostępu nie dowodzi aktualizacji produktu ani aktualności indywidualnego planu. W karcie zapisz każde pole oddzielnie. W drugim kroku oznacz miejsce, z którego można uzyskać potwierdzenie, oraz pytanie skierowane do właściwego członka zespołu.
+
+Uczestnik otrzymuje następnie informację, że jedno z wcześniejszych pól zostało poprawione przez odpowiedzialną osobę. Powinien zachować zapis poprzedniej wartości z oznaczeniem wersji i przekazać korektę właściwym odbiorcom zgodnie z procedurą. Nie dopisuje potwierdzenia odbioru z góry. Obserwator ocenia poprawność rozróżnienia wersji, treści i odpowiedzialności. Nie ocenia umiejętności ordynowania leków. Jeżeli stwierdza rozbieżność mającą możliwe znaczenie dla bezpieczeństwa, właściwym wynikiem stacji jest prawidłowe zgłoszenie problemu, nie samodzielna decyzja terapeutyczna. Ćwiczenie można zrealizować także w formie tekstowej, bez dostępu do serwisu z charakterystykami: prowadzący udostępnia wcześniej sprawdzone fikcyjne karty, wyraźnie oznaczone jako niebędące dokumentacją produktu.
+
+[Bank pytań GIFT](question-bank/8_2.gift) zawiera nowe scenariusze odczytu mechanizmu i identyfikacji luki. Proponowany H5P to zestaw pojedynczego wyboru z fikcyjnymi wycinkami kart. Rzeczywisty pakiet pozostaje do przygotowania i sprawdzenia; import Moodle nie został wykonany. Materiał wymaga niezależnej recenzji klinicznej.
+
 ## Piśmiennictwo (Vancouver)
 
 1. Urząd Rejestracji Produktów Leczniczych, Wyrobów Medycznych i Produktów Biobójczych. Rejestr produktów leczniczych [Internet; cyt. 4 gru 2026]. [Informacja URPL i dostęp do rejestru](https://www.gov.pl/web/urpl/rejestr-produktow-leczniczych3).
@@ -126,3 +191,6 @@ Polskie ChPL [6,7] służą tu wyłącznie do odczytu mechanizmu i identyfikacji
 6. Podmiot odpowiedzialny produktu Euthyrox N. [Charakterystyka produktu leczniczego: sekcja 5.1](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/12233/characteristic#page=8). Rejestr Produktów Leczniczych w Polsce [Internet; cyt. 4 gru 2026].
 7. Podmiot odpowiedzialny produktu Thyrozol. [Charakterystyka produktu leczniczego: sekcja 5.1](https://rejestry.ezdrowie.gov.pl/api/rpl/medicinal-products/21423/characteristic#page=9). Rejestr Produktów Leczniczych w Polsce [Internet; cyt. 4 gru 2026].
 8. National Institute for Health and Care Excellence. [Thyroid disease: assessment and management. NG145, zalecenia 1.3 i 1.6](https://www.nice.org.uk/guidance/ng145/chapter/Recommendations) [Internet; cyt. 4 gru 2026]. Wielka Brytania; źródło układu porównania, nie polskiego postępowania.
+9. EMA. [Lantus, EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/lantus). Dostęp 26.12.2026.
+10. EMA. [Ozempic, EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/ozempic); [GLP-1 medicines](https://www.ema.europa.eu/en/human-regulatory-overview/glp-1-medicines). Dostęp 26.12.2026.
+11. EMA. [Plenadren, EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/plenadren). Dostęp 26.12.2026.
