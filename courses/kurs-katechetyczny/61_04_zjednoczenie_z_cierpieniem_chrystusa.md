@@ -52,6 +52,40 @@ W ćwiczeniu jedna osoba redaguje krótką odpowiedź, druga sprawdza, czy odtwo
 
 W następnym kroku na karcie widnieje informacja, że pierwotna propozycja nie może zostać zrealizowana. Student ma wskazać przeszkodę i zapytać o ewentualną inną formę kontaktu, bez gwarantowania terminu ani nacisku. Zapis „propozycja uzgodniona” nie jest równoważny zapisowi „prośba zrealizowana”. Oceniający sprawdza, czy rozróżnienie zachowano, oraz czy nie dopisano własnej oceny stanu zdrowia lub duchowości osoby. Nie wprowadzamy danych prawdziwych chorych do materiałów szkoleniowych.
 
+### 3.2. Pracownia C — od lektury o miłosiernym Samarytaninie do odpowiedzialnego działania
+
+W [Salvifici doloris 28–29](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html) [3] Jan Paweł II wiąże odpowiedź na cierpienie bliźniego z dostrzeżeniem człowieka i konkretną pomocą. Warto rozróżnić tę refleksję od przypisania odpowiedzialności osobie cierpiącej: to nie ona ma obowiązek dowodzić własnej wiary przez odmowę pomocy lub znoszenie możliwego do ograniczenia bólu. Praktyczne znaczenie tej lektury dla katechety polega na umiejętności zaproponowania właściwego wsparcia, a nie przejęcia decyzji medycznej czy duszpasterskiej. 
+
+Na zajęciach grupa otrzymuje fikcyjną historię: osoba przebywająca w trudnych warunkach prosi o rozmowę, ale zaznacza, że nie chce omawiać religijnego sensu swojego cierpienia. Potrzebuje natomiast pomocy w uzyskaniu informacji o dostępnej opiece. Jeden z fikcyjnych rozmówców chce kontynuować własne rozważania teologiczne, drugi próbuje ustalić rzeczywistą prośbę. Wskaż, która reakcja uwzględnia głos osoby. Zaproponuj zdanie wyrażające gotowość pomocy bez żądania wyjaśnienia jej przekonań. Następnie zapisz, które dalsze działania należą do właściwych specjalistów. Nie przekazujemy informacji do prawdziwych placówek ani nie wykorzystujemy rzeczywistych danych osobowych.
+
+| Karta | Fikcyjna wypowiedź | Odpowiedź modelowa |
+|---|---|---|
+| S1 | „Musisz najpierw znaleźć sens, wtedy można ci pomóc”. | Pomoc nie może zależeć od akceptacji interpretacji religijnej. |
+| S2 | „Nie mogę obiecać rozwiązania problemu, ale mogę pomóc ustalić właściwy kontakt, jeśli chcesz”. | W granicach roli jest to propozycja bez nieuzasadnionej gwarancji. |
+| S3 | „Skoro ktoś prosi o ciszę, nie potrzebuje już żadnej ochrony”. | Preferencja rozmowy i potrzeba bezpieczeństwa są odrębnymi informacjami. |
+| S4 | „Wspólnota wie najlepiej, jak ktoś ma przeżyć chorobę”. | Uszanować potrzeby, przekonania i wolny wybór osoby. |
+| S5 | „O chorobie można opowiedzieć całej grupie, bo służy to wzruszeniu słuchaczy”. | Nie ujawniać prywatnych informacji i nie wykorzystywać cierpienia jako dekoracji. |
+| S6 | „W obliczu zagrożenia najpierw dokończmy rozmowę”. | W rzeczywistym zagrożeniu właściwa pilna pomoc ma pierwszeństwo. |
+
+Napisz dwie wersje sformułowania do karty S2. Pierwszą powinna móc zrozumieć osoba bez wiedzy religijnej; drugą można wzbogacić o odniesienie do nauczania katolickiego, jeżeli odbiorca sam wyraził taką potrzebę. Obie wersje mają tę samą granicę odpowiedzialności i nie obiecują skuteczności klinicznej. W fikcyjnej karcie zapis „osoba zaakceptowała propozycję” nie oznacza jeszcze, że uzyskała pomoc. W kolejnym etapie student przygotowuje neutralną informację zwrotną z zaznaczeniem tego, co uzgodniono, czego dokonano i co pozostaje niepotwierdzone.
+
+### 3.3. Pracownia D — troska o ograniczanie cierpienia i różne kompetencje
+
+W [KKK 2278–2279](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html) [6] omówiono między innymi proporcjonalność postępowania medycznego u kresu życia, łagodzenie bólu i moralne znaczenie opieki paliatywnej. Nie jest to zestaw instrukcji dotyczących dawkowania środków, wskazań lub decyzji o leczeniu w indywidualnej sprawie. W [WHO, Palliative care](https://www.who.int/news-room/fact-sheets/detail/palliative-care) [7] opisano wielowymiarową troskę o dolegliwości fizyczne, psychologiczne, społeczne i duchowe osób z chorobą zagrażającą życiu. Zestawienie tych dwóch źródeł nie oznacza ich tożsamości kompetencyjnej: pierwsze przedstawia perspektywę moralną nauczania katolickiego, drugie kompetentne ujęcie zagadnienia zdrowia publicznego. Żadne z nich nie upoważnia osoby prowadzącej katechezę do decyzji o leczeniu.
+
+| Rodzaj potrzeby opisany w fikcyjnej karcie | Zakres odpowiedzialnej reakcji |
+|---|---|
+| Prośba o informację o nauczaniu | Wskazać właściwe źródło, sprawdzić, czy rozmówca chce dalszej rozmowy. |
+| Prośba o omówienie nowych dolegliwości | Skierować do właściwego zespołu medycznego, nie diagnozować i nie zalecać zmiany leczenia. |
+| Prośba o obecność lub krótką rozmowę | Uszanować preferencję, ustalić możliwość i właściwy zakres. |
+| Prośba o sakrament | Zapewnić możliwość właściwego kontaktu z kapłanem w uzgodnionych warunkach, nie odgrywać sakramentu. |
+| Brak chęci rozmowy religijnej | Nie wywodzić z tego oceny osoby, zachować dostęp do innych form pomocy. |
+| Nagłe zagrożenie zdrowia | Priorytet właściwej pilnej pomocy, bez odraczania przez inne działania. |
+
+Przygotuj trzy zapisy dokumentacyjne: jeden fakt dotyczący prośby, jedno działanie możliwe do potwierdzenia, jedno zagadnienie niewyjaśnione. Ustal, do jakiej właściwej roli należy dalsze wyjaśnienie. W modelu osoba przyjęła propozycję kontaktu, lecz nie otrzymano jeszcze potwierdzenia dostępności duszpasterza. Nie oznacza to wykonanej prośby. W innym wariancie osoba otrzymała informację o możliwości kontaktu z zespołem medycznym, lecz nie wiemy, czy nastąpiła konsultacja. Nie zapisuj, że dolegliwości ustąpiły. W przypadku przerwania rozmowy z powodu zagrożenia nie próbujemy doprowadzić do zaliczenia ćwiczenia przed podjęciem właściwej pomocy.
+
+**Przegląd odpowiedzi:** zaznacz błędne przejście od osobistego przekonania do decyzji klinicznej, od możliwości do potwierdzenia wykonania oraz od deklaracji religijnej do osądu człowieka. Oceniający sprawdza poprawne użycie źródeł i granicę wniosku, nie duchowy stan uczestnika. Wszelkie pytania dotyczące osobistego cierpienia mogą pozostać bez odpowiedzi; szkolenie umożliwia równoważne zadanie na danych fikcyjnych.
+
 ## 4. H5P — sens i odpowiedzialne wsparcie
 
 [Interaktywny H5P do pilotażu](h5p/61_04_mapa_cierpienia_i_wsparcia.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: sens, dobrowolność, miłość czynna, granice. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
@@ -67,5 +101,8 @@ Po 0–2 punkty za poprawną atrybucję źródła, rozróżnienie wypowiedzi, po
 3. Jan Paweł II. [Salvifici doloris](https://www.vatican.va/content/john-paul-ii/en/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html), 1984, nr 24, 28–29, EN.
 4. Jan Paweł II. [Salvifici doloris, wersja łacińska](https://www.vatican.va/content/john-paul-ii/la/apost_letters/1984/documents/hf_jp-ii_apl_11021984_salvifici-doloris.html), LA.
 5. Kongregacja Nauki Wiary. [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_pl.html), 2020, PL.
+
+6. KKK. [Respect for Human Life](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html), 2278–2279, EN.
+7. WHO. [Palliative care – fact sheet](https://www.who.int/news-room/fact-sheets/detail/palliative-care), EN.
 
 Dostęp 26.12.2026. Publiczne odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
