@@ -103,6 +103,55 @@ W modelowym rejestrze 12 osób otrzymało kartę informacyjną; 10 spośród nic
 
 W drugim przebiegu prowadzący podaje poprawioną wersję treści. Nie wiadomo, czy odbiorcy wcześniejszej wersji otrzymali aktualizację. Kursant przygotowuje neutralny zapis różnicy oraz wskazuje, które potwierdzenia trzeba uaktualnić. Nie przesyłamy rzeczywistych informacji, nie używamy osobistych danych i nie przeprowadzamy zabiegów. Nie nakłaniamy do kontynuacji mimo zgłoszonego braku zgody.
 
+## 9. Pracownia F — czy informacja jest zrozumiała, czy tylko potwierdzona?
+
+W [AHRQ, Health Literacy Universal Precautions Toolkit, narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) [8] opisano metodę teach-back. Służy sprawdzeniu, czy przekaz został wystarczająco jasno sformułowany, a nie egzaminowaniu rozmówcy. W ćwiczeniu posługujemy się wyłącznie fikcyjną informacją o zakresie usługi, bez instrukcji wykonania masażu. Rozmowa ma wyjaśnić potencjalny rezultat i ograniczenia, a nie wywołać zgodę. Metoda nie stanowi testu zdolności do podejmowania decyzji, diagnozy ani potwierdzenia prawnej ważności zgody.
+
+Grupa otrzymuje trzy uproszczone karty. Pierwsza zawiera opis usługi w zbyt specjalistycznym języku. Druga podaje oczekiwany rezultat w terminach ogólnych, bez stwierdzania pewnego efektu. Trzecia wyjaśnia, że w razie nowych lub niepokojących dolegliwości potrzebna jest odpowiednia ocena, niezależnie od planu wizyty. Każdy student przygotowuje krótkie autorskie objaśnienie jednej karty i jedno pytanie otwarte. Nie pyta o historię zdrowia partnera. Następnie recenzent wskazuje informację, którą mógłby różnie zrozumieć ktoś nieznający terminologii. Zadanie kończy się poprawą tekstu, nie rzeczywistą kwalifikacją.
+
+| Karta | Modelowo widoczne nieporozumienie | Odpowiedzialne wyjaśnienie |
+|---|---|---|
+| TB1 | Osoba rozumie słowo „prozdrowotny” jako gwarancję wyleczenia | Doprecyzuj charakter usługi i brak takiej gwarancji. |
+| TB2 | Osoba sądzi, że formularz zobowiązuje do kontynuacji mimo odmowy | Wyjaśnij możliwość zgłoszenia sprzeciwu i nie podejmuj czynności bez odpowiedniej zgody. |
+| TB3 | Rozmówca powtarza dokładnie tekst z formularza, lecz nie potrafi objaśnić jego znaczenia | Zmień sposób przekazu i daj czas na pytania, bez zawstydzania. |
+| TB4 | Informacja o bezpieczeństwie jest w formacie niedostępnym dla odbiorcy | Zaproponuj właściwą alternatywę i nie przyjmuj, że samo dostarczenie pliku wystarcza. |
+| TB5 | Rozmówca chce zakończyć rozmowę, choć nie ukończono formularza | Uszanować decyzję. Nie wymuszać odpowiedzi ani zgody. |
+| TB6 | W fikcyjnym modelu pojawia się ciężkie pogorszenie stanu | W rzeczywistej sytuacji zapewnić właściwą pilną pomoc, nie kontynuować rozmowy dla celów oceny. |
+
+Przygotuj dwa zdania: pierwsze wyjaśniające różnicę między celem usługi a określonym efektem u jednej osoby, drugie zapewniające, że pytania i odmowa są dopuszczalne. Nie wykorzystujemy tej informacji jako gotowego oświadczenia prawnego. Prowadzący sprawdza, czy uczestnik nie przerzucił odpowiedzialności za jasność przekazu na odbiorcę, a także czy nie przedstawia dobrej komunikacji jako testu klinicznego.
+
+## 10. Pracownia G — brak doniesień o szkodzie nie jest dowodem bezpieczeństwa
+
+[NCCIH](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) [3] przedstawia zarówno możliwe korzyści w konkretnych wskazaniach, jak i potrzebę uwzględnienia zagrożeń. [CONSORT Harms 2022](https://www.bmj.com/content/381/bmj-2022-073725) [9] dotyczy jakości raportowania szkód w badaniach losowych. Podkreśla znaczenie opisania metody i czasu gromadzenia danych oraz ograniczeń przy niedostatecznym monitorowaniu. Nie jest to instrukcja badania klinicznego w gabinecie. W naszym warsztacie wykorzystujemy abstrakcyjne rekordy, aby odróżnić pozytywny wynik, brak wyniku oraz brak informacji o określonym zdarzeniu.
+
+Na modelowej karcie publikacji A opisano 30 fikcyjnych rekordów z informacją o uciążliwości dolegliwości w jednym punkcie czasu, natomiast nie opisano sposobu zbierania danych o niepożądanych zdarzeniach. Publikacja B zawiera 30 rekordów i wcześniej zdefiniowaną metodę obserwacji określonej kategorii zdarzeń. W karcie B odnotowano zero zdarzeń w przyjętym przedziale. W obu przypadkach nie wolno twierdzić, że jakakolwiek czynność nigdy nie wywołuje szkody. W A brakuje istotnej informacji o pomiarze, w B odnotowana liczba zero ma konkretny zakres. Nie są to dane rzeczywistych badań masażu.
+
+| Modelowe pole | Rekord A | Rekord B |
+|---|---|---|
+| Liczba kart | 30 | 30 |
+| Wynik dotyczący samopoczucia | Podano | Podano |
+| Sposób rejestrowania zdarzeń | Nie opisano | Określony w modelu |
+| Zapis zdarzeń | Nieustalony | 0 w określonym okresie |
+| Wniosek | Brak podstaw do podania częstości | Można opisać wynik w zakresie tej obserwacji, nie całkowity brak ryzyka |
+
+### 10.1. Rachunek na trzech różnych mianownikach
+
+W trzecim, niezależnym modelu odnotowano 20 osób, 18 odpowiedziało na określone pytanie, 2 spośród odpowiadających wskazały wystąpienie niepożądanego zdarzenia. Wśród odpowiedzi jest to 2/18 ≈ 11,1%. W całym zbiorze udział osób z potwierdzonym zapisem wynosi 2/20 = 10%, lecz status pozostałych dwóch osób jest nieznany. Jeśli w modelu jednej osobie przypisano dwa odrębne zdarzenia, liczymy osobno osoby i zdarzenia; nie wolno dodawać zdarzeń do liczby osób. W rzeczywistej analizie potrzeba również odpowiedniego czasu obserwacji, definicji, danych o różnicach między grupami oraz niepewności wyniku. Nie podajemy tych liczbowych przykładów jako częstości powikłań masażu.
+
+W kolejnej rundzie fikcyjny autor reklamy wybiera tylko kartę B i chce opisać procedurę jako całkowicie pozbawioną ryzyka. Student przygotowuje krytykę tego wniosku, wskazując liczebność, zakres, czas i metodę obserwacji. Rzetelna informacja o bezpieczeństwie nie powinna polegać również na przesadnym straszeniu: z jednego zgłoszenia nie można wyprowadzać twierdzenia, że procedura zawsze powoduje szkodę. Wzorzec zaliczenia wymaga dwóch poprawnych odsetków, zachowania odrębnych mianowników oraz wskazania jednej ważnej niepewności.
+
+### 10.2. Zakończenie i zapis granic
+
+W arkuszu końcowym każdy uczestnik zapisuje, czy informacja dotyczy celu, możliwej korzyści, wiarygodności dowodu, zgody czy bezpieczeństwa. Odpowiedzialna komunikacja wymaga uwzględniania wszystkich tych pól, lecz poprawne wypełnienie arkusza nie stanowi kwalifikacji do wykonywania zabiegu. Jeśli złożone pytanie przekracza uprawnienia, należy uczciwie odesłać do właściwej osoby. Nie wprowadzamy technik masażu, schematów ucisku ani samodzielnych rozpoznań. Materiał wymaga niezależnego przeglądu klinicznego, prawnego i dydaktycznego.
+
+### 10.3. Jak rozróżnić rezultat krótkotrwały i trwały?
+
+Kolejny model zawiera dwa formularze odnoszące się do tego samego fikcyjnego celu. Pierwszy zapisano natychmiast po czynności, drugi po pewnym czasie, ale nie określono przedziału. Nawet przy identycznym sformułowaniu pytania nie można mówić o trwałości wyniku na podstawie takiego zapisu. Kryterium czasu powinno wynikać z celu badania i sposobu zbierania danych. W [materiałach NCCIH o masażu](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) [3] znaczenie poszczególnych wyników jest rozpatrywane w odniesieniu do określonych problemów i jakości badań. W ramach kursu odróżniamy opisaną korzyść krótkotrwałą od uogólnienia na inny okres.
+
+Wybierz po jednym modelowym zdaniu w trzech kategoriach: deklaracja samopoczucia, wynik opisany jako zmierzony oraz nieuzasadnione twierdzenie o trwałym wyleczeniu. Ustal, czy użyte określenie ma podstawę. Jeśli ktoś uznaje pojęcia „poprawa” i „wyleczenie” za synonimy, wyjaśnij różnicę w języku dostosowanym do odbiorcy. Wskaż, czego nie wiadomo o okresie obserwacji i przyczynach zmiany. Nie należy proponować kolejnych wizyt wyłącznie w celu potwierdzenia twierdzenia reklamowego. 
+
+Na zakończenie student formułuje uczciwą odpowiedź na fikcyjne pytanie o to, jak określić oczekiwany efekt: opisuje uzgodniony cel i obecny zakres wiedzy, nie przewiduje indywidualnego wyniku ani nie narzuca terminu. Recenzent sprawdza poprawność pojęć, nie ocenia prywatnych motywów rozmówcy. W ramach ćwiczenia nie obdzwania się klientów i nie pozyskuje relacji od prawdziwych osób. W razie braku porównywalnego pomiaru zachowaj wyraźnie oznaczoną niepewność. 
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -114,6 +163,9 @@ W drugim przebiegu prowadzący podaje poprawioną wersję treści. Nie wiadomo, 
 6. NCCIH. [Finding Health Information Online](https://www.nccih.nih.gov/health/know-science/finding-and-evaluating-online-resources/finding-health-information-online/how-do-you-know-the-information-is-accurate), EN.
 7. RPP. [Wytyczne dotyczące wyrażania świadomej zgody](https://nawigatorpacjenta.rpp.gov.pl/wp-content/uploads/2024/02/RPP_Zgoda_pacjenta.pdf#page=19), PL.
 
-Dostęp 26.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
+8. AHRQ. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN.
+9. Junqueira DR, et al. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. https://www.bmj.com/content/381/bmj-2022-073725
+
+Dostęp 26.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: osiągnięto cel objętości 2500 słów, materiał do recenzji, niezależna recenzja i test Moodle otwarte.
 
 <!-- subch-v2 -->
