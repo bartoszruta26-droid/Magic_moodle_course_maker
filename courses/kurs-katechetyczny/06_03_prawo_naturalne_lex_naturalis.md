@@ -92,6 +92,30 @@ W modelu A z dziesięciu zaplanowanych materiałów osiem udostępniono w dwóch
 
 [Interaktywna infografika H5P do pilotażu](h5p/06_03_mapa_prawa_naturalnego.h5p) łączy cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela §6 i wcześniejszy schemat. Nie rozstrzyga osobistych spraw sumienia ani nie nadaje uprawnień. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Ćwiczenie nie zmienia wcześniejszych kryteriów zaliczenia.
 
+## 8. Pracownia E — roztropność i sprawiedliwość w wyborze konkretnego środka
+
+W [KKK 1806–1807](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html) [8] roztropność wiąże się z rozeznawaniem dobra i właściwych środków, sprawiedliwość zaś z uznawaniem tego, co należne Bogu i bliźniemu. Te cnoty nie sprowadzają się do zręczności w osiąganiu własnych celów. Zasada ochrony godności człowieka wymaga przełożenia jej na działanie, które uwzględnia rzeczywiste okoliczności i nie narusza innych dóbr. [KKK 1750–1754](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html) [9] rozróżnia przedmiot wyboru, intencję i okoliczności działania. Dobra intencja sama nie czyni dopuszczalnym każdego środka. Nie orzekamy o czyimś sumieniu ani osobistej winie.
+
+Fikcyjna grupa pracuje nad rozdzieleniem wspólnego zasobu między trzy zaplanowane inicjatywy. Każda ma inny cel, czas i wymagania. Na karcie nie ma jeszcze wiarygodnych danych o potrzebach. Organizator proponuje wybór według sympatii do osób, które je reprezentują. Uczestnik zamiast tego ustala, do jakiego celu przeznaczono zasób, jakie są jawne i racjonalne kryteria oraz kto ma kompetencję do podjęcia decyzji. Nie rozstrzygamy wydatkowania rzeczywistych środków. Uczymy się przedstawiać uzasadnienie, które nie poniża osób i dopuszcza korektę przy nowych informacjach.
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| PN13 | Każdy środek prowadzący do słusznego celu uznano za moralnie dopuszczalny. | Oddzielić cel od przedmiotu wyboru; sprawdzić, czy środek nie narusza dobra osoby. |
+| PN14 | Zasób ma być przyznany na podstawie osobistej sympatii, bez jawnych kryteriów. | Uwzględnić należne prawa, właściwy cel i odpowiedzialność decydenta. |
+| PN15 | Wybór środka oparto na niezweryfikowanej informacji. | Rozpoznać ograniczenie i ustalić fakty; nie odraczać pilnej ochrony w realnym zagrożeniu. |
+
+## 9. Pracownia F — weryfikacja zastosowania zasady
+
+W modelowym raporcie uzgodniono 10 czynności organizacyjnych, dla siedmiu wskazano odpowiedzialne role, a pięć z tych siedmiu ma potwierdzenie wykonania. 7/10 = 70%, 5/10 = 50%, a 5/7 ≈ 71,4%. Są to liczby dotyczące dokumentacji i wykonania określonych działań, nie ocena moralna organizatora. Samo wykonanie zadania nie potwierdza jeszcze, że wybrany sposób był odpowiedni. Właściwa kontrola obejmuje skutki, prawa osób i możliwość korekty stosowania zasady.
+
+| Karta | Modelowy problem | Właściwy kierunek |
+|---|---|---|
+| PN16 | Zadanie zrealizowano, lecz nie zbadano czy osiągnięto założony cel. | Odróżnić wykonanie od efektu. |
+| PN17 | Pomyłkę poprawiono, ale nie odnotowano zmiany informacji. | Przedstawić sprostowanie we właściwym miejscu. |
+| PN18 | Recenzent domaga się osobistego wyznania w zamian za zaliczenie karty. | Ocenić uzasadnienie, respektować wolność i prywatność. |
+
+Uczestnik formułuje jedno pytanie, które pozwoliłoby skontrolować skutek wybranego działania. W dalszej analizie nie interpretuje braku odpowiedzi jako złej intencji drugiej osoby. W [KKK 1786–1789](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html) [10] podkreślono potrzebę formacji osądu i poszukiwania dobra. Nie zastępujemy zgromadzonymi kartami osobistego rozeznawania, porady uprawnionej osoby ani właściwych procedur. Nie trzeba dzielić się prywatną sytuacją. Zachowany H5P służy powtórzeniu wcześniejszej mapy, nowe karty przeznaczono do samodzielnej pracy.
+
 ## Bibliografia
 
 1. Tomasz z Akwinu. *Summa theologiae*, I-II, q. 91, a. 2. https://www.newadvent.org/summa/2091.htm
@@ -102,5 +126,9 @@ W modelu A z dziesięciu zaplanowanych materiałów osiem udostępniono w dwóch
 6. Tomasz z Akwinu. *Summa theologiae*, I-II, q. 95, a. 2. https://www.newadvent.org/summa/2095.htm
 
 7. Międzynarodowa Komisja Teologiczna. [W poszukiwaniu etyki uniwersalnej: nowe spojrzenie na prawo naturalne](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_con_cfaith_doc_20090520_legge-naturale_pl.html), 2009, PL; dostęp 26.12.2026. Ponownie odczytano [2], bez reprodukcji.
+
+8. KKK. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), 1806–1807, EN.
+9. KKK. [The Sources of Morality](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), 1750–1754, EN.
+10. KKK. [To Choose in Accord With Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), 1786–1789, EN. Nowe odsyłacze sprawdzono 27.12.2026.
 
 Status: opracowanie praktyczne do recenzji; nie spełnia jeszcze całego standardu objętości lekcji, wymaga dalszego rozwinięcia, recenzji H5P, walidacji diagramu i próbnego importu Moodle.
