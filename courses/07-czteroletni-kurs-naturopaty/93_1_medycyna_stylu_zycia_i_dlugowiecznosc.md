@@ -66,6 +66,39 @@ W Polsce przykładem publicznego programu bilansu zdrowia jest Moje Zdrowie [8];
 
 20 punktów za właściwy cel, odróżnienie dowodów, obliczenia, bezpieczeństwo i respektowanie kompetencji (po 4). Minimum 15/20 i brak błędu krytycznego: nieuzasadnionej obietnicy wydłużenia życia, zachęcania do eksperymentalnego leczenia lub odkładania pomocy medycznej.
 
+## 7. Pracownia D — długość życia i oczekiwana długość życia w zdrowiu
+
+[WHO: Life expectancy](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/life-expectancy) [9] oraz [Healthy life expectancy, HALE](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-ghe-hale-healthy-life-expectancy) [10] opisują wskaźniki populacyjne. Oczekiwana długość życia (LE) jest oszacowaniem uwzględniającym umieralność zależną od wieku i płci w określonym okresie. HALE dodatkowo bierze pod uwagę utratę zdrowia w sposób ważony. Różnicy między LE a HALE nie należy utożsamiać z liczbą kalendarzowych lat choroby konkretnego człowieka. Oba wskaźniki odnoszą się do określonej populacji, wieku odniesienia, okresu i metody szacowania. Nie są indywidualną prognozą przeżycia. Funkcjonowanie osoby zależy także od warunków środowiskowych; choroba lub niepełnosprawność nie przesądza o jej godności ani sensie życia.
+
+Poniższe wyniki są całkowicie fikcyjne, nie pochodzą z bazy WHO ani z badań klinicznych.
+
+| Model | LE od urodzenia | HALE od urodzenia | Różnica LE − HALE |
+|---|---:|---:|---:|
+| A, okres 1 | 80 | 70 | 10 |
+| A, okres 2 | 82 | 71 | 11 |
+| B, okres 1 | 77 | 67 | 10 |
+
+W A oczekiwana długość życia zwiększyła się o dwie jednostki lat, a HALE o jedną, przy założeniu zgodności metod i odniesienia do tej samej populacji. Różnica wskaźników wzrosła z 10 do 11. Nie opisuje to losu pojedynczej osoby ani dokładnej liczby lat przeżytych z określoną chorobą. Nie wiemy, jaki był udział czynników środowiskowych, zmian w opiece lub zmian metodologicznych, gdyż nie jest to rzeczywista analiza danych. Różnica A i B dla okresu 1 wynosi trzy lata zarówno w LE, jak i HALE. Nie interpretuje się jej jako efektu pojedynczego produktu czy zachowania.
+
+## 8. Pracownia E — kontrola porównywalności serii
+
+WHO w metadanych HALE [10] ostrzega, że zmiany metody i danych źródłowych mogą uniemożliwiać bezpośrednie porównanie wskaźników z poprzednimi publikacjami. Przed obliczeniem zmian trzeba sprawdzić, czy jednakowo zdefiniowano populację, punkt odniesienia i wersję serii. Rozpoznaj rodzaj nieuprawnionego porównania w następujących kartach:
+
+| Karta | Modelowy problem | Korekta |
+|---|---|---|
+| DL1 | Wskaźnik od urodzenia zestawiono z pozostałymi latami w wieku 65 lat | Ustal wspólny wiek odniesienia. |
+| DL2 | Porównano odmiennie zdefiniowane grupy populacji | Zachowaj odrębne grupy lub odpowiednio uzgodnij dane. |
+| DL3 | W opisie zamieniono LE na HALE | Wskaż definicję każdego wskaźnika. |
+| DL4 | Uznano różnicę wskaźników za dokładny przebieg życia jednej osoby | Wyjaśnij charakter oszacowania populacyjnego. |
+| DL5 | Poprawa markera w reklamie ma „dodawać lata HALE” | Brak podstaw do takiego przeliczenia. |
+| DL6 | Odczytano wydania danych o różnych metodach | Sprawdzić możliwość porównania, nie przypisywać różnicy zmianie zdrowia. |
+
+W parach przygotuj kartę odczytu metadanych: nazwa wskaźnika, wiek odniesienia, okres, populacja, jednostka, wersja zestawu. Druga osoba zaznacza, czy dane w modelu są porównywalne. Nie pobieramy historii zdrowia uczestników ani nie podajemy indywidualnej prognozy. Ocena (0–6): po jednym punkcie za każde kompletne pole oraz warunek braku błędnej interpretacji wskaźnika jako indywidualnego efektu leczenia.
+
+### 8.1. H5P — rozróżnij wskaźniki długowieczności
+
+[Pakiet H5P do pilotażu](h5p/93_01_wskazniki_dlugowiecznosci.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne. Alternatywa tekstowa: tabele i opis §§7–8. Nie służy obliczaniu wieku biologicznego ani prognozowaniu życia jednostki. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
 ## Bibliografia
 
 1. WHO. Healthy ageing and functional ability. https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability
@@ -77,4 +110,7 @@ W Polsce przykładem publicznego programu bilansu zdrowia jest Moje Zdrowie [8];
 7. NIA. Dietary Supplements for Older Adults. https://www.nia.nih.gov/health/vitamins-and-supplements/dietary-supplements-older-adults
 8. Pacjent.gov.pl. Program Moje Zdrowie. https://pacjent.gov.pl/program-moje-zdrowie
 
-Źródła sprawdzono 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej oraz próbnego importu Moodle.
+9. WHO. [Life expectancy](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/life-expectancy), EN.
+10. WHO. [Healthy life expectancy (HALE)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-ghe-hale-healthy-life-expectancy), EN.
+
+Nowe źródła sprawdzono 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Pierwotne sprawdzenie: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej oraz próbnego importu Moodle.
