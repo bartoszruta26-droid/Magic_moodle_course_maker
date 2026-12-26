@@ -93,6 +93,42 @@ Każdy student sporządza kartę z celem, typem materiału, warunkami zadania, o
 
 Sześć obszarów 0–2 pkt: budowa i funkcja, transport, obliczenia skali, obliczenia odsetka, bezpieczeństwo materiału oraz oddzielenie obserwacji od diagnozy. Dydaktyczny próg zaliczenia 10/12 i brak błędu krytycznego. Błędem krytycznym jest m.in. samodzielne pobieranie biologicznych próbek w ramach warsztatu lub wyciąganie klinicznej diagnozy z materiału szkoleniowego. Po omówieniu uczeń poprawia metodę i rozwiązuje nowy zestaw z innymi liczbami.
 
+
+## 7. Pracownia modelu dyfuzji – bilans, gradient i ograniczenia animacji
+
+Przed przystąpieniem do odczytu wyników należy ustalić, jaka substancja jest reprezentowana przez żetony. W podstawowym modelu pracujemy z umowną substancją obojętną elektrycznie, a przedziały A i B mają jednakową objętość. Błona jest dla tej substancji przepuszczalna. Zmiana liczby żetonów przedstawia jedynie bilans transportu, nie rzeczywiste położenia kolejnych cząsteczek. Różne substancje w żywej komórce mogą mieć odrębne gradienty i korzystać z innych mechanizmów transportowych. Zobacz [OpenStax Biology 2e, 5.2 Passive Transport](https://openstax.org/books/biology-2e/pages/5-2-passive-transport) [6] oraz [5.3 Active Transport](https://openstax.org/books/biology-2e/pages/5-3-active-transport) [7]. Nie przenosimy modelu do decyzji o podawaniu płynów, leków i innych substancji.
+
+W [interaktywnym H5P – model dyfuzji](h5p/04_01_dyfuzja.h5p) (639592 B) umieszczono klikalną mapę czterech stanów, cztery ręcznie wybierane grafiki z liczbami i żetonami, GIF zmieniający rozkład żetonów (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z objaśnieniami. Każda kropka na kolejnych grafikach odpowiada dziesięciu żetonom. W przeciwieństwie do schematu pola wprowadzającego etapy przedstawiają zmianę bilansu między dwoma przedziałami. Stan początkowy 80/20 przechodzi przez umowne stany 70/30 i 60/40, aż do 50/50. Czas animacji nie oznacza czasu dyfuzji. Prowadzący może pominąć animację i wykorzystać tabelę. Struktura archiwum content-only została sprawdzona; wymagane wersje bibliotek wskazuje manifest. Nie potwierdzono renderowania, działania na urządzeniu ani importu Moodle.
+
+### Ćwiczenie 1. Analiza bilansu
+
+| Stan | Liczba A | Liczba B | Suma | Różnica A − B |
+|---|---:|---:|---:|---:|
+| Początek | 80 | 20 | 100 | 60 |
+| Umowny etap 2 | 70 | 30 | 100 | 40 |
+| Umowny etap 3 | 60 | 40 | 100 | 20 |
+| Umowny etap 4 | 50 | 50 | 100 | 0 |
+
+Student oblicza sumę oraz różnicę we wszystkich stanach. Wynik pokazuje, że liczba obiektów w całym modelu jest stała, ale bilans w przedziałach się zmienia. Zmniejszanie różnicy liczby żetonów przy równej objętości odpowiada malejącej różnicy modelowych stężeń. Nie dowodzi jednak, że zmiana następuje w równych odstępach czasu. Jeśli animacja przechodzi do następnego obrazu po 0,8 sekundy, jest to parametr prezentacji dydaktycznej, a nie zmierzona wartość fizyczna.
+
+### Ćwiczenie 2. Zmiana objętości
+
+W drugim, odrębnym modelu przedział A ma dwie jednostki objętości, przedział B jedną. Liczby obiektów wynoszą 60 i 40. Uczestnik oblicza modelowe stężenia: A = 60/2 = 30 żetonów na jednostkę objętości, B = 40/1 = 40 żetonów na jednostkę objętości. W tym przykładzie większa liczba cząsteczek w przedziale A nie oznacza większego stężenia. Dla substancji obojętnej, przy wyłącznym mechanizmie biernym i opisanych uproszczeniach, kierunek przepływu wypadkowego jest od B do A. W ćwiczeniu nie trzeba wyznaczać dokładnego momentu osiągnięcia równowagi.
+
+Zadaj dodatkowe pytanie: gdyby w modelu były trzy jednakowe jednostki objętości ogółem i łącznie 90 żetonów tej samej substancji, ile wyniosłoby stężenie w równowadze? Wynik 30 żetonów na jednostkę; po stronie A byłoby 60, a B 30. Równość stężenia nie oznacza równości liczby obiektów, gdy objętości są różne. Należy zachować przyjęte założenie stałych objętości.
+
+### Ćwiczenie 3. Audyt modelu i granic wnioskowania
+
+| Zmieniona przesłanka | Co trzeba poprawić w modelu |
+|---|---|
+| Błona nie przepuszcza danej substancji | Nie przewidujemy jej prostego transportu przez błonę. |
+| Cząsteczki mają ładunek | Dla jonów istotny jest gradient elektrochemiczny, nie sama koncentracja. |
+| Zmienia się objętość przedziałów | Należy ponownie obliczyć stężenia. |
+| Dodajemy nową substancję | Trzeba określić jej osobną przepuszczalność i gradient. |
+
+Uczestnik przedstawia jedną poprawną obserwację, jedno ograniczenie i jedną hipotezę wymagającą dalszej informacji. Przykład: „Łączna liczba żetonów wynosi 100; animacja nie pozwala obliczyć współczynnika dyfuzji; do takiego obliczenia byłyby potrzebne parametry fizyczne oraz odpowiednia metoda pomiaru”. Nie prowadzimy badań na materiałach biologicznych i nie ustalamy dawkowania na podstawie tych danych.
+
+
 ## Bibliografia
 
 1. National Human Genome Research Institute. Talking Glossary of Genetic Terms [Internet]. [dostęp 24.12.2026]. https://www.genome.gov/genetics-glossary
@@ -100,5 +136,8 @@ Sześć obszarów 0–2 pkt: budowa i funkcja, transport, obliczenia skali, obli
 3. Centers for Disease Control and Prevention; National Institutes of Health. Biosafety in Microbiological and Biomedical Laboratories. 6th ed. [Internet]. [dostęp 24.12.2026]. https://www.cdc.gov/labs/BMBL/index.html
 4. National Cancer Institute. What Is Cancer? [Internet]. [dostęp 24.12.2026]. https://www.cancer.gov/about-cancer/understanding/what-is-cancer
 5. National Cancer Institute. SEER Training Modules: Cell Biology of Cancer [Internet]. [dostęp 24.12.2026]. https://training.seer.cancer.gov/disease/cancer/biology/
+
+6. OpenStax. Biology 2e. 5.2 Passive Transport. [Internet, EN; dostęp 26.12.2026]. https://openstax.org/books/biology-2e/pages/5-2-passive-transport
+7. OpenStax. Biology 2e. 5.3 Active Transport. [Internet, EN; dostęp 26.12.2026]. https://openstax.org/books/biology-2e/pages/5-3-active-transport
 
 **Status:** autorski podrozdział praktyczny do recenzji biologa medycznego, weryfikacji procedur pracowni oraz importu próbnego Moodle. Obliczenia nie pochodzą z badań pacjentów.
