@@ -55,7 +55,7 @@ Lista nie obejmuje wszystkich przeciwwskazań. W rzeczywistej sytuacji zagrożen
 
 Fikcyjna karta fizjoterapeuty zawiera pomiar czynnego zgięcia łokcia: w pierwszym badaniu 85°, w późniejszym 100°. Oba wpisy odnoszą się do zgięcia tej samej strony, lecz w drugim nie podano sposobu stabilizacji. Zmiana bezwzględna = 100°−85° = 15°. Nie można stwierdzić poprawy ponad błąd pomiaru bez znajomości warunków i wiarygodności narzędzia.
 
-W drugim przypadku fikcyjna karta opisuje funkcjonalną trudność w czynności ubierania ocenianą przez osobę na autorskiej skali 0–10. Zapis wynosił 8 na początku i 6 na kontroli. Różnica −2 punkty; względnie (8−6)/8 × 100% = 25%. Jest to zmiana opisu trudności, nie procentowa poprawa siły czy wyleczenia. Nie odczytujemy wyniku jako walidowanego testu funkcjonalnego i nie porównujemy go bezpośrednio z kątami ROM.
+W drugim przypadku fikcyjna karta opisuje funkcjonalną trudność w czynności ubierania ocenianą przez osobę na autorskiej skali 0–10. Zapis wynosił 8 na początku i 6 na kontroli. Różnica −2 punkty; względnie (8−6)/8 × 100% = 25%. Rachunek procentowy jest jedynie arytmetyką na umownych ocenach; na skali porządkowej nie musi mieć interpretacji ilorazowej. Nie jest to procentowa poprawa siły, funkcji ani wyleczenia. Nie odczytujemy wyniku jako walidowanego testu funkcjonalnego i nie porównujemy go bezpośrednio z kątami ROM.
 
 Ćwiczenie: podaj trzy przesłanki porównywalności wyników, np. ten sam sposób pomiaru, pozycja oraz strona ciała. Zapisz również, czy w pomiarze był ból, ograniczenie wynikające z zaleceń lub zmiana stanu. W realnej opiece pomiar i jego interpretacja wymagają kwalifikacji.
 
@@ -70,6 +70,35 @@ W drugim przypadku fikcyjna karta opisuje funkcjonalną trudność w czynności 
 
 Ocena 20 pkt: pojęcia 4, analiza sześciu przypadków 6, powiązanie ruchu z funkcją 4, obliczenia 4, dokumentacja 2. Pominięcie zagrożenia, wymuszanie zakresu lub dowolne zwiększanie obciążenia wymaga poprawy niezależnie od wyniku. Zaliczenie nie stanowi uprawnienia do samodzielnego prowadzenia kinezyterapii.
 
+## 7. Pracownia IV — geometria nie jest receptą ćwiczenia
+
+W [WHO, ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/) [5] funkcjonowanie rozpatruje się w kontekście człowieka i jego otoczenia. Z tego względu opis kąta lub pojedynczej cechy ruchu nie zastępuje oceny tego, co osoba robi w codziennym życiu. [WHO – pakiet interwencji rehabilitacyjnych](https://www.who.int/publications/i/item/9789240071100/) [1] uwzględnia m.in. wymagane zasoby i kwalifikacje, a [NICE NG226](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations) [2] odnosi dobór ćwiczeń do potrzeb osoby z chorobą zwyrodnieniową stawów. To nie uzasadnia przepisywania ćwiczeń przez kursanta ani wyznaczania progów kąta dla każdej osoby.
+
+Zadanie dotyczy dwóch odcinków na kartce, których wspólny koniec reprezentuje wierzchołek kąta. Na czterech oddzielnych schematach zaznaczono 30°, 60°, 90° i 120°. Nie są to kąty zalecane dla stawu, zakresy bezpieczne dla pacjenta ani etapy progresji ćwiczenia. Prowadzący nie wykonuje ruchów na człowieku; zajęcia obejmują jedynie porównanie czterech modeli geometrycznych.
+
+[H5P — Kąt modelowy a funkcja](h5p/42_01_cztery_katy_modelowe.h5p) zawiera klikaną infografikę, cztery wybierane graficzne modele odcinków tworzących kąty 30°, 60°, 90° i 120°, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: cztery odrębne schematy, jeden odcinek skierowany w prawo, drugi pod określonym kątem. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
+| Porównanie | Obliczenie na kartce | Ograniczenie |
+| --- | --- | --- |
+| 30° i 60° | 60 − 30 = 30° | To różnica kątów geometrycznych, nie zalecenie. |
+| 60° i 90° | 90 − 60 = 30° | Taka sama różnica nie opisuje funkcji człowieka. |
+| 90° i 120° | 120 − 90 = 30° | Nie jest wskazaniem do zwiększania zakresu. |
+| 30° i 120° | 120 − 30 = 90° | Nie stanowi miary wyleczenia ani poprawy siły. |
+
+## 8. Pracownia V — audyt porównywalności i aktualności
+
+| Karta | Modelowy problem | Właściwe pytanie do dokumentacji |
+| --- | --- | --- |
+| R1 | Zapisano wartość kątową bez strony ciała | Której strony dotyczy raport? |
+| R2 | W dwóch raportach różna pozycja lub sposób stabilizacji | Czy warunki pomiaru pozwalają na porównanie? |
+| R3 | Zapisano wynik czynny oraz bierny | Czy parametry mają identyczną definicję? |
+| R4 | Nie wiadomo, czy plan jest aktualny po zmianie stanu | Który dokument zatwierdził właściwy specjalista? |
+| R5 | Zmieniła się liczba stopni, ale brak wiadomości o ważnej czynności | Czy osiągnięcie celu funkcjonalnego faktycznie potwierdzono? |
+| R6 | Fikcyjna karta opisuje nagłe pogorszenie w trakcie procedury | Nie kontynuować; priorytet właściwej pilnej pomocy. |
+
+Na każdej karcie student zaznacza informację potwierdzoną, nieustaloną i pytanie do właściwej roli. Nie wpisuje arbitralnych dawek, oporu, czasu lub progresji. W odniesieniu do polskich przepisów [art. 4 ustawy o zawodzie fizjoterapeuty](https://eli.gov.pl/api/acts/DU/2026/584/text/T/D20260584L.pdf) [3] ma szczegółowe warunki dotyczące kwalifikacji i samodzielności, a odpowiedzialność wymaga uwzględnienia konkretnej sytuacji. Wątpliwości nie rozstrzyga wynik niniejszego zadania.
+
+
 ## Bibliografia
 
 1. World Health Organization. Package of interventions for rehabilitation: module 2: musculoskeletal conditions. Geneva: WHO; 2023. [WHO](https://www.who.int/publications/i/item/9789240071100/).
@@ -77,4 +106,6 @@ Ocena 20 pkt: pojęcia 4, analiza sześciu przypadków 6, powiązanie ruchu z fu
 3. Ustawa z dnia 25 września 2015 r. o zawodzie fizjoterapeuty. Tekst jednolity Dz.U. 2026 poz. 584, art. 4. [ELI](https://eli.gov.pl/eli/DU/2026/584/ogl/pol).
 4. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. Dz.U. 2025 poz. 626, załącznik nr 12. [ELI](https://eli.gov.pl/eli/DU/2025/626/ogl).
 
-Źródła sprawdzono 24.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
+5. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/), EN, dostęp 26.12.2026. Odsyłacz do źródła, bez reprodukcji materiału.
+
+Źródła sprawdzono 24 i 26.12.2026. Recenzja i próba importu Moodle pozostają otwarte.
