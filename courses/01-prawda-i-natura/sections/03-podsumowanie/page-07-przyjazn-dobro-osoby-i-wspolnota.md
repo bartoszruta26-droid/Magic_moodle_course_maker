@@ -131,3 +131,134 @@ flowchart TD
 Publiczne opisy i adresy zweryfikowano 25.12.2026. Nie odtwarzano materiałów audiowizualnych i nie kopiowano ich do kursu. Wersje językowe jednego filmu nie stanowią niezależnych źródeł; służą porównaniu komunikacji. Przykłady i schemat stanowią autorskie narzędzia dydaktyczne, nie normy prawa kanonicznego ani państwowego.
 
 **Wniosek:** ani korzyść, ani radość nie są sprzeczne z przyjaźnią. Istotne jest, czy potrafimy zachować szacunek dla osoby także wtedy, gdy nie spełnia naszych oczekiwań. W życiu społecznym wyraża się to w jawnych regułach i otwartości na ludzi, których nie musimy znać osobiście, aby uwzględnić ich dobro.
+
+## 9. 🧭 Pracownia zgody praktycznej: wspólny cel, różne uzasadnienia i granice współdziałania
+
+Czy dwoje ludzi może być zgodnych w działaniu, choć nie podziela tego samego poglądu na świat? Czy prawdziwa przyjaźń wymaga, aby obie strony popierały wszystkie swoje decyzje? W poprzednim warsztacie rozróżnialiśmy podstawy więzi i uczciwe kryteria dostępu do wspólnego dobra. Tutaj przyglądamy się odrębnemu zagadnieniu: zakresowi rzeczywiście uzgodnionego działania. Uczestnik ćwiczy sporządzanie takiego zapisu współpracy, który nie udaje zgodności przekonań, nie fałszuje milczenia i pozostawia realną możliwość odmowy.
+
+Wszystkie przedstawione zespoły, protokoły i osoby są fikcyjne. Warsztat nie wymaga uczestniczenia w rzeczywistym sporze, ujawniania przekonań światopoglądowych, głosowania w sprawie prywatnej ani dołączania do organizacji religijnej. Nie jest też wykładem prawa państwowego ani kanonicznego. W ramach kursu odróżniamy interpretację historycznego argumentu filozoficznego, nauczanie Kościoła katolickiego i autorską metodę ćwiczenia. Ten podział pozwala uczestnikowi uzasadniać wybór bez domagania się, aby inni przyjęli jego przekonania jako warunek szacunku.
+
+### 9.1. 📚 Skąd wziąć rozróżnienie?
+
+W IX księdze *Etyki nikomachejskiej*, rozdziale 6, Arystoteles omawia zgodę (greckie homonoia) jako szczególną postać przyjaźni związaną z działaniami wspólnoty. Odróżnia ją od tożsamości opinii na dowolny temat. Można zgodnie uznawać pewne twierdzenie astronomiczne, lecz nie pozostawać z nikim w więzi ani nie mieć wspólnego zadania. Zgoda praktyczna dotyka natomiast tego, co uznajemy za sprawę istotną, czego chcemy dokonać i czy współdziałamy w dokonaniu uzgodnionego wyboru. Nie jest to definicja nowoczesnego demokratycznego głosowania, lecz argument filozoficzny dotyczący wspólnego życia. Historyczne uwarunkowania polis nie mogą być użyte jako usprawiedliwienie wykluczenia współczesnych uczestników z powodu różnic społecznych lub przekonań.
+
+Arystoteles pokazuje ponadto, że użycie tej samej nazwy celu nie gwarantuje zgody. Jeżeli obie strony deklarują pożądanie wspólnej funkcji, ale każda uważa, że wyłącznie ona powinna ją pełnić, ich decyzje pozostają w konflikcie. Przeniesienie tej myśli do pracowni edukacyjnej ujawnia konkretną pułapkę: dwie osoby mówią „chcemy porządku”, lecz jedna oczekuje jawnego terminarza, a druga chce samodzielnie zmieniać ten terminarz bez informacji. Nie mamy jeszcze wspólnej decyzji, choć użyto pozytywnego słowa. Z drugiej strony członkowie zespołu mogą odmiennie uzasadniać wartość porządku, a zarazem jednomyślnie ustalić datę spotkania i sposób jego dokumentowania.
+
+W chrześcijańskiej perspektywie *Fratelli tutti* 198–203 ukazuje społeczny dialog jako drogę spotkania osób i poszukiwania dobra wspólnego. Franciszek nie traktuje odmienności poglądów w każdym przypadku jako błędu do natychmiastowego usunięcia. W numerze 203 mówi o gotowości do dostrzeżenia uprawnionych przekonań i trosk rozmówcy. Własne stanowisko nie musi zniknąć, aby możliwe było słuchanie. To interpretacja określonej części oficjalnego nauczania katolickiego w kontekście całej encykliki, nie twierdzenie, że istnieje obowiązek złożenia wspólnej deklaracji przez wszystkie osoby uczestniczące w projekcie. Katolicka zasada dobrowolności aktu wiary, wyrażona między innymi w *Dignitatis humanae* 10, jest tutaj dodatkowym punktem odniesienia; sama technika protokołu, którą proponujemy poniżej, nie stanowi normy doktrynalnej ani prawnej.
+
+Wprowadzamy cztery pola zapisu dydaktycznego. **C** oznacza cel: jakie dobro lub problem przedstawiono jako wspólny. **U** oznacza uzasadnienie: jakie przesłanki i wartości przywołują poszczególne osoby. **Ś** oznacza środek: jaki konkretny sposób wykonania proponują, w jakim zakresie i do kiedy. **R** oznacza rolę: jakie rzeczywiście przyjęły zadania, a których nie przyjęły. Pola mogą mieć różne statusy: zgodne, rozbieżne, nierozstrzygnięte albo niewymagające uzgodnienia w tym projekcie. Nie przypisujemy człowiekowi statusu „zgodny” lub „niezgodny”. Opis dotyczy elementów decyzji. Zachowanie tej różnicy pomaga uniknąć osądu osoby na podstawie pojedynczego głosowania.
+
+| Pole | Co trzeba zapisać | Czego nie wolno domniemywać |
+|---|---|---|
+| C — cel | Które zadanie, dla kogo i po co | Że wszyscy identycznie pojmują dobro w całym życiu |
+| U — uzasadnienie | Racje istotne dla danej decyzji, jeśli podane dobrowolnie | Prywatnych przekonań nieujawnionych przez rozmówcę |
+| Ś — środek | Konkret, ograniczenia i czas obowiązywania | Poparcia dla każdej przyszłej odmiany działania |
+| R — rola | Kto dobrowolnie przyjął określoną czynność | Że obecność, milczenie lub znajomość oznaczają zgodę |
+
+![Cztery pola zgody: cel, uzasadnienie, środek i rola; osobno oznaczone zakresy zgodności i rozbieżności](przyjazn-zgoda-praktyczna.svg)
+
+*Rysunek 3. Autorska infografika. Kolejne plansze pokazują, że wspólny cel może współistnieć z różnymi uzasadnieniami, nieuzgodnionym środkiem oraz odrębnie przyjętymi rolami. Wszystkie znaczenia podano też w tekście.*
+
+```mermaid
+flowchart TD
+ A["Wspólne pytanie praktyczne"] --> B["Osobno: cel, przesłanki, środek, udział"]
+ B --> C{"Czy uzgodniono dokładne działanie?"}
+ C -->|Tak| D["Zapis zakresu i czasu"]
+ C -->|Nie| E["Zapis rozbieżności i następnego kroku"]
+ D --> F["Dobrowolne role i możliwość rewizji"]
+ E --> F
+ F --> G["Szacunek nie zależy od zgodności poglądów"]
+```
+
+**Alternatywa tekstowa:** wyodrębnij ze wspólnego pytania cel, uzasadnienia, środek i rolę. W razie dokładnego uzgodnienia działania zapisz jego zakres i czas. Jeżeli nie uzgodniono środka, zapisz różnicę i następny krok. Każda rola pozostaje dobrowolna, a decyzja może zostać poddana ponownej ocenie. Szacunek dla osoby nie zależy od zgodności wszystkich poglądów.
+
+### 9.2. 🧪 Praktyka — cztery fikcyjne protokoły
+
+#### Stacja A. Ta sama propozycja, dwa uzasadnienia
+
+Pracownia „Most” przygotowuje ogólnodostępną mapę lokalnych zasobów edukacyjnych. Fikcyjna postać A uzasadnia projekt chrześcijańską troską o bliźniego. Postać B odwołuje się do możliwości uczestnictwa i wzajemnej pomocy w społeczności bez deklaracji religijnej. Obie chcą, aby mapa zawierała adres zasobu, godziny, informację o dostępności i możliwość zgłoszenia błędu. Nie ustalono jeszcze, jak długo mapa ma być aktualizowana. A dobrowolnie przyjęła redakcję czterech opisów, B opracowanie krótkiego formularza informacyjnego. Nikt nie przyjął zarządzania zgłoszeniami po opublikowaniu mapy.
+
+W protokole pojawia się zdanie: „A i B potwierdzili wspólne przekonanie religijne i przyjęli opiekę nad mapą na czas nieokreślony”. Uczestnik ma znaleźć trzy twierdzenia, których dokumentacja nie uzasadnia. Najpierw porównaj uzasadnienie A z uzasadnieniem B. Potem zaznacz osobno zadania przyjęte i zadanie pozostające bez przypisanej osoby. Na końcu rozróżnij treść już uzgodnionej mapy od nieustalonego okresu aktualizacji. Nie przydzielaj zadania komuś tylko dlatego, że wydaje się naturalnym jego wykonawcą.
+
+| Część | Prawidłowy zapis roboczy |
+|---|---|
+| C | Przygotowanie dostępnej mapy zasobów |
+| U | A i B podały różne, niekoniecznie sprzeczne uzasadnienia |
+| Ś | Cztery rodzaje informacji uzgodniono; okres aktualizacji otwarty |
+| R | A redaguje cztery opisy, B opracowuje formularz; opieka nad zgłoszeniami nieprzypisana |
+
+**Rozwiązany przykład:** „A i B uzgodniły przygotowanie mapy z czterema wymienionymi rodzajami danych i podjęły wskazane zadania. Uzasadnienia pozostają indywidualne. Termin późniejszej aktualizacji oraz sposób obsługi zgłoszeń wymagają odrębnego uzgodnienia”. Nowy zapis nie osłabia współpracy, lecz precyzuje to, co faktycznie zostało uzgodnione. Ułatwia również kolejnym uczestnikom ustalenie, czy mogą pomóc bez konieczności przyjęcia cudzego uzasadnienia światopoglądowego. Nie przekształcamy czyjejkolwiek odmowy deklaracji religijnej w ocenę wartości osoby.
+
+Praca ucznia: przeformułuj ten protokół do jednej wiadomości skierowanej do osób zainteresowanych samą mapą, bez wymieniania prywatnych uzasadnień A i B. Następnie przygotuj odrębne pytanie o okres aktualizowania, w którym można udzielić odpowiedzi „nie podejmuję tego zadania”, bez dodatkowych wyjaśnień. To sprawdzian szacunku dla ograniczeń, a nie próba nakłonienia kogoś do dalszej pracy.
+
+#### Stacja B. Wspólny cel nie wskazuje jeszcze środka
+
+W fikcyjnej czytelni X chce zapewnić możliwość spokojnej lektury wszystkim uczestnikom. Y zgadza się z tym celem. X proponuje podział pokoju na dwie przestrzenie i zachowanie godzin swobodnych rozmów. Y proponuje całkowite wyciszenie pokoju przez okres wszystkich zajęć. W budynku znajduje się inne pomieszczenie, ale nie wiadomo, czy można z niego korzystać. Nikt nie zbadał potrzeb uczestników korzystających z rozmowy jako sposobu pracy nad tekstem. Pojawia się sugestia ogłoszenia pełnej zgody na rozwiązanie X, ponieważ obie postacie wcześniej użyły tego samego słowa „cisza”.
+
+Oceń, czy w opisie występuje konflikt o wartość czy o sposób realizacji wartości. Nie ma dowodu, że X nie ceni spokoju albo że Y nie szanuje rozmówców. Różnica dotyczy środków, a nie całej postawy etycznej. Nie można też stwierdzić, że istnieje bezkolizyjna trzecia możliwość, skoro nie ustalono dostępności drugiego pomieszczenia. W zapisie praktycznym warto przedstawić obie propozycje symetrycznie, oznaczyć brak rozstrzygnięcia i zidentyfikować konkretną potrzebną informację.
+
+**Rozwiązanie modelowe:** „Cel: możliwość spokojnej lektury. Rozbieżność: X proponuje przestrzenny i czasowy podział, Y pełne wyciszenie. Otwarta sprawa: dostępność innego pomieszczenia i potrzeby osób korzystających z rozmowy. Nie uzgodniono rozwiązania”. Następny krok można opisać jako sprawdzenie możliwości w fikcyjnym arkuszu, nie jako przesądzenie wyniku. Nie prowadzi się żadnej rzeczywistej ankiety ani rekrutacji. W ćwiczeniu nie ma obowiązku rozstrzygnięcia za wszelką cenę.
+
+Praca ucznia: napisz dwa różne komunikaty, jeden w którym odnotowano jedynie wspólny cel, drugi hipotetyczny po uzyskaniu informacji o dostępności pokoju. W drugiej wersji wyraźnie zaznacz warunek „jeżeli sala jest dostępna”. Nie wpisuj warunku jako już sprawdzonego faktu. Wskaż jedną możliwą rozbieżność, która mogłaby pozostać nawet po wyjaśnieniu tego warunku. Na przykład termin korzystania z pokoju może nadal nie odpowiadać obu propozycjom.
+
+#### Stacja C. Udział w rozmowie a przyjęcie roli
+
+W pracowni „Notatnik” trzy osoby analizują propozycję wspólnego opracowania tekstu. P mówi: „Przyjdę wysłuchać propozycji”. Q mówi: „Zgadzam się na pracę nad rozdziałem pierwszym, nie drugim”. R nie odpowiada na zaproszenie. Po spotkaniu sekretarz wpisuje: „P, Q i R zaakceptowali cały projekt”. Żadna osoba nie została upoważniona do reprezentowania pozostałych. Czynność sekretarza jest elementem fikcyjnej sytuacji edukacyjnej, nie oceną rzeczywistej instytucji.
+
+Zbuduj macierz statusów dla każdej osoby. Osobno zaznacz informację o obecności, zgodę na konkretną treść i przyjęte zadanie. P deklaruje gotowość wysłuchania, co nie mówi o zgodzie na projekt. Q przyjęła część, co nie pozwala rozszerzyć zgody na dalsze rozdziały. R nie odpowiedziała; nie wiadomo, czy otrzymała wiadomość, rozważa propozycję czy nie chce uczestniczyć. Żadnej z tych możliwości nie wpisujemy jako faktu bez wskazanej podstawy.
+
+| Osoba | Zadeklarowany udział | Przyjęta rola | Nieustalone |
+|---|---|---|---|
+| P | Wysłuchanie propozycji | Brak przyjętego zadania | Poparcie projektu |
+| Q | Praca nad częścią pierwszą | Rozdział pierwszy | Dalsze role |
+| R | Brak odpowiedzi | Nie ustalono | Otrzymanie zaproszenia i stanowisko |
+
+**Rozwiązany przykład:** Uczestnik sporządza nowy protokół i usuwa nieuzasadnione słowo „wszyscy”. Jeżeli przygotowywana jest lista wykonawców pierwszego rozdziału, wpisuje wyłącznie Q. Może pozostać otwarta możliwość przyszłego porozumienia, jednak nadzieja na zgodę nie jest zgodą obecnie uzyskaną. Zaproszenie do rozmowy powinno pozostawiać możliwość bezpiecznego wycofania się bez obawy o utratę szacunku. Nie wymaga się od P czy R tłumaczenia prywatnych powodów odmowy.
+
+Praca ucznia: przygotuj jedno neutralne pytanie do R dotyczące wyłącznie tego, czy chce odpowiedzieć na propozycję. Wypisz trzy warianty odpowiedzi bez domniemania: „chcę uczestniczyć w rozmowie”, „podejmuję konkretną rolę”, „nie podejmuję roli”. Uzasadnij, dlaczego żaden wariant nie może być domyślnie przypisany. W rzeczywistej relacji brak odpowiedzi należy traktować z szacunkiem, a nie jako zaproszenie do ponawiania nacisku.
+
+#### Stacja D. Zmiana zakresu po uzgodnieniu
+
+Fikcyjna grupa „Punkt” uzgodniła wspólne przygotowanie jednej strony streszczenia książki na piątek. Jedna osoba zaproponowała następnie zamianę pracy w cykl cotygodniowych spotkań i publiczne podpisanie wspólnej deklaracji. W protokole zachowano datę pierwotnego uzgodnienia, ale zmieniono opis celu. Wszyscy mogą mieć pozytywny stosunek do uczenia się, jednak nowy zakres niesie inne zobowiązania oraz osobne pytanie o publiczne ujawnienie podpisu. Nie ma informacji, że ktokolwiek wyraził zgodę na zmianę.
+
+Rozpoznaj, co pozostaje w mocy jako fakt opisowy: uzgodniono jedną stronę na piątek. Czego nie wiadomo: czy grupa chce działać cyklicznie i podpisywać deklarację. Zaproponuj odrębne dokumentowanie nowej propozycji, pozostawiając pierwotny zapis jako historyczny. Zgoda na pracę nad streszczeniem nie jest zgodą na publiczną deklarację. Nawet jeśli osoba chce wykonać oba zadania, jej decyzja powinna występować w odrębnym polu. Zapis wersji pomaga rozpoznać, czy rozmówcy rozumieli to samo przedsięwzięcie.
+
+**Przykład rozwiązany:** „Wersja 1: jedna strona streszczenia do piątku. Wersja 2, propozycja niesfinalizowana: cykl spotkań oraz publiczna deklaracja. Wersja 2 nie jest objęta wcześniejszym uzgodnieniem”. Dodatkowo uczestnik zaznacza równorzędne możliwości: przyjęcie nowej propozycji, ograniczenie udziału do pierwszego zadania, odmowa dalszej współpracy. Nie klasyfikuje tych wyborów jako mierników przyjaźni czy wiary. Utrzymanie szacunku wobec osoby, która odmawia rozszerzenia swojego udziału, realizuje ważną zasadę całego kursu.
+
+W dodatkowej wersji protokołu D jedna z osób zgadza się wyłącznie na cykl spotkań bez deklaracji publicznej, a druga wyłącznie na przygotowanie streszczenia. Uczestnik powinien zapisać osobne odpowiedzi dla obu rozszerzeń, zamiast scalić je w jedną kolumnę „zgoda na wersję 2”. Poprawny zapis pokazuje, że nie istnieje jeszcze wspólne uzgodnienie całego pakietu. Następny krok może polegać na oddzielnym rozważeniu obu spraw; nie przesądza wyniku. Takie rozbicie chroni prawdę o tym, czego dotyczy każda odpowiedź, oraz ułatwia wycofanie lub zmianę jednego elementu bez przypisywania zmiany pozostałym. Przetestuj zapis, odczytując go osobie, która nie zna historii projektu: czy potrafi wskazać dotychczasowe zobowiązania bez zgadywania? Jeśli nie, dopisz wersję i zakres.
+
+### 9.3. ✍️ Samodzielna praca i klucz
+
+1. **Dwa uzasadnienia:** na podstawie A napisz komunikat publiczny o mapie, który nie przypisuje nikomu przekonań. **Klucz:** opisuje wspólny zakres czterech danych, podaje nierozstrzygnięty okres aktualizacji i nie wymienia przekonań jako warunku uczestnictwa.
+2. **Brak wspólnego środka:** na podstawie B podaj cel, obie propozycje i jedną niewiadomą. **Klucz:** spokojna lektura; podział przestrzeni/czasu vs wyciszenie; dostępność pomieszczenia albo potrzeby uczestników. Warunek nie jest ustalonym faktem.
+3. **Przyjęcie zadania:** z C sporządź korektę zdania „wszyscy zaakceptowali”. **Klucz:** P deklaruje wysłuchanie; Q przyjmuje rozdział pierwszy; R nie odpowiedziała. Brak przypisania dalszych stanowisk.
+4. **Nowy zakres:** z D przygotuj dwa wiersze historii decyzji. **Klucz:** wersja 1 uzgodniona w zakresie jednej strony; wersja 2 osobna i niedecydowana; publiczny podpis nie wynika z wcześniejszej zgody.
+
+Rubryka: po trzy punkty za stację. A — wspólna decyzja, zachowanie odrębności uzasadnień, poprawne wskazanie niewiadomego. B — cel, obie propozycje, warunek. C — trzy właściwe statusy bez domniemania (po jednym punkcie za osobę). D — pierwotna wersja, odrębność nowej propozycji, niezależność zgody na publiczne podpisanie. Łącznie 12 punktów. Oceniana jest analiza fikcyjnego protokołu, nie przekonania religijne, przyjaźnie ani osobiste doświadczenia ucznia.
+
+### 9.4. 📱 Storyboard interaktywny — NIEOPERACYJNA SPECYFIKACJA H5P
+
+Lokalne manifesty możliwe do odczytu deklarują QuestionSet, nie bogaty format mapy lub prezentacji. Pozostałe skompresowane manifesty nie zostały potwierdzone. Nie tworzymy fałszywego pakietu. Proponowany typ po weryfikacji zgodności to Course Presentation z odkrywaniem punktów lub Interactive Book z kartami; zależności do ustalenia w środowisku docelowym, bez przypisywania niezweryfikowanych wersji.
+
+| Ekran | Widok i ręczne działanie | Feedback |
+|---|---|---|
+| 1 | Cel i cztery pola, autorski SVG; wybierz pole C | Cel to konkretne dobro, nie wszystkie przekonania |
+| 2 | Odsłoń U: dwie racje przy jednej wspólnej mapie | Różnica racji sama nie wyklucza współpracy |
+| 3 | Odsłoń Ś: propozycje X i Y | Wspólny cel nie oznacza uzgodnienia środka |
+| 4 | Dopasuj P, Q, R do trzech statusów | Obecność, zakres zgody i brak odpowiedzi są różne |
+| 5 | Uporządkuj wersje 1 i 2; zaznacz nową propozycję | Nie rozszerzaj wcześniejszego uzgodnienia |
+| 6 | Napisz komunikat końcowy i porównaj z kluczem | Uwzględnij granice i zachowaj szacunek |
+
+Proponowane odsłanianie jest ręczne, nie automatycznie odtwarzane; SVG jest rzeczywistym statycznym zasobem, nie animacją. Wersja dostępna to powyższa tabela oraz stacje A–D. Każdy punkt można czytać i wybierać klawiaturą w projektowanym rozwiązaniu; brak potwierdzonego renderu nie pozwala deklarować dostępności runtime. Informacje przekazuje zarówno tekst, jak i kształt/położenie, nie sam kolor.
+
+### 9.5. 🌍 Źródła i materiały
+
+- Arystoteles, [*Nicomachean Ethics*, IX, 6](https://classics.mit.edu/Aristotle/nicomachaen.9.ix.html), przekład W.D. Ross, Internet Classics Archive, MIT, EN. Historyczny argument filozoficzny o zgodzie; ćwiczenie stanowi własną aplikację.
+- Sobór Watykański II, [*Dignitatis humanae* 10](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), 7.12.1965, EN; punkt odniesienia do dobrowolności aktu wiary, nie przepis organizacyjny ćwiczenia.
+- Franciszek, [*Fratelli tutti* 198–203](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), 3.10.2020 PL i [EN](https://www.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html). Oficjalne nauczanie katolickie, nie regulamin projektu.
+- [*Aristotle and Friendship*, Biola University](https://www.youtube.com/watch?v=vmRTwaPBij4), 12.05.2016, EN, USA, wykład/rozmowa o rodzajach więzi.
+- Adam Rosenfeld, [*Aristotle – Nicomachean Ethics (books VIII & IX) – Friendship*](https://www.youtube.com/watch?v=a6TeNjX01UY), 31.10.2017, EN, USA, zajęcia z historii filozofii UNCG. Sprawdź sposób odróżniania tekstu historycznego i jego omówienia.
+- [Vatican News, *Enero 2021. Video del Papa: Ver en el otro a un hermano, una hermana*](https://www.vaticannews.va/es/papa/news/2021-01/video-papa-francisco-intencion-oracion-enero-2021-fraternidad.html), styczeń 2021, ES, relacja o przesłaniu multimedialnym. Pomocnicza perspektywa braterstwa mimo różnic.
+- [The Pope Video – يوليو 2021: przyjaźń społeczna, AR](https://thepopevideo.org/%D8%A7%D9%84%D8%B5%D8%AF%D8%A7%D9%82%D8%A9-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%AA%D9%85%D9%88%D8%B2-%D9%8A%D9%88%D9%84%D9%8A%D9%88/?lang=ar), Światowa Sieć Modlitwy Papieża, lipiec 2021; arabskojęzyczna strona materiału. Porównaj styl komunikacji, nie traktuj przekładu jako odrębnego argumentu.
+
+Metadane i publiczne adresy sprawdzono 26.12.2026; nie odtwarzano materiałów, nie potwierdzono napisów ani licencji. Tylko linki, brak kopiowania chronionych nagrań. Nie wymaga się uczestnictwa w modlitwie podczas analizy materiału. Grafika i diagram są autorskie. 
