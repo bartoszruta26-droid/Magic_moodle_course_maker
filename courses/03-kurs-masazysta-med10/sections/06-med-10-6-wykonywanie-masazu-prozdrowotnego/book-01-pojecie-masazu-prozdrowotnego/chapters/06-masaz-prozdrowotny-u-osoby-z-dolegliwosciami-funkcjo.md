@@ -1,55 +1,78 @@
 # 6.1.5. Masaż prozdrowotny u osoby z dolegliwościami funkcjonalnymi
 
-*Rozdział szczegółowy (podrozdział) tematu 6.1 — Pojęcie masażu prozdrowotnego*
+> Rozdział roboczy do niezależnego przeglądu zawodowego, klinicznego i prawnego. Zajęcia obejmują fikcyjne przypadki, dokumentację i puste stanowisko. Nie prowadzą do samodzielnej kwalifikacji klinicznej ani do wykonania zabiegu na uczestniku. Kurs nie nadaje państwowych uprawnień MED.10.
 
-## Dlaczego to ważne
+## 1. Dolegliwość funkcjonalna i granice rozpoznania
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Osoba zgłaszająca trudności w codziennym funkcjonowaniu może oczekiwać wsparcia komfortu, ale nie zawsze ma rozpoznaną przyczynę objawów. Samo określenie „funkcjonalne” nie pozwala wykluczyć choroby. Nie traktujemy bólu, sztywności, trudności ruchowej i zmęczenia jako jednej jednostki. W opisie potrzeby rozróżniamy to, co osoba zgłasza, od wyników oceny przez odpowiednio wykwalifikowanego specjalistę. Nie zastępujemy diagnostyki masażem ani nie zapewniamy, że konkretna technika rozwiąże przyczynę nieustalonego problemu.
 
-## Istota zagadnienia — ujęcie systematyczne
+[NCCIH](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) [1] opisuje zróżnicowane dowody dotyczące masażu w wybranych stanach oraz możliwość szkód. Wynik dotyczący konkretnej grupy osób, rodzaju masażu i okresu obserwacji nie powinien być uogólniany automatycznie na wszystkie dolegliwości. Korzyści odczuwane przez osobę mogą być ważne, lecz nie gwarantują usunięcia przyczyny. Omawiamy te ograniczenia z poszanowaniem potrzeb osoby.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| Pojęcie | Przykład fikcyjny | Czego nie rozstrzyga |
+|---|---|---|
+| Dolegliwość | Osoba zgłasza sztywność po pracy | Przyczyny sztywności |
+| Ograniczenie aktywności | Mówi, że trudniej jej się ubrać | Wyniku badania zakresu ruchomości |
+| Cel | Chce wygodniej wykonywać codzienne czynności | Wskazania do konkretnego masażu |
+| Wcześniejsza ocena | Zgłasza, że konsultowała problem | Aktualności oceny ani zgody na nową czynność |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Stacja rozmowy organizacyjnej
 
-## Metodyka postępowania — krok po kroku
+Prowadzący rozdaje kartę, w której znajdują się osobne pola: oczekiwania, zmiana stanu, dotychczasowe zalecenia i niewiadome. Uczestnik może zapytać o okoliczności pojawienia się trudności, sposób ich wpływu na codzienność oraz to, czy stan się zmienił i czy jest już profesjonalnie oceniony. Nie dopisuje odpowiedzi za osobę. Nie odtwarza czynności prowokujących ból ani nie wykonuje testów. W przypadku nieustalonej przyczyny, nowych niepokojących objawów lub wątpliwości co do bezpieczeństwa nie podejmuje niezaleconej czynności i informuje o właściwej pomocy. W sytuacji nagłego zagrożenia życia lub zdrowia pierwszeństwo ma odpowiednia pilna pomoc (112/999).
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Przykładowa notatka: „Osoba zgłasza, że trudność w wykonywaniu pracy nastąpiła w ostatnim tygodniu; przyczyny nie ustalono. Nie przedstawiono oceny dotyczącej aktualnego zgłoszenia. Planowanej czynności nie rozpoczęto; przekazano informację o potrzebie właściwej oceny”. Nie nazywamy tego rozpoznaniem, nie wydajemy formalnego skierowania bez uprawnienia. Jeśli placówka ma uzgodnioną ścieżkę współpracy z zespołem medycznym, stosujemy ją w granicach roli.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 3. Stacja uzgadniania celu i ochrony autonomii
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Cel wypływa z oczekiwania osoby, nie z etykiety, diagnozy przypisanej przez kursanta ani z obietnicy efektu. W sytuacji, w której właściwy specjalista dopuścił postępowanie, nadal trzeba sprawdzić aktualną zgodę oraz respektować granice. Rzecznik Praw Pacjenta [2] opisuje znaczenie informacji i zgody na określone świadczenie zdrowotne. Status prawny danej działalności wymaga ustalenia; świadoma i odwołalna zgoda jest też podstawą etycznej usługi niemedycznej. Nie używamy wyrażeń fachowych, których osoba nie rozumie, i nie uzależniamy prawa do wycofania zgody od zapłaty.
 
-## Najczęstsze błędy początkujących
+| Fikcyjna karta | Zadanie |
+|---|---|
+| F1: oczekuje wyleczenia nieustalonej choroby | Wytłumacz różnicę między zakresem usługi a diagnostyką i leczeniem. |
+| F2: stały klient zgłasza nową jednostronną opuchliznę | Nie kontynuuj rutynowo; potrzebna właściwa ocena, z pilną pomocą przy nagłym zagrożeniu. |
+| F3: dokument oceny sprzed roku, współczesna zmiana stanu | Nie opieraj decyzji na nieaktualnym dokumencie bez oceny sytuacji. |
+| F4: osoba odmawia zmiany zakresu | Uszanuj decyzję, nie próbuj jej przełamać naciskiem. |
+| F5: widoczny brak zrozumienia informacji | Zatrzymaj plan, wyjaśnij prostymi słowami, nie domniemuj zgody. |
+| F6: oczekuje, że ból będzie miarą skuteczności | Wyjaśnij, że większy ból nie jest dowodem lepszego efektu. |
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Kursant opracowuje odpowiedzi pisemne. Instruktor wskazuje jedną rzecz, którą zapisano rzetelnie, oraz jedną, którą należy poprawić. Nie ćwiczy się zachowań alarmowych fizycznie i nie ustala schematu masażu dla fikcyjnie rozpoznanej choroby.
 
-## Pytania utrwalające
+## 4. Warsztat oceny informacji zwrotnej
 
-1. Omów mechanizmy leżące u podstaw: Masaż prozdrowotny u osoby z dolegliwościami funkcjonalnymi. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+W fikcyjnym formularzu deklarowane ograniczenie zadania oceniono od 0 do 10, gdzie większa liczba oznacza większą trudność. W dwóch uzupełnionych parach zapisano 6→4 i 3→5. Zmiany po odjęciu wartości wyjściowej wynoszą −2 i +2, ich średnia 0. Nie wynika z tego brak zmiany u obu osób: kierunki są przeciwne. Trzecia para ma wartość początkową, ale brak odpowiedzi po; nie dopisujemy zera. To sztuczna skala do ćwiczenia arytmetycznego, nie zwalidowany pomiar kliniczny. Relacje o komforcie, funkcji i nowych objawach zapisujemy oddzielnie. Pojawienie się nowego niepokojącego objawu wymaga reakcji niezależnie od innych odczuć.
 
-## Słowniczek minimalny
+~~~mermaid
+flowchart TD
+ A["Relacja osoby"] --> B["Cel i dokumenty"]
+ B --> C{"Aktualne warunki bezpieczne i zgoda?"}
+ C -->|Nie lub niepewne| D["Odstąp; właściwa pomoc"]
+ C -->|Tak| E["Uzgodniony zakres w granicach kompetencji"]
+ E --> F["Rzetelny zapis i reakcja na zmianę"]
+~~~
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+Opis tekstowy: najpierw ustala się relację, cel i dostępne dokumenty. Nie podejmuje się niezaleconej czynności przy niepewności co do bezpieczeństwa lub zgody. Przy zmianie stanu odpowiednio reaguje się, a zapis zawiera wyłącznie fakty. Schemat nie stanowi procedury kwalifikacji klinicznej.
 
----
+[H5P: mapa informacji o funkcji](../h5p/6_1_5_mapa_funkcji.h5p) przedstawia cztery klikalne pola, cztery kroki i trzy pytania decyzyjne. Krótka autorska animacja porządkuje informacje; tekstowa alternatywa: relacja, cel, granice, zapis. Pakiet nie zastępuje zajęć z instruktorem i wymaga testu Moodle.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+### Cztery warstwy przygotowania i plan dalszego uczenia
+
+Poprzedni szablon programu wskazywał wiedzę, umiejętności, bezpieczeństwo oraz etykę i dokumentację. Zachowujemy te cztery warstwy, ale wprowadzamy granice praktyki. Wiedzę poszerzamy przez analizę wyników badań i różnic pomiędzy populacjami. Umiejętności w tym rozdziale oznaczają sporządzenie planu organizacji oraz komunikatów, nie dobieranie techniki dla nierozpoznanego stanu. Bezpieczeństwo wymaga identyfikowania niewiadomych i granic kompetencji. Etyka wymaga dobrowolności, poszanowania prywatności i prawdziwego zapisu. Ćwiczenia w kolejnych blokach wykonuje się z odpowiednim instruktorem i zgodnie z rzeczywistym zakresem kwalifikacji.
+
+W tabeli autorefleksji zapisz, które pytanie potrafisz wyjaśnić bez czytania notatek, a które wymaga ponownego sprawdzenia źródła. Powtórki po jednym, trzech, siedmiu i dwudziestu jeden dniach to propozycja organizacji nauki, nie kliniczny harmonogram zabiegów. Nie ma obowiązkowej pozycji końcowej, czasu odpoczynku ani zalecanego picia wody wspólnego dla wszystkich; zależy to od potrzeb i bezpieczeństwa osoby. Nie należy też uznawać samego szczepienia lub wizyty stomatologicznej za automatyczne przeciwwskazanie bez indywidualnej oceny sytuacji.
+
+## Sprawdzenie opanowania
+
+1. Jak odróżnisz zgłoszone ograniczenie od wyniku badania?
+2. Jak wyjaśnisz zakres usługi i jej ograniczenia bez obiecywania leczenia?
+3. Kiedy nie przystąpisz do czynności i zapewnisz właściwą pomoc?
+4. Dlaczego nie uzupełniamy brakującego wyniku zerem?
+5. Jak zapiszesz odmowę i faktyczne działania?
+6. Co zostało ustalone, a co pozostaje do weryfikacji przez właściwy zespół?
+
+## Źródła
+
+1. National Center for Complementary and Integrative Health. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN.
+2. Rzecznik Praw Pacjenta. [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych), PL.
+
+Dostęp 26.12.2026. Publiczne odsyłacze, nie kopiowano materiałów. Niezależna recenzja i pilotaż otwarte. Zachowano duchowe wartości programu: prawda o dowodach, piękno szacunku dla osoby, sprawiedliwość w zapewnieniu równego standardu bezpieczeństwa.
 
 <!-- subch-v2 -->
