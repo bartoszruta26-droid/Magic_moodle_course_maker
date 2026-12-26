@@ -133,6 +133,64 @@ W przypadku F3 przygotuj krótką korektę: „W poprzednim komunikacie podano n
 
 Na zakończenie uczestnik wybiera po jednej karcie z D, E i F. Za każdą wskazuje stan faktyczny, sposób uzasadnienia, granice oraz konkretny krok naprawczy albo wyjaśniający. Prowadzący bada, czy liczby mają poprawne jednostki i mianowniki, czy ocena sytuacji nie przechodzi w nieuprawniony osąd osoby i czy przy sygnale krzywdzenia zachowano właściwy priorytet ochrony. W razie pomyłki uczestnik nie traci godności ani prawa do dalszej nauki: poprawia wyłącznie odpowiedni fragment zadania.
 
+## 5.4. Pracownia G: świadectwo, niezależność źródeł i racjonalne zaufanie
+
+Nie wszystkie prawdziwe informacje możemy zdobyć przez osobiste doświadczenie. Wiadomości o dawnych wydarzeniach, rozległych procesach przyrodniczych i działaniach ludzi pochodzą często z przekazów innych osób. Racjonalne zaufanie do świadectwa nie oznacza bezkrytycznej akceptacji każdego zdania. Jan Paweł II w *Fides et ratio* 31–32 [9] rozważa znaczenie poznania opartego na zaufaniu i relacjach międzyosobowych. Rozważania te warto zestawić z pytaniem dydaktycznym: kiedy mamy powód, aby danej informacji zaufać i jak daleko pozwala ona wnioskować? Nie utożsamiamy natomiast wiary religijnej ze zwykłym sprawdzeniem relacji o przypadkowym zdarzeniu.
+
+Prowadzący przygotowuje sześć fikcyjnych kart o jednym wydarzeniu. Zamiast zliczać liczbę osób, które powtórzyły wiadomość, uczestnicy rysują mapę pochodzenia informacji. W pierwszej kolejności ustalają, kto widział zdarzenie, kto opiera się na dokumencie, a kto zacytował inną osobę. Odróżniają pewność dotyczącą tego, że dana wiadomość została wypowiedziana, od pewności dotyczącej wydarzenia, które opisuje.
+
+| Karta | Materiał źródłowy | Zakres uzasadnienia |
+|---|---|---|
+| G1 | Świadek A opisuje własną obserwację z określonej godziny. | Można ustalić treść relacji i deklarowane okoliczności; sama relacja może być niepełna lub omylna. |
+| G2 | Trzy artykuły cytują ten sam komunikat A. | Istnieją trzy publikacje, ale wspólne źródło pierwotne. Nie traktować ich jako trzech niezależnych obserwacji. |
+| G3 | Osoba B opisuje wydarzenie, korzystając z osobnej notatki. | Ustalić pochodzenie notatki i zakres jej niezależności od A. |
+| G4 | Zrzut ekranu przedstawia fragment komunikatu, brak daty i autora. | Przedmiotem odczytu jest fragment; pochodzenie wymaga sprawdzenia. |
+| G5 | Komunikat został wycofany, ale kopie nadal krążą. | Oddzielić fakt wcześniejszej publikacji od aktualnego statusu i możliwości dotarcia do sprostowania. |
+| G6 | Dwa niezależne opisy zawierają sprzeczne szczegóły. | Zestawić zakresy obserwacji, czas i znaczenie słów; nie uzgadniać na siłę przez wybór popularniejszego opisu. |
+
+~~~mermaid
+flowchart TD
+ A["Pierwotna relacja"] --> B["Artykuł 1"]
+ A --> C["Artykuł 2"]
+ A --> D["Artykuł 3"]
+ E["Druga relacja o nieustalonym pochodzeniu"] --> F["Sprawdź niezależność"]
+ A --> G["Ocena zgodności i ograniczeń"]
+ F --> G
+~~~
+
+Opis tekstowy: trzy artykuły pochodzą z jednego komunikatu, więc liczba artykułów nie jest liczbą niezależnych relacji. Drugie źródło może wzmacniać podstawę wniosku, ale dopiero po ocenie, czy opiera się na odrębnej obserwacji. Schemat nie dostarcza matematycznego prawdopodobieństwa prawdziwości.
+
+### 5.4.1. Dwie wartości, które należy zachować
+
+Uczeń otrzymuje fikcyjną informację, że osoba zaufana podała błędną godzinę spotkania. Może nadal szanować i cenić tę osobę, jednocześnie sprawdzając godzinę w rzeczywistym harmonogramie. W odwrotnym przypadku ktoś, z kim nie zgadzamy się w innych kwestiach, może przekazać poprawną informację. Ocena konkretnego zdania nie jest automatycznym osądem całości osoby. Uzasadniona korekta nie powinna polegać na groźbie zerwania relacji tylko dlatego, że rozmówca potrzebuje dodatkowego źródła.
+
+Drugi przypadek: osoba zaprasza grupę na wydarzenie i uczciwie przyznaje, że dokładna godzina nie została jeszcze potwierdzona. Zadanie polega na przygotowaniu komunikatu, który nie ukryje niepewności, lecz zachowa praktyczną użyteczność: „Spotkanie jest planowane na sobotę; godzina wymaga potwierdzenia”. Jeżeli w kolejnej wiadomości pojawi się uzgodniona godzina, należy zaktualizować ją z oznaczeniem źródła i czasu. Nie informujemy, że spotkanie się odbyło, dopóki dostępna jest jedynie rezerwacja.
+
+W ocenie zwracamy uwagę na trzy wartości: zgodność komunikatu z dostępnymi faktami, proporcjonalność wniosku i szacunek dla rozmówcy. Nie żądamy, aby uczestnik kończył każdą dyskusję pewnością. Dopuszczalny rezultat to uzasadnione zawieszenie sądu albo pytanie o dodatkowy dokument. Gdy jednak informacja dotyczy zagrożenia, brak pełnego wyjaśnienia przyczyny nie oznacza braku obowiązku zapewnienia ochrony i odpowiedniej pomocy.
+
+## 5.5. Pracownia H: zasada niesprzeczności i spór o zakres twierdzenia
+
+W czwartej księdze *Metafizyki*, rozdz. 3 [1], Arystoteles rozpatruje zasadę niesprzeczności przy uwzględnieniu tego samego podmiotu, czasu i aspektu orzekania. Nie jest to nakaz, aby rzeczywistość nigdy się nie zmieniała. Dwa zdania mogą wydawać się sprzeczne, jeśli pominięto istotne określenia; logiczny spór wymaga uściślenia tych określeń przed oceną.
+
+Uczestnicy otrzymują dwa fikcyjne opisy. Pierwszy mówi, że sala była dostępna dla grupy A, drugi, że sala nie była dostępna dla grupy B. Jeżeli różnią się grupy i warunki dostępu, nie stwierdzamy sprzeczności bez dodatkowych danych. Gdy obu twierdzeń użyto w odniesieniu do tej samej grupy, tej samej godziny i dokładnie tego samego znaczenia dostępności, trzeba wyjaśnić rozbieżność. Nie dowodzi to jednak z góry, który dokument jest prawdziwy.
+
+| Karta | Pierwsze oraz drugie zdanie | Co sprawdzić |
+|---|---|---|
+| S1 | Drzwi były otwarte i nie były otwarte o identycznej godzinie. | Czy chodzi o te same drzwi oraz ten sam sens otwarcia? Jeśli tak, zdania się wykluczają. |
+| S2 | Tekst jest długi dla początkującego, lecz krótki w porównaniu z podręcznikiem. | Różne relacje odniesienia; sama para zdań nie stanowi sprzeczności. |
+| S3 | Osoba jest zapisana do kursu, lecz nie ukończyła go. | Różne statusy; zapis i ukończenie nie są przeciwieństwami logicznymi. |
+| S4 | Ktoś uznaje argument za przekonujący, drugi uważa za niewystarczający. | Relacje o dwóch ocenach mogą być równocześnie prawdziwe. Trzeba jeszcze zbadać argument. |
+| S5 | Jeden raport twierdzi, że w danym pliku nie ma odsyłaczy, drugi wskazuje dokładny odsyłacz w tym pliku i wersji. | Ustalenie tożsamości wersji i definicji odsyłacza umożliwia kontrolę konkretnej rozbieżności. |
+| S6 | Źródło nie rozstrzyga tezy, a ktoś twierdzi, że teza jest fałszywa. | Brak uzasadnienia nie jest automatycznie dowodem fałszywości. |
+
+W S1 uczeń ma możliwość określenia, czy chodzi np. o otwarcie mechaniczne drzwi, dostępność dla danej osoby albo zezwolenie na wejście. Jeżeli używano różnych znaczeń, zapisuje to w poprawionych zdaniach. W S6 przygotowuje dwa osobne pola: „status twierdzenia na podstawie źródła” i „możliwe dalsze badanie”. Nie wprowadza trzeciej wartości logicznej do klasycznej zasady tylko dlatego, że człowiek nie zna rzeczywistego stanu. Niewiedza osoby jest innym zagadnieniem niż prawdziwość zdania.
+
+### 5.5.1. Praca z biblioteką źródłową bez bezpośredniej obserwacji zdarzenia
+
+[Library of Congress, narzędzia analizy źródeł pierwotnych](https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/) [10], EN, proponuje pedagogiczne rozdzielanie obserwacji, refleksji i pytań. Dobierz do tego rozdziału publiczny rekord muzealny lub biblioteczny i utwórz własną trójkolumnową kartę. W pierwszej kolumnie zapisujesz, co dostrzegasz lub odczytujesz; w drugiej możliwe znaczenie; w trzeciej pytanie o dalsze wyjaśnienie. Nie przechodź od obrazu do pewnego twierdzenia o tym, czego artysta chciał dokonać, bez odpowiedniego źródła. Nie kopiowano formularza ani prezentacji instytucji.
+
+Każde z trzech pól ma funkcję odrębną od innych. Jeżeli chcesz zestawić dzieło artystyczne z dziełem filozoficznym Arystotelesa, odnotuj datę obu źródeł, ich rodzaj i pochodzenie. Nie wnioskuj, że późniejszy obraz jest naocznym świadectwem wydarzenia opisanego przez starożytnego autora. Zamiast tego możesz wykazać, jakie wyobrażenie o filozofii przedstawia artysta w późniejszym okresie, o ile opierasz się na odpowiednio zidentyfikowanym materiale. Rezultatem warsztatu ma być mapa racji, nie zbiór atrakcyjnych ilustracji pozbawionych kontekstu.
+
 ## 6. Kontrola i dalsze pytania
 
 Przygotuj kartę interpretacji złożoną z pola źródła, treści zdania, zakresu, racji, nieustalonego elementu i wniosku. Przyznaj po 0–2 punkty za poprawność twierdzenia, lokalizację źródła, uzasadnienie, granice i odpowiedzialność w przekazie. Wynik dotyczy zadania, nie osobistych przekonań. Tekstowy projekt ćwiczenia H5P może opierać się na sześciu kartach z pracowni A; pakiet binarny i weryfikacja dostępności pozostają do wykonania. Istniejący quiz sekcji nie został zmieniony.
@@ -148,5 +206,8 @@ Przygotuj kartę interpretacji złożoną z pola źródła, treści zdania, zakr
 
 7. KKK. [Offenses Against Truth, nr 2475–2487](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html).
 8. Tomasz z Akwinu. [Summa Theologiae I, q. 16, a. 2](https://www.corpusthomisticum.org/sth1015.html), LA.
+
+9. Jan Paweł II. [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 31–32. PL.
+10. Library of Congress. [Getting Started with Primary Sources](https://www.loc.gov/programs/teachers/getting-started-with-primary-sources/), EN. Materiał do projektowania ćwiczeń; własne karty nie reprodukują formularza wydawcy.
 
 Odsyłacze i oznaczenie licencji grafiki sprawdzono 26.12.2026. Rozdział wymaga dalszej rozbudowy do objętości syntetycznej, niezależnej recenzji i testu importu Moodle. Skorygowano lokalizację tomistycznej definicji, zastępując niezweryfikowany dosłowny cytat z *Veritatis splendor* parafrazą z oznaczeniem źródła.
