@@ -128,3 +128,94 @@ Alternatywa tekstowa: ustal fakty i braki, nazwij wybrany środek oraz zamierzon
 12. Vatican News, [Katechéza o rozlišovaní (6): Kniha nášho života](https://www.vaticannews.va/sk/papez/news/2022-10/katecheza-o-rozlisovani-6-kniha-nasho-zivota.html), słowacki materiał związany z katechezą. Porównaj cel formacji duchowej i akademickiej oceny argumentu, bez ujawniania prywatnego życia.
 
 Sprawdzenie odnośników 25 grudnia 2026 r. W tym przebiegu nie zweryfikowano równie trafnych źródeł rosyjsko- ani chińskojęzycznych; nie dodajemy przypadkowych materiałów. Filmy są odsyłaczami do twórców, bez kopiowania nagrań. Autorskie przykłady nie są oficjalnymi rozstrzygnięciami prawnymi ani kościelnymi. Wymagana niezależna recenzja i test importu Moodle.
+
+
+## 6. 🧩 Warsztat rozszerzony: środek do celu a przewidywana konsekwencja
+
+Wcześniejsza część lekcji przedstawiała przedmiot czynu, intencję i okoliczności. Teraz rozwiniemy jeden konkretny problem: jak odróżnić skutek wykorzystywany jako środek osiągnięcia celu od skutku przewidzianego, lecz niebędącego celem ani wybraną drogą do niego. Odróżnienie jest ważne, ponieważ sama deklaracja dobrego celu nie przesądza o moralnej jakości postępowania, a niezamierzona konsekwencja nie zwalnia automatycznie z odpowiedzialności. Nie omawiamy realnych dylematów klinicznych, przypadków przemocy, życia prywatnego uczestników ani indywidualnych porad. Pracujemy na neutralnych papierowych opisach czynności w fikcyjnym klubie czytelniczym; nie podejmujemy żadnych rzeczywistych działań.
+
+### 6.1. Wybrany środek, przewidywanie i możliwość uniknięcia
+
+W *Summa theologiae* I–II, q. 20, a. 5, Tomasz z Akwinu rozważa znaczenie następstw działania dla jego moralnej oceny. Rozróżnia między innymi następstwo przewidywane oraz takie, które występuje przypadkowo; nie każdy przypadkowy wynik ma identyczną rolę jak następstwo pozostające w zakresie świadomego wyboru. W KKK 1737 katolicka nauka o wolności i odpowiedzialności rozróżnia skutek chciany jako cel lub środek od skutku tolerowanego; wskazuje też znaczenie przewidywalności i możliwości uniknięcia. KKK 1750–1756 i *Veritatis splendor* 78–83 podkreślają, że moralna ocena wyboru nie sprowadza się do bilansu wszystkich korzystnych i niekorzystnych następstw. Przywołane teksty są odpowiednio scholastycznym rozważaniem i oficjalnym nauczaniem katolickim. Nie można stosować ich jako automatycznego rozstrzygnięcia prawnego, orzeczenia o cudzym sumieniu czy podstawy przypisania sobie kompetencji.
+
+W ćwiczeniu posłużymy się trzema niezależnymi pytaniami. Po pierwsze: **jaka droga została wybrana** do danego celu? Po drugie: **czy konsekwencję rozpoznano przed decyzją**, czy dopiero później? Po trzecie: **jakie alternatywy opisano jako wykonalne**? Trzy pytania nie zastępują oceny przedmiotu, intencji i okoliczności. Nie dają też prostej reguły „jeżeli skutek nie był celem, wszystko jest dopuszczalne”. Celem jest odtworzenie racji wyboru w podanych warunkach, z zachowaniem zarówno prawdy, jak i odpowiedzialności za inne osoby.
+
+Pomocny jest prosty schemat zależności. Oznaczenie D opisuje wybrane działanie, G deklarowany zamierzony cel, S sporną konsekwencję organizacyjną. W modelu pierwszym zapis D→S→G wskazuje, że S stanowi pośrednią drogę do G. W drugim zapis D→G i D→S przedstawia dwie konsekwencje działania. Sama strzałka na kartce nie ustala osobistej intencji ani rzeczywistej przyczynowości; interpretujemy ją w świetle wyraźnie podanego opisu. Model nie jest ani zasadą prawną, ani formułą metafizyczną.
+
+### 6.2. Rozwiązany przykład: dwie drogi do większej frekwencji
+
+Fikcyjny klub „Stół z książkami” przygotowuje plan spotkań. Jednym z celów G jest poprawa dostępności harmonogramu dla uczestników. Alternatywy opisano na dwóch kartach.
+
+**Karta A:** organizator chce zwiększyć zainteresowanie zajęciami. Wprost postanawia ukryć w ogłoszeniu informację o ograniczonej liczbie miejsc, ponieważ zamierza wykorzystać błędne wyobrażenie odbiorców do uzyskania większej liczby zgłoszeń. Opis ćwiczenia jednoznacznie wskazuje, że błędne przekonanie odbiorców jest wybraną drogą do rezultatu. Nie jest ono tylko przypadkowym skutkiem. Nie projektujemy tekstu takiego ogłoszenia i nie podejmujemy tej czynności. Analizujemy jedynie strukturę przedstawionego wyboru.
+
+**Karta B:** organizator przygotowuje poprawny, dostępny opis warunków spotkań. Ponieważ wymaga to dodatkowego przygotowania, przewiduje krótką zwłokę w publikacji. Nie korzysta ze zwłoki po to, aby pozyskać zgłoszenia. Zainteresowanie mają wzmacniać czytelna informacja oraz możliwość spokojnego zapoznania się z warunkami. Zwłoka może być niepożądanym następstwem, które trzeba ocenić i którego należy w miarę możliwości uniknąć, nie zaś środkiem do uzyskania zainteresowania.
+
+| Pytanie | A | B |
+|---|---|---|
+| Deklarowany cel | Wzrost zainteresowania | Wzrost zainteresowania i czytelności warunków |
+| Wybrana droga | Nieprawdziwe wrażenie co do miejsc | Rzetelny opis warunków |
+| Skutek sporny | Błędne wyobrażenie | Możliwa zwłoka |
+| Rola skutku w opisie | Służy wybranemu sposobowi osiągnięcia celu | Jest konsekwencją przygotowania opisu |
+| Alternatywy | Należy rozważyć uczciwy komunikat | Rozważyć możliwe wcześniejsze przygotowanie i dostępne formy |
+| Granica oceny | Nie orzekamy o całej osobie | Nie uznajemy zwłoki za zawsze moralnie obojętną |
+
+W A błędne wrażenie nie staje się dopuszczalne dlatego, że deklarowane dobro polega na zwiększeniu dostępności zajęć. W B fakt, że zwłoka nie została wybrana jako cel ani środek, nie oznacza, że organizator nie powinien się nią zajmować. Potrzebne jest ustalenie okoliczności: czy zwłokę można było przewidzieć, czy istniała wykonalna alternatywa oraz jaki byłby jej wpływ na innych. Nie wprowadzamy fikcyjnego punktowego przelicznika godności ani nie porównujemy wartości osób.
+
+Przyjmijmy dodatkowo, że oba harmonogramy mają po jednym niekorzystnym następstwie organizacyjnym w fikcyjnym rejestrze. Zgodność liczby następstw nie wystarcza do ustalenia ich odmiennej roli w wyborze. Gdyby liczba zgłoszeń była dokładnie taka sama w A i B, nadal nie można by utożsamić obu wybranych środków. Jeżeli zaś w B zwłoka okazałaby się możliwa do uniknięcia bez utraty dostępności, należałoby uwzględnić tę nową informację w ocenie przyszłej decyzji. Nie znaczy to jednak, że automatycznie udowodniono niewłaściwą intencję.
+
+### 6.3. Praktyka własna: cztery zadania
+
+**D. Struktura środka.** W fikcyjnej redakcji plan D1 polega na rozpowszechnieniu rzetelnej listy dostępnych materiałów. Plan D2 polega na przedstawieniu niepotwierdzonego zasięgu jako pewnego w celu przekonania odbiorców, aby skorzystali z listy. Nie redaguj fałszywego komunikatu. Oznacz G — zainteresowanie nauką, S — błędne wyobrażenie, a D — wybrane działanie. W którym opisie S jest częścią drogi do G? Narysuj odpowiednie zależności dla D1 i D2, przyjmując tylko podane racje. Wyjaśnij, dlaczego samo wskazanie pożądanego celu nie zastępuje odpowiedzi o wybranym środku. W D1 nie dopisuj S, ponieważ nie ma informacji o wystąpieniu takiego efektu.
+
+**E. Zmiana przewidywalności.** Karta B1 opisuje opóźnienie przygotowania dostępnego materiału, którego organizator nie mógł przewidzieć według jawnie podanych danych. B2 opisuje takie samo opóźnienie, ale w planie wcześniej wskazano możliwość jego uniknięcia przy zachowaniu ważnych warunków dostępności. B3 opisuje wyłącznie opóźnienie, bez informacji o przewidywalności. Sporządź trzy wiersze oraz dwie kolumny: P (przewidywalność) i M (możliwość uniknięcia). W każdej kolumnie wpisz T (potwierdzono), N (zaprzeczono) albo B (brak danych). W B1 samo nieprzewidywanie nie przesądza o wykonalności alternatywy. Czy B2 pozwala identyfikować uboczną konsekwencję jako cel? Dlaczego nie wolno wypełniać B3 na podstawie końcowego wyniku?
+
+**F. Alternatywy wykonalne i niewykonalne.** W zmyślonym archiwum opcja X daje pełny opis i przewidywane opóźnienie. Opcja Y daje pełny opis bez opóźnienia, lecz wymaga zasobu, którego dostępności nie potwierdzono. Opcja Z daje szybszy opis przez pominięcie istotnej informacji. Wskaż, o jakich danych musisz się dowiedzieć przed porównaniem X z Y. Dlaczego same słowa „Y byłoby lepsze” nie wykazują, że Y jest dostępne? Dlaczego Z nie jest automatycznie dobrym środkiem tylko dlatego, że jest szybsze? Przyjmij nową informację: zasób dla Y jest dostępny. Zapisz, jak zmienia się porównanie dostępnych wariantów. Nie wykonuj żadnej publikacji.
+
+**G. Dwa pytania o tę samą decyzję.** W fikcyjnym protokole napisano: „Wynik był dobry, więc znamy moralną jakość wszystkich działań, które do niego doprowadziły”. Napisz dwa zdania krytyki. Pierwsze musi dotyczyć rozróżnienia środka, intencji i skutków. Drugie musi dotyczyć granic wnioskowania o osobistej odpowiedzialności, zwłaszcza gdy nie znamy okoliczności. Na koniec sporządź dwa pytania do autora protokołu, które nie oskarżają go o złą wolę, lecz pozwalają odtworzyć opisaną sytuację.
+
+### 6.4. Klucz i rubryka formacyjna
+
+D: w D2 S jest wybraną częścią drogi do G, zatem model D→S→G. W D1 opis wskazuje D→G i nie dostarcza informacji o S. Przywołanie G nie pozwala zastąpić oceny prawdomówności wybranego środka. To opis fikcyjnej struktury, nie ocena osób ani propozycja wykonania działania D2.
+
+E: B1 P=N, możliwość uniknięcia B (brak danych); B2 P=T oraz możliwość uniknięcia T; B3 oba B. Aby uniknąć dwuznaczności, P nazywa pytanie o przewidywalność, T i N to jego rozstrzygnięte statusy. W B2 wcześniejsza wiedza i dostępna alternatywa wpływają na ocenę odpowiedzialności, ale nie wystarczają do przypisania zamiaru spowodowania opóźnienia. B3 pozostaje nieustalone, choć znamy jego wynik.
+
+F: należy ustalić dostępność zasobu Y, porównywalność zakresu opisu i okoliczności organizacyjne. Z nie jest uczciwym odpowiednikiem samej szybkości, jeśli pominięcie informacji czyni przekaz nierzetelnym. Po potwierdzeniu zasobu Y staje się dostępna w opisanym modelu; przy zachowanym zakresie opisu i braku dodatkowych problemów można uznać ją za istotną alternatywę wobec X. Nie dowodzi to z góry złej intencji przy wcześniejszym wyborze X, zwłaszcza przed pojawieniem się nowej informacji.
+
+G: „Wynik nie rozstrzyga samodzielnie moralnego przedmiotu i intencji każdego wyboru; trzeba odtworzyć drogę do celu. Odpowiedzialność konkretnej osoby wymaga też danych o wiedzy, możliwości działania i pozostałych okolicznościach”. Pytania: „Co dokładnie zostało wybrane jako środek?” i „Które alternatywy były wtedy rzeczywiście dostępne?”. Nie wydajemy orzeczenia o sumieniu.
+
+Po 0–2 punkty za każde zadanie D–G, maksymalnie 8: dwa za poprawne rozróżnienie i jego uzasadnienie, jeden za częściową odpowiedź, zero za błąd lub brak. To samoocena, bez zmieniania ocen kursu. Dodatkowy cel pracy: odróżnić status T/N/B oraz wyjaśnić, dlaczego formalne schematy zależności nie wystarczają do pełnego osądu moralnego.
+
+### 6.5. Autorska infografika i storyboard H5P
+
+```mermaid
+flowchart LR
+ A["D1: wybrane działanie"] --> B["S: wybrany środek"]
+ B --> C["G: cel"]
+ D["D2: inne wybrane działanie"] --> E["G: cel"]
+ D --> F["S: skutek obok celu"]
+ F --> H["Sprawdź przewidywalność i możliwość uniknięcia"]
+```
+
+Alternatywa: w pierwszym modelu S leży na wybranej drodze do celu. W drugim konsekwencja S pojawia się obok G, nie służy jego uzyskaniu. W obydwu oceniamy działania i okoliczności. Nie utożsamiamy modelu z rozstrzygnięciem moralnym całego przypadku.
+
+[Statyczna autorska infografika SVG](intencja-srodek-skutek-dwie-drogi.svg). **Projekt H5P, nie działająca paczka:** w sekcji 03 znajdują się proste pakiety pytań, nie potwierdzono zgodnego bogatego formatu z animacją i punktami interakcji. Przygotowano pięcioetapowy storyboard przyszłej prezentacji, bez konieczności odtwarzania ruchu.
+
+| Ekran / akcja | Stopniowe odsłanianie | Feedback |
+|---|---|---|
+| 1 — wskaż G | cel zadeklarowany | cel nie wyznacza sam środka |
+| 2 — wybierz drogę A | D→S→G | S jest tu elementem drogi do celu |
+| 3 — wybierz drogę B | D→G i D→S | skutek obok celu nadal wymaga oceny |
+| 4 — odkryj B1/B2/B3 | status przewidywalności i możliwości | nie utożsamiaj B z N |
+| 5 — porównaj X/Y/Z | nowa informacja o dostępności | alternatywa musi być rzeczywiście dostępna i odpowiednia |
+
+Statyczna ścieżka: obie mapy, tabela A/B i zadania D–G są dostępne powyżej. W przyszłym wdrożeniu każdy ekran powinien być otwierany świadomym kliknięciem lub klawiszem Enter, z dostępnym tekstem, widocznym fokusem i możliwością powtórki oraz cofnięcia. Bez dźwięku, migotania, automatycznego ruchu i ograniczenia czasowego. Nie potwierdzono renderu ani działania w Moodle.
+
+### 6.6. Dodatkowe źródła i multimedia
+
+Tomasz z Akwinu [ST I–II q.20 a.5](https://www.newadvent.org/summa/2020.htm); oficjalne [KKK 1737](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), [KKK 1750–1754](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html) i [Veritatis splendor 78–83](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html). Materiały multimedialne pomocnicze:
+1. USA, Thomistic Institute, [Human Action (Aquinas 101)](https://www.youtube.com/watch?v=g0DCNxtvWNw), EN, około 2020; kontekst celowego działania według Tomasza.
+2. USA, Thomistic Institute, [The Moral Virtues (Aquinas 101)](https://www.youtube.com/watch?v=6eLuZRxFUyw), EN, około 2020; odróżnienie roli cnoty i pojedynczego skutku.
+3. Polska, ZPE, Łukasz Polikowski, [System etyki Kanta — film](https://zpe.gov.pl/a/film/DhVvTPdRc), PL, data nieustalona; materiał porównawczy, nie stanowisko tomistyczne.
+4. Catholic Thinkers, Kevin Flannery, [Basics: Christian and Moral Action](https://www.youtube.com/watch?v=P2UZrttglqw), EN, data nieustalona; wykład pomocniczy, nie dokument Magisterium.
+
+Publiczne opisy i adresy zweryfikowano 26.12.2026 bez odtworzenia nagrań ani potwierdzania licencji na reprodukcję; linki wyłącznie do źródeł. PL/EN są regionami tej porównawczej lekcji; nie wymyślamy materiałów z innych regionów. Nie kopiujemy muzyki, obrazów i filmów. Autorski tekst i statyczna grafika stanowią pełną alternatywę. Wnioski odnosimy do fikcyjnych danych i jawnych przesłanek, a nie do decyzji o czyjejś winie, statusie lub uprawnieniach.

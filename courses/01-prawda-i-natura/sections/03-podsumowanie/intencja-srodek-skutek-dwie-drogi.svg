@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Wybrana droga i przewidywane konsekwencje</title>
+<desc id="desc">W modelu A działanie D prowadzi przez wybrany środek S do celu G. W modelu B działanie D prowadzi do celu G oraz do konsekwencji S poza drogą do celu. W obu przypadkach należy osobno ocenić środek, przewidywalność oraz dostępne alternatywy.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="84" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="36" y="37" font-size="26" fill="#fff" font-weight="bold">Środek do celu a skutek obok celu</text>
+<text x="36" y="64" font-size="18" fill="#fff">Dwa modele fikcyjnych działań organizacyjnych</text>
+<rect x="36" y="112" width="888" height="168" rx="14" fill="#fff" stroke="#71839a" stroke-width="2"/>
+<text x="56" y="144" font-size="23" font-weight="bold">A — S stanowi element wybranej drogi</text>
+<g fill="#e1edef" stroke="#183c62" stroke-width="2"><rect x="56" y="169" width="224" height="76" rx="10"/><rect x="368" y="169" width="224" height="76" rx="10"/><rect x="680" y="169" width="224" height="76" rx="10"/></g>
+<g font-size="21" font-weight="bold" text-anchor="middle"><text x="168" y="199">D — działanie</text><text x="480" y="199">S — środek</text><text x="792" y="199">G — cel</text></g>
+<g font-size="17" text-anchor="middle"><text x="168" y="223">wybrane</text><text x="480" y="223">na drodze</text><text x="792" y="223">zamierzony</text></g>
+<g fill="none" stroke="#183c62" stroke-width="3"><path d="M288 207 L359 207 M349 200 L359 207 L349 214"/><path d="M600 207 L671 207 M661 200 L671 207 L661 214"/></g>
+<rect x="36" y="300" width="888" height="208" rx="14" fill="#fff" stroke="#71839a" stroke-width="2"/>
+<text x="56" y="334" font-size="23" font-weight="bold">B — dwie konsekwencje działania</text>
+<g fill="#e1edef" stroke="#183c62" stroke-width="2"><rect x="56" y="376" width="224" height="78" rx="10"/><rect x="650" y="350" width="254" height="65" rx="10"/><rect x="650" y="430" width="254" height="65" rx="10"/></g>
+<g font-size="21" text-anchor="middle" font-weight="bold"><text x="168" y="408">D — działanie</text><text x="777" y="391">G — cel</text><text x="777" y="471">S — skutek obok</text></g>
+<path d="M288 415 L550 415 L550 382 L642 382 M632 375 L642 382 L632 389 M550 415 L550 462 L642 462 M632 455 L642 462 L632 469" fill="none" stroke="#183c62" stroke-width="3"/>
+<rect x="36" y="536" width="888" height="68" rx="12" fill="#183c62"/>
+<text x="56" y="565" fill="#fff" font-size="21" font-weight="bold">Sprawdź: wybrany środek, przewidywanie, alternatywy.</text>
+<text x="56" y="589" fill="#fff" font-size="17">Sam schemat nie rozstrzyga osobistej winy ani moralności całego czynu.</text>
+</g></svg>
