@@ -154,6 +154,178 @@ Wysoka zgodność wyniku nie odpowiada na pytanie, czy obie osoby liczą to samo
 
 W [karcie uzasadnienia ocen (CSV)](materialy/16_13_karta_uzasadnienia_ocen.csv) zasłoń ostatnią kolumnę. Porównaj osobno kategorię, kryterium i obserwację; zostaw oryginalne zapisy obu osób. Następnie ustal wspólny sposób sformułowania kryterium i przetestuj go na nowej fikcyjnej próbce, bez zastępowania poprzednich wyników. Standard INACSL o ocenie uczenia się i wykonania²˒⁷ stanowi tło metodyczne. Przykłady to autorski pilotaż, nie walidacja progu ani rekomendacja kliniczna.
 
+
+### 16.13.5.4. 🧩 Granularność rubryki: osobne kryteria, wspólny dowód i niezamierzona podwójna punktacja
+
+**Cel:** uczestnik potrafi rozpoznać, kiedy jedna obserwacja uzasadnia dwa rzeczywiście różne kryteria oceny, a kiedy dwie nazwy prowadzą do powtórnego punktowania tej samej cechy. Potrafi wyjaśnić różnicę między wagą jawną, celowym rozłożeniem złożonej umiejętności na składniki i podwójnym liczeniem. Wykorzystuje wyłącznie statyczne papierowe karty fikcyjnego archiwum. Nie są to dane medyczne, czynności neurologiczne, badania, manewry ani kryteria rozpoznawania lub postępowania. Nie zmieniamy istniejącej punktacji kursu ani rzeczywistych wyników egzaminu. Wszystkie rubryki i punkty w ćwiczeniu dotyczą nowych, wymyślonych makiet edukacyjnych.
+
+#### A. Teoria: co jest jednostką oceny?
+
+Rubryka analityczna rozdziela oceniany wytwór lub zachowanie na nazwane kryteria. Poszczególne kryteria powinny odpowiadać określonym efektom uczenia się, a ich opisy pomagać oceniającemu i uczestnikowi ustalić, jakie zachowanie stanowi dowód. Center for Teaching Innovation Uniwersytetu Cornella przedstawia rubrykę jako narzędzie jawnego opisu składników pracy i zakresów jakości. INACSL opisuje znaczenie mierzalnych celów oraz oceny uczenia się i wykonania w symulacji. Poniższe przykłady są autorskim ćwiczeniem metodologicznym; nie są skalą akredytacyjną tego stowarzyszenia ani walidacją oceny klinicznej.
+
+Istnieją trzy różne poziomy, które łatwo pomylić. Pierwszym jest **obserwacja**: konkretna wypowiedź, wpis lub wytwór. Drugim jest **kryterium**: pojęcie określające, jaką właściwość obserwacji oceniamy. Trzecim jest **punktacja**: umowna liczba przypisana dowodowi według opisu kryterium. Możliwe jest, że jedna wypowiedź dokumentuje dwie różne właściwości, na przykład identyfikację źródła i zaznaczenie jego niepełności. Nie ma potrzeby wymagać dwóch oddzielnych wypowiedzi tylko dlatego, że używamy dwóch kolumn. Jeżeli jednak oba kryteria oznaczają to samo poprawne podanie identyfikatora, dodatkowy punkt staje się ukrytą wagą tej cechy.
+
+Waga jest odrębną decyzją dydaktyczną. Ustalona przed zadaniem i uzasadniona w planie umożliwia przeznaczenie większej części sumy na umiejętność szczególnie istotną. Zmiana liczby kolumn bez ustalenia nowej wagi może niepostrzeżenie zmienić interpretację całej sumy. W szczególności nie należy rozbijać tylko jednego kryterium na trzy niemal identyczne pola, podczas gdy inne pozostają pojedyncze, a następnie traktować wszystkich pól jako równoważne dowody postępu.
+
+Warto odróżnić również kryteria **niezależne logicznie** od kryteriów, które tworzą łańcuch zależności. Jedno może wymagać określonego warunku drugiego, na przykład ocena poprawności przypisania źródła może wymagać, aby źródło zostało w ogóle nazwane. Zależność nie musi oznaczać, że kryteria są identyczne. Napisanie dowolnej nazwy i napisanie poprawnej nazwy to różne zdarzenia, choć drugie obejmuje pierwsze. Jeżeli rubryka przyznaje punkty obu, trzeba przed oceną świadomie uzasadnić tę strukturę i powiedzieć, czy są to etapy jednej umiejętności, czy osobne efekty.
+
+| Pojęcie | Pytanie kontrolne | Przykład bezpiecznego zadania |
+|---|---|---|
+| Obserwacja | Co rzeczywiście zapisano? | Uczestnik wpisał kod A3. |
+| Kryterium | Jaką właściwość oceniamy? | Czy kod jest poprawnym identyfikatorem? |
+| Duplikat kryterium | Czy dwa opisy rozstrzyga zawsze ta sama cecha? | Poprawny kod i poprawny identyfikator tej samej karty. |
+| Różne kryteria | Czy można spełnić jedno, lecz nie drugie? | Poprawny kod i poprawna nazwa źródła. |
+| Zależność | Czy ocena drugiego wymaga zaistnienia pierwszego? | Podanie nazwy jest warunkiem oceny jej poprawności. |
+| Waga | Jaka część całej punktacji odpowiada celowi? | Jawna proporcja punktów w projekcie dydaktycznym. |
+
+Właściwości te odnoszą się do zdefiniowanego celu, nie do cech osoby. Praktyczne ćwiczenie polega na porównywaniu różnych krótkich odpowiedzi, w tym odpowiedzi granicznych. Nie chodzi wyłącznie o ocenienie rozwiązania wzorcowego, które zwykle spełnia wszystkie kryteria równocześnie. Dopiero przykłady spełniające jedno, a niespełniające drugiego, pokazują, czy obie kolumny wnoszą odrębną informację.
+
+#### B. Pracownia 1: jeden wiersz, trzy kolumny
+
+Archiwum modelowe M ma papierowe karty z dwoma niezależnymi polami: kodem obiektu i nazwą źródła. Dla każdej karty prowadzący przydzielił uczestnikowi poprawny wzorzec K8, źródło Z2. Opracowano trzy propozycje fragmentów rubryki:
+
+- R1: „podano poprawny kod”.
+- R2: „podano poprawny identyfikator obiektu” (w tym ćwiczeniu identyfikatorem jest właśnie kod).
+- R3: „podano poprawne źródło”.
+
+Oceniający A i B zgodnie przyznają po jednym punkcie za spełnioną kolumnę. Porównujemy cztery fikcyjne wytwory:
+
+| Wytwór | Kod | Źródło | R1 | R2 | R3 | Suma |
+|---|---|---|---:|---:|---:|---:|
+| M1 | K8 | Z2 | 1 | 1 | 1 | 3 |
+| M2 | K8 | Z9 | 1 | 1 | 0 | 2 |
+| M3 | K3 | Z2 | 0 | 0 | 1 | 1 |
+| M4 | K3 | Z9 | 0 | 0 | 0 | 0 |
+
+**Rozwiązanie krok po kroku.** R1 i R2 są w tym zadaniu identyczne znaczeniowo. Nie dlatego, że zawsze obserwuje się je w jednej odpowiedzi, ale dlatego, że definicja jednego kryterium rozstrzyga o drugim bez nowych danych. R3 jest odrębne: M2 spełnia R1 i nie spełnia R3, M3 odwrotnie. Następnie ustalamy, jakie proporcje powstały w sumie. Kod otrzymuje 2 z 3 możliwych punktów, a źródło 1 z 3. Jeżeli zamierzonym celem było równomierne rozłożenie obu umiejętności, nie osiągnięto go. Jeżeli zamierzano nadać kodowi większą wagę, tę decyzję należy opisać jawnie jako wagę, zamiast przedstawiać dwie kolumny jako dowody dwóch samodzielnych umiejętności.
+
+W modelu równoważnej wagi kodu i źródła można użyć sumy K+Z, gdzie każde kryterium ma 1 punkt. M1 uzyska 2, M2 i M3 po 1, M4 zero. To pokazuje, że sposób zdefiniowania kryteriów może zmienić kolejność wytworów bez zmiany ich treści. Nie jest to zalecenie do przeliczania wyników kursu ani zmiana jego rubryki: jest to nowy, zamknięty model ćwiczenia. Nie zastępujemy starych sum, tylko zestawiamy dwie hipotetyczne reguły.
+
+**Wariant:** w innej pracowni kod i identyfikator nie są synonimami. Kod oznacza typ wzoru, a identyfikator oznacza konkretne dzieło. Sama podobna nazwa R1 i R2 nie wystarczy wtedy do usunięcia pola. Należy odczytać definicje. Ryzyko duplikatu ustala się na podstawie kryterium i materiału, nie wyłącznie z podobieństwa tytułów.
+
+#### C. Pracownia 2: jeden komunikat może zawierać różne dowody
+
+Zadanie archiwalne wymaga krótkiego opisu reprodukcji: nazwa źródła, status jego kompletności i jedno uzasadnienie. Trzy kryteria dotykają różnych części informacji:
+
+- S — prawidłowe wskazanie pochodzenia;
+- N — jawne zaznaczenie niewiadomego elementu;
+- U — adekwatne uzasadnienie, dlaczego element pozostaje nieustalony.
+
+Na karcie widnieje nazwa katalogu Warta oraz informacja, że reprodukcja nie obejmuje drugiej strony. Rozważamy cztery wypowiedzi.
+
+| Fikcyjna odpowiedź | S | N | U | Uwagi |
+|---|---:|---:|---:|---|
+| A: „Katalog Warta; druga strona nieustalona, bo reprodukcja pokazuje tylko pierwszą”. | 1 | 1 | 1 | Trzy różne treści w jednym zdaniu |
+| B: „Katalog Warta; druga strona nieustalona”. | 1 | 1 | 0 | Brak uzasadnienia |
+| C: „Druga strona nieustalona, bo reprodukcja pokazuje tylko pierwszą”. | 0 | 1 | 1 | Nie podano źródła |
+| D: „Katalog Wisła; druga strona kompletna”. | 0 | 0 | 0 | Podano inne źródło i bezpodstawne twierdzenie |
+
+Wariant A nie jest przypadkiem niezamierzonego potrójnego liczenia jednej cechy. Zawiera trzy informacje odpowiadające trzem efektom. Znak średnika, jedna linia tekstu czy jeden wiersz formularza nie stanowią jednostki punktacji. Z kolei przy B nie można automatycznie przyznać U na podstawie samego statusu „nieustalona”. Niewiadoma może wynikać z różnych przyczyn; poprawne uzasadnienie powinno odwoływać się do danych zawartych na karcie.
+
+Prowadzący zmienia teraz jedno sformułowanie: zamiast U wpisuje „poprawnie napisał, że strona jest nieustalona”. W takiej postaci U zaczyna dublować N. W pierwotnej rubryce przykład B rozdzielał oba kryteria; po zmianie oba stają się nierozróżnialne dla materiału. To sygnał, że zmiana krótkiego opisu może zmienić mierzony efekt.
+
+Warto stosować w pilotażu pytanie „pokaż odpowiedź spełniającą X, ale nie Y”. Jeżeli takie odpowiedzi są możliwe, rozróżnienie może być merytoryczne, choć nadal należy potwierdzić jego wartość i cel. Jeżeli są niemożliwe z powodu definicyjnej tożsamości, rubryka wymaga omówienia wag i struktury. Nie przeprowadzamy tą metodą oceny statystycznej rzeczywistego egzaminu.
+
+#### D. Pracownia 3: zależne kryteria nie muszą być duplikatami
+
+Dwie kolumny w fikcyjnym formularzu dotyczą źródła karty P7:
+
+- O — nazwa źródła została podana.
+- T — podana nazwa źródła jest zgodna z etykietą.
+
+| Karta | Odpowiedź | O | T |
+|---|---|---:|---:|
+| P1 | Dokładnie nazwa z etykiety | 1 | 1 |
+| P2 | Inna nazwa niż na etykiecie | 1 | 0 |
+| P3 | Brak nazwy, wpis pusty | 0 | nie dotyczy oceny poprawności wartości |
+| P4 | „Nie mogę odczytać nazwy” przy nieczytelnej reprodukcji | 0 | nieoceniona wartość |
+
+Wniosek: T może być ocenione jako poprawne tylko w przypadku podania nazwy; O jest więc warunkiem pozytywnej oceny T. Jednak P2 spełnia O bez T, co pokazuje, że kryteria nie są identyczne. Dlatego nie wolno odruchowo scalać ich tak, jak R1 i R2 w pracowni 1. Jeżeli celem zadania jest wykazanie, czy osoba potrafi zarówno świadomie odnotować źródło, jak i je zidentyfikować, można rozpatrzyć te etapy oddzielnie. Trzeba jednak określić, czy O ma przyznawać częściowy punkt za próbę, czy tylko określać warunek oceny poprawności. Oceniający nie może sam zmieniać tej reguły po zobaczeniu odpowiedzi.
+
+Rozważamy dwie jawnie różne makiety. Makieta L jest liniową skalą trzech stanów: nie podano, podano błędnie, podano poprawnie. Makieta D rozdziela próbę i poprawność na pola dokumentacyjne, ale ocenia tylko poprawność odpowiedniej wartości. W obu przypadkach P3 i P4 mają odrębne znaczenie: P3 to pusty wpis przy dostępnej etykiecie, P4 jawnie opisuje nieczytelność źródła. Nie wolno ich traktować jako dowodów tego samego rodzaju niepowodzenia. Przy P4 brakowało warunku uczciwego odczytu. W tej lekcji nie ustalamy dla nich rzeczywistych punktów.
+
+Praktyczne zadanie dla grupy: napisz jedno zdanie, które zapobiega pomyleniu tych dwóch makiet. Możliwa odpowiedź: „W L etapy są stopniami jednej umiejętności według umownej skali, w D oddzielny status dokumentuje próbę, lecz tylko wskazane kryterium uczestniczy w sumie”. Wystarczy precyzyjnie opisać cel i regułę, zamiast przedstawiać każdą kolumnę jako kolejny niezależny dowód.
+
+#### E. Pracownia 4: rozbicie kryterium zmienia wagę, nawet gdy opisy są różne
+
+Redakcja fikcyjnej tablicy C ocenia dwa efekty: identyfikację dokumentów i przekazanie informacji. W pierwszej makiecie każdy efekt ma umownie 2 punkty maksymalnie. W drugiej identyfikację rozbito na trzy szczegółowe kryteria, po 1 punkcie: kod, nazwa źródła i wersja. Przekazanie pozostawiono jako pojedyncze kryterium z 1 punktem. Każde z trzech nowych pól identyfikacji może być odrębne, ale suma zmienia wagę identyfikacji z połowy do trzech czwartych.
+
+| Makieta | Maksimum identyfikacji | Maksimum przekazania | Łącznie | Waga identyfikacji |
+|---|---:|---:|---:|---:|
+| C1 | 2 | 2 | 4 | 1/2 |
+| C2 | 3 | 1 | 4 | 3/4 |
+
+W obu makietach suma maksymalna to 4, ale nie oznacza to porównywalności czterech punktów. Przykład bez przypisywania wyniku konkretnej osobie: w C1 identyfikacja i przekazanie mają równy wpływ na całkowitą sumę, natomiast w C2 identyfikacja ma trzykrotnie większy udział niż przekazanie. Nie trzeba zakładać duplikatu kryteriów, aby zauważyć zmianę wagi.
+
+Wybór właściwej granularności wymaga ustalenia, ile odrębnych informacji chcemy uzyskać i jakie znaczenie mają one dla ustalonego celu. Rozbicie dwóch kryteriów może mieć wartość informacyjną w komentarzu opisowym, nawet jeśli ich wyniki nie są sumowane. Na przykład prowadzący może odnotować kod, źródło i wersję osobno, a następnie zastosować uzgodnioną regułę wyznaczania punktacji grupy „identyfikacja”. Nie można jednak dowolnie dobrać takiej reguły w zależności od tego, która wersja daje bardziej pożądany wynik.
+
+W grupowym omówieniu porównujemy wyłącznie makiety i ich założenia. Uczestnik przygotowuje zdanie do protokołu dydaktycznego: „Zmiana liczby pól identyfikacji zwiększa jej udział w hipotetycznej sumie; przed porównaniem makiet trzeba uzasadnić wagę obu efektów”. Pozostawienie tożsamej liczby maksymalnej nie zmienia tej uwagi.
+
+#### F. 🧭 Schemat odczytu rubryki
+
+~~~mermaid
+flowchart TD
+ A["Jawny efekt uczenia się"] --> B["Opis kryterium i dowodu"]
+ B --> C{"Czy dwa pola mają to samo znaczenie?"}
+ C -->|Tak| D["Sprawdź duplikat lub jawną wagę"]
+ C -->|Nie| E["Sprawdź odrębne możliwe odpowiedzi"]
+ E --> F["Sprawdź zależności logiczne"]
+ D --> G["Porównaj udziały w sumie"]
+ F --> G
+ G --> H["Opis ograniczeń i projekt nowej makiety"]
+~~~
+
+**Opis alternatywny własnego diagramu:** od efektu uczenia się przechodzi się do kryterium i obserwacji. Identyczność znaczenia dwóch pól wymaga odróżnienia duplikatu od uzasadnionej wagi. Przy odmiennych polach należy sprawdzić, czy istnieją odpowiedzi, które je rozdzielają, oraz czy pola mają logiczne zależności. Następnie porównuje się udział kryteriów w sumie i opisuje ograniczenia. Diagram dotyczy wyłącznie projektowania dydaktycznej makiety, nie decyzji medycznej.
+
+#### G. 📝 Sześć ćwiczeń z kluczem
+
+1. Rubryka ma pola „podano prawidłowy kod” i „podano prawidłowy identyfikator”, a w danej makiecie kod jest jedynym identyfikatorem. Czy to dwa różne efekty? Co zmienia przyznanie po jednym punkcie?
+2. W jednym zdaniu uczestnik podał poprawne źródło i wyraźnie wskazał brak wersji. Czy dwie kolumny są automatycznie duplikatem? Uzasadnij.
+3. Podanie nazwy źródła i podanie poprawnej nazwy są warunkowo zależne. Podaj papierowy przykład spełniający pierwsze, ale nie drugie kryterium.
+4. Rubryka ma dwa efekty o równych wagach. Pierwszy rozbito na cztery odrębne jednopunktowe pola, a drugi zachowano jako jedno jednopunktowe pole. Oblicz nowy udział pierwszego efektu i wyjaśnij, dlaczego zmiana wymaga jawnego uzasadnienia.
+5. Oceniający nie mógł zobaczyć jednej karty, na podstawie której miała być podana nazwa źródła. Czy można traktować brak dowodu poprawności jako błędny odczyt? Nazwij brakujący warunek.
+6. Dwie rubryki mają maksimum 6 punktów, lecz pierwsza koncentruje się na identyfikacji kart, druga na przekazaniu informacji. Napisz jedno zdanie do raportu wyjaśniające ograniczenie porównania sum.
+
+**Klucz:** 1. To duplikat w określonym modelu; przyznanie punktu w obu kolumnach podwaja udział kodu. 2. Nie; wspólna wypowiedź zawiera dwa różne dowody, które można rozdzielić przykładem z poprawnym źródłem bez statusu wersji. 3. Uczestnik wpisuje „Katalog P”, podczas gdy etykieta mówi „Katalog Q”; samo podanie nazwy nie gwarantuje poprawności. 4. 4/5, czyli 80%, zamiast pierwotnych 50%. Zmiana granularności zmienia udział efektu i nie powinna następować niejawnie. 5. Nie; potrzebna jest dostępna karta i odpowiednia obserwacja. Brak warunku nie rozstrzyga wykonania. 6. „Równe maksima nie potwierdzają równoważności, jeśli kryteria i ich udziały opisują inne efekty”.
+
+**Rubryka dla tego ćwiczenia, niezależna od rubryk głównego kursu:** 2 pkt za prawidłowe rozróżnienie i uzasadnienie; 1 pkt za częściową poprawność; 0 za utożsamienie pojęć lub brak merytorycznej odpowiedzi. Maksimum 12 pkt. Weryfikacji podlega argument, nie technika kliniczna. Nie należy przenosić tej sumy do rzeczywistych ocen.
+
+#### H. 🌍 Źródła i pomoce multimedialne
+
+Sprawdzono adresy i zakres 26.12.2026:
+
+- INACSL, [Healthcare Simulation Standards of Best Practice](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice), w szczególności Outcomes & Objectives oraz Evaluation of Learning and Performance; tło metodyczne symulacji, nie akredytacja kursu.
+- Cornell University, Center for Teaching Innovation, [Using rubrics](https://teaching.cornell.edu/teaching-resources/assessing-student-learning/using-rubrics), USA, EN, aktualna strona instytucjonalna, opis jawnych kryteriów oraz poziomów jakości.
+- Cornell University, Center for Teaching Innovation, [How to evaluate group work](https://teaching.cornell.edu/teaching-resources/active-collaborative-learning/collaborative-learning/how-evaluate-group-work), USA, EN, przydatne rozróżnienie składników oceny zespołu i osoby.
+
+Materiały publiczne, zweryfikowane metadane; nie odtworzono całych nagrań, nie potwierdzono licencji na redystrybucję, użyto tylko linków:
+
+| Autor i tytuł | Region, język, data, typ | Cel edukacyjny |
+|---|---|---|
+| [Ellen Watson, Centre for Teaching and Learning, University of Alberta: How to Create Rubrics for Assignments](https://www.youtube.com/watch?v=Fr48veTtVpM) | Kanada, EN, 03.11.2020, YouTube | Kryteria, wagi i opisy poziomów |
+| [University of Groningen: Using assessment rubrics](https://www.youtube.com/watch?v=MYuOjKXhMW4) | Niderlandy, EN, 22.09.2022, YouTube | Ogólne zastosowanie rubryk w edukacji |
+| [Dan Bouweraerts, Truckee Meadows Community College: Using Rubrics for Assessment](https://www.youtube.com/watch?v=A7D_8uO5j-0) | USA, EN, 18.02.2015, YouTube | Przykłady rubryk do prac pisemnych i prezentacji, nie kryteria kliniczne |
+
+Nie potwierdzono dostatecznie trafnych filmów PL/CZ/SK/RU/ZH/JA dla tego wąskiego podtematu. Nie wykorzystano zewnętrznych ilustracji ani chronionego dźwięku; diagram i tabele są autorskie.
+
+#### I. 🎮 Specyfikacja H5P (nie jest działającym pakietem)
+
+Proponowany Question Set, język pl, 6 jednokrotnych wyborów, po 1 pkt, informacja zwrotna po odpowiedzi, ponowna próba i wersja tekstowa. Nie znaleziono w drzewie tego kursu kompatybilnego pakietu H5P; nie potwierdzono manifestu, zależności ani działania w Moodle.
+
+| Pytanie | Opcje, prawidłowa pogrubiona | Komunikat |
+|---|---|---|
+| Dwa kryteria oznaczają identyczny kod. Co sprawdzamy? | **Duplikat albo jawną wagę** / Trzeci identyfikator / Kompetencje kliniczne | Dwie nazwy nie tworzą odrębnego dowodu. |
+| Jedna wypowiedź podaje źródło i brak wersji. Co wynika? | Zawsze duplikat / **Możliwe dwa różne dowody** / Brak danych | Rozpatrujemy treść, nie liczbę zdań. |
+| Podano nazwę, lecz błędną. Co potwierdzono? | Poprawność / **Samo podanie nazwy** / Obie cechy | Zależne kryteria mogą być odróżnialne. |
+| Z 1 pola powstały 4, przy drugim pozostało 1. Waga pierwszego? | 1/2 / **4/5** / 1/5 | Liczba pól wpływa na udział w sumie. |
+| Karta nie była dostępna. Brak obserwacji oznacza? | Błąd odczytu / Wykonanie prawidłowe / **Brak podstawy do oceny** | Braku okazji nie można nazwać obserwowaną rozbieżnością. |
+| Dwie sumy mają jednakowe maksimum. Czy są równoważne? | Zawsze / Przy tej samej nazwie / **Nie wynika to z maksimum** | Sprawdź kryteria, ich wagi i zakres dowodów. |
+
+Plan przyszłej walidacji po odrębnej autoryzacji: manifest z właściwą wersją i bibliotekami, 6 unikalnych pytań i po 3 opcje z jedną poprawną, informacja zwrotna do wyboru, punktacja, powtórzenia, dostępność klawiaturowa i tekstowa. Alternatywa to sześć ćwiczeń z kluczem w sekcji G. Nie importowano do żywego Moodle ani nie zmieniono banków pytań kursu.
+
+**Podsumowanie:** stwierdzenie „oceniamy sześć kryteriów” nie wystarcza do ustalenia, czy rzeczywiście oceniamy sześć odrębnych efektów. Przed interpretacją liczby sprawdzamy treść kryteriów, możliwe kontrprzykłady, zależności i jawne wagi, zachowując zakres oryginalnego dowodu.
+
+
 ## 16.13.6. Informacja zwrotna oparta na śladzie i próba korekcyjna
 
 Krótki komentarz po stacji powinien dać kursantowi coś, co może zrobić inaczej jeszcze na tych samych zajęciach. Użyj ciągu: **sytuacja → zachowanie → skutek dla zadania → jedno działanie → dowód w powtórzeniu**. Zapis „niesystematyczna osoba” nie wskazuje sytuacji ani ruchu, który można poprawić. Zapis „po karcie z pogorszeniem wypełniłaś pole odruchów, zanim przywołałaś odbiorcę” wskazuje moment i pozwala porównać powtórzenie bez przypisywania intencji. Zacznij od udanego zachowania, które jest warte zachowania, i konkretnej zmiany. Nie ukrywaj krytycznej informacji wśród pięciu zalet; nazwij kryterium wprost i uzgodnij krótki odcinek powtórki.
@@ -429,3 +601,175 @@ Metadane i adresy filmów sprawdzono 4 grudnia 2026 r. Publiczny katalog i odpow
 17. World Wide Web Consortium, Web Accessibility Initiative. [Understanding Success Criterion 2.2.1: Timing Adjustable](https://www.w3.org/WAI/WCAG22/Understanding/timing-adjustable.html). WCAG 2.2, objaśnienie informacyjne, EN; odczyt 6 XII 2026.
 
 **Stan materiału:** wersja robocza do niezależnego przeglądu i próby Moodle. Do sprawdzenia pozostają m.in. porównywalność kart w praktyce, zakres osoby oceniającej, napisy i odtwarzanie filmów, rzeczywiste odseparowanie klucza od stacji uczestnika i użyteczność arkusza testowego. Wszystkie dane w przykładach są syntetyczne. Sprawdzenie techniczne plików nie jest walidacją progu, poświadczeniem kompetencji ani zatwierdzeniem do formalnego egzaminu.
+
+
+## 16.13.14. 🧩 Pracownia statystyczna: odległość między kategoriami a zgodność dwóch oceniających
+
+### 16.13.14.1. Cel i granica ćwiczenia
+
+W §16.13.5.1 zastosowano współczynnik kappa Cohena w wersji bez wag. W §16.13.5.4 omawiano natomiast granularność i wagę odrębnych kryteriów w rubryce. To dwa różne zagadnienia. W tym uzupełnieniu nie przyznajemy dodatkowych punktów za kryteria. Badamy, w jaki sposób jawnie określona odległość między **kategoriami tego samego kryterium**, ocenianego przez dwie osoby, wpływa na opis rozbieżności. Podstawowe pytanie brzmi: czy dwie macierze o tej samej liczbie zgodnych par mogą zawierać różne profile niezgodności? I dalej: dlaczego odmienny współczynnik nie może samodzielnie przesądzać o jakości kursu?
+
+Wszystkie przedstawione dalej karty dotyczą wymyślonych opisów bibliotecznych. Nie mają związku z rzeczywistymi osobami uczącymi się, pacjentami, danymi medycznymi, techniką badania neurologicznego, diagnozą ani decyzją o leczeniu. Zadania wykonuje się na papierze, bez odtwarzania objawów i bez używania sprzętu. Nie ustalamy progów lub korekt ocen formalnych. Nie wykorzystujemy starej punktacji kursu ani prawdziwych wyników OSCE.
+
+W pierwotnej pracy Cohena z 1960 r. omówiono zgodność przy klasyfikowaniu do kategorii. W 1968 r. autor przedstawił rozszerzenie z wagami umożliwiającymi opis rozbieżności różnych wielkości. Dla kategorii uporządkowanych można modelować wagę zgodności jako funkcję odległości między poziomami; często spotyka się wagi liniowe i kwadratowe. Nie ma jednak powodu, by nadawać każdej kategorii uporządkowane znaczenie tylko dlatego, że jest zapisana cyfrą. Cyfry 0, 1, 2 mogą być kodami trzech niepowiązanych typów plików. W takim przypadku odejmowanie ich jako odległości jest bezpodstawne.
+
+### 16.13.14.2. Trzy porządki, których nie wolno utożsamiać
+
+Wyobraź sobie tabelę kontroli opisów dokumentów. Kategorię L0 przypisujemy w naszym modelu do opisu bez wymaganego elementu, L1 do opisu częściowo kompletnego, L2 do całkowicie kompletnego według jednej z góry ustalonej listy. Jest to **porządek dla jednego wymyślonego kryterium**, a nie pomiar kompetencji zawodowych. Dwie osoby niezależnie nadają kategorię dokładnie tej samej kartce tekstu. Odróżniamy:
+
+| Pole | Co opisuje? | Przykład |
+|---|---|---|
+| Kategoria | Klasa, do której przypisano opis | L1 |
+| Rozbieżność | Różnica pomiędzy klasyfikacjami dwóch oceniających | L0 versus L2 |
+| Waga zgodności | Jawnie przyjęta wartość opisująca stopień zbieżności pary | 0 przy różnicy dwóch poziomów |
+| Waga kryterium w rubryce | Udział jednego kryterium wobec innych | Niezależna decyzja, której tu nie podejmujemy |
+| Obserwowalność | Czy istniał materiał i możliwość dokonania klasyfikacji? | Nieustalona, gdy zabrakło karty |
+
+Przy tak zdefiniowanych poziomach można na potrzeby przykładu wprowadzić wagi zgodności. Macierz wag liniowych przypisuje 1 każdej zgodnej parze, 1/2 parze sąsiednich poziomów i 0 poziomom odległym o dwa. Macierz wag kwadratowych przypisuje odpowiednio 1, 3/4 i 0. Nie są to punkty uczestnika, tylko parametry rachunku zgodności obserwatorów. Nie mówią, że niezgodność ku sąsiedniej kategorii jest w rzeczywistym egzaminie dokładnie w połowie lub jednej czwartej tak poważna jak inna. Miernik zależy od przyjętej konwencji, którą trzeba podać.
+
+| Para poziomów | Waga dokładna | Waga liniowa | Waga kwadratowa |
+|---|---:|---:|---:|
+| L0/L0, L1/L1, L2/L2 | 1 | 1 | 1 |
+| L0/L1, L1/L0, L1/L2, L2/L1 | 0 | 1/2 | 3/4 |
+| L0/L2, L2/L0 | 0 | 0 | 0 |
+
+Są to wagi **zgodności**. W piśmiennictwie spotyka się również wagi **niezgodności** o odwrotnym porządku, gdzie przekątna ma 0, a odległe kategorie większą wartość. Zapis wzoru powinien być zgodny z wybraną konwencją. W tej lekcji stosujemy wyłącznie powyższe wagi zgodności.
+
+### 16.13.14.3. 🔢 Pracownia I – dwa identyczne rozkłady, różne rozbieżności
+
+Oceniający A i B analizują po dwanaście fikcyjnych opisów dokumentów w dwóch odrębnych makietach M i N. Oznaczenia L0–L2 są znane, a wszystkie karty dostępne. Wiersze pokazują klasyfikacje A, kolumny klasyfikacje B. W żadnej z makiet nie ma nieobserwowalnych kart.
+
+**Makieta M**
+
+| A/B | L0 | L1 | L2 | Razem |
+|---|---:|---:|---:|---:|
+| L0 | 3 | 1 | 0 | 4 |
+| L1 | 1 | 2 | 1 | 4 |
+| L2 | 0 | 1 | 3 | 4 |
+| Razem | 4 | 4 | 4 | 12 |
+
+**Makieta N**
+
+| A/B | L0 | L1 | L2 | Razem |
+|---|---:|---:|---:|---:|
+| L0 | 2 | 0 | 2 | 4 |
+| L1 | 0 | 4 | 0 | 4 |
+| L2 | 2 | 0 | 2 | 4 |
+| Razem | 4 | 4 | 4 | 12 |
+
+W obu makietach każda kategoria została nadana przez każdą z osób cztery razy. Nie ma różnicy rozkładów brzegowych. Zgodność dokładna wynosi osiem z dwunastu w obu macierzach: w M (3+2+3)/12, w N (2+4+2)/12. Zgodność obserwowana Pₒ = 2/3. Przy niezależnym losowaniu kategorii z tych samych rozkładów brzegowych zgodność oczekiwana Pₑ = (4×4+4×4+4×4)/144 = 1/3. Kappa bez wag to (2/3−1/3)/(1−1/3) = 1/2 w obu przypadkach.
+
+Czy macierze są identyczne? Nie. W M cztery niezgodności dotyczą kategorii sąsiednich, a nie występują pary L0/L2. W N wszystkie cztery niezgodności są parami L0/L2, żadna nie dotyczy kategorii sąsiednich. Obliczenie kappa bez wag traktuje każdą niezgodność jako brak dokładnego dopasowania, dlatego uzyskano tę samą liczbę. Zestawienie macierzy dostarcza jednak istotnie innego opisu struktury rozbieżności. Nie przesądzamy, dlaczego wystąpiła różnica, czy jeden oceniający był bardziej surowy w określonym przypadku ani czy któryś dokonał prawidłowej klasyfikacji. Nie mamy niezależnego wzorca prawdziwości dla poszczególnych kart.
+
+### 16.13.14.4. Pracownia II – obliczenie ważonej zgodności
+
+Zaczynamy od realnie odnotowanych par w makiecie. Każdą liczbę w komórce mnożymy przez umowną wagę zgodności tej pary, dodajemy wyniki i dzielimy przez liczbę kart. Tak uzyskujemy ważoną zgodność obserwowaną Pₒw.
+
+Dla M przy wagach liniowych osiem zgodności wnosi 8×1, cztery sąsiednie niezgodności 4×1/2, zatem Pₒw=(8+2)/12=10/12=5/6. Przy wagach kwadratowych cztery niezgodności wnoszą 4×3/4=3; Pₒw=(8+3)/12=11/12. Dla N obie konwencje przyznają niezgodności L0/L2 wagę 0: Pₒw=(8+4×0)/12=2/3. To **ważona zgodność obserwowana**, a nie jeszcze współczynnik kappa ważony.
+
+Teraz uwzględniamy rozkłady brzegowe. Każda kategoria u A i B ma częstość względną 4/12=1/3, więc każda z dziewięciu komórek oczekiwanego rozkładu ma wartość 1/9. Przy wagach liniowych trzy komórki przekątnej mają wagę 1, cztery sąsiednie wagę 1/2, dwie odległe wagę 0. Otrzymujemy Pₑw=(3+4×1/2+2×0)/9=5/9. Przy wagach kwadratowych Pₑw=(3+4×3/4)/9=6/9=2/3. 
+
+Współczynnik kappa ważony obliczamy według tej samej formy korekty: κw=(Pₒw−Pₑw)/(1−Pₑw).
+
+| Makieta | Kappa bez wag | Ważona zg. obs. liniowa | Kappa liniowa | Ważona zg. obs. kwadratowa | Kappa kwadratowa |
+|---|---:|---:|---:|---:|---:|
+| M | 1/2 | 5/6 | 5/8 | 11/12 | 3/4 |
+| N | 1/2 | 2/3 | 1/4 | 2/3 | 0 |
+
+Sprawdzenie rachunku: dla M w wersji liniowej (5/6−5/9)/(1−5/9)=(5/18)/(4/9)=5/8; dla N (2/3−5/9)/(4/9)=(1/9)/(4/9)=1/4. W wersji kwadratowej M (11/12−2/3)/(1/3)=(3/12)/(1/3)=3/4, N (2/3−2/3)/(1/3)=0. 
+
+Dlaczego kappa ważona równa zero nie oznacza, że w N żadna para się nie zgadza? Ponieważ jest to wynik porównania ważonej zgodności obserwowanej i ważonej zgodności oczekiwanej z rozkładów brzegowych. W makiecie N nadal jest osiem zgodnych par. W wersji kwadratowej Pₒw równa się Pₑw, więc skorygowany współczynnik wynosi zero. To ważne rozróżnienie: kappa 0 nie jest synonimem zerowej zgodności dokładnej. Również różnica pomiędzy 0 i 1/4 w tym samym zbiorze nie jest nową obserwacją. Wynika z jawnie wybranej konwencji wag.
+
+### 16.13.14.5. 📊 Mapa macierzy
+
+[Autorska infografika statyczna SVG](grafiki/16_13_macierze_zgodnosci_wazonej.svg). Alternatywa: obie macierze mają po 8 zgodności i po 4 rozbieżności. M: 4 sąsiednie; N: 4 odległe. Kappa bez wag w obu wynosi 1/2; liniowa 5/8 wobec 1/4, kwadratowa 3/4 wobec 0. Grafika opisuje modelowe kategorie dokumentów, nie rzeczywiste oceny.
+
+~~~mermaid
+flowchart TD
+ A["Dwie osoby, te same fikcyjne karty"] --> B["Macierze M i N"]
+ B --> C["Obie: 8/12 zgodności dokładnych"]
+ B --> D["M: 4 rozbieżności sąsiednie"]
+ B --> E["N: 4 rozbieżności odległe"]
+ C --> F["Kappa bez wag: 1/2 obie"]
+ D --> G["Kappa liniowa 5/8"]
+ E --> H["Kappa liniowa 1/4"]
+ F --> I["Raportuj macierze i założenia"]
+ G --> I
+ H --> I
+ I --> J["Bez wniosków o kompetencjach zawodowych"]
+~~~
+
+Alternatywa: macierze M i N zawierają jednakową zgodność dokładną. Odmienny profil rozbieżności jest ukryty w współczynniku bez wag, ale widoczny przy umownych wagach. Raport musi zawierać pełne macierze, definicje, wagi i ograniczenia, bez orzekania o osobach.
+
+### 16.13.14.6. Pracownia III – nowa macierz i zmiana rozkładów
+
+Rozpatrz makietę T:
+
+| A/B | L0 | L1 | L2 | Razem |
+|---|---:|---:|---:|---:|
+| L0 | 2 | 1 | 0 | 3 |
+| L1 | 1 | 2 | 0 | 3 |
+| L2 | 0 | 1 | 1 | 2 |
+| Razem | 3 | 4 | 1 | 8 |
+
+**Zadanie:** samodzielnie oblicz zgodność dokładną, liczbę rozbieżności sąsiednich i odległych oraz zgodność oczekiwaną bez wag. Następnie oblicz ważoną zgodność obserwowaną w dwóch konwencjach. Czy można użyć tej samej zgodności oczekiwanej co w M?
+
+**Rozwiązanie:** zgodności dokładnych jest 2+2+1=5, zatem Pₒ=5/8. Trzy niezgodności wszystkie są sąsiednie. Pₑ=(3×3+3×4+2×1)/64=23/64. Nie można przyjąć 1/3 z poprzedniego przykładu, ponieważ rozkłady brzegowe się zmieniły. Kappa bez wag: (40/64−23/64)/(1−23/64)=17/41. Przy wagach liniowych Pₒw=(5+3×1/2)/8=6,5/8=13/16. Przy wagach kwadratowych Pₒw=(5+3×3/4)/8=7,25/8=29/32. Są to ważone zgodności obserwowane, nie κw. Dodatkowe zadanie pomocnicze dla prowadzącego: rozpisz wszystkie iloczyny brzegowe i pomnóż przez wagi; unikniesz bezpodstawnego wykorzystania 5/9 z wcześniejszej makiety.
+
+Sprawdzenie wagi liniowej oczekiwanej: przekątna wnosi 23/64, sąsiednie komórki mają 3×4, 3×3, 3×1, 2×4, czyli 12+9+3+8=32; ich wkład przy wadze 1/2 wynosi 16/64; razem 39/64. Pozostałe komórki wnoszą zero. Pₒw=52/64, więc κw=(52−39)/(64−39)=13/25, czyli 0,52. W wersji kwadratowej sąsiedni wkład 24/64, a oczekiwany razem 47/64. Pₒw=58/64; κw=(58−47)/(64−47)=11/17. Oba wyniki odpowiadają tej samej macierzy i różnym parametrom wagi; nie świadczą o nowym wyniku ucznia.
+
+### 16.13.14.7. Pracownia IV – brak podstawy do ważenia kategorii
+
+W fikcyjnym archiwum typy plików zapisano liczbami: 0 = list, 1 = mapa, 2 = fotografia. Dwóch oceniających klasyfikuje to samo zdjęcie jako mapę i fotografię. Inne zdjęcie klasyfikują jako list i fotografię. Kierownik chce automatycznie uznać pierwszy spór za mniej istotny, ponieważ |1−2|=1, a |0−2|=2.
+
+Wyjaśnij błąd. Oznaczenia są arbitralnymi kodami nieuporządkowanych kategorii. Zamiana kodu listu z kodem mapy zmieniłaby obliczoną odległość, chociaż nazwy i treść kategorii pozostałyby identyczne. Dlatego nie wolno przypisać im wag liniowych ani kwadratowych bez niezależnej podstawy. Do opisu dokładnej zgodności można zastosować macierz nominalną; powody klasyfikacji i różnice znaczeniowe omawiamy osobno. 
+
+Porównaj z makietą L0–L2. Tam poziomy są jawnie uporządkowane jako opis niekompletny, częściowy i kompletny według tej samej listy. Nawet przy tym porządku nie ustaliliśmy, że odległości są równe w znaczeniu rzeczywistego procesu uczenia się. Wagi liniowa i kwadratowa są porównywalnymi konwencjami rachunkowymi, których właściwy wybór wymaga uzasadnienia celu. Nie wybiera się wagi dlatego, że daje największy współczynnik na zaobserwowanych danych.
+
+### 16.13.14.8. Pracownia V – raport bez domniemywania braków
+
+Do makiety M dodajemy dwa fikcyjne rekordy: w R13 nie udostępniono karty osobie A, B zapisała L2; w R14 obie osoby nie widziały materiału. Kierownik proponuje dopełnienie tabeli do 14 wierszy poprzez wpisanie L0 w każde puste pole. Czy taki zabieg zachowuje obserwacje? Nie. Kod L0 oznacza sklasyfikowany opis niekompletny; brak obserwacji oznacza, że nie są dostępne warunki klasyfikacji. Są to inne kategorie. Po fikcyjnym dopełnieniu R14 jako L0/L0 pojawiłaby się sztuczna zgodność, a R13 jako L0/L2 sztuczna odległa niezgodność. Wynik zmieniłby się z powodu danych wymyślonych po fakcie.
+
+Prawidłowy opis: „W modelu zgłoszono 14 kart, dla 12 obie klasyfikacje są znane. Dwie pary pozostają nieocenialne ze względu na dostęp do materiału. Macierz ważonej zgodności obejmuje wyłącznie dwanaście par i jest podana wraz z dwoma wyłączeniami”. Nie uznajemy tego automatycznie za reprezentatywny rezultat wszystkich czternastu kart. Nie wiemy, jakie miałaby klasyfikacje brakująca para. Przydatne jest odrębne przedstawienie brakujących warunków oraz zaplanowanie kolejnej fikcyjnej próby, nie konstruowanie danych.
+
+**Dodatkowy wariant graniczny:** osiem modelowych kart zostało przez obie osoby sklasyfikowanych jako L1. W macierzy jest osiem zgodności, po jednej stronie nie ma żadnych innych kategorii, a po drugiej również. Pₒ=1 i Pₑ=1. Mianownik kappa 1−Pₑ wynosi zero, więc współczynnika nie da się wyznaczyć. Ważone wartości również są równe jedności, ponieważ cały rozkład przypada na jedną komórkę przekątnej. Nie zapisujemy kappa 1 jako pozornie pewnej miary, chociaż zgodność dokładna wynosi 100%. Poprawne zdanie brzmi: „Obie osoby przypisały kategorię L1 do wszystkich ośmiu fikcyjnych kart; współczynnik kappa nie jest określony przy takim rozkładzie”. To zdanie zachowuje dostępną informację bez dodawania obliczonego wskaźnika, który nie istnieje. Nie wnioskujemy, że obie osoby rozróżniają inne kategorie. Kolejna modelowa próba z odmiennymi kartami mogłaby w ogóle ujawnić te rozróżnienia, lecz nie wolno dopisać jej jako już wykonanej.
+
+### 16.13.14.9. Pracownia VI – komunikat i klucz końcowy
+
+W grupach zredaguj krótkie sprawozdanie makiet M i N. Musi zawierać liczbę kart, dokładną zgodność, rozkłady brzegowe, profil rozbieżności, jawny typ wagi oraz zastrzeżenie, że nie jest to obserwacja kliniczna. Nie obliczaj średniej wszystkich trzech współczynników i nie zastępuj nimi siebie nawzajem. Oceń poniższe zdania:
+
+1. „Obie makiety mają tę samą kappa bez wag, więc wszystkie klasyfikacje są identyczne”.
+2. „Kappa kwadratowa N wynosi zero, czyli nie było żadnej zgodnej pary.”
+3. „Makietę M można ocenić na podstawie liniowej lub kwadratowej wagi, ale trzeba jawnie nazwać konwencję.”
+4. „M wyznacza próg kwalifikacji zawodowej, bo 3/4 to większa liczba niż 1/2.”
+
+**Klucz:** pierwsze jest nieprawdziwe: profil rozbieżności różni się. Drugie myli kappa z odsetkiem dokładnych zgodności. Trzecie zachowuje właściwy zakres: dwie konwencje dają inne wyniki i wymagają jawnego uzasadnienia wyboru. Czwarte bezpodstawnie wprowadza próg z fikcyjnego modelu. 
+
+**Rubryka (12 pkt samooceny, bez progu kwalifikacyjnego):** po dwa punkty za poprawne rozróżnienie poziomów i wag, odtworzenie macierzy M/N, rachunek liniowy, rachunek kwadratowy, rozpoznanie braku obserwacji i sprawozdanie bez przekraczania zakresu. Jeden punkt za częściowe poprawne wyjaśnienie. Nie zmieniamy konfiguracji oceniania ani klucza.
+
+### 16.13.14.10. 🎨 Projekt H5P – storyboard nieoperacyjny
+
+W kursie nie ma zweryfikowanego zgodnego bogatego pakietu H5P do tej lekcji. Oryginalna statyczna grafika jest gotowa, storyboard nie jest plikiem H5P ani uruchomioną animacją. Proponowany typ po weryfikacji bibliotek: Course Presentation z odkrywaniem kolejnych warstw.
+
+| Ekran | Działanie | Progresywne ujawnienie i feedback |
+|---|---|---|
+| 1. Macierz M | Wybiera komórki przekątnej | 8 zgodności |
+| 2. Macierz N | Wybiera komórki L0/L2 | 4 odległe rozbieżności |
+| 3. Wagi | Łączy sąsiednią parę z 1/2 i 3/4 | Wagi zgodności, nie punkty ucznia |
+| 4. Kappa | Porównuje 5/8 z 1/4 | W obu dokładna zgodność 8/12 |
+| 5. Braki | Wybiera poprawny opis R13/R14 | Brak obserwacji nie jest L0 |
+| 6. Wniosek | Odrzuca twierdzenie o kwalifikacji | Raport opisuje wyłącznie modelowe karty |
+
+Sześć działań z opcjonalnym feedbackiem i ponowną próbą; przejścia tylko po aktywacji; tekstowa alternatywa, klawiatura, wersja nieruchoma, brak dźwięku, migotania i ograniczenia czasu. Przed wykorzystaniem potrzebne są zgodne biblioteki i sprawdzenie renderowania, wyświetlania danych oraz dostępności. Nie zmieniono Moodle.
+
+### 16.13.14.11. 🌍 Źródła i materiały multimedialne
+
+- J. Cohen, [Weighted kappa: nominal scale agreement with provision for scaled disagreement or partial credit](https://pubmed.ncbi.nlm.nih.gov/19673146/), 1968, DOI 10.1037/h0026256; źródło historyczne współczynnika.
+- [Summary measures of agreement and association between many raters’ ordinal classifications](https://pmc.ncbi.nlm.nih.gov/articles/PMC5687310/), badanie metodologiczne, 2017, w szczególności definicje liniowych i kwadratowych wag zgodności. Nasze przykłady nie kopiują danych.
+- [Healthcare Simulation Standards of Best Practice](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice), INACSL; kontekst jakości i jawnych celów symulacji, nie formalna akredytacja kursu.
+- [Noelle Wyman Roth, Duke University, How Do I Quantify Inter-Rater Reliability?](https://www.youtube.com/watch?v=lV2dEgpLD1I), USA, angielski, 7.10.2019; odróżnienie zgodności dokładnej i kappa, kontekst badań jakościowych.
+- [Fernanda Peres, Weighted Kappa in SPSS](https://www.youtube.com/watch?v=pP6QE7M0OcQ), Brazylia, portugalski/angielski opis indeksowany, 26.01.2021; komentarz do wag, nie wykonujemy operacji w programie.
+- [Fernanda Peres, Kappa ponderado no R](https://www.youtube.com/watch?v=ypGnwDCWsLY), Brazylia, portugalski, 29.06.2021; drugi materiał tego samego autora, nie niezależne potwierdzenie.
+- [Statistik am PC, Calculating Cohen's Kappa in Excel](https://www.youtube.com/watch?v=0yslg71SXpE), Niemcy, angielskojęzyczny tytuł indeksowany, 11.02.2019. Krytyczna lektura opisu: kappa równa zero oznacza zgodność na poziomie oczekiwanym dla danego wzoru, a nie koniecznie zerowy odsetek zgodności. Nie wykonujemy przykładu dotyczącego diagnoz; wyłącznie nasze papierowe modele.
+
+Publiczne adresy i dostępne metadane zweryfikowano 26.12.2026. Nagrania nie zostały odtworzone, nie ustalono licencji na reprodukcję; pozostają odsyłaczami. Nie kopiujemy dźwięku, muzyki, grafik ani danych. Materiał wymaga niezależnego przeglądu metodycznego przed wykorzystaniem go w formalnej edukacji zawodowej.
