@@ -3705,7 +3705,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.4. Zjednoczenie z cierpieniem Chrystusa
 - Plik: `61_04_zjednoczenie_z_cierpieniem_chrystusa.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (871 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](61_04_zjednoczenie_z_cierpieniem_chrystusa.md)
+- [H5P do pilotażu](h5p/61_04_mapa_cierpienia_i_wsparcia.h5p)
 
 #### 61.5. Odpuszczenie grzechów w warunkach właściwych sakramentowi
 - Plik: `61_05_odpuszczenie_grzechow_w_warunkach_wlasciwych_sakramentowi.md`
