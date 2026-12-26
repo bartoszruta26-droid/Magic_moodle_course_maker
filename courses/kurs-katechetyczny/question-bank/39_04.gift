@@ -1,36 +1,72 @@
 // 39.4 Odwaga cywilna; import nieprzetestowany.
 ::KAT3904_01 Raport::Zauważono rozbieżność w raporcie. Co jest właściwe? {
-=Wskazać fakt i potrzebę wyjaśnienia.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
-~Przypisać autorowi celowe oszustwo.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
-~Usunąć zapis bez potwierdzenia.#To nie jest odpowiedzialny sposób działania.
+=Wskazać fakt i potrzebę wyjaśnienia.#Wyjaśnienie rozbieżności nie wymaga z góry przypisywania intencji.
+~Przypisać autorowi celowe oszustwo.#Brak danych o intencji autora.
+~Usunąć zapis bez potwierdzenia.#Nie niszcz zapisu przed wyjaśnieniem.
 }
 
 ::KAT3904_02 Bezpieczeństwo::Istnieje bezpośrednie zagrożenie. Co ma pierwszeństwo? {
-=Uzyskanie właściwej pilnej pomocy.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
-~Dokończenie rozmowy o winie.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
-~Fizyczne narażanie się w konfrontacji.#To nie jest odpowiedzialny sposób działania.
+=Uzyskanie właściwej pilnej pomocy.#Ochrona zdrowia i życia ma pierwszeństwo.
+~Dokończenie rozmowy o winie.#Dociekanie winy może opóźniać pomoc.
+~Fizyczne narażanie się w konfrontacji.#Nie narażaj się na fizyczną konfrontację.
 }
 
 ::KAT3904_03 Pogłoska::Informację o naruszeniu prawa usłyszano od znajomego. Co zapisać? {
-=Oznaczyć źródło i ograniczenie wiedzy.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
-~Przedstawić ją jako własną obserwację.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
-~Opublikować zarzut jako potwierdzony fakt.#To nie jest odpowiedzialny sposób działania.
+=Oznaczyć źródło i ograniczenie wiedzy.#Relacja i własna obserwacja to różne źródła.
+~Przedstawić ją jako własną obserwację.#Nie potwierdzono samodzielnie faktu.
+~Opublikować zarzut jako potwierdzony fakt.#Rozpowszechnienie niezweryfikowanego zarzutu może krzywdzić.
 }
 
 ::KAT3904_04 Ochrona::Osoba obawia się odwetu. Jak reagować? {
-=Wskazać bezpieczną drogę uzyskania informacji o ochronie.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
-~Obiecać całkowitą ochronę bez podstawy.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
-~Wymusić publiczne wystąpienie.#To nie jest odpowiedzialny sposób działania.
+=Wskazać bezpieczną drogę uzyskania informacji o ochronie.#Ochrona wymaga sprawdzenia zakresu i właściwej drogi.
+~Obiecać całkowitą ochronę bez podstawy.#Brak gwarancji konkretnego wyniku ochrony.
+~Wymusić publiczne wystąpienie.#Publiczna wypowiedź nie jest warunkiem wsparcia.
 }
 
 ::KAT3904_05 Godność::Osoba nie podziela zdania grupy. Co wynika z różnicy? {
-=Sama różnica stanowiska nie dowodzi naruszenia prawa.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
-~Osoba utraciła godność.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
-~Grupa powinna wymusić deklarację.#To nie jest odpowiedzialny sposób działania.
+=Sama różnica stanowiska nie dowodzi naruszenia prawa.#Różnica poglądów nie przesądza o naruszeniu.
+~Osoba utraciła godność.#Godność człowieka nie zależy od zgodności z grupą.
+~Grupa powinna wymusić deklarację.#Deklaracja pod przymusem nie jest swobodna.
 }
 
 ::KAT3904_06 Potwierdzenie::14 z 20 osób potwierdziło odebranie wiadomości. Co wiadomo? {
-=70% zaproszonych potwierdziło odbiór.#Wniosek odpowiada zasadom bezpieczeństwa i rzetelności.
-~Wszystkie osoby otrzymały wiadomość.#Wniosek wykracza poza fakty lub granice bezpieczeństwa.
-~Pozostałe 30% odmówiło uczestnictwa.#To nie jest odpowiedzialny sposób działania.
+=70% zaproszonych potwierdziło odbiór.#14 dzielone przez 20 to 70 procent.
+~Wszystkie osoby otrzymały wiadomość.#Nie znamy stanu pozostałych sześciu osób.
+~Pozostałe 30% odmówiło uczestnictwa.#Brak potwierdzenia nie oznacza odmowy.
+}
+
+::KAT3904_07 Sprostowanie::Pierwsza wersja komunikatu zawierała rzeczowy błąd. Co najlepiej zrobić? {
+=Wydać jasną korektę i właściwie powiadomić odbiorców.#Sprostowanie powinno odpowiadać rzeczywistemu błędowi.
+~Usunąć ślad i nie informować odbiorców.#Może pozostać nieaktualna informacja.
+~Przypisać autorowi nieznaną intencję.#Błąd nie potwierdza zamiaru.
+}
+
+::KAT3904_08 Zakres::Czy każda krytyczna wypowiedź w kontekście pracy automatycznie podlega ustawowej ochronie sygnalistów? {
+~Tak, każda wypowiedź ma identyczną kwalifikację.#Ustawa przewiduje zakres i warunki.
+=Nie, należy sprawdzić właściwy zakres ustawy i okoliczności.#Nie rozstrzygamy indywidualnie bez oceny.
+~Nie, żadna krytyka nie może podlegać ochronie.#To również nieuprawnione uogólnienie.
+}
+
+::KAT3904_09 Poufność::Co można powiedzieć osobie pytającej o poufność danych? {
+~Że nikt nigdy nie będzie mógł ustalić jej tożsamości.#Nie można zagwarantować tego bez podstawy.
+~Że musi wystąpić publicznie.#Publiczność nie jest warunkiem wsparcia.
+=Przedstawić zakres i ograniczenia właściwej procedury oraz wskazać kompetentną pomoc.#Poufność nie oznacza gwarancji pełnej anonimowości.
+}
+
+::KAT3904_10 Mianownik::18 osób z 24 potwierdziło odbiór. Jaki udział potwierdzeń? {
+=75 procent#18 podzielone przez 24 razy sto.
+~18 procent#Pominięto mianownik.
+~100 procent#Brak potwierdzeń nie jest potwierdzeniem odbioru.
+}
+
+::KAT3904_11 Odbior::Zespół potwierdził przyjęcie ośmiu spraw, lecz tylko pięć potwierdzono jako zakończone. Co należy odnotować? {
+~Wszystkie osiem zakończono.#Przyjęcie nie oznacza ukończenia.
+=Odrębne stany przyjęcia i zakończenia.#Każdy stan wymaga odrębnego potwierdzenia.
+~Pozostałe sprawy nie istnieją.#Brak zakończenia nie oznacza braku sprawy.
+}
+
+::KAT3904_12 Swiadek::Świadek prosi o informacje, lecz nie chce publicznego zebrania. Co jest właściwe? {
+~Uzależnić pomoc od wystąpienia.#To wymusza niechcianą formę kontaktu.
+~Wpisać, że złożył zgłoszenie, mimo że jedynie podano informacje.#Zapis nie odpowiada wykonanej czynności.
+=Uszanować preferencję, wskazać odpowiednie wsparcie i odnotować rzeczywiste ustalenia.#Nie wymaga się publicznego udziału w celu uzyskania pomocy.
 }
