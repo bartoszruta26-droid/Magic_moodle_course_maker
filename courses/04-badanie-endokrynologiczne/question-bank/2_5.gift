@@ -1,0 +1,83 @@
+::ENDO25_01_Warstwy::10 minut z G=A i R=B. Ile upływa czasu?
+{
+=10 minut.#Dwie warstwy nie wydłużają okna.
+~20 minut.#20 to suma czynnościominut.
+~0 minut.#Czas jest obecny.
+}
+
+::ENDO25_02_Jednostka::W 60 minutach zapisano 60 G i 30 R czynnościominut. Suma?
+{
+=90 czynnościominut.#Sumujemy czasy kodów.
+~90 minut upływu.#Okno nadal wynosi 60.
+~30 minut upływu.#R jest dodatkową warstwą.
+}
+
+::ENDO25_03_Unia::A 20, B 20, wspólne 10. Unia?
+{
+=30 minut.#20+20−10=30.
+~40 minut.#40 to suma bez odjęcia wspólnego.
+~10 minut.#10 to część wspólna.
+}
+
+::ENDO25_04_Styk::[0,20) i [20,40). Czas wspólny?
+{
+=0.#Punkt graniczny nie ma długości.
+~1.#Nie doliczamy punktu jako minuty.
+~20.#Odcinki nie nakładają się.
+}
+
+::ENDO25_05_Brak::Co oznacza pytajnik w R?
+{
+=Brak ustalonej informacji.#Nie znamy wartości.
+~Potwierdzony brak czynności.#Ten status oznaczono minusem.
+~Na pewno kod A.#Nie wolno dopisywać kodu.
+}
+
+::ENDO25_06_Zero::Co oznacza minus w R w tym modelu?
+{
+=Potwierdzony brak dodatkowego kodu.#To jawny status.
+~Nieustalone pole.#Nie jest pytajnikiem.
+~Brak głównej czynności.#Dotyczy wyłącznie R.
+}
+
+::ENDO25_07_G::W odcinku G nieznane, R=B. Co wiadomo?
+{
+=Kod B w R jest potwierdzony, G nieustalone.#Odrębne warstwy mają odrębne statusy.
+~G jest na pewno B.#Nie można dopisać G.
+~G jest kompletny.#R nie potwierdza G.
+}
+
+::ENDO25_08_Podwojenie::W odcinku 10 minut ten sam kod B potwierdzony w obu warstwach. Ile w unii B?
+{
+=10 minut.#Unia liczy odcinek raz.
+~20 minut.#20 to suma przypisań.
+~0 minut.#Odcinek jest potwierdzony.
+}
+
+::ENDO25_09_Korekta::G=B i R=A zmieniono na G=A,R=B w tym samym oknie. Co się zmieniło?
+{
+=Przypisanie warstw.#Czasy kodów w unii pozostają.
+~Czas trwania okna.#Okno ma tę samą granicę.
+~Powstało nowe zdarzenie.#To korekta opisu.
+}
+
+::ENDO25_10_Wspolne::A i B po 30 minut, wspólne 20. Unia?
+{
+=40 minut.#30+30−20=40.
+~60 minut.#60 to czynnościominuty.
+~20 minut.#20 to część wspólna.
+}
+
+::ENDO25_11_Zakres::Z całego okresu 40 min znamy tylko sumę A=30. Czy znamy A w dowolnym wycinku 15 min?
+{
+=Nie, potrzebna informacja o rozmieszczeniu.#Suma nie określa rozkładu.
+~Tak, na pewno 15.#A może wypełniać tylko część wycinka.
+~Tak, proporcjonalnie bez założeń.#Proporcja zakłada rozłożenie.
+}
+
+::ENDO25_12_Granica::Czy fikcyjna plansza kodów pozwala ocenić zdrowie osoby?
+{
+=Nie, tylko rozumowanie o czasie.#Nie ma informacji klinicznych.
+~Tak, jeśli łączna suma jest duża.#Suma kodów nie jest zdrowotną miarą.
+~Tak, gdy zapis jest kompletny.#Kompletność nie daje diagnozy.
+}
