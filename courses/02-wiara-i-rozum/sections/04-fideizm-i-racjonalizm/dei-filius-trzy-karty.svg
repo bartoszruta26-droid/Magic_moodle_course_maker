@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Dei Filius: trzy karty częściowego rozumienia</title>
+<desc id="desc">Trzy karty A analogia, P powiązanie i C cel prowadzą do określonego zakresu objaśnienia. Odrębny dowód D wymaga wykazania własnych przesłanek.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="90" fill="#183c62"/>
+<g font-family="sans-serif" fill="#ffffff"><text x="35" y="40" font-size="29" font-weight="bold">DEI FILIUS — trzy karty rozumienia</text><text x="35" y="68" font-size="18">Ćwiczenie: jakie racje pozwalają objaśnić określony zakres?</text></g>
+<g fill="#ffffff" stroke="#71839a" stroke-width="2">
+<rect x="30" y="122" width="285" height="190" rx="14"/><rect x="337" y="122" width="285" height="190" rx="14"/><rect x="644" y="122" width="285" height="190" rx="14"/>
+<rect x="205" y="369" width="550" height="82" rx="14"/><rect x="205" y="502" width="550" height="89" rx="14"/>
+</g>
+<g font-family="sans-serif" fill="#172f47">
+<text x="49" y="159" font-size="23" font-weight="bold">A · Analogia</text>
+<text x="49" y="195" font-size="18">Zachowana relacja</text><text x="49" y="224" font-size="18">N: kolejność sal</text><text x="49" y="267" font-size="17">Nie: wymiary planu</text>
+<text x="356" y="159" font-size="23" font-weight="bold">P · Powiązanie</text>
+<text x="356" y="195" font-size="18">Wspólne przesłanki</text><text x="356" y="224" font-size="18">X przed Y</text><text x="356" y="267" font-size="17">Nie: stan drzwi</text>
+<text x="663" y="159" font-size="23" font-weight="bold">C · Cel</text>
+<text x="663" y="195" font-size="18">Przyjęte przeznaczenie</text><text x="663" y="224" font-size="18">Orientacja widza</text><text x="663" y="267" font-size="17">Nie: pomiar powierzchni</text>
+<text x="480" y="399" text-anchor="middle" font-size="22" font-weight="bold">Zakres częściowego rozumienia</text><text x="480" y="428" text-anchor="middle" font-size="17">Nie utożsamiaj objaśnienia z dowodem</text>
+<text x="480" y="535" text-anchor="middle" font-size="22" font-weight="bold">D · Odrębne uzasadnienie</text><text x="480" y="563" text-anchor="middle" font-size="17">Plan M: 60 − 40 = 20 m², jeśli dane potwierdzone</text>
+</g>
+<g stroke="#183c62" stroke-width="3" fill="none"><path d="M173 312 V340 H480 V369"/><path d="M480 312 V369"/><path d="M787 312 V340 H480"/><path d="M480 451 V502" stroke-dasharray="6 5"/></g>
+<g fill="#183c62"><path d="M470 358 L490 358 L480 369 Z"/><path d="M470 491 L490 491 L480 502 Z"/></g>
+<text x="480" y="613" text-anchor="middle" font-family="sans-serif" font-size="14" fill="#172f47">Fikcyjny przykład • autorska grafika • tekst i etykiety, nie tylko kolor</text>
+</svg>

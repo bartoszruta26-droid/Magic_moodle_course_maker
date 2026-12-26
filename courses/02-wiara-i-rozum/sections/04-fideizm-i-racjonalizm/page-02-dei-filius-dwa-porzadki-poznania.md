@@ -162,3 +162,90 @@ Najważniejsza umiejętność: rzetelnie wskazywać właściwy rodzaj uzasadnien
 9. Thomistic Institute, [Seven Ways Faith and Reason Work Together](https://www.youtube.com/watch?v=MfcaYmXqJsA), ok. 2021, angielski film na YouTube, USA; akademicko-konfesyjne opracowanie w serii Aquinas 101. [Opis u wydawcy](https://podcast.thomisticinstitute.org/videos/seven-ways-faith-and-reason-work-together-aquinas-101/).
 
 Adresy i tematykę potwierdzono w wynikach wyszukiwania 25.12.2026. Przybliżone daty pochodzą z metadanych. Nie potwierdzono odpowiedniego chińskojęzycznego, słowackiego, czeskiego ani rosyjskiego filmu instytucjonalnego w tym przebiegu; uwzględniono teksty słowackie, czeskie i rosyjskie. Nie pobierano nagrań ani nie kopiowano chronionych przekładów. Materiały filmowe służą analizie komentarza, nie definiują samodzielnie doktryny. Import do docelowego Moodle pozostaje do sprawdzenia.
+
+
+## 10. 🧩 Pracownia trzech rodzajów rozumienia: analogia, powiązanie i cel
+
+Rozdział IV *Dei Filius* zawiera ważne dopowiedzenie, którego nie wyczerpuje zasada niesprzeczności: rozum oświecony wiarą może osiągnąć pewne rozumienie tajemnic, między innymi dzięki analogii do rzeczy poznawanych naturalnie, powiązaniom samych tajemnic oraz ich odniesieniu do celu człowieka. Sobór zarazem nie utożsamia tego rozumienia ze sposobem poznania prawd stanowiących właściwy przedmiot rozumu naturalnego. Jest to **treść oficjalnego nauczania katolickiego**. Poniższe trzy karty są natomiast autorskim modelem dydaktycznym sprawdzającym, czy uczeń rzeczywiście odróżnia częściowe objaśnienie od niezależnego dowodu.
+
+| Karta | Pytanie | Czego nie rozstrzyga sama karta? |
+|---|---|---|
+| A: analogia | Który stosunek w poznanym przykładzie pomaga uchwycić pojęcie? | Czy wszystkie cechy przykładu przechodzą na objaśniany przedmiot |
+| P: powiązanie | Jak dwa twierdzenia mogą być zgodne w obrębie jednej wykładni? | Czy przesłanki tej wykładni zostały wykazane niezależnie |
+| C: cel | Co określony cel pozwala zrozumieć w przyjętym sposobie postępowania? | Czy cel jest rzeczywiście przyjęty przez wszystkich albo jest osiągany |
+
+W praktyce rozpoznajemy jeszcze kartę D: **dowód niezależny**. Nie wystarczy oznaczyć nią każdego przekonującego porównania. Musimy dodatkowo wskazać przesłanki, z których wynik miałby wynikać, oraz rację ich przyjęcia niezależną od rozważanego rezultatu. Rozróżnienie nie jest klasyfikacją osób ani ich wartości. Jedna wypowiedź może łączyć kilka funkcji, ale trzeba je nazwać osobno.
+
+### 10.1. Przykład rozwiązany: warsztat katalogowania map
+
+Fikcyjna wystawa przygotowała dwa schematy sali. Plan M przedstawia przestrzeń za pomocą skali 1:100, plan N pokazuje kolejność odwiedzania stanowisk bez zachowania proporcji. Na planie N pomieszczenia X i Y są narysowane identycznymi prostokątami. W rzeczywistości według zweryfikowanego planu M mają odpowiednio 40 i 60 metrów kwadratowych. Prowadzący chce wyjaśnić początkującemu, dlaczego na obu planach znajdują się te same pomieszczenia, a jednak nie wyciągamy z nich wszystkich tych samych wniosków.
+
+- **A:** porównujemy sposób, w jaki oba plany przedstawiają relację między pomieszczeniami. Ciąg X → Y może być czytelny na obu. Równa szerokość rysunków w N nie dowodzi równości powierzchni. Jeżeli analogia polega na uporządkowaniu, zachowujemy uporządkowanie, nie rozmiar, materiał ścian lub odległość.
+- **P:** przyjmujemy zdania „trasa zaczyna się w X” oraz „ostatnie stanowisko jest w Y”. Oba mogą być prawdziwe jednocześnie, jeśli trasa biegnie od X do Y. Zgodność jest informacją o możliwości wspólnego przyjęcia zdań, nie o rzeczywistym otwarciu konkretnych drzwi.
+- **C:** cel planu N to orientacja widza. Brak podziałki nie stanowi jego wady w odniesieniu do tego celu, choć przeszkadzałby w obliczeniu powierzchni. Cel objaśnia wybór formy przedstawienia. Nie uprawnia do wymyślania brakujących wymiarów.
+- **D:** powierzchnie można porównać dopiero na podstawie właściwego materiału M: 60 − 40 = 20 metrów kwadratowych. To niezależne uzasadnienie różnicy, o ile pochodzenie i aktualność tego planu są potwierdzone. Nie wynika z samej atrakcyjności schematu N.
+
+Zastosowanie do lektury soboru ma zakres metodologiczny, nie utożsamia Boga z przestrzenią budynku. Rozumienie relacji może być częściowe i rzeczywiste. Nie jest ono bezwartościowe tylko dlatego, że nie odpowiada na każde pytanie. Ale też nie dowodzi automatycznie całej treści, którą próbujemy przybliżyć. W tym sensie połączenie analogii, relacji i celu poszerza pracę ucznia, bez zmieniania przyjętych przez sobór rozróżnień.
+
+### 10.2. Ćwiczenie samodzielne: sześć notatek fikcyjnego seminarium
+
+Przygotuj cztery kartoniki A, P, C i D. Obok każdego dopisz jedną granicę. Następnie przeczytaj wypowiedzi:
+
+| ID | Notatka |
+|---|---|
+| S1 | Dwa sformułowania zawierają podobną relację między dającym i przyjmującym. Podobieństwo nie obejmuje cech fizycznych. |
+| S2 | W ramach jednej przyjętej wykładni zdanie P objaśnia, dlaczego nie wyklucza się z nim Q. |
+| S3 | Model wspólnego spotkania tłumaczy pierwszeństwo rozmowy przed ogłoszeniem indywidualnych ocen, jeśli celem jest porozumienie. |
+| S4 | Dwa zweryfikowane, datowane dokumenty odpowiadają na pytanie o kolejność publikacji. |
+| S5 | Skoro znaleziono dwie niesprzeczne interpretacje, obie na pewno są prawdziwe. |
+| S6 | Obraz porównawczy jest sugestywny, zatem dosłownie przedstawia wszystkie cechy przedmiotu. |
+
+W pierwszej kolejności przyporządkuj właściwy typ czynności do S1–S4. Dla S5 i S6 nie wybieraj poprawnej karty na siłę: wskaż przekroczenie zakresu. Napisz każdą poprawkę jako zdanie gotowe do przedstawienia grupie w sposób szanujący jej różnorodność światopoglądową.
+
+**Klucz:** S1=A, S2=P, S3=C, S4=D pod warunkiem potwierdzenia tożsamości publikacji i ich dat. S5 myli zgodność z prawdziwością; zaproponuj „Obie wykładnie mogą nie zawierać wewnętrznej sprzeczności, ale ich przesłanki i odniesienie do tekstu trzeba ocenić osobno”. S6 przekracza zakres analogii; „Porównanie przedstawia określony stosunek, którego własności należy wskazać; cech nieobjętych analogią nie rozstrzyga”. Uczestnik może rozpoznać więcej niż jedną funkcję w danej notatce, jeśli uzasadni, które słowa ją ustanawiają i czego nie wnioskuje.
+
+### 10.3. Transfer: dwie zgodne wykładnie, ale inne przesłanki
+
+Fikcyjny klub czytelniczy zapisuje trzy twierdzenia o nieokreślonych kartach: U mówi, że wszystkie niebiesko oznaczone karty należą do zbioru X, V że karta K jest niebieska, W że K należy do X. U i V razem wystarczają do wyprowadzenia W. W i U nie wystarczają do wyprowadzenia V: do X mogą należeć też zielone karty. Narysuj taki kontrprzykład, używając dwóch kolorów oraz napisów, aby rozwiązanie było czytelne także bez rozróżniania barw.
+
+Teraz grupa ma dwie wykładnie dlaczego K znajduje się w X. Pierwsza opiera się na U i V. Druga na dodatkowym zdaniu Z, według którego wszystkie karty o numerach parzystych są w X, a K ma numer 8. Obie rozumowania pozostają zgodne z W. Nie są jednak tym samym argumentem. Jeśli odkrywamy, że V zapisano omyłkowo, pierwsze wnioskowanie traci jedną z podstaw. Drugie może nadal pozostawać uzasadnione, jeżeli Z i numer K są prawdziwe.
+
+**Zadanie:** zapisz, które twierdzenie należy skorygować po zmianie V. Czy należy również zaprzeczyć W? Czy sam fakt, że W było poprawne w obu wykładniach, oznacza prawdziwość U, V i Z?
+
+**Rozwiązanie:** popraw V i oznacz pierwsze wyprowadzenie jako nieskuteczne przy nowych danych. Nie zaprzeczaj W bez dodatkowej racji; drugi argument może być poprawny niezależnie. Z prawdziwości W nie wynika prawdziwość wszystkich proponowanych racji. Możliwość zachowania wniosku mimo odrzucenia wadliwej racji nie oznacza, że wadliwą rację wolno pozostawić w podręczniku.
+
+Odnieś teraz zadanie do konkretnego fragmentu *Dei Filius* IV. Uczeń może napisać: „Dwie interpretacje tajemnicy mogą prowadzić do podobnego częściowego objaśnienia. Muszę ustalić, czy każda rzeczywiście ma oparcie w przyjętych źródłach. Sama zgodność ich konkluzji nie dowodzi przedmiotu wiary naukowo”. Jest to wniosek dydaktyczny oparty na rozróżnieniach soboru, nie cytat ani nowe orzeczenie.
+
+### 10.4. Infografika i ćwiczenie końcowe
+
+[Autorska infografika statyczna SVG: trzy karty rozumienia oraz dowód](dei-filius-trzy-karty.svg)
+
+```mermaid
+flowchart TD
+    A["Rozważana wypowiedź"] --> B["A: analogia"]
+    A --> C["P: powiązanie"]
+    A --> D["C: cel"]
+    B --> E["Nazwij zachowaną relację"]
+    C --> F["Sprawdź wspólne przesłanki"]
+    D --> G["Nazwij przyjęty cel"]
+    E --> H["Zakres częściowego rozumienia"]
+    F --> H
+    G --> H
+    H --> I["D: odrębne uzasadnienie, jeśli twierdzisz więcej"]
+```
+
+**Tekst alternatywny:** trzy możliwe drogi objaśniania prowadzą do określonego zakresu rozumienia; analogia wymaga wskazania zachowanej relacji, powiązanie wspólnych przesłanek, a cel jego przyjęcia. Jeśli potrzebny jest dalej idący wniosek, należy pokazać odrębne uzasadnienie. Autorski schemat dydaktyczny, bez grafiki zewnętrznej.
+
+**Propozycja pięciu ekranów H5P (storyboard, nieoperacyjny):** dostępne nie są tu zweryfikowane biblioteki prezentacji interaktywnej lub hotspotów; nie utworzono pakietu ani działającej animacji. Ekran pierwszy odsłania kartę A po aktywacji przycisku i pyta o stosunek zachowany w schemacie N; feedback: kolejność, nie powierzchnia. Drugi odsłania P i pozwala zaznaczyć, czy zgodność oznacza prawdziwość; nie. Trzeci odkrywa C i wymaga wskazania celu planu N; orientacja. Czwarty ujawnia D i prosi o porównanie pól z planu M; 20 metrów kwadratowych różnicy. Piąty pokazuje S5–S6 z wyborem właściwej poprawki. Dwie samodzielne akcje na ostatnim ekranie, razem sześć; każda może mieć po jednym punkcie samooceny. Przyciski „Dalej”, „Wstecz” i „Wyświetl cały schemat” powinny mieć widoczne etykiety, focus klawiaturowy, czytelny komunikat zwrotny. Ujawnianie kolejnych kart bez automatycznego migotania, dźwięku lub ruchu narzuconego użytkownikowi. Całość musi być możliwa do przeczytania jako nieruchoma grafika i powyższy tekst. Nie zmieniono ocen Moodle.
+
+**Rubryka warsztatu (12 pkt):** 4 za poprawne oznaczenia, 2 za każdą poprawkę S5/S6 z uzasadnieniem, 2 za kontrprzykład dla W → V, 2 za właściwy zakres zastosowania do lektury soboru. Oceniamy argumentację, nie osobiste wyznanie.
+
+### 10.5. Źródła i media uzupełniające
+
+- [Dei Filius, rozdział IV, oficjalny tekst łaciński](https://press.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700424_dei-filius_la.html), Sobór Watykański I, 24.04.1870; także [wersja włoska](https://press.vatican.va/archive/hist_councils/i-vatican-council/documents/vat-i_const_18700424_dei-filius_it.html). Źródło trzech sposobów rozumienia, nie kart ani schematu.
+- [Analogy (Aquinas 101)](https://www.youtube.com/watch?v=tY_GA6mbCSg), Thomistic Institute, Thomas Joseph White OP, 11.11.2019, EN; porównaj zakres analogii.
+- [Philosophy15 Episode 32: Argument by Analogy](https://www.youtube.com/watch?v=ZlyA4jveeAI), Scott Aikin i Robert Talisse, 22.05.2017, EN; dyskusja akademicka o ograniczeniach argumentów.
+- [Necessary and Sufficient Conditions](https://www.youtube.com/watch?v=ETkN5UtrcPc), Universitat Politècnica de València, około 2013, metadane EN; porównaj kierunki implikacji.
+- [25 lat Fides et Ratio: Wiara pomaga rozumowi być sobą](https://www.vaticannews.va/pl/papiez/news/2023-09/25-lat-fides-et-ratio-bp-stagliano-wiara-pomaga-rozumowi-byc-s.html), Vatican News, 14.09.2023, PL, rozmowa z bp. Staglianò dostępna jako materiał prasowo-audio; komentarz do encykliki, nie jej nowe wydanie.
+
+Publiczne metadane sprawdzono 26.12.2026; nagrań nie odtwarzano ani nie kopiowano, licencji redystrybucji nie potwierdzono, odsyłacze służą wyłącznie lekturze u źródła. Nie potwierdzono dopasowanych materiałów filmowych CZ/SK/RU/ZH w tym przebiegu, nie zastępujemy ich przypadkowymi adresami. Praca z opisami i tekstami źródłowymi pozostaje możliwa bez dostępu do odtwarzacza.
