@@ -119,6 +119,31 @@ Fikcyjna notatka recenzenta zawiera trzy zdania: „Rozmówca podał wiarygodny 
 
 Na końcu dyskusji w modelu obie strony zgodziły się na dwa z trzech twierdzeń. Nie należy informować, że przekonano dwie trzecie uczestników. Licznik dotyczy twierdzeń, nie osób. Wpisz dwa uzgodnione twierdzenia, jedno pytanie otwarte i plan, jakie źródło warto sprawdzić. W razie korekty argumentu nie zmieniaj pytania na ocenę osoby. Użyj mapy H5P z §7 oraz tekstowej alternatywy, a potem przygotuj własny post zgodnie z §3. Dodatkowa pracownia nie zmienia liczby wypowiedzi, kryteriów ani wagi forum. Jeśli rzeczywisty uczestnik potrzebuje wsparcia lub zgłasza zagrożenie, stosujemy właściwe procedury, nie prowadzimy sporów o jego osobiste doświadczenie.
 
+## 9. Pracownia recenzenta — co zmienia się po podważeniu przesłanki?
+
+W [Fides et ratio, nr 32–34](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [3] Jan Paweł II podejmuje temat zaufania w poznaniu oraz jedności prawdy w katolickiej perspektywie. Z tego nie wynika obowiązek uznania za prawdziwe każdej wypowiedzi osoby powołującej się na autorytet. W [Fratelli tutti, nr 203–207](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) [8] Franciszek akcentuje dialog wzbogacany argumentacją i różnymi perspektywami. W naszej pracowni nie rozstrzygamy prawdziwości czyjegoś wyznania. Badamy, czy sposób argumentacji pozwala kontrolować wniosek, uwzględniać nową informację i uczciwie odnotować korektę.
+
+### 9.1. Dwie przesłanki i wniosek
+
+Fikcyjna notatka recenzenta: „Każda pozycja w katalogu jest starsza niż sto lat. Tekst T znajduje się w katalogu. Zatem T jest starszy niż sto lat”. Struktura wnioskowania jest poprawna, jeśli obie przesłanki mają wskazane znaczenie i są prawdziwe. Nowy odczyt katalogu ujawnia jednak, że zawiera również współczesne komentarze. Pierwszą przesłankę należy poprawić. Nie oznacza to automatycznie, że T jest współczesny, lecz że ten konkretny argument nie wystarcza już do potwierdzenia jego wieku. Do weryfikacji potrzebna jest metryka tekstu T.
+
+Druga osoba przygotowuje alternatywną wersję: „Katalog obejmuje różne daty; rekord T wskazuje określoną metrykę, którą jeszcze porównamy z wydaniem źródłowym”. Wyjaśnij różnicę między obaleniem sposobu uzasadnienia a wykazaniem fałszu wniosku. Zapisz, którą przesłankę zmieniono oraz co pozostało nierozstrzygnięte. Nie wybieraj przykładu o autentycznych przekonaniach uczestnika. W trzeciej rundzie recenzent wskazuje poprawę argumentu bez przyznawania punktów za samą zmianę zdania.
+
+| Karta | Modelowy błąd recenzji | Właściwa reakcja |
+|---|---|---|
+| A13 | Podważono jedną przesłankę i ogłoszono dowód przeciwnego wniosku. | Odróżnić utratę uzasadnienia od wykazania fałszu konkluzji. |
+| A14 | Argument formalnie poprawny uznano za prawdziwy bez sprawdzenia przesłanek. | Sprawdzić również ich prawdziwość i znaczenie. |
+| A15 | Recenzent domaga się przyjęcia jego przekonania jako warunku rozmowy. | Ocenić argument bez wymuszania zgody. |
+| A16 | Nieznaną metrykę dokumentu zastąpiono przypuszczeniem. | Oznaczyć brak wiedzy i wskazać źródło do sprawdzenia. |
+| A17 | Dwa uzasadnienia mają ten sam wniosek; uznano je za identyczne. | Porównać przesłanki i rodzaj uzasadnienia osobno. |
+| A18 | Po poprawie faktu nie zaktualizowano odpowiadającej mu części postu. | Wprowadzić jawne sprostowanie we właściwym miejscu. |
+
+### 9.2. Karta przekazania korekty
+
+W modelowym forum pojawiło się osiem wniosków, z których pięć ma wskazane źródło, a trzy z tych pięciu zostały ponownie zweryfikowane. Wskaźniki 5/8 = 62,5%, 3/8 = 37,5% i 3/5 = 60% opisują czynności kontroli, nie odsetek prawdziwych zdań. Ponowna kontrola jest działaniem, którego rezultat trzeba odnotować osobno. Nie przypisuje się autorom intencji na podstawie tych danych.
+
+Przygotuj jednozdaniowe sprostowanie, podając, czego dotyczy i czego nie rozstrzyga. Następnie zaproponuj neutralne pytanie do rozmówcy, który podważa inną przesłankę. Jeśli post zawierał błędną atrybucję, popraw ją, nie przypisując pomyłki osobie cytowanej. Pracownia nie zmienia wymaganych czterech postów ani ich długości, rubryki czy kategorii oceny. Dotychczasowy H5P służy powtórzeniu mapy dialogu, natomiast nowe karty przeznaczamy do samodzielnej pracy pisemnej. Nie publikujemy postów w rzeczywistym forum w ramach symulacji.
+
 ## Źródła
 
 1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
@@ -129,5 +154,7 @@ Na końcu dyskusji w modelu obie strony zgodziły się na dwa z trzech twierdze�
 
 6. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 3, EN.
 7. Sobór Watykański II. [Nostra aetate](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html), nr 2, EN. Nowe źródła odczytano 26.12.2026; bez reprodukcji.
+
+8. Franciszek. [Fratelli tutti](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), nr 203–207, PL, 2020; dostęp 26.12.2026. Ponownie odczytano [3], nr 32–34.
 
 Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
