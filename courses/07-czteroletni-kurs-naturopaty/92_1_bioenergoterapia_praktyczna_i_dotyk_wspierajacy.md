@@ -66,6 +66,29 @@ W fikcyjnej sytuacji osoba prosi o rozmowę, ale nie chce kontaktu fizycznego. N
 
 Punktacja: 4 punkty za krytykę dowodów, 4 za poprawne rozróżnienie pojęć, 4 za zgodę i prywatność, 4 za bezpieczeństwo, 4 za komunikację. Minimum 15/20 oraz brak naruszeń krytycznych: dotykanie bez zgody, obietnica leczenia bez podstaw, nieuprawniona diagnoza lub odraczanie pomocy. Uczestnik nie otrzymuje kwalifikacji klinicznej na podstawie wyniku.
 
+## 7. Pracownia D — krytyka świadectwa i warunki jego interpretacji
+
+W [NCCIH, Know the Science: Design of the Study](https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/methods/design-of-the-study) [5] omówiono różnicę między kontrolowanymi próbami i innymi rodzajami badań. W tej pracowni oddzielamy osobistą relację o komforcie od wiarygodnego pomiaru efektu określonej interwencji. Nie wykonujemy badań na uczestnikach, nie odtwarzamy procedur bioenergoterapii, nie mierzymy hipotetycznego pola. Wszystkie liczby są syntetyczne. Zgodnie z [NCCIH o Reiki](https://www.nccih.nih.gov/health/reiki) [1] nie ma potwierdzenia naukowego postulowanego pola energetycznego, a skuteczności Reiki w celach zdrowotnych nie wykazano jednoznacznie.
+
+| Karta | Opis fikcyjny | Wniosek metodologiczny |
+|---|---|---|
+| B1 | Osoba zgłasza ciepło, bez pomiaru temperatury. | Opis odczucia; nie pomiar temperatury ani pola leczniczego. |
+| B2 | Prowadzący wybiera do reklamy wyłącznie pozytywne relacje. | Brak reprezentatywnego zestawu wyników. |
+| B3 | Komfort opisano przed spotkaniem i po nim, bez grupy porównawczej. | Nie można przypisać zmiany przyczynie. |
+| B4 | W dwóch grupach zastosowano różne pytania o samopoczucie. | Wyniki nie są automatycznie porównywalne. |
+| B5 | W artykule brak danych dotyczących osób, które przerwały udział. | Nie zakładaj, że wszystkie osoby odniosły korzyść. |
+| B6 | Reklama interpretuje nowy silny objaw jako dowód działania. | Nie uzasadniać objawu postulowaną energią; właściwa pilna pomoc w realnym zagrożeniu. |
+
+W modelowym rejestrze 16 osób zapytano o komfort, odpowiedziało 12, z których 7 zgłosiło wzrost. Odsetek odpowiadających wynosi 12/16 = 75%, wśród odpowiadających wzrost zgłosiło 7/12 ≈ 58,3%, w całym zbiorze potwierdzono go u 7/16 = 43,75%. Nie wiemy, co powiedziałyby cztery osoby bez odpowiedzi; nie można interpretować brakujących danych jako poprawy. Żaden z trzech wskaźników nie jest skutecznością terapii ani miarą wyleczenia. Student ma wskazać prawidłowy mianownik i ograniczenia. 
+
+## 8. Pracownia E — wsparcie niemedyczne bez wymuszania opowieści
+
+[WHO: Psychologiczna Pierwsza Pomoc](https://www.who.int/poland/pl/publications/i/item/9789241548205) [6] dotyczy praktycznego, humanitarnego wsparcia po poważnych zdarzeniach kryzysowych i wskazuje potrzebę szanowania preferencji osób. Nie jest dowodem na bioenergoterapię ani uprawnieniem do psychoterapii. W fikcyjnej karcie pomoc organizacyjna polega na wskazaniu możliwości uzyskania informacji i uszanowaniu prawa do odmowy. Nie proponujemy żadnych technik dotykowych lub energetycznych. Osoba nie musi ujawniać prywatnych przeżyć w celu uzyskania wsparcia. Kursant zapisuje propozycję, odpowiedź i granicę odpowiedzialności, ale nie diagnozuje stanu psychicznego.
+
+## 9. H5P — relacja, dowód, granice i bezpieczeństwo
+
+[Pakiet do pilotażu](h5p/92_01_relacja_dowod_zgoda_ochrona.h5p): klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: sekcje 2–3 i 7. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie w Moodle pozostają otwarte. Nie jest to instrukcja zabiegowa.
+
 ## Bibliografia
 
 1. National Center for Complementary and Integrative Health. Reiki. https://www.nccih.nih.gov/health/reiki
@@ -73,4 +96,7 @@ Punktacja: 4 punkty za krytykę dowodów, 4 za poprawne rozróżnienie pojęć, 
 3. Rzecznik Praw Pacjenta. Prawo pacjenta do godności i intymności. https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi
 4. WHO. Psychological first aid: Guide for field workers. 2011. https://www.who.int/publications/i/item/9789241548205
 
-Źródła sprawdzono 24.12.2026. Materiał czteroletniego kursu: do niezależnej recenzji merytorycznej i próbnego importu Moodle.
+5. NCCIH. [Know the Science: Design of the Study](https://www.nccih.nih.gov/health/know-science/how-to-make-sense-of-a-scientific-journal-article/methods/design-of-the-study), EN.
+6. WHO. [Psychologiczna Pierwsza Pomoc](https://www.who.int/poland/pl/publications/i/item/9789241548205), PL.
+
+Źródła [1,5,6] sprawdzono 26.12.2026; pozostałe 24.12.2026. Materiał czteroletniego kursu: do niezależnej recenzji merytorycznej i próbnego importu Moodle.
