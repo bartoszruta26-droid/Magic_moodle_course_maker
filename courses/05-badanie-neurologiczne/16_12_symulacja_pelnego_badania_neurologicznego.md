@@ -282,6 +282,25 @@ Omówienie ma stałą kolejność, ale nie jest publicznym egzaminem. Najpierw n
 
 **Uwagi o skalach.** FAST jest narzędziem przesiewowym adekwatnym do określonej sytuacji, nie wyczerpuje obrazu i nie zastępuje alarmu przy wiarygodnych objawach.⁴ Trening bezpiecznej reakcji może odbyć się bez wyniku GCS; jeżeli kompetentny zespół omawia wynik, podaje składowe i powód nieocenialności zamiast wymuszać pełną sumę.¹⁵ Opis funkcjonowania według ICF nie oznacza obliczania punktów WHODAS 2.0. Żaden wynik warsztatu nie jest poświadczeniem uprawnień, certyfikacją ani rozpoznaniem u rzeczywistej osoby. Formalna ocena umiejętności to osobny temat [16.13 w spisie kursu](course.md), z odrębnymi regułami rzetelności.
 
+
+### 16.12.13.1. Powtórzenie scenariusza a zmiana warunków oceny
+
+W dodatkowym warsztacie papierowym porównujemy wyłącznie dowody wykonania czynności komunikacyjnych, bez badania uczestników. Przed otwarciem kart obserwatorzy uzgadniają, co oznacza „wykonano”, „nie wykonano” oraz „nie było możliwości obserwacji”. W ramach standardów INACSL ważne jest zaplanowanie sposobu oceny przed doświadczeniem symulacyjnym. AHRQ w [opisie pomiaru TeamSTEPPS](https://www.ahrq.gov/teamstepps-program/curriculum/implement/pre/measure.html) wskazuje obserwację zachowań podczas symulacji jako jedną z możliwości oceny szkolenia.¹⁸ Poniższe karty są autorskim ćwiczeniem, nie zwalidowanym narzędziem.
+
+| Karta | Zapis zdarzenia | Interpretacja obserwatora |
+|---|---|---|
+| O1 | Odbiorca powtórzył prawidłową stronę objawów, nadawca potwierdził | Pętla potwierdzenia w tym zakresie udokumentowana |
+| O2 | Odbiorca potwierdził odbiór, ale nie powtórzył błędnie zrozumianej godziny | Sam odbiór nie wystarcza do potwierdzenia treści |
+| O3 | Karta odpowiedzi odbiorcy nie została wydana z powodu przerwania ćwiczenia | Nie było możliwości oceny; nie przypisuj sukcesu ani porażki |
+| O4 | Prowadzący podpowiedział właściwą stronę przed odpowiedzią | Wynik po wsparciu; nie jest dowodem samodzielności |
+| O5 | Dwa zespoły dostały karty o różnych zakresach informacji | Porównanie wyników wymaga uwzględnienia różnicy warunków |
+| O6 | Uczestnik zmienił notatkę po poznaniu klucza | Korekta edukacyjna, nie wynik pierwszego podejścia |
+
+Ćwiczenie obliczeniowe: dwóch obserwatorów ocenia dziesięć tych samych możliwych do oceny zachowań. Zgodzili się w ośmiu, różnili w dwóch. Zgodność surowa wynosi 8/10 = 80%. Dodatkowo w dwóch innych zaplanowanych próbach nie wydano karty odbiorcy. Należy osobno wykazać 10/12 prób ocenialnych i 2/12 nieocenialnych; nie wpisywać 8/12 jako zgodności obserwatorów. Sam odsetek zgodności nie pozwala obliczyć współczynnika kappa bez rozkładu poszczególnych ocen ani nie potwierdza trafności narzędzia. Jeżeli obserwatorzy uzgodnili oceny dopiero po dyskusji, nie zastępuj tym rezultatem zapisu ich niezależnych ocen.
+
+Zadanie końcowe: zaproponuj jedno precyzyjne kryterium obserwacji i przykład sytuacji, w której nie jest możliwe ocenienie tego kryterium. Wersję po poprawkach oznacz numerem i powtórz ćwiczenie z równoważną kartą, bez dodatkowych nieuzgodnionych podpowiedzi. Nie wnioskuj o kompetencjach klinicznych uczestnika z tego zadania.
+
+
 ## 16.12.14. Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wydawcy; nie pobierano i nie kopiowano materiału. Długość pochodzi z opisu AHRQ. Tytuły i kanał potwierdzono w metadanych YouTube, a odtwarzania i napisów nie potwierdzono. Angielski opis to nie gwarancja dostępnych napisów. Alternatywy tekstowe nie wymagają filmu i obejmują jednakowo zadanie dydaktyczne dla wszystkich. Nie potwierdzono warunków ponownego użycia nagrań, więc nie umieszczono ich kopii w repozytorium.
@@ -316,5 +335,7 @@ Sprawdzenie adresów i metadanych: **4 grudnia 2026 r.** Filmy odsyłają do wyd
 16. Polska Rada Resuscytacji. Wytyczne resuscytacji 2025: polskie tłumaczenie wraz z kluczowymi dowodami [Internet]. [PRC](https://www.prc.krakow.pl/wytyczne-2025/).
 
 17. American Heart Association. Get With The Guidelines–Stroke: Hospitalization Tab. Symptom timeline [Internet]. 2025 [cyt. 4 gru 2026]. [Materiał rejestrowy AHA, pola czasu](https://www.heart.org/-/media/Files/Professional/Quality-Improvement/Get-With-the-Guidelines/Get-With-The-Guidelines-Stroke/Onboarding-Series-2025/Hospitalization_Tab_Get_With_The_Guidelines_Stroke_updates_1_25.pdf).
+
+18. Agency for Healthcare Research and Quality. [TeamSTEPPS Measurement](https://www.ahrq.gov/teamstepps-program/curriculum/implement/pre/measure.html) [Internet]. Dostęp 26 grudnia 2026 r.; EN. Odsyłacz do opisu obserwacji, bez kopiowania formularza.
 
 **Przed użyciem dydaktycznym:** trener powinien uzgodnić scenariusz alarmowy z lokalną procedurą, potwierdzić zakres przygotowania uczestników, przeprowadzić niezależną recenzję kliniczną kart i skontrolować sposób rozdzielenia odpowiedzi w Moodle. Dodatkowo należy sprawdzić, czy odtwarzacz i materiały tekstowe są dostępne dla docelowych osób, a wymaganie filmu nie obniża możliwości wykonania ćwiczenia. Do ćwiczeń po odprawie służy 21 pytań GIFT **(plik źródłowy dla prowadzącego; nie jest quizem uczestnika)**, a odpowiedzi do ćwiczeń otwartych znajdują się w 16.12.13. Do celów pilotażowych czytnik ekranu powinien odczytać znaczenie grafiki i tabel w kolejności tekstu. Publikacja robocza nie jest zatwierdzeniem klinicznym.
