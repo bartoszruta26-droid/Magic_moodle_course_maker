@@ -1,0 +1,8 @@
+flowchart TD
+ A["Dorosła osoba bez objawów alarmowych"] --> B{"Podejrzenie utrzymującego się zapalenia błony maziowej o nieznanej przyczynie?"}
+ B -->|Nie| C["Oceń inne przyczyny i ustal kontrolę"]
+ B -->|Tak| D{"Małe stawy dłoni lub stóp, więcej niż jeden staw albo co najmniej 3 miesiące do zgłoszenia się po pomoc?"}
+ D -->|Tak| E["Pilne skierowanie nawet przy prawidłowym CRP i ujemnym RF"]
+ D -->|Nie| F["Skierowanie do specjalisty"]
+ E --> G["Badania dodatkowe nie powinny opóźniać skierowania"]
+ F --> G
