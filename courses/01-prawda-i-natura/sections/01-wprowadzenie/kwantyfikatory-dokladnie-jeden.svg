@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 630" width="960" height="630" role="img" aria-labelledby="title desc">
+<title id="title">Istnienie, jednoznaczność i niepełne dane</title>
+<desc id="desc">Trzy pełne przypadki: zero, jeden, dwa świadki. Przy zerze co najwyżej jeden prawda, dokładnie jeden fałsz. Przy jednym wszystkie trzy warunki prawdziwe. Przy dwóch co najmniej jeden prawda, co najwyżej jeden i dokładnie jeden fałsz. W katalogu A i D odnoszą się do O1, O5 nie sprawdzono. Jeden świadek potwierdzony, pełna liczebność nieustalona.</desc>
+<rect width="960" height="630" fill="#f3f6fa" rx="18"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172f47">
+<text x="38" y="58" font-size="29" font-weight="700">Co najmniej, co najwyżej, dokładnie jeden</text>
+<text x="38" y="92" font-size="18">Liczymy różne obiekty, nie wiersze z ich opisem.</text>
+<g stroke="#6b8299" stroke-width="2" fill="#ffffff"><rect x="38" y="120" width="280" height="240" rx="16"/><rect x="340" y="120" width="280" height="240" rx="16"/><rect x="642" y="120" width="280" height="240" rx="16"/></g>
+<g font-size="19" font-weight="700" text-anchor="middle">
+<text x="178" y="154">0 świadków</text><text x="480" y="154">1 świadek</text><text x="782" y="154">2 świadki</text>
+</g>
+<g fill="#e1eff8" stroke="#285477" stroke-width="2">
+<circle cx="480" cy="197" r="26"/><circle cx="747" cy="197" r="26"/><circle cx="817" cy="197" r="26"/>
+</g>
+<g font-size="18" font-weight="700" text-anchor="middle">
+<text x="178" y="205">Brak M</text><text x="480" y="204">M</text><text x="747" y="204">M</text><text x="817" y="204">M</text>
+</g>
+<g font-size="17">
+<text x="58" y="252">Co najmniej 1: NIE</text><text x="58" y="282">Co najwyżej 1: TAK</text><text x="58" y="312" font-weight="700">Dokładnie 1: NIE</text>
+<text x="360" y="252">Co najmniej 1: TAK</text><text x="360" y="282">Co najwyżej 1: TAK</text><text x="360" y="312" font-weight="700">Dokładnie 1: TAK</text>
+<text x="662" y="252">Co najmniej 1: TAK</text><text x="662" y="282">Co najwyżej 1: NIE</text><text x="662" y="312" font-weight="700">Dokładnie 1: NIE</text>
+</g>
+<text x="38" y="393" font-size="18" font-weight="700">Niepełna kontrola: A i D → O1; O5 nie sprawdzono</text>
+<rect x="38" y="414" width="884" height="144" rx="14" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<g fill="#e1eff8" stroke="#285477" stroke-width="2"><rect x="58" y="438" width="120" height="46" rx="8"/><rect x="198" y="438" width="120" height="46" rx="8"/><rect x="338" y="438" width="120" height="46" rx="8"/><rect x="478" y="438" width="120" height="46" rx="8"/></g>
+<rect x="618" y="438" width="120" height="46" rx="8" fill="#fffdf5" stroke="#99652a" stroke-width="2"/>
+<g font-size="18" font-weight="700" text-anchor="middle"><text x="118" y="467">O1: M</text><text x="258" y="467">O2: brak</text><text x="398" y="467">O3: brak</text><text x="538" y="467">O4: brak</text><text x="678" y="467">O5: ?</text></g>
+<text x="58" y="515" font-size="16">Istnienie: TAK · Dokładnie jeden: NIEUSTALONE</text>
+<text x="58" y="541" font-size="16">Brak odczytu O5 nie jest dowodem braku symbolu.</text>
+<text x="38" y="590" font-size="17" font-weight="700">Jednoznaczność wymaga istnienia i wykluczenia drugiego świadka.</text>
+<text x="38" y="613" font-size="15">Autorski model dydaktyczny · nie klasyfikuje ludzi ani ich godności.</text>
+</g>
+</svg>

@@ -130,3 +130,99 @@ flowchart TD
 - [TrevTutor, Semantics: Predicate Logic, YouTube, 26.01.2023](https://www.youtube.com/watch?v=X8natBCRgAg). Materiał edukacyjny, publiczne metadane potwierdzają temat kwantyfikacji i zakresu. Nie odtwarzano filmu, nie potwierdzono praw do powielania; wszystkie zadania można rozwiązać z pomocą tekstowych źródeł.
 
 Temat i dostępność publicznych odsyłaczy sprawdzono 25 grudnia 2026 r. W tym zestawie potwierdzono materiały PL, EN, CZ, SK i ZH; nie potwierdzono publikacji rosyjskojęzycznej. Nie reprodukujemy chronionych przekładów, nagrań ani muzyki. **Synteza:** rzetelny sąd wymaga nie tylko poprawnego pojęcia, lecz także właściwego zakresu i zaprzeczenia. Uznanie kontrprzykładu lub niewiedzy nie jest relatywizmem. Jest częścią odpowiedzialnego odnoszenia wypowiedzi do rzeczywistości.
+
+
+## 10. 🧩 Pracownia rozszerzona: co najmniej jeden, co najwyżej jeden i dokładnie jeden
+
+W poprzednim rozdziale omawialiśmy kwantyfikator egzystencjalny i ogólny oraz kolejność ich występowania. Teraz uczymy się odróżniać istnienie obiektu od jego jednoznaczności. Zdanie „istnieje karta spełniająca warunek” mówi jedynie, że jest co najmniej jedna. Aby powiedzieć, że karta jest jedyna, trzeba wykazać dodatkową własność: żadna inna odrębna karta nie spełnia tego samego warunku. W praktyce błąd często powstaje wtedy, gdy znalazłszy jeden egzemplarz, autor komunikatu przestaje badać, czy istnieje drugi. Odmienne zadanie polega na zliczaniu wielu wierszy ewidencji, które mogą odnosić się do jednego przedmiotu. W obu przypadkach potrzebne jest właściwe określenie jednostki i zakresu weryfikacji.
+
+W klasycznym rachunku predykatów z identycznością zapis x = y wyraża relację tożsamości przedmiotów. Nie znaczy jedynie, że mają podobne cechy lub taką samą nazwę. Dwa identycznie wyglądające katalogi mogą być dwoma egzemplarzami; ten sam egzemplarz może występować pod kilkoma opisami. W materiałach *forall x: Calgary*, rozdział 26, przedstawiono wykorzystanie identyczności do formalizacji twierdzeń o liczbie rzeczy. To współczesna metoda logiczna, a nie twierdzenie o tym, że człowiek posiada wartość tylko wtedy, gdy jest jedyny w określonym rodzaju. Godność osoby nie jest predykatem do zliczania przydatności ani podstawą rankingu. Wszystkie przykłady poniżej dotyczą fikcyjnych materiałów bibliotecznych, nie realnych dokumentów lub tytułów prawnych.
+
+### 10.1. Trzy warunki i ich zaprzeczenia
+
+Niech P(x) oznacza, że egzemplarz x ma symbol M. Przyjmujemy jednoznacznie ustaloną dziedzinę przedmiotów i zwykłą klasyczną logikę pierwszego rzędu z identycznością.
+
+| Twierdzenie | Zapis | Co wystarczy do potwierdzenia? |
+|---|---|---|
+| Co najmniej jeden | ∃x P(x) | Jeden rzeczywisty świadek |
+| Co najwyżej jeden | ∀x∀y ((P(x) ∧ P(y)) → x = y) | Brak dwóch różnych świadków w ustalonej dziedzinie |
+| Dokładnie jeden | ∃x (P(x) ∧ ∀y (P(y) → y = x)) | Istnienie świadka i wykluczenie odrębnego drugiego |
+
+W pierwszym wierszu warunek P może zachodzić dla więcej niż jednego przedmiotu. W drugim może zachodzić dla żadnego. Dlatego nie wolno utożsamiać co najwyżej jednego z istnieniem dokładnie jednego. Ostatni zapis łączy oba wymagania. W skończonym modelu z pełną ewidencją można sprawdzić je przez zliczenie odrębnych obiektów. W szerszej nieznanej dziedzinie zliczenie dotychczas znalezionych przedmiotów nie gwarantuje wyczerpania możliwości.
+
+Zaprzeczenie twierdzenia „dokładnie jeden” obejmuje dwie odrębne możliwości: nie istnieje żaden lub istnieją co najmniej dwa różne spełniające P. Zaprzeczenie nie oznacza zatem wyłącznie braku egzemplarza. Na przykład jeśli odnaleziono dwa różne egzemplarze z symbolem M, to obalono jednoznaczność już teraz, nawet jeżeli zbiór jeszcze nie został sprawdzony w całości. Natomiast przy jednym odnalezionym egzemplarzu i brakujących danych potwierdzono istnienie, nie wyłączność.
+
+### 10.2. 🧪 Przykład rozwiązany: katalog sześciu kart
+
+Pracownia przygotowała fikcyjne etykiety sześciu zapisów o pięciu odrębnych broszurach. Identyfikatory O1–O5 są w tym zadaniu jawnie ustalone. Opis D jest kopią opisu A, nie osobnym egzemplarzem. Warunek P oznacza obecność symbolu M na konkretnym egzemplarzu.
+
+| Karta | ID obiektu | Stan symbolu |
+|---|---|---|
+| A | O1 | M obecny |
+| B | O2 | brak M |
+| C | O3 | brak M |
+| D | O1 | kopia A |
+| E | O4 | brak M |
+| F | O5 | nie sprawdzono |
+
+Przeanalizuj oddzielnie dokumenty i obiekty. Na karcie A i jej kopii D widnieje symbol M. Dwa zapisy nie tworzą dwóch przedmiotów. Mamy zatem jednego potwierdzonego świadka O1 oraz jedno odrębne potencjalne miejsce brakującej informacji: O5. Pozostałe trzy obiekty mają potwierdzony brak symbolu.
+
+Wynik: z pewnością istnieje co najmniej jeden egzemplarz z M. Nie wolno jeszcze potwierdzić, że istnieje dokładnie jeden. Jeżeli O5 nie ma symbolu, O1 jest rzeczywiście jedynym w tej dziedzinie. Jeżeli O5 ma symbol, istnieją przynajmniej dwa, a twierdzenie o dokładnie jednym jest fałszywe. Oba warianty są zgodne z początkowym stanem informacji. Nie możemy rozstrzygnąć pomiędzy nimi tylko przez ponowne policzenie kart A–F.
+
+Właściwy komunikat brzmi: „Sprawdzono cztery z pięciu egzemplarzy. Jeden ma potwierdzony symbol M, trzy go nie mają, o jednym brak informacji. Dwa zapisy dotyczą tego samego egzemplarza O1”. Nie pisz „w bibliotece jest jeden dokument tego rodzaju”, skoro dziedzina dotyczy konkretnego zestawu i brak sprawdzenia O5. Nie przypisuj też przyczyny powstania kopii D osobie, która nie została wskazana w opisie.
+
+[Autorska infografika statyczna SVG — istnienie i jednoznaczność](kwantyfikatory-dokladnie-jeden.svg) przedstawia trzy przypadki: zero, jeden lub dwa potwierdzone obiekty, a następnie odrębność sytuacji niepełnych danych. Tekstową alternatywą jest tabela i opis.
+
+### 10.3. Rozwiązanie dodatkowe: identyczność opisu a identyczność rzeczy
+
+Katalog otrzymał dwa zapisy G i H, na których znajduje się taki sam tytuł oraz format broszury. Nie wpisano numeru egzemplarza. Autor twierdzi, że jeden jest kopią drugiego, ponieważ tytuł się powtarza. Taka informacja nie rozstrzyga tożsamości. Możliwe jest, że mamy dwie notatki o jednym egzemplarzu, ale równie możliwe, że mamy dwa egzemplarze tego samego wydania. W odróżnieniu od A i D nie podano wprost wspólnego identyfikatora. Nie wolno liczyć G i H jako jednego albo dwóch przedmiotów bez zaznaczenia nieustalonego powiązania.
+
+To ważna granica praktycznego wnioskowania: równość wartości danej cechy, np. tytułu, nie jest automatycznie tożsamością obiektów. W przyjętej logice, jeśli x = y, oba wyrażenia odnoszą się do tego samego obiektu; jeżeli P(x) i P(y), nie wynika jeszcze x = y. Rozpoznanie właściwego zakresu wypowiedzi jest częścią prawdomówności w komunikacji, nie formalnym przepisem prawa. KKK 2468 omawia prawdomówność w ramach nauczania katolickiego; źródło to nie definiuje relacji matematycznej identyczności.
+
+~~~mermaid
+flowchart TD
+ A["Ustal dziedzinę i predykat"] --> B["Sprawdź ID rzeczy, nie liczbę zapisów"]
+ B --> C{"Ile różnych świadków potwierdzono?"}
+ C -->|Dwa lub więcej| D["Dokładnie jeden jest fałszywe"]
+ C -->|Jeden| E{"Czy sprawdzono wszystkie obiekty?"}
+ E -->|Tak| F["Dokładnie jeden jest prawdziwe"]
+ E -->|Nie| G["Istnienie potwierdzone, jednoznaczność nieustalona"]
+ C -->|Zero| H{"Czy sprawdzono wszystkie obiekty?"}
+ H -->|Tak| I["Dokładnie jeden jest fałszywe"]
+ H -->|Nie| J["Istnienie i jednoznaczność nieustalone"]
+~~~
+
+**Tekst alternatywny:** sprawdź tożsamość obiektów i świadków warunku. Dwa różne świadki wykluczają dokładnie jeden. Jeden świadek potwierdza jednoznaczność tylko przy pełnym sprawdzeniu dziedziny; przy braku danych potwierdza wyłącznie istnienie. Zero potwierdzonych świadków wyklucza istnienie tylko przy pełnym sprawdzeniu dziedziny.
+
+### 10.4. 📝 Praktyka samodzielna
+
+A. Pięć odrębnych obiektów ma sprawdzony brak symbolu M. Oceń twierdzenia „co najmniej jeden”, „co najwyżej jeden” i „dokładnie jeden”. Wyjaśnij drugie z nich.
+B. Dwa różne egzemplarze mają M, trzy nie zostały sprawdzone. Które twierdzenie zostało obalone mimo niepełnej kontroli? Jak opisać liczbę potwierdzonych obiektów?
+C. Trzy karty wskazują ten sam obiekt O9. Na każdej potwierdzono M. Nie sprawdzono innych obiektów w dziedzinie. Czy są trzy różne świadki? Zapisz poprawny raport.
+D. Wszystkie cztery obiekty mają zweryfikowany status, jedynie O2 spełnia P. Zapisz wniosek w języku potocznym i formalną postać dokładnie jednego.
+
+**Klucz:** A: fałsz, prawda, fałsz. Nie ma dwóch różnych świadków, dlatego co najwyżej jeden jest prawdziwe. B: dokładnie jeden oraz co najwyżej jeden są fałszywe; istnieją co najmniej dwa, ale liczba pełna jest nieznana. C: jeden potwierdzony obiekt, trzy opisy; istnienie potwierdzone, pełna liczebność nieustalona. D: dokładnie jeden obiekt spełnia P, formalnie ∃x (P(x) ∧ ∀y(P(y) → y = x)). Rubryka: 12 pkt, po trzy za rozpoznanie twierdzenia, uzasadnienie i granice danych; orientacyjny cel 10/12. Nie zmieniono systemu ocen.
+
+### 10.5. 🎨 H5P — storyboard interaktywny, nieoperacyjny
+
+Nie odnotowano zweryfikowanego zgodnego bogatego formatu H5P z animacją w sekcji 01. Obecny lokalny QuestionSet/MultiChoice pozwala na samokontrolę tekstową; nie potwierdza obsługi osadzonych animowanych grafik. Planowane Course Presentation lub interaktywny obraz wymagają odrębnej weryfikacji bibliotek. Statyczny SVG istnieje; nie udajemy działającej animacji.
+
+| Ekran / akcja | Progresywne odsłonięcie | Feedback |
+|---|---|---|
+| 1. Wskaż dziedzinę „obiekty” | Odsłonięcie ID O1–O5 i strzałki kopii D→O1 | „Sześć zapisów, pięć obiektów”. |
+| 2. Wybierz „co najmniej jeden” | Odsłonięcie O1 z etykietą M | „Istnienie potwierdzono, ale nie jednoznaczność”. |
+| 3. Wybierz status O5 „brak danych” | Pojawia się znak ? i dwa możliwe warianty | „Nie dopisuj faktu bez źródła”. |
+| 4. Wybierz wariant O5 bez M albo z M | Odsłonięcie odpowiednio jednej lub dwóch kart M | „Bez M — dokładnie jeden; z M — co najmniej dwa”. |
+| 5. Wskaż właściwy komunikat dla danych początkowych | Odsłonięcie pełnego opisu i symbolicznego zapisu | „Jeden potwierdzony, pełna liczba nieustalona”. |
+
+Pięć działań użytkownika, 5 pkt maksimum, cel samokontroli 4/5. Każdy ekran ma tekstowy nagłówek, podpis i komunikat błędu oparty na odpowiednim wierszu tabeli; można wrócić i ponowić próbę. Odsłanianie ma być sterowane przez użytkownika, bez dźwięku, migotania, limitu czasu oraz automatycznego przesuwania. Etykiety nie zależą od koloru. Wersja papierowa: zakryć feedback i przejść po kolei pięć wierszy. Przed realizacją sprawdzić manifest, bibliotekę, klawiaturę, czytnik, tryb ograniczonego ruchu, mobilne zawijanie treści, wynik i reset. Brak importu i testu w Moodle.
+
+### 10.6. 🌍 Źródła i materiały
+
+- [Open Logic Project, forall x: Calgary, Identity](https://forallx.openlogicproject.org/html/Ch26.html), podręcznik akademicki EN.
+- [Identity Statements in Predicate Logic, week 15](https://www.zacharyfruhling.com/philosophy-blog/introduction-to-logic-online-course-week-15-identity-statements-in-predicate-logic), Zachary Fruhling, College of Eastern Idaho, 2020 według indeksu, EN, wykłady wideo z logiki.
+- [Predicate Logic: Introduction to Identity](https://www.youtube.com/watch?v=j9mXCL5ocIg), 2018 według metadanych, EN; autor niepotwierdzony. Materiał pomocniczy, sprawdzaj logikę z podręcznikiem.
+- [Teoria poznania i logika według Arystotelesa — film](https://zpe.gov.pl/a/film-edukacyjny/D15ECW6lD), ZPE, PL, data publikacji nieustalona; kontekst klasycznego rozumowania, nie wykład współczesnej identyczności.
+- [Kurs logiki: Krótka historia logiki](https://zpe.gov.pl/a/film-edukacyjny/D1HtyGBjl), prof. Wojciech Sady, ZPE, PL, data publikacji nieustalona; kontekst rozwoju logiki.
+
+Publiczne strony i dostępne metadane zweryfikowano 26.12.2026. Nie odtworzono treści, nie potwierdzono napisów, języka mówionego ani licencji do kopiowania. Nie dołączamy cudzych grafik, filmów, muzyki ani dźwięku. Brak trafnych zweryfikowanych nagrań CZ/SK/RU/ZH nie został zastąpiony fikcją; dodatkowe źródła uczelniane w tych językach znajdują się w sekcji 9. Diagram, infografika i ćwiczenia są autorskie.
