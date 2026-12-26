@@ -201,6 +201,171 @@ TT4 i TT3 oznaczają całkowitą ilość hormonu związanego i wolnego. Mogą by
 
 Wysokie TT4 przy prawidłowym TSH i prawidłowym FT4 może wynikać z podwyższonego TBG, np. w ciąży lub przy estrogenach. Nie należy na tej podstawie rozpoznawać nadczynności.
 
+#### 5.4.1. 🧮 Pracownia TT/FT – wielkość puli, frakcja wolna i ograniczenia bilansu
+
+**Cel:** uczestnik potrafi w modelu papierowym odróżnić wielkość puli całkowitej, ilość niezwiązaną, ilość związaną oraz udział frakcji wolnej. Rozumie, dlaczego zmiana wielkości jednej z tych miar nie musi oznaczać zmiany pozostałych. Rozpoznaje, kiedy informacje są wystarczające do wykonania prostego rachunku, a kiedy pozostaje wiele możliwych rozwiązań. Potrafi zachować w notatce różnice między jednostkami, metodą i statusem źródła, tak aby nie przypisywać samodzielnie znaczenia klinicznego wynikom hormonalnym.
+
+**Organizacja:** 145 minut, z czego 105 minut to cztery stacje praktyczne na kartach z abstrakcyjnymi pulami i liczebnościami. Wymaga jedynie papieru, ołówka oraz kalkulatora. Nie pobieramy materiału, nie wyznaczamy stosunku hormonów u uczestników, nie wykorzystujemy realnych wartości badań, nie obliczamy progów, dawek lub ilości stosowanych produktów. Wszystkie liczby są celowo nierealistycznie uproszczone, aby zrozumieć relacje rachunkowe. Nie mogą służyć do interpretacji rzeczywistego FT4, FT3, TT4, TT3, TBG ani TSH.
+
+##### 🧠 Dwie wielkości i jeden stan równowagi
+
+Hormony tarczycy we krwi występują w postaci związanej z białkami transportowymi oraz niezwiązanej. Najważniejsze białka obejmują globulinę wiążącą tyroksynę (TBG), transtyretynę i albuminę. Opis fizjologii w Endotext [A1] wskazuje, że zmiana stężenia białek transportujących lub ich właściwości wiązania może istotnie wpłynąć na ilość hormonu całkowitego. W warunkach fizjologicznych mechanizmy regulujące wydzielanie i metabolizm oddziałują na dostępność hormonu, a zmiana puli związanej nie musi oznaczać proporcjonalnej zmiany frakcji wolnej. 
+
+American Thyroid Association [A2] wyjaśnia pacjentom różnicę między całkowitym hormonem a oznaczeniami wolnej frakcji i potrzebę interpretacji z innymi danymi. Refetoff [A3] omawia, jak zmienione właściwości białek wiążących mogą dodatkowo utrudniać pomiar wolnych hormonów metodami rutynowymi. Nie jest więc poprawne ani utożsamianie całkowitej wartości z wolną, ani zakładanie, że każde oznaczenie opisane jako FT jest automatycznie pozbawione niepewności. Nie dobieramy metod badań do rzeczywistych przypadków na podstawie tych kart.
+
+W szkoleniowym modelu przedstawiamy pulę T złożoną z dwóch rozłącznych zbiorów: B – elementów związanych, F – elementów wolnych. Zakładamy, że każdy element należy dokładnie do jednego ze zbiorów i że widzimy pełną pulę w danej chwili. Z tego wynika T = B + F, oraz udział frakcji wolnej f = F/T, jeśli T > 0. Mnożenie f przez 100 daje odsetek modelowy. Możemy odtworzyć B jako T−F tylko przy zgodnej definicji obu odczytów, identycznej jednostce i tym samym zakresie. Jest to bilans abstrakcyjnych liczebności. Realne pomiary są stężeniami, zależą od metody, materiału i warunków oraz mogą mieć odmienne jednostki. Nie wykonujemy takiego odejmowania na nieporównywalnych liczbach raportowanych klinicznie.
+
+Różnica między wielkością frakcji a jej udziałem jest ważna. Jeżeli F pozostaje stałe, lecz T rośnie, udział f maleje. Jeśli F i T zmienią się w tej samej proporcji, f pozostaje taki sam, choć ilość F się zmienia. Na tej podstawie nie można jednak wnioskować samodzielnie, jakie stężenia odpowiadają określonemu stanowi fizjologicznemu ani jak zmienia się wydzielanie.
+
+| Symbol | Co przedstawia w ćwiczeniu | Czego nie oznacza |
+|---|---|---|
+| T | liczebność całkowitej puli | rzeczywistego TT4/TT3 |
+| B | liczebność elementów związanych | stężenia TBG |
+| F | liczebność wolnych elementów | wartości klinicznej FT4 |
+| f | stosunek F do T | progu klinicznego |
+| S | liczba miejsc dostępnych w osobnej karcie modelu | stężenia białka ani jego powinowactwa |
+| U | nieustalony element modelu | ilości równej zero |
+
+##### 🗺️ Diagram (autorski)
+
+```mermaid
+flowchart TD
+    A["Papierowa pula T"] --> B["Pula związana B"]
+    A --> F["Pula wolna F"]
+    F --> C["Udział f = F / T"]
+    A --> C
+    B --> D["Porównanie wielkości puli B"]
+    F --> E["Porównanie ilości wolnej F"]
+    C --> G["Porównanie udziału"]
+    D --> H["Opis oddzielnych miar i jednostek"]
+    E --> H
+    G --> H
+```
+
+**Podpis i alt:** autorski diagram przedstawia podział całkowitej liczebności T na związaną B i wolną F. Udział f powstaje przez podzielenie F przez T. Porównujemy oddzielnie ilość elementów każdej puli i odsetek. Żaden wynik nie odnosi się do prawdziwego oznaczenia hormonalnego.
+
+##### ✍️ Pracownia A: ilość a udział (25 min)
+
+Archiwum szkoleniowe zawiera cztery stany abstrakcyjnej puli w chwili alfa. Liczby są wyrażone w wymyślonych żetonach u – nie w jednostkach stężenia ani objętości. W każdym wierszu znamy T oraz F.
+
+| Karta | T (u) | F (u) |
+|---|---:|---:|
+| A1 | 100 | 10 |
+| A2 | 200 | 10 |
+| A3 | 200 | 20 |
+| A4 | 100 | 20 |
+
+**Polecenia.** Oblicz B i udział f w procentach dla wszystkich kart. Porównaj A1 z A2, A1 z A3 oraz A1 z A4. Dla każdej pary podaj różnicę T, różnicę F i różnicę udziału w punktach procentowych. Wskaż parę z niezmienioną F i parę z niezmienionym udziałem. 
+
+**Rozwiązanie:**
+
+| Karta | T | F | B = T−F | 100 × F/T (%) |
+|---|---:|---:|---:|---:|
+| A1 | 100 | 10 | 90 | 10 |
+| A2 | 200 | 10 | 190 | 5 |
+| A3 | 200 | 20 | 180 | 10 |
+| A4 | 100 | 20 | 80 | 20 |
+
+A1→A2: T +100, F bez zmiany, B +100, udział −5 p.p. A1→A3: T +100, F +10, B +90, udział bez zmiany. A1→A4: T bez zmiany, F +10, B −10, udział +10 p.p. W parach A1/A2 i A3/A4 istnieje odpowiednio stała F wynosząca 10 lub 20. A1/A3 zachowują równy udział, choć F zmienia się dwukrotnie. Nie można z równego udziału wnioskować o równej ilości; jest to relacja względem całkowitej wielkości puli.
+
+**Dyskusja:** gdy osoba opisująca kartę powie „wolna frakcja się zmniejszyła”, zapytaj, czy chodzi o ilość F czy jej procentowy udział f. W A1→A2 prawdziwe jest zdanie o zmniejszeniu udziału, ale nie ilości. Jeżeli uczestnik napisał „spadek o 5%”, poproś o doprecyzowanie: zmiana z 10% na 5% oznacza −5 punktów procentowych albo względnie −50% względem wyjściowego udziału. Żadna z tych liczb nie ma znaczenia klinicznego. 
+
+W rzeczywistych raportach hormonalnych należy zachować precyzyjny typ wielkości. Udział niezwiązanego hormonu oraz wynik stężenia wolnego hormonu są różnymi pojęciami. Uczeń powinien nauczyć się podawać jednostki, źródło i warunki każdego porównania, zamiast stosować słowo „więcej” bez określenia wielkości.
+
+##### 🧩 Pracownia B: liczba miejsc a liczba zajętych miejsc (25 min)
+
+W drugiej stacji do abstrakcyjnego modelu dodajemy liczbę miejsc S. Każde miejsce może przechować nie więcej niż jeden żeton; B oznacza liczbę zajętych miejsc. Są to dowolne założenia geometryczne, nie model kinetyki wiązania ani ilości białka transportowego. Nie mamy żadnej funkcji wiążącej S, B i F poza ograniczeniami B ≤ S, B ≤ T oraz F = T−B.
+
+| Karta | S – miejsca | T – wszystkie żetony | B – zajęte miejsca |
+|---|---:|---:|---:|
+| B1 | 120 | 100 | 90 |
+| B2 | 240 | 200 | 190 |
+| B3 | 160 | 100 | 60 |
+| B4 | 160 | 100 | U |
+| B5 | 40 | 100 | U |
+
+**Polecenia.** Oblicz F oraz liczbę wolnych miejsc S−B dla B1–B3. Oblicz również udział miejsc zajętych B/S i udział wolnych żetonów F/T. Wskaż, czy można je utożsamić. Dla B4 i B5 wyznacz najniższe i najwyższe możliwe B oraz F w ramach kompletnego modelu. Nie wybieraj pojedynczego wyniku bez źródła.
+
+**Klucz:**
+
+| Karta | F | S−B | B/S (%) | F/T (%) |
+|---|---:|---:|---:|---:|
+| B1 | 10 | 30 | 75 | 10 |
+| B2 | 10 | 50 | około 79,17 | 5 |
+| B3 | 40 | 100 | 37,5 | 40 |
+
+B/S oznacza udział miejsc zajętych, F/T udział żetonów niezwiązanych. Mają różne mianowniki i różne liczniki. W B1 wolnych miejsc jest 30, ale wolnych żetonów 10; ich liczebności nie są zamienne. 
+
+B4: B może wynosić od 0 do 100, a F od 0 do 100, przy zachowaniu F = 100−B. S jest wystarczające do pomieszczenia wszystkich żetonów, ale nie oznacza to automatycznego zajęcia miejsc. B5: B może wynosić od 0 do 40, a F od 60 do 100. Tutaj górne ograniczenie B wynika z liczby miejsc. Nie można jednak obliczyć rzeczywistego B z samego S; brak informacji o zajęciu. Przykładowe granice są wyłącznie wynikiem dwóch nierówności i fikcyjnej zasady jednego żetonu na jedno miejsce.
+
+W rzeczywistej fizjologii istnieje równowaga wiązania zależna m.in. od powinowactwa, warunków oraz obecności innych elementów. Nie opisują jej powyższe nierówności, a białek transportowych nie traktujemy jako bezpośrednio przeliczalnych żetonów. Prawidłowym wynikiem zadania jest wykazanie ograniczeń informacji, nie symulacja procesu biologicznego.
+
+##### 🧮 Pracownia C: stan w dwóch chwilach nie pozwala obliczyć przepływu (30 min)
+
+W modelu C mamy dwa punkty czasu. Zarejestrowano jedynie stany puli na początku i końcu. Nie rejestrowano drogi, jaką modelowe żetony wchodziły, opuszczały lub zmieniały położenie. 
+
+| Karta | T alfa | B alfa | T beta | B beta |
+|---|---:|---:|---:|---:|
+| C1 | 100 | 90 | 120 | 110 |
+| C2 | 120 | 110 | 100 | 90 |
+| C3 | 100 | 90 | 100 | 70 |
+| C4 | 100 | U | 100 | 80 |
+
+**Etap 1.** Oblicz F w każdej chwili, w której jest to możliwe. Oblicz różnice T, B i F pomiędzy alfa i beta. W C4 nie zastępuj nieznanego B liczbą 0. Wyznacz możliwy zakres różnicy F, jeżeli T i B są nieujemnymi liczebnościami w modelu, a B nie przekracza T.
+
+**Klucz etapu 1.** C1: F 10→10, ΔT +20, ΔB +20, ΔF 0. C2: F 10→10, ΔT −20, ΔB −20, ΔF 0. C3: F 10→30, ΔT 0, ΔB −20, ΔF +20. C4: F beta = 20; F alfa może wynosić od 0 do 100, więc ΔF może wynosić od −80 do +20. Żadna z wartości nie ma charakteru klinicznego ani nie odnosi się do przemian tyreotropowych.
+
+**Etap 2.** Dla C1 skonstruuj na kartce dwie różne hipotetyczne historie, które dają ten sam przyrost całkowitej puli. Pierwsza ma zawierać tylko jeden dopływ, druga dopływ i odpływ różnej wielkości. Zapisz te liczby. Nie ustalaj, która historia jest „prawdopodobniejsza biologicznie” – model nie dostarcza do tego danych. 
+
+Przykład rozwiązania: historia pierwsza to dopływ 20, brak odpływu. Historia druga to dopływ 50, odpływ 30. Obie dają netto +20. Należy dodatkowo rozdzielić końcową pulę zgodnie z zadanym B i F, ale jej rozkład końcowy nie ustala wcześniejszej kolejności zmian miejsc. Dla C3 suma T jest identyczna, a rozkład B i F jest inny. Może odpowiadać czystemu przesunięciu 20 żetonów z B do F lub znacznie bardziej złożonej historii wejść i wyjść; dostępne dwa stany jej nie rozstrzygają.
+
+**Etap 3.** Dla C4 oblicz, czy z nieznanym F alfa można ustalić kierunek zmiany F. Odpowiedź: nie, wyznaczony zakres obejmuje zarówno wartości ujemne, zero, jak i dodatnie. Przykładowo F alfa = 10 daje ΔF = +10, F alfa = 30 daje ΔF = −10. Brak danych nie jest podstawą do przyjęcia najprostszej wartości.
+
+W pracowni najważniejsze jest oddzielenie stanu puli i przepływu. Wartość całkowita może być zachowana podczas wielu zdarzeń zachodzących między obserwacjami. Nie wolno z różnicy dwóch stanów wnioskować o chwilowej szybkości wydzielania tarczycy, metabolizmie, aktywności białek transportujących czy skutku interwencji. Nie podano żadnego czasu klinicznego ani pomiarów procesu.
+
+##### 📝 Pracownia D: raport z nieporównywalnych źródeł (25 min)
+
+W archiwum D zawarto następujące dokumenty: D1 – T=100 u w punkcie alfa dla mapy X; D2 – F=10 u w punkcie alfa dla mapy X, z potwierdzoną zgodnością jednostek i zakresu; D3 – F=15 v w punkcie beta dla mapy X, bez relacji pomiędzy u i v; D4 – B=90 u przypisane mapie Y w alfa; D5 – nota robocza „D3 jest o 5 większe, więc F wzrosła”. Nie są to dane medyczne.
+
+**Polecenia:** wskaż, z których dwóch kart można policzyć zakres B dla mapy X w alfa. Dlaczego D4 nie potwierdza automatycznie wyniku B dla X mimo identycznej liczby 90? Dlaczego różnica między D2 i D3 nie jest ustalona? Przygotuj krótką notatkę audytową, oddzielając dane zgodne arytmetycznie od nieporównywalnych.
+
+**Wzorcowa odpowiedź:** D1 i D2 mają tę samą mapę, chwilę i jednostki, potwierdzony zakres modelu. Stąd B=90 u. D4 odnosi się do innej mapy Y. Nie można wykorzystać zgodności liczb jako dowodu tożsamości źródła lub niezależnego pomiaru dla X. D3 używa odmiennej jednostki v, w której relacja z u nie jest podana. Nawet przy tej samej nazwie wielkości nie da się ustalić na podstawie karty różnicy fizycznej. D5 jest komentarzem wykraczającym poza dane.
+
+Opracuj jednostronicowy formularz przeznaczony do sprawdzania modelowych raportów: identyfikator mapy, chwila, wielkość T/B/F/f, jednostka, źródło, status pomiaru lub obliczenia, porównywalność zakresu, niejasność. Zadbaj, by wyliczona wartość nie była opisana jako niezależnie odnotowane źródło. Pomiędzy zapisami zachowujemy historię korekty. Formularz nie zawiera pól diagnozy, sposobu leczenia czy progów.
+
+##### ✅ Rubryka
+
+Po 2 pkt za każde kryterium: poprawne bilanse T/B/F; rozróżnienie ilości i udziału wraz z jednostką; granice pojemności w modelu; rozpoznanie stanu, przepływu i braków; właściwa identyfikacja źródła i jednostki; bezpieczny opis bez przypisania znaczenia klinicznego. 1 pkt to częściowa odpowiedź, 0 pkt pomieszanie wielkości albo brak. Maksimum 12, próg warsztatowy 10/12 oraz 2/2 za ostatnie kryterium.
+
+##### 🎬 Multimedia do dalszego uczenia się
+
+Publiczne metadane sprawdzono 26.12.2026 bez odtworzenia, pobrania ani kopiowania nagrań. Licencje ponownego użycia niepotwierdzone; korzystamy z linku do oryginału. Prowadzący sprawdza aktualny dostęp, napisy i warunki wyświetlania. Nie wykorzystujemy klinicznych algorytmów, przykładów pacjentów ani zaleceń do doboru badań. 
+
+| Materiał | Język, autor, data | Pytanie |
+|---|---|---|
+| [Weird Thyroid Function Tests (TFTs)](https://media.endocrine.org/Video/Weird_Thyroid_Function_Tests__TFTs_/b180d752-4b41-4381-9f46-36e2bccd57e9) | EN, Endocrine Society, ENDO 2024, Trevor E. Angell; dostęp pełnego nagrania może wymagać uprawnień | dlaczego ograniczenia oznaczeń mają znaczenie? |
+| [Understanding thyroid function tests webinar](https://www.btf-thyroid.org/understanding-thyroid-function-tests-webinar1?Title=understanding-thyroid-function-tests-webinar1) | EN, British Thyroid Foundation, Krish Chatterjee, David Halsall, Carla Moran, dokładna data nagrania nieustalona | rozróżnij perspektywę laboratoryjną i kliniczną |
+| [Thyroid Blood Test: Understanding the Test](https://myhealth.alberta.ca/Health/healthy-living/pages/conditions.aspx?hwid=abp5488&lang=en-ca) | EN, MyHealth Alberta, indywidualny autor i data filmu nieustalone | czym różni się wyjaśnienie rodzaju wyniku od interpretacji indywidualnego przypadku? |
+| [Úvod do endokrinního systému](https://khanovaskola.cz/video/39/263/893-uvod-do-endokrinniho-systemu) | CZ, Khanova škola/Khan Academy, data i indywidualny autor wersji nieustaleni | jakie są podstawowe kategorie hormonów, czym różnią się od białek transportujących? |
+
+Alternatywa: źródła tekstowe [A1–A3] oraz diagram i tabele. Wynik ćwiczenia nie zależy od obejrzenia nagrań.
+
+##### H5P – kompletna specyfikacja, nieoperacyjna
+
+Question Set, identyfikator ENDO4-5-TT-FT, 5 pytań jednokrotnego wyboru, po 1 pkt, próg 4/5, informacja zwrotna po odpowiedzi, powtórzenie bez limitu i bez zegara. Tekstowe etykiety, bez polegania na kolorze.
+
+| Pytanie | Trzy warianty | Klucz |
+|---|---|---|
+| T=200, F=10. Jakie B w modelu? | A 190; B 20; C 210 | A, T−F |
+| F stałe, T dwukrotnie większe. Co z udziałem F/T? | A stały; B połowa wcześniejszego; C dwukrotnie większy | B, zmienił się mianownik |
+| S=40, T=100, B nieznane. Najwyższe B? | A 100; B 60; C 40 | C, nie przekracza S |
+| T zmienia się o +20. Czy ustala sam dopływ? | A nie; B zawsze 20; C zawsze 50 | A, różnica netto nie rozstrzyga osobnych przepływów |
+| Dwa raporty mają różne nieprzeliczone jednostki. Czy można odjąć liczby surowe? | A tak; B nie; C tylko przy równych znakach | B, brak porównywalności |
+
+Odbiór przyszłej realizacji: sprawdzenie pięciu ekranów, pojedynczej odpowiedzi poprawnej, uzasadnień, wyniku 0–5, powtórki, klawiatury/czytnika, manifestu oraz zgodności bibliotek. Nie znaleziono w tym kursie zweryfikowanego zgodnego pakietu; nie utworzono ani nie zaimportowano działającego pliku .h5p. Wersja tekstowa stanowi gotową aktywność alternatywną.
+
+**Źródła uzupełniające (dostęp: 26.12.2026):** [A1] Samuel Refetoff, [Thyroid Hormone Serum Transport Proteins](https://www.ncbi.nlm.nih.gov/books/NBK285566/) (Endotext, aktualizacja 10.03.2023); [A2] [American Thyroid Association – Thyroid Function Tests](https://www.thyroid.org/thyroid-function-tests/); [A3] Samuel Refetoff, [Defects of Thyroid Hormone Transport in Serum](https://www.ncbi.nlm.nih.gov/books/NBK285563/) (Endotext, aktualizacja 04.03.2023). Źródła służą wyjaśnieniu pojęć; wszystkie liczby i diagram są własnym fikcyjnym materiałem i nie odwzorowują stężeń serum, warunków oznaczeń ani powinowactwa rzeczywistych białek.
+
 ---
 
 ## 6. Interpretacja pierwotnej i centralnej niedoczynności tarczycy
