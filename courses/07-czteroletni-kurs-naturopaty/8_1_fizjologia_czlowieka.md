@@ -100,6 +100,55 @@ W pierwszej rundzie student oblicza odchylenia. W drugiej zmienia jedną kartę,
 
 [Interaktywny H5P do pilotażu](h5p/08_01_model_sprzezenia_zwrotnego.h5p) zawiera klikaną infografikę, cztery wybierane etapy oraz autorski animowany wykres słupkowy 8→6→5→4 wobec wartości docelowej 4 (GIF, 4 klatki/3,2 s bez zapętlenia), trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela w sekcji 8. Nie jest to symulator kliniczny. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
+## 10. Pracownia E — taka sama pojemność minutowa, różne składowe
+
+W §19.4 [OpenStax Anatomy and Physiology 2e](https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology) [4] można prześledzić, w jaki sposób częstość skurczów i objętość wyrzutowa wspólnie określają pojemność minutową. Przygotowujemy tabelę fikcyjnych parametrów z tego samego, umownego okna czasu. Nie są to wyniki uczestników ani pomiary uzyskane podczas wysiłku. Celem jest ćwiczenie rachunkowe: ten sam iloczyn może wystąpić przy różnych składowych.
+
+| Stan | HR (1/min) | SV (ml/skurcz) | CO (ml/min) | CO (l/min) |
+|---|---:|---:|---:|---:|
+| A | 60 | 80 | 4800 | 4,8 |
+| B | 80 | 60 | 4800 | 4,8 |
+| C | 100 | 48 | 4800 | 4,8 |
+| D | 75 | 80 | 6000 | 6,0 |
+| E | 100 | 60 | 6000 | 6,0 |
+| F | 90 | brak danych | nieobliczalne | nieobliczalne |
+
+Najpierw uczeń liczy wszystkie iloczyny i zamienia mililitry na litry. Następnie projektuje porównanie A–C. Pomimo różnej częstości i objętości jednego skurczu wartości modelowej CO są identyczne. Między A i D pojemność minutowa wzrasta o 1,2 l/min, czyli o 25% względem wartości A. Między D i E częstość wzrasta o 25/75, czyli około 33,3%, ale SV maleje o 20/80, czyli 25%; iloczyn się nie zmienia. Nie sumujemy tych procentów w celu obliczenia względnej zmiany CO, ponieważ zmieniają się oba czynniki.
+
+Dla stanu F próbę obliczenia należy zakończyć oznaczeniem brakujących danych. Nie wolno wpisywać 0 ani podstawiać wybranej z pamięci objętości wyrzutowej. Jeśli prowadzący podaje konkretną hipotetyczną SV tylko na potrzeby dodatkowego wariantu zadania, należy wykazać odrębną kolumnę z warunkiem modelowym i nie nazywać wartości wynikiem pomiaru. Przykładowo przy SV równym 50 ml modelowo otrzymalibyśmy 4500 ml/min, ale nie jest to ustalenie CO z podanego stanu F.
+
+Pojemność minutowa nie rozstrzyga osobno o przepływie przez wybrany narząd, ciśnieniu krwi i dostarczeniu tlenu. Wzrost częstości skurczów nie oznacza z definicji poprawy funkcji organizmu, a równe modelowe CO nie jest dowodem równoważnych stanów klinicznych. Prowadzący prosi o jednozdaniowy wniosek ograniczony do tego, co wynika z rachunków, i jednozdaniową informację, czego z tych danych nie wiadomo.
+
+## 11. Pracownia F — bilans a rozmieszczenie płynów
+
+[OpenStax §26.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments) [6] przedstawia przedziały płynowe, w szczególności przestrzeń wewnątrzkomórkową i zewnątrzkomórkową. [§26.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance) [7] omawia bilans oraz udział mechanizmów regulacyjnych. Rozdzielamy zmianę ilości w modelu od miejsca, w którym dana objętość się znajduje. To rozróżnienie pomaga unikać nieuprawnionego wnioskowania o stanie nawodnienia na podstawie jednej liczby.
+
+W ćwiczeniu używamy dwóch narysowanych pojemników A i B, reprezentujących wyłącznie abstrakcyjne przedziały. W chwili początkowej A zawiera 12 jednostek objętości, B 8. W układzie zamkniętym przesunięcie 3 jednostek z A do B nie zmienia sumy ilości płynu: nowe wartości 9 i 11 nadal dają 20. Nie odwzorowuje to proporcji przedziałów u ludzi ani ich dynamiki osmotycznej. W drugim modelu dodajemy do A 4 jednostki z zewnątrz, a z B usuwamy 2 jednostki. Przy pełnej rejestracji operacji suma zmienia się o 4−2 = 2 i wynosi 22. 
+
+~~~mermaid
+flowchart LR
+ Z[Dopływ spoza układu] --> A[Przedział A]
+ A <-->|Przemieszczenie| B[Przedział B]
+ B --> O[Odpływ poza układ]
+~~~
+
+Opis alternatywny: dopływ zwiększa sumę, odpływ ją zmniejsza, a przeniesienie dowolnej ilości między dwoma przedziałami nie zmienia sumy w modelu. To schemat rachunku, bez wniosków o kierunku rzeczywistych przepływów.
+
+| Karta | Dane modelowe w jednostkach objętości | Rozwiązanie |
+|---|---|---|
+| P1 | 12 + 8, przeniesienie 3 z A do B | 9 + 11 = 20, suma taka sama. |
+| P2 | Suma 20, dopływ 4, odpływ 2 | Suma 22, zmiana +2. |
+| P3 | Suma 20, dopływ 2, odpływ 5 | Suma 17, zmiana −3. |
+| P4 | Suma 20, dopływ 3, odpływ nieustalony | Brak możliwości ustalenia końcowej sumy z tych danych. |
+| P5 | Suma 20, po zmianie 8 + 12 | Suma 20; bez opisu operacji nie znamy drogi zmiany. |
+| P6 | Suma 20, po zmianie 14 + 8 | Suma 22; informacja nie określa mechanizmu ani stanu klinicznego. |
+
+Przy kartach P4 i P6 prowadzący prosi o wskazanie brakującego pomiaru lub informacji i odróżnienie go od wartości obliczonej. W sytuacji rzeczywistej gospodarka wodna zależy od podaży, wydalania, strat różnymi drogami, stanu tkanek, elektrolitów oraz mechanizmów regulacyjnych: powyższe liczenie nie ustala indywidualnych potrzeb płynowych. Nie wykonujemy eksperymentów z ograniczaniem picia, nadmiernym piciem ani przyjmowaniem soli.
+
+### 11.1. Sprawdzenie rozwiązania
+
+Zaliczenie obu pracowni wymaga rozróżnienia składowych i wyniku, poprawnych jednostek oraz rozpoznania wpływu brakujących danych. Oceniający sprawdza rachunek niezależnie od sposobu prezentacji. Błąd w tabeli należy poprawić z opisem, która jednostka, wartość albo założenie były wcześniej błędne. Wniosek nie może wykraczać poza model, nie może stanowić porady zdrowotnej. Uczestnicy porównują rozwiązania na tablicy bez przeprowadzania pomiarów własnych parametrów ani ujawniania ich historii zdrowia.
+
 ## Źródła dydaktyczne
 
 Wykorzystano oficjalne, dostępne rozdziały podręcznika akademickiego jako podstawę pojęć; wszystkie tabele, scenariusze i rachunki opracowano odrębnie.
@@ -109,5 +158,8 @@ Wykorzystano oficjalne, dostępne rozdziały podręcznika akademickiego jako pod
 3. OpenStax, Rice University. Anatomy and Physiology 2e. 22.4 Gas Exchange [Internet]. [cyt. 24.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-4-gas-exchange
 4. OpenStax, Rice University. Anatomy and Physiology 2e. 19.4 Cardiac Physiology [Internet]. [cyt. 24.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/19-4-cardiac-physiology
 5. OpenStax, Rice University. Anatomy and Physiology 2e. 22.3 The Process of Breathing [Internet]. [cyt. 24.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/22-3-the-process-of-breathing
+
+6. OpenStax, Rice University. Anatomy and Physiology 2e. 26.1 Body Fluids and Fluid Compartments [Internet]. [cyt. 26.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments
+7. OpenStax, Rice University. Anatomy and Physiology 2e. 26.2 Water Balance [Internet]. [cyt. 26.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance
 
 **Status:** praktyczny materiał do niezależnego przeglądu i testu importu Moodle.
