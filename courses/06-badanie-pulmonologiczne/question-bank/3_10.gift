@@ -39,3 +39,33 @@
 =Uzgodnioną kategorię i rozbieżność dotyczącą podtypu.#Można zachować to, co wiadomo, bez dopisywania pewności.
 ~Nie odnotowywać ich wspólnej obserwacji.#Wspólny punkt pozostaje użyteczny.
 }
+
+::PULM_03_10_08::Odbiorca otrzymał zapis z pomyloną stroną, a autor potwierdził błąd. Co należy uczynić? {
+=Zapewnić odtwarzalne sprostowanie i przekazać je właściwemu odbiorcy zgodnie z procedurą.#Sam nowy wpis nie informuje o błędzie wcześniejszej wersji.
+~Zostawić dwie sprzeczne notatki bez wyjaśnienia.#Odbiorca nie wie, co skorygowano.
+~Przypisać wcześniejszy wynik obu stronom.#To dopisywanie obserwacji.
+}
+
+::PULM_03_10_09::Obserwację wykonano o 08.42, wpis o 09.07. Co wynika z rachunku? {
+~Badanie trwało 25 minut.#Czas wpisu nie musi być końcem badania.
+=Odstęp między podanymi zdarzeniami wynosi 25 minut.#To różnica czasu, nie długość badania.
+~Odstęp wynosi 65 minut.#To błędne odejmowanie.
+}
+
+::PULM_03_10_10::Pulsoksymetr nie podał wartości, a osoba zgłasza nasilającą się duszność. Co oznacza brak odczytu? {
+~Że saturacja jest prawidłowa.#Nie uzyskano wartości.
+~Że należy poczekać na wiarygodny wynik przed zgłoszeniem.#Nie wolno opóźniać pilnej pomocy.
+=Nie wyklucza zagrożenia i nie jest wynikiem pomiaru.#Aktualne pogorszenie należy przekazać według pilności.
+}
+
+::PULM_03_10_11::Szablon wymusza wpis liczbowy, choć nie wykonano pomiaru. Co jest prawidłowe? {
+=Oznaczyć brak pomiaru zgodnie z dopuszczonym sposobem zapisu.#Nie zastępuj nieznanej wartości zerem.
+~Wpisać zero dla kompletności formularza.#Zero jest liczbą, nie stanem niewiedzy.
+~Przepisać wartość z poprzedniej wizyty jako bieżącą.#To fałszywe przypisanie źródła.
+}
+
+::PULM_03_10_12::Odbiorca potwierdził właściwy odczyt sprostowania, ale nie przejął dalszej oceny. Jaki wpis jest wiarygodny? {
+~Sprawa zakończona.#Nie potwierdzono przejęcia oceny.
+=Zrozumienie przekazu potwierdzone, odpowiedzialność wymaga ustalenia.#Odbiór i przejęcie zadania to osobne zdarzenia.
+~Ocena kliniczna wykonana.#Nie ma dowodu wykonania.
+}
