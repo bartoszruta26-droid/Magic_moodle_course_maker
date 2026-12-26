@@ -73,12 +73,62 @@ W wymyślonym rejestrze 12 zgłoszeń, 10 potwierdzono, 7 spośród 10 posiada z
 
 Oceń po dwa punkty za rozpoznanie roli, właściwe źródło, interpretację kategorii szkolenia, priorytet ochrony i poprawne mianowniki. Krytycznym błędem jest zachęcanie do kontynuacji pracy mimo bezpośredniego zagrożenia lub do nieuprawnionej naprawy. Wówczas należy poprawić zadanie przed zaliczeniem. Stan: materiał w rozbudowie do minimum 2500 słów, przegląd prawny i test Moodle pozostają otwarte.
 
+## 6. Pracownia C — ocena ryzyka i konsultacja z pracownikami
+
+[Państwowa Inspekcja Pracy – ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego) [5] objaśnia obowiązek oceny i dokumentowania ryzyka oraz informowania o zagrożeniach i ochronie, wynikający m.in. z art. 226 Kodeksu pracy. W odniesieniu do konsultacji wskazuje także art. 237¹¹a §1 pkt 2. Celem jest uwzględnienie rzeczywistych warunków wykonywania pracy, a nie mechaniczna akceptacja gotowego formularza. W modelowym gabinecie pracujemy wyłącznie na kartach fikcyjnych. Nie wykonujemy zabiegów, nie sprawdzamy instalacji elektrycznej, nie przemieszczamy osób i nie ustalamy rzeczywistej kategorii ryzyka zawodowego. Pracodawca i kompetentne osoby ustalają właściwe środki ochronne zgodnie z aktualnymi przepisami i dokumentacją danego stanowiska.
+
+### 6.1. Karta przeglądu dokumentacji
+
+Przedstawiono fikcyjny gabinet z pomieszczeniem przyjęć, stanowiskiem masażu, miejscem przechowywania materiałów i ciągiem komunikacyjnym. Organizator zmienił sposób korzystania z wyposażenia oraz plan zajęć, ale formularz oceny ryzyka nadal opisuje wyłącznie dawny układ. Zadanie nie polega na ocenianiu bezpieczeństwa rzeczywistego gabinetu na podstawie skąpego opisu. Uczestnik wskazuje informacje niezbędne do ponownego przeglądu i właściwe role. Pracownik ma prawo zgłaszać wątpliwości; podpis pod wcześniejszą kartą nie gwarantuje, że ryzyko nie uległo zmianie.
+
+| Pole przeglądu | Co należy ustalić | Modelowe ograniczenie |
+|---|---|---|
+| Czynność i miejsce | Zakres działań właściwy dla danego stanowiska | Nie przypisywać wszystkich czynności każdemu pracownikowi. |
+| Wyposażenie | Rodzaj, dokumentacja i aktualny status kontroli | Nie dokonywać czynności serwisowych bez uprawnień. |
+| Organizacja | Rozkład pracy, przejścia, dostęp i odpowiedzialność | Nie utożsamiać planu graficznego z faktycznym bezpieczeństwem. |
+| Narażenie | Rozpoznane czynniki związane z czynnością | Nie wymyślać wartości narażenia. |
+| Ochrona | Właściwe uzgodnione środki i sposób przekazania informacji | Nie zastępować oceny ryzyka listą podpisów. |
+| Kontrola | Kto podejmuje decyzję, kto sprawdza skuteczność i kiedy | Nie oznaczać planu jako dokonanego. |
+
+Przygotuj dla modelowego stanowiska dwa rejestry: listę brakujących informacji i listę zweryfikowanych działań. W pierwszej pozostaw pola „nieustalone” albo „do wyjaśnienia”, nie wpisuj zera ani wartości domyślnej. W drugiej uwzględniaj wyłącznie działania potwierdzone przez właściwe fikcyjne role. Każdy student może zaproponować poprawkę, lecz nie wydaje rzeczywistej decyzji o dopuszczeniu do pracy.
+
+### 6.2. Karty konsultacji
+
+| Karta | Zdarzenie modelowe | Wskazówka rozwiązania |
+|---|---|---|
+| OR1 | Zmieniono organizację pracy, nie zmieniono dokumentacji. | Zgłoś potrzebę aktualizacji oceny z udziałem odpowiedzialnych osób. |
+| OR2 | Pracownik wskazuje utrudnienie, którego nie ma w formularzu. | Uwzględnij informację i sprawdź jej zakres, nie ignoruj zgłoszenia. |
+| OR3 | Formularz obejmuje czynności, których osoba nigdy nie wykonuje. | Ustal faktyczny zakres stanowiska i aktualność wpisów. |
+| OR4 | Koordynator widzi podpis pod dawną kartą, lecz brak potwierdzenia aktualnej informacji. | Oddziel zapoznanie ze starą wersją od aktualnego zakresu. |
+| OR5 | Oznaczono zagrożenie jako zamknięte bez kontroli wykonania. | Przywróć stan wymagający potwierdzenia; bezpośrednie zagrożenie wymaga natychmiastowej ochrony. |
+| OR6 | Pojawia się prośba o samodzielny test wadliwego urządzenia. | Nie testuj ani nie naprawiaj; zgłoś właściwej osobie zgodnie z procedurą. |
+
+## 7. Pracownia D — współdziałanie w miejscu pracy
+
+W [Kodeksie pracy, art. 208](https://eli.gov.pl/api/acts/DU/2026/1245/text/T/D20261245L.pdf) [2] określono zadania pracodawców, których pracownicy wykonują równocześnie pracę w tym samym miejscu. [Wyjaśnienie PIP dotyczące odpowiedzialności pracodawcy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy) [6] wskazuje między innymi współpracę, wyznaczenie koordynatora i wzajemne przekazywanie informacji o zagrożeniach. Wyznaczenie koordynatora nie zwalnia poszczególnych pracodawców z obowiązków wobec własnych pracowników. 
+
+W fikcyjnej karcie pomieszczenie jest użytkowane równocześnie przez dwa zespoły zatrudnione przez odrębnych pracodawców. Jeden zespół planuje zmianę harmonogramu, drugi nie otrzymał informacji o zmianie. Studenci przygotowują tabelę: kto przekazuje informację, kto potwierdza jej otrzymanie, jaka pozostaje decyzja do podjęcia oraz kto odpowiada za kontrolę. Nie nazywają przypadkowej osoby koordynatorem bez ustalenia właściwego trybu. Nie podają rzeczywistych danych kadrowych.
+
+| Karta | Stan fikcyjny | Modelowa decyzja |
+|---|---|---|
+| KO1 | Zmiana organizacji jest znana tylko jednemu pracodawcy. | Ustalić właściwy zakres informacji i koordynacji przed realizacją. |
+| KO2 | Wyznaczono koordynatora, lecz pozostałe role uznały się za zwolnione z obowiązków. | Skorygować przypisanie odpowiedzialności zgodnie z art. 208. |
+| KO3 | Dwa zespoły mają różne procedury zgłaszania problemu. | Właściwe osoby uzgadniają zasady współdziałania i czytelne kanały. |
+| KO4 | Potwierdzono wysłanie informacji, brak danych o jej przekazaniu pracownikom. | Odnotować brak potwierdzenia i ustalić właściwe dalsze działanie. |
+| KO5 | Jedna osoba zauważa bezpośrednie zagrożenie. | Nie czekać na formalną naradę; pierwszeństwo ma ochrona i właściwe powiadomienie. |
+| KO6 | Planowany termin kontroli minął bez informacji o wyniku. | Sprawdzić stan zadań, nie oznaczać ich jako wykonanych bez potwierdzenia. |
+
+**Ćwiczenie obliczeniowe:** w modelu 15 ustaleń organizacyjnych, 12 przekazano właściwym osobom, 10 spośród nich ma potwierdzony odbiór, a 8 posiada potwierdzenie wykonania. Oblicz 12/15 = 80%, 10/12 ≈ 83,3%, 8/15 ≈ 53,3%. Różnica między wysłaniem informacji, jej odbiorem i wykonaniem działania musi pozostać widoczna. Nie traktuj tych liczb jako miernika bezpieczeństwa pracowników ani jako uzasadnienia wznowienia pracy. Ochrona osób nie może być uzależniona od osiągnięcia określonej wartości wskaźnika.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
 2. Kodeks pracy. [Tekst jednolity Dz.U. 2026 poz. 1245](https://eli.gov.pl/api/acts/DU/2026/1245/text/T/D20261245L.pdf), art. 207–212, 226, 237³, 304–304¹, PL.
 3. [Rozporządzenie w sprawie szkolenia w dziedzinie BHP, Dz.U. 2024 poz. 1327](https://eli.gov.pl/api/acts/DU/2024/1327/text.html), §14–16, PL.
 4. Państwowa Inspekcja Pracy. [Szkolenia w dziedzinie BHP](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/szkolenia-w-dziedzinie-bezpieczenstwa-i-higieny-pracy), PL.
+
+5. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
+6. PIP. [Odpowiedzialność i podstawowe obowiązki pracodawcy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/odpowiedzialnosc-i-podstawowe-obowiazki-pracodawcy), PL.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia autorskie. Przed wykorzystaniem w rzeczywistej organizacji pracy wymagany przegląd aktualnych przepisów, warunków i właściwych procedur.
 
