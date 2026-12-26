@@ -195,7 +195,7 @@
 - **Moduł 75:** Tradycyjna medycyna chińska
   - [75.1. Granice zastosowania, ocena dowodów i bezpieczeństwo praktyki](75_1_tradycyjna_medycyna_chinska.md) — szkic rozbudowany do recenzji · [6 pytań GIFT](question-bank/75_1.gift).
 - **Moduł 76:** Ajurweda i tradycyjna medycyna indyjska
-  - [76.1. Interpretacja, dowody i bezpieczna praktyka](76_1_ajurweda_i_tradycyjna_medycyna_indyjska.md) — szkic do recenzji.
+  - [76.1. Interpretacja, dowody i bezpieczna praktyka](76_1_ajurweda_i_tradycyjna_medycyna_indyjska.md) — szkic do recenzji. [GIFT](question-bank/76_1.gift), rozbudowa 2505 słów treści.
 - **Moduł 77:** Tradycyjna medycyna europejska i słowiańska
   - [77.1. Tradycyjna medycyna europejska i słowiańska – dokumentowanie dziedzictwa i ocena bezpieczeństwa](77_1_tradycyjna_medycyna_europejska_i_slowianska.md) – opracowanie praktyczne do recenzji.
 - **Moduł 78:** Pozostałe tradycyjne systemy medyczne świata

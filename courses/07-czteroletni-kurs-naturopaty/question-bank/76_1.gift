@@ -1,0 +1,35 @@
+::NAT_76_1_01::Zbadano 193 z 230 wybranych produktów. Ile pozostało niezbadanych? {
+=37.#230 minus 193.
+~0.#Nie wszystkie otrzymano.
+~193.#To liczba zbadana.
+}
+
+::NAT_76_1_02::W 20,7% zbadanych produktów wykryto metale. Co to oznacza? {
+=Odsetek w badanej próbce produktów, nie odsetek zatruć.#Rozróżniamy analit i wynik kliniczny.
+~Odsetek wszystkich polskich użytkowników z zatruciem.#Nie badano tej populacji.
+~Aktualny odsetek wszystkich produktów świata.#Badanie obejmuje określoną próbkę i okres.
+}
+
+::NAT_76_1_03::Dokument A podaje 2 mg/kg, dokument B 2 µg/g dla tego samego analitu. Co można potwierdzić? {
+=Równoważność jednostek stężenia masowego.#Nie jest to dowód bezpieczeństwa produktu.
+~Bezpieczną dawkę stosowania.#Brakuje oceny toksykologicznej.
+~Różnicę tysiąckrotną stężeń.#Jednostki są równoważne.
+}
+
+::NAT_76_1_04::Czy powiadomienie GIS o suplementach stanowi dowód skuteczności klinicznej? {
+=Nie, są to odrębne kwestie.#Powiadomienie nie jest badaniem skuteczności.
+~Tak, każda notyfikacja zastępuje badanie.#Nieprawda.
+~Tak, jeśli produkt ma tradycyjną nazwę.#Nazwa nie wystarcza do oceny.
+}
+
+::NAT_76_1_05::Karta historycznej publikacji obejmuje anatomię w sanskrycie. Jak jej użyć? {
+=Analizować w kontekście historycznym, zaznaczając ograniczenia językowe.#Nie wykorzystujemy źródła jako instrukcji klinicznej.
+~Stawiać rozpoznania z ilustracji.#Nie jest to zwalidowana metoda.
+~Automatycznie uznać każdą tezę za potwierdzoną.#Potrzebna jest odrębna ocena.
+}
+
+::NAT_76_1_06::Nazwa preparatu jest zgodna z wpisem, ale producent i partia się różnią. Co zrobić? {
+=Odnotować rozbieżności, nie potwierdzać równoważności.#Identyfikacja partii i podmiotu jest ważna.
+~Uznać preparaty za identyczne.#Nazwa nie wystarcza.
+~Sprawdzić działanie przez samodzielne zastosowanie.#Niebezpieczne i nieuprawnione.
+}
