@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" width="960" height="620" role="img" aria-labelledby="title desc">
+<title id="title">Trzy opcje, trzy scenariusze i minima</title>
+<desc id="desc">Macierz fikcyjnych ocen organizacyjnych. X: 6, 7, 4, minimum 4. Y: 5, 2, 4, minimum 2. Z: 5, 5, 6, minimum 5. X dominuje Y; X i Z nie dominują się wzajemnie; reguła maximin wybiera Z. Wynik nie wskazuje rzeczywistego scenariusza.</desc>
+<rect width="960" height="620" rx="18" fill="#f3f6fa"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#152b44">
+<text x="44" y="58" font-size="30" font-weight="700">Jedna tabela, dwie reguły decyzji</text>
+<text x="44" y="91" font-size="18">Model fikcyjnej redakcji · punkty użyteczności organizacyjnej</text>
+<rect x="44" y="120" width="872" height="312" rx="16" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<rect x="44" y="120" width="872" height="55" rx="16" fill="#183c62"/>
+<path d="M44 160H916V175H44Z" fill="#183c62"/>
+<g font-size="17" font-weight="700" fill="#ffffff">
+<text x="64" y="155">Opcja</text><text x="335" y="155" text-anchor="middle">S1: ekran</text><text x="493" y="155" text-anchor="middle">S2: papier</text><text x="668" y="155" text-anchor="middle">S3: odroczenie</text><text x="843" y="155" text-anchor="middle">Minimum</text>
+</g>
+<g stroke="#c3cfdb" stroke-width="1.5">
+<path d="M44 260H916M44 345H916M258 175V432M414 175V432M572 175V432M762 175V432"/>
+</g>
+<g fill="#e1eff8"><rect x="278" y="191" width="114" height="52" rx="11"/><rect x="435" y="191" width="115" height="52" rx="11"/></g>
+<rect x="602" y="363" width="133" height="52" rx="11" fill="#e2f0e2"/>
+<rect x="780" y="363" width="124" height="52" rx="11" fill="#e2f0e2" stroke="#285b36" stroke-width="2.5"/>
+<g font-size="18" font-weight="700">
+<text x="64" y="224">X: tekst + diagram</text>
+<text x="64" y="309">Y: prezentacja</text>
+<text x="64" y="394">Z: samodzielna</text>
+</g>
+<g font-size="28" font-weight="700" text-anchor="middle">
+<text x="335" y="225">6</text><text x="493" y="225">7</text><text x="668" y="225">4</text><text x="843" y="225">4</text>
+<text x="335" y="310">5</text><text x="493" y="310">2</text><text x="668" y="310">4</text><text x="843" y="310">2</text>
+<text x="335" y="395">5</text><text x="493" y="395">5</text><text x="668" y="395">6</text><text x="843" y="395">5</text>
+</g>
+<rect x="44" y="452" width="430" height="92" rx="14" fill="#e1eff8" stroke="#2f587e" stroke-width="2"/>
+<rect x="486" y="452" width="430" height="92" rx="14" fill="#e2f0e2" stroke="#285b36" stroke-width="2"/>
+<text x="64" y="479" font-size="18" font-weight="700">Dominacja: X wobec Y</text>
+<text x="64" y="507" font-size="16">6 &gt; 5 · 7 &gt; 2 · 4 = 4</text>
+<text x="64" y="530" font-size="16">X i Z: brak wzajemnej dominacji</text>
+<text x="506" y="479" font-size="18" font-weight="700">Maximin: Z</text>
+<text x="506" y="507" font-size="16">Minima: X=4, Y=2, Z=5</text>
+<text x="506" y="530" font-size="16">Najwyższe minimum nie dowodzi stanu.</text>
+<text x="44" y="580" font-size="16" font-weight="700">Granica: wyniki dotyczą przyjętych scenariuszy i reguły wyboru.</text>
+<text x="44" y="603" font-size="15">Autorska ilustracja dydaktyczna · rzeczywiste przekonania nie są punktowane.</text>
+</g>
+</svg>

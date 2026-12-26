@@ -126,3 +126,81 @@ flowchart TD
 Zweryfikowano publiczne opisy i adresy 25.12.2026 bez odtwarzania filmu i bez kopiowania nagrań. Relacje o tym samym liście nie stanowią niezależnych źródeł argumentu Pascala. Model matematyczny z sekcji 4 jest autorską ilustracją skończoną, nie pragmatyczną metodą rozstrzygania istnienia Boga.
 
 **Podsumowanie:** można poważnie analizować konsekwencje wyborów, jednocześnie zachowując intelektualną uczciwość wobec nierozstrzygniętego twierdzenia. Najważniejsza umiejętność tej lekcji to zauważenie, kiedy rachunek dotyczy działania, a kiedy potrzebne są inne racje dotyczące rzeczywistości.
+
+
+## 10. 🧭 Pracownia rozszerzona: dominacja opcji, wartość najgorszego przypadku i decyzja
+
+Wcześniejszy model wyznaczał średnie ważone dla dwóch działań. Teraz rozpatrzymy niezależny problem: co można wywnioskować, jeśli nie ma podstaw przypisania wag stanom świata? Nie trzeba wtedy automatycznie przyjmować równych wag. Można niekiedy porównać opcje po każdym stanie osobno, a w innych sytuacjach uczciwie przyznać, że różne przyjęte reguły prowadzą do odmiennych wyborów. Jest to współczesna technika analizy decyzji stosowana w neutralnym przykładzie organizacyjnym, nie rekonstrukcja całego historycznego argumentu Pascala. Nie organizujemy zakładów, nie używamy pieniędzy, nagród, stawek, gier losowych ani rachunków służących hazardowi. Żadna z liczb nie ocenia przekonań religijnych.
+
+W matematycznej analizie decyzji opcja X dominuje w słabym sensie opcję Y, kiedy nie jest od niej gorsza w żadnym rozpatrywanym stanie i jest lepsza w co najmniej jednym. Terminologia bywa niejednolita; taką definicję przyjmujemy jawnie w tym ćwiczeniu. Dominacja nie ustala rzeczywistego stanu świata. Jeśli decyzja dotyczy celu pożądanego w przyjętym modelu, dominująca opcja może mieć rację praktyczną niezależnie od przypisywania stanom wag. Wymaga to jednak kompletności porównywanych stanów i uwzględnienia istotnych kosztów, warunków oraz celów. Gdy na przykład jedna opcja wymaga zasobów niedostępnych dla uczestników, nie należy ją traktować jako rzeczywistej możliwości tylko dlatego, że dobrze wypada w tabeli.
+
+Inna reguła, maximin, wybiera opcję z najwyżej ocenionym najgorszym skutkiem. Może być uzasadniona w pewnym kontekście organizacyjnym, gdy najważniejsze jest zapewnienie minimalnego poziomu realizacji celu w każdym scenariuszu. Nie jest jednak obowiązującą zawsze regułą rozumu. Uczestnik powinien potrafić nazwać przyjęty cel i wskazać, jakie następstwa pominięto. Nie wykorzystujemy tej reguły do wartościowania religii lub nakłaniania kogokolwiek do praktyki. Oficjalne nauczanie katolickie o akcie wiary przedstawia jego odrębny zakres, w tym wolność odpowiedzi (KKK 160). Nie staje się ono algorytmem organizacyjnym.
+
+### 10.1. 📋 Przykład rozwiązany: trzy wersje materiału edukacyjnego
+
+Fikcyjna redakcja książeczki o filozofii przygotowuje ilustracje do seminarium. W scenariuszu S1 dostępna będzie sala z ekranem, w S2 jedynie miejsce do pracy papierowej, w S3 spotkanie zostanie odroczone. Trzy działania X, Y, Z obejmują odpowiednio uniwersalny tekst z opisem diagramu; prezentację ekranową bez papierowej alternatywy; dostępny tekst z krótką wersją samodzielną. Wszystkie są dopuszczalne w fikcyjnym modelu, jednak różnią się przyjętą oceną użyteczności organizacyjnej. Liczby są wyłącznie autorskimi punktami preferencji dla tych fikcyjnych materiałów.
+
+| Opcja | S1: ekran | S2: papier | S3: odroczenie | Minimum |
+|---|---:|---:|---:|---:|
+| X: tekst z diagramem | 6 | 7 | 4 | 4 |
+| Y: prezentacja bez alternatywy | 5 | 2 | 4 | 2 |
+| Z: wersja samodzielna | 5 | 5 | 6 | 5 |
+
+Zestaw najpierw X z Y. W S1 X ma większą użyteczność (6 wobec 5), w S2 podobnie (7 wobec 2), w S3 obie opcje mają 4. W granicach tej tabeli X słabo dominuje Y. Nie można z niej wywnioskować, że S1, S2 albo S3 jest bardziej prawdopodobne. Nie można też przypisać X podobnej przewagi w rzeczywistych sytuacjach, których nie opisano w modelu.
+
+Zestaw X z Z. X wypada lepiej w S1 i S2, ale Z w S3. Nie ma dominacji żadnej z nich między sobą. Jeżeli przyjmiesz regułę maximin, wybierzesz Z, ponieważ jej minimum 5 jest większe od minimum X równego 4. Nie oznacza to, że Z jest najlepsza w każdym stanie. Gdyby celem była jakość podczas spotkania w sali z ekranem, X miałaby lepszy wynik w tym konkretnym scenariuszu. Wybór reguły maximin jest dodatkowym założeniem o preferencjach, nie dowodem, że spotkanie zostanie odroczone.
+
+Recenzent otrzymuje następnie nową kartę faktyczną: powstał czwarty możliwy stan S4, w którym materiały mogą zostać wydane dopiero po uzyskaniu niezależnego potwierdzenia źródeł. Autor porównania nie podał żadnej oceny żadnej opcji dla S4. Należy zaznaczyć tę lukę. Nie dodajemy S4 z takimi samymi ocenami jak S1, ponieważ nie ma do tego przesłanki. Wniosek o dominacji X nad Y nadal obowiązuje w modelu trzech opisanych stanów; nie wykazaliśmy dominacji w nowym szerszym modelu. Jest to zmiana zakresu wniosku, a nie mechaniczna utrata wcześniejszej wiedzy.
+
+[Autorska infografika statyczna SVG](pascal-decyzja-macierz.svg) przedstawia trzy wiersze z punktami oraz minima, porównanie X z Y i brak dominacji X wobec Z. Nie jest animacją. Pełna alternatywa tekstowa to powyższa tabela i kolejne akapity.
+
+```mermaid
+flowchart TD
+ A["Ustal wykonalne opcje i stany"] --> B["Porównaj każdy stan osobno"]
+ B --> C{"Czy X dominuje Y?"}
+ C -->|Tak| D["Oznacz dominację w obecnym modelu"]
+ C -->|Nie| E["Nazwij przyjętą regułę porównania"]
+ E --> F["Porównaj minima, jeżeli przyjęto maximin"]
+ D --> G["Sprawdź brakujące stany"]
+ F --> G
+ G --> H["Ogranicz wniosek do modelu, nie do prawdy metafizycznej"]
+```
+
+**Tekst alternatywny:** sprawdź wykonalność opcji i porównaj je w każdym stanie. Jeżeli dominacja nie zachodzi, nazwij regułę wyboru, np. maximin. Sprawdź brakujące stany i ogranicz wniosek do modelu.
+
+### 10.2. 📝 Praktyka własna
+
+A. W fikcyjnym modelu przygotowania tekstu dla biblioteki wariant P ma oceny 3, 5, 5, a Q 2, 5, 4 w trzech możliwych scenariuszach. Czy P dominuje Q? Wyjaśnij każdy stan i wskaż, czego nie wiemy o rzeczywistym scenariuszu.
+
+B. Wariant R ma oceny 8, 2, 2, a T 4, 4, 4. Czy którakolwiek opcja dominuje? Którą wskazuje reguła maximin? Podaj odrębny cel, dla którego można by rozważyć R bez udawania, że wiemy, który scenariusz nastąpi.
+
+C. Wariant U uzyskał oceny 6, 6, 6, a V 5, 4, 5. Później ujawniono, że U nie można zrealizować z powodu braku odpowiedniego formatu dostępności. Czy wcześniejsza dominacja U dowodzi, że U pozostaje realnym wyborem? Rozdziel tabelę preferencji od dostępności działania.
+
+D. Autor fikcyjnego streszczenia twierdzi, że skoro X dominuje Y w tabeli organizacyjnej, to dowiedziono prawdziwości rozważanego przez Pascala twierdzenia metafizycznego. Zredaguj odpowiedź z rozróżnieniem racji działania i prawdy. Nie oceniaj światopoglądu autora.
+
+**Klucz:** A: P nie jest gorsza w żadnym stanie i jest lepsza w pierwszym i trzecim, czyli dominuje Q w przyjętym sensie. Nie wiemy, który stan zajdzie. B: brak dominacji; maximin wskazuje T (minimum 4 wobec 2). R można rozważyć przy celu związanym konkretnie z pierwszym scenariuszem, jednak trzeba uzasadnić jego znaczenie. C: tabela nie ustanawia dostępności; wniosek dotyczył zakładanych możliwości, a wykonalność wymaga odmiennego sprawdzenia. D: dominacja jest warunkowym porównaniem konsekwencji fikcyjnych opcji, nie uzasadnieniem prawdziwości tezy metafizycznej.
+
+Rubryka: 12 pkt, po 3 pkt za każde zadanie (porównanie, uzasadnienie, granica wniosku). Cel samokontroli 10/12. Nie ocenia się osobistych przekonań, nie zmienia się zasad zaliczenia.
+
+### 10.3. 🎨 Storyboard interaktywnej infografiki H5P — specyfikacja, NIE operacyjny pakiet
+
+Sekcja 04 nie zawiera zweryfikowanego zgodnego pakietu ani manifestu bibliotek H5P. Nie kopiujemy pakietu z innej sekcji, nie deklarujemy animacji działającej w Moodle. Poniżej kompletny scenariusz dla przyszłej realizacji (proponowany typ Course Presentation z pięcioma ekranami i stopniowym odsłanianiem treści pod kontrolą użytkownika, wyłącznie jeśli zgodne biblioteki zostaną ustalone). Każdy ekran ma wyraźny nagłówek, prostą treść, kontrastowe etykiety, tekstowy status niezależny od koloru, dostępny przycisk Dalej/Wstecz oraz możliwość opuszczenia animacji. Nie ma limitu czasu, dźwięku, muzyki, migotania ani samoczynnego przesuwania. Wersja statyczna SVG powyżej jest autorska; poniższy storyboard opisuje plan animacji, której nie zaimplementowano.
+
+| Ekran i działanie użytkownika | Ujawnienie / planowana animacja | Feedback i wersja dostępna |
+|---|---|---|
+| 1. Wybierz kategorię „stany” zamiast „opcje” | Pojawiają się nagłówki S1, S2, S3 nad trzema kolumnami | „Stany to scenariusze; X/Y/Z to działania”. Błędne kliknięcie: „Sprawdź różnicę między tym, co wybierasz, a tym, co może się wydarzyć”. |
+| 2. Wybierz zestaw „Porównaj X/Y” | Po jednej akcji odsłoń kolejno trzy pary: 6>5, 7>2, 4=4 | „W żadnym stanie X nie jest gorsza”. Wszystkie pary opisane znakami i tekstem, nie tylko kolorem. |
+| 3. Wybierz „brak dominacji” dla X/Z | Odsłoń strzałki przewagi X w S1/S2, Z w S3 | „Nie ma opcji lepszej w każdym stanie”. Przy błędzie: przypomnij S3. |
+| 4. Wskaż minima X/Y/Z | Odsłoń w kolejności 4, 2, 5 oraz obramowanie Z | „Maximin wybiera Z; to dodatkowa reguła, nie dowód S3”. Przy błędzie: ponownie pokaż cały wiersz. |
+| 5. Dodaj S4 przyciskiem „nowa informacja” | Odsłoń pustą czwartą kolumnę z trzema znacznikami ? | „Rozszerzony model wymaga danych; poprzedni wniosek dotyczył S1–S3”. Pytanie końcowe: czy tabela dowodzi twierdzenia metafizycznego? Nie. |
+
+Przyciski przedstawiają neutralne czynności analizy, nie wybory wiary. Pięć głównych działań plus jedno końcowe pytanie (łącznie 6 interakcji), maksymalnie 5 pkt — ostatni ekran łączy dodanie S4 z ocenianym pytaniem; cel samokontroli 4/5. Kolejność ekranów zachowujemy, użytkownik może cofnąć i ponowić próbę, a odsłanianie nie może ukrywać informacji przed czytnikiem. Papierowa alternatywa: przejrzeć po kolei pięć wierszy storyboardu, zakrywając kolumnę feedbacku i odczytując odpowiednie pary z tabeli. Przed ewentualną realizacją trzeba zweryfikować manifest i kompatybilność bibliotek, 5 działań, komentarze, wynik i możliwość resetu, klawiaturę, czytnik, kontrast, tryb ograniczonego ruchu i zawijanie treści na urządzeniach mobilnych. Brak importu i testu Moodle.
+
+### 10.4. 🌍 Materiały uzupełniające
+
+- [Inductive Logic 2: Introduction to Decision Theory](https://www.youtube.com/watch?v=dULTl9LTT-0), Matt McCormick, profesor filozofii CSUS, 26.02.2021, EN, akademicki wykład o dominacji i maximin. Wybierz jedynie omówienie pojęć stosowanych w neutralnej tabeli.
+- [MIT OpenCourseWare, Decision Analysis 1: Advantages](https://ocw.mit.edu/courses/ids-333-risk-and-decision-analysis-fall-2021/resources/unit-8-decision-analysis-video-1/), Richard de Neufville, jesień 2021, EN, USA, wykład metodologiczny o decyzjach w warunkach niepewności.
+- [Why This Text Matters: Pascal's Pensées and the Human Condition](https://www.youtube.com/watch?v=sd2E88jkNIA), Russell Johnson, University of Chicago Divinity School, 18.01.2023, EN, interpretacja filozoficzna tekstów Pascala.
+- [Papież o Pascalu: geniusz, który szukał pełni prawdy](https://www.vaticannews.va/pl/papiez/news/2023-06/papiez-o-pascalu-geniusz-ktory-szukal-pelni-prawdy.html), Krzysztof Bronk, Vatican News, czerwiec 2023, PL, relacja o liście apostolskim, nie źródło formalnych reguł decyzji.
+
+Weryfikacja 26.12.2026: publiczne strony, dostępne metadane; nie odtworzono treści, nie potwierdzono napisów, języka mówionego ani licencji do kopiowania. Nie kopiujemy cudzych nagrań, muzyki czy grafiki. Wcześniejszy fragment *Myśli* i oficjalny list Franciszka pozostają źródłami wskazanymi w sekcji 9.
