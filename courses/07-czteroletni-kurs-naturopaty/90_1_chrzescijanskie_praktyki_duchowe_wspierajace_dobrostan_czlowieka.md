@@ -105,6 +105,53 @@ Zespół otrzymuje modelowy rejestr dwunastu próśb o ułatwienie dostępu do w
 Nie zmieniamy odsetka próśb wycofanych w ocenę wiary. Gdy chcemy opisać realizację wśród jedenastu niewycofanych zgłoszeń, mianownik jest inny: 6/11 ≈ 54,5%. Nie porównujemy automatycznie tych dwóch wartości z wynikami innych organizacji, które mogą mieć inną definicję prośby i realizacji. Uczestnik proponuje jedno działanie poprawiające dostępność, np. uzgodnienie formy tekstowej lub sposobu kontaktu, a nie zwiększenie nacisku. W formularzu pozostawiamy wyłącznie informacje istotne dla organizacji i nie gromadzimy danych o stanie zdrowia, religijności czy treści doświadczeń duchowych. Zaliczenie skupia się na prawidłowych obliczeniach, rozpoznaniu granic i dobrowolności; nie jest oceną zdrowotną ani teologiczną osoby.
 
 
+## 10. Pracownia VII — od opisu doświadczenia do ograniczonego wniosku
+
+Materiał [NCCIH – Meditation and Mindfulness: Effectiveness and Safety](https://www.nccih.nih.gov/health/meditation-and-mindfulness-effectiveness-and-safety) [4] wskazuje, że wyniki zależą od badanego programu, rodzaju porównania, cech uczestników i ocenianych efektów. Przeglądając opracowanie, należy rozdzielić wyniki pochodzące z badań dotyczących medytacji lub zorganizowanych programów mindfulness od twierdzeń o praktykach chrześcijańskich. Nie są to wymienne kategorie. [NCCIH – Anxiety and Complementary Health Approaches](https://www.nccih.nih.gov/health/anxiety-and-complementary-health-approaches) [7] stanowi przykład różnicowania wniosków zależnie od rodzaju grupy porównawczej. Odczytujemy go w celu nauki oceny informacji zdrowotnej, nie formułowania zaleceń dla osoby z lękiem. Nie wykonujemy żadnej praktyki na uczestnikach ani nie zachęcamy do zastępowania leczenia.
+
+W poniższej pracowni prowadzący przygotowuje sześć kart z wymyślonymi wynikami i jedno pytanie: czy wniosek wypowiedziany przez autora materiału jest uzasadniony danymi, którymi dysponuje? Student nie podaje własnych doświadczeń religijnych i nie prosimy uczestników o udział w działaniach duchowych lub psychologicznych. Przykłady nie pochodzą z rzeczywistych badań. Nie ustalamy skuteczności modlitwy, medytacji czy innych praktyk na ich podstawie.
+
+| Karta | Fikcyjna informacja | Wniosek modelowy |
+| --- | --- | --- |
+| B1 | Wynik samopoczucia opisano u osób, które dobrowolnie wybrały zajęcia, bez porównania z inną grupą | Można opisać obserwację, ale nie rozstrzyga ona efektu przyczynowego. |
+| B2 | Dwie grupy mają odmienne liczby wycofań z badania | Ocena różnicy wymaga uwzględnienia brakujących danych; nie traktować nieznanych wyników jako poprawy. |
+| B3 | Badano wyłącznie określony program psychologiczny, a reklama dotyczy praktyki religijnej | Nie uogólniać jednego programu na odmienną formę praktyki. |
+| B4 | Badanie dotyczyło zachowania podczas spotkania, autor reklamy twierdzi, że wyleczono chorobę | Zachowanie nie jest dowodem wyleczenia, a wynik nie potwierdza twierdzenia. |
+| B5 | W raporcie nie podano informacji o zdarzeniach niepożądanych | Brak informacji nie dowodzi braku szkód. |
+| B6 | Osoba zgłasza poczucie wspólnoty i chce zachować dobrowolny kontakt | Uznaj zgłoszoną preferencję, nie interpretuj jej jako wskaźnika skuteczności medycznej. |
+
+### 10.1. Rachunki na fikcyjnej karcie danych
+
+Pracownia obejmuje dwie modelowe grupy po 20 kart, z których każda opisuje wyłącznie ogólny wynik porządkowania informacji. W grupie A dostępnych jest 16 końcowych zapisów, wśród nich 10 zawiera wcześniej zdefiniowaną zmianę na umownej skali. W grupie B dostępnych jest 19, spośród nich 11 zawiera tę zmianę. Wartości nie pochodzą z żadnej praktyki duchowej ani z badania klinicznego. Są wybrane do ćwiczenia arytmetyki.
+
+| Wskaźnik | Obliczenie |
+| --- | --- |
+| Kompletność zapisów A | 16/20 = 80% |
+| Kompletność zapisów B | 19/20 = 95% |
+| Odsetek zmian wśród dostępnych zapisów A | 10/16 = 62,5% |
+| Odsetek zmian wśród dostępnych zapisów B | 11/19 ≈ 57,9% |
+| Potwierdzone zmiany wśród wszystkich kart A | 10/20 = 50% |
+| Potwierdzone zmiany wśród wszystkich kart B | 11/20 = 55% |
+
+W zależności od mianownika kierunek porównania jest inny. Liczba potwierdzonych zmian wśród wszystkich kart nie jest tym samym co odsetek zmian wśród dostępnych zapisów. Brak wyniku pozostaje brakiem, nie niepowodzeniem i nie sukcesem. Nie obliczamy tutaj szacunku skutku interwencji; potrzebne byłyby odpowiedni projekt, właściwa definicja wyniku i założenia dotyczące danych brakujących. Każdy student ma dopisać do raportu dokładną definicję mianownika i zaznaczyć, czy porównanie wymaga dodatkowych informacji. Prowadzący ocenia prawidłowość obliczeń oraz zakres wniosku, a nie światopogląd ucznia.
+
+## 11. Pracownia VIII — od obecności do uzgodnionego wsparcia
+
+W [Evangelii gaudium, nr 169–171](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html) [8] Franciszek przedstawia znaczenie cierpliwego towarzyszenia i słuchania w życiu chrześcijańskim. Odczytujemy ten tekst jako nauczanie duszpasterskie. Nie jest opisem interwencji klinicznej ani gwarancją określonej poprawy zdrowia. W fikcyjnym projekcie edukacyjnym uczestnik ma zaproponować sposób poszanowania prośby człowieka o wsparcie bez narzucania mu interpretacji przeżyć, celu praktyki lub zobowiązania do uczestnictwa.
+
+Przygotuj trzy kartoniki. Na pierwszym osoba chce otrzymać wybrany tekst źródłowy, ale nie chce rozmowy; na drugim prosi o rozmowę z kimś z własnej wspólnoty; na trzecim potrzebuje pomocy w rozwiązaniu problemu organizacyjnego niezwiązanego z religią. Dla każdej karty zapisz wyłącznie cel zgłoszony przez osobę, możliwy dostęp, zgodę na kolejny krok i informację o tym, czego nie ustalono. Nie oczekuj zmiany decyzji po przedstawieniu propozycji. W razie nieuzyskania kontaktu można odnotować brak dostępności i uzgodnić, czy osoba chce innej formy. Nie obiecujemy efektu medycznego ani nie podejmujemy własnych interpretacji nadprzyrodzonych.
+
+### 11.1. Test dostępności materiału
+
+Przygotuj na jednej stronie projekt informacji w formie prostego tekstu, odtwarzający cztery pola z H5P: wybór osoby, dostęp, bezpieczeństwo i uzgodniony kontakt. Zespół ma sprawdzić, czy informacje można odczytać bez grafiki i animacji, czy jasno wyrażono możliwość odrzucenia propozycji oraz czy tekst nie sugeruje, że udział jest konieczny do otrzymania pomocy zdrowotnej. Osoba recenzująca zaznacza miejsce wymagające korekty, nie ocenia zgłaszanych przekonań. W drugiej rundzie prowadzący daje kartę, w której preferencja osoby uległa zmianie. Student poprawia zapis i odróżnia starą propozycję od aktualnego uzgodnienia. Nie gromadzimy prawdziwych danych, nie odgrywamy rytuałów i nie mierzymy reakcji psychicznych ani fizjologicznych. Materiał pozostaje projektem do niezależnego przeglądu.
+
+
+### 11.2. Karta korekty projektu po informacji zwrotnej
+
+Zespół otrzymuje trzy fikcyjne uwagi do przygotowanej informacji. Pierwsza dotyczy sformułowania „uczestnik powinien wybrać praktykę”, które może być odczytane jako nakaz. Druga zwraca uwagę na brak tekstowego opisu grafiki. Trzecia wskazuje, że informacja o dostępności kontaktu nie została jeszcze potwierdzona. Zadaniem kursanta jest udokumentowanie trzech konkretnych poprawek. Modelowe rozwiązania: zastąp nakaz informacją o dobrowolności; dopisz opis alternatywny, który przekazuje wszystkie cztery kategorie; podaj, że dostępność wymaga ustalenia, zamiast obiecywać termin. Nie należy zmieniać treści dokumentu źródłowego ani przypisywać mu własnych ustaleń.
+
+Przed końcem pracowni każdy uczestnik sporządza krótką notatkę, która odróżnia przyjętą propozycję od wykonanej czynności oraz od niewiadomego jeszcze rezultatu. Prowadzący weryfikuje zrozumiałość zapisu na podstawie fikcyjnej karty, nie na podstawie doświadczeń osoby. Zaproponowana punktacja: po dwa punkty za poprawne rozróżnienie źródła, dobrowolności, dostępności, potwierdzenia organizacyjnego i braku nieuprawnionych twierdzeń. Przy wyniku poniżej ośmiu punktów student otrzymuje nowy scenariusz do poprawy. W razie pojawienia się propozycji zastąpienia leczenia, wymuszenia praktyki lub obietnicy uzdrowienia należy wrócić do granic zakresu niezależnie od punktacji. Zaliczenie nie jest oceną religijności, uprawnień duszpasterskich ani efektu zdrowotnego.
+
 ## Bibliografia
 
 1. Catechismus Catholicae Ecclesiae. 2697–2719. [Watykan](https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_1.html).
@@ -114,5 +161,8 @@ Nie zmieniamy odsetka próśb wycofanych w ocenę wiary. Gdy chcemy opisać real
 
 5. Katechizm Kościoła Katolickiego. [Expresiones de la oración](https://press.vatican.va/archive/catechism_sp/p4s1c3a1_sp.html), 2700–2724, ES.
 6. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, 10, EN.
+
+7. NCCIH. [Anxiety and Complementary Health Approaches](https://www.nccih.nih.gov/health/anxiety-and-complementary-health-approaches), EN, dostęp 26.12.2026.
+8. Franciszek. [Evangelii gaudium, 169–171](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20131124_evangelii-gaudium.html), 2013, PL. Publiczne źródła, odsyłacze bez reprodukcji materiału.
 
 Źródła sprawdzono 24.12.2026, KKK, Dignitatis humanae i NCCIH ponownie 26.12.2026; recenzja i Moodle pozostają otwarte.
