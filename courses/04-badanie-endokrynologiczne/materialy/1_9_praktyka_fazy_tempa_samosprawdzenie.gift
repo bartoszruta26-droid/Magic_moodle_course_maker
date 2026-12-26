@@ -1,0 +1,71 @@
+::ENDO_FORM_01_09_01_stan::S na końcu wynosi 10, na początku 3. Jaki całkowity przyrost? {
+=7#Dziesięć minus trzy.
+~10#To końcowa wielkość.
+~3#To początkowa wielkość.
+}
+
+::ENDO_FORM_01_09_02_tempo::Przyrost sześciu klocków w dwóch odcinkach. Średnie tempo? {
+=3#Sześć podzielone przez dwa.
+~6#To przyrost liczbowy.
+~12#Nie mnożymy przyrostu przez czas.
+}
+
+::ENDO_FORM_01_09_03_spadek::Tempo w kolejnych przedziałach zmienia się z 4 do 2, oba są dodatnie. Co wynika? {
+=Przyrost nadal dodatni, lecz wolniejszy#Spadek dodatniego tempa nie oznacza spadku S.
+~S zawsze maleje#Dodatni przyrost zwiększa S.
+~S jest stałe#Stały poziom wymaga zerowego przyrostu.
+}
+
+::ENDO_FORM_01_09_04_max::Najwyższy poziom papierowej wieży wypada na końcu. Czy maksimum tempa musi być wtedy? {
+=Nie#Tempo opisuje przyrost na czas, nie wysokość poziomu.
+~Tak zawsze#Są to odmienne wielkości.
+~Nie można nigdy określić maksimum#Możliwe jest porównanie dostępnych średnich temp.
+}
+
+::ENDO_FORM_01_09_05_pion::Dodano cztery do wszystkich wartości S bez zmiany t. Jakie są przyrosty? {
+=Bez zmiany#Stała skraca się w różnicy.
+~Większe o cztery#To zmiana poziomu, nie przyrostu.
+~Cztery razy większe#To byłoby mnożenie S, nie dodawanie.
+}
+
+::ENDO_FORM_01_09_06_przesuniecie::Indeksy t zwiększono o dwa, wartości S pozostają. Co z czasem maksimum? {
+=Przesunięty o dwa, tempo to samo#Długości odpowiadających okien się nie zmieniają.
+~Tempo wzrasta o dwa#Dodano stałą do osi czasu, nie do tempa.
+~Czas maksimum pozostaje bez zmiany#Indeksy przesunięto.
+}
+
+::ENDO_FORM_01_09_07_rozciagniecie::Każdy t pomnożono przez dwa, S bez zmiany. Co ze średnim tempem w odpowiadającym oknie? {
+=Maleje dwukrotnie#Przyrost ten sam, czas podwojony.
+~Rośnie dwukrotnie#Mianownik rośnie, nie licznik.
+~Pozostaje takie samo#Zmienia się długość okna.
+}
+
+::ENDO_FORM_01_09_08_os::Każde S pomnożono przez dwa, t pozostaje. Co z tempem? {
+=Podwaja się#Przyrosty mnożą się przez dwa przy tym samym czasie.
+~Maleje o połowę#To skutek rozciągnięcia czasu, nie S.
+~Bez zmiany#To skutek dodania stałej, nie mnożenia.
+}
+
+::ENDO_FORM_01_09_09_okno::Przyrosty 6 w trzech odcinkach i 4 w jednym. Które ma większe średnie tempo? {
+=Drugi, 4 wobec 2#Cztery na jeden przewyższa sześć na trzy.
+~Pierwszy, 6 wobec 4#To porównanie przyrostów.
+~Oba równe#Ilorazy są różne.
+}
+
+::ENDO_FORM_01_09_10_brak::Znane są tylko końce przedziału. Co można wyznaczyć? {
+=Średnie tempo całego przedziału#Brak wewnętrznych obserwacji nie rozstrzyga lokalnego maksimum.
+~Dokładne tempo każdej chwili#Nie określono przebiegu wewnątrz.
+~Zawsze zerowy przyrost#Końce mogą mieć różne wartości.
+}
+
+::ENDO_FORM_01_09_11_faza::Dwa modele mają taką samą kolejność S, ale różne indeksy t. Co jest prawdziwe? {
+=Zgodność faz nie dowodzi zgodności czasu#Trzeba zachować oba opisy.
+~W każdym t poziomy są identyczne#Zdarzenia mogą być przesunięte.
+~Tempo zawsze identyczne#Rozciągnięcie osi zmienia tempo.
+}
+
+::ENDO_FORM_01_09_12_koniec::Dwa modele osiągają S równe 7 w różnych chwilach. Co wynika? {
+=Ta sama wielkość końcowa, nie ten sam czas#Nie wolno odtwarzać czasu z samego poziomu.
+~Ta sama historia przyrostów#Wiele przebiegów może zakończyć się tak samo.
+~To samo maksimum tempa#Wymaga osobnych danych.
+}
