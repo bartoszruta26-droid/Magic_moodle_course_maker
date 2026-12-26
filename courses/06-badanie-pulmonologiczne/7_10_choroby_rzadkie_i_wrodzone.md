@@ -119,6 +119,35 @@ Prowadzący podaje dwa zestawy liczb dotyczących hipotetycznych sesji. W sesji 
 
 Uczestnik przygotowuje podsumowanie, w którym oddziela odczyt, działanie arytmetyczne i informację o ograniczeniach. Za rozwiązanie otrzymuje punkty wtedy, kiedy zachowuje ten podział, a nie wtedy, gdy trafnie odgadnie rzadką diagnozę. W sytuacji nagłego ciężkiego pogorszenia należy wezwać właściwą pomoc. Nie wykonujemy badań czynnościowych ani doboru wsparcia oddechowego w ramach kursu.
 
+
+## 12.1. Pracownia H — porównanie trybu przesiewowego i diagnostycznego w mukowiscydozie
+
+[Wytyczne Cystic Fibrosis Foundation dotyczące rozpoznania CF](https://www.cff.org/medical-professionals/cf-diagnosis-clinical-care-guidelines) [8] wyróżniają między innymi wynik badania przesiewowego, ocenę funkcji białka CFTR i informacje genetyczne oraz interpretację w odpowiednim kontekście. W przesiewie noworodków nie ustala się u wszystkich dzieci rozpoznania na podstawie pojedynczego wyniku przesiewowego. W niektórych sytuacjach wynik pozostaje nierozstrzygnięty, co wymaga specjalistycznej oceny i monitorowania. Odsyłacz do [wytycznych CFF dotyczących CRMS/CFSPID](https://www.cff.org/medical-professionals/cystic-fibrosis-foundation-evidence-based-guidelines-management-crms-cfspid) [9] pozwala odróżnić stan niejednoznaczny od potwierdzonego rozpoznania. Dokumenty dotyczą systemu opieki w Stanach Zjednoczonych; w Polsce właściwy jest miejscowy program i ośrodek specjalistyczny.
+
+W trzech fikcyjnych dokumentach odnotowano odpowiednio: nieprawidłowy wynik przesiewu, niejednoznaczny status po dodatkowej ocenie oraz potwierdzone rozpoznanie w dokumentacji specjalisty. Karty dotyczą różnych osób, nie kolejnych etapów u jednej osoby. Każdy student ma dokładnie przenieść status z właściwej karty i zapisać pytanie, które należy przekazać uprawnionemu zespołowi. Nie zakłada się, że niejednoznaczny status musi przejść w chorobę, ani że każdy dodatni przesiew będzie potwierdzony.
+
+| Karta | Fikcyjna informacja | Właściwe przekazanie |
+| --- | --- | --- |
+| CF1 | Przesiew oznaczono jako dodatni | Zachować opis przesiewu, nie wpisywać potwierdzonej choroby |
+| CF2 | W raporcie zakresu analizy CFTR brak opisu części wariantów | Zaznaczyć ograniczony zakres, nie klasyfikować samodzielnie |
+| CF3 | Ośrodek określił status jako niejednoznaczny | Przekazać aktualny status i plan uzgodniony przez zespół |
+| CF4 | Raport badania potu nie zawiera metody albo opisu jakości | Nie zgadywać jednostek i nie interpretować samych cyfr |
+| CF5 | Fikcyjna rodzina pyta o znaczenie wyniku dla krewnych | Zaproponować właściwą konsultację i respektować poufność |
+| CF6 | Dostępne są dwa dokumenty dotyczące różnych dat | Zachować chronologię, nie zastępować najnowszym zapisem całej historii |
+
+W przykładzie CF4 prowadzący może wykorzystać [oficjalny opis standardu badania potu](https://www.cff.org/medical-professionals/sweat-test-clinical-care-guidelines) [10] jako źródło do rozmowy o jakości. Nie podajemy procedury pobierania materiału ani progów służących do samodzielnej kwalifikacji. Jeśli uczestnik nie zna konkretnego elementu metody, poprawna odpowiedź polega na wskazaniu braku, nie na odtwarzaniu pomiaru u uczestników.
+
+## 12.2. Pracownia I — rozległość zmian w histiocytozie
+
+[Międzynarodowy konsensus dotyczący LCH u dorosłych z 2022 r.](https://ashpublications.org/blood/article-abstract/doi/10.1182/blood.2021014343/484364) [5] rozróżnia zajęcie pojedynczego układu i chorobę wieloukładową, opisuje również znaczenie oceny klinicznej, radiologicznej i histopatologicznej. W fikcyjnym raporcie A odnotowano zmiany płuc, w raporcie B także skierowanie do specjalisty w związku z możliwymi objawami spoza układu oddechowego. Student nie klasyfikuje choroby jako wieloukładowej na podstawie samego skierowania. Rozróżnia udokumentowane ustalenia, sygnalizowane możliwości i elementy nierozstrzygnięte. Samo narażenie na dym nie potwierdza konkretnego rozpoznania.
+
+Na karcie przekazania zapisz datę, rodzaj opisu, zasięg faktycznie opisanych zmian, istniejący wniosek specjalisty oraz ewentualne pytanie o dalszą ocenę. Jeśli brak raportu koordynującego dane, pozostaw status nieustalony. Nie zlecamy biopsji, nie odtwarzamy obrazowania i nie kwalifikujemy do terapii. Dwie grupy porównują karty: tę, w której zapisano jedynie możliwość zajęcia innego narządu, oraz tę, w której właściwy specjalista udokumentował takie zajęcie. Wykazanie różnicy między tymi zdaniami jest celem ćwiczenia. Student otrzymuje 0–2 punkty za wierność źródłu, poprawną chronologię, respektowanie granic i zachowanie pilności w razie zgłoszenia zagrożenia. Modelowe zaliczenie wymaga 6/8 bez błędu krytycznego. Nie jest ono potwierdzeniem zdolności do klinicznego rozpoznania chorób rzadkich.
+
+
+### 12.3. Kontrola jakości przekazania
+
+W obu pracowniach recenzent wskazuje jeden zapis, który został przytoczony wiernie, i jeden wniosek wymagający dodatkowej oceny. Jeżeli nie ma podstawy do potwierdzenia ani wykluczenia określonej choroby, zachowujemy tę informację również w krótkim streszczeniu. Zwięzła notatka nie powinna usuwać słów wskazujących na niepewność, takich jak „podejrzenie” lub „do oceny”.
+
 ## 13. Źródła
 
 1. Sandhaus RA i wsp. The Diagnosis and Management of Alpha-1 Antitrypsin Deficiency in the Adult. Chronic Obstr Pulm Dis. 2016. [Wytyczne](https://journal.copdfoundation.org/jcopdf/id/1115/The-Diagnosis-and-Management-of-Alpha-1-Antitrypsin-Deficiency-in-the-Adult).
@@ -131,3 +160,7 @@ Uczestnik przygotowuje podsumowanie, w którym oddziela odczyt, działanie arytm
 Ponowna weryfikacja 26.12.2026: wytyczne ERS/ATS 2025 [2] i ATS/JRS dotyczące LAM [3,4]. Zasoby przywołano jako odsyłacze, nie potwierdzono licencji na reprodukcję.
 
 7. Miravitlles M, Dirksen A, Ferrarotti I, et al. European Respiratory Society statement: diagnosis and treatment of pulmonary disease in α1-antitrypsin deficiency. Eur Respir J. 2017;50(5):1700610. [doi:10.1183/13993003.00610-2017](https://doi.org/10.1183/13993003.00610-2017). EN; odczyt 26.12.2026. GeneReviews [6] – ponowna weryfikacja 26.12.2026, zakres oceny i monitorowania.
+
+8. Cystic Fibrosis Foundation. [CF Diagnosis Clinical Care Guidelines](https://www.cff.org/medical-professionals/cf-diagnosis-clinical-care-guidelines), EN, dostęp 26.12.2026.
+9. Cystic Fibrosis Foundation. [Evidence-based Guidelines for the Management of CRMS/CFSPID](https://www.cff.org/medical-professionals/cystic-fibrosis-foundation-evidence-based-guidelines-management-crms-cfspid), EN, dostęp 26.12.2026.
+10. Cystic Fibrosis Foundation. [Sweat Test Clinical Care Guidelines](https://www.cff.org/medical-professionals/sweat-test-clinical-care-guidelines), EN, dostęp 26.12.2026. Konsensus LCH [5] ponownie zweryfikowano 26.12.2026.
