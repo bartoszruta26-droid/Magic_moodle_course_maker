@@ -200,6 +200,164 @@ Przeprowadź audyt fikcyjnego dokumentu zagranicznego w trzech krokach. Najpierw
 
 Do rzeczywistych spraw stosuj aktualne źródła odpowiednich organów. Nie przesądzaj, czy zawód naturopaty lub inna profesja jest regulowana w określonym kraju na podstawie samego tłumaczenia nazwy. To ćwiczenie nie zastępuje indywidualnej oceny prawnej, nie stanowi uznania kwalifikacji ani nie upoważnia do wykonywania czynności leczniczych.
 
+
+
+### 4.12. 🧭 Warunek przystąpienia, dowód umiejętności i decyzja potwierdzająca — nie trzy nazwy jednego zdarzenia
+
+**Cel:** uczestnik potrafi odróżnić warunki udziału w fikcyjnej walidacji od kryteriów oceny efektów uczenia się, zaplanować sposób uporządkowania dowodów pochodzących z różnych etapów nauki oraz rozpoznać, kiedy przeniesienie wcześniejszego dowodu wymaga sprawdzenia jego związku z aktualnym wymaganiem. Uczy się wyjaśniać, że dostęp do oceny, wykazanie konkretnej umiejętności oraz formalne potwierdzenie kwalifikacji odpowiadają na różne pytania. Nie wyprowadza z jednego z nich automatycznego wniosku o pozostałych.
+
+**Organizacja:** 100–120 minut. Papierowe karty, tabela kryteriów fikcyjnego archiwum, ołówek i ewentualnie kalkulator. Wszystkie nazwy kwalifikacji, instytucje, kody, warunki i osoby w przykładach są zmyślone. Zadanie nie dotyczy rzeczywistych osób, uprawnień, certyfikacji zawodów regulowanych, wykonywania świadczeń ani rozpoznawania bądź leczenia. Nie sprawdzamy danych osobowych w rejestrach i nie tworzymy dyplomu, dokumentu uprawnienia ani wzoru urzędowego. Nie rozstrzygamy aktualnego stanu prawnego konkretnej sprawy. Uczymy się wyłącznie czytać i analizować edukacyjne opisy wymagań.
+
+#### 🧠 I. Teoria: jedna ścieżka edukacyjna może mieć wiele odrębnych etapów
+
+Uczenie się można opisać na podstawie tego, co uczestnik rzeczywiście wie, rozumie i potrafi wykonać. Droga, na której zdobył wiedzę, może mieć różny przebieg: zajęcia uporządkowane w program, samodzielna nauka lub doświadczenie w pracy nad zadaniem. Cedefop w europejskich wytycznych dotyczących walidacji uczenia się pozaformalnego i nieformalnego podkreśla znaczenie identyfikowania, dokumentowania, oceny i certyfikacji efektów. Polskie materiały Instytutu Badań Edukacyjnych – PIB opisują między innymi dopasowanie metod walidacji do efektów uczenia się oraz możliwość wykorzystania analizy dowodów i deklaracji. Są to materiały metodyczne. Nie zastępują określenia wymagań właściwych dla konkretnej kwalifikacji ani nie nadają nikomu formalnego statusu.
+
+Warunek przystąpienia odpowiada na pytanie o to, co musi nastąpić przed udziałem w określonym działaniu edukacyjnym. Może na przykład dotyczyć zgłoszenia, przyjęcia zasad warsztatu lub przedstawienia informacji w określonym zakresie. W naszym fikcyjnym archiwum wymaganiem organizacyjnym jest otrzymanie karty uczestnika. Spełnienie tego warunku nie dowodzi jednak, że uczestnik opanował sposób redagowania katalogu. Zadziałało tylko jako przesłanka organizacyjnego rozpoczęcia zadania.
+
+Kryterium weryfikacji efektu uczenia się jest czymś innym. Ma wskazywać, po czym można rozpoznać osiągnięcie określonego rezultatu edukacyjnego. Jeżeli umiejętność dotyczy odróżnienia dokumentu źródłowego od jego kopii, to sam wpis na listę uczestników nie jest dowodem tej umiejętności. Można żądać wykonania przykładu pokazującego właściwe rozróżnienie lub przedstawić wcześniejszy dowód, jeśli opis metody oceny rzeczywiście na to pozwala. Nie wybieramy metody na podstawie wygody autora karty, lecz zgodnie z jej celem.
+
+Trzecią kategorią jest formalny rezultat całego procesu. W fikcyjnym modelu polega on na wydaniu przez organizatora informacji o ukończeniu warsztatu na podstawie zatwierdzonych kryteriów. Projektowana karta, obserwacja, ocena i wydanie informacji o wyniku nie są tym samym. Dokument może być wpisem o przyjęciu zgłoszenia, podsumowaniem oceny jednego zadania lub potwierdzeniem określonego rezultatu edukacyjnego. Jego nazwę i zakres należy odczytać z treści, nie z wyglądu.
+
+| Pytanie | Rodzaj informacji | Czego nie należy z niej wyprowadzać |
+|---|---|---|
+| Czy spełniono określony warunek organizacyjny? | przyjęcie zgłoszenia lub przygotowanie wymaganej karty | potwierdzenia wszystkich umiejętności |
+| Co wykazano w zadaniu? | efekt uczenia się i konkretny dowód | automatycznego spełnienia innych kryteriów |
+| Kto podjął decyzję i czego ona dotyczy? | formalny rezultat opisany w dokumencie | nadania szerszych uprawnień |
+| Czy poprzedni dowód odpowiada obecnemu kryterium? | zgodność zakresu, wersji i sposobu oceny | automatycznego uznania na podstawie podobnej nazwy |
+
+Dzięki temu łatwiej uniknąć dwóch przeciwnych błędów. Pierwszy polega na uznaniu, że ktoś potwierdził umiejętność, bo został zakwalifikowany do udziału. Drugi polega na przypisaniu braku umiejętności osobie, która nie przystąpiła do oceny z powodu przeszkody organizacyjnej. Stwierdzenie „nie oceniono” jest inne niż stwierdzenie „oceniono negatywnie”. W obu sytuacjach należy zachować fakty, nie przypisywać człowiekowi cech, których nie ustalono.
+
+#### 📁 II. Warsztat A — trzy karty, trzy funkcje
+
+Fikcyjna pracownia „Biblioteka Illustrationum” organizuje warsztat redagowania katalogu. Przygotowano trzy karty:
+
+- Karta A: uczestnik przekazał zgłoszenie oraz otrzymał umowny identyfikator miejsca na zajęciach.
+- Karta B: uczestnik prawidłowo wskazał dokument źródłowy w jednym papierowym przykładzie; prowadzący zanotował kryterium E1.
+- Karta C: organizator przekazał informację, że trzy wymagane kryteria E1, E2 i E3 zostały potwierdzone w zakończonym warsztacie.
+
+Karty są źródłami informacji o odrębnych etapach. Nie przyznają dostępu do realnego zawodu ani nie przedstawiają dokumentów, których można używać poza ćwiczeniem. Każdy student ma dopisać do karty jedno zdanie o tym, czego dokument dowodzi, oraz jedno zdanie o tym, czego sam nie potwierdza.
+
+**Rozwiązanie krok po kroku.** A pokazuje stan organizacyjny: zgłoszenie przekazano i przydzielono miejsce. Nie wiadomo, czy uczestnik rozpoczął naukę, wykonał zadanie lub zdobył wymaganą wiedzę. B potwierdza wynik konkretnego ćwiczenia zgodnie z jego opisem. Nie ustanawia osiągnięcia E2 i E3. C stwierdza zakończony wynik zestawu trzech kryteriów w fikcyjnym warsztacie. Nie daje podstaw do twierdzenia, że uczestnik opanował wszystkie możliwe sposoby pracy z archiwum lub zdobył realny status zawodowy.
+
+Prowadzący dokłada kartę D: „Zgłoszenie zostało przyjęte, ale nie odnotowano udziału w ocenie”. Taka informacja nie zaprzecza posiadaniu umiejętności. Oznacza, że w przedstawionym zestawie brak obserwacji weryfikacyjnej. Prowadzący nie uzupełnia wyniku ani oceną pozytywną, ani negatywną. Zachowuje informację o przyjęciu zgłoszenia i odrębnym braku danych z oceny.
+
+| Karta | Potwierdzono | Nie ustalono |
+|---|---|---|
+| A | zgłoszenie i miejsce | wykonanie zadania |
+| B | kryterium E1 w określonym przykładzie | E2 i E3, zakończenie warsztatu |
+| C | wynik E1–E3 w fikcyjnym warsztacie | szerszy zakres umiejętności i uprawnień |
+| D | zgłoszenie, brak obserwacji oceny | wynik oceny |
+
+Na końcu zapisz krótką notatkę dla następnego prowadzącego: „A opisuje warunek organizacyjny, B wynik jednego kryterium, C wynik całego fikcyjnego warsztatu, D przyjęcie zgłoszenia bez udokumentowanej oceny”. Nie dodawaj statusu osoby w realnym systemie. To najważniejsze ćwiczenie tej części: dokument ma znaczenie w pewnym zakresie, lecz nie wolno rozszerzać go samą nazwą.
+
+#### 🗺️ III. Warsztat B — aktualna wersja wymagań
+
+Pracownia publikuje dwa programy zadania. W wersji pierwszej sprawdza się trzy efekty: E1 rozpoznanie dokumentu źródłowego, E2 odróżnienie kopii i korekty, E3 ułożenie materiału według tematu. W wersji drugiej E1 i E2 pozostają w tej samej postaci, ale E3 zostaje zmienione na „ułożenie materiału według tematu i jawne uzasadnienie wyboru kategorii”. Nie wolno jednak przyjąć automatycznie, że identyczna etykieta E3 oznacza identyczny zakres. Fikcyjna reguła warsztatu przewiduje, że wcześniej zgromadzone dowody należy porównać opisowo z nowym kryterium, a decyzję o ich wykorzystaniu podejmuje wyznaczony prowadzący na podstawie tego porównania.
+
+| Kryterium | Wymaganie w wersji 1 | Wymaganie w wersji 2 | Status porównania |
+|---|---|---|---|
+| E1 | wskazanie źródła | wskazanie źródła | treść zgodna |
+| E2 | kopia i korekta | kopia i korekta | treść zgodna |
+| E3 | ułożenie według tematu | ułożenie i uzasadnienie | szerszy zakres w wersji 2 |
+
+Uczestnik przynosi kartę z wcześniejszego warsztatu: „E3 wykonano; trzy opisy przyporządkowano do tematów”. Nie odnotowano żadnego uzasadnienia. Dokument jest autentyczny w ramach modelu, ale nie mówi, czy osoba potrafiła wyjaśnić przyczynę przyporządkowania. Wymaganie wersji drugiej obejmuje czynność dodatkową. Zatem dokument można opisać jako dowód związany z pierwszym członem E3, lecz brak materiału dotyczącego drugiego członu. Nie neguje to wcześniejszego osiągnięcia ani zdolności uczestnika. Nie daje też podstaw do uznania całego nowego wymagania za potwierdzone.
+
+**Rozwiązanie organizacyjne w modelu:** zachowujemy wynik E3 wersji pierwszej, identyfikujemy nową część wymagania oraz odnotowujemy, że jej ocena wymaga odpowiedniego dowodu zgodnie z regułami warsztatu. Nie przypisujemy uczestnikowi działania, którego nie udokumentowano. W ćwiczeniu możemy zaproponować dodatkowy papierowy przykład uzasadnienia wybranej kategorii, ale nie tworzymy rzeczywistej decyzji o uznaniu wcześniejszego uczenia się. Taką decyzję w prawdziwych sytuacjach może podjąć tylko właściwy podmiot według obowiązującego opisu.
+
+~~~mermaid
+flowchart TD
+    A["Wcześniejszy dowód i jego wersja"] --> B["Odczytaj aktualne kryterium"]
+    B --> C{"Czy zakresy są identyczne?"}
+    C -->|Tak| D["Sprawdź pochodzenie i warunki wykorzystania"]
+    C -->|Nie| E["Wskaż część wspólną i brakujący zakres"]
+    D --> F["Przekaż do rozstrzygnięcia właściwej roli"]
+    E --> F
+    F --> G["Zapisz zakres wyniku i jego wersję"]
+~~~
+
+*Rysunek 3. Autorski schemat porównania dowodu z aktualnym wymaganiem.* Alternatywa tekstowa: odczytuje się wcześniejszy dowód wraz z jego wersją, porównuje z aktualnym kryterium, a gdy zakresy różnią się, wskazuje się część wspólną i brakującą. Kiedy zakresy są zgodne, nadal sprawdza się pochodzenie oraz warunki wykorzystania. Następnie przekazuje się dokumentację właściwej roli i zachowuje opis wyniku z jego wersją. Schemat nie stanowi procedury prawnej ani rzeczywistego postępowania certyfikacyjnego.
+
+#### 🧩 IV. Warsztat C — jeden rezultat może być przedstawiony na kilka sposobów
+
+Pracownia chce sprawdzić, czy uczestnik rozpoznaje źródło dokumentu. W trzech przykładach można uzyskać ten sam wynik za pomocą różnych sposobów prezentacji:
+
+1. Uczestnik koloruje w papierowym zestawie kartę źródłową, przy czym karta ma także podpis „źródło”.
+2. Uczestnik podaje ustnie kod wybranej karty i wyjaśnia swój wybór.
+3. Uczestnik wskazuje w zestawieniu tekstowym kod dokumentu oraz relację między nim a kopiami.
+
+Jeżeli wymaganie dotyczy poprawnego rozpoznania i uzasadnienia, wszystkie wersje mogą odnosić się do tego samego rezultatu, pod warunkiem że zawierają równoważne informacje, trudność i zakres uzasadnienia. Sam kolor lub sposób zaznaczenia nie powinien być wymaganiem ukrytym. W pierwszej wersji trzeba jednak sprawdzić, czy uczestnik podał także uzasadnienie, jeśli ono podlega ocenie. Zaznaczenie właściwej karty może wykazywać wybór, ale nie wyjaśnia rozumowania. Jeżeli w drugiej wersji prowadzący dokumentuje wyjaśnienie, a w pierwszej go nie odnotowuje, nie mamy równoważnych dowodów całego kryterium.
+
+**Przykład rozwiązany:** karta U zawiera prawidłowy kod dokumentu, lecz nie zawiera uzasadnienia. Karta W opisuje kod oraz rozpoznanie, że trzy kopie mają wspólne pochodzenie. Karta X zawiera zapis „uczestnik był bardzo aktywny” bez wskazania konkretnego działania. W naszym zadaniu aktualne kryterium składa się z wyboru i uzasadnienia. U dokumentuje wybór, W dokumentuje oba człony, X nie daje konkretnego dowodu na żaden z nich. Nie wyprowadzamy negatywnej oceny osoby z braku informacji w X. Pytamy prowadzącego, czy zachowano właściwszy zapis z chwili wykonania.
+
+| Dowód | Wybór źródła | Uzasadnienie | Wniosek |
+|---|---|---|---|
+| U | potwierdzone | nieodnotowane | częściowy zakres |
+| W | potwierdzone | potwierdzone | dowód obejmuje oba człony w modelu |
+| X | nieustalone | nieustalone | ogólna opinia bez wystarczającej informacji |
+
+Uczestnik pracowni nie musi mieć identycznego dokumentu jak inna osoba, by pokazać tę samą umiejętność. Nie można jednak pominąć żadnego elementu wymaganego przez kryterium, ani zwiększać lub zmniejszać oczekiwań wyłącznie dlatego, że informacja jest przedstawiona w innym formacie. Równość oceny oznacza porównywalną relację między wymaganiem a dowodem, a nie identyczny wygląd plików. Jest to założenie metodyczne tego warsztatu; rzeczywiste metody walidacji określa właściwa instytucja.
+
+#### 🗂️ V. Warsztat D — aktualność materiału i brak danych
+
+W fikcyjnym zestawie dowód D1 został sporządzony w styczniu, D2 w marcu, a D3 w kwietniu. Organizator nie podał żadnego okresu dopuszczalnej aktualności dowodów. D1 opisuje pełne rozwiązanie zadania z porównywalną definicją kryterium, D2 ma wyłącznie notatkę o zgłoszeniu, a D3 zawiera niepodpisany inwentarz bez wskazania wkładu osoby. Nie należy z góry wybierać najpóźniejszego dokumentu tylko dlatego, że jest nowszy.
+
+**Krok 1:** oddziel datę dokumentu od jego treści. Styczniowy dokument zawiera pełny opis; marcowy jest potwierdzeniem innego typu zdarzenia; kwietniowy nie ustala autorstwa pracy. **Krok 2:** sprawdź, czy podano warunek aktualności. W modelu go nie podano, więc nie możemy samodzielnie ustalić daty wygaśnięcia. **Krok 3:** przedstaw wniosek warunkowy: D1 ma najlepiej udokumentowany związek z kryterium, ale brak informacji o dopuszczalnej aktualności, dlatego nie podejmujemy ostatecznej decyzji. D2 i D3 nie dokumentują tego samego zakresu. **Krok 4:** zapytaj właściwą rolę organizatora, czy istnieje określona reguła odnosząca się właśnie do typu dowodu oraz jak należy ją dokumentować.
+
+W dodatkowym, wyłącznie fikcyjnym wariancie organizator określa, że dla pewnego zadania wymagany jest dowód z bieżącej edycji warsztatu. Wówczas starszy materiał może nadal być informacją o wcześniej wykonanej pracy, ale nie automatycznie dowodem dotyczącym aktualnego, szczególnego warunku. Nie oznacza to, że wcześniej wykazana umiejętność zniknęła. Zmieniło się pytanie o dopuszczalny dowód w określonej sytuacji. Odwrotnie: aktualna data nie rekompensuje braku treści, która ma świadczyć o osiągnięciu efektu.
+
+**Notatka:** „D1 zawiera opis wykonania odpowiedniego zadania. D2 potwierdza zgłoszenie, D3 nie identyfikuje wkładu. Warunek aktualności w przedstawionym opisie nieustalony. Dokumenty nie pozwalają samodzielnie rozstrzygnąć użycia D1 do oceny bieżącej edycji”. W tej formie kolejny prowadzący wie, jakie dane dostarczono, a czego jeszcze nie potwierdzono.
+
+#### ✅ VI. Zadania samodzielne
+
+1. Fikcyjna instytucja ma trzy karty: przyjęcie uczestnika, sprawdzenie jednego działania i potwierdzenie wyniku całego warsztatu. Napisz po jednym zdaniu o funkcji każdej karty i wskaż, dlaczego nie wolno ich traktować zamiennie.
+2. Wersja A wymaga wskazania autora dokumentu. Wersja B wymaga wskazania autora, wersji dokumentu oraz uzasadnienia. Wcześniejszy dowód zawiera wyłącznie poprawne nazwisko fikcyjnego autora. Sporządź opis części wspólnej i niepotwierdzonego zakresu.
+3. Dowód X opisuje wynik zadania bez przypisania autorstwa, dowód Y zawiera obserwację działania uczestnika, dowód Z opisuje jego zgłoszenie. Który dowód najściślej odpowiada pytaniu o udokumentowane wykonanie przez tę osobę? Uzasadnij bez przypisywania pozostałym dowodom wartości, której nie mają.
+4. Cele są zgodne: uczestnik wskazuje źródło i uzasadnia wybór. Jeden format zawiera tylko kod, drugi kod i opis przyczyny. Wyjaśnij, czego brakuje pierwszemu oraz jak skonstruować odpowiedź tekstową równoważną ustnej.
+5. Organizator nie określił aktualności dowodów. Najnowsza karta to jedynie lista uczestników, starsza opisuje wykonanie umiejętności. Czy data najnowszej karty wystarczy do potwierdzenia umiejętności? Jakie pytanie zadasz o aktualność, bez wymyślania okresu?
+6. Przygotuj trzyzdaniowe podsumowanie: uczestnik spełnił fikcyjny warunek udziału, wykazał E1, a wynik E2 i E3 nie jest udokumentowany. Prowadzący nie wydał jeszcze decyzji o zakończeniu. Wymień, co jest potwierdzone, co nieustalone i czego nie można z tego wyprowadzić.
+
+**Klucz:** 1. Przyjęcie oznacza warunek uczestnictwa, sprawdzenie — ocenę określonego działania, potwierdzenie — rezultat w jego jawnie opisanym zakresie. Nie dowodzą tego samego. 2. Część wspólna to autor; wersja dokumentu i uzasadnienie pozostają niepotwierdzone. Nie negujemy wcześniej wykazanej umiejętności. 3. Y, o ile obserwacja rzeczywiście opisuje wskazane działanie i osobę w modelu. X nie ustala autorstwa, Z opisuje zgłoszenie. 4. Brakuje uzasadnienia. Równoważna wersja tekstowa wymaga kodu i opisu przyczyny wyboru; sposób przedstawienia nie zmienia kryterium. 5. Nie, data nie zastępuje treści dowodu. Pytanie: „Czy opis aktualnego kryterium określa dopuszczalny okres pochodzenia takiego dowodu?”. 6. „Warunek udziału i E1 są potwierdzone. E2, E3 oraz końcowa decyzja pozostają nieustalone. Brak podstaw do stwierdzenia ukończenia całości lub uzyskania formalnego statusu”.
+
+| Rubryka, maksymalnie 12 pkt | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Funkcja karty | trzy właściwe rozróżnienia | część poprawna | utożsamienie |
+| Wersja | część wspólna i brakujące człony | niepełne | automatyczne uznanie |
+| Pochodzenie dowodu | właściwy wybór i uzasadnienie | częściowe | zgłoszenie jako wynik |
+| Równoważność formatu | cel i oba człony zachowane | niepełne | obniżenie kryterium |
+| Aktualność | jawny brak warunku i pytanie | częściowe | wymyślona reguła |
+| Podsumowanie | zakres potwierdzony i nieustalony oddzielnie | niepełne | bezpodstawny wniosek o statusie |
+
+#### 🎮 VII. Specyfikacja H5P — do wdrożenia, nie działający pakiet
+
+W katalogu kursu nie potwierdzono istniejących plików H5P, manifestu ani zgodnych bibliotek. Poniżej znajduje się pełna specyfikacja zadania, nie pakiet .h5p. Docelowy typ: Question Set z sześcioma pytaniami Multi Choice; tytuł „Warunek, dowód, rezultat”; język polski, jeden poprawny wybór, 1 pkt za pytanie, brak limitu czasu i kar, możliwość ponowienia, informacja zwrotna przy każdym wyborze, dostępna wersja tekstowa. Pytania nie wymagają koloru ani przeciągania.
+
+| Pytanie | Trzy opcje (poprawna pogrubiona) | Komentarz |
+|---|---|---|
+| Przyjęte zgłoszenie dokumentuje | **warunek udziału**; opanowanie wszystkich efektów; uprawnienie zawodowe | Dostęp do oceny nie jest jej wynikiem. |
+| E3 w nowej wersji zawiera dodatkowe uzasadnienie | automatyczne uznanie; unieważnienie wszystkiego; **sprawdzenie dodatkowego członu** | Zachowujemy poprzedni rezultat i odrębne wymaganie. |
+| Wskazano kod bez wyjaśnienia | pełny dowód; **dowód częściowy**; brak jakiegokolwiek działania | Jeśli kryterium wymaga uzasadnienia, trzeba je osobno udokumentować. |
+| Najnowsza karta to zgłoszenie | zawsze najlepszy dowód; **inny rodzaj informacji**; ukończenie warsztatu | Data nie zastępuje zakresu. |
+| Nie odnotowano oceny E2 | wynik negatywny; wynik pozytywny; **nieustalony** | Brak zapisu nie ustanawia wyniku. |
+| Kto potwierdza wynik w rzeczywistej sytuacji? | dowolny uczestnik; autor podobnej karty; **właściwa rola według opisu wymagań** | Ćwiczenie nie nadaje formalnych uprawnień. |
+
+Każdy wybór wyświetla komentarz odpowiadający pytaniu; odpowiedź błędna daje możliwość ponownego odczytania zadania. Wynik pokazuje zrozumienie sześciu zasad organizacyjnych, nie kwalifikację zawodową. Przyszłe sprawdzenie pakietu powinno uwzględnić czytnik ekranu, klawiaturę, poprawny klucz, feedback i możliwość ponowienia. Nie wykonano testu ani importu.
+
+#### 🌍 VIII. Źródła i materiały audiowizualne
+
+- Cedefop, [European guidelines for validating non-formal and informal learning](https://www.cedefop.europa.eu/pl/publications/3093), wydanie trzecie, 2023, UE/EN. Podstawy etapów identyfikowania, dokumentowania, oceny i certyfikacji.
+- IBE – PIB, [Katalog metod walidacji](https://kwalifikacje.gov.pl/metody-walidacji/), PL; [Analiza dowodów i deklaracji – praktyczne wskazówki](https://kwalifikacje.gov.pl/publikacja/analiza-dowodow-i-deklaracji-praktyczne-wskazowki/), PL; [Jak przygotować i przeprowadzić walidację, wyd. 2024](https://kwalifikacje.gov.pl/wp-content/uploads/2025/10/Jak-przygotowac-i-przeprowadzic-walidacje-2024-v1.pdf), PL. Materiały metodyczne do analizy dowodów; nie rozstrzygają indywidualnych uprawnień.
+- Cedefop, [EU Guidelines — metody i warunki walidacji](https://www.cedefop.europa.eu/en/tools/validation-non-formal-informal-learning/eu-guidelines), UE/EN. Kontekst porównywalności dokumentacji i wsparcia osoby uczącej się.
+
+| Publiczne multimedia | Autor, język, data | Zadanie |
+|---|---|---|
+| [O podróżach i jak przygotować dobry opis kwalifikacji?](https://www.youtube.com/watch?v=bxBU2Ip_8xQ) | Boris Poleganow, Urszula Szulc / IBE PIB, Polska, PL, ok. 2025 | Rozpoznaj odróżnienie opisu efektów od warunków uczestnictwa. |
+| [Instytucje certyfikujące — o co najczęściej pytamy?](https://www.youtube.com/watch?v=mFdN56DALIY) | ZSK/IBE PIB, Polska, PL, ok. 2025 | Wskaż odrębność sprawdzenia efektu i wydania potwierdzenia. |
+| [How to make learning visible: messages from participants](https://www.youtube.com/watch?v=3lDtJmV40Jk) | Cedefop, Grecja/UE, EN, 2016, relacja z wydarzenia | Zastanów się, jak uczynić osiągnięcia widocznymi; starsze nagranie nie jest źródłem aktualnego prawa. |
+
+Adresy i publiczne opisy sprawdzono 26.12.2026. Nie odtworzono pełnych nagrań ani nie potwierdzono licencji na reprodukcję, tłumaczenie lub osadzanie. Podano jedynie linki. Nie używano cudzych grafik lub materiałów muzycznych. Nie potwierdzono w tej rundzie odpowiednich nagrań z Czech, Słowacji, Rosji, Chin, Japonii i pozostałych regionów; nie dodajemy przypadkowych odnośników. Pracownia wymaga recenzji dydaktycznej; nie stanowi opinii prawnej.
+
+**Podsumowanie:** zapis o kwalifikacji ma wartość wtedy, kiedy wiadomo, co potwierdza, według jakiego kryterium, w jakiej wersji i przez kogo. Spełnienie warunku uczestnictwa nie mówi samo w sobie o wyniku oceny; wcześniejszy efekt uczenia się nie jest negowany tylko dlatego, że nowe kryterium obejmuje dodatkowy człon. Szacunek dla uczącej się osoby wymaga zachowania granic dowodu.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
