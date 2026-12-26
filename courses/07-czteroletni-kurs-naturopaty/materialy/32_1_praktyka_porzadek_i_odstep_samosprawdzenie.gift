@@ -1,0 +1,71 @@
+::NATU_FORM_32_01_01_porzadek::Skala A B C D ma jawny porządek. Co wynika bez dodatkowych założeń? {
+=Kolejność kategorii#Nie musi określać równych odstępów.
+~Równe odstępy między kategoriami#Nie udokumentowano ich.
+~C to dwa razy B#Porządek nie daje ilorazu.
+}
+
+::NATU_FORM_32_01_02_kod::Kodowanie rosnące 0,1,2,10 zastępuje 0,1,2,3. Co pozostaje? {
+=Kolejność liter#Transformacja zachowuje porządek.
+~Wszystkie średnie kodów#Ostatni kod się zmienił.
+~Wszystkie różnice kodów#Różnica ostatniej pary jest większa.
+}
+
+::NATU_FORM_32_01_03_srodek::Zestaw A,B,B,C,D. Środkowa pozycja? {
+=B#Trzecia pozycja to B.
+~C#To czwarta pozycja.
+~D#To najwyższa kategoria.
+}
+
+::NATU_FORM_32_01_04_odstep::Przejścia A do B i C do D to po jednym kroku. Czy ich odległości są równe? {
+=Nie wynika to z porządku#Równe kroki rang nie oznaczają równych odstępów.
+~Tak zawsze#Nie ma takiego założenia.
+~Drugi zawsze większy#Kodowanie może być inne.
+}
+
+::NATU_FORM_32_01_05_kumulacja::X ma 2 B,3 C,4 D na 10 kart, pozostałe A. Co najmniej C? {
+=7 z 10#Sumujemy C oraz D.
+~3 z 10#To tylko C.
+~9 z 10#To co najmniej B.
+}
+
+::NATU_FORM_32_01_06_wspolnosc::X ma mniej kart od B niż Y, lecz więcej od C niż Y. Co wynika? {
+=Kierunek zależy od przegrody#Nie ma jednolitego porządku tych kumulacji.
+~X zawsze ma wyższy udział#Nie przy B.
+~Y zawsze ma wyższy udział#Nie przy C.
+}
+
+::NATU_FORM_32_01_07_mapa::V1 B i C przechodzą do V2 Y. Czy od Y można odtworzyć B? {
+=Nie jednoznacznie#Y obejmuje B i C.
+~Tak zawsze#Nie wiemy, który poziom był odnotowany.
+~Zawsze C#To arbitralny wybór.
+}
+
+::NATU_FORM_32_01_08_brak::Karta bez odczytu w skali A do D. Co zrobić? {
+=Oznaczyć brak#Brak nie jest najniższą kategorią.
+~Wstawić A#Nie ma odczytu A.
+~Wstawić dowolny kod środkowy#Nie ma podstawy.
+}
+
+::NATU_FORM_32_01_09_wersja::W V1 A oznacza najmniej pól, w V3 A najwięcej. Czy zgodność liter to zgodność treści? {
+=Nie#Znaczenie zależy od wersji i definicji.
+~Tak#Zgodna pisownia nie wystarcza.
+~Tak po usunięciu wersji#To usuwa potrzebny kontekst.
+}
+
+::NATU_FORM_32_01_10_pary::8 kart, 6 kompletnych par, 2 przejścia w górę. Odsetek wśród pełnych par? {
+=2 z 6#Mianownik to kompletne pary.
+~2 z 8#To inny mianownik, obejmuje również braki.
+~6 z 8#To pokrycie par.
+}
+
+::NATU_FORM_32_01_11_margines::W obu okresach po 7 odczytów, jedna inna karta brakująca w każdym. Czy jest 7 kompletnych par? {
+=Nie, liczby nie gwarantują tożsamości kart#Trzeba sparować identyfikatory.
+~Tak zawsze#Równe mianowniki nie dowodzą par.
+~W ogóle nie ma par#Część może być kompletna.
+}
+
+::NATU_FORM_32_01_12_granice::Dwie niepełne pary, dwie zaobserwowane zmiany w górę w sześciu kompletnych. Maksimum przy dwóch możliwych wzrostach brakujących? {
+=4#Dwa znane i dwa hipotetyczne, nie obserwowane.
+~2#To tylko obserwowane.
+~8#Nie wszystkie kompletne pary rosną.
+}
