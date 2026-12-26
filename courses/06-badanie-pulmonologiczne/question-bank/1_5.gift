@@ -1,0 +1,71 @@
+::PULM_1_05_PRZEKAZ_01::Co jest głównym kryterium równoważności tekstu i grafiki {
+=Zachowanie treści oraz relacji#Relacje decydują o znaczeniu informacji
+~Identyczny układ pikseli#Układ może się zmienić
+~Identyczny kolor#Kolor nie jest jedynym nośnikiem
+}
+
+::PULM_1_05_PRZEKAZ_02::Co pozwala rozpoznać podpis w układzie liniowym {
+=Jawny identyfikator karty#Etykieta wiąże podpis z obiektem
+~Sam kolor#Kolor może zniknąć
+~Położenie w oryginalnym wydruku#Położenie może się zmienić
+}
+
+::PULM_1_05_PRZEKAZ_03::Kiedy można zamienić kolejność dwóch całych grup {
+=Gdy treść nie wymaga kolejności i relacje pozostają#Niezależne grupy mogą mieć kilka poprawnych układów
+~Zawsze bez sprawdzenia#Kolejność czasem zmienia znaczenie
+~Nigdy#Nie każda kolejność jest ustalona
+}
+
+::PULM_1_05_PRZEKAZ_04::Która karta ma podpis splot w zadaniu 1 {
+=R2#Podpis należy do R2 w sali R
+~P1#P1 ma podpis siatka
+~R1#R1 ma podpis zgięcie
+}
+
+::PULM_1_05_PRZEKAZ_05::Jakie słowo należy zapisać w polu A w zadaniu 2 {
+=Bok z K5#Tak wskazuje przekaz organizatora
+~Koło z K4#Nazwa jest inną częścią zadania
+~Kwadrat jako nazwa K5#Pole A wymaga wyrazu bok
+}
+
+::PULM_1_05_PRZEKAZ_06::Jak zastąpić zwrot zielona karta {
+=K4 Koło#Identyfikator nie zależy od koloru ani położenia
+~Ta po lewej#Układ może się zmienić
+~Ta powyżej#Odniesienie przestrzenne może być niejasne
+}
+
+::PULM_1_05_PRZEKAZ_07::Jaką treść musi zachować alternatywa tabeli {
+=Kategorie wartości i ograniczenie legendy#Zachowuje niezbędny kontekst
+~Same cztery liczby#Same liczby mogą być źle przypisane
+~Tylko kolory kolumn#Kolory nie wystarczą
+}
+
+::PULM_1_05_PRZEKAZ_08::Czy liczby 4 oraz 7 w kolekcji A określają dokładnie 11 kart {
+=Nie ponieważ kategorie mogą się nakładać#Legenda nie podaje liczby osobnych kart
+~Tak zawsze#Jedna karta może mieć obie cechy
+~Tak przy wersji tekstowej#Format nie zmienia danych
+}
+
+::PULM_1_05_PRZEKAZ_09::Co wynika z karty V1 w zadaniu 4 {
+=Wybór formatu jest dobrowolny#Treść V1 zachowuje obie możliwości
+~Obrazki obowiązują każdego#Nie wprowadzono obowiązku
+~Tekst dostępny tylko na specjalną prośbę#Nie podano ograniczenia
+}
+
+::PULM_1_05_PRZEKAZ_10::Jak zapytać o preferencję formatu {
+=Która forma jest wygodniejsza tekstowa czy obrazkowa#Neutralne pytanie pozostawia wybór
+~Dlaczego nie umiesz czytać wydruku#Pytanie obwinia i wymaga prywatnych wyjaśnień
+~Zawsze wybierz obrazkową#To narzuca wybór
+}
+
+::PULM_1_05_PRZEKAZ_11::Która karta ma symbol kwadratu w zadaniu 5 {
+=K2#Legenda jawnie przypisuje kwadrat do K2
+~K1#K1 oznacza koło
+~Nie wiadomo mimo legendy#Informacja została podana w legendzie
+}
+
+::PULM_1_05_PRZEKAZ_12::Czy papierowa próba potwierdza pełną zgodność cyfrową WCAG {
+=Nie badamy technicznego działania dokumentu#Ćwiczenie sprawdza jedynie przykładowe relacje semantyczne
+~Tak gdy tekst jest krótki#Krótki tekst nie jest pełnym audytem
+~Tak gdy zachowano kolor#Kolor nie stanowi dowodu
+}
