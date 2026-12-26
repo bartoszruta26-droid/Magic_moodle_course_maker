@@ -27,3 +27,33 @@
 ~Cel pozwala samodzielnie rozszerzyć zatwierdzony plan.#Nie zastępuje oceny ani uzgodnienia z zespołem.
 =Cel opisuje to, co jest ważne dla osoby, a ocena zależy od obserwacji w określonych warunkach.#Każde z tych zdań wnosi inną informację.
 }
+
+::ENDO_08_06_06::W dzienniku pięć dni zawiera wyniki, dwa dni brak wpisów. Co zrobić z brakami? {
+=Oznaczyć brak danych i obliczyć pokrycie.#Nie utożsamiać braku wpisu z zerem.
+~Wstawić zero w każdym brakującym dniu.#To fałszuje dane.
+~Zastąpić średnią dowolną liczbą.#Nie ma podstaw.
+}
+
+::ENDO_08_06_07::Suma znanych czasów to 70 minut w pięciu dniach. Jaka jest ich średnia? {
+~10 minut w każdym dniu tygodnia.#Dwa dni są nieznane.
+=14 minut w dniach z danymi.#70 dzielimy przez 5.
+~35 minut.#Nieprawidłowy mianownik.
+}
+
+::ENDO_08_06_08::CGM o 08:35 pokazuje 100 mg/dl, pomiar krwi o 08:40 75 mg/dl. Co wiadomo? {
+~Czujnik ma stały błąd 25 mg/dl.#Pomiar wykonano w innym czasie i metodą.
+~Należy samodzielnie zmienić leczenie.#Nie wynika to z karty.
+=Różnica odczytów wynosi 25 mg/dl, nie ustalono jej przyczyny.#Zapisujemy czas, metodę i kontekst.
+}
+
+::ENDO_08_06_09::Czy 1200 kroków w 12 minut rozstrzyga kwalifikację do treningu? {
+=Nie, obliczamy tylko średnią częstość kroków w zapisie.#Brakuje pełnej indywidualnej oceny.
+~Tak, każda osoba osiągnęła tę samą intensywność.#Zdolność wysiłkowa jest zróżnicowana.
+~Tak, to wynik badania laboratoryjnego.#Nie opisano takiej próby.
+}
+
+::ENDO_08_06_10::Osoba z osteoporozą zgłasza nowy ból pleców i prosi o ćwiczenie z filmu. Co jest właściwe? {
+~Wykonać próbę pomimo nowego objawu.#Film nie kwalifikuje do wysiłku.
+=Odstąpić od niezaleconej próby i przekazać objaw do właściwej oceny.#Nowy objaw wymaga uwzględnienia.
+~Zwiększyć intensywność, aby sprawdzić reakcję.#Nieuprawnione ryzyko.
+}
