@@ -1,0 +1,71 @@
+::ENDO_FORM_2_06_FORMA_01::Czy sama rola określa preferowany zwrot {
+=Nie#Rola i zwrot to osobne informacje
+~Tak zawsze#Rola nie przesądza preferencji
+~Tak przy identycznej nazwie zadania#Nazwa zadania nie jest zwrotem
+}
+
+::ENDO_FORM_2_06_FORMA_02::X2 nie podaje zwrotu. Co jest właściwe {
+=Ogólne uprzejme powitanie#Można rozmawiać bez zgadywania
+~Przepisanie zwrotu X1#X1 ma odrębną preferencję
+~Przymus wyboru tytułu#Forma jest dobrowolna
+}
+
+::ENDO_FORM_2_06_FORMA_03::Nazwa do plakatu i zwrot w rozmowie {
+=Mogą być różne#Różne cele mogą mieć różne uzgodnienia
+~Muszą być zawsze identyczne#Zakresy nie są tożsame
+~Zawsze należy wybrać zwrot z plakatu#Plakat nie wyznacza rozmowy
+}
+
+::ENDO_FORM_2_06_FORMA_04::P1 podał zwrot wewnętrzny i nazwę afisza. Co trafi na afisz {
+=P1 plansze#Zachowujemy wskazaną nazwę afisza
+~Zwrot wewnętrzny#Zwrot ma inny zakres
+~Dowolny tytuł#Nie dopisujemy tytułu
+}
+
+::ENDO_FORM_2_06_FORMA_05::P4 nie podał nazwy publicznej. Co zrobić w grze {
+=Zapytać dobrowolnie o potrzebny napis#Cel nie wymaga domyślania się treści
+~Automatycznie przepisać nazwę rozmowy#To inny kontekst
+~Wymagać prywatnego uzasadnienia#Powód nie jest potrzebny
+}
+
+::ENDO_FORM_2_06_FORMA_06::Jak oddać rolę coordinator bez domyślania się cech {
+=Osoba koordynująca#Opis funkcji zachowuje znaczenie
+~Dowolnie przypisany tytuł#Nie wynika z oryginału
+~Pominąć rolę zawsze#Rola może być potrzebna dla celu
+}
+
+::ENDO_FORM_2_06_FORMA_07::Jak przetłumaczyć You may leave it blank {
+=Możesz pozostawić pole puste#Zachowujemy dobrowolność
+~Musisz odpowiedzieć#To odwrócenie intencji
+~Wybierz konkretny tytuł#Dodano niepodany obowiązek
+}
+
+::ENDO_FORM_2_06_FORMA_08::Karta N zmienia powitanie na ogólne. Co z nazwą plakatu N {
+=Pozostaje N#Zmiana dotyczy tylko zwrotu
+~Trzeba ją usunąć#Nie podano takiej zmiany
+~Trzeba dopisać powód zmiany#Powód nie jest potrzebny
+}
+
+::ENDO_FORM_2_06_FORMA_09::Jak odpowiedzieć na korektę zwrotu {
+=Dziękuję za doprecyzowanie użyję ogólnego powitania#Akceptacja pozwala wrócić do celu rozmowy
+~Ale dlaczego#Nie musimy wymagać uzasadnienia
+~Zignoruj korektę#Uzgodniona forma jest aktualna
+}
+
+::ENDO_FORM_2_06_FORMA_10::Czy neutralna forma powinna zastąpić każdą wskazaną preferencję {
+=Nie#Respektujemy wskazany zwrot w jego zakresie
+~Tak zawsze#Neutralność nie wymaga wymazania preferencji
+~Tak na każdym plakacie#Plakat i rozmowa pełnią inne cele
+}
+
+::ENDO_FORM_2_06_FORMA_11::V1 dopuszcza dobrowolny wybór. Czy V2 może wymagać tytułu jako warunku wejścia i zachować sens {
+=Nie#Dodano nowy warunek i obowiązek
+~Tak gdy tekst krótszy#Długość nie zachowuje automatycznie sensu
+~Tak gdy zmieniono język#Tłumaczenie ma zachować dobrowolność
+}
+
+::ENDO_FORM_2_06_FORMA_12::Czy papierowe karty są formularzem klinicznym {
+=Nie#Ćwiczenie nie zawiera danych ani zakresu wywiadu medycznego
+~Tak przy neutralnym języku#Sama forma nie daje takiej podstawy
+~Tak po wydrukowaniu#Format wydruku nie zmienia celu
+}
