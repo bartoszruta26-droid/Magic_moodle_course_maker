@@ -1,0 +1,71 @@
+::PULM_1_1_A1::A wypowiada zdanie, C zapisuje je dosłownie. Kto jest źródłem relacji własnej? {
+=A#C jest autorem wpisu, A źródłem relacji.
+~C#Autor zapisu może być inną osobą.
+~Nie wiadomo, ponieważ jest zapis#Źródło jest jawnie określone.
+}
+
+::PULM_1_1_A2::C kopiuje tę samą relację A do podsumowania. Co zwiększa się? {
+=Liczba zapisów, nie liczba niezależnych relacji#Kopia nie tworzy nowego źródła.
+~Liczba niezależnych relacji#Treść pochodzi od tego samego A.
+~Liczba obserwatorów zdarzenia#Nie opisano nowej obserwacji.
+}
+
+::PULM_1_1_A3::B widział trzy przejrzane karty, A mówi o trudności. Co należy zachować? {
+=Dwie odrębne perspektywy#Relacja i obserwacja mogą współistnieć.
+~Tylko obserwację B#Obserwacja nie zastępuje relacji własnej.
+~Tylko relację A#Relacja nie zastępuje odrębnej obserwacji.
+}
+
+::PULM_1_1_B1::Pole kolor ma status BD. Co wiadomo? {
+=Brak wpisanej wartości#Brak danych nie jest negacją.
+~Kolor niebieski jest wykluczony#Nie zebrano odpowiedzi o niebieskości.
+~Wartość to zero#Brak nie jest wartością.
+}
+
+::PULM_1_1_B2::Pole niebieski ma odpowiedź NIE dla określonego obrazu. Co wiadomo? {
+=Jawna negacja tej cechy w określonym zakresie#To odrębny stan od brakującego pola.
+~Nie ma żadnej wpisanej wartości#Wartość NIE wpisano.
+~Wszystkie inne kolory są potwierdzone#Nie wynika stąd inna barwa.
+}
+
+::PULM_1_1_B3::Późniejszy dokument uzupełnił wcześniej puste pole koloru. Co jest potwierdzone? {
+=Zmiana statusu informacji#Wcześniejszy stan cechy nieznany.
+~Na pewno zmiana koloru#Brak wartości nie wskazuje wcześniejszego koloru.
+~Na pewno błąd wcześniejszej osoby#Nie znamy przyczyny wcześniejszego braku.
+}
+
+::PULM_1_1_C1::W rysunku prostokąt znajduje się w prawym polu. Jaki to poziom? {
+=Opis położenia#Opisuje lokalizację, nie mechanizm.
+~Wynik wykonania zadania#Nie opisano wyniku próby.
+~Potwierdzona przyczyna wyniku#Brakuje dowodu przyczynowego.
+}
+
+::PULM_1_1_C2::Arkusz dokumentuje cztery przesunięcia na sześć prób. Co możemy podać? {
+=Wynik umownego zadania#To obserwowalny rezultat w makiecie.
+~Rozpoznanie choroby#Nie dotyczy zdrowia.
+~Przyczynę wyniku#Nie podano przyczyny.
+}
+
+::PULM_1_1_C3::Zmieniło się położenie figury i wynik. Co wiadomo? {
+=Dwie zaobserwowane różnice, przyczyna nieustalona#Związek nie został wykazany przyczynowo.
+~Zmiana położenia na pewno spowodowała wynik#Mogły istnieć inne warunki.
+~Wynik jest dowodem mechanizmu biologicznego#Model jest abstrakcyjny.
+}
+
+::PULM_1_1_D1::T jest rodzajem F. Arkusz zawiera tylko F. Czy znamy T? {
+=Nie, F jest ogólniejsze#Nie wolno uszczegóławiać bez dowodu.
+~Tak, F oznacza wyłącznie T#F ma co najmniej dwa rodzaje.
+~Nie, F jest częścią T#To inna relacja.
+}
+
+::PULM_1_1_D2::B jest częścią karty K. Co wynika? {
+=Relacja część–całość#To jawnie zdefiniowana relacja.
+~B jest rodzajem K#Nie jest to hierarchia rodzaju.
+~B jest całą kartą#Część nie jest całością.
+}
+
+::PULM_1_1_D3::Zmiana nazwy zachowała definicję; osobno możliwa zmiana zakresu. Co sprawdzić? {
+=Wersję, definicję i mapowanie pojęć#To pozwala rozpoznać równoważność lub zmianę zakresu.
+~Tylko podobieństwo nazwy#Nazwa nie wystarcza do ustalenia znaczenia.
+~Tylko datę druku#Data nie definiuje pojęcia.
+}
