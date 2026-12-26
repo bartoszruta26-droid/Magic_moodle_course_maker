@@ -280,6 +280,28 @@ Rozkład źródeł jest celowy. MRC daje wzorzec skali, ale nie ustala polskich 
 
 Przed recenzją odpowiedz: czy każde odwołanie wyjaśnia twierdzenie w najbliższym akapicie? Czy polecenie pracy z filmem ma odpowiednik tekstowy? Czy etykiety SVG są zrozumiałe bez koloru? Czy opis „przerwij” pojawia się tam, gdzie naprawdę zmienia decyzję? Czy GIFT sprawdza wybór działania, a zadania otwarte pozostają do oceny uzasadnienia? Sam render i poprawny plik nie wystarczają do uznania materiału za gotowy do użytku klinicznego lub importu do konkretnej instancji Moodle.
 
+
+## 16.5.18. Stacja interpretacji seryjnej: porównywalność i brakujące oceny
+
+**Cel:** rozróżnić zmianę wyniku w porównywalnej parze obserwacji od zmiany kompletności dokumentacji. W warsztacie kursanci otrzymują wyłącznie fikcyjne tabele z wynikami, bez oglądania filmu przedstawiającego rzeczywistego pacjenta i bez ponawiania obciążających prób. Punktem odniesienia pozostaje jawny protokół skali MRC; [UKRI – MRC Muscle Scale](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/) przedstawia jej zastosowanie i ograniczenia różnicowania, zwłaszcza w wyższych kategoriach. Nie zamieniaj stopni na procent utraty sprawności.
+
+| Ruch w fikcyjnej karcie | Wizyta A | Wizyta B | Informacja o warunkach | Wniosek |
+|---|---:|---:|---|---|
+| Wyprost nadgarstka P | 3 | 4 | Ten sam protokół, porównywalne warunki | Wyższa kategoria w B; nie obliczaj procentu przyrostu siły |
+| Wyprost nadgarstka L | 4 | 4 | Porównywalne | Taka sama kategoria, nie dowodzi identycznej siły |
+| Zgięcie łokcia P | 4 | — | Próby B nie wykonano z powodu bólu | Brak porównania, nie stopień 0 |
+| Zgięcie łokcia L | 4 | 5 | Inny punkt przyłożenia oporu, bez odtworzenia warunków | Niepewna porównywalność |
+| Zgięcie grzbietowe stopy P | — | 3 | A nie oceniono; B oceniono zgodnie z protokołem | Nowa informacja, nie dowód poprawy |
+| Zgięcie grzbietowe stopy L | 4 | 3 | Porównywalne; dynamika objawów do wyjaśnienia | Niższa kategoria w B; potrzebna ocena kliniczna |
+
+Odczytaj kolumny w dwóch krokach: najpierw sprawdź obecność ważnych wyników, potem porównywalność warunków. W A oceniono pięć z sześciu ruchów, w B również pięć. To po 83,3% wypełnienia pól; równa kompletność nie oznacza, że oceniono dokładnie te same ruchy. Cztery pozycje mają liczby w obu terminach, natomiast tylko trzy mają udokumentowane porównywalne warunki: jedna wyższa kategoria, jedna taka sama i jedna niższa. Nie twórz uśrednionego wyniku ani globalnego wniosku o poprawie z tych wybranych kart. Dla każdej pozycji zapisz także kontekst objawów, jeśli jest znany.
+
+Następnie uzupełnij tabelę dwoma fikcyjnymi informacjami o aktywności: podczas posiłku osoba korzysta z uchwytu dostosowanego do dłoni; w innym środowisku nie ma takiego uchwytu i zgłasza większą trudność. W języku ICF wykonanie czynności w aktualnym otoczeniu i zdolność oceniana w ustalonych warunkach są odrębnymi konstruktami. Zob. [WHO – ICF, przewodnik wprowadzający](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf), część dotycząca kwalifikatorów. Nie wyprowadzaj kwalifikatora ICF arytmetycznie ze stopnia MRC. Opisz zadanie, używaną pomoc, warunki i źródło informacji.
+
+### Sprawdzenie zapisu przed przekazaniem
+
+Prowadzący sprawdza sześć decyzji w tabeli, poprawność trzech rachunków dotyczących kompletności oraz opis źródeł informacji. Krytycznym błędem jest zastąpienie nieocenionego ruchu zerem lub przeoczenie nowego objawu wymagającego pilnej pomocy. W realnej sytuacji świeży deficyt nie powinien czekać na uzupełnienie brakujących pól. Wyniki tej stacji służą ocenie umiejętności interpretacji dokumentacji, nie rozpoznaniu etiologii ani kwalifikowaniu do terapii. Istniejący schemat odciążenia i grawitacji w 16.5.4 pozostaje materiałem pomocniczym; nie zmieniono jego pliku.
+
 ## Materiały audiowizualne i źródła internetowe
 
 Sprawdzenie adresów i metadanych wydawców: 3 grudnia 2026 r. Nagrania linkowane, niekopiowane. Odtwarzanie i napisy nie zostały potwierdzone. Ćwiczenia w rozdziale można wykonać niezależnie od filmu.
