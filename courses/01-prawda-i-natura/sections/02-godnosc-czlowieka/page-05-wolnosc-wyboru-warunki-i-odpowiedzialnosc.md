@@ -131,3 +131,130 @@ flowchart TD
 Publiczną dostępność linków i ich temat sprawdzono 25 grudnia 2026 r. Wersje językowe jednego wydarzenia nie są niezależnymi dowodami. Źródła doktrynalne nie rozstrzygają indywidualnej odpowiedzialności prawnej. Nie reprodukujemy nagrań ani chronionych przekładów.
 
 **Podsumowanie:** szacunek dla wolności nie oznacza obojętności na dobro. Uczy, że działanie ma swój przedmiot i okoliczności, podmiot ma godność, a analiza zewnętrznych faktów ma granice. Tworzenie rzetelnych warunków decyzji jest konkretnym sposobem umacniania odpowiedzialności.
+
+## 9. 🧭 Pracownia zaniechania: powinność, możliwość, czas i granice przypisania odpowiedzialności
+
+### 9.1. Cele i podstawy
+
+W poprzednim warsztacie rozpatrywaliśmy warunki czynnego wyboru: możliwość wykonania, znajomość przedmiotu, dostępność alternatywy i dobrowolność. Niniejsza pracownia stawia inne pytanie. Co można uzasadnić o sytuacji, w której oczekiwane działanie nie zostało wykonane? W codziennym języku łatwo powiedzieć, że ktoś „nic nie zrobił”, a tym samym przesądzić, że ponosi odpowiedzialność za rezultat. W rzetelnej analizie trzeba rozróżnić brak zapisu działania, przyjęcie określonej powinności, dostępność informacji, rzeczywiste możliwości, moment podjęcia decyzji i związek między działaniem a skutkiem.
+
+Po zakończeniu ćwiczenia uczestnik potrafi wskazać, jakie warunki są istotne dla analizy zaniechania, odróżnić obowiązek od samej możliwości udziału, nie przypisywać dobrowolności z braku widocznego działania, przeanalizować następstwo czasowe i zaproponować poprawę organizacyjną. Oceniana jest analiza argumentów i fikcyjnej dokumentacji, nie osobiste sumienie. Nie ustalamy winy prawnej ani kanonicznej, nie interpretujemy cudzej duchowości i nie wymagamy deklaracji religijnej. Nie odgrywamy sytuacji przymusu lub zagrożenia. Wszystkie osoby, terminy i dokumenty zostały wymyślone.
+
+Tomasz z Akwinu w *Summa theologiae* I–II, q. 6, a. 3 rozważa, czy coś może być dobrowolne także bez zewnętrznego aktu. Przyczyną może być zarówno wykonane działanie, jak i brak określonego działania przy zachowaniu odpowiednich warunków jego wykonania. Nie jest to automatyczna zasada utożsamiająca brak aktywności z decyzją. Trzeba rozpatrywać relację między podmiotem, możliwością działania i powinnością. W I–II, q. 71, a. 6 rozwija temat zaniechania w kontekście moralnym, zaznaczając między innymi znaczenie tego, czy jego przyczyna była w mocy podmiotu. Historyczny tekst dotyczy rozumienia czynu i woli, a nie współczesnego regulaminu edukacyjnego.
+
+Katechizm Kościoła Katolickiego 1731 i 1734 opisuje wolność także jako możliwość działania lub niedziałania, a odpowiedzialność wiąże z dobrowolnym charakterem czynu. Punkty 1735–1737 rozróżniają bezpośrednio chciane działania, uwarunkowania ograniczające przypisywalność oraz sytuacje, w których następstwa mogą być przewidywane albo niechciane. Nie wolno utożsamiać nieprzewidzianego następstwa z zamiarem podmiotu. Sama możliwość przewidzenia pewnego skutku również nie rozstrzyga wszystkich właściwości moralnych sytuacji; potrzebne są pozostałe warunki. To oficjalne przedstawienie nauczania katolickiego; karta, którą proponujemy dalej, jest własnym narzędziem dydaktycznym wspierającym precyzję opisu, a nie testem stanu sumienia.
+
+Rozpatrzmy prosty przypadek. W fikcyjnej pracowni do terminu nie odnotowano korekty tekstu. To, że tekst pozostał niepoprawiony, może stworzyć potrzebę poprawy. Nie wynika jeszcze, czy konkretny uczestnik miał przyjęte zadanie korekty, czy posiadał aktualną wersję, czy mógł wykonać poprawkę i czy wiedział o jej konieczności. Nawet przy jasno określonej odpowiedzialności mogą być potrzebne dodatkowe informacje o okolicznościach. Z kolei stwierdzenie, że uczestnik nie przyjął roli, nie oznacza, że nikt nie miał odpowiedzialności za cały proces. Właściwa analiza zachowuje dwa pytania: kto zgodnie z opisem projektu miał wykonać określone zadanie i jak zapewnić wykonanie celu, jeżeli zadanie pozostaje otwarte.
+
+Dla potrzeb warsztatu użyjemy czterech pól: **P — powinność**, wynikająca z autentycznie uzgodnionej roli w fikcyjnym przedsięwzięciu; **I — informacja**, czyli jaka wiadomość była dostępna i kiedy; **M — możliwość**, obejmująca rzeczywisty dostęp do zasobu, czas oraz kompetencje; **S — skutek**, czyli co odnotowano po upływie umownego terminu. Żadne z tych pól nie jest etykietą całej osoby. Zapis „nie ustalono” należy zachować odrębnie od wartości „tak” i „nie”. Jeżeli nie odnotowano wykonania, nie znaczy to automatycznie, że brak było działania. W praktyce edukacyjnej rzetelna karta powinna odróżnić stan rzeczy od stanu dokumentacji.
+
+| Pole | Pytanie | Niedozwolone skrócenie argumentu |
+|---|---|---|
+| P | Czy konkretny zakres pracy był rzeczywiście przyjęty? | Kto mógł pomóc, z pewnością miał obowiązek pomagać |
+| I | Czy osoba miała właściwą informację w odpowiednim czasie? | Wysłano wiadomość, więc na pewno ją zrozumiano |
+| M | Czy zadanie mogło zostać wykonane w danych warunkach? | Posiadanie umiejętności oznacza dostęp do zasobu |
+| S | Czy potwierdzono niewykonanie albo tylko brak zapisu? | Skutek dowodzi wcześniejszej motywacji |
+
+![Cztery pola: powinność, informacja, możliwość i skutek, osobno oznaczone pytania o podstawę wniosku](wolnosc-zaniechanie-cztery-pola.svg)
+
+*Autorska infografika. P, I, M oraz S są polami opisu fikcyjnej sytuacji. Nie stanowią skali moralnej wartości człowieka.*
+
+```mermaid
+flowchart TD
+ A["Nie odnotowano działania"] --> B["Czy działanie było uzgodnioną powinnością?"]
+ B -->|Brak podstawy| C["Nie przypisuj obowiązku na podstawie możliwości"]
+ B -->|Uzgodnione| D["Sprawdź wiadomość, czas i dostęp"]
+ D --> E{"Czy wykonanie było możliwe?"}
+ E -->|Nieustalone| F["Zapisz niewiadome, nie przypisuj winy"]
+ E -->|Tak / nie| G["Oddziel okoliczności i skutek"]
+ C --> H["Przegląd warunków i naprawa organizacyjna"]
+ F --> H
+ G --> H
+```
+
+**Opis alternatywny:** zacznij od stanu dokumentacji. Sprawdź, czy działanie było uzgodnioną powinnością. Nie przypisuj obowiązku na podstawie samej możliwości. Jeśli zadanie było przyjęte, sprawdź wiadomość, czas, dostęp i warunki jego wykonania. Oddziel skutek od okoliczności i zaznacz niewiadome. Na końcu rozważ odpowiednią poprawę organizacyjną bez pochopnego orzekania o winie osoby.
+
+### 9.2. 🧪 Praktyka — cztery fikcyjne protokoły
+
+#### Stacja A. Możliwość nie oznacza przyjętego zadania
+
+Pracownia „Redakcja” przygotowuje stronę informacyjną z trzema częściami. A przyjęła zadanie opracowania wstępu. B posiada umiejętność redakcji, lecz zaproszono ją jedynie na spotkanie informacyjne i nie przyjęła żadnej roli. C zadeklarowała opracowanie bibliografii. Nie ustalono wykonawcy środkowej części. Po umownym terminie strona pozostaje bez środkowej części, a w fikcyjnym protokole pojawia się zdanie: „B zaniedbała swój obowiązek, bo mogła napisać tę część”.
+
+Najpierw odtwórz trzy uzgodnione statusy: zadanie A, status zaproszenia B oraz zadanie C. Zaznacz, że środkowa część nie ma przypisanej osoby. Wyróżnij umiejętność B jako informację o potencjalnym zasobie, nie jako dowód przyjętej powinności. Nie wiemy, czy B miała czas, dostęp do materiału i chęć wykonania tej dodatkowej pracy. Nawet jeśli umiejętność jest potwierdzona, nie rozstrzyga zakresu jej uzgodnionych ról.
+
+| Element | Stan w fikcyjnym protokole |
+|---|---|
+| Wstęp | Przypisany A |
+| Środkowa część | Nie przypisano zadania |
+| Bibliografia | Przypisana C |
+| B | Zaproszona; umiejętność redakcji, brak przyjętej roli |
+
+**Rozwiązany przykład:** „Nie ukończono środkowej części. Przed terminem nie ustalono wykonawcy. B nie przyjęła takiego zadania, dlatego brak podstaw do twierdzenia, że nie wykonała własnej uzgodnionej roli. Pozostaje potrzeba wskazania wykonawcy i sprawdzenia dostępnych zasobów”. Nie oznacza to, że samo zaproszenie zawsze wyklucza wszelkie inne powinności. W karcie nie podano jednak żadnego dodatkowego źródła odpowiedzialności. Nie formułujemy twierdzenia wykraczającego poza zakres danych.
+
+Praca ucznia: zaproponuj dwie neutralne wersje następnego kroku: otwarte zaproszenie do podjęcia zadania lub ustalenie nowego terminu przez uprawnionego koordynatora fikcyjnego projektu. W obu wersjach pozostaw wyraźną możliwość odmowy przez B, a odpowiedzialność za przydział oddziel od wykonania treści. Nie dodawaj konsekwencji niezwiązanych z rolą. Nie przenoś przykładu na zatrudnienie, prawo lub urzędową odpowiedzialność, ponieważ nie ma w arkuszu żadnych danych pozwalających na takie przypisanie.
+
+#### Stacja B. Wiedza przed terminem i wiedza po terminie
+
+W fikcyjnym zespole „Arkusz” osoba D podjęła się weryfikacji czterech odsyłaczy przed godziną 15.00, korzystając z pliku W1. O 14.45 koordynator zastąpił plik nową wersją W2, w której zmieniono dwa odsyłacze. Wiadomość o W2 pojawiła się w systemie o 15.10. Raport o 15.15 wskazuje, że D nie skontrolowała dwóch nowych odsyłaczy, stwierdzając, że ich brak weryfikacji jest dowodem nieuważności.
+
+Narysuj prostą oś czasu od chwili ustalenia zadania do 15.15. Oddziel datę zmiany pliku, datę pojawienia się wiadomości i pierwotny termin. Wiadomość wysłana po terminie nie może być podstawą stwierdzenia, że przed terminem była dostępna. Nie wiadomo również, czy D niezależnie zauważyła zmianę wersji. Należy więc zachować tę niewiadomą, nie przypisując stanu wiedzy na podstawie późniejszej informacji.
+
+**Rozwiązany przykład:** „D przyjęła zadanie dotyczące W1 do 15.00. Wersję W2 zmieniono o 14.45, wiadomość pojawiła się o 15.10. Nie wiemy, czy D miała wcześniej dostęp do W2. Dwa nowe odsyłacze w W2 nie zostały potwierdzone. Potrzebne jest uzgodnienie zakresu i terminu kontroli nowej wersji”. To nie jest uniewinnienie w jakimkolwiek postępowaniu. Jest to opis granic danych, który pozwala zaplanować brakującą kontrolę. Znajomość wyniku w późniejszym momencie nie uzasadnia automatycznego przypisywania tej samej wiedzy wcześniej.
+
+Praca ucznia: przygotuj drugi wariant B2, w którym wiadomość o zmianie pojawiła się o 14.00, nie wiadomo natomiast, czy D miała wówczas dostęp do systemu. Porównaj sytuacje. W pierwszej wiemy, że wiadomość wysłano po terminie. W drugiej wysłano wcześniej, ale nie znamy odbioru. Żadna z tych informacji nie jest identyczna z potwierdzonym zapoznaniem się z treścią. Podaj jedno pytanie o warunki organizacyjne, np. czy istniał uzgodniony sposób informowania o zmianie wersji. Nie żądaj prywatnych wyjaśnień dotyczących sumienia lub przekonań.
+
+#### Stacja C. Przyjęte zadanie i niedostępny zasób
+
+W pracowni „Mapa” osoba E przyjęła zadanie przygotowania wersji dużym drukiem na podstawie dostarczonego tekstu. Osoba F przyjęła zadanie przekazania pliku w uzgodnionym formacie. Do terminu F dostarczyła nieczytelną kopię, a źródłowy plik pozostał niedostępny dla E. Karta E zawiera notatkę, że nie udało się otworzyć materiału. Koordynator w raporcie zapisał „E nie chciała przygotować wersji dużym drukiem, bo do terminu nie powstała”.
+
+Rozdziel w arkuszu przyjęte zadanie E od jego warunków. Potwierdzone jest zobowiązanie do przygotowania wersji i fakt, że w danym momencie nie była ukończona. Mamy także zapis o niedostępnym zasobie. Nie wiem, jakie faktycznie działania E podjęła poza odnotowaną próbą otworzenia materiału. Nie znamy też przyczyny dostarczenia nieczytelnej kopii przez F. Obie sprawy wymagają odrębnego rozpatrzenia.
+
+**Modelowa korekta:** „Wersja dużym drukiem pozostaje niegotowa. E i F przyjęły odrębne zadania. Karta E wskazuje niedostępność pliku źródłowego; nie ma podstawy do przypisania E braku chęci. Należy ustalić dostęp do poprawnego pliku i nowy termin”. Wyjaśnij, dlaczego samo usunięcie słowa „nie chciała” nie kończy pracy koordynatora. Odpowiedzialne działanie obejmuje także przywrócenie warunków wykonania, zgodnie z uzgodnionymi rolami. Nie oznacza to automatycznego przejęcia zadania F przez E ani narzucenia dodatkowego czasu pracy.
+
+Praca ucznia: uzupełnij kartę P–I–M–S dla E. Pole P: przyjęte zadanie, pole I: użytkowniczka miała informację o celu, pole M: brak użytecznego źródła, pole S: materiał niegotowy. Następnie odnotuj brak informacji o innych możliwościach wykonania. Gdy w fikcyjnym wariancie C2 pojawia się dostępny równoważny plik, można rozpatrzyć nową sytuację, ale nie wolno wstecznie twierdzić, że istniał już w pierwotnym terminie. Opisz, w jakim czasie został udostępniony i czy uzgodniono użycie zamiennika.
+
+#### Stacja D. Brak wpisu, niewykonanie i naprawa
+
+Fikcyjna pracownia „Podsumowanie” kończy opracowanie dwudziestu kart. Raport przedstawia pięć pozycji bez znacznika potwierdzenia. Autor wpisuje „Pięć kart nie zostało wykonanych, zatem należałoby ukarać pięciu wykonawców”. W dokumentacji nie ma osobnych informacji o wykonaniu i potwierdzeniu. Nie wiadomo również, czy pięć kart miało odrębnych wykonawców. Rozpoznaj trzy nieuzasadnione elementy zdania: utożsamienie braku potwierdzenia z niewykonaniem, utożsamienie liczby kart z liczbą osób, oraz automatyczne przypisanie odpowiedzialności i konsekwencji.
+
+Zapisz dwie możliwe konfiguracje zgodne z tym samym raportem: wszystkie pięć kart wykonano, ale nie zapisano potwierdzenia; albo żadnej z nich nie wykonano, a brak potwierdzenia odpowiada rzeczywistemu brakowi. Są także konfiguracje mieszane. Nie wybieramy bez dodatkowych danych. Raport mówi jedynie, że pięć z dwudziestu pozycji nie ma potwierdzenia. Informacja nie rozstrzyga, ilu osób dotyczy sprawa, i nie jest podstawą oceny intencji.
+
+**Przykład rozwiązany:** „Potwierdzenie odnotowano dla piętnastu z dwudziestu kart. Pięć nie ma znacznika potwierdzenia. Wymaga ustalenia stan każdej pozycji i powiązanie jej z przypisaną rolą. Do czasu weryfikacji nie twierdzimy, że pięć kart nie zostało wykonanych, ani nie przypisujemy odpowiedzialności pięciu osobom”. Poprawa organizacyjna nie polega na uzupełnieniu brakujących znaczników domyślną wartością, tylko na wyraźnym rozdzieleniu stanów dokumentacji. Nie formułujemy porady prawnej, dotyczącej sankcji lub zatrudnienia.
+
+Praca ucznia: stwórz trzystatusową legendę: „wykonano, potwierdzono”, „nie wykonano, potwierdzono brak”, „stan nieustalony”. Dodaj osobne pole wskazujące, czy przyjęto działanie naprawcze. Uzasadnij, dlaczego przyjęcie propozycji poprawy może stanowić niezależny akt odpowiedzialności i współpracy, ale samo nie przesądza, kto był wcześniej odpowiedzialny za powstanie problemu. Takie podejście umożliwia poprawę bez zmiany faktów wstecz.
+
+W dodatkowej wersji D2 jeden wykonawca zgłasza dobrowolnie, że może ponownie sprawdzić wszystkie pięć niepotwierdzonych kart, ale nie jest autorem żadnej z nich. Inny wykonawca przyjmuje zadanie poprawienia jednej karty, której stan uznano za niegotowy. Obie nowe role są różne od rozpatrywania historii pierwotnego wykonania. W protokole zapisz je z aktualnym terminem i wyraźnie oddziel od wcześniejszych zadań. Nie nazywaj pierwszej osoby sprawcą brakujących znaczników tylko dlatego, że podejmuje ich późniejszą kontrolę. Nie nazywaj drugiej osoby pierwotnym autorem niegotowej karty bez odpowiedniej informacji. Takie rozróżnienie jest konkretnym sposobem poszanowania prawdy w organizacji: pozwala ludziom przyjąć pomocniczą rolę bez automatycznego przypisywania im błędów innych osób. Przedstaw w dwóch krótkich zdaniach, co zostało ustalone teraz i czego nadal nie wiadomo o okresie wcześniejszym. Za poprawne rozpoznanie historii i obecnej decyzji nie wymaga się żadnego wyznania winy.
+
+### 9.3. ✍️ Samodzielna praca i klucz
+
+1. **Rola:** na podstawie A odróżnij przyjętą pracę, umiejętność i nieobsadzone zadanie. Klucz: A i C mają przyjęte role, B dysponuje umiejętnością, ale nie przyjęła zadania; środkowa część nieprzypisana.
+2. **Czas informacji:** dla B oraz B2 wpisz termin, moment wysłania informacji i niewiadomą. Klucz: 15.00 i 15.10 w B, 15.00 i 14.00 w B2; odpowiednio brak podstaw do wcześniejszej dostępności wiadomości i brak potwierdzenia odbioru.
+3. **Zasób:** przygotuj cztery pola dla E. Klucz: zadanie przyjęte, cel znany, plik nieczytelny, materiał niegotowy; brak podstaw do przypisywania motywacji.
+4. **Stan dokumentacji:** popraw raport D. Klucz: piętnaście potwierdzeń, pięć bez potwierdzenia; liczba wykonawców nieustalona; potrzebna weryfikacja statusów i ról.
+
+Rubryka: 3 punkty na stację, 12 łącznie. A — rozróżnienie roli, zasobu i luki; B — poprawny porządek, rozdzielenie wysłania/odbioru, niewiadoma; C — przyjęta rola i skutek, brak zasobu, granica wniosku; D — status wpisów, właściwa jednostka, brak domniemanej odpowiedzialności. Oceniamy opis, nie wyznanie, stan sumienia lub osobiste doświadczenie. Karta jest narzędziem namysłu, nie orzeczeniem.
+
+### 9.4. 📱 Storyboard H5P — NIEOPERACYJNA SPECYFIKACJA
+
+Czytelne lokalne wzorce tego kursu to QuestionSet; nie potwierdzono bogatego formatu prezentacji w pozostałych skompresowanych pakietach. Nie deklarujemy działającego H5P. Proponowany typ po weryfikacji zgodności: Interactive Book lub Course Presentation z odkrywaniem części planszy, bez wymyślania wersji bibliotek.
+
+| Ekran | Widok i ręczne działanie | Feedback |
+|---|---|---|
+| 1 | Odsłoń cztery pola P–I–M–S na SVG | Każde dotyczy innego rodzaju informacji |
+| 2 | Przyporządkuj przyjęte zadania A i C | Umiejętność B nie oznacza przyjętego zadania |
+| 3 | Ułóż znaczniki 14.45, 15.00, 15.10 | Wiedza późniejsza nie jest wcześniejszą |
+| 4 | Rozdziel zadanie E od źródła pliku | Brak zasobu nie oznacza braku chęci |
+| 5 | Uporządkuj statusy kart D | Brak potwierdzenia ≠ potwierdzenie braku |
+| 6 | Napisz neutralną notatkę naprawczą | Zapisz fakt, niewiadomą i możliwy następny krok |
+
+Projektowane fazy są ręcznie odsłaniane, a rzeczywisty SVG jest statyczny, bez skryptów i bez automatycznej animacji. Pełny odpowiednik tekstowy to powyższe stacje. W projektowanym rozwiązaniu interakcje muszą mieć odpowiednik klawiaturowy i tekstowy; render i działanie nie zostały zweryfikowane. Nie oznaczamy materiału jako gotowego pakietu.
+
+### 9.5. 🌍 Źródła i materiały wielojęzyczne
+
+- Tomasz z Akwinu, [*Summa theologiae*, I–II q.6 a.3](https://www.newadvent.org/summa/2006.htm), [I–II q.71 a.6](https://www.newadvent.org/summa/2071.htm), przekład EN. Argument filozoficzno-teologiczny, nie regulamin postępowania.
+- [KKK 1731–1737](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html), oficjalne nauczanie katolickie, także [ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a3_sp.html) i [DE](https://www.vatican.va/archive/catechism_ge/p3s1c1a3_ge.htm).
+- [St. Thomas Aquinas on Voluntary Action & Moral Responsibility](https://www.youtube.com/watch?v=6PPmAojctb8), EN, 2022 według indeksu, autor kanału niepotwierdzony w dostępnym opisie. Pomocnicza prezentacja o warunkach działania; porównaj z tekstem źródłowym.
+- Vitor Lima, [Introdução à Ética (Filosofia Moral), Aula 44](https://www.youtube.com/watch?v=MBOg3fAAl2A), 8.11.2021, PT, Brazylia; wykład obejmuje wolność, autonomię i odpowiedzialność. Nie stanowi dokumentu Magisterium.
+- João Dias, [Conceitos Fundamentais da Ética: Dever, Responsabilidade e Liberdade](https://www.youtube.com/watch?v=mf5tNG-5m3M), PT, 16.09.2020; lekcja podstawowych pojęć etyki, region autora niepotwierdzony.
+
+Metadane i publiczne adresy zweryfikowano 26.12.2026, bez odtwarzania i bez potwierdzenia indywidualnych licencji i napisów. Tylko linki, bez kopiowania nagrań. Autorskie tabele i grafika nie przedstawiają danych rzeczywistych osób.

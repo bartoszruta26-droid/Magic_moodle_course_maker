@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Cztery pola analizy zaniechania</title>
+<desc id="desc">Cztery karty: P powinność, I informacja, M możliwość, S skutek. Każda zawiera osobne pytanie i przykład. U dołu wniosek: nie przypisuj winy bez podstaw, oddziel naprawę organizacji od przypisania odpowiedzialności.</desc>
+<rect width="1000" height="620" fill="#f3f6fa"/>
+<rect width="1000" height="88" fill="#18314a"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="700" fill="#fff">Zaniechanie: co dokładnie wiemy?</text>
+<text x="37" y="72" font-family="sans-serif" font-size="17" fill="#e1edf6">P • I • M • S — cztery pola fikcyjnej dokumentacji</text>
+<g font-family="sans-serif" fill="#18314a">
+<rect x="34" y="113" width="454" height="184" rx="14" fill="#fff" stroke="#68849e" stroke-width="2"/>
+<rect x="50" y="129" width="42" height="40" rx="8" fill="#d5e9f6"/><text x="64" y="157" font-size="24" font-weight="700">1</text>
+<text x="108" y="157" font-size="25" font-weight="700">P — POWINNOŚĆ</text>
+<text x="53" y="199" font-size="20">Czy zadanie rzeczywiście przyjęto?</text>
+<rect x="53" y="223" width="406" height="40" rx="6" fill="#d5e9f6"/><text x="65" y="249" font-size="18">Umiejętność ≠ przyjęta rola</text>
+<rect x="512" y="113" width="454" height="184" rx="14" fill="#fff" stroke="#68849e" stroke-width="2"/>
+<rect x="528" y="129" width="42" height="40" rx="8" fill="#f5e6be"/><text x="542" y="157" font-size="24" font-weight="700">2</text>
+<text x="585" y="157" font-size="25" font-weight="700">I — INFORMACJA</text>
+<text x="532" y="199" font-size="20">Kiedy udostępniono wiadomość?</text>
+<rect x="532" y="223" width="406" height="40" rx="6" fill="#f5e6be"/><text x="544" y="249" font-size="18">15.00 termin / 15.10 wiadomość</text>
+<rect x="34" y="317" width="454" height="184" rx="14" fill="#fff" stroke="#68849e" stroke-width="2"/>
+<rect x="50" y="333" width="42" height="40" rx="8" fill="#daedde"/><text x="64" y="361" font-size="24" font-weight="700">3</text>
+<text x="108" y="361" font-size="25" font-weight="700">M — MOŻLIWOŚĆ</text>
+<text x="53" y="403" font-size="20">Czy zasób był dostępny?</text>
+<text x="53" y="435" font-size="20">? Plik nieczytelny</text>
+<text x="53" y="466" font-size="17">Brak zasobu nie oznacza braku chęci.</text>
+<rect x="512" y="317" width="454" height="184" rx="14" fill="#fff" stroke="#68849e" stroke-width="2"/>
+<rect x="528" y="333" width="42" height="40" rx="8" fill="#d5e9f6"/><text x="542" y="361" font-size="24" font-weight="700">4</text>
+<text x="585" y="361" font-size="25" font-weight="700">S — SKUTEK</text>
+<text x="532" y="403" font-size="20">15 potwierdzeń, 5 bez wpisu</text>
+<text x="532" y="435" font-size="20">? Stan wykonania nieustalony</text>
+<text x="532" y="466" font-size="17">Brak wpisu ≠ potwierdzenie braku.</text>
+<rect x="34" y="521" width="932" height="72" rx="12" fill="#18314a"/>
+<text x="54" y="551" font-size="21" font-weight="700" fill="#fff">Zapisz niewiadome i popraw warunki działania bez pochopnego osądu.</text>
+<text x="54" y="577" font-size="18" fill="#e1edf6">Naprawa organizacyjna nie jest orzeczeniem o sumieniu.</text>
+</g>
+</svg>
