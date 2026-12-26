@@ -2319,7 +2319,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.5. Pokora i uzasadniona duma
 - Plik: `39_05_pokora_i_uzasadniona_duma.md`
-- Status: materiał praktyczny w rozbudowie (1069 słów treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny, cel objętości osiągnięty (2522 słowa treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](39_05_pokora_i_uzasadniona_duma.md)
 - [Bank pytań GIFT](question-bank/39_05.gift)
 

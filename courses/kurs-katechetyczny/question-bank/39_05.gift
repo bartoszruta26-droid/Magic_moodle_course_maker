@@ -33,3 +33,39 @@
 ~Tak, jeśli plan brzmi przekonująco.#Brak wykonania.
 ~Tak, gdy osoba jest pochwalona.#Pochwała nie potwierdza zapisu.
 }
+
+::KAT3905_07::Czy Tomaszowe pojęcie wielkoduszności oznacza konieczność przyjmowania każdego dużego zadania? {
+=Nie, znaczenie mają cel, realne możliwości i odpowiedzialność.#Wielkoduszność nie jest bezgranicznym zobowiązaniem.
+~Tak, odmowa zawsze jest brakiem pokory.#Nie wolno tak uogólniać.
+~Tak, jeśli zadanie zapewnia uznanie.#Pochwała nie rozstrzyga dobra działania.
+}
+
+::KAT3905_08::Sześć z dziesięciu zadań potwierdzono, dwa mają jedynie szkice. Jaki jest udział ukończonych? {
+=60 procent.#Szkic nie jest zweryfikowanym ukończeniem.
+~80 procent.#To udział co najmniej rozpoczętych.
+~100 procent.#Nie wszystkie zadania wykonano.
+}
+
+::KAT3905_09::Czy trzeba przyjąć winę za nieustalone zdarzenie, by okazać pokorę? {
+=Nie, odpowiedzialność powinna odpowiadać faktom.#Pokora nie wymaga fałszywego oskarżania siebie.
+~Tak, niezależnie od źródeł.#To sprzeczne z prawdą.
+~Tak, jeżeli ktoś ma wyższą pozycję w grupie.#Pozycja nie ustanawia faktów.
+}
+
+::KAT3905_10::Czy osoba po przeprosinach musi natychmiast odnowić relację? {
+=Nie, należy uszanować granice i bezpieczeństwo.#Nie utożsamia się przebaczenia z przymusem kontaktu.
+~Tak, bez względu na okoliczności.#Może to naruszyć bezpieczeństwo.
+~Tak, jeżeli grupa udzieliła uznania przepraszającemu.#Grupa nie decyduje o granicach osoby.
+}
+
+::KAT3905_11::Członek zespołu nie chce, aby jego nazwisko wymieniono publicznie. Jak uznać wkład? {
+=Uszanować prywatność i opisać kategorię wkładu bez niepotrzebnej identyfikacji.#Wdzięczność nie wymaga przymusu.
+~Ujawnić nazwisko bez podstawy.#To narusza granice.
+~Przypisać jego pracę innej osobie.#Nie jest rzetelne.
+}
+
+::KAT3905_12::Czy wyróżnienie publiczności dowodzi wygranej w odrębnym konkursie jurorskim? {
+=Nie, należy opisać konkretny rodzaj uznania i brak danych o drugim konkursie.#Sukcesu nie rozszerza się bez dowodu.
+~Tak, wszystkie wyróżnienia są równoważne.#To różne kryteria.
+~Tak, jeśli autor czuje dumę.#Odczucie nie ustala wyniku konkursu.
+}
