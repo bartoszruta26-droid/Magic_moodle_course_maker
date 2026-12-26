@@ -510,6 +510,166 @@ Wzorzec ten wymaga konsultacji specjalistycznej. Diagnostyka może obejmować oc
 
 Lukrecja, także w herbatkach, cukierkach, suplementach i preparatach ziołowych, może zawierać kwas glicyryzynowy. Jego metabolity hamują 11β-HSD2, przez co kortyzol może aktywować receptor mineralokortykoidowy. Możliwe są nadciśnienie, hipokaliemia, zasadowica metaboliczna, niska renina i niskie stężenie aldosteronu. Wywiad powinien obejmować konkretne produkty i częstość ich spożywania, a nie tylko pytanie o „leki”.
 
+#### 9.2.1. 🔎 Pracownia wykazu produktów – udokumentowany skład, wzmianka o używaniu i zależności czasowe
+
+**Cel:** uczestnik potrafi w szkoleniowym archiwum rozróżnić nazwę produktu, udokumentowaną deklarację składnika, uzyskanie produktu, deklarowaną ekspozycję oraz stan wiedzy o jej przebiegu. Uczy się, dlaczego wzmianka o lukrecji lub produktach ziołowych może mieć znaczenie dla wywiadu endokrynologicznego, ale nie jest samodzielnym dowodem przyczyny nadciśnienia. Potrafi przygotować neutralne podsumowanie brakujących informacji, zachować rozbieżności między źródłami i przekazać je do odpowiedniej profesjonalnej oceny, bez proponowania zmian leczenia.
+
+**Czas:** 145 minut, z czego 105 minut praktycznej pracy na fikcyjnych kartach, tabelach i osiach. Nie zbieramy prawdziwych etykiet używanych przez uczestników, nie pytamy o ich stan zdrowia ani codzienne preparaty. Żadna karta nie zawiera rzeczywistych produktów, nazw handlowych, dawek lub instrukcji używania składników. Oznaczenia L i K reprezentują wyłącznie kategorie szkoleniowe. W szczególności nie przyjmujemy, że istnieje prosta i uniwersalna granica bezpieczeństwa spożycia lukrecji. Nie proponujemy żadnego podania produktu, odstawienia lub zmiany terapii, ponownej ekspozycji czy testu.
+
+##### 🧠 Czym różni się mechanizm od ustalenia ekspozycji?
+
+Omówiony wyżej mechanizm jest przykładem sytuacji, w której efekt przypominający nadmiar mineralokortykoidów może zależeć od innych zjawisk niż nadmiar samego aldosteronu. Wpływ składników lukrecji i ich metabolitów na działanie 11β-HSD2 oraz możliwe działania niepożądane są omawiane w piśmiennictwie endokrynologicznym i oficjalnych materiałach dotyczących bezpieczeństwa [A1–A3]. NCCIH zwraca uwagę na możliwość poważnych działań niepożądanych i interakcji. Europejska Agencja Leków publikuje dokumentację oceny surowca roślinnego, której wersję i status należy sprawdzać przed wykorzystaniem. Sama obecność nazwy rośliny nie informuje o ilości konkretnego składnika i nie pozwala obliczyć rzeczywistej ekspozycji.
+
+Rozumowanie wymaga zachowania kilku niezależnych poziomów. Po pierwsze, produkt może mieć nazwę sugerującą określony smak. Po drugie, dostępny opis składu może, lecz nie musi, wskazywać roślinę albo konkretny składnik chemiczny. Po trzecie, osoba może posiadać produkt, ale nie korzystać z niego. Po czwarte, jeżeli zgłosi korzystanie z produktu, nie zawsze można ustalić wersję produktu i wszystkich szczegółów ekspozycji. Wreszcie nawet potwierdzenie kolejności zdarzeń nie ustala przyczynowości. Właściwe interpretowanie tych informacji w realnym kontekście należy do specjalistów.
+
+Na potrzeby ćwiczenia kategoria L oznacza, że w fikcyjnej karcie składu wyraźnie zapisano interesujący składnik modelowy. Nie jest to rzeczywista zawartość glicyryzyny, nie przypisujemy jej jednostki ani działania farmakologicznego. K oznacza odmienny składnik modelowy. Zdarzenie W to zgłoszenie użycia danego produktu przez fikcyjnego autora zapisu, natomiast N to jednoznaczne, odnotowane zaprzeczenie użyciu w określonym przedziale. Znak U informuje, że nie wiadomo. Nie są to kategorie ryzyka klinicznego.
+
+| Rodzaj zapisu | Odpowiada na pytanie | Czego sam nie rozstrzyga |
+|---|---|---|
+| Nazwa/smak | jak produkt został nazwany? | pełnego składu |
+| Karta składu | co zadeklarowano w dokumencie danej wersji? | rzeczywistej ilości użytej przez osobę |
+| Zapis uzyskania | czy odnotowano uzyskanie produktu? | czy z niego korzystano |
+| Zgłoszenie użycia | co osoba zgłosiła w danym zakresie? | mechanizmu objawów |
+| Treść korekty | co zmieniono w poprzednim dokumencie? | czy zmienił się produkt, jeżeli korekta dotyczyła tylko zapisu |
+| Nieustalone | czego brak w dostępnej informacji? | negatywnego wyniku ani odmowy |
+
+W praktyce dokumentacyjnej nazwa i kategoria produktu powinny znajdować się obok siebie, gdyż nie są synonimami. Smak lub aromat nie określa dawki i nie ustala, czy określony składnik chemiczny jest obecny. Celem ćwiczenia jest poprawne nazwanie statusu źródeł, nie ocena etykiety rzeczywistego produktu. 
+
+##### 🗺️ Diagram śledzenia źródeł (autorski)
+
+```mermaid
+flowchart TD
+    A["Fikcyjna nazwa produktu"] --> B["Źródło i wersja opisu składu"]
+    A --> C["Zdarzenie uzyskania"]
+    C --> D["Zgłoszenie używania / nieużywania / U"]
+    B --> E["Sprawdzenie powiązania wersji"]
+    D --> E
+    E --> F["Oś czasu i zakres informacji"]
+    F --> G["Raport faktów i niepewności"]
+    G --> H["Bez przypisywania przyczynowości"]
+```
+
+**Podpis i alt:** autorski schemat oddziela nazwę od udokumentowanego składu oraz uzyskanie od zgłoszenia użycia. Dopiero po określeniu wersji i czasu porządkuje się informacje. Raport nie rozstrzyga mechanizmu zdrowotnego na podstawie tych kart. Nie jest to algorytm diagnostyczny ani instrukcja stosowania produktu.
+
+##### ✍️ Pracownia A: nazwa i skład w czterech niezależnych dokumentach (25 min)
+
+Archiwum szkoleniowe zawiera cztery fikcyjne nazwy, które nie są markami rzeczywistych produktów. Etykieta A ma nazwę „Ciemny smak”, B „Mieszanka korzenna”, C „Pastylka modelowa”, D „Napój modelowy”. W tym ćwiczeniu nie występują rzeczywiste ilości składników.
+
+| Karta | Nazwa | Opis składu | Zdarzenie uzyskania | Zgłoszenie użycia |
+|---|---|---|---|---|
+| A1 | Ciemny smak | brak dokumentu | tak | W |
+| B1 | Mieszanka korzenna | zawiera zadeklarowane L | tak | U |
+| C1 | Pastylka modelowa | skład K, o L brak informacji | nieustalone | W |
+| D1 | Napój modelowy | pełny modelowy wykaz nie zawiera L | tak | N |
+
+**Zadanie 1.** Dla każdej karty zapisz osobno, czy można ustalić nazwę, status deklaracji L i zgłoszenie użycia. Dla A1 nie wyszukuj składu na podstawie nazwy. Dla C1 odróżnij obecność K od braku informacji o L. Dla D1 nie zmieniaj zaprzeczenia użyciu na brak posiadania produktu.
+
+**Zadanie 2.** Wskaż, w ilu kartach występuje jawna deklaracja L, w ilu zgłoszono użycie W, a w ilu jednocześnie występuje deklaracja L oraz W. Następnie zapisz, czy na podstawie tej tabeli można wyliczyć ilość ekspozycji. Przygotuj krótkie podsumowanie dla fikcyjnego zespołu przeglądającego dokumentację.
+
+**Rozwiązanie:**
+
+| Karta | Status składnika L | Status używania | Co pozostaje nieznane |
+|---|---|---|---|
+| A1 | U | W | skład i wersja produktu |
+| B1 | zadeklarowany L | U | czy korzystano z produktu |
+| C1 | U | W | informacja o L; wpis K jej nie zastępuje |
+| D1 | brak L w zadanym pełnym wykazie | N | rzeczywisty skład poza zakresem modelu |
+
+Jedna karta B1 zawiera jawną deklarację L. Występują dwa zgłoszenia W, A1 i C1. Nie ma żadnego wiersza zawierającego jednocześnie jawną deklarację L oraz W. Nie wynika z tego brak rzeczywistej ekspozycji w jakimkolwiek przypadku. Dla A1 i C1 nie mamy informacji o L, dla B1 o użyciu. Nie znamy ilości, a w kartach nie występują jednostki rzeczywistego spożycia. Rzetelny raport nie formułuje wartości ilościowej.
+
+Przykład: „Dostępne są cztery fikcyjne karty produktów, z których jedna zawiera deklarację modelowego składnika L, bez informacji o używaniu. Dwie inne zawierają zgłoszenie użycia, jednak nie ustalono deklaracji L. Karta D1 zawiera pełny wykaz deklarowany w modelu i odnotowane zaprzeczenie użyciu. Nie można ustalić połączonego statusu ani ilości ekspozycji”. To wystarcza do ćwiczenia. Niedopuszczalne jest dopisywanie prawdziwego składu czy rozpoznania z nazwy „Ciemny smak”.
+
+##### 🗂️ Pracownia B: zmiana wersji i tożsamość produktu (25 min)
+
+W archiwum ćwiczebnym przechowywane są dokumenty dwóch wersji tej samej fikcyjnej nazwy „Mieszanka M”. Wszystkie kody są symboliczne, nie odpowiadają partiom żadnej rzeczywistej sprzedaży.
+
+| Dokument | Kod wersji | Treść | Czas dokumentu | Relacja źródłowa |
+|---|---|---|---|---|
+| D1 | V1 | deklaracja L | alfa | pierwotna karta składu |
+| D2 | V2 | deklaracja K, brak L według pełnego modelowego wykazu | beta | inna wersja składu |
+| D3 | nieustalony | wpis „Mieszanka M”, zgłoszenie W | gamma | notatka, brak wersji |
+| D4 | V1 | kopia deklaracji L | gamma | kopia D1 |
+| D5 | V2 | odnotowane uzyskanie | beta | wpis, bez zgłoszenia użycia |
+| D6 | V1? | wzmianka o zgłoszeniu W | gamma | pytajnik w źródle |
+
+**Polecenia:** utwórz oś wersji V1 oraz V2; przypisz do każdej wyłącznie dokumenty, które jednoznacznie wskazują właściwą wersję. Oddziel czynność sporządzenia kopii od okresu aktualności składu. Następnie opisz, czy można na podstawie D3 ustalić deklarowany skład produktu używanego według tego wpisu. Wskaż, co powinien otrzymać fikcyjny odbiorca notatki: pełny komplet źródeł czy jedno ujednolicone i nieweryfikowalne stwierdzenie.
+
+**Klucz:** V1 może być powiązana z D1 i jej kopią D4; V2 z D2 i zapisem uzyskania D5. D3 nie określa wersji. D6 zawiera niepewność, nie może automatycznie zostać dołączony do V1 jako potwierdzenie. D4 powstał w gamma, ale odtwarza D1, a nie aktualny skład używanego produktu. Nie ustalamy wersji na podstawie daty dokumentu, ponieważ oś etykiet i oś zdarzeń nie są tym samym. D3 zawiera zgłoszenie W, lecz brak wersji uniemożliwia przypisanie deklaracji L albo K na podstawie dostępnych dokumentów. Właściwy raport zachowuje wszystkie źródła, określa niejednoznaczność i nie sugeruje wyboru między nimi bez nowych danych.
+
+Można wykonać dodatkową pracę redakcyjną po dołączeniu siódmej karty. Załóżmy, że D7 jednoznacznie odnosi zgłoszenie użycia z D3 do wersji V2, nie dodając informacji o ilości. Jak zmieniłby się raport? Podaj, które wcześniejsze stwierdzenia należy zaktualizować, których nie wolno usunąć z historii.
+
+**Rozwiązanie rozszerzone:** D3 z późniejszym potwierdzeniem D7 jest powiązany z V2. D2 zawiera określony modelowy skład V2, więc teraz można zestawić deklarację składu i zgłoszenie użycia dla tego zdarzenia. Wcześniejsza niepewność o wersji była uzasadniona w dostępnym wcześniej wyciągu, należy ją zachować wraz z datą korekty. Nadal nie ma ilości i nie ma wniosków o skutkach biologicznych. Nie oznacza to, że każdy dokument z nazwą Mieszanka M dotyczy V2. D6 pozostaje odrębnym, niejasnym wpisem. 
+
+##### 🧮 Pracownia C: oś zdarzeń i przedziały niewiadomych (30 min)
+
+W sześciu fikcyjnych epizodach obserwujemy zapis wydarzeń organizacyjnych, bez pomiarów medycznych. Dwa wydarzenia dotyczą interesującej nas wersji produktu: J oznacza pierwszą wzmiankę o zgłoszeniu użycia, R pierwszą odnotowaną zgłoszoną zmianę samopoczucia. Przedział [a,b] oznacza najwcześniejszy i najpóźniejszy możliwy moment w ramach modelu, a nie rzeczywisty czas kalendarzowy. Nie odnosimy tego do klinicznego czasu działania lukrecji.
+
+| Epizod | J: przedział zgłoszonego momentu | R: przedział zgłoszonego momentu |
+|---|---|---|
+| E1 | [1,2] | [4,5] |
+| E2 | [4,6] | [1,3] |
+| E3 | [2,5] | [4,7] |
+| E4 | [3,3] | [3,3] |
+| E5 | U | [2,4] |
+| E6 | [1,4] | U |
+
+**Etap 1.** Wskaż epizody, w których J na pewno poprzedza R, niezależnie od wyboru wartości z przedziałów. Następnie wskaż epizody z pewną kolejnością odwrotną, z równoczesnością na podstawie modelu, z niejasną relacją i z brakiem danych. **Etap 2.** Oblicz udział epizodów z pewną kolejnością J przed R w całym zbiorze oraz wśród epizodów, gdzie znane są obydwa przedziały. W każdym ułamku opisz mianownik. **Etap 3.** Dla E3 oblicz zakres możliwej różnicy R−J, biorąc pod uwagę granice przedziałów niezależnie od siebie. Powiedz, dlaczego zakres obejmujący zero nie rozstrzyga jedynej kolejności.
+
+**Klucz:** E1 ma najwyższy możliwy J równy 2 i najniższy możliwy R równy 4, więc J na pewno poprzedza R. E2 ma najwyższy możliwy R równy 3 i najniższy J równy 4, więc R poprzedza J. W E4 oba punkty wynoszą 3. E3 ma częściowo wspólne przedziały i różne możliwe kolejności. E5 i E6 mają brak jednego z przedziałów; nie można przeprowadzić porównania.
+
+| Kategoria | Epizody | Liczba |
+|---|---|---:|
+| J na pewno wcześniej | E1 | 1 |
+| R na pewno wcześniej | E2 | 1 |
+| punkty równe | E4 | 1 |
+| relacja nierozstrzygnięta mimo dwóch przedziałów | E3 | 1 |
+| brak co najmniej jednego przedziału | E5, E6 | 2 |
+
+Udział pewnego J przed R wynosi 1/6 około 16,7% w pełnym zbiorze i 1/4 = 25% po ograniczeniu do epizodów z obydwoma przedziałami. Różnica udziałów wynika ze zmiany mianownika. Nie jest miarą ryzyka ani prawdopodobieństwa działania składnika. 
+
+Dla E3 najniższa możliwa różnica R−J wynosi 4−5 = −1; najwyższa 7−2 = 5. Zakres [-1,5] obejmuje wartości ujemne, zero i dodatnie. Założenie niezależności wyboru momentów jest wyłącznie warunkiem modelu arytmetycznego, nie stwierdzeniem o biologicznej zależności informacji. Nie wolno dopisać jednej kolejności bez dodatkowych źródeł. Nawet przy E1 ustalona kolejność oznacza tylko relację w czasie; nie rozstrzyga, czy produkt spowodował zgłoszoną zmianę. 
+
+##### 📝 Pracownia D: oddzielenie przekazu i hipotezy (25 min)
+
+Fikcyjna karta F przedstawia trzy fragmenty: „uzyskano Mieszankę M, wersja nieznana”; „zgłoszenie W w okresie nieustalonym”; „autor komentarza sugeruje, że zgłoszona zmiana może mieć związek z produktem”. Nie ma danych pozwalających ustalić skład, ilość ani porządek zdarzeń. W raporcie roboczym pojawiło się zdanie: „ustalono wpływ L na ciśnienie i podano dawkę”. Znajdź dwa nieuzasadnione twierdzenia, a następnie opracuj kartę sprostowania.
+
+Wzorcowa odpowiedź: brak potwierdzonego L w danej wersji, brak ustalonego mechanizmu lub przyczyny, brak ilości oraz brak informacji o podaniu. Komentarz stanowi hipotezę autora. Raport nie powinien przypisywać tej hipotezy jako rozpoznania. Proponowany zapis: „Odnotowano uzyskanie fikcyjnego produktu i zgłoszenie użycia. Wersja, deklarowany skład, ilość, okres i relacja z innymi zdarzeniami pozostają nieustalone. Komentarz sugeruje potencjalny związek bez potrzebnej dokumentacji. Nie ustalono przyczynowości”. 
+
+Zaprojektuj jednostronicowy formularz do ćwiczenia, z polami identyfikatora archiwum, nazwy, deklarowanego składu wraz z wersją i źródłem, statusu uzyskania i użycia, osi czasu zgłoszenia, rozbieżności i niewiadomych oraz autorskiej hipotezy. Nie umieszczaj pola „zalecane odstawienie” czy „dawka bezpieczna”. Jeżeli przyszłe rozpatrywanie rzeczywistej historii wykracza poza kompetencje, odpowiedzialność spoczywa na właściwym profesjonaliście. Nie wolno opóźniać pomocy w celu wypełnienia karty.
+
+##### ✅ Rubryka
+
+Po 2 pkt za każde kryterium: oddzielenie nazwy i składu; rozpoznanie używania, uzyskania i U; zachowanie tożsamości wersji i korekt; poprawny rachunek przedziałów i mianowników; rozróżnienie następstwa i przyczyny; neutralny przekaz bez dawkowania, rozpoznania i zmiany terapii. 1 pkt to częściowa poprawność, 0 pkt pomieszanie stanów lub wnioskowanie bez źródła. Maksimum 12, próg warsztatowy 10/12 oraz 2/2 za ostatnie kryterium.
+
+##### 🎬 Multimedia do dalszej nauki
+
+Publiczne metadane sprawdzono 26.12.2026. Nie odtworzono, nie pobierano i nie kopiowano materiałów. Jeżeli licencja nie została podana, korzystamy z linku do oryginału, nie z kopii. Prowadzący sprawdza aktualny dostęp, język, napisy i warunki wyświetlenia. Materiały nie służą wybieraniu, stosowaniu ani dawkowaniu preparatów.
+
+| Materiał | Język, autor, data/licencja | Zadanie |
+|---|---|---|
+| [Film edukacyjny – Skąd czerpać informacje o działaniu i składzie leków?](https://zpe.gov.pl/a/film-edukacyjny/D1BcLsrDt) | PL, ZPE/GroMar Sp. z o.o., dr Dawid Myśliwiec, data nieustalona; strona wskazuje CC BY-SA 3.0, link bez kopiowania | odróżnij opis działania od informacji o składzie |
+| [W jaki sposób powstają leki – film](https://zpe.gov.pl/a/film/D13leqmdW) | PL, ZPE, indywidualny autor i data nieustalone; licencja filmu niepotwierdzona | wyodrębnij ogólne różnice pojęć, pomiń dawkowanie |
+| [Dietary Supplement Continuing Medical Education Program](https://www.fda.gov/food/healthcare-professionals/dietary-supplement-continuing-medical-education-program) | EN, FDA we współpracy z AMA, data produkcji poszczególnych filmów nieustalona | rozróżnij informację o etykiecie od informacji o interakcji; amerykański kontekst |
+| [Supplement Your Knowledge](https://www.fda.gov/food/information-consumers-using-dietary-supplements/supplement-your-knowledge) | EN, FDA, data poszczególnych nagrań nieustalona | rozróżnij materiał edukacyjny od reklamy produktu |
+
+W zastępstwie filmów uczestnicy wykorzystują tekstowe źródła [A1–A5] i tabele stacji. Nie przenosimy amerykańskich reguł regulacyjnych na warunki polskie. Nie przyjmujemy reklam i wzmianek medialnych za dowody skuteczności produktu.
+
+##### H5P – specyfikacja kompletna, nieoperacyjna
+
+Question Set, identyfikator ENDO4-10-SKLAD-I-ZDARZENIA, 5 pytań jednokrotnego wyboru, po 1 pkt, 4/5 zaliczenie dydaktyczne, bez zegara, powtórzenie z informacją zwrotną. Wszystkie odpowiedzi mają tekstowe etykiety, bez polegania na kolorze.
+
+| Pytanie | Trzy warianty | Poprawna odpowiedź i objaśnienie |
+|---|---|---|
+| Nazwa „Ciemny smak”, brak składu. Co wiemy o L? | A jest; B nie ma; C nieustalone | C, nazwa nie ustala składnika |
+| Karta B1 ma deklarację L i U użycia. Co ustalono? | A deklarację składu; B ilość użycia; C przyczynę objawów | A, inne pola są nieustalone |
+| D4 powstał później jako kopia V1. Czy zastępuje V2? | A tak; B nie; C zawsze | B, kopia nie jest aktualizacją |
+| J=[2,5], R=[4,7]. Zakres R−J? | A [1,2]; B [0,0]; C [-1,5] | C, różnice skrajnych punktów |
+| J pewnie poprzedza R. Czy to dowodzi mechanizmu? | A tak; B nie; C tak zawsze dla lukrecji | B, następstwo nie ustala przyczyny |
+
+Odbiór przyszłej implementacji: sprawdzenie pięciu ekranów, pojedynczej odpowiedzi poprawnej, uzasadnień, wyniku 0–5, powtórki, klawiatury/czytnika, manifestu oraz zgodnych zależności bibliotek. Nie znaleziono w tym kursie zweryfikowanego zgodnego pakietu; nie utworzono ani nie zaimportowano działającego pliku .h5p. Wersja tekstowa stanowi gotową alternatywę.
+
+**Źródła uzupełniające (dostęp: 26.12.2026):** [A1] [NCCIH – Licorice Root: Usefulness and Safety](https://www.nccih.nih.gov/health/licorice-root); [A2] [EMA – Liquiritiae radix, strona dokumentacji surowca](https://www.ema.europa.eu/en/medicines/herbal/liquiritiae-radix), sprawdzać wersje i status opracowań; [A3] [Pseudohyperaldosteronism, Liquorice, and Hypertension](https://pmc.ncbi.nlm.nih.gov/articles/PMC8109973/), publikacja źródłowa opisująca mechanizm i kontekst wywiadu; [A4] [GIS – Jakie informacje powinny znajdować się na opakowaniu suplementu diety?](https://www.gov.pl/web/gis/jakie-informacje-powinny-znajdowac-sie-na-opakowaniu-suplementu-diety); [A5] [EFSA – Suplementy diety](https://www.efsa.europa.eu/pl/safe2eat/food-supplements). Żadne z tych źródeł nie jest w pracowni podstawą do ustalania indywidualnego stosowania, odstawienia, progów ilościowych ani przyczyn konkretnego stanu.
+
 ## 10. Incydentaloma nadnercza u pacjenta z nadciśnieniem
 
 Incydentaloma nadnercza to zmiana wykryta przypadkowo w badaniu obrazowym wykonanym z innego powodu. Jej obecność nie oznacza automatycznie guza hormonalnie czynnego ani przyczyny nadciśnienia.
