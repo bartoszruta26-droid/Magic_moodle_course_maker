@@ -102,6 +102,27 @@ W modelu A fikcyjna grupa deklaruje pomoc, lecz prosi odbiorców o zgodę na pub
 
 [Interaktywny H5P do pilotażu](h5p/06_02_mapa_prawa_objawionego.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela w sekcji 6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Ćwiczenie nie zastępuje niezależnej recenzji teologicznej ani nie potwierdza żadnego osobistego natchnienia.
 
+## 9. Pracownia F — sumienie, formacja i zakres sądu moralnego
+
+W [KKK 1778 i 1782](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html) [9] katolickie ujęcie sumienia łączy rozpoznawanie moralnego charakteru czynu z odpowiedzialnością i wolnością osoby. [KKK 1783–1785](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.index.html) [10] wskazuje potrzebę formacji, a [1786–1789](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html) [11] odnosi się do rozpoznawania dobra w konkretnych okolicznościach. Sumienie nie jest dowolną preferencją, a odwołanie do sumienia nie zwalnia z poznawania prawdy i respektowania osób. Jednocześnie prowadzący katechezę nie zastępuje odpowiedzialności i sumienia uczestnika. Nie bada prywatnych przeżyć ani nie ocenia indywidualnej winy.
+
+W pracowni grupy otrzymują wyłącznie fikcyjne opisy decyzji. Jedna osoba wskazuje znaczenie tekstu źródłowego; druga ustala różnicę między faktem a wnioskiem; trzecia przedstawia możliwe działania z poszanowaniem godności. Jeżeli w opisie występuje niejasność, należy ją nazwać zamiast uzupełniać domniemaną wolą Boga. Nie rozstrzygamy kwestii osobistego powołania, moralnej odpowiedzialności konkretnej osoby ani jej własności i praw. W ćwiczeniu nie wymagamy deklaracji religijnej jako warunku udziału.
+
+| Karta | Modelowy błąd | Pytanie korygujące |
+|---|---|---|
+| LD7 | Uczestnik utożsamia sąd sumienia z pierwszym odruchem | Czy miał możliwość poznać fakty, znaczenie normy i skutki środka? |
+| LD8 | Prowadzący uzależnia ocenę od zgody ze swoim wyborem organizacyjnym | Czy kryteria dotyczą wiedzy i argumentacji, czy władzy nad osobą? |
+| LD9 | Fikcyjna grupa usprawiedliwia zły środek szlachetnym zamiarem | Jak KKK 1789 wyjaśnia zakres tego rozróżnienia? |
+| LD10 | Niewiadomą w sprawie uznano za dowód osobistej winy | Jakie fakty znamy i czego nie można sądzić? |
+| LD11 | Różnica poglądów staje się powodem wykluczenia z ćwiczenia | Jak zachować wspólny cel edukacyjny i szacunek? |
+| LD12 | W imię jedności grupy zaproponowano ignorowanie zgłoszonego zagrożenia | Jak zapewnić bezpieczeństwo bez przymusu? |
+
+## 10. Pracownia G — dawne i nowe prawo bez uproszczeń
+
+Odczytaj [KKK 1961–1964](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/ii_the_old_law.index.html) [2] oraz [KKK 1965–1972](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/iii_the_new_law_or_the_law_of_the_gospel.html) [3]. W pierwszym fragmencie katolicka katecheza wskazuje znaczenie prawa danego Izraelowi, w drugim relację nowego prawa, łaski i moralnego działania. W analizie odróżnij teologiczną interpretację chrześcijańską od samorozumienia współczesnych wspólnot żydowskich. [Przemówienie Leona XIV na 60-lecie Nostra aetate, 28.10.2025](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/october/documents/20251028-nostra-aetate.html) [12] przypomina znaczenie rzeczywistego dialogu i sprzeciwu wobec antysemityzmu.
+
+Przygotuj trzy kartoniki: „opis katolickiej interpretacji”, „źródło i kontekst” oraz „szacunek dla rozmówcy”. W każdej fikcyjnej wypowiedzi podkreśl, czy dotyczy własnego nauczania katolickiego, czy nieuprawnienie przypisuje pogląd drugiej wspólnocie. Wyjaśnij różnicę bez wymogu rezygnacji z przekonań przez żadną stronę. Dobra katecheza może być jasna co do swojego wyznania, a równocześnie unikać obrażania i nadawania uczniom rzekomych kompetencji do osądzania innych osób. Kryterium zaliczenia: precyzja co do źródła, rodzaju twierdzenia i granicy wniosku. 
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, nr 1950–1953 [Internet]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1.html
@@ -114,4 +135,9 @@ W modelu A fikcyjna grupa deklaruje pomoc, lecz prosi odbiorców o zgodę na pub
 7. Sobór Watykański II. [Dei verbum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), nr 4 i 10, EN.
 8. KKK. [Christ Jesus – Mediator and Fullness of All Revelation](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1/iii_christ_jesus_mediator_and_fullness_of_all_revelation.index.html), 66–67, EN.
 
-Źródła [3,7–8] sprawdzono 26.12.2026, pozostałe 24.12.2026. **Status:** autorski szkic praktyczny, nie pełna lekcja zgodna z docelową objętością kursu. Wymagane: rozbudowa, niezależna recenzja oraz weryfikacja diagramu i import próbny Moodle.
+9. KKK. [The Judgment of Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html), 1778, 1782, EN.
+10. KKK. [The Formation of Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.index.html), 1783–1785, EN.
+11. KKK. [To Choose in Accord with Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html), 1786–1789, EN.
+12. Leon XIV. [Obchody 60. rocznicy Nostra aetate](https://www.vatican.va/content/leo-xiv/pl/speeches/2025/october/documents/20251028-nostra-aetate.html), PL, 28.10.2025.
+
+Źródła [2–3,7–12] sprawdzono 26.12.2026, pozostałe 24.12.2026. **Status:** autorski szkic praktyczny, nie pełna lekcja zgodna z docelową objętością kursu. Wymagane: rozbudowa, niezależna recenzja oraz weryfikacja diagramu i import próbny Moodle.
