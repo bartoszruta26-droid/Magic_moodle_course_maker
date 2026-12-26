@@ -1,0 +1,71 @@
+::PULM_FORM_05_04_01_LEGENDA::Co pozwala odzyskać każdą wartość z R? {
+=Znana odwracalna legenda#Każda wartość ma inny symbol
+~Sam histogram#Nie zawiera położenia
+~Najwyższy symbol#Nie opisuje całej tablicy
+}
+
+::PULM_FORM_05_04_02_A1::Pole A1 w M ma zero i w R symbol D. Co się zmieniło? {
+=Przedstawienie#Źródło jest to samo
+~Wartość źródłowa#Nie zmieniono tabeli
+~Współrzędne#Pole pozostało A1
+}
+
+::PULM_FORM_05_04_03_ODW::Czy P i R zachowują równości między polami? {
+=Tak#Obie reguły są jednoznaczne
+~Nie#Odwrócenie porządku nie niszczy równości
+~Tylko w najjaśniejszych#Każda kategoria jest odrębna
+}
+
+::PULM_FORM_05_04_04_PARA::Q daje X. Jakie wartości są możliwe? {
+=Zero lub jeden#Q nie rozróżnia ich
+~Tylko zero#Nie ma takiej informacji
+~Dwa lub trzy#To symbol Y
+}
+
+::PULM_FORM_05_04_05_N::Ile X zawiera Q dla N? {
+=Sześć#Dwa w każdym wierszu
+~Trzy#To liczebność pojedynczej wartości
+~Dwanaście#To wszystkie pola
+}
+
+::PULM_FORM_05_04_06_TAB::Ile tablic bez innych warunków może odpowiadać dwunastu symbolom Q? {
+=4096#Każde pole ma dwie możliwości
+~Dwie#To tylko dwa przykłady
+~Sześć#To liczebność X
+}
+
+::PULM_FORM_05_04_07_T::Które wartości różnicuje Q a łączy T? {
+=Jeden i dwa#Q daje X i Y, T daje M
+~Zero i trzy#Obie palety różnicują
+~Zero i jeden#Q je łączy
+}
+
+::PULM_FORM_05_04_08_HIST::Co zachowuje histogram tablicy? {
+=Liczebności wartości#Nie współrzędne
+~Sąsiedztwo#To informacja przestrzenna
+~Kolejność wszystkich pól#Histogram ją pomija
+}
+
+::PULM_FORM_05_04_09_WZ::W i Z mają identyczne histogramy. Czy ich równe pary bokiem są identyczne liczebnie? {
+=Nie#W ma szesnaście, Z zero
+~Tak#Histogram nie określa par
+~Tylko pionowe#W ma pionowe, Z nie
+}
+
+::PULM_FORM_05_04_10_WSP::Dla A1 w D zbiory to zero lub jeden oraz jeden lub dwa. Część wspólna? {
+=Jeden#Występuje w obu
+~Dwa#Nie należy do Q
+~Zero#Nie należy do T
+}
+
+::PULM_FORM_05_04_11_PUSTY::Q daje X, T daje H. Jaki status ma część wspólna? {
+=Sprzeczna, pusta#Nie istnieje wspólna wartość
+~Zero#Zero nie należy do T
+~Brak drugiej informacji#Obie etykiety są dostępne
+}
+
+::PULM_FORM_05_04_12_BRAK::Dla A2 jest Q równe Y, nie ma T. Co można powiedzieć? {
+=Dwa lub trzy#Brak T nie zawęża Q
+~Dokładnie dwa#Brakuje rozstrzygnięcia
+~Sprzeczność#Nie ma drugiego warunku
+}
