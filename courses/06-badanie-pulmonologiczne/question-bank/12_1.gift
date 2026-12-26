@@ -1,0 +1,71 @@
+::PULM_12_1_01::Pole liczby ilustracji zawiera 0. Co wykazano {
+=Zapis wartości zero#Zero jest wartością
+~Brak danych#Puste pole to inny stan
+~Nieadekwatność pola#Pole może być adekwatne
+}
+
+::PULM_12_1_02::Pole jest puste bez wyjaśnienia. Co stwierdzić {
+=Przyczyna braku nieustalona#Nie mamy dowodu powodu
+~Wartość zero#Brak nie jest liczbą
+~Cecha nie występuje#Nie znamy cechy obiektu
+}
+
+::PULM_12_1_03::Czas nagrania na karcie książki według definicji nie dotyczy obiektu. Jaki to stan {
+=Pole nieadekwatne#Definicja wyklucza pole dla książki
+~Wartość zero#Nie jest to liczba
+~Brak czasowy#Zakres jest inny
+}
+
+::PULM_12_1_04::Autor zna informację lecz eksport jej nie pokazuje. Co wiadomo {
+=Brak w dostarczonym widoku#Widok nie jest całym źródłem
+~Informacja nie istnieje#Brak w eksporcie nie dowodzi nieistnienia
+~Informacja wynosi zero#Nie znamy liczby
+}
+
+::PULM_12_1_05::W T1 zapis pusty a w T3 wartość 7 po uzyskaniu informacji. Co opisano {
+=Uzupełnienie wiedzy#Zmieniła się dostępność zapisu
+~Wzrost od zera do siedmiu#Nie znamy wartości T1
+~Usunięcie dokumentu#Wpis nadal istnieje
+}
+
+::PULM_12_1_06::Autor sprostował wpis 3 na 5. Co potwierdzono {
+=Korektę wcześniejszego zapisu#Korekta jest udokumentowana
+~Zmianę rzeczywistego obiektu#Brak dowodu zdarzenia
+~Usunięcie karty#Karta nie została usunięta
+}
+
+::PULM_12_1_07::P pokazuje C1 i C2 a Q pokazuje C1 i C4. Ile wspólnych kart z liczbą {
+=Jedną#Wspólny jest tylko C1
+~Dwie#Równa liczebność to nie tożsamość
+~Trzy#Trzy to unia
+}
+
+::PULM_12_1_08::W jednym widoku jest zero a w drugim pole pominięto. Co wynika {
+=Widoki różnią się zakresem informacji#Pominięcie nie neguje zera
+~Zero to brak w obu#Zero jest liczbą
+~Obiekt zmienił wartość#Brak dowodu zmiany obiektu
+}
+
+::PULM_12_1_09::Cztery znane liczby w sześciu adekwatnych polach dają udział {
+=Około 66 i dwie trzecie procent#Dzielimy cztery przez sześć
+~40 procent#To udział wszystkich dziesięciu pól
+~60 procent#To udział adekwatnych pól
+}
+
+::PULM_12_1_10::Cztery liczby i jeden opis przyczyny w sześciu adekwatnych polach. Ile stanów udokumentowano {
+=Pięć z sześciu#Liczby i opis przyczyny to pięć stanów
+~Cztery z sześciu#To udział wartości liczbowych
+~Sześć z sześciu#Jeden stan pozostaje bez wyjaśnienia
+}
+
+::PULM_12_1_11::Karta v1 zawiera 2 a v2 puste pole. Czy znamy liczbę v2 {
+=Nie#Brak deklaracji zachowania wartości
+~Tak to 2#Wartość dotyczy v1
+~Tak to 0#Brak nie jest zerem
+}
+
+::PULM_12_1_12::Dwie dostępne liczby to zero i osiem a dwa pola adekwatne są nieznane. Średnia dostępnych wynosi {
+=Cztery#Dzielimy sumę przez dwie znane liczby
+~Dwa#Nie wolno użyć czterech jako mianownika
+~Osiem#Zero jest znaną liczbą
+}
