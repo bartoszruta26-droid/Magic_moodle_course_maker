@@ -67,6 +67,41 @@ Szanuj sytuację niepowodzenia położniczego, hospitalizacji dziecka lub żało
 
 Ocena 0–2 pkt w sześciu obszarach: zakres kompetencji, organizacja opieki, interpretacja przesiewu, prywatność, wsparcie, bezpieczeństwo. Próg 10/12; opóźnienie pomocy alarmowej lub samodzielne zmienianie leczenia wymaga powtórzenia pracowni niezależnie od wyniku.
 
+
+## 7. Pracownia C: wersje planu i ciągłość informacji
+
+W części dotyczącej planowania opieki w rozporządzeniu zmieniającym z 23 października 2025 r. [2] wskazano możliwość modyfikowania planów odpowiednio do sytuacji zdrowotnej oraz zmieniających się potrzeb i oczekiwań kobiety. Aktualny tekst jednolity ogłoszono w [Dz.U. 2026 poz. 1140](https://eli.gov.pl/eli/DU/2026/1140) [1]. Odczytano metadane tego aktu i tekst rozporządzenia zmieniającego; w razie stosowania normy w rzeczywistej placówce należy zweryfikować pełny aktualny tekst. Osoba wspierająca organizację opieki nie rozstrzyga o decyzjach klinicznych. Może pomóc w przygotowaniu pytań, odnotowaniu zgłoszonych oczekiwań i sprawdzeniu, czy właściwy zespół je otrzymał.
+
+W fikcyjnym formularzu zapisano:
+
+| Moment | Informacja | Stan do odnotowania |
+|---|---|---|
+| Pierwsza rozmowa | Osoba chce porozmawiać z położną o możliwościach wsparcia. | Zgłoszona potrzeba rozmowy, nie potwierdzony termin. |
+| Kolejna rozmowa | Osoba zmieniła preferencję dotyczącą obecności osoby bliskiej. | Zaktualizowana preferencja do omówienia zgodnie z prawem i organizacją opieki. |
+| Zakończenie wizyty | Otrzymała dwa zalecenia organizacyjne, lecz jednego nie zrozumiała. | Zapisz pytanie i pomóż uzyskać wyjaśnienie; nie uzupełniaj domysłem. |
+| Wypis | Podano numer do kontaktu i przybliżony termin kolejnej rozmowy. | Odróżnij numer kontaktowy od umówionej wizyty. |
+
+Uczestnik przygotowuje kolejną wersję formularza, nie zmieniając w nim informacji z poprzedniego wpisu bez oznaczenia, czego dotyczy korekta. W modelu nie kopiujemy niepotrzebnych danych zdrowotnych. Jeśli zmiana stanu jest alarmowa, nie czekamy na aktualizację planu ani potwierdzenie terminu.
+
+### Cztery dodatkowe przypadki decyzji organizacyjnej
+
+1. **G:** plan zawiera starszą informację o preferencjach, a osoba chce ją zmienić. Model: odnotować życzenie i pomóc skierować pytanie do odpowiedniego członka zespołu.
+2. **H:** rozmówca otrzymał jedynie część wyniku i prosi o ocenę prawdopodobieństwa konkretnej wady. Model: wskazać brak pełnego objaśnienia i umożliwić konsultację bez uzupełniania wyniku z internetu.
+3. **I:** po wypisie osoba otrzymuje sprzeczne informacje o terminie kontaktu. Model: potwierdzić właściwą ścieżkę u osób odpowiedzialnych, nie tworzyć własnego harmonogramu opieki medycznej.
+4. **J:** w rodzinie występują różne opinie o preferowanym rodzaju wsparcia. Model: zachować dobrowolność i prywatność osoby; nie wymuszać uzgodnienia z rodziną jako warunku kontaktu ze specjalistą.
+
+## 8. Pracownia D: mianownik w komunikowaniu ryzyka i dostępności
+
+W syntetycznym materiale dydaktycznym podano dwa oszacowania dotyczące hipotetycznego, niewskazanego zdarzenia: 1:200 i 1:100. Pierwsze zapisujemy jako 0,5%, drugie jako 1%. Aby porównać te wyrażenia w jednej jednostce, można podać 5 oraz 10 przypadków na 1000 w odpowiednich hipotetycznych modelach. Różnica wynosi 5 na 1000, czyli 0,5 punktu procentowego; drugie oszacowanie jest dwukrotnie większe liczbowo. Nie są to dane rzeczywistych badań prenatalnych, nie wskazują kwalifikacji do badania i nie pozwalają ustalić indywidualnej prognozy. Sprawdź najpierw, czy oba oszacowania dotyczą tego samego zdarzenia, populacji i okresu; w przeciwnym razie samo zestawienie może być mylące.
+
+W innym modelu z 20 planowanych kontaktów 15 potwierdzono, 12 faktycznie zrealizowano. Wskaźnik potwierdzenia to 15/20 = 75%, a wykonania 12/20 = 60%. Wśród potwierdzonych kontaktów wykonano 12/15 = 80%, **jeśli** wszystkie 12 należały do tej grupy. Jeśli nie ma danych o tej zależności, nie wyznaczamy tego odsetka. Nie opisujemy liczbowego wykonania kontaktów jako wyniku zdrowotnego matki lub dziecka. W [wytycznych WHO dotyczących opieki poporodowej](https://www.who.int/publications/i/item/9789240045989) [8] ciągłość informacji i wsparcia jest ważnym elementem organizacyjnym. Nie zastępuje indywidualnej oceny ani pilnej pomocy.
+
+### H5P – mapa bezpiecznej organizacji opieki
+
+[Pakiet do pilotażu](h5p/80_01_mapa_opieki.h5p) (640291 B) obejmuje klikalną infografikę, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnym wyjaśnieniem. Alternatywa tekstowa: plan uzgadniany z zespołem, rozróżnienie wyniku przesiewowego i rozpoznania, pilna pomoc przy alarmie, rzeczywiste wsparcie po wypisie. Pakiet content-only wymaga bibliotek z manifestu; sprawdzono strukturę, nie renderer, dostępność interakcji ani import Moodle. Ćwiczenie nie zastępuje rozmowy z położną, lekarzem ani opieki nad noworodkiem.
+
+Źródła [1], [2], [5], [6] i [8] sprawdzono ponownie 26.12.2026 w zakresie wskazanym w tekście. Publiczny dostęp do materiału nie jest potwierdzeniem zezwolenia na jego redystrybucję.
+
 ## Bibliografia
 
 1. Standard organizacyjny opieki okołoporodowej. Tekst jednolity, Dz.U. 2026 poz. 1140. https://eli.gov.pl/eli/DU/2026/1140
