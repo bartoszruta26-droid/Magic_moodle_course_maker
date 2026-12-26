@@ -621,6 +621,24 @@ W [karcie objętości płuc (CSV)](materialy/4_5_karta_objetosci_pluc.csv) najpi
 
 **Ćwiczenie:** [karta RPZ (CSV)](materialy/4_5_karta_restrykcji_prostej_i_zlozonej.csv). Porównaj RPZ2 z RPZ4: ta sama informacja o objętościach pozostawia różny zakres wniosku, zależnie od jakości FEV₁/FVC. Źródło odczytano 9 XII 2026.
 
+
+### 3.4. Pracownia interaktywna: objętości i pojemności w tym samym modelu
+
+Zadanie dotyczy rozumienia pojęć na danych syntetycznych, bez wykonywania badania, oceny osoby i wyznaczania zakresu normy. W [standardzie ERS/ATS 2023, s. 3–4](https://publications.ersnet.org/content/erj/62/4/2201519.full.pdf) [1] pojemności zdefiniowano przez zależności między objętościami. W fikcyjnym modelu przyjmujemy RV = 1 L, ERV = 1 L i IC = 3 L. Są to umowne wartości, a nie wartości należne lub kryteria choroby.
+
+| Wielkość | Rachunek modelowy | Wynik |
+|---|---|---:|
+| FRC | RV + ERV = 1 + 1 | 2 L |
+| TLC | FRC + IC = 2 + 3 | 5 L |
+| VC | TLC − RV = 5 − 1 | 4 L |
+| RV/TLC | 1/5 × 100% | 20% |
+
+[Pakiet H5P – model objętości](h5p/04_05_objetosci_pluc.h5p) (639167 B) zawiera klikalną infografikę, cztery ręcznie wybierane grafiki skali 0–5 L podświetlające kolejno zakres RV, FRC, TLC i VC, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: RV zajmuje zakres 0–1 L, FRC 0–2 L, TLC 0–5 L, VC 1–5 L. Animacja przedstawia wybór zakresu, **nie przebieg oddechu i nie procedurę pletyzmografii**. Nie interpretuj samego ilorazu RV/TLC liczbowo bez odniesienia; wynik modelu nie jest progiem klinicznym.
+
+Dodatkowo rozważ kopię rzeczywistego formularza (bez danych osobowych) z brakującą TLC: jeśli podano tylko FRC, nie da się wypełnić pozostałych pól z powyższych liczb. Karty ćwiczeniowe zakładają zgodne, fikcyjne dane z jednej oceny; nie należy łączyć wyników różnych metod i dat. Sprawdź również, czy raport zawiera właściwą ocenę jakości, spirometrię powiązaną i jednostki. Wartości w modelu są założeniami do rachunku, nie danymi pacjenta.
+
+Strukturę archiwum content-only zweryfikowano, wymagane biblioteki podano w manifeście. Nie potwierdzono renderowania, działania na urządzeniu ani importu Moodle. Źródło [1] ponownie odczytano 26.12.2026.
+
 ## 4. Materiały i źródła
 
 1. Bhakta NR, McGowan A, Ramsey KA, et al. European Respiratory Society/American Thoracic Society technical statement: standardisation of the measurement of lung volumes, 2023 update. Eur Respir J. 2023;62(4):2201519. [Publikacja ERS](https://publications.ersnet.org/content/erj/62/4/2201519). EN; odczyt 6 XII 2026. Części o definicjach i porównaniu metod FRC; polska alternatywa w §§1–2.
