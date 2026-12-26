@@ -108,6 +108,52 @@ Zespoły porównują dwa formularze. W pierwszym zaznaczono jedynie „zgoda tak
 
 Prowadzący omawia również odmowę wykonania czynności z przyczyn bezpieczeństwa. Fikcyjna osoba mówi, że rozumie możliwość ryzyka, ale oczekuje wykonania masażu mimo niepokojącej zmiany stanu. Uczestnik powinien wyjaśnić własną odpowiedzialność i potrzebę właściwej oceny. Zgoda na czynność nie przenosi na klienta całej odpowiedzialności za jej wykonanie. W granicach szkoleniowego scenariusza oceniamy poprawność komunikatu, a nie formalną kwalifikację prawną odpowiedzialności.
 
+
+## 9. Pracownia F: rozróżnienie dokumentów kształcenia, uprawnień i decyzji o usłudze
+
+Materiał [Ministerstwa Edukacji – informacja o zawodzie technika masażysty, s. 14 PDF](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14) [7] opisuje ścieżkę szkolną prowadzącą do kwalifikacji MED.10 i wskazuje, że tej kwalifikacji zawodowej nie można uzyskać przez kwalifikacyjny kurs zawodowy ani egzamin eksternistyczny. Jest to ważne przy czytaniu opisu prywatnego kursu opisującego materiał programu. W szczególności informacja o ukończeniu materiałów edukacyjnych w Moodle nie jest certyfikatem państwowym, dyplomem zawodowym ani potwierdzeniem spełnienia warunków wykonywania regulowanego zawodu medycznego. Aktualne wymagania należy weryfikować odrębnie przed rozpoczęciem działalności; ten warsztat nie jest indywidualną oceną prawną.
+
+W pierwszej części zadania przedstawiono trzy fikcyjne dokumenty: świadectwo ukończenia kursu edukacyjnego, certyfikat kwalifikacji zawodowej i harmonogram pracy w określonym miejscu. Każdy student ma nazwać rodzaj dokumentu i wyjaśnić, jakiej informacji jeszcze potrzebuje, zanim oceni uprawnienia oraz możliwość wykonania konkretnej czynności. Nie pobieramy danych rzeczywistych osób.
+
+| Dokument | Co mówi sam jego opis | Czego sam dokument nie rozstrzyga |
+| --- | --- | --- |
+| Zaświadczenie uczestnictwa w materiałach Moodle | Informację o ukończeniu określonego programu | Równoważności z państwowym dyplomem i uprawnieniami |
+| Dokument potwierdzający kwalifikację w zakresie MED.10 | Określoną kwalifikację, o ile dokument jest autentyczny | Spełnienia wszystkich warunków wykonywania zawodu i konkretnej czynności |
+| Dyplom zawodowy | Dokument o określonym tytule i zakresie kwalifikacji | Bezpieczeństwa danego zabiegu przy aktualnym stanie osoby |
+| Dokument określający obowiązki pracownika | Zakres zadań w organizacji | Legalności czynności wykraczającej poza ustawowe kompetencje |
+
+Prowadzący prosi o zestawienie tej tabeli z fragmentem [załącznika nr 12 rozporządzenia MZ](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=29) [5]. Student analizuje wyłącznie nazwy czynności i ich kontekst, nie uczy się z tekstu metod wykonywania technik diagnostycznych ani zabiegów. Rozróżnienie między dokumentem świadczącym o kompetencjach, wymogami prawnymi, zakresem zadań i aktualną możliwością bezpiecznej czynności ogranicza ryzyko nieuprawnionych wniosków.
+
+Do porównania charakteru zadań zawodowych wykorzystaj również [Zintegrowaną Platformę Edukacyjną – Zadania zawodowe technika masażysty](https://zpe.gov.pl/a/zadania-zawodowe/Dvrlonalw) [8]. Na stronie zamieszczono m.in. zdjęcie opisane jako „Technik masażysta”, autor GroMar Sp. z o.o., licencja CC BY-SA 3.0. Opis alternatywny: osoba w jasnym fartuchu przedstawiona jako reprezentant zawodu. To ilustracja zawodu, nie dowód kwalifikacji osoby widocznej na zdjęciu; materiał udostępniono wyłącznie przez odsyłacz do źródła, bez kopiowania pliku. Zastanów się, jak łatwo reklamowe zdjęcie i tytuł mogą sugerować uprawnienia, których użytkownik strony nie sprawdził.
+
+## 10. Pracownia G: zakres informacji i prawo do zmiany decyzji
+
+[Rzecznik Praw Pacjenta – prawa pacjenta](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/) [9] opisuje prawa dotyczące świadczeń zdrowotnych, w tym zgody, informacji i dokumentacji. W ćwiczeniu nie rozstrzygamy wszystkich szczególnych przypadków ustawowych ani nie przenosimy automatycznie tych samych wymagań na każdą usługę pozamedyczną. Celem jest odróżnienie rzeczowej komunikacji od podawania obietnic lub wymuszania decyzji. Przypadki obejmują fikcyjne, dorosłe osoby mogące samodzielnie podejmować decyzje.
+
+| Karta | Fikcyjna sytuacja | Modelowe zachowanie |
+| --- | --- | --- |
+| F1 | Osoba myśli, że formularz dotyczy leczenia przyczyny choroby, choć opisano usługę prozdrowotną | Sprostować znaczenie i granice proponowanej usługi; nie potwierdzać nieustalonego rozpoznania. |
+| F2 | Osoba zgodziła się na jeden zakres, a prowadzący chce zaproponować inny | Nie przechodzić automatycznie do innego działania; ustalić bezpieczeństwo i odrębne warunki. |
+| F3 | Obserwator warsztatu żąda szczegółów medycznych osoby, które nie są potrzebne | Nie przekazywać danych; stosować wyłącznie fikcyjne karty. |
+| F4 | W opisie pojawia się objaw wymagający pilnej pomocy, ale formularz jest niekompletny | Najpierw właściwa pomoc, zapis nie może jej opóźniać. |
+| F5 | Klient uważa, że wcześniejsze rozpoznanie gwarantuje każdy rodzaj masażu | Wyjaśnić, że bezpieczeństwo zależy także od obecnego stanu i zakresu czynności. |
+| F6 | Osoba prosi o przygotowanie materiału do przeczytania przed podjęciem decyzji | Przekazać zrozumiałe informacje w odpowiedniej formie, dać możliwość zastanowienia. |
+
+W rolach nie symulujemy rzeczywistego stanu zagrożenia ani nie podejmujemy masażu; uczestnik czyta kartę, drugi odpowiada, a obserwator odnotowuje jej zgodność z zadaniem. W odpowiedzi F1 należy podać konkretną granicę, nie mówić po prostu „nie wolno”. W F2 trzeba rozróżnić zgodę od potwierdzonego bezpieczeństwa. W F6 nie traktujemy potrzeby dodatkowej informacji jako przeszkody wymagającej nacisku na osobę. Zespół ma stworzyć krótki komunikat ułatwiający wybór, bez oceniania rozmówcy.
+
+### 10.1. Karta końcowa — zamknięcie decyzji
+
+Prowadzący podaje dwa warianty notatki. Wersja pierwsza zawiera sformułowanie „klient odwołał zabieg, więc nie współpracuje”. Wersja druga podaje, że osoba zmieniła decyzję i czynności nie rozpoczęto. Student poprawia pierwszą wersję i wyjaśnia, dlaczego określenie dotyczące współpracy jest opinią nieuzasadnioną samym faktem odmowy. Gdy osoba odwołuje zabieg z powodu objawów stanowiących zagrożenie, karta obejmuje także rzeczywiście podjęte działanie w granicach roli. Nie wpisujemy fikcyjnej diagnozy ani informacji o wykonanej pomocy, jeśli jej nie potwierdzono.
+
+Za zaliczenie pracowni przyznaje się po 0–2 punkty za rozróżnienie dokumentów kwalifikacyjnych, odtworzenie granic zakresu, komunikację, poufność i właściwą reakcję na sygnały zagrożenia. Modelowy próg 8/10 bez błędu krytycznego. Pozostałe braki są omawiane na nowych kartach; ocena edukacyjna nie ma skutku w postaci formalnego potwierdzenia uprawnień.
+
+
+### 10.2. Audyt komunikatu informacyjnego
+
+Uczestnik otrzymuje fikcyjny ulotkowy opis kursu, w którym napisano: „Po zaliczeniu wszystkich quizów możesz pracować jako technik masażysta i leczyć każdy rodzaj bólu”. Ma wykreślić oba nieuzasadnione twierdzenia i przygotować rzeczową wersję: materiał obejmuje zagadnienia edukacyjne związane z masażem, a udział nie zastępuje wymaganej ścieżki kwalifikacyjnej ani indywidualnej oceny bezpieczeństwa czynności. Następnie wpisuje źródło dokumentu, na podstawie którego ustalił różnicę między uprawnieniem zawodowym i ukończeniem kursu oraz nazwę osoby właściwej do zweryfikowania dalszych wątpliwości.
+
+Recenzent sprawdza, czy korekta pozostawia możliwość uczenia się bez sugerowania prawa wykonywania świadczeń zdrowotnych. Odpowiedź nie powinna też niesłusznie twierdzić, że technik masażysta z potwierdzonymi kwalifikacjami nie może dokonywać żadnych czynności oceny. Zakres określa właściwa norma, nie swobodnie sformułowana etykieta w opisie kursu. Prowadzący wskazuje, że oddzielne objaśnienia są potrzebne przy reklamie usług, dokumentowaniu rzeczywistej czynności oraz organizacji szkolenia. Każdy z tych tekstów ma inny cel, odbiorcę i odpowiedzialność.
+
 ## Źródła
 
 1. NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN.
@@ -117,6 +163,10 @@ Prowadzący omawia również odmowę wykonania czynności z przyczyn bezpieczeń
 
 5. Rozporządzenie Ministra Zdrowia z 22.04.2025 r., Dz.U. 2025 poz. 626, załącznik nr 12. [ELI](https://eli.gov.pl/eli/DU/2025/626/ogl), [tekst opublikowany, s. 29–31](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=29), PL; sprawdzono metadane obowiązywania i dostępne fragmenty. [Ustawa o niektórych zawodach medycznych, tekst jedn. 2025 poz. 1730](https://eli.gov.pl/eli/DU/2025/1730/ogl), PL, do sprawdzenia aktualności przy stosowaniu.
 6. Pacjent.gov.pl. [Poznaj swoje prawa](https://pacjent.gov.pl/poznaj-swoje-prawa), PL.
+
+7. Ministerstwo Edukacji. [Technik masażysta (325402), informator, s. 14 PDF](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
+8. Zintegrowana Platforma Edukacyjna. [Zadania zawodowe – Technik masażysta](https://zpe.gov.pl/a/zadania-zawodowe/Dvrlonalw), PL; grafika GroMar Sp. z o. o., licencja CC BY-SA 3.0, odsyłacz bez kopiowania.
+9. Rzecznik Praw Pacjenta. [Prawa Pacjenta – Nawigator](https://nawigatorpacjenta.rpp.gov.pl/nawigator/prawa-pacjenta/), PL.
 
 Dostęp 26.12.2026; publiczne odsyłacze, nie potwierdzono licencji na reprodukcję.
 
