@@ -1,0 +1,40 @@
+::NAT72_1_01::Czy sam rekreacyjny odsłuch jest zawsze terapią kliniczną? {
+=Nie, znaczenie mają cel, kompetencje i relacja terapeutyczna.#Trzeba rozróżnić formy uczestnictwa.
+~Tak, każdorazowo.#To nie wynika z definicji profesjonalnej praktyki.
+~Tak, jeśli osoba zna wykonawcę.#Znajomość nie przesądza charakteru świadczenia.
+}
+::NAT72_1_02::Czy definicja WFMT sama daje uprawnienia zawodowe w Polsce? {
+=Nie.#To stanowisko organizacji zawodowej, nie polski akt prawny.
+~Tak, automatycznie.#Nie nadaje uprawnień.
+~Tak, po przeczytaniu definicji.#Lektura nie zastępuje przygotowania.
+}
+::NAT72_1_03::Co oznacza SMD minus 0,23? {
+=Standaryzowaną różnicę średnich.#Nie wyraża odsetka wyleczonych.
+~23 procent osób wyleczonych.#To inna miara.
+~Jednoznaczną poprawę każdej osoby.#Miara nie opisuje indywidualnego efektu.
+}
+::NAT72_1_04::Jaka jest szerokość przedziału od minus 0,42 do minus 0,04? {
+=0,38.#Minus 0,04 minus minus 0,42.
+~0,46.#Błędna operacja arytmetyczna.
+~23 procent.#Miara nie jest odsetkiem.
+}
+::NAT72_1_05::Czy chwilowa poprawa komfortu dowodzi wyleczenia choroby? {
+=Nie.#To inny wynik i inny zakres wnioskowania.
+~Tak, zawsze.#Nie wynika z relacji o komforcie.
+~Tak, przy znanym utworze.#Nazwa utworu nie dowodzi leczenia.
+}
+::NAT72_1_06::Pięć z siedmiu opisów ma dane o przerwaniu udziału. Jaki udział opisów? {
+=Około 71,4 procent.#5 podzielone przez 7.
+~50 procent.#Błędny rachunek.
+~100 procent.#Dwóch opisów brakuje.
+}
+::NAT72_1_07::Osoba zgłasza nagłe pogorszenie słuchu. Co jest właściwe? {
+=Pilna ocena medyczna, bez prób ekspozycji.#Nie wykonujemy domowych testów dźwiękowych.
+~Zwiększenie głośności.#Może szkodzić i nie zastępuje oceny.
+~Zignorowanie objawu.#Wymaga odpowiedniej oceny.
+}
+::NAT72_1_08::Kursant odmawia udziału w odsłuchu. Jaka odpowiedź? {
+=Uszanować odmowę i zapewnić równoważny materiał tekstowy.#Dobrowolność i dostępność mają znaczenie.
+~Wymusić odsłuch.#To narusza granice.
+~Odmówić zaliczenia mimo równoważnej pracy.#Zadanie nie wymaga odtwarzania muzyki.
+}

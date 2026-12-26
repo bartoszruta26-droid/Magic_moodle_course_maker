@@ -99,6 +99,71 @@ Po każdej scenie zapisujemy: zgłoszona potrzeba, kompetencje, bezpieczeństwo,
 
 Zaproponowano sześć interaktywnych kart jednokrotnego wyboru o zadaniach z 5–7. Przykład: „W grupie pozostało 32 respondentów, z których 20 zgłosiło poprawę. Jaki opis jest rzetelny?”. Poprawnie: 62,5% respondentów, nie 62,5% całej grupy. Feedback powinien wskazywać mianownik, brak danych oraz granice wnioskowania. Nie wymaga się odtwarzania dźwięku, rozpoznawania utworów ani postrzegania koloru. Wariant tekstowy to karty rachunkowe i przypadki z kluczem. W tej iteracji nie utworzono pakietu H5P.
 
+
+## 9. Pracownia G – najnowsza definicja i rozróżnienie rodzajów doświadczeń muzycznych
+
+Światowa Federacja Muzykoterapii opublikowała w lipcu 2026 r. [zaktualizowaną definicję muzykoterapii](https://www.wfmt.info/post/a-new-definition-of-music-therapy-july-2026). Podkreśla ona profesjonalny charakter praktyki, przygotowanie i relację terapeutyczną, a także kontekst społeczny i kulturowy. Jest to stanowisko międzynarodowej organizacji zawodowej, nie akt nadający kwalifikacje zawodowe w Polsce. Kursant rozpoznaje różnicę między opisem grupy metod, rzeczywistą interwencją prowadzoną przez specjalistę i aktywnością rekreacyjną.
+
+W literaturze opisuje się doświadczenia określane jako aktywne, receptywne lub łączące różne formy uczestnictwa. W ćwiczeniu nie wykonuje się żadnego z tych działań i nie dobiera bodźca dla danej osoby. Pracujemy na nazwach metod i dokumentacji projektów, ustalając wyłącznie ich zakres. Aktywność wymagająca specjalistycznego prowadzenia ćwiczenia ruchowego nie staje się bezpieczna dla uczestnika kursu tylko dlatego, że towarzyszy jej muzyka. Analogicznie samodzielny odsłuch nie jest automatycznie świadczeniem klinicznym.
+
+| Określenie w fikcyjnym opisie | Jaka informacja jest potrzebna? |
+|---|---|
+| Rekreacyjne słuchanie | Cel, dobrowolność, potrzeba dostępnej alternatywy |
+| Interwencja receptywna w opiece | Kompetencje prowadzącego, właściwy protokół i zdefiniowany cel |
+| Interwencja wymagająca uczestnictwa ruchowego | Zakres kompetencji zespołu oraz bezpieczeństwo konkretnych czynności |
+| Badanie efektu doświadczenia muzycznego | Projekt, porównanie, wynik, ograniczenia i dane o bezpieczeństwie |
+| Obietnica leczniczego działania niezależnie od osoby | Wiarygodność twierdzenia, źródło dowodów i ryzyko nieuprawnionej obietnicy |
+
+Karta pierwsza przedstawia zorganizowane spotkanie rekreacyjne. Karta druga opisuje projekt badawczy oparty na protokole prowadzonym przez specjalistę. Karta trzecia przedstawia reklamę urządzenia obiecującego leczenie wielu chorób za pomocą jednej częstotliwości. Kursant ma wskazać, czym różnią się cele, odpowiedzialność, możliwość oceny oraz potrzebne dowody. Nie wymaga się od niego odtworzenia sposobu działania urządzenia ani zaprojektowania ekspozycji. W trzeciej karcie prawidłowym wynikiem jest rzetelna ocena podstaw twierdzenia, a nie próba eksperymentalnego sprawdzania go na człowieku.
+
+## 10. Pracownia H – przegląd systematyczny: efekt, porównanie i pewność dowodów
+
+W przeglądzie Cochrane z 2025 r. dotyczącym interwencji terapeutycznych opartych na muzyce w otępieniu podkreślono, że w porównaniu ze zwykłą opieką możliwa jest niewielka poprawa objawów depresyjnych bezpośrednio po okresie interwencji. Pewność dowodów dla tego wyniku określono jako umiarkowaną. Nie oznacza to potwierdzenia skuteczności wobec wszystkich objawów otępienia ani możliwości zastąpienia leczenia. W innych domenach, np. funkcjach poznawczych, wyniki i pewność dowodów są ograniczone. Nie przypisujemy przeglądowi wniosków dotyczących niebadanych częstotliwości dźwięku.
+
+Otwórz [polski opis przeglądu Cochrane](https://www.cochrane.org/pl/evidence/CD003477_does-music-based-therapy-help-people-dementia) oraz [pełniejszy opis angielski](https://www.cochrane.org/evidence/CD003477_does-music-based-therapy-help-people-dementia). Wskazówki do lektury: ustal populację, rodzaj porównania, konkretny wynik, moment jego oceny oraz sformułowaną pewność dowodów. Nie tłumacz słów określających niepewność jako jednoznacznego gwarantowania rezultatu. Odsyłacze prowadzą do publicznego opisu u wydawcy; bez kopiowania tekstu, muzyki ani nagrań.
+
+### Karta interpretacji miary SMD
+
+W angielskim streszczeniu podano dla objawów depresyjnych SMD −0,23 z 95% przedziałem ufności od −0,42 do −0,04, na podstawie dziewięciu badań obejmujących łącznie 441 uczestników w tym porównaniu. SMD oznacza standaryzowaną różnicę średnich i jest miarą wyrażoną w jednostkach odchylenia standardowego, a nie procentem osób, które wyzdrowiały. Kierunek należy interpretować zgodnie ze skalą i porównaniem przyjętym w przeglądzie. W tym przypadku wynik interpretowano jako niewielką poprawę objawów depresyjnych. Nie wolno z samego wyniku przyjąć, że objawy u każdego uczestnika zmniejszyły się o 23% lub że 23% osób wyzdrowiało.
+
+| Stwierdzenie | Ocena |
+|---|---|
+| Przedział ufności nie obejmuje zera | Tak, w przytoczonym porównaniu |
+| Udowodniono wyleczenie otępienia | Nie; oceniano konkretny wynik objawowy |
+| Wartość −0,23 to odsetek osób | Nie; jest standaryzowaną różnicą średnich |
+| Wynik opisuje każdą formę kontaktu z dźwiękiem | Nie; zakres zależy od badanych interwencji |
+| Niewielki efekt może mieć różną użyteczność dla różnych osób | Tak; wymaga kontekstu i odpowiedniego postępowania |
+
+Uczestnik oblicza szerokość przytoczonego przedziału: (−0,04) − (−0,42) = 0,38. Jest to różnica granic przedziału, nie odsetek poprawy. W kolejnym zadaniu przeformułuj fikcyjną reklamę, która przypisuje przeglądowi gwarancję poprawy funkcji poznawczych. Poprawiona wypowiedź ma podawać rzeczywisty wynik, porównanie, niepewność oraz ograniczenie zastosowania. Nie należy proponować rozpoczęcia lub zakończenia terapii na podstawie odczytu pojedynczego streszczenia.
+
+## 11. Pracownia I – co powinien rozróżniać opis interwencji
+
+NIH w [MBI Building Blocks and Common Data Elements](https://www.nccih.nih.gov/research/the-nih-music-based-intervention-toolkit/mbi-building-blocks-and-common-data-elements) omawia elementy opisu badań nad interwencjami muzycznymi. Ważne są m.in. sposób realizacji, populacja, porównanie, sposób udziału, odpowiednie przygotowanie personelu i gromadzenie danych. W kursie wykorzystujemy checklistę do recenzji fikcyjnego opisu badania, bez projektowania muzyki, odtwarzania jakichkolwiek utworów lub określania parametrów ekspozycji.
+
+Prowadzący daje dwa fikcyjne streszczenia. Pierwsze mówi wyłącznie, że uczestnicy mieli kontakt z muzyką i ocenili nastrój. Drugie opisuje także warunki udziału, grupę porównawczą, sposób zbierania informacji o niepożądanych doświadczeniach i ograniczenia. Drugi opis jest bardziej przejrzysty, lecz sama kompletność raportu nie dowodzi skuteczności. Zespół zaznacza brakujące pola w obu materiałach i formułuje pytanie, które należy rozstrzygnąć przed sformułowaniem wniosku. Nie tworzymy nieznanych danych w celu poprawienia raportu.
+
+| Pytanie do opisu | Dlaczego jest istotne |
+|---|---|
+| Czy efekt oddzielono od społecznej obecności i uwagi? | Umożliwia ocenę alternatywnych wyjaśnień |
+| Czy odbiorcy mogli odmówić lub przerwać? | Dotyczy dobrowolności i możliwych braków danych |
+| Czy odnotowano niepożądane doświadczenia? | Brak zapisu nie oznacza braku skutków |
+| Czy wynik oceniono po zakończeniu i później? | Pomaga odróżnić chwilową zmianę od trwałości |
+| Kim byli wykonawcy interwencji? | Ułatwia ocenę kompetencji i możliwości zastosowania |
+
+### Karta zamknięcia warsztatu
+
+Przygotuj trzy zdania: co pokazuje źródło, czego nie pokazuje i jaki bezpieczny sposób przekazania informacji proponujesz. W fikcyjnym przykładzie pięć z siedmiu opisów zawiera dane o osobach przerywających udział. Oznacza to 5/7, około 71,4% opisów w tej próbce. Nie wiemy, ile osób w ogóle wystąpiło z badania, ani czy miało to związek z dyskomfortem. Nie obliczaj odsetka zdarzeń niepożądanych na podstawie liczby sprawozdań. W zakończeniu zaproponuj tekstową formę udziału, możliwość pominięcia tematu i dostęp do odpowiedniej profesjonalnej pomocy w razie zgłaszanych potrzeb.
+
+### Pracownia J – uprawnienie do wykorzystania materiału oraz dostępność
+
+Fikcyjna instytucja chce udostępnić materiał dydaktyczny dotyczący muzykoterapii. W otrzymanym opisie pojawia się informacja, że nagranie można znaleźć w publicznej usłudze internetowej. Zadaniem kursanta jest odróżnienie publicznej dostępności od prawa do pobrania, powtórnego zamieszczenia i modyfikowania utworu. Nie wyszukujemy ani nie pobieramy nagrań, nie odtwarzamy utworów i nie rekonstruujemy melodii. Na podstawie fikcyjnych danych możemy natomiast określić, czego brak: nazwy autora, wydawcy, warunków licencji, zakresu zgody lub informacji o prawach do konkretnego nagrania. Jeśli licencja nie została potwierdzona, nie deklarujemy możliwości ponownego użycia.
+
+W projekcie kursu trzeba również oddzielić zadanie wymagające słyszenia od celu dotyczącego krytycznej oceny literatury. W tym rozdziale celem jest rozróżnienie dowodów, ryzyka, zgody i kompetencji. Można je sprawdzić w całości poprzez tekst, diagram i tabele. Osoba niesłysząca, osoba z nadwrażliwością słuchową i osoba wybierająca ciszę może wykonać równoważne zadanie. Uczestnika nie zobowiązujemy do ujawnienia przyczyny wyboru wariantu tekstowego. Prowadzący ocenia na podstawie tych samych kryteriów, niezależnie od preferencji i możliwości słuchowych.
+
+Na zakończenie sporządź dwa fikcyjne opisy zasobów: jeden z potwierdzonymi metadanymi ilustracji anatomicznej, drugi bez informacji o warunkach ponownego użycia materiału. Przy pierwszym wskaż autora, nazwę dzieła, licencję i źródło zgodnie z rzeczywistą kartą ilustracji z §5. W drugim zapisz, że licencji nie potwierdzono; nie traktuj braku informacji jako zezwolenia. W ten sposób chronimy prawa twórców i bezpieczeństwo uczestników, zachowując możliwość rzetelnej nauki bez ekspozycji na dźwięk.
+
+[Bank ośmiu pytań GIFT](question-bank/72_1.gift) stanowi tekstową kartę sprawdzającą. Nie zawiera fragmentów muzyki, dźwięków ani instrukcji ekspozycji. Rzeczywisty pakiet H5P pozostaje do przygotowania i sprawdzenia.
+
 ## Ocena
 
 Po 0–2 pkt za rozróżnienie kompetencji, obliczenia, krytyczną analizę, zgodę i bezpieczeństwo. Minimum 8/10. Nieuprawnione obietnice wyleczenia, narzucanie dźwięku lub proponowanie odstąpienia od leczenia wymagają powtórzenia ćwiczenia.
@@ -111,5 +176,9 @@ Po 0–2 pkt za rozróżnienie kompetencji, obliczenia, krytyczną analizę, zgo
 
 4. WHO. [Deafness and hearing loss: Safe listening](https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening). Dostęp 26.12.2026.
 5. NICE. NG98. [Hearing loss in adults: recommendations](https://www.nice.org.uk/guidance/ng98/chapter/recommendations). Dostęp 26.12.2026. Kontekst Wielkiej Brytanii.
+
+6. WFMT. [New definition of music therapy, July 2026](https://www.wfmt.info/post/a-new-definition-of-music-therapy-july-2026).
+7. Cochrane. Music-based therapeutic interventions for people with dementia. 2025;3:CD003477. [Angielski opis](https://www.cochrane.org/evidence/CD003477_does-music-based-therapy-help-people-dementia), [polski opis](https://www.cochrane.org/pl/evidence/CD003477_does-music-based-therapy-help-people-dementia).
+8. NIH/NCCIH. [MBI Building Blocks and Common Data Elements](https://www.nccih.nih.gov/research/the-nih-music-based-intervention-toolkit/mbi-building-blocks-and-common-data-elements).
 
 Dostęp do źródeł 24–26.12.2026. Materiał do recenzji i importu Moodle; nie stanowi protokołu leczenia.
