@@ -143,6 +143,38 @@ W obu kierunkach modelowa bariera zmniejsza się o trzy jednostki. Różnica ene
 
 Zespoły mają przygotować krótką odpowiedź na fikcyjne hasło „produkt daje więcej energii, bo aktywuje enzym”. Najpierw wyjaśniają różnicę pomiędzy mechanizmem biochemicznym a wynikiem zdrowotnym. Następnie odnotowują, że potrzebne są wiarygodne dowody dotyczące konkretnej interwencji, populacji, wyników i ryzyka. Nie obiecują wpływu na energię, odżywienie ani zdrowie na podstawie modelu. Zaliczenie wymaga prawidłowych obliczeń modelu, rozróżnienia osi i nieprzekraczania zakresu kompetencji. Dotychczasowy H5P przepustowości służy powtórzeniu innego zagadnienia; nie jest animacją tej bariery energetycznej.
 
+## 8.5. Pracownia H — sprzężenie reakcji i rachunek zmian energii swobodnej
+
+[OpenStax Biology 2e, 6.4 ATP](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate) [9] pozwala prześledzić rolę ATP w pracy komórkowej. W [rozdziale 6.3 o termodynamice](https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics) [10] opisano organizmy jako układy otwarte. Dla prowadzącego istotna jest różnica między zmianą energii swobodnej reakcji a potocznym określeniem „poziom energii człowieka”. ATP uczestniczy w procesach komórkowych, ale model sprzęgania reakcji nie uzasadnia wniosku, że dowolny preparat wpływający na jeden z nich daje mierzalną poprawę stanu zdrowia.
+
+W tym zadaniu pracujemy z kartami dwóch umownych reakcji. Na każdej znajduje się zmiana energii swobodnej przypisana do formalnej reakcji w tych samych hipotetycznych warunkach, w kJ na mol reakcji według zapisanego równania. Przyjmujemy, że reakcje są formalnie sprzężone i że po dodaniu równań określające je pośrednie składniki się znoszą. Żadna z liczb nie jest wynikiem pomiaru ATP, metabolizmu człowieka ani oznaczeniem laboratoryjnym. Nie utożsamiamy rachunku z dowodem faktycznego sprzężenia.
+
+| Wariant | Reakcja wymagająca dopływu energii, kJ/mol | Modelowa reakcja dostarczająca energię, kJ/mol | Formalna suma, kJ/mol |
+|---|---:|---:|---:|
+| A | +12 | −20 | −8 |
+| B | +20 | −20 | 0 |
+| C | +27 | −20 | +7 |
+| D | +12 | −10 | +2 |
+
+Oblicz sumę w każdym wierszu, zachowując znaki. W A suma jest ujemna, w B zerowa, w C i D dodatnia. Ujemna zmiana energii swobodnej całego procesu ma znaczenie termodynamiczne przy przyjętych warunkach, a nie oznacza sama z siebie, że reakcja zajdzie w dowolnym miejscu i czasie lub że jej szybkość będzie duża. W modelu B suma zerowa nie znaczy, że w komórce zanikły wszelkie procesy energetyczne. Nie utożsamiamy znaku sumy z nasileniem objawu u pacjenta.
+
+Druga runda: grupa otrzymuje wariant C i zmieniony wariant E, w którym formalna składowa dodatnia wynosi +27, a ujemna −30. Rachunek +27 − 30 = −3 zastępuje wcześniejszy +7. Różnica sum E i C wynosi −3 − 7 = −10 kJ/mol reakcji modelowej. Wyniki są porównywalne wyłącznie w ramach przyjętego schematu. Nie skalujemy ich do całego organizmu ani nie mnożymy przez liczbę przyjmowanych preparatów. W realnej reakcji warunki chemiczne oraz mechanizm sprzężenia trzeba potwierdzić niezależnie.
+
+Przed dodawaniem sprawdź współczynniki stechiometryczne równań: podwojenie formalnego równania reakcji podwaja odpowiadającą mu zmianę energii swobodnej dla tak zapisanej przemiany. Nie wolno sumować danych odnoszących się do różnych ilości bez ich sprowadzenia do wspólnego zapisu.
+
+## 8.6. Pracownia I — kontrola jednostek, znaku i granic ekstrapolacji
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| BM13 | W A sumę +12 i −20 zapisano jako +32. | Uwzględnić znak; wynik −8. |
+| BM14 | W B stwierdzono, że wynik 0 oznacza zerową ilość ATP w komórce. | Suma zmian energii dwóch hipotetycznych reakcji nie jest stężeniem. |
+| BM15 | Z C wyciągnięto wniosek o konieczności przyjęcia suplementu. | Rachunek nie zawiera danych o interwencji ani osobie. |
+| BM16 | Do liczb w kJ/mol dodano wartość w mg/dL. | Nie można dodawać wielkości o odmiennym znaczeniu i jednostkach. |
+| BM17 | Ujemną sumę uznano za dowód dużej szybkości reakcji. | Oddzielić termodynamikę i kinetykę. |
+| BM18 | Wynik E przedstawiono jako potwierdzony mechanizm zdrowotny. | Zaznaczyć warunki modelu, brak pomiaru i brak danych klinicznych. |
+
+W końcowej rundzie każdy zespół przedstawia jedną poprawioną kartę, podając krok rachunkowy, jednostkę, zakres wniosku i jedną granicę zastosowania. Inny zespół porównuje wynik z kluczem bez oceny osoby. Prowadzący sprawdza sześć rachunków, a następnie prosi o przykład różnicy między ilością substancji, stężeniem, aktywnością enzymatyczną i zmianą energii swobodnej. Ćwiczenie nie obejmuje wykonywania doświadczeń chemicznych ani przygotowywania zaleceń zdrowotnych. Jego funkcją jest rozwijanie kompetencji czytania schematów biologicznych i unikania nieuzasadnionych obietnic metabolicznych. Zachowany animowany H5P z pracowni D–E ilustruje przepustowość, nie sprzężenie ATP; można go użyć jako odrębnego powtórzenia przed tą pracownią.
+
 ## 9. Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. Metabolism and Nutrition. https://openstax.org/books/anatomy-and-physiology-2e/pages/24-introduction
@@ -156,4 +188,7 @@ Zespoły mają przygotować krótką odpowiedź na fikcyjne hasło „produkt da
 7. OpenStax. [Biology 2e, 6.2 Potential, Kinetic, Free, and Activation Energy](https://openstax.org/books/biology-2e/pages/6-2-potential-kinetic-free-and-activation-energy), EN.
 8. OpenStax. [Chemistry 2e, 13.3 Shifting Equilibria](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle), EN.
 
-Nowe źródła odczytano 26.12.2026, odsyłacze bez reprodukcji. Pierwotny dostęp: 24.12.2026. Przed publikacją wymagana recenzja biochemiczna i medyczna oraz próba importu Moodle.
+9. OpenStax. [Biology 2e, 6.4 ATP: Adenosine Triphosphate](https://openstax.org/books/biology-2e/pages/6-4-atp-adenosine-triphosphate), EN.
+10. OpenStax. [Biology 2e, 6.3 The Laws of Thermodynamics](https://openstax.org/books/biology-2e/pages/6-3-the-laws-of-thermodynamics), EN.
+
+Odsyłacze [9–10] sprawdzono 27.12.2026. Nowe źródła odczytano 26.12.2026, odsyłacze bez reprodukcji. Pierwotny dostęp: 24.12.2026. Przed publikacją wymagana recenzja biochemiczna i medyczna oraz próba importu Moodle.
