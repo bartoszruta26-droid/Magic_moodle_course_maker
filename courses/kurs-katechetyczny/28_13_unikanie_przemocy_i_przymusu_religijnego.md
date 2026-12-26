@@ -1,0 +1,78 @@
+# 28.13. Unikanie przemocy i przymusu religijnego
+
+> Rekonstrukcja robocza materiału katechetycznego zgodnie z konspektem, do porównania z oryginałem i niezależnej recenzji teologicznej, pedagogicznej oraz prawnej. Wszystkie karty są fikcyjne. Nie odgrywamy przemocy, nie wymagamy osobistych wyznań, nie rozstrzygamy indywidualnych konfliktów rodzinnych ani nie prowadzimy dochodzeń. W przypadku rzeczywistego zagrożenia właściwa pomoc i procedury ochronne mają pierwszeństwo.
+
+## 1. Wychowanie w wierze i wolność sumienia
+
+W katolickiej perspektywie wychowanie religijne jest zadaniem związanym z odpowiedzialnością i świadectwem, nie ze zdobywaniem władzy nad sumieniem drugiego człowieka. [Dignitatis humanae, nr 2 i 5](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) [1] przedstawia prawo do wolności religijnej i znaczenie rodziny, w której rodzice mają odpowiedzialność za wychowanie religijne. W [KPK, kan. 748 § 2](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html) [2] zakazano zmuszania do przyjęcia wiary katolickiej wbrew sumieniu. Przekazywanie nauczania nie oznacza rezygnacji z tożsamości religijnej, ale też nie uzasadnia wymuszania aktu wiary, poniżania, groźby czy uzależniania pomocy od deklaracji.
+
+Nie należy utożsamiać wszystkich zasad rodzinnych z przymusem religijnym ani używać pojęcia posłuszeństwa do usprawiedliwiania krzywdy. Istnieje różnica między dostosowaną do wieku organizacją wychowania, wyjaśnieniem wartości, zaproszeniem do udziału, a presją i przemocą. Uczestnik ma się nauczyć odróżniania tych pojęć na podstawie źródeł i fikcyjnych sytuacji. Nie ustala winy konkretnych osób.
+
+## 2. Prawa dziecka i odpowiedzialność rodzica
+
+[Konwencja o prawach dziecka, art. 12, 14 i 19](https://www.unicef.org/child-rights-convention/convention-text) [3] odnosi się do głosu dziecka, wolności myśli, sumienia i religii oraz ochrony przed krzywdzeniem. Artykuł 14 uznaje odpowiedzialność rodziców za ukierunkowanie dziecka odpowiednio do jego rozwijających się zdolności. Nie oznacza to, że każdy spór dotyczący organizacji wychowania jest z góry rozstrzygnięty przez sam tekst Konwencji. Trzeba uwzględnić właściwy porządek prawny, dobro dziecka i aktualne okoliczności.
+
+W [Kodeksie rodzinnym i opiekuńczym, art. 95 oraz 96¹, tekst jedn. Dz.U. 2026 poz. 236](https://eli.gov.pl/api/acts/DU/2026/236/text/T/D20260236L.pdf#page=17) [4] wskazano m.in. odpowiedzialność rodziców z poszanowaniem godności i praw dziecka oraz zakaz stosowania kar cielesnych. Prowadzący katechezę nie zastępuje rodziców, sądu ani instytucji ochrony. Nie należy traktować tej pracowni jako instrukcji podejmowania rozstrzygnięć w rzeczywistej rodzinie; potrzebna jest właściwa konsultacja, zwłaszcza w sytuacji sporu, a w zagrożeniu bezpieczeństwo i pilna pomoc mają pierwszeństwo.
+
+| Zagadnienie | Odpowiedzialne rozumienie | Niewłaściwe uproszczenie |
+|---|---|---|
+| Przekazywanie wiary | Wyjaśnianie, świadectwo i odpowiedzialne wychowanie | Wymuszanie deklaracji sumienia. |
+| Głos dziecka | Wysłuchanie odpowiednio do wieku i dojrzałości | Oczekiwanie, że dziecko samo rozstrzygnie konflikt dorosłych. |
+| Zasady rodzinne | Wyjaśnienie celu i uzgodnienie zasad w granicach prawa | Przypisywanie każdej zasadzie bezpośredniego autorytetu Bożego. |
+| Ochrona | Działania wobec zagrożenia zgodnie z właściwymi procedurami | Uzasadnianie krzywdy praktyką religijną. |
+
+## 3. Pracownia A — język wychowawczy
+
+W fikcyjnym modelu dziecko pyta o sens zasady rodzinnej. Prowadzący przygotowuje neutralną odpowiedź, która odróżnia nauczanie religijne od konkretnej propozycji organizacyjnej. Można wskazać wartość modlitwy w życiu chrześcijańskim i jednocześnie wysłuchać pytania o niezrozumiałe słowa, długość spotkania lub barierę komunikacyjną. Nie opisuje się wątpliwości jako dowodu niewłaściwego stanu sumienia. Nie wymagamy osobistych wypowiedzi dziecka ani deklaracji wiary w grupie.
+
+W pierwszej rundzie student zapisuje własną parafrazę fragmentu dokumentu. W drugiej określa, które elementy zależą od kontekstu rodzinnego i wieku. W trzeciej proponuje wyjaśnienie dostępne językowo i rozpoznaje, jakiego rozstrzygnięcia nie wolno podjąć w roli katechety. Uczestnicy nie odgrywają ról członków rodziny ani nie naśladują przymusu.
+
+## 4. Pracownia B — sześć fikcyjnych kart
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PR1 | Ocena wiedzy zależy od publicznej deklaracji wiary. | Oceniać merytoryczną pracę, nie stan sumienia. |
+| PR2 | Pytanie dziecka o znaczenie tekstu uznano za niewłaściwe zachowanie. | Wysłuchać i wyjaśnić treść stosownie do wieku i możliwości. |
+| PR3 | Pomoc organizacyjna uzależniona jest od praktyki religijnej. | Nie nakładać nieuzasadnionych warunków pomocy. |
+| PR4 | Dorośli oczekują, że dziecko rozstrzygnie ich spór o organizację wychowania. | Nie obciążać dziecka odpowiedzialnością dorosłych; właściwa konsultacja. |
+| PR5 | Organizator domaga się publicznego opisu prywatnej sytuacji rodzinnej. | Zachować prywatność, zapewnić bezpieczny sposób uzyskania wsparcia. |
+| PR6 | W fikcyjnym opisie pojawia się zagrożenie bezpieczeństwa dziecka. | W realnym przypadku zastosować właściwe procedury ochrony; przy bezpośrednim zagrożeniu wezwać pomoc pod 112. |
+
+Obie wybrane karty omów w trzech zdaniach: co wiadomo, jaka granica odpowiedzialności wynika z materiału i jaka rola może zapewnić właściwą pomoc. Nie przesądzaj motywów osób ani prawdziwości konkretnego zgłoszenia. Nie proś uczestników o podobne doświadczenia. W razie rzeczywistego problemu nie uzależniaj ochrony od pełnego opisu krzywdy ani nie obiecuj absolutnej tajemnicy zwykłej rozmowy.
+
+~~~mermaid
+flowchart TD
+ A[Pytanie i znane fakty] --> B{Czy istnieje zagrożenie bezpieczeństwa?}
+ B -->|Tak| C[Właściwa pilna ochrona]
+ B -->|Nie| D[Wyjaśnij źródło i wysłuchaj głosu dziecka]
+ D --> E[Respektuj odpowiedzialność rodziców i granice kompetencji]
+ E --> F[Uzgodniona pomoc i weryfikacja]
+~~~
+
+Opis alternatywny: rozpoznaj, czy potrzebne jest pilne działanie ochronne; w pozostałych sytuacjach wyjaśniaj źródło i uwzględniaj głos dziecka wraz z odpowiedzialnością dorosłych i granicą własnej roli. Nie jest to procedura rozstrzygania sporów.
+
+## 4.1. Pracownia C — odróżnienie poufności i odpowiedzialności
+
+W fikcyjnej karcie zapisano, że prowadzący zajęcia zaprasza dziecko do rozmowy, a równocześnie obiecuje, że nigdy nikomu nie przekaże informacji o zagrożeniu. Takiego zapewnienia nie należy przedstawiać jako zwykłej zasady poufności. Prowadzący powinien znać obowiązujące standardy ochrony małoletnich, jasno odróżniać swoją rolę od roli właściwych organów i nie składać deklaracji, których nie może spełnić. [Standardy ochrony małoletnich, art. 22b–22c, Dz.U. 2026 poz. 110](https://eli.gov.pl/eli/DU/2026/110) [5] wymagają właściwego stosowania w konkretnym rodzaju działalności. Te normy nie są tożsame z tajemnicą sakramentalną; nie analizujemy treści spowiedzi ani nie odgrywamy sakramentu.
+
+Student przekłada fikcyjną deklarację na czytelne zdanie o możliwości uzyskania wsparcia, które nie obiecuje absolutnej tajemnicy i nie żąda ujawnienia sytuacji grupie. Sprawdza też, czy wskazany kanał kontaktu jest odpowiedni dla odbiorcy. [Rzecznik Praw Dziecka](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/) [6] informuje o całodobowym telefonie dla dzieci i młodzieży 800 12 12 12 oraz czacie 800121212.pl. Nie zastępują one pilnej pomocy w bezpośrednim zagrożeniu. Nie korzystamy z tych usług do fikcyjnych zgłoszeń. Karta ćwiczenia zawiera wyłącznie oficjalne informacje, nie prywatne numery pracowników. 
+
+## 5. H5P — wychowanie bez przemocy
+
+[Interaktywna infografika H5P do pilotażu](h5p/28_13_mapa_wychowania_bez_przymusu.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele i opis §§2–4. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
+## 6. Zaliczenie
+
+Po dwa punkty za poprawność źródła, odróżnienie wychowania od przymusu, respektowanie głosu dziecka, bezpieczeństwo oraz ochronę prywatności. Błędem krytycznym jest proponowanie przemocy, wymuszanie deklaracji wiary, obwinianie dziecka za spór dorosłych albo opóźnianie ochrony. Ocenia się pracę z materiałem, nie przekonania jednostki. Temat pozostaje w rozbudowie do minimum 2500 słów.
+
+## Źródła
+
+1. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, 5, EN.
+2. KPK. [Cann. 747–755](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib3-cann747-755_en.html), kan. 748 § 2, EN.
+3. UNICEF. [Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text), art. 12, 14, 19, EN.
+4. [Kodeks rodzinny i opiekuńczy, Dz.U. 2026 poz. 236](https://eli.gov.pl/api/acts/DU/2026/236/text/T/D20260236L.pdf#page=17), art. 95, 96¹, PL; sprawdzać późniejsze zmiany.
+
+5. [Ustawa o ochronie małoletnich, Dz.U. 2026 poz. 110](https://eli.gov.pl/eli/DU/2026/110), art. 22b–22c, PL.
+6. RPD. [Telefon Zaufania RPD — rozmowy z uczniami](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 9.12.2026, PL.
+
+Dostęp 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
