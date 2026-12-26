@@ -128,6 +128,54 @@ W E1 kursant nie pracuje na rzeczywistych identyfikatorach. Dwa podobne wpisy mo
 
 [H5P: mapa wskaźników programu](h5p/88_1_mapa_wskaznikow.h5p) łączy klikalną infografikę, cztery etapy i trzy pytania wraz z informacją zwrotną. Alternatywa tekstowa: jednostka, licznik, mianownik, wniosek. Autorska animacja przedstawia porządek analizy, nie dane rzeczywiste. Pakiet wymaga testu działania w Moodle.
 
+## 6.3. Pracownia F: różnica między raportem nadzoru a rzeczywistą częstością zdarzenia
+
+W publicznej informacji o zdrowiu można spotkać liczbę zgłoszeń za okres, liczbę osób z rozpoznaniem, liczbę wykonanych badań i liczbę zdarzeń odnotowanych w systemie. To różne wielkości. [CDC, Field Epidemiology Manual – Describing Epidemiologic Data](https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html) [7] omawia opis danych według czasu, miejsca i osób, a także porównywanie obserwowanych wzorców z odpowiednim odniesieniem. Warto zauważyć, że zmiana liczby zgłoszeń może wynikać z różnych mechanizmów: rzeczywistej zmiany liczby zdarzeń, dostępności badań, kryteriów rozpoznania, szybkości zgłaszania albo zmian organizacyjnych. Żaden z tych mechanizmów nie jest automatycznie potwierdzony samą zmianą liczby w tabeli.
+
+### Fikcyjne dane z dwóch okresów
+
+| Wielkość | Okres A | Okres B |
+|---|---:|---:|
+| Unikatowe osoby, u których wykonano badanie | 200 | 400 |
+| Osoby z odnotowanym wynikiem dodatnim | 20 | 30 |
+| Populacja docelowa | 1000 | 1000 |
+
+Zakładamy wyłącznie na potrzeby rachunku, że w każdym okresie liczniki należą do odpowiadających im mianowników i wynik dodatni dotyczy tej samej definicji. Odsetek wyników dodatnich wśród zbadanych wyniósł 20/200 = 10% oraz 30/400 = 7,5%. Liczba osób z dodatnim wynikiem wzrosła o dziesięć, czyli 50% względem okresu A. Udział zbadanych w populacji docelowej wzrósł z 20% do 40%. Nie znamy częstości danego zdarzenia wśród wszystkich mieszkańców, ponieważ nie ma wyników dla niezbadanych. Nie nazywamy proporcji 30/1000 pełną chorobowością ani zapadalnością bez dodatkowych informacji.
+
+Porównanie wskaźników wymaga też określenia, czy chodzi o pierwsze rozpoznania, wszystkie wyniki w danym okresie czy osoby z już wcześniej rozpoznanym stanem. Do zapadalności skumulowanej potrzebujemy właściwej populacji narażonej na nowe zdarzenie, a nie liczby wszystkich badań. W modelu pewne liczby mogą być arytmetycznie obliczalne, choć pytanie epidemiologiczne nie zostało jeszcze rozstrzygnięte. Prowadzący prosi o dwa zdania: jedno opisuje to, co naprawdę widać w danych, drugie wskazuje, czego nie wiadomo.
+
+### Karty opóźnionych i skorygowanych zgłoszeń
+
+1. **N1:** raport tygodniowy sporządzono w poniedziałek, następnie otrzymano zaległe zgłoszenie dotyczące wcześniejszego tygodnia. Odróżnij datę zdarzenia, datę zgłoszenia i datę aktualizacji wykresu.
+2. **N2:** dwa źródła dotyczą tej samej fikcyjnej osoby, lecz jedno zawiera wynik potwierdzony, drugie status wstępny. Nie zliczaj automatycznie dwóch osób; wyjaśnij zgodność rejestrów i aktualny status.
+3. **N3:** w raporcie jednej jednostki pojawia się brak danych. Nie wpisuj zera i nie informuj, że nie było zdarzeń.
+4. **N4:** zmieniono definicję przypadku w połowie okresu. Przed porównaniem sprawdź, czy da się zastosować zgodną definicję dla obu części; jeśli nie, oznacz zmianę.
+5. **N5:** liczba zgłoszeń rośnie, ale wzrosła również liczba badań. Opisz oba fakty i brak podstaw do jednoznacznego wyjaśnienia.
+6. **N6:** karta zawiera małą podgrupę z szczegółowymi informacjami. Nie publikuj tabeli bez właściwej oceny ryzyka identyfikacji i odpowiedniej podstawy.
+
+Uczestnik może wykonać zadanie bez dostępu do realnego rejestru. W każdej karcie zapisuje jednostkę obserwacji, daty wymagające ustalenia, stan potwierdzenia oraz granicę wniosku. Nie tworzy rejestru przypadków choroby ani nie rekomenduje działań administracyjnych wobec osób. Zgłoszenie rzeczywistego zagrożenia podlega odpowiednim procedurom właściwych organów.
+
+## 6.4. Pracownia G: porównanie wyniku przed i po programie
+
+[CDC Framework, krok 3](https://www.cdc.gov/evaluation/php/evaluation-framework-action-guide/step-3-focus-the-evaluation-questions-and-design.html) [8] rozdziela pytanie o osiągnięcie oczekiwanego wyniku od pytania o wpływ programu na ten wynik. W drugim przypadku należy rozważyć, co mogłoby się wydarzyć bez działania. Bez odpowiedniego porównania trudno odróżnić wkład programu od trendów, zmian warunków społecznych i innych działań. W pracowni nie projektuje się rzeczywistych badań na mieszkańcach i nie ogranicza dostępu do usług. Analiza dotyczy syntetycznej tabeli, a nie rekomendacji prowadzenia programu w określonym mieście.
+
+W dwóch fikcyjnych obszarach badano udział w określonej aktywności edukacyjnej. Definicja uczestnictwa i liczba uprawnionych osób są w tym ćwiczeniu identyczne w obu terminach. Przyjmujemy, że obliczamy odsetki w dwóch przekrojach populacji, nie śledzimy indywidualnie tych samych uczestników.
+
+| Obszar | Przed | Po | Zmiana |
+|---|---:|---:|---:|
+| A, gdzie rozpoczęto program | 40/100 = 40% | 60/100 = 60% | +20 p.p. |
+| B, bez programu w okresie modelowym | 30/100 = 30% | 45/100 = 45% | +15 p.p. |
+
+Zmiana odsetka w A wynosi 20 punktów procentowych. W B wynosi 15 punktów procentowych. Różnica tych zmian wynosi +5 punktów procentowych. Nie wystarczy jednak wykonać odejmowania, aby otrzymać wiarygodne oszacowanie efektu przyczynowego. Trzeba sprawdzić, czy obszary przed rozpoczęciem działania miały porównywalne tendencje, czy w ich składzie nie zaszły inne zmiany, czy nie zmieniły się sposoby zbierania danych oraz czy program nie wpływał także na obszar porównawczy. W modelu nie ma wcześniejszych serii pozwalających to ocenić. Wynik jest więc opisem różnicy zmian, a nie dowodem, że program spowodował wzrost o pięć punktów procentowych.
+
+### Projekt krótkiej informacji dla odbiorcy
+
+Kursant pisze trzy zdania przeznaczone dla fikcyjnego organizatora. Pierwsze zawiera obie zmiany wraz z mianownikami. Drugie wskazuje różnicę zmian. Trzecie rozdziela wniosek opisowy od pytania o przyczynę i podaje jedno potrzebne dodatkowe źródło. Nie posługuje się miarą uczestnictwa jako zastępczym dowodem poprawy zdrowia. W razie braku porównywalnych danych zamiast pozornej pewności zapisuje potrzebę dalszej ewaluacji. Nie etykietuje społeczności, która uzyskała niższy wskaźnik.
+
+Na zakończenie uczestnik wybiera dwa działania organizacyjne z wcześniejszych pracowni i przyporządkowuje im odrębne, mierzalne rezultaty procesu. Może to być dostępność informacji w dwóch formatach i liczba potwierdzonych terminów. Następnie określa, jakie pytanie wykracza poza dane procesowe, na przykład czy nastąpiła rzeczywista zmiana częstości choroby. Prowadzący ocenia zgodność definicji, arytmetykę, poszanowanie prywatności oraz ostrożność wnioskowania. Nie ocenia populacji na podstawie fikcyjnego wyniku.
+
+W projekcie notatki odnotuj również, czy zmienił się sposób dostępu do programu, na przykład czy dodano alternatywną formę dla osób bez Internetu. Zmiana taka może mieć znaczenie dla zasięgu, ale sama nie określa skuteczności zdrowotnej. Jeśli nie znasz przyczyn nieudziału, nie przypisuj wszystkim jednego motywu. Zaproponuj przyszłe, dostępne i dobrowolne badanie potrzeb prowadzone przez właściwe osoby, bez zbierania rzeczywistych danych w ramach kursu.
+
 ## 7. Bibliografia
 
 1. World Health Organization. World report on social determinants of health equity. Geneva: WHO; 2025. [Raport](https://www.who.int/publications/i/item/9789240107588).
@@ -137,5 +185,8 @@ W E1 kursant nie pracuje na rzeczywistych identyfikatorach. Dwa podobne wpisy mo
 5. NIZP PZH–PIB. Gdzie można sprawdzić dane epidemiologiczne o chorobach zakaźnych? [Źródła danych](https://szczepienia.pzh.gov.pl/faq/gdzie-mozna-sprawdzic-dane-epidemiologiczne-o-chorobach-zakaznych/).
 
 6. Centers for Disease Control and Prevention. [CDC Program Evaluation Framework, 2024](https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm), MMWR 2024;73(RR-6). EN, sprawdzono 26.12.2026.
+
+7. CDC. Field Epidemiology Manual: Describing Epidemiologic Data. https://www.cdc.gov/field-epi-manual/php/chapters/describing-epi-data.html, EN.
+8. CDC. Step 3 – Focus the Evaluation Questions and Design. https://www.cdc.gov/evaluation/php/evaluation-framework-action-guide/step-3-focus-the-evaluation-questions-and-design.html, EN. Źródła 7–8 odczytano 26.12.2026.
 
 Źródła 1–5 sprawdzono 24.12.2026. Przed publikacją wymagana recenzja merytoryczna i próba importu Moodle. Następny moduł: 89. Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia.
