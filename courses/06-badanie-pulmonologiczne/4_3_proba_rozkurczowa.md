@@ -174,10 +174,29 @@ Najpierw rozdziel trzy poziomy zapisu: **czy porównanie było możliwe**, **czy
 
 **Ćwiczenie:** [karta IZR (CSV)](materialy/4_3_karta_ilorazu_i_zmiany.csv). Zapisz osobno zmianę FEV₁ i FVC w mililitrach oraz zmianę ilorazu. Dla IZR3 wyjaśnij, czemu iloraz się nie zmienił. W IZR4 nazwij brakujące informacje zamiast oszacowywać odpowiedź. To liczby fikcyjne, bez podstaw do rozpoznania choroby, wyboru leku albo weryfikacji jakości rzeczywistej próby.
 
+## 9. Gdy nie ma spirometrii: zmiana PEF nie zastępuje technicznego wyniku FEV₁
+
+GINA 2026 [3,4] opisuje PEF jako mniej wiarygodną alternatywę w sytuacji, gdy spirometria nie jest dostępna; w tabeli dla dorosłych wskazano zmianę PEF o co najmniej 20% względem wartości sprzed leku w odpowiednim kontekście diagnostycznym. Standard ERS/ATS [2] dotyczący technicznej interpretacji odpowiedzi rozkurczowej używa natomiast zmiany FEV₁ lub FVC względem odpowiedniej wartości należnej. Te obliczenia nie są zamienne. Nie przenosimy progu 10% wartości należnej na PEF, nie podstawiamy PEF do pola FEV₁ i nie obliczamy mililitrów objętości z litrów przepływu na minutę.
+
+Pracownia obejmuje wyłącznie gotowe, fikcyjne odczyty opisane jako przed i po leku. Nie przeprowadzamy rzeczywistej próby, nie dobieramy środka farmakologicznego i nie zalecamy wstrzymywania terapii. Dla każdej karty sprawdź tożsamość metody, urządzenia, serii, jednostki i jakość dokumentacji.
+
+| Karta | Dane do odczytu | Granica wniosku |
+|---|---|---|
+| PBD1 | PEF 300 → 360 L/min | +60 L/min i 20% od wartości wyjściowej; przy założonej porównywalności spełnia wartość graniczną alternatywnego kryterium GINA dla dorosłych. Nie jest technicznym wynikiem BDR FEV₁ ani rozpoznaniem astmy. |
+| PBD2 | PEF 400 → 460 L/min | +60 L/min, ale 15%. Taka sama różnica bezwzględna nie oznacza identycznej zmiany względnej. |
+| PBD3 | PEF 5,0 L/s przed oraz 360 L/min po | 5,0 L/s to 300 L/min. Rachunkowo +20%, ale warunki i tożsamość urządzenia muszą być potwierdzone. |
+| PBD4 | Przed podano FEV₁ 2,10 l, po tylko PEF 450 L/min | Nie można obliczyć zmiany tego samego parametru. |
+| PBD5 | PEF 350 L/min sprzed leku, brak pomiaru po leku | Brak obliczalnej odpowiedzi, nie wynik ujemny. |
+| PBD6 | PEF 300 rano i 365 L/min wieczorem, brak informacji o podaniu leku | Zmianę czasową można opisać, ale nie jest to udokumentowana para przed/po. Nie stosować do niej progu tej próby. |
+
+Uczestnik wyjaśnia partnerowi różnicę między przepływem wyrażanym w L/min lub L/s a objętością w litrach. W PBD1 i PBD2 zapisuje wartość bezwzględną i procent z użytym mianownikiem. W PBD6 wskazuje brak danych o warunkach i odróżnia pomiar poranny i wieczorny od udokumentowanej odpowiedzi na bronchodilator. [GINA 2026, pełny raport, tabela kryteriów diagnostycznych](https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=29) [4], EN, jest materiałem źródłowym do odczytu, bez kopiowania tabeli. Nie używamy go do samodzielnej kwalifikacji ani wykonywania badania.
+
 ## Bibliografia
 
 1. Graham BL, Steenbruggen I, Miller MR, et al. Standardization of Spirometry 2019 Update. Am J Respir Crit Care Med. 2019;200(8):e70–e88. [doi:10.1164/rccm.201908-1590ST](https://doi.org/10.1164/rccm.201908-1590ST).
 2. Stanojevic S, Kaminsky DA, Miller MR, et al. ERS/ATS technical standard on interpretive strategies for routine lung function tests. Eur Respir J. 2022;60(1):2101499. [doi:10.1183/13993003.01499-2021](https://doi.org/10.1183/13993003.01499-2021).
 3. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tabela 1, kryteria wstępnej diagnostyki](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8) oraz [dalsza ocena przy nieudokumentowanej zmienności, s. 9](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=9); sprawdzono 6 gru 2026.
+
+4. Global Initiative for Asthma. [Global Strategy for Asthma Management and Prevention, 2026](https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=29). EN; tabela kryteriów dla dorosłych, PEF jako alternatywa w razie niedostępności spirometrii. Odczyt 26 gru 2026.
 
 **Do uzupełnienia:** niezależna recenzja i pilotaż. Nie przeprowadzono importu Moodle.
