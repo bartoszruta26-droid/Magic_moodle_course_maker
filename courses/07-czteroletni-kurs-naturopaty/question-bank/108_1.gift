@@ -1,0 +1,71 @@
+::NATU_108_1_01_OKAZJA::Karta była dostępna, ale nie ma dowodu wykonania. Co wiadomo? {
+=Była okazja, wykonanie nieustalone#Dostęp nie dowodzi wykonania.
+~Wykonano poprawnie#Brak dowodu poprawności.
+~Wykonano niepoprawnie#Brak dowodu rozbieżności.
+}
+
+::NATU_108_1_02_BRAK::Karta nie została dostarczona. Jaki jest status? {
+=Brak okazji#Nie oceniano wykonania.
+~Zaobserwowano błąd#Nie było zadania do obserwacji.
+~Uznano wykonanie#Brak podstawy do takiego wniosku.
+}
+
+::NATU_108_1_03_ROZBIEZNOSC::Obserwator widział przypisanie do niewłaściwego źródła. Co udokumentowano? {
+=Konkretną rozbieżność#To obserwowany błąd w określonym kryterium.
+~Brak okazji#Okazja istniała.
+~Całkowitą niekompetencję#Jeden dowód nie obejmuje wszystkich kompetencji.
+}
+
+::NATU_108_1_04_ZESPOL::Poprawny dokument zespołu nie wskazuje autorów części. Co można potwierdzić? {
+=Wynik zespołu#Produkt grupy pozostaje odrębny od wkładu osoby.
+~Każdą czynność każdej osoby#Nie znamy przypisania wkładu.
+~Brak wykonania przez wszystkich#Poprawny produkt nie dowodzi braku indywidualnej pracy.
+}
+
+::NATU_108_1_05_PODPIS::Podpisana karta jest dowodem jakiego rodzaju? {
+=Przypisanego wytworu#Sam podpis nie zawsze potwierdza obserwację procesu.
+~Obserwacji wszystkich kroków#Podpis nie dokumentuje automatycznie każdego kroku.
+~Wyniku całego zespołu#Karta jest przypisana indywidualnie.
+}
+
+::NATU_108_1_06_FORMAT::Kryterium ocenia treść, nie pismo. Osoba dyktuje własne zdania. Co się zmieniło? {
+=Format odpowiedzi#Cel merytoryczny pozostał ten sam.
+~Treść wymagań#Kryterium pozostało takie samo.
+~Autor rozwiązania#Dyktowanie nie oznacza podpowiedzi.
+}
+
+::NATU_108_1_07_POMOC::Prowadzący podaje gotowe pytanie stanowiące część rozwiązania. Co dokumentuje karta? {
+=Wytwór z częściową pomocą#Zakres samodzielności tej części zmienił się.
+~Pełną samodzielność#Pytanie dostarczył prowadzący.
+~Brak wszystkich umiejętności#Pomoc w jednym polu nie przesądza o pozostałych.
+}
+
+::NATU_108_1_08_ZRODLO::Członek zespołu widział końcową planszę. Co może opisać? {
+=Końcowy produkt#Nie należy z niego odtwarzać nieobserwowanego przebiegu.
+~Każdy krok uczestnika#Nie obserwował tych działań.
+~Przyczynę błędu#Sam produkt jej nie rozstrzyga.
+}
+
+::NATU_108_1_09_TOZSAMOSC::Dwie relacje mogą dotyczyć różnych kart. Jak zapisać ich konflikt? {
+=Zachować źródła i nieustaloną tożsamość#Rozbieżność wymaga najpierw ustalenia zakresu.
+~Uznawać późniejszą za prawdziwą#Czas relacji nie rozstrzyga tożsamości.
+~Usunąć obie relacje#Obie mają wartość dokumentacyjną w swoim zakresie.
+}
+
+::NATU_108_1_10_FEEDBACK::Która wypowiedź dotyczy obserwowalnego zachowania? {
+=Drugi wiersz nie zawiera nazwy pola#Wskazuje konkretne miejsce i brakujący element.
+~Jesteś niedokładny#Jest to ogólny osąd osoby.
+~Nie potrafisz pracować#Nie wynika z konkretnego zapisu.
+}
+
+::NATU_108_1_11_PROBA::Nowa próba daje poprawny wytwór. Co udokumentowano? {
+=Aktualne wykonanie w nowej próbie#Nie znamy przez to poprzedniego zdarzenia.
+~Poprawność każdej wcześniejszej próby#Nowy dowód nie zmienia historii.
+~Prawo wykonywania zawodu#To model dydaktyczny.
+}
+
+::NATU_108_1_12_RUBRYKA::Wynik zespołu jest dobry, brakuje dowodu indywidualnego. Co zaplanować? {
+=Oddzielną okazję do indywidualnego wykonania#Potrzeba dowodu odpowiedniego do kryterium.
+~Automatyczne zaliczenie wszystkich#Wynik grupy nie potwierdza każdej osoby.
+~Automatyczne niezaliczenie wszystkich#Brak dowodu nie jest rozbieżnością.
+}
