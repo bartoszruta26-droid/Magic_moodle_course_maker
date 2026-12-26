@@ -4912,7 +4912,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.2. Wolność sumienia
 - Plik: `84_02_wolnosc_sumienia.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny rozpoczęty, do pogłębienia i recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](84_02_wolnosc_sumienia.md)
+- [Bank pytań GIFT](question-bank/84_02.gift)
 
 #### 84.3. Prawo do bezpieczeństwa
 - Plik: `84_03_prawo_do_bezpieczenstwa.md`
