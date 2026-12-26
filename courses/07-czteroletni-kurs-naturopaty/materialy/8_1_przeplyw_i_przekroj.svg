@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="t d">
+<title id="t">Przepływ w czterech modelach papierowych</title>
+<desc id="d">A: wąski przekrój A3 v8 i szeroki A8 v3 mają Q24. B: trzy równoległe gałęzie 12,12,6 dają 30. C: zasób 20, wejście 12 i wyjście 8, stan 24. D: pola 1,3,6 i prędkości 10,6,2, suma przepływu 40, średnia ważona 4.</desc>
+<rect width="1000" height="610" rx="18" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#183247">
+<text x="35" y="46" font-size="27" font-weight="bold">Przepływ i przekrój • cztery modele</text>
+<text x="35" y="71" font-size="15">Autorskie fikcyjne jednostki • nie dane biologiczne</text>
+<rect x="25" y="92" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="45" y="125" font-size="21" font-weight="bold">A. Różne pola, ten sam Q</text>
+<rect x="65" y="187" width="140" height="36" rx="4" fill="#cfe5ff" stroke="#154d86"/><rect x="205" y="157" width="205" height="96" rx="4" fill="#cfe5ff" stroke="#154d86"/>
+<path d="M75 205H190l-12 -7m12 7l-12 7 M220 205H300l-12 -7m12 7l-12 7" stroke="#183247" stroke-width="3" fill="none"/>
+<text x="65" y="279" font-size="18">A3, v8</text><text x="210" y="279" font-size="18">A8, v3</text><text x="65" y="307" font-size="17">Q24 po obu stronach</text>
+<rect x="515" y="92" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="535" y="125" font-size="21" font-weight="bold">B. Trzy drogi równoległe</text>
+<path d="M555 220H590L650 166H833L895 220H945 M590 220H895 M590 220L650 274H833L895 220" stroke="#155dc0" fill="none" stroke-width="7"/>
+<text x="540" y="202" font-size="17">30</text><text x="730" y="156" font-size="18">12</text><text x="730" y="211" font-size="18">12</text><text x="730" y="264" font-size="18">6</text><text x="915" y="202" font-size="17">30</text>
+<text x="535" y="307" font-size="17">Suma po jednym przekroju z każdej drogi</text>
+<rect x="25" y="350" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="45" y="385" font-size="21" font-weight="bold">C. Zasób i bilans okna</text>
+<rect x="155" y="420" width="200" height="105" rx="10" fill="#d8f6df" stroke="#187447" stroke-width="2"/><text x="208" y="465" font-size="23">20 → 24</text><text x="208" y="496" font-size="18">netto +4</text>
+<path d="M65 469H155l-15 -8m15 8l-15 8 M355 469H440l-15 -8m15 8l-15 8" stroke="#183247" stroke-width="3" fill="none"/><text x="80" y="449" font-size="19">12</text><text x="392" y="449" font-size="19">8</text>
+<text x="45" y="558" font-size="17">Stan końcowy = początek + wejście − wyjście</text>
+<rect x="515" y="350" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="535" y="385" font-size="21" font-weight="bold">D. Ważenie polem</text>
+<rect x="545" y="412" width="30" height="32" fill="#cfe5ff"/><text x="590" y="435" font-size="18">1 × 10 = 10</text>
+<rect x="545" y="458" width="90" height="32" fill="#ffe4c5"/><text x="650" y="481" font-size="18">3 × 6 = 18</text>
+<rect x="545" y="504" width="180" height="32" fill="#d8f6df"/><text x="740" y="527" font-size="18">6 × 2 = 12</text>
+<text x="535" y="563" font-size="17">Q40 / A10 = 4, nie zwykła średnia 6</text>
+</g>
+</svg>
