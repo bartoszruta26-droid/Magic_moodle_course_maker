@@ -78,12 +78,57 @@ W drugiej rundzie prowadzący podaje zdanie, że po rozmowie liczba pytań osoby
 
 Zaproponowana punktacja: po 0–2 punkty za rozpoznanie celu, jakość źródła, język informacji i poszanowanie granic roli, cztery punkty za rachunki. Błędem krytycznym jest proponowanie samodzielnej zmiany leczenia, gwarantowanie wyleczenia, wymuszanie zgody lub opóźnianie pomocy w sytuacji nagłej. Student powtarza wówczas zadanie na nowej fikcyjnej karcie po omówieniu błędu. Nie symulujemy wykonania zabiegu, nie określamy parametrów dotyku i nie zastępujemy kwalifikacji klinicznej listą pytań. 
 
+## 6. Pracownia E — przystępna informacja, zakres świadczenia i wybór odbiorcy
+
+[Rzecznik Praw Pacjenta – Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji) [5] omawia potrzebę przekazywania informacji zrozumiale i respektowania decyzji osoby dotyczących informacji. [Art. 9 ustawy o prawach pacjenta i Rzeczniku Praw Pacjenta](https://eli.gov.pl/api/acts/DU/2024/581/text.html) [6] określa zakres prawa do informacji związanej ze świadczeniami zdrowotnymi i uprawnieniami osoby wykonującej zawód medyczny. Nie można z tych przepisów wyprowadzać uprawnień medycznych osoby, która ukończyła prywatny kurs edukacyjny. W rzeczywistej sytuacji należy ustalić rodzaj świadczenia, status zawodowy i właściwe przepisy w obowiązującym brzmieniu. Rozdział nie rozstrzyga indywidualnych przypadków prawnych.
+
+### 6.1. Karty wyboru formy informacji
+
+W każdej sytuacji fikcyjnej student otrzymuje pytanie osoby, oznaczenie źródła i ograniczenie roli. Ma wybrać przystępny sposób odpowiedzi oraz wskazać, czego nie powinien rozstrzygać samodzielnie. Prowadząc tę pracownię na schematach papierowych, nie wykonujemy zabiegów, nie prowadzimy wywiadów medycznych i nie prosimy uczestników o prawdziwe informacje o stanie zdrowia. 
+
+| Karta | Fikcyjna prośba | Propozycja i granica |
+| --- | --- | --- |
+| I1 | Osoba chce otrzymać jasny opis organizacji wizyty | Wyjaśnić potwierdzone warunki organizacyjne, nie obiecywać efektu klinicznego. |
+| I2 | Osoba chce dowiedzieć się, dlaczego ma dolegliwość | Nie rozpoznawać przyczyny na podstawie krótkiej rozmowy; wskazać właściwą rolę. |
+| I3 | Bliski prosi o informacje na temat stanu zdrowia innej osoby | Nie zakładać upoważnienia z pokrewieństwa; sprawdzić właściwą podstawę i zasady poufności. |
+| I4 | Uczestnik ma trudność z odczytem materiału w standardowym formacie | Zaproponować dostępną wersję i uzgodnić formę, nie obniżać wartości informacji. |
+| I5 | Osoba odmawia omawiania dodatkowego tematu | Uszanować decyzję, rozróżniając informację konieczną z punktu widzenia bezpieczeństwa i dodatkową edukację, którą można odłożyć. |
+| I6 | W fikcyjnej karcie zapisano nagłe pogorszenie zdrowia | Priorytet właściwej pilnej pomocy, nie kontynuowanie zajęć edukacyjnych. |
+
+Po wykonaniu zadania student wskazuje prostsze sformułowanie bez zmiany faktów. W I2 powinien oddzielić pytanie o możliwy kierunek uzyskania pomocy od samodzielnej interpretacji objawów. W I3 nie podajemy żadnych rzeczywistych danych osobowych, a odpowiedź określa potrzebę ustalenia uprawnienia przed udostępnieniem informacji. W realnej placówce zasady udostępniania i przekazywania informacji wynikają z właściwych przepisów i procedur. Nie należy rozstrzygać ich przysługujących konkretnym osobom na podstawie dydaktycznego arkusza.
+
+## 7. Pracownia F — kontrola materiału edukacyjnego przed użyciem
+
+[AHRQ, Use Health Education Material Effectively, Tool 12](https://www.ahrq.gov/health-literacy/improve/precautions/tool12.html) [7] omawia pracę z materiałami edukacyjnymi, w tym dostosowanie formy, omawianie treści i regularne sprawdzanie linków. Własny materiał gabinetowy może zawierać różne informacje: organizacyjne, dotyczące ogólnych zasad zdrowia albo wynikające z indywidualnego planu ustalonego przez uprawnionego specjalistę. Nie można automatycznie połączyć ich w jedną ulotkę określającą uniwersalny sposób działania każdego odbiorcy. 
+
+Prowadzący daje dwa fikcyjne materiały. Pierwszy wygląda atrakcyjnie, ale nie wskazuje autora, daty ani zakresu zastosowania. Drugi zawiera czytelne informacje o źródle i celu, jednak podpis pod grafiką jest niedostępny w wersji tekstowej. Student ma wskazać po jednej konkretnej poprawce, dzięki której będzie możliwa dalsza weryfikacja. Nie wystarczy zwiększyć estetykę. Trzeba określić, czy treść jest aktualna, czytelna i dostosowana do odbiorcy, czy nie składa nieuprawnionych obietnic i czy odsyłacz prowadzi do rzeczywistego dokumentu. Nie pobieramy ani nie publikujemy chronionych grafik bez uprawnienia.
+
+| Pole kontroli | Oczekiwany zapis |
+| --- | --- |
+| Pochodzenie | Instytucja, tytuł, wersja lub data źródła, sprawdzony adres. |
+| Cel | Czego materiał ma nauczyć i czego nie rozstrzyga. |
+| Odbiorca | Opisana potrzeba i dostępna forma, bez danych osobowych. |
+| Zakres | Informacja organizacyjna, ogólna lub zatwierdzona informacja specjalistyczna. |
+| Czytelność | Prosty język i równoważny opis grafiki. |
+| Kontrola aktualności | Termin sprawdzenia i rola odpowiedzialna za korektę. |
+
+### 7.1. Karta odbioru fikcyjnych materiałów
+
+W przyjętym modelu mamy 20 ulotek, spośród nich 15 zawiera aktualny odsyłacz, a spośród tych piętnastu 12 ma czytelny opis pozwalający odnaleźć istotne informacje bez grafiki. Dziesięć spośród dwunastu ma także oznaczoną datę przeglądu. Obliczamy 15/20 = 75%, 12/15 = 80%, 10/12 ≈ 83,3% oraz 10/20 = 50%. Są to wyłącznie wskaźniki kompletności modelowych materiałów. Nie mówią o skuteczności edukacji ani o wynikach zdrowotnych. Jeśli dwie kolejne ulotki otrzymają datę przeglądu, ale nie potwierdzono poprawności linku i dostępności treści, nie można włączyć ich automatycznie do najpełniejszej kategorii. Trzeba sprawdzić wszystkie zdefiniowane kryteria.
+
+W drugiej rundzie zespół proponuje poprawienie jednej ulotki. Oceniający sprawdza, czy korekta została faktycznie dokonana w fikcyjnym projekcie oraz czy nowe sformułowanie utrzymuje granice kompetencji. Zapis „zaproponowano poprawę” nie jest równoważny „poprawa wdrożona”, a wdrożenie nie przesądza o zrozumieniu informacji przez odbiorcę. Należy odróżniać każde z tych pól. W rzeczywistej organizacji materiał wymaga odpowiedniej akceptacji i sprawdzenia zgodności ze źródłem. 
+
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14). PL.
 2. WHO. [Ottawa Charter for Health Promotion](https://www.who.int/publications/i/item/ottawa-charter-for-health-promotion). 1986, EN.
 3. Rozporządzenie Ministra Zdrowia z 22 kwietnia 2025 r. w sprawie szczegółowego wykazu czynności zawodowych osób wykonujących niektóre zawody medyczne. [Dz.U. 2025 poz. 626, załącznik 12](https://eli.gov.pl/api/acts/DU/2025/626/text/I/D20250626.pdf#page=29). PL.
 4. AHRQ. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). EN.
+
+5. Rzecznik Praw Pacjenta. [Poznaj prawa pacjenta – prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji), PL.
+6. Ustawa o prawach pacjenta i Rzeczniku Praw Pacjenta. [Tekst jednolity Dz.U. 2024 poz. 581, art. 9](https://eli.gov.pl/api/acts/DU/2024/581/text.html), PL; sprawdzić późniejsze zmiany przed zastosowaniem.
+7. AHRQ. [Use Health Education Material Effectively: Tool 12](https://www.ahrq.gov/health-literacy/improve/precautions/tool12.html), EN.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji chronionego materiału; ćwiczenia i grafika H5P autorskie. Stan: materiał w rozbudowie, niezależna weryfikacja kliniczna, prawna i Moodle pozostaje otwarta.
 
