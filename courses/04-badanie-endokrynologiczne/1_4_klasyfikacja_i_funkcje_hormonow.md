@@ -739,6 +739,145 @@ Wielohormonalna regulacja pozwala organizmowi dostosować odpowiedź do aktualne
 
 **Wzajemna modulacja** – hormony wpływają na syntezę, wydzielanie, metabolizm lub liczbę receptorów dla innych hormonów.
 
+#### 1.4.46.1. 🧮 Interakcja hormonalna: cztery obserwacje, skala odpowiedzi i granica wniosku
+
+Synergizm, antagonizm i działanie permisywne opisują relacje między sygnałami, lecz nie wszystkie obserwacje, w których sygnały występują razem, pozwalają rozpoznać taką samą relację. Istotna jest różnica między odpowiedzią większą od każdej z odpowiedzi osobno a odpowiedzią przekraczającą określony model niezależnego współdziałania. W pierwszym przypadku możemy obserwować zwykłą addytywność. Drugie stwierdzenie wymaga wskazania punktu odniesienia, skali, badanego efektu oraz kompletnego porównania. Nie jest wystarczająca sama obecność dwóch hormonów.
+
+W tym uzupełnieniu nauczymy się rozpoznawać owe pojęcia za pomocą czteropolowych kartek. Wszystkie znaki A, B, Y i liczby stanowią wymyślone dane arytmetyczne. Nie oznaczają konkretnych hormonów, dawek, stężeń, czasów biologicznych, poziomu glukozy, próbek ani rezultatów prawdziwych badań. Nie wykonujemy żadnych eksperymentów na komórkach, ludziach, zwierzętach czy materiale biologicznym, nie manipulujemy wydzielaniem hormonów ani warunkami fizjologicznymi. Nie ustalamy klinicznego dawkowania, diagnoz, progów, wartości docelowych czy zaleceń. Jest to warsztat rozumienia publikacji i języka fizjologii, wymagający recenzji specjalistycznej przed wykorzystaniem w nauczaniu zawodowym.
+
+##### 1. Współdziałanie jako pojęcie zależne od pytania
+
+Klasyczne badania opisywały, że glukagon, katecholaminy i kortyzol mogą współdziałać w regulacji metabolizmu, a rezultat zależy od tego, jaki proces jest obserwowany i w którym czasie. Nie przytaczamy parametrów historycznych eksperymentów. Wystarczy wiedzieć, że w badaniach nad współdziałaniem sygnałów podkreślano różnicę między wpływem na produkcję, wykorzystanie i utrzymywanie odpowiedzi oraz między określonym efektem metabolicznym a innym efektem. W publikacji z 1981 r. opisano ponadaddytywną odpowiedź dotyczącą jednego z badanych efektów, lecz nie analogiczną odpowiedź dla każdego innego analizowanego zjawiska. Nie oznacza to, że jeden wzór może być bezpośrednio stosowany do wszystkich hormonów lub tkanek.
+
+Działanie permisywne podkreśla warunek ujawnienia się odpowiedzi na drugi sygnał. Przykładowo fizjologiczne działanie hormonów tarczycy może wpływać na wrażliwość niektórych układów na katecholaminy. Takie pojęcie nie sprowadza się do samej obecności dodatkowego hormonu: dotyczy regulacji zdolności tkanki do odpowiedzi. Samo stwierdzenie ponadaddytywnej różnicy na wybranej skali nie ustanawia mechanizmu molekularnego; potrzebna byłaby odrębna wiedza o receptorach, tkankach oraz powiązaniach przyczynowych. W tym warsztacie rozdzielamy opis matematyczny i hipotezę mechanizmu.
+
+| Termin | Pytanie w modelu | Czego sam nie dowodzi |
+|---|---|---|
+| Addytywność | Czy łączna zmiana odpowiada sumie zmian liczonych od wspólnej podstawy? | Niezależności wszystkich procesów biologicznych |
+| Ponadaddytywność | Czy odpowiedź jest większa niż przewidywana addytywnie na tej skali? | Jednego konkretnego mechanizmu |
+| Poniżej addytywności | Czy odpowiedź jest mniejsza niż przewidywana addytywnie? | Od razu molekularnego blokowania receptora |
+| Antagonizm kierunkowy | Czy dwa sygnały oddzielnie zmieniają tę samą cechę w przeciwnych kierunkach? | Pełnego wzajemnego zniesienia działania |
+| Permisywność | Czy zdolność odpowiedzi na drugi sygnał zależy od pierwszego? | Dokładnego sposobu przygotowania tkanki |
+
+Zauważ subtelność: pojęcia nie muszą tworzyć rozłącznych kategorii na wszystkich osiach. Dwa sygnały mogą wywierać przeciwstawne efekty indywidualnie, a odpowiedź łączna może wykazywać dodatkową interakcję. Permisywność może być hipotezą wyjaśniającą pewien rodzaj zaobserwowanej interakcji. Jedna klasyfikacja opisuje kierunki efektów, inna opisuje model odniesienia, kolejna dotyczy mechanizmu. Mówiąc „synergia”, warto podać, czy mamy na myśli ogólne współdziałanie czy ściśle większy efekt od sumy zmian w określonym modelu. W części ilościowej wykorzystamy to drugie, węższe znaczenie.
+
+##### 2. Czteropolowa definicja używana w ćwiczeniach
+
+Na kartce rysujemy kwadrat 2×2. Wiersze opisują symboliczny stan A=0 lub A=1, kolumny B=0 lub B=1. Symbole zero i jeden są etykietami kombinacji, a nie rzeczywistymi wartościami narażenia czy poziomu hormonu. W czterech polach zapisujemy wartości odpowiedzi w tej samej abstrakcyjnej jednostce J. Oznaczenia Y00, Y10, Y01, Y11 odpowiadają czterem kombinacjom.
+
+Za punkt odniesienia przyjmujemy Y00. Różnica A bez B wynosi Y10−Y00, a różnica B bez A wynosi Y01−Y00. Przewidywanie addytywne w tym prostym modelu to Y00 plus te dwie różnice, czyli Y10+Y01−Y00. Jeżeli chcemy porównać obserwowane Y11 z takim przewidywaniem, odejmujemy od niego wartość przewidywaną. Otrzymujemy kontrast I = Y11−Y10−Y01+Y00. Tak samo możemy odjąć od zmiany A przy B zmianę A bez B: (Y11−Y01)−(Y10−Y00).
+
+Wszystkie cztery wartości są potrzebne. Gdy brakuje Y00, nie można założyć, że wynosi zero. Gdy dostępne są tylko Y00 i Y11, znamy łączną różnicę między kombinacjami, ale nie znamy wkładów oddzielnych. Ta prosta zasada chroni przed przypisywaniem relacji na podstawie samego wyniku końcowego.
+
+```mermaid
+flowchart TD
+A[Odczytaj cztery fikcyjne wartości Y00 Y10 Y01 Y11] --> B[Wybierz wspólną skalę i punkt odniesienia]
+B --> C[Oblicz zmianę A bez B i z B]
+C --> D[Porównaj różnice]
+D --> E{Czy różnice są identyczne?}
+E -- Tak --> F[Addytywność na tej skali w modelu]
+E -- Nie --> G[Interakcja opisowa na tej skali]
+F --> H[Zapisz zakres i ograniczenia]
+G --> H
+```
+
+*Rycina 1. Autorski schemat porównania czteropolowego na papierze.*
+
+Alternatywa tekstowa: odczytujemy cztery syntetyczne odpowiedzi i definiujemy wspólną skalę oraz punkt odniesienia. Obliczamy zmianę A osobno bez B i przy B. Jeżeli różnice na tej skali są identyczne, opis jest addytywny w modelu. Jeżeli się różnią, występuje opisowy kontrast interakcji. W obu przypadkach zapisujemy zakres skali i ograniczenia, bez wnioskowania o biologicznym mechanizmie.
+
+##### 3. 📝 Warsztat A — trzy wyniki łączne, ale trzy różne relacje
+
+Prowadzący daje trzy zestawy kart arytmetycznych. W każdym pierwsze trzy wartości są identyczne, ale czwarta różna. Wskaźnik Y jest jedynie abstrakcyjną liczbową kategorią modelu, nie wynikiem pomiaru klinicznego.
+
+| Zestaw | Y00 | Y10 | Y01 | Y11 |
+|---|---:|---:|---:|---:|
+| A1 | 10 | 14 | 16 | 20 |
+| A2 | 10 | 14 | 16 | 24 |
+| A3 | 10 | 14 | 16 | 18 |
+
+**Krok 1:** dla każdego zestawu przyrost A wynosi 14−10=4 J, a przyrost B wynosi 16−10=6 J. Przewidywanie wspólnej odpowiedzi przy addytywności to 10+4+6=20 J. Nie sumujemy samych końcowych wartości 14+16=30 J, bo wliczylibyśmy stan podstawowy dwukrotnie. Gdy następnie porównamy 20 J z 30 J, otrzymalibyśmy pozorny kontrast wynikający wyłącznie z niewłaściwego rachunku.
+
+**Krok 2:** w A1 obserwowane Y11 wynosi 20, czyli I=0 J. Jest większe niż każda odpowiedź oddzielna, ale dokładnie równe przewidywaniu addytywnemu. Nie jest to dowód ponadaddytywności. W A2 Y11=24, I=4 J: odpowiedź przewyższa przewidywanie addytywne. W A3 Y11=18, I=−2 J: odpowiedź jest większa od każdej wartości oddzielnej, ale mniejsza niż suma przyrostów od podstawy.
+
+**Krok 3:** przedstaw wyniki jako dwie pary linii na papierze. Oś pozioma obejmuje stany A0 i A1, a dwie linie odpowiadają B0 i B1. W A1 przyrost A bez B wynosi 4 i z B również 4, więc odcinki są równoległe. W A2 przyrost przy B to 24−16=8 J, większy niż 4 J. W A3 jest to 18−16=2 J, mniejszy niż 4 J. Zapis graficzny pozwala zobaczyć, że różnica nachylenia istnieje na określonej skali. Narysowanie odcinków między kategoriami nie oznacza, że zjawisko między nimi przebiega liniowo ani że weryfikowano inne kombinacje.
+
+**Krok 4:** podsumuj trzy zestawy jednym zdaniem każdy. A1: „Odpowiedź łączna zgodna z addytywnym modelem na skali J”. A2: „Ponadaddytywna na skali J”. A3: „Poniżej przewidywania addytywnego, mimo że większa od każdej indywidualnej”. Nie stosuj słów „korzystna”, „niekorzystna”, „prawidłowa” ani „chorobowa”. Znaki kontrastów nie mają znaczenia klinicznego, bo liczby są fikcyjne. W rzeczywistej publikacji potrzebna byłaby analiza zmienności, zakresu i niepewności, a nie tylko cztery liczby.
+
+##### 4. Warsztat B — przeciwstawne kierunki i interakcja to dwa pytania
+
+Przyjmij teraz inną kartę, B1. Y00=20 J, Y10=26, Y01=15, Y11=21. Przyrost A bez B wynosi +6, a przyrost B bez A wynosi −5. Na wybranej skali mamy przeciwstawne kierunki. Przewidywana addytywnie wartość to 20+6−5=21. Obserwacja daje 21, więc kontrast I wynosi zero. Możemy powiedzieć: „Kierunki efektów oddzielnych są przeciwstawne, a łączna odpowiedź jest addytywna w tym modelu”. Nie ma sprzeczności: antagonizm rozumiany kierunkowo nie jest identyczną kategorią jak kontrast interakcji.
+
+W karcie B2 zostaw pierwsze trzy wartości, a Y11 zmień na 17 J. Przewidywanie pozostaje 21, więc I=−4 J. Przyrost A przy B wynosi 17−15=+2 J, podczas gdy bez B wynosił +6 J. A nadal ma dodatnią różnicę przy danym stanie B, chociaż mniejszą. B przy A różni się z kolei o 17−26=−9 J. Nie mówimy „A przestało działać”, ponieważ w modelu jego różnica jest dodatnia. Nie mówimy „B całkowicie blokuje A”, ponieważ takie twierdzenie dotyczyłoby konkretnego mechanizmu, którego tabela nie zawiera.
+
+W karcie B3 wybierz Y11=20 J. Odpowiedź łączna okazuje się równa punktowi odniesienia. Czy świadczy to o braku działania obu symboli? Nie. Pierwsze trzy wartości pozostają dowodami różnych opisowych kierunków. Łączna wartość równa bazie nie oznacza braku wszystkich zjawisk składowych, lecz wyłącznie brak zmiany tej końcowej cechy między dwiema kombinacjami. Przewidywanie addytywne nadal wynosi 21, więc I=−1 J.
+
+Wypisz w dwóch osobnych kolumnach: „kierunek efektu A i B” oraz „porównanie z przewidywaniem”. Uczestnik powinien umieć podać oba wyniki bez zastępowania jednego drugim. To pomaga rozumieć fizjologiczne antagonizmy, w których przeciwstawne mechanizmy uczestniczą w regulacji jednej cechy, ale nie muszą być jednakowo silne, a ich połączenie nie musi mieścić się w prostym modelu.
+
+##### 5. Warsztat C — czy tabela wystarcza do nazwania permisywności?
+
+Zestaw C1 ma Y00=10, Y10=10, Y01=12, Y11=20. Symbol A sam nie zmienia cechy Y; symbol B bez A zwiększa Y o 2, natomiast przy A zwiększa ją o 10. Kontrast I=20−10−12+10=8. To przykład opisowej interakcji i wzorca, który **jest zgodny z hipotezą** warunkowania odpowiedzi B przez A. Czego nie wiemy? Tabela nie mówi, czy A zmieniło liczbę receptorów, dostępność jakiegoś pośrednika, zdolność odpowiedzi tkanki czy interpretację samego wskaźnika. Nie mamy też informacji o kolejności w czasie. Dlatego nie wolno uznać konkretnego mechanizmu molekularnego za wykazany.
+
+Przygotuj dwie kartki mechanizmów hipotetycznych, bez rzeczywistych substancji: M1 „A zmienia właściwość odbiorcy B”, M2 „A zmienia inny składnik procesu końcowego, który ujawnia się tylko przy B”. Obie mogą prowadzić do tego samego wzorca. Z samych czterech wartości nie rozstrzygamy, która karta jest właściwa. Zapisz: „W modelu A modyfikuje relację między B i Y; mechanizm nieustalony”. To wystarcza do rzetelnej analizy pojęciowej.
+
+Jeżeli słuchacz chce sprawdzić, „jak zrobić taki eksperyment”, wracamy do zakresu lekcji. Nie projektujemy rzeczywistych procedur. Możemy jedynie zapytać, jakiego rodzaju informacja rozróżniałaby hipotezy na poziomie interpretacji opublikowanych wyników: niezależny opis cech receptora, informacja o kolejności obserwacji, ustalenie, czy mierzone zjawiska są rzeczywiście takie same. Nie przekładamy tych pytań na instrukcje laboratoryjne. Uczymy się różnicy pomiędzy wyjaśnieniem i opisem, nie realizujemy badań biologicznych.
+
+##### 6. Warsztat D — zmiana skali i brakujące pole
+
+W karcie D1 wszystkie fikcyjne wartości są dodatnie: Y00=10, Y10=20, Y01=30, Y11=60. Na skali surowej przewidywanie addytywne wynosi 20+30−10=40, a kontrast I=20. Oblicz teraz ilorazy względem wartości bez drugiego symbolu: A przy B0 zmienia wartość dwukrotnie (20/10=2), A przy B1 również dwukrotnie (60/30=2). B przy A0 zmienia wartość trzykrotnie (30/10=3), B przy A1 również trzykrotnie (60/20=3). Model multiplikatywny przewiduje 10×2×3=60, zgodnie z wartością obserwowaną.
+
+Na skali addytywnej zachodzi dodatni kontrast. Na skali ilorazowej prosty model multiplikatywny przewiduje dokładnie te wartości. To nie jest oszustwo statystyczne ani dowód, że jedno podejście jest zawsze właściwe. Różne modele odniesienia odpowiadają na różne pytania. Nie zmieniamy skali tylko po to, aby uzyskać pożądany wynik. Należy uzasadnić ją od początku na podstawie sensu analizowanej cechy, a nie dobierać do wcześniej widocznego kontrastu. W rzeczywistej nauce dochodzi kwestia niepewności i adekwatności modelu; ich obliczanie wykracza poza ten prosty warsztat.
+
+Karta D2 zawiera Y00=10, Y10=14, Y11=24, ale miejsce na Y01 jest puste. Można obliczyć różnicę całkowitą 24−10=14, ale nie przewidywanie addytywne. Pokaż dwie możliwości: jeśli Y01=18, przewidywanie wyniosłoby 22, kontrast +2; jeśli Y01=22, przewidywanie 26, kontrast −2. Oba warianty zachowują znane trzy wartości, a interpretacja kontrastu jest różna. Nie dopisujemy żadnego z wariantów do oryginalnej karty. Są wyłącznie demonstracją niedookreślenia.
+
+Zapis poprawny: „Znane są trzy z czterech wartości; kontrast addytywny nieustalony. Brak Y01”. Nie ma potrzeby zamiany braku na zero tylko dlatego, że chcemy wykonać wzór. W interpretacji materiałów naukowych trzeba umieć powiedzieć „danych nie wystarcza”. To nie jest utrata kompetencji, lecz jej ważna część.
+
+##### 7. Ćwiczenia samodzielne, klucz i rubryka
+
+1. Oblicz kontrast dla Y00=8, Y10=12, Y01=10, Y11=14. Czy większa odpowiedź łączna od obu oddzielnych oznacza ponadaddytywność?
+2. Zestaw Y00=30, Y10=24, Y01=35, Y11=28. Opisz kierunki, przewidywanie addytywne i kontrast. Nie nazywaj mechanizmu.
+3. Zestaw Y00=5, Y10=5, Y01=6, Y11=12. Oblicz różnicę B bez A i przy A. Wskaż jedną możliwą interpretację pojęciową i granicę wyjaśnienia.
+4. Zestaw Y00=4, Y10=8, Y01=12, Y11=24. Porównaj skale addytywną i multiplikatywną, następnie usuń Y01 i napisz, czego nie można ustalić.
+
+**Klucz:** 1. Przewidywanie 12+10−8=14; I=0. Wynik większy od każdej wartości oddzielnej nie wystarcza. 2. A=−6, B=+5; przewidywanie 29, I=−1. Kierunki przeciwstawne, opis poniżej addytywności na wybranej skali. 3. B bez A: 1, przy A: 7; różnica=6. Wzorzec zgodny z hipotezą warunkowania odpowiedzi, ale bez ustalenia mechanizmu receptorowego. 4. Przewidywanie addytywne 8+12−4=16; I=8. Model multiplikatywny 4×2×3=24. Bez Y01 nie da się ustalić żadnego pełnego porównania względem tych modeli przy zachowanych pozostałych danych.
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt | 3 pkt |
+|---|---|---|---|---|
+| Wspólna podstawa i kontrast | Brak | Jedna różnica | Poprawny wynik | Wynik i logiczne uzasadnienie |
+| Kierunki a interakcja | Utożsamione | Jeden kierunek | Dwa kierunki | Dwa kierunki i odrębny kontrast |
+| Permisywność | Mechanizm bez dowodu | Wzmianka o warunku | Dwie różnice | Wniosek warunkowy i ograniczenie |
+| Skala i brak danych | Dowolne wypełnienie | Jedna skala | Obie skale | Obie i granica porównania po braku |
+
+Maksimum 12 pkt, autorstwo dydaktyczne tej lekcji, nie ocena kompetencji klinicznych. Należy powtórzyć ćwiczenie, gdy uczestnik próbuje odnosić fikcyjne dane do osoby, leczenia lub biologicznych warunków eksperymentalnych.
+
+##### 💡 Specyfikacja H5P (nieoperacyjna)
+
+Brak potwierdzonego formatu lub manifestu H5P w aktualnej gałęzi kursu oraz narzędzia walidującego. Poniżej komplet treści, nie działający H5P. Typ Question Set/Multiple Choice, zależności H5P.QuestionSet i H5P.MultiChoice (wersje do ustalenia w środowisku testowym). Po jednym punkcie, bez limitu czasu, tryb ponownej próby, komunikaty tekstowe i dostęp klawiaturą.
+
+| Pytanie | Opcje | Poprawna i informacja |
+|---|---|---|
+| Y00=10, Y10=14, Y01=16. Przewidywanie addytywne? | A 30; B 20; C 10 | B. Wspólną podstawę liczymy tylko raz. |
+| Y11=20 w powyższym zestawie | A ponadaddytywność; B brak danych; C addytywność | C. Zgodność z przewidywaniem, chociaż wynik wyższy od obu oddzielnych. |
+| Dwa oddzielne przyrosty mają znaki + i − | A kierunki przeciwstawne; B zawsze I=0; C pełne zniesienie | A. B/C wymagają dalszych danych. |
+| Zwiększona odpowiedź B przy A | A dowód receptora; B wzorzec warunkowy; C diagnoza | B. Sam kontrast nie ustala mechanizmu. |
+| 10,20,30,60 | A identyczny wniosek na każdej skali; B brak kontrastu addytywnego; C dodatni kontrast addytywny i zgodność modelu multiplikatywnego | C. Model odniesienia ma znaczenie. |
+| Brak Y01 | A nieustalony kontrast; B wpisać zero; C zachować tylko twierdzenie o synergetyczności | A. Brak danych nie jest wartością. |
+
+Alternatywa tekstowa: wszystkie pytania wraz z informacją zwrotną znajdują się w tabeli. Wynik quizu nie jest podstawą wnioskowania klinicznego.
+
+##### Źródła i materiały uzupełniające
+
+- [Synergistic interactions among antiinsulin hormones in the pathogenesis of stress hyperglycemia in humans, 1981](https://pubmed.ncbi.nlm.nih.gov/7014600/) — pierwotna praca historyczna, zakres efektu i porównania ponadaddytywne; nie odtwarzamy procedur badania.
+- [Synergistic Interactions of Physiologic Increments of Glucagon, Epinephrine, and Cortisol in the Dog, 1979](https://www.jci.org/articles/view/109264) — historyczny model rozróżnienia efektów metabolicznych; nie przedstawiamy parametrów ani procedur i nie odtwarzamy badań.
+- [NIST, How to model DOE data](https://itl.nist.gov/div898/handbook/pri/section4/pri43.htm) — instytucjonalne wyjaśnienie rozróżnienia efektów i interakcji w modelu, stosowane tutaj wyłącznie do arytmetyki danych fikcyjnych.
+
+| Publiczne multimedia | Data/język/typ | Wartość i ograniczenie |
+|---|---|---|
+| [Hormonal Control / Mechanisms of Action of Hormones](https://www.youtube.com/watch?v=6UumfA96kN0), sqadia.com | 02.08.2025, EN, YouTube, materiał platformy komercyjnej | W opisie rozróżniono synergizm, antagonizm i permisywność; nie dowód mechanizmu ani zalecenie |
+| [3.2 Factorial designs](https://www.youtube.com/watch?v=2wZAAQ6OdFw), Research Methods and Statistics FMG, University of Amsterdam, Holandia | 11.09.2016, EN, YouTube, wykład metodologiczny | Kontekst pojęcia interakcji; tutaj tylko odczyt czterech fikcyjnych wartości, bez projektowania badań biologicznych |
+| [Physiology of adrenal hormones](https://www.youtube.com/watch?v=9XQm0BoqwZQ), Brodata Medycyna, Polska | 02.04.2021, metadane angielskie, język odtwarzania niepotwierdzony, YouTube | Tło pojęciowe regulacji nadnerczy, nie źródło oceny klinicznej |
+
+Metadane sprawdzono 26.12.2026, bez odtwarzania. Nie potwierdzono licencji konkretnych nagrań do reprodukcji, podano tylko odsyłacze. Nie pobierano materiałów płatnych ani nie kopiowano treści. Nie potwierdzono wystarczająco trafnych materiałów w CZ/SK/RU/ZH/JA w tym przebiegu, więc nie dodano niesprawdzonych adresów. Cały warsztat można zrealizować bez filmów; diagram jest własny, z alternatywą tekstową.
+
 ### 1.4.47. Przykłady wielohormonalnej regulacji narządów
 
 | Narząd lub proces | Główne hormony i sygnały | Przykładowa współpraca |
