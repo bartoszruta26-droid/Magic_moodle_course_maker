@@ -177,6 +177,14 @@ Wariant tekstowy: zapisz zarzut, ustal znaczenie terminu, oceń przesłanki i wy
 
 Dodatkowo zaznacz, czy użyty przykład był źródłowy, czy autorski, oraz zapisz dokładny numer artykułu, do którego odsyłasz czytelnika. Dzięki temu druga osoba może samodzielnie sprawdzić, czy interpretacja odpowiada dokumentowi.
 
+## Krok 11. Sprawdzian sześciu decyzji — forma a prawdziwość
+
+W [Analitykach pierwszych, księga II](https://classics.mit.edu/Aristotle/prior.2.ii.html) [6] Arystoteles rozważa między innymi relację prawdziwości przesłanek i wniosku. Dzisiejsza notacja logiczna i poniższe fikcyjne zadania są odrębnymi narzędziami dydaktycznymi, a nie odtworzeniem jego sylogistyki. Dla porównania zapisz trzy modele. W pierwszym: jeżeli A, to B; A; zatem B. W drugim: jeżeli A, to B; nie B; zatem nie A. W trzecim: jeżeli A, to B; B; zatem A. Dwa pierwsze mają poprawną formę w klasycznej logice zdań, trzeci nie. Nawet przy poprawnej formie nie wolno uznać prawdziwości przesłanek bez osobnej racji.
+
+[H5P — sześć decyzji o formie, przesłankach i granicach](../h5p/szesc_decyzji_o_formie_argumentu.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, GIF (4 klatki, 3,2 s, bez zapętlenia) oraz sześć pytań z trzema odpowiedziami i indywidualnym objaśnieniem. Jest to drugie ćwiczenie, które nie zastępuje wcześniejszego pakietu o analogii. Alternatywa tekstowa: zbadaj formę, racje za przesłankami, zakres analogii i granicę odpowiedzi. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
+**Próba odbioru:** wybierz jedną kartę, wskaż poprawkę, następnie zapisz zdanie, które nie rozstrzyga niczego ponad to, co wynika z analizy. Przykładowo stwierdzenie „ta przesłanka jest sporna” nie oznacza „ten rozmówca nie potrafi myśleć”. Zaliczenie dotyczy rozumowania i pozostaje niezależne od deklaracji religijnych. Porównaj swoje rozumienie analogii z tekstem łacińskim Tomasza [4] i polskim przekładem *Fides et ratio* [3]; nie przedstawiaj autorskich przykładów jako cytatów.
+
 ## Źródła
 
 1. Tomasz z Akwinu. Summa Theologiae I, q. 1, a. 8. https://www.newadvent.org/summa/1001.htm
@@ -188,3 +196,5 @@ Dodatkowo zaznacz, czy użyty przykład był źródłowy, czy autorski, oraz zap
 Źródła [4] i rekord ilustracji sprawdzono 26.12.2026; [1–3] sprawdzono 24.12.2026. Opracowanie autorskie. Ilustracja dostępna jako odsyłacz; bez kopiowania pliku. Ćwiczenia tekstowe Lesson są niezależne od dodatkowego pakietu H5P do pilotażu opisanego w kroku 10. Recenzja filozoficzno-teologiczna oraz konfiguracja i próbny import Moodle Lesson pozostają otwarte.
 
 5. Arystoteles. [Analityki pierwsze, księga I](https://classics.mit.edu/Aristotle/prior.1.i.html), EN, MIT Internet Classics Archive, dostęp 26.12.2026.
+
+6. Arystoteles. [Analityki pierwsze, księga II](https://classics.mit.edu/Aristotle/prior.2.ii.html), EN, MIT Internet Classics Archive, dostęp 26.12.2026. Źródła [3–5] ponownie zweryfikowano 26.12.2026.
