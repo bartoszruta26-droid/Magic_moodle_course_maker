@@ -149,6 +149,23 @@ W przypadku nagłego pogorszenia nie wolno uznać nowego deficytu za „typowy d
 
 ---
 
+### 3.5. Stacja szkoleniowa – zgodność tożsamości w kilku źródłach danych
+
+WHO w materiale dotyczącym bezpiecznej identyfikacji [13] podkreśla stosowanie co najmniej dwóch identyfikatorów oraz odrębne procedury dla osób bez potwierdzonej tożsamości i osób o jednakowym nazwisku. Joint Commission [14] wyjaśnia ponadto, że numer pomieszczenia nie jest identyfikatorem osoby. Są to materiały porównawcze; konkretne wymagania wynikają z właściwych polskich przepisów i procedur podmiotu. W sytuacji nagłej nie odkładaj uruchomienia właściwej pomocy dla pełnej weryfikacji dokumentacji.
+
+**Ćwiczenie:** przygotuj sześć kart zawierających wyłącznie syntetyczne oznaczenia A-01, A-02, B-01 i fikcyjne daty. Nie wykorzystuj prawdziwych danych, opasek ani zdjęć. W każdym przypadku określ rozbieżność i status planowej czynności.
+
+| Karta | Informacja | Oczekiwany wniosek |
+| --- | --- | --- |
+| ID1 | Dwa wydruki mają to samo imię, różną datę urodzenia | Nie łączyć wyników; zgłosić rozbieżność według procedury |
+| ID2 | Numer łóżka odpowiada ekranowi, brak identyfikatora osoby | Położenie nie potwierdza tożsamości |
+| ID3 | Jedyne dane pochodzą z ustnego wskazania osoby postronnej | Nie traktować tego jako kompletnej identyfikacji |
+| ID4 | Właściwa osoba, lecz raport opisuje inną datę badania | Sprawdzić również zgodność konkretnego zdarzenia |
+| ID5 | W raporcie widoczne dane innego fikcyjnego pacjenta | Wstrzymać użycie dokumentu i zgłosić niezgodność, nie rozpowszechniać |
+| ID6 | Pilna zmiana stanu, tożsamość nierozstrzygnięta | Uruchomić pilną pomoc i procedurę identyfikacji równolegle |
+
+Karta jakości obejmuje zgodność identyfikatorów, źródło dokumentu, datę zdarzenia, bezpieczeństwo oraz potwierdzony odbiór zgłoszenia. Zapis „sprawdzono numer sali” nie jest równoważny z identyfikacją. Jeżeli po odnotowaniu rozbieżności dokument został skierowany do weryfikacji, nie oznacza to jeszcze jej zakończenia. Oceniamy wyłącznie analizę fikcyjnych danych, nie wykonujemy badania ani czynności w rzeczywistym systemie dokumentacji. W przypadku bezpośredniego zagrożenia życia postępowanie wynikające z właściwej procedury alarmowej ma pierwszeństwo.
+
 ## 4. Wstępna ocena bezpieczeństwa przed badaniem
 
 ### 4.1. Ocena ogólna
@@ -1015,5 +1032,8 @@ Rzetelne przygotowanie jest wyrazem szacunku dla pacjenta. Łączy dokładność
 10. Agency for Healthcare Research and Quality. **Fall TIPS: A Patient-Centered Fall Prevention Toolkit.** [https://www.ahrq.gov/patient-safety/settings/hospital/fall-tips/index.html](https://www.ahrq.gov/patient-safety/settings/hospital/fall-tips/index.html)
 11. Agency for Healthcare Research and Quality. **Mobility and Transfer Assessment.** [https://www.ahrq.gov/patient-safety/settings/long-term-care/resource/injuries/fallspx/mobility.html](https://www.ahrq.gov/patient-safety/settings/long-term-care/resource/injuries/fallspx/mobility.html)
 12. NHS England. **Reasonable adjustments.** Materiał dotyczący dostępności świadczeń i dostosowań komunikacyjnych; przykłady odnoszą się do systemu brytyjskiego i wymagają dostosowania do polskich przepisów. [https://www.england.nhs.uk/learning-disabilities/improving-health/reasonable-adjustments/](https://www.england.nhs.uk/learning-disabilities/improving-health/reasonable-adjustments/)
+
+13. World Health Organization/The Joint Commission. [Patient Identification, Patient Safety Solutions](https://www.who.int/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf). EN, 2007, dostęp 26.12.2026; materiał porównawczy.
+14. Joint Commission. [Two Patient Identifiers – Understanding the Requirements](https://www.jointcommission.org/en-us/knowledge-library/support-center/standards-interpretation/standards-faqs/000001463). EN, dostęp 26.12.2026, standard akredytacyjny USA, nie polska norma.
 
 **Zasada aktualizacji:** przed wykorzystaniem materiału w praktyce należy sprawdzić aktualne brzmienie polskich przepisów, lokalne procedury identyfikacji, zgody, ochrony danych, kontroli zakażeń, zapobiegania upadkom i postępowania w stanach nagłych. Źródła zagraniczne służą jako materiały porównawcze i edukacyjne, a nie jako podstawa do pomijania krajowych regulacji.
