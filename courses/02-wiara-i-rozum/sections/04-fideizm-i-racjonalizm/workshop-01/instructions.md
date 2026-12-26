@@ -73,10 +73,69 @@ Po otrzymaniu recenzji przygotuj 3–5 zdań odpowiedzi: co zmieniasz i dlaczego
 
 W rzeczywistym Moodle Workshop należy skonfigurować etap przygotowania, zgłoszeń, przydział recenzji, ocenę i zakończenie zgodnie z używaną wersją systemu [3]. Dwie rubryki w treści stanowią projekt dydaktyczny; nie deklarujemy automatycznego importowania ich jako pól formularza ani przeliczania ocen. Prowadzący uzgadnia znaczenie punktów z obowiązującym systemem oceniania kursu i ustala widoczność zgłoszeń przed publikacją. Nie przypisujemy tej aktywności nowej wagi procentowej sprzecznej z course.md.
 
+## Etap 5. Kalibracja rozbieżnych ocen i odpowiedź autora
+
+Dwie recenzje o tej samej sumie punktów mogą różnić się zasadniczo pod względem treści. Nie rozstrzygamy ich poprawności na podstawie średniej bez sprawdzenia ocen poszczególnych kryteriów. Prowadzący przygotowuje syntetyczne rozkłady punktów według sześciu kryteriów z etapu 3. Pary wykonują rachunki i uzasadniają, co trzeba doprecyzować w recenzji. Nikt nie ocenia rzeczywistych prac innych kursantów przed uzgodnieniem zasad przydziału i widoczności.
+
+| Fikcyjna recenzja | Rekonstrukcja | Przesłanki | Metody | Kontrargument | Źródło | Granice | Suma |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| R1 | 2 | 2 | 1 | 1 | 2 | 1 | 9 |
+| R2 | 1 | 1 | 2 | 2 | 1 | 2 | 9 |
+| R3 | 2 | 2 | 2 | 2 | 2 | 0 | 10 |
+
+R1 i R2 osiągają po 9/12, czyli 75%, jednak wskazują różne elementy do poprawy. R3 uzyskuje 10/12, około 83,3%, lecz przyznaje zero za granice wniosku. Średnia sum przy równych wagach wynosi (9 + 9 + 10)/3 = 9⅓ punktu. Nie mówi, czy uzasadniona była każda z ocen. To wyłącznie ćwiczenie rachunkowe, a nie odtworzenie algorytmu przyznawania oceny recenzentowi w Moodle.
+
+W kolejnym zadaniu uczestnik otrzymuje sześć komentarzy, z których każdy odnosi się do jednego ze wskazanych kryteriów. Ocenia nie retoryczną pewność recenzenta, ale możliwość sprawdzenia jego zarzutu.
+
+| Karta | Komentarz fikcyjny | Korekta |
+|---|---|---|
+| K1 | „Autor nie zgadza się ze mną, więc rekonstrukcja jest niepoprawna” | Oceniać zgodność z analizowanym stanowiskiem, nie zgodę z recenzentem |
+| K2 | „Brakuje przesłanki” | Wskazać konkretne przejście od podanych racji do wniosku |
+| K3 | „To przecież nie jest nauka” | Nazwać rodzaj twierdzenia i metodę, która jest dla niego właściwa |
+| K4 | „Każdy zarzut do tego stanowiska jest absurdalny” | Przedstawić mocny kontrargument i rzeczową odpowiedź |
+| K5 | „Autor podał odsyłacz, dlatego na pewno ma rację” | Sprawdzić fragment dokumentu i zgodność twierdzenia z jego treścią |
+| K6 | „Wniosek nie mówi wszystkiego o świecie, więc jest bezwartościowy” | Ocenić, czy ograniczony wniosek odpowiada postawionemu pytaniu |
+
+Prowadzący daje parom po trzy minuty na zamianę komentarza w informację zwrotną odnoszącą się do tekstu. Następnie każda osoba zapisuje jedną rzecz, którą autor może zrobić w następnym przebiegu, np. dopisać kontrargument, wskazać założenie lub ograniczyć wniosek. Recenzent nie sugeruje zmiany przekonań religijnych jako warunku uzyskania punktów. Nie żąda ujawnienia danych prywatnych w celu oceny stanowiska. Autor zachowuje możliwość odrzucenia uwagi wraz z rzeczową argumentacją.
+
+## Etap 6. Projekt kontroli technicznej, dostępności i prywatności Workshop
+
+[Workshop settings](https://docs.moodle.org/500/en/Workshop_settings) oraz [Using Workshop](https://docs.moodle.org/500/en/Workshop_grading) opisują odrębne oceny zgłoszenia i oceny recenzowania. W niektórych strategiach algorytm porównuje odpowiedzi na poszczególnych kryteriach, a nie samą sumę punktów. Z powodu tego rozróżnienia nie wpisujemy średniej z etapu 5 jako automatycznej oceny jakości recenzji. Prowadzący musi sprawdzić, czy konfiguracja odpowiada założonym kryteriom, i jawnie ustalić sposób rozpatrywania rozbieżności.
+
+~~~mermaid
+flowchart TD
+    A["Przygotowanie próbnych rubryk"] --> B["Kalibracja na fikcyjnych przykładach"]
+    B --> C["Przydział zgłoszeń i recenzji"]
+    C --> D["Ocena pracy i recenzji oddzielnie"]
+    D --> E{"Rozbieżność lub naruszenie zasad?"}
+    E -->|Tak| F["Weryfikacja prowadzącego"]
+    E -->|Nie| G["Informacja zwrotna i korekta"]
+    F --> G
+~~~
+
+Opis tekstowy: przed przydziałem prac uczestnicy stosują rubrykę do przykładów. Po przydziale osobno oceniają treść pracy i jakość informacji zwrotnej. Rozbieżności lub naruszenia zasad wymagają kontroli prowadzącego. Korekta pracy jest możliwa na warunkach ustalonych dla tej aktywności, nie poprzez ukryte nadpisanie czyjegoś zgłoszenia.
+
+W [Workshop FAQ](https://docs.moodle.org/500/en/Workshop_FAQ) opisano ustawienia dotyczące widoczności nazw autorów i recenzentów. Ukrycie nazw w interfejsie nie gwarantuje pełnej anonimowości: sam tekst, załącznik i metadane mogą ujawniać tożsamość. Prowadzący stosuje fikcyjne konta podczas pilotażu i sprawdza widoczność każdego widoku. Nie publikuje prac uczestników jako przykładów bez właściwej podstawy i uzgodnienia. Nie zakłada, że osoby recenzujące nie widzą danych tylko dlatego, że pole tytułu nie zawiera nazwiska.
+
+**Lista prób przed wdrożeniem:**
+
+- [ ] Fikcyjny autor może złożyć pracę we właściwej fazie i uzyskać potwierdzenie.
+- [ ] Fikcyjny recenzent widzi tylko przydzielony zakres i czytelną rubrykę.
+- [ ] Recenzja bez punktacji lub z nieuzasadnionym komentarzem może zostać skierowana do sprawdzenia.
+- [ ] Zapis oceny pracy nie jest mylony z oceną jakości recenzji.
+- [ ] Uczestnik może przeczytać otrzymaną informację zwrotną po właściwym zakończeniu.
+- [ ] Wariant tekstowy rubryki jest czytelny na telefonie i nie polega na samym kolorze.
+- [ ] Wszelkie dane użyte w pilotażu są fikcyjne.
+- [ ] Nie wprowadzono dodatkowej wagi wbrew zasadom kursu.
+
+To projekt testów, nie potwierdzenie ich wykonania. Weryfikacja rzeczywistej wersji i konfiguracji Moodle jest konieczna przed publikacją. Do czasu jej przeprowadzenia zadanie może być wykonywane z wykorzystaniem powyższych kart i tabel.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 2. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
 3. MoodleDocs. Workshop activity [Internet]. https://docs.moodle.org/500/en/Workshops
 
-Źródła sprawdzono 24.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
+4. MoodleDocs. [Workshop settings](https://docs.moodle.org/500/en/Workshop_settings), [Using Workshop](https://docs.moodle.org/500/en/Workshop_grading), [Workshop FAQ](https://docs.moodle.org/500/en/Workshop_FAQ). Wersja dokumentacji 5.0, EN; weryfikacja 26.12.2026.
+
+Źródła sprawdzono 24 i 26.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
