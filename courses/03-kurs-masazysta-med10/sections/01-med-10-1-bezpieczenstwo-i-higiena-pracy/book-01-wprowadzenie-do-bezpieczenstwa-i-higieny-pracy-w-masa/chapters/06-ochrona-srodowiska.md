@@ -72,11 +72,49 @@ Dane syntetyczne: w tygodniu A odnotowano 12 kg odpadów określonego zweryfikow
 
 Ocena 0–2 za każde z pięciu kryteriów: identyfikacja brakujących informacji, prawidłowe rozróżnienie obowiązków, bezpieczeństwo pracownika, dokumentacja, obliczenia wskaźników. Błędem krytycznym jest proponowanie samodzielnego mieszania produktów chemicznych, przeklasyfikowania odpadów bez podstawy lub ograniczenia ochrony infekcyjnej. Po korekcie uczestnik rozwiązuje nową kartę, a nie odtwarza poprzednie rozwiązanie.
 
+## 6. Pracownia D: zakupy, zapasy i zapobieganie powstawaniu odpadów
+
+Punktem wyjścia jest hierarchia postępowania z odpadami określona w art. 17 ustawy o odpadach [4]. Zapobieganie powstawaniu odpadu ma pierwszeństwo, ale nie oznacza dopuszczalności każdego rozwiązania wielorazowego. W środowisku świadczeń zdrowotnych ograniczanie ilości odpadów musi być połączone z ochroną przed zakażeniami i narażeniem na substancje niebezpieczne. Światowa Organizacja Zdrowia w materiale o odpadach opieki zdrowotnej [5] podkreśla znaczenie odpowiedzialnych zakupów, redukcji zbędnych opakowań oraz rozwiązań wielorazowych tam, gdzie jest to bezpieczne i możliwe. Środki higieniczne, niezbędne wyposażenie ochronne i produkty o określonym przeznaczeniu stosuje się zgodnie z wymaganiami, a nie według założonego celu redukcji kilogramów.
+
+### 6.1. Karta decyzji zakupowej
+
+Przygotuj dla fikcyjnego gabinetu trzy oferty produktu przeznaczonego do zastosowania w tej samej czynności. Prowadzący nadaje im identyfikatory A, B i C, bez nazw handlowych. W przypadku każdej oferty sprawdź najpierw przeznaczenie produktu, warunki bezpiecznego użycia, konieczność ochrony osoby pracującej i wymagania dla przechowywania. Dopiero po spełnieniu wymagań bezpieczeństwa porównaj zużycie materiałów, częstotliwość dostaw, trwałość i ilość opakowań. Jeżeli którykolwiek warunek pozostał niepotwierdzony, nie przyznawaj ofercie pierwszego miejsca tylko dlatego, że jest tańsza lub zawiera deklarację ekologiczną.
+
+| Karta | Dane modelowe | Weryfikacja |
+|---|---|---|
+| Z1 | Produkt A ma 100 sztuk w opakowaniu i termin ważności za trzy miesiące | Porównać liczbę sztuk z rzeczywistym zapotrzebowaniem, terminem i warunkami przechowywania. |
+| Z2 | Produkt B ma 50 sztuk w opakowaniu i pełną instrukcję użycia | Zaplanować ilość na podstawie udokumentowanego zużycia; nie zakładać, że większe opakowanie jest zawsze korzystne. |
+| Z3 | Produkt C w opisie handlowym może być stosowany wielokrotnie, ale brak instrukcji ponownego przygotowania | Nie potwierdzać możliwości ponownego użycia; uzyskać instrukcję i ocenę zgodności procesu. |
+| Z4 | Dostawca proponuje przelanie substancji do zbiorczego pojemnika bez oznaczeń | Nie akceptować utraty identyfikowalności; sprawdzić wymagania bezpieczeństwa. |
+| Z5 | Zapasy leżą w miejscu narażonym na nieodpowiednie warunki | Nie używać ich automatycznie; zgłosić problem i ocenić zgodność z warunkami producenta. |
+| Z6 | Cena jednostkowa jest najniższa przy dużym zamówieniu, lecz część produktów nie zostanie wykorzystana | Porównać koszt rzeczywistego zużycia i ryzyko odpadów, uwzględniając bufor bezpieczeństwa. |
+
+Przy karcie Z1 student nie ustala rzeczywistej wartości minimalnego zapasu. Na papierze analizuje model: wykorzystanie 18 sztuk miesięcznie przez trzy miesiące oznacza 54 sztuki, więc 46 sztuk może pozostać. Ta liczba nie uwzględnia zmienności popytu, daty dostawy, ewentualnego przekroczenia terminu ani wymaganego buforu. Prowadzący podaje dodatkowy scenariusz: 30 sztuk miesięcznie przez trzy miesiące oznacza 90 sztuk i teoretyczną pozostałość 10. Uczestnik zauważa, że prognoza zużycia jest warunkowa; nie wolno ograniczać potrzebnych środków ochronnych w celu osiągnięcia liczby zero.
+
+## 7. Pracownia E: mapa dokumentów dotyczących środków chemicznych
+
+W gabinecie może znajdować się wiele produktów o różnych właściwościach: środki czyszczące, preparaty dezynfekcyjne i produkty do stosowania na skórze. Nie zakłada się, że wszystkie mają identyczne obowiązki dokumentacyjne i że można je stosować zamiennie. Jeżeli właściwa karta charakterystyki jest wymagana dla danego produktu, jej treść pozwala zidentyfikować ważne informacje dotyczące m.in. zagrożeń, użycia, przechowywania, ochrony i postępowania z odpadami. [Wytyczne ECHA dotyczące sporządzania kart charakterystyki](https://echa.europa.eu/documents/10162/2324906/sds_en.pdf/01c29e23-2cbe-49c0-aca7-72f22e101e20) [6] objaśniają m.in. część 7 dotyczącą postępowania i magazynowania, część 8 dotyczącą kontroli narażenia i ochrony oraz część 13 dotyczącą odpadów.
+
+W modelu zajęć uczestnik nie otrzymuje żadnej substancji. Pracuje z fikcyjnym indeksem dokumentów i zaznacza: nazwę produktu, identyfikator dokumentu, wersję, datę, język i osobę odpowiedzialną za weryfikację. Gdy w instrukcji znajduje się odwołanie do innego dokumentu, odnotowuje, czy można go zidentyfikować. Nie wypełnia brakujących informacji na podstawie doświadczenia z podobnie nazwanym preparatem.
+
+| Sytuacja | Zadanie |
+|---|---|
+| Przy dwóch produktach znajduje się ten sam egzemplarz dokumentu, bez zgodności identyfikatora | Oznaczyć brak potwierdzenia, nie używać dokumentu zamiennie. |
+| Karta wskazuje informacje o zużytym opakowaniu | Rozróżnić pozostałość produktu, zanieczyszczone opakowanie i potwierdzony strumień odpadu. |
+| Pracownik chce usunąć zapach silnego produktu przez połączenie go z innym | Nie wykonywać takiej próby; korzystać wyłącznie z właściwych procedur. |
+| Brakuje aktualnej instrukcji postępowania | Nie domniemywać sposobu użycia ani usunięcia produktu. |
+
+W analizie należy zaznaczyć, że karta charakterystyki nie zastępuje odpowiedniej klasyfikacji odpadu ani aktualnych wymagań prawnych. Gdy dokument i obowiązująca procedura są niejasne, potrzebna jest weryfikacja przez właściwą osobę. Żadna odpowiedź w ćwiczeniu nie jest instrukcją neutralizacji, mieszania, rozcieńczania ani usuwania rzeczywistego preparatu.
+
 ## Źródła
 
 1. BDO. [Czy branża beauty podlega pod obowiązek wpisu do BDO?](https://bdo.mos.gov.pl/aktualnosci/czy-branza-beauty-podlega-pod-obowiazek-wpisu-do-bdo/), PL; wyjaśnienie dotyczące drobnych usług i odpadów komunalnych.
 2. Rozporządzenie Ministra Zdrowia z 5.10.2017 r. w sprawie szczegółowego sposobu postępowania z odpadami medycznymi, Dz.U. 2017 poz. 1975. [ELI](https://eli.gov.pl/eli/DU/2017/1975/ogl), PL.
 3. Biznes.gov.pl. [Jak ewidencjonować odpady w BDO](https://biznes.gov.pl/pl/portal/00276), PL; rozróżnienie zakresu ewidencji i zwolnień.
+
+4. Ustawa z 14.12.2012 r. o odpadach, tekst jedn. Dz.U. 2023 poz. 1587, art. 17–18. [Tekst w ELI](https://eli.gov.pl/api/acts/DU/2023/1587/text.html), PL; sprawdzić nowelizacje i zastosowanie.
+5. WHO. [Health-care waste](https://www.who.int/news-room/fact-sheets/detail/health-care-waste), 24.10.2024, EN; ogólne zasady ograniczania odpadów w ochronie zdrowia, nie przepisy polskie.
+6. ECHA. [Guidance on the compilation of safety data sheets](https://echa.europa.eu/documents/10162/2324906/sds_en.pdf/01c29e23-2cbe-49c0-aca7-72f22e101e20), EN; części 7, 8, 13. Publiczne odsyłacze, nie potwierdzono licencji na reprodukcję.
 
 Źródła odczytano 26.12.2026. Przed zastosowaniem w konkretnym gabinecie zweryfikować status aktów, warunki działalności, klasyfikację i właściwe procedury. Nie przeprowadzono kontroli rzeczywistego lokalu.
 
