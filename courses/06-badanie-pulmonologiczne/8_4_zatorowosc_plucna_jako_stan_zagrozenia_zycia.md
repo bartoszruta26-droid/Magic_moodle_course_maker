@@ -121,6 +121,37 @@ W modelu 12 dokumentów dziewięć zawiera datę obserwacji, a sześć z tych dz
 
 [H5P do pilotażu](h5p/08_04_cztery_pola_przekazania_informacji.h5p): cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela §7. Nie jest narzędziem kwalifikacji klinicznej ani symulatorem terapii. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
+## 9. Pracownia szósta — od wypisu do dalszej opieki
+
+Zakończenie hospitalizacji z powodu ostrej zatorowości nie oznacza zakończenia opieki. W [materiale AHA dla lekarzy medycyny ratunkowej z 2026 r.](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/-/media/4D8C4841372445D18D8B2CB31CF4A94E.ashx#page=2) [7] opisano znaczenie wczesnego kontaktu kontrolnego po wypisie z oddziału ratunkowego, w tym edukacji, rozpoznania przeszkód w stosowaniu zaleconego leczenia oraz oceny powikłań. [AHA, podsumowanie wytycznej 2026](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults) [1] zwraca uwagę na potrzebę monitorowania w kolejnych wizytach objawów i ograniczeń funkcjonalnych związanych z przebytą PE przez co najmniej rok. Dotyczy to również możliwości występowania przewlekłej choroby zakrzepowo-zatorowej płuc oraz innych przyczyn duszności. Nie jest to podstawa do samodzielnego doboru terminu, badania czy leczenia przez kursanta.
+
+W grupach rozdaj cztery fikcyjne karty wypisu. Na każdej znajduje się osobne pole dotyczące faktycznie dokonanej oceny, decyzji zespołu, instrukcji dla osoby oraz planowanego kontaktu. Pracownia nie rozstrzyga, czy wypis był właściwy. Uczestnik sprawdza jedynie, czy przekazana informacja pozwala zrozumieć dalszą organizację opieki. Jeżeli nie wskazano miejsca konsultacji, należy odnotować lukę, nie tworzyć wymyślonej rezerwacji. Jeśli instrukcja nie jest zrozumiała, skierować pytanie do personelu odpowiedzialnego za wypis. Zaproszenie na wizytę nie oznacza, że wizyta została odbyta.
+
+| Pole | Co należy rozróżnić w modelowej dokumentacji |
+|---|---|
+| Aktualny stan | Opis w dniu wypisu i informacje powstałe później |
+| Kontrola | Termin zaplanowany, termin odbytej wizyty, termin sporządzenia notatki |
+| Objawy | Brak odpowiedzi, zgłoszony brak objawów i zgłoszone nowe objawy |
+| Leczenie | Zalecenie z wypisu, deklaracja stosowania, pytanie o trudności |
+| Dostęp do opieki | Informacja o skierowaniu i rzeczywista dostępność konsultacji |
+
+Nie wolno sugerować, że utrzymywanie się duszności to zawsze przewlekła choroba zakrzepowo-zatorowa. Nie należy też uznawać jej automatycznie za stan oczekiwany, który można przeczekać bez właściwej oceny. W razie nagłego ciężkiego pogorszenia, omdlenia lub nowego silnego bólu klatki piersiowej zapewnić niezwłoczną pomoc odpowiednią do stanu; w zagrożeniu życia 112/999. Nie czekać na umówioną wizytę.
+
+## 10. Pracownia siódma — praktyczne pytania do opieki kontrolnej
+
+W [informacji AHA o PE dla pacjentów](https://www.heart.org/en/health-topics/pulmonary-embolism/) [8] (EN; odczyt 26.12.2026) przedstawiono ogólne znaczenie objawów, ryzyka i dalszej opieki. Uczestnicy przygotowują symulowany formularz przekazania pytań dla specjalisty. Wyjaśniają różnicę między możliwością uzyskania informacji o leczeniu a podejmowaniem decyzji o dawce. Karty nie zawierają rzeczywistych danych o lekach czy pacjentach.
+
+| Karta | Modelowa sytuacja | Odpowiedź dydaktyczna |
+|---|---|---|
+| ZP7 | W notatce wpisano „wizyta kontrolna” bez daty i informacji, który zespół ją prowadzi. | Zidentyfikować lukę organizacyjną; wyjaśnić z odpowiedzialnym zespołem. |
+| ZP8 | Osoba zgłasza utrzymujące się ograniczenie codziennych czynności po wypisie. | Przekazać zakres, początek i dynamikę zgłoszenia do odpowiedniej profesjonalnej oceny. |
+| ZP9 | Formularz wypisu stanowi jedyny dokument, lecz oznaczono go jako wynik późniejszej kontroli. | Poprawić źródło zapisu i nie przypisywać mu nowej daty klinicznej. |
+| ZP10 | Osoba nie rozumie instrukcji dotyczącej zaleconego leku. | Pomóc sformułować pytanie do lekarza lub farmaceuty, nie zmieniać zaleceń. |
+| ZP11 | Brak wpisu o dolegliwościach w aktualnym formularzu. | Nie utożsamiać braku danych z potwierdzonym brakiem dolegliwości. |
+| ZP12 | Nowa ciężka duszność w oczekiwaniu na rutynową kontrolę. | Niezwłoczna pomoc; terminu kontroli nie traktować jako powodu zwłoki. |
+
+Fikcyjny audyt obejmuje dwadzieścia kart. Piętnaście zawiera termin planowanej kontroli, dziewięć z tych piętnastu zawiera także potwierdzenie odbycia konsultacji. Wskaźniki 15/20 = 75%, 9/20 = 45% oraz 9/15 = 60% opisują kompletność określonych informacji. Pozostałe jedenaście kart bez potwierdzenia nie dowodzi jedenastu nieodbytych wizyt: część informacji może być niedostępna. Liczby nie są oceną skuteczności opieki ani ryzyka klinicznego. Zaliczenie warsztatu wymaga odróżnienia faktu od braku informacji, bez opóźniania pomocy i bez zalecania zmian leczenia. Prowadzący ocenia notatki papierowe, nie prawdziwe historie choroby.
+
 ## Bibliografia
 
 1. AHA, ACC i towarzystwa współpracujące. 2026 Guideline for the Evaluation and Management of Acute Pulmonary Embolism in Adults. [AHA](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism).
@@ -130,5 +161,8 @@ W modelu 12 dokumentów dziewięć zawiera datę obserwacji, a sześć z tych dz
 5. NFZ. Kiedy wezwać karetkę. [Pacjent.gov.pl](https://pacjent.gov.pl/node/2575).
 
 6. AHA/ACC. [Acute PE Clinical Categories Infographic](https://professional.heart.org/en/-/media/PHD-Files-2/Science-News/a/AHA-ACC-Acute-PE-Clinical-Categories-Figure-Inforgraphic.pdf#page=1), EN, 2026; odsyłacz do grafiki źródłowej bez reprodukcji, dostęp 26.12.2026.
+
+7. AHA. [Top Take-Home Messages for the Emergency Physician](https://professional.heart.org/en/science-news/2026-guideline-for-the-evaluation-and-management-of-acute-pulmonary-embolism-in-adults/-/media/4D8C4841372445D18D8B2CB31CF4A94E.ashx#page=2), 2026, EN.
+8. AHA. [Pulmonary Embolism — informacje dla pacjentów](https://www.heart.org/en/health-topics/pulmonary-embolism/), EN.
 
 Sprawdzenie nowych źródeł: 26.12.2026, ponowny odczyt [3] i [4]. Pierwotne sprawdzenie: 23.12.2026. Przypadki i diagram autorskie. Niezależny przegląd kliniczny, walidacja diagramu i import Moodle pozostają otwarte.
