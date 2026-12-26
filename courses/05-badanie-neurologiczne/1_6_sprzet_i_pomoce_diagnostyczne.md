@@ -703,6 +703,28 @@ Wynik zależy od:
 
 Dynamometria nie zastępuje skali MRC/Lovetta. Skala siły mięśniowej i dynamometria mierzą różne aspekty funkcji i mają odmienne ograniczenia. Dynamometr może ujawnić zmianę ilościową, ale nie określa samodzielnie lokalizacji uszkodzenia.
 
+
+### 11.4.1. Warsztat: ciągłość pomiaru po wymianie dynamometru
+
+Pracujemy na fikcyjnych rekordach, bez wykonywania prób maksymalnego chwytu. Zadanie nie polega na ocenianiu zdrowia uczestników, lecz na oddzieleniu zmiany biologicznej od zmiany metody. W szczególności sprawność techniczna dwóch urządzeń nie dowodzi ich zgodności pomiarowej. W badaniu Lanfranchi i wsp. (2026) u 50 zdrowych dorosłych dwa konkretne modele dawały powtarzalne wyniki, a korelacja wynosiła 0,93; mimo to model hydrauliczny wskazywał przeciętnie o 9,3 kg więcej niż cyfrowy. Nie wolno odejmować tej średniej od wyniku dowolnego pacjenta ani stosować jej jako uniwersalnej poprawki. [Badanie pierwotne, EN, abstrakt](https://pubmed.ncbi.nlm.nih.gov/43198740/). Dostęp do abstraktu nie oznacza otwartej licencji pełnego artykułu.
+
+**Materiał do obejrzenia:** [Hand dynamometer, Ashashyou, 2018, CC0 1.0](https://commons.wikimedia.org/wiki/File:Hand_dynamometer.jpg). Opis alternatywny: ręczny przyrząd do pomiaru siły chwytu. Na fotografii wskaż element chwytany przez dłoń i część odczytową. Nie ustalaj pozycji pacjenta ani procedury kalibracji na podstawie samego zdjęcia. Materiał źródłowy pozostaje odsyłaczem, bez kopii w repozytorium.
+
+| Karta | Dane z dwóch wizyt | Odpowiedź wzorcowa |
+|---|---|---|
+| DYN-01 | A: 31, 32, 30 kg; B: 24, 25, 23 kg; oba maksima | Różnica odczytów −7 kg; zmieniono model, więc zmiany siły nie ustalono. |
+| DYN-02 | Ten sam model; ręka prawa 28 kg w pozycji siedzącej, później 31 kg na stojąco | +3 kg różnicy; zmiana pozycji ogranicza porównanie. |
+| DYN-03 | Trzy ważne próby: 20, 24, 22 kg | Średnia 22 kg, maksimum 24 kg. Nie zrównuj statystyk. |
+| DYN-04 | Stary zapis 50 lbf; nowy 22,7 kgf | 50 × 0,45359237 ≈ 22,68 kgf. Jednostki uzgodniono, ale zgodność metod wymaga osobnego sprawdzenia. |
+| DYN-05 | Wynik 0 w aplikacji; próby nie wykonano z powodu nasilonego bólu | Popraw status na „nie wykonano”; zero nie stanowi pomiaru. |
+| DYN-06 | Nowe urządzenie ma aktualne świadectwo kontroli; brak danych o zgodności ze starym | Ustal nowy punkt odniesienia po kwalifikacji i odnotuj przerwę metodologiczną. |
+
+Przy karcie DYN-05 nie wymuszaj kolejnej próby w celu uzupełnienia pola. Przy nagłym pogorszeniu najpierw potrzebna jest odpowiednia ocena medyczna. Uczestnik powinien zapisać osobno przyczynę niewykonania oraz ograniczenia interpretacji, nie przypisywać samego braku odczytu do neurologicznego niedowładu.
+
+**Karta przekazania stanowiska:** model i numer ewidencyjny, jednostka, wersja protokołu, pozycja, strona, ustawienie rękojeści, daty kontroli, ważne próby, reguła agregacji, powód wyłączenia próby. Przeczytaj dokumentację [CDC/NHANES, Muscle Strength 2013, rozdział 3.4 (EN)](https://wwwn.cdc.gov/nchs/data/nhanes/public/2013/manuals/Muscle_Strength_2013.pdf) i odszukaj, gdzie badanie rejestruje ustawienie przyrządu i wyniki. Jest to protokół badania populacyjnego, nie indywidualna instrukcja postępowania klinicznego.
+
+**Ocena (6 punktów):** po jednym punkcie za każdą kartę z prawidłowym obliczeniem, ograniczeniem lub statusem. Warunkiem zaliczenia jest poprawne rozróżnienie metody od efektu klinicznego w DYN-01 i braku pomiaru w DYN-05. Niezależnie od punktacji oba błędy wymagają omówienia i ponownej odpowiedzi.
+
 ---
 
 ## 12. Pomoce do prób funkcjonalnych, równowagi i chodu
