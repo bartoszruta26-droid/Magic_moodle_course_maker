@@ -1063,7 +1063,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 
 ### 7.11. Bezpieczeństwo, dokumentacja i przekazanie pacjenta
 
-- [Rozdział roboczy: oczekujące wyniki i potwierdzanie przekazu](7_11_bezpieczenstwo_dokumentacja_i_przekazanie_pacjenta.md)
+- [Rozdział roboczy: oczekujące wyniki i potwierdzanie przekazu](7_11_bezpieczenstwo_dokumentacja_i_przekazanie_pacjenta.md) · [H5P: mapa przekazu](h5p/7_11_mapa_przekazu.h5p)
 - Kryteria pilnego wezwania zespołu ratownictwa medycznego
 - Kryteria hospitalizacji i monitorowania
 - Dokumentacja czasu początku objawów i interwencji

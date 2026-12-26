@@ -122,7 +122,7 @@ Zaproponuj zdanie teach-back: „Chcę sprawdzić, czy dobrze wyjaśniłam spos�
 
 Zadanie końcowe: opracuj cztery fikcyjne karty przekazu na podstawie stacji i zaznacz w każdej, co pozostaje otwarte. Rubryka obejmuje 0–4 punkty za poprawność faktów i jednostek, 0–4 za priorytet bezpieczeństwa, 0–4 za identyfikację odbiorcy, 0–4 za rozróżnienie stanów zadania i 0–4 za dostępność komunikacji. Błędem krytycznym jest opóźnienie pilnej pomocy, dopisanie nieistniejącego wyniku lub potwierdzenie niewykonanego działania. Wysoka punktacja z pozostałych kryteriów nie kompensuje tych uchybień.
 
-**Projekt H5P (tekstowy, nie pakiet):** osiem pytań opartych na przypadkach z 7.11.9, trzy możliwości wyboru następnego kroku. Przykład: „Odbiorca prawidłowo powtórzył treść, lecz nie przejął zadania. Co zapisujesz?”. Prawidłowa odpowiedź: odbiór i zrozumienie potwierdzone, odpowiedzialność nadal do ustalenia. Odpowiedź „zadanie zamknięte” myli dwa różne stany. Kolejne pytania powinny odróżniać wynik oczekiwany, skorygowany, nieporównywalny i brak pomiaru. Przed tworzeniem ćwiczenia w Moodle należy sprawdzić dostępność klawiaturową, poprawność informacji zwrotnej oraz zgodność terminologii z placówką.
+**Projekt banku ośmiu pytań:** osiem pytań opartych na przypadkach z 7.11.9, trzy możliwości wyboru następnego kroku. W tym przebiegu opracowano odrębną mapę H5P z trzema zadaniami, opisaną niżej. Przykład: „Odbiorca prawidłowo powtórzył treść, lecz nie przejął zadania. Co zapisujesz?”. Prawidłowa odpowiedź: odbiór i zrozumienie potwierdzone, odpowiedzialność nadal do ustalenia. Odpowiedź „zadanie zamknięte” myli dwa różne stany. Kolejne pytania powinny odróżniać wynik oczekiwany, skorygowany, nieporównywalny i brak pomiaru. Przed tworzeniem ćwiczenia w Moodle należy sprawdzić dostępność klawiaturową, poprawność informacji zwrotnej oraz zgodność terminologii z placówką.
 
 
 ## 7.11.12. Pracownia E: zgodność listy leków i suplementów przy przekazie
@@ -152,9 +152,23 @@ Przygotuj fikcyjną rozmowę, w której pierwsza instrukcja jest zbyt ogólna. O
 
 ### Kontrola jakości przekazów
 
-Zespół analizuje dziesięć fikcyjnych przypadków. W ośmiu potwierdzono odbiór wiadomości, w sześciu przejęto zadanie, w czterech potwierdzono wykonanie. Uczestnicy obliczają trzy osobne wskaźniki: 80%, 60% i 40% wszystkich przypadków. Wskaźnik wykonania wśród przejętych zadań wynosi 4/6, około 66,7%; nie jest to 40%. Każdy wskaźnik wymaga podania mianownika i definicji stanu. W przypadku zaległych czynności nie należy tworzyć sztucznych potwierdzeń, aby osiągnąć pożądany wynik. Dane to pomoc w uczeniu się procedury, nie ocena bezpieczeństwa prawdziwej placówki.
+Zespół analizuje dziesięć fikcyjnych przypadków. W ośmiu potwierdzono odbiór wiadomości, w sześciu przejęto zadanie, w czterech potwierdzono wykonanie. Uczestnicy obliczają trzy osobne wskaźniki: 80%, 60% i 40% wszystkich przypadków. Jeśli wszystkie cztery wykonane pozycje należą do zbioru sześciu przejętych (co należy potwierdzić po identyfikatorach), wskaźnik wykonania wśród przejętych zadań wynosi 4/6, około 66,7%; nie jest to 40%. Każdy wskaźnik wymaga podania mianownika i definicji stanu. W przypadku zaległych czynności nie należy tworzyć sztucznych potwierdzeń, aby osiągnąć pożądany wynik. Dane to pomoc w uczeniu się procedury, nie ocena bezpieczeństwa prawdziwej placówki.
 
-[Bank ośmiu pytań GIFT](question-bank/7_11.gift) stanowi tekstową wersję sprawdzianu. Uczestnik powinien potrafić nazwać brakujące dane i właściwy sposób przekazu, nawet gdy nie może postawić rozpoznania. H5P pozostaje projektem do późniejszego przygotowania i testów.
+[Bank ośmiu pytań GIFT](question-bank/7_11.gift) stanowi tekstową wersję sprawdzianu. Uczestnik powinien potrafić nazwać brakujące dane i właściwy sposób przekazu, nawet gdy nie może postawić rozpoznania. [H5P: mapa otwartego przekazu](h5p/7_11_mapa_przekazu.h5p) zawiera klikalną infografikę, cztery etapy i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: wynik, odbiór, przejęcie, wykonanie. Autorski GIF przedstawia te cztery pola bez symulacji klinicznej. Test działania pakietu w Moodle i recenzja pozostają otwarte.
+
+## 7.11.14. Pracownia G: kontrola zgodności stanów przekazu
+
+W poprzednim ćwiczeniu liczby potwierdzeń odbioru, przejęcia i wykonania można traktować jako kolejne stany jednej pozycji tylko wtedy, gdy rzeczywiście dotyczą tych samych identyfikatorów oraz tego samego okresu. W nowej fikcyjnej karcie zapisano trzy otwarte pozycje, z których każda ma inny stan. Zespół nie liczy wskaźnika wykonania na podstawie samych sum, dopóki nie sprawdzi, czy wykonane pozycje należą do zbioru przejętych. [AHRQ Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [3] jest sposobem weryfikacji informacji, nie automatycznym dowodem wykonania czynności.
+
+| Pozycja | Raport | Odbiór | Przejęcie | Wykonanie |
+|---|---|---|---|---|
+| K1 | Wersja skorygowana | Potwierdzono tylko poprzednią | Nieustalone | Nieustalone |
+| K2 | Ostateczny | Potwierdzone | Potwierdzone | Niepotwierdzone |
+| K3 | Wstępny | Potwierdzone | Potwierdzone | Potwierdzono odczyt, nie końcową decyzję |
+
+W K1 należy odróżnić wersję przekazaną od aktualnej; potwierdzenie wcześniejszego raportu nie zastępuje potwierdzenia korekty. W K2 potwierdzone przejęcie zadania nie jest potwierdzeniem wykonania. W K3 wykonanie jednego kroku nie oznacza zakończenia całej pozycji. Trzeba określić, czy uzgodniony cel to sam odczyt, dalsza ocena, czy jeszcze inna czynność. W realnej pracy priorytet zmiany stanu pacjenta i lokalna ścieżka bezpieczeństwa mają pierwszeństwo przed uzupełnianiem kart. Nie podejmujemy decyzji klinicznych z fikcyjnego rejestru.
+
+**Dodatkowe obliczenie kontrolne:** w oddzielnym zbiorze czterech pozycji potwierdzono odbiór A, B i C, a przejęcie B i D. Część wspólna obejmuje tylko B. Jeżeli pytamy o udział przejętych wśród trzech odebranych, to wynosi 1/3, a nie 2/3. Jednocześnie D wymaga wyjaśnienia niespójnego zapisu. Nie poprawiamy go przez dopisanie potwierdzenia odbioru bez dowodu. Dane dotyczą jakości dokumentacji, nie skuteczności opieki.
 
 ## Bibliografia
 
