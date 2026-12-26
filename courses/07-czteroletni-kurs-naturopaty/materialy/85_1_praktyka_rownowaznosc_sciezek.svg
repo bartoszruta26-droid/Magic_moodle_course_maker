@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Równoważne ścieżki dostępu do zadania</title><desc id="desc">Cel: wybierz wariant zawierający N2. A prowadzi START–P–K, P ma N1. B prowadzi START–Q–K, Q ma N1 i N2. Odpowiednik tekstowy zachowuje relacje i zawartość obu pól, umożliwiając samodzielny wybór.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/><rect width="960" height="92" fill="#183c62"/>
+<g font-family="sans-serif" fill="#fff"><text x="40" y="46" font-size="33" font-weight="bold">Te same dane • różne formy</text><text x="40" y="76" font-size="20">Cel: wybierz wariant z kartą N2 i uzasadnij.</text></g>
+<defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L10 3.5 L0 7Z" fill="#183c62"/></marker></defs>
+<g fill="white" stroke="#71839a" stroke-width="2"><rect x="45" y="210" width="160" height="66" rx="14"/><rect x="390" y="155" width="175" height="66" rx="14"/><rect x="390" y="290" width="175" height="66" rx="14"/><rect x="755" y="210" width="160" height="66" rx="14"/><rect x="45" y="405" width="870" height="155" rx="14"/></g>
+<g font-family="sans-serif" fill="#172f47"><g font-size="25" font-weight="bold"><text x="81" y="253">START</text><text x="445" y="183">P</text><text x="445" y="318">Q</text><text x="827" y="253">K</text><text x="65" y="445">Alternatywa tekstowa</text></g><g font-size="20"><text x="439" y="207">N1</text><text x="423" y="342">N1, N2</text><text x="270" y="195">A</text><text x="270" y="305">B</text><text x="65" y="486">A: START – P – K. W P dostępna N1.</text><text x="65" y="525">B: START – Q – K. W Q dostępne N1 oraz N2.</text></g></g>
+<g fill="none" stroke="#183c62" stroke-width="3" marker-end="url(#arrow)"><path d="M205 237 L385 185"/><path d="M205 250 L385 323"/><path d="M565 185 L750 237"/><path d="M565 323 L750 250"/></g>
+</svg>

@@ -1,0 +1,71 @@
+::NAT4_85_01_FORM_SCIEZKI_01::Co jest punktem wyjścia równoważności form {
+=Cel zadania i konieczne informacje#Równoważność zależy od funkcji i treści.
+~Ten sam kolor#Kolor może być dekoracyjny.
+~Identyczna liczba znaków#Długość nie dowodzi zachowania treści.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_02::Czy podpis schemat wystawy wystarcza do samodzielnego wyboru drogi z konkretną kartą {
+=Nie#Brakuje informacji o polach i połączeniach.
+~Tak#Sam temat nie przekazuje relacji.
+~Tak, gdy grafika jest duża#Rozmiar obrazu nie uzupełnia tekstu.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_03::Kiedy można pominąć kolor obwódki {
+=Gdy jedynie dekoruje i nie przekazuje istotnej treści#W tym zadaniu kolor nie zmienia informacji.
+~Zawsze#Kolor może kodować warunek.
+~Nigdy#Dekoracja nie zawsze jest informacją potrzebną do zadania.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_04::Czerwień oznacza niedostępny wariant. Co należy zachować w tekście {
+=Znaczenie warunku dla konkretnego połączenia#Czytelnik potrzebuje informacji o dostępności wariantu.
+~Samą nazwę koloru bez legendy#Barwa bez legendy nie przekazuje znaczenia.
+~Tylko nazwę całego schematu#Ogólny podpis nie identyfikuje połączenia.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_05::Czy podanie gotowej odpowiedzi B zastępuje dane do samodzielnego uzasadnienia {
+=Nie#Cel obejmuje własne rozumowanie na podstawie przesłanek.
+~Tak#Wynik nie zastępuje przesłanek.
+~Tak, jeżeli odpowiedź jest prawidłowa#Poprawna litera nie umożliwia odtworzenia uzasadnienia.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_06::Wykres ma liczby potrzebne do samodzielnego odejmowania. Co powinien zawierać dłuższy opis {
+=Te liczby z etykietami#Uczestnik otrzymuje dane do obliczenia.
+~Tylko gotową różnicę#Gotowy wynik usuwa część zadania.
+~Tylko temat wykresu#Temat nie daje potrzebnych wartości.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_07::K przed M, L przed N, M przed N. Czy lista K L M N opisuje wszystkie dopuszczalne kolejności {
+=Nie#Istnieją inne ustawienia spełniające trzy relacje.
+~Tak#Lista to jeden przypadek.
+~Tak, jeśli litery są duże#Rozmiar liter nie zmienia warunków.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_08::Wersja obrazu wymaga dwóch pól i uzasadnienia, tekst jednego pola bez uzasadnienia. Czy cele zadania są identyczne {
+=Nie#Forma tekstowa nie wymaga tych samych czynności poznawczych.
+~Tak#Porównanie wymagań wykazuje różnicę.
+~Tak, jeśli oba mają tytuł#Tytuł to nie opis warunku odpowiedzi.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_09::Karta Q przeniesiona z U do T w nowej wersji. Co zrobić z opisem alternatywnym {
+=Zaktualizować konkretną relację i wersję#Treść aktualnego opisu musi zgadzać się z aktualną grafiką.
+~Pozostawić stary opis bez oznaczenia#Stary opis może prowadzić do błędnej odpowiedzi.
+~Usunąć wszelkie informacje o Q#Usunięcie istotnego faktu nie zachowuje równoważności.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_10::Czy uczestnik musi użyć animacji, aby uzyskać te same dane {
+=Nie, jeśli dostępna alternatywa zachowuje treść#Wybór formy powinien pozostawać dobrowolny.
+~Tak#Animacja nie może być jedyną ścieżką do informacji.
+~Tak, jeśli animacja jest krótka#Czas trwania nie przesądza o równoważności.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_11::Brak deklaracji preferencji formatu oznacza {
+=Brak informacji o preferencji#Nie dopisujemy wyboru odbiorcy.
+~Na pewno preferencję grafiki#Brak nie dowodzi wyboru grafiki.
+~Na pewno preferencję tekstu#Brak nie dowodzi wyboru tekstu.
+}
+
+::NAT4_85_01_FORM_SCIEZKI_12::Czy równoważność informacji w kartce dowodzi pełnej dostępności rzeczywistej platformy {
+=Nie#Inne aspekty dostępności i działanie wymagają odrębnej weryfikacji.
+~Tak#Nie przeprowadzono badania rzeczywistego systemu.
+~Tak, jeśli opis jest długi#Długość opisu nie jest certyfikatem.
+}
