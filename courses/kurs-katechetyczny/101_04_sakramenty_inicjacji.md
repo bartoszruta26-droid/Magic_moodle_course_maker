@@ -84,13 +84,59 @@ Opracuj projekt czterech krótkich spotkań dotyczących inicjacji. Pierwsze po�
 
 **Kryteria oddania pracy:** student przedstawia dwie poprawne parafrazy źródeł i rozwiązuje trzy wybrane karty, wskazując cel formacyjny, granicę własnej kompetencji oraz jedną konkretną korektę materiału. Jeśli rozwiązuje kartę F6, nie powinien wymieniać danych z rzeczywistego życia ani opowiadać o własnym doświadczeniu religijnym. Wypowiedź w pierwszej osobie jest dobrowolna. Po zakończeniu prowadzący podaje przykład, jak poprawić zapis nieudokumentowanego twierdzenia, i umożliwia ponowne oddanie ćwiczenia bez ujemnego wartościowania uczestnika.
 
+### 3.4. Pracownia C — katecheza mistagogiczna i granice przedstawienia
+
+W [KKK 1075](https://www.vatican.va/content/catechism/en/part_two.html) [13] katecheza liturgiczna zostaje powiązana z wprowadzaniem w misterium Chrystusa, w tym z przejściem od widzialnego znaku do rzeczywistości, którą oznacza. Jest to sposób pogłębiania poznania wiary, a nie upoważnienie do organizowania symulacji sakramentów. W katechezie o inicjacji należy odróżnić lekturę dokumentu, opis teologicznego znaczenia i rzeczywistą celebrację. Dla każdej z tych aktywności właściwe są odmienne zasady. Student może przeanalizować tekst o skutkach sakramentu bez przyjmowania roli szafarza i bez przesądzania, czy jakakolwiek osoba rzeczywiście otrzymała sakrament.
+
+Na potrzeby warsztatu przygotowujemy trzy krótkie notatki. Pierwsza opisuje cel katechezy mistagogicznej w świetle KKK 1075. Druga odnosi ten cel do treści dotyczących zjednoczenia z Chrystusem, więzi z Kościołem i życia w wierze. Trzecia określa granice pracy dydaktycznej: można analizować znaczenie pojęć, czytać źródła i zadawać pytania, lecz nie należy odtwarzać czynności sakramentalnych ani przedstawiać ćwiczenia jako realizacji obrzędu. Porównanie różnych sposobów organizacji katechezy pozostaje odrębne od oceny ważności lub skutków konkretnego sakramentu.
+
+| Pole | Modelowy przedmiot analizy | Oczekiwany zapis |
+|---|---|---|
+| Źródło teologiczne | KKK 1075 | Liturgiczna katecheza wprowadza w rozumienie misterium Chrystusa. |
+| Znaczenie dydaktyczne | Rozróżnienie znaku i rzeczywistości oznaczanej | Nie przedstawiać znaku jako zwykłego rekwizytu do odegrania. |
+| Granica | Ćwiczenie tekstowe | Nie udziela sakramentu ani nie daje upoważnienia do jego udzielenia. |
+| Weryfikacja | Pytanie do źródła | Wskazać właściwe miejsce w dokumencie, nie własne przeświadczenie. |
+
+Czytelnik wybiera dwa pola i tworzy krótką parafrazę, którą inna osoba sprawdzi po ponownym odczytaniu tekstu. Prowadzący ocenia zgodność z dokumentem oraz zrozumiałość języka. Jeśli student używa terminu „mistagogia”, powinien wyjaśnić go w kontekście katechezy liturgicznej, nie przypisując temu słowu automatycznie znaczenia każdego wydarzenia lub prywatnego doświadczenia religijnego.
+
+### 3.5. Pracownia D — skutki sakramentów w perspektywie nauczania
+
+W [KKK 1253–1255](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/iv_who_can_receive_baptism.html) [11] wiara jest ukazana jako rzeczywistość powołana do rozwoju w kontekście wiary Kościoła, z uwzględnieniem roli bliskich i wspólnoty. [KKK 1302–1305](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/iii_the_effects_of_confirmation.index.html) [14] przedstawia skutki bierzmowania w odniesieniu do Ducha Świętego, więzi z Chrystusem i Kościołem oraz świadectwa wiary. [KKK 1324–1327](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/i_the_eucharist_source_and_summit_of_ecclesial_life.index.html) [15] ukazuje centralne znaczenie Eucharystii w życiu Kościoła. W tym zestawieniu odróżniamy teologiczne skutki opisane w Katechizmie od pomiaru zewnętrznych osiągnięć. Nie można wydawać orzeczenia o stanie duchowym człowieka na podstawie wyników egzaminu, liczby obecności ani subiektywnej oceny wypowiedzi.
+
+| Karta | Fikcyjna wypowiedź | Odpowiedź modelowa |
+|---|---|---|
+| M1 | „Po zakończeniu formacji nie ma już potrzeby pogłębiania wiary”. | Rozważyć KKK 1254 i odróżnić inicjację od dalszego rozwoju. |
+| M2 | „Bierzmowanie oznacza automatyczne przyznanie dowolnej funkcji kościelnej”. | Odróżnić opis skutków sakramentu od kompetencji związanej z konkretnym urzędem. |
+| M3 | „Eucharystia jest tylko organizacyjnym zakończeniem danego etapu kursu”. | Odczytać nauczanie KKK 1324–1327 o jej znaczeniu w życiu Kościoła. |
+| M4 | „Niższy wynik zadania świadczy o mniejszej wartości duchowej kursanta”. | Oceniać znajomość tekstu, nie przypisywać stanu duchowego. |
+| M5 | „Nie rozumiem wszystkich pojęć, więc muszę ujawnić osobiste doświadczenie”. | Zaproponować dodatkowe wyjaśnienie i równoważne zadanie na fikcyjnej karcie. |
+| M6 | „Wszystkie różnice liturgiczne można rozstrzygnąć własnym schematem”. | Sprawdzić właściwą tradycję i autoratywne źródło; nie ustanawiać reguł. |
+
+Na pierwszej kartce studenci otrzymują wyłącznie powyższe wypowiedzi, na drugiej odsyłacze do Katechizmu. Wybierz M1, M2 i M3. Do każdej karty dopisz poprawioną wypowiedź i wskazanie odpowiedniego miejsca w źródle. Przy M2 rozróżnij znaczenie teologiczne świadectwa wiary od prawa do konkretnego urzędu. Przy M3 opis dopełnienia inicjacji nie jest deklaracją, że od chwili zakończenia katechezy człowiek przestaje potrzebować wspólnoty lub formacji. W drugim przebiegu partner ocenia, czy z właściwego źródła rzeczywiście wynika wniosek przedstawiony przez autora. Zmiana sformułowania po lekturze źródeł jest elementem nauki, nie podstawą oceny wiary.
+
+### 3.6. Audyt krótkiej informacji katechetycznej
+
+W fikcyjnym projekcie przygotowano sześć kart informacyjnych. Cztery wskazują dokładny numer punktu Katechizmu, a trzy spośród tych czterech wyraźnie oddzielają opis nauczania od organizacji zajęć. Oblicz 4/6 ≈ 66,7%, 3/4 = 75% i 3/6 = 50%. Liczby mówią o zdefiniowanych cechach kart, nie o stopniu zrozumienia wiary ani o sakramentalności poszczególnych osób. Jeśli do dwóch pozostałych kart dopisano odsyłacz bez sprawdzenia treści dokumentu, nie włączaj ich automatycznie do kategorii „źródło sprawdzone”. Trzeba ustalić, czy link rzeczywiście prowadzi do właściwego miejsca i czy parafraza zachowuje jego sens.
+
+Prowadzący rozdaje modelową kartę z trzema niedociągnięciami: cytuje tytuł dokumentu zamiast jednostki redakcyjnej, przedstawia autorską regułę organizacyjną jako prawo Kościoła i uznaje wykonanie ćwiczenia za fakt przystąpienia do sakramentu. Student poprawia poszczególne pola, wskazując, gdzie potrzebny byłby przegląd teologiczny, kanoniczny albo wyłącznie metodyczny. Nie tworzy zaświadczeń sakramentalnych ani rejestrów rzeczywistych wiernych. 
+
+### 3.7. Karta syntezy — niepowtarzalność i dopełnienie inicjacji
+
+[KKK 1121](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church.html) [16] przedstawia charakter sakramentalny chrztu, bierzmowania i święceń oraz niepowtarzalność tych sakramentów. W ramach rozdziału istotne jest odróżnienie zestawu sakramentów inicjacji od zestawu sakramentów udzielających niezatartego charakteru. Oba zestawy obejmują chrzest i bierzmowanie, lecz nie są identyczne. Eucharystia należy do inicjacji, natomiast święcenia nie są zaliczane do trzech sakramentów inicjacji. Samo słowo „trzy” w dwóch różnych wykazach nie pozwala uznać, że wykazy mają identyczną treść. Student porównuje punkty 1212, 1121 oraz 1275, korzystając z oficjalnych tekstów. Nie rozstrzyga autentycznych wątpliwości o przyjęcie lub ważność sakramentu.
+
+Przygotuj trzy kartoniki z nazwami sakramentów inicjacji, a następnie dwa dodatkowe z pojęciami „niezatarty charakter” i „dopełnienie inicjacji”. Zadaniem jest ułożenie pojęć w relacji do cytowanych miejsc Katechizmu, bez przyjmowania ról, wypowiadania formuł obrzędowych lub wykonywania działań na osobach. Zamiast przypisywać określony stan człowiekowi, student wyjaśnia zakres źródła. Jeżeli w fikcyjnej karcie pomylono obydwa wykazy, należy poprawić jej treść i wskazać punkt dokumentu pozwalający sprawdzić poprawność. W sytuacji faktycznej niepewności co do dokumentacji odpowiednią drogę ustala właściwa kompetentna osoba, nie grupa kursantów.
+
+**Próba odbioru rozdziału:** uczestnik formułuje jedną parafrazę dotyczącą jedności inicjacji, jedną dotyczącą jej dalszego znaczenia dla życia chrześcijańskiego i jedną dotyczącą odmienności praktyk tradycji. Dodatkowo wskazuje jeden błąd polegający na zamianie znaczenia teologicznego na przywilej prawny lub kompetencję. Prowadzący sprawdza poprawność odwołań, rozróżnienia i granice wniosku. Osoba może odpowiedzieć pisemnie bez odwoływania się do własnych sakramentów lub doświadczeń religijnych. Zakończenie ćwiczenia nie poświadcza żadnego faktu sakramentalnego ani uprawnienia kościelnego.
+
+**Sprawdzenie końcowe:** wyjaśnij różnicę między sformułowaniem „sakrament dopełnia inicjację” a sformułowaniem „sakrament udziela niezatartego charakteru”. Wskaż odpowiednie punkty Katechizmu i nie przypisuj obu zdań automatycznie wszystkim trzem sakramentom. W razie pomyłki popraw kartę i uzasadnij zmianę w jednym zdaniu. Oceniający sprawdza poprawność pojęć, nie osobiste doświadczenie uczestnika, a niejasność w dokumencie pozostawia do kompetentnego wyjaśnienia.
+
 ## 4. H5P — mapa inicjacji
 
 [Interaktywny materiał do pilotażu](h5p/101_04_mapa_inicjacji.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela w §1 i wyjaśnienie jedności inicjacji. Pakiet content-only wymaga bibliotek z manifestu; archiwum sprawdzono, import i działanie w Moodle pozostają otwarte. Animacja to porównanie pojęć, nie wizualizacja obrzędów.
 
 ## 5. Kryteria i dalsza rozbudowa
 
-Za rozpoznanie trzech sakramentów, poprawne odwołanie do wskazanych źródeł, odróżnienie tradycji, ochronę godności i właściwe granice wniosku przyznaje się po 0–2 punkty. Poprawy wymaga przypisywanie sobie kompetencji w zakresie udzielania sakramentów lub osądzania ważności działań innych osób. Oceniana jest znajomość treści, nie osobista wiara uczestnika. Materiał będzie pogłębiany do docelowej objętości co najmniej 2500 słów.
+Za rozpoznanie trzech sakramentów, poprawne odwołanie do wskazanych źródeł, odróżnienie tradycji, ochronę godności i właściwe granice wniosku przyznaje się po 0–2 punkty. Poprawy wymaga przypisywanie sobie kompetencji w zakresie udzielania sakramentów lub osądzania ważności działań innych osób. Oceniana jest znajomość treści, nie osobista wiara uczestnika. Materiał osiągnął dolny cel objętości, do niezależnego przeglądu i pilotażu.
 
 ## Źródła
 
@@ -106,7 +152,13 @@ Za rozpoznanie trzech sakramentów, poprawne odwołanie do wskazanych źródeł,
 
 9. CCEO. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html), kan. 695, 697, LA.
 10. Kongregacja dla Kościołów Wschodnich. [Instruction for Applying the Liturgical Prescriptions of the Code of Canons of the Eastern Churches](https://www.vatican.va/roman_curia/congregations/orientchurch/Istruzione/pdf/istruzione_inglese.pdf), rozdział VII, nr 51, EN.
-11. KKK. [Who Can Receive Baptism?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/iv_who_can_receive_baptism.html), 1247–1249, EN.
+11. KKK. [Who Can Receive Baptism?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_1/iv_who_can_receive_baptism.html), 1247–1255, EN.
 12. KKK. [Handing on the Faith: Catechesis](https://www.vatican.va/content/catechism/en/prologue/ii_handing_on_the_faith_catechesis.index.html), 4–6, EN.
+
+13. KKK. [Part Two: The Celebration of the Christian Mystery](https://www.vatican.va/content/catechism/en/part_two.html), 1075, EN.
+14. KKK. [Effects of Confirmation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_2/iii_the_effects_of_confirmation.index.html), 1302–1305, EN.
+15. KKK. [The Eucharist – Source and Summit of Ecclesial Life](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_one/article_3/i_the_eucharist_source_and_summit_of_ecclesial_life.index.html), 1324–1327, EN.
+
+16. KKK. [The Sacraments of the Church](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_one/article_2/ii_the_sacraments_of_the_church.html), 1121, EN.
 
 Dostęp 26.12.2026. Odsyłacze publiczne, bez reprodukcji materiału wydawców.
