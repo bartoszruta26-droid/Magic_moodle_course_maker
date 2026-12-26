@@ -70,6 +70,142 @@ Wydrukowana kreska odniesienia reprezentuje 20 µm i ma na papierze 10 mm. Śred
 
 Jeżeli na obrazie brakuje skalowania, nie wyznacza się rozmiaru w mikrometrach. Gdy kontur jest niejasny, należy opisać problem lub zastosować uzgodnioną metodę pomiaru, nie wpisywać pozornie precyzyjnego wyniku. Uczeń dokumentuje szczególnie różnicę pomiędzy rzeczywistym obrazem, schematem, przetworzonym obrazem i własną interpretacją. Nie korzysta z aplikacji reklamujących „diagnostykę każdej choroby” z przypadkowych fotografii.
 
+### 3.1. 🔬 Pracownia rozdzielczości obrazu: większy obraz nie oznacza więcej szczegółów
+
+**Cel:** odróżnić skalę, rozdzielczość, próbkowanie, kontrast, precyzję lokalizacji i pole obserwacji. Wszystkie ćwiczenia wykonujemy na fikcyjnych rysunkach geometrycznych oraz symbolicznych liczbach, bez używania preparatów, mikroskopów, biologicznych próbek lub fotografii osób. To nauka interpretacji materiału dydaktycznego, a nie metodyka badania klinicznego.
+
+#### Co naprawdę przedstawia obraz?
+
+W cytologii widoczność struktury zależy między innymi od jej wielkości, właściwości optycznych i sposobu rejestrowania obrazu. Obraz nie jest neutralnym oknem, przez które oglądamy wszystkie szczegóły komórki. Jest rezultatem oddziaływania obiektu i układu obserwacyjnego, a następnie zapisu i prezentacji. W najprostszym modelu nasz układ nie odwzorowuje idealnie punktu: powstaje rozkład sygnału otaczający pozycję tego punktu. Pojęcie funkcji rozmycia punktu (PSF, point spread function) opisuje taką odpowiedź układu. Dwa bliskie punkty mogą dać nakładające się rozkłady, a ich rozróżnienie zależy od warunków oraz przyjętego kryterium.
+
+Rozdzielczość przestrzenna odnosi się do zdolności rozróżniania szczegółów. Powiększenie odnosi się do relacji wymiaru obrazu do wymiaru obiektu. Większy obraz może ułatwiać wzrokową lekturę istniejących danych, ale sama zmiana skali prezentacji nie odzyskuje informacji, których źródłowy zapis nie zawierał. Określenie puste powiększenie opisuje sytuację, w której obraz się powiększa bez odpowiedniego przyrostu rozróżnialnej informacji. W optyce klasycznej granicę rozdzielczości wiąże się z długością fali, aperturą numeryczną i przyjętym kryterium. W realnej mikroskopii znaczenie mają ponadto kontrast, własności obiektu, szum, rejestracja i inne parametry; nie wyznaczamy zdolności urządzenia na podstawie jednej liczby [6,7].
+
+Zapis cyfrowy składa się z próbek sygnału, np. pikseli. Zbyt rzadkie próbkowanie może spowodować utratę detali mimo ich obecności w obrazie optycznym. Gęstsza siatka wyświetlacza nie zmienia wcześniejszego próbkowania. W modelu idealnego sygnału ograniczonego pasmem kryterium Nyquista dotyczy częstotliwości próbkowania względem najwyższej częstotliwości sygnału. Nie jest ono samodzielnym testem jakości dowolnego obrazu ani gwarancją, że każdy szczegół zostanie rozpoznany. Piksel nie jest też automatycznie pojedynczym obiektem biologicznym. Lokalizacja jednego obiektu, np. oszacowanie jego środka przy wystarczających danych, może w pewnych modelach mieć inną precyzję niż rozdzielenie dwóch bliskich obiektów. Tych pojęć nie należy zamieniać.
+
+| Pojęcie | Co opisuje | Czego samodzielnie nie dowodzi |
+|---|---|---|
+| Powiększenie | Rozmiar obrazu względem odniesienia | Że pojawiły się nowe informacje. |
+| Rozdzielczość | Zdolność rozróżniania bliskich szczegółów | Że każda widoczna plama jest osobną strukturą. |
+| Próbkowanie | Rozmieszczenie próbek źródłowych | Że większy plik zawiera więcej niezależnych pomiarów. |
+| Kontrast | Różnicę sygnału obiektu i tła | Że większy kontrast oznacza większą ilość substancji. |
+| Pole widzenia | Zakres przestrzeni objętej obserwacją | Że obiekty poza polem nie istnieją. |
+| Precyzja lokalizacji | Niepewność oszacowania położenia w określonym modelu | Że potrafimy rozdzielić sąsiednie obiekty tak samo dokładnie. |
+
+```mermaid
+flowchart LR
+ A["Obiekt: szczegóły i kontrast"] --> B["Układ optyczny: granica rozdzielenia"]
+ B --> C["Próbkowanie detektora"]
+ C --> D["Zapis źródłowy"]
+ D --> E["Powiększenie lub zmiana kontrastu kopii"]
+ D --> F["Porównanie z odniesieniem"]
+ E --> F
+ F --> G["Wniosek z granicą niepewności"]
+```
+
+*Rysunek 3.1-A. Autorski schemat dydaktyczny drogi informacji. Alternatywa tekstowa: cechy obiektu stają się obrazem z ograniczeniami układu optycznego, następnie są próbkowane i zapisywane. Kopię zapisu można powiększać lub zmieniać jej kontrast; dopiero porównanie kopii i oryginału z odniesieniem pozwala sformułować ograniczony wniosek. Diagram nie przedstawia procedury laboratoryjnej.*
+
+#### 🧩 Stanowisko A. Dwa punkty i jedna plama
+
+Instruktor rozdaje trzy karty. Karta wzorcowa W pokazuje na osi dwa punkty na pozycjach 4 i 6 jednostek papierowych. Karta A ma jeden szeroki obszar zaznaczony od 3 do 7 bez rozdzielenia środka. Karta B przedstawia dwa rozłączne obszary wokół pozycji 4 i 6. Każda karta pochodzi z fikcyjnego modelu tego samego wzorca, a nie z obrazu tkanki. Karta C jest dwukrotnym powiększeniem karty A: wszystkie jej długości i podziałka wzrosły dwukrotnie, ale nadal znajduje się na niej jeden szeroki obszar.
+
+Najpierw uczestnik opisuje wyłącznie to, co kryje karta: A zawiera jeden widoczny obszar, B dwa widoczne obszary, C jeden większy obszar. Następnie odsłania kartę wzorcową W. Dopiero teraz może stwierdzić, że model A nie rozdzielił dwóch elementów wzorca; model B natomiast rozdzielił je zgodnie z opisem. W C zmienił się rozmiar prezentacji, ale nie liczba rozróżnialnych obszarów. Porównanie wskazuje różne ograniczenia obrazu i nie sugeruje zniknięcia lub powstawania obiektów w czasie.
+
+| Karta | Widoczne obszary | Wiedza o wzorcu | Wniosek |
+|---|---:|---|---|
+| W | 2 punkty | Zdefiniowany wzorzec | Dwa obiekty w ćwiczeniu. |
+| A | 1 | Po ujawnieniu W: 2 | Brak rozdzielenia w reprezentacji A. |
+| B | 2 | Po ujawnieniu W: 2 | Rozdzielenie w reprezentacji B. |
+| C | 1 | Kopia A | Większy zapis bez nowej informacji. |
+
+**Wariant bez wzorca:** zakryj kartę W i kartę B. Dwie osoby niezależnie opisują A. Jedna pisze „wzorzec ma jeden punkt”, druga „widzę jeden szeroki obszar, liczba punktów wzorca pozostaje nieznana”. Druga odpowiedź jest poprawniejsza: bez odniesienia nie możemy ustalić liczby elementów źródłowych. W materiale biologicznym nieswoiste zabarwienie, przekrycie struktur albo mała różnica sygnału mogą dodatkowo utrudniać wniosek. Nie przekładamy tego przykładu na rozpoznawanie organelli lub choroby. Wniosek dotyczy jedynie ograniczeń modelu.
+
+Własna karta kontrolna: narysuj trzy punkty oddalone od siebie na kartonie W2, a na kartonie D dwa obszary, z których jeden odpowiada parze nierozdzielonych punktów. Przekaż koledze tylko kartę D. Poproś o rozdzielenie opisu obrazu od domysłu o źródle. Następnie pokaż W2 i sprawdź, czy kolejność wnioskowania pozwoliła uniknąć fałszywej pewności. Nie używamy zdjęć gotowych preparatów.
+
+#### 📏 Stanowisko B. Siatka źródłowa i kopia
+
+Celem jest odróżnienie liczby próbek od liczby wyświetlonych pól. Poniższe dwa wiersze pochodzą z wymyślonego modelu. Litery O i X określają dwa poziomy symbolicznego sygnału, nie stany biologiczne.
+
+- Zapis S1: O X O X O X O X
+- Zapis S2: O O O O
+
+S2 został w modelu utworzony przez zachowanie pierwszego pola z każdej pary S1. W rzeczywistości różne urządzenia mogą stosować różne sposoby rejestracji, a ten zapis nie modeluje procesu optycznego w całości. Pytanie: czy posiadacz tylko S2 może udowodnić, że źródłem był naprzemienny wzorzec S1?
+
+**Rozwiązanie.** Nie. Wzorzec O O O O O O O O także dałby S2 po zachowaniu tych samych pól. Zapis S3, który podwaja każdy symbol S2 i znów zawiera osiem pól O, nadal nie pozwala ustalić pominiętych wartości. W S3 liczba wyświetlanych pól wynosi osiem, ale niezależnie zachowanych informacji o źródle są cztery. Jeżeli autor interpoluje pomiędzy próbkami, tworzy wynik określonej reguły, a nie pomiar brakujących wartości. Taki wynik może być użyteczny jako prezentacja, pod warunkiem że znana jest jego geneza.
+
+| Wersja | Zawartość | Pochodzenie |
+|---|---|---|
+| S1 | O X O X O X O X | Fikcyjny wzorzec o ośmiu polach. |
+| S2 | O O O O | Cztery wybrane pola wzorca. |
+| S3 | O O O O O O O O | Każdy zachowany symbol pokazany dwa razy. |
+| S4 | O X O X O X O X | Hipotetyczne uzupełnienie, jeśli wzorca nie znano. |
+
+Nie mylmy identyczności S4 i S1 z dowodem, że metoda odtwarzania zawsze jest poprawna. S4 mogłoby przypadkiem odpowiadać rzeczywistemu wzorcowi; równie dobrze źródłem mogłoby być osiem pól O. W zadaniu szkolnym wiemy, jak powstał S2, ale w realnym materiale nie zawsze znamy historię przetwarzania. Dlatego kopię obrazu opisujemy wraz z odniesieniem do wersji źródłowej. Zachowujemy także informację „przetworzony” albo „nieznana historia”. Nie oznaczamy nieznanej historii jako potwierdzonego oryginału.
+
+Wykonaj drugi przebieg na wzorcu X X O O X X O O. Zachowaj pierwsze pole każdej pary i porównaj z wynikiem S2. Otrzymasz X O X O; w tym przykładzie część wzorca jest nadal widoczna, chociaż informacja o drugim polu pary zniknęła. Zdolność odtworzenia jednego wzorca nie gwarantuje zachowania innego. Wniosek jest odrębny od oceny, czy większy obraz wygląda estetycznie lub czytelnie.
+
+#### 🎨 Stanowisko C. Wzmocnienie kontrastu i utrata szczegółu
+
+Piątka wartości symbolicznych jest zdefiniowana jako wiersz V1: 1, 2, 3, 4, 5. W modelu P2 każdą wartość mnoży się przez dwa, ale umowny zapis nie może przekroczyć 6. Powstaje wiersz 2, 4, 6, 6, 6. To abstrakcyjna ilustracja obcięcia zakresu danych, bez żadnego urządzenia ani jednostek biologicznych. Zapytaj, czy w P2 nadal da się rozróżnić najwyższe trzy wartości.
+
+**Rozwiązanie krok po kroku.** W źródle 3, 4 i 5 są różnymi liczbami. Po przekształceniu i ograniczeniu wszystkie trzy stają się 6. Wzmocnienie może ułatwić rozróżnienie niektórych poziomów prezentacji, ale utraciło rozróżnienie innych. Gdy mamy oryginał, odczytujemy z niego pierwotne wartości. Z samej kopii nie ustalimy, która szóstka pierwotnie była czwórką. Nie uzasadnia się zatem zdania „każdy jasny obszar reprezentuje identyczny poziom źródłowy”. Można powiedzieć „w tej kopii obszary mają ten sam poziom prezentacji”.
+
+Porównaj z modelem P3 bez obcięcia: 2, 4, 6, 8, 10. Uczestnik zauważa, że zachowano kolejność i odrębność liczb. Nadal nie dowodzi to wzrostu wartości źródłowych, gdyż nie zmienił się wzorzec V1. Różnica pomiędzy P2 i P3 dotyczy konkretnej transformacji. Właściwa notatka brzmi „zmieniono sposób prezentowania sygnału; w P2 część poziomów została zrównana”. Nie używamy słów „komórki stały się bardziej aktywne” ani „obiekt zawiera dwukrotnie więcej substancji”. Intensywność sygnału biologicznego wymaga osobnego uzasadnienia, kontroli metod i walidacji.
+
+W parze jeden uczestnik otrzymuje jedynie P2, drugi V1 oraz P2. Pierwszy zapisuje, co może stwierdzić na podstawie kopii. Drugi dodaje twierdzenia uzasadnione porównaniem. Różnice ich odpowiedzi nie muszą oznaczać niezgodności interpretacji: dysponowali innym materiałem. Dobrze widoczny obszar może nie być obszarem, w którym zachowano wszystkie różnice. Prowadzący ocenia zgodność zakresu wniosku z udostępnionymi danymi.
+
+#### 🗺️ Stanowisko D. Szczegóły a pole obserwacji
+
+W modelu siatki sześć pól A–F reprezentuje całą papierową mapę. Każde pole zawiera symbole. Widok ogólny obejmuje wszystkie sześć pól, widok szczegółowy tylko C i D. Na widoku ogólnym symbol w D jest widoczny jako jeden obszar, a na niezależnym widoku szczegółowym, o rozróżnianiu określonym przez instruktora, w D można rozpoznać dwa elementy. W szczegółowym widoku nie ma informacji o A, B, E i F.
+
+Zespół ma zakwalifikować następujące trzy zdania: „D zawiera dwa rozróżnialne elementy w widoku szczegółowym”, „pozostałe pola nie zawierają żadnych elementów” oraz „cała mapa jest teraz scharakteryzowana dokładniej”. Pierwsze jest uzasadnione opisaną reprezentacją, drugie bezpodstawne, trzecie niepełne: dokładniejsza informacja dotyczy C i D, a nie pełnego obszaru. Nie jesteśmy również w stanie stwierdzić, czy liczba elementów w innych polach jest taka sama jak w D.
+
+Zaprojektuj kartę opisu: identyfikator mapy, identyfikator źródłowego widoku, pole lub zakres, rodzaj dostępnego rozróżnienia, relacja wersji (nowy niezależny widok lub powiększenie kopii), opis widocznych symboli, zakres nieobserwowany. Na przykład EDU-R4-D3, mapa SYS, pola C–D, niezależny widok szczegółowy, D dwa rozróżnione elementy, A/B/E/F poza polem. Nie dołączamy danych osobowych ani żadnych zdjęć rzeczywistych badań. Zwiększona szczegółowość i pełniejsze pokrycie przestrzenne są dwiema odrębnymi cechami dokumentu. Obie mogą być przydatne, ale nie są wymienne.
+
+#### ✅ Samodzielna praktyka, odpowiedzi i rubryka
+
+1. Karta K przedstawia jeden szeroki obszar. Karta L powiększa K czterokrotnie, nadal przedstawiając jeden obszar. Wskaż, co się zmieniło, czego nie wykazano i co pozostaje nieznane bez wzorca.
+2. Źródło papierowe to X O O X X O O X. Zapis zachowuje drugie pole każdej pary. Podaj zapis i podwojoną kopię. Wskaż, czy można odtworzyć wszystkie brakujące pola z kopii bez dodatkowych założeń.
+3. Z wiersza 2, 4, 6 po pomnożeniu przez dwa i obcięciu do maksimum 8 powstaje kopia. Podaj wartości, wskaż zrównane źródłowe poziomy i napisz jeden poprawny wniosek.
+4. Widok ogólny obejmuje A–D, szczegółowy tylko A. W szczegółowym widoku rozdzielono w A trzy symbole. Napisz notatkę o A oraz o B–D; wyjaśnij różnicę między widokiem niezależnym a kopią powiększoną.
+
+**Klucz:** 1. Rozmiar prezentacji wzrósł, nie wykazano dodatkowego rozdzielenia, liczba elementów źródłowych jest nieznana. 2. Zapis O X O X, kopia O O X X O O X X; brakujące pola są nieznane, sama kopia nie jest odzyskiwaniem informacji. 3. Wynik 4, 8, 8; wartości 4 i 6 źródła zrównano; poziom wyświetlenia dwóch ostatnich liczb nie dowodzi ich identyczności w źródle. 4. Trzy rozdzielone symbole w A w widoku szczegółowym; B–D nieobjęte tym widokiem, nadal dostępna reprezentacja ogólna. Niezależny widok może dostarczyć nowych danych, powiększenie kopii zmienia prezentację istniejących danych.
+
+| Kryterium | Punkty |
+|---|---:|
+| Zadanie 1: powiększenie, rozdzielenie, nieznane źródło | 3 |
+| Zadanie 2: poprawny zapis, kopia i granica odtworzenia | 3 |
+| Zadanie 3: wyliczenie, zrównanie i poprawny wniosek | 3 |
+| Zadanie 4: zakres A, zakres B–D i pochodzenie widoku | 3 |
+| Razem | 12 |
+
+Każdy z trzech elementów ocenia się odrębnie. Błąd polegający na przypisaniu modelowi rozpoznania klinicznego wymaga korekty przed zaliczeniem; zadanie nie daje kompetencji do badań na ludziach.
+
+#### 🧩 Specyfikacja ćwiczenia interaktywnego
+
+Nie jest to działający H5P: nie potwierdzono zgodnego wzorca pakietu ani narzędzia w tym kursie. Typ proponowany H5P.QuestionSet + H5P.MultiChoice, wersje zależności do ustalenia przed niezależnym przygotowaniem pliku. Treść, klucz i informacja zwrotna dostępne także tekstowo, bez limitu czasu; po jednym punkcie za prawidłową odpowiedź, maksymalnie 6, ponowna próba po omówieniu.
+
+1. Większa kopia tej samej plamy oznacza: **A większą prezentację** (tak, nie nową informację); B dwa nowe obiekty (nie, brak danych); C lepszą rozdzielczość źródła (nie, źródło jest to samo).
+2. Jedna plama bez wzorca: A dokładnie jeden obiekt (nie, może być nierozdzielona para); B zero obiektów (nie, brak takiej podstawy); **C jeden widoczny obszar, liczba źródłowa nieznana** (tak, poprawny zakres).
+3. Powtórzenie czterech próbek tworzy osiem pól: **A nadal cztery zachowane próbki** (tak); B osiem niezależnych próbek (nie, cztery są kopiami); C odzyskano wszystkie utracone wartości (nie).
+4. Kopia 2, 4, 6, 6, 6 potwierdza: A równe trzy źródłowe wartości (nie); **B równe trzy poziomy prezentacji** (tak); C żadnych przekształceń (nie).
+5. Szczegółowy widok C–D: A brak elementów w A/B/E/F (nie); **B poza nim brak szczegółowego opisu innych pól** (tak); C pełna mapa szczegółowa (nie).
+6. Precyzja położenia jednego obiektu: A zawsze równa rozdzielczości (nie); B potwierdza diagnozę (nie); **C odrębne pojęcie zależne od modelu i danych** (tak).
+
+#### 🔗 Literatura i multimedia do §3.1
+
+[6] Piston DW. *Choosing Objective Lenses: The Importance of Numerical Aperture and Magnification in Digital Optical Microscopy*. Biological Bulletin 195, 1998. [Tekst publikacji](https://www.microscopyu.com/pdfs/Piston_Biol%20Bull_195-1-1998.pdf). Historyczne, podstawowe omówienie zależności obrazu i informacji; nie instrukcja obsługi urządzenia.
+
+[7] Nikon MicroscopyU, [Resolution](https://www.microscopyu.com/microscopy-basics/resolution) oraz [Useful Magnification Range](https://www.microscopyu.com/microscopy-basics/useful-magnification-range); ZEISS, [Numerical Aperture & Light Cone Geometry](https://www.zeiss.com/microscopy/en/resources/insights-hub/foundational-knowledge/numerical-aperture-and-light-cone-geometry.html). Materiały techniczne producentów (Japonia/Niemcy), EN; publiczny dostęp, niepotwierdzona licencja kopiowania, źródła branżowe z kontekstem komercyjnym.
+
+| Autor i materiał | Data, język, typ | Propozycja dydaktyczna |
+|---|---|---|
+| Jeff Lichtman, iBiology Techniques, [Resolution in Microscopy](https://www.youtube.com/watch?v=sTa-Hn_eisw) | 11.11.2013, EN, wykład | Zestawienie PSF i próbkowania z modelem A/B. |
+| Jeff Lichtman, iBiology Techniques, [Resolution](https://www.youtube.com/watch?v=n2asdncMYMo) | 17.11.2013, EN, wykład | Odróżnienie rozdzielczości bocznej i osiowej oraz próbkowania; nie niezależne drugie źródło dowodowe, ten sam autor. |
+| Universitat Politècnica de València, [Introduction to Microscopy, 27/44](https://www.youtube.com/watch?v=KKKg9ligR_k) | publiczny opis z 2016, język ścieżki niepotwierdzony, film akademicki | Porównanie typów mikroskopii i zakresu informacji. |
+| Nikon MicroscopyU, [Useful Magnification Range – tutorial](https://www.microscopyu.com/tutorials/usefulmagnification) | EN, interaktywna ilustracja, data niepodana | Odczyt różnicy między skalą a rozdzieleniem; link do materiału branżowego. |
+
+Weryfikacja 26.12.2026 obejmuje publiczne metadane i opisy, nie pełne odtwarzanie ani działanie interaktywnej prezentacji. Nie ustalono licencji pozwalającej kopiować nagrania lub grafiki; pozostawiono linki, a wszystkie schematy i dane ćwiczeń są autorskie. Nie znaleziono w tym przebiegu dostatecznie sprawdzonych filmów PL/CZ/SK/RU/ZH o identycznym zakresie; nie wpisano przypadkowych adresów. Wersja tekstowa pracowni jest kompletna bez multimediów.
+
 ## 4. Cykl komórkowy, różnicowanie i kontrola jakości
 
 Podział komórki oraz zmiany umożliwiające jej specjalizację pozostają pod kontrolą mechanizmów regulacyjnych. Replikacja DNA poprzedza rozdział materiału genetycznego; nie jest synonimem mitozy. Apoptoza jest jednym z regulowanych mechanizmów śmierci komórkowej. National Cancer Institute opisuje zaburzenia sygnałów wzrostu, kontroli podziału i śmierci komórkowej w biologii nowotworów [4,5]. Nie wszystkie zmiany komórkowe oznaczają nowotwór, nie każdy nowotwór jest złośliwy, a ustalenie rozpoznania wymaga odpowiedniej diagnostyki.
