@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="748" viewBox="0 0 800 748" role="img" aria-labelledby="t"><title id="t">Od objawu do planu badania</title>
+<rect x="0" y="0" width="800" height="748" rx="0" fill="#edf5f4"/>
+<rect x="0" y="0" width="800" height="115" rx="0" fill="#102c43"/>
+<text x="34" y="36" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="17" fill="#90decf">INTERNA    /    01.01      •      PIERWSZY KONTAKT</text>
+<text x="32" y="87" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="38" fill="#ffffff">Od objawu do planu badania</text>
+<rect x="26" y="135" width="748" height="89" rx="13" fill="#ffffff"/>
+<rect x="43" y="150" width="59" height="59" rx="12" fill="#102c43"/>
+<text x="55" y="189" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#ffffff">01</text>
+<text x="124" y="170" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#102c43">Oceń pilność</text>
+<text x="124" y="202" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="22" fill="#076759">Kontakt, oddech i zmiana stanu</text>
+<rect x="26" y="234" width="748" height="89" rx="13" fill="#ffffff"/>
+<rect x="43" y="249" width="59" height="59" rx="12" fill="#102c43"/>
+<text x="55" y="288" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#ffffff">02</text>
+<text x="124" y="269" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#102c43">Ustal przebieg</text>
+<text x="124" y="301" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="22" fill="#076759">Co dziś wymaga przerwy, a dawniej nie?</text>
+<rect x="26" y="333" width="748" height="89" rx="13" fill="#ffffff"/>
+<rect x="43" y="348" width="59" height="59" rx="12" fill="#102c43"/>
+<text x="55" y="387" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#ffffff">03</text>
+<text x="124" y="368" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#102c43">Zestaw dane</text>
+<text x="124" y="400" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="22" fill="#076759">Oddziel relację, obserwację i pomiar.</text>
+<rect x="26" y="432" width="748" height="89" rx="13" fill="#ffffff"/>
+<rect x="43" y="447" width="59" height="59" rx="12" fill="#102c43"/>
+<text x="55" y="486" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#ffffff">04</text>
+<text x="124" y="467" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#102c43">Sprawdź hipotezy</text>
+<text x="124" y="499" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="22" fill="#076759">Co jeszcze może wyjaśnić objaw?</text>
+<rect x="26" y="531" width="748" height="89" rx="13" fill="#ffffff"/>
+<rect x="43" y="546" width="59" height="59" rx="12" fill="#102c43"/>
+<text x="55" y="585" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#ffffff">05</text>
+<text x="124" y="566" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="25" fill="#102c43">Przekaż plan</text>
+<text x="124" y="598" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="22" fill="#076759">Problem, stan, niepewność i dalszy krok</text>
+<rect x="26" y="635" width="748" height="92" rx="12" fill="#ffe5cf"/>
+<text x="45" y="671" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="24" fill="#832e17">Pogorszenie na dowolnym etapie?</text>
+<text x="45" y="705" font-family="DejaVu Sans,sans-serif" font-weight="400" font-size="22" fill="#662517">Przerwij wywiad. Wezwij pomoc. Oceń ABCDE.</text>
+</svg>

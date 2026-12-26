@@ -10,6 +10,8 @@
 - Różnice między badaniem internistycznym a badaniami specjalistycznymi
 - Łączenie informacji o stanie poszczególnych układów
 
+[Teoria 1.1](modul-01/01-01/rozdzial.md) · [Praktyka](modul-01/01-01/praktyka.md) · [Karta prowadzącego](modul-01/01-01/prowadzacy.md) · [Multimedia i H5P](modul-01/01-01/media.md)
+
 ### 1.2. Historia i rozwój badań internistycznych
 
 - Ewolucja metod badania
