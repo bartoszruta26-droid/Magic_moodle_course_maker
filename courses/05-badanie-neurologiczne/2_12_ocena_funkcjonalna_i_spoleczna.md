@@ -1010,6 +1010,23 @@ Pacjent deklaruje pełną samodzielność w lekach i finansach. Córka informuje
 
 ---
 
+### Stacja 5 – porównywalność metryki WHODAS 2.0 i relacji o funkcjonowaniu
+
+[Podręcznik WHO dla WHODAS 2.0, s. 24 PDF](https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=24) opisuje odrębne wersje i formy narzędzia oraz okres odniesienia do poprzednich 30 dni. [WHO – WHODAS 2.0](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/who-disability-assessment-schedule) wyjaśnia różnice między prostym sumowaniem odpowiedzi i złożoną metodą punktacji. W ćwiczeniu nie reprodukujemy formularza i nie próbujemy samodzielnie przeliczać skali. Analizujemy fikcyjne metadane, bez rzeczywistych badań lub decyzji dotyczących sprawności.
+
+| Karta | Zapis modelowy | Właściwa kontrola |
+|---|---|---|
+| FS1 | Pierwszy rekord ma 12 pozycji, drugi 36; brak metody punktacji | Nie odejmować wyników bez ustalenia porównywalności wersji i metody. |
+| FS2 | Wpis z odpowiedzi osoby zastąpiono relacją opiekuna | Zachować pochodzenie odpowiedzi; nie scalać ich bez uzasadnienia. |
+| FS3 | Jeden opis dotyczy ostatniego dnia, drugi okresu 30 dni | Rozróżnić okres odniesienia, nie uznać zmiany za pomiar tego samego. |
+| FS4 | Powtórzono liczbę, lecz zmieniono algorytm punktacji | Wskaż metodę i ograniczenie porównania. |
+| FS5 | W formularzu brak odpowiedzi, ale ogólny rezultat wygląda kompletnie | Ustalić sposób postępowania z brakiem według właściwego dokumentu, nie imputować domyślnie. |
+| FS6 | Zmieniło się środowisko lub wsparcie osoby | Opisać zmianę warunków, nie utożsamiać jej z przebiegiem choroby. |
+
+Student przygotowuje cztery pola metryki: wersja, kto odpowiadał, okres odniesienia oraz sposób punktacji. Ustalony cel rehabilitacyjny i potrzeby osoby pozostają odrębnymi informacjami. Nie wywodzimy z ankiety samodzielnej kwalifikacji do świadczeń ani nie zmieniamy terapii. W rzeczywistej sytuacji nagłego pogorszenia potrzebna jest odpowiednia pilna pomoc niezależnie od formularza.
+
+[H5P — cztery pola metryki oceny funkcjonalnej](h5p/02_12_cztery_pola_metryki_funkcjonalnej.h5p): klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela powyżej. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Recenzja kliniczna pozostaje otwarta.
+
 ## 25. Najczęstsze błędy w ocenie funkcjonalnej
 
 1. Ocenianie wyłącznie siły mięśniowej zamiast rzeczywistego wykonania czynności.
@@ -1303,6 +1320,8 @@ Poniższe pozycje stanowią podstawę merytoryczną rozdziału. Przed wykorzysta
 14. Rzeczpospolita Polska. Ustawa z dnia 7 lipca 2023 r. o świadczeniu wspierającym. Dziennik Ustaw 2023 poz. 1429, tekst ujednolicony i informacje o statusie aktu w systemie ELI: https://eli.gov.pl/eli/DU/2023/1429/ogl
 15. Ministerstwo Rodziny, Pracy i Polityki Społecznej. Świadczenie wspierające – krok po kroku. Oficjalna informacja o procedurze: https://www.gov.pl/web/rodzina/swiadczenie-wspierajace--krok-po-kroku
 16. Australian Government, Department of Health, Disability and Ageing. National Aged Care Mandatory Quality Indicator Program Manual 4.0, Part A. 2026. Załącznik dotyczący Barthel Index i zasad oceny wykonania: https://www.health.gov.au/sites/default/files/2026-10/national-aged-care-quality-indicator-program-manual-part-a.pdf
+
+17. WHO. Measuring Health and Disability: Manual for WHO Disability Assessment Schedule 2.0. Geneva: WHO; 2010. https://iris.who.int/bitstream/handle/10665/43974/9789241547598_eng.pdf#page=24 [dostęp 26.12.2026].
 
 ### Zasady korzystania ze źródeł
 
