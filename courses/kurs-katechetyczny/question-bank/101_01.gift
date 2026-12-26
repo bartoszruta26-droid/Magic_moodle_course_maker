@@ -34,3 +34,39 @@
 =Odczytać rękopis jako świadectwo i osobno ustalić znaczenie nauczania.#Rozróżniamy źródła i zakresy wnioskowania.
 ~Na podstawie dekoracji ustalić wszystkie prawa wiernych.#Taki wniosek wykracza poza dane.
 }
+
+::KAT10101_07::Czy przybliżone datowanie rękopisu na lata 700–725 pozwala ustalić dokładny rok powstania? {
+=Nie, należy zachować przedział datowania.#Przybliżony zakres nie jest dokładną datą.
+~Tak, zawsze rok 700.#To jedna z granic.
+~Tak, rok 725 bez dodatkowych źródeł.#To również tylko granica.
+}
+
+::KAT10101_08::Czym różnią się Mszał Ciołka i łacińskie legendy świętych czeskich? {
+=Rodzajem i przeznaczeniem źródła mimo wspólnego języka.#Mszał i zbiór hagiograficzny to różne obiekty.
+~Są identycznymi księgami, skoro oba po łacinie.#Język nie wystarcza do klasyfikacji.
+~Oba są współcześnie wiążącym prawem.#Nie wynika z ich charakteru.
+}
+
+::KAT10101_09::Czy nazwa miejscowości w tytule katalogowym automatycznie wskazuje miejsce sporządzenia rękopisu? {
+=Nie, sprawdzamy proweniencję i odrębne ustalenia katalogowe.#Nazwa może mieć inną historię.
+~Tak, zawsze.#Nie można tego założyć.
+~Tak, jeśli tekst jest łaciński.#Język nie rozstrzyga pochodzenia.
+}
+
+::KAT10101_10::Co należy zrobić z opisem przepisów o przekładzie liturgicznym sprzed 2017 r.? {
+~Uznać za aktualny bez sprawdzania.#Normy mogą się zmieniać.
+=Sprawdzić późniejsze zmiany i właściwy zakres.#Magnum principium zmieniło kan. 838.
+~Odrzucić cały dokument jako bezwartościowy historycznie.#Może pozostać źródłem historii.
+}
+
+::KAT10101_11::Czy własny przekład edukacyjny może automatycznie zastąpić zatwierdzoną księgę liturgiczną? {
+~Tak, jeśli tłumacz zna łacinę.#Znajomość języka nie nadaje uprawnień.
+~Tak, jeśli zaakceptuje go grupa kursantów.#Grupa nie jest właściwą władzą.
+=Nie, należy odróżniać pracę edukacyjną od właściwych procedur.#Status materiału ma znaczenie.
+}
+
+::KAT10101_12::Czy odmienność kalendarza ambrozjańskiego od rzymskiego przesądza o mniejszej godności rytu? {
+=Nie, różnorodność należy rozpatrywać zgodnie z nauczaniem o równej godności uznanych rytów.#Kalendarze należy weryfikować w ich kontekście.
+~Tak, każda różnica oznacza gorszą tradycję.#Nie wynika to z nauczania.
+~Tak, jeśli opis jest po włosku.#Język nie rozstrzyga godności.
+}
