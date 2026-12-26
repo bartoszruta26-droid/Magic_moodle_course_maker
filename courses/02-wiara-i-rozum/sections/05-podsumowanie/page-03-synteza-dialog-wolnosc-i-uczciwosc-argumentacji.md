@@ -73,6 +73,88 @@ Kiedy strona podaje cytat z dokumentu teologicznego, sprawdzamy dokument, numer,
 
 Katechizm Kościoła Katolickiego (nr 2477–2478) omawia m.in. pochopne sądy i właściwą interpretację wypowiedzi innych. Zastosowanie tych wskazań w szkolnym seminarium oznacza dla naszego ćwiczenia, że zamiast twierdzić o czyjejś nieuczciwości na podstawie słabego argumentu, oceniamy konkretny argument i jego podstawę. Nie musimy uznawać rozumowania za poprawne. Ocena logiczna nie jest jednak ustaleniem moralnej winy autora.
 
+### 4.1. 🔄 Uczciwość po pomyłce: od sprostowania argumentu do naprawienia relacji
+
+Dialog nie kończy się wtedy, kiedy odkryjemy, że własna racja była błędna. Dopiero wtedy można się przekonać, czy rozmówcy traktują prawdę jako wspólny cel, czy jedynie jako środek do wygrania sporu. Warto rozróżnić cztery działania: sprostowanie konkretnego zdania, wycofanie wniosku, którego nie można już uzasadnić, przyznanie się do błędnego przypisania słów innej osobie oraz naprawienie skutków komunikatu. Nie są one zawsze tożsame. Pomyłka w przypisie może nie naruszać głównego argumentu; fałszywe przypisanie stanowiska rozmówcy może szkodzić jego reputacji nawet wtedy, gdy później pojawią się inne racje za naszym wnioskiem. Z kolei uczciwe zastrzeżenie, że nie wiemy jeszcze, czy informacja jest prawdziwa, nie jest tym samym co potwierdzenie jej fałszu.
+
+W [KKK 2487](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html) oficjalne nauczanie katolickie łączy naruszenie prawdy i sprawiedliwości z powinnością naprawienia krzywdy; sama okoliczność przebaczenia nie usuwa tej powinności. W sąsiednich numerach, m.in. 2477–2479, Katechizm rozróżnia formy naruszenia dobrego imienia bliźniego i zaznacza znaczenie uczciwej interpretacji wypowiedzi. Nie będziemy orzekać o moralnej winie fikcyjnych rozmówców na podstawie samego błędu redakcyjnego. Rozróżnienie między umyślną nieprawdą a niezamierzoną pomyłką ma znaczenie, lecz brak ustalonego zamiaru nie sprawia, że odbiorcy nie potrzebują poprawionego opisu. W [encyklice *Fratelli tutti*, nr 226–230](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) Franciszek wiąże dążenie do pojednania z prawdą, sprawiedliwością i miłosierdziem, nie z ukryciem doznanych krzywd. W naszym szkolnym przykładzie korzystamy z tej inspiracji moralnej, ale nie utożsamiamy hipotetycznej korekty w protokole z rozstrzyganiem konfliktów, o których mówi encyklika. Nie wymagamy przebaczenia, publicznej deklaracji ani powrotu do wcześniejszej relacji.
+
+Ważna analogia pochodzi z praktyki akademickiej. [COPE, *Retraction guidelines*, wersja 3, sierpień 2025](https://publicationethics.org/sites/default/files/2025-09/retraction-guidelines-cope.pdf) odróżnia sytuacje, gdy wiarygodność publikacji została poważnie podważona, od przypadków, w których ograniczoną nieścisłość można naprawić korektą. Wycofanie służy przede wszystkim ochronie wiarygodności literatury, a nie karaniu autora; oznaczenie powinno jednoznacznie odsyłać do publikacji i wyjaśniać jego podstawę. To zasady redakcyjne określonej organizacji, nie nauczanie Kościoła, prawo państwowe ani automatyczny regulamin naszego seminarium. Przywołujemy je jako analogię do rozróżnienia statusu wypowiedzi i osoby.
+
+| Warstwa | Pytanie kontrolne | Przykładowy błąd w reakcji |
+|---|---|---|
+| Treść | Co dokładnie stwierdzono nieprawidłowo? | Ogólne „mogło być inaczej” zamiast wskazania konkretnego sprostowania. |
+| Uzasadnienie | Który wniosek utracił podstawę? | Zmienienie przypisu przy pozostawieniu nieuzasadnionej konkluzji. |
+| Przypisanie | Komu przypisano twierdzenie, którego nie głosił? | Obrona własnej opinii zamiast wycofania cudzej rzekomej wypowiedzi. |
+| Skutek | Kto mógł otrzymać błędny komunikat i co wynika dla zapisu? | Cicha zmiana jednej wersji bez wskazania czytelnikom, która treść utraciła aktualność. |
+
+Model czterech warstw jest propozycją dydaktyczną. Nie przypisujemy go Katechizmowi ani COPE. Wszystkie poniższe przypadki są fikcyjne, bez korespondencji do rzeczywistych osób.
+
+![Cztery warstwy odpowiedzialnej korekty: treść, uzasadnienie, przypisanie, skutek](korekta-racja-przypisanie-skutek.svg)
+
+```mermaid
+flowchart TD
+ A["📝 Co było błędem?"] --> B["🔎 Co pozostaje uzasadnione?"]
+ B --> C["🤝 Czy przypisanie osobie było poprawne?"]
+ C --> D["📣 Do jakiego fikcyjnego audytorium dotarł zapis?"]
+ D --> E["✅ Sprostowanie z granicą i czytelnym statusem"]
+```
+
+Alternatywa tekstowa: najpierw ustal treść błędu, potem zakres utraconego uzasadnienia, sprawdź każde przypisanie cudzych słów i na końcu zaproponuj odpowiedni sposób korekty komunikatu. Nie musi to oznaczać całkowitej zmiany stanowiska teoretycznego. Gdy nie wiesz, kto przeczytał błędny tekst, nie twierdź, że wszyscy odbiorcy już znają sprostowanie.
+
+#### ✅ Rozwiązany przykład: karta R0 z seminarium
+
+W fikcyjnym „Domu Dialogu” protokolant pisze w raporcie wersji 1: „Celina uważa, że rozmowy o religii zawsze są niedopuszczalne. Z tego powodu należy wykreślić jej głos w przyszłym seminarium”. Raport udostępniono grupie czterech fikcyjnych czytelników A–D. Po ponownym odczycie autoryzowanej w grze karty okazuje się, że Celina odniosła się jedynie do braku informacji o przygotowaniu moderatora podczas jednego planowanego spotkania. Protokolant nie dysponuje informacją o żadnej szerszej deklaracji. Uczestnik A zdążył się powołać na pierwszą wersję w swoim papierowym komentarzu.
+
+**Rozwiązanie.** Priorytetem jest jawna korekta przypisania. W raporcie nie ma podstawy do przypisania Celinie zakazu wszelkich rozmów religijnych. Wniosek o wykreśleniu głosu oparty na tym przypisaniu należy wycofać jako nieuzasadniony na podanej podstawie. Sam prowadzący może nadal zastanawiać się nad organizacją spotkania, ale potrzebuje niezależnych racji. Nie należy za pomocą korekty rozstrzygać całej debaty o dopuszczalnych formach spotkań. 
+Przykładowe sprostowanie na papierze: „W raporcie v1 błędnie rozszerzyłem wypowiedź Celiny dotyczącą przygotowania moderatora konkretnego seminarium na stanowisko wobec wszystkich rozmów religijnych. Wycofuję to przypisanie oraz oparty na nim wniosek o wykluczeniu jej głosu. Wciąż nie rozstrzygnięto formatu seminarium. Korekta dotyczy raportu v1; wersja v2 zastępuje odpowiedni fragment. Czytelnik A otrzymał informację do swojego komentarza, pozostałe dostarczenia wymagają sprawdzenia.” 
+Treść przekazywana A–D nie powinna ujawniać dodatkowych informacji o Celinie ani bez potrzeby powtarzać krzywdzącego sformułowania. Oznaczenie wersji pozwala odróżnić poprawioną treść od wcześniejszej kopii. Uczestnicy mogą zachować odrębne światopoglądy i nie są zobowiązani do akceptacji przeprosin ani do wspólnego wystąpienia. W fikcyjnym modelu korekta nie jest dowodem, że każdy ją przeczytał.
+
+#### ✍️ Cztery nowe stacje praktyczne
+
+**Stacja R1 — pomyłka cząstkowa a wycofanie.** Na tablicy fikcyjnego seminarium widnieją dwie tezy: T1: „Porządek argumentów obejmuje trzy etapy”; T2: „Wszyscy obecni zaakceptowali końcową tezę”. Karta programu potwierdza T1; karta głosów nie zawiera informacji od dwóch uczestników. Kasia proponuje zniszczyć cały raport; Emil chce zmienić T2 na „większość się zgadza”. Zapisz: (a) status T1 i T2; (b) jedno zdanie, które należy wycofać; (c) zdanie zastępujące bez zmyślonego wyniku głosowania; (d) powód, dla którego nie trzeba automatycznie odrzucać T1. 
+**Klucz:** T1 pozostaje podparta kartą programu. T2 wykracza poza dane; nie znamy odpowiedzi dwóch osób ani nie mamy tu kompletnego licznika większości. Zastąpienie: „Odnotowano niepełny zapis odpowiedzi, nie potwierdzono zgody wszystkich.” Nie trzeba niszczyć całej pracy, bo błędny zakres T2 nie obala niezależnego źródła T1. Nie twierdzimy, że brak odpowiedzi jest odmową.
+
+**Stacja R2 — nowa racja nie odtwarza dawnego przypisania.** W szkicu M właściciel fikcyjnego domu kultury miał rzekomo powiedzieć: „Nie ma miejsca na osoby niewierzące”. Późniejsze odczytanie karty wykazało, że powiedział jedynie: „W sali zabraknie miejsc, jeśli zgłosi się więcej niż czterdzieści osób”. Niezależnie od tego organizator dowiaduje się, że sala rzeczywiście jest mała. (a) Rozdziel treść wypowiedzi od organizacyjnej okoliczności. (b) Zaproponuj sprostowanie. (c) Wskaż, czy można nadal rozważać limit miejsc na innej podstawie. (d) Wyjaśnij, dlaczego prawdziwość nowej racji nie pozwala zachować nieprawdziwego cytatu.
+**Klucz:** pierwotne przypisanie dotyczyło wykluczenia według światopoglądu, karta dotyczy pojemności. Należy wycofać rzekomy cytat oraz każde oparte wyłącznie na nim oskarżenie. Można nadal rozważać organizację miejsc, nie przypisując argumentu o religii tam, gdzie go nie było. Zastrzegamy, że to wyłącznie fikcyjny model, nie porada prawna ani potwierdzone zasady realnej instytucji. Nawet jeśli później ktoś poprze podobne praktyczne rozwiązanie z innej racji, nie odwróci to faktu niepoprawnego przypisania.
+
+**Stacja R3 — poprawiona wersja a odbiorcy.** Edycję v1 rozdano grupie X oraz pojedynczej fikcyjnej redaktorce Y. Edycja v2 poprawia tezę, lecz znajduje się wyłącznie w prywatnym katalogu autora. X ma wydruk v1, a Y przygotowała skrót. (a) Czy istnieje poprawiona treść? (b) Czy to znaczy, że każdy odbiorca zna poprawkę? (c) Przygotuj jednozdaniowy komunikat wskazujący konkretną wersję i zakres zmiany; (d) zapisz rozróżnienie pomiędzy zaplanowanym dotarciem korekty i potwierdzonym przeczytaniem. 
+**Klucz:** v2 istnieje, lecz nie wynika z tego dostęp X ani Y. Przykład: „W v1 zdanie o zgodzie wszystkich nie miało wystarczającej podstawy; v2 zastępuje je informacją o niepełnej dokumentacji, pozostałe niezależnie uzasadnione fragmenty pozostają.” Fikcyjna karta obiegu może oznaczać X i Y jako odbiorców do poinformowania, ale nie jako odbiorców, którzy już przeczytali korektę. Do rzeczywistych osób niczego nie wysyłamy.
+
+**Stacja R4 — pojednanie bez przymusu.** Wymyślona prowadząca przeprasza za mylny podpis pod referatem. Uczestniczka potwierdza przyjęcie poprawionej informacji, ale nie chce publicznie występować z prowadzącą. Inny uczestnik twierdzi, że skoro nastąpiła korekta, powinna nastąpić wspólna deklaracja i że wszyscy muszą przyjąć tę samą teorię prawdy. (a) Oddziel korektę od relacji. (b) Wskaż, czego nie wolno wnioskować z potwierdzenia treści. (c) Zapisz sposób respektowania decyzji uczestniczki. (d) Porównaj sytuację z moralną inspiracją KKK 2487 i *Fratelli tutti*, nie ustanawiając obowiązku emocjonalnego.
+**Klucz:** sprostowanie naprawia informację; decyzja o wspólnym wystąpieniu należy do uczestniczki i nie jest warunkiem poprawności korekty. Potwierdzenie treści nie jest deklaracją przebaczenia, wspólnoty poglądów ani zgody na wykorzystanie wizerunku. Fikcyjny program może przedstawić poprawiony podpis bez dodatkowej deklaracji uczestniczki. Zasada naprawy nie daje prawa żądania konkretnej reakcji od osoby, której dotyczył błędny zapis. To wyraz moralnego rozumowania w ćwiczeniu, nie orzeczenie o jej sumieniu.
+
+#### Rubryka samodzielności do stacji R1–R4
+
+| Umiejętność | Samodzielnie | Wróć do przykładu |
+|---|---|---|
+| Treść i racja | oddzielam części, wskazuję utraconą podstawę | jeśli wycofuję lub zachowuję wszystko bez uzasadnienia: R1 |
+| Atrybucja | cofam konkretne nieuprawnione przypisanie | jeśli bronię cytatu inną racją: R2 |
+| Odbiorcy i wersja | odróżniam zapis, dostarczenie i lekturę | jeśli cicha aktualizacja oznacza dla mnie powiadomienie wszystkich: R3 |
+| Wolność osoby | nie wymagam przebaczenia lub publicznej zgody | jeśli mylę korektę z obowiązkową deklaracją: R4 |
+
+Rubryka nie zastępuje wcześniejszej rubryki kursowej; służy dodatkowej pracy własnej, nie stanowi oceny religijności.
+
+#### 🖥️ NIEOPERACYJNA SPECYFIKACJA interaktywnej prezentacji H5P
+
+Nie potwierdzono zgodnego lokalnego bogatego typu H5P dla tej sekcji. Projekt nie jest pakietem ani działającym renderem. Autorski SVG powyżej umożliwia statyczną pracę już teraz. [Oryginalny GIF czterech warstw](korekta-racja-przypisanie-skutek.gif) kolejno odsłania cztery karty A–D w czterech kadrach po 1,8 sekundy, jednokrotnie, bez dźwięku; został zweryfikowany statycznie. Wersja tekstowa i SVG są pełnowartościowe bez animacji. Proponowany układ pięciu ekranów z odsłanianiem warstw, bez dźwięku i bez konieczności automatycznego odtwarzania:
+
+1. **Treść:** karta R0, wybierz fragment wymagający korekty. Feedback wskazuje zbyt szerokie przypisanie, nie samą niezgodę. 
+2. **Uzasadnienie:** R1, decyzja o zachowaniu T1/wycofaniu T2. Przy wyborze zniszczenia wszystkiego pokaż niezależność racji dla T1; przy pozostawieniu T2 pokaż brak danych.
+3. **Przypisanie:** R2, wybór poprawnego cytatu i oddzielnej racji organizacyjnej. Feedback przypomina, że prawdziwa późniejsza przesłanka nie uzasadnia fałszywej atrybucji.
+4. **Skutek:** R3, wybór oznaczenia wersji i statusu czytelnika. Feedback wyjaśnia różnicę między przygotowaniem poprawki a jej przeczytaniem.
+5. **Synteza:** R4, redakcja dobrowolnego rozwiązania. Feedback pozytywny dla korekty bez przymusu, negatywny dla mylenia naprawy z wymaganiem deklaracji.
+
+Dla każdego ekranu przewidziano przyciski dalej/wstecz, widoczne etykiety, tekstowy wariant wszystkich opcji i feedbacku, obsługę bez przeciągania oraz statyczną alternatywę z kartami. Znaczenie nie zależy od koloru. To wymagania przyszłej realizacji, nie potwierdzenie technicznej dostępności. Nie twierdzimy, że jakiekolwiek animacje lub interakcje H5P są obecnie uruchomione. 
+
+#### 🌍 Materiały dodatkowe do §4.1
+
+- [COPE: Post-publication corrections](https://www.youtube.com/watch?v=L0W2LOnhxxw), panel Committee on Publication Ethics, 24.10.2023, EN; uczestnicy panelu m.in. z Australii, publiczny opis o problemach po publikacji.
+- [COPE: Trends and issues in publication ethics, Daniel Kulp](https://www.youtube.com/watch?v=FanmbGolXj8), 04.10.2021, EN, wystąpienie dla seminarium Chinese Academy of Sciences; analogia do etyki publikacji, nie nauczanie religijne.
+- [Fratelli tutti 7: diálogo y amistad social](https://www.youtube.com/watch?v=669qA7vHxnA), José Antonio Cinco Panes, 09.06.2021, ES; autorski komentarz edukacyjny o dialogu i prawdzie, nie oficjalny wykład Magisterium. Porównaj go z encykliką, nie podstawiaj pod źródło.
+
+Sprawdzono publiczne metadane odsyłaczy, nie oglądano nagrań ani nie potwierdzono licencji do ich reprodukcji. Są to linki fakultatywne. Źródła doktrynalne i zasady COPE przytoczono w parafrazie; infografika i wszystkie scenariusze są autorskie.
+
 ## 5. 🗺️ Diagram procesu dialogu
 
 ```mermaid
