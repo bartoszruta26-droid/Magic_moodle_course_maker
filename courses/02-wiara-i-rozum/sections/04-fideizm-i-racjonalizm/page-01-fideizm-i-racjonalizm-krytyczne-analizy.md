@@ -131,3 +131,114 @@ Pytania do samokontroli: Czy uznanie tajemnicy jest zawsze fideizmem? Nie, o fid
 4. Międzynarodowa Komisja Teologiczna. Theology Today: Perspectives, Principles and Criteria. 2011, nr 33–35. https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20111129_teologia-oggi_en.html
 
 Dostęp do źródeł 23.12.2026. Materiał do niezależnej recenzji filozoficznej i teologicznej oraz próbnego importu Moodle. Nie dodano materiałów audiowizualnych bez możliwości ich weryfikacji.
+
+
+## 7. 📚 Søren Kierkegaard: treść przekonania i sposób, w jaki człowiek się do niej odnosi
+
+### 7.1. Kontekst źródłowy
+
+Na początku tego rozdziału odróżniliśmy odrzucenie rozumowej refleksji od uznania granic poznania. Kierkegaard pozwala postawić dalsze pytanie: czy nawet rozbudowane poznanie treści przekonania wystarcza do wyjaśnienia, jak człowiek odnosi się do niej w swoim życiu? To inny problem niż obliczanie korzyści wyboru u Pascala, relacja norm moralnych i postulatów u Kanta, czy wielość konkretnych racji u Newmana. Nie będziemy rozstrzygać całej filozofii duńskiego autora; przedmiotem lekcji jest jedno rozróżnienie.
+
+W dziele *Afsluttende uvidenskabelig Efterskrift til de philosophiske Smuler* (1846), znanym w przekładach jako *Concluding Unscientific Postscript*, Kierkegaard posłużył się fikcyjnym autorem Johannesem Climacusem. Katalog naukowej edycji *Søren Kierkegaards Skrifter* Uniwersytetu Kopenhaskiego lokalizuje ten utwór w tomie 7. Pseudonim jest istotny: wypowiedzi Climacusa należy rozpatrywać w ramach formy literacko-filozoficznej dzieła. Nie są one po prostu protokołem osobistych poglądów historycznego autora, jeszcze mniej zaś dokumentem nauczania Kościoła katolickiego.
+
+Centralne rozróżnienie w drugiej części dzieła dotyczy obiektywnego przedmiotu dociekania i sposobu egzystencjalnego odnoszenia się jednostki do tego przedmiotu. W refleksji nad chrześcijaństwem Climacus pyta nie tylko, jak można badać prawdziwość twierdzeń o religii, lecz także jak istniejący człowiek odnosi się do tego, co uznaje. Używa pojęć niepewności obiektywnej i wewnętrznego zaangażowania. W lekcji korzystamy z własnej parafrazy tego problemu; nie odtwarzamy chronionych przekładów.
+
+Nie wolno skracać tej intuicji do zdania „każda rzecz staje się prawdziwa, jeśli ktoś w nią mocno wierzy”. Taki wniosek miesza treść twierdzenia, podstawę jego uznania i sposób osobistego odnoszenia się do niego. Nawet dynamiczna, głęboka relacja człowieka z określoną treścią nie jest sama dowodem każdej związanej z nią tezy historycznej. Z drugiej strony poprawny opis pojęcia nie jest automatycznie świadectwem osobistego zaangażowania. W debacie akademickiej warto odróżnić te dwa pytania oraz zbadać, czy i w jaki sposób są ze sobą powiązane.
+
+**Stanowisko katolickie** należy ustalać z odrębnych źródeł. KKK 153–159 opisuje wiarę jako dar i akt ludzki, wskazuje miejsce rozumu oraz dążenie wiary do głębszego zrozumienia. *Fides et ratio* uznaje znaczenie rozumu w teologii i przestrzega przed sprowadzaniem prawdy do indywidualnych odczuć. W tradycji katolickiej pewność wiary związana jest z prawdomównością objawiającego Boga; nie należy jej bez dalszej argumentacji utożsamiać z kategorią obiektywnej niepewności u pseudonimowego autora. Możemy zestawić pytania o osobiste zaangażowanie, nie przypisując Kierkegaardowi katolickiej doktryny ani nie przepisując jego stanowiska jako obowiązującej reguły wiary.
+
+### 7.2. Trzy osie analizy
+
+| Oś | Przedmiot pytania | Typ możliwego uzasadnienia |
+|---|---|---|
+| T – treść | Co dokładnie zostało stwierdzone? | Definicje, krytyka źródeł, analiza logiczna |
+| R – racje | Dlaczego uznaje się daną treść? | Argumenty, świadectwa, źródła odpowiedniego rodzaju |
+| O – odniesienie | Jak człowiek odnosi się do treści w swoim życiu? | Refleksja egzystencjalna, opis zaangażowania, granice wiedzy o osobie |
+
+Jest to autorski model dydaktyczny, nie dokładny schemat słownictwa Climacusa. Umożliwia odróżnienie dwóch błędów: od uznania argumentu do nieuprawnionego orzeczenia o zaangażowaniu rozmówcy oraz od intensywności zaangażowania do deklaracji prawdziwości każdego twierdzenia. Oś O dotyczy rozumienia problemu w fikcyjnych scenariuszach; uczestnik nie ujawnia swojej religijności, nie ocenia sumienia innych i nie przypisuje osobom motywów.
+
+### 7.3. Rozwiązany przykład – seminarium o świadectwie
+
+Trzej fikcyjni studenci analizują tezę T: „W archiwum istnieje określony rękopis”. Pierwszy potrafi wskazać katalog, datę i autora opisu. Drugi deklaruje, że lektura dzieła odmieniła jego sposób rozumienia własnych obowiązków, lecz nie potrafi wskazać katalogu konkretnego rękopisu. Trzeci twierdzi, że skoro potrafi powtórzyć wszystkie definicje, musi być bardziej zaangażowany niż pozostali. Prowadzący nie zna życia ani przekonań tych fikcyjnych osób poza tym, co zapisano w scenariuszu.
+
+| Student | Opis w scenariuszu | Wniosek uzasadniony | Wniosek poza zakresem |
+|---|---|---|---|
+| A | Udokumentował źródło twierdzenia | Możemy sprawdzić podaną rację | Że określa to jego życie duchowe |
+| B | Zadeklarował osobiste znaczenie lektury | W scenariuszu zgłoszono odniesienie osobiste | Że rękopis na pewno istnieje |
+| C | Podał poprawne definicje | Wykazał znajomość treści | Że znamy jego zaangażowanie lepiej niż innych |
+
+W tej sytuacji oba pytania są uprawnione: czy rękopis istnieje i jakie znaczenie ma lektura dla osoby. Nie należy przeciwstawiać ich tak, jakby jedno czyniło drugie zbędnym. Jednocześnie nie da się zastąpić badania katalogu deklaracją osobistej pewności. Tak samo katalog nie pozwala obliczyć stopnia zaangażowania A. 
+
+Przypuśćmy, że pojawił się nowy opis archiwalny, ujawniający błędną datę podaną przez A. A koryguje datę. Czy ten fakt potwierdza, że jego odniesienie egzystencjalne jest mniejsze? Nie: informuje o zmianie twierdzenia historycznego. Wniosek o stanie duchowym A wymagałby zupełnie innego uzasadnienia, którego w scenariuszu nie podano. W ćwiczeniu nie jest potrzebny taki wniosek. Można natomiast pochwalić rzetelność poprawienia daty.
+
+W kolejnym wariancie B otrzymuje wiarygodny katalog potwierdzający istnienie rękopisu. Czy od tego momentu samo przekonanie o istnieniu dokumentu automatycznie nabiera osobistego znaczenia dla każdego czytelnika? Nie. Informacja źródłowa może zmienić podstawę przyjęcia twierdzenia, ale nie nakazuje określonej postawy egzystencjalnej.
+
+```mermaid
+flowchart TD
+ A[Twierdzenie w dyskusji] --> B[T: treść]
+ A --> C[R: podane racje]
+ A --> D[O: opisane odniesienie osobiste]
+ B --> E[Analiza znaczenia]
+ C --> F[Ocena źródeł i argumentów]
+ D --> G[Zachowaj granice wiedzy o osobie]
+ E --> H[Wniosek z określonym zakresem]
+ F --> H
+ G --> H
+```
+
+**Rycina 1.** Autorski schemat dydaktyczny, nie reprodukcja obrazu ani systemu Kierkegaarda. Alternatywa: analiza dyskusji obejmuje treść, przedstawione racje i opisane odniesienie osobiste. Każda oś ma inny zakres, a wniosek powinien wskazywać, na jakiej podstawie go sformułowano.
+
+### 7.4. Laboratorium interpretacji: podejrzenie fideizmu i podejrzenie racjonalizmu
+
+Autor fikcyjnego eseju pisze: „Kierkegaard uczy, że najważniejsze jest subiektywne zaangażowanie. Zatem wszelka krytyka zdania religijnego jest niemożliwa”. Uczestnik ma znaleźć nieuprawnione przejście. Przesłanka dotyczy sposobu egzystencjalnego odnoszenia się do treści, a wniosek znosi możliwość krytycznej analizy wszystkich twierdzeń religijnych. Brakuje przesłanki wyjaśniającej ten związek. Można wyrazić intuicję filozoficzną ostrożniej: nie każdy problem wiary wyczerpuje analiza jej treści; nadal jednak istnieje pytanie o treść, racje i relację między porządkami poznania.
+
+Drugi autor pisze: „Ponieważ treść twierdzenia da się poprawnie zdefiniować, całkowicie wyjaśniono już problem wiary”. Tym razem przejście biegnie od sformułowania pojęcia do pełności rozumienia egzystencjalnego. W definicji nie ma automatycznie odpowiedzi na pytanie o to, jak człowiek żyje w odniesieniu do danej treści. Nie oznacza to odrzucenia definicji; jej precyzja pozostaje cenna.
+
+**Praca własna:** rozpisz dwa powyższe argumenty. W każdym podaj przesłankę, wniosek i brakujące uzasadnienie. Następnie zaproponuj zdanie zachowujące rzeczywistą intuicję autora i niewykraczające poza dane. Wskaż, czy do dalszego rozwinięcia potrzebne jest źródło historyczne, filozoficzna analiza, czy odrębny dokument kościelny. Nie wymagamy deklaracji osobistej wiary.
+
+**Klucz:** pierwszy argument wymaga wykazania, dlaczego znaczenie zaangażowania miałoby wyłączyć możliwość krytyki. Drugi wymaga uzasadnienia utożsamienia definicji z pełnym wyjaśnieniem wiary. Poprawione zdania: „Analiza twierdzenia nie zastępuje pytania o odniesienie egzystencjalne” oraz „Precyzyjna definicja jest ważnym, lecz niekoniecznie jedynym elementem refleksji o wierze”. Jeśli uczestnik formułuje tezę o oficjalnym nauczaniu katolickim, należy odrębnie sprawdzić odpowiedni dokument, zamiast powoływać się na pseudonimowy tekst filozoficzny.
+
+### 7.5. 🧩 Praca własna i rubryka
+
+1. Fikcyjny recenzent zamienił podpis Johannes Climacus na „oficjalne nauczanie Kościoła”. Wskaż dwa odrębne błędy.
+2. Przygotuj na temat innego fikcyjnego argumentu kartę T/R/O. W polu O zapisz tylko to, co zostało jawnie powiedziane.
+3. Wyjaśnij różnicę między brakiem pełnej pewności historycznej i wykazaną sprzecznością dwóch zdań.
+4. Napisz refleksję 120–180 słów, w której uznasz znaczenie precyzji argumentu i odniesienia osobistego, bez przypisywania autorom poglądów, których nie wyrazili.
+
+Klucz: w pierwszym zadaniu przekręcono funkcję pseudonimu i rangę źródła. W drugim należy bronić odrębności treści, racji i odniesienia; informacji o O nie uzupełniamy domysłami. W trzecim niepewność dotyczy braku rozstrzygnięcia, sprzeczność wymaga dwóch treści logicznie niemożliwych do wspólnego uznania przy tych samych warunkach i znaczeniach. W czwartym liczy się uczciwe zdefiniowanie granic. 
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Autorstwo | Pseudonim i autor historyczny odróżnieni | Nieprecyzyjne oznaczenie | Fałszywa atrybucja |
+| Ranga | Filozofia osobno od doktryny | Częściowe rozróżnienie | Fałszywe orzeczenie doktrynalne |
+| Treść i racje | Odrębnie i poprawnie | Jedna niejasność | Zastępowanie racji deklaracją |
+| Odniesienie osobiste | Bez domysłów | Nieprecyzyjny opis | Ocena sumienia |
+| Kontrargument | Uczciwy i trafny | Częściowy | Karykatura stanowiska |
+| Wniosek | Zachowuje zakres | Jeden brak | Wniosek nieuprawniony |
+
+### 7.6. H5P – specyfikacja Single Choice Set (nieoperacyjna)
+
+W sekcji 03 istnieje odrębny plik .h5p, ale nie jest wzorcem zweryfikowanym dla sekcji 04 i typu Single Choice Set. W tym przebiegu nie potwierdzono pakietu i zgodnych zależności H5P dla tej sekcji. Nie zweryfikowano manifestu w docelowej instalacji Moodle. Poniższe oryginalne pytania są kompletną specyfikacją do przygotowania w sprawdzonym edytorze oraz wersją papierową, nie plikiem .h5p.
+
+| Pytanie | Trzy opcje | Klucz i informacja zwrotna |
+|---|---|---|
+| Kim jest Johannes Climacus w dziele z 1846 r.? | Autorem pseudonimowym; organem kościelnym; nazwą metody pomiarowej | Autorem pseudonimowym. Forma dzieła jest istotna dla interpretacji. |
+| Co opisuje oś R? | Racje; osobistą godność; stopień wiary | Racje. Nie ocenia osoby. |
+| Czy silne zaangażowanie dowodzi prawdziwości każdej tezy historycznej? | Nie; tak; zawsze u filozofa | Nie. Potrzebne jest właściwe uzasadnienie. |
+| Czy znajomość definicji automatycznie dowodzi zaangażowania? | Nie; tak; zależy wyłącznie od liczby definicji | Nie. Są to osobne pytania. |
+| Jak rozpoznać oficjalne stanowisko katolickie? | Sprawdzić właściwy dokument; przypisać mu każdą tezę filozofa; uznać komentarz za decyzję | Sprawdzić dokument. Filozoficzny komentarz ma odrębną rangę. |
+
+Instrukcja otwierająca: „Wybierz po jednej odpowiedzi. Każda informacja zwrotna objaśnia zakres pojęcia. Nie deklarujesz własnych przekonań”. Jeden punkt za odpowiedź poprawną, zero za pozostałe. Podsumowanie zachęca do powtórzenia kart T/R/O. Plan sprawdzenia przed użyciem: zweryfikować typ i wersję biblioteki, manifest i zależności; przejść pięć poprawnych i dziesięć błędnych wyborów, sprawdzić nawigację klawiaturą i czytnikiem oraz pełną wersję tekstową; wykonać kontrolowany eksport i import wyłącznie w uprawnionym środowisku testowym. Nie zmieniono formalnego systemu oceniania ani Moodle.
+
+### 7.7. 🌍 Źródła i multimedia
+
+- [Søren Kierkegaards Skrifter](https://teol.ku.dk/skc/sks/), Uniwersytet Kopenhaski, DK – katalog edycji, tom 7, Johannes Climacus, 1846. Link, bez kopiowania chronionego aparatu krytycznego.
+- [Concluding Unscientific Postscript, materiał źródłowy](https://web.stanford.edu/~jsabol/existentialism/materials/kierkegaard-postscript.pdf), EN, udostępniony na stronie kursowej Stanford. Współczesny przekład wykorzystujemy jedynie jako odsyłacz do lektury; nie kopiujemy jego tekstu.
+- [Fideism](https://plato.stanford.edu/entries/fideism/), Stanford Encyclopedia of Philosophy, EN – komentarz filozoficzny, nie dokument kościelny.
+- [KKK 153–159](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html) – oficjalne nauczanie katolickie.
+- Zintegrowana Platforma Edukacyjna, Polska, PL, [Søren Kierkegaard: filozofia egzystencji, pojęcie lęku – film edukacyjny](https://zpe.gov.pl/a/film-edukacyjny/DRK599nsH), data i osoba prowadząca nieustalone w metadanych. Pytanie: jaki typ problemu opisuje materiał?
+- ZPE, Polska, PL, [Søren Kierkegaard: postać filozofa, problemy i wyzwania – film edukacyjny](https://zpe.gov.pl/a/film-edukacyjny/DWYaMCOXk), data i osoba prowadząca nieustalone; zwróć uwagę na odróżnienie biografii i myśli.
+- ZPE, Polska, PL, [Filozofia po Heglu: Søren Kierkegaard](https://zpe.gov.pl/a/film/DoO4ueaqo), data i autor nagrania nieustalone; porównaj kontekst historyczny.
+- Uniwersytet Kopenhaski, Jon Stewart, [Søren Kierkegaard – Subjectivity, Irony and the Crisis of Modernity](https://www.coursera.org/learn/kierkegaard), EN, data nieustalona; publiczny opis kursu multimedialnego, pełny dostęp może wymagać konta lub opłaty. Nie jest wymagany do wykonania ćwiczeń.
+
+Cztery odsyłacze multimedialne sprawdzono na poziomie opisów 26.12.2026. Nagrania nie były odtwarzane, nie ustalono licencji pozwalającej na kopiowanie. Nie kopiowano materiałów graficznych ani dźwiękowych. Nie potwierdzono odpowiednich filmów CZ/SK/RU/ZH/JA; zamiast zastępować je przypadkowymi materiałami, pozostawiono do kolejnej kwerendy. Niezależna recenzja filozoficzna i teologiczna pozostaje wymagana.
