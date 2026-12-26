@@ -105,6 +105,37 @@ Jedna osoba przekazuje, druga odgrywa odbiorcę, trzecia notuje. W każdej prób
 
 Po ćwiczeniu prowadzący pyta, które dane były zbędne na etapie pierwszego alarmu. W kartach używaj tylko fikcyjnych identyfikatorów; do ćwiczenia nie zbieraj wypisów, danych o rodzinie ani zdjęć urządzeń osób prawdziwych. Miarą sukcesu jest bezpieczny, odtwarzalny przekaz, nie liczba omówionych rozpoznań. [Karta ćwiczeń CSV](materialy/7_8_karta_przekazu.csv) zawiera nowe sceny D–F; równoważny opis w tabeli jest dostępny bez arkusza.
 
+## 8. Pracownia danych pomiarowych i okresu po zabiegu
+
+Celem pracowni jest nauczenie się, kiedy wynik rzeczywiście odpowiada na pytanie o stan osoby, a kiedy opisuje inny moment, inną metodę lub nieznane warunki pomiaru. Pracujemy na przygotowanych wydrukach, bez urządzeń założonych uczestnikom i bez wywoływania objawów. Wytyczna japońskiego towarzystwa [3,10] opisuje zarówno ciężkie powikłania krążeniowe związane z PPGL, jak i możliwość zaburzeń glikemii oraz ciśnienia po usunięciu guza. Wniosek praktyczny: wiadomość o operacji nie jest automatycznym potwierdzeniem, że każde późniejsze pogorszenie zakończyło się albo że ma jedną znaną przyczynę.
+
+### 8.1. Stacja pierwsza: odczyt glukozy bez gubienia metody
+
+Na fikcyjnych wydrukach znajdują się pomiary glukozy z różnych urządzeń. Glukometr oznacza glukozę we krwi kapilarnej (rezultat urządzenia może być kalibrowany względem osocza); CGM szacuje glukozę w płynie śródmiąższowym. Oznaczenie laboratoryjne glukozy w osoczu ma własne warunki pobrania i analizy. Nie zamieniaj tych trzech nazw w jedną bez dopisku. Aktualne standardy ADA na rok 2027, opracowane dla leczenia cukrzycy, omawiają rozbieżności wskazań urządzeń z objawami oraz możliwość błędów w obu kierunkach [11]. Tu korzystamy z opisanych ograniczeń metody, nie przenosimy zaleceń leczenia cukrzycy na rozpoznawanie hormonalnie czynnego guza.
+
+| Karta | Dane z materiału szkolnego | Co ma znaleźć się w przekazie |
+|---|---|---|
+| G1 | Czujnik pokazał 90 mg/dL o 10:00; świadek zgłasza nagłe pogorszenie kontaktu o 10:05. | Wynik dotyczy wcześniejszego momentu; nowy stan przekazać pilnie. Nie wykluczać nieprawidłowości glikemii ani innych przyczyn. |
+| G2 | O 11:12 wyświetlono 3,0 mmol/L na glukometrze; o 11:11 CGM pokazywał 5,0 mmol/L. | Zachować obie wartości z metodą, jednostką i czasem; zgłosić rozbieżność. Nie wyliczać średniej jako zastępczego wyniku. |
+| G3 | Wypis z poprzedniego tygodnia zawiera glukozę laboratoryjną 4,8 mmol/L, dziś wystąpił nowy objaw. | Oznaczyć pomiar jako historyczny. Nie przedstawiać go jako wyniku dzisiejszego badania. |
+| G4 | Ekran pokazuje komunikat błędu zamiast wartości. | Zapisać brak miarodajnego pomiaru, nie liczbę zero. Przy zagrożeniu nie czekać na naprawę urządzenia. |
+
+**Próba rachunkowa.** Wyłącznie dla przeliczania zapisanych jednostek glukozy przyjmij przybliżony współczynnik 18 mg/dL na jeden mmol/L. Wynik G2 z glukometru to około 54 mg/dL, a wskazanie CGM to około 90 mg/dL. Różnica wynosi 36 mg/dL, czyli około 2,0 mmol/L. Obliczenie nie ustala rzeczywistego stężenia glukozy: pomiary mają różne metody i chwile odczytu. W osobnej parze wydruków 108 mg/dL odpowiada w przybliżeniu 6,0 mmol/L; jeżeli drugi wydruk ma 6,0 bez jednostki, nie wolno uznać zgodności na podstawie samego rachunku. W historii G3 4,8 mmol/L to około 86 mg/dL; przeliczenie nie przenosi daty wyniku na dziś. Sprawdzaj kierunek przeliczenia oraz zachowanie jednostki po zaokrągleniu. Nie używaj tych przykładów do ustalania dawki, wykonywania prób głodowych lub decyzji o przyjmowaniu posiłku w stanie zaburzonej świadomości.
+
+### 8.2. Stacja druga: po interwencji, ale z nowym sygnałem zagrożenia
+
+Prowadzący wydaje trzy fikcyjne karty wypisu. Uczestnik ma 90 sekund dydaktycznych na ułożenie przekazu, po czym otrzymuje niepełną informację uzupełniającą. Limit czasu dotyczy wyłącznie symulacji; w rzeczywistym zagrożeniu nie jest regułą oczekiwania.
+
+- **P1.** W karcie odnotowano usunięcie guza i późniejszą kontrolę; nowym faktem jest omdlenie w miejscu publicznym. Przekaz zaczyna się od bieżącego zdarzenia. Wzorcowy dopisek: „Wcześniejszy zabieg według wypisu; brak podstawy do przypisania omdlenia konkretnej przyczynie”. Nie używamy rozpoznania z wypisu do uspokojenia odbiorcy.
+- **P2.** W fikcyjnym oddziale zgłoszono osłabienie po operacji; w przekazanej kopii karty nie ma aktualnego pomiaru ciśnienia. Powiedz, co wiadomo o stanie i czego nie ustalono. Jeżeli obserwator dołoży kartę pogorszenia kontaktu, priorytet zmienia się niezależnie od kompletności opisu. Nie zapisuj „ciśnienie prawidłowe”, bo nie ma tej rubryki.
+- **P3.** Wczesny opis dopuszczał kilka przyczyn, późniejszy wydruk zawiera kod rozpoznania bez pełnego uzasadnienia. Wymień, co znajduje się w dokumentacji, nie przekształcając kodu w dowód mechanizmu. Właściwy zespół ocenia późniejsze badania i podejmuje decyzje kliniczne.
+
+### 8.3. Stacja trzecia: odbiorca sprawdza jednostkę, nie zastępuje konsultanta
+
+W parach jedna osoba otrzymuje G2, druga zapisuje komunikat. Nadawca celowo nie pomija żadnego źródła. Odbiorca odczytuje z notatki liczbę, jednostkę, metodę oraz czas; jeśli pomyli mmol/L z mg/dL, nadawca koryguje zapis, nie zmieniając obserwacji. Trzeci uczestnik otrzymuje P1 i ustala, czy w pierwszym zdaniu pojawił się bieżący stan. Każde z pięciu kryteriów ma osobny punkt: aktualność informacji, zgodność jednostki, rozróżnienie metody, wskazanie niewiadomej, priorytet bezpieczeństwa. Brak pilnego przekazania w sytuacji alarmowej jest błędem krytycznym niezależnie od punktacji.
+
+**Praca z materiałem źródłowym:** porównaj oficjalną [wersję japońskojęzyczną wytycznej PPGL](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/ja) [10] z wersją angielską. Zaznacz różnicę między powikłaniami w okresie okołooperacyjnym a dowodem, że dany mechanizm wystąpił u fikcyjnej osoby. Znajdź w [standardzie ADA dotyczącym urządzeń](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in) [11] część o dokładności pomiaru; do karty dodaj własnymi słowami jedną przyczynę możliwej rozbieżności. Są to odsyłacze do wydawców, bez kopiowania grafik lub filmów. Uczestnik nie ćwiczy pomiarów na osobach, nie prowadzi leczenia i nie wyciąga wniosków o guzie na podstawie tych kart.
+
 ## Materiały audiowizualne i źródła internetowe
 
 [Endocrine Society, Genes and Surveillance for Patients and Family With Familial Pheochromocytoma and Paraganglioma Syndromes](https://media.endocrine.org/Video/Genes_and_Surveillance_for_Patients_and_Family_With_Familial_Pheochromocytoma_and_Paraganglioma_Syndromes/3F700304-3E56-41BC-A163-BE01D8068C8F): strona wydawcy zweryfikowana 4.12.2026, nagranie specjalistyczne dotyczące dziedzicznych zespołów i nadzoru, EN według tytułu. Odtwarzanie, napisy, ewentualne wymagania dostępu i zasady ponownego użycia niepotwierdzone. Nie używamy materiału do decyzji ratunkowych. **Zadanie dostępne bez wideo:** w oparciu o kliniczne źródła [2,3] i §3 oddziel na karcie A informacje istotne do przekazu teraz od informacji o hospitalizacji, rodzinie lub genetyce do uzupełnienia w opiece dalszej.
@@ -123,6 +154,9 @@ Po ćwiczeniu prowadzący pyta, które dane były zbędne na etapie pierwszego a
 7. Agency for Healthcare Research and Quality. TeamSTEPPS: Tool: SBAR [Internet; cyt. 4 gru 2026]. [Opis narzędzia AHRQ](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html).
 8. Agency for Healthcare Research and Quality. TeamSTEPPS: Tool: Check-Back (or Repeat-Back) [Internet; cyt. 4 gru 2026]. [Opis i przykłady AHRQ](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html).
 9. Pacjent.gov.pl. Pogotowie i numer alarmowy [Internet; cyt. 4 gru 2026]. [Co przekazać dyspozytorowi](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
+
+10. Japan Endocrine Society. Clinical Practice Guideline for the Diagnosis and Management of Pheochromocytoma and Paraganglioma 2025. Endocr J. 2026;73(1). doi:10.1507/endocrj.EJ25-0165. [Pełna wersja EN](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/en), [JA](https://www.jstage.jst.go.jp/article/endocrj/73/1/73_EJ25-0165/_html/-char/ja); odczyt 26 gru 2026. Część I-4, powikłania okołooperacyjne.
+11. American Diabetes Association Professional Practice Committee. 7. Diabetes Technology: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). doi:10.2337/dc27-S007. [Część Device Accuracy](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in); odczyt 26 gru 2026. Zakres: pomiar glukozy w opiece diabetologicznej, nie diagnostyka insulinoma.
 
 **Stan:** rozdział roboczy. Niezależna recenzja kliniczna, lokalna redakcja dydaktyczna i próba importu do Moodle pozostają otwarte.
 

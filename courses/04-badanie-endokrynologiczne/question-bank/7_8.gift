@@ -69,3 +69,27 @@
 ~Początek równa się średniej z dwóch relacji#Średnia nie jest nową obserwacją kliniczną.
 =Zapisuje się oba źródła, moment uzyskania i nieustalony początek#Chronologia i poziom pewności zostają zachowane.
 }
+
+::ENDO_07_08_13 Metoda i czas::CGM wskazał 90 mg/dL pięć minut przed nowym pogorszeniem kontaktu. Co jest właściwe? {
+=Pilnie przekazać bieżącą zmianę oraz oznaczyć wcześniejszy wynik i metodę#Wcześniejszy odczyt nie rozstrzyga stanu ani przyczyny pięć minut później.
+~Wykluczyć wszystkie przyczyny związane z glukozą#Wynik urządzenia nie ustala obecnego stanu.
+~Czekać na test hormonalny#Nie opóźnia się pilnego przekazu.
+}
+
+::ENDO_07_08_14 Jednostki::W ćwiczeniu przelicz 3,0 mmol/L glukozy według współczynnika 18. Co zanotować? {
+=Około 54 mg/dL z zachowaniem źródła i czasu#Przeliczenie jest poprawne, lecz nie zmienia metody pomiaru.
+~Około 90 mg/dL#To odpowiada 5,0 mmol/L.
+~54 mmol/L#Pomylono jednostkę po przeliczeniu.
+}
+
+::ENDO_07_08_15 Błąd urządzenia::Glukometr pokazuje komunikat błędu zamiast wyniku. Co wpisać? {
+~Glukoza 0 mg/dL#Brak odczytu nie jest wynikiem pomiaru równym zero.
+=Brak miarodajnego pomiaru i dostępne informacje o stanie#Jeśli występuje zagrożenie, przekaz nie czeka na naprawę.
+~Wynik prawidłowy#Nie uzyskano liczby.
+}
+
+::ENDO_07_08_16 Po zabiegu::W wypisie jest informacja o usunięciu guza, dziś nastąpiło omdlenie. Jak wykorzystać historię? {
+=Przekazać aktualne zagrożenie i osobno historię operacji#Nie przesądzamy etiologii zdarzenia na podstawie dawnego zabiegu.
+~Uznać omdlenie za dowód nawrotu guza#Historia nie ustala przyczyny.
+~Wykluczyć potrzebę pomocy, bo guz usunięto#Nowe pogorszenie wymaga oceny niezależnie od historii.
+}
