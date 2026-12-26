@@ -3630,8 +3630,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 60.8. Choroba a doświadczenie wspólnoty
 - Plik: `60_08_choroba_a_doswiadczenie_wspolnoty.md`
-- Status: opracowanie praktyczne do recenzji; rozbudowa w toku
+- Status: materiał praktyczny rozbudowany do recenzji
 - [Materiał praktyczny](60_08_choroba_a_doswiadczenie_wspolnoty.md)
+- [Bank pytań GIFT](question-bank/60_08.gift)
 
 #### 60.9. Nadzieja chrześcijańska wobec śmierci
 - Plik: `60_09_nadzieja_chrzescijanska_wobec_smierci.md`

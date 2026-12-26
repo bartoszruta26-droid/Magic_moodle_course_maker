@@ -1,0 +1,30 @@
+::KAT6008_01 Kontakt::Osoba chora chce odpoczywać i odmawia wizyty. Co zrobić? {
+=Uszanować odmowę i uzgodnione granice.#Pomoc nie jest obowiązkiem uczestnictwa.
+~Przyjść bez uzgodnienia.#To narusza dobrowolność.
+~Uznać odmowę za brak wiary.#Nie oceniamy wiary chorych.
+}
+::KAT6008_02 Wskaźniki::Cztery z ośmiu czynności wykonano. Jaki to udział? {
+=50 procent.#4 podzielone przez 8.
+~75 procent.#To 6 z 8.
+~37,5 procent.#To 3 z 8.
+}
+::KAT6008_03 Opieka::Czy rozmowa duchowa zastępuje ocenę nowego niepokojącego objawu? {
+=Nie, potrzebna jest odpowiednia pomoc zgodnie z pilnością.#Wsparcie duchowe nie zastępuje leczenia.
+~Tak, każdorazowo.#To nie jest prawidłowe.
+~Tak, jeśli osoba jest we wspólnocie.#Przynależność nie wyklucza potrzeby opieki.
+}
+::KAT6008_04 Placówka::Osoba chce kontaktu z duchownym swojego wyznania. Co zrobić? {
+=Przekazać uzgodnioną prośbę właściwą drogą.#Uwzględnij wybór i organizację placówki.
+~Wybrać inne wyznanie bez pytania.#Nie można zastępować preferencji pacjenta.
+~Udostępnić pełną kartę choroby grupie.#To zbędne ujawnienie.
+}
+::KAT6008_05 Dane::Czy odbiór wiadomości oznacza wykonanie wizyty? {
+=Nie, wykonanie wymaga odrębnego potwierdzenia.#Rozróżniamy stany zadania.
+~Tak, zawsze.#Odbiór nie oznacza realizacji.
+~Tak, jeśli plan jest dobrowolny.#Dobrowolność nie dowodzi wykonania.
+}
+::KAT6008_06 Zagrożenie::Co ma pierwszeństwo przy nagłym zagrożeniu zdrowia? {
+=Właściwa pilna pomoc.#Nie odkładaj jej dla spotkania religijnego.
+~Zakończenie zwykłej wizyty.#Może opóźniać pomoc.
+~Samodzielna zmiana leczenia.#Nie wynika z roli wolontariusza.
+}
