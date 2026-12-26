@@ -94,7 +94,60 @@ Prawidłowy zapis rozdziela treść wypowiedzi osoby, obserwację prowadzącego,
 
 Błąd: „pacjent niewspółpracujący, bo jest z innej kultury”. Poprawa: „osoba nie zgodziła się na proponowaną czynność; zaproponowano omówienie alternatywy, odmowę uszanowano”. Błąd: „wykazano blokadę emocjonalną”. Poprawa: „osoba powiedziała, że nie chce omawiać określonego tematu; nie zadawano dalszych pytań”.
 
-## 7. Zaliczanie i samokształcenie
+## 7. Pracownia D: język i zdolność komunikacji a rozumienie osoby
+
+Współczesna antropologia medyczna zwraca uwagę na to, że sposób porozumiewania się zależy zarówno od człowieka, jak i warunków spotkania. Osoba może rozumieć informację, lecz mieć trudność z wypowiedzeniem jej z powodu przeszkody językowej, niedostępnego formatu lub stresu. Nie wolno utożsamiać tych trudności z brakiem zdolności decydowania ani ze stosunkiem do opieki. Amerykańskie standardy CLAS [5] obejmują dostępną pomoc językową i potrzebę korzystania z odpowiednio przygotowanych osób, zwracając uwagę na unikanie korzystania z nieprzeszkolonych tłumaczy i dzieci. To źródło porównawcze w zakresie organizacji komunikacji, nie polska norma prawna.
+
+Pracujemy na fikcyjnych scenariuszach w trójkach. Jedna osoba przekazuje informację o organizacji konsultacji, druga wybiera odpowiedni sposób odbioru, a trzecia notuje tylko przebieg rozmowy. Nie udajemy niepełnosprawności, obcej kultury ani akcentu drugiej osoby; karty opisują ograniczenie na poziomie zadania, bez karykatury człowieka.
+
+| Karta | Trudność opisana w scenariuszu | Właściwy kierunek odpowiedzi |
+|---|---|---|
+| J1 | Osoba płynnie prowadzi zwykłą rozmowę, ale nie rozumie dwóch terminów medycznych. | Wyjaśnić znaczenie prostym językiem i sprawdzić jego odbiór. Nie zakładać, że rozmówca zna fachowe słownictwo. |
+| J2 | Uczestnik prosi o rozmowę w innym języku, a osoba towarzysząca jest dzieckiem. | Zorganizować właściwą pomoc językową zamiast obarczać dziecko tłumaczeniem informacji zdrowotnych. |
+| J3 | Osoba chce posłużyć się komunikatem pisemnym zamiast odpowiedzi ustnej. | Ustalić, czy taka forma odpowiada celowi rozmowy i zachowuje dobrowolność. |
+| J4 | W karcie zapisano, że rozmówca zgodził się na obecność krewnego, lecz nie na ujawnienie całej dokumentacji. | Rozdzielić oba zakresy i zachować poufność. |
+| J5 | Osoba przytakuje, ale nie potrafi wskazać uzgodnionego następnego kroku. | Zmienić sposób wyjaśnienia, nie przypisywać jej automatycznie niewspółpracy lub zgody. |
+| J6 | Po ponownym objaśnieniu osoba nadal nie chce przyjąć propozycji. | Uszanować decyzję. Odróżnić odmowę od trudności w zrozumieniu; przy zagrożeniu stosować odpowiednie procedury. |
+
+W każdej karcie zanotuj, co ujawnia się o warunkach komunikacji, czego nie ustalono o potrzebach osoby i jakie działanie można podjąć w zakresie kompetencji. W J5 wzorcowa odpowiedź brzmi: „Spróbuję wyjaśnić jeszcze prościej, żebyśmy mogli sprawdzić, czy chodzi nam o to samo. Jeśli nie chce Pani kontynuować rozmowy, uszanuję to”. Takie zdanie nie stanowi oceny funkcji poznawczych. Uczestnik nie prowadzi testów psychologicznych ani klinicznych.
+
+### 7.1. Sprawdzenie zrozumienia bez egzaminowania osoby
+
+[AHRQ, Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) [6] objaśnia metodę proszenia o przedstawienie własnymi słowami informacji lub kolejnego kroku. Pytanie ma służyć sprawdzeniu jakości wyjaśnienia, nie zawstydzaniu rozmówcy. Poprawne powtórzenie nie potwierdza jeszcze decyzji o przyjęciu proponowanej opcji. Osoba może rozumieć informację i nie zgadzać się na działanie.
+
+```mermaid
+flowchart TD
+ A["Wyjaśnij zakres i jeden następny krok"] --> B["Zaproś do parafrazy"]
+ B --> C{"Czy przekaz został właściwie zrozumiany?"}
+ C -->|Nie lub niepewne| D["Wyjaśnij inaczej, zapewnij dostęp"]
+ C -->|Tak| E["Zapytaj o rzeczywistą decyzję"]
+ D --> B
+ E --> F["Zachowaj zgodę lub odmowę oraz granice"]
+```
+
+Opis tekstowy: wyjaśnia się zakres i krok, proponuje parafrazę, a w przypadku rozbieżności poprawia sposób komunikacji. Nawet przy właściwym odbiorze należy osobno ustalić decyzję i zachować granice. Przy rezygnacji osoby nie wymusza się powtarzania odpowiedzi. W realnej sytuacji alarmowej nie opóźnia się pilnej pomocy w celu przeprowadzenia takiego ćwiczenia.
+
+**Materiał dodatkowy:** [AHRQ, Health Literacy Universal Precautions Toolkit, wyd. 3, schemat Teach-Back](https://www.ahrq.gov/sites/default/files/publications2/files/health-literacy-toolkit-third-edition.pdf#page=153), EN. Opis alternatywny: diagram przedstawiający ponowne wyjaśnianie, gdy przekaz nie został zrozumiany, oraz przejście do kolejnej informacji, kiedy odbiór jest właściwy. Nie kopiowano dokumentu ani grafiki; nie potwierdzono zasad ponownego użycia wszystkich elementów. Diagram w tym rozdziale jest autorski.
+
+## 8. Pracownia E: dostępność wsparcia nie jest oceną motywacji
+
+Prowadzący przekazuje fikcyjny raport z zajęć edukacyjnych. Na spotkanie zaproszono 30 osób, 18 otrzymało instrukcję w preferowanym formacie i potwierdziło jej odbiór, a 12 nie udokumentowało takiego potwierdzenia. Spośród 18 osób z potwierdzonym odbiorem 14 zadeklarowało, że rozumie umówiony kolejny krok. Nie przeprowadzano formalnego testu rozumienia. Odsetek potwierdzonych odbiorów to 18/30 = 60%; odsetek deklaracji zrozumienia wśród odbierających to 14/18, około 77,8%. Udział osób, które złożyły taką deklarację, w całej zaproszonej grupie wyniósł 14/30, około 46,7%. Nie wolno twierdzić, że pozostałe osoby nie rozumiały informacji albo były niezainteresowane.
+
+W drugiej fikcyjnej karcie użyto wspólnego formularza dla osób z dużym drukiem, czytnikiem ekranu i odbiorem ustnym. Prowadzący zaznaczył, że wszystkim udostępniono plik. To nie jest jeszcze dowód, że format był użyteczny w każdym przypadku. Uczestnik proponuje odrębne pytanie o dostępność formy i odrębne o zrozumienie treści, nie pytając o diagnozy ani prywatne poglądy. Jeśli w przyszłej ewaluacji okaże się, że jeden sposób udostępnienia nie działa, poprawa powinna być skierowana właśnie do tej przeszkody, a nie do osoby jako rzekomo „trudnego pacjenta”.
+
+## 9. Pracownia F: wartości osoby wobec informacji o dowodach
+
+W przygotowanej karcie osoba prosi o wsparcie oparte na rodzinnej tradycji. Nie chodzi o odrzucenie tradycji ani o bezkrytyczne jej przyjęcie. Rozmówca ma najpierw ustalić, czego oczekuje osoba: duchowej obecności, rozmowy o zwyczaju, pomocy w kontakcie z lekarzem czy zastosowania konkretnego środka. Jeśli kwestia dotyczy środka leczniczego i możliwych interakcji, przekazuje ją odpowiedniemu specjaliście, bez samodzielnych zmian leczenia. W karcie nie ma danych pozwalających ocenić skuteczność środka.
+
+Przygotuj trzy warianty odpowiedzi. W pierwszym osoba prosi o neutralną rozmowę o dziedzictwie, w drugim o ocenę bezpieczeństwa produktu, w trzecim o rezygnację z opieki medycznej. W każdym odpowiedź musi jasno określać granicę roli. Nie wyśmiewaj wartości osoby ani nie wykorzystuj ich do sprzedaży nieudowodnionej metody. Rzetelna informacja, uszanowanie decyzji i wskazanie odpowiedniej pomocy są współzależne.
+
+### Karta podsumowania po spotkaniu
+
+Jeśli rozmówca wybrał niezależną konsultację, zanotuj wyłącznie uzgodniony sposób kontaktu i rzeczywisty stan jego realizacji. Nie opisuj wyboru konsultacji jako zgody na dalsze czynności w gabinecie. W przypadku odmowy nie przypisuj osobie intencji, których nie wyraziła. W dokumentacji dydaktycznej użyj zdania „zaproponowano dwa możliwe kroki, osoba wybrała jeden” zamiast „osoba została przekonana”. Gdy zmienił się format komunikatu, odnotuj przyczynę zmiany bez niepotrzebnego ujawniania informacji prywatnych. Prowadzący ocenia poprawność własnego wyjaśnienia, a nie stopień uległości uczestnika. Odpowiedzialność jest wzajemna: informacje mają być prawdziwe, zrozumiałe i użyteczne, a osoba zachowuje prawo do pytania, czasu na namysł i odmowy.
+
+[Bank sześciu pytań GIFT](question-bank/2_1.gift) stanowi tekstową autokontrolę. Nie jest gotowym pakietem H5P ani narzędziem klinicznym.
+
+## 10. Zaliczanie i samokształcenie
 
 Zadanie indywidualne: przygotuj jednostronicową kartę rozmowy dla fikcyjnej osoby z ograniczeniem funkcjonalnym, zawierającą dwa konkretne cele, trzy pytania otwarte, sposób sprawdzenia zrozumienia i kryterium przekazania sprawy do specjalisty. Wskaż co najmniej jedno twierdzenie, które wymagałoby dowodu empirycznego, i jedną deklarację wartości, której nie należy traktować jak wyniku badania.
 
@@ -116,5 +169,8 @@ Pytania do omówienia: Czy uznanie duchowości osoby wymaga potwierdzenia wyjaś
 2. UNESCO. Universal Declaration on Bioethics and Human Rights [Internet]. 2005 [dostęp 23.12.2026]. https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights
 3. Rzecznik Praw Pacjenta. Prawo pacjenta do godności i intymności [Internet]. [dostęp 23.12.2026]. https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi
 4. Rzecznik Praw Pacjenta. Prawo do informacji [Internet]. [dostęp 23.12.2026]. https://www.gov.pl/web/rpp/prawo-do-informacji
+
+5. U.S. Department of Health and Human Services. [National CLAS Standards](https://thinkculturalhealth.hhs.gov/clas/standards), EN, aktualne źródło porównawcze, odczyt 26.12.2026.
+6. AHRQ. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) oraz [materiał TeamSTEPPS](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html), EN; odczyt 26.12.2026.
 
 Przed publikacją: niezależna recenzja antropologiczna, kliniczna i prawna oraz próbny import do Moodle. Materiał otwiera moduł 2, nie wyczerpuje całego modułu.

@@ -1,0 +1,35 @@
+::NAT_02_1_01::Czy identyczne rozpoznanie oznacza identyczne potrzeby dwóch osób? {
+=Nie, znaczenie mają również funkcjonowanie, cele i warunki życia.#Rozpoznanie medyczne nie wyczerpuje opisu osoby.
+~Tak, każda osoba ma taki sam cel.#To nie wynika z rozpoznania.
+~Tak, jeśli osoby są w tym samym wieku.#Wiek nie rozstrzyga wszystkich potrzeb.
+}
+
+::NAT_02_1_02::Czy przytaknięcie oznacza automatycznie świadome zrozumienie i zgodę? {
+=Nie, trzeba odrębnie sprawdzić odbiór informacji i decyzję osoby.#Zrozumienie i dobrowolny wybór to odrębne kwestie.
+~Tak, zwłaszcza w rozmowie przez tłumacza.#Nie wolno tego domniemywać.
+~Tak, jeśli rozmowa została opłacona.#Opłata nie jest zgodą na czynność.
+}
+
+::NAT_02_1_03::Dlaczego nie należy powierzać dziecku tłumaczenia szczegółowych informacji zdrowotnych? {
+=Potrzebna jest odpowiednio przygotowana pomoc językowa z poszanowaniem prywatności.#Nie przerzucamy odpowiedzialności na dziecko.
+~Dziecko zna na pewno terminologię medyczną.#Tego nie można zakładać.
+~Nie ma potrzeby żadnej pomocy językowej.#Możliwość zrozumienia trzeba uwzględnić.
+}
+
+::NAT_02_1_04::Czternaście osób z osiemnastu potwierdzających odbiór deklaruje zrozumienie. Jaki to udział tej grupy? {
+=Około 77,8 procent.#Czternaście dzielimy przez osiemnaście; to deklaracja, nie test kliniczny.
+~46,7 procent.#To udział wśród trzydziestu wszystkich zaproszonych.
+~60 procent.#To odsetek potwierdzonych odbiorów w całej grupie.
+}
+
+::NAT_02_1_05::Jak reagować na prośbę o zastąpienie leczenia rodzinną recepturą bez danych o bezpieczeństwie? {
+=Uszanować znaczenie tradycji, wyjaśnić ograniczenia i skierować do kompetentnego zespołu.#Nie zalecamy rezygnacji z leczenia.
+~Potwierdzić skuteczność receptury na podstawie tradycji.#Brakuje dowodu.
+~Zalecić odstawienie dotychczasowych leków.#To wykracza poza rolę i może zaszkodzić.
+}
+
+::NAT_02_1_06::Czy osoba po zrozumieniu informacji może odmówić proponowanego działania? {
+=Tak, należy oddzielić zrozumienie od dobrowolnej decyzji.#Odmowa nie jest automatycznie błędem komunikacyjnym.
+~Nie, zrozumienie zobowiązuje do zgody.#To błędne utożsamienie.
+~Nie, jeśli prowadzący jest przekonany o swoim rozwiązaniu.#Przekonanie prowadzącego nie zastępuje autonomii.
+}
