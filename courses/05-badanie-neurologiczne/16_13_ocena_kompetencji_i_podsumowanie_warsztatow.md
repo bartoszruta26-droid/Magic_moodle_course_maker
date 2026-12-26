@@ -154,6 +154,178 @@ Wysoka zgodność wyniku nie odpowiada na pytanie, czy obie osoby liczą to samo
 
 W [karcie uzasadnienia ocen (CSV)](materialy/16_13_karta_uzasadnienia_ocen.csv) zasłoń ostatnią kolumnę. Porównaj osobno kategorię, kryterium i obserwację; zostaw oryginalne zapisy obu osób. Następnie ustal wspólny sposób sformułowania kryterium i przetestuj go na nowej fikcyjnej próbce, bez zastępowania poprzednich wyników. Standard INACSL o ocenie uczenia się i wykonania²˒⁷ stanowi tło metodyczne. Przykłady to autorski pilotaż, nie walidacja progu ani rekomendacja kliniczna.
 
+
+### 16.13.5.4. 🧩 Granularność rubryki: osobne kryteria, wspólny dowód i niezamierzona podwójna punktacja
+
+**Cel:** uczestnik potrafi rozpoznać, kiedy jedna obserwacja uzasadnia dwa rzeczywiście różne kryteria oceny, a kiedy dwie nazwy prowadzą do powtórnego punktowania tej samej cechy. Potrafi wyjaśnić różnicę między wagą jawną, celowym rozłożeniem złożonej umiejętności na składniki i podwójnym liczeniem. Wykorzystuje wyłącznie statyczne papierowe karty fikcyjnego archiwum. Nie są to dane medyczne, czynności neurologiczne, badania, manewry ani kryteria rozpoznawania lub postępowania. Nie zmieniamy istniejącej punktacji kursu ani rzeczywistych wyników egzaminu. Wszystkie rubryki i punkty w ćwiczeniu dotyczą nowych, wymyślonych makiet edukacyjnych.
+
+#### A. Teoria: co jest jednostką oceny?
+
+Rubryka analityczna rozdziela oceniany wytwór lub zachowanie na nazwane kryteria. Poszczególne kryteria powinny odpowiadać określonym efektom uczenia się, a ich opisy pomagać oceniającemu i uczestnikowi ustalić, jakie zachowanie stanowi dowód. Center for Teaching Innovation Uniwersytetu Cornella przedstawia rubrykę jako narzędzie jawnego opisu składników pracy i zakresów jakości. INACSL opisuje znaczenie mierzalnych celów oraz oceny uczenia się i wykonania w symulacji. Poniższe przykłady są autorskim ćwiczeniem metodologicznym; nie są skalą akredytacyjną tego stowarzyszenia ani walidacją oceny klinicznej.
+
+Istnieją trzy różne poziomy, które łatwo pomylić. Pierwszym jest **obserwacja**: konkretna wypowiedź, wpis lub wytwór. Drugim jest **kryterium**: pojęcie określające, jaką właściwość obserwacji oceniamy. Trzecim jest **punktacja**: umowna liczba przypisana dowodowi według opisu kryterium. Możliwe jest, że jedna wypowiedź dokumentuje dwie różne właściwości, na przykład identyfikację źródła i zaznaczenie jego niepełności. Nie ma potrzeby wymagać dwóch oddzielnych wypowiedzi tylko dlatego, że używamy dwóch kolumn. Jeżeli jednak oba kryteria oznaczają to samo poprawne podanie identyfikatora, dodatkowy punkt staje się ukrytą wagą tej cechy.
+
+Waga jest odrębną decyzją dydaktyczną. Ustalona przed zadaniem i uzasadniona w planie umożliwia przeznaczenie większej części sumy na umiejętność szczególnie istotną. Zmiana liczby kolumn bez ustalenia nowej wagi może niepostrzeżenie zmienić interpretację całej sumy. W szczególności nie należy rozbijać tylko jednego kryterium na trzy niemal identyczne pola, podczas gdy inne pozostają pojedyncze, a następnie traktować wszystkich pól jako równoważne dowody postępu.
+
+Warto odróżnić również kryteria **niezależne logicznie** od kryteriów, które tworzą łańcuch zależności. Jedno może wymagać określonego warunku drugiego, na przykład ocena poprawności przypisania źródła może wymagać, aby źródło zostało w ogóle nazwane. Zależność nie musi oznaczać, że kryteria są identyczne. Napisanie dowolnej nazwy i napisanie poprawnej nazwy to różne zdarzenia, choć drugie obejmuje pierwsze. Jeżeli rubryka przyznaje punkty obu, trzeba przed oceną świadomie uzasadnić tę strukturę i powiedzieć, czy są to etapy jednej umiejętności, czy osobne efekty.
+
+| Pojęcie | Pytanie kontrolne | Przykład bezpiecznego zadania |
+|---|---|---|
+| Obserwacja | Co rzeczywiście zapisano? | Uczestnik wpisał kod A3. |
+| Kryterium | Jaką właściwość oceniamy? | Czy kod jest poprawnym identyfikatorem? |
+| Duplikat kryterium | Czy dwa opisy rozstrzyga zawsze ta sama cecha? | Poprawny kod i poprawny identyfikator tej samej karty. |
+| Różne kryteria | Czy można spełnić jedno, lecz nie drugie? | Poprawny kod i poprawna nazwa źródła. |
+| Zależność | Czy ocena drugiego wymaga zaistnienia pierwszego? | Podanie nazwy jest warunkiem oceny jej poprawności. |
+| Waga | Jaka część całej punktacji odpowiada celowi? | Jawna proporcja punktów w projekcie dydaktycznym. |
+
+Właściwości te odnoszą się do zdefiniowanego celu, nie do cech osoby. Praktyczne ćwiczenie polega na porównywaniu różnych krótkich odpowiedzi, w tym odpowiedzi granicznych. Nie chodzi wyłącznie o ocenienie rozwiązania wzorcowego, które zwykle spełnia wszystkie kryteria równocześnie. Dopiero przykłady spełniające jedno, a niespełniające drugiego, pokazują, czy obie kolumny wnoszą odrębną informację.
+
+#### B. Pracownia 1: jeden wiersz, trzy kolumny
+
+Archiwum modelowe M ma papierowe karty z dwoma niezależnymi polami: kodem obiektu i nazwą źródła. Dla każdej karty prowadzący przydzielił uczestnikowi poprawny wzorzec K8, źródło Z2. Opracowano trzy propozycje fragmentów rubryki:
+
+- R1: „podano poprawny kod”.
+- R2: „podano poprawny identyfikator obiektu” (w tym ćwiczeniu identyfikatorem jest właśnie kod).
+- R3: „podano poprawne źródło”.
+
+Oceniający A i B zgodnie przyznają po jednym punkcie za spełnioną kolumnę. Porównujemy cztery fikcyjne wytwory:
+
+| Wytwór | Kod | Źródło | R1 | R2 | R3 | Suma |
+|---|---|---|---:|---:|---:|---:|
+| M1 | K8 | Z2 | 1 | 1 | 1 | 3 |
+| M2 | K8 | Z9 | 1 | 1 | 0 | 2 |
+| M3 | K3 | Z2 | 0 | 0 | 1 | 1 |
+| M4 | K3 | Z9 | 0 | 0 | 0 | 0 |
+
+**Rozwiązanie krok po kroku.** R1 i R2 są w tym zadaniu identyczne znaczeniowo. Nie dlatego, że zawsze obserwuje się je w jednej odpowiedzi, ale dlatego, że definicja jednego kryterium rozstrzyga o drugim bez nowych danych. R3 jest odrębne: M2 spełnia R1 i nie spełnia R3, M3 odwrotnie. Następnie ustalamy, jakie proporcje powstały w sumie. Kod otrzymuje 2 z 3 możliwych punktów, a źródło 1 z 3. Jeżeli zamierzonym celem było równomierne rozłożenie obu umiejętności, nie osiągnięto go. Jeżeli zamierzano nadać kodowi większą wagę, tę decyzję należy opisać jawnie jako wagę, zamiast przedstawiać dwie kolumny jako dowody dwóch samodzielnych umiejętności.
+
+W modelu równoważnej wagi kodu i źródła można użyć sumy K+Z, gdzie każde kryterium ma 1 punkt. M1 uzyska 2, M2 i M3 po 1, M4 zero. To pokazuje, że sposób zdefiniowania kryteriów może zmienić kolejność wytworów bez zmiany ich treści. Nie jest to zalecenie do przeliczania wyników kursu ani zmiana jego rubryki: jest to nowy, zamknięty model ćwiczenia. Nie zastępujemy starych sum, tylko zestawiamy dwie hipotetyczne reguły.
+
+**Wariant:** w innej pracowni kod i identyfikator nie są synonimami. Kod oznacza typ wzoru, a identyfikator oznacza konkretne dzieło. Sama podobna nazwa R1 i R2 nie wystarczy wtedy do usunięcia pola. Należy odczytać definicje. Ryzyko duplikatu ustala się na podstawie kryterium i materiału, nie wyłącznie z podobieństwa tytułów.
+
+#### C. Pracownia 2: jeden komunikat może zawierać różne dowody
+
+Zadanie archiwalne wymaga krótkiego opisu reprodukcji: nazwa źródła, status jego kompletności i jedno uzasadnienie. Trzy kryteria dotykają różnych części informacji:
+
+- S — prawidłowe wskazanie pochodzenia;
+- N — jawne zaznaczenie niewiadomego elementu;
+- U — adekwatne uzasadnienie, dlaczego element pozostaje nieustalony.
+
+Na karcie widnieje nazwa katalogu Warta oraz informacja, że reprodukcja nie obejmuje drugiej strony. Rozważamy cztery wypowiedzi.
+
+| Fikcyjna odpowiedź | S | N | U | Uwagi |
+|---|---:|---:|---:|---|
+| A: „Katalog Warta; druga strona nieustalona, bo reprodukcja pokazuje tylko pierwszą”. | 1 | 1 | 1 | Trzy różne treści w jednym zdaniu |
+| B: „Katalog Warta; druga strona nieustalona”. | 1 | 1 | 0 | Brak uzasadnienia |
+| C: „Druga strona nieustalona, bo reprodukcja pokazuje tylko pierwszą”. | 0 | 1 | 1 | Nie podano źródła |
+| D: „Katalog Wisła; druga strona kompletna”. | 0 | 0 | 0 | Podano inne źródło i bezpodstawne twierdzenie |
+
+Wariant A nie jest przypadkiem niezamierzonego potrójnego liczenia jednej cechy. Zawiera trzy informacje odpowiadające trzem efektom. Znak średnika, jedna linia tekstu czy jeden wiersz formularza nie stanowią jednostki punktacji. Z kolei przy B nie można automatycznie przyznać U na podstawie samego statusu „nieustalona”. Niewiadoma może wynikać z różnych przyczyn; poprawne uzasadnienie powinno odwoływać się do danych zawartych na karcie.
+
+Prowadzący zmienia teraz jedno sformułowanie: zamiast U wpisuje „poprawnie napisał, że strona jest nieustalona”. W takiej postaci U zaczyna dublować N. W pierwotnej rubryce przykład B rozdzielał oba kryteria; po zmianie oba stają się nierozróżnialne dla materiału. To sygnał, że zmiana krótkiego opisu może zmienić mierzony efekt.
+
+Warto stosować w pilotażu pytanie „pokaż odpowiedź spełniającą X, ale nie Y”. Jeżeli takie odpowiedzi są możliwe, rozróżnienie może być merytoryczne, choć nadal należy potwierdzić jego wartość i cel. Jeżeli są niemożliwe z powodu definicyjnej tożsamości, rubryka wymaga omówienia wag i struktury. Nie przeprowadzamy tą metodą oceny statystycznej rzeczywistego egzaminu.
+
+#### D. Pracownia 3: zależne kryteria nie muszą być duplikatami
+
+Dwie kolumny w fikcyjnym formularzu dotyczą źródła karty P7:
+
+- O — nazwa źródła została podana.
+- T — podana nazwa źródła jest zgodna z etykietą.
+
+| Karta | Odpowiedź | O | T |
+|---|---|---:|---:|
+| P1 | Dokładnie nazwa z etykiety | 1 | 1 |
+| P2 | Inna nazwa niż na etykiecie | 1 | 0 |
+| P3 | Brak nazwy, wpis pusty | 0 | nie dotyczy oceny poprawności wartości |
+| P4 | „Nie mogę odczytać nazwy” przy nieczytelnej reprodukcji | 0 | nieoceniona wartość |
+
+Wniosek: T może być ocenione jako poprawne tylko w przypadku podania nazwy; O jest więc warunkiem pozytywnej oceny T. Jednak P2 spełnia O bez T, co pokazuje, że kryteria nie są identyczne. Dlatego nie wolno odruchowo scalać ich tak, jak R1 i R2 w pracowni 1. Jeżeli celem zadania jest wykazanie, czy osoba potrafi zarówno świadomie odnotować źródło, jak i je zidentyfikować, można rozpatrzyć te etapy oddzielnie. Trzeba jednak określić, czy O ma przyznawać częściowy punkt za próbę, czy tylko określać warunek oceny poprawności. Oceniający nie może sam zmieniać tej reguły po zobaczeniu odpowiedzi.
+
+Rozważamy dwie jawnie różne makiety. Makieta L jest liniową skalą trzech stanów: nie podano, podano błędnie, podano poprawnie. Makieta D rozdziela próbę i poprawność na pola dokumentacyjne, ale ocenia tylko poprawność odpowiedniej wartości. W obu przypadkach P3 i P4 mają odrębne znaczenie: P3 to pusty wpis przy dostępnej etykiecie, P4 jawnie opisuje nieczytelność źródła. Nie wolno ich traktować jako dowodów tego samego rodzaju niepowodzenia. Przy P4 brakowało warunku uczciwego odczytu. W tej lekcji nie ustalamy dla nich rzeczywistych punktów.
+
+Praktyczne zadanie dla grupy: napisz jedno zdanie, które zapobiega pomyleniu tych dwóch makiet. Możliwa odpowiedź: „W L etapy są stopniami jednej umiejętności według umownej skali, w D oddzielny status dokumentuje próbę, lecz tylko wskazane kryterium uczestniczy w sumie”. Wystarczy precyzyjnie opisać cel i regułę, zamiast przedstawiać każdą kolumnę jako kolejny niezależny dowód.
+
+#### E. Pracownia 4: rozbicie kryterium zmienia wagę, nawet gdy opisy są różne
+
+Redakcja fikcyjnej tablicy C ocenia dwa efekty: identyfikację dokumentów i przekazanie informacji. W pierwszej makiecie każdy efekt ma umownie 2 punkty maksymalnie. W drugiej identyfikację rozbito na trzy szczegółowe kryteria, po 1 punkcie: kod, nazwa źródła i wersja. Przekazanie pozostawiono jako pojedyncze kryterium z 1 punktem. Każde z trzech nowych pól identyfikacji może być odrębne, ale suma zmienia wagę identyfikacji z połowy do trzech czwartych.
+
+| Makieta | Maksimum identyfikacji | Maksimum przekazania | Łącznie | Waga identyfikacji |
+|---|---:|---:|---:|---:|
+| C1 | 2 | 2 | 4 | 1/2 |
+| C2 | 3 | 1 | 4 | 3/4 |
+
+W obu makietach suma maksymalna to 4, ale nie oznacza to porównywalności czterech punktów. Przykład bez przypisywania wyniku konkretnej osobie: w C1 identyfikacja i przekazanie mają równy wpływ na całkowitą sumę, natomiast w C2 identyfikacja ma trzykrotnie większy udział niż przekazanie. Nie trzeba zakładać duplikatu kryteriów, aby zauważyć zmianę wagi.
+
+Wybór właściwej granularności wymaga ustalenia, ile odrębnych informacji chcemy uzyskać i jakie znaczenie mają one dla ustalonego celu. Rozbicie dwóch kryteriów może mieć wartość informacyjną w komentarzu opisowym, nawet jeśli ich wyniki nie są sumowane. Na przykład prowadzący może odnotować kod, źródło i wersję osobno, a następnie zastosować uzgodnioną regułę wyznaczania punktacji grupy „identyfikacja”. Nie można jednak dowolnie dobrać takiej reguły w zależności od tego, która wersja daje bardziej pożądany wynik.
+
+W grupowym omówieniu porównujemy wyłącznie makiety i ich założenia. Uczestnik przygotowuje zdanie do protokołu dydaktycznego: „Zmiana liczby pól identyfikacji zwiększa jej udział w hipotetycznej sumie; przed porównaniem makiet trzeba uzasadnić wagę obu efektów”. Pozostawienie tożsamej liczby maksymalnej nie zmienia tej uwagi.
+
+#### F. 🧭 Schemat odczytu rubryki
+
+~~~mermaid
+flowchart TD
+ A["Jawny efekt uczenia się"] --> B["Opis kryterium i dowodu"]
+ B --> C{"Czy dwa pola mają to samo znaczenie?"}
+ C -->|Tak| D["Sprawdź duplikat lub jawną wagę"]
+ C -->|Nie| E["Sprawdź odrębne możliwe odpowiedzi"]
+ E --> F["Sprawdź zależności logiczne"]
+ D --> G["Porównaj udziały w sumie"]
+ F --> G
+ G --> H["Opis ograniczeń i projekt nowej makiety"]
+~~~
+
+**Opis alternatywny własnego diagramu:** od efektu uczenia się przechodzi się do kryterium i obserwacji. Identyczność znaczenia dwóch pól wymaga odróżnienia duplikatu od uzasadnionej wagi. Przy odmiennych polach należy sprawdzić, czy istnieją odpowiedzi, które je rozdzielają, oraz czy pola mają logiczne zależności. Następnie porównuje się udział kryteriów w sumie i opisuje ograniczenia. Diagram dotyczy wyłącznie projektowania dydaktycznej makiety, nie decyzji medycznej.
+
+#### G. 📝 Sześć ćwiczeń z kluczem
+
+1. Rubryka ma pola „podano prawidłowy kod” i „podano prawidłowy identyfikator”, a w danej makiecie kod jest jedynym identyfikatorem. Czy to dwa różne efekty? Co zmienia przyznanie po jednym punkcie?
+2. W jednym zdaniu uczestnik podał poprawne źródło i wyraźnie wskazał brak wersji. Czy dwie kolumny są automatycznie duplikatem? Uzasadnij.
+3. Podanie nazwy źródła i podanie poprawnej nazwy są warunkowo zależne. Podaj papierowy przykład spełniający pierwsze, ale nie drugie kryterium.
+4. Rubryka ma dwa efekty o równych wagach. Pierwszy rozbito na cztery odrębne jednopunktowe pola, a drugi zachowano jako jedno jednopunktowe pole. Oblicz nowy udział pierwszego efektu i wyjaśnij, dlaczego zmiana wymaga jawnego uzasadnienia.
+5. Oceniający nie mógł zobaczyć jednej karty, na podstawie której miała być podana nazwa źródła. Czy można traktować brak dowodu poprawności jako błędny odczyt? Nazwij brakujący warunek.
+6. Dwie rubryki mają maksimum 6 punktów, lecz pierwsza koncentruje się na identyfikacji kart, druga na przekazaniu informacji. Napisz jedno zdanie do raportu wyjaśniające ograniczenie porównania sum.
+
+**Klucz:** 1. To duplikat w określonym modelu; przyznanie punktu w obu kolumnach podwaja udział kodu. 2. Nie; wspólna wypowiedź zawiera dwa różne dowody, które można rozdzielić przykładem z poprawnym źródłem bez statusu wersji. 3. Uczestnik wpisuje „Katalog P”, podczas gdy etykieta mówi „Katalog Q”; samo podanie nazwy nie gwarantuje poprawności. 4. 4/5, czyli 80%, zamiast pierwotnych 50%. Zmiana granularności zmienia udział efektu i nie powinna następować niejawnie. 5. Nie; potrzebna jest dostępna karta i odpowiednia obserwacja. Brak warunku nie rozstrzyga wykonania. 6. „Równe maksima nie potwierdzają równoważności, jeśli kryteria i ich udziały opisują inne efekty”.
+
+**Rubryka dla tego ćwiczenia, niezależna od rubryk głównego kursu:** 2 pkt za prawidłowe rozróżnienie i uzasadnienie; 1 pkt za częściową poprawność; 0 za utożsamienie pojęć lub brak merytorycznej odpowiedzi. Maksimum 12 pkt. Weryfikacji podlega argument, nie technika kliniczna. Nie należy przenosić tej sumy do rzeczywistych ocen.
+
+#### H. 🌍 Źródła i pomoce multimedialne
+
+Sprawdzono adresy i zakres 26.12.2026:
+
+- INACSL, [Healthcare Simulation Standards of Best Practice](https://www.inacsl.org/healthcare-simulation-standards-of-best-practice), w szczególności Outcomes & Objectives oraz Evaluation of Learning and Performance; tło metodyczne symulacji, nie akredytacja kursu.
+- Cornell University, Center for Teaching Innovation, [Using rubrics](https://teaching.cornell.edu/teaching-resources/assessing-student-learning/using-rubrics), USA, EN, aktualna strona instytucjonalna, opis jawnych kryteriów oraz poziomów jakości.
+- Cornell University, Center for Teaching Innovation, [How to evaluate group work](https://teaching.cornell.edu/teaching-resources/active-collaborative-learning/collaborative-learning/how-evaluate-group-work), USA, EN, przydatne rozróżnienie składników oceny zespołu i osoby.
+
+Materiały publiczne, zweryfikowane metadane; nie odtworzono całych nagrań, nie potwierdzono licencji na redystrybucję, użyto tylko linków:
+
+| Autor i tytuł | Region, język, data, typ | Cel edukacyjny |
+|---|---|---|
+| [Ellen Watson, Centre for Teaching and Learning, University of Alberta: How to Create Rubrics for Assignments](https://www.youtube.com/watch?v=Fr48veTtVpM) | Kanada, EN, 03.11.2020, YouTube | Kryteria, wagi i opisy poziomów |
+| [University of Groningen: Using assessment rubrics](https://www.youtube.com/watch?v=MYuOjKXhMW4) | Niderlandy, EN, 22.09.2022, YouTube | Ogólne zastosowanie rubryk w edukacji |
+| [Dan Bouweraerts, Truckee Meadows Community College: Using Rubrics for Assessment](https://www.youtube.com/watch?v=A7D_8uO5j-0) | USA, EN, 18.02.2015, YouTube | Przykłady rubryk do prac pisemnych i prezentacji, nie kryteria kliniczne |
+
+Nie potwierdzono dostatecznie trafnych filmów PL/CZ/SK/RU/ZH/JA dla tego wąskiego podtematu. Nie wykorzystano zewnętrznych ilustracji ani chronionego dźwięku; diagram i tabele są autorskie.
+
+#### I. 🎮 Specyfikacja H5P (nie jest działającym pakietem)
+
+Proponowany Question Set, język pl, 6 jednokrotnych wyborów, po 1 pkt, informacja zwrotna po odpowiedzi, ponowna próba i wersja tekstowa. Nie znaleziono w drzewie tego kursu kompatybilnego pakietu H5P; nie potwierdzono manifestu, zależności ani działania w Moodle.
+
+| Pytanie | Opcje, prawidłowa pogrubiona | Komunikat |
+|---|---|---|
+| Dwa kryteria oznaczają identyczny kod. Co sprawdzamy? | **Duplikat albo jawną wagę** / Trzeci identyfikator / Kompetencje kliniczne | Dwie nazwy nie tworzą odrębnego dowodu. |
+| Jedna wypowiedź podaje źródło i brak wersji. Co wynika? | Zawsze duplikat / **Możliwe dwa różne dowody** / Brak danych | Rozpatrujemy treść, nie liczbę zdań. |
+| Podano nazwę, lecz błędną. Co potwierdzono? | Poprawność / **Samo podanie nazwy** / Obie cechy | Zależne kryteria mogą być odróżnialne. |
+| Z 1 pola powstały 4, przy drugim pozostało 1. Waga pierwszego? | 1/2 / **4/5** / 1/5 | Liczba pól wpływa na udział w sumie. |
+| Karta nie była dostępna. Brak obserwacji oznacza? | Błąd odczytu / Wykonanie prawidłowe / **Brak podstawy do oceny** | Braku okazji nie można nazwać obserwowaną rozbieżnością. |
+| Dwie sumy mają jednakowe maksimum. Czy są równoważne? | Zawsze / Przy tej samej nazwie / **Nie wynika to z maksimum** | Sprawdź kryteria, ich wagi i zakres dowodów. |
+
+Plan przyszłej walidacji po odrębnej autoryzacji: manifest z właściwą wersją i bibliotekami, 6 unikalnych pytań i po 3 opcje z jedną poprawną, informacja zwrotna do wyboru, punktacja, powtórzenia, dostępność klawiaturowa i tekstowa. Alternatywa to sześć ćwiczeń z kluczem w sekcji G. Nie importowano do żywego Moodle ani nie zmieniono banków pytań kursu.
+
+**Podsumowanie:** stwierdzenie „oceniamy sześć kryteriów” nie wystarcza do ustalenia, czy rzeczywiście oceniamy sześć odrębnych efektów. Przed interpretacją liczby sprawdzamy treść kryteriów, możliwe kontrprzykłady, zależności i jawne wagi, zachowując zakres oryginalnego dowodu.
+
+
 ## 16.13.6. Informacja zwrotna oparta na śladzie i próba korekcyjna
 
 Krótki komentarz po stacji powinien dać kursantowi coś, co może zrobić inaczej jeszcze na tych samych zajęciach. Użyj ciągu: **sytuacja → zachowanie → skutek dla zadania → jedno działanie → dowód w powtórzeniu**. Zapis „niesystematyczna osoba” nie wskazuje sytuacji ani ruchu, który można poprawić. Zapis „po karcie z pogorszeniem wypełniłaś pole odruchów, zanim przywołałaś odbiorcę” wskazuje moment i pozwala porównać powtórzenie bez przypisywania intencji. Zacznij od udanego zachowania, które jest warte zachowania, i konkretnej zmiany. Nie ukrywaj krytycznej informacji wśród pięciu zalet; nazwij kryterium wprost i uzgodnij krótki odcinek powtórki.
