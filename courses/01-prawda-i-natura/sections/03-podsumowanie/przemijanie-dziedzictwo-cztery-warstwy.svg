@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="610" viewBox="0 0 900 610" role="img" aria-labelledby="tit desc">
+<title id="tit">Dziedziczenie pamięci: cztery warstwy</title>
+<desc id="desc">Cztery karty: S, ślad z roku R2 o R0; K, kontekst i interpretacja; P, zakres przekazu; W, wolny wybór celu, środka lub rezygnacji. Strzałki wskazują kolejność namysłu.</desc>
+<rect width="900" height="610" fill="#eef3f8"/>
+<rect width="900" height="88" fill="#17344a"/>
+<g font-family="sans-serif" fill="#ffffff"><text x="35" y="41" font-weight="bold" font-size="28">DZIEDZICZENIE PAMIĘCI</text><text x="35" y="68" font-size="17">Cztery warstwy rozumowania • model fikcyjny</text></g>
+<g stroke="#536f86" stroke-width="2">
+<rect x="36" y="116" width="390" height="180" rx="14" fill="#fff"/><rect x="474" y="116" width="390" height="180" rx="14" fill="#fff"/>
+<rect x="36" y="334" width="390" height="180" rx="14" fill="#fff"/><rect x="474" y="334" width="390" height="180" rx="14" fill="#fff"/>
+</g>
+<g font-family="sans-serif" fill="#17344a" font-size="19">
+<text x="58" y="151" font-size="23" font-weight="bold">S | Ślad</text><text x="58" y="182">R0: wydarzenie</text><text x="58" y="209">R2: późniejszy zapis</text><text x="58" y="236">R3: kopia zapisu R2</text><text x="58" y="272" font-weight="bold">Kopia ≠ nowe świadectwo</text>
+<text x="496" y="151" font-size="23" font-weight="bold">K | Kontekst</text><text x="496" y="182">Zdarzenie</text><text x="496" y="209">Wspomnienie</text><text x="496" y="236">Późniejsza ocena</text><text x="496" y="272" font-weight="bold">Rozróżnij czas i znaczenie</text>
+<text x="58" y="370" font-size="23" font-weight="bold">P | Przekaz</text><text x="58" y="401">Źródło + cel + odbiorca</text><text x="58" y="428">Zakres opisany na karcie</text><text x="58" y="455">Nowe użycie? Sprawdź zakres</text><text x="58" y="490" font-weight="bold">Zachowanie ≠ publikacja</text>
+<text x="496" y="370" font-size="23" font-weight="bold">W | Wolność</text><text x="496" y="401">Zachowaj cel</text><text x="496" y="428">Rozważ zmianę środka</text><text x="496" y="455">Możesz nie podjąć roli</text><text x="496" y="490" font-weight="bold">Osoba nie jest środkiem</text>
+</g>
+<g stroke="#285982" stroke-width="4" fill="none"><path d="M432 208 H465 l-10 -8 M465 208 l-10 8"/><path d="M669 301 V324 H231 V329 l-8 -8 M231 329 l8 -8"/><path d="M432 425 H465 l-10 -8 M465 425 l-10 8"/></g>
+<rect x="36" y="543" width="828" height="45" rx="10" fill="#d9ecde"/><text x="55" y="571" font-family="sans-serif" font-size="18" fill="#17344a">Szacunek dla przeszłości i wolność przyszłego odbiorcy nie wykluczają się.</text>
+</svg>
