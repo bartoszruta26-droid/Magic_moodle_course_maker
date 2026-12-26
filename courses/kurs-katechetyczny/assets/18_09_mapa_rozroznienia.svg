@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title desc">
+<title id="title">Rozróżnienie sakramentaliów od sakramentów</title><desc id="desc">Cztery odrębne pola: znak, źródło, kompetencja, skutek. Podobieństwo symboliki nie potwierdza uznania ani skutku sakramentalnego.</desc>
+<rect width="1000" height="680" fill="#f7fafc"/><text x="40" y="58" font-family="sans-serif" font-size="33" font-weight="bold" fill="#17344a">Rozróżnienie znaku i statusu</text>
+<text x="40" y="94" font-family="sans-serif" font-size="19" fill="#334e60">Cztery pytania do fikcyjnego podpisu edukacyjnego</text>
+<rect x="40" y="130" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="85" cy="175" r="26" fill="#116e65"/><text x="85" y="184" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">1</text>
+<text x="126" y="183" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Znak</text>
+<text x="62" y="241" font-family="sans-serif" font-size="19" fill="#17344a">Co opisuje materiał?</text>
+<text x="62" y="275" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Podobieństwo ≠ tożsamość</text>
+<rect x="510" y="130" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="555" cy="175" r="26" fill="#116e65"/><text x="555" y="184" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">2</text>
+<text x="596" y="183" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Źródło</text>
+<text x="532" y="241" font-family="sans-serif" font-size="19" fill="#17344a">Jaki dokument i jakie twierdzenie?</text>
+<text x="532" y="275" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Komentarz ≠ norma</text>
+<rect x="40" y="325" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="85" cy="370" r="26" fill="#116e65"/><text x="85" y="379" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">3</text>
+<text x="126" y="378" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Kompetencja</text>
+<text x="62" y="436" font-family="sans-serif" font-size="19" fill="#17344a">Co wynika z właściwej podstawy?</text>
+<text x="62" y="470" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Organizacja ≠ urząd</text>
+<rect x="510" y="325" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="555" cy="370" r="26" fill="#116e65"/><text x="555" y="379" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">4</text>
+<text x="596" y="378" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Skutek</text>
+<text x="532" y="436" font-family="sans-serif" font-size="19" fill="#17344a">Jaki wniosek jest uzasadniony?</text>
+<text x="532" y="470" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Znaczenie ≠ gwarancja zdrowia</text>
+<rect x="40" y="535" width="920" height="105" rx="18" fill="#17344a"/>
+<text x="65" y="575" font-family="sans-serif" font-size="23" font-weight="bold" fill="#fff">Zapisz ograniczony wniosek albo zaznacz brak.</text>
+<text x="65" y="609" font-family="sans-serif" font-size="19" fill="#fff">Warsztat tekstowy nie jest celebracją ani nadaniem kompetencji.</text></svg>
