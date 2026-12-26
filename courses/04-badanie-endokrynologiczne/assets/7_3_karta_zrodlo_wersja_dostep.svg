@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="title desc">
+  <title id="title">Fikcyjne archiwum: źródło, wersja, dostęp i odczyt</title>
+  <desc id="desc">Cztery fazy warsztatu. W1: K7 v1 i kopia. W2: korekta K7 v2 w R, starsza v1 w Q. K11 nie ma przypisania. Dostęp, odbiór i rozumienie są osobnymi statusami. To abstrakcyjne etykiety, nie dokument medyczny.</desc>
+  <rect width="1000" height="580" rx="18" fill="#F1F5F9"/>
+  <rect width="1000" height="100" rx="18" fill="#172554"/>
+  <g font-family="sans-serif" fill="#FFFFFF">
+    <text x="32" y="43" font-size="29" font-weight="700">CZTERY ODSŁONY ARCHIWUM</text>
+    <text x="32" y="75" font-size="18">Fikcyjny model papierowy • tylko metadane</text>
+  </g>
+  <g font-family="sans-serif" fill="#172554">
+    <rect x="34" y="122" width="450" height="166" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3" rx="12"/>
+    <text x="54" y="155" font-size="21" font-weight="700">1 · W1: pochodzenie</text>
+    <rect x="54" y="170" width="192" height="70" rx="9" fill="#DBEAFE"/>
+    <text x="67" y="196" font-size="18">A1 · K7 v1</text>
+    <text x="67" y="221" font-size="16">E1 / P · źródło</text>
+    <rect x="268" y="170" width="196" height="70" rx="9" fill="#EFF6FF"/>
+    <text x="280" y="196" font-size="18">A2 · K7 v1</text>
+    <text x="280" y="221" font-size="16">E1 / Q · kopia A1</text>
+    <text x="54" y="265" font-size="16">Dwa wpisy ≠ dwa źródła.</text>
+    <rect x="516" y="122" width="450" height="166" fill="#FFFFFF" stroke="#7C3AED" stroke-width="3" rx="12"/>
+    <text x="536" y="155" font-size="21" font-weight="700">2 · W2: rewizja</text>
+    <rect x="536" y="170" width="192" height="70" rx="9" fill="#EDE9FE"/>
+    <text x="549" y="196" font-size="18">A4 · K7 v2</text>
+    <text x="549" y="221" font-size="16">E1 / R · korekta</text>
+    <rect x="750" y="170" width="196" height="70" rx="9" fill="#F5F3FF"/>
+    <text x="762" y="196" font-size="18">A5 · K7 v1</text>
+    <text x="762" y="221" font-size="16">E1 / Q · starsza</text>
+    <text x="536" y="265" font-size="16">Wersja w R ≠ wersja w Q.</text>
+    <rect x="34" y="310" width="450" height="170" fill="#FFFFFF" stroke="#B45309" stroke-width="3" rx="12"/>
+    <text x="54" y="346" font-size="21" font-weight="700">3 · U: przypisanie</text>
+    <rect x="54" y="362" width="410" height="62" rx="8" fill="#FEF3C7"/>
+    <text x="67" y="389" font-size="18">A6 · K11 v1 · P</text>
+    <text x="67" y="411" font-size="16">Epizod: nieznany</text>
+    <text x="54" y="454" font-size="16">Katalog P nie potwierdza epizodu E1.</text>
+    <rect x="516" y="310" width="450" height="170" fill="#FFFFFF" stroke="#0F766E" stroke-width="3" rx="12"/>
+    <text x="536" y="346" font-size="21" font-weight="700">4 · Trzy odrębne pola</text>
+    <rect x="536" y="363" width="120" height="65" rx="8" fill="#CCFBF1"/>
+    <text x="547" y="391" font-size="17">Dostęp</text>
+    <text x="547" y="414" font-size="16">M</text>
+    <rect x="676" y="363" width="120" height="65" rx="8" fill="#CCFBF1"/>
+    <text x="687" y="391" font-size="17">Odbiór</text>
+    <text x="687" y="414" font-size="16">M</text>
+    <rect x="816" y="363" width="130" height="65" rx="8" fill="#FEF3C7"/>
+    <text x="827" y="391" font-size="17">Wyjaśnienie</text>
+    <text x="827" y="414" font-size="16">U</text>
+    <text x="536" y="454" font-size="16">Odbiór nie zastępuje rozumienia.</text>
+  </g>
+  <text x="34" y="526" font-family="sans-serif" font-size="17" fill="#334155">Statyczna plansza do storyboardu • odsłony są projektem, nie działającą animacją.</text>
+  <text x="34" y="551" font-family="sans-serif" font-size="15" fill="#475569">Oryginalny rysunek edukacyjny • pełna wersja tekstowa w zadaniu i kluczu.</text>
+</svg>
