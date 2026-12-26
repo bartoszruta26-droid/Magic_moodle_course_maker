@@ -3692,7 +3692,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.3. Duchowa pociecha
 - Plik: `61_03_duchowa_pociecha.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (610 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](61_03_duchowa_pociecha.md)
+- [H5P do pilotażu](h5p/61_03_mapa_pociechy.h5p)
 
 #### 61.4. Zjednoczenie z cierpieniem Chrystusa
 - Plik: `61_04_zjednoczenie_z_cierpieniem_chrystusa.md`
