@@ -1,0 +1,71 @@
+::ENDO_13_13_01::Ile stanów jest w uniwersum XYZ przed filtrowaniem {
+=8#Każde z trzech pól ma dwa możliwe znaki.
+~6#To liczba dla pojedynczej reguły.
+~4#To liczba po obu regułach.
+}
+
+::ENDO_13_13_02::Ile stanów spełnia R1 {
+=6#Reguła wyklucza 100 i 101.
+~4#To liczba po obu regułach.
+~8#Nie wszystkie stany spełniają R1.
+}
+
+::ENDO_13_13_03::Ile stanów spełnia obie reguły {
+=4#Stany 000, 001, 010, 110.
+~6#To liczba po każdej z reguł osobno.
+~8#To pełne uniwersum.
+}
+
+::ENDO_13_13_04::Jaki stan jest kontrprzykładem dla odwrotności R1 {
+=010#Y ma jeden, X zero.
+~110#Tu X i Y mają jeden.
+~001#Y nie ma wartości jeden.
+}
+
+::ENDO_13_13_05::Zbiór możliwości T1 {
+=010 i 110#Oba mają Y równe jeden.
+~110#To pomija 010.
+~001 i 000#Oba mają Y równe zero.
+}
+
+::ENDO_13_13_06::Zbiór możliwości T2 {
+=110#Jedyny zgodny stan z X równym jeden.
+~100#Narusza R1.
+~111#Narusza R2.
+}
+
+::ENDO_13_13_07::Zbiór możliwości T3 {
+=001#Jedyny zgodny stan z Z równym jeden.
+~011#Narusza R2.
+~000#Z ma zero.
+}
+
+::ENDO_13_13_08::Co oznacza pusty zbiór T4 {
+=Sprzeczność przyjętych warunków#Brak zgodnej karty nie ustala przyczyny.
+~Pewny błąd X#Nie ustalono tego.
+~Stan 111#Ten stan narusza R2.
+}
+
+::ENDO_13_13_09::Co powoduje podstawienie zera za U w T2 {
+=Sztuczny brak rozwiązania#Powstaje 100 naruszające R1.
+~Zachowuje poprawny 110#Podmieniono Y na zero.
+~Dodaje prawdopodobieństwo#Model nie zawiera rozkładu.
+}
+
+::ENDO_13_13_10::Wynik P według C1 i C3 w V1 {
+=010#C3 doprecyzowuje X równe zero dla tego samego P.
+~110#To wynik Q przy C2.
+~001#C1 wskazuje Y równe jeden.
+}
+
+::ENDO_13_13_11::Zbiór możliwości C4 przy V2 {
+=011 i 111#V2 zawiera tylko R1.
+~Zbiór pusty#Tak byłoby kontrfaktycznie przy V1.
+~010 i 110#Z ma tu zero.
+}
+
+::ENDO_13_13_12::Czy dwa dopuszczalne stany oznaczają po połowie prawdopodobieństwa {
+=Nie#Liczebność nie wyznacza rozkładu.
+~Tak zawsze#Brak dodatkowego założenia.
+~Tak dla każdego U#U jest nierozstrzygnięte.
+}
