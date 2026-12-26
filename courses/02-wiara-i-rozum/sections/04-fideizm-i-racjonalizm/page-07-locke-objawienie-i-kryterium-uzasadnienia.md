@@ -125,3 +125,111 @@ Teksty Locke'a omówiono w parafrazie polskiej, nie kopiując współczesnego t�
 **Kontynuacja wewnątrz kursu:** [Page 02 — Dei Filius](page-02-dei-filius-dwa-porzadki-poznania.md), [Page 03 — Newman](page-03-newman-zgoda-poznawcza-i-rozumowanie-konkretnych-racji.md), [Page 04 — Clifford i James](page-04-clifford-james-etyka-przekonan-i-decyzja.md), [Page 06 — Kant](page-06-kant-granice-rozumu-i-postulaty.md), [Sekcja 05 — synteza dialogu](../05-podsumowanie/page-03-synteza-dialog-wolnosc-i-uczciwosc-argumentacji.md).
 
 Recenzja filozoficzna i teologiczna oraz próba importu Moodle pozostają otwarte. Nie zmieniono systemu oceniania ani konfiguracji kursu.
+
+
+## 8. 🔍 Warsztat: pamięć racji, aktualny stan uzasadnienia i stopnie asercji
+
+### 8.1. Racja zapamiętana a racja dostępna
+
+Rozdział XVI księgi IV *Essay* (szczególnie §§1–5) pozwala uzupełnić rozważania o rozumie i objawieniu o trudność niezależną od samopotwierdzającej się pewności. Locke zauważa, że człowiek nie może w każdej chwili odtwarzać wszystkich argumentów, na których kiedyś oparł swoje przekonania. Pamięć wcześniejszego, uczciwego badania może pozwalać zachować stanowisko. Jest jednak czymś innym niż ponowne przedstawienie jego pełnych przesłanek i nie stanowi gwarancji, że pierwotna ocena była dobra. Jeśli pojawiają się nowe racje lub ujawnia się pominięcie, warto rozpoznać, czy zmieniają one wcześniej ustaloną ocenę. Różnica poglądów nie uprawnia do żądania bezmyślnej zgody z autorytetem rozmówcy. To rekonstrukcja myśli filozofa, nie nowo odkryty tekst objawienia.
+
+Z perspektywy praktycznej oddzielmy trzy sytuacje: **mam argument**, **pamiętam, że kiedyś go rozważyłem**, **pamiętam tylko konkluzję**. W pierwszej można przedstawić racje do wspólnego sprawdzenia. W drugiej warto znaleźć notatki, jeśli okoliczności wymagają aktualnego uzasadnienia. W trzeciej nie wolno podawać pamięci konkluzji za zapamiętanie całego uzasadnienia. Jedna osoba może przejść przez wszystkie trzy sytuacje bez zmiany osobistego przekonania. Raport o dostępnej dokumentacji mimo to powinien się zmienić.
+
+W ćwiczeniu posłużymy się trzema roboczymi stanami zapisów: D – dane pozwalają przedstawić racje do oceny; P – zachowano pamięć uprzedniej analizy, ale aktualnie nie da się przedstawić wszystkich danych; B – brakuje podstawy umożliwiającej sprawdzenie danego wniosku. Są to etykiety dostępności uzasadnienia, nie skala wiary ani cyfrowy odpowiednik Locke'owskich stopni prawdopodobieństwa. Nawet D nie dowodzi automatycznie, że argument jest prawdziwy. Zbadanie kompletnego argumentu może ujawnić jego wadę.
+
+### 8.2. Rozwiązany przykład: karta historii wystawy
+
+Fikcyjna grupa redaguje przewodnik po wymyślonym archiwum. Zdanie Q brzmi: „W niedzielę ekspozycję w sali A zwiedziło więcej uczestników niż w sali B”. Wydawca chce umieścić je pod fotografią. Dwie osoby przygotowują kartę opisową. Osoba X pamięta, że wcześniej przeanalizowała zestawienie, osoba Y ma obecnie dostęp do dokumentów. Nie badamy ich przekonań religijnych, a wszystkie liczby są wymyślone.
+
+| Karta | Stan dokumentu | Informacja |
+|---|---|---|
+| K1 | Wersja z poniedziałku, zapisana | A: 18 wejść; B: 12 wejść |
+| K2 | Wersja z niedzieli, zapisana | A: 10 wejść; B: 9 wejść |
+| K3 | Notatka X | „Sprawdziłem zestawienia; A miało więcej osób” bez daty i kopii rachunku |
+| K4 | Informacja organizatora | Liczono wejścia, nie unikalnych odwiedzających |
+| K5 | Uzupełnienie środy | Z niedzieli brakuje jednej części rejestru B |
+
+Jeżeli sprawdzimy wyłącznie K2 i rozpatrujemy zapisane wejścia, różnica wynosi 10 − 9 = 1. K1 wskazuje różnicę 18 − 12 = 6, lecz dla innego dnia. Włączenie tej liczby do dowodu Q bez sprawdzenia czasu byłoby błędem. K3 może być uczciwym wspomnieniem, ale aktualnie nie pokazuje, z której wersji korzystano. K4 pozwala natomiast zakwestionować zamianę słowa „wejścia” na „uczestnicy”. K5 ogranicza kompletność niedzielnego rejestru i zmienia znaczenie wcześniej poprawnego porównania rekordów.
+
+Wniosek Y: dokumenty D pozwalają uzasadnić zdanie wąskie „w dostępnej wersji niedzielnego zestawienia A zawiera 10 odnotowanych wejść, B 9”. Nie pozwalają wykazać Q, czyli porównania wszystkich unikalnych uczestników w obu salach. Zgoda na wąskie zdanie nie jest zgodą na szerokie. Wniosek X z K3 pozostaje zapamiętaną konkluzją, a nie samodzielnym dowodem Q; potrzebuje odtworzenia kontekstu. Nie trzeba przypisywać X kłamstwa, by odrzucić propozycję podpisu.
+
+Rozważmy dwa możliwe uzupełnienia. Jeśli brakująca karta B zawiera zero dodatkowych wejść, liczba zapisów B pozostaje 9. Jeśli zawiera cztery nowe, wcześniej nieobecne wpisy, B ma 13 zapisanych wejść, czyli o trzy więcej niż A. W obu wariantach nie znamy liczby odrębnych uczestników. W pierwszym wariancie różnica wąska się utrzymuje, w drugim odwraca. Żaden nie potwierdza jeszcze porównania osób. Informacja o zakresie nie jest drobną korektą stylistyczną: wpływa na prawdziwość tego, co się głosi.
+
+Wersja podpisu zatwierdzona na ćwiczeniu: „W zachowanej części niedzielnego zestawienia zarejestrowano 10 wejść do A i 9 do B. Zestawienie B jest niepełne, a wejścia nie są liczbą osób”. Uczestnik może zamiast tego zaproponować wstrzymanie podpisu porównawczego. Nie wybieramy wersji na podstawie sympatii do redaktora X lub Y. Wybór uzasadniamy wspólnym zakresem dokumentu.
+
+### 8.3. Rozwiązany przykład: czy nowa racja obala stare zdanie?
+
+Fikcyjna czytelnia przeprowadziła ankietę dotyczącą dostępności drukowanego przewodnika. W archiwum zapisano 12 odpowiedzi „tak” i 8 odpowiedzi „nie” w grupie dwudziestu czytelników. Pierwsze zdanie U brzmi: „w tej ankiecie większość respondentów uznała przewodnik za dostępny”. Drugie zdanie V: „przewodnik jest dostępny dla każdego odwiedzającego”. Trzecie W: „większość odpowiedzi w drugiej ankiecie również jest pozytywna”.
+
+Przy zastrzeżeniu, że nie pomijamy innych odpowiedzi, U jest poparte zapisem 12/20 = 60 procent. V nie wynika z U: osiem odpowiedzi jest negatywnych, a osoby spoza próby nie są objęte pomiarem. W nie jest na razie rozstrzygnięte. Późniejsze badanie z inną grupą daje 8/20 = 40 procent odpowiedzi pozytywnych. To racja przeciw W, ale nie obala historycznego U, które odnosi się do pierwszego zbioru. Zmienia natomiast możliwość uogólnienia o typowym doświadczeniu odwiedzających. 
+
+Jeszcze inna wiadomość ujawnia, że pierwsze zestawienie zawierało trzy podwójnie policzone odpowiedzi pozytywne. Wariant skorygowany daje 9 odpowiedzi pozytywnych i 8 negatywnych wśród 17 różnych respondentów. Po korekcie nadal większość wynosi 9/17, około 52,9 procent. Wniosek U utrzymał się, ale jego wcześniej podana podstawa i wielkość uległy zmianie. Nie wolno już przytaczać wartości 60 procent jako skorygowanego wyniku. Nie każda zmiana racji wymaga zmiany konkluzji, natomiast aktualizacja opisu musi być uczciwa.
+
+### 8.4. 📝 Zadania do samodzielnej pracy
+
+**A. Zmiana dnia.** W karcie E zapisano w poniedziałek 8 wejść do A i 11 do B. W karcie F we wtorek zapisano 16 do A i 10 do B. Karta G informuje, że powtarzające się wejścia nie były identyfikowane. Redaktor pamięta, że „w poniedziałek A było liczniejsze”. Określ różnicę w każdym dniu, klasyfikuj możliwość sprawdzenia i ułóż dwa zdania, które można umieścić w przewodniku. Wyjaśnij, dlaczego samo wspomnienie nie uchyla wyniku E.
+
+**B. Korekta zakresu.** W fikcyjnej ankiecie 13 z 20 odpowiedzi jest pozytywnych. Okazuje się, że sześć odpowiedzi pozytywnych jest kopiami już liczonych formularzy. Przy założeniu, że pozostałe są unikalne, oblicz poprawiony odsetek. Porównaj stan przed i po korekcie i wyjaśnij, czy zmiana dotyczy jedynie dokładności liczby, czy także konkluzji o większości. Zapisz założenie o unikalności w miejscu widocznym dla odbiorcy.
+
+**C. Wzajemne wymagania.** Dwoje redaktorów ma dwie różne konkluzje na temat wymyślonego eseju. Pierwszy zachował pełną kartę z trzema przesłankami, drugi zachował tylko notatkę o wcześniejszej analizie. Zamień ich role i wypisz, co powinno pozostać bez zmiany w kryterium oceny. Nie przyznawaj racji na podstawie identyfikacji autora, jego przekonań albo grupy.
+
+### 8.5. Klucz i rubryka warsztatu
+
+A: poniedziałek A − B = −3, wtorek A − B = +6. D dla odczytu zapisanych wejść; P lub B dla pamięci redaktora zależnie od tego, czy zachowała się informacja o analizie. Poprawnie: „W poniedziałkowym dokumencie zapisano mniej wejść do A niż B; we wtorkowym więcej. Rejestry nie umożliwiają porównania liczby unikalnych osób”. Wspomnienie można sprawdzić, nie wykluczając pomyłki dnia.
+
+B: 13/20 = 65 procent; po usunięciu sześciu kopii 7/14 = 50 procent. Po korekcie nie ma większości, lecz równy podział (przy podanych założeniach). Zapis historyczny zostaje opisany jako supersedowany, a nie potajemnie podmieniony. 
+
+C: to samo kryterium dla obu osób: dostępność przesłanek umożliwia ich badanie, ale nie przesądza poprawności; pamięć poprzedniej oceny nie jest kompletnym argumentem. Po zamianie osób status kart pozostaje ten sam. Żadna osoba nie jest zredukowana do etykiety racjonalna lub nieracjonalna.
+
+| Kryterium | Punkty |
+|---|---:|
+| A: poprawne dwa rachunki i oddzielenie dni | 0–2 |
+| A: różnica między wejściem, osobą i wspomnieniem | 0–2 |
+| B: poprawna zmiana licznika i mianownika | 0–2 |
+| B: zmiana konkluzji i jawne założenie | 0–2 |
+| C: zachowanie identycznego kryterium i ograniczeń | 0–2 |
+
+Maksimum 10 punktów, bez zmiany oceniania kursu. Jeśli uczestnik nie potrafi odtworzyć jednego rachunku, może powrócić do kart, nie musi ujawniać prywatnych poglądów.
+
+```mermaid
+flowchart TD
+ A["Konkluzja i jej dawny kontekst"] --> B["Sprawdz aktualnie dostepne racje"]
+ B --> C{"Czy nowa informacja dotyczy tego samego zdania?"}
+ C -->|Nie| D["Ogranicz nowy wniosek do nowego zakresu"]
+ C -->|Tak| E["Ponownie ocen przeslanki i rachunek"]
+ E --> F{"Czy zmienil sie wniosek?"}
+ F -->|Tak| G["Zapisz korekte i powod"]
+ F -->|Nie| H["Zachowaj wniosek, aktualizuj uzasadnienie"]
+ D --> I["Udostepnij jawny zakres i braki"]
+ G --> I
+ H --> I
+```
+
+Alternatywa: najpierw ustal pierwotne zdanie, następnie zbadaj, czy nowsza informacja odnosi się do jego zakresu. Jeśli tak, ponownie oceń przesłanki. W razie zmiany zapisz poprawioną konkluzję i przyczynę; gdy wniosek się utrzymuje, uaktualnij racje. Jeżeli informacja dotyczy innego zakresu, nie przypisuj jej nieuzasadnionej mocy obalającej.
+
+### 8.6. Wizualizacja i projekt H5P
+
+[Autorska infografika statyczna SVG – wniosek i dostępność racji](locke-racje-i-korekta.svg). Grafika pokazuje cztery kroki warsztatu; wszystkie liczby są syntetyczne. Alternatywa tekstowa: wersja pierwotna 13/20; ujawnienie sześciu kopii pozytywnych; wersja skorygowana 7/14; większość zmienia się w równy podział. 
+
+**Projekt nieoperacyjny:** w tej sekcji nie ma potwierdzonego formatu wizualnego H5P. Nie utworzono pakietu ani animacji. Proponowana prezentacja interaktywna (dopiero po potwierdzeniu bibliotek) przewiduje pięć działań, kolejno odsłaniających części oryginalnego rysunku:
+
+| Ekran | Działanie | Informacja zwrotna |
+|---|---|---|
+| 1 | Wskaż pierwotny mianownik 20 | Dane dotyczą formularzy przed korektą |
+| 2 | Odsłoń kartę sześciu kopii | Kopie zmieniają licznik oraz mianownik |
+| 3 | Wybierz 7/14, nie 7/20 | Usunięcie kopii dotyczy obu liczb |
+| 4 | Wybierz relację większość/równy podział | 50 procent oznacza równy podział |
+| 5 | Uporządkuj zapis korekty: stary wynik, przyczyna, nowy wynik | Historia i aktualne dane muszą być rozróżniane |
+
+Proponowane odsłanianie jest wyzwalane przez użytkownika, bez automatycznych zmian, migotania, dźwięku i limitu czasu. Klawiatura i tekstowa wersja pięciu ekranów są równoważne; punktacja 0–5 wyłącznie do samokontroli. Przy zmniejszonym ruchu należy wyświetlić kolejne stany bez efektów animacji. Wersja tekstowa powyżej nie wymaga H5P.
+
+### 8.7. Źródła i materiały uzupełniające
+
+- Locke, *Essay*, IV XVI, §§1–5: [English Philosophical Texts Online](https://englishphilosophy.org/locke/ehu/4/16?version=original); niezależne archiwum akademickie [Chinese University of Hong Kong](https://humanum.arts.cuhk.edu.hk/Philosophy/Locke/echu/cib4c16.htm). Tekst historyczny omawiamy w parafrazie.
+- [Katechizm Kościoła Katolickiego 156–159](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html): odrębność motywów wiary i argumentów dostępnych rozumowi. Katolicka nauka o wierze nie sprowadza jej do rachunku ankiet; ćwiczenie dotyczy wyłącznie twierdzeń empirycznych i rzetelnej komunikacji, nie mierzenia wiary.
+- 🇬🇧 Peter Millican, [2.4 John Locke](https://podcasts.ox.ac.uk/24-john-locke), Oxford Faculty of Philosophy, 16.03.2010, EN, video/audio i transkrypt, CC BY-NC-SA 2.0 UK według strony. Wskazać cel teorii poznania, nie traktować filmu jako dowodu szczegółowej interpretacji IV XVI.
+- 🇵🇱 Jacek Migasiński, multimedia Englishsquare.pl, [Empiryzm brytyjski: Locke — źródła i granice wiedzy](https://zpe.gov.pl/b/empiryzm-brytyjski-locke-zrodla-i-granice-wiedzy/P8F74mVXU), PL, film i ilustracja interaktywna, data nie podana w katalogu. Zidentyfikować zakres materiału; nie kopiować zasobów bez ustalenia ich indywidualnych licencji.
+- 🇵🇱 Englishsquare.pl, [audiobook — Empiryzm brytyjski: problemy i wyzwania](https://zpe.gov.pl/a/audiobook/De2FQ4bNO), PL, data niepodana, oznaczenie CC BY-SA 3.0 na stronie przy materiale; to tekst w przekładzie B. J. Gaweckiego, nie pobieramy nagrania ani nie reprodukujemy przekładu.
+- 🇺🇸 Crash Course Philosophy, [Locke, Berkeley, & Empiricism](https://www.youtube.com/watch?v=5C-s4JrymKM), EN 15.03.2016, przywołany również w poprzedniej bibliografii. Link, bez potwierdzonej licencji na publikację. 
+
+Sprawdzono publiczne opisy i metadane 26.12.2026; nie odtwarzano nagrań. Brak własnego zweryfikowanego materiału RU/CZ/SK/ZH uniemożliwia przypisanie im autorytetu w tym warsztacie. Oryginalny schemat i zadania nie zależą od odtwarzania zewnętrznych mediów. Przykłady nie są nowym nauczaniem kościelnym ani rozstrzygnięciem prawnym.

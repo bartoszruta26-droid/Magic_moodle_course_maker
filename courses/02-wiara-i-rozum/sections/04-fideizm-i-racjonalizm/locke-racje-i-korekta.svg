@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Korekta racji i wniosku</title>
+<desc id="desc">Cztery kroki: 13 z 20 odpowiedzi pozytywnych, sześć z nich to kopie, po korekcie 7 z 14, równy podział zamiast większości.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="92" fill="#183c62"/>
+<g font-family="sans-serif" fill="#fff">
+<text x="36" y="43" font-size="32" font-weight="bold">KOREKTA RACJI I WNIOSKU</text>
+<text x="36" y="73" font-size="18">Locke • fikcyjna ankieta • sprawdzamy dane, nie przekonania</text>
+</g>
+<g fill="#fff" stroke="#71839a" stroke-width="2">
+<rect x="36" y="120" width="425" height="199" rx="14"/>
+<rect x="499" y="120" width="425" height="199" rx="14"/>
+<rect x="36" y="341" width="425" height="199" rx="14"/>
+<rect x="499" y="341" width="425" height="199" rx="14"/>
+</g>
+<g font-family="sans-serif" fill="#172f47">
+<text x="62" y="158" font-size="24" font-weight="bold">1. Pierwotny zapis</text>
+<text x="62" y="224" font-size="50" font-weight="bold">13 / 20</text>
+<text x="62" y="270" font-size="24">65% — większość</text>
+<text x="525" y="158" font-size="24" font-weight="bold">2. Ujawnienie kopii</text>
+<text x="525" y="224" font-size="50" font-weight="bold">−6 / −6</text>
+<text x="525" y="270" font-size="21">6 kopii odpowiedzi pozytywnych</text>
+<text x="62" y="379" font-size="24" font-weight="bold">3. Nowe zestawienie</text>
+<text x="62" y="445" font-size="50" font-weight="bold">7 / 14</text>
+<text x="62" y="491" font-size="21">7 pozytywnych, 7 negatywnych</text>
+<text x="525" y="379" font-size="24" font-weight="bold">4. Nowy wniosek</text>
+<text x="525" y="445" font-size="50" font-weight="bold">50%</text>
+<text x="525" y="491" font-size="24">Równy podział</text>
+</g>
+<rect x="36" y="563" width="888" height="48" rx="10" fill="#183c62"/>
+<text x="58" y="594" font-family="sans-serif" fill="white" font-size="21">Zachowaj historię, podaj przyczynę korekty i aktualny zakres.</text>
+</svg>
