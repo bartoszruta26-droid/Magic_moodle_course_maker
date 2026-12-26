@@ -126,3 +126,110 @@ flowchart TD
 - [John Schellenberg: The Hiddenness Argument and the Contribution of Philosophy (1/5), YouTube](https://www.youtube.com/watch?v=7hBpZ-ystOg) — publiczne metadane wykładu filozofa z kanadyjskiej uczelni; nie odtwarzano materiału, nie potwierdzono licencji na reprodukcję. Zadania wykonuje się z pomocą tekstowych źródeł, bez nagrania.
 
 Temat i dostępność publicznych odsyłaczy sprawdzono 25 grudnia 2026 r. Wersji słowackiej odpowiedniego materiału nie potwierdzono w tej kwerendzie. Nie kopiujemy tekstów, tłumaczeń ani nagrań. **Synteza:** rzetelna analiza argumentu z ukrycia wymaga odróżnienia jego struktury, przesłanek i zakresu. Szacunek dla osób wierzących i niewierzących pozwala prowadzić tę analizę bez wymuszania deklaracji i przypisywania nieznanych motywów.
+
+
+## 10. 🧩 Pracownia syntezy: czy dwa warunki występują u tego samego podmiotu i w tym samym czasie?
+
+W publicznym abstrakcie rozdziału *Nonresistant Nonbelief* (2015) Schellenberg wyraźnie odnosi się do przypadków obecnych lub zaistniałych w przeszłości. To ważne dopowiedzenie do skrótu N z §3. W tej części nie próbujemy poszukiwać takich przypadków w biografiach uczestników ani porządkować ludzi według przypisanych im motywów. Badamy tylko formalny warunek, według którego określone własności musiałyby wystąpić równocześnie u jednego podmiotu, aby można było uznać dany przypadek za przykład określonej przesłanki.
+
+Wprowadźmy autorski, neutralny model logiczny: A(x,t) oznacza, że abstrakcyjny element x ma właściwość A w chwili t, B(x,t) — że ma własność B w tej chwili. Zdarzenie E zachodzi, jeśli istnieje para element–chwila, dla której obie własności zachodzą jednocześnie:
+
+- E = ∃x∃t [A(x,t) ∧ B(x,t)].
+- L = [∃x∃t A(x,t)] ∧ [∃x∃t B(x,t)].
+
+Z E wynika L. Czy z L wynika E? Nie zawsze. Pierwsze zdanie wymaga tego samego świadka dla obu warunków, drugie dopuszcza dwa różne elementy lub dwie różne chwile. Wyraz „świadek” ma tutaj znaczenie logiczne: element spełniający warunek wewnątrz danego modelu. Nie oznacza osoby uczestniczącej w badaniu, wiarygodnego zeznania o zdarzeniu ani świadectwa religijnego.
+
+Model jest celowo neutralny i nie reprodukuje pełnego argumentu Schellenberga. Nie utożsamiamy jego przesłanki o niewierze nieopornej z dwoma komputerowymi polami w formularzu. W debacie istotne są także zakres zdolności do relacji, kryterium oporu i charakter związku z przekonaniem o istnieniu Boga. Analiza logiczna uczy jedynie, że nie wolno zestawiać warunków wziętych z różnych przypadków i wnioskować o ich koniunkcji w jednym przypadku.
+
+### 10.1. Przykład rozwiązany: fikcyjny zbiór kart z wystawy
+
+Na potrzeby wystawy przygotowano kartoteki dwóch abstrakcyjnych modeli M i K. Każdy model jest opisywany w dwóch hipotetycznych chwilach t1 i t2. A to obecność litery A na karcie, B — obecność litery B. Nie używamy przekonań, życiorysów ani danych realnych osób. W pierwszej serii mamy:
+
+| Element | Chwila | A | B | A ∧ B |
+|---|---|---|---|---|
+| M | t1 | Tak | Nie | Nie |
+| M | t2 | Nie | Tak | Nie |
+| K | t1 | Nie | Tak | Nie |
+| K | t2 | Tak | Nie | Nie |
+
+Istnieją dwa wystąpienia A i dwa wystąpienia B. W obu wierszach M występuje co najmniej jedna z właściwości, podobnie w obu wierszach K. Zdanie L jest prawdziwe. E pozostaje fałszywe w obrębie zamkniętego, czteroelementowego zbioru par. Nie ma ani jednej pary element–chwila, w której obie właściwości byłyby jednocześnie obecne. To kontrmodel dla L → E. Dodatkowo każdy z dwóch elementów ma A i B w różnych chwilach, więc nawet bardziej szczegółowe stwierdzenie „istnieje jeden element, który kiedyś miał A i kiedyś miał B” nie wystarcza do E.
+
+W drugiej, odrębnej serii organizator przestawia litery B, zachowując po dwie litery A i B w zbiorze:
+
+| Element | Chwila | A | B | A ∧ B |
+|---|---|---|---|---|
+| M | t1 | Tak | Tak | Tak |
+| M | t2 | Nie | Nie | Nie |
+| K | t1 | Nie | Tak | Nie |
+| K | t2 | Tak | Nie | Nie |
+
+L nadal jest prawdziwe. Teraz E również jest prawdziwe, ponieważ wystarcza pojedyncza para M,t1. Liczebności marginalne A i B nie zmieniły się, natomiast współwystąpienie zmieniło się z 0/4 na 1/4 w tym sztucznym ćwiczeniu. Żaden z tych ułamków nie przedstawia rozkładu przekonań ludzi. Uczymy się sprawdzać relację w obrębie tak zdefiniowanego modelu, a nie przeprowadzać ankiet dotyczących sumienia lub rozpoznawać czyjś opór.
+
+### 10.2. Zadanie samodzielne: przeszłość, teraźniejszość i brak danych
+
+W zestawie trzecim są trzy abstrakcyjne elementy P, Q i R. Czas H oznacza moment historyczny modelu, czas T jego moment obecny. Zapis ? oznacza niewiadomą, nie odpowiedź negatywną.
+
+| Element | A(H) | B(H) | A(T) | B(T) |
+|---|---|---|---|---|
+| P | Tak | Tak | Nie | Tak |
+| Q | Tak | Nie | Tak | ? |
+| R | ? | Nie | Nie | Nie |
+
+1. Czy istnieje para element–chwila spełniająca oba warunki w przeszłości?
+2. Czy istnieje potwierdzona para spełniająca oba warunki w chwili obecnej?
+3. Czy można dowieść, że żadna para w chwili obecnej ich nie spełnia?
+4. Czy wyłączenie wszystkich kart historycznych pozwala orzekać o całym przedziale H–T?
+
+**Klucz:** 1. Tak: P w H. 2. Nie potwierdzono żadnej aktualnej pary: P ma nie-A, R nie-A, a Q ma A przy nieustalonym B. 3. Nie: w Q nie znamy B(T). Brak potwierdzonego świadectwa aktualnego nie stanowi dowodu, że nie istnieje żaden przypadek aktualny. 4. Nie: przesłanka odnosząca się również do przeszłości może być spełniona mimo braku potwierdzonego przykładu w teraźniejszości. To rozumowanie pozostaje w zakresie papierowych danych i wskazanych chwil.
+
+### 10.3. Rozróżnienie polemiki z formą i ze sformułowaniem przesłanki
+
+Fikcyjna recenzja argumentu zawiera pięć zdań:
+
+- R1: „W abstrakcyjnym modelu A i B występują, ale u różnych elementów”.
+- R2: „Obie własności występują u tego samego elementu, lecz w innych chwilach”.
+- R3: „W jednej parze wystąpiły razem A i B”.
+- R4: „Nie znamy wartości jednego z warunków w rozważanej parze”.
+- R5: „Ponieważ w teraźniejszości nie potwierdzono pary, żadna nie istniała w przeszłości”.
+
+Napisz po jednej krótkiej odpowiedzi na każdą recenzję. Przed odpowiedzią zaznacz, czy chodzi o sprawdzenie świadka, zakres czasu, brak danych lub niedozwolone wnioskowanie.
+
+**Klucz:** R1 dotyczy różnego świadka; nie uzasadnia E. R2 dotyczy różnego czasu; też nie uzasadnia E. R3 dostarcza świadka E w modelu. R4 jest niewiadomą, która może uniemożliwić rozstrzygnięcie E, chyba że jest już potwierdzona inna para spełniająca oba warunki. R5 stanowi niedozwolone przejście od braków dotyczących T do twierdzenia o H. Przedstaw swoje uzasadnienie bez wprowadzania pojęć religijnych, a dopiero w dyskusji końcowej odnieś je do struktury przesłanki egzystencjalnej u Schellenberga.
+
+Zadanie transferowe: przeczytaj abstrakty rozdziałów *The Main Premise* i *Nonresistant Nonbelief*. Zapisz, gdzie autor określa otwartość relacji oraz gdzie uwzględnia niewiarę nieoporną występującą w przeszłości. Następnie napisz krótką notatkę rozróżniającą: (a) sprawdzanie formalnej poprawności wnioskowania, (b) argumentowanie na rzecz przesłanki odnoszącej się do rzeczywistości, (c) osobiste przeświadczenie rozmówcy. Nie żądaj podania świadków z własnego otoczenia. Można krytykować przesłankę argumentu lub ją popierać bez oceniania cudzej moralności.
+
+**Przykładowa odpowiedź:** logiczny schemat może być poprawny także wtedy, gdy co do prawdziwości którejś przesłanki istnieje zasadniczy spór. Uzasadnienie, że warunki N mają rzeczywisty przypadek, to coś więcej niż ułożenie spójnych kart. Katolickie nauczanie o dobrowolności aktu wiary (*Dignitatis humanae* 10) stanowi odrębne źródło doktrynalne; nie jest ogólnym kryterium klasyfikacji konkretnych uczestników według własności A i B. Nie rozstrzygamy aktualnego prawa państwowego ani osobistych deklaracji. Oceniamy wyłącznie czytelność rozumowania.
+
+### 10.4. 🗺️ Infografika i H5P
+
+[Autorska infografika statyczna SVG: ten sam element i chwila](ukrycie-wspolny-swiadek.svg)
+
+```mermaid
+flowchart TD
+    A["Występują A oraz B"] --> B{"Ten sam element?"}
+    B -->|Nie| C["Ta para nie jest świadkiem E"]
+    B -->|Nieznane| F["Nazwij niewiadomą"]
+    B -->|Tak| D{"Ta sama chwila?"}
+    D -->|Nie| C
+    D -->|Tak| E["Sprawdź jednoczesność A i B"]
+    D -->|Nieznane| F
+    E --> G["Jeśli oba tak: świadek E"]
+    F --> H["Nie wyprowadzaj negacji z braku danych"]
+```
+
+**Tekst alternatywny:** występowanie obu własności z osobna nie wystarcza. Trzeba ustalić ten sam element, tę samą chwilę i jednoczesne spełnienie warunków. Jeśli któregoś elementu metryki brakuje, oznacz niewiadomą. Potwierdzone wspólne wystąpienie daje E w zdefiniowanym modelu.
+
+**Dostępny storyboard H5P, pięć ekranów i sześć działań (nieoperacyjny):** nie znaleziono zgodnego lokalnego wzorca interaktywnej prezentacji lub mapy dla sekcji 05. Nie utworzono ani nie uruchomiono pakietu. Ekran 1 odkrywa litery A i B na oddzielnych kartach, pytanie: czy L jest prawdziwe? Tak. Ekran 2 odsłania indeksy M,t1 i M,t2, pytanie: czy to jedna para? Nie. Ekran 3 pokazuje dwie tabele; dwie akcje: wskaż liczbę świadków w pierwszej (0) i drugiej (1) serii. Ekran 4 ujawnia zestaw H/T; akcja: rozpoznaj, czy istnieje potwierdzony przykład historyczny (tak: P,H). Ekran 5 pokazuje Q,T z nieznanym B; pytanie: czy dowiedziono braku współwystąpienia w T? Nie. Informacja zwrotna wyjaśnia różnice między świadkiem, brakiem świadka i niepełną informacją. Przycisk do odsłaniania treści, przyciski dalej/wstecz, dostęp klawiaturowy i tekstowe etykiety, statyczny widok całego schematu oraz powyższe tabele zamiast animacji. Brak automatycznego dźwięku, migotania, limitu czasu i wartościowania przekonań. Jeden punkt samooceny za akcję; oceny kursu bez zmian.
+
+**Rubryka (12 pkt):** 4 za zadania H/T (po jednym za każde), 2 za kontrmodel L→E, 2 za odpowiedzi R1–R5 w pełnym zakresie, 2 za poprawne rozróżnienie formy i przesłanki, 2 za transfer do źródła i rozpoznanie ograniczeń.
+
+### 10.5. Źródła i media uzupełniające
+
+- J. L. Schellenberg, [The Main Premise](https://academic.oup.com/book/12756/chapter-abstract/162881112), [Nonresistant Nonbelief](https://academic.oup.com/book/12756/chapter-abstract/162882186), Oxford University Press, 2015, EN, dostępne abstrakty tekstów autora, nie deklarujemy pełnej lektury książki.
+- [The Hiddenness Argument and the Ground of Its Soundness](https://ojs.tnkul.pl/index.php/rf/article/view/16488), *Roczniki Filozoficzne*, 2021, odrębny głos w polemice; nie utożsamiamy go z argumentem autora ani ze stanowiskiem Magisterium.
+- [The Hiddenness Argument and the Contribution of Philosophy 3/5](https://www.youtube.com/watch?v=3ce7WipX_Ek), John L. Schellenberg, około 2017, EN, Kanada, część serii autora.
+- [How Is God Silent](https://www.youtube.com/watch?v=dCka_Zg7ELQ), Michael Rea, Henry Center, 03.04.2012, EN, USA, wykład przedstawiający odrębne ujęcie zagadnienia.
+- [How Is God Silent — Interviewing Michael Rea](https://www.youtube.com/watch?v=oYBkGKyG4OM), Henry Center, Michael Rea, 03.04.2012, EN, wywiad związany z wykładem, nie niezależny dowód.
+- [The Hiddenness Argument and the Contribution of Philosophy 1/5](https://www.youtube.com/watch?v=7hBpZ-ystOg), John L. Schellenberg, około 2017, EN, Kanada; wcześniejszy wykład z tej samej serii, nie niepowiązane świadectwo.
+
+Publiczne adresy i metadane potwierdzono 26.12.2026; nagrań nie odtwarzano ani nie kopiowano, nie potwierdzono licencji redystrybucji. Nie potwierdzono nowych trafnych nagrań PL/CZ/SK/RU/ZH w tym przebiegu, nie zastępujemy ich przypadkowymi adresami. Praca na abstraktach i fikcyjnych tabelach nie wymaga odtwarzania filmu.

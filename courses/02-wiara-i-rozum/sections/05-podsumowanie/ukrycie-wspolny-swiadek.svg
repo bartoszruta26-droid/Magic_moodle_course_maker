@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Wspólny świadek: ten sam element i ta sama chwila</title>
+<desc id="desc">W pierwszej tabeli są dwa A i dwa B, ale ani jednej wspólnej pary. W drugiej są również dwa A i dwa B, ale jedna wspólna para M t1. To wyłącznie fikcyjne karty logiczne.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/><rect width="960" height="88" fill="#183c62"/>
+<g font-family="sans-serif" fill="#fff"><text x="34" y="39" font-size="29" font-weight="bold">Czy istnieje wspólny świadek E?</text><text x="34" y="68" font-size="18">Ta sama liczba A i B, lecz różna koniunkcja</text></g>
+<g fill="#fff" stroke="#71839a" stroke-width="2"><rect x="30" y="114" width="438" height="347" rx="12"/><rect x="492" y="114" width="438" height="347" rx="12"/></g>
+<g font-family="sans-serif" fill="#172f47" font-size="20">
+<text x="54" y="151" font-size="23" font-weight="bold">Seria 1 · E fałszywe</text><text x="516" y="151" font-size="23" font-weight="bold">Seria 2 · E prawdziwe</text>
+<text x="54" y="191">Para</text><text x="242" y="191">A</text><text x="309" y="191">B</text><text x="374" y="191">A ∧ B</text>
+<text x="516" y="191">Para</text><text x="704" y="191">A</text><text x="771" y="191">B</text><text x="836" y="191">A ∧ B</text>
+<text x="54" y="229">M,t1</text><text x="242" y="229">1</text><text x="309" y="229">0</text><text x="390" y="229">0</text>
+<text x="54" y="271">M,t2</text><text x="242" y="271">0</text><text x="309" y="271">1</text><text x="390" y="271">0</text>
+<text x="54" y="313">K,t1</text><text x="242" y="313">0</text><text x="309" y="313">1</text><text x="390" y="313">0</text>
+<text x="54" y="355">K,t2</text><text x="242" y="355">1</text><text x="309" y="355">0</text><text x="390" y="355">0</text>
+<rect x="507" y="203" width="408" height="37" rx="6" fill="#dbece8" stroke="#47767b"/>
+<text x="516" y="229">M,t1</text><text x="704" y="229">1</text><text x="771" y="229">1</text><text x="852" y="229" font-weight="bold">1</text>
+<text x="516" y="271">M,t2</text><text x="704" y="271">0</text><text x="771" y="271">0</text><text x="852" y="271">0</text>
+<text x="516" y="313">K,t1</text><text x="704" y="313">0</text><text x="771" y="313">1</text><text x="852" y="313">0</text>
+<text x="516" y="355">K,t2</text><text x="704" y="355">1</text><text x="771" y="355">0</text><text x="852" y="355">0</text>
+<text x="54" y="401" font-weight="bold">A: 2, B: 2 · E: 0/4</text><text x="516" y="401" font-weight="bold">A: 2, B: 2 · E: 1/4</text>
+<text x="54" y="432" font-size="16">1 = tak, 0 = nie</text><text x="516" y="432" font-size="16">Wspólny świadek: M,t1</text>
+</g>
+<rect x="30" y="491" width="900" height="96" rx="10" fill="#183c62"/>
+<g font-family="sans-serif" fill="#fff"><text x="480" y="527" font-size="23" text-anchor="middle" font-weight="bold">L nie wystarcza do E</text><text x="480" y="558" font-size="18" text-anchor="middle">Własności z różnych elementów lub chwil nie tworzą jednego świadka.</text></g>
+<text x="480" y="613" font-size="14" font-family="sans-serif" text-anchor="middle" fill="#172f47">Fikcyjne karty logiczne, nie pomiar przekonań osób · autorski schemat</text>
+</svg>
