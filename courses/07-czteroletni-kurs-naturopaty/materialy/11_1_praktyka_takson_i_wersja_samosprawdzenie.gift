@@ -1,0 +1,71 @@
+::NATU_FORM_11_01_01_etykiety::N-A i N-B są jawnie powiązane z T10. Ile ustalonych węzłów reprezentują? {
+=Jeden#Obie etykiety prowadzą do tego samego identyfikatora.
+~Dwa#To dwie etykiety, nie dwa węzły. 
+~Zero#T10 jest podany.
+}
+
+::NATU_FORM_11_01_02_homonim::N-A występuje dla T10 i T40. Co wynika z pisowni? {
+=Nie wystarcza do ustalenia tożsamości#Potrzebny identyfikator i kontekst.
+~T10 zawsze równa się T40#To arbitralne scalenie. 
+~T40 musi być literówką#Nie ma takiego dowodu.
+}
+
+::NATU_FORM_11_01_03_brak::N-E nie ma identyfikatora. Jak zapisać? {
+=Nieuzgodniony wpis z brakiem identyfikatora#Nie wymyślamy jednostki.
+~Nowy pewny takson#Brak danych nie jest nowym taksonem. 
+~Istniejący T10#Nie podano relacji.
+}
+
+::NATU_FORM_11_01_04_rodzic::S1 jest potomkiem G1, G1 potomkiem F1. Do jakiej rodziny wolno zgrupować S1? {
+=F1#To udokumentowana relacja w tej wersji.
+~F2#To inna gałąź. 
+~Brak rodziny#Rodzic jest jawny.
+}
+
+::NATU_FORM_11_01_05_ranga::O3 ma opis G1, którego dzieci to S1 i S2. Który gatunek można przypisać? {
+=Żaden jednoznacznie#Opis rodzajowy jest szerszy.
+~S1, bo jest pierwszy#To arbitralne przypisanie. 
+~Oba jednocześnie#Nie ma dowodu wspólnej identyfikacji.
+}
+
+::NATU_FORM_11_01_06_kopie::O1 zapisano na poziomie S1 oraz F1 jako dwa opisy tego samego O. Ile obiektów? {
+=Jeden#Dwa opisy nie tworzą osobnych obiektów.
+~Dwa#To liczba opisów. 
+~Trzy#Nie wynika z danych.
+}
+
+::NATU_FORM_11_01_07_synonim::T2 scalono do T3, co zrobić z O2 historycznie T2? {
+=Zachować zapis T2 i powiązanie z aktualnym T3#Identyfikator historyczny ma kontekst wersji.
+~Przypisać nowy losowy T#Relacja jest jawna. 
+~Usunąć O2#Zmiana katalogu nie oznacza zniknięcia obiektu.
+}
+
+::NATU_FORM_11_01_08_podzial::T4 rozdzielono na T6 i T7 bez dodatkowych cech obiektu. Co wiadomo? {
+=Mapowanie pozostaje wieloznaczne#Nie da się wybrać potomka.
+~Zawsze T6#Kolejność listy nie jest dowodem. 
+~Zawsze T7#Nie ma odpowiedniej informacji.
+}
+
+::NATU_FORM_11_01_09_usuwanie::T5 usunięto bez podanego następcy. Czy O5 na pewno nie istnieje? {
+=Nie#To status wpisu taksonomicznego, nie obiektu.
+~Tak#Nie można utożsamiać usunięcia wpisu z obiektem. 
+~O5 na pewno ma T3#Brak mapowania.
+}
+
+::NATU_FORM_11_01_10_liczniki::7 wpisów, 4 O, 5 par O-opis. Ile unikatowych obiektów? {
+=4#Unikatowe O jest jednostką.
+~7#To liczba wpisów. 
+~5#To liczba wersjonowanych opisów.
+}
+
+::NATU_FORM_11_01_11_kompletnosc::Gatunek podano w ostatnich opisach 2 z 4 obiektów. Jaki udział? {
+=50 procent#Mianownik to cztery unikatowe obiekty.
+~42,9 procent#To inna miara wśród kopii i wpisów. 
+~75 procent#To udział z ustaloną rodziną.
+}
+
+::NATU_FORM_11_01_12_korekta::O3 z F1 zmienia ostatni opis na G2, potomka F1. Czy rodzina się zmienia? {
+=Nie#Zapis staje się węższy, rodzina pozostaje F1.
+~Tak, na F2#Nie wynika z drzewa. 
+~O3 staje się drugim obiektem#Zmieniła się wersja opisu.
+}

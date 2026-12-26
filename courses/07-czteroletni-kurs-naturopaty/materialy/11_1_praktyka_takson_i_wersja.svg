@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="610" viewBox="0 0 1000 610" role="img" aria-labelledby="t d">
+<title id="t">Takson, nazwa i wersja</title>
+<desc id="d">A: N-A i N-B prowadzą do T10. B: F1 ma G1 i G2, G1 posiada S1 i S2. C: T2 i T3 scalają się w T3, T4 rozdziela się na T6 i T7, bez jednoznacznego przypisania obiektu. D: siedem wpisów, pięć par obiekt opis, cztery obiekty.</desc>
+<rect width="1000" height="610" rx="18" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#183247">
+<text x="35" y="46" font-size="27" font-weight="bold">Takson, etykieta i wersja • 4 kroki</text>
+<text x="35" y="71" font-size="15">Autorskie fikcyjne symbole • nie nazwy rzeczywistych organizmów</text>
+<rect x="25" y="92" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="45" y="125" font-size="21" font-weight="bold">A. Dwie etykiety, jedna jednostka</text>
+<rect x="60" y="162" width="110" height="46" rx="6" fill="#cfe5ff"/><text x="94" y="191" font-size="20">N-A</text>
+<rect x="60" y="232" width="110" height="46" rx="6" fill="#cfe5ff"/><text x="94" y="261" font-size="20">N-B</text>
+<path d="M170 185L300 220M170 255L300 220" stroke="#183247" stroke-width="3"/><rect x="300" y="194" width="130" height="52" rx="6" fill="#d8f6df"/><text x="339" y="226" font-size="22">T10</text>
+<text x="45" y="308" font-size="17">Liczba nazw ≠ liczba węzłów</text>
+<rect x="515" y="92" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="535" y="125" font-size="21" font-weight="bold">B. Węzły w hierarchii</text>
+<rect x="715" y="145" width="65" height="33" fill="#d8f6df"/><text x="736" y="168" font-size="19">F1</text>
+<path d="M747 178L650 204M747 178L850 204" stroke="#183247" stroke-width="3"/><rect x="620" y="204" width="65" height="33" fill="#cfe5ff"/><rect x="820" y="204" width="65" height="33" fill="#cfe5ff"/>
+<text x="640" y="227" font-size="19">G1</text><text x="840" y="227" font-size="19">G2</text><path d="M653 237L590 267M653 237L705 267M852 237L852 267" stroke="#183247" stroke-width="3"/>
+<g font-size="18"><text x="578" y="287">S1</text><text x="693" y="287">S2</text><text x="840" y="287">S3</text></g>
+<rect x="25" y="350" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="45" y="385" font-size="21" font-weight="bold">C. Zmiana wersji słownika</text>
+<g font-size="18"><text x="70" y="424">T2</text><text x="70" y="460">T3</text><text x="220" y="445">T3</text><text x="70" y="522">T4</text><text x="220" y="503">T6</text><text x="220" y="542">T7</text></g>
+<path d="M110 418L210 438M110 454L210 438" stroke="#155dc0" stroke-width="4"/><path d="M110 515L210 496M110 515L210 535" stroke="#a75413" stroke-width="4"/>
+<text x="285" y="445" font-size="17">scalenie</text><text x="285" y="523" font-size="17">rozdzielenie</text><text x="45" y="565" font-size="16">Dwa możliwe następstwa ≠ jeden odczyt</text>
+<rect x="515" y="350" width="460" height="235" rx="14" fill="#fff" stroke="#154d86" stroke-width="2"/>
+<text x="535" y="385" font-size="21" font-weight="bold">D. Różne jednostki liczenia</text>
+<rect x="550" y="409" width="210" height="32" fill="#cfe5ff"/><text x="776" y="431" font-size="18">7 wpisów</text>
+<rect x="550" y="456" width="150" height="32" fill="#ffe4c5"/><text x="716" y="478" font-size="18">5 opisów</text>
+<rect x="550" y="503" width="120" height="32" fill="#d8f6df"/><text x="686" y="525" font-size="18">4 obiekty</text>
+<text x="535" y="565" font-size="17">Nie zliczaj wersji i kopii jako nowych obiektów</text>
+</g>
+</svg>
