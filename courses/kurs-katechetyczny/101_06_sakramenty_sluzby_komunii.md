@@ -76,6 +76,32 @@ Wymyślona rodzina planuje tydzień wspólnego życia. Zamiast przypisywać wszy
 
 **Kryterium praktyczne:** prawidłowe rozróżnienie normy, przykładu organizacyjnego i pytania wymagającego specjalistycznej pomocy. W sytuacji faktycznego zagrożenia bezpieczeństwa nie stosuje się tej karty jako narzędzia wymuszania rozmowy ani pojednania. 
 
+## 9. Pracownia F — czytanie normy po jej zmianie
+
+[Benedykt XVI, Omnium in mentem](https://www.vatican.va/content/benedict-xvi/en/apost_letters/documents/hf_ben-xvi_apl_20091026_codex-iuris-canonici.html) [10] zmienił m.in. kanony 1008 i 1009 Kodeksu prawa kanonicznego, doprecyzowując opis posługi święceń oraz różnicę między episkopatem, prezbiteratem i diakonatem. [Łaciński tekst księgi IV KPK](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html) [11] pozwala odczytać kanony wraz z uwagami dotyczącymi zmian. Nie oznacza to, że każdy uczestnik potrafiący odczytać przepis może ustanawiać urząd lub przyznawać uprawnienia. W pracowni nie udzielamy święceń ani nie badamy ważności rzeczywistych święceń.
+
+Na pierwszej kartce umieść nazwę dokumentu, numer jednostki redakcyjnej i datę aktu. Na drugiej określ, czy dany fragment jest tekstem normy czy historycznym omówieniem. Na trzeciej zapisz, które twierdzenie można oprzeć na źródle, a które wymaga dodatkowego sprawdzenia. Karta porównawcza nie jest decyzją kanoniczną. Jeżeli w dokumentach spotykamy różne sformułowania, należy sprawdzić aktualność i zakres aktu, a nie wybierać wersji na podstawie tego, która wygodniej uzasadnia osobisty pogląd. Zmiany prawa trzeba odróżniać od dowolnego przekształcenia nauki o sakramencie.
+
+| Karta | Modelowy problem | Kierunek odpowiedzi |
+|---|---|---|
+| SC10 | Fragment starszego brzmienia kanonu opisano jako aktualny bez podania daty. | Sprawdzić akt zmieniający i bieżący tekst. |
+| SC11 | Zadania organizacyjne przypisano z góry każdej osobie noszącej określony tytuł. | Nie wyprowadzać zakresu konkretnego urzędu z samej nazwy. |
+| SC12 | Z różnicy zadań posługi wyprowadzono różną wartość człowieka. | Odróżnić stopień święceń i kompetencje od niezbywalnej godności osoby. |
+
+## 10. Pracownia G — Kościół domowy i służba bez wykluczenia
+
+W [KKK 1655–1658](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/vi_the_domestic_church.html) [12] opisano rodzinę w odniesieniu do wspólnoty wiary, życia chrześcijańskiego i kapłaństwa wspólnego ochrzczonych. W końcowej części zwrócono również uwagę na potrzeby osób samotnych. Nie wynika z tego, że wypełnianie zadań rodzinnych jest sakramentem święceń, a brak małżeństwa oznacza mniejszą godność. Nauczanie nie powinno być wykorzystywane do nakładania presji na osoby znajdujące się w różnych sytuacjach rodzinnych. Nie przypisujemy nikomu powołania i nie oceniamy jego stanu duchowego.
+
+W fikcyjnym centrum katechetycznym przygotowuje się spotkanie o służbie komunii. Uczestnicy proponują wyłącznie zadania edukacyjne i organizacyjne, np. przygotowanie czytelnego materiału i zapewnienie możliwości zadawania pytań. Nie rozdzielają kompetencji liturgicznych ani nie organizują symulowanego obrzędu. Dobierają sposób pracy tak, aby osoby żyjące samotnie również mogły skorzystać z materiału, bez konieczności publicznego wyjaśniania swojej sytuacji.
+
+| Karta | Sytuacja modelowa | Rozwiązanie |
+|---|---|---|
+| SC13 | W materiałach każdą pracę w rodzinie nazwano wykonywaniem kapłaństwa posługi. | Rozróżnić kapłaństwo wspólne i sakrament święceń. |
+| SC14 | Udział w lekcji uzależniono od ujawnienia sytuacji małżeńskiej. | Zapewnić możliwość analizy fikcyjnego przypadku bez ujawniania danych. |
+| SC15 | Organizator uznaje, że osoba samotna nie może uczestniczyć w służbie wspólnocie. | Sprawdzić KKK 1658 i respektować godność osoby. |
+
+Uczestnik przygotowuje krótką informację, która odróżnia nauczanie o sakramentach, formy odpowiedzialności i konkretną rolę edukacyjną. W ocenie nie uwzględniamy osobistych deklaracji. Zachowany H5P służy powtórzeniu wcześniejszej mapy sakramentów. Nowe karty wykorzystujemy w pracy ze źródłami bez wykonywania obrzędów.
+
 ## Bibliografia
 
 1. KKK. [The Sacraments at the Service of Communion](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three.html), 1534–1535, EN.
@@ -89,4 +115,8 @@ Wymyślona rodzina planuje tydzień wspólnego życia. Zamiast przypisywać wszy
 8. KPK. [Księga IV, skutki małżeństwa](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), kan. 1135–1136, EN.
 9. KPK. [Кодекс канонического права](https://www.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_russian.pdf#page=444), kan. 1135–1136, RU; odsyłacz do oficjalnej publikacji, bez kopiowania tekstu.
 
-Sprawdzenie odsyłaczy 26.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Materiał w rozbudowie do minimum 2500 słów; niezależna recenzja teologiczno-kanoniczna oraz pilotaż Moodle pozostają otwarte.
+10. Benedykt XVI. [Omnium in mentem](https://www.vatican.va/content/benedict-xvi/en/apost_letters/documents/hf_ben-xvi_apl_20091026_codex-iuris-canonici.html), 26.10.2009, EN.
+11. KPK. [Liber IV](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberIV_la.html), kan. 1008–1009, LA.
+12. KKK. [The Domestic Church](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/vi_the_domestic_church.html), 1655–1658, EN.
+
+Sprawdzenie odsyłaczy 26.12.2026; nowe odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Materiał w rozbudowie do minimum 2500 słów; niezależna recenzja teologiczno-kanoniczna oraz pilotaż Moodle pozostają otwarte.
