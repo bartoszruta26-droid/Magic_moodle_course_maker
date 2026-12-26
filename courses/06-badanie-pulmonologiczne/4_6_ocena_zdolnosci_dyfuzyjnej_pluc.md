@@ -423,6 +423,21 @@ Nie przenoś do przekazania samej liczby. [Tabela 4 standardu ERS/ATS](https://p
 
 **Ćwiczenie:** uzupełnij [kartę pochodzenia Hb (CSV)](materialy/4_6_karta_pochodzenia_hb.csv). Odczytaj wartość, jednostkę, datę, źródło i to, które pole skorygowano. Gdy nie potwierdzono użytego wyniku, napisz „źródło Hb niepotwierdzone”. Nie przeliczaj DLCO ani nie rozstrzygaj przyczyny różnicy na podstawie tych kart.
 
+### 4.6.3.12. Warsztat syntetyczny: cztery warstwy odczytu raportu
+
+Poniższe karty łączą wcześniej omówione zagadnienia w jedno zadanie bez wykonywania badania. Uczestnik odróżnia pomiar, jakość, odniesienie i okoliczności pomiaru. Standard interpretacyjny [ERS/ATS 2022, rycina 11](https://doi.org/10.1183/13993003.01499-2021) wyjaśnia zależność między DLCO, VA i KCO, w tym ograniczenia interpretacji KCO przy małym VA. Standard pomiarowy [ERS/ATS 2017, tabela 3 i tabela 4](https://doi.org/10.1183/13993003.00016-2016) rozdziela ocenę przydatności manewru i zestaw danych do raportu. Oba odsyłacze zweryfikowano 26.12.2026.
+
+| Karta | Fikcyjna informacja | Weryfikacja dokumentacyjna |
+| --- | --- | --- |
+| W1 | DLCO w dwóch raportach identyczna, różny procent wartości należnej | Ustal wersję odniesienia, jednostki i status korekt; nie stwierdzaj zmiany zmierzonej DLCO. |
+| W2 | VA mała; KCO w opisanym zakresie | Nie stwierdzaj normalizacji DLCO na podstawie KCO. |
+| W3 | Raport zawiera wynik oraz ostrzeżenie o nieoptymalnej sesji | Zachowaj oba pola, bez samodzielnego usuwania wyniku lub ostrzeżenia. |
+| W4 | Wartość Hb w notatce ma inną datę niż pomiar | Ustal, czy użyto tej wartości, nie wprowadzaj korekty samodzielnie. |
+| W5 | Dwa wyniki VA i TLC z różnych metod i dat | Odczytaj źródło, datę, warunki; nie przypisuj rozbieżności jednej przyczynie. |
+| W6 | Liczba podana bez jednostki | Zwróć się o pełny raport, nie zakładaj jednostki. |
+
+Interaktywna [mapa raportu DLCO (H5P)](h5p/04_06_raport_dlco.h5p) przedstawia cztery klikalne pola, wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z informacją zwrotną. Alternatywa tekstowa: najpierw identyfikacja wartości i jednostek, następnie jakości, odniesienia i warunków pomiaru. Te warstwy uzupełniają się; ani animacja, ani kolejność ekranów nie opisują rzeczywistej procedury pomiarowej. Zaliczenie polega na przygotowaniu kompletnej notatki z karty W1–W6, z odróżnieniem potwierdzonych danych od braków. Pakiet content-only wymaga bibliotek z manifestu; strukturę sprawdzono, test Moodle pozostaje otwarty.
+
 ## 4.6.4. Materiały audiowizualne i źródła internetowe
 
 [Omówienie standardu interpretacyjnego ERS/ATS](https://channel.ersnet.org/media-241-ersats-technical-standard-on-interpretive-strategies-for-routine-lung-function-tests), ERS Respiratory Channel, anglojęzyczna strona wydawcy. 6 XII 2026 potwierdzono tytuł i powiązanie z publikacją [2]. Nie potwierdzono odtwarzania, napisów ani praw do ponownego użycia. Zadanie nie wymaga nagrania: równoważny materiał stanowią tabela i opis procesu powyżej oraz rycina 11 w standardzie [2], bez kopiowania grafiki.
