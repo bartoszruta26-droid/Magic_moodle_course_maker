@@ -119,6 +119,38 @@ Załóżmy, że z sześciu planowanych aktywności cztery przeprowadzono w ustal
 Pakiet content-only wymaga zgodnych bibliotek H5P na platformie. Struktura ZIP, sumy kontrolne plików i cztery klatki pliku GIF zostały sprawdzone programowo. Działanie przejść, odtwarzanie GIF w docelowym rendererze, klawiatura, czytnik ekranu i import Moodle pozostają do pilotażu. Nie jest to potwierdzenie rzeczywistego uruchomienia aktywności.
 
 
+## 9. Pracownia szósta: wspólne zasady, które są zrozumiałe i wykonalne
+
+W *Amoris laetitia* 261–262 [3] Franciszek łączy wychowanie ze stopniowym rozwijaniem odpowiedzialnej wolności, a nie z drobiazgowym kontrolowaniem każdego zdarzenia. W fachowej analizie warto rozdzielić jasność zasad od liczby reguł. Rodzina może potrzebować niewielkiej liczby zrozumiałych i osiągalnych ustaleń, nawet jeśli dorośli mają wiele pomysłów wychowawczych. Uzgodnienie reguły powinno uwzględniać jej cel, wiek i możliwości dziecka, realne warunki organizacyjne oraz sytuacje, w których potrzebna jest zmiana planu.
+
+Prowadzący rozdaje kartę fikcyjnego tygodnia. Dorośli chcą wprowadzić spójny sposób przygotowania do zajęć, odpoczynku i wspólnej lektury. Nie wybieramy z góry konkretnych godzin dla rzeczywistych rodzin. Zadaniem kursanta jest przekształcenie abstrakcyjnych wymagań w komunikaty, których znaczenie można zrozumieć bez odgadywania intencji opiekuna.
+
+| Niejasne wymaganie | Pytanie do uzgodnienia | Przykład czytelniejszego zapisu |
+|---|---|---|
+| „Bądź zawsze grzeczny” | Jakiego zachowania oczekujemy w danej sytuacji? | Wysłuchujemy, nie poniżamy i możemy poprosić o przerwę. |
+| „Musisz się bardziej starać” | Co jest konkretnym zadaniem, a co wymaga pomocy? | Ustalimy jedną czynność możliwą do wykonania i potrzebne wsparcie. |
+| „Nie wolno ci pytać” | Czy dziecko rozumie sens reguły i może zwrócić uwagę na problem? | Możesz zadać pytanie; dorośli wyjaśnią, jak bezpiecznie postąpić. |
+| „Nie będziemy tego zmieniać” | Czy okoliczności i potrzeby rzeczywiście są identyczne? | Jeśli warunki się zmienią, omówimy nową wersję planu. |
+
+W materiale [UNICEF Asia Pacific: Positive parenting vs. strict parenting](https://www.unicef.org/asia-pacific/place-for-parents/positive-parenting) [8], EN, porównano wspierające podejście wychowawcze i sztywne wymagania, podkreślając znaczenie jasnych zasad i bezpieczeństwa. Uczestnik odszukuje fragment dotyczący objaśniania reguł i zaproponuje neutralną, fikcyjną odpowiedź. Nie traktujemy artykułu jako programu terapii rodzin lub uniwersalnej instrukcji postępowania.
+
+### Sześć przypadków współpracy i korekty
+
+1. **W13:** oboje opiekunowie uzgodnili zasadę, której sami nie potrafią wyjaśnić. Zapisz jej cel i przykład wykonania lub zaproponuj zmianę.
+2. **W14:** dorosły publicznie porównuje dziecko z innymi. Zaproponuj indywidualną, życzliwą informację dotyczącą zadania, nie wartości człowieka.
+3. **W15:** jeden opiekun zastępuje wcześniejszą regułę, ale drugi nie zna przyczyny. Ustal bezpieczny sposób przekazania zmiany i przygotuj jednoznaczny komunikat dla dziecka.
+4. **W16:** dziecko mówi, że boi się określonej aktywności. Nie traktuj obawy jako dowodu nieposłuszeństwa; ustal potrzebę ochrony i właściwego wsparcia.
+5. **W17:** dorosły chce udostępnić grupie szczegółową relację o prywatności dziecka. Na zajęciach użyj anonimowego fikcyjnego przykładu; art. 16 [Konwencji o prawach dziecka](https://www.unicef.org/child-rights-convention/convention-text) [6] dotyczy ochrony prywatności.
+6. **W18:** dziecko zapamiętało inny wariant ustalenia niż jeden z dorosłych. Nie każ mu udowadniać, że drugi się myli; dorośli powinni sami sprawdzić aktualny plan.
+
+### Próba poprawy komunikatu
+
+Prowadzący przekazuje modelowy komunikat: „Jeśli nie wykonasz zadania dokładnie po mojemu, drugi rodzic się obrazi”. Uczestnik wskazuje dwa problemy: zakres zadania nie został określony, a dziecko obciążono przewidywaną reakcją dorosłego. Następnie tworzy alternatywę z wyraźnym opisem czynności i dostępnego wsparcia. Nie musi wskazywać, który opiekun ma rację. Prowadzący sprawdza czy alternatywa pozwala na zadanie pytania, szanuje granice dziecka i nie przerzuca na nie odpowiedzialności za relację dorosłych.
+
+Na koniec zespół określa trzy kryteria oceny planu: zrozumiałość, wykonalność i poszanowanie godności. Nie wykorzystuje liczby wykonanych czynności jako miernika miłości, wiary czy wartości rodziny. Jeśli modelowe działanie wymagałoby kontaktu w niebezpiecznych warunkach, ocena organizacyjna nie ma pierwszeństwa nad ochroną. W rzeczywistej sytuacji należy korzystać z właściwych procedur i fachowej pomocy.
+
+W oddzielnym polu zapisz, które informacje naprawdę uzgodniono między dorosłymi i które nadal są propozycją. Po zmianie planu sprawdź, czy dziecko otrzymuje komunikat odpowiadający nowemu ustaleniu, bez ujawniania mu szczegółów konfliktu.
+
 ## Źródła
 
 1. KKK 2205–2206. [The Family in God's Plan](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.index.html), EN.
@@ -129,3 +161,4 @@ Pakiet content-only wymaga zgodnych bibliotek H5P na platformie. Struktura ZIP, 
 
 6. Konwencja o prawach dziecka, art. 12, 18. [Tekst UNICEF](https://www.unicef.org/child-rights-convention/convention-text), EN.
 7. UNICEF. How to communicate effectively with your young child. Odsyłacz w §6, EN. Źródła 6–7 odczytano 26.12.2026.
+8. UNICEF Asia Pacific. Positive parenting vs. strict parenting, EN, odsyłacz w §9; 26.12.2026. Publiczny odsyłacz; bez kopiowania grafik i tekstu.
