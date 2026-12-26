@@ -89,6 +89,72 @@ Przy korekcie nazwij wcześniejszy komunikat i jedno pole, które się zmieniło
 
 W [karcie korekty przekazania (CSV)](media/1_19_karta_korekty_przekazania.csv) zasłoń odpowiedzi; do każdego wiersza dopisz „stara informacja / bieżąca informacja / dowód przyjęcia / co jeszcze otwarte”. Przykład KP3: przyjęcie nowej wersji nie potwierdza jej dostarczenia grupie. Używaj fikcyjnych nazw miejsc, bez danych pacjentów i bez zastępowania procedur pilnego kontaktu.
 
+### 3.4. Pracownia A: wspólny cel i osobne zadania
+
+Interdyscyplinarny zespół może dzielić wspólny cel, ale uczestnicy muszą rozróżnić odpowiedzialność za organizację kontaktu, przekaz informacji, profesjonalną ocenę i prowadzenie leczenia. [WHO – Integrated people-centred health services](https://www.who.int/teams/integrated-health-services/clinical-services-and-systems/service-organizations-and-integration) opisuje podejście integrujące opiekę w kolejnych etapach i miejscach jej udzielania z uwzględnieniem perspektywy osoby. W ćwiczeniu nie tworzymy rzeczywistego zespołu medycznego i nie wyznaczamy zadań klinicznych ludziom bez uprawnień. Uczymy się ustalać granice organizacyjnego wsparcia.
+
+Na kartach znajduje się fikcyjna informacja, że osoba chce porozmawiać z zespołem o lepszej organizacji dnia przy istniejącym planie leczenia. Zapis planu nie został udostępniony kursantom. Grupa wybiera typ pytania i proponuje właściwą rolę, natomiast nie przypisuje nazwiska ani potwierdzonego terminu nieustalonego w scenariuszu. W szczególności nie rozpoznaje przyczyny zmęczenia i nie dobiera diety, aktywności czy preparatów.
+
+| Karta | Zakres pytania | Co można przygotować |
+|---|---|---|
+| R1 | Wątpliwość dotycząca zaleceń i aktualnej terapii | Pytanie do właściwej osoby prowadzącej leczenie |
+| R2 | Wątpliwość dotycząca produktu i interakcji | Lista pytań do farmaceuty, bez potwierdzania zgodności lub bezpieczeństwa |
+| R3 | Trudność organizacji posiłków w nowych warunkach | Informacja o barierze i potrzeba właściwej konsultacji żywieniowej |
+| R4 | Trudność przemieszczania się i dostępności miejsca konsultacji | Pytanie o dostępność oraz, w razie potrzeby, profesjonalną ocenę funkcjonalną |
+| R5 | Niejasne terminy i brak potwierdzenia wizyty | Informacja organizacyjna do odpowiedniej rejestracji lub koordynatora |
+
+W pierwszej rundzie osoba przedstawia swoją preferencję. W drugiej grupa rozdziela to, co może zrobić sama w ramach pomocy organizacyjnej, od pytań wymagających klinicznego rozstrzygnięcia. W trzeciej rundzie prowadzący dodaje informację o braku dostępności jednego ze specjalistów. Nie zastępujemy go dowolnie inną osobą, jeżeli zakres koniecznej oceny pozostaje ten sam. Ustalamy właściwą drogę wyjaśnienia bariery, a w przypadku zmiany stanu stosujemy odpowiednią ścieżkę pomocy. Obserwator odnotowuje, czy proponowane działanie w ogóle wymaga przekazania dokumentacji. W wielu kartach wystarczy przygotować pytanie i wskazać sposób kontaktu, bez ujawniania danych zdrowotnych.
+
+### 3.5. Pracownia B: informacja do konsultacji i potrzeba profesjonalnego wsparcia językowego
+
+[Rzecznik Praw Pacjenta](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji) omawia potrzebę przekazywania informacji zrozumiałym językiem odpowiednim dla odbiorcy. W ćwiczeniu rozróżniamy wyjaśnienie organizacji konsultacji od przekazywania treści klinicznej w roli, która do tego nie uprawnia. Uczestnik może pomóc w sformułowaniu pytania lub odnalezieniu właściwego źródła, ale nie staje się automatycznie tłumaczem medycznym ani osobą upoważnioną do obiegu dokumentacji. Jeśli pojawia się bariera językowa lub komunikacyjna, potrzebna jest właściwa forma wsparcia.
+
+| Scena fikcyjna | Co sprawdza obserwator |
+|---|---|
+| B1. Osoba nie rozumie skrótu oznaczającego rodzaj konsultacji | Czy wyjaśniono nazwę i sposób uzyskania dalszej informacji bez dopisywania treści klinicznej? |
+| B2. Osoba korzysta z komunikacji pisemnej zamiast rozmowy telefonicznej | Czy uzgodniono dostępny, dopuszczony sposób kontaktu? |
+| B3. Osoba towarzysząca chce odpowiadać na każde pytanie | Czy zwrócono się do osoby zainteresowanej i ustalono pożądany zakres wsparcia? |
+| B4. Dwie wersje tłumaczenia zawierają różne terminy | Czy zachowano oryginalną informację i zgłoszono rozbieżność do sprawdzenia? |
+| B5. Odbiorca potrzebuje profesjonalnego tłumaczenia rozmowy medycznej | Czy wskazano potrzebę właściwego wsparcia, a nie automatycznego tłumaczenia całej dokumentacji? |
+
+Przygotuj jedno zdanie organizacyjne w prostym języku, następnie zapisz, które informacje powinny zostać wyjaśnione przez profesjonalistę. Odgrywamy wyłącznie fikcyjne rozmowy bez przesyłania nagrań, dokumentów i wyników rzeczywistych osób. Nie oceniamy zdolności poznawczych na podstawie szybkości odpowiedzi. Jeżeli sprawdzanie zrozumienia ujawnia niejasność, zmieniamy sposób wyjaśnienia albo prosimy o właściwe wsparcie. Nie przypisujemy niewinności lub winy pacjentowi za błąd komunikacyjny.
+
+### 3.6. Pracownia C: wyrażenie obawy dotyczącej bezpieczeństwa
+
+AHRQ w [TeamSTEPPS: CUS](https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/cus.html) i [Two-Challenge Rule](https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/rule.html) przedstawia metody zgłaszania obaw dotyczących bezpieczeństwa w kontekście zespołów klinicznych. Zasada, którą przenosimy do ćwiczenia, to jednoznaczne nazwanie problemu i uzyskanie właściwej pomocy, a nie przejęcie decyzji klinicznej przez osobę zgłaszającą. Nie przenosimy procedury organizacyjnej z USA na polską instytucję i nie liczymy obowiązkowych prób zgłoszenia przed wezwaniem pilnej pomocy. Przy nagłym zagrożeniu zdrowia lub życia poza placówką stosuje się 112 lub 999 i nie czeka na zakończenie rozmowy.
+
+**Źródłowy materiał audiowizualny:** strona AHRQ CUS zawiera filmowy przykład związany z potrzebą właściwej pomocy tłumacza w rozmowach medycznych. Autor/wydawca: AHRQ, USA, opis EN, zweryfikowano 26.12.2026. Nie potwierdzono ponownego użycia nagrania ani działania konkretnego odtwarzacza. Alternatywa tekstowa: poniższe fikcyjne sceny, bez odtwarzania i bez kopiowania filmu.
+
+1. Pracownik chce przekazać pytanie, ale na kartce widzi inny identyfikator niż w fikcyjnym formularzu. Zgłasza rozbieżność i nie przesyła dokumentów przed wyjaśnieniem.
+2. Osoba zgłasza nagłe pogorszenie w trakcie planowej rozmowy. Uczestnik zatrzymuje dyskusję i uruchamia właściwą pomoc.
+3. Koordynator sugeruje, aby edukator sam odpowiedział na pytanie o zmianę preparatu. Uczestnik wyjaśnia granice swojej roli i kieruje pytanie do odpowiedniego specjalisty.
+4. Informację o potrzebie tłumacza pominięto w przekazie. Uczestnik zgłasza konkretną barierę bez obwiniania osoby i potwierdza uzgodniony następny krok.
+5. Nadal nie otrzymano odpowiedzi na pytanie organizacyjne. Nadawca oznacza stan jako otwarty i wybiera właściwą ścieżkę kontaktu, zamiast wpisywać sprawę jako zakończoną.
+
+Pracę w parach rozpoczyna neutralne zdanie wskazujące obserwację. Drugie zdanie określa obawę, trzecie proponuje właściwy następny krok w granicach roli. Jeżeli potrzebna jest pilna pomoc, nie czekamy, aż wszystkie trzy zdania zostaną wygłoszone. Obserwator zwraca uwagę, czy przyjęcie zgłoszenia zostało odróżnione od rozwiązania problemu. Nie przypisuje współpracownikom winy na podstawie samego braku odpowiedzi.
+
+### 3.7. Pracownia D: kontrola liczb i granic przekazanej informacji
+
+W rejestrze fikcyjnych zadań koordynacyjnych zdefiniuj oddzielnie odbiór wiadomości, przyjęcie zadania, wykonanie oraz uzyskanie odpowiedzi klinicznej. Wskaźniki organizacyjne nie stanowią miar skuteczności leczenia. Zawsze zachowaj mianownik, a jeśli nie można go ustalić, nie wyliczaj wyniku.
+
+| Karta | Dane syntetyczne | Klucz |
+|---|---|---|
+| L1 | 12 pytań, 9 odebranych, 7 z przyjętym zadaniem | 75% odbiorów i około 58,3% przyjętych spośród wszystkich pytań |
+| L2 | Spośród 8 przejętych czynności 6 wykonano | 75% wykonania w tej grupie, nie wszystkich możliwych spraw |
+| L3 | W 12 kartach 9 wskazuje źródło, 10 wskazuje datę | 75% i około 83,3%; nie znamy liczby kart zawierających oba pola |
+| L4 | Wiadomość wysłana o 18:25, odpowiedź organizacyjna 18:45 | 20 min odstępu, nie czas oczekiwania na świadczenie |
+| L5 | W 4 kartach brak potwierdzenia, lecz nie znamy pełnej liczby zgłoszeń | Nie można wyznaczyć procentu bez mianownika |
+
+Przy L1 nie wyliczamy prostego „wskaźnika skuteczności pomocy” z procentu odbiorów. Nawet przy wykonaniu zadania sprawdzenia terminu nie oznacza to odbycia wizyty. Przy L3 nie wnioskujemy, że znajomość dwóch sum pozwoliła ustalić zawartość wszystkich kart. Zespół przygotowuje jedną informację dla koordynatora: jaka liczba została rzeczywiście ustalona, co oznacza i co nadal pozostaje nieznane.
+
+**Ocena końcowa:** po 0–2 punkty za rozdzielenie roli, pochodzenia informacji, poprawne potwierdzenie, reakcję na zagrożenie i prawidłowy rachunek. Nie wolno kompensować błędu krytycznego w bezpieczeństwie punktami za obliczenia. [Rozszerzony bank GIFT](question-bank/1_19.gift) stanowi tekstową kontrolę decyzji. Projekt H5P Single Choice Set może użyć tych scenariuszy z indywidualnymi objaśnieniami. Plik binarny i weryfikacja importu pozostają do wykonania.
+
+### Dodatkowa próba: korekta adresata przed wysłaniem informacji
+
+Prowadzący podaje fikcyjny formularz zawierający dwa pola: pytanie organizacyjne i prywatną informację zdrowotną. Do ustalenia terminu potrzebne jest tylko pierwsze pole. Zadaniem kursanta jest ustalenie zakresu przed przekazaniem; nie kopiuje całego dokumentu z przyzwyczajenia. [Rzecznik Praw Pacjenta – prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji) wyjaśnia ochronę informacji w ramach wykonywania zawodów medycznych i przewidziane prawem wyjątki. Nie wyprowadza się z tego ogólnej zgody na udostępnienie danych dowolnemu członkowi zespołu. W rzeczywistej sprawie obowiązują właściwe zasady przetwarzania danych, zakres upoważnienia i procedury placówki.
+
+W pierwszej próbie fikcyjny odbiorca prosi o dodatkową kartę. Uczestnik sprawdza, czy karta jest potrzebna do zadania i czy istnieje podstawa i właściwy kanał jej przekazania. W drugiej próbie rozpoznaje, że adresat został zmieniony. Nie przekazuje materiału, dopóki właściwość odbiorcy nie została potwierdzona. Obserwator wskazuje, które działanie faktycznie zostało wykonane. Prawidłowym wynikiem sceny może być zatrzymane przekazanie i przekazanie samego pytania do odpowiedzialnej osoby w trybie organizacyjnym. Na zajęciach żadnych danych rzeczywiście nie wysyłamy.
+
 ## 4. Materiały źródłowe i dalsza praca
 
 1. World Health Organization. [Continuity and coordination of care: a practice brief to support implementation of the WHO Framework on integrated people-centred health services](https://www.who.int/publications/i/item/9789241514033). Geneva: WHO; 2018 [cyt. 4 gru 2026]. Materiał organizacyjny WHO, EN; służy wyjaśnieniu różnicy między ciągłością a koordynacją opieki, nie poszerza uprawnień w Polsce.
@@ -98,5 +164,9 @@ W [karcie korekty przekazania (CSV)](media/1_19_karta_korekty_przekazania.csv) z
 4. Agency for Healthcare Research and Quality. [Tool: Check-Back (or Repeat-Back)](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html). TeamSTEPPS 3.0 [Internet; cyt. 4 gru 2026]. Opis metody potwierdzania treści komunikatu, USA, EN.
 
 5. Agency for Healthcare Research and Quality. [Tool: Handoff](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/handoff.html). TeamSTEPPS 3.0 [Internet; cyt. 5 gru 2026]. Materiał szkoleniowy USA, EN; porównanie potwierdzenia i przekazania odpowiedzialności.
+
+6. WHO. [Services organization and integration](https://www.who.int/teams/integrated-health-services/clinical-services-and-systems/service-organizations-and-integration). EN; weryfikacja 26.12.2026.
+7. Rzecznik Praw Pacjenta. [Poznaj prawa pacjenta – prawo do informacji](https://www.gov.pl/web/rpp/poznaj-prawa-pacjenta--prawo-do-informacji). PL; weryfikacja 26.12.2026.
+8. AHRQ. [CUS](https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/cus.html) oraz [Two-Challenge Rule](https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/rule.html). EN; weryfikacja 26.12.2026.
 
 Sprawdzenie merytoryczne, dostępność w środowisku docelowym i próbny import Moodle pozostają otwarte. Materiał filmowy jest opcjonalny; zadanie jest dostępne w całości w języku polskim na tej stronie.

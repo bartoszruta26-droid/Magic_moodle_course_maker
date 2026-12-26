@@ -1,4 +1,4 @@
-::NAT_01_19_01::Rejestracja potwierdziła wpływ zgłoszenia ale nie podała terminu. Jaki wpis jest poprawny? {
+::NAT_01_19_01::Rejestracja potwierdziła wpływ zgłoszenia, ale nie podała terminu. Jaki wpis jest poprawny? {
 =Odbiór potwierdzony, termin nieustalony#Dwa pola powinny pozostać odrębne.
 ~Konsultacja zakończona#Nie ma potwierdzenia konsultacji.
 ~Osoba nie skontaktowała się z placówką#Przeczy temu potwierdzenie odbioru.
@@ -6,7 +6,7 @@
 
 ::NAT_01_19_02::Uczestnik pyta o połączenie preparatu z lekiem. Co bezpiecznie przygotować na zajęciach? {
 =Pytanie do farmaceuty albo osoby prowadzącej leczenie#Pytanie nie zastępuje konsultacji podjętej przez właściwego profesjonalistę.
-~Zapewnienie że preparaty nie wchodzą w interakcje#Nie ma podstaw do takiego rozstrzygnięcia.
+~Zapewnienie, że preparaty nie wchodzą w interakcje#Nie ma podstaw do takiego rozstrzygnięcia.
 ~Zalecenie odstawienia leku do czasu rozmowy#Edukator nie zmienia decyzji klinicznych.
 }
 
@@ -22,9 +22,9 @@
 ~Nadawca zmienia plan bez poinformowania odbiorcy#Taka zmiana nie weryfikuje zrozumienia.
 }
 
-::NAT_01_19_05::Co zrobić gdy w ćwiczeniu teach-back osoba opisuje inny następny krok niż zamierzony? {
+::NAT_01_19_05::Co zrobić, gdy w ćwiczeniu teach-back osoba opisuje inny następny krok niż zamierzony? {
 =Wyjaśnić krok prościej i poprosić o ponowne opisanie własnymi słowami#Metoda kontroluje jasność objaśnienia, nie ocenia osoby.
-~Uznać że osoba odmawia współpracy#Niezrozumienie polecenia nie świadczy o odmowie.
+~Uznać, że osoba odmawia współpracy#Niezrozumienie polecenia nie świadczy o odmowie.
 ~Uznać sprawę za rozstrzygniętą bez korekty#Pozostawia niespójną informację.
 }
 
@@ -32,4 +32,35 @@
 =Przyjęcie określonej czynności organizacyjnej, nie ustalenie terminu.#Tak. Obietnica sprawdzenia dostępności nie potwierdza jeszcze wizyty.
 ~Odbycie konsultacji.#Nie. Zadanie dotyczy tylko dostępności terminu.
 ~Przejęcie odpowiedzialności za leczenie.#Nie. Deklaracja dotyczy czynności rejestracji.
+}
+
+::NAT_01_19_07::Wspólny cel zespołu wymaga indywidualnej oceny aktywności. Czy edukator może sam ustalić nową terapię? {
+=Nie, należy wskazać potrzebę oceny przez właściwego specjalistę#Wspólny cel nie przenosi kompetencji.
+~Tak, jeśli uzgodniono termin spotkania#Termin nie nadaje uprawnień klinicznych.
+~Tak, jeśli specjalista jest niedostępny#Brak dostępności nie rozszerza kompetencji.
+}
+::NAT_01_19_08::Osoba potrzebuje innego sposobu komunikowania niż telefon. Co powinien zrobić prowadzący? {
+~Uznać, że nie chce współpracować#Forma komunikacji nie rozstrzyga motywacji.
+=Ustalić zrozumiały i dopuszczony sposób kontaktu#Dostęp do komunikacji wspiera współpracę.
+~Wymagać udzielenia odpowiedzi przez osobę towarzyszącą#Nie ustalono zakresu pomocy.
+}
+::NAT_01_19_09::W fikcyjnej karcie występuje nagłe pogorszenie stanu. Co ma pierwszeństwo? {
+=Uruchomienie właściwej pilnej pomocy#Nie czekamy na ukończenie meldunku dydaktycznego.
+~Zakończenie wszystkich prób check-back#Nie można nimi opóźniać pomocy.
+~Samodzielne ustalenie leczenia#Nie wynika z kompetencji.
+}
+::NAT_01_19_10::Z dwunastu pytań dziewięć ma potwierdzony odbiór. Jaki udział? {
+~9 procent#Nie uwzględniono mianownika.
+=75 procent#9 podzielone przez 12 razy sto.
+~100 procent#Trzy sprawy nie mają potwierdzenia.
+}
+::NAT_01_19_11::Do zorganizowania terminu potrzebne jest wyłącznie pytanie organizacyjne. Formularz ma również prywatne informacje zdrowotne. Co zrobić? {
+~Przekazać całość, bo zadanie jest wspólne#Cel nie uzasadnia automatycznie pełnego zakresu danych.
+~Skopiować dane do prywatnego komunikatora#Kanał nie został potwierdzony.
+=Ustalić potrzebny zakres, podstawę i właściwego odbiorcę przed przekazaniem#Nie wysyłamy zbędnych informacji.
+}
+::NAT_01_19_12::Zgłaszający wyraził obawę dotyczącą bezpieczeństwa, ale odbiorca nie potwierdził przyjęcia sprawy. Co zapisać? {
+=Obawa zgłoszona, przyjęcie niepotwierdzone; zastosować właściwą ścieżkę pomocy#Nie zamykamy sprawy na podstawie wysłania.
+~Problem rozwiązany#Brak potwierdzenia.
+~Obawa bezpodstawna#Brak odpowiedzi nie rozstrzyga jej zasadności.
 }
