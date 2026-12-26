@@ -2349,7 +2349,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.8. Higiena cyfrowa i ochrona prywatności
 - Plik: `39_08_higiena_cyfrowa_i_ochrona_prywatnosci.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (780 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](39_08_higiena_cyfrowa_i_ochrona_prywatnosci.md)
+- [H5P do pilotażu](h5p/39_08_mapa_higieny_cyfrowej.h5p)
 
 #### 39.9. Odpowiedzialne korzystanie z mediów społecznościowych
 - Plik: `39_09_odpowiedzialne_korzystanie_z_mediow_spolecznosciowych.md`
