@@ -2343,7 +2343,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.7. Umiarkowanie w korzystaniu z dóbr
 - Plik: `39_07_umiarkowanie_w_korzystaniu_z_dobr.md`
-- Status: materiał praktyczny w rozbudowie (1457 słów treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny – cel objętości osiągnięty (2502 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](39_07_umiarkowanie_w_korzystaniu_z_dobr.md)
 - [H5P do pilotażu](h5p/39_07_mapa_umiarkowania.h5p)
 

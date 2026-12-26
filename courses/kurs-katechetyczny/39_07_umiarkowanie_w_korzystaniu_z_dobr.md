@@ -103,10 +103,71 @@ Każdy zespół otrzymuje jedną wypowiedź przypisującą komuś winę na podst
 
 W drugiej części prowadzący zapisuje dwie propozycje odpowiedzi. Pierwsza zawiera etykietę osoby, druga odnosi się do działania i argumentu. Kursanci wskazują różnicę oraz proponują korektę. Zaliczenie polega na wyjaśnieniu zasady umiarkowania jako odpowiedzialnej równowagi, poprawnym przeliczeniu modelowych wskaźników i wskazaniu jednego ograniczenia. Oceny nie przypisuje się za deklarowane wyrzeczenie ani za wielkość darowizny. Źródła KKK 1809, 2402–2404 i Laudato si' 211, 222–225 ponownie sprawdzono 26.12.2026.
 
+## 10. Pracownia G: roztropność i sprawiedliwość w decyzjach o wykorzystaniu dobra
+
+Umiarkowanie nie funkcjonuje w odosobnieniu od pozostałych cnót. KKK 1806–1809 [1] opisuje roztropność, sprawiedliwość, męstwo i umiarkowanie. Roztropność pomaga rozpoznać właściwe dobro i odpowiednie środki, sprawiedliwość uwzględnia prawa innych osób, a umiarkowanie odnosi pragnienia do rozumnego wyboru. W [KKK 2407–2411](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html) [4] powiązano odpowiedzialność w sprawach ekonomicznych z tymi zasadami, solidarnością i uczciwym wykonywaniem zobowiązań. Nie jest to nakaz wyboru najtańszej usługi, niezależnie od jej bezpieczeństwa, dostępności, trwałości lub wpływu na inne osoby.
+
+W modelu zajęć grupa przygotowuje wspólny projekt edukacyjny. Ma możliwość kupienia nowej pomocy, pożyczenia istniejącej rzeczy albo wykorzystania własnego materiału. Pierwszą czynnością jest ustalenie, jakie potrzeby musi zaspokoić pomoc. Nie wybieramy produktu tylko dlatego, że nosi nazwę „ekologiczny”, jest atrakcyjnie reklamowany albo wydaje się tani. Nie zakładamy też, że sam fakt rezygnacji z zakupu zawsze przynosi dobro.
+
+| Karta | Fikcyjna sytuacja | Racja do rozważenia |
+|---|---|---|
+| G1 | Można otrzymać rzecz na określony czas, ale konieczny jest jej zwrot | Czy organizator może odpowiedzialnie wykonać zobowiązanie? |
+| G2 | Tańszy materiał nie jest dostępny dla osoby potrzebującej innej formy | Czy oszczędność nie powoduje wykluczenia w zajęciach? |
+| G3 | Materiał kosztuje więcej, ale może służyć wielu grupom | Czy potwierdzono trwałość, użyteczność i dostępność? |
+| G4 | Rzecz jest nieużywana, ale należy do innej osoby | Czy można ją udostępnić za zgodą właściciela? |
+| G5 | Oszczędność zależy od przemilczenia uzgodnionego kosztu | Czy rozwiązanie jest uczciwe wobec innych uczestników? |
+| G6 | Grupa nie ma odpowiednich zasobów do wykonania zadania | Czy należy poszukać innej formy lub odpowiedniego wsparcia? |
+
+Każdy zespół sporządza trzywierszowe uzasadnienie: potrzebę, przyjęty wariant i wpływ na innych. Następnie wskazuje jeden koszt lub ograniczenie, którego nie uwzględniała początkowa propozycja. Nie przyznajemy punktów za deklarację dowolnej ofiary. W G4 uczestnik powinien wyjaśnić odrębność dobra wspólnego i prawa osoby do dysponowania rzeczą. W G5 nie usprawiedliwiamy nieuczciwej informacji samym szlachetnym celem. Umiarkowanie nie zastępuje odpowiedzialności za wcześniejsze uzgodnienia.
+
+### 10.1. Rachunek porównawczy bez doradzania finansowego
+
+W abstrakcyjnym modelu oznaczono wariant A kosztem 20 umownych jednostek i możliwością 4 użyć, a wariant B kosztem 36 jednostek i możliwością 12 użyć. Jeśli spełnione są warunki porównywalności, proste przeliczenie daje 20/4 = 5 jednostek na użycie i 36/12 = 3. Wariant B wymaga większej początkowej ilości zasobów, lecz przy założonej liczbie użyć ma niższy wskaźnik jednostkowy. Jeżeli rzeczywiście zostanie wykorzystany dwukrotnie zamiast dwunastokrotnie, wskaźnik wyniósłby 36/2 = 18. Różnica nie jest prognozą kosztów rzeczywistej usługi ani miarą całkowitej wartości produktu.
+
+| Pytanie | Co pokazuje model |
+|---|---|
+| Czy mniejsza cena początkowa zawsze oznacza mniejszy koszt wykorzystania? | Nie, potrzebna jest rzeczywista liczba użyć i zakres innych kosztów. |
+| Czy niższy wskaźnik dowodzi, że rzecz jest moralnie lepsza? | Nie, nie uwzględnia wszystkich okoliczności i warunków dostępu. |
+| Czy deklaracja wielokrotnego użycia gwarantuje liczbę zastosowań? | Nie, to założenie, które wymaga potwierdzenia. |
+| Czy można pominąć bezpieczeństwo na rzecz korzyści jednostkowej? | Nie, niezbędne jest zachowanie wymogów ochrony osób. |
+
+Uczestnik wymienia co najmniej dwa czynniki, które mogą ograniczać sens porównania, np. brak potwierdzonej trwałości lub niedostępność alternatywy. Prowadzący nie oczekuje ujawnienia rzeczywistych decyzji finansowych, dochodów, stanu posiadania lub preferencji konsumenta.
+
+## 11. Pracownia H: analiza przekazu konsumpcyjnego bez oceny człowieka
+
+Franciszek w [Laudato si', nr 203–206](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html) [3] przedstawia krytyczną refleksję nad mechanizmami konsumpcji i odpowiedzialnością społeczną wyborów. W pracy katechetycznej nie wystarczy powtarzać, że wszystkie reklamy są złe lub że każda osoba kupująca określony przedmiot postępuje niewłaściwie. Potrzebne jest rozróżnienie między informacją o rzeczy, zabiegiem perswazyjnym, twierdzeniem o skutkach zakupu i oceną moralną. Prowadzący tworzy autorskie przykłady, nie przytacza nazw firm ani nie prowadzi kampanii przeciwko konkretnemu producentowi.
+
+| Fikcyjny komunikat | Pytanie do analizy |
+|---|---|
+| „Tylko z tym produktem będziesz szanowany” | Czy szacunek i godność człowieka zależą od posiadania? |
+| „Kup teraz, bo inni już mają” | Czy presja grupy jest odpowiednią racją wyboru? |
+| „To jedyny sposób, żeby pomóc środowisku” | Jakie dowody przedstawiono, czy istnieją inne możliwości? |
+| „Jeśli nie kupisz, nie dbasz o bliskich” | Czy komunikat bez podstawy przypisuje winę? |
+| „Każde wyrzeczenie jest dobre, niezależnie od potrzeb” | Czy ograniczenie nie szkodzi zaspokojeniu podstawowych potrzeb? |
+| „Produkt trwa dłużej, bo taki jest opis reklamowy” | Jak sprawdzić niezależne informacje o rzeczywistym wykorzystaniu? |
+
+Zespoły mają wybrać dwa komunikaty i przeformułować je tak, aby pozostawić odbiorcy możliwość świadomej decyzji. Przykład: zamiast utożsamiać zakup z troską o człowieka, należy opisać cel produktu, jego potwierdzone właściwości i ograniczenia. Nie zastępujemy reklamy inną formą presji. W sytuacji faktycznego problemu konsumenckiego potrzeba właściwej porady i aktualnych informacji; nie rozstrzygamy roszczeń w ćwiczeniu katechetycznym.
+
+### 11.1. Plan samodzielnej refleksji
+
+Kursant opracowuje fikcyjny plan tygodniowej pracy z trzema momentami: rozpoznaniem potrzeby, oceną dostępnych możliwości i spokojną refleksją nad skutkami. Każdy punkt zawiera pytanie, źródło racji oraz warunek bezpieczeństwa. Plan nie jest zadaniem polegającym na rezygnacji z jedzenia, środków higienicznych, leków, snu czy profesjonalnej opieki. W przypadku rzeczywistych trudności materialnych należy szukać odpowiedniej, dostępnej pomocy, a nie nakładać obowiązek wyrzeczeń dla zaliczenia.
+
+W podsumowaniu uczestnik wskazuje jedno uzasadnienie pochodzące ze źródła, jeden modelowy fakt i jeden wniosek praktyczny z ograniczeniem. Jeśli taki sam cel można osiągnąć na więcej niż jeden sposób, wymienia dwie możliwości oraz warunki ich wykonalności. Własny wybór nie musi odpowiadać wyborowi innej osoby. Ocena 0–2 za każde z kryteriów: poprawne rozróżnienie, jakość źródła, realność wariantu, ochrona godności i uzasadnienie skutków. Błąd krytyczny to pozbawianie podstawowych potrzeb, obwinianie osoby za niedostatek lub wymuszanie ofiary. Powtórzenie H5P służy sprawdzeniu rozumienia bilansu, nie rozstrzyganiu wartości człowieka.
+
+### 11.2. Ocena skutków po zmianie warunków
+
+Prowadzący wraca do kart G1–G6 i przekazuje każdej grupie nową informację: materiał pożyczony nie jest dostępny w uzgodnionym terminie, alternatywa okazała się niedostosowana albo konieczna pomoc zużywa więcej zasobów niż pierwotnie założono. Uczestnik ma wskazać, czy trzeba zmienić własną propozycję i dlaczego. Nie jest to dowód, że wcześniejsze rozważenie było bezwartościowe. Może być rezultatem zdobycia nowych informacji. Działanie korekcyjne powinno zachować ochronę potrzeb, uczciwość wobec osób zaangażowanych i realność wykonania. Jeśli materiał nie jest dostępny, można wybrać inną bezpieczną możliwość. Jeśli alternatywa nie spełnia celu, potrzeba nowego uzgodnienia, a nie deklarowania fikcyjnego sukcesu.
+
+Zespół zapisuje krótką tabelę z trzema polami: pierwotna decyzja, zmieniona przesłanka i uzasadniony kolejny krok. Inna grupa ocenia, czy zaktualizowano właściwy element, czy zachowano wcześniejsze zobowiązania i czy nie dopisano ludziom nieznanych motywów. Przykład: brak dostępności rzeczy pożyczanej wymaga zmiany planu, ale nie pozwala obwiniać automatycznie osoby, która ją wcześniej udostępniała. Zdolność do rzetelnej zmiany decyzji po rozpoznaniu ograniczenia jest częścią roztropnej odpowiedzialności, a nie słabością moralną.
+
+W końcowej refleksji każdy uczeń może pozostać przy innym rozwiązaniu, jeśli potrafi wskazać racje oraz respektuje bezpieczeństwo i prawa innych.
+
 ## Źródła
 
 1. KKK 1809. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN.
 2. KKK 2402–2405. [The Universal Destination and the Private Ownership of Goods](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/i_the_universal_destination_and_the_private_ownership_of_goods.html), EN.
 3. Franciszek. [Laudato si'](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html), 2015, nr 211, 222–225, PL.
+
+4. KKK 2407–2411. [Respect for persons and their goods](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.index.html), EN. KKK 1806–1809, Laudato si' 203–206 ponownie sprawdzone 26.12.2026.
 
 Odsyłacze odczytano 26.12.2026. Grafiki i dane modelowe autorskie; nie kopiowano treści ani multimediów wydawców.
