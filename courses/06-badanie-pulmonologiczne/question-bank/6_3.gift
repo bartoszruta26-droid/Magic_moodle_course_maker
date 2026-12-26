@@ -1,0 +1,71 @@
+::PULM6_3_01_Zakres obrazu:: Co oznacza opis obszaru A w I1? {
+=Opis obszaru A#Opis dotyczy domeny obrazowej.
+~Zidentyfikowaną przyczynę X#Nie ustala etiologii.
+~Wykluczenie Y#Nie oznacza wyniku mikrobiologicznego.
+}
+
+::PULM6_3_02_Wykrycie celu:: Co wynika z M1 W w materiale alfa? {
+~Potwierdzenie przyczyny całego epizodu#To wniosek szerszy niż raport.
+=Wykrycie X w zadanym zakresie#Zachowuje zakres raportu.
+~Wykluczenie innych celów#Raport nie obejmuje wszystkich celów.
+}
+
+::PULM6_3_03_Ograniczenie:: M2 ma status O. Jak go przekazać? {
+~Cel Y niewykryty#O nie jest N.
+~Cel Y wykryty#O nie jest W.
+=Wynik ograniczony#O nie rozstrzyga.
+}
+
+::PULM6_3_04_Oczekiwanie:: M3 ma status P. Co wpisać? {
+=Oczekuje na zatwierdzenie#P oznacza brak wyniku końcowego.
+~Wynik ostateczny N#Nie podano wyniku N.
+~Badania nie wykonano#Status P nie oznacza NZ.
+}
+
+::PULM6_3_05_Epizod:: M4 dotyczy K-2. Co robi nadawca K-1? {
+~Zastępuje M2 przez M4#Inny epizod i status.
+=Nie przenosi M4 do K-1#Identyfikator epizodu jest rozstrzygający dla przypisania.
+~Dopisuje Y jako N w K-1#Wniosek nie ma źródła w K-1.
+}
+
+::PULM6_3_06_Brak raportu:: W kopercie brak Q. Jaki status? {
+~N#Nie przedstawiono wyniku ujemnego.
+~NZ#Nie wiadomo czy dokument nie powstał.
+=BD#Nie ma danych o raporcie.
+}
+
+::PULM6_3_07_Wersja M5:: M5 v2 zastąpił M5 v1. Co przekazać w t6? {
+=W aktualnej v2 i dawny status jako historię#Zachowano aktualność i historię.
+~Wyłącznie dawny P#v1 nie jest aktualna.
+~Dwa niezależne wyniki#To wersje tego samego dokumentu.
+}
+
+::PULM6_3_08_Moment wiedzy:: Czy M6 v2 z t5 było dostępne w t3? {
+~Tak, bo jest aktualna w t6#Aktualność nie działa wstecz.
+=Nie, późniejszą korektę oznaczamy osobno#Stan wiedzy zależy od momentu.
+~Tak, bo dotyczy tego samego celu#Wspólny cel nie zmienia czasu.
+}
+
+::PULM6_3_09_Odrębny materiał:: Jak zapisać M7 w stosunku do M5? {
+~Automatyczna korekta M5#Brak takiego oznaczenia zastąpienia.
+~Zniesienie W przez N#Nie są liczbami do odejmowania.
+=Odrębny raport o innym materiale#Materiały i raporty różnią się.
+}
+
+::PULM6_3_10_Powtórzenie odbiorcy:: Odbiorca twierdzi, że Y i Z wykluczono w K-1. Co odpowiedzieć? {
+=Y ma O, Z ma P; żaden nie ma N#Dokładna korekta statusów.
+~Potwierdzić dla płynności rozmowy#Płynność nie usprawiedliwia błędu.
+~Przyjąć N z K-2#Nie przenosimy między epizodami.
+}
+
+::PULM6_3_11_Źródło:: Jaką funkcję ma film z 2014 roku? {
+~Aktualna wytyczna dla Polski#Nie jest aktualnym formalnym zaleceniem.
+=Fakultatywna ilustracja historyczna#Nie zastępuje aktualnych źródeł.
+~Dowód osobistej obserwacji bez odtworzenia#Metadane nie są odtworzeniem.
+}
+
+::PULM6_3_12_Granica kompetencji:: Co stanowi właściwy wynik zadania? {
+~Wybór leczenia#Nie oceniamy decyzji terapeutycznych.
+~Samodzielne rozpoznanie etiologii#Etiologia nie wynika z samych fikcyjnych kart.
+=Przekaz raportów z granicami do zespołu#To zakres ocenianej kompetencji.
+}
