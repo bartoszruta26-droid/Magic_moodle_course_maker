@@ -113,6 +113,40 @@ Przy każdej karcie zapisz, na jakie pytanie źródło odpowiada i czego nie pot
 
 [Pakiet H5P – Osoby, zdarzenia, brak, ryzyko](h5p/79_1_mapa_szkod.h5p) (639765 B) zawiera mapę z czterema hotspotami, cztery graficzne etapy wybierane przez użytkownika, autorską animację GIF (4 klatki, 3,2 sekundy, bez pętli) oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: oddziel uczestników z co najmniej jednym zdarzeniem i łączną liczbę zdarzeń, ujawnij braki obserwacji i nie deklaruj automatycznie bezpieczeństwa. Pakiet typu content-only wymaga zgodnych bibliotek; sprawdzono strukturę ZIP, GIF i sumy kontrolne. Działanie interakcji, animacje przejścia, dostępność oraz import Moodle wymagają pilotażu. Nie jest to zalecenie stosowania metody.
 
+## 6.4. Pracownia: efekt mierzony podczas ćwiczenia a korzyść w codziennym funkcjonowaniu
+
+W analizie badań metod komplementarnych zdarza się, że przekaz marketingowy eksponuje wynik, który uczestnik może uzyskać podczas sesji, ale nie opisuje jego znaczenia poza gabinetem. Przykładowo opanowanie zadania z informacją zwrotną w programie biofeedback nie jest automatycznie dowodem trwałej poprawy w zakresie dolegliwości, funkcjonowania lub jakości życia. [NCCIH, Relaxation Techniques](https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know) [9] omawia różnorodne rodzaje treningów oraz ograniczenia dowodów w konkretnych wskazaniach. Nie formułujemy na jego podstawie jednego zalecenia dla wszystkich technologii i wszystkich chorób.
+
+W fikcyjnym badaniu przygotowano trzy odrębne punkty końcowe: wynik zadania na ekranie, zgłaszaną przez osobę trudność w codziennej aktywności oraz zdarzenia niepożądane. W ulotce podano tylko pierwszy. Kursant sprawdza, czy odczytano zdefiniowany wcześniej główny wynik, cel porównania, warunki obserwacji i jednostkę. Nie wykonuje żadnego treningu fizjologicznego ani nie zmienia parametrów urządzeń.
+
+| Karta | Twierdzenie modelowe | Właściwa korekta |
+|---|---|---|
+| T1 | Wynik w grze komputerowej poprawił się i dlatego dowodzi wyleczenia | Oceniać wykonanie zadania oddzielnie od zdrowotnego wyniku klinicznego. |
+| T2 | Grupa interwencji miała dodatkowe spotkania, grupa kontrolna nie | Wskazać, że różnica może obejmować kontakt, uwagę i oczekiwania, a nie tylko element techniki. |
+| T3 | Wynik odczytano natychmiast po sesji | Nie nazywać krótkiej obserwacji trwałą poprawą. |
+| T4 | Badanie dotyczyło określonej populacji, ulotka obejmuje wszystkich | Nie rozszerzać bez odpowiedniej podstawy wskazania na inne grupy. |
+| T5 | Podano korzystny wynik wtórny, brak wyniku głównego | Sprawdzić protokół, wcześniej określone wyniki i sposób raportowania zmian. |
+| T6 | Uczestnik zgłasza gorsze samopoczucie, lecz wynik techniczny rośnie | Nie pomijać niepożądanego odczucia; ocenić potrzebę właściwej pomocy. |
+
+Wybierz jedną kartę i napisz dwie wersje komunikatu. Pierwsza opisuje potwierdzone dane, druga wskazuje niewiadomą. Przykład T3: „Wynik zadania oceniono bezpośrednio po sesji. Nie podano danych z dalszego okresu, dlatego nie wiadomo, czy zmiana utrzymuje się poza nim”. Nie jest to krytyka osoby, która zgłosiła poprawę. Jej doświadczenie może mieć dla niej znaczenie nawet wtedy, gdy raport nie rozstrzyga przyczyny.
+
+## 6.5. Pracownia: względna różnica nie opisuje jej wielkości bez wartości wyjściowej
+
+[Podręcznik Cochrane, rozdział 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15) [10] i zalecenia CONSORT 2025 [7] omawiają znaczenie miary efektu, jego wielkości i niepewności. Na podstawie dwóch modelowych badań przeanalizuj, dlaczego identyczna względna zależność może odpowiadać różnym różnicom bezwzględnym.
+
+| Zbiór fikcyjny | Odnotowana poprawa w grupie A | Odnotowana poprawa w grupie B | Różnica odsetków | Iloraz odsetków |
+|---|---:|---:|---:|---:|
+| X | 12/100 = 12% | 6/100 = 6% | +6 p.p. | 2,0 |
+| Y | 40/100 = 40% | 20/100 = 20% | +20 p.p. | 2,0 |
+
+W obu zbiorach iloraz wynosi 2, lecz różnica wynosi odpowiednio 6 i 20 punktów procentowych. Względny wzrost odsetka wynosi 100% w każdym z porównań, nie 100 punktów procentowych i nie 100% szans na poprawę. Liczby są wyłącznie syntetyczne. Nie wiadomo, czy definicja poprawy jest klinicznie istotna, czy porównywane grupy mają podobne cechy i czy dane mają dostateczną precyzję. Tych dwóch wyników nie sumujemy i nie porównujemy automatycznie jako wyników tej samej metody.
+
+Prowadzący przekazuje osobny, modelowy wynik różnicy odsetków +6 p.p. z 95% przedziałem ufności od −2 do +14 p.p. Jest to zadany przykład przedziału, nie wyliczenie dla powyższych danych. Obejmuje zarówno wartość zerową, jak i wartości w obu kierunkach. Nie dowodzi to równoważności interwencji; nie można też ogłaszać pewnej korzyści. Nie jest to wniosek o prawdopodobieństwie wyzdrowienia konkretnej osoby. Uczeń wypisuje osobno miarę, oszacowanie, przedział oraz ograniczenia metodologiczne.
+
+W zadaniu redakcyjnym popraw ulotkę mówiącą „dwa razy skuteczniej”. Podaj obie liczby zdarzeń i oba mianowniki, a następnie zastrzeżenia dotyczące źródła. Jeżeli nie można pozyskać raportu źródłowego albo jego definicji wyniku, pozostaw deklarację niepotwierdzoną. Nie wykorzystujemy rachunków do wyboru zabiegu, dawki, stymulacji lub rezygnacji z leczenia. Decyzje kliniczne pozostają w zakresie kompetencji odpowiednich osób.
+
+Przy każdym porównaniu uzupełnij także okres obserwacji i źródło definicji poprawy. W szczególności nie traktuj dwóch różnych skal jako wymiennych tylko dlatego, że oba wyniki wyrażono procentami. Jeśli główny punkt końcowy został zmieniony po rozpoczęciu badania, sprawdź, czy autorzy ujawnili zmianę i jej powód. Zmiana definicji może mieć wpływ na interpretację raportu; nie orzekaj jednak o intencjach badaczy bez dowodu.
+
 ## 7. Bibliografia
 
 1. World Health Organization. WHO global research priorities and agenda for traditional, complementary and integrative medicine 2025–2034. Geneva: WHO; 2026. Dostępne: https://www.who.int/publications/i/item/9789240124738
@@ -124,5 +158,8 @@ Przy każdej karcie zapisz, na jakie pytanie źródło odpowiada i czego nie pot
 6. Junqueira DR i wsp. CONSORT Harms 2022 statement, explanation, and elaboration. BMJ. 2023;381:e073725. https://www.bmj.com/lookup/doi/10.1136/bmj-2022-073725, EN.
 7. CONSORT 2025 explanation and elaboration. BMJ. 2025;389:e081124. https://www.bmj.com/content/389/bmj-2024-081124.full-text.print, EN.
 8. NCCIH. Safe Use of Complementary Health Products and Practices. https://www.nccih.nih.gov/health/safety, EN. Źródła 5–8 odczytano 26.12.2026.
+
+9. NCCIH. Relaxation Techniques: What You Need To Know. https://www.nccih.nih.gov/health/relaxation-techniques-what-you-need-to-know, EN, dostęp 26.12.2026.
+10. Cochrane Handbook, chapter 15: Interpreting results and drawing conclusions. https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15, EN, dostęp 26.12.2026.
 
 Status: opracowanie praktyczne do niezależnej recenzji merytorycznej i próby importu Moodle.
