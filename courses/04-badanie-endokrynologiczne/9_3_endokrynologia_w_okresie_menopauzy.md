@@ -123,6 +123,45 @@ W uzupełniającym modelu z czterech dni tylko trzy mają zapis liczby napadów 
 
 [Pakiet do pilotażu](h5p/09_03_dzienniczek_brak_to_nie_zero.h5p): klikalna infografika, cztery wybierane etapy oraz autorski animowany wykres słupkowy 5, 4, brak, 7 (GIF 4 klatki/3,2 s bez zapętlenia); brak trzeciego zapisu przedstawiono osobnym polem, a nie słupkiem o wartości zero. Trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela §9.3.3 i §9.3.8. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Materiał nie służy obliczaniu dawek ani kwalifikowaniu do HTM.
 
+## 9.3.10. Pracownia E — dlaczego opis POI musi zawierać wersję wytycznych
+
+W praktyce dokumentacyjnej szczególną trudność stanowi nie tyle zapamiętanie pojedynczej wartości FSH, ile właściwe określenie pochodzenia kryterium oraz warunków jego stosowania. W [NICE NG23, 1.7.1–1.7.5](https://www.nice.org.uk/guidance/ng23/resources/menopausediagnosis-and-management-1837330217413#page=44) [2] zalecenia dotyczące POI u osób poniżej 40. roku życia uwzględniają wywiad, objawy oraz podwyższony FSH w dwóch próbkach krwi w odstępie 4–6 tygodni. Wytyczna nie przyjmuje pojedynczego wyniku jako podstawy rozpoznania. W [międzynarodowej wytycznej ESHRE, ASRM, CREWHIRL i IMS z 2024 r.](https://academic.oup.com/hropen/article/2024/4/hoae065/7918369) [5] przyjęto co najmniej cztery miesiące samoistnego braku lub nieregularności miesiączek oraz FSH >25 IU/l, z powtórzeniem oznaczenia po 4–6 tygodniach w razie niepewności diagnostycznej. Różnice dotyczą sposobu biochemicznego potwierdzenia, nie przesądzają o stanie danej osoby. W obu podejściach konieczny jest kontekst kliniczny. Nie wybieramy wytycznej po to, aby szybciej uzyskać spodziewaną etykietę diagnostyczną.
+
+| Pole | NICE NG23 | Międzynarodowa wytyczna POI 2024 |
+|---|---|---|
+| Grupa | Osoby poniżej 40. roku życia, w warunkach określonych w zaleceniu | POI przed 40. rokiem życia |
+| Kliniczna podstawa oceny | Objawy, wywiad i kontekst | Zaburzenia cyklu przez co najmniej cztery miesiące |
+| Biochemiczne potwierdzenie | Dwa podwyższone wyniki FSH w zalecanym odstępie | FSH >25 IU/l, powtórzenie przy niepewności |
+| AMH | Nie stosować rutynowo do rozpoznawania | Nie jest testem pierwszoplanowym; może pomóc przy niejednoznacznym FSH w kontekście klinicznym |
+| Granice | Nie stosować jako polskiego automatycznego protokołu | Nie stosować samodzielnie poza kompetencjami |
+
+W zakresie kryterium wytycznej z 2024 r. symbol > oznacza ściśle większą wartość. W dydaktycznym porównaniu 25 IU/l i 26 IU/l nie zapisujemy obu jako „powyżej 25”. Nie ustala to indywidualnego rozpoznania; znaczenie wyniku zależy również od metody, niepewności pomiaru, rodzaju leczenia i innych przyczyn braku miesiączki. W przypadku zgodnych wartości trzeba ustalić także daty i odstęp czasu pomiędzy próbkami; data wydruku nie musi być datą pobrania. W wytycznej międzynarodowej wskazano potrzebę wykluczenia ciąży przy braku miesiączek oraz uwzględnienie potencjalnego wpływu hormonów na objawy i FSH. Nie przerywamy leczenia, aby uzyskać interesujący wynik, ani nie wykonujemy żadnych badań u uczestników zajęć.
+
+### 9.3.10.1. Sześć kart porównania dokumentów
+
+| Karta | Modelowo widoczne dane | Pytanie do weryfikacji |
+|---|---|---|
+| POI1 | Opis 36-latki zawiera pojedynczy wynik FSH, historię cyklu opisano niepełnie | Zapisz brakujące informacje; nie rozpoznawaj POI na podstawie jednej liczby. |
+| POI2 | W raporcie przywołano NICE, ale wniosek uzasadniono wyłącznie warunkiem FSH >25 IU/l | Oddziel NICE od kryterium drugiej wytycznej; zweryfikuj źródło. |
+| POI3 | Dwa oznaczenia mają różne daty wydruku, daty pobrania są nieznane | Nie obliczaj odstępu na podstawie daty wydruku. |
+| POI4 | Wartość dokładnie 25 IU/l opisano jako >25 IU/l | Popraw nierówność matematyczną, bez rozstrzygania sytuacji klinicznej. |
+| POI5 | W dokumentacji widnieje samo AMH, brak pozostałych danych | Nie stawiaj rozpoznania; wyjaśnij ograniczenia z właściwym specjalistą. |
+| POI6 | Brak krwawień podczas terapii hormonalnej, nie ustalono rodzaju i czasu terapii | Zachowaj kontekst leczenia i zgłoś potrzebę właściwej oceny, bez jego samodzielnych zmian. |
+
+Uczestnik wypełnia metrykę dla obydwu wytycznych: tytuł, instytucje, rok, sekcja, zakres populacji, znaczenie określeń oraz warunek ponownej oceny. Następnie dla każdej karty rozróżnia dane ustalone i nieustalone. Nie proponuje zleceń badań ani dawki terapii. Prowadzący ocenia, czy uczestnik zauważył rozbieżność źródeł i nie przeniósł warunku 12 miesięcy stosowanego w innym kontekście na POI. W razie rzeczywistej obawy o zdrowie osoba powinna skorzystać z właściwej oceny medycznej bez oczekiwania na samodzielne wypełnienie karty.
+
+## 9.3.11. Pracownia F — sposób przekazania niepewności
+
+[Materiał dla pacjentek ESHRE dotyczący POI](https://www.eshre.eu/-/media/sitecore-files/Guidelines/POI/2024/POI-GUIDELINE_Patient-version_2024dec.pdf#page=7) [6] przedstawia podstawowe informacje prostszym językiem. W pracowni nie reprodukujemy całej broszury. Tworzymy własny modelowy komunikat, który nie przesądza wyniku specjalistycznej oceny, nie sugeruje winy i nie obiecuje efektu leczenia. Można rozpocząć od wyjaśnienia, że pojedyncza informacja o cyklu lub wyniku laboratoryjnym ma ograniczenia, a dalsza ocena wymaga zestawienia wieku, czasu, leków i innych okoliczności.
+
+W jednym fikcyjnym formularzu laboratorium wskazało dwie daty pobrania oddzielone 35 dniami. Odpowiada to pięciu tygodniom, ale nie rozstrzyga pozostałych warunków. W drugim wskazano 21 dni, czyli trzy tygodnie; w trzecim 42 dni, czyli sześć tygodni. Są to ćwiczenia arytmetyczne na liczbach, nie harmonogram badań pacjentki ani instrukcja, kiedy można rozpoznać chorobę. Zadanie kończy się określeniem, jaki dokument i jaką informację należy przekazać specjaliście.
+
+Przy ocenie komunikatu nie wymagamy prywatnej historii miesiączkowania ani danych dotyczących płodności. Uczestnik może wykonać zadanie na abstrakcyjnych kartach, bez osobistych deklaracji. Nie opisuje POI jako automatycznego wyroku dotyczącego życia rodzinnego. Możliwe pytania i obawy należy traktować indywidualnie, zapewniając szacunek i możliwość właściwej konsultacji. Błędem krytycznym jest zapewnienie o rozpoznaniu lub wykluczeniu choroby na podstawie samego progu. Każde użycie tego materiału w dydaktyce wymaga niezależnej recenzji endokrynologicznej i ginekologicznej.
+
+### 9.3.11.1. Sprawdzenie zapisu końcowego
+
+Przed zaliczeniem uczestnik porównuje wniosek z oryginalnym brzmieniem obu źródeł i zaznacza jego zakres. Zwraca uwagę, czy informacja pochodzi od osoby, z dokumentacji, czy z własnego obliczenia. W razie konfliktu danych nie usuwa wcześniejszego zapisu bez wyjaśnienia. Przekazuje obie wersje i wskazuje brak do ustalenia. W fikcyjnym formularzu nie wpisuje żadnego rozpoznania ani zalecenia lekowego.
+
 ## Bibliografia
 
 1. Lumsden MA, Dekkers OM, Faubion SS, et al. European Society of Endocrinology clinical practice guideline for evaluation and management of menopause and the perimenopause. Eur J Endocrinol. 2025;193(4):G49–G81. doi:10.1093/ejendo/lvaf206. https://pubmed.ncbi.nlm.nih.gov/41082911/
@@ -130,4 +169,7 @@ W uzupełniającym modelu z czterech dni tylko trzy mają zapis liczby napadów 
 3. National Institute for Health and Care Excellence. Suspected cancer: recognition and referral. NG12, 1.5.12–1.5.15, aktualizacja 2026 [Internet]. https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer
 4. US Preventive Services Task Force. Osteoporosis to prevent fractures: screening. Final recommendation statement. 14 January 2025. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
 
-Ponowny dostęp do źródeł [1–3] 26.12.2026; [4] 23.12.2026. Materiał wymaga niezależnego przeglądu endokrynologicznego i ginekologicznego oraz próby importu Moodle.
+5. Panay N, Anderson RA, Bennie A, et al. Evidence-based guideline: premature ovarian insufficiency. Hum Reprod Open. 2024;2024(4):hoae065. doi:10.1093/hropen/hoae065. https://academic.oup.com/hropen/article/2024/4/hoae065/7918369
+6. ESHRE, ASRM, CREWHIRL, IMS. [POI guideline: patient version](https://www.eshre.eu/-/media/sitecore-files/Guidelines/POI/2024/POI-GUIDELINE_Patient-version_2024dec.pdf#page=7), 2024, EN, odsyłacz.
+
+Ponowny dostęp do źródeł [1–3,5–6] 26.12.2026; [4] 23.12.2026. Materiał wymaga niezależnego przeglądu endokrynologicznego i ginekologicznego oraz próby importu Moodle.
