@@ -22,7 +22,7 @@ Niepokojące obserwacje to np. gwałtowna zmiana oddychania, wyraźna trudność
 | Objawy po możliwej ekspozycji | „Zgłoszono kontakt z substancją; źródło i czas niepotwierdzone.” | „To tylko alergia i można poczekać.” |
 | Brak części informacji | „Nie ustalono historii choroby; pomoc wezwana.” | Wstrzymanie pomocy do uzyskania wszystkich danych. |
 
-W Polsce w przypadku nagłego zagrożenia życia lub zdrowia należy wezwać pomoc przez numer 999 lub 112 [1]. W placówce medycznej stosuje się także właściwą procedurę alarmowania zespołu. W razie braku reakcji i braku prawidłowego oddechu trzeba przyjąć podejrzenie zatrzymania krążenia, natychmiast wezwać pomoc, rozpocząć RKO zgodnie z aktualnymi zasadami pierwszej pomocy i wskazaniami dyspozytora oraz użyć AED, gdy będzie dostępne [2]. Sporadyczne westchnięcia lub oddech agonalny nie są prawidłowym oddechem. Szczegółowe umiejętności BLS należy ćwiczyć na fantomie pod odpowiednim nadzorem.
+W Polsce w przypadku nagłego zagrożenia życia lub zdrowia należy wezwać pomoc przez numer 999 lub 112 [1]. W placówce medycznej stosuje się także właściwą procedurę alarmowania zespołu. W razie braku reakcji należy bez zwłoki uruchomić pomoc, nie czekając na pewność dotyczącą oddechu. Przy braku prawidłowego oddechu należy przyjąć podejrzenie zatrzymania krążenia, rozpocząć RKO zgodnie z aktualnymi zasadami pierwszej pomocy i wskazaniami dyspozytora oraz użyć AED, gdy będzie dostępne [2]. Sporadyczne westchnięcia lub oddech agonalny nie są prawidłowym oddechem. Szczegółowe umiejętności BLS należy ćwiczyć na fantomie pod odpowiednim nadzorem.
 
 ## 2. Priorytety oceny i organizacja pomocy
 
@@ -107,10 +107,34 @@ W symulacji przećwicz przy każdym scenariuszu krótkie wezwanie pomocy oraz po
 
 Kryteria formacyjne (0–2 pkt): bezpieczeństwo miejsca, rozpoznanie potrzeby pilnej pomocy, niewstrzymywanie alarmowania dla zbierania danych, rzetelność obserwacji, komunikacja zachowująca priorytety, ponowna ocena i dokumentacja. Maksimum 12 punktów. Opóźnianie alarmowania lub ignorowanie utraty reakcji i nieprawidłowego oddechu wymaga korekty i ponownej symulacji niezależnie od sumy punktów.
 
+## 7. Pracownia II — chronologia przekazania bez opóźniania pomocy
+
+W [ERC 2025 Adult Basic Life Support, s. 11](https://www.erc.edu/media/wrhj5sye/gl2025-04-bls-e.pdf#page=11) [2] podkreślono potrzebę pilnego kontaktu ze służbami ratunkowymi w razie braku reakcji, bez oczekiwania na pewność dotyczącą nieprawidłowego oddechu. Ocena oddechu może być przeprowadzana podczas oczekiwania na odebranie połączenia, a instrukcje dyspozytora wspierają dalsze działanie. Dlatego nie należy interpretować schematu ABCDE jako obowiązkowej kolejki pól, które trzeba uzupełnić przed alarmowaniem. [Resuscitation Council UK, ABCDE](https://www.resus.org.uk/library/abcde-approach) [3] przedstawia także możliwość równoległego działania przeszkolonych członków zespołu. Ćwiczenie dotyczy wyłącznie czytelnego przekazu danych, nie przeprowadza się czynności fizycznych.
+
+| Karta | Pierwsza informacja | Aktualizacja i rozwiązanie |
+| --- | --- | --- |
+| Z1 | Zgłoszenie ciężkiej duszności | Pojawia się informacja o nowym braku reakcji: nie czekać na raport, pilnie uruchomić lub aktualizować właściwą pomoc. |
+| Z2 | Zapowiedź telefonu do pomocy | Brak potwierdzenia połączenia: nie uważać alarmowania za zakończone. Bez zwłoki potwierdzić kontakt lub wezwać pomoc. |
+| Z3 | Przekazano poprzednią obserwację stabilnego stanu | Nowa obserwacja wskazuje gwałtowne pogorszenie: przekazać aktualizację, nie opierać się na poprzednim opisie. |
+| Z4 | Znajomy przypuszcza przyczynę duszności | Nie uznawać przypuszczenia za rozpoznanie; przekazać także rzeczywiste obserwacje. |
+| Z5 | Adres fikcyjny podano bez wejścia do budynku | Uzupełnić przydatną informację zgodnie z pytaniem dyspozytora; nie przerywać właściwej pomocy. |
+| Z6 | Nowa karta wskazuje brak prawidłowego oddechu przy braku reakcji | Natychmiastowa pomoc zgodnie z BLS i instrukcjami dyspozytora; dokumentacja jest wtórna. |
+
+Każdy zespół przedstawia krótki zapis chronologii z dwoma zdarzeniami: pierwszą obserwacją i nową informacją. Prowadzący ocenia, czy zaktualizowano opis stanu oraz czy odróżniono wezwanie pomocy od potwierdzonego kontaktu. Nie ćwiczymy połączeń z rzeczywistymi służbami i nie używamy rzeczywistych adresów. W realnej sytuacji zagrożenia w Polsce kontakt z 999 lub 112 jest pilny [1]; nie należy wykorzystywać żadnego ćwiczenia jako zastępstwa instrukcji dyspozytora.
+
+### 7.1. H5P — cztery pola przekazu
+
+[Interaktywna pracownia](h5p/08_01_wczesna_pomoc_i_przekaz.h5p) zawiera klikaną infografikę, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: zmiana, pomoc, potwierdzenie przekazu, ponowna ocena. Nie jest to sekwencja obowiązkowych czynności przed alarmowaniem. Pakiet content-only wymaga bibliotek z manifestu; fakt przygotowania archiwum nie oznacza potwierdzenia renderowania Moodle ani zaliczenia szkolenia z pierwszej pomocy.
+
+### 7.2. Audyt fikcyjnych zapisów
+
+Na dziesięciu kartach dokumentacyjnych osiem zawiera potwierdzenie wezwania pomocy, sześć spośród tych ośmiu zawiera najnowszą obserwację stanu, a cztery spośród sześciu zawierają potwierdzenie przekazu tej aktualizacji. Są to umowne dane do rachunku i nie przedstawiają jakości rzeczywistej opieki. Uczestnik oblicza: 8/10 = 80%, 6/8 = 75%, 4/6 ≈ 66,7% i 4/10 = 40%. Brak potwierdzenia w zapisie nie dowodzi, że działanie nie nastąpiło. W realnym przypadku priorytetem jest natychmiastowa właściwa pomoc, niezależnie od kompletności formularza. Zaliczenie polega na poprawnym przypisaniu liczby do właściwego mianownika i zaproponowaniu przejrzystego oznaczenia braku danych, nie na ocenie medycznej osoby.
+
+
 ## Bibliografia
 
 1. Pacjent.gov.pl. Pogotowie i numer alarmowy. [Informacje publiczne, Polska](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
 2. European Resuscitation Council. European Resuscitation Council Guidelines 2025: Adult Basic Life Support. [Pełny dokument](https://www.erc.edu/media/wrhj5sye/gl2025-04-bls-e.pdf).
 3. Resuscitation Council UK. The ABCDE Approach. Aktualizacja 2024. [Wytyczne organizacji](https://www.resus.org.uk/library/abcde-approach).
 
-Źródła sprawdzono 23 grudnia 2026 r. Schematy oraz karty są autorskim opracowaniem dydaktycznym i nie zastępują aktualnych procedur klinicznych. Przed użyciem w kursie wymagany niezależny przegląd merytoryczny i kontrola importu Moodle.
+Źródła sprawdzono 23 i ponownie 26 grudnia 2026 r. Schematy oraz karty są autorskim opracowaniem dydaktycznym i nie zastępują aktualnych procedur klinicznych. Przed użyciem w kursie wymagany niezależny przegląd merytoryczny i kontrola importu Moodle.
