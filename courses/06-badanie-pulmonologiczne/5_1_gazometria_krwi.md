@@ -133,6 +133,41 @@ Jeżeli analizator oblicza HCO₃⁻ na podstawie pH i PCO₂, zgodność z rów
 
 [Interaktywny H5P do pilotażu](h5p/05_01_cztery_pola_gazometrii.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami. Alternatywa tekstowa: tabela w sekcji 8.1. Nie jest symulatorem klinicznym. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
+## 9. Stacja VI — temperatura jako metadane raportu
+
+Wydruk gazometrii może zawierać kilka wartości oznaczonych podobnymi symbolami. W dokumencie [AARC 2013, §6.1.9](https://www.aarc.org/wp-content/uploads/2025/03/davis-et-al-2013-aarc-clinical-practice-guideline-blood-gas-analysis-and-hemoximetry-2013.pdf#page=3) [1] rozróżniono wyniki pomiaru w temperaturze 37°C i wyniki skorygowane do temperatury ciała. Jeżeli laboratorium publikuje wartości skorygowane, ich charakter powinien być wyraźnie opisany, a wyniki zmierzone przy 37°C także udostępnione. Zalecenie z 2013 r. nie popiera rutynowego korygowania wyników do temperatury ciała; ocena aktualności i szczególnych wskazań pozostaje zadaniem specjalisty. Nie obliczamy korekt ani nie ustalamy strategii klinicznej w tym kursie.
+
+W fikcyjnej karcie zapisano temperaturę osoby oraz temperaturę oznaczenia. Są to osobne wielkości. Nie zakładaj, że liczba opisana jako temperatura jest automatycznie temperaturą urządzenia albo wartością używaną w obliczeniu. Trzecie pole określa, czy współrzędne raportu są mierzone w warunkach standardowych, czy wykazują korektę. Czwarte pole opisuje wiarygodność pochodzenia informacji, np. kompletność wydruku. Zadanie nie polega na porównywaniu osoby z zakresem referencyjnym stosowanym w innym trybie pomiaru.
+
+Przygotuj trzy kartoniki reprezentujące ten sam hipotetyczny raport: wydruk źródłowy, dokument roboczy od osoby przekazującej dane i podsumowanie do dalszej oceny. Na pierwszym pozostaw oznaczenia i jednostki zgodne z oryginałem modelu. Na drugim wyróżnij parametry, które zostały przepisane ze źródła, oraz parametry, których identyfikacji brakuje. W trzecim zapisz wyłącznie informacje sprawdzone i wyraźną uwagę dotyczącą braków.
+
+| Karta | Sytuacja na papierze | Rozwiązanie |
+|---|---|---|
+| G7 | Obok pH w 37°C jest drugi odczyt opisany „temp. corrected” | Zachować obie etykiety, nie traktować dwóch wartości jako dwóch osobnych pobrań. |
+| G8 | Raport zawiera wynik skorygowany, ale nie wskazano temperatury i wartości źródłowej | Oznaczyć brak; ustalenie pozostawić laboratorium i odpowiedniemu personelowi. |
+| G9 | W tabeli trendu połączono wyniki standardowe i skorygowane bez oznaczeń | Rozdzielić serie i poprosić o właściwą dokumentację. |
+| G10 | Przy tej samej godzinie są dwa wyniki z różnych analizatorów | Nie zakładać, że to ten sam pomiar; ustalić próbkę, metodę i identyfikator. |
+| G11 | Wynik wprowadzono jako „pH 37°C” mimo braku informacji o warunkach oznaczenia | Nie nadawać etykiety z przypuszczenia, zgłosić niezgodność. |
+| G12 | Raport nie jest dostępny przy rzeczywistym gwałtownym pogorszeniu stanu | Właściwa pilna pomoc ma pierwszeństwo, nie odtwarzanie metadanych. |
+
+Weryfikator wybiera dwie karty i ocenia, czy z przedstawionych danych można odtworzyć źródło bez zgadywania. W razie wątpliwości zapisuje konkretnie, którego pola brakuje. Nie pobiera krwi, nie dotyka aparatury i nie weryfikuje przyrządów. Na końcu uczestnik wyjaśnia, dlaczego kompletna etykieta nie gwarantuje prawidłowości samego oznaczenia. 
+
+## 10. Stacja VII — rozróżnianie metody oznaczenia saturacji
+
+[Zalecenia chorwackiego towarzystwa biochemii medycznej i medycyny laboratoryjnej z 2016 r.](https://pmc.ncbi.nlm.nih.gov/articles/PMC5082214/) [6] opisują różnicę między pomiarem saturacji przez ko-oksymetrię a jej oszacowaniem przez analizator. Dostępny jest także [opis w języku chorwackim](https://hdmblm.hr/en/26-iz-casopisa-biochemia-medica/1080-analiza-plinova-u-krvi-nacionalne-preporuke-hrvatskog-drustva-za-medicinsku-biokemiju-i-laboratorijsku-medicinu) [7]. Oba odsyłacze służą porównaniu terminów i organizacji opisu raportu, nie zastępują aktualnych standardów polskiej placówki. W przypadku saturacji bardzo ważne jest ustalenie, czy podano rzeczywisty pomiar odpowiednią metodą czy wynik obliczeń. Informacja „saturacja 97%” bez pola metody nie odpowiada na to pytanie.
+
+Pracownia operuje abstrakcyjnymi rekordami o jednakowym wyniku liczbowym. A — 97% z ko-oksymetrii, B — 97% z obliczenia analizatora, C — 97% z pulsoksymetrii, D — 97% bez opisu. Równość wyniku nie oznacza równości badanego parametru ani warunków pomiaru. Nie wybieramy na tej podstawie lepszego urządzenia ani nie oceniamy stanu pacjenta. Student zapisuje oddzielnie: rodzaj źródła, opisany parametr, jednostkę, metodę, czas i uwagę o jakości. Druga osoba wskazuje, które pola zawierają dane źródłowe, a które są niewiadomymi.
+
+W modelu rejestru jest 12 zapisów. W ośmiu odnotowano metodę; w sześciu z tych ośmiu także identyfikator źródła. Uzupełnienie metody wynosi 8/12 ≈ 66,7%, kompletność obu pól 6/12 = 50%. Wśród zapisów z metodą 6/8 = 75% zawiera również identyfikator. Nie wnioskujemy o skuteczności diagnostycznej, gdyż mierzymy wyłącznie dokumentację. Wykryte braki nie są automatycznie błędami pomiarowymi, podobnie jak staranny zapis nie dowodzi poprawności wyniku.
+
+**Zaliczenie stacji VI–VII:** po jednym punkcie za rozróżnienie czterech elementów (temperatura oznaczenia, temperatura ciała, status korekty, metoda saturacji), dwa punkty za poprawną analizę wskaźników dokumentacyjnych, dwa za przekazanie braków bez dopisywania danych i jeden za uzasadnienie granicy wnioskowania. Nie przyznaje się punktów za domyślanie się wartości. Kryterium bezpieczeństwa pozostaje nadrzędne: w realnym zagrożeniu pomoc odpowiednia do stanu nie może czekać na uzupełnienie tabeli. Ćwiczenie jest dodatkiem do wcześniejszego zaliczenia, nie nową konfiguracją ocen Moodle.
+
+### 10.1. Karta korekty wpisu — bez nadpisywania źródła
+
+Prowadzący przedstawia fikcyjny rekord E z wyraźnie oznaczoną metodą i godziną 10:30. W notatce roboczej omyłkowo zapisano godzinę 10:03. Uczestnik przygotowuje krótką erratę: wskazuje błędne pole, przytacza prawidłowy zapis, identyfikuje modelowe źródło i wpisuje datę wykonania korekty. Nie modyfikuje modelowego raportu źródłowego i nie ukrywa poprzedniej wersji roboczej. W przypadku rzeczywistej dokumentacji obowiązuje dostęp nadany osobie i procedura placówki. Jeżeli w fikcyjnej karcie brak źródła, nie należy tworzyć korekty na podstawie pamięci innego uczestnika. Zamiast tego proponuje się zapis, że istnieje rozbieżność wymagająca uzgodnienia z odpowiedzialną osobą.
+
+W parach uczestnicy porównują dwie wersje modelowej notatki. Jedna osoba sprawdza poprawę godziny, druga zachowanie metody, źródła i identyfikatora. Odpowiedź jest kompletna tylko wtedy, gdy późniejszy odbiorca może zrozumieć, co poprawiono i na jakiej podstawie. Rozbieżność dokumentacyjna nie zmienia automatycznie fizjologicznego znaczenia pomiaru; jej kliniczne konsekwencje ocenia uprawniony personel.
+
 ## Bibliografia
 
 1. Davis MD, Walsh BK, Sittig SE, Restrepo RD. AARC clinical practice guideline: blood gas analysis and hemoximetry: 2013. Respir Care. 2013;58(10):1694–1703. https://doi.org/10.4187/respcare.02786
@@ -140,5 +175,8 @@ Jeżeli analizator oblicza HCO₃⁻ na podstawie pH i PCO₂, zgodność z rów
 3. American Thoracic Society. Interpretation of ABGs [Internet; dostęp 2026-12-23]. https://site.thoracic.org/assemblies/cc/clinical-education/interpretation-of-abgs
 4. British Thoracic Society. Guideline for oxygen use in adults in healthcare and emergency settings. 2017 [Internet; dostęp 2026-12-23]. https://www.brit-thoracic.org.uk/document-library/guidelines/emergency-oxygen/bts-guideline-for-oxygen-use-in-adults-in-healthcare-and-emergency-settings/
 5. US Food and Drug Administration. Pulse Oximeter Basics [Internet; dostęp 2026-12-23]. https://www.fda.gov/consumers/consumer-updates/pulse-oximeter-basics
+
+6. Dukić L, Milevoj Kopčinović L, Dorotić A, Baršić I. Blood gas testing and related measurements: National recommendations on behalf of the Croatian Society of Medical Biochemistry and Laboratory Medicine. Biochem Med (Zagreb). 2016;26(3):318–336. https://doi.org/10.11613/BM.2016.036 ; [pełny tekst EN](https://pmc.ncbi.nlm.nih.gov/articles/PMC5082214/), CC BY-NC-ND 4.0, wyłącznie odsyłacz, dostęp 26.12.2026.
+7. CSMBLM. [Analiza plinova u krvi: Nacionalne preporuke](https://hdmblm.hr/en/26-iz-casopisa-biochemia-medica/1080-analiza-plinova-u-krvi-nacionalne-preporuke-hrvatskog-drustva-za-medicinsku-biokemiju-i-laboratorijsku-medicinu), HR, odsyłacz bez reprodukcji, dostęp 26.12.2026.
 
 **Przed publikacją:** niezależna weryfikacja kliniczna, lokalne procedury pobrania i przekazywania wyników, weryfikacja aktualności norm i wytycznych, pilotaż Moodle. Diagram ma alternatywę tekstową; nie potwierdzono renderowania. Nie stanowi protokołu leczenia.
