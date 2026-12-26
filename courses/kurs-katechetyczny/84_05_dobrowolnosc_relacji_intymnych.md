@@ -96,6 +96,59 @@ Przygotuj trzy zdania modelowe: pierwsze wyraża szacunek dla tego, co osoba pow
 
 W modelowym opisie zapisano, że przekazano informację o pomocy. Nie oznacza to, że osoba uzyskała pomoc, że zgodziła się na konkretne działanie ani że zagrożenie minęło. Kursant zapisuje wszystkie trzy stany osobno. Publicznego numeru 112 nie używa się dla sprawdzania ćwiczeń; karta zawiera wyłącznie tekst. Uczestnik nie prowadzi realnych kontaktów z instytucjami w ramach zadania i nie ocenia zgłoszeń osób obecnych na zajęciach.
 
+
+## 84.5.8. Pracownia IV: dostępna komunikacja i granice wnioskowania
+
+Umiejętność wyrażania własnych potrzeb nie zależy od sprawności fizycznej ani sposobu komunikowania się. Osoba, która korzysta z komunikacji wspomagającej, potrzebuje więcej czasu na odpowiedź lub posługuje się innym językiem niż rozmówca, zachowuje godność i prawo do poszanowania granic. Nie należy jednak zastępować dobrowolnej decyzji domysłem tylko dlatego, że komunikacja jest trudna. Dydaktyczny cel tej pracowni to rozpoznanie sytuacji, w której nie ustalono swobodnej, aktualnej decyzji. Nie chodzi o medyczną ocenę zdolności decydowania ani o prawne rozstrzygnięcie sprawy konkretnej osoby.
+
+Prowadzący daje wszystkim uczestnikom możliwość wyboru neutralnego tematu, np. decyzji dotyczącej rozmowy, udziału w spotkaniu lub przekazania informacji. W taki sposób można przećwiczyć precyzyjny język dobrowolności bez odgrywania zachowań intymnych. Uczestnik odpowiada na pytania zapisane w trzeciej osobie. Nie jest zobowiązany odnosić ich do własnego życia.
+
+| Karta | Fikcyjna sytuacja | Model odpowiedzi |
+|---|---|---|
+| M | Osoba potrzebuje więcej czasu na przekazanie decyzji w swoim sposobie komunikacji. | Nie przyspieszać odpowiedzi naciskiem; nie traktować jej braku jako zgody. |
+| N | Ktoś odpowiada w imieniu drugiej osoby bez potwierdzenia jej aktualnej woli. | Oddzielić wypowiedź rozmówcy od decyzji osoby, której dotyczy sprawa. |
+| O | Rozmówcy posługują się różnymi językami i nie rozumieją dokładnie wzajemnych komunikatów. | Nie zakładać, że niejasny komunikat daje podstawę do działania. |
+| P | Dorośli wcześniej uzgadniali rodzaj rozmowy, ale jedna osoba obecnie nie chce jej prowadzić. | Uznawać aktualne granice, nie przekształcać wcześniejszego ustalenia w obowiązek odpowiedzi. |
+| Q | Osoba potrzebuje pomocy w codziennym funkcjonowaniu i obawia się utraty wsparcia po odmowie. | Rozpoznać, że zależność może utrudniać swobodę decyzji; nie używać pomocy jako środka nacisku. |
+| R | Wspólnota chce zaprosić wszystkie małżeństwa na spotkanie z tematami osobistymi. | Zapewnić możliwość wyboru neutralnej formy udziału i rezygnacji bez uzasadnienia. |
+
+Zespoły porównują M i N. W M kluczowe jest pozostawienie czasu i dostępności komunikacji. W N głównym błędem jest przypisanie osobie decyzji, której nie wyraziła. W obu przypadkach nie należy wymagać od osoby udowodnienia odmowy. W Q nie próbujemy rozwiązać zależności ekonomicznej lub opiekuńczej przez nakłanianie do ustępstw. Jeżeli występuje krzywda lub obawa o bezpieczeństwo, konieczna jest właściwa pomoc, niezależnie od przebiegu ćwiczenia.
+
+### Mapa argumentacji bez pozornej pewności
+
+Zredaguj krótkie zdanie o tym, co faktycznie wyrażono, oraz drugie o tym, czego nie ustalono. Przykład neutralny: „Osoba poprosiła o zakończenie rozmowy. Nie ustalono, czy i kiedy chciałaby do niej wrócić”. Zdanie to nie zawiera oceny jej intencji. Nie zamieniaj go na „osoba odrzuciła wspólnotę” lub „osoba chce, żebyśmy ponawiali zaproszenie aż do skutku”. W ćwiczeniu nie przypisujemy decyzji o innym zakresie niż wynika z wypowiedzi.
+
+## 84.5.9. Pracownia V: powierzone informacje, prywatność i środowisko cyfrowe
+
+Relacje osobiste obejmują wrażliwe informacje, a poszanowanie godności dotyczy sposobu, w jaki informacje te są przechowywane, przekazywane i komentowane. Zgoda na prywatną rozmowę nie jest równoznaczna ze zgodą na udostępnienie jej treści innym ludziom. Nie należy wykorzystywać ujawnienia prywatnej sprawy jako kary za odmowę. W kontekście edukacyjnym oznacza to, że prowadzący nie wymaga od uczestnika pokazania korespondencji prywatnej dla zaliczenia tematu. Nie wykorzystujemy też cudzych świadectw w sposób, który może prowadzić do ich rozpoznania bez odpowiedniej podstawy.
+
+| Karta | Opis fikcyjny | Odpowiedź dydaktyczna |
+|---|---|---|
+| S | W grupie zaproponowano udostępnienie prywatnej wiadomości innej osoby. | Zrezygnować z korzystania z cudzych danych; użyć wymyślonej karty. |
+| T | Ktoś grozi ujawnieniem osobistej informacji, jeśli druga osoba nie zmieni decyzji. | Nie usprawiedliwiać groźby; uwzględnić bezpieczeństwo, właściwą pomoc i prywatność. |
+| U | Organizator zapisuje nazwiska uczestników odmawiających udziału w szczegółowym warsztacie. | Usunąć zbędny wymóg; oceniać równoważne neutralne zadanie. |
+| V | Uczestnik zgłasza, że jego urządzenie może być kontrolowane przez inną osobę. | Nie zakładać bezpieczeństwa korespondencji; nie wysyłać nieuzgodnionych wiadomości. |
+| W | W ogłoszeniu o spotkaniu umieszczono prośbę o podawanie powodów odmowy. | Zmienić ogłoszenie: udział dobrowolny, bez wymagania prywatnego uzasadnienia. |
+| X | Ktoś przekazuje dalej opowieść osoby, która zgłosiła obawę przed krzywdą. | Nie powielać wrażliwych danych; korzystać z właściwych procedur ochrony. |
+
+Prowadzący stosuje regułę minimalizacji informacji. Do oceny potrzebny jest tekst odpowiedzi na kartę, a nie dowód realnej sytuacji. W modelowym zadaniu wszystkie nazwiska, terminy i kontekst są wymyślone; nie załącza się zrzutów ekranu, nagrań, zdjęć ani korespondencji uczestników. W rzeczywistej sytuacji osoba wspierająca powinna wyjaśnić granice poufności odpowiednio do swojej roli. Nie obiecuje bezwzględnej tajemnicy ani publicznego rozstrzygnięcia.
+
+Źródło [WHO o przemocy wobec kobiet](https://www.who.int/en/news-room/fact-sheets/detail/violence-against-women) [2] zwraca uwagę m.in. na zachowania kontrolujące, ograniczające autonomię i możliwość wyrządzenia szkody. W katechezie odczytujemy je jako wskazanie znaczenia bezpieczeństwa, nie jako instrukcję diagnozowania sytuacji czy podstawę samodzielnego prowadzenia śledztwa. W razie rzeczywistego zagrożenia obowiązują właściwe procedury i profesjonalna pomoc. Kontakt z instytucją powinien być organizowany w sposób bezpieczny, a publiczne numery alarmowe nie służą do testowania działań szkoleniowych.
+
+### Audyt języka prowadzącego
+
+Na koniec przeczytaj fikcyjne ogłoszenie: „Każda osoba musi odpowiedzieć na wszystkie pytania dotyczące relacji, a brak odpowiedzi uznamy za niedostateczne zaangażowanie”. Zidentyfikuj problem wymuszenia ujawnienia danych i błędnego utożsamienia milczenia z brakiem zaangażowania. Zaproponuj komunikat: „Możesz wybrać neutralną kartę ćwiczenia. Do oceny potrzebujemy rozpoznania warunków dobrowolności i bezpiecznego uzasadnienia, nie osobistej historii”. Następnie zapisz dwa sposoby, w jakie prowadzący może ograniczyć zbieranie prywatnych informacji przed zajęciami oraz podczas ich oceny.
+
+Związek z [Amoris laetitia, §§154–157](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [1] polega na uznaniu wzajemności i odrzuceniu dominacji. Wnioskowanie pedagogiczne zawarte w tym warsztacie jest autorską propozycją zastosowania zasad, a nie indywidualnym rozstrzygnięciem sumienia, normą prawa karnego lub orzeczeniem kanonicznym. Nie przypisujemy osobom winy na podstawie ich odmowy uczestnictwa.
+
+
+
+### Miniwarsztat: kryteria oceny odpowiedzi bez naruszania granic
+
+Oceń trzy modelowe odpowiedzi na kartę P: pierwszą, która przypisuje osobie obowiązek dalszej rozmowy; drugą, która uznaje aktualną decyzję, ale wymaga szczegółowego uzasadnienia; trzecią, która szanuje decyzję bez żądania prywatnych danych. Wskaż dokładny element każdego komunikatu wpływający na możliwość swobodnej odmowy. W sposób analogiczny oceń dwie odpowiedzi na kartę R: obowiązkową publiczną wypowiedź oraz dobrowolny wariant pracy na kartach fikcyjnych. Rozwiązanie modelowe nie wymaga, by wszyscy uczestnicy podzielali ten sam światopogląd ani wykazywali podobne zaangażowanie emocjonalne.
+
+Przyznaj po dwa punkty za rozpoznanie warunku dobrowolności, precyzję argumentacji, ochronę prywatności, uwzględnienie bezpieczeństwa oraz respektowanie granic roli. Odpowiedź zawierająca przymus, groźbę lub wymuszenie realnej konfrontacji wymaga poprawy niezależnie od punktacji. Zamiast prosić osobę o wyjaśnienie prywatnych doświadczeń, prowadzący podaje jej inną kartę o podobnej złożoności. W arkuszu oceny zapisuje się jedynie cechę odpowiedzi dydaktycznej i sposób korekty. Materiał pozostaje przedmiotem niezależnej recenzji pedagogicznej i teologicznej. Nie publikujemy odpowiedzi zawierających informacje o osobach uczestniczących.
+
 ## Źródła
 
 1. Franciszek. *Amoris laetitia*. 2016, §§150–157. [Watykan, PL](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html).

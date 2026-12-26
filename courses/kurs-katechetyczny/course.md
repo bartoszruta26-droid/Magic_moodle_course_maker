@@ -4965,7 +4965,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.5. Dobrowolność relacji intymnych
 - Plik: `84_05_dobrowolnosc_relacji_intymnych.md`
-- Status: materiał praktyczny w rozbudowie (1496 słów treści); rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny – cel objętości osiągnięty (2505 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](84_05_dobrowolnosc_relacji_intymnych.md)
 - [H5P: cztery warunki dobrowolności](h5p/84_05_mapa_dobrowolnosci.h5p)
 
