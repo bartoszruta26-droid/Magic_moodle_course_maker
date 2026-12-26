@@ -253,7 +253,21 @@ Po poprawieniu plakatu przygotuj mały rejestr zmian zawierający: pierwotne twi
 
 W drugiej kolejności przeanalizuj własną argumentację. Oznacz miejsca, w których zmieniłeś sformułowanie bez zmiany wniosku, oraz miejsca, gdzie nowe źródło skłoniło do rzeczywistej korekty tezy. Obie sytuacje należy odróżnić. Jeżeli dyskusja zakończyła się nadal różnymi stanowiskami, zapisz, na czym polega różnica i jak można dalej ją badać. Nie formułuj deklaracji jednomyślności tylko dlatego, że zadanie miało integrować rozmówców. Uczciwa różnica zdań, bez przeinaczenia argumentów i z zachowaniem szacunku, może być wartościowym wynikiem seminarium.
 
-**Projekt H5P:** sześć kart argumentacyjnych z poprzedniej sekcji można przygotować jako Dialog Cards lub Single Choice Set z objaśnieniami. Zachowano pełną wersję tekstową. Rzeczywisty pakiet H5P wymaga utworzenia i weryfikacji; nie należy wykorzystywać projektu jako pliku importowego.
+**Interaktywny H5P:** [analiza historyczna – sześć kart argumentacyjnych](../h5p/analiza_historyczna.h5p) (648424 B) zawiera sześć pytań z trzema odpowiedziami i indywidualnymi objaśnieniami, cztery hotspoty, cztery wybierane etapy oraz autorski GIF (4 klatki, 3,2 s, bez zapętlenia). Tekstowa alternatywa: źródło, epoka i gatunek, argument oraz korekta. Pakiet content-only wymaga bibliotek z manifestu; strukturę sprawdzono, import i działanie w Moodle pozostają do weryfikacji.
+
+## 16. Pracownia porównawcza: zastosowanie H5P do audytu dwóch źródeł
+
+Po rozwiązaniu sześciu kart wybierz jedną odpowiedź i uzupełnij ją na podstawie dwóch rzeczywistych dokumentów: [Gaudium et spes, nr 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html) [9] oraz [przemówienie Jana Pawła II z 31.10.1992](https://www.vatican.va/content/john-paul-ii/it/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html) [10]. Pierwsze źródło wyjaśnia uznanie odrębności właściwych metod nauk, drugie zawiera retrospektywne rozważania o sporze Galileusza. Teksty mają odrębne gatunki i daty. Nie są ani podręcznikiem astronomii, ani protokołem procesu historycznego.
+
+| Etap | Produkt pracy |
+|---|---|
+| Identyfikacja dokumentu | Autor, data, gatunek, język i dokładne miejsce w tekście |
+| Przypisanie twierdzenia | Parafraza odróżniająca opinię autora od cytowanego stanowiska |
+| Granica | Wskazanie pytania, którego tekst nie rozstrzyga |
+| Korekta | Jedna zmiana w pierwotnym twierdzeniu z uzasadnieniem |
+
+Oba źródła ponownie sprawdzono 26.12.2026. Ocena dotyczy wierności interpretacji, nie zgodności światopoglądu ucznia z dokumentami. Jeśli uczestnik nie włada językiem źródła, może zastosować porównanie dostępnych wersji i własną parafrazę, wyraźnie oznaczoną jako taką.
+
 
 **Dostępność pracy:** wszystkie zadania wykonuje się także bez grafiki i odtwarzacza. Uczestnik może zamiast prezentacji ustnej złożyć pisemną rekonstrukcję argumentu, ocenianą według tych samych kryteriów.
 
