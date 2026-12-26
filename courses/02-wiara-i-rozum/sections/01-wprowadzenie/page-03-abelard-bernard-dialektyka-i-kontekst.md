@@ -107,3 +107,119 @@ I (3 pkt): nie ma koniecznej sprzeczności, ponieważ zbiory A i B mogą być od
 - Do dalszej nauki: [historyczne modele wiary i rozumu](book-01/chapters/01-historyczne-modele-wiary-i-rozumu.md), [synteza Tomasza z Akwinu](../02-synteza-wiary-i-rozumu/page-01-synteza-wiary-i-rozumu.md).
 
 Adresy sprawdzono 25.12.2026. Ścieżki do materiałów kursu odnoszą się do obecnego drzewa repozytorium i nie zmieniają istniejących zasad oceniania. Import i renderowanie w Moodle pozostają do sprawdzenia.
+
+
+## 6. 📜 Warsztat kolacji tekstu: rozbieżność kopii a rozbieżność poglądów
+
+### 6.1. Od pytania dialektycznego do porównania świadków tekstu
+
+Prolog *Sic et Non* zawiera ważne dla historyka zastrzeżenie: różnica między dwoma tekstami może powstać podczas ich przekazywania. Abelard wskazuje między innymi na problem błędnego przypisania słów autorowi oraz błędów kopistów. Nie przesądza to, że każda rozbieżność musi mieć taką genezę. Czytelnik powinien zbadać, czy porównywane fragmenty rzeczywiście dokumentują różne stanowiska. Samo odczytanie dwóch odmian tekstu jest pierwszym ustaleniem, nie końcem badania.
+
+W niniejszym dodatku zastosujemy współczesne, uproszczone narzędzie krytyki tekstu, kolację: zestawimy odpowiadające sobie miejsca w kopiach i zanotujemy różnice. Nie będziemy przypisywać Abelardowi współczesnego aparatu krytycznego ani zakładać, że istniała jedna uniwersalna metoda średniowiecznych redaktorów. Pojęcie świadka odnosi się tu do nośnika określonej wersji tekstu, a nie do osoby, która widziała wydarzenie opisywane przez tekst. Rękopis, jego fotografia, transkrypcja i wydanie krytyczne są różnymi obiektami. Fotografia może ułatwiać odczyt, ale nie jest nowym niezależnym rękopisem.
+
+Rozróżniamy trzy typy zapisu:
+
+- **Odczyt:** co znajduje się w określonym miejscu danego świadka; zachowujemy nieczytelność i uszkodzenia.
+- **Hipoteza o zależności:** z którego świadka prawdopodobnie wywodzi się dany przekaz, przy czym hipoteza może być nierozstrzygnięta.
+- **Decyzja edytorska:** jaki tekst i jakie warianty przedstawiamy odbiorcy, ze wskazaniem podstawy wyboru lub zawieszenia.
+
+Większość identycznych zapisów nie musi automatycznie reprezentować pierwotnego brzmienia, szczególnie gdy kilka kopii pochodzi z tego samego wzorca. Nie gwarantuje tego również sama najstarsza data zachowanego egzemplarza. Kopia może zachować tekst wcześniejszego źródła, które nie przetrwało, a starszy egzemplarz może zawierać błąd. W ćwiczeniu nie rekonstruujemy żadnego rzeczywistego średniowiecznego źródła, nie ingerujemy w historyczny dokument i nie formułujemy orzeczenia o treści objawienia.
+
+### 6.2. Rozwiązany przykład I: cztery przekazy fikcyjnej reguły
+
+Wyobraźmy sobie wymyśloną pracownię ilustratorską, której dawny regulamin znamy z czterech kart. Katalog pracowni podaje jawne informacje o źródłach kopiowania. Regulamin nie jest dokumentem żadnej wspólnoty religijnej, a symbole i daty są fikcyjne. W interesującym nas miejscu tekst mówi o możliwości korzystania z czytelni. Porównujemy tylko zapis, nie faktyczny dostęp.
+
+| Świadek | Wersja zdania | Zapis katalogowy |
+|---|---|---|
+| A | „Goście mogą wejść do czytelni” | Źródło nieznane |
+| B | „Goście nie mogą wejść do czytelni” | Źródło nieznane |
+| C | „Goście nie mogą wejść do czytelni” | Kopia B, potwierdzona notą |
+| D | „Goście nie mogą wejść do czytelni” | Kopia C, potwierdzona notą |
+
+Najpierw wyodrębniamy miejsce różnicy: w A brak słowa „nie”; B, C, D mają zaprzeczenie. W inwentarzu występują cztery egzemplarze, ale dokumentacja ujawnia dwie osobne linie zachowanego przekazu: A i B, z którego pośrednio wywodzi się D. Nie znamy zależności między A i B, więc nie możemy nawet udowodnić ich ostatecznej niezależności. Trzy z czterech egzemplarzy zawierają wariant przeczący. To prawdziwe stwierdzenie o zachowanych kartach. Nie jest ono jednak prawdopodobieństwem, że autor regulaminu przyjął zakaz, ani dowodem, że sam autor zmienił zdanie.
+
+Jeśli w katalogu podano, że C oraz D były pisane przez innych kopistów, liczba osób pracujących nad przekazem wzrasta, lecz ich samodzielny dostęp do pierwotnego wzorca nie jest wykazany. Nie można liczyć tych samych odziedziczonych słów tak, jakby za każdym razem powstawały w niezależnej tradycji. Również A nie uzyskuje automatycznie pierwszeństwa tylko dlatego, że jest samotnym wariantem.
+
+Dopuszczalny opis w gablocie: „W zachowanych kartach występują dwa warianty reguły. B, C i D przekazują odmianę przeczącą, ale katalog wskazuje ich zależność. A przekazuje odmianę twierdzącą. Nie rozstrzygamy brzmienia pierwotnego”. W prostym aparacie edukacyjnym możemy podać miejsce rozbieżności: słowo „nie”: obecne B,C,D; nieobecne A. Zachowujemy także fotografię i sygnaturę każdego świadka przy jego transkrypcji. Gdy ktoś preferuje jeden wariant, może uzasadnić proponowaną lekturę, ale musi oznaczyć ją jako hipotezę. Nie zmieniamy odczytu A, by dopasować go do głosów pozostałych egzemplarzy.
+
+### 6.3. Rozwiązany przykład II: uszkodzenie i opuszczenie to nie to samo
+
+Katalog przynosi drugi fikcyjny zbiór, tym razem dotyczący zasad korzystania z papierowych map. W kartach P–S porównujemy wyłącznie określone miejsce, gdzie może występować ograniczenie. 
+
+| Świadek | Dosłowny stan odczytu | Stan nośnika |
+|---|---|---|
+| P | „Mapa jest dostępna po uzgodnieniu” | Czytelny |
+| Q | „Mapa jest dostępna” | Czytelny, dalszy zapis ciągły |
+| R | „Mapa jest dostępna [ubytek]” | Uszkodzenie w miejscu możliwego dopowiedzenia |
+| S | „Mapa jest dostępna po uzgodnieniu” | Czytelny, kopia P |
+
+Przygotowujemy tabelę, w której T oznacza odczytanie dopowiedzenia, N – jego brak w zachowanym, czytelnym miejscu, a B – brak możliwości rozstrzygnięcia. Dla kart P/Q/R/S mamy T/N/B/T. Nie stosujemy kategorii N do R, ponieważ ubytek nie dowodzi, że nie zapisano żadnych słów. To ważne nawet w przypadku, w którym uszkodzone miejsce wygląda na puste. Brak danych nie jest odczytem wariantu przeciwnego.
+
+Wśród czterech zapisów mamy dwa T, jedno N i jedno B. Wśród trzech rozstrzygalnych zapisów odsetek T wynosi 2/3, około 66,7 procent. Wśród wszystkich czterech potwierdzenie T dotyczy 2/4, czyli 50 procent, przy niepełności jednej karty. Obie liczby mają jawne mianowniki. Ponieważ S jest kopią P, żadna nie jest estymatorem pierwotnego tekstu. Liczby służą wyłącznie do kontrolowania, czy redaktor nie zgubił brakujących danych i nie zamienił ich na zaprzeczenie.
+
+Załóżmy, że później otrzymano wyraźniejszą fotografię R, która pokazuje częściowo zachowane litery zdania. Są zgodne z dopowiedzeniem P, ale nie pozwalają wykluczyć innej wersji. R pozostaje nierozstrzygnięte. Gdyby pełny odczyt jednoznacznie wykazał dopowiedzenie, status zmieniłby się na T; nadal należałoby ustalić pochodzenie przekazu R. Czym innym jest odzyskanie czytelności, czym innym weryfikacja genealogii. Każda nowa informacja ma własny zakres.
+
+### 6.4. 📝 Praca samodzielna na papierze
+
+**Zadanie A — genealogia.** W zestawie sześciu kart M, N, O, P, Q, R wariant „wstęp dozwolony” występuje w M oraz N; wariant „wstęp niedozwolony” w pozostałych czterech. Katalog potwierdza, że N jest kopią M, P kopią O, Q kopią P, R kopią Q. Narysuj graf przekazu, określ liczebność egzemplarzy z każdym wariantem i liczbę jawnie udokumentowanych linii. Czy z przewagi czterech nad dwoma wynika brzmienie pierwotne? Uzasadnij w pięciu zdaniach, zachowując możliwość nieznanej wspólnej genezy M i O.
+
+**Zadanie B — stan odczytu.** Karta U ma dopowiedzenie „z opiekunem”; V jest rozerwana dokładnie za słowem poprzedzającym to dopowiedzenie; W ma czytelny tekst bez dopowiedzenia. X jest fotografią U. Przygotuj tabelę odczytów i oddziel liczbę dokumentów od liczby reprezentacji cyfrowych. Czy można podać dwa niezależne potwierdzenia na podstawie U oraz X? Wskaż, jak opisać V bez dopisywania brakującego tekstu.
+
+**Zadanie C — uczciwy podpis.** Odbiorcy fikcyjnej wystawy proszą o jedno zdanie, które powie, jakie reguły stosowano. Dostępne są tylko niezgodne kopie M–R z zadania A; nie zachowała się karta wykonania regulaminu ani informacja, który egzemplarz obowiązywał w danym dniu. Napisz podpis odróżniający treść kopii, oryginał i rzeczywistą praktykę. Nie powołuj się na domniemany autorytet autora.
+
+### 6.5. Klucz i rubryka
+
+A: M → N; O → P → Q → R. Dwa egzemplarze zawierają wariant twierdzący, cztery przeczący; mamy dwie rozpoznane linie zachowanego przekazu, lecz nie znamy pełnej ich historii. Nie wolno głosować nad pierwotnym brzmieniem przez liczenie kopii.
+
+B: U = T, V = B, W = N; X jest odrębną reprezentacją U, nie nowym rękopisem. Trzy nośniki tekstowe i dodatkowy obraz jednego z nich. Zdanie przykładowe: „U ma dopowiedzenie; W go nie ma w czytelnym miejscu; V jest uszkodzona w miejscu istotnym dla porównania”. W transkrypcji V należy oznaczyć ubytek, nie uzupełniać go na podstawie preferencji.
+
+C: „Zachowane kopie przekazują dwie różne wersje reguły. Zależność części egzemplarzy i brak źródeł wykonania nie pozwalają rozstrzygnąć pierwotnego brzmienia ani rzeczywistej praktyki pracowni”. Właściwe jest także rozdzielenie podpisu na dwa krótkie zdania. Nie punktujemy przekonań religijnych.
+
+| Kryterium | Punkty |
+|---|---:|
+| A: trzy poprawne relacje w linii O oraz relacja M–N | 0–2 |
+| A: liczebność i granice argumentu | 0–2 |
+| B: T/N/B, fotografia nie jest nowym świadkiem | 0–2 |
+| B: zapis ubytku bez wymyślenia treści | 0–2 |
+| C: odróżnienie kopii, oryginału i praktyki | 0–2 |
+
+Maksimum 10 punktów, wyłącznie samokontrola, bez ingerencji w ocenianie Moodle.
+
+```mermaid
+flowchart TD
+ A["Wzorzec A nieznany"] --> B["A: wariant twierdzacy"]
+ C["Wzorzec B nieznany"] --> D["B: wariant przeczacy"]
+ D --> E["C: kopia B"]
+ E --> F["D: kopia C"]
+ B --> G["Dwie linie zachowanego przekazu"]
+ F --> G
+ G --> H["Nie znamy pierwotnego brzmienia"]
+```
+
+Alternatywa: A jest osobną zachowaną kartą; B ma wariant przeciwny, C kopiuje B, D kopiuje C. Nie znamy relacji wcześniejszych wzorców A i B. Cztery egzemplarze nie oznaczają czterech niezależnych świadectw.
+
+### 6.6. 🖼️ Projekt wizualny H5P
+
+[Autorska infografika statyczna SVG](abelard-kopie-i-warianty.svg) przedstawia dwa zachowane ciągi A oraz B–C–D, z etykietami twierdzącą i przeczącą. Alternatywa tekstowa jest w tabeli i opisie powyżej. 
+
+**Storyboard nieoperacyjny:** w tej sekcji nie ma potwierdzonego formatu wizualnego H5P. Nie utworzono pakietu ani działającej animacji. Proponowany typ prezentacji interaktywnej lub obrazu z punktami opisowymi wymaga potwierdzenia dostępnych bibliotek. Pięć działań z progresywnym odsłanianiem:
+
+| Ekran | Działanie | Informacja zwrotna |
+|---|---|---|
+| 1 | Wskaż cztery karty | Rozpoznano liczbę egzemplarzy |
+| 2 | Odsłoń strzałkę B → C | Kopia dziedziczy wariant |
+| 3 | Odsłoń strzałkę C → D | Trzeci zapis przeczący należy do tego samego ciągu |
+| 4 | Wybierz liczbę rozpoznanych linii | Dwie; ich wcześniejsza zależność pozostaje nieznana |
+| 5 | Wybierz podpis z jawnym brakiem | Nie ustalono tekstu pierwotnego |
+
+Klikanie lub klawisz Enter uruchamia pojedyncze odsłonięcie, bez migotania, dźwięku, limitu czasu czy automatycznego przewijania. Spis ekranów i odpowiedzi jest samodzielną wersją tekstową, a przy zmniejszonym ruchu kolejne stany powinny pojawiać się bez animacji. Proponowana samokontrola 0–5, bez zmiany punktacji kursu.
+
+### 6.7. Materiały źródłowe i multimedialne 🌍
+
+- [Abelard, prolog Sic et Non, Fordham University](https://sourcebooks.fordham.edu/source/abelard-sicetnon-prologue.asp) – źródło historyczne dostępne w przekładzie, tutaj wyłącznie parafraza. [Benedykt XVI, 4.11.2009](https://www.vatican.va/content/benedict-xvi/en/audiences/2009/documents/hf_ben-xvi_aud_20091104.html) – współczesna katecheza katolicka, nie świadek rękopiśmienny. 
+- 🇳🇱 Irene O'Daly, UBLeiden, [Discontinuous reading | Exploring the Medieval Manuscript Book](https://www.youtube.com/watch?v=B0d9sjNtGcE), EN, 2.02.2022. Zwróć uwagę na odróżnienie tekstu głównego od narzędzi nawigacji; nie jest to dowód zależności naszych fikcyjnych kart.
+- 🇺🇸 Getty Museum, [The Structure of a Medieval Manuscript](https://www.youtube.com/watch?v=HKBJkf2xbqI), EN, 27.01.2009. Animacja o budowie kodeksu; link bez kopiowania.
+- 🇬🇧 British Library i Bibliothèque nationale de France, [Medieval England and France, 700–1200](https://www.bl.uk/about/projects/medieval-england-and-france), EN/FR i interfejs także IT; projekt z lat 2016–2018, kolekcja cyfrowa i katalog wideo, np. Julia Crick, *Scribes and Manuscript Production after the Norman Conquest*. Dokładnej daty filmu nie podano w katalogu; sprawdzić, czy odtwarzacz jest dostępny.
+- 🇬🇧 Bodleian Libraries, [Treasured](https://visit.bodleian.ox.ac.uk/treasured), EN, film o odczytaniu zwoju z Herkulanum w 2024 r., data publikacji filmu niewyszczególniona na stronie wystawy. Używamy jako kontekstu odzyskania czytelności, nie przykładu z XII wieku.
+
+Metadane i opisy sprawdzono 26.12.2026, bez odtwarzania i bez pobierania filmów lub muzyki. Brak potwierdzonej licencji do ponownego publikowania tych nagrań, korzystamy z odsyłaczy i własnego schematu. W tym zestawie nie odnaleziono zweryfikowanego odpowiedniego filmu w językach PL/CZ/SK/RU/ZH; zachowano poprzednie linki językowe. Nowe ćwiczenie nie przypisuje historycznym autorom współczesnych twierdzeń ani uprawnień, a interpretacja filologiczna i oficjalna doktryna zachowują własne zakresy.
