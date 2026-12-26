@@ -2367,7 +2367,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.10. Przeciwdziałanie dyskryminacji
 - Plik: `39_10_przeciwdzialanie_dyskryminacji.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (919 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- [Materiał praktyczny](39_10_przeciwdzialanie_dyskryminacji.md)
+- [H5P do pilotażu](h5p/39_10_mapa_przeciwdzialania_dyskryminacji.h5p)
 
 #### 39.11. Przeciwdziałanie przemocy rówieśniczej
 - Plik: `39_11_przeciwdzialanie_przemocy_rowiesniczej.md`

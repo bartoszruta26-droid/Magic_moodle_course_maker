@@ -1,0 +1,76 @@
+# 39.10. Przeciwdziałanie dyskryminacji
+
+> Rekonstrukcja robocza materiału katechetycznego zgodnie z konspektem, do porównania z oryginałem oraz niezależnej recenzji teologicznej, pedagogicznej i prawnej. Wszystkie przypadki są fikcyjne. Nie prosimy uczestników o ujawnienie pochodzenia, niepełnosprawności, przekonań, orientacji, sytuacji rodzinnej ani doświadczeń krzywdy. Nie rozstrzygamy indywidualnych spraw prawnych i nie prowadzimy dochodzeń.
+
+## 1. Cel formacji: godność bez warunków
+
+Poszanowanie człowieka jest nieodłączne od chrześcijańskiej troski o dobro bliźniego. [KKK 1934–1935](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html) [1] wiąże równość osób z ich godnością i prawami. [Dignitas infinita, nr 1](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html) [2] przedstawia godność jako przysługującą każdej osobie niezależnie od jej sytuacji. W perspektywie katechezy nie zależy ona od sprawności, osiągnięć, majątku, statusu społecznego czy stopnia zgodności poglądów z przekonaniami prowadzącego. Nie utożsamiamy różnicy poglądów z różną wartością ludzi.
+
+Uczeń po zajęciach potrafi wskazać przeszkodę w dostępie do wspólnego działania, przeanalizować fakty i odróżnić je od przypisywanego motywu oraz zaproponować rozwiązanie respektujące osobę. Rozróżnia moralną ocenę niesprawiedliwego zachowania od kompetencji do rozstrzygania konkretnej sprawy prawnej. Wie, że właściwa ochrona i pomoc nie mogą być uzależnione od publicznej deklaracji religijnej. Plan pracy: trzy stacje analizy fikcyjnych kart, krótkie ćwiczenie H5P i pisemna autokontrola.
+
+## 2. Równość i różnorodność: rozróżnienia
+
+Równa godność nie oznacza, że każda osoba ma takie same potrzeby. Człowiek może potrzebować innego sposobu otrzymania informacji, więcej czasu na zapoznanie się z materiałem albo odpowiedniego dostosowania otoczenia. Zasada równego traktowania nie powinna stać się uzasadnieniem utrzymywania przeszkód. W katolickiej nauce o życiu społecznym wyraźnie odróżnia się osobową godność od różnorodności talentów i sytuacji.
+
+| Pojęcie | Pytanie do praktyki | Błąd |
+|---|---|---|
+| Równa godność | Czy osobę traktuje się z szacunkiem niezależnie od cech? | Zróżnicowanie wartości człowieka. |
+| Równe zasady | Czy kryteria są jawne i uzasadnione? | Uznanie każdego jednakowego wymogu za sprawiedliwy. |
+| Dostępność | Czy osoba może faktycznie korzystać z informacji i zajęć? | Mylenie ogłoszenia dostępności z jej realizacją. |
+| Dostosowanie | Czy odpowiedź na konkretną barierę pozwala uczestniczyć? | Traktowanie wsparcia jako niezasłużonego przywileju. |
+| Odpowiedzialność | Kto może ocenić i poprawić daną sytuację? | Przejęcie roli sądu albo ujawnianie danych osoby. |
+
+[Konstytucja RP, art. 30–32](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf#page=6) [3] odnosi się do godności i równości wobec prawa oraz zakazu dyskryminacji. Szczegółowe zastosowanie przepisów zależy od kontekstu i aktualnej podstawy prawnej; przykładem aktu wymagającego odrębnej lektury jest [ustawa o wdrożeniu niektórych przepisów UE w zakresie równego traktowania, tekst jednolity z 2026 r.](https://eli.gov.pl/eli/DU/2026/1196/ogl) [4]. Nie należy bez sprawdzenia zakresu stosowania tego aktu traktować wszystkich sytuacji jako prawnie identycznych. Katechetyczna analiza godności i nierównego dostępu nie jest orzeczeniem o odpowiedzialności prawnej.
+
+## 3. Pracownia A — rozpoznanie bariery
+
+Fikcyjna grupa ogłasza, że wspólne zajęcia są otwarte dla każdego. Zamieszcza jednak instrukcję wyłącznie w postaci skanu, którego nie można odczytać czytnikiem ekranu. Nie trzeba ustalać rozpoznania uczestnika, aby dostrzec, że forma informacji może stanowić przeszkodę. [Konwencja ONZ o prawach osób niepełnosprawnych, art. 2 i 5](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-5-equality-and-non-discrimination.html) [5] odnosi się do równości i odpowiednich dostosowań. W [art. 2](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html) [6] zdefiniowano m.in. projektowanie uniwersalne i racjonalne usprawnienie. To ramy praw człowieka, a nie automatyczna kwalifikacja prawna każdego fikcyjnego przypadku.
+
+Uczestnicy przygotowują kartę z trzema polami: reguła, bariera, sposób sprawdzenia rozwiązania. Można wskazać np. czytelny dokument tekstowy i zweryfikować jego dostępność, bez zapisywania indywidualnych danych medycznych. Nie udajemy niepełnosprawności ani nie przeprowadzamy rzeczywistych testów na uczestnikach. Jeżeli osoba opisuje potrzebę, uwzględniamy jej własną preferencję; nie zakładamy, że każdy człowiek z określoną cechą potrzebuje tej samej formy.
+
+## 4. Pracownia B — sześć fikcyjnych sytuacji
+
+| Karta | Modelowa sytuacja | Odpowiedzialna reakcja |
+|---|---|---|
+| PD1 | Informacja o zajęciach dostępna jest tylko w nieczytelnym skanie. | Rozpoznać barierę i przygotować równoważny format. |
+| PD2 | Uczestnika oceniono na podstawie akcentu, nie treści pracy. | Przywrócić wspólne kryterium merytoryczne, uwzględnić potrzeby komunikacyjne. |
+| PD3 | Osobie odmawia się zwykłej pomocy, ponieważ nie dzieli przekonań grupy. | Nie uzależniać pomocy od deklaracji; sprawdzić właściwe kryteria. |
+| PD4 | Zgłoszenie nierównego traktowania przedstawiono publicznie z nazwiskiem osoby. | Ochrona prywatności, bez samodzielnego rozsądzania sporu. |
+| PD5 | Prowadzący uznał istnienie regulaminu za dowód dostępności. | Sprawdzić faktyczne działanie reguły i możliwość korekty. |
+| PD6 | Ktoś uzasadnia poniżający komentarz różnicą światopoglądu. | Odróżnić krytykę argumentu od poniżania osoby i zapewnić właściwe wsparcie. |
+
+Prowadzący prosi o wybranie dwóch kart i opisanie sytuacji bez etykietowania ludzi. Pierwsze zdanie odnosi się do zgłoszonego albo potwierdzonego faktu, drugie opisuje dobro zagrożone, trzecie wskazuje odpowiedzialną rolę i możliwy sposób usunięcia bariery. Nie wymusza się przebaczenia ani publicznej konfrontacji. Przy realnym zagrożeniu bezpieczeństwo i właściwa pomoc mają pierwszeństwo. W przypadku krzywdzenia małoletnich należy postępować zgodnie z właściwymi procedurami ochrony; nie organizuje się własnego dochodzenia.
+
+## 5. Pracownia C — przegląd dostępu i informacja zwrotna
+
+W fikcyjnym modelu przygotowano 10 materiałów, w ośmiu zapisano deklarację dostępności, lecz tylko pięć z tych ośmiu przeszło zaplanowaną kontrolę. Wskaźniki: 8/10 = 80%, 5/10 = 50%, a 5/8 = 62,5% wśród zadeklarowanych. Są to informacje o dokumentacji, nie dowód sprawiedliwego traktowania każdej osoby. Kontrola musi mieć odpowiedni zakres, a użytkownicy powinni mieć możliwość przekazania uwag. Nie uzależniamy prawa do udziału od zgody na ujawnienie prywatnych danych.
+
+~~~mermaid
+flowchart TD
+ A[Potwierdzone fakty lub zgłoszenie] --> B[Rozpoznanie bariery i potrzeb]
+ B --> C[Właściwa osoba i uzgodnione wsparcie]
+ C --> D{Sprawdzono rezultat?}
+ D -->|Nie| E[Dalszy przegląd]
+ D -->|Tak| F[Zachowanie lub korekta rozwiązania]
+~~~
+
+Opis alternatywny: rozpoznanie faktów i barier prowadzi do ustalenia odpowiedzialnej roli i właściwego wsparcia; oddzielnie sprawdza się, czy rozwiązanie rzeczywiście działa. W realnej sytuacji zagrożenia ochronę zapewnia się bez czekania na przegląd.
+
+## 6. H5P — mapa dostrzegania barier
+
+[Interaktywny H5P do pilotażu](h5p/39_10_mapa_przeciwdzialania_dyskryminacji.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele i opis powyżej. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
+
+## 7. Kryteria zaliczenia
+
+Po dwa punkty za poprawne źródło, rozróżnienie godności i jednakowej formy, rozpoznanie bariery, granice kompetencji i ochronę prywatności. Błędem krytycznym jest proponowanie wykluczenia lub przymusu na podstawie cechy, żądanie osobistego wyznania albo odraczanie pilnej ochrony. Ocenia się argument i pracę, nie osobę ani stan jej sumienia. Rozdział pozostaje w rozbudowie do minimum 2500 słów.
+
+## Źródła
+
+1. KKK. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html), 1934–1935, EN.
+2. Dykasteria Nauki Wiary. [Dignitas infinita](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), 2.04.2024, PL.
+3. [Konstytucja RP](https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU19970780483/U/D19970483Lj.pdf#page=6), art. 30–32, PL.
+4. [Ustawa o wdrożeniu niektórych przepisów UE w zakresie równego traktowania](https://eli.gov.pl/eli/DU/2026/1196/ogl), tekst jedn. Dz.U. 2026 poz. 1196, PL; metryka aktu.
+5. ONZ. [CRPD art. 5](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-5-equality-and-non-discrimination.html), EN.
+6. ONZ. [CRPD art. 2](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-2-definitions.html), EN.
+
+Dostęp 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
