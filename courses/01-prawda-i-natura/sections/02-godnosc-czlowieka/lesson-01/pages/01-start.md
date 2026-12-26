@@ -194,6 +194,46 @@ W modelu technicznego rejestru jest 20 formularzy, 15 ma automatyczny status „
 
 Ćwiczenia J–L pozostają tekstowe, do pracy na papierze lub tablecie. Nie zmieniono sześciopytaniowego H5P, faktycznej nawigacji Lesson i oceny kursu. Na koniec wskaż, w którym przypadku przydatna jest możliwość zakwestionowania decyzji oraz jakie dane są do tego niezbędne. Nie wywódź wartości człowieka z wyniku technologii.
 
+## 12. Uzupełniające decyzje tekstowe M–O — dostęp do informacji i odpowiedzialność
+
+W [Konwencji o prawach osób niepełnosprawnych, art. 9](https://www.ohchr.org/sites/default/files/Ch_IV_15.pdf#page=41) [11] dostępność jest przedstawiona w związku z równym dostępem do środowiska, informacji, komunikacji i usług. Natomiast [zalecenie UNESCO dotyczące etyki AI, nr 37–42](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence) [12] omawia przejrzystość i możliwość uzyskania wyjaśnienia oraz odpowiedzialność osób i organizacji wykorzystujących takie systemy. Czytamy te źródła odpowiednio jako konwencję międzynarodową i zalecenie etyczne, nie jako jeden akt prawny ani instrukcję rozstrzygania konkretnej sprawy. W ramach lekcji zastanawiamy się, które wartości można wyjaśnić także w świetle nauczania katolickiego o godności. Nie budujemy rzeczywistych systemów decyzyjnych i nie gromadzimy danych osób.
+
+### M. Różne formy wyrażenia odpowiedzi
+
+W fikcyjnym kursie istnieje zadanie polegające na przygotowaniu poprawnego uzasadnienia. Aplikacja przyjmuje wyłącznie określony sposób wpisania tekstu. Jedna osoba przygotowała poprawne uzasadnienie w innej formie, jednak automatyczny status pokazuje błąd. Kryterium merytoryczne nie dotyczyło szybkości pisania ani formatu technicznego.
+
+- M1: uznaj błąd techniczny za dowód braku wiedzy.
+- M2: sprawdź uzasadniony cel i rozważ równoważny sposób przedstawienia pracy, zachowując kryterium merytoryczne.
+- M3: przyznaj ocenę maksymalną bez odczytania pracy.
+
+**Informacja zwrotna:** M2 odróżnia kryterium wiedzy od kanału komunikacji i zachowuje możliwość rzetelnej oceny. M1 utożsamia dwa różne rodzaje informacji, a M3 wprowadza inną nieuzasadnioną ocenę. Nie prosimy uczestnika o ujawnienie diagnozy ani odgrywanie sytuacji osoby z niepełnosprawnością.
+
+### N. Wyjaśnienie decyzji bez naruszania prywatności innych
+
+W modelowej organizacji jedna osoba chce dowiedzieć się, dlaczego otrzymała określony status. Koordynator zamierza przekazać jej cały plik zawierający odpowiedzi innych osób.
+
+- N1: przekaż cały plik, ponieważ przejrzystość jest zawsze ważniejsza od innych wartości.
+- N2: zapewnij rzeczywiste i zrozumiałe wyjaśnienie dotyczące decyzji, bez ujawniania zbędnych informacji o innych.
+- N3: odmów wszelkiego wyjaśnienia, aby zabezpieczyć dane.
+
+**Informacja zwrotna:** N2 jest odpowiedzialnym wyborem. Przejrzystość wymaga dostosowania zakresu informacji do celu i nie wyklucza ochrony prywatności. N1 i N3 traktują wartości jako wzajemnie się wykluczające nawet wtedy, gdy istnieje rozwiązanie uwzględniające obie. W ćwiczeniu nie ujawniamy żadnych rzeczywistych danych.
+
+### O. Odpowiedzialność za decyzję człowieka
+
+Osoba pełniąca określoną rolę w fikcyjnym zespole twierdzi, że nie może sprawdzić błędu, bo o wyniku zdecydował system. Dokumentacja wskazuje, że procedura przewiduje właściwą rolę odpowiedzialną za przegląd.
+
+- O1: pozostaw wynik bez wyjaśnienia, ponieważ komputer nie ponosi winy moralnej.
+- O2: zapewnij właściwy przegląd, odtwórz przesłanki i odnotuj potwierdzony rezultat.
+- O3: uznaj wszystkie wyniki systemu za nieprawdziwe.
+
+**Informacja zwrotna:** O2 zapewnia realną odpowiedzialność i możliwość korekty bez z góry przyjętego osądu. O1 pomija rolę człowieka i organizacji, O3 nie rozróżnia wyników sprawdzonych od błędnych. Nie deklaruj sprawdzenia, którego nie wykonano.
+
+### 12.1. Karta weryfikacji własnej decyzji
+
+Dla M–O zapisz przedmiot decyzji, kryterium, uzasadnione informacje, właściwą rolę i sposób sprawdzenia skutku. W modelu 12 odpowiedzi ma uzasadnienie, 9 spośród nich udokumentowano w sposób dostępny, a w 7 spośród 9 potwierdzono poprawność przeniesienia informacji. Wskaźniki 9/12 = 75%, 7/9 ≈ 77,8% i 7/12 ≈ 58,3% odpowiadają różnym pytaniom i nie mierzą godności osób. Nie dowodzą też zgodności systemu z prawem lub standardami dostępności. 
+
+W końcowej pracy odróżnij obowiązek wynikający z właściwego źródła od własnej propozycji organizacyjnej. Wskaż jedną sytuację, w której ochrona godności wymaga skorygowania środka działania, a nie rezygnacji z uzasadnionego celu. W drugim przebiegu poproś o wskazanie jednego faktu, którego brakuje do uzasadnionej decyzji. Nie wprowadzaj go jako domysłu; zapisz potrzebę weryfikacji. Jeśli zmieniła się przesłanka, popraw odpowiednią kartę i wyjaśnij zmianę bez oceniania wartości osoby. Zadanie M–O nie dodaje pytań do istniejącego H5P, nie zmienia nawigacji Lesson i nie ustanawia nowych ocen Moodle. 
+
 ## Źródła do samodzielnego sprawdzenia
 
 1. Dykasteria Nauki Wiary. *Dignitas infinita*, 2024, nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -210,6 +250,9 @@ W modelu technicznego rejestru jest 20 formularzy, 15 ma automatyczny status „
 9. KKK. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), 1934–1935, EN.
 10. Leon XIV. [Magnifica humanitas](https://www.vatican.va/content/leo-xiv/pl/encyclicals/documents/20260515-magnifica-humanitas.html), 53–54, PL, 2026.
 
-Źródła 1, 3–10 sprawdzono 26.12.2026.
+11. ONZ/OHCHR. [Convention on the Rights of Persons with Disabilities](https://www.ohchr.org/sites/default/files/Ch_IV_15.pdf#page=41), art. 9, EN.
+12. UNESCO. [Recommendation on the Ethics of Artificial Intelligence](https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence), 2021, nr 37–42, EN.
+
+Źródła 1, 3–12 sprawdzono 26.12.2026.
 
 Status: materiał pierwszej strony Lesson, do recenzji i konfiguracji rzeczywistej nawigacji, punktacji oraz importu Moodle.
