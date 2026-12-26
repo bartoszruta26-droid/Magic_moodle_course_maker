@@ -76,6 +76,107 @@ Przed rozmową organizacyjną można poprosić o oryginalną nazwę, opakowanie,
 
 Sześć kryteriów od 0 do 2 pkt: lokalizacja i odpowiedzialne nazwanie źródła, oddzielenie historii od dowodu, prawidłowy mianownik, ocena ryzyka, poszanowanie praw społeczności, sposób rozmowy o konsultacji. Proponowany próg 10/12 bez błędu krytycznego. Błędami krytycznymi są zastępowanie leczenia niezweryfikowanym środkiem, zachęta do spożywania nieznanych roślin oraz przypisywanie sobie prawa do ujawnienia wiedzy zastrzeżonej przez jej posiadaczy. Po omówieniu uczeń opracowuje kolejną kartę, nie powtarzając identycznego przykładu.
 
+
+## 7. Pracownia C – zgoda na udokumentowanie wiedzy nie jest zgodą na każdą publikację
+
+W pracy z dziedzictwem trzeba odróżniać prawa autorskie do konkretnego nagrania od interesów społeczności, której wiedza lub praktyka została nagrana. [Zasady etyczne UNESCO dotyczące dziedzictwa niematerialnego](https://ich.unesco.org/en/ethics-and-ich-00866) [8] wskazują współdziałanie z jego nosicielami i świadomy, dobrowolny udział. [Materiały WIPO o dokumentowaniu tradycyjnej wiedzy](https://www.wipo.int/en/web/traditional-knowledge/resources/tkdocumentation) [9] opisują również możliwe szkody związane z ujawnieniem chronionych informacji. Są to materiały instytucjonalne, których nie należy interpretować jako jednolitego prawa dla wszystkich państw. W warsztacie nie pozyskujemy rzeczywistych nagrań ani wywiadów, a wszystkie przykłady są zmyślone.
+
+### Stacja dokumentacji
+
+Uczestnik otrzymuje fikcyjny spis pięciu zasobów: publiczny opis muzealny, nagranie rozmowy dostępne tylko grupie szkoleniowej, fotografię z autorem i jednoznaczną licencją otwartą, anonimowy wpis w mediach społecznościowych i niepublikowaną recepturę przekazywaną rodzinie. Zanim oceni ich merytoryczną przydatność, tworzy kartę źródła z następującymi polami: kto stworzył materiał, kto może określić warunki dostępu, co rzeczywiście pokazuje materiał, jakiego działania dotyczy zezwolenie i jakie pytania pozostają otwarte. Jeżeli któreś pole jest nieznane, nie należy go wypełniać przypuszczeniem.
+
+| Fikcyjny zasób | Dopuszczalny ruch w pracowni | Niedopuszczalne założenie |
+|---|---|---|
+| Opis instytucji publicznej | Ocena tekstu i odsyłacz do rekordu | Każdy materiał instytucji jest wolny do kopiowania |
+| Nagranie dla zamkniętej grupy | Nie publikować; ustalić dopuszczalny zakres | Zgoda na odsłuch oznacza zgodę na publikację |
+| Fotografia z licencją | Zweryfikować autora, warunki i dodatkowe ograniczenia | Licencja zwalnia z oceny prywatności i kontekstu |
+| Anonimowy post | Nie traktować jako dowodu pochodzenia praktyki | Liczba wyświetleń potwierdza wiarygodność |
+| Rodzinna receptura | Chronić informację; nie odtwarzać jej i nie publikować | Wiedza staje się publiczna, bo wspomniano o niej w rozmowie |
+
+Praca kończy się dwoma zdaniami dla redaktora kursu. Pierwsze opisuje, którą informację można włączyć do omówienia tematu, drugie mówi, której nie wolno publikować bez dalszych ustaleń. Nie kontaktujemy się z rzeczywistymi społecznościami w ramach zaliczenia. Jeżeli przygotowanie kursu obejmowałoby rzeczywiste pozyskanie relacji, potrzebna byłaby odrębna ocena etyczna, prawna i organizacyjna, z uwzględnieniem wpływu publikacji na osoby i społeczności.
+
+### Stacja kontroli przekładu
+
+Prowadzący wybiera krótkie fragmenty oficjalnych opisów UNESCO dotyczące Jamu lub Lum i przygotowuje zestaw polskich streszczeń. Uczestnik porównuje słowa oznaczające tradycję, samopoczucie, opiekę i leczenie. Jeżeli w opisie występuje określenie odnoszące się do dobrostanu, nie zamienia go automatycznie na twierdzenie o leczeniu konkretnego rozpoznania. Jeżeli pojawia się nazwa rośliny w języku lokalnym, zachowuje ją w polu oryginalnym, a w polu identyfikacji wpisuje tylko informację potwierdzoną wiarygodnym źródłem. Nie uznaje jednego tłumaczenia zwyczajowej nazwy za dowód przynależności do gatunku.
+
+Wynik warsztatu to zwięzły opis wraz z językiem źródła i oznaczeniem niepewności. Nie jest wymagane przypisanie nazwy łacińskiej, jeśli nie można jej wiarygodnie ustalić. Lepiej pozostawić pole otwarte niż dopisać niezweryfikowany gatunek.
+
+~~~mermaid
+flowchart TD
+ A["Materiał o tradycji"] --> B["Autor, wspólnota i pochodzenie"]
+ B --> C{"Zakres dostępu i zgoda jasne?"}
+ C -->|Nie| D["Nie publikować materiału"]
+ C -->|Tak| E["Oddziel kontekst od twierdzenia klinicznego"]
+ E --> F{"Dowód dotyczy konkretnego wyniku?"}
+ F -->|Nie| G["Opis kulturowy lub hipoteza"]
+ F -->|Tak| H["Oceń projekt badania i bezpieczeństwo"]
+~~~
+
+Opis diagramu: najpierw ustalamy pochodzenie oraz możliwość wykorzystania zasobu. Dopiero potem oceniamy twierdzenia o zdrowiu. Zezwolenie na publikację nie jest dowodem skuteczności, podobnie jak mocny dowód kliniczny nie rozstrzyga warunków rozpowszechniania nagrania.
+
+## 8. Pracownia D – analiza porównawcza niejednorodnych danych
+
+Dwa fikcyjne raporty opisują różne praktyki tradycyjne, ale oba posługują się zwrotem „większość uczestników odczuła poprawę”. Raport A dotyczy oceny samopoczucia po pojedynczej sesji edukacyjnej, raport B dotyczy wyniku kwestionariusza po czterech tygodniach. Żaden nie jest rzeczywistym badaniem. Odpowiedź nie powinna polegać na ustaleniu, który system medyczny ma większą wartość. Najpierw ustalamy, jakie pytanie każdy raport rzeczywiście mógł badać.
+
+| Dane modelowe | Raport A | Raport B |
+|---|---:|---:|
+| Osoby zapisane | 40 | 60 |
+| Osoby z odczytem końcowym | 32 | 48 |
+| Osoby spełniające własne kryterium poprawy | 24 | 30 |
+| Okno obserwacji | po sesji | cztery tygodnie |
+
+1. Ustal odsetek dostępnych obserwacji: A 32/40 = 80%, B 48/60 = 80%.
+2. Oblicz odsetek poprawy wśród obserwowanych osób: A 24/32 = 75%, B 30/48 = 62,5%.
+3. Wykaż odsetek uczestników z potwierdzoną poprawą względem zapisanych: A 24/40 = 60%, B 30/60 = 50%. Nie jest to oszacowanie pełnego odsetka poprawy przy znanym wyniku każdej osoby.
+4. Określ arytmetyczny zakres możliwego odsetka poprawy, jeśli wszystkie brakujące wyniki byłyby odpowiednio bez poprawy albo z poprawą: A 60–80%; B 50–70%. Są to granice w skrajnych założeniach, nie przedział ufności.
+
+Wniosek modelowy: oba raporty mają równy odsetek dostępnych obserwacji, lecz różne kryteria i terminy; nawet poprawna arytmetyka nie daje podstaw do porównania skuteczności metod. Potrzebne byłyby porównywalne wyniki, populacje i odpowiedni projekt badania. Nie wiemy również, czy brakujące wyniki mają związek z działaniami niepożądanymi. Nie można uznać metody za bezpieczniejszą dlatego, że w tabeli nie ma kolumny szkód.
+
+### Sześć kart decyzji o jakości materiału
+
+| Karta | Okoliczność | Właściwe postępowanie redakcyjne |
+|---|---|---|
+| G | Materiał przedstawia dwie wersje tradycji z różnych regionów | Opisać obie w ich kontekście, bez wymuszania identyczności |
+| H | Fragment tłumaczenia obiecuje wyleczenie, oryginał mówi o dobrostanie | Skorygować przekład i zrezygnować z twierdzenia terapeutycznego |
+| I | Źródło nie wskazuje autora ilustracji | Nie kopiować; można zastąpić autorskim schematem |
+| J | Raport opisuje jedynie uczestników, którzy ukończyli obserwację | Jawnie opisać braki i ograniczenia, nie imputować wyniku w milczeniu |
+| K | Historyczny opis podaje recepturę, ale nie identyfikuje jej składników | Nie przygotowywać mieszaniny; wyłącznie omawiać ograniczenia dokumentu |
+| L | W materiale nie opisano działań niepożądanych | Nie utożsamiać braku informacji z brakiem zagrożenia |
+
+Przy każdej karcie uczeń zapisuje, czy problem dotyczy pochodzenia, prawa użycia, tłumaczenia, wiarygodności twierdzenia, bezpieczeństwa czy kilku z nich jednocześnie. Wybiera jeden następny krok, który może przeprowadzić na dokumentach bez kontaktu z pacjentem. W karcie K takim krokiem może być ustalenie bibliograficznej metryki tekstu, a nie próba reprodukcji składu.
+
+## 9. Przegląd materiału do dalszego nauczania
+
+W końcowej pracy uczestnik przygotowuje jedną kartę edukacyjną dotyczącą tradycji ujętej w §1. Karta powinna zawierać źródło opisowe, wskazanie jego zakresu, możliwe pytanie badawcze, ograniczenie, warunki wykorzystania mediów, bezpieczną alternatywę i sposób skierowania osoby do odpowiedniego specjalisty. Nie umieszcza się dawek, instrukcji zabiegu ani danych osób. Oceniający sprawdza każdy element oddzielnie. Brak danych o skuteczności oznacza konieczność wyraźnego oznaczenia niepewności, a nie potrzebę wypełnienia luki historią sukcesu.
+
+Dla utrwalenia uczestnik może wykorzystać diagram jako tekstowy scenariusz przyszłego ćwiczenia H5P: wybiera między dalszą oceną dokumentu, ograniczeniem wykorzystania i odrzuceniem nieuzasadnionego twierdzenia. Informacja zwrotna wyjaśnia, dlaczego poprawny wybór nie wymaga odrzucenia znaczenia kulturowego tradycji. Nie ma jeszcze pliku H5P ani potwierdzonego importu. Kurs może korzystać ze scenariusza pisemnie do czasu przygotowania i sprawdzenia pakietu.
+
+
+
+### Stacja przeglądu informacji o preparacie
+
+Na potrzeby ćwiczenia prowadzący przygotowuje trzy sztuczne etykiety, bez nazw rzeczywistych produktów i bez instrukcji przyjmowania. Pierwsza zawiera nazwę zwyczajową materiału, ale nie identyfikuje producenta ani partii; druga zawiera nazwę producenta, identyfikator partii i deklarowany skład, lecz nie wskazuje niezależnych danych o jakości; trzecia ma opis badania jednej partii, ale dotyczy innego produktu niż ten, o który pyta fikcyjny rozmówca. Uczestnik przypisuje do każdego przypadku stan informacji i formułuje pytanie, które należy przekazać uprawnionemu specjaliście.
+
+| Etykieta | Dane możliwe do wykorzystania | Istotny brak |
+|---|---|---|
+| A | Nazwa podana na opakowaniu | Jednoznaczna identyfikacja i pochodzenie |
+| B | Skład deklarowany i identyfikator partii | Potwierdzenie zgodności deklaracji z zawartością |
+| C | Wynik badania innej partii lub produktu | Dowód odnoszący się do właściwego materiału |
+
+Określ, dlaczego kompletna etykieta nie gwarantuje prawdziwości wszystkich deklarowanych danych. Z drugiej strony brak raportu z badania nie upoważnia do twierdzenia, że produkt został zanieczyszczony. Dokumentujemy stan wiedzy, a nie wynik niezrealizowanego badania. Nie sprawdzamy preparatów poprzez spożywanie, kontakt ze skórą ani ocenę zapachu; zadanie ma charakter dokumentacyjny. Jeżeli w fikcyjnym scenariuszu ktoś zgłasza objawy po użyciu środka, należy zaznaczyć potrzebę odpowiedniej pomocy, a nie proponować test ponownej ekspozycji.
+
+### Rozmowa z zachowaniem szacunku
+
+W parach jedna osoba przedstawia wymyślony opis pacjenta używającego produktu, druga ćwiczy trzy pytania: co jest dla niego ważne w tej praktyce, co wiadomo o konkretnym produkcie, czy związane z używaniem obawy lub objawy były przedmiotem rozmowy z osobą prowadzącą opiekę zdrowotną. Zadanie nie służy wywieraniu nacisku na zmianę światopoglądu ani samodzielnemu ustalaniu terapii. Pytający unika fałszywej alternatywy, w której rozmówca ma wybrać między szacunkiem dla własnej tradycji a dostępem do opieki medycznej. Jeśli nie wie, czy istnieje interakcja, mówi o potrzebie sprawdzenia jej przez właściwego specjalistę.
+
+Obserwator odnotowuje dokładnie dwa zdania uczestnika, jedno jako przykład szacunku, drugie jako przykład precyzyjnego wskazania niepewności. Nie opisuje osobowości uczestnika, ani nie ocenia przekonań osoby z fikcyjnego przypadku. W drugiej próbie zmienia się jeden warunek, na przykład pacjent nie dysponuje opakowaniem. Prawidłowa odpowiedź powinna nadal uznawać znaczenie kulturowe praktyki, ale nie deklarować bezpieczeństwa konkretnego produktu.
+
+### Karta samokontroli źródeł
+
+Przed oddaniem pracy odhacz pięć punktów: zapisano język i pochodzenie źródła, nie pomylono licencji z prawem dostępu, nie przypisano opisowi kultury znaczenia badania klinicznego, wskazano ograniczenia danych i nie zaproponowano rzeczywistego stosowania środka. Każdy punkt musi być poparty fragmentem własnej pracy. Nie wystarczy ogólne zapewnienie, że wszystkie materiały są rzetelne. W przypadku dwóch lub więcej nierozstrzygniętych pól wykonaj ponowną analizę dokumentu albo zamień go na źródło o bardziej czytelnym zakresie. Nie dodawaj linków tylko dla zwiększenia ich liczby. 
+
+W notatce końcowej rozróżnij także datę publikacji od daty weryfikacji. Starszy dokument historyczny może być odpowiedni do opisu tradycji, lecz nie zastępuje aktualnych źródeł dotyczących ryzyka. Przy każdym zdaniu o skutku zdrowotnym zapytaj, czy jego podstawa jest rzeczywiście odpowiednia dla populacji, produktu oraz wyniku, o których mowa. Jeśli odpowiedź pozostaje niepewna, zmień zdanie na pytanie badawcze zamiast formułować rekomendację.
+
 ## Bibliografia
 
 1. World Health Organization. Global traditional medicine strategy 2025–2034 [Internet]. 2025. https://www.who.int/publications/i/item/9789240113176
@@ -86,4 +187,7 @@ Sześć kryteriów od 0 do 2 pkt: lokalizacja i odpowiedzialne nazwanie źródł
 6. World Health Organization. Key technical issues of herbal medicines with reference to interaction with other medicines [Internet]. 2021. https://www.who.int/publications/i/item/9789240019140
 7. National Center for Complementary and Integrative Health. Safe Use of Complementary Health Products and Practices [Internet]. https://www.nccih.nih.gov/health/safety/
 
-Źródła internetowe sprawdzono 24.12.2026. **Status:** praktyczne opracowanie do niezależnej recenzji kulturoznawczej i medycznej; brak receptur, badań na uczestnikach i wdrożenia Moodle.
+8. UNESCO. Ethics and Intangible Cultural Heritage [Internet]. https://ich.unesco.org/en/ethics-and-ich-00866
+9. World Intellectual Property Organization. Documentation of Traditional Knowledge [Internet]. https://www.wipo.int/en/web/traditional-knowledge/resources/tkdocumentation
+
+Źródła 1–7 sprawdzono 24.12.2026, 8–9 sprawdzono 26.12.2026. Nowe źródła to odsyłacze, nie kopie zasobów. **Status:** praktyczne opracowanie do niezależnej recenzji kulturoznawczej i medycznej; brak receptur, badań na uczestnikach i wdrożenia Moodle.
