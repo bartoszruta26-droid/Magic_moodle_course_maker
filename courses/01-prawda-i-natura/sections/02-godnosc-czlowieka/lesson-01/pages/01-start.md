@@ -120,6 +120,42 @@ Zespół ma zakończyć rozliczenie fikcyjnej akcji. W rejestrze 18 zaplanowanyc
 
 [Pakiet H5P — Godność w decyzjach](../h5p/szesc_decyzji_godnosci.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, GIF (4 klatki, 3,2 s, bez zapętlenia) oraz sześć pytań, po trzy warianty odpowiedzi z indywidualnymi objaśnieniami. Alternatywa tekstowa: fakty, cel, środek i sprawdzenie skutku; punkty A–F można również opracować pisemnie. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, nawigacji Lesson i testu odtwarzania Moodle. Ćwiczenie jest dodatkowe i nie zmienia roboczej samooceny z §5.
 
+## 10. Uzupełniające decyzje tekstowe G–I — godność i zakres informacji
+
+W [KKK 2477](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html) [6] rozróżniono pochopny osąd, bezpodstawne ujawnianie cudzych uchybień oraz oszczerstwo. [KKK 2488–2489](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html) [7] omawia zakres komunikowania prawdy i dyskrecję. Dla porównania art. 12 [Powszechnej Deklaracji Praw Człowieka](https://www.ohchr.org/en/UDHR/Documents/UDHR_Translations/eng.pdf) [8] dotyczy ochrony przed arbitralną ingerencją w prywatność i atakami na reputację. Nie utożsamiamy nauczania moralnego z rozstrzyganiem prawnej sytuacji konkretnej osoby.
+
+### G. Informacja dotycząca innego człowieka
+
+Organizator fikcyjnego spotkania ma w dokumentacji uzasadnioną informację o potrzebie dostosowania formy uczestnictwa. Ktoś sugeruje umieszczenie szczegółowej informacji osobistej w publicznym ogłoszeniu, choć cel organizacyjny tego nie wymaga.
+
+- G1: opublikuj szczegóły, skoro są prawdziwe.
+- G2: podaj potrzebną informację organizacyjną bez ujawniania prywatnych szczegółów.
+- G3: ukryj również informację o dostępnym rozwiązaniu.
+
+**Informacja zwrotna:** G2 oddziela prawdziwość danych od zakresu ich uzasadnionego ujawnienia. G1 pomija prywatność, a G3 może uniemożliwić skorzystanie z rozwiązania. W ćwiczeniu nie publikujemy żadnego komunikatu.
+
+### H. Korekta nieaktualnego komunikatu
+
+Zespół podał wcześniej błędną godzinę spotkania. Wersja poprawiona została przygotowana, lecz jeden odbiorca odnosi się nadal do starej. 
+
+- H1: oskarż odbiorcę o ignorowanie informacji.
+- H2: wyjaśnij zmianę i potwierdź dostępność aktualnej wersji, bez obwiniania.
+- H3: skasuj całą informację i nie wyjaśniaj zmian.
+
+**Informacja zwrotna:** H2 respektuje odbiorcę i pozwala usunąć rozbieżność. Nie można przypisywać intencji na podstawie starej wersji komunikatu. Odróżnij sporządzenie korekty od jej skutecznego przekazania.
+
+### I. Konflikt pozornej harmonii i odpowiedzialności
+
+W fikcyjnej karcie zapisano, że osoba zgłasza zagrożenie i odmawia wspólnego spotkania z drugim uczestnikiem.
+
+- I1: wymuś spotkanie, aby pokazać jedność grupy.
+- I2: zapewnij właściwe wsparcie i ochronę bez wymuszania rozmowy.
+- I3: zignoruj zgłoszenie ze względu na reputację organizacji.
+
+**Informacja zwrotna:** I2 uwzględnia godność i bezpieczeństwo. W prawdziwej sytuacji zagrożenia nie odracza się właściwej pomocy. Nie odgrywamy przemocy i nie oceniamy prywatnych doświadczeń uczestników.
+
+Zadania G–I są dodatkowymi ćwiczeniami tekstowymi, a nie rozszerzeniem sześciu pytań istniejącego H5P ani zmianą oceny Moodle. Zapisz osobno decyzję, rację oraz informację, której nie potrzebujesz do wykonania odpowiedzialnego kroku.
+
 ## Źródła do samodzielnego sprawdzenia
 
 1. Dykasteria Nauki Wiary. *Dignitas infinita*, 2024, nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -129,6 +165,10 @@ Zespół ma zakończyć rozliczenie fikcyjnej akcji. W rejestrze 18 zaplanowanyc
 
 5. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, EN.
 
-Źródła 1, 3–5 sprawdzono 26.12.2026.
+6. KKK. [Offenses Against Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), 2477, EN.
+7. KKK. [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), 2488–2489, EN.
+8. ONZ/OHCHR. [Universal Declaration of Human Rights](https://www.ohchr.org/en/UDHR/Documents/UDHR_Translations/eng.pdf), art. 12, EN.
+
+Źródła 1, 3–8 sprawdzono 26.12.2026.
 
 Status: materiał pierwszej strony Lesson, do recenzji i konfiguracji rzeczywistej nawigacji, punktacji oraz importu Moodle.
