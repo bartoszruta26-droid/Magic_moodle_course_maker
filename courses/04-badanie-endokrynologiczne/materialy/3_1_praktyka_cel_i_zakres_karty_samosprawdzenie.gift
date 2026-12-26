@@ -1,0 +1,71 @@
+::ENDO_03_01_FORM_ZAKRES_01::Jaki jest punkt wyjścia wyboru pól karty {
+=Konkretny cel i rola#Zakres powinien wynikać z określonego zadania.
+~Wszystkie dostępne pola#Dostępność pola nie przesądza o jego konieczności.
+~Kolor okładki#Kolor może być nieistotny dla celu.
+}
+
+::ENDO_03_01_FORM_ZAKRES_02::Widok za wąski, aby wskazać zestaw i salę, jest {
+=Niewystarczający#Nie umożliwia wykonania zadanego celu.
+~Zawsze najlepszy#Mniejsza liczba pól nie wystarcza do rozstrzygnięcia.
+~Dowodem zgodności prawnej#Papierowe ćwiczenie nie potwierdza prawnej zgodności.
+}
+
+::ENDO_03_01_FORM_ZAKRES_03::Rola potrzebuje tylko sumy kart T. Czy konieczna jest lista identyfikatorów zestawów {
+=Nie#Agregat spełnia określony cel.
+~Tak#Lista zawiera niekonieczne szczegóły.
+~Tak, jeśli lista istnieje#Samo istnienie listy nie uzasadnia jej pokazania.
+}
+
+::ENDO_03_01_FORM_ZAKRES_04::Etykieta B oznacza brak informacji o statusie. Czy można ją zamienić na N {
+=Nie#B i N mają różne znaczenie.
+~Tak#To dopisuje informację bez podstawy.
+~Tak, gdy brak jest wpisu#Brak wpisu nie jest potwierdzeniem braku kompletności.
+}
+
+::ENDO_03_01_FORM_ZAKRES_05::Widok ma wszystkie pola potrzebne i trzy dodatkowe nieistotne. Jaki to widok {
+=Wystarczający, ale nadmiarowy#Oba pytania należy rozdzielić.
+~Niewystarczający#Wszystkie konieczne pola są obecne.
+~Zawsze minimalny#Zawiera także pola zbędne.
+}
+
+::ENDO_03_01_FORM_ZAKRES_06::Dwa foldery mają numer arkusza 1. Co pozwala odróżnić oba arkusze {
+=Folder i numer razem#Para jednoznacznie oznacza arkusz w modelu.
+~Sam numer 1#Numer lokalny się powtarza.
+~Rodzaj papieru bez folderu#Nie zdefiniowano rodzaju jako identyfikatora.
+}
+
+::ENDO_03_01_FORM_ZAKRES_07::Zmiana zadania jednej roli w modelu oznacza {
+=Ponowne ustalenie potrzebnego zakresu dla tej roli#Zakres zależy od nowego celu.
+~Automatyczne rozszerzenie widoków wszystkich ról#Brak zmiany pozostałych celów.
+~Automatyczną zgodność prawną#Model nie nadaje uprawnień.
+}
+
+::ENDO_03_01_FORM_ZAKRES_08::Czy zakrycie pola kolorem w prawdziwym systemie dowodzi zabezpieczenia danych {
+=Nie#Widoczność w makiecie nie dowodzi zabezpieczenia systemu.
+~Tak#Potrzebna jest odrębna weryfikacja rzeczywista.
+~Tak przy ciemnym kolorze#Kolor nie jest potwierdzeniem ochrony.
+}
+
+::ENDO_03_01_FORM_ZAKRES_09::Czy identyfikator fikcyjnego papierowego zestawu dowodzi anonimowości danych osób {
+=Nie#Karta przedmiotu nie jest daną osoby.
+~Tak#Nie badano informacji o osobach.
+~Tak, gdy jest krótki#Długość oznaczenia nie przesądza o anonimowości.
+}
+
+::ENDO_03_01_FORM_ZAKRES_10::Dla zadania odróżnienia wersji tego samego arkusza potrzebne jest dodatkowo {
+=Oznaczenie wersji#Ten cel wymaga odróżnienia konkretnej rewizji.
+~Kolor okładki zawsze#Nie ustalono związku koloru z wersją.
+~Każde pole#Pozostałe pola muszą odpowiadać celowi.
+}
+
+::ENDO_03_01_FORM_ZAKRES_11::Co należy zrobić, gdy widok nie pozwala dokończyć fikcyjnego zadania {
+=Wskazać brakujące konieczne pole i ponownie sprawdzić zakres#Sprawdzenie odnosi się do kompletności widoku.
+~Dodać wszystkie informacje bez analizy#Mogłoby stworzyć nowy nadmiar.
+~Ocenić zdolności uczestnika#Ćwiczenie nie bada zdolności osoby.
+}
+
+::ENDO_03_01_FORM_ZAKRES_12::Czy wynik tego warsztatu ustanawia uprawnienie do rzeczywistej karty pacjenta {
+=Nie#To fikcyjna nieoceniana praktyka organizacyjna.
+~Tak#Nie zastępuje odpowiednich uprawnień ani przepisów.
+~Tak po uzyskaniu 12 punktów#Punktacja nie nadaje kwalifikacji.
+}
