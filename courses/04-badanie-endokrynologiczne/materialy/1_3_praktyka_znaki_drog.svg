@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Znaki zależności: od krawędzi do obiegu</title><desc id="desc">A do B minus i B do C minus dają dodatnią drogę. Bezpośrednio A do C minus. C do A plus zamyka dwa obiegi, jeden dodatni, drugi ujemny. Wynik netto nieustalony.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/><rect width="960" height="92" fill="#183c62"/>
+<g font-family="sans-serif" fill="#fff"><text x="40" y="46" font-size="33" font-weight="bold">Znaki dróg • fikcyjny model</text><text x="40" y="76" font-size="20">Znak krawędzi nie jest wynikiem całego układu.</text></g>
+<defs><marker id="arrow" markerWidth="10" markerHeight="7" refX="8" refY="3.5" orient="auto"><path d="M0 0 L10 3.5 L0 7Z" fill="#183c62"/></marker></defs>
+<g fill="white" stroke="#71839a" stroke-width="2"><rect x="55" y="145" width="145" height="74" rx="14"/><rect x="405" y="145" width="145" height="74" rx="14"/><rect x="755" y="145" width="145" height="74" rx="14"/>
+<rect x="40" y="370" width="425" height="95" rx="12"/><rect x="495" y="370" width="425" height="95" rx="12"/><rect x="40" y="490" width="880" height="90" rx="12"/></g>
+<g fill="#172f47" font-family="sans-serif" font-size="25" font-weight="bold"><text x="116" y="191">A</text><text x="465" y="191">B</text><text x="815" y="191">C</text>
+<text x="270" y="164">minus</text><text x="620" y="164">minus</text><text x="408" y="252">minus</text><text x="405" y="329">plus, powrót</text>
+<text x="60" y="408">Droga A–B–C: plus</text><text x="515" y="408">Droga A–C: minus</text><text x="60" y="530">Wniosek: dwie drogi o przeciwnych znakach</text></g>
+<g font-family="sans-serif" font-size="20" fill="#172f47"><text x="60" y="440">Dwa minusy składają się w plus.</text><text x="515" y="440">Nie wynika z niej siła wpływu.</text><text x="60" y="558">Znak netto nieustalony. Po powrocie dwa różne obiegi.</text></g>
+<g fill="none" stroke="#183c62" stroke-width="3" marker-end="url(#arrow)"><path d="M200 182H400"/><path d="M550 182H750"/><path d="M127 219V277H827V224"/><path d="M827 219V346H127V224"/></g>
+</svg>
