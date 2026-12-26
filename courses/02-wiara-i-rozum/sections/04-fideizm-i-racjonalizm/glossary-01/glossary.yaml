@@ -5,6 +5,8 @@
 # https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html (52–55)
 # https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html (153–159)
 # https://www.newadvent.org/summa/1001.htm (I, q. 1)
+# https://classics.mit.edu/Aristotle/prior.2.ii.html (Analityki pierwsze II)
+# Ponowna kontrola źródeł: 26.12.2026.
 glossary:
   name: "Słownik krytycznej analizy wiary i rozumu"
   intro: |
@@ -16,10 +18,16 @@ glossary:
     Pojęcia filozoficzne mają różne użycia historyczne, a definicje dotyczą
     kontekstu tej sekcji. Przywołuj źródła i odróżniaj stanowisko kościelne
     od autorskiego objaśnienia. Status: do recenzji i próbnego importu.
+    Dodatkowo rozwiń ćwiczenie z czterech pól: teza, źródło, forma, zakres.
+    Wybierz [interaktywną mapę pojęć](h5p/mapa_pojec_argumentacji.h5p),
+    w której znajdują się klikalna infografika, cztery wybierane etapy,
+    GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z objaśnieniami.
+    Tekstowy odpowiednik: wybierz hasło, podaj przesłankę, oceń formę i zakres.
+    H5P content-only wymaga bibliotek z manifestu; import nieprzetestowany.
   intro_format: markdown
   entries:
   - term: "Fideizm"
-    definition: "W roboczym znaczeniu tej sekcji: stanowisko nieuzasadnienie ograniczające lub wykluczające racjonalne dociekanie dotyczące wiary. Nie jest nim każde zawierzenie Bogu ani uznanie tajemnicy. Przykład: zakaz sprawdzania źródeł na tej tylko podstawie, że pytanie świadczy rzekomo o nielojalności. Sprawdź konkretną wypowiedź, nie etykietuj osoby. Źródło: Fides et ratio, nr 52–55."
+    definition: "W roboczym znaczeniu tej sekcji: stanowisko w sposób nieuzasadniony ograniczające lub wykluczające racjonalne dociekanie dotyczące wiary. Nie jest nim każde zawierzenie Bogu ani uznanie tajemnicy. Przykład: zakaz sprawdzania źródeł na tej tylko podstawie, że pytanie świadczy rzekomo o nielojalności. Sprawdź konkretną wypowiedź, nie etykietuj osoby. Źródło: Fides et ratio, nr 52–55."
     format: html
   - term: "Racjonalizm redukcyjny"
     definition: "Ujęcie, wedle którego naturalny rozum sam wyczerpuje zakres poznawalnej prawdy, także w odniesieniu do Objawienia. Nie należy utożsamiać tego znaczenia z każdym historycznym racjonalizmem ani z samą poprawną argumentacją. Przykład: odrzucenie wszelkich prawd objawionych wyłącznie dlatego, że nie są dedukowalne z przesłanek naturalnych. Źródło: Fides et ratio, nr 52–55."
@@ -77,4 +85,28 @@ glossary:
     format: html
   - term: "Życzliwa rekonstrukcja argumentu"
     definition: "Przedstawienie stanowiska rozmówcy w możliwie wiernej, sensownej postaci przed krytyką. Nie oznacza zgody na jego tezę. Przykład: poproś autora o potwierdzenie swojej parafrazy; wskaż konkretną przesłankę, z którą się nie zgadzasz, zamiast oceniać motywy osoby. Korekta może zachować stanowisko, zmieniając tylko uzasadnienie."
+    format: html
+  - term: "Przesłanka jawna"
+    definition: "Zdanie podane przez autora jako racja uzasadnienia. Przykład: z dwóch przesłanek mówiących o zbiorach A i B wyprowadza się wniosek o przynależności x. Zapisz przesłankę własnymi słowami i podaj miejsce, z którego ją odczytano. Nie uznawaj jej za prawdziwą tylko dlatego, że jest jawna."
+    format: html
+  - term: "Przesłanka ukryta"
+    definition: "Założenie niepodane wprost, lecz potrzebne do uzasadnienia analizowanego przejścia. Przykład: od stwierdzenia, że dana metoda nie bada określonej kwestii, przechodzi się do tezy, że kwestia nie istnieje; potrzebna jest dodatkowa przesłanka o zakresie tego, co istnieje. Oznacz rekonstrukcję jako własną propozycję, nie cytat."
+    format: html
+  - term: "Kontrmodel"
+    definition: "Model, w którym wszystkie przesłanki badanego rozumowania są prawdziwe, a wniosek fałszywy. W logice dedukcyjnej wystarczy jeden taki model, by wykazać brak ważności danej formy. Przykład: części A i B mają wspólny element, części B i C też, ale A i C nie muszą mieć wspólnego elementu. Nie jest to dowód przeciw prawdziwości wszystkich tez autora."
+    format: html
+  - term: "Prawdziwość przesłanek"
+    definition: "Ocena tego, czy konkretne zdania przyjęte w argumentacji są prawdziwe. Wymaga odpowiedniego uzasadnienia niezależnie od poprawności formy. W argumentacji teologicznej jasno wskaż, które przesłanki mają status twierdzeń wiary, a które są dostępne w dyskusji bez przyjęcia tych twierdzeń."
+    format: html
+  - term: "Warunek konieczny"
+    definition: "Warunek, bez którego dane twierdzenie nie może zachodzić. Przykład modelowy: by obiekt był kwadratem, konieczne jest, by był prostokątem; sam fakt bycia prostokątem nie wystarcza do bycia kwadratem. W analizie tekstu nie zamieniaj warunku koniecznego na wystarczający."
+    format: html
+  - term: "Warunek wystarczający"
+    definition: "Warunek, którego spełnienie zapewnia prawdziwość określonego zdania przy danych założeniach. Bycie kwadratem wystarcza do bycia prostokątem. Nie przesądza to, że każdy prostokąt jest kwadratem. Przy każdym przykładzie zapisz kierunek implikacji."
+    format: html
+  - term: "Zgodność twierdzeń"
+    definition: "Brak sprzeczności między twierdzeniami w rozpatrywanym kontekście. Zgodność nie jest jeszcze niezależnym dowodem prawdziwości każdego z nich. W dialogu nauki i wiary można stwierdzić, że dwa opisy nie są sprzeczne, pozostawiając osobno ocenę ich uzasadnienia."
+    format: html
+  - term: "Zakres wniosku"
+    definition: "Granice określone przez przesłanki, użyte terminy i sposób wnioskowania. Jeżeli źródło opisuje pewien sposób poznania, nie przypisuj mu tezy o wszystkich możliwych metodach. W ćwiczeniu oznacz słowa każdy, niektóre i w określonym przypadku. Porównaj Arystotelesa, Analityki pierwsze, II, oraz Fides et ratio, nr 54–55."
     format: html
