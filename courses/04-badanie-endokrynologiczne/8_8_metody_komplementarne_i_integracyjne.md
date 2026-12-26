@@ -134,6 +134,21 @@ W czysto fikcyjnej tabeli 12 opisów preparatów, 8 zawiera skład, a 5 z tych 8
 
 [H5P: cztery pytania o preparat](h5p/8_8_cztery_pytania.h5p) łączy klikalną infografikę, cztery etapy i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: skład i ekspozycja, wynik, szkody/interakcje, wiarygodność pomiaru. Autorska animacja wskazuje kolejność tych pytań; nie przedstawia procedury leczenia. Pakiet wymaga testu importu i dostępności. Wszystkie karty są fikcyjne.
 
+### 3.2. Czas obserwacji i powtarzające się zdarzenia
+
+W ocenie bezpieczeństwa suplementów dwa raporty o tej samej liczbie osób mogą obejmować różne okresy obserwacji. [CONSORT Harms 2022](https://www.bmj.com/content/381/bmj-2022-073725) [5] rozróżnia raportowanie osób z co najmniej jednym zdarzeniem i częstości zdarzeń odniesionej do osoboczasu, a także opis różnic czasu ekspozycji. [Cochrane Handbook, rozdział 19](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-19) [9] rozróżnia zdarzenie niepożądane od zdarzenia, dla którego istnieje przynajmniej uzasadniona możliwość związku z interwencją. W warsztacie nie przypisujemy przyczynowości ani nie projektujemy badań na uczestnikach.
+
+W fikcyjnych grupach A i B obserwowano po 40 osób. W A pięć osób doświadczyło łącznie ośmiu zdarzeń w 80 osobomiesiącach, w B cztery osoby doświadczyły łącznie sześciu zdarzeń w 120 osobomiesiącach. Przyjmujemy, że informacje o zdarzeniach dotyczą dokładnie tych opisanych okresów. Odsetek osób z co najmniej jednym zdarzeniem wynosi 5/40 = 12,5% i 4/40 = 10%, lecz okresy obserwacji grup nie są takie same. Częstość zdarzeń wynosi 8/80 × 100 = 10 na 100 osobomiesięcy wobec 6/120 × 100 = 5 na 100 osobomiesięcy. Iloraz tych dwóch częstości wynosi 2, lecz nie należy go nazywać dwukrotnym ryzykiem każdej osoby.
+
+| Pytanie | Odpowiedź modelowa |
+|---|---|
+| Czy osiem zdarzeń oznacza osiem różnych osób? | Nie, w przykładzie dotyczyły pięciu osób. |
+| Czy oba odsetki mierzą to samo ryzyko w jednakowym okresie? | Nie mamy podstawy do takiego porównania, okresy obserwacji są różne. |
+| Czy uwzględnienie osoboczasu usuwa każdy błąd? | Nie, np. przy rezygnacjach związanych ze szkodami pozostaje ryzyko selekcji. |
+| Czy dwukrotna częstość dowodzi przyczynowości? | Nie, trzeba uwzględnić metodę i niepewność oszacowania. |
+
+W notatce do fikcyjnego raportu podaj jednostkę miary, rodzaj licznika i okres. Jeżeli nie ma danych o osoboczasie, nie odtwarzaj go z planowanej długości badania. Nie interpretuj wyniku jako zalecenia stosowania, odstawienia lub zmiany preparatu; rzeczywiste pytania bezpieczeństwa przekazuj odpowiednim specjalistom.
+
 ## Bibliografia
 
 1. Campi I, Feldt-Rasmussen U, Gruson D, et al. 2026 ETA guideline on interference in immunoassay measurements used in assessment of thyroid function. Eur Thyroid J. 2026;15(4):ETJ260011. [doi:10.1530/ETJ-26-0011](https://doi.org/10.1530/ETJ-26-0011).
@@ -150,5 +165,7 @@ W czysto fikcyjnej tabeli 12 opisów preparatów, 8 zawiera skład, a 5 z tych 8
 7. Nyklíček I, van Son J, Pop VJ, Denollet J, Pouwer F. Does Mindfulness-Based Cognitive Therapy benefit all people with diabetes and comorbid emotional complaints equally? Moderators in the DiaMind trial. J Psychosom Res. 2016;91:40–47. [doi:10.1016/j.jpsychores.2016.10.009](https://doi.org/10.1016/j.jpsychores.2016.10.009).
 
 8. Larsen CB, Winther KH, Cramon PK, Rasmussen ÅK, Feldt-Rasmussen U, Knudsen NJ, et al. Selenium supplementation and placebo are equally effective in improving quality of life in patients with hypothyroidism. Eur Thyroid J. 2024;13(1):e230175. [doi:10.1530/ETJ-23-0175](https://doi.org/10.1530/ETJ-23-0175).
+
+9. Cochrane Handbook. Chapter 19: Adverse effects. [Źródło](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-19), EN; dostęp 26.12.2026.
 
 Dalsza rozbudowa: wywiad i ocena jakości klinicznie istotnego wyniku w lekcji 8.9. Niezależna recenzja kliniczna i import do Moodle nie zostały wykonane.
