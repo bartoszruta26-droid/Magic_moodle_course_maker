@@ -123,6 +123,41 @@ Jeżeli dziecko ma poważne trudności z oddychaniem, zaburzenia świadomości l
 
 W każdym przypadku określ pierwszą informację do przekazania, dane nieznane i rzeczywiście potwierdzony następny krok. Nie oceniaj indywidualnych kompetencji zawodowych na podstawie tych scenariuszy.
 
+## 7.10.12. Pracownia D: porównanie trzech zapisów przekazu
+
+**Czas:** 30 minut. Przygotuj trzy kartki z fikcyjną dokumentacją tej samej sytuacji. Na pierwszej zapisano, że dziecko przestało odpowiadać na głos o 14:02. Druga kartka zawiera starszą relację opiekuna o zwiększonym pragnieniu, bez ustalonej daty początku. Trzecia stanowi raport uzyskany o 14:07 z materiału pobranego wcześniej; godzina pobrania jest nieznana. Uczestnicy nie odgrywają zagrożenia życiowego. Wybierają dane z kart i układają przekaz dla fikcyjnego zespołu.
+
+Pierwsza osoba wskazuje zmianę, którą trzeba niezwłocznie zgłosić. Druga porządkuje znane i nieznane punkty osi czasu. Trzecia przyjmuje informację i potwierdza ją własnymi słowami. Model potwierdzenia zamkniętej pętli komunikacji opisuje AHRQ [8]. W tym warsztacie potwierdzamy wyłącznie poprawne odczytanie informacji i przyjęcie zgłoszenia, a nie prawidłowość rozpoznania ani zastosowanie leczenia. Jeśli odbiorca powtórzy błędną godzinę, nadawca koryguje pomyłkę. Jeśli odbiorca nie potwierdzi przyjęcia zgłoszenia, należy ponowić przekaz według właściwej procedury, nie uznać samego wypowiedzenia informacji za skuteczne powiadomienie.
+
+| Zapis | Co wolno z niego wnioskować | Czego nie rozstrzyga |
+| --- | --- | --- |
+| Zmiana kontaktu odnotowana o 14:02 | Istnieje opis klinicznie istotnej zmiany zaobserwowanej wtedy | Rzeczywista godzina początku zaburzenia |
+| Relacja o pragnieniu | Opiekun zauważył objaw | Przyczyna pragnienia ani czas dokładnego początku |
+| Raport dostępny o 14:07 | Znany jest moment dostępności raportu | Godzina pobrania próbki i aktualność względem zmiany stanu |
+| Potwierdzenie odbioru | Odbiorca uzyskał informację | Że przeprowadzono ocenę lub leczenie |
+
+**Zadanie obliczeniowe:** raport pojawił się pięć minut po odnotowaniu zmiany kontaktu. Nie jest to czas między początkiem zaburzenia a pobraniem próbki i nie oznacza dopuszczalnego czasu oczekiwania na pomoc. Zapis „próbkę pobrano pięć minut później” byłby nieuzasadniony. W przypadku aktualnej utraty kontaktu pomoc ma pierwszeństwo przed dalszym uzupełnianiem danych.
+
+## 7.10.13. Pracownia E: aktualność zaleceń i wersje dokumentacji
+
+Uczestnik otrzymuje dwa źródła dotyczące monitorowania glikemii: ISPAD 2022 [6] oraz nowszy rozdział technologiczny z 2024 r. [9]. Sprawdza datę, zakres populacji, rodzaj omawianej technologii i temat konkretnej rekomendacji. Zestawienie ma pokazać, że różne dokumenty nie zawsze odpowiadają na to samo pytanie. Rozdział z 2024 r. opisuje m.in. ograniczenia dokładności CGM i potrzebę odpowiedniej weryfikacji rozbieżności między objawami i odczytem. Nie zastępuje jednak kompletnego postępowania w każdym ostrym zaburzeniu ani nie pozwala zastąpić oceny stanu dziecka samym odczytem.
+
+Przygotuj trzy warianty błędnej dokumentacji:
+
+- Numer odczytu został przepisany na kartę, ale pominięto jednostkę. Nie należy uzupełniać jej automatycznie na podstawie innych zapisów. Zachowaj pierwotny zapis i wskaż potrzebę ustalenia jednostki.
+- Zrzut z czujnika opisano jako wynik laboratoryjny. Ustal rzeczywiste źródło, odnotuj korektę i poinformuj odbiorcę, jeśli otrzymał wcześniejszą błędną wersję.
+- Raport odsyła do starego planu opieki, a opiekun ma nowszy dokument. Zespół musi znać tę rozbieżność i sprawdzić właściwą wersję. Kursant nie tworzy własnego schematu leczenia łączącego oba plany.
+
+Dla każdego przypadku zapisz, które pole pozostaje niepewne, kto może je zweryfikować oraz czy błędna informacja została już przekazana dalej. Przy istotnym pogorszeniu stanu nie trzeba ukończyć dokumentacji przed wezwaniem pomocy. W realnej placówce wszelkie korekty medycznej dokumentacji następują w odpowiednim systemie i zgodnie z jej procedurą.
+
+**Odsyłacz do materiału audiowizualnego:** [AHRQ TeamSTEPPS, Communication – Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), angielski, tekst i odsyłacze do przykładów wideo. Zadanie: prześledzić przekaz, jego powtórzenie i korektę, nie odtwarzać czynności klinicznych. Publiczny link; licencja filmu do kopiowania niepotwierdzona. Wszystkie zadania mają tekstową alternatywę.
+
+## 7.10.14. Kryterium odbioru i ograniczenia
+
+Prowadzący ocenia pięć elementów po 0–2 punkty: rozpoznanie pilności, podanie źródła, poprawne uporządkowanie czasu, zaznaczenie niewiadomych i potwierdzenie odebrania informacji. Wynik maksymalny to 10 punktów, ale nie może kompensować opóźniania wezwania pomocy w fikcyjnej sytuacji alarmowej. Jeżeli uczestnik nie zauważył zmiany stanu, powtarza stację z inną historią. W przypadku nieprawidłowego zapisu godziny lub jednostki powtarza ćwiczenie z dokumentacją. Oceniany jest sposób wykonania symulacji na kartkach, nie zdolność do samodzielnego prowadzenia stanu nagłego. Projekt H5P pozostaje do przygotowania: zestaw pojedynczego wyboru dotyczący trzech rodzajów źródeł i bezpiecznego przekazu. Istniejący GIFT pozostaje niezależną pomocą.
+
+**Informacja dla uczestnika:** w razie trudności z czytaniem dokumentu prowadzący udostępnia jego dydaktyczny opis w powiększonym druku lub odczytuje treść karty. Nie pomija przy tym czasu, metody ani jednostki. Uczestnik może udzielić odpowiedzi ustnie, zachowując identyczne kryteria oceny. Nie wykorzystujemy prawdziwych wyników dzieci; wypełnione fikcyjne formularze przechowujemy jedynie na potrzeby sprawdzenia ćwiczenia. Nie zbieramy informacji o stanie zdrowia uczestników ani ich rodzin.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. System Państwowe Ratownictwo Medyczne [Internet; cyt. 4 gru 2026]. [Informacje dotyczące Polski](https://www.gov.pl/web/zdrowie/system-panstwowe-ratownictwo-medyczne).
@@ -132,3 +167,6 @@ W każdym przypadku określ pierwszą informację do przekazania, dane nieznane 
 5. Resuscitation Council UK. [Paediatric Life Support (basic and advanced), 2025](https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines). Dostęp 26.12.2026.
 6. ISPAD. [Glycemic targets and glucose monitoring, 2022](https://www.ispad.org/static/216a2927-7cbc-4f56-b82257df47e6c61c/Ch8-PediatricDiabetes.pdf). Dostęp 26.12.2026.
 7. ISPAD. [Assessment and management of hypoglycemia in children and adolescents with diabetes, 2022](https://www.ispad.org/static/f61c3d00-8344-4c30-a7b5e142b14737fe/2022CGCh12-PediatricDiabetes.pdf). Dostęp 26.12.2026.
+
+8. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html). Dostęp 26.12.2026.
+9. ISPAD. [Clinical Practice Consensus Guidelines 2024: Diabetes Technologies – Glucose Monitoring](https://www.ispad.org/static/c8978468-b302-456d-8103872cca103e76/ICPCG-Chapter-17-2024.pdf). Dostęp 26.12.2026.
