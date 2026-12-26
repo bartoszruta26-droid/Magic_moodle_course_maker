@@ -242,3 +242,7 @@ Instrukcja otwierająca: „Wybierz po jednej odpowiedzi. Każda informacja zwro
 - Uniwersytet Kopenhaski, Jon Stewart, [Søren Kierkegaard – Subjectivity, Irony and the Crisis of Modernity](https://www.coursera.org/learn/kierkegaard), EN, data nieustalona; publiczny opis kursu multimedialnego, pełny dostęp może wymagać konta lub opłaty. Nie jest wymagany do wykonania ćwiczeń.
 
 Cztery odsyłacze multimedialne sprawdzono na poziomie opisów 26.12.2026. Nagrania nie były odtwarzane, nie ustalono licencji pozwalającej na kopiowanie. Nie kopiowano materiałów graficznych ani dźwiękowych. Nie potwierdzono odpowiednich filmów CZ/SK/RU/ZH/JA; zamiast zastępować je przypadkowymi materiałami, pozostawiono do kolejnej kwerendy. Niezależna recenzja filozoficzna i teologiczna pozostaje wymagana.
+
+## Dalsza pracownia krytyczna
+
+- [Niezgoda epistemiczna: kiedy odmienne przekonanie jest racją do ponownego namysłu?](page-08-niezgoda-epistemiczna-i-ponowny-namysl.md) — cztery pracownie o porównywalności, racjach wyższego rzędu i uczciwej korekcie.
