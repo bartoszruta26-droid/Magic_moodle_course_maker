@@ -75,6 +75,41 @@ Opis: najpierw orientacja, potem sprawdzenie nazewnictwa, relacji i ograniczeń 
 
 Rubryka oceny: po 0–4 punkty za orientację, terminologię, relacje przestrzenne, rozpoznanie ograniczeń modelu, rzetelność dokumentacji. Błędem krytycznym przy dalszej praktyce jest pomylenie stron albo nieuprawnione użycie wiedzy do rozpoznania i zabiegu. Zaliczenie dotyczy jedynie ćwiczenia anatomii, nie kompetencji medycznych.
 
+## 6. Pracownia IV — przekrój, orientacja i opis geometryczny
+
+W [OpenStax Anatomy and Physiology 2e, §1.6](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology) wyjaśniono podstawowe płaszczyzny i określenia kierunkowe. [IFAA/FIPAT](https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa%20terminologies/) [5] rozwija międzynarodowe słowniki anatomiczne. Na tej stacji wykorzystujemy wyłącznie narysowane prostokąty oraz geometryczne bryły. Nie pobieramy skanów pacjentów i nie przeprowadzamy rzeczywistych badań. Zapamiętanie definicji nie wystarcza: trzeba umieć podać orientację przedstawionego obiektu oraz punkt odniesienia.
+
+Zbuduj na kartce prostopadłościan o modelowej szerokości 8 jednostek, głębokości 4 jednostek i wysokości 12 jednostek. Na widoku przednim zaznacz prawą stronę bryły umownie po lewej obrazu, ponieważ reprezentuje ona model osoby ustawionej przodem. Następnie przygotuj trzy odrębne rysunki: pionowy widok z przodu z zaznaczoną linią pośrodkową, pionowy widok z boku z zaznaczeniem przodu i tyłu oraz widok przedni z poziomą linią przecinającą model. Linie przedstawiają tylko ślady płaszczyzn w odpowiedniej projekcji, nie pełne trójwymiarowe powierzchnie. Uczestnik podpisuje każdą projekcję i kierunki. Jeżeli zamieni widok przedni na tylny, musi odpowiednio ponownie ustalić strony. Nie stosuj tych schematów do samodzielnej interpretacji radiologicznej.
+
+| Zadanie geometryczne | Rozwiązanie modelowe |
+|---|---|
+| Pole przekroju strzałkowego równoległego do ściany o wysokości 12 i głębokości 4 | 12 × 4 = 48 jednostek kwadratowych. |
+| Pole przekroju czołowego, wysokość 12 i szerokość 8 | 12 × 8 = 96 jednostek kwadratowych. |
+| Pole przekroju poprzecznego, szerokość 8 i głębokość 4 | 8 × 4 = 32 jednostki kwadratowe. |
+| Objętość modelu | 8 × 4 × 12 = 384 jednostki sześcienne. |
+| Podział pośrodkowy tego symetrycznego modelu | Dwie bryły po 192 jednostki sześcienne; nie uogólniaj równości objętości na ciało człowieka. |
+
+Każdy wynik odnosi się do umownej bryły o prostych ścianach i stałym przekroju. Nie jest oszacowaniem wielkości ludzkiego narządu. Przekroje rzeczywistych struktur są na ogół bardziej złożone, a ich wymiary wyznacza się metodami o określonej dokładności i ograniczeniach.
+
+### Interaktywna infografika — trzy płaszczyzny i orientacja
+
+[Pakiet H5P do pilotażu: anatomia, orientacja i trzy płaszczyzny](h5p/07_01_plaszczyzny_anatomiczne.h5p) zawiera klikaną infografikę, cztery ręcznie przełączane autorskie schematy geometryczne, GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: widok przedni z oznaczeniami P/L, ślad płaszczyzny pośrodkowej na widoku przednim, ślad płaszczyzny czołowej na widoku bocznym z oznaczeniem przodu i tyłu, ślad poprzecznej na widoku przednim. Schemat nie przedstawia rzeczywistych proporcji ani obrazów medycznych. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie Moodle pozostają do sprawdzenia.
+
+### Pracownia V — audyt podpisów modelu
+
+Zespół otrzymuje sześć fikcyjnych kart z opisami. Popraw błąd lub wskaż, że informacja jest niedostateczna.
+
+| Karta | Opis | Klucz |
+|---|---|---|
+| AP1 | „Lewy koniec na rysunku jest zawsze lewą stroną osoby” | Najpierw ustal projekcję i oznaczenia stron. |
+| AP2 | „Każda płaszczyzna strzałkowa jest pośrodkowa” | Pośrodkowa jest szczególną płaszczyzną strzałkową. |
+| AP3 | „Zaznaczona powierzchnia jest pełnym narządem” | Przekrój nie przedstawia całej objętości. |
+| AP4 | „Na modelu brak naczynia, więc człowiek go nie ma” | Brak elementu reprezentacji może wynikać z uproszczenia. |
+| AP5 | „Przekrój ma pole 32 jednostek sześciennych” | Pole wyrażamy w jednostkach kwadratowych. |
+| AP6 | „Napis po polsku różni się od łacińskiego, więc oznacza inną strukturę” | Sprawdź równoważność terminów i kontekst w atlasie; nie wnioskuj z samego brzmienia. |
+
+Na końcu zamieńcie się opisami i wykonajcie kontrolę bez dostępu do pierwotnego rysunku. Czy drugi uczestnik jest w stanie odtworzyć typ projekcji i orientację? Jeśli nie, dopisz brakującą informację, nie poprawiaj niepewności zgadywaniem. Zapisz nazwę i wydanie źródła, ograniczenie modelu oraz wersję poprawioną. Celem jest promocja jednoznacznego, odtwarzalnego języka anatomicznego i rzetelnej dokumentacji, nie rozpoznawanie zaburzeń zdrowotnych.
+
 ## Źródła
 
 1. IFAA/FIPAT. [Anatomical Terminology](https://ifaa.net/committees/anatomical-terminology-fipat/), w tym Terminologia Anatomica 2.
@@ -82,4 +117,6 @@ Rubryka oceny: po 0–4 punkty za orientację, terminologię, relacje przestrzen
 3. OpenStax. Anatomy and Physiology 2e. [1.2 Structural Organization](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-2-structural-organization-of-the-human-body).
 4. OpenStax. Anatomy and Physiology 2e. [Chapter 7 Review](https://openstax.org/books/anatomy-and-physiology-2e/pages/7-chapter-review).
 
-Źródła sprawdzono 24.12.2026. Diagram, karty i ćwiczenia autorskie. Nie dołączono cudzych atlasów ani preparatów; recenzja i próbny import Moodle pozostają otwarte.
+5. IFAA/FIPAT. [The IFAA Terminologies](https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa%20terminologies/), EN, Terminologia Anatomica 2.
+
+Źródła sprawdzono 24.12.2026; 1, 2 i 5 zweryfikowano 26.12.2026. Odsyłacze prowadzą do wydawców; grafiki w H5P są autorskie. Diagram, karty i ćwiczenia autorskie. Nie dołączono cudzych atlasów ani preparatów; recenzja i próbny import Moodle pozostają otwarte.
