@@ -125,6 +125,57 @@ Na stronie [Gov.pl o pomocy w związku z przemocą](https://www.gov.pl/web/gov/s
 
 Ocenie podlega sformułowana odpowiedź modelowa, nie osobiste doświadczenie. Po ćwiczeniu prowadzący podaje konkretną poprawkę, np. usuwa zdanie wymagające ujawnienia prywatnej relacji i zastępuje je dobrowolnym wariantem tekstowym. Nie przechowuje kart zawierających prawdziwe historie. Kolejna próba wykorzystuje inny fikcyjny scenariusz, aby nie premiować jedynie zapamiętania przykładowego zdania.
 
+
+## 9. Pracownia E: granice w organizacji wspólnoty
+
+Stanowczość dotyczy również sposobu organizowania zajęć, zebrań i wspólnych przedsięwzięć. Prowadzący odpowiada nie tylko za własne słowa, ale także za warunki, w których inne osoby mogą wypowiedzieć sprzeciw. W dobrze przygotowanym spotkaniu nie trzeba najpierw przekonać większości o słuszności swojej odmowy, aby ją uszanowano. W ćwiczeniu nie przyznajemy punktów za liczbę osób, które ostatecznie przyjęły propozycję organizatora. Sprawdzamy jakość procedury uzgadniania zadań oraz to, czy uczestnicy mieli rzeczywisty wybór.
+
+### Warsztat: ustalenie zasad przed rozpoczęciem zadania
+
+Cztery osoby fikcyjnie planują przygotowanie kiermaszu. Marta może pomagać tylko przez godzinę, Jan nie chce występować publicznie, Ewa chce zapoznać się z planem przed podjęciem decyzji, a Piotr dysponuje czasem, lecz nie może korzystać z własnego samochodu. Przygotuj podział obowiązków, który uwzględnia ograniczenia wszystkich czterech osób. Nie zakładaj, że organizator dysponuje ich czasem, środkami lub zgodą na publikowanie wizerunku.
+
+1. Na oddzielnej kartce wypisz konieczne elementy przedsięwzięcia; odróżnij od nich rzeczy jedynie pożądane.
+2. Przypisz do każdego elementu przewidywany czas i potrzebne zasoby. Nie przypisuj jeszcze osób do zadań.
+3. Zestaw zgłoszone możliwości z wymaganiami. Zidentyfikuj zadania, dla których nadal brakuje wykonawcy.
+4. Zaproponuj dwa warianty zmniejszenia zakresu wydarzenia, jeżeli zabraknie dostępnych wykonawców.
+5. Opracuj wiadomość potwierdzającą wyłącznie uzgodnione obowiązki. Oddziel prośby od decyzji już przyjętych.
+6. Zapisz sposób odwołania udziału i powiadomienia pozostałych osób, bez przymusu podawania prywatnego uzasadnienia.
+
+| Element | Plan wejściowy | Model korekty |
+|---|---|---|
+| Obsługa stoiska przez dwie godziny | Marta wpisana na obie godziny | Marta potwierdza jedną godzinę; druga pozostaje do obsadzenia. |
+| Zapowiedź ze sceny | Jan wskazany bez pytania | Poszukujemy osoby chętnej; brak chętnego oznacza rezygnację z zapowiedzi. |
+| Pomoc w zbiórce | Ewa wpisana jako gotowa | Oczekujemy na decyzję po zapoznaniu się z zakresem. |
+| Przewóz materiałów | Samochód Piotra wpisany jako dostępny | Organizator ustala niezależny sposób transportu. |
+
+Rozwiązanie modelowe nie wymaga wskazania konkretnej osoby, która uzupełni każdą lukę. Ważne, żeby luki jawnie odnotować, a nie ukryć pod pozorną zgodą. Prowadzący może przekazać uczestnikom wersję planu, w której nazwiska zastąpiono oznaczeniami A, B, C i D. Dobrowolne przyjęcie dodatkowego obowiązku jest dopuszczalne, ale nie powinno być wymuszane argumentem o moralnej niższości osoby, która odmawia.
+
+### Audyt komunikatu zbiorowego
+
+Oceń fikcyjne ogłoszenie: „Każdy, kto naprawdę troszczy się o wspólnotę, zostanie do końca wydarzenia. Jeżeli nie możesz, wyjaśnij to przy wszystkich”. Zidentyfikuj oddzielnie dwa błędy: wartościowanie więzi na podstawie dyspozycyjności oraz presję ujawnienia prywatnej informacji. Zredaguj komunikat roboczy: „Potrzebujemy jeszcze dwóch osób do zakończenia wydarzenia. Zainteresowani mogą zgłosić się do organizatora. Jeśli nie będzie wystarczającej liczby chętnych, skrócimy program”. W modelowej odpowiedzi brak ochotników jest informacją o możliwościach organizacyjnych, a nie powodem do zawstydzania.
+
+Prowadzący przedstawia także wariant, w którym uczestnik przyjął obowiązek i nie pojawia się na spotkaniu. Należy odróżnić odpowiedzialność za przekazanie informacji od publicznego wymierzania kary. W neutralnym przypadku organizator może zapytać, czy zadanie jest nadal możliwe do wykonania, ustalić zastępstwo oraz omówić zasady współpracy na przyszłość. Nie musi ujawniać prywatnych powodów nieobecności innym członkom grupy. Jeśli odwołanie dotyczy osoby pełniącej istotną funkcję, należy zapewnić ciągłość organizacji, nie przypisując jej intencji bez danych.
+
+## 10. Pracownia F: ocena jakości reakcji świadka
+
+Analiza stanowczości nie kończy się na zachowaniu osoby, której granicę naruszono. Obserwator i organizator mogą dostrzec, że reguły spotkania nie umożliwiają swobodnej odmowy. Uczymy się rozpoznawać problem bez odsuwania odpowiedzialności na najsłabszą osobę. W sytuacji zgłoszenia zagrożenia uczestnik nie ma obowiązku być samodzielnym mediatorem. Podstawą analizy jest dostępność bezpiecznego wsparcia i właściwych procedur organizatora.
+
+| Karta | Opis fikcyjny | Uzasadniona reakcja |
+|---|---|---|
+| S17 | Kierownik projektu zapisuje na tablicy nazwisko osoby, która nie zgłosiła udziału. | Poprosić o rozróżnienie osób potwierdzonych od proponowanych. |
+| S18 | W dyskusji uczestnik nie kończy wypowiedzi, bo inni stale mu przerywają. | W neutralnej sytuacji zaproponować równy czas wypowiedzi lub wariant pisemny. |
+| S19 | Plan wydarzenia przewiduje fotografowanie wszystkich uczestników. | Sprawdzić zasady i zapewnić możliwość udziału bez niepotrzebnego upubliczniania wizerunku. |
+| S20 | Osoba zgłasza obawę przed kontaktem z konkretnym prowadzącym. | Zapewnić możliwość skorzystania z niezależnego, właściwego kanału pomocy; nie przekazywać zgłoszenia przypadkowym osobom. |
+| S21 | Organizator traktuje mniejsze zaangażowanie jako dowód słabszej wiary. | Oddzielić ocenę wykonania zadania od nieuprawnionej oceny sumienia. |
+| S22 | Dwoje uczestników odmawia dyskusji na temat, który wykracza poza cel warsztatu. | Uszanować decyzję i wrócić do zakresu zajęć. |
+
+### Samoocena prowadzącego
+
+Na podstawie sześciu kart napisz krótką notatkę o jakości organizacji zajęć. Wskaż jedną praktykę, którą chcesz zachować, dwie wymagające zmiany i jedną kwestię wymagającą konsultacji. W każdym przypadku podaj kryterium sprawdzenia poprawy. Przykładowo: lista zadań zawiera tylko rzeczywiście przyjęte obowiązki; neutralna forma pisemna jest dostępna dla osób, które nie chcą zabierać głosu; instrukcja wskazuje niezależny kanał wsparcia. Nie należy używać zgłoszeń krzywdy jako wskaźnika skuteczności katechetycznej ani wnioskować o braku problemów tylko dlatego, że nikt nie złożył zgłoszenia.
+
+W podsumowaniu uczestnik porównuje S17 i S20. W pierwszej sytuacji można rozważyć korektę zasad potwierdzania udziału. W drugiej sprawą zasadniczą jest bezpieczeństwo i odpowiednia ścieżka wsparcia. Nie wolno automatycznie stosować identycznego rozwiązania organizacyjnego do obu kart. Związek z nauczaniem o pokoju polega na tym, że respektowanie godności oraz sprawiedliwe warunki współpracy nie uzależniają wartości człowieka od jego przydatności dla grupy. Porównaj tę interpretację z [Fratelli tutti](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) [5], zwłaszcza częścią dotyczącą konfliktów i pojednania. Materiał jest dostępny publicznie; nie potwierdzono licencji pozwalającej na jego redystrybucję.
+
+
 ## Źródła
 
 1. KKK 1807–1808. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN.

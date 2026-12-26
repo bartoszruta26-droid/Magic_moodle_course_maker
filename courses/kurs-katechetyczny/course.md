@@ -2331,7 +2331,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.6. Stanowczość bez przemocy
 - Plik: `39_06_stanowczosc_bez_przemocy.md`
-- Status: materiał praktyczny w rozbudowie (1684 słów treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny, cel objętości osiągnięty (2516 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](39_06_stanowczosc_bez_przemocy.md)
 - [Bank pytań GIFT](question-bank/39_06.gift)
 - [H5P do pilotażu](h5p/39_06_stanowczosc.h5p)
