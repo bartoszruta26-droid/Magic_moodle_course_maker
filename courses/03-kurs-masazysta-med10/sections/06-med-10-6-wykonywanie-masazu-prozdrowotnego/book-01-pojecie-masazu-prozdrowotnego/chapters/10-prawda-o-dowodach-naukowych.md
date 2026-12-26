@@ -54,6 +54,38 @@ Fikcyjna reklama przytacza liczbę 129 i zapewnia, że wszystkie te przeglądy u
 
 Nie myl braku wysokiej pewności z dowodem pewnego braku efektu. Jednocześnie niepewność nie uprawnia do powoływania się na dowolny mechanizm albo obietnicę. Gdy osoba pyta o efekt w swoim przypadku, należy uczciwie omówić zakres informacji i skierować ją do odpowiedniej profesjonalnej oceny, a nie ustalać rozpoznania z artykułu.
 
+## 4.2. Pracownia E — przedział ufności i ważność wyniku
+
+[Cochrane Handbook, rozdział 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15) [6] zaleca interpretację wielkości oszacowanego efektu razem z jego niepewnością, bez traktowania samej istotności statystycznej jako rozstrzygnięcia praktycznego. W ramach pracowni rozważamy fikcyjną skalę modelową, w której dodatnia różnica oznacza większą poprawę grupy A niż B. Na potrzeby zadania przyjęto umowną wartość 2 jednostek jako efekt ważny praktycznie. Nie jest to rzeczywisty próg kliniczny ani wartość odnosząca się do masażu lub skali bólu. Przedział ufności dotyczy oszacowania efektu, nie rozstępu indywidualnych odpowiedzi osób.
+
+| Karta | Różnica i 95% przedział ufności | Odczyt w modelu |
+|---|---|---|
+| DN7 | 0,5 [0,2; 0,8] | Przedział wyklucza zero, lecz nie obejmuje umownej wartości 2. |
+| DN8 | 2,5 [−0,5; 5,5] | Rozrzut dopuszcza efekt ujemny, brak różnicy i efekt ważny według modelu. |
+| DN9 | 3,0 [2,2; 3,8] | Cały przedział przekracza umowną wartość 2; nadal trzeba ocenić jakość dowodów. |
+| DN10 | 0,1 [−0,2; 0,4] | Przedział obejmuje zero, a jego górna granica jest poniżej 2. |
+| DN11 | 2,0 [1,4; 2,6] | Przedział obejmuje wartości zarówno mniejsze, jak i większe od umownej wartości 2. |
+| DN12 | −0,8 [−1,3; −0,3] | W tym modelu kierunek różnicy jest niekorzystny dla A; nie odwracamy go w opisie. |
+
+W pierwszej rundzie narysuj oś od −2 do 6 z liniami odniesienia 0 i 2. Zaznacz punkt oraz końce przedziału dla DN7, DN8 i DN9. Tabela stanowi tekstową alternatywę rysunku. Szerokości przedziałów wynoszą kolejno 0,6, 6,0 i 1,6 jednostki. Najszerszy przedział występuje na karcie DN8, co oznacza mniejszą precyzję względem pozostałych kart używających tej samej fikcyjnej miary. Wąski przedział nie usuwa ryzyka błędu systematycznego ani nie dowodzi odpowiedniego doboru populacji. Nie wyprowadza się wniosku o przydatności zabiegu z samej szerokości.
+
+W drugiej rundzie prowadzący czyta zdanie „wynik był istotny, więc odczuwalna poprawa jest pewna”. Uczestnik ma wskazać, który element twierdzenia nie wynika z opisu. Może użyć karty DN7, gdzie przedział nie sięga umownego progu praktycznego. Jeżeli inna osoba twierdzi, że DN8 udowadnia brak efektu, przypomnij, że w szerokim przedziale są także wartości odpowiadające istotnej praktycznie korzyści w tym modelu. Nie przedstawiamy tych liczb jako realnej próby klinicznej ani nie przypisujemy prawdopodobieństwa konkretnej osobie.
+
+## 4.3. Pracownia F — czego zabrakło w zestawieniu?
+
+[Cochrane Handbook, rozdział 13](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13) [7] (aktualizacja VIII 2024) omawia ryzyko wynikające z niedostępności całych badań lub części ich wyników. Może ono powstać, gdy dostępność zależy od kierunku, wielkości bądź innych cech rezultatów. Nie wolno jednak przypisywać autorom celowego ukrycia danych tylko dlatego, że nie znaleziono raportu. Zadanie polega na opisaniu stanu informacji i zadaniu właściwego pytania.
+
+| Rekord modelowy | Dostępność raportu | Wniosek |
+|---|---|---|
+| R1 | Wynik bólu w 2. i 8. tygodniu | Oba terminy można odszukać. |
+| R2 | Zaplanowane dwa terminy; raportuje jedynie 2. tydzień | Wynik późniejszy jest niedostępny w raporcie. |
+| R3 | Rekord z rejestru zakończony, raport nieodnaleziony | Nie ustalono wyników ani przyczyny ich niedostępności. |
+| R4 | W protokole zaplanowano funkcję, publikacja opisuje tylko ból | Zasygnalizować brak wyniku dla innego rezultatu, nie zastępować go bólem. |
+
+Modelowe zestawienie zawiera cztery rekordy badania, z których trzy mają dostępne publikacje. Ułamek 3/4 = 75% opisuje dostępność publikacji w tym zbiorze, a nie pewność dowodów. Student zaproponuje sprawdzenie protokołu, rejestru i ewentualnych innych raportów oraz zapisze, czy nieodnalezienie wyniku obniża możliwości odpowiedzi na pytanie. Nie imputuje fikcyjnych danych i nie przyjmuje, że brak opisu szkód oznacza brak szkód.
+
+W zespołach student redaguje krótką neutralną odpowiedź dla osoby pytającej o skuteczność masażu. Rozdziela zakres badania, wielkość oszacowania i niepewność, a następnie wskazuje, że indywidualna ocena należy do specjalisty w ramach jego kompetencji. Zaliczenie dodatkowych pracowni wymaga prawidłowej interpretacji czterech z sześciu kart i braku obietnicy wyleczenia, zalecenia zabiegowego czy indywidualnej diagnozy.
+
 ## 5. H5P — cztery pola twierdzenia
 
 [Interaktywna infografika H5P do pilotażu](../h5p/6_1_9_mapa_dowodow.h5p) łączy cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela §2. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
@@ -71,6 +103,9 @@ Po dwa punkty za poprawną metrykę źródła, adekwatne porównanie, odczyt efe
 3. [Use of Massage Therapy for Pain, 2018–2023: A Systematic Review](https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2821154). JAMA Network Open, 2024, EN.
 4. NICE. [NG59: Low back pain and sciatica in over 16s](https://www.nice.org.uk/guidance/NG59/chapter/Recommendations), zal. 1.2.7, EN.
 5. NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN.
+
+6. Cochrane. [Handbook for Systematic Reviews of Interventions, chapter 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15), EN.
+7. Cochrane. [Handbook, chapter 13: Assessing risk of bias due to missing evidence in a meta-analysis](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13), EN.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie. Stan: niezależna recenzja i test Moodle otwarte.
 
