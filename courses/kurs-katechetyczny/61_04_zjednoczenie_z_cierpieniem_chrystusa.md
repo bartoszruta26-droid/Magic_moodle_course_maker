@@ -86,13 +86,50 @@ Przygotuj trzy zapisy dokumentacyjne: jeden fakt dotyczący prośby, jedno dzia�
 
 **Przegląd odpowiedzi:** zaznacz błędne przejście od osobistego przekonania do decyzji klinicznej, od możliwości do potwierdzenia wykonania oraz od deklaracji religijnej do osądu człowieka. Oceniający sprawdza poprawne użycie źródeł i granicę wniosku, nie duchowy stan uczestnika. Wszelkie pytania dotyczące osobistego cierpienia mogą pozostać bez odpowiedzi; szkolenie umożliwia równoważne zadanie na danych fikcyjnych.
 
+### 3.4. Pracownia E — współczucie Chrystusa i granica obietnicy
+
+W [KKK 1503–1505](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html) [8] współczucie Jezusa wobec ludzi chorych i opisane w Ewangeliach uzdrowienia są rozpatrywane w perspektywie królestwa Bożego. Rozważania mają kontekst chrystologiczny, nie charakter statystyki klinicznej ani gwarancji rezultatu dla poszczególnych osób. Na podstawie tego źródła należy oddzielić nauczanie o Chrystusie od własnego przypuszczenia dotyczącego życia konkretnego człowieka. Jeżeli osobie nadal towarzyszą dolegliwości, nie wynika z tego brak jej godności, gorsza dyspozycja moralna ani brak wiary.
+
+W małej grupie przygotujcie dwie kolumny notatki. Pierwsza zawiera to, co tekst pozwala powiedzieć o chrześcijańskiej nadziei. Druga zawiera zdania, których katecheta nie może uczciwie potwierdzić na podstawie tekstu: wynik konkretnej terapii, przyczynę stanu zdrowia danej osoby, ocenę jej życia religijnego lub przewidywany czas ustąpienia dolegliwości. Każdy student wybiera jeden przykład i uzasadnia, dlaczego jego przypisanie do danej kolumny jest właściwe. Następnie przygotowuje zwięzłe wyjaśnienie dla osoby, która nie zna terminów teologicznych. Nie ma obowiązku przyjęcia przedstawionej interpretacji jako osobistego wyznania.
+
+Przykład rekonstrukcji do recenzji: na fikcyjnej karcie zapisano, że przekaz źródła jest interpretowany jako oznaka bliskości Boga wobec cierpiących. Oceniający sprawdza, czy uczestnik nie zmienił tej wypowiedzi w prognozę przebiegu choroby. W kolejnym zdaniu grupa może wskazać, że z perspektywy katechetycznej obecność cierpienia nie przekreśla nadziei. Nie może jednak przypisywać tej samej interpretacji każdemu człowiekowi. Osobie niewierzącej lub poszukującej należy zapewnić równoważne warunki udziału, bez żądania świadectwa ani ujawnienia sytuacji rodzinnej.
+
+### 3.5. Pracownia F — solidarność wspólnoty i dostępność wsparcia
+
+W [Fratelli tutti, nr 67 i 79–81](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) [9] Franciszek rozwija społeczne znaczenie przypowieści o miłosiernym Samarytaninie. W przeciwieństwie do wcześniejszej analizy pojedynczej rozmowy w sekcji 3.2, ta pracownia dotyczy organizacji wspólnotowej: troska ma prowadzić do włączania człowieka i przezwyciężania barier, nie do budowania prestiżu pomagających. W toku warsztatu porównujemy również [wersję włoską](https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html) [10]. Zapisujemy sens odpowiedniego ustępu po polsku jako własną parafrazę, nie jako cytat z włoskiego.
+
+W modelowym ośrodku katechetycznym przygotowano spotkanie dotyczące relacji cierpienia, wspólnoty i nadziei. Osoby odpowiedzialne za zajęcia zauważyły, że istnieją bariery dla różnych uczestników: dostęp do pomieszczenia, długość spotkania, język materiału, forma zapisu informacji oraz możliwość spokojnego wycofania się z dyskusji. Zadaniem grupy jest opracowanie planu, który wyjaśnia teologiczny temat, lecz nie zakłada, że osoby z dolegliwościami powinny udowadniać swoją wytrwałość przez udział w nieprzystosowanych zajęciach.
+
+Plan obejmuje aktywność podstawową, jej równoważną wersję tekstową i opcjonalną rozmowę z prowadzącym. Wariant tekstowy ma zawierać te same cele i kryteria co interaktywny H5P, a nie być formą gorszej oceny. Osoby uczestniczące mogą korzystać z odpowiedniego zakresu wsparcia bez podawania powodu zdrowotnego całej grupie. Gdy w modelu konieczna jest indywidualna pomoc, ustala się właściwą rolę i zakres, nie przyjmuje się automatycznie, że każdy wolontariusz może podjąć każdą czynność.
+
+| Karta | Bariera w modelu zajęć | Proponowana poprawka |
+|---|---|---|
+| D1 | Materiał H5P jest jedyną dostępną formą zaliczenia, a część osób nie może korzystać z interakcji. | Przygotować równoważne zadanie tekstowe z tymi samymi kryteriami. |
+| D2 | Opowieść o cierpieniu uznano za warunek uczestnictwa. | Zastosować fikcyjny przypadek i możliwość pominięcia osobistych pytań. |
+| D3 | Udział wymaga podpisania zgody na publiczne wykorzystanie wizerunku. | Oddzielić dostęp do zajęć od rozpowszechniania wizerunku; nie wymuszać zgody. |
+| D4 | Materiał przyjmuje, że każdy rozmówca zna termin eklezjalny. | Wyjaśnić znaczenie prostym językiem bez zmiany treści teologicznej. |
+| D5 | Przyjęto, że osoba nieobecna na spotkaniu nie chce kontaktu ze wspólnotą. | Nie wnioskować o jej intencji; dać możliwość dobrowolnego wyboru dalszego udziału. |
+| D6 | Organizator nadał wolontariuszowi zadanie, którego nie potrafi i nie jest uprawniony wykonać. | Ustalić właściwą rolę, przekazać odpowiedzialność zgodnie z kompetencjami. |
+
+**Ćwiczenie projektowe:** na fikcyjnej liście ośmiu warunków dostępności pięć ma wskazany sposób realizacji i osobę odpowiedzialną, trzy wymagają jeszcze ustalenia. Wśród pięciu zaplanowanych warunków trzy mają potwierdzenie wykonania w modelowej karcie. Rozróżnij udział zaplanowanych pozycji: 5/8 = 62,5%, udział faktycznie potwierdzonych: 3/8 = 37,5%, oraz udział potwierdzonych wśród zaplanowanych: 3/5 = 60%. Wskaźniki odnoszą się do fikcyjnej dokumentacji, nie mierzą godności, wiary, cierpienia ani samopoczucia uczestników. Nie oznaczaj całego spotkania jako dostępnego tylko dlatego, że większość warunków jest zaplanowana.
+
+W drugiej części warsztatu grupa przygotowuje informację dla uczestników na temat stanowisk i alternatyw. Najpierw przedstawia fakty dotyczące formy zajęć; potem rozróżnia warianty, z których można swobodnie korzystać; na końcu wskazuje kontakt do kompetentnej osoby w sprawach organizacyjnych. Nie udostępnia prywatnej listy osób potrzebujących wsparcia. Uczestnicy mogą zrezygnować z interakcji ruchowej, wykorzystać opisy tekstowe animacji i bez presji wybrać formę pracy. Nie testujemy rzeczywistej dostępności fizycznej placówki ani nie deklarujemy pełnej dostępności cyfrowej bez sprawdzenia.
+
+### 3.6. Pracownia zamykająca: rozróżnienie dobra osoby i celu projektu
+
+Przy ocenie programu wspólnotowego zapytaj, kto ustalił kryteria i czy są one związane z celem lekcji. Na przykład liczba rozdanych kart nie stanowi dowodu, że konkretny człowiek otrzymał potrzebną pomoc. Liczba wypowiedzi w grupie nie dowodzi głębszego zrozumienia nauczania ani większej wiary. W modelu student może zaproponować kryterium poprawnej atrybucji źródła, rozpoznania ograniczeń organizacyjnych i przygotowania równoważnego zadania, natomiast nie powinien ustalać progu „odpowiedniego” osobistego cierpienia lub religijnego zaangażowania.
+
+Na zakończenie przedstaw krótką kartę trzech decyzji: co poprawić w materiale, komu przypisać konkretne zadanie i jak odnotować jego potwierdzone wykonanie. Druga osoba recenzuje kartę i zaznacza każdą informację, która wykracza poza opis fikcyjnej sytuacji. Trzecia sprawdza, czy proponowane rozwiązania nie uzależniają uczestnictwa od ujawnienia prywatnej historii. Efektem jest projekt organizacji zajęć, a nie zaświadczenie o przygotowaniu do opieki medycznej lub duszpasterskiej.
+
+**Informacja zwrotna prowadzącego:** jeżeli zespół proponuje wyłącznie rozwiązania dostępne dla osób samodzielnych, poproś o wskazanie tego założenia w projekcie. Nie przypisuj autorom złej woli. Wskaż jedną sytuację, której proponowany wariant nie obejmuje, i poproś o równoważne rozwiązanie. W drugiej rundzie sprawdź, czy zmiana zachowuje cel lekcji i nie zwiększa wymaganych ujawnień osobistych. Student zapisuje, co wynika z tekstów teologicznych, a co jest jego własną propozycją organizacyjną. Ostateczne kryteria powinny pozwalać recenzentowi ocenić pracę na podstawie jej treści, a nie na podstawie oceny osoby. Jeżeli nie można potwierdzić dostępności proponowanego narzędzia, pozostaw zadanie do testu i zapewnij tekstowy odpowiednik. W raporcie rozróżnij przygotowanie rozwiązania, sprawdzenie na modelowych danych i rzeczywiste wdrożenie. 
+
 ## 4. H5P — sens i odpowiedzialne wsparcie
 
 [Interaktywny H5P do pilotażu](h5p/61_04_mapa_cierpienia_i_wsparcia.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: sens, dobrowolność, miłość czynna, granice. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
 ## 5. Zaliczenie
 
-Po 0–2 punkty za poprawną atrybucję źródła, rozróżnienie wypowiedzi, poszanowanie wolności, adekwatną propozycję pomocy i właściwe granice. Błędem krytycznym jest proponowanie zaniechania opieki, wymuszanie praktyki albo przypisywanie osobie nadprzyrodzonej przyczyny cierpienia. Zaliczenie sprawdza interpretację i odpowiedzialność komunikacyjną, nie osobiste doświadczenie religijne. Materiał będzie pogłębiany do minimum 2500 słów.
+Po 0–2 punkty za poprawną atrybucję źródła, rozróżnienie wypowiedzi, poszanowanie wolności, adekwatną propozycję pomocy i właściwe granice. Błędem krytycznym jest proponowanie zaniechania opieki, wymuszanie praktyki albo przypisywanie osobie nadprzyrodzonej przyczyny cierpienia. Zaliczenie sprawdza interpretację i odpowiedzialność komunikacyjną, nie osobiste doświadczenie religijne. Cel objętościowy osiągnięty; materiał do recenzji.
 
 ## Źródła
 
@@ -104,5 +141,9 @@ Po 0–2 punkty za poprawną atrybucję źródła, rozróżnienie wypowiedzi, po
 
 6. KKK. [Respect for Human Life](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/i_respect_for_human_life.index.html), 2278–2279, EN.
 7. WHO. [Palliative care – fact sheet](https://www.who.int/news-room/fact-sheets/detail/palliative-care), EN.
+
+8. KKK. [Foundations in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1503–1505, EN.
+9. Franciszek. [Fratelli tutti](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), 2020, nr 67, 79–81, PL.
+10. Franciszek. [Fratelli tutti, wersja włoska](https://www.vatican.va/content/francesco/it/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), IT.
 
 Dostęp 26.12.2026. Publiczne odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.

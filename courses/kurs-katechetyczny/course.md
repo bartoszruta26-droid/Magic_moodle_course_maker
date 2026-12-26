@@ -3707,7 +3707,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.4. Zjednoczenie z cierpieniem Chrystusa
 - Plik: `61_04_zjednoczenie_z_cierpieniem_chrystusa.md`
-- Status: materiał praktyczny w rozbudowie (1545 słów treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny rozbudowany (2509 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](61_04_zjednoczenie_z_cierpieniem_chrystusa.md)
 - [H5P do pilotażu](h5p/61_04_mapa_cierpienia_i_wsparcia.h5p)
 
