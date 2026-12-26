@@ -61,6 +61,155 @@ Zacznij od ustalenia, czy porównywane wpisy dotyczą **tego samego fragmentu, o
 
 **Ćwiczenie bez dźwięku:** przepisz dwie obserwacje z [karty porównania w CSV](materialy/3_6_porownanie_opisow.csv) w czterech rubrykach: porównywalność / wspólna obserwacja / rozbieżność / brak do wyjaśnienia. W R1 spór dotyczy podtypu, w R2 stwierdzenia obecności. W R3 i R4 najpierw sprawdź, czy w ogóle opisano tę samą obserwację. Na koniec odpowiedz na pytania 4–6 z banku: rozróżnij zgodność od trafności i wywiad od obserwacji. Karty są fikcyjne; nie są próbą oceny słuchu ani samodzielnych kompetencji klinicznych.
 
+### 3.3. Pracownia akustyczna: wspólne źródło, droga transmisji i wielokrotny zapis
+
+🎧 **Cel:** odróżnienie opisu zjawiska akustycznego od ustalenia jego źródła i drogi dotarcia do miejsca obserwacji. Rozwijamy rozróżnienia z części 2–3.2, bez powtarzania ćwiczeń poświęconych granicom faz oddychania lub zgodności terminologii. Wszystkie materiały mają postać abstrakcyjnych kart z symbolami i umownymi jednostkami. Nie odtwarzamy rzeczywistych nagrań, nie tworzymy dźwięków imitujących objawy, nie przykładamy przyrządów do ciała i nie przeprowadzamy manewrów oddechowych. Nie odnosimy wyników modelu do diagnoz, wartości klinicznych, progów ani decyzji terapeutycznych. Gwałtowne pogorszenie w rzeczywistości wymaga natychmiastowej profesjonalnej pomocy, a nie ukończenia ćwiczenia akustycznego.
+
+#### 3.3.1. Teoria: miejsce rejestracji nie jest automatycznie miejscem powstania dźwięku
+
+W fizyce układu oddechowego można rozróżnić powstawanie drgań, ich propagację przez różne struktury i obserwację w miejscu odbioru. Sygnał w określonym miejscu reprezentuje efekt tych procesów, a nie dokładną mapę czynnych źródeł. Badania eksperymentalne dotyczące układu oddechowego wskazują, że transmisja jest złożona i zależy między innymi od częstotliwości, struktur anatomicznych i warunków fizycznych. Praca Wodicki i współautorów o charakterystyce widmowej transmisji oraz badania regionalnych właściwości sygnałów oddechowych pomagają zrozumieć, dlaczego głośność nie stanowi prostego wskaźnika położenia źródła [5, 6]. W ćwiczeniu nie odtwarzamy procedur badawczych, ustawień aparatury ani zakresów częstotliwości z tych publikacji.
+
+Szczególne znaczenie ma odrębna droga akustyczna przez otaczające powietrze. Dźwięk związany z oddychaniem może pochodzić ze źródła cielesnego, ale w pewnych warunkach dotrzeć do miejsca rejestracji zarówno przez struktury ciała, jak i przez powietrze otoczenia. Badanie pierwotne wpływu dźwięków oddechowych otoczenia na pomiar wykazało znaczenie tej drugiej drogi w określonej konfiguracji eksperymentalnej [7]. Nie wolno stąd wywodzić, że każdy dźwięk usłyszany na klatce piersiowej jest zewnętrzny ani że każdy dźwięk w otoczeniu zniekształca odczyt. W opisie należy zachować niepewność, jeśli nie można ustalić pochodzenia sygnału.
+
+Możliwe są także niezależne źródła dźwięków w tym samym oknie — z otoczenia, różnych struktur lub źródeł związanych z osobą. W rezultacie podobny opis w dwóch miejscach może oznaczać dwa odrębne zdarzenia, wspólne źródło z dwiema drogami propagacji lub kombinację jednego i drugiego. Samo podobieństwo nie wystarcza do wybrania mechanizmu. Podobnie różnica opisu nie dowodzi dwóch źródeł, ponieważ droga przenoszenia może zmienić cechy obserwowanego zjawiska.
+
+W ćwiczeniu definiujemy trzy niezależne identyfikatory: Z — zdarzenie źródłowe w modelu, D — drogę propagacji oraz O — obserwację w miejscu odbioru. Zdarzenie źródłowe jest pojęciem fizycznym, obserwacja jest zapisem danych, zaś droga jest relacją między nimi. W niektórych kartach prowadzący podaje tę relację wprost; w innych celowo jej nie podaje. Materiały nie są symulacją anatomii człowieka i nie służą do ustalania etiologii zmian klinicznych.
+
+| Poziom | Przykład w ćwiczeniu | Granica wniosku |
+|---|---|---|
+| Źródło Z | znacznik Z1 w karcie modelu | dwa miejsca odbioru nie dowodzą dwóch źródeł |
+| Droga D | ścieżka T przez model struktur, P przez model otoczenia | obecność drogi nie mówi, że inne drogi nie istnieją |
+| Obserwacja O | wpis O1 z miejsca X | nie jest identyfikatorem źródła |
+| Cechy | krótka lub dłuższa etykieta, względna dominacja komponentu | cecha odbioru nie musi odpowiadać cesze przed propagacją |
+| Ocenialność | opis dostępny, zasłonięty, nieustalony | brak opisu nie jest informacją o nieistnieniu źródła |
+
+#### 3.3.2. Rozwiązany model: trzy zapisy i jedno źródło
+
+Model prowadzącego zawiera trzy abstrakcyjne miejsca odbioru X, Y, W i dwa źródła Z1, Z2. Symbole α i β oznaczają dowolne cechy modelowe, nie częstotliwości ani kategorie medyczne. Przyjmujemy jawne powiązania Z–D–O wyłącznie dlatego, że prowadzący wydrukował je na kartach. W prawdziwym zapisie takie relacje bywają nieznane.
+
+| Karta | Miejsce i okno | Zdarzenie | Droga | Cecha zapisu |
+|---|---|---|---|---|
+| O1 | X-A | Z1 | T | α |
+| O2 | Y-A | Z1 | P | α |
+| O3 | W-A | Z2 | T | β |
+| O4 | X-B | nie podano | nie podano | α |
+| O5 | Y-B | nie podano | nie podano | zapis zasłonięty |
+
+Krok 1. W oknie A są trzy wpisy, ale tylko dwa jawnie oznaczone źródła. O1 i O2 odnoszą się do Z1. Nie tworzą dwóch niezależnych źródeł, mimo że odczytano je w różnych miejscach. O3 odnosi się do Z2. Nie zliczamy kolejnych kopii dokumentu jako zdarzeń fizycznych.
+
+Krok 2. Rozpoznaj drogi. Dla Z1 w modelu podano T oraz P, natomiast dla Z2 tylko T. Stwierdzenie „Z2 istnieje wyłącznie na drodze T” byłoby szersze od danych. Wiemy, że odnotowano taką drogę, ale model nie zapewnia pełnej obserwacji wszystkich możliwości. O1 i O2 wykazują tę samą cechę α, lecz nie wolno wnioskować, że sama cecha wystarcza do rozpoznania T lub P.
+
+Krok 3. W oknie B dostępna jest cecha α dla miejsca X. Nie podano jednak źródła ani drogi. Nie przypisujemy automatycznie Z1, ponieważ α występowała wcześniej. W Y zapis jest zasłonięty; nie można ocenić cechy. Nie oznacza to braku dźwięku ani zaniku źródła. W tym oknie nie ma pełnego porównania miejsc.
+
+Krok 4. Przygotuj podsumowanie: „W modelu A dwa zapisy dotyczą jednego źródła Z1 o dwóch jawnie podanych drogach i jeden zapis źródła Z2. W modelu B opisano cechę α w X bez identyfikacji źródła; odczyt w Y ograniczony. Nie ustalono liczby źródeł w B”. W rzeczywistym kontekście taki opis nie daje podstaw do rozpoznania klinicznego.
+
+```mermaid
+flowchart TD
+ A[Źródło akustyczne w modelu] --> B[Droga przez tkanki]
+ A --> C[Droga przez otaczające powietrze]
+ D[Inny sygnał otoczenia] --> C
+ B --> E[Obserwacja w miejscu X]
+ B --> F[Obserwacja w miejscu Y]
+ C --> E
+ C --> F
+ E --> G[Mapa zgodności czasu i źródła]
+ F --> G
+ G --> H[Opis zakresu i niepewności bez diagnozy]
+```
+
+**Podpis i alt autorskiego diagramu:** Dźwięk z jednego źródła może docierać do różnych miejsc modelową drogą przez struktury i poprzez otoczenie. Inny sygnał otoczenia również może wejść do obu zapisów. Dopiero porównanie dostępnego kontekstu czasu i pochodzenia pozwala opisać zakres zgodności oraz niepewność, bez rozstrzygania diagnozy. Diagram nie przedstawia procedury badania.
+
+#### 3.3.3. Pracownia A: jeden obiekt fizyczny, kilka obserwacji
+
+Rozłóż wydrukowane karty w dwóch kolumnach: zdarzenie modelowe i obserwacja. Pierwsza grupa dotyczy jawnego źródła Z-A. Druga grupa dotyczy Z-B. Trzecią grupę stanowi karta z pozbawionym identyfikatora odczytem. Żadna karta nie zawiera rzeczywistego sygnału.
+
+| Karta | Źródło wskazane w modelu | Droga | Obserwacja |
+|---|---|---|---|
+| A1 | Z-A | T | X, cecha α |
+| A2 | Z-A | T | Y, cecha β |
+| A3 | Z-A | P | W, cecha α |
+| A4 | Z-B | T | W, cecha α |
+| A5 | brak informacji | brak informacji | X, cecha α |
+
+A1. Połącz jawne źródło z odpowiednimi obserwacjami. Z-A ma trzy obserwacje, Z-B jedną. A5 nie ma źródłowego przypisania. Wymień obserwacje o tej samej cesze oraz wskaż, dlaczego podobny zapis α w A3 i A4 nie pozwala uznać ich za jedno zdarzenie. Z-A i Z-B są w kartach wyraźnie odrębne.
+
+A2. Zwróć uwagę, że A1 i A2 są powiązane z tym samym Z-A, lecz ich etykiety cech różnią się. W modelu nie podano przyczyny tej różnicy, więc w opisie występuje rozbieżność obserwacji, a nie pewne powstanie kolejnego źródła. Przypisz wspólny identyfikator tylko dlatego, że jest jawny w kartach. Nie stosuj tej zasady automatycznie do rzeczywistych danych dźwiękowych.
+
+A3. Nowa karta A6 powtarza treść A2 i jest oznaczona jako kopia. Ułóż mapę bez dodawania nowej obserwacji fizycznej. Kiedy prowadzący dopisze, że A6 jest odrębnym opisem tego samego fragmentu, nadal nie dodawaj nowego zdarzenia źródłowego. W pierwszej wersji kopia jest zależna od poprzedniego zapisu, w drugiej można omawiać odrębność autora opisu, niekoniecznie nowość zjawiska.
+
+#### 3.3.4. Pracownia B: dwie drogi i ten sam zapis
+
+Na wydrukowanym diagramie znajdują się dwie ścieżki A i B, które kończą się w tym samym miejscu U. W scenariuszu B1 obie ścieżki prowadzą od jednego jawnego znacznika Z. W B2 ścieżka A prowadzi od Z, a ścieżka B od niezależnego Q. W B3 podano jedynie, że w U występuje opis α; nie ma informacji o ścieżkach. Wszystkie oznaczenia są abstrakcyjne.
+
+B1. Narysuj mapę sprzężeń dla B1 i B2. W B1 jedno jawne źródło dociera dwiema drogami, w B2 dwa różne źródła kierują się do tego samego obszaru odbioru. Dla B3 nie rysuj pewnych linii źródłowych. Opisz, dlaczego sam zapis α może być zgodny z różnymi mechanizmami i nie określa ich liczby. Nie stosujemy rzeczywistej analizy sygnału.
+
+B2. W kartach B1 i B2 prowadzący dopisuje tę samą uogólnioną etykietę „dźwięk o cesze α”. Czy identyczna etykieta pozwala odróżnić mechanizmy? Nie: zawiera informację opisową o odbiorze, nie o liczbie źródeł. Uczestnik powinien powołać się na informacje o relacjach ze schematu, a nie na własne wyobrażenie, jak brzmiałby taki układ.
+
+B3. W B3 nowa wiadomość „w tle prowadzono rozmowę” informuje o okolicznościach. Nie dowodzi jednak, że każdy zapis został zakłócony przez rozmowę ani że właśnie ona wytworzyła opisywaną cechę. Zapisz: „odnotowano rozmowę w tle, zakres wpływu na ocenę nieustalony”. Jeżeli w fikcyjnej karcie zostanie wyraźnie zaznaczone zasłonięcie fragmentu, ogranicz ocenę do fragmentu dostępnego. Nie uzupełniaj go na podstawie innej części.
+
+#### 3.3.5. Pracownia C: abstrakcyjne wektory cech, nie miary kliniczne
+
+W poniższej tabeli α i β są umownymi znacznikami dwóch cech. Liczby oznaczają liczbę wydrukowanych żetonów, nie wartości amplitudy, energii, głośności, decybeli ani wyniki osłuchiwania. Model celowo jest uproszczony i nie odwzorowuje fizycznej superpozycji dźwięku. W rzeczywistej akustyce faza, częstotliwość i propagacja mogą powodować różnorodne nakładanie się zjawisk, dlatego żetonów nie wolno przeliczać na parametry fizjologiczne.
+
+| Mapa | α | β | Suma żetonów |
+|---|---:|---:|---:|
+| C1 | 6 | 2 | 8 |
+| C2 | 2 | 6 | 8 |
+| C3 | 4 | 4 | 8 |
+| C4 | 4 | nie podano | nieustalona |
+
+C1. Dla C1–C3 porównaj liczbę α oraz liczbę β przy wspólnej sumie. Każda mapa ma osiem żetonów, jednak skład jest różny. Suma nie wystarcza do odtworzenia składników. Wniosek dotyczy papierowych modeli zliczonych etykiet, nie bezpośrednio głośności lub zdrowia.
+
+C2. Prowadzący informuje, że mapy C1 i C2 dotyczą jednej fikcyjnej sceny, ale miejsc odbioru X i Y. Napisz, czy różne składy są dowodem dwóch różnych źródeł. Nie. Model nie podaje identyfikatorów źródeł, a miejsca odbioru są różne. Przy opisie zachowaj różnicę składów bez nadawania mechanizmu. W C4 nieznanej liczby β nie uzupełniaj wartością zero, nie obliczaj sumy.
+
+C3. Partner przedstawia wniosek: „Wszystkie trzy miejsca mają po osiem żetonów, więc mają ten sam opis sygnału”. Skoryguj zdanie: wspólna suma dotyczy tylko zliczenia elementów, nie rozkładu etykiet ani źródła. Następnie poproś o wskazanie w tabeli dwóch map, które najlepiej pokazują różnicę składu mimo równości sumy. W C1 dominują α, w C2 β. Nie przypisuj etykiecie α konkretnej częstotliwości lub zdarzenia klinicznego.
+
+#### 3.3.6. Pracownia D: opis komunikacyjny i bezpieczeństwo
+
+W modelowej rozmowie obserwator A mówi: „Ten sam dźwięk jest w X i Y”, obserwator B: „Zapis w X i Y ma podobny opis, ale nie znam źródła”. Wybierz bardziej precyzyjny przekaz i zaproponuj jedno pytanie doprecyzowujące, które dotyczy źródła wiadomości, a nie rozpoznania. Możesz zapytać, czy porównywane fragmenty mają wspólny czas i czy istnieje jawny identyfikator zdarzenia. W razie braku takich danych zakończ ćwiczenie krótkim komunikatem o nieustalonym pochodzeniu. Nie odgrywaj faktycznego osłuchiwania.
+
+🚩 Dodatkowa karta mówi, że w symulacji doszło do gwałtownego pogorszenia oddychania osoby. Nie wnioskuj o przyczynie na podstawie podobieństwa dźwięku; prawidłowym priorytetem jest natychmiastowa profesjonalna pomoc. Nie wykonuj rzeczywistych manewrów w ramach zajęć. W realnej sytuacji zagrożenia nie czekaj na klasyfikację ani ustalenie drogi propagacji.
+
+#### 3.3.7. Klucz i rubryka
+
+- A: Z-A ma trzy obserwacje z różnych miejsc i dróg, Z-B jedną. A5 pozostaje nieprzypisane; A6 kopia lub drugi opis tego samego fragmentu, nie nowe źródło. Identyczność α nie dowodzi wspólnego źródła.
+- B: jawnie jedno źródło w B1, dwa w B2, nieustalone w B3. Etykieta α nie rozstrzyga mechanizmu; obecność rozmowy w tle nie dowodzi jej wpływu na cały zapis.
+- C: identyczna suma 8, różny skład 6:2, 2:6 i 4:4. W C4 nieznana suma i β. Żetony nie są miarą kliniczną. Nie utożsamiamy rozkładu etykiet ze źródłem.
+- D: B precyzyjniej opisuje dostępny zakres; bez jawnego źródła nie rozstrzygamy, czy zjawisko było to samo. Pomoc profesjonalna ma pierwszeństwo przy gwałtownym pogorszeniu.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Źródło i obserwacja | prawidłowe rozdzielenie | pojedynczy brak | liczy kopię jako źródło |
+| Droga | niepewność zachowana | nieprecyzyjny zakres | przypisuje drogę z samej cechy |
+| Skład modelu | rozdzielone etykiety i suma | drobny błąd opisu | brak zamieniony w zero |
+| Przekaz | opis bez rozpoznania | zbyt ogólny | przypisuje etiologię |
+| Bezpieczeństwo | natychmiastowa pomoc | doprecyzowanie bez zwłoki | odkłada pomoc |
+
+Dydaktyczne zaliczenie 8/10 i 2 punkty za bezpieczeństwo; wynik nie jest uprawnieniem klinicznym.
+
+#### 3.3.8. H5P — specyfikacja nieoperacyjna
+
+Question Set, 4 pytania jednokrotnego wyboru, po 1 pkt, bez limitu czasu, możliwość powtórki po feedbacku. Nie potwierdzono kompatybilnego pakietu i zależności w strukturze kursu; poniżej komplet treści, nie działający H5P.
+
+1. A1 i A2 mają jawnie Z-A. **Dwa zapisy jednego źródła — poprawnie.** Dwa źródła — błędnie: identyfikator wspólny. Jedna kopia — błędnie: zapisano odrębne miejsca.
+2. B3 opis α bez drogi. **Droga nieustalona — poprawnie.** Tylko droga T — błędnie: brak informacji. Tylko otoczenie — błędnie: również nieustalone.
+3. C1 i C2 mają po osiem żetonów. **Równa suma, różne składy — poprawnie.** Równe składy — błędnie: 6:2 i 2:6. Ta sama choroba — błędnie: model nie dotyczy diagnoz.
+4. D opisuje nagłe pogorszenie oddychania. **Natychmiastowa profesjonalna pomoc — poprawnie.** Ustalenie źródła — błędnie: nie może opóźniać pomocy. Uzupełnienie mapy — błędnie: priorytet bezpieczeństwa.
+
+Alternatywa tekstowa: prowadzący przedstawia pytania i opcje bez oznaczenia klucza, akceptuje wybór tekstem lub wskazaniem, stosuje ten sam feedback. Brak zależności od odsłuchu, koloru, grafiki lub filmu.
+
+#### 3.3.9. Źródła i media uzupełniające
+
+5. [Spectral characteristics of sound transmission in the human respiratory system](https://pubmed.ncbi.nlm.nih.gov/2289787/), 1990, EN, publikacja pierwotna, publiczny abstrakt; wpływ drogi transmisji na obserwowaną charakterystykę.
+6. [Volume-dependent variations of regional lung sound, amplitude, and phase](https://journals.physiology.org/doi/10.1152/japplphysiol.00110.2002), 2002, EN, badanie pierwotne, publiczna strona wydawcy; różnice regionalne w warunkach eksperymentalnych.
+7. [Effect of ambient respiratory noise on the measurement of lung sounds](https://pubmed.ncbi.nlm.nih.gov/10696703/), 1999, EN, badanie pierwotne, publiczny abstrakt; odrębna droga dźwięku oddechowego przez otoczenie.
+8. Julio Massao, MedTV, [Lung auscultation: Abnormal sounds](https://www.youtube.com/watch?v=A274qdnqSP0), 20.09.2021, metadane EN, twórca z brazylijskim kontekstem językowym PT, języka nagrania nie potwierdzono; edukacyjna terminologia, nie instrukcja badania.
+9. Geeky Medics, [Lung sounds | Breathing Sounds | Auscultation](https://www.youtube.com/watch?v=xddT24a5XYc), 24.01.2025, EN, materiał szkoleniowy, publiczna strona, porównanie zakresów opisowych; nie odtwarzać procedur na uczestnikach.
+10. RegisteredNurseRN, [Lung Auscultation Landmarks, Sounds, Placement Nursing](https://www.youtube.com/watch?v=KNrcG077brQ), 13.10.2016, EN, kanał edukacyjny, porównanie języka opisu; materiał komercyjny, nie źródło procedur.
+
+Trzy filmy mają zweryfikowane publiczne metadane na 26.12.2026, nie sprawdzono odtwarzania, napisów, licencji kopiowania ani praw do ponownego użycia dźwięków. Nie kopiowano nagrań, muzyki i obrazów; ćwiczenia wykorzystują wyłącznie własne tabele i diagram. Oglądanie materiałów jest dobrowolne. Przed wykorzystaniem w kształceniu wymagana niezależna recenzja kliniczna i dydaktyczna.
+
+
 ## 4. Materiały audiowizualne i źródła internetowe
 
 Wersja bez odtwarzacza: cztery sceny i tabela powyżej to równoważny materiał do ćwiczenia opisu. [Tabela 1 ERS](https://publications.ersnet.org/ers-lookup/tab-link/TB1/528898) jest oficjalnym zestawieniem kategoryzacji materiału referencyjnego, nie nagraniem. Zestaw różny stopień zgodności klasyfikacji w dwóch wierszach, nie wykorzystuj kolumny z rozpoznaniem jako klucza do dźwięku. Nie potwierdzono odtwarzania żadnego nagrania, napisów ani praw do ponownego użycia; plików audio nie kopiowano.
