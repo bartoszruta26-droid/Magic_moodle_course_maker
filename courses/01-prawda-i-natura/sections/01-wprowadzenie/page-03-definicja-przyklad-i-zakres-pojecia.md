@@ -126,3 +126,88 @@ flowchart TD
 8. [Kelley Schiffman, Necessary and Sufficient Conditions, Wi-Phi – opis materiału dydaktycznego](https://sharemylesson.com/teaching-resource/necessary-and-sufficient-conditions-273281), [wideo](https://youtu.be/5LqNm9d2__I), edukacja filozoficzna anglojęzyczna. Odtwarzania nie testowano, opisy źródeł sprawdzono 25.12.2026. Nie potwierdzono trafnego słowackiego filmu o tym konkretnym zadaniu.
 
 **Podsumowanie:** precyzyjna definicja pomaga rozumowi utrzymać kontakt z przedmiotem, ale definicja nie zastępuje dowodu, obserwacji ani rzeczywistości. Właściwe odróżnienie jej funkcji, sprawdzenie zakresu i uzasadnienie wniosku pozwalają uniknąć wielu sporów pozornych i nieuprawnionych ocen.
+
+
+## 10. 🛠️ Warsztat rozszerzony: wieloznaczność terminu a pozorne wynikanie
+
+Poprzednie ćwiczenia kontrolowały, czy definicja obejmuje właściwe przypadki. Teraz badamy inny problem: nawet gdy każda z dwóch definicji jest użyteczna w swoim kontekście, argument może być wadliwy dlatego, że zmienia znaczenie wyrazu między przesłankami. Arystoteles w *O dowodach sofistycznych*, zwłaszcza w rozdziałach 4 i 19, analizuje pozorne rozumowania wykorzystujące wieloznaczność słów lub całych wyrażeń. Nie musimy traktować każdego słowa o wielu znaczeniach jako błędu. Wieloznaczność języka jest naturalna. Ekwiwokacja powstaje w rozumowaniu wtedy, gdy przejście od jednej treści do drugiej jest bezpodstawne, choć powtórzenie tej samej nazwy może ukrywać zmianę.
+
+Rozróżnijmy trzy sytuacje:
+
+| Sytuacja | Właściwe pytanie |
+|---|---|
+| Jeden wyraz ma dwa znaczenia | Które znaczenie zachodzi w danej wypowiedzi? |
+| Zdanie ma dwie możliwe konstrukcje składniowe | Jakie dwa jednoznaczne zdania można z niego utworzyć? |
+| Argument wykorzystuje zmianę znaczenia | Czy po zastąpieniu wyrazu obydwoma precyzyjnymi określeniami wniosek nadal wynika? |
+
+Wieloznaczność i nieostrość nie są tym samym. Określenie „duża walizka” może mieć przypadki graniczne w pewnym kontekście; wyrażenie „zamek” może natomiast odnosić się do budowli lub mechanizmu. Nieostrość wymaga wskazania celu i przyjętego kryterium, wieloznaczność wymaga odróżnienia znaczeń. Nie należy też przeciwstawiać się każdej metaforze: powiedzenie, że książka otwiera okno na świat, nie jest błędem matematycznym. Problem występuje dopiero wtedy, kiedy używa się metaforycznego i dosłownego sensu jak jednej przesłanki prowadzącej do rzeczowego wniosku.
+
+W nauczaniu prawdy i godności istotne jest odróżnienie deprecjonowania osoby od merytorycznego badania wypowiedzi. Katolickie nauczanie o godności osób (KKK 1934–1938) nie stanowi formalnej teorii ekwiwokacji; krytyka argumentu nie odbiera godności jego autorowi. Poniższe przypadki są autorskie, całkowicie fikcyjne i nie przypisują nikomu statusów urzędowych ani szczególnych praw.
+
+### 10.1. 📚 Przykład rozwiązany: katalog „otwarty”
+
+Biblioteka fikcyjnego klubu prowadzi katalog prac rękodzielniczych. W dokumentacji użyto słowa „otwarty” dwojako. Otwartość O oznacza możliwość odczytania opisu po zaproszeniu do pracowni. Otwartość L oznacza udzielone w ramach modelu zezwolenie na publiczne rozpowszechnienie konkretnej ilustracji. Obie nazwy są jedynie założeniami papierowego ćwiczenia, nie oceną rzeczywistych licencji. Organizator utrzymuje, że każdy otwarty wpis można rozpowszechniać. W katalogu wpis K ma status O. Wnioskuje zatem, że ilustrację K można rozpowszechniać. Przesłanka pierwsza dotyczy L, przesłanka druga O. Zmiana sensu pozostaje ukryta pod wspólną nazwą.
+
+Narysuj dwie kolumny O i L. Każda oznacza inną właściwość, a nie dwie skale tego samego pomiaru.
+
+| Karta | O: opis do wglądu | L: fikcyjne zezwolenie dotyczące ilustracji |
+|---|---|---|
+| K | tak | nie |
+| M | tak | tak |
+| N | nie | tak |
+| P | nie | nie |
+
+Karta K stanowi kontrmodel dla twierdzenia, że O pociąga L. Karta N stanowi kontrmodel kierunku odwrotnego. Karta M dowodzi tylko, że dwie właściwości mogą zachodzić razem, nie że są identyczne. Karta P dowodzi, że może nie zachodzić żadna z nich. Wszystkie cztery kombinacje są logicznie możliwe w przyjętym modelu.
+
+Przepisz argument: „Jeżeli wpis ma L, to zgodnie z fikcyjną umową jego ilustracja jest objęta opisanym zezwoleniem. K ma O. Zatem K ma opisane zezwolenie”. W takim zapisie widać, że nie ma przesłanki łączącej O z L. Aby naprawić argument, trzeba albo przedstawić rzeczywistą podstawę L dla K w ramach ćwiczenia, albo zmienić wniosek na „opis K jest dostępny do wglądu”. Nie wystarczy nadać L innej przyjaznej nazwy.
+
+Zwróć uwagę, że nie każde powtórzenie słowa w dwóch znaczeniach prowadzi do błędu: opis „otwarty katalog zawiera zarówno otwarte ilustracje, jak i nieotwarte ilustracje” byłby chaotyczny terminologicznie, ale po objaśnieniu sensów może przedstawiać spójną treść. Student ma wskazywać wadę konkretnego przejścia, a nie nazywać każdy nieidealny styl fałszywym rozumowaniem.
+
+### 10.2. 🔎 Przykład rozwiązany: dwie składnie jednego zdania
+
+Na kartce w fikcyjnej redakcji zapisano: „Opiekun pokazał recenzentowi fotografię autora z lupą”. Wersja A może oznaczać, że na fotografii przedstawiono autora trzymającego lupę. Wersja B może oznaczać, że do pokazania fotografii posłużono się lupą. Oba zdania mogą być prawdziwe oddzielnie albo równocześnie, ale to nie znaczy, że dokument stanowi potwierdzenie obu. Gdy ktoś doda przesłankę „Osoba przedstawiona z lupą miała przedmiot w ręku w chwili fotografowania”, to do jej użycia potrzebuje wersji A. Jeśli pierwotna kartka dotyczyła jedynie wersji B, wniosek o przedmiocie w ręku autora nie jest uprawniony.
+
+Warto zauważyć również, że w wersji A sam opis nie rozstrzyga, czy autor przedmiot trzymał, czy tylko znajdował się z nim w kadrze. Precyzyjne wyrażenie wymaga więc jeszcze doprecyzowania relacji przestrzennej. Nauka dobrej parafrazy nie jest zastępowaniem tekstu wybraną interpretacją: polega na zarysowaniu rzeczywistych możliwości i sprawdzeniu, którą wspiera kontekst.
+
+~~~mermaid
+flowchart TD
+ A["Zapisz argument"] --> B["Zaznacz powtarzające się terminy"]
+ B --> C["Przepisz każdy sens jednoznacznie"]
+ C --> D{"Czy pozostaje to samo znaczenie?"}
+ D -->|Tak| E["Sprawdź strukturę i przesłanki"]
+ D -->|Nie| F["Wskaż brakujące połączenie"]
+ F --> G["Zbuduj kontrmodel lub zawęź wniosek"]
+ E --> H["Zapisz ocenę argumentu"]
+ G --> H
+~~~
+
+**Podpis i tekst alternatywny:** autorski diagram kontroli wieloznaczności. Po zapisaniu argumentu zaznacz powtarzające się terminy i zastąp każdorazowe użycie precyzyjnym określeniem. Przy zachowaniu jednego sensu zbadaj dalszą strukturę; przy zmianie sensu wskaż brakującą przesłankę lub kontrmodel. Ostatecznie zapisz uzasadnioną ocenę. Rysunek nie używa cudzych ilustracji.
+
+### 10.3. 📝 Praktyka samodzielna: od niejasności do sprawdzalnej treści
+
+**Zadanie A – zasób wspólny.** W papierowym modelu klubu „wspólny terminarz” oznacza, że uczestnicy widzą ustalone spotkania, a „wspólna edycja” oznacza możliwość zatwierdzania zmian. Osoba X widzi terminarz, lecz nie może edytować. Autor wnioskuje, że skoro każdy ma dostęp do wspólnego terminarza, to każdy zatwierdza zmiany. Zapisz dwa znaczenia, kontrmodel i ograniczony wniosek.
+
+**Zadanie B – odczyt podpisu.** Karta zawiera zdanie „Redaktorka zobaczyła opiekunkę pracowni przy oknie z aparatem”. Napisz dwa jednoznaczne zdania wskazujące, kto miał aparat: redaktorka albo opiekunka. Czy samo pierwotne zdanie pozwala ustalić posiadacza? Podaj pytanie wyjaśniające.
+
+**Zadanie C – pojęcie „komplet”.** W modelu kolekcji zestaw obejmuje trzy plansze. Komplet A oznacza, że są wszystkie trzy tytuły. Komplet B oznacza, że każda z trzech plansz zawiera opis i datę. W zestawie Q są wszystkie trzy tytuły, ale na jednej planszy brakuje daty. Napisz dwa osobne kryteria, przypisz Q do właściwych kategorii i oceń wniosek „Q jest kompletem, zatem wszystkie daty wpisano”. Dodaj własny przykład, w którym A i B współwystępują.
+
+**Zadanie D – nieostrość.** Klub używa określenia „krótki opis” bez uzgodnienia, ile tekstu mieści się na planszy. Czy chodzi o dwa znaczenia wyrazu, czy o brak określenia granicy? Zaproponuj umowne kryterium dla plansz o określonym formacie, ale wyraźnie zaznacz, że nie definiuje ono jakości opisu w każdym kontekście.
+
+### ✅ Klucz i rubryka rozszerzenia
+
+A: odczyt i zatwierdzanie to różne możliwości. X jest kontrmodelem; wniosek dotyczy odczytu. B: „Redaktorka trzymała aparat, kiedy zobaczyła opiekunkę przy oknie” albo „Redaktorka zobaczyła opiekunkę trzymającą aparat przy oknie”. Pierwotne zdanie nie rozstrzyga tego, pytamy o posiadacza aparatu. C: Q spełnia A, nie B; argument zmienia sens. Przykład współwystępowania: trzy tytuły z trzema opisami i datami. D: nieostrość lub niedookreślenie kryterium, niekoniecznie dwa znaczenia leksykalne; kryterium organizacyjne może dotyczyć liczby wierszy w konkretnym formacie, nie prawdziwości czy wartości tekstu.
+
+Rubryka: 4 zadania po 3 pkt (łącznie 12). Jeden punkt za poprawne rozróżnienie, jeden za właściwy przykład lub parafrazę, jeden za ograniczony wniosek. Nie przyznajemy punktów za deklarację światopoglądu. Możliwe jest udzielenie odpowiedzi w prostym języku, bez symboliki formalnej.
+
+### 10.4. 🎮 Interaktywna samokontrola i materiały
+
+Pięć pytań znajduje się w [H5P — wieloznaczność i argument](h5p-03/instructions.md). Pakiet content-only wymaga zgodnych bibliotek; instrukcja zawiera jego tekstową alternatywę i zakres weryfikacji. Nie zmieniono formalnych ocen kursu.
+
+Źródła pierwotne: [Arystoteles, O dowodach sofistycznych, część I](https://classics.mit.edu/Aristotle/sophist_refut.1.1.html), [część II](https://classics.mit.edu/Aristotle/sophist_refut.2.2.html), przekład angielski dostępny w Internet Classics Archive. [KKK 1934–1938](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html) stanowi odrębne źródło nauczania katolickiego o godności.
+
+- [Equivocation](https://www.youtube.com/watch?v=pX7yr94mDCs), John Corvino, 2018 według metadanych wyszukiwarki, EN, seria Better Argument nagrana w Wayne State University, USA. Rozpoznaj zmianę sensu terminu.
+- [Critical Thinking – Fallacies: Equivocation](https://www.youtube.com/watch?v=bmIqWT7qMj4), Joseph Wu, Wireless Philosophy, około 2015 według metadanych, EN; [strona autora materiału](https://www.wi-phi.com/videos/equivocation/). Porównaj metodę parafrazy, nie traktując tej samej publikacji na różnych stronach jako niezależnych źródeł.
+- [Wieloznaczność, chwiejność składniowa i myślenie figuralne – film](https://zpe.gov.pl/a/D1Yz0hLlv), Zintegrowana Platforma Edukacyjna, PL; data publikacji nieustalona, połączenie zweryfikowane z dokumentem lekcji 15. Zestaw dwa dopuszczalne odczytania wypowiedzi.
+- [Critical Thinking Tutorial: Fallacious Reasoning](https://libguides.usask.ca/CriticalThinkingTutorial/HowReasoningFails/Fallacies), University of Saskatchewan Library, Kanada, EN, strona z materiałem wideo; data nagrania nieustalona. Użyj do rozróżnienia błędów rozumowania, nie jako źródła doktrynalnego.
+
+Weryfikacja 26.12.2026 dotyczy stron i dostępnych metadanych/opisów; nie odtwarzano materiałów ani nie potwierdzono licencji pozwalającej na kopiowanie, napisów lub języka mówionego. Nie dołączamy cudzych grafik, wideo, dźwięku ani muzyki. Brak trafnego zweryfikowanego materiału RU/ZH/CZ/SK nie został zastąpiony fikcyjnym adresem. Diagram jest autorski.
