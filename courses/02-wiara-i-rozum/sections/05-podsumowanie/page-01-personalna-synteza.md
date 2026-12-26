@@ -109,10 +109,80 @@ Suma orientacyjnych części wynosi 2000 słów. Możesz zmienić proporcje przy
 
 **Proponowana rubryka przygotowawcza:** teza i definicje (4 pkt), praca źródłowa (4), rekonstrukcja i kontrargument (4), poprawne rozróżnienie dziedzin poznania (4), przemyślane zastosowanie praktyczne i szacunek wobec rozmówcy (4). Wynik z karty służy samoocenie, nie jest automatycznie oceną formalną projektu. 
 
+
+## 7. Pracownia D: od obserwacji do modelu, od modelu do interpretacji
+
+W tej pracowni badamy nie samą kosmologię, lecz sposób budowania uczciwego argumentu na podstawie rzeczywistej informacji naukowej. Wykorzystaj [NASA, Universe Overview](https://science.nasa.gov/universe/overview/) (EN), gdzie opisano rozwój wczesnego Wszechświata i mapę mikrofalowego promieniowania tła. Następnie przeczytaj [odpowiedzi Johna Mathera na pytania o Wielki Wybuch](https://science.nasa.gov/mission/webb/big-bang-q-and-a/) (EN). Oba źródła są publicznie dostępne; nie zakładamy, że każda ilustracja lub materiał wideo na tych stronach jest na otwartej licencji.
+
+Najpierw wypisz informacje o obserwacjach, które autorzy przywołują, a potem określ, które zdania opisują wnioski wynikające z modelu. Mapa mikrofalowego promieniowania tła nie jest zwykłą fotografią początkowej chwili istnienia wszystkiego: przedstawia otrzymywane obecnie promieniowanie, którego właściwości dostarczają informacji o wcześniejszej fazie rozwoju Wszechświata. Również wypowiedź o wieku Wszechświata jest oszacowaniem w ramach modelu kosmologicznego i danych, nie pomiarem wykonanym za pomocą zegara działającego od początku ekspansji. Wątpliwości dotyczące określonych parametrów modelu nie pozwalają automatycznie rozstrzygać każdego pytania o naturę rzeczywistości.
+
+| Fikcyjne zdanie z pracy studenta | Klasyfikacja i poprawka |
+|---|---|
+| „Satelity mierzą mikrofalowe promieniowanie pochodzenia kosmicznego.” | Zdanie o obserwacji; doprecyzuj instrument i źródło. |
+| „Wiek Wszechświata wynosi około 13,8 mld lat.” | Wielkość szacowana w kosmologii. Podaj kontekst modelu i zrezygnuj z pozornej dokładności. |
+| „Skoro znamy pewne procesy fizyczne, nie istnieje żaden problem dotyczący podstawy istnienia.” | Wniosek filozoficzny wymagający dodatkowej argumentacji. |
+| „Skoro jeszcze nie znamy odpowiedzi na pytanie o pewien proces, istnieje bezpośredni dowód na prawdziwość mojej interpretacji teologicznej.” | Argument z niewiedzy, chyba że podano niezależne przesłanki. |
+| „Ta grafika przedstawia osobisty pogląd na granice poznania.” | Interpretacja obrazu, nie wynik pomiaru fizycznego. |
+
+Przygotuj trzy kartki oznaczone O, M i I: obserwacja, model i interpretacja. Zapisz na nich poprawione wersje wybranych zdań. Jeżeli jedno zdanie łączy dwa poziomy, przepisz je jako dwie odrębne wypowiedzi i zaznacz przesłankę przejścia między nimi. Przykładowo zdanie o pomiarze promieniowania może wspierać określoną rekonstrukcję historii Wszechświata, lecz dalszy wniosek metafizyczny wymaga jawnego uzasadnienia filozoficznego.
+
+**Zadanie rachunkowe:** w hipotetycznym materiale dydaktycznym podano dwa oszacowania pewnej wielkości: 13,7 i 13,8 mld lat. Różnica liczb wynosi 0,1 mld, czyli 100 mln lat; względem pierwszej wartości to około 0,73%. Bez znajomości niepewności, źródła i metody nie można powiedzieć, czy taka różnica stanowi rzeczywistą niezgodność wyników. Liczby są celowo uproszczone na potrzeby ćwiczenia, a nie przedstawione jako dwa najnowsze niezależne pomiary. W eseju nie zastępuj niepewności pomiarowej samą liczbą cyfr znaczących.
+
+## 8. Pracownia E: obraz jako źródło kultury, nie źródło pomiaru
+
+**Grafika źródłowa:** [drzeworyt Flammariona, pierwsza publikacja w L’Atmosphère. Météorologie populaire, 1888](https://commons.wikimedia.org/wiki/File:Flammarion.jpg), autor ilustracji nieustalony; domena publiczna, karta źródła zweryfikowana 26.12.2026. **Opis alternatywny:** wędrowiec wychyla głowę poza przedstawione sklepienie niebieskie, za którym widzi fantastyczne wzory i układy.
+
+Grafika pojawia się w obiegu internetowym czasem bez podania daty, jako rzekomy średniowieczny dokument. Karta źródła wskazuje pierwszą publikację w książce z końca XIX wieku; dlatego nie możemy na jej podstawie opisywać przekonań wszystkich średniowiecznych myślicieli. Nieustalone autorstwo samej ilustracji nie jest automatycznie dowodem nieautentyczności książki. Rozpoznanie typu i daty dokumentu pozwala ograniczyć zakres wniosków.
+
+Uczestnicy przygotowują dwie podpisane karty do wystawy z pracowni B. Pierwsza opisuje obraz: źródło, datę publikacji, nieustalonego autora, licencję i elementy przedstawienia. Druga opisuje współczesne źródło naukowe. Należy wyjaśnić odbiorcom wystawy, że oba materiały mogą prowadzić do namysłu nad ludzkim poznaniem, ale nie są dowodami tego samego rodzaju. W obrazie szukamy świadectwa kulturowego, a w danych naukowych podstawy określonych modeli.
+
+Oceniający otrzymuje następujące trzy zdania. „Grafika pokazuje, jak wszyscy ludzie średniowiecza wyobrażali sobie świat”, „grafika została opublikowana w 1888 roku”, „grafika może symbolizować przekraczanie granic poznania”. Właściwe rozwiązanie: pierwsze zdanie jest nieuprawnionym historycznym uogólnieniem, drugie jest informacją o publikacji, trzecie dopuszczalną, lecz oznaczoną jako interpretacja, propozycją odczytania. Zadanie sprawdza praktyczną uczciwość redakcyjną, która ma zastosowanie do każdego ilustracyjnego materiału w eseju.
+
+## 9. Pracownia F: recenzja argumentu przed oddaniem eseju
+
+Podziel się z drugim uczestnikiem krótkim fikcyjnym argumentem albo fragmentem własnej pracy, z którego wcześniej możesz usunąć osobiste szczegóły. Zadaniem recenzenta nie jest ustalenie przekonań autora, ale sprawdzenie konstrukcji argumentu. Praca przebiega etapami: odtworzenie tezy autora, sprawdzenie przesłanek, wskazanie jednego mocnego kontrargumentu, a na końcu przekazanie propozycji korekty dotyczącej konkretnego zdania.
+
+Przykładowy wadliwy argument: „Rozum jest omylny, zatem nigdy nie dostarcza poznania. Jeżeli poznanie nie pochodzi z rozumu, wszystkie twierdzenia religijne są automatycznie prawdziwe”. W pierwszej przesłance pojawia się nieuprawnione przejście od możliwości błędu do całkowitej niezdolności do poznania. Drugie zdanie nie wynika z pierwszego: z ograniczoności jednego sposobu poznawania nie wynika prawdziwość dowolnego twierdzenia. Uczestnik powinien zachować problem omylności, lecz zrezygnować z obu nieuzasadnionych uogólnień. W odpowiedzi można odwołać się do rozróżnienia skrajności omawianych w *Fides et ratio* nr 48, bez traktowania samego odwołania do autorytetu jako pełnego rozumowania.
+
+| Miejsce wymagające recenzji | Pytanie recenzenta |
+|---|---|
+| Definicja | Czy termin znaczy to samo w przesłance i wniosku? |
+| Przesłanka | Jaki materiał pozwala ją uzasadnić? |
+| Wniosek | Czy jest silniejszy od dostępnego uzasadnienia? |
+| Kontrargument | Czy został przedstawiony w jego mocnej, uczciwej postaci? |
+| Źródło | Czy odsyłacz prowadzi do dokumentu, na który powołuje się autor? |
+| Praktyka | Czy zapis proponuje działanie mieszczące się w rzeczywistych kompetencjach? |
+
+Nie wystawiaj punktów za wyznanie religijne, przekonanie filozoficzne ani posłuszeństwo wobec recenzenta. Każdy autor ma możliwość przyjęcia lub odrzucenia uwagi i podania krótkiego uzasadnienia. Jeżeli recenzent wskazał niezweryfikowany cytat, należy sprawdzić oryginał. Jeżeli nie można go znaleźć, usuń cytat albo zastąp go prawidłowo oznaczoną parafrazą, o ile źródło rzeczywiście jest dostępne i potwierdza twierdzenie.
+
+## 10. Kontrola końcowa i karta refleksji
+
+Zanim oddasz esej, wpisz w kartę pięć konkretnych decyzji redakcyjnych: jaki wniosek był początkowo zbyt szeroki, na czym polega jego zawężenie, które źródło pozwoliło wykryć problem, jaki kontrargument pozostaje nierozstrzygnięty i jaka umiejętność może zostać zastosowana w następnym projekcie. W przypadku braku zmiany nie wymyślaj korekty tylko po to, aby wypełnić kartę. Wskaż realny element, którego nie udało się jeszcze zweryfikować, oraz zaplanuj następny krok.
+
+Sześć końcowych pytań do samokontroli: czy różnica metod dowodzi sprzeczności sądów; czy wyjaśnienie mechanizmu automatycznie wyklucza pytanie metafizyczne; czy z niepełności modelu wynika prawdziwość dowolnego światopoglądu; czy metafora w źródle religijnym może wymagać oceny rodzaju literackiego; czy reprodukcja obrazu potwierdza wszystkie przypisywane mu informacje historyczne; czy niezgoda recenzenta oznacza niezaliczenie pracy. Odpowiedzi: nie, nie, nie, tak, nie, nie. Każde rozstrzygnięcie ma być uzupełnione uzasadnieniem wskazującym odpowiednią różnicę pojęć. Zestaw może posłużyć jako projekt H5P; rzeczywisty pakiet pozostaje do przygotowania, nie wpływa na formalne kryteria egzaminu.
+
+
+## 11. Pracownia G: porównanie dwóch wersji tej samej tezy
+
+Na zakończenie uczestnicy otrzymują krótkie fikcyjne streszczenia przygotowane na podstawie omówionych rozróżnień. Pierwsze brzmi: „Badania pozwalają poznawać pewne procesy przyrodnicze. Zatem wszystkie pytania o sens ludzkiego życia należy rozstrzygać wyłącznie metodą przyrodniczą”. Drugie brzmi: „Badania dostarczają wiedzy o procesach przyrodniczych. Zastanówmy się, czy i w jakim zakresie ich wyniki mają znaczenie dla filozoficznego pytania o sens życia”. Nie zakładaj automatycznie, że wersja druga jest kompletną argumentacją. Jest ostrożniejsza, ale nadal wymaga zdefiniowania pytania oraz rozważenia co najmniej dwóch stanowisk.
+
+Przy każdej wersji sporządź zapis przesłanki i wniosku. Zwróć uwagę, że w wersji pierwszej zakres konkluzji jest szerszy niż zakres przesłanki. Aby uzasadnić ją, autor musiałby wprowadzić i bronić dodatkowej przesłanki, zgodnie z którą jedynie metoda przyrodnicza jest odpowiednia do rozwiązywania wszystkich pytań o sens. To dodatkowe twierdzenie nie jest raportem z eksperymentu. Może być przedmiotem dyskusji filozoficznej, a jego obrona wymaga uzasadnienia. W wersji drugiej nie przesądzamy wyniku tej dyskusji.
+
+Następnie przygotuj analogiczną parę zdań w przeciwnym kierunku: od przekonania teologicznego do twierdzenia o liczbowych parametrach modelu naukowego. Wyjaśnij, dlaczego samo przyjęcie określonej interpretacji religijnej nie dostarcza danych liczbowych. Przykład nie służy wykazaniu braku jakiegokolwiek związku między teologią a rozumem. Chodzi o zidentyfikowanie rodzaju dodatkowych przesłanek wymaganych w konkretnym przejściu.
+
+### Przeniesienie do codziennej rozmowy
+
+Zespół przygotowuje krótką rozmowę dwóch fikcyjnych osób, które mają odmienne stanowiska w pytaniu o sens. Zamiast prosić rozmówców o deklaracje religijne, przydziela im teksty argumentów. Każda osoba najpierw podsumowuje stanowisko drugiej własnymi słowami. Druga może poprawić tę rekonstrukcję. Dopiero wtedy zespół przedstawia jedną uzasadnioną różnicę zdań i jedną kwestię, którą obie strony uznają za wartą dalszego zbadania. W przypadku gdy żadnego wspólnego wniosku nie osiągnięto, nie wymyśla się porozumienia; poprawny protokół może nazywać punkt rozbieżności.
+
+Dokument końcowy zawiera wyłącznie fikcyjne oznaczenia, trzy twierdzenia, ich uzasadnienia i otwarte pytanie. Nie ocenia się osób na podstawie przyjętej roli. Prowadzący sprawdza poprawność rekonstrukcji, wystarczalność przesłanek i sposób oznaczenia granic wniosku. Wiedza z kursu staje się w ten sposób ćwiczoną umiejętnością: rozpoznawaniem, czy rzeczywiście wiemy, na jakiej podstawie wypowiadamy określone zdanie.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
 2. Jan Paweł II. Fides et ratio. 14.09.1998, 26–27, 48. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 3. Sobór Watykański II. Dignitatis humanae. 7.12.1965, 2 i 10. https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html
 
-Dostęp do źródeł: 24.12.2026. Materiał wymaga niezależnej recenzji filozoficznej i teologicznej oraz próby importu Moodle. Nie dodano niesprawdzonych nagrań ani deklaracji wykonania egzaminu.
+4. NASA. [Universe Overview](https://science.nasa.gov/universe/overview/), EN; [Webb Telescope & The Big Bang – Q&A z Johnem Matherem](https://science.nasa.gov/mission/webb/big-bang-q-and-a/), EN.
+5. Wikimedia Commons. [Drzeworyt Flammariona](https://commons.wikimedia.org/wiki/File:Flammarion.jpg), pierwsza publikacja 1888; domena publiczna.
+
+Dostęp do źródeł: 24–26.12.2026. Materiał wymaga niezależnej recenzji filozoficznej i teologicznej oraz próby importu Moodle. Nie dodano niesprawdzonych nagrań ani deklaracji wykonania egzaminu.
