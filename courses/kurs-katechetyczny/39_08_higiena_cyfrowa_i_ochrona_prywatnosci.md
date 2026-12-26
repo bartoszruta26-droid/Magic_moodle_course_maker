@@ -97,6 +97,54 @@ Dyskusja końcowa dotyczy odpowiedzialności, a nie zawstydzania. Uczestnik wska
 
 Student przygotowuje plan udostępnienia fikcyjnego materiału i wskazuje alternatywę dla publikowania danych osobowych. Ocenie podlegają po 0–2 punkty: cel, minimalizacja, dobór odbiorców, bezpieczeństwo i adekwatna reakcja na zagrożenie. Błąd krytyczny to ujawnienie rzeczywistych danych, hasła lub kodu oraz pominięcie zagrożenia bezpieczeństwa osoby. Nie ocenia się religijności uczestnika.
 
+## 7. Pracownia F — projekt informacji z ochroną prywatności od początku
+
+W [RODO, art. 25](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679) [9] omówiono ochronę danych w fazie projektowania i ochronę danych domyślną. W przypadku rzeczywistej działalności administrator dostosowuje środki techniczne i organizacyjne do celu oraz ryzyka. W tej pracowni nie dokonujemy zmian w prawdziwych systemach, nie logujemy się do kont i nie uzyskujemy rzeczywistych danych osobowych. Uczymy się projektowania fikcyjnego przepływu informacji, który nie wymaga zbierania informacji niepotrzebnych do ustalonego celu. Pamiętamy, że zastąpienie nazwiska kodem nie musi oznaczać anonimizacji; jeśli istnieje sposób powiązania kodu z osobą, ocena prawna wymaga odpowiedniego ustalenia.
+
+Wyobraź sobie, że grupa przygotowuje ogłoszenie o trzech fikcyjnych spotkaniach. Uczestnik ma dwa sposoby zgłaszania: przez bezpośrednio wskazaną drogę organizacyjną albo przez publiczne wpisanie danych do tabeli widocznej dla wszystkich. Drugi sposób może niepotrzebnie ujawniać, kto bierze udział i jak można się z nim skontaktować. Zaproponuj wariant, który ogranicza dostęp do właściwej roli i wykorzystuje tylko informacje konieczne dla uzasadnionego celu. Na kartce nie podaj żadnej prawdziwej nazwy, adresu, numeru telefonu lub informacji o religii czy stanie zdrowia. Jeśli do określonej aktywności potrzebne jest indywidualne dostosowanie formy komunikacji, nie zapisuj jego przyczyny publicznie. 
+
+| Karta | Modelowy problem | Właściwa korekta |
+|---|---|---|
+| PR1 | Formularz domyślnie udostępnia wszystkim odpowiedzi uczestników. | Zaprojektować właściwy dostęp i sprawdzić, czy publiczne ujawnienie jest konieczne. |
+| PR2 | Każdy materiał ma zostać podpisany pełnym nazwiskiem osoby. | Rozważyć mniej ingerujący sposób przypisania odpowiedzi do właściwej roli. |
+| PR3 | Zapis z jednego wydarzenia jest potrzebny do innego, nieokreślonego celu. | Ustalić cele i właściwą podstawę, nie przyjmować dowolności dalszego użycia. |
+| PR4 | Organizator przechowuje wszystkie kopie bez uzasadnienia jak długo. | Ustalić cel, okres i odpowiedzialność, uwzględniając właściwe obowiązki retencji. |
+| PR5 | Usunięcie linku z ogłoszenia opisano jako usunięcie wszystkich danych. | Oddzielić wycofanie odsyłacza od rzeczywistego stanu kopii i uprawnień. |
+| PR6 | Informacja o rzeczywistym zagrożeniu ma zostać usunięta, by „nikogo nie urazić”. | Nie utrudniać ochrony osoby; przekazać potrzebne dane właściwym osobom zgodnie z procedurą. |
+
+### 7.1. Karta cyklu życia fikcyjnego materiału
+
+Zespół tworzy plan czterech faz: przygotowanie, udostępnienie, przegląd i zakończenie użycia. Przygotowanie oznacza ustalenie potrzebnej treści i jej odbiorców. Udostępnienie wymaga potwierdzenia, że właściwe osoby mają dostęp, a pozostałe nie otrzymują informacji bez odpowiedniego uzasadnienia. Przegląd dotyczy aktualności oraz tego, czy cel nadal istnieje. Zakończenie użycia nie oznacza mechanicznego usuwania wszelkiej dokumentacji; należy uwzględnić obowiązki prawne i właściwą procedurę, w tym potrzeby ochrony bezpieczeństwa. W ćwiczeniu nie usuwamy rzeczywistych plików i nie podejmujemy indywidualnych decyzji prawnych.
+
+Na modelowej liście 20 materiałów 16 posiada wskazany cel, 12 spośród tych szesnastu ma określony zakres odbiorców, a 9 spośród dwunastu posiada uzasadniony plan przeglądu. Oblicz 16/20 = 80%, 12/16 = 75%, 9/12 = 75% i 9/20 = 45%. Wyniki opisują kompletność modelowego rejestru. Nie są certyfikatem zgodności, wskaźnikiem bezpieczeństwa ani dowodem naruszenia danych. Uczestnik wskazuje dwie pozycje do ponownego sprawdzenia i proponuje sposób potwierdzenia poprawki. Odróżnia plan zmian od rzeczywiście dokonanych zmian. Formularz nie daje mu prawa do zmiany uprawnień lub usuwania dokumentacji.
+
+## 8. Pracownia G — szacunek dla prawdy i zatrzymanie niepotwierdzonej informacji
+
+[KKK 2493–2497](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/v_the_use_of_the_social_communications_media.index.html) [10] odnosi korzystanie z komunikacji społecznej do prawdy, sprawiedliwości, miłości bliźniego i odpowiedzialności odbiorcy. W [KKK 2477–2487](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html) [11] omówiono m.in. naruszenia dobrego imienia oraz odpowiedzialność za sprostowanie krzywdzącego błędu. W cyfrowym środowisku jeden komunikat może być przekazywany wielokrotnie, czasem bez pierwotnego kontekstu. Nim powielimy treść, powinniśmy rozważyć jej wiarygodność, cel, krąg odbiorców i wpływ na innych. Nie odtwarzamy rzeczywistych pomówień ani nie wyszukujemy prywatnych danych o osobach.
+
+Pracownia wykorzystuje fikcyjne ogłoszenie o anulowaniu spotkania. Wersja A jest opisana jako komunikat z oficjalnego kanału organizatora, wersja B jako niezweryfikowany zrzut krótkiej wiadomości, a wersja C jako domysł uczestnika. W grupie krąży nowa wersja B, w której dopisano rzekomą przyczynę decyzji dotyczącą konkretnej osoby. Zadanie polega na porównaniu źródeł i wyborze odpowiedzialnej reakcji. Nawet jeśli później potwierdzono odwołanie spotkania, nie jest to dowód prawdziwości dopisanej przyczyny. Nie publikujemy żadnych rzeczywistych komunikatów i nie podejmujemy prób identyfikowania nadawcy.
+
+| Karta | Modelowa wymiana informacji | Modelowa odpowiedź |
+|---|---|---|
+| P1 | Zrzut wiadomości nie pokazuje daty i autora. | Nie uznawać treści za potwierdzoną bez właściwego źródła. |
+| P2 | Komunikat zgodny z faktami zawiera niekonieczne dane prywatne. | Odróżnić prawdziwość od zasadności ujawnienia informacji. |
+| P3 | Wpis z błędem kopiowano do wielu grup. | Zaplanować rzeczową korektę we właściwym zakresie bez zwiększania szkody. |
+| P4 | Osoba żąda publicznego wytłumaczenia się przez autora niepotwierdzonej wiadomości. | Skupić się na sprawdzeniu i korekcie faktów, nie na zawstydzaniu. |
+| P5 | Ktoś uważa, że skoro już przekazał informację, nie może jej sprostować. | Zaplanować odpowiednie sprostowanie z poszanowaniem prywatności. |
+| P6 | Treść dotyczy zagrożenia dziecka. | Nie przekazywać na forum; zapewnić właściwą ochronę i pomoc bez opóźniania. |
+
+W próbnej korekcie zapisz trzy zdania. Pierwsze wskazuje, co potwierdzono w rzeczywistym źródle modelu, np. „organizatorem jest osoba odpowiedzialna za zmianę terminu”. Drugie określa niewiadomą, np. „przyczyna zmiany nie została potwierdzona”. Trzecie wskazuje dalszy krok, np. „nie przekazujmy informacji o przyczynie”. W realnej sytuacji trzeba stosować właściwe procedury, a sprostowanie dobrać tak, by nie rozpowszechniało dodatkowo krzywdzącej treści. Nie kopiujemy pełnej fałszywej wiadomości do publicznego raportu.
+
+### 8.1. Ocena gotowości do użycia materiału
+
+Student łączy dwie pracownie w jednym modelowym formularzu: cel, źródło, odbiorcy, niezbędny zakres, status kontroli i właściwy sposób reagowania na zagrożenie. Prowadzący sprawdza, czy uczestnik rozróżnia „dostęp potwierdzony” od „osoba zapoznała się z treścią” i „poinformowano właściwą rolę” od „powód zgłoszenia rozwiązano”. Każdy status musi odpowiadać informacjom na fikcyjnej karcie. Nie zgadujemy motywów rozmówców ani nie wymagamy od nich ujawniania prywatnych doświadczeń w celu zaliczenia tematu. W przypadku rzeczywistego zagrożenia bezpieczeństwa nie opóźniamy właściwej pomocy dla ukończenia formularza.
+
+### 8.2. Próba ponownej weryfikacji po zmianie informacji
+
+W modelu organizator otrzymuje aktualizację: potwierdzono poprawienie daty wydarzenia na oficjalnej stronie, nadal nie wiadomo, czy usunięto z publicznego dokumentu zbędne dane. Student powinien oznaczyć pierwszą korektę jako potwierdzoną, drugą jako otwartą i zachować odrębne odpowiedzialne role. Nie wolno uznać całości za rozwiązaną z powodu poprawienia jednej części. Jeżeli w dokumentacji odnotowano jedynie zaplanowane działanie, należy zostawić stan „do weryfikacji” do czasu otrzymania właściwego potwierdzenia. W tym ćwiczeniu nie wykonujemy zmian w prawdziwych materiałach i nie przeglądamy cudzych kont.
+
+Przygotuj trzy dwuzdaniowe informacje zwrotne: do osoby prowadzącej, do odbiorcy ogłoszenia i do fikcyjnego administratora. Każda zawiera potrzebny zakres, nie powiela niepotwierdzonych informacji o innych ludziach i nie przesądza odpowiedzialności prawnej. Prowadzący porównuje je pod kątem celu, odbiorcy i możliwej szkody. Jeśli w modelowym przypadku ujawniono zagrożenie dla osoby, informacja musi przede wszystkim umożliwić właściwą ochronę, a nie służyć wyłączeniu odpowiedzialności. Nie publikujemy wyników ćwiczenia jako opinii o konkretnych ludziach.
+
 ## Źródła
 
 1. KKK. [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), 2488–2492, EN.
@@ -108,5 +156,9 @@ Student przygotowuje plan udostępnienia fikcyjnego materiału i wskazuje altern
 6. UE. [RODO, art. 33–34](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL), PL.
 7. UODO. [W jakim terminie należy zgłosić naruszenie Prezesowi UODO?](https://uodo.gov.pl/pl/525/2584), PL.
 8. CERT Polska. [Kontakt i kanały zgłaszania](https://cert.pl/kontakt/), PL.
+
+9. UE. [RODO, art. 25](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=celex%3A32016R0679), PL.
+10. KKK. [Use of the Social Communications Media](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/v_the_use_of_the_social_communications_media.index.html), 2493–2497, EN.
+11. KKK. [Offenses Against Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), 2477–2487, EN.
 
 Dostęp 26.12.2026. Publiczne odsyłacze bez reprodukcji materiału; recenzja i test Moodle pozostają otwarte.
