@@ -102,6 +102,32 @@ Typowy przebieg obejmuje:
 
 Zasada „wszystko albo nic” oznacza, że po osiągnięciu progu potencjał czynnościowy ma w danym neuronie względnie stereotypową amplitudę. Siła bodźca jest kodowana przede wszystkim przez częstotliwość wyładowań, ich wzorzec czasowy i rekrutację populacji neuronów, a nie przez dowolne zwiększanie amplitudy pojedynczego potencjału.
 
+
+#### 2.3.1. Stacja interpretacji schematu wyładowań neuronu
+
+Celem stacji jest rozpoznanie, czym różnią się amplituda pojedynczego potencjału czynnościowego, liczba wyładowań w czasie i częstotliwość. Uczestnicy korzystają z narysowanych wcześniej, fikcyjnych zapisów; nie podłącza się osoby do urządzenia, nie stosuje bodźców elektrycznych ani nie wykonuje badań neurofizjologicznych. Materiał nie służy wyznaczaniu parametrów stymulacji lub norm laboratoryjnych.
+
+**Ilustracja źródłowa:** [Chris 73, ActionPotential.png](https://commons.wikimedia.org/wiki/File:ActionPotential.png), CC BY-SA 3.0, karta Wikimedia Commons sprawdzona 26.12.2026. **Opis alternatywny:** schemat krzywej potencjału błonowego przedstawia stan spoczynkowy, fazę szybkiej depolaryzacji, repolaryzację i przejściową hiperpolaryzację. Jest to rycina dydaktyczna, nie raport pacjenta ani zapis EEG lub EMG. Odsyłacz do oryginału, bez kopiowania pliku. Dla fizjologicznego kontekstu zob. [OpenStax, Anatomy and Physiology 2e, 12.5 Communication Between Neurons](https://openstax.org/books/anatomy-and-physiology-2e/pages/12-5-communication-between-neurons).
+
+Na karcie A prowadzący narysował osiem jednakowych symboli wyładowania w oknie dwóch sekund. Na karcie B jest dwanaście symboli w ciągu trzech sekund. Każdy symbol oznacza pojedynczy fikcyjny potencjał. Przed obliczeniem podaj, czy okna mają identyczną długość, a następnie oblicz liczbę zdarzeń na sekundę. W realnej fizjologii istotne są także odstępy między zdarzeniami i wzorzec aktywności, których sama liczba nie opisuje.
+
+| Karta | Liczba zdarzeń | Czas obserwacji | Wynik arytmetyczny |
+|---|---:|---:|---|
+| A | 8 | 2 s | 4 Hz |
+| B | 12 | 3 s | 4 Hz |
+| C | 10 | 2 s | 5 Hz |
+| D | 10 | 5 s | 2 Hz |
+| E | 6 | Nieznany | Nie obliczono |
+| F | 0 | 2 s | 0 zdarzeń/s w tym modelowym oknie |
+
+Porównaj A i B: większa liczba wyładowań nie oznacza tu większej częstości. W C i D liczby zdarzeń są takie same, lecz czas obserwacji daje różne wyniki. Karta E nie może zostać przepisana jako 0 Hz: brak znajomości okna nie jest zerową aktywnością. Natomiast karta F opisuje wyłącznie określony przedział i nie pozwala wnioskować o całym przebiegu funkcjonowania neuronu poza nim. W rzeczywistym zapisie brak wykrytego zdarzenia może również wynikać z ograniczeń metody, co wymaga specjalistycznej oceny.
+
+### Rozróżnienie pojedynczego neuronu od zapisu zbiorczego
+
+Przy kolejnych kartach przypomnij, że zasada „wszystko albo nic” opisuje generowanie potencjału czynnościowego pojedynczego pobudliwego elementu w określonych warunkach; nie przesądza o amplitudzie sygnału pochodzącego z wielu jednostek. Szerszą odpowiedź mogą zmieniać rekrutacja, synchronizacja, warunki rejestracji i inne czynniki. Zwiększenie amplitudy złożonego sygnału nie oznacza samoistnie, że każdy neuron generuje większy potencjał czynnościowy. Podobnie wysokość krzywej schematycznej nie jest miarą intensywności objawu osoby badanej.
+
+Przygotuj trzy zdania zawierające nazwę obserwowanej wielkości, jednostkę i ograniczenie wniosku. Przy ocenie sprawdź prawidłowy mianownik czasu, rozpoznanie niewiadomego pola i odróżnienie potencjału pojedynczego neuronu od sygnału zbiorczego. Nie zadawaj kursantom prób oceny rzeczywistego przewodnictwa ani rozpoznania choroby na podstawie tych kart.
+
 ### 2.4. Okres refrakcji
 
 Po wygenerowaniu potencjału czynnościowego występuje okres, w którym ponowne pobudzenie jest niemożliwe albo wymaga silniejszego bodźca.
