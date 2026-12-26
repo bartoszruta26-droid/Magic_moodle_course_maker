@@ -1,0 +1,32 @@
+// 100.7 Pomoc rodzinom — 6 pytań, po jednej prawidłowej odpowiedzi.
+// Import Moodle nieprzetestowany.
+::KAT10007_01 Zgoda::Rodzina odmawia jednej proponowanej formy pomocy. Co należy uczynić? {
+=Uszanować odmowę i omówić inne dostępne możliwości.#Pomoc nie upoważnia do przejęcia decyzji.
+~Wstrzymać każdą inną pomoc.#Nie należy karać odbiorcy za odmowę.
+~Zdecydować za rodzinę.#Odbiorca zachowuje autonomię.
+}
+::KAT10007_02 Kompetencje::Wolontariusz bez kwalifikacji ma zastąpić fachową opiekę. Co jest właściwe? {
+=Sprawdzić dostęp do odpowiedniej usługi oraz zakres bezpiecznej pomocy wolontariusza.#Kompetencje i bezpieczeństwo są warunkami działania.
+~Automatycznie powierzyć mu nadzór.#Brak odpowiedniego przygotowania może stanowić zagrożenie.
+~Zignorować potrzebę opiekuna.#Trzeba poszukać właściwej pomocy.
+}
+::KAT10007_03 Budżet::W fikcyjnym budżecie 600 zł wydano 410 zł. Ile pozostaje? {
+=190 zł.#600 minus 410 daje 190.
+~150 zł.#To kwota niewykorzystana w pierwotnym planie.
+~40 zł.#To różnica między wydatkiem planowanym i faktycznym.
+}
+::KAT10007_04 Bezpieczeństwo::Osoba opisuje bezpośrednie zagrożenie życia w domu. Jaki priorytet? {
+=Wezwać właściwą pomoc alarmową, w Polsce 112.#Najważniejsza jest ochrona życia.
+~Zorganizować obowiązkową mediację.#Mediacja nie zastępuje ochrony.
+~Poczekać na następne spotkanie.#Nie należy odkładać reakcji na bezpośrednie zagrożenie.
+}
+::KAT10007_05 Prywatność::Organizator prosi o zdjęcie rodziny jako warunek wydania pomocy. Jak postąpić? {
+=Oddzielić pomoc od zgody na publikację i chronić prywatność.#Odbiorcy nie muszą odwdzięczać się ujawnieniem danych.
+~Wymagać zdjęcia.#Warunek narusza dobrowolność.
+~Opublikować zdjęcie bez pytania.#Brak zgody nie jest zgodą na publikację.
+}
+::KAT10007_06 Ocena::Który wskaźnik najlepiej ocenia pomoc w uzgodnionym zadaniu? {
+=Rzeczywista użyteczność dla odbiorcy, sprawdzona z nim.#Cele i efekty powinny być uzgodnione.
+~Liczba zdjęć promocyjnych.#Promocja nie jest efektem wsparcia.
+~Liczba zobowiązań bez wykonania.#Plany nie są wykonaniem.
+}
