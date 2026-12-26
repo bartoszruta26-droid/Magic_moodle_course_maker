@@ -164,6 +164,25 @@ Na modelowej karcie porównawczej obie metody mają cel analityczny 10 jednostek
 
 Uczestnik otrzymuje wzór notatki: data i rodzaj oznaczenia; metoda/identyfikator; zakres odniesienia; okoliczności i cel; źródło sprawdzenia; nierozstrzygnięte pytanie do laboratorium lub lekarza. Dwa dodatkowe punkty otrzymuje za odróżnienie niepotwierdzonego statusu certyfikatu od wykazanego braku certyfikatu. Nie wykorzystuje szkoleniowego rachunku do przeliczania, korygowania lub zmieniania autentycznych wyników pacjentów.
 
+## 12. Pracownia ósma — cel rozmowy a cel dalszej oceny
+
+[EAU: Male Infertility](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility) [5] przedstawia znaczenie wywiadu medycznego i reprodukcyjnego oraz odpowiednio dobranych badań. [EAU Patient Information — Male Infertility](https://patients.uroweb.org/condition/male-infertility) [10] (EN; dostęp 26.12.2026) wyjaśnia pacjentom, że leczenie testosteronem może niekorzystnie wpływać na wytwarzanie plemników. [Endocrine Society — Hypogonadism in Men](https://www.endocrine.org/patient-engagement/endocrine-library/hypogonadism) [11] odnosi rozważanie leczenia do przyczyny, potrzeb i preferencji osoby. Nie należy utożsamiać pytań o płodność z oceną samego stężenia testosteronu, a celu leczenia objawów z celem reprodukcyjnym. Nie przeprowadzamy rzeczywistej oceny, nie zlecamy badań ani nie wskazujemy preparatów.
+
+| Karta | Dane modelowe | Właściwe pytanie do dalszej oceny |
+|---|---|---|
+| EM13 | Formularz dotyczy objawów, ale nie odnotowano celu wizyty. | Co osoba chce omówić i jakie dane są istotne? |
+| EM14 | W dokumentacji jest dawny opis preferencji reprodukcyjnej. | Czy informacja jest aktualna, bez zakładania jej niezmienności? |
+| EM15 | Osoba zgłasza trudność związaną z płodnością; brak pełnego kontekstu. | Jak przekazać potrzebę właściwej konsultacji bez rozpoznawania przyczyny? |
+| EM16 | W formularzu znajduje się nazwa preparatu bez informacji, czy jest stosowany. | Odróżnić historyczny wpis, deklarację i aktualne zalecenie. |
+| EM17 | Osoba nie chce omawiać szczegółów w obecności grupy szkoleniowej. | Nie żądać informacji; w ćwiczeniu użyć wyłącznie karty fikcyjnej. |
+| EM18 | Nowe ciężkie objawy alarmowe w oczekiwaniu na konsultację. | Pilna pomoc odpowiednia do stanu; nie odwlekać dla wywiadu. |
+
+Student przygotowuje neutralną informację: „Warto omówić z lekarzem cel wizyty i aktualne potrzeby reprodukcyjne, jeśli mają znaczenie dla dalszej oceny. Niektóre metody leczenia mogą mieć wpływ na płodność, dlatego indywidualną decyzję należy podjąć w odpowiedniej konsultacji”. Nie wymaga ujawnienia sytuacji rodzinnej. Nie sugeruje, że każdy mężczyzna musi chcieć potomstwa, ani nie zakłada potrzeby określonej terapii.
+
+### 12.1. Karta końcowa — aktualność informacji
+
+Na modelowej liście ośmiu wpisów sześć zawiera określony cel wizyty, a cztery z tych sześciu również datę ustalenia preferencji. Wskaźniki 6/8 = 75%, 4/8 = 50% oraz 4/6 ≈ 66,67% dotyczą dokumentacji, nie skuteczności leczenia ani płodności. Uczestnik wpisuje osobno rodzaj informacji i zakres jej aktualności. Gdy osoba zmienia preferencję, nie oznacza to automatycznie zmiany wskazania medycznego. Potrzebna jest ponowna profesjonalna ocena i odpowiednie uzgodnienie celów. Dotychczasowy H5P służy powtórzeniu zagadnienia wiarygodności raportu; dodatkowe karty pomagają odróżnić wyniki od kontekstu. Nie zastępują konsultacji andrologicznej ani endokrynologicznej.
+
 ## Bibliografia
 
 1. Endocrine Society. Testosterone Therapy for Hypogonadism Guideline Resources. 2018. [Wytyczne](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy).
@@ -177,5 +196,8 @@ Uczestnik otrzymuje wzór notatki: data i rodzaj oznaczenia; metoda/identyfikato
 
 8. CDC. [Hormones Certified Assays and Participants](https://www.cdc.gov/clinical-standardization-programs/php/hormones/list-of-hormone-certified-assays.html), EN.
 9. CDC. [HoSt FAQs](https://www.cdc.gov/clinical-standardization-programs/php/hormones/host-faqs.html), EN.
+
+10. EAU Patient Information. [Male infertility](https://patients.uroweb.org/condition/male-infertility), EN.
+11. Endocrine Society. [Hypogonadism in Men](https://www.endocrine.org/patient-engagement/endocrine-library/hypogonadism), EN.
 
 Sprawdzenie nowych źródeł: 26.12.2026, ponowny odczyt [2] i [3]. Pierwotna kontrola: 23.12.2026. Przykłady, karta oceny i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle oczekują na wykonanie.
