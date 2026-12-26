@@ -57,3 +57,27 @@
 =Odstąpić od niezaleconej próby i przekazać objaw do właściwej oceny.#Nowy objaw wymaga uwzględnienia.
 ~Zwiększyć intensywność, aby sprawdzić reakcję.#Nieuprawnione ryzyko.
 }
+
+::ENDO_08_06_11::Cztery osoby z dwunastu raportujących zgłosiły co najmniej jeden upadek. Jaki to odsetek raportujących? {
+=Około 33,3 procent.#Mianownik stanowi dwanaście osób, licznik cztery osoby.
+~41,7 procent.#Pięć zdarzeń to nie pięć różnych osób.
+~75 procent.#To pokrycie dokumentacji w innym zadaniu.
+}
+
+::ENDO_08_06_12::Cztery osoby nie złożyły dziennika upadków. Co wpisać? {
+=Brak danych o ich zdarzeniach.#Nie wolno utożsamiać braku raportu z brakiem upadku.
+~Zero upadków u wszystkich czterech.#Tego nie ustalono.
+~Cztery upadki.#Liczba osób bez raportu nie jest liczbą zdarzeń.
+}
+
+::ENDO_08_06_13::Osoba zgłasza zawroty głowy przy zmianie pozycji i leczenie przewlekłe. Jak postąpić w ćwiczeniu? {
+=Przekazać objaw z kontekstem właściwemu zespołowi, bez samodzielnej zmiany leczenia.#Relacja nie rozpoznaje przyczyny.
+~Odstawić leki w celu sprawdzenia hipotezy.#Nieuprawnione ryzyko.
+~Ominąć objaw i kontynuować trening.#Nowy objaw wymaga uwzględnienia.
+}
+
+::ENDO_08_06_14::Czy zmiana celu rehabilitacji po zgłoszeniu obawy przed upadkiem potwierdza kliniczne pogorszenie? {
+=Nie, należy oddzielić potrzebę i decyzję osoby od oceny medycznej.#Cel nie jest wynikiem pomiaru.
+~Tak, każda obawa dowodzi pogorszenia funkcji.#Wymaga odrębnej oceny.
+~Nie, więc obawy trzeba pominąć.#To ważna informacja dla planu.
+}

@@ -36,7 +36,7 @@ flowchart TD
 | F3 | Karta wymienia niedawny upadek i deklarowaną dobrą tolerancję spaceru. | Rozdziel oba wątki. Tolerancja jednej czynności nie rozstrzyga ryzyka upadku ani zgody na zwiększenie obciążenia. |
 | F4 | Po operacji zapisano starszy plan i obecną prośbę o powrót do zajęć; brak aktualnego potwierdzenia. | Podaj datę i źródło planu, oddziel prośbę od aktualnej decyzji. Uzgodnienie zakresu pozostaw zespołowi. |
 
-Użyj [karty tolerancji i granic (CSV)](materialy/8_6_karta_tolerancji_i_granic.csv) albo zanotuj **czynność / źródło / moment / obserwacja lub brak / adresat pytania**. [Dziesięć pytań GIFT](question-bank/8_6.gift) służy do samokontroli. Nie przeprowadzaj scen na rzeczywistych pacjentach.
+Użyj [karty tolerancji i granic (CSV)](materialy/8_6_karta_tolerancji_i_granic.csv) albo zanotuj **czynność / źródło / moment / obserwacja lub brak / adresat pytania**. [Czternaście pytań GIFT](question-bank/8_6.gift) służy do samokontroli. Nie przeprowadzaj scen na rzeczywistych pacjentach.
 
 ### 3.1. Od celu osoby do ustalenia, które da się sprawdzić
 
@@ -126,7 +126,32 @@ Trzy fikcyjne przypadki pokazują, dlaczego wywiad i ocena ryzyka są ważniejsz
 
 Odpowiedź nie powinna polegać na samej liście rozpoznań. Przy każdej karcie wskaż, która informacja jest nowa, czym różni się od wcześniejszej decyzji i kto jest kompetentny do oceny. Nie traktuj opisu pojedynczej czynności jako zgody na rozszerzenie całego programu. W B2 NOGG [2] dostarcza kontekstu dla zagadnień ryzyka złamania i upadku, nie instrukcji wyboru ruchu dla osoby z nowymi objawami.
 
-### 3.6. Karta przeglądu i kryteria oceny
+### 3.6. Stacja: ryzyko upadku, wywiad i ocena warunków powrotu do aktywności
+
+NOGG [2] omawia aktywność dostosowaną do możliwości osób z osteoporozą, a aktualna wytyczna NICE NG249 [8] dotyczy zapobiegania upadkom u osób starszych i osób od 50. roku życia ze zwiększonym ryzykiem. W ćwiczeniu nie wykonujemy badania równowagi ani prób obciążeniowych. Analizujemy dokumentację i odróżniamy trzy rzeczy: zaistniały upadek, czynniki ryzyka oraz indywidualne zalecenie specjalisty. Nie można uznać samej diagnozy osteoporozy za dowód, że osoba musi poruszać się wyłącznie w określony sposób, ani dobrej tolerancji spaceru za podstawę do wykluczenia ryzyka upadku.
+
+Prowadzący przekazuje sześć kart zawierających opisy sytuacji. Kursant zapisuje zaobserwowaną okoliczność, brakujące dane, pytanie do odpowiedniej roli i indywidualny cel. Fikcyjna ocena medyczna nie odbywa się w tej pracowni.
+
+| Karta | Materiał szkoleniowy | Poprawny zakres interpretacji |
+|---|---|---|
+| R1 | W ciągu roku odnotowano jeden upadek, ale w dokumentacji nie ma opisu jego przebiegu. | Zachować zdarzenie i brak szczegółów; nie zakładać, że nie doszło do urazu lub utraty przytomności. |
+| R2 | Osoba zgłasza zawroty głowy przy zmianie pozycji i stosuje leki przewlekłe. | Przekazać nowy objaw, okoliczności i dostępny wykaz leków zespołowi. Nie rozpoznawać przyczyny ani nie odstawiać leków. |
+| R3 | Po zmianie planu rehabilitacji osoba kupiła nowe obuwie, ale nie odnotowano oceny funkcjonalnej. | Zmianę wyposażenia dokumentować osobno. Nie przedstawiać zakupu jako wyniku oceny mobilności. |
+| R4 | W codziennym życiu osoba pomaga sobie poręczą; w poprzedniej ocenie jej nie używano. | Zaznaczyć różnicę warunków. Nie klasyfikować obu obserwacji jako identycznych prób. |
+| R5 | Zgłoszono niepokój przed upadkiem, bez wykazu zdarzeń. | Oznaczyć zgłaszaną obawę jako barierę, nie liczbę upadków. |
+| R6 | Po upadku osoba ma nowy silny ból i trudność w poruszaniu. | Priorytetem jest odpowiednia pomoc medyczna, nie ćwiczenie z tabeli ani próba potwierdzenia sprawności. |
+
+**Pracownia rachunkowa.** W fikcyjnej karcie 12 osób z grupy edukacyjnej złożyło pełny raport za okres obserwacji. Trzy osoby zgłosiły po jednym upadku, jedna zgłosiła dwa, pozostałe nie zgłosiły zdarzenia. W tym zestawie liczba zgłoszonych upadków wynosi pięć, natomiast liczba osób zgłaszających co najmniej jeden wynosi cztery. Udział takich osób wśród składających pełny raport to 4/12, czyli około 33,3%. Iloraz 5/12 oznacza średnią liczbę zgłoszonych zdarzeń na osobę raportującą, około 0,42; nie należy nazywać go odsetkiem osób z upadkiem. Jeśli dodatkowo cztery osoby nie złożyły dokumentacji, nie można ich automatycznie uznać za osoby bez upadku. Wśród wszystkich 16 uczestników udokumentowano co najmniej cztery osoby z upadkiem, a dokumentacja obejmuje 12/16 = 75%. To zadanie o odczycie danych, nie pomiar ryzyka indywidualnego ani wniosek o skuteczności ćwiczeń.
+
+### 3.7. Stacja: uzgodnienie zmiany celu po nowym zdarzeniu
+
+Fikcyjna osoba wcześniej chciała dojeżdżać samodzielnie na zajęcia, ale po upadku prosi o zmianę formy uczestnictwa. W notatce zapisz osobno wcześniejszy cel, dzisiejszą potrzebę, dostępne informacje o stanie i konieczność ustalenia aktualnego planu. Nie przedstawiaj zmiany celu jako potwierdzenia pogorszenia medycznego. Nie wymuszaj realizacji poprzedniego celu tylko dlatego, że był wcześniej zapisany. Przydatne pytanie do właściwego zespołu dotyczy aktualności oceny, możliwości wsparcia i terminu przeglądu, nie wyboru określonej dawki wysiłku.
+
+Pracując w parach, przygotuj dwa zdania: „Osoba zgłasza…” oraz „W dostępnym dokumencie nie ustalono…”. Drugi kursant sprawdza, czy odróżniono życzenie od potwierdzonej możliwości wykonania. Niezależnie od punktacji nie wolno podawać fikcyjnego terminu jako uzgodnionego, ignorować nowego zagrożenia ani deklarować, że dana osoba może wrócić do wcześniejszego programu bez odpowiedniej decyzji.
+
+Przy porównaniu późniejszej notatki zweryfikuj datę decyzji i to, czy zmienił się rodzaj wsparcia. Uzgodnienie nowego celu nie musi oznaczać wydania zalecenia klinicznego ani zakończenia oceny bezpieczeństwa.
+
+### 3.8. Karta przeglądu i kryteria oceny
 
 Prowadzący ocenia pięć elementów po dwa punkty: poprawność obliczeń, rozpoznanie braku danych, odróżnienie pomiaru od interpretacji, przestrzeganie granic kompetencji oraz przekazanie nowego objawu. Uczestnik poprawia błędną odpowiedź na innym zestawie danych. Krytycznymi uchybieniami są: proponowanie samodzielnej zmiany dawki, ignorowanie nowych objawów, oznaczenie nieudokumentowanej aktywności jako zera i traktowanie kalkulatora jako kwalifikacji do wysiłku. Zadania GIFT pozostają oddzielnym tekstowym bankiem; nie są pakietem H5P.
 
@@ -134,7 +159,7 @@ Prowadzący ocenia pięć elementów po dwa punkty: poprawność obliczeń, rozp
 
 Nie dodano nagrania ani binarnego H5P. Schemat, grafika źródłowa z opisem i karty CSV umożliwiają ćwiczenia bez odtwarzacza.
 
-1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2026](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well). Diabetes Care. 2027;50(Suppl 1). Sekcja *Physical Activity*; wytyczne USA, EN, odczyt 26 gru 2026.
+1. American Diabetes Association Professional Practice Committee for Diabetes. [Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well). Diabetes Care. 2027;50(Suppl 1). Sekcja *Physical Activity*; wytyczne USA, EN, odczyt 26 gru 2026.
 2. National Osteoporosis Guideline Group. [NOGG 2024, Section 5: Non-pharmacological management of osteoporosis](https://www.nogg.org.uk/full-guideline/section-5-non-pharmacological-management-osteoporosis). Wytyczne brytyjskie, EN, odczyt 5 gru 2026. Przywołano kontekst ryzyka upadku, nie parametry indywidualnych ćwiczeń.
 3. National Institute for Health and Care Excellence. [Shared decision making (NG197): Recommendations](https://www.nice.org.uk/guidance/NG197/chapter/recommendations). 2021; zalecenia 1.2.14–1.2.17. Wytyczne brytyjskie, EN, odczyt 5 gru 2026. Przywołano zasady dokumentowania i przeglądu ustaleń, nie zakres kompetencji w Polsce.
 
@@ -142,3 +167,4 @@ Nie dodano nagrania ani binarnego H5P. Schemat, grafika źródłowa z opisem i k
 5. ADA. [Diabetes Technology: Standards of Care—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S172/173027/7-Diabetes-Technology-Standards-of-Care-in). EN.
 6. ADA/EASD. [The Management of Type 1 Diabetes in Adults. Updated 2026 Consensus Report](https://diabetesjournals.org/care/article-pdf/49/12/2124/894606/dci260122.pdf#page=14). Diabetes Care 2026;49. EN.
 7. WHO. Guidelines on physical activity and sedentary behaviour: at a glance. 2020 (link §3.2). CDC, grafika historyczna 2012 (PD, link §3.3). Nowe odsyłacze zweryfikowano 26.12.2026.
+8. National Institute for Health and Care Excellence. [Falls: assessment and prevention in older people and in people 50 and over at higher risk. NG249](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations). 2025, EN; odczyt 26 gru 2026. Ocena czynników ryzyka i indywidualizacja działań; nie polska procedura ani instrukcja wykonywania badań przez kursanta.
