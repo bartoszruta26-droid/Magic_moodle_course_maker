@@ -1,0 +1,71 @@
+::N061_01::Ile figur X ma P1? {
+=Trzy#Figury są oznaczone X1, X2 i X3.
+~Sześć#To liczba pól X.
+~Dwadzieścia#To mianownik pól.
+}
+
+::N061_02::Jaki udział pola X ma P2? {
+=60 procent#12 z 20 kratek.
+~30 procent#To udział P1.
+~15 procent#Liczba figur nie jest licznikiem pola.
+}
+
+::N061_03::Co łączy P1 i P3? {
+=Udział pola 30 procent#Obie zajmują 6 z 20 kratek.
+~Ta sama liczba figur#P1 ma trzy, P3 jedną figurę.
+~Ta sama liczba obiektów przestrzennych#Brak danych przestrzennych.
+}
+
+::N061_04::Jak zmienia się udział pola P2 wobec P1? {
+=O 30 punktów procentowych#60 minus 30 to 30 punktów procentowych.
+~O 3 punkty procentowe#To liczba figur na każdej mapie.
+~Liczba figur podwaja się#Liczba figur pozostaje trzy.
+}
+
+::N061_05::Jaki łączny udział X ma Q? {
+=50 procent#20 z 40 równych kratek.
+~60 procent#To średnia obu części z równą wagą.
+~80 procent#To tylko Q1.
+}
+
+::N061_06::Jakie wagi mają Q1 i Q2 w udziale całego pola? {
+=10/40 i 30/40#Wagi wynikają z liczebności równych pól.
+~1/2 i 1/2#To inny cel średniej.
+~8/20 i 12/20#To proporcje wśród pól X.
+}
+
+::N061_07::Co jeśli skala kratek Q3 jest nieznana? {
+=Nie utożsamiać sumy kratek z fizycznym polem#Potrzebna jest wspólna jednostka pola.
+~Przyjąć jednakową powierzchnię bez podstawy#Nie zakładamy tego bez legendy.
+~Zignorować skalę#Skala jest istotna dla pola.
+}
+
+::N061_08::Jaki udział potwierdzonego X ma R w całym zakresie? {
+=60 procent#18 z 30.
+~66,7 procent#To udział wśród odczytanych.
+~70 procent#To górna granica hipotetyczna.
+}
+
+::N061_09::Ile pól odczytano w R? {
+=27#18 X i 9 Y.
+~30#Trzy pozostają nieodczytane.
+~18#To tylko X.
+}
+
+::N061_10::Jaki logiczny zakres udziału X ma R przy podanych założeniach? {
+=60 do 70 procent#Trzy U mogą zwiększyć licznik do 21.
+~60 do 100 procent#Nieznane są tylko trzy kratki.
+~Zawsze 65 procent#Środek przedziału nie jest wynikiem.
+}
+
+::N061_11::Co oznacza niejednoznaczna kratka R2? {
+=Potrzebę jawnej konwencji lub statusu nieznanego#Nie dopisujemy klasy bez podstawy.
+~Automatycznie Y#Brak rozpoznania nie wynika z Y.
+~Automatycznie X#Brak rozpoznania nie wynika z X.
+}
+
+::N061_12::Czy udział pola X sam określa liczbę obiektów przestrzennych? {
+=Nie, brak odpowiednich danych i projektu#Pole i liczba obiektów to inne miary.
+~Tak, zawsze#Nie ma uniwersalnej tożsamości.
+~Tak, jeśli obraz jest duży#Rozmiar obrazu nie rozstrzyga.
+}
