@@ -1097,6 +1097,23 @@ Kryteria:
 - zapis źródła informacji;
 - przekazanie rozbieżności do wyjaśnienia.
 
+### 24.6. Stacja dokumentacyjna — konflikt pól alergii po przeniesieniu danych
+
+W fikcyjnym formularzu źródłowym status alergii, opis reakcji, autor informacji i czas jej uzyskania są oddzielnymi polami. Wymagań dotyczących zapisu w NICE CG183 1.2.1–1.2.6 nie należy sprowadzać do automatycznego zaznaczenia pola „tak/nie”. [Aktualny dokument CG183, s. 15–16](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15) wskazuje trzy stany statusu oraz odrębne dokumentowanie reakcji niepożądanych. [NICE NG5, 1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations#medicines-reconciliation) dotyczy uzgadniania listy leków przy przejściu między miejscami opieki. W poniższych kartach nie ma rzeczywistych danych ani nazw leków; nie rozpoznajemy alergii, nie planujemy ekspozycji i nie zmieniamy leczenia.
+
+| Karta | Modelowo widoczne dane po przeniesieniu | Bezpieczny zapis do weryfikacji |
+|---|---|---|
+| WL1 | Pole puste, bez daty i rozmowy | Nie ustalono; puste pole nie jest ujemnym wywiadem. |
+| WL2 | Aktualne wiarygodne oświadczenie o braku znanych alergii, wcześniejszy wpis pusty | Odnotować źródło i czas bieżącej deklaracji; nie twierdzić, że alergia została wykluczona. |
+| WL3 | Stary zapis o alergii bez opisu; nowa lista oznaczona „brak znanych” | Zachować konflikt i pilnie przekazać do wyjaśnienia, nie usuwać ostrzeżenia na podstawie samej listy. |
+| WL4 | W opisie działania niepożądanego zapisano nudności; status alergii nieustalony | Zachować opis oddzielnie, nie klasyfikować mechanizmu na podstawie jednego objawu. |
+| WL5 | W jednym rekordzie podano preparat, w drugim tylko nazwę klasy | Przekazać obie informacje z ich źródłami; nie rozszerzać samodzielnie zakazu na klasę. |
+| WL6 | Po przeniesieniu zmieniła się data importu, nie ma daty samej reakcji | Oznaczyć brak daty reakcji; daty technicznego zapisu nie używać jako początku objawów. |
+
+Wypełnij cztery pola dla każdej karty: status, opis dostępny, pochodzenie oraz nierozstrzygnięte rozbieżności. Zaliczenie: sześć poprawnych rozróżnień bez nadpisywania ostrzeżenia, przypisywania mechanizmu reakcji ani sugerowania zmiany terapii. W przypadku rzeczywistej ciężkiej reakcji konieczna jest pilna pomoc, nie ukończenie formularza.
+
+[H5P — cztery pola dokumentacji alergii](h5p/02_11_cztery_pola_alergii.h5p): klikana infografika, ręcznie wybierane cztery etapy, autorski GIF 4 klatki/3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa powyżej. Pakiet content-only wymaga bibliotek z manifestu; import i odtwarzanie Moodle nie zostały sprawdzone. Recenzja kliniczna pozostaje otwarta.
+
 ## 25. Najczęstsze błędy w praktyce
 
 1. Pytanie wyłącznie o leki przepisane przez jednego lekarza.
