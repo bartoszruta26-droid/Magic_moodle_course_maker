@@ -2,57 +2,111 @@
 
 *Rozdział szczegółowy (podrozdział) tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty*
 
+> Materiał dydaktyczny do recenzji BHP i zawodowej. Ćwiczenia wykonuje się na fikcyjnych danych i pustym stanowisku, bez pacjentów i bez podnoszenia osób. Ukończenie kursu nie jest równoznaczne z uzyskaniem kwalifikacji państwowej MED.10 ani uprawnień do pracy z pacjentami.
+
 ## Dlaczego to ważne
 
-Ergonomia stanowiska: wysokość stołu do poziomu nadgarstka masażysty przy zgięciu łokcia ~120°, stabilna baza nóg, transfer klienta z asystą lub po instruktażu, przerwy mikro co 30 min pracy ciągłej. Narzędzia: krzesło siedzące przy pracy na twarz/dłonie. Profilaktyka urazów przewlekłych dłoni/karku/lędźwi— bo Twoje zdrowie jest zasobem publicznym jakości usług.
+Ergonomia jest dopasowaniem pracy, narzędzi, przestrzeni oraz organizacji zadań do możliwości człowieka. Jej celem jest ograniczenie narażenia i ułatwienie bezpiecznego wykonywania zadań. Nie gwarantuje braku dolegliwości ani chorób. W gabinecie masażu szczególne znaczenie mają siły przykładane dłońmi, powtarzalność, niewygodne pozycje, czas utrzymywania obciążenia, wysokość i stabilność wyposażenia oraz możliwości przemieszczania się wokół stołu. Do tego dochodzi odpowiedzialność za bezpieczeństwo osoby korzystającej z usługi.
 
-Ergonomia dostosowuje narzędzia, stanowisko i organizację pracy do antropometrycznych, fizjologicznych i psychofizycznych możliwości człowieka. Cel: praca bez dominującego zmęczenia i bez choroby. U masażysty oznacza to regulowany stół na wysokości nadgarstka (przy zgięciu łokcia ok. 120°), neutralną pozycję kręgosłupa, podparcie stóp, sekwencje ruchów przenoszących siłę z masy ciała, a nie z małych stawów dłoni, oraz mikroprzerwy co 30 minut.
+Wysokość stołu dobiera się do planowanej czynności, wzrostu osoby wykonującej pracę, pozycji klienta, budowy wyposażenia, przestrzeni i wymaganej dostępności. Nie istnieje jeden obowiązujący kąt łokcia ani ustawienie względem nadgarstka dla wszystkich rodzajów masażu. Podobnie nie ustalamy uniwersalnej przerwy dokładnie co trzydzieści minut. Przerwy, zmianę zadań i możliwość odpoczynku planujemy na podstawie realnej oceny pracy. Osiągnięcie celu ergonomii nie polega na znoszeniu bólu w czasie pracy ani wymuszaniu pozycji, której pracownik nie może bezpiecznie utrzymać.
 
 ## Rozwinięcie zagadnienia
 
-Ergonomia dostosowuje narzędzia, stanowisko i organizację pracy do antropometrycznych, fizjologicznych i psychofizycznych możliwości człowieka. Cel: praca bez dominującego zmęczenia i bez choroby. U masażysty oznacza to regulowany stół na wysokości nadgarstka (przy zgięciu łokcia ok. 120°), neutralną pozycję kręgosłupa, podparcie stóp, sekwencje ruchów przenoszących siłę z masy ciała, a nie z małych stawów dłoni, oraz mikroprzerwy co 30 minut.
+Zagrożenie ergonomiczne staje się szczególnie istotne, gdy kilka czynników występuje jednocześnie. Przykładowo często powtarzany chwyt przy znacznej sile i odchylonym nadgarstku jest inną sytuacją niż pojedyncza demonstracja na pustym stole. Sama liczba klientów nie opisuje obciążenia, ponieważ sesje różnią się zakresem czynności i czasem rzeczywistej pracy. Ocena stanowiska wymaga obserwacji normalnego dnia, a nie tylko przygotowanej demonstracji.
+
+Pracodawca powinien organizować ocenę ryzyka zawodowego i środki profilaktyczne zgodnie z obowiązującymi przepisami. [Państwowa Inspekcja Pracy – ocena ryzyka zawodowego (PL)](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego) wskazuje potrzebę aktualizacji oceny między innymi przy zmianie wyposażenia i organizacji pracy. Osoba samozatrudniona również powinna praktycznie dbać o bezpieczeństwo; szczegółowy zakres obowiązków prawnych zależy jednak od statusu zawodowego oraz charakteru działalności. Nie przenosimy automatycznie wymagań dla konkretnego zakładu opieki zdrowotnej na wszystkie usługi.
 
 ## Istota zagadnienia — ujęcie systematyczne
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+1. **Wiedza:** rozróżnij obciążenie mechaniczne, czas ekspozycji, organizację pracy i wpływ otoczenia.
+2. **Umiejętność:** potrafisz przygotować stanowisko, obserwować niedogodności i udokumentować korektę wyposażenia.
+3. **Bezpieczeństwo:** rozpoznajesz granice kompetencji, przerywasz zadanie przy ryzyku, nie podejmujesz ręcznego przenoszenia niesamodzielnej osoby bez właściwego planu i wyposażenia.
+4. **Etyka:** nie ukrywasz dolegliwości ani zdarzeń; zachowujesz prywatność klientów, stosujesz równe standardy troski i bezpieczeństwa.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+### Różne środki ochrony
+
+| Poziom | Przykład gabinetowy | Jak sprawdzić |
+|---|---|---|
+| Ograniczenie zagrożenia u źródła | Usunięcie potrzeby ręcznego przesuwania ciężkiego wyposażenia | Czy czynność nadal występuje? |
+| Zmiana techniczna | Właściwy regulowany stół, odpowiednio dobrane siedzisko | Czy regulacja jest dostępna i sprawna? |
+| Organizacja | Zmiana rodzaju kolejnych zadań, czas na przygotowanie stanowiska | Czy przerwy i zadania są realne, a nie tylko wpisane w grafik? |
+| Szkolenie i zgłaszanie | Plan pracy, obserwacja, zgłoszenie problemu bez obwiniania | Czy pracownik wie, kiedy przerwać i do kogo zgłosić problem? |
+
+Szkolenie techniki nie zastąpi niesprawnego sprzętu. Samo przypomnienie o prawidłowej postawie nie usuwa zagrożenia wynikającego z braku dostępu do stanowiska. Ochrony przed urazami nie sprowadzamy do osobistego obowiązku pracownika. [OSHA, Ergonomics (EN)](https://www.osha.gov/ergonomics/) omawia znaczenie zmian technicznych, uczestnictwa pracowników i wczesnego zgłaszania objawów.
 
 ## Metodyka postępowania — krok po kroku
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+### Stanowisko A. Audyt pustego gabinetu
 
-## Scenariusz sytuacyjny (studium przypadku)
+Uczestnik otrzymuje plan pomieszczenia lub przygotowane, puste stanowisko oraz kartę oceny. Nie dokonuje regulacji stołu w czasie, gdy znajduje się na nim człowiek. Przed rozpoczęciem sprawdza oznaczenia urządzenia i instrukcję producenta. Jeżeli stwierdzi usterkę, nie próbuje jej naprawiać ani obciążać stołu; oznacza go jako wymagający oceny osoby odpowiedzialnej.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+1. Wyznacz obszar obsługi stołu, przejść i drzwi. Zaznacz miejsca, w których ruch ogranicza wyposażenie.
+2. Wskaż przedmioty używane często: preparaty, ręczniki, materiały higieniczne. Ich dostępność musi być zgodna z zasadami rozdzielenia czystych i użytych materiałów.
+3. Na pustym stanowisku porównaj dwie dozwolone przez producenta pozycje stołu. Oceń zasięg, potrzebę unoszenia barków i możliwość zmiany ustawienia stóp.
+4. Zapisz obserwację bez udawania pomiaru medycznego. Jeżeli nie można ustawić wyposażenia bez wymuszania niewygodnej pozycji, zaproponuj zmianę wyposażenia lub organizacji.
+5. Oceniaj również połączenia elektryczne, stabilność, blokady oraz swobodę poruszania się. Usterkę zgłoś, nie testuj jej przez ryzykowne obciążanie.
+
+Przykład zapisu: „Przy ustawieniu A materiały trzeba pobierać z odległej półki, co wymaga wielokrotnego sięgania. Po przeniesieniu ich do dostępnej strefy zmniejszyła się liczba sięgnięć w demonstracji. Weryfikacja podczas normalnej pracy wymaga osobnego, bezpiecznego audytu”. Takie zdanie nie twierdzi, że wyeliminowano wszystkie zagrożenia.
+
+### Stanowisko B. Siła a ramię momentu
+
+Trening na papierze: dwa warianty sięgania po lekki przedmiot opisano uproszczonym modelem statycznym. Prostopadłe ramię siły wynosi odpowiednio 0,15 m i 0,40 m, a przyjęta siła 20 N. Iloczyny wynoszą 3 N·m i 8 N·m. Zmiana ramienia w tym modelu więcej niż podwaja moment. Wynik nie opisuje obciążenia konkretnego stawu, sił mięśniowych ani bezpiecznej wartości nacisku w masażu. Uczestnik nie odtwarza tych sił na drugiej osobie.
+
+[NIOSH, ilustracja Revised Lifting Equation, rysunek 5, 1994, domena publiczna](https://commons.wikimedia.org/wiki/File:Niosh-lifting-equation-illustration.gif). Opis alternatywny: schemat wymiarów zadania podnoszenia przedmiotu. Wskaż zależność między usytuowaniem ładunku i odległością od ciała. Nie używaj kalkulatora podnoszenia przedmiotów do kwalifikowania przenoszenia człowieka. Przenoszenie osób wymaga osobnej oceny i metod uwzględniających zdolność współpracy i bezpieczeństwo.
+
+### Stanowisko C. Organizacja dnia pracy
+
+W fikcyjnym grafiku zaplanowano sześć 60-minutowych wizyt. Same sesje zajmują 360 minut. Między pięcioma parami sesji przewidziano po 10 minut czynności organizacyjnych, co daje dodatkowe 50 minut. Jeżeli godzinny czas ostatniej wizyty nie obejmuje końcowego sprzątania, trzeba doliczyć ten czas osobno. Już z tego wynika minimum 410 minut, bez dodatkowych przerw i innych zadań. Nie jest to zalecany limit obciążenia ani interpretacja prawnych wymagań czasu pracy.
+
+Uczestnik projektuje bufor, którego wykorzystanie nie zależy od poświęcenia czasu na dezynfekcję czy dokumentację. Zaznacza, które zadania angażują ręce w podobny sposób. Jeżeli wszystkie kolejne wizyty mają wysokie obciążenie, proponuje zmiany organizacyjne i w razie potrzeby konsultuje plan z osobą zajmującą się BHP. Nie przyjmuje, że bierne siedzenie po sesji zawsze stanowi skuteczną regenerację każdego obszaru.
+
+**Film:** [NIOSH, Practical Demonstrations of Ergonomic Principles, EN, domena publiczna](https://commons.wikimedia.org/wiki/File:Practical_Demonstrations_of_Ergonomic_Principles.webm). Materiał producenta szkolenia zawiera również napisy EN. Znajdź demonstrację dotyczącą ramion sił i narzędzi ręcznych. Przy braku możliwości oglądania wystarcza przykład arytmetyczny ze stanowiska B. Film jest odsyłaczem; nie pobierano kopii. Uzupełniająco: [EU-OSHA, Napo o zaburzeniach mięśniowo-szkieletowych (PL)](https://osha.europa.eu/pl/highlights/napo-back-fight-musculoskeletal-disorders-workplace), publiczny link do serii filmów, licencji kopiowania nie potwierdzono.
+
+## Scenariusze sytuacyjne (studium przypadku)
+
+| Karta | Problem | Odpowiedź wzorcowa |
+|---|---|---|
+| E1 | Stół chwieje się przy regulacji na pustym stanowisku | Wyłączyć z użytkowania i zgłosić usterkę. |
+| E2 | W czasie pracy narasta drętwienie dłoni | Przerwać obciążającą czynność, zgłosić problem, odpowiednia ocena w razie utrzymywania się objawów. |
+| E3 | Klient ma trudność z bezpiecznym wejściem na stół | Nie podejmować improwizowanego przenoszenia. Uzgodnić plan z uprawnionym zespołem i odpowiednią pomocą. |
+| E4 | Pracownik ma dostęp do siedziska, ale grafik uniemożliwia odpoczynek | Zmienić organizację zadań; dostępność wyposażenia na papierze nie wystarcza. |
+| E5 | Materiały czyste i używane stoją obok siebie | Uporządkować strefy zgodnie z higieną, bez wymuszania ryzykownego sięgania. |
+| E6 | Dolegliwość zgłaszana jest tylko ustnie kilka tygodni po zdarzeniu | Zapisać fakt i datę zgłoszenia, odnotować niepewność; nie antydatować dokumentacji. |
+
+[OSHA, Safe Patient Handling](https://www.osha.gov/healthcare/safe-patient-handling) opisuje znaczenie ograniczania ręcznego przenoszenia osób, odpowiednich urządzeń oraz szkolenia. Nie jest to podstawa prawna dla polskiego gabinetu ani instrukcja obsługi urządzenia. Dobór pomocy wymaga oceny osoby odpowiedzialnej, instrukcji producenta i przygotowania personelu. W razie nagłego pogorszenia stanu zdrowia klienta przerywamy zabieg i organizujemy właściwą pomoc zamiast kontynuować ćwiczenie.
 
 ## Najczęstsze błędy początkujących
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+- Traktowanie wysokości stołu ustalonej dla jednej osoby jako ustawienia uniwersalnego.
+- Mylenie podobieństwa ruchu na pustym stanowisku z dowodem bezpieczeństwa podczas rzeczywistego zabiegu.
+- Praca w bólu lub zwiększanie nacisku w poszukiwaniu rzekomej skuteczności.
+- Brak planu przekazu przy potrzebie transferu i improwizacja z osobą niesamodzielną.
+- Uzupełnianie dokumentacji z pamięci bez oznaczenia czasu zdarzenia i czasu wpisu.
 
 ## Pytania utrwalające
 
-1. Omów mechanizmy leżące u podstaw: Pojęcie ergonomii. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+1. Dlaczego ocena ergonomii wymaga znajomości rzeczywistego zadania?
+2. Jak odróżnisz zmianę techniczną od przypomnienia o postawie?
+3. Oblicz czas wizyt i czynności organizacyjnych ze stanowiska C.
+4. Wyjaśnij różnicę między ramieniem momentu a klinicznym naciskiem na tkankę.
+5. Wymień dwa warunki, które powodują konieczność przerwania przygotowania stanowiska.
+6. Co zapiszesz, jeśli klient wymaga pomocy poza twoimi kompetencjami?
+
+**Kryteria oceny:** 3 punkty za identyfikację ryzyka, 3 za korektę techniczną lub organizacyjną, 2 za poprawne obliczenia oraz 2 za dokumentację i ochronę klienta. Niesprawny stół lub improwizowane przenoszenie wymagają bezwarunkowej korekty odpowiedzi. Zadania tekstowe są materiałem do późniejszego przygotowania H5P, nie gotowym pakietem.
 
 ## Słowniczek minimalny
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+- Ekspozycja: czas i charakter narażenia na czynnik.
+- Ramię momentu: prostopadła odległość od osi do linii działania siły w modelu.
+- Środek techniczny: zmiana fizycznych warunków pracy.
+- Zdarzenie potencjalnie wypadkowe: sytuacja, w której mogło dojść do urazu mimo braku urazu.
+
+## Źródła
+
+1. PIP. Ocena ryzyka zawodowego (PL, § Rozwinięcie).
+2. OSHA. Ergonomics oraz Healthcare – Safe Patient Handling (EN, § Istota i scenariusze).
+3. NIOSH. Revised Lifting Equation, fig. 5 (PD); Practical Demonstrations of Ergonomic Principles (PD; EN; linki w stacjach B/C).
+4. EU-OSHA. Napo ponownie zwalcza zaburzenia układu mięśniowo-szkieletowego (PL; publiczny link). Źródła zweryfikowano 26.12.2026.
 
 ---
 
