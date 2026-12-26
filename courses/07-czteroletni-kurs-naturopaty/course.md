@@ -222,7 +222,7 @@
 - **Moduł 87:** Medycyna rodzinna, domowa i środowiskowa
   - [87.1. Medycyna rodzinna, domowa i środowiskowa – koordynacja wsparcia i ciągłość opieki](87_1_medycyna_rodzinna_domowa_i_srodowiskowa.md) – opracowanie praktyczne do recenzji; [6 pytań GIFT](question-bank/87_1.gift).
 - **Moduł 88:** Medycyna społeczna, zdrowie publiczne i epidemiologia
-  - [88.1. Medycyna społeczna, zdrowie publiczne i epidemiologia](88_1_medycyna_spoleczna_zdrowie_publiczne_i_epidemiologia.md) — opracowanie praktyczne do recenzji.
+  - [88.1. Medycyna społeczna, zdrowie publiczne i epidemiologia](88_1_medycyna_spoleczna_zdrowie_publiczne_i_epidemiologia.md) — opracowanie praktyczne do recenzji. · [H5P: mapa wskaźników](h5p/88_1_mapa_wskaznikow.h5p)
 - **Moduł 89:** Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia
   - [89.1. Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia – praktyka towarzyszenia](89_1_medycyna_duchowa_antropologia_chrzescijanska_i_duszpasterstwo_zdrowia.md) — opracowanie praktyczne do recenzji.
 - **Moduł 90:** Chrześcijańskie praktyki duchowe wspierające dobrostan człowieka

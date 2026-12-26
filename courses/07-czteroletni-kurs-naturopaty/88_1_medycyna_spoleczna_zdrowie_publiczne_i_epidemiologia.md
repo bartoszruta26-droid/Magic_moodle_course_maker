@@ -89,6 +89,45 @@ Kluczowe pytania: czy chorobowość obejmuje istniejące przypadki? **Tak.** Czy
 
 Ocena: poprawność definicji 4 pkt, obliczenia 4 pkt, porównywalność 4 pkt, plan programu 4 pkt, poufność i interpretacja 4 pkt. Zaliczenie 16/20, bez błędu krytycznego (ujawnienie wrażliwych danych, błędne przedstawienie fikcyjnej statystyki jako rzeczywistej, wnioskowanie o diagnozie indywidualnej z danych populacyjnych). Wynik dotyczy edukacji, nie kompetencji organu zdrowia publicznego.
 
+## 6.1. Pracownia D: ocena jakości rekrutacji i rejestru programu
+
+W fikcyjnym przedsięwzięciu Błękitne Osiedle zorganizowano warsztaty dostępności informacji zdrowotnej. Celem nie jest pomiar indywidualnego stanu zdrowia ani diagnozowanie mieszkańców. Zadaniem kursanta jest analiza, czy dane pozwalają opisać dostęp do programu i jego realizację. W ocenie programów CDC [6] podkreśla potrzebę wcześniejszego określania pytań, źródeł informacji i zasad oceny. Na tej podstawie przygotowujemy kartę audytu, która nie wymaga danych osobowych ani kontaktu z rzeczywistymi uczestnikami.
+
+### Rozróżnij jednostkę obserwacji
+
+| Rodzaj wpisu | Co policzono? | Możliwe zastosowanie |
+|---|---|---|
+| 240 zaproszeń | Wysłane zaproszenia | Praca organizacyjna; nie liczba unikatowych zaproszonych osób bez deduplikacji |
+| 180 identyfikatorów w modelowym rejestrze zaproszonych | Unikatowe fikcyjne osoby według przyjętej definicji | Mianownik dla udziału wśród zaproszonych |
+| 144 obecności | Odnotowane wizyty na warsztatach | Obciążenie organizacyjne; nie liczba osób |
+| 96 uczestników | Unikatowe fikcyjne osoby obecne co najmniej raz | Licznik zasięgu wśród zaproszonych |
+| 72 ankiety | Otrzymane formularze, jeden na uczestnika | Podzbiór uczestników, jeżeli powiązanie jest poprawne |
+
+Oblicz udział wśród zaproszonych: 96/180 = 53,3% w przybliżeniu. Średnia liczba obecności na osobę uczestniczącą to 144/96 = 1,5. Nie dodawaj liczby zaproszeń i obecności jako liczby osób. Jeżeli populacja docelowa liczy 300 mieszkańców, a wszystkie 96 osób należy do tej populacji, jej osiągnięty zasięg wynosi 96/300 = 32%, czyli odpowiada innemu pytaniu niż udział wśród zaproszonych. Zapisz warunki, które muszą być spełnione, aby liczniki i mianowniki odpowiadały tej interpretacji. Jeżeli identyfikatory nie są porównywalne między rejestrami, obliczenie za pomocą tych liczb może być arytmetycznie wykonalne, lecz nie jest jeszcze wiarygodnym wskaźnikiem.
+
+### Zmiana procesu a zmiana wyniku
+
+Prowadzący przekazuje drugi raport. W poprzednim miesiącu dostępnych było 10 terminów, a w obecnym 20. Liczba unikatowych uczestników wzrosła z 48 do 72, czyli o 24 osoby (50% względem 48). Jednocześnie liczba uprawnionych wzrosła z 120 do 240. W każdym miesiącu zasięg wyniósł odpowiednio 40% i 30%. Zwiększenie liczby terminów i osób nie jest więc równoznaczne ze zwiększeniem odsetka populacji objętej programem. Wyjaśnij różnicę między wzrostem liczby a zmianą odsetka. Nie wnioskuj, że samo zwiększenie liczby terminów było przyczyną spadku odsetka: zmieniła się też liczebność populacji. Możliwe jest ponadto, że skład grup, sposób zaproszenia lub definicja uczestnictwa różniły się między miesiącami. Wymaga to odrębnego sprawdzenia.
+
+W notatce do fikcyjnego kierownika programu użyj trzech zdań: pierwsze o wykonaniu działania, drugie o wynikach, trzecie o ograniczeniu. Przykład: „Zwiększono liczbę dostępnych terminów. Liczba uczestników wzrosła, ale zasięg względem większej populacji uprawnionych spadł o 10 punktów procentowych. Porównywalność grup i przyczyny zmiany pozostają do ustalenia.” Nie przedstawiaj wniosku jako dowodu wpływu na zachorowalność lub śmiertelność.
+
+## 6.2. Pracownia E: sześć niezależnych kontroli przed publikacją tabeli
+
+| Karta | Problem modelowy | Oczekiwana korekta |
+|---|---|---|
+| E1 | Uczestnika zapisano dwukrotnie pod różną formą identyfikatora | Ustalić definicję jednostki i poprawność powiązania; nie usuwać arbitralnie danych. |
+| E2 | Mianownik łączy dwie populacje z różnych okresów | Uzgodnić okres i definicję uprawnionego. |
+| E3 | Zliczono wyłącznie formularze wrócone z Internetu | Ustalić dostępność innych formatów i wpływ braku odpowiedzi. |
+| E4 | Program dociera głównie do osób już korzystających ze wsparcia | Zauważyć selekcję, nie przedstawiać grupy jako reprezentatywnej. |
+| E5 | Dwa miejsca raportują definicje udziału niejednakowo | Ujednolicić definicje albo przedstawić wyniki w odrębnych tabelach. |
+| E6 | Wiersz ma tak małą liczebność, że możliwa jest identyfikacja osoby | Wstrzymać publikację; zastosować uzgodnione zasady poufności i oceny ryzyka identyfikacji. |
+
+W E1 kursant nie pracuje na rzeczywistych identyfikatorach. Dwa podobne wpisy mogą należeć do dwóch różnych osób; automatyczna deduplikacja wymaga wcześniejszej walidacji. W E6 nie stosujemy jednego wymyślonego progu liczebności jako uniwersalnej gwarancji anonimowości. Nawet większa grupa może pozwolić na identyfikację przez połączenie z innymi danymi, dlatego decyzja o udostępnieniu wymaga kompetentnej oceny i zgodności z regułami ochrony danych.
+
+**Weryfikacja źródła:** zapoznaj się z [CDC Framework: Gather Credible Evidence](https://www.cdc.gov/evaluation/php/evaluation-framework-action-guide/step-4-gather-credible-evidence.html), EN, i wskazówkami dotyczącymi doboru źródeł odpowiednich do pytań ewaluacyjnych. Narzędzie służy analizie konstrukcji badania, nie zastępuje wymogów prawnych ani lokalnych zasad. Wybierz jedno pytanie z E1–E6 i zapisz, jaka odpowiedź mogłaby wpłynąć na organizację programu. W ocenie kursanta liczy się rozróżnienie liczników, ograniczeń i ostrożności w komunikowaniu wyników.
+
+[H5P: mapa wskaźników programu](h5p/88_1_mapa_wskaznikow.h5p) łączy klikalną infografikę, cztery etapy i trzy pytania wraz z informacją zwrotną. Alternatywa tekstowa: jednostka, licznik, mianownik, wniosek. Autorska animacja przedstawia porządek analizy, nie dane rzeczywiste. Pakiet wymaga testu działania w Moodle.
+
 ## 7. Bibliografia
 
 1. World Health Organization. World report on social determinants of health equity. Geneva: WHO; 2025. [Raport](https://www.who.int/publications/i/item/9789240107588).
@@ -97,4 +136,6 @@ Ocena: poprawność definicji 4 pkt, obliczenia 4 pkt, porównywalność 4 pkt, 
 4. European Centre for Disease Prevention and Control. What we do. [Nadzór i zdrowie publiczne](https://www.ecdc.europa.eu/en/about-us/what-we-do).
 5. NIZP PZH–PIB. Gdzie można sprawdzić dane epidemiologiczne o chorobach zakaźnych? [Źródła danych](https://szczepienia.pzh.gov.pl/faq/gdzie-mozna-sprawdzic-dane-epidemiologiczne-o-chorobach-zakaznych/).
 
-Źródła sprawdzono 24.12.2026. Przed publikacją wymagana recenzja merytoryczna i próba importu Moodle. Następny moduł: 89. Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia.
+6. Centers for Disease Control and Prevention. [CDC Program Evaluation Framework, 2024](https://www.cdc.gov/mmwr/volumes/73/rr/rr7306a1.htm), MMWR 2024;73(RR-6). EN, sprawdzono 26.12.2026.
+
+Źródła 1–5 sprawdzono 24.12.2026. Przed publikacją wymagana recenzja merytoryczna i próba importu Moodle. Następny moduł: 89. Medycyna duchowa, antropologia chrześcijańska i duszpasterstwo zdrowia.
