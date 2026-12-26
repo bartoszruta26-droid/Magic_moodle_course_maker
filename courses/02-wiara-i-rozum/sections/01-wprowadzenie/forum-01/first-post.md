@@ -144,6 +144,23 @@ W modelowym forum pojawiło się osiem wniosków, z których pięć ma wskazane 
 
 Przygotuj jednozdaniowe sprostowanie, podając, czego dotyczy i czego nie rozstrzyga. Następnie zaproponuj neutralne pytanie do rozmówcy, który podważa inną przesłankę. Jeśli post zawierał błędną atrybucję, popraw ją, nie przypisując pomyłki osobie cytowanej. Pracownia nie zmienia wymaganych czterech postów ani ich długości, rubryki czy kategorii oceny. Dotychczasowy H5P służy powtórzeniu mapy dialogu, natomiast nowe karty przeznaczamy do samodzielnej pracy pisemnej. Nie publikujemy postów w rzeczywistym forum w ramach symulacji.
 
+## 10. Pracownia porównawcza — autor, gatunek i zakres wypowiedzi
+
+W [Dei Verbum, nr 12](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html) [9] Sobór Watykański II określa zasady interpretacji Pisma Świętego, uwzględniając formy literackie i kontekst historyczny, a także jedność Pisma i tradycję Kościoła. W [Teologii dzisiaj, nr 21–24](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20111129_teologia-oggi_en.html) [10] Międzynarodowa Komisja Teologiczna omawia relację teologii do interpretacji Pisma. Dokument soborowy nie jest uniwersalnym przepisem, zgodnie z którym należy odczytywać każdy podręcznik naukowy. W tej pracowni wykorzystujemy szczególny przykład interpretacji teologicznej, aby rozpoznać, kiedy przed oceną twierdzenia potrzebna jest wiedza o rodzaju tekstu i kontekście.
+
+Wybierz fikcyjny dokument opisany przez prowadzącego jako tekst historyczny, utwór poetycki lub traktat argumentacyjny. Nie trzeba ustalać własnych przekonań religijnych. Wypisz trzy informacje: kto przemawia w danym fragmencie, jaki rodzaj wypowiedzi przedstawiono i czego dotyczy wniosek czytelnika. Następnie odróżnij przekład od własnej interpretacji. Jeżeli nie rozpoznajesz źródła, zaznacz brak danych zamiast domyślnie przypisywać autorowi zamysł. Porównaj podobną sytuację w wątku C; zadanie nie wymaga rozstrzygnięcia całej relacji wiary i rozumu.
+
+| Karta | Modelowy błąd | Wzorcowy kierunek odpowiedzi |
+|---|---|---|
+| A19 | Bohater wypowiada zdanie, które przypisano automatycznie autorowi całego utworu. | Sprawdzić warstwę narracji i funkcję wypowiedzi. |
+| A20 | Obraz poetycki odczytano jako samodzielny raport pomiaru. | Rozpoznać gatunek i nie przypisywać danych, których tekst nie zawiera. |
+| A21 | Zasady egzegezy biblijnej zastosowano bez uzasadnienia do dowolnego tekstu przyrodniczego. | Określić zakres dokumentu i metodę właściwą dla pytania. |
+| A22 | Dwa przekłady mają odmienny dobór słów; jeden odrzucono na podstawie narodowości tłumacza. | Porównać tekst, kontekst i kompetentne komentarze, nie stereotypy. |
+| A23 | Współczesny komentarz oznaczono jako wypowiedź starożytnego autora. | Rozróżnić metryki, autorstwo i rodzaj tekstu. |
+| A24 | Niejasny fragment stanowi całą podstawę twierdzenia. | Wskazać ograniczenie i otwarte pytanie przed kategorycznym wnioskiem. |
+
+W próbnej ocenie dwóch odpowiedzi recenzent zapisuje jedno mocne uzasadnienie i jedno pytanie do każdej, odnosząc uwagi do tekstu, nie do osoby. Dopiero po sprawdzeniu kontekstu może zaproponować poprawkę. Dodatkowa pracownia nie zmienia czterech wypowiedzi, kryteriów ani wagi forum. Zachowany H5P służy powtórzeniu mapy dialogu; nowe karty stanowią pracę pisemną, nie opublikowane wpisy.
+
 ## Źródła
 
 1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
@@ -157,4 +174,7 @@ Przygotuj jednozdaniowe sprostowanie, podając, czego dotyczy i czego nie rozstr
 
 8. Franciszek. [Fratelli tutti](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), nr 203–207, PL, 2020; dostęp 26.12.2026. Ponownie odczytano [3], nr 32–34.
 
-Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
+9. Sobór Watykański II. [Dei Verbum](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651118_dei-verbum_en.html), nr 12, EN.
+10. Międzynarodowa Komisja Teologiczna. [Theology Today: Perspectives, Principles and Criteria](https://www.vatican.va/roman_curia/congregations/cfaith/cti_documents/rc_cti_doc_20111129_teologia-oggi_en.html), 2011, EN.
+
+Odsyłacze [9–10] odczytano 27.12.2026. Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
