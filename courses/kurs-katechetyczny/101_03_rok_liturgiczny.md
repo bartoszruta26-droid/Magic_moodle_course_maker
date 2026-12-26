@@ -97,6 +97,61 @@ Konstytucja Soboru Watykańskiego II [Sacrosanctum Concilium, nr 102–111](http
 
 W zadaniu R16 uczestnik odnotowuje, jakie źródło byłoby potrzebne do ustalenia odpowiedzi. Nie wydaje instrukcji celebracji i nie narzuca formy uczestnictwa w liturgii. Prowadzący ocenia poprawność identyfikacji dokumentu i umiejętność wyjaśnienia związku między rokiem liturgicznym a misterium paschalnym.
 
+## 9. Pracownia E: rok liturgiczny i cykle czytań
+
+Kalendarz liturgiczny wskazuje obchody i ich miejsce w cyklu, natomiast lekcjonarz zawiera przewidziane do czytania fragmenty Pisma Świętego. Dokumenty są powiązane, ale nie są identyczne. W przygotowywaniu pomocy dydaktycznych warto najpierw ustalić datę i rodzaj obchodu, a następnie odszukać odpowiedni zestaw czytań w wiarygodnym wydaniu właściwym dla miejsca i rytu. Nie należy ustalać treści całej celebracji na podstawie jednej przypadkowej informacji z portalu społecznościowego.
+
+Konferencja biskupów USA w [Questions about the Lectionary](https://www.usccb.org/faq/questions-about-lectionary) [10] wyjaśnia podział niedzielnego cyklu czytań na lata A, B i C oraz odrębny, dwuletni cykl czytań dni powszednich. W kalendarzu USCCB na rok liturgiczny 2027 [6, s. 6] niedzielom odpowiada cykl B (od 29 listopada 2026 do 21 listopada 2027), a cykl I dla dni powszednich oznaczono w odpowiednich odcinkach okresu zwykłego w roku 2027. Nie należy mechanicznie stosować oznaczenia I do wszystkich czytań każdej uroczystości, święta i okresu liturgicznego.
+
+| Rodzaj oznaczenia | Jak czytać | Najczęstsze nieporozumienie |
+|---|---|---|
+| A, B, C | Cykl czytań niedzielnych, związany z rokiem liturgicznym | Zmiana litery w dniu 1 stycznia |
+| I, II | Dwuletni cykl czytań w odpowiednich dniach powszednich | Założenie, że zastępuje czytania niedzielne |
+| Tytuł uroczystości lub święta | Przewidziany obchód w odpowiednim kalendarzu | Wybieranie czytania tylko według liter A, B, C |
+| Skrót księgi i numer fragmentu | Lokalizacja fragmentu Pisma Świętego | Odczytywanie skrótu jako nazwy okresu liturgicznego |
+| Komentarz do czytania | Pomoc w zrozumieniu tekstu | Utożsamianie komentarza z oryginalnym tekstem |
+
+### 9.1. Karty porównania cykli
+
+Prowadzący przygotowuje sześć kart zawierających krótkie opisy. Uczestnik odszukuje odpowiednią rubrykę źródła, podaje odpowiedź i oznacza informacje, których nie ustalono.
+
+| Karta | Dane wejściowe | Model odpowiedzi |
+|---|---|---|
+| R17 | 29 listopada 2026 r., pierwsza niedziela Adwentu | Rozpoczyna się cykl B; zweryfikować rok liturgiczny w kalendarzu wydawcy. |
+| R18 | 1 stycznia 2027 r., ktoś oznaczył wszystkie czytania literą C | Nie zmieniamy cyklu niedzielnego z powodu początku roku cywilnego; właściwy zestaw sprawdzić w kalendarzu. |
+| R19 | Kalendarz 2027 oznacza fragment okresu zwykłego cyklem I | Nie utożsamiać go z cyklem B w niedziele. |
+| R20 | Skrót fragmentu Ewangelii nie odpowiada wprost jednej literze cyklu | Sprawdzić konkretny dzień i obchód; litera jest informacją o cyklu, nie wyłączną regułą wyboru wszystkich czytań. |
+| R21 | Dwie strony podają różne zestawy czytań na ten sam dzień cywilny | Ustalić wydawcę, miejsce, rodzaj obchodu i zastosowaną księgę. |
+| R22 | Kalendarz podaje tytuł uroczystości, lecz nie zamieszczono pełnego czytania | Odszukać właściwy lekcjonarz; nie odtwarzać treści z pamięci. |
+
+Uczestnik wybiera dwa pytania i sporządza krótką notatkę, która zawiera datę, nazwę cyklu, rodzaj źródła i podstawę rozumowania. Jeżeli nie da się ustalić konkretnego zestawu czytań, nie otrzymuje mniej punktów za prawidłowe rozpoznanie braku danych. W tym ćwiczeniu najważniejszą umiejętnością jest odróżnienie poprawnego oznaczenia cyklu od znajomości treści wszystkich czytań.
+
+## 10. Pracownia F: plan dydaktyczny a kalendarz lokalny
+
+Rozważmy projekt katechezy dla czterech grup: dzieci, młodzieży, osób dorosłych oraz osób, które dopiero poznają język liturgii. Wszystkie grupy mogą korzystać z jednego celu: zrozumieć związek między czasem liturgicznym a treścią wiary. Nie muszą jednak otrzymać identycznych zadań. Prowadzący dobiera formę do możliwości uczestników, zachowując poprawność pojęć. Uczestnictwo w nabożeństwie nie jest warunkiem wykonania ćwiczenia.
+
+| Grupa | Proponowana czynność edukacyjna | Kryterium |
+|---|---|---|
+| Dzieci | Ułożyć neutralne karty nazw okresów w kolejności z §2 | Właściwa kolejność i prosty opis Paschy |
+| Młodzież | Porównać dwa kalendarze i znaleźć źródło rozbieżności | Odróżnienie roku cywilnego, liturgicznego i lokalnych zapisów |
+| Dorośli | Przeczytać właściwe fragmenty KKK i Soboru Watykańskiego II | Zrozumienie sensu obchodów, bez redukcji do przyzwyczajeń |
+| Osoby uczące się języka | Przyporządkować polskie nazwy okresów objaśnieniom | Poprawna parafraza bez wymagania znajomości łaciny |
+
+W każdej wersji należy przygotować alternatywę tekstową dla grafiki i możliwość odczytu zadania na urządzeniu mobilnym. W razie ograniczonej dostępności materiałów nie wykorzystujemy przypadkowych nagrań liturgii jako substytutu wiarygodnej informacji. Możemy odwołać się do właściwego źródła publicznego w formie linku i wyjaśnić, jaką informację należy sprawdzić. Nie publikujemy fotografii uczestników ani nie wymagamy ujawniania ich praktyk religijnych.
+
+### 10.1. Karta weryfikacyjna przed przygotowaniem lekcji
+
+1. Ustal datę cywilną i rok, którego dotyczy dokument.
+2. Ustal ryt i miejsce, dla którego opublikowano kalendarz.
+3. Odczytaj nazwę oraz rangę obchodu, jeśli dokument je określa.
+4. Sprawdź cykl niedzielny lub powszedni w odpowiednim zakresie.
+5. Oddziel informację o czytaniu od komentarza do niego.
+6. Zapisz źródło, datę dostępu oraz wszelkie ograniczenia.
+7. Dostosuj treść zadania do odbiorcy, nie wymuszając udziału w obrzędzie.
+8. W razie wątpliwości skonsultuj właściwy porządek obchodów zamiast ogłaszać własne normy.
+
+W projekcie nie tworzymy alternatywnego kalendarza kościelnego. Ocenie podlega czytanie już istniejących źródeł i tworzenie dostosowanego materiału dla kursu. Na koniec grupa wraca do czterech hotspotów H5P i do pełnej tabeli okresów w §2; następnie określa, które informacje pochodzą z uproszczonego diagramu, a które wymagają dodatkowej weryfikacji. Nie wolno przypisywać samej animacji funkcji lekcjonarza ani aktualnego kalendarza diecezjalnego.
+
 ## Źródła
 
 1. KKK 1163–1173. [When Is the Liturgy Celebrated?](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/iii_when_is_the_liturgy_celebrated.html), EN.
@@ -109,5 +164,7 @@ W zadaniu R16 uczestnik odnotowuje, jakie źródło byłoby potrzebne do ustalen
 7. Konferencja Episkopatu Polski. [Komisja ds. Kultu Bożego i Dyscypliny Sakramentów](https://liturgia.episkopat.pl/), PL.
 8. Leon XIV. [Audiencja 12.08.2026 – rok liturgiczny](https://www.vatican.va/content/leo-xiv/pl/audiences/2026/documents/20260812-udienza-generale.html), PL.
 9. Sobór Watykański II. [Sacrosanctum Concilium, nr 102–111](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html), EN.
+
+10. USCCB. [Questions about the Lectionary](https://www.usccb.org/faq/questions-about-lectionary), EN. [Kalendarz 2027, s. 6](https://www.usccb.org/resources/2027cal.pdf#page=6), EN. Publiczne odsyłacze, nie stwierdzono licencji na reprodukcję.
 
 Odsyłacze sprawdzono 26.12.2026. Materiał do recenzji; nie wykonano importu Moodle.

@@ -5820,7 +5820,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 101.3. Rok liturgiczny
 - Plik: `101_03_rok_liturgiczny.md`
-- Status: materiał praktyczny w rozbudowie (1286 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- Status: materiał praktyczny w rozbudowie (2058 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](101_03_rok_liturgiczny.md)
 - [H5P do pilotażu](h5p/101_03_rok_liturgiczny.h5p)
 
