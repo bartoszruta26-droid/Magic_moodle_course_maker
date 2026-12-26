@@ -3664,7 +3664,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.1. Sakrament namaszczenia jako sakrament uzdrowienia
 - Plik: `61_01_sakrament_namaszczenia_jako_sakrament_uzdrowienia.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (1048 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](61_01_sakrament_namaszczenia_jako_sakrament_uzdrowienia.md)
+- [Bank pytań GIFT](question-bank/61_01.gift)
 
 #### 61.2. Łaska umocnienia w chorobie
 - Plik: `61_02_laska_umocnienia_w_chorobie.md`
