@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="840" viewBox="0 0 1000 840" role="img" aria-labelledby="title desc">
+<title id="title">Modlitwa rodzinna — pięć kart odpowiedzialnego planu</title>
+<desc id="desc">Trzy okna czasowe, cztery fikcyjne osoby. Najpierw dostępność, następnie format, dobrowolny wybór, odrębna ochrona prywatności i przegląd. Brak udziału nie jest oceną wiary. Karty są statyczną alternatywą dla projektowanych odsłon H5P.</desc>
+<rect width="1000" height="840" fill="#F3F6FA"/>
+<rect x="28" y="24" width="944" height="116" rx="22" fill="#153354"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="54" y="68" font-size="31" font-weight="700" fill="#FFFFFF">Modlitwa rodzinna: od możliwości do wyboru</text>
+<text x="54" y="105" font-size="19" fill="#D9E7F5">Infografika szkoleniowa • fikcyjne dane • bez pomiaru wiary</text>
+<g fill="#FFFFFF" stroke="#CAD7E2" stroke-width="2">
+<rect x="28" y="160" width="944" height="116" rx="17"/>
+<rect x="28" y="288" width="944" height="116" rx="17"/>
+<rect x="28" y="416" width="944" height="116" rx="17"/>
+<rect x="28" y="544" width="944" height="116" rx="17"/>
+<rect x="28" y="672" width="944" height="116" rx="17"/>
+</g>
+<g fill="#156A73"><circle cx="74" cy="218" r="27"/><circle cx="74" cy="346" r="27"/><circle cx="74" cy="474" r="27"/><circle cx="74" cy="602" r="27"/><circle cx="74" cy="730" r="27"/></g>
+<g fill="#FFFFFF" font-size="24" font-weight="700" text-anchor="middle"><text x="74" y="227">1</text><text x="74" y="355">2</text><text x="74" y="483">3</text><text x="74" y="611">4</text><text x="74" y="739">5</text></g>
+<g fill="#153354" font-size="24" font-weight="700">
+<text x="124" y="197">Czy istnieje wspólne okno czasu?</text>
+<text x="124" y="325">Czy format został przygotowany i odebrany?</text>
+<text x="124" y="453">Co rzeczywiście wybrała osoba?</text>
+<text x="124" y="581">Czy informacja pozostaje prywatna?</text>
+<text x="124" y="709">Co zmieniamy w organizacji?</text>
+</g>
+<g fill="#31485E" font-size="19">
+<text x="124" y="231">A, B, C obecni w czwartek; D niedostępna.</text>
+<text x="124" y="254">Dostępność czasu nie oznacza zgody.</text>
+<text x="124" y="359">Format B przygotowany; odbiór jeszcze nieustalony.</text>
+<text x="124" y="382">Nie przypisuj rozumienia bez danych.</text>
+<text x="124" y="487">A: tak • B: nieustalone • C: nie • D: brak okazji.</text>
+<text x="124" y="510">Odmowę szanujemy; nie wymuszamy wyjaśnienia.</text>
+<text x="124" y="615">Nie wysyłamy listy przekonań ani powodów odmowy.</text>
+<text x="124" y="638">Pytamy wyłącznie o organizację, gdy osoba chce odpowiedzieć.</text>
+<text x="124" y="743">Korygujemy czas i format, nie oceniamy wiary.</text>
+<text x="124" y="766">Nowy plan to propozycja, nie automatyczna akceptacja.</text>
+</g>
+<text x="28" y="818" fill="#52667A" font-size="16">Oryginalny diagram do lekcji 17.10 • forma statyczna • bez obrzędów i danych rzeczywistych</text>
+</g>
+</svg>
