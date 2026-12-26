@@ -1,0 +1,71 @@
+::6_9_01_Tożsamość potwierdzona::Która para jest połączona przez M2? {
+=A1 i A3#Zgodnie z M2 mają ten sam obiekt O-K.
+~A1 i A2#Identyczna nazwa bez potwierdzonego odniesienia nie wystarcza.
+~A3 i A4#Nie ma mapowania tej pary.
+}
+
+::6_9_02_Brak relacji::Co znaczy brak mapowania A1–A2? {
+=Relacja nieustalona#Brakuje dowodu tożsamości i dowodu nietożsamości.
+~Obiekty na pewno różne#Nie podano takiego dowodu.
+~Obiekty na pewno identyczne#Nazwa sama nie dowodzi tożsamości.
+}
+
+::6_9_03_Liczba kart::Które zdanie o stacji A jest uzasadnione? {
+=Cztery karty i jedna potwierdzona grupa dwóch kart#Pozostałe relacje nie są ustalone.
+~Cztery różne obiekty#A1 i A3 opisują ten sam obiekt.
+~Dokładnie dwa obiekty#Brakuje rozstrzygnięcia relacji pozostałych kart.
+}
+
+::6_9_04_Zakres wypowiedzi::Dokąd trafia S4 w stacji B? {
+=Do zestawienia obiektu bez ustalonego pytania#Zachowujemy wypowiedź, nie dopisujemy jej zakresu.
+~Do Q-K#Znak minus nie wskazuje pytania.
+~Do Q-J#Nie podano zakresu Q-J.
+}
+
+::6_9_05_Zgodność::Który opis par w stacji B jest poprawny? {
+=Q-K rozbieżność, Q-J zgodność#Obie pary porównano w ich odrębnych zakresach.
+~Obie pary rozbieżne#Q-J zawiera dwa plusy.
+~Obie pary zgodne#Q-K obejmuje plus i minus.
+}
+
+::6_9_06_Bilans znaków::Dlaczego nie wyznaczamy ogólnego znaku O-12? {
+=Znaki odnoszą się do różnych lub nieustalonych pytań#Sumowanie traci zakres twierdzeń.
+~Ponieważ wszystkie źródła są identyczne#Model zawiera różnych autorów.
+~Ponieważ nie ma żadnych odpowiedzi#Odpowiedzi są, lecz zakres jest zróżnicowany.
+}
+
+::6_9_07_Wersje i kopie::Ile aktualnych niepowtórzonych rekordów jest w stacji C? {
+=Trzy#C2, C4 i C5 pozostają aktualne.
+~Pięć#C1 zastąpiony i C3 kopia.
+~Dwa#R-C jest aktualny mimo braku daty oceny.
+}
+
+::6_9_08_Dwie daty::Która para dni jest poprawna dla najpóźniejszej znanej oceny i ostatniej publikacji? {
+=D4 oraz D8#To dwa różne rodzaje zdarzeń.
+~D8 oraz D8#D8 jest publikacją, nie znaną oceną.
+~D6 oraz D7#D6 to publikacja R-C, D7 to umieszczenie kopii.
+}
+
+::6_9_09_Data nieustalona::Jak zapisać dzień oceny R-C? {
+=BD#Publikacja D6 nie dowodzi dnia oceny.
+~D6#To dzień publikacji.
+~D8#To dzień publikacji innego źródła.
+}
+
+::6_9_10_Historia::Co należy zrobić z C1 w modelowym archiwum? {
+=Zachować jako zastąpioną wersję#Historia zmian pozostaje dostępna.
+~Przedstawić jako aktualną wypowiedź#C1 została zastąpiona przez C2.
+~Usunąć wszelki ślad jej istnienia#Tracimy dowód zmiany wersji.
+}
+
+::6_9_11_Treść i przegląd::Co oznacza zgodny znak D1 i D3? {
+=Zgodną odpowiedź na Q-J bez dowodu tożsamości obiektów#Tryby przeglądu i obiekty są inaczej opisane.
+~Identyczną jakość przeglądu#Tego nie wykazano.
+~Tożsamość O-20 i O-21#Nie podano mapowania obiektów.
+}
+
+::6_9_12_Granica notatki::Który podpis jest poprawny? {
+=Porównano zakresy twierdzeń i metadane przeglądu#Nie przypisano cech klinicznych na podstawie modelowych kart.
+~O-20 jest obiektem bezpiecznym medycznie#Model nie zawiera danych medycznych.
+~O-21 jest obiektem niebezpiecznym medycznie#Brak podstawy do takiej etykiety.
+}
