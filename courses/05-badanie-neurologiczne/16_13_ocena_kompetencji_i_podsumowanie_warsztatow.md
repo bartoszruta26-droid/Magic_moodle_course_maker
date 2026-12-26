@@ -228,6 +228,23 @@ Po ćwiczeniach otwartych użyj 17 pytań kontrolnych GIFT **(plik źródłowy d
 7. **Zapobiegaj arbitralnej kwalifikacji.** Organizator chce nazwać próg szkoleniowej ankiety „egzaminem zawodowym”. **Rozwiązanie:** nie mamy dowodów walidacji, podstawy formalnej ani uprawnień, a quiz i karta mają cel dydaktyczny. Oddziel naukę, samodzielność pod nadzorem i ewentualną właściwą certyfikację.
 8. **Wybierz informację zwrotną dla projektu.** W trzech kolejnych symulacjach podpowiedź o możliwości przerwania została usłyszana w grupie D, lecz nie w grupie A. **Rozwiązanie:** sprawdź jednolite instrukcje, warunki sali i dostępne odpowiedniki. Nie odpytuj tylko uczestników A o odporność na stres. Pilotaż powtórz z udokumentowanym dostępem do sygnału.
 
+### 16.13.10.1. Audyt przydatności informacji zwrotnej
+
+Nie każda uwaga oceniającego nadaje się do sprawdzenia podczas kolejnej próby. W fikcyjnym treningu rozdziel cztery elementy: zaobserwowany ślad, kryterium, uzgodnioną korektę i nową obserwację. Jeżeli nie odnotowano momentu, w którym dana czynność miała być możliwa do wykonania, nie przypisuj braku zachowania uczestnikowi. Samo odtworzenie poprawnej odpowiedzi z pamięci po omówieniu nie stanowi niezależnego pomiaru transferu.
+
+| Karta | Zapis oceniającego | Zadanie audytora |
+|---|---|---|
+| A | „Nie uważał” | Poproś o opis zachowania i okoliczności; nie akceptuj przypisywania intencji. |
+| B | Dwa obserwowane kroki, trzeci niedostępny z powodu przerwy technicznej | Zapisz dwa ślady i brak możliwości obserwacji; nie dopisuj trzeciego wyniku. |
+| C | Uczestnik powtórzył dosłownie wzór odpowiedzi po omówieniu | Przygotuj odmienny, porównywalny przypadek i osobną próbę. |
+| D | Oceniający A i B różnią się co do znaczenia tego samego zapisu | Odpowiedzialny za kalibrację prosi o kryterium i niezależnie odtwarza ślad; nie wymusza zgodności. |
+
+Przyjmijmy, że z 12 kart 9 zawiera ślad, ale tylko 6 z tych 9 ma także opis kryterium. Kompletność śladu wynosi 9/12 = 75%, a jednoczesna kompletność śladu i kryterium 6/12 = 50%. Odsetek 6/9 ≈ 66,7% dotyczy już podzbioru kart z zapisanym śladem. Nie wolno zastąpić nim wyniku dla wszystkich kart. Zidentyfikuj trzy karty bez śladu i trzy ze śladem bez kryterium. To dwie odmienne potrzeby organizacyjne. Nie jest to miara klinicznych kompetencji uczestników.
+
+**Ćwiczenie H5P:** [Ślad oceny i korekta](h5p/16_13_slad_oceny.h5p). Kliknij cztery pola infografiki, następnie przejdź przez etapy i rozwiąż trzy zadania z wyjaśnieniami. Alternatywa tekstowa: najpierw ustal, co rzeczywiście zaobserwowano, następnie porównaj to z jawnym kryterium, zaplanuj korektę, wreszcie sprawdź zachowanie w nowej próbie. Krótka autorska animacja przedstawia te cztery kroki; treść dostępna również bez animacji. Pakiet zawiera wyłącznie fikcyjne dane, nie jest egzaminem. Struktura pliku do sprawdzenia przed pilotażem; rzeczywiste działanie w Moodle wymaga odrębnej walidacji.
+
+[TeamSTEPPS: formative feedback](https://www.ahrq.gov/teamstepps-program/curriculum/mutual/tools/feedback.html) (EN, AHRQ, publiczny odsyłacz, brak potwierdzonej licencji do ponownego hostowania) pomocniczo wyjaśnia znaczenie informacji zwrotnej odnoszącej się do działania i przekazanej w użyteczny sposób. Przeczytaj opis, a następnie popraw kartę A, nie przypisując zdającemu cech osobowości.
+
 ## 16.13.11. Wdrożenie i przegląd po ćwiczeniach
 
 Ostatnia decyzja prowadzącego nie brzmi „wszyscy kompetentni”, lecz „mamy porównywalną obserwację tego i tego zadania, wiemy, co powtórzyć i czego nie oceniono”. Każdą stację techniczną należy przejść od wejścia przez podanie kart oraz przerwanie aż do zapisania wyniku i przekazania komentarza. Przed uczestnikami przeprowadź ćwiczenie generalne z osobami niepiszącymi scenariusza. Niech podejmą przewidziany wariant i sprawdzą, czy pole „nieobserwowalne” da się wybrać bez złamania formularza. Wersja papierowa i komputerowa powinny mieć te same dane jawne, a prowadzący powinni umieć wyjaśnić różnice w sposobie podania lub zarejestrowania czynności. To projekt stanowiska, nie test odporności na przypadkowy brak informacji.
