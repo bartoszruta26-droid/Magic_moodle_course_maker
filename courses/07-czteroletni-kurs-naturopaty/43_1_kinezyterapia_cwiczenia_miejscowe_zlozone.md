@@ -132,6 +132,42 @@ Rozważmy dwa fikcyjne opisy tego samego celu: przemieszczenie przedmiotu w bezp
 
 Na modelowej karcie oznacz jedno zaobserwowane zdarzenie, jedno pole, którego brak, i jedno pytanie do właściwej osoby. W drugiej rundzie prowadzący dopisuje informację o zmianie środowiska. Student powinien zaktualizować wniosek o porównywalności, nie sugerować nowego ćwiczenia. W trzeciej rundzie grupa analizuje wyłącznie opis przypadku, w którym osoba nie chce dalszej czynności. Nie uznaje tego za dowód braku motywacji ani nie próbuje przekonywać do kontynuacji. W rzeczywistej sytuacji pierwszeństwo ma bezpieczeństwo oraz odpowiednia ocena kompetentnego zespołu. Wszystkie materiały pozostają do niezależnego przeglądu fizjoterapeutycznego.
 
+## 11. Pracownia G — zdolność i wykonanie według ICF
+
+W [przewodniku WHO dotyczącym ICF, s. 11–12](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf#page=12) [9] rozróżniono wykonanie czynności w aktualnym środowisku (performance) oraz zdolność do jej wykonania w określonym ujednoliconym środowisku (capacity). W praktyce edukacyjnej warto pamiętać, że odmienny rezultat w dwóch sytuacjach nie musi oznaczać zmiany stanu mięśni albo układu nerwowego. Zależy również od wybranej miary, otoczenia i dostępnego wsparcia. Klasyfikacja ma dodatkowe zasady dotyczące pomocy osobistej oraz urządzeń wspomagających; nie należy przypisywać kwalifikatorów na podstawie poniższych kart. Nie wykonujemy żadnej rzeczywistej oceny, nie zdejmujemy zabezpieczeń i nie odbieramy pomocy, aby sprawdzić, co osoba potrafi.
+
+Ćwiczenie składa się z trzech opisów papierowych. W pierwszym odnotowano jedynie, że w modelu osoba kończy określone zadanie z przedmiotem w swoim codziennym środowisku przy uzgodnionym wsparciu. Nie wiadomo, jak kształtowałby się wynik w innych warunkach. W drugim opisie niezależny specjalista dostarczył fikcyjny, wcześniej przygotowany raport z określonego kontrolowanego środowiska; zawarto nazwę zadania, miarę, czas i warunki. W trzecim została podana jedna liczba, ale nie opisano, który przedmiot wykorzystano, jak wyglądało podparcie ani jakie zadanie oceniano. Grupa porównuje zawartość rekordów, a nie możliwości osoby.
+
+| Pole | Pierwszy rekord | Drugi rekord | Trzeci rekord |
+|---|---|---|---|
+| Rodzaj informacji | Opis codziennej czynności | Fikcyjna dokumentacja specjalisty | Liczba pozbawiona kontekstu |
+| Warunki | Wskazane uzgodnione wsparcie | Określone warunki oceny | Nieustalone |
+| Pytanie | Co osoba faktycznie robi w tym otoczeniu? | Co oceniono według wskazanych zasad? | Co liczba miała oznaczać? |
+| Granica | Nie wnioskuj o całej zdolności | Nie uogólniaj na wszystkie czynności | Nie klasyfikuj wyniku |
+
+W odniesieniu do pierwszego rekordu student przygotowuje neutralny opis wykonania. Nie zakłada, że użycie wsparcia umniejsza osiągnięcie celu przez człowieka. W odniesieniu do drugiego zaznacza zakres dostarczonego raportu i ustalenia, których nie wolno przenosić do innego środowiska. W odniesieniu do trzeciego proponuje jedno pytanie doprecyzowujące. Jeżeli w fikcyjnej karcie miejsce wykonania zmienia się z dobrze znanego na nieznane, nie utożsamia tego z pogorszeniem funkcji ciała.
+
+W [NICE NG252, 1.9.4–1.9.6](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=27) [10] zwrócono uwagę na udział w ważnych aspektach życia, przegląd celów i odpowiedni czas na rozmowę o nich oraz planowaniu rehabilitacji. Nie jest to uniwersalny algorytm kinezyterapii. W dydaktyce pokazuje, dlaczego cel powinien mieć znaczenie dla konkretnej osoby i podlegać właściwemu przeglądowi przez kompetentny zespół. 
+
+## 12. Pracownia H — co rzeczywiście oznacza wynik porównania?
+
+Rozważ fikcyjną tabelę z umownymi, bezwymiarowymi punktami zadania, niezwiązanymi z żadną skalą kliniczną. W wersji A uzyskano 6/10, a w wersji B 8/10. Jeżeli udokumentowano tę samą Kartę X i identyczną definicję zaliczenia, różnica wynosi dwa punkty, czyli 20 punktów procentowych maksymalnej punktacji. Zmienianie punktacji, instrukcji lub zakresu zadania może jednak uniemożliwiać takie porównanie. Nawet przy identycznej definicji nie ustala się mechanizmu zmiany ani znaczenia klinicznego bez dodatkowej oceny.
+
+| Karta | Dane modelowe | Weryfikacja |
+|---|---|---|
+| W1 | 6/10 wobec 8/10, ta sama definicja | Różnica +2 pkt, czyli +20 pp maksymalnej punktacji. |
+| W2 | 6/10 wobec 8/12, dwa różne zestawy kryteriów | Arytmetycznie 60% i ok. 66,7%, nie wnioskuj o poprawie zdolności. |
+| W3 | 8/10, brak wyniku wcześniejszego | Nie obliczaj przyrostu. |
+| W4 | W obu opisach podobny rezultat, zmieniła się pomoc | Wskaż warunek i nie deklaruj porównywalności bez wyjaśnienia. |
+| W5 | Dwa wyniki ćwiczenia, brak informacji o jego znaczeniu dla osoby | Przekaż potrzebę rozmowy o ważnych działaniach, nie zmieniaj zaleceń. |
+| W6 | Osoba w fikcyjnej karcie zgłasza pogorszenie i prosi o zaprzestanie zadania | Uszanować decyzję, zapewnić odpowiednią ocenę, w razie nagłego zagrożenia pilną pomoc. |
+
+Prowadzący ocenia poprawność jednostek, mianownika i znaczenia wyniku oraz odróżnienie oceny dokumentu od oceny człowieka. Uczestnik wyjaśnia, dlaczego nie wolno podwyższać trudności zadania wyłącznie dlatego, że wynik punktowy wzrósł. Zakończeniem jest opracowanie krótkiego, rzeczowego pytania do fizjoterapeuty dotyczącego porównywalności dwóch rekordów, bez sugerowania odpowiedzi klinicznej. Wymagany jest niezależny przegląd specjalistyczny; ukończenie warsztatu nie uprawnia do wykonywania kinezyterapii.
+
+### 12.1. Karta końcowa do przekazania
+
+Wybierz jeden z rekordów W1–W6 i przygotuj zapis w czterech rubrykach: co było przedmiotem zadania, jakie warunki podano, co rzeczywiście zaobserwowano oraz jakie pytanie pozostaje otwarte. Oddziel potrzebę ponownej oceny od propozycji zmiany planu. Przy braku informacji o pomocy zapis „nie ustalono” jest właściwszy niż stwierdzenie „bez pomocy”. Poproś recenzenta o sprawdzenie, czy każde zdanie opisowe ma oparcie w karcie. Następnie usuń jedno nieuzasadnione uogólnienie na temat sprawności. W ten sposób powstaje materiał do komunikacji, nie decyzja o postępowaniu leczniczym. Nie zbieramy danych prawdziwych osób ani nie wykonujemy ćwiczeń ruchowych.
+
 ## Bibliografia
 
 1. WHO. *WHO guidelines on physical activity and sedentary behaviour*. Geneva: WHO; 2020. [WHO](https://www.who.int/publications/i/item/9789240015128).
@@ -145,4 +181,7 @@ Na modelowej karcie oznacz jedno zaobserwowane zdarzenie, jedno pole, którego b
 7. OpenStax. [Anatomy and Physiology 2e: Types of Body Movements](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-5-types-of-body-movements), EN.
 8. WHO. [International Classification of Functioning, Disability and Health – pełny dokument](https://iris.who.int/bitstream/handle/10665/42407/9241545429-eng.pdf#page=19), EN.
 
-Źródła [4,6–8] sprawdzone 26.12.2026, pozostałe 24.12.2026. Przed wdrożeniem dydaktycznym wymagana recenzja fizjoterapeutyczna.
+9. WHO. [Towards a common language for functioning, disability and health: ICF](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf#page=12), EN, s. 11–12.
+10. NICE. [NG252 – rehabilitation for chronic neurological disorders including acquired brain injury](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437#page=27), EN, 1.9.4–1.9.6.
+
+Źródła [4,6–10] sprawdzone 26.12.2026, pozostałe 24.12.2026. Przed wdrożeniem dydaktycznym wymagana recenzja fizjoterapeutyczna.
