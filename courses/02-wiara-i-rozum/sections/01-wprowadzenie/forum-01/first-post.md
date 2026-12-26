@@ -98,6 +98,27 @@ W wątku A korzystamy z [*De doctrina christiana*, II, 40](https://www.newadvent
 Na zakończenie próby student redaguje krótką odpowiedź na wybraną kartę, a recenzent wskazuje jeden konkretny fragment wymagający doprecyzowania. Odpowiedź może wyrażać niezgodę. Warunkiem jest przedstawienie racji i zaznaczenie granic, nie deklaracja przynależności do określonej tradycji.
 
 
+## 8. Pracownia moderatora — dialog bez wymuszania zgody
+
+W [Dignitatis humanae, nr 3](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) [6] katolicka deklaracja wolności religijnej odnosi się do swobodnego poszukiwania prawdy poprzez nauczanie, komunikację i dialog. Nie oznacza to tezy, że wszystkie twierdzenia są równie prawdziwe. [Fides et ratio, nr 33](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [3] pokazuje także znaczenie zaufania w poznaniu i spotkaniu z drugim człowiekiem. W [Nostra aetate, nr 2](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html) [7] dialog międzyreligijny powiązano z roztropnością, miłością i świadectwem własnej tradycji. Nie wymagamy w forum od osoby przyjęcia tych tekstów jako osobistego wyznania. Omawiamy ich znaczenie i wynikające z nich pytania o odpowiedzialną rozmowę.
+
+### 8.1. Trzy różne poziomy oceny
+
+Fikcyjna notatka recenzenta zawiera trzy zdania: „Rozmówca podał wiarygodny odsyłacz do tekstu. Nie podzielam jego interpretacji. Współpraca przy projekcie jest możliwa”. Nie ma sprzeczności między tymi zdaniami. Ocena wiarygodności określonej informacji różni się od oceny argumentu i gotowości do podjęcia działań z osobą. W pierwszej rundzie student zaznacza te trzy poziomy różnymi umownymi etykietami. Następnie odróżnia odmowę uznania przesłanki od odmowy szacunku człowiekowi. Gdy nie znamy podstaw jego stanowiska, prosimy o ich podanie, zamiast przypisywać pogląd na podstawie przynależności wyznaniowej lub jej braku.
+
+| Karta | Modelowy problem | Kierunek korekty moderatora |
+|---|---|---|
+| A7 | Trafne przywołanie źródła uznano za dowód całego rozumowania | Sprawdź odrębnie treść źródła, przesłanki i przejście. |
+| A8 | Brak zgody z interpretacją oznaczono jako brak szacunku | Oceń sposób wyrażenia argumentu, nie sam brak zgody. |
+| A9 | Z uznania wspólnego dobra wyprowadzono zgodę na wszystkie przekonania | Zachowaj dokładny przedmiot porozumienia. |
+| A10 | Moderator odmawia punktów, bo uczestnik nie ujawnia swojej wiary | Przywrócić kryteria merytoryczne, bez wymogu deklaracji. |
+| A11 | Po poprawie źródła autor zachował dawny wniosek bez wyjaśnienia | Poprosić o ponowne uzasadnienie w świetle korekty. |
+| A12 | Jeden rozmówca przedstawia grupę innych ludzi przez stereotyp | Poprosić o właściwy przedmiot twierdzenia i weryfikowalne źródło; nie poniżać osób. |
+
+### 8.2. Karta uzgodnionego zakresu
+
+Na końcu dyskusji w modelu obie strony zgodziły się na dwa z trzech twierdzeń. Nie należy informować, że przekonano dwie trzecie uczestników. Licznik dotyczy twierdzeń, nie osób. Wpisz dwa uzgodnione twierdzenia, jedno pytanie otwarte i plan, jakie źródło warto sprawdzić. W razie korekty argumentu nie zmieniaj pytania na ocenę osoby. Użyj mapy H5P z §7 oraz tekstowej alternatywy, a potem przygotuj własny post zgodnie z §3. Dodatkowa pracownia nie zmienia liczby wypowiedzi, kryteriów ani wagi forum. Jeśli rzeczywisty uczestnik potrzebuje wsparcia lub zgłasza zagrożenie, stosujemy właściwe procedury, nie prowadzimy sporów o jego osobiste doświadczenie.
+
 ## Źródła
 
 1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
@@ -105,5 +126,8 @@ Na zakończenie próby student redaguje krótką odpowiedź na wybraną kartę, 
 3. Jan Paweł II. Fides et ratio. 1998, 38–43. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 4. Benedykt XVI. Meeting with the representatives of science, University of Regensburg. 12.09.2006. https://www.vatican.va/content/benedict-xvi/en/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html
 5. Benedykt XVI. General Audience. 20.09.2006. https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html
+
+6. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 3, EN.
+7. Sobór Watykański II. [Nostra aetate](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651028_nostra-aetate_en.html), nr 2, EN. Nowe źródła odczytano 26.12.2026; bez reprodukcji.
 
 Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
