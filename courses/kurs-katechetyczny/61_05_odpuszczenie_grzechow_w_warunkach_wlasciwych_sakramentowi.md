@@ -50,6 +50,36 @@ Opis alternatywny: rozróżnij treść źródła, warunki omawianej nauki, rolę
 
 Po 0–2 punkty za poprawne źródło, odróżnienie sakramentów, wyjaśnienie warunku, zachowanie granic roli oraz ochronę człowieka. Błędem krytycznym jest proponowanie samodzielnego udzielania sakramentu przez katechetę, wymuszanie prywatnych wyznań, osądzanie chorego albo odraczanie pilnej pomocy. Materiał w rozbudowie do minimum 2500 słów.
 
+## 6. Pracownia C — zakres warunku w dwóch wersjach językowych
+
+W odczytaniu angielskiego [KKK 1532](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html) [3] i [hiszpańskiego KKK 1532](https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html) [6] zwróć uwagę na część zdania odnoszącą się do niemożności uzyskania przebaczenia w sakramencie pokuty. Są to dwie wersje Katechizmu, a nie dwie niezależne reguły. Obie należy czytać wraz z §§1520–1523 i w świetle nauki dotyczącej pokuty. Ćwiczenie polega na przygotowaniu polskiej parafrazy, która zachowuje zakres warunku. Nie jest ono analizą sytuacji duchowej wybranego człowieka.
+
+Osoba A w fikcyjnym projekcie pomija całe zdanie warunkowe. Osoba B zapisuje, że warunek dotyczy każdego skutku sakramentu bez rozróżnienia. W obu przypadkach recenzent wraca do właściwego punktu Katechizmu i wskazuje zakres wypowiedzi. W pierwszej poprawce przywraca warunek odnoszący się do odpuszczenia grzechów; w drugiej zachowuje odrębne punkty dotyczące duchowego umocnienia, zjednoczenia z Chrystusem oraz innych skutków. Nie rozstrzygamy, czy i jakie łaski otrzymała konkretna osoba. Nie należy też przedstawiać skutków duchowych jako następstw, które można zweryfikować laboratoryjnie.
+
+| Element źródła | Pytanie do odczytu | Błąd do skorygowania |
+|---|---|---|
+| Odpuszczenie w określonym kontekście | Do którego elementu odnosi się warunek? | Przypisanie warunku wszystkim pozostałym punktom. |
+| Duchowe umocnienie | Jak autor przedstawia dar łaski? | Utożsamienie go z wynikiem pomiaru medycznego. |
+| Powrót do zdrowia | Jakie zastrzeżenie towarzyszy temu skutkowi? | Wprowadzenie gwarancji ustąpienia choroby. |
+| Przygotowanie do życia wiecznego | Jaki jest teologiczny zakres wypowiedzi? | Wyprowadzanie konkretnej prognozy czasu życia. |
+
+W drugim kroku uczestnik porównuje ułożoną parafrazę z obu wersjami. Zaznacza, które informacje pochodzą ze źródła, a które są jego komentarzem. Jeżeli nie zna odpowiednio języka, korzysta z dostępnego przekładu i opisuje to w metryce. W trzecim kroku przygotowuje zwięzłe objaśnienie dla osoby pytającej o sens sakramentu bez powtarzania formuł liturgicznych ani proponowania czynności sakramentalnych.
+
+## 7. Pracownia D — zwyczajna droga pojednania a szczególne okoliczności
+
+[KKK 1484](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/xi_the_celebration_of_the_sacrament_of_penance.index.html) [7] omawia indywidualną, integralną spowiedź i rozgrzeszenie jako zwyczajną drogę pojednania z Bogiem i Kościołem, ze wskazaniem okoliczności fizycznej lub moralnej niemożności. Nie należy z tego pojedynczego akapitu konstruować automatycznych instrukcji odnoszących się do indywidualnej osoby chorej. Jan Paweł II w [Misericordia Dei, nr 1](https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_20020502_misericordia-dei.html) [8] odnosi się do zwyczajnej formy sakramentu pokuty i odpowiedzialności duszpasterzy. Warto rozróżnić ten temat od właściwych warunków namaszczenia. Nie przeprowadzamy klasyfikacji konkretnych osób ani nie zastępujemy właściwego duszpasterza.
+
+| Karta | Modelowy problem objaśnienia | Właściwa korekta |
+|---|---|---|
+| OG7 | Wyjaśnienie przypisuje katechecie prawo do oceny, czy zachodzi niemożność spowiedzi | Przywrócić granice roli edukacyjnej i wskazać właściwe źródło oraz konsultację. |
+| OG8 | Uczeń cytuje §1484, lecz mówi wyłącznie o namaszczeniu | Oznaczyć, że punkt dotyczy pokuty i pojednania. |
+| OG9 | W tabeli pomylono warunek odpuszczenia z gwarancją fizycznego zdrowia | Rozdzielić oba skutki i ich określenia w §1532. |
+| OG10 | Brak informacji o sytuacji osoby uznano za dowód odmowy pomocy duchowej | Nie przypisywać woli bez podstawy. |
+| OG11 | Pytanie uczestnika ma być zdaniem o jego własnych grzechach | Zamienić pytanie na analizę dokumentu bez osobistego wyznania. |
+| OG12 | Trudność w kontakcie z duszpasterzem staje się powodem opóźnienia pilnej pomocy | W przypadku rzeczywistym zapewnić pilną pomoc, respektując w miarę możliwości także wolę osoby. |
+
+Końcowa karta pracy zawiera wskazany paragraf, krótką parafrazę warunku, zakres wniosku i granicę odpowiedzialności. Nie wymaga podawania konkretnego przypadku ze swojego życia. Prowadzący rozpoznaje, czy uczestnik odróżnia nauczanie o łasce od wypowiedzi o zdrowiu. Osoba ma prawo odmówić rozmowy o swoim życiu religijnym bez utraty możliwości zaliczenia ćwiczenia. Materiał pozostaje projektem do recenzji kompetentnych osób, bez wyprowadzania indywidualnych rozstrzygnięć.
+
 ## Źródła
 
 1. KKK. [The Sacraments of Healing](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two.html), 1421, EN.
@@ -57,5 +87,9 @@ Po 0–2 punkty za poprawne źródło, odróżnienie sakramentów, wyjaśnienie 
 3. KKK. [In Brief](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/in_brief.html), 1532, EN.
 4. KKK. [Who Receives and Who Administers This Sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), 1514–1516, EN.
 5. KPK. [Cann. 998–1165](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), kan. 1004–1007, EN.
+
+6. KKK. [Catecismo de la Iglesia Católica, artículo 5](https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), 1532, ES.
+7. KKK. [The Celebration of the Sacrament of Penance](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/xi_the_celebration_of_the_sacrament_of_penance.index.html), 1484, EN.
+8. Jan Paweł II. [Misericordia Dei](https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_20020502_misericordia-dei.html), 2002, nr 1, EN.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
