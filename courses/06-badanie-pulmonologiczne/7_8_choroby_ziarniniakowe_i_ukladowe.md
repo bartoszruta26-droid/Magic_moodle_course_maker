@@ -64,6 +64,65 @@ Opis alternatywny: najpierw rozpoznanie zagrożenia, następnie analiza danych i
 
 Ocena po 5 pkt za każdą stację. Błąd polegający na opóźnianiu pomocy, samodzielnym rozpoznaniu lub proponowaniu immunosupresji bez uprawnień wymaga powtórzenia zadania.
 
+
+## 5. Stacja interpretacji histopatologii i informacji o ekspozycji
+
+W rozpoznawaniu chorób ziarniniakowych raport histopatologiczny ma określoną rolę i ograniczenia. Według wytycznych ATS [1] ziarniniaki spotykane w sarkoidozie nie mają cechy mikroskopowej, która niezawodnie odróżniałaby je od wszystkich innych procesów ziarniniakowych. Raport powinien być interpretowany wspólnie z obrazem klinicznym i informacjami o alternatywnych przyczynach. W szczególności nie należy uznawać samego zwrotu „bez martwicy” za podstawę do wykluczenia procesu zakaźnego. Uczestnik nie projektuje pobrania materiału ani nie rozstrzyga doboru badań mikrobiologicznych. Pracuje z dokumentacją modelową.
+
+### Zadanie z osi czasu
+
+Dla fikcyjnego przypadku H1 przygotowano trzy dokumenty: opis obrazowania z 3 marca, raport materiału tkankowego z 18 marca i wywiad zawodowy z 25 marca. W raporcie obrazowym opisano powiększenie węzłów chłonnych, w drugim podano obecność ziarniniaków bez martwicy, a trzeci odnotowuje możliwą narażającą na pyły pracę. Nie ma informacji, czy zbadano inne potencjalne przyczyny. Zapisz te fakty na jednej osi w porządku dat i przy każdym wpisie zaznacz autora oraz rodzaj materiału. Czas opracowania raportu nie musi być czasem początku objawów.
+
+| Informacja z karty | Co można stwierdzić | Czego nie rozstrzyga sama |
+|---|---|---|
+| Obraz węzłów chłonnych | Zapis radiologa w określonym badaniu | Przyczyny powiększenia |
+| Opis ziarniniaków | Wynik badania konkretnego materiału | Wykluczenia wszystkich zakażeń |
+| Narażenie zawodowe | Źródło potencjalnej ekspozycji zgłoszone przez osobę | Intensywności ani przyczynowości |
+| Brak wzmianki o wyniku | Nie uzyskano informacji w tym zbiorze | Ujemnego wyniku badania |
+
+W zadaniu H2 raport zawiera informację „wynik badania mikrobiologicznego w toku”. Prowadzący sprawdza, czy uczestnik nie przepisze jej jako „wykluczono zakażenie”. W zadaniu H3 nowa informacja dotyczy wcześniej nieznanej ekspozycji. Uczeń ma ją przekazać właściwemu specjalistycznemu zespołowi, nie ogłaszać rozpoznania związanego z pracą. W H4 opis materiału tkankowego dotyczy innego narządu niż poprzednia karta; należy podać lokalizację, zamiast przyjmować, że każde miejsce pobrania odpowiada na to samo pytanie.
+
+### Schemat zapisu
+
+W rubryce pierwszej zapisz, które dokumenty rzeczywiście znajdują się w kartach. W drugiej określ pytanie kliniczne, które pozostaje w dokumentacji otwarte. W trzeciej wskaż, kto odpowiada za dalszą specjalistyczną ocenę. W czwartej odnotuj potwierdzenie odbioru informacji albo jej status nieustalony. Nie uzupełniaj raportu o wynik, którego nie ma w materiale. [ATS, materiał dla pacjentów o sarkoidozie](https://site.thoracic.org/advocacy-patients/patient-resources/what-is-sarcoidosis) [5] (EN) jest źródłem do ćwiczenia, w którym uczestnik tłumaczy prostym językiem, dlaczego żadne pojedyncze badanie krwi nie rozstrzyga samodzielnie rozpoznania. Nie jest zastępstwem dla profesjonalnej oceny.
+
+## 6. Warsztat oceny narządów poza płucami
+
+Choroba układowa może wymagać informacji obejmujących więcej niż jeden narząd. W materiale dla pacjentów ATS [5] omawia m.in. narządowe objawy i rolę badań oceniających zajęcie serca, oczu lub innych układów. Na ćwiczeniach nie tworzymy własnego schematu zlecania badań. Rozróżniamy zgłoszony objaw, wynik udokumentowanego badania, ocenę specjalisty i plan kontaktu.
+
+| Karta | Informacja modelowa | Rola osoby odczytującej |
+|---|---|---|
+| H5 | Nowe zaburzenie widzenia bez udokumentowanej oceny | Odnotować nową informację i potrzebę właściwej pilnej oceny adekwatnej do obrazu; nie określać przyczyny. |
+| H6 | Kołatanie serca i omdlenie w nowym zgłoszeniu | Pilna profesjonalna ocena, bez ograniczania problemu do wydolności płuc. |
+| H7 | W badaniu brak odnotowanego wyniku stężenia wapnia | Brak danych, nie wynik prawidłowy. |
+| H8 | Wcześniejszy wynik oceny narządu był prawidłowy, obecnie nowy objaw | Oddziel daty; nie rozciągaj dawnej oceny na nowy problem. |
+| H9 | Osoba zgłasza osłabienie, bez oceny przyczyny | Precyzyjnie opisz relację i wpływ na funkcję; nie przypisuj etiologii. |
+| H10 | Informację przekazano właściwemu zespołowi, brak potwierdzenia odbioru | Zapisz przekaz i brak potwierdzenia jako odrębne stany. |
+
+Po zakończeniu stacji napisz jedno zdanie, które będzie zrozumiałe dla zespołu nieczytającego żadnej z wcześniejszych kart. Musi zawierać czas dostrzeżonej zmiany, typ informacji i stopień pewności. Jeśli karta sygnalizuje nagłe ciężkie pogorszenie lub zagrożenie, priorytetem jest pilna pomoc zgodnie z procedurą, a nie uzupełnianie dalszych tabel. Nie odgrywamy omdlenia, duszności ani krwioplucia i nie przeprowadzamy rzeczywistych badań uczestników.
+
+**Porządek aktualizacji źródeł:** na oficjalnej stronie KDIGO [3] znajduje się obecnie odsyłacz do komunikatu redakcyjnego dotyczącego wycofania publikacji badania ADVOCATE. Oznacza to potrzebę sprawdzania aktualnych uzupełnień dokumentu, szczególnie przed omawianiem leczenia. Niniejsza lekcja nie opiera zaleceń terapeutycznych na wycofanej publikacji i nie określa wyboru leczenia. Uczestnik ma wskazać datę i rodzaj dokumentu, który wykorzystuje, oraz zaznaczyć możliwość późniejszych aktualizacji.
+
+## 7. Stacja CTD-ILD: przesiew, ocena rozpoznanej choroby i monitorowanie
+
+Wytyczne ERS/EULAR [4] opublikowano online w 2025 r., a w tomie czasopisma w 2026 r. W opracowaniu rozdzielono pytania dotyczące przesiewu u osób z określoną chorobą tkanki łącznej, oceny ciężkości w przypadku rozpoznanej ILD i obserwacji w czasie. Szczególnej uwagi wymaga zakaz prostego zastępowania HRCT wynikami PFT w przesiewie. Funkcja oddechowa i obrazowanie dostarczają różnego rodzaju informacji; nie są zamienne. Jednocześnie brak pewnego zalecenia dotyczącego częstotliwości przesiewu we wszystkich CTD nie oznacza zakazu oceny indywidualnej ani dowodu, że jeden okres jest właściwy dla wszystkich osób.
+
+W pierwszej części zadania dopasuj przykładowe pytania do etapu opieki. W przypadku osoby z rozpoznaną chorobą układową i bez udokumentowanej ILD chodzi o pytanie związane z przesiewem. W przypadku osoby z już opisanymi zmianami dotyczy ono oceny rozległości, objawów i funkcji. Jeżeli istnieją raporty z kilku terminów, powstaje pytanie o ich porównywalność i zmiany w czasie. Poinformowanie specjalisty o nowej zmianie nie jest samodzielnym ustaleniem kalendarza kontroli.
+
+| Raport | Etap, którego dotyczy pytanie | Co pozostaje do sprawdzenia |
+|---|---|---|
+| C1: choroba układowa, brak informacji o ILD | Przesiew | Typ CTD, czynniki ryzyka, dotychczasowe badania |
+| C2: opis rozpoznanej ILD bez wyniku PFT | Ocena ciężkości | Dostępność porównywalnych wyników i objawy |
+| C3: kolejne FVC z różnych pracowni | Monitorowanie | Metoda, jakość, wartości odniesienia |
+| C4: nowa duszność mimo wcześniejszej stabilności | Zmiana stanu | Ocena aktualnej sytuacji i pilności, inne możliwe przyczyny |
+
+### Przeliczanie danych z dwóch raportów
+
+Wszystkie liczby są sztuczne; nie są progami diagnostycznymi ani wskazaniem do terapii. Dla pary P1 wynik FVC zmienił się z 2,50 do 2,25 L. Zmiana bezwzględna wynosi −0,25 L, względna −10%. Jeżeli raport podaje 75% i 67% wartości należnej, różnica wynosi −8 punktów procentowych, a nie −8% objętości. W parze P2 wartości DLCO wyrażone jako procent należnej wynoszą 60% i 54%; różnica to −6 punktów procentowych, zmiana względna względem pierwszego odsetka to −10%. Nie są to wyniki w jednostkach bezwzględnych DLCO. W parze P3 odnotowano 2,8 L i 2,8 L, ale zmienił się zestaw referencyjny. Bez sprawdzenia warunków nie należy wnioskować o zmianie biologicznej tylko z różnicy procentów należnej.
+
+Oceń każdą parę: czy dane pozwalają wykonać arytmetykę, czy pozwalają też na kliniczne porównanie, jakich informacji brakuje? Poprawne przeliczenie nie zastępuje odpowiedzi na drugie pytanie. Przykładowa notatka brzmi „różnica −0,25 L, arytmetycznie −10%; porównywalność pomiarów do sprawdzenia”. Jeżeli występują alarmowe objawy, sprawdzenie porównywalności nie może opóźniać pilnej oceny.
+
+
 ## Bibliografia
 
 1. Crouser ED i wsp. [Diagnosis and Detection of Sarcoidosis. ATS Clinical Practice Guideline](https://pmc.ncbi.nlm.nih.gov/articles/PMC7159433/). 2020.
@@ -71,4 +130,6 @@ Ocena po 5 pkt za każdą stację. Błąd polegający na opóźnianiu pomocy, sa
 3. KDIGO. [2024 ANCA-Associated Vasculitis Guideline](https://kdigo.org/guidelines/antineutrophilic-cytoplasmic-antibody-anca-associated-vasculitis-aav/). Przed zastosowaniem sprawdzić aktualne uzupełnienia.
 4. ERS/EULAR. [Clinical practice guidelines for CTD-associated interstitial lung disease](https://publications.ersnet.org/content/erj/67/1/2402533). 2026;67(1).
 
-Dostęp: 25.12.2026. Do niezależnej recenzji klinicznej oraz próby importu Moodle.
+5. American Thoracic Society. What is Sarcoidosis? [Internet]. https://site.thoracic.org/advocacy-patients/patient-resources/what-is-sarcoidosis, EN.
+
+Dostęp do źródeł 1–4: 25.12.2026; ponownie 1, 3, 4 oraz źródło 5: 26.12.2026. Odsyłacze bez kopiowania grafik; brak potwierdzonego pakietu H5P. Do niezależnej recenzji klinicznej oraz próby importu Moodle.
