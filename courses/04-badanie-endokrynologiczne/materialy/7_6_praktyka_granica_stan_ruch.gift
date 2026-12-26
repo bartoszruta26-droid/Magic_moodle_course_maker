@@ -1,0 +1,71 @@
+::ENDO_FORM_7_06_BILANS_01::Co oznacza stan pudełka {
+=Liczbę znaczników w danej chwili#Stan ma określoną chwilę
+~Sumę wszystkich ruchów#Ruchy są zdarzeniami
+~Liczbę kopii opisów#Kopie nie są obiektami
+}
+
+::ENDO_FORM_7_06_BILANS_02::Ruch A do B dla granicy A i B razem {
+=Jest wewnętrzny#Obie strony mieszczą się w granicy
+~Zawsze jest wejściem#Nie przekracza obrysu
+~Zawsze jest wyjściem#Nie przekracza obrysu
+}
+
+::ENDO_FORM_7_06_BILANS_03::Jaki jest końcowy stan A w pracowni 1 {
+=11#Dziewięć plus pięć minus cztery plus jeden
+~19#To stan obu pudełek
+~8#To końcowy stan B
+}
+
+::ENDO_FORM_7_06_BILANS_04::Jaka jest zmiana sumy w pracowni 1 {
+=Plus cztery#Siedem wejść minus trzy wyjścia
+~Plus piętnaście#Piętnaście to liczba zdarzeń
+~Plus pięć#Pięć to ruchy wewnętrzne
+}
+
+::ENDO_FORM_7_06_BILANS_05::Jakie hipotezy dają wzrost o trzy {
+=H1 H2 H3#Wszystkie trzy mają różnicę trzy
+~Tylko H4#H4 ma różnicę dwa
+~Tylko H1#Możliwe są inne pary
+}
+
+::ENDO_FORM_7_06_BILANS_06::Która hipoteza ma dodatkowo dziewięć zdarzeń {
+=H2#Sześć plus trzy
+~H1#H1 ma trzy zdarzenia
+~H3#H3 ma piętnaście zdarzeń
+}
+
+::ENDO_FORM_7_06_BILANS_07::Jaka jest końcowa suma typu X w pracowni 3 {
+=9#Osiem początkowych plus jeden zewnętrzny
+~11#Jedenaście pochodzi z błędnego wydruku
+~15#Piętnaście to suma typów
+}
+
+::ENDO_FORM_7_06_BILANS_08::Czy poprawna suma dowodzi poprawnych typów {
+=Nie#Przeciwne różnice mogą się znosić
+~Tak zawsze#Sprawdź typy oddzielnie
+~Tylko gdy lista jest długa#Długość listy nie rozstrzyga
+}
+
+::ENDO_FORM_7_06_BILANS_09::Która para R2 i R4 spełnia regułę pracowni 4 {
+=3 i 2#Różnica wynosi jeden
+~2 i 3#Różnica wynosi minus jeden
+~0 i 0#Różnica wynosi zero
+}
+
+::ENDO_FORM_7_06_BILANS_10::Ile zdarzeń po odczycie R4 równym 2 {
+=10#Sześć wejść oraz cztery wyjścia
+~6#Sześć to inna para
+~8#Osiem to inna para
+}
+
+::ENDO_FORM_7_06_BILANS_11::Czy cztery ruchy mogą dotyczyć trzech obiektów {
+=Tak#Obiekt może uczestniczyć ponownie
+~Nie#Liczba zdarzeń nie musi równać się liczbie obiektów
+~Tylko przy czterech typach#Typy nie są konieczne do powtórzenia
+}
+
+::ENDO_FORM_7_06_BILANS_12::Co zrobić w opisie z wcześniejszym nieznanym polem po uzupełnieniu {
+=Zachować poprzednią wersję#Wersje określają dostępność informacji
+~Dopisać wstecz jako znane#Wcześniej wartość nie była znana
+~Usunąć oba wydania#Tracimy ślad korekty
+}
