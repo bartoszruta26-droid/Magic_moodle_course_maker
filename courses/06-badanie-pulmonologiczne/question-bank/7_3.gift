@@ -1,0 +1,40 @@
+::PULM_07_03_01::Który warunek PVR należy do przedwłośniczkowego PH w definicji spoczynkowej? {
+=PVR większy niż 2 WU przy pozostałych wymaganych warunkach#Należy uwzględnić mPAP i PAWP.
+~PVR równy 2 WU wystarcza#Definicja używa znaku większego niż.
+~PVR sam rozstrzyga etiologię#Nie rozstrzyga przyczyny.
+}
+::PULM_07_03_02::W fikcyjnym raporcie mPAP 26, PAWP 14, CO 4. Ile wynosi PVR? {
+=3 WU#12 podzielone przez 4.
+~12 WU#To różnica ciśnień, nie PVR.
+~6,5 WU#Pominięto PAWP.
+}
+::PULM_07_03_03::mPAP 25, PAWP 15, PVR 2 WU. Jaki wzorzec przy założeniu dokładnych danych? {
+=Niesklasyfikowany PH#PAWP nie przekracza 15 i PVR nie przekracza 2.
+~Przedwłośniczkowe PH#PVR nie jest większy niż 2.
+~Automatycznie PAH#Wartości nie ustanawiają etiologii.
+}
+::PULM_07_03_04::Brakuje CO w raporcie. Jak postąpić? {
+=Zaznaczyć brak i nie obliczać PVR z domysłu#Potrzebna jest wiarygodna wartość CO.
+~Przyjąć stałą wartość CO#To stworzyłoby fikcyjny wynik.
+~Wpisać PVR zero#Brak danych nie jest zerem.
+}
+::PULM_07_03_05::Co obejmuje CTEPD? {
+=Przewlekłą chorobę zakrzepowo-zatorową z PH lub bez PH#CTEPH jest częścią szerszego pojęcia.
+~Tylko ostre epizody zatorowości#Dotyczy przewlekłej choroby.
+~Każde nadciśnienie płucne#Nie każde PH jest zakrzepowo-zatorowe.
+}
+::PULM_07_03_06::W raporcie V/Q są niezgodne ubytki perfuzji. Co wynika? {
+=Potrzeba dalszej adekwatnej oceny#Nie rozstrzyga samo przyczyny ani kwalifikacji.
+~Potwierdzenie PAH#Opis nie potwierdza PAH.
+~Jednoznaczny wybór terapii#Nie wynika z jednego raportu.
+}
+::PULM_07_03_07::Raport echa ma niewiarygodny pomiar TRV. Co wpisać? {
+=Ograniczenie pomiaru#Brak wiarygodnej liczby nie jest wynikiem prawidłowym.
+~Brak PH#Nie można go wykluczyć z tej informacji.
+~Wymyśloną wartość orientacyjną#Nie wolno uzupełniać danych z domysłu.
+}
+::PULM_07_03_08::W trakcie zajęć osoba nagle ma silną duszność i omdlenie. Co ma pierwszeństwo? {
+=Pilna pomoc zgodnie z procedurą#Nie kończ rutynowej stacji.
+~Powtórne obliczenie PVR#Opóźnia pomoc.
+~Samodzielny dobór leczenia#Nie wynika z zakresu kursu.
+}
