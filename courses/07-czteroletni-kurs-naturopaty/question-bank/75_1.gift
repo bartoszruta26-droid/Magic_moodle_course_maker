@@ -1,0 +1,36 @@
+// 75.1: ocena dowodów i bezpieczeństwa (import Moodle nieprzetestowany)
+::NAT_75_1_01::Co wynika z wpisu taijiquan na listę dziedzictwa kulturowego UNESCO? {
+=Udokumentowane znaczenie tradycji kulturowej.#Nie jest to badanie kliniczne skuteczności.
+~Gwarancja bezpieczeństwa każdej formy ćwiczeń.#Status dziedzictwa nie potwierdza indywidualnego bezpieczeństwa.
+~Skuteczność wszystkich metod TCM.#To nadmiarowe uogólnienie.
+}
+
+::NAT_75_1_02::W A wystąpiło 18 zdarzeń w 150 osobomiesiącach, a w B 20 w 100. Jaki jest iloraz częstości A względem B? {
+~0,90#Pominięto różne osoboczasy.
+=0,60#18 podzielone przez 150 daje 0,12, a 20 przez 100 daje 0,20.
+~1,67#Odwrócono kolejność porównania.
+}
+
+::NAT_75_1_03::W badaniu u siedmiu spośród pięćdziesięciu uczestników brakuje końcowego wyniku. Co wiadomo? {
+=Brakuje 14 procent wyników.#Nie rozstrzyga to o niepowodzeniu terapii.
+~Dokładnie 14 procent uczestników doświadczyło szkody.#Brak wyniku nie oznacza szkody.
+~Wszystkie wyniki są pełne.#Nie uwzględniono braków.
+}
+
+::NAT_75_1_04::Po przyjęciu nieznanego produktu pojawiły się nowe dolegliwości. Jak opisać chronologię? {
+~Produkt jest potwierdzoną przyczyną.#Sama kolejność nie dowodzi związku.
+~Brak ryzyka, bo produkt naturalny.#Pochodzenie nie gwarantuje bezpieczeństwa.
+=Zgłoszono dolegliwości po przyjęciu produktu, związek wymaga oceny.#Zachowuje fakty bez diagnozy.
+}
+
+::NAT_75_1_05::Wystąpiło nagłe nasilone pogorszenie po użyciu różnych produktów. Co ma pierwszeństwo? {
+=Uruchomienie właściwej pomocy zgodnie z pilnością.#Nie wolno opóźniać pomocy dla ustalenia etiologii.
+~Porównanie etykiet przed zgłoszeniem.#Dokumentacja nie może opóźniać pilnej pomocy.
+~Samodzielny dobór kolejnego preparatu.#To wykracza poza rolę ćwiczenia.
+}
+
+::NAT_75_1_06::Iloraz częstości wynosi 0,70, a przedział ufności 0,40–1,20. Co należy odnotować? {
+~Potwierdzoną redukcję dokładnie o 30 procent.#Przedział obejmuje jedność i wynik jest niepewny.
+=Oszacowany spadek o 30 procent, z przedziałem obejmującym brak różnicy.#Niepewność trzeba zachować w opisie.
+~Dowód braku efektu.#Przedział nie dowodzi równości grup.
+}

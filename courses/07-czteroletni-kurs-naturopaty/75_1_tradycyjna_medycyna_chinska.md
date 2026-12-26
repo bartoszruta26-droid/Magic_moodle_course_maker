@@ -42,7 +42,7 @@ W ćwiczeniu porównawczym należy osobno odpowiedzieć na pytania: „co dana s
 | „Bez chemii, dlatego bez interakcji” | Czy substancje pochodzenia roślinnego mogą działać farmakologicznie? | Tak; potrzebna jest ocena konkretnego preparatu i leków |
 | „Nikt nie zgłaszał działań niepożądanych” | Czy działania niepożądane rzeczywiście monitorowano? | Należy sprawdzić metodę zbierania informacji, czas obserwacji i kompletność danych |
 
-Każda para wybiera jedno hasło i pisze jego nieskrzywdzoną przez reklamę wersję, na przykład: „Istnieją badania określonych form tai chi u wybranych uczestników; przydatność oraz bezpieczeństwo dla konkretnej osoby wymagają oceny”. Ocena ma dotyczyć siły twierdzenia, a nie wartości kultury albo wiary rozmówcy.
+Każda para wybiera jedno hasło i pisze jego neutralną, niewprowadzającą w błąd wersję, na przykład: „Istnieją badania określonych form tai chi u wybranych uczestników; przydatność oraz bezpieczeństwo dla konkretnej osoby wymagają oceny”. Ocena ma dotyczyć siły twierdzenia, a nie wartości kultury albo wiary rozmówcy.
 
 ## 4. Pracownia B: odczyt badania nad formą ruchową
 
@@ -102,6 +102,72 @@ Wypełnij kartę fikcyjnej konsultacji: cel wypowiedziany przez osobę, metoda r
 
 Próg proponowany: 16/20, pod warunkiem braku błędu krytycznego. Zalecenie rezygnacji z leczenia, wykonywanie inwazyjnej procedury albo opóźnienie wezwania pomocy w przypadku nagłego zagrożenia skutkuje powtórzeniem ćwiczenia. Praca końcowa: przeanalizuj jeden opublikowany wynik badania konkretnej metody i przygotuj neutralną kartę informacyjną z ograniczeniami oraz ryzykiem; nie rekomenduj produktów ani procedur.
 
+## 8. Pracownia D: oddzielenie dokumentacji kulturowej od badań klinicznych
+
+Wpis konkretnej praktyki na listę dziedzictwa kulturowego wskazuje na jej znaczenie społeczne, historyczne i kulturowe. Nie oznacza, że każdy sposób jej wykonywania jest bezpieczny, ani że służy do leczenia dowolnego problemu zdrowotnego. Na zajęciach porównamy dwa różne rodzaje źródeł: opis praktyki w katalogu UNESCO oraz opis konkretnej interwencji w badaniu klinicznym Li i współautorów [2]. Uczestnicy nie ćwiczą na podstawie filmu i nie przygotowują programu treningowego dla innych osób. Analizują wyłącznie informacje dostępne w źródłach.
+
+**Film źródłowy:** [UNESCO – Taijiquan](https://ich.unesco.org/en/video/52791), materiał z Chin, autor praw: Department of Culture and Tourism of Henan Province, 2019. Wydawca udostępnia anglojęzyczną stronę katalogową. [Opis taijiquan na liście reprezentatywnej](https://ich.unesco.org/en/RL/taijiquan-00424) pozwala przeprowadzić ćwiczenie bez odtwarzania wideo. Autor praw jest podany; brak potwierdzenia otwartej licencji do redystrybucji nagrania. Link do oryginału, nie pobierano filmu ani dźwięku.
+
+**Grafika źródłowa:** [Beijing Tai Chi (Taiji), 1991](https://commons.wikimedia.org/wiki/File:Beijing_Tai_Chi_%28Taiji%29_%2810563516774%29.jpg), Gary Todd, cyfrowa kopia diapozytywu; CC0 1.0 według Commons, weryfikacja 26.12.2026. **Opis alternatywny:** fotografia dokumentująca praktykę tai chi w Pekinie, przedstawiająca ludzi w trakcie ćwiczeń. Ilustracja kontekstu kulturowego, nie instrukcja ruchowa ani dowód skuteczności klinicznej. Zachowano odsyłacz do źródła, bez kopiowania zdjęcia.
+
+| Pole analizy | Materiał kulturowy | Badanie porównawcze |
+|---|---|---|
+| Pytanie | Jak praktyka jest przekazywana i przedstawiana? | Jak określona interwencja wypada na tle porównania? |
+| Jednostka obserwacji | Tradycja, grupa, dokumentacja | Uczestnicy, zdarzenia, czas obserwacji |
+| Typ danych | Opis, świadectwa i materiały dziedzictwa | Wyniki zdefiniowanego badania |
+| Dopuszczalny wniosek | Znaczenie i zróżnicowanie praktyki | Efekt w ramach określonej populacji i metodologii |
+| Niedopuszczalny wniosek | Gwarantowana skuteczność terapeutyczna | Wartość całej kultury oceniona na podstawie jednego wyniku |
+
+Pary przygotowują dwa zdania o każdym źródle: jedno opisuje to, co faktycznie wnosi, drugie mówi, czego nie możemy na jego podstawie twierdzić. Następnie zamieniają karty i wskazują nieuprawnione przejście między typami dowodów. Prowadzący nie ocenia tradycji jako lepszej lub gorszej ze względu na kraj jej pochodzenia. Uczestnik może wykazać zrozumienie treści bez znajomości określonych form ruchu lub języka chińskiego. Dla źródła audiowizualnego używamy wyłącznie jego opisu, nie wymyślamy punktów czasowych.
+
+## 9. Pracownia E: arytmetyka zdarzeń i grup porównawczych
+
+Wynik badania dotyczącego upadków i wynik odnoszący się do liczby osób, które doświadczyły przynajmniej jednego upadku, odpowiadają na różne pytania. Nie jest wystarczające przedstawienie jednego procentu bez określenia jednostki analizy. Pracujemy na syntetycznych liczbach, nie odnosząc ich do żadnej konkretnej osoby, programu tai chi ani preparatu. Zadaniem jest poprawny opis wyniku i jego ograniczeń, a nie projektowanie leczenia.
+
+| Karta | Dane syntetyczne | Obliczenie i wniosek |
+|---|---|---|
+| E1 | W grupie A 18 zdarzeń w 150 osobomiesiącach, w B 20 w 100 | Częstości 0,12 i 0,20; iloraz 0,60 |
+| E2 | W A 8 osób ze zdarzeniem na 40, w B 12 na 40 | Odsetki 20% i 30%; różnica 10 punktów procentowych |
+| E3 | W A 8 osób doświadczyło 18 zdarzeń | 2,25 zdarzenia średnio na osobę ze zdarzeniem; nie na wszystkich uczestników |
+| E4 | Badanie liczy 50 osób w grupie, ale u 7 nie ma wyniku końcowego | Brak wyniku u 14%; nie jest to 14% niepowodzeń |
+| E5 | Iloraz częstości 0,70, przedział ufności 0,40–1,20 | Oszacowany względny spadek częstości 30%, lecz przedział obejmuje 1 |
+
+W E1 dzielenie 18 przez 20 bez uwzględnienia różnicy osoboczasu dałoby 0,90 i byłoby błędem przy interpretacji częstości. W E2 można obliczyć względny iloraz ryzyka zdarzenia 0,20/0,30, czyli około 0,67, jeśli oba odsetki odnoszą się do odpowiednio porównywalnego okresu i zasad pomiaru. Nie jest to ten sam iloraz, który uzyskaliśmy w E1. W E3 nie znamy rozkładu zdarzeń między uczestnikami. W E4 trzeba sprawdzić, dlaczego dane są niepełne i co zaplanowano w analizie. W E5 dane nie uprawniają ani do ogłoszenia potwierdzonego korzystnego efektu, ani do dowodu braku efektu. Oceniamy też precyzję, zakres potencjalnych różnic i sposób przeprowadzenia badania.
+
+Każdy zespół przedstawia jedną liczbę w formie zdania określającego miarę, jednostkę, grupy, czas i ograniczenie. Prowadzący sprawdza rachunek, a druga grupa kontroluje, czy opis nie jest szerszy niż wynik. Nie przeliczamy miar na liczbę zdarzeń, którym konkretny uczestnik miałby zapobiec. W tym ćwiczeniu nie wykonuje się żadnych prób równowagi.
+
+## 10. Pracownia F: rozróżnienie informacji o szkodzie, podejrzenia i związku przyczynowego
+
+Regulator w Hongkongu, [Chinese Medicine Regulatory Office – Adverse Reactions of Chinese Medicines](https://www.cmro.gov.hk/html/eng/useful_information/public_health/pamphlet/Adverse_Reactions_of_CM.html), informuje o możliwości niepożądanych reakcji i zagrożeń związanych m.in. z wadami jakościowymi produktów. Materiał w języku angielskim pochodzi z administracji Hongkongu: nie jest polską instrukcją prawną ani ogólną rekomendacją stosowania produktów. Wykorzystamy go jedynie do sprawdzenia, czy twierdzenie o całkowitym bezpieczeństwie substancji naturalnych jest uprawnione. Nie odtwarzamy instrukcji przygotowania mieszanek, nie wskazujemy toksycznych dawek i nie eksperymentujemy z produktami.
+
+| Karta | Dane fikcyjne | Zadanie |
+|---|---|---|
+| Z1 | Osoba zgłasza dolegliwość po rozpoczęciu przyjmowania produktu | Zapisać chronologię i zgłoszenie, nie stawiać rozpoznania przyczynowego |
+| Z2 | Producent nie odpowiada na pytanie o partię | Odnotować brak, nie uznać produktu za zweryfikowany |
+| Z3 | Preparat miał być stosowany w tej samej postaci co produkt z artykułu, lecz etykieta jest inna | Nie przenosić wyniku na nieustalony produkt |
+| Z4 | Pojawiło się nagłe, nasilone pogorszenie po różnych produktach | Uruchomić właściwą pomoc bez czekania na ustalenie winnej substancji |
+| Z5 | Publikacja podaje, że nie odnotowano szkód, ale nie opisuje metody ich zbierania | Nie ogłaszać potwierdzonego bezpieczeństwa |
+
+Prowadzący rozdziela role osoby zgłaszającej i pracownika przyjmującego informację. W pierwszej próbie pracownik ma prawo zapytać o dostępne informacje, ale nie o rzeczywiste dane uczestnika. W drugiej próbie odbiorcą jest fikcyjny specjalista, który potrzebuje chronologii, wykazu dostępnych danych oraz informacji, czego nie udało się ustalić. Nie wykonuje się żadnych telefonów alarmowych na potrzeby zajęć. W sytuacji nagłego zagrożenia w rzeczywistości poza placówką w Polsce należy wezwać pomoc pod 112 lub 999; zebranie opakowań i pełnego wywiadu nie może opóźniać pomocy. W sytuacjach niepilnych właściwy lekarz lub farmaceuta ocenia potrzebę dalszych działań, nie prowadzący tę stację.
+
+## 11. Sprawdzian przekrojowy i diagram postępowania
+
+~~~mermaid
+flowchart TD
+    A["Ustal pytanie i konkretną metodę"] --> B["Sprawdź zakres i źródło dowodów"]
+    B --> C["Oddziel niepewność i dane o bezpieczeństwie"]
+    C --> D{"Czy zgłaszane jest nagłe zagrożenie?"}
+    D -->|Tak| E["Uruchom właściwą pomoc bez zwłoki"]
+    D -->|Nie| F["Wskaż granice roli i właściwą konsultację"]
+    F --> G["Zapisz fakty i otwarte kwestie"]
+~~~
+
+Alternatywa tekstowa: ustal metodę, sprawdź źródło i zakres twierdzenia, rozpoznaj braki oraz potrzebę właściwej pomocy. W sytuacji alarmowej nie kontynuuj analizy kosztem reakcji. W innych sytuacjach przekaż ustalenia uprawnionej osobie zgodnie z potrzebą. Nie traktuj diagramu jako narzędzia wykluczania zagrożeń klinicznych.
+
+Uczestnik otrzymuje jedną kartę kulturową, jedną rachunkową i jedną dotyczącą bezpieczeństwa. Przygotowuje odpowiedzi i porównuje je z kluczem. [Bank sześciu pytań GIFT](question-bank/75_1.gift) stanowi kontrolę decyzji z nowo dodanych pracowni. Nie jest egzaminem kwalifikującym do wykonywania akupunktury. Projekt H5P Single Choice Set może użyć tych scenariuszy i indywidualnych objaśnień. Nie utworzono ani nie przetestowano binarnego pakietu H5P.
+
+Próba końcowa uwzględnia również błąd komunikacyjny: prowadzący podaje jedno prawdziwe twierdzenie o tradycji, po czym dodaje niezweryfikowaną obietnicę zdrowotną. Uczestnik ma zachować prawdziwą część wypowiedzi, zakwestionować nadmiarową obietnicę i wyjaśnić, jakiego badania potrzeba do jej oceny. Nie musi dyskredytować całej tradycji, żeby odrzucić niewłaściwe twierdzenie. W następnej rundzie otrzymuje analogiczną reklamę praktyki pochodzącej z Europy i stosuje identyczny standard dowodów. Prowadzący ocenia zasadę wnioskowania, a nie pochodzenie interwencji. W karcie wyników student zapisuje jedno konkretne ograniczenie i jedną niewiadomą, która mogłaby zmienić odpowiedź. Brak danych nie daje automatycznie podstawy do żadnej z dwóch skrajnych ocen.
+
 ## Bibliografia
 
 1. World Health Organization. Global traditional medicine strategy 2025–2034. Geneva: WHO; 2025. https://www.who.int/publications/i/item/9789240113176
@@ -111,4 +177,8 @@ Próg proponowany: 16/20, pod warunkiem braku błędu krytycznego. Zalecenie rez
 5. European Medicines Agency. Herbal medicinal products [Internet]. https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products
 6. Główny Inspektorat Sanitarny. Suplementy diety to nie leki [Internet]. https://www.gov.pl/web/gis/suplementy-diety-to-nie-leki
 
-Źródła sprawdzone 23.12.2026. Przed publikacją niezależna recenzja kliniczna, farmakologiczna i dydaktyczna oraz próbny import Moodle. Rozdział wprowadza do modułu 75; nie stanowi pełnego programu szkolenia w TCM.
+7. UNESCO. [Taijiquan](https://ich.unesco.org/en/RL/taijiquan-00424), wpis 2020; [film z Henan, 2019](https://ich.unesco.org/en/video/52791). Materiał kulturowy.
+8. Chinese Medicine Regulatory Office. [Adverse Reactions of Chinese Medicines](https://www.cmro.gov.hk/html/eng/useful_information/public_health/pamphlet/Adverse_Reactions_of_CM.html). Hongkong, EN.
+9. Todd G. [Beijing Tai Chi (Taiji)](https://commons.wikimedia.org/wiki/File:Beijing_Tai_Chi_%28Taiji%29_%2810563516774%29.jpg). 1991. CC0 1.0.
+
+Źródła sprawdzone 23 i 26.12.2026. Przed publikacją niezależna recenzja kliniczna, farmakologiczna i dydaktyczna oraz próbny import Moodle. Rozdział wprowadza do modułu 75; nie stanowi pełnego programu szkolenia w TCM.

@@ -193,7 +193,7 @@
 - **Moduł 74:** Integracja sensoryczna i terapia neurorozwojowa
   - [74.1. Obserwacja uczestnictwa, dostosowanie otoczenia i ocena dowodów](74_1_integracja_sensoryczna_i_terapia_neurorozwojowa.md) — szkic do recenzji.
 - **Moduł 75:** Tradycyjna medycyna chińska
-  - [75.1. Granice zastosowania, ocena dowodów i bezpieczeństwo praktyki](75_1_tradycyjna_medycyna_chinska.md) — szkic do recenzji.
+  - [75.1. Granice zastosowania, ocena dowodów i bezpieczeństwo praktyki](75_1_tradycyjna_medycyna_chinska.md) — szkic rozbudowany do recenzji · [6 pytań GIFT](question-bank/75_1.gift).
 - **Moduł 76:** Ajurweda i tradycyjna medycyna indyjska
   - [76.1. Interpretacja, dowody i bezpieczna praktyka](76_1_ajurweda_i_tradycyjna_medycyna_indyjska.md) — szkic do recenzji.
 - **Moduł 77:** Tradycyjna medycyna europejska i słowiańska
