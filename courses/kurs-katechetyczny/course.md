@@ -2328,7 +2328,10 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.6. Stanowczość bez przemocy
 - Plik: `39_06_stanowczosc_bez_przemocy.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (1005 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](39_06_stanowczosc_bez_przemocy.md)
+- [Bank pytań GIFT](question-bank/39_06.gift)
+- [H5P do pilotażu](h5p/39_06_stanowczosc.h5p)
 
 #### 39.7. Umiarkowanie w korzystaniu z dóbr
 - Plik: `39_07_umiarkowanie_w_korzystaniu_z_dobr.md`
