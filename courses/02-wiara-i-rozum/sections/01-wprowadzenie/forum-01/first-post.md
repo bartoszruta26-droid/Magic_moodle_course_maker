@@ -79,6 +79,25 @@ Gdy pojawi się obrażanie osoby lub niepotwierdzone twierdzenie o jej życiu, m
 
 Łącznie 20 punktów. Forum jest częścią planowanej kategorii aktywności forum o wadze 15% w kursie; niniejsza rubryka nie ustala samodzielnie wagi pojedynczego forum w Moodle. Proponowane oczekiwanie: cztery merytoryczne posty zgodnie z programem. Nie przyznaje się punktów za deklarowany światopogląd. Błędny cytat wymaga poprawy nawet przy wysokiej liczbie punktów w innych rubrykach.
 
+
+## 7. Próba dyskusji przed opublikowaniem pierwszego postu
+
+[Interaktywny H5P – odtwórz argument przed odpowiedzią](h5p/mapa_dialogu.h5p) (639730 B) zawiera klikaną infografikę, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez automatycznego zapętlenia) i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: odczyt, pytanie, odpowiedź, korekta. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Ćwiczenie nie zmienia rubryki forum ani liczby wymaganych postów.
+
+| Przykład fikcyjny | Rzeczowa odpowiedź |
+| --- | --- |
+| A1. Autor używa słowa „dowód” w znaczeniu innym niż rozmówca. | Ustalić definicje przed stwierdzeniem niezgodności. |
+| A2. Osoba popiera wniosek, ale nie umie wskazać przesłanek. | Poprosić o uzasadnienie, nie przypisywać jej intencji. |
+| A3. Cytat w przekładzie angielskim przypisano bezpośrednio autorowi łacińskiego tekstu. | Rozróżnić oryginał, przekład i parafrazę, sprawdzić właściwy fragment. |
+| A4. Polemista cytuje wypowiedź pochodzącą z wcześniejszego dialogu. | Ustalić, czy cytat jest relacją historyczną, czy własną teorią polemisty. |
+| A5. Rozmówca poprawił nieprawidłową rekonstrukcję swojej tezy. | Skorygować streszczenie, a następnie ocenić argument. |
+| A6. Uczestnicy zgodzili się na jedną przesłankę, lecz wciąż różnią się co do wniosku. | Zachować precyzyjnie zakres zgody i nierozstrzygnięte pytanie. |
+
+W wątku A korzystamy z [*De doctrina christiana*, II, 40](https://www.newadvent.org/fathers/12022.htm), gdzie Augustyn posługuje się historyczną analogią w celu namysłu nad wartościową wiedzą. Nie przenosimy tej analogii na prawo korzystania z cudzych materiałów bez zgody. W wątku B [*Summa contra Gentiles* I, 3 i 7](https://www.corpusthomisticum.org/scg1001.html) w oryginale łacińskim pozwala porównać sposobność poznania różnych rodzajów prawdy i argument o niesprzeczności. W wątku C [audiencja Benedykta XVI z 20.09.2006 r.](https://www.vatican.va/content/benedict-xvi/de/audiences/2006/documents/hf_ben-xvi_aud_20060920.html) w wersji niemieckiej umożliwia kontrolę kontekstu cytatu bez powielania polemicznych fragmentów. W razie braku znajomości języka uczestnik pracuje na dostępnej wersji tłumaczenia i jasno oznacza jej użycie. Nie ukrywa, że tłumaczenie może mieć ograniczenia.
+
+Na zakończenie próby student redaguje krótką odpowiedź na wybraną kartę, a recenzent wskazuje jeden konkretny fragment wymagający doprecyzowania. Odpowiedź może wyrażać niezgodę. Warunkiem jest przedstawienie racji i zaznaczenie granic, nie deklaracja przynależności do określonej tradycji.
+
+
 ## Źródła
 
 1. Augustyn z Hippony. De doctrina christiana, II, 40. https://www.newadvent.org/fathers/12022.htm
@@ -87,4 +106,4 @@ Gdy pojawi się obrażanie osoby lub niepotwierdzone twierdzenie o jej życiu, m
 4. Benedykt XVI. Meeting with the representatives of science, University of Regensburg. 12.09.2006. https://www.vatican.va/content/benedict-xvi/en/speeches/2006/september/documents/hf_ben-xvi_spe_20060912_university-regensburg.html
 5. Benedykt XVI. General Audience. 20.09.2006. https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html
 
-Źródła sprawdzono podczas opracowywania sekcji 01; kontrola adresu wykładu podczas tego przebiegu. Materiał forum wymaga jeszcze recenzji i próby importu.
+Źródła sprawdzono podczas opracowywania sekcji 01; Augustyna, Tomasza i audiencję Benedykta XVI sprawdzono ponownie 26.12.2026. Materiał forum wymaga jeszcze recenzji i próby importu.
