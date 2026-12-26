@@ -55,6 +55,160 @@ Uczestnik często napotyka sytuacje mieszane. Na przykład organizator ma należ
 
 W konkretnych sporach o umowy, zobowiązania lub nadużycia prawne wymagane są właściwe dokumenty i kompetentna ocena. Rozdział nie ustanawia treści umowy, nie określa obowiązku prawnego przekazania rzeczy i nie nadaje darczyńcy kompetencji do żądania określonych świadczeń.
 
+### 4.1. 🤝 Wdzięczność bez wymuszania publiczności: uznanie wkładu, autorstwo i wolność wyboru formy
+
+**Cel pracowni.** Uczestnik odróżnia prawdę o tym, że ktoś udzielił pomocy, od pytania, komu i w jakiej formie można o niej opowiedzieć. Przygotowuje uczciwy zapis wkładu, rozróżnia podziękowanie prywatne i publiczne, odnotowuje uzgodniony zakres wypowiedzi i uczy się szacunku dla osoby, która nie chce być przedstawiana jako bohater albo symbol. Nie powtarzamy prostego przeciwstawienia należności i daru: przechodzimy do konkretnego problemu etycznego, który pojawia się po otrzymaniu dobra, przy sporządzaniu podziękowań, podpisów do materiałów lub podsumowań działalności. Wszystkie przypadki, osoby, grupy, tytuły i akcje poniżej są fikcyjne. Nie przyjmujemy rzeczywistych darowizn, nie przygotowujemy publicznej zbiórki, nie kontaktujemy się z osobami z zewnątrz, nie przetwarzamy prawdziwych danych i nie wymagamy osobistych opowieści, emocji, praktyk religijnych ani deklaracji wiary. Ocena dotyczy argumentacji filozoficznej i zrozumienia źródeł.
+
+#### Teoria: prawda o dobru nie jest nakazem rozgłosu
+
+W refleksji nad wdzięcznością można wyróżnić co najmniej trzy odrębne pytania. Pierwsze pyta o to, co rzeczywiście otrzymano i od kogo, w takim zakresie, w jakim mamy uzasadnione informacje. Drugie dotyczy tego, jakie formy uznania odpowiadają temu dobru i czy nie kolidują z prawdą, sprawiedliwością lub dobrem innych osób. Trzecie pyta o adresatów komunikatu: czy chodzi o rozmowę z osobą, która pomogła, o zapis potrzebny do rozliczenia pracy, czy o szeroką publiczność. Uznanie dobra nie rozstrzyga automatycznie pozostałych dwóch pytań. Można trafnie rozpoznać wkład osoby i zarazem nie chcieć upublicznić okoliczności, które mają znaczenie prywatne.
+
+W *Summa Theologiae*, II-II, q. 106, Tomasz ujmuje wdzięczność jako cnotę powiązaną ze sprawiedliwością, która uwzględnia nie tylko rozmiar otrzymanej rzeczy, lecz również sposób jej udzielenia i intencję dobroczyńcy [P1]. Słusznie podkreśla się tu wagę świadomego i dobrowolnego odpowiadania na dobro. Rozpoznanie intencji ma jednak granice poznawcze: uczestnik zajęć nie ustala ukrytych motywacji na podstawie pojedynczego faktu. Osoba może nie chcieć, aby inni wiedzieli o jej dobrym czynie, albo może mieć odmienne oczekiwania dotyczące podziękowania; nie wolno tworzyć za nią opowieści o skromności, heroizmie lub religijnej motywacji. Przywołany średniowieczny tekst jest źródłem filozoficzno-teologicznym. Nie zawiera współczesnej procedury ustalania zakresu publikacji, a nasz trójpolowy model jest autorską adaptacją, nie cytatem z Tomasza.
+
+W oficjalnym nauczaniu Kościoła Katolickiego Katechizm, nr 2488–2492, rozpatruje prawo do komunikowania prawdy w związku z dobrem osób, dyskrecją i prywatnością [P2]. Nie oznacza to zachęty do fałszu. Uznanie, że nie każda prawdziwa informacja należy się każdej publiczności, pozwala rozważyć możliwość zachowania prawdziwego, lecz ograniczonego komunikatu. Przykładowo zdanie „w przygotowaniu materiału uczestniczyło kilka osób” może być zgodne z rzeczywistością i wystarczające dla podsumowania projektu, jeśli nie służy ukryciu należnego autorstwa. Jednocześnie zdanie „wszystko wykonał kierownik”, gdy fakty temu przeczą, jest nieprawdziwe; dyskrecja nie usprawiedliwia przywłaszczenia cudzej zasługi.
+
+Benedykt XVI w encyklice *Caritas in veritate*, nr 34–36, umieszcza refleksję o darze i bezinteresowności w ramach życia społecznego, zaznaczając, że logika daru nie znosi sprawiedliwości [P3]. Franciszek w orędziu na Światowy Dzień Środków Społecznego Przekazu z 2023 r. wiąże komunikację z prawdą, miłością, słuchaniem i relacją z odbiorcą [P4]. Oba dokumenty są oficjalnymi źródłami nauczania katolickiego, ale nie są szczegółowymi instrukcjami public relations czy przepisami o ochronie danych. Możemy, w ramach rozumowania dydaktycznego, wykorzystać ich główne idee do oceny fikcyjnych komunikatów. Nie nadajemy w ten sposób organizatorowi żadnej władzy nad decyzjami innych ludzi.
+
+Praktyczne przykłady z instytucji świeckich pomagają sprawdzić, czy taka argumentacja wytrzymuje kontakt z rzeczywistymi pytaniami etycznymi. Międzynarodowy Komitet Czerwonego Krzyża opublikował zasady etycznego pozyskiwania treści do publicznej komunikacji [P5]. Lekarze bez Granic przedstawiają własną politykę użycia wizerunku, kładąc nacisk na godność, możliwość dobrowolnego wyboru i prywatność [P6]. Te dokumenty opisują zasady konkretnych organizacji, nie należy przedstawiać ich jako uniwersalnego prawa, decyzji Kościoła ani nakazu dotyczącego każdego projektu. Nie analizujemy ani nie pozyskujemy rzeczywistych historii osób otrzymujących pomoc. Ćwiczenie ogranicza się do zrozumienia różnicy między posiadaniem informacji, celem komunikacji oraz uprawnionym zakresem przekazania. Rzeczywiste przepisy i uprawnienia wymagają odrębnej kompetentnej weryfikacji.
+
+| Pole modelu | Pytanie do zadania | Błąd wymagający korekty |
+|---|---|---|
+| Fakt wkładu | Co potwierdzono i czego nie ustalono? | Przypisanie komuś całego projektu bez podstawy |
+| Cel uznania | Czy chodzi o podziękowanie, autorstwo, czy rozliczenie? | Utożsamianie wszystkich tych celów |
+| Forma | Czy chodzi o tekst dla osoby, czy publiczną wzmiankę? | Zgoda na jedno przedstawiona jako zgoda na wszystkie formy |
+| Odbiorcy | Dla kogo ta informacja jest przeznaczona? | Upublicznienie szczegółów tylko dlatego, że są znane |
+| Dobrowolność | Czy pomoc zależy od publicznej wdzięczności? | Wymuszanie reklamy lub deklaracji w zamian za należne dobro |
+
+![Trzy panele: potwierdzony wkład, uzgodniony zakres, dobrowolna forma. Prawda o wkładzie nie oznacza obowiązku ujawnienia nazwiska ani zgody na zdjęcie.](wdziecznosc-wklad-i-publicznosc.svg)
+
+*Rysunek 4.1-A. Własna statyczna infografika; podpisane pola pozostają zrozumiałe bez rozróżniania kolorów.*
+
+~~~mermaid
+flowchart TD
+A["Prawdziwy wkład: potwierdzony"] --> B["Cel uznania: podziękowanie lub przypisanie zasługi"]
+B --> C["Sprawdź zakres i adresatów"]
+C --> D{"Czy wskazanie osoby jest uzgodnione i stosowne?"}
+D -->|Tak| E["Nazwij wkład dokładnie w tym zakresie"]
+D -->|Nie lub brak danych| F["Wybierz neutralną lub prywatną formę"]
+E --> G["Zachowaj prawdę o wkładzie wszystkich"]
+F --> G
+G --> H["Nie uzależniaj pomocy od publicznej wdzięczności"]
+~~~
+
+**Opis alternatywny:** zacznij od potwierdzonego wkładu, określ cel uznania oraz planowany krąg odbiorców. Gdy konkretny sposób wskazania osoby jest uzgodniony i stosowny, nazwij dokładnie jej pracę w tym zakresie. Gdy warunki nie są spełnione lub brak danych, wybierz właściwą formę neutralną lub prywatną. Nie zmieniaj prawdy o zasługach i nie uzależniaj pomocy od publicznego dziękczynienia. Model nie ustala sam upoważnienia prawnego.
+
+#### 🧩 Rozwiązany przykład: cztery osoby i jeden biuletyn
+
+Fikcyjna pracownia „Papierowy Most” przygotowała zestaw dwudziestu opisów do bezpłatnego katalogu. Kartoteka warsztatowa zawiera cztery potwierdzone wkłady. Osoba A przygotowała osiem opisów i uzgodniła wymienienie jej jako autora tych opisów w katalogu. Osoba B przygotowała dwanaście opisów i zgodziła się wyłącznie na prywatne podziękowanie, pozostawiając w katalogu neutralny podpis zespołu przy swoich opisach; taka możliwość została z góry przewidziana w fikcyjnym modelu, a nie założona dla rzeczywistej publikacji. Osoba C wykonała kontrolę numeracji, ale nie ustalono jej preferencji publicznego uznania. Osoba D użyczyła przestrzeni do pracy i nie chce publikowania żadnych danych osobowych. Wszystkie wkłady są udokumentowane na kartach, bez informacji finansowych.
+
+Koordynator proponuje publiczny komunikat: „A jest autorem całej inicjatywy. Współpracownicy B, C i D przekazali nam zgodę na publikowanie informacji o sobie. Dzięki im wszystkim już zapewniliśmy kolejne wydarzenie”. Dlaczego jest to nierzetelne? Po pierwsze, A wykonała osiem, a nie dwadzieścia opisów. Po drugie, dostępne karty nie uzasadniają publicznego wskazania B, C ani D w proponowanej formie. Po trzecie, zapewnienie następnego wydarzenia jest nową, nieudokumentowaną obietnicą, nie wynikiem podziękowania za obecne dobro.
+
+| Osoba modelowa | Wkład | Uzgodniony zakres w kartotece | Możliwy zapis w tej symulacji |
+|---|---|---|---|
+| A | 8 opisów | przypisanie tych opisów w katalogu | podpis przy 8, bez przypisywania całości |
+| B | 12 opisów | podpis zespołu w katalogu, prywatne podziękowanie | neutralny podpis przy 12, prywatne uznanie |
+| C | kontrola numeracji | brak ustalenia publicznej formy | nie dopisywać nazwiska; odnotować rolę zespołu |
+| D | przestrzeń | bez publicznych danych osobowych | neutralnie uznać zapewnienie miejsca, bez wskazania osoby |
+
+Rzetelna treść wewnętrznej kartoteki pozwala odtworzyć wszystkie cztery wkłady. Gdy redagujemy wersję dla publiczności fikcyjnej, nie musi ona powtarzać całej kartoteki. Możliwa odpowiedź: „W katalogu znajduje się dwadzieścia opisów przygotowanych przez współpracowników, z uzgodnionymi podpisami. Dziękujemy za opracowania, kontrolę numeracji i zapewnienie przestrzeni. Dalsza edycja pozostaje nieustalona”. Taki komunikat nie usuwa wkładu B ani nie wymaga wskazania nazwiska, jeśli model wyraźnie przewidział inny odpowiedni podpis. Nie jest to jednak dowód, że w rzeczywistym sporze o autorstwo wystarczy dowolnie zmienić podpis; trzeba szanować rzeczywiste prawo, właściwy tryb i zakres uzgodnień. W scenariuszu nie publikujemy żadnego komunikatu, jedynie proponujemy tekst na kartce.
+
+W drugiej części przykładu pojawia się dodatkowe pytanie: „Skoro D użyczyła przestrzeni bez podawania nazwiska, czy wolno w ramach wdzięczności napisać, że nikt nie pomógł?” Nie. Takie zdanie przeczyłoby faktom. Możemy rozpoznać otrzymane dobro bez ujawniania tożsamości osoby. Milczenie o szczegółach w werbalnym podsumowaniu jest czymś innym niż fałszywe przypisanie sobie cudzej pracy. Pojawia się też pytanie o B: prywatne podziękowanie nie jest warunkiem wykonania dwunastu opisów w kolejnym miesiącu. Wartość moralna otrzymanego dobra nie nadaje żadnej ze stron nieograniczonego prawa do przyszłego świadczenia.
+
+#### ✏️ Stacja 1. Matryca zakresu komunikatu
+
+Zapisz w tabeli A osobno statusy trzech planowanych form: pismo wyłącznie do osoby, podpis w katalogu, wiadomość publiczna na fikcyjnej tablicy. W każdym przypadku działamy tylko w ramach przedstawionych kart, nie przyjmujemy dodatkowych upoważnień. Uczestnik nie kontaktuje się z realną osobą ani nie publikuje tekstu. Jeśli karta nie mówi o pewnej formie, zapisuje brak ustalenia, nie bezwzględny zakaz na wszystkie czasy.
+
+| Karta | Uzgodnienie w modelu |
+|---|---|
+| A1 | osoba chce otrzymać prywatny list z podziękowaniem; innych form nie omawiano |
+| A2 | ustalono podpis przy własnym materiale, publicznego komunikatu o całej inicjatywie nie uzgadniano |
+| A3 | osoba akceptuje neutralne, zbiorowe podziękowanie bez wskazywania nazwisk; nie określa innych form |
+| A4 | osoba odmawia publicznego pokazywania zdjęcia; może odpowiedzieć prywatnie, lecz nie złożyła samodzielnej deklaracji w tej kwestii |
+| A5 | brak informacji o oczekiwanej formie, wkład potwierdzony w dokumentacji |
+| A6 | publiczna wzmianka została przygotowana jako szkic, lecz nie zatwierdzono jej treści |
+
+Wypisz dla każdej karty jedno zdanie, które będzie zgodne z danymi, oraz jedno zdanie błędnie rozszerzające zakres. Przykładowo w A2 nie wolno użyć podpisu przy materiale jako podstawy do przypisania osobie poparcia dla wszystkich celów organizacji. W A4 odmowa konkretnej formy pozostaje odmową tej formy: nie jest automatycznie zaprzeczeniem wdzięczności ani wyjaśnieniem, dlaczego ktoś podjął decyzję. Uczestnik ma uzasadnić, jak odróżnił fakt wkładu od preferencji i dozwolonego zakresu w modelu.
+
+#### 🧠 Stacja 2. Należne przypisanie a potrzeba publicznej pochwały
+
+Cztery fikcyjne kartoteki zawierają udokumentowaną pracę, ale różne oczekiwania dotyczące podziękowań. W B1 osoba przygotowała tekst i chce prawidłowego podpisu, nie oczekuje pochwały. W B2 ktoś zapewnił stoły i prosi o tytuł „autor projektu”, mimo że nie opracował treści. W B3 uczestnik podzielił się uwagami, nie wyraził opinii o całej inicjatywie. W B4 organizator pomógł rozwiązać problem z dostępnością, a osoba korzystająca z pomocy nie chce, aby jej sytuację opisano publicznie.
+
+Zadanie: w każdym scenariuszu oddziel faktyczne przypisanie roli od swobodnego wyrażenia wdzięczności. Przygotuj jednozdaniową notatkę wewnętrzną i jedną neutralną wersję komunikatu skierowaną do fikcyjnej publiczności, nie zawierającą nieuzgodnionych szczegółów. Jeżeli nie ma podstawy do wskazania osoby, wpisz „do uzgodnienia”, nie wymyślaj zgody. Porównaj B1 i B2: domaganie się zgodnego z rzeczywistością uznania własnej pracy nie jest tym samym co prośba o tytuł nieodpowiadający faktycznej roli. Podziękowanie nie może zastąpić poprawnego autorstwa. Z drugiej strony brak uroczystej pochwały nie znosi uznania pracy.
+
+W B4 nie twórz ubarwionej historii, zdjęcia ani postu o wyjątkowym bohaterstwie organizatora. Sam fakt, że pojawiła się pomoc, nie daje kompetencji do opowiadania publicznie cudzej historii. Można natomiast ćwiczyć zdanie ogólne o poprawie dostępności materiałów bez ujawniania sytuacji konkretnej osoby. Nie wymaga się od nikogo wdzięczności jako dowodu, że organizator słusznie zadziałał.
+
+#### 📝 Stacja 3. Zmiana zakresu i dwa kanały
+
+W fikcyjnym zespole istnieje wersja komunikatu W0 o treści „Podziękowania dla osób, które przygotowały i sprawdziły materiały”. Uzgodniono jedynie miesięczny biuletyn wewnętrzny. Karta W1 opisuje zmianę: zespół proponuje ten sam tekst na publicznej tablicy, większy krąg odbiorców, dodanie zdjęcia i podpisanie jednej osoby jako głównego autora. Karta W2 informuje jedynie, że treść W0 została sprawdzona wewnętrznie. Karta W3 zawiera późniejszą osobną informację: osoba A zgadza się wyłącznie na prawidłowy podpis przy ośmiu opisach. W żadnej karcie łącznego komunikatu W1 nie potwierdzono.
+
+Przygotuj trzy rubryki: element pierwotny, proponowana zmiana i status w modelu. Następnie wypisz, które informacje pochodzą z innego źródła lub odnoszą się do innej formy. Nie uznawaj W2 za akceptację W1, ponieważ zatwierdzenie tekstu i zmiana odbiorców mogą być odrębnymi zagadnieniami. Nie zmieniaj zakresu W3 na aprobatę zdjęcia lub podpis całej inicjatywy. Zwróć uwagę, że nawet prawdziwy tekst w nowym kontekście może ujawniać coś, czego nie powinien. Nie podawaj sposobów identyfikowania osób: zadanie dotyczy minimalizowania informacji, a nie obchodzenia czyjejś decyzji.
+
+W dyskusji w parach jedna osoba sprawdza fakt wkładu, druga zakres komunikacji. Wymieńcie się rolami i wskażcie niezgodność, której nie rozwiązało samo sprawdzenie prawidłowości liczb czy podpisu. Praktyka roztropności polega tutaj na wybraniu odpowiedniego środka i sprawdzeniu jego granic, nie na osiągnięciu maksymalnej widowni.
+
+#### 🗣️ Stacja 4. Wolna odpowiedź i rozliczalność
+
+Fikcyjny zarząd formułuje cztery zasady. Przeczytaj je i napisz odpowiedź składającą się z dwóch części: rozpoznanie dobra, które dana zasada próbuje wspierać, oraz wskazanie ograniczenia ze względu na prawdę i wolność osób.
+
+- D1: „Każda osoba otrzymująca materiały ma publicznie podziękować i wskazać swoją sytuację.”
+- D2: „Anonimowe wsparcie oznacza, że nie trzeba ewidencjonować jego rzeczywistego wkładu w uprawnionym zakresie.”
+- D3: „Jeśli ktoś zgodził się na wzmiankę o swojej pracy, popiera wszystkie przyszłe inicjatywy.”
+- D4: „Jeśli nikt nam publicznie nie dziękuje, nasza pomoc nie ma żadnej wartości.”
+
+Zadanie: określ, jak w każdej zasadzie zamieniono jedno dobro na coś innego. D1 zamienia wdzięczność na obowiązkową jawność; D2 używa dyskrecji do pominięcia rozliczalności; D3 rozszerza zgodę poza konkretną treść; D4 utożsamia dobro z widocznością. Nie rozstrzygamy skutków prawnych; piszemy jedynie korektę rozumowania. Wskaż, czy dane uzasadniają moralny osąd intencji osoby. Jeżeli nie, zaznacz niewiadomą zamiast ją uzupełniać.
+
+W ostatniej części uczestnik wybiera jedną kartę i dopisuje dwuzdaniowy komunikat, który nie wymaga publicznej deklaracji, zachowuje prawdę o pracy i nie składa nieograniczonej obietnicy. Można użyć zwykłego języka. Nie ocenia się atrakcyjności marketingowej ani liczby reakcji, lecz spójność z przedstawionymi wartościami. Osoba, która nie podziela katolickiej tradycji, może uzasadnić odpowiedź przez analizę prywatności, autonomii i prawdziwości wypowiedzi.
+
+#### ✅ Klucz i rubryka
+
+- A1: prywatna forma uzgodniona, szeroka publikacja nieustalona. A2: przypisanie materiału w określonym zakresie, bez rozszerzenia do poparcia organizacji. A3: neutralne zbiorowe uznanie uzgodnione. A4: odnotowujemy odmowę zdjęcia, nie przypisujemy innych decyzji. A5: nieznany zakres mimo znanego wkładu. A6: szkic nie jest potwierdzeniem publikacji.
+- B1: przypisanie autorstwa jest odrębną kwestią od uroczystej pochwały. B2: uznajemy pomoc w zapewnieniu stołów, nie nadajemy miana autora. B3: uwagi można uznać w ich zakresie, nie całe poparcie. B4: neutralny opis poprawy dostępności bez cudzej historii i bez warunkowania uzyskania dobra.
+- W1: nowa grupa odbiorców, zdjęcie i inny podpis to odrębne elementy niepotwierdzone. W2 dotyczy W0. W3 dotyczy ośmiu opisów, nie całej akcji. Praktyczna propozycja: zachować rzetelny zapis pracy i nie rozszerzać zakresu do czasu właściwego uzgodnienia.
+- D1: dostęp do należnego dobra i wolna odpowiedź są osobne. D2: zachować wewnętrzną rzetelność i dyskrecję w odpowiednich granicach; brak publicznego nazwiska nie usprawiedliwia fałszywych dokumentów. D3: zakres nie rozciąga się na inne inicjatywy. D4: wartość czynu nie jest mierzona liczbą podziękowań. Przykładowa korekta: „Dziękujemy współpracownikom za potwierdzone wsparcie. Wybór prywatnej lub publicznej formy uznania pozostaje odrębny od otrzymania oferowanych materiałów.”
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt |
+|---|---|---|---|
+| Prawdziwy wkład | dopisane zasługi | częściowo | fakty i niewiadome |
+| Cel i forma | miesza należność z reklamą | częściowo | oddziela cele |
+| Zakres komunikacji | rozszerza uzgodnienie | częściowo | odbiorca, treść, forma |
+| Wolność odpowiedzi | wymusza podziękowanie | częściowo | zachowuje dobrowolność |
+| Źródła | własny model jako prawo lub Magisterium | częściowo | rozróżnia status źródeł |
+| Redakcja | pochlebstwo lub nieuprawnione ujawnienie | częściowo | neutralna i rzetelna |
+
+Ocena ma charakter formacyjny. Nie bada się emocji uczestnika, jego wiary, wdzięczności w życiu prywatnym ani stosunku do własnych darczyńców. Nie nagradzamy ujawnienia czyjejś sytuacji dla efektownego przykładu. Rzeczywiste niebezpieczeństwo lub krzywda wymaga właściwej pomocy, a nie wykonania ćwiczenia z wdzięczności.
+
+#### 🎞️ Projekt interaktywnej prezentacji H5P — NIEOPERACYJNA SPECYFIKACJA
+
+Własny SVG jest rzeczywistym statycznym rysunkiem. Nie potwierdzono zgodnego bogatego formatu prezentacji dla tej strony, dlatego poniższy storyboard nie stanowi działającego H5P ani animacji przetestowanej w Moodle. Docelowy układ trzech kart, na szerokim ekranie obok siebie, na telefonie pionowo, przedstawia wkład, adresata oraz formę. Każdy etap odsłaniany na żądanie, bez automatycznego odtwarzania.
+
+1. „Co zrobiono?” Odkryj kartę B z dwunastoma opisami. Działanie: wybierz, czy to fakt o pracy, czy zgoda na publikację. Feedback: potwierdzono pracę, nie dowolne użycie danych.
+2. „Komu dziękujemy?” Odsłoń prywatną formę uzgodnioną z B. Działanie: wybierz, czy obejmuje publiczną wzmiankę. Jeśli tak, pokaż różnicę między odbiorcami.
+3. „Kto jest autorem?” Odkryj wkład A i B. Działanie: dopasuj wkłady ośmiu i dwunastu opisów do poprawnych podpisów. Prawidłowa odpowiedź zachowuje obie role.
+4. „Zmiana kanału”: W0 i W1 pokazują różne formy. Działanie: zaznacz trzy elementy wymagające osobnego ustalenia, z tekstowym odpowiednikiem. Feedback wyjaśnia, dlaczego sprawdzenie treści nie rozstrzyga odbiorców, zdjęcia ani zakresu przypisania.
+5. „Napisz odpowiedź”: uczeń redaguje krótką wersję dla D1 lub D3, odsłania wzorzec po samodzielnej próbie. Prawidłowy kierunek to uznanie dobra bez wymuszenia.
+
+W wersji dostępnej te same stany i pytania zawierają opis tekstowy, klucz, czytelne przyciski klawiaturowe zamiast wymagania przeciągania, możliwość wyboru statycznego widoku, bez konieczności poznawania kolorów ani migotania. Weryfikacja rzeczywistej dostępności pozostaje nieprzeprowadzona. Nie wykonano importu.
+
+#### Źródła i materiały multimedialne rozszerzenia
+
+- [P1] Tomasz z Akwinu, *Summa Theologiae*, II-II, q. 106, zwłaszcza a. 5–6, https://www.newadvent.org/summa/3106.htm — klasyczny tekst filozoficzno-teologiczny, nie przepis.
+- [P2] Katechizm Kościoła Katolickiego, 2488–2492, https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html — oficjalne nauczanie o prawdzie i dyskrecji.
+- [P3] Benedykt XVI, *Caritas in veritate*, 29.06.2009, nr 34–36, https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20090629_caritas-in-veritate.html .
+- [P4] Franciszek, orędzie na Światowy Dzień Środków Społecznego Przekazu, 24.01.2023, https://www.vatican.va/content/francesco/en/messages/communications/documents/20230124-messaggio-comunicazioni-sociali.html .
+- [P5] ICRC, *Ethical Content-Gathering For Public Communications*, 2024, https://www.icrc.org/en/article/ethical-content-gathering-public-communications — wewnętrzne zasady komunikacji organizacji, nie uniwersalne prawo.
+- [P6] Médecins Sans Frontières, *Image use and consent policy*, https://www.msf.org/image-use-and-consent-policy — polityka organizacji, aktualność strony sprawdzona 26.12.2026.
+
+Publiczne multimedia, wyłącznie odsyłacze: metadane sprawdzono 26.12.2026, nagrań nie odtwarzano, praw/licencji dalszego wykorzystania, dostępności globalnej i napisów nie potwierdzono. Nie kopiowano materiałów. Każdy może zaliczyć pracownię na podstawie autorskiego tekstu i kart.
+
+| Materiał | Autor/instytucja, data i język | Link i cel |
+|---|---|---|
+| Message from Pope Francis for World Communications Day 2023 | Vatican News, 2023, EN z ASL według opisu | https://www.youtube.com/watch?v=eiIZmEaTyrk — refleksja o sposobie komunikacji, nie procedura publikacji |
+| Pope’s December prayer intention: For volunteer organizations | Vatican News, grudzień 2022, opis EN | https://www.vaticannews.va/en/pope/news/2022-12/pope-december-prayer-intention-for-volunteer-organizations.html — kontekst dobrowolnej służby i współpracy |
+| Buďte tvůrci milosrdenství, povzbuzuje papež František | Mariánské poutní místo Liběšice u Žatce, grudzień 2022, CZ | https://www.libesice.com/budte-tvurci-milosrdenstvi-povzbuzuje-papez-frantisek/ — opis tego samego nagrania z czeskim kontekstem, nie niezależne źródło doktryny |
+| Jak mówić do darczyńców? Materiały po webinarium ngo.pl [film] | ngo.pl, ok. 2023, PL | https://publicystyka.ngo.pl/jak-mowic-do-darczyncow-materialy-po-webinarium-ngo-pl-film — omawia komunikację, analiza krytyczna, nie kurs promowania zbiórek |
+
+Materiał pozostaje do recenzji filozoficzno-teologicznej. Wdzięczność może być konkretną, uczciwą odpowiedzią na dobro bez roszczenia do cudzej wolności i bez przymusu publiczności.
+
+
 ## 5. Oficjalne nauczanie katolickie i bezinteresowność
 
 W encyklice *Caritas in veritate*, zwłaszcza w nr 34–36, Benedykt XVI omawia miejsce daru, bezinteresowności i braterstwa w życiu gospodarczym i społecznym. Zaznacza, że logika daru nie znosi sprawiedliwości [3]. Dotyczy to ważnego napięcia praktycznego: bezinteresowność przekracza ścisłą wymianę, lecz nie usprawiedliwia uchylania się od obowiązków wobec innych osób. Można być hojnym bez przyznawania przywilejów naruszających sprawiedliwe zasady wspólnoty.

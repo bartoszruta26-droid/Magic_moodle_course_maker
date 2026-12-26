@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="650" viewBox="0 0 1000 650" role="img" aria-labelledby="ttl dsc">
+<title id="ttl">Dobro, autorstwo i publiczność to trzy odrębne pytania</title><desc id="dsc">Trzy panele: potwierdzony wkład, uzgodniony zakres przypisania zasługi, forma odpowiedzi. Wkład można uznać prawdziwie bez publikowania imienia lub zdjęcia. Brak zgody na publiczność nie jest brakiem wdzięczności.</desc>
+<rect width="1000" height="650" rx="20" fill="#f3f6fa"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#142436">Uznanie dobra bez wymuszania publiczności</text>
+<text x="35" y="80" font-family="sans-serif" font-size="18" fill="#34495e">Przykładowy model pracy z fikcyjną redakcją</text>
+<rect x="30" y="112" width="300" height="345" rx="14" fill="#e1eff8" stroke="#24698b"/>
+<rect x="350" y="112" width="300" height="345" rx="14" fill="#fff1d9" stroke="#a46413"/>
+<rect x="670" y="112" width="300" height="345" rx="14" fill="#e4f3e8" stroke="#2e7752"/>
+<text x="50" y="155" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">1. Co zrobiono?</text>
+<text x="50" y="201" font-family="sans-serif" font-size="19" fill="#142436">Potwierdzony wkład</text>
+<rect x="50" y="225" width="260" height="60" rx="8" fill="white" stroke="#7186a1"/>
+<text x="65" y="262" font-family="sans-serif" font-size="19" fill="#142436">Opracowano 12 kart</text>
+<text x="50" y="330" font-family="sans-serif" font-size="17" fill="#142436">Nie dopisuj cudzej pracy.</text>
+<text x="50" y="360" font-family="sans-serif" font-size="17" fill="#142436">Nie wymyślaj motywacji.</text>
+<text x="370" y="155" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">2. Komu i jak?</text>
+<text x="370" y="201" font-family="sans-serif" font-size="19" fill="#142436">Zakres uzgodnienia</text>
+<rect x="370" y="225" width="260" height="60" rx="8" fill="white" stroke="#7186a1"/>
+<text x="385" y="250" font-family="sans-serif" font-size="17" fill="#142436">Podziękowanie prywatne</text>
+<text x="385" y="273" font-family="sans-serif" font-size="17" fill="#142436">nie oznacza publikacji.</text>
+<text x="370" y="330" font-family="sans-serif" font-size="17" fill="#142436">Oceń cel i odbiorców.</text>
+<text x="370" y="360" font-family="sans-serif" font-size="17" fill="#142436">Nie ujawniaj bez podstawy.</text>
+<text x="690" y="155" font-family="sans-serif" font-size="24" font-weight="bold" fill="#142436">3. Jak odpowiedzieć?</text>
+<text x="690" y="201" font-family="sans-serif" font-size="19" fill="#142436">Forma dobrowolna</text>
+<rect x="690" y="225" width="260" height="60" rx="8" fill="white" stroke="#7186a1"/>
+<text x="705" y="250" font-family="sans-serif" font-size="17" fill="#142436">Uznaj dobro, nie kupuj</text>
+<text x="705" y="273" font-family="sans-serif" font-size="17" fill="#142436">cudzej zgody.</text>
+<text x="690" y="330" font-family="sans-serif" font-size="17" fill="#142436">Nie żądaj rekomendacji.</text>
+<text x="690" y="360" font-family="sans-serif" font-size="17" fill="#142436">Nie uzależniaj pomocy.</text>
+<rect x="30" y="490" width="940" height="100" rx="14" fill="white" stroke="#7186a1"/>
+<text x="55" y="530" font-family="sans-serif" font-size="22" font-weight="bold" fill="#142436">Prawda o wkładzie ≠ obowiązek podania nazwiska ≠ zgoda na zdjęcie.</text>
+<text x="55" y="566" font-family="sans-serif" font-size="18" fill="#34495e">Rozliczalność i szacunek osób mogą współistnieć.</text>
+<text x="35" y="627" font-family="sans-serif" font-size="16" fill="#34495e">Autorski diagram dydaktyczny, nie procedura prawna ani fundraisingowa.</text>
+</svg>
