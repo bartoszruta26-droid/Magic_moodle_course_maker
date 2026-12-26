@@ -1054,6 +1054,23 @@ Przedstaw przypadek drugiej osobie bez podawania własnej hipotezy wiodącej. Po
 
 ---
 
+### 16.A. Pracownia dokumentacyjna: cztery stany pętli wyników
+
+W [AHRQ, Current State of Diagnostic Safety, część dotycząca badań](https://www.ahrq.gov/diagnostic-safety/resources/issue-briefs/dxsafety-current-state3.html) [11] omówiono znaczenie powiązania wykonania badania z odbiorem, interpretacją oraz dalszym postępowaniem. W poniższej autorskiej pracowni analizujemy wyłącznie dokumentację fikcyjnych przypadków, nie wyniki rzeczywistych badań. Odczytanie raportu nie jest równoznaczne z rozpoznaniem, a przekazanie informacji pacjentowi nie stanowi potwierdzenia wykonania dalszego planu.
+
+| Karta | Dane w fikcyjnym rejestrze | Co udokumentować jako brak lub kolejne działanie |
+| --- | --- | --- |
+| R1 | Wynik widoczny, brak potwierdzenia odbioru | Odbiór niepotwierdzony; właściwy zespół ustala dalszy krok. |
+| R2 | Odbiór potwierdzony, brak interpretacji | Ocena pozostaje otwarta; nie wyciągać wniosków z samej obecności wyniku. |
+| R3 | Ocena zapisana, brak informacji o przekazaniu | Ustalić odpowiedzialność za przekazanie informacji zgodnie z procedurą. |
+| R4 | Przekazano plan, brak potwierdzenia wykonania | Odróżnić zamiar, uzgodnienie i rezultat. |
+| R5 | Druga wersja raportu zastępuje pierwszą | Zachować chronologię, sprawdzić, czy uprawniona osoba oceniła aktualną wersję. |
+| R6 | W trakcie oczekiwania pojawiło się nowe nagłe osłabienie kończyny | Pilna właściwa pomoc ma pierwszeństwo przed uzupełnianiem formularza. Zob. [NICE NG127, zalecenia dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) [16]. |
+
+W ćwiczeniu na 20 syntetycznych raportach wynik dotarł dla 18, odebrano 16, oceniono 14, a zrealizowanie dalszego uzgodnionego kroku potwierdzono dla 12. Liczby odnoszą się do kolejnych podzbiorów tej samej fikcyjnej grupy. Odsetek potwierdzonych realizacji wynosi 12/20 = 60% wszystkich raportów oraz 12/14 ≈ 85,7% ocenionych. Różne mianowniki odpowiadają na różne pytania. Nie jest to pomiar skuteczności klinicznej ani wskaźnik rzeczywistej placówki. Warunkiem zaliczenia jest wskazanie obu mianowników i rozróżnienie czterech stanów.
+
+[H5P: pętla informacji w rozumowaniu klinicznym](h5p/09_05_petla_informacji.h5p) — cztery klikane pola, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia), trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela R1–R6. Pakiet content-only do pilotażu, sprawdzono strukturę archiwum; rzeczywisty import, renderowanie i recenzja kliniczna pozostają otwarte. Nie wykonuje się żadnego badania medycznego.
+
 ## 17. Stacje OSCE
 
 ### Stacja 1. Nagły deficyt ogniskowy
