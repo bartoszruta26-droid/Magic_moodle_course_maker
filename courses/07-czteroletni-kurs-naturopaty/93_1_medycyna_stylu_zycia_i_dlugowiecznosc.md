@@ -99,6 +99,42 @@ W parach przygotuj kartę odczytu metadanych: nazwa wskaźnika, wiek odniesienia
 
 [Pakiet H5P do pilotażu](h5p/93_01_wskazniki_dlugowiecznosci.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne. Alternatywa tekstowa: tabele i opis §§7–8. Nie służy obliczaniu wieku biologicznego ani prognozowaniu życia jednostki. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
 
+## 9. Pracownia F — HLY nie jest tym samym co HALE
+
+Eurostat publikuje wskaźnik Healthy Life Years (HLY). [Metadane zbioru hlth_hlye](https://ec.europa.eu/eurostat/cache/metadata/en/hlth_hlye_esms.htm) [11] (EN; dostęp 26.12.2026) wyjaśniają, że wykorzystywane są dane o umieralności i o zgłaszanych w badaniu EU-SILC ograniczeniach zwykłych czynności z powodów zdrowotnych. Pytanie GALI dotyczy ograniczeń o czasie trwania co najmniej sześciu miesięcy. Oznacza to inną operacjonalizację stanu zdrowia niż w populacyjnym modelu HALE WHO, w którym uwzględnia się utratę zdrowia w sposób ważony. Zbliżone polskie tłumaczenia nazw nie uprawniają do zamiennego stosowania obu wskaźników. Wynik HLY nie mierzy również jakości życia w sensie duchowym, osobistej wartości ani zdolności do każdego konkretnego zadania.
+
+| Wskaźnik | Co opisuje | Przykład niedopuszczalnego wniosku |
+|---|---|---|
+| LE | Oczekiwaną długość życia przy określonych danych o umieralności | „Ta osoba na pewno umrze w tym wieku”. |
+| HALE | Oczekiwane lata w zdrowiu w modelu uwzględniającym ważoną utratę zdrowia | „Ta osoba przeżyje dokładnie tyle lat bez żadnej choroby”. |
+| HLY | Oczekiwane lata bez ograniczeń czynności zgodnie z przyjętą definicją i źródłami | „Każda osoba z rozpoznaną chorobą ma ograniczone uczestnictwo”. |
+
+W parach odszukaj metadane Eurostatu, a następnie opisz definicję i rodzaj danych bez przepisywania obszernych części źródła. Odnotuj, czy wskaźnik dotyczy chwili urodzenia czy pozostałych lat życia w danym wieku. Porównaj z definicjami WHO z §7. Druga osoba wybiera jedną możliwą rozbieżność metodologiczną i tłumaczy, dlaczego nie wolno jej interpretować jako wpływu suplementu, diety, aktywności czy leczenia. Nie zbiera się rzeczywistych odpowiedzi zdrowotnych od obecnych na zajęciach.
+
+## 10. Pracownia G — model metody Sullivana i odczyt mianownika
+
+[Eurostat: Sullivan method](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3ASullivan_method) [12] opisuje łączenie informacji z tablic trwania życia i przekrojowych danych o występowaniu określonego stanu zdrowia. Poniższe ćwiczenie przedstawia wyłącznie uproszczone mnożenie hipotetycznych liczb osobolat przez umowne częstości braku ograniczeń. Nie jest pełną tablicą trwania życia, estymacją HLY żadnego kraju ani indywidualnym pomiarem.
+
+| Umowna grupa wieku | Modelowe osobolata | Udział bez ograniczeń | Osobolata ważone udziałem |
+|---|---:|---:|---:|
+| A | 100 | 0,8 | 80 |
+| B | 60 | 0,6 | 36 |
+| C | 40 | 0,5 | 20 |
+| Razem | 200 | — | 136 |
+
+Udział ważony wynosi 136/200 = 68%. Nieważona średnia udziałów wynosi (80% + 60% + 50%)/3 = 63,33%. Różnica wynika z różnej liczby osobolat, a nie z błędu arytmetycznego. Aby wyznaczyć oczekiwane lata życia bez ograniczeń w pełnej metodzie tablicowej, potrzeba jeszcze odpowiednio zdefiniowanych tablic i mianownika odpowiadającego liczbie osób pozostających przy życiu w wieku odniesienia. Nie przeliczamy 68% na lata życia każdego człowieka i nie wykorzystujemy tego przykładu do oceny rzeczywistej populacji.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| DL7 | Wynik HLY i HALE zestawiono bez podania definicji. | Wpisać osobne metadane obu wskaźników. |
+| DL8 | Samo rozpoznanie choroby uznano za potwierdzenie ograniczenia każdej czynności. | Oddzielić rozpoznanie od zgłaszanej lub ocenianej funkcji. |
+| DL9 | Średnia nieważona trzech grup została nazwana udziałem osobolat. | Użyć odpowiedniego ważenia i opisać mianownik. |
+| DL10 | Brak odpowiedzi w ankiecie uznano za brak ograniczeń. | Nie zastępować niewiadomej kategorią odpowiedzi. |
+| DL11 | Porównanie różnych okresów uznano za indywidualną obietnicę zdrowia. | Oddzielić wskaźnik populacyjny od jednostkowego przebiegu. |
+| DL12 | Wskaźnik zdrowych lat życia użyto jako miary godności człowieka. | Wyjaśnić, że statystyka nie określa wartości osoby. |
+
+Zespoły mają przygotować jednozdaniowy podpis pod tabelą z oznaczeniem „model dydaktyczny”, jednostką, mianownikiem i ograniczeniem interpretacji. Ćwiczenie jest zaliczone po poprawnym rozróżnieniu HLY i HALE, obliczeniu obu średnich i wskazaniu wątpliwości metodologicznej. Nie prowadzi do rekomendacji terapii ani „protokołu długowieczności”.
+
 ## Bibliografia
 
 1. WHO. Healthy ageing and functional ability. https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability
@@ -112,5 +148,8 @@ W parach przygotuj kartę odczytu metadanych: nazwa wskaźnika, wiek odniesienia
 
 9. WHO. [Life expectancy](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/life-expectancy), EN.
 10. WHO. [Healthy life expectancy (HALE)](https://www.who.int/data/gho/data/indicators/indicator-details/GHO/gho-ghe-hale-healthy-life-expectancy), EN.
+
+11. Eurostat. [Healthy life years by sex (hlth_hlye): metadane](https://ec.europa.eu/eurostat/cache/metadata/en/hlth_hlye_esms.htm), EN.
+12. Eurostat. [Glossary: Sullivan method](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Glossary%3ASullivan_method), EN.
 
 Nowe źródła sprawdzono 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Pierwotne sprawdzenie: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej oraz próbnego importu Moodle.
