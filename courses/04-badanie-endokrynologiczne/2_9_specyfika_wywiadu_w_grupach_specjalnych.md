@@ -196,6 +196,160 @@ Pilnej oceny wymagają m.in. silny ból głowy z zaburzeniami widzenia, drgawki,
 
 Ustal wiek ostatniej miesiączki, zmiany cyklu, uderzenia gorąca, poty nocne, zaburzenia snu, nastrój, dolegliwości moczowo-płciowe, libido, bóle stawów, historię złamań i czynniki ryzyka sercowo-naczyniowego. Zapytaj o operacje ginekologiczne, leczenie onkologiczne, terapię hormonalną i przeciwwskazania do określonych metod leczenia.
 
+#### 6.1.1. Warsztat trzech osi: historia krwawień, kontekst medyczny i własne doświadczenie osoby
+
+🌿 **Zadanie praktyczno-teoretyczne:** przygotowanie rzetelnej reprezentacji wywiadu okołomenopauzalnego bez domyślania się daty menopauzy, przyczyny objawu ani właściwego leczenia. Warsztat rozwija krótki wątek z podrozdziału 6.1. Jest przeznaczony do pracy na wymyślonych kartach i rozmowach modelowych, bez prawdziwych danych o zdrowiu, historii menstruacyjnej, seksualności czy zabiegach uczestników. Nie wykonujemy żadnych badań, nie przeprowadzamy interwencji i nie wyznaczamy klinicznych progów. Nie wolno na tej podstawie rozpoznawać menopauzy, zalecać terapii lub decydować o możliwości zajścia w ciążę. W realnej sytuacji gwałtownego pogorszenia potrzebna jest natychmiastowa profesjonalna pomoc, nie ukończenie wywiadu.
+
+##### 1. Dlaczego rozdzielamy trzy osie czasu?
+
+Fizjologiczny okres przejścia menopauzalnego obejmuje zmiany związane z wygasaniem funkcji pęcherzykowej jajników. Menopauza oznacza określony punkt tego procesu, natomiast doświadczenia osoby i ich konsekwencje mogą rozciągać się na dłuższy okres. Historia krwawień jest ważną informacją, ale czas ostatniego zaobserwowanego krwawienia nie zawsze odzwierciedla moment zmiany funkcji jajnika. Według WHO krwawienia mogą ustać w następstwie różnych interwencji medycznych, w tym operacji dotyczących macicy, oraz w związku z pewnymi terapiami hormonalnymi. Wytyczne NICE podkreślają odrębny kontekst wywiadu po usunięciu macicy lub w trakcie stosowania leczenia hormonalnego. Nie jest to jednoznaczne z ustaleniem czasu menopauzy na podstawie samego kalendarza.
+
+W typowym wywiadzie mogą więc występować równolegle trzy odmienne osie. Pierwszą jest historia obserwacji krwawień: co osoba pamięta, co udokumentowano, jaki był zakres zapisu i czy można go odnieść do spontanicznych cykli. Drugą jest oś zdarzeń medycznych: jakie zdarzenie opisano w relacji lub dokumencie, kiedy miało miejsce i czego dokładnie dotyczył opis. Trzecią jest oś doświadczeń: pojawienie się nowych dolegliwości, ich nawroty, uciążliwość, wpływ na sen, zadania, relacje oraz własne cele osoby. Nie należy narzucać jednakowego przebiegu wszystkim osobom; dolegliwości mogą być minimalne albo bardzo obciążające, a ich natężenie i znaczenie w codziennym życiu to sprawy odrębne od terminu użytego w dokumentacji.
+
+Ważna jest również granica prywatności. Nie każda osoba chce ujawniać wszystkie informacje podczas pierwszej rozmowy i nie każda ma dokumentację z dawnych lat. „Nie pamiętam” oznacza brak precyzyjnej relacji, a „nie chcę o tym teraz rozmawiać” jest aktualną preferencją. Żadna z tych odpowiedzi nie oznacza braku objawu, nieprawdziwości wypowiedzi czy automatycznej zgody na udostępnienie danych innym osobom. Lekcja uczy szacunku dla tych różnic i przygotowania jasnej notatki dla profesjonalnego zespołu.
+
+| Oś | Przykładowe dane | Czego z samej osi nie ustalimy? |
+|---|---|---|
+| Obserwacja krwawień | ostatni pamiętany termin, zapis okresu z dziennika, brak ciągłości | czy ostatni wpis jest ostatecznym zdarzeniem biologicznym |
+| Kontekst medyczny | relacja o zabiegu, zakres dostępnego dokumentu, historia terapii | czy zabieg dotyczył wszystkich struktur lub miał określony skutek hormonalny |
+| Doświadczenia | opis odczuć, wpływ na sen i aktywność, aktualny cel | przyczyny dolegliwości, wyniku badania i daty menopauzy |
+
+Wspólną właściwością osi jest to, że każda wymaga zaznaczenia źródła i czasu. Różnią się natomiast rodzajem informacji. W dokumentacji nie powinno być jednego pola „menopauza: tak/nie”, które uczestnik wypełnia na podstawie niepełnych kart. W modelu uczymy się tworzyć trzy oddzielne zapisy pozwalające zespołowi rozpatrzyć sprawę we właściwym zakresie.
+
+##### 2. Rozwiązany przykład: karta W0 i trzy warstwy informacji
+
+W fikcyjnym modelu W0 osoba pamięta krwawienie w miesiącu A. Późniejsze tygodnie nie zostały zapisane w jej kalendarzu. W miesiącu C w notatce organizacyjnej widnieje wpis „przebyta operacja ginekologiczna”, bez dostępnego opisu zakresu. W miesiącu D osoba zgłasza, że często budzi się w nocy z uczuciem gorąca, choć nie potrafi wskazać początku problemu. Jej aktualny cel to omówienie wpływu na funkcjonowanie następnego dnia. W miesiącu E przekazuje, że nie chce obecnie odpowiadać na pytania o życie intymne.
+
+| Krok | Wynik |
+|---|---|
+| 1. Wyodrębnienie zapisów | A: pamiętane krwawienie; C: etykieta operacji; D: zgłoszone wybudzenia; E: preferencja dotycząca rozmowy. |
+| 2. Określenie niepewności | brak dalszych zapisów po A; nieznany zakres operacji; początek doświadczeń nieznany; brak relacji w obszarze objętym odmową. |
+| 3. Rozdzielenie osi | A należy do obserwacji krwawień, C do kontekstu medycznego, D do doświadczeń i funkcji, E do warunków rozmowy. |
+| 4. Opis związku | znamy kolejność przekazanych zapisów, ale nie znamy przyczyn wybudzeń, daty końca funkcji jajnikowej ani daty początku odczucia. |
+| 5. Pytanie do zespołu | osoba chce omówić wpływ wybudzeń; zakres potrzebnych dodatkowych informacji powinien być ustalony przez kompetentny zespół z zachowaniem preferencji rozmówczyni. |
+
+Przygotowany wpis: „W0 pamięta krwawienie w A, dalsza ciągłość kalendarza nie jest znana. W C pojawia się zapis o operacji ginekologicznej, bez określonego zakresu. W D zgłasza wybudzenia z uczuciem gorąca; nie potrafi określić początku, wskazuje jednak ich wpływ na funkcjonowanie kolejnego dnia. Nie chce teraz omawiać życia intymnego. Prośba dotyczy rozmowy z właściwym zespołem o zgłoszonych dolegliwościach i ich wpływie na codzienność”.
+
+Ten wpis nie przypisuje menopauzy, przyczyny dolegliwości ani rozpoznania z dziedziny snu lub zdrowia psychicznego. Zawiera jednak rzeczywisty rezultat wywiadu: opis zakresu danych i aktualnego celu. W razie pojawienia się nowego dokumentu dotyczącego C wolno zaktualizować zakres tej osi. Nie należy przepisywać historii relacji D ani traktować nowej informacji o zabiegu jako dowodu pochodzenia doświadczeń.
+
+```mermaid
+flowchart TD
+ A[Wiadomość o okresie okołomenopauzalnym] --> B[Oś obserwacji krwawień]
+ A --> C[Oś kontekstu medycznego]
+ A --> D[Oś doświadczeń i funkcjonowania]
+ B --> E[Znany zakres i niepewność]
+ C --> E
+ D --> E
+ E --> F[Uzgodnione pytanie do zespołu]
+ G[Nagłe zagrożenie] --> H[Natychmiastowa pomoc profesjonalna]
+```
+
+**Podpis i alt autorskiego schematu:** Trzy równoległe osie wywiadu obejmują historię obserwacji krwawień, kontekst medyczny oraz doświadczenia i funkcjonowanie. Dane łączymy w zapis znanego zakresu, niepewności i pytania uzgodnionego do rozpatrzenia przez zespół. Aktualne zagrożenie ma niezależną ścieżkę natychmiastowej profesjonalnej pomocy. Diagram nie jest algorytmem diagnozy.
+
+##### 3. Pracownia A: ostatni zapis nie musi oznaczać ostatniego zdarzenia
+
+Na papierze znajdują się trzy fikcyjne karty, które różnią się wyłącznie statusem pamięci i obserwacji. Nie zawierają danych o osobach rzeczywistych.
+
+| Karta | Treść |
+|---|---|
+| A1 | „Mam wpis o krwawieniu w A, kalendarz kończy się w B. Później nie prowadziłam notatek”. |
+| A2 | „Pamiętam brak krwawienia w całym okresie B–D; przed B wpisów nie mam”. |
+| A3 | „Po zdarzeniu medycznym E: w drugim dokumencie widnieje opis braku krwawień, bez ustalonego zakresu zdarzenia E”. |
+| A4 | „W nowym kalendarzu zapisano pojedynczą wiadomość dotyczącą okresu F, jednak autor oznaczył charakter zdarzenia jako nieustalony”. |
+
+A1. Rozpisz dla każdej karty cztery pola: moment relacji, okres, którego dotyczy relacja, źródło i co pozostaje nieznane. Jeżeli nie ma daty rozmowy, zapisz „niepodana”, nie przypisuj jej ostatniego miesiąca kalendarza. W A1 granica obserwacji nie jest automatycznie końcem zdarzeń. W A2 wiemy, jaki okres obejmuje relacja o braku zdarzenia, ale nie wiemy nic o okresach wcześniejszych i późniejszych. W A3 osobno zachowujemy zapis o nieustalonym zdarzeniu E i zapis o krwawieniach. A4 nie pozwala jeszcze nazwać zdarzenia.
+
+A2. Zbuduj tabelę dwóch kolumn: „wolno stwierdzić” oraz „nie wolno wnioskować”. Dla kart A1–A4 przygotuj po jednym zdaniu w każdej kolumnie. Przy A2 nie utożsamiaj relacji o braku krwawienia z potwierdzeniem braku funkcji jajnika. Przy A3 nie zgaduj, jaka operacja miała miejsce. W A4 nie wnioskuj z nazwy kalendarza o charakterze wpisu.
+
+A3. Napisz trzy neutralne pytania, które służą wyłącznie ustaleniu znaczenia kart. Pierwsze pytanie ma ustalić granicę pamięci, drugie źródło opisu E i trzecie znaczenie wpisu F. Nie używaj pytań sugerujących, takich jak „to już wtedy była menopauza, prawda?”. Celem jest wyjaśnienie rodzaju wiadomości, bez próby ustalenia rozpoznania.
+
+A4. Fikcyjna osoba odpowiada na jedno pytanie „nie pamiętam”, na drugie „wolę wrócić do tego podczas konsultacji”. Zapisz te odpowiedzi odrębnie; w pierwszej brak wiedzy, w drugiej preferencja czasu rozmowy. Nie zamieniaj ich na zwrot „wywiad ujemny” i nie stosuj oceniających określeń dotyczących osoby.
+
+##### 4. Pracownia B: zdarzenie medyczne, jego zakres i chronologia
+
+Różne zabiegi lub terapie mogą wpływać na możliwość obserwacji krwawień. Nie każdy zabieg dotyczący macicy jest zabiegiem dotyczącym jajników. Dlatego nie wolno rozszerzać znaczenia ogólnego wpisu bez ustalenia jego zakresu. Mechanizm biologiczny oraz aktualne znaczenie kliniczne ocenia kompetentny zespół. W modelu uczymy się wyłącznie odróżniać zakres opisu.
+
+| Karta | Informacja |
+|---|---|
+| B1 | „Operacja dotycząca macicy w A; dokument nie opisuje jajników”. |
+| B2 | „Zabieg opisany w karcie jako dotyczący jajników, data C; brak danych o jego dokładnym zakresie”. |
+| B3 | „Notatka o terapii hormonalnej w D; informację spisano w F, przerwy nieustalone”. |
+| B4 | „W F osoba wspomina początek odczuwania gorąca, określając go jako wcześniejszy niż F”. |
+
+B1. Przydziel każdą kartę do osi i zaznacz, gdzie w obrębie osi istnieje odrębny czas zdarzenia i czas spisania informacji. W B3 data D należy do opisu terapii, a F do sporządzenia notatki. W B4 termin F jest momentem relacji, nie dokładnym początkiem doświadczenia.
+
+B2. Przygotuj krótkie streszczenie, które nie scala B1 i B2 w jedną operację. Nie wprowadzaj informacji o obustronności, zachowanej funkcji, rodzaju zabiegu czy następstwach hormonalnych, jeżeli nie zawiera ich karta. Zapis dotyczący macicy nie rozstrzyga zakresu operacji jajników. To nie jest brak wiedzy uczestnika, lecz świadomie zaznaczona granica dokumentu.
+
+B3. W nowej fikcyjnej karcie B5 z miesiąca G pojawia się dopisek, że data D opisywała pierwszą rozmowę o terapii, a nie jej rzeczywiste rozpoczęcie. Zaktualizuj pole B3 bez usuwania poprzedniej informacji o dacie sporządzenia F. Wskaż, jak zmieniła się możliwość zestawienia początku terapii z początkiem odczucia gorąca. Nie jest teraz możliwe porównanie początku terapii z doświadczeniem, ponieważ oba początki pozostają nieustalone. Nie wnioskuj o wpływie terapii, nie zalecaj jej rozpoczęcia, zakończenia ani modyfikacji.
+
+B4. Napisz jedno zdanie przeznaczone do zespołu i jedno zdanie do samej osoby. Zespół ma otrzymać status danych i pytanie o właściwą ocenę. Osoba ma otrzymać informację, że jej doświadczenie jest zapisane niezależnie od niekompletnej historii medycznej. Nie sugeruj, że brak mechanizmu oznacza brak problemu.
+
+##### 5. Pracownia C: częstość, uciążliwość i funkcjonowanie
+
+Nie każda częsta dolegliwość jest dla osoby najważniejsza. Rzadziej zgłaszane doświadczenie może znacznie utrudniać wykonywanie potrzebnych czynności; liczne epizody mogą być przez osobę odbierane jako niewielkie obciążenie. Częstość, subiektywna uciążliwość i wpływ na zadania są odrębnymi domenami. W fikcyjnym modelu każdą ocenę opisujemy słowami, nie używamy skal klinicznych ani progów. W tabeli nie ma rzeczywistych danych o zdrowiu.
+
+| Karta | Opis doświadczenia | Częstość według relacji | Znaczenie według osoby |
+|---|---|---|---|
+| C1 | Uczucie gorąca | często | niewielkie utrudnienie spotkań z przyjaciółmi |
+| C2 | Wybudzenie w nocy | sporadycznie | duże utrudnienie porannego obowiązku |
+| C3 | Zmiana nastroju | nie podano | osoba nie chce przypisać oceny |
+| C4 | Uciążliwość dolegliwości innych niż powyższe | nie podano | osoba pyta o możliwość omówienia prywatnie |
+
+C1. Ułóż odpowiedź na pytanie „co dla osoby C ma największe znaczenie?”. Nie wybieraj automatycznie często występującego odczucia, tylko oprzyj się na wyrażonych priorytetach. C2 utrudnia poranny obowiązek według relacji osoby, C3 nie ma oceny, a C4 zawiera pytanie o warunki rozmowy. Można zwrócić uwagę na znaczenie C2, ale nie przypisywać innym domenom niepotwierdzonego znaczenia.
+
+C2. Ułóż neutralne pytanie o to, co osoba ma na myśli mówiąc „duże utrudnienie”. Następnie zaproponuj otwarte pytanie o aktualny cel konsultacji. Model służy wyłącznie nauce rozmowy: nie zaleca się sposobu redukcji dolegliwości, leków ani zmian zachowania. Zachowaj możliwość odmowy odpowiedzi i nie oczekuj, że wszystkie osoby w podobnym okresie życia powinny mieć taki sam zestaw doświadczeń.
+
+C3. W następnym tygodniu osoba w karcie C5 pisze „poranne obowiązki są teraz inne; niezależnie od tego wybudzenia nadal opisuję jako sporadyczne”. Wyjaśnij różnicę między zmianą kontekstu działania a zmianą częstości doświadczenia. W takim materiale nie wolno automatycznie opisać poprawy lub pogorszenia stanu zdrowia. Można udokumentować zmianę obowiązków i utrzymanie się opisu częstości, bez przesądzania, czy uciążliwość jest taka sama.
+
+C4. Dwóch uczestników czyta przygotowany komunikat. Pierwszy odgrywa osobę, która chce omówić poranny obowiązek, drugi prowadzącego, który zrozumiał „najważniejsze są częste uderzenia gorąca”. Porównajcie znaczenie. Poprawcie komunikat tak, aby jasno przekazywał własny priorytet C2, a nie priorytet wybrany na podstawie częstości przez prowadzącego. Nie wykorzystuj doświadczeń prywatnych uczestników; kopiuj wyłącznie treści fikcyjnych kart.
+
+##### 6. Pracownia D: język włączający i granice poufności
+
+W fikcyjnym formularzu N1 pojawia się etykieta „kobieta, dlatego wszystkie pytania dotyczące cyklu są obowiązkowe”. Własna preferencja osoby N1 dotyczy krótkiej rozmowy i pominięcia obszaru życia intymnego na tym etapie. Przygotuj neutralne powitanie i jedno pytanie o zakres rozmowy. Możesz użyć sformułowania „Które kwestie chciałaby Pani teraz omówić, a które zostawić na inną rozmowę?”, jeśli taka forma adresowania została uzgodniona. Nie narzucaj formy adresowania, nie wywódź historii rozrodczej z wyglądu ani płci psychologicznej. Osoby o różnych tożsamościach mogą doświadczać przejścia menopauzalnego; zakres wywiadu wynika z konkretnej sytuacji i celu, nie ze stereotypu.
+
+W kolejnej karcie krewny chce otrzymać pełną treść rozmowy, a osoba zaakceptowała wyłącznie przekazanie informacji o terminie kontaktu. Napisz krótkie wyjaśnienie ograniczenia w symulacji: zakres zgody dotyczy terminu i nie obejmuje danych omawianych prywatnie. Nie twórz deklaracji prawnych o wszystkich sytuacjach; rzeczywiste zasady placówki i prawa są przedmiotem kompetentnej weryfikacji. W ćwiczeniu nie wykonuje się żadnego rzeczywistego przekazania.
+
+🚩 Dodatkowa karta D2 przedstawia nagłe gwałtowne pogorszenie i zaburzenie świadomości. Nie próbujemy wiązać tego z menopauzą ani odgrywać badania. Jedno zdanie: przerywamy pracę i priorytetem jest natychmiastowa profesjonalna pomoc. W realnym zdarzeniu nie czekamy na dokończenie osi czasu lub potwierdzenie rozpoznania.
+
+##### 7. Klucz samokontroli i rubryka
+
+- A: A1 ostatni wpis w A, granica kalendarza B, późniejsza historia nieznana. A2 relacja o braku krwawienia w B–D, brak podstaw do ustalenia funkcji jajnikowej. A3 etykieta zdarzenia E i relacja o krwawieniach, zakres E nieznany. A4 zdarzenie F opisane, charakter nieustalony. Przy „nie pamiętam” brak wiedzy, przy „wolę wrócić” preferencja.
+- B: B1 i B2 dotyczą dwóch zapisów o różnym zakresie; nie rozciągamy pierwszego na jajniki. B3 D jako rozmowa po korekcie, F jako wpis, rzeczywisty początek nieustalony. B4 F moment zgłoszenia, nie początek dolegliwości. Nie ma materiału do przypisania związku przyczynowego.
+- C: C2 to własna relacja o istotnym wpływie na poranny obowiązek; C1 duża częstość, lecz mała uciążliwość. C3 brak oceny i niechęć do jej przypisywania, C4 prośba o warunki rozmowy, nie wynik. Nowy układ obowiązków nie zmienia automatycznie częstości ani funkcji hormonalnej.
+- D: zapytanie o preferowaną formę zwracania się i zakres jest poprawne, wymuszanie intymnych odpowiedzi nie. Ograniczony termin nie oznacza zgody na całą treść. Przy nagłym pogorszeniu pomoc ma pierwszeństwo.
+
+| Element | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Historia obserwacji | rozdzielone zdarzenie i zapis | jeden brak | automatyczna data menopauzy |
+| Kontekst medyczny | właściwy zakres B1–B5 | niedookreślony zakres | wymyślony zabieg/terapia |
+| Doświadczenie | oddziela częstość, uciążliwość i funkcję | częściowo uogólnia | przypisuje cudzy priorytet |
+| Prywatność | respektuje odmowę i zakres informacji | wymaga doprecyzowania | przekazuje całość bez zgody |
+| Bezpieczeństwo | natychmiastowa profesjonalna pomoc | nieprecyzyjny przekaz bez zwłoki | opóźnia pomoc dla wywiadu |
+
+Zaliczenie dydaktyczne 8/10 oraz pełne 2 punkty za bezpieczeństwo; naruszenie prywatności wymaga omówienia i ponownej symulacji. Nie jest to ocena kompetencji do samodzielnych czynności medycznych.
+
+##### 8. Specyfikacja H5P (tekst, nieoperacyjna)
+
+Question Set z czterema pytaniami jednokrotnego wyboru, po 1 punkcie, bez limitu czasu, próba powtarzalna po informacji zwrotnej. Nie potwierdzono istniejącego kompatybilnego formatu H5P w tym kursie ani manifestu i zależności; treść stanowi pełną specyfikację, nie gotowy pakiet.
+
+1. W A1 ostatni wpis jest w A. Czy ustala ostatnie zdarzenie? **Nie – kalendarz kończy się, później brak zapisu.** Tak – błędnie: wpis nie ustala zdarzeń poza obserwacją. Brak zainteresowania osoby – błędnie: nie podano powodu.
+2. B1 opisuje macicę. Co wolno zapisać? **Zakres dokumentu dotyczy macicy.** Usunięto oba jajniki – błędnie: nie podano. Funkcja jajników zachowana – błędnie: także poza zakresem.
+3. C2 jest sporadyczne, lecz istotne dla obowiązku. Co opisujemy? **Częstość i własny wpływ osobno.** Najmniej ważne – błędnie: rzadkość nie oznacza małego znaczenia. Ustalona przyczyna – błędnie: nie określono.
+4. D2 opisuje gwałtowne pogorszenie i zaburzenie świadomości. Co ma priorytet? **Natychmiastowa profesjonalna pomoc.** Wyjaśnienie osi czasu – błędnie: nie opóźniać. Ustalenie menopauzy – błędnie: nie warunkuje pomocy.
+
+Alternatywa tekstowa: opiekun kursu odczytuje wszystkie opcje bez wyróżniania poprawnej przed odpowiedzią; uczestnik odpowiada tekstem lub wskazaniem. Kryterium i feedback nie zależą od słuchu, wzroku, koloru czy filmu. Nie testowano importu.
+
+##### 9. Materiały źródłowe i multimedialne
+
+- WHO, [Menopause](https://www.who.int/news-room/fact-sheets/detail/menopause), 16.10.2024, EN, publiczne źródło urzędowe o różnorodności doświadczeń i kontekście ustania miesiączek. Dostępna także [wersja rosyjska](https://www.who.int/ru/news-room/fact-sheets/detail/menopause), RU; do porównania terminologii, nie nowej treści klinicznej.
+- NICE, [Menopause: identification and management, NG23, rekomendacje](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations), EN, publiczne zalecenia instytucjonalne aktualizowane do 2026; podstawa rozróżnienia kontekstu zabiegu, terapii oraz zindywidualizowanego wywiadu. Nie przenosimy wskazań leczniczych ani progów.
+- The Menopause Society, Stephanie Faubion, [Menopause and the Workplace](https://www.youtube.com/watch?v=uVksgRaWjVw), 06.11.2024, EN, film ekspercki o funkcjonowaniu w pracy, publiczna strona, licencja ponownego użycia niepotwierdzona.
+- International Menopause Society, Marla Shapiro i Nick Panay, [Menopause and Hormone Therapy: Current Perspectives and Controversies](https://www.youtube.com/watch?v=hWBJCNDIBpE), 18.10.2024, EN, rozmowa specjalistyczna o indywidualnym kontekście i decyzjach; w lekcji wyłącznie kontekst komunikacji, nie wskazania do terapii. Publiczna strona, licencja niepotwierdzona.
+- Grupa LUX MED, Marta Bęczkowska, [Menopauza: pierwsze objawy, perimenopauza i co może Ci pomóc?](https://www.youtube.com/watch?v=S7hiZHVHUug), 17.04.2026, PL, film edukacyjny komercyjnego świadczeniodawcy; wyłącznie porównanie języka stosowanego w komunikacji i opisu doświadczeń. Publiczna strona, licencja niepotwierdzona, nie źródło indywidualnych zaleceń.
+
+Metadane i linki sprawdzono 26.12.2026. Nagrania nie zostały odtworzone ani pobrane, nie zweryfikowano licencji i dostępności w każdej jurysdykcji. Oglądanie jest dobrowolne; zadania rozwiązuje się na podstawie powyższych kart. Diagram i tabele są autorskie; nie kopiujemy grafik, filmów i muzyki. Przed użyciem dydaktycznym wymagana niezależna specjalistyczna recenzja.
+
+
 ### 6.2. Nie przypisuj każdego objawu menopauzie
 
 Zmęczenie, kołatanie serca, zaburzenia snu, zmiany masy ciała i obniżenie nastroju mają wiele możliwych przyczyn. Krwawienie po menopauzie wymaga diagnostyki, a nie uspokojenia pacjentki samym wyjaśnieniem hormonalnym. Nowe objawy ogniskowe, guz, ból lub niewyjaśniona utrata masy ciała również wymagają odrębnej oceny.
