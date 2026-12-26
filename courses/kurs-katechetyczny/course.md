@@ -5805,7 +5805,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 101.2. Ryt rzymski
 - Plik: `101_02_ryt_rzymski.md`
-- Status: materiał praktyczny w rozbudowie (1857 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
+- Status: materiał praktyczny (2531 słów treści); rekonstrukcja robocza do porównania z oryginałem i recenzji
 - [Materiał praktyczny](101_02_ryt_rzymski.md)
 - [Bank pytań GIFT](question-bank/101_02.gift)
 - [Pakiet H5P do pilotażu](h5p/101_02_metryka_rytu.h5p)

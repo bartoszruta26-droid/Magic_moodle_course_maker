@@ -125,8 +125,42 @@ Na koniec przygotuj jedną krótką kartę weryfikacji. Zapisz: termin, dokument
 
 Alternatywa tekstowa: ryt to tradycja liturgiczna; język określa język tekstu, nie jego status; edycja wymaga metryki i właściwego kontekstu; norma wymaga sprawdzenia aktualnej podstawy i zakresu. Pytania sprawdzają rozpoznanie skanu historycznego, aktu zmieniającego kanon oraz granic teoretycznej formacji. Wariant tekstowy wystarcza do wykonania zadania bez oglądania animowanych przejść. Nie ocenia się poprawności modlitw ani gestów.
 
-Pakiet 506022 B jest content-only, oparty na Column 1.22, Image Hotspots 1.11, Image Slider 1.1 i MultiChoice 1.16, z zależnościami wskazanymi w manifeście. Pięć własnych grafik; bez kopiowania mszału. Sprawdzono strukturę archiwum i sumy kontrolne; działanie na konkretnym Moodle, animacje przejścia, dostępność i import wymagają pilotażu. Nie potwierdzono renderowania ani zgodności docelowej instalacji.
+Pakiet 630389 B jest content-only, oparty na Column 1.22, Image Hotspots 1.11, Image Slider 1.1 i MultiChoice 1.16, z zależnościami wskazanymi w manifeście. Pięć zachowanych autorskich grafik oraz dodana animacja GIF (4 klatki, 3,2 s, jeden przebieg bez zapętlenia); trzy wcześniejsze pytania zachowano. Bez kopiowania mszału. Sprawdzono strukturę archiwum i sumy kontrolne; działanie na konkretnym Moodle, animacje przejścia i odtwarzanie GIF, dostępność i import wymagają pilotażu. Nie potwierdzono renderowania ani zgodności docelowej instalacji.
 
+
+## 10. Pracownia szósta: jak uczyć o księdze liturgicznej bez mieszania funkcji dokumentów
+
+Prowadzący przygotowuje zestaw czterech modelowych materiałów: stronę katalogową dawnej książki, współczesny oficjalny dokument, komentarz teologiczny i autorski konspekt zajęć. Sam wygląd materiału nie określa jego urzędowego charakteru. Dokument umieszczony w archiwum może być oryginalnym źródłem historycznym także wtedy, gdy nie jest aktualną podstawą praktyki. Z kolei przepis w nowym opracowaniu może być przepisany błędnie albo bez późniejszego uzupełnienia. Uczestnik rozpoznaje zatem nie tylko treść, lecz również sposób jej udostępnienia, datę, autora oraz funkcję w danej sytuacji.
+
+### Porównanie różnych rodzajów źródeł
+
+| Źródło modelowe | Właściwe pytanie | Uzasadniona granica wniosku |
+|---|---|---|
+| Rekord biblioteki | Co wiadomo o zachowanym egzemplarzu i jego wydaniu? | Opis katalogowy nie decyduje o współczesnym użyciu. |
+| Oficjalny tekst normatywny | Jaki ma zakres, datę i rodzaj rozstrzygnięcia? | Trzeba sprawdzić aktualizacje i dokładny kontekst. |
+| Komentarz formacyjny | Jak wyjaśnia sens i znaczenie liturgii? | Nie nadajemy refleksji automatycznie mocy samodzielnego przepisu. |
+| Konspekt dydaktyczny | Których pojęć mają nauczyć się uczestnicy? | Ukończenie ćwiczenia nie nadaje kompetencji liturgicznych. |
+
+W oficjalnym [komunikacie Dykasterii Kultu Bożego i Dyscypliny Sakramentów z 29 czerwca 2022 r.](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2022/06/29/220629d.html) podkreślono medytacyjny, formacyjny charakter listu *Desiderio desideravi*. Porównaj to z celem samego [listu w języku polskim](https://www.vatican.va/content/francesco/pl/apost_letters/documents/20220629-lettera-ap-desiderio-desideravi.html). Wybierz jeden akapit dotyczący rozumienia sensu liturgii i zapisz jego temat własnymi słowami. Nie opracowujemy na tej podstawie nowej instrukcji celebracji. W drugim kroku otwórz *Sacrosanctum Concilium* i wskaż punkt dotyczący kierowania liturgią przez właściwą władzę. Różne cele dokumentów nie wykluczają, że wzajemnie się uzupełniają; nie są jednak wymienne.
+
+### Sześć kart redakcyjnych i organizacyjnych
+
+1. **R13:** autor konspektu kopiuje tytuł dokumentu, ale nie podaje daty. Uzupełnij metrykę na podstawie oficjalnego rekordu. Jeżeli nie ma tego rekordu, podaj stan braku weryfikacji.
+2. **R14:** do historycznego skanu dołączono współczesny opis bez wskazania autora. Rozdziel opis i egzemplarz, nie przypisuj późniejszego komentarza twórcom księgi.
+3. **R15:** uczestnik objaśnia po polsku wyrażenie z łacińskiego dokumentu. Oznacz wypowiedź jako parafrazę dydaktyczną; nie przedstawiaj jej jako zatwierdzonego tekstu do użytku liturgicznego.
+4. **R16:** dwie osoby nie zgadzają się co do znaczenia danego symbolu. Zamiast przypisywać im niewłaściwe motywacje, ustal źródła i rozdziel dane od hipotez. Nie rozstrzygaj sporu poprzez odgrywanie czynności liturgicznych.
+5. **R17:** osoba z ograniczeniem wzroku nie widzi miniatury historycznej księgi. Umożliw równoważne zadanie z metryką i opisem alternatywnym. Nie obniżaj oceny dlatego, że nie może wskazać detalu obrazu.
+6. **R18:** prowadzący chce zapisać, że udzielił wszystkim uczestnikom uprawnienia do określonej posługi. Skoryguj opis na rezultat edukacyjny, który rzeczywiście można sprawdzić: odróżnianie źródeł, terminów i kompetencji. Faktyczne kwestie posługi podlegają odrębnym zasadom.
+
+### Ocena zadania w dwóch próbach
+
+W pierwszej próbie uczestnik otrzymuje materiał, którego tytuł i funkcja są jasno określone. W drugiej otrzymuje inny materiał zawierający brakujące pole metryki. Tym razem właściwą odpowiedzią może być wskazanie niewiadomej. Prowadzący sprawdza zmianę jakości uzasadnienia, nie liczbę wyuczonych dat. W każdej próbie uczestnik podaje rodzaj źródła, jego zakres, konkretne pytanie do dokumentu i jedno ograniczenie wynikające z dostępnych informacji. Jeśli zaproponował wniosek wykraczający poza źródło, powinien otrzymać szczegółową wskazówkę do korekty. Wynik zaliczenia dotyczy umiejętności analizy, nie oceny życia duchowego lub formalnych kompetencji kościelnych.
+
+Zakończ pisemnym planem kolejnego ćwiczenia, które można przeprowadzić z materiałami tekstowymi i równoważnym opisem grafiki. Wybierz jedno pojęcie z poprzednich części, określ jego źródło i dopuszczalny wniosek. Nie odgrywaj czynności zastrzeżonych, nie przygotowuj na zajęciach modlitw jako zastępczych formuł liturgicznych. Zwróć uwagę na kulturowe piękno i wartość źródła historycznego, a zarazem na prawdę o jego dacie oraz przeznaczeniu.
+
+### Notatka końcowa dla kursanta
+
+Wpisz do arkusza dokładne źródło swojej odpowiedzi i zaznacz, czy korzystasz z tekstu normatywnego, wydania historycznego, dokumentu formacyjnego czy objaśnienia. Jeżeli odpowiedź oparta jest na dwóch źródłach, wskaż, jaką odrębną rolę pełni każde z nich. Nie łącz ich w jeden fikcyjny cytat. W przypadku niepewności co do wersji dokumentu przygotuj pytanie do osoby prowadzącej i do czasu wyjaśnienia oznacz wniosek jako roboczy. Dzięki temu kolejny czytelnik będzie mógł zweryfikować zarówno użyty tekst, jak i granicę interpretacji. Uczciwa informacja o braku jest poprawniejsza od pozornej pewności.
 
 ## Źródła
 
