@@ -49,6 +49,124 @@ W art. 17 oraz 22 norm można przeczytać o formule *Nihil obstat* i o granicach
 
 Pozwala to wyjaśnić typowe nieporozumienie: sformułowanie „nie ma przeszkód” w odpowiednim rodzaju orzeczenia nie jest tym samym, co „przyczyna nadprzyrodzona jest dowiedziona naukowo”. Nie oznacza też, że osoba, która nie przyjmuje prywatnej relacji, odrzuca z tego powodu całą wiarę chrześcijańską. Zakres poszczególnej formuły należy ustalać z dokumentu, a nie ze skróconego nagłówka w mediach.
 
+### 4.1. 🧭 Pracownia lektury sześciu formuł: przedmiot, zakres i status decyzji
+
+**Cel:** umieć odczytać z dokumentu różne rodzaje ocen, nie sprowadzać ich do skali „niewiara–wiara”, odróżnić zapowiedź lub propozycję od zatwierdzonego tekstu oraz napisać rzetelny nagłówek informacyjny. W żadnym z ćwiczeń nie stosujemy formuł do rzeczywistych doniesień, osób, wspólnot, miejsca kultu ani do własnych przeżyć uczestnika. Nie uczymy wydawania orzeczeń, prowadzenia postępowań czy organizowania praktyk. Zadaniem jest analiza opublikowanego tekstu i jego zakresu. Oceniamy argumentację, nie przynależność wyznaniową ani zgodność osobistych przekonań z nauką Kościoła.
+
+#### 📖 Dwie osie, których nie wolno utożsamiać
+
+Tekst norm Dykasterii Nauki Wiary z 17 maja 2024 r. w części I, numerach 16–23, przedstawia sześć formuł [8]. Trzeba odróżnić numerację tej części od artykułów części II: na przykład nr 17 opisuje formułę *Nihil obstat*, natomiast art. 18 wymienia sześć formuł w innym kontekście tekstu. Ta drobna różnica jest praktycznie ważna w pracy z cytowaniem dokumentów. Wskazanie „17” bez oznaczenia części może odsyłać czytelnika do innego zagadnienia. Podobnie podpis dokumentu, data jego zatwierdzenia, data publikacji i data wejścia w życie to różne informacje źródłowe. W tym warsztacie odnosimy się do brzmienia konkretnego dokumentu z 2024 r., nie próbujemy rozstrzygać aktualnego statusu jakiejkolwiek sprawy ani stosować go samodzielnie.
+
+W nauce katolickiej, według KKK 66–67 [9], treść definitywnego Objawienia i możliwe znaczenie późniejszych prywatnych relacji są różne. To stanowisko doktrynalne; nasz diagram nie jest jego ponownym ustanowieniem. Dokument z 2024 r. natomiast opisuje określony rodzaj roztropnej oceny związanej z doniesieniami o domniemanych zjawiskach nadprzyrodzonych. Zasadniczo taka ocena nie ma postaci potwierdzenia ich nadprzyrodzonego pochodzenia; tekst odnotowuje szczególną możliwość procedury autoryzowanej przez papieża (nr 23). Nie należy więc czytać sześciu nazw jako kolejnych stopni dochodzenia do automatycznego potwierdzenia cudu. Nie są też nazwami poziomów wiary poszczególnych osób.
+
+Autorskie zestawienie poniżej opisuje różnice semantyczne w części I dokumentu. Jest parafrazą, nie przekładem urzędowym, przepisem, wzorem decyzji ani checklistą pozwalającą komukolwiek zastosować te formuły do przypadków z życia.
+
+| Formuła w dokumencie | Z jakim zagadnieniem wiąże ją tekst? | Czego nie oznacza sama nazwa? |
+|---|---|---|
+| *Nihil obstat* (nr 17) | Pozytywna wartość duchowa i brak dostrzeżonych istotnych przeszkód dla ograniczonego, roztropnego korzystania | Nie jest z tego powodu empirycznym dowodem cudu ani nakazem wiary |
+| *Prae oculis habeatur* (nr 18) | Wartościowe elementy współistniejące z trudnościami lub obawami wymagającymi dalszej uwagi | Nie jest oceną bez zastrzeżeń |
+| *Curatur* (nr 19) | Problematyczne aspekty rozwiniętego już zjawiska, przy jednoczesnych dostrzegalnych owocach; delikatność odpowiedzi | Nie uzasadnia wniosku, że cała treść została przyjęta |
+| *Sub mandato* (nr 20) | Problemy związane ze sposobem wykorzystywania zjawiska; odróżnienie go od pewnych pozytywnych aspektów | Nie ustanawia domniemania potwierdzonej nadprzyrodzoności |
+| *Prohibetur et obstruatur* (nr 21) | Poważne trudności prowadzące do sprzeciwu wobec przyjmowania danego zjawiska | Nie jest automatycznie rozstrzygnięciem natury każdego opisanego zdarzenia |
+| *Declaratio de non supernaturalitate* (nr 22) | Ocena braku nadprzyrodzoności, oparta według tekstu na zweryfikowanej podstawie faktograficznej | Nie oznacza jedynie braku informacji ani osądu wszystkich czytelników relacji |
+
+Zauważ różnicę między ostatnimi dwiema nazwami. W dokumencie odrzucenie przyjmowania danego zjawiska i stwierdzenie jego nienadprzyrodzoności nie są tym samym twierdzeniem. Pierwsze może wiązać się z poważnymi zagrożeniami lub trudnościami w określonym przypadku. Drugie, jako twierdzenie o naturze zjawiska, ma według nr 22 odmienną podstawę. Nie próbujemy wyprowadzać jednej formuły z drugiej przy braku tekstu właściwej oceny. Również różnica między *Curatur* i *Sub mandato* przypomina, że zakres problemu może dotyczyć samego zjawiska i jego związanych aspektów albo sposobu jego używania. Nie da się ich uporządkować jednym licznikiem „pozytywnych elementów minus negatywne”. Ta tabela służy analizie języka, nie podejmowaniu decyzji.
+
+Druga oś to **status dokumentu**. Art. 18–21 rozróżniają stanowisko proponowane i ocenę poddaną zatwierdzeniu przez Dykasterię, z określonym sposobem przekazywania informacji. Wniosek autora artykułu o tym, że proponowana formuła jest już ostateczna, wymaga więc niezależnej informacji o statusie źródła. Nie odtwarzamy procedur ani nie przygotowujemy dokumentów urzędowych; zajmujemy się wyłącznie czytaniem istniejących tekstów. Autor blogu, świadek, wykładowca, tłumacz i uczestnik kursu nie zyskują kompetencji orzeczniczych dzięki znajomości łacińskich nazw. O oficjalnym zakresie decyduje dokument właściwej władzy, a nie deklaracja redaktora.
+
+```mermaid
+flowchart TD
+ A["Czytamy dokument: nr, data, przedmiot"] --> B["Treść oceny: jaka formuła?"]
+ A --> C["Status: propozycja, zatwierdzenie, publikacja"]
+ B --> D["Zakres: owoce, trudności, sposób użycia, dowody"]
+ C --> E["Kto i co rzeczywiście potwierdził?"]
+ D --> F["Notatka redakcyjna bez własnego orzeczenia"]
+ E --> F
+```
+
+**Tekst alternatywny:** rozpoczynamy od identyfikacji dokumentu, numeru, daty i przedmiotu. Osobno odczytujemy treść formuły (dotyczącą m.in. wartości duchowej, problemów, użycia lub podstawy faktograficznej) oraz status tekstu (propozycja, potwierdzony dokument, publikacja). Dopiero po rozdzieleniu tych dwóch osi sporządzamy ograniczoną notatkę redakcyjną, nie własną decyzję.
+
+![Mapa dwóch osi lektury: rodzaj twierdzenia, status dokumentu i granica notatki redakcyjnej.](rozeznanie-dwie-osie-dokumentu.svg)
+
+*Rycina autorska. Nie przedstawia hierarchii kościelnej ani procedury wydawania decyzji.*
+
+#### 🧪 Przykład rozwiązany: trzy kartki na biurku redaktora
+
+Prowadzący daje trzy całkowicie fikcyjne kartki. Karta R1 jest notatką opisującą zamiar autora artykułu zacytowania formuły *Curatur*, bez jakiegokolwiek źródłowego dokumentu. R2 jest streszczeniem komunikatu, które w jednym zdaniu mówi o utrzymujących się problemach i dostrzeganych owocach. R3 jest przesłanym linkiem opisanym jako „potwierdzone orzeczenie”, ale nie pozwala ustalić daty, autora oraz zakresu tekstu. Żadna kartka nie jest autentyczną decyzją. Redaktor pisze: „Trzy dokumenty dowodzą, że zdarzenie uznano za nadprzyrodzone”.
+
+Najpierw rozdzielamy typy materiału. R1 dowodzi w świecie fikcji jedynie, że redaktor planował użyć określonej nazwy. R2 jest opisem dwóch elementów, nie potwierdzeniem autorytatywnej formuły. R3 zawiera twierdzenie osoby przekazującej link, ale bez pełnego tekstu jego status pozostaje nieznany. Nawet gdyby autentyczny tekst zawierał *Curatur*, jego zakres należałoby odczytać z odpowiedniego dokumentu, a nie zamienić na stwierdzenie o nadprzyrodzonym pochodzeniu. W tej fikcji nie mamy podstawy do potwierdzenia żadnej formuły.
+
+Poprawiony nagłówek: „Trzy kartki dotyczą możliwej oceny duszpasterskiej; ich status i źródłowy tekst nie zostały ustalone”. Następne zdanie może wskazać, że nr 19 norm przedstawia pojęcie *Curatur*, ale karta redakcyjna nie rozstrzyga, czy zostało ono użyte w jakimkolwiek rzeczywistym dokumencie. Nie modyfikuj kart, aby przypominały oficjalne pisma. Zadanie nie polega na udawaniu kompetencji ani na klasyfikowaniu prawdziwego zjawiska.
+
+#### ✍️ Stanowisko A. Dwa podobne zdania, dwie odrębne osie
+
+Prowadzący przekazuje trzy pary zdań będących wyłącznie ćwiczeniowymi opisami, a nie tekstem norm:
+
+| Para | Pierwsze zdanie | Drugie zdanie |
+|---|---|---|
+| 1 | W dokumencie opisano pozytywną wartość pewnego doświadczenia religijnego. | Dokument dowiódł, że przyczyna była nadprzyrodzona. |
+| 2 | Komentarz odnotował poważne trudności w przyjmowaniu pewnej relacji. | Udowodniono nienadprzyrodzoność wszystkich zdarzeń opisanych w relacji. |
+| 3 | Autor projektu proponuje określoną formułę. | Właściwa władza zatwierdziła i opublikowała tę formułę. |
+
+Zadanie: w każdej parze wskaż, czy zmienił się przedmiot twierdzenia, jego zakres, czy status źródła. Dopisz jedno pytanie sprawdzające do każdej drugiej wypowiedzi. Nie wolno uznać drugiej wypowiedzi za sprzeczną z pierwszą tylko dlatego, że zawiera większe roszczenie; problem polega na tym, że większe roszczenie nie jest z pierwszej automatycznie uzasadnione.
+
+**Klucz A:** w parach 1 i 2 przesunięto zakres z oceny wartości lub trudności do twierdzenia o pochodzeniu zdarzenia. W drugiej parze zmieniono dodatkowo zakres z jednej relacji na wszystkie zawarte w niej zdarzenia. W parze 3 dokonano nieuzasadnionego przesunięcia statusu od projektu do zatwierdzonego dokumentu. Zaproponuj pytania, np. „Która część źródłowego dokumentu odnosi się do przyczyny?”, „Czy tekst dotyczy całej relacji czy konkretnego zdarzenia?”, „Gdzie jest dokument zatwierdzenia, czy jego treść odpowiada projektowi?”. To pytania o tekst, nie o ocenę świadków.
+
+#### 🗂️ Stanowisko B. Sześć nazw, sześć kart tekstowych
+
+Na kartkach A–F są autorskie skróty opisujące zagadnienia wymienione w dokumencie z 2024 r.: A — pozytywny wymiar, bez gwarancji pochodzenia; B — pozytywne aspekty i zastrzeżenia; C — szeroko rozwinięte zjawisko z trudnościami i dostrzeganymi owocami; D — problem sposobu używania zjawiska; E — poważne problemy i sprzeciw wobec przyjmowania; F — zweryfikowana podstawa oceny nienadprzyrodzoności. Uczestnik odnajduje, które numery części I i nazwy dokumentu odnoszą się do tych skrótów. To nie są informacje o przypadkach, więc nie przypisuj im żadnej kwalifikacji rzeczywistych wydarzeń.
+
+Następnie zestaw karty C i D. Co jest odmiennym przedmiotem uwagi tekstu? Zestaw E i F: dlaczego nie wolno zamienić słów odnoszących się do przyjmowania relacji na rozstrzygnięcie natury zdarzenia? Ostatnie zadanie: wskaż, gdzie w dokumencie weryfikować status oceny i gdzie znajduje się rozróżnienie doktrynalne dotyczące prywatnych relacji.
+
+**Klucz B:** A–F odsyłają odpowiednio do nr 17–22 części I, z uwzględnieniem dokładnych nazw w tabeli. C dotyczy trudności rozwiniętego fenomenu przy uwzględnieniu jego owoców; D kieruje uwagę na niewłaściwy użytek określonych osób lub grup. E nie stanowi mechanicznego dowodu tego, co znaczy F, a przy F tekst mówi o sprawdzonej podstawie faktycznej. Status należy odczytać w kontekście art. 18–21, nie tylko samej listy formuł; KKK 66–67 jest odrębnym źródłem doktrynalnego rozróżnienia. Nie wystarczy przetłumaczyć łacińskiej nazwy potocznym synonimem.
+
+#### 🕒 Stanowisko C. Daty, wersje językowe i nagłówek medialny
+
+W hipotetycznym folderze M widnieją cztery pola: data wytworzenia projektu, dzień zatwierdzenia, publikacja tekstu oraz data wejścia w życie. Nie wszystkie zostały wypełnione. Uczestnik ma znaleźć w dokumencie źródłowym z 2024 r., które informacje o publikacji i wejściu w życie są tam jawnie podane. Następnie przeczytaj oficjalny tekst polski oraz jedną wersję angielską lub włoską z tej samej daty. Nie kopiujemy pełnych fragmentów. Wybierz nazwę formuły E albo F i zapisz autorską dwuzdaniową parafrazę jej zakresu. Jeśli wypowiedzi w mediach używają słowa „zgoda”, określ, która informacja o przedmiocie lub statusie jest potrzebna do sprawdzenia skrótu.
+
+**Klucz C:** dokument jest datowany 17 maja 2024 r.; końcowy zapis odnotowuje zatwierdzenie przez Franciszka 4 maja oraz rozpoczęcie obowiązywania 19 maja 2024 r. Nie mieszamy tych dat ani nie zakładamy, że każdy formularz czy komentarz ma taki sam status. Równie istotna jest identyfikacja dokumentu — osobny tekst o danej sprawie może mieć inny zakres i datę. Wersja angielska i polska dokumentu odróżniają E od F; parafraza zachowuje to rozróżnienie. W przypadku niepewności co do tłumaczenia odnotuj numer punktu oraz obie wersje źródłowe.
+
+#### 🤝 Stanowisko D. Szacunek dla osobistych przekonań bez przypisywania konkluzji
+
+W fikcyjnej redakcji jedna osoba uważa, że prywatne doświadczenie religijne jest dla niej ważne, lecz nie dzieli się jego treścią. Druga nie podziela tej interpretacji, a trzecia chce zakończyć spór twierdzeniem „Jeżeli nie przyjmiesz tej historii, nie jesteś wierzącą osobą”. Zadaniem jest napisać neutralną odpowiedź redakcyjną oraz jedno pytanie o zakres źródła. Nie proś uczestników kursu o przedstawianie własnych doświadczeń ani nie przypisuj im żadnego stanu psychicznego czy moralnego.
+
+**Klucz D:** przykładowa odpowiedź: „Każda osoba może zachować osobiste doświadczenie dla siebie. Rozmowa o dokumencie dotyczy jego zakresu, nie wartości człowieka; według przedstawionego stanowiska katolickiego prywatna relacja nie staje się treścią definitywnego Objawienia. Sprawdźmy źródłowy tekst i status przypisywanej mu decyzji”. Pytanie: „Czy opisujemy interpretację autora relacji, informację medialną czy określony tekst właściwej instytucji?”. Nie rozstrzygamy osobistych przekonań w imieniu innych.
+
+#### ✅ Rubryka i produkt końcowy
+
+Po 0–3 pkt za każde stanowisko: A rozdział przedmiotu, zakresu i statusu; B właściwy odsyłacz do tekstu i niezależność kategorii; C poprawne daty i kontekst tłumaczenia; D szacunek i ograniczenie wniosku. Łącznie 12 pkt. Pełne trzy punkty oznaczają jasne rozróżnienie z uzasadnieniem źródłowym; dwa — właściwą odpowiedź z drobnym brakiem; jeden — częściową orientację; zero — nierozpoznanie przedmiotu lub przypisanie uczestnikowi kompetencji wydawania orzeczeń. Oceniany produkt: krótka karta redakcyjna zawierająca datę, rodzaj źródła, przedmiot twierdzenia, status i granicę. Nie wystawiamy żadnego fikcyjnego dekretu.
+
+#### 🎞️ Projekt interaktywnej prezentacji H5P — NIEOPERACYJNA SPECYFIKACJA
+
+W obecnym kursie potwierdzono dwa pakiety H5P typu QuestionSet, a nie wzorzec nowoczesnej prezentacji z hotspotami i oryginalnymi slajdami. Pierwszy pakiet nie został sprawdzony pod względem pełnego formatu skompresowanego. Nie udajemy działania bogatszej prezentacji, nie uruchamiamy ani nie instalujemy narzędzi. Poniżej znajduje się kompletny storyboard, wykorzystujący autorską, rzeczywiście zapisaną rycinę statyczną i diagram Mermaid, do ewentualnego opracowania w kompatybilnym narzędziu.
+
+| Ekran | Kompozycja i faza ujawniania | Działanie uczestnika | Feedback oraz odpowiednik dostępny |
+|---|---|---|---|
+| 1 | Dwie osie na jasnej planszy: przedmiot i status | Wybiera oś odpowiadającą zdaniu o projekcie | Poprawnie: status. Błędnie: pokaż, że nazwa formuły nie mówi o zatwierdzeniu. Opis tekstowy nad planszą. |
+| 2 | Odsłonięcie kart A–D z krótkimi opisami | Dopasowuje C i D do odmiennych zagadnień | Poprawnie: trudności zjawiska kontra sposób używania. Błąd prowadzi do powtórzenia źródłowych nr 19–20. |
+| 3 | Odsłonięcie kart E i F obok siebie, bez skali punktów | Wybiera różnicę między sprzeciwem wobec przyjmowania i twierdzeniem o naturze | Feedback odsyła do nr 21–22, bez stosowania do rzeczywistych zdarzeń. Tekst identyczny z kartą. |
+| 4 | Trzy pola źródłowe, osobno daty i status | Uporządkowuje 4,17,19 maja oraz dopasowuje funkcję daty | Poprawnie: zatwierdzenie, datowanie/publikacja, obowiązywanie. Błędnie: ponowne odsłonięcie końcowego zapisu źródła. |
+| 5 | Statyczna karta notatki redakcyjnej | Wybiera jedno uzasadnione zdanie z przykładu R1–R3 i pisze własne ograniczenie | Feedback: z notatek nie wynika potwierdzenie orzeczenia; praca na kartce jako odpowiednik. |
+
+Proponowana animacja wyłącznie poprzez ręczne odsłonięcie kolejnej warstwy diagramu; nie ma automatycznego odtwarzania, migotania ani muzyki. Przewidziane przyciski dalej/wstecz, przejście klawiszem i tekstowy odpowiednik na każdym ekranie. Nie jest to rzeczywisty pakiet animacji ani deklaracja przetestowanej dostępności. Prowadzący może wykonać wszystkie pięć działań w wersji papierowej za pomocą tabeli. Gdy w przyszłości będzie dostępny zweryfikowany wzorzec prezentacji H5P, należy oddzielnie sprawdzić zgodność i dostępność; teraz pozostaje specyfikacją.
+
+#### 🌍 Źródła i publiczne multimedia
+
+8. Dykasteria Nauki Wiary, [Normy z 17.05.2024, część I nr 16–23 oraz II, art. 18–23](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_pl.html). [Wersja angielska](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240517_norme-fenomeni-soprannaturali_en.html). Dokument źródłowy do lektury.
+9. [KKK 66–67, definitywne Objawienie i relacje prywatne](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_two/article_1/iii_christ_jesus_mediator_and_fullness_of_all_revelation.index.html). Doktrynalny kontekst, nie decyzja w indywidualnej sprawie.
+10. Biuro Prasowe Stolicy Apostolskiej, [Editorial and Summary, 17.05.2024](https://press.vatican.va/content/salastampa/en/info/2024/05/17/240517a.html). Oficjalna prezentacja dokumentu, materiał uzupełniający do porównania zakresów.
+
+| Publiczny materiał | Nadawca, data, język | Rola, dostęp i licencja |
+|---|---|---|
+| [Conferenza Stampa di presentazione delle nuove norme](https://www.youtube.com/watch?v=kRZoDCLLj1A) | Vatican News, 17.05.2024, IT/Watykan | Konferencja źródłowa; tylko link, licencja i odtwarzanie na danym urządzeniu niepotwierdzone. |
+| [Nowe normy dotyczące domniemanych zjawisk nadprzyrodzonych](https://www.vaticannews.va/pl/watykan/news/2024-05/normy-postepowania-w-rozeznawaniu.html) | Vatican News, 17.05.2024, PL | Artykuł redakcyjny do odróżnienia od tekstu norm; publiczny link, brak potwierdzonej otwartej licencji. |
+| [Nové normy o údajných nadpřirozených jevech](https://www.vaticannews.va/cs/vatikan/news/2024-05/nove-normy-o-udajnych-nadprirozenych-jevech.html) | Vatican News, 17.05.2024, CZ | Czeska publikacja prasowa do porównania pojęć; tylko link. |
+| [Dikastérium pre náuku viery vydalo nové normy](https://www.vaticannews.va/sk/vatikan/news/2024-05/dikasterium-pre-nauku-viery-vydalo-nove-normy-o-udajnych-nadprir.html) | Vatican News, 17.05.2024, SK | Słowacka publikacja prasowa; publiczny link nie oznacza prawa kopiowania. |
+| [Vatican changes rules on deciding what is supernatural phenomena](https://www.youtube.com/watch?v=iqgYLbaM2oo) | AP Archive, 22.05.2024, opis EN i wypowiedzi IT | Przykład relacji prasowej, nie autorytatywne orzeczenie. Materiał AP podlega licencjonowaniu, wyłącznie odsyłacz. |
+
+Metadane i tekst źródłowy sprawdzono 26.12.2026. Nagrania nie zostały odtworzone. Nie reprodukujemy materiału filmowego, muzyki ani fotografii; wszelkie prawa do nich pozostają przy właścicielach. Zestawienia, przykłady i rycina są autorskimi pomocami dydaktycznymi. Nie zastępują kompetentnej lektury norm, niezależnej recenzji teologicznej lub prawnej ani żadnej oficjalnej oceny.
+
+
 ## 5. 🧪 Przykład rozwiązany: niezwykły napis w fikcyjnym archiwum
 
 W szkolnej historii R1 archiwista napisał: „Na kartce pod lampą pojawił się niewidoczny wcześniej napis”. R2 to wpis redakcyjny oparty między innymi na R1, a R3 to kolejny wpis komentujący R2. Na drzwiach archiwum ktoś umieścił informację: „Trzy niezależne źródła potwierdziły cud”. Wszystkie cztery zapisy są fikcyjne. Nie wykonujemy żadnego doświadczenia z rzeczywistymi substancjami, lampą czy dokumentem.

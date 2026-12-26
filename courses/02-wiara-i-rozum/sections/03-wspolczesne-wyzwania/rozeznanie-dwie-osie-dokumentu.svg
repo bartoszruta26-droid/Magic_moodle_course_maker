@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="tit des">
+<title id="tit">Dwie osie lektury dokumentu</title>
+<desc id="des">Z lewej zakres twierdzenia, sześć nazw źródłowych w dwóch kolumnach bez hierarchii. Z prawej status tekstu: propozycja, potwierdzony dokument, publikacja. Obie osie prowadzą do notatki redakcyjnej z dokładnym źródłem i granicą interpretacji, nie własnego orzeczenia.</desc>
+<rect width="900" height="510" fill="#eff4fa"/>
+<text x="24" y="34" font-family="sans-serif" font-size="21" font-weight="bold" fill="#123046">Dwie osie lektury — nie skala wiary</text>
+<g font-family="sans-serif" font-size="16" fill="#123046">
+<rect x="22" y="54" width="856" height="58" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="40" y="80" font-weight="bold">Punkt wyjścia</text><text x="210" y="80">Dokument, data, część, numer, przedmiot</text>
+<path d="M450 112 V127 H231 V140 M450 127 H666 V140" fill="none" stroke="#123046" stroke-width="3"/>
+<rect x="22" y="140" width="418" height="245" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="40" y="169" font-weight="bold">A. Zakres formuły (część I)</text>
+<g stroke="#748ba0" fill="#e1edf8"><rect x="40" y="183" width="190" height="52" rx="5"/><rect x="240" y="183" width="182" height="52" rx="5"/><rect x="40" y="245" width="190" height="52" rx="5"/><rect x="240" y="245" width="182" height="52" rx="5"/><rect x="40" y="307" width="190" height="52" rx="5"/><rect x="240" y="307" width="182" height="52" rx="5"/></g>
+<text x="50" y="205">17 · Nihil obstat</text><text x="50" y="222" font-size="13">wartość duchowa</text>
+<text x="250" y="205">18 · Prae oculis</text><text x="250" y="222" font-size="13">habeatur · zastrzeżenia</text>
+<text x="50" y="267">19 · Curatur</text><text x="50" y="284" font-size="13">trudności i owoce</text>
+<text x="250" y="267">20 · Sub mandato</text><text x="250" y="284" font-size="13">sposób użycia</text>
+<text x="50" y="329" font-size="14">21 · Prohibetur et</text><text x="50" y="346" font-size="13">obstruatur · sprzeciw</text>
+<text x="250" y="329" font-size="14">22 · Declaratio de non</text><text x="250" y="346" font-size="12">supernaturalitate · dowody</text>
+<rect x="460" y="140" width="418" height="245" rx="8" fill="#fff" stroke="#748ba0"/>
+<text x="478" y="169" font-weight="bold">B. Status źródła (część II)</text>
+<g stroke="#748ba0" fill="#fbe8b6"><rect x="480" y="183" width="370" height="52" rx="5"/><rect x="480" y="245" width="370" height="52" rx="5"/><rect x="480" y="307" width="370" height="52" rx="5"/></g>
+<text x="493" y="205">Propozycja</text><text x="493" y="222" font-size="13">Czy znamy jej tekst i autora?</text>
+<text x="493" y="267">Potwierdzony dokument</text><text x="493" y="284" font-size="13">Czy źródło potwierdza status?</text>
+<text x="493" y="329">Publikacja</text><text x="493" y="346" font-size="13">Jaki tekst i zakres przekazano?</text>
+<path d="M231 385 V402 H450 M666 385 V402 H450 V415" fill="none" stroke="#123046" stroke-width="3"/>
+<rect x="22" y="415" width="856" height="70" rx="8" fill="#d0eddd" stroke="#748ba0"/>
+<text x="40" y="442" font-weight="bold">Notatka redakcyjna</text><text x="220" y="442">Źródło + przedmiot + status + granica wniosku</text>
+<text x="40" y="466">Nie wydajemy orzeczenia, nie oceniamy wiary czy osoby.</text>
+</g>
+</svg>
