@@ -201,6 +201,146 @@ Obrazowanie pokazuje określone cechy tkanki w konkretnym momencie. Zmiana może
 
 Ocena niektórych cech, zwłaszcza w USG, zależy od doświadczenia osoby wykonującej i opisującej badanie. Standaryzowane systemy, takie jak ACR TI-RADS dla guzków tarczycy, pomagają ujednolicić opis i progi dalszego postępowania, ale nie eliminują potrzeby uwzględnienia kontekstu klinicznego.
 
+#### 7.3.1. 🧮 Zmienność między obserwatorami: zgodność, marginesy tabeli i brak niezależnego punktu odniesienia
+
+Opis obrazu może zależeć od warunków jego reprezentacji, dostępności informacji i tego, jak poszczególni obserwatorzy rozumieją kategorie. W literaturze metodologicznej dotyczącej radiologii rozróżnia się zgodność ocen dokonywanych przez różne osoby oraz ich zgodność przy powtarzaniu oceny przez tę samą osobę. Omówienia statystyczne RSNA oraz przegląd metodologiczny badań zmienności między obserwatorami podkreślają odrębność pojęć zgodności oraz powtarzalności i ograniczenia pojedynczych współczynników [Z1–Z2]. Nie oznacza to, że wysoką zgodność wolno interpretować jako prawidłowe rozpoznanie. Do odpowiedzi na pytanie o trafność względem zewnętrznej podstawy trzeba mieć dodatkową, odpowiednio zdefiniowaną informację.
+
+Pracownia jest całkowicie abstrakcyjna i dotyczy jedynie oznaczeń papierowych kart. Nie zawiera danych, obrazów ani opisów rzeczywistych osób, nie jest metodą interpretacji badań, nie obejmuje oceny stanu zdrowia, klasyfikacji zmian, technicznych ustawień obrazowania, doboru badań ani jakichkolwiek decyzji klinicznych. Kategorie X i Y są wymyślonymi znakami przypisanymi kartom przez dwóch czytających. Nie są wynikami dodatnimi lub ujemnymi, rozpoznaniami, wartościami ryzyka czy rangą ważności. Żadna obliczona liczba nie stanowi progu akceptacji kompetencji zawodowych, jakości badania lub działania klinicznego. Uczymy się wyłącznie czytać tabele zgodności i rozumieć, dlaczego jeden wskaźnik nie zastępuje źródłowych informacji.
+
+### Cele i organizacja
+
+Po ćwiczeniu uczestnik potrafi:
+- zbudować tabelę 2×2 dla dwóch zbiorów etykiet odnoszących się do tych samych papierowych kart;
+- oddzielić zgodność obserwowaną od zgodności oczekiwanej w modelu niezależnego zestawiania marginesów;
+- obliczyć współczynnik κ Cohena w prostych abstrakcyjnych przykładach i zauważyć sytuację, kiedy mianownik jest zerem;
+- wykazać na dwóch zestawach, dlaczego ten sam odsetek zgodnych ocen może mieć odmienne κ;
+- wskazać, że nieznany wpis nie jest kolejną kategorią X ani Y, a zmiana zakresu może zmienić odczyt zgodności;
+- sformułować neutralną notatkę o ograniczeniach, rozdzielając zgodność obserwatorów od prawidłowości etykiety, ślad wersji od niezależnego czytania.
+
+Czas 145 minut: 20 wprowadzenie, 30 pracownia A, 25 B, 25 C, 25 D, 20 indywidualne sprawdzenie i podsumowanie. Praktyka to 105 minut. Do pracy wystarczą kartka, liczby w poniższych tabelach, długopis i kalkulator opcjonalny. Uczestnicy nie obsługują żadnego obrazowania, programu PACS, algorytmu medycznego czy rzeczywistych kart. Role A i B mogą być rozdzielone pomiędzy uczestników szkolnej grupy, ale wszystkie ich odpowiedzi są już zapisane. Nie badamy ich kompetencji z interpretacji obrazów. Nie trzeba oglądać żadnych materiałów multimedialnych, aby wykonać zadanie.
+
+### Teoria: zgodność w tabeli
+
+Niech dwóch czytających A i B przypisuje dokładnie jedną etykietę X albo Y każdej karcie. Tabela zawiera cztery komórki: a oznacza liczbę kart oznaczonych X przez obie osoby, b liczbę kart X u A i Y u B, c liczbę Y u A i X u B, d liczbę Y u obu. N=a+b+c+d. W tabeli 2×2 wiersze odpowiadają A, kolumny B. Przekątna zawiera zgodne oznaczenia, pozostałe komórki niezgodne. Żaden czytający nie jest wyznaczony jako referencja prawdziwości.
+
+Zgodność obserwowana Po=(a+d)/N. Marginesy: u A liczba X to a+b, u B liczba X to a+c; liczby Y odpowiednio c+d oraz b+d. W modelu niezależnego połączenia etykiet z zachowaniem tych marginesów oczekiwana proporcja zgodności Pe wynosi [(a+b)(a+c)+(c+d)(b+d)]/N². Współczynnik κ=(Po−Pe)/(1−Pe), o ile Pe<1. Model Pe jest przyjętym sposobem odniesienia, nie dowodem, że ludzie zgadywali oraz nie pomiarem rzeczywistej przypadkowości. κ nie jest prawdopodobieństwem prawidłowego odczytu; jego wartość zależy m.in. od częstości stosowania kategorii.
+
+| Pojęcie | Co opisuje | Czego samodzielnie nie daje |
+|---|---|---|
+| Po | udział identycznych etykiet w sparowanych kartach | oceny prawdziwości etykiety |
+| Pe | oczekiwaną zgodność przy założonym modelu marginesów | opisu rzeczywistej przyczyny zgodności |
+| κ | różnicę Po i Pe w odniesieniu do 1−Pe | dopuszczenia do pracy lub decyzji klinicznej |
+| b,c | kierunki niezgodności A wobec B | informacji o tym, która osoba ma rację |
+| N | liczbę kompletnych par kart | liczby wszystkich potencjalnych lub nieocenionych kart |
+
+Nie stosujemy opisowych pasm κ jako progów jakości, ponieważ ćwiczenie nie dotyczy walidacji rzeczywistego narzędzia. Wartość bliska jedności nie daje tu prawa do określenia trafności żadnego oznaczenia. Gdy Po=Pe, κ=0 opisuje zgodność równą oczekiwanej w przyjętym modelu, a nie brak wszelkiej wspólnej informacji. Jeżeli Po<Pe, współczynnik jest ujemny. Jeśli Pe=1, mianownik zerowy powoduje, że κ jest nieokreślona. Nie przypisujemy wtedy wyniku 0 ani 1. Wszystkie te sytuacje można policzyć ręcznie.
+
+### ✏️ Pracownia A. Taka sama Po, dwa rozkłady marginesów
+
+**Tabela S1:**
+
+| A \ B | X | Y | Suma wiersza |
+|---|---:|---:|---:|
+| X | 8 | 2 | 10 |
+| Y | 2 | 8 | 10 |
+| Suma kolumny | 10 | 10 | 20 |
+
+**Rozwiązany przykład.** N=20, zgodnych 8+8=16, Po=16/20=0,80. Każdy czytający ma 10 etykiet X i 10 Y. Pe=(10×10+10×10)/400=200/400=0,50. κ=(0,8−0,5)/(1−0,5)=0,3/0,5=0,60. Obie niezgodności kierunkowe po dwie karty. Nie dowodzi to, że 60% kart oznaczono prawidłowo. Liczba 0,60 nie jest udziałem prawidłowych odpowiedzi, bo nie wprowadzono niezależnego klucza.
+
+**Tabela S2:**
+
+| A \ B | X | Y | Suma wiersza |
+|---|---:|---:|---:|
+| X | 15 | 2 | 17 |
+| Y | 2 | 1 | 3 |
+| Suma kolumny | 17 | 3 | 20 |
+
+**Zadanie 1.** Policzyć Po, Pe i κ. Porównaj z S1. Wskaż dokładnie, które składniki są takie same, które odmienne. Ustal liczby kart oznaczonych X przez danego obserwatora i liczbę Y. Porównaj liczbę zgodnych X i zgodnych Y. Czy liczba niezgodności uległa zmianie? Czy osoba widząc tylko komunikat „80% zgodności” jest w stanie rozpoznać, którą z dwóch tabel miała przed sobą? Wyjaśnij dlaczego nie wolno wnioskować o tym, która z kategorii była prawidłowa.
+
+Klucz: Po=16/20=0,80 jak w S1. Marginesy obojga to 17 X i 3 Y. Pe=(17×17+3×3)/400=298/400=0,745. κ=(0,8−0,745)/(1−0,745)=0,055/0,255=11/51≈0,216. Liczba niezgodnych pozostaje 4, obie kierunkowe po 2. Zgodne X: 15 zamiast 8, zgodne Y: 1 zamiast 8. Różnica κ wynika w tym przykładzie z Pe zależnej od niejednorodnych marginesów. Należy zachować obie tabele, nie wybrać jednej liczby jako samodzielnego opisu. Same wyniki nie opisują prawdziwości etykiet.
+
+**Zadanie 2.** Utwórz własną tabelę N=20, Po=0,8, z marginesami A i B różnymi od siebie, np. z 12 X w A. Wszystkie liczby mają być całkowite i nieujemne. Oblicz Pe i κ. Pokaż, że nie zawsze znając Po i tylko sumę wiersza X można odtworzyć wszystkie komórki. Przykład klucza: a=9,b=3,c=1,d=7; A ma 12 X, B 10 X, N=20, Po=0,8, Pe=(12×10+8×10)/400=0,5, κ=0,6. Inna dopuszczalna tabela a=10,b=2,c=2,d=6, z tym samym marginesem A=12 X, lecz B ma 12 X, Pe=(144+64)/400=0,52, κ=(0,8−0,52)/0,48≈0,583. Po i jeden margines nie ustalają pełnego zestawu. Uczestnik powinien podać własny przykład i sprawdzić każdą sumę, zamiast zapamiętać konkretne wartości.
+
+### 🔎 Pracownia B. Pe równa jedności i zgodność poniżej oczekiwanej
+
+| Zestaw | a | b | c | d | N |
+|---|---:|---:|---:|---:|---:|
+| U1 | 10 | 0 | 0 | 0 | 10 |
+| U2 | 0 | 5 | 5 | 0 | 10 |
+| U3 | 2 | 3 | 3 | 2 | 10 |
+| U4 | 4 | 1 | 1 | 4 | 10 |
+
+Wszystkie liczby są abstrakcyjnymi wynikami oznaczania kart. **Zadanie:** uzupełnij Po, Pe i κ dla wszystkich czterech zestawów. Wyjaśnij jednym zdaniem każdy wynik z uwzględnieniem ograniczeń. W U1 sprawdź mianownik przed próbą dzielenia. W U2 nie usuwaj znaku ujemnego i nie zamieniaj go na zero. Wskaż, czy U3 i U4 mają tę samą Pe. Czy sama zgodność marginesów przesądza o przekątnej tabeli? Czy dwie role, które zawsze wpisują X, wykazują zdolność oddzielania kategorii w tym zbiorze? Nie przypisuj im kompetencji, których dane nie różnicują.
+
+**Klucz:**
+
+| Zestaw | Po | Pe | κ |
+|---|---:|---:|---|
+| U1 | 1 | 1 | nieokreślona |
+| U2 | 0 | 0,5 | −1 |
+| U3 | 0,4 | 0,5 | −0,2 |
+| U4 | 0,8 | 0,5 | +0,6 |
+
+U1: wszystkie etykiety identyczne, brak zróżnicowania w marginesach, mianownik zerowy. Możemy odnotować pełną zgodność kart, ale nie obliczamy κ. U2: każda para ma przeciwne etykiety, stąd Po=0 i κ=−1 przy zrównoważonych marginesach. U3 ma zgodność mniejszą od Pe, a U4 większą, choć Pe obu jest identyczne. Nie oceniano trafności. Osoby mogą być zgodne z błędną instrukcją, niezależnym stanem kart lub przypadkowo; nie da się ustalić tego z samych etykiet. W szczególności nie wnioskujemy, że U1 potwierdza rozróżnienie X od Y, ponieważ Y w ogóle się tu nie pojawiło. To ograniczenie zakresu danych, a nie oskarżenie obserwatorów.
+
+### 🧩 Pracownia C. Brak etykiety, zakres mianownika i granice
+
+Nowy rejestr obejmuje osiem identyfikatorów. Symbol U oznacza, że nie mamy etykiety w danej komórce, a nie trzecią wymyśloną kategorię. Nie utożsamiamy U z Y. To inny rodzaj informacji: opis dostępności. Kiedy liczymy κ dla X,Y, nie wolno arbitralnie przypisać U do jednej z kategorii ani zignorować, że część kart nie znalazła się w pełnych parach.
+
+| Karta | A | B |
+|---|---|---|
+| F1 | X | X |
+| F2 | X | Y |
+| F3 | Y | Y |
+| F4 | X | X |
+| F5 | X | U |
+| F6 | Y | U |
+| F7 | U | X |
+| F8 | U | U |
+
+**Zadanie.** Wyodrębnij pełne pary F1–F4, zbuduj tabelę 2×2, oblicz Po i Pe, następnie κ. Podaj także wskaźnik kompletności par w całym zbiorze. Zapisz, ile zgodnych etykiet na pewno istnieje wśród wszystkich ośmiu, a ile maksymalnie może być zgodnych po rozstrzygnięciu U, jeśli każde U może być X albo Y. Nie nazywaj granic prawdopodobieństwem. Dlaczego nie można wyznaczyć granic κ poprzez samo podstawienie granic Po do wzoru z Pe z czterech pełnych par? Wyjaśnij, które marginesy także mogą się zmienić przy uzupełnieniu etykiet.
+
+**Klucz.** Pełne pary a=2,b=1,c=0,d=1,N=4. Po=3/4, marginesy A 3 X/1 Y, B 2 X/2 Y. Pe=(3×2+1×2)/16=8/16=0,5. κ=(0,75−0,5)/0,5=0,5. Kompletność par 4/8=0,5. W całości trzy zgodne karty potwierdzono, cztery niekompletne mogą być wszystkie zgodne albo niezgodne, a F2 pozostaje niezgodna. Granice Po całej ósemki po rozstrzygnięciu U to 3/8–7/8. Nie są przedziałem ufności i nie mówią o prawdopodobieństwie. Przy uzupełnieniu powstaną nowe marginesy, dlatego nie stosujemy Pe=0,5 z czterech pełnych par jako stałej dla całej ósemki. Na przykład uzupełnienie wszystkich U jako X spowoduje, że F5=X,X, F6=Y,X, F7=X,X, F8=X,X. Dostaniemy a=5,b=1,c=1,d=1,N=8, Po=6/8=0,75, Pe=(6²+2²)/64=40/64=0,625 i κ=(0,75−0,625)/0,375=1/3. To tylko jeden ze scenariuszy, nie rekonstrukcja rzeczywiście brakujących etykiet.
+
+**Rozszerzenie.** Zaproponuj uzupełnienie, które daje dokładnie 7 zgodnych par, bez zmiany F1–F4. Podaj marginesy i nową κ. Jedna odpowiedź: B w F5=X, B w F6=Y, A w F7=X, obie w F8=Y. Powstają a=4,b=1,c=0,d=3. Po=7/8=0,875, A ma 5 X i 3 Y, B 4 X i 4 Y. Pe=(5×4+3×4)/64=1/2, κ=0,75. W odmiennym uzupełnieniu F8=X,X można nadal mieć tę samą Po, ale inne marginesy. Właśnie dlatego pełna tablica jest ważniejsza niż zapis samego zakresu zgodności.
+
+### 🗣️ Pracownia D. Zgodność po uzgodnieniu nie jest niezależnym czytaniem
+
+W fikcyjnym archiwum istnieją dwa rejestry: R1, sporządzony z dwóch niezależnych papierowych opisów, oraz R2, sporządzony po wspólnym porównaniu spornych etykiet. W R1 dla dziesięciu kart zapisano a=4,b=1,c=1,d=4, co odpowiada U4. Po rozmowie nad dwiema różniącymi się etykietami obie osoby wpisały ustaloną wspólnie kategorię X dla jednej z tych kart i kategorię Y dla drugiej. Karta R2 ma a=5,b=0,c=0,d=5. Nikt nie przedstawił niezależnego klucza prawdziwości. Zapis R2 opisuje sytuację po wspólnym uzgodnieniu. Nie należy traktować go jako nowej weryfikacji trafności ani powtórnego niezależnego odczytu.
+
+**Zadanie.** Oblicz Po i κ dla R1 i R2, a następnie zredaguj dwa zdania do protokołu, które zachowują oba etapy. Wyjaśnij koledze, dlaczego z liczbowego wzrostu κ nie wynika poprawa zdolności rozróżnienia prawdziwych kategorii. Napisz jedno konkretne pytanie do fikcyjnego autora raportu: czy tabela zawiera etykiety zapisane przed rozmową, czy po rozmowie? Wskaż, czy zachowanie wyłącznie R2 zatarłoby informację o pierwotnych rozbieżnościach. Zamiast przypisywać nowe oceny osobom, skoncentruj się na tym, jakie dokumenty powstały.
+
+Klucz: w R1 Po=0,8, Pe=0,5, κ=0,6; w R2 Po=1, Pe=0,5, κ=1. R2 jest pełną zgodnością po uzgodnieniu, ale etykiety nie są niezależnymi ocenami w tej procedurze edukacyjnej. Mechaniczne obliczenie wzoru nie zmienia faktu zależności między rolami. Poprawne zdanie: „Przed uzgodnieniem zgodnych było osiem z dziesięciu kart. Po wspólnej rozmowie obie role wpisały te same etykiety dla wszystkich dziesięciu, co opisuje efekt organizacyjnego uzgodnienia, nie trafność ani niezależną powtarzalność”. R1 pozostaje częścią historii. Recenzent może porównać obie wersje, nie wyrabiając sobie twierdzenia o kompetencji czytających do oceny realnych obrazów. Gdy później zostanie podany punkt odniesienia, wymaga to odrębnego pytania i definicji zadania, których nie umieszczono w tym modelu.
+
+```mermaid
+flowchart TD
+ A["Papierowe etykiety A i B"] --> B["Sprawdź zgodność identyfikatorów"]
+ B --> C["Pełne pary X/Y"]
+ B --> D["U: osobna lista braków"]
+ C --> E["Tabela, Po, Pe, kappa"]
+ E --> F["Opis zgodności, nie trafności"]
+ D --> F
+ F --> G["Zachowaj wersje przed i po uzgodnieniu"]
+```
+
+*Rysunek 7.3a. Autorski schemat dydaktyczny; alt:* papierowe etykiety przypisuje się do tych samych kart, pełne pary trafiają do tabeli zgodności, a nieznane wpisy do listy braków. Obliczenia dotyczą zgodności, nie trafności, zachowujemy wersje przed i po uzgodnieniu. Nie jest to schemat interpretacji medycznej.
+
+### Ocena, H5P i źródła
+
+Rubryka: 0–2 pkt każde za poprawną tabelę i obliczenia S1/S2, wyjaśnienie marginesów, rozpoznanie nieokreślonej oraz ujemnej κ, obliczenia kompletnych par i granic U, odróżnienie wersji niezależnej od wspólnej, neutralny raport ograniczeń. Razem 12 pkt, 9/12 do zaliczenia ćwiczenia po korekcie błędów polegających na utożsamieniu tabel z trafnością kliniczną. Dwa punkty oznaczają rozwiązanie z uzasadnieniem, jeden częściowe, zero brak rozpoznania pojęcia.
+
+Nie potwierdzono zgodnego wzorca pakietu H5P w tym kursie, projekt nie jest działającym H5P. Question Set, 5 pytań po 1 pkt, 4/5 zalicza ćwiczenie, stała kolejność, możliwość ponowienia i tekstowe komentarze. (1) Po w S1 i S2 jest **taka sama** / większa w S1 / większa w S2; feedback: po 16/20. (2) κ w U1? **nieokreślona** / 1 / 0; feedback: Pe=1. (3) Po pełnych par F? **3/4** / 3/8 / 4/8; feedback: mianownik 4 kompletne pary. (4) Górna granica zgodnych F? **7/8** / 8/8 / 3/8; feedback: F2 pozostaje niezgodna. (5) R2 odzwierciedla **zgodność po uzgodnieniu** / niezależny odczyt / trafność. Feedback: etykiety zapisano po rozmowie. Dystraktory otrzymują wyjaśnienie. Wymagana klawiatura i tekstowe etykiety, nie tylko kolor. Przed przyszłym importem sprawdzić manifest, zainstalowane biblioteki i wersje zależności, zgodność klucza, rezultat i możliwość powtórzenia. Zestaw papierowy jest kompletną alternatywą.
+
+- [Z1] RSNA, [Radiology Statistical Concepts Series](https://www2.rsna.org/re/CTMW2023/index_files/Radiology%20Statistical%20Concepts%20Series.pdf), EN, publikacje metodologiczne, część o agreement statystycznym. Model kart jest autorski, nie pochodzi z tych danych.
+- [Z2] [Interobserver variability studies in diagnostic imaging: a methodological systematic review](https://pmc.ncbi.nlm.nih.gov/articles/PMC10392644/), 2023, EN; źródło rozróżnienia pojęć i ograniczeń arbitralnych pasm interpretacji.
+- 🎬 USA, Arizona State University West Campus, Statistics and Methods Lab, [Psychometrics](https://samlabasu.com/psychometrics), EN, katalog z filmem nt. κ, dokładna data publikacji niepotwierdzona.
+- 🎬 EasyPSMOfficial, [Measurement of Reliability. Percent Agreement & Kappa Statistics Explained](https://www.youtube.com/watch?v=-v9TEWPEPws), EN, ok. 2025, data dokładna i autor imienny niepotwierdzeni. Kontekst edukacji biostatystycznej, jedynie opis metody.
+- 🎬 Label Studio, [In the Loop: Cohen and Fleiss' Kappas](https://labelstud.io/videos/in-the-loop-cohen-and-fleiss-kappas/), EN, ok. 2025, dokładna data i prelegent niepotwierdzeni. Kontekst oznaczania danych, nie obrazów medycznych.
+- 🎬 [SPSS Tutorial: Inter and Intra rater reliability (Cohen's Kappa, ICC)](https://www.youtube.com/watch?v=jJTx5rfnN-w), EN, ok. 2016, data dokładna i autor imienny niepotwierdzeni. Materiał do rozróżnienia zakresu odczytu, zadania nie wymagają programu.
+- 🇵🇱 Uzupełniająco [Kappa Cohena](https://pogotowiestatystyczne.pl/slowniki/kappa-cohena-%CE%BA/), Pogotowie Statystyczne, PL, popularne omówienie; materiał dodatkowy, nie oficjalne wytyczne.
+
+Publiczne tytuły i opisy sprawdzono 26.12.2026 bez odtwarzania i bez potwierdzenia licencji pozwalającej na kopiowanie. Tylko linki; nie pobierano nagrań, cudzych obrazów, dźwięku lub transkryptów. Dostęp/napisy mogą zależeć od regionu. Wszystkie tabele i diagram są autorskie; nie trzeba korzystać z zewnętrznych mediów, by wykonać pełną pracownię. Materiał wymaga niezależnej recenzji fachowej przed nauczaniem zawodowym.
+
 ### 7.4. Wynik ujemny nie zawsze wyklucza chorobę
 
 Czułość zależy od metody, wielkości zmiany, jej lokalizacji, protokołu i prawdopodobieństwa przedtestowego. Ujemny wynik badania o ograniczonej czułości nie powinien zamykać diagnostyki, jeśli podejrzenie kliniczne pozostaje wysokie. Należy jednak unikać automatycznego powtarzania kolejnych badań bez określonego pytania.
