@@ -342,7 +342,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 5.13. Odpowiedzialność pasterska i granice władzy religijnej
 - Plik: `05_13_odpowiedzialnosc_pasterska_i_granice_wladzy_religijnej.md`
-- Status: materiał praktyczny do dalszej rozbudowy i recenzji
+- Status: rozbudowany materiał praktyczny (2500 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](05_13_odpowiedzialnosc_pasterska_i_granice_wladzy_religijnej.md)
 - [Bank pytań GIFT](question-bank/05_13.gift)
 

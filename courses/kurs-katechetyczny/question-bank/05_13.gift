@@ -34,3 +34,39 @@
 ~Tak, jeśli zgłoszenie przyjęła wspólnota.#Odbiór nie zastępuje postępowania państwowego.
 =Nie, trzeba odróżnić obie ścieżki i respektować prawo miejscowe.#Vos estis lux mundi uwzględnia właściwe obowiązki w prawie państwowym.
 }
+
+::KAT0513_07::Czy delegacja do określonej czynności automatycznie obejmuje dowolną inną czynność? {
+=Nie, należy sprawdzić zakres i podstawę prawną.#Kan. 131 i 133 pomagają rozróżnić zakres.
+~Tak, każda delegacja jest powszechna.#Nie wynika to z prawa.
+~Tak, jeżeli decyzja podoba się grupie.#Popularność nie określa kompetencji.
+}
+
+::KAT0513_08::Kto ma wykazać delegację zgodnie z CIC 131 §3? {
+=Osoba, która twierdzi, że ją posiada.#Wykazanie podstawy pozostaje po jej stronie.
+~Każdy uczestnik kursu.#Uczestnik nie wydaje delegacji.
+~Osoba, która nie ma żadnego związku ze sprawą.#Nie wynika z normy.
+}
+
+::KAT0513_09::Czy pojęcia CIC i CCEO wolno przenosić automatycznie na każdą wspólnotę? {
+~Tak, zawsze.#Różne porządki wymagają właściwych źródeł.
+=Nie, należy odczytać właściwy porządek prawny.#Porównanie nie oznacza automatycznej zamiany norm.
+~Tak, jeśli terminy brzmią podobnie.#Podobieństwo języka nie rozstrzyga właściwości.
+}
+
+::KAT0513_10::W notatce ze spotkania zapisano propozycję, brak formalnej decyzji. Co wynika? {
+=Potwierdzono propozycję, nie wydanie dekretu.#Różne statusy nie są zamienne.
+~Dekret na pewno wydano.#Nie podano podstawy.
+~Sprawa jest już zakończona.#To nie wynika z notatki.
+}
+
+::KAT0513_11::Czy każdy rekurs automatycznie zawiesza każdy akt administracyjny? {
+=Nie, należy zweryfikować właściwe przepisy i sytuację.#KPK przewiduje różne przypadki.
+~Tak, bez wyjątków.#Uproszczenie niezgodne z normami.
+~Tak, jeśli wypowiedź ma formę życzenia.#Nie rozstrzyga skutku prawnego.
+}
+
+::KAT0513_12::Czy tekst autorskiej koncepcji wystarcza do potwierdzenia kanonicznego statusu urzędowego? {
+~Tak, jeśli zawiera wiele przypisów.#Przypisy nie stanowią aktu powierzenia.
+=Nie, trzeba odróżnić model autorski od obowiązującego prawa.#Nie potwierdzamy urzędu bez właściwej podstawy.
+~Tak, jeżeli autor uważa go za natchniony.#Nie jest to dowód instytucjonalnego aktu.
+}
