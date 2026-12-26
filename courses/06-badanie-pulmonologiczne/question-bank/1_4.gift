@@ -1,0 +1,71 @@
+::1401_Zakres::P1 wymaga A i B, R1 zawiera A,B zgodne V1. Jaki stan? {
+=Pełne pokrycie 2/2#Zgodny zakres obejmuje oba wymagane pola.
+~Częściowe 1/2#Oba pola są obecne.
+~Brak przypisania#P1 jest jawnie wskazane.
+}
+
+::1402_Dodatkowe::P2 wymaga A,C; R2 zawiera A,B. Jaki stan? {
+=Pokrycie 1/2#B nie jest potrzebnym polem P2.
+~Pokrycie 2/2#C pozostaje brakujące.
+~Brak wszelkich pól#A jest pokryte.
+}
+
+::1403_Wersja::P4 V2, R4 V1, etykiety identyczne. Co zapisać? {
+=Nie oceniono: niezgodna wersja#Najpierw zgodność wersji.
+~Pełna odpowiedź#Identyczne etykiety nie wystarczą.
+~Wynik klinicznie negatywny#Nie są to wyniki medyczne.
+}
+
+::1404_Id::R6 ma A,D i brak przypisania. Co dalej? {
+=Nie ustalono tożsamości pytania#Identyfikator nie został podany.
+~Przypisać P6 automatycznie#Podobieństwo etykiet nie ustala relacji.
+~Potwierdzić stan zdrowia#Model nie dotyczy zdrowia.
+}
+
+::1405_Mianownik::Ile wymaganych pól w pytaniach P1–P6? {
+=13#P4 ma trzy, inne po dwa.
+~12#P4 ma dodatkowe pole.
+~6#6 to liczba pytań.
+}
+
+::1406_Pola::V1 pokrywa sześć z trzynastu pól. Ile pełnych odpowiedzi? {
+=2 z 6#P1 i P3 są kompletne.
+~6 z 6#Pola nie są pytaniami.
+~6 z 13 odpowiedzi#6/13 dotyczy pól.
+}
+
+::1407_Pokrycie::V2 pokrywa 11 z 13 pól. Czego brakuje P4? {
+=D#P4 wymaga A,B,D; obecne są A i B.
+~A#A jest obecne.
+~B#B jest obecne.
+}
+
+::1408_Kopie::6 eksportów wskazuje 4 raporty. Ile źródłowych raportów? {
+=4#R1,R2,R7,R8.
+~6#To liczba eksportów.
+~3#To liczba pytań.
+}
+
+::1409_Warunek::Kiedy R2 i R7 mogą łącznie pokryć P2 w grze? {
+=Gdy zgodna wersja i jawne przypisanie#Potwierdzenie obu przesłanek jest wymagane.
+~Gdy mają różne nazwy plików#Nazwa pliku nie ustala relacji.
+~Zawsze, bo mają litery#Same litery nie wystarczą.
+}
+
+::1410_Zbiory::V3 ma P1,P2,P5; V4 P1,P4,P5. Część wspólna? {
+=P1 i P5#Oba zbiory zawierają P1 i P5.
+~P2 i P4#To zmiany statusu.
+~Wszystkie pytania#Nie są obecne we wszystkich.
+}
+
+::1411_Notatka::Brak potwierdzenia P2 po korekcie. Co napisać? {
+=Przyczyna zmiany nieustalona#Tabela nie podaje przyczyny.
+~Raport był fałszywy#Nie ma takiego dowodu.
+~Stan zdrowia uległ pogorszeniu#Nie ma danych klinicznych.
+}
+
+::1412_Granica::Co potwierdza pełne pokrycie w tym zadaniu? {
+=Komplet wymaganych etykiet w modelu#Wniosek wyłącznie dokumentacyjny.
+~Rozpoznanie medyczne#Model nie zawiera danych diagnostycznych.
+~Kwalifikację do procedury#Ćwiczenie nie nadaje uprawnień.
+}
