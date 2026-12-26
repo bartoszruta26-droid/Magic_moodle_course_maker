@@ -161,6 +161,23 @@ W całkowicie modelowym zestawieniu po 30 osób w każdej grupie odnotowano umow
 
 Nie znamy niepewności oszacowań ani zależności między wynikami u tych samych fikcyjnych osób. Nie można stwierdzić, że różnica pierwszego wyniku powoduje różnicę drugiego. Nie obliczamy odsetka osób, które osiągnęły obie zmiany, z samych sum brzegowych. Nie przypisujemy też różnicy ujemnej rzeczywistej szkodliwości metody. Zadaniem jest zachowanie właściwego wyniku i mianownika. W drugiej rundzie student przygotowuje neutralną odpowiedź dla osoby pytającej o „odmładzanie”: wskazuje, co rzeczywiście zmierzono, czego nie ustalono i czemu nie jest to podstawa zapewnienia o przedłużaniu życia.
 
+## 13. Pracownia J — czas obserwacji i brakujące wyniki
+
+W [Cochrane Handbook, rozdział 8, §8.5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) [15] ocena ryzyka błędu systematycznego uwzględnia brakujące dane o wyniku w badaniach randomizowanych. Przy ocenie wiarygodności znaczenie ma nie tylko liczba braków, ale też ich możliwy związek z rzeczywistym wynikiem. W [rozdziale 14](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14) [14] ocena pewności dowodów odnosi się do konkretnego wyniku i pytania. Nie jest oceną wszystkich zastosowań danej metody. 
+
+Rozważmy dwie modelowe grupy po 40 osób. W pierwszej odczytano wynik po zaplanowanym okresie u 36 osób, w drugiej u 24. Pokrycie wynikiem wynosi odpowiednio 90% i 60%; różnica 30 punktów procentowych. W grupie A brakuje czterech danych, w B szesnastu. Nie wiadomo, czy przyczyny braku wyniku są podobne. Nie można z samej kompletności obliczyć korzyści zdrowotnej, kierunku błędu systematycznego ani rzeczywistej skuteczności. Krótka obserwacja zmiany markera nie wystarcza do ustalenia wpływu na długość życia.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| DL19 | Do analizy włączono tylko wyniki dostępne i uznano brakujące za potwierdzenie poprawy. | Oznaczyć brak; zadać pytanie o możliwy systematyczny błąd. |
+| DL20 | Mianowniki przy odsetkach dotyczą różnych etapów badania. | Określić, czy licznik odnosi się do wszystkich przydzielonych, czy do osób z pomiarem. |
+| DL21 | Z obserwacji trwającej kilka miesięcy wyprowadzono prognozę życia konkretnego człowieka. | Nie zastępować danych długoterminowych ekstrapolacją bez podstaw. |
+| DL22 | Wynik w grupie dobranej według określonych kryteriów przypisano wszystkim seniorom. | Sprawdzić populację i warunki, w których uzyskano dowód. |
+| DL23 | W badaniu oceniano określony marker, ale komunikat dotyczy samodzielności. | Oddzielić wynik zastępczy od wyniku ważnego dla osoby. |
+| DL24 | Przyczyn braków nie wyjaśniono, lecz zapewniono o bezpieczeństwie interwencji. | Nie deklarować braku szkód bez właściwych danych. |
+
+Zespoły sporządzają dwa równoległe opisy: pierwszy dotyczy kompletności, drugi pytania o przydatność dowodu. Nie utożsamiają poprawności rachunku z wysoką pewnością wyniku. Nie wyznaczają formalnego poziomu GRADE na podstawie samej tabeli. Przed uogólnieniem sprawdzają także długość obserwacji, populację i zdefiniowany wynik. W tym ćwiczeniu nie ma rzeczywistych badań, suplementów ani zaleceń. Zachowany H5P dotyczy wskaźników populacyjnych; nowe karty służą osobnej analizie metodologicznej.
+
 ## Bibliografia
 
 1. WHO. Healthy ageing and functional ability. https://www.who.int/news-room/questions-and-answers/item/healthy-ageing-and-functional-ability
@@ -180,5 +197,7 @@ Nie znamy niepewności oszacowań ani zależności między wynikami u tych samyc
 
 13. NIA. [Strategic Directions for Research 2026–2030](https://www.nia.nih.gov/sites/default/files/2026-12/NIA_Strategic_Directions_2026-2030_final_508.pdf#page=11), EN, grudzień 2026.
 14. Cochrane. [Handbook, chapter 14: certainty of the evidence](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-14), EN.
+
+15. Cochrane. [Handbook, chapter 8: Assessing risk of bias in a randomized trial](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08), §8.5, EN; dostęp 27.12.2026. Ponownie odczytano [14].
 
 Nowe źródła sprawdzono 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Pierwotne sprawdzenie: 24.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej oraz próbnego importu Moodle.
