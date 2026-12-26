@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Skrót to nie pojęcie: trzy warstwy znaczenia</title>
+<desc id="desc">Trzy panele. Pierwszy: skrót MK w Atlasie v1 oznacza mapę kompletną, a w Moście v2 model kartkowy. Drugi: dwie różne etykiety, gotowe i komplet, wskazują jedno pojęcie P-1 według rejestru. Trzeci: podsumowanie zachowuje pole, słownik, wersję, dokładny tekst i stan relacji.</desc>
+<rect width="1000" height="620" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#19344d">
+<text x="40" y="46" font-size="29" font-weight="bold">Skrót to nie pojęcie</text>
+<text x="40" y="77" font-size="18">Model fikcyjnych kart • nie kody medyczne</text>
+<rect x="36" y="100" width="928" height="172" rx="14" fill="#fff" stroke="#486580" stroke-width="2"/>
+<text x="60" y="133" font-size="22" font-weight="bold">1. Takie same litery, różne znaczenie</text>
+<rect x="62" y="153" width="413" height="91" rx="9" fill="#e1eff8" stroke="#24547b" stroke-width="2"/>
+<text x="83" y="185" font-size="18">Atlas v1 / stan mapy / MK</text><text x="83" y="217" font-size="22" font-weight="bold">Mapa kompletna</text>
+<rect x="525" y="153" width="413" height="91" rx="9" fill="#f8efda" stroke="#755216" stroke-width="2" stroke-dasharray="8 4"/>
+<text x="546" y="185" font-size="18">Most v2 / typ materiału / MK</text><text x="546" y="217" font-size="22" font-weight="bold">Model kartkowy</text>
+<rect x="36" y="292" width="928" height="158" rx="14" fill="#fff" stroke="#486580" stroke-width="2"/>
+<text x="60" y="325" font-size="22" font-weight="bold">2. Różne napisy, potwierdzona wspólna treść</text>
+<rect x="64" y="346" width="240" height="66" rx="8" fill="#e1eff8" stroke="#24547b" stroke-width="2"/>
+<text x="90" y="387" font-size="22">„gotowe”</text>
+<rect x="365" y="346" width="240" height="66" rx="8" fill="#e1eff8" stroke="#24547b" stroke-width="2"/>
+<text x="393" y="387" font-size="22">„komplet”</text>
+<path d="M304 382 L322 382 L322 430 L690 430 L690 383 L720 383 M605 382 L720 382" fill="none" stroke="#24547b" stroke-width="3"/>
+<rect x="720" y="346" width="213" height="66" rx="8" fill="#dbe9de" stroke="#33634b" stroke-width="3"/>
+<text x="740" y="375" font-size="18">Rejestr: P-1</text><text x="740" y="398" font-size="16">równoważne</text>
+<rect x="36" y="470" width="928" height="113" rx="14" fill="#dce8f1" stroke="#486580" stroke-width="2"/>
+<text x="60" y="507" font-size="22" font-weight="bold">3. Zachowaj kontekst, nie zgaduj</text>
+<text x="60" y="541" font-size="18">Pole + słownik + wersja + zapis źródłowy + stan relacji</text>
+<text x="60" y="566" font-size="17">Brak udokumentowanego znaczenia: nieustalone, nie wynik ujemny.</text>
+</g></svg>

@@ -420,6 +420,157 @@ Określenia „niewielki”, „umiarkowany” i „znaczny” mogą być użyte
 
 Skróty powinny być powszechnie rozumiane w danym środowisku i zgodne z procedurą podmiotu. Nie należy używać lokalnych skrótów bez legendy, zwłaszcza w dokumentacji przekazywanej między placówkami. Nie należy tworzyć skrótów mogących zostać pomylonych z dawką, drogą podania leku lub jednostką.
 
+#### 8.5.1. 🧩 Pracownia semantyczna: skrót, słownik pojęć i utrata znaczenia w podsumowaniu
+
+**Czas orientacyjny:** 90 minut pracy z kartami i 30 minut omówienia. **Cel:** rozpoznawanie kolizji znaczeniowych, jawne odróżnianie słownika od jego wersji oraz poprawne zachowanie zakresu pojęcia podczas opracowywania informacji. Uzupełnienie punktu 8.5, różne od kontroli kompletności pól z pracowni audytowej. Uczestnik powinien potrafić wskazać, kiedy wspólny napis nie oznacza wspólnego pojęcia, odczytać z rejestru relację między dwiema etykietami, opracować przejrzyste podsumowanie i udokumentować obszar niewiedzy.
+
+> 🔒 Wszystkie przedstawione słowniki, karty, kody i przykłady są wymyślone. Dotyczą segregowania papierowych materiałów dydaktycznych, nie osób, dokumentacji rzeczywistej ani danych klinicznych. Żaden użyty kod nie reprezentuje skali, rozpoznania, leku, wyniku badania lub działania medycznego. Nie wykonujemy badań, nie tworzymy klasyfikacji klinicznych ani systemów do rzeczywistego przetwarzania danych. 
+
+##### 8.5.1.A. Teoria — co właściwie oznacza jednoznaczność?
+
+Język dokumentacji neurologicznej powinien przenosić treść między autorami, odbiorcami i systemami bez nieuzasadnionej zmiany znaczenia. Nie wystarczy, żeby napis był krótki, poprawnie zapisany lub technicznie przeniesiony bez błędu. Potrzebne jest jeszcze określenie jednostki informacji. To, co w jednym środowisku jest zrozumiałym skrótem, w innym może wskazywać na całkowicie odmienny zakres. Napis i pojęcie pozostają ze sobą powiązane przez reguły słownika lub dokumentację kontekstu. Nie jest to związek bezwarunkowy.
+
+Interoperacyjność semantyczna oznacza zachowanie znaczenia podczas wymiany informacji, nie tylko zdolność przesłania i wyświetlenia tekstu. W oficjalnej dokumentacji HL7 FHIR rozróżnia się identyfikator kodu, system, wersję, w której pojęcie opisano, i etykietę prezentowaną czytelnikowi. Istotna jest także struktura dokumentu, ponieważ znaczenie pojęcia może być ograniczone przez rolę pola. W terminologii SNOMED CT znaczenie pojęć jest dokumentowane w uporządkowany sposób, a różne opisy mogą wskazywać na to samo pojęcie. W każdym rzeczywistym zastosowaniu obowiązuje odpowiednie wydanie standardu, jego warunki wykorzystania i lokalne zasady. Niniejsza pracownia nie wdraża tych standardów i nie uczy dobierania kodów do stanu pacjenta. Naśladuje wyłącznie ogólną zasadę zachowania źródła znaczenia.
+
+W materiale papierowym będziemy używać pięciu pól: nazwy pola, identyfikatora słownika, wersji słownika, napisu źródłowego i jawnego znaczenia. Pole odpowiada na pytanie, jakiego rodzaju informację w tym miejscu zapisano. Słownik informuje o pochodzeniu definicji, wersja — o jej stanie w określonym wydaniu. Napis źródłowy zachowujemy, by można było odtworzyć opracowanie. Jawne znaczenie pochodzi z dostarczonego rejestru, nie z intuicji czy podobieństwa słów. Jeżeli go nie podano, odnotowujemy NU, czyli znaczenie nieustalone w zakresie dostępnych materiałów. Nie zastępujemy NU znakiem minus, tak, nie albo zerem.
+
+Rozróżniamy trzy typy relacji pomiędzy pojęciami. **Równoważność** jest potwierdzeniem tego samego zakresu w określonym kontekście. **Relacja szersze–węższe** oznacza, że jeden zakres obejmuje drugi, ale zachowuje dodatkowe możliwości. **Brak ustalonej relacji** oznacza, że na podstawie dostarczonych danych nie można potwierdzić ani równoważności, ani relacji zawierania. Różnice znaczeniowe nie są błędami same w sobie: problemy powstają, gdy je ukrywamy w podsumowaniu lub zmieniamy treść bez podstawy. Dla każdego przejścia między słownikami potrzebny jest opis relacji. 
+
+```mermaid
+flowchart LR
+ A["Zapis źródłowy: pole + skrót + słownik + wersja"] --> B{"Znaczenie jednoznaczne?"}
+ B -->|Tak| C["Zachowaj znaczenie oraz pochodzenie"]
+ B -->|Nie| D["Oznacz NU i zachowaj zapis źródłowy"]
+ C --> E{"Udokumentowana relacja z pojęciem docelowym?"}
+ E -->|Równoważność| F["Wspólne pojęcie w podsumowaniu"]
+ E -->|Szersze / węższe| G["Zapisz zakres, nie utożsamiaj"]
+ E -->|Brak| D
+ F --> H["Kontrola znaczenia po przekazaniu"]
+ G --> H
+ D --> H
+```
+
+**Podpis i alt:** autorski diagram. W pierwszej kolejności zachowujemy pole, skrót, słownik i wersję. Jeżeli znaczenie jest nieustalone, zachowujemy oryginalny napis i status NU. Gdy znaczenie udokumentowano, sprawdzamy, czy istnieje jawna relacja do pojęcia docelowego. Tylko przy potwierdzonej równoważności dopuszczamy pełne utożsamienie pojęć. Przy relacji szersze–węższe zachowujemy różnicę zakresu. Na końcu kontrolujemy znaczenie całego przekazanego podsumowania.
+
+![Model kolizji skrótów i potwierdzonej równoważności dwóch opisów](assets/9_1_skrot_slownik_wersja.svg)
+
+**Podpis:** statyczna grafika własna, nie zrzut systemu. Górna plansza pokazuje napis MK mający dwa odmienne znaczenia w Atlasie v1 i Moście v2. Środkowa plansza ukazuje dwa odmienne napisy „gotowe” i „komplet”, połączone przez jawny rejestr z P-1. Dolna plansza wymienia pięć pól kontekstu. Jeżeli system nie wyświetli grafiki, cały jej zakres jest opisany w tekście i stacjach poniżej.
+
+##### 8.5.1.B. Pracownie praktyczne — od źródła do czytelnego zapisu
+
+**Stacja 1. Kolizja napisu między słownikami i wersjami.**
+
+Zespół dydaktyczny porządkuje arkusze ćwiczeniowe. Nadawcy Atlas i Most prowadzą odrębne słowniki. W kolejnych wersjach Atlasu zmieniła się definicja jednego skrótu. To celowa własność modelu, nie zalecenie dotyczące tworzenia prawdziwego słownika. Uczestnik ma się nauczyć odróżniać informację dostępną od zgadywanej.
+
+| Karta | Pole | Słownik | Wersja | Napis |
+|---|---|---|---|---|
+| A1 | stan mapy | Atlas | v1 | MK |
+| A2 | stan mapy | Atlas | v2 | MK |
+| A3 | typ materiału | Most | v2 | MK |
+| A4 | stan mapy | Atlas | brak | MK |
+| A5 | typ materiału | Most | v2 | MM |
+
+Rejestr definiuje Atlas v1/MK w polu stan mapy jako „mapa kompletna”; Atlas v2/MK w tym samym polu jako „mapa w korekcie”; Most v2/MK w polu typ materiału jako „model kartkowy”. Nie ma definicji MM dla Mostu v2.
+
+**Rozwiązanie krok po kroku.** A1, A2 i A3 mają ustalone znaczenia, ale każde inne. Dla A4 brakuje wersji; w obu znanych wydaniach MK ma różne definicje, dlatego tej karty nie można automatycznie przypisać do v2, nawet jeżeli v2 jest najnowszym wydaniem. Dla A5 znamy słownik oraz wersję, lecz nie mamy definicji konkretnego napisu. W obu przypadkach znaczenie pozostaje NU, ale przyczyny są różne. W A4 potrzebny jest dowód wersji źródłowej; w A5 potrzebna jest definicja MM w znanym wydaniu. Uczestnik sporządza dwie kolumny: „status znaczenia” i „brakujący element”. Takie rozdzielenie skraca późniejszą rozmowę redakcyjną, bo każdy brak zostaje opisany konkretnie.
+
+Przykład błędnego podsumowania: „Cztery MK oznaczają mapy kompletne, jedna karta jest niekompletna, ponieważ ma napis MM”. Znaleziono w nim dwa różne błędy: bezpodstawne utożsamienie czterech napisów oraz przypisanie A5 znaczenia, którego nie ma w rejestrze. Poprawne podsumowanie brzmi: „Pięć kart, w tym trzy znaczenia ustalone, dwa nieustalone. Spośród trzech kart ustalonych jedna dotyczy mapy kompletnej, druga mapy w korekcie, trzecia typu materiału”. Nie twierdzimy, że dwie karty nieustalone nie mają żadnego znaczenia; stwierdzamy jedynie brak wiedzy w przekazanym zbiorze. To rozróżnienie jest istotne przy opracowywaniu wpisów, w których zapis źródłowy może być poprawny, ale odbiorca nie ma odpowiedniego słownika.
+
+**Stacja 2. Dwie etykiety, jedno pojęcie lub różny zakres.**
+
+W fikcyjnej bibliotece istnieją trzy pojęcia docelowe: P-1 „komplet map całej serii”, P-2 „komplet map części A”, P-3 „przegląd dokumentacji bez ustalenia kompletności”. Według jawnego rejestru pojęcie P-1 obejmuje również kompletność części A, ale P-2 nie oznacza automatycznie kompletności całej serii. P-3 pozostaje odrębne. Ustalenie dotyczy modelowych arkuszy, nie rzeczywistego wnioskowania klinicznego.
+
+| Zapis | Źródło | Jawna relacja w rejestrze |
+|---|---|---|
+| „gotowe” | Atlas v1, pole stan całej serii | równoważne P-1 |
+| „komplet” | Most v2, pole stan całej serii | równoważne P-1 |
+| „komplet” | Most v2, pole stan części A | równoważne P-2 |
+| „przejrzano” | Las v3, pole czynność | równoważne P-3 |
+| „OK” | źródło bez słownika | NU |
+
+**Rozwiązanie.** Pierwszy i drugi wiersz różnią się napisem, lecz mają potwierdzoną równoważność znaczenia dla tego samego pola. Drugi i trzeci wiersz mają ten sam napis oraz słownik, ale nie ten sam zakres — drugi dotyczy całej serii, trzeci części A. Trzeci wiersz nie wystarcza do stwierdzenia P-1; można jedynie zachować P-2. Czwarty informuje o czynności przejrzenia bez rozstrzygnięcia stanu kompletności. Piąty pozostaje NU. Zapis „gotowe, komplet, komplet, przejrzano, OK” nie powinien automatycznie dać pięciu kompletnych map. Zachowujemy pierwotne etykiety i relacje, a dokonywana normalizacja dotyczy wyłącznie jasno zdefiniowanego celu zestawienia.
+
+W drugiej części ćwiczenia zespół prosi o raport wszystkich kart, w których potwierdzono kompletność całej serii. Poprawne zestawienie obejmuje pierwsze dwa wiersze jako dwa dokumenty, nie dwa różne pojęcia. Nie znamy jednak liczby niezależnych serii, ponieważ identyfikator serii nie był częścią tabeli. Mogą to być dwa opisy tego samego zbioru map. Jest to kolejna istotna różnica: zgodność znaczenia nie dowodzi tożsamości przedmiotu ani niezależności dokumentów. W praktycznym podsumowaniu trzeba zatem oddzielić liczbę rekordów z określonym znaczeniem od liczby opisywanych obiektów.
+
+**Stacja 3. Pojęcie szersze, węższe i niedająca się odtworzyć informacja.**
+
+Modelowe archiwum zawiera trzy rodzaje materiałów: mapę w wersji drukowanej M-D, mapę w wersji ekranowej M-E, oraz szeroki zbiór map M. Według rejestru M obejmuje M-D i M-E; oba typy są rozłączne w tym fikcyjnym modelu. Drugi katalog pozwala jedynie zapisać M, nie odróżnia M-D od M-E. Redaktor przepisuje pięć wpisów.
+
+| Zapis | Znaczenie źródłowe | Znaczenie docelowe po uproszczeniu |
+|---|---|---|
+| B1 | M-D | M |
+| B2 | M-E | M |
+| B3 | M-D | M |
+| B4 | M-E | M |
+| B5 | NU | NU |
+
+**Rozwiązanie**: w pierwotnym zbiorze były dwie karty M-D i dwie M-E, jedna nieustalona. Po uproszczeniu cztery karty mają oznaczenie M. Jako że nowy katalog zachowuje tylko szerokie pojęcie, sam raport nie pozwala ustalić, ile z czterech kart było drukowanych. Bazując tylko na czterech szerokich oznaczeniach i nieznanym B5, liczba potwierdzonych M-D w tych czterech rekordach może mieścić się od zera do czterech. Prawdziwy wynik dwa jest znany w zadaniu dzięki dostępowi do wcześniejszych zapisów, nie przez analizę samych M. Wniosek metodologiczny: uogólnienie hierarchiczne może być dopuszczalne w określonym zestawieniu, ale nie zawsze daje się cofnąć.
+
+Drugi redaktor chce ujednolicić wszystkie wpisy do M-D, ponieważ drukowane mapy są dla niego najłatwiejsze do wyobrażenia. Nie ma ku temu podstawy. Konsekwencja byłaby dwojaka: niektórym kartom przypisano by niewłaściwy zakres, a w rekordzie B5 zniknąłby pierwotny stan niewiedzy. Poprawny zapis zachowuje obok uproszczonego M również oryginalny M-D albo M-E jako jawne pochodzenie w papierowym zestawieniu. Jeśli projektu nie da się rozbudować o dodatkową kolumnę, należy jasno opisać, że raport celowo utracił podział i nie może odpowiadać na pytania wymagające dokładniejszych kategorii. To nie jest instrukcja projektowania informatycznego, a ćwiczenie logiczne.
+
+**Stacja 4. Przekazanie tabeli i kontrola znaczenia przez odbiorcę.**
+
+Prowadzący jako nadawca daje uczestnikowi modelową notatkę N1: „Karta U7, pole stan części A, Most v2, napis komplet, znaczenie P-2, relacja do P-1: zakres węższy, cała seria nieustalona”. Druga notatka N2, przygotowana przez odbiorcę, brzmi: „U7, komplet, cała seria gotowa”. Zadanie polega na porównaniu treści, nie na porównaniu długości napisów.
+
+**Rozwiązanie:** N2 przenosi identyfikator U7 i jeden napis, lecz zmienia zakres z części A na całą serię. Pomija słownik i wersję oraz stan nieustalony. Najważniejszy błąd to dopisanie P-1 na podstawie P-2. Odbiorca może potwierdzić otrzymanie notatki, przy czym potwierdzenie odbioru nie dowodzi zachowania treści. Poprawiona notatka N2 mogłaby brzmieć: „U7: potwierdzona kompletność części A, nie całej serii. Źródło Most v2, napis komplet; P-2, P-1 nieustalone”. Takie rozwinięcie jest wystarczająco krótkie, by można je było przekazać innej osobie, a jednocześnie zachowuje warunek znaczenia.
+
+Przygotuj drugą wiadomość do redaktora, który otrzymał pięć kart ze stacji 1, ale przesłał zestawienie czterech map kompletnych. Powinna wskazać, że błąd polega na utożsamieniu czterech napisów MK mimo różnic pola i wersji. Nie krytykuj osoby ani nie przypisuj jej niekompetencji. Zamiast tego poproś o skorygowanie opracowania w oparciu o tabelę źródłową i zachowanie statusów NU. Przykład: „W zestawieniu MK z Atlasu v1, Atlasu v2 i Mostu v2 połączono jako jedną kategorię. Rejestr wskazuje różne znaczenia, a jedna karta MK ma nieznaną wersję. Zaktualizujmy podział na trzy ustalone znaczenia i dwa wpisy NU”. To zamknięta pętla komunikacyjna skoncentrowana na treści i weryfikowalnym dowodzie.
+
+**Stacja 5. Kontrola jakości dwóch raportów.**
+
+Dostajesz dwa niezależnie przygotowane widoki tej samej fikcyjnej tabeli: R1 zawiera pięć rekordów A1–A5 i kolumnę znaczenie, R2 zawiera cztery rekordy z napisem MK i jeden MM, ale nie zawiera słownika, wersji ani pola. Oba raporty mają po pięć wierszy. Uczestnik, który chce porównać liczbę znaczeń ustalonych, nie może automatycznie uznać raportów za równoważne, choć mają tę samą liczebność i podobne napisy. Rozwiązanie: R1 pozwala rozpoznać trzy ustalone znaczenia i dwa nieustalone, R2 bez źródeł nie umożliwia takiego zestawienia. Utrata kontekstu oznacza utratę możliwości odpowiedzi na pytanie, a niekoniecznie utratę wierszy. Dla każdej kontroli jakości sformułuj zatem dwa pytania: czy zachowano wszystkie potrzebne rekordy oraz czy nadal można odtworzyć potrzebne znaczenie.
+
+**Dodatkowy wariant stacji 5: tłumaczenie etykiet.** W zestawieniu szkolnym pojawiają się trzy etykiety: „komplet części A” (PL), „part A complete” (EN) i „complete” (EN). Dwie pierwsze mają dostarczone poświadczenie powiązania z P-2. Dla ostatniej nie podano pola, słownika ani potwierdzonego znaczenia. Uczestnik przygotowuje widok dla odbiorcy polskojęzycznego. Poprawne rozwiązanie polega na zastosowaniu uzgodnionego polskiego opisu P-2 dla dwóch rekordów, przy jednoczesnym zachowaniu oryginalnego tekstu angielskiego w drugim. Trzeciego rekordu nie należy dopisać do P-2 tylko dlatego, że słowo „complete” wydaje się podobne. Może ono odnosić się do zupełnie innego zakresu. W tabeli dla odbiorcy znajdą się dwa wpisy P-2 oraz jeden NU. Trzy wiersze są dostępne, dwa zostały znormalizowane w uzgodnionym zakresie. Tłumaczenie napisu to czynność językowa, natomiast potwierdzenie relacji pojęciowej wymaga dodatkowego źródła.
+
+Następnie prowadzący podaje wiadomość: „W polskim widoku nie potrzebujemy kolumny oryginalnego zapisu, bo mamy opis P-2”. Uczestnik odróżnia możliwość czytania wyniku od możliwości odtworzenia sposobu jego powstania. Wyświetlenie dwóch polskich etykiet może wystarczyć do szybkiego czytania zestawienia. Nie wystarczy jednak do sprawdzenia, czy jedna z nich powstała przez przekład, a druga była użyta bezpośrednio przez autora. Z tego względu w arkuszu źródłowym zachowujemy oba oryginalne napisy, rejestr mapowania i wersję. W skróconym widoku można czytelnie przedstawić zakres oraz status NU, lecz nie należy deklarować, że skrót jest pełnym dowodem źródłowym. W zadaniu nie udostępniamy żadnych rzeczywistych dokumentów ani nie tłumaczymy medycznych kodów.
+
+##### 8.5.1.C. Ćwiczenia samodzielne, klucz i rubryka
+
+1. W stacji 1 wypisz rozwinięcia A1, A2, A3; podaj odrębny powód statusu A4 i A5 oraz skoryguj sumę „cztery mapy kompletne”.
+2. W stacji 2 wskaż równoważne wiersze, przykład identycznego napisu o odmiennym zakresie oraz granicę liczenia dwóch dokumentów.
+3. Dla stacji 3 podaj liczebności M-D/M-E przed uproszczeniem, wyjaśnij dlaczego nie odzyskasz ich z samego M, zaproponuj sposób zachowania pochodzenia bez zgadywania.
+4. W stacji 4 wypisz trzy utracone elementy N2, sporządź poprawioną notatkę i wyjaśnij, dlaczego odbiór wiadomości nie potwierdza zgodności treści.
+
+**Klucz:** (1) mapa kompletna, mapa w korekcie, model kartkowy; A4 brak wersji, A5 brak definicji; jedna potwierdzona mapa kompletna, trzy ustalone znaczenia i dwa NU. (2) pierwsze dwa wiersze równoważne P-1; wiersze drugi/trzeci mają różny zakres P-1/P-2; dwa dokumenty nie potwierdzają dwóch odrębnych serii. (3) dwa M-D, dwa M-E, jeden NU; cztery M nie zawierają podziału, zakres możliwej liczebności drukowanych 0–4; zachować oryginalne znaczenie i identyfikator źródła. (4) utracono pole, słownik/wersję oraz status szerszego zakresu; poprawiony zapis U7/P-2, Most v2, komplet części A, P-1 NU; potwierdzony odbiór dotyczy przekazania, nie zachowania znaczenia.
+
+| Kryterium | Punktacja |
+|---|---:|
+| Cztery odpowiedzi, po trzy poprawne elementy z uzasadnieniem wskazanym w kluczu | 12 |
+| Każdy poprawny element | 1 |
+| Brak lub nieuzasadnione dopisywanie znaczenia | 0 |
+
+Rubryka nie ocenia kompetencji klinicznych. Nie wymagamy programowania, pracy z prawdziwymi kodami ani danymi. W wersjach dostępnych rozwiązanie może być podane jako lista tekstowa zamiast tabeli. Przykład informacji zwrotnej przy błędzie: „Odnaleziono napis MK, ale potrzebujesz również wersji słownika. Który z dwóch znanych opisów możesz potwierdzić przy nieznanej wersji?” Nie należy automatycznie zamieniać nieustalonego znaczenia w wynik błędny, ponieważ jawnie rozpoznana niewiedza jest poprawną odpowiedzią.
+
+##### 8.5.1.D. 🎞️ Nowoczesna prezentacja H5P — NIEOPERACYJNA SPECYFIKACJA
+
+Brak zweryfikowanego zgodnego wzorca H5P w tym kursie. Nie utworzono pliku .h5p, działającej animacji ani renderu Moodle. Scenariusz wykorzystuje własny zapisany SVG i Mermaid. Docelowy typ: prezentacja kursowa z odsłanianiem warstw i wyborami, po weryfikacji zgodności konkretnej biblioteki. Jasne tło, granatowe opisy, bursztynowe obramowanie z podpisem NU, wyraźna hierarchia, karty w jednej kolumnie na telefonie, pasek 1–6, przyciski Dalej/Wróć/Pokaż tekst, bez automatycznych przejść i migotania. Każdy ekran posiada opis dla czytnika i widoczny fokus.
+
+| Ekran / faza odsłonięcia | Działanie | Feedback / tekstowy odpowiednik |
+|---|---|---|
+| 1. Pokaż dwie karty MK bez legendy, następnie odkryj dwa słowniki i pola. | Zdecyduj, czy znaczenia są równoważne. | Nie; Atlas v1 opisuje stan mapy, Most v2 typ materiału. Przyciski z pełnym tekstem, nie kolor. |
+| 2. Odkryj A4 z brakującą wersją, potem rejestr v1/v2. | Wybierz NU zamiast najnowszej wersji. | Brak dowodu wersji; najnowsze wydanie nie rekonstruuje pochodzenia. Lista tekstowa. |
+| 3. Pokaż „gotowe” i „komplet” oraz rejestr P-1. | Wybierz relację równoważności tych dwóch opisów pełnej serii. | Tak, jawny rejestr. Przejdź do trzeciej karty „komplet” dla części A i zobacz różnicę. Tekst wszystkich kart. |
+| 4. Dwie karty M-D i dwie M-E składają się w cztery M. | Wybierz zakres 0–4 możliwych M-D po utracie podziału. | Poprawnie: z samego M nie odzyskujemy podziału. Fazy można zatrzymać lub wyświetlić jako tabelę. |
+| 5. N1 i N2 obok siebie, warstwy pola oraz wersji odsłaniane osobno. | Zaznacz utracone pole i status P-1 NU. | N2 zmienia zakres i usuwa niewiedzę; nie chodzi tylko o skrót. Pola wyboru z tekstowymi etykietami. |
+| 6. Podsumowanie z trzecią planszą SVG. | Ułóż własną neutralną wiadomość o różnicy zakresu. | Wzór notatki U7 w kluczu; samoocena „zakres, słownik, niewiedza”. Alternatywa tekstowa bez grafiki. |
+
+Każdy z pięciu kontrolowanych wyborów ma możliwość ponowienia i opis konsekwencji błędu. Szósty ekran kończy się zadaniem praktycznym. Fazy animacji są planem odsłonięć w scenariuszu, nie działającą animacją. Wymogi przyszłego wdrożenia obejmują weryfikację manifestu, wersji bibliotek, ścieżek zasobów, integralności ZIP, feedbacku i dostępności oraz render w środowisku testowym; nie są obecnie potwierdzone.
+
+##### 8.5.1.E. Źródła i materiały multimedialne 🌍
+
+- [HL7 FHIR R4B, Datatypes: Coding](https://www.hl7.org/fhir/R4B/datatypes.html) oraz [HL7 FHIR R5, Terminologies](https://hl7.org/fhir/terminologies.html). Oficjalne opublikowane specyfikacje. Odróżniaj źródło kodu, wersję, etykietę i kontekst użycia. Nie traktuj niniejszych sztucznych kodów jako zgodnych zasobów FHIR.
+- [SNOMED International, Introduction to SNOMED CT](https://docs.snomed.org/snomed-ct-specifications/snomed-ct-editorial-guide/readme/snomed-ct-introduction), oficjalny przewodnik o znaczeniach pojęć i interoperacyjności. Nie kopiujemy terminologii licencjonowanej.
+- [SNOMED International, Use SNOMED CT: Maps to other terminologies](https://www.snomed.org/use-snomed-ct), oficjalna informacja o mapowaniu. W modelu odróżniamy potwierdzoną równoważność od relacji zakresów.
+- [Gdański Uniwersytet Medyczny, zasoby danych](https://gumed.edu.pl/pl/interdyscyplinarne-pomorskie-centrum-medycyny-cyfrowej/o-jednostce/zasoby-danych), polskie źródło akademickie o kontekście wymiany i porządkowania informacji. W pracowni nie przetwarzamy danych rzeczywistych.
+
+| Materiał publiczny | Autor, data, język | Pytanie do refleksji |
+|---|---|---|
+| [Terminology Services on FHIR](https://www.youtube.com/watch?v=3ursz6nyDh4) | HL7, Rob Hausam, 30.11.2018, EN, YouTube, wykład DevDays USA | Po co odróżniać system kodów i mapę relacji? |
+| [Introduction to HL7 FHIR: A Tutorial for Beginners](https://www.youtube.com/watch?v=wxXe1g2YjHo) | Chris Paton, 17.06.2024, EN, YouTube, autor związany z Oxford i University of Otago | Jakie znaczenie ma zachowanie kontekstu podczas wymiany? |
+| [TUTORIAL: Introduction to SNOMED CT](https://www.youtube.com/watch?v=hl4R55NTrZg) | SNOMED International, Kath Priest i Ian Spiers, 05.12.2025, EN, YouTube, konferencja Antwerpia | Czy dwa opisy mogą wskazywać jedno pojęcie? |
+
+Metadane i publiczne odnośniki sprawdzono 26.12.2026. Nagrania nie zostały odtworzone, nie potwierdzono praw do kopiowania, napisów ani dostępności regionalnej. Stanowią opcjonalne uzupełnienie; tekst, tabele i własne diagramy wystarczają do wykonania zadania. Nie pobierano ani nie kopiowano materiałów chronionych. Wszystkie przykłady pozostają papierowymi modelami dokumentacji.
+
 ### 8.6. Rozróżnienie faktu, hipotezy i rozpoznania
 
 Wskazane jest używanie sformułowań odpowiadających poziomowi pewności:
