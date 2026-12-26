@@ -80,6 +80,59 @@ W *Veritatis splendor* 34–35 Jan Paweł II podejmuje problem wolności i prawd
 
 Wybierz kartę i napisz odpowiedź składającą się z jednego potwierdzonego faktu, jednego ograniczenia oraz jednego osiągalnego następnego kroku. W każdej sytuacji przed przekazaniem danych ustal, kto rzeczywiście potrzebuje informacji. Nie gromadzimy realnych zgłoszeń i nie kontaktujemy się z rzeczywistymi instytucjami w ramach zadania. Jeżeli osoba przywołuje przekonanie religijne, nie wymagamy jego odwołania ani zadeklarowania jako warunku zaliczenia. Prawda o zdarzeniach i szacunek dla osoby nie są konkurencyjnymi celami.
 
+## 5.1. Pracownia D: zmiana rzeczywistości a aktualność sądu
+
+Prawdziwy sąd o pewnej sytuacji w określonym czasie nie musi opisywać tej sytuacji wiecznie. Tomasz w *De veritate*, q. 1, analizuje problem zmiany prawdy po stronie poznania i zmiany poznawanej rzeczy [2]. W codziennym życiu nie potrzebujemy z tego powodu przyjmować, że prawda zależy wyłącznie od upodobania osoby. Wystarczy odróżnić czas, do którego odnosi się zdanie, od chwili, w której je oceniamy. Zdanie „drzwi były otwarte o ósmej” nie zostaje obalone tylko dlatego, że o dziewiątej drzwi zamknięto. Nie mamy jednak wtedy podstawy, aby używać poprzedniej obserwacji jako opisu aktualnego stanu.
+
+Poniższe karty dotyczą wyłącznie zdarzeń fikcyjnych. Uczestnik ma wskazać, czy nowe dane rzeczywiście przeczą poprzedniemu twierdzeniu, czy też dotyczą innej chwili lub innego przedmiotu.
+
+| Karta | Pierwsze twierdzenie | Nowa informacja | Wniosek |
+|---|---|---|---|
+| D1 | O 08:00 sala była pusta | O 09:00 w sali są osoby | Zmienił się stan; nie obalono zdania o 08:00. |
+| D2 | Każdy egzemplarz w wydaniu X zawiera dodatek A | Wiarygodnie odczytany egzemplarz z tego wydania go nie ma | Jest kontrprzykład; sprawdzić tożsamość wersji. |
+| D3 | W chwili odczytu zapisano 12 jednostek | Ustalono, że odczyt dotyczył innego urządzenia | Korekta przyporządkowania pomiaru, nie dowód zmiany stanu właściwego urządzenia. |
+| D4 | Wczoraj opublikowano materiał | Dziś materiał wycofano | Publikacja i obecna dostępność są różnymi twierdzeniami. |
+| D5 | Do godziny 10:00 nie otrzymano odpowiedzi w kanale A | O 09:45 przyszła odpowiedź w kanale B | Nie przeczy twierdzeniu ograniczonemu do kanału A. |
+| D6 | Ten tekst przypisano określonemu autorowi | Nowa karta katalogowa wskazuje innego autora | Potrzeba weryfikacji podstaw obu przypisań; nie rozstrzygamy na podstawie samej daty katalogu. |
+
+W praktyce prowadzenie dokumentacji wymaga czasu obserwacji, czasu sporządzenia wpisu i ewentualnie daty korekty. Te trzy daty mogą się różnić. Uczeń otrzymuje niepełny zapis: „Widziałem dokument w poniedziałek; notuję we wtorek; daty publikacji nie pamiętam”. Właściwa korekta to zachowanie dwóch informacji o czasie, bez wymyślania trzeciej. Prawdziwa relacja o własnej obserwacji nie jest automatycznie potwierdzeniem pierwotnego zdarzenia opisanego w dokumencie.
+
+**Pytanie do tekstu LA:** w [Summa Theologiae I, q. 16, a. 2](https://www.corpusthomisticum.org/sth1015.html) Tomasz rozpatruje prawdę w sądzie intelektu. Odszukaj część zawierającą zasadniczą odpowiedź i rozróżnij ją od początkowych trudności. Ułóż własną parafrazę dotyczącą zgodności sądu z rzeczą. Nie wymagamy przyjęcia całego systemu filozoficznego jako warunku zaliczenia.
+
+## 5.2. Pracownia E: weryfikacja liczby i mianownika
+
+Prawdziwość danych liczbowych zależy nie tylko od wykonania poprawnego rachunku. Można otrzymać poprawny wynik arytmetyczny dla niewłaściwego mianownika, a następnie przypisać mu zupełnie inne znaczenie. W tym ćwiczeniu nie wykonujemy analizy rzeczywistej społeczności ani nie zbieramy informacji o poglądach uczestników.
+
+Zadanie: w fikcyjnej grupie 40 osób udostępniono ankietę. Odpowiedziało 25 osób: 15 wybrało odpowiedź A, 10 odpowiedź B, 15 osób nie odpowiedziało. Oblicz odsetek odpowiedzi A wśród odpowiadających (15/25 = 60%), następnie odsetek wśród wszystkich zaproszonych, który faktycznie wybrał A (15/40 = 37,5%). Ustal pokrycie ankiety (25/40 = 62,5%). Nie wolno z tych liczb wyprowadzać twierdzenia, że 60% wszystkich zaproszonych popiera A, ani uznawać pozostałych 15 osób za zwolenników B.
+
+| Sformułowanie | Ocena |
+|---|---|
+| „60% osób odpowiadających wybrało A” | Zgodne z danymi, przy podanym mianowniku. |
+| „37,5% wszystkich zaproszonych wybrało A” | Zgodne z danymi o wyborze, nie całą populacją przekonań. |
+| „Pozostałe 62,5% uznało A za błędne” | Nie wynika: część osób nie odpowiedziała. |
+| „Nie wiedząc, co myślą osoby bez odpowiedzi, należy oznaczyć ograniczenie” | Właściwe rozpoznanie granicy danych. |
+
+Druga karta opisuje dwa zestawy różnej wielkości: w X zaznaczono 8 z 10 pozycji, a w Y 40 z 100. Odsetki to 80% i 40%. Zestaw Y zawiera więcej zaznaczonych pozycji mimo mniejszego odsetka. Nie ma sprzeczności między tymi zdaniami. Zmienia się mianownik i pytanie, na które odpowiadamy. Nie formułujemy oceny wartości grupy na podstawie wyniku tego przykładu.
+
+Prowadzący prosi ucznia o napisanie dwóch nagłówków: najpierw celowo mylącego, następnie poprawionego. Mylący nagłówek powinien pozostać oznaczony jako ćwiczenie, aby nie rozprzestrzeniał się jako rzetelna informacja. Nie publikujemy żadnych fikcyjnych danych poza materiałem szkoleniowym.
+
+## 5.3. Pracownia F: prawdomówność, pochopny osąd i sprostowanie
+
+W KKK 2477–2478 oraz 2487 [7] znajdujemy rozróżnienia dotyczące pochopnego osądu, nieuzasadnionego rozpowszechniania prawdziwych informacji o czyichś uchybieniach oraz fałszywych wypowiedzi wyrządzających szkodę dobremu imieniu. Podkreślono również potrzebę naprawienia krzywdy wyrządzonej niesprawiedliwym przekazem. Nie wynika z tego powinność ukrywania zagrożenia lub powstrzymywania człowieka przed uzyskaniem ochrony. Odpowiedzialne zgłoszenie do właściwych osób może być konieczne niezależnie od obowiązku poszanowania prywatności.
+
+[Katechizm, Offenses against truth, nr 2475–2487 (EN)](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [wersja hiszpańska, artykuł 8 (ES)](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html). Porównaj terminy w dwóch wersjach językowych i przygotuj polski opis. Nie wydawaj na podstawie karty wyroku o konkretnej osobie.
+
+| Karta | Fikcyjna sytuacja | Korekta reakcji |
+|---|---|---|
+| F1 | Opóźnienie dokumentu nazwano dowodem złej woli | Opisać opóźnienie, nie przypisywać intencji bez podstawy. |
+| F2 | Osoba przyznała się do niewielkiej pomyłki, ktoś chce przedstawić to publicznie | Ustalić rzeczywistą potrzebę przekazania informacji; nie upowszechniać zbędnych danych. |
+| F3 | Opublikowano twierdzenie, które później okazało się fałszywe | Sprostować fakt odpowiednio do kręgu odbiorców, bez powtarzania niepotrzebnych szczegółów. |
+| F4 | Istnieją sygnały zagrożenia, ale brak rozpoznania przyczyn | Właściwa ochrona i przekaz do odpowiednich osób, bez publicznych oskarżeń. |
+
+W przypadku F3 przygotuj krótką korektę: „W poprzednim komunikacie podano nieprawidłową datę. Właściwa data wynika z dokumentu X. Poprawiono tekst, a w razie potrzeby należy wyjaśnić następstwa rozbieżności”. Jest to wzór dydaktyczny: nie wysyłamy fikcyjnych sprostowań do rzeczywistych odbiorców. Nie wystarczy wycofać błędny komunikat, gdy odbiorcy nadal mogą działać w oparciu o błędną informację; trzeba rozważyć właściwy sposób jej skorygowania, z uwzględnieniem poufności.
+
+Na zakończenie uczestnik wybiera po jednej karcie z D, E i F. Za każdą wskazuje stan faktyczny, sposób uzasadnienia, granice oraz konkretny krok naprawczy albo wyjaśniający. Prowadzący bada, czy liczby mają poprawne jednostki i mianowniki, czy ocena sytuacji nie przechodzi w nieuprawniony osąd osoby i czy przy sygnale krzywdzenia zachowano właściwy priorytet ochrony. W razie pomyłki uczestnik nie traci godności ani prawa do dalszej nauki: poprawia wyłącznie odpowiedni fragment zadania.
+
 ## 6. Kontrola i dalsze pytania
 
 Przygotuj kartę interpretacji złożoną z pola źródła, treści zdania, zakresu, racji, nieustalonego elementu i wniosku. Przyznaj po 0–2 punkty za poprawność twierdzenia, lokalizację źródła, uzasadnienie, granice i odpowiedzialność w przekazie. Wynik dotyczy zadania, nie osobistych przekonań. Tekstowy projekt ćwiczenia H5P może opierać się na sześciu kartach z pracowni A; pakiet binarny i weryfikacja dostępności pozostają do wykonania. Istniejący quiz sekcji nie został zmieniony.
@@ -92,5 +145,8 @@ Przygotuj kartę interpretacji złożoną z pola źródła, treści zdania, zakr
 4. Jan Paweł II. [Veritatis splendor](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), nr 34–35. PL.
 5. KKK. [Respect for the Truth, 2488–2489](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html). EN.
 6. Rembrandt. [Aristotle with a Bust of Homer](https://www.metmuseum.org/art/collection/search/437394). The Met, domena publiczna.
+
+7. KKK. [Offenses Against Truth, nr 2475–2487](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html), [ES](https://www.vatican.va/archive/catechism_sp/p3s2c2a8_sp.html).
+8. Tomasz z Akwinu. [Summa Theologiae I, q. 16, a. 2](https://www.corpusthomisticum.org/sth1015.html), LA.
 
 Odsyłacze i oznaczenie licencji grafiki sprawdzono 26.12.2026. Rozdział wymaga dalszej rozbudowy do objętości syntetycznej, niezależnej recenzji i testu importu Moodle. Skorygowano lokalizację tomistycznej definicji, zastępując niezweryfikowany dosłowny cytat z *Veritatis splendor* parafrazą z oznaczeniem źródła.
