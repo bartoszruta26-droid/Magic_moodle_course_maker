@@ -1,0 +1,71 @@
+::PULM_1_6_01::Jaki jest wynik 0,2 m w centymetrach? {
+=20 cm#Przelicznik długości to 100.
+~2 cm#Brakuje jednego rzędu wielkości.
+~200 cm#To za duży mnożnik.
+}
+
+::PULM_1_6_02::Jaki jest wynik 0,04 m² w cm²? {
+=400 cm²#Przelicznik pola to 100 do kwadratu.
+~4 cm²#Użyto jedynie przelicznika długości.
+~40 cm²#Mnożnik nie odpowiada dwóm wymiarom.
+}
+
+::PULM_1_6_03::Jaki jest wynik 0,008 m³ w cm³? {
+=8000 cm³#Przelicznik objętości to milion.
+~0,8 cm³#Użyto przelicznika długości.
+~80 cm³#Użyto przelicznika pola.
+}
+
+::PULM_1_6_04::Czy odcinek i obwód mogą należeć do tego samego rodzaju wielkości? {
+=Tak, oba są długościami, choć opisują różne cechy#Rodzaj i znaczenie cechy są różnymi sprawami.
+~Nie, bo mają zawsze różne wymiary#Obwód również ma wymiar długości.
+~Tak, więc są tym samym obiektem#Równość rodzaju nie ustala tożsamości.
+}
+
+::PULM_1_6_05::Jakie pole ma prostokąt o bokach 4 cm i 2 cm? {
+=8 cm²#Pole to iloczyn boków.
+~12 cm²#12 cm jest obwodem modelu.
+~6 cm²#6 cm jest sumą boków.
+}
+
+::PULM_1_6_06::Co wynika z porównania 6/10 kart A i 3/5 poprawnych nazw? {
+=Wartości liczbowe są równe, definicje różne#Licznik i mianownik ustalają znaczenie.
+~Potwierdzono poprawę jakości#To różne definicje, brak podstawy zmiany.
+~Potwierdzono jednakowe obiekty#Zgodność stosunków nie identyfikuje obiektów.
+}
+
+::PULM_1_6_07::Jaki wynik ma suma 8 cm i 5 cm? {
+=13 cm#Suma długości pozostaje długością.
+~13 cm²#Suma nie tworzy drugiej potęgi wymiaru.
+~40 cm²#To iloczyn, nie suma.
+}
+
+::PULM_1_6_08::Jaki jest stosunek 2 min do 2 s? {
+=60#2 min to 120 s, a 120 podzielone przez 2 to 60.
+~1#Najpierw ujednolicamy jednostki.
+~120#120 to pierwszy czas w sekundach, nie stosunek.
+}
+
+::PULM_1_6_09::Czy wpis 2 bez nazwy i jednostki identyfikuje wielkość? {
+=Nie, wymaga wyjaśnienia#Brak metadanych ogranicza interpretację.
+~Tak, zawsze jest liczbą kart#Liczność jest tylko jedną możliwością.
+~Tak, zawsze jest czasem w sekundach#Nie wolno zgadywać jednostki.
+}
+
+::PULM_1_6_10::Jaka jest różnica między 0,02 m² i 200 cm² po przeliczeniu? {
+=0 cm²#Obie wartości są równoważne.
+~199,98 cm²#Odjęto liczby bez wspólnej jednostki.
+~2 cm²#Przelicznik pola został źle zastosowany.
+}
+
+::PULM_1_6_11::Czy 15 cm² można bezpośrednio odjąć od 15 cm jako tę samą wielkość? {
+=Nie, to różne wymiary#Pole i długość mają różne wymiary.
+~Tak, ponieważ liczby są równe#Sama liczba nie określa wielkości.
+~Tak, bo obie jednostki zawierają cm#Potęga jednostki zmienia wymiar.
+}
+
+::PULM_1_6_12::Czy dwie liczby 0,5 bez jednostek muszą mieć to samo znaczenie? {
+=Nie, potrzeba definicji obu wielkości#Jednakowa wartość nie identyfikuje rodzaju.
+~Tak, są zawsze tym samym wskaźnikiem#Wskaźniki mogą mieć odmienne definicje.
+~Tak, jeżeli wpisano je w tym samym katalogu#Wspólny katalog nie ustala definicji.
+}
