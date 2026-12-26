@@ -53,6 +53,42 @@ flowchart TD
 
 Opis alternatywny: zatrzymaj się, potwierdź potrzebę i odbiorcę, ogranicz dane i użyj właściwego kanału. W przypadku podejrzenia zagrożenia nie przekazuj danych; uruchom odpowiednią pomoc lub procedurę zgłoszenia.
 
+### 4.1. Pracownia D — audyt uprawnień bez otwierania kont
+
+Prowadzący daje zespołowi fikcyjny rejestr dostępu do plików oznaczonych literami. Nikt nie uruchamia rzeczywistego formularza, nie zmienia haseł, nie próbuje odczytać informacji innej osoby. Przyjmujemy, że plik A to publiczny program zajęć, B to roboczy scenariusz prowadzących, C to zestawienie zgłoszeń zawierające dane kontaktowe. W rzeczywistej organizacji podstawy, role i okresy retencji wymagają ustalenia przez administratora. W ćwiczeniu sprawdzamy tylko, czy proponowany zakres odpowiada opisanemu celowi.
+
+| Rola fikcyjna | A: program | B: konspekt roboczy | C: zgłoszenia |
+|---|---|---|---|
+| Uczestnik | Odczyt | Brak | Brak |
+| Redaktor | Odczyt i edycja | Edycja | Brak |
+| Koordynator zapisów | Odczyt | Brak, jeśli niepotrzebny | Odczyt i praca w zakresie roli |
+| Osoba przychodząca jednorazowo | Odczyt | Brak | Brak |
+
+Zadanie polega na porównaniu tej tabeli z drugim fikcyjnym rejestrem: redaktor ma nieuzasadniony dostęp do C, uczestnik może edytować A, a jednorazowy gość nadal widzi B. Oznacz trzy niezgodności. Następnie zapisz propozycje naprawy, odpowiedzialną rolę i sposób potwierdzenia rezultatu. Nie przyznawaj sobie uprawnienia do wykonania zmian. Osoba kontrolująca ma ocenić, czy propozycja zachowuje dostęp osób, które potrzebują go do zadania, oraz wyklucza zbędny dostęp.
+
+W fikcyjnym zbiorze 24 przydziałów dostępu 6 wymaga ponownego potwierdzenia. Jest to 6/24 × 100% = 25% przydziałów, nie 25% osób. Później potwierdzono zasadność 4 z 6, a 2 wskazano do korekty. Po rozpatrzeniu wszystkich sześciu pozycji nie ma pozycji o nieustalonym statusie, ale korekty dwóch nadal trzeba zweryfikować. Nie przedstawiaj zaplanowanej korekty jako dokonanej. Jeżeli w rzeczywistej sytuacji nie można ustalić potrzebnego zakresu, zgłoś problem właściwej osobie, zamiast samowolnie odebrać wszystkim dostęp.
+
+### 4.2. Pracownia E — reakcja na wydarzenie bez eskalowania szkody
+
+W [RODO, art. 33–34](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL) [6] opisano obowiązki administratora w zakresie naruszeń oraz zawiadamiania osób, których dane dotyczą. Zgodnie z wyjaśnieniem [UODO](https://uodo.gov.pl/pl/525/2584) [7] zgłoszenie organowi nadzorczemu, jeśli jest wymagane, powinno nastąpić bez zbędnej zwłoki, zazwyczaj w ciągu 72 godzin od stwierdzenia naruszenia; przepis przewiduje wyjątek związany z małym prawdopodobieństwem ryzyka dla praw lub wolności osób. Nie jest to pozwolenie, aby uczestnik samodzielnie przesyłał do organu prywatne dokumenty. Podmiot przetwarzający ma obowiązek odpowiednio zawiadomić administratora; także osoby działające wewnątrz organizacji powinny stosować przyjęty kanał eskalacji. Na warsztacie nie podejmujemy indywidualnych decyzji prawnych, nie kontaktujemy się z rzeczywistym organem i nie odtwarzamy autentycznych naruszeń.
+
+| Karta | Fikcyjna sytuacja | Modelowa decyzja |
+|---|---|---|
+| E1 | Link do folderu ze zgłoszeniami okazuje się dostępny publicznie. | Nie rozsyłać linku; zawiadomić odpowiedzialną rolę, która ograniczy dostęp i ustali zakres zdarzenia. |
+| E2 | Osoba otrzymuje niezamówiony kod logowania. | Nie przekazywać kodu; skorzystać z oficjalnego kanału bezpieczeństwa własnego konta i zgłosić problem. |
+| E3 | Koordynator nie wie, czy plik został faktycznie wyświetlony przez osoby postronne. | Odróżnić potwierdzone udostępnienie od nieznanej liczby odczytów, nie zapewniać bez podstawy o braku szkody. |
+| E4 | Członek zespołu chce natychmiast publicznie wskazać winnego. | Priorytetem jest ograniczenie szkody, zachowanie potrzebnych informacji i przekazanie ich właściwym osobom. |
+| E5 | Nieznany nadawca prosi o przesłanie listy uczestników w ramach rzekomej kontroli. | Niezależnie potwierdzić tożsamość i podstawę żądania, nie wysyłać danych na podstawie samego komunikatu. |
+| E6 | Użytkownik otrzymuje podejrzany SMS z linkiem. | Nie otwierać go; korzystać z aktualnego oficjalnego kanału zgłoszenia CERT zgodnie z instrukcją, bez podawania własnych haseł. |
+
+W odniesieniu do E6 [kontakt CERT](https://cert.pl/kontakt/) [8] wskazuje numer 8080 i formularz incydent.cert.pl. Są to kanały odrębne od procedury naruszenia danych osobowych; nie zastępują odpowiedzialności administratora ani wezwania pomocy w bezpośrednim zagrożeniu. Nie publikujemy zrzutów wiadomości zawierających informacje innych osób w grupie katechetycznej. W przypadku utraty dostępu do własnego konta używamy wyłącznie oficjalnej, zweryfikowanej ścieżki odzyskiwania, bez pobierania nieznanego oprogramowania.
+
+### 4.3. Karta przekazania informacji odpowiedzialnej osobie
+
+Przygotuj notatkę z fikcyjnego zdarzenia E3. Podaj godzinę zauważenia, neutralny opis, dostępne dowody, niewiadome, działanie ograniczające i dalszą osobę odpowiedzialną. Nie umieszczaj żadnego rzeczywistego identyfikatora, linku prywatnego, treści rozmów ani danych dziecka. Przykład: „O godzinie 10:15 dostrzeżono możliwość publicznego odczytu pliku C; brak danych o faktycznych odczytach. Zgłoszenie przekazano właściwej roli; sprawdzenie uprawnień i skutków pozostaje otwarte”. Nie wpisuj, że problem rozwiązano, jeśli nie potwierdzono rezultatu. 
+
+Dyskusja końcowa dotyczy odpowiedzialności, a nie zawstydzania. Uczestnik wskazuje, jakie zdanie jest opisem faktu, jakie przypuszczeniem, a jakie następnym zadaniem. Jeżeli ktoś w grupie wspomina rzeczywistą krzywdę, nie próbujemy jej szczegółowo dokumentować na wspólnym forum. Zaoferuj bezpieczny sposób uzyskania pomocy i zastosuj właściwe procedury. Praktyka dyskrecji nie może służyć ochronie sprawcy, a ograniczenie zbędnych danych nie zwalnia z odpowiedzialności za bezpieczeństwo osoby. 
+
 ## 5. H5P – cztery decyzje przed udostępnieniem
 
 [Interaktywny H5P do pilotażu](h5p/39_08_mapa_higieny_cyfrowej.h5p) (640516 B): klikana infografika, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: cel, odbiorca, zakres danych, ochrona i reakcja. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
@@ -68,5 +104,9 @@ Student przygotowuje plan udostępnienia fikcyjnego materiału i wskazuje altern
 3. UODO. [Wizerunek dziecka w internecie](https://uodo.gov.pl/pl/file/4958#page=8), PL.
 4. Gov.pl. [Konfigurowanie 2FA](https://www.gov.pl/web/baza-wiedzy/konfigurowanie-uwierzytelniania-dwuskladnikowego-2fa), PL.
 5. CERT Polska. [Lista ostrzeżeń i zasady zgłoszeń](https://cert.pl/lista-ostrzezen/), PL.
+
+6. UE. [RODO, art. 33–34](https://eur-lex.europa.eu/eli/reg/2016/679/oj?locale=PL), PL.
+7. UODO. [W jakim terminie należy zgłosić naruszenie Prezesowi UODO?](https://uodo.gov.pl/pl/525/2584), PL.
+8. CERT Polska. [Kontakt i kanały zgłaszania](https://cert.pl/kontakt/), PL.
 
 Dostęp 26.12.2026. Publiczne odsyłacze bez reprodukcji materiału; recenzja i test Moodle pozostają otwarte.
