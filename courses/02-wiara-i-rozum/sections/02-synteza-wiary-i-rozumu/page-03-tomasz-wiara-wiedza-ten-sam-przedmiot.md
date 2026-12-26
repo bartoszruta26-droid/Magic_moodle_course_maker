@@ -77,6 +77,93 @@ Odpowiedź na pierwsze i drugie pytanie nie jest automatycznie odpowiedzią na t
 
 To rozróżnienie ma znaczenie także w dialogu. Osoba badająca argument o wiarygodności może rozumieć jego racje, nie deklarując przyjęcia całej wiary. Osoba wierząca może natomiast pogłębiać rozumienie przyjętej treści, nie twierdząc, że każdą tajemnicę poznaje w sposób demonstratywny. W ramach kursu respektujemy tę odrębność.
 
+### 4.1. 🧭 *Credere Deum*, *credere Deo*, *credere in Deum*: treść, podstawa i cel w jednym akcie
+
+W poprzednim rozróżnieniu pytaliśmy, czy ten sam przedmiot można poznawać rozumowo i przyjmować przez wiarę. Następna kwestia Tomasza zmienia perspektywę. Nie pyta bezpośrednio, które twierdzenie można udowodnić, lecz jak opisać sam akt wiary. W [*Summa theologiae* II-II, q. 2, a. 2](https://www.newadvent.org/summa/3002.htm) Tomasz proponuje rozpatrzenie przedmiotu wiary pod trzema względami. Łacińskie wyrażenia *credere Deum*, *credere Deo* oraz *credere in Deum* są bliskie znaczeniowo, ale nie są trzema dowolnymi zamiennikami. Zmiana konstrukcji składniowej wskazuje na różny stosunek osoby poznającej do przedmiotu. W przekładzie nie zawsze jest to równie czytelne: język polski i angielski inaczej rozkładają znaczenie pomiędzy przypadek, przyimek i czasownik.
+
+**Pierwszy wymiar – *credere Deum*.** W odpowiedzi głównej artykułu Tomasz bierze pod uwagę materialny przedmiot wiary, czyli to, co jest przyjmowane jako treść. Nie ogranicza tego mechanicznie do zdania o samym istnieniu Boga. Prawdy przyjmowane przez wiarę odnoszą się do Boga; mogą obejmować złożone treści Objawienia. Termin „materialny” nie oznacza tu przedmiotu cielesnego, empirycznego lub stworzonego w przeciwieństwie do duchowego. Jest terminem teorii poznania, wskazującym na **co** odnosi się akt.
+
+**Drugi wymiar – *credere Deo*.** Tomasz wskazuje rację formalną, ze względu na którą rozum przyjmuje przedmiot wiary: Prawdę Pierwszą. W autorskiej parafrazie polskiej można powiedzieć „wierzyć Bogu”, wskazując, że podstawą zgody jest Bóg jako objawiający prawdę. Nie chodzi jedynie o silne zaufanie jakiejś osobie, która przekazuje informację. Wykładowca, autor tłumaczenia lub podręcznika ma własną, ludzką rolę; nie jest utożsamiony z ostatecznym autorytetem Objawienia. W tym sensie racja przyjęcia twierdzenia jest odrębna od jego treści i od konkretnego kanału przekazu. Tomasz nie sprowadza wiary do przyjęcia opinii większości ani do przeświadczenia, które powstało jedynie pod wpływem emocji.
+
+**Trzeci wymiar – *credere in Deum*.** W odniesieniu do woli poruszającej rozum do zgody Tomasz opisuje Boga jako cel. Aspekt celu nie jest kolejną przesłanką logicznego dowodu. Nie oznacza też wyłącznie nastawienia na zysk, doraźną użyteczność lub nagrodę organizacyjną. Odwołanie do Boga jako celu wyraża relacyjny charakter aktu wiary, w ramach określonej teorii teologicznej. Dodatkowy kontekst daje [komentarz Tomasza do Ewangelii według Jana, rozdział 6](https://www.corpusthomisticum.org/cih06.html), gdzie omawia rozróżnienie przedmiotu, świadectwa i celu, a związek ukierunkowania ku Bogu rozpatruje w odniesieniu do wiary ożywionej miłością. Komentarz stanowi odrębne dzieło; nie należy przypisywać każdej jego formuły dosłownie artykułowi *Summa*.
+
+Najważniejsza odpowiedź znajduje się w *ad 1* artykułu q. 2, a. 2. Tomasz nie rozbija wiary na trzy niezależne akty, które trzeba wykonać kolejno. Jest to rozróżnienie stosunków **jednego** aktu do przedmiotu, nie opis trzech stopni wtajemniczenia, trzy rodzaje osób, ani trzy warunki ważności jakiegokolwiek obrzędu. Nie wolno tworzyć z tej teorii formularza do orzekania o sumieniu lub przynależności rzeczywistej osoby. Osoba może analizować to rozróżnienie na zajęciach bez deklarowania, czy samodzielnie przyjmuje treści religijne.
+
+| Określenie łacińskie | Pytanie interpretacyjne | Czego z niego nie wynika |
+|---|---|---|
+| *credere Deum* | Co stanowi treść wiary, odniesioną do Boga? | Że treść jest wyłącznie twierdzeniem empirycznym albo że sam zapis zdania dowodzi wiary autora. |
+| *credere Deo* | Ze względu na kogo lub co następuje zgoda na treść? | Że każde ludzkie twierdzenie religijne automatycznie jest prawdą Bożą. |
+| *credere in Deum* | Ku jakiemu celowi kieruje się wola w analizowanym akcie? | Że cel zastępuje uzasadnioną treść lub że ktoś może narzucić drugiej osobie akt wiary. |
+
+W [KKK 150–152](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/ii_i_know_whom_i_have_believed.index.html) oficjalne nauczanie katolickie łączy osobiste przylgnięcie do Boga i dobrowolne przyjęcie prawdy, którą objawia. [KKK 176–178](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_2/in_brief.html) przedstawia wiarę z odniesieniem do osoby i prawdy, a [KKK 1814](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.index.html) opisuje ją jako cnotę teologalną. W katechezie o wierze z [1 maja 2024 r.](https://www.vatican.va/content/francesco/en/audiences/2024/documents/20240501-udienza-generale.html) Franciszek podkreśla dobrowolne oddanie siebie Bogu, związane z relacją, a nie samym przyjęciem kultury. Te źródła prezentują oficjalne nauczanie i papieską katechezę. Natomiast wyjaśnienie trzech konstrukcji w historycznym traktacie Tomasza nie jest samodzielnym aktem ustawodawczym Kościoła. Nasz trzykolumnowy model jest pomocą dydaktyczną służącą ich porównaniu. Nie ustanawia kryteriów oceny życia duchowego ani żadnego statusu prawnego.
+
+#### 🖼️ Mapa pojęciowa
+
+![Jeden akt rozpatrywany pod trzema względami: treść, racja formalna, cel; czwarta karta zachowuje jedność aktu](tomasz-tresc-racja-cel.svg)
+
+```mermaid
+flowchart TD
+ A["📖 Jeden akt wiary w ST II-II q.2 a.2"] --> B["T: materialny przedmiot – credere Deum"]
+ A --> C["R: racja formalna – credere Deo"]
+ A --> D["C: cel woli – credere in Deum"]
+ B --> E["🔎 Trzy relacje do przedmiotu, nie trzy etapy"]
+ C --> E
+ D --> E
+```
+
+Alternatywa: jeden akt wiary jest rozpatrywany kolejno przez opis treści, racji formalnej i celu, a nie dzielony na osobne akty. Odpowiedź na pierwszy zarzut chroni właśnie jedność tego aktu.
+
+#### ✅ Rozwiązany przykład: trzy karty fikcyjnego seminarium
+
+Karta K1 brzmi: „Student przedstawił tezę o istnieniu Boga i zrekonstruował argument filozoficzny, nie deklarując własnych przekonań”. Karta K2: „Teolog w referacie opisuje przyjęcie prawdy Objawienia ze względu na Boga jako Prawdę Pierwszą”. Karta K3: „W kolejnym akapicie teolog wyjaśnia dobrowolne ukierunkowanie osoby ku Bogu jako celowi”. Wszystkie karty stanowią fikcyjne opisy wypowiedzi naukowo-edukacyjnych.
+
+**Rozwiązanie:** K1 pozwala rozpoznać treść twierdzenia i określoną drogę jego rozpatrywania. Nie mówi jednak, że student wykonuje nadprzyrodzony akt wiary. W [Komentarzu do Listu do Rzymian, rozdz. 4](https://www.corpusthomisticum.org/cro016.html) Tomasz odróżnia przyjęcie prawdy o istnieniu Boga ze względu na racje naturalne od aktu wiary rozpatrywanego według jego szczególnej racji. K2 opisuje właśnie wymiar *credere Deo*, ale jest relacją o teologicznej treści referatu, nie dowodem wewnętrznego aktu autora. K3 opisuje *credere in Deum*, podkreślając relację do celu, nie zastępując treści i jej podstawy. Karty można zestawić jako trzy pytania interpretacyjne. Nie wolno przypisać trzech kolejnych „stopni wiary” poszczególnym osobom ani uznać, że publiczne wypowiadanie nazwy terminu rozstrzyga osobistą relację z Bogiem.
+
+#### ✍️ Cztery stacje praktyczne – praca na kartach tekstowych
+
+**Stacja T1 – treść a racja.** Fikcyjna redaktorka przygotowuje dwa podpisy: „*Credere Deum* wyjaśnia, dlaczego akt wiary opiera się na Bożym autorytecie” oraz „*Credere Deo* mówi wyłącznie, które prawdy przyjmujemy”. (a) Wskaż, które dwa aspekty zostały zamienione miejscami. (b) Przygotuj poprawione podpisy objaśniające różnicę. (c) Wskaż, dlaczego użycie w obu słowa „wierzyć” nie wystarcza do ustalenia ich sensu. (d) Wyjaśnij ograniczenie słowa „materialny” w odniesieniu do przedmiotu wiary.
+**Klucz:** pierwszy podpis opisuje rację właściwą *credere Deo*, drugi przedmiot materialny właściwy *credere Deum*. Poprawiona karta pierwsza: „co odnosi się do Boga jako treść wiary”; druga: „dlaczego przyjmujemy prawdę – ze względu na Prawdę Pierwszą”. Konstrukcje składniowe niosą różne relacje. Materialny przedmiot nie oznacza tu wyłącznie rzeczy materialnych. Nie wolno z samego polskiego czasownika wyciągać wniosku, że rozróżnienie jest zbędne.
+
+**Stacja T2 – kanał świadectwa a formalna podstawa.** Trzy fikcyjne wpisy: A „ufam tłumaczowi, gdyż dobrze zna łacinę”; B „przyjmowanie prawdy Objawienia ze względu na Boga opisano jako rację formalną”; C „tłumacz przytacza dokument teologiczny, więc każde jego zdanie jest prawdą Bożą”. (a) Rozdziel zaufanie do kompetencji autora od opisanej racji teologicznej. (b) Zlokalizuj błąd C. (c) Zaproponuj neutralne zdanie o statusie przekładu. (d) Wskaż, dlaczego krytyka tłumaczenia nie musi oznaczać odrzucenia przedmiotu wiary.
+**Klucz:** A opisuje wiarygodność ludzkiego przekaziciela, B odpowiedni aspekt *credere Deo*. C utożsamia ludzkiego autora z ostateczną racją zgody i rozszerza autorytet dokumentu na wszelkie wypowiedzi tłumacza. Poprawne zdanie: „Przekład pomaga czytać tekst, ale należy odróżnić słowa źródłowe od interpretacji i kompetencji tłumacza”. Korekta błędnego przekładu może dotyczyć środków poznania, nie samej prawdy objawionej. Nie stosujemy tego do orzekania o wierze osoby.
+
+**Stacja T3 – cel nie jest dodatkowym dowodem.** Modelowe podpisy: P1 „skoro ktoś pragnie uważać życie za sensowne, każde twierdzenie metafizyczne, które mu to ułatwia, jest prawdziwe”; P2 „w wyjaśnieniu Tomasza cel opisuje odniesienie woli do Boga, nie dowodzi dowolnego sądu filozoficznego”. (a) Wskaż skutek pomylenia celu z przesłanką. (b) Wyjaśnij, dlaczego P2 odpowiada badanemu rozróżnieniu. (c) Zapisz przykład niereligijny, w którym chęć poznania odpowiedzi nie dowodzi jej prawdziwości. (d) Podaj ograniczenie analogii wobec teologicznego aktu wiary.
+**Klucz:** P1 wywodzi prawdziwość treści z oczekiwanego pożytku, którego samo pragnienie nie gwarantuje prawdy. P2 odróżnia *credere in Deum* od niezależnej demonstracji. Przykład: uczeń chce, by rozwiązanie było poprawne, ale musi sprawdzić rachunek; jego cel nie zastępuje rozumowania. Analogia dotyczy różnicy celu i treści, nie utożsamia nauki matematyki z nadprzyrodzoną wiarą, łaską lub teologicznym celem.
+
+**Stacja T4 – jedność i dobrowolność.** W fikcyjnym formularzu ktoś przedstawia trzy zwroty jako „poziom 1, poziom 2, poziom 3”, a następnie proponuje przydzielić uczestnikom stopnie na podstawie publicznej wypowiedzi. (a) Wskaż w *ad 1* badanego artykułu zasadniczą odpowiedź na ten pomysł. (b) Przeformułuj nagłówki tabeli na trzy pytania o jeden akt. (c) Odwołując się do KKK 150 i 160, opisz różnicę pomiędzy analizą tekstu a wymuszeniem deklaracji. (d) Przygotuj dwuzdaniowy podpis edukacyjny, który uwzględnia zgodę osoby na udział w nauce bez obowiązku ujawnienia przekonań.
+**Klucz:** w *ad 1* Tomasz wskazuje, że trzy wyrażenia opisują różne relacje tego samego aktu. Pytania: „co przyjmujemy?”, „ze względu na jaką rację?”, „ku jakiemu celowi?”. Wymuszenie deklaracji nie jest uzasadnionym wnioskiem z katolickiego nauczania o dobrowolności aktu. Przykładowy podpis: „Badamy trzy aspekty w ujęciu Tomasza. Udział wymaga jedynie rzetelnej analizy tekstu, nie ujawnienia lub deklarowania własnego światopoglądu.” Nie jest to ocena wiary, obrzęd ani orzeczenie o statusie osób.
+
+#### Rubryka samodzielności do stacji T1–T4
+
+| Umiejętność | Samodzielnie | Wymaga powtórki |
+|---|---|---|
+| Terminy | rozdzielam przedmiot materialny i formalny | T1, jeśli mylę treść z podstawą |
+| Świadectwo | nie utożsamiam ludzkiego kanału z racją Bożą | T2, jeśli przypisuję tłumaczowi nieograniczony autorytet |
+| Cel | odróżniam ukierunkowanie woli od dowodu | T3, jeśli pragnienie uznaję za dowód |
+| Jedność aktu | uwzględniam *ad 1* i dobrowolność | T4, jeśli tworzę stopnie albo żądam deklaracji |
+
+To dodatkowa samokontrola rozumienia pojęć, nie zmiana wcześniejszej rubryki kursowej. Nie ocenia się osobistych przekonań ani praktyk.
+
+#### 🖥️ NIEOPERACYJNA SPECYFIKACJA H5P
+
+Brak zweryfikowanego zgodnego bogatego typu H5P w sekcji. Nie generujemy pakietu, a poniższy storyboard zawiera propozycję pięciu ekranów z odsłanianiem kart na podstawie autorskiego SVG. [Oryginalny GIF czterech kart](tomasz-tresc-racja-cel.gif) odsłania kolejno treść, rację, cel i jedność aktu w czterech kadrach po 1,8 sekundy, jednokrotnie, bez dźwięku; zweryfikowano go statycznie. Wersja tekstowa i SVG umożliwiają naukę bez animacji. 
+
+1. **Jedność:** pokaż tytuł i trzy konstrukcje. Uczestnik wybiera „trzy relacje” albo „trzy kolejne akty”; feedback odsyła do *ad 1* i wyjaśnia, że chodzi o jeden akt.
+2. **Treść:** odsłoń kartę T1 i poproś o przypisanie opisu przedmiotu materialnego do właściwego terminu. Poprawna odpowiedź *credere Deum* otwiera krótkie wyjaśnienie; zamiana z *credere Deo* wskazuje różnicę „co/dlaczego”.
+3. **Racja:** odsłoń T2, wybór między tłumaczem a racją Bożą. Feedback zachowuje rolę tłumacza jako ludzkiego pośrednika, nie utożsamiając go z formalnym przedmiotem wiary. 
+4. **Cel:** T3, wybór „odniesienie woli” lub „nowy dowód logiczny”. Odpowiedź prawidłowa wyjaśnia *credere in Deum*, a błędna pokazuje ograniczenie analogii użyteczności.
+5. **Powrót do jedności:** T4, wybór między podpisem edukacyjnym a przymusową klasyfikacją osób. Feedback przywraca jedność aktu, zakres źródła i dobrowolność.
+
+Każdy ekran ma alternatywę tekstową w tekście powyżej, przyciski dalej/wstecz, opisy ilustracji, jawne etykiety, czytelny feedback i nie wymaga przeciągania, dźwięku, ruchu ani ujawniania przekonań. Kolejne odsłony są wymaganiami projektu przyszłej prezentacji, a nie istniejącą interakcją Moodle. 
+
+#### 🌍 Materiały dodatkowe do §4.1
+
+- [Faith (Aquinas 101)](https://www.youtube.com/watch?v=tl4_eMZoCNk), Fr. Aquinas Guilbeau OP, Thomistic Institute, 25.05.2020, EN, USA; materiał edukacyjny, nie samodzielny dokument doktrynalny.
+- [St. Thomas Aquinas on Faith and Reason](https://www.youtube.com/watch?v=sfqgGRNr2ws), Thomistic Institute, 2019 według metadanych, EN, omówienie filozoficzne – nie zastępuje artykułu źródłowego.
+- [Papa Francisco – Catequesis en la Audiencia General, 1.05.2024](https://www.youtube.com/watch?v=TnQojyVpnrU), Camino Católico, ES, relacja opisana jako przekład materiału Vatican News, 01.05.2024. Treść porównaj z oficjalnym źródłem audiencji podanym powyżej.
+
+Sprawdzono publiczne metadane odsyłaczy; nie odtwarzano nagrań, nie kopiowano tekstów, nie potwierdzono licencji do reprodukcji. Są to materiały fakultatywne. Łacińskie trzy terminy są historycznymi pojęciami technicznymi, polskie wyjaśnienia stanowią własną parafrazę, nie dosłowny przekład chronionej edycji. Ikony, ćwiczenia i ilustracja są autorskie.
+
 ## 5. Oficjalne nauczanie i komentarz autora
 
 KKK nr 153–160 opisuje wiarę jako dar Boga oraz wolny akt człowieka angażujący rozum i wolę. Nr 156–159 odnosi się do autorytetu Boga objawiającego, racji wiarygodności oraz relacji wiary i poznania rozumowego. Nr 160 podkreśla dobrowolność odpowiedzi wiary. Encyklika *Fides et ratio* nr 43 przedstawia znaczenie myśli Tomasza o zgodności wiary i rozumu.
