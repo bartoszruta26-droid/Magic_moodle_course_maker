@@ -1161,3 +1161,21 @@ D. Wyłącznie wiek pacjenta.
 ## 29. Zasada końcowa
 
 U pacjenta z wielochorobowością rzetelne badanie neurologiczne wymaga cierpliwego rozdzielenia faktów od przypuszczeń. Znana choroba jest ważną wskazówką, ale nie może stać się wyjaśnieniem każdego nowego objawu. Należy słuchać pacjenta, szanować jego doświadczenie, rozpoznawać ograniczenia własnej wiedzy i dokumentować niepewność. Wczesne rozpoznanie zagrożenia, bezpieczne badanie, współpraca zespołu i uczciwe przedstawienie wyników służą ochronie zdrowia, godności i samodzielności człowieka.
+
+## 30. Pracownia dokumentacyjna — cele osoby, obciążenie opieką i nowa zmiana
+
+[NICE NG56, §1.6](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations) wskazuje znaczenie celów osoby, wpływu chorób i obciążeń związanych z leczeniem oraz koordynacji opieki. W [NICE NG127, §1.7.1](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) podkreślono wagę nagle występującego osłabienia, również o ograniczonym zakresie. Nie wolno przypisywać nowej zmiany automatycznie wcześniej rozpoznanej chorobie. Karty są fikcyjne, bez prowadzenia badania, oceny klinicznej ani modyfikowania terapii. W nagłym zagrożeniu właściwa pomoc medyczna ma pierwszeństwo, w Polsce 112/999.
+
+| Karta | Modelowy zapis | Właściwe rozróżnienie |
+|---|---|---|
+| WC1 | Poprzedni opis funkcjonowania jest sprzed roku. | Ustalić jego datę i ograniczenie aktualności. |
+| WC2 | W bieżącej notatce opisano nową trudność, bez ustalonej przyczyny. | Zachować opis zmiany, nie przypisywać starej diagnozie. |
+| WC3 | Fikcyjna osoba zgłasza trudność z dojazdami na liczne wizyty. | Zapis obciążenia i preferencji do omówienia z zespołem, bez odwoływania wizyt. |
+| WC4 | W dokumentacji wymieniono cele specjalisty, ale nie odnotowano priorytetu osoby. | Zaznaczyć lukę, nie przyjmować zgodności celów bez podstawy. |
+| WC5 | Informację przekazano, nie potwierdzono jej dalszego wyjaśnienia. | Oddzielić przekazanie od rozstrzygnięcia. |
+| WC6 | U osoby z chorobą przewlekłą opisano nagły nowy deficyt. | W realnym przypadku pilna pomoc; nie czekać na uzupełnienie karty. |
+
+Student opisuje stan wyjściowy, nową zmianę, priorytet osoby i odpowiedzialną rolę. Wskazuje brakujące informacje bez zgadywania. Partner kontroluje, czy nie ma w zapisie rozpoznania niepopartego danymi lub decyzji terapeutycznej. Celem jest właściwa komunikacja i bezpieczeństwo, nie zastąpienie klinicysty.
+
+[H5P — cztery pola przekazania informacji](h5p/10_06_cztery_pola_wielochorobowosci.h5p): cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, sprawdzenia odtwarzania i dostępności Moodle. Źródła odczytano 27.12.2026. Materiał do niezależnej recenzji klinicznej.
+
