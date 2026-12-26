@@ -96,3 +96,100 @@ Rozmówca pierwszy mówi: „Rzetelność wymaga podania nazwiska, a skoro go ni
 7. Thomistic Institute, USA, *The Natural Law*, Aquinas 101: https://aquinas101.thomisticinstitute.org/videos/the-natural-law ; materiał na YouTube: https://www.youtube.com/watch?v=XjlmnqcJuO8 . Publiczne opisy i adresy zweryfikowano; nie odtwarzano ani nie kopiowano materiału, nie poświadczamy uprawnień do jego reprodukcji.
 
 Dostęp zweryfikowano 25.12.2026. Zadanie medialne: porównaj opis filmu z tematem kwestii 94 i wskaż, dlaczego komentarz popularyzatorski nie zastępuje źródła. Nie kopiuj nagrań ani obszernych przekładów. Materiały kursowe i przypadki są autorskie; wymagają niezależnej recenzji filozoficzno-teologicznej i próbnego importu przed wykorzystaniem w Moodle.
+
+
+## 8. 🧠 Warsztat rozumnego wyboru: cel pośredni, namysł, aprobata i decyzja
+
+Wcześniejszy model G–S–F–D pomaga ocenić uzasadnienie normy, ale nie odróżnia wszystkich czynności składających się na wybór środka. Tomasz w *Summa Theologiae*, I–II, q. 13–16, rozpatruje wybór, namysł, aprobatę środków oraz ich użycie. W q. 14, a. 2 wyjaśnia, że w danym namyśle przyjęty cel stanowi punkt wyjścia, natomiast można rozważać środki do niego. Coś będącego celem jednego rozważania może jednak być środkiem do innego, bardziej nadrzędnego celu. W q. 15, a. 3 odróżnia akceptację kilku środków od wyboru jednego z nich. Te rozróżnienia uzupełniają pracę nad prawem naturalnym z q. 94 bez sprowadzania całego rozumu praktycznego do prostego algorytmu.
+
+| Etap | Co rozstrzygamy? | Przykład zapisu |
+|---|---|---|
+| C: cel | Co zamierzamy osiągnąć w określonym działaniu? | Zapewnić możliwość lektury wszystkim zainteresowanym |
+| N: namysł | Jakie środki są dostępne, zgodne z tym celem i akceptowalnymi ograniczeniami? | Przygotowanie wydruków albo wspólna lektura |
+| A: aprobata | Które środki uznajemy za odpowiednie? | Obie propozycje mogą być zasadne |
+| W: wybór | Który środek przedkładamy w ustalonej sytuacji? | Wybieramy wydruk |
+| U: użycie i wykonanie | Co rzeczywiście zrobiono, a nie tylko zamierzono? | Przygotowano odpowiednio oznaczone materiały |
+
+Pięć oznaczeń jest **autorskim narzędziem dydaktycznym**, nie dosłowną terminologią ani pełną psychologią czynu w dziele Tomasza. Wyraz „aprobata” wskazuje tutaj akt w rozumieniu analizowanego tekstu, nie uzyskanie zgody prawnej lub zgody innych osób. Użycie i wykonanie również rozróżniamy jako ćwiczenie w dokumentowaniu: zainteresowany może już rozpocząć użycie pewnego środka, zanim cel zostanie osiągnięty. Pojęć nie wolno utożsamiać z rzeczywistymi uprawnieniami. W doktrynie katolickiej Katechizm nr 1806 opisuje roztropność jako cnotę umożliwiającą poprawny namysł i wybór odpowiednich środków; nie wystarcza ona do uzasadnienia dowolnego celu. Ocenę moralną przedmiotu, intencji i okoliczności porządkuje odrębnie nr 1750–1756. Warsztat ocenia strukturę racji, nie cnotę, stan sumienia lub wiarę uczestników.
+
+### 8.1. Przykład rozwiązany: projekt przystępnego zeszytu do seminarium
+
+Fikcyjna grupa ośmiu osób przygotowuje materiały do pracy własnej. Przyjęty cel C1: uczestnicy mają móc przeczytać cały zeszyt we własnym tempie przed spotkaniem. Cel C0: umożliwić im późniejszą rzetelną dyskusję. Dostarczenie zeszytu może być więc celem zadania organizacyjnego, a dla szerszego zadania pedagogicznego pełni funkcję środka. Nie należy rozstrzygać w ten sposób, jaki jest ostateczny cel każdego człowieka. To jedynie zależność między dwoma fikcyjnymi celami grupy.
+
+Grupa uzgodniła następujące ograniczenia: materiałów nie wolno udostępniać kosztem wykluczenia osób bez określonego urządzenia, wolontariusz wykonuje tylko uzgodnione obowiązki, a przygotowywane teksty muszą mieć zweryfikowane pochodzenie. Istnieje osiem potrzebnych zestawów, wszystkie liczby są danymi ćwiczeniowymi, a nie pomiarami prawdziwych osób.
+
+| Środek | Dostępność według kart | Zasób | Status w namyśle |
+|---|---|---|---|
+| M1: druk całego zeszytu | 8 osób może odebrać własny komplet | 8 kompletów | Dopuszczalny |
+| M2: plik w otwartym formacie | 6 osób zadeklarowało dostęp | 6 potwierdzonych dostępów, 2 niepotwierdzone | Częściowy; wymaga uzupełnienia |
+| M3: plik i dwa komplety papierowe | 6 danych dostępów i 2 odbiory papieru | 2 komplety | Dopuszczalny pod podanymi warunkami |
+| M4: wyłącznie lektura na wspólnym spotkaniu | Wszyscy mogą przyjść | Brak kopii przed spotkaniem | Nie realizuje C1 w pełnej postaci |
+
+**Rozwiązanie:** M1 i M3 spełniają podany cel przy ustalonych warunkach, choć różnią się zużyciem papieru. M2 bez uzupełnienia nie dowodzi pełnej dostępności, ponieważ brak potwierdzenia nie oznacza jeszcze ani dostępu, ani jego braku. M4 może wspomagać C0, ale nie daje samodzielnej lektury przed spotkaniem. W namyśle można wskazać tę zaletę, nie nadając M4 statusu realizacji C1.
+
+Grupa aprobuje M1 i M3, a następnie wybiera M3, aby przy zachowaniu dostępu wykorzystać dwa zamiast ośmiu kompletów. Oszczędza sześć kompletów według założenia, że sześć osób może czytać plik w otwartym formacie, a dwie wymagają wersji papierowej. O wyborze warto zapisać jego rację i warunki, nie tylko oczekiwaną oszczędność. Gdyby któraś z sześciu osób nie mogła jednak wykorzystać pliku, potrzebna byłaby korekta środków, nie zmiana samej wartości dostępu do lektury. Nie wolno natomiast przypisywać tej osobie zamiaru utrudnienia pracy.
+
+W dniu przygotowania wysłano plik sześciu osobom, a dwa komplety papierowe wydrukowano. Jedna osoba odebrała komplet, druga jeszcze nie. Czy osiągnięto cel? Nie można zrównać przygotowania z uzyskaniem możliwości skorzystania. W aktach fikcyjnej grupy są potwierdzone dostępy dla sześciu osób i jeden odbiór papieru. Ostatni pozostaje otwarty. Raport powinien mówić o siedmiu potwierdzonych możliwościach dostępu na osiem, a nie o ośmiu gotowych odbiorach. Zmieniło się rozpoznanie stanu wykonania, nie moralna wartość ostatniej osoby.
+
+### 8.2. Praca własna: zmiana faktów, celów i dostępnych środków
+
+Wariant A: po przygotowaniu M3 dwa z sześciu dostępów do pliku okazują się niepotwierdzone, a fizyczne komplety nadal są dwa. Nie wiadomo, czy osoby te mogą otworzyć plik. Ile możliwości korzystania zostało potwierdzonych przed odbiorem drugiego kompletu? Co należy wyjaśnić przed wyborem uzupełnienia?
+
+**Klucz:** cztery potwierdzone dostępy cyfrowe i jeden odebrany komplet dają pięć potwierdzonych możliwości. Pozostałe trzy są otwarte: dwa dostępy cyfrowe i odbiór papieru. Nie jest to dowód, że osoby bez potwierdzenia nie mają dostępu. Dopiero po ustaleniu dostępności można rozpoznać, czy trzeba uruchomić dodatkową dystrybucję; nie zakładaj automatycznie nowego celu. Zachowujemy G i C1, sprawdzamy F i ewentualnie poprawiamy S oraz W.
+
+Wariant B: uczestnicy ustalają nowy cel C2: zamiast przeczytać całość przed spotkaniem, mają wspólnie nauczyć się analizy jednego tekstu w jednym czasie, przy czym wszyscy muszą mieć możliwość udziału. Który środek z poprzedniej tabeli może teraz zmienić status, choć jego cechy pozostają takie same?
+
+**Klucz:** M4 może być trafnym kandydatem dla C2 dzięki wspólnej lekturze, jeżeli zapewniono dostęp wszystkim. Wcześniej nie spełniał C1. Zmieniło się kryterium adekwatności, nie fakt historyczny, że M4 nie dawał indywidualnej lektury przed spotkaniem. Nie dowodzi to wyższości C2 nad C1 w każdym środowisku. Grupa powinna jasno przedstawić obydwa cele, uzasadnić zmianę i umożliwić uczestnikom wyrażenie zdania. Nie jest to zadanie sprawdzające podporządkowanie osobistego sumienia grupie.
+
+Wariant C: rozpoznano dwa zgodne z celem środki P i Q. Jedna osoba twierdzi, że aprobata P i Q wymaga jednoczesnego wykonania obydwu, inna mówi, że wybór Q dowodzi, iż P był od początku niewłaściwy. Napisz dwuetapową odpowiedź wykorzystując analizę Tomasza z q. 15.
+
+**Klucz:** aprobata kilku odpowiednich środków nie jest jeszcze wyborem ani wykonaniem ich wszystkich. Preferencja Q względem P w konkretnym przypadku nie oznacza, że P jest nieodpowiedni zawsze, nawet w innej sytuacji. Po zmianie faktów można ponownie zatwierdzić P i wybrać ten środek. Odróżnij korektę wyboru od sprzeczności z przyjętym celem.
+
+Wariant D: uczestnik argumentuje: „M3 zużywa mniej papieru, więc nie musimy pytać o dostępność pozostałych osób”. Czy to poprawnie rozpoznaje hierarchię celów? Zaproponuj kartę C–N–A–W–U z dwiema osobnymi kolumnami: ochrona dostępności i oszczędność zasobów.
+
+**Klucz:** papier jest zasobem, którego oszczędność może mieć znaczenie. Nie jest jednak sama w sobie dowodem osiągnięcia C1. Jeżeli oszczędność powoduje wykluczenie, należy wrócić do namysłu nad środkami. Nie musi to znaczyć rezygnacji z oszczędności w ogóle, lecz podporządkowanie jej przyjętemu celowi i ograniczeniom. Poprawna karta wyszczególnia dostępność ośmiu osób (lub niewiadome) oraz liczbę zestawów, a nie sumuje ich dowolnie w jeden wskaźnik.
+
+### 8.3. Transfer do samodzielnej analizy źródła
+
+Otwórz q. 14, a. 2. Własnymi słowami opowiedz, dlaczego środek może być celem w podrzędnym namyśle. Następnie przeczytaj q. 15, a. 3 i wyjaśnij różnicę między możliwością zaakceptowania kilku środków a wyborem jednego. Zastosuj oba rozróżnienia, projektując prostą, fikcyjną wystawę. Objaśnij, które działanie jest celem danego etapu, co środkiem, które środki aprobujesz i które rzeczywiście wybierasz. Wypisz co najmniej jeden fakt, którego zmiana mogłaby odwrócić preferencję. Wymaga to własnego uzasadnienia; nie trzeba podzielać metafizycznej teorii Akwinaty ani powtarzać szczegółów jego historycznych przykładów.
+
+**Przykładowa odpowiedź:** rozmieszczenie oznaczeń jest celem pracy osoby przygotowującej salę, ale środkiem do orientacji widzów. Wybiera oznaczenia literowe zamiast samych kolorów, ponieważ mają być zrozumiałe bez rozróżniania barw. Oba warianty graficzne zawierające litery i czytelne etykiety są aprobowane. Wybór konkretnego zależy od widoczności. Zmiana układu sali może wymagać innego rozmieszczenia. Nie oznacza to, że cel orientacji stał się bezwartościowy.
+
+### 8.4. 🗺️ Infografika i interaktywny scenariusz
+
+[Autorska infografika statyczna SVG: cel — środki — wybór — wykonanie](tomasz-cel-aprobata-wybor.svg)
+
+```mermaid
+flowchart TD
+    C["C: przyjęty cel"] --> N["N: namysł nad środkami"]
+    N --> A["A: aprobata M1 i M3"]
+    A --> W["W: wybór M3 pod warunkami"]
+    W --> U["U: wykonanie i potwierdzony dostęp"]
+    U --> F{"Czy fakty się zmieniły?"}
+    F -->|Tak| N
+    F -->|Nie| R["Raportuj stan wykonania i braki"]
+```
+
+**Tekst alternatywny:** przyjęty cel wyznacza namysł nad odpowiednimi środkami. Można zaakceptować więcej niż jeden wariant, wybrać jeden i udokumentować jego wykonanie. Zmiana warunków rozpoczyna nowy namysł, bez automatycznego porzucania celu.
+
+**H5P: kompletny storyboard pięciu ekranów z sześcioma działaniami (nieoperacyjny).** W przypisanej sekcji nie stwierdzono zweryfikowanego zgodnego pakietu prezentacji z hotspotami lub animacją; dostępne pakiety innych sekcji są quizami. Nie utworzono ani nie uruchomiono pakietu:
+1. Odkrycie kart C0 i C1 po naciśnięciu przycisku. Akcja: wybierz, który cel jest bezpośredni dla zeszytu; feedback: C1, C0 nadrzędny.
+2. Ujawnienie M1–M4. Akcja: oznacz środki dopuszczalne dla C1; M1 i M3, M2 częściowy, M4 niepełny.
+3. Po akceptacji dwóch środków ujawnia się karta W. Akcja: wskaż różnicę zużycia papieru; 6 kompletów przy podanych założeniach.
+4. Ujawnienie statusu U i potem wariantu A. Dwie akcje: policz potwierdzone możliwości w obu sytuacjach; odpowiednio 7/8 i 5/8. Brak danych nie jest negacją.
+5. Ostatni ekran pokazuje C2. Akcja: uzasadnij, dlaczego M4 zmienia status; inne kryterium, te same fakty.
+
+Każda karta ma przycisk z widoczną nazwą, logiczny porządek klawiaturowy, alternatywę tekstową, informację zwrotną w tekście oraz statyczny widok całego diagramu dostępny bez odtwarzania i bez limitu czasu. Nie wymagamy rozpoznawania samego koloru. Planowane ujawnienia są sterowane przez użytkownika, nie zadeklarowaną działającą animacją. Samoocena po jednym punkcie za akcję, bez zmian ocen formalnych Moodle.
+
+**Rubryka (12 pkt):** 4 za poprawne odpowiedzi A–D, 2 za odróżnienie celu bezpośredniego i nadrzędnego, 2 za odróżnienie aprobaty i wyboru, 2 za adekwatny zapis wykonania i niewiadomych, 2 za transfer do źródła i uzasadnienie granic.
+
+### 8.5. Źródła i media
+
+- Tomasz z Akwinu, *Summa Theologiae* I–II, [q. 13](https://www.newadvent.org/summa/2013.htm), [q. 14](https://www.newadvent.org/summa/2014.htm), [q. 15](https://www.newadvent.org/summa/2015.htm), przekład angielski dostępny u wydawcy; odróżnij treść filozoficzno-teologiczną od własnego schematu.
+- Katechizm Kościoła Katolickiego, [nr 1806](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), [nr 1750–54](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.index.html), [nr 1755–56](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.html), oficjalne nauczanie katolickie, nie zakres uprawnień cywilnych.
+- [Prudence (Aquinas 101)](https://www.youtube.com/watch?v=exO3YH45UZU), Gregory Pine OP, Thomistic Institute, 15.06.2020, EN.
+- [Aristotle: Decision-Making in the Governance of the Polis](https://www.youtube.com/watch?v=FZEwuZPZMic), Ginés Marco Perles, Ateneo Mercantil de Valencia, 13.06.2023, metadane EN, instytucja hiszpańska; interpretacja dzieł Arystotelesa, nie współczesna norma prawna.
+- [Aristotle, Nicomachean Ethics book 6: Prudence or Practical Wisdom](https://www.youtube.com/watch?v=bqniVJGwWHY), Gregory B. Sadler, 26.08.2016, EN.
+- [Etyka Arystotelesa — filozofia do matury](https://www.youtube.com/watch?v=SsVixMMDeOU), Matura z Filozofii, 29.08.2021, PL, materiał pomocniczy, nie tekst źródłowy.
+
+Metadane publiczne sprawdzono 26.12.2026, filmów nie odtwarzano ani nie kopiowano, nie potwierdzono licencji na redystrybucję. W tym przebiegu nie potwierdzono odpowiednich materiałów społecznościowych CZ/SK/RU/ZH; nie dopisujemy niezweryfikowanych adresów. Graficzny schemat jest autorski. W razie braku dostępu do filmów można wykonać wszystkie zadania na podstawie tekstów źródłowych i podanych fikcyjnych danych.

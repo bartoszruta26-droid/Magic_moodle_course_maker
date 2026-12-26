@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Tomasz z Akwinu: cel, aprobata, wybór i wykonanie</title>
+<desc id="desc">Cel C1 to dostęp do zeszytu przed spotkaniem; namysł porównuje M1–M4. Aprobata M1 i M3 poprzedza wybór M3. Wykonanie wymaga odrębnego potwierdzenia dostępu. Zmiana faktów wraca do namysłu.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="88" fill="#183c62"/>
+<g font-family="sans-serif" fill="#ffffff"><text x="34" y="39" font-size="29" font-weight="bold">Rozum praktyczny — pięć kart decyzji</text><text x="34" y="68" font-size="17">Fikcyjny przykład: osiem osób, zeszyt do seminarium</text></g>
+<g fill="#ffffff" stroke="#71839a" stroke-width="2">
+<rect x="30" y="110" width="900" height="70" rx="12"/><rect x="30" y="201" width="900" height="70" rx="12"/><rect x="30" y="292" width="900" height="70" rx="12"/><rect x="30" y="383" width="900" height="70" rx="12"/><rect x="30" y="474" width="900" height="70" rx="12"/>
+</g>
+<g font-family="sans-serif" fill="#172f47">
+<text x="50" y="139" font-size="22" font-weight="bold">C · Cel</text><text x="314" y="139" font-size="19">C1: pełny dostęp przed spotkaniem</text><text x="314" y="162" font-size="16">Środek do późniejszej dyskusji C0</text>
+<text x="50" y="230" font-size="22" font-weight="bold">N · Namysł</text><text x="314" y="230" font-size="19">Porównanie M1, M2, M3, M4</text><text x="314" y="253" font-size="16">Dane dostępności oraz ograniczenia</text>
+<text x="50" y="321" font-size="22" font-weight="bold">A · Aprobata</text><text x="314" y="321" font-size="19">M1 i M3 akceptowalne</text><text x="314" y="344" font-size="16">To jeszcze nie wybór jednego wariantu</text>
+<text x="50" y="412" font-size="22" font-weight="bold">W · Wybór</text><text x="314" y="412" font-size="19">M3: 6 dostępów cyfrowych + 2 papierowe</text><text x="314" y="435" font-size="16">Warunek: potwierdzone możliwości</text>
+<text x="50" y="503" font-size="22" font-weight="bold">U · Wykonanie</text><text x="314" y="503" font-size="19">7 z 8 potwierdzonych dostępów</text><text x="314" y="526" font-size="16">1 pozostaje otwarty; nie myl z planem</text>
+</g>
+<g stroke="#183c62" stroke-width="2.5" fill="#183c62">
+<path d="M480 180 V201 M480 271 V292 M480 362 V383 M480 453 V474"/>
+<path d="M474 193 L486 193 L480 201 Z M474 284 L486 284 L480 292 Z M474 375 L486 375 L480 383 Z M474 466 L486 466 L480 474 Z"/>
+</g>
+<rect x="30" y="565" width="900" height="40" rx="8" fill="#183c62"/>
+<text x="480" y="591" text-anchor="middle" font-family="sans-serif" font-size="18" fill="#ffffff">Zmiana faktów → ponownie oceń środki, zachowując odpowiedni cel</text>
+<text x="480" y="622" text-anchor="middle" font-family="sans-serif" font-size="13" fill="#172f47">Autorski schemat dydaktyczny — nie dosłowna klasyfikacja Akwinaty</text>
+</svg>
