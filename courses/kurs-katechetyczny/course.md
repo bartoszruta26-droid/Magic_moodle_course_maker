@@ -5777,7 +5777,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 101.1. Geneza tradycji łacińskiej
 - Plik: `101_01_geneza_tradycji_lacinskiej.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny do dalszej rozbudowy i recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [Materiał praktyczny](101_01_geneza_tradycji_lacinskiej.md)
+- [Bank pytań GIFT](question-bank/101_01.gift)
 
 #### 101.2. Ryt rzymski
 - Plik: `101_02_ryt_rzymski.md`
