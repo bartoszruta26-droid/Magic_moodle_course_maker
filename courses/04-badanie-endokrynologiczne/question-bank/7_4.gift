@@ -1,0 +1,71 @@
+::ENDO_7_04_01::Ile kart dostępnych jest w t4 w zadaniu A {
+=2#K1 i K3.
+~3#K2 dostępna dopiero w t5.
+~5#To liczba dostępna w t7.
+}
+
+::ENDO_7_04_02::Jaki jest status e2 w przekroju t4 {
+=U#K2 i K5 nie są wtedy dostępne.
+~X#Korekta K5 jest dostępna w t7.
+~Y#K2 jest dostępna w t5.
+}
+
+::ENDO_7_04_03::Jaka jest etykieta e2 w przekroju t5 {
+=Y#Dostępna jest K2.
+~X#K5 jest dostępna dopiero w t7.
+~Z#To etykieta e3.
+}
+
+::ENDO_7_04_04::Ile różnych zdarzeń opisano w t7 {
+=3#e1, e2 i e3.
+~5#To liczba kart.
+~4#K6 ma dostęp nierozstrzygnięty.
+}
+
+::ENDO_7_04_05::Jak nazywa się relacja K4 do K1 {
+=Kopia#K4 nie tworzy nowego zdarzenia.
+~Nowe zdarzenie e4#Identyfikator pozostaje e1.
+~Nieznana#Relację jawnie zapisano w tabeli.
+}
+
+::ENDO_7_04_06::Ile wiadomości dostępnych jest w t6 w zadaniu B {
+=5#W1 do W5.
+~6#W6 dostęp U.
+~3#To liczba potwierdzonych.
+}
+
+::ENDO_7_04_07::Ile wiadomości potwierdzonych jest w t6 {
+=3#W1, W3 i W4.
+~5#To liczba dostępnych.
+~1#To wynik przekroju t4.
+}
+
+::ENDO_7_04_08::Jaki udział potwierdzonych wśród dostępnych występuje w t4 {
+=1 na 4#Jedna z czterech wiadomości ma potwierdzenie.
+~3 na 5#To wynik t6.
+~1 na 6#Mianownik obejmowałby niedostępne wiadomości.
+}
+
+::ENDO_7_04_09::Co oznacza dostęp wiadomości bez potwierdzenia {
+=Potwierdzenie pozostaje nieustalone#Dostęp nie dowodzi odrębnego potwierdzenia.
+~Zadanie wykonano#Model nie zawiera wykonania.
+~Wiadomość nigdy nie była dostępna#Dostęp i potwierdzenie są odrębne.
+}
+
+::ENDO_7_04_10::Ile odrębnych zdarzeń opisują C1 do C4 {
+=2#E1 i E2.
+~4#To liczba dokumentów.
+~3#Tyle kart obejmuje E1.
+}
+
+::ENDO_7_04_11::Jak potraktować C4 przy nieznanej relacji do C2 {
+=Zachować konflikt i jawne ograniczenie#Nie zakładaj automatycznego sprostowania.
+~Zawsze usunąć C2#Nie znamy relacji wersji.
+~Zawsze uznać C4 za nowe E3#Identyfikator C4 pozostaje E1.
+}
+
+::ENDO_7_04_12::Czy ten sam symbol Y dowodzi tożsamości E1 i E2 {
+=Nie#Różne identyfikatory zdarzeń pozostają odrębne.
+~Tak zawsze#Symbol nie zastępuje identyfikatora.
+~Tak jeżeli data jest nieznana#Brak daty nie uzasadnia połączenia.
+}
