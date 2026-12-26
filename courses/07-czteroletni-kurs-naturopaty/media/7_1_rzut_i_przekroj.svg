@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="760" viewBox="0 0 1000 760" role="img" aria-labelledby="title desc">
+<title id="title">Rzut i przekrój papierowego modelu</title>
+<desc id="desc">Punkty A równe 1,1,2 i B równe 1,3,2 nakładają się w rzucie czołowym x,z, lecz są odrębne w rzucie bocznym y,z. Przekroje z równe 2, 3 i 4 mają odpowiednio A i B, brak punktów oraz D. To model geometryczny, nie obraz anatomiczny.</desc>
+<rect width="1000" height="760" fill="#f3f6fa" rx="24"/>
+<g font-family="sans-serif" fill="#192d43">
+<text x="36" y="52" font-size="32" font-weight="700">Rzut to nie przekrój</text>
+<text x="36" y="87" font-size="19">A = (1,1,2), B = (1,3,2), D = (2,2,4) • umowne jednostki siatki</text>
+<rect x="36" y="115" width="445" height="300" rx="18" stroke="#71839a" stroke-width="2" fill="#ffffff"/>
+<rect x="519" y="115" width="445" height="300" rx="18" stroke="#71839a" stroke-width="2" fill="#ffffff"/>
+<text x="58" y="151" font-size="24" font-weight="700">Czołowy: x,z</text><text x="541" y="151" font-size="24" font-weight="700">Boczny: y,z</text>
+<g stroke="#c4cfda" stroke-width="1"><path d="M92 200H412 M92 240H412 M92 280H412 M92 320H412 M172 175V320 M252 175V320 M332 175V320 M412 175V320"/><path d="M575 200H895 M575 240H895 M575 280H895 M575 320H895 M655 175V320 M735 175V320 M815 175V320 M895 175V320"/></g>
+<g stroke="#273c54" stroke-width="2" fill="none"><path d="M92 170V320H425 M575 170V320H908"/></g>
+<g font-size="15" text-anchor="middle"><text x="172" y="342">1</text><text x="252" y="342">2</text><text x="332" y="342">3</text><text x="412" y="342">4</text><text x="655" y="342">1</text><text x="735" y="342">2</text><text x="815" y="342">3</text><text x="895" y="342">4</text><text x="73" y="245">2</text><text x="556" y="245">2</text><text x="73" y="165">z</text><text x="556" y="165">z</text><text x="435" y="323">x</text><text x="918" y="323">y</text></g>
+<circle cx="172" cy="240" r="13" fill="#247c75" stroke="#173d39" stroke-width="2"/><rect x="164" y="232" width="16" height="16" fill="none" stroke="#a2511c" stroke-width="4"/><text x="195" y="230" font-size="19" font-weight="700">A + B</text>
+<circle cx="655" cy="240" r="13" fill="#247c75" stroke="#173d39" stroke-width="2"/><text x="655" y="217" text-anchor="middle" font-size="19" font-weight="700">A</text>
+<rect x="803" y="228" width="24" height="24" fill="#e5944b" stroke="#a2511c" stroke-width="2"/><text x="815" y="217" text-anchor="middle" font-size="19" font-weight="700">B</text>
+<text x="58" y="385" font-size="18">Ta sama para współrzędnych (1,2).</text><text x="541" y="385" font-size="18">Różne y: 1 i 3, to samo z = 2.</text>
+<text x="36" y="459" font-size="25" font-weight="700">Przekroje: wybieramy jeden poziom</text>
+<rect x="36" y="482" width="290" height="174" rx="16" fill="#e1f3f0" stroke="#357972" stroke-width="2"/>
+<rect x="355" y="482" width="290" height="174" rx="16" fill="#ffffff" stroke="#71839a" stroke-width="2"/>
+<rect x="674" y="482" width="290" height="174" rx="16" fill="#e8eaf5" stroke="#67648d" stroke-width="2"/>
+<text x="181" y="520" font-size="22" text-anchor="middle" font-weight="700">z = 2</text><text x="500" y="520" font-size="22" text-anchor="middle" font-weight="700">z = 3</text><text x="819" y="520" font-size="22" text-anchor="middle" font-weight="700">z = 4</text>
+<circle cx="125" cy="563" r="15" fill="#247c75"/><text x="125" y="593" font-size="17" text-anchor="middle">A</text><rect x="221" y="548" width="30" height="30" fill="#e5944b" stroke="#a2511c" stroke-width="2"/><text x="236" y="593" font-size="17" text-anchor="middle">B</text>
+<text x="500" y="567" font-size="20" text-anchor="middle">Brak punktów</text><text x="500" y="594" font-size="15" text-anchor="middle">w tej płaszczyźnie</text>
+<path d="M819 543L836 563L819 583L802 563Z" fill="#5f628f"/><text x="819" y="610" font-size="17" text-anchor="middle">D</text>
+<text x="181" y="634" font-size="15" text-anchor="middle">D poza tym poziomem</text><text x="500" y="634" font-size="15" text-anchor="middle">Nie znaczy pusty model</text><text x="819" y="634" font-size="15" text-anchor="middle">D pojawia się tutaj</text>
+<text x="36" y="708" font-size="20" font-weight="700">Wniosek:</text><text x="142" y="708" font-size="19">odczyt zależy od osi, poziomu i tożsamości punktów.</text>
+<text x="36" y="737" font-size="15">Autorski model papierowy • rysunek ilustruje A i B w rzutach, D tylko w kartach przekrojów.</text>
+</g></svg>

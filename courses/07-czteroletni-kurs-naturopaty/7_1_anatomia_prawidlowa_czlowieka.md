@@ -188,3 +188,133 @@ Sprawdzono publiczne opisy stron 25.12.2026, filmów nie odtwarzano. Materiały 
 Moment siły to miara tendencji siły do obrotu względem osi; ramię momentu jest prostopadłą odległością od osi do linii działania; agonista opisuje mięsień uczestniczący w określonym działaniu, a antagonista jego przeciwstawną rolę względem danego ruchu. Przyczepy są informacjami topograficznymi, warunek stabilizacji opisuje sytuację mechaniki. Część kurczliwa, ścięgno i więzadło nie są wymienne. Brak ruchu nie dowodzi braku napięcia, a znajomość anatomii nie ustala przyczyny bólu czy dysfunkcji.
 
 Źródła merytoryczne, dostęp 25.12.2026: [FIPAT/IFAA Terminologies](https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa-terminologies/), [OpenStax Anatomy and Physiology 2e, 10.2 Skeletal Muscle](https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle), [OpenStax 11.1 Interactions and Lever Systems](https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems). Recenzja i pilotaż importu pozostają wymagane.
+
+## 7. 🧭 Od przekroju do bryły: orientacja, projekcja i granice rekonstrukcji przestrzennej
+
+Uzupełnienie pracowni I i III. Wcześniejsza sekcja 6 opisuje moment siły, połączenia i rolę stabilizacji. Niniejsza pracownia wraca do innej kompetencji: precyzyjnego odczytu reprezentacji przestrzeni. Jej efektem będzie karta fikcyjnego modelu z rozróżnieniem tego, co wynika z widoku, co z przekroju i czego nadal nie można ustalić. Umiejętność jest potrzebna w nauce anatomii, ponieważ ilustracja, model i przekrój stosują różne uproszczenia. Wszystkie przykłady to geometryczne kartonowe bryły opisane na papierze. Nie przedstawiają prawdziwych narządów, obrazowania medycznego, preparatów, pacjentów ani procedur; nie wykonujemy żadnych manewrów na osobach ani interpretacji diagnostycznej.
+
+### 7.1. 🎯 Cel i teoria: trzy osie, nie trzy nazwy obrazka
+
+Po zajęciach uczestnik rozróżnia rzut od przekroju, przypisuje dwóm widokom odpowiednie osie, wyjaśnia, dlaczego na płaskim rysunku dwie struktury mogą pozornie się nakładać i sprawdza, czy ich tożsamość w różnych widokach jest potwierdzona. Potrafi opisać model trójwymiarowy bez przypisywania nieznanej współrzędnej oraz odróżnić zmianę kierunku obserwacji od zmiany samego obiektu. Nie chodzi o nauczenie się interpretacji zdjęć medycznych. Podstawą terminologii anatomicznej pozostają FIPAT/IFAA oraz podręcznik OpenStax [1,2].
+
+W standardowej orientacji anatomicznej relacje górna–dolna, prawa–lewa oraz przednia–tylna odnoszą się do opisywanego ciała. Zmiana pozycji kartki nie odwraca znaczenia strony obiektu. Płaszczyzny strzałkowa, czołowa i poprzeczna są zdefiniowane przez ich orientację względem obiektu. Pojęcie płaszczyzny nie definiuje jeszcze jednego konkretnego poziomu. Istnieje wiele równoległych przekrojów poprzecznych: każdy może pokazywać inny zestaw struktur, choć wszystkie mają tę samą orientację.
+
+**Rzut** w naszym modelu jest abstrakcyjnym przypisaniem położenia bryły do dwóch osi. Nie jest zdjęciem i nie wykorzystuje promieniowania. W rzucie na płaszczyznę tracimy informację o trzeciej współrzędnej, chyba że jest opisana osobno. **Przekrój** pokazuje część obiektu wspólną z określoną płaszczyzną, czyli to, co znajduje się na wybranym poziomie. Rzut może nakładać punkty leżące na różnych głębokościach; przekrój może nie zawierać obiektu, który istnieje poza płaszczyzną. **Widok perspektywiczny** przedstawia obiekt według określonej konwencji i może zmieniać pozorne rozmiary. Wszystkie trzy formy przedstawienia są użyteczne, jeśli odczytujemy je zgodnie z ich zasadą, nie jako wymienne dowody.
+
+Wprowadzamy trzy umowne osie: x od lewej ku prawej stronie modelu, y od przodu ku tyłowi, z od dołu ku górze. Kierunki są zadeklarowane dla naszych kart, nie są formatem pliku obrazowania medycznego ani uniwersalnym układem każdego programu. Punkty (x, y, z) oznaczają geometryczne znaczniki z własnymi literami; wszystkie liczby są bezwymiarowymi współrzędnymi papierowej siatki.
+
+| Przedstawienie | Zachowana informacja | Czego sam widok nie określa |
+|---|---|---|
+| Rzut czołowy | x oraz z | y, czyli głębokość przednio-tylna |
+| Rzut boczny | y oraz z | x, czyli położenie w kierunku lewo-prawo |
+| Rzut z góry | x oraz y | z, czyli wysokość |
+| Przekrój z = 2 | punkty mające z = 2 | innych poziomów bryły |
+| Rysunek bryły | zależności zgodne z zadeklarowaną konwencją | dokładnych współrzędnych bez siatki i skali |
+
+~~~mermaid
+flowchart TD
+ A["Model 3D: oznaczone punkty x,y,z"] --> B["Rzut czołowy: x,z"]
+ A --> C["Rzut boczny: y,z"]
+ A --> D["Przekrój: jeden określony poziom"]
+ B --> E["Potrzebna zgodność tożsamości i osi"]
+ C --> E
+ D --> F["Wniosek tylko o danym poziomie"]
+ E --> G["Możliwy opis modelu w zakresie danych"]
+~~~
+
+**Opis alternatywny własnego diagramu:** jedna bryła zawiera trzy współrzędne punktów. Widok czołowy i boczny zachowują po dwóch, dlatego połączenie wymaga zgodności identyfikatorów i osi. Przekrój zawiera tylko elementy jednego poziomu. Wniosek o bryle ograniczamy do dostępnych współrzędnych. Zobacz również [autorską infografikę SVG](media/7_1_rzut_i_przekroj.svg), przedstawiającą dwa rzuty i przekroje papierowych punktów A i B. Jej tekstową alternatywą jest tabela i rozwiązanie w pracowni I.
+
+### 7.2. 📐 Pracownia I — nakładanie się dwóch znaczników w rzucie
+
+Na kartce z modelem zapisano dwa znaczniki: A = (1, 1, 2), B = (1, 3, 2). Na rzucie czołowym obie litery znajdą się w tym samym punkcie (x,z) = (1,2). W rzucie bocznym A jest w (y,z) = (1,2), a B w (3,2). Jeżeli na widoku czołowym narysowano tylko jedno kółko bez podpisu, nie możemy wywnioskować, że w modelu istnieje jedna struktura. Oznacza to tylko, że dostępna reprezentacja nie rozróżnia ich w tym kierunku.
+
+**Rozwiązanie krok po kroku.** Najpierw wypisz osie, które widok zachowuje. W tym przypadku czołowy zachowuje x i z. Następnie odczytaj punkty ze źródłowej karty modelu. Oba mają jednakowe x i z, lecz różne y. Dorysuj dwa podpisy obok jednego wspólnego znacznika na kartce, tak aby obraz nie sugerował błędnie jednej struktury. W widoku bocznym umieść odrębne punkty i zachowaj ich litery. Na koniec opisz relację: A leży bardziej z przodu niż B w naszej zadeklarowanej osi y, ale ma tę samą wysokość i położenie x. Żadne z tych zdań nie opisuje rzeczywistej anatomii człowieka.
+
+| Znacznik | 3D | Rzut czołowy | Rzut boczny | Rzut z góry |
+|---|---|---|---|---|
+| A | (1,1,2) | (1,2) | (1,2) | (1,1) |
+| B | (1,3,2) | (1,2) | (3,2) | (1,3) |
+
+Zadanie dodatkowe: dodaj znacznik C = (2,1,2). Czy nakłada się na A w rzucie bocznym? Tak, ponieważ zachowane y i z są identyczne. W czołowym C ma (2,2), a A (1,2), więc pozostają rozdzielone. Jeden widok może zatem rozdzielić pewne pary i połączyć inne. Nie istnieje gwarancja, że wystarczy narysować większą kartkę; problem wynika z utraty wymiaru, nie wyłącznie małej czcionki lub ograniczonej rozdzielczości.
+
+Wyjaśnij różnicę między nakładaniem i zasłanianiem. W naszym czysto geometrycznym rzucie zaznaczamy zgodność współrzędnych. W rzeczywistym rysunku bryły element położony bliżej obserwatora może dodatkowo zasłonić dalszy. Znacznik na kartce nie musi wtedy reprezentować wszystkich istniejących elementów. Dlatego w notatce „nie rozróżniono dwóch znaczników z tego kierunku” jest dokładniejsze niż „istnieje jeden znacznik”. Nie opisujemy na tej podstawie rzeczywistych obrazów medycznych.
+
+### 7.3. 🗂️ Pracownia II — zgodność osi to nie zgodność tożsamości
+
+Dwa rzuty zawierają po dwóch literach, a osie obu modeli są zadeklarowane identycznie. W widoku czołowym przy z = 2 widać A na x = 1 i B na x = 4. W bocznym widoku przy z = 2 widać A na y = 1 i B na y = 3. Jeżeli litery rzeczywiście odnoszą się do tych samych punktów modelu, można połączyć współrzędne: A = (1,1,2), B = (4,3,2). Identyfikatory są niezbędnym elementem rozumowania. To nie jest rekonstrukcja rzeczywistej tkanki; model zawiera bezpośrednio identyfikowalne punkty.
+
+Teraz prowadzący zasłania litery w bocznym rzucie, pozostawiając tylko dwa punkty na y = 1 i y = 3. Możliwe pozostają co najmniej dwa przypisania:
+
+| Wariant | A | B | Rzut czołowy | Rzut boczny bez liter |
+|---|---|---|---|---|
+| I | (1,1,2) | (4,3,2) | A i B na x 1 i 4 | punkty y 1 i 3 |
+| II | (1,3,2) | (4,1,2) | A i B na x 1 i 4 | punkty y 1 i 3 |
+
+Zauważ, że obydwa warianty dają identyczne zbiory punktów na dwóch kartkach. Nawet przy znajomości dokładnych liczb nie wiadomo, który punkt boczny odpowiada A. Jeśli autor opracowania wybiera wariant I tylko dlatego, że oba widoki mają punkt po lewej i prawej stronie rysunku, wykorzystuje nieistniejącą przesłankę. Lewa strona rysunku bocznego nie oznacza w tym modelu tej samej osi co lewa strona rzutu czołowego.
+
+Rozwiązanie: „Przy z = 2 zarejestrowano po dwa punkty w obu rzutach, lecz brak identyfikatorów w rzucie bocznym nie pozwala ustalić jednoznacznego przypisania osi y do A i B”. Można narysować oba logicznie możliwe warianty jako przykłady i pozostawić ich status nierozstrzygnięty. Brak przypisania nie oznacza, że model w ogóle nie ma położenia przestrzennego. Oznacza, że nie potrafimy odzyskać go z dostarczonych reprezentacji.
+
+Ćwiczenie uzupełniające: wymyśl jeden rodzaj dodatkowego dowodu z papierowego modelu, który pozwoliłby rozróżnić oba warianty. Przykładowo rzut z góry ze spójnymi oznaczeniami albo karta źródłowa z współrzędnymi A i B. Nie sugerujemy wykonywania badań na ludziach ani korzystania z jakiejkolwiek aparatury. Rysunki i tabele w pracowni są kompletną przestrzenią problemu.
+
+### 7.4. 🧱 Pracownia III — brak w przekroju nie oznacza nieistnienia w bryle
+
+Dodaj znacznik D = (2,2,4). Prowadzący daje dwa przekroje: poziom z = 2 oraz z = 3. W pierwszym znajdują się A i B z pracowni I, w drugim nie ma żadnego z tych trzech znaczników. Nie oznacza to, że D nie istnieje, ponieważ jego z jest równe cztery, a takiej płaszczyzny dotąd nie przedstawiono. Dwa przekroje nie są opisem wszystkich poziomów.
+
+| Wybrany poziom | Znaczniki A, B i D wspólne z płaszczyzną |
+|---|---|
+| z = 2 | A, B |
+| z = 3 | żaden z trzech |
+| z = 4 | D |
+
+W naszych kartach znaczniki są punktami. W bardziej rozbudowanym, ale nadal czysto papierowym modelu struktura może zajmować wiele poziomów. Jeżeli bryła W ma pionowy zakres od z = 1 do z = 4 włącznie, jej przekroje na wskazanych poziomach mogą istnieć w czterech warstwach. Obecność W na dwóch z tych warstw nie ujawnia automatycznie jej całkowitej objętości. Jeśli każdy poziom ma inny kształt, dwie znane powierzchnie nie wystarczą do ustalenia pozostałych. Nie należy zamieniać nieuzyskanych kart na puste przekroje: karta brakująca i wykonany przekrój bez W mają różny status.
+
+Fikcyjna dokumentacja: pakiet I ma kartę z = 1 z literą W, kartę z = 2 z literą W i brak karty z = 3. Pakiet II ma kartę z = 3 z jednoznacznym pustym polem oraz kartę z = 4 z literą W. Choć oba pakiety nie potwierdzają obecności W na poziomie trzecim, różnią się rodzajem informacji. W pierwszym nie ma karty; w drugim istnieje karta z zapisanym brakiem W. Jeśli pakiety mają dotyczyć tego samego modelu, należy również ustalić ich tożsamość i wersję. Nie składamy ich automatycznie w jedną bryłę tylko dlatego, że poziomy są ponumerowane kolejno. W zadaniu oba pakiety są abstrakcyjnymi archiwami kart, nie obrazami medycznymi.
+
+Napisz opis trzech stanów: znacznik widoczny, znacznik niewidoczny w danej płaszczyźnie, płaszczyzna nieudokumentowana. Pierwszy i drugi stan wymagają istniejącego zapisu poziomu; trzeci nie upoważnia do wniosku o zawartości. Odróżnij też „brak litery W” od „na karcie zaznaczono pusty obszar”. Litera mogła zostać pominięta przez autora schematu. Zawsze najpierw sprawdź regułę, według której zbudowano makietę.
+
+### 7.5. 🔄 Pracownia IV — punkt widzenia i nieruchomy model
+
+Rola A ogląda fikcyjną makietę od przodu, a rola B od tyłu. Obie mają narysować ten sam znacznik umieszczony po prawej stronie obiektu. Na pierwszej kartce może on znaleźć się po lewej stronie obserwatora; na drugiej po prawej. Zmieniła się strona na kartce, a nie strona modelu. Warunek „od przodu” lub „od tyłu” musi zostać dołączony do rysunku. Gdy oba rysunki zapisano jako nieoznaczone prostokąty, późniejszy odbiorca może nie zdawać sobie sprawy, że patrzą z przeciwnych kierunków.
+
+Rozwiązanie praktyczne: na własnej kartce wpisz „model: prawa strona” jako stałą etykietę oraz „widok od przodu” jako cechę przedstawienia. Na drugiej wpisz tę samą etykietę modelu i „widok od tyłu”. Nie zamieniaj oznaczenia modelu podczas obrotu kartki. Zapisz również, czy rysunek przedstawia pełną bryłę, jej powierzchnię, rzut dwóch współrzędnych czy przekrój. Zmiana kierunku bez zmiany rodzaju przedstawienia i zmiana rodzaju przedstawienia to dwa niezależne wydarzenia.
+
+Przygotuj dossier modelu, które można odczytać bez komentarza ustnego: nazwa fikcyjnego modelu, identyfikator wersji, orientacja, typ przedstawienia, poziom w przekroju, zachowane współrzędne i ich jednostki, źródło kart i znane ograniczenia. Jeśli symbol A występuje w dwóch wersjach, nie przyjmuj, że zawsze oznacza ten sam element. W wyobrażonej wersji V2 autor mógł zamienić literę, zachowując położenie. Dossier nie służy wyprowadzaniu rozpoznania — jedynie prawidłowej komunikacji o geometrycznym modelu.
+
+### 7.6. ✍️ Samodzielne zadania i klucz
+
+1. Dwa punkty E = (2,1,4) i F = (2,5,4). Który z rzutów czołowego i bocznego je rozdziela? Uzasadnij.
+2. Punkt G = (2,3,1). Czy brak G na przekroju z = 4 dowodzi, że nie ma go w modelu? Podaj odpowiedź i warunek logiczny.
+3. Dwa punkty na wspólnej wysokości mają różne x i różne y; w rzucie bocznym brak oznaczeń. Co ogranicza ich powiązanie?
+4. Otrzymano pustą kartę z = 2 i nie otrzymano karty z = 3. Zapisz oba stany bez uzupełniania brakującej informacji.
+5. Obiekt po prawej stronie modelu oglądany z przodu pojawia się po lewej stronie kartki. Co opisuje każde z tych określeń?
+6. Przygotuj krótkie dossier fikcyjnej bryły, zawierające dwie osie rzutu, identyfikator wersji i jedną niewiadomą.
+
+**Klucz:** 1. Boczny, zachowuje y,z; czołowy zachowuje równe x,z. 2. Nie, G ma z = 1, nie należy do płaszczyzny z = 4. 3. Brak tożsamości odpowiadających sobie punktów; możliwe są odmienne przypisania. 4. Istniejąca pusta karta poziomu 2, brak zapisu poziomu 3; nie podstawiamy pustego pola za brak dokumentu. 5. Pierwsze dotyczy strony modelu, drugie kierunku obserwatora lub rysunku. 6. Przykładowo „model B v2, rzut czołowy x,z, brak informacji o y”. Dossier musi rozdzielać źródło i niewiadomą.
+
+Rubryka (12 pkt): po 2 za poprawne rozwiązanie i konkretne uzasadnienie, 1 za poprawną odpowiedź bez pełnego uzasadnienia, 0 za pomieszanie osi, rodzaju przedstawienia lub statusu dowodu. Jest to ćwiczenie uzupełniające, nie zmiana wcześniejszej rubryki kursu. Prowadzący wskazuje brak rozróżnienia, a następnie może przekazać nową fikcyjną siatkę do samodzielnego opisu.
+
+### 7.7. 🌍 Źródła i multimedia
+
+- [FIPAT/IFAA: The IFAA Terminologies](https://ifaa.net/committees/anatomical-terminology-fipat/fipat-ifaa-terminologies/), międzynarodowe nazewnictwo anatomii, EN/łacina, aktualizowane katalogi.
+- [OpenStax Anatomy and Physiology 2e, 1.6 Anatomical Terminology](https://openstax.org/books/anatomy-and-physiology-2e/pages/1-6-anatomical-terminology), USA, EN, podręcznik akademicki, wydanie 2022, definicje płaszczyzn i orientacji.
+- [Planes and Axes of the Human Body: Theory and Practice](https://www.youtube.com/watch?v=1zWdmg8DA8I), MEDICINA UFMT, Flávio Silva Tampelini, Universidade Federal de Mato Grosso, Brazylia, 27.02.2020, metadane po EN, język odtwarzania niepotwierdzony; wykład z rozróżnienia płaszczyzn i osi, tylko analiza terminów.
+- [Anatomical Planes & Terms Explained](https://www.youtube.com/watch?v=346SKGLQ91o), Surgical Teaching, Glyn Estebanez, EN, 13.04.2021, materiał komercyjnego kanału edukacyjnego, nie korzystamy z ofert abonamentowych; porównanie konwencji terminologicznych.
+- [ANATOMY LESSON in Polish – #1 Spatial anatomy](https://www.youtube.com/watch?v=w37jPbcMuF8), ANATOMY LESSON po polsku, PL, 24.02.2020, kanał edukacyjny, omówienie kierunków i płaszczyzn.
+- [Directional terms and body planes – Human Anatomy](https://www.youtube.com/watch?v=ORsqD_HmM-I), Kenhub, EN, 16.12.2018, materiał pomocniczy komercyjnego wydawcy; terminologia, bez przenoszenia grafik i bez zakupu dostępu.
+
+Adresy i publiczne metadane sprawdzono 26.12.2026. Nagrania nie zostały obejrzane w całości; nie potwierdzono licencji do powielania, napisów ani dostępności regionalnej. Ani grafiki, ani muzyki, ani transkryptów nie kopiowano. Własny diagram i SVG są jedynymi nowymi grafikami w lekcji; nie odwzorowują obrazów pacjentów ani atlasów.
+
+### 7.8. 💻 Interaktywna infografika — NIEOPERACYJNA SPECYFIKACJA H5P
+
+Brak zweryfikowanego zgodnego pakietu i zależności H5P w kursie. Zaprojektowano sześć ekranów z pięcioma decyzjami i progresywnym odsłanianiem własnego SVG. To storyboard, nie działająca animacja. Nowoczesny układ: jasne tło, granatowa typografia, osobne karty rzutu czołowego i bocznego, turkusowy A i pomarańczowy B dodatkowo oznaczone literą i kształtem. Na małym ekranie widoki przechodzą jeden pod drugim. Bez automatycznego odtwarzania, migotania i ograniczenia czasu.
+
+| Ekran/faza | Akcja | Feedback i ścieżka błędna |
+|---|---|---|
+| 1 — orientacja | Odczyt osi x,y,z i tekstu celu, „Rozpocznij” | Brak oceny, pełny tekst dostępny od razu |
+| 2 — pierwszy rzut | Odsłonięcie rysunku czołowego; wybór utraconej osi y | Poprawnie: y nie jest zachowana. Błąd: pokaż podpis x,z i ponów |
+| 3 — drugi rzut | Odsłonięcie bocznego; dopasowanie A i B do y 1 i 3 | Poprawnie: różne y rozdziela punkty; nie „powstał drugi punkt” |
+| 4 — brak identyfikatora | Dwa warianty przypisania, wybierz „niejednoznaczne” | Pokaż oba odpowiadające rzuty i wyjaśnij równoważność |
+| 5 — przekroje | Kolejne karty z = 2,3,4; wskaż, na której leży D | z = 4; brak D w innych przekrojach nie wyklucza jego istnienia |
+| 6 — dossier | Złóż pola orientacja, typ przedstawienia, wersja i brakująca informacja | Podgląd przykładu: nie wolno dopisywać nieznanej współrzędnej |
+
+Pięć decyzji po 1 pkt w przyszłym ćwiczeniu, z objaśnieniem i możliwością ponowienia; ocena nie zastępuje rubryki. Alternatywa: przycisk „Odkryj” w każdej fazie albo jednorazowe otwarcie numerowanego opisu, tabeli, klucza i tekstu alternatywnego grafiki. Wariant klawiaturowy dopasowania przez wybór z listy zamiast przeciągania; informacja nie zależy od samego koloru lub ruchu. Plan przyszłego sprawdzenia: manifest i zgodne biblioteki, poprawny odczyt grafiki, opis alternatywny, kolejność fokusu, pięć decyzji z feedback, zachowanie odpowiedzi, możliwość powtórzenia, responsywność i statyczna równoważność. Nie sprawdzono importu ani renderu Moodle.
