@@ -1199,6 +1199,21 @@ Przed zakończeniem rozmowy sprawdź:
 - rozpoznanie możliwej reakcji dystonicznej;
 - pilne skierowanie zgodnie z procedurą.
 
+### Stacja 6. Warunki aktywacji drżenia – zachowanie relacji bez dopisywania etiologii
+
+Klasyfikacja MDS opisuje cechy kliniczne drżenia i jego etiologię jako dwie odrębne osie. Do charakterystyki klinicznej należą m.in. początek, rozkład, okoliczności aktywacji i objawy współistniejące. [Konsensus MDS](https://doi.org/10.1002/mds.27121) wyróżnia drżenie w spoczynku i formy drżenia czynnościowego, w tym przy utrzymaniu pozycji, w czasie ruchu i podczas konkretnego zadania. Ćwiczenie dotyczy informacji uzyskanych w wywiadzie. Nie przeprowadzamy manewrów u osób badanych, nie próbujemy wywoływać objawów i nie ustalamy częstości drżenia na podstawie animacji.
+
+| Karta | Relacja fikcyjna | Właściwy zapis i ograniczenie |
+|---|---|---|
+| T1 | Dłoń drży podczas odpoczynku | Relacja o spoczynku; stan rozluźnienia i podparcia nieustalony. |
+| T2 | Ręce drżą podczas dłuższego utrzymania pozycji | Opis warunku; bez potwierdzania typu klinicznego na podstawie jednej relacji. |
+| T3 | Drżenie nasila się przy kierowaniu przedmiotu do celu | Zapisać przebieg ruchu według relacji; brak obserwacji. |
+| T4 | Trudność dotyczy pisania, inne zadania nieomówione | Zachować kontekst czynności; brak danych nie oznacza braku objawu. |
+| T5 | Jednostronne drżenie ze spowolnieniem i zaburzeniem chodu | Właściwa ocena neurologiczna przed leczeniem zgodnie z NICE NG127. |
+| T6 | Nagła nowa słabość kończyny opisana jako „drżenie” | Doprecyzowanie nie może opóźniać pilnej pomocy. |
+
+[Interaktywny H5P – kontekst drżenia](h5p/02_05_kontekst_drzenia.h5p) przedstawia cztery pola, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) i trzy decyzje z objaśnieniami. Alternatywa tekstowa: spoczynek, pozycja, ruch, zadanie. Animacja wyróżnia pojęcia; nie jest reprezentacją rzeczywistej kinematyki, amplitudy lub częstości drżenia. Sprawdzono strukturę archiwum content-only; nie testowano renderowania ani importu Moodle. Źródła odczytano 26.12.2026: [MDS, Consensus Statement](https://pmc.ncbi.nlm.nih.gov/articles/PMC6530552/) i [NICE NG127, rekomendacje dla dorosłych](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16).
+
 ### Kryteria ogólne oceny OSCE
 
 | Kryterium | 0 punktów | 1 punkt | 2 punkty |
