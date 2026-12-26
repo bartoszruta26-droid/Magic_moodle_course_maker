@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Trzy struktury modelu przyczynowego</title>
+<desc id="desc">D: A wpływa na B. W: U wspólnie wpływa na A i B. S: A i B mają wspólny skutek C. D i W mogą wytworzyć takie same obserwacje. Selekcja po C zmienia obserwowaną zależność. Nie wyciągamy z diagramów wniosków metafizycznych.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#183c62"/></marker></defs>
+<rect width="960" height="630" rx="20" fill="#f3f6fa"/>
+<rect width="960" height="100" rx="20" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="34" y="46" font-size="29" fill="white" font-weight="bold">Trzy struktury przyczynowe: co mówi strzałka?</text>
+<text x="34" y="76" font-size="18" fill="white">Papierowe modele · nie wyniki empiryczne ani dowód metafizyczny</text>
+<rect x="30" y="132" width="292" height="290" rx="15" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="30" y="132" width="292" height="55" rx="13" fill="#183c62"/>
+<text x="48" y="167" fill="white" font-size="21" font-weight="bold">D · Bezpośredni</text>
+<rect x="334" y="132" width="292" height="290" rx="15" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="334" y="132" width="292" height="55" rx="13" fill="#183c62"/>
+<text x="352" y="167" fill="white" font-size="21" font-weight="bold">W · Wspólna przyczyna</text>
+<rect x="638" y="132" width="292" height="290" rx="15" fill="white" stroke="#71839a" stroke-width="2"/>
+<rect x="638" y="132" width="292" height="55" rx="13" fill="#183c62"/>
+<text x="656" y="167" fill="white" font-size="21" font-weight="bold">S · Wspólny skutek</text>
+<circle cx="85" cy="250" r="29" fill="#e1edf0" stroke="#183c62" stroke-width="3"/><text x="76" y="259" font-size="25" font-weight="bold">A</text>
+<circle cx="248" cy="250" r="29" fill="#e1edf0" stroke="#183c62" stroke-width="3"/><text x="239" y="259" font-size="25" font-weight="bold">B</text>
+<circle cx="480" cy="233" r="29" fill="#e1edf0" stroke="#183c62" stroke-width="3"/><text x="471" y="242" font-size="25" font-weight="bold">U</text>
+<circle cx="405" cy="348" r="29" fill="#e1edf0" stroke="#183c62" stroke-width="3"/><text x="396" y="357" font-size="25" font-weight="bold">A</text>
+<circle cx="555" cy="348" r="29" fill="#e1edf0" stroke="#183c62" stroke-width="3"/><text x="546" y="357" font-size="25" font-weight="bold">B</text>
+<circle cx="709" cy="233" r="29" fill="#e1edf0" stroke="#183c62" stroke-width="3"/><text x="700" y="242" font-size="25" font-weight="bold">A</text>
+<circle cx="859" cy="233" r="29" fill="#e1edf0" stroke="#183c62" stroke-width="3"/><text x="850" y="242" font-size="25" font-weight="bold">B</text>
+<circle cx="784" cy="348" r="29" fill="#e1edf0" stroke="#183c62" stroke-width="3"/><text x="775" y="357" font-size="25" font-weight="bold">C</text>
+<g fill="none" stroke="#183c62" stroke-width="3" marker-end="url(#arrow)">
+<path d="M115 250 H216"/><path d="M465 260 L422 318"/><path d="M495 260 L538 318"/><path d="M724 260 L767 318"/><path d="M844 260 L801 318"/>
+</g>
+<text x="48" y="387" font-size="19">B zależy od A</text>
+<text x="351" y="387" font-size="19">A i B zależą od U</text>
+<text x="655" y="387" font-size="19">C zależy od A lub B</text>
+<rect x="30" y="450" width="900" height="145" rx="14" fill="#183c62"/>
+<text x="52" y="488" font-size="23" fill="white" font-weight="bold">D i W mogą dawać tę samą tabelę: 00, 00, 11, 11.</text>
+<text x="52" y="528" font-size="20" fill="white">W S wybór C=1 pozostawia 01, 10, 11.</text>
+<text x="52" y="565" font-size="20" fill="white">Pytanie o zależność istnienia pozostaje odrębne.</text>
+</g></svg>
