@@ -101,6 +101,22 @@ W fikcyjnej edycji A na pytanie o czytelność źródeł odpowiedziało 9 z 12 o
 
 Prowadzący odnotowuje możliwy problem z dostępnością pytania i sprawdza jego sformułowanie oraz funkcjonowanie w przyszłym teście. Nie rozsyła ponownych próśb o ujawnienie poglądów; dobrowolność ma pierwszeństwo przed zwiększaniem frekwencji.
 
+## 9. Pracownia dla prowadzącego — ćwiczenie interpretacji danych, a nie ankieta
+
+[Interaktywna pracownia H5P: cztery różne mianowniki](h5p/mapa_mianownikow.h5p) zawiera klikaną infografikę, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: 20 osób w grupie, 12 oddanych formularzy, 9 odpowiedzi na pytanie, 7 pozytywnych. Wartości są fikcyjne. H5P służy ćwiczeniu interpretacji danych przez prowadzącego lub dobrowolnej powtórce, nie zbiera właściwej informacji zwrotnej o kursie i nie jest COLLES ani ATTLS. Pakiet content-only wymaga bibliotek z manifestu; import i renderowanie pozostają nieprzetestowane.
+
+| Karta | Modelowy problem | Prawidłowa korekta |
+| --- | --- | --- |
+| M1 | Wynik opisano jako 77,8% całej grupy | Dopisać prawidłowy mianownik: 7/9 odpowiedzi na pytanie. |
+| M2 | Porównano dobrowolne pytanie z obowiązkowym zadaniem | Opisać odrębne warunki udziału, nie utożsamiać mianowników. |
+| M3 | Po zmianie formularza liczba odpowiedzi wzrosła | Nie przypisywać samego wzrostu jednej zmianie bez analizy warunków. |
+| M4 | Pojedynczy komentarz ujawnia informacje umożliwiające identyfikację | Nie cytować w publicznym raporcie; neutralnie opisać potrzebę korekty materiału. |
+| M5 | Formularz został rozpoczęty, status wysłania nieznany | Oznaczyć zapis jako niepotwierdzony, nie wymuszać ponownego wysłania. |
+| M6 | Pytanie jest opcjonalne, ale pojawia się komunikat o wymaganej odpowiedzi | Zaplanować kontrolę konfiguracji i dostępności; nie ogłaszać naprawy bez rzeczywistego testu. |
+
+Zespoły analizują próbne, fikcyjne widoki raportu. Przy M6 pomocne są przykłady [W3C WAI – Validating Input](https://www.w3.org/WAI/tutorials/forms/validation/) [9], które wskazują konieczność czytelnego oznaczenia wymaganych pól i dostępnych komunikatów. Nie kopiujemy grafiki ani nie deklarujemy zgodności platformy. W szczególności nie zmieniamy konfiguracji Survey lub Feedback w działającym Moodle. Przed ewentualnym wdrożeniem ustalamy osobno właściwy moduł, wersję, zakres danych, role i sposób potwierdzenia zapisu.
+
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -113,5 +129,7 @@ Prowadzący odnotowuje możliwy problem z dostępnością pytania i sprawdza jeg
 6. MoodleDocs. [Feedback settings](https://docs.moodle.org/403/en/Adding/editing_a_feedback_form), EN, wersja 4.3.
 7. MoodleDocs. [Feedback FAQ](https://docs.moodle.org/403/en/Feedback_module_FAQ), EN, wersja 4.3; zakres technicznego zapisu identyfikatora.
 8. W3C WAI. [User Notification](https://www.w3.org/WAI/tutorials/forms/notifications/), EN.
+
+9. W3C WAI. [Validating Input](https://www.w3.org/WAI/tutorials/forms/validation/), EN, dostęp 26.12.2026.
 
 Źródła sprawdzone 24–26.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
