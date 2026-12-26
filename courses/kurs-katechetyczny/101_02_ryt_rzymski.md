@@ -71,7 +71,62 @@ Zadanie kończy redakcyjna korekta fikcyjnego komunikatu „Każdy uczestnik zos
 
 ## 6. Sprawdzenie zrozumienia
 
-Uczestnik oddaje metrykę dawnej księgi, mapę pojęć oraz trzy odpowiedzi o różnicy między źródłem historycznym, dokumentem normatywnym i komentarzem. Warunkiem poprawnej odpowiedzi jest niewyprowadzanie uprawnień liturgicznych z wiedzy teoretycznej lub językowej. [Bank sześciu pytań GIFT](question-bank/101_02.gift) stanowi tekstową autokontrolę. H5P, recenzja i import Moodle pozostają otwarte.
+Uczestnik oddaje metrykę dawnej księgi, mapę pojęć oraz trzy odpowiedzi o różnicy między źródłem historycznym, dokumentem normatywnym i komentarzem. Warunkiem poprawnej odpowiedzi jest niewyprowadzanie uprawnień liturgicznych z wiedzy teoretycznej lub językowej. [Bank sześciu pytań GIFT](question-bank/101_02.gift) stanowi tekstową autokontrolę. Pakiet H5P do pilotażu opisano w §9; recenzja, test działania i import Moodle pozostają otwarte.
+
+
+## 7. Pracownia czwarta: rozpoznanie właściwej wersji normatywnej
+
+W odczytywaniu norm liturgicznych trzeba zwracać uwagę na wersję przepisu. Szczególne znaczenie ma kan. 838 KPK, zmieniony przez Franciszka w liście motu proprio [Magnum principium](https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio_20170903_magnum-principium.html) z 2017 r. [7]. W aktualnym odczycie [KPK, księga IV, kan. 834–878](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann834-878_en.html) [8] należy rozróżnić kompetencje Stolicy Apostolskiej, konferencji episkopatu i biskupa diecezjalnego w ramach przewidzianych przez prawo. Prywatne tłumaczenie lub lokalna inicjatywa nie zastępują odpowiedniego procesu zatwierdzenia. Kanon 846 §1 stanowi również podstawę do rozróżnienia obowiązku posługiwania się zatwierdzonymi księgami od arbitralnej ingerencji w ich tekst. Nie interpretujemy tego przepisu jako nadania uczestnikowi kursu jakiejkolwiek funkcji liturgicznej.
+
+### Stacja dokumentów zmieniających
+
+Prowadzący tworzy cztery modelowe karty bibliograficzne. Pierwsza opisuje tekst konstytucji soborowej z 1963 r., druga wcześniejszy wydruk KPK, trzecia motu proprio z 2017 r., czwarta dekret stosujący nową redakcję kan. 838 z 2021 r. Zestawione dokumenty mają różny rodzaj i cel. Uczestnik odszukuje dokument rzeczywiście zmieniający kanon, a następnie zaznacza, że pozostałe teksty nie pełnią identycznej funkcji.
+
+| Dokument | Funkcja w ćwiczeniu | Błąd do uniknięcia |
+|---|---|---|
+| Sacrosanctum Concilium | Podstawy reformy, uczestnictwa i kierowania liturgią | Odczytywanie wyrwanego fragmentu bez późniejszych dokumentów |
+| KPK w starym wydaniu | Świadectwo wcześniejszego brzmienia prawa | Przyjęcie starego wydruku za aktualny tekst |
+| Magnum principium | Zmiana brzmienia kan. 838 | Utożsamianie komentarza do dokumentu z samym aktem |
+| Dekret z 2021 r. | Objaśnienie i wykonanie zmienionych norm | Przeniesienie właściwości instytucji na dowolnego tłumacza |
+
+W [dekrecie z 22 października 2021 r.](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20211022_decreto-can838-cdc_en.html) [9] rozróżniane są m.in. zagadnienia potwierdzenia tłumaczeń i uznawania adaptacji. Zadaniem kursanta jest wyszukanie miejsca, w którym dokument omawia te kwestie, oraz przygotowanie własnej notatki po polsku, ze wskazaniem języka źródłowego. Nie tworzymy tekstów w celu wykorzystania w liturgii. Nie nazywamy prywatnej propozycji decyzją kompetentnej władzy. Ustalenie dopuszczalności konkretnego wydania w rzeczywistej sytuacji pozostaje osobnym zadaniem fachowym.
+
+### Sześć przypadków porównania źródeł
+
+| Karta | Sytuacja fikcyjna | Wzorcowy zakres odpowiedzi |
+|---|---|---|
+| R7 | Dwa wydruki kanonu różnią się w szczególe kompetencji. | Sprawdzić daty oraz późniejszy akt zmieniający, nie wybierać według języka. |
+| R8 | Na stronie internetowej opisano tłumaczenie przygotowane przez osobę prywatną. | Odróżnić tłumaczenie robocze od prawnie zatwierdzonej wersji. |
+| R9 | Wydano dokument dla określonego terytorium. | Sprawdzić zasięg, wydawcę i rodzaj rozstrzygnięcia; nie rozszerzać samodzielnie zakresu. |
+| R10 | Uczeń odwołuje się do ryciny z dawnej księgi jako dowodu aktualnego przepisu. | Odróżnić świadectwo kultury od podstawy normatywnej. |
+| R11 | Osoba obecna na katechezie deklaruje, że chce samodzielnie przewodniczyć celebracji. | Wyjaśnić granice szkolenia; kwestie realnej posługi wymagają właściwych kwalifikacji i decyzji. |
+| R12 | Prowadzący nie zna statusu dokumentu, ale chce zakończyć analizę. | Oznaczyć brak aktualnego potwierdzenia zamiast deklarować pewność. |
+
+Partnerzy przygotowują do każdej karty jedno pytanie źródłowe. Na przykład w R7 wskazują dokładny numer kanonu oraz dokument zmieniający. W R9 pytają o terytorium, datę i rodzaj upoważnienia. W R10 zapisują rok wydania oraz zakres historycznej wartości źródła. Nie tworzą decyzji lub instrukcji przeznaczonej do rzeczywistego wykonywania obrzędów.
+
+## 8. Pracownia piąta: rozumienie uczestnictwa, dostępność i role
+
+W *Sacrosanctum Concilium* 26–30 oraz 48 [1] opisuje się wspólnotowy charakter liturgii, uczestnictwo wiernych i zróżnicowanie funkcji osób. W zajęciach odróżniamy aktywne rozumienie i świadome uczestnictwo od wykonywania każdej czynności związanej z celebracją. Prowadzący przygotowuje plan zajęć o tekście liturgicznym, w którym osoba może korzystać z wersji tekstowej, objaśnienia pojęć albo źródła w innym języku. Nie ocenia się zdolności do przyjęcia określonej postawy ciała ani do odtwarzania obrzędów. Wszyscy mogą osiągnąć ten sam cel lektury dokumentu poprzez równoważne ścieżki.
+
+| Potrzeba zgłoszona w fikcyjnym przykładzie | Dydaktyczna odpowiedź |
+|---|---|
+| Trudność z odczytem drobnego druku | Większy tekst oraz oznaczenie źródła i numeru punktu. |
+| Nieznajomość języka dokumentu | Objaśnienie polskie, z odróżnieniem parafrazy od zatwierdzonego tłumaczenia. |
+| Ograniczony dostęp do Internetu | Tekstowy opis zadania, bez wymogu oglądania filmu. |
+| Preferencja pracy w ciszy | Wersja indywidualna z identycznymi kryteriami merytorycznymi. |
+
+Na koniec przygotuj jedną krótką kartę weryfikacji. Zapisz: termin, dokument, pytanie do dokumentu, odpowiedź wynikającą z jego treści i granicę odpowiedzi. Jeśli karta przesuwa się od wyjaśniania sensu liturgii do decyzji o wykonywaniu czynności, zatrzymaj się i wskaż, dlaczego potrzebny jest odrębny tryb. Nie rozstrzygaj w ramach ćwiczenia rzeczywistych uprawnień człowieka ani aktualności indywidualnych zezwoleń.
+
+
+
+## 9. Interaktywna mapa metryki księgi – ćwiczenie do pilotażu
+
+[Pakiet H5P – Ryt, język, edycja, norma](h5p/101_02_metryka_rytu.h5p) zawiera mapę z czterema ponumerowanymi hotspotami, cztery graficzne stany wybierane strzałkami oraz trzy pytania decyzyjne z objaśnieniami. Celem jest odczytywanie źródeł, nie symulacja celebracji. W mapie każdy punkt zawiera albo opis pojęcia, albo granicę wniosku. Następnie uczeń sam wybiera kolejność lektury i przechodzi przez cztery stany grafiki. Po wybraniu odpowiedzi otrzymuje wyjaśnienie i może spróbować ponownie.
+
+Alternatywa tekstowa: ryt to tradycja liturgiczna; język określa język tekstu, nie jego status; edycja wymaga metryki i właściwego kontekstu; norma wymaga sprawdzenia aktualnej podstawy i zakresu. Pytania sprawdzają rozpoznanie skanu historycznego, aktu zmieniającego kanon oraz granic teoretycznej formacji. Wariant tekstowy wystarcza do wykonania zadania bez oglądania animowanych przejść. Nie ocenia się poprawności modlitw ani gestów.
+
+Pakiet 506022 B jest content-only, oparty na Column 1.22, Image Hotspots 1.11, Image Slider 1.1 i MultiChoice 1.16, z zależnościami wskazanymi w manifeście. Pięć własnych grafik; bez kopiowania mszału. Sprawdzono strukturę archiwum i sumy kontrolne; działanie na konkretnym Moodle, animacje przejścia, dostępność i import wymagają pilotażu. Nie potwierdzono renderowania ani zgodności docelowej instalacji.
+
 
 ## Źródła
 
@@ -81,3 +136,7 @@ Uczestnik oddaje metrykę dawnej księgi, mapę pojęć oraz trzy odpowiedzi o r
 4. Franciszek. Desiderio desideravi. 29 VI 2022, PL, odsyłacz w §5.
 5. Franciszek. [Traditionis custodes](https://www.vatican.va/content/francesco/en/motu_proprio/documents/20210716-motu-proprio-traditionis-custodes.html), 16 VII 2021, EN.
 6. Stolica Apostolska. [Rescriptum ex Audientia SS.MI](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2023/02/21/230221a.html), 21 II 2023, EN; dokument historycznie następczy, stosować wraz z aktualnymi rozstrzygnięciami. Źródła zweryfikowano 26.12.2026.
+
+7. Franciszek. Magnum principium, 3 IX 2017, EN, odsyłacz w §7.
+8. Codex Iuris Canonici, kan. 834–878, w szczególności 838 i 846, archiwum Stolicy Apostolskiej, EN; odsyłacz w §7.
+9. Kongregacja Kultu Bożego i Dyscypliny Sakramentów. Decree giving effect to the dispositions of can. 838, 22 X 2021; EN, odsyłacz w §7. Nowe źródła odczytano 26.12.2026.
