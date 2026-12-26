@@ -115,6 +115,33 @@ Notatka wzorcowa: „W próbce czterech fikcyjnych dni ocenialne są dwie pary. 
 
 [Pakiet H5P – Pary, miara, średnia, brak](h5p/4_4_mapa_pef.h5p) (639489 B) zawiera mapę z czterema hotspotami, cztery graficzne etapy wybierane przez użytkownika, autorską animację GIF (4 klatki, 3,2 sekundy, bez pętli) oraz trzy pytania obliczeniowe z objaśnieniami. Alternatywa tekstowa: sprawdź parę, oblicz odsetek względem właściwego mianownika, uśrednij wartości dobowe i oznacz braki. Nie jest to narzędzie diagnostyczne ani plan leczenia. Pakiet content-only wymaga zgodnych bibliotek wskazanych w manifeście. Struktura ZIP, sumy kontrolne i klatki GIF zostały sprawdzone programowo; odtwarzanie, dostępność, animacje przejścia i import Moodle pozostają do pilotażu.
 
+### 3.7. Pracownia kontroli pełnej serii: identyfikatory, sesje i zaokrąglenia
+
+W dokumentacji modelowej jeden dzień może mieć kilka wpisów pochodzących z różnych wersji eksportu. GINA [1,3] rozróżnia zapis wartości sesyjnej od dziennej zmienności oraz średniej dobowych wartości w okresie obserwacji. Zanim kalkulator połączy liczby, należy sprawdzić, czy wiersze odpowiadają rzeczywistym, odrębnym sesjom. Fikcyjna tabela nie wymaga pomiaru u uczestnika ani stosowania leków; nie służy wyznaczaniu progów diagnostycznych.
+
+| Karta | Dane w fikcyjnym pliku | Decyzja o jakości danych |
+|---|---|---|
+| Q1 | Tę samą sesję zapisano dwa razy pod identycznym identyfikatorem i z identyczną liczbą | Po potwierdzeniu tożsamości traktuj jako jeden zapis sesji. |
+| Q2 | Dwa wiersze z tym samym identyfikatorem zawierają różne wartości i brak informacji o wersji | Nie wybieraj większej wartości; odnotuj rozbieżność do sprawdzenia. |
+| Q3 | Wiersze są z dwóch kolejnych dni, ale oba mają etykietę „wieczór” | Nie twórz z nich jednej pary dziennej. |
+| Q4 | Plik podaje czas eksportu zamiast czasu sesji | Nie przypisuj wyniku do pory dnia na podstawie eksportu. |
+| Q5 | Pierwszy zapis z miernika A, drugi z miernika B, dwie różne wersje raportu | Oznacz ograniczenie porównywalności, nie stosuj stałego współczynnika. |
+| Q6 | Ten sam odczyt podano w l/min i opisano drugi raz jako l/s | Ustal źródło i jednostkę; nie przeliczaj na podstawie domysłu o pomyłce. |
+
+Celem Q1 nie jest automatyczne usuwanie z rejestru każdego identycznego odczytu. Wartość PEF może się powtarzać w różnych sesjach. Dopiero zgodność identyfikatora, daty, kategorii i pochodzenia pozwala odróżnić duplikat danych od odrębnego wyniku. W Q2 dwie wersje tego samego pomiaru wymagają wyjaśnienia, nie konstruujemy nowego maksimum z wierszy wersji. Zapis o korekcie powinien zachować informację o pierwotnej wartości, rzeczywistym źródle sprostowania i tym, czy odbiorca otrzymał aktualny raport.
+
+#### Rachunek na dwóch parach bez przedwczesnego zaokrąglania
+
+Dwie fikcyjne pary pochodzą z tego samego modelowego urządzenia. Pierwsza zawiera wartości 385 i 420 l/min, druga 400 i 425 l/min. Dla pierwszej średnia pary to 402,5 l/min, rozstęp wynosi 35 l/min, a odsetek to 100 × 35/402,5 ≈ 8,696%. Dla drugiej średnia to 412,5 l/min, rozstęp 25 l/min, więc odsetek wynosi 100 × 25/412,5 ≈ 6,061%. Średnia z niezagregowanych odsetków ≈ 7,378% (7,38% po zaokrągleniu). Gdyby najpierw zaokrąglić odsetki do pełnych procentów, uzyskalibyśmy 9% i 6%, a następnie 7,5%. Nie są to identyczne wyniki. W ćwiczeniu zachowaj precyzję pośrednią i podaj uzgodnioną liczbę miejsc po przecinku w podsumowaniu. Nie jest to wskazanie klinicznego poziomu dokładności ani klasyfikacja.
+
+Kursant sprawdza poprawność arytmetyczną i niezależnie ocenia tożsamość obu par. Jeżeli jeden wynik sesyjny okaże się nieustalony, nie można włączyć danej pary do rachunku tylko dlatego, że wcześniej wykonano działanie matematyczne. Wówczas zachowujemy dostępną wartość, lecz odnotowujemy przyczynę braku miary dziennej.
+
+### 3.8. Przygotowanie krótkiego raportu o kompletności
+
+Załóżmy, że spośród czternastu planowanych fikcyjnych dni dwanaście ma oba pola sesyjne wypełnione, lecz w dwóch spośród tych dwunastu użyto różnych urządzeń bez wyjaśnionej porównywalności. Wtedy dziesięć dni jest ocenialnych według modelowych warunków ćwiczenia. Liczymy 12/14 ≈ 85,7% dni z wypełnionymi polami i 10/14 ≈ 71,4% dni z ocenialnymi parami. Wskaźniki odnoszą się do tej samej planowanej liczby dni, ale mierzą różne cechy jakości. Wynik obliczony z dziesięciu par nie powinien zostać opisany jako pełna czternastodniowa seria. Nie przyjmujemy uniwersalnej zasady, że określony procent brakujących dni klinicznie zawsze dopuszcza interpretację.
+
+Porównaj zapis z [GINA Strategy Report 2026, przypisy do ramki 1-2](https://www.ginasthma.org/wp-content/uploads/2026/05/GINA-2026-Strategy-Report-WMS.pdf#page=30), EN, oraz [NG245, zalecenia](https://www.nice.org.uk/guidance/ng245/chapter/Recommendations), EN. Wskaż nazwę miary, jej cel i okres, bez przenoszenia progów pomiędzy dokumentami. Przed przekazaniem zapisu nauczyciel sprawdza, czy uczestnik nie pominął mianownika i brakujących danych. W stanie nagłego zagrożenia nie wolno uzależniać pomocy od wcześniejszego uzupełnienia dzienniczka.
+
 ## 4. Źródła i wariant tekstowy
 
 1. Global Initiative for Asthma. Summary Guide for Asthma Management and Prevention. 2026. [Tab. 1, przypisy b–c, s. 8](https://ginasthma.org/wp-content/uploads/2026/07/GINA-Summary-Guide-2026-WEB-WMS.pdf#page=8). Wydawca: GINA, wersja EN; odczyt 6 XII 2026. Wariant PL: obliczenia i ich ograniczenia w §§2–3.
