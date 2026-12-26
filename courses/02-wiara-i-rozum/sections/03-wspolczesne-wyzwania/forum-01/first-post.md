@@ -17,7 +17,7 @@ Poniższe źródła mają określone role:
 | [NASA – badania COBE](https://science.nasa.gov/mission/cobe/science/) | Jakie obserwacje wykorzystano do badania wczesnego Wszechświata? |
 | [NASA – pytania do Johna Mathera](https://science.nasa.gov/mission/webb/big-bang-q-and-a/) | Co badacze mogą ustalić na podstawie promieniowania i odległych galaktyk? |
 | [NHGRI – słownik genetyczny](https://www.genome.gov/genetics-glossary) | Co oznacza ewolucja w kontekście zmian genetycznych między pokoleniami? |
-| [Sobór Watykański II, Gaudium et spes 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html.) | Na czym polega autonomia badań rzeczywistości stworzonej? |
+| [Sobór Watykański II, Gaudium et spes 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html) | Na czym polega autonomia badań rzeczywistości stworzonej? |
 | [Jan Paweł II, przesłanie do Papieskiej Akademii Nauk, 22.10.1996](https://www.vatican.va/content/john-paul-ii/fr/messages/pont_messages/1996/documents/hf_jp-ii_mes_19961022_pont-accad-scienze.html) | Jak papież odróżnia rozwój wiedzy o ewolucji od pytań filozoficznych o człowieka? |
 | [Jan Paweł II, przesłanie o kosmologii, 29.11.1996](https://www.vatican.va/content/john-paul-ii/en/messages/pont_messages/1996/documents/hf_jp-ii_mes_19961129_pont-accad-scienze.html) | Jakie znaczenie ma kompetencja naukowa i odróżnienie płaszczyzn wyjaśniania? |
 
@@ -91,5 +91,34 @@ Zapisz w notatniku trzy twierdzenia, a przy każdym wskaż kategorię: obserwacj
 **Próba korekty posta.** Wybierz A2 lub A6 i odpowiedz w 70–120 słowach. Najpierw wskaż trafny element wypowiedzi, potem doprecyzuj rozróżnienie i zaproponuj miejsce do sprawdzenia w źródle. Nie przypisuj autorowi intencji, których nie wyraził. Przykład A2: mapa i pomiar widma rzeczywiście dotyczą tego samego promieniowania, ale odpowiadają na różne pytania. Warto sprawdzić, czy opis dotyczy rozkładu względem częstotliwości, czy zmian na niebie. Dopiero wtedy oceń zakres przedstawionego wniosku.
 
 Prowadzący prosi o dołączenie do odpowiedzi jednego zdania mówiącego, które twierdzenie uczestnik zmienił po przeczytaniu źródła. Nie punktuje zmiany przekonań religijnych. Punktuje umiejętność poprawienia konkretnego błędu i uzasadnienia korekty. Wersja pisemna jest równoważna wersji wykorzystującej ilustrację. Tę rundę można wykorzystać zamiast jednego z przygotowanych fikcyjnych wpisów w przypadku braku aktywności forum; nie zwiększa ona wymagań formalnych kursu. Sprawdzenie lektur 26.12.2026.
+
+## 7. Runda dodatkowa — częstotliwość wariantu a wartość człowieka
+
+W [słowniku NHGRI, hasło Evolution](https://www.genome.gov/genetics-glossary/Evolution), EN, oraz w [haśle Genetic Drift](https://www.genome.gov/genetics-glossary/Genetic-Drift), EN, opisano zmianę organizmów w czasie oraz jeden z mechanizmów ewolucji, związany z losowymi zmianami częstości alleli w populacji. Materiały te pomagają doprecyzować pojęcia naukowe. Nie służą ocenie wartości człowieka ani wyprowadzaniu norm moralnych z częstości występowania cech. W rundzie korzystamy z modelu arytmetycznego opisującego umowne żetony z literami; nie analizujemy genomów, cech rzeczywistych grup ludzi ani danych medycznych. 
+
+Na fikcyjnej karcie zapisano, że w dwóch modelowych chwilach w zbiorze 100 żetonów liczba oznaczeń A wynosiła odpowiednio 20 i 35. Częstość oznaczenia wynosi zatem 20/100 = 20% oraz 35/100 = 35%. Różnica to 15 punktów procentowych, a względna zmiana częstości względem pierwszej chwili to (35−20)/20 = 75%. W tym zadaniu rachunek jest poprawny, ale nie opisuje rzeczywistej populacji. Nie ustala mechanizmu zmiany, nie jest dowodem selekcji i w żaden sposób nie określa godności osoby. Jeśli ktoś uzna, że „wariant częstszy jest moralnie lepszy”, należy poprosić o dodatkową przesłankę etyczną i wyjaśnić, że nie wynika ona z samego pomiaru.
+
+| Karta | Fikcyjna wypowiedź | Odpowiedź moderatora |
+|---|---|---|
+| B1 | „Częstość zwiększyła się o 15%, więc liczby są nieistotne”. | Odróżnij punkty procentowe i zmianę względną. |
+| B2 | „Zmiana częstości sama dowodzi działania jednego określonego mechanizmu”. | Potrzebne dodatkowe dane i ocena konkurencyjnych wyjaśnień. |
+| B3 | „Cechy częstsze muszą mieć wyższą wartość moralną”. | Rozdziel opis danych i sąd normatywny. |
+| B4 | „Skoro jedna interpretacja jest błędna, cała wiedza genetyczna jest błędna”. | Wskaż zakres krytyki, nie neguj wyniku przez cudzy nieuprawniony wniosek. |
+| B5 | „W modelowej tabeli nie ma innych danych, więc wszystkie mechanizmy poza jednym są wykluczone”. | Brak informacji nie dowodzi wykluczenia alternatywy. |
+| B6 | „Wykorzystam konkretny genom kolegi jako przykład”. | Nie używaj prywatnych danych; wystarczy fikcyjny zbiór żetonów. |
+
+Uczestnik wybiera dwa zdania i przygotowuje jedną rzeczową odpowiedź, zachowując zakres źródła i szacunek. Nie odgrywa poglądów rozmówcy, nie wymaga ujawnienia jego tożsamości religijnej ani pochodzenia. W każdym wypadku należy zapisać osobno poprawne obliczenie, możliwy mechanizm wymagający sprawdzenia i ewentualny sąd filozoficzny, którego uzasadnienie nie pochodzi wyłącznie z danych. Drugi czytelnik sprawdza rachunek oraz wierność parafrazie instytucjonalnego źródła.
+
+## 8. Runda dodatkowa — autonomia metody i korekta źródła
+
+W oficjalnym [Gaudium et spes 36, tekst EN](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html) wskazano różnicę między uprawnioną autonomią badań nad rzeczywistością i twierdzeniem o jej całkowitej niezależności od Boga w perspektywie teologicznej. Dla porównania dostępny jest [tekst francuski](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_fr.html). Obie wersje dotyczą tego samego dokumentu; ich zestawienie nie jest dowodem istnienia dwóch odmiennych norm. W pracy moderatora trzeba najpierw ustalić, o którym znaczeniu autonomii mówi rozmówca, dopiero potem ocenić argument. Nie wolno uznać, że autorytet teologiczny zastępuje odpowiednią metodę badań naukowych.
+
+Przedstaw krótki modelowy post, w którym autor zapisał: „Jeśli badanie stosuje metody naukowe, jego użytkownik musi przyjąć określony światopogląd”. Zadaniem drugiego uczestnika jest odróżnienie wymogów metodologicznych od osobistych przekonań. Trzeci uczestnik wskazuje sposób skorygowania wpisu tak, aby pozostawić przestrzeń na uzasadnione pytania metafizyczne. Nie ocenia się osobistych przekonań żadnego uczestnika. Jeżeli w fikcyjnym przykładzie badacz nie podał warunków pomiaru, należy doprecyzować metrykę niezależnie od tego, jaki światopogląd przypisano autorowi.
+
+### H5P — cztery pola twierdzenia
+
+[Interaktywny H5P do pilotażu](h5p/mapa_twierdzenia_nauka_wiara.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: dane i warunki, model naukowy, dodatkowa przesłanka, korekta i granica wniosku. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Ćwiczenie jest dodatkowe i nie zmienia wagi forum. Można je wykonać w wersji tekstowej na kartach A1–A6 i B1–B6.
+
+W podsumowaniu uczestnik wskazuje jeden poprawiony błąd oraz jedno pytanie otwarte. Prowadzący ocenia argumentację, nie zmianę stanowiska religijnego. W razie pomyłki link do źródła należy skorygować; nie wystarcza odwołanie do nazwy instytucji. Nowe źródła NHGRI i obie wersje *Gaudium et spes* sprawdzono 26.12.2026.
 
 *Materiał i przypadki autorskie. Źródła z §1 sprawdzone 24.12.2026; nowe odsyłacze w §6 sprawdzone 26.12.2026. Niezależna recenzja merytoryczna i import Moodle pozostają otwarte.*
