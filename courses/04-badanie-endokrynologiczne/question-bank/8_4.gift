@@ -39,3 +39,33 @@
 ~Wpisać trwałą niedoczynność na podstawie pojedynczego odczytu.#Nie rozstrzyga o trwałości ani o przyczynie zmiany.
 =Zachować daty pobrania, jednostki i zakresy dla obu raportów, a interpretację pozostawić uprawnionemu zespołowi.#Takie przekazanie zachowuje kontekst i nie zastępuje niezależnej oceny.
 }
+
+::ENDO_08_04_08::Raport potwierdza konsultację, bez decyzji. Co jest potwierdzone? {
+=Konsultacja, nie kwalifikacja.#Opis odpowiada udokumentowanym informacjom.
+~Wykonanie leczniczego podania radiofarmaceutyku.#Wniosek nie wynika z dostępnych danych.
+~Zakończenie kontroli.#Wniosek nie wynika z dostępnych danych.
+}
+
+::ENDO_08_04_09::Dwie karty dotyczą różnych metod. Co zrobić? {
+=Oznaczyć źródła i rozbieżność oraz wyjaśnić z zespołem.#Opis odpowiada udokumentowanym informacjom.
+~Uznawać metody za synonimy.#Wniosek nie wynika z dostępnych danych.
+~Przepisać instrukcję osoby z poprzedniej karty.#Wniosek nie wynika z dostępnych danych.
+}
+
+::ENDO_08_04_10::Z trzech kontaktów planowanych odbył się jeden. Co wynika z planu? {
+=Zrealizowano około 33,3% planowanych kontaktów.#Opis odpowiada udokumentowanym informacjom.
+~Osiągnięto 33,3% skuteczności leczenia.#Wniosek nie wynika z dostępnych danych.
+~Zrealizowano wszystkie kontakty.#Wniosek nie wynika z dostępnych danych.
+}
+
+::ENDO_08_04_11::Osoba zgłasza możliwą ciążę przed planowaną procedurą. Co zrobić? {
+=Powiadomić właściwy zespół przed procedurą.#Opis odpowiada udokumentowanym informacjom.
+~Samodzielnie zmienić przygotowanie.#Wniosek nie wynika z dostępnych danych.
+~Pominąć informację bez potwierdzenia.#Wniosek nie wynika z dostępnych danych.
+}
+
+::ENDO_08_04_12::Wypis wskazuje potrzebę kontroli, ale odbiorca wiadomości nie potwierdził przyjęcia. Co zapisać? {
+=Plan istnieje, przyjęcie odpowiedzialności niepotwierdzone.#Opis odpowiada udokumentowanym informacjom.
+~Opiekę przejęto.#Wniosek nie wynika z dostępnych danych.
+~Kontrola zakończona.#Wniosek nie wynika z dostępnych danych.
+}

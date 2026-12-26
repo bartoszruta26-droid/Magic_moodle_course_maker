@@ -50,7 +50,7 @@ Materiał edukacyjny ATA dla pacjentów [4] pokazuje, dlaczego konsekwencje zale
 
 ### 4.2. Samokontrola
 
-[Pięć pytań GIFT](question-bank/8_4.gift) sprawdzają rozpoznanie badania, zamiaru leczenia i granicy odpowiedzialności przy niepełnej dokumentacji, także w kontekście łagodnej nadczynności. Wariant tekstowy: wyjaśnij, dlaczego opis rozmieszczenia znacznika nie dowodzi wykonania terapii, a wzmianka „rozważyć radiojod” nie przesądza o przygotowaniu. Jeśli w dokumentacji brakuje informacji o przeznaczeniu instrukcji, wskaż, kto powinien ją wyjaśnić. Odpowiedź: mów o badaniu, zamiarze lub braku potwierdzenia zgodnie ze źródłem; instrukcję wyjaśnia właściwy ośrodek.
+[Bank pytań GIFT](question-bank/8_4.gift) sprawdza rozpoznanie badania, zamiaru leczenia i granicy odpowiedzialności przy niepełnej dokumentacji, także w kontekście łagodnej nadczynności. Wariant tekstowy: wyjaśnij, dlaczego opis rozmieszczenia znacznika nie dowodzi wykonania terapii, a wzmianka „rozważyć radiojod” nie przesądza o przygotowaniu. Jeśli w dokumentacji brakuje informacji o przeznaczeniu instrukcji, wskaż, kto powinien ją wyjaśnić. Odpowiedź: mów o badaniu, zamiarze lub braku potwierdzenia zgodnie ze źródłem; instrukcję wyjaśnia właściwy ośrodek.
 
 ### 4.3. Radiojod przy nadczynności tarczycy: jak odczytać cel spoza onkologii
 
@@ -90,7 +90,58 @@ W NG145, zalecenie 1.7.1, NICE wskazuje TSH oraz wolne hormony FT4 i FT3 jako el
 **Zadanie:** uzupełnij [kartę kontroli w CSV](materialy/8_4_karta_kontroli_po_radiojodzie.csv) albo przygotuj cztery krótkie notatki. Każda ma zawierać tylko fakt ze źródłem, brak lub ograniczenie i otwarte pytanie dla osoby uprawnionej do dalszej oceny. Za błąd uznaj wpis „wynik prawidłowy”, jeżeli oznaczenia nie widzisz, oraz wpis „kontrolę przejęto”, jeśli nie ma potwierdzenia. W ćwiczeniu nie zapisuj danych pacjentów, nie podawaj dawek ani zaleceń proceduralnych.
 
 
-**Samokontrola:** [Bank 8.4](question-bank/8_4.gift) zawiera siedem pytań. Dwa ostatnie dotyczą odczytu brakujących oznaczeń i przekazywania wyników z różnych laboratoriów.
+**Samokontrola:** [Bank 8.4](question-bank/8_4.gift) zawiera dwanaście pytań. Pytania 6–7 dotyczą odczytu brakujących oznaczeń i przekazywania wyników z różnych laboratoriów.
+
+### 4.5. Pracownia E: metoda, cel oraz bezpieczeństwo informacji
+
+W leksykonie NCI [10–11] rozróżnia się radioterapię z pól zewnętrznych, terapię z wykorzystaniem źródła wewnętrznego oraz systemowe leczenie radiofarmaceutykami. Materiał IAEA [12] dodatkowo ukazuje odrębne zadania diagnostyki i leczenia w medycynie nuklearnej. Żadna z tych ogólnych definicji nie wskazuje automatycznie metody właściwej dla konkretnej osoby. Nie należy przenosić informacji o leczeniu jednego rodzaju choroby na inne nowotwory lub nienowotworowe zaburzenia tarczycy. Stacja dotyczy wyłącznie czytania fikcyjnych dokumentów, bez urządzeń, źródeł promieniowania, preparatów i rzeczywistych zdjęć pacjentów.
+
+| Zapis w dokumencie | Co potwierdza | Czego nie potwierdza |
+| --- | --- | --- |
+| Termin konsultacji onkologicznej | Zaplanowane spotkanie, jeśli termin potwierdzono | Podjęcia decyzji terapeutycznej |
+| Opis badania z radioznacznikiem | Zdarzenie diagnostyczne, jeśli opis jest wiarygodny | Leczenia tą samą metodą |
+| Protokół konsylium dotyczący EBRT | Zakres rzeczywiście zapisanej decyzji | Rozpoczęcia lub zakończenia leczenia |
+| Potwierdzenie podania radiofarmaceutyku w celach terapeutycznych | Wykonaną czynność opisaną w dokumencie | Osiągnięcie zaplanowanego efektu |
+| Raport kontrolny | Dostępne wyniki z określonej daty | Całkowitego rozstrzygnięcia stanu choroby bez oceny zespołu |
+
+[Grafika źródłowa: Clinac, FN Motol, Praga](https://commons.wikimedia.org/wiki/File%3AClinac.jpg), autor/użytkownik Egg, 2006, Czechy, [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/). Opis tekstowy: zdjęcie szpitalnego urządzenia do radioterapii z pól zewnętrznych. Nie pokazuje faktycznego leczenia określonego pacjenta i nie służy do nauki ustawiania urządzenia lub ekspozycji. Zadanie: wskazać, dlaczego na podstawie samego zdjęcia wyposażenia nie można określić rodzaju wykonanej procedury, celu indywidualnego leczenia ani jego rezultatu. Odsyłacz do źródła, pliku nie kopiowano; licencja sprawdzona 26.12.2026.
+
+### 4.6. Pracownia F: zapis celu i zmiany w trakcie ścieżki opieki
+
+Prowadzący daje trzem uczestnikom fikcyjne dokumenty z trzema datami. W pierwszej karcie wpisano zamiar konsultacji, w drugiej decyzję zespołu o określonym celu leczenia, a w trzeciej informację o jego wykonaniu. Dokumenty nie zawierają szczegółów technicznych ani nazwisk. Uczestnicy porządkują je chronologicznie i wskazują etap, którego dotyczy każde zdanie. Nie wolno dopisywać jednej daty w miejsca, w których zapis odnosi się do różnych zdarzeń.
+
+W dodatkowej wersji ćwiczenia pomiędzy konsultacją a potwierdzeniem wykonania pojawia się nowa informacja o zmianie planu. Nie oznacza to, że każda wcześniejsza decyzja była błędna. Zadanie polega na zidentyfikowaniu aktualnej decyzji, dokumentu, który ją potwierdza, oraz pozostających niewiadomych. W rzeczywistej opiece wątpliwości o zmianę planu wyjaśnia odpowiedni zespół. Kursant nie proponuje zamiany ani odwołania procedur na podstawie brakującego dokumentu.
+
+**Ćwiczenia liczbowe:** fikcyjna dokumentacja zawiera 3 planowane kontakty, 2 potwierdzone terminy i 1 zrealizowany kontakt. Zrealizowane kontakty stanowią 1/3 (33,3%) planowanych oraz 1/2 (50%) potwierdzonych. Są to wskaźniki organizacyjne, nie miara skuteczności leczenia ani wskazanie do następnej procedury. Jeśli w innym raporcie dwa terminy nie mają potwierdzenia, nie zalicza się ich jako zrealizowanych. W dwóch raportach zapisano daty pobrania 03.03 i 12.03 w tym samym roku; różnica wynosi dziewięć dni. To wyłącznie odstęp pomiędzy fikcyjnymi zapisami, nie zalecony interwał monitorowania.
+
+### 4.7. Pracownia G: odpowiedzialny przekaz o środkach ostrożności
+
+Źródła NCI i ATA [4, 10] pomagają zrozumieć, dlaczego odrębne metody leczenia wymagają różnych informacji dla pacjenta. Nie kopiujemy list zaleceń po leczeniu dla innej osoby. W ćwiczeniu sprawdza się, czy dokument przygotowania lub wypisu pochodzi z właściwego ośrodka i dotyczy właściwego świadczenia. Jeżeli osoba opisuje możliwą rozbieżność, potrzebna jest odpowiednia konsultacja. Nie tworzymy zasad izolacji, terminów, aktywności, dawek i innych instrukcji technicznych.
+
+| Fikcyjna karta | Właściwy zakres przekazu |
+| --- | --- |
+| G1. Osoba pokazuje zalecenie dotyczące wcześniejszego innego badania | Nie uznawać go za aktualny instruktaż; wyjaśnić z właściwym ośrodkiem |
+| G2. W dwóch dokumentach widnieją różne metody | Oznaczyć źródło i rozbieżność |
+| G3. Potwierdzono konsultację, lecz nie kwalifikację | Przekazać wyłącznie faktycznie potwierdzony etap |
+| G4. Pacjentka informuje o możliwości ciąży | Niezwłocznie powiadomić odpowiedni zespół przed planowaną procedurą; bez samodzielnych instrukcji |
+| G5. Wypis odsyła do wcześniejszego planu, którego brakuje | Uzyskać wyjaśnienie; nie rekonstruować planu z internetu |
+| G6. Osoba zgłasza nagłe ciężkie pogorszenie stanu | Właściwa pilna pomoc; nie czekać na uzupełnienie dokumentów |
+
+Końcowy przekaz zawiera źródło, datę, rodzaj zdarzenia, jego potwierdzony status i otwarte pytanie dla właściwego zespołu. Związek czasowy pomiędzy zdarzeniem a dolegliwością nie dowodzi przyczyny. Uczestnik nie interpretuje objawów samodzielnie ani nie zmienia zaleceń. Przy rzeczywistym zagrożeniu życia lub zdrowia nie opóźnia się pilnej pomocy dla sporządzenia zapisu.
+
+**Źródło dla pacjentów:** [NCI, External Beam Radiation Therapy for Cancer](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy/external-beam), anglojęzyczny tekst i ilustracje; zadanie dotyczy terminologii i roli zespołu, nie odtwarzania opisanego postępowania. Publiczny odsyłacz, nie kopiowano ilustracji. Plan H5P: Single Choice Set z sześcioma fikcyjnymi kartami G. Pakiet pozostaje do przygotowania i weryfikacji; GIFT jest osobnym materiałem.
+
+### 4.8. Pracownia H: audyt karty przejęcia wyników
+
+Na stacji wykorzystuje się trzy fikcyjne raporty pobrane z różnych dni, z informacjami o oznaczeniach i czasie wydania dokumentu. Nie przedstawiamy klinicznych wartości ani progów. W pierwszej karcie raport nie zawiera wszystkich pól laboratoryjnych, w drugiej dwa wyniki mają różne jednostki, w trzeciej informacja o przekazaniu nie ma potwierdzenia odbioru. Zadanie polega na zebraniu braków, nie na interpretacji przeliczeń i przypisywaniu rozpoznania.
+
+Uczestnik sporządza notatkę z czterech rubryk: dostępna informacja, źródło i data, ograniczenie, rzeczywiście potwierdzony odbiorca. Obserwator porównuje notatkę z kartą źródłową. Jeśli uczestnik zamieni „wynik nie został przedstawiony” na „wynik prawidłowy”, powinien wrócić do tej rubryki. Jeżeli wpisze „wynik przejęty”, chociaż wiadomość jedynie wysłano, musi poprawić status. Nie uzupełnia się braków fikcyjną decyzją kliniczną.
+
+**Ocena końcowa:** po 0–2 punkty za rozpoznanie właściwego celu, poprawny status wykonania, zachowanie daty i metody, wyraźne wskazanie braków oraz odpowiedni następny krok. Maksimum 10 punktów nie kompensuje próby samodzielnego planowania ekspozycji, modyfikowania przygotowania lub ignorowania pilnego pogorszenia. W takich przypadkach powtarza się stację z inną kartą. Ocena dotyczy jakości dokumentowania w zadaniu szkolnym, nie uprawnień klinicznych.
+
+Wersja dostępna dla osób korzystających z telefonu lub czytnika: zamiast tabel można podać cztery krótkie akapity z jednoznacznymi nazwami pól. Każdy zachowuje prawo do użycia tekstowego opisu ilustracji. Żadne ćwiczenie nie wymaga odwiedzin pracowni medycyny nuklearnej, kopiowania rzeczywistej dokumentacji zdrowotnej, uzyskiwania źródeł promieniowania lub przeprowadzania pomiarów. Rzeczywiste wątpliwości dotyczące stanu zdrowia kieruje się do odpowiedniego zespołu. Lekcja nie zastępuje indywidualnego uzgodnionego planu.
+
+Przy zaliczeniu uczestnik uzasadnia również, dlaczego samo potwierdzenie wykonanej procedury nie jest dowodem oczekiwanej korzyści ani potwierdzeniem zakończenia całej ścieżki opieki.
 
 ## 5. Źródła i materiały
 
@@ -107,4 +158,9 @@ W NG145, zalecenie 1.7.1, NICE wskazuje TSH oraz wolne hormony FT4 i FT3 jako el
 8. National Institute for Health and Care Excellence. [NG145: Rationale and impact, monitoring and follow-up of hyperthyroidism](https://www.nice.org.uk/guidance/ng145/chapter/Rationale-and-impact). NICE; 2019, aktualizacja NG145 w 2023. Uzasadnienie wydawcy dotyczące różnicy między wczesnym i dłuższym monitorowaniem; odczyt 5 XII 2026.
 9. Campennì A, Avram AM, Verburg FA, Iakovou I, Hänscheid H, de Keizer B, et al. [The EANM guideline on radioiodine therapy of benign thyroid disease](https://pubmed.ncbi.nlm.nih.gov/37395802/). Eur J Nucl Med Mol Imaging. 2023;50(11):3324–3348. doi:10.1007/s00259-023-06274-5. Wytyczne specjalistyczne; odczyt 5 XII 2026, zakres: potrzeba obserwacji klinicznej i laboratoryjnej, bez odtwarzania protokołu.
 
-**Powiązane lekcje:** [5.6 Scyntygrafia i diagnostyka radioizotopowa](5_6_scyntygrafia_i_diagnostyka_radioizotopowa.md) i [8.3 Leczenie operacyjne](8_3_leczenie_operacyjne_w_endokrynologii.md). Nie dodano w tej wersji filmu ani materiału ilustrującego wykonanie procedury. Do niezależnej recenzji klinicznej i próbnego importu pytań na autoryzowanym Moodle.
+10. NCI. [Radiation Therapy for Cancer](https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy). EN, dostęp 26.12.2026, terminologia ogólna.
+11. NCI. [Definition of external beam radiation therapy](https://www.cancer.gov/publications/dictionaries/cancer-terms/def/external-beam-radiation-therapy). EN, dostęp 26.12.2026.
+12. IAEA. [Nuclear Medicine for Diagnosis and Treatment](https://www.iaea.org/sites/default/files/nuclear-medicine-for-diagnosis-and-treatment.pdf). EN, dostęp 26.12.2026; materiał kontekstowy bez instrukcji wykonania.
+13. Egg. [Clinac.jpg](https://commons.wikimedia.org/wiki/File%3AClinac.jpg). 2006, Praga, CC BY-SA 2.5; dostęp 26.12.2026.
+
+**Powiązane lekcje:** [5.6 Scyntygrafia i diagnostyka radioizotopowa](5_6_scyntygrafia_i_diagnostyka_radioizotopowa.md) i [8.3 Leczenie operacyjne](8_3_leczenie_operacyjne_w_endokrynologii.md). Dodano odsyłacz do zdjęcia wyposażenia bez instrukcji wykonania procedury. Film i H5P pozostają do wykonania. Do niezależnej recenzji klinicznej i próbnego importu pytań na autoryzowanym Moodle.
