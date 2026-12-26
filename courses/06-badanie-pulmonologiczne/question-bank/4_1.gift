@@ -57,3 +57,27 @@
 ~Czy w nowszym raporcie liczba zmierzona na pewno jest mniejsza.#W przesłance obie wartości zmierzone są identyczne.
 ~Czy na podstawie samego procentu można nazwać chorobę.#Procent nie wystarcza do rozpoznania ani wyjaśnienia różnicy.
 }
+
+::PUL_04_01_11::FEV₁ 2,10 l jest identyczne przy należnych 2,80 i 2,50 l. Co się zmieniło? {
+=Odniesienie i procent należnej, nie sama zmierzona wartość.#75% i 84% różnią się o 9 punktów procentowych.
+~Objętość zmierzona wzrosła o 9 litrów.#Nie wynika to z danych.
+~Wynik z można obliczyć bez modelu.#Nie podano rozkładu odniesienia.
+}
+
+::PUL_04_01_12::FEV₁ 1800 ml, FVC 3,00 l. Ile wynosi iloraz? {
+~600.#Nie uzgodniono jednostek.
+=0,60.#1800 ml to 1,80 l; dzielimy przez 3,00 l.
+~60% należnej FEV₁.#To nie procent należnej FEV₁.
+}
+
+::PUL_04_01_13::FEV₁/FVC i TLC poniżej granic odniesienia, jakość odpowiednia. Co opisujemy? {
+~Dwie pewne jednostki chorobowe.#Wzorzec nie rozstrzyga etiologii.
+~Prawidłową spirometrię.#Wskaźnik jest poniżej granicy.
+=Wzorzec mieszany, z ograniczeniem wnioskowania o przyczynie.#Łączymy informację o przepływie i TLC.
+}
+
+::PUL_04_01_14::Po zmianie równania odniesienia procent należnej uległ zmianie. Co należy zachować? {
+=Pomiar surowy, datę, wersje odniesienia i dane wejściowe.#Umożliwi to rzetelne porównanie.
+~Wyłącznie najnowszy procent.#Utrudnia analizę zmian.
+~Równanie dające najkorzystniejszą kategorię.#Taki wybór jest nierzetelny.
+}
