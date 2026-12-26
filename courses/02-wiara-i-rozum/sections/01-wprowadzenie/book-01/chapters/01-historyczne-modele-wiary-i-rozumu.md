@@ -21,7 +21,7 @@ Cztery modele wprowadzone na poprzedniej stronie są typologią dydaktyczną. Ni
 
 ## 3. Stacja A. Augustyn: krytyczne korzystanie z wiedzy
 
-W drugiej księdze De doctrina christiana Augustyn rozpatruje pomoc różnych par dyscyplin w rozumieniu Pisma. W rozdziale 40 używa obrazu wychodzących z Egiptu Izraelitów, aby uzasadnić właściwe wykorzystanie wartościowej wiedzy pozyskanej poza wspólnotą chrześcijańską [1]. Jest to argument teologiczno-retoryczny, nie nowoczesna teoria nauki. Nie wyprowadza się z niego tezy, że każda wiedza pozachrześcijańska jest prawdziwa lub że jej autorzy pozbawieni są praw do własnej pracy.
+W drugiej księdze De doctrina christiana Augustyn rozpatruje pomoc różnych dyscyplin w rozumieniu Pisma. W rozdziale 40 używa obrazu wychodzących z Egiptu Izraelitów, aby uzasadnić właściwe wykorzystanie wartościowej wiedzy pozyskanej poza wspólnotą chrześcijańską [1]. Jest to argument teologiczno-retoryczny, nie nowoczesna teoria nauki. Nie wyprowadza się z niego tezy, że każda wiedza pozachrześcijańska jest prawdziwa lub że jej autorzy pozbawieni są praw do własnej pracy.
 
 **Kroki analizy:**
 1. Wskaż przedmiot dyskusji w danym rozdziale i odróżnij go od całości dzieła.
@@ -150,9 +150,112 @@ W fikcyjnej karcie epoki wpisano cztery daty: 400, 1260, 1998 i 2006. Pierwsze d
 1. **Komentarz umieszczono w przypisie do dzieła jako rzekomy cytat autora.** Rozdziel dosłowną wypowiedź od streszczenia i podaj rzeczywiste źródło.
 2. **Ilustrację rękopisu innego dzieła opisano jako stronę z omawianego rozdziału.** Sprawdź sygnaturę i popraw podpis. Obraz może pozostać ilustracją historii piśmiennictwa.
 3. **Fragment późniejszego dokumentu nazwano jedynym możliwym przekładem tekstu łacińskiego.** Oznacz rodzaj źródła i nie utożsamiaj interpretacji z tłumaczeniem.
-4. **Cytat z wykładu przypisano osobie cytującej, choć przedstawiała on cudzą wypowiedź.** Sprawdź funkcję cytatu i kontekst; nie podważaj godności odbiorców, którzy mogli inaczej zrozumieć wypowiedź.
+4. **Cytat z wykładu przypisano osobie cytującej, choć przedstawiała cudzą wypowiedź.** Sprawdź funkcję cytatu i kontekst; nie podważaj godności odbiorców, którzy mogli inaczej zrozumieć wypowiedź.
 
 Uczestnik przygotowuje jedną kartę korekty. Zawiera ona pierwotne twierdzenie, skorygowany zapis, źródło i uzasadnienie. Oceniający sprawdza poprawność tekstu, nie zgodność światopoglądową. Uczciwa korekta może stanowić ważny efekt pracy, nawet jeśli nie potwierdza wszystkich pierwotnych założeń.
+
+## 11. Stacja E. Renesans: obraz filozofii jako interpretacja kulturowa
+
+Wyobraź sobie, że grupa przygotowuje wystawę poświęconą historii związku wiary i rozumu. Jedną z plansz ma być reprodukcja *Szkoły ateńskiej* Rafaela. Przed wstawieniem podpisu należy określić, co obraz pozwala zobaczyć, a co zależy od wiedzy historycznej. Jest to dzieło renesansowe, a nie dokument fotograficzny starożytnej szkoły filozoficznej. Przedstawione w nim osoby nie musiały spotkać się w tym samym czasie; kompozycja nadaje im wspólną przestrzeń w ramach koncepcji artystycznej.
+
+[Grafika źródłowa: Rafael, Szkoła ateńska](https://commons.wikimedia.org/wiki/File%3AEscola_de_Atenas.jpg), 1509–1511, fresk. Reprodukcja na Wikimedia Commons oznaczona jako domena publiczna. **Opis alternatywny:** w rozległej architekturze z łukami i schodami przedstawiono grupy filozofów, wśród nich dwie centralne postaci, a po bokach postaci podejmujące rozmowy lub zajmujące się księgami i przedmiotami. Nie skopiowano pliku. Zob. [opis dzieła Muzeów Watykańskich](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html) i [szerszy program Sali Sygnatury](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html).
+
+### Organizacja pracowni
+
+Czas: 35 minut. Uczestnicy przygotowują trzy podpisy do tej samej ilustracji. Pierwszy ma charakter inwentaryzacyjny: opisuje autora, dzieło, epokę oraz rodzaj medium. Drugi zawiera interpretację programu pomieszczenia na podstawie opisu muzealnego. Trzeci proponuje współczesne zastosowanie podczas seminarium. Nie wolno połączyć tych trzech poziomów w jeden cytat rzekomo pochodzący od Rafaela. Jeżeli nie udało się potwierdzić identyfikacji konkretnej postaci, należy użyć opisu neutralnego. Oceniający sprawdza poprawność atrybucji.
+
+| Podpis | Wymagana informacja | Czego unikać |
+| --- | --- | --- |
+| Inwentaryzacyjny | Nazwa dzieła, artysta, czas powstania i forma | Przedstawiania fresku jako starożytnego dokumentu |
+| Historyczny | Kontekst przedstawienia filozofii w renesansowym programie artystycznym | Twierdzenia o prywatnych przekonaniach wszystkich przedstawionych postaci |
+| Dydaktyczny | Uzasadniona propozycja współczesnej dyskusji | Przypisania artyście dzisiejszych kategorii programowych |
+
+Muzea Watykańskie opisują w Sali Sygnatury zestawienie tematyki filozoficznej z teologiczną, moralną i artystyczną [7–8]. Prowadzący prosi ucznia, aby wyjaśnił, dlaczego samo usytuowanie dwóch obrazów w jednym pomieszczeniu nie jest jeszcze dowodem rozwiązania wszystkich sporów między filozofią i teologią. Warto rozpoznać wspólny kontekst zlecenia artystycznego, ale wniosek o zgodności konkretnych tez wymaga argumentów. To podstawowa różnica pomiędzy odczytaniem symbolu kultury a oceną twierdzenia filozoficznego.
+
+## 12. Stacja F. Gaudium et spes: autonomia metody i odpowiedzialność
+
+W konstytucji duszpasterskiej *Gaudium et spes*, nr 36 [9], Sobór Watykański II rozróżnia właściwą autonomię spraw doczesnych od interpretacji, która w perspektywie chrześcijańskiej wyklucza odniesienie świata do Stwórcy. Nie należy utożsamiać autonomii nauki z nieomylnością wyników konkretnego badania. Nie należy też przedstawiać moralnej lub teologicznej oceny jako zamiennika pomiaru. Praktyczne znaczenie tej różnicy ujawnia się w sytuacjach, gdy osoby odmiennie uzasadniają swoje przekonania, ale muszą wspólnie ustalić fakty.
+
+**Przykład fikcyjny:** pracownia szkolna przygotowała pomiary zużycia energii. Uczestnikiem projektu jest osoba wierząca, która uzasadnia troskę o stworzenie religijnie, i osoba niewierząca, która wskazuje odpowiedzialność społeczną. Obie powinny zastosować te same zasady odczytu jednostek i metodę obliczenia zużycia. Różne uzasadnienia mogą być przedmiotem dyskusji o celach i motywacjach, ale nie powinny zmieniać liczb. Jeśli w tabeli wystąpi błąd, należy go poprawić, nie oceniając stanu sumienia autora pomiaru.
+
+### Ćwiczenie z czterech perspektyw
+
+Uczestnicy otrzymują kartę z fikcyjną decyzją szkoły o zmianie oświetlenia. Każda grupa odpowiada na inny rodzaj pytania:
+1. Co zostało zmierzone i z jakim ograniczeniem?
+2. Jak uzasadniono wnioskowanie ze zgromadzonych danych?
+3. Kogo dotyczy decyzja i które wartości powinny zostać uwzględnione?
+4. Jak w danej tradycji religijnej można uzasadnić określoną odpowiedzialność, nie przedstawiając jej jako wyniku pomiaru?
+
+W pierwszym kroku grupa sporządza krótką notatkę na podstawie fikcyjnych danych: zużycie 120 jednostek energii przed zmianą i 90 po niej. Różnica wynosi 30 jednostek, a względna redukcja to 25% przy wartości początkowej 120. W drugim kroku uczestnik wskazuje brak informacji o porównywalności warunków. W trzecim proponuje sposób zebrania opinii osób korzystających z pomieszczenia. W czwartym przedstawia jedno uzasadnienie etyczne, zaznaczając jego charakter. Obliczenie takiej samej różnicy nie rozstrzyga jeszcze o jakości oświetlenia, a uzasadnienie etyczne nie daje pewności dotyczącej zużycia energii w innych warunkach.
+
+**Błąd do wykrycia:** fikcyjny autor raportu dopisał, że obliczona redukcja jest sama w sobie dowodem na prawdziwość światopoglądu, którym motywowano zmianę. Uczestnik powinien zachować poprawny wynik obliczenia i usunąć nieuzasadnione rozszerzenie wniosku. Z kolei stwierdzenie, że wynik pomiaru nie rozstrzyga pytania metafizycznego, nie jest dowodem bezwartościowości pytań metafizycznych.
+
+## 13. Stacja G. Przypadek Galileusza: źródło oceny historycznej
+
+W wystąpieniu z 31 października 1992 r. skierowanym do uczestników sesji plenarnej Papieskiej Akademii Nauk Jan Paweł II podejmuje temat sprawy Galileusza i relacji między interpretowaniem Pisma a wiedzą o przyrodzie [10]. Dokument jest świadectwem wypowiedzi papieskiej z końca XX wieku. Nie jest aktem procesu z XVII wieku ani pełnym sprawozdaniem ze wszystkich działań historycznych uczestników sporu. Uczymy się wykorzystywać źródło zgodnie z jego rzeczywistym pochodzeniem.
+
+Otwórz wersję [francuską](https://www.vatican.va/content/john-paul-ii/fr/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html) lub [włoską](https://www.vatican.va/content/john-paul-ii/it/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html). Jeżeli nie znasz tych języków, korzystaj z opisanej poniżej struktury ćwiczenia i zaznacz ograniczenie lektury. Nie dopisuj cytatów w języku polskim bez wskazanego przekładu.
+
+Prowadzący przygotowuje trzy rodzaje kart. Karta H opisuje pytanie o chronologię historyczną. Karta W dotyczy tego, jak autor dokumentu z 1992 r. oceniał interpretację i konflikt pomiędzy rodzajami poznania. Karta N dotyczy wniosku dla współczesnej debaty. Każde pytanie wymaga odmiennego rodzaju materiału, chociaż wszystkie należą do jednego tematu.
+
+| Karta | Pytanie | Kompetencja ćwiczona |
+| --- | --- | --- |
+| H | Kiedy ogłoszono określoną decyzję i kto był jej autorem? | Poszukiwanie odpowiedniego dokumentu historycznego |
+| W | Co mówi papieskie wystąpienie z 1992 r.? | Wierne przypisanie późniejszej oceny |
+| N | Jak dziś porządkować różnice między metodami poznania? | Własny argument ze wskazaniem przesłanek i zakresu |
+
+Wzorcowa odpowiedź do karty W wskazuje datę i rodzaj dokumentu, a następnie omawia zawartą w nim refleksję bez zamiany jej na twierdzenie o nieznanych działaniach konkretnych osób. Wzorcowa odpowiedź do karty N formułuje regułę, zgodnie z którą należy dokładnie sprawdzić, jakie pytanie rozstrzyga dana dyscyplina. Nie wynika z niej, że pomiędzy wypowiedziami dyscyplin nigdy nie powstanie spór. Może być konieczne doprecyzowanie znaczenia terminów i sprawdzenie argumentów po obu stronach.
+
+W drugim etapie uczestnicy porównują dwie fikcyjne wiadomości: pierwsza opisuje wydarzenie jako niezmienny model konfliktu wszystkich uczonych ze wszystkimi osobami wierzącymi, druga neguje możliwość wystąpienia rzeczywistego sporu. Zadanie nie polega na wyborze uproszczenia. Trzeba wskazać, jakie źródła i argumenty potrzebne byłyby do oceny każdego stwierdzenia, oraz usunąć generalizację wykraczającą poza materiał. Rozmowa odbywa się bez przypisywania uczestnikom winy z powodu wyznawanych poglądów.
+
+## 14. Stacja H. Własny sąd, kontrargument i korekta
+
+Ostatnia pracownia służy powiązaniu wcześniejszych materiałów. Uczestnicy w trójkach dostają fikcyjną tezę: „Każda wiedza użyteczna dla osoby wierzącej powinna mieć tę samą podstawę uzasadnienia”. Pierwszy uczestnik rekonstruuje najsilniejszy argument na rzecz tego zdania, nie deklarując, że go podziela. Drugi identyfikuje zakres pojęcia wiedzy i proponuje kontrprzykład. Trzeci ocenia, czy odpowiedź rzeczywiście odnosi się do postawionego argumentu. Zamiana ról pozwala sprawdzić, czy osoby potrafią uczciwie omówić pogląd odmienny od własnego.
+
+Wybierając źródło do pracy, uczestnik może zajrzeć do *Fides et ratio* nr 75–77 [3], gdzie dokument rozważa różne relacje filozofii z wiarą i teologią. Starsza lektura Augustyna służy natomiast analizie korzystania z wartościowej wiedzy w określonym kontekście. Nie należy traktować żadnego z tych odsyłaczy jako dowodu prawdziwości dowolnego wniosku, którego autor notatki nie uzasadnił. Na kartce należy zaznaczyć, która przesłanka jest rekonstruowana ze źródła, która pochodzi od uczestnika, a która pozostaje przedmiotem dyskusji.
+
+**Materiał uzupełniający:** [Vatican News, 25 lat Fides et Ratio. Bp Staglianò: Wiara pomaga rozumowi być sobą](https://www.vaticannews.va/pl/papiez/news/2023-09/25-lat-fides-et-ratio-bp-stagliano-wiara-pomaga-rozumowi-byc-s.html), polski artykuł dotyczący rozmowy z Radiem Watykańskim, 2023. Zidentyfikuj, które zdania są omówieniem encykliki, a które komentarzem rozmówcy. Artykuł nie zastępuje źródłowego dokumentu papieskiego. Publiczny odsyłacz; nie potwierdzono licencji pozwalającej na kopiowanie tekstu lub nagrania.
+
+### Sześć kart argumentacyjnych
+
+| Fikcyjna wypowiedź | Oczekiwana czynność |
+| --- | --- |
+| „Wszystkie późniejsze dokumenty są przekładami św. Tomasza” | Odróżnić teksty pierwotne od ich recepcji |
+| „Wynik pomiaru zależy od deklaracji religijnej autora” | Sprawdzić metodę oraz przesłanki związane z konkretnym pomiarem |
+| „Jeśli nie zgadzam się z przesłanką, argument nie ma struktury” | Oddzielić ocenę poprawności wnioskowania od oceny przesłanek |
+| „Fresk odtwarza jedno spotkanie antycznych filozofów” | Rozpoznać rodzaj dzieła, epokę i jego funkcję |
+| „Wypowiedź z 1992 r. jest bezpośrednim dokumentem XVII-wiecznego procesu” | Ustalić datę i typ źródła, a potem dobrać właściwy dokument |
+| „Sprzeczność terminów jest zawsze sprzecznością twierdzeń” | Sprawdzić znaczenie terminów i zakres obu sądów |
+
+Zadanie końcowe: napisz trzyakapitową notatkę. W akapicie pierwszym przedstaw zagadnienie z dokładnym wskazaniem źródła. W drugim odtwórz przesłanki, korzystając z jawnych i sprawdzalnych oznaczeń. W trzecim zaproponuj kontrargument i określ, jakie zmiany w swojej interpretacji rozważasz. Jeżeli nie zmieniasz wniosku, uzasadnij dlaczego; korekta nie jest wymogiem mechanicznym. Nauczyciel ocenia rzetelność rozumowania, a nie deklarowaną religijność.
+
+## 15. Sesja redakcyjna: jak sporządzić materiał do wspólnej dyskusji
+
+Zadanie trwa 45 minut i stanowi praktyczne podsumowanie książki. Każdy uczestnik otrzymuje fikcyjny plakat informujący o spotkaniu naukowo-filozoficznym. Plakat zawiera źle podpisany obraz, niewskazaną parafrazę, nieaktualny link do dokumentu oraz zdanie interpretujące wyniki pomiaru jako dowód tezy filozoficznej. Uczestnicy nie publikują materiału. Przygotowują nową wersję w prostym Markdown i porównują ją z kartą źródłową.
+
+W pierwszych dziesięciu minutach zaznaczają rodzaje problemów. Nie wolno usuwać poprawnych elementów tylko dlatego, że inne części plakatu zawierają błąd. W drugim etapie każdy ustala źródło odnoszące się bezpośrednio do wybranej treści. Jeżeli nie ma dostępu do wydania, zamiast wymyślania numeracji zapisuje ograniczenie. W trzecim etapie tworzy podpis do obrazu z autorem, tytułem, oznaczeniem licencji i opisem alternatywnym. Nie zamieszcza skanu chronionego opracowania; odsyłacz do dostępnej publikacji nie jest automatycznie zgodą na rozpowszechnianie całości. W czwartym etapie partner odczytuje poprawioną wersję i wskazuje pierwsze zdanie, które nadal wymaga doprecyzowania.
+
+### Rubryka korekty
+
+| Kryterium | 0 pkt | 1 pkt | 2 pkt |
+| --- | --- | --- | --- |
+| Źródło | Brak lub inne dzieło | Właściwe dzieło bez miejsca | Właściwe dzieło i odpowiednie miejsce |
+| Atrybucja | Cudza opinia przypisana autorowi | Niepełne oznaczenie | Rozróżniono autora, cytat i komentarz |
+| Argument | Brak uzasadnienia | Jedna przesłanka jawna | Przesłanki i ograniczenia wskazane |
+| Ilustracja | Obraz bez pochodzenia | Autor bez pełnej informacji | Źródło, licencja, tekst alternatywny |
+| Język debaty | Ocena osoby zamiast sądu | Poprawny, lecz nieprecyzyjny | Uczciwa rekonstrukcja i rzeczowy kontrargument |
+
+Maksimum wynosi 10 punktów, ale warunkiem ukończenia jest również usunięcie fałszywego przypisania słów i poprawne oznaczenie użytego obrazu. Jeżeli brak odpowiednich danych o licencji, uczestnik korzysta z publicznego odsyłacza albo własnego diagramu; nie nazywa utworu otwartym bez sprawdzenia. Ocena stanowiska światopoglądowego nie wchodzi do punktacji.
+
+### Porównanie dwóch wersji pracy
+
+Po poprawieniu plakatu przygotuj mały rejestr zmian zawierający: pierwotne twierdzenie, zidentyfikowaną trudność, działanie korekcyjne oraz odsyłacz do źródła. Nie wystarczy nazwać wersji lepszą; trzeba pokazać, na czym polega poprawa. Przykład: poprzedni podpis przedstawiał obraz jako starożytny zapis spotkania, poprawiony nazywa dzieło renesansowym freskiem. Zmiana ma znaczenie, ponieważ zapobiega błędnemu traktowaniu źródła ikonograficznego jako bezpośredniej relacji historycznej.
+
+W drugiej kolejności przeanalizuj własną argumentację. Oznacz miejsca, w których zmieniłeś sformułowanie bez zmiany wniosku, oraz miejsca, gdzie nowe źródło skłoniło do rzeczywistej korekty tezy. Obie sytuacje należy odróżnić. Jeżeli dyskusja zakończyła się nadal różnymi stanowiskami, zapisz, na czym polega różnica i jak można dalej ją badać. Nie formułuj deklaracji jednomyślności tylko dlatego, że zadanie miało integrować rozmówców. Uczciwa różnica zdań, bez przeinaczenia argumentów i z zachowaniem szacunku, może być wartościowym wynikiem seminarium.
+
+**Projekt H5P:** sześć kart argumentacyjnych z poprzedniej sekcji można przygotować jako Dialog Cards lub Single Choice Set z objaśnieniami. Zachowano pełną wersję tekstową. Rzeczywisty pakiet H5P wymaga utworzenia i weryfikacji; nie należy wykorzystywać projektu jako pliku importowego.
+
+**Dostępność pracy:** wszystkie zadania wykonuje się także bez grafiki i odtwarzacza. Uczestnik może zamiast prezentacji ustnej złożyć pisemną rekonstrukcję argumentu, ocenianą według tych samych kryteriów.
 
 ## Bibliografia
 
@@ -163,5 +266,11 @@ Uczestnik przygotowuje jedną kartę korekty. Zawiera ona pierwotne twierdzenie,
 5. Benedykt XVI. General Audience. 20 IX 2006 [Internet; dostęp 2026-12-23]. https://www.vatican.va/content/benedict-xvi/en/audiences/2006/documents/hf_ben-xvi_aud_20060920.html
 
 6. Burgerbibliothek Bern. [Augustinus Opera, Cod. 162, f. 59v, domena publiczna](https://commons.wikimedia.org/wiki/File:Bern,_Burgerbibliothek,_Cod._162,_f._59v_%E2%80%93_Augustinus_Opera.JPG). Dostęp 26.12.2026.
+
+7. Rafael. [Szkoła ateńska, domena publiczna](https://commons.wikimedia.org/wiki/File%3AEscola_de_Atenas.jpg). Wikimedia Commons; dostęp 26.12.2026.
+8. Musei Vaticani. [Room of the Segnatura](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/stanza-della-segnatura.html) oraz [School of Athens](https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html). EN, dostęp 26.12.2026.
+9. Sobór Watykański II. [Gaudium et spes, nr 36](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_cons_19651207_gaudium-et-spes_en.html). 1965. EN, dostęp 26.12.2026.
+10. Jan Paweł II. Przemówienie do Papieskiej Akademii Nauk, 31.10.1992. [FR](https://www.vatican.va/content/john-paul-ii/fr/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html), [IT](https://www.vatican.va/content/john-paul-ii/it/speeches/1992/october/documents/hf_jp-ii_spe_19921031_accademia-scienze.html), dostęp 26.12.2026.
+11. Vatican News. [25 lat Fides et Ratio](https://www.vaticannews.va/pl/papiez/news/2023-09/25-lat-fides-et-ratio-bp-stagliano-wiara-pomaga-rozumowi-byc-s.html). PL, 2023, dostęp 26.12.2026.
 
 **Status:** rozbudowany rozdział planowanej książki, treść ćwiczeń i źródła; bez twierdzenia o imporcie Moodle, renderowaniu diagramu czy ukończeniu całej książki. Recenzja merytoryczna oraz powiązanie z manifestami kursu pozostają do wykonania.
