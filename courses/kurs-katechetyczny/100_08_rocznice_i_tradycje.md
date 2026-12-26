@@ -103,6 +103,58 @@ W trzeciej rundzie osoba podejmuje decyzję, że nie będzie uczestniczyć w spo
 
 Przygotuj fikcyjny plan jednego wydarzenia i pokaż, jak zmieniłbyś go po pojawieniu się przeszkody. Dołącz uzasadnienie na podstawie właściwego źródła, kosztorys i zasady prywatności. Rubryka obejmuje 0–4 punkty za poprawne rozróżnienie źródła i zwyczaju, realność planu, dobrowolność, bezpieczeństwo i odtwarzalność rachunku. Nie ocenia się osobistej religijności ani historii życia rodzinnego uczestnika. H5P będzie odpowiedni jako zestaw przypadków i wyboru reakcji; nie utworzono jeszcze pakietu.
 
+
+## 9. Pracownia F. Żywa tradycja: zrozumienie, dokument i sposób przekazywania
+
+Konwencja UNESCO z 2003 r. dotycząca ochrony niematerialnego dziedzictwa kulturowego opisuje w art. 2 dziedzictwo poprzez praktyki, wiedzę i umiejętności rozpoznawane przez społeczności oraz wciąż przez nie odtwarzane. Istotna jest zgodność z prawami człowieka i wzajemnym szacunkiem. Nie wynika z niej zobowiązanie wszystkich rodzin do przyjęcia tego samego zwyczaju. W katechezie można wykorzystać to rozróżnienie między zachowaniem wiedzy o tradycji a przymuszeniem konkretnej osoby do uczestnictwa. Dokument międzynarodowy nie ustanawia przy tym norm sprawowania liturgii katolickiej.
+
+**Źródło multimedialne:** [UNESCO, tradycja szopki krakowskiej](https://ich.unesco.org/en/video/45924) (strona angielska; film Muzeum Historycznego Miasta Krakowa, 2017; publicznie dostępny odsyłacz, prawa do nagrania zastrzeżone, nie potwierdzono licencji pozwalającej na ponowne zamieszczenie). Uczestnik może obejrzeć materiał u wydawcy lub skorzystać z równoważnego [opisu tradycji](https://ich.unesco.org/en/RL/nativity-scene-szopka-tradition-in-krakow-01362). Nie wymagamy słuchania nagrania i nie kopiujemy jego muzyki ani obrazu. Karta UNESCO wskazuje związek tej tradycji z okresem bożonarodzeniowym, Krakowem i przekazywaniem umiejętności między pokoleniami.
+
+Zadaniem pracowni jest stworzenie opisu jednej fikcyjnej lokalnej tradycji, do której uczestnicy mogą dopasować jej udokumentowany odpowiednik. Karta opisu ma cztery części: co ludzie wykonują, co jest znaczeniem zwyczaju, jaki jest sposób uczenia się tej czynności i co można zmienić, by nie wykluczać osób napotykających bariery. Nie wymyślamy daty powstania ani autora miejscowego zwyczaju, jeżeli nie mamy źródła. Nie przypisujemy też każdemu uczestnikowi tradycji tej samej motywacji religijnej.
+
+| Pole pracy | Przykład w ćwiczeniu |
+|---|---|
+| Pochodzenie informacji | Oficjalny opis UNESCO, z podaniem autora instytucjonalnego i adresu |
+| Zakres wyjaśnienia | Umiejętności tworzenia szopki i przekaz między pokoleniami |
+| Granica wniosku | Opis nie potwierdza, że wszystkie polskie rodziny praktykują ten zwyczaj |
+| Możliwość dostosowania | Krótka karta tekstowa lub oglądanie ilustracji w dostępnej formie |
+| Ochrona osób | Nie wykorzystujemy nagrań lub zdjęć uczestników bez ustalenia podstawy |
+
+Zespoły mają przygotować wariant stacji wystawowej bez użycia nagrania: krótką informację, dwie autorskie ilustracje zastępujące zdjęcia ludzi i pytanie o różnicę między pamięcią a uczeniem się umiejętności. Nie ocenia się zdolności nabytej przez osobę na podstawie samej narodowości lub wyznania. W drugiej rundzie dodajemy fikcyjną sytuację migracji: osoba mieszkająca za granicą nie może uczestniczyć w dawnym miejscu, lecz chce poznać historię zwyczaju. Grupa porównuje dostępność tekstu, rozmowy i warsztatu. Wniosek nie musi polegać na odtworzeniu całego wydarzenia. Może być nim przekazanie rzetelnej wiadomości i dobrowolne zachowanie wybranego elementu.
+
+## 10. Pracownia G. Kronika prywatna, rodzinna i publiczna
+
+Zdjęcie, życzenia, list uczestników i opowieść o przeżyciach nie powinny automatycznie trafiać do tej samej grupy odbiorców. Materiał prywatny może mieć znaczenie dla jednej osoby, ale nie być potrzebny innym. W fikcyjnym zadaniu uczestnik przygotowuje trzy wersje kroniki: osobistą notatkę, materiał do dobrowolnego pokazania bliskim oraz publiczną informację o wydarzeniu. Nie wysyła żadnego z dokumentów. W wersji publicznej używa wyłącznie wymyślonych danych albo sprawdzonej grafiki źródłowej, której warunki wykorzystania są znane.
+
+**Druga grafika źródłowa:** [Studio portrait of a Brisbane family, 1890s](https://commons.wikimedia.org/wiki/File:StateLibQld_1_74319_Studio_portrait_of_a_Brisbane_family,_1890s.jpg), źródło State Library of Queensland, autor niepodany w karcie, domena publiczna według karty Wikimedia Commons; zweryfikowano 26.12.2026. **Opis alternatywny:** fotografia studyjna przedstawia pięć osób pozujących do portretu rodzinnego. Celem jest porównanie konwencji portretu historycznego z Chardinem, nie odgadywanie relacji, przekonań i przeżyć osób na obrazie.
+
+Uczestnicy identyfikują trzy odmienne kategorie informacji: to, co potwierdza opis archiwalny; elementy widoczne na obrazie; możliwe interpretacje. Jeżeli chcemy porównać dwie epoki lub kraje, trzeba podać zakres porównania. Pojedynczy portret nie jest reprezentatywnym badaniem wszystkich rodzin danego kraju. W pracy określ, które zdanie jest opisem źródła, a które autorską refleksją nad zwyczajem. 
+
+Przy ocenie fikcyjnej publicznej informacji warto korzystać z [materiału UODO o ryzykach związanych z publikowaniem zdjęć dzieci](https://nowybiuletyn.uodo.gov.pl/publikowanie-zdjec-dzieci-w-internecie-rodzi-wiele-ryzyk-zarowno-dla-dziecka-jak-i-publikujacego/?pdf=618#page=3) (PL). Wskazuje on potrzebę rozważenia, czy wykorzystanie rozpoznawalnego wizerunku jest w ogóle konieczne. Nie rozstrzygamy indywidualnych przypadków prawnych bez właściwego kontekstu. W kursie można zamiast rzeczywistych zdjęć zamieścić neutralną ilustrację własnego autorstwa. Dla fikcyjnego wydarzenia usuń z publicznej wersji niepotrzebne informacje o adresie, planie dnia i wieku dzieci. Sprawdź również, czy nazwa pliku nie zawiera prywatnych danych.
+
+## 11. Pracownia H. Od planu do sprawdzenia wykonania
+
+Fikcyjna rodzina przygotowała sześć zadań organizacyjnych: uzgodnienie miejsca, dostępności, kosztów, krótkiego programu, sposobu transportu i zasad wykorzystania zdjęć. W dniu kontroli cztery zadania wykonano, jedno rozpoczęto, a jedno wymaga decyzji. Udział wykonanych zadań wynosi 4/6, około 66,7%. Nie jest to miara więzi rodzinnej ani poprawności moralnej postępowania. Jeśli brakujące zadanie dotyczy bezpieczeństwa, nie wolno uznać, że wysoki stopień organizacyjnego wykonania wystarcza do realizacji pierwotnego planu.
+
+Karta kontroli zawiera dwa osobne pola: „Czy cel rocznicy nadal może zostać osiągnięty?” oraz „Czy planowane działanie pozostaje bezpieczne i dobrowolne?”. W fikcyjnym przykładzie udało się uzgodnić większość spraw, ale osoba nie wyraziła zgody na wykorzystanie jej zdjęcia. Nie należy traktować tego jako brakującego procentu, który trzeba uzyskać przez nacisk. Można zmienić formę pamiątki, wykorzystać neutralny rysunek lub całkowicie zrezygnować z publikacji.
+
+W kolejnych dwóch kartach uczestnicy rozwiązują odmienne problemy. W pierwszej plan nie obejmuje potrzeby odpoczynku osoby starszej, ale zorganizowano kosztowną uroczystość. W drugiej organizator nie ma środków na spotkanie, lecz każdy zainteresowany może otrzymać krótkie życzenia. Uczestnicy mają zaproponować rozwiązania bez oceniania wartości osób na podstawie kosztów albo zdolności udziału. Nie nakazują też ujawniania przyczyn odmowy.
+
+### Weryfikacja końcowa planu
+
+Przed zaliczeniem zespół przedstawia jedną wersję planu podstawowego i jeden wariant uproszczony. Wskazuje informację pochodzącą ze źródła religijnego, informację historyczną i własny pomysł organizacyjny. Każdy punkt zawiera osobę odpowiedzialną w fikcyjnym scenariuszu, warunek realizacji i sposób sprawdzenia, czy uzgodniony cel został zachowany. Brak planu zastępczego w sytuacji, gdy udział osoby jest zagrożony, stanowi podstawę do poprawienia karty. Nie wymagamy, aby każdy plan obejmował praktykę religijną lub osobistą deklarację. Spójność decyzji oceniamy na podstawie rzetelności, szacunku, dostępności i bezpieczeństwa.
+
+
+### Miniwarsztat: zaproszenie bez presji
+
+Wypełnij fikcyjną kartę trzech sposobów zaproszenia. Pierwsza wersja dotyczy spotkania w określonym terminie, druga pozwala wybrać krótszy kontakt, trzecia służy wyłącznie przekazaniu informacji bez oczekiwania odpowiedzi. Porównaj, czy każda forma daje adresatowi możliwość odmowy bez tłumaczenia się. Usuń z tekstu zdania sugerujące, że niewzięcie udziału zawsze jest dowodem braku miłości, wiary lub szacunku. Zastąp je jasnym wskazaniem, że przykład jest tylko propozycją i że można odpowiedzieć wtedy, gdy jest to wygodne. Nie wysyłaj zaproszeń do prawdziwych osób w ramach ćwiczenia.
+
+W kolejnym zadaniu przypisz do zaproszenia tylko te informacje, które są potrzebne danej grupie. Adres miejsca może być konieczny dla zaproszonego uczestnika, ale nie musi być ujawniany publicznie. Informacja o charakterze spotkania pomaga świadomie zdecydować o udziale. Rozpowszechnianie przyczyn, dla których ktoś nie chce przyjść, nie jest konieczne do przekazania planu. Przygotuj krótką wersję dla fikcyjnej osoby, która potrzebuje tekstu napisanego prostym językiem. Wybierz zwykłe słowa, wyraźnie wydziel datę i sposób odpowiedzi oraz zrezygnuj z nadmiaru dekoracji utrudniających czytanie.
+
+Oceniający sprawdza, czy odbiorca może zrozumieć trzy kwestie: co zaproponowano, czy udział jest dobrowolny i jak można uzyskać dodatkowe informacje. Jeżeli odpowiedź nie wynika z tekstu, autor poprawia zaproszenie przed zaliczeniem.
+
+[Bank sześciu pytań GIFT](question-bank/100_08.gift) stanowi ćwiczenie samokontroli.
+
 ## Źródła
 
 1. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 223–226; [wydanie łacińskie](https://www.vatican.va/content/francesco/la/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html).
@@ -111,4 +163,7 @@ Przygotuj fikcyjny plan jednego wydarzenia i pokaż, jak zmieniłbyś go po poja
 4. Chardin. [Saying Grace, reprodukcja w domenie publicznej](https://commons.wikimedia.org/wiki/File:Jean-Baptiste_Simeon_Chardin_Saying_Grace.jpg).
 5. [Gov.pl — pomoc osobom dotkniętym przemocą](https://www.gov.pl/web/gov/skorzystaj-z-pomocy-dla-osob-dotknietych-przemoca-w-rodzinie).
 
-Dostęp 26.12.2026. Przyrost treści do dalszego pogłębienia; rzeczywisty H5P i import Moodle pozostają do wykonania.
+6. UNESCO. [Konwencja z 2003 r.](https://ich.unesco.org/convention), art. 2; [tradycja szopki krakowskiej](https://ich.unesco.org/en/RL/nativity-scene-szopka-tradition-in-krakow-01362) i [film](https://ich.unesco.org/en/video/45924), EN.
+7. UODO. [Ryzyka publikowania zdjęć dzieci](https://nowybiuletyn.uodo.gov.pl/publikowanie-zdjec-dzieci-w-internecie-rodzi-wiele-ryzyk-zarowno-dla-dziecka-jak-i-publikujacego/?pdf=618#page=3), PL.
+
+Dostęp 26.12.2026. Materiał do recenzji; rzeczywisty H5P i import Moodle pozostają do wykonania.

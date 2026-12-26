@@ -5747,8 +5747,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 100.8. Rocznice i tradycje
 - Plik: `100_08_rocznice_i_tradycje.md`
-- Status: opracowanie praktyczne do recenzji; rozbudowa w toku; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny rozbudowany do recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [Materiał praktyczny](100_08_rocznice_i_tradycje.md)
+- [Bank pytań GIFT](question-bank/100_08.gift)
 
 #### 100.9. Plan rozwoju rodziny
 - Plik: `100_09_plan_rozwoju_rodziny.md`
