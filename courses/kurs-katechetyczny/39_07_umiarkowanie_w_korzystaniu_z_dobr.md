@@ -63,6 +63,46 @@ Opis tekstowy: ustal potrzebę, porównaj możliwe rozwiązania, podejmij dobrow
 
 Przyznaj po 0–2 punkty za opis potrzeby, rozróżnienie opcji, poprawność bilansu, poszanowanie wolności i realistyczną ocenę skutków. Nie ocenia się osobistych dochodów, stanu posiadania ani wielkości darowizny. Jeżeli rozwiązanie wymaga pozbawienia osoby niezbędnej opieki, higieny lub pożywienia, popraw je niezależnie od punktacji.
 
+## 7. Pracownia D: decyzja wspólnotowa i dostępność dobrodziejstw
+
+Przy korzystaniu ze wspólnych dóbr nie wystarczy zastanowić się, ile zasobów uda nam się zachować. Trzeba również sprawdzić, czy osoby, dla których dobro przeznaczono, mogą z niego skorzystać. W [KKK 2402–2404](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/i_the_universal_destination_and_the_private_ownership_of_goods.html) [2] prawo do własności i odpowiedzialność za dobro wspólne są ze sobą powiązane. Wychowawca nie powinien sprowadzać tego powiązania do zasady, że każda dobra rzecz musi zostać oddana. Należy uszanować zarówno uzasadnione potrzeby człowieka i osób pozostających pod jego opieką, jak i możliwość dobrowolnego dzielenia się w sposób odpowiedzialny.
+
+W fikcyjnym centrum katechetycznym znajduje się osiem materiałów edukacyjnych. Czterech uczestników potrzebuje ich w czasie zajęć, kolejnych sześciu chce skorzystać z materiału w domu. Materiały nie zawierają danych osobowych, a ich właściciel w modelu zezwala na wypożyczanie. Zadanie nie polega na podzieleniu ośmiu rzeczy na dziesięć osób bez dalszych informacji. Najpierw należy ustalić, czy zajęcia odbywają się jednocześnie, na jak długo potrzeba pomocy i czy istnieje równoważny materiał tekstowy albo cyfrowy, legalnie udostępniony i możliwy do wykorzystania. 
+
+| Karta | Okoliczność | Model rozwiązania |
+|---|---|---|
+| D1 | Dwie grupy spotykają się w różnym czasie | Jeżeli pomoce są dostępne, można je udostępnić kolejno bez konieczności zakupu nowych. |
+| D2 | Wszyscy potrzebują opracowania jednocześnie | Nie wymuszać rezygnacji; ustalić potrzebę dodatkowych dostępnych egzemplarzy lub równoważnego wariantu. |
+| D3 | Jedna osoba nie ma dostępu do urządzenia cyfrowego | Zapewnić możliwość skorzystania z materiału papierowego lub dostępnego stanowiska. |
+| D4 | Materiał można wypożyczyć, ale nie ma zgody na dalsze kopiowanie | Respektować warunki korzystania; nie utożsamiać dostępności z prawem do reprodukcji. |
+| D5 | Uczestnik potrzebuje większego druku | Dostępność uznać za rzeczywistą potrzebę, nie dodatkowy luksus. |
+| D6 | Organizator chce oszczędzić poprzez wyłączenie części osób | Poszukać innej formy realizacji celu, bez przerzucania kosztu na osoby wykluczone. |
+
+Zespoły sporządzają harmonogram wykorzystania materiałów oraz wariant awaryjny w przypadku ich niedostępności. Prowadzący ocenia, czy sposób współdzielenia jest dobrowolny, czy wszyscy mają możliwość realizacji zadania i czy respektowane są prawa właściciela. Nie ocenia liczby rzeczy znajdujących się w posiadaniu poszczególnych uczestników. Jeżeli nie da się spełnić potrzeb przy dostępnych zasobach, celem jest rozpoznanie niedoboru i szukanie pomocy, a nie moralizowanie o konieczności wyrzeczeń.
+
+## 8. Pracownia E: obserwacja skutków zamiast deklaracji
+
+Encyklika [Laudato si', nr 211 i 222–225](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html) [3] łączy wychowanie ekologiczne z codziennymi decyzjami i cnotą umiarkowania. Praktyczne ćwiczenie ma pomóc uczniowi zestawić cel z możliwym rezultatem. Nie zakłada się, że każda oszczędność jest moralnie właściwa ani że każdy wzrost zużycia oznacza brak umiarkowania. Wymaga to wiedzy o osobach, warunkach i rzeczywistych potrzebach.
+
+### 8.1. Rachunek modelowy
+
+Fikcyjna sala zużyła w tygodniu A 40 jednostek pewnego materiału przy 20 uczestnikach, w tygodniu B 36 jednostek przy 12 uczestnikach. W A wskaźnik wynosi 40/20 = 2 jednostki na uczestnika; w B 36/12 = 3. Zmiana całkowitego zużycia wynosi −4 jednostki, czyli −10% w stosunku do A. Wskaźnik jednostkowy wzrósł natomiast o 1, czyli o 50%. Nie musimy uznawać jednego wskaźnika za prawdziwy, a drugiego za fałszywy: odpowiadają na różne pytania. Nie wiemy, czy zmienił się rodzaj zajęć, potrzeby uczestników albo sposób pomiaru.
+
+| Pytanie | Dane modelowe | Weryfikacja |
+|---|---|---|
+| Czy spadło łączne zużycie? | 40 → 36 | Tak, o 4 jednostki i 10%. |
+| Czy spadło zużycie na uczestnika? | 2 → 3 | Nie, wzrosło o 50%. |
+| Czy wszystkie osoby otrzymały potrzebną pomoc? | Brak danych | Tego nie określa wskaźnik zużycia. |
+| Czy wzrost jednostkowy jest nieuzasadniony? | Brak danych o zadaniach | Nie możemy tego rozstrzygnąć bez kontekstu. |
+
+Po rozwiązaniu uczestnicy porównują ten rachunek z bilansowym H5P z §5. W H5P rozkład środków zmienia się przy stałej sumie. Tutaj zmieniają się zarówno całkowita liczba jednostek, jak i liczba uczestników. Odróżnienie modeli jest ważne, ponieważ przy mechanicznym stosowaniu identycznej reguły można uzyskać błędne wnioski. Zadanie dotyczy danych syntetycznych, nie prawdziwych rachunków ani wydatków.
+
+## 9. Pracownia F: umiar w języku dialogu
+
+Każdy zespół otrzymuje jedną wypowiedź przypisującą komuś winę na podstawie pojedynczego zakupu lub wyboru. Uczestnicy przygotowują pytanie, które pozwoli ustalić okoliczności bez zawstydzania. Przykład: zamiast „Skoro kupił nową rzecz, nie jest umiarkowany” można zapytać, jaki cel chciał osiągnąć i czy w jego sytuacji były dostępne inne możliwości. Nie wymagamy, aby fikcyjna osoba ujawniła szczegółowe finanse. Rozważamy cztery kwestie: rzeczywistą potrzebę, dostępność alternatywy, wolność wyboru i wpływ na innych.
+
+W drugiej części prowadzący zapisuje dwie propozycje odpowiedzi. Pierwsza zawiera etykietę osoby, druga odnosi się do działania i argumentu. Kursanci wskazują różnicę oraz proponują korektę. Zaliczenie polega na wyjaśnieniu zasady umiarkowania jako odpowiedzialnej równowagi, poprawnym przeliczeniu modelowych wskaźników i wskazaniu jednego ograniczenia. Oceny nie przypisuje się za deklarowane wyrzeczenie ani za wielkość darowizny. Źródła KKK 1809, 2402–2404 i Laudato si' 211, 222–225 ponownie sprawdzono 26.12.2026.
+
 ## Źródła
 
 1. KKK 1809. [The Human Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html), EN.
