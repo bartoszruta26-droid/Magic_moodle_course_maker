@@ -111,6 +111,38 @@ Podziel uczestników na pary. Jedna osoba opisuje model: czas, regułę, wejści
 
 [H5P — ograniczona przepustowość modelu](h5p/09_01_model_przepustowosci_enzymatycznej.h5p) zawiera klikaną infografikę, cztery wybierane etapy pokazujące wejście, produkt i resztę jako kolorowe żetony, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z wyjaśnieniami. Alternatywa tekstowa: tabela §8.1. Animacja przedstawia cztery odrębne próby, nie przebieg jednej reakcji. Pakiet content-only wymaga bibliotek z manifestu. Import, widoczne odtwarzanie i test dostępności Moodle pozostają otwarte.
 
+## 8.3. Pracownia F — bariera energetyczna nie jest różnicą energii reakcji
+
+[OpenStax Biology 2e, 6.2: Potential, Kinetic, Free, and Activation Energy](https://openstax.org/books/biology-2e/pages/6-2-potential-kinetic-free-and-activation-energy) [7] omawia różnicę między zmianą energii swobodnej i barierą energetyczną reakcji. W [Chemistry 2e, 13.3](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle) [8] opisano, jak katalizator wpływa na drogi reakcji w obu kierunkach, nie zmieniając samego położenia równowagi dla tej samej reakcji w tych samych warunkach termodynamicznych. Uczymy się na modelu papierowym, nie na substancjach, tkankach ani organizmach. Nie jest to opis rzeczywistej reakcji biochemicznej lub procedura regulacji metabolizmu.
+
+W modelu energia swobodna stanu początkowego A wynosi 5 jednostek umownych, stanu końcowego B wynosi 2. Szczyt bariery dla drogi umownej P to 12, dla drogi Q to 9. Obie drogi mają jednakowe stany początkowy i końcowy. Zadaniem jest oddzielenie poziomu bariery względem właściwego stanu od różnicy stanów.
+
+| Wielkość modelowa | Droga P | Droga Q |
+|---|---:|---:|
+| Energia A | 5 | 5 |
+| Energia B | 2 | 2 |
+| Szczyt energii | 12 | 9 |
+| Umowna bariera od A | 12 − 5 = 7 | 9 − 5 = 4 |
+| Umowna bariera od B | 12 − 2 = 10 | 9 − 2 = 7 |
+| Zmiana energii B minus A | 2 − 5 = −3 | 2 − 5 = −3 |
+
+W obu kierunkach modelowa bariera zmniejsza się o trzy jednostki. Różnica energii swobodnej A i B nie zmienia się. Nie wyprowadzamy z tych liczb stosunku szybkości, stałej równowagi ani parametrów aktywności enzymu; wartości nie mają fizycznie zdefiniowanych jednostek. Gdy układ jest biologiczny i otwarty, mogą zachodzić reakcje sprzężone, transport i zmiany warunków, których model nie obejmuje. W szczególności nie wystarczy wskazać pojedynczego enzymu, aby wyjaśnić bilans energetyczny całej osoby.
+
+**Karta rysunku:** na osi pionowej umieść energię umowną, poziomo współrzędną reakcji (nie czas). Narysuj dwie linie z tymi samymi punktami początkowym i końcowym oraz odmiennymi szczytami. Tabela stanowi alternatywę tekstową dla rysunku. Zaznacz, że szczyt jest opisany jako model uproszczonego profilu, a nie zmierzony poziom energii rzeczywistego enzymu. W drugiej rundzie odczytaj wartości od B do A, żeby sprawdzić, czy nie utożsamiasz różnicy stanów z wysokością bariery.
+
+## 8.4. Pracownia G — interpretacja bez obietnic metabolicznych
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| BM7 | Droga Q ma niższy szczyt, więc stan B ma niższą energię końcową niż w P. | Punkty początkowy i końcowy pozostają identyczne. |
+| BM8 | Umowną barierę od B pomylono z barierą od A. | Wskazać właściwy stan odniesienia i rachunek. |
+| BM9 | Z wartości −3 wyprowadzono szybkość reakcji. | Różnica energii nie jest bezpośrednio szybkością. |
+| BM10 | Oś reakcji w modelu nazwano czasem. | Poprawić opis; nie przedstawiać profilu jako przebiegu czasowego. |
+| BM11 | Z kartonu z niższą barierą wyprowadzono zalecenie do stosowania preparatu. | Model nie zawiera danych o skuteczności ani bezpieczeństwie klinicznym. |
+| BM12 | Obniżenie bariery uznano za dowód zmiany położenia równowagi. | Zakres modelu obejmuje katalizę tej samej reakcji przy ustalonych warunkach. |
+
+Zespoły mają przygotować krótką odpowiedź na fikcyjne hasło „produkt daje więcej energii, bo aktywuje enzym”. Najpierw wyjaśniają różnicę pomiędzy mechanizmem biochemicznym a wynikiem zdrowotnym. Następnie odnotowują, że potrzebne są wiarygodne dowody dotyczące konkretnej interwencji, populacji, wyników i ryzyka. Nie obiecują wpływu na energię, odżywienie ani zdrowie na podstawie modelu. Zaliczenie wymaga prawidłowych obliczeń modelu, rozróżnienia osi i nieprzekraczania zakresu kompetencji. Dotychczasowy H5P przepustowości służy powtórzeniu innego zagadnienia; nie jest animacją tej bariery energetycznej.
+
 ## 9. Źródła
 
 1. OpenStax. Anatomy and Physiology 2e. Metabolism and Nutrition. https://openstax.org/books/anatomy-and-physiology-2e/pages/24-introduction
@@ -120,5 +152,8 @@ Podziel uczestników na pary. Jedna osoba opisuje model: czas, regułę, wejści
 
 5. OpenStax. [Biology 2e, 6.5 Enzymes](https://openstax.org/books/biology-2e/pages/6-5-enzymes), EN.
 6. OpenStax. [Microbiology, 8.1 Energy, Matter, and Enzymes](https://openstax.org/books/microbiology/pages/8-1-energy-matter-and-enzymes), EN.
+
+7. OpenStax. [Biology 2e, 6.2 Potential, Kinetic, Free, and Activation Energy](https://openstax.org/books/biology-2e/pages/6-2-potential-kinetic-free-and-activation-energy), EN.
+8. OpenStax. [Chemistry 2e, 13.3 Shifting Equilibria](https://openstax.org/books/chemistry-2e/pages/13-3-shifting-equilibria-le-chateliers-principle), EN.
 
 Nowe źródła odczytano 26.12.2026, odsyłacze bez reprodukcji. Pierwotny dostęp: 24.12.2026. Przed publikacją wymagana recenzja biochemiczna i medyczna oraz próba importu Moodle.
