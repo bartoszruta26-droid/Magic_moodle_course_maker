@@ -1,0 +1,71 @@
+::PULM_12_05_WERSJA_01::K1 ma M2, potwierdzony odczyt i odpowiedź P oraz F2. Co ustalono? {
+=Wszystkie cztery warunki w modelu są udokumentowane.#Nie jest to dowód późniejszej realizacji.
+~Wykonano późniejsze czynności.#Nie ma takiej informacji w kartach.
+~Ustalono skuteczność leczenia.#Warsztat nie ocenia leczenia.
+}
+
+::PULM_12_05_WERSJA_02::K2 poprawnie opisał M1 po zmianie wzorca na M2. Co wynika? {
+=Odpowiedź odpowiada starej wersji.#Rozdziel rozumienie starej treści od aktualności.
+~Osoba nie rozumie żadnych informacji.#Nie ma do tego podstaw.
+~M1 stała się aktualna.#Odpowiedź nie ustanawia aktualności wersji.
+}
+
+::PULM_12_05_WERSJA_03::K3 ma M2 w katalogu, ale brak zapisu odczytu. Jaki jest status odczytu? {
+=Brak danych.#Udostępnienie nie dowodzi odczytu.
+~Odczyt potwierdzony.#To nie wynika z umieszczenia materiału w katalogu.
+~Odczyt niemożliwy.#Nie podano bariery.
+}
+
+::PULM_12_05_WERSJA_04::K4 ma M2 i stwierdzoną niedostępność formatu. Co zapisujemy? {
+=Bariera odczytu, zrozumienie nieustalone.#Dostępność i rozumienie to odrębne stany.
+~Brak motywacji odbiorcy.#Nie znamy intencji osoby.
+~Pełne zrozumienie.#Nie odnotowano odpowiedzi.
+}
+
+::PULM_12_05_WERSJA_05::K5 odpowiada P bez wskazania F2. Jak opisać? {
+=Odpowiedź niepełna względem dwóch elementów.#Nie przypisuj braku zrozumienia wszystkiego.
+~Osoba nie zrozumiała żadnej treści.#Miejsce zostało poprawnie wskazane.
+~Pełna odpowiedź.#Brakuje wymaganej informacji.
+}
+
+::PULM_12_05_WERSJA_06::K6 podaje P oraz F2, ale nie odnotowano wersji karty. Co wiemy? {
+=Odpowiedź zgodna, wersja nieustalona.#Zgodność nie identyfikuje źródła.
+~M2 na pewno doręczona.#To wymaga dodatkowego zapisu.
+~Odpowiedź na pewno fałszywa.#Jest zgodna ze wzorcem.
+}
+
+::PULM_12_05_WERSJA_07::Ile kart ma potwierdzony odczyt wśród sześciu? {
+=4 z 6.#K1, K2, K5 i K6.
+~2 z 6.#To liczba zgodnych odpowiedzi, nie odczytów.
+~6 z 6.#K3 i K4 nie mają potwierdzonego odczytu.
+}
+
+::PULM_12_05_WERSJA_08::Ile kart ma wszystkie cztery udokumentowane warunki? {
+=1 z 6.#Tylko K1.
+~4 z 6.#Potwierdzony odczyt nie wystarcza.
+~2 z 6.#Zgodna odpowiedź K6 nie dowodzi wersji.
+}
+
+::PULM_12_05_WERSJA_09::Który komunikat sprawdza zrozumienie bez obwiniania? {
+=Jak opiszesz miejsce i oznaczenie formularza?#Pytanie dotyczy treści, nie cech osoby.
+~Nie pamiętasz, więc nie współpracujesz.#Brak elementu nie uzasadnia oceny intencji.
+~Przeczytałeś, więc wszystko jest jasne.#Odczyt nie gwarantuje zrozumienia.
+}
+
+::PULM_12_05_WERSJA_10::W dniu T3 powstał wzorzec M3. Co z aktualnością M2 w T2? {
+=Należy określić właściwy moment oceny.#M2 mogła być aktualna wcześniej, ale nie później.
+~M2 zawsze była nieaktualna.#To nie wynika z późniejszej zmiany.
+~M3 potwierdza pełny obieg M2.#Zmiana wersji nie potwierdza obiegu.
+}
+
+::PULM_12_05_WERSJA_11::Brak zapisu odpowiedzi oznacza co? {
+=Brak podstaw do rozstrzygnięcia zrozumienia.#Brak danych nie jest negatywnym wynikiem.
+~Zrozumienie na pewno nie nastąpiło.#Nie ma takiej informacji.
+~Zrozumienie na pewno nastąpiło.#Nie ma również tej informacji.
+}
+
+::PULM_12_05_WERSJA_12::Czy wynik tego warsztatu stanowi ocenę skuteczności leczenia? {
+=Nie, ocenia papierową dokumentację edukacji.#Nie oceniano stanu zdrowia ani leczenia.
+~Tak, jeśli wszystkie pola są kompletne.#Kompletność nie jest wynikiem klinicznym.
+~Tak, jeśli odpowiedź jest poprawna.#Poprawna odpowiedź nie dowodzi efektu medycznego.
+}
