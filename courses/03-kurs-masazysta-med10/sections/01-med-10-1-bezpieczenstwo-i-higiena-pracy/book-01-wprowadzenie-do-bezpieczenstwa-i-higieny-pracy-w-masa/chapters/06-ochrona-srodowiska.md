@@ -1,61 +1,83 @@
 # 1.1.5. Ochrona środowiska
 
-*Rozdział szczegółowy (podrozdział) tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty*
+*Rozdział szczegółowy tematu 1.1 — Wprowadzenie do bezpieczeństwa i higieny pracy w zawodzie masażysty.*
+
+> Opracowanie dydaktyczne do niezależnego przeglądu BHP, prawnego i sanitarnego. Zadania dotyczą fikcyjnego gabinetu, nie audytu rzeczywistej działalności. Nie nadają kwalifikacji zawodowych ani nie rozstrzygają indywidualnych obowiązków przedsiębiorcy.
 
 ## Dlaczego to ważne
 
-Dokumentacja masażysty: karta pacjenta (wywiad, przeciwwskazania, kwalifikacja), karta zabiegowa (czas, techniki, reakcje), zgody (zabieg, RODO), skierowania i karty zdarzeń niepożądanych. Standard: wpisy niezwłoczne, czytelne, datowane, podpisane; przechowywanie zabezpieczone; prawo pacjenta do kopii (ustawa o prawach pacjenta). To nie formalność— to obrona dobra pacjenta i Ciebie samego.
+Ochrona środowiska w gabinecie masażu obejmuje odpowiedzialne gospodarowanie materiałami, odpadami, wodą, energią, środkami higienicznymi i sprzętem. Wymaga jednoczesnego zachowania ochrony przed zakażeniami, bezpieczeństwa osób przebywających w gabinecie oraz ochrony pracownika. Nie polega na maksymalnym ograniczaniu zużycia za wszelką cenę. Zmiana procesu, która zwiększa ryzyko zakażenia lub ekspozycji chemicznej, nie stanowi właściwej oszczędności.
 
-Ochrona środowiska w praktyce masażysty to gospodarka odpadami zgodnie z ustawą o odpadach: segregacja (komunalne, medyczne, opakowania, zużyty sprzęt elektryczny), rejestracja wytwórcy odpadów medycznych w bazie BDO, przekazywanie odpadów uprawnionemu odbiorcy z kartą przekazania, postępowanie ze środkami biobójczymi zgodnie z kartami charakterystyki (REACH/CLP) oraz ograniczanie jednorazowości tam, gdzie nie narusza to bezpieczeństwa infekcyjnego.
+Wcześniejszy roboczy opis prowadzenia dokumentacji zabiegowej i kwalifikacji pacjenta nie jest instrukcją postępowania z odpadami. Dokumentacja medyczna i dokumentacja gospodarki odpadami są odrębnymi obszarami. W tym podrozdziale skupiamy się na drugim obszarze, identyfikacji zagrożeń środowiskowych i organizacji pracy.
 
-## Rozwinięcie zagadnienia
+## 1. Ustalenie rodzaju odpadów i obowiązków
 
-Ochrona środowiska w praktyce masażysty to gospodarka odpadami zgodnie z ustawą o odpadach: segregacja (komunalne, medyczne, opakowania, zużyty sprzęt elektryczny), rejestracja wytwórcy odpadów medycznych w bazie BDO, przekazywanie odpadów uprawnionemu odbiorcy z kartą przekazania, postępowanie ze środkami biobójczymi zgodnie z kartami charakterystyki (REACH/CLP) oraz ograniczanie jednorazowości tam, gdzie nie narusza to bezpieczeństwa infekcyjnego.
+Nie każda działalność określana jako gabinet masażu jest podmiotem leczniczym. Nie każdy produkt używany w działalności zdrowotnej staje się automatycznie odpadem medycznym. Konieczne jest ustalenie źródła i charakteru odpadu, rodzaju wykonywanych świadczeń, rzeczywistych materiałów i ich zanieczyszczenia oraz obowiązującej klasyfikacji.
 
-## Istota zagadnienia — ujęcie systematyczne
+[Oficjalne informacje BDO o drobnych usługach](https://bdo.mos.gov.pl/aktualnosci/czy-branza-beauty-podlega-pod-obowiazek-wpisu-do-bdo/) [1] opisują możliwość zwolnienia z wpisu w zakresie odpadów komunalnych wytwarzanych przez określonych przedsiębiorców. Nie jest to automatyczne zwolnienie wszelkich gabinetów. Obowiązki mogą wynikać z innych rodzajów odpadów lub z innych aspektów działalności, np. wprowadzania określonych produktów na rynek. Osobno sprawdza się obowiązek rejestrowy, ewidencyjny, sprawozdawczy i właściwy sposób przekazania. Nie korzystamy z samego określenia „mała firma” jako dowodu zwolnienia.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+| Strumień materiałów | Informacja potrzebna przed klasyfikacją |
+|---|---|
+| Papier, opakowania i odpady części socjalnej | Skład, pochodzenie, zanieczyszczenie, zasady odbioru. |
+| Materiały z czynności wykonywanych w ramach świadczeń zdrowotnych | Rodzaj czynności, charakter odpadu, możliwe skażenie i właściwa procedura. |
+| Pozostałości środka chemicznego i jego opakowanie | Etykieta, karta charakterystyki, rodzaj i ilość pozostałości. |
+| Zużyty sprzęt elektryczny i baterie | Typ sprzętu, właściwy kanał odbioru, ewentualne dane na urządzeniu. |
+| Materiał nieznanego pochodzenia | Nie klasyfikować poprzez dotyk, wąchanie ani otwieranie pojemnika; zgłosić niezgodność. |
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+### Pracownia A: mapa procesu
 
-## Metodyka postępowania — krok po kroku
+Na fikcyjnym planie lokalu zaznacz miejsce powstawania każdego strumienia, drogę przekazania i osobę odpowiedzialną za weryfikację. Nie projektuj składowiska konkretnego lokalu. Przygotuj tabelę z polami: rodzaj czynności, opis odpadu, źródło klasyfikacji, osoba odpowiedzialna, właściwa procedura, data kontroli i brakujące dane.
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+~~~mermaid
+flowchart TD
+ A[Ustal pochodzenie i właściwości odpadu] --> B{Czy klasyfikacja jest potwierdzona?}
+ B -->|Nie| C[Wstrzymaj niepewną czynność i zgłoś do wyjaśnienia]
+ B -->|Tak| D[Ustal obowiązki ewidencyjne i odbiorcę]
+ D --> E[Postępuj według właściwej procedury]
+ E --> F[Sprawdź dokumentację przekazania]
+~~~
 
-## Scenariusz sytuacyjny (studium przypadku)
+Opis tekstowy: najpierw ustala się pochodzenie i właściwości. W razie niepewności zgłasza się problem. Następnie dla sklasyfikowanego odpadu sprawdza się obowiązki i sposób zgodnego przekazania, a na końcu dokumentuje się działanie.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Jeżeli powstają odpady medyczne, należy uwzględnić [rozporządzenie Ministra Zdrowia z 5 października 2017 r.](https://eli.gov.pl/eli/DU/2017/1975/ogl) [2], odpowiednią procedurę placówki oraz aktualny stan prawa. Rozporządzenie dotyczy m.in. zbierania w miejscu powstawania i wstępnego magazynowania, nie jest jednak kompletnym przewodnikiem rejestracji każdego rodzaju działalności. W warsztacie nie otwieramy, nie przekładamy ani nie transportujemy rzeczywistych odpadów medycznych. Szczegółowe wymagania sprawdza osoba odpowiedzialna za rzeczywisty proces.
 
-## Najczęstsze błędy początkujących
+## 2. Pracownia B: sześć niezgodności
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+| Karta | Fikcyjna sytuacja | Model decyzji |
+|---|---|---|
+| E1 | W gabinecie drobnych usług są wyłącznie odpady o składzie komunalnym. | Sprawdzić warunki zwolnienia i prawidłowy odbiór; nie wyciągać wniosku z samej nazwy gabinetu. |
+| E2 | Pracownik ma worek z niejasnym oznaczeniem i nie zna źródła zawartości. | Nie otwierać ani nie przenosić do innego strumienia; zgłosić zgodnie z procedurą. |
+| E3 | W dokumentacji odbioru nie zgadza się identyfikator odpadu. | Zgłosić rozbieżność, sprawdzić właściwy zapis, nie wpisywać domniemanych danych. |
+| E4 | Pozostał środek chemiczny w butelce bez etykiety. | Nie mieszać, nie używać, nie wylewać; zapewnić właściwą obsługę przez odpowiedzialną osobę. |
+| E5 | Propozycja oszczędzania nakazuje ponowne użycie produktu jednorazowego. | Nie wprowadzać rozwiązania naruszającego zasady bezpieczeństwa i przeznaczenie produktu. |
+| E6 | Firma odbierająca odpad nie przedstawiła danych koniecznych do weryfikacji. | Nie traktować deklaracji jako potwierdzenia uprawnienia; sprawdzić wymagane dokumenty. |
 
-## Pytania utrwalające
+Uczestnik uzasadnia E1 różnicą między klasyfikacją odpadów a rejestracją działalności. W E4 nie przeprowadza doświadczenia ze środkami chemicznymi; nie sprawdza zapachu ani reakcji poprzez mieszanie. W E5 celem jest znalezienie alternatywy, która nie pogarsza higieny, np. ograniczenie marnotrawstwa niewykorzystanych, prawidłowo przechowywanych materiałów.
 
-1. Omów mechanizmy leżące u podstaw: Ochrona środowiska. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 3. Pracownia C: mierzenie zasobów
 
-## Słowniczek minimalny
+Dane syntetyczne: w tygodniu A odnotowano 12 kg odpadów określonego zweryfikowanego strumienia i 40 wizyt, a w tygodniu B 10 kg i 50 wizyt. Oblicz wskaźnik na wizytę: 0,30 kg wobec 0,20 kg. Względna różnica wskaźnika wynosi (0,20−0,30)/0,30 = −33,3%. Łączna masa spadła o 2 kg, czyli o 16,7% względem tygodnia A. Te miary odpowiadają na różne pytania. Nie można uznać spadku masy za dowód poprawy bezpieczeństwa sanitarnego. Należy sprawdzić m.in. zgodność klasyfikacji i brak nieprawidłowego przenoszenia materiałów między strumieniami.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+| Wskaźnik | Co mierzy | Czego nie dowodzi |
+|---|---|---|
+| kg na wizytę | Zużycie lub odpad z wybranego strumienia w przeliczeniu na wizytę | Bezpieczeństwa higienicznego. |
+| kg tygodniowo | Łączną masę w określonym okresie | Porównywalności przy różnej liczbie wizyt. |
+| Liczba niezgodności | Zarejestrowane przypadki | Całkowitej liczby zagrożeń, jeśli rejestr jest niepełny. |
 
----
+## 4. Interaktywna autokontrola
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+[H5P: mapa kontroli gospodarki odpadami](../h5p/1_1_5_mapa_odpadow.h5p) (640292 B) zawiera klikalną infografikę, cztery wybierane etapy, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z objaśnieniami. Alternatywa: ustal pochodzenie, sprawdź klasyfikację, zweryfikuj obowiązki, zapewnij bezpieczne przekazanie. Wymaga bibliotek wskazanych w manifeście content-only; strukturę archiwum sprawdzono, lecz nie testowano renderowania, interakcji ani importu Moodle.
+
+## 5. Kryteria zaliczenia
+
+Ocena 0–2 za każde z pięciu kryteriów: identyfikacja brakujących informacji, prawidłowe rozróżnienie obowiązków, bezpieczeństwo pracownika, dokumentacja, obliczenia wskaźników. Błędem krytycznym jest proponowanie samodzielnego mieszania produktów chemicznych, przeklasyfikowania odpadów bez podstawy lub ograniczenia ochrony infekcyjnej. Po korekcie uczestnik rozwiązuje nową kartę, a nie odtwarza poprzednie rozwiązanie.
+
+## Źródła
+
+1. BDO. [Czy branża beauty podlega pod obowiązek wpisu do BDO?](https://bdo.mos.gov.pl/aktualnosci/czy-branza-beauty-podlega-pod-obowiazek-wpisu-do-bdo/), PL; wyjaśnienie dotyczące drobnych usług i odpadów komunalnych.
+2. Rozporządzenie Ministra Zdrowia z 5.10.2017 r. w sprawie szczegółowego sposobu postępowania z odpadami medycznymi, Dz.U. 2017 poz. 1975. [ELI](https://eli.gov.pl/eli/DU/2017/1975/ogl), PL.
+3. Biznes.gov.pl. [Jak ewidencjonować odpady w BDO](https://biznes.gov.pl/pl/portal/00276), PL; rozróżnienie zakresu ewidencji i zwolnień.
+
+Źródła odczytano 26.12.2026. Przed zastosowaniem w konkretnym gabinecie zweryfikować status aktów, warunki działalności, klasyfikację i właściwe procedury. Nie przeprowadzono kontroli rzeczywistego lokalu.
 
 <!-- subch-v2 -->
