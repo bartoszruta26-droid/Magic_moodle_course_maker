@@ -1,0 +1,71 @@
+::PULM_FORM_3_05_SUMY_01::Jaka jest suma algebraiczna A1 {
+=+5#Dodaj dwie dodatnie wartości
+~−5#A2 ma taki wynik
+~0#A3 ma taki wynik
+}
+
+::PULM_FORM_3_05_SUMY_02::Jakie długości razem mają składowe A3 {
+=6#Obie mają długość trzy
+~0#Zero to wypadkowa
+~3#To długość jednej strzałki
+}
+
+::PULM_FORM_3_05_SUMY_03::Co odróżnia A1 od A2 {
+=Znak wypadkowej#Znaki są przeciwne
+~Długość wypadkowej#Długość wynosi pięć w obu
+~Liczba pól#Każda ma jedno pole
+}
+
+::PULM_FORM_3_05_SUMY_04::Jaka jest suma długości R w pracowni 1 {
+=15#Dodaj moduły wypadkowych
+~23#To moduły składników
+~−1#To suma algebraiczna
+}
+
+::PULM_FORM_3_05_SUMY_05::Dlaczego P i Q wymagają uporządkowania {
+=Mają inną kolejność identyfikatorów#Sumuj te same pola
+~Wartości są medyczne#To fikcyjne strzałki
+~Wartości są bez znaków#Znaki podano
+}
+
+::PULM_FORM_3_05_SUMY_06::Co wynosi poprawna R pola B1 {
+=0#Dwa i minus dwa dają zero
+~4#Cztery pochodzi z błędnego przypisania
+~2#To tylko wartość P
+}
+
+::PULM_FORM_3_05_SUMY_07::Ile par spełnia C1 w regule gry {
+=5#Pięć możliwości w skończonym zbiorze
+~1#Nie jest jednoznaczne
+~2#Dwie możliwości ma C3
+}
+
+::PULM_FORM_3_05_SUMY_08::Która para spełnia C4 {
+=2 i 2#Osiągają sumę cztery
+~1 i 1#Suma dwa
+~0 i 0#Suma zero
+}
+
+::PULM_FORM_3_05_SUMY_09::Co oznacza x równe 2 przy C3 {
+=Sprzeczność z regułą gry#y musiałoby być minus pięć, poza grą
+~Jednoznaczne rozwiązanie w zakresie#Minus pięć nie jest dopuszczalne
+~Zmianę rzeczywistej wartości#Nie wykonujemy pomiarów
+}
+
+::PULM_FORM_3_05_SUMY_10::Jaki jest zakres sumy D w V1 {
+=Od minus trzech do plus pięciu#Znana suma jeden, dwa pola nieznane
+~Od zera do dwóch#To niepełny zakres
+~Zawsze jeden#Jeden to suma znanej części
+}
+
+::PULM_FORM_3_05_SUMY_11::Czy cała plansza D może być wszędzie zerowa {
+=Nie#Znane pola D1 D3 D6 są niezerowe
+~Tak#Nie można zmienić znanych pól dowolnie
+~Tak gdy D2 jest minus jeden#To nie zmienia innych pól
+}
+
+::PULM_FORM_3_05_SUMY_12::Co oznacza zerowa wypadkowa bez informacji o X i Y {
+=Różne rozkłady są możliwe#Zobacz A3 i A6
+~Obie składowe na pewno zerowe#A3 jest kontrprzykładem
+~Obie na pewno niezerowe#A6 jest kontrprzykładem
+}
