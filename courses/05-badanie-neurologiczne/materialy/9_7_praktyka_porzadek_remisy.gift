@@ -1,0 +1,71 @@
+::NEURO_FORM_9_07_PORZADEK_01::Co oznacza kod kolekcji {
+=Nazwę klasy#Kod identyfikuje klasę
+~Ilość arkuszy#Arkusze mają odrębne pole
+~Wielkość etapu#Porządek nie został zdefiniowany
+}
+
+::NEURO_FORM_9_07_PORZADEK_02::Co zachowują dwa rosnące słowniki {
+=Kolejność etapów#Oba opisują ten sam porządek
+~Odstępy kodów#Odstępy mogą się zmienić
+~Ilorazy kodów#Ilorazy zależą od kodu
+}
+
+::NEURO_FORM_9_07_PORZADEK_03::Jak opisać K6 {
+=Etap nieznany#Pytajnik nie jest kategorią
+~Etap A#Nie znamy etapu
+~Etap D#Nie znamy etapu
+}
+
+::NEURO_FORM_9_07_PORZADEK_04::Ile arkuszy ma cała tabela K {
+=24#Suma ilości wynosi 24
+~8#Osiem to liczba kart
+~3#Trzy to jedna z częstości kolekcji
+}
+
+::NEURO_FORM_9_07_PORZADEK_05::Jakie środki ma lista M {
+=B oraz C#Czwarta i piąta pozycja
+~B i pół#Nie ma takiej kategorii
+~D#D jest ostatnie
+}
+
+::NEURO_FORM_9_07_PORZADEK_06::Jakie są możliwe środki pełnej L w V1 {
+=B lub C#Sprawdzamy jawne uzupełnienia
+~Tylko A#A nie osiągnie piątej pozycji
+~Tylko D#Sześć znanych kart jest przed D
+}
+
+::NEURO_FORM_9_07_PORZADEK_07::Jaki jest środek L w V2 {
+=C#Piąta pozycja to C
+~B#B kończy się na pozycji czwartej
+~D#D ma miejsca osiem i dziewięć
+}
+
+::NEURO_FORM_9_07_PORZADEK_08::Jaki jest związek O1 z O2 {
+=O1 dominuje O2#C jest późniejsze od B, druga oś równa
+~Remis obu osi#Pierwsza oś się różni
+~O2 dominuje O1#Kierunek jest odwrotny
+}
+
+::NEURO_FORM_9_07_PORZADEK_09::Jaka jest relacja O1 i O3 {
+=Nieporównywalność#Każdy ma przewagę na innej osi
+~Dominacja O1#O3 ma późniejszy etap tekstu
+~Dominacja O3#O1 ma późniejszy etap spisu
+}
+
+::NEURO_FORM_9_07_PORZADEK_10::Co oznacza remis O1 i O6 {
+=Równość obu zapisanych osi#Karty pozostają osobne
+~Ten sam obiekt#Identyfikatory są odrębne
+~Ta sama liczba arkuszy#Nie podano arkuszy
+}
+
+::NEURO_FORM_9_07_PORZADEK_11::Co pokazuje drugi słownik S dla O3 i O4 {
+=Ranking sum może się odwrócić#Zmieniła się tylko reprezentacja
+~Porządek S zniknął#J nadal przed K przed L
+~Karty fizycznie się zmieniły#Nie wynika zmiana obiektów
+}
+
+::NEURO_FORM_9_07_PORZADEK_12::Czego dowodzi uzupełnienie V2 {
+=Zmiany zapisu#Przyczyna wymaga osobnego źródła
+~Na pewno wykonania pracy#Brak podstaw do takiej przyczyny
+~Identyczności edycji#Wersje mają inne wpisy
+}
