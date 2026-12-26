@@ -1086,6 +1086,23 @@ Napisz krótki, neutralny opis przypadku, w którym pacjent zgłasza objawy mog�
 
 ---
 
+### Zadanie H – dwa przebiegi sygnału: synteza, transport i uwolnienie
+
+Zespoły pracują na czterech kartach: miejsce syntezy, droga transportu, komórka lub zakończenie nerwowe, miejsce uwolnienia. Rysują dwie uproszczone drogi: CRH → układ wrotny → kortykotrop przedniego płata → ACTH; oraz AVP (wazopresyna) → transport aksonalny → zakończenie w tylnym płacie → uwolnienie do krążenia obwodowego. Pierwsza droga przedstawia regulację przez sygnał docierający do innej komórki wydzielniczej, druga transport peptydu wewnątrz neuronu i jego późniejsze uwolnienie. Nie jest to pełny atlas połączeń ani model wszystkich funkcji AVP.
+
+| Karta | Stwierdzenie | Korekta |
+|---|---|---|
+| H1 | Tylny płat jest miejscem syntezy całej obwodowej AVP | AVP uwalniana z neurohypofizy pochodzi z neuronów podwzgórza. |
+| H2 | CRH i ACTH wytwarza ta sama komórka | W głównej osi HPA CRH reguluje kortykotropy, które wydzielają ACTH. |
+| H3 | Wszystkie peptydy podwzgórza biegną identyczną drogą | Przebiegi wrotne i aksonalne mają odmienne funkcje. |
+| H4 | ACTH opuszcza przedni płat i dociera do nadnerczy przez specjalny akson | Sygnał dociera do nadnerczy poprzez krążenie. |
+| H5 | Strzałka na schemacie pozwala wyznaczyć czas transportu | Bez danych ilościowych strzałka opisuje kierunek, nie szybkość. |
+| H6 | Schemat wystarczy do rozpoznania przyczyny zaburzeń gospodarki wodnej | Nie. Wymaga to danych klinicznych i badań ocenionych przez uprawniony personel. |
+
+W [interaktywnym H5P – dwie drogi podwzgórzowo-przysadkowe](h5p/01_02_drogi_przysadkowe.h5p) student klika cztery pola, samodzielnie wybiera etapy i rozwiązuje trzy decyzje z objaśnieniami. Autorski GIF (4 klatki, 3,2 s, bez zapętlenia) wyróżnia kolejne pojęcia, nie odtwarza rzeczywistej dynamiki wydzielania. Alternatywę tekstową stanowi powyższa tabela. Pakiet wymaga bibliotek z manifestu; walidacja struktury nie zastępuje testu w Moodle.
+
+Weryfikacja 26.12.2026: [Endotext – Functional Anatomy of the Hypothalamus and Pituitary](https://www.ncbi.nlm.nih.gov/books/NBK279126/) oraz [The Neurohypophysis: Endocrinology of Vasopressin and Oxytocin](https://www.ncbi.nlm.nih.gov/books/NBK279157/). Pomocnicza ilustracja edukacyjna: [OpenStax Anatomy and Physiology 2e, 17.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/17-3-the-pituitary-gland-and-hypothalamus), EN; tylko odsyłacz, nie reprodukcja ryciny.
+
 ## 23. Mini-test sprawdzający
 
 **1. Podwzgórze jest położone:**
