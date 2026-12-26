@@ -74,7 +74,7 @@ Ocena 0–2 za każde z pięciu kryteriów: identyfikacja brakujących informacj
 
 ## 6. Pracownia D: zakupy, zapasy i zapobieganie powstawaniu odpadów
 
-Punktem wyjścia jest hierarchia postępowania z odpadami określona w art. 17 ustawy o odpadach [4]. Zapobieganie powstawaniu odpadu ma pierwszeństwo, ale nie oznacza dopuszczalności każdego rozwiązania wielorazowego. W środowisku świadczeń zdrowotnych ograniczanie ilości odpadów musi być połączone z ochroną przed zakażeniami i narażeniem na substancje niebezpieczne. Światowa Organizacja Zdrowia w materiale o odpadach opieki zdrowotnej [5] podkreśla znaczenie odpowiedzialnych zakupów, redukcji zbędnych opakowań oraz rozwiązań wielorazowych tam, gdzie jest to bezpieczne i możliwe. Środki higieniczne, niezbędne wyposażenie ochronne i produkty o określonym przeznaczeniu stosuje się zgodnie z wymaganiami, a nie według założonego celu redukcji kilogramów.
+Punktem wyjścia jest hierarchia postępowania z odpadami określona w art. 17 ustawy o odpadach [7]. Zapobieganie powstawaniu odpadu ma pierwszeństwo, ale nie oznacza dopuszczalności każdego rozwiązania wielorazowego. W środowisku świadczeń zdrowotnych ograniczanie ilości odpadów musi być połączone z ochroną przed zakażeniami i narażeniem na substancje niebezpieczne. Światowa Organizacja Zdrowia w materiale o odpadach opieki zdrowotnej [5] podkreśla znaczenie odpowiedzialnych zakupów, redukcji zbędnych opakowań oraz rozwiązań wielorazowych tam, gdzie jest to bezpieczne i możliwe. Środki higieniczne, niezbędne wyposażenie ochronne i produkty o określonym przeznaczeniu stosuje się zgodnie z wymaganiami, a nie według założonego celu redukcji kilogramów.
 
 ### 6.1. Karta decyzji zakupowej
 
@@ -106,6 +106,60 @@ W modelu zajęć uczestnik nie otrzymuje żadnej substancji. Pracuje z fikcyjnym
 
 W analizie należy zaznaczyć, że karta charakterystyki nie zastępuje odpowiedniej klasyfikacji odpadu ani aktualnych wymagań prawnych. Gdy dokument i obowiązująca procedura są niejasne, potrzebna jest weryfikacja przez właściwą osobę. Żadna odpowiedź w ćwiczeniu nie jest instrukcją neutralizacji, mieszania, rozcieńczania ani usuwania rzeczywistego preparatu.
 
+
+## 8. Pracownia F: rejestr powstania, przekazania i potwierdzenia
+
+Odczytaj aktualizację ustawy o odpadach: [tekst jednolity Dz.U. 2026 poz. 1328](https://eli.gov.pl/eli/DU/2026/1328/ogl/pol) [7]. W szczególności art. 66 określa obowiązek ewidencji i wyjątki od niego, a art. 69 dotyczy karty przekazania odpadów i potwierdzenia przejęcia. Nie należy traktować ogólnych wyjaśnień dotyczących zwolnienia z części obowiązków jako zwolnienia z całej ustawy, ani przenosić zasad dotyczących jednego rodzaju odpadu na inny. Pełny zakres obowiązków i ewentualnych wyjątków trzeba sprawdzić dla rodzaju działalności, odpadu i aktualnego stanu prawnego.
+
+W fikcyjnym modelu zakładamy wyłącznie, że odpowiedzialna osoba potwierdziła obowiązek stosowania ewidencji dla jednego określonego strumienia. Nie ustalamy kodu rzeczywistego odpadu, nie wytwarzamy dokumentów BDO w systemie i nie potwierdzamy rzeczywistego uprawnienia żadnego odbiorcy. Celem jest odróżnienie zdarzeń w dokumentacji: powstania odpadu, przygotowania przekazania, transportu i potwierdzonego przejęcia. [Oficjalne informacje BDO o karcie ewidencji](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/58-co-ile-sporzadza-sie-karte-ewidencji-odpadow/) [8] pomagają odróżnić prowadzenie zapisów na bieżąco od okresu objętego kartą. [Wyjaśnienie BDO dotyczące KPO](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/czy-podmiot-przejmujacy-odpad-moze-wystawic-kpo-lub-kpok/) [9] pozwala zaś rozpoznać różne role przekazującego i odbiorcy, z uwzględnieniem odrębności dokumentacji odpadów komunalnych.
+
+| Zdarzenie modelowe | Informacja organizacyjna | Czego sam zapis nie rozstrzyga |
+| --- | --- | --- |
+| Powstanie odpadu | Data, potwierdzony rodzaj i ilość | Czy odpad już opuścił miejsce magazynowania |
+| Przygotowanie dokumentacji przekazania | Identyfikator i powiązanie ze strumieniem | Czy odbiorca faktycznie przejął odpad |
+| Transport | Potwierdzony związek z właściwym dokumentem | Czy odpad został już przyjęty |
+| Przejęcie | Potwierdzona informacja odbiorcy oraz ewentualna różnica masy | Czy inne odpady również przekazano |
+| Korekta rozbieżności | Źródło ustaleń i aktualizacja zgodna z procedurą | Czy rozbieżność wskazuje na naruszenie bez dalszej oceny |
+
+### 8.1. Rachunki bilansowe w syntetycznych kartach
+
+Fikcyjna karta dydaktyczna podaje początkową masę 8 kg i dwa kolejne przyrosty 3 kg oraz 5 kg w ramach tego samego, wcześniej potwierdzonego strumienia. W trakcie okresu potwierdzono przejęcie 10 kg przez odbiorcę, przy założeniu zgodności zapisów i braku dodatkowych zdarzeń. Bilans modelowy wynosi 8 + 3 + 5 − 10 = 6 kg. Jest to zadanie arytmetyczne, nie procedura ważenia rzeczywistego odpadu. Nie mierzymy masy przez otwieranie pojemnika ani dotykanie jego zawartości.
+
+Następna karta podaje 10 kg w dokumencie przekazania, lecz w potwierdzeniu odbioru 9 kg. Różnica wynosi 1 kg, czyli 10% wartości wpisanej przy przygotowaniu przekazania. Uczestnik nie koryguje samodzielnie ilości w systemie ani nie stwierdza, że odpad zniknął. Zaznacza, że potrzebne jest uzgodnienie dokumentacji i odpowiedzialna weryfikacja rzeczywistych danych. Działania w rzeczywistej organizacji muszą odpowiadać obowiązującym wymaganiom oraz uprawnieniom użytkowników. Oba warianty służą kontroli mianowników i chronologii, nie rozstrzyganiu przyczyn rozbieżności.
+
+| Sytuacja | Rachunek modelowy | Ograniczenie |
+|---|---|---|
+| Przyrost masy | 3 + 5 = 8 kg | Wyłącznie dla tego samego strumienia |
+| Masa przed potwierdzonym przejęciem | 8 + 8 = 16 kg | Zakładamy brak innych zdarzeń |
+| Bilans po przejęciu | 16 − 10 = 6 kg | Warunkowa zgodność zapisów |
+| Odchylenie w drugiej karcie | 10 − 9 = 1 kg | Różnica wpisów, nie ustalona przyczyna |
+
+## 9. Pracownia G: kontrola niezgodności i działania zapobiegawcze
+
+W modelu zespoły analizują sześć przypadków, w których celem ochrony środowiska nie można uzasadnić rezygnacji z higieny lub identyfikowalności odpadów. Nie dotykają rzeczywistych materiałów i nie przeprowadzają czynności w gabinecie. W każdym zadaniu wskazują właściwą rolę odpowiedzialną za weryfikację, proponując jedynie bezpieczne działania organizacyjne.
+
+| Karta | Dane modelowe | Odpowiedź dydaktyczna |
+| --- | --- | --- |
+| O1 | Dokument przewozu oznaczono jako przygotowany, brak potwierdzenia przejęcia | Nie uznawać samego przygotowania za zakończenie zdarzenia |
+| O2 | Wpis z poprzedniego roku ma inny kontekst i identyfikator | Nie przenosić automatycznie do nowej karty |
+| O3 | W jednym zestawieniu połączono masy strumieni o odmiennym charakterze | Zachować odrębność danych, wyjaśnić źródło rozbieżności |
+| O4 | Zaproponowano pominięcie niezbędnej ochrony osobistej w celu zmniejszenia zużycia | Nie przyjmować rozwiązania pogarszającego bezpieczeństwo |
+| O5 | Pojemnik utracił oznaczenie, a zawartość jest nieustalona | Nie otwierać ani nie przeklasyfikować na próbę; powiadomić odpowiedzialną osobę i stosować właściwe procedury |
+| O6 | W raporcie odnotowano mniej odpadów, lecz zmieniono zakres ewidencji | Rozróżnić zmianę pomiaru od rzeczywistej poprawy |
+
+Uczestnik przygotowuje notatkę z identyfikatorem fikcyjnego zdarzenia, datą, opisem obserwacji, zakresem niepewności, uzgodnionym dalszym krokiem i informacją o sprawdzeniu skutku. Nie tworzy informacji o wykonanej korekcie, dopóki nie otrzyma odpowiedniego potwierdzenia. W razie zagrożenia dla zdrowia i życia pierwszeństwo ma odpowiednia pomoc i zabezpieczenie sytuacji przez właściwe osoby. Na koniec recenzent wskazuje jeden możliwy błąd dokumentacji i jedno działanie zapobiegawcze, które nie polega na obniżeniu standardu higieny. Oceniana jest poprawność rachunku, identyfikowalność zapisu, zachowanie granic roli oraz bezpieczeństwo. Proponowany próg 6/8 bez błędu krytycznego. Zaliczenie nie zastępuje indywidualnej oceny obowiązków przedsiębiorcy.
+
+
+### 9.1. Audyt wody i energii bez obchodzenia wymagań sanitarnych
+
+W fikcyjnym gabinecie porównujemy dwa okresy kalendarzowe o tej samej długości. W okresie A zarejestrowano 360 litrów zużycia wody i 30 wizyt, w okresie B 400 litrów i 40 wizyt. Wskaźniki wynoszą odpowiednio 12 i 10 litrów na wizytę. Całkowite zużycie wzrosło o 40 litrów, czyli około 11,1%, natomiast wskaźnik na wizytę spadł o około 16,7%. Obie informacje są prawdziwe w modelu. Żadna nie dowodzi zmiany jakości higieny. Na wielkość zużycia mogą wpływać inne czynności, awarie, liczba pracowników i zakres usług. Nie przyjmujemy zatem nakazu dalszego zmniejszania zużycia przez skrócenie mycia rąk lub pomijanie czynności higienicznych.
+
+W drugim arkuszu odnotowano zużycie energii 90 kWh przy trzydziestu wizytach oraz 100 kWh przy czterdziestu wizytach. Wskaźniki wynoszą 3 i 2,5 kWh na wizytę. Zadanie polega na zaproponowaniu sposobu sprawdzenia porównywalności okresów, w tym godzin otwarcia, warunków ogrzewania i zakresu wyposażenia. Nie wolno wyłączać urządzeń potrzebnych do bezpiecznego przechowywania materiałów, wentylacji albo wykonywania uzgodnionych procesów tylko dla obniżenia licznika. Gdy stan techniczny wyposażenia budzi wątpliwości, przekazujemy sprawę właściwej osobie, zamiast samodzielnie ingerować w instalacje.
+
+W karcie końcowej student wskazuje potencjalny obszar do sprawdzenia, na przykład wykrywanie nieuzasadnionych strat wody, sprawdzenie urządzenia pozostającego w trybie gotowości albo lepsze planowanie wykorzystania przestrzeni. Przy każdej propozycji zapisuje warunek bezpieczeństwa i osobę, która jest właściwa do jej oceny. Nie tworzy zalecenia technicznego bez danych. Po wdrożeniu hipotetycznego usprawnienia prosi się o porównanie wskaźników w kolejnym okresie, ale także o odrębną weryfikację wymagań sanitarnych. Jeżeli nie ma dowodu zachowania tych wymagań, spadek wskaźnika środowiskowego nie jest wystarczającym wynikiem.
+
+Źródła w §6 służą ocenie zasady zapobiegania nadmiernemu zużyciu zasobów. Wszystkie liczby z tej pracowni są autorskie i fikcyjne. Nie oznaczają limitów zużycia obowiązujących w rzeczywistym gabinecie ani wzorca prawidłowej ilości wody lub energii.
+
 ## Źródła
 
 1. BDO. [Czy branża beauty podlega pod obowiązek wpisu do BDO?](https://bdo.mos.gov.pl/aktualnosci/czy-branza-beauty-podlega-pod-obowiazek-wpisu-do-bdo/), PL; wyjaśnienie dotyczące drobnych usług i odpadów komunalnych.
@@ -116,6 +170,10 @@ W analizie należy zaznaczyć, że karta charakterystyki nie zastępuje odpowied
 5. WHO. [Health-care waste](https://www.who.int/news-room/fact-sheets/detail/health-care-waste), 24.10.2024, EN; ogólne zasady ograniczania odpadów w ochronie zdrowia, nie przepisy polskie.
 6. ECHA. [Guidance on the compilation of safety data sheets](https://echa.europa.eu/documents/10162/2324906/sds_en.pdf/01c29e23-2cbe-49c0-aca7-72f22e101e20), EN; części 7, 8, 13. Publiczne odsyłacze, nie potwierdzono licencji na reprodukcję.
 
-Źródła odczytano 26.12.2026. Przed zastosowaniem w konkretnym gabinecie zweryfikować status aktów, warunki działalności, klasyfikację i właściwe procedury. Nie przeprowadzono kontroli rzeczywistego lokalu.
+7. Ustawa o odpadach, tekst jedn. Dz.U. 2026 poz. 1328, art. 17–18, 66, 69. [ELI](https://eli.gov.pl/eli/DU/2026/1328/ogl/pol), [PDF tekstu jednolitego](https://eli.gov.pl/api/acts/DU/2026/1328/text/T/D20261328L.pdf), PL; odczyt 26.12.2026.
+8. BDO. [Co ile sporządza się kartę ewidencji odpadów?](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/58-co-ile-sporzadza-sie-karte-ewidencji-odpadow/), PL.
+9. BDO. [Czy podmiot przejmujący odpad może wystawić KPO lub KPOK?](https://bdo.mos.gov.pl/pytania-i-odpowiedzi/czy-podmiot-przejmujacy-odpad-moze-wystawic-kpo-lub-kpok/), PL.
+
+Źródła odczytano 26.12.2026. Tekst jednolity 2023 [4] jest źródłem wcześniejszej wersji, zaktualizowano odsyłacz do tekstu jednolitego 2026 [7]. Przed zastosowaniem w konkretnym gabinecie zweryfikować status aktów, warunki działalności, klasyfikację i właściwe procedury. Nie przeprowadzono kontroli rzeczywistego lokalu.
 
 <!-- subch-v2 -->
