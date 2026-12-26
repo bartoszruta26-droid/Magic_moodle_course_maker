@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="680" viewBox="0 0 1000 680" role="img" aria-labelledby="title desc">
+<title id="title">Dokumentacja: plan, uzgodnienie, zdarzenie i dokument</title><desc id="desc">Cztery odrębne pola P, U, Z, D. Plan nie potwierdza zdarzenia. W razie braku oznacz brak i źródło, nie domyślaj się wykonania.</desc>
+<rect width="1000" height="680" fill="#f7fafc"/><text x="40" y="58" font-family="sans-serif" font-size="33" font-weight="bold" fill="#17344a">Audyt fikcyjnej karty dokumentacyjnej</text>
+<text x="40" y="94" font-family="sans-serif" font-size="19" fill="#334e60">Cztery odrębne pola, jeden zakres uzgodnionych faktów</text>
+<rect x="40" y="130" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="85" cy="175" r="26" fill="#116e65"/><text x="85" y="184" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">P</text>
+<text x="126" y="183" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Plan</text>
+<text x="62" y="241" font-family="sans-serif" font-size="19" fill="#17344a">Co wpisano przed spotkaniem?</text>
+<text x="62" y="275" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Rezerwacja ≠ wykonanie</text>
+<rect x="510" y="130" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="555" cy="175" r="26" fill="#116e65"/><text x="555" y="184" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">U</text>
+<text x="596" y="183" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Uzgodnienie</text>
+<text x="532" y="241" font-family="sans-serif" font-size="19" fill="#17344a">Jaki zakres potwierdzono?</text>
+<text x="532" y="275" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Uzgodnienie ≠ zdarzenie</text>
+<rect x="40" y="325" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="85" cy="370" r="26" fill="#116e65"/><text x="85" y="379" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">Z</text>
+<text x="126" y="378" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Zdarzenie</text>
+<text x="62" y="436" font-family="sans-serif" font-size="19" fill="#17344a">Co potwierdziło źródło?</text>
+<text x="62" y="470" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Brak ≠ odmowa</text>
+<rect x="510" y="325" width="450" height="175" rx="18" fill="#e1ebf2" stroke="#17344a" stroke-width="2"/>
+<circle cx="555" cy="370" r="26" fill="#116e65"/><text x="555" y="379" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#fff">D</text>
+<text x="596" y="378" font-family="sans-serif" font-size="25" font-weight="bold" fill="#17344a">Dokument</text>
+<text x="532" y="436" font-family="sans-serif" font-size="19" fill="#17344a">Jaka wersja i czas wpisu?</text>
+<text x="532" y="470" font-family="sans-serif" font-size="19" font-weight="bold" fill="#17344a">Korekta ≠ nowe zdarzenie</text>
+<rect x="40" y="535" width="920" height="105" rx="18" fill="#17344a"/>
+<text x="65" y="575" font-family="sans-serif" font-size="23" font-weight="bold" fill="#fff">Zachowaj źródło, ślad wersji i granicę wniosku.</text>
+<text x="65" y="609" font-family="sans-serif" font-size="19" fill="#fff">Karta szkolna nie jest diagnozą ani dowodem efektu zdrowotnego.</text></svg>
