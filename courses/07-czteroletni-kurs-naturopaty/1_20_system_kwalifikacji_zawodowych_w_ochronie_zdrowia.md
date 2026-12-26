@@ -181,6 +181,25 @@ Odróżnij pochodzenie dokumentu, treść poświadczenia oraz to, czy dany dokum
 
 **Ćwiczenie:** uzupełnij [kartę zakresu poświadczenia (CSV)](media/1_20_karta_zakresu_poswiadczenia.csv). Dla PD1 nazwij różnicę między pewnością, kto wystawił dokument, a pewnością, co dokładnie zaświadczył. Dla PD3 ułóż jedno pytanie do osoby właściwej do oceny czynności. Zapisuj jedynie fikcyjne identyfikatory scen i uzasadnienie; ćwiczenie nie wymaga wysyłania dokumentów ani danych osoby.
 
+### 4.11. Dokument z innego państwa: pracownia wyboru właściwej ścieżki
+
+Przeprowadź audyt fikcyjnego dokumentu zagranicznego w trzech krokach. Najpierw ustal **cel**: dalsza nauka, porównanie poziomu wykształcenia czy podjęcie określonej działalności zawodowej. Następnie zapisz państwo uzyskania kwalifikacji, państwo docelowe i dokładną nazwę zamierzonej roli. Dopiero wtedy odszukaj właściwe źródło publiczne. Portal Your Europe rozróżnia procedury dotyczące dyplomów akademickich [18] i kwalifikacji zawodowych [19]. Ta sama osoba może potrzebować różnych rozstrzygnięć do różnych celów. Uznanie wykształcenia dla dalszych studiów nie rozstrzyga samo przez się prawa do praktyki medycznej.
+
+**Stacja językowa:** polskie określenie „uznanie kwalifikacji zawodowych” porównaj z angielskim *recognition of professional qualifications* i czeskim *uznávání odborných kvalifikací*. W czeskim serwisie ministerialnym [20] poszukaj pojęcia *regulované povolání* oraz informacji o właściwych organach. Nie tłumacz automatycznie nazwy kursu na nazwę zawodu. W ćwiczeniu nie występujemy z wnioskiem ani nie przesyłamy dokumentów.
+
+| Karta | Materiał fikcyjny | Wzorcowy dalszy krok |
+|---|---|---|
+| U1 | Absolwent uczelni chce zacząć dalsze studia w innym państwie. | Sprawdzić wymagania konkretnej uczelni i właściwego ośrodka informacji akademickiej, a nie rozpocząć procedurę zawodową tylko dlatego, że dyplom dotyczy zdrowia. |
+| U2 | Osoba chce pracować w profesji regulowanej w państwie docelowym. | Ustalić nazwę zawodu według tamtejszych przepisów, właściwy organ i procedurę. Sam poziom EQF ani tłumaczenie dyplomu nie zastępują rozstrzygnięcia. |
+| U3 | Oferta obiecuje „automatyczne uznanie w całej UE” dowolnego certyfikatu szkolenia. | Zweryfikować warunki konkretnego mechanizmu uznania. Nie uogólniać zasad stosowanych do niektórych zawodów na dowolny kurs. |
+| U4 | W wyszukiwarce nie znaleziono nazwy zawodu po polsku. | Sprawdzić różne nazwy używane w państwie docelowym oraz skorzystać z informacji właściwego punktu kontaktowego. Brak wyniku nie dowodzi braku regulacji. |
+| U5 | Fikcyjna decyzja dopuszcza przyjęcie na studia; reklama przedstawia ją jako zgodę na diagnostykę. | Porównać adresata, cel i zakres decyzji z dokładnym twierdzeniem w reklamie. Zapisać nieuprawnione rozszerzenie wniosku. |
+| U6 | Dwa państwa uznają dokument w różnych celach. | Pokazać oddzielne wiersze z państwem i celem każdego rozstrzygnięcia. Nie sumować ich jako jednego międzynarodowego uprawnienia. |
+
+**Próba dokumentacyjna:** użyj sześciu pól: cel, państwo wydania, państwo docelowe, dokładna rola, właściwe źródło i nierozstrzygnięte pytanie. Zapisz przykładowe zdanie dla U5: „Dokument przesądza jedynie sprawę przyjęcia na studia; w dostępnych danych brak podstawy do wniosku o praktyce diagnostycznej”. Na zakończenie zamień się kartą z drugą osobą, która zaznaczy wszystkie słowa rozszerzające zakres dowodu. Przyznaj po jednym punkcie za każde z sześciu pól, ale nie traktuj wyniku jako formalnej walidacji. Jeżeli nie odnotowano państwa docelowego albo celu, karta wymaga uzupełnienia niezależnie od sumy punktów.
+
+Do rzeczywistych spraw stosuj aktualne źródła odpowiednich organów. Nie przesądzaj, czy zawód naturopaty lub inna profesja jest regulowana w określonym kraju na podstawie samego tłumaczenia nazwy. To ćwiczenie nie zastępuje indywidualnej oceny prawnej, nie stanowi uznania kwalifikacji ani nie upoważnia do wykonywania czynności leczniczych.
+
 ## 5. Materiały audiowizualne i źródła internetowe
 
 **Materiał opcjonalny:** [Animacja o Polskiej i Europejskiej Ramie Kwalifikacji](https://www.youtube.com/watch?v=2R-Og_A-KoU), osadzona na [polskojęzycznej stronie IBE PIB o PRK](https://kwalifikacje.gov.pl/indywidualny/wiedza/polska-rama-kwalifikacji/) [9]. Stan kontroli 5 XII 2026: potwierdzono nazwę i identyfikator filmu na stronie wydawcy; odtwarzacz wymagał JavaScriptu. Nie potwierdzono odsłuchu, języka ścieżki audio, napisów ani licencji ponownego użycia. Dostępny jest odnośnik, nie kopia nagrania. Materiał objaśnia ramy w polskim i europejskim kontekście edukacyjnym, nie nadaje uprawnień klinicznych.
@@ -208,3 +227,6 @@ Odróżnij pochodzenie dokumentu, treść poświadczenia oraz to, czy dany dokum
 15. Instytut Badań Edukacyjnych – Państwowy Instytut Badawczy. [Instytucje certyfikujące (IC)](https://kwalifikacje.gov.pl/dla-instytucji/instytucje-certyfikujace/). Części „Co robi IC?” oraz „Ile instytucji minister może upoważnić do nadawania danej kwalifikacji?”. Portal ZSK, PL; odczyt 6 XII 2026.
 16. Komisja Europejska. [European Digital Credentials](https://europass.europa.eu/en/european-digital-credentials). Sekcje Verification and Trust oraz Recognition, EN; odczyt 6 XII 2026.
 17. Komisja Europejska. [Accreditation in the QDR](https://europass.europa.eu/en/stakeholders/qdr/accreditation). Zakres kontroli akredytacji poświadczeń, EN; odczyt 6 XII 2026.
+18. Komisja Europejska. [Recognition of university diplomas](https://europa.eu/youreurope/citizens/education/university/recognition/index_en.htm). Your Europe, EN; odczyt 26 XII 2026. Ścieżka uznawania wykształcenia dla celów edukacyjnych.
+19. Komisja Europejska. [Regulated professions](https://europa.eu/youreurope/citizens/work/professional-qualifications/regulated-professions/index_en.htm). Your Europe, EN; odczyt 26 XII 2026. Ustalanie właściwego trybu uznawania zawodowego i organu.
+20. Ministerstvo školství, mládeže a tělovýchovy. [Uznávání odborných kvalifikací – kontaktní místa](https://uok.msmt.cz/uok/home.php?sec=cr&w=1). CZ; odczyt 26 XII 2026. Przykład terminologii i informacji o kontakcie z właściwym organem; nie źródło decyzji dla konkretnego zawodu.
