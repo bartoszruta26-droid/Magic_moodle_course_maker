@@ -75,6 +75,34 @@ Uczestnik przygotowuje notatkę SBAR: sytuacja, tło, obserwacja i prośba o dal
 
 Karta oceny zawiera sześć kryteriów 0–2: odróżnienie faktu od hipotezy, rozpoznanie pilności, uzyskanie informacji o lekach, uwzględnienie funkcjonowania, poprawne obliczenie czasu CGM oraz przekazanie informacji z poszanowaniem autonomii. Autorski próg zaliczenia symulacji to 10/12 bez błędu krytycznego. Błędem krytycznym jest m.in. opóźnienie pomocy w stanie nagłym lub samodzielna zmiana dawkowania. Po błędzie następuje omówienie i ponowne zadanie o innych danych.
 
+## 7. Pracownia D — czas kalendarzowy i czas zarejestrowany w CGM
+
+W [ADA 2027, rozdział 6, tabela 6.2](https://diabetesjournals.org/care/article/50/Supplement_1/S144/173032/6-Glycemic-Goals-Hypoglycemia-and-Hyperglycemic) [3] rozróżnia się m.in. okres użytkowania urządzenia, udział czasu aktywnego pomiaru i wskaźniki glikemii. [Rozdział 13](https://diabetesjournals.org/care/article/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027) [2] wskazuje potrzebę uwzględniania możliwości korzystania z technologii, wsparcia i indywidualnych potrzeb osoby starszej. W tej pracowni nie korzystamy z rzeczywistych danych CGM ani nie dokonujemy oceny prawidłowości glikemii. Nie wykorzystujemy klinicznych progów, nie dobieramy celów terapeutycznych i nie zmieniamy leczenia.
+
+Fikcyjna karta obejmuje jedną dobę z 1440 minutami okresu kalendarzowego. Przyjmujemy, że model A zawiera 960 minut zarejestrowanych danych oraz 480 minut, o których nie mamy informacji. Wśród zapisanych minut 5% należy do umownie oznaczonej kategorii X. Jest to sztuczna kategoria do rachunków, nie zakres kliniczny. Zapis 960 × 0,05 = 48 minut dotyczy rejestrowanego okresu. Nie jest to 5% pełnej doby, a pozostałych 480 minut nie wolno uznać za czas przypadający do żadnej z kategorii.
+
+| Model | Czas kalendarzowy [min] | Czas danych [min] | Umowna kategoria X [min] | Brak danych [min] |
+|---|---:|---:|---:|---:|
+| A | 1440 | 960 | 48 | 480 |
+| B | 1440 | 1440 | 72 | 0 |
+
+W A pokrycie danymi wynosi 960/1440 ≈ 66,7%, w B 100%. W obu zapisach udział kategorii X w zarejestrowanym czasie wynosi 5%, ale liczba znanych minut jest różna. W A nie wiemy, czy nieobserwowany okres miał podobny rozkład. W B modelowa pełna rejestracja nie przesądza, że dane są wolne od błędów. To nie jest reprezentatywny raport kliniczny i nie służy wyznaczaniu dawek.
+
+## 8. Pracownia E — kontrola metadanych i potrzeb wsparcia
+
+| Karta | Modelowy problem | Właściwe rozróżnienie |
+|---|---|---|
+| GE1 | W modelu A przemnożono 5% przez pełną dobę. | Użyć rzeczywistego czasu danych: 48 minut. |
+| GE2 | Brakujące 480 minut zaliczono do umownej kategorii prawidłowej. | Nie zastępować braku informacji wynikiem. |
+| GE3 | W obu raportach zapisano 5%; uznano, że znany czas jest taki sam. | Wskazać odmienne mianowniki. |
+| GE4 | Fikcyjna osoba zgłosiła trudność w odczytywaniu ekranu. | Odnotować potrzebę wsparcia, bez domniemania zaburzeń poznawczych. |
+| GE5 | Brak informacji o przyczynie przerwy w rejestracji. | Nie przypisywać jej celowemu działaniu osoby. |
+| GE6 | W opisie występuje nagłe ciężkie pogorszenie i brak raportu. | W realnym przypadku zapewnić pilną pomoc, nie czekać na zapis. |
+
+Przygotuj trzyzdaniową notatkę: okres, czas danych i ograniczenie interpretacji. Uwzględnij potrzeby osób o różnym poziomie znajomości urządzenia i nie wymuszaj ujawniania prywatnych informacji. Jeśli rzeczywisty stan wskazuje na zagrożenie, pomoc nie może czekać na komplet danych. Pracownia ocenia rachunki, neutralność i granicę odpowiedzialności.
+
+[H5P — cztery pola odczytu CGM](h5p/09_05_cztery_pola_czasu_cgm.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis §§7–8. Content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności w Moodle. Źródła [2–3] odczytano ponownie 27.12.2026.
+
 ## Bibliografia
 
 1. Endocrine Society. Hormones and Aging: An Endocrine Society Scientific Statement. J Clin Endocrinol Metab. 2023;108(8):1835. https://academic.oup.com/jcem/article/108/8/1835/7192004
