@@ -180,6 +180,146 @@ Dla osoby istotnej klinicznie należy ustalić:
 
 W przypadku nowotworów należy pytać o lokalizację, typ histopatologiczny, wieloogniskowość, obustronność, wiek zachorowania i ewentualne wyniki badań genetycznych. Samo określenie „rak tarczycy” jest niewystarczające, ponieważ rak brodawkowaty, pęcherzykowy i rdzeniasty mają odmienne znaczenie dziedziczne.
 
+#### 3.4.1. 🧩 Pracownia wielowarstwowej mapy rodziny: pokrewieństwo, wspólne otoczenie, opieka i źródło wiadomości
+
+**Cel:** uczestnik oddziela biologiczne pokrewieństwo od relacji rodzinnej, roli opiekuńczej i wspólnego otoczenia, identyfikuje osobę, której dotyczy informacja, oraz osobę, od której informacja pochodzi. Rozumie, że brak wiedzy o biologicznym pochodzeniu nie jest winą rozmówcy, a brak dostępu do danych nie daje podstaw do uznania historii rodzinnej za ujemną. Wszystkie osoby, zdania, identyfikatory i zdarzenia są wymyślone. Nie analizujemy rzeczywistych rodzin, nie prosimy uczestników o własne rodowody, nie pozyskujemy danych krewnych, nie kontaktujemy się z osobami trzecimi, nie obliczamy prawdopodobieństwa konkretnej choroby, nie rozpoznajemy zespołów dziedzicznych ani nie zlecamy badań.
+
+##### 📚 Dlaczego nazwa relacji nie wystarcza?
+
+Wywiad rodzinny w endokrynologii może wspierać rozumienie biologicznej historii rodziny i jednocześnie ujawniać ważny kontekst życia osoby: wspólne środowisko, opiekę, pomoc w komunikowaniu informacji, sposób dostępu do dokumentów. Są to odrębne zadania. Uczestnictwo w tej samej rodzinie nie wymaga pokrewieństwa biologicznego, a pokrewieństwo biologiczne nie dowodzi wspólnego wychowywania, aktualnego kontaktu, zgody na udostępnianie informacji ani podobnych warunków życia.
+
+Słowa „mama”, „tata”, „brat”, „siostra”, „ciocia” są w rozmowie wieloznaczne. Mogą opisywać relację biologiczną, społeczną, prawną, wychowawczą, a czasem sposób zwracania się do bliskiej osoby. Uczeń może prawidłowo rozumieć rodzinę w codziennym języku, lecz błędnie przenieść jedno z tych słów do pola pokrewieństwa biologicznego. Nie zakładamy rodzaju relacji na podstawie nazwiska, wyglądu, wspólnego domu lub sposobu przedstawienia osoby. Jeżeli dla celu wywiadu znaczenie ma konkretny rodzaj pokrewieństwa, można nazwać ten cel i pozostawić możliwość odpowiedzi „nie wiem” lub „nie chcę o tym mówić”. Nie zmuszamy do ujawnienia pochodzenia, szczegółów adopcji, dawstwa materiału rozrodczego ani historii rodziny.
+
+Profesjonalne poradnictwo genetyczne posługuje się uzgodnioną nomenklaturą rodowodów. Aktualizacja zasobu National Society of Genetic Counselors z 2022 r. kładzie nacisk na precyzyjne, szanujące osoby rozróżnianie informacji o płci i tożsamości oraz na właściwe przedstawienie statusu nosicielstwa. Nie można z rysunku lub nazwy relacji automatycznie wyprowadzać wszystkich tych informacji. Mapa opisana w kolejnych ćwiczeniach wykorzystuje wyłącznie litery i umowne nazwy pól; nie jest standardowym klinicznym rodowodem, nie zastępuje konsultacji genetycznej. Pozwala nauczyć się logiki relacji bez kodowania osób przy pomocy nieadekwatnych symboli.
+
+| Oś opisu | Pytanie, na które odpowiada | Czego nie rozstrzyga |
+|---|---|---|
+| Biologiczna | Czy i jaką relację biologiczną podano? | Wspólnego zamieszkiwania, więzi emocjonalnej lub opieki. |
+| Opiekuńcza/społeczna | Jaką rolę pełni dana osoba w życiu rozmówcy? | Pokrewieństwa biologicznego, automatycznego uprawnienia do danych. |
+| Otoczenie i czas | Czy opisano wspólne środowisko w określonym okresie? | Wystąpienia choroby ani identycznej ekspozycji. |
+| Informacyjna | Kto wypowiedział zdanie i kogo ono dotyczy? | Wiarygodności rozpoznania bez zbadania źródła. |
+| Dostęp i zgoda | Jaki zakres rozmowy został zaakceptowany? | Zgody innych osób lub ich prawa do dokumentacji. |
+
+Przydatne są trzy odrębne informacje: „relacja nieustalona”, „relacja została opisana jako niebiologiczna” i „rozmówca nie chce opisywać relacji”. Nie można stosować tych etykiet wymiennie. Pierwsza wskazuje brak wiedzy w zakresie aktualnego zapisu, druga dodatnią informację o rodzaju więzi, trzecia granicę rozmowy. Żadna sama w sobie nie jest ujemnym wywiadem o chorobie. Ochrona informacji rodzinnej obejmuje także szacunek dla osób żyjących i zmarłych, których historie bywają przekazywane w niepełnej lub sprzecznej postaci. W dydaktyce nie potrzebujemy żadnych identyfikujących danych.
+
+```mermaid
+flowchart TD
+ A["Wypowiedź o osobie bliskiej"] --> B["Osoba, o której mówi relacja"]
+ A --> C["Osoba przekazująca informację"]
+ B --> D["Relacja biologiczna: znana lub nieustalona"]
+ B --> E["Relacja opiekuńcza/społeczna: odrębna"]
+ D --> F["Zakres wiedzy o historii zdrowotnej"]
+ E --> G["Zakres wsparcia i wspólnego otoczenia"]
+ C --> H["Pochodzenie informacji i zgoda na zakres rozmowy"]
+ F --> I["Notatka bez domysłów"]
+ G --> I
+ H --> I
+```
+
+*Rysunek 3.4.1-A. Autorski schemat metodologiczny, nie rodowód kliniczny. Alternatywa tekstowa: odróżnij osobę opisywaną od osoby przekazującej wiadomość. Osobno zapisz rodzaj relacji biologicznej i relację opiekuńczą/społeczną, zakres wiedzy, wsparcia i wspólnego otoczenia. Źródło i dopuszczony zakres rozmowy stanowią osobną warstwę. Wynik to notatka bez domysłów i bez automatycznych wniosków o chorobie.*
+
+##### 🗂️ Stanowisko A. Dwie mapy i jedna nazwa „rodzina”
+
+Prowadzący przekazuje papierowe karty osób P (osoba opisywana), M (osoba wychowująca P), B (biologiczny rodzic P, zgodnie z opisem), K (dziecko M z innej relacji) oraz R (pełne biologiczne rodzeństwo P zgodnie z podanym opisem). Nie ma żadnych imion, płci, rzeczywistych rozpoznań ani danych kontaktowych. Instruktor deklaruje, że P wychowywała się z M i K w jednym domu przez wskazany umowny okres W1. B i R nie mieszkali z P w tym czasie. Wszyscy pojawiają się w opisie rodziny, lecz z różnych powodów.
+
+Pierwsza karta, oznaczona EDU-BIO, służy wyłącznie opisowi podanych zależności biologicznych. Druga, EDU-OTOCZ, służy opisowi wspólnego otoczenia i relacji opiekuńczej w okresie W1. Nie zamieniamy jednej mapy na drugą. W pierwszej odnotowujemy B i R jako biologicznych krewnych według danych zadania; w przypadku M i K nie wpisujemy pokrewieństwa bez dodatkowych informacji. Druga mapa obejmuje M i K jako osoby wspólnego otoczenia; M pełniła określoną rolę wychowawczą. Nie przypisujemy B i R tego samego środowiska tylko dlatego, że są krewnymi biologicznymi.
+
+| Osoba | Relacja biologiczna do P, według opisu | Wspólne otoczenie W1 | Rola opiekuńcza według opisu |
+|---|---|---|---|
+| M | Nieustalona | Tak | Podano rolę wychowawczą |
+| B | Rodzic biologiczny | Nie | Nie podano |
+| K | Nieustalona | Tak | Nie podano |
+| R | Pełne rodzeństwo biologiczne | Nie | Nie podano |
+
+**Rozwiązanie błędnej notatki:** „P nie wychowywała się z rodziną, ponieważ nie mieszkała z krewnymi biologicznymi”. Zdanie eliminuje relacje społeczne, które są prawdziwą częścią opisu. Poprawna notatka w modelu brzmi: „W okresie W1 P mieszkała z M i K; M pełniła rolę wychowawczą. Osobno podano relację biologiczną B i R, którzy nie mieszkali z P w W1”. Nie oceniamy wartości żadnej więzi ani nie staramy się rozstrzygnąć, kto „jest prawdziwym rodzicem”. Każda nazwa dotyczy określonej osi opisu.
+
+Wariant B: w późniejszym okresie W2 P mieszka z R, natomiast nie mieszka już z M i K. Uczestnik aktualizuje tylko mapę otoczenia z oznaczeniem W2. Nie zmienia biologicznego pokrewieństwa, ponieważ zmiana adresu nie jest zmianą tej relacji. Nie wyprowadza też podobieństwa warunków obu domów. Wspólne mieszkanie jest jednym faktem, a poszczególne zachowania lub narażenia wymagają osobnego opisu. Na końcu prowadzący pyta, czy „rodzina biologiczna” i „dom W1” to zbiory o identycznym składzie. Odpowiedź: nie, w tym modelu są różne, lecz obie kategorie są właściwe dla konkretnych pytań.
+
+##### 💬 Stanowisko B. Pytanie o zakres bez nacisku
+
+Materiał składa się z czterech krótkich, fikcyjnych odpowiedzi rozmówców. Uczestnik wybiera pytanie wyjaśniające tylko wtedy, gdy pomaga ono osiągnąć cel edukacyjny, zachowuje szacunek i nie wymaga nadmiarowych szczegółów. W scenariuszach nie występują informacje o chorobach rzeczywistych osób.
+
+| Karta | Wypowiedź P | Reakcja, której należy unikać |
+|---|---|---|
+| B1 | „Mówię o osobie, która mnie wychowała”. | „Czyli to nie jest Pani rodzina”. |
+| B2 | „Nie wiem, czy mamy wspólnego biologicznego rodzica”. | „Na pewno nie, wpiszę brak pokrewieństwa”. |
+| B3 | „Wiem, ale nie chcę opowiadać o tej części rodziny”. | „Musi Pan odpowiedzieć, bo inaczej wywiad jest bezwartościowy”. |
+| B4 | „Mam dwoje rodziców, ale nie wiem, które informacje są potrzebne”. | „Proszę podać wszystkie historie i nazwiska”. |
+
+W B1 właściwe jest potwierdzenie rozumienia: „Dziękuję, rozumiem, że mówi Pani o osobie pełniącej rolę wychowawczą”. Jeśli rzeczywiście potrzebny jest opis biologicznego pokrewieństwa, można wyjaśnić odrębny cel pytania, bez podważania wartości rodziny: „W tej części ćwiczenia rozróżniamy informacje o wspólnym wychowaniu i biologicznym pokrewieństwie. Czy chce Pani opisać ten drugi zakres, jeśli go zna?”. W notatce zachowujemy rolę opiekuńczą i niewypełnione pole biologiczne; nie obniżamy jakości ważnej już uzyskanej informacji.
+
+W B2 wiadomo jedynie, że rozmówca nie wie, czy istnieje wspólny biologiczny rodzic. Kod w ćwiczeniu: NU-R (nieustalona relacja). Nie rozstrzygamy, czy osoby są pełnym lub przyrodnim rodzeństwem albo niespokrewnione biologicznie. W B3 kod OD-R oznacza odmowę opisu relacji na tym etapie. Nie próbujemy obejść jej, pytając inną osobę z otoczenia. Nie zamieniamy wypowiedzi „wiem, ale nie chcę powiedzieć” na „nie wiem”. W B4 najpierw opisujemy cel i prosimy o zakres, który osoba chce omówić. Dane potrzebne do konkretnego pytania nie oznaczają konieczności zebrania historii każdego członka rodziny.
+
+**Przykład rozwiązany, zapis neutralny:** „Osoba P wskazuje M jako rodzica wychowującego. Relacja biologiczna nieustalona w tej rozmowie (NU-R). Osoba P nie chce opisywać drugiej gałęzi relacji (OD-R). Można zapisać tę granicę bez utraty dotychczasowych informacji”. Powyższe kody są dydaktyczne, nie formalne oznaczenia medyczne.
+
+W ćwiczeniu w parach jedna osoba wybiera kartę, druga pisze krótką reakcję neutralną i notatkę. Następnie zamieniają się rolami. Nie odgrywają własnych historii rodzinnych, nie pytają o fakty z życia partnera ćwiczenia. Jeśli ktoś nie chce wypowiadać fikcyjnej kwestii na głos, wybiera wariant pisemny albo pracę indywidualną. Prowadzący ocenia trafność rozróżnienia, a nie stopień osobistego ujawnienia lub ekspresję emocjonalną.
+
+##### 📨 Stanowisko C. Kto mówi, o kim wiadomość i czyje dotyczy rozpoznanie?
+
+Fikcyjna karta F zawiera trzy wypowiedzi. W pierwszej P relacjonuje, że osoba O kiedyś powiedziała o „problemie z gruczołem” u osoby R. Nie ma rodzaju gruczołu, dokumentu ani czasu. Druga wypowiedź pochodzi od R, która w osobnym scenariuszu mówi o swoim „problemie oznaczonym G1”; w ćwiczeniu G1 nie jest nazwą choroby ani rzeczywistego rozpoznania. Trzeci zapis, dokument D, dotyczy samej O, a nie R. W D również pojawia się etykieta G1.
+
+Uczeń ma zbudować tabelę, która rozróżnia autora relacji, osobę opisywaną, typ przekazu oraz zakres informacji.
+
+| Wpis | Źródło | Opisywana osoba | Treść i ograniczenie |
+|---|---|---|---|
+| F1 | P przekazuje słowa O | R | Nieprecyzyjny opis, pośrednia relacja |
+| F2 | R | R | Samoopis G1, nadal nie dokument rozpoznania |
+| D | Fikcyjny dokument dotyczący O | O | Etykieta G1 O, nie R |
+
+**Modelowa odpowiedź:** dokument D nie potwierdza informacji F2 dotyczącej R tylko dlatego, że kod G1 jest identyczny. Dotyczy innej osoby. F1 nie staje się bezpośrednim samoopisem R przez połączenie z późniejszym F2; są to odrębne relacje. Można je zestawić w tej samej notatce, zachowując pochodzenie i ograniczenie każdej. Informacja szczegółowa może pochodzić od kogoś, kto dobrze zna rodzinę, a mimo to nie mieć pewności co do nazwy rozpoznania. Nie utożsamiamy wiarygodności uczestnika z wiarygodnością konkretnej informacji.
+
+Następnie na kartach P i O pojawia się zapis o wspólnym domu w okresie T, a na karcie R informacja o biologicznym pokrewieństwie z P. Ani wspólny dom O i P, ani pokrewieństwo R z P nie przesądza, że G1 jest tym samym stanem u każdej osoby. Zadanie nie pozwala obliczać ryzyka klinicznego i nie dostarcza diagnozy. Zapisujemy jedynie, które relacje i które źródła dotyczą kodu G1. Jeżeli ktoś chciałby wpisać „dwa potwierdzone zachorowania w rodzinie”, należy wyjaśnić, że kod w dokumencie i kod w samoopisie nie są dwoma potwierdzonymi rozpoznaniami oraz że kategoria „rodzina” musi być sprecyzowana względem celu zestawienia.
+
+##### 🕒 Stanowisko D. Pokrewieństwo pozostaje, okres i dostęp do informacji się zmieniają
+
+Przygotuj trzy kartoniki okresów P0, P1, P2. W każdym występuje osoba R, określona przez prowadzącego jako biologiczne rodzeństwo P. W P0 nie ma kontaktu z R, w P1 P otrzymuje od trzeciej osoby wiadomość o R, w P2 P rozmawia z R, ale R nie chce poruszać tematów zdrowotnych. Żaden kartonik nie zawiera danych o chorobach. Zadaniem jest opis dostępności wiedzy, a nie klasyfikowanie ryzyka.
+
+W okresie P0 pokrewieństwo było podane, ale nie było kontaktu. W P1 pojawiła się możliwość uzyskania pośredniej relacji, chociaż jej konkretna treść zdrowotna wciąż nie jest podana. W P2 odbyła się rozmowa, ale nie obejmowała historii zdrowotnej. Trzy okresy różnią się kanałem komunikacji, nie zmieniają relacji biologicznej. W P2 nie możemy zatem wypełnić pola „brak choroby”; można zapisać „rozmowa odbyła się, temat zdrowia nie został omówiony”. Nie oznacza to, że rozmowa była nieudana. Szacunek dla odmowy jest jednym z celów kompetencji komunikacyjnej.
+
+Uczestnik tworzy krótkie podsumowanie, w którym używa trzech zdań: „R jest podaną osobą biologicznie spokrewnioną z P. Dostęp do informacji o R zmieniał się w różnych okresach. Aktualnie zakres historii zdrowotnej R pozostaje nieustalony”. W czwartym zdaniu można wskazać, że rozmowa z R nie stwarza automatycznego uprawnienia do pozyskania dokumentów. Nie przesyłamy danych, nie proponujemy wyszukiwania krewnych, nie przeprowadzamy rzeczywistego kontaktu.
+
+##### ✅ Zadania samodzielne, klucz i rubryka
+
+1. W modelu Z osoba A wychowywała P, B jest podanym biologicznym krewnym, C mieszka z P obecnie. Nie podano innych relacji. Zbuduj osobną mapę biologiczną, opiekuńczą i obecnego otoczenia. Nie dopisuj danych.
+2. P mówi „nie wiem, czy R jest biologicznym rodzeństwem”, a później „nie chcę opowiadać o R”. Sformułuj dwa odrębne wpisy i neutralną odpowiedź na drugą wypowiedź.
+3. W notatce D autor opisuje M. R mówi o podobnym problemie u siebie, używając tego samego słowa. Wyjaśnij, czego D nie dowodzi, oraz zapisz źródło obu relacji.
+4. P kontaktowała się z R w okresie T1, nie kontaktowała się w T2; w obu podano tę samą relację biologiczną. Wyjaśnij, co można zmienić w mapie i co pozostaje nieustalone w zakresie zdrowia R.
+
+**Klucz:** 1. Biologiczna: B, relacje A/C nieustalone; opiekuńcza: A; wspólne obecne otoczenie: C. Nie wiemy, czy A/B obecnie mieszkają z P. 2. Pierwszy zapis oznacza nieustalenie rodzaju relacji, drugi granicę dalszej rozmowy; odpowiedź „Rozumiem, nie musimy rozwijać tego tematu”. Odmowa nie jest dodatnim lub ujemnym wywiadem. 3. D opisuje M, nie potwierdza rozpoznania R; zapis D — dokument o M; wypowiedź R — samoopis R. 4. Aktualizuje się mapę kontaktu z zakresem okresu, nie relację biologiczną; stan zdrowia nadal nieznany bez stosownej informacji.
+
+| Kryterium | Punkty |
+|---|---:|
+| 1: trzy rozdzielone mapy | 3 |
+| 2: brak wiedzy, odmowa i neutralna reakcja | 3 |
+| 3: dwa źródła i granica dowodu | 3 |
+| 4: zakres czasowy, zachowanie relacji biologicznej, nieustalona historia | 3 |
+| Razem | 12 |
+
+Punkt przyznaje się za każdy poprawnie opisany element. Utrata rozróżnienia między osobami, wymuszenie odpowiedzi lub przypisanie rozpoznania bez danych wymagają omówienia i ponownego ćwiczenia wyłącznie na fikcyjnej kartotece.
+
+##### 🧩 Specyfikacja ćwiczenia interaktywnego
+
+To pełna specyfikacja dydaktyczna, nie działający H5P. Nie potwierdzono zgodnego wzorca pakietu ani narzędzia w kursie. Typ proponowany H5P.QuestionSet + H5P.MultiChoice, wersje zależności do ustalenia przed przygotowaniem pliku. Jedna odpowiedź trafna i dwa dystraktory z informacją zwrotną, po 1 pkt, 0–6, bez limitu czasu, możliwość powtórki, pełna wersja tekstowa:
+
+1. Wspólne wychowywanie: A dowód pokrewieństwa (nie); **B odrębna relacja społeczna** (tak); C dowód jednakowego zdrowia (nie).
+2. „Nie wiem, czy mamy wspólnego rodzica”: **A relacja nieustalona** (tak); B niespokrewnieni (nie); C pełne rodzeństwo (nie).
+3. „Nie chcę opisywać tej relacji”: A brak choroby (nie); B zgoda domyślna (nie); **C granica rozmowy** (tak).
+4. Dokument opisuje M, relacja R dotyczy R: A dokument potwierdza oba (nie); **B zachować dwa źródła i dwie osoby** (tak); C złączyć według wspólnej nazwy (nie).
+5. Wspólne otoczenie zmieniło się między T1 i T2: **A aktualizować zakres czasu otoczenia** (tak); B zmienić pokrewieństwo (nie); C przyjąć identyczną historię zdrowia (nie).
+6. Rozmowa odbyła się, ale osoba nie omawiała zdrowia: A wywiad ujemny (nie); B wywiad dodatni (nie); **C brak danych w zakresie zdrowotnym** (tak).
+
+##### 🔗 Literatura dodatkowa i publiczne multimedia
+
+Bennett RL, French KS, Resta RG, Austin J. *Practice resource-focused revision: Standardized pedigree nomenclature update centered on sex and gender inclusivity.* J Genet Couns. 2022;31(6):1238–1248. [NSGC, publikacja źródłowa](https://pubmed.ncbi.nlm.nih.gov/36106433/). CDC, [About Family Health History](https://www.cdc.gov/family-health-history/about/) i [Family Health History and Your Child](https://www.cdc.gov/family-health-history/family-health-history-and-you/family-health-history-and-your-child.html) — publiczne zasoby o znaczeniu informacji niepełnej i różnych sposobach opisu historii rodziny, kontekst amerykański. Nie wykorzystujemy podanych tam zaleceń klinicznych ani ścieżek prawnych w polskim ćwiczeniu. Dostęp 26.12.2026.
+
+| Autor i materiał | Data, język, typ | Propozycja dydaktyczna |
+|---|---|---|
+| Genomics Education Programme NHS, [Taking a Genetic Family History – The Conversation](https://www.youtube.com/watch?v=hDSXdVL6VS0) | 21.12.2017, EN, film szkoleniowy UK | Analiza sposobu rozmowy; nie przenosić szczegółów choroby, symboli ani dawnego standardu do obecnego modelu. |
+| Aishwarya Arjunan, Expecting Health / National Genetics Education and Family Support Center, [Your Genetics Journey: Family Health History](https://www.youtube.com/watch?v=IyXcuvdUiE8) | 28.09.2021, EN, film edukacyjny USA | Znaczenie rozumienia celu zbierania informacji rodzinnych; opis wskazuje dostępność transkryptu. |
+| Dena Goldberg, [How to Collect Your Family Health History: A Genetic Counselor Explains](https://www.youtube.com/watch?v=TLbOCCSEIcc) | 21.07.2025, EN, poradnik autorki z kontekstem komercyjnym | Temat wiedzy niepełnej, adopcji, dawstwa i niechęci do rozmowy; nie traktować jako niezależnych wytycznych ani zachęty do kontaktowania rodzin. |
+
+Sprawdzono publiczne tytuły, autorów, daty i opisy, nie pełne odtworzenie i nie dostęp regionalny. Licencji pozwalającej kopiować nie potwierdzono, pozostawiono linki. Nie znaleziono w tym przebiegu sprawdzonych filmów PL/CZ/SK/RU/ZH o identycznym zakresie, nie użyto przypadkowych adresów. Diagramy i karty są autorskie; lekcja ma pełną wersję tekstową i nie wymaga odtwarzania multimediów lub ujawniania historii rodzinnej.
+
 ## 4. Zasady prowadzenia rozmowy o chorobach rodzinnych
 
 ### 4.1. Rozpoczynanie od pytań otwartych
