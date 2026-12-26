@@ -1,0 +1,71 @@
+::NATU_102_01_01::Suma kwadratów w A przed zmianą {
+=6#Trzy plus jeden plus dwa
+~7#To suma kół
+~5#To suma symboli na M
+}
+
+::NATU_102_01_02::P3 po T1 {
+=1#M jest pierwszą kartką
+~3#To L przed zmianą
+~2#To liczba kwadratów na N
+}
+
+::NATU_102_01_03::Co zachowuje T2 {
+=Wszystkie cztery odpowiedzi#Definicje i dane są identyczne
+~Tylko P3#Pozostałe pytania też bez zmian
+~Żadnej odpowiedzi#Zmieniono tylko nazwy
+}
+
+::NATU_102_01_04::P2 po T3 {
+=9#Dodano dwa koła do M
+~7#To pierwotna suma
+~11#Dodano dwa a nie cztery
+}
+
+::NATU_102_01_05::Ile poprawnych pól ma V1 {
+=5/8#Trzy pierwotne i dwa T1
+~3/4 jako wszystkie pola#To tylko jedna reprezentacja
+~7/8#To V2
+}
+
+::NATU_102_01_06::Ile poprawnych pól ma V2 {
+=7/8#Cztery pierwotne i trzy T1
+~5/8#To V1
+~8/8#P2 T1 błędne
+}
+
+::NATU_102_01_07::Które pole pogorszyła V2 {
+=P2 T1#Siedem zmieniło się na błędne osiem
+~P1 T1#To naprawa
+~P3 T1#To naprawa
+}
+
+::NATU_102_01_08::Ile poprawnych relacji mają V1 i V2 {
+=Po 3/4#Relacje liczymy osobno
+~V1 4/4 i V2 3/4#V1 P3 nie zachowuje wymaganej relacji
+~V1 5/8 i V2 7/8#To poprawne pola
+}
+
+::NATU_102_01_09::Ile pytań ma obie odpowiedzi poprawne w V2 {
+=3/4#P1 P3 P4
+~7/8#To liczność pól
+~4/4#P2 T1 błędne
+}
+
+::NATU_102_01_10::Zakres sumy w Z z1 {
+=5–9#T może mieć od zera do czterech
+~5#To tylko znana część
+~7#Nie znamy prawdopodobieństwa
+}
+
+::NATU_102_01_11::Suma w Z z2 {
+=6#Dwa plus trzy plus jeden
+~5#To znana część z1
+~9#To górna granica z1
+}
+
+::NATU_102_01_12::Jak traktować Z z3 {
+=Konflikt reguły i zapisu#Reguła dopuszcza do czterech
+~Automatycznie wynik dziesięć#Nie potwierdzono poprawki
+~Zmienić pięć na cztery#Nie znamy przyczyny sprzeczności
+}

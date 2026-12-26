@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" role="img" aria-labelledby="title desc">
+<title id="title">Cztery warstwy kontroli odpowiedzi</title><desc id="desc">Pytanie określa niezmienniki, źródło opisuje karty, porównanie rozdziela poprawność i zgodność, korekta zachowuje historię.</desc>
+<rect width="1000" height="500" rx="24" fill="#eef5f7"/>
+<text x="50" y="58" font-family="sans-serif" font-size="32" fill="#142b42" font-weight="bold">PYTANIE • WYNIK • KOREKTA</text>
+<g font-family="sans-serif" fill="#fff">
+<rect x="45" y="100" width="430" height="140" rx="18" fill="#23536e"/><text x="70" y="145" font-size="26" font-weight="bold">1 PYTANIE</text><text x="70" y="182" font-size="22">Suma ≠ pierwsza kartka</text><text x="70" y="211" font-size="18">T1 zmienia P3</text>
+<rect x="525" y="100" width="430" height="140" rx="18" fill="#275f61"/><text x="550" y="145" font-size="26" font-weight="bold">2 ŹRÓDŁO</text><text x="550" y="182" font-size="22">V1: 5/8; V2: 7/8</text><text x="550" y="211" font-size="18">Sprawdź każdą kartę</text>
+<rect x="45" y="270" width="430" height="140" rx="18" fill="#5a477f"/><text x="70" y="315" font-size="26" font-weight="bold">3 PORÓWNANIE</text><text x="70" y="352" font-size="22">Trzy naprawy, jedna regresja</text><text x="70" y="381" font-size="18">Relacje po 3/4</text>
+<rect x="525" y="270" width="430" height="140" rx="18" fill="#8b4d37"/><text x="550" y="315" font-size="26" font-weight="bold">4 KOREKTA</text><text x="550" y="352" font-size="22">Z1 5–9; Z2 6; Z3 konflikt</text><text x="550" y="381" font-size="18">Zachowaj ślad i zakres</text>
+</g>
+<text x="50" y="460" font-family="sans-serif" font-size="18" fill="#142b42">Papierowa gra • nie jest testem rzeczywistej AI • opracowanie własne</text>
+</svg>
