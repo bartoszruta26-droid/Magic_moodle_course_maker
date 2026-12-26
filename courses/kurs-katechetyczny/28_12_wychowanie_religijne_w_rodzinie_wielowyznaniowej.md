@@ -47,6 +47,31 @@ flowchart TD
 
 Opis alternatywny: ustal źródło, role i potrzeby, wysłuchaj dziecka, sprawdź bezpieczeństwo. W przypadku zagrożenia priorytetem jest właściwa pomoc. W bezpiecznych warunkach można rozważać uzgodnienia, bez przypisywania sobie kompetencji sądu lub władzy kościelnej.
 
+### 3.1. Pracownia C — zakres norm łacińskich i wschodnich
+
+W [Kodeksie kanonów Kościołów wschodnich, kan. 813–816](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [6] oraz [Acta Apostolicae Sedis 82 (1990), s. 1224](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1224) [7] istnieją normy dotyczące małżeństw mieszanych przynależnych do właściwego porządku wschodniego. Kan. 814 rozróżnia zapewnienie i przyrzeczenie strony katolickiej, poinformowanie drugiej strony oraz pouczenie obu stron o właściwych celach i przymiotach małżeństwa. Kan. 815 odsyła do prawa partykularnego każdego Kościoła sui iuris w zakresie sposobu składania i wykazywania wymaganych oświadczeń. Kan. 816 odnosi się do pomocy duszpasterskiej i wspierania jedności rodziny. Nie jest to podstawa do automatycznego orzekania o sytuacji danej rodziny. W szczególności nie traktujemy KPK i CCEO jako dwóch równoległych instrukcji, z których osoba prowadząca dowolnie wybiera.
+
+W [KPK, kan. 1086 oraz 1124–1125](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html) [2] należy rozróżnić przeszkodę różnej religii w rozumieniu kanonicznym (między stroną katolicką objętą normą i osobą nieochrzczoną) od małżeństwa mieszanego dwóch osób ochrzczonych. Nie utożsamiamy obu pojęć. W dydaktyce stosujemy fikcyjne opisy, bez ustalania ważności chrztów konkretnych wspólnot, skutków prawnych czy potrzeby dyspensy w realnej sprawie. Potrzebny jest właściwy aktualny tekst i kompetentna konsultacja z uwzględnieniem zmian w prawie.
+
+| Karta | Dane w scenariuszu | Właściwe pytanie |
+|---|---|---|
+| K1 | Jedna strona należy do Kościoła łacińskiego, druga do innej wspólnoty chrześcijańskiej; oba chrzty w modelu potwierdzone. | Ustal zakres KPK 1124–1125, nie przypisuj obu identycznego przyrzeczenia. |
+| K2 | W modelu strona katolicka należy do Kościoła wschodniego sui iuris. | Ustal właściwe prawo, w tym CCEO 813–816 i prawo partykularne. |
+| K3 | Brak danych o chrzcie drugiej strony. | Nie przypisuj bez sprawdzenia konkretnego reżimu prawa. |
+| K4 | Z augustyniańskiego komentarza wyprowadzono współczesną normę partykularną. | Oddziel źródło teologiczne, aktualny akt prawny i uprawnioną interpretację. |
+| K5 | Wpisano, że obie osoby złożyły takie samo przyrzeczenie zgodnie z kan. 814. | Sprawdź literalnie role strony katolickiej, drugiej strony i obu stron. |
+| K6 | Pytanie dotyczy skutków cywilnych i praw rodzicielskich. | Nie zastępuj prawa cywilnego normą kanoniczną. |
+
+Przygotuj trzy rubryki: oznaczenie źródła, jego rzeczywisty zakres, fakt, którego jeszcze nie ustalono. W lekturze łacińskiej oznacz różne czasowniki i podmioty w kan. 814. Nie twórz własnego autorytatywnego przekładu; objaśnienie po polsku jest dydaktyczną parafrazą, nie orzeczeniem.
+
+### 3.2. Pracownia D — wolność religijna i plan rozmowy edukacyjnej
+
+W [Dignitatis humanae 2 i 5](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) [8] przedstawiono ochronę przed przymusem w sprawach religijnych oraz odpowiedzialność rodziny za wychowanie. [Konwencja o prawach dziecka, art. 12 i 14](https://www.unicef.org/child-rights-convention/convention-text) [5] uwzględnia głos dziecka i jego rozwijającą się zdolność do samodzielnych decyzji. Zestawienie źródeł nie oznacza zrównania wszystkich porządków prawnych. W zajęciach tworzymy projekt prezentacji dwóch tradycji z wyraźnie oddzielonymi opisami; nie żądamy, aby dziecko rozstrzygało trudny spór między dorosłymi.
+
+Na fikcyjnej karcie zapisano, że rodzina chce otrzymać wyjaśnienie różnic między dwiema wspólnotami religijnymi. Student proponuje dwie niezależne kolumny: co wynika z odpowiedniego dokumentu danej wspólnoty i co wymaga dalszej weryfikacji. Nie opisuje cudzej tradycji jedynie przez polemikę. Druga osoba recenzuje tekst pod kątem nieuzasadnionych uogólnień, trzecia sprawdza czytelność, dostępność i poszanowanie głosu odbiorcy. Żadne z tych zadań nie wymaga osobistej deklaracji wiary. 
+
+Jeżeli fikcyjna informacja dotyczy zagrożenia lub przemocy, symulowana analiza kończy się rozpoznaniem pierwszeństwa właściwej pomocy. W realnej sytuacji bezpośredniego zagrożenia należy wezwać pomoc, a nie nakłaniać do porozumienia z osobą stwarzającą zagrożenie. Przed wykorzystaniem materiału w kursie wymagana jest niezależna weryfikacja prawna, teologiczna i pedagogiczna.
+
 ## 4. H5P — mapa rozmowy i odpowiedzialności
 
 [Interaktywny H5P do pilotażu](h5p/28_12_mapa_rodziny_wielowyznaniowej.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: źródło, role, głos dziecka, ochrona. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle.
@@ -62,5 +87,9 @@ Student przygotowuje plan odpowiedzialnej komunikacji dotyczący wybranej fikcyj
 3. KPK. [Kodeks w języku rosyjskim](https://www.vatican.va/archive/cod-iuris-canonici/russian/codex-iuris-canonici_russian.pdf#page=440), kan. 1124–1125, RU; odsyłacz do tekstu wydawcy.
 4. Konstytucja RP. [Rozdział II, art. 48 i 53](https://www.sejm.gov.pl/prawo/konst/Polski/2.htm), PL.
 5. UNICEF. [Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text), art. 12, 14, 19, EN.
+
+6. CCEO. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html), kan. 813–816, LA.
+7. AAS 82 (1990), [s. 1224](https://www.vatican.va/archive/aas/documents/AAS-82-1990-ocr.pdf#page=1224), LA.
+8. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, 5, EN.
 
 Dostęp 26.12.2026. Odsyłacze publiczne, bez reprodukcji materiału; grafiki i ćwiczenia autorskie.
