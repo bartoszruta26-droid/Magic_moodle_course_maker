@@ -1,0 +1,71 @@
+::NEURO_FORM_9_05_KIERUNEK_01::Co znaczy P prowadzi do Q {
+=P wystarcza do Q#Wniosek ma kierunek od P do Q
+~Q wystarcza do P#To odwrotność wymagająca innej przesłanki
+~P nie może mieć Q#Reguła mówi o współwystępowaniu P z Q
+}
+
+::NEURO_FORM_9_05_KIERUNEK_02::Która karta obala P prowadzi do Q {
+=P tak i Q nie#To jedyna para łamiąca tę implikację
+~P nie i Q tak#To kontrprzykład do odwrotności
+~P tak i Q tak#To para zgodna z regułą
+}
+
+::NEURO_FORM_9_05_KIERUNEK_03::Co jest równoważne P prowadzi do Q {
+=Nie Q prowadzi do nie P#To kontrapozycja
+~Q prowadzi do P#Odwrócenie wymaga osobnego uzasadnienia
+~Nie P prowadzi do nie Q#Ta forma odpowiada odwrotności
+}
+
+::NEURO_FORM_9_05_KIERUNEK_04::Co oznacza brak odczytu P {
+=Nie znamy wartości#Brak danych nie jest wartością logiczną
+~P jest fałszywe#Nie wynika to z braku odczytu
+~P jest prawdziwe#Nie wynika to z braku odczytu
+}
+
+::NEURO_FORM_9_05_KIERUNEK_05::Czy P nie i Q tak obala regułę P do Q {
+=Nie#P nie zachodzi więc nie ma kontrprzykładu
+~Tak#Kierunek został odwrócony
+~Zawsze obala obie#Obala tylko odwrotność
+}
+
+::NEURO_FORM_9_05_KIERUNEK_06::Gdy P prowadzi do Q i Q prowadzi do R co wynika {
+=P prowadzi do R#Można złożyć dwa kierunki
+~R prowadzi do P#Nie podano odwrotności
+~P i R są równoważne#Potrzeba obu kierunków
+}
+
+::NEURO_FORM_9_05_KIERUNEK_07::Karta ma Q nie a P nieodczytane przy założeniu P do Q {
+=Wynika P nie ale nie jest to odczyt#To warunkowe wnioskowanie
+~P zawsze ma wartość tak#Byłby to kontrprzykład do przyjętej reguły
+~Nieodczytane znaczy obserwowane#Obserwacja i wniosek są odrębne
+}
+
+::NEURO_FORM_9_05_KIERUNEK_08::L3 i L4 mogłyby niezależnie zawierać kontrprzykład. Jaki jest zakres liczby kontrprzykładów {
+=Od zera do dwóch#Oba mogą wystąpić ale żaden nie musi
+~Zawsze dokładnie jeden#Brak uzasadnienia dla dokładnie jednego
+~Zawsze dwa#Dane nie przesądzają obu
+}
+
+::NEURO_FORM_9_05_KIERUNEK_09::Czy koperta w V1 musi oznaczać stempel P {
+=Nie#V1 określa kierunek od stempla do koperty
+~Tak zawsze#To niedozwolona odwrotność
+~Tylko gdy brak danych#Brak danych nie dodaje reguły
+}
+
+::NEURO_FORM_9_05_KIERUNEK_10::Jaka informacja rozróżnia korektę od późniejszego stanu {
+=Wersja czas źródło i identyfikator#Potrzebna jest historia dokumentu i obiektu
+~Sam kolor etykiety#Kolor nie określa historii
+~Jedynie nowy numer karty#Numer bez metadanych nie wystarcza
+}
+
+::NEURO_FORM_9_05_KIERUNEK_11::Czy cztery zgodne karty dowodzą reguły dla wszystkich możliwych kart {
+=Nie#Wniosek zależy od zakresu i kompletności
+~Tak#Skończony fragment nie dowodzi wszystkich możliwości
+~Tak gdy są wydrukowane#Forma zapisu nie rozszerza zakresu
+}
+
+::NEURO_FORM_9_05_KIERUNEK_12::Jak sformułować końcowy wniosek {
+=Rozdziel odczyt założenie wniosek i brak danych#Tak zachowujemy zakres i pochodzenie
+~Uzupełnij pytajniki jednym stanem#Powstają nieuzasadnione dane
+~Odwróć każdą strzałkę#Odwrotność wymaga niezależnej przesłanki
+}
