@@ -1,0 +1,71 @@
+::ENDO_1_09_01::A ma N 6 i L 3. Jaki jest P mniejszych {
+=3/6#Trzy pozycje mniejsze na sześć
+~4/6#To obejmuje remis
+~3/3#Mianownik to cała lista
+}
+
+::ENDO_1_09_02::B ma L 1 i E 2 przy N 6. Jaki jest P mniejszych lub równych {
+=3/6#Sumujemy L i E
+~1/6#Pomijasz remisy
+~2/6#To tylko remisy
+}
+
+::ENDO_1_09_03::Przy sześciu równych pozycjach P mniejszych wynosi {
+=0/6#Nie ma mniejszych
+~6/6#To relacja z równością
+~3/6#Połowa nie wynika z danych
+}
+
+::ENDO_1_09_04::Przy dwóch nieznanych pozycjach D1 zakres P mniejszych to {
+=2/8 do 4/8#Znane L i możliwe dwa dodatkowe
+~2/6 do 4/6#Zły mianownik
+~0/8 do 2/8#Dwie znane mniejsze już istnieją
+}
+
+::ENDO_1_09_05::W D2 U1 jest równa M. Zakres P mniejszych lub równych {
+=5/8 do 6/8#Pięć potwierdzonych i jedna niewiadoma
+~2/8 do 3/8#To odsetek mniejszych
+~4/8 do 6/8#Nieuwzględniony nowy remis
+}
+
+::ENDO_1_09_06::Zakres obliczony dla U jest {
+=Logicznym zakresem możliwości#Nie przyjęto rozkładu ani modelu losowania
+~Przedziałem ufności#Nie przeprowadzono estymacji
+~Gwarantowanym wynikiem#Niewiadome pozostają
+}
+
+::ENDO_1_09_07::W S jedna sala ma cztery modele mniejsze, druga osiem większych lub równych. P mniejszych w całości {
+=4/12#Cztery na dwanaście
+~50 procent#To średnia sal
+~4/4#Tylko pierwsza sala
+}
+
+::ENDO_1_09_08::Wartość 50 procent bez relacji i listy pozwala {
+=Zażądać doprecyzowania metadanych#Potrzebujemy pochodzenia i definicji
+~Wybrać dowolną zgodną liczbowo listę#Wyniki liczbowe mogą się powtarzać
+~Ustalić liczbę żetonów#Odsetek nie jest liczbą żetonów
+}
+
+::ENDO_1_09_09::W T1 do T2 obiekt rośnie o 2 żetony. P mniejszych zmienia się o {
+=Minus jedną szóstą#Lista także się zmienia
+~Plus dwie szóste#To nie porównanie udokumentowanych edycji
+~Zero#Odsetki są różne
+}
+
+::ENDO_1_09_10::Hipotetyczne x 6 przy T1 daje P mniejszych {
+=4/6#Cztery wartości są mniejsze
+~1/6#To wynik T2
+~5/6#Nie ma piątej mniejszej
+}
+
+::ENDO_1_09_11::Jeżeli jednostką listy są modele, nie wolno wnioskować o {
+=Odsetku autorów bez powiązania#Inna jednostka wymaga innych danych
+~Odsetku modeli mniejszych#To dozwolona relacja w grze
+~Liczbie pozycji na liście#Liczebność można odczytać
+}
+
+::ENDO_1_09_12::Poprawny raport D2 powinien podawać {
+=Wersję, relację, mianownik i brak#Jawny zakres pozwala odtworzyć wynik
+~Sam odsetek bez etykiety#Nie wiadomo czego dotyczy
+~Wynik osoby bez źródła#Zadanie nie dotyczy osób
+}
