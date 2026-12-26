@@ -1,0 +1,73 @@
+$CATEGORY: Naturopatia-4-letnia/109-1-korekta-projektu
+
+::NAT4_109_1_01_A_jednostka::Ile niezależnych modeli zawierają fikcyjne źródła S1–S6? {
+=Dwa, A i B#S1K to korekta A, a S2 i S6 są zależne
+~Siedem#Liczba dokumentów nie jest liczbą modeli
+~Trzy, z korektą jako osobnym modelem#Korekta nie tworzy nowej próby
+}
+
+::NAT4_109_1_02_A_pary::Ile wspólnych ocenialnych par zawiera model A? {
+=Pięć#A6 pozostaje niewiadomą w obu wersjach
+~Sześć#Nie można ocenić A6
+~Cztery#A3 po korekcie nadal jest ocenialny
+}
+
+::NAT4_109_1_03_A_U1::Jaki odsetek spełnienia kryterium w U1 dotyczy wspólnych ocenialnych par? {
+=40 procent#Dwie z pięciu
+~33,3 procent#Mianownik sześć uwzględnia brak
+~80 procent#To wynik skorygowanej U2
+}
+
+::NAT4_109_1_04_A_U2::Jaki jest wynik skorygowanej U2 wśród ocenialnych par A? {
+=80 procent#Cztery z pięciu
+~100 procent#To zapis przed korektą
+~66,7 procent#To dolny udział w całym zbiorze, nie wśród ocenialnych
+}
+
+::NAT4_109_1_05_A_roznica::O ile zmniejszyła się oszacowana różnica U2 minus U1 po korekcie? {
+=20 punktów procentowych#Zmiana 60 na 40
+~40 punktów procentowych#To nowa różnica, nie wielkość korekty
+~20 procent zdrowia#Model nie mierzy zdrowia
+}
+
+::NAT4_109_1_06_A_brak::Co oznacza karta A6 ze znakiem zapytania? {
+=Nieustalony status#Brak oceny nie jest wynikiem negatywnym
+~Niespełnienie kryterium#Braku nie można kodować jako N
+~Spełnienie kryterium#Nie ma dowodu spełnienia
+}
+
+::NAT4_109_1_07_B_zakres::Które stwierdzenie o modelu B jest poprawne? {
+=Dwie z trzech ocenialnych U2 spełniły kryterium#Jedna z czterech kart pozostaje nieustalona
+~B poprawił się o 40 punktów procentowych#Brakuje U1
+~B potwierdza wynik kliniczny#Model dotyczy papierowych kart
+}
+
+::NAT4_109_1_08_S2_zaleznosc::Jak należy traktować omówienie S2? {
+=Jako zależne od A#Nie ma własnych danych
+~Jako odrębne badanie#Nie istnieją osobne arkusze
+~Jako aktualizację wydawcy S1K#S2 nie jest korektą wydawcy
+}
+
+::NAT4_109_1_09_S5_status::Co można przypisać S5? {
+=Status niepozyskanego pełnego tekstu#Nie znamy jego wyników
+~Potwierdzenie wyniku A#Brak danych
+~Wycofanie przez wydawcę#Nie podano takiego statusu
+}
+
+::NAT4_109_1_10_D5_wycofanie::Po hipotetycznym wycofaniu S1 i S1K co należy zrobić z liczbami A? {
+=Zachować historię z oznaczeniem braku bieżącej wiarygodności#Nie używać jako aktualnego dowodu
+~Nadal potwierdzać skuteczność#Brak wiarygodnej podstawy
+~Usunąć całą historię bez śladu#Narusza odtwarzalność
+}
+
+::NAT4_109_1_11_D5_B::Co pozostaje po D5 w modelu B? {
+=Opis dostępnych danych U2#B ma odrębną podstawę
+~Wniosek o poprawie U2 względem U1#Nie ma porównania
+~Automatyczne wycofanie B#Brak przesłanki zmiany statusu B
+}
+
+::NAT4_109_1_12_granica::Czego nie dowodzi poprawność rubryk w fikcyjnym modelu? {
+=Skuteczności zdrowotnej#To wyłącznie ocena papierowych kart
+~Liczby ocenialnych kart#Można ją policzyć
+~Zakresu korekty A3#Jest opisany w zadaniu
+}
