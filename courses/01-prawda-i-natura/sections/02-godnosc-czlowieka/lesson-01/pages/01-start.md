@@ -156,6 +156,44 @@ W fikcyjnej karcie zapisano, że osoba zgłasza zagrożenie i odmawia wspólnego
 
 Zadania G–I są dodatkowymi ćwiczeniami tekstowymi, a nie rozszerzeniem sześciu pytań istniejącego H5P ani zmianą oceny Moodle. Zapisz osobno decyzję, rację oraz informację, której nie potrzebujesz do wykonania odpowiedzialnego kroku.
 
+## 11. Uzupełniające decyzje tekstowe J–L — człowiek wobec automatycznych ocen
+
+W [KKK 1934–1935](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html) [9] równość ludzi wiąże się z godnością i wynikającymi z niej prawami. [Leon XIV, Magnifica humanitas, 53–54](https://www.vatican.va/content/leo-xiv/pl/encyclicals/documents/20260515-magnifica-humanitas.html) [10] podejmuje niezbywalną godność człowieka w kontekście rozwoju technologicznego. W zadaniach nie budujemy ani nie wdrażamy systemu automatycznie rozstrzygającego o osobach. Zastanawiamy się, czy w fikcyjnych decyzjach organizacyjnych nie utożsamiono wyniku narzędzia z wartością człowieka.
+
+### J. Automatyczna ocena odpowiedzi
+
+Fikcyjna aplikacja przypisuje osobom wskaźnik na podstawie szybkości przesłania zadania. Organizator chce nazwać go miarą odpowiedzialności moralnej.
+
+- J1: zaakceptuj wskaźnik jako ocenę charakteru.
+- J2: określ, co faktycznie zmierzono, i oddziel to od oceny osoby; uwzględnij bariery i możliwość wyjaśnienia.
+- J3: uznaj każdy pomiar za nieetyczny.
+
+**Informacja zwrotna:** J2 jest trafna, ponieważ nie odrzuca możliwości wykorzystania danych organizacyjnych, lecz ogranicza znaczenie wskaźnika. J1 rozszerza jego zakres bez podstaw, a J3 nie rozpoznaje różnicy między pomiarem a jego użyciem. Nie gromadzimy realnych danych.
+
+### K. Wyjaśnienie decyzji, którą można skorygować
+
+Na modelowej liście aplikacja oznaczyła formularz osoby jako niekompletny. Po odczycie źródła okazuje się, że plik ma wymaganą treść, lecz został przesłany w innym formacie. 
+
+- K1: odrzuć zgłoszenie bez możliwości wyjaśnienia.
+- K2: sprawdź wymogi, umożliw właściwy sposób przekazania i potwierdź aktualny status.
+- K3: usuń wszystkie kryteria bez względu na ich uzasadnienie.
+
+**Informacja zwrotna:** K2 pozwala rozważyć wymóg i jego proporcjonalność bez przypisywania człowiekowi winy na podstawie automatycznego statusu. Nie gwarantuj wyniku, którego właściwa osoba jeszcze nie potwierdziła. Nie utożsamiaj samodzielności technicznej z zasługą moralną.
+
+### L. Dobra intencja i prawo do zapytania
+
+Fikcyjna organizacja chce wykorzystać automatyczne podsumowania opinii, aby ułatwić pracę. Jedna osoba sygnalizuje, że streszczenie błędnie przypisało jej twierdzenie i chce je skorygować. 
+
+- L1: pozostaw zapis, bo narzędzie oszczędza czas.
+- L2: sprawdź oryginał, popraw nieuzasadnione przypisanie i odnotuj aktualizację.
+- L3: uznaj zgłoszenie za niechęć do wspólnoty.
+
+**Informacja zwrotna:** L2 łączy prawdę i szacunek. Korzyść organizacyjna nie jest dowodem poprawności informacji. Nie przypisujemy osobom intencji na podstawie wyniku narzędzia. 
+
+W modelu technicznego rejestru jest 20 formularzy, 15 ma automatyczny status „sprawdzony”, a spośród nich dla 12 istnieje potwierdzony odczyt przez właściwą rolę. Wskaźniki 15/20 = 75% i 12/15 = 80% odnoszą się do odrębnych statusów. 12/20 = 60% wszystkich formularzy ma w modelu potwierdzony odczyt; pozostałych osiem nie należy arbitralnie klasyfikować jako poprawne lub błędne. Nie są to dane rzeczywistych osób.
+
+Ćwiczenia J–L pozostają tekstowe, do pracy na papierze lub tablecie. Nie zmieniono sześciopytaniowego H5P, faktycznej nawigacji Lesson i oceny kursu. Na koniec wskaż, w którym przypadku przydatna jest możliwość zakwestionowania decyzji oraz jakie dane są do tego niezbędne. Nie wywódź wartości człowieka z wyniku technologii.
+
 ## Źródła do samodzielnego sprawdzenia
 
 1. Dykasteria Nauki Wiary. *Dignitas infinita*, 2024, nr 7–8. [Tekst polski](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html).
@@ -169,6 +207,9 @@ Zadania G–I są dodatkowymi ćwiczeniami tekstowymi, a nie rozszerzeniem sześ
 7. KKK. [Respect for the Truth](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iv_respect_for_the_truth.html), 2488–2489, EN.
 8. ONZ/OHCHR. [Universal Declaration of Human Rights](https://www.ohchr.org/en/UDHR/Documents/UDHR_Translations/eng.pdf), art. 12, EN.
 
-Źródła 1, 3–8 sprawdzono 26.12.2026.
+9. KKK. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.html), 1934–1935, EN.
+10. Leon XIV. [Magnifica humanitas](https://www.vatican.va/content/leo-xiv/pl/encyclicals/documents/20260515-magnifica-humanitas.html), 53–54, PL, 2026.
+
+Źródła 1, 3–10 sprawdzono 26.12.2026.
 
 Status: materiał pierwszej strony Lesson, do recenzji i konfiguracji rzeczywistej nawigacji, punktacji oraz importu Moodle.
