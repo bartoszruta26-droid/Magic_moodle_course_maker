@@ -1,0 +1,71 @@
+::NATU_104_01_01::Ile edycji potwierdzono w katalogu A {
+=Trzy#A D F są właściwymi źródłami
+~Osiem#To liczba kart
+~Cztery#H jest nierozstrzygnięte
+}
+
+::NATU_104_01_02::Jaki jest wynik Q0 w A {
+=7/18#Jedna właściwa wartość na edycję
+~10/24 bez warunku#H wymaga potwierdzenia
+~7/8#Osiem oznacza wpisy
+}
+
+::NATU_104_01_03::Karta C z A odpowiada na {
+=Inną rundę#C podaje R2
+~To samo pytanie#Q0 określa R1
+~Wersję bez identyfikatora#Edycja jest znana
+}
+
+::NATU_104_01_04::Co zrobić z H {
+=Oznaczyć nierozstrzygniętą tożsamość#Potrzeba śladu pochodzenia
+~Uznać za kopię A#Wartość nie jest identyczna
+~Uznać za nową edycję#Brakuje potwierdzenia
+}
+
+::NATU_104_01_05::Jaki jest Q0 w B {
+=10/24#R1 D1 we wszystkich edycjach
+~18/24#To dodatkowe Q1
+~24/24#To maksimum z wierszy
+}
+
+::NATU_104_01_06::Jaki jest Q1 w B {
+=18/24#R2 D1 w czterech edycjach
+~10/24#To Q0
+~24/24#To maksimum
+}
+
+::NATU_104_01_07::Co oznacza 24/24 w B {
+=Maksima z różnych wariantów#Wybór zależy od wiersza
+~Pierwotne Q0#Q0 daje 10/24
+~Jedno wspólne okno#Maksima pochodzą z różnych pól
+}
+
+::NATU_104_01_08::Ile pól U znajduje się w v1 C {
+=Pięć#Dwa plus dwa plus jedno
+~Trzy#Tyle pozostaje w v2
+~Dwadzieścia pięć#To liczba znanych pól
+}
+
+::NATU_104_01_09::Jaki zakres logiczny ma v1 C {
+=10–15/30#Pięć U może być A lub nie-A
+~10/25 tylko#To udział wśród znanych
+~15–20/30#Piętnaście jest maksimum
+}
+
+::NATU_104_01_10::Jaki zakres ma v2 C {
+=11–14/30#Pozostały trzy U
+~10–15/30#To wcześniejsza wersja
+~11–16/30#Maksimum wynosi czternaście
+}
+
+::NATU_104_01_11::Co oznacza L3 v3 w C {
+=Konflikt liczby pól#Cztery i trzy dają siedem
+~Poprawny wiersz#Edycja ma sześć pól
+~Dowód zmiany planszy#Nie znamy przyczyny niespójności
+}
+
+::NATU_104_01_12::Jak opisać nowy wynik po poznaniu braków {
+=Zmieniła się wiedza o planszy#Dane określają stan wiedzy
+~Plansza na pewno się zmieniła#Nie ma takiego dowodu
+~Nie należy zachować wcześniejszej wersji#Korekta wymaga śladu
+}
