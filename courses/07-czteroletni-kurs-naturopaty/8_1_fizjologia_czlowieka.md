@@ -149,6 +149,42 @@ Przy kartach P4 i P6 prowadzący prosi o wskazanie brakującego pomiaru lub info
 
 Zaliczenie obu pracowni wymaga rozróżnienia składowych i wyniku, poprawnych jednostek oraz rozpoznania wpływu brakujących danych. Oceniający sprawdza rachunek niezależnie od sposobu prezentacji. Błąd w tabeli należy poprawić z opisem, która jednostka, wartość albo założenie były wcześniej błędne. Wniosek nie może wykraczać poza model, nie może stanowić porady zdrowotnej. Uczestnicy porównują rozwiązania na tablicy bez przeprowadzania pomiarów własnych parametrów ani ujawniania ich historii zdrowia.
 
+## 12. Pracownia G — ilość substancji a stężenie
+
+W organizmie ilość substancji oraz jej stężenie w określonym przedziale płynowym nie są tym samym. [OpenStax Anatomy and Physiology 2e, §26.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments) [6] przedstawia różne przedziały i skład płynów ustrojowych. [OpenStax Chemistry 2e, §3.3](https://openstax.org/books/chemistry-2e/pages/3-3-molarity) [8] objaśnia pojęcie stężenia molowego, które wiąże ilość substancji z objętością roztworu. Celem pracowni jest rozpoznanie zależności ilorazowej na papierowym modelu. Nie przygotowuje się, nie spożywa ani nie podaje żadnego płynu, roztworu lub preparatu. Nie oblicza się stężenia leków, płynów infuzyjnych, potrzeb żywieniowych czy rzeczywistych wartości elektrolitów.
+
+W modelu A mamy abstrakcyjny pojemnik z ośmioma żetonami, które reprezentują ilość umownego składnika, i czterema jednostkami objętości. Stężenie w modelu to 8/4 = 2 żetony na jednostkę objętości. W modelu B liczba żetonów pozostaje ta sama, lecz objętość wynosi osiem jednostek; stężenie wynosi 8/8 = 1. W modelu C objętość i liczba żetonów ulegają podwojeniu względem A: 16/8 = 2. Stężenie w C jest więc równe stężeniu w A, mimo że ilości składnika są różne. Te liczby nie mają znaczenia klinicznego i nie odpowiadają rzeczywistym jednostkom fizjologicznych pomiarów.
+
+| Model | Ilość żetonów | Jednostki objętości | Modelowe stężenie |
+|---|---:|---:|---:|
+| A | 8 | 4 | 2 |
+| B | 8 | 8 | 1 |
+| C | 16 | 8 | 2 |
+| D | 4 | 2 | 2 |
+| E | 4 | brak danych | nieustalone |
+| F | brak danych | 8 | nieustalone |
+
+Uczeń najpierw porównuje modele A i B, następnie A i C. W pierwszej parze zachowano ilość, a zmieniono stężenie. W drugiej zachowano stężenie, lecz zmieniono ilość oraz objętość. Jeżeli w E brak objętości, nie można dopisać jej równej zero; dzielenie przez zero nie daje informacji o nieustalonym wyniku. Nie wolno też podstawiać wartości z innych kart. W drugim przebiegu prowadzący podaje dwa pojemniki o objętościach 2 i 6 jednostek, z 4 oraz 6 żetonami. Gdy w czysto matematycznym modelu założymy zachowanie ilości, sumowanie objętości i jednorodne rozmieszczenie, łączna wartość wynosi (4+6)/(2+6) = 1,25. Nie obliczamy jej jako średniej arytmetycznej z 2 i 1, ponieważ objętości są różne.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| S1 | Zmianę stężenia między A i B uznano za utratę żetonów. | Ilość pozostaje stała, zmieniła się objętość. |
+| S2 | Równe stężenie A i C uznano za równą ilość. | Porównaj licznik i mianownik. |
+| S3 | Brak objętości zastąpiono zerem. | Wynik pozostaje nieustalony. |
+| S4 | Uśredniono dwa stężenia bez uwzględnienia różnych objętości. | Najpierw ustal ilości oraz objętości przy jasno określonych założeniach. |
+| S5 | Abstrakcyjną liczbę przedstawiono jako wynik laboratoryjny. | Model nie zawiera rzeczywistej substancji, próbki ani metody pomiaru. |
+| S6 | Zaproponowano użycie roztworu na uczestniku, aby sprawdzić rachunek. | Odrzuć; ćwiczenie wyłącznie na papierze. |
+
+## 13. Pracownia H — granice modelu fizjologicznego
+
+Powyższy iloraz nie opisuje automatycznie osmolalności ani toniczności. W [§26.1](https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments) [6] omówiono zależności od gradientów i właściwości błon. W prawdziwych tkankach znaczenie ma rodzaj cząsteczek, przepuszczalność, aktywny transport i inne procesy; nie wolno przenosić wyników papierowego modelu na zalecenia dotyczące spożycia wody lub elektrolitów. Student wymienia trzy różnice pomiędzy modelem a organizmem. Następnie dla każdego opisu wskazuje, czy liczba jest ilością, objętością, czy ich ilorazem.
+
+W ostatniej rundzie uczestnik łączy model bilansu płynów z pojęciem homeostazy: może istnieć zmiana rozmieszczenia lub stężenia, mimo że suma pewnych ilości pozostaje niezmieniona. Nie wywodzi z tego rozpoznania zaburzenia i nie proponuje żadnej interwencji. W rzeczywistej sytuacji objawy wymagają właściwej oceny, a nagłe zagrożenie pilnej pomocy. Materiał do niezależnego przeglądu merytorycznego.
+
+### 13.1. Sprawdzenie jednostek przed zaliczeniem
+
+W karcie końcowej zapisz każdy iloraz razem z jednostką licznika i mianownika. W przypadku dwóch roztworów o odmiennie zdefiniowanej wielkości nie dodawaj wartości bez ustalenia, co oznaczają. Jeżeli obserwacja pokazuje jedną liczbę bez informacji o sposobie jej otrzymania, wyjaśnij potrzebę odczytania dokumentacji. Nie utożsamiaj obliczenia stężenia z pomiarem ilości całej substancji w organizmie.
+
 ## Źródła dydaktyczne
 
 Wykorzystano oficjalne, dostępne rozdziały podręcznika akademickiego jako podstawę pojęć; wszystkie tabele, scenariusze i rachunki opracowano odrębnie.
@@ -161,5 +197,7 @@ Wykorzystano oficjalne, dostępne rozdziały podręcznika akademickiego jako pod
 
 6. OpenStax, Rice University. Anatomy and Physiology 2e. 26.1 Body Fluids and Fluid Compartments [Internet]. [cyt. 26.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/26-1-body-fluids-and-fluid-compartments
 7. OpenStax, Rice University. Anatomy and Physiology 2e. 26.2 Water Balance [Internet]. [cyt. 26.12.2026]. https://openstax.org/books/anatomy-and-physiology-2e/pages/26-2-water-balance
+
+8. OpenStax, Rice University. Chemistry 2e. 3.3 Molarity [Internet]. [cyt. 26.12.2026]. https://openstax.org/books/chemistry-2e/pages/3-3-molarity
 
 **Status:** praktyczny materiał do niezależnego przeglądu i testu importu Moodle.
