@@ -104,6 +104,25 @@ ESE wskazuje na przegląd działania rozpoczętej HTM po około trzech miesiąca
 
 Ocena: po 4 pkt za wywiad i kontekst cyklu, prawidłową interpretację badań, poprawny rachunek, bezpieczeństwo i granice kompetencji oraz dokumentację. Proponowany próg 16/20. Zlekceważenie krwawienia wymagającego oceny lub samodzielna zmiana HTM oznacza konieczność powtórzenia stacji.
 
+## 9.3.8. Pracownia D — czas wystąpienia objawu i wersja dokumentu
+
+[NICE NG23, 1.8.4](https://www.nice.org.uk/guidance/ng23/chapter/Recommendations) [2] zwraca uwagę na kontekst czasowy niespodziewanego krwawienia podczas systemowej HTM oraz potrzebę właściwej oceny. [NICE NG12, 1.5.12–1.5.15](https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer#endometrial-cancer) [3] oddziela sytuacje niewyjaśnionego krwawienia po menopauzie i krwawienia w kontekście HTM. Są to zagraniczne zalecenia dla klinicystów. Nie posługujemy się nimi jak automatycznym terminem oczekiwania ani zasadą uznawania wszystkich krwawień po rozpoczęciu HTM za prawidłowe. W rzeczywistej sytuacji objaw wymagający oceny powinien być zgłoszony właściwemu zespołowi.
+
+| Karta | Modelowy zapis | Właściwe pytanie |
+|---|---|---|
+| MP1 | W karcie nie ma informacji o dacie ostatniego samoistnego krwawienia. | Jakiego rozróżnienia i historii brakuje? |
+| MP2 | Wpis zawiera nazwę HTM, ale nie wiadomo, kiedy zmieniono preparat. | Ustalić datę i wersję dokumentacji. |
+| MP3 | Osoba poniżej 55 lat opisuje nowe niewyjaśnione krwawienie po menopauzie. | Nie bagatelizować ze względu na wiek; właściwa ocena. |
+| MP4 | Dzienniczek podaje brak wpisu, w raporcie zamieniono go na zero. | Przywrócić informację o braku. |
+| MP5 | W dwóch raportach zmieniono sposób definiowania napadu gorąca. | Ograniczyć porównanie i ustalić definicje. |
+| MP6 | Pojawia się ciężkie pogorszenie lub omdlenie. | Priorytet właściwej pilnej pomocy w realnym przypadku. |
+
+W uzupełniającym modelu z czterech dni tylko trzy mają zapis liczby napadów z dzienniczka §9.3.3. Wskaźnik kompletności wynosi 3/4 = 75%. Średnia 5,33 dotyczy wyłącznie trzech dni, nie wszystkich dni tygodnia, i nie określa skuteczności terapii. Przy zestawieniu dwóch dzienniczków potrzebne są porównywalne definicje i jasny mianownik. Nie uzupełniamy brakujących obserwacji w celu uzyskania pozornej kompletności.
+
+## 9.3.9. H5P — brak to nie zero
+
+[Pakiet do pilotażu](h5p/09_03_dzienniczek_brak_to_nie_zero.h5p): klikalna infografika, cztery wybierane etapy oraz autorski animowany wykres słupkowy 5, 4, brak, 7 (GIF 4 klatki/3,2 s bez zapętlenia); brak trzeciego zapisu przedstawiono osobnym polem, a nie słupkiem o wartości zero. Trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela §9.3.3 i §9.3.8. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Materiał nie służy obliczaniu dawek ani kwalifikowaniu do HTM.
+
 ## Bibliografia
 
 1. Lumsden MA, Dekkers OM, Faubion SS, et al. European Society of Endocrinology clinical practice guideline for evaluation and management of menopause and the perimenopause. Eur J Endocrinol. 2025;193(4):G49–G81. doi:10.1093/ejendo/lvaf206. https://pubmed.ncbi.nlm.nih.gov/41082911/
@@ -111,4 +130,4 @@ Ocena: po 4 pkt za wywiad i kontekst cyklu, prawidłową interpretację badań, 
 3. National Institute for Health and Care Excellence. Suspected cancer: recognition and referral. NG12, 1.5.12–1.5.15, aktualizacja 2026 [Internet]. https://www.nice.org.uk/guidance/ng12/chapter/Recommendations-organised-by-site-of-cancer
 4. US Preventive Services Task Force. Osteoporosis to prevent fractures: screening. Final recommendation statement. 14 January 2025. https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/osteoporosis-screening
 
-Dostęp do źródeł 23.12.2026. Materiał wymaga niezależnego przeglądu endokrynologicznego i ginekologicznego oraz próby importu Moodle.
+Ponowny dostęp do źródeł [1–3] 26.12.2026; [4] 23.12.2026. Materiał wymaga niezależnego przeglądu endokrynologicznego i ginekologicznego oraz próby importu Moodle.
