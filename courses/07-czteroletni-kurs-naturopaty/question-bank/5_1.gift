@@ -1,0 +1,71 @@
+::N051_01::Ile uporządkowanych pól ma model A0? {
+=Cztery#Dwa niezależne źródła po dwie możliwości.
+~Trzy#Trzy są kategorie zbiorcze.
+~Dwa#Dwa są symbole.
+}
+
+::N051_02::Dlaczego Aa i aA mają wspólną kategorię? {
+=Reguła grupuje dwie kolejności#Dwie drogi tworzą kategorię mieszaną.
+~Są jednym uporządkowanym polem#Pochodzenie kart jest inne.
+~Każda ma wagę połowy#Każda droga ma jedną czwartą.
+}
+
+::N051_03::Kiedy pola modelu mają równe wagi? {
+=Przy równych szansach i niezależnej kombinacji#Warunki są częścią modelu.
+~Zawsze przy dwóch literach#Litery nie określają wag.
+~Gdy liczba obserwacji jest cztery#Liczebność nie określa wag.
+}
+
+::N051_04::Czy zmiana R1 na R2 zmienia pary? {
+=Nie, zmienia przypisanie etykiet#Dane i reguła etykiet są osobne.
+~Tak, usuwa jedno pole#Pola pozostają.
+~Tak, zwiększa liczbę kart#Liczba kart się nie zmienia.
+}
+
+::N051_05::Jaki jest oczekiwany rozkład ośmiu kart A0? {
+=2, 4, 2#Pomnóż części przez osiem.
+~4, 3, 1#To obserwacje B.
+~1, 2, 1#To proporcja pól.
+}
+
+::N051_06::Ile AA odczytano w B0? {
+=Cztery#Cztery karty mają AA.
+~Dwa#Dwa to oczekiwanie.
+~Osiem#Osiem jest mianownikiem.
+}
+
+::N051_07::Jaki jest udział aa w odczytanych B1? {
+=Jedna karta z ośmiu#Nieodczytane pozycje nie są wynikami.
+~Trzy z dziesięciu#Nie można ich dopisać do aa.
+~Jedna z dziesięciu odczytanych#Odczytano osiem.
+}
+
+::N051_08::Co opisuje osiem na dziesięć w B1? {
+=Pokrycie planu odczytami#Mianownik to zaplanowane pozycje.
+~Udział AA#AA występuje cztery razy.
+~Wagę pojedynczego pola#Waga pola dotyczy modelu.
+}
+
+::N051_09::Czy marginesy C1 i C2 są równe? {
+=Tak, po cztery symbole każdego rodzaju#Sumy obu tablic są identyczne.
+~Nie, C2 ma więcej kart#Obie mają osiem.
+~Nie, C1 nie ma Q#C1 ma cztery Q.
+}
+
+::N051_10::Która kombinacja różni C1 od C2? {
+=Pq\: dwa i zero#Wspólne pole jest różne.
+~Liczba kart\: osiem i osiem#To jednakowe sumy.
+~Suma P\: cztery i cztery#Margines jest równy.
+}
+
+::N051_11::Co pozwoli odtworzyć układ wspólny? {
+=Identyfikator łączący pola X i Y#Zachowuje wspólną jednostkę.
+~Dwa niepowiązane marginesy#Margines nie opisuje par.
+~Dowolna kolejność list#Dowolne dopasowanie tworzy dane.
+}
+
+::N051_12::Jak opisać rozbieżność obserwacji i modelu? {
+=Podać obie liczebności i ograniczenie wniosku#Oddziela stwierdzenie od przyczyny.
+~Ogłosić model błędnym bez danych#Różnica sama nie rozstrzyga.
+~Zmienić obserwacje na oczekiwanie#Nie zmieniamy odczytów.
+}
