@@ -1417,4 +1417,27 @@ Rzetelny opis służy ciągłości opieki. Ułatwia kolejnemu członkowi zespoł
 
 ---
 
+
+## 28. Pracownia interaktywna – nieocenione, zaprzeczone i zaobserwowane
+
+Częstym źródłem błędów w przekazywaniu informacji jest zamiana braku danych na wynik ujemny. Osoba może zaprzeczyć występowaniu objawu, ale może też nie mieć możliwości przekazania odpowiedzi lub nie rozumieć pytania. Brak oceny nie jest równoważny zaprzeczeniu ani wynikowi prawidłowemu. Poniższe karty dotyczą wyłącznie fikcyjnej dokumentacji, nie prowadzenia badania neurologicznego.
+
+| Karta | Dane modelowe | Właściwa forma zapisu |
+|---|---|---|
+| WO1 | Pacjent nie odpowiedział na pytanie o czucie; przyczyny nie ustalono. | Nie uzyskano odpowiedzi; brak podstaw do określenia czucia. |
+| WO2 | Świadek zgłasza wystąpienie trudności mowy, badający nie obserwował epizodu. | Relacja świadka z zaznaczeniem czasu i źródła; nagła trudność wymaga pilnej oceny. |
+| WO3 | Osoba zgłasza piekący ból, nie podano rodzaju bodźca. | Opis jakości doznania; brak podstaw do oznaczenia allodynii. |
+| WO4 | Raport zawiera wynik skali, ale brak informacji o ograniczeniach wykonania. | Zacytować wynik w kontekście źródła i zaznaczyć brak; nie zmieniać samodzielnie punktacji. |
+| WO5 | Osoba zaprzecza zgłaszaniu bólu podczas rozmowy. | Zapis relacji w danym momencie; nie uogólniać jej na cały przebieg choroby. |
+| WO6 | W dwóch raportach to samo słowo opisuje różne obserwacje. | Zachować oryginalne znaczenia, źródła oraz brak podstaw do bezpośredniego utożsamienia. |
+
+[IASP – Terminology](https://www.iasp-pain.org/resources/terminology/) [1] i [IASP – Identifying Neuropathic Pain in the Clinic, 2026](https://www.iasp-pain.org/resources/fact-sheets/identifying-neuropathic-pain-in-the-clinic-a-guide-for-clinicians/) [16] oddzielają opis doznania i cech klinicznych od rozpoznania mechanizmu. W WO3 określenie jakości bólu nie przesądza o relacji bodziec–odpowiedź ani o etiologii. Z kolei [NINDS – NIH Stroke Scale](https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale) [17] przypomina, że skala jest narzędziem dla personelu medycznego i posiada własne reguły dotyczące przeszkód w ocenie. Nie tworzymy ogólnej reguły wpisywania „brak danych” we wszystkich polach skali; w dokumentacji opisowej odnotuj ograniczenie, a formalne punktowanie prowadzi osoba przeszkolona według instrukcji. Pilnej pomocy nie opóźnia się w celu uzupełnienia zapisu.
+
+[H5P: cztery warstwy opisu objawu](h5p/09_02_warstwy_opisu.h5p) (639922 B) zawiera klikalną infografikę, cztery wybierane etapy, krótki autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa: najpierw ustal źródło relacji, następnie odróżnij obserwację, określ brak i ograniczenie, na końcu opisz zakres interpretacji. Struktura pakietu content-only sprawdzona; renderowania, dostępności interakcji ani importu Moodle nie potwierdzono.
+
+16. International Association for the Study of Pain. [Identifying Neuropathic Pain in the Clinic: A Guide for Clinicians](https://www.iasp-pain.org/resources/fact-sheets/identifying-neuropathic-pain-in-the-clinic-a-guide-for-clinicians/), 2026, EN.
+17. National Institute of Neurological Disorders and Stroke. [NIH Stroke Scale](https://www.ninds.nih.gov/health-information/stroke/assess-and-treat/nih-stroke-scale), EN.
+
+Odsyłacze odczytano 26.12.2026. Materiał do recenzji klinicznej; nie wykorzystano danych pacjentów.
+
 **Koniec rozdziału 9.2.**
