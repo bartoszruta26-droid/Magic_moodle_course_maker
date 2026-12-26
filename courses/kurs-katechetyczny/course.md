@@ -3716,7 +3716,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.5. Odpuszczenie grzechów w warunkach właściwych sakramentowi
 - Plik: `61_05_odpuszczenie_grzechow_w_warunkach_wlasciwych_sakramentowi.md`
-- Status: do opracowania
+- Status: materiał praktyczny w rozbudowie (601 słów treści), do recenzji i porównania z oryginałem
+- [Materiał praktyczny](61_05_odpuszczenie_grzechow_w_warunkach_wlasciwych_sakramentowi.md)
+- [H5P do pilotażu](h5p/61_05_mapa_odpuszczenia_grzechow.h5p)
 
 #### 61.6. Przygotowanie do życia wiecznego
 - Plik: `61_06_przygotowanie_do_zycia_wiecznego.md`
