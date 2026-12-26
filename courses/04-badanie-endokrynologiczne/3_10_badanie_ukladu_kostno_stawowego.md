@@ -299,6 +299,124 @@ Różnicę długości można wstępnie podejrzewać na podstawie ustawienia mied
 
 ---
 
+#### 6.3.1. 📐 Długość segmentów, odległość ich końców i wysokość na rysunku: trzy odrębne wielkości
+
+Długość kończyny jest pojęciem wymagającym jasnego określenia zakresu i metody. Różnica anatomiczna i różnica obserwowana w określonych warunkach nie muszą odpowiadać sobie liczbowo. Przegląd Alfuth, Fichter i Knicker (2021) pokazuje, że istnieją zróżnicowane podejścia do oceny nierówności długości kończyn, a ich właściwości pomiarowe i jakość dowodów nie są jednakowe [D1]. W endokrynologii istotne jest rozumienie, że opis proporcji, różnic strony i postawy nie daje samodzielnie odpowiedzi o mechanizmie choroby. Ta dodatkowa pracownia tłumaczy jedynie geometryczny aspekt pytania o długość. Nie opisuje metod pomiarów klinicznych, przypadków fizycznych, ustawień pacjenta ani badania osoby. Każdy materiał jest fikcyjnym rysunkiem łamanej na płaszczyźnie, a liczby mają abstrakcyjne jednostki kartki, nie centymetry, stopnie ruchomości ani normy anatomiczne. Nie wykonujemy żadnych manewrów, nie dotykamy osoby, nie używamy wyposażenia klinicznego i nie oceniamy rzeczywistych kończyn. Wnioski nie stanowią wskazań do leczenia ani rozpoznania.
+
+### Cele i organizacja
+
+Uczestnik po zajęciach potrafi:
+- zdefiniować odrębnie sumę długości dwóch odcinków, odległość euklidesową między skrajnymi punktami łamanej i różnicę jednej współrzędnej;
+- wskazać co zmienia przesunięcie całego rysunku, a co odwrócenie lub zamiana skali;
+- prawidłowo zachować znak różnicy dwóch stron przy wskazaniu kolejności odejmowania i zakresu;
+- porównać zmiany dwóch miar w kolejnych abstrakcyjnych wersjach, nie używając jednej jako zastępczej wartości drugiej;
+- napisać krótki protokół z jawnymi niewiadomymi, bez przypisywania papierowym przykładom znaczenia medycznego.
+
+Czas 145 minut: 20 wprowadzenie, 30 pracownia A, 25 pracownia B, 25 pracownia C, 25 pracownia D, 20 sprawdzenie indywidualne i omówienie. Praktyka obejmuje 105 minut. Do pracy wystarczy kartka w kratkę, długopis i podstawowa arytmetyka. Rysunki są opcjonalne, ponieważ wszystkie wartości są podane w formie tekstowej. W parze jedna osoba wykonuje rachunek, druga sprawdza oznaczenia, po czym zmieniają role. Nie potrzeba żadnego sprzętu do pomiarów antropometrycznych.
+
+### Teoria: co oznacza słowo długość?
+
+W modelu A, B i C to trzy punkty płaskiej kartki. Litery nie odwzorowują stawów ani punktów anatomicznych. Dwa odcinki AB i BC tworzą łamaną. Długość pojedynczego odcinka obliczamy z jego różnicy współrzędnych: jeśli dx i dy są składowymi przesunięcia, długość wynosi pierwiastek z (dx²+dy²). Suma L = |AB|+|BC| jest długością wzdłuż całej łamanej. Długość D = |AC| opisuje najkrótszy bezpośredni odcinek między skrajnymi punktami. Wreszcie H = yC−yA opisuje zmianę współrzędnej pionowej wzdłuż umownej osi y z podpisanym zwrotem. H może być ujemne, podczas gdy L i D są nieujemne. Jeśli potrzebujemy wielkości samej wysokości bez kierunku, zapisujemy |H|. W żadnym z tych oznaczeń nie ma wielkości biologicznej.
+
+Trzy wartości mogą być równe tylko w szczególnych konfiguracjach. Zawsze L≥D i D≥|H|, ponieważ droga łamana nie jest krótsza od odcinka prostego, a długość odcinka prostego nie jest mniejsza od wartości bezwzględnej jednej składowej. Równość L=D zachodzi dla odcinków tworzących prostą drogę od A do C bez cofania. Równość D=|H| zachodzi, gdy współrzędne x punktów A i C są identyczne. Te relacje nie wymagają kontekstu medycznego. Nie mówią o strukturze, sprawności lub dysfunkcji układu kostno-stawowego. Uczą właściwego określania zakresu liczby i ograniczeń wniosku.
+
+| Oznaczenie | Definicja modelowa | Czego nie wyznacza samodzielnie |
+|---|---|---|
+| L | suma długości AB i BC | wysokości i geometrii końców |
+| D | odległość A–C | przebiegu łamanej |
+| H | yC−yA | całej długości ścieżki |
+| ΔL | Lp−Ll, P minus L | różnicy D lub H |
+| rysunek | współrzędne z legendą | nieudokumentowanej skali lub pochodzenia |
+
+Jeśli na dwóch wydrukach napisano „długość 8”, najpierw sprawdzamy, czy liczba dotyczy L, D czy H. Niezgodność etykiet oznacza, że nie wiemy jeszcze, czy odczyty odnoszą się do tej samej wielkości. Zgodność liczbową można wykazać dopiero po dopasowaniu wielkości i zakresu. Nie wybieramy z góry miary „bardziej prawdziwej” tylko na podstawie tego, że łatwiej ją odczytać z kartki.
+
+### ✏️ Pracownia A. Taka sama suma, inny układ
+
+Na papierze przygotowano cztery konfiguracje punktów. Początek każdej łamanej to A=(0,0). Etykiety są wyłącznie geometryczne.
+
+| Karta | B | C | Długość AB | Długość BC | L | D | H |
+|---|---|---|---:|---:|---:|---:|---:|
+| M1 | (0,5) | (0,10) | 5 | 5 | 10 | 10 | 10 |
+| M2 | (3,4) | (0,8) | 5 | 5 | 10 | 8 | 8 |
+| M3 | (3,4) | (6,8) | 5 | 5 | 10 | 10 | 8 |
+| M4 | (3,4) | (6,0) | 5 | 5 | 10 | 6 | 0 |
+
+**Rozwiązany przykład M2.** Pierwszy odcinek ma składowe (3,4); drugi (−3,4). Z twierdzenia Pitagorasa każdy ma długość 5. Suma L wynosi 10. Współrzędne końców różnią się o (0,8), dlatego D=8 i H=8. W M3 odcinki mają po (3,4). L pozostaje 10, ale punkty końcowe różnią się o (6,8), co daje D=10. H=8, identyczne jak w M2. W obu kartach wartość H jest zgodna, ale odległość końcowa D różna. W M4 H=0 mimo L=10, co wyjaśnia, dlaczego H=0 absolutnie nie oznacza zniknięcia łamanej ani zerowej długości. Rysunki nie reprezentują stawu lub ruchu prawdziwej osoby.
+
+**Ćwiczenie 1.** Narysuj lub przepisz współrzędne M1–M4 i sprawdź każdy odcinek ręcznie. Wypisz wszystkie pary o identycznym H, lecz innym D. Wypisz parę o takim samym D, lecz różnym H. Znajdź konfigurację o największej różnicy L−D i uzasadnij, dlaczego samo L nie pozwalało odróżnić tej konfiguracji od pozostałych. Zapisz dwa zdania: jedno prawdziwe dla wszystkich kart, drugie prawdziwe tylko dla wybranej. Prowadzący zakrywa ostatnie trzy kolumny podczas obliczeń; pozostałe wartości zostają do sprawdzenia.
+
+**Ćwiczenie 2.** Dla nowej łamanej A=(2,1), B=(5,5), C=(8,9) oblicz L,D,H. W drugiej konfiguracji A=(2,1), B=(5,5), C=(2,9). Czy zmieniła się suma długości? Czy zmieniło się H? Czy zmieniło się D? Pokaż arytmetykę z różnic współrzędnych, nie z samych współrzędnych bez odejmowania punktu początkowego.
+
+**Klucz.** M2 i M3 mają H=8, a D to 8 i 10. M1 i M3 mają D=10, H to 10 i 8. Największe L−D=4 występuje w M4. Wszystkie L są 10, lecz tylko M1 i M3 mają L=D. Nowa karta pierwsza ma L=10, D=10 i H=8; druga L=10, D=8, H=8. To odpowiedniki M3 i M2 przesunięte o wektor (2,1). Nie przypisujemy różnic między współrzędnymi końców zmianom rzeczywistej długości segmentów.
+
+### 🔁 Pracownia B. Dwie strony i zmiana znaku
+
+W oddzielnym modelu mamy dwa rysunki oznaczone L i P. Litery wskazują kolumny papierowej tabeli, a nie strony badanego człowieka. Dla obu obowiązuje wspólny układ współrzędnych, zwrot H od początku do końca i znak różnicy P minus L.
+
+| Wersja | Kolumna | A | B | C |
+|---|---|---|---|---|
+| W1 | L | (0,0) | (0,5) | (0,10) |
+| W1 | P | (10,0) | (13,4) | (10,8) |
+| W2 | L | (0,0) | (3,4) | (0,8) |
+| W2 | P | (10,0) | (10,5) | (10,10) |
+
+**Rozwiązany przykład W1.** W obu kolumnach suma L jest 10. Odległość D wynosi dla kolumny L 10, dla kolumny P 8. H dla L wynosi 10, dla P 8. Zatem ΔL=0, ΔD=−2, ΔH=−2 dla konwencji P−L. Nie należy zamieniać zera ΔL na zero dla wszystkich różnic. W1 pokazuje, że zgodność długości dwóch łamanych współistnieje z różnicą odległości ich końców.
+
+**Zadanie.** Oblicz te same trzy różnice dla W2, następnie zmiany ΔL, ΔD oraz ΔH między wersjami. Zapisz też bezwzględne różnice D w obu wersjach. Czy zmiana znaku różnicy D jest równoważna zmianie jej wielkości? Czy znak ujemny oznacza ujemną długość geometrii? Wyjaśnij różnicę pomiędzy długością odcinka i różnicą długości dwóch odcinków. Jeśli kolejny skryba poda W2 w konwencji L−P zamiast P−L, przelicz jego opis na konwencję obowiązującą w tej tabeli. Zachowaj pierwotny zapis źródłowy.
+
+**Klucz.** W W2 L po obu stronach 10, D kolumny L 8, D P 10, H odpowiednio 8 i 10. ΔL=0; ΔD=+2; ΔH=+2. Zmiana podpisanych różnic od W1 do W2 wynosi odpowiednio 0, +4, +4. Bezwzględne różnice D wynoszą w obu wersjach 2, ich zmiana równa 0. Zmienia się kierunek nierówności przy zachowanej wielkości bezwzględnej. Jeśli skryba użyje L−P, W2 da −2 dla D i H, a po normalizacji do P−L uzyskujemy +2. Nie przepisujemy ujemnego znaku do samego D. Prowadzący ocenia, czy uczestnik potrafi odróżnić zmianę miary od zmiany konwencji, a nie jedynie mechanicznie zamieniać znaki. Zaleca się podpisanie kolumn pełnymi słowami „lewostronna kartka” i „prawostronna kartka”, aby litera L oznaczająca nazwę miary nie została pomylona z etykietą strony.
+
+### 🧭 Pracownia C. Przesunięcie, zwrot i skala
+
+Mamy jeden model M2, który w jednej wersji jest zapisany jako A=(0,0), B=(3,4), C=(0,8). Druga kartka dodaje każdemu punktowi (7,2), trzecia przedstawia odbicie współrzędnej y przez mnożenie jej przez −1, a czwarta mnoży wszystkie współrzędne przez 2. Nie wiemy, czy czwarta kartka wyraża większą łamaną, czy tę samą łamaną w innej skali, ponieważ brakuje legendy.
+
+| Zapis | A | B | C | L | D | H |
+|---|---|---|---|---:|---:|---:|
+| Oryginał | (0,0) | (3,4) | (0,8) | 10 | 8 | 8 |
+| Przesunięcie | (7,2) | (10,6) | (7,10) | 10 | 8 | 8 |
+| Odbicie y | (0,0) | (3,−4) | (0,−8) | 10 | 8 | −8 |
+| Mnożenie ×2 | (0,0) | (6,8) | (0,16) | 20 | 16 | 16 |
+
+Prowadzący zasłania trzy kolumny wynikowe. Każdy student sprawdza, czy arytmetyka zachowuje L,D,H po przesunięciu, co zmienia odbicie i skala. Wskaż dwie wielkości zachowane przy odbiciu i jedną wielkość, która zmienia znak. Uzasadnij, dlaczego przy przesunięciu wszystkie trzy pozostają bez zmian, mimo że każda współrzędna punktów uległa zmianie. Następnie dla czwartych współrzędnych przygotuj dwie interpretacje: nowa większa łamana w poprzedniej jednostce; ta sama łamana na rysunku o dwa razy większej liczbie kratek przypadających na tę samą jednostkę modelową. Jak zmienią się odczytane liczby po sprowadzeniu do wspólnej jednostki w drugim przypadku? Czy wolno automatycznie podzielić przez dwa bez potwierdzenia legendy?
+
+**Klucz.** Przesunięcie o (7,2) zachowuje wszystkie różnice współrzędnych. Odbicie zmienia znak składowej pionowej, więc długości L i D pozostają, H=−8. Mnożenie skali podwaja liczby, lecz jeśli potwierdzono dwa razy więcej kratek w tej samej jednostce, po przeliczeniu uzyskuje się ponownie L=10,D=8,H=8. Bez potwierdzenia nie ma podstawy do takiego przeliczenia. Nie oznacza to zmiany lub braku zmiany rzeczywistej długości kończyny. To kontrola tożsamości geometrycznego rysunku i jego jednostki.
+
+**Dodatkowe pytanie o precyzję.** Na wydruku znalazł się podpis „10” bez oznaczenia wielkości. Jego autor później wyjaśnia, że jest to L dla M2, a inny autor zapisał „8” dla M2 jako H. Czy te dwa zapisy są sprzeczne? Nie, odnoszą się do różnych wielkości. Poproś kolegę o sformułowanie całkowicie niezależnego od liczb testu porównywalności: czy oba zapisy posiadają tę samą definicję wielkości, wspólną jednostkę, zakres i zgodne pochodzenie? Jeśli jednego elementu nie wiemy, pozostawiamy go jako niewiadomą, nawet jeżeli można wykonać arytmetyczne odejmowanie. Sam wynik „różnica 2” bez tych metadanych nie odpowiada pytaniu, czy istnieje różnica tej samej miary.
+
+### 🗣️ Pracownia D. Odpowiedzialne sformułowanie protokołu
+
+Grupa otrzymuje anonimowe karty edukacyjne S1 i S2. S1 zawiera zapis „L=10; D=8; H=8; geometria M2, układ U1”. S2 ma zapis „10; 8; 8” bez nazw miar, bez legendy i bez identyfikatora konfiguracji. Trzecia kartka K zawiera zdanie „brak różnic”. Zespół ma odnotować, co wiadomo dla S1, co wiadomo wyłącznie o liczbach S2 oraz czego nie można ustalić o porównywalności. Nie uznaje K za niezależny dowód zgodności. Każdy uczestnik formułuje jedno pytanie do fikcyjnego autora: np. „jakie wielkości opisują trzy liczby?” lub „czy S2 dotyczy tej samej umownej planszy i skali?”. Nie żądamy nowego pomiaru ani wykonywania rzeczywistej czynności.
+
+Następnie prowadzący odsłania kartę U: S2 pochodzi z M3, wartości są podpisane kolejno L,H,D. Autor K uznał, że wszystkie wartości odpowiadają sobie po kolejności kolumn, nie sprawdzając nazw. Rozpoznaj konflikt: S2 ma L=10,H=8,D=8 według liczb napisu, ale M3 przy znanych współrzędnych ma D=10. Nie poprawiamy samowolnie źródła, nie wybieramy wartości „prawdziwej” na podstawie domysłu. Możemy wskazać niespójność modelowego opisu z definicją M3. Napisz wersję drugą protokołu z neutralnym zdaniem o rozbieżności, jawnie zachowaj poprzednią kartę oraz jedno pytanie nierozstrzygnięte dotyczące źródła D. Oceniający sprawdza, czy uczestnik zauważył, że identyfikacja miary i tożsamość modelu nie gwarantują jeszcze zgodności wartości.
+
+```mermaid
+flowchart TD
+ A["Papierowa łamana A-B-C"] --> B["L: suma odcinków"]
+ A --> C["D: odległość końców"]
+ A --> D["H: podpisana składowa"]
+ B --> E["Etykieta i jednostka"]
+ C --> E
+ D --> E
+ E --> F["Porównanie tej samej miary"]
+ E --> G["Brak legendy: jawna niewiadoma"]
+```
+
+*Rysunek 6.3a. Autorski schemat dydaktyczny; alt:* jedna łamana ma trzy różne wielkości: sumę odcinków, odległość końców i pionową składową ze znakiem. Każdej przypisuje się etykietę oraz jednostkę. Porównanie dotyczy tej samej miary, a brak legendy pozostaje niewiadomą. Nie jest to schemat anatomii ani badania fizykalnego.
+
+### Ocena, H5P i źródła
+
+Rubryka: 0–2 pkt za poprawne L,D,H i uzasadnienie; 0–2 za pary M i sprawdzenie niejednoznaczności; 0–2 za podpisane różnice stron i ich zmianę; 0–2 za wpływ przesunięcia/odbicia/skali; 0–2 za rozpoznanie niespójności S2 z deklarowaną M3; 0–2 za protokół z jawnymi ograniczeniami i historią. Razem 12 pkt, zaliczenie 9/12 po poprawieniu błędów przypisywania rysunkom znaczenia klinicznego. Dwa punkty oznaczają rozwiązanie wraz z uzasadnieniem, jeden poprawny kierunek z częściowym brakiem, zero brak rozpoznania pojęcia.
+
+H5P: nie potwierdzono istniejącego wzorca pakietu w tym kursie, dlatego projekt nie jest operacyjnym H5P. Question Set, 5 pytań po 1 pkt, 4/5 zalicza ćwiczenie, stała kolejność, możliwość ponowienia, feedback tekstowy. (1) L w M2? **10** / 8 / 5; feedback: po dwa odcinki długości 5. (2) D w M3? **10** / 8 / 6; feedback: różnica współrzędnych końców (6,8) ma długość 10. (3) ΔD P−L w W1? **−2** / +2 / 0; feedback: różnica 8−10. (4) Co zmienia odbicie y? **znak H** / L / D; feedback: długości nie zmieniają się. (5) Czy S2 o deklarowanej konfiguracji M3 jest zgodne z jej D? **nie** / tak / każda liczba 8 jest H; feedback: D M3 wynosi 10, a adnotacja daje 8. Dystraktory otrzymują wyjaśnienie. Obsługa klawiaturą, jawne etykiety, tekstowy wynik, brak koloru jako jedynego znacznika. Przed rzeczywistą implementacją sprawdzić manifest, zainstalowane biblioteki i wersje zależności, zgodność klucza, punktację, powtórzenie i dostępność. Papierowy zestaw jest kompletną alternatywą.
+
+- [D1] Alfuth M, Fichter P, Knicker A. 2021. [Leg length discrepancy: A systematic review on the validity and reliability of clinical assessments and imaging diagnostics used in clinical practice](https://doi.org/10.1371/journal.pone.0261457). PLOS ONE 16(12):e0261457. EN, CC BY według strony artykułu; podajemy link i atrybucję, bez reprodukcji figur. Wykorzystano ogólne rozróżnienie właściwości pomiarowych i ograniczeń metod, nie ich wykonanie.
+- 🇺🇸 POSNA OrthoKids, [Limb Length Inequality/Discrepancy](https://www.youtube.com/watch?v=pmSB1w_gx2c), 25.02.2024, EN, materiał dla rodzin z serii edukacyjnej Pediatric Orthopaedic Society of North America, kontekst pojęciowy.
+- 🇮🇳 Narayana Health, dr Chasnal Rathod, SRCC Children's Hospital Mumbai, [Limb Length Discrepancy in Children](https://www.youtube.com/watch?v=-YVzEEU7stI), 20.05.2025, EN, materiał instytucjonalny dla rodziców; jedynie porównanie terminologii, nie używamy części dotyczących działań klinicznych.
+- 🇵🇱 Khan Academy, [Wprowadzenie do twierdzenia Pitagorasa](https://pl.khanacademy.org/math/math2/xe2ae2386aa2e13d6%3Atrig/xe2ae2386aa2e13d6%3Apyth-theorem/v/introduction-to-the-pythagorean-theorem), PL wersja strony, dokładna data publikacji i ścieżka audio niepotwierdzone; materiał matematyczny bez praktyki medycznej.
+- 🇨🇿 Česká televize, ČT edu, Marie Jaroušková, [Škola doma (9. tř.): Pythagorova věta](https://edu.ceskatelevize.cz/video/5766-skola-doma-9-tr-pythagorova-veta), CZ, dokładna data publikacji niepotwierdzona. Materiał do powtórzenia algebry w ćwiczeniu.
+
+Publiczne tytuły, autorów, daty i opisy sprawdzono 26.12.2026; nie odtwarzano materiałów ani nie potwierdzono licencji pozwalających na ich kopiowanie, dlatego jedynie linki. Nie pobierano dźwięku, filmów, zdjęć ani cudzych diagramów. Dostęp i napisy mogą zależeć od regionu. Cała praktyka korzysta z autorskich danych i rysunków papierowych; nie wymaga oglądania materiałów ani wykonywania rzeczywistych czynności. Materiał wymaga recenzji fachowej przed wykorzystaniem w nauczaniu zawodowym.
+
 ## 7. Ocena kręgosłupa, kifozy i postawy
 
 ### 7.1. Inspekcja kręgosłupa
