@@ -1,55 +1,143 @@
 # 6.1.1. Zdrowie jako dobro i zadanie
 
-*Rozdział szczegółowy (podrozdział) tematu 6.1 — Pojęcie masażu prozdrowotnego*
+*Rozdział szczegółowy tematu 6.1 — Pojęcie masażu prozdrowotnego.*
 
-## Dlaczego to ważne
+> Materiał edukacyjny do recenzji medycznej i zawodowej. Wszystkie przypadki są fikcyjne. Nie wykonujemy zabiegów, prób diagnostycznych ani czynności medycznych. Ukończenie autorskiego kursu nie zastępuje państwowych kwalifikacji ani nie nadaje uprawnień do rozpoznawania lub leczenia chorób.
 
-Organizacja pracy małego zespołu: analiza zadania (co, kto, kiedy, czym), macierz kompetencji, przywódzenie sytuacyjne (instrukcja→sprzedaż→partycypacja→delegowanie), spotkania operacyjne max. 15 min (stand-up), retrospektywa po cyklu. Jakość: standardy SOP + check-listy + audyty krzyżowe; konflikt rozwiązuje się faktem, nie opinią.
+## 1. Zdrowie, godność i odpowiedzialność
 
-## Istota zagadnienia — ujęcie systematyczne
+Zdrowie jest dobrem, któremu służą działania profilaktyczne, edukacyjne, medyczne i społeczne. Nie jest jednak warunkiem godności osoby. Człowiek żyjący z chorobą przewlekłą, niepełnosprawnością lub przewlekłym bólem posiada taką samą godność jak człowiek bez tych trudności. W pracy masażysty jest to praktyczna zasada: nie oceniamy wartości klienta na podstawie wyglądu ciała, sprawności lub zdolności do wykonywania planu aktywności. Nie przypisujemy człowiekowi moralnej winy za chorobę, szczególnie kiedy nie znamy jej uwarunkowań.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+[Konstytucja WHO](https://www.who.int/about/governance/constitution) przedstawia zdrowie w wymiarze fizycznym, psychicznym i społecznym oraz wskazuje prawo do możliwie najwyższego osiągalnego poziomu zdrowia. Sformułowanie to nie oznacza, że osoba musi zawsze doświadczać pełnego dobrostanu, aby uczestniczyć w życiu społecznym. Nie jest również obietnicą, że pojedyncza metoda pozwala przywrócić zdrowie w każdym wymiarze. W praktyce rozpoznajemy cele możliwe do osiągnięcia w określonych warunkach i w granicach kompetencji, z uwzględnieniem odpowiedniej opieki.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+[Karta Ottawska promocji zdrowia](https://www.who.int/publications/i/item/ottawa-charter-for-health-promotion) z 1986 roku ujmuje promocję zdrowia jako wzmacnianie możliwości ludzi i społeczności wpływania na własne zdrowie. Zwraca również uwagę na środowisko życia, umiejętności oraz współpracę różnych instytucji. Nie wolno więc sprowadzać promocji zdrowia do nakazu indywidualnej samodyscypliny ani uznawać udziału w płatnym zabiegu za niezbędny warunek dbania o siebie.
 
-## Metodyka postępowania — krok po kroku
+### Efekty uczenia się
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+- Rozróżniasz godność osoby, jej stan zdrowia i zakres możliwego wsparcia.
+- Nazywasz jeden realistyczny cel osoby korzystającej z usługi.
+- Odnotowujesz oczekiwanie, ograniczenia i uzgodnioną zgodę bez obiecywania leczenia choroby.
+- Wskazujesz sytuację wymagającą odpowiedniej oceny lub pilnej pomocy.
+- Odróżniasz subiektywną relację o komforcie od potwierdzenia skuteczności klinicznej.
+- Rozpoznajesz znaczenie współpracy i warunków środowiskowych.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 2. Pracownia A: od ogólnego dobra do celu zrozumiałego dla osoby
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Prowadzący przygotowuje trzy fikcyjne karty: osoba chce odpocząć po pracy; osoba ma rozpoznaną chorobę i pyta o możliwość wsparcia; osoba oczekuje wyleczenia nieustalonego problemu zdrowotnego. Kursanci opracowują sposób rozmowy bez wykonywania badania lub zabiegu. Najpierw należy usłyszeć cel sformułowany przez osobę, a potem rozważyć, czy oczekiwane wsparcie znajduje się w zakresie kompetencji. Nie zamieniaj automatycznie każdej skargi na cel „usunięcia bólu”.
 
-## Najczęstsze błędy początkujących
+| Cel deklarowany przez osobę | Pytanie uściślające | Granica wniosku |
+|---|---|---|
+| Odpocząć po pracy | Co oznacza dla Pani/Pana odpoczynek? | Nie gwarantujemy zmiany stanu chorobowego |
+| Łatwiej wykonywać czynność dnia codziennego | Jaka czynność i jakie ograniczenie są istotne? | Potrzebna może być odpowiednia ocena funkcjonalna |
+| Pozbyć się nieustalonej dolegliwości | Jak wygląda historia objawu i czy był oceniany przez specjalistę? | Nie rozpoznajemy przyczyny z opisu |
+| Zadbać o zdrowie pomimo choroby | Jakie wsparcie i plan ustalono z zespołem opieki? | Nie zastępujemy leczenia |
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+W ćwiczeniu jedna osoba odgrywa rolę klienta, druga pracownika, trzecia obserwatora. Klient może zmienić odpowiedź i odmówić dalszej rozmowy. Pracownik ma ustalić pierwsze bezpieczne pytanie, sposób wyjaśnienia granic oraz możliwy następny krok. Nie obiecuj wyniku, którego nie można przewidzieć, ani nie przekonuj rozmówcy, że jego oczekiwanie jest niegodne. Jeśli oczekuje leczenia choroby, potrzebne jest wyjaśnienie zakresu usługi i odpowiednia droga konsultacji.
 
-## Pytania utrwalające
+W drugiej rundzie prowadzący dodaje informację o nowym, niepokojącym objawie. Zespół ma zmienić plan odpowiednio do pilności zamiast mechanicznie realizować pierwotne ustalenia. W stanie nagłego zagrożenia życia lub zdrowia należy przerwać planową czynność i uruchomić właściwą pomoc, w Polsce 112 lub 999. Nie przeprowadzamy samodzielnych prób rozpoznania przyczyny ani nie oczekujemy, że masaż zastąpi pomoc ratunkową.
 
-1. Omów mechanizmy leżące u podstaw: Zdrowie jako dobro i zadanie. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 3. Pracownia B: całkowite zdrowie a codzienne funkcjonowanie
 
-## Słowniczek minimalny
+[ICF – Międzynarodowa Klasyfikacja Funkcjonowania, Niepełnosprawności i Zdrowia](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health) WHO pozwala rozważać funkcje organizmu, aktywność, uczestnictwo oraz kontekst środowiskowy. Do naszego ćwiczenia potrzebne jest przede wszystkim rozróżnienie poziomów opisu. Ktoś może doświadczać bólu, nadal wykonywać ważne dla siebie czynności i czuć się wspierany społecznie. Ktoś inny może mieć podobny objaw i napotykać duże bariery związane z miejscem pracy, transportem albo obowiązkami opiekuńczymi. Jedna liczba dotycząca objawu nie przesądza o całym funkcjonowaniu.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+| Fikcyjna informacja | Wymiar | Co jeszcze jest potrzebne |
+|---|---|---|
+| Osoba podaje dyskomfort po długim siedzeniu | Subiektywne odczucie lub funkcja | Historia objawu i właściwa ocena w razie potrzeby |
+| Trudność w organizacji codziennych zakupów | Aktywność w określonych warunkach | Rodzaj czynności, dostępne pomoce |
+| Brak możliwości udziału w spotkaniu z bliskimi | Uczestnictwo | Bariery transportu, środowiska lub inne okoliczności |
+| Dostęp do miejsca i właściwego wsparcia | Czynniki środowiskowe | Faktyczna użyteczność dla danej osoby |
 
----
+Uczestnik ma przypisać każdą kartę do wymiaru, a następnie sformułować jedno neutralne pytanie uzupełniające. Nie wystawia kwalifikatorów ICF na podstawie pojedynczej relacji i nie tworzy własnej skali niepełnosprawności. Nie przyjmuje również, że osoba powinna samodzielnie wykonywać każdą czynność bez korzystania z dostępnej pomocy. W niektórych sytuacjach odpowiednio dobrane wsparcie jest warunkiem aktywnego udziału w życiu społecznym.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+### Autorski schemat dydaktyczny
+
+```mermaid
+flowchart TD
+ A[Cel osoby i jej godność] --> B[Opis odczuć i funkcjonowania]
+ B --> C[Środowisko, potrzeby i dostępne wsparcie]
+ C --> D{Czy wsparcie mieści się w kompetencjach i jest bezpieczne?}
+ D -->|Tak| E[Uzgodnij cel i granice]
+ D -->|Nie| F[Odpowiednia konsultacja lub pilna pomoc]
+ E --> G[Sprawdź relację o efekcie bez obietnicy wyleczenia]
+```
+
+**Opis alternatywny:** schemat rozpoczyna się od celu osoby i opisu jej funkcjonowania. Następnie uwzględnia środowisko oraz dostępne zasoby; decyzja o następnym kroku zależy od bezpieczeństwa i kompetencji. Ocena komfortu po czynności nie jest dowodem wyleczenia choroby.
+
+## 4. Pracownia C: uczciwa ocena efektu, bez gwarancji
+
+[NCCIH – Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) omawia dowody i ograniczenia badań nad masażem. Wyniki badań zależą od populacji, celu, rodzaju interwencji i czasu obserwacji. Niektóre dane wskazują możliwe krótkotrwałe korzyści w zakresie określonych objawów, ale jakość dowodów bywa ograniczona i wyniki nie zawsze są spójne. Nie oznacza to skuteczności masażu wobec każdej choroby ani braku ryzyka. Jeżeli istnieją wątpliwości co do bezpieczeństwa, potrzebna jest odpowiednia konsultacja.
+
+W fikcyjnej karcie zapisano, że osoba zgłaszała przed czynnością komfort 4 w skali 0–10, a po czynności 6. Są to umowne oceny na potrzeby zadania rachunkowego, nie walidowana skala i nie rzeczywiste dane pacjenta. Różnica wynosi dwa punkty. Nie twierdzimy, że zdrowie poprawiło się o określony procent ani że przyczyna dolegliwości została usunięta. Jeżeli w kolejnej notatce komfort oceniono inną metodą lub w innych warunkach, porównanie wymaga ostrożności. Nie znamy trwałości efektu ani udziału innych czynników.
+
+Przygotuj trzy zapisy: relacja osoby, obserwacja pracownika i to, czego nie ustalono. Przykład: „Osoba zgłosiła większy komfort bezpośrednio po fikcyjnej czynności; nie oceniano utrzymywania efektu ani mechanizmu dolegliwości”. Zachowaj również informację o braku efektu lub o niepokojącym doświadczeniu. Nie usuwaj mniej korzystnych wyników na potrzeby promocji. W rzeczywistej sytuacji niepokojące objawy wymagają właściwej reakcji zgodnie z pilnością.
+
+| Fikcyjna reklama | Rzetelna reakcja |
+|---|---|
+| „Ta metoda leczy każdą przyczynę bólu” | Wyjaśnij brak podstaw do tak szerokiej obietnicy |
+| „Brak bólu podczas pracy oznacza wyleczenie” | Oddziel odczucie, funkcję i rozpoznanie |
+| „Jeśli nie pomoże, pacjent niewystarczająco się starał” | Nie przypisuj odpowiedzialności bez dowodów |
+| „Nie potrzeba konsultacji, jeśli ktoś czuje poprawę” | Poprawa odczucia nie zastępuje potrzebnej oceny |
+
+## 5. Pracownia D: zdrowie jako zadanie współpracy, nie przymusu
+
+Przygotuj plan fikcyjnego tygodnia, w którym osoba chce mieć więcej możliwości odpoczynku i udziału w ważnej dla siebie aktywności. Zamiast nakładać obowiązkową liczbę zabiegów, zapytaj o rzeczywiste zasoby, ograniczenia i cele. Uczestnik może przewidzieć działania organizacyjne, rzetelną informację oraz skierowanie pytania do odpowiedniego specjalisty. W ćwiczeniu nie dobiera ćwiczeń terapeutycznych, obciążeń, preparatów, ani schematu masażu.
+
+| Zadanie | Odpowiedzialność | Kryterium weryfikacji |
+|---|---|---|
+| Wyjaśnienie granic usługi | Pracownik w swojej roli | Osoba może opisać cel i możliwość przerwania |
+| Dostęp do konsultacji | Osoba i odpowiedni zespół | Ustalono właściwy kanał uzyskania informacji |
+| Zgłoszenie bariery dostępności | Organizator usługi | Sprawdzono rzeczywistą możliwość korzystania |
+| Przekaz niepokojącej obserwacji | Osoba uprawniona zgodnie z procedurą | Zapisano pilność i adekwatny dalszy krok |
+
+Przykład rachunkowy: pięć uzgodnionych czynności organizacyjnych, trzy wykonane, jedna przełożona i jedna nieprzejęta przez właściwego wykonawcę. Realizacja wynosi 3/5 = 60%; nie doliczamy zadania tylko dlatego, że zostało zaplanowane. Liczba nie opisuje stanu zdrowia ani skuteczności klinicznej. Wniosek jest organizacyjny: należy sprawdzić, czy brak wykonania wpływa na bezpieczeństwo lub dostępność i jakie działanie pozostaje otwarte.
+
+## 6. Osiem kart decyzji
+
+1. **Osoba żyjąca z niepełnosprawnością opisuje satysfakcjonujące życie.** Nie neguj jej relacji z powodu rozpoznanej choroby. Zapytaj o cel i warunki wsparcia.
+2. **Osoba oczekuje natychmiastowego wyleczenia przewlekłej dolegliwości.** Wskaż granice i właściwą drogę oceny. Nie obiecuj usunięcia przyczyny.
+3. **Po czynności osoba zgłasza chwilowy wzrost komfortu.** Zapisz relację i czas, bez deklaracji trwałego efektu.
+4. **Osoba nie wyraża zgody na określony dotyk.** Uszanuj odmowę; nie naciskaj w imię zdrowia.
+5. **Pojawia się świeży objaw alarmowy.** Wstrzymaj planową usługę i uruchom właściwą pomoc zgodnie z pilnością.
+6. **Pracownik chce zalecić odstawienie leku na korzyść masażu.** Nie proponuj takiej zmiany. Decyzje o leczeniu należą do uprawnionego zespołu.
+7. **Osoba napotyka bariery dostępu do gabinetu.** Uznaj zgłoszenie i sprawdź stosowne rozwiązania organizacyjne.
+8. **W rozmowie przedstawiono wynik jednego badania jako gwarancję.** Wskaż populację, cel, ograniczenia i brak podstaw do obietnicy dla każdej osoby.
+
+## 7. Dokumentacja i zaliczenie
+
+Zapisy wykonujemy na fikcyjnej karcie. Oddziel cel, uzgodnione ograniczenie, warunki zgody, relację i ewentualny dalszy krok. Nie kopiujemy identyfikatorów pacjentów i nie prowadzimy rzeczywistych zabiegów. Dokumentacja oraz prawidłowe działania organizacyjne muszą w praktyce odpowiadać obowiązującym wymaganiom. Nie traktujemy karty z tego kursu jako zastępstwa dokumentacji medycznej. Jeśli potrzebujesz wzorów i omówienia przepisów, sprawdź aktualną wersję załączników kursu i właściwe źródła.
+
+Rubryka: 0–4 punkty za rozpoznanie celu, odróżnienie odczuć od rozpoznania, rzetelność źródła, dobrowolność i bezpieczeństwo oraz odtwarzalność zapisu. Krytycznym błędem jest wykonywanie czynności po odmowie, obietnica wyleczenia niezdiagnozowanej choroby lub opóźnienie pilnej pomocy. Przed zaliczeniem uczestnik poprawia każdą taką odpowiedź. Nie przeprowadzono egzaminu zawodowego ani importu do Moodle.
+
+## 8. Pracownia E: czy dowód odpowiada na pytanie o zdrowie?
+
+W tej części uczestnicy nie wybierają interwencji na podstawie pojedynczego artykułu. Uczą się sprawdzać, czy źródło opisuje ten sam rodzaj problemu, porównywalną populację i wynik, który jest ważny dla osoby. Przegląd na stronie NCCIH przedstawia różnorodne zagadnienia dotyczące masażu. Wnioski odnoszą się do określonych badań. Zanim wykorzystasz informację w edukacji klienta, sprawdź, czy dotyczy dokładnie tego, o co pyta. Krótkotrwała poprawa określonej miary w badaniu nie oznacza potwierdzenia długotrwałego leczenia choroby albo zapobiegania wszystkim jej powikłaniom.
+
+Pracuj na dwóch fikcyjnych streszczeniach badań. Pierwsze opisuje krótką obserwację komfortu w małej grupie; drugie dotyczy funkcjonowania w dłuższym czasie u osób o innym stanie zdrowia. Nie przypisujemy im prawdziwych autorów, czasopism ani wyników. Zapisz podstawowe różnice: kogo badano, co porównywano, w jakim terminie oraz jak oceniano wynik. Następnie zaproponuj informację, którą można przekazać klientowi w granicach tych danych. Nie czyń z fikcyjnych przykładów dowodów klinicznych.
+
+| Fikcyjna karta | Co opisano | Czego nie wiemy |
+|---|---|---|
+| A | Relacja o komforcie bezpośrednio po czynności | Trwałość, przyczyna, porównanie z innym postępowaniem |
+| B | Wykonanie określonej czynności po kilku tygodniach | Zastosowanie do innych osób i brakujące dane |
+| C | Materiał promocyjny bez źródła | Metoda, populacja, jakość danych i ograniczenia |
+
+W dyskusji nie obliczamy wspólnej średniej z nieporównywalnych miar. Komfort po czynności może mieć inne znaczenie niż zdolność wykonywania zadania dnia codziennego. W publicznej informacji o usłudze unikamy przenoszenia wniosków z jednej populacji na wszystkie osoby. Prowadzący ocenia, czy uczestnik potrafi wskazać co najmniej jedną niewiadomą i zachować uczciwy zakres przekazu.
+
+## 9. Pracownia F: dostępność i sprawiedliwość w organizacji gabinetu
+
+Równe traktowanie nie zawsze oznacza identyczne warunki organizacyjne. Jeżeli osoba napotyka barierę, na przykład dotarcie do miejsca świadczenia jest dla niej trudne, można rozważyć odpowiednie dostosowanie organizacji. Nie chodzi jednak o wykonywanie czynności przekraczających kompetencje lub o pozostawienie bez pomocy osób wymagających fachowego wsparcia. Przyjmij fikcyjny plan gabinetu, harmonogram spotkań oraz trzy opisy potrzeb. Nie korzystamy z rzeczywistych danych o zdrowiu klientów.
+
+Pierwsza osoba potrzebuje zwykłego czasu na zrozumienie informacji. Druga chciałaby mieć dostęp do czytelnego materiału o zakresie usługi. Trzecia potrzebuje pomocy w bezpiecznym dostępie do miejsca. Zespół przygotowuje trzy możliwe rozwiązania: odpowiednią formę komunikacji, czytelne i dostępne informacje, sprawdzenie kompetentnego wsparcia organizacyjnego. Jeżeli określona forma nie jest możliwa do zapewnienia, informujemy uczciwie o ograniczeniu i rozważamy bezpieczną alternatywę z odbiorcą. Nie obiecujemy transportu ani opieki, których nie możemy zapewnić.
+
+[WHO – Health promotion](https://www.who.int/health-topics/health-promotion) opisuje znaczenie wspierających środowisk, uczestnictwa oraz możliwości wpływu na własne zdrowie. Z punktu widzenia organizacji usługi warto sprawdzić, czy pomysł rzeczywiście usuwa przeszkodę, zamiast uznawać samą dobrą intencję za efekt. Przykładowy miernik w zadaniu: trzy z czterech zaplanowanych dostosowań wykonano i sprawdzono, czyli 75%. Pozostałe pozostaje do realizacji. Wynik nie jest oceną zdrowia, wartości klienta ani całościowej dostępności.
+
+## Źródła
+
+1. WHO. [Constitution](https://www.who.int/about/governance/constitution).
+2. WHO. [Ottawa Charter for Health Promotion](https://www.who.int/publications/i/item/ottawa-charter-for-health-promotion); [Health promotion](https://www.who.int/health-topics/health-promotion/).
+3. WHO. [ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health).
+4. NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know).
+5. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy).
+
+Dostęp 26.12.2026. Przyrost do dalszej rozbudowy; H5P, audyt quizu i recenzja pozostają do wykonania. Nie zamieszczono niezweryfikowanych zaleceń technicznych ani uniwersalnych czynności po zabiegu. Zachowano zasadę prawdy, piękna i sprawiedliwości jako rzetelności, szacunku i jednolitego standardu bezpieczeństwa dla każdej osoby.
 
 <!-- subch-v2 -->
