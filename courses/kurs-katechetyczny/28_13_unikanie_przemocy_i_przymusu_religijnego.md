@@ -65,6 +65,29 @@ Student przekłada fikcyjną deklarację na czytelne zdanie o możliwości uzysk
 
 Po dwa punkty za poprawność źródła, odróżnienie wychowania od przymusu, respektowanie głosu dziecka, bezpieczeństwo oraz ochronę prywatności. Błędem krytycznym jest proponowanie przemocy, wymuszanie deklaracji wiary, obwinianie dziecka za spór dorosłych albo opóźnianie ochrony. Ocenia się pracę z materiałem, nie przekonania jednostki. Temat pozostaje w rozbudowie do minimum 2500 słów.
 
+## 7. Pracownia D — świadectwo, dostosowanie i rozwijająca się samodzielność
+
+W [Amoris laetitia, nr 287–289](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [7] Franciszek przedstawia znaczenie rodziny dla przekazywania wiary, życia modlitewnego i świadectwa. Zwraca również uwagę na odmienność potrzeb dzieci i młodzieży oraz na to, że osobiste doświadczenie duchowe powinno być proponowane wolności człowieka. W katechezie nie oznacza to, że rodzice rezygnują z wychowania, lecz że sposób przekazywania wartości powinien respektować rozwój dziecka. Posłuszeństwo rodzinne, udział w aktywności i osobista deklaracja wiary nie są identycznymi pojęciami. Nie mierzymy wiary liczbą obecności ani nie podejmujemy indywidualnych decyzji dotyczących wychowania w miejsce rodziców.
+
+W fikcyjnym modelu grupa przygotowuje materiał dla różnych odbiorców. Dla młodszych dzieci używa krótszej opowieści, dla starszych proponuje porównanie źródeł i możliwość zadania pytań. Równoważnym zadaniem jest analiza pisemna bez konieczności publicznego opowiadania o własnej wierze. Celem jest zrozumienie treści, nie wymuszenie identycznej reakcji. Na podstawie cytowanego dokumentu wskaż, dlaczego dostosowanie metody nie oznacza zmiany samego nauczania.
+
+| Karta | Modelowy opis | Odpowiedzialne rozwiązanie |
+|---|---|---|
+| PR7 | Prowadzący myli odpowiedź z pamięci z osobistym aktem wiary. | Oceniać znajomość treści, nie wymagać deklaracji sumienia. |
+| PR8 | Dziecku trudniej zrozumieć język instrukcji. | Dostosować formę wyjaśnienia bez przypisywania braku szacunku. |
+| PR9 | Nastolatek pyta o źródło konkretnej zasady. | Wyjaśnić tekst i kontekst, nie traktować pytania jako winy. |
+| PR10 | Organizator liczy uczestników, ale nie wie, czy rozumieją materiał. | Oddzielić obecność od efektu dydaktycznego. |
+| PR11 | Dorośli oczekują od dziecka publicznej deklaracji wyboru jednej strony ich sporu. | Chronić przed przerzucaniem odpowiedzialności; zapewnić właściwą konsultację. |
+| PR12 | Uczestnik odmawia opowiedzenia o prywatnej sytuacji. | Zaproponować równoważny przypadek fikcyjny, bez utraty punktów. |
+
+## 8. Pracownia E — głos dziecka i granica odpowiedzialności dorosłych
+
+W [KRO, art. 95 § 4 i art. 97](https://eli.gov.pl/api/acts/DU/2026/236/text/T/D20260236L.pdf#page=17) [4] znajdują się zasady wysłuchania dziecka w ważniejszych sprawach w zależności od jego rozwoju, zdrowia i dojrzałości oraz współodpowiedzialności rodziców w istotnych sprawach, gdy władza rodzicielska przysługuje obojgu. Brak ich porozumienia w istotnej sprawie może wymagać rozstrzygnięcia przez sąd opiekuńczy. Prowadzący nie zakłada, że w każdym przypadku obojgu przysługują identyczne uprawnienia, ani nie ustala na podstawie fikcyjnego opisu, co jest istotną sprawą prawną. Nie wykorzystuje katechezy do wywierania nacisku na jednego z rodziców.
+
+Karta warsztatowa rozdziela: zasłyszane pytanie dziecka, jego rzeczywistą potrzebę komunikacyjną, decyzję odpowiedzialnych dorosłych oraz kompetencje organizatora. Przygotuj neutralną odpowiedź na wymyśloną sytuację: „Możemy wyjaśnić, na czym polegają zajęcia i jakie są możliwości udziału. Sprawa wymagająca uzgodnienia przez osoby odpowiedzialne powinna być rozpatrzona we właściwym trybie”. Nie daje ona dziecku ciężaru rozstrzygnięcia, nie pomija jego głosu i nie rozstrzyga sporu. Jeśli wystąpi zagrożenie, uruchomienie właściwej pomocy ma pierwszeństwo, nie czeka się na zgodę na rozmowę pojednawczą.
+
+W audycie modelowym z dziesięciu materiałów osiem ma wyjaśnienie dostosowane do wieku, a pięć z tych ośmiu zawiera również równoważny wariant pracy indywidualnej. Wskaźniki 8/10 = 80%, 5/10 = 50% i 5/8 = 62,5% opisują projekt lekcji, a nie wiarę uczestników. Zaznacz różnicę między deklaracją dostępności a sprawdzeniem działania formatu. Nie wykorzystuj ankiety do badania prywatnych przekonań. Kryterium dodatkowych pracowni: rzetelne źródło, odróżnienie wiedzy od aktu wiary, prawidłowe rozpoznanie zakresu odpowiedzialności i brak przymusu.
+
 ## Źródła
 
 1. Sobór Watykański II. [Dignitatis humanae](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), nr 2, 5, EN.
@@ -74,5 +97,7 @@ Po dwa punkty za poprawność źródła, odróżnienie wychowania od przymusu, r
 
 5. [Ustawa o ochronie małoletnich, Dz.U. 2026 poz. 110](https://eli.gov.pl/eli/DU/2026/110), art. 22b–22c, PL.
 6. RPD. [Telefon Zaufania RPD — rozmowy z uczniami](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 9.12.2026, PL.
+
+7. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 287–289, 2016, PL. Ponownie odczytano [4], art. 95 § 4 i 97.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał do rozbudowy, recenzji i pilotażu Moodle.
