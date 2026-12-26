@@ -64,6 +64,94 @@ flowchart TD
  F --> D
 ```
 
+## 5.1. Pracownia D. Mapa opieki bez automatycznych kwalifikacji
+
+Pacjent i jego rodzina mogą posługiwać się słowami „hospicjum”, „opieka pielęgniarska” i „rehabilitacja” wymiennie, ponieważ w codziennym życiu wszystkie te formy bywają kojarzone z pomocą w domu. W dokumentacji musimy je rozróżnić. Zanim zaproponujemy pytanie do zespołu, odnotujmy, jaki problem osoba rzeczywiście zgłasza: dokuczliwe objawy, trudności funkcjonalne, potrzebę koordynacji, brak opiekuna lub zmianę aktualnego planu. Nie wybieramy świadczenia tylko na podstawie jednej nazwy rozpoznania ani bez uzgodnienia z uprawnionymi osobami.
+
+Polskie informacje o [pielęgniarskiej domowej opiece długoterminowej](https://pacjent.gov.pl/pielegniarska-domowa-opieka-dlugoterminowa) [5] opisują zasady kwalifikacji i ograniczenia łączenia określonych świadczeń finansowanych publicznie, m.in. z hospicjum domowym. To ważne rozróżnienie: zasadna jest równoczesna troska o wiele potrzeb pacjenta, ale nie każda kombinacja świadczeń jest finansowana lub organizowana w tej samej formie. Nie obiecujemy podwójnego świadczenia, terminu przyjęcia czy liczby godzin opieki. W konkretnej sytuacji zespół i właściwa placówka sprawdzają aktualne uprawnienia, wskazania oraz dostępność.
+
+| Karta | Opis fikcyjny | Pytanie do właściwej placówki |
+|---|---|---|
+| O1 | Osoba jest objęta opieką hospicjum domowego, potrzebuje regularnej pomocy w pielęgnacji | Które zadania zapewnia aktualny zespół, a jakie wsparcie trzeba jeszcze uzgodnić? |
+| O2 | Osoba po długiej hospitalizacji potrzebuje systematycznej pomocy, ale nie opisano wskazania do opieki paliatywnej | Czy aktualne potrzeby odpowiadają kryteriom właściwej formy opieki? |
+| O3 | Istnieje skierowanie, nie ma potwierdzenia terminu przyjęcia | Kto uzgodni termin, gdzie pacjent ma kontakt w okresie oczekiwania? |
+| O4 | Rodzina chce zastąpić całą opiekę medyczną prywatną usługą relaksacyjną | Jak zapewnić kontynuację potrzebnej opieki oraz ustalić granice usług dodatkowych? |
+
+Zadania: dla każdej karty zaznacz potrzeby, potwierdzone fakty, brakujące dane i odpowiedzialną rolę. W przypadku O3 skierowanie nie jest potwierdzeniem rozpoczęcia świadczenia. Przy O4 wolno omówić preferencje dotyczące komfortu, ale nie wolno namawiać do zastąpienia leczenia, zmieniać dawek czy podejmować zabiegów bez uzgodnienia medycznego.
+
+**Grafika źródłowa:** [ElouiseFord, Palliative care team.png, 2021, CC BY-SA 4.0](https://commons.wikimedia.org/wiki/File:Palliative_care_team.png). Opis alternatywny: edukacyjny schemat elementów zespołu opieki paliatywnej. Otwórz rysunek i wskaż, w jaki sposób wielozawodowość różni się od wykonywania wszystkich zadań przez jedną osobę. Grafika jest autorskim materiałem dydaktycznym, nie polskim wykazem uprawnień, a jej licencja nie potwierdza trafności medycznej. Pliku nie kopiowano.
+
+## 5.2. Pracownia E. Przekazanie planu między zmianami i miejscami opieki
+
+NICE NG142 [3] przedstawia znaczenie koordynacji, sprawnego transferu i dostępności osób uprawnionych do decyzji w opiece u kresu życia. W ramach kursu czytamy ten brytyjski dokument jako przykład organizacji usług, nie gwarancję, że wszystkie te rozwiązania są dostępne w konkretnej polskiej placówce. Najważniejsza umiejętność to wykrywanie luk w przekazie, zanim osoba pozostanie bez informacji o dalszej opiece.
+
+Fikcyjna karta przekazania zawiera plan wypisu na godzinę 15:00, zadeklarowaną wizytę w domu następnego dnia bez potwierdzonej godziny, numer telefonu poradni z nieznanymi godzinami dostępności oraz notatkę o nieuzgodnionym dostarczeniu sprzętu. Uczestnik ma znaleźć trzy luki i przypisać pytania do koordynatora. Nie zamawia sprzętu ani transportu i nie podejmuje decyzji o bezpiecznym wypisie. Ostateczne ustalenia należą do zespołu odpowiedzialnego za opiekę.
+
+| Element przekazu | Status z karty | Następstwo |
+|---|---|---|
+| Planowany wypis | Godzina wpisana | Nie oznacza jeszcze faktycznego wypisu |
+| Wizyta domowa | Zapowiedziana | Ustalenie godziny i roli osoby kontaktowej |
+| Kontakt poza godzinami pracy | Nieustalony | Sprawdzenie odpowiedniego sposobu uzyskania pomocy |
+| Wyposażenie | Niepotwierdzone | Zgłoszenie braków do koordynatora |
+| Zmiana objawów | Brak bieżącej oceny | Nie wpisywać „stabilny” bez potwierdzenia |
+
+Próba rachunkowa: od 15:00 do następnego dnia 09:00 upłynie 18 godzin. Jeśli 09:00 nie zostało jednak uzgodnione, 18 godzin jest tylko różnicą między hipotetycznymi punktami czasu, a nie potwierdzonym okresem oczekiwania. Druga karta podaje telefon o 19:45 i potwierdzony odbiór wiadomości o 20:05. Różnica wynosi 20 minut. Nie oznacza to, że przez 20 minut nie było żadnej opieki ani że odbiorca wykonał interwencję. W rzeczywistej sytuacji nie wolno czekać na wiadomość przy bezpośrednim zagrożeniu życia.
+
+**Ćwiczenie zamkniętej pętli:** przygotuj cztery krótkie zdania: co zaobserwowano, komu przekazano, co rzeczywiście potwierdzono i co pozostaje do ustalenia. W fikcyjnym formularzu nie wpisuj nazwisk ani numerów rzeczywistych osób. Prowadzący odczytuje opis i sprawdza, czy da się ustalić osobę odpowiedzialną za następny krok. Nie wymaga od kursanta rozwiązywania problemów organizacyjnych, które przekraczają jego kompetencje.
+
+## 5.3. Pracownia F. Zgoda na rozmowę, informacja i wsparcie duchowe
+
+W opiece długotrwałej rodzina bywa głównym źródłem wsparcia i ważnym uczestnikiem rozmowy, ale sama bliskość nie oznacza, że każdą informację medyczną wolno przekazać dowolnej osobie. Rzecznik Praw Pacjenta w [objaśnieniu prawa do informacji](https://www.gov.pl/web/rpp/prawo-do-informacji--fundament-swiadomego-leczenia) [6] wskazuje potrzebę dostosowania informacji do możliwości i woli pacjenta oraz zasady wskazania osób upoważnionych. Wątpliwości dotyczące zdolności pacjenta do decyzji, upoważnień i wyjątków prawnych przekazuje się odpowiedzialnemu personelowi; nie rozstrzyga ich wolontariusz ani prowadzący kurs.
+
+| Karta | Wypowiedź fikcyjna | Właściwy kierunek |
+|---|---|---|
+| Z1 | „Chcę, żeby wyjaśniono mi to prostszym językiem” | Uzgodnić rozmowę z osobą uprawnioną i dopasować formę. |
+| Z2 | „Nie chcę teraz rozmawiać o swojej chorobie” | Uszanować wolę i zapytać o dogodny moment, nie wymuszać deklaracji. |
+| Z3 | Bliski prosi wolontariusza o przesłanie całej karty leczenia | Nie udostępniać danych; wskazać właściwą ścieżkę w placówce. |
+| Z4 | Osoba wcześniej zgadzała się na modlitwę, dziś odmawia | Odmowę respektować; nie powoływać się na wcześniejszą zgodę jako obowiązującą zawsze. |
+| Z5 | Osoba ma trudność w porozumiewaniu się | Zgłosić potrzebę dostosowania komunikacji; nie uznawać jej automatycznie za niezdolną do decyzji. |
+
+Uczestnik przygotowuje neutralną notatkę o preferencji i uzgodnionym sposobie kontaktu. Nie umieszcza w notatce oceny moralnej ani religijnej. Nie stwierdza, że ból jest skutkiem braku wiary czy że uzdrowienie zależy od wykonania praktyki duchowej. Jeśli pacjent prosi o rozmowę duchową, można pomóc w jej zorganizowaniu zgodnie z życzeniem. W przypadku odmowy nie obniża się jakości pozostałej pomocy.
+
+## 5.4. Pracownia G. Sygnały dotyczące komfortu i rzetelność obserwacji
+
+Otrzymujesz trzy opisy. W pierwszym odnotowano brak zgłoszenia bólu, ale osoba nie mogła się porozumieć w zwykły sposób. W drugim obserwator wpisuje „nasilona duszność” bez podania czasu oraz okoliczności. W trzecim pacjent prosi o zmianę komfortu ułożenia, a karta nie zawiera informacji o ograniczeniach transferu. Nie diagnozujemy, nie wykonujemy prób połykania ani nie zwiększamy przepływu tlenu. W pierwszym opisie „brak zgłoszenia” nie jest równoważny „brak bólu”. W drugim zachowujemy znany opis, ustalamy pilność i przekaz; w trzecim zwracamy się do właściwego personelu, zamiast wykonywać improwizowaną czynność.
+
+Zadanie końcowe: zapisz trzy nierozstrzygnięte kwestie i odpowiedzialnych za ocenę. Przygotuj też wersję planu, w której opiekun może odmówić czynności przekraczającej jego możliwości. Prowadzący ocenia poprawność rozróżnienia faktu i interpretacji oraz brak nieuprawnionych decyzji. [Bank GIFT](question-bank/86_1.gift) stanowi tekstową kartę sprawdzianu, nie gotowy H5P.
+
+### 5.5. Pracownia H. Audyt czasu i dostępności opiekuna
+
+Fikcyjna rodzina przygotowuje plan obecności, w którym trzy osoby deklarują różne godziny wsparcia. Pierwsza może przebywać w domu od 08:00 do 12:00, druga od 11:00 do 15:00, trzecia od 17:00 do 19:00. Zakładamy wyłącznie deklarację dostępności. Nie wiemy, czy osoba chora wymaga całodobowej opieki, jakie czynności są potrzebne ani czy wszystkie osoby potrafią je bezpiecznie wykonywać. Nie nazywamy tego grafiku planem opieki medycznej.
+
+| Okres | Planowana obecność |
+|---|---|
+| 08:00–11:00 | Osoba pierwsza |
+| 11:00–12:00 | Osoby pierwsza i druga |
+| 12:00–15:00 | Osoba druga |
+| 15:00–17:00 | Brak deklarowanej obecności |
+| 17:00–19:00 | Osoba trzecia |
+| 19:00–08:00 | Brak danych o dostępności |
+
+Suma zadeklarowanych godzin to 4 + 4 + 2 = 10 godzin osobowych. Po uwzględnieniu jednogodzinnego nakładania okresów mamy dziewięć godzin z co najmniej jedną zadeklarowaną osobą, nie dziesięć. W przedziale 08:00–19:00 jest dwugodzinna luka. Po 19:00 nie ma danych. Nie zakładamy, że osoba pozostaje wtedy sama lub że zespół medyczny ma zapewnioną dostępność. Te informacje trzeba dopiero ustalić.
+
+Prowadzący prosi o zaproponowanie planu rezerwowego, ale uczestnik nie przydziela opiekunowi dodatkowych godzin bez uzgodnienia. Nie wolno zastępować potrzeby pielęgniarskiej dowolną godziną obecności rodziny. Gdy osoba chora potrzebuje opieki przekraczającej możliwości bliskich, przekazujemy problem odpowiedzialnemu zespołowi. Nie oceniamy zaangażowania rodziny na podstawie samej liczby godzin i nie nawołujemy do poświęcenia zdrowia opiekuna.
+
+### 5.6. Pracownia I. Sprawdzenie wykonalności uzgodnionego planu
+
+Pacjent fikcyjnego przypadku chce, aby jego potrzeby uwzględniono w planie dnia. W ustaleniach zapisano trzy cele: zapewnić kontakt z wybraną osobą, uporządkować godziny wizyt i przekazać informację o nowym objawie. Uczestnik przygotowuje kryterium weryfikacji każdego z nich.
+
+| Cel | Kryterium procesu | Czego nie gwarantuje |
+|---|---|---|
+| Ułatwić kontakt | Osoba wyraziła aktualną zgodę, uzgodniono bezpieczną formę | Że rozmowa przyniesie pożądany stan emocjonalny |
+| Ograniczyć kolizje | Odpowiedzialne osoby potwierdziły terminy | Że stan zdrowia nie będzie wymagał zmiany planu |
+| Przekazać zmianę objawu | Wpisano czas, odbiorcę, potwierdzono odbiór lub odnotowano brak | Że podjęto skuteczne leczenie |
+
+W dwóch alternatywnych wersjach karta celu jest niewłaściwie wypełniona. Pierwsza zawiera obietnicę „pacjent zaśnie bez bólu po rozmowie”, chociaż nikt nie potwierdził takiego efektu. Druga podaje „zespół podjął leczenie”, mimo że odnotowano wyłącznie pozostawioną wiadomość. Uczestnik poprawia obie wersje, nie skreślając ważnego celu. Zapis „zapewniono możliwość rozmowy za zgodą pacjenta” jest węższy, ale prawdziwy. Zapis „przekazano informację; brak potwierdzenia jej odbioru” wymaga dalszego ustalenia, nie zastępuje postępowania przy nagłym zagrożeniu.
+
+W pracy z fikcyjną dokumentacją prowadzący sprawdza następnie, czy podsumowanie daje się odczytać bez znajomości opiekunów i ich życia prywatnego. Każdy punkt powinien zawierać tylko informacje potrzebne do ustalenia kolejnego kroku. W rzeczywistej opiece o zakresie dokumentacji decydują osoby odpowiedzialne zgodnie z prawem i procedurą danej placówki. Materiał szkoleniowy nie jest formularzem dokumentacji medycznej.
+
+Przy każdym ustaleniu wpisz ponadto moment następnego przeglądu, jeżeli został uzgodniony. W przypadku zmiany stanu lub preferencji wcześniejszy plan wymaga ponownego potwierdzenia przez odpowiedzialny zespół. Nie uznawaj dawnej zgody na wizytę, dawnych godzin dostępności czy dawnego wskazania do czynności za decyzję obowiązującą niezależnie od nowych informacji.
+
 ## 6. Sześć przypadków kontrolnych
 
 | Sytuacja | Rozwiązanie |
@@ -84,4 +172,8 @@ Zaliczenie: po 0–4 punkty za rozróżnienie form opieki, opis potrzeb, poszano
 3. NICE. *End of life care for adults: service delivery*, NG142. [Wytyczna](https://www.nice.org.uk/guidance/ng142/resources/end-oflife-care-for-adults-service-delivery-pdf-66141776457925).
 4. NICE. *Care of dying adults in the last days of life*, NG31. [Wytyczna](https://www.nice.org.uk/guidance/NG31).
 
-Źródła sprawdzono 24.12.2026. Niezależna recenzja specjalisty medycyny paliatywnej i próba importu Moodle pozostają otwarte.
+5. Pacjent.gov.pl. [Pielęgniarska domowa opieka długoterminowa](https://pacjent.gov.pl/pielegniarska-domowa-opieka-dlugoterminowa). PL.
+6. Rzecznik Praw Pacjenta. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia). PL.
+7. ElouiseFord. [Palliative care team.png](https://commons.wikimedia.org/wiki/File:Palliative_care_team.png). 2021, CC BY-SA 4.0, link w §5.1.
+
+Źródła sprawdzono 24–26.12.2026. Niezależna recenzja specjalisty medycyny paliatywnej i próba importu Moodle pozostają otwarte.

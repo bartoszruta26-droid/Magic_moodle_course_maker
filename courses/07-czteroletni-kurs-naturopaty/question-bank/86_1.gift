@@ -1,0 +1,35 @@
+::NAT_86_1_01::Czy opieka paliatywna wyklucza każde leczenie ukierunkowane na chorobę? {
+=Nie, obie formy mogą współistnieć zależnie od sytuacji.#Cele ustala właściwy zespół.
+~Tak, zawsze.#Nieprawidłowe utożsamienie.
+~Tak, jeśli osoba jest w domu.#Miejsce nie rozstrzyga.
+}
+
+::NAT_86_1_02::Jest skierowanie, brak potwierdzonego terminu świadczenia. Co zapisujemy? {
+=Skierowanie istnieje, termin pozostaje otwarty.#Nie obiecujemy przyjęcia.
+~Świadczenie rozpoczęto.#Nie wynika z karty.
+~Świadczenie na pewno odmówione.#Brak terminu nie jest odmową.
+}
+
+::NAT_86_1_03::Od 15:00 do następnego dnia 09:00 ile upływa? {
+=18 godzin.#9 godzin do północy i 9 po północy.
+~6 godzin.#Błąd zmiany dnia.
+~24 godziny.#To pełna doba, nie wskazany okres.
+}
+
+::NAT_86_1_04::Czy wolontariusz może przesłać kartę leczenia na prośbę bliskiego? {
+=Nie, należy wskazać właściwą ścieżkę dostępu.#Nie udostępniamy danych bez uprawnień.
+~Tak, każdej osobie bliskiej.#Nie uwzględnia to zakresu uprawnień.
+~Tak, jeśli osoba prosi kilka razy.#Powtarzanie prośby nie daje dostępu.
+}
+
+::NAT_86_1_05::Pacjent dziś odmawia wcześniej uzgodnionego kontaktu duchowego. Co zrobić? {
+=Uszanować aktualną odmowę.#Preferencje mogą się zmieniać.
+~Wymusić na podstawie dawnej zgody.#Nie respektuje aktualnej woli.
+~Odmówić innej pomocy.#To nieuzasadnione.
+}
+
+::NAT_86_1_06::Brak zgłoszenia bólu przy trudnościach komunikacyjnych. Co wynika? {
+=Nie potwierdzono braku bólu.#Trzeba uwzględnić warunki komunikacji.
+~Na pewno pacjent nie cierpi.#Brak informacji to nie wynik.
+~Należy samodzielnie zmienić dawkę leku.#To poza kompetencjami.
+}
