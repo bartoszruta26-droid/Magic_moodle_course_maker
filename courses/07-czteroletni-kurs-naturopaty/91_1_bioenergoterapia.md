@@ -65,6 +65,37 @@ Opis: analiza prowadzi od twierdzenia przez krytyczną ocenę dowodów do uczciw
 
 Rozróżnienie hipotezy i dowodu 0–3, prawidłowa interpretacja badań i danych 0–3, komunikacja i bezpieczeństwo 0–4. Próg 8/10. Przedstawienie postulowanego pola jako dowiedzionego, diagnozowanie na jego podstawie lub odwodzenie od leczenia wymaga poprawy niezależnie od punktacji.
 
+## 6. Pracownia D — interaktywny wykres: poprawa w grupie i porównanie grup
+
+W abstrakcie [badania kontrolowanego PMID 18991519](https://pubmed.ncbi.nlm.nih.gov/18991519/) [2] opisano randomizację, kontrolę pozorowaną oraz zaślepienie uczestników, osób zbierających dane i analityków; autorzy nie stwierdzili efektu Reiki ani dotyku na badane wyniki. W abstrakcie [PMID 37070840](https://pubmed.ncbi.nlm.nih.gov/37070840/) [3] przedstawiono badanie z 50 osobami, po 25 w dwóch grupach, oraz różnice niektórych wskaźników. Samo zestawienie dwóch wniosków nie rozstrzyga o przyczynie różnic. Trzeba ustalić porównywalność populacji, interwencji, kontroli, sposobu oceny wyników, niepewność i możliwość replikacji. Nie można z pozytywnej obserwacji wyprowadzać dowodu postulowanego pola energii. [NCCIH](https://www.nccih.nih.gov/health/reiki) [1] nie potwierdza jego istnienia ani jednoznacznej skuteczności Reiki w zastosowaniach zdrowotnych.
+
+[H5P — od obserwacji do oceny dowodów](h5p/91_01_roznica_zmian.h5p) zawiera klikaną infografikę, cztery wybierane etapy graficzne oparte na autorskim wykresie słupkowym (średnie fikcyjne A i B, przed i po), autorski GIF (4 klatki, 3,2 s, bez zapętlenia) oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela liczb w §3 oraz poniższe obliczenia. Wartości 7,0, 5,0 i 5,3 są umowne i nie pochodzą z rzeczywistych badań. Content-only; strukturę archiwum sprawdzono, import i działanie w Moodle pozostają otwarte. Wizualizacja nie przedstawia wykonywania praktyki, nie zaleca leczenia.
+
+| Porównanie | Wynik modelowy | Czego nadal nie wiadomo |
+| --- | --- | --- |
+| A przed i po | 5,0 − 7,0 = −2,0 pkt | Zmiana swoista czy kontekstowa |
+| B przed i po | 5,3 − 7,0 = −1,7 pkt | Co dokładnie odpowiada za zmianę |
+| Różnica zmian | −2,0 − (−1,7) = −0,3 pkt | Czy projekt jest odpowiedni i jaka jest niepewność oszacowania |
+| Różnica końcowych średnich | 5,0 − 5,3 = −0,3 pkt | Nie jest niezależnym drugim dowodem; średnie początkowe są tutaj równe |
+
+### 6.1. Runda analizy bez zmyślonych wyników
+
+| Karta | Fikcyjna informacja | Wniosek modelowy |
+| --- | --- | --- |
+| G1 | Publikacja podaje wyłącznie wyniki osób, które ukończyły badanie | Sprawdzić braki i sposób analizy, nie zakładać, że wszystkie osoby odniosły korzyść. |
+| G2 | Oceniono wiele różnych wskaźników, ale nie wiadomo, który był główny | Ustalić plan badania przed interpretacją wybranej różnicy. |
+| G3 | Autor opisuje poprawę tylko w jednej grupie przed i po | Nie jest to dowód przewagi nad porównaniem. |
+| G4 | Nie podano przedziału ufności | Nie wnioskować o precyzji z samego wyniku. |
+| G5 | Karta informuje o braku zgłoszonych działań niepożądanych, bez metody ich zbierania | Nie utożsamiać braku zgłoszeń z dowodem bezpieczeństwa. |
+| G6 | Ogłoszono skuteczność mechanizmu fizycznego z samego subiektywnego wyniku | Brak niezależnego pomiaru postulowanego mechanizmu. |
+
+W każdym przypadku uczestnik zapisuje jedno pytanie do pełnego tekstu publikacji, nie dopisuje odpowiedzi, jeśli abstrakt jej nie zawiera. W drugiej rundzie porównuje, czy nowo uzyskana informacja zmienia wniosek. Nie prowadzi eksperymentu na sobie ani na innych. Nie sugeruje, że osoba musi wypróbować metodę, aby poznać jej skuteczność. W razie rzeczywistej potrzeby zdrowotnej nie zastępujemy odpowiedniej opieki niepotwierdzoną praktyką.
+
+## 7. Audyt sformułowań informacyjnych
+
+[WHO global research priorities and agenda for TCIM 2025–2034](https://www.who.int/publications/i/item/9789240124738) [6] przedstawia ramy priorytetów badań i bezpiecznej, opartej na dowodach integracji. Nie jest listą potwierdzonych metod leczenia. Student odróżnia publikację o planowanym badaniu od publikacji o jego wyniku, a wynik od późniejszej oceny całokształtu dowodów. Prowadzący sprawdza poprawność atrybucji. Sformułowanie „WHO potwierdziło działanie energii” zastępujemy zdaniem o rzeczywistym celu źródła: organizacji badań, bezpieczeństwie i ocenie dowodów. Nie używamy samej nazwy instytucji jako argumentu marketingowego.
+
+
 ## Bibliografia
 
 1. NCCIH. [Reiki](https://www.nccih.nih.gov/health/reiki).
@@ -73,4 +104,6 @@ Rozróżnienie hipotezy i dowodu 0–3, prawidłowa interpretacja badań i danyc
 4. WHO. Global traditional medicine strategy 2025–2034. [WHO](https://www.who.int/publications/i/item/9789240113176).
 5. NCCIH. [Are You Considering a Complementary Health Approach?](https://www.nccih.nih.gov/health/are-you-considering-a-complementary-health-approach).
 
-Źródła sprawdzone 24.12.2026. Materiał wymaga niezależnej recenzji, nie rekomenduje bioenergoterapii jako leczenia.
+6. WHO. [Global research priorities and agenda for traditional, complementary and integrative medicine 2025–2034](https://www.who.int/publications/i/item/9789240124738), EN, dostęp 26.12.2026. Odsyłacz do źródła.
+
+Źródła sprawdzone 24 i 26.12.2026. Materiał wymaga niezależnej recenzji, nie rekomenduje bioenergoterapii jako leczenia.
