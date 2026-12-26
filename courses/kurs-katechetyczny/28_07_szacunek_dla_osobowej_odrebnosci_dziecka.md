@@ -89,7 +89,75 @@ W pierwszym przypadku informacja może nie wymagać żadnego utrwalania. W drugi
 Uczestnik sporządza anonimową kartę ustalenia: potrzeba, obserwacja, realne ograniczenie, dwie możliwości, zadanie dorosłego, moment przeglądu. Prowadzący przyznaje po 0–2 punkty za oddzielenie faktu od interpretacji, uzasadnienie granicy, rzeczywistość wyboru, bezpieczeństwo oraz język szacunku. Maksimum wynosi 10 punktów; wynik dotyczy wyłącznie wykonanego ćwiczenia. Błąd dotyczący ochrony wymaga powtórzenia odpowiedniej części niezależnie od sumy punktów.
 
 - [Pytania GIFT](question-bank/28_07.gift). Projekt do importu, nieprzetestowany w Moodle.
-- Projekt H5P Single Choice Set: sześć kart decyzji z informacją zwrotną w banku GIFT; plik binarny i import do wykonania. Alternatywa dostępna tekstowo w tabeli.
+- Projekt H5P Single Choice Set: dziesięć kart decyzji z informacją zwrotną w banku GIFT; plik binarny i import do wykonania. Alternatywa dostępna tekstowo w tabeli.
+
+## 8. Pracownia D: wspólne ustalenia, które da się wykonać
+
+Wychowanie do wolności wymaga stopniowania odpowiedzialności. Nie istnieje jeden wiek, w którym każde dziecko może samodzielnie podjąć dowolną decyzję. Oceniając warunki konkretnego zadania, należy uwzględnić rozwijające się zdolności, potrzebę wsparcia, bezpieczeństwo oraz rzeczywiste możliwości rodziny. Nie powinniśmy mylić różnych sposobów komunikacji z brakiem zdolności do wyrażania preferencji. Jedno dziecko odpowie od razu, inne potrzebuje czasu, obrazu lub spokojniejszego miejsca. Nie jest to automatycznie kwestia posłuszeństwa.
+
+W [*Amoris laetitia*, nr 267–270](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) formacja moralna obejmuje rozwój wewnętrznych zasad, a nie tylko zewnętrzne dopasowanie zachowania. Uczestnicy mają na tej podstawie zaprojektować wspólne ustalenia, które ułatwiają dziecku zrozumienie wartości odpowiedzialności. Nie formułują orzeczeń o sumieniu dziecka ani nie oceniają jego osobistej relacji z Bogiem.
+
+| Karta | Uzasadniona potrzeba wspólna | Zakres wyboru |
+| --- | --- | --- |
+| D1 | Przed wyjściem trzeba przygotować potrzebne rzeczy | Wybór kolejności dwóch wykonalnych czynności |
+| D2 | W domu potrzebny jest czas odpoczynku | Wybór cichej aktywności, bez oceny upodobań |
+| D3 | Regularnie wykonujemy odpowiednie obowiązki domowe | Ustalenie zadania oraz potrzebnych pomocy |
+| D4 | Wspólne zajęcia mają określoną godzinę końca | Uzgodnienie sposobu zakończenia i następnego kroku |
+| D5 | W grupie trzeba słuchać innych bez obrażania | Możliwość wypowiedzi słownej, pisemnej lub rezygnacji z odpowiedzi publicznej |
+
+W pierwszej rundzie grupa zapisuje ustalenie bardzo szeroko, np. „zachowuj się poprawnie”. W drugiej rundzie nadaje mu formę zrozumiałej czynności, której wykonanie można zauważyć bez badania motywów. Następnie sprawdza, czy dziecko rzeczywiście ma dostęp do proponowanych opcji. Zbyt kosztowna, nieosiągalna lub zawstydzająca alternatywa nie jest rzeczywistym wyborem. Prowadzący prosi o określenie, którą część zadania sam dorosły musi nadal wykonać. Ostatni krok obejmuje uzgodnienie, kiedy można wrócić do rozmowy i zmienić ustalenie, jeśli warunki się zmienią.
+
+**Próba korekty:** w karcie D3 dziecko nie wykonało czynności w umówionym czasie. Uczestnicy układają po jednym zdaniu, które nazywa niewykonane zadanie i zaprasza do ustalenia przyczyny. Nie oceniają dziecka jako leniwego czy niewdzięcznego. Gdy przyczyną jest zbyt trudna czynność, dopasowują wsparcie. Gdy zapomniano o ustaleniu, szukają sposobu przypomnienia. Dorośli zachowują odpowiedzialność za bezpieczne warunki, również wtedy, gdy sami nie dotrzymali własnej części umowy.
+
+## 9. Pracownia E: dostępność rozmowy i katechezy
+
+Osobowa odrębność ma konkretne konsekwencje dla sposobu prowadzenia zajęć. Jednolita forma zadania może przypadkowo różnicować dostęp do treści. Nie jest to powód do rezygnacji z celów dydaktycznych, lecz zachęta do zmiany metod. Każdy zespół otrzymuje fragment własnego, fikcyjnego konspektu. Rozpoznaje, co jest celem, a co tylko sposobem dojścia do niego. Na przykład celem może być rozróżnienie troski i kontroli, podczas gdy wygłoszenie odpowiedzi przed grupą jest jedynie jedną z metod sprawdzenia.
+
+| Bariera w fikcyjnej karcie | Modyfikacja zajęć | Kryterium równoważności |
+| --- | --- | --- |
+| Hałas i rozmowy kilku osób naraz | Spokojniejsze miejsce, kolejność wypowiedzi, wersja pisemna | Uczestnik nadal ma dostęp do treści i może wyrazić opinię |
+| Trudność czytania długiego akapitu | Krótsze części, odczyt przez prowadzącego lub odpowiednio dostępny tekst | Zachowano znaczenie, nie samą liczbę wyrazów |
+| Unikanie wystąpienia publicznego | Karta decyzji zamiast przemówienia | To samo rozumowanie oceniane bez presji ujawnienia |
+| Inny język domowy | Wyjaśnienie pojęć prostym językiem i pomoc stosowna do sytuacji | Nie oceniamy wiary na podstawie sprawności językowej |
+| Niewygodne miejsce lub trudność w przemieszczaniu się | Dostępne stanowisko i możliwość wykonywania zadania w innym miejscu | Zachowane bezpieczeństwo i samodzielność w możliwym zakresie |
+
+Jako źródło dodatkowe wykorzystaj [UNICEF – Children's version of the Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text-childrens-version), dostępny tekst angielski przygotowany językiem przyjaznym dzieciom. Przeczytaj omówienia prawa do wypowiedzi, prywatności i ochrony. Przygotuj własny opis po polsku, odróżniając uproszczone objaśnienie od tekstu prawnego. Nie kopiuj ilustracji UNICEF: warunki redystrybucji konkretnego plakatu nie zostały potwierdzone. Publikacja nadaje się do analizy różnicy między językiem normy a językiem, który pomaga dziecku ją zrozumieć.
+
+Zadanie kończymy próbą odwróconą: prowadzący podaje dwa zadania różniące się trudnością i sprawdza, czy alternatywa rzeczywiście realizuje ten sam cel. Jeśli zadanie dla dziecka, które wybiera wersję pisemną, wymaga dwukrotnie więcej pracy niż odpowiedź ustna, grupa ma skorygować proporcje. Nie zmusza się uczestników do przedstawiania dokumentacji ani ujawniania diagnozy w celu skorzystania z prostego dostosowania organizacyjnego. Jeżeli potrzebne jest indywidualne wsparcie specjalistyczne, odpowiedzialne osoby ustalają je w odpowiedniej procedurze.
+
+## 10. Pracownia F: rozróżnienie autorytetu, presji i odpowiedzialności
+
+Autorytet wychowawczy nie jest tym samym co bezbłędność. Dorośli mogą podejmować uzasadnione decyzje i równocześnie wyjaśniać je, przyznawać się do własnych błędów oraz naprawiać skutki niewłaściwego działania. W grupie religijnej warto odróżnić słowa Pisma, treść oficjalnego nauczania Kościoła, sposób ich objaśnienia przez prowadzącego i lokalne decyzje organizacyjne. Nie każda decyzja dorosłego jest wyrazem normy religijnej. Nie każda różnica zdań jest oznaką buntu moralnego.
+
+1. Prowadzący pomylił termin zajęć, a następnie obwinił dziecko. Wzorcowy krok obejmuje korektę informacji i uznanie własnej odpowiedzialności. Nie oczekuje się od dziecka przeprosin za błąd dorosłego.
+2. Dwoje rodzeństwa inaczej przeżywa wspólną uroczystość. Nie oceniamy wartości ich wiary na podstawie intensywności zewnętrznych reakcji. Wychowawca wyjaśnia sens wydarzenia i daje przestrzeń na pytania.
+3. Dziecko pyta, dlaczego ma się zgodzić z konkretną wypowiedzią prowadzącego. Rozróżniamy przywołane źródło od objaśnienia. Jeżeli nie znamy odpowiedzi, wskazujemy potrzebę sprawdzenia, nie przedstawiamy domysłu jako nauczania Kościoła.
+4. Starszy członek grupy powołuje się na własny autorytet, aby uzyskać prywatną rozmowę z dzieckiem poza obowiązującymi zasadami ochrony. Nie tworzymy wyjątku na podstawie rangi lub znajomości. Sprawa trafia do właściwej osoby odpowiedzialnej za standardy.
+5. Uczestnik przestał zgadzać się z proponowanym zadaniem i chce odpocząć. Dorosły ustala, czy jest to możliwe w danych warunkach, nie wykorzystując odmowy jako powodu publicznego upokorzenia.
+6. Rodzic nie chce, aby fotografia dziecka znalazła się w relacji z wydarzenia. Prowadzący nie wywiera presji, nie sugeruje braku zaangażowania i weryfikuje odpowiednie zasady publikacji.
+
+Każda para wybiera jedną kartę, uzupełniając trzy rubryki: źródło uprawnienia lub uzasadnienia decyzji, rzeczywiste działanie niezbędne w sytuacji oraz bezpieczny sposób odwołania się lub wyjaśnienia wątpliwości. W ćwiczeniu nie odgrywa się spowiedzi ani nie składa deklaracji wiary. Nie żąda się od uczestników wybaczenia, pojednania lub kontaktu z osobą, wobec której istnieją obawy dotyczące bezpieczeństwa.
+
+## 11. Pracownia G: zastosowanie standardów ochrony małoletnich
+
+Na zajęciach nie zbieramy prawdziwych zgłoszeń w celach ćwiczeniowych. W polskich realiach [Ministerstwo Sprawiedliwości](https://www.gov.pl/web/sprawiedliwosc/kto-ma-obowiazek-wprowadzenia-standardow-ochrony-maloletnich) wskazuje m.in. organizatorów działalności religijnej dla małoletnich wśród podmiotów zobowiązanych do standardów ochrony. [Tekst jednolity ustawy ogłoszony w styczniu 2026 r.](https://dziennikustaw.gov.pl/D2026000011001.pdf), art. 22b–22c, jest podstawą do odczytu obowiązków instytucjonalnych; koniecznie sprawdzić również późniejsze zmiany przed wdrożeniem. Niniejsza karta nie stanowi standardu konkretnej parafii, wspólnoty ani placówki.
+
+Prowadzący przygotowuje fikcyjny, jednostronicowy opis zajęć. Grupy ustalają, gdzie powinna znajdować się zrozumiała informacja o zasadach kontaktu z małoletnimi, kto odpowiada za reakcję na sygnał krzywdzenia oraz jak dotrzeć do właściwej procedury. Nie wpisują wymyślonych danych jako rzeczywistych kontaktów. Jeżeli opis nie wskazuje osób i sposobów uzyskania pomocy, oznaczają brak zamiast tworzyć pozór kompletności. Dorosły musi reagować na zagrożenie także w przypadku, w którym standardy instytucji nie zostały jeszcze znalezione.
+
+| Element kontroli | Pytanie do fikcyjnej instytucji |
+| --- | --- |
+| Dostępność zasad | Czy dziecko i opiekun mogą zrozumieć, jakie zachowanie dorosłego jest niedopuszczalne? |
+| Zgłoszenie | Czy wiadomo, do kogo się zwrócić i co zrobić, gdy ta osoba nie jest dostępna lub sama jest przedmiotem zgłoszenia? |
+| Prywatność | Czy informacje trafiają do właściwych odbiorców, zamiast krążyć publicznie? |
+| Reakcja | Czy procedura nie uzależnia pomocy od wcześniejszej konfrontacji lub pojednania? |
+
+Zaliczenie pracowni wymaga rozpoznania minimum jednego braku i zaproponowania właściwego sposobu jego usunięcia. W sytuacji nagłego zagrożenia nie czekamy na zatwierdzenie dokumentu; uruchamiamy odpowiednią pomoc. Kurs nie nadaje uprawnień do dochodzenia lub przesłuchiwania dziecka. Nie dopytujemy o zbędne szczegóły w ramach ćwiczenia i nie odtwarzamy przemocy. Przy rzeczywistym ujawnieniu zagrożenia należy przerwać symulację, zapewnić ochronę i postępować zgodnie z prawem i procedurą.
+
+## 12. Sprawdzian przekrojowy
+
+Uczestnik otrzymuje dwie różne karty z pracowni D–G. W pierwszej opracowuje zmianę organizacyjną, w drugiej ustala bezpieczny sposób wyjaśnienia odmienności i granic. Własnymi słowami rozróżnia wartość osoby od oceny konkretnego działania. Prowadzący opisuje zaobserwowaną umiejętność i jeden krok do poprawy. W razie błędu bezpieczeństwa student powtarza zadanie na nowej fikcyjnej karcie zamiast próbować zdobyć dodatkowe punkty w innej kategorii. Dodatkowa próba sprawdza odpowiedzialność prowadzącego za własny błąd. Uczestnik otrzymuje zapis, w którym dorosły obiecał dostępną formę zadania, ale jej nie przygotował. Zamiast obwiniać dziecko za niewykonanie ćwiczenia, poprawia organizację i oferuje czas na wykonanie równoważnej pracy. Obserwator odnotowuje, czy nowy wariant pozostaje dostępny bez ujawniania prywatnych powodów odmowy. Gdy prowadzący nie może zorganizować obiecanej alternatywy, uczciwie przyznaje ograniczenie i odracza ocenę tego zadania. Uczestnicy omawiają, dlaczego konsekwencja nie wymaga podtrzymywania decyzji krzywdzącej lub niewykonalnej, a przyznanie się do błędu nie przekreśla autorytetu. Własną ocenę zawsze odnoszą do konkretnego zachowania, nie do osobowej godności.
+
+Rozszerzony [bank GIFT](question-bank/28_07.gift) stanowi uzupełnienie wcześniejszej rubryki, a nie ocenę osobistej pobożności lub relacji rodzinnych uczestnika.
 
 ## Piśmiennictwo i materiały
 
@@ -98,5 +166,9 @@ Uczestnik sporządza anonimową kartę ustalenia: potrzeba, obserwacja, realne o
 3. UNICEF Parenting. [11 tips for communicating with your teen](https://www.unicef.org/parenting/child-care/11-tips-communicating-your-teen). EN, materiał dla rozmowy, nie norma prawa.
 4. UNICEF Parenting. [3 ways to help get your teen to open up](https://www.unicef.org/parenting/mental-health/3-ways-help-teen-open-up). EN, wideo i tekst.
 5. Anker A. [Lesendes Mädchen](https://commons.wikimedia.org/wiki/File%3AAlbert_Anker_Lesendes_M%C3%A4dchen.jpg). Wikimedia Commons; domena publiczna.
+
+6. UNICEF. [Children’s version of the Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text-childrens-version). EN, materiał dostępnościowy.
+7. Ministerstwo Sprawiedliwości. [Kto ma obowiązek wprowadzenia standardów ochrony małoletnich?](https://www.gov.pl/web/sprawiedliwosc/kto-ma-obowiazek-wprowadzenia-standardow-ochrony-maloletnich). PL.
+8. Dz.U. 2026 poz. 110. [Tekst jednolity ustawy o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich](https://dziennikustaw.gov.pl/D2026000011001.pdf), art. 22b–22c.
 
 Weryfikacja odsyłaczy i oznaczenia licencji grafiki: 26.12.2026. Nie przeprowadzono recenzji katechetycznej ani importu LMS.

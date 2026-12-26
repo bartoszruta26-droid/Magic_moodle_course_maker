@@ -1680,7 +1680,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.7. Szacunek dla osobowej odrębności dziecka
 - Plik: `28_07_szacunek_dla_osobowej_odrebnosci_dziecka.md`
-- Status: materiał praktyczny do dalszej rozbudowy i recenzji
+- Status: rozbudowany materiał praktyczny (2512 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](28_07_szacunek_dla_osobowej_odrebnosci_dziecka.md)
 - [Bank pytań GIFT](question-bank/28_07.gift)
 

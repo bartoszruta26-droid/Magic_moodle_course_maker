@@ -1,36 +1,60 @@
 // 28.7 Szacunek dla osobowej odrębności dziecka; import Moodle nieprzetestowany.
 ::KAT2807_01 Fakt::Dziecko nie odpowiedziało na propozycję występu. Co wiemy na pewno? {
 =Nie odpowiedziało w opisanej chwili.#Obserwacja nie przesądza motywu.
-~Nie szanuje dorosłych.#Nie respektuje zasad opisanych w temacie.
-~Nie ma wiary.#Nie respektuje zasad opisanych w temacie.
+~Nie szanuje dorosłych.#Milczenie nie dowodzi braku szacunku.
+~Nie ma wiary.#Zachowanie nie pozwala ocenić osobistej wiary.
 }
 
 ::KAT2807_02 Granica::Która granica ma odpowiednie uzasadnienie? {
 =Ograniczenie głośnych ćwiczeń w porze odpoczynku.#Ograniczamy konkretną uciążliwość, nie godność osoby.
-~Zakaz zainteresowań odmiennych od gustu opiekuna.#Nie respektuje zasad opisanych w temacie.
-~Zakaz pytań o decyzję dorosłego.#Nie respektuje zasad opisanych w temacie.
+~Zakaz zainteresowań odmiennych od gustu opiekuna.#Gust opiekuna nie jest sam w sobie podstawą zakazu.
+~Zakaz pytań o decyzję dorosłego.#Pytanie nie jest zagrożeniem dla godności dorosłego.
 }
 
 ::KAT2807_03 Wybór::Jak rozumieć wysłuchanie dziecka? {
 =Uwzględnić jego zdanie stosownie do wieku i sytuacji.#Wysłuchanie pozostaje zgodne z odpowiedzialnością dorosłego.
-~Przekazać mu wszystkie obowiązki opiekuna.#Nie respektuje zasad opisanych w temacie.
-~Wysłuchać wyłącznie, gdy zgadza się z dorosłym.#Nie respektuje zasad opisanych w temacie.
+~Przekazać mu wszystkie obowiązki opiekuna.#Dorosły zachowuje odpowiedzialność opiekuńczą.
+~Wysłuchać wyłącznie, gdy zgadza się z dorosłym.#Wysłuchanie obejmuje również odmienną opinię.
 }
 
 ::KAT2807_04 Prywatność::Zajęcia wymagają ujawnienia prywatnej historii. Co zmienić? {
 =Zapewnić równoważny fikcyjny przypadek.#Własne przeżycia nie są materiałem obowiązkowym.
-~Wymusić ujawnienie dla zaliczenia.#Nie respektuje zasad opisanych w temacie.
-~Przekazać historię całej grupie.#Nie respektuje zasad opisanych w temacie.
+~Wymusić ujawnienie dla zaliczenia.#Prywatne przeżycia nie są materiałem obowiązkowym.
+~Przekazać historię całej grupie.#Udostępnienie może naruszyć prywatność.
 }
 
 ::KAT2807_05 Ochrona::Dziecko informuje o bezpośredniej groźbie przemocy. Co jest najważniejsze? {
 =Zapewnić ochronę i zwrócić się o właściwą pomoc.#Bezpieczeństwo ma pierwszeństwo.
-~Obiecać całkowitą tajemnicę.#Nie respektuje zasad opisanych w temacie.
-~Zorganizować niezwłoczną konfrontację.#Nie respektuje zasad opisanych w temacie.
+~Obiecać całkowitą tajemnicę.#Nie obiecujemy tajemnicy uniemożliwiającej ochronę.
+~Zorganizować niezwłoczną konfrontację.#Konfrontacja może zwiększać zagrożenie.
 }
 
 ::KAT2807_06 Wiara::Uczeń zgłasza wątpliwość dotyczącą nauczania. Jak odpowiedzieć? {
 =Wysłuchać i wskazać rzetelne źródło oraz rozróżnić opinię.#Wyjaśnianie nie wymaga przymusu.
-~Ocenić godność ucznia według odpowiedzi.#Nie respektuje zasad opisanych w temacie.
-~Wymusić deklarację przed grupą.#Nie respektuje zasad opisanych w temacie.
+~Ocenić godność ucznia według odpowiedzi.#Godność nie zależy od wyniku zadania.
+~Wymusić deklarację przed grupą.#Deklaracja pod presją nie jest swobodną wypowiedzią.
+}
+
+::KAT2807_07 Dostosowanie::Celem zajęć jest rozróżnienie troski i kontroli. Uczeń nie chce mówić publicznie. Jak zachować cel? {
+~Polecić trudniejsze zadanie jako konsekwencję.#Alternatywa nie powinna karać za formę wypowiedzi.
+=Dać równoważną kartę decyzji bez wystąpienia.#Oceniany jest sposób rozumowania.
+~Zrezygnować z umożliwienia udziału.#Bariera nie oznacza braku możliwości uczenia się.
+}
+
+::KAT2807_08 Autorytet::Dorosły podał błędną godzinę i obwinił dziecko. Co powinien zrobić? {
+=Skorygować informację i przyjąć własną odpowiedzialność.#Autorytet nie wyklucza naprawy błędu.
+~Wymagać przeprosin od dziecka.#Dziecko nie odpowiada za błąd dorosłego.
+~Ukryć pomyłkę dla zachowania autorytetu.#Prawdziwość informacji jest ważniejsza.
+}
+
+::KAT2807_09 Ochrona instytucjonalna::Osoba o wysokiej pozycji chce wyjątku od standardów ochrony małoletnich. Co zrobić? {
+~Zgodzić się ze względu na stanowisko.#Pozycja nie zastępuje zasad ochrony.
+~Pozostawić rozstrzygnięcie wyłącznie dziecku.#Dorosły odpowiada za bezpieczeństwo.
+=Stosować właściwe standardy i skierować sprawę do odpowiedzialnej osoby.#Chronimy dziecko niezależnie od rangi dorosłego.
+}
+
+::KAT2807_10 Równoważność::Alternatywna karta wymaga dwa razy więcej pracy niż odpowiedź ustna. Co należy sprawdzić? {
+=Proporcjonalność obciążenia i zgodność celu dydaktycznego.#Dostosowanie nie może być ukrytą sankcją.
+~Czy uczeń zasługuje na ułatwienie.#Nie oceniamy godności osoby.
+~Czy uczeń wyjawi prywatną przyczynę odmowy.#Nie wymaga się ujawniania zbędnych informacji.
 }
