@@ -1224,6 +1224,23 @@ Jeśli wykonano test standaryzowany, należy podać pełną nazwę i wersję tes
 
 ---
 
+### 24.1. Dodatkowa pracownia dokumentacyjna — bodziec, wrażenie i przebieg w czasie
+
+W [NICE NG127, §1.12](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) [18] opisano znaczenie przebiegu zaburzeń węchu i smaku; krótkie, powtarzające się doznania węchowe lub smakowe wymagają odpowiedniej oceny neurologicznej w kierunku padaczki. Nie oznacza to, że każdy taki opis potwierdza padaczkę. [NIDCD – Taste Disorders](https://www.nidcd.nih.gov/health/taste-disorders) [19] wyjaśnia związek między węchem a odczuwaniem smaku potraw. Poniższe karty służą wyłącznie lekturze fikcyjnych rekordów, bez wykonywania prób z substancjami, badań i rozpoznawania przyczyn u uczestników.
+
+| Karta | Dane modelowe | Właściwa notatka |
+|---|---|---|
+| WI1 | Znany bodziec, wrażenie zmienione względem wcześniejszego doświadczenia | Opisać zgłoszone zniekształcenie bez przypisywania przyczyny. |
+| WI2 | Wrażenie zapachu, obecności bodźca nie ustalono | Nie zapisywać jako potwierdzonego braku bodźca. |
+| WI3 | Krótkie powtarzalne doznania, opis świadka niedostępny | Zachować informację o przebiegu i przekazać do właściwej oceny. |
+| WI4 | Zgłoszenie „jedzenie bez smaku”, bez rozróżnienia smaku podstawowego i aromatu | Odnotować dokładne zgłoszenie; nie rozpoznawać zaburzenia określonej funkcji. |
+| WI5 | Raport opisuje wykrywanie, nie identyfikację | Nie uzupełniać drugiego pola jako prawidłowego. |
+| WI6 | Nowe objawy ogniskowe lub zaburzenie świadomości | Pilna pomoc odpowiednia do stanu, w zagrożeniu życia 112/999; nie oczekiwać na badanie węchu. |
+
+**Ćwiczenie:** przygotuj cztery pola przekazania: opis bodźca lub niewiadoma, rodzaj zgłaszanego wrażenia, czas i powtarzalność, inne objawy oraz ograniczenia. Rozdziel dosłowną relację osoby od interpretacji prowadzącego. Nie wnioskuj o lokalizacji uszkodzenia z jednego elementu. Dodatkowa karta nie zastępuje indywidualnej oceny klinicznej przez uprawnionego specjalistę.
+
+[Interaktywny H5P do pilotażu](h5p/03_02_cztery_pola_opisu_wechu.h5p): cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela WI1–WI6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Niezależna recenzja kliniczna pozostaje otwarta.
+
 ## 25. Bibliografia
 
 1. Helwany M, Bordoni B. Neuroanatomy, Cranial Nerve 1 (Olfactory). In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; aktualizowane wydanie dostępne w NCBI Bookshelf. Dostęp: https://www.ncbi.nlm.nih.gov/books/NBK556051/
@@ -1259,6 +1276,9 @@ Jeśli wykonano test standaryzowany, należy podać pełną nazwę i wersję tes
 16. International Headache Society. International Classification of Headache Disorders, 3rd edition (ICHD-3). https://ichd-3.org/
 
 17. Purves D, Augustine GJ, Fitzpatrick D, Hall WC, LaMantia AS, Mooney RD, Platt ML, White LE, editors. Neuroscience. 2nd ed. Sunderland (MA): Sinauer Associates; 2001. The Organization of the Olfactory System. NCBI Bookshelf: https://www.ncbi.nlm.nih.gov/books/NBK10982/
+
+18. NICE. [NG127, Recommendations for adults aged over 16: smell or taste problems](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), §1.12, EN.
+19. NIDCD. [Taste Disorders](https://www.nidcd.nih.gov/health/taste-disorders), EN. Dostęp [18–19] 26.12.2026, odsyłacze bez reprodukcji.
 
 ### Materiały edukacyjne i ilustracje
 
