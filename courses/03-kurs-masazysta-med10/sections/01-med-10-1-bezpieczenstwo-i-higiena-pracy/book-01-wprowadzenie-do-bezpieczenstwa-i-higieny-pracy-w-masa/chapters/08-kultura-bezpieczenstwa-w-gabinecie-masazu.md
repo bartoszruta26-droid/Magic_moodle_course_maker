@@ -64,11 +64,40 @@ Po dwa punkty za rozpoznanie zagrożenia, właściwą rolę, logiczną notatkę,
 
 **Pamiętaj:** prawda — rzetelny zapis; piękno — szacunek dla człowieka; sprawiedliwość — jednakowy standard ochrony i możliwość zgłoszenia obaw.
 
+## 7. Pracownia D — udział pracowników w zmianie organizacji pracy
+
+Europejska Agencja Bezpieczeństwa i Zdrowia w Pracy w [materiałach OiRA dotyczących ról i odpowiedzialności](https://oira.osha.europa.eu/en/roles-and-responsibilities) [4] wskazuje na znaczenie udziału pracowników, którzy znają warunki realizacji zadań, w procesie oceny ryzyka. Jej [poradnik Worker Participation in Occupational Safety and Health, s. 11](https://osha.europa.eu/sites/default/files/hwc2012-13_prac_guide_workers_en.pdf#page=11) [5] obejmuje również zgłaszanie sytuacji bliskich zdarzeniu i propozycje zmian. Źródła te stanowią materiały wspierające edukację, nie zastępują odpowiednich polskich przepisów ani obowiązków pracodawcy.
+
+Grupa otrzymuje fikcyjny plan organizacyjny gabinetu. W księdze zapisano, że przejście między pomieszczeniami służy wyłącznie personelowi, ale w modelu zaczęto korzystać z niego również podczas przemieszczania gości. Nie oglądamy rzeczywistego obiektu. Student rozpoznaje różnicę między warunkami opisanymi pierwotnie i warunkami po zmianie. Tworzy kartę problemu obejmującą obserwację, jej pochodzenie, osoby potencjalnie narażone, stan zgłoszenia i właściwą rolę do dalszej oceny. Nie wyznacza samodzielnie dopuszczalnego poziomu ryzyka ani nie projektuje urządzeń zabezpieczających.
+
+W drugim fikcyjnym modelu grupa otrzymuje informację, że zmiana została wykonana, jednak nie odnotowano kontroli jej skuteczności. Uczestnik powinien zapisać osobno wykonanie i ocenę. Jedna osoba sprawdza poprawność języka notatki; druga wyszukuje rozbieżności; trzecia sprawdza, czy osoby wykonujące pracę mają możliwość przekazania obserwacji. Prowadzący nie wymaga wskazania rzeczywistych współpracowników, nie prosi także o dane o stanie zdrowia. 
+
+| Karta | Zmiana w modelu | Właściwa reakcja organizacyjna |
+|---|---|---|
+| KB7 | Dokument ryzyka opisuje inną organizację ruchu niż model bieżący | Zgłosić rozbieżność i potrzebę właściwego przeglądu. |
+| KB8 | Nowa osoba nie mogła przekazać obserwacji podczas odprawy | Zaplanować dostępny kanał udziału bez obwiniania. |
+| KB9 | W raporcie połączono trzy podobne zgłoszenia, nie zachowując informacji o ich zakresie | Udokumentować ich relację i różnice; nie usuwać istotnego kontekstu. |
+| KB10 | Działanie korygujące wykonano, lecz nie ustalono terminu przeglądu | Nie oznaczać skuteczności jako potwierdzonej. |
+| KB11 | W notatce do celów edukacyjnych zapisano zbędne dane osobowe | Wprowadzić fikcyjny identyfikator i zakres niezbędny do celu. |
+| KB12 | W modelu istnieje bezpośrednie zagrożenie dla osób | Priorytet właściwej ochrony i pilnego powiadomienia, nie dalsze wypełnianie formularza. |
+
+## 8. Pracownia E — od deklaracji do potwierdzenia
+
+Przygotuj trzy kartoniki z różnymi zapisami: „rozesłano informację o zmianie”, „odebrano informację” oraz „zweryfikowano, że nowe rozwiązanie jest skuteczne”. Każdy student ma oznaczyć, jaki fakt potwierdza dana karta i którego faktu nie potwierdza. W modelu 20 osób otrzymało informację, 16 potwierdziło zapoznanie się z nią, a przy 12 osób sprawdzono znajomość treści. Wyniki to odpowiednio 16/20 = 80%, 12/20 = 60% i 12/16 = 75% wśród potwierdzających odbiór przy założeniu zagnieżdżonych grup. Nie wolno na tej podstawie twierdzić, że wykonywanie pracy jest już bezpieczne. Sprawdzian wiedzy, obserwacja rzeczywistego procesu i kontrola skuteczności wymagają różnych dowodów. 
+
+W [wyjaśnieniu PIP na temat powstrzymania się od wykonywania pracy](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy) [6] omówiono przesłanki związane z art. 210 Kodeksu pracy i ich ograniczenia. W ramach kursu odróżniamy prawo pracownika w określonych warunkach od propozycji organizacyjnej. Nie każde naruszenie BHP oznacza automatycznie spełnienie przesłanek tego przepisu. Nie rozstrzygamy sytuacji pracowniczych, nie ustalamy wynagrodzeń ani nie zastępujemy porady PIP. Przy rzeczywistym bezpośrednim zagrożeniu bezpieczeństwo i właściwe powiadomienie mają pierwszeństwo. 
+
+Zaliczenie pracowni wymaga rozpoznania co najmniej dwóch braków informacji, wskazania odpowiedzialnej roli i podania źródła. Nie wykonuje się rzeczywistych napraw, kontroli ani formalnych ocen ryzyka.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
 2. WHO. [Patient safety incident reporting and learning systems](https://www.who.int/publications/i/item/9789240010338), 2020, EN.
 3. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
+
+4. EU-OSHA. [OiRA: Roles and responsibilities](https://oira.osha.europa.eu/en/roles-and-responsibilities), EN.
+5. EU-OSHA. [Worker Participation in Occupational Safety and Health](https://osha.europa.eu/sites/default/files/hwc2012-13_prac_guide_workers_en.pdf#page=11), EN, s. 11.
+6. PIP. [Kiedy pracownik ma prawo powstrzymać się od wykonywania pracy?](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy), PL.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
 
