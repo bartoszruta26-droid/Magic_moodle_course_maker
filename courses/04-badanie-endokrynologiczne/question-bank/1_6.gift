@@ -1,0 +1,71 @@
+::ENDO_01_06_01_NOTE::Co potwierdza karta H1 datowana na 31.10.1920? {
+=Datowanie notatki pomysłu#Tak, nie jest to data publikacji wyników.
+~Datę druku wszystkich badań#Notatka ma inny rodzaj.
+~Datę formalnego wyróżnienia#Wyróżnienie jest innym dokumentem.
+}
+
+::ENDO_01_06_02_EVENT::W H2 zjazd odbył się w grudniu 1921, abstrakt ukazał się 1.02.1922. Czy daty są sprzeczne? {
+=Nie, odnoszą się do innych zdarzeń#Wystąpienie i publikacja nie muszą mieć tej samej daty.
+~Tak, każda publikacja musi ukazać się w dniu wystąpienia#To nie jest uprawnione założenie.
+~Tak, wcześniejsza data zawsze jest błędna#Różny przedmiot datowania wyjaśnia różnicę.
+}
+
+::ENDO_01_06_03_PRECISION::H3 podaje luty 1922 bez dnia. Jak zapisać datę? {
+=Luty 1922, dzień niepotwierdzony#Nie dopisujemy precyzji bez dowodu.
+~1.02.1922#To data innego rekordu.
+~31.10.1920#To data notatki H1.
+}
+
+::ENDO_01_06_04_MANUSCRIPT::H4 podaje luty i maj 1922. Co rozróżnia katalog? {
+=Napisanie rękopisu i publikację#Dwie daty mają różne znaczenie.
+~Dwóch laureatów#Dokument dotyczy publikacji.
+~Dwa niezależne wyniki badań#Daty nie potwierdzają niezależności.
+}
+
+::ENDO_01_06_05_RECORD::H2 i H3 mają zbliżony tytuł, odrębne identyfikatory. Co zrobić? {
+=Zachować oba rekordy i jawnie nieustaloną relację#Sam tytuł nie przesądza tożsamości.
+~Połączyć w jeden bez oznaczenia#Utraciłoby to ważne metadane.
+~Uznać za niezależne badania#Odrębne rekordy nie dowodzą niezależności.
+}
+
+::ENDO_01_06_06_SIGNATURE::Kto według H5 podpisał określony dokument? {
+=Banting, Best i Collip#To lista podpisów tego dokumentu.
+~Banting i Macleod#To adresaci dokumentu wyróżnienia H6.
+~Wszyscy badacze na świecie#Zakres karty jest ograniczony.
+}
+
+::ENDO_01_06_07_AWARD::Kogo wskazuje dokument wyróżnienia H6? {
+=Bantinga i Macleoda#Tak, dwóch adresatów dokumentu z 1923.
+~Besta i Collipa#Ich wkład nie jest tożsamy ze statusem laureatów.
+~Wszystkich czterech jako laureatów#Źródło nie wskazuje takiej listy.
+}
+
+::ENDO_01_06_08_SHARE::Czy podzielenie pieniędzy z nagrody czyni odbiorcę formalnym laureatem? {
+=Nie, to inna informacja#Podział środków nie zmienia sam w sobie formalnego statusu.
+~Tak, zawsze#Brak takiej podstawy w metadanych.
+~Tak, jeżeli odbiorca pracował w zespole#Udział w pracy i wyróżnienie to odrębne kategorie.
+}
+
+::ENDO_01_06_09_FILM::NFB opisuje film The Quest jako rekonstrukcję. Jak traktować upload z 2010? {
+=Jako późniejszy materiał o historii#Nie jest automatycznie zapisem wydarzenia z 1921.
+~Jako nieprzetworzony zapis z 1921#Rekonstrukcja jest innym rodzajem dokumentu.
+~Jako akt przyznania nagrody#Film nie jest takim dokumentem.
+}
+
+::ENDO_01_06_10_EARLY::Czy notatka z 1920 dowodzi wyłącznego pierwszeństwa w całej historii nauki? {
+=Nie, zakres pojedynczej karty jest ograniczony#Potrzebne byłyby inne źródła i jasna definicja pierwszeństwa.
+~Tak, bez porównania innych źródeł#Jedna notatka nie reprezentuje całej historii.
+~Tak, jeśli później przyznano wyróżnienie#Nagroda nie ustala automatycznie wszystkich wcześniejszych wydarzeń.
+}
+
+::ENDO_01_06_11_SCOPE::Czy dokument wyróżnienia potwierdza autorstwo wszystkich wcześniejszych publikacji? {
+=Nie, autorstwo trzeba ustalić dla właściwego dokumentu#Wyróżnienie odpowiada innemu pytaniu.
+~Tak, każda publikacja należy do laureatów#To błędne utożsamienie statusów.
+~Tak, jeśli publikacja ma podobny tytuł#Tytuł i lista laureatów nie ustalają autorstwa.
+}
+
+::ENDO_01_06_12_BOUND::Czy opis katalogowy dawnego dokumentu uzasadnia współczesną procedurę kliniczną? {
+=Nie, służy analizie historycznej#Nie jest instrukcją ani aktualnym kryterium klinicznym.
+~Tak, jeśli dokument jest starszy niż 100 lat#Wiek nie stanowi walidacji praktyki.
+~Tak, jeśli dokument pochodzi z uczelni#Rodzaj i instytucja nie zapewniają aktualnej oceny procedury.
+}

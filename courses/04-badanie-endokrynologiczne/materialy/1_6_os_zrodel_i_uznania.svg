@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="510" viewBox="0 0 900 510" role="img" aria-labelledby="title desc">
+<title id="title">Cztery rodzaje źródeł historii odkrycia</title><desc id="desc">A: notatka pomysłu 1920. B: wydarzenie 1921 i abstrakt 1922. C: dokument 1922 i jego podpisy. D: wyróżnienie dwóch osób w 1923. Nie jest to pełna lista odkrywców ani kompletna chronologia.</desc>
+<rect width="900" height="510" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#173047">
+<text x="34" y="46" font-size="26" font-weight="bold">Cztery rodzaje zapisu historycznego</text>
+<rect x="34" y="74" width="390" height="152" rx="12" fill="#dbeafe"/>
+<text x="52" y="107" font-size="22" font-weight="bold">A · Notatka</text><text x="52" y="145" font-size="18">31.10.1920 — zapis pomysłu</text><text x="52" y="179" font-size="18">Nie jest datą druku wyników.</text>
+<rect x="478" y="74" width="390" height="152" rx="12" fill="#fef3c7"/>
+<text x="496" y="107" font-size="22" font-weight="bold">B · Wydarzenie / publikacja</text><text x="496" y="145" font-size="18">Zjazd XII 1921 · abstrakt II 1922</text><text x="496" y="179" font-size="18">Dwie odrębne daty.</text>
+<rect x="34" y="268" width="390" height="162" rx="12" fill="#dcfce7"/>
+<text x="52" y="301" font-size="22" font-weight="bold">C · Podpis dokumentu</text><text x="52" y="339" font-size="18">19.12.1922 — H5</text><text x="52" y="373" font-size="18">Banting, Best, Collip</text>
+<rect x="478" y="268" width="390" height="162" rx="12" fill="#ede9fe"/>
+<text x="496" y="301" font-size="22" font-weight="bold">D · Wyróżnienie</text><text x="496" y="339" font-size="18">1923 — H6</text><text x="496" y="373" font-size="18">Banting, Macleod</text>
+<path d="M424 150 H478 M466 140 L478 150 L466 160 M672 226 V247 H229 V268 M219 256 L229 268 L239 256 M424 349 H478 M466 339 L478 349 L466 359" stroke="#173047" stroke-width="4" fill="none"/>
+<text x="34" y="470" font-size="20" font-weight="bold">Zakres dokumentu ≠ cała historia odkrycia.</text>
+<text x="34" y="495" font-size="14">Autorska infografika na podstawie metadanych H1, H2, H5 i H6; bez kopii źródeł.</text>
+</g></svg>
