@@ -1706,7 +1706,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 28.10. Wychowanie dziecka w rodzinie niepełnej
 - Plik: `28_10_wychowanie_dziecka_w_rodzinie_niepelnej.md`
-- Status: materiał praktyczny w rozbudowie (683 słów treści), do recenzji i porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1413 słów treści), do recenzji i porównania z oryginałem
 - [Materiał praktyczny](28_10_wychowanie_dziecka_w_rodzinie_niepelnej.md)
 - [H5P do pilotażu](h5p/28_10_mapa_wsparcia.h5p)
 
