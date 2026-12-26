@@ -57,6 +57,70 @@ Hierarchia kontroli narażeń NIOSH obejmuje eliminację, zastąpienie czynnika,
 
 Karta EDU: źródło informacji, data, czynnik, okres, objawy, dostępne badania, ryzyko, następny krok, odpowiedzialna rola. Ocena 0–2 pkt za historię, obliczenia, rozróżnienie chorób, profilaktykę, eskalację i granice kompetencji. Próg 10/12 przy zaliczonym bezpieczeństwie.
 
+### 5.1. Pracownia D: rekonstrukcja rzeczywistej historii narażenia
+
+Wywiad zawodowy nie jest prostym pytaniem o nazwę stanowiska. Dwie osoby zatrudnione pod tą samą nazwą mogą wykonywać odmienne czynności, pracować w różnych pomieszczeniach i używać różnych materiałów. Ponadto stanowisko w chwili zgłoszenia do poradni może różnić się od stanowiska, na którym człowiek pracował w okresie istotnym dla rozwoju choroby. W pierwszej kolejności ustalamy źródło informacji, czas i zakres wykonywanych zadań. Nie wyprowadzamy wyników pomiaru stężenia z relacji o widoczności pyłu lub intensywności zapachu.
+
+Fikcyjna karta: osoba w latach A–B pracowała w magazynie, następnie w segmencie produkcyjnym. Objawy pojawiły się po zmianie obowiązków, ale nie wiadomo, w jakim dokładnie dniu. W dokumentacji jest pomiar wykonany w innym dziale niż ten, w którym osoba zwykle przebywała. Następnie część procesu technologicznego zmieniono. Uczestnik nie może uznać pomiaru za reprezentatywny dla całego okresu pracy bez oceny tych różnic.
+
+| Pole | Co trzeba zachować | Czego nie dopisywać |
+|---|---|---|
+| Okres | Daty rozpoczęcia, zakończenia i zmian zadań | Dokładnej daty, której osoba nie pamięta |
+| Czynność | Co faktycznie wykonywano i w jakich warunkach | Rodzaju procesu na podstawie samej nazwy zawodu |
+| Źródło ekspozycji | Co zgłoszono i czy istnieje dokumentacja pomiarowa | Stężenia na podstawie zapachu lub koloru pyłu |
+| Pomiar | Miejsce, czas, metoda, reprezentatywność | Przeniesienia wyniku z innego działu bez uzasadnienia |
+| Objaw | Przebieg, czas oraz inne istotne okoliczności | Przyczyny wyłącznie na podstawie kolejności czasowej |
+
+Wariant do analizy: pracownik posiada zdjęcie dawnej hali, ale nie dysponuje kartami pomiarowymi. Zdjęcie może pomóc przypomnieć miejsce, nie dowodzi jednak rodzaju chemicznego materiałów ani skuteczności ochrony. Nie zaleca się powrotu do niebezpiecznego miejsca w celu samodzielnego zbierania próbek lub fotografowania procesów. Odpowiednia dokumentacja powinna pochodzić od uprawnionych osób. Kursant zapisuje lukę i wskazuje, do jakiej roli zawodowej skierować pytanie.
+
+### 5.2. Pracownia E: porównywalność dzienniczka PEF
+
+W aktualnym opisie CDC/NIOSH z 28.10.2026 [3] podkreślono potrzebę oceny wywiadu i wyników badań, a także możliwość analizy serii pomiarów PEF wykonywanych w czasie pracy i poza nią. Objawy mogą pojawiać się z opóźnieniem; ich nieustępowanie w wolnym dniu nie wyklucza związku z pracą. Dziennik nie jest poleceniem doprowadzania do ekspozycji, wykonywania forsownych prób mimo objawów ani odstawiania terapii w celu uzyskania bardziej wyraźnego wyniku.
+
+Prowadzący przygotowuje zestaw fikcyjnych danych, zaznaczając, że nie był to zatwierdzony protokół badania zawodowej astmy.
+
+| Zapis | Wynik | Warunek |
+|---|---:|---|
+| P1, rano w pracy | 400 L/min | Urządzenie A, godzina 07:10 |
+| P2, po pracy | 350 L/min | Urządzenie A, godzina 16:15 |
+| P3, dzień wolny | 420 L/min | Urządzenie A, godzina 07:15 |
+| P4, kolejny dzień | 7,0 L/s | Urządzenie B, niepodana godzina |
+| P5, kolejny zapis | brak | Wpis: czynności nie wykonano z powodu objawów |
+
+Z P1 do P2 różnica wynosi −50 L/min, czyli −12,5% względem P1. P3 jest o 20 L/min wyższy od P1. Nie można automatycznie przypisać pierwszej różnicy pracy ani drugiej dniowi wolnemu, ponieważ znaczenie mają m.in. pora doby, warunki badania, jakość, leczenie i pozostałe narażenia. P4 po konwersji wynosi 420 L/min. Mimo liczbowej zgodności z P3 nie wykazano, że dwa urządzenia i warunki są porównywalne. P5 nie jest odczytem zerowym. W przypadku aktualnego zagrożenia zdrowia odpowiednia ocena ma pierwszeństwo, niezależnie od kompletności dzienniczka.
+
+**Materiał dodatkowy:** [CDC/NIOSH – Asthma (Work-related), EN](https://www.cdc.gov/niosh/asthma/about/index.html) zawiera serię krótkich filmów o problemie astmy związanej z pracą. Odszukaj opis dotyczący rozpoznania i codziennego funkcjonowania. Osoba bez możliwości oglądania może przeczytać tekst na stronie, a następnie wskazać dwa pytania o warunki narażenia. Link publiczny, licencji kopiowania filmów ani odtwarzania pełnych nagrań nie potwierdzono.
+
+### 5.3. Pracownia F: okres uśredniania i granice porównania PM
+
+Fikcyjny czujnik rejestruje średnie stężenia PM2,5 w trzech okresach. Średnia 10 µg/m³ trwała jedną godzinę, 25 µg/m³ trzy godziny, a 40 µg/m³ dwie godziny. Średnia ważona czasem w tych sześciu godzinach wynosi (10 × 1 + 25 × 3 + 40 × 2)/6 = 27,5 µg/m³. Nieważona średnia trzech liczb daje 25 µg/m³ i nie odnosi się prawidłowo do całego sześciogodzinnego okresu. Nie dopisujemy brakujących osiemnastu godzin.
+
+W drugim raporcie czujnik domowy podaje 25 µg/m³ PM2,5, a uprawniony pomiar stanowiskowy opisuje stężenie innej frakcji pyłu, oznaczone w mg/m³. Różnica jednostek wymaga konwersji, ale sama konwersja nie zmienia definicji frakcji ani metody. Przykładowe 0,025 mg/m³ to 25 µg/m³; równa wartość liczbowa po przeliczeniu nie świadczy o równości zagrożeń. W szczególności nie traktujemy PM2,5 z czujnika środowiskowego jako pomiaru respirabilnej krzemionki krystalicznej. Wniosek o zgodności z wymaganiami prawnymi wymaga odpowiedniej metody, czasu uśredniania, kontekstu i aktualnych przepisów. WHO [5] jest źródłem zaleceń zdrowotnych, nie wykazem polskich dopuszczalnych stężeń w pracy.
+
+### 5.4. Pracownia G: kontrola narażenia nie jest wyłącznie kwestią maski
+
+[NIOSH, Hierarchy of Controls, 2017, domena publiczna](https://stacks.cdc.gov/view/cdc/44301). Opis alternatywny: pięć poziomów kontroli zagrożenia, od usunięcia źródła i zastąpienia, przez zabezpieczenia techniczne i organizacyjne, do indywidualnej ochrony. Odsyłacz do oficjalnej grafiki EN; nie kopiowano pliku.
+
+Przyporządkuj każdą kartę do poziomu hierarchii:
+
+- zrezygnowanie z procesu generującego pył, jeśli jest możliwe i uzasadnione;
+- zastąpienie substancji bezpieczniejszą po ocenie, czy nie wprowadza nowych zagrożeń;
+- zaplanowanie odpowiedniego systemu kontroli inżynierskiej przez właściwego specjalistę;
+- ograniczenie obecności pracowników w obszarze ryzyka, organizacja pracy i szkolenie;
+- prawidłowo dobrana ochrona osobista stosowana zgodnie z wymaganiami, tam gdzie jest potrzebna.
+
+Nie projektujemy samodzielnie zabezpieczeń ani nie testujemy skuteczności maski przez kontakt z pyłem. Dobór i sprawdzenie urządzeń ochronnych jest zadaniem kompetentnych osób. W razie stwierdzenia nieznanego materiału podejrzewanego o azbest nie wykonujemy żadnych czynności prowadzących do jego naruszenia. W razie ostrego zagrożenia nie wchodzimy w strefę narażenia bez uprawnień, sprzętu i odpowiedniej procedury.
+
+Dalszy krok w audycie to odróżnienie planu od wykonania. Np. zamówiono urządzenie wentylacyjne, ale nie potwierdzono instalacji ani pomiarów. Wpis „zaplanowano środek techniczny” jest uzasadniony, natomiast „wyeliminowano zagrożenie” nie wynika z dokumentów. Uczestnik proponuje pytanie o udokumentowane wykonanie i ocenę skuteczności.
+
+### 5.5. Pracownia H: rozpoznanie kliniczne a procedura choroby zawodowej
+
+[WSSE Warszawa – choroby zawodowe (PL)](https://www.gov.pl/web/wsse-warszawa/hp-choroby-zawodowe) i [PIP – choroby zawodowe (PL)](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/choroby-zawodowe) objaśniają odrębne role w polskim postępowaniu. Rozpoznanie kliniczne choroby płuc nie oznacza automatycznie formalnego stwierdzenia choroby zawodowej. Natomiast brak zakończonego postępowania nie stanowi powodu do odwlekania leczenia ani działań ochronnych.
+
+Fikcyjna karta zawiera trzy daty: podejrzenie w wywiadzie, konsultację lekarską i początek zbierania dokumentów. Nie wpisano orzeczenia ani decyzji. Uczestnik porządkuje statusy. W szczególności nie przesuwa daty rozpoznania na datę pierwszego zgłoszenia. Zapisuje, jakiej informacji potrzebuje od właściwej jednostki. Nie wypełnia rzeczywistego formularza zgłoszenia na podstawie scenariusza.
+
+**Ocena uzupełniająca:** po dwa punkty za chronologię, porównywalność odczytów, arytmetykę, hierarchię ochrony i rozróżnienie formalnego postępowania. Błąd polegający na proponowaniu ponownego narażenia lub samodzielnej pracy z podejrzanym materiałem wymaga ponownego ćwiczenia. [Pytania GIFT](question-bank/7_7.gift) stanowią tekstowy bank do późniejszej walidacji, nie H5P.
+
 ## Bibliografia
 
 1. WHO. [Asbestos](https://www.who.int/news-room/fact-sheets/detail/asbestos).
@@ -66,5 +130,8 @@ Karta EDU: źródło informacji, data, czynnik, okres, objawy, dostępne badania
 5. WHO. [Global Air Quality Guidelines](https://www.who.int/publications/b/59593). 2021.
 6. CDC/NIOSH. [Hierarchy of Controls](https://www.cdc.gov/niosh/hierarchy-of-controls/about/).
 7. WSSE. [Jak zgłosić podejrzenie choroby zawodowej?](https://www.gov.pl/web/wsse-warszawa/jestem-pracownikiem-jak-zglosic-podejrzenie-choroby-zawodowej).
+
+8. CDC/NIOSH. Asthma (Work-related), materiały edukacyjne EN (§5.2); Hierarchy of Controls, 2017 (PD, §5.4).
+9. WSSE Warszawa i Państwowa Inspekcja Pracy. Informacje o chorobach zawodowych (PL, §5.5). Nowe odsyłacze zweryfikowano 26.12.2026.
 
 *Do recenzji pulmonologicznej, medycyny pracy i próby importu Moodle.*

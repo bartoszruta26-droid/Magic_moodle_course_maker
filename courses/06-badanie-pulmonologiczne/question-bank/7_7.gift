@@ -1,0 +1,41 @@
+::PUL_07_07_01::Pomiar pochodzi z innego działu i innego okresu niż praca osoby. Co można potwierdzić? {
+=Istnienie pomiaru, nie jego reprezentatywność dla tej osoby.#Potrzebna jest właściwa ocena warunków.
+~Dokładną ekspozycję pracownika.#Brakuje podstaw.
+~Brak narażenia.#Inny pomiar tego nie dowodzi.
+}
+
+::PUL_07_07_02::PEF 7,0 L/s to w przybliżeniu ile L/min? {
+=420.#Mnożenie przez 60.
+~7.#Błąd jednostek.
+~70.#Błąd jednostek.
+}
+
+::PUL_07_07_03::PEF zmienił się z 400 na 350 L/min. Co można policzyć? {
+=Spadek o 12,5% względem 400.#Nie określa samodzielnie przyczyny.
+~Spadek o 50%.#50 to różnica w L/min.
+~Pewne rozpoznanie astmy zawodowej.#Niezbędny jest kontekst i ocena.
+}
+
+::PUL_07_07_04::Średnie PM2,5 to 10 przez 1 h, 25 przez 3 h, 40 przez 2 h. Jaka jest średnia ważona? {
+=27,5 µg/m³.#165 dzielimy przez sześć.
+~25 µg/m³.#To średnia nieważona.
+~165 µg/m³.#Nie podzielono przez czas.
+}
+
+::PUL_07_07_05::Czy identyczne po konwersji jednostek stężenia PM2,5 i respirabilnej krzemionki są równoważne? {
+=Nie, dotyczą odmiennych wielkości i metod.#Wspólna jednostka nie zmienia definicji.
+~Tak, każda frakcja pyłu jest identyczna.#Nieprawda.
+~Tak, jeśli raport jest z internetu.#Źródło nie rozstrzyga równoważności.
+}
+
+::PUL_07_07_06::Zamówiono urządzenie kontrolujące narażenie, ale nie potwierdzono instalacji. Co zapisać? {
+=Środek zaplanowano, skuteczność niepotwierdzona.#Zamówienie nie jest dowodem ochrony.
+~Zagrożenie usunięto.#Nie wynika z danych.
+~Środka nie można nigdy zastosować.#Nie ustalono tego.
+}
+
+::PUL_07_07_07::Czy kliniczne rozpoznanie choroby płuc oznacza automatycznie formalne stwierdzenie choroby zawodowej? {
+=Nie, są to odrębne kwestie wymagające właściwej procedury.#Kursant nie wydaje orzeczeń.
+~Tak, jeśli osoba jest zatrudniona.#To niewystarczające.
+~Tak, po jednym pomiarze PEF.#Nieprawda.
+}
