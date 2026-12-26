@@ -152,6 +152,33 @@ W każdej wersji należy przygotować alternatywę tekstową dla grafiki i możl
 
 W projekcie nie tworzymy alternatywnego kalendarza kościelnego. Ocenie podlega czytanie już istniejących źródeł i tworzenie dostosowanego materiału dla kursu. Na koniec grupa wraca do czterech hotspotów H5P i do pełnej tabeli okresów w §2; następnie określa, które informacje pochodzą z uproszczonego diagramu, a które wymagają dodatkowej weryfikacji. Nie wolno przypisywać samej animacji funkcji lekcjonarza ani aktualnego kalendarza diecezjalnego.
 
+
+## 11. Pracownia G: kalendarz wydarzeń, kalendarz liturgiczny i zwyczaj lokalny
+
+W pracy katechety warto porównywać nie tylko datę i miejsce obchodu, lecz także funkcję dokumentu. [Kalendarz wydarzeń Konferencji Episkopatu Polski](https://episkopat.pl/doc/220249.Kalendarz-wydarzen) [11] zestawia informacje o obchodach i wydarzeniach, w tym daty uroczystości Świętej Bożej Rodzicielki i Objawienia Pańskiego w styczniu 2027 r. Jest przydatny do planowania zajęć, ale lista wydarzeń nie zastępuje pełnego miejscowego ordo. Właściwy lekcjonarz z kolei podaje czytania, nie musi zawierać kompletnej listy spotkań duszpasterskich w okolicy.
+
+Na potrzeby ćwiczenia można odczytać z kalendarza USCCB 2027 [6] datę uroczystości Najświętszego Ciała i Krwi Chrystusa w wydaniu amerykańskim. W tabeli głównych obchodów znajduje się 30 maja 2027 r. Nie przepisujemy tej daty na polską planszę bez sprawdzenia krajowego i lokalnego kalendarza. W tym samym wydaniu niektóre daty Wniebowstąpienia zależą od prowincji. W ten sposób student poznaje, dlaczego prawidłowe źródło może prowadzić do niewłaściwego wniosku, jeżeli zmieniono zakres jego stosowania. Samo porównanie dostępnych informacji nie ustanawia nowych reguł liturgicznych.
+
+[Dyrektorium o pobożności ludowej i liturgii](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html) [12] omawia relację pomiędzy życiem liturgicznym i praktykami pobożności, jak również znaczenie obchodów lokalnych. Uczestnik odróżnia zatwierdzony obchód od regionalnego zwyczaju, bez oceniania wartości religijnej osób pielęgnujących dany zwyczaj. Nie zastępuje własną oceną kompetentnego wyjaśnienia duszpasterskiego.
+
+| Karta | Materiał do sprawdzenia | Odpowiedź modelowa |
+| --- | --- | --- |
+| R23 | Lista wydarzeń konferencji biskupów | Może wskazywać ważne daty; nie rozstrzyga wszystkich lokalnych obchodów. |
+| R24 | Wpis z kalendarza diecezji USA oznaczony 30 maja 2027 | Zachować krajową właściwość wydania, sprawdzić osobno źródło polskie. |
+| R25 | Plakat lokalnego spotkania religijnego | Jest informacją organizacyjną; nie wskazuje sam przez się rangi obchodów liturgicznych. |
+| R26 | Zapis historycznej daty wspomnienia | Odczytać epokę, wydanie i miejsce, nie przenosić automatycznie do obecnej planszy. |
+| R27 | Tekst tradycyjnej pieśni z okresem roku liturgicznego w tytule | Tytuł nie jest źródłem ustalania dat ani treści lekcjonarza; nie kopiujemy utworu. |
+| R28 | Źródło teologiczne tłumaczy znaczenie święta | Nie musi określać dokładnej daty cywilnej dla każdego kraju. |
+
+### 11.1. Przegląd gotowej planszy
+
+Zespoły otrzymują ten sam projekt planszy, ale różne przypisy źródłowe. Zaznaczają, czy przypis jest rzeczywiście adekwatny do wpisu. W razie braku właściwego źródła należy pozostawić oznaczenie „do sprawdzenia”, a nie dopisywać datę z pamięci. Następnie tworzą krótkie objaśnienie dla odbiorcy: jak znaleźć właściwy porządek obchodów, jak odróżnić wydarzenie od wpisu liturgicznego i dlaczego lokalna tradycja nie oznacza samodzielnego stanowienia norm. Nie ćwiczymy celebracji ani odczytywania tekstów jako zastępstwo liturgii.
+
+Proponowany arkusz oceny tego warsztatu obejmuje po 0–2 punkty za rozpoznanie typu dokumentu, ustalenie właściwego miejsca, poprawność porównania, wierność źródłu i dostępność planszy. Próg 8/10. W opisie należy zaznaczyć także rzeczywiste braki danych: nie ma obowiązku rozstrzygnięcia każdej daty, której nie udało się potwierdzić. Uczestnik, który wskaże niewystarczający dokument zamiast wymyślać rozstrzygnięcie, realizuje cel krytycznej lektury.
+
+
+Na końcu ćwiczenia każdy student podaje nazwę instytucji, datę wydania i ograniczenie wybranego źródła. Jeżeli dokument ma aktualizacje, w notatce wskazuje także, którą wersję rzeczywiście odczytał. To pozwala innemu uczestnikowi odtworzyć sprawdzenie.
+
 ## Źródła
 
 1. KKK 1163–1173. [When Is the Liturgy Celebrated?](https://www.vatican.va/content/catechism/en/part_two/section_one/chapter_two/article_1/iii_when_is_the_liturgy_celebrated.html), EN.
@@ -166,5 +193,8 @@ W projekcie nie tworzymy alternatywnego kalendarza kościelnego. Ocenie podlega 
 9. Sobór Watykański II. [Sacrosanctum Concilium, nr 102–111](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19631204_sacrosanctum-concilium_en.html), EN.
 
 10. USCCB. [Questions about the Lectionary](https://www.usccb.org/faq/questions-about-lectionary), EN. [Kalendarz 2027, s. 6](https://www.usccb.org/resources/2027cal.pdf#page=6), EN. Publiczne odsyłacze, nie stwierdzono licencji na reprodukcję.
+
+11. KEP. [Kalendarz wydarzeń](https://episkopat.pl/doc/220249.Kalendarz-wydarzen), PL; odczyt 26.12.2026.
+12. Kongregacja Kultu Bożego i Dyscypliny Sakramentów. [Directory on popular piety and the liturgy](https://www.vatican.va/roman_curia/congregations/ccdds/documents/rc_con_ccdds_doc_20020513_vers-direttorio_en.html), EN; odczyt 26.12.2026.
 
 Odsyłacze sprawdzono 26.12.2026. Materiał do recenzji; nie wykonano importu Moodle.
