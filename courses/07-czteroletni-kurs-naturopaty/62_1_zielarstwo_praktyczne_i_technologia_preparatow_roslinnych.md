@@ -181,6 +181,174 @@ Jeżeli osoba przynosi pytanie o rzeczywisty produkt, dokumentacji nie wolno oce
 
 Linki i opisy zweryfikowano 25.12.2026. Nie potwierdzono trafnego otwartego materiału społecznościowego po czesku, słowacku, rosyjsku lub chińsku dla dokładnie tej zależności; nie wprowadzono przypadkowych odsyłaczy. Nie pobierano ani nie kopiowano treści filmów.
 
+
+## 8. 🧩 Pracownia E: identyfikowalność po podziale i połączeniu rekordów
+
+**Cel:** uczestnik potrafi odtworzyć ślad pochodzenia papierowego rekordu, odróżnić identyfikator grupy od identyfikatora obiektu, rozpoznać relacje jeden-do-wielu i wiele-do-jednego oraz wskazać, w jakim zakresie brak lub rozbieżność jednego ogniwa ogranicza dokumentację. Pracownia dotyczy wyłącznie statycznych fikcyjnych danych o wystawie papierowych kart geometrycznych. Nie przeprowadza się wytwarzania, mieszania, suszenia, ekstrakcji, pobierania próbek, badania zanieczyszczeń, spożywania lub stosowania jakichkolwiek substancji ani kwalifikowania rzeczywistych produktów do obrotu. Liczby oznaczają policzone kartki, nie masy substancji, dawki, wartości graniczne lub parametry procesów. Celem jest logiczna analiza dokumentów, bez instrukcji wykonania rzeczywistej czynności biologicznej, technicznej, klinicznej lub farmaceutycznej.
+
+### 8.1. Identyfikator nie stanowi całej historii
+
+W pierwszej części lekcji rozróżniono tożsamość surowca i produktu, oznaczenie partii, dokument jakości oraz ograniczenia deklaracji. W tej części rozwijamy jedno praktyczne zagadnienie: pojęcie identyfikowalności nie kończy się na sprawdzeniu, czy dwa napisy na kartach są identyczne. Gdy grupa obiektów zostaje opisana w kilku odrębnych zestawieniach, trzeba zachować relację między ich tożsamością a wcześniejszymi jednostkami opisu.
+
+W aktualizacji wytycznych EMA GACP z 2025 r. podkreśla się rolę identyfikowalności materiałów pochodzenia roślinnego. Global Traceability Standard GS1 omawia natomiast ogólne typy relacji, które mogą łączyć identyfikowalne obiekty i działania dokumentacyjne. Z tych źródeł czerpiemy tylko zasadę zachowania śladu pochodzenia i powiązań. Nie przepisujemy reguł produkcji, kontroli, jakości, handlu ani przechowywania; ćwiczenie nie jest formularzem dla przedsiębiorstwa i nie ustanawia zgodności z jakimkolwiek standardem.
+
+W fikcyjnym muzeum można posiadać jedno dzieło o identyfikatorze P oraz trzy jego reprodukcje, opisane kodami R1, R2 i R3. Wszystkie reprodukcje odnoszą się do jednego pierwotnego obiektu, ale były różnie opisywane. Jeżeli jedna z nich jest nieczytelna, nie oznacza to nieczytelności pozostałych. Jeżeli pojawia się uwaga o pierwotnym obiekcie, może dotyczyć kilku reprodukcji, o ile powiązanie z obiektem jest potwierdzone. To analogia logiczna, a nie rzeczywista sytuacja dotycząca partii wyrobu.
+
+Rozróżniamy trzy poziomy: **identyfikator konkretnego obiektu**, **identyfikator grupy obiektów**, **identyfikator dokumentu o grupie lub obiekcie**. W zapisie archiwalnym każde z tych pól może wyglądać formalnie podobnie, np. być trzema cyframi i literą. Nie oznacza to, że mają identyczne znaczenie. Trzeba wiedzieć, czy dany kod jest unikalny w całym zbiorze, czy tylko wewnątrz katalogu danego autora lub działu. W praktycznym opisie kopii brak tej informacji może uniemożliwić jednoznaczne powiązanie dwóch kart.
+
+| Pojęcie | Pytanie w pracowni | Ograniczenie wniosku |
+|---|---|---|
+| Identyfikator obiektu | Która konkretna kartka? | Nie mówi nic o innych kartkach |
+| Identyfikator grupy | Który zestaw? | Nie wskazuje każdej kartki osobno |
+| Relacja jeden-do-wielu | Z jakiego zbioru pochodzą różne foldery? | Wspólne pochodzenie nie oznacza identycznej historii późniejszej |
+| Relacja wiele-do-jednego | Które zestawy przypisano do jednej ekspozycji? | Samo połączenie nie usuwa ich wcześniejszych identyfikatorów |
+| Dokument kopii | Który wcześniejszy obiekt odtworzono? | Kopia dokumentu nie jest niezależnym odczytem |
+| Nieustalone pochodzenie | Którego ogniwa brakuje? | Nie można dopisać relacji na podstawie domysłu |
+
+Równie ważne jest rozróżnienie między relacją grup i policzoną liczbą obiektów. Zgodność sumy kart między dwoma wykazami nie oznacza, że wiadomo, skąd pochodziła każda z nich. Dwa różne wykazy po dziesięć kart mogą zawierać odrębne jednostki. Liczebność służy wykrywaniu pewnych rozbieżności, lecz nie zastępuje unikalnych oznaczeń i udokumentowanych powiązań.
+
+### 8.2. Pracownia pierwsza: jeden folder, trzy podfoldery
+
+Fikcyjna wystawa przygotowała folder A z 12 papierowymi reprodukcjami. Każda ma unikalny identyfikator A01–A12. Organizator stworzył trzy zestawienia z różnych podgrup kart. Nie wykonujemy żadnych rzeczywistych działań produkcyjnych; wszystkie informacje są podane jako gotowe opisy papierowego modelu.
+
+| Podfolder | Karty według wykazu | Liczba |
+|---|---|---:|
+| A-L | A01–A04 | 4 |
+| A-M | A05–A09 | 5 |
+| A-N | A10–A12 | 3 |
+
+**Rozwiązanie krok po kroku.** Najpierw porównujemy wspólny folder A z trzema wykazami. Każdy identyfikator A01–A12 występuje dokładnie raz. Suma 4+5+3=12, a wszystkie trzy wykazy mają jawne powiązanie z A. W obrębie fikcyjnego modelu można zatem opisać rozłączne podgrupy.
+
+Później otrzymujemy nową notatkę: na A02 odnotowano nieczytelny podpis. Czy pozostałe karty folderu A-L również mają nieczytelny podpis? Nie: notatka odnosi się do jednej karty. Można wskazać A-L jako folder zawierający A02, ale nie można automatycznie rozciągać opisu cechy na wszystkie cztery karty. Gdyby natomiast notatka dotyczyła folderu A jako grupy, np. braku jego okładki, wniosek dotyczyłby innego poziomu. Brak okładki nie oznacza, że każda kartka ma brakującą własną etykietę.
+
+**Wariant:** wykaz A-M zawiera A05–A08 i A04 zamiast A09. Liczba pozostaje 5, suma trzech podfolderów wciąż wynosi 12. Czy to dowód kompletności? Nie. A04 pojawia się dwa razy, a A09 nie pojawia się w żadnym podfolderze. Liczby zgadzają się tylko dlatego, że zdublowanie jednego identyfikatora kompensuje brak innego. W modelu, w którym wszystkie przydziały miały być rozłączne, jest to konkretna niezgodność, nie problem arytmetyczny.
+
+Wynik pracowni: „Suma wierszy to 12, ale liczba unikalnych identyfikatorów wynosi 11. A04 jest powtórzone, a A09 nie występuje w zestawie”. Uczestnik nie dopisuje A09 do najbliższego folderu na podstawie przypuszczenia, lecz utrzymuje odrębny status. W tej fikcyjnej karcie zapis nie ustanawia żadnego wyniku kontroli towaru lub dokumentu jakości.
+
+### 8.3. Pracownia druga: dwa źródła, jedna ekspozycja
+
+W kolejnym katalogu są dwa foldery B-J i B-K. Każdy ma pięć kart, ale ich identyfikatory są odrębne. W fikcyjnym zapisie ekspozycji otrzymujemy:
+
+| Ekspozycja | Identyfikatory | Pochodzenie deklarowane |
+|---|---|---|
+| B1 | J01, J02, K01 | B-J oraz B-K |
+| B2 | J03, J04, K02, K03 | B-J oraz B-K |
+| B3 | J05, K04, K05 | B-J oraz B-K |
+
+Wszystkie trzy ekspozycje mają podane jawne powiązanie z dwoma folderami, ale każda obejmuje konkretnie wskazane karty. Organizatorka katalogu zauważa, że skoro każda ekspozycja pochodzi z obu folderów, można by opisać całe zbiory B1–B3 tym samym skrótem „B-J/B-K”.
+
+Skrót jest przydatny jako ogólny opis dwóch folderów pochodzenia, jednak traci szczegółowe informacje. Jeżeli pytanie dotyczy J03, odpowiedź „B-J/B-K” nie wskazuje jego konkretnego położenia. Możemy odtworzyć to po identyfikatorze w B2. Jeżeli pytanie dotyczy całego B-J, można wymienić B1, B2 i B3 jako ekspozycje zawierające jego karty. Nie znaczy to, że każdy element B1, B2 i B3 pochodzi z B-J. Karty K01–K05 pochodzą z B-K.
+
+Powstały więc dwa kierunki przeglądu:
+- od konkretnej kartki do jej bieżącej ekspozycji;
+- od folderu źródłowego do ekspozycji, w których znajdują się jego karty.
+
+Pytania są różne. Przy pierwszym analizujemy identyfikator konkretnej jednostki. Przy drugim zakres grupy i zasięg jej powiązań. Warto nazwać kierunek odpowiedzi, niezależnie od tego, czy mapa jest tabelą, czy schematem. W przeciwnym razie można odpowiedzieć na pytanie o folder i przedstawić to jako odpowiedź o pojedynczej kartce.
+
+~~~mermaid
+flowchart TD
+ J["Folder B-J"] --> X["B1: J01 J02 K01"]
+ J --> Y["B2: J03 J04 K02 K03"]
+ J --> Z["B3: J05 K04 K05"]
+ K["Folder B-K"] --> X
+ K --> Y
+ K --> Z
+~~~
+
+**Opis alternatywny własnego diagramu:** folder B-J i folder B-K są powiązane z trzema ekspozycjami. B1 zawiera J01, J02, K01; B2 zawiera J03, J04, K02, K03; B3 zawiera J05, K04, K05. Każda ekspozycja ma oba typy pochodzenia, lecz różne konkretne karty. Strzałki odtwarzają deklarowane powiązania katalogowe, nie sposób fizycznego łączenia materiałów.
+
+### 8.4. Pracownia trzecia: brakuje relacji, chociaż istnieją oba dokumenty
+
+W trzecim archiwum otrzymano dwa odrębne wykazy D1 i D2. D1 dotyczy folderu F i wymienia karty F01–F06. D2 dotyczy ekspozycji R i wskazuje sześć kart zawierających nazwy wzorów, ale nie wskazuje żadnego identyfikatora źródłowego. Dla redaktora wiadomo, że istnieją oba dokumenty oraz obie grupy mają po sześć kart. Czy ich zgodność liczebności wystarcza do ustalenia relacji?
+
+Nie ma podstawy do takiego powiązania. W tym modelu liczby są zgodne, lecz oznaczenie źródła nie zostało zapisane w D2 i nie podano innego dokumentu potwierdzającego związek. Możliwe jest, że R zawiera wszystkie karty F, ale równie możliwe, że zawiera inny folder sześciu kart. Nie ma dowodu potwierdzającego żadną z tych wersji. Należy odnotować "zestawienie R zawiera sześć rekordów; nie wykazano ich pochodzenia z F".
+
+Następnie pojawia się papierowa karta D3: „R zawiera F01, F02, F03 oraz trzy pozostałe wzory o nieustalonym identyfikatorze”. Nowy dokument potwierdza pewną część wcześniejszej hipotezy. Wiemy, że trzy z sześciu kart w R mają określone pochodzenie. Nie wiemy, gdzie pochodzą pozostałe trzy. Nie wpisujemy automatycznie F04–F06; te trzy identyfikatory mogą być nadal niepowiązane z R. Odtworzenie części relacji nie potwierdza kompletności całej relacji.
+
+**Przykład neutralnego zestawienia:**
+
+| Pytanie | Odpowiedź |
+|---|---|
+| Ile kart wymienia D2? | Sześć |
+| Ile powiązań z F potwierdza D3? | Trzy |
+| Ile kart R ma nieustalone w tym zestawie pochodzenie? | Trzy |
+| Czy R zawiera wszystkie sześć kart F? | Nie ustalono |
+| Czy brak potwierdzenia oznacza, że R na pewno nie zawiera F04–F06? | Nie |
+
+Istnieje też różnica między liczbą potwierdzonych relacji i liczbą obiektów. Gdyby D3 wymieniał F01 dwukrotnie, nie można traktować tego jako dwóch odrębnych potwierdzonych kart. Wymaga to sprawdzenia zakresu i unikalności. Pracownia nie służy podejmowaniu decyzji o prawdziwych materiałach; jedynie pokazuje, jakie dane odnoszą się do umownych obiektów.
+
+### 8.5. Pracownia czwarta: etykieta identyczna, kontekst źródła różny
+
+Dwa fikcyjne archiwa, X i Y, posługują się lokalnymi oznaczeniami od 1 do 100. W obydwu występuje zapis „partia 07”. Z materiałów wynika, że numery są unikalne wewnątrz jednego archiwum, ale nie potwierdzono ich globalnej unikalności. Redaktor katalogu dostaje papierowe karty:
+
+- X-07: kod lokalny 07, źródło X, wersja v1.
+- Y-07: kod lokalny 07, źródło Y, wersja v1.
+- X-07-v2: kod lokalny 07, źródło X, wersja v2, poprawka zakresu opisu.
+- U-07: kod lokalny 07, źródło nieustalone, wersja nieustalona.
+
+W pierwszej parze kod 07 jest taki sam, ale identyfikator archiwum różny. Nie ma dowodu, że oznacza ten sam zbiór dlatego, że ciąg cyfr jest tożsamy. W drugiej parze, X-07 i X-07-v2, znane jest wspólne archiwum i lokalny kod, a wersja v2 deklaruje określoną relację do poprzedniego zapisu. Można więc odtworzyć relację tożsamości umownego rekordu przy zmianie wersji. Nie oznacza to, że treść v1 i v2 jest identyczna. U-07 nie ma identyfikatora archiwum, dlatego nie wiadomo, czy odnosi się do zbioru X, Y, czy innego.
+
+Uczestnik przygotowuje pełny identyfikator używany w tej pracowni jako zestaw pól: źródło, kod lokalny, wersja. Nie zmienia na tej podstawie prawdziwych oznaczeń, nie nadaje numerów produktom oraz nie przedstawia go jako standardu GS1. To tylko model odczytu danych. Pole źródła jest szczególnie ważne, gdy identyczna nazwa ma odmienny zakres unikalności.
+
+**Korekta zakresu:** nowy dokument X-07-v2 mówi jedynie, że w wersji pierwszej pominięto jedną kartę, lecz nie podaje jej indywidualnego identyfikatora. Można stwierdzić istnienie informacji o brakującym elemencie, ale nie ustalić, którego dotyczy. Nowy zapis nie jest niezależnym potwierdzeniem treści wszystkich poprzednich kart. W notatce zachowujemy oddzielnie: relację wersji, typ wyjaśnionego braku i nadal nieustaloną tożsamość elementu. To konkretne ćwiczenie pokazuje, że rozróżnianie wersji i numerów grup jest potrzebne także wtedy, gdy pozostałe informacje się nie zmieniły.
+
+### 8.6. 📝 Sześć ćwiczeń indywidualnych
+
+1. Folder A ma 8 unikalnych kart. W dwóch podfolderach jest po 4 wpisy, ale identyfikator A03 powtórzono, a A08 pominięto. Czy zgodna suma dowodzi poprawności rozdzielenia? Uzasadnij.
+2. Ekspozycja R zawiera trzy karty z folderu F i dwie z G. Czy opis „R pochodzi z F” wystarcza? Napisz poprawniejszy opis zakresu.
+3. Dwa wykazy mają po 10 kart, ale brak wspólnych identyfikatorów i deklaracji pochodzenia. Co można potwierdzić? Czego nie można ustalić?
+4. Lokalny kod 09 występuje w dwóch różnych fikcyjnych archiwach. Czy sam kod potwierdza tożsamość? Jakie pole pomaga rozróżnić rekordy?
+5. Do rekordu D.v1 dodano D.v2, która poprawia tylko nazwę folderu. Czy wynika z tego, że zmieniły się wszystkie karty w folderze? Co trzeba zachować w notatce?
+6. Wykaz z sześciu kart wskazuje pochodzenie czterech. Pozostałe dwie mają nieczytelne oznaczenia. Wskaż jawny status dla każdej grupy; nie przypisuj źródeł brakującym kartom.
+
+### 8.7. ✅ Klucz i rubryka
+
+1. Nie. Osiem wpisów to siedem unikalnych identyfikatorów i jeden powtórzony; brakuje A08. Liczba wierszy nie dowodzi kompletnego rozdzielenia.
+2. R zawiera trzy karty F i dwie G. Samo odwołanie do F nie opisuje pochodzenia całej grupy, a wspólna ekspozycja nie tworzy jednego źródła.
+3. Można potwierdzić liczbę kart w każdym wykazie. Nie ma dowodu, że są to te same karty lub że jedna grupa pochodzi z drugiej.
+4. Nie; potrzebne jest oznaczenie archiwum lub zakresu unikalności kodu. W razie braku źródła relacja pozostaje nieustalona.
+5. Nie. Nazwa folderu jest osobnym polem. Zachowujemy wersję pierwotną, relację korekty i jej ograniczony zakres.
+6. Cztery pochodzenia są potwierdzone w tym modelu, dwa pozostają nieustalone. Nieczytelność identyfikatora nie jest potwierdzeniem odrębnego pochodzenia.
+
+Rubryka: 2 pkt za poprawne rozróżnienie i uzasadnienie na karcie; 1 pkt za część odpowiedzi; 0 za utożsamienie pojęć lub zgadywanie relacji. Maksimum 12 pkt, tylko na modelu papierowym. Nie ocenia się zdolności do sporządzania preparatów, prowadzenia kontroli jakości, dokonywania oceny klinicznej lub wykonywania zawodu.
+
+### 8.8. 🌍 Źródła i materiały uzupełniające
+
+Źródła i ich zakres sprawdzono 26.12.2026:
+
+- EMA HMPC, [Good agricultural and collection practice for starting materials of herbal origin](https://www.ema.europa.eu/en/scientific-guidelines/good-agricultural-collection-practice-starting-materials-herbal-origin), rewizja 2025, EN; uzasadnienie znaczenia dokumentacyjnego pochodzenia, nie instrukcja stosowania wytycznych w tej pracowni.
+- GS1, [Global Traceability Standard](https://www.gs1.org/docs/traceability/Global_Traceability_Standard.pdf), EN; typy relacji i zakres informacji w identyfikowalności, a nie potwierdzenie jakości rzeczywistych produktów w modelu.
+- GS1, [Web Vocabulary: hasBatchLotNumber](https://ref.gs1.org/voc/hasBatchLotNumber), EN; znaczenie identyfikatora grupy w jego określonym kontekście.
+- GS1, [Scope of the Global Traceability Standard](https://support.gs1.org/support/solutions/articles/43000734535-what-is-the-scope-of-the-gs1-global-traceability-standard-), EN; ogólna charakterystyka identyfikowalności.
+
+Publiczne multimedia — sprawdzono metadane, pełnych nagrań nie odtworzono, nie potwierdzono licencji pozwalającej na redystrybucję; podano tylko odsyłacze:
+
+| Autor i tytuł | Region, język, data, typ | Wartość i ograniczenie |
+|---|---|---|
+| [GS1 Polska: Popraw skuteczność i przejrzystość łańcucha dostaw dzięki traceability GS1](https://www.youtube.com/watch?v=6-UInSo4seA) | Polska, PL, 08.01.2021, YouTube | Wyjaśnienie pojęcia identyfikowalności |
+| [GS1 US: Traceability Made Easier — TLC and TLC Source for FSMA 204](https://www.youtube.com/watch?v=33IkjEMp8a0) | USA, EN, 20.01.2026, YouTube | Znaczenie kontekstu numeru partii; dotyczy innej jurysdykcji i dziedziny, nie normy dla kursu |
+| [Australian Table Grape Association: Future-proofing Industry — Traceability, Trust & Technology: Our Standards](https://www.youtube.com/watch?v=3VqNX5oal2k) | Australia, EN, 26.07.2022, YouTube | Przykład komunikowania roli identyfikowalności w innym sektorze |
+
+Nie potwierdzono dostatecznie trafnych czeskich, słowackich, rosyjskojęzycznych, chińskich ani japońskich źródeł multimedialnych dla tego wąskiego podtematu. Diagram i tabele są autorskie; nie powielano cudzych ilustracji, dźwięku ani nagrań.
+
+### 8.9. 🎮 Specyfikacja H5P (nie jest działającym pakietem)
+
+Proponowany Question Set, język pl, 6 jednokrotnych wyborów z jednym punktem, informacją zwrotną po wyborze, ponowną próbą i wersją tekstową. Brak zweryfikowanego kompatybilnego pakietu w drzewie kursu; nie potwierdzono manifestu i zależności.
+
+| Pytanie | Opcje, prawidłowa pogrubiona | Komunikat |
+|---|---|---|
+| Zgodna suma przy powtórzeniu jednej karty oznacza kompletność? | Tak / **Nie** / Zawsze w dwóch grupach | Trzeba zachować identyfikatory. |
+| Jedna ekspozycja zawiera karty z F i G. Jakie ma pochodzenie? | Tylko F / **F i G w podanym zakresie** / Żadne | Grupa nie usuwa historii kart. |
+| Dwa wykazy mają po 6 kart bez powiązania. Co ustalono? | Tożsamość / **Liczbę kart** / Wspólne źródło | Równe liczebności nie są dowodem relacji. |
+| Dwa archiwa mają kod 07. Co sprawdzamy? | Wygląd kart / **Zakres unikalności kodu i źródło** / Wyłącznie datę | Lokalny identyfikator ma kontekst. |
+| Korekta nazwy folderu oznacza zmianę kart? | Zawsze / **Nie wynika to z korekty** / Zmienia wszystkie źródła | Zakres zmiany dotyczy pola nazwy. |
+| Dwa źródła kart pozostają nieczytelne. Co zapisujemy? | Losowe źródła / Wartość zero / **Nieustalone pochodzenie** | Braku informacji nie zastępujemy domysłem. |
+
+Plan walidacji przyszłego pakietu po odrębnej autoryzacji: manifest i biblioteki kompatybilne z wersją kursu, sześć zadań, trzy odpowiedzi z jedną poprawną, punktacja, komunikaty, możliwość ponowienia, odczyt klawiaturą i tekstowy zamiennik. Alternatywa bez H5P to ćwiczenia 8.6 wraz z kluczem 8.7. Nie importowano do Moodle.
+
+**Podsumowanie:** pełna identyfikowalność wymaga uwzględnienia relacji pomiędzy jednostkami i ich źródłami, a nie tylko zgodności etykiet lub sum liczbowych. Model papierowy pokazuje, jak odróżniać zakres potwierdzonych danych i zachować jawne niewiadome, nie stanowiąc dokumentacji jakości, procedury wytwarzania ani decyzji dotyczącej rzeczywistych produktów.
+
+
 ## Bibliografia
 
 1. EMA HMPC. *Good agricultural and collection practice for starting materials of herbal origin*, revision 1. 2025. [Wytyczna](https://www.ema.europa.eu/en/scientific-guidelines/good-agricultural-collection-practice-starting-materials-herbal-origin).
