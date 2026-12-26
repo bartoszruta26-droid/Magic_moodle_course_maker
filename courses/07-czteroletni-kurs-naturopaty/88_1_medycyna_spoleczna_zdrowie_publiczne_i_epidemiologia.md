@@ -176,6 +176,125 @@ Na zakończenie uczestnik wybiera dwa działania organizacyjne z wcześniejszych
 
 W projekcie notatki odnotuj również, czy zmienił się sposób dostępu do programu, na przykład czy dodano alternatywną formę dla osób bez Internetu. Zmiana taka może mieć znaczenie dla zasięgu, ale sama nie określa skuteczności zdrowotnej. Jeśli nie znasz przyczyn nieudziału, nie przypisuj wszystkim jednego motywu. Zaproponuj przyszłe, dostępne i dobrowolne badanie potrzeb prowadzone przez właściwe osoby, bez zbierania rzeczywistych danych w ramach kursu.
 
+
+## 6.5. 🧩 Pracownia H: od mapy grup do nieznanej części wspólnej
+
+### Teoria i cele
+
+Raport o programie edukacyjnym może podawać, ilu uczestników miało dostęp do materiału oraz ilu uczestników ukończyło zadanie. Czy na podstawie tych dwóch liczb wiadomo, ilu uczestników spełnia oba warunki jednocześnie? A jeśli grupa z większym dostępem osiągnęła lepszy wynik, czy każda osoba z dostępem wypada lepiej od osób bez dostępu? Wcześniejsze pracownie pokazały, jak porównywać wskaźniki i rozdzielać zmianę procesu od wyniku, zajmowały się także nierównościami, kompletnością i różnicą zmian. W tej lekcji analizujemy inne źródło niepewności: utratę informacji o współwystępowaniu cech na skutek agregacji.
+
+Wszystkie liczby, nazwy miejsc i symbole oznaczają skonstruowane papierowe karty programu czytelniczego. Nie są danymi medycznymi, realnymi identyfikatorami, statystyką mieszkańców ani oszacowaniem ryzyka choroby. Zadanie nie polega na łączeniu prawdziwych baz i nie wymaga pozyskiwania danych o uczestnikach. W szczególności nie próbujemy odtwarzać informacji indywidualnych z raportów publicznych. Kompetencją jest rozpoznawanie, kiedy zagregowane dane wystarczają do właściwego pytania, a kiedy brakuje informacji i należy ograniczyć zakres twierdzenia.
+
+W badaniach ekologicznych jednostką analizy mogą być grupy, obszary lub odpowiednio zdefiniowane zbiorowości. Informacja grupowa ma wartość, jeżeli pytanie dotyczy właściwości grupy lub zbiorowego otoczenia. Może na przykład pomóc zauważyć różnicę w dostępności usług między obszarami. Nie wynika z tego, że relacja zaobserwowana między wartościami grupowymi ma identyczny kierunek i wielkość u jednostek należących do tych grup. [CDC, Analyzing Demographics Within Rural Populations](https://www.cdc.gov/rural-health/php/science-tips/analyzing-demographics-within-rural-populations.html) zwraca uwagę na potrzebę ostrożności w przenoszeniu wniosków z poziomu zagregowanego na jednostkowy. Rozpoznanie tego błędu, określanego jako błąd ekologiczny, nie oznacza odrzucenia danych zbiorczych. Ujawnia po prostu, na jakim poziomie dane odpowiadają na pytanie. Praca metodologiczna opisana w [PubMed 12293872](https://pubmed.ncbi.nlm.nih.gov/12293872/) pokazuje, jak istotna dla analizy ekologicznej może być struktura danych wewnątrz obszaru.
+
+W ćwiczeniu posłużymy się dwiema cechami umownymi. Cecha A oznacza, że w modelowej karcie potwierdzono uzyskanie materiału; cecha B oznacza, że potwierdzono oddanie arkusza. Każdą cechę przypisujemy niezależnie do pozycji, a „nie A” i „nie B” oznaczają w podstawowym modelu sprawdzone dopełnienia tych cech. W rzeczywistym raporcie mogłoby brakować informacji o statusie i wtedy nie wolno utożsamiać braku odczytu z dopełnieniem. Założenie pełnego odczytu jest tutaj podane jawnie po to, aby skupić się na matematycznej własności tablic.
+
+Jeżeli znamy całkowitą liczebność N, liczbę kart z A równą a oraz liczbę kart z B równą b, to liczba kart wspólnych x nie może przekraczać mniejszej z wartości a i b. Nie może też być ujemna. Żeby suma wielkości obu zbiorów nie przekroczyła N, część wspólna musi ponadto wynosić co najmniej a+b−N, jeśli ta liczba jest dodatnia. Stąd elementarne ograniczenie liczebności: max(0,a+b−N) ≤ x ≤ min(a,b). Jest to przedział możliwości logicznych dla hipotetycznej kompletnej tablicy, a nie przedział ufności z próby ani przewidywanie właściwości konkretnej osoby. Z obliczenia nie wynika, że każda wartość wewnątrz przedziału jest jednakowo prawdopodobna. Nie mamy na ten temat dodatkowych informacji.
+
+| Dane lub relacja | Co można wyznaczyć |
+|---|---|
+| N, a, b | Dwa odsetki marginalne i granice liczebności części wspólnej |
+| N, a, b, x | Cztery liczebności wspólnej tablicy 2 × 2 |
+| Dwa odsetki z różnych populacji | Dwa odrębne opisy; brak wspólnego mianownika bez dodatkowych danych |
+| Zależność między odsetkami obszarów | Zależność na poziomie obszarów, nie automatycznie relacja jednostkowa |
+| Pełna tablica wspólna | Opis współwystępowania w określonym zbiorze, nie samodzielny dowód przyczyny |
+
+```mermaid
+flowchart TD
+ A["Dwie sumy w grupie"] --> B["Sprawdź: wspólna jednostka i mianownik"]
+ B --> C["Oblicz granice części wspólnej"]
+ C --> D["Zbuduj dwie zgodne tablice"]
+ D --> E["Różne relacje indywidualne przy tych samych sumach"]
+ E --> F["Raportuj poziom grupy, nie przypisuj cech osobom"]
+```
+
+**Opis alternatywny:** zacznij od dwóch sum w grupie, sprawdź tożsamość populacji i definicji, oblicz granice części wspólnej i skonstruuj dwie różne tablice spełniające ten sam warunek. Zobacz, że relacje wewnątrz grupy mogą się różnić mimo identycznych sum marginesowych. Raportuj wynik na odpowiednim poziomie i nie przypisuj cech konkretnym osobom. Schemat jest autorski, oparty na fikcyjnych danych.
+
+### 🧪 Praktyka — cztery stacje papierowe
+
+#### A. Dwie zgodne tablice przy tych samych liczbach
+
+Fikcyjna pracownia P składa się z dwudziestu opisanych kart. Dwanaście ma cechę A, dziesięć ma cechę B. Wszystkie karty mają znany status obu cech; raport opublikował jednak tylko marginesy. Nie wiadomo, które karty z A mają jednocześnie B. Oblicz dolną granicę liczebności części wspólnej: max(0,12+10−20) = 2. Górna granica to min(12,10) = 10. Część wspólna może więc liczyć od dwóch do dziesięciu kart przy zachowaniu tych samych marginesów. Aby zobaczyć, dlaczego różnica jest ważna, zbuduj dwie skrajne tablice.
+
+| P1, x = 2 | B | nie B | Razem |
+|---|---:|---:|---:|
+| A | 2 | 10 | 12 |
+| nie A | 8 | 0 | 8 |
+| Razem | 10 | 10 | 20 |
+
+| P2, x = 10 | B | nie B | Razem |
+|---|---:|---:|---:|
+| A | 10 | 2 | 12 |
+| nie A | 0 | 8 | 8 |
+| Razem | 10 | 10 | 20 |
+
+W obu tablicach odsetek A wynosi 12/20, czyli 60%, a odsetek B 10/20, czyli 50%. W P1 udział B wśród A wynosi 2/12, około 16,7%, natomiast wśród nie A wynosi 8/8, czyli 100%. W P2 udział B wśród A wynosi 10/12, około 83,3%, a wśród nie A wynosi 0/8, czyli 0%. Relacje w danych wspólnych są diametralnie różne, choć dwie upublicznione liczby się nie zmieniły. Obie tablice są hipotetycznymi konfiguracjami, nie odtworzonymi danymi historycznymi.
+
+**Rozwiązany przykład raportu:** „W grupie P cechę A potwierdzono w dwunastu z dwudziestu kart, B w dziesięciu z dwudziestu. Liczba kart posiadających obie cechy jest niewiadoma; w kompletnym modelu może wynosić od dwóch do dziesięciu. Same marginesy nie określają relacji między cechami”. Nie wpisuj średniej z granic jako oszacowania rzeczywistej wartości x. Nie ma ku temu uzasadnienia. Możesz skonstruować dodatkowy model P3 z x równym 6: wpisz cztery liczebności i sprawdź sumy. W P3 otrzymamy odpowiednio 6, 6, 4, 4. To kolejna możliwa konfiguracja, a nie dowód, że rzeczywisty rozkład jest niezależny.
+
+#### B. Dwie grupy i niewłaściwy wniosek o jednostce
+
+Arkusz B0 podaje dane dla dwóch fikcyjnych obszarów, każdy z dwudziestoma kartami. Obszar X ma A w piętnastu kartach oraz B w dwunastu, obszar Y ma A w pięciu kartach i B w ośmiu. Zatem X ma wyższy odsetek A (75% względem 25%) i wyższy odsetek B (60% względem 40%). Autor skróconego raportu mówi, że osoba z A musi zatem częściej mieć B, niezależnie od obszaru. Uczestnik sprawdza, czy dane zbiorcze uzasadniają takie twierdzenie.
+
+Zacznij od zakresu części wspólnej. Dla X jest to od max(0,15+12−20) = 7 do min(15,12) = 12. Dla Y zakres to od 0 do 5. Wybierz dla ćwiczenia następujące hipotetyczne wartości: w X x = 7, w Y x = 0. Są zgodne z marginesami. Zbuduj obie tablice i porównaj odsetki B w grupie A oraz nie A.
+
+| X, wariant zgodny z marginesami | B | nie B | Razem |
+|---|---:|---:|---:|
+| A | 7 | 8 | 15 |
+| nie A | 5 | 0 | 5 |
+| Razem | 12 | 8 | 20 |
+
+| Y, wariant zgodny z marginesami | B | nie B | Razem |
+|---|---:|---:|---:|
+| A | 0 | 5 | 5 |
+| nie A | 8 | 7 | 15 |
+| Razem | 8 | 12 | 20 |
+
+W hipotetycznym X odsetek B wśród A wynosi 7/15 (około 46,7%), a wśród nie A 5/5 (100%). W Y odpowiednio 0/5 (0%) i 8/15 (około 53,3%). W obu obszarach w tej możliwej konfiguracji udział B wśród A jest mniejszy, nie większy. Zarazem X ma większe marginesy zarówno A, jak i B niż Y. Nie rozstrzygamy, czy to faktyczny układ danych, ponieważ nie istnieją rzeczywiste rekordy. Przytoczona konfiguracja wystarcza do wykazania, iż twierdzenie autora skrótu nie wynika logicznie z marginesów.
+
+**Praca własna:** zbuduj drugi wariant przy skrajnie dużych wartościach x: dla X 12, dla Y 5. Sprawdź, jak zmienią się odsetki warunkowe i czy marginesy pozostają takie same. Tabele dadzą dla X wartości 12, 3, 0, 5, a dla Y 5, 0, 3, 12. Można teraz otrzymać wyższy udział B wśród A w obu obszarach. Wniosek modelowy brzmi: same opublikowane marginesy obszarów nie przesądzają kierunku relacji jednostkowych. Nie przypisujemy żadnego przypadku konkretnej osobie i nie oceniamy indywidualnych motywów.
+
+#### C. Dwie różne listy nie są wspólną populacją
+
+Fikcyjny system C zawiera raport A: 12 z 20 kart w tygodniu pierwszym, oraz raport B: 10 z 20 kart w tygodniu drugim. Brakuje informacji, czy karty z obu raportów dotyczą tych samych jednostek. Autor chce zastosować wzór z pracowni A i otrzymuje zakres 2–10. Czy takie działanie jest uzasadnione? Rozróżnij podobną liczebność populacji od jej tożsamości. W obu raportach zapisano po dwadzieścia kart, ale liczebność sama nie potwierdza wspólnej listy. Część kart mogła się zmienić; okresy także są różne.
+
+**Rozwiązany przykład:** dwa raporty osobno pozwalają opisać udziały 12/20 i 10/20 w określonych tygodniach. Nie wolno zastosować granic wspólnego zbioru N=20 bez potwierdzenia, że istnieje jedna wspólna populacja, dla której obie cechy odpowiadają uzgodnionemu pytaniu. Jeżeli w fikcyjnej karcie C2 autor wprowadzi informację, że obie listy dotyczyły tych samych dwudziestu jednostek, a status A i B jest zdefiniowany względem różnych dni, wspólne zliczenie może mieć sens dla pytania o współwystępowanie cech w tych dwóch określonych terminach. Nie oznacza jednoczesności ani przyczynowości. Należy zachować daty w opisie zmiennych.
+
+W wersji C3 jest jedna lista dwudziestu kart. Dla A mamy 12 potwierdzeń, 6 potwierdzonych braków i 2 statusy nieznane. Dla B mamy 10 potwierdzeń, 7 potwierdzonych braków i 3 statusy nieznane. Nie wolno zastąpić nieznanego statusu wartościami negatywnymi i uznać tabeli 2 × 2 za kompletną. Można sformułować odrębne pytanie o część wspólną potwierdzeń, ale trzeba wyraźnie zaznaczyć, że nie jest to część wspólna prawdziwych, lecz nieustalonych stanów. Nie wymaga się od uczestnika szacowania tych stanów. Zachowuje się liczbę nieznanych wpisów przy każdej cesze i stwierdza zakres danych.
+
+Praca ucznia: przygotuj trzy opisy wiersza raportu C, każdy z odrębnymi polami „jednostka”, „okres”, „kompletność”, „rodzaj wniosku”. Uzasadnij, w którym wariancie zastosowanie pełnej tabeli 2 × 2 jest warunkowo możliwe. W rzeczywistej pracy ocena poprawności powiązania danych i odpowiednich zasad ich przetwarzania wymaga upoważnienia i odrębnej kompetencji. W ćwiczeniu nie łączymy realnych list, nie tworzymy identyfikatorów ludzi i nie prosimy uczestników o ich dane.
+
+#### D. Raportowanie bez dopowiadania cech osobom
+
+Na podstawie fikcyjnego B0 powstała infografika opisująca „osoby z obszaru X”. Zawiera poprawne odsetki obszaru, ale do wykresu dołączono ikony sugerujące, że znamy jednoczesne wystąpienie obu cech u konkretnych jednostek. Autor opisu proponuje również, aby przypisać niższą motywację osobom z Y bez dostępu do dalszych danych. Zadaniem kursanta jest poprawa komunikatu bez usuwania wartościowej informacji grupowej.
+
+Po pierwsze, odtwórz dwa rzeczywiście opublikowane odsetki każdego obszaru. Po drugie, przypisz im nazwę odpowiedniego poziomu analizy. Po trzecie, wskaż nieznane pole wspólne. Po czwarte, usuń z opisu twierdzenie o motywacji, którego nie mierzono. Nie trzeba przedstawiać wszystkich hipotetycznych tablic publicznie, ale w komentarzu edukacyjnym można podać dwa możliwe układy jako kontrprzykłady. Zawsze oznacz je jako hipotetyczne. Nie używaj takiego przykładu do przypisywania określonej cechy pojedynczej osobie.
+
+**Rozwiązanie modelowe:** „W X potwierdzono A w 15/20 i B w 12/20 kart, w Y odpowiednio 5/20 i 8/20. To opisy marginesów dwóch obszarów. Nie wiadomo, w jakim zakresie cechy współwystępują w tych samych kartach, ani z jakich przyczyn marginesy się różnią. Warianty tablic przedstawiono jedynie jako ćwiczenie logiczne, nie rzeczywiste dane”. Własny wykres powinien osobno pokazać A i B, z dołączonym opisem braku relacji na poziomie jednostki. Taka korekta nie zmniejsza czytelności, lecz precyzuje to, co zmierzono.
+
+Praca ucznia: przygotuj alternatywną wersję tytułu wykresu, która nie sugeruje zależności indywidualnej. Zapisz krótki podpis, zachowując obie liczby i mianowniki. Dodaj jedno pytanie ewaluacyjne, na które zagregowana tabela nie odpowiada, np. „Ile kart ma oba potwierdzone statusy?”. Nie proponuj zbierania danych rzeczywistych w kursie. Na podstawie przedstawionych danych nie można ocenić żadnej osoby ani wyprowadzić zaleceń klinicznych.
+
+### ✅ Ćwiczenia, klucz i rubryka
+
+1. Dla N=20, a=12, b=10 wyznacz granice x i zapisz przykład tablicy z x=6. Klucz: 2–10, odpowiednio 6,6,4,4; zakres nie jest prawdopodobieństwem.
+2. Dla X i Y z B0 wskaż zakresy części wspólnej, następnie podaj jeden kontrprzykład zwrotu „A zawsze częściej ma B”. Klucz: X 7–12, Y 0–5, przykładowe x=7 i x=0 z wartościami warunkowymi podanymi w ćwiczeniu.
+3. Dla C1–C3 określ wspólny mianownik i blokadę wnioskowania. Klucz: brak tożsamości list C1, warunkowa wspólna lista C2 z datami, niepełny status C3.
+4. Dla D sporządź dwa zdania raportu. Klucz: marginesy z mianownikami, wyraźne zaznaczenie poziomu oraz braku danych o współwystępowaniu i motywacji.
+
+Rubryka: 12 punktów, po trzy na stację. A — granice, tablica, ograniczenie. B — zakresy, kontrprzykład, poziom wniosku. C — tożsamość, okres, brak odczytu. D — marginesy, jawny poziom, brak domniemanej motywacji. Można podać pełne uzasadnienie słownie; nie oceniamy stylu rysunku. Zaliczenie nie jest kwalifikacją do prowadzenia analiz rzeczywistych danych zdrowotnych.
+
+### 📱 H5P i źródła
+
+[Mapa marginesów i części wspólnej](h5p/88_1_mapa_marginesow_i_czesci_wspolnej.h5p) — cztery punkty odkrywania, cztery ręcznie przeglądane fazy, własny pomocniczy GIF bez zapętlenia, trzy pytania i informacje zwrotne. Dane w planszach są hipotetyczne. Tekstowy odpowiednik aktywności jest dostępny w pakiecie oraz powyżej. Pakiet treści wymaga bibliotek z manifestu; walidacja statyczna nie oznacza testu renderowania Moodle.
+
+- [CDC, Analyzing Demographics Within Rural Populations](https://www.cdc.gov/rural-health/php/science-tips/analyzing-demographics-within-rural-populations.html), instytucjonalny materiał EN o agregacji i nierównościach.
+- [Using census data to investigate the causes of the ecological fallacy](https://pubmed.ncbi.nlm.nih.gov/12293872/), badanie metodologiczne, DOI 10.1068/a300817, EN. Pierwotne badanie wykorzystane wyłącznie jako kontekst metodologiczny, nie kopiujemy jego danych.
+- [Principles of Epidemiology 03. Disease Occurrence and Prototype of Study Designs](https://www.youtube.com/watch?v=lK8YU0_-sxE), Chin-Kuo Chang, NTU OCW, Tajwan, 2024 według indeksu, tytuł EN; język ścieżki niepotwierdzony. Sekcja o badaniach ekologicznych według spisu treści; licencja w opisie ograniczona do NTU OCW, wyłącznie link.
+- [What is an ecological fallacy?](https://www.youtube.com/watch?v=yavcwYS9qc0), Thomas Grund, University College Dublin, Irlandia, EN, 29.09.2020. Metodologiczne wprowadzenie z perspektywy socjologii.
+- [Biases in Data & Other Threats to Validity of Predictive Models](https://www.youtube.com/watch?v=d9zruHx24I4), Kristina Lerman, Max Planck Institute for Human Development, Niemcy/USA, EN, 14.04.2021. Seminar o błędach agregacji i wnioskowania.
+
+Metadane i publiczne adresy sprawdzono 26.12.2026. Nie odtworzono filmów; nie zweryfikowano napisów ani pozostałych licencji. Tylko linki do treści pomocniczych, żadnych kopii nagrań. Schematy oraz wszystkie tabele są autorskie.
+
 ## 7. Bibliografia
 
 1. World Health Organization. World report on social determinants of health equity. Geneva: WHO; 2025. [Raport](https://www.who.int/publications/i/item/9789240107588).
