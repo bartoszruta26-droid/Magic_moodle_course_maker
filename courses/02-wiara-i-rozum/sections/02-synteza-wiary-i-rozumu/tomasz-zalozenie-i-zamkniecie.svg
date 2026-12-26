@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="630" viewBox="0 0 960 630" role="img" aria-labelledby="title desc">
+<title id="title">Założenie tymczasowe i zamknięcie poddowodu</title>
+<desc id="desc">Przesłanki A implikuje B i B implikuje C. W obramowanym poddowodzie zakładamy A, wyprowadzamy B i C. Po zamknięciu zakresu wnioskiem jest A implikuje C, a nie samodzielne C. Przy A, B i C fałszywych obie przesłanki są prawdziwe.</desc>
+<rect width="960" height="630" fill="#f3f6fa"/>
+<rect width="960" height="84" fill="#183c62"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="36" y="36" font-size="26" fill="#fff" font-weight="bold">Założenie tymczasowe nie jest deklaracją</text>
+<text x="36" y="64" font-size="17" fill="#fff">Przesłanki → zakres lokalny → wniosek warunkowy</text>
+<rect x="36" y="110" width="888" height="70" rx="12" stroke="#71839a" stroke-width="2" fill="#fff"/>
+<text x="56" y="141" font-size="22" font-weight="bold">1–2. P: A → B oraz B → C</text>
+<text x="56" y="166" font-size="17">Przyjęte przesłanki pozostają jawne.</text>
+<rect x="85" y="200" width="790" height="205" rx="12" stroke="#183c62" stroke-width="4" stroke-dasharray="9 5" fill="#e1edef"/>
+<text x="110" y="233" font-size="20" font-weight="bold">Zakres poddowodu: tymczasowe założenie</text>
+<g font-size="22"><text x="112" y="273">3. Z: A — założenie</text><text x="112" y="318">4. W: B — z 1 i 3</text><text x="112" y="363">5. W: C — z 2 i 4</text></g>
+<path d="M845 278 L845 370" stroke="#183c62" stroke-width="3"/><path d="M837 359 L845 370 L853 359" stroke="#183c62" stroke-width="3" fill="none"/>
+<text x="610" y="387" font-size="16">ZAMKNIJ ZAKRES</text>
+<rect x="36" y="426" width="888" height="88" rx="12" fill="#fff" stroke="#71839a" stroke-width="2"/>
+<text x="56" y="459" font-size="24" font-weight="bold">6. I: A → C</text>
+<text x="56" y="487" font-size="18">Wniosek po zamknięciu 3–5; nie dowód samego A ani samego C.</text>
+<rect x="36" y="536" width="888" height="68" rx="12" fill="#183c62"/>
+<text x="56" y="565" fill="#fff" font-weight="bold" font-size="21">Kontrmodel dla C: A = B = C = 0</text>
+<text x="56" y="589" fill="#fff" font-size="17">Obie przesłanki są prawdziwe, C pozostaje fałszywe.</text>
+</g></svg>
