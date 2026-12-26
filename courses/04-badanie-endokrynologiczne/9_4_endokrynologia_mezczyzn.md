@@ -139,15 +139,43 @@ W [informacji EAU dla pacjentów](https://patients.uroweb.org/condition/male-hyp
 
 [Interaktywna infografika H5P do pilotażu](h5p/09_04_cztery_pola_oznaczenia_testosteronu.h5p) zawiera cztery klikalne pola, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela §8. Pakiet content-only wymaga bibliotek z manifestu. Import, widoczne odtwarzanie i test dostępności Moodle oraz niezależna recenzja kliniczna pozostają otwarte.
 
+## 10. Pracownia szósta — kontrola metody: co właściwie zostało oznaczone?
+
+Prowadzący przygotowuje sześć fikcyjnych raportów opisanych w tabeli. Nie ma w nich danych identyfikujących osoby ani prawdziwych wyników. Oceniana jest umiejętność rozpoznania właściwości oznaczenia, a nie przypisanie choroby. W materiałach do pracowni stosujemy odrębne oznaczenia dla całkowitego testosteronu, wolnego testosteronu i białka SHBG. Nie porównujemy ich tylko dlatego, że wszystkie dotyczą osi hormonalnej.
+
+[Wytyczna EAU, Male Hypogonadism](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism) [3] w części dotyczącej oceny laboratoryjnej opisuje różnice pomiędzy LC-MS/MS, metodami immunochemicznymi dla stężenia całkowitego, dializą równowagową dla frakcji wolnej i odpowiednimi obliczeniami z uwzględnieniem białek wiążących. Nie wszystkie metody oznaczenia wolnej frakcji dają wyniki o tej samej wiarygodności. Wstępną podstawą oceny jest więc określenie konkretnego analitu, metody, źródła zakresu odniesienia i warunków pobrania. Jeśli informacja o obliczonej frakcji nie zawiera danych, z których ją uzyskano, student odnotowuje lukę zamiast dobierać wzór na własną rękę.
+
+| Karta | Zawartość modelowa | Zadanie i rozwiązanie |
+|---|---|---|
+| EM7 | Raport A dotyczy stężenia całkowitego oznaczonego LC-MS/MS, raport B obliczonego stężenia wolnego. | Wskaż różne wielkości; nie sumować ani nie wyliczać średniej. |
+| EM8 | Wolny testosteron opisano jako wynik obliczenia bez identyfikacji wzoru i danych o albuminie. | Przekazać pytanie o podstawę obliczenia, nie rekonstruować jej arbitralnie. |
+| EM9 | Laboratorium podało wynik oznaczenia SHBG, ale nie testosteronu. | Nie zastępować wartości testosteronu stężeniem białka wiążącego. |
+| EM10 | Wydruk z nowego laboratorium ma inny identyfikator testu i zakres odniesienia. | Zachować metrykę każdego wyniku; z samej różnicy nie rozstrzygać zmiany biologicznej. |
+| EM11 | Dwa raporty mówią o tej samej próbce; jeden podaje całkowitą, drugi wolną frakcję. | Nie traktować ich jako niezależnych powtórzeń całkowitego stężenia. |
+| EM12 | Zgłoszenie dotyczy płodności, lecz formularz zawiera wyłącznie badanie testosteronu. | Zasygnalizować odrębność celu oceny reprodukcyjnej i brak pełnego kontekstu. |
+
+W parach uczestnicy modyfikują błędną notatkę „wynik wolny potwierdza drugi wynik całkowity, a więc rozpoznanie jest pewne”. Właściwa notatka brzmi: „Raporty dotyczą różnych wielkości; nie potwierdzają niezależnego powtórzenia tego samego oznaczenia. Interpretacja wymaga kontekstu klinicznego i oceny metody”. Nikt nie musi ujawniać prywatnych informacji na temat własnego zdrowia czy preferencji. Wypowiedź w pierwszej osobie jest czytana wyłącznie z karty fikcyjnej, a uczestnik może wybrać rolę obserwatora.
+
+## 11. Pracownia siódma — certyfikacja analityczna bez nadinterpretacji
+
+Stanowisko [Endocrine Society z lipca 2026](https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy) [2] wskazuje na znaczenie standaryzowanego oznaczenia testosteronu. [CDC HoSt — lista certyfikowanych analiz](https://www.cdc.gov/clinical-standardization-programs/php/hormones/list-of-hormone-certified-assays.html) [8] (EN; dostęp 26.12.2026) umożliwia zweryfikowanie cech konkretnej metody. Nie jest listą osób z rozpoznanym niedoborem androgenów. [FAQ CDC HoSt](https://www.cdc.gov/clinical-standardization-programs/php/hormones/host-faqs.html) [9] pozwala prześledzić, do czego odnoszą się oceny wyników metod analitycznych. Certyfikatu konkretnej metody nie należy bez sprawdzenia rozszerzać na wszystkie badania wykonywane przez instytucję. Nie gwarantuje on również poprawności każdego pojedynczego pomiaru ani właściwego rozpoznania klinicznego.
+
+Na modelowej karcie porównawczej obie metody mają cel analityczny 10 jednostek umownych. Wynik metody A to 10,2, B to 9,6. Różnice względem celu wynoszą odpowiednio +2% i −4%. Różnica pomiędzy wynikami wynosi 0,6 jednostki, czyli 6% modelowego celu. To fikcyjny przykład rachunkowy, nie pomiar testosteronu, nie dopuszczalne granice błędu CDC i nie ocena rzeczywistych analizatorów. Z dwóch liczb nie ocenia się rozkładu błędów, precyzji metody w pełnym zakresie ani zgodności z wymaganiami certyfikacji.
+
+Uczestnik otrzymuje wzór notatki: data i rodzaj oznaczenia; metoda/identyfikator; zakres odniesienia; okoliczności i cel; źródło sprawdzenia; nierozstrzygnięte pytanie do laboratorium lub lekarza. Dwa dodatkowe punkty otrzymuje za odróżnienie niepotwierdzonego statusu certyfikatu od wykazanego braku certyfikatu. Nie wykorzystuje szkoleniowego rachunku do przeliczania, korygowania lub zmieniania autentycznych wyników pacjentów.
+
 ## Bibliografia
 
 1. Endocrine Society. Testosterone Therapy for Hypogonadism Guideline Resources. 2018. [Wytyczne](https://www.endocrine.org/clinical-practice-guidelines/testosterone-therapy).
 2. Endocrine Society. Statement on Testosterone Replacement Therapy. 16 lipca 2026. [Stanowisko](https://www.endocrine.org/news-and-advocacy/news-room/2026/statement-on-testosterone-replacement-therapy).
-3. EAU. Guidelines on Sexual and Reproductive Health: Male Hypogonadism. [Uroweb](https://uroweb.org/guidelines/sexual-and-reproductivehealth/chapter/male-hypogonadism).
+3. EAU. Guidelines on Sexual and Reproductive Health: Male Hypogonadism. [Uroweb](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-hypogonadism).
 4. Endocrine Society. Endocrine Facts and Figures: Hypothalamic-pituitary disorders, pituitary apoplexy. [Dokument](https://www.endocrine.org/-/media/endocrine/files/facts-and-figures/endocrine_facts_figures_hypothalamicpituitary.pdf).
 5. EAU. Guidelines on Sexual and Reproductive Health: Male Infertility. [Uroweb](https://uroweb.org/guidelines/sexual-and-reproductive-health/chapter/male-infertility).
 6. ASRM. Diagnostic evaluation of sexual dysfunction in the male partner in the setting of infertility: a committee opinion. 2023. [ASRM](https://www.asrm.org/practice-guidance/practice-committee-documents/diagnostic-evaluation-of-sexual-dysfunction-in-the-male-partner-in-the-setting-of-infertility-a-committee-opinion-2018/).
 
 7. EAU Patient Information. [Male hypogonadism](https://patients.uroweb.org/condition/male-hypogonadism), EN; dostęp 26.12.2026. Odsyłacz bez reprodukcji.
+
+8. CDC. [Hormones Certified Assays and Participants](https://www.cdc.gov/clinical-standardization-programs/php/hormones/list-of-hormone-certified-assays.html), EN.
+9. CDC. [HoSt FAQs](https://www.cdc.gov/clinical-standardization-programs/php/hormones/host-faqs.html), EN.
 
 Sprawdzenie nowych źródeł: 26.12.2026, ponowny odczyt [2] i [3]. Pierwotna kontrola: 23.12.2026. Przykłady, karta oceny i diagram autorskie; niezależna recenzja kliniczna, walidacja diagramu i próba importu Moodle oczekują na wykonanie.
