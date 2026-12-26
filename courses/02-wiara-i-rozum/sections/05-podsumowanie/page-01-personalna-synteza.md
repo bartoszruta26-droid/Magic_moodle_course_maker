@@ -193,6 +193,23 @@ Dodatkowe ćwiczenie polega na porównaniu [NASA – Universe Glossary, hasło b
 Na końcu zapisz poprawioną tezę, stosowny kontrargument i źródło weryfikacji. Nie musisz rozstrzygnąć każdej wątpliwości; ważne jest jasne odróżnienie wiedzy, interpretacji i otwartego problemu. Ukończenie ćwiczenia H5P nie zastępuje wymagań projektu końcowego.
 
 
+## 13. Pracownia I: od danych o korzyści do argumentu etycznego
+
+W [Powszechnej Deklaracji UNESCO w sprawie bioetyki i praw człowieka, art. 3–5](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights?hub=66535) [7] przedstawiono zasady poszanowania godności, korzyści i unikania szkód oraz autonomii. W [KKK 1750–1753](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html) [8] wyróżniono przedmiot czynu, intencję i okoliczności. Porównanie nie oznacza, że oba dokumenty są tożsame co do podstawy, zakresu i statusu prawnego. Zajęcia dotyczyć będą rozróżnienia faktów empirycznych i przesłanek normatywnych w eseju, nie kwalifikacji do rzeczywistych badań lub świadczeń zdrowotnych.
+
+W fikcyjnym modelu zespół proponuje test edukacyjny na anonimowych, sztucznie skonstruowanych danych. Gdy w jednej wersji scenariusza 16 spośród 20 osób uzyskało określony wynik, nie wynika z tego, że wolno naruszyć prywatność pozostałych. Odsetek 80% opisuje wyłącznie modelowy rezultat. Nie jest samodzielną przesłanką moralną ani dowodem, że wybrany środek jest dopuszczalny. Uczestnik powinien ujawnić normę, której używa w przejściu od obserwacji do oceny.
+
+| Karta | Modelowy argument | Korekta |
+|---|---|---|
+| ET1 | Większość uzyskała korzyść, zatem zgoda innych jest niepotrzebna. | Odróżnij dane grupowe od ochrony jednostki. |
+| ET2 | Celem jest pomoc, więc każda metoda uzasadniona. | Oddziel intencję od oceny środka. |
+| ET3 | Wyniku nie odnotowano u części osób, więc nie było szkody. | Brak zapisu nie jest dowodem braku szkody. |
+| ET4 | Deklaracja UNESCO stanowi identyczne nauczanie jak Katechizm. | Rozróżnij rodzaje źródeł i racje normatywne. |
+| ET5 | Wszystkie twierdzenia etyczne są wynikami eksperymentu. | Wskaż normę konieczną w rozumowaniu. |
+| ET6 | Autor eseju zmienił argument po sprawdzeniu przesłanki. | Oceniaj rzetelność uzasadnienia, nie światopogląd. |
+
+W pierwszej rundzie zapisz fakt, przesłankę moralną i decyzję jako trzy odrębne zdania. W drugiej przedstaw najmocniejszy argument rozmówcy, który nie przyjmuje twojej przesłanki; zaproponuj odpowiedź bez osobistego osądu. W trzeciej sprawdź, czy wniosek nie przekracza zakresu danych. Nie zbieramy informacji zdrowotnych, nie kontaktujemy się z uczestnikami badań i nie publikujemy rzeczywistych rezultatów. Ćwiczenie jest dodatkowe i nie zmienia konfiguracji ocen ani sześciopytaniowego H5P.
+
 ## Bibliografia
 
 1. Kościół katolicki. Katechizm Kościoła Katolickiego, 158–159. https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_three/article_1/iii_the_characteristics_of_faith.html
@@ -203,5 +220,8 @@ Na końcu zapisz poprawioną tezę, stosowny kontrargument i źródło weryfikac
 5. Wikimedia Commons. [Drzeworyt Flammariona](https://commons.wikimedia.org/wiki/File:Flammarion.jpg), pierwsza publikacja 1888; domena publiczna.
 
 6. NASA. [Universe Glossary A–G, Big Bang](https://science.nasa.gov/universe/glossary-3/a-g/), EN, dostęp 26.12.2026.
+
+7. UNESCO. [Universal Declaration on Bioethics and Human Rights](https://www.unesco.org/en/legal-affairs/universal-declaration-bioethics-and-human-rights?hub=66535), art. 3–5, EN.
+8. KKK. [The Sources of Morality](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.html), 1750–1753, EN.
 
 Dostęp do źródeł: 24–26.12.2026. Materiał wymaga niezależnej recenzji filozoficznej i teologicznej oraz próby importu Moodle. Nie dodano niesprawdzonych nagrań ani deklaracji wykonania egzaminu.
