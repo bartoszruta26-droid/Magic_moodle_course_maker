@@ -114,6 +114,51 @@ W [NICE NG39, 1.3.3](https://www.nice.org.uk/guidance/ng39) [4] wskazano ogranic
 
 [Pakiet do pilotażu](h5p/08_03_obraz_stan_trend_plan.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela w sekcji 8.3.9. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Nie jest narzędziem kwalifikacji klinicznej, instrukcją interwencji ani algorytmem leczenia.
 
+## 8.3.11. Pracownia E — kontrola po wypisie: data zdarzenia nie jest datą ustąpienia odmy
+
+W [BTS 2023, rozdział Discharge advice, flying and activity](https://thorax.bmj.com/content/78/Suppl_3/s1.long) [2] podkreślono potrzebę kontroli specjalistycznej i jasnego przekazania informacji po leczeniu oraz w przypadkach postępowania zachowawczego. W szczególności kontrole i zalecenia dotyczące podróży zależą od udokumentowanego stanu, nie jedynie od czasu, który upłynął od pierwszego zgłoszenia. [Wytyczna ERS/EACTS/ESTS 2024, tabela 2](https://publications.ersnet.org/ers-lookup/tab-link/TB2/674705) [5] omawia również ograniczenia dowodów dotyczących przewidywania przebiegu choroby i kwestie podróży. Student analizuje wyłącznie dokumenty modelowe. Nie ustala terminu wypisu, nie kwalifikuje do podróży, nie podejmuje decyzji o leczeniu i nie kontaktuje się z realnymi pacjentami.
+
+Na fikcyjnej karcie zapisano cztery różne zdarzenia: pierwsze stwierdzenie nieprawidłowości w raporcie obrazowym, interwencję specjalistyczną, wypis oraz kontrolne badanie obrazowe. Uczestnik odróżnia ich daty i rozpoznaje, że żadna nie zastępuje pozostałych. Jeśli zapis „poprawa” nie określa, czego dotyczy, nie można traktować go jako potwierdzenia pełnego ustąpienia odmy. Jeżeli dokument zawiera tylko termin zaplanowanego badania kontrolnego, oznacza to plan, nie wykonane badanie. W przypadku ponownej duszności należy wskazać konieczność właściwej pilnej oceny, niezależnie od daty umówionej kontroli.
+
+| Pole | Modelowy wpis | Co można z niego ustalić |
+|---|---|---|
+| Pierwszy obraz | Dzień 1, raport opisuje odmę | Moment sporządzenia wyniku według karty. |
+| Interwencja | Dzień 2, wykonana przez właściwy zespół | Zdarzenie odnotowane, bez wnioskowania o ostatecznym wyniku. |
+| Wypis | Dzień 3, z planem kontroli | Fakt przekazania dokumentu, nie zanik odmy. |
+| Plan obrazowania | Dzień 10 | Termin w modelu nie jest potwierdzeniem wykonania. |
+| Wynik kontrolny | Nieustalony | Brak podstaw do stwierdzenia pełnego ustąpienia. |
+
+W drugiej rundzie prowadzący wprowadza fikcyjną poprawkę: raport wykonano dzień wcześniej niż wpisano do systemu. Student uzupełnia osobne pola, datę badania oraz datę wpisu. Nie aktualizuje decyzji dotyczącej podróży na podstawie samego nowego zapisu. W wytycznych BTS oraz ERS/EACTS/ESTS odniesieniem do okresu oczekiwania na podróż lotniczą po odmie samoistnej jest kontrolne potwierdzenie radiologiczne pełnego ustąpienia odmy; przewidują one co najmniej siedem dni po takim potwierdzeniu. Nie oznacza to automatycznej zgody na lot po siedmiu dniach od wypisu, od interwencji czy zmniejszenia dolegliwości. Nie jest to indywidualna porada dotycząca podróży. Warunki, inne choroby, rodzaj odmy i decyzja właściwego zespołu pozostają istotne. [BTS Clinical Statement on air travel 2022](https://thorax.bmj.com/content/77/4/329) [6] podaje dodatkowy kontekst dla klinicystów.
+
+### 8.3.11.1. Dokumentacja trzech źródeł informacji
+
+W modelu A zapisano, że leczenie zakończono, ale nie odnotowano kontroli. W modelu B potwierdzono późniejsze badanie, ale tekst raportu nie jest dostępny. W modelu C znajduje się podpisana informacja z właściwego zespołu. Zadanie polega na określeniu stanu dokumentacji, nie na wyborze sposobu leczenia.  
+
+| Karta | Modelowo widoczne dane | Poprawny krok dokumentacyjny |
+|---|---|---|
+| OC1 | Wypis z dnia 3 oraz umówione badanie z dnia 10 | Oddziel zdarzenie wykonane od planowanego. |
+| OC2 | Raport wykonano, jego treść nie jest dostępna | Nie wpisuj, że odma ustąpiła; zgłoś brak informacji. |
+| OC3 | Dwa dokumenty podają różne daty badania | Zachowaj rozbieżność i źródła, przekaż do właściwego wyjaśnienia. |
+| OC4 | W karcie po wypisie zapisano ponowną ciężką duszność | W sytuacji rzeczywistej priorytet natychmiastowej odpowiedniej pomocy. |
+| OC5 | Podano, że ból ustąpił, bez informacji o obrazie | Nie upoważnia do stwierdzenia pełnej radiologicznej rezolucji. |
+| OC6 | Zaplanowano podróż, ale brak decyzji właściwego zespołu | Nie wystawiaj zgody; skieruj pytanie do klinicysty. |
+
+## 8.3.12. Pracownia F — czy informację rzeczywiście zrozumiano?
+
+[Zalecenia BTS 2023](https://thorax.bmj.com/content/thoraxjnl/78/Suppl_3/s1.full.pdf#page=10) [2] obejmują informacje dotyczące powrotu do pilnej pomocy w razie ponownej duszności, kontroli, nawrotu oraz aktywności. W ćwiczeniu nie tworzymy rzeczywistej karty wypisu, lecz analizujemy jej fikcyjny wzór. Odnotowanie wydruku nie potwierdza jeszcze zrozumienia zaleceń. Przygotuj cztery miejsca w modelu: informacje przekazane, sposób ich dostępnego przedstawienia, pytania dotyczące rozumienia oraz wskazany przez właściwy zespół kontakt. Nie proś uczestnika o osobistą historię choroby; nie umawiaj realnych świadczeń.
+
+W modelu dziesięciu papierowych kart osiem zawiera informację o kontroli, sześć z tych ośmiu również o sposobie uzyskania ponownej pomocy. Udział kart z informacją o kontroli wynosi 80%, udział kart zawierających oba pola 60%, a wśród kart z kontrolą udział obu pól 75%. Nie są to odsetki osób bezpiecznych ani prawdopodobieństwo nawrotu. Brak zapisu może oznaczać, że informacja jest niedostępna w dokumencie, nie że nigdy jej nie przekazano. Nie wolno zatem automatycznie przypisywać winy. 
+
+Podsumowanie: rozróżnij treść, pochodzenie, czas i status informacji. Gdy w nowej karcie pojawia się informacja o ciężkim pogorszeniu, pracownia kończy się rozpoznaniem pierwszeństwa właściwej pilnej pomocy. Kontrola jakości dokumentacji nie może opóźniać pomocy. Żaden wynik z pracowni nie służy kwalifikowaniu do wypisu, wyznaczaniu terminu podróży ani decyzjom o interwencji.
+
+### 8.3.12.1. Różne cele rozmowy o ryzyku nawrotu
+
+Na karcie edukacyjnej rozdzielamy pytania o samą odmę, o ewentualną chorobę płuc, o postępowanie w razie nowych objawów oraz o dalszą kontrolę. W wytycznej ERS/EACTS/ESTS [1,5] zwrócono uwagę na to, że niektóre zmienne nie pozwalają na wiarygodne przewidywanie początkowego przebiegu choroby. Wypowiedź o znanym czynniku ryzyka w grupie nie oznacza pewnego przewidywania, co stanie się z konkretną osobą. W fikcyjnym modelu porównaj dwa zdania: „ryzyko może występować także po leczeniu” i „kolejny epizod na pewno nastąpi”. Pierwsze uznaje niepewność, drugie bezpodstawnie twierdzi, że przyszłe zdarzenie jest pewne. Rzetelna edukacja nie polega na straszeniu ani na bezwarunkowym uspokajaniu.
+
+Rozmówca może mieć pytania o aktywność, palenie lub pracę. W zadaniu uczestnik zaznacza te potrzeby na karcie do późniejszego omówienia ze specjalistą, zachowując indywidualne zalecenia wpisane przez właściwy zespół. Nie przedstawia ogólnej informacji o ryzyku nawrotu jako uzasadnienia samodzielnych zmian leczenia lub ograniczeń. Nie podaje fikcyjnych danych jako statystyk dla pacjentów.
+
+Przy ocenie materiału recenzent kontroluje, czy opis zawiera informację o potrzebie niezwłocznej pomocy w razie nowych ciężkich objawów. Powrót do oddziału albo ponowna konsultacja nie musi oznaczać niepowodzenia osoby korzystającej z opieki. Wymaga rzetelnej oceny sytuacji, której nie rozstrzyga ćwiczenie. Własne wnioski edukacyjne odróżniamy od treści aktualnego zalecenia specjalisty. Wybrane pytania można zapisać z wyprzedzeniem, lecz pojawienie się zagrożenia nie powinno być powodem oczekiwania na termin planowej wizyty.
+
 ## Bibliografia
 
 1. ERS/EACTS/ESTS. Joint clinical practice guidelines on adults with spontaneous pneumothorax. Eur Respir J. 2024;63:2300797. doi:10.1183/13993003.00797-2023. https://publications.ersnet.org/lookup/pmid/38806203
@@ -121,4 +166,7 @@ W [NICE NG39, 1.3.3](https://www.nice.org.uk/guidance/ng39) [4] wskazano ogranic
 3. Resuscitation Council UK. First aid guidelines. 2025, Open chest wounds. https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/first-aid-guidelines
 4. National Institute for Health and Care Excellence. Major trauma: assessment and initial management. NG39. 2016. https://www.nice.org.uk/guidance/ng39
 
-Ponowny dostęp do źródeł [1–2,4] 26.12.2026; [3] 23.12.2026. Wymagana niezależna recenzja pulmonologa i specjalisty medycyny ratunkowej oraz próbny import Moodle; nie wykonano symulacji klinicznej, procedur ani walidacji sprzętowej.
+5. ERS/EACTS/ESTS. [Joint guideline on spontaneous pneumothorax, Table 2](https://publications.ersnet.org/ers-lookup/tab-link/TB2/674705), 2024, EN.
+6. Coker RK, et al. BTS Clinical Statement on air travel for passengers with respiratory disease. Thorax. 2022;77:329–350. https://thorax.bmj.com/content/77/4/329
+
+Ponowny dostęp do źródeł [1–2,4–6] 26.12.2026; [3] 23.12.2026. Wymagana niezależna recenzja pulmonologa i specjalisty medycyny ratunkowej oraz próbny import Moodle; nie wykonano symulacji klinicznej, procedur ani walidacji sprzętowej.
