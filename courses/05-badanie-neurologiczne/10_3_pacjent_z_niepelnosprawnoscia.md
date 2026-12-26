@@ -1193,6 +1193,23 @@ Najważniejsze zasady badania neurologicznego osoby z niepełnosprawnością:
 
 ---
 
+## 24.1. Laboratorium dostępności — zapis nie jest wykonaniem dostosowania
+
+[NHS England: Accessible Information Standard, DAPB1605](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/) [26] (EN; odczyt 26.12.2026) opisuje cykl rozpoznania, zapisu, oznaczenia, właściwego przekazania, spełnienia i przeglądu potrzeb komunikacyjnych. To standard angielskiego systemu opieki, a nie polska norma prawna. [Konwencja ONZ, art. 21](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html) [27] odnosi się do dostępu do informacji i różnych sposobów komunikacji. Poniżej ćwiczymy wyłącznie dokumentowanie fikcyjnych potrzeb i ich realizacji, bez oceny klinicznej czy zdolności decyzyjnej.
+
+| Karta | Dane modelowe | Właściwa notatka |
+|---|---|---|
+| DN1 | Osoba deklaruje preferencję dużego druku; wysłano zwykły tekst. | Potrzeba zgłoszona, format nieuzgodniony lub niezrealizowany. |
+| DN2 | Wpis „korzysta z AAC” nie określa preferowanego sposobu kontaktu. | Poprosić o dostępne uzgodnienie bez wnioskowania o możliwościach poznawczych. |
+| DN3 | System pokazał alert; nie ma potwierdzenia dostosowania. | Alert nie dowodzi wykonania. |
+| DN4 | Preferencja została zmieniona w nowej rozmowie. | Aktualizować datę i preferencję, nie zastępować wcześniejszej wersji niejawnie. |
+| DN5 | Osoba towarzysząca odpowiada bez uzgodnienia z osobą badaną. | Umożliwić wypowiedź osobie i respektować jej wybór wsparcia. |
+| DN6 | Brak uzgodnionego sposobu komunikacji podczas nagłego pogorszenia. | Pilna właściwa pomoc i możliwie dostępna komunikacja, bez oczekiwania na formularz. |
+
+W modelu dziesięciu zapisów osiem zawiera wybraną formę kontaktu, lecz tylko pięć z tych ośmiu potwierdza jej wykonanie. Odpowiednio 8/10 = 80%, 5/10 = 50% i 5/8 = 62,5%. Są to wskaźniki dokumentacji, nie skuteczności opieki ani test funkcji poznawczych. W parach zaproponuj kartę z informacją, datą, statusem dostosowania i terminem przeglądu. Nie wpisuj prywatnych danych ani indywidualnych rozpoznań.
+
+[H5P — dostępna komunikacja](h5p/10_03_dostepna_komunikacja.h5p): cztery hotspoty, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabela i opis powyżej. Test odtwarzania i dostępności w Moodle oraz niezależna recenzja kliniczna pozostają otwarte.
+
 ## 25. Bibliografia i źródła
 
 ### 25.1. Klasyfikacje i dokumenty międzynarodowe
@@ -1279,6 +1296,9 @@ Najważniejsze zasady badania neurologicznego osoby z niepełnosprawnością:
 
 25. AACPDM. **Care Pathways** – materiały dotyczące wczesnego rozpoznawania i postępowania w mózgowym porażeniu dziecięcym oraz innych zagadnieniach rehabilitacyjnych.  
     https://www.aacpdm.org/publications/care-pathways
+
+26. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), DAPB1605, EN; dostęp 26.12.2026.
+27. ONZ. [CRPD art. 21](https://www.un.org/development/desa/disabilities/convention-on-the-rights-of-persons-with-disabilities/article-21-freedom-of-expression-and-opinion-and-access-to-information.html), EN; dostęp 26.12.2026.
 
 ### 25.6. Uwagi do korzystania ze źródeł
 
