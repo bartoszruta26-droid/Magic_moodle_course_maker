@@ -80,6 +80,37 @@ W drugim kroku uczestnik porównuje ułożoną parafrazę z obu wersjami. Zaznac
 
 Końcowa karta pracy zawiera wskazany paragraf, krótką parafrazę warunku, zakres wniosku i granicę odpowiedzialności. Nie wymaga podawania konkretnego przypadku ze swojego życia. Prowadzący rozpoznaje, czy uczestnik odróżnia nauczanie o łasce od wypowiedzi o zdrowiu. Osoba ma prawo odmówić rozmowy o swoim życiu religijnym bez utraty możliwości zaliczenia ćwiczenia. Materiał pozostaje projektem do recenzji kompetentnych osób, bez wyprowadzania indywidualnych rozstrzygnięć.
 
+## 8. Pracownia E — dwa porządki prawa i jedno pytanie katechetyczne
+
+Przy lekturze [KPK, kan. 1004–1007](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html) [5] oraz [CCEO, kan. 737–740](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html) [9] uczeń nie konstruuje jednego uproszczonego przepisu z dwóch kodeksów. Pierwszy kodeks dotyczy Kościoła łacińskiego, drugi katolickich Kościołów wschodnich. CCEO kan. 737 §1 zawiera opis łaski, nadziei, przebaczenia i wsparcia w chorobie w kontekście namaszczenia osób ciężko chorych i skruszonych. Kan. 738–740 odnoszą się do odpowiednich okoliczności i szafarzy. Należy odczytywać je w ramach właściwego porządku, nie nadawać katechecie kompetencji indywidualnej oceny sytuacji. Różnice języka i budowy norm nie dowodzą same przez się sprzeczności doktrynalnej.
+
+Karta porównawcza nie jest listą kryteriów, które student stosuje wobec ludzi. Zawiera numery dokumentów, grupę adresatów i temat przepisu. Prowadzący prosi o sformułowanie pytania, na które tekst pozwala odpowiedzieć ogólnie, oraz pytania, którego tekst nie rozstrzyga dla konkretnej osoby.
+
+| Źródło | Zakres lektury | Czego nie rozstrzyga uczeń |
+|---|---|---|
+| KPK 1004 | Uwarunkowania przyjmowania namaszczenia w prawie łacińskim | Kwalifikacji konkretnej osoby. |
+| KPK 1006 | Znaczenie wcześniej wyrażonej, choćby domyślnej prośby | Faktycznych intencji osoby bez należytej podstawy. |
+| CCEO 737 | Namaszczenie i jego duchowy sens w prawie wschodnim | Indywidualnych skutków łaski. |
+| CCEO 739 | Właściwy szafarz i odpowiedzialność | Uprawnień wynikających z własnego przypuszczenia. |
+| CCEO 740 | Okoliczności utraty zmysłów lub używania rozumu | Przeniesienia normy wprost na każdy inny porządek. |
+
+W [nocie Kongregacji Nauki Wiary z 2005 r.](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20050211_unzione-infermi_en.html) [10] zestawiono regulacje dotyczące szafarza sakramentu w obu kodeksach. Źródło to pomaga odróżnić formację katechetyczną od uprawnień sakramentalnych. Nie udzielamy ani nie odgrywamy sakramentu. W realnej sytuacji osoba pytająca może prosić o duszpasterza swej wspólnoty; pomagamy w uzgodnionym kontakcie bez przymusu, nie rozstrzygając przynależności i spraw sumienia z własnej inicjatywy.
+
+## 9. Pracownia F — język, który wspiera bez rozstrzygania sumienia
+
+Uczestnik otrzymuje sześć fikcyjnych notatek do poprawienia. Zadaniem jest zachowanie znaczenia nauczania przy unikaniu języka kategorycznie orzekającego o osobie.
+
+| Karta | Wadliwa notatka | Modelowy kierunek poprawy |
+|---|---|---|
+| OG13 | Użyto kanonu CCEO jako przepisu KPK. | Oznaczyć właściwy kodeks i zakres adresatów. |
+| OG14 | Wszystkie skutki namaszczenia utożsamiono z odpuszczeniem. | Odróżnić poszczególne elementy nauczania, korzystając z KKK 1532. |
+| OG15 | Nieznaną prośbę osoby opisano jako jej zgodę. | Nie zastępować znanego lub nieznanego faktu przypuszczeniem; właściwej oceny nie dokonuje katecheta. |
+| OG16 | Bliska osoba mówi o swojej potrzebie wsparcia, a notatka przypisuje ją choremu. | Oddzielić głosy rozmówców i nie zakładać woli chorego. |
+| OG17 | Wspólnota oczekuje informacji o stanie sumienia. | Nie gromadzić ani przekazywać indywidualnych ocen duchowych. |
+| OG18 | Z uwagi na trudności w komunikacji pominięto możliwość tekstowego kontaktu. | Zaproponować dostępny sposób rozmowy bez nacisku; nie zastępować duszpasterza. |
+
+W parach każdy przygotowuje neutralną, trzyzdaniową odpowiedź: pierwsze zdanie odnosi się do pytania o treść nauki, drugie wskazuje źródło, trzecie wyjaśnia odpowiedzialną rolę. Weryfikator bada, czy odpowiedź zawiera nieuprawnione twierdzenie o tym, czego ktoś chce, jaki jest jego stan sumienia lub czy otrzymał przebaczenie. Takie twierdzenia należy zastąpić opisem zakresu źródła i właściwej konsultacji. W przypadku rzeczywistego zagrożenia zdrowia lub życia pomoc medyczna ma pierwszeństwo. Wypowiedź nie powinna też gwarantować określonego skutku zdrowotnego.
+
 ## Źródła
 
 1. KKK. [The Sacraments of Healing](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two.html), 1421, EN.
@@ -91,5 +122,8 @@ Końcowa karta pracy zawiera wskazany paragraf, krótką parafrazę warunku, zak
 6. KKK. [Catecismo de la Iglesia Católica, artículo 5](https://www.vatican.va/archive/catechism_sp/p2s2c2a5_sp.html), 1532, ES.
 7. KKK. [The Celebration of the Sacrament of Penance](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_4/xi_the_celebration_of_the_sacrament_of_penance.index.html), 1484, EN.
 8. Jan Paweł II. [Misericordia Dei](https://www.vatican.va/content/john-paul-ii/en/motu_proprio/documents/hf_jp-ii_motu-proprio_20020502_misericordia-dei.html), 2002, nr 1, EN.
+
+9. CCEO. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-2.html), kan. 737–740, LA, 1990.
+10. Kongregacja Nauki Wiary. [Note on the Minister of the Sacrament of the Anointing of the Sick](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20050211_unzione-infermi_en.html), EN, 2005.
 
 Dostęp 26.12.2026. Odsyłacze bez reprodukcji materiału; ćwiczenia i grafika autorskie.
