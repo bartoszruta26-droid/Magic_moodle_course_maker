@@ -1538,3 +1538,31 @@ Właściwie zaprojektowana telemedycyna zwiększa dostęp do pomocy bez obniżan
 ## 29. Uwagi końcowe dotyczące aktualizacji
 
 Telemedycyna, urządzenia ubieralne, oprogramowanie medyczne i prawo ochrony danych rozwijają się szybko. Przed wdrożeniem konkretnego urządzenia lub platformy należy sprawdzić aktualną instrukcję producenta, status regulacyjny, zakres walidacji, aktualne wytyczne kliniczne i wewnętrzne procedury podmiotu. Wskazane akty prawne należy czytać łącznie z późniejszymi zmianami. Materiał ma charakter dydaktyczny i nie zastępuje indywidualnej oceny klinicznej, lokalnych procedur ani porady prawnej.
+
+
+## 30. Warsztat: dostępność zdalnego kontaktu a wiarygodność informacji
+
+[WHO i ITU – globalny standard dostępności telezdrowia z 2022 r.][33] opisują bariery dotyczące m.in. kompatybilności z technologiami wspomagającymi, napisów, komunikacji tekstowej i interpretacji języka migowego. [Pakiet wdrożeniowy WHO/ITU z 2024 r.][34] rozwija praktyczne aspekty zapewniania dostępności. Nie należy traktować trudności użycia danego kanału jako objawu zaburzenia poznawczego lub braku współpracy. Jeśli osoba ma problem ze zrozumieniem lub przekazaniem informacji, potrzeba odpowiedniego wsparcia i oceny przydatności formy zdalnej. Celem jest równoważny dostęp, nie wyłącznie uruchomienie kamery. Standard międzynarodowy nie potwierdza zgodności konkretnej platformy ani nie zastępuje polskich przepisów.
+
+### 30.1. Stacja sześciu kart
+
+Prowadzący daje fikcyjne opisy połączeń, bez uruchamiania rzeczywistych usług, przetwarzania danych pacjentów lub nagrywania głosu. W każdym zadaniu uczestnik oddziela dostarczenie komunikatu od możliwości jego zrozumienia i odpowiedzi. Dokumentuje potrzebę wsparcia, a nie przypuszczenie o rozpoznaniu.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TZ1 | Platforma nie pozwala korzystać z czytnika ekranu. | Odnotować barierę, uzgodnić dostępny kanał. |
+| TZ2 | Automatyczne napisy pomijają zaprzeczenie. | Rozpoznać ryzyko zmiany sensu i potrzebę właściwego przekazu. |
+| TZ3 | Uczestnik odpowiada tekstowo, ale zapis ocenia go na podstawie szybkości mowy. | Rozdzielić warunki komunikacji i cel oceny. |
+| TZ4 | Osoba wspierająca zaczyna odpowiadać bez ustalenia woli głównego rozmówcy. | Zachować jego udział, preferencje i poufność. |
+| TZ5 | Brak odpowiedzi po problemie z łącznością zapisano jako niezdolność do wykonania zadania. | Odróżnić brak danych od wyniku oceny. |
+| TZ6 | W scenariuszu pojawia się nagłe istotne zaburzenie mowy. | W sytuacji faktycznej nie opóźniać pomocy dla rozwiązania problemu technicznego; 112/999 w zagrożeniu. |
+
+[H5P: cztery pola dostępnej telekonsultacji](h5p/12_07_cztery_pola_dostepnosci.h5p) — klikalna infografika, porównanie grafik, krótkie autorskie GIF i trzy pytania decyzyjne. Alternatywa tekstowa: tabela TZ1–6. Po dwa punkty za kartę i cztery za wskazanie ograniczenia oceny. Nie wykorzystujemy rzeczywistych połączeń ani danych, render i import pozostają do sprawdzenia.
+
+[33]: https://www.who.int/publications/i/item/9789240050464
+[34]: https://www.who.int/publications/i/item/9789240094161
+
+33. WHO; ITU. Global standard for accessibility of telehealth services. 2022. [EN][33].
+34. WHO; ITU. Implementation toolkit for accessible telehealth services. 2024. [EN][34].
+
+Odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów, niezależna recenzja neurologiczna, prawna i dostępności otwarta.

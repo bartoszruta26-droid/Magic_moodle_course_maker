@@ -962,6 +962,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Systemy oceny równowagi
 
 ### 12.7. Telemedycyna i zdalne monitorowanie
+- [Warsztat dostępności telekonsultacji](12_7_telemedycyna_i_zdalne_monitorowanie.md) · [H5P](h5p/12_07_cztery_pola_dostepnosci.h5p)
 - Telekonsultacja neurologiczna
 - Zdalna ocena funkcji ruchowych
 - Monitorowanie napadów i objawów
