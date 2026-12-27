@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_61_01_FORM_KLAD_GRUPA_01::W T1 pełny klad V obejmuje {
+=V A X B C#Są wszystkie potomne elementy
+~V A#Brakuje X B C
+~A D#To elementy różnych linii
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_02::G2 w stacji A jest {
+~Monofiletyczna#Brak całej gałęzi
+=Parafiletyczna#Zawiera V lecz pomija X
+~Polifiletyczna#V należy do grupy
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_03::MR A i D w T1 to {
+~V#D nie jest potomkiem V
+~W#A nie jest potomkiem W
+=U#Obie linie spotykają się w U
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_04::Czy G4 może być pełnym kladem wewnątrz G1? {
+=Tak#X i wszystkie jego potomki są w V
+~Nie#Klady mogą być zagnieżdżone
+~Tylko jeśli oba mają tyle samo elementów#Liczebność nie przesądza
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_05::W T2 pełne liście M to {
+~C D#Pomija E
+=C D E#Podano wszystkie końce M
+~A B#To liście L
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_06::Czy lista C D bez opisu przodka rozstrzyga para kontra poli? {
+~Tak zawsze para#M może być pominięty
+~Tak zawsze poli#M może być włączony
+=Nie#Członkostwo M jest nieustalone
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_07::Rysunki 1 i 2 w C różnią się {
+=Kolejnością dzieci#Krawędzie są te same
+~Korzeniem#H pozostaje korzeniem
+~Krawędziami#Porządek nie zmienia krawędzi
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_08::W rysunku 3 z C MR D i E to {
+~K#D nie należy do K
+=J#D jest bezpośrednio pod J a E pod K
+~I#I ma A i B
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_09::Gwiazda w T3 dowodzi {
+~Pełnego kladu#A i D nie obejmują całej gałęzi
+~Dziedziczenia nadruku#Brak historii znacznika
+=Wspólnego nadruku#Treść podaje tylko znak drukarski
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_10::W T4b U pomija {
+=E#E dodano jako potomka Y
+~A#A należy do U
+~Y#Y należy do U
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_11::W T4c U jest {
+~Parafiletyczna#Nie pominięto potomka Y
+=Pełnym kladem Y#E należy do Z więc Y ma A B
+~Polifiletyczna#Y jest w grupie
+}
+
+::NAT4_61_01_FORM_KLAD_GRUPA_12::Czy długość kreski w modelu określa czas? {
+~Tak bez warunków#Skali nie podano
+~Tak przy długiej gałęzi#Długość graficzna nie oznacza czasu
+=Nie#Krawędzie nie mają skali
+}
