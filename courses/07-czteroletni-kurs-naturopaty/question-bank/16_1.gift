@@ -1,0 +1,71 @@
+::NATU_16_01_GRANICA_01::P1 występuje w trzech wierszach z różnymi teczkami. Ile jest pudełek P1 {
+=Jedno#Identyfikator pudełka jest ten sam
+~Trzy#To liczba wierszy
+~Zero#Pudełko występuje w rejestrze
+}
+
+::NATU_16_01_GRANICA_02::P1 ma C, T1 ma N. Czy wpisy muszą się wykluczać {
+=Nie#Dotyczą różnych granic
+~Tak zawsze#Nie ma reguły dziedziczenia
+~Tak przy tym samym wydaniu#Wydanie nie zmienia zakresu
+}
+
+::NATU_16_01_GRANICA_03::Teczka ma C, karta U. Jaki jest status karty {
+=U#Status odrębnej karty pozostaje U
+~C automatycznie#Nie przenosimy statusu
+~N automatycznie#Nie ma podstaw
+}
+
+::NATU_16_01_GRANICA_04::Etykieta pełny komplet to nazwa typu. Czy potwierdza aktualny stan {
+=Nie#Nazwa i dowód są odrębne
+~Tak zawsze#Potrzeba wpisu o odpowiednim zakresie
+~Tak przy czytelnym druku#Czytelność nie potwierdza stanu
+}
+
+::NATU_16_01_GRANICA_05::K8 zawiera kopię nadruku K7. Czy dziedziczy C K7 {
+=Nie#Kopia etykiety nie jest statusem obiektu
+~Tak zawsze#Inny identyfikator
+~Tak jeśli wygląda identycznie#Wygląd nie rozstrzyga
+}
+
+::NATU_16_01_GRANICA_06::V1 zawiera C, V2 N, V3 brak pola. Ostatni wcześniejszy jawny wpis {
+=N z V2#To najnowszy wcześniejszy jawny wpis
+~C z V1#Pomija V2
+~C z V3#V3 nie ma pola
+}
+
+::NATU_16_01_GRANICA_07::Brak pola w V3 oznacza {
+=Brak aktualnego wpisu#Nie dokonano jawnego zapisu
+~Potwierdzony N#Nie wynika z braku pola
+~Potwierdzony C#Nie wynika z braku pola
+}
+
+::NATU_16_01_GRANICA_08::W dwóch pudełkach jedno ma C, w czterech kartach dwie C. Co wynika {
+=Dwa ułamki o osobnych mianownikach#Zakresy różnią się
+~Każda karta ma C#Nie wynika z ułamka
+~Pudełka i karty są jedną jednostką#To odrębne jednostki
+}
+
+::NATU_16_01_GRANICA_09::P7 nie ma listy kart. Jaka jest ich liczba {
+=Nieznana#Brak listy nie rozstrzyga liczby
+~Zero#Nie mamy potwierdzenia zera
+~Jedna#Nie mamy potwierdzenia jednej
+}
+
+::NATU_16_01_GRANICA_10::Dwie karty C spośród czterech. Dodano nową kartę U. Nowy udział C {
+=2/5#Zmieniono tylko mianownik
+~3/5#U nie jest C
+~2/4#Mianownik wzrósł
+}
+
+::NATU_16_01_GRANICA_11::K11 ma N i C w jednym wydaniu oraz przypisania T10 i T11. Co zapisać {
+=Konflikt statusu i przypisania#Oba pola są rozbieżne
+~Tylko konflikt statusu#Przypisanie też się różni
+~Późniejszy wpis pewny#Wydanie jest to samo
+}
+
+::NATU_16_01_GRANICA_12::Czy papierowa karta C dowodzi bezpieczeństwa medycznego {
+=Nie#Model nie opisuje rzeczywistego sprzętu
+~Tak#Nie oceniano bezpieczeństwa
+~Tak przy pełnym identyfikatorze#Identyfikator nie stanowi dowodu
+}
