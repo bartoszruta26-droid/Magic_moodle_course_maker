@@ -49,6 +49,9 @@ Proponowany wymiar: 240 godzin (120 teorii, 120 praktyki).
 
 ### 2.4. Chronologia i sezonowość
 
+- [Rozdział praktyczny 2.4](2_4_chronologia_i_sezonowosc.md) – opracowanie w rozbudowie, do recenzji.
+- [H5P do pilotażu](h5p/02_04_cztery_pola_sezonowosci.h5p)
+
 ### 2.5. Wywiad rodzinny
 
 ### 2.6. Wywiad żywieniowy
