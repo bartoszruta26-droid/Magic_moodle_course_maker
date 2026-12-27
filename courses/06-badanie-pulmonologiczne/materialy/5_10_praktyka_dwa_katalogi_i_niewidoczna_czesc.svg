@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="480" viewBox="0 0 900 480" role="img" aria-labelledby="tit desc">
+<title id="tit">Dwa katalogi i niewidoczna część</title><desc id="desc">Wspólne dwie karty z sześciu i ośmiu; unia dwanaście. Oczekiwane przecięcie w modelu to iloczyn rozmiarów dzielony przez N. Modelowe N24, ale te same obserwacje mogą pochodzić z pełnej koperty N30. Przy zerowym m iloraz nie jest określony.</desc>
+<rect width="900" height="480" fill="#f3f6fa"/>
+<text x="35" y="38" font-family="sans-serif" font-size="24" font-weight="bold" fill="#173047">Obserwacja ≠ kompletność kolekcji</text>
+<g font-family="sans-serif" font-size="17" fill="#173047">
+<rect x="30" y="62" width="410" height="170" rx="14" fill="#dbeafe" stroke="#173047"/>
+<text x="50" y="90" font-weight="bold">A · Unia kart W</text>
+<rect x="54" y="110" width="105" height="66" rx="6" fill="#fff" stroke="#173047"/>
+<rect x="159" y="110" width="105" height="66" rx="6" fill="#fde68a" stroke="#173047"/>
+<rect x="264" y="110" width="150" height="66" rx="6" fill="#fff" stroke="#173047"/>
+<text x="62" y="136">Tylko A</text><text x="93" y="158" font-weight="bold">4</text>
+<text x="172" y="136">A i B</text><text x="201" y="158" font-weight="bold">2</text>
+<text x="273" y="136">Tylko B</text><text x="325" y="158" font-weight="bold">6</text>
+<text x="54" y="205">O: U = 12</text>
+<rect x="460" y="62" width="410" height="170" rx="14" fill="#fef3c7" stroke="#173047"/>
+<text x="480" y="90" font-weight="bold">B · Założony model</text>
+<text x="480" y="133">E[m] = 6 × 8 / N</text>
+<text x="480" y="167">M: 48 / 2 = 24</text>
+<text x="480" y="201">Nie jest to spis kart.</text>
+<rect x="30" y="244" width="410" height="170" rx="14" fill="#dcfce7" stroke="#173047"/>
+<text x="50" y="274" font-weight="bold">C · Dwie kompletacje</text>
+<rect x="54" y="294" width="140" height="30" fill="#fff" stroke="#173047"/>
+<rect x="194" y="294" width="140" height="30" fill="#a7f3d0" stroke="#173047"/>
+<text x="62" y="315">U12</text><text x="202" y="315">x12</text><text x="344" y="315">24</text>
+<rect x="54" y="338" width="140" height="30" fill="#fff" stroke="#173047"/>
+<rect x="194" y="338" width="210" height="30" fill="#a7f3d0" stroke="#173047"/>
+<text x="62" y="359">U12</text><text x="202" y="359">x18</text><text x="382" y="390">30</text>
+<rect x="460" y="244" width="410" height="170" rx="14" fill="#e2e8f0" stroke="#173047"/>
+<text x="480" y="274" font-weight="bold">D · Przecięcie zerowe</text>
+<text x="480" y="317">m = 0: a + b to unia</text><text x="480" y="353">ab / 0 jest niezdefiniowane</text>
+<text x="480" y="390">Nie znamy czwartej komórki.</text></g>
+<text x="35" y="451" font-size="16" font-family="sans-serif" fill="#173047">Autorski, fikcyjny model papierowy. O: obserwacja · M: model · Z: założenie.</text>
+</svg>

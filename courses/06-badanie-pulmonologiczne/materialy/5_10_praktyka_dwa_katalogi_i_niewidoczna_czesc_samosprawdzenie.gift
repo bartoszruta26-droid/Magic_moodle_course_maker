@@ -1,0 +1,71 @@
+::PULM_FORM_05_10_01_unia::A ma 6 kart, B ma 8, wspolnych 2. Ile roznych kart wymieniono? {
+~14#To suma bez odjecia czesci wspolnej.
+=12#Odejmuje sie dublowane wystapienia.
+~24#To iloraz modelowy, nie unia.
+}
+
+::PULM_FORM_05_10_02_model::Przy modelu i a licznosci 6, b licznosci 8, m dodatnim 2 ile wynosi oszacowanie? {
+=24#Iloczyn 48 dzielimy przez 2.
+~12#To unia.
+~48#To licznik przed dzieleniem.
+}
+
+::PULM_FORM_05_10_03_zero::Dwa rozlaczne katalogi maja 8 i 12 kart. Co jest pewne? {
+~N nieskonczone#Nie ma takiego wniosku.
+~Unia 0#Druga lista nadal wnosi nowe karty.
+=Unia 20, prosty iloraz nieokreslony#Mianownik jest zerem.
+}
+
+::PULM_FORM_05_10_04_kopia::B jest dokladna kopia A. Ktore stwierdzenie jest prawdziwe? {
+~Dwa naglowki dowodza niezaleznosci#Naglowek nie zmienia mechanizmu.
+~Kopia dowodzi pelnosci#Nie widzimy kart poza lista.
+=Nie potwierdza niezaleznego doboru#Kopia nie wnosi niezaleznych danych.
+}
+
+::PULM_FORM_05_10_05_oczekiwanie::N wynosi 24, a wynosi 8 i b wynosi 12. Jakie jest oczekiwane m w modelu? {
+=4#Iloczyn 96 dzielimy przez 24.
+~8#To rozmiar A, nie przeciecie.
+~24#To caly zbior.
+}
+
+::PULM_FORM_05_10_06_mala::Przy tych samych dodatnich a i b m spada z 4 do 2. Co robi iloraz? {
+~Maleje o polowe#To odwrotny kierunek.
+=Rosnie dwukrotnie#Mianownik jest polowa poprzedniego.
+~Nie zmienia sie#M jest mianownikiem.
+}
+
+::PULM_FORM_05_10_07_nieznane::a wynosi 15, b wynosi 10, m wynosi 5. Czy N musi wynosic 30? {
+~Tak#Wzor nie jest pelnym spisem.
+=Nie#Ta sama unia 20 pasuje wielu pelnym zbiorom.
+~N musi wynosic 20#To tylko dolna granica.
+}
+
+::PULM_FORM_05_10_08_pusta::Przy a 15 i b 10 m nieodczytane. Jaki jest zakres U? {
+~25 zawsze#To wymagaloby znanego m rownego zero.
+~0 do 10#To zakres przeciecia.
+=15 do 25#Mozliwe m od 0 do 10.
+}
+
+::PULM_FORM_05_10_09_homonim::Co warunkuje uznanie dwoch podobnych symboli za wspolna karte? {
+=Potwierdzona tozsamosc obiektu#Podobny zapis nie zawsze oznacza ten sam element.
+~Kolor katalogu#To nie dowod tozsamosci.
+~Jednakowe rozmiary A i B#Rozmiary nie lacza kart.
+}
+
+::PULM_FORM_05_10_10_zakryta::a 10, b 8, m 4, pelne N jawnie 32. Ile poza unia? {
+~6#To modelowe x z prostego ilorazu.
+=18#Unia 14, roznica 32 i 14.
+~4#To czesc wspolna.
+}
+
+::PULM_FORM_05_10_11_los::Czy zgodnosc m z wartoscia oczekiwana dowodzi losowego wyboru? {
+=Nie#Deterministyczna lista takze moze dac ten wynik.
+~Tak#Sama liczba nie rozpoznaje mechanizmu.
+~Tylko gdy m dodatnie#Dodatni mianownik nie dowodzi modelu.
+}
+
+::PULM_FORM_05_10_12_pelny::Co pozwoli obliczyc N bez modelowego ilorazu? {
+~Ponowne podpisanie kopii#Nie ujawnia nowych kart.
+~Zaokraglenie ilorazu#Nie zamienia estymacji w obserwacje.
+=Pelny hipotetyczny spis kart#Wtedy brakujaca komorka jest znana.
+}
