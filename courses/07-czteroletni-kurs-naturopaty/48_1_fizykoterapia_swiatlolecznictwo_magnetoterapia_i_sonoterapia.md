@@ -141,6 +141,41 @@ Hipotetyczna różnica średnich X−Y wynosi 0,8 jednostki, a umowny przedział
 
 [8]: https://www.consort-spirit.org/item-26-numbers-analysed
 
+## Pracownia VII. Przydział, wykonanie i zgodność z protokołem
+
+Rzetelna ocena badań światłolecznictwa, magnetoterapii i sonoterapii wymaga rozróżnienia planu od rzeczywistej realizacji. [CONSORT 2025, pozycja 24a][5] uwzględnia opis sposobu przeprowadzenia interwencji i porównania w praktyce badania, w tym osób je realizujących, uczestnictwa oraz zgodności realizacji z protokołem. [SPIRIT 2025, pozycja 15c][9] dotyczy informowania już w protokole o sposobach oceny uczestnictwa i ewentualnego wspierania go. Istnieje różnica pomiędzy przestrzeganiem planu przez realizatorów (fidelity) a uczestnictwem zgodnym z uzgodnionym planem przez uczestników (adherence). Ani jedno, ani drugie nie jest samo w sobie wynikiem skuteczności klinicznej.
+
+W szczególności nie należy na podstawie samego opisu odstępstwa od protokołu oceniać umiejętności klinicysty ani winy osoby uczestniczącej. Odstępstwo może wynikać z różnych okoliczności, w tym potrzeby ochrony uczestnika. Istotna jest dokumentacja i przejrzystość analizy, nie dążenie do wykonania świadczenia za wszelką cenę.
+
+### Stacja VII.1. Audyt modelu przepływu
+
+W wymyślonym badaniu 40 osób przydzielono do grupy X, 34 uczestniczyły w przynajmniej jednej sesji, a 29 spełniło zdefiniowane w protokole kryterium uczestnictwa. Dane końcowe dostępne są dla 31 osób. Uczestnik sporządza cztery osobne pola, wskazuje mianownik i rozpoznaje, że nie wiadomo, w jakim stopniu zbiory 29 i 31 osób się pokrywają. Nie ustalamy kryterium uczestnictwa ani parametrów rzeczywistego zabiegu.
+
+| Pole | Liczba | Interpretacja |
+|---|---:|---|
+| Przydzielono | 40 | Liczebność grupy w chwili randomizacji |
+| Uczestniczyło co najmniej raz | 34 | 85% przydzielonych |
+| Spełniło kryterium udziału | 29 | 72,5% przydzielonych |
+| Dane końcowe | 31 | 77,5% przydzielonych |
+
+### Stacja VII.2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FZ19 | Nazwa grupy podana, brak opisu rzeczywistego uczestnictwa. | Wniosek opierać na dostępnych danych; oznaczyć brak. |
+| FZ20 | Osoby realizujące interwencję korzystały z różnych wersji protokołu. | Rozpoznać możliwą zmienność realizacji; nie zgadywać jej wpływu. |
+| FZ21 | Osoba zaprzestała udziału; nadal istnieje wynik końcowy. | Rozdzielić udział i dostępność wyniku. |
+| FZ22 | Z analizy wykluczono wszystkich, którzy nie ukończyli cyklu. | Sprawdzić zaplanowaną populację analizy i ryzyko selekcji. |
+| FZ23 | Wysoki odsetek udziału opisano jako wysoki odsetek wyleczeń. | Skorygować utożsamienie wskaźników. |
+| FZ24 | Przyczynę przerwania nieudokumentowano. | Nie przypisywać jej automatycznie działaniu niepożądanemu ani jego brakowi. |
+
+### Stacja VII.3. Rozwiązanie i kontrola rachunku
+
+W powyższym modelu przecięcie zbiorów 29 osób spełniających kryterium udziału oraz 31 osób z wynikiem obejmuje od 20 do 29 osób: minimum 29 + 31 − 40 = 20, maksimum 29. Bez danych indywidualnych nie da się ustalić dokładnej liczby. Nie obliczamy skuteczności wśród uczestników, którzy ukończyli cykl; nie mamy wyników ani uzasadnionej metody analizy. Przedstawienie liczby 29/31 jako odsetka udziału byłoby nieuprawnione, bo nie znamy przecięcia. Po dwa punkty za każdą kartę, cztery za obliczenia oraz dwa za wyjaśnienie, dlaczego kompletność nie dowodzi skuteczności. Ćwiczenie nie dotyczy kwalifikacji do fizykoterapii ani praktycznej obsługi urządzeń.
+
+[5]: https://www.consort-spirit.org/item24a-interventionandcomparator
+[9]: https://www.consort-spirit.org/item15c-adherence
+
 ## 8. Źródła
 
 1. NICE. Osteoarthritis in over 16s: diagnosis and management. NG226. 2022. [Zalecenia](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations).
@@ -154,5 +189,7 @@ Hipotetyczna różnica średnich X−Y wynosi 0,8 jednostki, a umowny przedział
 
 7. CONSORT 2025. [Item 14: Outcomes](https://www.consort-spirit.org/item14-outcomes), EN.
 8. CONSORT 2025. [Item 26: Numbers analysed](https://www.consort-spirit.org/item-26-numbers-analysed), EN. Odczyt 27.12.2026.
+
+9. SPIRIT 2025. [Item 15c: Adherence](https://www.consort-spirit.org/item15c-adherence), EN. Odczyt 27.12.2026.
 
 Recenzja przez fizjoterapeutę z kompetencjami w fizykoterapii i próbny import Moodle pozostają otwarte.
