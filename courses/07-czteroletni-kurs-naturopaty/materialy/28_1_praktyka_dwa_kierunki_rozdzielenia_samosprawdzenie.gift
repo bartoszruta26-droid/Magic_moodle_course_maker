@@ -1,0 +1,71 @@
+::NATU4_FORM_28_1_DWA_KIERUNKI_01::Co oznacza pojedynczy kierunek rozdzielenia w ćwiczeniu? {
+=Jedna cecha zmienia się przy zachowaniu drugiej#To opis konkretnego wzoru.
+~Obie cechy zawsze znikają#Wspólna zmiana to inna sytuacja.
+~Dwa fizyczne źródła są udowodnione#Tabela nie dowodzi mechanizmu.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_02::C0 ma oba napisy, C1 tylko B. Co zmieniło się? {
+=A#A stało się nieobecne.
+~B#B pozostało.
+~Oba napisy#B nadal jest obecne.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_03::Który wariant uzupełni C1 w przeciwnym kierunku? {
+=A obecne, B nieobecne#Zmieniono B, zachowano A.
+~Oba obecne#Nie ma rozdzielenia.
+~Oba nieobecne#Nie zachowano A.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_04::Czy oba kierunki dowodzą dwóch fizycznych mechanizmów? {
+=Nie, możliwe są odmienne wyjaśnienia#Wzór nie wyznacza jedynego sposobu powstania.
+~Tak bez dodatkowych informacji#Brakuje informacji o źródle.
+~Tak gdy pola mają różne nazwy#Nazwy nie dowodzą mechanizmu.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_05::Wspólne n ma dwa różne warunki etykiet. Co może powstać? {
+=Jeden kierunek rozdzielenia z jednej liczby#W stacji C różne reguły dają różne wyniki.
+~Zawsze dwa fizyczne mechanizmy#Wspólna liczba może wystarczyć.
+~Zawsze identyczne etykiety#Reguły mogą się różnić.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_06::Pole jest zakryte. Jak określić jego stan? {
+=Nieustalone#Zakrycie nie rozstrzyga treści.
+~Nieobecne#Brak odczytu nie jest nieobecnością.
+~Obecne#Nie mamy potwierdzenia.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_07::Cztery wzory A i B występują w M oraz N. Co wynika? {
+=Same wyniki nie rozróżniają ich organizacji#Oba opisy dają tę samą tabelę.
+~M i N są na pewno tym samym formularzem#Identyczność tabel nie dowodzi identyczności obiektów.
+~M na pewno nie istnieje#Nie ma takiej podstawy.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_08::Kiedy możemy porównać pole w wariancie ze stanem odniesienia? {
+=Gdy treść obu zapisów jest określona#Potrzebujemy informacji o obu stanach.
+~Zawsze gdy jedno pole zakryto#Zakrycie pozostawia wynik otwarty.
+~Wyłącznie na podstawie nazwy wariantu#Nazwa nie dostarcza treści.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_09::Zmiana reguły oznaczenia przy tym samym n. Co się zmienia? {
+=Sposób zapisu#Reguła może dać inną etykietę.
+~Koniecznie liczba źródłowa#Wartość n zachowano.
+~Koniecznie identyfikator karty#Identyfikator nie został zmieniony.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_10::W O2 zachowano napis B, ale źródło U zastąpiło T. Co wiadomo? {
+=Rezultat B zachowano, źródło zmieniono#To oddzielne poziomy opisu.
+~Zachowano również źródło T#Podano U zamiast T.
+~B jest nieobecne#B pozostało.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_11::Czy brak przykładu odwrotnego kierunku oznacza jego niemożliwość? {
+=Nie, nie znaleziono go w tym zestawie#Brak udokumentowania nie jest dowodem niemożliwości.
+~Tak zawsze#Zakres zbioru jest ograniczony.
+~Tak jeśli wariant W4 ma oba pola puste#Brak obu nie pokazuje odwrotnego kierunku.
+}
+
+::NATU4_FORM_28_1_DWA_KIERUNKI_12::Czy wyniki papierowego modelu służą ocenie zdrowia? {
+=Nie, to wyłącznie ćwiczenie logiczne#Nie zawiera danych klinicznych.
+~Tak, po zmianie nazw A i B#Zmiana nazw nie tworzy podstawy klinicznej.
+~Tak, po wykonaniu wszystkich stacji#Ćwiczenie nie jest badaniem.
+}
