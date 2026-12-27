@@ -72,6 +72,38 @@ W arkuszu przygotuj krótkie zdanie przekazania: jaki dokument jest dostępny, j
 
 Uczestnik przygotowuje neutralny meldunek o fikcyjnym zagrożeniu: miejsce, zaobserwowany problem, stan czynności, adresat i potwierdzony status. Zapis planowanej kontroli nie jest dowodem usunięcia zagrożenia. W modelu nie wykonuje się naprawy, nie rozstrzyga sporu pracowniczego, nie przeprowadza ryzykownych prób. W realnym nagłym zagrożeniu pomoc 112/999 ma pierwszeństwo. Ocena po dwa punkty za każdą kartę, cztery za poprawny zakres przepisu oraz dwa za neutralny komunikat. Uzupełnienie tekstowe do wcześniejszego H5P.
 
+## 6. Pracownia E — obowiązki pracownika, osoby kierującej oraz wyposażenie
+
+W analizie BHP trzeba rozróżnić obowiązki pracodawcy od osobistych obowiązków pracownika i osoby kierującej pracownikami. [Kodeks pracy, tekst jednolity Dz.U. 2026 poz. 1245, art. 211–218](https://eli.gov.pl/api/acts/DU/2026/1245/text/O/D20261245.pdf#page=79) [1] rozdziela te zagadnienia. Art. 211 obejmuje znajomość zasad BHP, udział w wymaganym szkoleniu, stosowanie odpowiednich środków ochrony, dbanie o porządek i sprzęt, badania wynikające z przepisów oraz niezwłoczne informowanie o wypadku lub zagrożeniu. Zakres obowiązku dbałości o wyposażenie nie nadaje uprawnień do jego naprawy. Art. 212 przypisuje osobie kierującej zadania związane z organizacją bezpiecznego stanowiska, sprawnością zabezpieczeń, egzekwowaniem zasad oraz zapewnieniem wykonania zaleceń właściwego lekarza opiekującego się pracownikami. Żaden z tych przepisów nie wyłącza odpowiedzialności pracodawcy wynikającej z art. 207.
+
+Art. 215 i 216 dotyczą bezpieczeństwa i ergonomii maszyn oraz innych urządzeń technicznych i obowiązków pracodawcy dotyczących zabezpieczeń. Art. 217 odnosi się do wymagań oceny zgodności określonych w odrębnych przepisach, a art. 218 odpowiednio rozszerza art. 215 i 217 na narzędzia pracy. Nie utożsamiamy posiadania deklaracji zgodności z faktyczną sprawnością techniczną danego urządzenia. Analiza obowiązków nie jest instrukcją modernizowania urządzeń ani opinią prawną o konkretnej placówce.
+
+### Stacja E1. Rola i status
+
+| Rola | Przykładowe pytanie z fikcyjnego audytu | Czego nie rozstrzygamy |
+|---|---|---|
+| Pracodawca | Czy zapewniono organizację pracy i właściwe wyposażenie? | Nie oceniamy konkretnej odpowiedzialności prawnej. |
+| Osoba kierująca | Czy stanowisko przygotowano i egzekwuje się zasady? | Nie przypisujemy odpowiedzialności wyłącznie na podstawie nazwy funkcji. |
+| Pracownik | Czy zna zasady i zgłasza zagrożenie? | Nie przenosimy na niego obowiązku zapewniania warunków. |
+| Uprawniona osoba techniczna | Czy potwierdzono serwis i stan wyposażenia? | Nie przeprowadzamy żadnych prób sprzętu w kursie. |
+
+Karta modelowa mówi o nieuzgodnionym stanie urządzenia i planowanym przeglądzie. Uczestnik nie potwierdza jego sprawności na podstawie terminu przeglądu. Wskazuje brak oraz właściwego adresata informacji, bez uruchamiania wyposażenia. W niebezpiecznej sytuacji priorytetem jest ochrona osób, nie wykonanie zlecenia.
+
+### Stacja E2. Sześć kart decyzji
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| KP13 | Pracownikowi powierzono kontrolę techniczną bez właściwych kwalifikacji. | Odróżnić dbałość o sprzęt od uprawnień do naprawy i kontroli. |
+| KP14 | Osoba kierująca uważa, że jej rola kończy się podpisaniem listy obecności. | Sprawdzić obowiązki organizacji i egzekwowania BHP zgodnie z art. 212. |
+| KP15 | Wyposażenie ma dokument zgodności, lecz zgłoszono nieprawidłowość. | Oddzielić dokument zgodności od aktualnego stanu; nie wznawiać w warunkach zagrożenia. |
+| KP16 | W instrukcji ergonomii nie ma informacji o jej aktualności. | Sprawdzić wersję i właściwe wymagania; nie deklarować zgodności. |
+| KP17 | W karcie wpisano planowaną wymianę zabezpieczenia jako zakończoną. | Odróżnić plan od potwierdzonego wykonania przez uprawnioną rolę. |
+| KP18 | W modelu osoba zgłasza bezpośrednie niebezpieczeństwo. | Priorytet właściwej pomocy i zabezpieczenia ludzi; nie podejmować naprawy w zagrożeniu. |
+
+### Stacja E3. Rachunek dokumentacyjny
+
+W 30 umownych kartach 22 mają metrykę przeglądu, 19 status wykonania, 16 oba pola. Oba: 16/30 = 53,3%; co najmniej jedno: 25/30 = 83,3%; pięć nie ma żadnego. Liczby mówią o kartach, nie o liczbie urządzeń sprawnych, ryzyku pracy ani zgodności z prawem. W próbie ćwiczeniowej zachowujemy oddzielnie metrykę, zakres i potwierdzony wynik. Po dwa punkty za KP13–18, cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z poprzednimi kartami. Przed zastosowaniem prawa sprawdzić aktualną wersję przepisów, a rzeczywiste problemy przekazać uprawnionemu specjaliście.
+
 ## Źródła
 
 1. [Dz.U. 2026 poz. 1245: Kodeks pracy, tekst jednolity](https://eli.gov.pl/eli/DU/2026/1245/ogl), przed zastosowaniem sprawdzić późniejsze zmiany.
