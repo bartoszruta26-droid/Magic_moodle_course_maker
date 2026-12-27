@@ -1,0 +1,71 @@
+::ENDO_9_10_ZALOZENIE_01::S pozostaje pełny, a nowy N utworzono z kopii kart S. Jaki kod dotyczy N? {
+=F#Powstała odrębna jednostka z jawnym źródłem.
+~B#S nie został zwężony.
+~U#Pochodzenie N potwierdzono.
+}
+
+::ENDO_9_10_ZALOZENIE_02::S nadal S, skreślono część pozycji. Jaki kod zdarzenia? {
+~F#Nie utworzono nowej jednostki.
+~C#Nie chodzi o dołączenie nowych pozycji.
+=B#Tożsamość pozostaje i liczba pozycji maleje.
+}
+
+::ENDO_9_10_ZALOZENIE_03::Końcowa lista XXY nie ma identyfikatora ani historii. Jaki kod? {
+~F#Nie wskazano nowego katalogu.
+=U#Stan nie rozstrzyga historii.
+~B#Nie wskazano wcześniejszego stanu tej jednostki.
+}
+
+::ENDO_9_10_ZALOZENIE_04::Tytuł zmieniono, identyfikator i zasób nie zmieniły się. Co wynika? {
+~Zawsze F#To nie dowód utworzenia jednostki.
+=Nie potwierdzono F ani B#Sam tytuł nie jest kryterium zdarzenia.
+~Zawsze B#Nie ma zmniejszenia zasobu.
+}
+
+::ENDO_9_10_ZALOZENIE_05::R utworzono z oryginałów Q, Q zachowuje tożsamość i ma mniej kart. Jak opisać zdarzenia? {
+=F dla R i B dla Q#Dwa zdarzenia dotyczą różnych katalogów.
+~Wyłącznie F dla Q#Nowa jednostka to R.
+~Wyłącznie B dla R#R nie ma wcześniejszego własnego stanu.
+}
+
+::ENDO_9_10_ZALOZENIE_06::N powstał w t1 ze źródła S. Czy stan S w t0 jest własnym stanem N? {
+~Tak zawsze#Nie można utożsamić dwóch jednostek.
+~Tak, jeśli nadruki są równe#Podobieństwo nadruków nie ustala tożsamości.
+=Nie#Źródło i nowa jednostka mają osobne historie.
+}
+
+::ENDO_9_10_ZALOZENIE_07::M po zwężeniu odzyskał początkową liczbę kart przez dodanie nowych egzemplarzy. Co potwierdzono? {
+=Odtworzenie liczby, nie identyczności kart#Nowe egzemplarze nie są automatycznie wcześniejszymi.
+~Odzyskanie wszystkich oryginałów#Zapis wskazuje nowe karty.
+~Brak wcześniejszego zwężenia#Rejestr potwierdza zwężenie.
+}
+
+::ENDO_9_10_ZALOZENIE_08::Dwa katalogi mają ten sam tytuł, ale różne identyfikatory i wpis o powstaniu drugiego. Co rozstrzyga? {
+~Sam tytuł#Może być wspólny dla różnych jednostek.
+=Identyfikatory i wpis o zdarzeniu#Tytuł nie zastępuje historii.
+~Końcowa liczba kart#Liczebność nie przesądza pochodzenia.
+}
+
+::ENDO_9_10_ZALOZENIE_09::R jest odrębny, ale brak dokumentu wskazującego Q jako źródło. Co można zapisać? {
+~R na pewno powstał z Q#Brakuje wpisu o źródle.
+~R na pewno nie istnieje#Istnienie R jest potwierdzone.
+=R istnieje, źródło Q niepotwierdzone#Tożsamość R i pochodzenie to dwa osobne pola.
+}
+
+::ENDO_9_10_ZALOZENIE_10::A i B kończą się identyczną listą, A ma wpis F, B wpis B. Co wynika? {
+~Oba muszą mieć F#Stan nie zmienia rejestru B.
+~Oba muszą mieć B#Nie ma podstaw do zmiany wpisu A.
+=Ten sam stan, inne zapisane historie#Wpisy rozstrzygają odmienność historii.
+}
+
+::ENDO_9_10_ZALOZENIE_11::Czy C z nieznaną historią można przypisać hipotetycznemu zdarzeniu F jako faktowi? {
+~Tak na podstawie składu#Skład jest zgodny z różnymi historiami.
+=Nie, trzeba odróżnić hipotezę i potwierdzenie#Hipoteza nie jest wpisem historycznym.
+~Tak, jeśli końcowy spis jest mały#Nie ustalono żadnego progu.
+}
+
+::ENDO_9_10_ZALOZENIE_12::Czego nie można wywnioskować z papierowego modelu? {
+=Mechanizmu biologicznego lub ryzyka zdrowotnego#Model nie dotyczy biologii i medycyny.
+~Jawnego identyfikatora katalogu#Identyfikator można odczytać z karty.
+~Zapisanej relacji katalogów#Relację można odczytać z potwierdzonego wpisu.
+}
