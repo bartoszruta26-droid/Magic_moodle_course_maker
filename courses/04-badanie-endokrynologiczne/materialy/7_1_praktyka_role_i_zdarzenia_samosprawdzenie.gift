@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_01::Co oznacza R w modelu? {
+=Przypisane wykonanie#R opisuje wykonawcę w planie.
+~Potwierdzoną decyzję#To inny rodzaj informacji.
+~Odbiór informacji#Odbiorca ma rolę I.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_02::Co oznacza A w przyjętym modelu? {
+=Przypisane rozstrzygnięcie rezultatu#To rola planowana.
+~Potwierdzenie ukończenia#Sam symbol nie jest zdarzeniem.
+~Przekazanie opinii#To może być rola C.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_03::Czy nagłówek W ustanawia przydział w każdym wierszu? {
+=Nie#Wiersze mają konkretne przypisania.
+~Tak zawsze#Kolumna nie dowodzi przydziału.
+~Tak jeśli ktoś ma A w innym wierszu#Inne zadanie to inny zakres.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_04::Czy dwóch R jest dopuszczonych w tym modelu? {
+=Tak, jeśli zadanie tak stanowi#Reguła dopuszcza wielu wykonawców.
+~Nie nigdy#To nie reguła zadania.
+~Tylko gdy nie ma A#A pozostaje wymagane.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_05::Jeden wiersz ma dwa A. Co ustalono? {
+=Niejednoznaczność według konwencji ćwiczenia#W modelu wymagane jest jedno A.
+~Winę jednej osoby#Nie ma podstaw do przypisywania winy.
+~Całkowite ukończenie#Przydział nie potwierdza zdarzeń.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_06::Czy przedstawienie opinii dowodzi zatwierdzenia? {
+=Nie#C nie jest A.
+~Tak zawsze#Opinia to inne zdarzenie.
+~Tak gdy osoba ma C#C dotyczy konsultacji.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_07::Wysłano informację do I. Czy odbiór jest potwierdzony? {
+=Nie na podstawie samego wysłania#Potrzebny byłby odrębny zapis odbioru.
+~Tak zawsze#Wysłanie nie jest odbiorem.
+~Tak przy wpisie I w tabeli#Symbol planu nie potwierdza zdarzenia.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_08::Projekt od X jest w rejestrze v1. W v2 R ma Z. Czy projekt jest od Z? {
+=Nie wynika to z planu v2#Przydział nie zmienia wcześniejszego autora.
+~Tak automatycznie#Brak zapisu wykonania Z.
+~Tak gdy nazwa karty jest ta sama#Wersje pozostają odrębne.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_09::Dwa A znajdują się w różnych wierszach. Czy to dwa A w jednym wierszu? {
+=Nie#Zakresy zadania są odrębne.
+~Tak zawsze#Nie pomijaj wiersza.
+~Tak przy podobnych nazwach#Podobieństwo nie ustanawia tożsamości.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_10::Puste pole zdarzenia oznacza co? {
+=Brak zapisu w modelu#Nieznane pozostaje nieznane.
+~Że zdarzenie nie zaszło#Nie ma dowodu braku zdarzenia.
+~Że osoba odmówiła#Nie podano przyczyny.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_11::Czy kompletna matryca dowodzi zakończenia zadania? {
+=Nie#Matryca określa role, nie wykonanie.
+~Tak gdy jest jedno A#Jedno A to reguła przydziału.
+~Tak gdy są wszystkie cztery symbole#Symbole nie są zdarzeniami.
+}
+
+::ENDO_07_01_FORM_ROLE_ZDARZENIA_12::Czy ten model ustala realne prawa i obowiązki medyczne? {
+=Nie#To fikcyjna papierowa analogia.
+~Tak#Nie określa rzeczywistych kompetencji.
+~Tak po pełnej punktacji#Punktacja to samoocena.
+}
