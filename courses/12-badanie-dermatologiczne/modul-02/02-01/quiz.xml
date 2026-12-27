@@ -1,0 +1,258 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>2.1 / 1</text>
+    </name>
+    <questiontext>
+      <text>Jak odżywiają się żywe warstwy naskórka?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Naskórek nie zawiera naczyń krwionośnych.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przez dyfuzję z naczyń skóry właściwej</text>
+      <feedback>
+        <text>Trafnie. Naskórek nie zawiera naczyń krwionośnych.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Przez własne tętnice naskórka</text>
+      <feedback>
+        <text>Spróbuj ponownie. Naskórek nie zawiera naczyń krwionośnych.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wyłącznie przez wydzielinę gruczołów</text>
+      <feedback>
+        <text>Spróbuj ponownie. Naskórek nie zawiera naczyń krwionośnych.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 / 2</text>
+    </name>
+    <questiontext>
+      <text>Która struktura odpowiada za dużą wytrzymałość skóry właściwej na rozciąganie?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Włókna kolagenowe stanowią istotny składnik macierzy podporowej.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pęczki kolagenu</text>
+      <feedback>
+        <text>Trafnie. Włókna kolagenowe stanowią istotny składnik macierzy podporowej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Zraziki tłuszczowe</text>
+      <feedback>
+        <text>Spróbuj ponownie. Włókna kolagenowe stanowią istotny składnik macierzy podporowej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Melanosomy</text>
+      <feedback>
+        <text>Spróbuj ponownie. Włókna kolagenowe stanowią istotny składnik macierzy podporowej.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 / 3</text>
+    </name>
+    <questiontext>
+      <text>Ubytek ograniczony do naskórka to w tym modelu…</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Nadżerka w modelu A nie narusza skóry właściwej.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>nadżerka</text>
+      <feedback>
+        <text>Trafnie. Nadżerka w modelu A nie narusza skóry właściwej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>owrzodzenie</text>
+      <feedback>
+        <text>Spróbuj ponownie. Nadżerka w modelu A nie narusza skóry właściwej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>guzek</text>
+      <feedback>
+        <text>Spróbuj ponownie. Nadżerka w modelu A nie narusza skóry właściwej.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 / 4</text>
+    </name>
+    <questiontext>
+      <text>Dno B leży w skórze właściwej. Jaki wniosek jest uzasadniony?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Przerwanie macierzy łącznotkankowej wymaga naprawy.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Możliwe bliznowacenie</text>
+      <feedback>
+        <text>Trafnie. Przerwanie macierzy łącznotkankowej wymaga naprawy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pewne zajęcie powięzi</text>
+      <feedback>
+        <text>Spróbuj ponownie. Przerwanie macierzy łącznotkankowej wymaga naprawy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ubytek ograniczony do warstwy rogowej</text>
+      <feedback>
+        <text>Spróbuj ponownie. Przerwanie macierzy łącznotkankowej wymaga naprawy.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 / 5</text>
+    </name>
+    <questiontext>
+      <text>Co tworzy typowe zraziki w tkance podskórnej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Przegrody łącznotkankowe rozdzielają zraziki tłuszczowe.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Adipocyty</text>
+      <feedback>
+        <text>Trafnie. Przegrody łącznotkankowe rozdzielają zraziki tłuszczowe.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Keratynocyty</text>
+      <feedback>
+        <text>Spróbuj ponownie. Przegrody łącznotkankowe rozdzielają zraziki tłuszczowe.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Melanocyty</text>
+      <feedback>
+        <text>Spróbuj ponownie. Przegrody łącznotkankowe rozdzielają zraziki tłuszczowe.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 / 6</text>
+    </name>
+    <questiontext>
+      <text>Rumień 44 × 30 mm, stwardnienie 24 × 16 mm. Jak dokumentować?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zasięg widoczny i wyczuwalny opisują różne cechy.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Zapisać oba obrysy osobno</text>
+      <feedback>
+        <text>Trafnie. Zasięg widoczny i wyczuwalny opisują różne cechy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Uśrednić oba wymiary</text>
+      <feedback>
+        <text>Spróbuj ponownie. Zasięg widoczny i wyczuwalny opisują różne cechy.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Wpisać 16 mm jako głębokość</text>
+      <feedback>
+        <text>Spróbuj ponownie. Zasięg widoczny i wyczuwalny opisują różne cechy.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 / 7</text>
+    </name>
+    <questiontext>
+      <text>Co zrobić z rosnącą niewyjaśnioną masą uda u dorosłego?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Wzrost wymaga uwagi także bez bólu.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Pilnie przekazać do oceny lekarskiej</text>
+      <feedback>
+        <text>Trafnie. Wzrost wymaga uwagi także bez bólu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Poczekać aż zacznie boleć</text>
+      <feedback>
+        <text>Spróbuj ponownie. Wzrost wymaga uwagi także bez bólu.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Rozpoznać tłuszczaka bez dalszej oceny</text>
+      <feedback>
+        <text>Spróbuj ponownie. Wzrost wymaga uwagi także bez bólu.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.1 / 8</text>
+    </name>
+    <questiontext>
+      <text>Silny ból nieproporcjonalny do rumienia i nowe splątanie. Pierwsza decyzja?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Możliwe jest ciężkie zakażenie tkanek miękkich.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Przerwać badanie i natychmiast wezwać pomoc</text>
+      <feedback>
+        <text>Trafnie. Możliwe jest ciężkie zakażenie tkanek miękkich.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Poczekać na martwicę</text>
+      <feedback>
+        <text>Spróbuj ponownie. Możliwe jest ciężkie zakażenie tkanek miękkich.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Sprawdzić głębokość silnym uciskiem</text>
+      <feedback>
+        <text>Spróbuj ponownie. Możliwe jest ciężkie zakażenie tkanek miękkich.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
