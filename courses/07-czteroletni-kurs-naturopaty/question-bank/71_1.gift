@@ -1,0 +1,71 @@
+::NATU71_1_SRODEK_CEL_01::Który cel uzasadnia ocenę gotowego przewodnika? {
+=Ukończenie przewodnika określonego w zadaniu#Produkt jest bezpośrednim celem.
+~Opanowanie każdej teorii opisu#To inny i dużo szerszy cel.
+~Liczba dowolnych podpisów#Liczność nie określa jakości.
+}
+
+::NATU71_1_SRODEK_CEL_02::Co oznacza czynność jako środek w modelu dydaktycznym? {
+=Służy uczeniu innego pojęcia#Relacja do innego celu jest kluczowa.
+~Zawsze jest bez znaczenia#Środek może mieć znaczenie.
+~Jest automatycznie dowodem celu#Wykonanie nie dowodzi transferu.
+}
+
+::NATU71_1_SRODEK_CEL_03::Co potwierdza wypełnienie listy według wzoru? {
+=Wykonanie podanych poleceń w tym zakresie#To ograniczony dowód produktu.
+~Rozumienie każdego zastosowania zasady#Potrzebne dodatkowe uzasadnienie.
+~Trwałą kompetencję poza zadaniem#Nie wolno generalizować.
+}
+
+::NATU71_1_SRODEK_CEL_04::Czy jedna czynność może realizować dwie funkcje? {
+=Tak przy dwóch odrębnych celach#Każdy cel wymaga właściwego dowodu.
+~Nie ponieważ forma kartki jest jedna#Forma nie przesądza funkcji.
+~Tak bez potrzeby innych dowodów#Dowody trzeba rozdzielić.
+}
+
+::NATU71_1_SRODEK_CEL_05::Co oznacza brak celu w instrukcji? {
+=Nie da się ustalić funkcji bez dodatkowej informacji#Zadaj pytanie o deklarację celu.
+~Automatycznie cel praktyczny#To tylko jedna możliwa interpretacja.
+~Automatycznie cel teoretyczny#To także tylko hipoteza.
+}
+
+::NATU71_1_SRODEK_CEL_06::Co może odróżnić zrozumienie pól od kopiowania? {
+=Nowy przykład z różnymi wartościami i uzasadnienie#Kontrast stanowi dodatkowy dowód.
+~Ta sama tabela z identycznymi wartościami#Obie strategie mogą dać ten sam wynik.
+~Dłuższy tytuł#Tytuł nie jest dowodem.
+}
+
+::NATU71_1_SRODEK_CEL_07::Jaki wniosek jest uzasadniony po poprawnym nowym przykładzie? {
+=Rozróżnienie wykazano w podanych przypadkach#Zakres dowodu jest ograniczony.
+~Wszystkie przyszłe przypadki będą poprawne#To nieuzasadnione uogólnienie.
+~Jest to dowód stanu zdrowia#Nie oceniamy zdrowia.
+}
+
+::NATU71_1_SRODEK_CEL_08::Co świadczy o ukończeniu praktycznego celu przewodnika? {
+=Kompletność i poprawność względem kart#Kryterium odpowiada produktowi.
+~Długa wypowiedź o teorii#To może być inny cel.
+~Sam fakt użycia wielu słów#Długość nie dowodzi trafności.
+}
+
+::NATU71_1_SRODEK_CEL_09::Czy dwa różne środki mogą odpowiadać temu samemu celowi? {
+=Tak jeśli dają adekwatne dowody wspólnego celu#Cel oraz kryterium muszą być jawne.
+~Nie bo forma dokumentów jest inna#Forma nie rozstrzyga.
+~Tak nawet gdy dowody nie odpowiadają celowi#Dowód pozostaje konieczny.
+}
+
+::NATU71_1_SRODEK_CEL_10::Co oznacza poprawna kopia przy celu rozumienia? {
+=Dowód wykonania kopii lecz niekoniecznie pojęcia#Nie przesądzamy o rozumieniu.
+~Dowód wszystkich pojęć#Kopia może być bez rozumienia.
+~Dowód braku pojęcia#Brak dowodu nie dowodzi braku.
+}
+
+::NATU71_1_SRODEK_CEL_11::Czy błąd numeru na liście unieważnia poprawne wyjaśnienie zasady? {
+=Nie oba cele oceniamy osobno#Dowody dotyczą różnych osiągnięć.
+~Tak zawsze#To nie wynika logicznie.
+~Błąd należy zignorować#Błąd produktu nadal jest istotny.
+}
+
+::NATU71_1_SRODEK_CEL_12::Co zrobić gdy zmieniono jedynie tytuł zadania? {
+=Sprawdzić deklarowany cel i kryterium dowodowe#Tytuł nie przesądza zmiany.
+~Założyć nowy cel#To nieuprawnione domniemanie.
+~Usunąć wcześniejsze dowody#Dowodów nie usuwa się arbitralnie.
+}
