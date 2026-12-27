@@ -1,55 +1,68 @@
 # 7.1.2. Wybór języka: najczęściej angielski, opcjonalnie niemiecki
 
-*Rozdział szczegółowy (podrozdział) tematu 7.1 — Wprowadzenie do języka obcego zawodowego masażysty*
+[Powrót do 7.1](01-wprowadzenie-do-jezyka-obcego-zawodowego-masazysty.md) · [H5P: cztery pola wyboru języka](07_01_02_cztery_pola_wyboru_jezyka.h5p)
 
-## Dlaczego to ważne
+> Materiał do niezależnego przeglądu zawodowego, językowego i prawnego. Zajęcia obejmują fikcyjne rozmowy organizacyjne i analizę komunikatów. Nie wykonujemy masażu, testów, kwalifikowania do zabiegu ani nie zbieramy danych zdrowotnych. Zaliczenie nie nadaje państwowych kwalifikacji MED.10.
 
-Komunikacja zawodowa: język prosty (max. 1 nowe pojęcie + wyjaśnienie), aktywne słuchanie (parafraza, pytania otwarte), informacja zwrotna o odczuciach („proszę mówić: za mocno / dobrze”), kulturowa wrażliwość (dotyk, skromność, płeć terapeuty). Bariera językowa: tłumacz/rysunki/piktogramy; w module języka obcego— standardowe frazy zabiegowe PL/EN/DE.
+## 1. Język kursu a preferencja osoby
 
-## Istota zagadnienia — ujęcie systematyczne
+W nauce międzynarodowej komunikacji zawodowej angielski może pełnić funkcję podstawowego języka obcego. Niemiecki stanowi praktyczne uzupełnienie w sytuacjach, w których rozmówcy go preferują. Wybór programu nauczania nie oznacza jednak, że każdy korzystający z usług musi porozumiewać się w jednym z tych języków. Preferencję należy ustalić indywidualnie, z poszanowaniem godności i prywatności. Nie wnioskujemy o potrzebach na podstawie nazwiska, wyglądu lub przypisywanej narodowości.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+[HHS National CLAS Standards, 5–8][1] opisuje znaczenie informacji o dostępnej pomocy językowej, kompetencji osób ją zapewniających oraz czytelnych materiałów. [NHS England – community language translation and interpreting services][2] przedstawia organizację usług językowych z uwzględnieniem bezpieczeństwa. Oba źródła dotyczą własnych systemów; nie zastępują polskich zasad prawnych. W kursie ćwiczymy język prosty, aktywne słuchanie, wskazywanie własnej niepewności i uzgadnianie dostępnej formy komunikacji. Nie mylimy znajomości kilku fraz z kompetencjami tłumacza. Celem jest rzetelność i bezpieczeństwo rozmowy, nie imponowanie słownictwem.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Stacja A. Podstawowe zwroty w trzech językach
 
-## Metodyka postępowania — krok po kroku
+| Polski | English | Deutsch |
+|---|---|---|
+| W jakim języku woli Pan/Pani rozmawiać? | Which language would you prefer? | In welcher Sprache möchten Sie sprechen? |
+| Czy potrzebuje Pan/Pani wsparcia językowego? | Would you like language support? | Möchten Sie sprachliche Unterstützung? |
+| Czy mogę wyjaśnić to inaczej? | May I explain that in a different way? | Darf ich das anders erklären? |
+| Czy woli Pan/Pani informację na piśmie? | Would you prefer written information? | Möchten Sie die Information lieber schriftlich erhalten? |
+| Nie rozumiem tego wystarczająco dobrze. | I do not understand this well enough. | Ich verstehe das nicht gut genug. |
+| Muszę najpierw sprawdzić tę informację. | I need to check this information first. | Ich muss diese Information zuerst überprüfen. |
+| Można odmówić lub poprosić o przerwanie. | You can decline or ask me to stop. | Sie können ablehnen oder mich bitten aufzuhören. |
+| Odpowiedź nie została jeszcze potwierdzona. | The answer has not been confirmed yet. | Die Antwort wurde noch nicht bestätigt. |
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Formy niemieckie wykorzystują grzecznościowe „Sie”. Uczestnik odczytuje zdanie, porównuje jego sens w pozostałych kolumnach i wskazuje możliwość doprecyzowania. Nie ocenia się akcentu rodzimego mówiącego ani osobistych doświadczeń językowych. W ostatnim wariancie uczestnik nie zna danego słowa i ma powiedzieć, że potrzebuje pomocy. To ważniejsza umiejętność niż próba znalezienia pozornie przekonującego odpowiednika.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 3. Stacja B. Granica biegłości
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+Fikcyjna karta informuje, że pracownik potrafi wyjaśnić godzinę wizyty po angielsku, ale nie rozumie fachowej wypowiedzi rozmówcy. Właściwe rozwiązanie polega na określeniu granicy i uzgodnieniu właściwego wsparcia językowego. W scenariuszu nie przeprowadzamy rzeczywistej kwalifikacji do usługi. Jeśli potrzebna jest poufna rozmowa, nie zakładamy uprawnienia osoby towarzyszącej do poznania jej treści. Nie wykorzystujemy nieautoryzowanych aplikacji do wpisywania danych zdrowotnych.
 
-## Najczęstsze błędy początkujących
+~~~mermaid
+flowchart TD
+ A[Preferencja jezyka] --> B[Zakres i forma rozmowy]
+ B --> C{Czy przekaz jest zrozumialy?}
+ C -->|Nie| D[Wlasciwe wsparcie jezykowe]
+ D --> B
+ C -->|Tak| E[Odrębne ustalenia w granicach kompetencji]
+~~~
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+Alternatywa: najpierw ustal język i formę. Wyjaśniaj tylko to, co możesz rzetelnie przekazać. Przy trudnościach korzystaj z odpowiedniego wsparcia. Zrozumienie nie jest automatycznie zgodą na czynność.
 
-## Pytania utrwalające
+## 4. Stacja C. Sześć przypadków
 
-1. Omów mechanizmy leżące u podstaw: Wybór języka: najczęściej angielski, opcjonalnie niemiecki. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JN1 | Osoba woli niemiecki, choć zna podstawy angielskiego. | Uszanować preferencję i ustalić właściwą formę wsparcia. |
+| JN2 | Pracownik zna zwroty organizacyjne, ale nie rozumie fachowego pytania. | Przyznać ograniczenie; nie zgadywać znaczenia. |
+| JN3 | Wersja ustna jest zrozumiała, pisemna nie. | Odróżnić język od potrzeb dostępności. |
+| JN4 | Towarzysz chce automatycznie tłumaczyć prywatne informacje. | Ustalić preferencje i właściwą poufną pomoc. |
+| JN5 | „Not confirmed” w przekładzie stało się „potwierdzone”. | Zachować negację i rzeczywisty status. |
+| JN6 | Fikcyjna rozmowa dotyczy nagłego zagrożenia życia. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999; nie odraczać jej dla tłumaczenia ćwiczenia. |
 
-## Słowniczek minimalny
+## 5. Rachunek dokumentacji i samoocena
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+W 16 modelowych kartach 12 wskazuje preferowany język, 10 formę komunikacji, 8 oba pola. Oba: 50%; co najmniej jedno: 14/16 = 87,5%. Dwie karty nie zawierają żadnego. Jest to audyt informacji, nie pomiar biegłości językowej. Po dwa punkty za kartę i cztery za obliczenia oraz wskazanie ograniczenia. H5P zawiera klikaną infografikę, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia i trzy pytania z objaśnieniami. Alternatywa: tabela i opis. Import i renderowanie Moodle wymagają niezależnej próby.
 
----
+## Źródła
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+1. HHS Office of Minority Health. [National CLAS Standards][1], EN.
+2. NHS England. [Improvement framework: community language translation and interpreting services][2], EN.
+
+[1]: https://thinkculturalhealth.hhs.gov/clas/standards
+[2]: https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/
+
+Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Zachowano oznaczenie rekonstrukcji; wcześniejszy szablon procedur masażu zastąpiono materiałem językowym zgodnym z tematem. Recenzja i pilotaż otwarte; cel 2500–3500 słów.
 
 <!-- subch-v2 -->
