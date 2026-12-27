@@ -1,0 +1,71 @@
+::ENDO_FORM_03_04_01_w::W czwórce A0 B1 C2 D3 dwustosunek zadanej konwencji wynosi {
+=4/3#Licznik cztery a mianownik trzy.
+~1#To zwykły stosunek sąsiednich różnic.
+~3/4#To wartość po pojedynczej zamianie argumentów.
+}
+
+::ENDO_FORM_03_04_02_stosunek::Po zmianie f z W zwykły stosunek sąsiednich różnic wynosi {
+=3#Iloraz jednej drugiej i jednej szóstej.
+~1#To poprzednia wartość.
+~4/3#To zachowany dwustosunek.
+}
+
+::ENDO_FORM_03_04_03_niezmiennik::Co zachowuje wspólna niedegenerowana funkcja w przyjętej dziedzinie? {
+=dwustosunek nazwanej czwórki#Czynniki mianowników skracają się.
+~każdą długość#Kontrprzykład W.
+~każdy zwykły stosunek odcinków#W pokazuje zmianę z jednego na trzy.
+}
+
+::ENDO_FORM_03_04_04_kolejnosc::W B2 po uporządkowaniu współrzędnych rosnąco nazwy idą {
+=A D C B#Wartości to minus jeden jedna trzecia jedna druga jeden.
+~A B C D#Sortowanie nie zmienia nazw.
+~B A D C#A jest najmniejszy.
+}
+
+::ENDO_FORM_03_04_05_zamiana::W W zamiana pierwszych dwóch argumentów daje dwustosunek {
+=3/4#Jest odwrotnością 4/3.
+~4/3#To wartość pierwotna i po podwójnej zamianie.
+~1#To zwykły stosunek.
+}
+
+::ENDO_FORM_03_04_06_dwie::W W jednoczesna zamiana A z B i C z D daje {
+=4/3#Dwie zamiany odwracają iloraz dwukrotnie.
+~3/4#To jedna zamiana.
+~0#Nie zanikają różnice.
+}
+
+::ENDO_FORM_03_04_07_dziedzina::Dla h przy p równym 1 mianownik funkcji jest {
+=zerowy#Skończony obraz nie jest określony.
+~jeden#Od p odejmujemy jeden.
+~nieistotny#Warunek dziedziny jest ważny.
+}
+
+::ENDO_FORM_03_04_08_degeneracja::Funkcja j daje wszystkie cztery współrzędne równe 2. Co z R? {
+=nieokreślony#Cztery różne punkty nie zostały zachowane.
+~zero#Mianownik R także jest zero.
+~jeden#Nie wolno przypisać wartości 0/0.
+}
+
+::ENDO_FORM_03_04_09_zapis::C3 ma inne R niż W przy ustalonej korespondencji. Co wynika? {
+=Niezgodność z deklaracją wspólnej funkcji#Wniosek warunkowy.
+~Pewna przyczyna zmiany#Nie wiadomo jak powstał zapis.
+~Nie ma żadnej różnicy#Wartości R są różne.
+}
+
+::ENDO_FORM_03_04_10_odzyskanie::Dla A0 B1 C2 i R równego 4/3 poprawne D wynosi {
+=3#Spełnia równanie i różność punktów.
+~2#To punkt C.
+~1#To punkt B.
+}
+
+::ENDO_FORM_03_04_11_brak::Dla A0 B1 C2 i R równego 2 czy istnieje skończone D? {
+=nie#Równanie prowadzi do sprzeczności.
+~tak D równe 2#Punkt C nie jest różny.
+~tak D równe 4#Podstawienie daje 3/2.
+}
+
+::ENDO_FORM_03_04_12_relacja::Czy sam równy R odtwarza wszystkie współrzędne i ich historię? {
+=nie#W i A3 mają różne współrzędne i równe R.
+~tak#Jedna relacja nie ustala czterech liczb.
+~tylko gdy R wynosi 4/3#W i A3 przeczą temu.
+}
