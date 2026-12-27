@@ -112,6 +112,51 @@ Porównaj dwa fikcyjne opisy. W pierwszym zaznaczono jedynie „informacja przek
 
 Zespoły mają przygotować fikcyjną notatkę, która zawiera tylko informacje niezbędne do wskazanego celu i jasno oznaczone niewiadome. W razie wątpliwości o podstawę udostępnienia wskazują właściwą rolę do konsultacji, zamiast samodzielnie przesądzać zakres praw. Nie wykorzystują historii znajomych, zdjęć ani nagrań. Zaliczenie obejmuje rzetelność źródła, jasną komunikację, właściwe reagowanie na zagrożenie i poszanowanie prywatności. Nie jest uprawnieniem zawodowym. Zachowany animowany H5P pozostaje powtórzeniem zasad bezpieczeństwa, nowe karty służą osobnej analizie tekstu.
 
+## 11. Pracownia H — bezpieczne przekazanie odpowiedzialności i zamknięcie pętli komunikacji
+
+[AHRQ TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [10] opisuje sposób sprawdzania, czy przekazana informacja została właściwie zrozumiana. [Przegląd narzędzi komunikacyjnych TeamSTEPPS](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html) [11] ujmuje przekazanie opieki w powiązaniu z informacją, odpowiedzialnością i potwierdzeniem odbiorcy. W pracowni nie przeprowadzamy rzeczywistego przekazania pacjenta i nie przyznajemy uczestnikom kompetencji klinicznych. Ćwiczenie dotyczy obiegu fikcyjnych komunikatów organizacyjnych. Nie opóźnia się pilnej pomocy przy realnym zagrożeniu w celu przeprowadzenia pełnego ćwiczenia komunikacyjnego. W zagrożeniu życia lub zdrowia właściwe są 112/999 i instrukcje dyspozytora.
+
+### 11.1. Trzy etapy potwierdzenia
+
+W fikcyjnym centrum edukacyjnym prowadzący informuje właściwą rolę organizacyjną, że sala numer B nie jest gotowa do zajęć z powodu wskazanego w karcie problemu. Odbiorca odpowiada: „Rozumiem, że sala A ma pozostać niedostępna”. Nadawca wychwytuje pomyłkę: chodzi o salę B. Po korekcie odbiorca powtarza właściwy sens, a nadawca potwierdza zgodność. Dopiero wtedy możemy zaznaczyć, że komunikat dotyczący sali B został zrozumiany. Nadal nie potwierdzono usunięcia problemu, nie upoważniono do uruchomienia sali i nie wykonano żadnego świadczenia.
+
+```mermaid
+flowchart TD
+ A[Przekaż konkretną informację] --> B[Odbiorca potwierdza rozumienie]
+ B --> C{Czy znaczenie jest zgodne?}
+ C -->|Nie| D[Wyjaśnij różnicę]
+ D --> B
+ C -->|Tak| E[Potwierdź zgodność komunikatu]
+ E --> F[Osobno zapisz stan działania]
+```
+
+Alternatywa tekstowa: nadawca podaje informację, odbiorca przedstawia jej znaczenie, nadawca koryguje pomyłki, potwierdza zrozumienie i osobno sprawdza stan wykonania. Diagram służy ćwiczeniu, nie zastępuje procedury przekazywania dokumentacji klinicznej.
+
+## 12. Pracownia I — kontrola odpowiedzialności, zakresu i ciągłości
+
+| Karta | Modelowy problem | Kierunek korekty |
+|---|---|---|
+| BP19 | Otrzymano automatyczny status wysłano, bez odpowiedzi właściwej osoby. | Nie utożsamiać wysłania z potwierdzeniem odbioru. |
+| BP20 | Odbiorca powtórzył nieprawidłowy identyfikator sali. | Sprostować i uzyskać potwierdzenie prawidłowej informacji. |
+| BP21 | Przyjęto informację o problemie, ale nie ustalono odpowiedzialności za dalszą kontrolę. | Rozróżnić odbiór od przyjęcia zadania i wskazać właściwe role. |
+| BP22 | Prowadzący uznał zamkniętą pętlę za dowód naprawy. | Osobno potwierdzić wykonanie i ocenę skutków. |
+| BP23 | Do komunikatu o fikcyjnej sali dodano rzeczywiste dane pacjenta. | Nie wykorzystywać danych zdrowotnych; ograniczyć informację do celu. |
+| BP24 | W rzeczywistej sytuacji osoba jest zagrożona, ale ktoś chce najpierw zakończyć dokumentowanie. | Natychmiastowa właściwa pomoc, bez zwłoki. |
+
+### 12.1. Karta przekazania
+
+Uczestnik przygotowuje cztery pola dla nieszkodliwego przypadku organizacyjnego: co stwierdzono; czego nie ustalono; do kogo należy przekazać informację; jaki jest stan potwierdzenia i dalszego działania. Nie zapisuje prywatnych danych ani nie tworzy historii rzeczywistego pacjenta. Drugi czytelnik poszukuje niejednoznacznych identyfikatorów i niepotwierdzonych czynności. Nie ocenia intencji autora i nie uznaje poprawnej notatki za dowód poprawnego postępowania klinicznego.
+
+W zmyślonym rejestrze 12 komunikatów dziewięć ma potwierdzenie odbioru, a sześć z tych dziewięciu również potwierdzenie rozumienia zgodnego z intencją nadawcy. Udziały to 9/12 = 75%, 6/12 = 50% i 6/9 ≈ 66,7%. Pozostałe trzy odebrane komunikaty wymagają wyjaśnienia tego, czy zostały zrozumiane. Nie znamy skutku dalszych działań, nie mamy danych klinicznych. Prowadzący prosi o neutralne sprostowanie zapisów, bez przypisywania winy.
+
+Kryterium wykonania: trafny opis pola i statusu, zachowanie poufności, poprawne trzy rachunki, brak nieuprawnionej kwalifikacji lub odraczania pomocy i rozróżnienie między zrozumieniem a wykonaniem. Ocena ma charakter szkoleniowy. Zachowany animowany H5P służy powtórzeniu zasad bezpieczeństwa; ćwiczenie komunikacyjne nie zmienia jego pytań i nie zastępuje procedur.
+
+### 12.2. Dwie różne bariery organizacyjne
+
+Przygotuj dwie karty fikcyjnego stanowiska. Pierwsza opisuje brak potwierdzenia gotowości pomieszczenia do zajęć, druga brak aktualnego uzgodnienia, kto odpowiada za jego kontrolę. W obu kartach nadawca może przekazać poprawny komunikat, jednak samo zrozumienie treści nie rozwiązuje problemu. Uczestnik wskazuje właściwą rolę do weryfikacji warunków oraz odróżnia własne uprawnienia od odpowiedzialności osoby zajmującej się organizacją. Nie przeprowadza rzeczywistej kontroli wyposażenia medycznego i nie uruchamia urządzeń.
+
+W modelu A odpowiedzialna osoba potwierdziła sprawdzenie, lecz zapis nie zawiera informacji o wyniku. Nie oznaczamy automatycznie „gotowe”. W modelu B potwierdzono poprawienie zapisu, ale nie wiadomo, czy usunięto problem, którego dotyczył. Ocena gotowości wymaga tego, co należy do właściwych procedur, nie samego komunikatu tekstowego. Prowadzący prosi o przygotowanie dwóch neutralnych statusów oraz pytania do osoby uprawnionej do dalszej kontroli. Jeżeli w realnej sytuacji występuje zagrożenie, działanie należy przerwać i zapewnić właściwą pomoc. Nie jest to ćwiczenie klinicznej oceny pacjenta i nie zmienia warunków formalnego uzyskania kwalifikacji.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -126,6 +171,9 @@ Zespoły mają przygotować fikcyjną notatkę, która zawiera tylko informacje 
 8. RPP. [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych), PL.
 9. RPP. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL. Odsyłacze [7–9] odczytano 27.12.2026.
 
-Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Grafikę i ćwiczenia opracowano autorsko. Materiał w rozbudowie do minimum 2500 słów; recenzja i pilotaż Moodle pozostają otwarte.
+10. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN.
+11. AHRQ. [Overview of Key Concepts and Tools](https://www.ahrq.gov/teamstepps-program/curriculum/communication/overview/index.html), EN.
+
+Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Grafikę i ćwiczenia opracowano autorsko. Osiągnięto minimalny cel 2500 słów; recenzja i pilotaż Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
