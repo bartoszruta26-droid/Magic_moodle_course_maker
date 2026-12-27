@@ -167,6 +167,33 @@ Drugi model: wszystkie figury kategorii L mają cztery boki; X ma cztery boki; z
 
 Zespół A układa fikcyjny argument dotyczący organizacji biblioteki. Zespół B zapisuje przesłanki i wniosek, następnie prosi A o potwierdzenie, czy właściwie odtworzył sens. Dopiero wtedy proponuje kontrprzykład lub wskazuje brak danych. Jeżeli autor skoryguje własną przesłankę, zachowujemy obie wersje, nie przedstawiamy korekty jako dowodu złej woli. Ocena dotyczy zgodności rekonstrukcji, jakości uzasadnienia i umiejętności przyjęcia sprostowania. Nie ocenia się poglądów osobistych. H5P wcześniejszej mapy uzasadnienia pozostaje bez zmian; te karty stanowią jej alternatywne rozszerzenie.
 
+## Pracownia IV — rozbieżność pozorna i rzeczywista
+
+W dwóch wypowiedziach może występować sprzeczność tylko pozorna, ponieważ autorzy użyli różnych znaczeń słowa, odnoszą się do innych czasów lub przyjęli odmienne kryterium. Przed rozstrzyganiem sporu warto wskazać zdania, których prawdziwość rzeczywiście jest przedmiotem kontrowersji. Nie chodzi o uznanie każdego poglądu za równie uzasadniony, lecz o stworzenie warunków do rzetelnej oceny. [OpenStax, Reading Philosophy 2.5](https://openstax.org/books/introduction-philosophy/pages/2-5-reading-philosophy) omawia zasadę życzliwej interpretacji, czyli dążenie do odczytania stanowiska w jego możliwie racjonalnej postaci. Zasada nie nakazuje uznania stanowiska za prawdziwe ani dopisywania rozmówcy przesłanek, których nigdy nie wyraził.
+
+W perspektywie katolickiej [Dignitatis humanae, nr 1–3](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html) łączy godność człowieka i wolność w poszukiwaniu prawdy religijnej. Należy odróżniać normy wolności religijnej od reguł analizy argumentu. Dydaktycznie oznacza to, że uczestnik może przedstawić obiekcję lub zawiesić sąd bez konieczności publicznego ujawniania osobistych przekonań. Szacunek dla osoby nie wymaga rezygnacji z krytycznej oceny argumentu.
+
+### Stacja 11. Cztery elementy porównania
+
+Dwie fikcyjne wypowiedzi dotyczą biblioteki: „W sobotę jest zamknięta” oraz „W sobotę można wypożyczać książki”. Pierwsza osoba odnosi się do budynku, druga do elektronicznego katalogu; godziny nie zostały podane. Zanim uznamy wypowiedzi za sprzeczne, zapiszemy przedmiot, definicję czynności, czas i warunki. Wniosek modelowy brzmi: „Obie wypowiedzi mogą dotyczyć różnych usług, nie mamy danych do rozstrzygnięcia”. Jeśli natomiast tekst drugi explicite stwierdza dostępność tego samego budynku w tej samej godzinie, rozbieżność wymaga dalszej weryfikacji. Nie rozstrzygamy na podstawie sympatyczności autorów.
+
+### Stacja 12. Sześć kart rozbieżności
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PN19 | „Wszyscy obecni odpowiedzieli”, ale raport obejmuje wszystkich zapisanych. | Rozróżnić populacje odniesienia; sprawdzić, czy oba zdania mogą być prawdziwe. |
+| PN20 | „Wolny” oznacza bezpłatny w jednej rozmowie, a dostępny do wykorzystania w drugiej. | Ustalić definicje; bezpłatność nie przesądza licencji. |
+| PN21 | Dwie wypowiedzi o tej samej sali odnoszą się do różnych tygodni. | Zestawić daty, nie przypisywać sprzeczności bez porównania warunków. |
+| PN22 | Jeden model ocenia jakość tekstu, drugi długość. | Oddzielić kryteria, nie utożsamiać większej liczby słów z lepszą argumentacją. |
+| PN23 | Rozmówca odmawia ujawnienia praktyk religijnych. | Uszanować granicę; rozważać publicznie podane argumenty. |
+| PN24 | Obie strony używają tej samej definicji, czasu i przedmiotu, ale twierdzą P oraz nie-P. | Rozpoznać rzeczywistą sprzeczność twierdzeń; uzasadnienie wymaga dalszej oceny. |
+
+### Stacja 13. Zapis warunku i zakresu
+
+W dodatkowym ćwiczeniu jedna osoba zapisuje stanowisko „kurs jest dostępny” i trzy możliwe znaczenia słowa dostępny: możliwość zapisania się, brak opłaty albo przystosowanie materiału do potrzeb odbiorcy. Druga tworzy pytanie do źródła odpowiedniego dla każdego znaczenia: rejestr zapisów, cennik i opis dostępności. Nie traktujemy odpowiedzi na jedno z pytań jako rozstrzygnięcia pozostałych. Na końcu uczestnik zapisuje, które znaczenie przyjął, dlaczego i jakie informacje musiałby jeszcze uzyskać. Dzięki temu krytyka sądu nie staje się krytyką osoby.
+
+Na 18 modelowych kartach zespół oznaczył 12 rozbieżności jako możliwe do wyjaśnienia różnicą zakresu, 4 jako dotyczące tego samego sądu i 2 jako nieustalone. Dla całego zestawu udziały wynoszą odpowiednio 66,7%, 22,2% i 11,1%. Te wzajemnie rozłączne kategorie opisują sposób uporządkowania umownych kart, a nie prawdziwość twierdzeń. Nie należy usuwać kart nieustalonych z mianownika bez jawnego wskazania innego pytania. Po dwa punkty za sześć kart PN19–24 i cztery za uzasadnienie zakresu rachunku. Dodatkowe cztery punkty za rekonstrukcję dwóch odmiennych znaczeń przykładu biblioteki. Karty są fikcyjne, bez publicznych deklaracji wiary; zachowujemy dotychczasowe zasady zaliczenia kursu. H5P mapy uzasadnienia pozostaje dostępne jako wcześniejszy warsztat, bez zmiany jego zawartości.
+
 ## Źródła
 
 - Tomasz z Akwinu, *Summa theologiae*, I q.16, a. 1–2, 8, [tekst angielski](https://www.newadvent.org/summa/1016.htm); [wydanie w Project Gutenberg](https://www.gutenberg.org/cache/epub/17611/pg17611-images.html). Odsyłacze do lektury, bez kopiowania przekładu.
@@ -175,6 +202,8 @@ Zespół A układa fikcyjny argument dotyczący organizacji biblioteki. Zespół
 - UNESCO. [Evaluation of Academic and Scientific Information](https://www.unesco.org/mil4teachers/en/module3/unit3), EN; materiał edukacyjny, odsyłacz bez reprodukcji.
 - OpenStax. [Introduction to Philosophy 5.3 Arguments](https://openstax.org/books/introduction-philosophy/pages/5-3-arguments), [5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN; tylko odsyłacz do wydawcy.
 - Jan Paweł II. [Fides et ratio](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), 14.09.1998, EN, dokument nauczania Kościoła.
+- Sobór Watykański II. [Dignitatis humanae, 1–3](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_decl_19651207_dignitatis-humanae_en.html), EN.
+- OpenStax. [Introduction to Philosophy: Reading Philosophy 2.5](https://openstax.org/books/introduction-philosophy/pages/2-5-reading-philosophy), EN, odsyłacz do wydawcy.
 - Weryfikacja odsyłaczy: 27.12.2026.
 
 ---
