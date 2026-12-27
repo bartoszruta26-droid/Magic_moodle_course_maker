@@ -1,0 +1,3 @@
+# Multimedia 2.4
+
+[Interaktywne H5P: cztery pola wywiadu](cztery_pola_wywiadu.h5p). Autorska abstrakcyjna infografika, cztery hotspoty, animacja GIF 4 klatki/3,2 s bez zapętlenia i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: [rozdział i karty RF1–6](../../2_4_wywiad_rodzinny_i_srodowiskowy.md). Plik content-only, zależności w manifeście, renderowanie nieprzetestowane. [WHO ICF](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/) i [CDC](https://www.cdc.gov/family-health-history/about/) – EN, źródła instytucjonalne, wyłącznie odsyłacze. Data sprawdzenia 27.12.2026.

@@ -30,6 +30,8 @@
 
 ### 2.4. Wywiad rodzinny i środowiskowy
 
+[Teoria i ćwiczenia](2_4_wywiad_rodzinny_i_srodowiskowy.md) · [Media i H5P](modul-02/02-04/media.md)
+
 ### 2.5. Wywiad farmakologiczny i infekcyjny
 
 ### 2.6. Objawy ogólnoustrojowe i czerwone flagi
