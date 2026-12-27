@@ -66,6 +66,31 @@ Alternatywa tekstowa: najpierw ustal zadanie i zagrożenie, opisz potrzebne info
 
 Za sześć kart po dwa punkty, cztery za obliczenia oraz cztery za rozróżnienie odpowiedzialności i statusów. Uczestnik może wykonać zadanie ustnie lub pisemnie; nie ujawnia danych prawdziwej placówki. [H5P: cztery pola oceny ryzyka](01_02_02_cztery_pola_ryzyka.h5p) zawiera klikaną infografikę, animację czteroklatkową bez zapętlenia, porównanie obrazów i trzy pytania decyzyjne. Alternatywa tekstowa: tabela RZ1–6. Import i dostępność H5P w Moodle wymagają testu.
 
+## 7. Hierarchia zapobiegania i konsultacja pracowników
+
+Ryzyko zawodowe ocenia się w kontekście konkretnej pracy, a działania profilaktyczne nie powinny sprowadzać się do rozdania środków ochrony indywidualnej. [PIP – Środki ochrony indywidualnej][4] wskazuje, że stosuje się je w sytuacjach, w których zagrożenia nie można uniknąć albo wystarczająco ograniczyć za pomocą organizacji pracy lub ochrony zbiorowej. Właściwy dobór i obowiązki pracodawcy wynikają z aktualnych przepisów i oceny warunków pracy. Nie proponujemy doboru konkretnego wyposażenia na podstawie fikcyjnego rysunku gabinetu.
+
+Zgodnie z [PIP – Ocena ryzyka zawodowego][2], art. 237¹¹a § 1 pkt 2 Kodeksu pracy odnosi się do konsultacji dotyczących oceny ryzyka i informacji o nim. Sama obecność podpisu pracownika na formularzu nie wykazuje, że odbyła się rzeczywista konsultacja i rozpatrzono zgłoszone problemy. Konsultacja nie jest przeniesieniem odpowiedzialności pracodawcy na pracownika. Informacja powinna odpowiadać rzeczywistym czynnościom i warunkom. W przypadkach nowych warunków organizacyjnych nie należy automatycznie uznawać dawnej oceny za właściwą. Zasady te stosujemy w ćwiczeniu dokumentacyjnym, nie w ramach rzeczywistej oceny BHP.
+
+### Stacja D. Model trzech rozwiązań
+
+Prowadzący przekazuje fikcyjny opis zagrożenia komunikacyjnego. Wariant A polega na zmianie organizacji przejścia, wariant B przewiduje dodatkową informację, wariant C jedynie wpisuje „stosować ostrożność”. Uczestnik porównuje kategorie działań i wskazuje, że samo ostrzeżenie nie jest równoznaczne z usunięciem zagrożenia. Nie wybiera konkretnego sposobu zabezpieczenia dla prawdziwego stanowiska. W modelu zapisuje pytania dla osoby odpowiedzialnej i kryterium sprawdzenia realizacji. Jeśli pracownik zgłosił, że wybrane rozwiązanie utrudnia bezpieczne zadanie, należy zachować jego uwagę jako element konsultacji, bez przypisywania winy.
+
+### Stacja E. Sześć przypadków praktycznych
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| RZ7 | W projekcie pominięto możliwość usunięcia zagrożenia i opisano wyłącznie ochronę indywidualną. | Wskazać konieczność rozważenia innych właściwych rozwiązań. |
+| RZ8 | Podpis odbioru dokumentu uznano za dowód konsultacji. | Rozdzielić poinformowanie, konsultację i decyzję. |
+| RZ9 | Zgłoszenie pracownika pozostaje bez udokumentowanej odpowiedzi. | Zachować otwarte pytanie i skierować do odpowiedzialnej roli. |
+| RZ10 | Po zmianie organizacji wykorzystywana jest karta starszej wersji. | Sprawdzić aktualność właściwej oceny, nie przepisywać wyniku automatycznie. |
+| RZ11 | Plan profilaktyczny ma termin, lecz nie wskazuje odpowiedzialnej osoby. | Wskazać nieuzgodnioną odpowiedzialność i potrzebę uzupełnienia. |
+| RZ12 | Działanie wdrożono, ale nie odnotowano kontroli jego skuteczności. | Rozróżnić wdrożenie i weryfikację, nie uznać ryzyka za usunięte. |
+
+### Stacja F. Macierz konsultacji i realizacji
+
+W zbiorze 25 fikcyjnych działań 19 zawiera zapis konsultacji, 17 potwierdzenie realizacji, 14 oba pola. Oba: 56%; co najmniej jedno: 22/25 = 88%; trzy nie mają żadnego. Tylko konsultację opisano w pięciu kartach, tylko realizację w trzech. Ocena rachunku nie jest oceną ryzyka ani potwierdzeniem zgodności rzeczywistego pracodawcy z prawem. W modelu warto przypisać każdemu brakowi osobę odpowiedzialną, nie wymyślać dat ani wyników. Po dwa punkty za RZ7–12, cztery za obliczenia oraz dwa za wyjaśnienie hierarchii działań. H5P pozostaje powiązany z wcześniejszym warsztatem, a tabela jest uzupełnieniem tekstowym.
+
 ## Źródła
 
 1. Kodeks pracy. [Tekst jednolity ogłoszony 1.09.2026, Dz.U. 2026 poz. 1245, art. 226](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text/I/D20261245.pdf#page=82), PL.
@@ -74,6 +99,9 @@ Za sześć kart po dwa punkty, cztery za obliczenia oraz cztery za rozróżnieni
 
 [1]: https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text/I/D20261245.pdf#page=82
 [2]: https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego
+4. PIP. [Środki ochrony indywidualnej](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/srodki-ochrony-indywidualnej/), PL; sprawdzono 27.12.2026.
+
 [3]: https://oira.osha.europa.eu/en/how-carry-out-risk-assessment
+[4]: https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/srodki-ochrony-indywidualnej/
 
 Sprawdzono 27.12.2026. Odsyłacze bez reprodukcji materiałów źródłowych. Usunięto szablon nieadekwatnych technik masażu z podrozdziału dotyczącego przepisów. Dalsze pogłębienie, niezależna weryfikacja prawna, BHP i Moodle pozostają otwarte.
