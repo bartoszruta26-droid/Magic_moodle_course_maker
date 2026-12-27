@@ -82,6 +82,39 @@ W fikcyjnej karcie zapisano, że osoba deklaruje samodzielne przygotowanie posi�
 
 W 25 umownych kartach 16 ma opis źródła, 14 kontekst wykonania, 10 obydwa pola. Udziały: 64%, 56% i 40%. Co najmniej jedno pole: 20/25 = 80%; pięć nie ma żadnego. To audyt kart, nie pomiar funkcjonowania osób. Dwa punkty za każdą kartę RD7–12, cztery za obliczenia oraz nazwanie ograniczenia. Animowana mapa wcześniejszego ćwiczenia pozostaje bez zmian. Nowe karty stanowią jej alternatywne tekstowe rozszerzenie. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
 
+## 7. Pracownia E. Udostępnianie dokumentacji i ochrona informacji
+
+Rzetelne udokumentowanie świadczenia oznacza, że później można bezpiecznie udostępnić właściwe informacje osobie uprawnionej. [Rzecznik Praw Pacjenta – sposób pozyskania dokumentacji][6] opisuje uprawnienia pacjenta i osoby przez niego upoważnionej oraz różne formy udostępnienia. Prawo dostępu nie jest równocześnie zezwoleniem na swobodne przesyłanie danych do dowolnej osoby. Przy udostępnianiu elektronicznym należy uwzględnić bezpieczny kanał oraz weryfikację odbiorcy zgodnie z odpowiednią procedurą. [RPP – udostępnianie wyników drogą elektroniczną][7] zwraca uwagę na szczególną ochronę informacji o zdrowiu. Nie ustalamy w kursie podstawy prawnej konkretnego przetwarzania danych, zakresu upoważnienia prawdziwej osoby ani nie dokonujemy rzeczywistego udostępnienia.
+
+### Stacja E1. Rozdziel cztery pytania
+
+| Pole | Pytanie do fikcyjnego wniosku | Typowy błąd |
+|---|---|---|
+| Uprawniona rola | Czy znany jest status osoby wnioskującej? | Uznanie każdego członka rodziny za uprawnionego |
+| Zakres | O jakie dokumenty osoba wystąpiła? | Przekazanie dokumentów niezwiązanych z wnioskiem |
+| Kanał | Czy sposób udostępnienia jest bezpieczny i właściwy? | Publiczny odsyłacz do danych medycznych |
+| Status | Czy udostępnienie rzeczywiście nastąpiło? | Utożsamianie przygotowanej kopii z przekazaniem |
+
+Wzorcowa modelowa notatka brzmi: „Wniosek dotyczy określonej części dokumentacji; status uprawnienia i bezpieczny sposób przekazania wymagają potwierdzenia przez właściwy podmiot”. Nie oznacza odmowy ani decyzji o udostępnieniu.
+
+### Stacja E2. Sześć przypadków o prywatności
+
+| Karta | Sytuacja fikcyjna | Odpowiedź i uzasadnienie |
+|---|---|---|
+| RD13 | Pacjent prosi o dotychczasowe wyniki, choć opis leczenia jeszcze trwa. | Nie utożsamiać trwającej opieki z brakiem prawa dostępu; przekazać wniosek właściwemu podmiotowi. |
+| RD14 | Osoba podaje, że jest krewnym, bez informacji o uprawnieniu. | Nie przekazywać dokumentacji na podstawie samego pokrewieństwa; ustalić właściwą rolę. |
+| RD15 | Wniosek zgłosiła osoba upoważniona, jednak zakres nie jest jasny. | Zweryfikować zakres u właściwego podmiotu, nie tworzyć dodatkowych wymogów przez domysł. |
+| RD16 | Zrzut z systemu obejmuje też obce karty. | Nie kopiować go do materiału edukacyjnego; w ćwiczeniu użyć wyłącznie danych syntetycznych. |
+| RD17 | Przygotowano modelowy plik, ale nie odnotowano przekazania. | Status „przygotowano”; nie stwierdzać dostarczenia. |
+| RD18 | Fikcyjna notatka opisuje zagrożenie zdrowia, a pracownik skupia się na formularzu. | W prawdziwym nagłym zagrożeniu natychmiast wezwać właściwą pomoc; dokumentowanie nie zastępuje działań ratunkowych. |
+
+### Stacja E3. Kontrola śladu informacji
+
+Uczestnik przygotowuje neutralną, fikcyjną kartę z identyfikatorem wniosku, zakresem, statusem i odpowiedzialną rolą. Nie wykorzystuje numerów PESEL, dat urodzenia, adresów, dokumentów zdrowotnych ani prawdziwych kontaktów. Prowadzący ocenia dwa punkty za każdą kartę RD13–18 i cztery za rozróżnienie czterech pól. Zachowano mapę H5P wcześniejszych warstw dokumentacyjnych; nowa tabela jest samodzielnym ćwiczeniem tekstowym, nie instrukcją obsługi realnego systemu.
+
+[6]: https://www.gov.pl/web/rpp/sprawdz-w-jaki-sposob-mozna-pozyskac-dokumentacje-medyczna
+[7]: https://www.gov.pl/web/rpp/dokumentacja-medyczna-udostepnianie-wynikow-badan-droga-elektroniczna-e-mail
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL.
@@ -90,5 +123,8 @@ W 25 umownych kartach 16 ma opis źródła, 14 kontekst wykonania, 10 obydwa pol
 
 4. WHO. [Towards a common language for functioning, disability and health: ICF](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf), s. 11–12, EN.
 5. Rzecznik Praw Pacjenta. [Elektroniczna Dokumentacja Medyczna może zwiększyć bezpieczeństwo pacjenta](https://www.gov.pl/web/rpp/elektroniczna-dokumentacja-medyczna-moze-zwiekszyc-bezpieczenstwo-pacjenta), PL.
+
+6. RPP. [Sprawdź, w jaki sposób można pozyskać dokumentację medyczną](https://www.gov.pl/web/rpp/sprawdz-w-jaki-sposob-mozna-pozyskac-dokumentacje-medyczna), PL.
+7. RPP. [Udostępnianie wyników badań drogą elektroniczną](https://www.gov.pl/web/rpp/dokumentacja-medyczna-udostepnianie-wynikow-badan-droga-elektroniczna-e-mail), PL.
 
 Odczytano 27.12.2026. Odsyłacze do źródeł, bez kopiowania obcych materiałów.
