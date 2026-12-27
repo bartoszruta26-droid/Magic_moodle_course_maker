@@ -104,6 +104,49 @@ Fikcyjny rejestr obejmuje 12 zgłoszeń dotyczących ośmiu różnych zagadnień
 
 [HSE – Learning organisations](https://www.hse.gov.uk/Humanfactors/topics/learning.htm) [7] zwraca uwagę na różnicę między odnotowaniem wniosków ze zdarzenia a ich wdrożeniem. Jest to przykład praktyki organizacyjnej z Wielkiej Brytanii, nie przepis polski. W ćwiczeniu jedna osoba opisuje raport, druga sprawdza poprawność mianownika i rozróżnienie stanów. Nie rozstrzygamy faktycznego zdarzenia powypadkowego. Przyznajemy po punkcie za rozpoznanie błędu i uzasadnienie, maks. 12 dla kart C1–C6. Zapis nie stanowi orzeczenia o bezpiecznym stanowisku.
 
+
+## Stacja D — informacja o zagrożeniu dostępna dla trzech grup osób
+
+Bezpieczna organizacja nie kończy się na umieszczeniu ostrzeżenia na drzwiach. Informacja powinna odpowiadać rzeczywistym potrzebom pracowników, osób korzystających z usług i osób trzecich. [HSE – Safety critical communications](https://www.hse.gov.uk/Humanfactors/topics/communications.htm) [8] opisuje znaczenie dostępu do informacji potrzebnej podczas poruszania się w środowisku pracy także dla gości i wykonawców. [EU-OSHA – Workers with disabilities](https://oshwiki.osha.europa.eu/pl/themes/workers-disabilities) [9] podkreśla potrzebę uwzględnienia różnorodnych warunków pracy oraz dostosowania miejsca pracy, wyposażenia i szkoleń. Źródła mają charakter pomocniczy do krytycznej lektury, nie są polską instrukcją ewakuacji lub oceną stanu zdrowia. Nie przypisujemy człowiekowi ryzyka tylko na podstawie niepełnosprawności; analizujemy warunki, przeszkody i zadania.
+
+### D1. Projekt informacji w modelowym miejscu pracy
+
+Uczestnik otrzymuje plan papierowego gabinetu, z zaznaczoną poczekalnią i stanowiskiem niedostępnym. Prowadzący dołącza trzy karty: pracownik rozpoczyna zmianę; osoba korzystająca z usług nie może odczytać drobnej informacji; zewnętrzny dostawca pojawia się po zmianie organizacji przejścia. Nie zakłada się żadnych właściwości biologicznych uczestników. Wskaż, komu potrzeba informacji, jakiego działania dotyczy ograniczenie i kto odpowiada za jego potwierdzenie. Projekt komunikatu jest ćwiczeniem, nie zmianą oznakowania realnego budynku. Nie tworzymy przeszkód ani nie przeprowadzamy prób ewakuacji osób.
+
+| Odbiorca | Informacja modelowa | Co sprawdzić |
+|---|---|---|
+| Pracownik | Stanowisko A pozostaje niedostępne. | Czy zna konkretny zakres wyłączenia i odbiorcę zgłoszenia? |
+| Osoba korzystająca z usługi | Zmieniło się miejsce spotkania. | Czy informacja jest dla niej dostępna i czy alternatywa jest rzeczywiście zapewniona? |
+| Osoba trzecia | Zwykła trasa jest niedostępna. | Czy otrzymała adekwatną, zatwierdzoną informację o alternatywie? |
+
+Zapisz wersję komunikatu krótszą i dłuższą, obie zawierające ten sam istotny sens. Krótsza nie może pomijać ograniczenia. Dłuższa nie powinna ujawniać prywatnych danych, z których nie wynika nic istotnego dla odbiorcy. W ćwiczeniu oznaczenia stanowisk są fikcyjne. W rzeczywistej placówce za prawidłowe oznaczenie i organizację bezpieczeństwa odpowiadają osoby właściwe dla danego zakresu, zgodnie z przepisami i lokalną procedurą.
+
+### D2. Sprawdzenie zrozumienia bez oceniania osoby
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| D1 | Ostrzeżenie istnieje wyłącznie w formie małego tekstu. | Sprawdzić dostępność dla odbiorców i zapewnić równoważny przekaz. |
+| D2 | Osoba trzecia nie otrzymała zmienionej informacji. | Uwzględnić jej drogę kontaktu, bez ujawniania danych innych osób. |
+| D3 | Preferencję komunikacji zinterpretowano jako niedostateczne zaangażowanie. | Odróżnić potrzebę od niepotwierdzonej oceny człowieka. |
+
+## Stacja E — przekazanie otwartych problemów między zmianami
+
+[HSE – Shift handover](https://www.hse.gov.uk/Humanfactors/topics/shift-handover.htm) [10] wskazuje, że przekazanie istotnych informacji między zmianami ma znaczenie dla ciągłości bezpiecznej pracy. Osoba rozpoczynająca zmianę nie zna automatycznie decyzji podjętych wcześniej. Nie wystarczy wysłać wiadomości, jeżeli nie wiadomo, czy właściwy odbiorca ją odebrał i rozumie zakres. W kursowej symulacji nie dokonujemy zmian w rzeczywistym grafiku i nie wydajemy zgody na ponowne użytkowanie.
+
+Prowadzący rozdziela role nadawcy, odbiorcy i osoby sprawdzającej. Nadawca odczytuje z karty identyfikator stanowiska, status problemu, czas oraz aktualne ograniczenie. Odbiorca odtwarza sens, a w razie różnicy uczestnicy porównują zapis. Wysłanie informacji, przyjęcie odpowiedzialności i wykonanie jej są odrębnymi zdarzeniami. Nie oznaczamy automatycznie wszystkich trzech jako zakończonych.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| E1 | Wysłano informację o wyłączeniu, brak odbioru. | Status odbioru niepotwierdzony; dalsza odpowiedzialność wymaga ustalenia. |
+| E2 | Wpis z poprzedniej zmiany ma status „naprawiono”, lecz brak potwierdzenia przez właściwą osobę. | Nie ogłaszać przywrócenia bezpieczeństwa. |
+| E3 | Odbiorca potwierdził przyjęcie, lecz wciąż istnieje zadanie. | Rozdzielić odbiór od faktycznego wykonania; nie zamykać sprawy na podstawie samego odbioru. |
+
+### E.1. Rachunek kompletności przekazania
+
+W rejestrze 18 fikcyjnych przekazań 15 zawiera potwierdzenie odbioru. Spośród 15 odebranych 12 ma potwierdzony właściwy sens informacji. Odbiór w całym zbiorze: 15/18 = 83,33%; zgodność wśród odebranych: 12/15 = 80%; potwierdzona zgodność w całym zbiorze: 12/18 = 66,67%. Trzy z odebranych pozostają bez potwierdzenia zgodności; trzy pozostałe bez potwierdzonego odbioru. Nie wynika z tego liczba usuniętych zagrożeń. Każde z trzech pytań ma określony mianownik.
+
+Zaliczenie stacji D i E obejmuje sześć kart po dwa punkty oraz trzy punkty za poprawne proporcje. Nie jest oceną zdolności do wykonywania zawodu ani faktycznego poziomu BHP. Przy rzeczywistym zagrożeniu pierwszeństwo ma odpowiednia natychmiastowa pomoc, nie ukończenie przekazania. Nie wykonujemy żadnych rzeczywistych napraw, pomiarów, transportu ani prób medycznych. Zachowana interaktywna mapa przypomina zasadę potrójnej ochrony.
+
 ## Źródła
 
 1. [Państwowa Inspekcja Pracy — kiedy pracownik ma prawo powstrzymać się od wykonywania pracy?](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy) (PL; instytucjonalne wyjaśnienie art. 210).
@@ -114,6 +157,10 @@ Fikcyjny rejestr obejmuje 12 zgłoszeń dotyczących ośmiu różnych zagadnień
 5. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
 6. EU-OSHA. [Hierarchy of prevention and control measures](https://oshwiki.osha.europa.eu/en/themes/hierarchy-prevention-and-control-measures), EN.
 7. HSE. [Learning organisations](https://www.hse.gov.uk/Humanfactors/topics/learning.htm), EN; odsyłacze bez kopiowania grafik.
+
+8. HSE. [Safety critical communications](https://www.hse.gov.uk/Humanfactors/topics/communications.htm), EN.
+9. EU-OSHA. [Workers with disabilities](https://oshwiki.osha.europa.eu/pl/themes/workers-disabilities), EN, odsyłacz w serwisie z polską ścieżką językową.
+10. HSE. [Shift handover](https://www.hse.gov.uk/Humanfactors/topics/shift-handover.htm), EN. Źródła 8–10 sprawdzone 27.12.2026, bez reprodukcji materiału.
 
 *Weryfikacja odsyłaczy 27.12.2026. Potrzebna recenzja prawna i BHP; nie przeprowadzono zajęć z osobami ani importu Moodle.*
 
