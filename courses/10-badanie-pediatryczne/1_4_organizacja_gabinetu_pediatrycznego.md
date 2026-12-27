@@ -140,6 +140,46 @@ W 25 umownych kartach 20 zawiera potwierdzenie bieżącej wersji informacji, 18 
 [7]: https://www.who.int/publications/i/item/9789241565554
 [8]: https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245#page=1
 
+## Pracownia M–O — informowanie w trakcie oczekiwania i ocena doświadczeń dziecka
+
+Na jakość organizacji gabinetu wpływa nie tylko dostępność pomieszczeń, lecz również sposób przekazywania informacji o toku wizyty. [NICE NG204][1] uwzględnia informowanie dziecka i jego bliskich o przewidywanym czasie oczekiwania i zmianach planu. Nie oznacza to obowiązku obiecania określonej godziny, gdy czas jest niepewny. W szczególności prognoza organizacyjna nie jest oceną bezpieczeństwa klinicznego i nie uzasadnia odkładania właściwej pomocy. W razie rzeczywistego nagłego zagrożenia zdrowia lub życia pomoc alarmowa ma pierwszeństwo. W kursie analizujemy wyłącznie syntetyczne zapisy, nie ustalamy priorytetów rzeczywistych wizyt.
+
+[WHO, standard 2.3][9] przedstawia zbieranie, analizę i wykorzystanie opinii dzieci oraz rodzin jako element wspierający doskonalenie jakości. Ankieta dorosłych nie jest wprost pomiarem doświadczeń dzieci. Także różne grupy wiekowe mogą potrzebować innych, równoważnych form wyrażenia swojego doświadczenia. W fikcyjnym modelu oceniamy sposób organizacji informacji zwrotnej, jej dostępność i ograniczenia danych. Udział w realnej ocenie powinien być dobrowolny i chronić prywatność; ćwiczenie nie polega na rekrutowaniu małoletnich, prowadzeniu badań ani zbieraniu informacji od ich rodzin.
+
+### Stacja M. Mapa rozbieżnych informacji
+
+Na tablicy fikcyjnej poczekalni znajduje się informacja „oczekiwanie około 20 minut”. W karcie modelowej odnotowano następnie opóźnienie, ale brak aktualizacji tablicy. W drugim dokumencie zapisano zgłoszenie potrzeby spokojniejszego oczekiwania. Uczestnik odróżnia pierwotną prognozę, nowy status i zgłoszoną potrzebę. Projektuje neutralne, zrozumiałe oznaczenie zmiany, nie obiecując terminu bez potwierdzenia. Wskazuje, że osoba musi móc uzyskać pomoc właściwego personelu niezależnie od formy powiadomienia i bez ujawniania informacji innym oczekującym. Nie symuluje żadnego świadczenia ani rozmowy z rzeczywistym dzieckiem.
+
+### Stacja N. Sześć przypadków organizacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GP25 | Dotychczasowa prognoza czasu minęła i nie została uaktualniona. | Odróżnić prognozę od potwierdzonego statusu; zapewnić czytelną aktualizację. |
+| GP26 | Zmianę kolejki wyświetlono wyłącznie w telefonie. | Rozpoznać barierę i przewidzieć równoważną formę przekazu. |
+| GP27 | W modelowej ankiecie odpowiedź dorosłego oznaczono jako odpowiedź dziecka. | Rozdzielić źródła opinii; nie przypisywać wypowiedzi drugiej osobie. |
+| GP28 | Nieudzielenie odpowiedzi uznano za zadowolenie. | Oznaczyć brak danych; nie tworzyć pozytywnego wyniku przez domysł. |
+| GP29 | Dziecko w fikcyjnym opisie nie korzysta z druku, ale lubi piktogramy. | Uwzględnić zgłoszoną preferencję; nie wymagać jednej formy informacji zwrotnej. |
+| GP30 | W modelu pojawia się nagłe ciężkie pogorszenie podczas opóźnienia. | W sytuacji faktycznej wezwać właściwą pomoc alarmową 112/999, nie czekać na kolejkę. |
+
+### Stacja O. Rachunek odpowiedzi i ograniczeń
+
+Spośród 40 fikcyjnych zaproszeń do przekazania opinii otrzymano 24 odpowiedzi, w tym 15 odpowiedzi oceniających model informacji pozytywnie. Odsetek odpowiedzi wynosi 60%. Odpowiedzi pozytywne stanowiły 15/24 = 62,5% wszystkich otrzymanych; w odniesieniu do zaproszeń potwierdzono pozytywną opinię u 15/40 = 37,5%. Nie można utożsamić tych proporcji ani wywnioskować, że pozostałe osoby były niezadowolone. Zbiór może być obciążony selektywnością odpowiedzi. Wynik nie stanowi oceny jakości rzeczywistego świadczenia.
+
+### Stacja P. Modelowa karta doskonalenia organizacji
+
+| Element | Zapis modelowy |
+|---|---|
+| Obserwacja | Dostęp do aktualizacji terminu zależy od telefonu |
+| Źródło | Fikcyjna karta, nie opinia rzeczywistej osoby |
+| Proponowana zmiana | Równoważny sposób przekazywania aktualizacji |
+| Weryfikacja | Porównanie dwóch anonimowych makiet informacji |
+| Ograniczenie | Nie sprawdzono działania prawdziwej placówki |
+
+Prowadzący ocenia sześć kart (12 punktów), obliczenia (4), rozpoznanie ograniczeń odpowiedzi (2) i propozycję dostępnej informacji (2). Wynik zaliczenia nie certyfikuje umiejętności klinicznych ani gotowości placówki. H5P pozostaje powiązany z mapą gabinetu, a stacje M–P stanowią uzupełnienie tekstowe do niezależnego przeglądu.
+
+[1]: https://www.nice.org.uk/guidance/ng204/chapter/Recommendations
+[9]: https://cdn.who.int/media/docs/default-source/mca-documents/child/standards-for-improving-the-quality-of-care-for-children-and-young-adolescents-in-health-facilities--policy-brief.pdf#page=6
+
 ## Źródła
 
 1. NICE. [NG204: Babies, children and young people's experience of healthcare](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -153,5 +193,7 @@ W 25 umownych kartach 20 zawiera potwierdzenie bieżącej wersji informacji, 18 
 
 7. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities](https://www.who.int/publications/i/item/9789241565554), 2018, EN, standard 8.
 8. NICE. [NG204 Visual summary: My healthcare experience checklist](https://www.nice.org.uk/guidance/ng204/resources/visual-summary-pdf-9204587245#page=1), EN, odsyłacz do infografiki wydawcy, bez reprodukcji.
+
+9. WHO. [Standards for improving the quality of care for children and young adolescents in health facilities – policy brief, standard 2.3](https://cdn.who.int/media/docs/default-source/mca-documents/child/standards-for-improving-the-quality-of-care-for-children-and-young-adolescents-in-health-facilities--policy-brief.pdf#page=6), 2018, EN.
 
 Odczytano 27.12.2026; odsyłacze bez reprodukcji dokumentów.
