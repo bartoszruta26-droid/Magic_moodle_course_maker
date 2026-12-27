@@ -52,6 +52,31 @@ Alternatywa tekstowa: potrzeba wsparcia wymaga poszanowania decyzji osoby; wspó
 
 [H5P — cztery pola modlitwy wiary](h5p/61_08_cztery_pola_modlitwy_wiary.h5p) — klikana infografika, porównanie, animacja czteroetapowa i trzy pytania; alternatywa tekstowa: tabela oraz karty MW1–6. Pakiet wymaga testu importu i renderowania Moodle. Po dwa punkty za każdą kartę, cztery za uzasadnienie źródłowe i cztery za respektowanie granic roli. Ocena nie jest oceną osobistej wiary.
 
+## 6. Pracownia D — wstawiennictwo, miłosierdzie i dobrowolność
+
+Modlitwa za człowieka chorego nie ogranicza się do prośby o konkretny rezultat. [KKK 2634–2636][6] opisuje chrześcijańskie wstawiennictwo jako uczestnictwo w modlitwie Chrystusa, wyrażające troskę o innych. Nie jest ono techniką uzyskiwania wyniku zdrowotnego ani sposobem rozporządzania cudzym życiem. Związek modlitwy i miłości jest widoczny także w nauczaniu o uczynkach miłosierdzia: [KKK 2447][7] obejmuje zarówno troskę o duchowe potrzeby, jak i pomoc w potrzebach cielesnych. Można towarzyszyć człowiekowi przez obecność, uważne wysłuchanie i pomoc praktyczną, także jeśli nie chce on uczestniczyć w proponowanej modlitwie.
+
+Nie utożsamiamy wstawiennictwa z namaszczeniem chorych. O właściwą posługę sakramentalną należy zwracać się do właściwych duchownych, nie naśladować sakramentu w grupie. Dobrowolna modlitwa za innych nie daje uprawnienia do ujawniania ich historii zdrowia ani do nakłaniania ich do określonej decyzji religijnej. Zasada ochrony prywatności ma znaczenie zwłaszcza w sytuacji choroby i zależności od wsparcia.
+
+### Stacja D1. Trzy rodzaje troski
+
+Prowadzący przekazuje trzy całkowicie fikcyjne prośby. Pierwsza dotyczy rozmowy z duszpasterzem, druga praktycznej pomocy organizacyjnej, trzecia zachowania ciszy i prywatności. Uczestnik wskazuje odrębne odpowiedzi, bez łączenia pomocy praktycznej z obowiązkiem modlitwy. Przykład neutralnego komunikatu: „Uszanujemy to, czego teraz potrzebujesz; jeśli zechcesz, pomożemy Ci znaleźć właściwy kontakt”. W zajęciach nie zbieramy informacji o rzeczywistych chorych, nie kontaktujemy się z nimi ani nie odgrywamy obrzędów.
+
+### Stacja D2. Sześć przypadków
+
+| Karta | Dane modelowe | Kierunek rozwiązania |
+|---|---|---|
+| MW7 | Osoba chce praktycznej pomocy, ale nie wspólnej modlitwy. | Udzielanie pomocy nie powinno być uzależniane od deklaracji religijnej. |
+| MW8 | Wspólnota chce publikować szczegóły choroby jako intencję. | Nie ujawniać prywatnych danych bez odpowiedniego uprawnienia. |
+| MW9 | Uczestnik utożsamia wstawiennictwo z czynnością szafarza. | Odróżnić nauczanie o modlitwie i sakramencie. |
+| MW10 | Chory nie wykazuje oczekiwanej pogody ducha. | Nie oceniać jego wiary ani nie wymagać określonych emocji. |
+| MW11 | Ktoś uznaje modlitwę za wystarczającą zamiast opieki medycznej. | Zachować odrębne role; umożliwić właściwą opiekę. |
+| MW12 | Osoba chce jedynie spokojnej obecności bez rozmowy. | Uszanować preferencję, nie narzucać aktywności. |
+
+### Stacja D3. Odpowiedź i źródło
+
+Uczestnik wskazuje, które elementy jego odpowiedzi wynikają z nauczania o wstawiennictwie i miłosierdziu, a które są organizacyjną propozycją wsparcia. Za sześć kart po dwa punkty, cztery za uzasadnienie i cztery za respektowanie granic. Nie oceniamy wiary chorych ani osobistych przekonań uczestników. Istniejący H5P pozostaje powiązany z warsztatem, a karty stanowią jego tekstowe uzupełnienie.
+
 ## Źródła
 
 1. KKK. [Foundations in the economy of salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1508, 1510–1511, EN.
@@ -59,5 +84,11 @@ Alternatywa tekstowa: potrzeba wsparcia wymaga poszanowania decyzji osoby; wspó
 3. KKK. [Effects of the celebration](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/iv_the_effects_of_the_celebration_of_this_sacrament.html), 1520–1523, EN.
 4. KKK. [Who receives and who administers this sacrament?](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/ii_who_receives_and_who_administers_this_sacrament.html), 1514–1516, EN.
 5. Kodeks Prawa Kanonicznego. [Kan. 998–1007](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib4-cann998-1165_en.html), EN; przed użyciem sprawdzić właściwy zakres obowiązywania.
+
+6. KKK. [Prayer of Intercession][6], 2634–2636, EN.
+7. KKK. [Love for the Poor][7], 2447, EN.
+
+[6]: https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_one/article_3/iii_prayer_of_intercession.html
+[7]: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.index.html
 
 Odsyłacze zweryfikowano 27.12.2026; bez kopiowania grafik i nagrań. Autorskie grafiki H5P są modelami pojęciowymi. Cel objętości tematu 2500–3500 słów; dalsza rozbudowa, niezależna recenzja i pilotaż Moodle pozostają otwarte.
