@@ -1,0 +1,71 @@
+::NATU_FORM_73_01_KOMP_01::W V1 który element odróżnia kształt i wzór {
+=K w B2#K to kwadrat w paski
+~O1 w A1#O1 to koło w kropki
+~O3 w C1#O3 ma typ wspólny
+}
+
+::NATU_FORM_73_01_KOMP_02::W V2 która różnica zanika {
+=Wypełnienie#Wszystkie figury są ciemne
+~Kształt#K nadal jest kwadratem
+~Wzór#Paski nadal różnią K
+}
+
+::NATU_FORM_73_01_KOMP_03::Co oznacza powiększenie O2 {
+=Możliwy dodatkowy akcent#Rozmiar może wyróżniać
+~Pewny pierwszy wzrok odbiorcy#Nie znamy reakcji odbiorcy
+~Wniosek o autorze#Nie wynika intencja autora
+}
+
+::NATU_FORM_73_01_KOMP_04::Które plansze mają identyczne odstępy 3 3 3 {
+=A i C#Ich wewnętrzny rytm jest wspólny
+~A i B#B ma nierówne odstępy
+~B i D#D ma odstępy 2
+}
+
+::NATU_FORM_73_01_KOMP_05::Plansza C ma wolne kolumny na końcach {
+=Po jednej#Zaczyna się w 2 i kończy w 11
+~Zero i dwie#To plansza A
+~Dwie i trzy#To plansza D
+}
+
+::NATU_FORM_73_01_KOMP_06::Q po odbiciu rzędu 1 na 5 ma T w {
+=A5#Kolumna pozostaje A
+~E1#To odbicie kolumn
+~B1#To przesunięcie
+}
+
+::NATU_FORM_73_01_KOMP_07::M do P oznacza {
+=Przesunięcie o kolumnę#Wszystkie środki przesunięto w prawo
+~Odbicie względem C#Odbicie dałoby T w E1
+~Zmianę rozmiaru figur#Rozmiar nie jest zmienną
+}
+
+::NATU_FORM_73_01_KOMP_08::Odbicie całego trójkąta względem rzędu zmienia {
+=Orientację pionową figury#Trójkąt skierowany w górę staje się skierowany w dół
+~Tylko etykietę#Orientacja jest częścią geometrii
+~Rozmiar trójkąta#Odbicie zachowuje rozmiar
+}
+
+::NATU_FORM_73_01_KOMP_09::Status S w V2 bez koloru jest {
+=Nierozpoznawalny z konturu#Ujednolicono wszystkie kontury
+~Wybrany#Brak wyróżnika nie daje statusu
+~Usunięty z pierwotnego modelu#Zmiana formatu nie zmienia modelu
+}
+
+::NATU_FORM_73_01_KOMP_10::Kolejność pionowa zachowująca oryginalną kolejność to {
+=L S P#Od góry do dołu zachowujemy identyfikatory
+~S L P#Zamienia pierwsze dwa
+~P S L#Odwraca kolejność
+}
+
+::NATU_FORM_73_01_KOMP_11::Który komentarz oddziela fakt i interpretację {
+=Większe koło może być akcentem#Wskazuje możliwy efekt graficzny
+~Autor na pewno czuje izolację#To przypisanie przeżyć
+~Symetria jest zawsze jedyną dobrą formą#To narzucona ocena estetyczna
+}
+
+::NATU_FORM_73_01_KOMP_12::Kiedy autor nie chce omawiać intencji {
+=Zachowujemy granicę i kończymy rozmowę#Odmowa nie wymaga dalszego nacisku
+~Zadajemy pytania aż odpowie#To obchodzi odmowę
+~Uznajemy interpretację za potwierdzoną#Milczenie nie potwierdza wniosku
+}
