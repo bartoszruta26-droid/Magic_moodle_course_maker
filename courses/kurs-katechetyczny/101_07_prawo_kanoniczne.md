@@ -147,6 +147,35 @@ Kan. 11–13 KPK [5] zawierają warunki związania prawem kościelnym, rozróżn
 
 Punktacja: po jednym punkcie za identyfikację brakującego pola i za granicę wniosku. Przy błędnym przypisaniu osobie obowiązku na podstawie niezweryfikowanej karty wróć do odpowiedniego kanonu, bez oceny sumienia uczestnika. Zachowany pakiet H5P wspomaga nawigację między czterema polami, a kalendarium jest jego rozszerzeniem tekstowym, nie nowym testem kanonicznym.
 
+
+## 6.3. Pracownia E — późniejszy akt, interpretacja i granice wniosku
+
+Najczęstszym uproszczeniem w pracy z kilkoma tekstami jest przekonanie, że dokument nowszy zawsze znosi wcześniejszy. W [kan. 20–21 KPK](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html) [5] przewidziano określone warunki relacji pomiędzy ustawami, w tym odrębne zastrzeżenie dotyczące prawa partykularnego lub specjalnego. Wątpliwość nie stanowi podstawy do automatycznego stwierdzenia uchylenia wcześniejszego prawa; trzeba rozważać zgodność tekstów. Nie jest to zachęta do własnej adjudykacji. Uczymy się rozpoznawać rodzaj aktu, jego autora, zakres, relację do innego aktu oraz poziom pewności. Trzeba także odróżniać normy aktualne od materiałów historycznych. Kodeks z 1917 roku jest odrębnym dokumentem, którego nie można cytować jako obowiązującego KPK z 1983 roku; porównaj kan. 6 [2].
+
+### Stacja E1. Mapa zmian dwóch dokumentów
+
+Prowadzący tworzy fikcyjne materiały A i B, które nie naśladują aktów urzędowych. A zawiera trzy zasady modelowej organizacji spotkań, B zmienia wyłącznie drugą. W trzeciej karcie pojawia się komentarz twierdzący, że zmieniły się wszystkie zasady. Uczestnik porównuje zakresy zdań, bez nadawania modelowym dokumentom mocy prawnej. Następnie tworzy rejestr: jednostka, tekst wcześniejszy, tekst późniejszy, jawna zmiana, luka. Jeżeli nie wskazano autora lub nie podano warunków obowiązywania, wniosek ogranicza się do treści otrzymanych kart. Nie uznaje się podobieństwa tytułu ani późniejszej daty za dowód zmiany prawa.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PE1 | Późniejszy materiał opisał jeden punkt, komentarz mówi o zmianie wszystkich. | Odtworzyć zakres zmiany; nie rozszerzać go z domysłu. |
+| PE2 | Wydruk historyczny nosi tytuł kodeksu bez roku. | Ustalić wydanie i kontekst, nie mylić kodeksów. |
+| PE3 | Autor pisze o uchyleniu, lecz nie wskazuje aktu ani jednostki. | Oznaczyć brak podstawy do wniosku i poszukać urzędowego źródła. |
+
+### Stacja E2. Źródło prawa i charakter interpretacji
+
+W kan. 16 KPK [5] odróżniono autentyczną interpretację ustawodawcy lub upoważnionego podmiotu od rozstrzygnięcia konkretnej sprawy; kan. 17 wskazuje znaczenie tekstu i kontekstu. Dwa dokumenty opublikowane na stronach tej samej instytucji nie muszą mieć tej samej rangi. [Archiwum aktów oficjalnych Stolicy Apostolskiej](https://press.vatican.va/archive/atti-ufficiali-santa-sede/index_en.htm) [9] pozwala przejść do Acta Apostolicae Sedis. W ćwiczeniu nie wystarcza sam wynik wyszukiwania: sprawdź nazwę aktu, identyfikator publikacji i źródłową jednostkę. Porównaj z łacińskim tekstem kodeksu [8]. Nie wydajemy orzeczeń ani deklaracji urzędowych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PE4 | Prywatna glosa została nazwana autentyczną interpretacją. | Sprawdzić kompetencję i charakter źródła; bez podstawy nie przypisywać tej rangi. |
+| PE5 | Opis rozstrzygnięcia jednej sprawy przedstawiono jako powszechną zmianę ustawy. | Zachować odrębność zakresu indywidualnego i generalnego. |
+| PE6 | W angielskim objaśnieniu brakuje ważnego zastrzeżenia obecnego w źródle. | Odnotować różnicę, przytoczyć sens w kontekście i skierować wątpliwość do kompetentnego kanonisty. |
+
+### Kontrola rozumowania
+
+Dla każdej karty zapisz dwa zdania: co dokument faktycznie zawiera i czego na jego podstawie nie można jeszcze ustalić. Po jednym punkcie za odtworzenie zakresu i uzasadnienie jego granicy, maksymalnie 12. Jeżeli uczestnik opiera się jedynie na dacie lub tytule, powraca do konkretnej jednostki źródłowej. Nie wymaga się od niego ujawnienia własnej sprawy kanonicznej, oceny sumienia innych osób lub podejmowania decyzji o urzędach kościelnych. Weryfikacja służy wyłącznie rzetelnemu opracowaniu materiału dydaktycznego.
+
 ## 7. Bibliografia
 
 1. Leon XIV. [Przemówienie do uczestników Kongresu Międzynarodowego, Papieski Uniwersytet Gregoriański, 23.10.2026](https://www.vatican.va/content/leo-xiv/pl/speeches/2026/october/documents/20261023-congresso-pug.html), PL.
@@ -158,5 +187,7 @@ Punktacja: po jednym punkcie za identyfikację brakującego pola i za granicę w
 6. Stolica Apostolska. [CIC, can. 23–28, Custom](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann23-28_en.html), EN.
 7. Stolica Apostolska. [CIC, can. 29–34, General Decrees and Instructions](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann29-34_en.html), EN.
 8. Stolica Apostolska. [Codex Iuris Canonici, Liber I](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html), LA.
+
+9. Stolica Apostolska. [Official Acts of the Holy See](https://press.vatican.va/archive/atti-ufficiali-santa-sede/index_en.htm), EN; indeks urzędowych publikacji, odsyłacz. Kan. 16–21 KPK [5, 8] sprawdzono ponownie 27.12.2026.
 
 Źródła odczytano 27.12.2026; linki publiczne bez kopiowania grafik i bez deklaracji licencji na redystrybucję. Materiał do recenzji i dalszej rozbudowy.
