@@ -1,0 +1,71 @@
+::PULM_FORM_6_03_MECHANIZM_20261227_01::Co oznacza pole C? {
+=Kategorię w fikcyjnym słowniku#To odrębna kategoria.
+~Szczegółowy proces#Proces zapisujemy w M.
+~Rezultat#Rezultat zapisujemy w R.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_02::Jakie mechanizmy dopuszcza A w stacji A? {
+=P lub Q w osobnych wariantach#D1 i D2 to osobne reguły.
+~Tylko P#D2 obejmuje Q.
+~Zawsze P i Q jednocześnie#Nie dopisujemy jednoczesności.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_03::Czy Q zawsze kończy się Y w stacji A? {
+=Nie, D4 prowadzi do Z#D4 pokazuje odmienny rezultat.
+~Tak bez wyjątku#Reguła D4 ma Z.
+~Nie, zawsze X#X nie dotyczy Q w tej tabeli.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_04::Jakie pary M i R są przewidziane dla A w A? {
+=P X lub Q Y#Zachowujemy pełne pary.
+~P Y lub Q X#Brak takich kombinacji dla A.
+~P X oraz P Y#P Y nie występuje dla A.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_05::Co jest wspólne dla E1 i E2? {
+=Proces P#Oba zawierają P.
+~Kategoria A#E2 ma B.
+~Rezultat X#E2 ma Y.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_06::Czy X w stacji B oznacza ten sam mechanizm? {
+=Nie, E1 ma P a E3 Q#Rezultat może być wspólny dla różnych mechanizmów.
+~Tak, zawsze P#E3 pokazuje Q.
+~Tak, zawsze Q#E1 pokazuje P.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_07::Co tracimy przy wspólnej nazwie forma pośrednia? {
+=Rozróżnienie szczegółowych opisów P i Q#Uogólniamy proces.
+~Zawsze kategorię przyczyny#Pozostałe pola mogą pozostać zapisane.
+~Wszystkie rezultaty w całym katalogu#Nie musimy usuwać innych pól.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_08::Czy B w V3 ma wariant P1? {
+=Nie ma go w podanych regułach#Ogólna grupa nie gwarantuje każdego wariantu.
+~Tak, bo korzysta z P#B przewiduje P2.
+~Tak, bo rezultat X#X nie rozstrzyga wariantu.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_09::Jakie kategorie pasują do H w D? {
+=A lub C#Obie trójki Q Y mają A albo C.
+~Tylko B#B Q prowadzi do Z.
+~Wszystkie bez ograniczeń#Zamknięty słownik ogranicza kandydatów.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_10::Co zmienia dodanie reguły C P Y w V4? {
+=J pasuje do V4, nie zmienia to V1#Wersje są odrębne.
+~J zawsze pasowała do V1#V1 nie zawierała tej reguły.
+~J jest niemożliwa w obu wersjach#V4 ją zawiera.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_11::Czy Y w kartotece F5 oznacza B? {
+=Nie, także A Q Y#Dwie trójki prowadzą do Y.
+~Tak, wyłącznie B#A Q Y także istnieje.
+~Tak, bo P jest kategorią#P jest mechanizmem.
+}
+
+::PULM_FORM_6_03_MECHANIZM_20261227_12::Czy model opisuje rzeczywisty przypadek? {
+=Nie, wyłącznie fikcyjną regułę papierową#Model służy rozróżnianiu pojęć.
+~Tak, służy klinicznemu ustalaniu przyczyny#Nie jest narzędziem klinicznym.
+~Tak, symbole oznaczają rzeczywiste czynniki#Nie przypisujemy odpowiedników biologicznych.
+}
