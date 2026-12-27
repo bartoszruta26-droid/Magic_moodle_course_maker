@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>2.3 / 1 – Który czynnik utrudnia interpretację TEWL </text>
+    </name>
+    <questiontext format="html">
+      <text>Który czynnik utrudnia interpretację TEWL zaraz po zdjęciu rękawic?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Pot zaburza ocenę utraty wody przez naskórek. Powtórz pomiar w porównywalnych warunkach.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Parowanie potu</text>
+      <feedback format="html">
+        <text>Tak. Pot zaburza ocenę utraty wody przez naskórek. Powtórz pomiar w porównywalnych warunkach.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dominująca ręka sama w sobie</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Pot zaburza ocenę utraty wody przez naskórek. Powtórz pomiar w porównywalnych warunkach.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Kolor rękawic</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Pot zaburza ocenę utraty wody przez naskórek. Powtórz pomiar w porównywalnych warunkach.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 / 2 – Pieczenie po pracy mokrej i opóźniony świą</text>
+    </name>
+    <questiontext format="html">
+      <text>Pieczenie po pracy mokrej i opóźniony świąd pod mankietem. Co ustalisz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Podrażnienie i alergia mogą współistnieć. Nie prowokuj reakcji.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Oddzielne osie czasu ekspozycji i objawów</text>
+      <feedback format="html">
+        <text>Tak. Podrażnienie i alergia mogą współistnieć. Nie prowokuj reakcji.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pewną alergię na lateks z samego obrysu</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Podrażnienie i alergia mogą współistnieć. Nie prowokuj reakcji.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Konieczność próby ponownego kontaktu</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Podrażnienie i alergia mogą współistnieć. Nie prowokuj reakcji.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 / 3 – Po biegu w upale osoba jest spocona i splą</text>
+    </name>
+    <questiontext format="html">
+      <text>Po biegu w upale osoba jest spocona i splątana. Co robisz?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Pot nie wyklucza udaru cieplnego. Splątanie stwarza ryzyko zachłyśnięcia.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Wzywam pomoc i rozpoczynam szybkie chłodzenie</text>
+      <feedback format="html">
+        <text>Tak. Pot nie wyklucza udaru cieplnego. Splątanie stwarza ryzyko zachłyśnięcia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czekam na suchą skórę</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Pot nie wyklucza udaru cieplnego. Splątanie stwarza ryzyko zachłyśnięcia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Najpierw podaję wodę doustnie</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Pot nie wyklucza udaru cieplnego. Splątanie stwarza ryzyko zachłyśnięcia.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 / 4 – Dlaczego pot pod szczelną odzieżą może sła</text>
+    </name>
+    <questiontext format="html">
+      <text>Dlaczego pot pod szczelną odzieżą może słabo chłodzić?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Oddawanie ciepła wymaga odparowania wody.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Ograniczone parowanie</text>
+      <feedback format="html">
+        <text>Tak. Oddawanie ciepła wymaga odparowania wody.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Każda kropla chłodzi tak samo</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Oddawanie ciepła wymaga odparowania wody.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Brak gruczołów ekrynowych na tułowiu</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Oddawanie ciepła wymaga odparowania wody.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 / 5 – Widać przeczosy. Jakie pytanie pomaga usta</text>
+    </name>
+    <questiontext format="html">
+      <text>Widać przeczosy. Jakie pytanie pomaga ustalić pierwszą zmianę?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Przeczosy są zmianą wtórną i mogą przesłaniać pierwotny obraz.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Jak wyglądała skóra przed drapaniem?</text>
+      <feedback format="html">
+        <text>Tak. Przeczosy są zmianą wtórną i mogą przesłaniać pierwotny obraz.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czy to na pewno alergia?</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Przeczosy są zmianą wtórną i mogą przesłaniać pierwotny obraz.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dlaczego nie przestajesz się drapać?</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Przeczosy są zmianą wtórną i mogą przesłaniać pierwotny obraz.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>2.3 / 6 – Wczoraj oceniano najgorszy świąd doby, dzi</text>
+    </name>
+    <questiontext format="html">
+      <text>Wczoraj oceniano najgorszy świąd doby, dziś tylko bieżący. Co zrobić?</text>
+    </questiontext>
+    <generalfeedback format="html">
+      <text>Porównuj te same okresy odniesienia i osobno zapisz wybudzenia.</text>
+    </generalfeedback>
+    <defaultgrade>1</defaultgrade>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <answernumbering>abc</answernumbering>
+    <answer fraction="100" format="html">
+      <text>Powtórzyć pytanie o najgorszy świąd z ostatnich 24 godzin</text>
+      <feedback format="html">
+        <text>Tak. Porównuj te same okresy odniesienia i osobno zapisz wybudzenia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Odjąć wyniki bez korekty</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Porównuj te same okresy odniesienia i osobno zapisz wybudzenia.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pominąć wpływ na sen</text>
+      <feedback format="html">
+        <text>Sprawdź ponownie. Porównuj te same okresy odniesienia i osobno zapisz wybudzenia.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
