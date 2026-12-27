@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="510" viewBox="0 0 920 510" role="img" aria-labelledby="title desc">
+<title id="title">Od tekstu do jawnej ilustracji T K S A</title>
+<desc id="desc">Cztery pola: tekst i odsyłacz Łk 10,25–37; kontekst dialogu; sens i odniesienie do Fratelli tutti II; autorski przykład szkolnej wystawy. Ostatnie pole nie jest tekstem Pisma ani nową normą.</desc>
+<rect width="920" height="510" fill="#f3f5f9"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="30" y="40" font-weight="bold" font-size="25">Tekst, kontekst, sens, aplikacja</text>
+<rect x="30" y="65" width="420" height="165" rx="14" fill="#dbeafe" stroke="#315f8a"/>
+<text x="48" y="97" font-size="22" font-weight="bold">T • Tekst</text>
+<text x="48" y="138" font-size="20">Łk 10,25–37</text>
+<text x="48" y="171" font-size="17">Odsyłacz i własna parafraza.</text>
+<text x="48" y="202" font-size="16">Nie podmieniaj na cytat.</text>
+<rect x="470" y="65" width="420" height="165" rx="14" fill="#fef3c7" stroke="#93681d"/>
+<text x="488" y="97" font-size="22" font-weight="bold">K • Kontekst</text>
+<text x="488" y="138" font-size="17">Pytanie rozmówcy → przypowieść</text>
+<text x="488" y="169" font-size="17">→ końcowe pytanie Jezusa.</text>
+<text x="488" y="202" font-size="16">Czytaj całą jednostkę.</text>
+<rect x="30" y="250" width="420" height="165" rx="14" fill="#dcfce7" stroke="#376c4d"/>
+<text x="48" y="283" font-size="22" font-weight="bold">S • Sens</text>
+<text x="48" y="321" font-size="18">Miłosierdzie i relacja bliźniego</text>
+<text x="48" y="353" font-size="17">Por. Fratelli tutti, rozdział II.</text>
+<text x="48" y="385" font-size="16">Podaj podstawę interpretacji.</text>
+<rect x="470" y="250" width="420" height="165" rx="14" fill="#ede9fe" stroke="#67558b"/>
+<text x="488" y="283" font-size="22" font-weight="bold">A • Aplikacja autorska</text>
+<text x="488" y="321" font-size="18">Fikcyjna tablica wystawy</text>
+<text x="488" y="352" font-size="17">Uwzględnij nowych odbiorców.</text>
+<text x="488" y="385" font-size="16">To ilustracja, nie cytat.</text>
+<rect x="30" y="437" width="860" height="47" rx="10" fill="#fff" stroke="#315f8a"/>
+<text x="48" y="467" font-size="16">Nie oceniamy wiary osób; sprawdzamy rozumienie tekstu i argumentację.</text>
+</g>
+</svg>
