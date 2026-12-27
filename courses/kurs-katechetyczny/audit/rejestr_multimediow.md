@@ -141,3 +141,7 @@ Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. U
 ## Lekcja 85.1 — 27.12.2026
 
 - [H5P: cztery kroki aktywnego słuchania](../h5p/85_01_aktywne_sluchanie.h5p) — autor: opracowanie własne kursu, autorskie grafiki i GIF; tekst alternatywny w lekcji; kontrola struktury i zapisu, renderowanie Moodle otwarte. Licencja repo do potwierdzenia przed publiczną dystrybucją.
+
+## Lekcja 39.13 — 27.12.2026
+
+- [H5P: cztery wybory wspólnoty](../h5p/39_13_cztery_wybory_wspolnoty.h5p) — autorskie infografiki, GIF i interakcje; alternatywa tekstowa w lekcji. Licencję repo potwierdzić przed dystrybucją; renderowanie Moodle otwarte.

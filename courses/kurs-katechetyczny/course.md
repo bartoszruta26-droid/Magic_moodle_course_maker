@@ -2391,7 +2391,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 39.13. Znaczenie przyjaźni i wspólnoty
 - Plik: `39_13_znaczenie_przyjazni_i_wspolnoty.md`
-- Status: do opracowania
+- Status: wersja robocza, 553 słów, sześć kart i animowany H5P; cel 2500–3500; do recenzji. [Materiał](39_13_znaczenie_przyjazni_i_wspolnoty.md)
 
 #### 39.14. Kształtowanie charakteru w świetle Księgi XCIX
 - Plik: `39_14_ksztaltowanie_charakteru_w_swietle_ksiegi_xcix.md`
