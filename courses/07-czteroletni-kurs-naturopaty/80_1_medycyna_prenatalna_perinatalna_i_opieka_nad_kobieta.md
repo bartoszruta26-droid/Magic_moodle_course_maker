@@ -146,6 +146,24 @@ Przygotuj trzy kartki do wykorzystania w symulacji: kartę informacji organizacy
 
 W ocenie końcowej zastosuj po 0–2 punkty za kompletność uzgodnionej informacji, poszanowanie wolności decyzji, rozpoznanie własnych ograniczeń, właściwe reagowanie na nagłe zagrożenie i spójność przekazania. Punktacja nie dokłada automatycznie uprawnień do pracy z rodziną. Zaliczenie ćwiczenia jest wyłącznie dydaktyczne. Błąd krytyczny to opóźnienie pilnej pomocy, narzucenie metody zastępczej lub ujawnienie prywatnej informacji osoby bez odpowiedniej podstawy. Karty wymagają przeglądu położniczego i neonatologicznego. Uczestnik powinien umieć podać źródło swojej informacji, a nie tylko przywołać wcześniejsze doświadczenie lub niezweryfikowaną poradę internetową.
 
+
+## 11. Pracownia G: uzgodniona informacja w dostępnym formacie
+
+[NICE NG194](https://www.nice.org.uk/guidance/ng194/resources/postnatal-care-pdf-66142082148037#page=8) [7] omawia potrzebę jasnego, dostosowanego do osoby sposobu przekazywania informacji po porodzie. W [materiałach WHO dla osób po porodzie](https://www.who.int/tools/your-life-your-health/life-phase/pregnancy--birth-and-after-childbirth/getting-the-health-services-you-need-after-childbirth) [11] podkreślono dostęp do właściwych świadczeń i wiedzy o sygnałach alarmowych. Źródła służą przygotowaniu pytań do właściwego zespołu, nie tworzeniu samodzielnego planu medycznego.
+
+W fikcyjnej karcie zapisano, że przekazano rodzinie dokument, lecz osoba zgłasza trudność z jego odczytaniem. Druga karta zawiera ustaloną rozmowę, ale kontakt telefoniczny nie odpowiada potrzebom komunikacyjnym. Trzecia karta dotyczy osoby, która nie chce, aby dane przekazano osobie bliskiej. Wybierz adekwatną, dobrowolną formę pomocy bez wyręczania personelu medycznego. Nie przedstawiaj wysłania dokumentu jako dowodu jego zrozumienia ani nie proś o ujawnienie prywatnej sytuacji uczestnika.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PG1 | Dokument trudny do odczytania na telefonie. | Poprosić właściwy zespół o czytelną alternatywę. |
+| PG2 | Zapisano kontakt telefoniczny, którego osoba nie może używać. | Uzgodnić dostępny kanał zgodnie z zasadami placówki. |
+| PG3 | Informację przekazano, ale nie wiadomo, czy została zrozumiana. | Poprosić o dobrowolne odtworzenie następnego kroku, poprawić niejasność. |
+| PG4 | Osoba bliska domaga się informacji bez zgody osoby zainteresowanej. | Nie przekazywać danych poza właściwym zakresem. |
+| PG5 | W modelu pojawia się nagłe pogorszenie przed planową konsultacją. | Nie odkładać odpowiedniej pilnej pomocy dla celów administracyjnych. |
+| PG6 | Uczestnik jest proszony o ocenę aktualnego zdrowia matki i dziecka. | Zastąpić zadanie analizą fikcyjnej dokumentacji, nie przeprowadzać badania. |
+
+Sprawdź, czy alternatywne formaty zachowują identyczny sens ustalonej informacji. Uczestnik może przygotować uproszczone objaśnienie organizacyjne, ale nie zmienia decyzji klinicznych. Oceniaj dostępność i poszanowanie wyboru, nie stan zdrowia ani sposób życia osoby. H5P pozostaje powtórzeniem czterech pól ciągłości opieki.
+
 ## Bibliografia
 
 1. Standard organizacyjny opieki okołoporodowej. Tekst jednolity, Dz.U. 2026 poz. 1140. https://eli.gov.pl/eli/DU/2026/1140
@@ -159,5 +177,7 @@ W ocenie końcowej zastosuj po 0–2 punkty za kompletność uzgodnionej informa
 
 9. Pacjent.gov.pl. [Czym jest opieka okołoporodowa](https://pacjent.gov.pl/czym-jest-opieka-okoloporodowa), PL, dostęp 26.12.2026.
 10. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL, dostęp 26.12.2026. WHO [8] i NICE NG194 [7] ponownie zweryfikowano 26.12.2026.
+
+11. WHO. [Getting the health services you need after childbirth](https://www.who.int/tools/your-life-your-health/life-phase/pregnancy--birth-and-after-childbirth/getting-the-health-services-you-need-after-childbirth), EN, dostęp 27.12.2026. NICE NG194 ponownie odczytano; bez reprodukcji grafik.
 
 Status: opracowanie praktyczne do recenzji kliniczno-prawnej i próbnego importu Moodle.
