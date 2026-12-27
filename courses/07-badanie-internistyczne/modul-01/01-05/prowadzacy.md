@@ -1,0 +1,5 @@
+# Karta prowadzącego — 1.5
+
+Cel: ocena jakości fikcyjnego komunikatu, a nie zdolności pacjenta. Przygotuj karty KP1–6, neutralny formularz i arkusz arytmetyczny. Uczestnicy mogą odpowiadać tekstem lub ustnie na podstawie tych samych przypadków. Nie żądaj historii zdrowotnej.
+
+Po dwa punkty za rozpoznanie bariery i jej adekwatne rozwiązanie w każdej karcie, cztery punkty za rachunki, po dwa za prawidłowe rozróżnienie przekazania informacji od potwierdzenia zrozumienia oraz wskazanie granic kompetencji. Razem 20 punktów. Błędy ochronne wymagają korekty bez względu na punktację. Kryterium dydaktyczne nie stanowi uprawnienia zawodowego. Recenzja i pilotaż otwarte.

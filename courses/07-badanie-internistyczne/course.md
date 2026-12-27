@@ -44,6 +44,8 @@
 - Dostosowanie języka do rozmówcy
 - Pokonywanie barier komunikacyjnych
 
+[Teoria 1.5](modul-01/01-05/rozdzial.md) · [Praktyka](modul-01/01-05/praktyka.md) · [Karta prowadzącego](modul-01/01-05/prowadzacy.md) · [Multimedia i H5P](modul-01/01-05/media.md)
+
 ### 1.6. Przygotowanie do badania
 
 - Organizacja gabinetu
