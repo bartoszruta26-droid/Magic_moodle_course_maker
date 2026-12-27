@@ -142,6 +142,43 @@ W 15 umownych kartach 11 ma datę przeszczepienia, 10 informację o kontekście 
 
 [10]: https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
 
+## Pracownia F. Gospodarka mineralno-kostna po przeszczepieniu nerki — zapis serii pomiarów
+
+[KDIGO 2017, rozdział 5, zalecenia 5.1–5.7][11] rozróżnia bezpośredni okres po przeszczepieniu nerki i dalszą opiekę. W późniejszym okresie zakres monitorowania wapnia, fosforanów i PTH uwzględnia występujące odchylenia, ich wielkość i przebieg przewlekłej choroby nerek. Nie jest to zalecenie samodzielnego wyznaczenia terminów przez kursanta ani uniwersalny schemat dla osób po przeszczepieniu innych narządów. Należy odróżniać zakres dokumentu od indywidualnego planu ustalonego przez zespół transplantacyjny.
+
+KDIGO w rozdziale 4.1 (zalecenie 4.1.1) podkreśla potrzebę wspólnej oceny kolejnych oznaczeń wapnia, fosforanów i PTH w określonym zakresie stadiów CKD. Rozdział 5 odnosi te zagadnienia do kontekstu przeszczepienia nerki. Przy czytaniu raportu zwracamy uwagę na metodę laboratoryjną, datę, rodzaj próbki, jednostkę, zakres referencyjny oraz inne dane dostępne w tej samej ocenie. Wysoka lub niska pojedyncza wartość nie upoważnia do samodzielnego wyboru terapii, a zmiana wyniku nie musi oznaczać zmiany stanu kości. Rozróżnienie gęstości mineralnej kości od parametrów biochemicznych jest istotne: pomiar BMD służy ocenie między innymi ryzyka złamania w odpowiednim kontekście, ale nie identyfikuje samodzielnie typu zaburzenia obrotu kostnego. Ustalenie rzeczywistej etiologii należy do właściwych specjalistów.
+
+### Stacja F1. Trzy modelowe raporty
+
+| Raport | Informacje modelowe | Pytanie do dalszej oceny |
+|---|---|---|
+| A | Bezpośrednio po przeszczepieniu, określono datę i trzy parametry | Czy dostępna jest metryka każdego oznaczenia i kontekst kliniczny? |
+| B | Dalszy okres opieki, odmienna metoda jednego z oznaczeń | Czy wyniki można prawidłowo porównać? |
+| C | Późniejsza kontrola: brak PTH, odnotowano zmianę czynności nerki | Co pozostaje nieznane, czy istnieje pełna seria danych? |
+
+Uczestnik przedstawia raporty bez przypisywania wynikom wartości referencyjnych, które nie zostały dostarczone. Nie uzupełnia brakującego PTH poprzednim wynikiem z datą bieżącej wizyty. Nie podejmuje decyzji o leczeniu i nie wyznacza częstości badań. W drugiej rundzie prowadzący podaje dwie karty opisujące ten sam wynik w różnych jednostkach; należy ustalić, czy to jeden pomiar, czy kolejny pomiar. Sama liczba wpisów nie określa liczby niezależnych oznaczeń. Także daty wydruku dokumentów nie zastępują dat pobrania.
+
+### Stacja F2. Sześć przypadków modelowych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TP13 | Wynik wczesny potraktowano jako stan ustabilizowany. | Zachować kontekst okresu po zabiegu, nie rozszerzać wniosku. |
+| TP14 | W kolejnej karcie zabrakło wyniku PTH. | Odnotować brak; nie podstawiać wcześniejszej wartości jako bieżącej. |
+| TP15 | Dwie wartości zapisano w odmiennych jednostkach, metoda niejasna. | Najpierw potwierdzić metryki; nie ogłaszać trendu. |
+| TP16 | Pojedynczy wynik BMD uznano za potwierdzenie określonej etiologii zaburzeń kości. | Odróżnić domeny pomiaru i ocenę przyczyny. |
+| TP17 | Plan monitorowania osoby po przeszczepieniu nerki skopiowano do każdej transplantacji. | Sprawdzić zakres wytycznej i odpowiedzialny zespół. |
+| TP18 | Rozbieżność biochemiczna ma uzasadniać samodzielną zmianę leku lub suplementu. | Nie podejmować takiej decyzji; właściwa konsultacja, pilna pomoc przy rzeczywistym zagrożeniu. |
+
+### Stacja F3. Różnice liczebności
+
+Zbiór 20 umownych kart zawiera 15 zapisów daty i metody PTH, 12 zapisów kontekstu czynności przeszczepu, 9 obydwa pola. Tylko metryka: 6; tylko kontekst: 3; żadne: 2; obydwa: 45%. Co najmniej jedno: 18/20 = 90%. W modelu nie wiadomo, czy wyniki kliniczne u brakujących osób były prawidłowe ani czy monitorowanie wykonano zgodnie z planem. To rachunek kompletności, nie ocena częstości CKD-MBD.
+
+### Stacja F4. Wersjonowanie wniosku
+
+Student tworzy dwa syntetyczne podsumowania: przed uzyskaniem pełniejszych metryk i po ich uzyskaniu. Każde ma datę oraz odrębne pola „fakt”, „ograniczenie”, „pytanie do właściwego zespołu”. Oceniający sprawdza zachowanie informacji o czasie, metodzie i braku danych, nie rozpoznanie choroby. Po dwa punkty za TP13–18, cztery za rachunek i dwa za prawidłowe rozdzielenie biomarkerów. Istniejący H5P pozostaje powiązany z warsztatem przekazania informacji; nowe stacje mają formę tekstową.
+
+[11]: https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf#page=18
+
 ## 9. Źródła
 
 1. ADA. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
@@ -156,5 +193,7 @@ W 15 umownych kartach 11 ma datę przeszczepienia, 10 informację o kontekście 
 9. NICE. [Medicines optimisation: NG5](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), EN. Pozycje 8–9 odczytano 27.12.2026; bez powielania materiałów.
 
 10. ADA Professional Practice Committee. [2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes), sekcja PTDM, EN; odczyt 27.12.2026.
+
+11. KDIGO. [CKD-MBD Guideline Update 2017, rozdz. 5, zalecenia 5.1–5.7](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf#page=18); [rozdz. 4.1.1](https://kdigo.org/wp-content/uploads/2026/04/KDIGO-2017-CKD-MBD-Guideline.pdf#page=26), EN, odczyt 27.12.2026.
 
 Dostęp do wcześniejszych źródeł 24.12.2026. Materiał wymaga recenzji klinicznej i testu importu Moodle.
