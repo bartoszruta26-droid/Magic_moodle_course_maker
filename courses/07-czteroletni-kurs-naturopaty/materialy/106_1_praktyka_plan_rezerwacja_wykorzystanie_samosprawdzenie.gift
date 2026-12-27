@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_106_01_FORM_PLAN_01::Ile wynosi R dla P30 Z12 W8? {
+=10#Tak, 30 minus 12 minus 8.
+~20#To suma Z i W.
+~22#Nie odjęto Z.
+}
+
+::NAT4_106_01_FORM_PLAN_02::Czy przeniesienie 5 z Z do W przy stałym P zmienia R? {
+=Nie#Tak, suma Z plus W bez zmian.
+~Tak o pięć mniej#Z maleje tyle co W rośnie.
+~Tak o pięć więcej#Suma bez zmian.
+}
+
+::NAT4_106_01_FORM_PLAN_03::Co oznacza ujemne R w tym zadaniu? {
+=Niespójność z modelowym planem#Tak, to fikcyjne liczby.
+~Dowód bankructwa#Nie ma danych finansowych.
+~Nakaz rzeczywistego zakupu#Nie wykonujemy operacji.
+}
+
+::NAT4_106_01_FORM_PLAN_04::Ile wynosi wspólne S przy dwóch działaniach, gdy S12 liczono raz? {
+=12#Tak, jeden składnik całości.
+~24#To podwojenie.
+~6#To jedna połowa alokacji.
+}
+
+::NAT4_106_01_FORM_PLAN_05::Jaka jest suma B z jednym S? {
+=46#Tak, 16 plus 18 plus 12.
+~58#Wspólny składnik policzono dwa razy.
+~34#Brakuje S.
+}
+
+::NAT4_106_01_FORM_PLAN_06::Czy oba podziały S w B mogą dać tę samą sumę? {
+=Tak, gdy przydziały sumują się do S#Tak, suma punktów zostaje.
+~Nie#Rozkład nie musi zmieniać sumy.
+~Tylko gdy udziały równe#Proporcjonalny też zachowuje S.
+}
+
+::NAT4_106_01_FORM_PLAN_07::Plan C wynosi 30 Q na 10 kart. Jaka średnia? {
+=3#Tak, 30 przez 10.
+~30#To suma.
+~2#To składnik zmienny.
+}
+
+::NAT4_106_01_FORM_PLAN_08::Czy mniejsza suma C dowodzi mniejszej średniej? {
+=Nie#Tak, mianownik może zmaleć.
+~Tak zawsze#W C średnia rośnie.
+~Tak przy niezmiennym składniku stałym#Stały składnik dzielimy przez mniej kart.
+}
+
+::NAT4_106_01_FORM_PLAN_09::Ile nowych punktów w t2 przy stanie 9 i 14? {
+=5#Tak, różnica stanów.
+~14#To stan narastający.
+~23#To suma stanów.
+}
+
+::NAT4_106_01_FORM_PLAN_10::Ile wynosi stan narastający po 9,5,4 nowych punktach? {
+=18#Tak, suma okresowych.
+~41#To suma stanów narastających.
+~14#To stan po t2.
+}
+
+::NAT4_106_01_FORM_PLAN_11::Czy zgodność liczb E2 i E3 dowodzi tożsamości wersji? {
+=Nie#Tak, potrzebne źródło.
+~Tak zawsze#Liczby mogą być identyczne w różnych wersjach.
+~Tak, gdy to samo W#Jedno pole nie rozstrzyga.
+}
+
+::NAT4_106_01_FORM_PLAN_12::Czy wynik R potwierdza rezultat zdrowotny lub społeczny? {
+=Nie#Tak, nie ma danych o rezultacie.
+~Tak przy dodatnim R#To model rachunkowy.
+~Tak przy zerowym R#Zero nie mierzy jakości.
+}
