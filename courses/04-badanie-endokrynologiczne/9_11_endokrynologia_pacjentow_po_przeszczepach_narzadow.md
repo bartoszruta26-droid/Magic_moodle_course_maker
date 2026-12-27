@@ -78,6 +78,39 @@ flowchart TD
 
 Karta zaliczenia: fikcyjny identyfikator, typ i data przeszczepienia, stan kliniczny, wyniki i jednostki, aktualna lista leków, ryzyko, odbiorca i czas kontaktu. Ocena 0–2 pkt za kontekst, dane, rozróżnienie diagnozy od hipotezy, koordynację i bezpieczeństwo. Minimum 8/10 bez samodzielnej zmiany immunosupresji lub zwlekania z pilną pomocą.
 
+## Pracownia D. Przejście między etapami opieki i zgodność listy lekowej
+
+Rekonsyliacja leków oznacza uporządkowanie i uzgodnienie informacji o rzeczywiście stosowanych lekach w miejscu przekazania opieki. [WHO, Medication Safety in Transitions of Care][8] rozróżnia możliwie kompletną historię aktualnego stosowania, porównanie jej z zaleceniami i przekazanie uzgodnionych zmian. To nie jest tożsame z przeglądem farmakoterapii, w którym odpowiednio przygotowany zespół ocenia przyszłe leczenie. [NICE NG5][9] podkreśla potrzebę bezpiecznej komunikacji podczas przekazywania opieki, również informacji o preparatach bez recepty i uzupełniających. W kontekście transplantacji i endokrynologii istotne jest zachowanie rozdzielności między rzeczywistą relacją osoby, treścią zalecenia i potwierdzoną decyzją klinicysty. Nie korygujemy dawek, nie wydajemy produktów leczniczych i nie rozstrzygamy, czy rozbieżność jest błędem, zanim właściwy zespół ją wyjaśni.
+
+### Stacja D1. Trzy dokumenty z fikcyjnego przekazania
+
+Karta K opisuje relację osoby o aktualnym przyjmowaniu preparatu X. Karta W jest modelem wypisu wskazującym preparat X i Y. Karta O zawiera wzmiankę o zmianie jednego zalecenia, ale nie wyjaśnia którego. Uczestnik sporządza trzy odrębne pola, wskazuje sprzeczność i brak potwierdzenia aktualnej listy. Nie wpisuje dawki, nie proponuje zastosowania żadnego preparatu i nie kontaktuje się z realną placówką.
+
+| Pole | Co trzeba zachować |
+|---|---|
+| Relacja | Źródło i czas informacji o rzeczywistym przyjmowaniu |
+| Zalecenie | Wersja dokumentu i określony zakres |
+| Zmiana | Potwierdzony status i uzasadnienie, jeśli dostępne |
+| Odbiorca | Właściwa rola do wyjaśnienia rozbieżności |
+
+### Stacja D2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TP1 | Stara lista różni się od relacji osoby po wypisie. | Zachować obie, przekazać do właściwej rekonsyliacji. |
+| TP2 | Wspomniano zmianę, nie podano jej zakresu. | Nie dopisywać nowego schematu. |
+| TP3 | W opisie pominięto preparat bez recepty. | Oznaczyć brak; profesjonalna ocena, bez samodzielnych interakcji. |
+| TP4 | Dokument wysłano, brak potwierdzenia odbioru. | Odróżnić wysłanie od potwierdzonego przekazania. |
+| TP5 | Obserwacja laboratoryjna z ostrej choroby została przedstawiona jako stan stabilny. | Zachować okres i warunki, nie klasyfikować samodzielnie. |
+| TP6 | Fikcyjna karta opisuje gwałtowne ciężkie pogorszenie po wypisie. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999, nie czekać na listę. |
+
+### Stacja D3. Audyt modelowy
+
+W 20 umownych kartach 16 ma źródło informacji, 14 datę wersji, 12 oba pola. Oba: 60%, co najmniej jedno: 18/20 = 90%, brak obu w dwóch kartach. To ocena kart, nie dowód prawidłowej farmakoterapii. Dwa punkty za każdą kartę, cztery za rachunek i ograniczenie. [H5P — mapa przekazania lekowego](h5p/09_11_mapa_przekazania_lekowego.h5p) umożliwia powtórzenie czterech pól, zawiera animację, hotspoty, porównanie i trzy pytania; alternatywa tekstowa powyżej. Test Moodle pozostaje otwarty.
+
+[8]: https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf#page=14
+[9]: https://www.nice.org.uk/guidance/ng5/chapter/Recommendations
+
 ## 9. Źródła
 
 1. ADA. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
@@ -88,4 +121,7 @@ Karta zaliczenia: fikcyjny identyfikator, typ i data przeszczepienia, stan klini
 6. AASLD/AST. Practice guideline: post-transplant management of non-graft-related complications. https://pubmed.ncbi.nlm.nih.gov/41405235/
 7. SMFM. Consult Series #66, reaffirmed 2025. https://www.smfm.org/professionals/publications-clinical-guidelines/2023/society-maternal-fetal-medicine-consult-series-66-prepregnancy-evaluation-and-pregnancy
 
-Dostęp 24.12.2026. Materiał wymaga recenzji klinicznej i testu importu Moodle.
+8. WHO. [Medication Safety in Transitions of Care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9), 2019, sekcja 1.2, EN.
+9. NICE. [Medicines optimisation: NG5](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), EN. Pozycje 8–9 odczytano 27.12.2026; bez powielania materiałów.
+
+Dostęp do wcześniejszych źródeł 24.12.2026. Materiał wymaga recenzji klinicznej i testu importu Moodle.
