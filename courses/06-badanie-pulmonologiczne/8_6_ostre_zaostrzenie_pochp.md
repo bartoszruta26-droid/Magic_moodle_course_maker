@@ -91,10 +91,35 @@ Notatka SBAR zawiera sytuację, tło, obserwacje i potrzebę dalszego działania
 
 Oceniamy sześć kryteriów od 0 do 2: odtworzenie stanu bazowego, rozpoznanie pilności, chronologia, uwzględnienie odmiennych przyczyn, odczyt warunków pomiaru i przekazanie informacji. Autorski próg 10/12 bez błędu krytycznego. Błąd krytyczny to odroczenie alarmu, prowokowanie wysiłku przy ciężkim pogorszeniu lub samodzielna zmiana medycznej terapii. Po instruktażu uczestnik rozwiązuje nowy przypadek.
 
+## 8. Pracownia C — stan wyjściowy, nowe pogorszenie i odzyskiwanie funkcjonowania
+
+[GOLD 2027, rozdział 4](https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf#page=114) [1] opisuje znaczenie ostrego pogorszenia objawów oraz konieczność uwzględniania innych stanów mogących je naśladować. [NICE NG115](https://www.nice.org.uk/guidance/ng115/chapter/Recommendations) [2] odnosi zmianę do zwykłego stanu osoby. W [NICE NG114](https://www.nice.org.uk/guidance/ng114/chapter/Recommendations) [4] wskazano, że nie wszystkie zaostrzenia są związane z infekcją bakteryjną oraz że szybkie lub istotne pogorszenie wymaga ponownej oceny. Nie wykorzystujemy tej informacji do doboru antybiotyków ani samodzielnego rozstrzygania przyczyny.
+
+### Stacja C1. Odczyt osi czasu
+
+Fikcyjna karta zawiera trzy zdarzenia: potwierdzony wcześniejszy opis funkcjonowania, zgłoszenie nowego ograniczenia oraz informację o późniejszym spotkaniu z właściwym specjalistą. Uczestnik odróżnia czas obserwacji od początku objawów, gdy ten drugi nie został ustalony. Nie porównuje wyników tylko dlatego, że oba wpisy noszą nazwę „duszność”. Wskazuje, czy opis dotyczy spoczynku, zwykłych czynności czy innego kontekstu. Nie prowokuje wysiłku w celu weryfikacji zgłoszenia i nie podejmuje decyzji o leczeniu. Przy faktycznym zagrożeniu zdrowia lub życia pomoc ratunkowa ma pierwszeństwo.
+
+| Karta | Modelowy problem | Kierunek dokumentacji |
+|---|---|---|
+| PZ1 | Wcześniejszy stan stabilny utożsamiono z aktualnym. | Wydziel zgłoszoną zmianę oraz czas. |
+| PZ2 | Datę zapisu uznano za datę początku. | Oznacz początek jako nieustalony. |
+| PZ3 | Sam kaszel nazwano dowodem infekcji bakteryjnej. | Nie wnioskuj o przyczynie z jednego objawu. |
+| PZ4 | Nie opisano warunków odczytu saturacji. | Zaznacz niewiadomą, nie dobieraj tlenoterapii. |
+| PZ5 | Wizyta kontrolna została zaplanowana, ale nie potwierdzona. | Nie zapisuj jako wykonanej. |
+| PZ6 | Wystąpiła rzeczywista ciężka duszność z zaburzeniami świadomości. | Natychmiastowa pomoc 112/999, nie czekać na zapis ani pomiar. |
+
+### Stacja C2. Kontrola jakości przekazania
+
+W modelu sześciu kart w pięciu ustalono datę sporządzenia, w trzech czas początku zgłoszonej zmiany. Udziały 5/6 = 83,3% oraz 3/6 = 50% opisują kompletność pól, nie częstość zaostrzeń. Zapisz dwa zdania o aktualnym stanie i jedno o tym, czego nie ustalono. Właściwy zespół ocenia przyczynę, ciężkość i potrzebę dalszych decyzji klinicznych. Nie zakładamy, że dokumentacja oznacza poprawę zdrowotną ani gotowość do powrotu do wysiłku.
+
+**[H5P — cztery pola opisu pogorszenia](h5p/08_06_cztery_pola_opisu_pogorszenia.h5p)**: klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela PZ1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez importu, testu odtwarzania i dostępności Moodle. Nie jest narzędziem kwalifikacji do leczenia ambulatoryjnego ani testem czynnościowym.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD. 2027 Report, version 1.1, 20.11.2026, chapter 4 [Internet]. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
 2. National Institute for Health and Care Excellence. Chronic obstructive pulmonary disease in over 16s: diagnosis and management. NG115 [Internet]. https://www.nice.org.uk/guidance/ng115/chapter/Recommendations
 3. Global Initiative for Chronic Obstructive Lung Disease. GOLD 2027 Pocket Guide, version 1.1, 20.11.2026 [Internet]. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-2027-POCKET-GUIDE-v1.1-20Nov2026_WMV.pdf
+
+4. NICE. [Chronic obstructive pulmonary disease (acute exacerbation): antimicrobial prescribing](https://www.nice.org.uk/guidance/ng114/chapter/Recommendations), NG114, EN, dostęp 27.12.2026. Ponownie odczytano GOLD 2027 v1.1 i NG115; odsyłacze bez reprodukcji grafik.
 
 Źródła sprawdzono 24.12.2026. **Status:** wymagana niezależna recenzja kliniczna, sprawdzenie lokalnych ścieżek ratunkowych oraz próbny import Moodle.
