@@ -151,6 +151,45 @@ W [Kompendium Katechizmu](https://www.vatican.va/archive/compendium_ccc/document
 
 Dla każdej karty zapisz cechę wyboru, istotną rację i konkretną możliwą korektę. Porównaj z odpowiedzią kluczową. Prowadzący daje informację zwrotną odnoszącą się do uzasadnienia, nie do osobistego charakteru czy wiary. W przypadku rzeczywistego zagrożenia priorytetem jest bezpieczeństwo i właściwa pomoc, nie kontynuowanie symulacji.
 
+## 9. Pracownia VI — formacja sumienia i korekta błędnego osądu
+
+W [KKK 1778–1782](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html) [10] sumienie opisano w związku z sądem rozumu dotyczącym konkretnego czynu i osobistą odpowiedzialnością. [KKK 1783–1785](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.html) [11] wskazuje potrzebę trwałej formacji, a [KKK 1790–1794](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iv_erroneous_judgment.html) [12] uwzględnia możliwość błędu i potrzebę rozróżnienia samego czynu od osobistej odpowiedzialności. Nie traktujemy sumienia jako prywatnej opinii, która automatycznie ustanawia normę moralną, ani nie próbujemy decydować w jego miejsce. W nauczaniu katolickim wymiar prawdy i wymiar wolności pozostają związane z godnością osoby.
+
+### Stacja E. Korekta decyzji po sprostowaniu faktów
+
+W fikcyjnym centrum edukacyjnym przygotowano informację, że wszystkie osoby mają równy dostęp do materiału. W dobrej wierze opublikowano ogłoszenie o dostępnej wersji tekstowej. Następnie pojawiła się sprawdzona wiadomość, że odsyłacz nie działa. Zespół ma zdecydować o sprostowaniu ogłoszenia. Nie rozstrzygamy stanu moralnego członków zespołu. Badamy treść wcześniejszej decyzji, nowe dane i sposób odpowiedzialnej reakcji na błąd.
+
+| Pole analizy | Informacja w fikcyjnym modelu |
+|---|---|
+| Pierwotna racja | Chęć przekazania materiału wszystkim zainteresowanym. |
+| Fakt potwierdzony później | Wersja tekstowa jest w chwili kontroli niedostępna. |
+| Granica wiedzy | Nie wiadomo, jak długo odsyłacz był niedostępny i ile osób napotkało problem. |
+| Właściwa korekta | Uzupełnić rzeczywisty stan oraz zaplanować weryfikowalną naprawę. |
+| Odpowiedzialność | Przypisać zadanie techniczne właściwej osobie bez publikowania prywatnych ocen. |
+
+W pierwszej rundzie każdy uczestnik zapisuje neutralne sprostowanie zawierające tylko potwierdzony fakt. W drugiej dodaje zdanie o tym, czego nie ustalono. W trzeciej proponuje sposób odróżnienia planu naprawy od jej zakończenia. Nie deklaruje, że wykonano naprawę, jeśli nie ma potwierdzenia. Rozum praktyczny pomaga tutaj połączyć troskę o dobro wspólne, obowiązek prawdomówności i odpowiedzialność za środki. Przy ocenie błędu nie trzeba osobie przypisywać złej intencji tylko dlatego, że pierwotna informacja okazała się nieprawdziwa.
+
+### Stacja F. Sąd moralny, źródło normy i ocena odpowiedzialności
+
+W [Veritatis splendor, nr 54–64](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html) [13] Jan Paweł II podejmuje relację między sumieniem a prawdą moralną oraz znaczenie formacji. Rozważ dwie fikcyjne notatki: jedna twierdzi, że szczere przekonanie automatycznie czyni każdy wybór dobrym; druga stwierdza, że błąd w działaniu zawsze pozwala osądzić pełną odpowiedzialność osoby. Obie pomijają ważne rozróżnienia. Wypisz w tabeli twierdzenie o przedmiocie działania, dostępnych informacjach i okolicznościach. Zaznacz, że nieznana pozostaje osobista odpowiedzialność moralna. Nie sporządzaj listy grzechów rzeczywistych osób.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| RS1 | Zdecydowany ton wypowiedzi uznano za dowód prawdziwości sądu. | Sprawdzić racje, fakty i normę. |
+| RS2 | Jeden błąd informacyjny nazwano pełnym dowodem winy osoby. | Oddzielić ocenę czynu od nieustalonego zakresu odpowiedzialności. |
+| RS3 | Sprostowanie prawdziwych danych uznano za niepotrzebne, bo cel był dobry. | Dobry zamiar nie usuwa obowiązku rzetelnej korekty. |
+| RS4 | Trudność zadania ma usprawiedliwiać każdą metodę osiągnięcia celu. | Rozważyć moralną adekwatność środka. |
+| RS5 | Prowadzący chce samodzielnie przesądzać o sumieniu uczestnika. | Zachować granice kompetencji i dobrowolność formacji. |
+| RS6 | Przyznanie się do niewiedzy uznano za brak zaangażowania. | Docenić rzetelność i wskazać następny możliwy krok poznawczy. |
+
+## 10. Projekt końcowy — przejrzysta argumentacja praktyczna
+
+Pracę kończymy na neutralnym zestawie danych, nie na analizie życia osobistego. Zespół przygotowuje trzyczęściową kartę: rzeczywisty problem, uzasadniona propozycja działania, ograniczenia i sposób ponownego sprawdzenia. Wybiera jeden z modelowych przykładów z pracowni I–VI, dopisuje dwie możliwe reakcje i rozważa ich przedmiot, cel i okoliczności. Nie wybiera środka wyłącznie dlatego, że zapewnia korzystny wizerunek zespołu. W razie ograniczonej wiedzy ustala, do jakiego źródła lub osoby kompetentnej można się zwrócić; w przypadku zagrożenia nie odracza właściwej pomocy. W drugim przebiegu partner wskazuje jedną nieuzasadnioną przesłankę i jeden element możliwy do poprawy. 
+
+Ostatnia wersja karty powinna pokazywać, że argument zmieniono na podstawie racji, nie przymusu. Prowadzący stosuje dotychczasową rubrykę 20-punktową, nie dodaje oceny prywatnego sumienia ani religijności. H5P pozostaje powtórzeniem wcześniejszych czterech pól rozumowania; nowe karty rozwijają umiejętność formułowania sprostowań i odpowiedzialnego rozdzielania rodzaju sądu.
+
+Na potrzeby samodzielnej pracy przygotuj także krótką metrykę poprawki: miejsce pierwotnego twierdzenia, źródło nowej informacji i datę weryfikacji. Jeśli zmiana dotyczy oceny środka, wyjaśnij dlaczego nie wystarcza jedynie zmiana słownictwa. Jeżeli sprawa pozostaje otwarta, oznacz ją jako nierozstrzygniętą, zamiast formułować pewny wniosek. W recenzji uwzględnij, czy język przekazuje błąd bez stygmatyzacji człowieka i czy zachowano jego prawo do prywatności.
+
 ## Bibliografia
 
 1. Tomasz z Akwinu. *Summa theologiae*, I–II, q. 94. [Corpus Thomisticum](https://www.corpusthomisticum.org/sth2094.html).
@@ -164,5 +203,10 @@ Dla każdej karty zapisz cechę wyboru, istotną rację i konkretną możliwą k
 
 8. Katechizm Kościoła Katolickiego. 1803–1811. [Cnoty ludzkie, wersja ES](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html), ES, dostęp 27.12.2026.
 9. Stolica Apostolska. [Kompendium KKK](https://www.vatican.va/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html), EN, dostęp 27.12.2026; por. 1798–1800 oraz 1833–1839. Odsyłacze bez kopiowania grafik.
+
+10. KKK. [The Judgment of Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/i_the_judgment_of_conscience.html), 1778–1782, EN.
+11. KKK. [The Formation of Conscience](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.html), 1783–1785, EN.
+12. KKK. [Erroneous Judgment](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iv_erroneous_judgment.html), 1790–1794, EN.
+13. Jan Paweł II. [Veritatis splendor, 54–64](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_06081993_veritatis-splendor.html), PL. Odsyłacze odczytano 27.12.2026.
 
 Źródła odszukano 24.12.2026. Scenariusze, arkusz i diagram autorskie. Pełny standard lekcji, multimedia, niezależna recenzja i test importu pozostają otwarte.
