@@ -41,7 +41,7 @@
    - 2.3.1. Podstawy teoretyczne i anatomia kliniczna
    - 2.3.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.3.3. Przypadek kliniczny, dokumentacja i samoocena
-2.4. Mięśnie i ścięgna
+2.4. Mięśnie i ścięgna — [materiał praktyczny](2_4_miesnie_i_sciegna.md), [H5P do pilotażu](h5p/02_04_cztery_pola_miesnia.h5p)
    - 2.4.1. Podstawy teoretyczne i anatomia kliniczna
    - 2.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.4.3. Przypadek kliniczny, dokumentacja i samoocena

@@ -1,0 +1,66 @@
+# 2.4. Mięśnie i ścięgna
+
+[Spis treści](course.md) · [H5P: cztery pola organizacji mięśnia](h5p/02_04_cztery_pola_miesnia.h5p) · [Rejestr multimediów](media/02_04_rejestr.md)
+
+> Materiał dydaktyczny do niezależnego przeglądu ortopedy i fizjoterapeuty. Wszystkie karty i liczby są fikcyjne. Nie wykonujemy badań osób, prób siły, dźwigania, rozciągania, prowokacji bólu ani manipulacji. Cel 2500–3500 słów.
+
+## 2.4.1. Podstawy teoretyczne i anatomia kliniczna
+
+Mięśnie szkieletowe uczestniczą w wytwarzaniu siły, utrzymaniu położenia części ciała i stabilizacji stawów. Każdy mięsień jest strukturą złożoną: zawiera włókna mięśniowe, tkankę łączną, unaczynienie i unerwienie. [OpenStax 10.2][1] opisuje hierarchię organizacji mięśnia i połączenie z elementami tkanki łącznej, które uczestniczą w przekazywaniu napięcia. Ścięgno jest strukturą tkanki łącznej współuczestniczącą w przeniesieniu sił, nie tkanką kurczliwą w tym samym sensie co włókno mięśnia szkieletowego. W określonych połączeniach przyczep może mieć postać rozcięgna lub występować inna konfiguracja przestrzenna. Nie wszystkie mięśnie mają identyczną budowę lub funkcję.
+
+| Poziom organizacji | Termin | Zakres pojęcia |
+|---|---|---|
+| Cały mięsień | Namięsna, epimysium | Osłona całego mięśnia |
+| Pęczek włókien | Omięsna, perimysium | Osłona pęczków |
+| Pojedyncze włókno | Śródmięsna, endomysium | Tkanka łączna otaczająca włókno |
+| Połączenie wykonawcze | Ścięgno lub rozcięgno | Element przekazywania sił |
+
+W [OpenStax 11.1][2] pokazano przykłady zróżnicowanego ułożenia pęczków i współpracy mięśni. Określenia dotyczące agonistów, antagonistów oraz synergistów zależą od rozpatrywanej czynności. Nie nadajemy jednej niezmiennej funkcji każdej strukturze niezależnie od położenia i kontekstu. Znajomość modelu nie pozwala samodzielnie ustalić stanu tkanek, bezpiecznego obciążenia ani przyczyny bólu konkretnej osoby.
+
+## 2.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
+
+### Stacja A. Schemat zagnieżdżonych struktur
+
+Prowadzący przekazuje trzy schematyczne prostokąty: największy oznacza cały mięsień, środkowy pęczek, najmniejszy włókno. Uczestnik przypisuje właściwe pojęcia do granic modelu. Następnie porównuje schemat z drugim, w którym zmieniono kolejność opisów. Błędna etykieta nie świadczy o zmianie cech tkanki. W przypadku nieoznaczonej granicy uczący się wskazuje, że odniesienie do rzeczywistej struktury pozostaje niepewne. Nie tworzymy instrukcji badania palpacyjnego ani nie ćwiczymy na ciele uczestników.
+
+~~~mermaid
+flowchart TD
+ A[Caly miesien] --> B[Peczki wlokien]
+ B --> C[Wlokna miesniowe]
+ C --> D[Elementy kurczliwe]
+ A --> E[Tkanka laczna i sciegno]
+ E --> F[Przekazanie napiecia]
+~~~
+
+Alternatywa: model rozróżnia cały mięsień, pęczki, włókna i elementy kurczliwe; odrębna gałąź przedstawia rolę struktur łącznotkankowych w przekazywaniu napięcia. Diagram nie przedstawia rzeczywistych sił lub parametrów urazu.
+
+### Stacja B. Rozdzielenie relacji o funkcji od opisu struktury
+
+W pierwszej fikcyjnej karcie zapisano, że osoba deklaruje trudność wykonania pewnej czynności. Druga zawiera hipotetyczny opis jednego ścięgna bez metryki czasowej. Uczestnik powinien zachować obie informacje jako odrębne dane, nie zastępować relacji funkcjonalnej samym opisem tkanki. W drugim wariancie sam opis anatomiczny przypisano „osłabieniu mięśnia”, choć w karcie nie ma wyniku żadnej oceny czynnościowej. Wzorcowy zapis: „W dostępnym dokumencie opisano strukturę, nie ustalono danych dotyczących funkcji”. W rzeczywistej sytuacji właściwa ocena należy do uprawnionego personelu.
+
+### Stacja C. Rachunek dokumentacyjny
+
+W 20 fikcyjnych planszach 16 ma oznaczenie poziomu organizacji, 12 zawiera legendę warstw tkanki łącznej, a w 10 są oba pola. Obie informacje: 10/20 = 50%. Co najmniej jedna: 16 + 12 − 10 = 18/20 = 90%. Dwie plansze nie mają żadnego z tych elementów. Artymetyka opisuje kompletność plansz, nie stan mięśni, sprawność lub wytrzymałość tkanek. Nie wyliczamy wartości siły z rozmiaru symboli.
+
+## 2.4.3. Przypadek kliniczny, dokumentacja i samoocena
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| MS1 | Pęczek włókien podpisano jako pojedyncze włókno. | Skorygować poziom organizacji według legendy. |
+| MS2 | Namięsną utożsamiono z osłoną jednego włókna. | Odróżnić poziomy tkanki łącznej. |
+| MS3 | Ścięgno przedstawiono jako komórkę kurczliwą. | Rozdziel funkcję tkanki łącznej od aktywności włókna mięśniowego. |
+| MS4 | Z modelu wyprowadzono wniosek o indywidualnym obciążeniu. | Odrzuć wniosek; schemat nie jest pomiarem. |
+| MS5 | Relacja o trudności ruchowej uznana za wynik badania ścięgna. | Zachowaj źródło i odróżnij relację od oceny strukturalnej. |
+| MS6 | Fikcyjna karta opisuje uraz, ciężki nagły ból i poważne pogorszenie funkcji. | Nie wykonuj prób; w rzeczywistym zagrożeniu zdrowia lub życia wezwij właściwą pomoc alarmową 112/999. |
+
+Po dwa punkty za sześć kart, cztery za rachunek i dwa za uzasadnienie ograniczenia modelu. H5P łączy klikaną infografikę, porównanie obrazów, krótką animację i trzy pytania decyzyjne. Alternatywa tekstowa: tabela MS1–6. Jego działanie w Moodle wymaga odrębnego pilotażu. Ocena dydaktyczna nie nadaje uprawnień klinicznych.
+
+## Źródła
+
+1. OpenStax. [Anatomy and Physiology 2e, 10.2 Skeletal Muscle][1], EN.
+2. OpenStax. [11.1 Interactions of Skeletal Muscles, Their Fascicle Arrangement, and Their Lever Systems][2], EN.
+
+[1]: https://openstax.org/books/anatomy-and-physiology-2e/pages/10-2-skeletal-muscle
+[2]: https://openstax.org/books/anatomy-and-physiology-2e/pages/11-1-interactions-of-skeletal-muscles-their-fascicle-arrangement-and-their-lever-systems
+
+Odsyłacze do wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik; odczyt 27.12.2026. Recenzja i pilotaż otwarte.
