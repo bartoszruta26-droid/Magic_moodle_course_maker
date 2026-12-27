@@ -124,6 +124,42 @@ Przygotuj trzy kartoniki: „co osoba chce robić”, „jakie trudności zgłas
 
 W modelu dziesięciu dokumentów sześć zawiera cel podany przez osobę, siedem opisuje barierę organizacyjną, a cztery zawierają oba elementy. 4/10 = 40% obejmuje oba pola; 6+7−4 = 9 dokumentów (90%) zawiera co najmniej jedno. Jedna karta nie zawiera żadnego. Liczby mówią o kompletności dokumentacji, nie o stanie zdrowia. Zadanie uznaje się za wykonane po poprawnym rozróżnieniu źródeł, rachunku i przygotowaniu neutralnego pytania do konsultacji. W przypadku alarmu pomoc jest ważniejsza od formularza. Zapisany H5P dotyczy metadanych CGM, nie zastępuje nowej pracowni.
 
+## 11. Pracownia H — ciągłość informacji przy zmianie miejsca opieki
+
+W [NICE NG5, sekcje 1.2–1.3](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations) [6] uzgadnianie informacji o lekach podczas przejść między miejscami opieki jest zadaniem odpowiednich profesjonalistów, którzy identyfikują rozbieżności, dokumentują zmiany i przekazują aktualne informacje. [ADA 2027, rozdział 13, tabela 13.4](https://diabetesjournals.org/care/article/50/Supplement_1/S311/173026/13-Older-Adults-Standards-of-Care-in-Diabetes-2027) [2] omawia znaczenie informacji dotyczących leczenia cukrzycy, technologii, wcześniejszych zdarzeń i potrzeb wsparcia przy zmianie miejsca opieki osoby starszej. Uczestnik nie dokonuje uzgodnienia farmakoterapii samodzielnie. Poniższe karty zawierają fikcyjne etykiety, nie nazwy leków, dawki ani schematy leczenia. Cel to rozpoznanie niejasności wymagającej właściwej konsultacji.
+
+### 11.1. Dokumenty o różnych datach i zakresie
+
+| Pole | Dokument A (wcześniejszy) | Dokument B (późniejszy) | Co zaznaczyć |
+|---|---|---|---|
+| Pozycja X | Wymieniona | Wymieniona | Potwierdzić zakres aktualnego dokumentu u właściwej osoby. |
+| Pozycja Y | Wymieniona | Brak wpisu | Nie zakładać, że została odstawiona. |
+| Pozycja Z | Brak wpisu | Wymieniona | Nie ustalać samodzielnie rozpoczęcia ani sposobu przyjmowania. |
+| Wsparcie | Nie opisano | Wskazano potrzebę czytelnej informacji | Ustalić odpowiedni sposób przekazania. |
+
+Prowadzący prosi o sporządzenie listy rozbieżności, nie o utworzenie nowej listy leków gotowej do zastosowania. Sam fakt, że dokument B jest późniejszy, nie dowodzi pełnej zgodności wszystkich informacji z aktualną sytuacją. Na kartę należy przenieść informację o dacie, rodzaju dokumentu, źródle i statusie rozbieżności. Uprawniony zespół ustala dalsze działanie. Dostęp do potrzebnych informacji nie oznacza prawa do rozpowszechniania dokumentu. W rzeczywistym zagrożeniu życia lub zdrowia pomoc nie może czekać na uzupełnienie dokumentów.
+
+## 12. Pracownia I — kontrola informacji o przejściu między placówkami
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| GE13 | Brak pozycji w późniejszym dokumencie uznano za potwierdzenie odstawienia. | Oznaczyć rozbieżność, bez decyzji o leczeniu. |
+| GE14 | Informację podaną przez osobę uznano bez weryfikacji za pełną listę. | Zachować źródło i zakres niepewności. |
+| GE15 | Uczestnik chce samodzielnie ustalić dawkowanie z dwóch niespójnych dokumentów. | Przekazać do właściwego profesjonalisty. |
+| GE16 | Zgłoszona trudność odczytania instrukcji nie znalazła się w przekazaniu. | Odnotować potrzebę dostępnego formatu. |
+| GE17 | Zapisano skierowanie do dalszego wsparcia, brak potwierdzenia jego uruchomienia. | Rozróżnić plan od potwierdzonej realizacji. |
+| GE18 | W modelu osoba nagle ciężko się pogorszyła, lista nadal niepełna. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc, bez czekania. |
+
+### 12.1. Karta końcowa
+
+Uczestnik formułuje trzyzdaniową notatkę: pewna informacja, rozbieżność i pytanie do odpowiedzialnego zespołu. W modelu dziesięciu zapisów siedem zawiera oznaczenie źródła, pięć z tych siedmiu również potwierdzenie przekazania. To 7/10 = 70%, 5/10 = 50% oraz 5/7 ≈ 71,4%. Nie potwierdzają skuteczności leczenia ani bezpieczeństwa schematu. Nie przypisujemy człowiekowi odpowiedzialności za niepełny zapis. Sprawdź rachunki, cel komunikacji i właściwą rolę; zapisz brak informacji zamiast go uzupełniać domysłem.
+
+W [ADA 2027, rozdział 16, zalecenie 16.18](https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care) [7] podkreślono potrzebę zindywidualizowanego planowania wypisu oraz uwzględnienia możliwości przyjmującej placówki. W zadaniu nie przygotowujemy rzeczywistego planu wypisu i nie decydujemy o przyjmowaniu preparatów. Oceniane są rzetelność rozróżnienia dokumentów, granice uprawnień, dostępność i bezpieczeństwo. Zachowany H5P dotyczy metadanych CGM; nowe karty rozwijają odrębną umiejętność czytania dokumentów.
+
+### 12.2. Zmiana źródła wiadomości
+
+W odrębnym modelu informacja o terminie kontaktu znajduje się wyłącznie w ustnej relacji opiekuna, natomiast przekazany dokument nie zawiera terminu. Nie oznacza to, że kontaktu nie zaplanowano. Uczestnik odróżnia wypowiedź od potwierdzenia dokumentalnego i zaznacza potrzebę weryfikacji u właściwej osoby. Nie wymaga ujawniania prywatnych danych ani nie zmienia zaplanowanej opieki. Właściwa informacja zwrotna obejmuje zakres tego, co wiadomo, i to, czego nadal nie ustalono.
+
 ## Bibliografia
 
 1. Endocrine Society. Hormones and Aging: An Endocrine Society Scientific Statement. J Clin Endocrinol Metab. 2023;108(8):1835. https://academic.oup.com/jcem/article/108/8/1835/7192004
@@ -132,5 +168,8 @@ W modelu dziesięciu dokumentów sześć zawiera cel podany przez osobę, siedem
 4. National Institute for Health and Care Excellence. Thyroid disease: assessment and management. NG145 [Internet]. [dostęp 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
 
 5. NICE. [Multimorbidity: clinical assessment and management](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations). NG56, EN, dostęp 27.12.2026. ADA 2027 rozdz. 13 odczytano ponownie 27.12.2026.
+
+6. NICE. [Medicines optimisation: the safe and effective use of medicines](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), NG5, EN.
+7. ADA Professional Practice Committee. [16. Diabetes Care in the Hospital: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S383/173028/16-Diabetes-Care-in-the-Hospital-Standards-of-Care), EN. Źródła [2,6–7] odczytano 27.12.2026.
 
 **Bramka jakości:** materiał nie jest protokołem decyzji klinicznych. Wymaga niezależnego przeglądu endokrynologicznego i geriatrycznego oraz próbnego importu Moodle.
