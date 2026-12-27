@@ -1,0 +1,71 @@
+::ENDO_03_03_01_ring::Papierowy pierścień ma C1 i H1. Jaka jest charakterystyka? {
+=0#Różnica wynosi zero.
+~1#To tylko C.
+~2#To suma, nie różnica.
+}
+
+::ENDO_03_03_02_empty::Czy pusta plansza i pierścień o χ zero mają te same C i H? {
+=Nie#Pusta ma oba zero, pierścień oba jeden.
+~Tak#Równa różnica nie rozstrzyga składników.
+~Tylko przy tej samej liczbie pól#Pusta nie ma pól X.
+}
+
+::ENDO_03_03_03_area::Czy osiem pól X zawsze daje tę samą χ? {
+=Nie#Pierścień i pełny prostokąt mają różne H.
+~Tak#Liczba pól nie określa otworów.
+~Tylko w prostokącie#Nie jest to ogólna reguła ilości pól.
+}
+
+::ENDO_03_03_04_twoholes::Jedna składowa i dwa otwory: jaka χ? {
+=Minus jeden#Różnica jeden minus dwa.
+~Jeden#Pominięto otwory.
+~Trzy#To suma.
+}
+
+::ENDO_03_03_05_fill::Wypełnienie jednego otworu bez zmiany C daje jaką zmianę χ? {
+=Wzrost o jeden#H maleje.
+~Spadek o jeden#Ujemny składnik staje się mniejszy.
+~Zero#Zmieniła się liczba otworów.
+}
+
+::ENDO_03_03_06_merge::Połączenie dwóch składowych bez tworzenia otworu daje co? {
+=Spadek χ o jeden#C maleje.
+~Wzrost χ o jeden#Nie rośnie C.
+~Brak zmiany#Zmienia się C.
+}
+
+::ENDO_03_03_07_separate::Dodanie odrębnego pola X bez otworu daje co? {
+=Wzrost χ o jeden#C wzrasta.
+~Spadek χ o jeden#Nie zmniejszamy C.
+~Zero#Powstaje składowa.
+}
+
+::ENDO_03_03_08_compensation::Gdy C i H jednocześnie maleją o jeden, co z χ? {
+=Pozostaje stała#Dwie zmiany kompensują się.
+~Rośnie o jeden#Zignorowano zmianę C.
+~Maleje o jeden#Zignorowano zmianę H.
+}
+
+::ENDO_03_03_09_nonunique::Jakie C i H może mieć figura o χ jeden? {
+=C2 H1#Różnica wynosi jeden.
+~C1 H1#Różnica zero.
+~C1 H2#Różnica minus jeden.
+}
+
+::ENDO_03_03_10_missing::W pierścieniu środkowe pole jest nieznane. Czy H jest ustalone? {
+=Nie#Może być zero lub jeden zależnie od pola.
+~Tak, zawsze jeden#Pole może być wypełnione.
+~Tak, zawsze zero#Pole może być puste.
+}
+
+::ENDO_03_03_11_crop::Czy zamknięty widoczny pierścień w niepełnym kadrze określa χ całości? {
+=Nie#Poza kadrem mogą istnieć inne składowe i otwory.
+~Tak#Kadr nie musi zawierać całości.
+~Tylko gdy ma osiem pól#Liczba pól nie rozstrzyga całości.
+}
+
+::ENDO_03_03_12_scope::Czy papierowa χ jest kliniczną miarą lub rozpoznaniem? {
+=Nie#Opisuje różnicę w fikcyjnym modelu.
+~Tak#Brak jakichkolwiek danych medycznych.
+~Tylko przy dodatniej wartości#Znak χ nie zmienia zakresu modelu.
+}
