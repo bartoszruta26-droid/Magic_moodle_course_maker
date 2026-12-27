@@ -1097,6 +1097,23 @@ flowchart LR
     F1 --> F2["Ataksja móżdżkowa / czuciowa / przedsionkowa"]
 ```
 
+### 23.1. Pracownia dokumentacyjna — zmiana potrzeb i udział osoby w decyzjach
+
+W [NICE NG97: Dementia](https://www.nice.org.uk/guidance/ng97) [19] planowanie opieki obejmuje wsparcie dostosowane do potrzeb osoby i współpracę z bliskimi w odpowiednim zakresie. [NICE NG42, 1.12](https://www.nice.org.uk/guidance/ng42/chapter/Recommendations) [14] wskazuje potrzebę przeglądu możliwości komunikowania w chorobie neuronu ruchowego, natomiast [NG71, 1.1.1–1.1.6](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061) [24] odnosi się do dostępnej informacji i uzgodnionego planu. Są to materiały brytyjskie; nie przenosimy przepisów o opiece ani kwalifikacji na polski system bez weryfikacji. W warsztacie analizujemy wyłącznie fikcyjne dokumenty, nie wykonujemy oceny poznawczej, testów komunikacji lub badania neurologicznego.
+
+| Karta | Modelowy zapis | Kierunek korekty |
+|---|---|---|
+| ND1 | Osoba zgłasza inną potrzebę niż jej opiekun. | Zapisz obie perspektywy osobno, nie przesądzaj zdolności decyzyjnej. |
+| ND2 | Po zmianie warunków komunikacji pojawiły się inne odpowiedzi. | Zaznacz różnicę warunków, nie wnioskuj automatycznie o progresji. |
+| ND3 | Brak aktualizacji planu oznaczono jako brak nowych potrzeb. | Brak wpisu to nie potwierdzenie braku zmiany. |
+| ND4 | W dokumencie wpisano plan wsparcia bez potwierdzenia jego wykonania. | Oddziel plan od realizacji. |
+| ND5 | Potrzeby opiekuna potraktowano jako wyczerpujący opis potrzeb osoby. | Rozróżnij odbiorców wsparcia i źródła informacji. |
+| ND6 | Zgłoszono nagłe ciężkie pogorszenie w trakcie oczekiwania na kontrolę. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc, bez oczekiwania. |
+
+Przygotuj przekaz obejmujący perspektywę osoby, opis zmiany, niezbędną informację o potrzebach opiekuna oraz stan uzgodnionego planu. W modelowym audycie pięć z sześciu kart zawiera źródło informacji, trzy również potwierdzenie terminu przeglądu. 83,3% oraz 50% opisują kompletność dokumentacji, nie progresję choroby. Nie ustalamy terminów konsultacji dla rzeczywistych osób, nie dobieramy leczenia ani środków wspomagających.
+
+**[H5P — cztery pola potrzeb opiekuńczych](h5p/10_09_cztery_pola_potrzeb_opiekunczych.h5p)**: klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela ND1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez importu, testu odtwarzania i dostępności Moodle. Materiał do niezależnej recenzji klinicznej.
+
 ## 24. Bibliografia i źródła
 
 Poniższe źródła stanowią podstawę do pogłębienia wiedzy. Kryteria diagnostyczne i wytyczne należy stosować w aktualnym brzmieniu, z uwzględnieniem lokalnych zaleceń i zakresu kompetencji. W razie rozbieżności między opracowaniem dydaktycznym a aktualnym dokumentem źródłowym pierwszeństwo ma aktualny dokument źródłowy.
@@ -1124,6 +1141,8 @@ Poniższe źródła stanowią podstawę do pogłębienia wiedzy. Kryteria diagno
 21. International Federation of Clinical Neurophysiology. Diagnosis and differential diagnosis of MND/ALS: IFCN handbook chapter. https://pmc.ncbi.nlm.nih.gov/articles/PMC10796809/
 22. National Institute on Aging. Alzheimer's disease and related dementias – diagnosis and assessment resources. https://www.nia.nih.gov/health/alzheimers-and-dementia
 23. World Health Organization. Integrated Care for Older People (ICOPE): guidance for person-centred assessment and pathways in primary care. https://www.who.int/publications/i/item/9789241515993
+
+24. NICE. [Parkinson's disease in adults, NG71](https://www.nice.org.uk/guidance/ng71/resources/parkinsons-disease-in-adults-pdf-1837629189061), pkt 1.1.1–1.1.6, EN; ponownie odczytano również NG42 i NG97, 27.12.2026.
 
 ## 25. Uwaga końcowa
 
