@@ -1,0 +1,71 @@
+::ENDO_FORM_07_11_ODCZYT_01_kolejnosc::Kiedy dwa porządki lektury są równoważne {
+=Gdy zachowują relacje i sens#Niezależne bloki można zamienić
+~Gdy mają ten sam wygląd#Wygląd nie określa relacji
+~Tylko gdy zaczynają się tym samym słowem#Początek nie jest jedynym warunkiem
+}
+
+::ENDO_FORM_07_11_ODCZYT_02_komorka::Co trzeba podać przy liczbie 4 z tabeli W {
+=Kartotekę B, półkę L i jednostkę teczki#Pełny kontekst identyfikuje komórkę
+~Tylko wartość 4#Brak adresu
+~Tylko półkę L#Nie wskazuje zestawu
+}
+
+::ENDO_FORM_07_11_ODCZYT_03_uwaga::Do którego pola należy uwaga W o opisaniu {
+=A/M#Ten zakres podano jawnie
+~B/M#To ostatnia komórka nie zakres uwagi
+~Wszystkich M#Uwaga jest lokalna
+}
+
+::ENDO_FORM_07_11_ODCZYT_04_bloki::Czy można zamienić całe niezależne sekcje A i B {
+=Tak zachowując ich nagłówki i uwagi#Nie zmienia treści
+~Nie nigdy#Kolejność niezależnych sekcji może się zmienić
+~Tak usuwając nagłówki#Nagłówki są potrzebne
+}
+
+::ENDO_FORM_07_11_ODCZYT_05_grupa::Co odróżnia półki P w szafach A i B {
+=Nagłówek szafy#P ma lokalne znaczenie
+~Kolejność bez konwencji#Brak przypisania grupy
+~Liczba wystąpień P#Nie wskazuje szafy
+}
+
+::ENDO_FORM_07_11_ODCZYT_06_zero::Czym różni się zero od pustego pola bez legendy {
+=Zero jest znaną wartością#Brak pozostaje nieokreślony
+~Nie różnią się#Brak nie koduje liczby
+~Brak zawsze oznacza zero#Nie ma takiej konwencji
+}
+
+::ENDO_FORM_07_11_ODCZYT_07_wycinek::Jak zatytułować tabelę wyciętą z szafy B {
+=Szafa B#Zakres jest ograniczony
+~Wszystkie szafy#Nie zawiera A
+~Brak kart w A#Wycinek niczego nie dowodzi o A
+}
+
+::ENDO_FORM_07_11_ODCZYT_08_zakres::Co oznacza uwaga tylko R/L {
+=Jedną komórkę#Nie wszystkie pola R
+~Cały wiersz R#Za szeroki zakres
+~Całą sekcję#Za szeroki zakres
+}
+
+::ENDO_FORM_07_11_ODCZYT_09_powtorzenie::Wspólną uwagę C1 powtórzono w czterech zdaniach. Co to oznacza {
+=Jedna uwaga obejmuje cztery komórki#Powtórzenie tekstu nie tworzy odrębnych źródeł
+~Cztery różne uwagi#Zachowano wspólny kontekst
+~Nie ma żadnej uwagi#Jest wspólny zakres
+}
+
+::ENDO_FORM_07_11_ODCZYT_10_naglowek::D3 zamienia nagłówki X i Y bez zmiany wartości. Co się zmienia {
+=Relacje pola z wartością#Treść przypisana do pól jest inna
+~Tylko wygląd#Zmienił się adres wartości
+~Nic bo litery te same#Związek nie przetrwał
+}
+
+::ENDO_FORM_07_11_ODCZYT_11_zaimek::Jak doprecyzować tekst odręczny tutaj w D1 {
+=Tekst odręczny przy U/Y#Pełny lokalny zakres
+~Tekst odręczny przy V#Inna karta
+~Tekst odręczny poniżej#Zależy od układu
+}
+
+::ENDO_FORM_07_11_ODCZYT_12_granica::Czego nie dowodzi odtworzenie czterech relacji na papierze {
+=Działania konkretnego czytnika i zgodności całego pliku#To odrębna ocena
+~Zachowania tych czterech relacji#To właśnie sprawdzamy
+~Zakresu uwagi jeśli odtworzono go poprawnie#Jest objęty modelem
+}

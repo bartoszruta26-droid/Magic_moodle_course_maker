@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Tabela W: zachowanie relacji</title>
+<desc id="desc">A/L 2, A/M 5 z uwagą do opisania, B/L 4, B/M 1. Odczyt wierszami i kolumnami zachowuje relacje. Lista samych liczb nie wskazuje pól.</desc>
+<rect width="900" height="500" fill="#f3f6fa"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">Kolejność odczytu a znaczenie</text>
+<g font-family="sans-serif" fill="#172f47" font-size="20">
+<rect x="30" y="70" width="410" height="170" rx="14" fill="#dbeafe"/>
+<text x="50" y="103" font-weight="bold">A · Tabela W</text>
+<text x="140" y="137">L</text><text x="278" y="137">M</text>
+<text x="60" y="169">A</text><text x="145" y="169">2</text><text x="275" y="169">5*</text>
+<text x="60" y="203">B</text><text x="145" y="203">4</text><text x="278" y="203">1</text>
+<line x1="120" y1="143" x2="355" y2="143" stroke="#516578" stroke-width="2"/>
+<rect x="460" y="70" width="410" height="170" rx="14" fill="#dcfce7"/>
+<text x="480" y="103" font-weight="bold">B · Odczyt wierszami</text>
+<text x="500" y="149">A/L: 2 → A/M: 5*</text>
+<text x="500" y="193">B/L: 4 → B/M: 1</text>
+<rect x="30" y="260" width="410" height="170" rx="14" fill="#ede9fe"/>
+<text x="50" y="298" font-weight="bold">C · Odczyt kolumnami</text>
+<text x="65" y="344">A/L: 2 → B/L: 4</text>
+<text x="65" y="385">A/M: 5* → B/M: 1</text>
+<rect x="460" y="260" width="410" height="170" rx="14" fill="#fef3c7"/>
+<text x="480" y="298" font-weight="bold">D · Same wartości</text>
+<text x="495" y="344">2, 5, 4, 1, *</text>
+<text x="495" y="385" font-size="17">Brak jednoznacznego przypisania.</text>
+<text x="35" y="476" font-size="17">* Uwaga wyłącznie A/M: do opisania. Autorski model papierowy.</text>
+</g>
+</svg>
