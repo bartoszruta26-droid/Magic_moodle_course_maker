@@ -1601,11 +1601,31 @@ Poniższe źródła stanowią podstawę merytoryczną rozdziału. Przed wykorzys
 
 ### Uwagi bibliograficzne
 
-- Zalecenia ADA 2026 są aktualnym źródłem dla przesiewowej oceny neuropatii i stopy cukrzycowej.
+- Zalecenia ADA 2026 są wcześniejszą edycją. ADA 2027 została opublikowana w grudniu 2026; przed wykorzystaniem konkretnego zalecenia należy sprawdzić nową wersję i zakres zmian. Audyt wszystkich punktów rozdziału w świetle tej edycji pozostaje otwarty.
 - Konsensus dotyczący DKA i HHS z 2024 r. aktualizuje wcześniejsze kryteria i podejście do oceny ciężkości.
 - Wytyczne dotyczące apopleksji przysadki są starsze, lecz pozostają ważnym źródłem zasad postępowania w nagłym zagrożeniu; należy sprawdzać lokalne aktualizacje i ścieżki referencyjne.
 - Wytyczne dotyczące hiponatremii podkreślają, że korekta stężenia sodu wymaga kontroli i nie może być prowadzona na podstawie uproszczonego schematu bez oceny klinicznej.
 - Podręczniki neurologii i badania fizykalnego służą do nauki techniki; nie zastępują aktualnych wytycznych w sytuacjach nagłych.
+
+## 28. Pracownia dokumentacyjna — nowy objaw a wcześniejsze rozpoznanie
+
+Wszystkie poniższe karty są fikcyjne. Uczestnicy porównują wyłącznie dokumenty, bez badania, prób czucia, testów glikemii i modyfikacji leczenia. [ADA Standards of Care 2027, rozdział 12](https://diabetesjournals.org/care/article/50/Supplement_1/S296/173024/12-Retinopathy-Neuropathy-and-Foot-Care-Standards) omawia neuropatie i opiekę nad stopą w cukrzycy, w tym znaczenie różnicowania objawów i kontroli ryzyka. [Podsumowanie zmian ADA 2027](https://diabetesjournals.org/care/article/50/Supplement_1/S6/173035) wskazuje m.in. doprecyzowanie przesiewu według typu cukrzycy oraz reorganizację zaleceń opieki nad stopą. Nie przenosimy zaleceń z poprzedniej wersji bez sprawdzenia konkretnego punktu. Nie przypisujemy każdego nowego objawu osobie z cukrzycą wyłącznie z powodu rozpoznanej wcześniej neuropatii.
+
+| Karta | Modelowy zapis | Właściwa granica |
+|---|---|---|
+| EN1 | W starej notatce wskazano neuropatię, a nowa relacja dotyczy nagłego osłabienia jednej ręki. | Nie wyjaśniać nowego objawu starym rozpoznaniem; w rzeczywistym zagrożeniu natychmiast uzyskać pomoc. |
+| EN2 | Brak wpisu o czuciu został przepisany jako wynik prawidłowy. | Rozdzielić brak danych od wyniku oceny. |
+| EN3 | Relacja o zawrotach głowy została uznana za wynik badania autonomicznego. | Zachować źródło i ograniczenie zapisu. |
+| EN4 | Data planowanej kontroli jest wpisana jako wykonanie. | Ustalić rzeczywisty status; nie dopisywać wyniku. |
+| EN5 | Dwa zalecenia pochodzą z różnych edycji ADA. | Porównać zakres i wersję konkretnego zalecenia. |
+| EN6 | W opisie stopy zgłoszono nową zmianę bez bólu. | Brak bólu nie wyklucza poważnego problemu, nie wykonywać prób; właściwa pilna ocena. |
+
+### Audyt modelowych danych
+
+W 20 fikcyjnych notatkach 16 zawiera czas zmiany, 13 źródło relacji, a 11 oba pola: 80%, 65%, 55%. Co najmniej jedno: 16+13−11 = 18/20 (90%); dwie nie mają żadnego. To wskaźniki kompletności dokumentów, nie częstość neuropatii. [NICE NG127, 1.7.1](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) zwraca uwagę na nagłe osłabienie jako możliwy objaw zdarzenia naczyniowego nawet w ograniczonym obszarze; w sytuacji alarmowej nie opóźniać właściwej pomocy (112/999).
+
+[H5P — cztery pola opisu neurologicznego](h5p/03_09_cztery_pola_opisu_neurologicznego.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją. Alternatywa tekstowa: tabela EN1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane. Niezależna recenzja neurologiczna i endokrynologiczna pozostaje otwarta. Źródła odczytano 27.12.2026.
+
 
 ---
 
