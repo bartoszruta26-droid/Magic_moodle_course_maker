@@ -1,0 +1,71 @@
+::ENDO_FORM_12_09_RASTER_01::Pole regionu U ze stacji 1 wynosi {
+=2#Szerokość 2 razy wysokość 1
+~6#To liczba przecinanych komórek
+~1#To pole jednej komórki
+}
+
+::ENDO_FORM_12_09_RASTER_02::Liczba komórek przecinających U dodatnim polem wynosi {
+=6#Każda z sześciu ma dodatnie przecięcie
+~2#To pole regionu
+~0#Żadna nie jest cała wewnątrz U
+}
+
+::ENDO_FORM_12_09_RASTER_03::Pole przecięcia A1 z U wynosi {
+=0,375#0,75 razy 0,5
+~0,75#To długość przecięcia x
+~0,5#To długość przecięcia y
+}
+
+::ENDO_FORM_12_09_RASTER_04::Suma żetonów w planszy stacji 2 wynosi {
+=32#Dodajemy sześć liczebności
+~11,25#To wartość proporcjonalna U
+~16#To nie suma danych
+}
+
+::ENDO_FORM_12_09_RASTER_05::Wartość proporcjonalna U wynosi {
+=11,25#Suma wartości razy udziały pól
+~32#To cała plansza
+~16#To nie suma iloczynów
+}
+
+::ENDO_FORM_12_09_RASTER_06::Możliwa liczba żetonów w U bez reguły rozkładu wynosi {
+=Od 0 do 32#Każda komórka ma fragment wewnątrz i na zewnątrz
+~Dokładnie 11#To niepotwierdzone zaokrąglenie
+~Dokładnie 11,25#To wartość modelowa
+}
+
+::ENDO_FORM_12_09_RASTER_07::Suma oryginalnego paska ze stacji 3 wynosi {
+=18#Trzy szóstki dają 18
+~6#To jedna para P
+~12#To suma części
+}
+
+::ENDO_FORM_12_09_RASTER_08::Ostatnia komórka Q ma średnią na jednostkę pola {
+=6#Jej rzeczywiste pole wynosi 1
+~3#To dzielenie przez pole nominalne 2
+~0#Licznik wynosi 6
+}
+
+::ENDO_FORM_12_09_RASTER_09::Przy jednolitych kategoriach pole kropek w R wynosi {
+=0,5#Dwie ćwiartki pola
+~1#To pole całego R
+~2#To liczba komórek kategorii
+}
+
+::ENDO_FORM_12_09_RASTER_10::Gdy znamy jedynie dominującą kategorię całej komórki {
+=Nie znamy dokładnego udziału jej części#Zabrakło rozkładu wewnętrznego
+~Zawsze znamy udział dokładnie#Etykieta nie określa udziału
+~Wszystkie fragmenty mają dominującą kategorię#Dominacja nie znaczy jednolitość
+}
+
+::ENDO_FORM_12_09_RASTER_11::Wersja A ze stacji 5 ma komórek logicznych {
+=4#Powiększenie nie zmienia logicznej siatki
+~36#To B lub C
+~12#To nie liczba komórek
+}
+
+::ENDO_FORM_12_09_RASTER_12::Wersja C ze stacji 5 zachowuje sumę {
+=16#Każdą sumę rozdzielono na dziewięć części
+~144#To suma powielonych etykiet B
+~4#To średnia czterech pierwotnych wartości
+}
