@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NEURO_12_04_FORM_PRZESUNIECIE_01::B ma A 2 i K 7. Jaka jest szerokość? {
+=5#To różnica końca i początku.
+~7#To pozycja końca, nie szerokość.
+~9#To suma współrzędnych.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_02::Wszystkie punkty przesunięto o trzy. Co stało się z odstępem? {
+=Nie zmienił się#Stała różnica znika przy odejmowaniu.
+~Wzrósł o trzy#Zmienia się etykieta punktu, nie odległość.
+~Został potrojony#Nie użyto mnożenia.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_03::Czy identyczne K dowodzi identycznej szerokości? {
+=Nie#Szerokość zależy też od A.
+~Tak zawsze#Początki mogą się różnić.
+~Tak bez znajomości A#A jest niezbędne.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_04::Co zmienia dodanie dziesięciu do wszystkich etykiet? {
+=Współrzędne, nie względne odstępy#Dobrze, rozdziel etykiety i różnice.
+~Wszystkie odstępy o dziesięć#Stała się redukuje.
+~Liczbę wyróżników#Liczba znaków pozostaje.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_05::Podwojono jedynie numery pól na tym samym rysunku. Czy zdarzenia się przesunęły? {
+=Nie#Zmieniła się legenda.
+~Tak o dwa pola#Nie podano przesunięcia.
+~Tak dwukrotnie#Nie zmieniono rysunku.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_06::B ma odstępy 2 i 3, E ma 4 i 6. Czy skala odstępów jest jednolita? {
+=Tak, oba razy dwa#Porównujemy odpowiadające sobie odległości.
+~Nie, bo końce są różne#Końce nie rozstrzygają proporcji.
+~Nie, bo odstępy nie są równe#Odległości nie muszą być sobie równe.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_07::Dwa paski mają ten sam początek i koniec, lecz inny M. Co jest wspólne? {
+=Szerokość#W jest różnicą granic.
+~Pozycja M#M jest jawnie różny.
+~Cała struktura#Równe granice nie dowodzą równości struktury.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_08::T dodaje trzy, S mnoży przez dwa. Czy kolejność zawsze daje tę samą trójkę? {
+=Nie#Przykład pokazuje różne współrzędne.
+~Tak zawsze#Operacje nie są przemienne.
+~Tak, gdy W jest takie samo#Zgodność W nie przesądza położenia.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_09::Brak M w karcie H. Jak zapisać hipotezę? {
+=Oddzielnie, z warunkiem#Dane i hipoteza pozostają osobne.
+~Wstawić wartość jako fakt#Brak nie jest potwierdzeniem.
+~Usunąć pole braku#Zachowaj informację o braku.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_10::Pasek ma P 4 i Q 6. Jaka jest W? {
+=10#W jest sumą odstępów.
+~2#To różnica odstępów.
+~24#To iloczyn.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_11::Która informacja jest konieczna przed porównaniem etykiet? {
+=Znaczenie legendy#Współrzędne wymagają odniesienia.
+~Kolor tła#Barwa nie wyznacza jednostki.
+~Nazwa autora#Autor nie rozstrzyga legendy.
+}
+
+::NEURO_12_04_FORM_PRZESUNIECIE_12::Czy wynik tego ćwiczenia pozwala interpretować rzeczywiste dane medyczne? {
+=Nie, to model papierowy#Ćwiczenie nie ma zastosowania klinicznego.
+~Tak, bez ograniczeń#Nie zebrano żadnych danych rzeczywistych.
+~Tak, jeśli uzyskano pełną punktację#Punktacja jest tylko samooceną.
+}
