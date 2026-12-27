@@ -28,6 +28,8 @@
 - Koordynacja opieki
 - Współpraca z innymi specjalistami
 
+[Teoria 1.3](modul-01/01-03/rozdzial.md) · [Praktyka](modul-01/01-03/praktyka.md) · [Karta prowadzącego](modul-01/01-03/prowadzacy.md) · [Multimedia i H5P](modul-01/01-03/media.md)
+
 ### 1.4. Etyka badania
 
 - Poszanowanie godności i prywatności

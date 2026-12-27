@@ -1,0 +1,16 @@
+# 1.3. Karta prowadzącego
+
+[Teoria](rozdzial.md) · [Pracownia](praktyka.md) · [Źródła](media.md)
+
+Cele: uczestnik odróżnia informację od luki, dostarczenie od przyjęcia odpowiedzialności i kwalifikacje od udziału w kursie. Zachowuje źródło i datę. W stacji B opisuje błąd komunikatu bez obwiniania.
+
+| Karta | Oczekiwana odpowiedź |
+|---|---|
+| A | Daty i źródła zapisane oddzielnie. Starsza notatka nie dowodzi aktualnego stanu. |
+| B | Opis oczekiwany, treść nieznana; brak potwierdzenia odbioru. |
+| C | Powtórzenie niezgodne z nadaniem, korekta, nowe potwierdzenie. |
+| D | Dostarczenie pliku nie dowodzi przejęcia odpowiedzialności. |
+| E | Użyć prostych słów, sprawdzić zrozumienie, skierować pytania do właściwej osoby. |
+| F | Ująć tylko fikcyjne dane istotne dla zadania. |
+
+Za każdą kartę przyznaj po jednym punkcie za rozpoznanie problemu i za właściwe uzasadnienie, maksymalnie 12. Błąd kompetencyjny wymaga omówienia niezależnie od punktacji. Zakończ omówieniem jawnych luk, nie oceniaj zdrowia ani doświadczeń prywatnych. Prowadzący weryfikuje materiał z lekarzem internistą przed wykorzystaniem do szkolenia związanego z praktyką kliniczną. Nie jest to egzamin państwowy.
