@@ -1751,8 +1751,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - Plik: `29_00_prawa_dziecka_i_jego_godnosc.md`
 
 #### 29.1. Dziecko jako osoba posiadająca przyrodzoną godność
-- Plik: `29_01_dziecko_jako_osoba_posiadajaca_przyrodzona_godnosc.md`
-- Status: do opracowania
+- Plik: [29_01_dziecko_jako_osoba_posiadajaca_przyrodzona_godnosc.md](29_01_dziecko_jako_osoba_posiadajaca_przyrodzona_godnosc.md)
+- Status: materiał praktyczny w rozbudowie (747 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/29_01_mapa_godnosci_dziecka.h5p)
 
 #### 29.2. Ochrona życia od jego początku
 - Plik: `29_02_ochrona_zycia_od_jego_poczatku.md`
