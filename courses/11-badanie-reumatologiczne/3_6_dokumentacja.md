@@ -57,10 +57,38 @@ W zestawie 30 kart 23 mają oznaczenie strony, 21 datę obserwacji, 17 oba pola.
 
 Przyznaj po dwa punkty za każdą kartę RD1–RD6: jeden za poprawne rozróżnienie danych i niepewności, drugi za uzasadnienie. Cztery punkty za rachunek i wyjaśnienie mianownika, dwa za zachowanie prywatności i dwa za prawidłowe rozróżnienie przekazania od potwierdzenia. Osiągnięcie punktacji dydaktycznej nie nadaje uprawnień klinicznych. Nie wykorzystujemy rzeczywistych kartotek. Recenzja prowadzącego i pilotaż Moodle pozostają otwarte.
 
+## 6. Pracownia D. Odróżnienie oceny funkcji od relacji o codzienności
+
+W dokumentacji reumatologicznej mogą występować zarówno wyniki badania, jak i informacje o codziennym funkcjonowaniu. [WHO ICF – przewodnik, s. 11–12](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf) [4] rozróżnia wykonanie w rzeczywistym środowisku od zdolności rozpatrywanej w środowisku ujednoliconym. Pierwsze może uwzględniać dostępny sprzęt i pomoc innych osób. Odrębne pytania o warunki wykonania są ważne, ponieważ różnica pomiędzy zapisem z gabinetu a relacją z domu nie musi wynikać z błędu którejkolwiek osoby ani nie musi wskazywać na zmianę procesu chorobowego. Nie przypisujemy automatycznie kwalifikatorów ICF na podstawie pojedynczego pomiaru lub ogólnego zdania o dolegliwościach.
+
+W fikcyjnej karcie zapisano, że osoba deklaruje samodzielne przygotowanie posiłku w domu z użyciem odpowiednio zorganizowanego stanowiska. W innym dokumencie zapisano wynik czynności wykonanej w warunkach gabinetowych. Uczestnik przygotowuje dwa osobne pola, wskazuje odmienny kontekst i brak informacji potrzebnych do bezpośredniego porównania. Nie rozstrzyga, czy osoba jest ogólnie samodzielna, i nie zmienia opisu wcześniejszej oceny. Nie zastępuje relacji o potrzebie wsparcia wynikiem pomiaru siły.
+
+### Stacja D1. Zachowanie statusu czynności
+
+[RPP – Elektroniczna Dokumentacja Medyczna może zwiększyć bezpieczeństwo pacjenta](https://www.gov.pl/web/rpp/elektroniczna-dokumentacja-medyczna-moze-zwiekszyc-bezpieczenstwo-pacjenta) [5] przypomina znaczenie zgodności dokumentacji z rzeczywiście udzielonymi świadczeniami. W fikcyjnym modelu można osobno zapisać „próba nie została wykonana”, „odnotowano brak wyniku”, „próby nie ukończono” i „wynik opisano”. Nie zastępujemy tych stanów automatycznie zerem. Jeżeli przyczyna braku nie została podana, pozostaje nieustalona. Prowadzący nie zleca badania na uczestnikach ani nie ocenia indywidualnych kompetencji klinicznych.
+
+### Stacja D2. Sześć kart decyzji
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| RD7 | W domu korzystano z pomocy, w karcie gabinetowej brak danych o pomocy. | Rozdzielić warunki i nie porównywać bez wyjaśnienia. |
+| RD8 | Pole wyniku jest puste; brak informacji o wykonaniu próby. | Oznaczyć brak; nie wpisywać, że próba była prawidłowa lub niewykonana. |
+| RD9 | Próby nie ukończono, a przyczyny nie podano. | Zachować status, nie przypisywać motywu ani rozpoznania. |
+| RD10 | Osoba zgłasza inną trudność w domu niż w pracy. | Zachować oba konteksty, nie uogólniać jednego na drugi. |
+| RD11 | Zapis planowanej czynności oznaczono jako wykonaną. | Odróżnić plan od rzeczywistego wykonania i przekazać niezgodność uprawnionej osobie. |
+| RD12 | Fikcyjna karta zawiera nagłe ciężkie pogorszenie podczas planowanej oceny. | Przy rzeczywistym zagrożeniu natychmiast wezwać właściwą pomoc 112/999; nie kończyć dokumentu kosztem bezpieczeństwa. |
+
+### Stacja D3. Rachunek statusów
+
+W 25 umownych kartach 16 ma opis źródła, 14 kontekst wykonania, 10 obydwa pola. Udziały: 64%, 56% i 40%. Co najmniej jedno pole: 20/25 = 80%; pięć nie ma żadnego. To audyt kart, nie pomiar funkcjonowania osób. Dwa punkty za każdą kartę RD7–12, cztery za obliczenia oraz nazwanie ograniczenia. Animowana mapa wcześniejszego ćwiczenia pozostaje bez zmian. Nowe karty stanowią jej alternatywne tekstowe rozszerzenie. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Prawo do dokumentacji medycznej](https://www.gov.pl/web/rpp/prawo-do-dokumentacji-medycznej), PL.
 2. Minister Zdrowia. [Tekst jednolity rozporządzenia w sprawie dokumentacji medycznej, Dz.U. 2026 poz. 1391](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf), § 4, PL; przed zastosowaniem prawnym sprawdzić aktualne zmiany.
 3. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN; materiał i przykłady wideo do analizy potwierdzania informacji, nie polska norma prawna.
+
+4. WHO. [Towards a common language for functioning, disability and health: ICF](https://cdn.who.int/media/docs/default-source/classification/icf/icfbeginnersguide.pdf), s. 11–12, EN.
+5. Rzecznik Praw Pacjenta. [Elektroniczna Dokumentacja Medyczna może zwiększyć bezpieczeństwo pacjenta](https://www.gov.pl/web/rpp/elektroniczna-dokumentacja-medyczna-moze-zwiekszyc-bezpieczenstwo-pacjenta), PL.
 
 Odczytano 27.12.2026. Odsyłacze do źródeł, bez kopiowania obcych materiałów.
