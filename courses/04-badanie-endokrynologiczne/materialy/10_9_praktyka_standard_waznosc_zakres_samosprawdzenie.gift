@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_10_09_FORM_STANDARD_01::Ta sama karta A M w R1 otrzymuje 2, w R2 otrzymuje 3. {
+=Zmiana standardu S#Reguła mapowania się zmieniła.
+~Zmiana opisu O#Opis nadal M.
+~Zmiana zakresu Z#Zakres pozostaje ten sam.
+}
+
+::ENDO_10_09_FORM_STANDARD_02::A i B otrzymują wagi 1 i 1, potem 2 i 2. {
+=Proporcja wag taka sama#Obie wagi pomnożono jednakowo.
+~A stało się względnie ważniejsze#Stosunek pozostaje 1 do 1.
+~B wypada z zakresu#Oba składniki pozostały.
+}
+
+::ENDO_10_09_FORM_STANDARD_03::A i B otrzymują wagi 2 i 1, potem 1 i 2. {
+=Zmienia się względna ważność#Zmienił się stosunek.
+~Zmienia się tylko wspólny mnożnik#Nie jest to wspólne skalowanie.
+~Zmienia się opis A#Nie podano opisu.
+}
+
+::ENDO_10_09_FORM_STANDARD_04::Ocena z A i B zmienia się na A B C. {
+=Zmiana zakresu Z#C jest nowym składnikiem.
+~Zawsze zmiana standardu S#Standard może pozostać.
+~Zmiana wyłącznie A#Nie wynika zmiana A.
+}
+
+::ENDO_10_09_FORM_STANDARD_05::C nie było w zakresie i nie podano opisu. {
+=Nie da się ustalić wartości C#Brak nie jest wartością.
+~C to zero#Nie przypisano zera.
+~C to L#Nie przypisano L.
+}
+
+::ENDO_10_09_FORM_STANDARD_06::C jest opisane, lecz nie należy do sumy. {
+=C znane, poza zakresem sumy#Zakres i obecność danych różnią się.
+~Brak informacji o C#Opis jest podany.
+~C ma zerową wartość opisu#Nie wynika wartość zero.
+}
+
+::ENDO_10_09_FORM_STANDARD_07::Dwa różne standardy dają tę samą sumę. {
+=Nie wynika identyczność opisów#Różne modele mogą dać równą liczbę.
+~Opis musi być identyczny#Potrzebne osobne opisy.
+~Reguła musi być ta sama#Standardy różne.
+}
+
+::ENDO_10_09_FORM_STANDARD_08::W R1 A H i B M, równe wagi. {
+=Suma 5#3 i 2 dają 5.
+~Suma 6#Nie w R1.
+~Suma 4#Nie dla tych liter.
+}
+
+::ENDO_10_09_FORM_STANDARD_09::W R2 A M i B H, wagi 1 i 2. {
+=Suma 11#3 i podwojone 4 dają 11.
+~Suma 7#To nieważona suma.
+~Suma 10#Nie przypisano takich punktów.
+}
+
+::ENDO_10_09_FORM_STANDARD_10::Karta E2 zawiera tylko sumę i zakres. {
+=Nie ustalono standardu, opisu i ważności#Nie dopisuj braków.
+~Znamy opisy z E1#Założenie bez danych.
+~Na pewno zmieniono standard#Nie wynika przyczyna.
+}
+
+::ENDO_10_09_FORM_STANDARD_11::Porównanie wspólne stosuje R1 i A B zamiast różnych reguł. {
+=Jawne modelowe przeliczenie#Wspólna umowa podana w zadaniu.
+~Nowy rzeczywisty pomiar#Nie mierzono nic rzeczywistego.
+~Dowód poprawy wszystkich aspektów#Suma nie wystarcza.
+}
+
+::ENDO_10_09_FORM_STANDARD_12::Liczba wzrosła gdy zmieniono zakres, wagi i regułę. {
+=Oddzielnie opisz warstwy i niewiadome#To różne źródła różnic.
+~Wszystkie właściwości wzrosły#Nie wynika z liczby.
+~Różnica jest zawsze zmianą standardu#Może zmienić się kilka warstw.
+}
