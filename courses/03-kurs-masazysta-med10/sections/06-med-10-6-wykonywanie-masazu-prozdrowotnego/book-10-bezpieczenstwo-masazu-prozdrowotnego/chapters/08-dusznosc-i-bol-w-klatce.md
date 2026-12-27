@@ -1,61 +1,31 @@
 # 6.10.7. Duszność i ból w klatce
 
-*Rozdział szczegółowy (podrozdział) tematu 6.10 — Bezpieczeństwo masażu prozdrowotnego*
+> Projekt edukacyjny do recenzji klinicznej; nie jest protokołem badania, diagnozy ani leczenia. Wszystkie przypadki fikcyjne. Nie wykonujemy masażu, prób ani pomiarów na uczestnikach w tym podrozdziale.
 
-## Dlaczego to ważne
+## Znaczenie i granice postępowania
 
-Przewlekła obturacyjna choroba płuc i astma: masaż klatki piersiowej wspomaga oddychanie przez rozluźnienie mięśni pomocniczych (pochyłe, mostkowo-obojczykowo-sutkowe, międzyżebrowe), techniki wibracyjne i oklepywanie ułatwiające odkrztuszanie (po inhalacji, w czasie <10 s serie). Pozycja półsiedząca, tempo wolne, kontrola saturacji jeśli dostępna; duszność spoczynkowa = przerwać i wezwać pomoc.
+Nagły silny ból w klatce, nasilona duszność lub ich współwystępowanie mogą oznaczać bezpośrednie zagrożenie. Przerwać zabieg i natychmiast wezwać pomoc 112/999. Nie czekać piętnastu minut, nie wykonywać oklepywania, masażu klatki ani kolejnych pomiarów w celu potwierdzenia zagrożenia. Informować dyspozytora o obserwowanych objawach, pozostawać przy osobie, jeśli jest bezpiecznie, oraz stosować się do instrukcji. Choroby przewlekłe nie uzasadniają uznawania każdego nowego objawu za typowy.
 
-Stany nieurazowe: omdlenie — pozycja leżąca z uniesionymi nogami, świeże powietrze, kontrola oddychania; napad drgawkowy — chronić głowę, nie wkładać nic do ust, pozycja boczna po ustąpieniu drgawek; podejrzenie udaru — test FAST (twarz, ramiona, mowa, czas), natychmiast 112; podejrzenie zawału — ból >15 min, duszność, pot — pozycja półsiedząca, spokój, 112; hipoglikemia u przytomnego cukrzyka — 15–20 g cukrów doustnie, kontrola po 15 min; astma — wygodna pozycja, inhalator pacjenta, 112 przy braku poprawy; reakcja anafilaktyczna — usunąć czynnik, wezwać PRM, adrenalina z autostrzykawki pacjenta, układanie zależne od objawów.
+## Praktyka – sześć kart warsztatowych
 
-## Rozwinięcie zagadnienia
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| 7.1 | Nagły silny ucisk w klatce podczas masażu. | Przerwać i natychmiast 112/999. |
+| 7.2 | Znana astma, lecz nowa ciężka duszność. | Natychmiastowa pomoc, bez diagnozowania i opóźniania. |
+| 7.3 | Poprzedni raport był uspokajający. | Nie wykluczać nowego zagrożenia na jego podstawie. |
+| 7.4 | Osoba prosi, by dokończyć usługę przed wezwaniem. | Nie kontynuować. |
+| 7.5 | Odbiorca zgłoszenia prosi o lokalizację. | Podać dokładne miejsce i obserwowane objawy. |
+| 7.6 | Nie znamy godziny początku. | Podać, co wiadomo; nie zwlekać z powodu braku danych. |
 
-Stany nieurazowe: omdlenie — pozycja leżąca z uniesionymi nogami, świeże powietrze, kontrola oddychania; napad drgawkowy — chronić głowę, nie wkładać nic do ust, pozycja boczna po ustąpieniu drgawek; podejrzenie udaru — test FAST (twarz, ramiona, mowa, czas), natychmiast 112; podejrzenie zawału — ból >15 min, duszność, pot — pozycja półsiedząca, spokój, 112; hipoglikemia u przytomnego cukrzyka — 15–20 g cukrów doustnie, kontrola po 15 min; astma — wygodna pozycja, inhalator pacjenta, 112 przy braku poprawy; reakcja anafilaktyczna — usunąć czynnik, wezwać PRM, adrenalina z autostrzykawki pacjenta, układanie zależne od objawów.
+Uczestnik przygotowuje neutralny meldunek: źródło informacji, zaobserwowany problem, decyzja i status przekazania. Po dwa punkty za każdą kartę, dodatkowo cztery za poprawny komunikat i poszanowanie granic roli. W razie rzeczywistego nagłego zagrożenia ochrona życia ma pierwszeństwo przed kartą. Nie wzywamy służb podczas fikcyjnej symulacji.
 
-## Istota zagadnienia — ujęcie systematyczne
+[Powrót do rozdziału zbiorczego](01-bezpieczenstwo-masazu-prozdrowotnego.md) · [H5P](../h5p/6_10_mapa_bezpiecznej_decyzji.h5p)
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## Źródła
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+1. [Pacjent.gov.pl – wezwanie karetki](https://pacjent.gov.pl/kiedy-wezwac-karetke)
+2. [Pacjent.gov.pl – pierwsza pomoc](https://pacjent.gov.pl/pierwsza-pomoc-twoj-obowiazek)
 
-## Metodyka postępowania — krok po kroku
-
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
-
-## Scenariusz sytuacyjny (studium przypadku)
-
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
-
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Duszność i ból w klatce. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Odsyłacze sprawdzono 27.12.2026; bez kopiowania grafik. Recenzja i test Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
