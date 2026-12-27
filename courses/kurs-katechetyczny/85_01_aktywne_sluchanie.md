@@ -56,9 +56,39 @@ Grupa porównuje zwykłą różnicę zdań z relacją o zagrożeniu. W przypadku
 | E | Uczestnik nie zgadza się z argumentem prowadzącego. | Poproś o doprecyzowanie argumentu, bez przypisywania braku dobrej woli. |
 | F | Osoba mówi, że boi się gróźb w domu. | Uznaj zgłoszenie poważnie, kieruj ku bezpiecznej pomocy; nie organizuj obowiązkowej mediacji. |
 
+## Warsztat 4. Słuchanie odpowiedzialne – cztery warstwy relacji
+
+W punkcie 137 [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) Franciszek omawia znaczenie cierpliwego słuchania, w kolejnych punktach także szacunek dla odmiennego stanowiska i odpowiedni sposób wypowiadania krytyki. W praktyce nie oznacza to przyjęcia każdego sądu za prawdziwy. Możemy zachować szacunek dla osoby przy odmiennej ocenie danego zdarzenia. Wysłuchanie obejmuje uwagę, gotowość do wyjaśnienia sensu i uczciwe zachowanie tego, co rozmówca powiedział; nie jest uprawnieniem do wyprowadzania daleko idących wniosków o jego sumieniu.
+
+Prowadzący daje kartę: „Nie zgadzam się z proponowaną formą spotkania i nie chcę o tym teraz rozmawiać”. Uczestnik odróżnia wypowiedzianą opinię, zakomunikowaną granicę, nieustaloną przyczynę i możliwy dalszy kontakt. Nie dopowiada niechęci do wspólnoty ani nie przekonuje rozmówcy, że musi podać powód. Wersja modelowa: „Rozumiem, że forma spotkania nie odpowiada ci, a teraz nie chcesz kontynuować rozmowy. Uszanuję to”. Możliwość późniejszego powrotu do tematu zależy od dobrowolności i bezpieczeństwa.
+
+| Warstwa | Pytanie do fikcyjnej relacji | Granica wnioskowania |
+|---|---|---|
+| Słowa | Co rzeczywiście wypowiedziano? | Nie dopisywać motywu |
+| Znaczenie | Czy parafraza zachowuje sens? | Pozostawić możliwość korekty |
+| Granica | Jaką potrzebę lub odmowę wyrażono? | Nie wymuszać uzasadnienia |
+| Bezpieczeństwo | Czy potrzebne jest właściwe wsparcie? | Nie uzależniać pomocy od pojednania |
+
+## Warsztat 5. Sześć dodatkowych kart
+
+| Karta | Sytuacja fikcyjna | Rozwiązanie modelowe |
+|---|---|---|
+| G | Uczestnik wycofuje wcześniejszą zgodę na rozmowę grupową. | Uszanować prostą odmowę, nie dopisywać powodów. |
+| H | Odczytano wypowiedź bez fragmentu zawierającego zastrzeżenie. | Odtworzyć pełny sens, nie przedstawiać skrótu jako stanowiska autora. |
+| I | Osoba przyjmuje wyjaśnienie, ale nadal nie zgadza się z argumentem. | Oddzielić zrozumienie od zgody; nie wymagać deklaracji. |
+| J | Prowadzący pozostawia tylko jedną formę odpowiedzi dostępną części grupy. | Umożliwić inną równoważną formę bez ujawniania prywatnych potrzeb. |
+| K | Dziecko pyta, gdzie może bezpiecznie uzyskać pomoc, ale nie chce opisywać sprawy na forum. | Nie wypytywać publicznie; wskazać bezpieczne wsparcie i właściwą procedurę ochrony. |
+| L | W fikcyjnej relacji opisano bezpośrednie niebezpieczeństwo. | W sytuacji rzeczywistej natychmiast wezwać pomoc 112; nie organizować konfrontacji. |
+
+W odniesieniu do karty K oficjalna informacja [Rzecznika Praw Dziecka z 12.10.2026](https://brpd.gov.pl/2026/10/12/telefon-zaufania-rzecznika-praw-dziecka-w-nowej-odslonie-kazda-rozmowa-ma-znaczenie/) opisuje Dziecięcy Telefon Zaufania 800 12 12 12 i całodobową pomoc kierowaną do dzieci i młodzieży. Wskazanie właściwej pomocy nie zastępuje działań ochronnych wymaganych przez sytuację ani procedur danej placówki. Nie angażujemy uczestników w odgrywanie rzeczywistych zgłoszeń.
+
+## Warsztat 6. Kontrola jakości parafrazy
+
+W modelowym zestawie 20 parafraz 12 zachowuje treść wypowiedzi i możliwość korekty, 5 zachowuje treść, lecz pomija możliwość korekty, a 3 zawierają dopisane intencje. To rozłączne kategorie opisujące dokumenty: 60%, 25% i 15%. Nie jest to ocena wiary lub moralności osób. Uczestnik przygotowuje neutralną poprawę trzech fikcyjnych komunikatów i zaznacza, czy koryguje sens, formę, czy błędnie przypisany motyw. Po dwa punkty za karty G–L, cztery za obliczenia oraz wskazanie ograniczenia. Animowany pakiet wcześniejszego ćwiczenia pozostaje bez zmian; dodatkowe karty są jego tekstowym rozszerzeniem.
+
 ## Ocena
 
-Za każdą kartę przyznaj dwa punkty: jeden za poprawne rozróżnienie wypowiedzi i interpretacji, drugi za odpowiedź respektującą wolność i bezpieczeństwo. Maksymalnie 12 punktów. Błąd dotyczący bezpieczeństwa wymaga omówienia niezależnie od sumy. Ocena ta służy wyłącznie ćwiczeniu, nie ustala progu zaliczenia kursu.
+Za każdą kartę A–F przyznaj dwa punkty: jeden za poprawne rozróżnienie wypowiedzi i interpretacji, drugi za odpowiedź respektującą wolność i bezpieczeństwo. Maksymalnie 12 punktów. Błąd dotyczący bezpieczeństwa wymaga omówienia niezależnie od sumy. Ocena ta służy wyłącznie ćwiczeniu, nie ustala progu zaliczenia kursu.
 
 ## Interaktywna infografika
 
@@ -69,5 +99,7 @@ Za każdą kartę przyznaj dwa punkty: jeden za poprawne rozróżnienie wypowied
 1. Franciszek. *Amoris laetitia*, 19.03.2016, nr 136–141; wersja polska, oficjalny odsyłacz powyżej.
 2. Franciszek. *Fratelli tutti*, 3.10.2020, nr 198–203; wersja polska i [angielska](https://press.vatican.va/content/francesco/en/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html).
 3. Gov.pl. Informacja o pomocy dla osób doznających przemocy domowej; link powyżej, sprawdzony 27.12.2026.
+
+4. Rzecznik Praw Dziecka. [Telefon Zaufania Rzecznika Praw Dziecka w nowej odsłonie, 12.10.2026](https://brpd.gov.pl/2026/10/12/telefon-zaufania-rzecznika-praw-dziecka-w-nowej-odslonie-kazda-rozmowa-ma-znaczenie/), PL; sprawdzono 27.12.2026.
 
 Dokumenty źródłowe są publicznie dostępne, przywołane własnymi słowami; nie potwierdzono licencji pozwalającej na redystrybucję całości. Nie skopiowano nagrań. Infografika i animacja w pakiecie H5P stanowią autorskie materiały dydaktyczne. 
