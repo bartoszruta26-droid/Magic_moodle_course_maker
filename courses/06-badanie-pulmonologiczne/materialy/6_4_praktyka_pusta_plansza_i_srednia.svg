@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+<title id="title">Pusta plansza: cztery własności papierowej gry</title>
+<desc id="desc">Wariant zawsze jeden i wariant zero albo dwa mają średnią jeden, lecz różne szanse pustki. Dla reguły D ciąg 0,1/4,19/64 zmierza do 1/3. Dwie odrębne linie dają prawdopodobieństwo 25/64, identyczne 5/8. Etapy UV i VU dają odpowiednio 1/2 oraz 3/8.</desc>
+<rect width="920" height="540" rx="18" fill="#f3f6fa"/>
+<text x="34" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#173047">Papierowe kwadraty · średnia a pusta plansza</text>
+<g font-family="sans-serif" font-size="18" fill="#173047">
+<rect x="28" y="70" width="418" height="205" rx="14" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="48" y="103" font-weight="bold">A · Dwie reguły, m równe 1</text>
+<rect x="62" y="120" width="25" height="25" fill="#1d4ed8"/><path d="M92 132 h51 l-8 -7 m8 7 l-8 7" stroke="#173047" stroke-width="2" fill="none"/>
+<rect x="157" y="120" width="25" height="25" fill="#1d4ed8"/><text x="205" y="138">zawsze 1</text>
+<rect x="62" y="164" width="25" height="25" fill="#1d4ed8"/><path d="M92 177 h51 l-8 -7 m8 7 l-8 7" stroke="#173047" stroke-width="2" fill="none"/>
+<rect x="155" y="153" width="29" height="29" stroke="#173047" fill="none" stroke-dasharray="4 3"/><text x="162" y="174">0</text>
+<rect x="204" y="153" width="25" height="25" fill="#1d4ed8"/><rect x="234" y="153" width="25" height="25" fill="#1d4ed8"/>
+<text x="277" y="174">0 lub 2</text><text x="48" y="230">Szansa pustki: 0 lub 1/2</text>
+<rect x="474" y="70" width="418" height="205" rx="14" fill="#fef3c7" stroke="#92400e"/>
+<text x="494" y="103" font-weight="bold">B · Iteracja i granica</text>
+<text x="494" y="142">q₀: 0</text><text x="608" y="142">q₁: 1/4</text><text x="746" y="142">q₂: 19/64</text>
+<path d="M535 155 h56 l-8 -7 m8 7 l-8 7 M671 155 h56 l-8 -7 m8 7 l-8 7" stroke="#92400e" stroke-width="2" fill="none"/>
+<text x="494" y="199">D: q następne = (1 + 3q²)/4</text><text x="494" y="235">Najmniejszy punkt stały: 1/3</text>
+<rect x="28" y="291" width="418" height="205" rx="14" fill="#dcfce7" stroke="#15803d"/>
+<text x="48" y="324" font-weight="bold">C · Dwie linie, etap 2</text>
+<rect x="56" y="343" width="22" height="22" fill="#15803d"/><rect x="123" y="343" width="22" height="22" fill="#15803d"/>
+<text x="48" y="395">Niezależne: 5/8 × 5/8 = 25/64</text>
+<path d="M67 430 h70" stroke="#173047" stroke-width="3"/><rect x="56" y="419" width="22" height="22" fill="#15803d"/><rect x="123" y="419" width="22" height="22" fill="#15803d"/>
+<text x="48" y="468">Identyczne historie: 5/8</text>
+<rect x="474" y="291" width="418" height="205" rx="14" fill="#ede9fe" stroke="#6b21a8"/>
+<text x="494" y="324" font-weight="bold">D · Zmienna reguła</text>
+<rect x="500" y="342" width="56" height="36" rx="6" fill="#6b21a8"/><text x="518" y="367" fill="white">U</text>
+<rect x="589" y="342" width="56" height="36" rx="6" fill="#6b21a8"/><text x="607" y="367" fill="white">V</text>
+<text x="678" y="367">q₂: 1/2</text><rect x="500" y="404" width="56" height="36" rx="6" fill="#6b21a8"/><text x="518" y="429" fill="white">V</text>
+<rect x="589" y="404" width="56" height="36" rx="6" fill="#6b21a8"/><text x="607" y="429" fill="white">U</text><text x="678" y="429">q₂: 3/8</text>
+<text x="494" y="472">Identyczna średnia końcowa: 3/2</text>
+</g>
+<text x="34" y="522" font-family="sans-serif" font-size="14" fill="#475569">Oryginalny model abstrakcyjnych znaków. Nie opisuje organizmów, osób ani ryzyka klinicznego.</text>
+</svg>

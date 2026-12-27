@@ -1,0 +1,71 @@
+::PULM_FORM_06_04_PUSTKA_01_srednia::Reguła zero albo dwa z wagami po 1/2. Jaka jest średnia? {
+=1#Dwa razy połowa daje jeden.
+~2#To jeden możliwy wynik.
+~0#Pustka jest tylko jedną możliwością.
+}
+
+::PULM_FORM_06_04_PUSTKA_02_rozklad::Reguły zawsze jeden i zero albo dwa po połowie mają identyczne rozkłady? {
+=Nie, tylko równe średnie#Możliwe liczby i szansa pustki są inne.
+~Tak#Średnia nie określa rozkładu.
+~Tak, bo oba dają zawsze jeden#Druga reguła nie daje jednego.
+}
+
+::PULM_FORM_06_04_PUSTKA_03_funkcja::Reguła zero z wagą 2/3 i trzy z wagą 1/3. Jaka funkcja f(s)? {
+=(2+s³)/3#Potęga odpowiada trzem liniom.
+~(2+3s)/3#To nie funkcja generująca tego rozkładu.
+~s#Ta funkcja dotyczy zawsze jednego znaku.
+}
+
+::PULM_FORM_06_04_PUSTKA_04_pierwsza::Jeden początkowy znak, szansa zera w regule 1/4. Ile wynosi q_1? {
+=1/4#Pierwsza pustka to zero nowych znaków.
+~1#Średnia nie określa pierwszej pustki.
+~0#Zero dotyczy q_0 przy jednym znaku.
+}
+
+::PULM_FORM_06_04_PUSTKA_05_iteracja::Reguła zero albo dwa po połowie, q_1 wynosi 1/2. Ile q_2? {
+=5/8#Połowa plus połowa razy kwadrat połowy.
+~1/4#Pominięto przypadek pustki pierwszego etapu.
+~1#Nie dodajemy q_1 do niego samego.
+}
+
+::PULM_FORM_06_04_PUSTKA_06_granica::Punkty stałe D to 1/3 i 1. Który jest granicą iteracji od zera? {
+=1/3#Najmniejszy punkt stały w przedziale od zera do jeden.
+~1#Nie wolno wybrać dowolnego pierwiastka.
+~Oba jednocześnie#Iteracja ma jedną granicę.
+}
+
+::PULM_FORM_06_04_PUSTKA_07_wyjatek::Reguła zawsze jeden, f(s) jest równa s. Co z q_n? {
+=Zawsze zero#Z początku jeden znak pozostaje dokładnie jeden.
+~Zawsze jeden#Pustka nigdy się nie pojawia.
+~Połowa#Nie wynika z reguły.
+}
+
+::PULM_FORM_06_04_PUSTKA_08_dwie_linie::Dwie niezależne linie, każda ma szansę pustki 5/8. Ile wspólna pustka? {
+=25/64#Iloczyn dwóch prawdopodobieństw.
+~5/4#To oczekiwana liczba pustych linii.
+~5/8#To prawdopodobieństwo pojedynczej linii.
+}
+
+::PULM_FORM_06_04_PUSTKA_09_kopia::Dwie identyczne kopie historii, szansa pustki jednej 5/8. Ile wspólna pustka? {
+=5/8#Obie historie są takie same.
+~25/64#To wymagałoby niezależności.
+~1#Nie ma gwarancji pustki.
+}
+
+::PULM_FORM_06_04_PUSTKA_10_marginesy::Dwie linie z marginalną szansą pustki 5/8, zależność niepodana. Czy wspólna wartość na pewno wynosi 25/64? {
+=Nie, może się zmieniać#Iloczyn wymaga założenia niezależności.
+~Tak#Nie podano niezależności.
+~Tak, bo średnia jest znana#Średnia nie rozstrzyga zależności.
+}
+
+::PULM_FORM_06_04_PUSTKA_11_kolejnosc::W grze UV reguła U jest pierwsza. Jak zapisać szansę pustki po drugim etapie? {
+=f_U(f_V(0))#Najpierw warunkujemy na liczbie po U.
+~f_V(f_U(0))#To kolejność VU.
+~f_U(0) plus f_V(0)#Nie jest to ogólna formuła.
+}
+
+::PULM_FORM_06_04_PUSTKA_12_horyzont::Gra UV kończy się po dwóch planszach. Czy możemy bez dodatkowej reguły wyznaczyć q_3? {
+=Nie#Dalszy etap nie ma zdefiniowanego prawa.
+~Tak, zawsze q_2#To wymaga określonej reguły.
+~Tak, zawsze zero#Pusta plansza nie odradza się w tym modelu.
+}
