@@ -148,6 +148,35 @@ Wymyślony rejestr obejmuje dwa plany organizacyjne, każdy zawiera pięć możl
 
 Uczestnik przygotowuje czteropolową notatkę: cel osoby, sytuacja otoczenia, potwierdzony udział i pytanie do właściwego zespołu. Podczas oceny sprawdzane są rozróżnienia, poprawność arytmetyki i zakres odpowiedzialności. Nie prowadzimy rzeczywistej oceny, nie wskazujemy obciążeń ani urządzeń rehabilitacyjnych. Istniejący animowany H5P jest powtórzeniem mapy celu, planu, zapisu i przeglądu.
 
+## 14. Pracownia J — przegląd celu nie jest powtórzeniem pomiaru
+
+W [NICE NG252, 1.9.2–1.9.7](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437) [11] w odniesieniu do rehabilitacji przewlekłych zaburzeń neurologicznych opisano wspólne ustalanie celów, ich powiązanie z obszarami życia ważnymi dla osoby oraz dopasowanie czasu przeglądu do sytuacji. To zalecenia dla właściwych profesjonalistów, dotyczące określonej populacji, a nie gotowy program medycznego treningu personalnego. [WHO: Rehabilitation](https://www.who.int/news-room/questions-and-answers/item/rehabilitation) [5] również wiąże cele i ocenę ich osiągnięcia z indywidualnym programem uzgadnianym z profesjonalistą. Pracujemy na dokumentach fikcyjnych, nie przeprowadzamy rzeczywistych badań ani nie ustalamy celów klinicznych innym osobom.
+
+### Stacja J1. Odczyt dwóch różnych dokumentów
+
+Wymyślona osoba zgłosiła chęć powrotu do określonego zajęcia społecznego. W pierwszej karcie odnotowano pomiar określonego parametru w gabinecie. W drugiej zapisano, że priorytetem osoby jest obecnie możliwość uczestnictwa w wydarzeniu w sposób dogodny dla niej, niezależnie od tego parametru. Nie ma informacji, czy warunki pomiaru zostały zachowane. Student ma wskazać, dlaczego samo porównanie wyniku liczbowego nie odpowiada na pytanie o aktualność celu. Nie zmieniamy programu rehabilitacji, tylko przekazujemy różnicę właściwemu zespołowi.
+
+W oddzielnym modelu odnotowano brak zmiany w parametrach i jednoczesne potwierdzenie uczestnictwa w wydarzeniu po usunięciu bariery organizacyjnej. Nie oznacza to, że pomiar był zbędny, ani że nastąpiła poprawa określonej funkcji organizmu. Właściwa informacja wskazuje różne obszary wyniku, różny kontekst i brak danych do przypisania przyczyny. Nie ocenia się osoby na podstawie pojedynczego wyniku.
+
+### Stacja J2. Aktualność priorytetu i odpowiedzialność
+
+Zaprojektuj kartę z trzema niezależnymi polami: aktualny cel zgłoszony przez osobę, ostatnia potwierdzona informacja o realizacji oraz pytanie wymagające przeglądu przez właściwego specjalistę. W przypadku braku odpowiedzi zaznacz niewiadomą. Przegląd celu nie oznacza obowiązku zwiększania trudności, wyznaczania nowej normy ani przeprowadzenia próby. W warsztacie stosujemy fikcyjny neutralny przykład, np. udział w spotkaniu czytelniczym; nie tworzymy programów ruchowych dla osób z chorobami.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| TP19 | Zmianę preferencji osoby uznano za niepowodzenie terapii. | Oddziel aktualność celu od wyniku klinicznego. |
+| TP20 | Pomiar wykonano ponownie, lecz nie omówiono celu. | Nie przedstawiaj powtórzenia pomiaru jako przeglądu priorytetu. |
+| TP21 | Brak nowego pomiaru uznano za dowód braku zmiany. | Ujawnij ograniczenie informacji. |
+| TP22 | Wynik uzyskano w innych warunkach, ale nazwano go bezpośrednio porównywalnym. | Zapisz różnicę kontekstu, pozostaw ocenę specjalistom. |
+| TP23 | Inny termin rozmowy uznano za samodzielną zmianę programu klinicznego. | Rozdziel czynność organizacyjną od decyzji o programie. |
+| TP24 | Osoba zgłasza nowe ciężkie objawy, a kursant chce dokończyć kartę. | Przy rzeczywistym zagrożeniu właściwa pilna pomoc przed dokumentacją. |
+
+W modelowym rejestrze sześciu kart w czterech potwierdzono ponowny odczyt celu, w pięciu przepisanie ostatniego parametru, w trzech obie czynności. Rachunki: 4/6 = 66,7%; 5/6 = 83,3%; 3/6 = 50%. Liczby opisują dokumenty, a nie skuteczność rehabilitacji. Porównanie różnych pól nie wskazuje, ile osób poprawiło funkcjonowanie. Podczas oceny sprawdź, czy student potrafi wskazać informacje do wyjaśnienia bez formułowania indywidualnego zalecenia, zwiększenia obciążenia lub ustalania rozpoznania. Zakończenie pracowni nie nadaje uprawnień klinicznych.
+
+### Praca końcowa
+
+Na podstawie sześciu kart napisz notatkę rozróżniającą informację pochodzącą od osoby i informację z dokumentu. Jeśli źródła się różnią, zapisz tę rozbieżność i jej znaczenie dla dalszego wyjaśnienia. Pamiętaj, że przegląd celu może nastąpić bez nowego pomiaru, a pomiar może być wykonany bez zmiany celu. W rzeczywistej opiece oba działania należą do właściwego procesu klinicznego.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. Prawo wykonywania zawodu – fizjoterapeuci. https://www.gov.pl/web/zdrowie/prawo-wykonywania-zawodu-fizjoterapeuci
@@ -163,5 +192,7 @@ Uczestnik przygotowuje czteropolową notatkę: cel osoby, sytuacja otoczenia, po
 
 9. WHO. [International Classification of Functioning, Disability and Health](https://www.who.int/standards/classifications/international-classification-of-functioning-disability-and-health/), EN.
 10. WHO. [Towards a Common Language for Functioning, Disability and Health](https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf), EN. Odsyłacze odczytano 27.12.2026.
+
+11. NICE. [Rehabilitation for chronic neurological disorders including acquired brain injury](https://www.nice.org.uk/guidance/ng252/resources/rehabilitation-for-chronic-neurological-disorders-including-acquired-brain-injury-pdf-66144013706437), NG252, 1.9.2–1.9.7, EN, dokument finalny; dostęp 27.12.2026. Odsyłacz bez reprodukcji grafik.
 
 Źródła sprawdzono 24.12.2026; nowe odsyłacze odczytano 27.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
