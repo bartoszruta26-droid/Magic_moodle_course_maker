@@ -84,6 +84,34 @@ W fikcyjnym miejscu rejestracji zapisano zgłoszenie dotyczące dolegliwości, a
 
 W 30 fikcyjnych kartach 22 wskazują wersję procedury, 21 potwierdzony status szkolenia, a 17 obydwa pola. Oba: 56,7%. Co najmniej jedno: 22 + 21 − 17 = 26/30, około 86,7%; cztery bez żadnego. To audyt dokumentów, nie ocena ryzyka zakażenia ani dowód przestrzegania procedur. Po dwa punkty za GP7–12, cztery za obliczenia oraz wskazanie ograniczenia. Dotychczasowy H5P stanowi wcześniejszą mapę stref i pozostaje bez zmian. Recenzja pediatryczna, sanitarna i test Moodle pozostają otwarte.
 
+## Pracownia G–I — przestrzeń rozmowy, udział dziecka i zakres odpowiedzialności
+
+Organizacja gabinetu powinna umożliwiać nie tylko przekazanie informacji opiekunowi, ale także wysłuchanie dziecka, stosownie do jego wieku, potrzeb i możliwości komunikacyjnych. [Rzecznik Praw Pacjenta – prawo do informacji][5] przypomina, że dziecko, które nie ukończyło 16 lat, również otrzymuje odpowiednio dostosowaną informację, przy właściwej roli przedstawiciela ustawowego. [RPP – dziecko u lekarza][6] wyjaśnia odrębne zagadnienia zgody, w tym co do zasady udział małoletniego po ukończeniu 16 lat. Nie utożsamiamy komunikowania się z formalną zgodą ani nie przesądzamy w tym kursie sporów prawnych. W rzeczywistej opiece należy przestrzegać aktualnych przepisów, właściwych procedur i zasad ochrony dziecka. 
+
+[NICE NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations) [1] jest przykładem brytyjskich zaleceń uwzględniających możliwość prywatnej rozmowy młodych osób, także wtedy, gdy zwykle potrzebują wsparcia komunikacyjnego. Nie przenosimy tego automatycznie na polskie zasady zgody lub obecności osób. Nie obiecujemy bezwzględnej tajemnicy w sytuacji zagrożenia dziecka; właściwy personel powinien ocenić zakres poufności i odpowiedzialności.
+
+### Stacja G. Fikcyjna przestrzeń do rozmowy
+
+Na planszy są trzy etykiety: informacja odpowiednia dla dziecka, kontakt z przedstawicielem ustawowym i możliwość dyskretnego zgłoszenia potrzeby. Uczestnik wskazuje, jakie pytanie pozostaje otwarte w każdym polu. Nie nakazuje rzeczywistym dzieciom rozmowy bez opiekuna i nie zbiera danych o prawdziwych rodzinach.
+
+### Stacja H. Sześć przypadków organizacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GP13 | Informacja zostaje przekazana wyłącznie dorosłemu, mimo że dziecko chce zrozumieć sytuację. | Przewidzieć odpowiedni dla dziecka sposób wyjaśnienia. |
+| GP14 | Nastolatek prosi o spokojną rozmowę z personelem. | Zachować potrzebę; właściwy zespół ocenia organizację z uwzględnieniem prawa i ochrony. |
+| GP15 | Dziecko używa komunikacji alternatywnej, nie uwzględniono jej w planie. | Rozpoznać barierę, zapewnić właściwe wsparcie. |
+| GP16 | Na karcie zaznaczono przekazanie informacji, ale nie odnotowano zakresu decyzji. | Nie utożsamiać informacji ze zgodą. |
+| GP17 | Współpracownik obiecuje bezwzględną tajemnicę niezależnie od ryzyka. | Nie składać takiej obietnicy; zachować właściwe zasady ochrony. |
+| GP18 | Model zawiera ciężkie nagłe pogorszenie przed planową rozmową. | W sytuacji faktycznej pomoc 112/999 ma pierwszeństwo. |
+
+### Stacja I. Zapis dwóch różnych potrzeb
+
+Uczestnik przygotowuje neutralną notatkę: „Zgłoszono potrzebę dostępnej informacji oraz spokojnej rozmowy; sposób organizacji i właściwą rolę należy potwierdzić”. Nie opisuje domniemanych motywów opiekuna lub dziecka i nie rozstrzyga uprawnień samodzielnie. Ocena obejmuje poprawność sześciu kart i rozróżnienie informacji, decyzji oraz ochrony. Dotychczasowy H5P pozostaje powiązany z mapą gabinetu, nowe stacje są alternatywną formą tekstową.
+
+[5]: https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia
+[6]: https://www.gov.pl/web/rpp/dziecko-u-lekarza-czy-maloletni-pacjent-moze-sam-pojsc-na-wizyte
+
 ## Źródła
 
 1. NICE. [NG204: Babies, children and young people's experience of healthcare](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
@@ -91,5 +119,8 @@ W 30 fikcyjnych kartach 22 wskazują wersję procedury, 21 potwierdzony status s
 3. Rzecznik Praw Pacjenta. [Prawo pacjenta do godności i intymności](https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi), PL.
 
 4. CDC. [Core Infection Prevention and Control Practices for Safe Healthcare Delivery in All Settings](https://www.cdc.gov/infection-control/hcp/core-practices/), 27.11.2026, EN.
+
+5. RPP. [Prawo pacjenta do informacji](https://www.gov.pl/web/rpp/prawo-pacjenta-do-informacji--fundament-swiadomego-leczenia), PL.
+6. RPP. [Dziecko u lekarza](https://www.gov.pl/web/rpp/dziecko-u-lekarza-czy-maloletni-pacjent-moze-sam-pojsc-na-wizyte), PL.
 
 Odczytano 27.12.2026; odsyłacze bez reprodukcji dokumentów.
