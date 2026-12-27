@@ -151,6 +151,42 @@ Uczestnik oblicza odstęp od wypisu do planowanej rozmowy: 42 dni, czyli sześć
 Przyznaj po jednym punkcie za rozróżnienie trzech osi czasu, wskazanie odpowiedzialnej osoby i poprawne oznaczenie braku informacji. W rzeczywistym zagrożeniu zdrowia pierwszeństwo ma odpowiednia pomoc, bez oczekiwania na termin planowy. Zachowany H5P utrwala odczyt czterech pól opisu. Nowe stacje dotyczą organizacji dalszej opieki i nie nadają uprawnień do kierowania na badanie.
 
 
+
+## 10. Pracownia E — raport radiologiczny zrozumiały dla odbiorcy
+
+RadiologyInfo, serwis ACR i RSNA, przygotował [przewodnik po raporcie RTG klatki piersiowej](https://www.radiologyinfo.org/en/info/article-chest-xray-report) [7]. Wskazuje w nim odrębne części opisu: informacje o badaniu, powód jego wykonania, porównania, technikę, obserwacje radiologa i wnioski. Nie należy traktować pojedynczego słowa oderwanego od reszty raportu jako pełnego rozpoznania. Rozmowa z lekarzem kierującym pozwala powiązać wnioski z innymi danymi i ustalić dalsze postępowanie. Poniższe karty służą wyłącznie ćwiczeniu języka i zrozumienia; nie są interpretacją rzeczywistego obrazu.
+
+### Stacja E1. Zachowaj granicę znaczenia przy upraszczaniu zdania
+
+W modelu A opis podaje „bez nowych zmian ogniskowych względem dostępnego badania porównawczego”; nie znamy obecnych objawów. W modelu B widnieje zapis „ocena podstaw płuc ograniczona”; nie ma informacji o przyczynie ograniczenia. W modelu C pojawia się „wskazana korelacja kliniczna”, bez dalszego planu. W parach napiszcie po jednym zrozumiałym zdaniu dla fikcyjnego odbiorcy. Druga osoba sprawdza, czy zniknęło istotne zastrzeżenie.
+
+| Model | Zrozumiałe objaśnienie | Niedopuszczalny skrót |
+|---|---|---|
+| A | Opis nie wskazuje nowej zmiany tego rodzaju względem dostępnego porównania. | „Płuca są całkowicie zdrowe”. |
+| B | Autor raportu zaznaczył, że niektóre obszary trudniej było ocenić. | „Wszystko u podstaw płuc jest prawidłowe”. |
+| C | Lekarz powinien powiązać raport z objawami i innymi danymi. | „Raport potwierdził przyczynę objawów”. |
+
+W rzeczywistej rozmowie wyjaśnienie wyniku należy do właściwych osób z odpowiednimi kwalifikacjami. Nie obiecujemy braku choroby i nie proponujemy samodzielnie następnego badania. Jeśli odbiorca potrzebuje dodatkowej konsultacji, należy wskazać właściwy kanał zgodnie z zasadami placówki.
+
+### Stacja E2. Teach-back bez egzaminowania pacjenta
+
+[AHRQ TeamSTEPPS: Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html) [8] opisuje sposób sprawdzania, czy przekazana informacja była zrozumiała. To kontrola jasności wyjaśnienia, nie test inteligencji odbiorcy. W ćwiczeniu używamy wyłącznie abstrakcyjnych kart, nie prawdziwych wyników. Autor wypowiada jedno zdanie o modelowym raporcie; odbiorca własnymi słowami opisuje, którą informację usłyszał i jakie pytanie pozostaje otwarte. Jeżeli objaśnienie zostało zrozumiane inaczej, autor poprawia swój komunikat i ponownie pyta o jego rozumienie.
+
+| Karta | Modelowy błąd komunikacyjny | Wskazówka |
+|---|---|---|
+| RE1 | Odbiorca uznał „bez nowych zmian” za gwarancję pełnego zdrowia. | Wyjaśnić zakres porównania oraz brak indywidualnej oceny. |
+| RE2 | Z komunikatu usunięto ograniczenie techniczne. | Zachować zastrzeżenie także w prostym języku. |
+| RE3 | Odbiorca pyta o nieustaloną przyczynę objawów. | Jawnie odnotować pytanie dla właściwego zespołu. |
+| RE4 | Autor pyta tylko „czy wszystko jasne?”. | Zaprosić do odtworzenia informacji własnymi słowami. |
+| RE5 | Osoba potrzebuje tłumaczenia lub formatu tekstowego. | Zaplanować dostępny kanał, nie wymuszać odpowiedzi. |
+| RE6 | W scenariuszu pojawia się nowe ciężkie pogorszenie przed planową rozmową. | Nie opóźniać właściwej pomocy; raport nie jest gwarancją bezpieczeństwa. |
+
+### Karta przekazania po warsztacie
+
+Wypełnij cztery krótkie pola: źródło i wersja raportu, dosłowny sens istotnego ograniczenia, pytanie odbiorcy oraz informacja o tym, czego nie ustalono. Przykład: „Końcowy opis R1; ograniczenie oceny podstaw; pytanie, czy potrzebne jest wyjaśnienie; brak ustalonego planu dalszej oceny”. Nie wpisuj obietnicy, że ktoś oddzwoni o określonej godzinie, jeżeli w scenariuszu nie potwierdzono terminu. Drugi uczestnik odtwarza sens notatki bez dostępu do prywatnych danych.
+
+Oceniaj zachowanie zakresu i niepewności, prosty język, szacunek oraz właściwy kierunek przekazania. Nie oceniaj zdrowia, kompetencji językowych ani osobistych doświadczeń uczestnika. Zachowany H5P utrwala pola raportu; warsztat dodaje aspekt komunikacji.
+
 ## Bibliografia
 
 1. American College of Radiology. ACR Appropriateness Criteria: Acute Respiratory Illness in Immunocompetent Patients [Internet]. [dostęp 24.12.2026]. https://acsearch.acr.org/docs/69446/narrative/
@@ -161,5 +197,8 @@ Przyznaj po jednym punkcie za rozróżnienie trzech osi czasu, wskazanie odpowie
 
 5. NICE. [NG250 Pneumonia: diagnosis and management, §1.12, s. 39](https://www.nice.org.uk/guidance/ng250/resources/pneumonia-diagnosis-and-management-pdf-66144010347205#page=39), 2025, EN; odczyt 27.12.2026.
 6. IAEA. [Radiation Protection and Safety in Medical Uses of Ionizing Radiation, SSG-46, pkt 3.141–3.144](https://www-pub.iaea.org/MTCD/Publications/PDF/PUB1775_web.pdf#page=108), 2018, EN; odczyt 27.12.2026. Odsyłacze bez powielania grafiki.
+ 
+7. ACR; RSNA. [How to Read Your Chest X-ray Report](https://www.radiologyinfo.org/en/info/article-chest-xray-report), EN, dostęp 27.12.2026.
+8. AHRQ. [TeamSTEPPS: Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html), EN, dostęp 27.12.2026. Odsyłacze bez powielania grafik.
 
 **Bramka jakości:** niezależna recenzja radiologiczna/pulmonologiczna, sprawdzenie lokalnych procedur ochrony radiologicznej i próba importu Moodle pozostają otwarte. Nie oceniano faktycznych zdjęć ani pacjentów.
