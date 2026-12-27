@@ -153,6 +153,44 @@ Oceń zdanie marketingowe: „Nowy test wykrywa 95% wszystkich przypadków, poni
 
 Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie właściwej odpowiedzi. Przy zadaniach liczbowych podaj ułamek i sposób zaokrąglenia. Prowadzący nie zleca rzeczywistej walidacji metod, nie wydaje poleceń dotyczących materiałów biologicznych ani leczenia. Zachowany H5P służy rozumieniu tabel w modelu ze standardem odniesienia; obecna stacja celowo pokazuje odmienną sytuację i nie rozszerza automatycznie interpretacji TP/FP/FN/TN na dane porównawcze.
 
+## 7.3. Warsztat F — wyniki nierozstrzygnięte, mianowniki i jawne założenia analizy
+
+W badaniu nad trafnością testu rezultat nierozstrzygnięty, nieczytelny lub brak wyniku nie są automatycznie wynikiem ujemnym. Pomijanie takich przypadków może zmieniać zarówno licznik, jak i mianownik i powodować zawyżone lub zaniżone oszacowanie. [FDA – Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) [7] omawia potrzebę pełnego rozliczenia uczestników i wyników, w tym tych niejednoznacznych. Standard [STARD 2015](https://www.equator-network.org/wp-content/uploads/2015/03/STARD-2015-checklist.pdf) [10] wymaga raportowania sposobu uwzględniania wyników nierozstrzygniętych i danych brakujących (punkty 15–16) oraz prezentacji liczebności i niepewności. Nie istnieje jeden uniwersalny sposób analizy wszystkich takich danych; wybór uzasadnia odpowiedzialny zespół metodologiczny. W pracowni wykorzystujemy wyłącznie wymyślone liczby i abstrakcyjny stan X.
+
+### Stacja F1. Rozliczenie całego zbioru, a nie tylko wygodnych rekordów
+
+W modelu F uwzględniono 200 osób, których status X ustalono w hipotetycznym niezależnym standardzie odniesienia. Wynik ocenianej metody mógł być dodatni, ujemny lub nierozstrzygnięty.
+
+| Wynik | X obecny | X nieobecny | Razem |
+|---|---:|---:|---:|
+| Dodatni | 75 | 10 | 85 |
+| Ujemny | 5 | 85 | 90 |
+| Nierozstrzygnięty | 20 | 5 | 25 |
+| Razem | 100 | 100 | 200 |
+
+Odsetek wyników nierozstrzygniętych to 25/200 = 12,5%. W grupie X wystąpiło ich 20/100 = 20%, natomiast w grupie bez X – 5/100 = 5%. Odrzucenie tych 25 rekordów nie jest obojętne, ponieważ rozkładają się nierównomiernie. W ograniczonym zbiorze 175 rozstrzygniętych wyników czułość warunkowa wynosi 75/80 = 93,75%, a swoistość warunkowa 85/95 ≈ 89,47%. Nie opisują one wydajności metody w pełnym zbiorze 200 uczestników.
+
+Aby zilustrować wpływ założeń, na papierze rozważamy dwa czysto arytmetyczne scenariusze: umowne zaszeregowanie wszystkich wyników nierozstrzygniętych do dodatnich albo do ujemnych. Nie jest to zalecenie dotyczące interpretacji prawdziwego raportu. W pierwszym scenariuszu otrzymamy odpowiednio 95/100 = 95% oraz 85/100 = 85%; w drugim 75/100 = 75% oraz 90/100 = 90%. Warianty są różne, dlatego nie wolno wybrać wygodniejszej liczby bez ujawnienia przyjętego założenia.
+
+| Analiza | Mianowniki | Czułość / swoistość w modelu |
+|---|---|---|
+| Rozstrzygnięte | 80 / 95 | 93,75% / 89,47% |
+| Umowne wszystkie dodatnie | 100 / 100 | 95% / 85% |
+| Umowne wszystkie ujemne | 100 / 100 | 75% / 90% |
+
+### Stacja F2. Audyt abstrakcyjnego streszczenia
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| MF1 | W opisie pominięto 25 nierozstrzygniętych wyników. | Ujawnić ich liczebność i udział 12,5%. |
+| MF2 | Uznano, że obie grupy mają ten sam odsetek braków. | Porównać 20% oraz 5%. |
+| MF3 | Czułość warunkową 93,75% przedstawiono jako bezwarunkową. | Jawnie opisać wyłączenia i mianownik 80. |
+| MF4 | Brak wyniku zamieniono na ujemny bez założenia analitycznego. | Oddzielić stan danych od scenariusza liczbowego. |
+| MF5 | Z dwóch oszacowań wybrano większe jako jedyny wynik. | Opisać oba założenia i niepewność, bez wyboru pod tezę. |
+| MF6 | Z modelu próbuje się wnioskować o indywidualnym rozpoznaniu. | Wyjaśnić, że liczby są fikcyjne; właściwa ocena pozostaje zadaniem specjalisty. |
+
+Zaliczenie: po punkcie za rozpoznanie błędu i uzasadnienie. W rachunkach podaj pełny ułamek i sposób zaokrąglenia. Żaden wynik nie kwalifikuje do zabiegu, badania laboratoryjnego ani leczenia. Zachowany H5P dotyczy tabeli 2×2; obecne ćwiczenie świadomie pokazuje dodatkową kategorię rezultatu i nie zamienia jej na TP, FN, FP czy TN bez założenia.
+
 ## 8. Bibliografia (Vancouver)
 
 1. IDSA; ASM. Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update. Clin Infect Dis. 2024;ciae104. https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/
@@ -166,5 +204,7 @@ Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie właściwej odp
 8. EUCAST. Clinical Breakpoint Tables; v16.1, 2026. https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/
 
 9. WHO. Handbook for guideline development. 2nd ed. Chapter 17: Developing recommendations for diagnostic tests or strategies. https://iris.who.int/bitstream/handle/10665/145714/9789241548960-chap17-eng.pdf
+
+10. Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential items for reporting diagnostic accuracy studies. [STARD checklist](https://www.equator-network.org/wp-content/uploads/2015/03/STARD-2015-checklist.pdf), EN, odczyt 27.12.2026.
 
 Źródła wcześniejsze sprawdzono 24.12.2026; nowe odsyłacze oraz CDC i EUCAST 27.12.2026. Publiczne linki, bez reprodukcji. Materiał do recenzji oraz próbnego importu Moodle. Nie wykonano żadnych operacji laboratoryjnych na materiale biologicznym.
