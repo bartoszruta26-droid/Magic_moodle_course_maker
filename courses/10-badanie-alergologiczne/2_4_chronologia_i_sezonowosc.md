@@ -106,6 +106,39 @@ W fikcyjnym modelu A kartę uzupełniono o godzinie 18:00 na podstawie aktualneg
 
 W 14 zaplanowanych fikcyjnych dniach zapisano informacje w 11, spośród nich w 7 zgłoszono dolegliwości. Kompletność 11/14 ≈ 78,6%, udział dni z dolegliwościami w dniach z wpisem 7/11 ≈ 63,6%. Nie można interpretować 7/14 jako potwierdzonego udziału dni z dolegliwościami w całym okresie, gdy status trzech dni pozostaje nieznany. Nie oceniamy na tej podstawie skuteczności leków lub przyczyny reakcji. Słuchacz otrzymuje po dwa punkty za karty CS13–18, cztery za obliczenia oraz wskazanie ograniczenia. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
 
+## 6. Pracownia J — zakres kategorii w prognozie środowiskowej
+
+W przewodniku [CAMS po produktach wizualnych][8] przedstawiono prognozy dotyczące sześciu kategorii pyłków: olszy, brzozy, traw, bylicy, oliwki i ambrozji. To zakres konkretnego produktu, a nie pełny katalog czynników związanych z dolegliwościami sezonowymi. [AAAAI – Outdoor Allergens][9] przedstawia odrębnie pyłki i zarodniki pleśni oraz wskazuje, że związek między danymi środowiskowymi a objawami nie jest prosty. Informacja dotycząca danego regionu i rodzaju pyłku nie zastępuje indywidualnej oceny. Nie wykorzystujemy mapy do wyboru celowej ekspozycji czy leczenia.
+
+### Stacja J1. Metryka porównania
+
+Na fikcyjnych wydrukach A i B widnieją różne kategorie i skale. Pracownia polega na opisaniu metryki, a nie interpretacji koloru jako indywidualnego zagrożenia. Prowadzący przygotowuje trzy wymyślone karty danych, bez rzeczywistych adresów lub danych osobowych. Uczestnik samodzielnie wybiera pola konieczne do oceny porównywalności:
+
+| Pole | Pytanie kontrolne |
+|---|---|
+| Kategoria | Czy oba produkty opisują ten sam rodzaj pyłku lub zarodników? |
+| Jednostka | Czy obie wartości mają tę samą definicję i jednostkę? |
+| Czas | Czy dane obejmują identyczny okres odniesienia? |
+| Geografia | Czy opisują porównywalne obszary i wysokość? |
+| Skala | Czy legenda i progi kolorów nie różnią się? |
+
+Nie utożsamiamy wyniku poniżej progu oznaczonego danym kolorem z wartością zerową. Brak kategorii w produkcie nie oznacza jej nieobecności w powietrzu. Kiedy nieznana jest jednostka, nie przeliczamy wartości na inną skalę. Uczestnik zapisuje wnioski w formie: „Dane A i B dotyczą różnych kategorii, dlatego nie dokonano bezpośredniego porównania”. W razie zgodności metryk opisuje różnicę w modelowych wartościach jako różnicę danych środowiskowych, a nie dowód przyczyny.
+
+### Stacja K. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CS19 | Brak mapy zarodników uznano za zerowe stężenie zarodników. | Rozróżnić zakres produktu od wartości mierzonej. |
+| CS20 | Dwa wykresy mają identyczne kolory, ale różne legendy. | Porównać legendę oraz jednostkę, nie sam kolor. |
+| CS21 | Produkt dotyczy traw, lecz zapis przypisuje dane konkretnej roślinie. | Zachować rozdzielczość kategorii źródłowej. |
+| CS22 | Zielona mapa została uznana za zapewnienie braku ryzyka dla każdej osoby. | Nie utożsamiać stanu środowiska z indywidualną oceną. |
+| CS23 | Zestawiono klimat dwóch regionów bez informacji o roku obserwacji. | Zaznaczyć brak zakresu czasowego i powstrzymać się od rozstrzygnięcia. |
+| CS24 | W fikcyjnej karcie opisano nagłe ciężkie pogorszenie w dniu niskiej prognozy. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999, niezależnie od prognozy. |
+
+### Stacja L. Audyt modelowych legend
+
+Spośród 16 fikcyjnych wydruków 11 ma określoną jednostkę, 12 rodzaj pyłku, 9 oba pola. Kompletność obu: 9/16 = 56,25%; co najmniej jednego: 14/16 = 87,5%. Dwa wydruki nie zawierają żadnego z tych pól. Nie obliczamy prawdopodobieństwa wystąpienia dolegliwości. Po dwa punkty za karty CS19–24 i cztery za obliczenia oraz nazwanie ograniczenia. Tekstowa alternatywa uzupełnia istniejące H5P bez zmiany jego pliku.
+
 ## Źródła
 
 1. AAAAI/ACAAI. [Rhinitis 2020: A practice parameter update][1], EN.
@@ -127,5 +160,11 @@ W 14 zaplanowanych fikcyjnych dniach zapisano informacje w 11, spośród nich w 
 
 [6]: https://www.fda.gov/media/71158/download#page=13
 [7]: https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-clinical-development-medicinal-products-treatment-allergic-rhino-conjunctivitis_en.pdf#page=4
+
+8. CAMS. [Guide to CAMS visual products][8], EN, ilustracje u wydawcy; odsyłacz bez reprodukcji.
+9. AAAAI. [Outdoor Allergens][9], EN.
+
+[8]: https://atmosphere.copernicus.eu/guide-cams-visual-products-our-atmosphere-your-fingertips
+[9]: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/outdoor-allergens-ttr
 
 Odczyt 27.12.2026. Prognozy linkowane, nie pobierano map. Grafiki i animacja H5P oryginalne, bez danych osób; odrębna licencja publiczna nieustalona.
