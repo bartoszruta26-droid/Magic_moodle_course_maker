@@ -1,0 +1,71 @@
+::PULM_5_1_01::Logarytm przy podstawie 3 liczby 27 wynosi {
+=3#Tak, trzecia potęga trójki daje 27.
+~9#To nie jest wykładnik.
+~27#To liczba wejściowa.
+}
+
+::PULM_5_1_02::Kod przy podstawie 3 o wartości zero oznacza {
+=Liczbę źródłową jeden#Tak, potęga zerowa daje jeden.
+~Zero źródłowe#Zero na kodzie nie jest zerem wejścia.
+~Brak danych#To pełna informacja, gdy znamy podstawę.
+}
+
+::PULM_5_1_03::Kod przy podstawie 3 o wartości minus dwa oznacza {
+=Jedną dziewiątą#Tak, odwrotność dziewięciu.
+~Minus dziewięć#Liczba źródłowa jest dodatnia.
+~Dziewięć#To odwrotność szukanego wyniku.
+}
+
+::PULM_5_1_04::Wspólna podstawa 3, różnica kodów dwa oznacza {
+=Iloraz dziewięć#Tak, druga potęga trójki.
+~Różnicę źródłową dwa#Kod nie jest bezpośrednio źródłem.
+~Iloraz trzy#To iloraz przy różnicy kodu jeden.
+}
+
+::PULM_5_1_05::Czy ten sam kod cztery przy podstawach 2 i 3 oznacza tę samą liczbę {
+=Nie#Tak, podstawa zmienia odtworzenie.
+~Tak zawsze#Dwie potęgi mają inne wartości.
+~Tak, ponieważ kod dodatni#Znak nie rozstrzyga równości.
+}
+
+::PULM_5_1_06::Czy w podanym modelu zero wejściowe ma rzeczywistą etykietę {
+=Nie#Tak, dodatnia potęga podstawy nie daje zera.
+~Tak, zero#Kod zero daje jeden.
+~Tak, jeden#Kod jeden daje podstawę.
+}
+
+::PULM_5_1_07::Czy kod ujemny oznacza ujemną liczbę źródłową {
+=Nie, oznacza dodatnią odwrotność#Tak, podstawa jest większa od jedności.
+~Tak#Wykładnik nie zmienia znaku potęgi.
+~Oznacza brak#Kod jest podaną informacją.
+}
+
+::PULM_5_1_08::Suma etykiet przy wspólnej podstawie odpowiada {
+=Iloczynowi źródeł po odwróceniu#Tak, własność logarytmu iloczynu.
+~Sumie źródeł po odwróceniu#To inna operacja.
+~Różnicy źródeł po odwróceniu#Suma kodów nie jest odejmowaniem.
+}
+
+::PULM_5_1_09::Średnia dwóch etykiet po odwróceniu odpowiada {
+=Średniej geometrycznej dodatnich źródeł#Tak, wynika z połowy logarytmu iloczynu.
+~Zawsze średniej arytmetycznej#Tylko w szczególnym przypadku równości źródeł.
+~Większej wartości#Nie jest regułą wyboru maksimum.
+}
+
+::PULM_5_1_10::Kod cztery bez podstawy pozwala {
+=Wyznaczyć rodzinę możliwości, nie pojedynczą liczbę#Tak, potrzebna podstawa.
+~Jednoznacznie odtworzyć 81#Tylko przy podstawie 3.
+~Jednoznacznie odtworzyć 16#Tylko przy podstawie 2.
+}
+
+::PULM_5_1_11::Brak liczby wejściowej należy oznaczyć {
+=Jako nieustalony kod#Tak, zachowujemy brak.
+~Kod zero#To zmienia brak w konkretną liczbę.
+~Dowolny dodatni kod#To wymyślona informacja.
+}
+
+::PULM_5_1_12::Czy przykłady stanowią instrukcję interpretowania wyników medycznych {
+=Nie, są abstrakcyjnym rachunkiem#Tak, to tylko fikcyjne indeksy.
+~Tak, bez ograniczeń#Nie dotyczą rzeczywistych danych.
+~Tak, po zmianie podstawy#Zmiana podstawy nie czyni ich klinicznymi.
+}
