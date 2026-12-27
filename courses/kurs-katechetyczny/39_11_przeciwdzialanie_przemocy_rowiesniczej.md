@@ -61,6 +61,31 @@ Opracuj neutralną kartę, która informuje: do kogo można zwrócić się o pom
 
 Po dwa punkty za rozpoznanie bezpieczeństwa, właściwy kanał pomocy, ochronę prywatności, rozróżnienie zgłoszenia i rozstrzygnięcia oraz język szacunku. Proponowany próg 8/10 jest dydaktyczny, nie nadaje uprawnień. Błędem krytycznym jest proponowanie odwetu, wymuszonej konfrontacji albo opóźnianie pomocy przy zagrożeniu. Korektę ćwiczymy przez analizę innej fikcyjnej karty.
 
+## 7. Pracownia D — dostępność informacji o pomocy
+
+W [tekście ujednoliconym ustawy, art. 22b–22c](https://eli.gov.pl/api/acts/DU/2026/110/text/U/D20260110Lj.pdf) [6] (stan opracowania Kancelarii Sejmu z 8.04.2026) przewidziano standardy ochrony małoletnich także dla działalności religijnej wskazanej w art. 22b. Artykuł 22c odnosi się między innymi do bezpiecznych relacji, procedur reagowania, przyjmowania zgłoszeń, udzielania wsparcia i dokumentacji. W ustępach 4–7 zwrócono uwagę na szczególne potrzeby dzieci, zrozumiałość, przegląd i udostępnianie standardów. Przed rzeczywistym zastosowaniem należy sprawdzić późniejsze zmiany ustawy oraz obowiązujące standardy organizatora. Warsztat nie stanowi porady prawnej, nie zastępuje postępowania właściwych organów.
+
+### Stacja D1. Projekt karty dla młodego uczestnika
+
+W fikcyjnym centrum edukacyjnym wywieszono wielostronicowy regulamin. Małym drukiem podano nazwę osoby odpowiedzialnej, ale nie opisano dostępnej formy kontaktu. Zadanie polega na przygotowaniu krótkiej karty pokazującej trzy rzeczy: gdzie szukać bezpiecznej pomocy, kto odpowiada za zgłoszenia i jak uzyskać wsparcie, jeśli pierwsza próba nie przyniosła efektu. Nie wpisuj fikcyjnych danych kontaktowych tak, jakby należały do istniejącej placówki. W projekcie użyj oznaczenia „kontakt właściwej osoby — do uzupełnienia przez organizatora”. Zgłoszenie ma być możliwe również bez wypowiedzi przed całą grupą.
+
+W Polsce [Rzecznik Praw Dziecka](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/) [7] informował 9.12.2026 o całodobowej możliwości rozmowy telefonicznej dzieci i młodzieży pod numerem 800 12 12 12 oraz czacie na [800121212.pl](https://800121212.pl). Taki kontakt może wspierać szukanie pomocy, jednak nie jest zastępstwem numeru alarmowego 112 w sytuacji bezpośredniego zagrożenia życia lub zdrowia. Przy każdej przyszłej publikacji karty sprawdź aktualność danych u wydawcy.
+
+### Stacja D2. Sprawdzenie odpowiedzi organizacyjnej
+
+Prowadzący przekazuje sześć fikcyjnych kart o dostępności procedur. Nie uczymy się prowadzić wywiadu z dzieckiem ani odtwarzać krzywdzącego zachowania; analizujemy wyłącznie czytelność informacji i bezpieczną drogę pomocy.
+
+| Karta | Modelowy problem | Kierunek poprawy |
+|---|---|---|
+| PR7 | Skrócona informacja jest niedostępna dla osoby słabowidzącej. | Zapewnić czytelny format i równoważny sposób odczytu. |
+| PR8 | Zgłoszenie dopuszczalne wyłącznie przy obecności całej grupy. | Udostępnić właściwą, bezpieczną drogę indywidualną. |
+| PR9 | Nie wskazano, kto przyjmuje informację pod nieobecność prowadzącego. | Zidentyfikować alternatywną odpowiedzialną osobę zgodnie z procedurą. |
+| PR10 | Każdy świadek ma sam rozstrzygać wiarygodność zgłoszenia. | Świadek może bezpiecznie zgłosić informację, nie prowadzi dochodzenia. |
+| PR11 | Organizator publikuje listę osób, które skorzystały z pomocy. | Chronić dane, udostępniać informacje jedynie zgodnie z uprawnieniami. |
+| PR12 | Telefon wsparcia nazwano jedyną pomocą w każdym zagrożeniu. | Rozróżnić wsparcie od pomocy ratunkowej, nie opóźniać jej. |
+
+W modelowym audycie cztery z sześciu kart zawierają czytelny opis kontaktu, trzy również alternatywny sposób dotarcia do pomocy. Wyniki to 4/6 = 66,7% oraz 3/6 = 50%. Nie są miarą występowania przemocy ani skuteczności interwencji. Oceń wyłącznie projekt materiału, a nie osoby korzystające z pomocy. Zachowany H5P stanowi wcześniejsze ćwiczenie wyboru bezpiecznego kierunku reakcji; nowe karty pogłębiają temat dostępności.
+
 ## Źródła
 
 1. KKK. [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), 1929–1933, EN.
@@ -68,5 +93,8 @@ Po dwa punkty za rozpoznanie bezpieczeństwa, właściwy kanał pomocy, ochronę
 3. UNESCO. [Defining school bullying and its implications](https://www.unesco.org/en/articles/defining-school-bullying-and-its-implications-education-teachers-and-learners), EN.
 4. UNICEF. [Cyberbullying: What is it and how to stop it](https://www.unicef.org/stories/how-to-stop-cyberbullying), EN.
 5. [Dz.U. 2026 poz. 110](https://eli.gov.pl/eli/DU/2026/110), ogłoszenie tekstu jednolitego, PL; aktualność wymaga uwzględnienia późniejszych zmian.
+
+6. Kancelaria Sejmu. [Tekst ujednolicony Dz.U. 2026 poz. 110](https://eli.gov.pl/api/acts/DU/2026/110/text/U/D20260110Lj.pdf), art. 22b–22c, wersja z 8.04.2026, PL; późniejsze zmiany wymagają sprawdzenia.
+7. Biuro Rzecznika Praw Dziecka. [Telefon Zaufania RPD: rozmowy z uczniami](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 9.12.2026, PL.
 
 Odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
