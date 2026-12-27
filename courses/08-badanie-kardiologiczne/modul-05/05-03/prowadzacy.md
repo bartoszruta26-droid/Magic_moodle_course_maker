@@ -13,3 +13,7 @@ Po dwa punkty za KP13–18, cztery za wskazanie pochodzenia i wersji dokumentu o
 ## Klucz stacji J–L
 
 Po dwa punkty za KP19–24, cztery za rachunek i dwa za trafny przekaz. Ocenia się jakość wyjaśnienia, nie osobę słuchającą. Nie wykonywać prawdziwych konsultacji.
+
+## Klucz stacji M–O
+
+Po dwa punkty za KP25–30, cztery za obliczenia oraz dwa za rozróżnienie braku kontaktu od odmowy i jakości zapisu od wyniku klinicznego. Bez prawdziwych kontaktów i decyzji medycznych.

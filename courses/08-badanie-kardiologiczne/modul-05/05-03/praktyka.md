@@ -79,3 +79,22 @@ Pierwszy uczestnik odczytuje fikcyjną notatkę o zaplanowanym kontakcie ze spec
 ## Stacja L. Kontrola jakości notatki
 
 W 20 umownych kartach 16 ma zapis decyzji, 12 potwierdzenie zrozumienia, 10 oba pola. Oba: 50%; co najmniej jedno: 18/20 = 90%. Dwie nie mają żadnego. To audyt dokumentów, nie ocena kompetencji osoby, prawnej zgody ani skuteczności opieki. Źródło: [AHRQ Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). H5P pozostaje powiązany z warsztatem, bez zmian.
+
+## Stacja M. Próba kontaktu a wykonane uzgodnienie
+
+Prowadzący przygotowuje fikcyjne karty: A oznacza próbę kontaktu bez odpowiedzi; B potwierdzenie rozmowy o organizacji kolejnego kroku; C zapis nierozwiązanego problemu. Uczestnik odróżnia statusy i sporządza krótką notatkę, która wskazuje, co potwierdzono i co pozostaje do rozstrzygnięcia przez odpowiedzialny zespół. W modelu osoba zgłasza trudność skorzystania z proponowanego sposobu kontaktu. Należy zachować informację o barierze, nie przypisując jej przyczyny. Nie wykonuje się żadnych prawdziwych telefonów ani konsultacji.
+
+## Stacja N. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP25 | Brak odpowiedzi na próbę kontaktu uznano za odmowę. | Rozróżnić brak kontaktu i wyrażoną decyzję. |
+| KP26 | Rozmowa odbyła się, lecz zgłoszone pytanie nadal oczekuje wyjaśnienia. | Nie przedstawiać sprawy jako rozwiązanej. |
+| KP27 | Ustalono kanał kontaktu, ale nie odpowiedzialny zespół. | Wskazać lukę w odpowiedzialności. |
+| KP28 | Zgłoszenie bariery organizacyjnej nazwano niechęcią do leczenia. | Zachować relację i nie przypisywać intencji. |
+| KP29 | W dwóch notatkach niezgodnie określono status odpowiedzi. | Zachować rozbieżność i jej chronologię; uzgodnić właściwą wersję. |
+| KP30 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie przed planowym kontaktem. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+## Stacja O. Rachunek kompletności
+
+W 25 fikcyjnych rekordach 19 zawiera status kontaktu, 17 osobę odpowiedzialną, 14 oba pola. Oba: 56%; co najmniej jedno: 22/25 = 88%; trzy nie zawierają żadnego. To audyt dokumentacji, nie skuteczność leczenia ani ocena zaangażowania osoby. Nie interpretujemy braku zapisu jako braku rzeczywistego kontaktu.

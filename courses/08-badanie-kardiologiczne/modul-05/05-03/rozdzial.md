@@ -56,6 +56,12 @@ W fikcyjnych kartach warto rozdzielić: badanie zaplanowane, wykonane, wynik ocz
 
 W modelowej rozmowie zachowujemy oddzielnie: co uzgodniono, kto odpowiada za dalszą informację, jaki status ma plan i które pytania pozostają otwarte. Nie obiecujemy gwarancji terminu bez potwierdzenia, nie określamy dawkowania ani nie tworzymy indywidualnych zaleceń klinicznych.
 
+## 7. Kontynuacja kontaktu po zmianie miejsca opieki
+
+[AHRQ, Re-Engineered Discharge, Tool 5][9] przedstawia model planowego kontaktu po wypisie, który pozwala wychwycić pytania, rozbieżności dokumentów i bariery związane z realizacją wcześniejszych ustaleń. Dla prowadzącego zajęcia istotne jest odróżnienie samej próby kontaktu od rzeczywistej rozmowy oraz udokumentowanej odpowiedzi. Jest to amerykański model organizacyjny, nie uniwersalny obowiązek dotyczący czasu kontaktu i nie instrukcja prowadzenia niezależnej opieki kardiologicznej. W kursie nie rozmawiamy z prawdziwymi pacjentami, nie podejmujemy decyzji o leczeniu i nie określamy indywidualnych terminów.
+
+Jeśli wcześniej uzgodniony sposób komunikacji okazał się niedostępny, nie przypisujemy osobie automatycznie rezygnacji z dalszej opieki. W modelowym zapisie pozostawiamy status próby, jej wynik i właściwą rolę odpowiedzialną za dalsze działanie. Informacja o planowym kontakcie nie zastępuje postępowania w rzeczywistym nagłym zagrożeniu. Nie wymagamy przekazywania osobistych informacji w niesprawdzonym kanale.
+
 ## Źródła
 
 1. Pacjent.gov.pl. [Kiedy wezwać karetkę][1], PL.
@@ -81,4 +87,7 @@ W modelowej rozmowie zachowujemy oddzielnie: co uzgodniono, kto odpowiada za dal
 8. AHRQ. [Use the Teach-Back Method: Tool 5][8], EN.
 [8]: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
 
-Odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
+9. AHRQ. [Re-Engineered Discharge Toolkit, Tool 5: Postdischarge Followup Phone Call][9], EN.
+[9]: https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool5.html
+
+Odczyt 28.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

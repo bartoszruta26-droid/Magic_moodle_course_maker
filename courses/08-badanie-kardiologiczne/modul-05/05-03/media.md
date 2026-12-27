@@ -7,3 +7,5 @@
 - [WHO – Medication safety in transitions of care](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) i [NICE NG5](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations) (EN): rozbieżności dokumentów i ich uzgadnianie; zweryfikowane odsyłacze bez reprodukcji.
 
 - [AHRQ Teach-Back, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN: odsyłacz do metody sprawdzania zrozumienia, odczyt 27.12.2026; bez reprodukcji.
+
+- [AHRQ RED, Tool 5](https://www.ahrq.gov/patient-safety/settings/hospital/red/toolkit/redtool5.html), EN: modelowe omówienie kontynuacji kontaktu, odsyłacz bez reprodukcji, odczyt 28.12.2026.
