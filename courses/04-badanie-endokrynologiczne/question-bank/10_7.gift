@@ -1,0 +1,71 @@
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_01::Co oznacza kolumna D w ćwiczeniu? {
+=Własny wybór wpisany na fikcyjnej karcie#D dotyczy deklarowanego własnego symbolu.
+~Przewidywana większość innych wpisów#To rola P.
+~Jawny symbol na wystawie#To rola W.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_02::P dotyczy większości w określonym katalogu. Z czym ją porównujemy? {
+=Z rozkładem D tego katalogu#Referent musi być zgodny.
+~Z dowolnym widokiem W#W jest osobnym widokiem.
+~Z jedną kartą D#Większość dotyczy całego zbioru.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_03::Cztery D mają S i dwa D mają T. Jaka jest większość? {
+=S#Cztery przekracza dwa.
+~T#T występuje rzadziej.
+~Remis#Liczebności są różne.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_04::Pięć P wskazuje T przy większości S. Ile prognoz T jest trafnych? {
+=Zero#Większość D jest S.
+~Pięć#T jest inną kategorią.
+~Jedna#Nie ma trafnej prognozy T.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_05::Widoki W są identyczne w C i D. Czy D musi być takie samo? {
+=Nie bez dodatkowej reguły#D nie jest odtwarzalne z W.
+~Tak zawsze#Widok nie identyfikuje deklaracji.
+~Tak jeśli prognozy też są identyczne#Przykład C i D to kontrmodel.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_06::Jedna prognoza błędna w sześciu. Czy dominuje błąd? {
+=Nie w tym katalogu#Jedna nie jest większością sześciu.
+~Tak zawsze#Nie wystarczy pojedynczy wpis.
+~Tak jeśli ma znak T#Znak nie wyznacza liczebności.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_07::P prognozuje większość H, lecz znajduje się w katalogu G. Z czym porównać P? {
+=Z D katalogu H#Nagłówek podaje H.
+~Wyłącznie z D katalogu G#G to miejsce zapisu P, nie referent.
+~Z W katalogu G#W nie jest deklaracją D.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_08::D to S S T T i dwa znaki zapytania. Czy większość rozstrzygnięta? {
+=Nie#Możliwe są odmienne uzupełnienia.
+~Tak S#Braki mogą dać inną większość.
+~Tak T#Nie znamy braków.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_09::D zawiera trzy S i trzy T. Jaki jest wynik? {
+=Remis#Obie liczebności są równe.
+~Większość T#Nie ma większej liczby T.
+~Większość S#Nie ma większej liczby S.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_10::D nie zmienia się, P zmienia cztery pozycje. Co się zmieniło? {
+=Cztery prognozy#Tylko P zmienia wskazane symbole.
+~Cztery własne wybory D#D pozostało takie samo.
+~Wszystkie jawne znaki#Nie ma takiej informacji o W.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_11::Co pozwala mówić o fikcyjnej rozbieżności zbiorowej? {
+=Porównanie kompletnych zgodnych zakresowo D i P#Trzeba znać właściwy rozkład i prognozy.
+~Sama widoczna okładka#Widok nie ujawnia D.
+~Sam jeden przewidywany znak#Pojedynczy wpis nie opisuje zbioru.
+}
+
+::ENDO_10_07_OCENA_DEKLARACJA_PROGNOZA_12::Czy wynik kart pozwala ocenić stan psychiczny lub hormonalny osoby? {
+=Nie#To fikcyjne ćwiczenie bez danych osoby.
+~Tak jeśli większość jest znana#Większość kart nie jest wynikiem medycznym.
+~Tak gdy prognozy są błędne#Błędny znak nie jest diagnozą.
+}
