@@ -60,3 +60,33 @@ Celem jest odróżnienie rzeczywiście zapisanej struktury pliku od uruchomienia
 | HP6 | Rejestr wskazuje zakończony upload pakietu, ale nie wykonano importu. | Zapisać weryfikację pliku i pozostawić stan uruchomienia jako nieprzetestowany. |
 
 Rozpisz dla każdej karty warunek kontroli i spodziewany wynik, bez udawania wykonania próby. Przykładowo 8 z 10 odpowiedzi to 80%, 6 z 10 to 60%; różnica 20 punktów procentowych nie stanowi miary zmiany światopoglądu ani dowodu trwałej poprawy kompetencji. W przypadku braku danych z testu nie wpisuj zera ani zaliczenia. Przed wykorzystaniem w rzeczywistym kursie przeprowadź niezależną recenzję, a po odrębnej zgodzie pilotaż. Nie zmieniaj oryginalnego quizu, progu, kategorii oceny ani ustawień ukończenia. Nowe odsyłacze sprawdzono 27.12.2026.
+
+## Pracownia pilotażowa II — wersje zasobu, status próby i dostępność ruchu
+
+[Dokumentacja H5P activity Moodle 5.2](https://docs.moodle.org/502/en/H5P_activity) opisuje różnicę między powiązaniem z zasobem w banku treści (alias) a jego kopią: zmiany powiązanego zasobu mogą być widoczne w aktywności, natomiast kopia pozostaje odrębna. Dokumentacja wskazuje także, że kolumna success w raporcie prób informuje o uzyskaniu 100% w aktywności i nie jest tożsama z ustawieniem progu zaliczenia lub warunkiem ukończenia Moodle. Na podstawie pliku w GitHub nie wiemy, jaki sposób powiązania i konfigurację zastosuje prowadzący. Nie dokonujemy importu ani modyfikacji ustawień; przygotowujemy oczekiwane kontrole przyszłego testu.
+
+### Stacja I. Wersja i tożsamość ćwiczenia
+
+W fikcyjnym modelu zdefiniuj pakiet A z dziesięcioma pytaniami i późniejszą wersję B z jednym poprawionym objaśnieniem. Oba mają ten sam tytuł, lecz różne identyfikatory wersji. Na kartach zapisz typ powiązania, zidentyfikowaną wersję treści oraz to, czego nie ustalono. Przy rzeczywistym pilotażu należy odnotować wersję Moodle, bibliotek H5P, identyfikator testowego pakietu i wynik kontroli. Nie zastępuj kopii źródłowej ani nie zmieniaj istniejących aktywności produkcyjnych.
+
+| Karta | Modelowy stan | Oczekiwana kontrola |
+|---|---|---|
+| HP7 | W modelu użyto aliasu, zasób w banku zmienił się z A na B. | Sprawdzić aktualnie wyświetlaną wersję i objaśnienie; odnotować zmianę. |
+| HP8 | Użyto kopii A, później poprawiono oryginał. | Nie zakładać aktualizacji kopii; porównać wersje. |
+| HP9 | Tytuł ten sam, brak identyfikatora pakietu. | Nie uznawać tożsamości zasobów z nazwy. |
+
+### Stacja J. Wynik merytoryczny a warunek ukończenia
+
+Dla dziesięciu modelowych pytań po jednym punkcie wyniki 6/10, 7/10, 10/10 to odpowiednio 60%, 70%, 100%. Próg wewnętrzny 65% przekraczają dwa ostatnie wyniki. Nie można z tej arytmetyki wywnioskować, ile osób uzyska status success lub zaliczy cały kurs; w realnym pilotażu należy porównać wynik zawartości, raport prób i warunki ukończenia, zachowując istniejące ustawienia. Wersja Moodle 5.2 jest dokumentacją referencyjną, nie potwierdzoną wersją serwera właściciela.
+
+| Karta | Modelowy stan | Oczekiwana kontrola |
+|---|---|---|
+| HP10 | 7/10 przekracza wewnętrzny próg 65%, ale brak statusu success w raporcie. | Nie uznawać automatycznie za błąd; sprawdzić semantykę raportu. |
+| HP11 | W raporcie widnieje 10/10, ale ukończenie kursu niepotwierdzone. | Zachować odrębność wyniku, raportowanej próby i ukończenia. |
+| HP12 | Liczba prób jest większa niż liczba uczestników. | Nie traktować liczby prób jako liczby osób. |
+
+### Kontrola ruchu i dostępności
+
+[WCAG 2.2, 2.2.2 Pause, Stop, Hide](https://www.w3.org/WAI/WCAG22/Understanding/pause-stop-hide) opisuje kryterium dotyczące automatycznego ruchu i aktualizacji. Krótki GIF bez zapętlenia nie jest sam w sobie dowodem pełnej dostępności. Podczas przyszłego testu sprawdź, czy animacja nie przeszkadza w lekturze, czy istnieje równoważny materiał tekstowy i czy osoba może ukończyć ćwiczenie bez konieczności oglądania ruchu. Nie deklaruj spełnienia całego standardu na podstawie pojedynczego kryterium.
+
+Uczestnik przygotowuje sześć oczekiwanych kontroli HP7–12, a przy każdej wskazuje dane niezbędne do wyniku. Wszystkie pozostają w statusie planowanym aż do uzyskania rzeczywistego dowodu. Nie zapisujemy ocen ani danych uczniów. Odsyłacze odczytano 27.12.2026.
