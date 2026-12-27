@@ -146,6 +146,44 @@ W syntetycznym rejestrze 12 dokumentów sześć zawiera potwierdzony organizacyj
 
 Przygotuj krótki neutralny komunikat o faktycznie zapisanych działaniach, brakach i potrzebie odpowiedniej konsultacji. Nie przeprowadzamy rzeczywistej oceny wydolności ani nie sprawdzamy skuteczności tlenoterapii. Istniejący H5P pozostaje powtórzeniem opisu pogorszenia, a karty rozwijają zagadnienie ciągłości opieki.
 
+## 10. Pracownia E — zrozumiałość informacji i spójność wersji po wypisie
+
+[NICE QS10, standard dotyczący pakietu wypisowego po zaostrzeniu POChP](https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adults-pdf-2098478592709#page=35) [6] ujmuje ciągłość opieki jako zestaw działań wymagających sprawdzenia, w tym odpowiedniej informacji i dalszego kontaktu. Nie jest to lista upoważniająca kursanta do samodzielnego wypisu ani do zapisywania leczenia. [AHRQ: Use the Teach-Back Method, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) [7] opisuje sprawdzanie zrozumiałości informacji przez prośbę o własne objaśnienie. W naszym warsztacie metoda służy wyłącznie ocenie fikcyjnego komunikatu organizacyjnego, nie rzeczywistej zdolności pacjenta do samoopieki. Nie wykonujemy pokazów użycia urządzeń, inhalacji albo tlenoterapii. Przy ciężkiej duszności lub innym zagrożeniu zdrowia i życia nie wykonujemy ćwiczenia, lecz zapewniamy właściwą natychmiastową pomoc.
+
+### Stacja E1. Różne wersje planu nie są wymienne
+
+Modelowy plan wypisowy ma wersję A oznaczoną jako robocza, wersję B z informacją o ustaleniu dalszej rozmowy i osobny dokument C opisujący późniejszą zmianę organizacyjną. Żaden dokument nie zawiera leków, dawek ani rzeczywistych danych medycznych. Wersja A została wydrukowana, a wersja B jest dostępna w formie elektronicznej. Dokument C ma datę późniejszą od A i B, lecz brak informacji o zakresie jego obowiązywania. Uczestnik ma wskazać, czego nie można ustalić na podstawie samych nazw plików, oraz sformułować pytanie do odpowiedzialnego zespołu.
+
+| Materiał | Potwierdzona informacja | Wymagana weryfikacja |
+|---|---|---|
+| A, roboczy | Istnieje wcześniejszy wydruk | Czy nie jest już nieaktualny? |
+| B, nowszy | Zapisano dalszą rozmowę | Czy jest zatwierdzonym aktualnym planem? |
+| C, uzupełnienie | Wskazano zmianę organizacyjną | Których elementów planu dotyczy? |
+| Potwierdzenie odbioru | Nie zostało odnotowane | Czy właściwa osoba otrzymała aktualną informację? |
+
+Przygotuj jednozdaniowy komunikat: „W modelowej dokumentacji istnieją różne wersje planu, nie ustalono zakresu późniejszej zmiany ani potwierdzenia aktualnej wersji; wymaga to wyjaśnienia przez odpowiedzialny zespół”. Nie dokonuj modyfikacji żadnego zalecenia. Nie uznawaj najnowszej daty za wystarczające potwierdzenie kompletności. Jeśli do starszego materiału prowadzi przekazany odsyłacz, zaproponuj właściwe oznaczenie wersji źródłowej i przygotuj pytanie o to, gdzie dostępna będzie zweryfikowana informacja. W prawdziwej pracy stosuje się właściwe procedury przekazywania dokumentacji i ochrony danych.
+
+### Stacja E2. Informacja przystępna w kilku formatach
+
+Fikcyjna instrukcja składa się z trzech elementów organizacyjnych: miejsca uzyskania dalszej informacji, rozróżnienia zaplanowanego kontaktu i potwierdzonego kontaktu oraz możliwości zgłoszenia problemu z dostępnością materiału. Przygotuj wariant krótkiego tekstu i jego równoważny opis dla osoby korzystającej z odczytu głosowego. Nie dodawaj porad farmakologicznych i nie ustalaj progów pomiaru ani czasu oczekiwania na pomoc. Prowadzący czyta wyłącznie teksty fikcyjne. Sprawdza, czy ich autorzy odróżniają własne objaśnienie od dokumentu właściwego zespołu.
+
+W ramach zadania jedna osoba wypisuje własnymi słowami informacje, które wynikają z karty. Druga porównuje je z kartą źródłową. Jeżeli w odtworzeniu pojawi się „wizyta się odbyła”, a w źródle jedynie „termin uzgodniony”, trzeba poprawić komunikat, nie oceniać inteligencji czy pamięci osoby. W [AHRQ: Teach-Back](https://www.ahrq.gov/patient-safety/reports/engage/teachback.html) [8] nacisk położono na jakość wyjaśnienia, nie sprawdzian wiedzy pacjenta. To ćwiczenie nie jest oceną zdolności decyzyjnej ani kompetencji opiekuna. Po poprawie materiału ponownie porównuje się objaśnienie z kartą; obecność odpowiedzi nie gwarantuje prawidłowości całego planu medycznego.
+
+### Stacja E3. Kontrola jakości komunikatu
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| PZ13 | Wydruk i plik elektroniczny przedstawiają różne wersje, lecz nie wskazano aktualnej. | Oznaczyć rozbieżność i poprosić odpowiedzialny zespół o potwierdzenie. |
+| PZ14 | W modelu termin konsultacji nazwano odbytą konsultacją. | Zachować odrębne statusy i daty. |
+| PZ15 | Jedno niejasne zdanie powtarzano bez zmiany formy. | Przeformułować wyjaśnienie i sprawdzić jego zrozumiałość. |
+| PZ16 | Osoba zgłasza, że nie może odczytać dokumentu, a brak odpowiedzi uznano za odmowę. | Zapewnić możliwość właściwego, dostępnego kontaktu bez oceny intencji. |
+| PZ17 | Zrozumienie informacji organizacyjnej uznano za potwierdzenie zdolności do samoopieki. | Odróżnić jakość komunikacji od oceny klinicznej. |
+| PZ18 | W obliczu nagłego ciężkiego pogorszenia zaproponowano dokończyć ćwiczenie. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc 112/999. |
+
+Na koniec przygotuj dwie karty różniące się formatem, ale zawierające ten sam zakres informacji organizacyjnej, oraz wskaż jedno pole, które musi uzupełnić właściwy zespół. Przyznaj po dwa punkty za zachowanie źródła, jasność komunikatu, dostępność, ochronę danych i granice kompetencji. Zaliczenie nie jest zezwoleniem na wypis, samodzielną ocenę stanu zdrowia lub zmianę terapii. Zachowany H5P utrwala wcześniejsze cztery pola opisu pogorszenia; nowe stacje uzupełniają go o praktykę komunikacji przy ciągłości opieki.
+
+W wariancie końcowym odczytaj obie karty jako osoba niewidząca grafiki: wszystkie istotne informacje muszą pozostać dostępne w tekście. Jeżeli w jednej wersji brakuje informacji o tym, gdzie zwrócić się z pytaniem, zaznacz brak do uzupełnienia, nie wymyślaj numeru telefonu ani adresu.
+
 ## Bibliografia
 
 1. Global Initiative for Chronic Obstructive Lung Disease. Global Strategy for Prevention, Diagnosis and Management of COPD. 2027 Report, version 1.1, 20.11.2026, chapter 4 [Internet]. https://goldcopd.org/wp-content/uploads/2026/11/GOLD-Report-2027-FINAL-v1.1-20Nov2026_WMV.pdf
@@ -156,4 +194,8 @@ Przygotuj krótki neutralny komunikat o faktycznie zapisanych działaniach, brak
 
 5. NICE. [Emergency and acute medical care in over 16s, QS174, Quality statement 4: Structured patient handovers](https://www.nice.org.uk/guidance/qs174/chapter/Quality-statement-4-Structured-patient-handovers), EN, dostęp 27.12.2026; ponownie sprawdzono NG115 [2]. Odsyłacze bez reprodukcji.
 
-Źródła sprawdzono 24.12.2026. **Status:** wymagana niezależna recenzja kliniczna, sprawdzenie lokalnych ścieżek ratunkowych oraz próbny import Moodle.
+6. NICE. [Chronic obstructive pulmonary disease in adults, QS10, hospital discharge care bundle](https://www.nice.org.uk/guidance/qs10/resources/chronic-obstructive-pulmonary-disease-in-adults-pdf-2098478592709#page=35), EN.
+7. AHRQ. [Health Literacy Universal Precautions Toolkit, 3rd Edition, Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN.
+8. AHRQ. [Teach-Back: Guide to Improving Patient Safety](https://www.ahrq.gov/patient-safety/reports/engage/teachback.html), EN. Nowe odsyłacze odczytano 27.12.2026, bez reprodukcji.
+
+Źródła wcześniejsze sprawdzono 24.12.2026. **Status:** wymagana niezależna recenzja kliniczna, sprawdzenie lokalnych ścieżek ratunkowych oraz próbny import Moodle.
