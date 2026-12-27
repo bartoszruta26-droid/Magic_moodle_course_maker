@@ -5018,7 +5018,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 84.9. Wzajemne obowiązki
 - Plik: [84_09_wzajemne_obowiazki.md](84_09_wzajemne_obowiazki.md)
-- Status: materiał praktyczny w rozbudowie (1504 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- Status: materiał praktyczny w rozbudowie (1901 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
 - [H5P do pilotażu](h5p/84_09_mapa_wzajemnych_obowiazkow.h5p)
 
 #### 84.10. Granice posłuszeństwa

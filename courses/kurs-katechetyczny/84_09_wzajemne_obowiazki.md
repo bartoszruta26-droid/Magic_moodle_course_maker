@@ -94,6 +94,30 @@ W [Gaudium et spes 52](https://www.vatican.va/content/dam/wss/archive/hist_counc
 
 Przygotuj trzy propozycje organizacyjne (np. dostępność materiału, elastyczny termin, możliwość uzyskania informacji o profesjonalnym wsparciu). Przy każdej zapisz cel, odpowiedzialność organizatora i możliwe ograniczenie. Uzasadnienie odnieś do obu źródeł; nie przypisuj konkretnej osobie obowiązku na podstawie samego modelu. Pięć kryteriów po dwa punkty: poprawność źródłowa, poszanowanie godności, rozróżnienie ról, dostępność, prawdziwy opis zakresu pomocy. Przykład 2+2+1+2+1 = 8/10 (80%); informacja zwrotna dotyczy projektu, nie moralności uczestników. Nie zmieniono ocen Moodle. 
 
+## 11. Pracownia G — głos dziecka i odpowiedzialność dorosłych
+
+[KKK 2221–2228](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html) [4] przedstawia odpowiedzialność rodziców za wychowanie, z uwzględnieniem godności dzieci. W [KKK 2232–2233](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iv_the_family_and_the_kingdom.index.html) [10] zwrócono uwagę na dojrzewanie człowieka i odrębność jego powołania. Nie wynika z tego, że dziecko ma odpowiadać za rozwiązanie problemów dorosłych ani że katecheta może przypisać mu określone powołanie. W [Konwencji o prawach dziecka, art. 5, 12 i 18](https://www.ohchr.org/sites/default/files/crc.pdf) [11] ujęto rolę rodziców, rozwijające się możliwości dziecka, jego prawo do wyrażania poglądów w dotyczących go sprawach i wspólną odpowiedzialność rodziców za wychowanie. To odrębny rodzaj dokumentu niż KKK. Nie rozstrzygamy indywidualnych spraw prawnych; do ich oceny potrzebne są właściwe osoby i aktualne przepisy.
+
+### Arkusz trzech zakresów
+
+Wymyślona rodzina planuje udział dzieci w zajęciach dodatkowych. Na karcie występują trzy różne informacje: dziecko mówi, którą formę zajęć uważa za dostępną, rodzice zgłaszają trudność organizacyjną, a placówka ma określone obowiązki w zakresie ochrony. Uczestnik odróżnia wypowiedź dziecka, odpowiedzialność rodziców i rolę instytucji. Współudział dziecka w rozmowie nie zastępuje odpowiedzialności dorosłych za bezpieczeństwo; odpowiedzialność dorosłych nie oznacza z kolei, że pogląd dziecka jest nieistotny. Nie prosimy uczestników o rozmowy z rzeczywistymi dziećmi.
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| WO19 | Nie zapytano dziecka o dogodny format informacji. | Zapewnić możliwość wypowiedzi odpowiednią do wieku i potrzeb. |
+| WO20 | Dziecko ma przejąć odpowiedzialność za bezpieczeństwo dorosłych. | Odróżnić udział dziecka od obowiązków właściwych dorosłym. |
+| WO21 | Własną opinię o powołaniu dziecka przedstawiono jako nieomylną wiedzę. | Nie przypisywać osobistego powołania; odczytać zakres źródła. |
+
+## 12. Pracownia H — porównanie zasady i działania organizacyjnego
+
+| Karta | Modelowy problem | Rozwiązanie |
+|---|---|---|
+| WO22 | Równe prawo dzieci do godności zinterpretowano jako konieczność identycznego zadania niezależnie od potrzeb i wieku. | Rozróżnić godność i odpowiednie do sytuacji formy udziału. |
+| WO23 | Wspólnota chce decydować o sprawach rodzinnych bez ustalenia własnej kompetencji. | Wskazać odpowiedzialność właściwych osób; nie rozstrzygać sporu. |
+| WO24 | Fikcyjna karta opisuje zagrożenie dziecka, lecz organizator proponuje tylko rozmowę rodzinną. | W sytuacji faktycznej zapewnić właściwą ochronę i pomoc; nie wymuszać konfrontacji. |
+
+Na arkuszu zapisz propozycję dwóch równoważnych form uczestnictwa: np. pracę ustną i pisaną, z dostępem do objaśnień. W modelu sześciu propozycji organizacyjnych cztery mają określoną odpowiedzialną rolę, a trzy z nich mają również wskazany sposób sprawdzenia dostępności. To 4/6 ≈ 66,7%, 3/6 = 50% i 3/4 = 75%. Nie są to dane rzeczywistych rodzin ani ocena troski rodziców. Uczestnik wskazuje, które informacje pozostają niepotwierdzone. Nie żądamy osobistych deklaracji dziecka lub dorosłego, nie przeprowadzamy interwencji. Oceniamy jasność rozróżnienia, kompetencje, rachunki i ochronę dziecka. Zachowany H5P służy powtórzeniu mapy odpowiedzialności.
+
 ## Źródła
 
 1. KKK. [The Family in God's Plan](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/i_the_family_in_gods_plan.index.html), 2201–2206, EN.
@@ -107,5 +131,8 @@ Przygotuj trzy propozycje organizacyjne (np. dostępność materiału, elastyczn
 
 8. Franciszek. [Amoris laetitia](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), nr 154–157, PL.
 9. Sobór Watykański II. [Gaudium et spes](https://www.vatican.va/content/dam/wss/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19651207_gaudium-et-spes_en.html), nr 52, EN.
+
+10. KKK. [The Family and the Kingdom](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iv_the_family_and_the_kingdom.index.html), 2232–2233, EN.
+11. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/sites/default/files/crc.pdf), art. 5, 12, 18, EN. Odsyłacze odczytano 27.12.2026.
 
 Dostęp 26.12.2026; nowe odsyłacze oraz KKK 2218 sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Autorskie ćwiczenia i grafika. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
