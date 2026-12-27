@@ -76,6 +76,44 @@ flowchart TD
 
 Zaliczenie: po 0–4 punkty za identyfikowalność, rozpoznanie ryzyka jakościowego, dokładność obliczeń, krytyczną ocenę twierdzeń i komunikację w granicach roli. Próg 16/20, po korekcie błędów zagrażających bezpieczeństwu.
 
+## 7. Pracownia D — specyfikacja, raport i zakres oceny jakości
+
+W [wytycznej EMA, rewizja 3](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-specifications-test-procedures-and-acceptance-criteria-herbal-substances-herbal-preparations-and-herbal-medicinal-productstraditional-herbal-medicinal-products-revision-3_en.pdf) [5] rozróżnia się specyfikacje odnoszące się do jakości surowca, preparatu oraz produktu leczniczego, a także odrębne zadania kontroli w procesie i kontroli trwałości. Zatwierdzona specyfikacja produktu jest elementem szerszego systemu zapewnienia jakości, nie samodzielnym dowodem klinicznego działania. W analizie dokumentu zawsze trzeba ustalić, do czego odnoszą się dane, jakiej partii dotyczą, jaki cel ma dokument i kto odpowiada za jego ocenę. Nie przenosimy konkretnych kryteriów między różnymi produktami. Wytyczna odnosi się do określonej kategorii produktów; nie dowodzi, że dowolny preparat roślinny posiada status produktu leczniczego.
+
+### Stanowisko D1. Trzy dokumenty, trzy różne funkcje
+
+Fikcyjna karta S zawiera wyłącznie opis zakresu cech i kryteriów, karta R stanowi rejestr wyników partii z identyfikatorem, a karta W jest informacją o planowanym przeglądzie trwałości. Kursanci wskazują, co można odczytać z każdej karty i czego brak. Specyfikacja nie jest automatycznie świadectwem wykonania wymienionych analiz. Raport wyników nie potwierdza sam przez się, że uprawniona osoba podjęła formalną decyzję. Plan przeglądu nie jest wynikiem z przyszłości. Dobre rozwiązanie zawiera te trzy zdania oraz wyjaśnia, ile informacji jest rzeczywiście dostępnych. Nie wolno sporządzać prawdziwego certyfikatu lub dopuszczać do używania produktu.
+
+| Pole | Specyfikacja | Raport | Rejestr trwałości |
+|---|---|---|---|
+| Przedmiot | Wymagania w danym zakresie | Wynik odnoszący się do właściwej partii | Informacja o zmianie jakości w czasie |
+| Identyfikator | Wersja dokumentu | Numer partii, źródło zapisu | Określony produkt i warunki odniesienia |
+| Czego nie dowodzi sama obecność | Wykonania badań | Formalnego dopuszczenia, działania klinicznego | Aktualnej zgodności przyszłego produktu |
+
+Prowadzący przekazuje dwie niekompletne wersje karty S. W jednej brakuje daty obowiązywania, w drugiej nie wiadomo, którego produktu dotyczy. Obie oznaczają luki różnego typu. Nie wolno scalić ich treści jako autorytatywnej wersji na podstawie domysłu. Wzorcowy zapis: „Dostarczono dwa dokumenty; właściwość oraz wersja obowiązująca wymagają potwierdzenia przez odpowiedzialną osobę”. Uczestnik nie projektuje metod laboratoryjnych ani parametrów procesu.
+
+### Stanowisko D2. Sześć przypadków audytu ograniczonego do informacji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZT1 | Specyfikacja wymienia cechę, jednak w raporcie nie ma jej wyniku. | Oznaczyć brak; lista cech nie dowodzi ich sprawdzenia. |
+| ZT2 | Datę planowanego przeglądu przedstawiono jako datę ukończenia. | Oddzielić plan od potwierdzonego zdarzenia. |
+| ZT3 | Raport nie określa, czy dotyczy surowca, preparatu czy końcowego produktu. | Wstrzymać interpretację zakresu; nie przenosić wyniku. |
+| ZT4 | Materiał promocyjny powołuje się na wytyczną EMA ogólnie, bez danych produktu. | Odwołanie do wytycznej nie dowodzi autoryzacji lub określonego działania. |
+| ZT5 | Dwie wersje dokumentu mają ten sam tytuł i różne pola. | Zachować obie oraz sprawdzić właściwość i datę; nie poprawiać liczb bez dowodu. |
+| ZT6 | Po zgłoszeniu niejasnej dokumentacji ktoś postuluje użycie preparatu na próbę. | Nie używać próbki w ramach ćwiczenia; skierować sprawę do właściwego specjalisty. |
+
+### Stanowisko D3. Licznik kompletności dokumentacji
+
+W modelowym rejestrze 18 dokumentów 14 zawiera identyfikator partii, 12 datę wersji, a 10 obydwa pola. Udziały wynoszą 77,78%, 66,67% oraz 55,56%. Co najmniej jedno pole: 14 + 12 − 10 = 16/18 (88,89%); dwa nie zawierają żadnego. Dane dotyczą dokumentów, nie bezpieczeństwa produktów lub liczby wyników zgodnych. Nie obliczaj z nich dawki ani skuteczności.
+
+### Stanowisko D4. Odpowiedzialność i komunikat
+
+W kartach kursowych wpisujemy identyfikator źródła, status informacji i pytanie do właściwej osoby. Przygotuj krótką odpowiedź, która nie udaje zwolnienia partii: „Przekazane materiały nie pozwalają potwierdzić właściwego zakresu i wersji specyfikacji. Wymaga to profesjonalnej weryfikacji”. Po dwa punkty za sześć kart oraz cztery za rachunki i dwa za ograniczenie wniosku. Przy błędach dotyczących samodzielnego używania próbek poprawiamy odpowiedź niezależnie od punktacji.
+
+[H5P — cztery pola specyfikacji](h5p/62_01_cztery_pola_specyfikacji.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela ZT1–6. Pakiet wymaga bibliotek z manifestu, import i renderowanie Moodle nieprzetestowane. Nie służy dopuszczaniu produktów do użycia.
+
+
 ## Bibliografia
 
 1. EMA HMPC. *Good agricultural and collection practice for starting materials of herbal origin*, revision 1. 2025. [Wytyczna](https://www.ema.europa.eu/en/scientific-guidelines/good-agricultural-collection-practice-starting-materials-herbal-origin).
@@ -83,4 +121,6 @@ Zaliczenie: po 0–4 punkty za identyfikowalność, rozpoznanie ryzyka jakościo
 3. EMA. *Guideline on specifications: test procedures and acceptance criteria for herbal substances, preparations and medicinal products*. [Dokument](https://www.ema.europa.eu/system/files/documents/scientific-guideline/guideline_on_specifications_of_herbal_mp_en.pdf).
 4. EMA. *Herbal medicinal products*. [Informacje regulacyjne](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products).
 
-Źródła sprawdzono 24.12.2026. Recenzja farmaceutyczna i kliniczna oraz import Moodle pozostają otwarte.
+5. EMA. [Guideline on specifications, revision 3](https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-specifications-test-procedures-and-acceptance-criteria-herbal-substances-herbal-preparations-and-herbal-medicinal-productstraditional-herbal-medicinal-products-revision-3_en.pdf), sekcje 3.3–3.5, EN; odsyłacz sprawdzono 27.12.2026.
+
+Źródła 1–4 sprawdzono 24.12.2026. Recenzja farmaceutyczna i kliniczna oraz import Moodle pozostają otwarte.

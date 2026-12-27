@@ -164,7 +164,7 @@
 - **Moduł 61:** Botanika medyczna i farmakognozja
   - [61.1. Botanika medyczna i farmakognozja – tożsamość surowca, jakość i ocena dowodów](61_1_botanika_medyczna_i_farmakognozja.md) – opracowanie praktyczne do recenzji; [H5P: cztery warstwy dokumentacji](h5p/61_01_cztery_warstwy_dokumentacji_roslinnej.h5p).
 - **Moduł 62:** Zielarstwo praktyczne i technologia preparatów roślinnych
-  - [62.1. Zielarstwo praktyczne i technologia preparatów roślinnych – od surowca do dokumentacji jakości](62_1_zielarstwo_praktyczne_i_technologia_preparatow_roslinnych.md) – opracowanie praktyczne do recenzji.
+  - [62.1. Zielarstwo praktyczne i technologia preparatów roślinnych – od surowca do dokumentacji jakości](62_1_zielarstwo_praktyczne_i_technologia_preparatow_roslinnych.md) – opracowanie praktyczne do recenzji; [H5P: cztery pola specyfikacji](h5p/62_01_cztery_pola_specyfikacji.h5p).
 - **Moduł 63:** Fitoterapia kliniczna i zielarstwo medyczne
   - [63.1. Fitoterapia kliniczna i zielarstwo medyczne – krytyczna ocena preparatów](63_1_fitoterapia_kliniczna_i_zielarstwo_medyczne.md) – opracowanie praktyczne do recenzji.
 - **Moduł 64:** Aromaterapia medyczna, apiterapia i mykoterapia
