@@ -96,6 +96,34 @@ W osobnej, autoryzowanej kopii kursu należy wykonać próbę z fikcyjną pracą
 
 H5P ze stacji orientacyjnej nadal służy ćwiczeniu wyboru kanału informacji. Tabela powyżej rozszerza je o stan wykonania i oceny. Żadne z tych zadań nie stanowi dodatkowego komponentu oceny.
 
+## 8. Warsztat: informacja dostępna, dostarczona i zrozumiana
+
+Powiadomienie o wpisie, subskrypcja forum, status odczytu i faktyczne zapoznanie się z treścią są odrębnymi informacjami. [MoodleDocs 5.3: Forum settings](https://docs.moodle.org/503/en/Forum_settings) [8] opisuje tryby subskrypcji oraz śledzenie przeczytanych wpisów; powiadomienia zależą także od preferencji i konfiguracji witryny. [MoodleDocs: Notifications](https://docs.moodle.org/503/en/Notifications) [9] rozróżnia powiadomienia wyświetlane w serwisie i ustawienia ich dostarczania. Nie przyjmuj, że każdy uczestnik otrzymuje pocztę elektroniczną lub komunikat na telefon. W szczególności nie traktuj oznaczenia „przeczytany” jako dowodu akceptacji tekstu ani zaliczenia ćwiczenia.
+
+### Stacja A. Czy informacja rzeczywiście dotarła?
+
+Na fikcyjnych kartach rozdziel dane o opublikowaniu wpisu, dostarczeniu alertu i rozumieniu komunikatu. Nie wykonuj zmian ustawień realnego serwisu.
+
+| Karta | Problem | Rozwiązanie |
+|---|---|---|
+| OR13 | Nie przyszedł e-mail, lecz ogłoszenie jest widoczne na platformie. | Sprawdź treść i zgłoś problem z kanałem informacji; nie przyjmuj, że wpis nie istnieje. |
+| OR14 | Powiadomienie zawiera tylko temat zadania. | Otwórz aktualny komunikat, zanim przyjmiesz, że znasz termin lub warunki. |
+| OR15 | Wpis oznaczony jako przeczytany automatycznie. | Nie utożsamiaj wskaźnika z faktycznym przeczytaniem. |
+
+### Stacja B. Równoważny dostęp do argumentu
+
+Zasada dostępności nie wymaga od wszystkich identycznego sposobu pracy. Jeśli nagranie przytacza fragment dzieła, napisy powinny zawierać przekazywaną treść dźwiękową, a nie skrót zmieniający argumentację. [W3C WCAG 2.2, 1.2.2](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded) [10] objaśnia wymagania napisów do nagranego dźwięku w mediach synchronizowanych. W projekcie kursu traktujemy dostępność jako cel do weryfikacji, nie deklarację certyfikowanej zgodności.
+
+- OR16: Film wyjaśnia dystynkcję, lecz napisy gubią słowo „nie”. Rozwiązanie: odnotuj rozbieżność i porównaj z zapisanym argumentem; nie opieraj oceny na błędnym napisie.
+- OR17: Diagram zawiera odmienną rolę przesłanki i wniosku oznaczoną jedynie kolorem. Rozwiązanie: dodaj tekstowe etykiety, aby zadanie można było rozwiązać niezależnie od percepcji barw.
+- OR18: Ćwiczenie wymaga odsłuchania nagrania, uczestnik nie może skorzystać z dźwięku. Rozwiązanie: zapewnij równoważny tekst z tym samym celem poznawczym i wymaganiami oceny; nie wymagaj ujawniania przyczyny.
+
+### Stacja C. Krótka kontrola zrozumienia
+
+Napisz własnymi słowami, co należy wykonać, gdzie znaleźć źródło oraz gdzie zadać pytanie w przypadku braku dostępu. Porównaj odpowiedź z aktualnym komunikatem. W modelowej recenzji prowadzący ocenia kompletność i zgodność z komunikatem, nie deklarowane poglądy religijne. Zapisz ewentualne rozbieżności jako pytania wymagające uzgodnienia, a nie winę uczestnika.
+
+Prowadzący w autoryzowanym pilotażu weryfikuje linki, widok użytkownika, dostępność tekstową, powiadomienia oraz sposób zgłoszenia błędu. Materiał nie potwierdza przeprowadzenia takiego pilotażu ani zmiany ustawień Moodle.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio. 1998. [Tekst polski](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html).
@@ -107,5 +135,9 @@ H5P ze stacji orientacyjnej nadal służy ćwiczeniu wyboru kanału informacji. 
 
 6. MoodleDocs 5.3. [Using Assignment](https://docs.moodle.org/503/en/Using_Assignment), EN.
 7. MoodleDocs 5.3. [Activity completion settings](https://docs.moodle.org/503/en/Activity_completion_settings), EN. Odczyt 27.12.2026.
+
+8. MoodleDocs 5.3. [Forum settings](https://docs.moodle.org/503/en/Forum_settings), EN.
+9. MoodleDocs 5.3. [Notifications](https://docs.moodle.org/503/en/Notifications), EN.
+10. W3C WAI. [Understanding SC 1.2.2: Captions (Prerecorded)](https://www.w3.org/WAI/WCAG22/Understanding/captions-prerecorded), EN. Odczyt 27.12.2026.
 
 Źródła wcześniejsze sprawdzono 24.12.2026, nowe 27.12.2026. Odsyłacze bez powielania grafiki. Projekt ogłoszenia do przeglądu i konfiguracji, nie został opublikowany w Moodle.
