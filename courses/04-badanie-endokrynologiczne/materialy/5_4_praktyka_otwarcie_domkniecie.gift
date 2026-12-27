@@ -1,0 +1,71 @@
+::ENDO_FORM_5_04_MORFO_01::Co oznacza E w umowie papierowej? {
+~Co najmniej jedna pozycja należy do zbioru#To definicja D.
+=Wszystkie trzy pozycje należą do zbioru#E wymaga pełnej trójki.
+~Dowolna pozycja wydruku#Wydruk nie rozstrzyga członkostwa.
+}
+
+::ENDO_FORM_5_04_MORFO_02::Które działanie jest otwarciem O? {
+~Najpierw D, potem E#To domknięcie C.
+~D wykonane dwa razy#To nie definicja O.
+=Najpierw E, potem D#O ma złożenie D po E.
+}
+
+::ENDO_FORM_5_04_MORFO_03::Dla zbioru z pozycjami 0,1,2 jaki jest E? {
+=Tylko pozycja 1#Tylko 1 ma pełne sąsiedztwo.
+~0,1,2#Krańce nie spełniają warunku.
+~0,2#To właśnie krańce.
+}
+
+::ENDO_FORM_5_04_MORFO_04::Dla zbioru z pozycjami 0,2,4 jaki jest O? {
+=Zbiór pusty#Brak pełnej trójki daje pusty E i D.
+~Pozycje od 0 do 4#To C tego wejścia.
+~A bez zmiany#Nie zachowuje żadnej trójki.
+}
+
+::ENDO_FORM_5_04_MORFO_05::Co oznacza idempotencja C? {
+~D zawsze zachowuje swój wynik po powtórzeniu#D nie jest ogólnie idempotentne.
+~C i O są zawsze przemienne#Idempotencja nie dowodzi przemienności.
+=C zastosowane ponownie do C(A) zachowuje wynik#Własność dotyczy powtórzenia tego samego złożenia.
+}
+
+::ENDO_FORM_5_04_MORFO_06::A1 i A2 są różne, lecz O daje równe listy. Co wynika? {
+~A1 i A2 muszą być identyczne#Równość wyjść nie dowodzi równości wejść.
+=O nie jest ogólnie jednoznacznie odwracalne#Dwa wejścia dały jeden wynik.
+~C obu list też musi być identyczne#C to oddzielne złożenie.
+}
+
+::ENDO_FORM_5_04_MORFO_07::Dla pozycji 0,2,4 porównaj O(C(A)) i C(O(A)). {
+~Oba są puste#Pierwsze zachowuje domknięty przedział.
+~Oba są 0 do 4#Drugie zaczyna od pustego O.
+=Pierwsze to 0 do 4, drugie jest puste#Kolejność złożeń daje różne wyniki.
+}
+
+::ENDO_FORM_5_04_MORFO_08::A zawiera się w B0. Co wynika dla O w tej umowie? {
+=O(A) zawiera się w O(B0)#Monotoniczność E i D zachowuje zawieranie.
+~O(B0) zawsze jest puste#Nie wynika pustość.
+~A i B0 muszą być równe#Zawieranie nie musi być równością.
+}
+
+::ENDO_FORM_5_04_MORFO_09::D(A) przy wejściu 0,1,2 zawiera pozycję minus jeden. Nie ma jej na widocznym pasku. Co zapisać? {
+~Usunąć ją jako nieistniejącą#Brak widoczności nie jest brakiem członkostwa.
+=Zachować ją w pełnej liście matematycznej#Granica wydruku nie zmienia definicji.
+~Zamienić ją na zero#To odmienna pozycja.
+}
+
+::ENDO_FORM_5_04_MORFO_10::Dla pozycji 0,1,2,6,7,8 czy O i C zachowują wejście? {
+~Tylko C#O też zachowuje trójki.
+=Tak, oba#Dwie pełne trójki i przerwa pozostają.
+~Żadne#Oba złożenia są tu niezmienne.
+}
+
+::ENDO_FORM_5_04_MORFO_11::Czy równa liczba zaznaczonych pozycji gwarantuje równe O? {
+=Nie, rozmieszczenie ma znaczenie#Przykłady 0 1 2 oraz 0 2 4 różnią się.
+~Tak, zawsze#Liczność nie określa sąsiedztwa.
+~Tak, przy dowolnym wierszu#Jawne pozycje rozstrzygają.
+}
+
+::ENDO_FORM_5_04_MORFO_12::Co uzasadnia O(O(A)) zawierające O(A)? {
+~Wszystkie pojedyncze E są idempotentne#E nie ma tej własności ogólnie.
+~Każde D zmniejsza wejście#D rozszerza lub zachowuje zbiór.
+=Każda pełna trójka tworząca O(A) pozostaje w O(A)#Ponowne O zachowuje każdą taką trójkę.
+}
