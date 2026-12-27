@@ -78,6 +78,40 @@ Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie właściwej kor
 
 **[H5P — cztery pola pracy ze źródłem kanonicznym](h5p/101_07_cztery_pola_zrodla_kanonicznego.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, krótki GIF 4 klatki/3,2 s bez zapętlenia, trzy zadania z decyzją i objaśnieniem. Tekstowym odpowiednikiem jest stacja A1 i karty PK1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, obsługi klawiaturą i odtwarzania animacji pozostaje otwarta. Zadanie nie wydaje orzeczeń kanonicznych.
 
+## 6.1. Pracownia C — zwyczaj, ustawa i instrukcja
+
+W księdze pierwszej KPK w tytule dotyczącym [zwyczaju, kan. 23–28](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann23-28_en.html) [6] występuje techniczny termin *consuetudo*. Nie oznacza on, że każda często powtarzana praktyka wspólnoty automatycznie jest prawem. Weryfikacji wymagają okoliczności wskazane w kodeksie, w tym właściwość wspólnoty, zatwierdzenie przez ustawodawcę, zgodność z prawem Bożym i warunki przewidziane dla konkretnego rodzaju zwyczaju. Reguła z kan. 26 dotycząca trzydziestu lat nie jest samodzielnym kryterium ani uniwersalną definicją zwyczaju. Przykład nie służy do ustalania, która rzeczywista praktyka posiada moc prawa.
+
+Z kolei [kan. 29–34 KPK](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann29-34_en.html) [7] pozwalają odróżniać normy ustanawiane przez kompetentnego ustawodawcę od aktów wykonawczych oraz instrukcji. Sam tytuł dokumentu nie przesądza o jego charakterze. Instrukcja wyjaśniająca wykonanie norm nie uzyskuje automatycznie mocy zmiany normy ustawowej. Przed rozstrzyganiem ewentualnej kolizji trzeba znać właściwy zakres regulacji i kompetencję autora. Zasada ta nie daje uczestnikom kursu prawa wydawania orzeczeń.
+
+### Stacja C1. Katalogowanie fikcyjnego zbioru dokumentów
+
+Fikcyjna biblioteka kursowa otrzymała cztery materiały: kopię kanonu kodeksu, projekt organizacji zajęć, podręcznik formacyjny i opis zwyczaju spotykania się w określonym dniu tygodnia. Zadanie nie polega na określaniu statusu konkretnej wspólnoty. Uporządkuj pliki według tego, co wiadomo o ich pochodzeniu. Jeśli nie znasz autora lub daty, zapisz brak. Nie przypisuj wszystkim dokumentom tej samej rangi, nawet jeżeli mają identyczne formatowanie.
+
+| Dokument modelowy | Informacja niezbędna do katalogu | Granica wniosku |
+|---|---|---|
+| Wyciąg z KPK | Księga, kanon, wersja, zakres | Nie ustala automatycznie normy dla innego kodeksu. |
+| Projekt organizacji zajęć | Autor i data projektu, etap opracowania | Projekt nie jest urzędowo promulgowaną ustawą. |
+| Prywatny podręcznik | Wydawca, źródła, wydanie | Objaśnienie nie jest samodzielną normą. |
+| Opis praktyki | Źródło relacji, czas i charakter zwyczaju | Powtarzalność nie dowodzi mocy prawnej. |
+
+Następnie przygotuj trzy zdania nadające się do podręcznika: jedno o treści źródła, jedno o ograniczeniu jego zakresu i jedno o tym, czego jeszcze nie zweryfikowano. Odpowiedź nie powinna wykorzystywać nazw realnych osób. W razie wątpliwości o charakterze aktu należy zasięgnąć kompetentnej porady zamiast samodzielnie ogłaszać jego ważność lub nieważność.
+
+### Stacja C2. Porównanie wersji językowych i kontekstu
+
+Otwórz [łacińską księgę pierwszą KPK](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html) [8]. Odszukaj kan. 17 oraz 23–28, a następnie porównaj z odpowiednimi wersjami angielskimi. Zadanie polega na identyfikacji tych samych numerów i terminów, nie na tworzeniu wiążących tłumaczeń. Sprawdź, czy objaśnienie odróżnia tekst normy od komentarza. Jeżeli polskie streszczenie pomija istotne zastrzeżenie, przywróć je i oznacz dalszą potrzebę konsultacji. Analogiczne numeracje w różnych kodeksach porównuj wyłącznie po sprawdzeniu treści oraz zakresu.
+
+| Karta | Modelowy błąd | Wzorcowy kierunek korekty |
+|---|---|---|
+| PC1 | Długoletnie spotkania grupy nazwano ustawą bez dalszych danych. | Rozróżnić praktykę od zwyczaju kanonicznego; nie rozstrzygać jego mocy. |
+| PC2 | Wyciąg z kan. 26 ograniczono do liczby lat. | Przeczytać również warunki i wyjątki oraz kan. 23–25. |
+| PC3 | Polecenie w podręczniku nazwano zmianą kodeksu. | Sprawdzić podstawę prawną i charakter aktu. |
+| PC4 | Kan. 27 z dwóch kodeksów potraktowano jako to samo. | Ustalić nazwę i treść właściwego kodeksu. |
+| PC5 | Własne tłumaczenie oznaczono jako oficjalne. | Oznaczyć je jako dydaktyczne, wskazać tekst źródłowy. |
+| PC6 | Uczestnik chce na podstawie katalogu rozstrzygnąć rzeczywistą sprawę urzędową. | Zatrzymać się na analizie źródeł i skierować do kompetentnego kanonisty. |
+
+Przyznaj po jednym punkcie za rozpoznanie natury błędu i za uzasadnienie granicy wniosku. Zapis „nie ustalono” może być pełnowartościową odpowiedzią, jeśli wyjaśnia brakujące informacje. W pracy katechetycznej nie żądamy ujawnienia prywatnej sprawy ani deklaracji posłuszeństwa jako warunku zaliczenia. Zachowany H5P utrwala ogólne cztery pola źródła, a powyższe zadania rozszerzają ćwiczenie o rodzaj dokumentu i kontekst.
+
 ## 7. Bibliografia
 
 1. Leon XIV. [Przemówienie do uczestników Kongresu Międzynarodowego, Papieski Uniwersytet Gregoriański, 23.10.2026](https://www.vatican.va/content/leo-xiv/pl/speeches/2026/october/documents/20261023-congresso-pug.html), PL.
@@ -85,5 +119,9 @@ Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie właściwej kor
 3. Jan Paweł II. [Codex Canonum Ecclesiarum Orientalium](https://www.vatican.va/content/john-paul-ii/la/apost_constitutions/documents/hf_jp-ii_apc_19901018_codex-can-eccl-orient-1.html), LA, kan. 1, 27–28.
 4. Franciszek. [Ab initio, 21.11.2020](https://www.vatican.va/content/francesco/en/motu_proprio/documents/papa-francesco-motu-proprio-20201121_ab-initio.html), EN.
 5. Stolica Apostolska. [Code of Canon Law, can. 7–22](https://press.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann7-22_en.html), EN.
+
+6. Stolica Apostolska. [CIC, can. 23–28, Custom](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann23-28_en.html), EN.
+7. Stolica Apostolska. [CIC, can. 29–34, General Decrees and Instructions](https://www.vatican.va/archive/cod-iuris-canonici/eng/documents/cic_lib1-cann29-34_en.html), EN.
+8. Stolica Apostolska. [Codex Iuris Canonici, Liber I](https://www.vatican.va/archive/cod-iuris-canonici/latin/documents/cic_liberI_la.html), LA.
 
 Źródła odczytano 27.12.2026; linki publiczne bez kopiowania grafik i bez deklaracji licencji na redystrybucję. Materiał do recenzji i dalszej rozbudowy.
