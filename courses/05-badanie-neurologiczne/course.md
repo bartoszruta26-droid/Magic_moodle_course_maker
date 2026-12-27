@@ -356,6 +356,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Dyskinezy polekowe
 
 ### 4.9. Ocena ruchów w chorobach pozapiramidowych
+- [Warsztat zastygania chodu: relacja i obserwacja](4_9_ocena_ruchow_w_chorobach_pozapiramidowych.md#fog-relacja-i-obserwacja) · [H5P](h5p/04_09_cztery_pola_zastygania_chodu.h5p)
 - Bradykinezja i akinezja
 - Hipokinezja i zmniejszenie amplitudy ruchu
 - Sztywność i drżenie parkinsonowskie

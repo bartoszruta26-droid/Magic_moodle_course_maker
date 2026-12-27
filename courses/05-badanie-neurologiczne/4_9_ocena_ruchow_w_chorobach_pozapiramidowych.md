@@ -97,7 +97,7 @@ Automatyzmy ruchowe to czynności wykonywane bez konieczności stałego, świado
 
 ### 2.9. Freezing of gait
 
-Freezing of gait (FOG), czyli epizodyczne zastyganie chodu, jest krótkotrwałą, nagłą i przemijającą niemożnością rozpoczęcia lub skutecznego kontynuowania marszu pomimo zamiaru poruszania się. Pacjent może opisywać wrażenie „przyklejenia stóp do podłoża”. Zjawisko często występuje podczas rozpoczynania chodu, skręcania, przechodzenia przez wąskie przejście, zbliżania się do celu albo w sytuacji stresu i podwójnego zadania.
+Freezing of gait (FOG), czyli epizodyczne zastyganie chodu, według aktualizacji konsensusu ICFOG opracowanej w 2025 r. i ogłoszonej w 2026 r., dotyczy napadowych trudności w wykonaniu skutecznego kroku pomimo podejmowania próby. Nie ustalono sztywnego minimalnego ani maksymalnego czasu pojedynczego epizodu. Pojęcie obejmuje także inne kierunki kroków niż marsz do przodu ([Gilat i wsp., 2026](https://doi.org/10.1038/s41582-025-01179-3)). Pacjent może opisywać wrażenie „przyklejenia stóp do podłoża”. Zjawisko często występuje podczas rozpoczynania chodu, skręcania, przechodzenia przez wąskie przejście, zbliżania się do celu albo w sytuacji stresu i podwójnego zadania.
 
 ### 2.10. Festynacja
 
@@ -679,6 +679,23 @@ Jeśli pacjent zgłasza epizody zastygania, warto zapytać o typowe sytuacje i �
 - czy epizod pojawia się przy starcie, zwrocie lub przejściu;
 - czy towarzyszy mu lęk;
 - czy pacjent używa strategii omijających zastyganie.
+
+<a id="fog-relacja-i-obserwacja"></a>
+
+#### 13.5.1. Definicja kliniczna i techniczna — odrębne zadania
+
+[Stanowisko ICFOG, Gilat i wsp., 2026](https://pubmed.ncbi.nlm.nih.gov/41513745/) aktualizuje rozumienie zastygania chodu i rozróżnia definicję przydatną klinicznie oraz bardziej szczegółowy opis służący ocenie nagrań w badaniach. W definicji klinicznej istotna jest nieskuteczność podejmowanej próby kroku, nie samo przekonanie o zamiarze ani każda przerwa w marszu. Przy ocenie znaczenie ma typowy dla danej osoby sposób poruszania się w podobnych warunkach. Nie ustalamy rozpoznania z opisu pojedynczej przerwy. W [badaniu dotyczącym zgodności kwestionariuszy i obserwacji FOG](https://pubmed.ncbi.nlm.nih.gov/21872523/) wykazano ograniczenia utożsamiania samooceny z obserwowaną częstością i czasem epizodów. Wynik badania jednej wybranej grupy nie pozwala odrzucić indywidualnej relacji.
+
+| Karta | Modelowy zapis | Właściwy odczyt |
+|---|---|---|
+| ZC1 | Osoba zgłasza zastyganie, brak epizodu w dokumentacji kontaktu. | Rozdzielić relację i obserwację; nie wykluczać zjawiska. |
+| ZC2 | Dobrowolne zatrzymanie się, aby przeczytać informację. | Nie utożsamiać wszystkich przerw z FOG. |
+| ZC3 | Nieustalona przyczyna nieskutecznego ruchu i niejasny opis próby. | Zachować niepewność, nie nadawać etykiety klinicznej. |
+| ZC4 | Porównanie dwóch opisów sporządzonych w różnych warunkach. | Oznaczyć brak porównywalności; nie wnioskować o zmianie nasilenia. |
+| ZC5 | Potwierdzona relacja o upadku, brak informacji o jego okolicznościach. | Nie przypisywać upadku automatycznie zastygnieniu. |
+| ZC6 | Kursant chce wywołać epizod w celu weryfikacji. | Nie wykonywać prowokacji, prób chodu ani zmian leków; korzystać z fikcyjnych danych. |
+
+**Sprawdzenie:** uczestnik formułuje notatkę z trzema polami: zgłoszone, zaobserwowane, nieustalone. Dwa punkty za każdą kartę, cztery za uzasadnienie różnicy definicji klinicznej i technicznej, bez rzeczywistych badań lub oceny nagrań osób. W nagłym rzeczywistym zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo. [H5P — cztery pola zastygania chodu](h5p/04_09_cztery_pola_zastygania_chodu.h5p): cztery hotspoty, cztery slajdy, autorski GIF 3,2 s bez zapętlenia, trzy pytania wraz z odrębnymi objaśnieniami. Alternatywa tekstowa: tabela i opis. Import i renderowanie Moodle oraz niezależna recenzja neurologiczna otwarte.
 
 ### 13.6. Reakcje posturalne
 
@@ -1353,6 +1370,9 @@ Poniższe źródła stanowią podstawę definicji zespołu parkinsonowskiego, op
 21. University of Sydney, Physiotherapy eSkills. PD-assessment – demonstracja elementów oceny motorycznej w chorobie Parkinsona: [https://physio-eskills-medicine-and-health.sydney.edu.au/neurological-pd-assessment-d1/](https://physio-eskills-medicine-and-health.sydney.edu.au/neurological-pd-assessment-d1/).
 
 22. Morinan G, et al. Computer vision quantification of whole-body Parkinsonian bradykinesia using a large multi-site population. *npj Parkinson's Disease*. Materiał dotyczący ilościowej analizy ruchów seryjnych: [https://discovery.ucl.ac.uk/id/eprint/10164661/](https://discovery.ucl.ac.uk/id/eprint/10164661/).
+
+23. Gilat M, Nonnekes J, Factor SA i wsp.; International Consortium for Freezing of Gait. An updated definition of freezing of gait. *Nat Rev Neurol*. 2026;22:172–181. [DOI](https://doi.org/10.1038/s41582-025-01179-3), [PMID 41513745](https://pubmed.ncbi.nlm.nih.gov/41513745/).
+24. Assessing the utility of Freezing of Gait Questionnaires in Parkinson's Disease. [PMID 21872523](https://pubmed.ncbi.nlm.nih.gov/21872523/). Zweryfikowano 27.12.2026.
 
 ### Materiały edukacyjne do samodzielnego pogłębienia
 
