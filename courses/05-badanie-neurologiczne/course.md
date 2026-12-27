@@ -277,6 +277,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Objawy lokalizujące i alarmowe
 
 ### 3.12. Dokumentowanie i interpretacja badania
+- [H5P: stronność, wersja i korekta dokumentacji](h5p/03_12_stronnosc_wersja_korekta.h5p)
 - Opis prawidłowej funkcji każdego nerwu
 - Opis ubytków i asymetrii
 - Łączenie objawów w zespoły

@@ -1390,6 +1390,37 @@ Dokumentacja jest częścią opieki nad pacjentem, a nie wyłącznie obowiązkie
 
 ---
 
+
+## 29. Warsztat: ślad korekty i rozbieżność stronności
+
+W fikcyjnych dokumentach dotyczących nerwów czaszkowych szczególne znaczenie ma pozostawienie strony dokładnie tak, jak ją opisano w źródle. Strona zgłaszanej dolegliwości, strona odnotowanej obserwacji i strona hipotezy lokalizacyjnej nie są zamienne. Nie rozstrzygamy sprzecznych zapisów klinicznych na podstawie kolejności kart. W ćwiczeniu nie wykonuje się badania, nie wykorzystuje danych osób i nie ustala lokalizacji uszkodzenia. Przy rzeczywistym nagłym zagrożeniu zdrowia natychmiastowa pomoc ma pierwszeństwo przed korektą dokumentu.
+
+### 29.1. Stacja A — odróżnienie korekty od nowej obserwacji
+
+[Dz.U. 2026 poz. 1391, tekst jednolity rozporządzenia](https://eli.gov.pl/api/acts/DU/2026/1391/text/O/D20261391.pdf) [7] zawiera regułę zachowania śladu błędnego wpisu papierowego wraz z przyczyną, datą i oznaczeniem osoby korygującej. Zasady pracy w dokumentacji elektronicznej i konkretne uprawnienia należy stosować zgodnie z jej właściwym trybem, aktualnymi przepisami i lokalną procedurą. W ćwiczeniu studenci tworzą aneks do papierowej karty modelowej, nie edytują rzeczywistej dokumentacji.
+
+| Karta | Modelowy zapis | Kierunek rozwiązania |
+|---|---|---|
+| SD1 | Pierwsza karta podaje stronę prawą, druga lewą, brak wyjaśnienia. | Zachować źródła i rozbieżność; nie rozstrzygać strony samodzielnie. |
+| SD2 | O 14:00 autor doprecyzował obserwację z 9:00. | Odróżnić czas obserwacji od czasu sprostowania. |
+| SD3 | Kolejna karta opisuje nowy stan, a operator chce nadpisać poprzednią. | Nie zastępować historycznej obserwacji nową; chronologia jest odrębną informacją. |
+
+### 29.2. Stacja B — obieg korekty
+
+[GMC, Good medical practice 2024](https://www.gmc-uk.org/professional-standards/the-professional-standards/good-medical-practice/domain-3-colleagues-culture-and-safety) [14] opisuje rzetelność i czasowość zapisów. [AHRQ Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [20] pomaga porównać przekaz z tym, jak został zrozumiany. To źródła organizacyjne, nie polskie przepisy. W modelu student wskazuje identyfikator poprawionej wersji i status odbioru.
+
+| Karta | Modelowy status | Rozwiązanie |
+|---|---|---|
+| SD4 | Ustalono korektę, ale brak potwierdzenia aktualizacji kopii. | Nie deklarować zgodności wszystkich kopii. |
+| SD5 | Odbiorca przypisuje sprostowanie do niewłaściwego czasu. | Uściślić czas i potwierdzić znaczenie przekazu. |
+| SD6 | Odbiorca potwierdził przyjęcie, brak dalszego wyniku oceny. | Odbiór jest odrębny od rozstrzygnięcia klinicznego. |
+
+### 29.3. Zadanie interaktywne i rubryka
+
+[H5P: stronność, wersja i korekta dokumentacji](h5p/03_12_stronnosc_wersja_korekta.h5p) — cztery aktywne obszary, obrazy porównawcze, animacja czterech etapów 3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabele SD1–6. Grafiki autorskie, przygotowane 27.12.2026; bez obrazów pacjentów. Pakiet wymaga testu importu, interakcji i dostępności w Moodle.
+
+Punktacja: po 1 pkt za rozpoznanie rozbieżności lub statusu i 1 za uzasadnienie granicy wniosku, maksymalnie 12. Nie oceniamy kompetencji klinicznych. Źródła [7], [14] i [20] odczytano 27.12.2026, odsyłacze bez reprodukcji materiału zewnętrznego.
+
 ## Bibliografia i źródła
 
 ### A. Podręczniki i opracowania neurologiczne
@@ -1419,6 +1450,7 @@ Dokumentacja jest częścią opieki nad pacjentem, a nie wyłącznie obowiązkie
 17. National Institute of Neurological Disorders and Stroke. **Know Stroke: Assessment & Treatment.** https://www.ninds.nih.gov/publications/know-stroke-assessment-treatment
 18. National Institutes of Health. **NIH Stroke Scale – materiały szkoleniowe i informacje o ocenie udaru.** https://www.ninds.nih.gov/health-information/disorders/stroke
 19. Glasgow Coma Scale. **Official GCS resources and assessment guidance.** https://www.glasgowcomascale.org/
+20. Agency for Healthcare Research and Quality. [Tool: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN, odczyt 27.12.2026.
 
 ### D. Uwagi dotyczące korzystania ze źródeł
 
