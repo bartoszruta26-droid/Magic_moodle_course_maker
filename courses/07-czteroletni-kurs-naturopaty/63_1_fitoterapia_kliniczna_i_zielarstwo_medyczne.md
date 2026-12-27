@@ -64,6 +64,36 @@ Wzór: dokładna nazwa produktu i skład, numer partii, status, cel deklarowany 
 
 Punktacja po 0–2 za tożsamość i status, krytyczną ocenę dowodów, poprawność obliczeń, rozpoznanie zagrożeń i właściwy przekaz. Próg 8/10; zalecenie zastąpienia leczenia, niewłaściwe dawkowanie lub zignorowanie alarmu wymaga ponowienia ćwiczenia.
 
+## 6. Pracownia D. Cztery typy dokumentów i ich znaczenie
+
+[EMA/HMPC][1] wyjaśnia, że monografia unijna przedstawia stanowisko naukowe dotyczące określonych substancji i preparatów, natomiast towarzyszący raport oceny pozwala zrozumieć podstawę tego stanowiska. Ocena różnych preparatów tej samej rośliny może prowadzić do różnych wniosków. Wpis do unijnego wykazu jest odrębnym instrumentem prawnym, a dokumentacja konkretnego produktu pozostaje związana z jego właściwym postępowaniem rejestracyjnym lub pozwoleniem. EMA omawia także przypadki produktów granicznych w dokumencie [EMA/HMPC/224438/2024][7]. Klasyfikacji konkretnego produktu nie dokonuje słuchacz na podstawie reklamy.
+
+| Dokument | Pytanie, na które pomaga odpowiedzieć | Czego sam nie dowodzi |
+|---|---|---|
+| Monografia HMPC | Jaki preparat i jakie zastosowanie oceniano? | Że konkretny produkt został dopuszczony do obrotu. |
+| Raport oceny | Jaka jest podstawa i jakie są ograniczenia wniosków? | Że każdy preparat ma identyczną skuteczność. |
+| Wpis do wykazu UE | Czy istnieje właściwy wiążący wpis i jakie ma warunki? | Że dowolna mieszanka spełnia te warunki. |
+| ChPL konkretnego leku | Jakie informacje ustalono dla tego produktu? | Że produkt o innej nazwie lub składzie jest równoważny. |
+
+### Stacja D1. Koperty dowodowe
+
+Zespołowi rozdano cztery modelowe dokumenty z fikcyjnymi nazwami Preparat A i Preparat B. A jest opisany w monografii, ale nie ma przedstawionego dokumentu dotyczącego konkretnego produktu. B ma kartę produktu, jednak nie podano w niej tożsamości preparatu ocenionego w źródłach naukowych. Zadanie polega na przygotowaniu krótkiej notatki: co dany dokument pozwala powiedzieć, jakich informacji nie zawiera i do kogo zgłosić rozbieżność. Nie przewiduje ono doboru preparatu, przepisywania leków, tworzenia receptur ani udzielania porad terapeutycznych.
+
+### Stacja D2. Sześć kart decyzji
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FK7 | Reklamodawca przedstawia monografię jako pozwolenie wydane jego produktowi. | Oddzielić ocenę naukową i status konkretnego produktu. |
+| FK8 | Z raportu badań wybrano tylko zdanie o korzystnym wyniku. | Sprawdzić populację, preparat, ograniczenia i dane bezpieczeństwa. |
+| FK9 | Dwa preparaty jednej rośliny mają odmienne charakterystyki w dokumentacji. | Nie przenosić automatycznie wniosków między nimi. |
+| FK10 | W projekcie monografii widnieją inne informacje niż w przyjętym dokumencie. | Zanotować status i wersję źródła, nie traktować projektu jako decyzji. |
+| FK11 | Produkt graniczny ma deklarację, której nie wyjaśniają przedstawione dokumenty. | Zachować niepewność i skierować pytanie do właściwego specjalisty. |
+| FK12 | W reakcji na reklamę ktoś zamierza zastąpić istotne leczenie suplementem. | Nie sugerować zmiany leków; zapewnić kontakt z prowadzącym. |
+
+[H5P: cztery dokumenty fitoterapii](h5p/63_01_cztery_dokumenty_fitoterapii.h5p) — klikana infografika, porównanie obrazów, autorska krótka animacja i trzy pytania decyzyjne. Alternatywa tekstowa: tabela czterech dokumentów i karty FK7–12. Po dwa punkty za kartę oraz cztery za uzasadnienie granic przenoszenia wniosków.
+
+[7]: https://www.ema.europa.eu/system/files/documents/scientific-guideline/reflection-paper-use-information-eu-herbal-monographs-assessment-reports_en_0.pdf#page=7
+
 ## Bibliografia
 
 1. EMA. European Union monographs and list entries. [Źródło](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries).
@@ -72,5 +102,7 @@ Punktacja po 0–2 za tożsamość i status, krytyczną ocenę dowodów, poprawn
 4. GIS. Pytania i odpowiedzi dotyczące suplementów diety. [Źródło](https://www.gov.pl/web/gis/pytania-i-odpowiedzi2).
 5. EMA/HMPC. European Union herbal monograph on *Hypericum perforatum* L., herba, revision 1. [Monografia](https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf).
 6. NCCIH. How Medications and Supplements Can Interact. [Źródło](https://www.nccih.nih.gov/health/know-science/how-medications-and-supplements-can-interact/some-supplements-may-decrease-the-effects-of-medications).
+
+7. EMA/HMPC. [Reflection paper on the use of information in European Union herbal monographs and assessment reports for borderline issues](https://www.ema.europa.eu/system/files/documents/scientific-guideline/reflection-paper-use-information-eu-herbal-monographs-assessment-reports_en_0.pdf#page=7). EN, sprawdzono 27.12.2026; odsyłacz bez reprodukcji.
 
 Dostęp: 24.12.2026. Wymagana niezależna recenzja kliniczna i farmaceutyczna oraz próba importu Moodle.
