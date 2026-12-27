@@ -106,6 +106,40 @@ Na modelowym wydruku zaznacz osobno: datę, ucho lewe/prawe, legendę symboli i 
 
 Wzór: „Raport modelowy, cztery wartości podane dla prawego ucha, 0,5–4 kHz, dB HL. Nie podano metody ani wyniku drugiego ucha. Podsumowanie arytmetyczne jest możliwe, rozpoznanie nie wynika z karty”. Drugi zespół sprawdza, czy odróżniono brak danych od wyniku prawidłowego i czy dokumentacja odpowiada określonej metodzie. Punktacja po 1 pkt za rachunek lub poprawną odmowę obliczenia oraz po 1 pkt za ograniczenie, maks. 12. To sprawdzian analizy dokumentacji, nie ocena sprawności klinicznej.
 
+
+## 7.3. Pracownia VI — jednostka, odniesienie i kontekst raportu
+
+Liczbę zapisaną w decybelach można właściwie zrozumieć dopiero po określeniu rodzaju wielkości i odniesienia. [WHO – Safe listening, słownik pojęć](https://iris.who.int/bitstream/handle/10665/280085/9789241515276-eng.pdf#page=7) [10] rozróżnia m.in. dB HL używane w audiometrii, poziom ciśnienia akustycznego i pomiar ważony charakterystyką A. [ASHA – Hearing Loss in Adults](https://www.asha.org/practice-portal/clinical-topics/hearing-loss/) [11] podaje przykłady odrębnych metod oceny słuchu oraz kontekst interpretacji uzyskanych wyników. Nie wolno odejmować dwóch liczb zapisanych w różnych jednostkach lub przy różnych odniesieniach i na tej podstawie ogłaszać zmiany progu, bezpieczeństwa narażenia czy potrzebnej nastawy aparatu. W pracowni nie generujemy dźwięku ani nie kalibrujemy urządzeń.
+
+| Oznaczenie | Co wyraża w uproszczeniu | Czego sam zapis nie ustala |
+|---|---|---|
+| dB HL | Poziom słyszenia względem odniesienia audiometrycznego | Rzeczywistej ekspozycji osoby na hałas. |
+| dB SPL | Logarytmiczny poziom ciśnienia akustycznego względem ustalonego odniesienia | Indywidualnego progu słyszenia. |
+| dB(A) / dBA | Poziom z zastosowaniem ważenia A | Wyniku audiogramu ani bezpieczeństwa bez kontekstu czasu. |
+| Hz / kHz | Częstotliwość | Poziomu dźwięku i zdolności jego słyszenia. |
+
+### Stacja E. Katalog jednostek i wersji
+
+Prowadzący przygotowuje trzy modelowe wydruki: opis środowiska akustycznego bez czasu, zapis audiogramu bez legendy oraz pojedynczy wpis w jednostce częstotliwości. Uczestnik podaje rodzaj miary, jej źródło, datę, wersję, warunki i ograniczenia. Dodatkowo odróżnia datę wydruku od chwili, do której odnosi się informacja. Żadna z kart nie uprawnia do podjęcia pracy w hałasie, ustawiania aparatu, przeprowadzenia próby słuchu lub proponowania ekspozycji.
+
+| Karta | Modelowy błąd | Kierunek rozwiązania |
+|---|---|---|
+| AJ1 | Liczbę 30 dB HL porównano bezpośrednio z 30 dB(A). | Rozpoznać różne wielkości i odniesienia; nie wyprowadzać różnicy. |
+| AJ2 | W raporcie poziomu nie podano rodzaju miary. | Pozostawić brak metadanych. |
+| AJ3 | Z nowszej daty wydruku wyprowadzono poprawę słuchu. | Rozdzielić datę raportu, pomiaru i rzeczywiście opisany wynik. |
+
+### Stacja F. Obliczenia na syntetycznych oznaczeniach i niepełny raport
+
+Na kartach rysunku częstotliwości oznaczono jako 500 Hz, 1000 Hz, 2000 Hz i 4000 Hz. Odpowiednie wartości w kHz to 0,5; 1; 2; 4. Przeliczenie polega wyłącznie na podzieleniu przez 1000 i dotyczy jednostek częstotliwości. Nie jest ono procedurą przeliczenia poziomu dźwięku. W innej karcie zapisano 4 kHz jako 4 Hz; błąd jest tysiąckrotny. Gdy na osi nie wskazano jednostki, nie należy rozstrzygać, czy jej oznaczenia odnoszą się do herców, czy kiloherców.
+
+| Karta | Fikcyjna sytuacja | Klucz |
+|---|---|---|
+| AJ4 | 500 Hz opisano jako 5 kHz. | Poprawić przeliczenie w modelu na 0,5 kHz. |
+| AJ5 | Poziom hałasu zapisano bez informacji o czasie, a opisujący gwarantuje bezpieczeństwo. | Nie wyprowadzać takiej gwarancji; zachować niepewność. |
+| AJ6 | W jednym raporcie brak informacji, czy badanie mowy odbyło się w ciszy czy hałasie. | Zachować brak warunków; nie porównywać automatycznie z innym wynikiem. |
+
+[NIOSH – Understanding Noise Exposure](https://www.cdc.gov/niosh/noise/prevent/understand.html) [12] pokazuje, że ocena narażenia zawodowego uwzględnia poziom oraz czas. Stanowisko to pochodzi z amerykańskiego systemu ochrony pracy. W realnej placówce wymagania muszą być sprawdzone zgodnie z jej lokalizacją, zakresem pracy i właściwymi przepisami; kurs nie oblicza dopuszczalnej ekspozycji i nie potwierdza bezpieczeństwa konkretnego stanowiska. Punktacja po 1 pkt za rozpoznanie błędu i uzasadnienie w sześciu kartach, dodatkowo cztery punkty za poprawne przeliczenie częstotliwości. Nie przeprowadzamy badań. Zaliczenie nie jest kwalifikacją do protetyki. Zachowany H5P utrwala ogólne pola komunikacyjne.
+
 ## 8. Źródła
 
 1. NICE. Hearing loss in adults: assessment and management. NG98. [Recommendations](https://www.nice.org.uk/guidance/ng98/chapter/recommendations).
@@ -119,5 +153,9 @@ Wzór: „Raport modelowy, cztery wartości podane dla prawego ucha, 0,5–4 kHz
 
 8. WHO. [Ear and hearing survey handbook](https://iris.who.int/bitstream/handle/10665/331630/9789240000506-eng.pdf#page=44), EN, podręcznik badań populacyjnych.
 9. ASHA. [Audiometric Symbols](https://www.asha.org/policy/GL1990-00006/), EN, odsyłacz do zasad oznaczeń, bez kopiowania grafik. Obydwa odsyłacze sprawdzone 27.12.2026.
+
+10. WHO. [Safe listening, słownik pojęć](https://iris.who.int/bitstream/handle/10665/280085/9789241515276-eng.pdf#page=7), EN.
+11. ASHA. [Hearing Loss in Adults](https://www.asha.org/practice-portal/clinical-topics/hearing-loss/), EN.
+12. CDC/NIOSH. [Understand Noise Exposure](https://www.cdc.gov/niosh/noise/prevent/understand.html), EN. Odsyłacze odczytano 27.12.2026; bez kopiowania obcego materiału lub wykonywania procedur.
 
 Recenzja audiologiczna i próbny import Moodle pozostają otwarte.
