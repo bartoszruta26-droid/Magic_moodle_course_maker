@@ -34,6 +34,19 @@ Skóra bierze udział w wytwarzaniu witaminy D, lecz proces nie kończy się w j
 | Tkanki docelowe | Działanie zależne od wielu procesów organizmu |
 
 
+## Uzupełnienie: odtworzenie bariery i współpraca procesów naprawczych
+
+Skóra nie jest niezmienną osłoną; w przypadku przerwania ciągłości bariery organizm uruchamia złożone procesy związane z ograniczeniem krwawienia, odpowiedzią zapalną, odbudową tkanek i późniejszym przebudowywaniem struktury. [DermNet, Normal wound healing](https://dermnetnz.org/cme/wound-healing/normal-wound-healing) [5] opisuje współdziałanie procesów zapalnych, naczyniowych i nabłonkowych. W procesie naprawy istotna jest reepitelializacja, tworzenie tkanki naprawczej i zmiany w macierzy zewnątrzkomórkowej. Model etapów jest uporządkowaniem wiedzy, a nie zestawem ostro odgraniczonych przedziałów czasowych odpowiednich dla wszystkich ran.
+
+| Etap pojęciowy | Rola w modelu | Ograniczenie |
+|---|---|---|
+| Hemostaza | Ograniczenie utraty krwi | Nie oznacza odtworzonej bariery |
+| Odpowiedź zapalna | Udział komórek i mediatorów w reakcji na uszkodzenie | Nie rozstrzyga samodzielnie zakażenia |
+| Proliferacja i reepitelializacja | Tworzenie i odnowa struktur tkankowych | Nie wyznacza indywidualnego terminu zamknięcia |
+| Przebudowa | Zmiana organizacji tkanki w czasie | Nie oznacza identycznej struktury ze skórą przed urazem |
+
+W [MedlinePlus, How wounds heal](https://medlineplus.gov/ency/patientinstructions/000741.htm) [6] omówiono czynniki związane z różnym przebiegiem gojenia oraz potrzebę właściwej oceny przy niepokojących zmianach. Nie ustalamy rodzaju rany, jej fazy ani przyczyny z pojedynczego zdjęcia, nie zdejmujemy opatrunków, nie proponujemy preparatów i nie wykonujemy żadnych zabiegów. Niepokojące narastanie objawów wymaga odpowiedniej oceny, a przy faktycznym zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo.
+
 [Praktyka](praktyka.md) · [Multimedia i H5P](media.md)
 
 ## Źródła
@@ -43,5 +56,8 @@ Skóra bierze udział w wytwarzaniu witaminy D, lecz proces nie kończy się w j
 3. DermNet. [Pruritus](https://dermnetnz.org/topics/pruritus), EN; terminologia i rozróżnienie objawu, wyłącznie odsyłacz.
 
 4. NIH Office of Dietary Supplements. [Vitamin D: Health Professional Fact Sheet](https://ods.od.nih.gov/factsheets/VitaminD-HealthProfessional/), EN; odsyłacz do informacji o metabolizmie, nie zalecenie dawkowania.
+
+5. DermNet. [Normal wound healing](https://dermnetnz.org/cme/wound-healing/normal-wound-healing), EN, odsyłacz do opisu procesów.
+6. MedlinePlus. [How wounds heal](https://medlineplus.gov/ency/patientinstructions/000741.htm), EN; odsyłacz, nie reprodukcja.
 
 Źródła odczytano 27.12.2026. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż otwarte.

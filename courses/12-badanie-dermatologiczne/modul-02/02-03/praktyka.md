@@ -58,3 +58,34 @@ Uczestnicy układają papierowe karty z nazwami organów i metabolitów zgodnie 
 Dwa fikcyjne materiały edukacyjne mają tytuł „Witamina D”. Pierwszy ilustruje skórną syntezę, drugi zawiera dwa wymienione metabolity. Podpisy nie określają rodzaju informacji ani zakresu. Zadanie: zaproponuj tytuł, jedno zdanie o tym, czego ilustracja nie wyjaśnia, i odsyłacz do źródła. Modelowy podpis pierwszy: „Skórna synteza jako jedna z dróg, bez oszacowania udziału u konkretnej osoby”. Podpis drugi: „Uproszczony schemat przemian; nie jest interpretacją wyników laboratoryjnych”. 
 
 W 18 modelowych kartach 15 zawiera nazwę metabolitu, 12 źródło dokumentu, 10 obydwie informacje: 83,3%, 66,7%, 55,6%. Co najmniej jedno pole: 17/18 (94,4%); jedna karta nie zawiera żadnego. Liczby nie odnoszą się do zdrowia ludzi. Przyznaj sześć punktów za właściwy tok rozumowania w kartach i trzy za odróżnienie kompletności od trafności. Wyjaśnij ograniczenia H5P: istniejący pakiet dotyczy czterech wcześniejszych funkcji; nowe stacje stanowią rozszerzenie tekstowe.
+
+## Stacja H. Schemat procesów współwystępujących
+
+Prowadzący przygotowuje cztery kartoniki nazw procesów: ograniczenie utraty krwi, odpowiedź zapalna, odbudowa i przebudowa. Uczestnik układa wiersz pojęciowy, następnie zaznacza, że w rzeczywistych tkankach te procesy mogą się nakładać. Nie wpisuje umownych dni jako normy. W drugiej rundzie prowadzący podaje kartę dotyczącą odbudowy bariery, lecz nie przedstawia informacji o stanie naczyń lub tkanki łącznej. Uczestnik ma wskazać, że ograniczona informacja nie pozwala określić całego procesu gojenia. 
+
+~~~mermaid
+flowchart LR
+ A[Przerwana bariera] --> B[Hemostaza i odpowiedź zapalna]
+ B --> C[Odbudowa tkanek]
+ C --> D[Przebudowa]
+ B --- C
+~~~
+
+Opis alternatywny: procesy przedstawiono w umownym porządku, z zaznaczeniem ich współwystępowania. Strzałki nie oznaczają stałego czasu ani instrukcji postępowania z raną.
+
+## Stacja I. Sześć kart analizy pojęć
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FS13 | Schemat przedstawia hemostazę jako pełne zagojenie. | Rozdziel ograniczenie krwawienia od dalszej odbudowy. |
+| FS14 | Każdy etap oznaczono obowiązkową liczbą dni. | Usuń uniwersalny termin; model nie opisuje indywidualnego przebiegu. |
+| FS15 | Pojedynczy objaw uznano za potwierdzone zakażenie. | Zachowaj relację i granicę wniosku, właściwa ocena kliniczna. |
+| FS16 | Na karcie bariera jest zamknięta; nie podano stanu pozostałych struktur. | Nie wnioskuj o całkowitej odnowie tkanki. |
+| FS17 | Uczestnik chce sprawdzić model na rzeczywistej ranie. | Użyj wyłącznie kart i modeli, bez czynności na osobie. |
+| FS18 | Model zawiera ciężkie nagłe pogorszenie i prośbę o dokończenie arkusza. | W sytuacji faktycznej uzyskaj pilną właściwą pomoc, nie zwlekaj. |
+
+## Stacja J. Dokumentacja rozbieżności
+
+W fikcyjnych materiałach A i B występuje ten sam dzień sporządzenia, ale nie wiadomo, kiedy dokonano obserwacji. W drugim dokumencie zapisano inną cechę. Zadanie: zapisz datę dokumentu bez utożsamiania jej z datą obserwacji i nie określaj etapu gojenia. Wybierz trzy pola: źródło, data odniesienia i ograniczenie. W 20 kartach 16 ma datę odniesienia, 13 określone źródło, 11 obydwa pola: 80%, 65%, 55%, co najmniej jedno 18/20 (90%). Dwie karty nie mają żadnego. To audyt kart, nie miara gojenia.
+
+Ocena: sześć kart po dwa punkty, cztery za rachunek i dwa za prawidłowy opis modelu. Nie pobieramy zdjęć lub dokumentacji pacjenta i nie prowadzimy prac na uszkodzonej skórze. Dotychczasowy H5P pozostaje powiązany z funkcjami skóry, do tego materiału dodano równoważny diagram i ćwiczenia tekstowe.
