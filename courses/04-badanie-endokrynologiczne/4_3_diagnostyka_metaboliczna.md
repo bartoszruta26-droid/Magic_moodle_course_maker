@@ -288,7 +288,7 @@ Skrócenie przeżycia erytrocytów lub mniejszy średni wiek krwinek może zani�
 
 ### 3.5. Fruktozamina i albumina glikowana
 
-Fruktozamina oznacza łączną pulę glikowanych białek surowicy, a albumina glikowana – odsetek albuminy podlegającej glikacji. Parametry te odzwierciedlają przeciętną ekspozycję na glukozę z krótszego okresu, zwykle około 2–3 tygodni, ponieważ białka osocza mają krótszy czas życia niż erytrocyty.
+Fruktozamina oznacza łączną pulę glikowanych białek surowicy, a albumina glikowana – odsetek albuminy podlegającej glikacji. Parametry te odzwierciedlają przeciętną ekspozycję na glukozę z krótszego okresu, zwykle około 2–4 tygodni, ponieważ białka osocza mają krótszy czas życia niż erytrocyty.
 
 #### Zastosowanie
 
@@ -307,6 +307,23 @@ Wynik może być zaburzony przez:
 - niektóre metody analityczne i interferencje.
 
 Przed interpretacją należy znać stężenie albuminy, czynność nerek i wątroby oraz stan kliniczny. Wynik należy traktować jako uzupełniający.
+
+#### 3.5.1. Krótszy okres odniesienia nie oznacza identycznej metody
+
+W [ADA Standards of Care 2027, rozdział 6][29], opublikowanych w grudniu 2026 r., fruktozamina, albumina glikowana i wybrane miary z CGM występują jako alternatywne miary glikemii w określonych przypadkach, gdy HbA1c jest niedostępna lub niewiarygodna. Wprowadzenie alternatywy nie oznacza równoważności jej progu, jednostki, okresu odniesienia i zastosowania. Fruktozamina odzwierciedla glikowane białka surowicy, przede wszystkim albuminę; albumina glikowana odnosi się do udziału glikowanej albuminy w całkowitej albuminie. Oba parametry opisują krótszy okres, zwykle około 2–4 tygodni, a nie aktualną glikemię. Nie określają samodzielnie zmienności glikemii i nie służą w tym ćwiczeniu do ustalania rozpoznania lub leczenia. Wybór metody i interpretacja rozbieżności należą do zespołu klinicznego.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| FG1 | W opisie albuminy glikowanej i fruktozaminy podano odmienne jednostki. | Zachować nazwy i jednostki, nie odejmować wartości ani nie podstawiać jednego progu. |
+| FG2 | Wynik fruktozaminy uznano za pomiar bieżącej glikemii. | Rozróżnić okres odniesienia i chwilowy pomiar. |
+| FG3 | Karta zawiera informację o znacznym zaburzeniu obrotu albuminy. | Zachować ograniczenie; nie uznawać miernika za automatycznie wiarygodny. |
+| FG4 | Alternatywny marker przepisano jako potwierdzenie rozpoznania według progu HbA1c. | Rozdziel monitorowanie od kryteriów diagnostycznych; nie przenosić progów. |
+| FG5 | Dwa syntetyczne oznaczenia zależą od odmiennych metod, o nieznanej porównywalności. | Ustalić metodę i zakres, nie oceniać trendu z samej liczby. |
+| FG6 | W scenariuszu realne nagłe ciężkie pogorszenie przed interpretacją raportu. | W sytuacji faktycznej natychmiast uzyskać pomoc alarmową, 112/999 w zagrożeniu. |
+
+[H5P: cztery pola glikowanych białek](h5p/04_03_cztery_pola_glikowanych_bialek.h5p) — autorska klikana infografika, krótka animacja i trzy pytania decyzyjne. Alternatywa tekstowa: FG1–FG6. Materiał do recenzji klinicznej; nie przeprowadzano badań ani testu Moodle.
+
+[29]: https://doi.org/10.2337/dc27-S006
 
 ### 3.6. Porównanie metod oceny glikemii
 
@@ -1962,6 +1979,8 @@ Poniższe źródła stanowią podstawę do dalszej nauki. Zalecenia należy spra
 27. American College of Cardiology. *An Update on Lipoprotein(a): The Latest on Testing, Treatment, and Guideline Recommendations*. [ACC – Lp(a)](https://www.acc.org/).
 
 28. Solnica B, Sygitowicz G, Sitkiewicz D, Jóźwiak J, Kasperczyk S, Broncel M, et al. 2024 Guidelines of the Polish Society of Laboratory Diagnostics and the Polish Lipid Association on laboratory diagnostics of lipid metabolism disorders. *Arch Med Sci*. 2024;20(2):357–374. DOI: [10.5114/aoms/186191](https://doi.org/10.5114/aoms/186191). Dostęp 8 XII 2026.
+
+29. ADA Professional Practice Committee. [6. Glycemic Goals, Hypoglycemia, and Hyperglycemic Crises: Standards of Care in Diabetes—2027](https://doi.org/10.2337/dc27-S006). Odczyt 27.12.2026, EN; odsyłacz bez reprodukcji dokumentu.
 
 **Data dostępu do źródeł internetowych:** 27 listopada 2026 r.  
 **Uwaga bibliograficzna:** przed wykorzystaniem materiału w formalnym programie kształcenia należy sprawdzić aktualne wydania dokumentów, erraty, lokalne rekomendacje i dostępność pełnych tekstów.
