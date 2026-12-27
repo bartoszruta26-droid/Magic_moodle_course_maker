@@ -1,0 +1,23 @@
+::PULM57_AGR_01::Dla pary 2,6 ile wynosi W1? {=2#Pierwsze pole ma wartość 2. ~6#To drugie pole, W2. ~8#To suma pary.}
+
+::PULM57_AGR_02::Dla pary 2,6 ile wynosi S? {=8#Dodaj dwie wartości. ~2#To W1. ~4#To średnia.}
+
+::PULM57_AGR_03::Dla pary 2,6 ile wynosi M? {=4#Średnia pełnej pary to połowa sumy. ~8#To suma. ~6#To W2.}
+
+::PULM57_AGR_04::Czy W1 równe dla dwóch pasków dowodzi równości całych pasków? {=Nie#Nie są znane drugie pozycje. ~Tak#Zgodność wybranych pozycji nie wystarcza. ~Tylko w przypadku czterech pól#Liczba pozycji nie rozstrzyga.}
+
+::PULM57_AGR_05::Jeżeli S to 9, W1 to 4 i mamy pełną zgodną parę, drugie pole wynosi? {=5#Od sumy odejmij pierwsze pole. ~13#Dodano zamiast odjąć. ~9#To suma pary.}
+
+::PULM57_AGR_06::Czy S i M jednej pełnej pary wystarczają do odtworzenia jej dwóch wartości? {=Nie#M wynika z S i nie dodaje niezależnej informacji. ~Tak#Sama suma nie wyznacza obu pól. ~Tylko gdy S jest parzyste#Parzystość nie wystarcza.}
+
+::PULM57_AGR_07::Co oznacza brak wartości drugiego pola? {=Nieustalone pole#Brak zapisu nie jest liczbą. ~Wartość zero#Nie wolno uzupełniać zerem bez podstawy. ~Wartość równa pierwszej#Nie znamy tej relacji.}
+
+::PULM57_AGR_08::Pierwszy blok ma dwa pola o średniej 2, ostatni jedno o średniej 9. Średnia trzech pól? {=13/3#Ważymy średnie przez liczebności. ~11/2#To nieważona średnia bloków. ~11/3#Brak wagi pierwszego bloku.}
+
+::PULM57_AGR_09::Po zmianie granic bloków przy jednokrotnym pokryciu całego paska co jest zachowane? {=Całkowita suma#Każde pole wchodzi do całkowitej sumy raz. ~Każda lokalna suma#Zmieniają się grupy pozycji. ~Wszystkie średnie bloków#Średnie lokalne mogą się zmienić.}
+
+::PULM57_AGR_10::W1 to 11, S to 9, pola nieujemne. Co oznacza drugie pole z odejmowania? {=Sprzeczność warunków#Ujemny wynik narusza jawne założenie. ~Prawidłowe minus 2#Nieujemność wyklucza taki wynik. ~Prawidłowe zero#Zmiana na zero nie zachowa sumy.}
+
+::PULM57_AGR_11::Dla bloku trzech pól znamy S i W1. Czy można zawsze odtworzyć dwa pozostałe pola? {=Nie#Znana jest tylko ich łączna wartość. ~Tak#Istnieją odmienne pary o tej samej sumie. ~Tak, oba są równe#Równość wymaga dodatkowego założenia.}
+
+::PULM57_AGR_12::Co dodatkowo może umożliwić odtworzenie bloku trzech pól przy znanych S i W1? {=Wartość drugiego zgodnego pola#Odejmujemy znaną pierwszą i drugą wartość od sumy. ~Powtórzenie tej samej sumy#Powtórzenie nie dodaje informacji. ~Brak oznaczenia granic#Brak granic uniemożliwia przypisanie.}
