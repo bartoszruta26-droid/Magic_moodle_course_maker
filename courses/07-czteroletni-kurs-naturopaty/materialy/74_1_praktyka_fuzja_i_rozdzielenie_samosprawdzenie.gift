@@ -1,0 +1,71 @@
+::NATU_FORM_74_01_01_precyzja::Wariancja wynosi 4. Jaka jest precyzja w modelu? {
+=1/4#Odwrotność wariancji
+~4#To wariancja
+~2#To pierwiastek wariancji
+}
+
+::NATU_FORM_74_01_02_waga::v_X wynosi 1, v_Y wynosi 4. Jaka waga X? {
+=0,8#Jeden podzielony przez sumę 1 i 0,25
+~0,2#To waga Y
+~0,5#Wagi nie są równe
+}
+
+::NATU_FORM_74_01_03_fuzja::X 8, Y 12, wagi 0,8 i 0,2. Jaki F? {
+=8,8#Suma ważona obu opisów
+~11,2#Wagi odwrócone
+~10#To średnia nieważona
+}
+
+::NATU_FORM_74_01_04_podmiot::X opisuje M, Y opisuje N. Co z F dla M? {
+=Nieuzasadnione#Obiekty są różne
+~Zawsze prawidłowe#Liczby nie dowodzą tożsamości
+~Musi być zero#Brak takiej podstawy
+}
+
+::NATU_FORM_74_01_05_skala::Oba opisy M, skala Y nieznana. Co potrzebne? {
+=Mapowanie do zgodnej skali#Tożsamość nie rozstrzyga skali
+~Tylko waga q#Nie rozwiązuje skali
+~Sama średnia#Nie ustala znaczenia
+}
+
+::NATU_FORM_74_01_06_kopia::Y jest dokładną kopią X. Czy niezależna informacja? {
+=Nie#Kopia zachowuje to samo źródło błędu
+~Tak#Drugi zapis nie jest nowym odczytem
+~Zawsze zerowy błąd#Kopia nie usuwa błędu
+}
+
+::NATU_FORM_74_01_07_qzero::q wynosi 0. Jaki M_X? {
+=X#Waga F wynosi zero
+~F#To wariant q równy jeden
+~Y#Model zachowuje własny opis X
+}
+
+::NATU_FORM_74_01_08_qmiesz::X 10, F 15, q połowa. Jaki M_X? {
+=12,5#Połowa każdej wartości
+~15#Pełna fuzja wymaga q równego jeden
+~10#Wariant bez fuzji
+}
+
+::NATU_FORM_74_01_09_zgodnosc::X i Y oba 10, F 10. Czy M_X ujawni q? {
+=Nie#Każde q daje 10
+~Tak zawsze#Wynik nie zależy od q
+~q musi być zero#Nie ma takiej przesłanki
+}
+
+::NATU_FORM_74_01_10_wspolnyblad::W D2 B pojawia się w obu opisach. Co z B w średniej? {
+=Pozostaje w pełni#Dwa B przez dwa daje B
+~Znika#Zniknąłby w różnicy
+~Zmniejsza się czterokrotnie#To wspólny składnik
+}
+
+::NATU_FORM_74_01_11_wariancja::B ma wariancję 3, niezależna część średniej 0,5. Jaką wariancję ma L minus T? {
+=3,5#Suma niezależnych składników
+~2#Błędne założenie niezależności całych opisów
+~0,5#Pomija B
+}
+
+::NATU_FORM_74_01_12_granice::Czy równość opisów dowodzi niezależności? {
+=Nie#Zgodność nie rozstrzyga wspólnej składowej
+~Tak#Dwa zapisy nie są dowodem niezależności
+~Dowodzi nieobciążoności#Błąd wspólny może pozostać
+}

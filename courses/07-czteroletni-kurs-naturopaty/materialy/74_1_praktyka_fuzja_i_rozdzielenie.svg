@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="t d">
+<title id="t">Fuzja i rozdzielenie</title>
+<desc id="d">Dwa opisy X10 Y14, wspólny M pozwala warunkowo połączyć, wagi 0,8 i 0,2 dają F10,8. Przy odrębnych M i N zachowujemy opisy oddzielnie.</desc>
+<rect width="880" height="450" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Najpierw tożsamość, potem waga</text>
+<rect x="35" y="75" width="390" height="128" rx="12" fill="#dbeafe"/>
+<text x="55" y="108" font-size="23" font-weight="bold">A · Dwa opisy</text>
+<rect x="85" y="125" width="120" height="54" fill="#ffffff"/><rect x="235" y="125" width="120" height="54" fill="#ffffff"/>
+<text x="100" y="158" font-size="21">X = 10</text><text x="250" y="158" font-size="21">Y = 14</text>
+<rect x="455" y="75" width="390" height="128" rx="12" fill="#fef3c7"/>
+<text x="475" y="108" font-size="23" font-weight="bold">B · Wspólny M?</text>
+<rect x="505" y="125" width="120" height="54" fill="#ffffff"/><rect x="655" y="125" width="120" height="54" fill="#ffffff"/>
+<text x="525" y="158" font-size="21">M</text><text x="675" y="158" font-size="21">M</text>
+<path d="M625 153 H655" stroke="#b48119" stroke-width="4"/>
+<rect x="35" y="221" width="390" height="128" rx="12" fill="#dcfce7"/>
+<text x="55" y="254" font-size="23" font-weight="bold">C · F = 10,8</text>
+<rect x="85" y="274" width="224" height="20" fill="#268264"/><rect x="309" y="274" width="56" height="20" fill="#a6b2be"/>
+<text x="85" y="325" font-size="19">Wagi 0,8 i 0,2</text>
+<rect x="455" y="221" width="390" height="128" rx="12" fill="#ede9fe"/>
+<text x="475" y="254" font-size="23" font-weight="bold">D · Odrębne M i N</text>
+<rect x="505" y="274" width="120" height="48" fill="#ffffff"/><rect x="655" y="274" width="120" height="48" fill="#ffffff"/>
+<text x="520" y="305" font-size="19">M · X</text><text x="670" y="305" font-size="19">N · Y</text>
+<text x="35" y="405" font-size="19">Warunkowa fuzja opisów papierowych · nie ocena sensoryczna</text>
+</g>
+</svg>
