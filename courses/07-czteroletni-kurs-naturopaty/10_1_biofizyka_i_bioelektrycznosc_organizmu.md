@@ -85,6 +85,36 @@ Wartość 9 jest potencjalnym artefaktem w kontekście scenariusza. Bez adnotacj
 
 Fikcyjny identyfikator sygnału; metoda, jednostka, czas, jakość, adnotacja; rachunek i sposób przetwarzania; ograniczenia; odbiorca informacji. Po 0–2 pkt za jednostki, rozumienie pobudliwości, odróżnienie sygnału i funkcji, dokumentowanie artefaktów, bezpieczeństwo. Minimum 8/10 bez podpinania urządzenia do człowieka lub rozpoznawania choroby z modelu szkoleniowego.
 
+## 8.1. Pracownia D — aliasing: te same próbki mogą pochodzić z różnych funkcji
+
+[OpenStax Physics, 13.2](https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period) [5] rozróżnia amplitudę, okres i częstotliwość. [NI: Acquiring an Analog Signal](https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html) [6] omawia m.in. zjawisko aliasingu. Używamy tylko dwóch funkcji matematycznych o bezwymiarowej amplitudzie, nie rzeczywistego sygnału biologicznego ani urządzenia pomiarowego. Nie ustalamy warunków rejestracji sygnałów klinicznych i nie przenosimy częstotliwości z modelu na dobór aparatury lub stymulacji.
+
+Model A: y = cos(2πt), częstotliwość 1 Hz. Model B: y = cos(6πt), częstotliwość 3 Hz. Oba mają amplitudę 1. Dla modelu z czterema próbkami w sekundzie i przedziałem [0,1 s) uzyskamy następujące wartości (z dokładnością rachunkową):
+
+| Czas [s] | Model A | Model B |
+|---:|---:|---:|
+| 0 | 1 | 1 |
+| 0,25 | 0 | 0 |
+| 0,50 | −1 | −1 |
+| 0,75 | 0 | 0 |
+
+Porównaj kształty krzywych opisanych wzorami z czterema punktami. Punktowy zapis jest identyczny, mimo różnej liczby cykli. To przykład aliasingu: nie można rozstrzygnąć, która z tych dwóch funkcji była źródłem czterech próbek. W kolejnym modelu z szesnastoma punktami w sekundzie już dla t = 1/16 s wartości różnią się: A = cos(π/8) ≈ 0,924, B = cos(3π/8) ≈ 0,383. Nie wynika z tego uniwersalny sposób próbkowania sygnału biologicznego, którego skład i wymagania jakościowe należy rozpatrywać w odpowiednim środowisku przez kompetentnych specjalistów.
+
+## 8.2. Pracownia E — odczyt wykresu bez przypisywania efektu biologicznego
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| BF1 | Cztery punkty obu modeli utożsamiono z identycznym przebiegiem ciągłym. | Rozróżnić funkcję i jej próbkowanie. |
+| BF2 | Dla funkcji o argumentach 6πt wskazano sześć cykli w sekundzie. | Porównać z postacią 2πft: f = 3 Hz. |
+| BF3 | Wysokość amplitudy utożsamiono z liczbą cykli. | Obie krzywe mają amplitudę 1 i inne częstotliwości. |
+| BF4 | Punkty z umownego sygnału nazwano dowodem zapisania czynności mózgu. | Brak danych biologicznych, funkcje są matematyczne. |
+| BF5 | Gęstsze próbkowanie potraktowano jako poprawę zdrowia. | To zmiana sposobu przedstawienia sygnału, nie dowód zdrowotny. |
+| BF6 | Wykres ma w opinii ucznia zastąpić ocenę ciężkich objawów. | W realnym zagrożeniu właściwa pilna pomoc, bez oczekiwania na pomiar. |
+
+Zespoły odczytują tabelę, sprawdzają rachunki i formułują podpis wykresu wyjaśniający źródło danych i granice modelu. Nie wybierają parametrów wyrobu medycznego ani nie analizują sygnałów pacjenta.
+
+[H5P — aliasing w modelu matematycznym](h5p/10_01_aliasing_model_matematyczny.h5p): klikalna infografika, cztery wybierane stany wykresu, autorski GIF 4 klatki/3,2 s bez zapętlenia pokazujący dwie funkcje kosinus i ich próbki, trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: wzory, tabela i opis. Nie jest to sygnał biologiczny ani norma urządzenia. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle.
+
 ## 9. Źródła
 
 1. OpenStax. University Physics Vol. 2. Ohm's Law. https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law
@@ -92,4 +122,7 @@ Fikcyjny identyfikator sygnału; metoda, jednostka, czas, jakość, adnotacja; r
 3. American Heart Association. Electrocardiogram. https://www.heart.org/en/health-topics/heart-attack/diagnosing-a-heart-attack/electrocardiogram
 4. PhysioNet. MIT-BIH Noise Stress Test Database. https://physionet.org/content/nstdb/1.0.0/
 
-Dostęp 24.12.2026. Recenzja specjalistyczna i próba importu Moodle pozostają konieczne.
+5. OpenStax. [Physics 13.2: Wave properties](https://openstax.org/books/physics/pages/13-2-wave-properties-speed-amplitude-frequency-and-period), EN.
+6. NI. [Acquiring an Analog Signal: Bandwidth, Nyquist Sampling Theorem, and Aliasing](https://www.ni.com/en/shop/data-acquisition/measurement-fundamentals/analog-fundamentals/acquiring-an-analog-signal--bandwidth--nyquist-sampling-theorem-.html), EN; materiał techniczny o zjawisku matematycznym, nie o aparaturze medycznej.
+
+Dostęp 24.12.2026; nowe odsyłacze odczytano 27.12.2026. Recenzja specjalistyczna i próba importu Moodle pozostają konieczne.
