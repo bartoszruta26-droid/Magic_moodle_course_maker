@@ -213,6 +213,30 @@ Trzeci wiersz dostarcza kontrprzykładu dla obydwu schematów: wszystkie ich prz
 W kolejnej rundzie rozważ, czy wyrażenia „przekracza naturalne poznanie” i „jest z nim sprzeczne” mają identyczny zakres. Odczytaj [Dei Filius, rozdział IV](https://www.vatican.va/content/pius-ix/la/documents/constitutio-dogmatica-dei-filius-24-aprilis-1870.html) [5] oraz [Fides et ratio, nr 53](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [1]. Zapisz odrębnie znaczenie w źródle teologicznym i to, jakie dodatkowe przesłanki byłyby potrzebne w próbie samodzielnego argumentu filozoficznego. Ocena dotyczy uczciwości rekonstrukcji, a nie osobistych przekonań.
 
 
+## 13. Pracownia I: dedukcja, indukcja i abdukcja
+
+[OpenStax, Introduction to Philosophy, 5.4][7] rozróżnia trzy typy wnioskowania: dedukcyjne, indukcyjne oraz abdukcyjne. W dedukcji poprawność formy gwarantuje prawdziwość wniosku pod warunkiem prawdziwości przesłanek. Indukcja może dostarczać uzasadnienia uogólnienia bez gwarancji, że każdy przyszły przypadek będzie zgodny z obserwowanymi. Abdukcja wiąże się z porównaniem możliwych wyjaśnień danych; przyjęcie określonej hipotezy jako najlepszego dostępnego wyjaśnienia nie wyklucza automatycznie istnienia alternatyw. W analizie relacji wiary i rozumu ważne jest ustalenie, jakiego rodzaju uzasadnienia rzeczywiście oczekujemy. Wymaganie dowodu dedukcyjnego dla każdego sądu empirycznego może prowadzić do odrzucenia silnego, lecz niededukcyjnego uzasadnienia; uznawanie każdego możliwego wyjaśnienia za pewny wniosek jest odmiennym błędem.
+
+[Jan Paweł II, Fides et ratio, nr 75–76][8] rozważa autonomię filozofii i różne sposoby jej odniesienia do wiary. Nie jest to zastępstwo argumentu logicznego ani empirycznego; tekst stanowi źródło konkretnego stanowiska teologicznego, którego sens należy uczciwie odtworzyć przed debatą.
+
+### Stacja I1. Fikcyjne karty argumentów
+
+| Karta | Argument | Wynik analizy |
+|---|---|---|
+| WI1 | Wszystkie karty typu A mają znak X. Tę kartę zaliczono do A. | Dedukcja: przy prawdziwych przesłankach wynika obecność X. |
+| WI2 | W kilku sprawdzonych dokumentach przypis był niepełny, zatem wszystkie dokumenty są błędne. | Uogólnienie z niewystarczających danych. |
+| WI3 | Jedno wyjaśnienie jest zgodne z trzema wymyślonymi obserwacjami. | Zgodność nie dowodzi jeszcze wyłączności hipotezy; sprawdzić alternatywy. |
+| WI4 | Wniosek modelowego argumentu okazał się prawdziwy, lecz nie wynikał z przesłanek. | Prawdziwy wniosek nie naprawia niepoprawnej formy. |
+| WI5 | Źródło teologiczne opisuje pogląd na rolę rozumu. | Źródło uzasadnia opis stanowiska; jego prawdziwość filozoficzna wymaga odpowiedniej argumentacji. |
+| WI6 | Uczestnik odrzuca każdy argument niededukcyjny jako pozbawiony wartości. | Rozróżnić rodzaje uzasadnienia i właściwe kryteria ich oceny. |
+
+### Stacja I2. Własny kontrprzykład
+
+W grupach przygotujcie trzy krótkie fikcyjne argumenty, po jednym dla każdego typu wnioskowania. Zamieńcie je z drugim zespołem. Recenzent określa typ, zaznacza założenia i wskazuje, co może go podważyć. Na przykład w modelu abdukcyjnym dane mogą pasować do dwóch konkurencyjnych opisów; trzeba odróżnić zgodność z danymi od uzasadnienia wyboru jednego z nich. Nie ocenia się światopoglądu ani osobistej wiary. Po dwa punkty za każdą kartę, cztery za uzasadnienie różnic między rodzajami wnioskowania. Dotychczasowy H5P pozostaje powiązany z warsztatem, a karty stanowią rozszerzenie dostępne tekstowo.
+
+[7]: https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences
+[8]: https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
+
 ## Bibliografia
 
 1. Jan Paweł II. Fides et ratio. 14.09.1998, zwłaszcza części II, IV i V. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -224,5 +248,7 @@ W kolejnej rundzie rozważ, czy wyrażenia „przekracza naturalne poznanie” i
 6. René Descartes. [A Discourse on Method](https://www.gutenberg.org/files/59/59-h/59-h.htm), angielski przekład, część IV. Dostęp 26.12.2026.
 
 7. OpenStax. [Introduction to Philosophy, 5.4 Types of Inferences](https://openstax.org/books/introduction-philosophy/pages/5-4-types-of-inferences), EN; odsyłacz odczytano 26.12.2026. Własne przykłady i tabela, nie kopiowano rycin wydawcy.
+
+8. Jan Paweł II. [Fides et ratio, nr 75–76][8], PL, odczyt 27.12.2026.
 
 Dostęp do źródeł 23–26.12.2026. Materiał do niezależnej recenzji filozoficznej i teologicznej oraz próbnego importu Moodle. Dodano zweryfikowany odsyłacz do grafiki historycznej; nie dodano niezweryfikowanego nagrania.
