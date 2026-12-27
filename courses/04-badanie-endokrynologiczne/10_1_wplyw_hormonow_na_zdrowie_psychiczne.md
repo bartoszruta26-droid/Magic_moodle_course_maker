@@ -102,6 +102,31 @@ W 30 fikcyjnych rekordach 20 zawiera datowany opis przebiegu, 18 opis funkcjonow
 [4]: https://www.nice.org.uk/guidance/ng23/chapter/Recommendations
 [5]: https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=10
 
+## 7.2. Pracownia E. Zdrowie psychiczne i PCOS w perspektywie całościowej
+
+[Międzynarodowe wytyczne dotyczące PCOS z 2023 r., sekcja 2.2][6] wskazują zwiększone obciążenie objawami depresyjnymi w populacji dorosłych i nastolatek z PCOS oraz potrzebę właściwego przesiewu. W odniesieniu do dorosłych omawiają także przesiew objawów lękowych. Ocenę powinny prowadzić kompetentne osoby z użyciem odpowiednio zwalidowanych narzędzi. Nie oznacza to, że każda osoba z PCOS ma depresję, że zaburzenia nastroju zawsze wynikają z konkretnego hormonu lub że sam dodatni wynik przesiewu oznacza rozpoznanie. Wytyczna podkreśla także, że nie ustalono optymalnego uniwersalnego odstępu pomiędzy kolejnymi przesiewami. W fikcyjnych przypadkach nie wyznaczamy harmonogramów dla rzeczywistych osób.
+
+Przy ocenie funkcjonowania znaczenie mają również indywidualne priorytety, doświadczenia społeczne, dostęp do opieki i możliwe stygmatyzujące komunikaty. Nie sprowadzamy osoby do parametrów hormonalnych, masy ciała, wyglądu lub płodności. Nie prowadzimy prowadzącej do zawstydzenia rozmowy o zdrowiu. Pytanie osoby o pomoc w odniesieniu do samopoczucia wymaga uwzględnienia jej własnych potrzeb, także gdy różnią się od priorytetów przyjętych przez zespół.
+
+### Stacja E1. Dwie różne perspektywy
+
+W fikcyjnej karcie zapisano, że dokumentacja zawiera rozpoznanie PCOS, natomiast osoba wskazuje trudności w codziennym funkcjonowaniu. Drugi dokument zawiera tylko wyniki badań laboratoryjnych. Uczestnik odróżnia problem endokrynologiczny, zgłoszoną potrzebę psychologiczną i nieustalone wnioski. Nie wypełnia kwestionariusza na podstawie domysłów i nie ocenia prawdziwych osób.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HP13 | Rozpoznanie PCOS utożsamiono z rozpoznaniem depresji. | Rozdzielić ryzyko w populacji od indywidualnych rozpoznań. |
+| HP14 | Brak wpisu o nastroju uznano za brak dolegliwości. | Zachować brak danych. |
+| HP15 | Narzędzie dla dorosłych przeniesiono bez weryfikacji na nastolatkę. | Sprawdzić populację i walidację, nie wykonywać oceny samodzielnie. |
+| HP16 | Rozmowa o wyglądzie zastępuje relację o codziennych potrzebach. | Przywrócić perspektywę osoby i szacunek. |
+| HP17 | Wysoki odsetek objawów w badaniu uznano za dowód jednego mechanizmu hormonalnego. | Oddzielić współwystępowanie od etiologii. |
+| HP18 | Fikcyjna karta opisuje bezpośrednie zagrożenie samobójcze. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc 112/999, nie czekać na konsultację endokrynologiczną. |
+
+### Stacja E2. Samoocena
+
+Przygotuj trzyzdaniowy modelowy przekaz, który zachowuje rozpoznanie z dokumentacji, aktualną potrzebę i potrzebę właściwej oceny, bez przyczynowych twierdzeń. Po dwa punkty za każdą kartę, cztery za neutralny język oraz wskazanie ograniczenia. H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
+[6]: https://www.monash.edu/__data/assets/pdf_file/0003/3379521/Evidence-Based-Guidelines-2023.pdf#page=32
+
 ## 8. Bibliografia (Vancouver)
 
 1. NICE. Thyroid disease: assessment and management. NG145. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
@@ -111,4 +136,6 @@ W 30 fikcyjnych rekordach 20 zawiera datowany opis przebiegu, 18 opis funkcjonow
 
 5. NICE. Depression in adults: treatment and management. NG222, 1.2.2–1.2.7. [EN][5], odczyt 27.12.2026. Odsyłacz bez reprodukcji.
 
-Źródła sprawdzono 24.12.2026. Materiał do recenzji klinicznej oraz próby importu Moodle. Nie wykonano rzeczywistych badań ani leczenia.
+6. Monash University et al. International Evidence-based Guideline for the Assessment and Management of Polycystic Ovary Syndrome 2023, sekcja 2.2. [EN][6], odczyt 27.12.2026; bez reprodukcji dokumentu.
+
+Źródła sprawdzono 24 i 27.12.2026. Materiał do recenzji klinicznej oraz próby importu Moodle. Nie wykonano rzeczywistych badań ani leczenia.
