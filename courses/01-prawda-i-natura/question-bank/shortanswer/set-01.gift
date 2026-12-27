@@ -1,5 +1,5 @@
 // Prawda i Natura — bank shortanswer, zestaw 01.
-// Autorskie pytania z krótką odpowiedzią, scenariusze fikcyjne, 20 pytań.
+// Autorskie pytania z krótką odpowiedzią, scenariusze fikcyjne, 28 pytań.
 // Oceniają rozumienie pojęć i proste obliczenia, nie przekonania religijne ani wartość osoby.
 // Odpowiedzi alternatywne zawężono do jednoznacznych form; inne odpowiedzi uczciwie uzasadnione wymagają oceny prowadzącego.
 // Źródła: KKK 1951–1960 i 2465–2470, Fides et ratio (1998), PDPC art. 1, 3, 18, 19 i 29.
@@ -8,6 +8,8 @@
 // https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
 // https://www.un.org/about-us/universal-declaration-of-human-rights
 // Dokumentacja GIFT: https://docs.moodle.org/en/GIFT_format
+// Dodatkowe źródło KKK 1939–1942: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.index.html
+// Dokumentację GIFT i odnośniki KKK dotyczące nowych pytań odczytano 27.12.2026.
 // Import i sprawdzenie sposobu dopasowywania odpowiedzi w Moodle pozostają otwarte.
 
 ::PN-SA-01 Metryka dokumentu::[plain]Student odnajduje dwa wydania tego samego tekstu filozoficznego. Chce podać element metryki wskazujący rok lub dzień wydania. Jak nazywa się ten element? {
@@ -149,4 +151,65 @@
 =dialogiem
 =dialog filozoficzny
 ####Dialog pozwala szukać prawdy i wspólnego dobra z zachowaniem różnic, a nie wymusza przyjęcia poglądu.
+}
+
+::PN-SA-21 Źródło własnych słów::[plain]Uczestnik porównuje artykuł prasowy streszczający encyklikę z opublikowaną przez Stolicę Apostolską treścią samej encykliki. Jak nazywa dokument źródłowy względem relacji opisującej jego zawartość? Odpowiedz dwoma słowami. {
+=źródło pierwotne
+=zrodlo pierwotne
+=źródło bezpośrednie
+=zrodlo bezposrednie
+####Pierwotność dotyczy postawionego pytania badawczego. W tym przypadku badamy treść encykliki, nie opinię prasową o niej. Metryka i kontekst dokumentu pozostają istotne.
+}
+
+::PN-SA-22 Zakres twierdzenia::[plain]W fikcyjnym badaniu dwie z trzech osób w grupie A wybrały odpowiedź dodatnią. Autor na tej podstawie orzeka o przekonaniach całego kraju. Jak nazywa się błąd polegający na rozciągnięciu wniosku poza uzasadniony zakres? Podaj nazwę błędu. {
+=nieuprawnione uogólnienie
+=nieuprawnione uogolnienie
+=pochopne uogólnienie
+=pochopne uogolnienie
+=nadmierne uogólnienie
+=nadmierne uogolnienie
+####Mała niereprezentatywna grupa nie pozwala wnioskować o całej populacji. Można natomiast opisać dane z tej grupy i zakres pomiaru.
+}
+
+::PN-SA-23 Zależność oceniającego::[plain]Osoba wybierająca dostawcę szkolnych materiałów otrzymuje bezpośrednie wynagrodzenie od jednego z kandydatów. Jak nazywa się sytuacja, w której osobisty interes może wpływać na bezstronność decyzji? {
+=konflikt interesów
+=konflikt interesow
+####Sama obecność konfliktu nie dowodzi popełnienia nadużycia, ale uzasadnia ujawnienie istotnej zależności właściwemu podmiotowi i zastosowanie zasad transparentnego zarządzania konfliktem.
+}
+
+::PN-SA-24 Solidarność społeczna::[plain]Grupy o różnych dochodach wspólnie opracowują sposób ograniczenia wykluczenia sąsiadów z edukacji i dostępu do podstawowych usług. Jaką zasadę społeczną opisaną w KKK 1939–1942 ilustruje to działanie? Podaj jeden rzeczownik. {
+=solidarność
+=solidarnosc
+####Solidarność dotyczy odpowiedzialności za innych i sprawiedliwych warunków społecznych, nie tylko doraźnego przekazania środków. Nie wymaga przyjęcia jednolitych poglądów.
+}
+
+::PN-SA-25 Mianownik odsetka::[plain]W fikcyjnym sondażu zaproszono 50 osób, odpowiedziało 40, a 30 z odpowiadających poparło propozycję. Jakim terminem matematycznym określamy liczbę 40 we wskaźniku poparcia wśród odpowiadających? {
+=mianownik
+=mianownikiem
+####Dla udziału wśród odpowiadających dzielimy 30 przez 40, a dla udziału wśród wszystkich zaproszonych dzielimy 30 przez 50. To różne wskaźniki i trzeba je jasno nazwać.
+}
+
+::PN-SA-26 Poparcie w grupie::[plain]W fikcyjnym warsztacie 30 spośród 40 odpowiadających poparło propozycję. Jaki procent odpowiadających wyraził poparcie? Podaj liczbę lub liczbę ze znakiem procenta. {
+=75
+=75 procent
+=75%
+=75 %
+=siedemdziesiąt pięć procent
+####30 podzielone przez 40 daje 0,75, czyli 75 procent. Nie jest to odsetek wszystkich zaproszonych ani miara wartości poglądu.
+}
+
+::PN-SA-27 Uczciwość wypowiedzi::[plain]Osoba opisuje rzetelnie fakty, nie przedstawia niepotwierdzonych przypuszczeń jako pewników i unika dwuznaczności służącej oszustwu. Jakiej cnocie odnoszącej się do mówienia prawdy odpowiada ten opis w KKK 2468? Podaj jedno słowo. {
+=prawdomówność
+=prawdomownosc
+=szczerość
+=szczerosc
+####Rzetelność wypowiedzi służy relacji z innymi. Nie oznacza obowiązku ujawniania każdej prywatnej informacji; zakres ujawnienia pozostaje odrębnym pytaniem.
+}
+
+::PN-SA-28 Zmiana perspektywy::[plain]W dyskusji uczestnik podaje w czym zgadza się z argumentem rozmówcy, po czym wskazuje jego ograniczenie bez oceniania wartości osoby. Który element własnej wypowiedzi wskazuje, dlaczego jego wniosek jest uzasadniony? Podaj rzeczownik oznaczający przedstawienie racji dla wniosku. {
+=uzasadnienie
+=uzasadnieniem
+=argumentacja
+=argumentacją
+####Uzasadnienie pokazuje przejście od danych i przesłanek do wniosku. Ocena argumentu nie jest oceną godności ani przekonań autora.
 }
