@@ -88,9 +88,39 @@ Przygotuj trzy kartoniki z opisami relacji przestrzennych. Nie rysuj anatomiczne
 
 W 24 fikcyjnych kartach 18 zawiera legendę torebki, 16 oznaczenie warstwy maziowej, 12 obie informacje. Udziały to 75%, 66,7% i 50%. Co najmniej jedno: 22/24 (91,7%), dwie karty nie mają żadnego. To miary dokumentacji schematu, nie anatomii osoby. Własny podpis powinien zawierać źródło, zakres i niewiadomą. Oceniaj dwoma punktami każdą kartę, czterema punkty rachunkowe i dwoma zrozumienie ograniczeń. Istniejący interaktywny H5P pozostaje powiązany z wcześniejszym warsztatem; nowe karty stanowią rozszerzenie tekstowe.
 
+### Stacja I. Organizacja włókien tkanki łącznej
+
+W [OpenStax 4.3](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects) [3] przedstawiono różne sposoby ułożenia włókien tkanki łącznej. Gęsta tkanka łączna o uporządkowanym przebiegu włókien jest charakterystyczna między innymi dla wielu więzadeł i ścięgien. Włókna kolagenowe uczestniczą w przenoszeniu obciążeń, a ich rozmieszczenie wiąże się z właściwościami mechanicznymi określonej tkanki. Oprócz kolagenu znaczenie mają inne składniki macierzy, komórki i organizacja przestrzenna. Torebka stawowa pełni rolę złożonej osłony, nie jest pojedynczym jednorodnym pasmem. Nie należy traktować rysunku histologicznego jako bezpośredniego modelu wytrzymałości konkretnego stawu.
+
+| Modelowe pojęcie | Co przedstawia schemat | Czego nie rozstrzyga |
+|---|---|---|
+| Pęczki włókien | Umowny kierunek uporządkowania | Rzeczywistej wartości naprężenia |
+| Macierz zewnątrzkomórkowa | Kontekst organizacji tkanki | Indywidualnego stanu po urazie |
+| Warstwa włóknista | Element torebki stawowej | Pełnego mechanizmu stabilizacji |
+| Układ dynamiczny | Współudział mięśni i ścięgien | Siły lub jakości ruchu konkretnej osoby |
+
+Prowadzący przekazuje dwie abstrakcyjne ilustracje, jedną z równoległymi liniami i drugą z liniami przebiegającymi w różnych kierunkach. Nie testuje się wytrzymałości materiałów ani rzeczywistych tkanek. Uczestnik rozpoznaje sposób ułożenia linii i przypisuje mu opis w legendzie, a następnie wymienia czynniki, których model nie uwzględnia. Nie oblicza siły potrzebnej do uszkodzenia struktury.
+
+### Stacja J. Sześć kart z anatomii i granic wnioskowania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| WT13 | Dwie struktury zawierają kolagen i zostały uznane za identyczne. | Odróżnić skład, organizację, lokalizację i funkcję. |
+| WT14 | Długość strzałki na rysunku uznano za wartość obciążenia. | To symbol, brak jednostki i pomiaru. |
+| WT15 | Przekrój tkanki ma nieznaną orientację. | Nie przypisywać kierunku włókien w trzech wymiarach. |
+| WT16 | Model przedstawia ścięgno, tekst nazywa je więzadłem. | Zweryfikować funkcję i strukturę w źródle. |
+| WT17 | Z podręcznikowej budowy wyprowadzono rokowanie po urazie. | Model nie rozstrzyga stanu klinicznego i przebiegu. |
+| WT18 | Uczestnik chce sprawdzić właściwości na stawie kolegi. | Zaniechać prób, wrócić do analizy kart. |
+
+### Stacja K. Legenda i skala
+
+W fikcyjnych materiałach jeden diagram ma opis „model pojęciowy”, a drugi skalę liniową, lecz żaden nie dotyczy konkretnego żywego stawu. Zespół ma wskazać, co wynika z metryki, a co z niej nie wynika. Uczestnik nie dokonuje przeliczeń na właściwości tkanek ani nie planuje obciążeń. W 24 kartach 17 opisuje kierunek, 15 nazwę modelu, 12 oba pola. Udziały to 70,8%, 62,5%, 50%, co najmniej jedno 20/24 (83,3%). Cztery karty nie mają żadnego. To audyt ilustracji, nie miernik zdrowia. Wcześniejszy H5P pozostaje powiązany z warsztatem stabilności; nowe stacje stanowią rozszerzenie tekstowe.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 9.4 Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-4-synovial-joints), EN.
 2. OpenStax. [9.6 Anatomy of Selected Synovial Joints](https://openstax.org/books/anatomy-and-physiology-2e/pages/9-6-anatomy-of-selected-synovial-joints), EN. Linki do ilustracji u wydawcy, CC BY-NC-SA 4.0, bez reprodukcji grafik.
+
+3. OpenStax. [Anatomy and Physiology 2e, 4.3 Connective Tissue Supports and Protects](https://openstax.org/books/anatomy-and-physiology-2e/pages/4-3-connective-tissue-supports-and-protects), EN, CC BY-NC-SA 4.0, wyłącznie odsyłacz do wydawcy.
 
 Odczytano 27.12.2026. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
