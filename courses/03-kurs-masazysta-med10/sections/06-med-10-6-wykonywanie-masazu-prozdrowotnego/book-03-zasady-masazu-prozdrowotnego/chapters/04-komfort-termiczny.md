@@ -1,55 +1,36 @@
 # 6.3.3. Komfort termiczny
 
-*Rozdział szczegółowy (podrozdział) tematu 6.3 — Zasady masażu prozdrowotnego*
+**Status:** roboczy materiał edukacyjny, nie państwowa kwalifikacja zawodowa. Oficjalna informacja MEN o zawodzie technik masażysta wskazuje, że MED.10 nie uzyskuje się poprzez KKZ; zob. [informator MEN](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf) i [ZPE – drogi do zawodu](https://zpe.gov.pl/a/drogi-do-zawodu/DrwXBZypR). Nazwa i status kursu wymagają weryfikacji przed publikacją. Zajęcia na kartach fikcyjnych, bez dotykania uczestników, stosowania ciepła, badania rzeczywistych osób lub dzielenia się wrażliwymi danymi. Recenzja kliniczna i prawna otwarta.
 
 ## Dlaczego to ważne
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Komfort termiczny jest odczuciem zależnym od indywidualnych cech oraz otoczenia. Nie zastępuje oceny bezpieczeństwa oddziaływania temperatury; przy zaburzeniach czucia zgłoszenie komfortu może nie odzwierciedlać zagrożenia urazem. Nie uczymy stosowania urządzeń termicznych bez właściwego nadzoru, nie podajemy arbitralnych temperatur, czasu ekspozycji ani domowych prób. Warunki pomieszczenia nie są leczeniem.
 
-## Istota zagadnienia — ujęcie systematyczne
+## Warsztat na kartach fikcyjnych
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Na schemacie pomieszczenia (papier, bez urządzeń) wypisz źródła informacji, potrzeby i braki. Sprawdź czy zapis uwzględnia dostępność, możliwość odmowy i profesjonalną ocenę ryzyka.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| Z3.1 | Osoba chce zmienić warunki pomieszczenia. | Odnotować preferencję, nie interpretować jako rozpoznania. |
+| Z3.2 | Nie można wiarygodnie przekazać odczuć ciepła. | Nie traktować tego jako akceptacji ekspozycji. |
+| Z3.3 | Termometr pomieszczenia ma wskazanie sprzed tygodnia. | Nie opisywać jako aktualnego pomiaru. |
+| Z3.4 | Karta obiecuje bezpieczeństwo na podstawie komfortu. | Oddzielić odczucie od oceny ryzyka. |
+| Z3.5 | Dwie osoby mają odmienne preferencje. | Nie przewidywać ich stanu zdrowia. |
+| Z3.6 | Pojawiło się nagłe pogorszenie w modelu. | Przerwać planowe czynności, zapewnić właściwą pomoc. |
 
-## Metodyka postępowania — krok po kroku
+## Kryteria i dokumentacja
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Po 1 punkcie za rozpoznanie ograniczenia i 1 za adekwatną odpowiedź, maksymalnie 12. Błędy krytyczne: ignorowanie zagrożenia, wywieranie nacisku, nieuprawnione rozpoznanie lub użycie danych rzeczywistej osoby. W zapisie odróżnij fakt, niepewność, źródło i dalszą odpowiedzialność. Odpowiedzi omawia się na kartach, nie odtwarza na uczestnikach. Cel 2500–3500 słów; bieżąca wersja skorygowana przyrostowo.
 
-## Scenariusz sytuacyjny (studium przypadku)
+[H5P tematu 6.3](../h5p/6_3_mapa_zgody_i_bezpieczenstwa.h5p) — tekstowa alternatywa powyżej, test Moodle otwarty.
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+## Źródła
 
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Komfort termiczny. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+- [NCCIH – Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) (EN): ograniczenia dowodów i ryzyko, szczególnie przy intensywnych technikach lub podatności na uraz.
+- [Pacjent.gov.pl – Prawa każdego pacjenta](https://pacjent.gov.pl/prawa-kazdego-pacjenta-bez-dyskryminacji) (PL): godność, intymność, informacja i prywatność.
+- [Pacjent.gov.pl – Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke) (PL): sytuacje nagłego zagrożenia i numery 112/999.
+- [MEN – Technik masażysta 325402](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf) (PL), s. 14: odrębna ścieżka uzyskania kwalifikacji.
+Odczyt 27.12.2026. Odsyłacze publiczne, bez kopiowania obcych materiałów.
 
 <!-- subch-v2 -->

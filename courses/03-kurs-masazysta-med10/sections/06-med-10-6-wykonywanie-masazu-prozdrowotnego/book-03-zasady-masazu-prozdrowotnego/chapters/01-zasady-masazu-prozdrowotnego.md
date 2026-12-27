@@ -1,114 +1,109 @@
 # 6.3. Zasady masażu prozdrowotnego
 
-## Wprowadzenie
+**Status:** roboczy materiał edukacyjny, nie państwowa kwalifikacja zawodowa. Oficjalna informacja MEN o zawodzie technik masażysta wskazuje, że MED.10 nie uzyskuje się poprzez KKZ; zob. [informator MEN](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf) i [ZPE – drogi do zawodu](https://zpe.gov.pl/a/drogi-do-zawodu/DrwXBZypR). Nazwa i status kursu wymagają weryfikacji przed publikacją. Zajęcia na kartach fikcyjnych, bez dotykania uczestników, stosowania ciepła, badania rzeczywistych osób lub dzielenia się wrażliwymi danymi. Recenzja kliniczna i prawna otwarta.
 
-Moduł obejmuje masaż prozdrowotny: masaż relaksacyjny, kosmetyczny twarzy, głowy, stóp i dłoni, bańką chińską oraz działania edukacyjne i popularyzację zachowań prozdrowotnych.
+## Wprowadzenie i cele
 
-Temat „6.3. Zasady masażu prozdrowotnego” realizuje 10 zagadnień szczegółowych ze spisu treści kursu. Opanowanie ich jest warunkiem zaliczenia modułu i niezbędnym przygotowaniem do części praktycznej egzaminu potwierdzającego kwalifikację MED.10.
-
-## Cele szczegółowe — po tym temacie uczestnik potrafi:
-
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **6.3.1 6.3.1. Wywiad i zgoda**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **6.3.2 6.3.2. Ocena przeciwwskazań**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **6.3.3 6.3.3. Komfort termiczny**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **6.3.4 6.3.4. Intymność i okrycie**.
-- Stosujesz zdobytą wiedzę w planowaniu działania, uwzględniając przeciwwskazania i granice kompetencji — **6.3.5 6.3.5. Muzyka, oświetlenie, zapach — bez manipulacji**.
-- Oceniasz jakość własnego wykonania według check-listy i formułujesz plan doskonalenia — **6.3.6 6.3.6. Tempo i siła dostosowane do oczekiwań**.
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **6.3.7 6.3.7. Komunikacja: zapowiedź dotyku**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **6.3.8 6.3.8. Prawo do przerwania**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **6.3.9 6.3.9. Brak ocen moralnych ciała**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **6.3.10 6.3.10. Profesjonalny dystans i życzliwość**.
+Rozdział zbiorczy obejmuje dziesięć zagadnień zgodnych z istniejącym spisem. Celem jest odróżnienie zgody, potrzeb osoby, bezpieczeństwa, zakresu kompetencji i ochrony intymności. Zastąpiono ogólnikowe instrukcje i niezweryfikowane parametry praktyką dokumentacyjną. Nie jest to procedura kliniczna ani substytut nadzoru zawodowego.
 
 ## Zagadnienia szczegółowe
 
 ### 6.3.1. Wywiad i zgoda
 
-Dokumentacja masażysty: karta pacjenta (wywiad, przeciwwskazania, kwalifikacja), karta zabiegowa (czas, techniki, reakcje), zgody (zabieg, RODO), skierowania i karty zdarzeń niepożądanych. Standard: wpisy niezwłoczne, czytelne, datowane, podpisane; przechowywanie zabezpieczone; prawo pacjenta do kopii (ustawa o prawach pacjenta). To nie formalność— to obrona dobra pacjenta i Ciebie samego.
+Zbieranie niezbędnych informacji, dobrowolny zakres zgody, zapis i prawo do zmiany decyzji.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+**Karta modelowa:** Osoba zgadza się na rozmowę, ale nie na dotyk. Zaznacz różnicę i nie inicjuj czynności.
+
+[Podrozdział](02-wywiad-i-zgoda.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.2. Ocena przeciwwskazań
 
-Masaż stawowy (arthrum massage): pracy torebki, więzadeł i mięśni okołostawowych; techniki: głaskanie kierunkowe, rozcieranie okrężne wokół szpary, delikatne trakcje TYLKO po szkoleniu i przy braku przeciwwskazań. Ostry wysięk, gorąca opuchnięty staw = przeciwwskazanie miejscowe. Stawy endoprotezowane: żadnych manipulacji rotacyjnych ponad fizjologiczny zakres, informacja o typie protezy w karcie.
+Nie rozstrzygamy stanu zdrowia lub bezpieczeństwa samodzielnie na podstawie listy. Braki i nowe objawy kierujemy do odpowiedniej profesjonalnej oceny; w nagłym zagrożeniu natychmiast pomoc.
 
-Reakcje pacjenta w trakcie zabiegu — monitoring i decyzje: prawidłowe: ciepło, przekrwienie różowe, rozluźnienie oddechu, senność, ULGA. Ostrzegawcze: ból >4, zimno/dreszcz, bladłość, nudności (hipotonia), tachykardia, zawrót, płacz/irytacja (przebodźcowanie), wysypka/świąd (alergia preparatu!), duszność. Alarmowe: ból w klatce, asymetria neuro, obrzęk łydki bolesny → STOP + E.1–E.15 + 112 wg potrzeby. Procedura: przerwij bodziec, pozycjabezpieczna, ocena ABC, woda/ciepło, obserwacja 10–15 min, dokumentacja (co, kiedy, wartość, reakcja), decyzja o kontynuacji/odwołaniu, informacja lekarza przy wsk. Ćwiczenia symulacyjne semestralnie. Reakcja to dana, nie wina pacjenta — ucz się jej czytać.
+**Karta modelowa:** W karcie nagły silny ból w klatce i duszność. Nie prowadź zabiegu, natychmiast 112/999.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Podrozdział](03-ocena-przeciwwskazan.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.3. Komfort termiczny
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Preferencja temperatury nie jest kwalifikacją do ogrzewania; nie wyznaczamy uniwersalnej temperatury, czasu ani bezpiecznej tolerancji.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+**Karta modelowa:** Osoba zgłasza trudność w ocenie ciepła. Nie stosuj ekspozycji termicznej jako próby bezpieczeństwa.
+
+[Podrozdział](04-komfort-termiczny.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.4. Intymność i okrycie
 
-Ochrona intymności w gabinecie: drzwi zamknięte i zakomunikowane („nikt nie wejdzie”), okrycie całego ciała poza obrabianym rejonem (ręcznik „drzwi” przy pośladku/kolanach), zapowiedź każdej zmiany obszaru pracy, obecność osoby towarzyszącej na żądanie (lub asysty pracownika przy zabiegach wrażliwych), brak zdjęć/rejestracji bez pisemnej zgody z celem i okresem, kulturа słów (nazwy anatomiczne, nie żarty seksualizujące). Grupy szczególnie chronione: małoletni (obecność opiekuna, zasady dotyku „public zone only”), osoby po traumie seksualnej (prawo do zatrzymania, kobieta-terapeutka na żądanie), kultury wrażliwe na nagość. Złamanie zaufania = trauma i odpowiedzialność prawna. Intymność to dar — składany w twoje ręce.
+Uzgodnij zakres, dostępność, ochronę prywatności i potrzebę wsparcia zgodnie z zasadami placówki. Nie zakładaj zgody na zdjęcia, dotyk lub ujawnianie danych.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+**Karta modelowa:** Osoba prosi o prywatność. Zapewnij adekwatne warunki bez gwarancji, których nie możesz spełnić.
+
+[Podrozdział](05-intymnosc-i-okrycie.md) — wersja z audytem bezpieczeństwa.
 
 ### 6.3.5. Muzyka, oświetlenie, zapach — bez manipulacji
 
-Granice kompetencji masażysty: oceniasz potrzeby zabiegowe, NIE rozpoznajesz chorób; rekomendujesz konsultację, NIE zmieniasz leczenia; dbasz o autonomię klienta (informowana zgoda, prawo przerwania zabiegu w każdej chwili, obecność osoby towarzyszącej gdy chce). Piękno zawodu: dotyk jako służba— czysty intencyjnie, profesjonalny technicznie, sprawiedliwie dostępny dla każdego niezależnie od ceny usługi.
+Neutralne warunki i możliwość odmowy bodźców; nie przypisuj efektów leczniczych muzyce albo zapachowi.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+**Karta modelowa:** Osoba nie życzy sobie zapachu; nie wymuszaj ekspozycji.
+
+[Podrozdział](06-muzyka-oswietlenie-zapach-bez-manipulacji.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
 
 ### 6.3.6. Tempo i siła dostosowane do oczekiwań
 
-Ocena urazu należy do lekarza (badanie fizykalne ± RTG/USG/MRI). Masażysta rozpoznaje CZERWONE FLAGI: deformacja, brak możliwości obciążenia, narastający obrzęk, krwiak, podejrzenie uszkodzenia więzadłowego → unieruchomienie, chłodzenie, skierowanie. Masować zaczynamy dopiero po zagojeniu/zrostaniu i zgodzie lekarza — najpierw okolica proksymalna i dystalna, potem tkanki bliznowate wg procedur.
+Preferencje nie zastępują kompetentnej kwalifikacji i nadzoru. Nie zalecamy parametrów ani technik w tym materiale.
 
-Pierwsza pomoc urazowa: krwotok — ucisk bezpośredni, w razie potrzeby opaska uciskowa, uniesienie kończyny; rana — płukanie solą fizjologiczną, jałowy opatrunek, nie usuwać ciał wbitych; złamanie lub podejrzenie urazu — immobilizacja w zastanej pozycji (szyny, temblaki, poduszki), chłodzenie przez tkaninę 10–20 min, ewakuacja lub PRM zależnie od ciężkości; oparzenie — chłodzić letnią bieżącą wodą min. 20 min, nie nakładać tłuszczów, luźny jałowy opatrunek; zmiażdżenie — ryzyko zespołu zmiażdżenia, pilna pomoc. Zasada ogólna: nie prostuj, nie badaj „na siłę”, nie podawaj leków.
+**Karta modelowa:** Osoba prosi o większą siłę pomimo zgłoszenia bólu. Nie traktuj bólu jako dowodu skuteczności.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Podrozdział](07-tempo-i-sila-dostosowane-do-oczekiwan.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
 
 ### 6.3.7. Komunikacja: zapowiedź dotyku
 
-Komunikacja zawodowa: język prosty (max. 1 nowe pojęcie + wyjaśnienie), aktywne słuchanie (parafraza, pytania otwarte), informacja zwrotna o odczuciach („proszę mówić: za mocno / dobrze”), kulturowa wrażliwość (dotyk, skromność, płeć terapeuty). Bariera językowa: tłumacz/rysunki/piktogramy; w module języka obcego— standardowe frazy zabiegowe PL/EN/DE.
+Zapowiedź i zrozumienie są odrębne od zgody; nie przypisuj automatycznych efektów fizjologicznych.
 
-Dotyk: mechanoreceptory skóry — Merkla (ciśnienie i tekstura, wolna adaptacja), Meissnera (ruch/suwak, szybka adaptacja), Paciniego (wibracja 200–300 Hz), Ruffiniego (rozciąganie, temperatura), wolne zakończenia nerwowe (ból, temperatura, świąd). Osobną kategorię stanowi dotyk afektywny (włókna C-tactile) — optymalnie pobudzany powolnym głaskaniem (~3 cm/s, temperatura zbliżona do skóry), co neurobiologicznie wiąże się z przyjemnością i poczuciem opieki (istotne w pracy z dziećmi, seniorami, osobami samotnymi). Propriocepcja: wrzeciona, narządy Golgiego, receptory torebkowe, błędnik (równowaga). Masaż dostarcza bodźców poprawiających kontrolę motoryczną i obraz ciała (body image) — wykorzystywane w integracji sensorycznej i po amputacjach (wspomaganie terapii lustra).
+**Karta modelowa:** Osoba nie potwierdziła zrozumienia planu. Wstrzymaj działanie.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Podrozdział](08-komunikacja-zapowiedz-dotyku.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
 
 ### 6.3.8. Prawo do przerwania
 
-Uszkodzenia nerwów obwodowych (parkinsonizm, stwardnienie rozsiane, porażenie pp.) wymagają indywidualnej kwalifikacji lekarskiej. Masaż: normalizuje napięcie mięśni (spastyczność — techniki wolne, hamujące; wiotkie — pobudzające, oklepywanie), poprawia trofikę tkanek unaczynionych zniesionymi nerwami, wspiera propriocepcję. UWAGA: przy zaburzeniach czucia klient nie zgłosi bólu — siła nacisku musi być asekuracyjnie niska.
+Osoba może wycofać zgodę; nie uzależniaj przerwania od płatności, bólu lub rozpoznania.
 
-Dotyk: mechanoreceptory skóry — Merkla (ciśnienie i tekstura, wolna adaptacja), Meissnera (ruch/suwak, szybka adaptacja), Paciniego (wibracja 200–300 Hz), Ruffiniego (rozciąganie, temperatura), wolne zakończenia nerwowe (ból, temperatura, świąd). Osobną kategorię stanowi dotyk afektywny (włókna C-tactile) — optymalnie pobudzany powolnym głaskaniem (~3 cm/s, temperatura zbliżona do skóry), co neurobiologicznie wiąże się z przyjemnością i poczuciem opieki (istotne w pracy z dziećmi, seniorami, osobami samotnymi). Propriocepcja: wrzeciona, narządy Golgiego, receptory torebkowe, błędnik (równowaga). Masaż dostarcza bodźców poprawiających kontrolę motoryczną i obraz ciała (body image) — wykorzystywane w integracji sensorycznej i po amputacjach (wspomaganie terapii lustra).
+**Karta modelowa:** Osoba mówi stop podczas ćwiczeniowej rozmowy. Uszanuj decyzję, bez nacisku.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Podrozdział](09-prawo-do-przerwania.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
 
 ### 6.3.9. Brak ocen moralnych ciała
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Nie wartościuj wyglądu, nie przypisuj mu diagnoz ani cech charakteru.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+**Karta modelowa:** Fikcyjna notatka zawiera pogardliwy komentarz. Zastąp go istotnym neutralnym faktem.
+
+[Podrozdział](10-brak-ocen-moralnych-ciala.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
 
 ### 6.3.10. Profesjonalny dystans i życzliwość
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Życzliwość nie oznacza naruszania granic; nie obiecuj efektów ani osobistej relacji.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+**Karta modelowa:** Osoba pyta o gwarancję poprawy. Wyjaśnij ograniczenia, bez obietnicy.
+
+[Podrozdział](11-profesjonalny-dystans-i-zyczliwosc.md) — wcześniejsza treść oczekuje dalszego szczegółowego audytu; nie stosuj jej jako procedury klinicznej.
 
 ## Bezpieczeństwo i etyka
 
-- Przed przystąpieniem do działania zweryfikuj występowanie przeciwwskazań (bezwzględnych i względnych) — w razie wątpliwości skonsultuj się z lekarzem kierującym.
-- Działaj wyłącznie w granicach kompetencji masażysty: nie rozpoznajesz chorób, nie stawiasz rozpoznań i nie modyfikujesz zaleceń lekarskich na własną rękę.
-- Stosuj zasady aseptyki i antyseptyki oraz higieny stanowiska pracy zgodnie z procedurami zakładowymi (załącznik I).
-- Szanuj godność, prywatność i autonomię klienta: uzyskaj świadomą zgodę, dbaj o poufność danych i komfort termiczny podczas zabiegu.
+Nie stosujemy technik, nacisku ani ciepła na uczestnikach. W razie nagłego zagrożenia zdrowia lub życia przerwij planowe czynności i zapewnij natychmiastową pomoc 112/999. Nie zastępuj ratowania podawaniem płynów, czekaniem na określony czas, próbą masażu lub formularzem. Potrzeba konsultacji nie jest automatycznym przypisaniem rozpoznania.
 
-## Podsumowanie
+## H5P i kontrola wiedzy
 
-Temat 6.3 wiąże wiedzę teoretyczną z praktyką manualną. Regularne powtarzanie materiału, ćwiczenia w parach oraz rzetelna samoocena według check-list (załącznik F) prowadzą do biegłości, która służy realnemu dobru drugiego człowieka — zgodnie z zasadą „primum non nocere”.
+[H5P: mapa zgody, ryzyka, komfortu i prywatności](../h5p/6_3_mapa_zgody_i_bezpieczenstwa.h5p): autorska klik. infografika, cztery etapy, trzy zadania i GIF 4 klatki/3,2 s. Tekstowa alternatywa: karty powyżej. Grafiki opracowane na potrzeby kursu 27.12.2026, bez obcych fotografii i muzyki. Pakiet wymaga testu importu, renderowania oraz dostępności w Moodle.
 
-**Pytania utrwalające:**
+Wybierz cztery karty i określ ograniczenia, działanie organizacyjne i jego uzasadnienie. Każdy element 0–2 pkt, maksymalnie 24. Sygnały alarmowe lub cofnięcie zgody nie mogą być ignorowane. Zaliczenie ćwiczenia nie jest kwalifikacją.
 
-1. Omów zagadnienie: 6.3.1. Wywiad i zgoda.
-2. Omów zagadnienie: 6.3.2. Ocena przeciwwskazań.
-3. Omów zagadnienie: 6.3.3. Komfort termiczny.
-4. Omów zagadnienie: 6.3.4. Intymność i okrycie.
+## Źródła
 
-## Struktura rozdziału
-
-Szczegółowe opracowania zagadnień tego tematu znajdują się w podrozdziałach niniejszej książki (lista po lewej). Rozdział zbiorczy służy powtórce i przeglądowi programu.
+- [NCCIH – Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know) (EN): ograniczenia dowodów i ryzyko, szczególnie przy intensywnych technikach lub podatności na uraz.
+- [Pacjent.gov.pl – Prawa każdego pacjenta](https://pacjent.gov.pl/prawa-kazdego-pacjenta-bez-dyskryminacji) (PL): godność, intymność, informacja i prywatność.
+- [Pacjent.gov.pl – Kiedy wezwać karetkę](https://pacjent.gov.pl/kiedy-wezwac-karetke) (PL): sytuacje nagłego zagrożenia i numery 112/999.
+- [MEN – Technik masażysta 325402](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf) (PL), s. 14: odrębna ścieżka uzyskania kwalifikacji.
+Odczyt 27.12.2026. Odsyłacze publiczne, bez kopiowania obcych materiałów.
 
 <!-- subch-v1 -->
