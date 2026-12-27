@@ -158,6 +158,38 @@ Pracownia wykorzystuje neutralne karty organizacyjne bez danych pacjentów. W mo
 
 Przygotuj dwie wersje każdej karty: krótką ustną i czytelną pisemną, z identycznym sensem. Drugi uczestnik wskazuje, czy zachowano datę, warunek i status. Następnie zamieniacie role, nadal używając tylko modelowych informacji. Po dwa punkty za sześć kart oraz cztery za zgodność znaczenia obu wersji. Nie ocenia się akcentu ani osobistych doświadczeń językowych. H5P pozostaje powiązany z warsztatem, a dialogi można wykonać z czytnikiem ekranu.
 
+## 9. Pracownia G. Przekazanie ustalenia innemu pracownikowi
+
+W pracy zawodowej jasna rozmowa może stracić swój sens, jeżeli kolejna osoba otrzyma niepełną informację. W ćwiczeniu przekazujemy wyłącznie niekliniczne ustalenia organizacyjne z fikcyjnych kart: kto ma wyjaśnić daną sprawę, która wersja komunikatu jest aktualna i kiedy nastąpi ponowny kontakt. Metoda teach-back nie jest raportem o zgodzie na czynność. [AHRQ, TeamSTEPPS – Teach-Back][10] wskazuje, że również przy udziale tłumacza warto sprawdzić, czy przekazana informacja zachowała swój sens. [AHRQ, Key Strategies for Clear Communication][11] zaleca konkretne, zrozumiałe komunikaty oraz umożliwienie pytań. W modelowej karcie nie zapisujemy danych osobowych ani indywidualnych zaleceń zdrowotnych.
+
+### Stacja G1. Zmiana pracownika i aktualna wersja komunikatu
+
+| Angielski | Polski |
+|---|---|
+| The office received your question. | Biuro otrzymało Pana/Pani pytanie. |
+| A response is still pending. | Nadal czekamy na odpowiedź. |
+| This replaces the earlier message about the meeting. | Ta wiadomość zastępuje poprzednią informację dotyczącą spotkania. |
+| The language support request is still open. | Prośba o wsparcie językowe nadal oczekuje na realizację. |
+| Who should clarify this information? | Kto powinien wyjaśnić tę informację? |
+| Could you tell me what you expect to happen next? | Czy może Pan/Pani powiedzieć, czego spodziewa się w następnym kroku? |
+
+Role w warsztacie: osoba zainteresowana, pracownik przekazujący informację i obserwator. W pierwszej rundzie odczytajcie wersję A komunikatu; w drugiej prowadzący dodaje sprostowanie oznaczone wersją B. Obserwator sprawdza, czy uczestnicy rozpoznali zmianę i czy nie uznali wysłania odpowiedzi za potwierdzenie jej zrozumienia. Następnie zamiana ról.
+
+### Stacja G2. Sześć przypadków i rozwiązania
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JL25 | Biuro odnotowało pytanie, lecz pracownik mówi, że odpowiedź została udzielona. | Przywrócić rzeczywisty status: otrzymano pytanie, odpowiedź oczekiwana. |
+| JL26 | Na stanowisku są dwie różne wersje daty. | Oznaczyć wersje i zweryfikować obowiązujące ustalenie. |
+| JL27 | Przekaz między pracownikami zawiera tylko słowo „pilne”, bez wyjaśnienia. | Wyjaśnić kontekst i odpowiedzialność; rzeczywistego zagrożenia nie odraczać. |
+| JL28 | Osoba zapowiedziała, że zada pytanie później, ale zapis sugeruje rezygnację. | Rozróżnić odroczenie pytania od odmowy. |
+| JL29 | Potwierdzono organizację tłumaczenia, lecz nie odbyło się spotkanie. | Nie sugerować, że rozmowa już nastąpiła. |
+| JL30 | Obserwator uznał poprawny przekład za dowód udzielenia zgody. | Ocenić przekład osobno; nie wnioskować o zgodzie. |
+
+### Stacja G3. Kontrola kompletności przekazania
+
+W dziesięciu fikcyjnych przekazach osiem zawiera status sprawy, siedem odnotowaną osobę odpowiedzialną, sześć oba elementy. Kompletność obu wynosi 60%; co najmniej jednego 90%, a w jednym przekazie nie uwzględniono żadnego. Jest to ocena jakości zapisu, nie potwierdzenie realizacji sprawy. Po dwa punkty za sześć kart i cztery za obliczenia oraz wskazanie ograniczenia. Wersja pisemna i ustna pozostają równoważne; dotychczasowe H5P jest uzupełnione tym tekstowym ćwiczeniem, bez zmiany jego pliku.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej][1], PL.
@@ -183,5 +215,11 @@ Przygotuj dwie wersje każdej karty: krótką ustną i czytelną pisemną, z ide
 
 [8]: https://thinkculturalhealth.hhs.gov/clas/standards
 [9]: https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/
+
+10. AHRQ. [TeamSTEPPS: Teach-Back][10], EN.
+11. AHRQ. [Key Strategies for Clear Communication][11], EN.
+
+[10]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html
+[11]: https://www.ahrq.gov/health-literacy/improve/precautions/tool4a.html
 
 Odczyt 27.12.2026. Źródła linkowane, bez reprodukcji. Docelowo 2500–3500 słów podrozdziału; dalsze pogłębienie, niezależna recenzja i pilotaż otwarte.
