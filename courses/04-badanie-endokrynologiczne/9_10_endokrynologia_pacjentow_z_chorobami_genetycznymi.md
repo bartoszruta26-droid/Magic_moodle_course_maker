@@ -120,6 +120,31 @@ W 24 umownych raportach 18 zawiera datę, 15 zakres metody, a 12 obie rubryki. O
 
 [H5P: mapa raportu](h5p/09_10_mapa_raportu_genetycznego.h5p) łączy klikalne pola, krótką animację i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela D1 oraz EG1–EG6. Wynik ćwiczenia nie upoważnia do poradnictwa genetycznego. Ocena dodatkowa: dwa punkty za każdą kartę, cztery za obliczenia oraz nazwanie ograniczenia. Renderowanie i import Moodle pozostają nieprzetestowane.
 
+## 9. Pracownia E – predyspozycja, penetracja i zmienność cech
+
+Pojęcie penetracji wariantu odnosi się do odsetka osób z daną zmianą genetyczną, u których występują określone objawy lub cechy związane z chorobą. Zmienna ekspresja (ekspresywność) oznacza natomiast różnorodność obrazu i nasilenia cech u osób, u których dana zmiana się ujawnia. [MedlinePlus Genetics – reduced penetrance and variable expressivity](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/) [12] podkreśla odrębność obu zjawisk. Nie utożsamiamy dziedziczenia wariantu z wystąpieniem wszystkich następstw zdrowotnych, a liczby opisujące określoną populację nie stanowią osobistej prognozy. Podobnie prawidłowy pojedynczy wynik hormonalny nie rozstrzyga o przyszłości ani nie unieważnia indywidualnego planu ustalonego przez właściwy zespół.
+
+### Stacja E1. Rachunek modelowy bez oceny indywidualnego ryzyka
+
+W fikcyjnym zbiorze 100 umownych kart z oznaczeniem wariantu X 60 zawiera udokumentowaną cechę C w określonym wieku, 25 zawiera informację o braku tej cechy, a 15 nie ma danych. Udział kart z cechą w całym zbiorze wynosi 60%; wśród 85 kart z ustalonym statusem 60/85 ≈ 70,6%. Nie są to dwa równoważne oszacowania penetracji: braki i dobór zbioru mogą wpływać na wynik, a wiek oraz definicja cechy ograniczają porównywalność. Uczestnik zapisuje oba mianowniki i zaznacza niewiadomą. Nie wykorzystujemy danych rzeczywistych wariantów ani narzędzi do obliczania ryzyka konkretnej osoby.
+
+W drugiej rundzie dwie fikcyjne karty zawierają to samo oznaczenie wariantu, lecz inne cechy kliniczne. Nie uznajemy jednej z kart za niepoprawną tylko dlatego, że obraz jest różny. Zebranie danych, kwalifikacja wariantu i jego znaczenie dla postępowania wymagają odrębnej pracy odpowiednich specjalistów.
+
+### Stacja E2. Sześć przypadków dotyczących granic wniosku
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| EG7 | W jednej karcie występuje rozpoznanie genetyczne i aktualnie brak danych o funkcji narządu. | Nie zastępować brakującego wyniku rozpoznaniem genetycznym. |
+| EG8 | Dwie osoby z umownym wariantem mają odmienne cechy opisane w tym samym wieku. | Zachować odrębność fenotypów; nie weryfikować klasyfikacji samodzielnie. |
+| EG9 | Badanie opisuje odsetek cechy u dorosłych, a karta dotyczy dziecka. | Nie przenosić liczby bez oceny zakresu wieku i populacji. |
+| EG10 | W raporcie pozostawiono brak informacji o cechach. | Brak danych nie jest jawnym zaprzeczeniem. |
+| EG11 | Karta przejściowa zawiera listę badań, nie wskazuje osoby odpowiedzialnej. | Oznaczyć otwarty element i ustalić właściwy zespół; nie kopiować planu innej osoby. |
+| EG12 | Model przedstawia nagłe ciężkie pogorszenie przed planową konsultacją. | W sytuacji rzeczywistej natychmiast wezwać pomoc 112/999, nie czekać na termin nadzoru. |
+
+### Stacja E3. Ciągłość opieki
+
+[NICE NG43](https://www.nice.org.uk/guidance/NG43) [13] opisuje okres przed przejściem, w jego trakcie i po przekazaniu do usług dla dorosłych. W ćwiczeniu nie zakładamy, że ukończenie danego wieku samo oznacza zakończenie odpowiedzialności dotychczasowego zespołu. Zaznaczamy, czy istnieje potwierdzony odbiorca, czy uczestnik ma dostępną informację o dalszym kontakcie i które elementy pozostają otwarte. W kartach ujmujemy preferencje osoby, bez żądania prywatnych danych genetycznych lub reprodukcyjnych. Źródło zagraniczne służy analizie organizacyjnej, nie stanowi polskiego przepisu. Po dwa punkty za sześć kart, cztery za obliczenia oraz nazwanie ograniczenia. Animowana mapa wcześniejszego warsztatu pozostaje bez zmian; dodatkowe karty tekstowe nie modyfikują jej kryteriów.
+
 ## Zaliczenie
 
 Uczestnik oddaje kartę nadzoru, dwa rachunki, opis sześciu scenariuszy i plan przekazania do opieki dorosłych. Kryteria (każde 0–4): rozróżnienie genotypu i fenotypu, jakość danych, bezpieczeństwo, komunikacja i ciągłość opieki. Próg 16/20, obowiązkowo rozpoznanie alarmu E i brak samodzielnego zmieniania terapii.
@@ -138,5 +163,8 @@ Uczestnik oddaje kartę nadzoru, dwa rachunki, opis sześciu scenariuszy i plan 
 10. Richards S, et al. Standards and guidelines for interpretation of sequence variants: ACMG/AMP joint consensus recommendation. Genet Med. 2015. https://pubmed.ncbi.nlm.nih.gov/25741868/
 
 11. National Library of Medicine. [MedlinePlus Genetics: What do the results of genetic tests mean?](https://medlineplus.gov/genetics/understanding/testing/interpretingresults/) EN; odsyłacz, odczyt 27.12.2026.
+
+12. National Library of Medicine. [MedlinePlus Genetics: What are reduced penetrance and variable expressivity?](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/), EN.
+13. NICE. [NG43: Transition from children’s to adults’ services](https://www.nice.org.uk/guidance/NG43), EN; odsyłacze sprawdzono 27.12.2026.
 
 **Status:** materiał do niezależnej recenzji endokrynologicznej i genetycznej oraz testu importu Moodle.
