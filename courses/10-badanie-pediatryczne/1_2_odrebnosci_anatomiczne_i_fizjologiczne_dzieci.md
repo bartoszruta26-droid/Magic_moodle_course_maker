@@ -78,11 +78,46 @@ Samoocena: po 1 pkt za zidentyfikowanie błędu i uzasadnienie granicy wniosku, 
 
 **[H5P — cztery pola kontekstu wiekowego](h5p/01_02_cztery_pola_kontekstu_wiekowego.h5p)**: autorska klikana infografika, cztery wybierane etapy, 4 klatki GIF/3,2 s bez zapętlenia, trzy pytania z objaśnieniami. Alternatywa tekstowa: sześć kart i opis diagramu. Pakiet content-only; wdrożenie bibliotek, import, klawiatura i odtwarzanie wymagają pilotażu w Moodle. Nie wykorzystuje danych dzieci.
 
+
+### Stacja D. Wiek i wskaźnik — dobór właściwego zakresu materiału
+
+WHO uzupełnia standardy wzrastania dla najmłodszych dzieci zestawem [Growth reference data for 5–19 years](https://www.who.int/tools/growth-reference-data-for-5to19-years) [5]. Są to dane odniesienia z 2007 r., obejmujące zakres od 61 do 228 miesięcy, które uzupełniają standardy z 2006 r. dla 0–60 miesięcy. Słowo „standard” i „dane odniesienia” odnoszą się tutaj do odrębnych opracowań o konkretnych populacjach, metodologii i zakresie. Nie należy zamieniać ich nazw ani mieszać tabel bez poznania ich instrukcji. Późniejsze rozdziały kursu omawiają antropometrię szerzej; tutaj uczymy się identyfikowania właściwego źródła, nie wyznaczania centyla.
+
+Na stronie [WHO – Indicators](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators) [6] wykazano, że zakres wiekowy zależy także od wskaźnika. Dla wieku 5–19 lat dostępne są wskaźniki wysokości do wieku i BMI do wieku; masa do wieku dotyczy w tym zestawie wieku 5–10 lat. Liczbę z tabeli masy do wieku nie można traktować jako BMI do wieku. Różne jednostki i konstrukcje wskaźników odpowiadają na różne pytania. Nie stosujemy u dzieci progów przeznaczonych dla dorosłych jako uniwersalnych odpowiedników wskaźnika BMI do wieku.
+
+| Karta modelowa | Wiek zapisany w pełnych miesiącach | Pytanie do katalogu WHO |
+|---|---:|---|
+| D1 | 60 | Odszukaj zakres 0–60 miesięcy. |
+| D2 | 61 | Odszukaj zakres 61–228 miesięcy. |
+| D3 | 144 (12 lat) | Sprawdź dostępne wskaźniki; nie używaj masy do wieku z zestawu 5–10 lat. |
+| D4 | Brak | Nie wybieraj tabeli na podstawie wyglądu lub samej masy. |
+
+Prowadzący podaje dwie dalsze całkowicie abstrakcyjne daty: 10 stycznia i 10 kwietnia tego samego roku, jako granice okresu modelowego. Między datami są trzy pełne miesiące kalendarzowe. Nie należy zamieniać tego okresu w stałą liczbę dni, bo długość miesięcy jest różna. W prawdziwych narzędziach odniesienia sposób wyznaczania wieku musi być zgodny z dokumentacją narzędzia. Nie obliczamy wieku rzeczywistego dziecka ani nie wpisujemy danych do kalkulatorów.
+
+### Stacja E. Komunikacja o rozwoju bez etykietowania
+
+[NICE NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations) [7] zaleca dostosowanie komunikacji do wieku, etapu rozwoju i poziomu rozumienia dzieci i młodzieży. W przypadku dwóch kart osób o tym samym wieku, jedna preferuje prostą informację pisaną, druga obrazek. Nie ma podstaw do oceny inteligencji lub dojrzałości na podstawie preferowanego kanału. Zaplanuj równoważne komunikaty o celu konsultacji, umożliw pytania i dobrowolny udział w ćwiczeniu. Nie stawiaj dziecku zadań mających sprawdzać jego rozpoznanie kliniczne.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| PE7 | Zastosowano wykres 0–60 miesięcy do modelu 61 miesięcy. | Sprawdzić zakres nowego zestawu odniesienia. |
+| PE8 | U 12-letniego modelu wybrano tabelę masy do wieku WHO 5–10 lat. | Rozpoznać błąd zakresu wskaźnika. |
+| PE9 | Brak wieku uzupełniono domysłem z wyglądu. | Zachować brak. |
+| PE10 | Dwa okresy po trzy miesiące utożsamiono z identyczną liczbą dni. | Sprawdzić daty i sposób liczenia, nie przyjmować stałej. |
+| PE11 | Odmienne preferencje komunikacyjne uznano za dowód zaburzenia rozwoju. | Dostosować formę bez rozpoznawania. |
+| PE12 | Osoba odmawia ujawnienia własnych danych dziecka. | Uszanować prywatność; pozostawić dane fikcyjne. |
+
+Rozszerzenie punktuj po jednym punkcie za rozpoznanie problemu i właściwe uzasadnienie. H5P pozostaje powtórzeniem czterech pól kontekstu wiekowego. 
+
 ## Źródła
 
 1. WHO. [Child growth standards](https://www.who.int/tools/child-growth-standards), EN, materiały wraz z filmem źródłowym; wykorzystujemy wyłącznie odsyłacz.
 2. WHO. [10 Steps to successful growth assessment and counselling](https://www.who.int/publications/m/item/10-steps-to-successful-growth-assessment-and-counselling), EN.
 3. NICE. [Fever in under 5s: assessment and initial management, NG143, recommendations](https://www.nice.org.uk/guidance/ng143/chapter/Recommendations), EN; zakres wytycznej, interpretacja wieku.
 4. WHO. [Length/height-for-age](https://www.who.int/tools/child-growth-standards/standards/length-height-for-age), EN, linki do oryginalnych wykresów.
+
+5. WHO. [Growth reference data for 5–19 years](https://www.who.int/tools/growth-reference-data-for-5to19-years), EN.
+6. WHO. [Growth reference data, indicators](https://www.who.int/tools/growth-reference-data-for-5to19-years/indicators), EN.
+7. NICE. [Babies, children and young people's experience of healthcare, NG204](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN.
 
 Źródła odczytano 27.12.2026. Grafiki i animacja H5P autorskie; wykresy i wideo WHO pozostają odsyłaczami, bez kopiowania i bez twierdzenia o swobodnej redystrybucji. Przed wykorzystaniem kursu do szkolenia klinicznego potrzebna jest niezależna recenzja pediatryczna.
