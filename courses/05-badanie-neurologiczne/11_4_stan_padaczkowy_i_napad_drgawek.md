@@ -1201,3 +1201,20 @@ Nie należy:
 Właściwe postępowanie w napadzie i stanie padaczkowym łączy szybkość działania z dokładnością obserwacji. Każda minuta ma znaczenie, ale pośpiech nie usprawiedliwia pomijania bezpieczeństwa, dokumentacji ani poszukiwania przyczyny. Pacjent pozostaje osobą wymagającą ochrony, szacunku i rzetelnej opieki niezależnie od tego, czy napad jest padaczkowy, czynnościowy, metaboliczny czy wynika z innej choroby.
 
 Najważniejsze jest rozpoznanie zagrożenia, ochrona życia i zdrowia, szybkie wdrożenie właściwego postępowania oraz uczciwe określenie tego, co wiadomo, czego jeszcze nie wiadomo i jakie działania są konieczne dalej.
+
+## 29. Warsztat: czas napadu, czas obserwacji i powrót kontaktu
+
+**Ćwiczenie na papierowych kartach fikcyjnych zdarzeń.** Nie odtwarzamy drgawek, nie wykonujemy procedur na uczestnikach ani nie dobieramy leków. Dane czasowe mają wspierać przekazanie informacji; wezwanie pomocy nie może czekać na uzupełnienie osi czasu. Zegar osoby, która przychodzi w trakcie zdarzenia, nie określa automatycznie jego początku. Koniec widocznych ruchów nie oznacza potwierdzonego odzyskania stanu wyjściowego.
+
+| Karta | Dane modelowe | Wzorcowy zapis |
+|---|---|---|
+| CP1 | Świadek widział początek o 12:01 i koniec ruchów o 12:04. | Obserwowany okres ruchów: 3 min. Czas odzyskania kontaktu: nie podano. |
+| CP2 | Świadek wszedł o 12:03, widoczne ruchy ustąpiły o 12:05. | Co najmniej 2 min obserwowanych ruchów; faktyczny początek nieznany. |
+| CP3 | Dwa okresy ruchów oddzielone 2 min, przez które nie odnotowano powrotu do kontaktu wyjściowego. | Dwa epizody; brak obserwowanego powrotu kontaktu między nimi. Dane pilne do przekazania. |
+| CP4 | Zegar przy telefonie wskazuje 12:06, notatka świadka „około pięć minut”. | Godzina zgłoszenia i przybliżony czas trwania są różnymi danymi. Nie przypisujemy dokładnej minuty początku. |
+| CP5 | Widoczne ruchy już ustały, kontakt wciąż nie wrócił według opisu. | Koniec obserwowanych ruchów odnotowany; stan świadomości pozostaje niepokojący. Nie orzekamy zakończenia aktywności napadowej. |
+| CP6 | Pierwsze takie zdarzenie według opiekuna, czas początku nieznany. | Źródło: relacja opiekuna; początek nieznany. Pierwsze takie zdarzenie wymaga wezwania pomocy. |
+
+**Informacja zwrotna:** 2 min obserwacji nie stanowią dowodu dwuminutowego napadu. Powtarzające się drgawki bez odzyskania świadomości i pierwszy napad należą do sytuacji alarmowych; nie czekaj na komplet danych. Przy nagłym zagrożeniu wezwij 112/999 i stosuj się do poleceń dyspozytora. Źródło: [Pacjent.gov.pl](https://pacjent.gov.pl/aktualnosc/jak-reagowac-na-atak-epilepsji), [NICE NG217, rozdział 7](https://www.nice.org.uk/guidance/ng217/chapter/treating-status-epilepticus-repeated-or-cluster-seizures-and-prolonged-seizures) (odsyłacze zweryfikowane 27.12.2026). Zasady dla różnych typów napadów nie są zamienne. 
+
+[H5P: cztery pola osi czasu](h5p/11_04_czas_napadu_i_powrot_kontaktu.h5p) — interaktywna infografika, etapy i animacja z tekstową alternatywą w tabeli, trzy pytania z objaśnieniami. Import i renderowanie pozostają do sprawdzenia. Ocena: po 1 pkt za rozpoznanie ograniczenia i neutralny zapis, maks. 12. Recenzja neurologiczna otwarta.
