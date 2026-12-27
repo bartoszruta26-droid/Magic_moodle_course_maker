@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_86_01_FORM_CIAGLOSC_01::K obecna w dwóch kolejnych rundach. {
+=Potwierdzona powtarzalność identyfikatora#R opisuje obecność.
+~Dowód zaufania#Nie podano doświadczenia.
+~Dowód użycia wszystkich informacji#I wymaga osobnych danych.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_02::P jest na stole, nie zapisano użycia. {
+=Dostępna, wykorzystanie nieustalone#Dwa niezależne pola.
+~Na pewno użyta#Brak potwierdzenia.
+~Na pewno nie użyta#Brak dowodu negacji.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_03::Kolejność zgadza się z P, bez odniesienia do P. {
+=Zgodność układu, pochodzenie nieustalone#Nie dowodzi źródła.
+~P na pewno użyta#Nie opisano użycia.
+~Brak zgodności#Układ jest zgodny.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_04::Osoba zmieniła się, cel i P jawnie zachowano. {
+=R zmienione, I i M potwierdzone#Wymiary rozdzielne.
+~Całkowite zerwanie#Dwa wymiary zachowano.
+~Zaufanie na pewno utracone#Nie podano D.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_05::Ta sama osoba, brak P. {
+=Powtarzalność nie dowodzi zachowania P#R nie zastępuje I.
+~P na pewno zachowano#Brak karty podano.
+~Osoba nic nie pamięta#Nie badano pamięci.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_06::Cel zachowany, nowa kolejność jawnie uzgodniona. {
+=Inna wersja planu przy zachowanym celu#Cel i plan odrębne.
+~Cel na pewno porzucono#Cel podano jako ten sam.
+~Wszystkie szczegóły identyczne#Kolejność się zmieniła.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_07::Nowy cel jawnie uzgodniono. {
+=Udokumentowana ewolucja zamierzenia#Zmiana może być spójna z projektem.
+~Automatycznie zerwanie#Nie wynika zerwanie.
+~Automatycznie identyczny cel#Cel zmieniono.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_08::Brak D. {
+=Doświadczenie nieustalone#Nie podano wypowiedzi.
+~Negatywne doświadczenie#Brak nie jest negacją.
+~Pozytywne doświadczenie#Brak nie jest potwierdzeniem.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_09::D deklaruje brak związku, R i I potwierdzone. {
+=Zapisz oba fakty niezależnie#R i I nie zastępują D.
+~D obalić na podstawie R#Nie unieważniaj deklaracji.
+~I na pewno nie istnieje#I podano.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_10::K wraca w rundzie 3 po L w rundzie 2. {
+=Powrót identyfikatora, nie ciągła obecność K#Runda 2 ma L.
+~K była w każdej rundzie#Nie wynika.
+~L nie było#L podano.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_11::Po uzgodnieniu mostów i łodzi opisano tylko łodzie. {
+=Pełny zakres nieustalony#Może to być skrócony opis.
+~Mosty na pewno usunięto#Brak potwierdzenia.
+~Mosty na pewno zachowano#Nie podano.
+}
+
+::NAT4_86_01_FORM_CIAGLOSC_12::Kartka P2 istnieje, lecz brak zapisu użycia. {
+=Użycie P2 nieustalone#Nie utożsamiaj obecności z użyciem.
+~Aktualny plan na pewno użyty#Brak dowodu.
+~Projekt zerwany#Inny wymiar.
+}
