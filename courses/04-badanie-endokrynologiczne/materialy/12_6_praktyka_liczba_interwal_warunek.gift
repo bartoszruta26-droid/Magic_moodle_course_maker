@@ -1,0 +1,71 @@
+::ENDO_FORM_12_06_INTERWAL_01::Co rozróżnia R-S i I-S {
+=Liczba zdarzeń albo czas#To różne wielkości warunkujące.
+~Kolor kart#Koloru nie używamy jako warunku.
+~Liczba wszystkich katalogów#To nie opis osi modelu.
+}
+
+::ENDO_FORM_12_06_INTERWAL_02::Który model ma zmienną listę liczby E {
+=R-Z#Lista liczby E zmienia wartości.
+~R-S#R-S ma stałą liczbę.
+~I-Z#I-Z odnosi się do czasu.
+}
+
+::ENDO_FORM_12_06_INTERWAL_03::Co wystarcza do rozpoznania B5 {
+=Nie można ustalić modelu#Nie ma reguły ani danych wejściowych.
+~Trzy znaki dowodzą R-S#Wiele reguł daje trzy znaki.
+~Trzy znaki dowodzą I-S#Wiele reguł daje trzy znaki.
+}
+
+::ENDO_FORM_12_06_INTERWAL_04::Jakie chwile zapisów ma R-S w C {
+=2 5 8 12#Wybieramy E2 E4 E6 E8.
+~4 8 12#To wynik I-S.
+~3 6 9#To nie są pozycje odpowiednich E.
+}
+
+::ENDO_FORM_12_06_INTERWAL_05::Jaki jest pierwszy moment dostępności I-S w C {
+=3#Dostępność po odstępie 3 od zera.
+~4#To faktyczny moment zapisu.
+~2#To pierwszy zapis R-S.
+}
+
+::ENDO_FORM_12_06_INTERWAL_06::Jaki jest pierwszy faktyczny zapis I-S w C {
+=4#Pierwsze E po dostępności 3 jest przy 4.
+~3#Brak E w chwili 3.
+~2#Warunek czasu nie zachodzi przy 2.
+}
+
+::ENDO_FORM_12_06_INTERWAL_07::Czy zmienność faktycznych odstępów oznacza zmienność wymagań {
+=Nie zawsze#Położenie E może opóźniać zapis.
+~Zawsze#Warunek i zapis to inne informacje.
+~Tylko w R-S#Pytanie dotyczy również czasu.
+}
+
+::ENDO_FORM_12_06_INTERWAL_08::Jakie pozycje zapisów ma D2 {
+=1 6 8 12#To kolejne sumy 1 5 2 4.
+~3 6 9 12#To lista D1.
+~4 6 11 12#To lista D3.
+}
+
+::ENDO_FORM_12_06_INTERWAL_09::Czy równe średnie list D gwarantują równe miejsca zapisów {
+=Nie#Kolejność może się różnić.
+~Tak#Średnia nie opisuje każdej pozycji.
+~Tak dla czterech warunków#D2 i D3 pokazują różnicę.
+}
+
+::ENDO_FORM_12_06_INTERWAL_10::Który z dwóch modeli jest zgodny z F i Fbis przy tej samej regule {
+=I-S o odstępie 3#I-S daje chwile 3 6 9 w obu.
+~R-S o liczbie 2#R-S w Fbis daje 2 4 6 8.
+~Żaden#I-S pozostaje zgodne.
+}
+
+::ENDO_FORM_12_06_INTERWAL_11::Jaka jest średnia faktycznych odstępów I-Z w G {
+=5#Suma 20 przez 4.
+~3#To średnia warunków.
+~4#To średnia faktyczna I-S.
+}
+
+::ENDO_FORM_12_06_INTERWAL_12::Czego dowodzi sam układ znaków {
+=Zgodności lub niezgodności z jawną specyfikacją#To formalna własność wydruku.
+~Skuteczności zmiany zachowania#Nie badano zachowania.
+~Przewagi zdrowotnej#Nie ma danych zdrowotnych.
+}
