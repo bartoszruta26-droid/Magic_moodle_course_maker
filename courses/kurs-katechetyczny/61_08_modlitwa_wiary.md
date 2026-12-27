@@ -77,6 +77,34 @@ Prowadzący przekazuje trzy całkowicie fikcyjne prośby. Pierwsza dotyczy rozmo
 
 Uczestnik wskazuje, które elementy jego odpowiedzi wynikają z nauczania o wstawiennictwie i miłosierdziu, a które są organizacyjną propozycją wsparcia. Za sześć kart po dwa punkty, cztery za uzasadnienie i cztery za respektowanie granic. Nie oceniamy wiary chorych ani osobistych przekonań uczestników. Istniejący H5P pozostaje powiązany z warsztatem, a karty stanowią jego tekstowe uzupełnienie.
 
+## 7. Pracownia E — modlitwa prośby i ufność w niepewności
+
+[KKK 2629–2633][8] przedstawia modlitwę prośby jako wyraz relacji człowieka z Bogiem, jego zależności, nadziei i otwartości na dobro. Nie jest ona umową, w której oczekiwanie określonego zdarzenia staje się podstawą do żądania jego realizacji. [KKK 2734–2737][9] omawia trudność doświadczaną wtedy, gdy człowiekowi wydaje się, że jego modlitwa nie została wysłuchana. Tekst kieruje ku synowskiej ufności, a nie ku ocenianiu cierpiących na podstawie tego, jak szybko zmienia się ich sytuacja. W pracy katechetycznej nie rozstrzygamy, dlaczego określona osoba zachorowała lub nadal cierpi, nie formułujemy twierdzeń o jej osobistym stanie duchowym i nie przedstawiamy prywatnego przekonania jako potwierdzonego szczególnego objawienia.
+
+### Stacja E1. Zaufanie bez przewidywania wyniku
+
+Fikcyjna osoba prosi wspólnotę o obecność podczas długiego oczekiwania na wiadomość. Na pierwszej karcie członek wspólnoty wyraża życzliwą nadzieję, na drugiej zapewnia, że określony wynik jest zagwarantowany, a na trzeciej proponuje jedynie kontakt z odpowiednim duszpasterzem, jeśli osoba tego potrzebuje. Uczestnik odróżnia możliwość towarzyszenia od nieuprawnionej obietnicy. Może przedstawić życzliwą odpowiedź, uwzględniającą prawo do ciszy, smutku, odmowy i skorzystania z właściwej pomocy. Nie odgrywa modlitwy za prawdziwego chorego ani sakramentu.
+
+| Pole | Modelowe rozróżnienie |
+|---|---|
+| Prośba | Wyraz nadziei i relacji, nie prognoza kliniczna. |
+| Ufność | Nie wymaga przewidywania szczegółowego wyniku. |
+| Obecność | Może być pomocna bez wymuszania rozmowy. |
+| Opieka | Ma odrębne zadania i właściwe odpowiedzialne osoby. |
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| MW13 | Osoba wyraża rozczarowanie, że jej prośba nie przyniosła oczekiwanego rezultatu. | Wysłuchać bez osądzania wiary lub obwiniania. |
+| MW14 | Rozmówca gwarantuje wyzdrowienie w określonym terminie. | Rozróżnić nadzieję od nieuprawnionej obietnicy. |
+| MW15 | Wspólnota oczekuje publicznego świadectwa od osoby, która go nie chce. | Uszanować wolność i prywatność. |
+| MW16 | Osoba chce zachować ciszę podczas trudnego czasu. | Nie utożsamiać ciszy z brakiem wiary. |
+| MW17 | Prywatne przeświadczenie przedstawiono jako pewną wiadomość o Bożej decyzji wobec chorego. | Oddzielić prywatny sąd od oficjalnego nauczania; nie potwierdzać natchnienia. |
+| MW18 | W modelowej sytuacji występuje ciężkie nagłe zagrożenie. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc alarmową 112/999. |
+
+Po dwa punkty za wskazanie rozróżnienia w każdej karcie, cztery za uzasadnienie źródłowe oraz cztery za poszanowanie wolności i ograniczeń własnej roli. Nie ocenia się osobistych przeżyć religijnych. H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
 ## Źródła
 
 1. KKK. [Foundations in the economy of salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1508, 1510–1511, EN.
@@ -91,4 +119,9 @@ Uczestnik wskazuje, które elementy jego odpowiedzi wynikają z nauczania o wsta
 [6]: https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_one/article_3/iii_prayer_of_intercession.html
 [7]: https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.index.html
 
-Odsyłacze zweryfikowano 27.12.2026; bez kopiowania grafik i nagrań. Autorskie grafiki H5P są modelami pojęciowymi. Cel objętości tematu 2500–3500 słów; dalsza rozbudowa, niezależna recenzja i pilotaż Moodle pozostają otwarte.
+8. KKK. [Prayer of Petition][8], 2629–2633, EN.
+9. KKK. [Filial Trust][9], 2734–2737, EN.
+[8]: https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_one/article_3/ii_prayer_of_petition.html
+[9]: https://www.vatican.va/content/catechism/en/part_four/section_one/chapter_three/article_2/iii_filial_trust.html
+
+Odsyłacze zweryfikowano 28.12.2026; bez kopiowania grafik i nagrań. Autorskie grafiki H5P są modelami pojęciowymi. Cel objętości tematu 2500–3500 słów; dalsza rozbudowa, niezależna recenzja i pilotaż Moodle pozostają otwarte.
