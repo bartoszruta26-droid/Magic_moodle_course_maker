@@ -80,3 +80,88 @@ W rzeczywistym Moodle Workshop należy skonfigurować etap przygotowania, zgłos
 3. MoodleDocs. Workshop activity [Internet]. https://docs.moodle.org/500/en/Workshops
 
 Źródła sprawdzono 24.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
+
+
+## Etap dodatkowy. 🧭 Kalibracja uwagi recenzenckiej: fragment, kryterium, racja i poprawka
+
+Poniższa pracownia rozwija istniejącą aktywność Workshop. Jest dobrowolnym ćwiczeniem przed recenzją właściwej pracy, nie zmienia dotychczasowych dwóch rubryk, długości zgłoszenia, progów, konfiguracji aktywności, liczby recenzji ani sposobu obliczania oceny. Nie zastępuje analizy fideizmu i racjonalizmu. Wspiera ją poprzez uczenie się rozróżnienia oceny konkretnego argumentu od własnego stosunku do jego konkluzji. Wszystkie próbki zostały stworzone wyłącznie do ćwiczenia. Nie zawierają cudzych prac ani prywatnych deklaracji religijnych. Nie trzeba przedstawiać swoich przekonań, aby rozpoznać jakość argumentacji. Można wykonać zadania indywidualnie, bez rzeczywistej recenzji kolegi.
+
+### A. Cel: jak rozpoznać użyteczną uwagę
+
+Recenzent staje przed dwoma zadaniami. Z jednej strony musi odtworzyć argument możliwie uczciwie; z drugiej może ocenić, czy została podana wystarczająca racja, czy zakres wniosku odpowiada przesłankom oraz czy odwołanie do źródła jest adekwatne. Życzliwa rekonstrukcja nie wymaga przyjęcia konkluzji. Zasada interpretacyjnej życzliwości sugeruje, aby nie wybierać celowo najbardziej nieporadnej interpretacji, jeżeli tekst umożliwia bardziej uzasadnione odczytanie. Nie pozwala jednak dowolnie dopisywać autorowi całego systemu argumentacji, którego nie przedstawił. W recenzji powinno być jasne, co pochodzi z tekstu, a co jest proponowanym jego rozwinięciem.
+
+W filozofii możemy spotkać różne zastosowania zasady życzliwości: od uczciwego odczytania intencji argumentacyjnej po próbę wskazania racji, która mogłaby wzmocnić dyskutowane stanowisko. W tej pracowni nie rozstrzygamy wszystkich tych ujęć. Ćwiczymy minimalną formę: zanim przedstawisz zarzut, wskaż fragment, z którego wynika twój odczyt, i odróżnij go od własnej rekonstrukcji. Jeżeli nie da się ustalić znaczenia bez dopowiedzenia, nazwij brak informacji. To jest praktyka dydaktyczna, nie oficjalna reguła doktrynalna.
+
+Na gruncie nauczania katolickiego *Fides et ratio* nr 52–55 odróżnia problem redukowania wiary do wyniku racjonalnego dowodzenia od rezygnacji z wkładu rozumu. Dokument przywołuje rozróżnienie porządków i jedność prawdy. Takiej treści nie wolno używać do automatycznego przyznawania punktów osobie, która deklaruje zgodę z dokumentem, ani do odbierania punktów komuś, kto poddaje argument analizie. W ramach kursu odróżniamy: treść źródła katolickiego, historyczne interpretacje nurtów filozoficznych, rekonstrukcję argumentu ucznia i niezależną ocenę jego wynikania. Wierność źródłu jest odrębnym kryterium od logicznego uzasadnienia konkluzji.
+
+Autorska karta pomocnicza ma cztery pola F, K, R, P. Nie jest trzecią rubryką punktową; porządkuje notatkę, która będzie następnie oceniana istniejącą rubryką.
+
+| Pole | Co wpisujesz | Czego unikasz |
+|---|---|---|
+| F — fragment | konkretną wypowiedź, z odróżnieniem cytatu i rekonstrukcji | przypisywania autorowi ogólnych cech |
+| K — kryterium | właściwe istniejące kryterium rubryki | oceny na podstawie sympatii do konkluzji |
+| R — racja | wyjaśnienie problemu lub mocnej strony | samego ogłoszenia werdyktu |
+| P — poprawka | wykonalną korektę lub pytanie | żądania zmiany przekonań |
+
+Notatka może być użyteczna nawet wtedy, gdy recenzent nie sugeruje alternatywnej konkluzji. Może poprosić o wskazanie znaczenia pojęcia albo o ograniczenie zakresu wniosku. Z kolei sama propozycja nowego zdania może nie wystarczyć, jeśli recenzent nie wyjaśni, dlaczego poprawka dotyczy danego problemu. Zwróć uwagę, że F nie musi oznaczać długiego cytatu, a racja R nie musi być długim wykładem. Wystarczy fragment z dostatecznym kontekstem i jednoznaczne powiązanie z kryterium.
+
+```mermaid
+flowchart TD
+ A["📄 F – konkretny fragment"] --> B["K – kryterium istniejącej rubryki"]
+ B --> C["R – uzasadnienie oceny"]
+ C --> D["P – poprawka lub pytanie"]
+ D --> E["Autor podejmuje decyzję z własną racją"]
+```
+
+Alternatywa: najpierw wskaż fragment, potem odpowiednie kryterium, uzasadnij ocenę oraz zaproponuj poprawkę. Autor może ją przyjąć lub odrzucić z uzasadnieniem. Nie badamy osobistych przekonań autora. 
+
+[Autorska infografika SVG — cztery pola uwagi](h5p/recenzja_fragment_kryterium.svg) · [Interaktywna mapa H5P](h5p/recenzja_fragment_kryterium.h5p). Cztery punkty odkrywania, cztery nieruchome slajdy, jednorazowe odsłanianie faz w GIF, trzy pytania z feedbackiem oraz tekstowa alternatywa. Bez dźwięku, bez limitu czasu i bez uczynienia koloru jedynym nośnikiem znaczenia. Pakiet sprawdzono statycznie, nie zaimportowano ani nie potwierdzono renderowania w Moodle.
+
+### B. Przykład rozwiązany
+
+Fikcyjna praca dotycząca przypadku B zawiera zdanie: „Jeżeli nie umiem czegoś samodzielnie udowodnić, nie znam tego z własnego dowodu. Dlatego nie jest to nigdy prawdziwe”. Recenzent wpisuje: „To złe, bo przecież każdy ma prawo myśleć, jak chce”. Uwaga ma życzliwy zamiar, lecz nie analizuje przejścia od pierwszej przesłanki do drugiego zdania. Prawo do myślenia nie rozstrzyga jeszcze relacji pomiędzy niedostępnością dowodu dla konkretnej osoby a prawdziwością twierdzenia.
+
+Przykładowa poprawka uwagi:
+
+- F: przejście od braku własnego dowodu do twierdzenia o nieprawdziwości;
+- K: przesłanki i wniosek;
+- R: stwierdzenie o ograniczeniu poznającego nie wystarcza do konkluzji o prawdziwości. Potrzebna jest dodatkowa przesłanka, że prawda twierdzenia zależy od możliwości jego samodzielnego udowodnienia przez tego konkretnego poznającego;
+- P: wskaż, czy przyjmujesz taką dodatkową przesłankę i ją uzasadnij, albo ogranicz wniosek do stwierdzenia, że nie posiadasz własnego dowodu.
+
+Zaletą tej uwagi jest rozdzielenie tekstu od rekonstruowanej przesłanki. Nie twierdzimy, że autor ją wyraźnie zapisał. Nie nakazujemy przyjęcia odmiennych przekonań religijnych. Poprawka dotyczy zakresu argumentu i odnosi się do istniejącej rubryki. Autor mógłby odpowiedzieć: „Nie przyjmuję tej dodatkowej przesłanki. Zmieniam ostatnie zdanie, aby opisywało mój stan wiedzy, a nie prawdziwość twierdzenia”. Taka odpowiedź jest korektą argumentacji. Nie ma potrzeby ustalania, jakie przekonania żywi autor w życiu prywatnym.
+
+### C. Sześć stacji do samodzielnej pracy
+
+**Stacja 1 — konkret zamiast wrażenia.** Fikcyjna praca zawiera dwa zdania: „Pewien rodzaj pytania nie może być rozstrzygnięty za pomocą jednego pomiaru. Zatem wszystkie pytania dotyczące wiary nie wymagają żadnego namysłu”. Recenzent pierwszy pisze „tekst jest nielogiczny”; drugi zapisuje „drugi wniosek ma szerszy zakres niż pierwsza przesłanka”. Oceń, która uwaga dokładniej wskazuje problem, ale nie zatrzymuj się na porównaniu jakości obu komentarzy. Uzupełnij lepszą uwagę o konkretne kryterium i poprawkę. Wskaż, że „jeden rodzaj pytania” oraz „wszystkie pytania” mają różne zakresy, a brak jednej metody nie jest jeszcze brakiem wszelkiego namysłu. Nie trzeba rozstrzygać prawdziwości żadnego dogmatu. Zapisz własną uwagę w czterech polach F/K/R/P.
+
+**Stacja 2 — interpretacja życzliwa bez dopisywania.** W karcie przypadku A pojawia się stwierdzenie „pytania bywają szkodliwe, gdy formułuje się je w celu poniżenia rozmówcy”. Recenzent upraszcza je do „każde pytanie jest szkodliwe”. Zapisz różnicę między warunkiem dotyczącym celu pytania a twierdzeniem o wszystkich pytaniach. Następnie zaproponuj interpretację, która zachowuje zakres pierwotnego zdania. Czy z tego zakresu wynika, że nie można krytykować argumentów? Wskaż czego jeszcze należałoby uzasadnić. Uważaj, by w odpowiedzi nie przypisać autorowi przeciwnego twierdzenia, którego również nie napisał. W tej stacji oceniamy rzetelność rekonstrukcji i granicę wniosku.
+
+**Stacja 3 — dobra przesłanka i wadliwy wniosek.** Autor fikcyjnej kartki zapisuje: „Dokument D rozróżnia dwie metody poznania. Obie metody można stosować do odpowiednich pytań. Dlatego każdy wniosek dowolnie przypisany dokumentowi D jest prawdziwy”. Pierwsze dwa zdania mogą stanowić sensowny punkt wyjścia, lecz trzecie wprowadza dodatkową, nieuzasadnioną tezę. Przygotuj recenzję zawierającą jedną mocną stronę i jeden problem, nie mieszając ich. Wskaż, że rozróżnienie metod samo nie autoryzuje dowolnego wniosku. Zaproponuj poprawkę polegającą na ustaleniu konkretnej treści dokumentu, a nie na usunięciu całego wstępu. Nie powtarzaj wadliwej tezy jako oficjalnej doktryny. Dokument D jest wyłącznie symbolem papierowego przykładu.
+
+**Stacja 4 — źródło zgodne z poglądem a źródło uzasadniające wniosek.** Dwie fikcyjne recenzje odnoszą się do zdania „Fides et ratio nr 53 omawia rozróżnienie wiary i rozumu oraz ich niesprzeczność”. Recenzent R1 pisze „podano źródło, więc wszystkie wnioski autora są poprawne”. R2 pisze „sprawdź, czy kolejny wniosek jest rzeczywiście poparty tym fragmentem; samo źródło nie rozstrzyga wszystkich twierdzeń”. Odczytaj §53, nie cytując go w całości. Zapisz, którą treść można rzetelnie przypisać dokumentowi, a którą należałoby dodatkowo uzasadnić. Odróżnij autorytet dokumentu jako źródła nauczania katolickiego od filozoficznej poprawności konkretnej rekonstrukcji. Przygotuj uwagę dla autora, która nie odbiera wartości źródłu, ale ogranicza zbyt szeroki wniosek.
+
+**Stacja 5 — konstruktywna odpowiedź autora.** Fikcyjny recenzent przedstawia trzy komentarze: C1 „ogranicz wniosek, ponieważ pierwsza przesłanka dotyczy tylko twojej dostępności dowodu”; C2 „zrezygnuj z własnego stanowiska, bo nie podzielam go”; C3 „podaj dokładny numer paragrafu źródła”. Uporządkuj odpowiedź autora tak, aby rozróżnić pomocną krytykę, nieuprawniony nacisk i prośbę o źródło. Przygotuj tekst z trzema krótkimi zdaniami. Uzasadnij przyjęcie lub odrzucenie każdej uwagi na podstawie kryteriów, nie tożsamości recenzenta. Dla C2 możesz zachować zdanie „rozważę argument, ale sama różnica stanowisk nie jest uzasadnieniem żądania zmiany przekonania”. Nie trzeba przyjmować żadnej konkretnej filozoficznej lub religijnej konkluzji. 
+
+**Stacja 6 — dwa komentarze, dwa różne kryteria.** W małej kartotece jeden recenzent zauważa, że praca nie określa, które przesłanki są jawne, a które rekonstruowane. Drugi zauważa, że tekst rzetelnie odtwarza stanowisko, lecz podaje źródło bez wyjaśnienia związku z wnioskiem. Przypisz każdej uwadze właściwe kryterium z istniejącej rubryki. Czy obie uwagi są koniecznie ze sobą sprzeczne? Zapisz odpowiedź, uwzględniając możliwość, że rzetelne ogólne streszczenie współistnieje z niepełną prezentacją przesłanek. Przygotuj dla autora dwie odrębne poprawki. Nie wyciągaj wniosku o ostatecznych punktach całej pracy z tych dwóch zdań, ponieważ nie ma pełnego zgłoszenia. Zapisz, które kryteria pozostają jeszcze do sprawdzenia.
+
+### D. Klucz oraz kontrola samodzielna
+
+1. **Stacja 1:** drugi komentarz jest bardziej konkretny, bo wskazuje przejście od ograniczonego zakresu przesłanki do szerokiego wniosku. Dobre uzupełnienie powinno odwoływać się do przesłanek i wniosku lub zakresu metod oraz proponować zawężenie wniosku bądź uzasadnienie dodatkowej racji. Nie ma podstaw, aby przypisywać autorowi odrzucenie wszelkiej refleksji jako osobistego przekonania.
+2. **Stacja 2:** wyrażenie „bywają” i warunek o celu poniżenia rozmówcy nie znaczą „wszystkie pytania”. Rekonstrukcja powinna zachować warunek. Krytyka argumentów i atakowanie osoby nie są tym samym; z tekstu nie wynika zakaz każdej krytyki. Życzliwość nie upoważnia do dopisania autorowi kolejnych poglądów.
+3. **Stacja 3:** rozróżnienie metod może być mocną stroną. Z niego nie wynika prawdziwość dowolnego wniosku przypisanego dokumentowi D. Poprawka dotyczy powiązania konkretnej treści z konkluzją. Wymaga odrębnego rozpatrzenia tezy, nie odrzucenia całego tekstu ani samej nazwy źródła.
+4. **Stacja 4:** R2 podaje użyteczną uwagę, ponieważ wskazuje potrzebę zbadania związku źródła z wnioskiem. Dokument katolicki omawia relację odrębności i niesprzeczności wiary i rozumu; nie jest to twierdzenie, że każda autorska rekonstrukcja jest poprawna. Dobre uzasadnienie przytacza konkretną treść w parafrazie, bez utożsamienia jej z całym dalszym argumentem.
+5. **Stacja 5:** C1 można przyjąć jako merytoryczną sugestię ograniczenia zakresu; C2 nie zawiera racji przemawiającej za zmianą poglądu; C3 umożliwia dokładniejsze sprawdzenie źródła. Autor może przyjąć C1 i C3 oraz odrzucić żądanie C2, jeśli wyjaśni swoje racje. Nie musi deklarować osobistego światopoglądu.
+6. **Stacja 6:** pierwsza uwaga odpowiada przede wszystkim kryterium przesłanek i wniosku, druga kryterium źródła z interpretacją. Mogą być zgodne z pozytywną oceną ogólnej rekonstrukcji. Odpowiedź nie powinna przypisywać automatycznie końcowej punktacji, ponieważ nie znamy pełnej pracy i wszystkich kryteriów.
+
+Przy każdej stacji zastosuj istniejącą rubrykę jakości recenzji 0–8 z wcześniejszej części instrukcji. Sprawdź cztery wymagania: fragment, uzasadnienie według kryterium, użyteczna poprawka, uszanowanie osoby. Ta lista odpowiada istniejącym kryteriom, nie ustanawia nowych punktów. Jeżeli brakuje fragmentu, wróć do tekstu. Jeżeli brakuje racji, dopisz wyjaśnienie. Jeżeli komentarz wywiera nacisk na zmianę prywatnego przekonania, przeformułuj go na ocenę argumentu lub pytanie. Nie obliczaj z ćwiczeń dodatkowej oceny formalnej. Wątpliwości dotyczące właściwej pracy pozostają do rozstrzygnięcia przez prowadzącego zgodnie z zachowaną rubryką.
+
+### E. Dodatkowe źródła i media
+
+- [Cornell University, Center for Teaching Innovation, Peer assessment](https://teaching.cornell.edu/teaching-resources/assessing-student-learning/peer-assessment), EN, publiczne objaśnienia kalibracji, modelowania informacji zwrotnej i kryteriów.
+- [Cornell, Using rubrics](https://teaching.cornell.edu/teaching-resources/assessing-student-learning/using-rubrics), EN, rola rubryk w ocenie koleżeńskiej.
+- [Jan Paweł II, Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), 14.09.1998, PL, nr 52–55, oficjalne nauczanie katolickie, nie podręcznik kalibracji recenzji.
+- [John Corvino, The Principle of Charity](https://www.youtube.com/watch?v=LZZ7tQnI2-M), seria Better Argument, Wayne State University, 2018 według metadanych (dokładna data niepotwierdzona), EN, USA, finansowanie APA według opisu; interpretacja filozoficzna.
+- [University of Groningen, Peer Feedback](https://www.youtube.com/watch?v=3inp0AtDWCs), 01.05.2019, EN, Holandia, przygotowanie do używania rubryk.
+- [Ashley Castleberry, The Value of Peer Grading Using Rubrics](https://www.youtube.com/watch?v=lhylv6ItIhQ), ExamSoft, 21.08.2015, EN, USA, dodatkowy kontekst dydaktyczny.
+
+Publiczne tytuły i opisy zweryfikowano 27.12.2026. Nagrania nie zostały odtworzone ani skopiowane; brak potwierdzonej licencji do powtórnego wykorzystania. Linki są odsyłaczami. Nie potwierdzono równie trafnych źródeł RU/ZH/JA. Grafiki i animacja w pakiecie są autorskie, nie korzystają z cudzych treści. Nie zmieniono istniejących rubryk ani struktury Workshop.
