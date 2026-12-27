@@ -416,6 +416,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Objawy neuroglikopenii
 
 ### 3.10. Badanie układu kostno-stawowego
+- [Warsztat porównywalności danych i H5P](3_10_badanie_ukladu_kostno_stawowego.md#28-warsztat-porównywalność-danych-o-kościach-i-funkcjonowaniu) — 6 kart, 2 stacje; do recenzji.
 - Wzrost, proporcje ciała i deformacje kostne
 - Ocena osi kończyn i kręgosłupa
 - Ocena bólu kości i tkliwości

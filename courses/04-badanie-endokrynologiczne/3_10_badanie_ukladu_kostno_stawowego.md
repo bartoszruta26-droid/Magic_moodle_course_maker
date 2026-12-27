@@ -602,7 +602,7 @@ Densytometria DXA mierzy arealną gęstość mineralną kości (aBMD). Jest narz
 | Mężczyźni <50 lat | Z-score | Osteoporozy nie rozpoznaje się na podstawie samego BMD |
 | Dzieci i młodzież | Z-score | Rozpoznanie wymaga oceny złamań, wzrastania i kontekstu klinicznego; nie stosuje się rutynowo kryterium T-score |
 
-ISCD 2023 wskazuje m.in. na ocenę kręgosłupa i biodra w DXA oraz indywidualizację badań kontrolnych. Zmiana BMD musi przekraczać najmniejszą istotną zmianę (LSC) dla danego urządzenia, aby uznać ją za rzeczywistą. Nie należy interpretować różnic pomiędzy aparatami lub ośrodkami bez uwzględnienia kalibracji i precyzji [9].
+ISCD 2023 wskazuje m.in. na ocenę kręgosłupa i biodra w DXA oraz indywidualizację badań kontrolnych. Przy porównywalnych, technicznie prawidłowych badaniach bezwzględna różnica BMD równa lub większa od właściwej LSC spełnia próg istotności statystycznej; nie jest to równoznaczne z kliniczną istotnością. Bez odpowiedniej kalibracji krzyżowej aparatów nie raportuje się ilościowej zmiany między nimi [9].
 
 ### 13.4. FRAX i inne narzędzia
 
@@ -657,7 +657,7 @@ Poniższe testy są narzędziami opisu funkcji, a nie samodzielnymi predyktorami
 | Stanie w różnych pozycjach stóp | Kontrolę posturalną | Zabezpiecz pacjenta przed upadkiem; nie stosuj bez asekuracji |
 | Marsz w miejscu lub niski stopień | Tolerancję i kontrolę ruchu | Tylko przy odpowiedniej wydolności i braku przeciwwskazań |
 
-Nie istnieje jeden próg czasu TUG, który bez kontekstu rozstrzyga o ryzyku upadku u każdego pacjenta. Wynik należy interpretować wraz z historią upadków, chorobami, lekami i obserwacją ruchu. NICE 2025 zwraca uwagę, że testy pojedynczych elementów, w tym TUG, nie przewidują wiarygodnie upadków w izolacji [1].
+Nie istnieje jeden próg czasu TUG, który bez kontekstu rozstrzyga o ryzyku upadku u każdego pacjenta. Wynik należy interpretować wraz z historią upadków, chorobami, lekami i obserwacją ruchu. NICE 2025 zwraca uwagę, że testy pojedynczych elementów, w tym TUG, nie służą do przewidywania indywidualnego ryzyka upadku; mogą opisywać funkcjonowanie [15].
 
 ### 14.4. Bezpieczne przerwanie testu
 
@@ -1322,5 +1322,24 @@ Przygotuj opis badania fikcyjnego pacjenta z bólem pleców, obniżeniem wzrostu
 **Oczekiwany rezultat:** uczestnik potrafi przeprowadzić bezpieczną, uporządkowaną ocenę narządu ruchu, rozpoznać ograniczenia badania i przekazać klinicznie użyteczną informację bez przekraczania kompetencji.
 
 ---
+
+## 28. Warsztat: porównywalność danych o kościach i funkcjonowaniu
+
+Ćwiczenie na fikcyjnych raportach, nie ocena kliniczna ani wykonywanie prób ruchowych. [ISCD Official Adult Positions 2023](https://iscd.org/official-positions-2023/) oraz [Glosariusz ISCD](https://iscd.org/resources/glossary/) wskazują, że statystycznie istotna zmiana BMD osiąga lub przekracza właściwe LSC; warunkiem jest poprawne, porównywalne badanie. Gdy urządzenia nie zostały odpowiednio skalibrowane krzyżowo, nie raportuje się ilościowej zmiany BMD między nimi. Nie należy przenosić LSC innego aparatu na obecne badanie. Nie oznacza to automatycznie klinicznie istotnej korzyści ani rozstrzygnięcia przyczyny zmiany.
+
+[NICE NG249, zalecenie 1.1.1](https://www.nice.org.uk/guidance/ng249/chapter/Recommendations) odradza stosowanie narzędzi predykcyjnych do przewidywania indywidualnego ryzyka upadku w populacji objętej wytyczną. Obserwacja sprawności nie jest tożsama z predykcją upadku. Wnioski należy odnosić do zakresu wytycznej i roli uprawnionego zespołu.
+
+| Karta | Dane modelowe | Rozwiązanie |
+|---|---|---|
+| A | Umowna różnica BMD jest dokładnie równa LSC, spełniono warunki porównania | Osiągnięto próg statystyczny, nie dowiedziono korzyści klinicznej. |
+| B | Dwa aparaty, brak informacji o kalibracji krzyżowej | Nie wyznaczamy ilościowej zmiany między aparatami. |
+| C | Dwa opisy dotyczą innych lokalizacji szkieletowych | Nie odejmujemy wartości; ustalamy miejsce i dokument odniesienia. |
+| D | T-score w pierwszym raporcie i Z-score w drugim | Nie traktujemy ich różnicy jako zmiany BMD. |
+| E | Brak odnotowanego upadku, ale nie wiadomo, czy o niego pytano | Oznaczamy brak informacji, nie liczbę zero. |
+| F | Uczestnictwo poprawiło się dzięki dostępniejszemu otoczeniu | Oddzielamy funkcjonowanie od gęstości mineralnej kości. |
+
+**Stacja 1:** zaznacz warunki porównania w kartach A–D i wskaż, jakich informacji zażądać od właściwej pracowni. Nie ustalaj terminu kontroli. **Stacja 2:** odróżnij historię upadków od obserwacji funkcjonalnej (E–F). Nie przeprowadzaj TUG na uczestnikach. 
+
+[H5P: miejsce, skala, LSC, upadki](h5p/03_10_miejsce_skala_lsc_upadki.h5p) — hotspoty, porównanie obrazów, autorski GIF, trzy zadania. Alternatywa tekstowa: tabela i opis stacji. Pakiet do testu w Moodle, materiał do recenzji endokrynologicznej i rehabilitacyjnej. Źródła publiczne EN, sprawdzone 27.12.2026, odsyłacze bez kopiowania grafik.
 
 *Koniec rozdziału 3.10. Następny punkt konspektu: 3.11. Dokumentacja wyników badania fizykalnego.*
