@@ -76,11 +76,39 @@ W przypadku przyjmowania lub niedawnego odstawienia glikokortykosteroidów nie w
 
 Zapisz identyfikator fikcyjny, czas objawów, wpływ na funkcje, listę źródeł i niewiadomych, przekazane informacje oraz właściwy kolejny krok. Nie wprowadzaj rozpoznania, jeśli nie zostało ustalone. Ocena 0–4 pkt w pięciu kategoriach: precyzja wywiadu, odróżnienie współwystępowania od przyczynowości, poprawność obliczeń, współpraca z zespołem i rozpoznanie alarmu. Próg 16/20, bez błędu krytycznego (zignorowanie alarmu, samodzielna zmiana leczenia lub przypisanie diagnozy na podstawie pojedynczej cechy).
 
+## 7.1. Pracownia D. Objaw, funkcjonowanie i wynik przesiewu
+
+[NICE NG222, 1.2.2–1.2.7][5] wskazuje, że ocena osoby dorosłej z podejrzeniem depresji wymaga szerokiego spojrzenia, nie samej liczby objawów. Właściwa ocena obejmuje ich przebieg, wpływ na funkcjonowanie, wcześniejszą historię i współistniejące problemy zdrowotne. [NICE NG23][4] odróżnia objawy depresyjne towarzyszące menopauzie od stanu spełniającego kryteria rozpoznania depresji. Nie można zatem wnioskować o rozpoznaniu wyłącznie na podstawie wspólnego czasu wystąpienia objawów endokrynologicznych i psychicznych. Obie wytyczne odnoszą się do określonych sytuacji klinicznych w Wielkiej Brytanii; nie zastępują kompetentnej oceny ani polskich zasad organizacji opieki.
+
+### Stacja D1. Trzy różne informacje
+
+Model zawiera trzy dokumenty: fikcyjny dziennik samopoczucia, opis trudności w podejmowaniu codziennych zadań oraz wpis o wyniku przesiewu. Zespół ma przyporządkować zapis do właściwej kategorii i wskazać, z czego nie można wyciągnąć wniosku. Zapis „wynik przesiewu dodatni, rozpoznanie nieustalone” jest czym innym niż diagnoza. W modelu nie przeprowadza się badania psychicznego uczestników ani nie wymaga osobistych wyznań.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| HP7 | Zgłoszenie kilku objawów uznano za pełną diagnozę. | Rozdzielić relację i konieczność kompleksowej oceny. |
+| HP8 | Dwa kwestionariusze mają podobny wynik, ale dotyczą innych przedziałów czasowych. | Oznaczyć ograniczenie porównania. |
+| HP9 | Osoba bez odchyleń laboratoryjnych zgłasza istotne trudności. | Nie bagatelizować; zachować potrzebę właściwej oceny. |
+| HP10 | Wspólny czas pojawienia się dwóch grup objawów uznano za dowód przyczyny. | Rozdzielić chronologię i wniosek przyczynowy. |
+| HP11 | Informacja o wcześniejszych zmianach nastroju została pominięta. | Zachować historię i skierować ją do kompetentnego zespołu. |
+| HP12 | W modelu pojawia się bezpośrednie zagrożenie samobójcze. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999; nie odraczać do badań hormonalnych. |
+
+### Stacja D2. Informacja ilościowa
+
+W 30 fikcyjnych rekordach 20 zawiera datowany opis przebiegu, 18 opis funkcjonowania, 14 oba pola. Oba: 14/30 ≈ 46,7%; przynajmniej jedno: 24/30 = 80%; sześć nie ma żadnego. To rachunek kompletności, nie oszacowanie występowania depresji. Po dwa punkty za każdą kartę, cztery za obliczenia oraz wskazanie ograniczenia. Oceniana jest poprawność pracy z dokumentacją.
+
+[H5P: cztery pola oceny samopoczucia](h5p/10_01_cztery_pola_samopoczucia.h5p) — klikana infografika, porównanie grafik, krótkie autorskie GIF i trzy pytania decyzyjne. Alternatywa tekstowa: tabela HP7–12. Plik wymaga niezależnego pilotażu i testu importu Moodle.
+
+[4]: https://www.nice.org.uk/guidance/ng23/chapter/Recommendations
+[5]: https://www.nice.org.uk/guidance/ng222/resources/depression-in-adults-treatment-and-management-pdf-66143832307909#page=10
+
 ## 8. Bibliografia (Vancouver)
 
 1. NICE. Thyroid disease: assessment and management. NG145. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
 2. American Diabetes Association. Facilitating Positive Health Behaviors and Well-being to Improve Health Outcomes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1). https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
 3. European Society of Endocrinology; Endocrine Society. Diagnosis and therapy of glucocorticoid-induced adrenal insufficiency. 2024. https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency
 4. NICE. Menopause: identification and management. NG23. https://www.nice.org.uk/guidance/ng23/chapter/Recommendations
+
+5. NICE. Depression in adults: treatment and management. NG222, 1.2.2–1.2.7. [EN][5], odczyt 27.12.2026. Odsyłacz bez reprodukcji.
 
 Źródła sprawdzono 24.12.2026. Materiał do recenzji klinicznej oraz próby importu Moodle. Nie wykonano rzeczywistych badań ani leczenia.
