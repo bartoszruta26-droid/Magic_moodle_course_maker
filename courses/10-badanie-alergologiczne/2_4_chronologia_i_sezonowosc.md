@@ -50,6 +50,31 @@ flowchart TD
 
 Alternatywa: najpierw ustal daty i opis trwania, odnotuj źródło i warunki, wskaż braki, a następnie ograniczenia interpretacji. Diagram nie jest algorytmem rozpoznania. H5P zawiera klikaną infografikę, czteroklatkowy GIF bez zapętlenia, porównanie obrazów oraz trzy pytania decyzyjne. Tekstowa alternatywa: CS1–CS6. Po dwa punkty za kartę i cztery za obliczenia oraz uzasadnienie ograniczeń. Niezależna recenzja i pilotaż Moodle otwarte.
 
+## 4. Pracownia D — data prognozy i data obserwacji
+
+W źródłach środowiskowych należy odróżniać czas przygotowania modelowej prognozy od okresu, którego dotyczy przewidywanie. [CAMS – How pollen information serves at the local level][4] opisuje wykorzystanie wyników modelowania połączonych z lokalnymi obserwacjami, co pomaga dopasować informacje do konkretnego obszaru. [CAMS i European Aeroallergen Network][5] wyjaśniają odrębne zadania obserwacji terenowych i modelowania oraz niepewność prognoz. Odnotowanie przewidywanego stężenia nie oznacza bezpośredniego pomiaru indywidualnej ekspozycji. Nawet pomiar dokonany w lokalnej stacji opisuje warunki miejsca i metody obserwacji, a nie osobistą historię konkretnego człowieka.
+
+W dokumentacji edukacyjnej warto zapisywać nazwę zbioru danych, czas publikacji lub wersję prognozy, okres jej ważności, obszar oraz sposób prezentacji. W innym polu umieszcza się deklarowany czas objawów. Nie zastępujemy braków w dzienniku informacją z mapy; nie planujemy celowego kontaktu z pyłkami ani nie ustalamy schematów leczenia.
+
+### Stacja D1. Dwie wersje prognozy
+
+Fikcyjna karta A zawiera przewidywanie dla regionu R na umowny dzień 10 maja, sporządzone 8 maja. Karta B zawiera kolejne przewidywanie dla tego samego dnia, sporządzone 9 maja. Karta C to opis obserwacji lokalnej z dnia 10 maja. Uczestnik odróżnia trzy dokumenty oraz ich czas i rodzaj danych. Różne wartości prognoz dla tego samego dnia mogą wynikać z aktualizacji modelu, nie z faktycznej zmiany objawów. Nie odtwarzamy rzeczywistych stężeń. [CAMS – przykłady lokalnego wykorzystania informacji](https://atmosphere.copernicus.eu/how-cams-pollen-information-serves-local-level) (EN) zawiera ilustracje u wydawcy, bez kopiowania.
+
+### Stacja E. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CS7 | Data publikacji została utożsamiona z dniem prognozy. | Zachować obie daty i opisać ich funkcje. |
+| CS8 | Dwie wersje prognozy uznano za dwa niezależne pomiary. | Odróżnić aktualizację modelu od obserwacji. |
+| CS9 | Lokalna stacja została przedstawiona jako czujnik przy osobie. | Zachować charakter pomiaru środowiskowego. |
+| CS10 | Brak wpisu o objawach uzupełniono danymi z mapy. | Zachować brak; oddzielić oba źródła. |
+| CS11 | Obraz mapy zachowany bez daty i regionu. | Wskazać niepotwierdzoną metrykę, nie porównywać bez podstawy. |
+| CS12 | W modelu dostępne są dane o pogodzie, osoba zgłasza ciężkie nagłe pogorszenie. | W faktycznym zagrożeniu pomoc 112/999, nie oczekiwanie na mapę. |
+
+### Stacja F. Macierz źródeł i czasu
+
+W 21 modelowych kartach 15 ma określony okres ważności prognozy, 13 określony region, a 10 oba pola. Oba: 10/21 ≈ 47,6%; co najmniej jedno: 18/21 ≈ 85,7%; trzy karty nie mają żadnego. To audyt metryk dokumentów środowiskowych, a nie ocena dokładności prognoz lub częstości alergii. Po dwa punkty za CS7–12, cztery za obliczenia oraz dwa za wyjaśnienie niepewności. H5P pozostaje powiązany z wcześniejszym warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
 ## Źródła
 
 1. AAAAI/ACAAI. [Rhinitis 2020: A practice parameter update][1], EN.
@@ -59,5 +84,11 @@ Alternatywa: najpierw ustal daty i opis trwania, odnotuj źródło i warunki, ws
 [1]: https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/Rhinitis-2020-A-practice-parameter-update.pdf#page=11
 [2]: https://atmosphere.copernicus.eu/european-air-quality-forecast-plots
 [3]: https://atmosphere.copernicus.eu/poland
+
+4. CAMS. [How CAMS pollen information serves at the local level][4], EN, odsyłacz do ilustracji wydawcy.
+5. CAMS. [Copernicus joins forces with European Aeroallergen Network][5], EN.
+
+[4]: https://atmosphere.copernicus.eu/how-cams-pollen-information-serves-local-level
+[5]: https://atmosphere.copernicus.eu/copernicus-joins-forces-european-aeroallergen-network-help-hay-fever-sufferers
 
 Odczyt 27.12.2026. Prognozy linkowane, nie pobierano map. Grafiki i animacja H5P oryginalne, bez danych osób; odrębna licencja publiczna nieustalona.
