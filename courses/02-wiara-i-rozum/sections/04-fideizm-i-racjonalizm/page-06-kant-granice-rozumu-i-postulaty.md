@@ -223,3 +223,130 @@ Sześć działań z opcjonalnym punktem na ekran. Przejścia tylko po aktywacji;
 - 🇵🇱 [ZPE – Myśl Immanuela Kanta, część 7](https://zpe.gov.pl/a/wprowadzenie/DUHOhlP80), polski materiał edukacyjny, data strony nieustalona; wsparcie terminologii, nie źródło doktryny.
 
 Dostęp i publiczne metadane odsyłaczy sprawdzono 26.12.2026, filmów nie odtwarzano. Nie kopiujemy obrazu, nagrań, przekładów ani muzyki. Celem jest porównanie stanowisk i zastosowanie zasad w fikcyjnych przypadkach, nie wypowiedź o osobistej wierze ucznia.
+
+
+## 11. 🧭 Pracownia filozofii teoretycznej: pierwsza antynomia, domknięta całość i reguła poszukiwania
+
+**Samodzielne rozwinięcie tematu 2.** Plan 145 minut: 35 minut lektury i przykładu, 95 minut pracy praktycznej, 15 minut omówienia. Celem jest odtworzenie i ocena argumentu w *Krytyce czystego rozumu* oraz uczciwe odróżnienie jego założeń filozoficznych od nauczania katolickiego. Praca dotyczy tekstu filozoficznego, nie wyznaczania osobistego światopoglądu. Wszystkie przypadki praktyczne to fikcyjne katalogi kart. Nie są modelami kosmologicznymi, dowodami na istnienie albo nieistnienie Boga, rekonstrukcją rzeczywistego początku wszechświata ani wskazaniem, że wolno narzucić komukolwiek swoje przekonanie.
+
+### 11.1. Dlaczego rozum sam napotyka na antynomie?
+
+Kant w drugiej księdze dialektyki transcendentalnej *Krytyki czystego rozumu* przedstawia antynomię czystego rozumu jako konflikt tez, który powstaje w dążeniu do tego, co bezwarunkowe. Nie jest to po prostu pomyłka rachunkowa albo banalna sprzeczność dwóch zdań przypadkowo wypowiedzianych przez dwie osoby. Rozum poszukuje warunków tego, co napotyka w poznaniu, i zmierza ku zupełności wyjaśnienia. Problem powstaje, kiedy zaczynamy orzekać o domkniętej bezwarunkowej całości tak, jakby była niezależnie dana jako przedmiot poznania. W pierwszej antynomii pytanie dotyczy, w przybliżeniu, czy świat ma początek w czasie i granicę przestrzenną, czy też jest nieskończony w czasie i przestrzeni. Przy analizie należy rozróżnić część czasową od przestrzennej. Pracownia skoncentruje się na sposobie argumentowania o całości, nie na odtwarzaniu obliczeń kosmologicznych.
+
+Źródłowy tekst można odnaleźć w *Krytyce czystego rozumu*, A426/B454 i dalszych (pierwszy konflikt idei transcendentalnych); część dotyczącą rozwiązania konfliktów kosmologicznych można czytać w A490/B518 i następnych oraz A508/B536 i dalszych. Oznaczenia wskazują paginację wydania pierwszego i drugiego. Wyszukanie numeru strony nie zastępuje odczytania kontekstu. Wersja angielska w przekładzie J. M. D. Meiklejohna udostępniona przez Project Gutenberg korzysta z innych sposobów nawigacji niż współczesne wydania krytyczne; pomocny będzie tytuł części o antynomii, a nie tylko numer ekranu.
+
+W rekonstrukcji rozważania o czasie teza przeciw nieskończonej przeszłości wiąże się z trudnością ukończenia nieskończonego szeregu momentów aż do obecnej chwili. Antyteza przeciw absolutnemu początkowi wskazuje na kłopot z wyjaśnieniem, dlaczego świat miałby rozpocząć się w określonym momencie pustego czasu, a nie innym. Są to krótkie autorskie parafrazy wybranych linii argumentacji, nie tekst całych dowodów. Pytanie o prawomocność tych przesłanek pozostaje przedmiotem szerszej debaty filozoficznej. W szczególności nie wystarczy uznać, że skoro potrafimy naszkicować dwie odpowiedzi, to otrzymaliśmy dowód każdej z nich. Trzeba odtworzyć, jakie przyjęliśmy założenia dotyczące czasu, przedmiotów zmysłowego doświadczenia i pojęcia świata jako całości.
+
+Centralny pomysł rozwiązania Kanta polega na podważeniu wspólnego założenia, że świat zjawisk jako absolutna całość jest dany niezależnie od sposobu ludzkiego poznania. W ramach transcendentalnego idealizmu nie traktuje on kosmologicznej całości jako przedmiotu w pełni danego w doświadczeniu. Nie oznacza to, że świat jest wyobrażoną fikcją ani że wolno dowolnie zmieniać treść doświadczenia. Kant odróżnia przedmioty tak, jak mogą się nam jawić w warunkach poznania, od rzeczy rozważanych niezależnie od tych warunków. W przypadku dwóch pierwszych, zwanych matematycznymi, antynomii nie przyjmuje obu sprzecznych twierdzeń jako prawdziwych zdań o świecie będącym taką niezależnie daną całością. W przypadku antynomii dynamicznych konstrukcja rozwiązania różni się, dlatego nie stosujemy mechanicznie tej samej formuły do wszystkich czterech. Trzecia antynomia, dotycząca wolności i konieczności przyrodniczej, zasługuje na osobną lekturę.
+
+Ważna jest różnica między regułą prowadzącą dalsze badanie a twierdzeniem o gotowym przedmiocie obejmującym całą rzeczywistość. Kiedy w materiale dydaktycznym czytamy, że można poszukiwać dalszych warunków, nie mamy jeszcze dowodu, że odnaleziona sekwencja składa się z już danej bezwarunkowej całości nieskończonej. Analogicznie zatrzymanie badania z powodu granic dostępnego materiału nie jest dowodem, iż poznany szereg kończy się rzeczywistą granicą całości. Poniższe ćwiczenia pomogą uczniowi rozpoznać ten typ różnicy w argumentacji. Nie są jednak dowodem, że Kantowski transcendentalny idealizm jest prawdziwy: papierowa analogia nie obejmuje charakteru czasu, przestrzeni ani kategorii intelektu.
+
+| Pole analizy | Pytanie | Typowy skrót wymagający sprawdzenia |
+|---|---|---|
+| D – dane | Co jest dostępne w doświadczeniu lub w przyjętym przykładzie? | To, co widać, wyczerpuje całość |
+| R – reguła | Co uzasadnia poszukiwanie następnego elementu? | Reguła poszukiwania już ustanowiła cały szereg |
+| C – całość | Czy traktujemy całość jako przedmiot niezależnie dany? | Wszystkie warunki już są nam znane |
+| Z – zakres | Gdzie kończy się uzasadniony wniosek? | Brak dowodu jest dowodem niewystępowania |
+
+![Cztery pola rozpoznania antynomii: dane, reguła, całość i zakres](kant-antynomia-dane-regula-calosc.svg)
+
+*Rysunek 3. Autorska infografika analizy argumentu. Litery nie pochodzą z terminologii Kanta; są pomocą dydaktyczną.*
+
+```mermaid
+flowchart LR
+ D[Dostępne dane] --> R[Reguła dalszego poszukiwania]
+ R --> Q{Czy założono całość jako daną?}
+ Q --> C[Twierdzenie o całości wymaga odrębnego uzasadnienia]
+ C --> Z[Określ zakres wniosku]
+```
+
+Alternatywa tekstowa: odróżnij dane od reguły poszukiwania, zapytaj, czy przyjęto całość jako niezależnie daną, wskaż odrębną przesłankę i zakres wniosku. Niektóre pytania pozostają filozoficznie otwarte.
+
+### 11.2. Rozwiązany przykład: katalog ze starszymi kartami
+
+Redakcja archiwum ma kartę C0, dwie wcześniejsze C−1 i C−2 oraz regułę, że może poprosić o starszą kartę, jeśli posiada wskazanie do następnego zbioru. Na ostatniej dostępnej karcie widnieje nieczytelny kierunek, więc redaktor niczego nie może teraz odczytać o wcześniejszych pozycjach. W katalogu badania zachowały się tylko trzy wpisy. Hipoteza H1 głosi, że wszystkie istniejące karty to dokładnie te trzy. Hipoteza H2 głosi, że istnieją kolejne, lecz nie mamy do nich dostępu. Hipoteza H3 głosi, że szereg może być przedłużany bez określonej końcowej granicy. Te trzy zdania nie są równoważne.
+
+| Pole | Treść |
+|---|---|
+| D | dostępne C0, C−1, C−2 |
+| R | możliwość prośby o poprzednią kartę, jeżeli istnieje dostępne wskazanie |
+| C | H1, H2, H3 – alternatywne opisy całości |
+| Z | dane nie rozstrzygają żadnej z trzech hipotez jako twierdzenia o całości |
+
+Redaktor A uważa, że skoro aktualnie nie odczytano czwartej karty, to C−2 jest rzeczywistą pierwszą kartą archiwum. Redaktor B twierdzi, że skoro potrafi pomyśleć o czwartej karcie, to wszystkie dalsze karty muszą już istnieć jako bezgraniczna całość. Obaj odczytują ten sam brak w materiale, lecz wprowadzają odmienne i nieuzasadnione założenia. Można pokazać dwa skończone katalogi zgodne z danymi: jeden z trzema, drugi z pięcioma kartami, a także opis reguły tworzenia kolejnych kart bez deklaracji kompletnego rejestru. Takie przykłady wystarczają do wykazania, że sama obserwacja trzech kart nie rozstrzyga pomijanych przesłanek. Nie wystarczają do dowodu fizycznej lub metafizycznej nieskończoności.
+
+Dobrze sformułowana notatka brzmi: „Obecnie odczytano trzy karty. Nie potwierdzono absolutnej liczebności archiwum. Możemy wskazywać, pod jakimi warunkami badanie będzie kontynuowane, ale nie utożsamiamy jego reguły z twierdzeniem o liczbie wszystkich istniejących kart”. Rozwiązanie przykładu uczy wstrzymania nieuzasadnionego wniosku, a nie rezygnacji z dalszego rozumu. Katalog fizyczny może w rzeczywistości być skończony; jako przedmiot lokalnego doświadczenia jego stan różni się zasadniczo od filozoficznego pojęcia świata jako całkowitości zjawisk. Nie wolno przenosić wyniku uczniowskiej łamigłówki wprost do Kantowskiej kosmologii transcendentalnej.
+
+### 11.3. ✍️ Pracownia A: teza, antyteza i przesłanka wspólna (24 minuty)
+
+Przeczytaj w pierwszej antynomii fragment tezy, a następnie antytezy odnoszący się do czasu. Wybierz po jednym argumencie i zanotuj własnymi słowami, nie kopiując długiego cytatu.
+
+1. W dwóch kolumnach zapisz tezę i antytezę. Oddziel ich wnioski od przesłanek. Zaznacz, że rekonstruujesz konkretny konflikt w tekście, a nie wyrażasz osobisty światopogląd autora całego kursu.
+2. W tezie wskaż rolę problemu ukończenia nieskończonego szeregu. W antytezie wskaż rolę pojęcia pustego czasu i pytania, co wyróżnia moment początku. Nie przedstawiaj tych skrótów jako pełnych dowodów Kanta.
+3. Zastanów się, jaką rolę w obu rozważaniach odgrywa idea świata jako całości. Spróbuj zapisać pytanie o warunki prawomocnego orzekania o tej całości. Nie zastępuj tego kroku stwierdzeniem „obie strony się mylą”.
+4. Przeczytaj odrębnie część o idealizmie transcendentalnym jako rozwiązaniu konfliktu kosmologicznego. Oznacz, które twierdzenie należy do rekonstrukcji filozofii Kanta i które do własnej analizy.
+5. Przygotuj trzyzdaniowe podsumowanie, w którym użyjesz słów „warunek”, „całość” i „rozum”, ale unikniesz deklaracji fizycznej budowy wszechświata.
+
+**Klucz A.** Teza pierwszej antynomii obejmuje początek czasowy i granice przestrzeni, antyteza ich zaprzeczenie. W części czasowej argument tezy wykorzystuje problem nieskończonego szeregu jako ukończonego, argument antytezy – problem wyróżnienia momentu początku w pustym czasie. Kant bada wspólne założenie o całkowitości pojmowanej jako niezależnie dana. Uczeń może wskazać wątpliwości do zrekonstruowanych przesłanek, lecz nie powinien przypisywać tych wątpliwości Kantowi bez odnośnika. Poprawnym rezultatem jest wykazanie, że pytanie o przesłankę całości ma tu znaczenie, nie arbitralne wybranie zwycięzcy na podstawie krótszego tekstu.
+
+### 11.4. ✍️ Pracownia B: trzy katalogi i reguła dalszego badania (24 minuty)
+
+W fikcyjnej redakcji A0, A−1, A−2 są znane, a prośba o następną kartę została złożona. Odpowiedź na prośbę nie dotarła. Przyjmij trzy scenariusze:
+
+| Scenariusz | Dodatkowe założenie |
+|---|---|
+| M1 | wcześniej nie wydrukowano innych kart |
+| M2 | wydrukowano A−3, A−4, których nie odczytano |
+| M3 | każda odczytana karta uprawnia do następnego pytania, nie zapisano wszystkich istniejących kart |
+
+1. Sprawdź, czy którekolwiek z dodatkowych założeń jest sprzeczne z tym, że znamy dokładnie trzy karty. Uzasadnij.
+2. W M1 mamy dodatkowe twierdzenie o kompletności katalogu. Z czego ono wynika w naszym zadaniu? Czy wynika z samej listy odczytanych kart?
+3. W M3 odróżnij możliwość kontynuacji pytania od zagwarantowanej odpowiedzi. Sformułuj regułę nauczyciela, która wskazuje, kiedy warto zadać następne pytanie, bez gwarantowania istnienia kolejnej karty.
+4. Redaktor zamierza nazwać M3 „nieskończonym katalogiem już gotowym”. Popraw to zdanie tak, aby rozróżnić regułę działania i twierdzenie o całości. Zaznacz, że analogia nie rozstrzyga rzeczywistej natury świata.
+5. Sporządź krótkie wyjaśnienie dla początkującego: z trzech danych nie wynika samoistnie ani brak czwartej karty ani nieskończona liczba kart.
+
+**Klucz B.** Wszystkie trzy opisy mogą współistnieć z podaną informacją o dostępie do trzech kart, jeśli M3 oznacza regułę pytania i dopuszcza brak odpowiedzi. M1 wymaga niezależnego założenia o kompletności, którego sama lista nie zawiera. W M2 mamy dodatkowe, nieodczytane karty, a w M3 nie ma twierdzenia o rzeczywistej liczbie wszystkich kart. Poprawna notatka brzmi „M3 wskazuje regułę dalszego pytania przy dostępnych warunkach; nie ustala gotowej liczby kart”. Jeżeli uczestnik dopisze informację o realnym świecie albo początkowym stanie wszechświata, powinien ją oddzielić jako interpretację filozoficzną, która wymaga osobnego uzasadnienia.
+
+### 11.5. ✍️ Pracownia C: rozróżnienie rodzajów twierdzeń (24 minuty)
+
+Fikcyjna redakcja antologii przygotowała trzy podpisy:
+
+- P: Kant przedstawia w pierwszej antynomii dwie przeciwstawne odpowiedzi na pytanie o czas i przestrzeń świata.
+- Q: Skoro w rekonstrukcji Kanta obie strony mają trudności, katolicka nauka o stworzeniu została obalona.
+- R: Papierowe zadanie ze skończonym katalogiem dowodzi, że Kant mylił się na temat czasu.
+
+1. Dla P wskaż fragment *Krytyki czystego rozumu* i odróżnij opis stanowiska od przyjęcia tego stanowiska.
+2. W Q wskaż przeskok od argumentu filozoficznego do konkluzji o doktrynie. Czy w samym zdaniu podano dodatkowy argument łączący te porządki?
+3. W R rozpoznaj różnicę między lokalnym katalogiem oraz pojęciem całości zjawisk w filozofii Kanta. Ustal, czy zastosowanie odmiennych reguł do dwóch pojęć jest sprzecznością.
+4. Porównaj z *Fides et ratio* nr 49–50. Odnotuj, że Kościół rozróżnia filozofię jako odrębną dziedzinę poznania i własne rozeznanie treści filozoficznych w stosunku do wiary. Nie przedstawiaj encykliki jako alternatywnego podręcznika rozwiązań matematycznych.
+5. Przeredaguj Q i R w dwóch zdaniach, które zawierają rzeczywiste ograniczenie wnioskowania oraz pozostawiają miejsce na uczciwy spór filozoficzny.
+
+**Klucz C.** P jest opisem stanowiska, który można potwierdzić w tekście pierwszej antynomii. Q błędnie wyprowadza ogólny wniosek teologiczny z problemu wybranego argumentu filozoficznego, pomijając niezależne przesłanki. R myli przykład skonstruowany do lekcji z filozoficzną ideą świata. Przykład korekty: „Kantowska krytyka kosmologicznej argumentacji stanowi wyzwanie dla określonych roszczeń rozumu teoretycznego. Z samej łamigłówki katalogu nie wynika rozstrzygnięcie o całości świata ani o nauce katolickiej”. Nie należy traktować konstytucji soborowych ani encyklik jako bezpośrednio identycznych z filozofią Kanta. Nauka katolicka o naturalnym poznaniu Boga i filozoficzna krytyka poznania teoretycznego różnią się na istotnym poziomie, omówionym w §5 strony; to nie znaczy, że każdy argument Kanta należy odrzucić bez lektury ani że wszystkie są zgodne z doktryną.
+
+### 11.6. ✍️ Pracownia D: projekt akapitu eseju (23 minuty)
+
+Napisz akapit, 150–220 słów, w którym uczestnik analizuje pierwszą antynomię bez nazywania któregokolwiek światopoglądu niegodnym dyskusji. Zastosuj pola D, R, C, Z. W pierwszym zdaniu podaj źródło, w kolejnych odtwórz dwa przeciwstawne argumenty, następnie wskaż Kantowski sposób rozwiązania i zaznacz, że sama rekonstrukcja nie jest przyjęciem stanowiska. Na końcu odróżnij spór filozoficzny od oficjalnego nauczania katolickiego.
+
+Dla własnego akapitu sporządź dwa pytania: czy nie potraktowałem tego, co dostępne, jako pełnej całości; czy nie pomyliłem możliwości dalszego badania z dowodem istnienia wszystkich elementów? Następnie odczytaj jeszcze raz rozdział o antynomii i przepisz jedno zdanie, które nadmiernie wykraczało poza źródło. Nie musisz ujawniać prywatnych poglądów; oceniana jest argumentacja w tekście. Przy gotowości do pracy w parach możesz wymienić się fikcyjnym komentarzem do akapitu. Wersja samodzielna jest równoważna.
+
+**Klucz D.** Akapit powinien podawać A426/B454 i dalsze, odtworzyć dwa motywy sporu o czas, wyjaśnić problem założenia całkowitości, odróżnić regułę poszukiwania od przedmiotu niezależnie danego i nie wyciągać z analogii papierowej tezy kosmologicznej. Różne filozoficzne oceny są dopuszczalne, jeśli argument jest jawny. Rubryka formacyjna 12 punktów: po 2 za odnośnik, rekonstrukcję tezy, rekonstrukcję antytezy, wyjaśnienie wspólnego założenia, granicę analogii i odróżnienie interpretacji od doktryny. Bez oceny osobistej wiary lub poziomu religijności.
+
+### 11.6.1. Dodatkowe sprawdzenie argumentu: dwie różne negacje
+
+Zwróć uwagę na dwie odpowiedzi w fikcyjnej redakcji. Pierwsza: „Nie ma podstaw do twierdzenia, że katalog H jest bezgraniczny”. Druga: „Katalog H nie jest bezgraniczny”. Pierwsza wypowiedź dotyczy podstaw poznawczych, druga przypisuje katalogowi pewną własność. Z braku wystarczających podstaw dla jednego twierdzenia nie wynika samoistnie prawdziwość twierdzenia przeciwnego. Analogicznie zdanie „nie możemy teraz ustalić pierwszej karty” różni się od „pierwsza karta nie istnieje”. Wybór słowa „nie” w obu zdaniach nie tworzy ich równoważności. Nie jest to pełne rozwiązanie antynomii Kanta; pokazuje jedynie jeden z problemów językowych, których unikamy przy jej rekonstrukcji.
+
+Dopisz do akapitu eseju dwa zdania o fikcyjnym archiwum. W pierwszym zaznacz ograniczenie poznawcze, a w drugim opisz warunkowy wniosek o kompletności przy dodatkowym założeniu. Przykład: „Z samych trzech odczytanych kart nie można ustalić liczebności zbioru. Jeżeli niezależny wykaz wszystkich kart potwierdza te trzy pozycje i swoją kompletność, wówczas liczebność katalogu można określić w ramach tego wykazu”. Wyjaśnij, dlaczego dopiero drugie zdanie podaje dodatkową przesłankę. Jeśli analogię stosujesz do debaty filozoficznej, zaznacz, że niezależny pełny wykaz jest łatwy do pomyślenia dla lokalnego archiwum, ale nie jest przez to dostępny dla całkowitości zjawisk opisywanej w antynomii. Uczestnik może argumentować, że Kant nie udowodnił swego rozwiązania; niech jednak wskaże konkretną przesłankę i sposób jej zakwestionowania, zamiast utożsamić brak własnej zgody z obaleniem autora.
+
+### 11.7. 🎨 Interaktywny projekt i źródła
+
+[Autorska animacja czterech kart](kant-antynomia-dane-regula-calosc.gif) jest rzeczywistym plikiem GIF, cztery fazy widoczne w kolejności D,R,C,Z, jednokrotne odtworzenie, bez dźwięku. [Specyfikacja H5P](kant-antynomia-storyboard.md) jest **nieoperacyjnym storyboardem**, nie działającym H5P. Nie potwierdzono zgodnej biblioteki bogatej prezentacji w tym kursie, dlatego nie tworzono fałszywego pakietu. Wszystkie etapy mają tekstową i statyczną alternatywę powyżej. 
+
+- Immanuel Kant, [The Critique of Pure Reason](https://www.gutenberg.org/cache/epub/4280/pg4280-images.html), przekład J. M. D. Meiklejohna, EN, tekst historyczny A426/B454 i dalsze, część o antynomii. Odpowiedniki odnajduj według paginacji A/B w wydaniu krytycznym.
+- [Kant’s Prolegomena](https://dev.gutenberg.org/cache/epub/52821/pg52821-images.html), historyczny tekst filozofa, EN, fragment o czterech antynomiach. 
+- Jan Paweł II, [Fides et ratio](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), 14.09.1998, oficjalne źródło kościelne; nr 49–50. 
+- [Kant's Critique of Pure Reason, Video 49 – The Antinomy](https://www.youtube.com/watch?v=-TCbJJdB_lo), Victor Gijsbers, Uniwersytet w Lejdzie, Niderlandy, EN, 27.04.2021.
+- [Kant's Critique of Pure Reason, Video 51 – The Antinomy](https://www.youtube.com/watch?v=WHn1n9BsNZU), Victor Gijsbers, EN, Niderlandy, 03.05.2021.
+- [Critique of Pure Reason: Antinomies and Transcendental Idealism](https://www.youtube.com/watch?v=V_3VuWVWiZM), Ergo, Reed Winegar (Fordham University), USA, EN, 03.09.2026.
+- [Kant: Critique of Pure Reason, Antinomy Part 1](https://www.youtube.com/watch?v=kgtfbr_Xb0A), Kazuki Inoue's seminar channel, Japonia, JA według opisu serii, 07.08.2020.
+
+Metadane sprawdzono 27.12.2026. Nagrania są interpretacjami i pomocą do lektury, nie źródłami doktrynalnymi. Nie odtwarzano ich, nie wykorzystano grafik ani nagrań, licencji do ponownego użycia nie potwierdzono. Diagram i GIF są oryginalnymi materiałami tej pracowni.
