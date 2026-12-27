@@ -55,4 +55,19 @@ W zdaniu „bariera została osłabiona” nie podano jeszcze, jak to ustalono. 
 
 Praktyczne rozróżnienie: opis powierzchni odpowiada na pytanie o to, co odnotowano na powierzchni; działanie bariery jest funkcją; głębokość struktury jest informacją o położeniu. Ustalenie jednej z tych cech nie oznacza ustalenia pozostałych. Jeśli karta nie zawiera potrzebnej informacji, należy wpisać „nie określono w materiale”, a nie „prawidłowo” lub „nieprawidłowo”.
 
-Przejdź do [pięciu stacji i dwunastu kart](praktyka.md) oraz [H5P](warstwy.h5p).
+## 2.1.5. Granice warstw, płaszczyzna przekroju i struktury przechodzące między nimi
+
+W prostym schemacie naskórek, skóra właściwa i tkanka podskórna są często przedstawione w postaci równoległych pasów. W rzeczywistości granica między naskórkiem a skórą właściwą ma nierównomierny przebieg, a część struktur rozciąga się przez więcej niż jeden przedział. [DermNet, Structure of normal skin](https://dermnetnz.org/topics/the-structure-of-normal-skin) pokazuje m.in. zagłębienia naskórka i brodawki skóry właściwej oraz związek poszczególnych struktur z funkcją i lokalizacją. W schemacie nie należy traktować granicy jako gładkiej, idealnej linii, od której można odmierzać prawdziwą głębokość klinicznej zmiany. W rzeczywistym preparacie kierunek przekroju ma wpływ na wygląd struktury; okrągły profil przeciętego przewodu nie jest automatycznie nowym narządem ani zmianą chorobową. Nie odtwarzamy procedur uzyskiwania preparatów.
+
+[OpenStax §5.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin) omawia przydatki skóry, m.in. mieszki włosowe, gruczoły potowe i łojowe. Są przydatne jako przykład pokazujący, że widoczny otwór na powierzchni nie wyznacza głębokości całej struktury. Część wydzielnicza gruczołu i jego przewód mają odrębne role; ujście przewodu może znajdować się przy powierzchni lub, zależnie od rodzaju gruczołu, w obrębie mieszka. Nie przypisujemy położenia wszystkich struktur na podstawie pojedynczej ilustracji. Szczegółowe przydatki są tematem późniejszej nauki; tutaj interesuje nas rozróżnienie powierzchni, warstwy oraz przebiegu struktury. 
+
+| Pojęcie | Rola w modelu | Granica wnioskowania |
+|---|---|---|
+| Granica naskórkowo-skórna | Miejsce połączenia dwóch tkanek, często pofałdowane | Nie wskazuje automatycznie poziomu procesu patologicznego. |
+| Ujście na powierzchni | Widoczny koniec struktury przewodowej | Nie wyznacza pełnego przebiegu i głębokości przewodu. |
+| Przekrój poprzeczny | Obraz przecięcia modelowej struktury w jednej płaszczyźnie | Nie pokazuje całej długości. |
+| Przekrój podłużny | Ujęcie przykładowego przebiegu wzdłuż struktury | Nie gwarantuje objęcia wszystkich odgałęzień. |
+
+W [słowniku dermatopatologicznym DermNet](https://dermnetnz.org/topics/dermatopathological-terminology) opisano strefę błony podstawnej oraz znaczenie precyzyjnego wskazywania warstw w opisach. W pracy dydaktycznej odróżniamy nazwę warstwy od nazwy zmiany, a wynik wcześniejszej specjalistycznej oceny od własnej interpretacji. Jeżeli w fikcyjnym dokumencie zapisano wyraźnie „brak części przekroju”, nie można odpowiadać na pytanie o nieobecną strukturę. Nie pełnimy funkcji dermatopatologa. Żadna czynność w tej stacji nie dotyczy rzeczywistych zdjęć, biopsji, próbek ani badań fizykalnych.
+
+Przejdź do [siedmiu stacji i osiemnastu kart](praktyka.md) oraz [H5P](warstwy.h5p).

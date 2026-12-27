@@ -45,3 +45,22 @@ Każdy uczestnik otrzymuje sześć kart. Powinien zaznaczyć źródło informacj
 | DS12 | Nie ma informacji o głębokości procesu, a w podsumowaniu zapisano „głębsze tkanki prawidłowe”. | Zamienić wniosek na „nie określono głębokości”; brak informacji nie oznacza normy. |
 
 Ocena: 2 punkty za opis źródła, 2 za poprawne pojęcie, 2 za granicę wniosku w każdej karcie. Maksymalnie 36 punktów; wyniki mają znaczenie dydaktyczne, bez norm klinicznych.
+
+## Stacja F. Ta sama struktura w dwóch abstrakcyjnych przekrojach
+
+Uczestnicy otrzymują dwa przygotowane rysunki: pierwszy zawiera podłużny pasek przecinający trzy modelowe obszary, drugi kształt kolisty oznaczony jako przekrój tego samego paska. Prowadzący zaznacza, że są to figury geometryczne, nie obrazy skóry. Zespół odpowiada, które informacje zachowano w każdej płaszczyźnie i których nie można z niej odtworzyć. Otwórz autorski [schemat warstw](schemat.svg) i wskaż, dlaczego proste linie nie oddają złożoności rzeczywistej granicy. Następnie odszukaj w źródłowym OpenStax 5.2 podpis do ilustracji przydatku. Nie kopiuj ilustracji; opisz własnymi słowami różnicę między ujściem i głębszą częścią.
+
+Model liczbowy: A ma odcinek o długości 4 umownych pól, B przedstawia wyłącznie koniec tego odcinka. Brak danych o liczbie pól w B uniemożliwia obliczenie długości całej struktury. Jeśli model C pokazuje odcinek 6 pól na tej samej siatce, różnica między długościami rysunków A i C wynosi 2 pola. Nie są to milimetry grubości skóry, nie obliczamy parametrów klinicznych.
+
+## Stacja G. Notatka o położeniu i źródle informacji
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| DS13 | Gładką granicę na schemacie utożsamiono z wierną anatomią. | Wskazać uproszczenie modelu, pofałdowanie granicy. |
+| DS14 | Ujście struktury uznano za informację o całym jej przebiegu. | Rozdzielić położenie ujścia i pełną strukturę. |
+| DS15 | Kształt kolisty na rysunku opisano jako oddzielny narząd. | Zachować informację o płaszczyźnie; nie diagnozować z figury. |
+| DS16 | Przekrój nie obejmuje części materiału, a autor opisuje ją jako prawidłową. | Zaznaczyć obszar nieoceniony. |
+| DS17 | Różnicę dwóch umownych pól nazwano 2 mm. | Nie przypisywać jednostek fizycznych do bezskalowego schematu. |
+| DS18 | Czytelnik chce sprawdzić głębokość zmiany przez nacisk na skórę uczestnika. | Nie wykonywać tej próby; korzystać wyłącznie z kart. |
+
+Zespół przygotowuje trzy zdania: jakie źródło opisuje strukturę, jaki obszar przedstawiono oraz czego nie można z materiału ustalić. Druga osoba potwierdza, że nie przypisano figurze znaczenia klinicznego i że użyto właściwych jednostek. Ocena po 1 pkt za rozpoznanie błędu i uzasadnienie, maks. 12. To ćwiczenie terminologii anatomicznej, a nie kwalifikowanie do badań. W realnej sytuacji zgłaszanych niepokojących zmian należy zapewnić profesjonalną ocenę bez odtwarzania ćwiczeń.
