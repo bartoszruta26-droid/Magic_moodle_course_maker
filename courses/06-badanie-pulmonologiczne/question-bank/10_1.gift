@@ -1,0 +1,23 @@
+::PULM101_KOMP_01::Projekt nie spełnia F, lecz ma najwyższą ocenę C i E. Co robimy w zadanym modelu? {=Pozostaje poza rundą#Warunek dopuszczenia jest odrębny od rankingu. ~Wygrywa automatycznie#Punkty nie zastąpią warunku F. ~Zmieniamy warunek bez uzgodnienia#Regułę należy jawnie uzgodnić.}
+
+::PULM101_KOMP_02::A ma (7,6), B ma (5,6). Czy A dominuje B? {=Tak#A jest lepszy w C i nie gorszy w E. ~Nie#Wystarcza ścisła przewaga w co najmniej jednej cesze. ~Tylko gdy obie cechy są większe#Druga cecha może być równa.}
+
+::PULM101_KOMP_03::A ma (9,3), B ma (3,9). Relacja dominacji? {=Żaden nie dominuje drugiego#Każdy jest lepszy w innej cesze. ~A dominuje B#A jest słabszy w E. ~B dominuje A#B jest słabszy w C.}
+
+::PULM101_KOMP_04::Przy wagach 0,5 i 0,5 projekt (8,4) ma wynik? {=6#Średnia ważona to 6. ~12#To suma bez wag. ~4#To jedna cecha.}
+
+::PULM101_KOMP_05::Przy wagach 0,8 i 0,2 projekt (8,4) ma wynik? {=7,2#6,4 plus 0,8 daje 7,2. ~6#To wynik przy równych wagach. ~8#To nie jest wynik obydwu cech.}
+
+::PULM101_KOMP_06::Czy niezdominowany projekt musi wygrywać dla każdej wagi? {=Nie#Zbiór niezdominowanych nie jest jednym rankingiem. ~Tak#Różne preferencje mogą zmieniać kolejność. ~Zawsze przy dwóch cechach#Dwie cechy również mogą tworzyć kompromis.}
+
+::PULM101_KOMP_07::Jednej oceny brakuje. Co zapisujemy? {=Brak i zakres wariantów#Nieznana wartość nie jest konkretną liczbą. ~Zero bez uzasadnienia#Minimum jest tylko możliwym wariantem. ~Średnią innych jako fakt#Oszacowanie nie jest potwierdzonym wpisem.}
+
+::PULM101_KOMP_08::Wynik B to 5,25 plus 0,25 razy N. Kiedy dorównuje 7? {=N wynosi 7#5,25 plus 1,75 daje 7. ~N wynosi 5#Wynik byłby 6,5. ~N wynosi 9#Wynik byłby 7,5.}
+
+::PULM101_KOMP_09::Dwie identyczne kolumny C dostają po 1/3, a E 1/3. Łączna waga C? {=2/3#Dwie wagi sumują się. ~1/3#To waga jednej kolumny. ~1/2#Nie zachowano poprzedniej połowy.}
+
+::PULM101_KOMP_10::Wynik zmienił się wyłącznie po zmianie wag. Co wiadomo? {=Zmianie uległa preferencja modelu#Wagi i oceny są oddzielnymi elementami. ~Projekt na pewno się poprawił#Nie ma dowodu zmiany projektu. ~Zmieniły się wszystkie źródłowe oceny#Oceny w założeniu pozostały stałe.}
+
+::PULM101_KOMP_11::Czy równe wyniki ważone oznaczają identyczne cechy projektów? {=Nie#Kompromisy mogą prowadzić do remisu. ~Tak#Różne pary dają ten sam wynik. ~Tylko przy równych wagach#Równe wagi nie eliminują różnic.}
+
+::PULM101_KOMP_12::Czy ranking papierowych kart stanowi decyzję o rehabilitacji? {=Nie#Model dotyczy kart edukacyjnych. ~Tak#Nie opisuje zdrowia lub terapii. ~Tylko gdy trzy kryteria#Liczba kryteriów nie zmienia zakresu modelu.}
