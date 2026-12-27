@@ -91,6 +91,37 @@ Prowadzący przekazuje fikcyjny opis zagrożenia komunikacyjnego. Wariant A pole
 
 W zbiorze 25 fikcyjnych działań 19 zawiera zapis konsultacji, 17 potwierdzenie realizacji, 14 oba pola. Oba: 56%; co najmniej jedno: 22/25 = 88%; trzy nie mają żadnego. Tylko konsultację opisano w pięciu kartach, tylko realizację w trzech. Ocena rachunku nie jest oceną ryzyka ani potwierdzeniem zgodności rzeczywistego pracodawcy z prawem. W modelu warto przypisać każdemu brakowi osobę odpowiedzialną, nie wymyślać dat ani wyników. Po dwa punkty za RZ7–12, cztery za obliczenia oraz dwa za wyjaśnienie hierarchii działań. H5P pozostaje powiązany z wcześniejszym warsztatem, a tabela jest uzupełnieniem tekstowym.
 
+## 8. Dokument oceny a dowód wykonania
+
+W [§ 39a ust. 3 ogólnych przepisów BHP][2] istotny jest związek między opisem stanowiska, wynikami oceny poszczególnych czynników, środkami profilaktycznymi oraz tym, kiedy i przez kogo dokonano oceny. Nie wystarczy ogólne hasło „gabinet bezpieczny”. Opis ma umożliwić identyfikację pracy, jej wyposażenia, materiałów, osób oraz warunków. Wynik należy rozpatrywać w granicach zastosowanej metody i danych, a nie odrywać go od tego opisu. Materiał PIP wyjaśnia te kategorie; rzeczywiste ustalenia pozostają zadaniem odpowiedzialnych osób.
+
+### Stacja G. Przegląd wersji dokumentu
+
+Trzy fikcyjne arkusze oznaczono W1, W2 i W3. W1 opisuje jedno stanowisko, W2 dodaje zadania pomocnicze, W3 zawiera wyniki przeglądu, ale nie wskazuje dnia oceny. Uczestnik nie zatwierdza żadnego arkusza. Zamiast tego sporządza rejestr różnic: zakres, data, źródło informacji, czego nie ustalono i kto ma rozstrzygnąć niejasność. W czasie pracy w parach jedna osoba przedstawia historię dokumentu, druga wskazuje brakujące połączenia pomiędzy zapisami. Zamiana ról pozwala sprawdzić, czy obie osoby potrafią odtworzyć następstwo zmian bez dopowiadania faktów.
+
+| Pole kontrolne | Pytanie do modelowego dokumentu | Co zrobić z brakiem |
+|---|---|---|
+| Zakres | Czy wynik dotyczy tych samych czynności co opis? | Zachować rozbieżność do sprawdzenia. |
+| Czynnik | Czy wskazano, do którego czynnika odnosi się rezultat? | Nie przenosić wyniku na inne warunki. |
+| Data | Kiedy faktycznie dokonano oceny? | Nie zastępować datą wydruku. |
+| Osoba | Kto dokonał oceny? | Zgłosić brak identyfikacji, nie uzupełniać fikcyjnie. |
+| Informacja | Którą wersję przekazano pracownikom? | Ustalić wersję z dowodu, nie z pamięci. |
+
+### Stacja H. Sześć przypadków warsztatowych
+
+| Karta | Opis fikcyjny | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| RZ13 | Dokument wydrukowano 15 maja, ocenę wykonano 7 maja. | Zachować obie daty i ich znaczenie; druk nie jest nową oceną. |
+| RZ14 | W jednym pliku połączono opis dwóch różnych stanowisk, ale do wyników nie przypisano żadnego. | Zgłosić niejednoznaczność powiązania; nie uśredniać wyników. |
+| RZ15 | Zapis „brak danych” zamieniono podczas przepisywania na „brak zagrożenia”. | Przywrócić faktyczne znaczenie brakujących danych; nie tworzyć rozstrzygnięcia. |
+| RZ16 | Osoba zapoznana z kartą W1 ma potwierdzenie podpisane przed opracowaniem W2. | Podpis dotyczy W1; osobno ustalić przekazanie aktualnej wersji. |
+| RZ17 | Pole „osoba oceniająca” wskazuje konto użyte do wydruku. | Sprawdzić, kto faktycznie oceniał; konto drukujące tego nie potwierdza. |
+| RZ18 | W wyniku dla czynnika zapisano planowane zabezpieczenie jako już dostępne. | Rozdzielić warunki faktyczne i planowane; przekazać rozbieżność do oceny. |
+
+### Stacja I. Porządek danych
+
+W 40 kartach fikcyjnych 32 mają datę dokonania oceny, 29 wskazują osoby dokonujące oceny, a 26 mają oba zapisy. Oba pola: 26/40 = 65%; przynajmniej jedno: 35/40 = 87,5%. Pięć nie ma żadnego. Tylko datę ma sześć, tylko osoby trzy. Prowadzący prosi o sprawdzenie sumy 26 + 6 + 3 + 5 = 40. Wynik ilościowy opisuje wyłącznie zestaw pól; nie świadczy o jakości oceny ani o poziomie realnego zagrożenia. Punkty: po dwa za karty RZ13–18, cztery za obliczenia i dwa za prawidłowe rozróżnienie dat. Uczestnik ma uzasadnić odpowiedź własnymi słowami.
+
 ## Źródła
 
 1. Kodeks pracy. [Tekst jednolity ogłoszony 1.09.2026, Dz.U. 2026 poz. 1245, art. 226](https://api.sejm.gov.pl/eli/acts/DU/2026/1245/text/I/D20261245.pdf#page=82), PL.
