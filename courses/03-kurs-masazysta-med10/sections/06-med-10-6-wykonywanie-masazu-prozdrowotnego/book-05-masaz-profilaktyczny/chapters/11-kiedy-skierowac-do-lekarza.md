@@ -1,55 +1,26 @@
 # 6.5.10. Kiedy skierować do lekarza
 
-*Rozdział szczegółowy (podrozdział) tematu 6.5 — Masaż profilaktyczny*
+> Szkic do recenzji klinicznej, zawodowej i prawnej. Wszystkie karty są fikcyjne. Nie wykonujemy zabiegów, badań, prób wysiłkowych ani technik manualnych na uczestnikach; nie planujemy indywidualnej terapii. Kurs nie nadaje kwalifikacji MED.10.
 
-## Dlaczego to ważne
+[Rozdział zbiorczy i źródła](01-masaz-profilaktyczny.md)
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+## Istota zagadnienia
 
-## Istota zagadnienia — ujęcie systematyczne
+Rola osoby pracującej w granicach kompetencji obejmuje dostrzeżenie niepokojących zmian i zapewnienie właściwej drogi pomocy. NICE NG127 [8] wskazuje określone sytuacje wymagające natychmiastowej oceny neurologicznej. W realnej sytuacji zagrożenia życia lub zdrowia 112/999; nie odraczamy wezwania, nie przemieszczamy osoby w celu wykonania ćwiczenia i postępujemy zgodnie z instrukcjami dyspozytora. Rzeczywiste szkolenie pierwszej pomocy wymaga odpowiedniej metodyki. Nie odgrywamy nagłych stanów na uczestnikach.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## Warsztat: sześć fikcyjnych przypadków
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Karta | Dane modelowe | Wskazówka i klucz |
+|---|---|---|
+| P10.1 | Nagła utrata świadomości lub nieprawidłowy oddech. | Natychmiastowa pomoc w realnym zdarzeniu, instrukcje dyspozytora. |
+| P10.2 | Nowa ciężka duszność i ból w klatce. | Natychmiastowa pomoc, bez czekania na dokończenie wizyty. |
+| P10.3 | Nowe zaburzenia funkcji pęcherza przy silnym bólu krzyża. | Pilna właściwa ocena; nie wykonywać zabiegu. |
+| P10.4 | Utrzymujące się niejasne dolegliwości. | Właściwa konsultacja, bez diagnozowania. |
+| P10.5 | Osoba odmawia czynności. | Nie wykonywać; nie wymuszać zgody. |
+| P10.6 | W przeszłości nie stwierdzono nieprawidłowości, dziś ciężkie pogorszenie. | Nie uznawać starego wyniku za aktualny; właściwa pomoc. |
 
-## Metodyka postępowania — krok po kroku
+## Zadanie i samoocena
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
-
-## Scenariusz sytuacyjny (studium przypadku)
-
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
-
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Kiedy skierować do lekarza. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Napisz modelowy komunikat o fakcie, zmianie, czasie i potrzebie pomocy. Nie ćwicz na ludziach ani nie opracowuj protokołu leczenia. Oceń każdą kartę po dwa punkty: rozpoznanie właściwej informacji oraz uzasadnione, bezpieczne postępowanie. Prowadzący nie wymaga prywatnych zwierzeń; uczestnicy nie wykonują czynności na osobach. Norma populacyjna i modelowy rachunek nie są wskazaniami klinicznymi. Przy błędzie polegającym na odroczeniu pilnej pomocy, samodzielnej zmianie terapii lub przekraczaniu granic zgody odpowiedź wymaga korekty niezależnie od punktacji. Zaliczenie jest wynikiem ćwiczenia edukacyjnego.
 
 <!-- subch-v2 -->

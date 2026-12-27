@@ -1,55 +1,26 @@
 # 6.5.1. Profilaktyka bólów kręgosłupa
 
-*Rozdział szczegółowy (podrozdział) tematu 6.5 — Masaż profilaktyczny*
+> Szkic do recenzji klinicznej, zawodowej i prawnej. Wszystkie karty są fikcyjne. Nie wykonujemy zabiegów, badań, prób wysiłkowych ani technik manualnych na uczestnikach; nie planujemy indywidualnej terapii. Kurs nie nadaje kwalifikacji MED.10.
 
-## Dlaczego to ważne
+[Rozdział zbiorczy i źródła](01-masaz-profilaktyczny.md)
 
-Zespoły bólowe kręgosłupa obejmują dyskopatię (degeneracja krążka międzykręgowego z mozliwym uciskiem na korzeń nerwowy), bóle mięśniowo-powięziowe i niestabilność segmentarną. Różnicowanie jest zadaniem lekarza: objawy korzeniowe (ból promieniujący poniżej poziomu kolca biodrowego z zaburzeniami czucia lub odruchów), zespół ogona końskiego (zaburzenia czucia siodłowego, pęcherza — stan nagły!) wymagają natychmiastnej konsultacji. Masaż w zespołach bólowych stosujemy jako element terapii złożonej: techniki rozluźniające mięśnie przykręgosłupowe, bez intensywnych manipulacji na odcinku ostrym.
+## Istota zagadnienia
 
-## Istota zagadnienia — ujęcie systematyczne
+Profilaktyka obejmuje wiele różnych działań dotyczących warunków życia, aktywności, pracy i dostępu do właściwej opieki. Nie można obiecywać, że pojedyncza usługa manualna zapobiegnie nawrotom bólu. NICE NG59 [1] opisuje terapię manualną w określonym kontekście leczenia, nie jako samodzielny uniwersalny środek profilaktyczny. W ćwiczeniu nie rozpoznajemy dyskopatii ani nie prowadzimy badań.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+## Warsztat: sześć fikcyjnych przypadków
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Karta | Dane modelowe | Wskazówka i klucz |
+|---|---|---|
+| P1.1 | Reklama gwarantuje brak nawrotów bólu. | Nie powtarzać niepotwierdzonego twierdzenia. |
+| P1.2 | Osoba ma plan leczenia od specjalisty. | Nie zastępować planu usługą prozdrowotną. |
+| P1.3 | Zgłoszono trudność w pracy. | Opisać funkcję i warunki, bez diagnozy. |
+| P1.4 | Fikcyjne nowe zaburzenia pęcherza wraz z silnym bólem kręgosłupa. | Pilna ocena medyczna, nie wykonywać zabiegów. |
+| P1.5 | Brak informacji o początku dolegliwości. | Oznaczyć brak; nie zgadywać przyczyny. |
+| P1.6 | Osoba rezygnuje z udziału. | Przerwać i uszanować decyzję. |
 
-## Metodyka postępowania — krok po kroku
+## Zadanie i samoocena
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
-
-## Scenariusz sytuacyjny (studium przypadku)
-
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
-
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Profilaktyka bólów kręgosłupa. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+Zaprojektuj neutralną kartę edukacyjną dotyczącą granic informacji; nie rozpisuj ćwiczeń lub technik. Oceń każdą kartę po dwa punkty: rozpoznanie właściwej informacji oraz uzasadnione, bezpieczne postępowanie. Prowadzący nie wymaga prywatnych zwierzeń; uczestnicy nie wykonują czynności na osobach. Norma populacyjna i modelowy rachunek nie są wskazaniami klinicznymi. Przy błędzie polegającym na odroczeniu pilnej pomocy, samodzielnej zmianie terapii lub przekraczaniu granic zgody odpowiedź wymaga korekty niezależnie od punktacji. Zaliczenie jest wynikiem ćwiczenia edukacyjnego.
 
 <!-- subch-v2 -->

@@ -1,110 +1,97 @@
 # 6.5. Masaż profilaktyczny
 
-## Wprowadzenie
+> Szkic do recenzji klinicznej, zawodowej i prawnej. Wszystkie karty są fikcyjne. Nie wykonujemy zabiegów, badań, prób wysiłkowych ani technik manualnych na uczestnikach; nie planujemy indywidualnej terapii. Kurs nie nadaje kwalifikacji MED.10.
 
-Moduł obejmuje masaż prozdrowotny: masaż relaksacyjny, kosmetyczny twarzy, głowy, stóp i dłoni, bańką chińską oraz działania edukacyjne i popularyzację zachowań prozdrowotnych.
+## Zakres tematu
 
-Temat „6.5. Masaż profilaktyczny” realizuje 10 zagadnień szczegółowych ze spisu treści kursu. Opanowanie ich jest warunkiem zaliczenia modułu i niezbędnym przygotowaniem do części praktycznej egzaminu potwierdzającego kwalifikację MED.10.
-
-## Cele szczegółowe — po tym temacie uczestnik potrafi:
-
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **6.5.1 6.5.1. Profilaktyka bólów kręgosłupa**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **6.5.2 6.5.2. Profilaktyka napięcia barków i karku**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **6.5.3 6.5.3. Profilaktyka obrzęków nóg**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **6.5.4 6.5.4. Profilaktyka przeciążeń kończyn górnych**.
-- Stosujesz zdobytą wiedzę w planowaniu działania, uwzględniając przeciwwskazania i granice kompetencji — **6.5.5 6.5.5. Profilaktyka stóp i chodu**.
-- Oceniasz jakość własnego wykonania według check-listy i formułujesz plan doskonalenia — **6.5.6 6.5.6. Edukacja posturalna**.
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **6.5.7 6.5.7. Ćwiczenia domowe — w granicach kompetencji**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **6.5.8 6.5.8. Ergonomia pracy**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **6.5.9 6.5.9. Sen i regeneracja**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **6.5.10 6.5.10. Kiedy skierować do lekarza**.
+Dziesięć zagadnień szczegółowych opisuje rozumienie profilaktyki, promocję zdrowia, organizację pracy oraz właściwe granice kompetencji. Nie jest to instrukcja samodzielnego leczenia ani gwarancja zapobiegania chorobom. Właściwe szkolenie zawodowe i praktyka pozostają odrębnymi zadaniami. Informator MEN [9] wskazuje, że kwalifikacji zawodowej technika masażysty nie uzyskuje się poprzez kwalifikacyjny kurs zawodowy.
 
 ## Zagadnienia szczegółowe
 
 ### 6.5.1. Profilaktyka bólów kręgosłupa
 
-Zespoły bólowe kręgosłupa obejmują dyskopatię (degeneracja krążka międzykręgowego z mozliwym uciskiem na korzeń nerwowy), bóle mięśniowo-powięziowe i niestabilność segmentarną. Różnicowanie jest zadaniem lekarza: objawy korzeniowe (ból promieniujący poniżej poziomu kolca biodrowego z zaburzeniami czucia lub odruchów), zespół ogona końskiego (zaburzenia czucia siodłowego, pęcherza — stan nagły!) wymagają natychmiastnej konsultacji. Masaż w zespołach bólowych stosujemy jako element terapii złożonej: techniki rozluźniające mięśnie przykręgosłupowe, bez intensywnych manipulacji na odcinku ostrym.
+Profilaktyka obejmuje wiele różnych działań dotyczących warunków życia, aktywności, pracy i dostępu do właściwej opieki. Nie można obiecywać, że pojedyncza usługa manualna zapobiegnie nawrotom bólu. NICE NG59 [1] opisuje terapię manualną w określonym kontekście leczenia, nie jako samodzielny uniwersalny środek profilaktyczny. W ćwiczeniu nie rozpoznajemy dyskopatii ani nie prowadzimy badań.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./02-profilaktyka-bolow-kregoslupa.md).
 
 ### 6.5.2. Profilaktyka napięcia barków i karku
 
-Promocja zdrowia i edukacja pacjenta: przekaz 3 informacji max. na wizytę (respekt, zrozumienie, zapamiętanie), materiały piśmienne, demonstracja ćwiczeń domowych, nawyki (nawodnienie, ergonomia, aktywność 150 min/tydz. wg WHO). Masażysta jako doradca stylu życia— nie moralizator; sprawiedliwość: ta sama jakość edukacji dla każdego, niezależnie od statusu.
+Nie utożsamiamy odczuwanego napięcia z jedną przyczyną. Warunki pracy, różne dolegliwości i możliwości odpoczynku mają indywidualne znaczenie. Źródła HSE [2] opisują współwystępujące czynniki ryzyka zaburzeń układu ruchu. W pracowni sprawdzamy fikcyjny projekt stanowiska i komunikat informacyjny. Nie narzucamy pozycji, nie wykonujemy manipulacji ani nie oceniamy na tej podstawie stanu kręgosłupa.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./03-profilaktyka-napiecia-barkow-i-karku.md).
 
 ### 6.5.3. Profilaktyka obrzęków nóg
 
-Obrzęk limfatyczny (pierwotny lub wtórny — np. po limfadenektomii piersi) to zastój bogatobiałkowego chłonu: skóra twarda, dodatni znak Stemmera, brak dołka po ucisku w stadium późnym. Podstawa: Kompleksowa Terapia Przeciwobrzękowa (CTP/CDT) — manualny drenaż limfatyczny (delikatne chwyty pompowy, rotacyjny i kolisty, ciśnienie ~40 mmHg), bandaż wielowarstwowy o niskiej rozciągliwości, pielęgnacja skóry, ruch i ćwiczenia. Bezwzględnie należy wykluczyć aktywną chorobę nowotworową przed rozpoczęciem drenażu!
+Obrzęk ma różnorodne możliwe przyczyny. Nie wolno rozpoznawać obrzęku limfatycznego na podstawie pojedynczej cechy ani stosować drenażu lub kompresji według uniwersalnego schematu. Nowy jednostronny bolesny obrzęk wymaga pilnej oceny, a przy współistniejącym bólu w klatce lub duszności należy natychmiast wezwać pomoc (112/999) [3]. Nie wykonujemy masażu, prób uciskowych ani pomiarów uczestników. Nie uznajemy samej choroby nowotworowej za jednolite kryterium kliniczne; właściwy zespół ocenia konkretną sytuację.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./04-profilaktyka-obrzekow-nog.md).
 
 ### 6.5.4. Profilaktyka przeciążeń kończyn górnych
 
-Masaż kobiety w ciąży: po I trymestrze i za zgodą położnej/ginekologa; pozycja boczna z klinami lub półsiedząca (BEZ leżenia przodem po 16. t.g.— ucisk na żyłę główną dolną!). Unikać: intensywnego ucisku okolicy krzyżowo-lędźwiowej „punktów indukcji porodu” (m.in. SP 6, BL 60 w Tradycyjnej Medycynie Chińskiej — dowody niejednoznaczne, dlatego zachowujemy najwyższą ostrożność), głębokiego masażu brzucha, długich pozycji rozciągających. Korzyści udokumentowane: redukcja bólu lędźwiowego, obrzęków, lęku; masażysta prowadzi kartę z pomiarami obwodów i obserwacjami.
+Temat dotyczy organizacji pracy i adekwatnej oceny ryzyka, a nie stosowania specjalistycznych protokołów dotyczących ciąży i połogu. HSE [2] opisuje wpływ współwystępujących czynników, m.in. powtarzalności, obciążenia i czasu pracy. W ciąży lub po porodzie objawy mogą wymagać odrębnej profesjonalnej oceny; CDC [4] wskazuje istotne objawy alarmowe. Nie wykonujemy zabiegów, nie proponujemy stymulacji punktów, testów rozstępu mięśni, drenażu lub działań na bliznach. Nie zakładamy, że określony tydzień ciąży sam kwalifikuje do zabiegu.
 
-Ciąża — fizjologia: progesteron (relaksacja więzadeł, refluks), estrogen (obrzęki, żyły), relaksyna (stawy krzyżowo-biodrowe), a po 16.–20. tygodniu macica uciska żyłę główną dolną w leżeniu przodem (zespół żyły głównej dolnej: nudności, spadek ciśnienia). Pozycje: leżenie boczne (preferowanie lewej strony) z poduszkami, półsiedząca, klękorębna lub siedząca oparta — bez leżenia przodem po 16.–20. tygodniu. Techniki: delikatny drenaż nóg (obrzęki fizjologiczne), rozluźnienie lędźwi, pośladków i grzbietu (ból kręgosłupa dotyczy 50–70% ciężarnych), oddech przeponowy, relaksacja. Przeciwwskazania: nadciśnienie indukowane ciążą/stan przedrzucawkowy (STOP!), krwawienie, pęknięte błony płodowe, łożysko przodujące, ciąża wysokiego ryzyka bez zgody lekarza; tradycyjnie unika się silnej stymulacji wybranych punktów akupresury (SP6, LI4) i technik „indukujących” — dowody są ograniczone, ostrożność etyczna pozostaje. Połóg: 6 tygodni regeneracji (involucja macicy, lochia), diastasis recti (test >2 cm nad pępkiem — program specjalistyczny), blizna po cesarskim cięciu lub kroczu (masaż po pełnym zagojeniu — adhezje), nabrzmienie piersi (DELICATNY drenaż, nigdy agresywny!), baby blues versus depresja poporodowa (skala EPDS → lekarz), anemia i zmęczenie — masaż krótki, wspierający, możliwy w domu.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./05-profilaktyka-przeciazen-konczyn-gornych.md).
 
 ### 6.5.5. Profilaktyka stóp i chodu
 
-Promocja zdrowia i edukacja pacjenta: przekaz 3 informacji max. na wizytę (respekt, zrozumienie, zapamiętanie), materiały piśmienne, demonstracja ćwiczeń domowych, nawyki (nawodnienie, ergonomia, aktywność 150 min/tydz. wg WHO). Masażysta jako doradca stylu życia— nie moralizator; sprawiedliwość: ta sama jakość edukacji dla każdego, niezależnie od statusu.
+Zgłoszone trudności chodzenia lub zmiany w obrębie stóp mogą mieć wiele przyczyn. Sama relacja nie potwierdza rozpoznania, a brak bólu nie zawsze jest dowodem bezpieczeństwa. CDC [5] wskazuje znaczenie ochrony stóp przy cukrzycy i zaburzeniach czucia. W ćwiczeniu nie oceniamy chodu, nie badamy stóp ani nie stosujemy map refleksologicznych. Nie proponujemy zmiany obuwia terapeutycznego, ćwiczeń lub masażu na podstawie papierowych kart.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./06-profilaktyka-stop-i-chodu.md).
 
 ### 6.5.6. Edukacja posturalna
 
-Promocja zdrowia i edukacja pacjenta: przekaz 3 informacji max. na wizytę (respekt, zrozumienie, zapamiętanie), materiały piśmienne, demonstracja ćwiczeń domowych, nawyki (nawodnienie, ergonomia, aktywność 150 min/tydz. wg WHO). Masażysta jako doradca stylu życia— nie moralizator; sprawiedliwość: ta sama jakość edukacji dla każdego, niezależnie od statusu.
+Postawa ciała jest zależna od zadania, budowy, możliwości, warunków pracy i osobistych preferencji. Nie wyznaczamy idealnej pozycji dla każdego ani nie przypisujemy dolegliwości jednemu kątowi postawy. W modelu analizujemy czytelność informacji i organizację stanowiska, bez oceny wyglądu uczestników, zdjęć powierzchni ciała i pomiarów. Rozmowa o aktywności ma szanować autonomię i możliwości osoby [2, 6].
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./07-edukacja-posturalna.md).
 
-### 6.5.7. Ćwiczenia domowe — w granicach kompetencji
+### 6.5.7. Ćwiczenia domowe w granicach kompetencji
 
-Granice kompetencji masażysty: oceniasz potrzeby zabiegowe, NIE rozpoznajesz chorób; rekomendujesz konsultację, NIE zmieniasz leczenia; dbasz o autonomię klienta (informowana zgoda, prawo przerwania zabiegu w każdej chwili, obecność osoby towarzyszącej gdy chce). Piękno zawodu: dotyk jako służba— czysty intencyjnie, profesjonalny technicznie, sprawiedliwie dostępny dla każdego niezależnie od ceny usługi.
+Wytyczne WHO o aktywności i ograniczaniu zachowań siedzących [6] mają charakter populacyjny, uwzględniają różne grupy. Nie są indywidualną receptą dla każdej osoby. Zadanie zawodowe wymaga rzeczywistych kwalifikacji i kompetencji, których kurs nie nadaje. W pracowni rozpoznajemy, czy plan został potwierdzony przez właściwy zespół, czy jego status nie jest znany i czy osoba ma możliwość zgłoszenia trudności. Nie instruktażujemy konkretnych ćwiczeń, nie wyznaczamy obciążenia, liczby powtórzeń lub czasu.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./08-cwiczenia-domowe-w-granicach-kompetencji.md).
 
 ### 6.5.8. Ergonomia pracy
 
-Ergonomia stanowiska: wysokość stołu do poziomu nadgarstka masażysty przy zgięciu łokcia ~120°, stabilna baza nóg, transfer klienta z asystą lub po instruktażu, przerwy mikro co 30 min pracy ciągłej. Narzędzia: krzesło siedzące przy pracy na twarz/dłonie. Profilaktyka urazów przewlekłych dłoni/karku/lędźwi— bo Twoje zdrowie jest zasobem publicznym jakości usług.
+Ergonomia dotyczy wzajemnej relacji zadania, osoby i stanowiska. Nie zakładamy jednej wysokości stołu, jednego kąta ustawienia kończyny lub sztywnego czasu przerwy odpowiedniego dla wszystkich. HSE [2] omawia łączne czynniki ryzyka. Przy wykonywaniu pracy z udziałem innych osób także transfer, bezpieczeństwo i właściwe przeszkolenie muszą podlegać ocenie. W tym kursie nie ćwiczymy przenoszenia uczestników ani dostosowania rzeczywistego sprzętu.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./09-ergonomia-pracy.md).
 
 ### 6.5.9. Sen i regeneracja
 
-Masaż relaksacyjny aktywuje przywspółczulny układ nerwowy: obniża kortyzol, tętno i ciśnienie, poprawia jakość snu (przeglądy systematyczne i metaanalizy wskazują na umiarkowany efekt w bólu przewlekłym i lęku). Protokół: tempo wolne (~1 ruch/2 s), jednostajna presja, ciepło dłoni, cisza lub muzyka ok. 50–60 uderzeń/min, światło przygaszone, brak rozmowy po 5 min. Kontrapunkt etyczny: relaks NIE jest pretekstem do przekraczania granic intymności — okrycie zawsze na miejscu.
+Znaczenie snu dotyczy jakości odpoczynku i funkcjonowania, a nie wyłącznie liczby godzin. CDC [7] omawia zróżnicowane potrzeby i powód do rozmowy z opieką zdrowotną przy utrzymujących się problemach. Nie traktujemy relaksu jako leczenia bezsenności ani gwarancji obniżenia hormonów. Nie narzucamy światła, tempa, muzyki ani milczenia. W kursie nie odtwarzamy muzyki, nie prowadzimy leczenia i nie oceniamy występowania zaburzeń zdrowotnych.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./10-sen-i-regeneracja.md).
 
 ### 6.5.10. Kiedy skierować do lekarza
 
-Zespoły bólowe kręgosłupa obejmują dyskopatię (degeneracja krążka międzykręgowego z mozliwym uciskiem na korzeń nerwowy), bóle mięśniowo-powięziowe i niestabilność segmentarną. Różnicowanie jest zadaniem lekarza: objawy korzeniowe (ból promieniujący poniżej poziomu kolca biodrowego z zaburzeniami czucia lub odruchów), zespół ogona końskiego (zaburzenia czucia siodłowego, pęcherza — stan nagły!) wymagają natychmiastnej konsultacji. Masaż w zespołach bólowych stosujemy jako element terapii złożonej: techniki rozluźniające mięśnie przykręgosłupowe, bez intensywnych manipulacji na odcinku ostrym.
+Rola osoby pracującej w granicach kompetencji obejmuje dostrzeżenie niepokojących zmian i zapewnienie właściwej drogi pomocy. NICE NG127 [8] wskazuje określone sytuacje wymagające natychmiastowej oceny neurologicznej. W realnej sytuacji zagrożenia życia lub zdrowia 112/999; nie odraczamy wezwania, nie przemieszczamy osoby w celu wykonania ćwiczenia i postępujemy zgodnie z instrukcjami dyspozytora. Rzeczywiste szkolenie pierwszej pomocy wymaga odpowiedniej metodyki. Nie odgrywamy nagłych stanów na uczestnikach.
 
-Pierwsza pomoc wg wytycznych ERC: ocena bezpieczeństwa miejsca → sprawdzenie przytomności (mów, dotknij) → oddech (patrz, słuchaj, czuj ≤10 s) → wezwij 112/999 i poproś o AED → RKO 30:2 (ugniatania na głębokość 5–6 cm, tempo 100–120/min, pełny powrót klatki) → defibrylacja AED możliwie najszybciej. W gabinecie masażu: nagłą utratę przytomności bez prawidłowego oddechu traktuj jako zatrzymanie krążenia — przerwij masaż, przełóż pacjenta na twarde podłoże (miękki stół uniemożliwia skuteczne uciśnięcia), rozpocznij resuscytację i nie zostawiaj poszkodowanego do przyjazdu PRM.
+[Ćwiczenia i klucz](./11-kiedy-skierowac-do-lekarza.md).
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+## Wspólne zasady
 
-## Bezpieczeństwo i etyka
+- Zachowujemy autonomię osoby, prawo do odmowy i prywatność. Nie proponujemy uniwersalnych protokołów, nacisku, pozycji, czasu leczenia ani ćwiczeń.
+- Dane dotyczące ryzyka opisujemy w kontekście sytuacji i kompetencji. Nie zastępujemy lekarza ani innego właściwego specjalisty.
+- Obserwacja z modelu nie jest rzeczywistym badaniem. Odpoczynek, warunki pracy i dostępność mogą wymagać rozwiązań organizacyjnych, których nie narzucamy.
+- Nagłe ciężkie pogorszenie ma pierwszeństwo, 112/999 w Polsce w bezpośrednim zagrożeniu; postępujemy zgodnie z instrukcjami służb.
+- Nie wykonujemy prób na uczestnikach i nie zbieramy danych zdrowotnych.
 
-- Przed przystąpieniem do działania zweryfikuj występowanie przeciwwskazań (bezwzględnych i względnych) — w razie wątpliwości skonsultuj się z lekarzem kierującym.
-- Działaj wyłącznie w granicach kompetencji masażysty: nie rozpoznajesz chorób, nie stawiasz rozpoznań i nie modyfikujesz zaleceń lekarskich na własną rękę.
-- Stosuj zasady aseptyki i antyseptyki oraz higieny stanowiska pracy zgodnie z procedurami zakładowymi (załącznik I).
-- Szanuj godność, prywatność i autonomię klienta: uzyskaj świadomą zgodę, dbaj o poufność danych i komfort termiczny podczas zabiegu.
+## Sprawdzian interaktywny
 
-## Podsumowanie
+[H5P — ryzyko, środowisko, granice i pomoc](06_05_ryzyko_miejsce_granica_pomoc.h5p): autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy pytania decyzyjne, GIF 4 klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026. Bez obcych zdjęć, dźwięku i danych osobowych; licencja dalszej dystrybucji nieustalona. Tekstowa alternatywa w kartach. Pakiet content-only, zależności w manifeście; test dostępności, animacji i importu w Moodle pozostaje otwarty.
 
-Temat 6.5 wiąże wiedzę teoretyczną z praktyką manualną. Regularne powtarzanie materiału, ćwiczenia w parach oraz rzetelna samoocena według check-list (załącznik F) prowadzą do biegłości, która służy realnemu dobru drugiego człowieka — zgodnie z zasadą „primum non nocere”.
+## Źródła
 
-**Pytania utrwalające:**
+1. NICE. [NG59, low back pain and sciatica](https://www.nice.org.uk/guidance/NG59/chapter/Recommendations), EN.
+2. Health and Safety Executive. [Risk factors – upper limb disorders](https://www.hse.gov.uk/msd/uld/art/riskfactors.htm), EN; brytyjskie materiały ergonomiczne, nie polskie przepisy.
+3. NHS. [Deep vein thrombosis](https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/), EN; pilność objawów. W Polsce w realnym zagrożeniu 112/999.
+4. CDC. [Urgent maternal warning signs](https://www.cdc.gov/hearher/maternal-warning-signs/), EN; potrzeba natychmiastowej właściwej pomocy, bez instrukcji zabiegowej.
+5. CDC. [Your feet and diabetes](https://www.cdc.gov/diabetes/diabetes-complications/diabetes-and-your-feet.html), EN.
+6. WHO. [Guidelines on physical activity and sedentary behaviour](https://www.who.int/publications/i/item/9789240015128), EN.
+7. CDC. [About sleep](https://www.cdc.gov/sleep/about/), EN.
+8. NICE. [NG127, Recommendations for adults aged over 16](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16), EN.
+9. MEN. [Informator – Technik masażysta](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf), PL.
 
-1. Omów zagadnienie: 6.5.1. Profilaktyka bólów kręgosłupa.
-2. Omów zagadnienie: 6.5.2. Profilaktyka napięcia barków i karku.
-3. Omów zagadnienie: 6.5.3. Profilaktyka obrzęków nóg.
-4. Omów zagadnienie: 6.5.4. Profilaktyka przeciążeń kończyn górnych.
-
-## Struktura rozdziału
-
-Szczegółowe opracowania zagadnień tego tematu znajdują się w podrozdziałach niniejszej książki (lista po lewej). Rozdział zbiorczy służy powtórce i przeglądowi programu.
+Odczyt źródeł 27.12.2026, odsyłacze bez odtwarzania tekstów, ilustracji i procedur. Korekta bezpieczeństwa zastępuje powielone, niedostatecznie uzasadnione protokoły i twierdzenia; oryginalne wersje pozostają w historii Git. Wszystkie rozdziały pozostają do rozwinięcia, niezależnej recenzji i pilotażu Moodle.
 
 <!-- subch-v1 -->
