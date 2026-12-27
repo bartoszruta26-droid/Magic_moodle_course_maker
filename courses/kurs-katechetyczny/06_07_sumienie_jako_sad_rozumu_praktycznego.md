@@ -84,6 +84,37 @@ Procedura nie jest kalkulatorem dobra moralnego. Nie gwarantuje bezbłędności 
 
 Opis fikcyjny; fakty; niepewności; zasada; rozpatrywany czyn; intencja i istotne okoliczności; argumentacja; następny krok; sposób sprawdzenia. Punktacja: po 0–2 pkt za rozróżnienie faktów, poprawne odczytanie źródeł, konstrukcję sądu, szacunek dla wolności i gotowość do korekty. Minimum 8/10 bez błędu krytycznego, np. wymuszania osobistych wyznań lub usprawiedliwiania krzywdy samą intencją.
 
+## Pracownia D. Przedmiot czynu, intencja i okoliczności
+
+W katolickiej teologii moralnej sąd sumienia odnosi się do konkretnego wyboru człowieka. [KKK 1750–1754][7] odróżnia przedmiot moralny czynu, intencję i okoliczności. Nie chodzi wyłącznie o fizyczny opis zdarzenia ani o ocenę zadeklarowanego zamiaru. Przykładowo opublikowanie informacji może służyć uczciwemu poinformowaniu innych, ale może też polegać na świadomym wprowadzeniu ich w błąd. W [KKK 1755–1756][8] wskazano, że moralnie dobry cel nie może sam usprawiedliwić złego środka. Okoliczności wpływają na ocenę konkretnej sytuacji; nie zamieniają jednak same przez się wyboru moralnie złego w dobry. W [KKK 1787–1789][9] przedstawiono potrzebę rozwagi, korzystania z rady oraz szacunku dla sumienia drugiego człowieka. Jest to oficjalne nauczanie katechizmowe; nie przypisujemy mocy prawa ani natchnienia prywatnym osądom prowadzącego.
+
+### Stacja D1. Dwie fikcyjne propozycje
+
+Grupa przygotowuje ogłoszenie o akcji pomocy. Wariant A przedstawia potwierdzone fakty, zakres potrzeb oraz możliwość dobrowolnego wsparcia. Wariant B zakłada dodanie poruszającej, lecz zmyślonej historii, aby zwiększyć zainteresowanie. Uczestnik odróżnia cel pomocy od wybranego środka, sprawdza jego zgodność z zasadą prawdomówności i proponuje uczciwą alternatywę. Nie ocenia ludzi obecnych na zajęciach ani osób, które kiedykolwiek znalazły się w podobnej sytuacji.
+
+| Pole | Modelowy zapis |
+|---|---|
+| Fakt | Opis potrzeby potwierdzony albo niepotwierdzony |
+| Przedmiot wyboru | Publikacja prawdziwej lub zmyślonej informacji |
+| Cel | Chęć uzyskania wsparcia, z zachowaniem dobrowolności |
+| Okoliczności | Dostępność potwierdzonych danych i właściwy zakres działania |
+| Sąd | Wybór uczciwego środka oraz sprawdzenie przekazu |
+
+### Stacja D2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| SU7 | Dobroczynny cel ma uzasadniać fałszywy opis sytuacji. | Odróżnić cel od wybranego środka, znaleźć uczciwą alternatywę. |
+| SU8 | Podsumowanie relacji przedstawiono jako potwierdzony fakt. | Zachować niepewność, zweryfikować źródło. |
+| SU9 | Dobre działanie wykonano pod presją publicznej pochwały. | Rozróżnić przedmiot, intencję i okoliczności; nie orzekać o indywidualnej winie. |
+| SU10 | Osoba zmienia wniosek po uzyskaniu dokumentu. | Ocenić poprawność nowej przesłanki i uzasadnienia. |
+| SU11 | W grupie pojawia się żądanie osobistych wyznań. | Zapewnić możliwość odmowy i powrót do abstrakcyjnych przypadków. |
+| SU12 | Uczestnik przypisuje swojemu zdaniu autorytet Kościoła bez podstaw. | Oddzielić własny pogląd od zweryfikowanego nauczania. |
+
+### Stacja D3. Informacja zwrotna
+
+Po dwa punkty za wskazanie istotnego rozróżnienia i uzasadnienie każdej karty; cztery za zaproponowanie alternatywnego uczciwego środka. Nie punktujemy deklarowanej religijności ani zgodności osobistych przeżyć z oczekiwaniami grupy. [H5P — cztery pola sądu sumienia](h5p/06_07_cztery_pola_sadu_sumienia.h5p) daje dodatkowy sposób pracy: cztery hotspoty, cztery slajdy, autorski GIF (4 klatki, 3,2 s bez zapętlenia) i trzy pytania wraz z osobnymi objaśnieniami każdej opcji. Alternatywa tekstowa: tabela i opis stacji. Pakiet content-only, niezależna weryfikacja teologiczna i test renderowania Moodle pozostają otwarte.
+
 ## 9. Źródła
 
 1. Tomasz z Akwinu. Summa theologiae I, q. 79, a. 12–13. https://www.corpusthomisticum.org/sth1077.html
@@ -93,4 +124,12 @@ Opis fikcyjny; fakty; niepewności; zasada; rozpatrywany czyn; intencja i istotn
 5. KKK 1783–1785. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/ii_the_formation_of_conscience.html
 6. KKK 1790–1794. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iv_erroneous_judgment.html
 
-Dostęp 24.12.2026. Do niezależnej recenzji i walidacji importu Moodle.
+7. KKK 1750–1754. [Źródła moralności czynu][7], EN.
+8. KKK 1755–1756. [Czyny dobre i złe][8], EN.
+9. KKK 1787–1789. [Wybór zgodny z sumieniem][9], EN.
+
+[7]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/i_the_sources_of_morality.index.html
+[8]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_4/ii_good_acts_and_evil_acts.index.html
+[9]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_6/iii_to_choose_in_accord_with_conscience.html
+
+Dostęp 24.12.2026, pozycje 7–9 odczytano 27.12.2026. Do niezależnej recenzji i walidacji importu Moodle.

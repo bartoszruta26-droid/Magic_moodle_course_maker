@@ -398,6 +398,8 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/06_06_cztery_pola_sprawiedliwej_decyzji.h5p)
 
 #### 6.7. Sumienie jako sąd rozumu praktycznego
+
+[Materiał praktyczny](06_07_sumienie_jako_sad_rozumu_praktycznego.md) · [H5P](h5p/06_07_cztery_pola_sadu_sumienia.h5p)
 - Plik: [06_07_sumienie_jako_sad_rozumu_praktycznego.md](06_07_sumienie_jako_sad_rozumu_praktycznego.md)
 - Status: opracowanie praktyczne do recenzji
 
