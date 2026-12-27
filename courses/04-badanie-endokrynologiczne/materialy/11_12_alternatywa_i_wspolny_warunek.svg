@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Warunki fikcyjnej dostępności kart</title>
+<desc id="desc">Cztery panele przedstawiają obie karty i alternatywę, wspólną kopertę W, oraz przedział wspólnego prawdopodobieństwa przy określonych marginesach. Są to symbole rachunku prawdopodobieństwa, nie schemat urządzenia.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="26" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Najpierw warunek, potem rachunek</text>
+<g font-family="sans-serif" fill="#172f47" font-size="18">
+<rect x="22" y="55" width="410" height="170" rx="14" fill="#dbeafe"/>
+<text x="44" y="86" font-weight="bold">A. Potrzebne obie</text>
+<rect x="48" y="108" width="125" height="62" rx="7" fill="#fff"/><text x="75" y="144">A: 0,9</text><text x="195" y="144">i</text>
+<rect x="220" y="108" width="176" height="62" rx="7" fill="#fff"/><text x="247" y="144">B: 0,7</text>
+<text x="44" y="202">Przy niezależności: 0,63</text>
+<rect x="468" y="55" width="410" height="170" rx="14" fill="#fef3c7"/>
+<text x="490" y="86" font-weight="bold">B. Wystarczy co najmniej jedna</text>
+<rect x="492" y="112" width="104" height="60" rx="7" fill="#fff"/><text x="530" y="149">A</text><text x="621" y="149" font-size="24">lub</text>
+<rect x="696" y="112" width="155" height="60" rx="7" fill="#fff"/><text x="762" y="149">B</text>
+<text x="490" y="202">Przy niezależności: 0,97</text>
+<rect x="22" y="254" width="410" height="170" rx="14" fill="#dcfce7"/>
+<text x="44" y="285" font-weight="bold">C. Wspólna koperta W</text>
+<rect x="47" y="307" width="360" height="75" fill="#fff" stroke="#166534" stroke-width="2"/>
+<path d="M47 307 L227 353 L407 307" stroke="#166534" stroke-width="2" fill="none"/>
+<text x="69" y="331">A</text><text x="369" y="331">B</text><text x="207" y="374">W</text>
+<text x="44" y="406" font-size="16">W obu zdarzeniach to ten sam warunek.</text>
+<rect x="468" y="254" width="410" height="170" rx="14" fill="#ede9fe"/>
+<text x="490" y="285" font-weight="bold">D. Brak wspólnej wartości</text>
+<line x1="505" y1="348" x2="822" y2="348" stroke="#94a3b8" stroke-width="3"/><line x1="615" y1="348" x2="685" y2="348" stroke="#5b21b6" stroke-width="10"/>
+<text x="596" y="330" font-size="16">0,40</text><text x="677" y="330" font-size="16">0,65</text>
+<text x="490" y="394" font-size="16">Marginesy 0,75 i 0,65.</text>
+</g></svg>

@@ -1,0 +1,71 @@
+::ENDO_11_12_01_obie::Przy niezależnych A 0,9 i B 0,7 ile wynosi P obu? {
+=0,63#Mnożymy marginesy przy niezależności
+~0,97#To alternatywa
+~0,8#To średnia marginesów
+}
+
+::ENDO_11_12_02_alternatywa::Ile wynosi P co najmniej jednej w A1? {
+=0,97#Dopełnienie pary dwóch zer 0,03
+~0,63#To obie karty
+~0,34#To dokładnie jedna
+}
+
+::ENDO_11_12_03_dokladnie::Czy dokładnie jedna obejmuje obie dostępne karty? {
+=Nie#To tylko pary jeden zero i zero jeden
+~Tak#To znaczenie alternatywy co najmniej jedna
+~Zależy od niezależności#Definicja zdarzenia nie zależy od niej
+}
+
+::ENDO_11_12_04_brzegowe::Czy marginesy 0,8 i 0,8 dowodzą niezależności? {
+=Nie#W tabeli B są różne rozkłady łączne
+~Tak#Równość marginesów nie wystarcza
+~Tylko gdy nazwy różne#Oznaczenia nie wyznaczają zależności
+}
+
+::ENDO_11_12_05_b2::Ile wynosi P żadnej w B2? {
+=0,20#Tak wskazuje tabela współwystąpienia
+~0,04#To wynik niezależnego B1
+~Zero#To wynik B3
+}
+
+::ENDO_11_12_06_b3::Jaka jest alternatywa w B3? {
+=1#Brak pary zero zero w tym modelu
+~0,96#To B1
+~0,6#To wspólna część
+}
+
+::ENDO_11_12_07_warunek::Ile wynosi P skutecznego A w C1? {
+=0,6#Mnożymy 0,75 przez 0,8
+~0,8#To warunkowe A przy W
+~0,45#To skuteczne B
+}
+
+::ENDO_11_12_08_wspolny::Ile wynosi P obu skutecznie dostępnych w C1? {
+=0,36#Wspólny W mnożymy tylko raz przez 0,8 i 0,6
+~0,27#To niezależny C2
+~0,48#P obu pod warunkiem W bez jego prawdopodobieństwa
+}
+
+::ENDO_11_12_09_niezaleznosc::Czy C1 i C2 mają identyczne rozkłady łączne? {
+=Nie#Ich marginesy są zgodne ale wspólne wartości różne
+~Tak#Zgodne marginesy nie dowodzą zgodności tabeli
+~Nie wiadomo#Obie reguły są podane
+}
+
+::ENDO_11_12_10_zakres::Jaki jest zakres P obu w D bez niezależności? {
+=Od 0,40 do 0,65#Suma marginesów minus jeden i mniejszy margines
+~Od 0 do 1#Marginesy ograniczają zakres
+~Dokładnie 0,4875#To dodatkowy wariant niezależny
+}
+
+::ENDO_11_12_11_d_uzup::Jaka jest alternatywa D gdy część wspólna wynosi 0,50? {
+=0,90#0,75 plus 0,65 minus 0,50
+~0,50#To część wspólna
+~1,4#Nie odjęto części wspólnej
+}
+
+::ENDO_11_12_12_granice::Czy dostępność karty w modelu dowodzi poprawności jej treści? {
+=Nie#Warunek dotyczy tylko fikcyjnego dostępu
+~Tak#Nie określono jakości treści
+~Tylko dla dwóch kart#Liczba możliwości nie rozstrzyga jakości
+}
