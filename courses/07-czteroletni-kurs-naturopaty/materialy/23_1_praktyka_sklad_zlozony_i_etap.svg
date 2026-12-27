@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Papierowa karta K: poziomy wykazu</title>
+<desc id="desc">Karta K ma 100 punktów. Główne pozycje A60, B25, C15. A dzieli się na X35 i Y25. Sumujemy A+B+C albo X+Y+B+C, nie A razem z X i Y. Wszystkie wartości są umowne.</desc>
+<rect width="1000" height="620" rx="20" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="52" font-weight="bold" font-size="29">Hierarchiczny wykaz: nie licz dwa razy</text>
+<text x="35" y="84" font-size="19">Fikcyjne punkty papierowej karty, nie skład produktu.</text>
+<rect x="380" y="106" width="240" height="66" rx="10" fill="#dbeafe" stroke="#455e79" stroke-width="2"/>
+<text x="500" y="147" font-size="25" text-anchor="middle" font-weight="bold">K: 100</text>
+<path d="M500 172V194H175V227 M500 194V227 M500 194H825V227" fill="none" stroke="#455e79" stroke-width="4"/>
+<rect x="70" y="227" width="210" height="70" rx="10" fill="#fef3c7" stroke="#455e79" stroke-width="2"/><text x="175" y="270" text-anchor="middle" font-size="24" font-weight="bold">A: 60</text>
+<rect x="395" y="227" width="210" height="70" rx="10" fill="#fef3c7" stroke="#455e79" stroke-width="2"/><text x="500" y="270" text-anchor="middle" font-size="24" font-weight="bold">B: 25</text>
+<rect x="720" y="227" width="210" height="70" rx="10" fill="#fef3c7" stroke="#455e79" stroke-width="2"/><text x="825" y="270" text-anchor="middle" font-size="24" font-weight="bold">C: 15</text>
+<path d="M175 297V324H100V355 M175 324H250V355" fill="none" stroke="#455e79" stroke-width="4"/>
+<rect x="40" y="355" width="120" height="65" rx="10" fill="#dcfce7" stroke="#455e79"/><text x="100" y="395" text-anchor="middle" font-size="22">X: 35</text>
+<rect x="190" y="355" width="120" height="65" rx="10" fill="#dcfce7" stroke="#455e79"/><text x="250" y="395" text-anchor="middle" font-size="22">Y: 25</text>
+<text x="385" y="360" font-size="22">Główne pozycje: A+B+C = 100</text>
+<text x="385" y="402" font-size="22">Liście: X+Y+B+C = 100</text>
+<rect x="35" y="460" width="930" height="119" rx="12" fill="#fff" stroke="#455e79"/>
+<text x="55" y="500" font-size="23" font-weight="bold">A jest już sumą X i Y.</text>
+<text x="55" y="535" font-size="21">Dodanie A oraz X i Y podwaja 60 punktów.</text>
+<text x="55" y="562" font-size="18">Wartości w obrębie lokalnej grupy nie są globalną kolejnością liści.</text>
+<text x="35" y="607" font-size="15">Autorski diagram; nie jest etykietą rzeczywistej żywności.</text>
+</g>
+</svg>

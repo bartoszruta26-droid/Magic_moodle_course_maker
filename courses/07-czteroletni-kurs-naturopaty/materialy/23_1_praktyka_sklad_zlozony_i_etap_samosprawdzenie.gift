@@ -1,0 +1,71 @@
+::NATU_FORM_23_01_01_hierarchia::Co porównuje lista A(X,Y),B,C na poziomie głównym? {
+=A, B i C#Tak, X i Y są częściami A.
+~A, X, Y, B i C#Miesza to główne pozycje i podskładniki.
+~Tylko X i Y#To poziom podrzędny.
+}
+
+::NATU_FORM_23_01_02_W::W W A wynosi 60, X35 i Y25. Czy doliczyć X i Y do sumy A,B,C? {
+=Nie#A już zawiera ich punkty.
+~Tak, do 160#To podwójne zliczenie.
+~Tak, ale tylko X#Powieliłoby część A.
+}
+
+::NATU_FORM_23_01_03_A3::Karty L i M mają identyczne nazwy wykazu. Czy da się z samych nazw i kolejności rozstrzygnąć P wobec B? {
+=Nie, potrzebne są wielkości porównywanych pozycji#Sama kolejność główna nie rozstrzyga.
+~Tak, podskładnik zawsze większy#Kontrprzykład stanowi M.
+~Tak, podskładnik zawsze mniejszy#Kontrprzykład stanowi L.
+}
+
+::NATU_FORM_23_01_04_A5::Ile wynosi błędna suma L, gdy dodano Q i wszystkie jego liście? {
+=154#Zliczono Q dwa razy.
+~100#To poprawna suma jednego poziomu.
+~54#To Q, nie całość.
+}
+
+::NATU_FORM_23_01_05_B1::W N X-A36 i X-G20 są odrębnymi częściami jednej kategorii. Jaki łączny X? {
+=56#Sumujemy odrębne liście tej samej kategorii.
+~36#Pominięto główne X.
+~64#To A zawierające X-A oraz Y.
+}
+
+::NATU_FORM_23_01_06_B4::Co jeśli X-A i X-G mają identyczną nazwę przypadkowo? {
+=Zachowujemy odrębne kategorie#Nazwa nie dowodzi ich identyczności.
+~Zawsze łączymy#Brakuje wspólnej definicji.
+~Usuwamy jedną#Nie ma dowodu, że to odpis.
+}
+
+::NATU_FORM_23_01_07_odpis::Odpis X-A36 nie jest nowym liściem. Co robimy w sumie? {
+=Nie doliczamy 36#To powtórzenie informacji.
+~Dodajemy drugi raz#Powstanie podwójne zliczenie.
+~Usuwamy oryginał#Odpis nie oznacza braku oryginału.
+}
+
+::NATU_FORM_23_01_08_C2::W U etap I A50,B30,C20, etap II A25,B30,C20. Jaki porządek II? {
+=B,A,C#30,25,20.
+~A,B,C#To porządek I.
+~C,A,B#To rosnący porządek II.
+}
+
+::NATU_FORM_23_01_09_C5::Czy sama suma II 75 oraz stary wykaz pozwalają odtworzyć nowy porządek? {
+=Nie#Możliwe są różne zgodne rozkłady.
+~Tak, zawsze B przed A#Przykład A35,B25,C15 podważa to.
+~Tak, zawsze A przed B#U w II podważa to.
+}
+
+::NATU_FORM_23_01_10_D1::Co wynika w modelu z wykazu A,B,C? {
+=A nie mniejsze od B, B nie mniejsze od C#Równość dopuszczona.
+~A zawsze dwa razy B#Brak proporcji.
+~A na pewno większe od B#Ścisłość nie podana.
+}
+
+::NATU_FORM_23_01_11_D4::A składa się z X,Y, X nie mniejsze od Y. Co wynika? {
+=X co najmniej połowa A#Suma nie przekracza dwóch X.
+~X musi być całym A#Y jest dodatnie.
+~X zawsze większe od B#B to inny poziom.
+}
+
+::NATU_FORM_23_01_12_granice::Co opisują liczby ćwiczenia? {
+=Umowne papierowe punkty#Tak, nie rzeczywiste ilości żywności.
+~Rzeczywiste składniki i porcje#Nie ma tu takich danych.
+~Gotowy projekt zgodnej etykiety#Nie, to uproszczenie dydaktyczne.
+}
