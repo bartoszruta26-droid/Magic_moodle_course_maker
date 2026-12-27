@@ -107,6 +107,36 @@ Uczestnik przygotowuje neutralny podpis tabeli: opisuje liczebność, rodzaj zda
 
 Kryterium: prawidłowe rachunki, wskazanie ograniczeń porównania, odróżnienie źródła od fikcyjnej karty oraz rzetelne sprostowanie bez obietnic. Nie ocenia się osób i nie rozstrzyga ich sytuacji medycznej. Istniejący H5P pozostaje powtórzeniem kroków kontroli twierdzenia.
 
+## 12. Pracownia H — od planu wyniku do opublikowanego wyniku
+
+[Cochrane Handbook, rozdz. 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) [9] analizuje ryzyko błędu systematycznego w badaniach losowych, w tym wybór prezentowanego wyniku spośród różnych pomiarów albo analiz. [Rozdział 13](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13) [10] dotyczy odrębnego problemu brakujących dowodów w syntezie. Nie każdy brak jest skutkiem celowego ukrycia informacji; potrzebna jest ocena przyczyn i jakości dokumentacji. W warsztacie nie przeprowadzamy rzeczywistych badań, nie tworzymy reklamy i nie dokonujemy oceny prawnej konkretnej osoby lub firmy.
+
+### 12.1. Stacja odczytu trzech rodzajów rozbieżności
+
+W fikcyjnym planie zadania papierowego ustalono dwa wyniki X i Y oraz dwa terminy T1 i T2. Opublikowany materiał opisuje tylko wybrany wynik z pierwszego terminu. Nie możemy z tego automatycznie ustalić pozostałych liczb. Rozróżnij trzy problemy: niewykonany pomiar, pomiar wykonany lecz nieopublikowany, a także sytuację, gdy opisano jedynie wybrany sposób obliczenia tej samej wielkości. Wszystkie wymagają różnych pytań o jakość dokumentacji. Żadne nie stanowi dowodu, że usługa wyleczyła chorobę.
+
+| Pole w planie | Wynik w fikcyjnym opisie | Rozróżnienie |
+|---|---|---|
+| X, T1 | Wartość podana | Odczytać zakres wyniku i jego metodę. |
+| X, T2 | Nie podano | Nie wiadomo, czy wynik istnieje. |
+| Y, T1 | Informacja o braku pomiaru | Nie traktować jak wynik zerowy. |
+| Y, T2 | Pomiar opisany, brak wartości | Brak wystarczających danych do interpretacji. |
+
+W czterech rubrykach tylko jedna zawiera wartość, czyli 1/4 = 25%. Nie oznacza to, że 25% osób osiągnęło cel. Jest to kompletność określonych pól fikcyjnego dokumentu. Jeśli hipotetyczny podpis mówi jedynie o wyniku korzystniejszym dla autora, uczestnik musi ustalić, czy wybór był wcześniej zaplanowany i jak uzasadniono odstępstwo. Nie oskarża autorów prawdziwych publikacji na podstawie samego braku rubryki. Gdy źródło opisuje wyłącznie chwilową zmianę komfortu, nie można dopisać twierdzeń o rokowaniu czy trwałej redukcji masy.
+
+## 13. Pracownia I — kontrola redakcyjna informacji o niepewności
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| DB19 | Wybrany pomiar zaprezentowano jako jedyny planowany. | Porównać opis z planem i oznaczyć rozbieżność. |
+| DB20 | Wyniku nie zmierzono, ale wpisano brak efektu. | Rozróżnić brak pomiaru i rzeczywisty wynik. |
+| DB21 | Z kilku terminów wybrano jeden korzystny bez wyjaśnienia. | Zaznaczyć zakres obserwacji i potrzebę informacji o pozostałych. |
+| DB22 | Wyniku X użyto, by obiecać efekt dotyczący Y. | Nie zastępować mierzonego rezultatu innym. |
+| DB23 | Brak danych o niepożądanych zdarzeniach przedstawiono jako potwierdzenie bezpieczeństwa. | Wskazać ograniczenie raportu. |
+| DB24 | W materiale są niepełne dane, więc zaproponowano porzucenie właściwego leczenia. | Nie zastępować opieki, skierować do kompetentnego zespołu. |
+
+Student przygotowuje neutralną notatkę o dostępnym wyniku, brakujących informacjach i tym, jakiej oceny źródło nie umożliwia. Dodatkowo wskazuje jeden problem, który można wyjaśnić przez odczyt protokołu, i jeden, którego samo uzupełnienie protokołu nie rozstrzygnie. Nie wydaje decyzji dotyczącej zdrowia, nie opracowuje faktycznej oferty i nie przedstawia hipotetycznych liczb jako dowodów. Zachowany H5P służy powtórzeniu mapy kontroli twierdzeń.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -119,6 +149,9 @@ Kryterium: prawidłowe rachunki, wskazanie ograniczeń porównania, odróżnieni
 
 7. Cochrane. [Handbook: Choosing effect measures and computing estimates of effect](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-06), rozdz. 6, EN.
 8. NCI. [Complementary and Alternative Medicine](https://www.cancer.gov/about-cancer/treatment/cam), EN.
+
+9. Cochrane. [Handbook: Assessing risk of bias in a randomized trial](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08), rozdz. 8, EN.
+10. Cochrane. [Handbook: Assessing risk of bias due to missing evidence in a meta-analysis](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-13), rozdz. 13, EN.
 
 Dostęp 27.12.2026. Odsyłacze bez reprodukcji, ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i test Moodle otwarte.
 
