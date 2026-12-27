@@ -157,6 +157,38 @@ W ćwiczeniu 12 wpisów dotyczy rozłącznych fikcyjnych usprawnień organizacyj
 
 Uzasadnij każde rozróżnienie jednym zdaniem. Prowadzący ocenia kompletność fikcyjnej dokumentacji, nie zdrowie, wydajność czy odpowiedzialność prawną pracowników. H5P pozostaje powtórzeniem czterech pól bezpieczeństwa.
 
+
+## Pracownia E — zgłoszenie zdarzenia potencjalnie wypadkowego i informacja zwrotna
+
+[EU-OSHA OSHwiki: Near misses](https://oshwiki.osha.europa.eu/pl/themes/near-misses) [10] opisuje rolę zgłoszeń zdarzeń, które mogły doprowadzić do szkody, lecz jej nie spowodowały. Ich wartość polega na ujawnieniu warunków wymagających poprawy, zanim dojdzie do kolejnego zdarzenia. W polskich realiach formalne uznanie zdarzenia za wypadek wymaga spełnienia właściwych kryteriów; zob. [PIP: Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy) [11]. Uczymy się zachowywać opis faktów i oddzielać go od kwalifikacji prawnej. Nie przesądzamy winy, nie rozstrzygamy roszczeń, nie powtarzamy niebezpiecznego zdarzenia.
+
+### Stacja E1. Zgłoszenie bez obwiniania
+
+W fikcyjnym gabinecie pracownik opisuje, że na drodze przejścia pojawił się nieoczekiwany przedmiot i trzeba było przerwać czynność. Nie odnotowano urazu. Wypełnij modelową kartę: kiedy zgłoszono problem, co wiadomo, czego nie wiadomo, kto otrzymał informację i kto ma zweryfikować warunki. Nie przypisuj sprawcy na podstawie kolejności użytkowników gabinetu. Nie nakazuj samodzielnych napraw ani przenoszenia osób. Jeżeli rzeczywiste zdarzenie wymaga pomocy lub zabezpieczenia, nie odkładaj ich do formalnego przyjęcia zgłoszenia.
+
+| Pole | Modelowy zapis |
+|---|---|
+| Obserwacja | Przejście nie było dostępne tak, jak przewiduje plan fikcyjny. |
+| Skutek | Nie odnotowano urazu; brak innych danych. |
+| Przyczyna | Nieustalona, wymaga wyjaśnienia. |
+| Status | Zgłoszenie przyjęte, potwierdzenie korekty jeszcze nieznane. |
+| Informacja zwrotna | Właściwa osoba informuje o podjętych i zweryfikowanych działaniach. |
+
+### Stacja E2. Odróżnij liczbę zgłoszeń od liczby zagrożeń
+
+W tygodniu A zapisano 4 zdarzenia potencjalnie wypadkowe, w tygodniu B zapisano 9. W drugim tygodniu wdrożono również łatwiejszy sposób przekazywania zgłoszeń. Różnica wynosi 5 zgłoszeń, ale nie można rozstrzygnąć, czy rzeczywiście wzrosła liczba zdarzeń, czy poprawiła się wykrywalność. Ustal, czy porównywalny jest czas pracy, zakres i sposób rejestrowania. W obu tygodniach nie znamy pełnej liczby zdarzeń. Nie należy ogłaszać skuteczności działań BHP na podstawie samego wskaźnika.
+
+| Karta | Modelowy problem | Klucz |
+|---|---|---|
+| BM19 | Brak urazu uznano za brak zagrożenia. | Zachować opis zdarzenia i zgłosić potrzebę oceny. |
+| BM20 | Nazwisko pracownika uznano za wyjaśnienie przyczyny. | Poszukać faktów i przyczyn organizacyjnych. |
+| BM21 | Każde zgłoszenie oznaczono jako formalny wypadek. | Kwalifikację pozostawić właściwym osobom. |
+| BM22 | Po ułatwieniu zgłaszania liczba wpisów wzrosła. | Zmianę opisujemy, nie utożsamiamy z wyższym ryzykiem. |
+| BM23 | Po zgłoszeniu nie odpowiedziano pracownikowi. | Wskazać potrzebę informacji zwrotnej o działaniu i rezultacie. |
+| BM24 | Prowadzący chce odtworzyć zdarzenie na człowieku. | Zachować papierową symulację, bez narażania ludzi. |
+
+Ocena obejmuje poprawny zapis faktów, niewnioskowanie o osobie, rozróżnienie zgłoszeń od zdarzeń oraz wskazanie odpowiedzialności. Nie jest formalną oceną stanowiska pracy. H5P pozostaje powtórzeniem czterech pól.
+
 ## Źródła
 
 1. MEN. [Informator o zawodzie Technik masażysta 325402](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -170,5 +202,8 @@ Uzasadnij każde rozróżnienie jednym zdaniem. Prowadzący ocenia kompletność
 7. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
 8. EU-OSHA OiRA. [Roles and responsibilities](https://oira.osha.europa.eu/en/roles-and-responsibilities), EN.
 9. HSE. [Investigating accidents and incidents](https://www.hse.gov.uk/pubns/books/hsg245.htm), EN; materiał brytyjski. Nowe odsyłacze odczytano 27.12.2026, bez reprodukcji.
+
+10. EU-OSHA OSHwiki. [Near misses](https://oshwiki.osha.europa.eu/pl/themes/near-misses), EN.
+11. PIP. [Wypadek przy pracy](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/wypadek-przy-pracy), PL. Odsyłacze odczytano 27.12.2026; bez reprodukcji.
 
 <!-- subch-v2 -->
