@@ -134,6 +134,35 @@ Napisz dwa zdania o łasce sakramentalnej jako nauczaniu katolickim i trzecie o 
 
 W modelu recenzji sześć z ośmiu fikcyjnych odpowiedzi ma poprawny odsyłacz, a cztery mają również prawidłowe rozróżnienie kompetencji. Odpowiednio 75% i 50% opisują kompletność szkoleniowych tekstów. Nie są miarą duchowości. Udział czterech poprawnych wśród sześciu z prawidłowym odsyłaczem to około 66,7%; należy objaśnić pozostałe dwa błędy zakresu, nie oceniać autorów. Zachowany H5P pozostaje powtórzeniem czterech pól pojęciowych bez odgrywania sakramentów. Nie zmieniono ocen ani konfiguracji Moodle.
 
+## 13. Pracownia J — służba komunii w rzeczywistych zadaniach wspólnoty
+
+W [Lumen gentium 24 i 32](https://www.vatican.va/archive/hist_councils/ii_vatican_council/documents/vat-ii_const_19641121_lumen-gentium_en.html) [13] można zestawić służebny charakter zadań pasterskich oraz wspólną godność wiernych przy różnorodności pełnionych funkcji. [Familiaris consortio 69–70](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html) [16] opisuje natomiast wspieranie rodzin przez wspólnotę, w tym wzajemną pomoc rodzin. Opisy te nie są instrukcją udzielania sakramentów ani przepisem, na podstawie którego uczestnik kursu mógłby samodzielnie określić swój urząd. Praktyka dydaktyczna dotyczy odpowiedzialnego organizowania pomocy oraz rzetelnej lektury źródła.
+
+### 13.1. Stacja planowania wsparcia
+
+Fikcyjna wspólnota przygotowuje trzy otwarte spotkania edukacyjne dla rodzin i osób szukających informacji. Potrzeba materiałów zrozumiałych dla różnych uczestników, miejsca do spokojnej rozmowy organizacyjnej oraz zweryfikowanej listy kontaktów. Najpierw każda grupa określa, które czynności mają charakter informacyjny i które pytania trzeba przekazać kompetentnej osobie. Następnie tworzy plan zawierający odpowiedzialność, dostępność, sposób potwierdzenia ukończenia oraz granice działania.
+
+| Potrzeba | Działanie organizacyjne | Granica |
+|---|---|---|
+| Osoba chce przeczytać dokument w domu | Przygotowanie zweryfikowanego odsyłacza i krótkiego streszczenia | Nie przedstawiać streszczenia jako nowego przepisu |
+| Rodzice mają ograniczony czas | Uzgodnienie dostępnej godziny albo wersji tekstowej | Nie uzależniać pomocy od ujawnienia sytuacji prywatnej |
+| Uczestnik pyta o kwestię kanoniczną | Wskazanie właściwej drogi uzyskania informacji | Nie wydawać orzeczenia o ważności sakramentu |
+
+### 13.2. Stacja oceny dostępności pomocy
+
+Rozpatrz sześć kart. W każdej wskaż jedno uzasadnione działanie i jedną granicę odpowiedzialności. Nie organizujemy spotkania w rzeczywistej parafii, nie wymagamy wymiany danych i nie przydzielamy funkcji sakramentalnych.
+
+| Karta | Modelowy problem | Kierunek odpowiedzi |
+|---|---|---|
+| SC22 | Udział w informacji uzależniono od deklaracji stanu cywilnego. | Dopuścić uczestnictwo bez zbędnych danych. |
+| SC23 | Zaufanie organizatorowi utożsamiono z nieograniczoną kompetencją. | Zweryfikować zakres roli. |
+| SC24 | Wspólnota zaoferowała pomoc, ale nie ustaliła osoby odpowiedzialnej. | Wskazać odpowiedzialność organizacyjną i sposób potwierdzenia. |
+| SC25 | Wsparcie rodzin opisano wyłącznie jako zadanie jednej osoby. | Rozpoznać współpracę różnych osób w granicach ich właściwych ról. |
+| SC26 | Odmowę korzystania ze spotkania uznano za niewierność. | Uszanować decyzję i nie orzekać o stanie duchowym. |
+| SC27 | Osoba zgłasza zagrożenie, a organizator proponuje publiczne pojednanie. | Pierwszeństwo ochrony i kompetentnej pomocy; bez wymuszonej konfrontacji. |
+
+Na koniec skontroluj fikcyjne zestawienie: z sześciu działań cztery mają odpowiedzialnego wykonawcę i sposób potwierdzenia, jedno ma tylko wykonawcę, jedno nie ma żadnego z tych pól. Kompletność obu pól wynosi 4/6, czyli 66,7%; obecność wykonawcy 5/6, czyli 83,3%. Rachunek ocenia organizację zapisów, a nie skuteczność duszpasterską, wiarę lub wartość człowieka. Uczestnicy uzupełniają brakujące pola dla modelu bez przydzielania sobie rzeczywistych uprawnień.
+
 ## Bibliografia
 
 1. KKK. [The Sacraments at the Service of Communion](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three.html), 1534–1535, EN.
@@ -155,4 +184,6 @@ W modelu recenzji sześć z ośmiu fikcyjnych odpowiedzi ma poprawny odsyłacz, 
 14. Leon XIV. [Audiencja generalna](https://www.vatican.va/content/leo-xiv/en/audiences/2026/documents/20260325-udienza-generale.html), 25.03.2026, EN.
 15. KKK. [Effects of the Sacrament of Matrimony](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_three/article_7/iv_the_effects_of_the_sacrament_of_matrimony.html), 1641–1642, EN.
 
-Sprawdzenie odsyłaczy 26.12.2026; nowe odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Materiał w rozbudowie do minimum 2500 słów; niezależna recenzja teologiczno-kanoniczna oraz pilotaż Moodle pozostają otwarte.
+16. Jan Paweł II. [Familiaris consortio](https://www.vatican.va/content/john-paul-ii/pl/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html), nr 69–70, PL, 1981; [LA](https://www.vatican.va/content/john-paul-ii/la/apost_exhortations/documents/hf_jp-ii_exh_19811122_familiaris-consortio.html), dostęp 27.12.2026.
+
+Sprawdzenie odsyłaczy 26.12.2026; nowe odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Osiągnięto minimalny cel objętości 2500 słów; niezależna recenzja teologiczno-kanoniczna oraz pilotaż Moodle pozostają otwarte.
