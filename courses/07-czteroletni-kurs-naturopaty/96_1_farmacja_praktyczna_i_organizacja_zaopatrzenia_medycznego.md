@@ -151,6 +151,42 @@ Na 20 fikcyjnych dokumentów 8 dotyczy podejrzenia jakościowego, 11 podejrzewan
 [11]: https://www.gov.pl/web/zdrowie/zasady-zglaszania-dzialan-niepozadanych
 [12]: https://www.gov.pl/web/urpl/leki-podlegajace-dodatkowemu-monitorowaniu2
 
+## Pracownia VII. Chronologia decyzji administracyjnych i zakres serii
+
+[Centrum e-Zdrowia – Rejestr Decyzji GIF][13] przedstawia rejestr obejmujący m.in. decyzje o wycofaniu i ponownym dopuszczeniu do obrotu. [GIF – informacja o doręczaniu i udostępnianiu decyzji][14] wskazuje, że określone rozstrzygnięcia dotyczące jakości produktów leczniczych i substancji czynnych publikowane są w tym rejestrze. W analizie dokumentu znaczenie ma jego aktualny status, zakres, data, rodzaj rozstrzygnięcia oraz identyfikacja produktu i serii, jeżeli decyzja odnosi się do określonych serii. Samo odnalezienie dawnej decyzji nie przesądza o aktualnym statusie innego produktu ani innej serii. Nie należy również zakładać, że późniejszy dokument zawsze uchyla poprzedni: trzeba ustalić ich treść i powiązanie.
+
+Ćwiczenie nie dotyczy faktycznych produktów w obrocie. Nie potwierdzamy dostępności, nie dokonujemy zakupów, nie wydajemy produktów leczniczych, nie ustalamy indywidualnego sposobu stosowania leków. Jeżeli w rzeczywistej sytuacji pojawia się wątpliwość dotycząca bezpieczeństwa lub zakresu decyzji, należy uzyskać informację od odpowiedniego farmaceuty, lekarza lub właściwego organu.
+
+### Stacja VII.1. Dwie decyzje i jedna nieznana seria
+
+Prowadzący przekazuje trzy całkowicie fikcyjne makiety. D1 dotyczy umownego produktu X i serii S1, D2 zawiera późniejszą informację o S2, a karta P zawiera nazwę X, lecz nie podaje serii. Uczestnik nie łączy D2 z D1 bez podstawy i nie przypisuje decyzji P. W rejestrze ćwiczebnym zapisuje, co wynika z każdego dokumentu, a co wymaga dalszej weryfikacji. Nie przygotowuje rzeczywistych dokumentów administracyjnych.
+
+| Pole | Modelowa kontrola |
+|---|---|
+| Identyfikator decyzji | Czy odczytano konkretny dokument, nie tylko nagłówek? |
+| Rodzaj decyzji | Czy chodzi o wstrzymanie, wycofanie lub inne rozstrzygnięcie? |
+| Zakres produktu | Czy oznaczenia odpowiadają sobie? |
+| Seria i obszar | Czy określono zakres objęty rozstrzygnięciem? |
+| Chronologia | Czy późniejsze dokumenty rzeczywiście odnoszą się do wcześniejszej decyzji? |
+
+### Stacja VII.2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FA19 | Nagłówek decyzji dotyczy produktu X, ale nie odczytano jej zakresu. | Nie przenosić statusu automatycznie na wszystkie serie. |
+| FA20 | Dwa dokumenty obejmują podobne nazwy, lecz odmienne identyfikatory. | Zachować odrębne wpisy i zgłosić rozbieżność. |
+| FA21 | Nowsza wiadomość odnosi się do innej serii. | Nie uznawać jej bezpodstawnie za uchylenie starszej decyzji. |
+| FA22 | Wydruk rejestru jest historyczny, brak potwierdzonego aktualnego statusu. | Oznaczyć datę i potrzebę właściwej weryfikacji. |
+| FA23 | Sprzeczność dokumentów ma zostać rozwiązana przez samodzielny dobór innego leku. | Nie dokonywać zamiany; wskazać potrzebę kontaktu z farmaceutą lub lekarzem. |
+| FA24 | Fikcyjna osoba zgłasza ciężkie nagłe pogorszenie w trakcie konsultacji. | W sytuacji faktycznej natychmiast wezwać 112/999 w zagrożeniu; nie czekać na decyzję urzędową. |
+
+### Stacja VII.3. Macierz metryk
+
+W 30 fikcyjnych rekordach 23 ma określoną serię, 20 jednoznaczny identyfikator decyzji, 16 oba pola. Oba: 16/30 ≈ 53,3%; co najmniej jedno: 27/30 = 90%; trzy nie mają żadnego. Wyłącznie serię ma siedem, wyłącznie decyzję cztery. Suma 16 + 7 + 4 + 3 = 30. Jest to audyt dokumentacji, nie częstość wad, bezpieczeństwo produktu ani gotowość do dystrybucji. Po dwa punkty za karty FA19–24 i cztery za rachunek wraz z ograniczeniem. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępnym uzupełnieniem tekstowym.
+
+[13]: https://ezdrowie.gov.pl/portal/home/rejestry-medyczne/rejestr-decyzji-gif/rdgif
+[14]: https://www.gov.pl/web/gif/informacja-gif-o-doreczaniu-i-udostepnianiu-decyzji-dotyczacych-jakosci-produktow-leczniczych-i-substancji-czynnych
+
 ## 8. Źródła
 
 1. Pacjent.gov.pl. [Jak przechowywać leki](https://pacjent.gov.pl/jak-przechowywac-leki).
@@ -168,5 +204,8 @@ Na 20 fikcyjnych dokumentów 8 dotyczy podejrzenia jakościowego, 11 podejrzewan
 10. GIF. [Zgłaszanie wad jakościowych produktów leczniczych](https://www.gov.pl/web/gif/zglaszanie-wad-jakosciowych-produktow-leczniczych), PL.
 11. Ministerstwo Zdrowia. [Zasady zgłaszania działań niepożądanych](https://www.gov.pl/web/zdrowie/zasady-zglaszania-dzialan-niepozadanych), PL.
 12. URPL. [Leki podlegające dodatkowemu monitorowaniu](https://www.gov.pl/web/urpl/leki-podlegajace-dodatkowemu-monitorowaniu2), PL. Odsyłacze 10–12 zweryfikowano 27.12.2026.
+
+13. Centrum e-Zdrowia. [Rejestr Decyzji GIF][13], PL.
+14. GIF. [Informacja o doręczaniu i udostępnianiu decyzji dotyczących jakości produktów leczniczych i substancji czynnych][14], PL. Odczyt 27.12.2026; bez reprodukcji dokumentów.
 
 Recenzja farmaceutyczna, weryfikacja aktualnych reguł organizacyjnych i próbny import Moodle pozostają otwarte.
