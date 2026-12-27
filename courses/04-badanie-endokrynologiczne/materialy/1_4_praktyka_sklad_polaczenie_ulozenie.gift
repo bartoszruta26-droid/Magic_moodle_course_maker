@@ -1,0 +1,71 @@
+::ENDO_FORM_1_04_SKLAD_01::Co określa wyłącznie karta S {
+=Rodzaje i liczności#S nie zawiera innych pól
+~Każdą kreskę#P przechowuje kreski
+~Nazwę wystawy#D przechowuje nazwę
+}
+
+::ENDO_FORM_1_04_SKLAD_02::Które plansze mają skład A1 {
+=A2 i A4#A3 ma dwa C
+~A2 i A3#A3 różni się składem
+~A3 i A4#A3 różni się składem
+}
+
+::ENDO_FORM_1_04_SKLAD_03::Ile kresek wspólnych mają A1 i A2 {
+=Jedną#To para 1–2
+~Dwie#Pozostałe pary się różnią
+~Trzy#Wspólny S nie oznacza wspólnego P
+}
+
+::ENDO_FORM_1_04_SKLAD_04::A4 i A1 różnią się kolejnością i kierunkiem zapisu kresek. Jak porównać P {
+=Są zgodne#Kreski są niekierunkowe
+~Są przeciwne#Kierunek zapisu nie jest cechą
+~Brakuje wszystkich par#Każda para występuje
+}
+
+::ENDO_FORM_1_04_SKLAD_05::Który widok odpowiada A1 według pełnego słownika {
+=V2#Pary V2 mają odpowiednie numery
+~V3#V3 zmienił jedną parę
+~Oba#V3 nie spełnia słownika
+}
+
+::ENDO_FORM_1_04_SKLAD_06::Czy znalezienie zgodnego słownika dowodzi historii jego użycia {
+=Nie samo w sobie#Wymagany jest odrębny zapis historii
+~Tak zawsze#Zgodność nie jest dowodem historii
+~Tak bez numerów#Brak numerów ogranicza porównanie
+}
+
+::ENDO_FORM_1_04_SKLAD_07::Jaka kolejność od A występuje w K3 {
+=A puste C B#Czytaj w ustalonym kierunku
+~A B C puste#To K1
+~A C B puste#Nie pomijaj położenia
+}
+
+::ENDO_FORM_1_04_SKLAD_08::Który rysunek jest obrotem K1 {
+=K2#Zachowuje kolejność okrężną
+~K3#Odwraca kolejność
+~K4#Ma odwróconą kolejność
+}
+
+::ENDO_FORM_1_04_SKLAD_09::Ile bezwzględnych położeń K5 jest możliwych {
+=Cztery#Każde pole może zawierać A
+~Jedno#Pozycja A nie jest ustalona
+~Dwa#Brakuje stałego punktu
+}
+
+::ENDO_FORM_1_04_SKLAD_10::Które karty mają te same S i P i U oraz odmienne D {
+=R3 i R5#Różni je tylko D
+~R1 i R2#Różni je U
+~R1 i R4#Różni je S i D
+}
+
+::ENDO_FORM_1_04_SKLAD_11::Jaki zakres liczby W daje brak D przy R3 i R5 {
+=Od dwóch do czterech#Dwa są pewne i dwa niepewne
+~Dokładnie trzy#Nie znamy dwóch etykiet
+~Od zera do pięciu#Znane dane zawężają zakres
+}
+
+::ENDO_FORM_1_04_SKLAD_12::Którego pola dotyczy korekta W2 dla T2 {
+=U#Tylko ułożenie zapisane
+~P#Lista kresek bez zmian
+~S#Skład bez zmian
+}
