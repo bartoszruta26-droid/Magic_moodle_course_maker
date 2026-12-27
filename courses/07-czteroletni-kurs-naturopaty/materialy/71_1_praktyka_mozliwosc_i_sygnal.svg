@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="t d">
+<title id="t">Możliwość i sygnalizator w papierowym modelu</title>
+<desc id="d">A: możliwość T i zgodny znak można. B: możliwość T i brak wskazówki. C: możliwość N i mylący znak można. D: stan wolny przechodzi w zajęty, bezwarunkowa wskazówka jest nieaktualna. Wyłącznie fikcyjne plansze.</desc>
+<rect width="920" height="520" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Reguła operacji ≠ znak wskazujący regułę</text>
+<text x="35" y="74" font-size="17">Fikcyjna plansza • stan, typ żetonu, warunek i legenda</text>
+<rect x="30" y="100" width="420" height="180" rx="14" fill="#dbeafe"/>
+<text x="48" y="129" font-size="21" font-weight="bold">A. Zgodność</text>
+<rect x="48" y="154" width="170" height="47" fill="#fff" stroke="#1e40af"/><text x="61" y="184" font-size="17">Reguła: T</text>
+<rect x="48" y="209" width="170" height="47" fill="#fff" stroke="#1e40af"/><text x="61" y="239" font-size="17">Znak: można</text>
+<text x="236" y="193" font-size="18">Możliwość</text><text x="236" y="222" font-size="18">wskazana</text>
+<rect x="470" y="100" width="420" height="180" rx="14" fill="#fef3c7"/>
+<text x="488" y="129" font-size="21" font-weight="bold">B. Brak wskazówki</text>
+<rect x="488" y="154" width="170" height="47" fill="#fff" stroke="#a16207"/><text x="501" y="184" font-size="17">Reguła: T</text>
+<rect x="488" y="209" width="170" height="47" fill="#fff" stroke="#a16207"/><text x="501" y="239" font-size="17">Znak: ∅</text>
+<text x="676" y="193" font-size="18">Możliwe</text><text x="676" y="222" font-size="18">bez wskazania</text>
+<rect x="30" y="300" width="420" height="190" rx="14" fill="#dcfce7"/>
+<text x="48" y="330" font-size="21" font-weight="bold">C. Niezgodność</text>
+<rect x="48" y="354" width="170" height="47" fill="#fff" stroke="#065f46"/><text x="61" y="384" font-size="17">Reguła: N</text>
+<rect x="48" y="410" width="170" height="47" fill="#fff" stroke="#065f46"/><text x="61" y="440" font-size="17">Znak: można</text>
+<text x="237" y="394" font-size="18">Znak nie tworzy</text><text x="237" y="425" font-size="18">możliwości</text>
+<rect x="470" y="300" width="420" height="190" rx="14" fill="#e2e8f0"/>
+<text x="488" y="330" font-size="21" font-weight="bold">D. Zmiana stanu</text>
+<rect x="488" y="352" width="163" height="54" rx="5" fill="#fff" stroke="#334155"/><text x="500" y="384" font-size="17">Wolne: T</text>
+<path d="M653 378 H685 L675 369 M685 378 L675 387" stroke="#334155" stroke-width="2" fill="none"/>
+<rect x="687" y="352" width="169" height="54" rx="5" fill="#fff" stroke="#334155"/><text x="700" y="384" font-size="17">Zajęte: N</text>
+<text x="488" y="437" font-size="17">Znak bez warunku stał się niezgodny.</text>
+<text x="488" y="470" font-size="17">„Można tylko do wolnego pola”.</text>
+</g></svg>

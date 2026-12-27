@@ -1,0 +1,71 @@
+::NATU_FORM_71_01_01_warstwy::Reguła dopuszcza P, ale nie ma nadruku. Co wiadomo? {
+=Możliwość istnieje, wskazówki brak#Reguła i znak są odrębne.
+~Nie można wykonać P#Brak oznaczenia nie usuwa reguły.
+~Reguła jest nieznana#Regułę podano.
+}
+
+::NATU_FORM_71_01_02_blad::Reguła R mówi niemożliwe, a znak mówi możliwe. Jak to opisać? {
+=Znak jest niezgodny z regułą#Nie ustanawia nowej możliwości.
+~Znak automatycznie zmienia regułę#To dwie odrębne warstwy.
+~Zawsze istnieje możliwość#Reguła jej nie dopuszcza.
+}
+
+::NATU_FORM_71_01_03_zmiana::Po zmianie wyłącznie etykiety, czy zmieniła się reguła P? {
+=Nie#Zmiana opisu nie zmienia możliwości.
+~Tak zawsze#Operacje E i R prim są odrębne.
+~Tylko gdy etykieta jest dłuższa#Długość napisu nie ustanawia reguły.
+}
+
+::NATU_FORM_71_01_04_brak::Q ma potwierdzony brak napisu, nie znamy reguły. Co wynika? {
+=Możliwość nieustalona#Brak znaku pasuje do obu scenariuszy.
+~Na pewno brak możliwości#Nie znamy R.
+~Na pewno możliwe#Nie ma dowodu.
+}
+
+::NATU_FORM_71_01_05_typ::X dopuszcza tylko K, znak mówi wszystkie typy. Co z L przy ustalonej liście K,L? {
+=Znak obiecuje L,X mimo niedostępności#Zbyt szeroki zakres.
+~L staje się dopuszczalny#Znak nie zmienia R.
+~X nie dopuszcza K#K jest jawnie dopuszczony.
+}
+
+::NATU_FORM_71_01_06_rozszerzenie::Reguła X dopuszcza K i L, stary napis mówi tylko K. Co z L? {
+=Możliwe, lecz znak to wyklucza#Zakres wskazówki jest zbyt wąski.
+~Niedostępne#Reguła już dopuszcza L.
+~Brak jakiegokolwiek znaku#Nadruk istnieje.
+}
+
+::NATU_FORM_71_01_07_warunek::P możliwe tylko dla wolnego X. X zajęte, znak stale mówi można przypisać. Wniosek? {
+=Znak nieaktualny w tym stanie#Warunek nie jest spełniony.
+~Reguła zostaje automatycznie zmieniona#Zmienił się stan, nie reguła.
+~Oba stany są identyczne#Zajętość zmienia dostępność P.
+}
+
+::NATU_FORM_71_01_08_stan::Warunkowa etykieta mówi można zwolnić, gdy zajęte. Zmieniono regułę na O zawsze niedostępne. Co dalej? {
+=Należy oznaczyć nową regułę#Stara etykieta sugeruje możliwość przy zajętości.
+~Etykieta nadal poprawna#Nowa reguła wyklucza O.
+~Sama etykieta przywraca O#Znak nie zmienia reguły.
+}
+
+::NATU_FORM_71_01_09_legenda::Strzałka w I wskazuje A, w II B. Nie znamy wersji legendy. Czy ustalimy znaczenie? {
+=Nie bez metryki#Oba odczytania są możliwe.
+~Tak, na pewno A#Brak dowodu.
+~Tak, na pewno B#Brak dowodu.
+}
+
+::NATU_FORM_71_01_10_kopie::Dwie kopie tego samego mylącego znaku oznaczają {
+=Dwa zapisy niezgodnej wskazówki#Nie zmieniają reguły.
+~Nową możliwość#Liczba kopii nie ustanawia reguły.
+~Niezależne potwierdzenie prawdziwości#To ten sam znak i legenda.
+}
+
+::NATU_FORM_71_01_11_nowytyp::Lista typów K i L, brak reguły dla M. Czy napis wszystkie typy ustala M? {
+=Nie#Zakres listy i nowy typ to inne informacje.
+~Tak zawsze#Nie zdefiniowano M.
+~M zawsze wykluczony#Nie znamy reguły rozszerzenia.
+}
+
+::NATU_FORM_71_01_12_nakaz::Znak informuje, że P jest możliwe. Czy oznacza nakaz P? {
+=Nie#Możliwość i obowiązek mają różne znaczenie.
+~Tak zawsze#W modelu nie ma takiego obowiązku.
+~P musi być niemożliwe#Zgodny znak może opisywać dostępność.
+}
