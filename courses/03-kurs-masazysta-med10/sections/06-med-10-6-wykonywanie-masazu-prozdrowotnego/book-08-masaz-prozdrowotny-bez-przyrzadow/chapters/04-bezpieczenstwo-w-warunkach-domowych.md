@@ -1,55 +1,26 @@
 # 6.8.4. Bezpieczeństwo w warunkach domowych
 
-*Rozdział szczegółowy (podrozdział) tematu 6.8 — Masaż prozdrowotny bez przyrządów*
+> Szkic do recenzji klinicznej i zawodowej. Praca na fikcyjnych kartach, bez dotyku lub zabiegów na uczestnikach.
 
-## Dlaczego to ważne
+## Istota i granice
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Ocena miejsca obejmuje drożność przejść, możliwość wezwania pomocy, warunki prywatności, higienę, oświetlenie i ryzyko dla pracownika. Przy braku bezpieczeństwa nie rozpoczyna się świadczenia. W ćwiczeniu sprawdza się fikcyjny plan pomieszczenia, nie odwiedza domów innych osób.
 
-## Istota zagadnienia — ujęcie systematyczne
+## Stacja praktyczna
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+Zespół analizuje sześć przypadków, odróżnia problem od założenia, formułuje bezpieczne działanie i wskazuje warunek, którego brakuje. Praktyka wyłącznie modelowa.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+| Karta | Sytuacja | Rozwiązanie |
+|---|---|---|
+| D3.1 | Przewód na drodze wyjścia | Zgłoś i usuń przeszkodę, jeśli bezpieczne. |
+| D3.2 | Brak możliwości wezwania pomocy | Odrocz i ustal komunikację. |
+| D3.3 | Zwierzę zachowuje się niebezpiecznie | Nie narażaj się, ustal bezpieczne warunki. |
+| D3.4 | Osoba trzecia naciska na udział | Zweryfikuj dobrowolność, nie rozpoczynaj przy przymusie. |
+| D3.5 | Alarm w budynku | Zakończ czynność i stosuj instrukcje służb. |
+| D3.6 | Nie ma oświetlenia drogi wyjścia | Nie rozpoczynaj do usunięcia bariery. |
 
-## Metodyka postępowania — krok po kroku
+Ocena: po dwa punkty za kartę. Błąd dotyczący bezpieczeństwa, autonomii lub opóźniania pomocy wymaga ponownego omówienia niezależnie od punktacji. [Rozdział zbiorczy i H5P](01-masaz-prozdrowotny-bez-przyrzadow.md).
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+## Źródła
 
-## Scenariusz sytuacyjny (studium przypadku)
-
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
-
-## Najczęstsze błędy początkujących
-
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
-
-## Pytania utrwalające
-
-1. Omów mechanizmy leżące u podstaw: Bezpieczeństwo w warunkach domowych. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
-
-## Słowniczek minimalny
-
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
-
----
-
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
-
-<!-- subch-v2 -->
+[NIOSH: zagrożenia w środowisku domowym](https://www.cdc.gov/niosh/bulletin/2020/home-healthcare-workers.html); odczyt 27.12.2026, odsyłacz. Materiał dydaktyczny nie nadaje państwowych kwalifikacji zawodowych. [Informator MEN](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14) wskazuje, że kwalifikacji technika masażysty nie uzyskuje się poprzez KKZ ani egzamin eksternistyczny.
