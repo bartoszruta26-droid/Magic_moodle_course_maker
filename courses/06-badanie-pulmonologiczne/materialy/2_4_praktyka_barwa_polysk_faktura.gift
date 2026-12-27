@@ -1,0 +1,71 @@
+::PULM_FORM_2_04_BARWA_01::Czy wspólna barwa B1 przesądza połysk {
+=Nie#A i B różnią się P
+~Tak zawsze#To oddzielne pole
+~Tak przy G#G opisuje wzór
+}
+
+::PULM_FORM_2_04_BARWA_02::Jaki jest połysk E {
+=Nieznany#Wpisano znak zapytania
+~Matowy#Nie podano M
+~Połyskliwy#Nie podano L
+}
+
+::PULM_FORM_2_04_BARWA_03::Czy P1 jest jednolity pod względem B {
+=Nie#Ma trzy B1 i jedno B2
+~Tak#B2 także występuje
+~Nie można ustalić#Podano wszystkie pola
+}
+
+::PULM_FORM_2_04_BARWA_04::Jaki jest zakres liczby B1 w P3 {
+=Dwa do czterech#Dwa pola zasłonięte
+~Dokładnie dwa#Mogą także mieć B1
+~Dokładnie cztery#Mogą mieć inne barwy
+}
+
+::PULM_FORM_2_04_BARWA_05::Czy P3 musi mieć ścisłą przewagę B1 {
+=Nie#Możliwy remis dwóch B1 i dwóch B2
+~Tak zawsze#Brakuje dwóch etykiet
+~Tak bo dwa pola B1#Dwa znane nie rozstrzygają
+}
+
+::PULM_FORM_2_04_BARWA_06::Czy R2 dowodzi fizycznej zmiany Q1-v1 {
+=Nie#Warunki W2 różnią się od W1
+~Tak przez różny B#To opis reprodukcji
+~Tak przez brak P#Brak P nie jest zmianą
+}
+
+::PULM_FORM_2_04_BARWA_07::Czy R3 jest nowym niezależnym opisem P i F {
+=Nie#P i F przytoczono z R1
+~Tak#To kopia informacji
+~Tak przez W3#Inny nośnik nie czyni obserwacji nową
+}
+
+::PULM_FORM_2_04_BARWA_08::Czy oddzielne liczności B i P rozróżniają U i V {
+=Nie#Oddzielne wykazy są równe
+~Tak przez B1#Dwa B1 w obu
+~Tak przez M#Dwa M w obu
+}
+
+::PULM_FORM_2_04_BARWA_09::W której mozaice B1 łączy się z M {
+=U#U ma pary B1 i M
+~V#V ma B1 i L
+~Obie#Pary różnią się
+}
+
+::PULM_FORM_2_04_BARWA_10::Czy K2 dowodzi zaniku połysku {
+=Nie#Brakuje informacji P
+~Tak bo brak P#Brak nie jest zmianą
+~Tak bo W2#W2 nie ustala połysku
+}
+
+::PULM_FORM_2_04_BARWA_11::Jaki zakres ma K1 {
+=Fragment X#Tabela określa X
+~Całość#Nie całość
+~Fragment Y#Nie Y
+}
+
+::PULM_FORM_2_04_BARWA_12::Czy po uzupełnieniu K2a o M znamy P fragmentu Y w W2 {
+=Nie#K2a dotyczy tylko X
+~Tak M#Nie uzupełniono Y
+~Tak L#Różny zakres nie pozwala wnioskować
+}
