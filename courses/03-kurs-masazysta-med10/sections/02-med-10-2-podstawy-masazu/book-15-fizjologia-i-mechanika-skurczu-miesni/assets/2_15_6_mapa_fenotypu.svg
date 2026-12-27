@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Fenotyp jednostki a skład zbioru — papierowy model</title>
+<desc id="desc">Cztery panele przedstawiają osobne kody P i Q, współwystępowanie P+Q na jednej karcie, dwa odmienne zbiory o identycznych marginesach oraz anonimowy wynik przed i po bez dopasowania identyfikatorów. Żaden kod nie jest wynikiem biologicznym.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="26" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Jednostka, współwystępowanie, zbiór, zmiana</text>
+<g font-family="sans-serif" fill="#172f47" font-size="18">
+<rect x="22" y="55" width="410" height="170" rx="14" fill="#dbeafe"/>
+<text x="44" y="86" font-weight="bold">A. Dwie osobne jednostki</text>
+<rect x="50" y="112" width="142" height="75" rx="8" fill="#fff"/><text x="110" y="158" font-size="28">P</text>
+<rect x="252" y="112" width="142" height="75" rx="8" fill="#fff"/><text x="312" y="158" font-size="28">Q</text>
+<text x="45" y="209" font-size="15">Odrębne identyfikatory</text>
+<rect x="468" y="55" width="410" height="170" rx="14" fill="#fef3c7"/>
+<text x="490" y="86" font-weight="bold">B. Współwystępowanie</text>
+<rect x="493" y="112" width="360" height="75" rx="8" fill="#fff" stroke="#a16207" stroke-width="2"/>
+<text x="625" y="157" font-size="28">P + Q</text>
+<text x="490" y="209" font-size="15">Dwa kody, jedna jednostka</text>
+<rect x="22" y="254" width="410" height="170" rx="14" fill="#dcfce7"/>
+<text x="44" y="285" font-weight="bold">C. Zbiór i podsumowanie</text>
+<text x="45" y="325">P | P | Q | Q</text>
+<text x="45" y="360">P+Q | P+Q | R | R</text>
+<text x="45" y="400" font-size="16">Oba: dwa P, dwa Q; inne jednostki.</text>
+<rect x="468" y="254" width="410" height="170" rx="14" fill="#ede9fe"/>
+<text x="490" y="285" font-weight="bold">D. Dwa momenty bez par</text>
+<text x="490" y="331">C1: P 3, Q 2, R 1</text>
+<text x="490" y="368">C2: P 2, Q 3, R 1</text>
+<text x="490" y="402" font-size="16">Brak indywidualnych identyfikatorów.</text>
+</g></svg>
