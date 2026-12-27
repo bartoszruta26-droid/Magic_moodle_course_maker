@@ -3734,8 +3734,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/61_06_mapa_przygotowania_do_zycia_wiecznego.h5p)
 
 #### 61.7. Znaczenie oleju chorych
-- Plik: `61_07_znaczenie_oleju_chorych.md`
-- Status: do opracowania
+- Plik: [61_07_znaczenie_oleju_chorych.md](61_07_znaczenie_oleju_chorych.md)
+- Status: materiał praktyczny w rozbudowie (955 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/61_07_cztery_pola_znaczenia_oleju_chorych.h5p)
 
 #### 61.8. Modlitwa wiary
 - Plik: `61_08_modlitwa_wiary.md`
