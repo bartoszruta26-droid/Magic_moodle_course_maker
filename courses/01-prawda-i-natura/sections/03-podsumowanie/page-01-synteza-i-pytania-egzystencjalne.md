@@ -77,6 +77,63 @@ Przećwicz rozmowę o postaci fikcyjnej, która straciła pracę i pyta: „Czy 
 | Czy można kochać kogoś, z kim się nie zgadzam? | Szacunek i uczciwa różnica poglądów mogą współistnieć. | Wymogu deklarowania zgody jako warunku relacji. |
 | Czy każde cierpienie muszę wyjaśnić? | Można uznać ograniczenia wiedzy i szukać pomocy. | Narzucania niezweryfikowanej interpretacji czy winy. |
 
+### 5.1. 🧭 Cztery odpowiedzi na pytanie „dlaczego”: powstanie, uzasadnienie, sens i pomoc
+
+Pytanie egzystencjalne może wyglądać gramatycznie tak samo jak pytanie o fakt, ale odnosić się do innego problemu. Arystoteles w *Fizyce* II, 3 rozróżnia między innymi wyjaśnienie przez materię, formę, źródło zmiany i cel. To historyczne stanowisko filozoficzne, a nie współczesna instrukcja rozstrzygania każdej sytuacji. Jan Paweł II w *Fides et ratio* 26–27 podejmuje w szerszym, religijnym i filozoficznym kontekście ludzką potrzebę prawdy oraz poszukiwanie odpowiedzi na pytania o sens. Z obu lektur nie wynika, że każdemu, kto nie rozumie przyczyny zdarzenia, wolno przypisać określony jego sens.
+
+Wprowadzamy autorski, czteropolowy model warsztatowy, odrębny od arystotelesowskiego podziału przyczyn:
+
+| Pole | Pytanie | Czego wymaga odpowiedź |
+|---|---|---|
+| Powstanie | Jak do tego doszło? | Ustalonych informacji o przebiegu zdarzenia, a nie samego opisu jego skutku. |
+| Uzasadnienie | Dlaczego dokonano tego wyboru, czy był właściwy? | Rozróżnienia deklarowanej racji, oceny środka i skutków. |
+| Sens | Jaką wartość można odnaleźć w dalszym działaniu? | Rozważenia celu z szacunkiem dla wolności osoby, bez narzucania interpretacji. |
+| Pomoc | Czego teraz potrzebuje uczestnik rozmowy? | Ustalenia, czy chodzi o informację, rozmowę czy inną dobrowolną formę wsparcia. |
+
+Odpowiedź na pierwsze pytanie nie zastępuje odpowiedzi na drugie. Prawdziwy opis powstania decyzji nie przesądza o jej moralnej słuszności. Również możliwość odnalezienia dobra w dalszym działaniu nie świadczy automatycznie, że wcześniejsze zdarzenie było potrzebne lub słuszne. Nie można odwracać tego rozumowania: skoro po danym zdarzeniu pojawił się pewien dobry rezultat, nie wynika stąd, że zdarzenie zostało wywołane w tym celu.
+
+![Cztery rodzaje odpowiedzi: powstanie, uzasadnienie, sens, pomoc](cztery-odpowiedzi-dlaczego.svg)
+
+```mermaid
+flowchart TD
+ A[Pytanie dlaczego] --> B[Powstanie zdarzenia]
+ A --> C[Racja wyboru]
+ A --> D[Sens dalszego działania]
+ A --> E[Potrzeba rozmowy]
+ B --> F[Granice wiedzy]
+ C --> F
+ D --> F
+ E --> F
+```
+
+Alternatywa: pytanie rozdziela się na cztery odrębne pola. Każde wymaga innego rodzaju odpowiedzi, a wszystkie kończą się wskazaniem granicy wniosku. Zobacz [oryginalną animację czterech faz](cztery-odpowiedzi-dlaczego.gif), której kroki opisano również w [nieoperacyjnym storyboardzie H5P](cztery-odpowiedzi-dlaczego-storyboard.md). Nie trzeba uruchamiać animacji, aby wykonać zadania.
+
+#### 🧪 Rozwiązany przykład: zamknięta wystawa
+
+W całkowicie fikcyjnej bibliotece przygotowano wystawę papierowych plansz. W notatce organizacyjnej zapisano, że wystawę odwołano, ponieważ umówiona sala nie była dostępna. Późniejszy projekt zastępczy, obejmujący katalog na papierze, zyskał uznanie. Postać w dialogu pyta: „Dlaczego tak się stało?”. Druga odpowiada: „Po to, żeby powstał lepszy katalog”.
+
+Ta odpowiedź miesza dwa porządki. Notatka podaje przyczynę zmiany projektu według swoich informacji. Późniejsze uznanie katalogu opisuje następstwo, które może stanowić rację do dalszej pracy, lecz nie dowodzi uprzedniego zamysłu. Nie znamy także motywu osoby podejmującej decyzję o dostępności sali. Aby ocenić wybór, należałoby znać dostępne sposoby organizacji, warunki oraz racje upoważnionego organizatora. Wymyślanie ich nie jest odpowiedzią godną zaufania.
+
+Lepsza odpowiedź: „Z notatki wynika, że nie było dostępnej sali. Katalog stał się później wartościową alternatywą, ale nie wiemy, czy ktokolwiek planował taki skutek. Czy pytasz o powód odwołania, o słuszność decyzji, czy o sens dalszej pracy?”. Jeżeli rozmówca chce wyłącznie dowiedzieć się, w jakiej postaci zachowano plansze, odpowiedź dotycząca wartości projektu może być niepotrzebna. Nie udzielamy pomocy, której nikt nie potrzebuje, zamiast informacji, o którą zapytano. Można zarazem pozostawić przestrzeń na refleksję bez obiecywania, że każda strata przyniesie nowe dobro.
+
+#### ✍️ Praca własna
+
+1. **Wyjaśnienie a ocena.** Na kartce widnieje: „Fikcyjna pracownia skreśliła część projektu, ponieważ nie było odpowiednich materiałów”. Dopisz dwa różne pytania: jedno o powstanie zdarzenia, drugie o uzasadnienie wyboru. Wskaż jedną informację, bez której nie rozstrzygniesz drugiego pytania.
+2. **Późniejszy rezultat.** Wymyślona grupa po niedanym pokazie przygotowuje nową wersję plakatu, która okazuje się czytelniejsza. Oceń twierdzenie „niepowodzenie nastąpiło dlatego, że potrzebowaliśmy czytelniejszego plakatu”. Zaproponuj zdanie zachowujące oba fakty bez nieuprawnionego wniosku o przyczynie.
+3. **Prośba o wyjaśnienie.** Na fikcyjnej kartce postać pyta, dlaczego papierowy katalog jest krótszy niż zapowiadano. Jedna odpowiedź podkreśla wartość oszczędności, druga wskazuje etap redakcji, trzecia prosi o doprecyzowanie oczekiwanej informacji. Opisz, którą można uznać za odpowiedź na kwestię przebiegu, jeśli jej fakty są potwierdzone. Nie przypisuj postaci zamiaru, którego nie wyraziła.
+4. **Różne pytania, wspólne dobro.** Dwie fikcyjne postacie uznają znaczenie prawdomówności. Jedna chce poznać historię katalogu, druga zastanawia się, jak uczcić wkład zespołu mimo odwołania wystawy. Napisz dwa zdania odpowiadające na każdą potrzebę osobno. Wyjaśnij, dlaczego wspólna wartość nie wymaga identycznych odpowiedzi.
+
+#### 🔑 Klucz i samokontrola
+
+1. Przyczyna: jakich materiałów brakowało i kiedy? Uzasadnienie: czy istniała inna wykonalna możliwość? Sam brak nie rozstrzyga, czy skreślenie było jedynym właściwym wyborem.
+2. Późniejsza poprawa nie dowodzi, że wcześniejsze niepowodzenie było zamierzonym środkiem. Można odnotować, że po zdarzeniu grupa przygotowała czytelniejszą wersję; nie wiemy, czy ktokolwiek wcześniej to przewidywał.
+3. Odpowiedź o etapie redakcji dotyczy powstania zmiany. Odpowiedź o oszczędności przedstawia rację wartościującą, której związek z wyborem trzeba jeszcze wykazać. Doprecyzowanie pytania jest stosowne, kiedy zakres odpowiedzi nie jest jasny.
+4. Informację o historii katalogu należy ograniczyć do ustalonych faktów. Możliwa forma uczczenia wkładu może być przedmiotem dobrowolnego namysłu. Wspólny szacunek dla prawdy pozwala odnieść się do odrębnych pytań.
+
+Rubryka: dla każdego zadania przyznaj sobie jeden punkt za rozpoznanie właściwego pola i jeden za uzasadnienie ograniczenia wniosku (0–8 punktów samokontroli, bez zmian ocen kursu). Nie oceniamy wiary, przeżyć ani charakteru. Nie rozwiązujemy rzeczywistych sytuacji osobistych.
+
+**Źródła:** [Arystoteles, Fizyka II, 3, MIT Internet Classics Archive](https://classics.mit.edu/Aristotle/physics.2.ii.html), tekst źródłowy EN; [Jan Paweł II, Fides et ratio 26–27, 14.09.1998](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), oficjalna encyklika PL. Multimedia: [Nathan Schlueter, Aristotle's Four Causes, Hillsdale College](https://www.youtube.com/watch?v=zdEzyA2HGnY), USA EN, 2022 według metadanych; [13. Aristotle: the four causes of things](https://www.youtube.com/watch?v=N3EBRq3bAgk), opis EN, około 2020, dokładny autor i region niepotwierdzone; [Lit2Go, Physics Book 2](https://etc.usf.edu/lit2go/98/physics/1663/book-2/), University of South Florida, USA EN, materiał audio/tekst, brak daty publikacji w metadanych. Materiały służą porównaniu różnych pytań o przyczynę; nie kopiujemy nagrań, odtworzenia ani praw do ponownego użycia nie sprawdzono. Czteropolowy model jest autorski, nie oficjalna doktryna ani norma prawna.
+
 ## 6. Pracownia IV. Osobista synteza i zadanie końcowe
 
 Wybierz opisany przypadek albo nową neutralną, fikcyjną sytuację. Przygotuj szkic eseju zgodnie z programem (1500 słów dla pełnego zadania pisemnego). Wprowadzenie: nazwij problem. Część pierwsza: uporządkuj fakty. Część druga: zrekonstruuj dwie racje moralne. Część trzecia: opisz relację do godności konkretnej osoby. Część czwarta: przedstaw kontrargument i odpowiedź. Zakończenie: zaproponuj konkretny krok, granicę kompetencji i sposób korekty. Wykorzystaj przynajmniej dwa źródła z bibliografii i opisz, co wnioskujesz samodzielnie.
