@@ -953,6 +953,33 @@ D. Samodzielnie odstawić wszystkie leki
 11. Nigdy nie odstawiaj samodzielnie leków hormonalnych ani hipotensyjnych przed badaniem.
 12. Leczenie stanu nagłego ma pierwszeństwo przed pobraniem próbki.
 
+## 24.1. Warsztat: informacja o AMH a zakres prognozy
+
+Praca na fikcyjnych dokumentach bez danych zdrowotnych, pobierania próbek i indywidualnych ocen płodności. [ASRM, opinia z 2026 r.][15] odróżnia ocenę rezerwy jajnikowej od prognozowania naturalnego poczęcia. Podkreśla ograniczoną zdolność predykcyjną oznaczenia AMH w odniesieniu do spontanicznej ciąży oraz zmienność krótkoterminową wyników, pomimo względnej stabilności AMH w przebiegu cyklu. Rutynowe seryjne oznaczanie AMH w celu śledzenia trajektorii rezerwy nie jest zalecane w tym dokumencie. Inhibina B nie zwiększa trafności tej konkretnej oceny rezerwy i nie jest w niej rekomendowana; nie jest to ocena wszystkich innych zastosowań tego hormonu. W ujęciu [ASRM z 2020 r.][14] markery rezerwy opisują ilościowy aspekt puli oocytów, nie ich jakość.
+
+| Pole | Co ustalić w modelowym raporcie |
+|---|---|
+| Cel | Rezerwa, konkretne pytanie kliniczne czy nieuzasadniona prognoza? |
+| Metryka | Metoda, jednostka, data, zakres odniesienia |
+| Kontekst | Czy opisano odpowiednią populację i okoliczności? |
+| Wniosek | Czy autor przekracza zakres pomiaru? |
+
+### Stacja A. Sześć kart decyzji
+
+1. **AM1:** pojedynczy wynik AMH przedstawiono jako pewność niepłodności. Wycofać wniosek; wynik nie rozstrzyga indywidualnej zdolności poczęcia.
+2. **AM2:** dwie wartości z różnych metod i dat potraktowano jak identycznie wykonane pomiary. Zachować metryki, nie interpretować trendu bez weryfikacji.
+3. **AM3:** niższą ilościową rezerwę utożsamiono z gorszą jakością każdego oocytu. Odróżnić te pojęcia.
+4. **AM4:** brak daty i zakresu laboratoryjnego. Oznaczyć brak; nie wstawiać cudzego zakresu.
+5. **AM5:** plan rutynowych kolejnych pomiarów uznano za potwierdzenie przyszłego przebiegu. Odczytać ograniczenia aktualnej rekomendacji; nie zmieniać zleceń.
+6. **AM6:** osoba chce prywatnie omówić pytania reprodukcyjne. Zapewnić możliwość właściwej poufnej konsultacji, nie wymagać danych w kursie.
+
+### Stacja B. Granica interpretacji
+
+Przygotuj jedno zdanie o zakresie danych i jedno pytanie do klinicysty. Nie obliczaj prawdopodobieństwa ciąży, nie ustalaj terminu menopauzy ani nie doradzaj leczenia. [H5P — cztery pola opisu AMH](h5p/04_02_cztery_pola_opisu_AMH.h5p): animowana infografika, hotspoty, porównanie i trzy pytania; alternatywa tekstowa powyżej. Pakiet wymaga testu Moodle. Źródła ASRM 2020 i 2026 sprawdzono 27.12.2026.
+
+[14]: https://www.asrm.org/practice-guidance/practice-committee-documents/testing-and-interpreting-measures-of-ovarian-reserve-a-committee-opinion-2020/
+[15]: https://www.asrm.org/practice-guidance/practice-committee-documents/fertility-evaluation-of-infertile-women-a-committee-opinion-2026/
+
 ## 25. Bibliografia i źródła zalecane
 
 1. Adler GK, Stowasser M, Correa RR, Khan N, Kline G, McGowan MJ, et al. Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2025;110(9):2453–2495. doi:10.1210/clinem/dgaf284. Dostęp: https://doi.org/10.1210/clinem/dgaf284
