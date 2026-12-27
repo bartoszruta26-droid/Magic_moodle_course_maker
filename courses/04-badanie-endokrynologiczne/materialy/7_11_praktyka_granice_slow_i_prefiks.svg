@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+<title id="title">Papierowy słownik: prefiks, dwuznaczność, sufiks, Kraft</title>
+<desc id="desc">U ma słowa A, BA, BB i jest prefiksowy. V ma A, AB, BA i pasek ABA można podzielić A|BA lub AB|A. R0 ma A, AB, ABB, jest sufiksowy, więc pełny poprawny pasek jest jednoznaczny. U i V mają identyczne długości 1,2,2 i sumę Krafta 1, ale różną jednoznaczność.</desc>
+<rect width="920" height="540" rx="18" fill="#f3f6fa"/>
+<text x="34" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#173047">Granice słów · cztery własności papierowych pasków</text>
+<g font-family="sans-serif" font-size="18" fill="#173047">
+<rect x="28" y="70" width="418" height="205" rx="14" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="48" y="103" font-weight="bold">A · Brak prefiksów</text>
+<circle cx="231" cy="127" r="8" fill="#173047"/><path d="M225 136 L153 166 M237 136 L312 166 M312 178 L257 211 M312 178 L365 211" stroke="#1d4ed8" stroke-width="2" fill="none"/>
+<rect x="122" y="159" width="62" height="36" rx="6" fill="#1d4ed8"/><text x="143" y="184" fill="white">A</text><circle cx="312" cy="173" r="8" fill="#173047"/>
+<rect x="225" y="207" width="62" height="36" rx="6" fill="#1d4ed8"/><text x="238" y="232" fill="white">BA</text>
+<rect x="333" y="207" width="62" height="36" rx="6" fill="#1d4ed8"/><text x="346" y="232" fill="white">BB</text><text x="48" y="260" font-size="14">Przypisane wyłącznie końce ścieżek.</text>
+<rect x="474" y="70" width="418" height="205" rx="14" fill="#fef3c7" stroke="#92400e"/>
+<text x="494" y="103" font-weight="bold">B · Dwa podziały ABA</text>
+<rect x="510" y="124" width="46" height="42" rx="4" fill="white" stroke="#92400e"/><text x="528" y="152">A</text>
+<rect x="573" y="124" width="92" height="42" rx="4" fill="white" stroke="#92400e"/><text x="606" y="152">BA</text>
+<rect x="510" y="184" width="92" height="42" rx="4" fill="white" stroke="#92400e"/><text x="543" y="212">AB</text>
+<rect x="619" y="184" width="46" height="42" rx="4" fill="white" stroke="#92400e"/><text x="637" y="212">A</text>
+<text x="690" y="152">P,R</text><text x="690" y="212">Q,P</text><text x="494" y="254" font-size="14">Ta sama taśma, różne figury (V: A,AB,BA).</text>
+<rect x="28" y="291" width="418" height="205" rx="14" fill="#dcfce7" stroke="#15803d"/>
+<text x="48" y="324" font-weight="bold">C · Brak właściwych sufiksów</text>
+<text x="48" y="361">R0: A | AB | ABB (lista słownika)</text>
+<text x="48" y="399">Pasek AABABB:</text><text x="48" y="431">A | AB | ABB</text>
+<path d="M365 452 H176 l10 -7 m-10 7 l10 7" stroke="#15803d" stroke-width="3" fill="none"/>
+<text x="48" y="478" font-size="14">Granice ustalane od prawej, nazwy w kolejności od lewej.</text>
+<rect x="474" y="291" width="418" height="205" rx="14" fill="#ede9fe" stroke="#6b21a8"/>
+<text x="494" y="324" font-weight="bold">D · Te same długości, inna własność</text>
+<text x="494" y="364">U: A, BA, BB · K=1</text>
+<text x="494" y="400">V: A, AB, BA · K=1</text>
+<text x="494" y="435">U prefiksowy; V dwuznaczny.</text>
+<text x="494" y="474" font-size="16">K≤1 dotyczy możliwości istnienia słownika.</text>
+</g>
+<text x="34" y="522" font-family="sans-serif" font-size="14" fill="#475569">Oryginalny diagram fikcyjnych figur. Bez danych, dokumentów rzeczywistych i technologii.</text>
+</svg>

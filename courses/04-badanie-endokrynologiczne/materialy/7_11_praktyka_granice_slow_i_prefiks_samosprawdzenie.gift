@@ -1,0 +1,71 @@
+::ENDO_FORM_07_11_PREFIKS_01_prefiks::Czy w zestawie A,BA,BB jest właściwa relacja prefiksu? {
+=Nie#A nie zaczyna BA ani BB, dłuższe słowa są różne.
+~Tak, A zaczyna BA#BA zaczyna się B.
+~Tak, BA zaczyna BB#Druga litera się różni.
+}
+
+::ENDO_FORM_07_11_PREFIKS_02_jednoznacznosc::Co gwarantuje brak prefiksów między różnymi słowami? {
+=Najwyżej jeden podział poprawnego pełnego paska#Pierwsze słowa dwóch podziałów muszą być jednakowe.
+~Każdy pasek jest poprawny#Może brakować dokończenia lub właściwego słowa.
+~Każde słowo ma długość jeden#Długości mogą się różnić.
+}
+
+::ENDO_FORM_07_11_PREFIKS_03_dwa_podzialy::W V z wyrazami A,AB,BA jak można podzielić ABA? {
+=A|BA oraz AB|A#Obie segmentacje wykorzystują wszystkie litery.
+~Tylko A|B|A#B nie jest słowem V.
+~Tylko ABA#Nie ma przypisanego ABA.
+}
+
+::ENDO_FORM_07_11_PREFIKS_04_koniecznosc::Czy każdy jednoznaczny słownik musi mieć własność prefiksową? {
+=Nie#A,AB,ABB jest sufiksowy i jednoznaczny.
+~Tak#Brak prefiksów jest wystarczający, nie konieczny.
+~Tak, o ile długości różne#Długość nie rozstrzyga konieczności.
+}
+
+::ENDO_FORM_07_11_PREFIKS_05_sufiks::Zestaw A,AB,ABB. Który kierunek pozwala dowieść jednoznaczności? {
+=Od końca#Żadne słowo nie jest właściwym sufiksem innego.
+~Wyłącznie natychmiast od początku#Prefiksy istnieją.
+~Żaden#Własność sufiksowa wystarcza.
+}
+
+::ENDO_FORM_07_11_PREFIKS_06_pelny::A,AB,ABB. Czy BA ma pełny podział? {
+=Nie#Pierwszy znak B nie rozpoczyna żadnego słowa.
+~Tak, B|A#B nie należy do słownika.
+~Tak, BA#Nie jest przypisanym słowem.
+}
+
+::ENDO_FORM_07_11_PREFIKS_07_kraft1::Kraft dla długości 1,2,2? {
+=1#Połowa i dwie ćwiartki.
+~5#To suma długości.
+~2#Nieprawidłowo policzone potęgi.
+}
+
+::ENDO_FORM_07_11_PREFIKS_08_kraft3::Lista długości 1,1,2 ma K większe od jeden. Co wynika? {
+=Nie istnieje jednoznaczny słownik o tych długościach#Warunek Krafta-McMillana wyklucza go.
+~Istnieje dowolny słownik prefiksowy#Suma przekracza pojemność.
+~Wystarczy zmienić nazwy figur#Nie zmienia to długości.
+}
+
+::ENDO_FORM_07_11_PREFIKS_09_egzystencja::Czy K równe jeden gwarantuje jednoznaczność już podanego zestawu napisów? {
+=Nie#Mówi o istnieniu pewnego słownika przy tych długościach.
+~Tak#Przykład A,AB,BA ma K jeden i dwuznaczność.
+~Tak, jeżeli są trzy słowa#Liczba słów nie wystarcza.
+}
+
+::ENDO_FORM_07_11_PREFIKS_10_niepelny::W T z A,BA,BBA fragment BB. Co wiadomo? {
+=Może być początkiem BBA#Nie jest pełnym słowem.
+~Potwierdzono figurę R#Brakuje ostatniego A.
+~Nie da się dokończyć#Dopisanie A daje BBA.
+}
+
+::ENDO_FORM_07_11_PREFIKS_11_sprzeczny::W T z A,BA,BBA początek BBB. Co można powiedzieć? {
+=Nie odpowiada żadnemu słowu ani jego początkowi#Dalsze znaki nie zmienią tych trzech.
+~Dokończ A i otrzymasz słowo#Nie ma słowa BBBA.
+~To pełna figura R#R wymaga BBA.
+}
+
+::ENDO_FORM_07_11_PREFIKS_12_nazwy::P i Q otrzymały identyczne słowo A. Czy jawne granice wystarczą do jednoznacznej listy nazw? {
+=Nie#To samo wyodrębnione słowo ma dwie nazwy.
+~Tak#Granice nie rozstrzygają przypisania słowa.
+~Tak, jeżeli A jest krótkie#Długość nie rozstrzyga.
+}
