@@ -142,6 +142,45 @@ Na podstawie strony [NIOSH – Asthma (Work-related)][7] przygotuj dwa pytania o
 [6]: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/
 [7]: https://www.cdc.gov/niosh/asthma/about/
 
+## 9. Pracownia I. Częstość, czas trwania i wpływ dolegliwości
+
+Historia choroby powinna opisywać także codzienny przebieg dolegliwości, nie tylko rozpoznania z poprzednich wizyt. Zgodnie z opracowaniem AAAAI/ACAAI dotyczącym nieżytu nosa z 2020 r. [8], warto rozdzielać przebieg poszczególnych objawów i ich zmienność. W pediatrycznej ocenie podejrzenia alergii pokarmowej NICE CG116 i standard jakości QS118 [5, 9] uwzględniają również przebieg zgłoszonych reakcji. Źródła mają różne populacje i cele; nie należy przenosić ich zaleceń diagnostycznych automatycznie na inne choroby. W tej pracowni ćwiczymy wyłącznie czytanie zapisanej historii, nie planujemy kontaktu z czynnikiem ani badań.
+
+### Stacja I1. Od opisu ogólnego do porównywalnego zapisu
+
+W fikcyjnym formularzu zapisano „często mam problem z nosem”. To cenna informacja o doświadczeniu osoby, lecz nie określa jednostki czasu ani pojedynczego objawu. Uczestnik otrzymuje dodatkowy arkusz, w którym wskazano cztery dni z dolegliwościami w tygodniu i dwa wieczory z przerwaniem wcześniejszej aktywności. Nie wolno odejmować tych dwóch wieczorów od czterech dni bez ustalenia ich wzajemnej relacji. Zamiast uogólniać jedną wartość na cały miesiąc, należy wyodrębnić okres opisany w arkuszu. Wpis o utrudnieniu aktywności pozostaje osobną informacją; liczba dni nie jest miarą klinicznej ciężkości reakcji. Nie nadajemy stopni nasilenia na podstawie tych danych.
+
+| Wymiar | Fikcyjna informacja | Sposób uporządkowania |
+|---|---|---|
+| Częstość | Cztery dni w określonym tygodniu | Zapisz liczbę i długość okna obserwacji |
+| Czas trwania | Nie podano długości poszczególnych epizodów | Zostaw wyraźnie oznaczony brak |
+| Wpływ | Dwie przerwy w aktywności | Zapisz rodzaj skutku i jego źródło |
+| Zmiana | Relacja z poprzedniego miesiąca ma inną jednostkę | Nie porównuj bez wspólnej definicji |
+
+### Stacja I2. Sześć kart decyzji o jakości historii
+
+Każdy z poniższych przypadków jest wymyślony. Uczestnik powinien sporządzić jedno zdanie, które zachowuje treść zgłoszenia, oraz jedno zdanie wyjaśniające ograniczenie wniosku. Prowadzący przyznaje po jednym punkcie za każde z dwóch zdań, bez oceniania szybkości wykonania. Niewyjaśnione pole jest prawidłowym wynikiem, jeżeli jego uzupełnienie wymagałoby zgadywania. Odpowiedzi można odczytać z karty lub przedstawić pisemnie.
+
+| Karta | Problem | Modelowe rozstrzygnięcie |
+|---|---|---|
+| HA25 | Trzy dni z dolegliwościami w tygodniu i trzy epizody w miesiącu uznano za identyczną częstość. | Zachować jednostki i okresy. Dzień może zawierać więcej niż jeden epizod. |
+| HA26 | Osoba opisuje dwa krótkie epizody i jeden długotrwały; wszystkie połączono w jeden. | Zachować trzy odrębne wpisy; nie obliczać długości, której nie podano. |
+| HA27 | Relacja mówi o trudności w skupieniu uwagi, a notatka pomija ją jako niemierzalną. | Zachować zgłoszony wpływ na funkcjonowanie bez przypisywania przyczyny. |
+| HA28 | Zgłoszenie z okresu wakacji porównano z pełnym rokiem szkolnym. | Wskazać nieporównywalne okna czasu i odmienny kontekst aktywności. |
+| HA29 | Opiekun podaje dni z objawami, młoda osoba opisuje ograniczenia podczas zajęć. | Zachować perspektywy obu osób; nie traktować różnicy jako sprzeczności. |
+| HA30 | W arkuszu historycznym prawidłowy opis zastępuje nowy, nieuzupełniony wpis. | Nie usuwać starszej informacji; nowy brak nie unieważnia poprzedniej relacji. |
+
+### Stacja I3. Zadanie rachunkowe z kontrolą jednostek
+
+Dziennik A obejmuje osiem kolejnych dni. Dwa zawierają po dwa epizody, trzy po jednym, dwa jawnie nie zgłaszają epizodów, a jeden dzień jest nieuzupełniony. Łącznie zapisano siedem epizodów podczas pięciu dni. Zapis dotyczący dolegliwości jest dostępny dla siedmiu dni z ośmiu; kompletność wynosi 87,5%. Pięć z siedmiu dni z informacją zawiera dolegliwości (71,4%). Wśród wszystkich ośmiu dni można potwierdzić pięć dni z takim zapisem (62,5%), ale dzień bez danych nie jest dniem bez dolegliwości. Nie szacujemy przebiegu choroby ani rozpoznania na podstawie tych sztucznych liczb. Uczestnik powinien wskazać mianownik oraz rodzaj licznika w każdym wyniku.
+
+### Stacja I4. Podsumowanie dla kolejnego członka zespołu
+
+Przygotuj trzy zdania zawierające zakres danych, odnotowany wpływ na funkcjonowanie i nierozstrzygnięty element historii. Wzorcowy wynik: „Dostarczono fragment dziennika obejmujący osiem dni, z jedną luką. W osobnym zapisie odnotowano zgłaszany wpływ dolegliwości na aktywność. Nie można ustalić mechanizmu ani przebiegu poza tym okresem”. W grupie kursantów porównaj zapisy pod względem wierności informacjom, unikając etykiet oceniających osobę. Pytania o dalszą ocenę przekazuje się właściwemu personelowi. W przypadku realnego nagłego zagrożenia nie wypełnia się najpierw arkusza, lecz korzysta z pomocy alarmowej. H5P pozostaje powiązane z wcześniejszymi stacjami, a nowe karty stanowią jego praktyczne uzupełnienie.
+
+[8]: https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Rhinitis-2020-A-practice-parameter-update.pdf#page=10
+[9]: https://www.nice.org.uk/guidance/qs118/resources/food-allergy-pdf-75545304828613#page=7
+
 ## Źródła
 
 1. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/), EN.
@@ -154,5 +193,8 @@ Na podstawie strony [NIOSH – Asthma (Work-related)][7] przygotuj dwa pytania o
 
 6. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), 28.10.2026, EN.
 7. CDC/NIOSH. [Asthma (Work-related)](https://www.cdc.gov/niosh/asthma/about/), EN.
+
+8. AAAAI/ACAAI. [Rhinitis 2020: A practice parameter update](https://www.aaaai.org/Aaaai/media/Media-Library-PDFs/Allergist%20Resources/Statements%20and%20Practice%20Parameters/Rhinitis-2020-A-practice-parameter-update.pdf#page=10), EN, 2020; odsyłacz do opracowania, bez reprodukcji.
+9. NICE. [Food allergy (QS118)](https://www.nice.org.uk/guidance/qs118/resources/food-allergy-pdf-75545304828613#page=7), EN; zakres dzieci i młodzieży, odsyłacz do dokumentu.
 
 Odsyłacze sprawdzono 27.12.2026; bez reprodukcji materiałów źródłowych. Cel 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
