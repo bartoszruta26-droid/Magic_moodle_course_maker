@@ -1,0 +1,71 @@
+::NATU_32_01_EKSTREMUM_01::Co odróżnia B1 od B2 {
+=Relacja wartości punktu do sąsiadów#B1 ma obydwu sąsiadów większych a B2 mniejszych.
+~Wartość centralna#Obie wartości centralne wynoszą 3.
+~Liczba kolumn#Liczba kolumn jest taka sama.
+}
+
+::NATU_32_01_EKSTREMUM_02::Który model B ma płaski fragment w danych {
+=B3#Wszystkie wpisy B3 są równe.
+~B1#B1 ma różne wartości.
+~B4#B4 rośnie.
+}
+
+::NATU_32_01_EKSTREMUM_03::Co oznacza zerowa pochodna w punkcie gładkiej funkcji {
+=Punkt stacjonarny niekoniecznie ekstremum#Sam warunek nie klasyfikuje otoczenia.
+~Zawsze minimum#C2 jest kontrprzykładem.
+~Zawsze stałą funkcję#C1 jest kontrprzykładem.
+}
+
+::NATU_32_01_EKSTREMUM_04::Która funkcja C nie ma ekstremum w zerze {
+=C4#Sześcian ma wartości obu znaków blisko zera.
+~C1#Kwadrat ma minimum.
+~C2#Ujemny kwadrat ma maksimum.
+}
+
+::NATU_32_01_EKSTREMUM_05::Jaka jest wartość drugiej pochodnej D2 w zerze {
+=0#Druga pochodna to minus 12 razy x kwadrat.
+~12#W zerze x kwadrat wynosi zero.
+~Minus 12#W zerze wartość jest zero.
+}
+
+::NATU_32_01_EKSTREMUM_06::Co oznacza zerowa druga pochodna w teście ekstremum {
+=Sam test nie rozstrzyga#D1 D2 D3 D4 dają różne wyniki.
+~Zawsze maksimum#D1 jest przeciwnym przykładem.
+~Zawsze płaski fragment#D1 nie jest stała.
+}
+
+::NATU_32_01_EKSTREMUM_07::Jakie minima lokalne ma E1 {
+=Minus 2 i 2#Oba punkty mają większych najbliższych sąsiadów.
+~Tylko minus 2#2 jest też minimum lokalnym.
+~0 i 2#0 jest lokalnym maksimum.
+}
+
+::NATU_32_01_EKSTREMUM_08::Jaki punkt E1 jest minimum lokalnym lecz nie globalnym {
+=2#Wartość 3 przekracza globalne minimum 1.
+~Minus 2#Minus 2 osiąga globalne minimum.
+~0#0 jest maksimum.
+}
+
+::NATU_32_01_EKSTREMUM_09::Co zmienia dodanie x równego 4 i wartości 0 w E2 {
+=Globalny opis na rozszerzonej tabeli#Nowy punkt ma mniejszą wartość.
+~Wartości w starych kolumnach#Nie zmieniono starych wartości.
+~Całą funkcję ciągłą#Tabela nie definiuje pełnej funkcji.
+}
+
+::NATU_32_01_EKSTREMUM_10::Jaka jest wartość F2 przy x równym 1 przez 2 {
+=Minus 1 przez 8#Dwa razy jeden przez 16 minus jeden przez 4.
+~1 przez 4#To wartość F1.
+~1 przez 16#To wartość F3.
+}
+
+::NATU_32_01_EKSTREMUM_11::Jaki jest punkt 0 funkcji F2 według pełnego wzoru {
+=Ścisłe maksimum lokalne#W małym otoczeniu wartości są ujemne.
+~Ścisłe minimum lokalne#Trzy kolumny nie ujawniają pełnego kształtu.
+~Płaski fragment#Funkcja nie jest stała.
+}
+
+::NATU_32_01_EKSTREMUM_12::Co można stwierdzić na podstawie zgodności trzech kolumn {
+=Jedynie zgodność w podanych punktach#Funkcje F1 F2 F3 są kontrprzykładem.
+~Identyczność pełnej funkcji#Między kolumnami wartości się różnią.
+~Rzeczywistą stabilność obiektu#Dane są abstrakcyjne.
+}
