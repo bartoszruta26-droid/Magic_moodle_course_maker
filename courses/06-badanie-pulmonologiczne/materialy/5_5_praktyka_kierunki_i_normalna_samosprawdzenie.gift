@@ -1,0 +1,71 @@
+::PULM_FORM_05_05_01_axis::Dla I2 i N0 jaki jest R? {
+=6#Minus dwa daje kod sześć.
+~2#To kod wejścia.
+~4#To przeciwna półos normalnej.
+}
+
+::PULM_FORM_05_05_02_half::Co zmienia N1 na N5 przy ustalonym I? {
+=Nie zmienia osi ani R#Przyrost osiem redukuje się do zera.
+~Zawsze zmienia R#Półosie są przeciwne, lecz ta sama prosta.
+~Zmienia I#Wejście pozostaje ustalone.
+}
+
+::PULM_FORM_05_05_03_arrow::Grot ku środkowi o kodzie 6 oznacza jaki I? {
+=2#Promień od środka ma przeciwny zwrot.
+~6#Nie odróżniono dwóch zwrotów.
+~0#Nie ma takiego przeliczenia.
+}
+
+::PULM_FORM_05_05_04_turn::Przesunięcie tylko N o jeden zmienia R o ile sektorów? {
+=Dwa#W przepisie N jest podwojone.
+~Jeden#To dotyczy wspólnej zmiany słownika.
+~Cztery#Nie wynika z równania.
+}
+
+::PULM_FORM_05_05_05_dictionary::Przesunięcie I, N i R o tę samą wartość oznacza co? {
+=Spójną zmianę słownika#Relacja symetrii pozostaje.
+~Zmianę wyłącznie osi#Wejście również przekodowano.
+~Brak zgodności#Równanie pozostaje prawdziwe.
+}
+
+::PULM_FORM_05_05_06_inverse::Dla I3 i R1 jakie kody N są zgodne? {
+=2 albo 6#To jedna oś bez zwrotu.
+~1 albo 5#Podwojenie daje dwa.
+~3 albo 7#Podwojenie daje sześć.
+}
+
+::PULM_FORM_05_05_07_odd::Dla sumy I i R nieparzystej co wiadomo? {
+=Brak N w ośmiokodowym alfabecie#Podwojenie całkowitego N jest parzyste.
+~Nie ma osi w żadnej geometrii#Alfabet jest ograniczony.
+~N automatycznie zero#Brak rozwiązania nie definiuje zera.
+}
+
+::PULM_FORM_05_05_08_catalogue::Czy identyczne katalogi R rozstrzygają wspólność I? {
+=Nie#Różne wejścia i osie dają tę samą listę.
+~Tak#Zignorowano alternatywne modele.
+~Tylko przy trzech kodach#Liczba kodów nie rozstrzyga.
+}
+
+::PULM_FORM_05_05_09_assign::Jak wiele przypisań listy 7,1,3,3 do czterech podpisów? {
+=12#Dwa wystąpienia trójki są nierozróżnialne.
+~24#Dwukrotnie policzono zamianę trójek.
+~4#Nie uwzględniono wyboru drugiego miejsca.
+}
+
+::PULM_FORM_05_05_10_copy::Jaka informacja nie wynika z poprawnego równania? {
+=Tożsamość arkusza#Kopia i osobna karta mogą mieć te same dane.
+~Kod R przy znanych I i N#Jest wyznaczony regułą.
+~Relacja symetrii#Wynika z definicji modelu.
+}
+
+::PULM_FORM_05_05_11_conflict::Co zrobić przy niespójnej trójce I5 N1 R7? {
+=Zachować zapis i rozważyć alternatywy#Nie wiemy, które pole błędne.
+~Natychmiast zmienić N#To tylko jedna z hipotez.
+~Uznać brak osi#Istnieje oś zgodna z I i R.
+}
+
+::PULM_FORM_05_05_12_model::Co reprezentuje wielość R w modelu? {
+=Liczbę różnych kierunków#Nie koduje energii ani wartości klinicznych.
+~Siłę sygnału#Model jej nie opisuje.
+~Stan rzeczywistego obiektu#To fikcyjna plansza.
+}
