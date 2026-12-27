@@ -47,3 +47,28 @@ Porównaj z drugim modelem: 20 kartek W, 5 P i 15 S na 40 kart. W modelu B liczb
 Zapisz krótkie zdanie dla fikcyjnej osoby: „W relacji odnotowano zmianę wyglądu paznokcia, dokładny czas początku i przyczyna pozostają nieustalone”. Dodatkowo zaznacz, że dolegliwość ma określony wpływ na codzienne czynności, jeżeli taki fakt jest w karcie. Nie przypisuj cech estetycznych wartości człowieka i nie wymuszaj pokazania objawu osobom postronnym. Jeśli informacja dotyczy braku dostępności formularza, nie zmuszaj osoby do udziału w ćwiczeniu opartym na obserwacji ciała; przygotuj równoważny opis tekstowy.
 
 Uczestnik kontroluje trzy rzeczy: czy zapis wskazuje źródło, czy używa właściwej jednostki i czy odróżnia niepewność od wyniku prawidłowego. Po dwa punkty za każdą kartę DP7–12 i po jednym za porównanie czterech udziałów lub różnic (propozycja dydaktyczna). Nie przyznajemy punktów za proponowanie czynności medycznych. W rzeczywistej opiece potrzebę dalszych działań ustala właściwy personel. Nie przeprowadzamy rzeczywistych badań ani nie zmieniamy leczenia.
+
+## Stacja G. Przyporządkowanie cechy do właściwego widoku
+
+Przygotuj trzy kartoniki z abstrakcyjnym rysunkiem struktury w przekroju, widokiem jej powierzchni i schematem drogi wydzieliny. Każdy otrzymuje tekstowy opis orientacji. Uczestnik przypisuje pytanie do odpowiedniego modelu, zaznacza nieoznaczone struktury i proponuje poprawkę legendy. Prowadzący nie stosuje prawdziwych materiałów klinicznych; legenda ma być dostępna także dla osoby niewidzącej grafiki. Jeżeli w opisie modelu zabrakło informacji potrzebnej do odpowiedzi, należy zmienić sam model, nie obniżyć ocenę.
+
+| Karta | Modelowy problem | Kierunek odpowiedzi |
+|---|---|---|
+| DP13 | Pytanie o położenie macierzy włosa odsyła wyłącznie do widoku powierzchni. | Dołączyć źródłowy przekrój lub równoważny opis relacji. |
+| DP14 | Legendę strzałki opisano jako prędkość, lecz skala jej nie określa. | Strzałka pokazuje umowny kierunek, nie pomiar prędkości. |
+| DP15 | W schemacie mięsień przywłośny podpisano jako fragment łodygi. | Skorygować etykietę: struktury są odrębne. |
+| DP16 | Opis kształtu paznokcia uznano za opis jego barwy. | Rozdzielić oba pola i zachować źródło danych. |
+| DP17 | Dwa rysunki mają różne powiększenia. | Nie porównywać długości na kartce bez wspólnej skali. |
+| DP18 | W modelu brak oznaczenia wału. | Zaznaczyć lukę w legendzie, nie twierdzić, że struktury nie ma. |
+
+## Stacja H. Audyt przydatności modelu
+
+W 24 fikcyjnych planszach 18 zawiera opis orientacji, 14 legendę, a 12 obydwa pola. Udziały to 75%, 58,33% i 50%; co najmniej jedno pole: 18 + 14 − 12 = 20/24, czyli 83,33%; cztery bez żadnego. Liczby odnoszą się do dokumentów. Wskaźnik kompletności nie zapewnia poprawności anatomicznej, dlatego kolejną kontrolą jest porównanie etykiet ze źródłem. Dla każdej karty DP13–18 napisz jedno zdanie o tym, czego model nie może wykazać. Zespół porównuje odpowiedzi i poprawia materiał, a nie ocenia wyglądu ciała.
+
+## Stacja I. Kontrola wersji podpisu
+
+Autor fikcyjnego rysunku zaktualizował legendę, ale pozostawił stary opis alternatywny. Druga osoba ma wyłącznie tekst i uzyskuje niezgodną informację. Zadanie polega na sporządzeniu listy zmienionych etykiet oraz ujednoliceniu opisu w obu formatach. Należy zapisać numer wersji i datę, wskazując źródło merytoryczne, a nie oznaczać automatycznie całości jako zweryfikowanej. Brak danych oznacza konieczność dalszej kontroli. Warsztat kończy się porównaniem sześciu odpowiedzi z kluczem, przy czym kryteria nie obejmują jakichkolwiek czynności na uczestnikach. Ocenie podlegają poprawność pojęć, rozpoznanie ograniczeń oraz dostępność informacji.
+
+## Stacja J. Ocena podpisu bez nadinterpretacji
+
+Dwa fikcyjne opisy tego samego rysunku zawierają odpowiednio „przewód kończy się na powierzchni” i „na rysunku widoczna jest czynność wydzielnicza”. Drugi opis wykracza poza to, co przedstawia nieruchomy schemat. Przygotuj precyzyjniejszy podpis: „Strzałka oznacza umowny kierunek drogi wydzieliny; schemat nie przedstawia pomiaru czynności gruczołu”. W następnym kroku odróżnij cechę przedstawioną przez autora od tezy o rzeczywistym funkcjonowaniu przydatków. Ustal, czy podpis jest samodzielnie zrozumiały bez koloru i legendy graficznej. Jeżeli nie, dopisz nazwę elementu i relację przestrzenną zgodną ze źródłem. Dodatkowe punkty: dwa za poprawiony podpis, dwa za ograniczenie interpretacji oraz jeden za informację o dostępności. Nie są to punkty egzaminu zawodowego. Ta stacja nie wymaga dobierania badań, metod leczenia ani kosmetyków. Wszystkie materiały pozostają do niezależnego audytu, a test ich odczytu w Moodle pozostaje otwarty.

@@ -78,6 +78,21 @@ flowchart TD
 
 Alternatywa tekstowa: opisz lokalizację, datę, kontekst oraz źródło informacji w osobnych polach. Nie ustalaj przyczyny na podstawie samego opisu.
 
+### Zależności przestrzenne i granice modelu
+
+Przydatki są częścią układu powłokowego, a nie izolowanymi narządami zawieszonymi na powierzchni. W schemacie [OpenStax 5.2](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin) [1] cebulka włosa obejmuje okolicę brodawki z tkanką łączną; macierz zawiera komórki uczestniczące w powstawaniu włosa. Mieszek leży w otoczeniu tkanek skóry. Mięsień przywłośny jest mięśniem gładkim związanym z mieszkiem, a nie częścią łodygi. Dlatego schemat przekroju i widok powierzchni pokazują różne poziomy organizacji. W przekroju można oznaczyć wewnętrzne położenie struktury, które nie musi być widoczne na modelowym rysunku powierzchni. Włos widoczny nie jest tym samym co cały mieszek i nie określa bezpośrednio jego aktywności.
+
+[DermNet, Nail terminology](https://dermnetnz.org/topics/nail-terminology) [5] rozróżnia między innymi cechy powierzchni płytki, barwy, kształtu, wałów i zmian okołopaznokciowych. Kursant potrzebuje tych kategorii, aby poprawnie zrozumieć opis dokumentu, nie do samodzielnego rozpoznawania przyczyn. Gdy w jednej karcie występuje opis kształtu, a w drugiej opis powierzchni, nie należy utożsamiać tych pól. Można je odnotować obok siebie. Nie przedstawiamy uczestnikom realnych zmian ani nie żądamy zdjęć. Właściwa ocena wymaga odpowiedniego wywiadu i badania przez uprawniony personel.
+
+| Widok modelowy | Informacja, którą pokazuje | Czego sam nie rozstrzyga |
+|---|---|---|
+| Powierzchnia | Część widoczna w schemacie | Budowa wszystkich struktur głębiej |
+| Przekrój | Wzajemne położenie oznaczonych elementów | Rozpoznanie na podstawie umownego rysunku |
+| Schemat procesu | Kierunek i następstwo etapów | Rzeczywista szybkość i wielkość zjawiska |
+| Opis tekstowy | Źródło i zakres podanej cechy | Pełny obraz kliniczny |
+
+W modelu A budowę mieszka przedstawiono w przekroju, a model B pokazuje łodygę z góry. Zadanie nie polega na ocenie, który obraz jest „lepszy”, lecz na określeniu jego przeznaczenia. Przekrój nie jest zdjęciem histologicznym, a strzałki nie są fizyczną miarą ruchu. Umowną orientację należy podać w opisie alternatywnym, aby osoba korzystająca z tekstu mogła wykonać to samo zadanie. Zmiana skali schematu nie jest zmianą biologicznych wymiarów.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 5.2 Accessory Structures of the Skin](https://openstax.org/books/anatomy-and-physiology-2e/pages/5-2-accessory-structures-of-the-skin), EN. Link do ilustracji włosa, gruczołów i paznokcia u wydawcy; CC BY-NC-SA 4.0, bez kopiowania grafik.
@@ -85,5 +100,7 @@ Alternatywa tekstowa: opisz lokalizację, datę, kontekst oraz źródło informa
 
 3. AAD. [Do you have hair loss or hair shedding?](https://www.aad.org/public/diseases/hair-loss/insider/shedding), EN; rozróżnienie pojęć i kontekst profesjonalnej oceny.
 4. AAD. [Hyperhidrosis: Signs and symptoms](https://www.aad.org/public/diseases/a-z/hyperhidrosis-symptoms), EN; wpływ dolegliwości na funkcjonowanie. Wyłącznie odsyłacze, nie kopiujemy zdjęć.
+
+5. DermNet. [Nail terminology](https://dermnetnz.org/topics/nail-terminology), recenzja 2023, EN; terminologia opisowa, wyłącznie odsyłacz, bez reprodukcji zdjęć klinicznych.
 
 Odczytano 27.12.2026; niezależna recenzja i pilotaż Moodle otwarte.
