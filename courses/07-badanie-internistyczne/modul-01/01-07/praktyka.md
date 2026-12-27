@@ -20,3 +20,20 @@ Prowadzący przekazuje papierowe karty z nazwami abstrakcyjnych stref: otoczenie
 ## Stacja C. Rachunek kompletności
 
 W 16 modelowych kartach 12 wskazuje zadanie, 10 właściwą rolę, 8 oba pola. Oba: 50%; co najmniej jedno: 14/16 = 87,5%. Dwie nie mają żadnego. To audyt dokumentacji, nie ocena ryzyka zakażenia. Nie wykonujemy żadnych rzeczywistych procedur ani ekspozycji. H5P oraz tabela umożliwiają ćwiczenie bez konieczności odtwarzania animacji.
+
+## Stacja D. Status dokumentu i odpowiedzialność
+
+W fikcyjnych kartach opisano dwa abstrakcyjne elementy wyposażenia. Karta A zawiera wyłącznie notatkę „oczyszczono”, bez danych o dalszym wymaganym procesie. Karta B zawiera oznaczenie „gotowe”, bez źródła i czasu. Uczestnik sporządza listę pytań do właściwego personelu. W kolejnej rundzie porównuje fikcyjną kartę procedury z etykietą elementu; w razie różnicy zapisuje potrzebę wyjaśnienia, nie wybiera samodzielnie sposobu postępowania. Na zajęciach używamy wyłącznie papierowych symboli.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HB7 | Sam wygląd wyposażenia uznano za potwierdzenie gotowości. | Sprawdzić właściwy udokumentowany status. |
+| HB8 | Czyszczenie utożsamiono z każdym rodzajem dezynfekcji. | Rozróżnić pojęcia i wymagania procesu. |
+| HB9 | Etykieta nie ma daty ani identyfikacji odpowiedzialnego zespołu. | Zaznaczyć brak; nie wnioskować o gotowości. |
+| HB10 | Instrukcję jednego modelu przeniesiono na inne wyposażenie. | Nie zakładać zgodności; ustalić właściwe źródło. |
+| HB11 | Zaplanowaną czynność wpisano jako wykonaną. | Rozdzielić plan, wykonanie i potwierdzony wynik. |
+| HB12 | W modelu zaproponowano powtórne użycie elementu jednorazowego. | Nie realizować; sprawdzić przeznaczenie i właściwe zasady. |
+
+## Stacja E. Kompletność zapisów
+
+W 20 fikcyjnych kartach 15 wskazuje status, 13 odpowiedzialny zespół, 11 oba pola. Oba: 11/20 = 55%; co najmniej jedno: 17/20 = 85%; trzy karty nie zawierają żadnego. To audyt metryki, nie dowód prawidłowej dekontaminacji lub jej skuteczności biologicznej. Uczestnik proponuje poprawiony formularz, nie wykonuje żadnej procedury.

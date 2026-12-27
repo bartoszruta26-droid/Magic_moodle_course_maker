@@ -33,6 +33,20 @@ flowchart TD
 
 Alternatywa: model rozróżnia charakter zadania, procedurę, stan stanowiska, środki i odpowiedzialność za braki. Nie jest algorytmem wykonywania rzeczywistego badania.
 
+## 4. Czyszczenie, dezynfekcja, sterylizacja i status wyposażenia
+
+Te trzy pojęcia nie oznaczają tego samego. Czyszczenie odnosi się do usuwania zanieczyszczeń, dezynfekcja do odpowiedniego ograniczania drobnoustrojów, a sterylizacja do procesu mającego zapewnić stan jałowości w wymaganym zakresie. Nie można uznać urządzenia za bezpieczne tylko dlatego, że wygląda na czyste. [CDC, Rational Approach to Disinfection and Sterilization][4] omawia klasyfikację wyposażenia ze względu na rodzaj kontaktu i związane z nim ryzyko. [WHO, Decontamination and reprocessing of medical devices for health-care facilities][5] przedstawia znaczenie czyszczenia, dalszych procesów, walidacji oraz dokumentacji. Właściwe postępowanie zależy od przeznaczenia urządzenia, instrukcji producenta, przeszkolenia i wymagań konkretnej placówki. Nie wyprowadzamy uniwersalnych parametrów z samych definicji, nie dobieramy preparatów i nie wykonujemy procedur.
+
+| Pojęcie | Granice informacji |
+|---|---|
+| Oznaczenie czyszczenia | Nie stanowi potwierdzenia dowolnego poziomu dezynfekcji. |
+| Oznaczenie dezynfekcji | Nie jest automatycznie potwierdzeniem sterylizacji. |
+| Oznaczenie sterylizacji | Wymaga właściwego udokumentowanego procesu, nie samego napisu. |
+| Sprzęt jednorazowy | Nie zakładamy dopuszczalności ponownego użycia. |
+| Status nieustalony | Nie zastępujemy go domniemaniem gotowości do użycia. |
+
+Przy przeglądaniu dokumentów trzeba zachować rozróżnienie między wykonaniem czynności a oceną jej wyniku. [CDC Environmental Cleaning Procedures][6] wskazuje potrzebę ustalenia odpowiedzialności, sposobu postępowania zgodnego z instrukcją producenta i przeszkolenia. W kursie uczestnik nie wykonuje dezynfekcji ani sterylizacji. Poznaje jedynie ograniczenia informacji w neutralnej dokumentacji.
+
 ## Źródła
 
 1. CDC. [Standard Precautions for All Patient Care][1], EN.
@@ -43,4 +57,12 @@ Alternatywa: model rozróżnia charakter zadania, procedurę, stan stanowiska, �
 [2]: https://cdn.who.int/media/docs/default-source/integrated-health-services-%28ihs%29/hand-hygiene/monitoring/9789241598606_eng.pdf#page=11
 [3]: https://www.cdc.gov/infection-control/hcp/core-practices/
 
-Odczyt 27.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
+4. CDC. [A Rational Approach to Disinfection and Sterilization][4], EN.
+5. WHO. [Decontamination and reprocessing of medical devices for health-care facilities][5], EN.
+6. CDC. [Environmental Cleaning Procedures][6], EN.
+
+[4]: https://www.cdc.gov/infection-control/hcp/disinfection-sterilization/rational-approach.html
+[5]: https://iris.who.int/bitstream/handle/10665/364587/WHO-UHL-IHS-IPC-2022.4-eng.pdf?sequence=1
+[6]: https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html
+
+Odczyt 28.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
