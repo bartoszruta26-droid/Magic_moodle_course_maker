@@ -1,0 +1,12 @@
+flowchart TD
+  A0{"Czy są objawy alarmowe?"}
+  A1["Pilna pomoc medyczna"]
+  A2["Ustal datę pierwszego objawu"]
+  A3["Kiedy pojawił się obrzęk?"]
+  A4["Co zmieniło się w codziennym życiu?"]
+  A5["Podsumuj i poproś o korektę"]
+  A0 -->|Tak| A1
+  A0 -->|Nie| A2
+  A2 --> A3
+  A3 --> A4
+  A4 --> A5
