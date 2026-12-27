@@ -71,6 +71,32 @@ Opis: zagrożenie wymaga natychmiastowej reakcji; rozpoznawanie przyczyny odbywa
 
 Karta zawiera objawy, początek, dynamikę, dostępne pomiary i ich kontekst, rozpoznania z dokumentacji, datę ostatniego leczenia, leki istotne dla bezpieczeństwa, moment wezwania pomocy i potwierdzenie przekazania. Zapisuj fakty i hipotezy osobno. Szanuj wcześniej ustalone cele opieki, ale nie domniemaj rezygnacji z pomocy na podstawie samego rozpoznania nowotworu.
 
+## 7. Pracownia D. Nowe pogorszenie w trakcie leczenia przeciwnowotworowego
+
+[NICE CG151, 1.3–1.4][7] wskazuje, że wystąpienie złego samopoczucia podczas leczenia przeciwnowotworowego może wymagać pilnej oceny pod kątem sepsy neutropenicznej, a jej podejrzenie wymaga natychmiastowej specjalistycznej oceny. [NCI – Infection and Neutropenia during Cancer Treatment][8] opisuje znaczenie szybkiego kontaktu ze specjalistycznym zespołem w przypadku objawów zakażenia. Nie należy traktować braku aktualnego wyniku morfologii jako powodu opóźniania oceny osoby, która nagle źle się czuje. Nie ustalamy rozpoznania sepsy, nie dobieramy leczenia ani nie przeprowadzamy rzeczywistych badań. W faktycznym ciężkim pogorszeniu lub zagrożeniu zdrowia i życia niezwłocznie wezwij pomoc 112/999.
+
+### Stacja D1. Zapis aktualnej zmiany
+
+Karta A zawiera opis stanu sprzed tygodnia, karta B datę ostatniego świadczenia onkologicznego, karta C opis nowego pogorszenia bez aktualnych wyników. Uczestnik odróżnia informacje historyczne, aktualne objawy i nieustalone dane. Nie zastępuje nowej relacji wcześniejszym wynikiem. W modelu przekazanie informacji ma zawierać chronologię pogorszenia, historię terapii, dostępny kontakt do zespołu i fakt, czy potrzebna pomoc została już wezwana. Nie przeprowadzamy rozmów z rzeczywistymi placówkami.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| ON7 | Wcześniejszy wynik morfologii uznano za dowód bezpieczeństwa aktualnej sytuacji. | Rozróżnić daty i nie opóźniać właściwej oceny. |
+| ON8 | Informacji o leczeniu przeciwnowotworowym nie przekazano zespołowi. | Uzupełnić dostępny kontekst terapii, bez podejmowania decyzji o lekach. |
+| ON9 | Nowy kaszel uznano automatycznie za postęp nowotworu. | Zachować alternatywne możliwości i potrzebę właściwej oceny. |
+| ON10 | Brakuje aktualnego pomiaru temperatury. | Oznaczyć brak; nie wnioskuj o nieobecności zakażenia. |
+| ON11 | Przygotowano notatkę, ale nie potwierdzono przekazania. | Rozdzielić zapis od rzeczywistego kontaktu. |
+| ON12 | Model przedstawia ciężką duszność i zaburzenia świadomości. | W sytuacji faktycznej natychmiast wezwać pomoc 112/999, nie czekać na dokumenty. |
+
+### Stacja D2. Sprawdzenie komunikatu
+
+W 16 modelowych kartach 12 zawiera datę ostatniej terapii, 10 czas początku pogorszenia, 8 oba pola. Oba: 50%, co najmniej jedno: 87,5%. Dwie karty nie mają żadnego. To audyt dokumentacji, nie ocena ryzyka klinicznego. Po dwa punkty za każdą kartę, cztery za obliczenia oraz rozróżnienie starego wyniku od aktualnego stanu.
+
+[H5P: cztery pola przekazu onkologicznego](h5p/08_09_cztery_pola_przekazu_onkologicznego.h5p) — klikana infografika, porównanie grafik, krótka animacja i trzy pytania decyzyjne. Alternatywą jest tabela ON7–12. Wymaga recenzji, testu renderowania i importu w Moodle.
+
+[7]: https://www.nice.org.uk/guidance/cg151/resources/neutropenic-sepsis-prevention-and-management-in-people-with-cancer-pdf-35109626262469#page=13
+[8]: https://www.cancer.gov/about-cancer/treatment/side-effects/infection
+
 ## Zaliczenie
 
 Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, komunikacja, dokumentacja i granice kompetencji. Próg 16/20 z obowiązkowym rozpoznaniem przypadków B, C, D i F jako nagłych zagrożeń. Opóźnianie pomocy lub proponowanie interwencji bez kompetencji wymaga powtórzenia symulacji.
@@ -83,5 +109,8 @@ Pięć obszarów oceny (0–4): identyfikacja alarmu, różnicowanie hipotez, ko
 4. American College of Radiology. ACR Appropriateness Criteria: Hemoptysis [Internet]. [cyt. 24.12.2026]. https://acsearch.acr.org/docs/69449/Narrative
 5. National Cancer Institute. Immunotherapy and organ-related inflammation [Internet]. [cyt. 24.12.2026]. https://www.cancer.gov/about-cancer/treatment/side-effects/organ-inflammation
 6. European Resuscitation Council. Guidelines 2025 [Internet]. [cyt. 24.12.2026]. https://www.erc.edu/science-research/guidelines/guidelines-2025
+
+7. NICE. [Neutropenic sepsis: prevention and management in people with cancer, CG151][7], EN.
+8. National Cancer Institute. [Infection and Neutropenia during Cancer Treatment][8], EN. Odczyt 27.12.2026, odsyłacze bez reprodukcji.
 
 **Status:** materiał dydaktyczny do niezależnej recenzji i sprawdzenia importu Moodle.

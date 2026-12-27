@@ -478,6 +478,7 @@
 - Ekspozycja na dymy pożarowe i substancje drażniące
 - Ostre uszkodzenie płuc po inhalacji substancji chemicznych
 ### 8.9. Stany nagłe u pacjentów z nowotworami układu oddechowego
+- [Warsztat onkologiczny](8_9_stany_nagle_u_pacjentow_z_nowotworami_ukladu_oddechowego.md) · [H5P](h5p/08_09_cztery_pola_przekazu_onkologicznego.h5p)
 - Zespół żyły głównej górnej
 - Niedrożność dróg oddechowych przez guz
 - Krwawienie, ucisk i powikłania nowotworowe
