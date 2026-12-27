@@ -59,6 +59,116 @@ Fikcyjna rozmówczyni Ewa przygotowuje zestawienie dni pierwszego opisu i twierd
 
 **Krok 4 — alternatywny wniosek:** struktura tekstu wymaga odrębnej analizy literackiej; chronologia przyrody wymaga odrębnych danych badawczych. Jeśli w wypowiedzi o Biblii została jednak sformułowana konkretna teza geologiczna, można ją oceniać wobec danych geologicznych. Nie oznacza to ani usuwania wszystkich treści teologicznych, ani ochrony twierdzeń empirycznych przed krytyką.
 
+### 3.2. 🧩 Siódmy dzień, porządek literacki i dwie racje odpoczynku
+
+W poprzedniej tabeli odnotowano znaczenie zakończenia pierwszego opowiadania. Warto rozwinąć ten element na podstawie samych tekstów, zanim podejmie się dyskusję o ich relacji do geologii i biologii. W Rdz 1,1–2,3 siódmy dzień nie jest po prostu kolejnym etapem katalogowania obiektów. Otwórz trzy miejsca: Rdz 1, Rdz 2,1–3 oraz Wj 20,8–11. Następnie przeczytaj Pwt 5,12–15. Zobacz, jak ten sam motyw tygodnia zaczyna funkcjonować w argumentacji dwóch tekstów normatywnych.
+
+W tym warsztacie nie próbujemy odtwarzać ceremonii, układać przepisów dla prawdziwego miejsca pracy ani oceniać czyjegoś sposobu obchodzenia szabatu lub niedzieli. Analizujemy funkcję tekstu i jego recepcję. Judaizm jest żywą tradycją, a nie tylko przykładem historycznym w chrześcijańskiej opowieści. Nie oczekujemy od uczestnika żadnych wyznań religijnych. Wszystkie karty organizacyjne poniżej są wymyślone.
+
+#### 3.2.1. Dwie osie struktury tekstu
+
+Pierwsze sześć dni w Rdz 1 można odczytać w dwóch powiązanych trójkach. Jest to sposób prezentacji struktury literackiej, nie jedyny sposób analizy tekstu, nie dogmat i nie dowód, że autor rozumiał czas tak jak współczesna nauka. Porównanie odpowiada obserwacjom struktury opowiadania, a nie ma funkcji przeliczania czasu.
+
+| Dzień | Miejsce i główny motyw | Motyw powiązany |
+|---|---|---|
+| 1 | Rdz 1,3–5: światło, rozróżnienie dnia i nocy | 4: ciała niebieskie i porządek czasu |
+| 2 | Rdz 1,6–8: rozdzielenie wód w obrazie sklepienia | 5: stworzenia związane z wodą i ptaki |
+| 3 | Rdz 1,9–13: ląd, morza i roślinność | 6: istoty lądowe, człowiek i pokarm |
+| 4 | Rdz 1,14–19: ciała niebieskie i ich funkcja | 1: dzień i noc |
+| 5 | Rdz 1,20–23: istoty wodne i ptaki | 2: wody, niebo |
+| 6 | Rdz 1,24–31: zwierzęta lądowe, człowiek, pokarm | 3: ląd i roślinność |
+| 7 | Rdz 2,1–3: zakończenie, odpoczynek, błogosławieństwo i uświęcenie dnia | Zakończenie całej jednostki |
+
+Oś P (pozycja w tekście) odpowiada na pytanie o kolejność fragmentów. Oś M (motyw) porównuje funkcję obrazów, także nieprzyległych. Różne pozycje mogą mieć pokrewne motywy. To nie jest twierdzenie o tym, że opisane obiekty powstały jednocześnie, ani twierdzenie, że obiekty wymienione w pierwszej i drugiej trójce są tożsame. Zwróć też uwagę na niedokładność zbyt uproszczonego hasła „pierwsze trzy dni tylko przygotowują puste miejsca”: dzień trzeci obejmuje roślinność. Schemat jest użyteczny, ale wymaga zachowania realnej treści tekstu.
+
+Oś R (racja wypowiedzi) pojawia się wyraźnie w dalszych księgach. Wj 20,8–11 odnosi nakaz szabatu do odpoczynku Boga po dziele stworzenia, natomiast Pwt 5,12–15 podaje pamięć o wyzwoleniu Izraela z niewoli. Oba miejsca mówią także o zaprzestaniu pracy i uwzględniają innych, lecz nie należy zacierać różnicy jawnie wypowiedzianych uzasadnień. Zachowanie tej różnicy pomaga czytać jedność Pisma bez utożsamiania każdego zdania. W KKK 2168–2172 oficjalna nauka katolicka wymienia oba odniesienia; nr 337 i 345–349 przedstawiają symboliczny rytm stworzenia oraz jego ukierunkowanie. To teologiczna recepcja tych tekstów, nie rozstrzygnięcie o wieku Ziemi ani model żydowskiej liturgii.
+
+#### 3.2.2. Przykład rozwiązany: trzy karty jednej wystawy
+
+Fikcyjna wystawa przygotowuje zestaw kart tekstowych G, W i P. Każda zawiera krótką parafrazę, oznaczenie miejsca oraz puste pole na język komentarza. Nie kopiujemy długich fragmentów współczesnego przekładu.
+
+| Karta | Miejsce | Parafraza robocza |
+|---|---|---|
+| G | Rdz 2,1–3 | Dzieło zostało ukończone; siódmy dzień wyróżniono i uświęcono. |
+| W | Wj 20,8–11 | Pamięć o dziele stworzenia i odpoczynku jest podstawą nakazu szabatu. |
+| P | Pwt 5,12–15 | Nakaz obejmuje odpoczynek podporządkowanych, a uzasadnieniem jest pamięć o wyzwoleniu Izraela. |
+
+Redaktor R tworzy podpis łączny: „W każdym z tych trzech fragmentów występuje identyczna reguła organizacyjna, uzasadniona tym samym wydarzeniem”. Redaktorka S proponuje: „Siódmy dzień ma znaczenie w kilku miejscach Pisma, ale teksty pełnią odmienne funkcje: zakończenie opowiadania, norma z odniesieniem do stworzenia, norma z odniesieniem do wyzwolenia”.
+
+Dlaczego wersja S lepiej zachowuje materiał? Po pierwsze, G nie jest nakazem formułowanym w tym samym trybie co W i P. Po drugie, W i P mają wspólną treść normatywną, ale różnią się podanym w tych miejscach uzasadnieniem. Po trzecie, zestawienie nie wymaga ustanowienia hierarchii ważności tekstów, ani przypisywania autorom poglądów o współczesnej organizacji pracy. Siódemka może stanowić motyw łączący, lecz znaczenie jej wystąpienia zależy od kontekstu.
+
+Dopiszmy jeszcze kartę K: „KKK 2169–2170 odróżnia pamięć o stworzeniu i pamięć o wyzwoleniu”. K nie jest czwartym fragmentem Tory; reprezentuje katolicki dokument objaśniający. Wystawienie go przy trzech tekstach wymaga widocznej informacji o statusie źródła. Nie musi być ono odczytywane przez osobę żydowską jako norma jej własnej tradycji. Ostateczny podpis do wystawy powinien zachować tę odrębność.
+
+#### 3.2.3. Pięć stacji praktycznych
+
+**Stacja 1 – motyw powiązany, a nie identyczny.** Na papierze przygotuj siedem prostokątów, każdy z numerem dnia i krótką parafrazą z tabeli. Najpierw ułóż kolejność 1–7. Następnie przesuń karty do dwóch rzędów 1–3 i 4–6; kartę 7 połóż osobno pod oboma rzędami. Narysuj trzy linie łączące pokrewne motywy. Wyjaśnij różnicę między następstwem w opowiadaniu i podobieństwem motywów. Dopisz uwagę o roślinach dnia 3 i wskaż, w którym późniejszym fragmencie powraca problem pokarmu. Nie wyprowadzaj z tego równania chronologicznego.
+
+**Stacja 2 – recenzja skróconego tekstu.** Wydawca proponuje cztery nagłówki:
+
+| ID | Nagłówek |
+|---|---|
+| H1 | Dwa fragmenty Dekalogu wiążą odpoczynek z odmiennymi racjami. |
+| H2 | Rdz 2,1–3 przedstawia zakończenie opowiadania o stworzeniu. |
+| H3 | Pwt 5,12–15 uzasadnia nakaz jedynie fizycznym zmęczeniem ludzi. |
+| H4 | Wszystkie trzy fragmenty zawierają dokładnie ten sam nakaz. |
+
+Zaznacz nagłówki oparte na treści i te, które wymagają korekty. Napisz poprawkę H3 bez wstawiania pojęcia, którego w tym fragmencie nie ma. W przypadku H4 powiedz, czy powtarzalność motywu wystarczy do utożsamienia funkcji jednostek literackich. Umieść numery wersów przy obu korektach.
+
+**Stacja 3 – porównaj dwa notatniki.** Fikcyjna grupa A ma 6 kart tekstowych z numerami dni 1–6, a grupa B ma 6 kart o samych powiązaniach motywów i zakończeniu opowiadania (trzy motywy wspólne, dwa różne elementy i siódmy dzień). Obie grupy deklarują „sześć kompletnych kart”. Zamiast porównywać liczbę kartek, zaproponuj dwa pytania: czy zachowano pełną kolejność i czy zachowano wyjaśnienie struktury? Uzupełnij notatnik A o brakującą kartę, a notatnik B o odnośniki do poszczególnych miejsc. Wyjaśnij, dlaczego żaden taki notatnik nie zastępuje źródłowego tekstu.
+
+**Stacja 4 – argument o praktyce grupy.** W fikcyjnej redakcji planuje się trzy sesje opracowania kart. Każda z nich trwa 60 minut. W planie A przerwa 10 minut jest jedynie wpisana do notatki kierownika, lecz wymagane zadania w tym czasie wciąż ma wykonać zespół kopistów. W planie B przerwa 10 minut jest rzeczywiście wolna dla wszystkich uczestników. W planie C każda sesja ma wolne ostatnie 10 minut, lecz uczestnicy mogą wybrać inne okno bez podawania powodu. Rozdziel dostępność przerwy od jej wykorzystania; nie wnioskuj, że ktokolwiek odpoczął jedynie na podstawie zapisu planu. Wskaż analogię do motywu uwzględniania innych w Wj 20 i Pwt 5 oraz wyjaśnij, dlaczego jest ona tylko współczesną ilustracją, nie egzegezą ani poradą prawną.
+
+**Stacja 5 – przygotowanie odpowiedzi na pytanie o naukę.** Fikcyjny recenzent twierdzi, że odkrycie powiązanych motywów oznacza, iż kolejność biologiczna musi odpowiadać dwóm trójkom tekstu. Inna osoba mówi, że z tego samego powodu tekst nie może komunikować żadnej prawdy. Przygotuj dwie odpowiedzi w trzech krokach: obserwacja literacka, założenie o funkcji tej wypowiedzi, potrzebny rodzaj danych. Następnie wskaż, co wynika z KKK 337, a co z komentarza literackiego, i dlaczego nie wolno przedstawić komentarza jako wyników nauk przyrodniczych.
+
+#### 3.2.4. ✅ Klucz i rubryka samokontroli
+
+**1.** Pozycje 1–7 zachowują kolejność; linie 1/4, 2/5, 3/6 pokazują motywy, nie równoczesność. W dniu 3 pojawiają się rośliny (1,11–13), a w dniu 6 tekst odnosi się do pokarmu (1,29–30). Dzień 7 zamyka jednostkę (2,1–3). Nie jest więc odpowiednikiem ósmego obiektu ani kolejną parą.
+
+**2.** H1 i H2 można uzasadnić tekstem. H3 błędnie zawęża rację, pomijając wyzwolenie i odpoczynek innych osób (Pwt 5,14–15). H4 przypisuje narracji G tę samą funkcję co nakazom W i P (Rdz 2,1–3; Wj 20,8–11; Pwt 5,12–15). Popraw: „Te fragmenty łączy motyw siódmego dnia, który pełni różne funkcje w kontekście”. Nie zastępuj jednego uproszczenia przeciwnym.
+
+**3.** Notatnik A pomija zakończenie, chociaż ma sześć kart kolejnych dni. B podaje strukturę, ale liczba kart nie gwarantuje identyfikacji każdego fragmentu. A potrzebuje Rdz 2,1–3; B wymaga odnośników, np. 1,3–5 i 1,14–19 dla pierwszej pary. Dwa kryteria mogą być spełnione jednocześnie; liczba kartek tego nie rozstrzyga.
+
+**4.** A nie gwarantuje dostępnego czasu dla kopistów, B i C opisują dostępność. Żaden plan nie potwierdza faktycznego wypoczynku. C pozwala na alternatywę i nie wymaga ujawnienia prywatnej sytuacji. Analogiczne jest uwzględnianie nie tylko osoby, która ustanawia rytm pracy, ale także innych; odmienny jest status i kontekst wypowiedzi. Fikcyjna propozycja nie ustanawia obowiązków prawnych ani religijnych.
+
+**5.** Oba sądy dodają nieuzasadnione założenie: że konstrukcja opowiadania musi być jednoznacznym modelem naukowym. Wnioski o historii biologicznej wymagają danych i metod przyrodniczych; odczytanie funkcji tekstu wymaga egzegezy. KKK 337 mówi o symbolicznym przedstawieniu dzieła stworzenia i jego znaczeniu, nie o modelu biologicznym. Komentarz o dwóch trójkach pozostaje propozycją lektury, którą można porównywać z tekstem.
+
+| Kryterium | 2 pkt | 1 pkt | 0 pkt |
+|---|---|---|---|
+| Kolejność i motyw | Zachowuje obie osie | Jedna niejasność | Utożsamia je |
+| Racja | Rozróżnia W i P | Pomija jeden element | Przypisuje jedną rację wszystkim |
+| Status | Rozróżnia Biblię, KKK i ćwiczenie | Brakuje etykiety | Utożsamia je |
+| Praktyka | Dostępność oddziela od wykonania | Niepełny opis | Wnioskuje bez danych |
+| Granice | Nie wyprowadza chronologii z układu tekstu | Niejasna granica | Myli metodę nauki z interpretacją |
+
+Dziesięć punktów służy wyłącznie samokontroli; nie zmienia ocen kursu. Jeśli korekty wymagają dwa obszary, powtórz tylko odpowiednie stacje.
+
+#### 3.2.5. 🖼️ Wizualizacja i dostępny projekt H5P
+
+![Dwa rzędy 1–3 i 4–6 z trzema połączeniami motywów, dzień 7 pod nimi; odrębne racje stworzenia i wyzwolenia.](rodzaj-motyw-siodmy-dzien.svg)
+
+[Animacja oryginalna czterech faz, bez dźwięku (GIF)](rodzaj-motyw-siodmy-dzien.gif). Tekst równoważny: P porządkuje 1–6, M łączy pary 1/4, 2/5, 3/6, Z wskazuje zakończenie 7, R rozdziela rację stworzenia i wyzwolenia. 
+
+```mermaid
+flowchart TD
+  P["P: pozycje 1–6"] --> M["M: powiązania 1/4, 2/5, 3/6"]
+  M --> Z["Z: dzień 7, zakończenie"]
+  Z --> W["Wj 20: stworzenie"]
+  Z --> D["Pwt 5: wyzwolenie"]
+  W --> R["R: porównaj racje, nie utożsamiaj źródeł"]
+  D --> R
+```
+
+**H5P — nieoperacyjny storyboard:** brak potwierdzonej kompatybilnej biblioteki wizualnej w tym kursie, dlatego nie tworzymy paczki udającej działający materiał. Pięć akcji: uporządkuj sześć numerów; odsłoń trzy powiązania; wybierz zakończenie tekstu; przypisz racje do W i P; popraw nagłówek H4. Informacja zwrotna odsyła do stacji 1–3 i podanych miejsc. Wszystkim akcjom odpowiada wersja tekstowa. Odtwarzanie animacji nie jest wymagane, przewidziano kolejność klawiaturową i ręczne odsłanianie faz; nie potwierdzono ich działania w Moodle.
+
+#### 3.2.6. 🌍 Źródła i materiały wielojęzyczne
+
+- [Rdz 1](https://bible.usccb.org/bible/genesis/1), [Rdz 2](https://bible.usccb.org/bible/genesis/2), [Wj 20](https://bible.usccb.org/bible/exodus/20), [Pwt 5](https://bible.usccb.org/bible/deuteronomy/5): tekst i komentarze USCCB, EN, lektura źródłowa; parafrazujemy, nie kopiujemy współczesnego przekładu.
+- [KKK 337–349](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_one/article_1/paragraph_5_heaven_and_earth.html) i [2168–2173](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_one/article_3/i_the_sabbath_day.html), oficjalna katolicka recepcja. Zob. również [Shabbat as a Reminder of the Exodus](https://www.myjewishlearning.com/article/shabbat-as-a-reminder-of-the-exodus/), EN, żydowski materiał edukacyjny, odrębne ujęcie.
+- BibleProject, [Sabbath](https://bibleproject.com/videos/sabbath-video/), EN, 5:17, data wydania niewskazana na stronie; sprawdzony opis motywu. [El Sabbat](https://bibleproject.com/es/videos/sabbat-video/), ES, wersja językowa tej samej prezentacji, a nie drugie niezależne świadectwo.
+- BibleProject, Tim i Jon, [The Restless Craving for Rest](https://bibleproject.com/podcasts/restless-craving-rest/), EN, 14.10.2019, podcast; opis rozdziałów 5–6 dotyczy Dekalogu i znaczenia czasu.
+- BibleProject, [4.º mandamiento: Recuerda el Sabbat](https://bibleproject.com/es/videos/4-mandamiento-recuerda-el-sabbat/), ES, data niewskazana; osobny film tematyczny. Numeracja Dekalogu w tytule pochodzi z tradycji autora materiału i nie jest identyczna z numeracją katolicką.
+- Multimedia są linkami zweryfikowanymi na podstawie metadanych i opisów; nie oglądano ani nie słuchano ich. Brak potwierdzonej licencji do redystrybucji. Własny diagram i animacja nie kopiują ich grafik. 
+
 ## 4. 🧬 Ewolucja człowieka a katolickie rozumienie stworzenia
 
 W biologii historia ludzkiej linii ewolucyjnej jest rekonstruowana między innymi na podstawie danych kopalnych, datowania, genomiki i badań porównawczych. Smithsonian Human Origins Program [7,8] omawia różnorodność świadectw oraz rozgałęzioną historię ewolucyjną. Współczesne małpy człekokształtne nie są prostymi, niezróżnicowanymi przodkami dzisiejszego człowieka; mowa o wspólnych przodkach różnych gałęzi. Ustalenie pokrewieństwa nie przesądza, że wszystkie funkcje, zachowania i dzieje populacji są identyczne.
