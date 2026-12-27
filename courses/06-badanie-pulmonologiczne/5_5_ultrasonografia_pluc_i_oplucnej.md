@@ -78,10 +78,43 @@ Przykładowa notatka: „Raport z godz. 10.00 zawiera opis płynu po stronie pra
 
 Sześć kryteriów oceny od 0 do 2 to: pytanie kliniczne, identyfikacja danych, rozpoznanie rodzaju cechy, obliczenia i ograniczenia, bezpieczeństwo oraz właściwe przekazanie informacji. Autorski próg 10/12 bez błędu krytycznego. Błędem krytycznym jest odraczanie pomocy wobec objawów alarmowych, utożsamianie niewykonanej oceny z wynikiem prawidłowym lub samodzielne używanie opisu do zabiegu inwazyjnego.
 
+## 8. Pracownia C — porównanie dwóch opisów o różnym zakresie
+
+Ultrasonografia klatki piersiowej jest zależna od zakresu oceny, położenia opisywanego obszaru, techniki oraz kompetencji operatora. [Stanowisko ERS](https://publications.ersnet.org/content/erj/57/3/2001519) [1] jest przeglądem wiedzy i praktyki, a nie zestawem uniwersalnych rekomendacji. Wykrywanie pewnych cech obrazu nie oznacza, że metoda może odpowiedzieć na wszystkie pytania dotyczące narządów klatki piersiowej. W przeglądzie dowodów [NICE NG250, Evidence review A](https://www.nice.org.uk/guidance/ng250/evidence/a-diagnostic-accuracy-of-lung-ultrasound-compared-to-chest-x-ray-for-diagnosing-pneumonia-pdf-15432554126#page=35) [4] wskazano przydatność ultrasonografii płuc w określonych scenariuszach szpitalnych, ale także ryzyko pominięcia innych patologii i ograniczenia organizacyjne przy próbie zastąpienia RTG. Nie należy samodzielnie wybierać badania, jego protokołu, ustawień ani sposobu dostępu do poszczególnych obszarów. Celem jest odczyt dokumentacji sporządzonej przez właściwy zespół.
+
+### Stacja C1. Wspólny zakres jako warunek porównania
+
+Przygotuj abstrakcyjne karty sześciu pól oznaczonych literami A–F. Pola nie odpowiadają rzeczywistemu ciału, nie wskazują miejsc przykładania głowicy i nie stanowią skali klinicznej. W raporcie U1 opisano A, B, C i D; w raporcie U2 opisano B, C, E i F. Wspólny zakres obejmuje tylko B i C. Oba raporty opisują cztery pola, ale nie są identyczne pod względem zakresu. Jeżeli w U1 cecha występuje w jednym z pól wspólnych, a w U2 także w jednym, nadal trzeba sprawdzić, czy to rzeczywiście to samo pole oraz czy warunki porównania są wystarczające.
+
+| Raport | Pola ujęte | Pola niewymienione | Wspólne pola |
+|---|---|---|---|
+| U1 | A, B, C, D | E, F | B, C |
+| U2 | B, C, E, F | A, D | B, C |
+| U3 | A, B, C, D, E, F | Brak w obrębie modelu | Do ustalenia w porównaniu z wybranym raportem |
+
+W każdej z dwóch pierwszych kart 4/6 modelowych pól zostały opisane (około 66,7%), a wspólne są 2/6 (około 33,3%). Te frakcje dotyczą liter na kartkach, nie powierzchni płuca, objętości tkanki ani miary zaawansowania choroby. Nieobecność pola w dokumencie nie daje podstaw do wnioskowania, że ocena tego miejsca była prawidłowa lub że nie stwierdzono żadnego objawu. U1 i U3 mają cztery wspólne pola, lecz nie znamy warunków, w jakich sporządzono opisy. Uczestnik powinien zachować mianownik, obszar, datę i ograniczenie.
+
+### Stacja C2. Wiarygodność przekazania i odrębne pytania kliniczne
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| UC1 | Dwa raporty mają tę samą liczbę pól, ale inną listę liter. | Wymienić rzeczywistą część wspólną, nie utożsamiać zakresów. |
+| UC2 | Brak wzmianki o polu F opisano jako prawidłowy wynik. | Rozróżnić brak danych od wyniku oceny. |
+| UC3 | W opisie odnotowano artefakt, a drugi autor przypisał mu konkretną etiologię. | Zachować opis z jego źródłem; rozpoznanie wymaga szerszej oceny. |
+| UC4 | Ujemny opis miejscowy ma uzasadnić rezygnację z innego badania. | Nie modyfikować diagnostyki, pytanie przekazać właściwemu zespołowi. |
+| UC5 | Późniejsze badanie dotyczy innego pytania klinicznego. | Zachować cele i czasy; nie nazywać różnicy pogorszeniem lub poprawą bez podstaw. |
+| UC6 | Karta zgłasza nagłą ciężką duszność mimo wcześniejszego uspokajającego fragmentu opisu. | W rzeczywistym zagrożeniu natychmiast wezwać 112/999, nie czekać na uzupełnienie dokumentacji. |
+
+Zadanie końcowe: napisz trzyzdaniowe modelowe przekazanie, obejmujące zakres, to co rzeczywiście opisano i niepewność. Nie używaj zdjęć diagnostycznych ani aparatury. Oceniaj po 1 pkt za rozpoznanie problemu i 1 za uzasadnienie, maks. 12. Błędy dotyczące wykonywania badania lub planowania zabiegów na podstawie kart wymagają ponownego omówienia niezależnie od punktacji.
+
+[H5P — cztery pola zakresu ultrasonografii](h5p/05_05_cztery_pola_zakresu_usg.h5p): autorska klikana infografika, cztery wybierane etapy pojęciowe, animacja GIF 4 klatki/3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only; nie zawiera rzeczywistych zdjęć, lokalizacji do nakłuwania ani instrukcji badania. Weryfikacja importu, dostępności i renderowania Moodle pozostaje otwarta.
+
 ## Bibliografia
 
 1. European Respiratory Society. European Respiratory Society statement on thoracic ultrasound. Eur Respir J. 2021;57(3):2001519. https://publications.ersnet.org/content/erj/57/3/2001519
 2. National Institute for Health and Care Excellence. Pneumonia: diagnosis and management. NG250 [Internet]. 2025. https://www.nice.org.uk/guidance/NG250/chapter/recommendations
 3. British Thoracic Society. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1. https://thorax.bmj.com/content/78/Suppl_3/s1
 
-Źródła sprawdzono 24.12.2026. **Status:** szkic praktyczny do recenzji i próbnego importu Moodle. Nie wykonano ani nie interpretowano rzeczywistych badań ultrasonograficznych.
+4. NICE. [NG250 Evidence review A: Diagnostic accuracy of lung ultrasound compared to chest X-ray](https://www.nice.org.uk/guidance/ng250/evidence/a-diagnostic-accuracy-of-lung-ultrasound-compared-to-chest-x-ray-for-diagnosing-pneumonia-pdf-15432554126#page=35), EN.
+
+Źródła sprawdzono 24.12.2026; ERS, BTS i NICE ponownie odczytano 27.12.2026. **Status:** szkic praktyczny do recenzji i próbnego importu Moodle. Nie wykonano ani nie interpretowano rzeczywistych badań ultrasonograficznych.
