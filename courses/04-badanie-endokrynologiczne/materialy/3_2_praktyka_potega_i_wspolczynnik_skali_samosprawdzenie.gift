@@ -1,0 +1,71 @@
+::ENDO_FORM_03_02_01_poziom::W modelu Y=a razy X do potęgi b, przy X równym 1 otrzymujemy {
+=Y równe a#Jedność do potęgi jest jednością.
+~Y równe b#Wykładnik nie jest poziomem.
+~Y zawsze równe jeden#Zależy od a.
+}
+
+::ENDO_FORM_03_02_02_czynnik::Przy b równym 2 podwojenie X prowadzi do {
+=Czterokrotnego Y#Dwa do potęgi drugiej to cztery.
+~Dwukrotnego Y#Tak byłoby dla b równego jeden.
+~Stałego Y#Tak byłoby dla b równego zero.
+}
+
+::ENDO_FORM_03_02_03_iloraz::Y/X jest stałe dla wszystkich dodatnich X, gdy {
+=b wynosi 1#Wykładnik ilorazu b minus jeden jest zerowy.
+~b wynosi 2#Iloraz rośnie z X.
+~b wynosi 0#Iloraz maleje z X.
+}
+
+::ENDO_FORM_03_02_04_spadek::Przy Y równym 2 razy pierwiastek z X, X rośnie czterokrotnie. Co zachodzi? {
+=Y rośnie dwa razy, Y/X maleje dwa razy#Zmiany dotyczą różnych wielkości.
+~Y i Y/X rosną cztery razy#Mylimy wykładniki.
+~Y maleje dwa razy#Maleje tylko iloraz.
+}
+
+::ENDO_FORM_03_02_05_jeden::Jedna para dodatnich X i Y pozwala {
+=Dobrać a dla wybranego b#Nie identyfikuje obu parametrów.
+~Ustalić jedno a i b bez założeń#Wiele przepisów przechodzi przez punkt.
+~Ustalić b niezależnie od a#Brakuje drugiego X.
+}
+
+::ENDO_FORM_03_02_06_trzeci::Model Q dopasowany do dwóch par przewiduje 96, a trzeci wpis to 48. Wniosek? {
+=Nie opisuje dokładnie wszystkich trzech par#Trzeci punkt sprawdza model.
+~Usuń trzeci wpis#Nie wolno zmieniać danych.
+~Na pewno zmienił się obiekt#Przyczyny nie podano.
+}
+
+::ENDO_FORM_03_02_07_kodx::W Y równym 4X² kod zmienia się na X′ dwa razy X, Y bez zmiany. Nowe a wynosi {
+=1#Dzielimy cztery przez kwadrat dwóch.
+~8#Ten rachunek nie zachowuje Y.
+~4#Przy innym kodzie a się zmienia.
+}
+
+::ENDO_FORM_03_02_08_kody::W Y równym 4X² kod Y′ jest trzykrotnością Y, X bez zmiany. Nowe a wynosi {
+=12#Mnożymy poziom przez trzy.
+~4#Nie uwzględniono transformacji Y.
+~3#To czynnik zmiany, nie nowy poziom.
+}
+
+::ENDO_FORM_03_02_09_obiekt::X′ równe 8 po zmianie kodu X′ dwa razy X odpowiada staremu X {
+=4#Dzielimy przez dwa.
+~8#Identyczne etykiety nie oznaczają zgodności kodu.
+~16#Odwrócono transformację.
+}
+
+::ENDO_FORM_03_02_10_mieszanka::V i Z mają b równe 2, różne a. Porównanie różnych X w różnych katalogach może {
+=Przypisać zmianę a do b#To nie jest porównanie wewnątrz jednego przepisu.
+~Zawsze odtworzyć b#Współczynniki się nie skracają.
+~Ustalić pochodzenie karty#Brakuje niezależnej informacji.
+}
+
+::ENDO_FORM_03_02_11_srednia::Średnia połowy 2X² i połowy 8X² ma postać {
+=5X²#Przy wspólnym wykładniku uśredniono a.
+~10X²#Dodano wartości zamiast uśrednić.
+~5X#Nie zmieniamy wykładnika w ten sposób.
+}
+
+::ENDO_FORM_03_02_12_log::Logarytmiczne przekształcenie modelu dla pary X i Y wymaga {
+=Dodatnich X i Y#Logarytm z zera nie jest określony.
+~Tylko Y dodatniego#Potrzebujemy też log X.
+~Dowolnych X i Y#Nie każda wartość należy do dziedziny.
+}
