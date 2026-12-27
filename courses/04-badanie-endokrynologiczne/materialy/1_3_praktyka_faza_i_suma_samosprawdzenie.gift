@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_01_03_FORM_FAZA_01::A ma kolejność 6,4,2,4. Jaki jest okres papierowego wzorca {
+=Cztery kroki#Po czterech wraca cały wzorzec.
+~Sześć kroków#Sześć jest wartością maksimum.
+~Dwa kroki#Po dwóch kolejność jest odmienna.
+}
+
+::ENDO_01_03_FORM_FAZA_02::Czy identyczny okres oznacza identyczne położenie maksimum {
+=Nie#Tarcze mogą różnić się względnym przesunięciem.
+~Tak zawsze#Okres opisuje powtarzalność, nie położenie.
+~Tak przy czterech pozycjach#Liczba pozycji nie determinuje fazy.
+}
+
+::ENDO_01_03_FORM_FAZA_03::A plus Z daje 8,8,8,8. Co wiadomo o rozstępie sumy {
+=Zero#Maksimum i minimum sumy są jednakowe.
+~Osiem#Osiem jest średnią sumy.
+~Cztery#Cztery jest rozstępem pojedynczej A.
+}
+
+::ENDO_01_03_FORM_FAZA_04::Czy A plus Y i A plus W mają dokładnie te same listy {
+=Nie, mimo równych średnich i rozstępów#Maksima występują częściowo w innych pozycjach.
+~Tak, bo średnia równa#Średnia nie identyfikuje kolejności.
+~Tak, bo rozstęp równy#Rozstęp nie rozstrzyga pozycji.
+}
+
+::ENDO_01_03_FORM_FAZA_05::Jaki jest rozstęp D plus E {
+=0#Pełna suma jest stała dwanaście.
+~12#Dwanaście to poziom sumy.
+~4#Cztery jest rozstępem pojedynczej tarczy.
+}
+
+::ENDO_01_03_FORM_FAZA_06::Co oznacza zerowa suma odchyleń D i E po odjęciu średnich {
+=Odchylenia się równoważą#Poziom pierwotny zapisano osobno.
+~Pierwotne wartości były zero#Pierwotne wartości były niezerowe.
+~Obie średnie były zero#Obie średnie to sześć.
+}
+
+::ENDO_01_03_FORM_FAZA_07::H plus I ma jaki rozstęp {
+=4#Suma 10,8,6,8.
+~0#Odchylenia mają różne wielkości.
+~8#Osiem to średnia sumy.
+}
+
+::ENDO_01_03_FORM_FAZA_08::Wspólny obrót A i Y o jeden krok zmienia {
+=Numerację pozycji maksimów#Oba maksima przesunęły się jednakowo.
+~Względną różnicę położeń#Różnica nadal wynosi jeden krok.
+~Rozstęp sumy#Rozstęp pozostaje cztery.
+}
+
+::ENDO_01_03_FORM_FAZA_09::Jaka jest średnia A plus Y wyłącznie w pozycjach zero i jeden {
+=10#Widoczne są dwie dziesiątki.
+~8#Osiem to średnia pełnego cyklu.
+~6#Sześć to średnia drugiego okna.
+}
+
+::ENDO_01_03_FORM_FAZA_10::Czy oba lokalne rozstępy zero pozwalają stwierdzić, że pełen rozstęp jest zero {
+=Nie#Okna mają różne poziomy.
+~Tak#Pełny rozstęp wynosi cztery.
+~Tak gdy liczba pozycji jest parzysta#Parzystość nie wystarcza.
+}
+
+::ENDO_01_03_FORM_FAZA_11::Która para nie daje K o stałej wartości osiem {
+=D i Z#Ich suma wynosi dziesięć.
+~A i Z#Równoważą odchylenia przy średniej osiem.
+~Dwie stałe czwórki#Cztery plus cztery to osiem.
+}
+
+::ENDO_01_03_FORM_FAZA_12::Czy stała suma K identyfikuje średnie obu składowych {
+=Nie#Trójki i piątki też dają K.
+~Tak, obie muszą być cztery#To tylko jedna z wielu możliwości.
+~Tak, obie muszą być osiem#Dwie ósemki dałyby szesnaście.
+}
