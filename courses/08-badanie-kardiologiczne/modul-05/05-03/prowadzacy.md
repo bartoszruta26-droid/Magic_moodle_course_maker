@@ -9,3 +9,7 @@ Po dwa punkty za KP7–12, cztery za odrębne mianowniki i dwa za rozróżnienie
 ## Klucz stacji G–I
 
 Po dwa punkty za KP13–18, cztery za wskazanie pochodzenia i wersji dokumentu oraz dwa za potwierdzenie zakresu komunikatu. Nie przyznajemy punktów za proponowanie zmiany leczenia. Wszelkie dane są fikcyjne.
+
+## Klucz stacji J–L
+
+Po dwa punkty za KP19–24, cztery za rachunek i dwa za trafny przekaz. Ocenia się jakość wyjaśnienia, nie osobę słuchającą. Nie wykonywać prawdziwych konsultacji.

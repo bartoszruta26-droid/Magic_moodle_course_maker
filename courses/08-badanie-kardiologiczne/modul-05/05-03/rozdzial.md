@@ -50,6 +50,12 @@ W fikcyjnych kartach warto rozdzielić: badanie zaplanowane, wykonane, wynik ocz
 | Uzasadniona zmiana | Wymaga dokumentacji; nie dopisujemy jej przyczyny. |
 | Rozbieżność otwarta | Wymaga rozstrzygnięcia przez odpowiednią rolę. |
 
+## 6. Plan zrozumiały dla osoby korzystającej z opieki
+
+[NICE NG197, 1.2.15–1.2.17][2] wskazuje potrzebę jasnego podsumowania uzgodnień, czasu przeglądu i istotnych dla osoby przesłanek decyzji. Uzgodnienie planu pozostaje odrębne od jego realizacji; decyzję można omówić ponownie zgodnie z właściwym zakresem opieki. [AHRQ Teach-Back, Tool 5][8] przedstawia metodę sprawdzania jakości własnego przekazu przez umożliwienie odbiorcy opowiedzenia sensu informacji własnymi słowami. Nie jest to egzamin dla pacjenta ani samodzielny dowód ważności zgody. Jeżeli odpowiedź wskazuje na nieporozumienie, należy poprawić sposób wyjaśniania. Uczestnik nie oznacza niezrozumienia jako braku dobrej woli.
+
+W modelowej rozmowie zachowujemy oddzielnie: co uzgodniono, kto odpowiada za dalszą informację, jaki status ma plan i które pytania pozostają otwarte. Nie obiecujemy gwarancji terminu bez potwierdzenia, nie określamy dawkowania ani nie tworzymy indywidualnych zaleceń klinicznych.
+
 ## Źródła
 
 1. Pacjent.gov.pl. [Kiedy wezwać karetkę][1], PL.
@@ -71,5 +77,8 @@ W fikcyjnych kartach warto rozdzielić: badanie zaplanowane, wykonane, wynik ocz
 
 [6]: https://www.who.int/docs/default-source/patient-safety/who-uhc-sds-2019-9-eng.pdf#page=14
 [7]: https://www.nice.org.uk/guidance/ng5/chapter/Recommendations
+
+8. AHRQ. [Use the Teach-Back Method: Tool 5][8], EN.
+[8]: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
 
 Odczyt 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.

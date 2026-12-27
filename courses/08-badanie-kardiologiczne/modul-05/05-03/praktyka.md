@@ -59,3 +59,23 @@ Na kartach zastosowano wyłącznie oznaczenia X, Y i Z, bez nazw preparatów i s
 ## Stacja I. Potwierdzenie komunikatu
 
 Zespół przedstawia notatkę o nieuzgodnionej rozbieżności w dwóch zdaniach, druga osoba powtarza własnymi słowami, której informacji brakuje i kto powinien ją wyjaśnić. Prowadzący sprawdza zachowanie niepewności, a nie zasadność terapii. Materiały źródłowe: [WHO](https://www.who.int/publications/i/item/WHO-UHC-SDS-2019.9) i [NICE NG5](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations). H5P pozostaje powiązany z warsztatem planu. Nie wykorzystujemy danych prawdziwych osób.
+
+
+## Stacja J. Sprawdzenie zrozumienia planu
+
+Pierwszy uczestnik odczytuje fikcyjną notatkę o zaplanowanym kontakcie ze specjalistycznym zespołem, drugi powtarza własnymi słowami znaczenie statusu kontaktu, trzeci wskazuje rozbieżności. Modelowy komunikat brzmi: „Kontakt jest planowany, nie potwierdzono terminu. W razie wątpliwości trzeba skorzystać z właściwego kanału”. Nie zastępujemy go stwierdzeniem, że termin jest ustalony. Następnie uczestnicy zmieniają role. Oceniają, czy wyjaśnienie było czytelne i zachowało możliwość zadania pytania. Nie podają rzeczywistych danych osobowych, nazw leków ani dawek.
+
+## Stacja K. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KP19 | Osoba przytakuje, lecz wyjaśnia inny termin kontaktu. | Sprawdzić i poprawić przekaz; nie obwiniać rozmówcy. |
+| KP20 | W dokumentacji zapisano decyzję, ale pominięto ważną preferencję osoby. | Wskazać potrzebę zachowania jej perspektywy. |
+| KP21 | Plan ustny różni się od wersji pisemnej. | Ustalić rozbieżność przez właściwy zespół, nie wybierać wersji domyślnie. |
+| KP22 | Osoba chce wcześniej powrócić do planowego uzgodnienia. | Umożliwić właściwy kontakt bez narzucania decyzji. |
+| KP23 | Uzgodniony krok przekazano wyłącznie w niedostępnej formie cyfrowej. | Wskazać potrzebę równoważnego dostępnego przekazu. |
+| KP24 | Model przedstawia nagły ciężki ból w klatce piersiowej przed konsultacją. | W faktycznym zagrożeniu natychmiast wezwać 112/999, nie czekać na przegląd planu. |
+
+## Stacja L. Kontrola jakości notatki
+
+W 20 umownych kartach 16 ma zapis decyzji, 12 potwierdzenie zrozumienia, 10 oba pola. Oba: 50%; co najmniej jedno: 18/20 = 90%. Dwie nie mają żadnego. To audyt dokumentów, nie ocena kompetencji osoby, prawnej zgody ani skuteczności opieki. Źródło: [AHRQ Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html). H5P pozostaje powiązany z warsztatem, bez zmian.
