@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_01::B zawiera zero i wychodzi poza E. Jaki opis jest właściwy {
+=Zawiera zero, nie mieści się w E#To dwie oddzielne odpowiedzi.
+~Dowiedziono równoważności#Szeroki odcinek nie spełnia zawarcia.
+~Jest w całości poza E#Przecina E.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_02::C leży po dodatniej stronie zera i wewnątrz E. Czy to możliwe {
+=Tak#Pytania dotyczą odmiennych relacji.
+~Nie#Nie zachodzi sprzeczność.
+~Tylko gdy d jest zero#C ma dodatni punkt.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_03::I ma zakres od minus 1,5 do 0,5. Czy zawiera zero i mieści się w E {
+=Tak i tak#Oba warunki spełniono.
+~Tak i nie#Końce są wewnątrz E.
+~Nie i tak#Zero jest wewnątrz odcinka.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_04::M dotyka dolnej granicy E. Czy spełnia regułę ścisłą {
+=Nie#Równość z granicą nie wystarcza.
+~Tak#Warunek jest ścisły.
+~Tak gdy zawiera zero#Zero to odrębne pytanie.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_05::Czy zmiana na regułę nieścisłą wpłynie na M i N {
+=Tak, oba będą zawarte#Obydwa dotykają jednej granicy.
+~Nie, żaden#Reguła dopuszcza teraz równość.
+~Tak, wyłącznie M#N także dotyka granicy.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_06::C nie mieści się w E2 lecz mieści w E1. Co się zmienia {
+=Zakres odniesienia#E ma inne granice.
+~Sam odcinek C#C jest niezmienny.
+~Położenie zera#Zero pozostaje w tym samym miejscu.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_07::R od jeden do trzy nie jest zawarty w E. Czy jest całkowicie poza E {
+=Nie, przecina E#Punkty od jednego do dwóch należą do E.
+~Tak#R ma część wspólną.
+~Tak bo nie zawiera zera#Zawarcie zera nie przesądza pokrycia.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_08::Który odcinek całkowicie leży po dodatniej stronie poza E {
+=S od trzy do cztery#Obydwa końce przekraczają plus dwa.
+~R od jeden do trzy#R przecina E.
+~U od minus cztery do cztery#U obejmuje E.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_09::V od 0,5 do 1,5 po odwróceniu kierunku ma końce {
+=minus 1,5 i minus 0,5#Znaki oraz kolejność trzeba odwrócić.
+~minus 0,5 i plus 1,5#Oba znaki powinny być ujemne.
+~0,5 i 1,5#To pierwotny odcinek.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_10::E3 od minus 0,5 do 2 po odwróceniu kierunku ma granice {
+=minus 2 i 0,5#Niesymetryczne granice także się odwracają.
+~minus 0,5 i 2#To stary zakres.
+~minus 2 i 2#Nie uzyskujemy symetrii.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_11::Czy sam punkt d zero dowodzi zawarcia odcinka w E {
+=Nie#A i B mają d zero, różne zawarcie.
+~Tak#Punkt nie określa końców.
+~Tak gdy odcinek zawiera zero#B jest kontrprzykładem.
+}
+
+::NAT4_63_01_FORM_ROWNOWAZNOSC_12::Czy wynik tego modelu rozstrzyga skuteczność preparatu {
+=Nie#To wymyślone punkty papierowe bez danych klinicznych.
+~Tak#Model nie zawiera danych o preparatach.
+~Tak jeżeli E jest symetryczne#Symetria nie nadaje znaczenia klinicznego.
+}
