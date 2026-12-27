@@ -101,6 +101,39 @@ W sześciu kartach modelowych pięć zawiera datę odnotowania informacji, trzy 
 
 **[H5P — cztery pola kontekstu sportowego](h5p/09_06_cztery_pola_kontekstu_sportowego.h5p)**: klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela ES1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez importu, testu odtwarzania i dostępności Moodle. Nie jest narzędziem CAT2 ani testem zdolności do startu.
 
+## 9. Pracownia D — jakość metadanych i odrębne wyniki zdrowotne
+
+[IOC: Methodology for studying REDs](https://bjsm.bmj.com/content/57/17/1136) [7] omawia uwarunkowania wiarygodności pomiarów w sporcie oraz ograniczenia przenoszenia wyników na inne populacje. W [IOC REDs CAT2, uwagach do wskaźników](https://bjsm.bmj.com/content/bjsports/57/17/1109.full.pdf#page=5) [2] podkreślono potrzebę odnoszenia laboratoryjnych wartości do właściwych zakresów i rozważania czynników wpływających na możliwość ich interpretacji. Nie wyznaczamy sportowcom progów, metod pobierania próbek, suplementacji ani czasu wysiłku. Uczymy się krytycznego odczytu trzech fikcyjnych dokumentów, w których nie podano stężeń hormonów ani danych o masie ciała.
+
+### Stacja D1. Porównanie informacji o warunkach pomiaru
+
+W modelu A wykazano datę i laboratorium, ale brak informacji o kontekście. Model B zawiera datę, laboratorium, jednostkę, zakres referencyjny wydawcy i adnotację o okolicznościach. Model C przedstawia tylko wyciąg z dokumentu, bez powiązania z oryginalnym raportem. Nie wolno zakładać, że różnica jakości zapisów świadczy o różnicy stanu biologicznego. Nawet kompletność dokumentacji nie gwarantuje prawidłowości klinicznej.
+
+| Pole | Model A | Model B | Model C |
+|---|---|---|---|
+| Data | Zapisana | Zapisana | Nieznana |
+| Metoda i jednostka | Niepełne | Zapisane | Nieznane |
+| Kontekst | Nieznany | Opisany | Nieznany |
+| Właściwy zakres referencyjny | Niepotwierdzony | Dostępny w raporcie | Niepotwierdzony |
+| Powiązanie ze źródłem | Tak | Tak | Niepotwierdzone |
+
+Uczestnik opisuje ograniczenia porównania, ale nie rozpoznaje przyczyny zmiany, nie proponuje ponownego badania ani samodzielnych zmian leczenia. Właściwy specjalista ustala, czy trzeba uzyskać dodatkowe dane i jak je interpretować. Nie publikujemy wyników żadnych rzeczywistych osób.
+
+### Stacja D2. Wynik sportowy i zgłoszenie dotyczące zdrowia
+
+[IOC: Mental health in elite athletes, konsensus 2026](https://bjsm.bmj.com/content/60/15/1083) [8] wskazuje, że zaburzenia zdrowotne związane m.in. z REDs mogą początkowo nie odbijać się na osiągnięciach sportowych, a ich profesjonalna ocena wymaga odpowiedniego zespołu. W fikcyjnym modelu A opisano poprawę czasu zawodów oraz jednoczesne zgłoszenie gorszego funkcjonowania codziennego. Raport ma zachować obie informacje, bez wartościowania osoby i bez uznawania pierwszej za dowód braku problemu. Informacje o zdrowiu nie powinny być traktowane jako przeszkoda w realizacji wyniku sportowego. Nie ustanawiamy harmonogramu treningów ani reguł regulacji jedzenia.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| ES7 | Dwa raporty zestawiono bez sprawdzenia jednostek. | Zaznaczyć nieporównywalność do czasu sprawdzenia właściwych danych. |
+| ES8 | Brak opisu warunków uznano za standardowe warunki. | Zachować informację jako nieznaną. |
+| ES9 | Kompletność arkusza nazwano dowodem prawidłowego stanu. | Odróżnić jakość administracyjną od oceny klinicznej. |
+| ES10 | Poprawa osiągnięcia ma wykluczać potrzebę pomocy. | Zgłoszenie zdrowotne potraktować niezależnie od wyniku. |
+| ES11 | Z podsumowania wyprowadzono potrzebę zmiany dawki preparatu. | Decyzję pozostawić właściwemu lekarzowi. |
+| ES12 | Wrażliwą notatkę rozesłano do całego zespołu sportowego. | Zachować prywatność, właściwe uprawnienia i niezbędny zakres informacji. |
+
+Ocena ćwiczenia: poprawne rozpoznanie ograniczeń wszystkich sześciu kart i sporządzenie krótkiej neutralnej notatki. Zaliczenie nie jest oceną ryzyka, rozpoznaniem REDs ani potwierdzeniem uprawnień do pracy klinicznej. Zachowany H5P służy powtórzeniu czterech wcześniejszych pól kontekstu sportowego.
+
 ## Bibliografia
 
 1. Mountjoy M, et al. 2023 International Olympic Committee’s consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med. 2023;57(17):1073. https://bjsm.bmj.com/content/57/17/1073
@@ -109,6 +142,9 @@ W sześciu kartach modelowych pięć zawiera datę odnotowania informacji, trzy 
 4. American Diabetes Association; European Association for the Study of Diabetes. The Management of Type 1 Diabetes in Adults. Updated 2026 Consensus Report. Diabetes Care. 2026;49(12):2124. https://diabetesjournals.org/care/article/49/12/2124/172498/The-Management-of-Type-1-Diabetes-in-Adults-The
 5. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
 6. UK Anti-Doping. 2027 Prohibited List: Summary of Changes [Internet]. https://www.ukad.org.uk/news/2027-prohibited-list-summary-changes
+
+7. IOC REDs consensus subgroup. [Methodology for studying Relative Energy Deficiency in Sport](https://bjsm.bmj.com/content/57/17/1136). Br J Sports Med. 2023;57:1136, EN.
+8. IOC. [Mental health in elite athletes: International Olympic Committee consensus statement (2026)](https://bjsm.bmj.com/content/60/15/1083), EN. Źródła odczytano 27.12.2026; bez kopiowania grafik.
 
 Ponownie odczytano [1–2] w wersjach pełnotekstowych 27.12.2026, w szczególności opis zakresu oceny klinicznej w CAT2. Odsyłacze bez reprodukcji grafik.
 
