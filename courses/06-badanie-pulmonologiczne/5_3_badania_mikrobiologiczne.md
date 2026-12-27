@@ -88,6 +88,31 @@ Przy przekazaniu raportu podaj źródło, identyfikator, metodę, rodzaj materia
 
 Ocena po 0–4 pkt za zgodność danych, rozpoznanie metody, różnicowanie wyników, bezpieczeństwo oraz komunikację. Próg warsztatowy 16/20 i brak błędu krytycznego (np. samodzielna zmiana antybiotyku, zaniechanie pomocy w ciężkim stanie, przypisanie wyniku innej osobie). W razie błędu uczestnik powtarza analizę na nowej karcie.
 
+## 7. Pracownia czwarta — status wyniku i jego wersja
+
+[IDSA/ASM: Guide to Utilization of the Microbiology Laboratory, 2024](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases) [1] podkreśla potrzebę doboru oceny do kontekstu klinicznego i współpracy z laboratorium. [WHO LQSI: Checklist Information Management](https://extranet.who.int/lqsi/checklist/14) [6] zawiera pytania dotyczące metadanych raportu, autoryzacji, jakości materiału i przechowywania informacji. W pracowni nie wykonujemy metod laboratoryjnych, nie pobieramy próbek ani nie rozstrzygamy leczenia. Analizujemy wyłącznie hipotetyczne dokumenty, bez rzeczywistych nazw drobnoustrojów i danych pacjentów.
+
+Modelowa karta ma trzy wpisy z tym samym identyfikatorem materiału. Pierwszy to potwierdzenie rejestracji, drugi raport wstępny, trzeci raport końcowy. Nie są to trzy osobne badania. Nie zakładamy, że każdy ma ten sam zakres informacji. Jeśli zapis końcowy zawiera korektę, zachowujemy historię wersji, natomiast aktualną interpretację pozostawiamy właściwemu zespołowi. Nie usuwamy ograniczeń jakościowych i nie wprowadzamy własnych wyników. 
+
+| Karta | Modelowy zapis | Właściwe rozróżnienie |
+|---|---|---|
+| BM1 | Wstępny wynik bez części oczekiwanych informacji. | Brak danych nie jest wynikiem ujemnym. |
+| BM2 | Wersja końcowa tego samego raportu zawiera korektę opisu. | Zachować obie daty i właściwą wersję; nie liczyć jako dwóch próbek. |
+| BM3 | Podano zakres testu dotyczący tylko celu A. | Nie orzekać o celach spoza zakresu badania. |
+| BM4 | W raporcie widnieje ograniczenie jakości materiału. | Uwzględnić komentarz w przekazaniu, nie samodzielnie unieważniać lub poprawiać wynik. |
+| BM5 | Nie ustalono zgodności identyfikatora. | Nie przypisywać informacji innej osobie. |
+| BM6 | Pogorszenie stanu podczas oczekiwania na wynik. | W realnym przypadku zapewnić pilną pomoc. |
+
+## 8. Pracownia piąta — liczenie raportów i materiałów
+
+W fikcyjnym rejestrze 12 dokumentów dotyczących 8 materiałów znajdują się aktualizacje tych samych raportów. Dla sześciu z ośmiu identyfikatorów materiału istnieje raport końcowy, a dla dwóch pozostaje status wstępny. Udział identyfikatorów z wynikiem końcowym wynosi 6/8 = 75%. Nie jest to odsetek wyników wykrywających drobnoustrój ani miara klinicznej skuteczności. Z liczby 12 dokumentów nie wynika, że pobrano 12 próbek. Nie znamy też liczby osób, których mogłyby dotyczyć te dane, gdyż to model szkoleniowy.
+
+Zespół sporządza trzy osobne pola: liczba materiałów, liczba wersji dokumentów i etap raportowania. Partner wskazuje ewentualne podwójne zliczenie oraz brakujące informacje. Nie wykorzystujemy tej pracowni do podejmowania decyzji o izolacji ani leczeniu. Przy realnym podejrzeniu zagrożenia życia w Polsce 112/999 i właściwe procedury, bez opóźniania pomocy dla uzupełnienia dokumentacji.
+
+## 9. H5P — cztery pola odczytu raportu
+
+[Interaktywny H5P do pilotażu](h5p/05_03_cztery_pola_raportu_mikrobiologicznego.h5p) zawiera klikaną infografikę, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela i opis §§7–8. Content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności Moodle. Pakiet nie opisuje wykonywania hodowli, pozyskiwania materiałów ani procedury laboratoryjnej.
+
 ## Bibliografia
 
 1. Miller JM, et al. IDSA/ASM 2024 Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases. Clin Infect Dis. 2024;ciae104. [IDSA](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases).
@@ -95,5 +120,7 @@ Ocena po 0–4 pkt za zgodność danych, rozpoznanie metody, różnicowanie wyni
 3. WHO. Consolidated guidelines on tuberculosis: module 3: diagnosis. 2nd ed. 2026. [WHO](https://www.who.int/publications/i/item/9789240125421).
 4. CDC. Clinical and Laboratory Diagnosis for Tuberculosis. [CDC](https://www.cdc.gov/tb/hcp/testing-diagnosis/clinical-and-laboratory-diagnosis.html).
 5. CDC. Tuberculosis Infection Control. [CDC](https://www.cdc.gov/tb-healthcare-settings/hcp/infection-control/).
+
+6. WHO. [Laboratory Quality Stepwise Implementation: Checklist Information Management](https://extranet.who.int/lqsi/checklist/14), EN; dostęp 27.12.2026. Ponownie odczytano [1].
 
 Źródła sprawdzone 23.12.2026. Materiały fikcyjne; niezależna recenzja kliniczna i import Moodle pozostają otwarte.
