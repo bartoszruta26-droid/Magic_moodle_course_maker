@@ -1,0 +1,71 @@
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_01::Czego dotyczy kierunek proaktywny {
+=Wcześniejsza informacja wobec późniejszego celu#To kierunek od starszego przypisania do nowszego celu.
+~Późniejsza informacja wobec wcześniejszego celu#To odmienny kierunek.
+~Dowolna różnica dwóch liter#Potrzebne są cel i kolejność.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_02::Czego dotyczy kierunek retroaktywny {
+=Późniejsza informacja wobec wcześniejszego celu#To kierunek od nowego przypisania do starszego celu.
+~Wcześniejsza informacja wobec późniejszego celu#To kierunek proaktywny.
+~Każdy pusty wpis#Brak wpisu nie jest konkurencyjnym przypisaniem.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_03::Jaki status ma w1 w katalogu B {
+=P#A pochodzi z L1 przy celu L2.
+~Rk#Kierunek jest odwrotny.
+~Poprawny wobec L2#W L2 jest B.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_04::Jaki status ma w2 w katalogu B {
+=Rk#D pochodzi z L2 przy celu L1.
+~P#Kierunek jest odwrotny.
+~Poprawny wobec obu#W L1 jest C.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_05::Co oznacza zgodny wpis E w w3 {
+=Poprawność wobec obu bez ustalenia źródła#Obie listy mają to samo przypisanie.
+~Dowód użycia L1#Nie można wybrać źródła.
+~Dowód użycia L2#Nie można wybrać źródła.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_06::Co należy zapisać przy w6 bez wskazanego celu {
+=Brak celu i oba możliwe statusy warunkowe#A może być poprawny albo niedocelowy.
+~P zawsze#Zależy od celu.
+~Poprawny zawsze#Zależy od celu.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_07::Który wpis C jest zgodny z kierunkiem Rk przy celu L1 {
+=C3#R pochodzi z późniejszego przypisania.
+~C1#M jest poprawny dla L1.
+~C2#N jest wspólne.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_08::Jak klasyfikujemy d2 bez D2 w bieżącym celu {
+=Brak przypisania docelowego i zgodność z L1#Nie istnieją dwie wartości tego klucza w zadanym modelu.
+~P bez zastrzeżenia#Nie spełnia ograniczonej definicji tego ćwiczenia.
+~Poprawny w L2#L2 nie zawiera D2.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_09::Co jest potrzebne do nazwania kierunku przy E {
+=Jawna kolejność powstania list#Kolejność musi odpowiadać definicji czasu.
+~Tylko kolejność dostarczenia#Nie potwierdzono obu porządków.
+~Tylko liczba kluczy#Liczba nie ustala chronologii.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_10::Jaki kierunek ma wpis E1 przy wariancie E1b {
+=Rk#X jest późniejsza od Y w E1b.
+~P#To wariant wcześniejszej X.
+~Zgodny z celem Y#K odpowiada X niedocelowej.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_11::Jak odróżniamy H i pusty wpis F4 {
+=Inny symbol i brak wpisu#Nie jest to ta sama kategoria danych.
+~Dwa zgodne wpisy konkurencyjne#H nie pasuje do przypisań a pusty wpis nie jest symbolem.
+~Dwie poprawne odpowiedzi#Żadna z tych odpowiedzi nie jest poprawną wartością.
+}
+
+::NATU_FORM_65_01_KIERUNKI_INTERFERENCJI_12::Czego dowodzi zbieżność symbolu z konkurencyjną listą {
+=Formalnej zgodności z niedocelowym przypisaniem#To sprawdzalna własność fikcyjnego wydruku.
+~Rzeczywistej interferencji#Nie badano mechanizmu.
+~Zaburzenia pamięci#Nie badano ludzi.
+}
