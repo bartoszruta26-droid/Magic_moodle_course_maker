@@ -92,6 +92,40 @@ Ostatnie zdanie odnosi się do modelowej rozmowy planowej, nie sytuacji nagłego
 
 Uczestnik przygotowuje fikcyjną notatkę: preferowany język, sposób kontaktu, zgłoszona potrzeba wsparcia, potwierdzony zakres informacji i status dalszego uzgodnienia. Nie dokumentuje domniemanej narodowości, niepełnosprawności ani motywacji osoby. Po dwa punkty za sześć kart i cztery za neutralny zapis. Istniejący H5P pozostaje powiązany z warsztatem, a powyższe dialogi stanowią tekstowe rozszerzenie.
 
+## 7. Pracownia E. Prosty język i komunikat o niepewności
+
+Biegłość w używaniu trudnych słów nie jest tym samym co dobra komunikacja zawodowa. [AHRQ, Communicate Clearly, wydanie trzecie][6] podkreśla znaczenie jasnego, konkretnego przekazu i odpowiednio kwalifikowanej pomocy tłumacza, kiedy rozmowa w danym języku przekracza możliwości pracownika. Nie powinno się ukrywać niepewności za długimi, nieprecyzyjnymi zdaniami. Informacja skierowana do pracownika może różnić się od informacji dla osoby korzystającej z usługi, ale jej sens nie powinien się zmieniać. [AHRQ, Plain Language Words][7] daje przykłady prostszego słownictwa; poniższe dialogi są autorskie i dotyczą organizacji rozmowy, a nie leczenia.
+
+W praktyce komunikacyjnej odróżniamy trzy niezależne kwestie: czy osoba otrzymała wiadomość, czy przekaz został poprawnie zrozumiany oraz czy uzgodniono następny krok. Nie używamy słowa „confirmed”, jeśli potwierdzono tylko dostarczenie informacji. Nie przekazujemy przez tłumacza domniemanej decyzji i nie podajemy informacji medycznych, których sami nie możemy wyjaśnić. Podczas warsztatu wykorzystujemy fikcyjne oznaczenia, a nie dane pacjentów.
+
+### Stacja E1. Zamiana niejasnego komunikatu na jasny
+
+| Sytuacja | Wersja angielska | Polski odpowiednik |
+|---|---|---|
+| Niepewny status | I have not confirmed the appointment time yet. | Nie potwierdziłem/am jeszcze godziny spotkania. |
+| Oczekiwanie na informację | We are waiting for information from the responsible team. | Czekamy na informację od odpowiedzialnego zespołu. |
+| Niejasne słowo | Could you explain what you mean by that word? | Czy może Pan/Pani wyjaśnić znaczenie tego słowa? |
+| Potrzeba wsparcia | I would like to arrange a qualified interpreter. | Chcę zorganizować pomoc wykwalifikowanego tłumacza. |
+| Ustalenie formy przekazu | Would a written explanation be helpful? | Czy wyjaśnienie na piśmie byłoby pomocne? |
+| Ochrona zakresu informacji | I cannot answer that question safely without checking. | Nie mogę bezpiecznie odpowiedzieć bez sprawdzenia informacji. |
+
+Uczestnik odróżnia „appointment” (spotkanie lub umówiona wizyta) od potwierdzenia, że spotkanie się odbyło. W drugiej rundzie odczytuje zdanie angielskie i tłumaczy je na polski, zachowując negację, czas oraz status. Jeśli komunikat nie jest jednoznaczny, zamiast wymyślać rozszerzoną odpowiedź, wskazuje potrzebę wyjaśnienia. Pracownik nie obiecuje terminu, którego nie potwierdził.
+
+### Stacja E2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JL13 | Tłumaczenie pomija słowo „not”. | Zachować negację, zweryfikować sens przed przekazaniem. |
+| JL14 | „We will check” przetłumaczono jako „sprawdziliśmy”. | Zachować rozróżnienie planu i wykonania. |
+| JL15 | Osoba prosi o wyjaśnienie trudnego określenia. | Użyć zrozumiałych słów lub zapewnić właściwą pomoc. |
+| JL16 | Kursant udaje, że zna fachowe słowo. | Przyznać niepewność; nie zgadywać znaczenia. |
+| JL17 | W modelu wersja pisemna nie odpowiada przekazowi ustnemu. | Wskazać rozbieżność i właściwy sposób wyjaśnienia. |
+| JL18 | Osoba w fikcyjnej karcie odmawia dalszej rozmowy planowej. | Uszanować decyzję i nie przedstawiać jej jako zgody. |
+
+### Stacja E3. Kontrola jakości tłumaczenia
+
+Prowadzący ocenia prawidłowość przekazu, negacji, czasu i statusu oraz poszanowanie prywatności. Po dwa punkty za każdą kartę, cztery za poprawne przeformułowanie dwóch komunikatów i dwa za przyznanie granicy umiejętności. Nie stawiamy progów uprawnień klinicznych ani kwalifikacji językowych na podstawie tego warsztatu. H5P pozostaje powiązany z czterema polami komunikacji; nowe dialogi można wykonać tekstowo, ustnie lub z czytnikiem.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej][1], PL.
@@ -101,6 +135,11 @@ Uczestnik przygotowuje fikcyjną notatkę: preferowany język, sposób kontaktu,
 4. RPP. [Prawo pacjenta do godności i intymności][4], PL.
 5. RPP. [Szacunek w komunikacji. Poradnik dobrej komunikacji][5], PL.
 
+6. AHRQ. [Communicate Clearly: Tool 4, wydanie 3][6], EN.
+7. AHRQ. [Plain Language Words][7], EN.
+
+[6]: https://www.ahrq.gov/health-literacy/improve/precautions/tool4.html
+[7]: https://www.ahrq.gov/health-literacy/improve/precautions/tool4e.html
 [4]: https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi
 [5]: https://www.gov.pl/web/rpp/szacunek-w-komunikacji-poradnik-dobrej-komunikacji
 [1]: https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta
