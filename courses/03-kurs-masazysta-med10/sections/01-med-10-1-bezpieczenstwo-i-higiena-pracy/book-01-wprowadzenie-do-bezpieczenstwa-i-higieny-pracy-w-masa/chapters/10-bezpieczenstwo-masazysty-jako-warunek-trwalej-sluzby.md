@@ -90,10 +90,47 @@ Przygotuj jednozdaniową notatkę o nieprawidłowości i jedno zdanie o tym, cze
 
 **[H5P — mapa bezpieczeństwa masażysty](../h5p/1_1_9_mapa_bezpieczenstwa_masazysty.h5p)**: klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz 3 decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela BM1–6. Pakiet content-only, zależności w manifeście; jeszcze bez importu, testu odtwarzania i dostępności Moodle. 
 
+## Pracownia C — audyt stanowiska, przyczyny organizacyjne i weryfikacja poprawy
+
+[EU-OSHA: OiRA](https://osha.europa.eu/pl/tools-and-resources/oira) [4] udostępnia zasoby wspierające ocenę zagrożeń zawodowych. W [opisie procesu oceny ryzyka](https://oira.osha.europa.eu/en/how-carry-out-risk-assessment) [5] uwzględniono także czynności pomocnicze, udział pracowników i kontrolę działań zapobiegawczych. Wykorzystujemy ten sposób uporządkowania informacji w modelowym gabinecie. Nie przeprowadzamy rzeczywistej oceny BHP, nie kontrolujemy instalacji elektrycznej, nie badamy ciała pracownika ani nie sprawdzamy bezpieczeństwa sprzętu na człowieku. Obowiązujące krajowe wymagania i ocenę techniczną weryfikują osoby właściwe.
+
+### Stacja C1. Mapa opisu stanowiska
+
+Prowadzący przygotowuje plan fikcyjnego gabinetu bez danych adresowych. Zaznacza strefę przeznaczoną do pracy, ciąg komunikacyjny, miejsce przygotowania wyposażenia, miejsce prowadzenia dokumentacji i pomieszczenie pomocnicze. Zadanie nie polega na obliczaniu bezpiecznej odległości lub ustawianiu sprzętu medycznego. Zespół ma wykryć luki w opisie przygotowania stanowiska, a następnie zapisać, kto odpowiada za ich sprawdzenie.
+
+| Obszar | Brak w opisie | Przykładowy następny krok organizacyjny |
+|---|---|---|
+| Ciąg komunikacyjny | Nie potwierdzono swobodnego przejścia. | Zgłosić potrzebę weryfikacji warunków przed korzystaniem ze stanowiska. |
+| Wyposażenie | Brak informacji o zgłoszonej usterce. | Potwierdzić status z odpowiedzialną osobą; nie używać niesprawnego sprzętu. |
+| Przygotowanie | Grafik nie obejmuje czynności pomocniczych. | Urealnić plan z uwzględnieniem rzeczywistych obowiązków. |
+| Dokumentacja | Brak możliwości poufnego zgłoszenia problemu. | Wskazać odpowiedzialny, dostępny kanał. |
+| Wsparcie | Nie ustalono, co robić w sytuacji braku właściwych zasobów. | Wyjaśnić zakres odpowiedzialności i drogę uzyskania pomocy. |
+
+Przy każdej karcie odróżnij obserwację od założenia. „Nie potwierdzono sprawności” nie oznacza „sprawne”, ale też nie dowodzi konkretnej usterki. Przy realnym podejrzeniu zagrożenia nie wykonuj czynności wymagającej danego sprzętu do czasu właściwej weryfikacji. Przedstaw modelowy rejestr: zgłoszenie, właściwa osoba, uzgodniony krok, status i sposób potwierdzenia rezultatu.
+
+### Stacja C2. Presja czasu i warunki psychospołeczne
+
+[EU-OSHA: Zagrożenia psychospołeczne i zdrowie psychiczne w miejscu pracy](https://osha.europa.eu/pl/themes/psychosocial-risks-and-mental-health) [6] wiąże ryzyko nie tylko z charakterem zadania, lecz także z organizacją pracy, jasnością ról, zakresem wymagań i dostępem do wsparcia. W fikcyjnym gabinecie jedna osoba otrzymuje sprzeczne polecenia: ma skrócić przygotowanie stanowiska, a zarazem odpowiada za pełną dokumentację. Celem grupy jest przeformułowanie grafiku i odpowiedzialności, nie określanie stanu psychicznego pracownika. Nie próbujemy diagnozować wypalenia, nie pytamy uczestników o ich zdrowie ani o relacje z rzeczywistym pracodawcą.
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| BM7 | Zgłoszenie niespójnego grafiku uznano za niechęć do pracy. | Sprawdzić warunki i wymagania, bez przypisywania motywacji. |
+| BM8 | Zaplanowano korektę, ale opisano ją jako zrealizowaną. | Oddzielić plan i potwierdzony rezultat. |
+| BM9 | Pracownicy nie mają dostępu do informacji potrzebnej do bezpiecznej pracy. | Zapewnić właściwy kanał informacji i odpowiedzialność organizacyjną. |
+| BM10 | Zdarzenie bez urazu zostało pominięte jako nieistotne. | Odnotować zagrożenie i skierować do właściwej weryfikacji zgodnie z procedurą. |
+| BM11 | Ocena ma polegać na demonstracji ryzykownego ruchu na uczestniku. | Zrezygnować z ekspozycji; analizować opis stanowiska. |
+| BM12 | Brak odpowiedzi osoby odpowiedzialnej potraktowano jako usunięcie usterki. | Zachować status oczekujący, nie ogłaszać potwierdzonego bezpieczeństwa. |
+
+W rejestrze ośmiu fikcyjnych zgłoszeń trzy mają potwierdzoną realizację korekty, cztery pozostają w toku, jedno nie ma statusu. 3/8 = 37,5% oznacza odsetek potwierdzonych korekt, a 7/8 = 87,5% odsetek zgłoszeń z opisanym statusem. Nie jest to miara liczby wypadków ani zdrowia pracowników. Jeżeli po ponownej kontroli jedna sprawa przechodzi ze statusu „w toku” do „potwierdzono”, wynik wynosi 4/8 = 50%, natomiast kompletność statusu się nie zmienia. Punktujemy rozróżnienie informacji i wyników, nie zdolność do pracy.
+
 ## Źródła
 
 1. MEN. [Informator o zawodzie Technik masażysta 325402](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
 2. EU-OSHA. [Musculoskeletal disorders](https://osha.europa.eu/en/themes/musculoskeletal-disorders), EN.
 3. CIOP-PIB. [Zapobieganie dolegliwościom układu mięśniowo-szkieletowego](https://www.ciop.pl/CIOPPortalWAR/appmanager/ciop/pl?_nfpb=true&_pageLabel=P30001831335539182278&html_klucz=19558&html_klucz_spis=&html_tresc_id=23666&html_tresc_root_id=23201), PL. Odsyłacze odczytano 27.12.2026. Bez reprodukcji grafik; recenzja BHP i pilotaż Moodle pozostają otwarte.
+
+4. EU-OSHA. [OiRA: ocena ryzyka zawodowego](https://osha.europa.eu/pl/tools-and-resources/oira), PL.
+5. OiRA. [How to carry out a risk assessment](https://oira.osha.europa.eu/en/how-carry-out-risk-assessment), EN.
+6. EU-OSHA. [Zagrożenia psychospołeczne i zdrowie psychiczne w miejscu pracy](https://osha.europa.eu/pl/themes/psychosocial-risks-and-mental-health), PL. Odsyłacze odczytano 27.12.2026; bez reprodukcji.
 
 <!-- subch-v2 -->
