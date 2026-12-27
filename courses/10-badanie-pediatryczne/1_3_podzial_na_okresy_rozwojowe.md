@@ -153,6 +153,29 @@ Na 24 fikcyjnych kartach edukacyjnych 18 ma opis preferencji komunikacyjnej, 16 
 Ocenianie: 12 punktów za karty, cztery za konstrukcję dwóch wersji polecenia i cztery za interpretację kompletności. Błędem krytycznym jest utożsamienie wieku z kompetencją lub przymuszanie do odpowiedzi. Pakiet H5P czterech pól zachowano bez zmian; te stacje uzupełniają go tekstowo. Recenzja pediatryczna, prawna i testy dostępności pozostają otwarte.
 
 
+## F. Pracownia przejść między kategoriami i ciągłości opieki
+
+Kategorie statystyczne stosowane do opisu młodych osób mogą się nakładać. [WHO SEARO, Adolescent health](https://www.who.int/southeastasia/health-topics/adolescent-health/) [8] wyróżnia nastolatków (10–19 lat), młodzież w znaczeniu *youth* (15–24 lata) i szerszą kategorię *young people* (10–24 lata). Terminy angielskie przytaczamy w celu porównania zakresów; nie są uniwersalną definicją języka polskiego ani przepisem prawa. [NICE NG43](https://www.nice.org.uk/guidance/ng43/resources/transition-from-childrens-to-adults-services-for-young-people-using-health-or-social-care-services-1837451149765#page=8) [9] dotyczy brytyjskiego kontekstu przejścia między świadczeniami dla dzieci i dorosłych. W planowaniu akcentuje potrzeby i etap rozwoju, a nie wyłącznie sztywną granicę wieku. Nie wolno przenosić tej wytycznej mechanicznie na polskie zasady dostępu do świadczeń ani wydawać decyzji o przekazaniu konkretnej osoby.
+
+### Stacja F1. Nakładające się grupy
+
+W modelowym zbiorze 30 kart wszystkie osoby mają wiek w granicach 10–24 ukończonych lat: osiem kart 10–14, jedenaście 15–19, jedenaście 20–24. Kategoria adolescent obejmuje 19/30 (63,3%), youth 22/30 (73,3%). Jedenaście kart należy do obu kategorii. Suma 19 + 22 = 41 nie jest liczbą osób; po odjęciu części wspólnej pozostaje 30. W ćwiczeniu nie ma rzeczywistych danych osobowych. Uczestnik wyjaśnia, dlaczego poprawny udział w dwóch nakładających się grupach może łącznie przekraczać 100%.
+
+### Stacja F2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PR19 | Osoba na karcie ma 17 lat. | Należy do obydwu kategorii WHO; nie wnioskuj o uprawnieniach. |
+| PR20 | Na karcie zapisano 24 lata. | W modelu youth i young people, nie adolescent. |
+| PR21 | Sumowanie grup daje więcej niż osób. | Ustal część wspólną, nie podwajaj liczebności. |
+| PR22 | Zmianę kategorii potraktowano jako automatyczne przekazanie opieki. | Odróżnij statystykę od organizacji i potwierdzonych ustaleń. |
+| PR23 | Plan kontaktu istnieje, brak potwierdzenia jego przejęcia. | Rozdziel plan i rzeczywistą odpowiedzialność. |
+| PR24 | Osoba prosi o inną formę informacji przy zmianie opieki. | Uwzględnij potrzebę, nie oceniaj dojrzałości z samego wieku. |
+
+### Stacja F3. Model ciągłości kontaktu
+
+Dwie fikcyjne jednostki posiadają odrębne notatki. Jedna dokumentuje plan przejścia, druga nie zawiera potwierdzenia nowego kontaktu. W pracowni uczestnik tworzy trzy rubryki: ustalony krok, odpowiedzialna rola, potwierdzony status. Jeżeli którejś informacji brakuje, oznacza ją jako nieustaloną. W rzeczywistej opiece należy stosować właściwe przepisy i lokalne ustalenia; nie wolno wstrzymywać pilnej pomocy dla planowanego kontaktu. Oceniamy model dokumentacji, nie gotowość dziecka do samodzielności. Przejście organizacyjne wymaga odpowiedzialnego przekazu i odpowiednio dostępnej informacji, a nie wyłącznie nowej etykiety wieku. W dodatkowym zadaniu prowadzący prosi o wyjaśnienie, kto powinien potwierdzić uzgodniony kontakt, gdzie odnotowano datę i jak oznaczyć brak potwierdzenia. Uczestnik nie przypisuje wskazanej roli bez źródła ani nie ustala terminów świadczeń. H5P czterech pól zachowano, nowe karty wzbogacają alternatywę tekstową.
+
 ## Źródła
 
 1. WHO Regional Office for Eastern Mediterranean. [Child and adolescent health in humanitarian settings: operational guide](https://applications.emro.who.int/docs/9789290228172-eng.pdf#page=18), EN; definicje grup dla celu tego dokumentu.
@@ -164,5 +187,8 @@ Ocenianie: 12 punktów za karty, cztery za konstrukcję dwóch wersji polecenia 
 6. WHO. [Growth reference data for 5–19 years](https://www.who.int/tools/growth-reference-data-for-5to19-years), EN; zakresy 0–60 i 61–228 miesięcy.
 
 7. NICE. [Babies, children and young people's experience of healthcare (NG204)](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN, 2021; zalecenia 1.2, 1.4; odsyłacz, nie reprodukcja.
+
+8. WHO SEARO. [Adolescent health](https://www.who.int/southeastasia/health-topics/adolescent-health/), EN, nakładające się kategorie wieku.
+9. NICE. [NG43 Transition from children’s to adults’ services](https://www.nice.org.uk/guidance/ng43/resources/transition-from-childrens-to-adults-services-for-young-people-using-health-or-social-care-services-1837451149765#page=8), EN, 1.2.3–1.2.5; kontekst brytyjski.
 
 Źródła odczytano 27.12.2026. Odsyłacze bez reprodukcji grafik i tabel. Materiał do recenzji klinicznej i pilotażu Moodle.
