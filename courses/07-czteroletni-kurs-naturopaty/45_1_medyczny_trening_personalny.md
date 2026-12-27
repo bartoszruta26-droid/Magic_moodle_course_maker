@@ -90,6 +90,43 @@ Uczestnik przygotowuje neutralną notatkę o ograniczeniu danych i wskazuje, kt�
 
 [Interaktywny H5P do pilotażu](h5p/45_01_cel_plan_zapis_przeglad.h5p) zawiera klikaną infografikę, cztery ręcznie wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy pytania decyzyjne z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabele i opis §§7–8. Pakiet nie przedstawia instrukcji treningu, nie kwalifikuje do wysiłku. Content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu, testu odtwarzania i dostępności w Moodle. 
 
+## 10. Pracownia F — informacja dostępna i sprawdzenie zrozumienia
+
+W [AHRQ Teach-Back, narzędzie 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html) [7] sprawdzanie zrozumienia polega na zweryfikowaniu, czy sposób objaśnienia umożliwia odbiorcy samodzielne przedstawienie informacji. Nie jest egzaminem z inteligencji ani oceną pacjenta. Na potrzeby kursu stosujemy je wyłącznie do fikcyjnych ustaleń organizacyjnych, bez instruktażu ruchowego, modyfikacji leków lub planu klinicznego.
+
+### Przygotowanie przykładowego komunikatu
+
+Zespół dydaktyczny otrzymuje fikcyjny dokument R: „spotkanie informacyjne w sali B, poniedziałek, godzina 14:00; plan kliniczny omawia uprawniona osoba; w razie potrzeby można poprosić o dostępny format informacji”. Zadanie polega na przekazaniu dokładnie tych trzech informacji, bez dopisywania zaleceń treningowych. Podziel dokument na krótkie części, zapytaj odbiorcę, jaki format jest dla niego najwygodniejszy, a następnie zaproś go do przedstawienia ustalenia własnymi słowami. Można wykorzystać kartę papierową, większą czcionkę, tekst do odczytu lub zapis w wybranym języku. Nie zakładamy automatycznie, że każdy potrzebuje tego samego rozwiązania.
+
+Fikcyjna odpowiedź: „Spotkanie o czternastej; rozumiem, że mam już rozpocząć plan”. Prowadzący rozpoznaje brak rozróżnienia między spotkaniem informacyjnym i rozpoczęciem właściwego planu. Poprawia **własne** wyjaśnienie i ponownie pyta o ustalenia, nie przypisuje winy odbiorcy. W praktyce klinicznej brak jasności dotyczący planu powinien zostać wyjaśniony z właściwym specjalistą, a nie uzupełniony domysłem.
+
+| Karta | Bariera w fikcyjnym modelu | Adekwatna odpowiedź organizacyjna |
+|---|---|---|
+| TP7 | Plik jest dostępny wyłącznie jako niewyraźny skan. | Przygotować czytelny odpowiednik tekstowy oraz sprawdzić zgodność treści. |
+| TP8 | Osoba zgłasza potrzebę komunikacji w innym języku. | Uzgodnić odpowiednie wsparcie językowe, nie zgadywać znaczenia ważnych informacji. |
+| TP9 | Potwierdzono godzinę, ale pomylono charakter spotkania. | Doprecyzować cel i poprosić o ponowne przedstawienie informacji. |
+| TP10 | Osoba preferuje tekst zamiast nagrania audio. | Zapewnić dostępny format bez uzależniania pomocy od wyboru kanału. |
+| TP11 | Do organizacyjnego formularza wpisano zbędne dane zdrowotne. | Ograniczyć zakres do potrzeb zadania; nie udostępniać danych nieuprawnionym. |
+| TP12 | Poprawną parafrazę uznano za zgodę na rozpoczęcie wysiłku. | Oddzielić zrozumienie informacji od zgody i oceny klinicznej. |
+
+## 11. Pracownia G — kontrola jakości przekazania informacji
+
+W [AHRQ: Teach-Back Method Poster](https://www.ahrq.gov/health-literacy/improve/precautions/tool5a.html) [8] znajduje się wizualna pomoc opisująca powtarzalny cykl objaśniania. Uczestnik może przeczytać angielski opis źródłowy, porównać go z własną polską kartą i sprawdzić, czy korekta następuje po wykryciu niejasności. Odsyłamy do oficjalnej strony, nie kopiujemy grafiki ani nie deklarujemy prawa ponownego hostowania.
+
+```mermaid
+flowchart TD
+  A[Ustal dogodny format] --> B[Przekaż krótką informację organizacyjną]
+  B --> C[Poproś o przedstawienie własnymi słowami]
+  C --> D{Czy sens jest zgodny?}
+  D -->|Nie| E[Popraw własne objaśnienie]
+  E --> C
+  D -->|Tak| F[Zapisz zakres zrozumienia, bez wniosków klinicznych]
+```
+
+Alternatywa tekstowa: wybierz format, przekaż informację, sprawdź sens parafrazy, popraw niejasność, zarejestruj wyłącznie potwierdzony zakres.
+
+W fikcyjnym audycie dziesięciu kart organizacyjnych osiem zawiera potwierdzenie rozumienia terminu, sześć potwierdzenie rozumienia celu spotkania, a pięć zawiera oba potwierdzenia. Udziały to odpowiednio 80%, 60% i 50%; co najmniej jedno potwierdzenie ma 8+6−5 = 9 kart (90%). Nie są to dane rzeczywistych osób, nie oznaczają zgodności klinicznej ani efektywności treningu. Oceniamy dokumentację: poprawność obliczenia, odróżnienie braków od negatywnych odpowiedzi oraz bezpieczeństwo komunikacji. Brak potwierdzenia wymaga wyjaśnienia, nie automatycznego zakwalifikowania osoby.
+
 ## Bibliografia
 
 1. Ministerstwo Zdrowia. Prawo wykonywania zawodu – fizjoterapeuci. https://www.gov.pl/web/zdrowie/prawo-wykonywania-zawodu-fizjoterapeuci
@@ -99,5 +136,8 @@ Uczestnik przygotowuje neutralną notatkę o ograniczeniu danych i wskazuje, kt�
 
 5. WHO. [Rehabilitation – questions and answers](https://www.who.int/news-room/questions-and-answers/item/rehabilitation), EN.
 6. WHO. [Rehabilitation Competency Framework](https://iris.who.int/bitstream/handle/10665/338782/9789240008281-eng.pdf?sequence=1#page=21), EN.
+
+7. AHRQ. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN, wyd. 3.
+8. AHRQ. [The Teach-Back Method Poster](https://www.ahrq.gov/health-literacy/improve/precautions/tool5a.html), EN, 2024.
 
 Źródła sprawdzono 24.12.2026; nowe odsyłacze odczytano 27.12.2026. Materiał czteroletniego kursu do niezależnej recenzji klinicznej i próbnego importu Moodle.
