@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_01::P zawiera trzy jawne pola. Co opisuje? {
+=Pełny stan swojej rundy#Zakres obejmuje wszystkie pola tej rundy.
+~Historię wszystkich rund#Historia wymaga innych informacji.
+~Wyłącznie zmiany#P nie zawiera listy zmian.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_02::Z wskazuje B Y do X, wcześniejszy stan nieznany. {
+=B kończy w X, reszta nieustalona#Jawny wynik dla B.
+~Wszystkie pola X#Pozostałe nie opisane.
+~B pozostaje Y#Z podaje zmianę.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_03::Brak kartki. {
+=Nie ustalono zmiany ani niezmienności#Brak wiadomości nie jest N.
+~Niczego nie zmieniono#Brak obserwacji.
+~Wszystkie wartości X#Nie dopisuj danych.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_04::P0 i P3 identyczne. {
+=Dwie znane rundy, historia nieustalona#Możliwe różne historie.
+~Przez cały czas identyczne#Nie obserwowano przerwy.
+~Pośrodku wszystkie inne#Nie wiadomo.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_05::N2 mówi, że A2 takie jak A1, A1 nieznane. {
+=Znana relacja, wartość nieznana#Równość nie określa figury.
+~A2 jest X#Brak odniesienia.
+~A2 musi być inna#N oznacza niezmienność.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_06::Z3 jawnie mówi A Y do Z. {
+=A2 Y i A3 Z w modelu#Dwa wskazane punkty odniesienia.
+~A1 Y#Wcześniejsza runda nie opisana.
+~B3 Z#Dotyczy A.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_07::Z3 jest informacją częściową o B. {
+=Nie rozstrzyga pozostałych pól#Zakres częściowy.
+~Inne pola z pewnością niezmienne#Brak pełnej listy zmian.
+~Wszystkie pola opisane#Nie jest pełnym obrazem.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_08::Z3 otrzymano przed Z1. {
+=Numer rundy nadal określa opisaną rundę#Odbiór i runda to różne porządki.
+~Z3 dotyczy rundy 1#Nie zmieniaj etykiety.
+~Z1 nigdy nie istniało#Można otrzymać później.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_09::Po późniejszej kartce znamy wcześniejszy stan. {
+=Wcześniej mógł być nieustalony#Wiedza może się zmienić.
+~Wcześniej zawsze znany#Nie antydatować wiedzy.
+~Kartka zmienia historyczną tablicę#Zmienia się opis, nie historia.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_10::Dwa P1 różnią się w A. {
+=Zapisz konflikt deklaracji#Brak przesłanki wyboru.
+~Wybierz nowszą bez danych#Nie podano kolejności sporządzenia.
+~Przypisz winę nadawcy#Nie znamy przyczyny.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_11::Z2 pasuje do jednej wersji P1. {
+=Warunkowa zgodność jeśli Z2 poprawna#Zgodność nie jest ustaleniem przyczyny.
+~Dowód winy drugiej osoby#Brak takich danych.
+~Obie wersje identyczne#A się różni.
+}
+
+::NEURO_12_07_FORM_OBRAZ_ZMIANA_12::P4 uzasadnia pełny opis po luce. {
+=Nie rozstrzyga historii w luce#Pełny obraz dotyczy własnej rundy.
+~Uzupełnia wszystkie wcześniejsze rundy#Nie rekonstruuje przeszłości.
+~Nie opisuje żadnego pola#P4 obejmuje wszystkie pola.
+}
