@@ -365,6 +365,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Próby ruchów seryjnych i ocena zmniejszania amplitudy
 
 ### 4.10. Skale i narzędzia oceny motorycznej
+- [Warsztat odrębnych wyników MDS-UPDRS](4_10_skale_i_narzedzia_oceny_motorycznej.md) · [H5P](h5p/04_10_cztery_pola_wyniku_skali.h5p)
 - Skala Lovetta
 - MRC Muscle Strength Scale
 - MDS-UPDRS – zakres zastosowania

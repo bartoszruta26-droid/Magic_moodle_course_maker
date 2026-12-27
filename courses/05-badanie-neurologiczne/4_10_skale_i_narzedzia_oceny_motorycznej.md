@@ -1150,3 +1150,30 @@ Dobór, wykonanie i interpretacja narzędzi muszą odpowiadać kwalifikacjom oso
 
 Wynik skali jest jednym z elementów obrazu klinicznego. Nie zastępuje wywiadu, pełnego badania neurologicznego, diagnostyki różnicowej ani decyzji uprawnionego lekarza. W razie objawów alarmowych priorytetem pozostaje szybka ocena i bezpieczeństwo pacjenta, a nie dokończenie formularza.
 
+
+
+## 25. Warsztat: odrębne wyniki części MDS-UPDRS
+
+W badaniu Goetza i wsp. z 2023 r. [16] na 7466 pełnych ocenach sprawdzono, czy łączenie części III z innymi częściami MDS-UPDRS daje uzasadniony klinimetrycznie wynik. Nie potwierdzono trafności takiej agregacji. Interpretowanie części razem w sensie klinicznym nie jest równoznaczne z arytmetycznym dodawaniem wyniku części III do pozostałych. Należy zachować odrębne wyniki, ich kontekst oraz wersję narzędzia. Oficjalna strona [MDS][17] wskazuje potrzebę uzyskania właściwych pozwoleń na użycie skal. Nie zamieszczamy formularza, pozycji testowych, tłumaczenia ani odtworzonego mechanizmu punktacji. Warsztat nie wymaga wykonania skali.
+
+### 25.1. Stacja interpretacji dokumentów
+
+Prowadzący przekazuje modelowe rekordy, w których zapisano symbole A, B i C zamiast rzeczywistych punktów. Zadanie polega na ocenie, czy opis wskazuje tę samą część narzędzia, warunki badania i zakres informacji. Jeśli porównywane rekordy dotyczą innych części, nie tworzymy ich sumy ani nie wnioskujemy o zmianie jednego konstruktu. Zapis o niepełnej ocenie nie jest wynikiem zerowym. Zmiana warunków może ograniczać porównywalność, nie dowodzi zmiany klinicznej.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SN1 | Wynik części III dodano do innej części jako wspólną miarę. | Nie przedstawiać takiej sumy jako zwalidowanego wyniku. |
+| SN2 | Różne części opisano tym samym skrótem bez oznaczenia. | Zachować odrębność i wskazać brak identyfikacji. |
+| SN3 | Brakujący rekord części wpisano jako zero. | Rozróżnić brak danych od uzyskanego wyniku. |
+| SN4 | Dwie wersje dokumentacji różnią się językiem i warunkami badania. | Oznaczyć ograniczenia porównania. |
+| SN5 | Z samego wyniku wyprowadzono pewne rozpoznanie. | Przywrócić właściwe granice interpretacji. |
+| SN6 | Projekt kursu zawiera propozycję skopiowania formularza MDS bez sprawdzenia licencji. | Nie kopiować; uwzględnić warunki wydawcy i właściwą zgodę. |
+
+Po dwa punkty za każdą kartę, dodatkowe cztery za uzasadnienie różnicy między interpretacją równoległą a sumowaniem. Nie ocenia się osób i nie wykonuje testów. [H5P: cztery pola wyniku skali](h5p/04_10_cztery_pola_wyniku_skali.h5p) — hotspoty, porównanie obrazów, autorski GIF oraz trzy pytania decyzyjne, nie formularz MDS. Alternatywa: tabela SN1–6. Import i renderowanie w Moodle pozostają otwarte.
+
+16. Goetz CG, Choi D, Guo Y, et al. It Is as It Was: MDS-UPDRS Part III Scores Cannot Be Combined with Other Parts to Give a Valid Sum. Mov Disord. 2023;38(2):342–347. [DOI 10.1002/mds.29279](https://doi.org/10.1002/mds.29279).
+17. International Parkinson and Movement Disorder Society. [MDS-UPDRS — zasady dostępu i użycia](https://www.movementdisorders.org/MDS/MDS-Rating-Scales/MDS-Unified-Parkinsons-Disease-Rating-Scale-MDS-UPDRS.htm). [Formularz pozwolenia](https://mds.movementdisorders.org/publications/rating_scales/request_form.php).
+[16]: https://pubmed.ncbi.nlm.nih.gov/36480107/
+[17]: https://www.movementdisorders.org/MDS/MDS-Rating-Scales/MDS-Unified-Parkinsons-Disease-Rating-Scale-MDS-UPDRS.htm
+
+Odczyt 27.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja neurologiczna i metodologiczna pozostaje otwarta.
