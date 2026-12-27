@@ -79,6 +79,41 @@ Opis: pierwszeństwo ma stan osoby, nie oczekiwanie na wynik. Przy ciężkim pog
 
 Pięć kryteriów po 0–4 pkt: rozróżnienie pojęć, jakość raportu, obliczenia, właściwe przekazanie i zasady bezpieczeństwa. Próg 16/20 bez błędu krytycznego. Błędy krytyczne to samodzielny dobór leku, wykonywanie nieautoryzowanych badań biologicznych, ignorowanie zagrożenia i ujawnienie rzeczywistych danych zdrowotnych.
 
+## 7.1. Warsztat D – zakres porównania i cztery mianowniki
+
+W modelowych badaniach nad trafnością testów trzeba odróżnić wynik ocenianej metody od niezależnego statusu w standardzie odniesienia. [FDA: Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) [7] omawia różnicę między miarami trafności względem standardu odniesienia a miarami zgodności metod. Samo porównanie dwóch wyników nie pozwala ustalić, który z nich odzwierciedla rzeczywisty stan. Na zajęciach stosujemy abstrakcyjny stan X oraz całkowicie wymyślone liczby, bez pracy z materiałem biologicznym i bez przypisywania wyniku do osoby.
+
+### Stacja D1. Tabela dwóch populacji
+
+Przyjmijmy, że w modelu A występuje 100 osób ze stanem X i 900 bez stanu X. Wyniki tworzą tabelę:
+
+| Wynik fikcyjnego testu | Stan X obecny | Stan X nieobecny | Razem |
+|---|---:|---:|---:|
+| Dodatni | 90 (TP) | 90 (FP) | 180 |
+| Ujemny | 10 (FN) | 810 (TN) | 820 |
+| Razem | 100 | 900 | 1000 |
+
+Czułość wynosi 90/100 = 90%, a swoistość 810/900 = 90%. Wśród 180 wyników dodatnich 90 przypada na osoby ze stanem X, dlatego dodatnia wartość predykcyjna (PPV) wynosi 50%. Wśród 820 wyników ujemnych 810 przypada na osoby bez X, dlatego ujemna wartość predykcyjna (NPV) wynosi około 98,8%. To cztery różne mianowniki. Zauważ, że zgodność 900/1000 = 90% nie jest tożsama z PPV.
+
+W modelu B zmieniamy udział stanu X na 500/1000 przy tych samych hipotetycznych czułości i swoistości. Wtedy TP = 450, FN = 50, FP = 50, TN = 450. Zarówno PPV, jak i NPV wynoszą 90%. Różnica między modelami ilustruje zależność wartości predykcyjnych od udziału badanego stanu przy ustalonych parametrach. Nie jest przewidywaniem dla rzeczywistej populacji ani gwarancją, że parametry badanego testu pozostaną stałe przy innej grupie. W studiach empirycznych miary mogą się zmieniać również wraz z doborem uczestników, kontekstem i sposobem ustalenia standardu odniesienia.
+
+Zadanie dla pary: jedna osoba podaje nazwę miary, druga wskazuje właściwy mianownik. Następnie zamieniają się rolami. Przy odpowiedzi wymagaj podania ułamka przed zaokrągleniem procentu. Nie ćwicz na przykładowym prawdziwym wyniku pacjenta i nie ustalaj wskazań do terapii.
+
+### Stacja D2. Sprawdzenie opisu wersji, zakresu i niepewności
+
+[CDC](https://www.cdc.gov/parasites/testing-diagnosis/index.html) [3] objaśnia, że diagnostyka pasożytnicza zależy od kontekstu i rodzaju testu, a nie wszystkie zakażenia można wykryć jednym badaniem. Strona [EUCAST: Clinical Breakpoint Tables](https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/) [8] wskazuje aktualną dla 27.12.2026 wersję tabeli 16.1 (24 czerwca–31 grudnia 2026). Historyczny raport może odwoływać się do wcześniejszej wersji. Nie należy samodzielnie przeklasyfikowywać wyników ani wybierać leczenia na podstawie tabeli; w ćwiczeniu sprawdzamy tylko metadane. Od 2027 należy ponownie sprawdzić właściwą wersję i daty.
+
+| Karta | Modelowy błąd | Prawidłowa odpowiedź |
+|---|---|---|
+| MD1 | Czułość obliczono jako 90/180. | To PPV; mianownik czułości wynosi 100. |
+| MD2 | Swoistość obliczono jako 810/820. | To NPV; mianownik swoistości wynosi 900. |
+| MD3 | Oba modele mają tę samą czułość, więc założono identyczne PPV. | 50% i 90% różnią się przy odmiennym udziale X. |
+| MD4 | Zgodność dwóch metod bez standardu odniesienia nazwano pewną czułością. | Nie zastępować miar trafności miarami zgodności. |
+| MD5 | Brak wersji kryteriów w fikcyjnym raporcie S/I/R. | Zaznaczyć lukę metadanych i przekazać pytanie właściwemu personelowi. |
+| MD6 | Reklama twierdzi, że jeden ujemny test wyklucza wszystkie pasożyty. | Rozpoznać ograniczenie zakresu, nie wyciągać wniosku o zdrowiu osoby. |
+
+**[H5P — cztery pola tabeli 2×2](h5p/11_01_cztery_pola_tabeli_2x2.h5p)**: interaktywna infografika TP/FP/FN/TN, cztery wybierane etapy pojęciowe, autorska animacja GIF 4 klatki (3,2 s), trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela modelu A i rozwiązania. Pakiet content-only; sprawdzenie struktury, zapis pliku i odczyt nie zastępują pilotażu w Moodle. Model nie jest walidacją rzeczywistego testu ani narzędziem decyzji klinicznej.
+
 ## 8. Bibliografia (Vancouver)
 
 1. IDSA; ASM. Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update. Clin Infect Dis. 2024;ciae104. https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/
@@ -88,4 +123,7 @@ Pięć kryteriów po 0–4 pkt: rozróżnienie pojęć, jakość raportu, oblicz
 5. CDC. Standard Precautions for All Patient Care. https://www.cdc.gov/infection-control/hcp/basics/standard-precautions.html
 6. WHO. Sepsis [Internet]. https://www.who.int/news-room/fact-sheets/detail/sepsis/
 
-Źródła sprawdzono 24.12.2026. Materiał do recenzji oraz próbnego importu Moodle. Nie wykonano żadnych operacji laboratoryjnych na materiale biologicznym.
+7. FDA. Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests. 2007. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda
+8. EUCAST. Clinical Breakpoint Tables; v16.1, 2026. https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/
+
+Źródła wcześniejsze sprawdzono 24.12.2026; nowe odsyłacze oraz CDC i EUCAST 27.12.2026. Publiczne linki, bez reprodukcji. Materiał do recenzji oraz próbnego importu Moodle. Nie wykonano żadnych operacji laboratoryjnych na materiale biologicznym.
