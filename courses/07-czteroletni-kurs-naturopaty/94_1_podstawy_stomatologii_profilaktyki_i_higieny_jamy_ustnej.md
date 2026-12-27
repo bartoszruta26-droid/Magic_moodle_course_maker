@@ -58,7 +58,34 @@ Opis alternatywny: zagrożenie drożności dróg oddechowych wymaga natychmiasto
 
 Karta: potrzeby, zgłoszone objawy, źródło informacji, plan edukacyjny, bariery i właściwa ścieżka konsultacji. Przyznaj po 0–2 pkt za profilaktykę, poprawność obliczeń, rozróżnienie edukacji i leczenia, rozpoznanie pilności i szacunek dla autonomii. Próg 8/10. Pominięcie zagrożenia albo proponowanie zabiegów bez uprawnień wymaga powtórzenia ćwiczenia.
 
-## 8. Bibliografia (Vancouver)
+## 8. Pracownia D — czytanie etykiety, cel edukacji i dostępność
+
+[WHO: Oral health](https://www.who.int/news-room/fact-sheets/detail/oral-health) [1] opisuje zarówno rolę profilaktyki, jak i znaczenie nierówności w dostępie do właściwej opieki. W [WHO: Sugars and dental caries](https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries/) [2] podkreślono wpływ cukrów wolnych, ekspozycji na fluor i higieny na ryzyko próchnicy. Nie sprowadzamy problemów jamy ustnej do charakteru czy dyscypliny osoby. Praktyczne zadanie polega na przygotowaniu materiału, który może być zrozumiały i dostępny, ale nie zastępuje konsultacji dentystycznej.
+
+Model etykiety szkoleniowej A zawiera informację „cukry: 12 g na 100 g produktu; porcja: 40 g”. W porcji występuje 12 × 0,4 = 4,8 g cukrów ogółem. Nie wiadomo, jaka część to cukry wolne. Etykieta B opisuje stężenie umownego składnika w ppm. Uczestnik wyjaśnia, że w modelu udziału masowego 1000 ppm odpowiada 1000/1000000 = 0,001, czyli 0,1%; nie jest to ilość przyjętego składnika ani instrukcja dawkowania produktu. O wyborze właściwych preparatów dla konkretnych osób i dzieci decydują odpowiednie zalecenia oraz konsultacja. Nie wykonujemy żadnych obliczeń dawek, połykania ani rzeczywistych badań.
+
+### Karta rozmowy edukacyjnej
+
+Zapisz cztery pola: potrzebę podaną przez osobę, odczyt konkretnej informacji na etykiecie, barierę dostępu do profilaktyki i odpowiednią ścieżkę konsultacji. Zamiast przypisywać osobie zaniedbanie, zapytaj, czy materiał jest czytelny, czy dostępna jest wizyta u stomatologa i czy potrzebne jest wsparcie. W rzeczywistej sytuacji objawu alarmowego nie przedłużaj rozmowy o profilaktyce.
+
+| Karta | Fikcyjna informacja | Weryfikacja |
+|---|---|---|
+| UJ1 | Wartość na 100 g uznano za wartość na porcję 40 g. | Przelicz jednostki, nie twórz jadłospisu. |
+| UJ2 | Wszystkie cukry ogółem nazwano cukrami wolnymi. | Nie utożsamiać kategorii bez danych o składzie. |
+| UJ3 | Stężenie w ppm określono jako przyjętą dawkę. | Rozróżnić stężenie i ilość; nie ustalać dawkowania. |
+| UJ4 | Brak wizyty dentystycznej przypisano brakowi chęci. | Ustalić bariery, nie przypisywać motywacji. |
+| UJ5 | Narastający duży obrzęk i trudność oddychania uznano za temat profilaktyki. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc 112/999. |
+| UJ6 | Utrzymująca się zmiana błony śluzowej ma być rozpoznana na podstawie reklamy produktu. | Właściwa ocena stomatologiczna, nie samodzielna diagnoza. |
+
+## 9. Pracownia E — odczyt informacji o pilności bez wykonywania badania
+
+[NHS: urgent dental care](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/) [7] odróżnia niepokojące problemy wymagające pilnej konsultacji dentystycznej od stanów nagłego zagrożenia. Źródło opisuje brytyjskie ścieżki organizacyjne; w Polsce w stanie zagrożenia życia używa się 112/999. Nie wykonujemy badania jamy ustnej, nie oceniamy zdjęć chorobowych rzeczywistych osób i nie ustalamy leczenia. 
+
+Przygotuj jedną neutralną notatkę o fikcyjnej potrzebie konsultacji, zaznacz objaw zgłoszony i to, czego nie ustalono. Przy alarmie nie czekamy na uzupełnienie danych. Oceń poprawność dwóch rachunków, rozróżnienia profilaktyki i leczenia oraz zachowanie prywatności. Nie oceniamy stanu zdrowia uczestników.
+
+**[H5P — cztery pola edukacji stomatologicznej](h5p/94_01_cztery_pola_edukacji_stomatologicznej.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnym objaśnieniem. Alternatywa tekstowa: tabela UJ1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze nie wykonano importu i testu odtwarzania Moodle. Nie jest narzędziem diagnostyki ani kwalifikacji do leczenia.
+
+## 10. Bibliografia (Vancouver)
 
 1. WHO. Oral health. [Informacje](https://www.who.int/news-room/fact-sheets/detail/oral-health).
 2. WHO. Sugars and dental caries. 2025. [Informacje](https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries).
@@ -66,5 +93,7 @@ Karta: potrzeby, zgłoszone objawy, źródło informacji, plan edukacyjny, barie
 4. NHS. Dental abscess. [Objawy i pilność](https://www.nhs.uk/conditions/dental-abscess/).
 5. NIDCR. Dry Mouth. [Informacje](https://www.nidcr.nih.gov/health-info/dry-mouth).
 6. Pacjent.gov.pl. Zapobiegaj próchnicy u dzieci. [Materiał edukacyjny](https://pacjent.gov.pl/aktualnosc/zapobiegaj-prochnicy-u-dzieci).
+
+7. NHS. [How to find an emergency or urgent NHS dentist appointment](https://www.nhs.uk/nhs-services/dentists/how-to-find-an-nhs-dentist-in-an-emergency/), EN, dostęp 27.12.2026. WHO [1–2] odczytano ponownie 27.12.2026.
 
 Materiał czteroletniego kursu do niezależnej recenzji stomatologicznej i próby importu Moodle.
