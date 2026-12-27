@@ -145,6 +145,36 @@ Dokumentacja [Using Survey 4.5](https://docs.moodle.org/405/en/Survey_report) [1
 
 Zachowany H5P pozostaje materiałem do ćwiczenia rachunków, nie zamiennikiem ankiety. Właściwy pilotaż musi wykorzystywać tylko fikcyjne konta; nie wykonano importu, aktualizacji ani konfiguracji serwera.
 
+## 11. Jakość pytania i rozróżnienie odpowiedzi od braku odpowiedzi
+
+Autorskie pytania dotyczące jakości procesu uczenia się nie są standaryzowaną ankietą i nie służą ocenie poglądów. Powinny obejmować jedno zrozumiałe zagadnienie, mieć odpowiedzi możliwe do rozróżnienia i pozwalać na niewypowiadanie się w sprawie, która nie dotyczy uczestnika. [MoodleDocs 5.3 – Building Feedback](https://docs.moodle.org/503/en/Building_Feedback) [14] opisuje odmienne typy pytań, w tym model pojedynczego wyboru i odpowiedzi ocenianych liczbowo. Nie każdy typ pytania ma tę samą semantykę. Wartość przypisana kategorii w systemie nie dowodzi, że różnica między kategoriami stanowi jednakowy odstęp na skali doświadczenia edukacyjnego.
+
+### Stacja A. Redakcja dwóch pytań
+
+Fikcyjny projekt zawiera zdanie: „Czy wykłady i ćwiczenia były jasne i zachęcały do dyskusji?”. Łączy kilka tematów, więc odpowiedź nie określa, którego problemu dotyczy. Rozdziel pytania o czytelność wykładu i możliwość włączenia się do ćwiczenia. Nie używaj sformułowania sugerującego oczekiwany pozytywny wynik. Dołącz opcję „nie korzystałem/am z tego materiału”, która nie jest środkiem skali satysfakcji ani brakiem odpowiedzi. Przy konfiguracji trzeba sprawdzić, czy formularz i eksport rozróżniają wszystkie te stany.
+
+| Stan | Znaczenie |
+|---|---|
+| Odpowiedź merytoryczna | Uczestnik wybrał jedną z właściwych kategorii |
+| Nie dotyczy | Uczestnik wskazał, że nie może ocenić danego materiału |
+| Brak odpowiedzi | Nie uzyskano odpowiedzi na pytanie |
+| Niepotwierdzony zapis | Nie wiadomo, czy formularz został zapisany |
+
+### Stacja B. Sześć przypadków odbioru pytania
+
+| Karta | Modelowy problem | Kierunek poprawy |
+|---|---|---|
+| QF1 | W jednym pytaniu oceniono dwie aktywności. | Rozdzielić ich ocenę. |
+| QF2 | Opcja „nie dotyczy” została zastąpiona wynikiem pośrodku skali. | Zachować odrębną kategorię. |
+| QF3 | Formularz narzuca wybór odpowiedzi pozytywnej. | Usunąć sugestię i sprawdzić opcjonalność. |
+| QF4 | Etykiety opcji są niejasne bez nagłówka. | Sprawdzić czytelny związek pytania i opcji. |
+| QF5 | Średnia kategorii została uznana za precyzyjny pomiar rozumowania. | Ograniczyć opis do zbadanej informacji, bez deklaracji walidacji. |
+| QF6 | Respondent ma ujawnić osobiste przekonania jako warunek wysłania formularza. | Usunąć taki wymóg i zachować dobrowolność. |
+
+### Stacja C. Próba dostępności
+
+[W3C WAI – Grouping Controls](https://www.w3.org/WAI/tutorials/forms/grouping/) [15] przedstawia znaczenie logicznego i semantycznego powiązania grup opcji. W przyszłym pilotażu należy sprawdzić, czy osoba korzystająca z klawiatury i czytnika ekranu może zrozumieć pełne pytanie, wybrać opcję lub ją pozostawić, a następnie odczytać status zapisu. Nie zmieniamy konfiguracji platformy, nie oceniamy rzeczywistych studentów i nie deklarujemy przeprowadzenia próby. Dotychczasowy H5P pozostaje powiązany z warsztatem mianowników, nowe karty stanowią pomoc tekstową. 
+
 ## Źródła
 
 1. MoodleDocs. [Survey activity](https://docs.moodle.org/403/en/Survey_activity).
@@ -165,4 +195,7 @@ Zachowany H5P pozostaje materiałem do ćwiczenia rachunków, nie zamiennikiem a
 12. MoodleDocs. [Using Survey 4.5](https://docs.moodle.org/405/en/Survey_report), EN.
 13. MoodleDocs. [Feedback settings 5.1](https://docs.moodle.org/501/en/Feedback_settings), EN. Źródła 10–13 odczytano 27.12.2026.
 
-Źródła sprawdzone 24–26.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
+14. MoodleDocs. [Building Feedback 5.3](https://docs.moodle.org/503/en/Building_Feedback), EN.
+15. W3C WAI. [Grouping Controls](https://www.w3.org/WAI/tutorials/forms/grouping/), EN. Pozycje 14–15 sprawdzono 27.12.2026.
+
+Źródła sprawdzone 24–27.12.2026. Autorska karta nie jest walidowanym narzędziem psychometrycznym. Konfiguracja i próbny import pozostają otwarte.
