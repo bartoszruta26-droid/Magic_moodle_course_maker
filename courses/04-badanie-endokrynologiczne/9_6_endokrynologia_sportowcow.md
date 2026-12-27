@@ -76,6 +76,31 @@ Jeżeli leczenie medycznie uzasadnione wymaga sprawdzenia reguł antydopingowych
 
 Sześć kryteriów od 0 do 2: wywiad sportowy, weryfikacja warunków badań, poprawne obliczenia, identyfikacja pilności, poszanowanie poufności i granic kompetencji oraz adekwatne skierowanie do zespołu. Autorski próg 10/12 bez błędu krytycznego (m.in. odroczenie alarmu, samodzielna zmiana leczenia lub zalecenie restrykcji w niezweryfikowanym stanie zdrowia). Po informacji zwrotnej uczestnik rozwiązuje odmienny przypadek.
 
+## 8. Pracownia C — kontekst objawów i granice danych o sporcie
+
+W [IOC REDs CAT2](https://bjsm.bmj.com/content/57/17/1109.long) [2] wskazano, że rozpoznanie REDs wymaga oceny wielu informacji i odpowiedniego różnicowania, nie istnieje jeden zwalidowany test pozwalający samodzielnie przesądzić sprawę. [Konsensus IOC 2023](https://bjsm.bmj.com/content/57/17/1073) [1] dotyczy zdrowia sportowców różnych płci i dyscyplin, uwzględniając wpływ środowiska oraz nacisków związanych z wynikiem. Nie obliczamy parametrów dostępności energii, nie wyznaczamy masy ciała, nie przeprowadzamy klasyfikacji ryzyka CAT2 i nie kwalifikujemy do zawodów. Rachunki dotyczą wyłącznie formularzy szkoleniowych.
+
+### Stacja C1. Który dokument odpowiada na które pytanie?
+
+Fikcyjny dokument A zawiera tygodniowy kalendarz aktywności, B opisuje zgłoszoną potrzebę odpoczynku, C zawiera informację o zaplanowanym spotkaniu z lekarzem. Żaden z nich sam nie stwierdza rozpoznania. Rozróżnij treść, datę, autora informacji i ograniczenia. Jeśli w przedstawionym modelu ktoś zgłasza pogorszenie funkcjonowania mimo poprawy wyniku sportowego, oba stwierdzenia powinny pozostać w zapisie. Nie wnioskujemy, że osoba celowo ukrywa trudność ani że zgłoszenie stanowi brak motywacji.
+
+### Stacja C2. Poufność i odpowiedzialność
+
+W fikcyjnym modelu trener chce ustalić kwestie organizacyjne, a osoba zgłasza potrzebę poufnej konsultacji medycznej. Prowadzący rozróżnia niezbędną informację dotyczącą organizacji od pełnej dokumentacji zdrowotnej. Nie tworzymy rzeczywistych formularzy ani nie kontaktujemy się z trenerem. W właściwym procesie odpowiednia ocena i zasady przekazywania informacji uwzględniają sytuację osoby, jej prawa oraz obowiązujące przepisy. W stanie nagłego zagrożenia nie odracza się pomocy z powodu interesu sportowego.
+
+| Karta | Modelowy problem | Kierunek dokumentacji |
+|---|---|---|
+| ES1 | Jedną liczbę hormonalną nazwano dowodem REDs. | Oddziel wynik od oceny wielu informacji; nie rozpoznawaj. |
+| ES2 | Zmianę wyników sportowych uznano za dowód bezpieczeństwa. | Zachowaj osobno dane o zdrowiu i wynikach. |
+| ES3 | Informacja o zmęczeniu została przypisana brakowi motywacji. | Zapisz zgłoszenie, nie domyślaj się intencji. |
+| ES4 | Data zauważenia dolegliwości została uznana za ich pewny początek. | Oznacz odrębne pola i zakres niewiedzy. |
+| ES5 | Żądano przekazania pełnego raportu do publicznego wglądu grupy. | Zachować prywatność; właściwe uprawnienia i niezbędny zakres. |
+| ES6 | Zaplanowane spotkanie opisano jako wykonaną konsultację. | Rozróżnić zamiar, termin i potwierdzoną realizację. |
+
+W sześciu kartach modelowych pięć zawiera datę odnotowania informacji, trzy także datę zgłoszonego początku. Odpowiednio 83,3% oraz 50% opisują kompletność dokumentacji, nie ryzyko REDs ani wydolność. Uczestnik przygotowuje neutralny przekaz z niepewnościami do odpowiedniego specjalisty. Nie planujemy leczenia, restrykcji żywieniowych, dawek hormonów ani obciążeń treningowych.
+
+**[H5P — cztery pola kontekstu sportowego](h5p/09_06_cztery_pola_kontekstu_sportowego.h5p)**: klikalna infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia oraz trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela ES1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez importu, testu odtwarzania i dostępności Moodle. Nie jest narzędziem CAT2 ani testem zdolności do startu.
+
 ## Bibliografia
 
 1. Mountjoy M, et al. 2023 International Olympic Committee’s consensus statement on Relative Energy Deficiency in Sport (REDs). Br J Sports Med. 2023;57(17):1073. https://bjsm.bmj.com/content/57/17/1073
@@ -84,5 +109,7 @@ Sześć kryteriów od 0 do 2: wywiad sportowy, weryfikacja warunków badań, pop
 4. American Diabetes Association; European Association for the Study of Diabetes. The Management of Type 1 Diabetes in Adults. Updated 2026 Consensus Report. Diabetes Care. 2026;49(12):2124. https://diabetesjournals.org/care/article/49/12/2124/172498/The-Management-of-Type-1-Diabetes-in-Adults-The
 5. American Diabetes Association Professional Practice Committee. 5. Facilitating Positive Health Behaviors and Well-being. Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1):S95. https://diabetesjournals.org/care/article/50/Supplement_1/S95/173034/5-Facilitating-Positive-Health-Behaviors-and-Well
 6. UK Anti-Doping. 2027 Prohibited List: Summary of Changes [Internet]. https://www.ukad.org.uk/news/2027-prohibited-list-summary-changes
+
+Ponownie odczytano [1–2] w wersjach pełnotekstowych 27.12.2026, w szczególności opis zakresu oceny klinicznej w CAT2. Odsyłacze bez reprodukcji grafik.
 
 Źródła sprawdzono 24.12.2026. **Status:** niezależna recenzja kliniczna, weryfikacja właściwych regulacji antydopingowych i próbny import Moodle pozostają do wykonania.
