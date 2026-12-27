@@ -121,6 +121,51 @@ W modelu kości długiej trzon (diaphysis) stanowi część środkową; nasady (
 
 Każda para studentów przygotowuje jedną notatkę z trzema niezależnymi polami: kategoria kości, położenie, struktura tkankowa. W modelu, w którym podano jedynie kategorię, dwa pozostałe pola mogą pozostać nieokreślone. Nie wykonujemy badań, nie przesuwamy kończyny i nie szacujemy ryzyka złamania. Punkty: po jednym za właściwe pojęcie i wskazanie ograniczenia, maks. 12. Błędy dotyczące wnioskowania o indywidualnym urazie omawiamy niezależnie od punktacji. Zaliczenie sprawdza jedynie język anatomiczny i analizę modelu.
 
+
+## 2.1.6. Od narządu do mikrostruktury — pracownia E
+
+W opisie kości warto rozdzielić obraz całego narządu, budowę tkanki i poziom komórkowy. Termin „warstwa” używany w uproszczonym schemacie może oznaczać bardzo różne rzeczy. W odniesieniu do kości zbitej osteon jest jednostką organizacji tkanki blaszkowatej, nie całym narządem. W jego obrębie blaszki układają się wokół kanału centralnego; osteocyty znajdują się w jamkach, a drobne kanaliki umożliwiają kontakt ich wypustek. W tkance beleczkowej również występują osteocyty i blaszki, lecz jej organizacji nie należy utożsamiać z typowym układem osteonów. Zobacz rysunek i mikrofotografię w [OpenStax §6.3, Bone Structure](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure), ryc. 6.12 [1]. Materiał pozostaje odsyłaczem; nie reprodukujemy mikrofotografii.
+
+| Pojęcie | Poziom organizacji | Co rozróżnić na modelu |
+|---|---|---|
+| Osteon | Zorganizowany fragment tkanki | Nie jest komórką ani całą kością. |
+| Blaszka kostna | Układ macierzy tkankowej | Nie jest okostną. |
+| Jamka kostna | Mała przestrzeń w macierzy | Nie jest jamą szpikową. |
+| Kanalik kostny | Drobna droga wypustek komórek | Nie jest głównym kanałem osteonu. |
+| Osteocyt | Komórka | Nie jest całą beleczką. |
+
+### Stacja E1. Zmiana skali i orientacji
+
+Na czterech kartach dydaktycznych umieść autorskie abstrakcyjne znaki, bez prawdziwych preparatów i zdjęć. W karcie A duży obrys oznacza cały narząd, w B niewielki kwadrat oznacza umowny fragment tkanki, w C pierścienie oznaczają model osteonu, w D kropki oznaczają model rozmieszczenia jamek. Uczestnik układa karty w kolejności odpowiadającej przejściu od narządu do jego mikrostruktury. Nie przypisuje rzeczywistego wymiaru każdemu obrysowi. Na osobnej kartce wskazuje, że przekrój poprzeczny i podłużny tego samego modelu mogą ujawniać odmienne kształty tego samego obiektu. Nie jest to dowód różnicy biologicznej. Wskazuje brak skali i opisuje model jako celowe uproszczenie.
+
+| Karta | Modelowy błąd | Klucz odpowiedzi |
+|---|---|---|
+| KO19 | Jamkę kostną utożsamiono z jamą szpikową. | Rozdzielić skalę i funkcję pojęć. |
+| KO20 | Pierścienie osteonu opisano jako okostną. | Rozpoznać model organizacji blaszek, nie błony okrywającej kość. |
+| KO21 | Z liczby kropek w dwóch różnych schematach wyprowadzono zmianę liczby osteocytów osoby. | Porównanie schematów nie stanowi pomiaru tkanki. |
+
+### Stacja E2. Dane o wymiarze w abstrakcyjnym modelu
+
+Narysuj dwa prostokąty na papierze o różnej wielkości. W karcie X pełny obrys modelu ma 80 mm, a wybrany element 20 mm. W karcie Y pełny obrys ma 160 mm, element 40 mm. Udziały to 20/80 = 25% i 40/160 = 25%. Wymiar graficzny wzrósł dwukrotnie, ale proporcja została zachowana. W trzecim modelu Z element ma 40 mm, a całego obrysu nie pokazano. Nie obliczamy udziału bez mianownika. Wszystkie wartości odnoszą się do symboli na papierze, nie do rozmiarów anatomicznych, gęstości kości ani bezpieczeństwa jej obciążenia. W modelach nie określamy klinicznej wielkości zmiany.
+
+Dodatkowe zadanie polega na opisaniu różnicy między skalą a rozdzielczością ilustracji. Powiększenie obrazu cyfrowego może zwiększyć wielkość symboli na ekranie, lecz nie gwarantuje pojawienia się nowych wiarygodnych szczegółów. Jeżeli autor nie podał skali, powiększenie nie pozwala obliczyć rzeczywistego rozmiaru. Jeżeli ilustracja jest rysunkiem dydaktycznym, nawet skala nie musi dotyczyć wszystkich elementów. W dokumencie zapisujemy rodzaj źródła, jego zakres oraz ograniczenia.
+
+## 2.1.7. Pracownia F — rozwój, przebudowa i naprawa jako odrębne pojęcia
+
+Rozwój układu kostnego może obejmować kostnienie bezpośrednio w tkance mezenchymalnej albo powstawanie kości w związku z istniejącym modelem chrzęstnym. Zobacz [OpenStax §6.4](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-4-bone-formation-and-development) [6]. Nie należy przypisywać tej samej drogi rozwoju wszystkim kościom na podstawie pojedynczego pojęcia anatomicznego. Przebudowa jest odrębnym, ciągłym procesem, a naprawa po urazie ma własny kontekst kliniczny. W kursie nie wyznaczamy czasu zrostu, nie odtwarzamy procedur badania urazu i nie planujemy obciążeń. Uczestnik porządkuje wyłącznie informacje z modelowych opisów.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| KO22 | Opis kostnienia uznano za informację o przebiegu konkretnego urazu. | Rozdzielić rozwój i naprawę; brak danych klinicznych. |
+| KO23 | Opis rozwojowy podaje model chrzęstny, a kursant zamienia go na istniejącą kość z urazem. | Zachować kontekst rozwoju; nie wprowadzać niepodanego zdarzenia. |
+| KO24 | Datę ryciny dydaktycznej uznano za datę obserwacji pacjenta i podstawę wniosku o zroście. | Ustalić charakter źródła i zachować brak rzeczywistego raportu. |
+
+### Kryteria sprawdzenia pracowni E i F
+
+W sześciu kartach przyznaj po jednym punkcie za rozpoznanie właściwej kategorii i jednym za poprawne wskazanie ograniczenia. Dodatkowe trzy punkty dotyczą prawidłowych obliczeń dwóch proporcji i zauważenia braku mianownika w Z. Maksymalnie 15 punktów. Praca kontrolna wymaga dwóch krótkich opisów: pierwszy odnosi się do modelu, drugi do zakresu hipotetycznej dokumentacji. W drugim nie wolno dopisać wyniku badania, którego nie ma w danych. Jeżeli uczestnik umie poprawnie przypisać nazwę na schemacie, ale wyprowadza z niej wniosek o stanie rzeczywistej osoby, powinien poprawić zadanie. Prowadzący ocenia naukę języka anatomicznego, nie kwalifikacje do świadczeń zdrowotnych.
+
+**Dodatkowa kontrola odsyłaczy i podpisów:** wybierz trzy określenia ze słownika rozdziału i powiąż je z ilustracją źródłową, bez kopiowania obrazu. Do każdego wpisz nazwę w języku polskim, odpowiednik angielski podany w podręczniku, numer sekcji oraz własny przykład zdania. Sprawdź, czy tłumaczenie nie zmienia poziomu organizacji opisywanego obiektu. Jeżeli podpis rysunku nie rozstrzyga jednej z kwestii, oznacz ją jako nieustaloną i nie uzupełniaj z domysłu. Student odróżnia wiarygodność nazwy od możliwości wykorzystania obrazu.
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, §6.3 Bone Structure](https://openstax.org/books/anatomy-and-physiology-2e/pages/6-3-bone-structure), EN; odsyłacz.
