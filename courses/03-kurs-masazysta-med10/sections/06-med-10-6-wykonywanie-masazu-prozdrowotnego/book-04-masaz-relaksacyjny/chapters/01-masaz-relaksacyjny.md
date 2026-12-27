@@ -1,110 +1,94 @@
 # 6.4. Masaż relaksacyjny
 
-## Wprowadzenie
+> Szkic do recenzji klinicznej, zawodowej i prawnej. Wszystkie karty są fikcyjne; nie wykonujemy masażu, testów skórnych, ćwiczeń na ciele uczestników ani indywidualnej kwalifikacji. Kurs nie nadaje kwalifikacji MED.10.
 
-Moduł obejmuje masaż prozdrowotny: masaż relaksacyjny, kosmetyczny twarzy, głowy, stóp i dłoni, bańką chińską oraz działania edukacyjne i popularyzację zachowań prozdrowotnych.
+## Cel rozdziału i zakres programu
 
-Temat „6.4. Masaż relaksacyjny” realizuje 10 zagadnień szczegółowych ze spisu treści kursu. Opanowanie ich jest warunkiem zaliczenia modułu i niezbędnym przygotowaniem do części praktycznej egzaminu potwierdzającego kwalifikację MED.10.
-
-## Cele szczegółowe — po tym temacie uczestnik potrafi:
-
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **6.4.1 6.4.1. Cel: redukcja napięcia, poprawa samopoczucia**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **6.4.2 6.4.2. Techniki: głaskanie, rozcieranie, delikatne ugniatanie**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **6.4.3 6.4.3. Kolejność: stopy, nogi, brzuch/klatka, ręce, barki, kark, głowa**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **6.4.4 6.4.4. Czas: 30, 45, 60 minut**.
-- Stosujesz zdobytą wiedzę w planowaniu działania, uwzględniając przeciwwskazania i granice kompetencji — **6.4.5 6.4.5. Środki poślizgowe**.
-- Oceniasz jakość własnego wykonania według check-listy i formułujesz plan doskonalenia — **6.4.6 6.4.6. Przeciwwskazania**.
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **6.4.7 6.4.7. Reakcje pacjenta**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **6.4.8 6.4.8. Zalecenia po zabiegu**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **6.4.9 6.4.9. Dokumentacja**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **6.4.10 6.4.10. Granice: relaks nie zastępuje terapii psychologicznej**.
+Dziesięć zagadnień szczegółowych opisuje cele, terminologię, organizację, autonomię, kontrolę bezpieczeństwa i dokumentację. Nie jest to instrukcja samodzielnego wykonania zabiegu ani obietnica skuteczności. Właściwe kształcenie zawodowe i praktyka pod uprawnionym nadzorem wymagają odrębnej organizacji. Informator MEN [3] wskazuje, że kwalifikacji technika masażysty nie uzyskuje się poprzez kwalifikacyjny kurs zawodowy. Samo ukończenie tej sekcji nie daje certyfikatu państwowego ani prawa do wykonywania zawodu.
 
 ## Zagadnienia szczegółowe
 
-### 6.4.1. Cel: redukcja napięcia, poprawa samopoczucia
+### 6.4.1. Cel i samopoczucie
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Samopoczucie i napięcie opisujemy jako subiektywne doświadczenie osoby, a nie dowód obniżenia konkretnego hormonu lub leczenia choroby. Wyniki badań masażu zależą od populacji, warunków i rodzaju efektu. NCCIH opisuje ograniczenia i możliwe ryzyko [1]. W szkoleniu uczymy się uzgadniać cel i jego granice; nie wyznaczamy czynności terapeutycznych.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./02-cel-redukcja-napiecia-poprawa-samopoczucia.md).
 
-### 6.4.2. Techniki: głaskanie, rozcieranie, delikatne ugniatanie
+### 6.4.2. Nazwy technik i granice
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+Nazwy głaskania, rozcierania i ugniatania są terminami opisowymi tradycyjnej metodyki. Same nazwy nie określają bezpiecznego zakresu, techniki, nacisku ani czasu dla osoby. Warunki zależą od rzeczywistych kompetencji, stanu osoby, zgody i odpowiednich procedur. Nie instruujemy, jak wykonać ruch, ani nie próbujemy go w parach. Właściwe szkolenie zawodowe i nadzór są odrębne od tego materiału.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./03-techniki-glaskanie-rozcieranie-delikatne-ugniatanie.md).
 
-### 6.4.3. Kolejność: stopy, nogi, brzuch/klatka, ręce, barki, kark, głowa
+### 6.4.3. Kolejność i autonomia
 
-Refleksoterapia stóp: mapa punktów rzutowych (paliczki— głowa, łuk— narządy klatki/p jamy brzusznej, pięta— miednica). Dowody naukowe wspierają efekt relaksacyjny i przeciwbólowy, NIE „leczenie chorób narządowych” przez nacisk. Bezpieczeństwo: cukrzyca (neuropatia + gojenie!— tylko delikatnie, codzienna kontrola stóp), zakrzepica żył głębokich stopy/łydki— zakaz, owrzodzenia— omijać. Opinie klientów o bóle punktów— zapisywać jako wskaźniki napięcia, nie diagnozy.
+Wymienione w tytule okolice są zakresem programu, nie obligatoryjną sekwencją działania. Zgoda dotyczy konkretnego obszaru i może zostać cofnięta. Szczególnej uwagi wymagają prywatność, intymność i właściwy zakres zawodowy. Nie przypisujemy punktom stopy funkcji leczenia narządów; NCCIH wyjaśnia brak potwierdzenia takich twierdzeń [2]. Sam opis neuropatii, obrzęku, rany czy ryzyka naczyniowego nie uzasadnia improwizowania „delikatniejszej” techniki.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./04-kolejnosc-stopy-nogi-brzuch-klatka-rece-barki-kark-g.md).
 
-### 6.4.4. Czas: 30, 45, 60 minut
+### 6.4.4. Czas, rezerwacja i przerwanie
 
-Czas trwania zabiegu masażu: jednostka: głaskanie 2–3 powtórzenia, region 5–10 min, kończyna 10–15, grzbiet 15–20, masaż pełny klasyczny 45–60 min; relaksacyjny 30–60; biurowy 10–20; sportowy predyspozycyjny 10–20, regeneracyjny 20–40; drenaż segmentu 20–45; Shantala 10–20; kamienie 45–75. Zasady: pierwszy zabieg krótszy (reakcja nieznana), senior/dziecko/chory 20–35 min, serie 10–15 zabiegów z przerwami i oceną efektu. Niedocenianie czasu = ryzyko: przegrzanie tkanki, przeciążenie krążenia, hipotonia, zmęczenie terapeuty → utrata precyzji. Przecenianie = brak adherencji i koszt. Czas licz realnie: wlicz transfer, wywiad, dokumentację (bufor 10 min). Karta odnotowuje plan vs wykonanie. Szanuj zegar — szanujesz pacjenta i siebie.
+Liczby 30, 45 i 60 minut w tytule oznaczają przykładowe bloki organizacyjne, a nie zalecane dawki zabiegu. Czas na wyjaśnienia, organizację, przerwę i dokumentację odróżniamy od czasu ewentualnej czynności. Rachunek nie stanowi wskazania do wykorzystania pozostałych minut; bezpieczeństwo i decyzja osoby mają pierwszeństwo.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./05-czas-30-45-60-minut.md).
 
-### 6.4.5. Środki poślizgowe
+### 6.4.5. Środki poślizgowe i etykiety
 
-Środki poślizgowe i wspomagające masaż: bazy: olejki roślinne (kokosowy frakcjonowany—lekki, migdałowy—klasyczny, jojoba—stabilny, wazelina/mineral—neutralny bezzapachowy dla wrażliwych), mleczka/kremy (mniej tłuste, łatwe zmywanie), żele (hydrofilne—fizykoterapia/kinesio), talk (rzadko—pył!), olejki eteryczne dodatki ≤1–2% (lawenda relaks, mięta chłód—UWAGA: ciąża/epilepsja/astma—ograniczenia, test płatkowy 24h przy nowych). Dobór: typ skóry (sucha→olej, tłusta→żel), technika (frikcja głęboka→krem o większym tarciu lub bez—skin fold!), subsequent therapy (Ultradźwięk→żel!). Alergeny i bezpieczeństwo: orzechy (olej arachidowy—WYCOFAJ ze standardu!), nuty zapachowe (deklaruj), przechowywanie (chłodno, ciemno, daty otwarcia PAO). Higiena: dozowniki pompkowe (nie maczać palców w butelce), czyste ręczniki do zmywania. Środek poślizgowy jest sojusznikiem skóry—dobieraj jak lekarstwo: świadomie, uczciwie, indywidualnie.
+Wybór środka wymaga właściwego statusu, przeznaczenia i zapoznania się z informacjami o składzie i bezpieczeństwie. Art. 19 rozporządzenia 1223/2009 dotyczy oznakowania kosmetyków [5]. Jeżeli produkt jest kosmetykiem, sprawdzamy etykietę zgodnie z jej przeznaczeniem i wymaganiami, a nie na podstawie atrakcyjności zapachu. Nie przygotowujemy mieszanek, nie dobieramy stężeń olejków, nie wykonujemy testów na skórze. Nie zakładamy, że domowy test wyklucza reakcję niepożądaną.
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+[Ćwiczenia i klucz](./06-srodki-poslizgowe.md).
 
 ### 6.4.6. Przeciwwskazania
 
-Zespoły bólowe kręgosłupa obejmują dyskopatię (degeneracja krążka międzykręgowego z mozliwym uciskiem na korzeń nerwowy), bóle mięśniowo-powięziowe i niestabilność segmentarną. Różnicowanie jest zadaniem lekarza: objawy korzeniowe (ból promieniujący poniżej poziomu kolca biodrowego z zaburzeniami czucia lub odruchów), zespół ogona końskiego (zaburzenia czucia siodłowego, pęcherza — stan nagły!) wymagają natychmiastnej konsultacji. Masaż w zespołach bólowych stosujemy jako element terapii złożonej: techniki rozluźniające mięśnie przykręgosłupowe, bez intensywnych manipulacji na odcinku ostrym.
+Przeciwwskazanie lub niejasna sytuacja kliniczna nie jest poleceniem samodzielnego dostosowania nacisku albo czasu. Ograniczenia ustala się w granicach właściwych kompetencji i procedur; przy wątpliwości nie podejmuje się czynności. Nie ustalamy rozpoznania, nie zastępujemy leczenia, nie wykonujemy prób w celu rozstrzygnięcia wątpliwości.
 
-Stany nieurazowe: omdlenie — pozycja leżąca z uniesionymi nogami, świeże powietrze, kontrola oddychania; napad drgawkowy — chronić głowę, nie wkładać nic do ust, pozycja boczna po ustąpieniu drgawek; podejrzenie udaru — test FAST (twarz, ramiona, mowa, czas), natychmiast 112; podejrzenie zawału — ból >15 min, duszność, pot — pozycja półsiedząca, spokój, 112; hipoglikemia u przytomnego cukrzyka — 15–20 g cukrów doustnie, kontrola po 15 min; astma — wygodna pozycja, inhalator pacjenta, 112 przy braku poprawy; reakcja anafilaktyczna — usunąć czynnik, wezwać PRM, adrenalina z autostrzykawki pacjenta, układanie zależne od objawów.
+[Ćwiczenia i klucz](./07-przeciwwskazania.md).
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+### 6.4.7. Reakcje osoby
 
-### 6.4.7. Reakcje pacjenta
+Relacja o odczuciu jest istotna, lecz pojedynczy objaw nie dowodzi odpowiedzi fizjologicznej ani prawidłowości działania. Nie stosujemy progu bólu jako uzasadnienia dalszego wykonywania czynności. W razie dyskomfortu, prośby o przerwę lub niepokojącej zmiany należy przerwać; w rzeczywistym zagrożeniu życia lub zdrowia zapewnić natychmiastową pomoc, 112/999, i postępować zgodnie z instrukcjami służb. Nie nakazujemy czekania określonej liczby minut.
 
-Reakcje pacjenta w trakcie zabiegu — monitoring i decyzje: prawidłowe: ciepło, przekrwienie różowe, rozluźnienie oddechu, senność, ULGA. Ostrzegawcze: ból >4, zimno/dreszcz, bladłość, nudności (hipotonia), tachykardia, zawrót, płacz/irytacja (przebodźcowanie), wysypka/świąd (alergia preparatu!), duszność. Alarmowe: ból w klatce, asymetria neuro, obrzęk łydki bolesny → STOP + E.1–E.15 + 112 wg potrzeby. Procedura: przerwij bodziec, pozycjabezpieczna, ocena ABC, woda/ciepło, obserwacja 10–15 min, dokumentacja (co, kiedy, wartość, reakcja), decyzja o kontynuacji/odwołaniu, informacja lekarza przy wsk. Ćwiczenia symulacyjne semestralnie. Reakcja to dana, nie wina pacjenta — ucz się jej czytać.
+[Ćwiczenia i klucz](./08-reakcje-pacjenta.md).
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+### 6.4.8. Informacja po zakończeniu
 
-### 6.4.8. Zalecenia po zabiegu
+Zakończenie wizyty nie oznacza obowiązku dalszych działań zdrowotnych według uniwersalnego schematu. Nie przypisujemy potrzebie relaksu wskazań do drenażu limfatycznego, manipulacji, preparatów lub zmiany terapii. Uczymy się jasno przekazać, co było przedmiotem fikcyjnej wizyty, co pozostaje nieustalone oraz gdzie kierować pytania o zdrowie. Przy pogorszeniu właściwa pomoc nie może być zastępowana obserwacją w domu albo obietnicą samoistnej poprawy.
 
-Obrzęk limfatyczny (pierwotny lub wtórny — np. po limfadenektomii piersi) to zastój bogatobiałkowego chłonu: skóra twarda, dodatni znak Stemmera, brak dołka po ucisku w stadium późnym. Podstawa: Kompleksowa Terapia Przeciwobrzękowa (CTP/CDT) — manualny drenaż limfatyczny (delikatne chwyty pompowy, rotacyjny i kolisty, ciśnienie ~40 mmHg), bandaż wielowarstwowy o niskiej rozciągliwości, pielęgnacja skóry, ruch i ćwiczenia. Bezwzględnie należy wykluczyć aktywną chorobę nowotworową przed rozpoczęciem drenażu!
+[Ćwiczenia i klucz](./09-zalecenia-po-zabiegu.md).
 
-Stany nieurazowe: omdlenie — pozycja leżąca z uniesionymi nogami, świeże powietrze, kontrola oddychania; napad drgawkowy — chronić głowę, nie wkładać nic do ust, pozycja boczna po ustąpieniu drgawek; podejrzenie udaru — test FAST (twarz, ramiona, mowa, czas), natychmiast 112; podejrzenie zawału — ból >15 min, duszność, pot — pozycja półsiedząca, spokój, 112; hipoglikemia u przytomnego cukrzyka — 15–20 g cukrów doustnie, kontrola po 15 min; astma — wygodna pozycja, inhalator pacjenta, 112 przy braku poprawy; reakcja anafilaktyczna — usunąć czynnik, wezwać PRM, adrenalina z autostrzykawki pacjenta, układanie zależne od objawów.
+### 6.4.9. Dokumentacja i granice danych
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+Rzetelny wpis odróżnia relację osoby, obserwację, decyzję o zakresie oraz stan nieustalony. Zgoda na świadczenie i podstawa prawna przetwarzania danych nie są tym samym. Dokumentacja medyczna podlega właściwym przepisom, w szczególności gdy jest prowadzona przez podmiot udzielający świadczeń zdrowotnych [4, 6]. W ćwiczeniu nie tworzymy rzeczywistej dokumentacji ani upoważnienia prawnego. Wszystkie dane są wymyślone.
 
-### 6.4.9. Dokumentacja
+[Ćwiczenia i klucz](./10-dokumentacja.md).
 
-Dokumentacja masażysty: karta pacjenta (wywiad, przeciwwskazania, kwalifikacja), karta zabiegowa (czas, techniki, reakcje), zgody (zabieg, RODO), skierowania i karty zdarzeń niepożądanych. Standard: wpisy niezwłoczne, czytelne, datowane, podpisane; przechowywanie zabezpieczone; prawo pacjenta do kopii (ustawa o prawach pacjenta). To nie formalność— to obrona dobra pacjenta i Ciebie samego.
+### 6.4.10. Relaks nie zastępuje psychoterapii
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+Relaks może być celem uzgodnionej usługi, ale nie jest psychoterapią, diagnostyką zaburzeń psychicznych ani podstawą gwarancji zmiany nastroju. W literaturze efekty masażu w różnych grupach są zróżnicowane i nie można ich bezpośrednio uogólniać [1]. Nie zakładamy, że milczenie, określone tempo ruchu, światło lub dźwięk są warunkiem relaksu. Nie odtwarzamy w ćwiczeniu muzyki ani zabiegów. Osoba może preferować różne warunki i cofnąć zgodę.
 
-### 6.4.10. Granice: relaks nie zastępuje terapii psychologicznej
+[Ćwiczenia i klucz](./11-granice-relaks-nie-zastepuje-terapii-psychologicznej.md).
 
-Masaż relaksacyjny aktywuje przywspółczulny układ nerwowy: obniża kortyzol, tętno i ciśnienie, poprawia jakość snu (przeglądy systematyczne i metaanalizy wskazują na umiarkowany efekt w bólu przewlekłym i lęku). Protokół: tempo wolne (~1 ruch/2 s), jednostajna presja, ciepło dłoni, cisza lub muzyka ok. 50–60 uderzeń/min, światło przygaszone, brak rozmowy po 5 min. Kontrapunkt etyczny: relaks NIE jest pretekstem do przekraczania granic intymności — okrycie zawsze na miejscu.
+## Wspólne zasady
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+- Najpierw cel, zakres decyzji, prywatność, stan informacji i właściwe kompetencje.
+- Nie wykonujemy zabiegów w ramach kart. Czas rezerwacji nie jest automatycznie czasem zabiegu.
+- Przy odmowie lub wycofaniu zgody przerywamy. Przy niejasnym stanie nie improwizujemy modyfikacji.
+- Przy rzeczywistym zagrożeniu życia lub zdrowia niezwłoczna pomoc, numer 112/999, zgodnie z instrukcjami służb.
+- Nie udzielamy porad o dawkach, lekach, terapii psychologicznej, ekstrakcji preparatów lub specjalistycznym drenażu. 
 
-## Bezpieczeństwo i etyka
+## Sprawdzian interaktywny
 
-- Przed przystąpieniem do działania zweryfikuj występowanie przeciwwskazań (bezwzględnych i względnych) — w razie wątpliwości skonsultuj się z lekarzem kierującym.
-- Działaj wyłącznie w granicach kompetencji masażysty: nie rozpoznajesz chorób, nie stawiasz rozpoznań i nie modyfikujesz zaleceń lekarskich na własną rękę.
-- Stosuj zasady aseptyki i antyseptyki oraz higieny stanowiska pracy zgodnie z procedurami zakładowymi (załącznik I).
-- Szanuj godność, prywatność i autonomię klienta: uzyskaj świadomą zgodę, dbaj o poufność danych i komfort termiczny podczas zabiegu.
+[H5P — cel, zgoda, organizacja i bezpieczeństwo](06_04_cel_zgoda_czas_stop.h5p): autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy pytania z uzasadnieniami, GIF 4 klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026. Bez obcych zdjęć, dźwięku i danych osobowych; licencja dalszej dystrybucji do ustalenia. Tekstowa alternatywa w kartach. Pakiet content-only, zależności w manifeście; test dostępności, animacji i importu w Moodle pozostaje otwarty.
 
-## Podsumowanie
+## Źródła
 
-Temat 6.4 wiąże wiedzę teoretyczną z praktyką manualną. Regularne powtarzanie materiału, ćwiczenia w parach oraz rzetelna samoocena według check-list (załącznik F) prowadzą do biegłości, która służy realnemu dobru drugiego człowieka — zgodnie z zasadą „primum non nocere”.
+1. NCCIH. [Massage Therapy: What You Need To Know](https://www.nccih.nih.gov/health/massage-therapy-what-you-need-to-know), EN; dowody i ryzyko.
+2. NCCIH. [Reflexology](https://www.nccih.nih.gov/health/reflexology/), EN; ograniczenia twierdzeń.
+3. MEN. [Informator – Technik masażysta](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf), PL, s. 14; ścieżka zawodowa.
+4. RPP. [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych), PL.
+5. Parlament Europejski i Rada. [Rozporządzenie (WE) nr 1223/2009, art. 19](https://eur-lex.europa.eu/legal-content/PL/TXT/?uri=CELEX%3A02009R1223-20240404), PL; tekst skonsolidowany z 2024 r., aktualność do ponownej kontroli przed stosowaniem.
+6. [Ustawa o prawach pacjenta i RPP](https://eli.gov.pl/eli/DU/2009/417/ogl), PL, art. 23–24; metryka z tekstem ujednoliconym.
 
-**Pytania utrwalające:**
-
-1. Omów zagadnienie: 6.4.1. Cel: redukcja napięcia, poprawa samopoczucia.
-2. Omów zagadnienie: 6.4.2. Techniki: głaskanie, rozcieranie, delikatne ugniatanie.
-3. Omów zagadnienie: 6.4.3. Kolejność: stopy, nogi, brzuch/klatka, ręce, barki, kark, głowa.
-4. Omów zagadnienie: 6.4.4. Czas: 30, 45, 60 minut.
-
-## Struktura rozdziału
-
-Szczegółowe opracowania zagadnień tego tematu znajdują się w podrozdziałach niniejszej książki (lista po lewej). Rozdział zbiorczy służy powtórce i przeglądowi programu.
+Odczyt źródeł 27.12.2026, odsyłacze bez reprodukcji materiału. Korekta bezpieczeństwa zastępuje powielone, niedostatecznie uzasadnione protokoły i twierdzenia. Oryginał zachowany w historii Git. Wszystkie rozdziały nadal wymagają rozwinięcia, niezależnej recenzji i pilotażu Moodle.
 
 <!-- subch-v1 -->
