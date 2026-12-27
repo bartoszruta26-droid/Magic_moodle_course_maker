@@ -80,6 +80,38 @@ Fikcyjna grupa przygotowuje wspólny projekt edukacyjny. Jedna osoba chce przygo
 
 W fikcyjnym projekcie zaproszono 20 osób, 12 dobrowolnie wybrało zadanie, pięć odmówiło, trzy nie odpowiedziały. Udziały to 60%, 25% i 15%. Spośród 17 odpowiedzi 12/17 ≈ 70,6% stanowiły decyzje o udziale. Wynik dotyczy odpowiedzi na zaproszenie, nie jakości przyjaźni, wiary czy solidarności. Nie przypisujemy osobom, które nie odpowiedziały, odmowy ani zobowiązania. Po dwa punkty za karty PW7–12, cztery za obliczenia oraz nazwanie ograniczenia. Animowany pakiet wcześniejszego ćwiczenia pozostaje bez zmian; dodatkowe karty stanowią jego tekstowe uzupełnienie.
 
+## Warsztat E. Nieporozumienie, krzywda i odpowiedzialność
+
+Przyjaźń nie oznacza braku różnic i nie wymaga, aby każda relacja była kontynuowana bez względu na okoliczności. W [Fratelli tutti 243–246 i 250–252][6] Franciszek odróżnia dążenie do pojednania od ukrywania niesprawiedliwości oraz podkreśla dobrowolny charakter przebaczenia i znaczenie sprawiedliwości. Nie jest to nakaz natychmiastowego przywracania kontaktu z osobą, która wyrządza krzywdę. Nie należy też uzależniać ochrony osoby od deklaracji przebaczenia. W katechezie rozróżniamy zwykłą różnicę zdań, odpowiedzialność za przyjęte zadania oraz poważną krzywdę lub zagrożenie. Troska o więź nie zastępuje działań ochronnych.
+
+### Stacja E1. Dwie odmienne sytuacje
+
+Fikcyjna grupa przygotowuje wspólny tekst. W pierwszej karcie dwie osoby różnią się w ocenie stylu, ale obie chcą spokojnie omówić tekst. Można przedstawić obie propozycje, porównać je z celem zadania i ustalić rozwiązanie z poszanowaniem uczestników. W drugiej karcie jedna osoba uzależnia zakończenie gróźb od przyjęcia jej propozycji. W tym przypadku nie rozpatrujemy sprawy jako zwykłego nieporozumienia ani nie wymagamy mediacji. Zadaniem kursanta jest dostrzeżenie odmiennych warunków, a nie odgrywanie sytuacji zagrożenia.
+
+| Pojęcie | Co rozpoznajemy w fikcyjnym modelu |
+|---|---|
+| Różnica zdań | Odmienne argumenty, bez przymusu |
+| Naprawa | Dobrowolne uznanie konkretnego błędu i odpowiedzialności |
+| Przebaczenie | Nie jest wymuszoną deklaracją ani gwarancją powrotu do relacji |
+| Ochrona | Właściwe wsparcie i reagowanie na zagrożenie |
+
+### Stacja E2. Sześć przypadków decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PW13 | Dwie osoby chcą omówić różne wersje zadania. | Stworzyć warunki dobrowolnej rozmowy o argumentach. |
+| PW14 | Przeprosiny uznano za dowód wykonania wszystkich uzgodnionych działań. | Rozdzielić deklarację od rzeczywistej realizacji. |
+| PW15 | Wspólnota oczekuje publicznej deklaracji przebaczenia jako warunku udziału. | Nie wymuszać deklaracji, chronić prywatność. |
+| PW16 | Ktoś uznaje zgłoszenie poważnej krzywdy za brak lojalności. | Oddzielić troskę o bezpieczeństwo od nacisku grupowego. |
+| PW17 | Osoba odmawia ponownego kontaktu po wyrządzonej krzywdzie. | Nie przymuszać jej do spotkania ani nie oceniać jej wiary. |
+| PW18 | W modelowej relacji pojawia się bezpośrednie niebezpieczeństwo. | W sytuacji faktycznej uzyskać natychmiast właściwą pomoc alarmową 112. |
+
+### Stacja E3. Życzliwy komunikat bez nacisku
+
+Uczestnik pisze krótką odpowiedź, która odróżnia możliwość rozmowy od obowiązku rozmowy. Przykład: „Szanuję twoją granicę. Nie musisz podejmować rozmowy, aby uzyskać wsparcie”. Nie obiecuje bezwzględnej tajemnicy w razie zagrożenia i nie przejmuje roli specjalisty. Prowadzący przyznaje po dwa punkty za każdą kartę i cztery za uzasadnienie różnicy między poszukiwaniem porozumienia a działaniem ochronnym. Dotychczasowy H5P pozostaje powiązany z warsztatem, a karty stanowią jego tekstowe uzupełnienie. Nie ocenia się życia prywatnego, osobistej religijności ani gotowości do przebaczenia.
+
+[6]: https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
+
 ## Źródła
 
 1. Franciszek. *Christus vivit*, 25.03.2019, 151–157, PL, odsyłacz powyżej.
@@ -88,5 +120,7 @@ W fikcyjnym projekcie zaproszono 20 osób, 12 dobrowolnie wybrało zadanie, pię
 
 4. KKK. [Human solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), 1939–1942, EN.
 5. Franciszek. [Orędzie na Międzynarodowy Dzień Osób Niepełnosprawnych](https://press.vatican.va/content/francesco/pl/messages/pont-messages/2021/documents/papa-francesco_20211120_messaggio-disabilita.html), 20.11.2021, PL.
+
+6. Franciszek. [Fratelli tutti, nr 243–246, 250–252](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL.
 
 Odczytano 27.12.2026. Odsyłacze publiczne, bez reprodukcji dokumentów, licencje redystrybucyjne niepotwierdzone. Autorskie grafiki H5P; cel 2500–3500 słów, recenzja teologiczna i pedagogiczna oraz Moodle otwarte.
