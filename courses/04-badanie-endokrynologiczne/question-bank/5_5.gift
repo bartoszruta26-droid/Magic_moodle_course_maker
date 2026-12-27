@@ -1,0 +1,71 @@
+::ENDO_5_5_01::Iloczyn skalarny pary 1,1 oraz 1,minus 1 wynosi {
+=Zero#Tak, składniki dają jeden minus jeden.
+~Dwa#To kwadrat długości pierwszego.
+~Jeden#Suma uwzględnia oba składniki.
+}
+
+::ENDO_5_5_02::Czy wzorzec zerowy jest poprawnym członem bazy {
+=Nie#Tak, nie wnosi niezależnego kierunku.
+~Tak zawsze#Długość wynosi zero.
+~Tak, gdy drugi ortogonalny#Zerowy iloczyn nie wystarcza.
+}
+
+::ENDO_5_5_03::Współczynnik w bazie ortogonalnej o niejednostkowych długościach {
+=Iloczyn skalarny podzielony przez kwadrat długości wzorca#Tak, mianownik jest częścią wzoru.
+~Sam iloczyn skalarny#Tylko dla wzorca jednostkowego.
+~Iloczyn skalarny razy długość#To nie poprawna ekstrakcja.
+}
+
+::ENDO_5_5_04::Wzorce 2,0 i 0,3, wektor 8,minus 6. Współczynniki {
+=4 i minus 2#Tak, odtwórz oba wpisy.
+~16 i minus 18#To liczniki iloczynów.
+~8 i minus 6#To współrzędne pierwotne.
+}
+
+::ENDO_5_5_05::Wzorzec podwojony, przy zachowanym wektorze, współczynnik {
+=Zmniejsza się dwukrotnie#Tak, składnik pozostaje ten sam.
+~Rośnie dwukrotnie#Zmieniłoby to składnik.
+~Zostaje równy zawsze#Nie, chyba że jest zerowy.
+}
+
+::ENDO_5_5_06::Pozostałość ortogonalna do wzorców musi być {
+=Niekoniecznie zerowa#Tak, ortogonalność nie przesądza długości.
+~Zawsze zerowa#Może leżeć poza podprzestrzenią.
+~Zawsze ujemna#Nie określa znaku.
+}
+
+::ENDO_5_5_07::Dwie karty mają te same współczynniki w częściowej bazie. Czy są identyczne {
+=Niekoniecznie#Tak, mogą różnić się pozostałością.
+~Zawsze#Nie odzyskano całej informacji.
+~Nigdy#Mogą też być identyczne.
+}
+
+::ENDO_5_5_08::Co odtwarza suma części p i pozostałości r {
+=Cały wektor w#Tak, r to różnica w minus p.
+~Wyłącznie r#Brakuje p.
+~Wyłącznie p#Brakuje r.
+}
+
+::ENDO_5_5_09::Czy prosty wzór ortogonalny działa dla dowolnej bazy nieortogonalnej {
+=Nie gwarantuje prawidłowego rozkładu#Tak, pozostają składniki mieszane.
+~Tak zawsze#Warunek ortogonalności ma znaczenie.
+~Tak, gdy oba wzorce niezerowe#Niezerowość nie wystarcza.
+}
+
+::ENDO_5_5_10::Brakujący współczynnik pełnej bazy należy {
+=Pozostawić jako nieustalony#Tak, brak informacji nie oznacza konkretnej liczby.
+~Wstawić zero#To arbitralny wybór.
+~Wstawić jeden#To arbitralny wybór.
+}
+
+::ENDO_5_5_11::Wektor t 0,0,2, iloczyn w z t wynosi 12. Współczynnik t {
+=3#Tak, kwadrat długości t to cztery.
+~6#To ostatnia współrzędna po odtworzeniu.
+~12#To licznik iloczynu.
+}
+
+::ENDO_5_5_12::Czy to zadanie pozwala wykonywać procedury medyczne {
+=Nie, sprawdza rachunek abstrakcyjny#Tak, wyłącznie fikcyjne wektory.
+~Tak, po rozwiązaniu#Brak takiego zastosowania.
+~Tak, gdy pozostałość zerowa#To własność matematyczna.
+}
