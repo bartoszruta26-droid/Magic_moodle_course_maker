@@ -1,0 +1,71 @@
+::PULM_FORM_12_04_01_poczatek::K ma 10, R zmienia się z 6 na 3. Co z mierzonym odstępem? {
+=Rośnie z 4 do 7#Wcześniejszy początek o 3
+~Rośnie K#K pozostało 10
+~Nie zmienia się#Początek jest inny
+}
+
+::PULM_FORM_12_04_02_koniec::Co oznacza wzrost K minus R przy stałym K? {
+=Może wynikać z wcześniejszego R#Zmiana początku wydłuża odstęp
+~Dowodzi wydłużenia okna#K i V mogą być stałe
+~Dowodzi późniejszego końca#K jest niezmienione
+}
+
+::PULM_FORM_12_04_03_polotwarte::Które indeksy należą do okna od 2 włącznie do 5 wyłącznie? {
+=2,3,4#K nie należy do okna
+~2,3,4,5#Ostatni indeks wyłączony
+~3,4,5#Początek włączony
+}
+
+::PULM_FORM_12_04_04_pary::C jest widoczna przez osiem indeksów. Ile tworzy par obiekt-indeks? {
+=8#Jedna para na widoczny indeks
+~1#To liczba obiektów
+~4#Nie wynika z karty
+}
+
+::PULM_FORM_12_04_05_mianownik::C jest jedną z czterech kart i daje 8 z 16 par. Jaki udział w katalogu? {
+=1/4#Katalog liczy obiekty
+~1/2#To udział par
+~8#To liczba par C
+}
+
+::PULM_FORM_12_04_06_przekroj::A nie występuje w indeksie 5. Co wiadomo? {
+=Nie jest tam widoczna#Nie dowodzi nieistnienia wcześniej
+~Nigdy nie było A#Okno może być wcześniejsze
+~A ma nieznany identyfikator#Nie wynika z braku widoczności
+}
+
+::PULM_FORM_12_04_07_prawd::Obiekt widoczny w 2 z 8 równomiernie wybieranych indeksów. P obecności? {
+=1/4#Dwa przez osiem
+~1/2#Niewłaściwy mianownik
+~2#To liczba indeksów
+}
+
+::PULM_FORM_12_04_08_suma::Suma prawdopodobieństw obecności A B C D wynosi 2. Co oznacza? {
+=Oczekiwaną liczbę kart#Zdarzenia nie są rozłączne
+~Błąd bo zawsze musi być 1#To nie rozłączny wybór jednego obiektu
+~Dwa razy większy katalog#Nie zmienia liczby obiektów
+}
+
+::PULM_FORM_12_04_09_wazenie::Cztery okna długości 2 i cztery długości 6. Udział długich w parach? {
+=3/4#24 z 32 par
+~1/2#To udział obiektów
+~1/4#To udział krótkich par
+}
+
+::PULM_FORM_12_04_10_oczekiwanie::Średnio trzy D w przekroju. Czy w każdym są trzy? {
+=Nie#To oczekiwana liczba przy określonej regule
+~Tak#Rozmieszczenia mogą się różnić
+~Żadnej#Nie wynika z danych
+}
+
+::PULM_FORM_12_04_11_nieznany::Z widoczna w indeksie 8, koniec nieznany. Co z K? {
+=Co najmniej 9 przy regule półotwartej#Nie znamy dokładnego końca
+~Równo 8#Indeks 8 należy do okna
+~Równo 0#Nie ma takiej podstawy
+}
+
+::PULM_FORM_12_04_12_raport::Różnica raportów wynika ze zmiany R i składu przekroju. Co z K poszczególnych kart? {
+=Może pozostać bez zmiany#W modelu D pozostaje niezmienne
+~Musi się wydłużyć#Średnia zależy od obu mechanizmów
+~Musi się skrócić#Nie wynika z porównania
+}

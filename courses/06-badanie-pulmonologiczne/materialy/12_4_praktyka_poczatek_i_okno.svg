@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="t d">
+<title id="t">Początek pomiaru i długość okna</title>
+<desc id="d">Dwa odcinki kończą się w 12, lecz zaczynają odpowiednio w 8 i 4. Dwa okna kart L i S mają długość 8 i 2.</desc>
+<rect width="880" height="450" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Dwa mechanizmy, dwa porównania</text>
+<rect x="35" y="75" width="810" height="153" rx="12" fill="#dbeafe"/>
+<text x="55" y="108" font-size="23" font-weight="bold">Ten sam koniec K = 12</text>
+<text x="55" y="149" font-size="18">R1 = 8</text><text x="55" y="193" font-size="18">R2 = 4</text>
+<path d="M170 145 H770 M170 189 H770" stroke="#90a5b8" stroke-width="2"/>
+<path d="M570 145 H770 M370 189 H770" stroke="#32689a" stroke-width="8"/>
+<path d="M570 135 V155 M370 179 V199 M770 132 V202" stroke="#172f47" stroke-width="3"/>
+<text x="640" y="137" font-size="17">4</text><text x="520" y="181" font-size="17">8</text>
+<rect x="35" y="245" width="810" height="150" rx="12" fill="#fef3c7"/>
+<text x="55" y="278" font-size="23" font-weight="bold">Dwa obiekty, różne okna</text>
+<text x="55" y="318" font-size="18">L: 8</text><text x="55" y="357" font-size="18">S: 2</text>
+<g fill="#b48119"><rect x="170" y="302" width="65" height="22"/><rect x="245" y="302" width="65" height="22"/><rect x="320" y="302" width="65" height="22"/><rect x="395" y="302" width="65" height="22"/><rect x="470" y="302" width="65" height="22"/><rect x="545" y="302" width="65" height="22"/><rect x="620" y="302" width="65" height="22"/><rect x="695" y="302" width="65" height="22"/><rect x="170" y="341" width="65" height="22"/><rect x="245" y="341" width="65" height="22"/></g>
+<text x="170" y="386" font-size="17">Dwie karty, dziesięć par karta–indeks</text>
+<text x="35" y="435" font-size="18">Fikcyjne karty · nie wynik medyczny</text>
+</g>
+</svg>
