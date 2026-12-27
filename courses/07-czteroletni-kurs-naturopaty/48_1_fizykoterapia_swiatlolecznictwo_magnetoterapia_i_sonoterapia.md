@@ -176,6 +176,30 @@ W powyższym modelu przecięcie zbiorów 29 osób spełniających kryterium udzi
 [5]: https://www.consort-spirit.org/item24a-interventionandcomparator
 [9]: https://www.consort-spirit.org/item15c-adherence
 
+## Pracownia VIII. Zmiana protokołu i przejrzystość raportowania
+
+[CONSORT 2025, pozycja 10][10] wskazuje potrzebę ujawnienia istotnych zmian w badaniu po jego rozpoczęciu oraz przyczyn odstępstw i analiz niezaplanowanych wcześniej. [Pozycja 3][11] odnosi się do dostępu do protokołu i planu analizy. Sama zmiana protokołu nie świadczy automatycznie o nieuczciwości: może wynikać z nieprzewidzianych problemów, bezpieczeństwa lub nowych informacji. Jednak brak przejrzystego opisu ogranicza możliwość zrozumienia, czy wniosek odpowiada pierwotnemu pytaniu. Nie wykorzystujemy tej pracowni do projektowania zabiegu, modyfikacji aparatury lub prowadzenia eksperymentu na osobach.
+
+### Stacja VIII.1. Trzy wersje hipotetycznego raportu
+
+Fikcyjna karta X0 opisuje umowny wynik główny mierzony po pewnym czasie, X1 zawiera nowy termin pomiaru, X2 zaś streszczenie wyników. Uczestnik odróżnia datę każdej wersji, treść zmiany oraz ewentualne uzasadnienie. Jeśli nie wiadomo, w którym momencie podjęto decyzję, zapisuje brak danych. Nie przypisuje autorom intencji na podstawie samego dostrzeżonego odstępstwa.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| FZ25 | Wynik dodatkowy nazwano głównym bez wyjaśnienia. | Porównać protokół i raport; zachować niepewność. |
+| FZ26 | Zmieniono długość obserwacji z udokumentowanej przyczyny. | Odnotować uzasadnienie i możliwe ograniczenie porównania. |
+| FZ27 | Nową analizę oznaczono jako zaplanowaną od początku. | Zweryfikować chronologię wersji, nie dopisywać intencji. |
+| FZ28 | Raport nie zawiera dostępu do planu analizy. | Wskazać ograniczenie weryfikowalności. |
+| FZ29 | Zmianę wynikającą z ochrony osób nazwano automatycznie błędem. | Rozróżnić bezpieczeństwo od przejrzystości raportowania. |
+| FZ30 | Wybrany korzystny wynik przedstawiono jako potwierdzenie wszystkich twierdzeń. | Ograniczyć wniosek do faktycznego wyniku i dostępnych danych. |
+
+### Stacja VIII.2. Informacja zwrotna
+
+W czterech modelowych raportach dwa mają dostępny protokół i datowany rejestr zmian; w jednym dostępny jest tylko protokół, w jednym nie ma żadnego z tych dokumentów. Udział raportów z oboma dokumentami to 2/4 = 50%. Nie jest to miara prawdziwości wniosków ani skuteczności urządzeń. Po dwa punkty za karty FZ25–30, cztery za uzasadnienie ograniczeń. Dotychczasowy H5P pozostaje powiązany z warsztatem; dodatkowe karty są tekstowe.
+
+[10]: https://www.consort-spirit.org/item10-changestotrialprotocol
+[11]: https://www.consort-spirit.org/item3-accesstotrialprotocol
+
 ## 8. Źródła
 
 1. NICE. Osteoarthritis in over 16s: diagnosis and management. NG226. 2022. [Zalecenia](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations).
@@ -191,5 +215,8 @@ W powyższym modelu przecięcie zbiorów 29 osób spełniających kryterium udzi
 8. CONSORT 2025. [Item 26: Numbers analysed](https://www.consort-spirit.org/item-26-numbers-analysed), EN. Odczyt 27.12.2026.
 
 9. SPIRIT 2025. [Item 15c: Adherence](https://www.consort-spirit.org/item15c-adherence), EN. Odczyt 27.12.2026.
+
+10. CONSORT 2025. [Item 10: Changes to trial protocol][10], EN.
+11. CONSORT 2025. [Item 3: Access to trial protocol][11], EN. Odczyt 27.12.2026.
 
 Recenzja przez fizjoterapeutę z kompetencjami w fizykoterapii i próbny import Moodle pozostają otwarte.
