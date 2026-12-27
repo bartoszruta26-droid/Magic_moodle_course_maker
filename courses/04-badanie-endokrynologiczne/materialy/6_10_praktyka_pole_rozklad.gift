@@ -1,0 +1,71 @@
+::ENDO_FORM_6_10_POLE_01::Karta ma 24 żetony na 6 polach. Ile wynosi g {
+=4#Dzielimy licznik przez mianownik
+~6#To liczba pól
+~24#To suma żetonów
+}
+
+::ENDO_FORM_6_10_POLE_02::Karta S ma 24 żetony na 12 polach. Co zmieniło się względem R {
+=g spadło o połowę#Mianownik podwojony przy stałym liczniku
+~g wzrosło dwukrotnie#Wzrost nie następuje
+~g nie zmieniło się#Stały licznik nie wystarcza
+}
+
+::ENDO_FORM_6_10_POLE_03::Które karty mają równe g {
+=R i T#Obie mają 4 na pole
+~R i S#S ma 2
+~T i W#W ma 8
+}
+
+::ENDO_FORM_6_10_POLE_04::Średnia całych części M N O wynosi {
+=2,5#Ważymy liczbą pól
+~3#To średnia etykiet
+~9#To suma trzech ilorazów
+}
+
+::ENDO_FORM_6_10_POLE_05::Wybierając część z równą szansą otrzymujemy oczekiwaną średnią {
+=3#Każda część ma wagę jednej trzeciej
+~2,5#To wybór pola z całej planszy
+~20#To suma żetonów
+}
+
+::ENDO_FORM_6_10_POLE_06::Co zachowuje przestawienie pól B na C {
+=Globalną średnią#Suma i liczba pól są stałe
+~Położenie żetonów w każdym polu#Pola mają inne wartości
+~Identyczną mapę etykiet#Mapy różnią się przy ustalonych oznaczeniach
+}
+
+::ENDO_FORM_6_10_POLE_07::Co wynika ze wspólnych sum par 4 4 4 {
+=Nie da się odtworzyć pojedynczych pól jednoznacznie#Istnieje wiele rozkładów wewnątrz par
+~Wszystkie pola mają po 2#To tylko jeden wariant
+~Wszystkie plansze są identyczne#Agregacja usuwa informację
+}
+
+::ENDO_FORM_6_10_POLE_08::Zakres g dla pięciu pól przy brakującym polu ze stacji 4 to {
+=2,4 do 3,6#Dzielimy możliwe sumy od 12 do 18 przez 5
+~3 do 6#To nie są granice ilorazu
+~0 do 6#To zakres pojedynczego pola
+}
+
+::ENDO_FORM_6_10_POLE_09::Po uzupełnieniu piątego pola wartością 4 średnia wynosi {
+=3,2#Suma 16 dzielona przez 5
+~4#To liczba w jednym polu
+~3#To średnia widocznych czterech
+}
+
+::ENDO_FORM_6_10_POLE_10::Iloraz w modelu z zerem pól i zerem żetonów jest {
+=Niezdefiniowany#Brak dodatniego mianownika
+~Zerowy#Zero wymaga dodatniego mianownika
+~Równy jednej jednostce#Nie można odtworzyć ilorazu
+}
+
+::ENDO_FORM_6_10_POLE_11::Powiększenie boku kwadratu trzy razy zmienia jego powierzchnię {
+=Dziewięciokrotnie#Skala powierzchni to kwadrat skali liniowej
+~Trzykrotnie#To skala długości
+~Nie zmienia#Zmieniła się powierzchnia rysunku
+}
+
+::ENDO_FORM_6_10_POLE_12::W3 ma 54 pola i 54 żetony. Jego g wynosi {
+=1#Iloraz wynosi jeden na pole
+~2#W2 ma dwa
+~54#To liczba żetonów
+}
