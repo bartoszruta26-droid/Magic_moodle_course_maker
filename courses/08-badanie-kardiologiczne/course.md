@@ -98,6 +98,8 @@
 - Kalibracja i artefakty
 - Rytm, oś i odstępy
 
+[Wykład 4.1](modul-04/04-01/rozdzial.md) · [Praktyka](modul-04/04-01/praktyka.md) · [Karta prowadzącego](modul-04/04-01/prowadzacy.md) · [Media i H5P](modul-04/04-01/media.md)
+
 ### 4.2. Echokardiografia
 
 - Projekcje podstawowe
