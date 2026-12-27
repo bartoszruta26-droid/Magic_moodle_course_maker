@@ -136,6 +136,38 @@ Porównaj datę i zakres dokumentów oraz informację, czy od ich sporządzenia 
 
 W modelu kursant opisuje, gdzie brakuje dowodu, a nie oskarża pracownika lub organizacji. Zdanie końcowe: „Dokumentacja wymaga potwierdzenia aktualnej oceny ryzyka, właściwego zakresu instrukcji i szkolenia”. Uczestnik nie nadaje uprawnień, nie przeprowadza fizycznych prób urządzeń ani nie dokonuje formalnego dopuszczenia do pracy. Po dwa punkty za KP19–24 i cztery za wskazanie odrębnych dowodów. [PIP – szkolenia BHP](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/szkolenia-w-dziedzinie-bezpieczenstwa-i-higieny-pracy?tmpl=pdf) [6] jest materiałem pomocniczym, nie zastępuje aktu prawnego.
 
+## 8. Pracownia G — środki ochrony indywidualnej i odzież robocza
+
+[Art. 237⁶–237¹⁰ Kodeksu pracy, Dz.U. 2026 poz. 1245, s. 86–87](https://eli.gov.pl/api/acts/DU/2026/1245/text/O/D20261245.pdf#page=86) [1] rozdziela środki ochrony indywidualnej od odzieży i obuwia roboczego oraz określa odpowiedzialność pracodawcy w tym zakresie. Art. 237⁶ dotyczy nieodpłatnego wyposażenia pracownika w potrzebne środki ochrony, wymagań oceny zgodności i informacji o posługiwaniu się nimi. [PIP – środki ochrony indywidualnej](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/srodki-ochrony-indywidualnej/) [7] objaśnia ich przeznaczenie oraz powiązanie doboru z zagrożeniami stanowiska. Nie każde ubranie robocze jest środkiem ochrony indywidualnej, a sam zakup wyposażenia nie potwierdza prawidłowej ochrony.
+
+Art. 237⁷ przewiduje nieodpłatne dostarczenie odzieży roboczej w określonych sytuacjach, a także możliwość używania własnej odzieży na stanowiskach określonych przez pracodawcę, pod ustawowymi warunkami i z uwzględnieniem wyłączeń. Nie należy przenosić tej możliwości na wymagane środki ochrony indywidualnej ani na sytuacje skażenia. Art. 237⁹ rozróżnia zapewnienie wyposażenia od zachowania jego właściwości oraz obowiązków dotyczących utrzymania. Art. 237¹⁰ przewiduje odrębne reguły dotyczące przedmiotów skażonych, w tym zakaz powierzania pracownikowi ich prania, konserwacji, odpylania i odkażania. Nie organizujemy w kursie rzeczywistych prób skażenia, prania lub dezynfekcji ani nie określamy środków ochrony konkretnego stanowiska.
+
+### Stacja G1. Rozdzielenie czterech informacji
+
+| Pole | Co trzeba ustalić w fikcyjnym dokumencie |
+|---|---|
+| Rodzaj | Środek ochronny czy odzież robocza? |
+| Zakres | Czy dokument odpowiada właściwemu stanowisku i zadaniom? |
+| Status | Czy wydano wyposażenie i potwierdzono jego wymagane właściwości? |
+| Odpowiedzialność | Czy wskazano właściwy podmiot odpowiadający za utrzymanie i ochronę? |
+
+Na trzech umownych kartach zapisano zakupy, plan konserwacji i instrukcję posługiwania się przedmiotem. Uczestnik odróżnia te informacje. Brak dowodu wykonania przeglądu nie może zostać zastąpiony deklaracją gotowości. W protokole zapisz także datę dokumentu i konkretną funkcję osoby odpowiedzialnej za weryfikację.
+
+### Stacja G2. Sześć przypadków źródłowych
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| KP25 | Każdy strój roboczy uznano za środek ochrony. | Odróżnić przeznaczenie i wymagania. |
+| KP26 | Dokument opisuje zakup, ale zakres stanowiska nieznany. | Nie potwierdzać wystarczającej ochrony. |
+| KP27 | Używanie własnej odzieży wskazano bez sprawdzenia warunków art. 237⁷. | Oznaczyć konieczność weryfikacji przesłanek i wyłączeń. |
+| KP28 | Pracownik ma samodzielnie wyprać potencjalnie skażoną odzież. | Sprawdzić art. 237¹⁰; nie podejmować takiej próby. |
+| KP29 | Wyposażenie wydano, lecz brak potwierdzenia jego obecnego stanu. | Nie utożsamiać wydania z zachowaniem właściwości ochronnych. |
+| KP30 | Przełożony żąda rozpoczęcia pracy bez wymaganego wyposażenia. | Dopuszczenie bez wymaganej ochrony jest niedopuszczalne; nie podejmować niebezpiecznej pracy. |
+
+### Stacja G3. Kontrola odpowiedzialności
+
+Kursant wpisuje rodzaj dokumentu, wymagane pola, źródło i niewiadomą. Nie wylicza ekwiwalentu pracowniczego, nie rozstrzyga rzeczywistego sporu ani nie wybiera konkretnego sprzętu. Po dwa punkty za KP25–30, cztery za uzasadnienie różnicy pomiędzy wyposażeniem i zachowaniem jego właściwości. W nagłym bezpośrednim zagrożeniu bezpieczeństwo i właściwa pomoc mają pierwszeństwo. Dotychczasowy H5P pozostaje powiązany z warsztatem praw i obowiązków.
+
 ## Źródła
 
 1. [Dz.U. 2026 poz. 1245: Kodeks pracy, tekst jednolity](https://eli.gov.pl/eli/DU/2026/1245/ogl), przed zastosowaniem sprawdzić późniejsze zmiany.
@@ -146,6 +178,8 @@ W modelu kursant opisuje, gdzie brakuje dowodu, a nie oskarża pracownika lub or
 
 6. [PIP, Szkolenia BHP](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/szkolenia-w-dziedzinie-bezpieczenstwa-i-higieny-pracy?tmpl=pdf), PL.
 
-Odsyłacze sprawdzono 27.12.2026, w tym tekst jednolity art. 226 i 237³–237⁴. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
+7. [PIP, Środki ochrony indywidualnej](https://www.pip.gov.pl/dla-pracodawcow/porady-prawne/srodki-ochrony-indywidualnej/), PL.
+
+Odsyłacze sprawdzono 27.12.2026, w tym tekst jednolity art. 226, 237³–237⁴ i 237⁶–237¹⁰. Cel objętości 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
 
 <!-- subch-v2 -->
