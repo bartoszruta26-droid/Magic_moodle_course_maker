@@ -56,6 +56,8 @@
 
 ### 1.7. Higiena i bezpieczeństwo
 
+[Opracowanie](modul-01/01-07/rozdzial.md) · [Praktyka](modul-01/01-07/praktyka.md) · [H5P](modul-01/01-07/higiena.h5p)
+
 - Standardy higieny i aseptyki
 - Zapobieganie zakażeniom
 - Środki ochrony indywidualnej
