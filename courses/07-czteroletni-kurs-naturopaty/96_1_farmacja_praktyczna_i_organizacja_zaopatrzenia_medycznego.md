@@ -55,11 +55,49 @@ Fikcyjna osoba informuje o dolegliwościach po rozpoczęciu nowego leku. Zapisz 
 
 Pozycja | identyfikator | ilość i jednostka | status | warunki | rozbieżność | osoba odpowiedzialna | termin przeglądu. Rubryka 10: rachunki (3), rozpoznanie oznaczeń (2), status jakościowy (2), skierowanie i bezpieczeństwo (2), prywatność (1). Krytyczny błąd to samodzielne wydanie lub substytucja leku.
 
+## Pracownia IV. Kategoria produktu a zakres informacji
+
+[Główny Inspektorat Sanitarny – suplementy diety vs. produkty lecznicze](https://www.gov.pl/web/gis/suplementy-diety-vs-produkty-lecznicze2) [5] rozróżnia kategorie produktów: suplementy stanowią żywność służącą uzupełnianiu diety, nie leki. Forma kapsułki, tabletki lub podobna szata graficzna nie przesądza o klasyfikacji ani bezpieczeństwie. [GIS – system powiadomień](https://www.gov.pl/web/gis/elektroniczny-system-powiadomien-powiadomienie-o-wprowadzeniu-po-raz-pierwszy-do-obrotu-suplementy-diety-zywnosc-wzbogacana-zywnosc-dla-okreslonych-grup) [6] opisuje powiadomienie o pierwszym wprowadzeniu określonej żywności do obrotu. Powiadomienia nie wolno utożsamiać z pozwoleniem na dopuszczenie produktu leczniczego do obrotu ani z potwierdzeniem skuteczności terapeutycznej.
+
+W [komunikacie GIF o wstrzymaniu i wycofaniu](https://www.gov.pl/web/gif/czym-rozni-sie-wstrzymanie-od-wycofania-produktu-leczniczego) [2] opisano odmienne znaczenie obu statusów. Wstrzymanie jest związane z koniecznością wyjaśnienia problemu, nie daje podstaw do uznania produktu za dostępny, a zakres decyzji trzeba odczytać z konkretnego dokumentu. Wycofanie może dotyczyć określonego produktu lub serii. Zmiana statusu wymaga potwierdzonego źródła, nie domysłu na podstawie daty komunikatu. W rzeczywistej opiece należy konsultować postępowanie z uprawnionym farmaceutą lub klinicystą; kurs nie służy obrotowi lekami.
+
+### Stacja IV.1. Dwie kartoteki i metryka źródła
+
+Prowadzący przygotowuje fikcyjne etykiety A i B, o podobnej formie graficznej i różnych opisach kategorii. Uczestnik odróżnia nazwę, kategorię wskazaną w dokumencie, wersję, status oraz brak danych. Nie zamawia produktów ani nie przygotowuje reklamy. Następnie dla fikcyjnego komunikatu jakościowego zapisuje numer i datę dokumentu, opis zakresu decyzji i niewiadomą. Nie wykorzystuje bieżących decyzji dotyczących konkretnych produktów do doradzania osobie leczonej.
+
+| Pole | Pytanie do materiału modelowego |
+|---|---|
+| Kategoria | Czy określono ją w źródle, a nie z wyglądu? |
+| Identyfikator | Czy można powiązać dokument z daną pozycją? |
+| Status | Czy status potwierdzono i czy jest aktualny? |
+| Dalsza ocena | Czy ustalono właściwą rolę do wyjaśnienia? |
+
+### Stacja IV.2. Sześć przypadków organizacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| FA1 | Dwa produkty mają podobne opakowania, inne kategorie. | Nie utożsamiać kategorii; zachować pełne oznaczenia. |
+| FA2 | Powiadomienie o żywności nazwano rejestracją leku. | Odróżnić tryby, nie przypisywać skuteczności. |
+| FA3 | W kartotece podano tylko nazwę produktu, bez serii. | Oznaczyć brak, nie zakładać objęcia konkretną decyzją. |
+| FA4 | Decyzja o wstrzymaniu pochodzi z wcześniejszego okresu, późniejszy status nieustalony. | Nie uznawać produktu za dostępny; przekazać do właściwej weryfikacji. |
+| FA5 | Osoba zgłasza podejrzenie działania niepożądanego, lecz nie jest pewna przyczyny. | Nie rozstrzygać związku; skierować do właściwej ścieżki zgłoszenia i oceny. |
+| FA6 | Fikcyjna karta opisuje nagłe ciężkie pogorszenie po leku. | W sytuacji rzeczywistej natychmiast wezwać 112/999, nie czekać na zgłoszenie urzędowe. |
+
+[URPL – jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2) [7] objaśnia, że w razie podejrzenia nie trzeba samodzielnie udowadniać związku przyczynowego, aby dokonać właściwego zgłoszenia. Zgłoszenie nie jest poradą medyczną. W kursie nie wysyłamy formularzy do instytucji i nie przetwarzamy rzeczywistych danych osobowych.
+
+### Stacja IV.3. Audyt kompletności
+
+W 24 umownych pozycjach 17 ma kategorię, 15 potwierdzony status, a 12 obie rubryki. Obie: 50%; co najmniej jedna: 20/24 = 83,3%; cztery bez żadnej. Nie jest to dowód zgodności magazynu, jakości produktów ani bezpieczeństwa pacjentów. Po dwa punkty za karty FA1–6, cztery za obliczenia oraz wskazanie ograniczenia. [H5P: mapa statusu produktu](h5p/96_01_mapa_statusu_produktu.h5p) łączy klikalne pola, krótką czteroklatkową animację i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela FA1–6; render i import nieprzetestowane.
+
 ## 8. Źródła
 
 1. Pacjent.gov.pl. [Jak przechowywać leki](https://pacjent.gov.pl/jak-przechowywac-leki).
 2. GIF. [Czym różni się wstrzymanie od wycofania produktu leczniczego?](https://www.gov.pl/web/gif/czym-rozni-sie-wstrzymanie-od-wycofania-produktu-leczniczego).
 3. GIF. [Wstrzymania i wycofania z obrotu produktu leczniczego](https://www.gov.pl/web/gif/wstrzymania-i-wycofania-z-obrotu-produktu-leczniczego).
 4. URPL. [Zgłoś działanie niepożądane](https://www.gov.pl/web/urpl/zglos-dzialanie-niepozadane2).
+
+5. GIS. [Suplementy diety vs. produkty lecznicze](https://www.gov.pl/web/gis/suplementy-diety-vs-produkty-lecznicze2), PL.
+6. GIS. [Elektroniczny system powiadomień](https://www.gov.pl/web/gis/elektroniczny-system-powiadomien-powiadomienie-o-wprowadzeniu-po-raz-pierwszy-do-obrotu-suplementy-diety-zywnosc-wzbogacana-zywnosc-dla-okreslonych-grup), PL.
+7. URPL. [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2), PL. Odsyłacze odczytano 27.12.2026.
 
 Recenzja farmaceutyczna, weryfikacja aktualnych reguł organizacyjnych i próbny import Moodle pozostają otwarte.
