@@ -1,0 +1,71 @@
+::ENDO_FORM_01_01_RUCH_01_droga::Dla kroków +1, −1, +1 jaka jest długość drogi {
+=3#Liczymy długości wszystkich kroków
+~1#To przemieszczenie końcowe
+~0#Pionek nie wrócił do zera
+}
+
+::ENDO_FORM_01_01_RUCH_02_srednia::Pozycje −2 i +2 mają taką samą wagę. Jaka jest ich średnia ze znakiem {
+=0#Przeciwne znaki się znoszą
+~2#To odległość bezwzględna
+~4#To średni kwadrat
+}
+
+::ENDO_FORM_01_01_RUCH_03_rms::Dla pozycji −2, 0, 0, +2 jaki jest RMS od startu {
+=Pierwiastek z 2#Średni kwadrat wynosi 2
+~1#To średnia odległość bezwzględna
+~0#To średnia pozycja
+}
+
+::ENDO_FORM_01_01_RUCH_04_trzy::Ile sekwencji trzech jednakowo ważonych kroków kończy na +3 {
+=Jedna#Wyłącznie PPP
+~Trzy#Tyle kończy na +1
+~Osiem#To wszystkie sekwencje
+}
+
+::ENDO_FORM_01_01_RUCH_05_zalezne::B2 zawiera dwie LL i dwie PP. Jaki RMS {
+=2#Wszystkie kończą w odległości 2
+~Pierwiastek z 2#Wzór zakłada niezależność
+~0#To średnia pozycja
+}
+
+::ENDO_FORM_01_01_RUCH_06_powrot::B3 zawiera LP i PL. Jaki średni kwadrat pozycji końcowej {
+=0#Wszystkie kończą na starcie
+~2#Nie są to niezależne kroki
+~4#To B2
+}
+
+::ENDO_FORM_01_01_RUCH_07_skala::Idealny model zwiększa liczbę kroków z 4 do 16. Ile razy rośnie RMS {
+=2 razy#Pierwiastek z 16 względem pierwiastka z 4
+~4 razy#Tak rośnie liczba kroków
+~16 razy#Nie wynika z reguły
+}
+
+::ENDO_FORM_01_01_RUCH_08_granica::C2 zatrzymuje pionki na polach −1 i +1 zamiast wypuszczać je poza planszę. Jaki średni kwadrat {
+=0,5#Cztery pozycje to −1,0,0,+1
+~2#To model swobodny
+~0#Średnia pozycja nie jest średnim kwadratem
+}
+
+::ENDO_FORM_01_01_RUCH_09_koperta::W C3 dwa pionki są w kopercie bez współrzędnej. Co wiadomo {
+=Dwa pozostały na planszy#RMS obecnych nie obejmuje koperty
+~Wszystkie są w zerze#Koperta nie ma współrzędnej
+~Średnia wszystkich wynosi zero#Brak dwóch współrzędnych
+}
+
+::ENDO_FORM_01_01_RUCH_10_netto::W D1 są 4 ruchy w prawo i 2 w lewo. Jakie netto {
+=2 w prawo#Różnica kierunków
+~6 w prawo#To łączna liczba ruchów
+~0#Ruchy nie są równe
+}
+
+::ENDO_FORM_01_01_RUCH_11_rownowaga::Trzy pionki przechodzą w prawo i trzy w lewo. Czy zerowe netto oznacza brak ruchu {
+=Nie#Było sześć przejść
+~Tak#Saldo nie jest liczbą przejść
+~Tak przy równych stanach#Stan nie ujawnia ruchu
+}
+
+::ENDO_FORM_01_01_RUCH_12_stan::Dwie reguły dają ten sam stan końcowy L6 P6. Czy liczba przejść musi być taka sama {
+=Nie#D1 i D4 mają różne liczby przejść
+~Tak#Stan określa saldo nie wszystkie ruchy
+~Tak jeżeli start jest równy#Nawet znany start nie wystarcza
+}
