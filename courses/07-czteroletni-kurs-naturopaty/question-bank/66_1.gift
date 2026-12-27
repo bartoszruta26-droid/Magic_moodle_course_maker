@@ -1,0 +1,71 @@
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_01::Co w stacji A pozostaje nieporównane? {
+~Trzy wpisy M1 w S#Wszystkie trzy znamy
+~Wpisy M1 i M2 w S#Obie linie są podane
+=Wpisy w innych stolikach#Nie podano innego kontekstu
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_02::Czy K przy F i N w S dowodzi że F nigdy nie ma znaczenia? {
+=Nie#Wniosek wykracza poza S
+~Tak#Nie znamy pozostałych kontekstów
+~Tak jeśli trzy powtórzenia#Powtórzenia w S nie rozstrzygają
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_03::W B specyfikacje P i Q są {
+~Obie F#Wzór nie określa F
+=Nieustalone#Karty są niedostępne
+~Obie N#Wzór nie określa N
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_04::Czy B pozwala opisać odrębność kontekstową? {
+~Nie bo nie znamy F#Specyfikacja nie jest potrzebna do opisu W
+=Tak obie linie są K w X i M w Y#Wynik porównano w dwóch kontekstach
+~Nie bo brak danych#Wszystkie cztery kombinacje są podane
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_05::W R2 U z F ma w Y {
+~M#M odpowiada N
+~Nieustalone#Regułę podano
+=K#Jawna reguła F do K
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_06::Czy zgodność R3 z R2 dowodzi że ta sama reguła obowiązuje w R3? {
+=Nie#Brak deklaracji reguły w R3
+~Tak#Dane zgodne to nie ta sama definicja
+~Tak jeśli wszystkie cztery wpisy równe#Cztery wpisy nie zastępują reguły
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_07::W D wpis A w Y jest {
+~K#Nie można dopisać K
+~M#Nie można dopisać M
+=Nieustalony#Nie podano wartości
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_08::Czy B w D ma powtórzenie w tym samym kontekście? {
+=Nie podano powtórzeń#Są dwa różne konteksty
+~Tak dwa w X#W X tylko jeden wpis
+~Tak dwa w Y#W Y tylko jeden wpis
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_09::W E zmiana W przy niezmiennym F wynika w jawnym modelu z {
+=Różnicy wersji stolika#W1 i W2 mają inne wpisy
+~Zmiany F#F pozostaje takie samo
+~Zmiany tożsamości L#L pozostaje L
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_10::Czy N/X/K w E dowodzi wersji W1? {
+~Tak zawsze#Wniosek nie jest ustalony
+=Nie#Brakuje wersji i potwierdzenia poprawności
+~Tak bo K jest jawne#Znajomość wpisu nie potwierdza wersji
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_11::Co pozwala stosować zależność w R2? {
+~Jednakowa liczba kart#Liczba nie tworzy definicji
+~Domniemany charakter pudełka#Nie przypisujemy cech
+=Jawna reguła#Regułę określono wprost
+}
+
+::NAT4_66_01_OCENA_WLASCIWOSC_KONTEKST_12::Co wolno oceniać w tym pakiecie? {
+~Osobowość człowieka#Nie opisują ludzi
+=Poprawność argumentacji o fikcyjnych zapisach#Zadania dotyczą dokumentów
+~Stan zdrowia#Brak danych klinicznych
+}
