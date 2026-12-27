@@ -1,0 +1,71 @@
+::NAT4_101_01_OCENA_REAIM_01::Który wymiar dotyczy przyjęcia przez filie? {
+=A#Adoption dotyczy miejsca lub realizatora.
+~R#Reach dotyczy odbiorców.
+~E#Effectiveness dotyczy rezultatu.
+}
+
+::NAT4_101_01_OCENA_REAIM_02::Osiemnaście odrębnych znaczników pojawiło się z czterdziestu. Jaki jest R w modelu? {
+=45%#Osiemnaście przez czterdzieści.
+~60%#To nie ten licznik.
+~75%#To udział filii.
+}
+
+::NAT4_101_01_OCENA_REAIM_03::Czy wejścia wielokrotne są odrębnymi odbiorcami? {
+=Nie#Zdarzenie nie jest tożsame z osobą.
+~Tak zawsze#Jedna osoba może wejść kilka razy.
+~Tak przy równej liczbie filii#Filie nie rozstrzygają identyfikatorów.
+}
+
+::NAT4_101_01_OCENA_REAIM_04::Filia przyjęła wystawę, ale nie opisała wykonania. Co ustalono? {
+=A, nie pełne I#Deklaracja nie dowodzi wykonania.
+~I w pełni#Brakuje dokumentacji realizacji.
+~M osoby#Nie dotyczy późniejszego rezultatu osoby.
+}
+
+::NAT4_101_01_OCENA_REAIM_05::Dwie karty zawierają wszystkie cztery funkcje. Czy pominięto funkcję? {
+=Nie wynika to z liczby kart#Nośnik może łączyć funkcje.
+~Tak zawsze#Liczba kart to nie liczba funkcji.
+~Tak pominięto dwie#Porównaj udokumentowane treści.
+}
+
+::NAT4_101_01_OCENA_REAIM_06::Odsetek poprawnych kart wzrósł z 60 do 75%. Jaka jest różnica? {
+=15 punktów procentowych#To różnica odsetków.
+~15 osób#Nie znamy zmian indywidualnych.
+~75 punktów procentowych#To drugi odsetek.
+}
+
+::NAT4_101_01_OCENA_REAIM_07::Czy dwa odsetki bez wspólnych identyfikatorów dowodzą poprawy każdego odbiorcy? {
+=Nie#Brak informacji o tych samych osobach.
+~Tak zawsze#Grupy mogą się różnić.
+~Tak przy równej liczbie kart#Liczba kart nie identyfikuje par.
+}
+
+::NAT4_101_01_OCENA_REAIM_08::Filia potwierdziła ponowną wystawę. Który wymiar to opisuje? {
+=M organizacji#To późniejszy fakt o miejscu.
+~M każdej osoby#Nie znamy rezultatów osób.
+~E każdej osoby#Nie jest to wynik uczestnika.
+}
+
+::NAT4_101_01_OCENA_REAIM_09::Brak odpowiedzi jednej filii. Co zapisać? {
+=Status nieznany#Nieznane nie jest wynikiem negatywnym.
+~Brak kolejnej wystawy#Nie podano takiej informacji.
+~Potwierdzoną powtórkę#Nie ma potwierdzenia.
+}
+
+::NAT4_101_01_OCENA_REAIM_10::Cztery osoby wykonały późniejsze zadanie poprawnie, mianownik nieznany. Co wolno podać? {
+=Liczbę cztery bez odsetka#Nie znamy liczebności odniesienia.
+~Sto procent#Nie znamy wszystkich możliwych uczestników.
+~Zero procent#Brak mianownika nie oznacza zera.
+}
+
+::NAT4_101_01_OCENA_REAIM_11::Czy z pięciu niepełnych wymiarów należy zawsze tworzyć jeden ranking? {
+=Nie#Model wymaga profilu i ograniczeń.
+~Tak przez dodawanie#Braki i jednostki nie są równoważne.
+~Tak przez dowolne wagi#Wagi nie rozwiązują braków.
+}
+
+::NAT4_101_01_OCENA_REAIM_12::Czego dotyczy ocena tego zadania? {
+=Analizy papierowych kart#To niekliniczny model edukacyjny.
+~Skuteczności leczenia#Brak jakichkolwiek danych medycznych.
+~Kwalifikacji realnych osób#Nie ma realnych uczestników opieki.
+}
