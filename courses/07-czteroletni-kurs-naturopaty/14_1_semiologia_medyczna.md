@@ -139,6 +139,38 @@ W 24 modelowych wpisach 18 określa źródło, 14 określa czas, a 11 ma obydwie
 [4]: https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary
 [5]: https://www.fda.gov/media/159500/download#page=9
 
+## 9. Stacja VI. Wiadomość wysłana, odebrana i zrozumiana
+
+W semiologii dokładność zapisu nie kończy się wraz z wysłaniem informacji. [AHRQ TeamSTEPPS, Check-Back][6] opisuje sprawdzenie przekazu pomiędzy członkami zespołu przez odpowiedź odbiorcy i kontrolę przez nadawcę. W materiałach [WHO, ECT Pocket Guide][7] ustrukturyzowane przekazanie SBAR zakończono potwierdzeniem kluczowych informacji. Są to narzędzia komunikacji profesjonalnych zespołów, a nie rozszerzenie kompetencji absolwenta kursu. Na zajęciach stosujemy je wyłącznie do odczytu fikcyjnych dokumentów oraz rozróżnienia statusów. W realnej nagłej sytuacji wezwanie pomocy nie może być uzależnione od zakończenia formularza czy warsztatu.
+
+### Stacja VI.1. Trzy komunikaty, trzy stany
+
+Prowadzący przygotowuje neutralną kartę z trzema metrykami: godzina obserwacji, godzina sporządzenia notatki oraz źródło opisu. W wersji A odbiorca nie odpowiedział na wiadomość; w B potwierdził odebranie, lecz powtórzył niewłaściwą godzinę; w C powtórzył właściwe pola i nadawca potwierdził zgodność. Uczestnik odróżnia statusy bez zakładania, że osoba otrzymująca informację podjęła już określone działanie.
+
+| Stan | Wniosek dopuszczalny | Wniosek niedopuszczalny |
+|---|---|---|
+| Wysłanie | Informacja została przekazana określonym kanałem. | Odbiorca na pewno zrozumiał treść. |
+| Odbiór | Odbiorca potwierdził otrzymanie. | Ustalenie zostało poprawnie zrozumiane. |
+| Rozbieżność | W odpowiedzi występuje konkretna różnica. | Rozbieżny opis można automatycznie uznać za równoważny. |
+| Potwierdzony sens | Sprawdzono uzgodnioną treść. | Przeprowadzono ocenę kliniczną albo wykonano działanie. |
+
+W drugiej rundzie prowadzący podaje krótki wypis zawierający dwa różne czasy. Uczestnik opisuje tylko to, co potwierdzone, i zaznacza nieustalone dane. Nie zastępuje źródłowej wypowiedzi domysłem, nie przekazuje informacji prawdziwych osób przez nieautoryzowane usługi i nie przypisuje sobie roli lekarza.
+
+### Stacja VI.2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| SEM7 | Nadawca wysłał wiadomość, ale nie otrzymał potwierdzenia. | Nie przedstawiać odbioru jako potwierdzonego. |
+| SEM8 | Odbiorca pomylił godzinę obserwacji z godziną zapisu. | Wyjaśnić różnicę i sprawdzić właściwą metrykę. |
+| SEM9 | W powtórzeniu relację świadka nazwano relacją osoby zainteresowanej. | Przywrócić rzeczywiste źródło. |
+| SEM10 | Potwierdzono sens informacji, ale nie wykonanie uzgodnionej czynności. | Rozdzielić oba statusy. |
+| SEM11 | Dwa zespoły używają niejednoznacznego skrótu. | Wyjaśnić znaczenie przed zwykłym przekazaniem; nie zgadywać. |
+| SEM12 | W modelu pojawia się nagłe zagrożenie i próba dokończenia formularza. | W sytuacji faktycznej wezwać właściwą pomoc alarmową 112/999 bez zwłoki. |
+
+### Stacja VI.3. Kontrola jakości przekazów
+
+W 30 fikcyjnych kartach 23 zawierają potwierdzenie odbioru, 19 zawiera udokumentowane sprawdzenie wybranych pól, 17 oba elementy. Oba: 17/30 ≈ 56,7%; co najmniej jedno: 25/30 ≈ 83,3%; pięć nie ma żadnego z tych zapisów. Brak zapisu nie dowodzi, że rozmowa się nie odbyła. Nie mierzymy skuteczności leczenia ani zdolności rozpoznawania choroby. Po dwa punkty za karty SEM7–12, cztery za obliczenia oraz nazwanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmiany jego pliku.
+
 ## Bibliografia
 
 1. World Health Organization, International Committee of the Red Cross. Basic Emergency Care: approach to the acutely ill and injured. Geneva: WHO; 2018; materiały szkoleniowe ABCDE i SAMPLE aktualizowane w 2025 r. https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured
@@ -147,5 +179,13 @@ W 24 modelowych wpisach 18 określa źródło, 14 określa czas, a 11 ma obydwie
 
 4. FDA. [Patient-Focused Drug Development Glossary][4], EN.
 5. FDA. [Patient-Focused Drug Development: Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments][5], 2025, EN; odsyłacz do dokumentu. Odczyt 27.12.2026.
+
+6. AHRQ. [TeamSTEPPS: Check-Back][6], EN; odsyłacz do materiału edukacyjnego wydawcy.
+7. WHO. [ECT Pocket Guide, SBAR communication sequence][7], EN.
+
+[6]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html
+[7]: https://cdn-auth-cms.who.int/media-aut/docs/default-source/integrated-health-services-%28ihs%29/csy/ect/ect-pocket-guide-%28a5%29.pdf#page=14
+
+Odczyt 28.12.2026.
 
 **Przed publikacją:** niezależny przegląd kliniczny, procedur pierwszej pomocy i granic prawnych oraz pilotaż Moodle. Diagram ma alternatywę tekstową, nie potwierdzono renderowania.
