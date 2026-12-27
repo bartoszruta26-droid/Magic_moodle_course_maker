@@ -1068,9 +1068,9 @@ Jakie badanie jest podstawowe do szybkiego wykrycia świeżego krwawienia w wiel
 **Odpowiedź:** TK głowy bez kontrastu.
 
 ### Pytanie 9
-Czy należy podać aspirynę przed wykluczeniem krwawienia?
+Czy uczestnik kursu może samodzielnie podać aspirynę w podejrzeniu ostrego udaru?
 
-**Odpowiedź:** Nie. Leczenie przeciwpłytkowe wymaga właściwego rozpoznania i decyzji zespołu.
+**Odpowiedź:** Nie. W podejrzeniu ostrego udaru decyzja należy do właściwego zespołu po odpowiedniej ocenie. Odrębne zalecenia dotyczące podejrzenia TIA (np. NICE NG128 §1.1) nie są podstawą samodzielnego doboru leków przez kursanta ani powodem odwlekania pomocy.
 
 ### Pytanie 10
 Czy każdy pacjent z niedrożnością dużej tętnicy kwalifikuje się do trombektomii?
@@ -1130,6 +1130,25 @@ Jakie informacje są niezbędne w przekazaniu pacjenta z podejrzeniem udaru?
 
 ---
 
+## 21.1. Warsztat — komunikat alarmowy, również gdy objawy ustąpiły
+
+Na potrzeby ćwiczenia korzystamy wyłącznie z fikcyjnych komunikatów i nie przeprowadzamy rzeczywistych badań neurologicznych, prób przesiewowych ani kwalifikacji. [Pacjent.gov.pl: Niespodziewany udar](https://pacjent.gov.pl/zapobiegaj/niespodziewany-udar) oraz [American Stroke Association: TIA](https://www.stroke.org/en/about-stroke/types-of-stroke/tia-transient-ischemic-attack) podkreślają potrzebę pilnej pomocy także wtedy, gdy zgłoszone nagłe objawy ustąpiły. W Polsce w rzeczywistym podejrzeniu udaru należy natychmiast wezwać pomoc pod numerem 112 lub 999. Nie czeka się na wynik quizu, zebranie pełnej historii ani potwierdzenie rozpoznania.
+
+Przygotuj czteropolową kartę: zgłoszone objawy, aktualna zmiana, źródło i pewność informacji oraz odnotowanie wezwania pomocy. Wpisz jedynie to, co wynika z fikcyjnej karty; nie ustalaj czasu na podstawie domysłu ani nie rozstrzygaj, czy zdarzenie stanowi TIA, udar lub inny stan.
+
+| Karta | Modelowy komunikat | Właściwe uzupełnienie |
+|---|---|---|
+| UA1 | Świadek zgłasza nagłe zaburzenie mowy, które ustąpiło. | Zachować informację o objawie i zmianie; realnie pilna pomoc. |
+| UA2 | Osoba zgłasza jeden objaw; czas początku nieznany. | Nie zastępować braku danymi z wymyśloną godziną. |
+| UA3 | Relacja świadka różni się od wcześniejszej notatki. | Zachować źródła i rozbieżność, nie opóźniać pomocy. |
+| UA4 | Wcześniejszy opis badania nie zawiera zmian ostrych. | Nie uznać go za dowód bezpieczeństwa przy nowych nagłych objawach. |
+| UA5 | Karta ma komplet danych, ale bez potwierdzenia wezwania pomocy. | Nie mylić kompletności dokumentacji z podjęciem działania. |
+| UA6 | Fikcyjna osoba prosi o samodzielny dobór leku zamiast konsultacji. | Nie dobierać leku; w realnym podejrzeniu udaru natychmiastowa pomoc. |
+
+Zadanie: zredaguj krótkie komunikaty do kart UA1 i UA3, nie odgrywając rozmowy z dyspozytorem. Oceniaj kompletność faktów i ich źródło, nie wybór terapii. [H5P — cztery pola komunikatu alarmowego](h5p/11_02_cztery_pola_komunikatu_alarmowego.h5p): autorska klikana infografika, cztery wybierane etapy pojęciowe, GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela UA1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i odtwarzania Moodle pozostaje otwarta. Źródła zweryfikowano 27.12.2026, bez reprodukcji materiałów. Niezależna recenzja kliniczna pozostaje otwarta.
+
+---
+
 ## 22. Materiały edukacyjne i źródła do nauki
 
 1. [SChN PTN 2026 – leczenie trombolityczne](https://udar.edu.pl/wytyczne/leczenie-trombolityczne/) – aktualne polskie zalecenia dotyczące kwalifikacji, leków, okien czasowych i sytuacji szczególnych.
@@ -1150,7 +1169,7 @@ Jakie informacje są niezbędne w przekazaniu pacjenta z podejrzeniem udaru?
 1. Prabhakaran S, Gonzalez NR, Zachrison KS, Adeoye O, Alexandrov AW, Ansari SA, et al. 2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the American Heart Association/American Stroke Association. *Stroke*. 2026;57:e316–e436. doi: [10.1161/STR.0000000000000513](https://doi.org/10.1161/STR.0000000000000513).
 2. Sekcja Chorób Naczyniowych Polskiego Towarzystwa Neurologicznego. Wytyczne SChN PTN 2026: Leczenie trombolityczne udaru niedokrwiennego mózgu – tenekteplaza i alteplaza. Ogłoszone 19 listopada 2026. [Dokument i zalecenia](https://udar.edu.pl/wytyczne/leczenie-trombolityczne/).
 3. Sekcja Chorób Naczyniowych Polskiego Towarzystwa Neurologicznego. Wytyczne SChN PTN 2026: Organizacja opieki w udarze mózgu. [Dokument i zalecenia](https://udar.edu.pl/wytyczne/organizacja-leczenia/).
-4. National Institute for Health and Care Excellence. Stroke and transient ischaemic attack in over 16s: diagnosis and initial management. NICE guideline NG128. Published 2019, updated 2022. [NICE NG128](https://www.nice.org.uk/guidance/ng128).
+4. National Institute for Health and Care Excellence. Stroke and transient ischaemic attack in over 16s: diagnosis and initial management. NICE guideline NG128. Published 2019; tekst obejmuje również zmiany z 2025 r. [NICE NG128](https://www.nice.org.uk/guidance/ng128).
 5. Dawson J, Merwick Á, Webb A, Dennis M, Ferrari J, Fonseca AC, et al. European Stroke Organisation guidelines on management of transient ischaemic attack. *Eur Stroke J*. 2021;6(2):CLXIII–CLXXXVI. doi: [10.1177/2396987321992905](https://doi.org/10.1177/2396987321992905).
 6. Amin HP, Madsen TE, Bravata DM, Wira CR, Johnston SC, Ashcraft S, et al. Diagnosis, Workup, Risk Reduction of Transient Ischemic Attack in the Emergency Department Setting: A Scientific Statement From the American Heart Association. *Stroke*. 2023;54:e109–e121. doi: [10.1161/STR.0000000000000418](https://doi.org/10.1161/STR.0000000000000418).
 7. Berge E, Whiteley W, Turc G, Ospel JM, Kelly PJ, Fonseca AC, et al. European Stroke Organisation guidelines on intravenous thrombolysis for acute ischaemic stroke. *Eur Stroke J*. 2021;6(1):I–LXII. doi: [10.1177/2396987321989865](https://doi.org/10.1177/2396987321989865).
