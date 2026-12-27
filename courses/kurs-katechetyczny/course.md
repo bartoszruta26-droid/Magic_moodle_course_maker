@@ -1742,8 +1742,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/28_14_mapa_przygotowania_rodzicow.h5p)
 
 #### 28.15. Realna nadzieja wychowania dziecka w wierze katolickiej
-- Plik: `28_15_realna_nadzieja_wychowania_dziecka_w_wierze_katolickiej.md`
-- Status: do opracowania
+- Plik: [28_15_realna_nadzieja_wychowania_dziecka_w_wierze_katolickiej.md](28_15_realna_nadzieja_wychowania_dziecka_w_wierze_katolickiej.md)
+- Status: materiał praktyczny w rozbudowie (1018 słów treści; cel 2500–3500), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/28_15_mapa_realnej_nadziei.h5p)
 
 ### Rozdział 29. Prawa dziecka i jego godność
 - Plik: `29_00_prawa_dziecka_i_jego_godnosc.md`
