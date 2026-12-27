@@ -1,0 +1,71 @@
+::NEURO_FORM_15_08_WYBOR_01::Co oznacza M w tej grze {
+=Co najmniej trzy z pięciu zapisów X albo Y#M zależy tylko od pola W.
+~Jednomyślność wszystkich racji#R jest odrębnym polem.
+~Brak uwag odrębnych#Uwagi nie zmieniają reguły M.
+}
+
+::NEURO_FORM_15_08_WYBOR_02::W P2 wspólny wybór X oznacza {
+=Jednomyślne W, ale różne R#Wszystkie W są X, ale R1 R2 R3 się różnią.
+~Wspólną rację R1#R1 nie występuje na wszystkich kartach.
+~Zawsze wycofane uwagi#Brak wpisów nie oznacza wycofania.
+}
+
+::NEURO_FORM_15_08_WYBOR_03::P3 pokazuje {
+=Wspólne R przy różnych W#Wspólna racja R2 nie wyznacza jednego wyboru.
+~Jednomyślny wybór X#Dwie karty mają Y.
+~Brak wspólnego F#F1 jest wspólne.
+}
+
+::NEURO_FORM_15_08_WYBOR_04::Czym różnią się S i U {
+=S to jawne wstrzymanie, U brak zapisu#Wstrzymanie jest odnotowane, brak nie.
+~Nie różnią się#To odrębne informacje.
+~Oba oznaczają Y#Żadne nie jest głosem Y.
+}
+
+::NEURO_FORM_15_08_WYBOR_05::Jak odczytać kartę B z Zeta {
+=X i jawna uwaga O2#Pola W i O współistnieją.
+~Y, bo O2 jest sprzeciwem wobec wszystkiego#Nie wolno zmieniać W ze względu na O.
+~X i brak uwag#O2 pozostaje udokumentowana.
+}
+
+::NEURO_FORM_15_08_WYBOR_06::W Zeta2 odnaleziono Y dla C. Co się zmieniło {
+=U zastąpiono Y, M pozostało X#X ma nadal trzy zapisy.
+~M stało się Y#Y ma jeden zapis.
+~O2 zniknęła#O2 B pozostała w rejestrze.
+}
+
+::NEURO_FORM_15_08_WYBOR_07::W stacji 3 ile kart podaje jednocześnie X dla Q1 i Y dla Q2 {
+=Dwie#A i B mają parę X Y.
+~Trzy#Trzy dotyczy tylko Q1 X.
+~Cztery#Cztery dotyczy tylko Q2 Y.
+}
+
+::NEURO_FORM_15_08_WYBOR_08::W V2 karta C zmienia Y na X. Co dzieje się z O1 {
+=Pozostaje w zapisie#V2 nadal ma O1.
+~Automatycznie znika#Zmieniono W, a nie O.
+~Staje się racją R3#O i R mają oddzielne pola.
+}
+
+::NEURO_FORM_15_08_WYBOR_09::W V3 wycofano O1. Co wolno stwierdzić {
+=Nie jest aktualna, lecz była zapisana w V1 i V2#Zachowujemy historię wersji.
+~Nigdy jej nie było#Wcześniejszy stan pozostaje zapisany.
+~Wycofano również O2#O2 nadal występuje.
+}
+
+::NEURO_FORM_15_08_WYBOR_10::W stacji 4 czy zmiana tylko R zmienia wynik M {
+=Nie, M zależy wyłącznie od W#R jest poza regułą M tej gry.
+~Tak, zawsze#To nie reguła M.
+~Tylko gdy R2 zastąpi R1#Nie ma takiego warunku.
+}
+
+::NEURO_FORM_15_08_WYBOR_11::Czy puste pole O dowodzi braku jakichkolwiek zastrzeżeń {
+=Nie, potwierdza jedynie brak wpisu#Nie znamy nieudokumentowanych uwag.
+~Tak, zawsze#Brak wpisu to nie dowód braku uwagi.
+~Tylko przy M równym X#W nie uzupełnia O.
+}
+
+::NEURO_FORM_15_08_WYBOR_12::Co wolno wnioskować z protokołu tej pracowni {
+=Wynik jawnej reguły dla fikcyjnych wpisów#Ćwiczenie ogranicza się do papierowych kart.
+~Poprawność rzeczywistej decyzji medycznej#Nie ma żadnych danych klinicznych.
+~Kompetencje rzeczywistych osób#Nie oceniamy ludzi.
+}
