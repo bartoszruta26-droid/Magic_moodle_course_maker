@@ -71,12 +71,49 @@ Rubryka: 0–2 punkty za poprawne rozróżnienie obserwacji od wniosku, 0–2 za
 
 [Ćwiczenie H5P: potrójna ochrona i warunek wznowienia](../h5p/1_1_10_mapa_potrojnej_ochrony.h5p) — autorska interaktywna infografika, cztery etapy, animacja i trzy pytania z objaśnieniami. Alternatywą tekstową są tabela, mapa i karty powyżej. Test importu i renderowania Moodle pozostaje otwarty.
 
+## Stacja C — zagrożenie, zdarzenie potencjalnie wypadkowe i skuteczność zabezpieczenia
+
+W trosce o potrójną ochronę nie należy czekać, aż ktoś odniesie obrażenia. Informacja o potencjalnym zagrożeniu, zdarzenie bez szkody oraz zdarzenie z rzeczywistym uszczerbkiem mają odmienny charakter. Wszystkie mogą stanowić ważną podstawę do poprawy organizacji bezpieczeństwa. Na zajęciach używamy wyłącznie określeń dydaktycznych; nie kwalifikujemy faktycznego zdarzenia jako wypadku przy pracy, nie prowadzimy postępowania powypadkowego i nie ustalamy odpowiedzialności prawnej. Takie zadania podlegają odpowiednim przepisom i właściwym osobom.
+
+[Państwowa Inspekcja Pracy – Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego) [5] przedstawia znaczenie rozpoznania zagrożeń, ich oceny i dokumentowania działań profilaktycznych. [EU-OSHA – Hierarchy of prevention and control measures](https://oshwiki.osha.europa.eu/en/themes/hierarchy-prevention-and-control-measures) [6] opisuje priorytet unikania zagrożeń i ograniczania ich u źródła, zanim oprze się ochronę na indywidualnym zachowaniu. Działania organizacyjne i środki ochrony indywidualnej są elementami systemu, lecz nie należy traktować ich jako zamiennika odpowiedniej kontroli samego zagrożenia. Przykład: jeśli trasa przejścia jest zastawiona, sam napis ostrzegawczy nie potwierdza drożności. Jeśli sprzęt jest podejrzany o niesprawność, dopisanie pracownikowi obowiązku ostrożności nie potwierdza sprawności sprzętu. Zadaniem kursanta jest analiza opisu, nie naprawa urządzenia ani przeprowadzanie oceny technicznej.
+
+| Pojęcie | Modelowy przykład | Pytanie do odpowiedzialnej osoby |
+|---|---|---|
+| Zagrożenie | Nieodpowiednie warunki w miejscu pracy | Co może stanowić źródło narażenia i czy jest dostępne dla ludzi? |
+| Zdarzenie potencjalnie wypadkowe | Fikcyjna sytuacja niemal zakończona urazem, bez odnotowanego uszczerbku | Czy przyczyna nadal istnieje i jak ograniczono ekspozycję? |
+| Zdarzenie ze szkodą | Modelowy zapis o urazie | Czy zapewniono pierwszeństwo właściwej pomocy i zgłoszeniu zgodnie z procedurą? |
+| Zabezpieczenie | Wskazany nowy sposób organizacji pracy | Czy wprowadzono go rzeczywiście, czy dopiero zaplanowano? |
+| Weryfikacja | Potwierdzenie przez właściwą osobę | Jakiego problemu dotyczy potwierdzenie i czy pozostały ograniczenia? |
+
+### Stacja C1. Rejestr fikcyjnych zdarzeń
+
+Prowadzący rozdaje sześć kart. W pierwszej kolumnie uczestnik oznacza rodzaj informacji, w drugiej podaje trzy grupy potencjalnie narażonych osób, w trzeciej proponuje pytanie do odpowiedzialnego organizatora. Nie naśladuje się opisanych zdarzeń, nie tworzy zagrożeń dla sprawdzenia czasu reakcji, nie obsługuje niesprawnego sprzętu i nie zleca napraw rzeczywistych urządzeń.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| C1 | Uczestnik zauważył niestabilne wyposażenie, jeszcze nikt z niego nie korzystał. | Nie czekać na uraz; wyłączyć z dostępności zgodnie z właściwą procedurą i zgłosić problem. |
+| C2 | Osoba niemal potknęła się o przeszkodę, ale nie odnotowano urazu. | Zarejestrować zdarzenie i zagrożenie; brak szkody nie potwierdza bezpieczeństwa. |
+| C3 | Zorganizowano dodatkowe szkolenie, lecz przyczyna zagrożenia pozostaje nieusunięta. | Nie utożsamiać szkolenia z usunięciem przyczyny. |
+| C4 | Oznaczenie zakazu usunięto, ponieważ minął dzień od zgłoszenia. | Nie uznawać upływu czasu za dowód bezpieczeństwa. |
+| C5 | Fikcyjny pracownik poprzednio zgłaszał ten sam problem. | Sprawdzić poprzednie ustalenia i status ich realizacji, nie przypisywać winy bez podstaw. |
+| C6 | W scenariuszu ktoś doznał urazu z zagrożeniem zdrowia. | W realnym przypadku priorytetem jest właściwa natychmiastowa pomoc; analiza formalna nie może jej opóźniać. |
+
+### Stacja C2. Rozróżnienie zgłoszeń i liczby wykonanych działań
+
+Fikcyjny rejestr obejmuje 12 zgłoszeń dotyczących ośmiu różnych zagadnień, ponieważ niektóre powtórzono. Z ośmiu zagadnień dla pięciu odnotowano zatwierdzone rozwiązanie, lecz tylko trzy rozwiązania mają potwierdzenie wykonania. Sposób liczenia musi odpowiadać pytaniu. Pięć z ośmiu to 62,5% zagadnień z zatwierdzonym rozwiązaniem, trzy z ośmiu to 37,5% zagadnień z potwierdzonym wykonaniem. Nie należy dzielić trzech wykonanych rozwiązań przez 12 zgłoszeń, aby określać odsetek rozwiązanych zagadnień. Nie jest to rzeczywisty wskaźnik bezpieczeństwa gabinetu. Liczba zgłoszeń może wskazywać zarówno problem, jak i lepsze rozpoznawanie przeszkód. W modelu istnieje pięć zagadnień bez potwierdzenia wykonania rozwiązania; nie można ogłosić zamknięcia wszystkich spraw.
+
+[HSE – Learning organisations](https://www.hse.gov.uk/Humanfactors/topics/learning.htm) [7] zwraca uwagę na różnicę między odnotowaniem wniosków ze zdarzenia a ich wdrożeniem. Jest to przykład praktyki organizacyjnej z Wielkiej Brytanii, nie przepis polski. W ćwiczeniu jedna osoba opisuje raport, druga sprawdza poprawność mianownika i rozróżnienie stanów. Nie rozstrzygamy faktycznego zdarzenia powypadkowego. Przyznajemy po punkcie za rozpoznanie błędu i uzasadnienie, maks. 12 dla kart C1–C6. Zapis nie stanowi orzeczenia o bezpiecznym stanowisku.
+
 ## Źródła
 
 1. [Państwowa Inspekcja Pracy — kiedy pracownik ma prawo powstrzymać się od wykonywania pracy?](https://www.pip.gov.pl/dla-pracownikow/pytania-i-odpowiedzi/kiedy-pracownik-ma-prawo-powstrzymac-sie-od-wykonywania-pracy) (PL; instytucjonalne wyjaśnienie art. 210).
 2. [Kodeks karny, tekst jednolity Dz.U. 2025 poz. 383](https://eli.gov.pl/api/acts/DU/2025/383/text/T/D20250383L.pdf) (PL; art. 160 i 162, przed zastosowaniem sprawdzić zmiany późniejsze).
 3. [MSWiA — kiedy dzwonić i nie dzwonić na numer alarmowy 112](https://www.gov.pl/web/mswia/kiedy-dzwonic-i-nie-dzwonic-na-numer-alarmowy-112) (PL; źródło publiczne, odsyłacz).
 4. [Pacjent.gov.pl — pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy) (PL; numery i przeznaczenie pomocy ratunkowej).
+
+5. PIP. [Ocena ryzyka zawodowego](https://www.pip.gov.pl/dla-pracodawcow/niezbednik-pracodawcy/ocena-ryzyka-zawodowego), PL.
+6. EU-OSHA. [Hierarchy of prevention and control measures](https://oshwiki.osha.europa.eu/en/themes/hierarchy-prevention-and-control-measures), EN.
+7. HSE. [Learning organisations](https://www.hse.gov.uk/Humanfactors/topics/learning.htm), EN; odsyłacze bez kopiowania grafik.
 
 *Weryfikacja odsyłaczy 27.12.2026. Potrzebna recenzja prawna i BHP; nie przeprowadzono zajęć z osobami ani importu Moodle.*
 
