@@ -1,0 +1,71 @@
+::WR_FORM_02_TOMASZ_DEFINICJA_01::Co dotyczy definicja D {
+=Wymaganych cech typu#Tak, wyznacza treść pojęcia
+~Niezależnego wykonania obiektu#To zadanie I
+~Oceny przekonań osoby#Nie oceniamy przekonań
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_02::a2 spełnia definicję ale brak danych o wykonaniu. Jak zapisać {
+=P tak oraz I nieustalone#Tak, pola są odrębne
+~P tak oraz I tak#Opis nie potwierdza wykonania
+~P nie oraz I nie#Opis spełnia definicję
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_03::a3 nie spełnia definicji, lecz potwierdzono wykonanie. Co zapisać {
+=P nie oraz I tak#Tak, obiekt może być innego typu
+~P tak oraz I tak#Opis nie spełnia definicji
+~P nie oraz I nie#Wykonanie jest potwierdzone
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_04::Kompletny wykaz B1 nie zawiera Łącznika. Co wolno stwierdzić {
+=Brak w określonej edycji#Tak, zakres jest zamknięty
+~Brak we wszystkich możliwych edycjach#Brak nie rozstrzyga innych edycji
+~Sprzeczność definicji Łącznika#Definicja nie jest sprzeczna
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_05::W B2 wykaz jest niekompletny. Co o całej edycji {
+=Status nieustalony#Tak, nie znamy pełnego wykazu
+~Na pewno brak#Nie potwierdzono kompletności
+~Na pewno istnieją dwa egzemplarze#Nie podano takich egzemplarzy
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_06::B3 ma jeden potwierdzony egzemplarz lecz brak pełnej listy. Co wiadomo {
+=Istnieje co najmniej jeden w modelu#Tak, pojedynczy przykład wystarcza do tego zdania
+~Żaden nie istnieje#Egzemplarz jest potwierdzony
+~Znamy dokładnie liczbę egzemplarzy#Nie podano pełnego wykazu
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_07::C2 wymaga dokładnie dwóch i trzech wsporników jednocześnie. Co wiadomo {
+=Warunki są sprzeczne w modelu#Tak, jedna cecha ma jednocześnie sprzeczne wartości
+~Opis po prostu jest niezrealizowany#Sprzeczność różni się od braku informacji
+~Z pewnością istnieje egzemplarz#Warunki nie są spełnialne
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_08::C2b wymaga dwóch albo trzech wsporników. Co wynika {
+=Warunki są spełnialne, wykonanie nieustalone#Tak, możliwość nie dowodzi realizacji
+~Egzemplarz został wykonany#Brak niezależnego wpisu
+~Warunki są nadal sprzeczne#Alternatywa nie wymaga obu wartości naraz
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_09::D2 przyjmuje d2 wcześniej niezgodną. Co się zmieniło {
+=Przynależność opisu, nie status wykonania#Tak, kryterium D się zmieniło
+~Przedmiot został wykonany przez zmianę nazwy#Wykonanie potwierdzono wcześniej
+~Wykonanie stało się nieustalone#Nie zmieniono wpisu I
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_10::Co odróżnia katalog od metafizycznej tezy Tomasza {
+=Papierowy wpis nie jest aktem istnienia#Tak, model ilustruje odrębne pytania
+~Akt istnienia to wpis w rejestrze#Teza metafizyczna ma szerszą treść
+~Każda definicja dowodzi istnienia#Nie wynika to z definicji
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_11::Jak przedstawiamy Fides et ratio {
+=Jako odrębny kontekst nauczania katolickiego#Tak, to dokument kościelny o odrębnym charakterze
+~Jako wynik papierowego doświadczenia#Analogii nie odczytujemy jako doktryny
+~Jako obowiązek przyjęcia analogii#Nie wymagamy przekonań
+}
+
+::WR_FORM_02_TOMASZ_DEFINICJA_12::Co oceniamy w tej pracowni {
+=Poprawność rozróżnienia i źródeł#Tak, umiejętność rozumowania
+~Wiarę uczestnika#Nie oceniamy wiary
+~Jego status religijny#Nie rozstrzygamy statusu osób
+}
