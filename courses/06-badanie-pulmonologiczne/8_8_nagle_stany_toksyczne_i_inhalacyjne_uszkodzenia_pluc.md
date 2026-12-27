@@ -164,6 +164,34 @@ Uczestnik przygotowuje krótki komunikat o potrzebie sprawnego, właściwego wyp
 [9]: https://www.gov.pl/web/kgpsp/czujka-na-strazy-twojego-bezpieczenstwa
 [10]: https://www.gov.pl/web/kgpsp/prewencja-faq
 
+## 9. Pracownia F — aktualność komunikatu i ochrona odbiorcy informacji
+
+Zdarzenia dotyczące bezpieczeństwa powietrza mogą wymagać przekazywania krótkich, jednoznacznych komunikatów. [Rządowe Centrum Bezpieczeństwa – Alert RCB][11] opisuje system ostrzeżeń o zagrożeniach, obejmujący zalecenia bezpieczeństwa; wraz z rozwojem sytuacji mogą pojawiać się kolejne komunikaty. Nie jest to narzędzie diagnostyczne ani potwierdzenie stanu zdrowia osób w obszarze ostrzeżenia. Informacje z komunikatorów i relacje świadków nie zastępują poleceń właściwych służb. [RCB – Prawdziwe czy fałszywe komunikaty][12] zawiera przykłady rozpoznawania wiarygodnych źródeł i zasad postępowania z podejrzanymi wiadomościami. Odsyłamy do materiału edukacyjnego wydawcy, bez kopiowania grafik.
+
+Nie oczekujemy na dodatkową wiadomość, gdy występuje rzeczywiste bezpośrednie zagrożenie życia lub zdrowia. Należy uzyskać pomoc alarmową i stosować się do instrukcji odpowiednich służb z bezpiecznego miejsca. Nie podejmujemy samodzielnych pomiarów, poszukiwania przyczyny ani powrotu do zagrożonej przestrzeni. W modelach nie określa się składów chemicznych, dróg rozprzestrzeniania substancji ani parametrów ekspozycji.
+
+### Stacja F1. Cztery pola dokumentu
+
+Prowadzący daje uczestnikom abstrakcyjne karty: komunikat A z oznaczeniem źródła, jego zrzut bez metryki, późniejszą oficjalną aktualizację i odrębną relację osoby. Uczestnik zapisuje źródło, status aktualności, zakres zalecenia i nieustalone elementy. Nie wysyła testowych alarmów ani nie rozpowszechnia fikcyjnych komunikatów. Nie wpisuje stanu medycznego osoby na podstawie alertu obszarowego.
+
+### Stacja F2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| IN19 | Zachowano jedynie kopię wcześniejszego komunikatu. | Odnotować brak potwierdzonej aktualności. |
+| IN20 | Właściwe służby podały zmianę zalecenia. | Zachować obie wersje i rozpoznać aktualną informację. |
+| IN21 | Wiadomość społecznościowa przypisuje wszystkim osobom ten sam stan zdrowia. | Nie zastępować indywidualnej oceny zbiorową relacją. |
+| IN22 | Komunikat jest niezrozumiały dla jednej z osób w bezpiecznym miejscu. | Przekazać jego sens w dostępnej formie, bez dodawania własnych instrukcji. |
+| IN23 | Podejrzana wiadomość żąda poufnych danych. | Nie traktować jej automatycznie jako instrukcji służb. |
+| IN24 | W modelu osoba zgłasza ciężkie nagłe pogorszenie podczas oczekiwania na aktualizację. | W sytuacji faktycznej wezwać pilną pomoc 112/999, nie czekać na wiadomość. |
+
+### Stacja F3. Kontrola jakości przekazu
+
+Z 12 wymyślonych dokumentów 9 wskazuje źródło, 8 status aktualności, a 6 oba pola. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To kompletność zapisów, nie miara bezpieczeństwa powietrza. Po dwa punkty za karty IN19–24 i cztery za rachunek wraz z ograniczeniem. Dotychczasowy H5P pozostaje powiązany z warsztatem, a stacje F1–F3 są tekstowym uzupełnieniem.
+
+[11]: https://www.gov.pl/web/rcb/alert-rcb---najwazniejsze-pytania-i-odpowiedzi
+[12]: https://www.gov.pl/web/rcb/prawdziwe-czy-falszywe-komunikaty
+
 ## Źródła
 
 1. MSWiA. [Pożar](https://www.gov.pl/web/mswia/pozar).
@@ -179,5 +207,8 @@ Uczestnik przygotowuje krótki komunikat o potrzebie sprawnego, właściwego wyp
 
 9. Komenda Główna PSP. [Czujka na straży Twojego bezpieczeństwa](https://www.gov.pl/web/kgpsp/czujka-na-strazy-twojego-bezpieczenstwa), PL.
 10. Komenda Główna PSP. [FAQ profilaktyczne](https://www.gov.pl/web/kgpsp/prewencja-faq), PL. Odczyt 27.12.2026.
+
+11. Rządowe Centrum Bezpieczeństwa. [Alert RCB – najważniejsze pytania i odpowiedzi](https://www.gov.pl/web/rcb/alert-rcb---najwazniejsze-pytania-i-odpowiedzi), PL.
+12. Rządowe Centrum Bezpieczeństwa. [Prawdziwe czy fałszywe komunikaty](https://www.gov.pl/web/rcb/prawdziwe-czy-falszywe-komunikaty), PL; odsyłacz do grafik wydawcy bez reprodukcji. Odczyt 27.12.2026.
 
 Źródła odszukano 24.12.2026. Diagram, karty i scenariusze autorskie. Niezależna recenzja kliniczna i test importu Moodle pozostają otwarte.
