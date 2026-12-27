@@ -1,0 +1,71 @@
+::ENDO_FORM_05_07_01_stala::Jaka jest wariancja liczby ustalonej zawsze na 4? {
+=Zero#Reguła nie dopuszcza innych wartości
+~Cztery#To wariancja Pois o parametrze cztery
+~Szesnaście#Kwadrat wartości nie jest wariancją stałej
+}
+
+::ENDO_FORM_05_07_02_mieszanka::Jaka jest wariancja A3, mieszanki Pois 2 i 6 z równą szansą? {
+=Osiem#Wewnątrz cztery i między typami cztery
+~Cztery#Pominięto składnik międzytypowy
+~Dwanaście#Nie sumujemy wariancji tak jak dla dwóch wkładów
+}
+
+::ENDO_FORM_05_07_03_zero::Dlaczego A2 i A3 mają różne prawdopodobieństwo zera? {
+=A3 miesza prawdopodobieństwa dwóch typów#Średnia parametrów nie wyznacza mieszanki
+~Mają inną średnią#Obie mają średnią cztery
+~A3 zawsze ma dwa wkłady#Wybiera jeden typ
+}
+
+::ENDO_FORM_05_07_04_brak::Czy brak wpisu jest potwierdzonym zerem? {
+=Nie#Nie znamy wartości zmiennej
+~Tak#Brak pola nie oznacza zera
+~Tylko w mieszance#To kwestia metadanych niezależnie od modelu
+}
+
+::ENDO_FORM_05_07_05_sum::Jaki rozkład ma suma niezależnych Pois 2 i Pois 4? {
+=Pois 6#Parametry niezależnych składników dodają się
+~Pois 3#To średnia parametrów nie suma
+~Mieszanka#Losujemy dwa niezależne wkłady a nie jeden typ
+}
+
+::ENDO_FORM_05_07_06_kopia::Jaka jest wariancja dwóch zapisów tej samej zmiennej Pois 3 po zsumowaniu? {
+=Dwanaście#Suma to dwa razy Z a wariancja rośnie czterokrotnie
+~Sześć#To wynik dla niezależnych losowań
+~Trzy#To wariancja jednego zapisu
+}
+
+::ENDO_FORM_05_07_07_podzial::Jaki rozkład ma A w C1 gdy liczba cztery jest ustalona? {
+=Binomialny z n cztery i p połowa#Cztery niezależne etykiety
+~Poisson dwa#Stała suma odróżnia ten model
+~Zawsze dwa#Dwa to wartość oczekiwana
+}
+
+::ENDO_FORM_05_07_08_warunek::Ile wynosi P A dwa i B dwa przy sumie cztery? {
+=Sześć szesnastych#Sześć układów etykiet z szesnastu
+~Jedna piąta#Pięć możliwych par nie jest równie prawdopodobnych
+~Zero#Para spełnia warunek sumy
+}
+
+::ENDO_FORM_05_07_09_losowy::W C2 bez ustalania sumy jaki rozkład ma A? {
+=Pois dwa#N losowe Pois cztery i p połowa
+~Bin z n cztery#Suma w C2 nie jest ustalona
+~Stała dwa#Średnia nie oznacza stałej
+}
+
+::ENDO_FORM_05_07_10_oba_zero::W którym modelu C możliwa jest para dwóch zer? {
+=C2#Losowa całkowita liczba może wynosić zero
+~C1#Suma jest zawsze cztery
+~W obu#Warunek C1 wyklucza parę
+}
+
+::ENDO_FORM_05_07_11_typ::Jaki jest udział T wśród pustych kart D w przybliżeniu? {
+=0,9479#Iloraz wspólnego prawdopodobieństwa i prawdopodobieństwa zera
+~0,25#To udział T przed wyborem pustych kart
+~0,0970#To prawdopodobieństwo pustej karty
+}
+
+::ENDO_FORM_05_07_12_regula::Czy jedna średnia cztery ustala pełną konstrukcję? {
+=Nie#Stała i Pois oraz mieszanka mogą mieć taką średnią
+~Tak#Wariancje i prawdopodobieństwa zera różnią się
+~Tylko w mieszance#Parametry i wagi trzeba podać osobno
+}
