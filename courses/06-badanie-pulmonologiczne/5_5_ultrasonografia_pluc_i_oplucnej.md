@@ -109,6 +109,41 @@ Zadanie końcowe: napisz trzyzdaniowe modelowe przekazanie, obejmujące zakres, 
 
 [H5P — cztery pola zakresu ultrasonografii](h5p/05_05_cztery_pola_zakresu_usg.h5p): autorska klikana infografika, cztery wybierane etapy pojęciowe, animacja GIF 4 klatki/3,2 s i trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only; nie zawiera rzeczywistych zdjęć, lokalizacji do nakłuwania ani instrukcji badania. Weryfikacja importu, dostępności i renderowania Moodle pozostaje otwarta.
 
+## 9. Pracownia D — status raportu, aktualizacja oraz potwierdzenie odbioru
+
+Wynik badania nie jest samą fotografią, liczbą ani odczytem technicznym. Informacja przydatna w opiece obejmuje również źródło, czas, ograniczenia i status dokumentu. Raport wstępny może poprzedzać opis końcowy. Dwie wersje dotyczące tego samego badania nie dokumentują automatycznie dwóch kolejnych stanów pacjenta. Odróżniamy zmianę interpretacji od zaobserwowanej zmiany obrazu w kolejnym rzeczywiście wykonanym badaniu.
+
+Przydatnym punktem odniesienia do organizacji przekazu jest [ACR Practice Parameter for Communication of Diagnostic Imaging Findings](https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=74) [5], część II C–D. Dokument omawia odrębne oznaczanie raportów wstępnych, istotne rozbieżności oraz komunikację wymagającą możliwości potwierdzenia odbioru. Jest to standard amerykański dotyczący komunikowania wyników diagnostyki obrazowej, a nie samodzielna instrukcja wykonywania USG czy polska norma prawna. W pracowni stosujemy wyłącznie model obiegu fikcyjnych zapisów, bez oceny obrazów.
+
+### Stacja D1. Trzy zdarzenia na osi czasu
+
+| Czas modelowy | Zdarzenie | Co oznacza |
+|---|---|---|
+| 08:15 | Zarejestrowano wykonanie badania U4 | Moment badania |
+| 08:25 | Sporządzono raport oznaczony jako wstępny | Czas i status pierwszej interpretacji |
+| 09:10 | Oznaczono raport U4 jako końcowy; zmieniono sformułowanie | Czas aktualizacji opisu tego samego badania |
+| 09:20 | Potwierdzono odbiór aktualizacji | Udokumentowany obieg informacji |
+
+Czas pomiędzy pierwszym a końcowym opisem to 45 minut; od końcowego raportu do potwierdzenia odbioru minęło 10 minut. Są to odstępy modelowe, nie dopuszczalne terminy klinicznej reakcji. W sytuacji wymagającej pilnego działania nie wolno ustalać bezpiecznego czasu oczekiwania na podstawie tego przykładu. Uczestnik podaje identyfikator badania, wersję, zdarzenie i czas. Nie wykorzystuje danych osobowych.
+
+### Stacja D2. Sprawdzanie odpowiedzialności za przekaz
+
+Przygotuj trzy kartoniki: „informacja sporządzona”, „przekaz zarejestrowany”, „odbiór potwierdzony”. W przykładowym scenariuszu dwa pierwsze są udokumentowane, trzeciego brakuje. Wniosek dotyczy stanu komunikacji, nie stanu klinicznego ani winy konkretnej osoby. Przy istotnym wyniku wymagającym pilnego przekazu należy stosować właściwe procedury i uprawniony kanał kontaktu; nie utożsamiać wysłania z odbiorem. Jeżeli informacja dotyczy jawnego zagrożenia życia lub zdrowia, nie odkładamy wezwania pomocy dla celów administracyjnych.
+
+### Stacja D3. Sześć kart decyzyjnych
+
+| Karta | Dane modelowe | Rozwiązanie |
+|---|---|---|
+| UC7 | Dwa opisy z jednym identyfikatorem U4, różny status | Oddziel wersje raportu od odrębnych badań. |
+| UC8 | Raport U5 wykonano w innym dniu, ale zapis nie ma informacji o celu | Porównanie wymaga celu, zakresu i warunków; nie ogłaszaj poprawy. |
+| UC9 | Zmieniono istotne sformułowanie w opisie końcowym | Przekaż zmianę kompetentnemu zespołowi i zaznacz status; nie diagnozuj samodzielnie. |
+| UC10 | Raport przekazano elektronicznie, brak potwierdzenia odbioru | Nie wpisuj, że odebrano; stosuj właściwą procedurę organizacyjną. |
+| UC11 | Opis zawiera ograniczenie techniczne, lecz nie wymieniono go w streszczeniu | Przywróć ograniczenie jako odrębne pole. |
+| UC12 | Pojawia się ciężka duszność, a opis końcowy nie jest dostępny | W realnym zagrożeniu uruchom pomoc natychmiast, bez oczekiwania na dokument. |
+
+Uczestnik formułuje zestawienie dwóch wersji fikcyjnego raportu i trzyzdaniową notatkę przekazową. Za każdą kartę można przyznać jeden punkt za rozpoznanie problemu i jeden za uzasadnienie. Wcześniejszy animowany H5P pozostaje powiązany z warsztatem zakresu; nowe stacje uzupełniają go tekstowo. Recenzja kliniczna, lokalna organizacja obiegu wyników oraz pilotaż Moodle pozostają otwarte.
+
+
 ## Bibliografia
 
 1. European Respiratory Society. European Respiratory Society statement on thoracic ultrasound. Eur Respir J. 2021;57(3):2001519. https://publications.ersnet.org/content/erj/57/3/2001519
@@ -116,5 +151,7 @@ Zadanie końcowe: napisz trzyzdaniowe modelowe przekazanie, obejmujące zakres, 
 3. British Thoracic Society. British Thoracic Society Guideline for pleural disease. Thorax. 2023;78(Suppl 3):s1. https://thorax.bmj.com/content/78/Suppl_3/s1
 
 4. NICE. [NG250 Evidence review A: Diagnostic accuracy of lung ultrasound compared to chest X-ray](https://www.nice.org.uk/guidance/ng250/evidence/a-diagnostic-accuracy-of-lung-ultrasound-compared-to-chest-x-ray-for-diagnosing-pneumonia-pdf-15432554126#page=35), EN.
+
+5. American College of Radiology. Practice Parameter for Communication of Diagnostic Imaging Findings. [Internet, dostęp 27.12.2026]. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=74 — EN, publiczny odsyłacz; bez reprodukcji dokumentu.
 
 Źródła sprawdzono 24.12.2026; ERS, BTS i NICE ponownie odczytano 27.12.2026. **Status:** szkic praktyczny do recenzji i próbnego importu Moodle. Nie wykonano ani nie interpretowano rzeczywistych badań ultrasonograficznych.
