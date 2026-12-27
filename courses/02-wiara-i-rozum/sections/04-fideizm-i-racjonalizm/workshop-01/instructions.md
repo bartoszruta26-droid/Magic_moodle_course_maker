@@ -145,6 +145,35 @@ Prowadzący wybiera fikcyjną krótką pracę, w której odróżniono założeni
 
 Weryfikacja dokumentacji [Using Workshop](https://docs.moodle.org/500/en/Workshop_grading) z 26.12.2026 potwierdza, że metoda Comparison with the best assessment porównuje odpowiedzi na poziomie poszczególnych kryteriów, a nie wyłącznie końcowe sumy. W ćwiczeniu nie odtwarzamy jej algorytmu i nie zmieniamy konfiguracji kursu. Po zakończeniu uczestnicy sami poprawiają jeden uzasadniony komentarz i zapisują jego poprzednią oraz poprawioną wersję.
 
+## Etap 8. Warsztat rozróżnienia autonomii metody i samowystarczalności poznania
+
+W tym etapie badamy dwa znaczenia autonomii, które w dyskusji o racjonalizmie łatwo pomylić. W [Fides et ratio, nr 49 i 75–77](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [5] Jan Paweł II odróżnia własne zasady postępowania filozoficznego od poglądu, zgodnie z którym rozum potrzebuje jedynie siebie i z góry wyklucza możliwe odniesienie do Objawienia. Nie wynika z tego, że w filozoficznym dowodzie można pominąć uzasadnienie i zastąpić je samym odwołaniem do dokumentu kościelnego. Przeczytaj także [wersję angielską](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html) [6]. Oba odsyłacze prowadzą do tego samego dokumentu, nie do dwóch niezależnych świadectw.
+
+### Stacja A. Dwie tezy i jeden brakujący krok
+
+Fikcyjna praca zawiera tezę: „Filozof powinien uzasadniać swe wnioski metodami filozoficznymi. Zatem nie wolno mu nigdy korzystać z inspiracji teologicznej”. Pierwsze zdanie formułuje wymaganie dotyczące sposobu dochodzenia do wniosku. Drugie dotyczy zakresu dopuszczalnych inspiracji. Aby otrzymać drugi wniosek, potrzeba dodatkowej przesłanki wykluczającej inspirację pochodzącą spoza danej metody. Nie można jej przypisać autorowi źródła bez dowodu.
+
+Zadaniem recenzenta jest sformułowanie dwóch osobnych uwag: jedna dotyczy wynikania, druga adekwatności przypisu. Recenzent może nie podzielać stanowiska encykliki, lecz powinien potrafić dokładnie przedstawić to stanowisko. Autor odpowiada na każdą uwagę osobno; może ograniczyć własną tezę zamiast zmieniać światopogląd.
+
+### Stacja B. Kiedy powołanie się na źródło jest trafne?
+
+Uczestnik wybiera dwa zdania i samodzielnie ustala, do jakiej kategorii należy ich uzasadnienie: opis stanowiska sformułowanego w dokumencie, argument filozoficzny, twierdzenie o fakcie podlegającym weryfikacji historycznej lub wniosek teologiczny z jasno wskazanymi podstawami. Jedno zdanie może mieć kilka poziomów. Nie wystarczy dopisać numeru dokumentu; należy wyjaśnić jego rolę. 
+
+| Karta | Fikcyjna recenzja | Wzorcowy kierunek poprawy |
+|---|---|---|
+| AR1 | „Skoro filozofia ma własną metodę, objawienie nie może być przedmiotem żadnej refleksji”. | Ujawnić dodatkową przesłankę i sprawdzić, czy pierwsza teza ją uzasadnia. |
+| AR2 | „Dokument kościelny wystarczy mi jako dowód dowolnej tezy filozoficznej”. | Odróżnić świadectwo nauczania od samodzielnego uzasadnienia filozoficznego. |
+| AR3 | „Dwa przekłady encykliki to dwa niezależne dowody jej tezy”. | Rozróżnić wersje językowe jednego źródła od niezależnych racji. |
+| AR4 | „Nie zgadzam się z dokumentem, więc autor pracy błędnie go streścił”. | Sprawdzić wierność streszczenia niezależnie od własnej oceny. |
+| AR5 | „Współpraca teologii i filozofii wyklucza odrębność ich metod”. | Wskazać, na jakiej podstawie współpraca miałaby znosić różnicę. |
+| AR6 | „Inspiracja teologiczna i przesłanka dowodu to to samo”. | Zidentyfikować źródło pytania oraz osobno rację wnioskowania. |
+
+### Stacja C. Kontrola jakości recenzji przed przekazaniem
+
+Prowadzący przygotowuje sześć anonimowych fikcyjnych komentarzy. Każdy student sprawdza, czy komentarz ma odniesienie do tekstu, nazywa problem i proponuje wykonalną korektę. W modelu cztery komentarze spełniają wszystkie trzy warunki, jeden tylko dwa i jeden jeden warunek. Liczba obecnych elementów wynosi 4 × 3 + 2 + 1 = 15 z 18, czyli 83,3%. Komentarzy w pełni kompletnych jest 4/6, czyli 66,7%. Zestaw miar nie informuje o trafności merytorycznej poszczególnych argumentów: tę trzeba sprawdzić osobno. Prowadzący nie przenosi rachunku do dziennika ocen Moodle ani nie zmienia istniejącej rubryki.
+
+Na zakończenie student poprawia jeden komentarz tak, aby rozróżniał metodę od źródła inspiracji. Wymaga się wskazania konkretnego miejsca tekstu, nie deklaracji osobistej wiary lub niewiary. Praca w parach jest możliwa na fikcyjnych przykładach także bez skonfigurowanego Workshopu.
+
 ## Źródła
 
 1. Jan Paweł II. Fides et ratio, nr 52–55. 1998. https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html
@@ -153,4 +182,7 @@ Weryfikacja dokumentacji [Using Workshop](https://docs.moodle.org/500/en/Worksho
 
 4. MoodleDocs. [Workshop settings](https://docs.moodle.org/500/en/Workshop_settings), [Using Workshop](https://docs.moodle.org/500/en/Workshop_grading), [Workshop FAQ](https://docs.moodle.org/500/en/Workshop_FAQ). Wersja dokumentacji 5.0, EN; weryfikacja 26.12.2026.
 
-Źródła sprawdzono 24 i 26.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
+5. Jan Paweł II. [Fides et ratio](https://www.vatican.va/content/john-paul-ii/pl/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), nr 49, 75–77, PL, 1998, dostęp 27.12.2026.
+6. John Paul II. [Fides et Ratio](https://www.vatican.va/content/john-paul-ii/en/encyclicals/documents/hf_jp-ii_enc_14091998_fides-et-ratio.html), EN, ten sam dokument, dostęp 27.12.2026.
+
+Źródła sprawdzono 24, 26 i 27.12.2026. Scenariusze, rubryki i przykłady są autorskie. Konieczne: niezależna recenzja filozoficzna, konfiguracja Workshop oraz import i pilotaż z fikcyjnymi kontami. Nie wykonano żadnego z tych etapów technicznych.
