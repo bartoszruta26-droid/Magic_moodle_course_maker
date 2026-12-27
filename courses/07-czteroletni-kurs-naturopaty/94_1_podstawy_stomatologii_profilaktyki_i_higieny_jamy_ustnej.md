@@ -121,7 +121,52 @@ Sześć fikcyjnych kart przeznaczono do audytu informacji, nie stanu stomatologi
 
 W audycie sześciu kart trzy mają potwierdzony organizacyjny następny krok, dwie mają krok oczekujący, jedna nie ma informacji. Potwierdzone stanowią 3/6 = 50%; kompletność statusu wynosi 5/6 = 83,3%. Nie są to wskaźniki zdrowia ani skuteczności klinicznej. Dwie wartości mierzą różne cechy procesu. Ocena po jednym punkcie za prawidłowe rozróżnienie każdej karty i po jednym za oba rachunki; maksymalnie osiem punktów. Błąd polegający na zastąpieniu oceny specjalisty własną diagnozą wymaga omówienia niezależnie od wyniku.
 
-## 12. Bibliografia (Vancouver)
+## 12. Pracownia H — profilaktyka, kontrola i ciągłość opieki
+
+Profilaktyka polega na ograniczaniu ryzyka i wspieraniu dobrych nawyków, a nie na obiecywaniu, że choroba nigdy nie wystąpi. Nawet przy dobrej higienie mogą ujawnić się problemy wymagające profesjonalnej oceny. W [NICE CG19](https://www.nice.org.uk/guidance/cg19/resources/dental-checks-intervals-between-oral-health-reviews-pdf-975274023877) [10] rozróżniono rutynowy przegląd zdrowia jamy ustnej od wizyt wynikających z trwającej terapii lub pilnego problemu. Odstęp do kolejnego przeglądu jest ustalany indywidualnie przez zespół stomatologiczny z osobą korzystającą z opieki. Nie wyznaczamy go samodzielnie na podstawie pojedynczego objawu, wieku, rodzaju pasty ani wyniku dziennika nawyków.
+
+### Stacja H1. Porównanie trzech dokumentów organizacyjnych
+
+Wykorzystaj trzy całkowicie fikcyjne karty: A zawiera notatkę z edukacji zdrowotnej, B potwierdzenie rutynowej wizyty, a C informację o kontynuacji leczenia. Najpierw rozpoznaj cel każdego dokumentu. Następnie ustal, czy zapis zawiera wyłącznie plan, potwierdzony termin, czy informację o rzeczywistym wykonaniu. Na koniec wskaż, które kwestie należą do zespołu stomatologicznego i nie mogą zostać rozstrzygnięte podczas warsztatu. Nie przypisujemy uczestnikom odpowiedzialności za decyzje o leczeniu.
+
+| Pole | Dokument A | Dokument B | Dokument C |
+|---|---|---|---|
+| Cel | Edukacja ogólna | Ocena stomatologiczna | Kontynuacja leczenia |
+| Dane przykładowe | Chęć zmiany nawyku | Termin potwierdzony przez placówkę | Następny etap do uzgodnienia z dentystą |
+| Co wiadomo | Zgłoszona preferencja | Uzgodniona wizyta | Istniejący plan leczenia |
+| Czego nie wiadomo | Stan jamy ustnej | Wynik przyszłej wizyty | Szczegóły dalszej decyzji klinicznej |
+| Bezpieczne działanie | Ułatwić dostęp do informacji | Przypomnieć termin za zgodą | Skierować pytania do prowadzącego dentysty |
+
+Prowadzący prosi o zapisanie jednego zdania, które nie sugeruje wyniku badania. Przykład: „Osoba zna potwierdzony termin wizyty; jej wynik będzie dostępny po ocenie przez stomatologa”. Ocenie podlega precyzja komunikacji, nie skuteczność leczenia. Jeżeli w fikcyjnej karcie zapisano nowy objaw, nie przenosimy go automatycznie do kategorii rutynowego przeglądu. W rzeczywistej sytuacji niepokojące objawy wymagają odpowiedniej konsultacji, niezależnie od terminu wcześniej umówionej wizyty.
+
+### Stacja H2. Ułatwienie dostępu do informacji
+
+Polski portal [Pacjent.gov.pl: Zasady leczenia u dentysty](https://pacjent.gov.pl/zasady-leczenia-u-dentysty) [11] opisuje zasady uzyskiwania opieki w ramach NFZ, a także świadczenia profilaktyczne. Na potrzeby warsztatu przygotuj kartę kontaktową, która wskazuje gdzie sprawdzić aktualną informację o placówce, nie obiecuje konkretnego świadczenia i nie zawiera danych żadnej rzeczywistej osoby. Zakres finansowania i dostępność terminów należy potwierdzać u właściwego świadczeniodawcy; ogólny materiał edukacyjny nie jest gwarancją realizacji usługi.
+
+W parze uczestnicy projektują dwa warianty tej karty: zwięzły druk i odpowiednik tekstowy dostępny w telefonie. W obu wariantach umieszczają informację o celu kontaktu, pytanie o warunki przyjęcia, miejsce na uzgodniony następny krok oraz odróżnienie informacji pewnej od oczekującej na potwierdzenie. Partner sprawdza, czy da się odnaleźć właściwy odsyłacz bez pomocy autora. Jeżeli dokument ma zawierać dane kontaktowe, powinien wskazywać oficjalne źródło, zamiast wpisywać niezweryfikowane numery. Nie ćwiczymy dzwonienia do rzeczywistych gabinetów ani przekazywania osobistych danych zdrowotnych.
+
+### Stacja H3. Wskaźniki organizacyjne i ich ograniczenia
+
+W próbce dwunastu fikcyjnych rekordów pięć osób ma potwierdzoną wizytę, trzy oczekują na odpowiedź placówki, dwie zgłosiły, że rezygnują z aktualnego terminu, a dwa rekordy nie zawierają statusu. Oblicz odsetek kart z potwierdzonym terminem: 5/12 × 100 = 41,7%. Kompletność informacji o statusie wynosi 10/12 × 100 = 83,3%. Uczestnik powinien wyjaśnić, że żaden z tych wyników nie pozwala obliczyć odsetka osób wyleczonych, zdrowych ani rzeczywiście przyjętych w gabinecie. W drugim kroku jedna karta oczekująca zostaje zaktualizowana do potwierdzonego terminu. Nowy wynik to 6/12 = 50%; kompletność nadal wynosi 10/12, ponieważ wcześniej status oczekiwania był znany.
+
+Przygotuj krótki opis zmiany dla fikcyjnego zespołu: poprawiła się liczba potwierdzonych terminów, lecz nie mamy danych o wynikach wizyt. Nie używaj sformułowania „skuteczność profilaktyki wzrosła o osiem procent”. Różnica pomiędzy zaokrąglonymi odsetkami wynosi około 8,3 punktu procentowego i dotyczy jedynie organizacji kontaktu. Jeżeli raport jest przeznaczony dla uczestników zajęć, zastosuj syntetyczne dane i zbiorcze liczby.
+
+## 13. Pracownia I — sześć decyzji o jakości materiału edukacyjnego
+
+[Polski materiał dotyczący higieny jamy ustnej seniorów](https://pacjent.gov.pl/aktualnosc/higiena-jamy-ustnej-u-seniora) [12] i [NIDCR: Oral Hygiene](https://www.nidcr.nih.gov/health-info/oral-hygiene) [3] są przykładami informacji skierowanej do odbiorcy praktycznego. W trakcie pracy porównaj cel, adresata oraz zakres zaleceń. Przygotuj krótkie objaśnienie wybranego pojęcia własnymi słowami. Nie kopiuj ilustracji, nie rozszerzaj zalecenia poza grupę opisaną w dokumencie i nie przypisuj źródłu twierdzeń, których nie zawiera.
+
+| Karta | Fikcyjna sytuacja | Rozwiązanie z uzasadnieniem |
+|---|---|---|
+| UH1 | Poradnik deklaruje, że brak bólu wyklucza chorobę. | Usuń zapewnienie o stanie zdrowia. Brak zgłoszonej dolegliwości nie zastępuje profesjonalnej oceny. |
+| UH2 | Po zajęciach osoba chce zapytać o finansowanie wizyty. | Wskaż oficjalne informacje NFZ i możliwość potwierdzenia warunków u placówki. Nie gwarantuj świadczenia. |
+| UH3 | Plan kontynuacji leczenia opisano jako zwykłą kontrolę. | Rozdziel cele dokumentów; szczegóły pozostaw zespołowi prowadzącemu. |
+| UH4 | Osoba martwi się kosztami i opieką nad dziećmi. | Uwzględnij obie bariery przy planowaniu dostępu, bez obwiniania ani składania obietnic finansowych. |
+| UH5 | W raporcie sześć potwierdzonych terminów nazwano sześcioma ukończonymi wizytami. | Popraw kategorię wyniku. Potwierdzenie terminu nie jest dowodem odbycia wizyty. |
+| UH6 | Grafika o higienie jest nieczytelna na małym ekranie. | Zachowaj tekstowy odpowiednik, czytelne nagłówki i logiczną kolejność informacji. |
+
+Punktacja: po jednym punkcie za rozpoznanie błędu i uzasadnienie bezpiecznej korekty każdej karty, maksymalnie dwanaście punktów. Dodatkowo prowadzący sprawdza oba rachunki ze stacji H3 oraz zrozumiałość karty kontaktowej w obu formatach. Informacja zwrotna ma wskazywać konkretny możliwy do poprawy element, a nie oceniać człowieka. Na przykład zamiast „nie umiesz rozmawiać z pacjentami” napisz „odróżnij potwierdzenie wizyty od jej rezultatu”. Zakończ warsztat jednym pytaniem o to, czego uczestnik jeszcze nie wie i z jakiego wiarygodnego źródła mógłby uzyskać odpowiedź. Użyj wyłącznie kart fikcyjnych; realizacja warsztatu nie oznacza uzyskania kwalifikacji stomatologicznych.
+
+## 14. Bibliografia (Vancouver)
 
 1. WHO. Oral health. [Informacje](https://www.who.int/news-room/fact-sheets/detail/oral-health).
 2. WHO. Sugars and dental caries. 2025. [Informacje](https://www.who.int/news-room/fact-sheets/detail/sugars-and-dental-caries).
@@ -134,5 +179,9 @@ W audycie sześciu kart trzy mają potwierdzony organizacyjny następny krok, dw
 
 8. NICE. Oral health for adults in care homes. NG48, pkt 1.2–1.4. [PDF](https://www.nice.org.uk/guidance/ng48/resources/oral-health-for-adults-in-care-homes-pdf-1837459547845), EN, dostęp 27.12.2026.
 9. Public Health England. Oral care and people with learning disabilities. [Opracowanie](https://www.gov.uk/government/publications/oral-care-and-people-with-learning-disabilities/oral-care-and-people-with-learning-disabilities), EN, dostęp 27.12.2026. Odsyłacze do źródeł, bez kopiowania grafik.
+
+10. NICE. Dental checks: intervals between oral health reviews. CG19, pkt 1.1.3–1.1.5. [PDF](https://www.nice.org.uk/guidance/cg19/resources/dental-checks-intervals-between-oral-health-reviews-pdf-975274023877), EN, dostęp 27.12.2026.
+11. Pacjent.gov.pl. [Zasady leczenia u dentysty](https://pacjent.gov.pl/zasady-leczenia-u-dentysty), PL, dostęp 27.12.2026.
+12. Pacjent.gov.pl. [Higiena jamy ustnej u seniora](https://pacjent.gov.pl/aktualnosc/higiena-jamy-ustnej-u-seniora), PL, dostęp 27.12.2026. Odsyłacze do publicznych źródeł, bez kopiowania grafik.
 
 Materiał czteroletniego kursu do niezależnej recenzji stomatologicznej i próby importu Moodle.
