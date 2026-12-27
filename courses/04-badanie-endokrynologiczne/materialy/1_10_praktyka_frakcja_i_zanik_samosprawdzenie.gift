@@ -1,0 +1,71 @@
+::ENDO_FORM_01_10_01_roznica::Która karta ma stały ubytek do chwili osiągnięcia zera? {
+=C#Odejmuje po osiem punktów.
+~D#D zachowuje trzy czwarte.
+~Żadna#C ma jawnie podaną regułę.
+}
+
+::ENDO_FORM_01_10_02_iloraz::D zaczyna od 32, potem 24. Jaki stan po drugim kroku? {
+=18#Tak, trzy czwarte z 24.
+~16#To wynik C.
+~8#Nie, to dawny ubytek.
+}
+
+::ENDO_FORM_01_10_03_polowa::Kiedy D po raz pierwszy ma zapis nie większy od 16? {
+=Po trzech krokach#13,5 jest mniejsze od 16, 18 jest większe.
+~Po dwóch#W kroku 2 jest 18.
+~Dokładnie po jednym#Po jednym jest 24.
+}
+
+::ENDO_FORM_01_10_04_wielokrotna::Ile początku zachowuje karta F po dwóch krokach? {
+=Jedną czwartą#Połowa połowy.
+~Zero#Nie, podstawy kolejnych połówek są różne.
+~Połowę#To jeden krok.
+}
+
+::ENDO_FORM_01_10_05_ubytek::E zachowuje jedną dziewiątą po dwóch krokach. Jaki jest ubytek względem początku? {
+=Osiem dziewiątych#Tak, jeden minus jedna dziewiąta.
+~Dwie trzecie#To frakcja ubytku pojedynczego kroku.
+~Jedna dziewiąta#To część pozostała.
+}
+
+::ENDO_FORM_01_10_06_korzen::Dwa kroki o tej samej dodatniej frakcji dają jedną dziewiątą. Jaka frakcja? {
+=Jedna trzecia#Iloczyn dwóch takich frakcji to jedna dziewiąta.
+~Jedna dziewiąta#Jej kwadrat jest mniejszy.
+~Jedna połowa#Kwadrat wynosi jedna czwarta.
+}
+
+::ENDO_FORM_01_10_07_suma::W C ile wynosi Z1, gdy G1 to 16, a H1 to 8? {
+=24#Dodajemy stany z tego samego wiersza.
+~12#To średnia, nie suma.
+~64#To stan początkowy.
+}
+
+::ENDO_FORM_01_10_08_wagi::Dlaczego kolejne ilorazy Z są różne? {
+=Zmieniają się udziały G i H#Każda frakcja jest ważona aktualnym udziałem.
+~Zmieniają się obie reguły r#Są stałe w zadaniu.
+~Z jest zawsze średnią bez wag#Nie, stanowi sumę.
+}
+
+::ENDO_FORM_01_10_09_samer::Jeśli oba składniki zachowują połowę, co z sumą? {
+=Także zachowuje połowę#Można wyłączyć wspólny mnożnik.
+~Zawsze zachowuje ćwierć#Nie, to dwa równoległe składniki, nie dwa kroki.
+~Reguła sumy jest całkiem nieznana#Obie reguły podano.
+}
+
+::ENDO_FORM_01_10_10_koniec::S0 to 64, S3 to 8. Co wynika bez założenia stałości reguły? {
+=Końcowy iloraz to jedna ósma#Tak, pośrednie stany pozostają nieznane.
+~W każdym kroku była połowa#Istnieją odmienne historie.
+~S2 wynosi zawsze 16#Jest to wartość warunkowa.
+}
+
+::ENDO_FORM_01_10_11_brak::Po dodaniu obserwacji S1 równego 32 jakie historie z D pozostają zgodne? {
+=D1 i D3#Obie mają 32 w pierwszym kroku.
+~Tylko D2#D2 ma 16.
+~Tylko D1#D3 także pasuje.
+}
+
+::ENDO_FORM_01_10_12_granice::Co opisują liczby ćwiczenia? {
+=Umowne stany papierowe#Tak, nie mają jednostek rzeczywistych.
+~Rzeczywiste narażenie#Nie, brak realnych substancji.
+~Parametry kliniczne#Nie, to nie materiał do decyzji zdrowotnych.
+}
