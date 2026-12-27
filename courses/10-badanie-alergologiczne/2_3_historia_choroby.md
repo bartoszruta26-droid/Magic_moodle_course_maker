@@ -109,6 +109,39 @@ Prowadzący daje dwa fikcyjne opisy. Karta A odnotowuje relację opiekuna, karta
 
 Przygotuj trzy kartoniki z tym samym oznaczeniem produktu Q, ale odmienną metryką zdarzenia. Wybierz, które informacje naprawdę mogą pochodzić z tej samej historii. W przypadku braku wspólnego identyfikatora nie rozstrzygaj tożsamości. W 25 umownych kartach 20 zawiera źródło, 18 opis czasu, 15 obydwa: 80%, 72%, 60%. Co najmniej jedno: 23/25 (92%); dwie karty nie mają żadnego. To audyt kart, nie statystyka reakcji. Prowadzący ocenia zgodność z kartą i sposób komunikowania niepewności. Nie wolno pobierać prawdziwych danych dotyczących dzieci, produktów lub leczenia.
 
+## 8. Pracownia H. Historia zawodowa i zmiana obrazu w czasie
+
+W wywiadzie alergologicznym istotne może być miejsce i okres występowania dolegliwości. [CDC/NIOSH, Diagnosing Work-related Asthma, 28.10.2026][6] opisuje znaczenie obecnej i wcześniejszej pracy, charakteru zadań, zgłaszanych ekspozycji oraz zmian objawów w dni robocze i dni wolne. Możliwe jest opóźnienie początku dolegliwości względem pobytu w pracy; brak szybkiej poprawy poza miejscem pracy nie wyklucza związku. Są to przesłanki do oceny przez odpowiedni zespół kliniczny, nie rozpoznanie alergii lub astmy na podstawie harmonogramu. Nie zalecamy ponownego kontaktu z czynnikiem ani prób wziewnych, nie zmieniamy leczenia i nie uczymy samodzielnego doboru badań.
+
+### Stacja H1. Porządkowanie fikcyjnego tygodnia
+
+| Dzień | Opis modelowy | Granica wniosku |
+|---|---|---|
+| A | Praca i objawy późnym popołudniem | Nieznany mechanizm i czas początku |
+| B | Dzień wolny, utrzymujące się dolegliwości | Nie oznacza braku związku z pracą |
+| C | Dzień pracy bez wpisu o objawach | Brak zapisu, nie jawne zaprzeczenie |
+| D | Nowe zadanie zawodowe, nieznane okoliczności | Nie wolno przypisać konkretnego czynnika |
+
+Uczestnik rozdziela opis czynności, ramy czasu, relację o objawach i niepewność. Nie wyprowadza wniosku o przyczynowości ze współwystępowania. Do ćwiczenia nie przynosi materiałów z miejsca pracy ani nie odtwarza ekspozycji. 
+
+### Stacja H2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HA19 | Dolegliwości zaczęły się kilka godzin po zakończeniu pracy. | Zachować chronologię; nie wykluczać związku z samym opóźnieniem. |
+| HA20 | Brak poprawy podczas jednego dnia wolnego. | Nie rozstrzygać przyczyny na podstawie tej obserwacji. |
+| HA21 | Nazwa stanowiska jest znana, konkretne zadania nie. | Oznaczyć brak; nie domyślać się rodzaju ekspozycji. |
+| HA22 | Zapisano różną częstość objawów w odmiennych okresach. | Sprawdzić metryki i sposób rejestrowania, nie traktować różnicy jako dowodu mechanizmu. |
+| HA23 | Ktoś proponuje celowe powtórzenie niebezpiecznego kontaktu. | Odrzucić eksperyment; właściwa ocena specjalistyczna. |
+| HA24 | W karcie występuje ciężka nagła duszność. | W sytuacji faktycznej natychmiast wezwać 112/999. |
+
+### Stacja H3. Materiał do rozmowy z prowadzącym
+
+Na podstawie strony [NIOSH – Asthma (Work-related)][7] przygotuj dwa pytania o różnicę między zgłaszanym wzorcem występowania dolegliwości a wnioskiem klinicznym. Witryna opisuje również serię edukacyjnych filmów; korzystamy z odsyłacza, nie kopiujemy i nie deklarujemy zweryfikowanego odtwarzania. Prowadzący ocenia kompletność fikcyjnej historii, poprawne odnotowanie opóźnienia i braków oraz zachowanie bezpieczeństwa. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabele są dostępną alternatywą tekstową.
+
+[6]: https://www.cdc.gov/niosh/asthma/hcp/diagnosing/
+[7]: https://www.cdc.gov/niosh/asthma/about/
+
 ## Źródła
 
 1. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/), EN.
@@ -118,5 +151,8 @@ Przygotuj trzy kartoniki z tym samym oznaczeniem produktu Q, ale odmienną metry
 4. NICE. [Drug allergy: diagnosis and management, CG183, 1.2.1–1.2.6](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN; oficjalny odsyłacz do wersji aktualnie udostępnionej, bez reprodukcji.
 
 5. NICE. [Food allergy in under 19s: assessment and diagnosis (CG116)](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, 2011; odsyłacz do zakresu pediatrycznego, bez reprodukcji.
+
+6. CDC/NIOSH. [Diagnosing Work-related Asthma](https://www.cdc.gov/niosh/asthma/hcp/diagnosing/), 28.10.2026, EN.
+7. CDC/NIOSH. [Asthma (Work-related)](https://www.cdc.gov/niosh/asthma/about/), EN.
 
 Odsyłacze sprawdzono 27.12.2026; bez reprodukcji materiałów źródłowych. Cel 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
