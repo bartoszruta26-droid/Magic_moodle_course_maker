@@ -1,0 +1,71 @@
+::PULM_FORM_12_05_DWA_ZRODLA_01::Co oznacza P w ćwiczeniu {
+=Liczbę różnych kart w wystarczającym zestawie#P jest własnością dokumentacyjnego modelu.
+~Obciążenie poznawcze osoby#Nie mierzymy osób.
+~Czas odpowiedzi#Nie mierzymy czasu.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_02::Które karty dają nazwę żółtego znaku w E {
+=E1 i E2#Klucz D trzeba zestawić z nazwą brama.
+~E1#Brakuje nazwy.
+~E3#E3 dotyczy B.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_03::Co wystarcza do ustalenia koloru łuku {
+=E3#E3 ma obie informacje w jednym zdaniu.
+~E2#E2 nie podaje koloru.
+~E1#E1 nie podaje nazwy.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_04::Ile różnych kart wymaga pytanie o numer i kierunek okręgu przed F4 {
+=Trzy#Potrzeba F1 F2 F3.
+~Dwie#Jedna z informacji pozostaje brakująca.
+~Jedna#Nie ma pełnego wiersza w żadnej karcie.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_05::Jaki numer ma P3 w F4 {
+=30#F4 zachowuje wartość F3.
+~10#To numer P1.
+~20#To numer P2.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_06::Co robi przegrupowanie F1 F2 F3 w F4 {
+=Zachowuje treść i zmienia położenie#Wiersze łączą te same klucze.
+~Nadaje nowe znaczenie liczbom#Wartości nie zmieniły się.
+~Mierzy szybkość uczenia#Nie ma takich danych.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_07::Dlaczego gwiazda w G i H nie ma jednej ustalonej nazwy {
+=Brakuje relacji klucza z nazwą#Dwa zestawienia są zgodne z danymi.
+~Brakuje gwiazdy#Gwiazda jest podana.
+~Obydwie nazwy są takie same#Nazwy są różne.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_08::Jak brzmi nazwa gwiazdy po dodaniu H2 {
+=mapa#M7 ma nazwę mapa.
+~atlas#Atlas należy do M8.
+~Nie wiadomo mimo H2#H2 dostarcza brakującej relacji.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_09::Co wystarcza do określenia nazwanego końca połączenia od wejścia {
+=J3#J3 zawiera pełny opis.
+~J1 bez J2#Nie ma nazw.
+~J2 bez J1#Nie ma połączeń.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_10::Czy dwa odwołania do J2 zwiększają P o dwa {
+=Nie gdy chodzi o tę samą kartę#P liczy różne karty nie ponowne odczyty.
+~Tak zawsze#To inna miara niż P.
+~Tak gdy nazwy są różne#Nazwy nie zmieniają liczby fizycznych kart.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_11::Która informacja znika gdy K1 niedostępna i K3 bez liczby B {
+=Liczba punktów wzoru średniego#Brakuje liczby B w pozostałych danych.
+~Nazwa A#K2 i K3 ją zawierają.
+~Litera wzoru z sześcioma punktami#K3 nadal zawiera C.
+}
+
+::PULM_FORM_12_05_DWA_ZRODLA_12::Czego nie dowodzi kompletna karta K3 {
+=Rzeczywistej poprawy rozumienia u osób#Nie badano ludzi ani wyników uczenia.
+~Możliwości odpowiedzi na pytania#Kompletne dane są wystarczające logicznie.
+~Zachowania jawnych relacji#Pary ID oraz opis są zachowane.
+}
