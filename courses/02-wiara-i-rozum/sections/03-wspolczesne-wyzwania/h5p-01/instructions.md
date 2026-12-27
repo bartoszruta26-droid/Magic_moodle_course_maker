@@ -115,3 +115,36 @@ W dotychczasowym modelu przy z = 0,1 linie 400, 500 i 600 nm przechodzą odpowie
 ### Stacja M. Dokumentowanie dowodów przyszłego testu
 
 Zapisz oddzielnie wersję pliku, wynik sprawdzenia arytmetycznego, wynik testu klawiaturą i status wykonania próby. Przykład fikcyjny: „modelowe liczby zgodne, renderowanie nieuruchomione”. To nie jest pełna walidacja techniczna. Dla każdej z sześciu kart przygotuj oczekiwany rezultat i warunek zaliczenia testu, ale nie wpisuj zrealizowania bez dowodu z właściwego środowiska. Wszystkie trzy pakiety pozostają w obecnej wersji, bez zmieniania progu, ocen, konfiguracji i zasad ukończenia kursu. Prowadzący ocenia wyjaśnienie rachunków i rozróżnienie poziomów uzasadnienia; nie ocenia osobistej wiary. Odsyłacze odczytano 27.12.2026.
+
+## Pracownia pilotażowa IV — informacja zwrotna i dostępna kolejność
+
+Dobrze zaprojektowane ćwiczenie objaśnia, dlaczego rozwiązanie jest poprawne, i pozwala uczestnikowi odróżnić błąd w rozumowaniu od błędu arytmetycznego. [H5P, Question Set Tutorial](https://h5p.org/tutorial-question-set) opisuje możliwość konstruowania zestawów pytań i dostosowanej informacji zwrotnej. Dokumentacja wskazuje dostępne funkcje, nie potwierdza ich działania w konkretnej wersji Moodle właściciela. W pilotażu należy porównać tekst pytania, klucz, objaśnienia, wynik punktowy oraz sposób udostępnienia informacji uczestnikowi.
+
+### Stacja N. Trzy warstwy informacji zwrotnej
+
+Zespół przygotowuje modelową dodatkową kartę kontrolną, nie zmieniając istniejących pytań. W karcie fikcyjne linie odniesienia mają 400 i 600 nm, obserwowane 480 i 720 nm. Odpowiedź A: z = 0,2 dla obu par; B: z = 80 nm; C: z = 0,3. Najpierw rozpiszemy dwa rachunki: 80/400 = 0,2 oraz 120/600 = 0,2. Następnie dla każdej odpowiedzi formułujemy odrębne objaśnienie. W przypadku A poprawny wynik wynika ze wspólnej proporcji. W B liczba i jednostka wskazują różnicę długości fali pierwszej linii, nie bezwymiarowy współczynnik. W C brak podstaw do przyjęcia 0,3. Informacja zwrotna nie ocenia osoby; wskazuje, który element obliczenia lub interpretacji wymaga poprawy.
+
+[NASA, Hubble Cosmological Redshift](https://science.nasa.gov/mission/hubble/science/science-behind-the-discoveries/hubble-cosmological-redshift/) pozwala porównać wyjaśnienie modelowe z oficjalnym źródłem dotyczącym zjawiska kosmologicznego. Liczby w naszej karcie są wyłącznie ilustracją arytmetyczną. Nie przypisujemy im statusu danych obserwacyjnych i nie wyprowadzamy samodzielnie odległości ani wniosku teologicznego. Nie dodajemy do istniejącego quizu pytania bez osobnej decyzji o aktualizacji jego zakresu.
+
+### Stacja O. Dostępność odpowiedzi i objaśnień
+
+[WCAG 2.2, Focus Order](https://www.w3.org/WAI/WCAG22/Understanding/focus-order.html) wyjaśnia, że nawigacja sekwencyjna powinna pozostawać logiczna i umożliwiać korzystanie z treści. [WCAG 2.2, Labels or Instructions](https://www.w3.org/WAI/WCAG22/Understanding/labels-or-instructions) dotyczy informacji potrzebnych do prawidłowej obsługi elementów, które przyjmują dane. W przyszłym pilotażu należy odnotować, czy użytkownik jest w stanie odnaleźć treść pytania, odpowiedzi, możliwość sprawdzenia i informację zwrotną. Nie traktujemy poprawności kolejności w dokumencie JSON jako dowodu prawidłowego zachowania fokusu w rendererze. Test wymaga rzeczywistego środowiska, w tym odczytu klawiaturą i technologią wspomagającą.
+
+| Karta | Modelowy problem | Warunek przyszłej kontroli |
+|---|---|---|
+| HP19 | Odpowiedź poprawna pokazuje inną liczbę w wyjaśnieniu. | Porównać odpowiedź, rachunek i feedback; niezależnie od punktacji. |
+| HP20 | Nie wiadomo, czy można wybrać jedną odpowiedź, czy kilka. | Sprawdzić dostępność jasnej instrukcji w aktywności. |
+| HP21 | Po sprawdzeniu odpowiedzi fokus przeskakuje w nieoczekiwane miejsce. | Zweryfikować logiczną kolejność i możliwość dotarcia do objaśnienia. |
+| HP22 | Informację zwrotną przekazuje wyłącznie zmiana koloru. | Wymagać równoważnego komunikatu tekstowego i kontroli odbioru. |
+| HP23 | Uczestnik odczytuje tabelę zamiast GIF, ale nie może przejść do zadania. | Sprawdzić, czy równoważna ścieżka faktycznie umożliwia ukończenie. |
+| HP24 | Opis modelu mówi o widmie rzeczywistej galaktyki, choć wartości są skonstruowane dydaktycznie. | Poprawić źródło danych i granicę wniosku przed publikacją. |
+
+### Stacja P. Macierz dowodu i rachunek testowy
+
+Uczestnik planuje 24 fikcyjne kontrole. Dla 18 jest przygotowany oczekiwany rezultat, dla 16 metoda sprawdzenia, dla 12 obie rubryki. Obie: 50%; co najmniej jedna: 18 + 16 − 12 = 22/24, około 91,7%; dwie nie zawierają żadnego pola. To kompletność planu, nie odsetek zaliczonych testów. Nawet przy dwóch rubrykach wymagany jest dowód wykonania. Wynik przyszłego testu zapisuje się osobno od oczekiwania, wraz z wersją pliku i środowiska. Nie zapisujemy rzeczywistych danych uczestników i nie zmieniamy progu 65%, konfiguracji ani ocen.
+
+W dodatkowym modelu ktoś sprawdza poprawność tylko pierwszego pytania i oznacza wszystkie dziesięć jako zaliczone technicznie. Należy odnotować jeden zbadany przypadek oraz dziewięć pozostałych. Prowadzący planuje także próbę każdej z trzech odpowiedzi w co najmniej jednej reprezentatywnej karcie, aby zobaczyć, czy komunikaty różnią się zgodnie z sensem błędu. Jeżeli odpowiedź się nie zapisuje, należy oddzielić problem interfejsu od treści objaśnienia. Jeżeli zapisuje się punktacja, lecz objaśnienie nie jest dostępne, test dydaktyczny nie jest kompletny. 
+   
+Przykładowy wpis w macierzy: identyfikator pytania, oczekiwana odpowiedź, oczekiwana treść feedbacku, używana metoda nawigacji, status wykonania, wynik i identyfikator dowodu. To propozycja struktury testu, nie gotowy raport z jego wykonania. Nie trzeba rejestrować danych osobowych studentów; przewidziane są jedynie konta i dane syntetyczne w odrębnym środowisku testowym, jeśli jego użycie zostanie zatwierdzone.
+
+Ocena pracowni: po dwa punkty za każdą kartę, cztery za prawidłową arytmetykę karty N oraz cztery za odróżnienie planu od wykonania. Wszystkie trzy pakiety H5P pozostają bez zmian, a te nowe karty służą przygotowaniu późniejszego pilotażu i niezależnej recenzji. Źródła odczytano 27.12.2026.
