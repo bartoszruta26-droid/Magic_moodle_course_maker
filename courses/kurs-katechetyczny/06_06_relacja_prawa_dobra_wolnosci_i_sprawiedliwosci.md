@@ -148,6 +148,45 @@ Prowadzący daje trzy karty. Karta A opisuje zobowiązanie do zwrotu wypożyczon
 
 W fikcyjnym projekcie istnieje 30 materiałów tekstowych i 10 materiałów w równoważnej formie dostępnej. W odrębnym modelu 20 zgłoszeń dotyczy wersji tekstowej, 8 wersji dostępnej, dwa nie zawierają wyboru. Uczestnik rozpoznaje, że liczba zasobów i liczba zgłoszeń dotyczą innych kategorii; nie sumuje ich jako jednej miary potrzeby, nie przypisuje braku wyboru konkretnej preferencji. Planowanie powinno uwzględniać również możliwość odczytu, właściwy zakres i prywatność. Nie przydzielamy rzeczywistej pomocy. Po dwa punkty za PS7–12, cztery za rozróżnienie relacji i cztery za uzasadnienie bez przymusu. Ocena dotyczy sposobu argumentacji, nie wiary uczestników. Istniejący H5P pozostaje bez zmian; dodatkowe karty stanowią rozszerzenie tekstowe.
 
+## 9. Pracownia F – pomocniczość, równa godność i odpowiedzialność instytucji
+
+W katolickiej nauce społecznej osoba nie jest środkiem służącym wyłącznie skuteczności instytucji. [KKK 1881–1885](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1.index.html) [11] ujmuje wspólnotę jako służącą człowiekowi i objaśnia zasadę pomocniczości: większa wspólnota powinna wspierać mniejszą, gdy jest to potrzebne dla dobra wspólnego, zamiast niepotrzebnie przejmować jej odpowiedzialność i inicjatywę. Pomocniczość nie oznacza zaniechania ochrony osoby zagrożonej lub pozostawienia mniejszej organizacji bez środków niezbędnych do realizacji jej zadań. Nie można również powoływać się na tę zasadę w celu uzasadnienia samowolnego przejęcia kompetencji czy ignorowania powszechnie obowiązujących norm. Konkretny zakres uprawnień wynika z właściwego porządku prawnego i wymaga sprawdzenia.
+
+[KKK 1928–1933](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html) [12] oraz [1934–1938](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html) [13] podkreślają godność osoby, szacunek dla jej podstawowych praw oraz odróżnienie równej godności od różnorodności uzdolnień, potrzeb i okoliczności. Równa godność nie wymaga, aby każdy otrzymywał identyczny środek wsparcia niezależnie od okoliczności. Sprawiedliwość wymaga zbadania celu, okoliczności i proporcjonalności wybranego działania. Takie badanie nie uprawnia do różnicowania wartości ludzkiego życia ani do arbitralnego ograniczania praw osób mniej wpływowych.
+
+### Stacja F1. Plan pomocy bez zastępowania decyzji osoby
+
+Fikcyjna biblioteka wspólnotowa chce przygotować materiały do nauki. Mała grupa lokalna zna potrzeby odbiorców, ale nie może samodzielnie przygotować wersji dostępnych. Większa organizacja dysponuje odpowiednim budżetem i narzędziami. Uczestnicy przygotowują dwie alternatywy: centralne narzucenie wszystkim jednej wersji lub wsparcie grupy w przygotowaniu równoważnych form, z poszanowaniem kompetencji i przy zachowaniu odpowiedzialności większej organizacji. Wybór powinien zawierać opis celu, zakresu pomocy, udziału osób zainteresowanych i sposobu zgłoszenia problemu. Żadna grupa nie musi przedstawiać prywatnych danych swojej społeczności w trakcie ćwiczenia.
+
+| Pytanie | Zaprojektuj odpowiedź |
+|---|---|
+| Kto zna potrzeby? | Uwzględnij zainteresowane osoby i właściwą rolę lokalnej grupy. |
+| Czego grupa nie może wykonać samodzielnie? | Opisz konkretną lukę bez osądzania umiejętności ludzi. |
+| Jaka pomoc jest proporcjonalna? | Zaproponuj wsparcie bez zbędnego przejmowania decyzji. |
+| Kto odpowiada za ochronę osób? | Nie pozostawiaj odpowiedzialności nieokreślonej. |
+| Jak można skorygować projekt? | Wskaż jawny sposób zgłoszenia zastrzeżenia. |
+
+### Stacja F2. Sześć przypadków sprawiedliwości społecznej
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PS13 | Większa instytucja przejmuje wszystkie zadania lokalnej grupy, choć ta może je wykonać. | Rozważyć zakres niezbędnej pomocy i zachować uzasadnioną samodzielność. |
+| PS14 | Grupa nie ma zasobów potrzebnych do bezpiecznego wykonania zadania, lecz większa instytucja odmawia wsparcia. | Rozróżnić pomocniczość od zaniechania odpowiedzialności. |
+| PS15 | Wsparcie wymaga ujawnienia prywatnej sytuacji religijnej. | Zastosować kryteria związane z celem i ograniczyć zbędne dane. |
+| PS16 | Wszyscy otrzymują identyczny nieczytelny dla części osób materiał. | Rozważyć równoważną dostępną formę, bez zmiany wartości osoby. |
+| PS17 | Osoba zgłasza zagrożenie poza lokalną grupą, a organizator zakazuje jej szukania pomocy. | Nie utożsamiać autonomii grupy z prawem do ukrywania zagrożenia; umożliwić bezpieczne zgłoszenie właściwemu podmiotowi. |
+| PS18 | Organizator przywołuje zasadę moralną jako dowód, że posiada konkretną władzę prawną. | Odróżnić ocenę moralną od skutków prawnych; sprawdzić właściwą podstawę i kompetencję. |
+
+### Stacja F3. Dwa rejestry zamiast jednego wskaźnika
+
+W fikcyjnej ocenie 24 materiałów 18 ma równoważną wersję tekstową, 16 czytelną nawigację, 12 obie cechy. Udziały wynoszą 75%, około 66,7% i 50%; co najmniej jedną cechę mają 22 materiały (około 91,7%), żadnej dwa. To ocena kart materiałów, nie ocena godności uczestników ani pełny audyt dostępności. Inny rejestr obejmuje pytania o przydatność i trudności w zrozumieniu. Uczestnik wyjaśnia, dlaczego kompletność podstawowych cech nie dowodzi skutecznego dostępu dla każdego i dlaczego nie wolno sumować liczby materiałów z liczbą osób.
+
+### Stacja F4. Uzasadnienie i korekta decyzji
+
+Drugie zadanie: jeżeli grupa zaproponowała publiczny ranking odbiorców pomocy, uczestnik powinien zaproponować rozwiązanie pozwalające przedstawić kryteria bez publikacji listy prywatnych potrzeb. Weryfikuje przy tym, czy zasady są czytelne także dla osoby, która nie zgadza się z decyzją. To test przejrzystości projektu, nie ocena moralna jego autorów.
+
+Dwie grupy porównują swoje propozycje, podając jedną rację za zachowaniem samodzielności i jedną za właściwym wsparciem. Następnie każda poprawia swój plan na podstawie rzeczowego zastrzeżenia drugiej grupy. Nie wymuszamy zgody ani relacji o własnym życiu. Prowadzący ocenia prawidłowe rozróżnienie pojęć, rzeczywiste uwzględnienie godności osób i sposób korekty: dwa punkty za każdą kartę, cztery za weryfikację rachunku i cztery za uzasadnienie oraz granice wniosku. Zaliczenie dydaktyczne nie jest oceną sumienia ani nadaniem kompetencji prawnej. Dotychczasowy H5P pozostaje powiązany z warsztatem, a cztery stacje są jego rozwinięciem tekstowym.
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. Wolność i odpowiedzialność, 1731–1733 [Internet]. [cyt. 24.12.2026]. https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_3/i_freedom_and_responsibility.html
@@ -162,5 +201,9 @@ W fikcyjnym projekcie istnieje 30 materiałów tekstowych i 10 materiałów w r�
 
 9. KKK. [Respect for persons and their goods](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/ii_respect_for_persons_and_their_goods.html), 2410–2412, EN.
 10. KKK. [Human solidarity](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/iii_human_solidarity.html), 1939–1942, EN. Odczyt 27.12.2026.
+
+11. KKK. [The Person and Society](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_1.index.html), 1881–1885, EN.
+12. KKK. [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), 1929–1933, EN; z art. 3, 1928.
+13. KKK. [Equality and Differences Among Men](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/ii_equality_and_differences_among_men.index.html), 1934–1938, EN. Odczyt 27.12.2026.
 
 **Status:** praktyczny materiał do recenzji, uzupełnienia pełnego standardu i sprawdzenia importu Moodle.
