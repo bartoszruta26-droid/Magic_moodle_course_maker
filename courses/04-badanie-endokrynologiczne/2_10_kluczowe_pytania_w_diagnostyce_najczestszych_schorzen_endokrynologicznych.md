@@ -968,6 +968,23 @@ Przygotuj wywiad u osoby po złamaniu nadgarstka po upadku z wysokości własneg
 
 **Kryteria oceny:** rozpoznanie znaczenia złamania niskoenergetycznego, zebranie wtórnych przyczyn i właściwe skierowanie do dalszej oceny.
 
+### 20.7. Pracownia dokumentacyjna — chronologia ekspozycji i niepewność
+
+W [wytycznej ESE i Endocrine Society z 2024 r., R2.9](https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency) [15] zwrócono uwagę na różnych pacjentów wymagających uwzględnienia ekspozycji na glikokortykosteroidy, w tym także postaci innych niż doustne oraz równoczesnego używania kilku postaci. [NICE NG145, 1.2.11](https://www.nice.org.uk/guidance/ng145/chapter/recommendations) [1] uwzględnia informację o przyjmowaniu biotyny, mogącej zakłócać niektóre oznaczenia. Pracownia polega na opisaniu fikcyjnych rekordów, nie na ocenie leczenia ani przygotowaniu do pobierania próbek.
+
+| Karta | Informacja modelowa | Właściwy zapis |
+|---|---|---|
+| EW1 | Objaw wystąpił po zmianie produktu. | Zapisz kolejność bez przesądzania przyczyny. |
+| EW2 | Dokument opisuje preparat miejscowy, bez dalszych danych. | Postać zgłoszona; szczegóły nieustalone. |
+| EW3 | Dwie listy produktów mają różne daty. | Zachowaj źródło i czas każdej, oznacz rozbieżność. |
+| EW4 | Zgłoszono suplement z biotyną; metoda oznaczenia nieznana. | Przekazać informację, nie uznać automatycznie wyniku za błędny. |
+| EW5 | W karcie nie podano daty zmiany leczenia. | Data nieustalona, nie brak zmiany. |
+| EW6 | Pojawia się ciężkie pogorszenie stanu. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc, bez oczekiwania na uzupełnienie karty. |
+
+Przygotuj przekaz obejmujący zgłoszony objaw, chronologię, opis produktów oraz niewiadome. W fikcyjnym audycie pięć z sześciu kart zawiera źródło relacji, trzy również czas opisywanego zdarzenia. To 83,3% oraz 50%; miary kompletności nie są oceną ryzyka ani prawdopodobieństwem przyczyn. Nie obliczamy dawek, nie zalecamy odstawienia leków i nie potwierdzamy rozpoznania.
+
+**[H5P — cztery pola kontekstu wywiadu](h5p/02_10_cztery_pola_kontekstu_wywiadu.h5p)**: klikalna infografika, cztery wybierane etapy, autorski GIF 4 klatki/3,2 s bez zapętlenia i trzy decyzje z indywidualnymi objaśnieniami. Alternatywa tekstowa: tabela EW1–6. Pakiet content-only wymaga bibliotek z manifestu; jeszcze bez importu, testu odtwarzania i dostępności Moodle. Materiał do niezależnej recenzji endokrynologicznej.
+
 ## 21. Test sprawdzający
 
 Wybierz jedną najlepszą odpowiedź, chyba że pytanie wskazuje inaczej.
@@ -1147,6 +1164,8 @@ Poniższe źródła służą do pogłębiania wiedzy i aktualizacji praktyki. Wy
 12. National Osteoporosis Guideline Group. **NOGG 2024: Clinical guideline for the prevention and treatment of osteoporosis.** Dostęp: https://www.nogg.org.uk/
 13. Endocrine Society. **Pharmacological Management of Osteoporosis in Postmenopausal Women. Clinical Practice Guideline.** Dostęp: https://www.endocrine.org/clinical-practice-guidelines/osteoporosis-in-postmenopausal-women
 14. European Society of Endocrinology. **European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with ENSAT.** Eur J Endocrinol. 2023;189(1):G1–G42. Dostęp: https://academic.oup.com/ejendo/article/189/1/G1/7198474
+
+15. Endocrine Society, European Society of Endocrinology. [Glucocorticoid-Induced Adrenal Insufficiency](https://www.endocrine.org/clinical-practice-guidelines/glucocorticoid-induced-adrenal-insufficiency), 2024, R2.9, EN; odsyłacz odczytano 27.12.2026 wraz z NICE NG145 1.2.11. Bez reprodukcji grafik.
 
 ## 24. Podsumowanie rozdziału
 
