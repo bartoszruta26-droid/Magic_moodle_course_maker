@@ -144,6 +144,33 @@ Przygotuj trzy kartoniki: „informacja sporządzona”, „przekaz zarejestrowa
 Uczestnik formułuje zestawienie dwóch wersji fikcyjnego raportu i trzyzdaniową notatkę przekazową. Za każdą kartę można przyznać jeden punkt za rozpoznanie problemu i jeden za uzasadnienie. Wcześniejszy animowany H5P pozostaje powiązany z warsztatem zakresu; nowe stacje uzupełniają go tekstowo. Recenzja kliniczna, lokalna organizacja obiegu wyników oraz pilotaż Moodle pozostają otwarte.
 
 
+## 10. Pracownia E — wyniki niejednoznaczne, brakujące i zakres publikacji
+
+W ocenie badań dokładności diagnostycznej trzeba odróżniać wynik jednoznacznie dodatni lub ujemny od wyniku niejednoznacznego, a każdą z tych kategorii od braku danych. [STARD 2015, pozycje 15–16 oraz 19, 22–24](https://equator-network.org/reporting-guidelines/stard/stard-checklist.html) [6] wymaga transparentnego opisu postępowania z niejednoznacznymi wynikami, brakami i przepływem uczestników badań. Lista jest standardem raportowania publikacji, a nie algorytmem klinicznym ultrasonografii. Nie zmieniamy klasyfikacji badań samodzielnie ani nie interpretujemy obrazów pacjentów.
+
+W [NICE NG250, uzasadnieniu dotyczącym ultrasonografii płuc](https://www.nice.org.uk/guidance/ng250/evidence/a-diagnostic-accuracy-of-lung-ultrasound-compared-to-chest-x-ray-for-diagnosing-pneumonia-pdf-15432554126#page=36) [7] omówiono przydatność ultrasonografii w wybranych sytuacjach opieki szpitalnej, a także znaczenie doświadczenia, ograniczeń i oceny innych patologii. Nie można z wniosku dotyczącego konkretnej populacji wyprowadzać zalecenia zastąpienia każdego badania obrazowego. Zadania poniżej są ćwiczeniami metodologicznymi, nie wyborem metody badania u osoby z objawami.
+
+### Stacja E1. Rachunek modelowego przepływu
+
+W całkowicie fikcyjnej publikacji o umownym teście T uwzględniono 100 kart. Osiemdziesiąt ma jednoznaczny wynik, 12 opis wyniku niejednoznacznego, osiem nie zawiera wyniku. Te rozłączne kategorie stanowią 80%, 12%, 8%. Jeśli wśród 80 jednoznacznych wyników 20 opisano jako dodatnie, odsetek dodatnich w tym podzbiorze wynosi 25%; liczba znanych dodatnich wyników w całej setce to 20%. Nie znamy statusu pozostałych 20 kart, więc nie możemy utożsamiać tej drugiej frakcji z ostatecznym odsetkiem dodatnich wyników wszystkich kart. Bez standardu odniesienia i odpowiednich danych nie ustalimy czułości ani swoistości. Liczby nie opisują ultrasonografii płuc ani żadnego rzeczywistego badania.
+
+### Stacja E2. Sześć przypadków metodologicznych
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| UC13 | Raport niejednoznaczny ujęto jako jednoznacznie ujemny. | Zachować odrębny status. |
+| UC14 | W publikacji pominięto karty bez wyniku, nie podano przyczyny. | Wskazać brak informacji o przepływie i ograniczenie uogólnienia. |
+| UC15 | Pytanie badania dotyczyło tylko jednej kategorii pacjentów szpitalnych. | Nie przenosić wyniku na każdą populację i wskazanie. |
+| UC16 | Dwa testy są zgodne, ale brak standardu odniesienia. | Nie utożsamiać zgodności z trafnością. |
+| UC17 | Opis wykluczenia poszczególnej cechy przedstawiono jako wykluczenie każdej choroby. | Ograniczyć wniosek do zakresu raportu. |
+| UC18 | Fikcyjna karta opisuje nagły ciężki stan podczas oczekiwania na opis. | W rzeczywistym zagrożeniu natychmiast wezwać właściwą pomoc 112/999; nie odraczać. |
+
+### Stacja E3. Mianownik i granica wniosku
+
+W drugiej rundzie prowadzący podaje liczbę kart, nie liczbę odrębnych osób: jedna osoba mogłaby mieć kilka raportów. Uczestnik wskazuje, że jednostka analizy musi być jawnie określona przed obliczeniami. Nie przelicza udziału kart na udział osób bez odpowiednich informacji. Przy porównywaniu dwóch publikacji sam odsetek braków nie wyjaśnia ich przyczyn. Jedna grupa może mieć niepełne wyniki z powodu różnic organizacyjnych, druga z powodu odmiennych zasad kwalifikacji. Dopiero opis metod pozwala ocenić zakres uzasadnionych wniosków. W ćwiczeniu nie odtwarzamy żadnego badania.
+
+Przygotuj trzyzdaniowe streszczenie fikcyjnej publikacji: ile kart zarejestrowano, ile miało jednoznaczny wynik, co pozostało nieustalone. Dalsze pytania wymagają metody badania, informacji o statusie i standardzie odniesienia; nie zastępujemy ich domysłem. Po dwa punkty za UC13–18 i cztery za wskazanie właściwych mianowników wraz z ograniczeniem. Dotychczasowy H5P pozostaje powiązany z warsztatem zakresu i nie został zmieniony. Wszystkie karty są abstrakcyjne, bez zdjęć diagnostycznych, ustawień aparatury i instrukcji badania. Recenzja specjalistyczna i pilotaż Moodle pozostają otwarte.
+
 ## Bibliografia
 
 1. European Respiratory Society. European Respiratory Society statement on thoracic ultrasound. Eur Respir J. 2021;57(3):2001519. https://publications.ersnet.org/content/erj/57/3/2001519
@@ -153,5 +180,8 @@ Uczestnik formułuje zestawienie dwóch wersji fikcyjnego raportu i trzyzdaniow�
 4. NICE. [NG250 Evidence review A: Diagnostic accuracy of lung ultrasound compared to chest X-ray](https://www.nice.org.uk/guidance/ng250/evidence/a-diagnostic-accuracy-of-lung-ultrasound-compared-to-chest-x-ray-for-diagnosing-pneumonia-pdf-15432554126#page=35), EN.
 
 5. American College of Radiology. Practice Parameter for Communication of Diagnostic Imaging Findings. [Internet, dostęp 27.12.2026]. https://gravitas.acr.org/PPTS/DownloadPreviewDocument?DocId=74 — EN, publiczny odsyłacz; bez reprodukcji dokumentu.
+
+6. EQUATOR Network. [STARD 2015 checklist](https://equator-network.org/reporting-guidelines/stard/stard-checklist.html), pozycje 15–16, 19, 22–24, EN.
+7. NICE. [NG250 Evidence review A, zakres i ograniczenia USG](https://www.nice.org.uk/guidance/ng250/evidence/a-diagnostic-accuracy-of-lung-ultrasound-compared-to-chest-x-ray-for-diagnosing-pneumonia-pdf-15432554126#page=36), EN. Odczyt 27.12.2026.
 
 Źródła sprawdzono 24.12.2026; ERS, BTS i NICE ponownie odczytano 27.12.2026. **Status:** szkic praktyczny do recenzji i próbnego importu Moodle. Nie wykonano ani nie interpretowano rzeczywistych badań ultrasonograficznych.
