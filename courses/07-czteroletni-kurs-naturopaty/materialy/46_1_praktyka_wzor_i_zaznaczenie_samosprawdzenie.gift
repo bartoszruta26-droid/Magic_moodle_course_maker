@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_01::Jaka komórka odpowiada parze SZ {
+=H#Zaznaczono obecny znak.
+~F#F dotyczy N.
+~M#M odpowiada SB.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_02::Jaka komórka odpowiada NZ {
+=F#Zaznaczono znak przy kategorii N.
+~R#R odpowiada NB.
+~H#H wymaga S.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_03::Co zmienia przestawienie wpisu A4 na B {
+=F maleje i R rośnie#Stan N pozostaje.
+~H rośnie i M maleje#Karta A4 nie jest S.
+~Liczba N maleje#Zmienia się wpis nie stan.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_04::Ile zgodności mają X i Y {
+=Po szesnaście#H plus R sumuje się do szesnastu.
+~Po dwanaście#Dwanaście to liczba S lub N.
+~X szesnaście i Y osiem#Osiem to liczba Z w Y.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_05::Jaki jest udział Z w zestawie X ze stacji drugiej {
+=Szesnaście na dwadzieścia cztery#Z to H razem z F.
+~Dziesięć na dwanaście#To udział H wśród S.
+~Sześć na dwanaście#To udział F wśród N.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_06::Co zmienia się przy porównaniu P z Q {
+=Rosną zarówno H jak i F#H rośnie z siedmiu do dziewięciu a F z dwóch do czterech.
+~Rośnie tylko H#F również rośnie.
+~Maleje F#F nie maleje.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_07::Dlaczego U nie odróżnia kategorii kodem {
+=Wszystkie wpisy są Z#Obie kategorie otrzymują ten sam kod.
+~Nie ma kart N#U zawiera dziesięć N.
+~Żadna karta nie zawiera S#U zawiera dziesięć S.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_08::Jaki udział H wśród S mają D i E {
+=Cztery piąte#Szesnaście z dwudziestu i osiem z dziesięciu.
+~Trzy piąte#To ogólny udział Z w D.
+~Dwie piąte#To ogólny udział Z w E.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_09::Jak określić udział F wśród N w J {
+=Nieokreślony#Nie istnieje mianownik bo N jest puste.
+~Zero procent#Nie ma kategorii odniesienia.
+~Sto procent#Nie można dzielić przez zero.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_10::Jaki jest możliwy pełny udział H wśród S w L {
+=Trzy piąte lub cztery piąte#Brakujący wpis może mieć dwie wartości.
+~Trzy czwarte zawsze#To udział wśród rozstrzygniętych.
+~Dwie piąte zawsze#Trzy trafienia już potwierdzono.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_11::Czy sam równy udział zgodności potwierdza identyczny profil {
+=Nie#X i Y mają odmienne H oraz F.
+~Tak zawsze#Jeden ułamek nie określa czterech pól.
+~Tak gdy liczba kart jest równa#Sama liczba nie określa wpisów.
+}
+
+::NAT4_46_01_FORM_WZOR_ZAZNACZENIE_12::Co możemy powiedzieć o rzeczywistych zdolnościach uczestnika na podstawie zadania {
+=Nic ponieważ dane są fikcyjne#Analizujemy wymyślone kody.
+~Że uczestnik osiągnął dobrą wrażliwość#Nie badano żadnego uczestnika.
+~Że forma rozróżniania wymaga treningu#Nie ustalano potrzeb ani interwencji.
+}
