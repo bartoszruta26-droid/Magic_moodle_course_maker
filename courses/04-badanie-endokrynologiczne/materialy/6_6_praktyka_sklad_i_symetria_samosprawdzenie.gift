@@ -1,0 +1,71 @@
+::ENDO_FORM_06_06_01_sklad::Czy A1 i A5 mają jednakowy skład znaków? {
+=Nie#A5 ma dwa C i nie zawiera B
+~Tak#Obie mają cztery miejsca ale inne rodzaje
+~Nie wiadomo#Listy są kompletne
+}
+
+::ENDO_FORM_06_06_02_krawedzie::Jak można dopasować A1 do A2? {
+=Zamienić p i q zachowując krawędzie#Oba miejsca mają A
+~Zamienić B i C#Rodzaje muszą zostać zachowane
+~Usunąć krawędź#Zmieniłoby to strukturę
+}
+
+::ENDO_FORM_06_06_03_stopien::Ile sąsiadów ma B na karcie A3? {
+=Trzech#Z r wychodzą trzy krawędzie
+~Dwóch#To liczba dla A1
+~Jednego#Pominięto dwie krawędzie
+}
+
+::ENDO_FORM_06_06_04_obrot::Który cykl należy do klasy ABCD przy samych obrotach? {
+=CDAB#Wszystkie miejsca przesunięto o dwa
+~ADCB#To odwrotna kolejność
+~ACBD#Zmienia następnika A
+}
+
+::ENDO_FORM_06_06_05_odbicie::Który cykl jest odbiciem ABCD z A na początku? {
+=ADCB#Kierunek kolejności uległ odwróceniu
+~BCDA#To obrót
+~ABCD#To oryginalny cykl
+}
+
+::ENDO_FORM_06_06_06_umowa::Co sprawia że B1 i B3 mogą należeć do jednej klasy? {
+=Dopuszczenie odbicia#Zmienia się umowa porównania
+~Zmiana B na C#Nie zachowuje rodzaju znaku
+~Nowy eksport#Nie zmienia dozwolonych przekształceń
+}
+
+::ENDO_FORM_06_06_07_symetria::Czy odbicie ABAC należy do klasy jego obrotów? {
+=Tak#ACAB jest jednym z obrotów
+~Nie#Nie każde odbicie oznacza inną klasę
+~Nie wiadomo#Pełny cykl jest podany
+}
+
+::ENDO_FORM_06_06_08_okres::Ile różnych napisów dają cztery obroty ABAB? {
+=Dwa#ABAB oraz BABA
+~Cztery#Powtórzone napisy nie są różne
+~Jeden#BABA jest innym napisem
+}
+
+::ENDO_FORM_06_06_09_kanon::Dlaczego początek od A nie wystarcza dla AABC? {
+=A występuje dwa razy#Możliwe są AABC i ABCA
+~Brakuje C#C jest zapisane
+~Odbicie zawsze dozwolone#Umowa tego nie przewiduje
+}
+
+::ENDO_FORM_06_06_10_rzut::Które dwa cykle pasują do góry A i dołu C? {
+=ABCD oraz ADCB#B i D można zamienić stronami
+~ABCD oraz ACBD#W ACBD dół zajmuje B
+~ABCD oraz BADC#W BADC góra nie jest A
+}
+
+::ENDO_FORM_06_06_11_sasiedztwo::Czy B obok A rozstrzyga warianty D1? {
+=Nie#B sąsiaduje z A w obu zamkniętych cyklach
+~Tak#W obu przypadkach istnieje krawędź A-B
+~Tylko bez legendy#Brak legendy nie uzupełnia różnicy
+}
+
+::ENDO_FORM_06_06_12_kopia::Czy dwa identyczne rzuty bez identyfikatora dowodzą jednego obiektu? {
+=Nie#Różne pełne układy mogą mieć ten sam rzut
+~Tak#Zgodny rzut nie dowodzi tożsamości
+~Dowodzą dwóch obiektów#Możliwa jest kopia
+}

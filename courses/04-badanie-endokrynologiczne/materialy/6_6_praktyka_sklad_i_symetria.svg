@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Skład, krawędzie, obrót i rzut</title>
+<desc id="desc">Cztery panele przedstawiają te same litery A B C D, różne krawędzie, obroty cykli ABCD i CDAB oraz lustrzane ADCB. Rzut ujawnia tylko A i C na osi pionowej, boki pozostają nieznane.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="24" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Cztery poziomy opisu papierowej karty</text>
+<g font-family="sans-serif" fill="#172f47" font-size="18">
+<rect x="22" y="52" width="418" height="178" rx="14" fill="#dbeafe"/>
+<text x="40" y="82" font-weight="bold">A. Skład: A B C D</text>
+<rect x="42" y="105" width="376" height="48" rx="8" fill="#fff"/><text x="67" y="136">A     B     C     D</text>
+<text x="45" y="188">Liczebności, nie kolejność ani krawędzie</text>
+<rect x="460" y="52" width="418" height="178" rx="14" fill="#fef3c7"/>
+<text x="480" y="82" font-weight="bold">B. Połączenia</text>
+<path d="M518 131 H588 V181 H518 Z M690 131 L765 181 M765 131 L690 181 M690 131 V181 M765 131 V181" stroke="#172f47" stroke-width="3" fill="none"/>
+<g fill="#fff" stroke="#172f47"><circle cx="518" cy="131" r="15"/><circle cx="588" cy="131" r="15"/><circle cx="588" cy="181" r="15"/><circle cx="518" cy="181" r="15"/><circle cx="690" cy="131" r="15"/><circle cx="765" cy="131" r="15"/><circle cx="765" cy="181" r="15"/><circle cx="690" cy="181" r="15"/></g>
+<text x="512" y="137">A</text><text x="582" y="137">B</text><text x="582" y="187">C</text><text x="512" y="187">D</text>
+<text x="684" y="137">A</text><text x="759" y="137">B</text><text x="759" y="187">C</text><text x="684" y="187">D</text>
+<rect x="22" y="246" width="418" height="190" rx="14" fill="#dcfce7"/>
+<text x="40" y="278" font-weight="bold">C. Obrót i odbicie</text>
+<text x="45" y="325">ABCD → CDAB: obrót</text>
+<text x="45" y="368">ABCD → ADCB: odbicie</text>
+<text x="45" y="405" font-size="16">Porównanie zgodnie z przyjętą umową.</text>
+<rect x="460" y="246" width="418" height="190" rx="14" fill="#ede9fe"/>
+<text x="480" y="278" font-weight="bold">D. Rzut pionowy</text>
+<path d="M551 302 V402 M501 352 H601" stroke="#52647a" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="543" y="315">A</text><text x="543" y="412">C</text><text x="500" y="347">?</text><text x="596" y="347">?</text>
+<text x="630" y="329">ABCD</text><text x="630" y="365">ADCB</text><text x="630" y="400" font-size="16">Oba zgodne z rzutem</text>
+</g>
+</svg>
