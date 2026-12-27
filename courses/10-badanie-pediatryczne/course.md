@@ -19,6 +19,7 @@
    - 1.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.4.3. Przypadek kliniczny, dokumentacja i samoocena
 1.5. Wyposażenie i instrumentarium diagnostyczne
+   - [Materiał praktyczny](1_5_wyposazenie_i_instrumentarium_diagnostyczne.md) · [H5P](h5p/01_05_cztery_pola_wyposazenia.h5p)
    - 1.5.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.5.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.5.3. Przypadek kliniczny, dokumentacja i samoocena
