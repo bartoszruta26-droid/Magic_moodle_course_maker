@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_01::Ile bitów ma entropia ośmiu równoprawdopodobnych ID? {
+=Trzy#Logarytm dwójkowy ośmiu to trzy.
+~Osiem#Liczebność nie jest entropią.
+~Jeden#Jeden bit wystarcza dla dwóch równych możliwości.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_02::Jak ważyć entropie gałęzi podziału? {
+=Prawdopodobieństwami gałęzi#To średnia oczekiwana.
+~Jednakowo niezależnie od rozkładu#Równe wagi wymagają równych prawdopodobieństw.
+~Długością nazw#Nazwy nie wyznaczają wag.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_03::Podział 4 i 4 przy równych ośmiu ID daje ile oczekiwanej informacji o ID? {
+=Jeden bit#Pozostają cztery możliwości w obu gałęziach.
+~Trzy bity#Trzy bity to początkowa entropia.
+~Zero bitów#Niepewność spada o jeden.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_04::Podział 1 i 7 przy równych ośmiu ID daje oczekiwany zysk bliski czemu? {
+=0,544 bitu#Uwzględniono rzadką oraz częstą gałąź.
+~3 bitom#Trzy bity daje tylko konkretny rzadki wynik.
+~0 bitom#Podział rozróżnia możliwości.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_05::Jeżeli odpowiedź zawsze jest taka sama, jaki zysk o ID? {
+=Zero#Nie rozdziela możliwości.
+~Jeden#Dwa różne wyniki nie występują.
+~Trzy#Nie identyfikuje karty.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_06::Obie gałęzie mają po dwie karty S i T. Zysk o K przy równym rozkładzie? {
+=Zero#Rozkład kategorii się nie zmienia.
+~Jeden#Niepewność K nadal wynosi jeden.
+~Cztery#Liczba kart nie jest zyskiem.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_07::Dwie gałęzie mają masę prawdopodobieństwa pół na pół. Deterministyczna odpowiedź daje o ID? {
+=Jeden bit#Entropia odpowiedzi wynosi jeden.
+~Cztery bity#Liczba identyfikatorów nie określa tej wartości.
+~Zero bitów#Odpowiedź rozdziela masę.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_08::Dwie gałęzie po dwie karty mają masę trzy czwarte i jedna czwarta. Co liczymy? {
+=Entropię odpowiedzi z mas prawdopodobieństwa#Masy są jawnie nierówne.
+~Zawsze jeden bit z liczebności#Liczebności są równe, masy nie.
+~Entropię z koloru kart#Kolor nie określa prawdopodobieństwa.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_09::Gałąź ma tylko jedną kategorię. Jaka jest warunkowa entropia tej kategorii? {
+=Zero#Niepewność kategorii jest zerowa.
+~Jeden#Jeden dotyczy dwóch równych możliwości.
+~Trzy#Nie zależy w ten sposób od ID.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_10::Rzadki wynik daje trzy bity. Czy to automatycznie wartość oczekiwana? {
+=Nie#Trzeba uwzględnić wszystkie wyniki i wagi.
+~Tak zawsze#Pojedynczy wynik nie jest średnią.
+~Tak jeśli karta ma nazwę A#Nazwa nie wyznacza średniej.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_11::Znamy liczebności gałęzi, nie znamy składu K. Czy zysk o K wyznaczony? {
+=Nie#Skład kategorii pozostaje niewiadomą.
+~Tak zawsze jeden bit#Możliwe są odmienne rozkłady.
+~Tak zawsze zero#Czyste gałęzie mogą być informacyjne.
+}
+
+::ENDO_02_01_FORM_ZYSK_INFORMACJI_12::Czy wynik tego modelu rozstrzyga wartość pytania klinicznego? {
+=Nie#To wyłącznie jawna gra katalogowa.
+~Tak przy równym podziale#Równy podział ID nie ocenia klinicznej przydatności.
+~Tak gdy wynik to jeden bit#Bit nie jest oceną kliniczną.
+}
