@@ -74,6 +74,34 @@ W kolejnej rundzie grupa zapisuje krótkie neutralne wyjaśnienie pojęcia towar
 
 Kryteria oceny: prawidłowe rozróżnienia na podstawie źródeł, język bez przymusu, poszanowanie roli zespołu oraz prawdziwy opis tego, co potwierdzono. Uczestnik może wykonać pracę indywidualnie, w swoim tempie, bez dzielenia się osobistym doświadczeniem. Chronimy jego prawo do odmowy udziału w zadaniu wymagającym prywatnych wyznań. Animowany H5P pozostaje powtórzeniem pojęć §§1–6, a nowe karty służą osobnej pracy źródłowej.
 
+## 9. Pracownia E — nadzieja paschalna i język katechezy o stracie
+
+Przeczytaj [KKK 1680](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_2/christian_funerals.html) [10]. W nauczaniu katolickim sakramenty ukierunkowują życie człowieka ku ostatecznemu spotkaniu z Bogiem, w perspektywie Paschy Chrystusa i zmartwychwstania. O pogrzebie chrześcijańskim mówimy w tym kontekście, ale nie utożsamiamy go z sakramentem namaszczenia. Katecheza ma przekazywać oba zagadnienia z zachowaniem ich odrębności. Nie przygotowujemy obrzędu ani nie rozstrzygamy indywidualnych warunków jego sprawowania.
+
+W [katechezie Franciszka z 17 czerwca 2015 r.](https://www.vatican.va/content/francesco/pl/audiences/2015/documents/papa-francesco_20150617_udienza-generale.html) [11] współczucie wobec osoby przeżywającej stratę łączy się z chrześcijańską nadzieją. Uczestnik odróżnia wypowiedź o nadziei od nakazu ukrywania smutku. Płacz nie jest w proponowanej analizie przedmiotem oceny moralnej ani miarą wiary. Nie wyciągamy wniosków o przeżyciach osób na podstawie ich milczenia, łez czy decyzji o nieuczestniczeniu w rozmowie.
+
+### Zadanie redakcyjne
+
+1. Przygotuj trzyzdaniowe objaśnienie dla fikcyjnej grupy dorosłych: pierwsze zdanie odnosi się do treści KKK, drugie rozróżnia namaszczenie od pogrzebu, trzecie określa granicę wypowiedzi katechety.
+2. Przeczytaj tekst z perspektywy osoby, która nie podziela katolickiego światopoglądu. Czy rozumie treść nauczania bez konieczności publicznej deklaracji? Czy może zgłosić pytanie albo wybrać neutralną analizę źródła?
+3. Zredaguj krótkie zaproszenie do fakultatywnego spotkania informacyjnego bez obietnicy określonych skutków duchowych. Nie zbieraj danych o stanie zdrowia, doświadczeniu śmierci, rodzinie ani przekonaniach.
+4. Sprawdź, czy podano rzeczywisty numer dokumentu, a nie tylko tytuł; czy źródło opisano jako nauczanie religijne, a nie badanie kliniczne.
+
+## 10. Pracownia F — korekta języka towarzyszenia
+
+| Karta | Fikcyjna wypowiedź do korekty | Odpowiedź wzorcowa |
+|---|---|---|
+| ZW13 | Nadzieja oznacza, że osoba nie może płakać. | Nadzieję opisujemy bez wymagania tłumienia emocji; odczytujemy katechezę z 17.06.2015. |
+| ZW14 | Pogrzeb jest tym samym sakramentem co namaszczenie. | Rozróżniamy sakrament namaszczenia od liturgii pogrzebu i ich związku z Paschą. |
+| ZW15 | Znamy ostateczny los osoby, bo otrzymaliśmy krótką notatkę. | Nie orzekamy o czyimś zbawieniu ani stanie duchowym na podstawie dokumentu. |
+| ZW16 | Każdy uczestnik musi podać przykład własnej straty. | Dopuszczamy równoważne zadanie na fikcyjnym przykładzie. |
+| ZW17 | Spotkanie informacyjne ma zastąpić specjalistyczną pomoc osobie w kryzysie. | Rozgraniczamy katechezę i właściwe profesjonalne wsparcie. |
+| ZW18 | Brak odpowiedzi na zaproszenie potwierdza zgodę na kolejny kontakt. | Nie utożsamiamy braku odpowiedzi ze zgodą; szanujemy prywatność. |
+
+### Arkusz jakości do samodzielnej pracy
+
+Ocenie podlegają wyłącznie cechy tekstu: rozróżnienie treści doktrynalnej i przykładu (0–2), prawidłowe oznaczenie źródła (0–2), rozgraniczenie ról (0–2), brak przymusu i przypisywania stanu duchowego (0–2), zrozumiałość i możliwość pracy alternatywnej (0–2). Łącznie 10 punktów, rubryka formacyjna, bez zmiany ocen Moodle. Przykład: tekst z wynikiem 2+2+1+2+1 ma 8/10 punktów, czyli 80%; celem informacji zwrotnej są dwie konkretne poprawki językowe, nie ocena osoby. Grupa może wykonać zadanie bez odgrywania sytuacji żałoby. W przypadku dyskomfortu uczestnik może przerwać lub wybrać analizę tekstu. Nie przedstawiamy tego ćwiczenia jako szkolenia terapeutycznego.
+
 ## Źródła
 
 1. KKK. [Dying in Christ Jesus](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_11/ii_dying_in_christ_jesus.html), 1005–1014, EN.
@@ -86,5 +114,8 @@ Kryteria oceny: prawidłowe rozróżnienia na podstawie źródeł, język bez pr
 7. Kongregacja Nauki Wiary. [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_pl.html), 14.07.2020, PL.
 8. Franciszek. [Św. Józef — patron dobrej śmierci](https://www.vatican.va/content/francesco/pl/audiences/2022/documents/20220209-udienza-generale.html), 9.02.2022, PL.
 9. Kongregacja Nauki Wiary. [Samaritanus bonus](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_con_cfaith_doc_20200714_samaritanus-bonus_en.html), 14.07.2020, EN.
+
+10. KKK. [Christian Funerals](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_2/christian_funerals.html), 1680, EN.
+11. Franciszek. [Prawo do płaczu](https://www.vatican.va/content/francesco/pl/audiences/2015/documents/papa-francesco_20150617_udienza-generale.html), 17.06.2015, PL.
 
 Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja teologiczna i test Moodle otwarte.

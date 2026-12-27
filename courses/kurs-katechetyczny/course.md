@@ -3728,7 +3728,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 61.6. Przygotowanie do życia wiecznego
 - Plik: [61_06_przygotowanie_do_zycia_wiecznego.md](61_06_przygotowanie_do_zycia_wiecznego.md)
-- Status: materiał praktyczny w rozbudowie (1169 słów treści), do niezależnej recenzji
+- Status: materiał praktyczny w rozbudowie (1614 słów treści), do niezależnej recenzji
 - [H5P do pilotażu](h5p/61_06_mapa_przygotowania_do_zycia_wiecznego.h5p)
 
 #### 61.7. Znaczenie oleju chorych
