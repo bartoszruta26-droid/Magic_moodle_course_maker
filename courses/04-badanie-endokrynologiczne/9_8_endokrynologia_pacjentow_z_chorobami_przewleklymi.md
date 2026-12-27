@@ -82,6 +82,37 @@ flowchart TD
 
 Opis alternatywny: stan nagły ma pierwszeństwo; w pozostałych sprawach gromadzimy dane i koordynujemy decyzję ze specjalistą. Plan nie stanowi samodzielnego algorytmu terapii.
 
+
+## 6.1. Pracownia C — priorytety osoby i uzgadnianie kilku niezależnych planów
+
+[NICE NG56](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations) [11] opisuje znaczenie obciążenia chorobami i leczeniem, udziału osoby w decyzjach oraz koordynacji opieki w wielochorobowości. [ADA 2027, rozdz. 4](https://diabetesjournals.org/care/article/50/Supplement_1/S64/173036/4-Comprehensive-Medical-Evaluation-and-Assessment) [1] uwzględnia funkcjonowanie i udział zespołu w całościowej ocenie cukrzycy. Różne cele terapeutyczne nie stanowią automatycznie sprzeczności: trzeba znać ich kontekst, adresata, sposób oceny i datę ustalenia. Uczestnik odróżnia problem organizacyjny od decyzji medycznej. Nie ustala nowych celów glikemii, nie modyfikuje leczenia i nie przepisuje rzeczywistych danych.
+
+### Stacja C1. Katalog planów
+
+W fikcyjnych dokumentach opisano trzy porady dotyczące różnych problemów współistniejących. W pierwszej podano termin kolejnej kontroli, w drugiej zaznaczono potrzebę wyjaśnienia wyniku, w trzeciej znajduje się informacja o trudności w zorganizowaniu kilku wizyt. Nie rozstrzygamy, czy któryś z planów jest właściwy klinicznie. Uczestnik zestawia pytanie, źródło dokumentu, status i odpowiedzialnego odbiorcę. Jeśli dokument aktualny nie jest potwierdzony, nie zastępuje się go starszą kartą. Jeśli nie odnaleziono terminu, nie wpisuje się planu samodzielnie.
+
+| Karta | Modelowy stan | Kierunek rozwiązania |
+|---|---|---|
+| EP1 | Dwa plany opisują różne pytania kliniczne i inne terminy. | Zachować oba zakresy i daty, nie przypisywać sprzeczności z samej różnicy. |
+| EP2 | Osoba zgłasza trudność z dojazdem na kilka wizyt. | Przekazać jej priorytet właściwemu koordynatorowi; nie odwoływać kontroli. |
+| EP3 | Ostatni wydruk pomija wcześniejszy plan, bez informacji o zmianie. | Rozbieżność do wyjaśnienia, nie uznawać poprzedniego planu za uchylony. |
+
+### Stacja C2. Informacja, a nie kwalifikowanie do leczenia
+
+Przedstawiono trzy dodatkowe karty z różnicą między opisem wyniku i zgłoszonym funkcjonowaniem. [KDIGO – CKD Evaluation and Management](https://kdigo.org/guidelines/ckd-evaluation-and-management/) [5] nadal wskazuje wytyczne 2024 i projekt aktualizacji 2027 do przeglądu publicznego. Aktualna kontrola 27.12.2026 nie potwierdziła opublikowania projektu jako finalnych wytycznych. Nie wolno przypisywać dokumentowi statusu obowiązujących zaleceń wyłącznie dlatego, że zawiera numer nowszego roku. Projekt nie jest podstawą zmiany terapii. W przypadku rzeczywistej potrzeby właściwy zespół uwzględnia aktualny stan, dowody, ograniczenia i sytuację osoby.
+
+| Karta | Modelowy stan | Kierunek rozwiązania |
+|---|---|---|
+| EP4 | Automatycznie opisano jeden wskaźnik jako pełną ocenę funkcjonowania. | Zachować wskaźnik i relację jako odrębne informacje. |
+| EP5 | Projekt wytycznych nazwano opublikowaną aktualizacją. | Ustalić rzeczywisty status źródła i datę odczytu. |
+| EP6 | Nowe ciężkie pogorszenie w trakcie leczenia, brak aktualnego wyniku. | W realnym zagrożeniu natychmiastowa pomoc 112/999; nie czekać na dokument. |
+
+W modelowym rejestrze 12 planów dziewięć ma potwierdzonego odbiorcę, a spośród tych dziewięciu sześć ma ustalone dalsze pytanie. Oblicz 9/12 = 75%, 6/9 = 66,67% oraz 6/12 = 50%. Nie są to wyniki leczenia, tylko wskaźniki kompletności fikcyjnych dokumentów. Po jednym punkcie za rozpoznanie luki i uzasadnienie na sześciu kartach, dodatkowo trzy za rachunki. Zaliczenie nie jest kwalifikacją do terapii.
+
+### Interaktywna powtórka
+
+[H5P: cztery pola uzgodnienia opieki](h5p/09_08_cztery_pola_uzgodnienia_opieki.h5p) — cztery aktywne obszary, obrazy porównawcze, autorski GIF 3,2 s i trzy pytania decyzyjne z objaśnieniami. Alternatywa tekstowa: tabele i karty EP1–6. Grafiki opracowane na potrzeby kursu 27.12.2026; bez danych pacjentów i materiału stockowego. Test działania i dostępności w Moodle pozostaje otwarty.
+
 ## 7. Ocena i bibliografia
 
 Rubryka: 0–4 za każde kryterium — kompletność danych, poprawność rachunków, interpretacja ograniczeń, właściwa pilność i poszanowanie zakresu kompetencji (maks. 20). Nieodpowiednie odstawianie leczenia, odkładanie pomocy w stanie nagłym albo udawanie pewnego rozpoznania stanowią błędy krytyczne. Weryfikator ponownie przelicza wszystkie przykłady i zaznacza, których danych brakuje.
@@ -97,4 +128,6 @@ Rubryka: 0–4 za każde kryterium — kompletność danych, poprawność rachun
 9. Endocrine Society. Hypothalamic–Pituitary and Growth Disorders in Survivors of Childhood Cancer. 2018. [Clinical guideline](https://www.endocrine.org/clinical-practice-guidelines/disorders-in-survivors-of-childhood-cancer).
 10. ESE/Endocrine Society. Glucocorticoid-induced adrenal insufficiency. 2024. [Joint guideline](https://www.ese-hormones.org/publications/directory/european-society-of-endocrinology-and-endocrine-society-joint-guideline-diagnosis-and-therapy-of-glucocorticoid-induced-adrenal-insufficiency/).
 
-Źródła sprawdzone 24.12.2026. Scenariusze i diagram autorskie. Niezależna kontrola merytoryczna, rozwinięcie treści i import Moodle pozostają otwarte.
+11. NICE. [Multimorbidity: clinical assessment and management, NG56](https://www.nice.org.uk/guidance/ng56/chapter/Recommendations), EN. Odczyt 27.12.2026; ponownie sprawdzono ADA 2027 i status aktualizacji KDIGO. Publiczne odsyłacze bez kopiowania obcych materiałów.
+
+Źródła podstawowe sprawdzone 24.12.2026. Scenariusze i diagram autorskie. Niezależna kontrola merytoryczna, rozwinięcie treści i import Moodle pozostają otwarte.

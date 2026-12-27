@@ -1318,6 +1318,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Opieka interdyscyplinarna i komunikacja z poszanowaniem pacjenta
 
 ### 9.8. Endokrynologia pacjentów z chorobami przewlekłymi
+- [H5P: cztery pola uzgodnienia opieki](h5p/09_08_cztery_pola_uzgodnienia_opieki.h5p)
 - Cukrzyca i współistniejące choroby przewlekłe
 - Zaburzenia hormonalne w przewlekłej chorobie nerek
 - Endokrynologia w chorobach wątroby
