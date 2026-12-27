@@ -371,6 +371,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ograniczenia palpacyjnej oceny nadnerczy i narządów zaotrzewnowych
 
 ### 3.7. Badanie kończyn
+
+[H5P — wynik, strona, metoda, brak](h5p/03_07_wynik_strona_metoda_brak.h5p)
 - Symetria i obwody kończyn
 - Ocena masy i siły mięśniowej
 - Ocena siły mięśniowej według skali Lovetta

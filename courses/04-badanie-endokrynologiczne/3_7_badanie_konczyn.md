@@ -568,7 +568,7 @@ W zależności od protokołu i kompetencji można wykorzystać:
 - odruch skokowy;
 - ocenę propriocepcji.
 
-Wytyczne ADA 2026 zalecają ocenę czucia ochronnego monofilamentem 10 g lub testem Ipswich wraz z co najmniej jednym dodatkowym badaniem neurologicznym, np. czucia ukłucia, temperatury lub wibracji. Szczegóły protokołu powinny być zgodne z przyjętymi standardami i przeszkoleniem wykonującego.
+Wytyczne ADA 2026 (wydanie historyczne; nowsza wersja 2027, zob. [21–22]) zalecały ocenę czucia ochronnego monofilamentem 10 g lub testem Ipswich wraz z co najmniej jednym dodatkowym badaniem neurologicznym, np. czucia ukłucia, temperatury lub wibracji. Szczegóły protokołu powinny być zgodne z przyjętymi standardami i przeszkoleniem wykonującego.
 
 ## 17. Ocena stóp u pacjenta z cukrzycą
 
@@ -778,6 +778,27 @@ Nie należy zapisywać „neuropatia cukrzycowa potwierdzona” wyłącznie na p
 | Tętno obwodowe |  |  | Miejsce i jakość |
 | Obrzęk |  |  | Lokalizacja i charakter |
 | Deformacje |  |  | Opis lokalizacji |
+
+
+### 23.4. Pracownia dokumentacyjna: porównywalność i status brakujących danych
+
+Wersja ADA *Standards of Care in Diabetes—2027* [21] aktualizuje rozdział dotyczący neuropatii i stóp, a towarzyszące omówienie zmian [22] podkreśla uporządkowanie oceny ryzyka, edukacji i kontroli odpowiedniej do ryzyka. Przy samym odczycie modelowego raportu ważna jest różnica między wynikiem z określonego obszaru a stanem całej kończyny. Nie określamy klinicznej kategorii ryzyka na podstawie pojedynczego wpisu. W pracowni używamy wyłącznie wymyślonych zapisów, bez wykonywania badania, dotykania uczestników, podawania leków lub stosowania urządzeń.
+
+| Karta | Zapis modelowy | Klucz interpretacyjny |
+|---|---|---|
+| EK1 | W opisie prawej stopy jest wynik oceny czucia; pole lewej stopy puste. | Brak danych po lewej; nie zapisywać „prawidłowo obustronnie”. |
+| EK2 | Obwód kończyny 34 cm, później 36 cm, różne punkty pomiaru. | Różnica liczb 2 cm, ale porównanie wymaga zgodności metod i lokalizacji; nie wyznaczamy przyrostu obrzęku. |
+| EK3 | W opisie MRC 3/5 i 4/5 w odmiennych warunkach. | Skala porządkowa; różnica kategorii nie jest procentowym pomiarem siły. Zapisać warunki. |
+| EK4 | Podano „brak owrzodzenia” bez daty oceny. | Ustalenie dotyczy treści zapisu; czas i aktualność nieznane, nie gwarantuje obecnego stanu. |
+| EK5 | W poprzednim opisie potwierdzono dawne owrzodzenie, a nowy wpis go nie wymienia. | Nie usuwać informacji z historii tylko dlatego, że pominięto ją w nowej notatce. |
+| EK6 | Fikcyjna osoba zgłasza nagłą zmianę koloru kończyny i silny ból, wcześniejszy raport był dobry. | Wczesny raport nie unieważnia nowego zagrożenia. W realnej sytuacji konieczna pilna ocena medyczna, a nie powtarzanie ćwiczeń. |
+
+**Rachunek kontroli jakości:** w 20 fikcyjnych rekordach 16 ma określoną stronę, z tych 16 tylko 12 zawiera także lokalizację i metodę. 16/20 = 80%, 12/16 = 75%, 12/20 = 60%. Pierwszy odsetek to kompletność opisu strony, drugi warunkowa kompletność dodatkowych pól, trzeci udział kart spełniających wszystkie wymagania. Nie jest to pomiar częstości choroby. Współuczestnik przelicza wyniki samodzielnie.
+
+W ramach zaliczenia uczestnik poprawia każdą kartę poprzez zapisanie źródła, statusu i zakresu wniosku. Przy braku informacji wybiera „nie oceniono” tylko wtedy, gdy jest to wyraźnie zapisane; w pozostałych sytuacjach „brak danych”. Nie ustala dalszych czynności klinicznych. Ocena niezależnego specjalisty oraz pilotaż Moodle pozostają otwarte.
+
+**[H5P — wynik, strona, metoda, brak](h5p/03_07_wynik_strona_metoda_brak.h5p)**: własna klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje z objaśnieniami i GIF 4 klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych ilustracji, dźwięku i danych pacjentów; nie ustalono osobnej licencji publicznej. Alternatywa tekstowa: sześć kart i obliczenia. Pakiet content-only, zależności w manifeście; test wykonania, dostępności i importu w Moodle otwarty.
+
 
 ## 24. Przypadki kliniczne
 
@@ -1181,7 +1202,7 @@ D. Wyłącznie wynik glikemii
 ## 29. Bibliografia i źródła
 
 1. American Diabetes Association Professional Practice Committee. 12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2026. *Diabetes Care*. 2026;49(Suppl 1). Dostęp: https://doi.org/10.2337/dc26-S012
-2. Bus SA, Sacco ICN, Monteiro-Soares M, Raspovic A, Paton J, Rasmussen A, et al. Guidelines on the prevention of foot ulcers in persons with diabetes (IWGDF 2023 update). *Diabetes Metab Res Rev*. 2024;40(3):e3651. Dostęp: https://doi.org/10.1002/dmrr.3652
+2. Bus SA, Sacco ICN, Monteiro-Soares M, Raspovic A, Paton J, Rasmussen A, et al. Guidelines on the prevention of foot ulcers in persons with diabetes (IWGDF 2023 update). *Diabetes Metab Res Rev*. 2024;40(3):e3651. Dostęp: https://doi.org/10.1002/dmrr.3651
 3. Schaper NC, van Netten JJ, Apelqvist J, Bus SA, Fitridge R, Game F, et al. Practical guidelines on the prevention and management of diabetes-related foot disease (IWGDF 2023 update). *Diabetes Metab Res Rev*. 2024;40(3):e3657. Dostęp: https://doi.org/10.1002/dmrr.3657
 4. Fitridge R, Chuter V, Mills J, Hinchliffe RJ, Sumpio B, Apelqvist J, et al. The intersocietal IWGDF, ESVS, SVS guidelines on peripheral artery disease in people with diabetes mellitus and a foot ulcer. *Diabetes Metab Res Rev*. 2024;40(3):e3686. Dostęp: https://doi.org/10.1002/dmrr.3686
 5. Gornik HL, Aronow HD, Goodney PP, et al. 2024 ACC/AHA Guideline for the Management of Lower Extremity Peripheral Artery Disease. *Circulation*. 2024. Dostęp: https://www.ahajournals.org/doi/10.1161/CIR.0000000000001251
@@ -1200,6 +1221,9 @@ D. Wyłącznie wynik glikemii
 18. European Society of Cardiology. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. *Eur Heart J*. 2024. Dostęp: https://doi.org/10.1093/eurheartj/ehae178
 19. International Working Group on the Diabetic Foot. IWGDF Guidelines 2023. Dostęp: https://iwgdfguidelines.org/guidelines-2023/
 20. National Institute for Health and Care Excellence. Neuropathic pain in adults: pharmacological management in non-specialist settings. NICE guideline CG173. Dostęp: https://www.nice.org.uk/guidance/cg173
+
+21. ADA Professional Practice Committee. [12. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes—2027](https://doi.org/10.2337/dc27-S012). *Diabetes Care*. 50(Suppl 1):S296–S310. EN.
+22. ADA. [Summary of Revisions: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article-split/50/Supplement_1/S6/173035/Summary-of-Revisions-Standards-of-Care-in-Diabetes). EN. Odczyt metadanych i streszczenia zmian 27.12.2026; poprawiono DOI pozycji 2 według wydawcy. Nie przeprowadzono pełnej walidacji wszystkich zaleceń klinicznych rozdziału.
 
 ## 30. Wskazówki dla prowadzącego
 
