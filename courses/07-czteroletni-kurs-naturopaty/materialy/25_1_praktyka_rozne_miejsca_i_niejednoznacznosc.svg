@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="t d">
+<title id="t">Różne miejsca i warunkowa jednoznaczność</title>
+<desc id="d">A: ABB i BAB różnią się na dwóch pierwszych polach. B: AAAB różni się o jedno od AAAA, o trzy od BBBB. C: AABB różni się o dwa od obu. D: A?A? ma dwa jawne braki, nie potwierdzone litery. Tylko fikcyjne papierowe znaki.</desc>
+<rect width="920" height="520" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Różnica w miejscu ≠ ustalony pierwowzór</text>
+<text x="35" y="74" font-size="17">Katalog papierowych liter A i B, żadnych rzeczywistych danych</text>
+<rect x="30" y="100" width="420" height="180" rx="14" fill="#dbeafe"/>
+<text x="48" y="129" font-size="21" font-weight="bold">A. Porównanie pozycji</text>
+<g font-size="24" font-weight="bold">
+<rect x="52" y="150" width="48" height="40" fill="#fff" stroke="#1e40af"/><text x="66" y="179">A</text>
+<rect x="106" y="150" width="48" height="40" fill="#fff" stroke="#1e40af"/><text x="120" y="179">B</text>
+<rect x="160" y="150" width="48" height="40" fill="#fff" stroke="#1e40af"/><text x="174" y="179">B</text>
+<rect x="52" y="196" width="48" height="40" fill="#fff" stroke="#1e40af"/><text x="66" y="225">B</text>
+<rect x="106" y="196" width="48" height="40" fill="#fff" stroke="#1e40af"/><text x="120" y="225">A</text>
+<rect x="160" y="196" width="48" height="40" fill="#fff" stroke="#1e40af"/><text x="174" y="225">B</text>
+</g>
+<text x="235" y="180" font-size="17">różne: 1, 2</text><text x="235" y="216" font-size="17">to samo: 3</text>
+<text x="48" y="261" font-size="17">d=2, choć oba mają jedną literę A</text>
+<rect x="470" y="100" width="420" height="180" rx="14" fill="#fef3c7"/>
+<text x="488" y="129" font-size="21" font-weight="bold">B. Jeden kandydat</text>
+<text x="488" y="165" font-size="19">AAAA ← 1 ← AAAB → 3 → BBBB</text>
+<text x="488" y="203" font-size="17">przy najwyżej jednej różnicy:</text>
+<text x="488" y="238" font-size="20" font-weight="bold">AAAA — warunkowo</text>
+<rect x="30" y="300" width="420" height="190" rx="14" fill="#dcfce7"/>
+<text x="48" y="330" font-size="21" font-weight="bold">C. Remis</text>
+<text x="48" y="376" font-size="19">AAAA ← 2 ← AABB → 2 → BBBB</text>
+<text x="48" y="414" font-size="17">dwa dopuszczalne początki przy t=2</text>
+<text x="48" y="460" font-size="17">Nie wybieraj jednego bez racji.</text>
+<rect x="470" y="300" width="420" height="190" rx="14" fill="#e2e8f0"/>
+<text x="488" y="330" font-size="21" font-weight="bold">D. Jawne braki</text>
+<text x="488" y="375" font-size="25" font-weight="bold">A ? A ?</text>
+<text x="488" y="415" font-size="17">Brak w miejscach 2 oraz 4.</text>
+<text x="488" y="453" font-size="17">Porównuj zachowane pola, nie zgaduj liter.</text>
+</g></svg>

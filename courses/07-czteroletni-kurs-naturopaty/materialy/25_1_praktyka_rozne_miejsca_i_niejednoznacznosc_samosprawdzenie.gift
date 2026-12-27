@@ -1,0 +1,71 @@
+::NATU_FORM_25_01_01_pozycja::ABB i BAB różnią się na ilu pozycjach? {
+=2#Pierwsze i drugie miejsce są różne.
+~0#Liczba liter A jest ta sama, lecz kolejność inna.
+~3#Trzecie pole jest jednakowe.
+}
+
+::NATU_FORM_25_01_02_dlugosc::Czy można bez dodatkowych założeń liczyć odległość Hamminga między AAA i AAAA? {
+=Nie#Długości są różne.
+~Tak, zero#Brakuje ustalonego przyporządkowania.
+~Tak, cztery#To nie jest definicja tej miary.
+}
+
+::NATU_FORM_25_01_03_minimum::C1 zawiera AAA, ABB, BAB, BBA. D wynosi {
+=2#Każda para różnych słów ma odległość dwa.
+~3#Nie wybiera się długości słowa zamiast dystansu.
+~0#Porównujemy różne słowa.
+}
+
+::NATU_FORM_25_01_04_kandydaci::Otrzymano AAB, lista C1, granica jednej różnicy. Ilu kandydatów? {
+=3#AAA, ABB i BAB mają dystans jeden.
+~1#Najbliższy kandydat nie jest jedyny.
+~0#Niezgodność z listą nie oznacza braku kandydatów.
+}
+
+::NATU_FORM_25_01_05_zgodnosc::Otrzymanie słowa należącego do listy oznacza {
+=Zgodność z listą, niekoniecznie pierwotny zapis#Bez granicy zmian historia nie jest ustalona.
+~Brak wszelkich wcześniejszych zmian#Jedno słowo mogło zmienić się w inne.
+~Zawsze niezgodność#To przeciwieństwo podanego faktu.
+}
+
+::NATU_FORM_25_01_06_granica::C2 ma D równe cztery. Granica t równa jeden daje {
+=Co najwyżej jednego kandydata#Cztery jest większe od dwóch.
+~Zawsze co najmniej dwóch#Warunek wyklucza dwóch bliskich kandydatów.
+~Dowód o rzeczywistych danych#To wyłącznie papierowy model.
+}
+
+::NATU_FORM_25_01_07_remis::C2 zawiera AAAA i BBBB. Otrzymano AABB przy t równym dwa. Wniosek? {
+=Dwóch zgodnych kandydatów#Obie odległości to dwa.
+~Na pewno AAAA#Nie ma podstawy do wyboru.
+~Żaden kandydat#Przy granicy dwa oba są zgodne.
+}
+
+::NATU_FORM_25_01_08_historia::Otrzymane BBBA pochodziło według opisu od AAAA. Dystans wynosi {
+=3#Trzy pierwsze miejsca różnią się.
+~1#To dystans od BBBB.
+~0#Nie są identyczne.
+}
+
+::NATU_FORM_25_01_09_brak::AA?B przy liście C2 i granicy jednej różnicy w widocznych miejscach. Kandydat? {
+=AAAA#Jedna różnica; BBBB ma dwie.
+~BBBB#Dwie widoczne różnice przekraczają granicę.
+~Oba#Tylko AAAA spełnia ograniczenie.
+}
+
+::NATU_FORM_25_01_10_pusty::???? oznacza cztery jawnie brakujące litery. Zero różnic w widocznych polach daje {
+=Brak rozróżnienia#Nie ma zachowanych pól do porównania.
+~Potwierdzenie AAAA#Brak dowodu.
+~Potwierdzenie BBBB#Brak dowodu.
+}
+
+::NATU_FORM_25_01_11_wersja::AAAA jest w Z1, ale nie w Z2. Wniosek? {
+=Zgodność zależy od wersji listy#Trzeba ją jawnie ustalić.
+~Z2 jest tym samym co Z1#Listy są różne.
+~Napis się zmienił#Zmieniła się lista odniesienia.
+}
+
+::NATU_FORM_25_01_12_zakres::Co powinien zawierać opis wniosku? {
+=Otrzymany napis, listę, granicę różnic i kandydatów#Bez założeń nie ustala się historii.
+~Tylko najbliższy napis#Możliwy remis i niepewne założenia.
+~Gwarancję bezpieczeństwa informacji#Model nie dotyczy rzeczywistych danych.
+}
