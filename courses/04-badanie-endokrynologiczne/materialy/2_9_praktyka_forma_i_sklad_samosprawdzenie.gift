@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::ENDO_02_09_FORM_FORMA_SKLAD_01::Dlaczego w stacji pierwszej udziały się różnią {
+=Inny skład#M i N mają różne liczebności.
+~Inna prawdziwość odpowiedzi#Reguła jest jednakowa.
+~Nieodczytane wpisy#Wpisy są kompletne.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_02::Jaka jest różnica udziałów w pierwszych dwóch katalogach {
+=50 punktów procentowych#Odejmujemy 30 od 80.
+~30 punktów procentowych#To udział G.
+~80 punktów procentowych#To udział T.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_03::Ile par w stacji drugiej jest zgodnych {
+=Cztery#Dwie oba tak i dwie oba nie.
+~Sześć#Dwie pary różnią się.
+~Dwie#To liczba niezgodnych.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_04::Czy równe sumy tak dowodzą identyczności par {
+=Nie#Zgodność wymaga zachowania par.
+~Tak zawsze#Może istnieć przeciwna niezgodność.
+~Tak gdy katalog ma sześć kart#Liczebność nie ustala par.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_05::Które formularze w stacji trzeciej zachowują warunek i zakres {
+=T1 oraz G1#Oba pytają o co najmniej jedną kropkę w prawym polu.
+~T1 oraz T2#T2 dotyczy całej planszy.
+~G1 oraz G2#G2 wymaga dokładnie jednej.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_06::Czym różni się G2 od G1 {
+=Warunkiem liczby kropek#Dokładnie jedna nie oznacza co najmniej jednej.
+~Składem katalogu#Plansze są te same.
+~Liczbą form#Oba są formami graficznymi.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_07::Co oznacza znak zapytania w stacji czwartej {
+=Brak rozstrzygniętego wpisu#Stan odpowiedzi jest nieustalony.
+~Odpowiedź nie#Nie jest prawdziwym zerem.
+~Odpowiedź tak#Nie został potwierdzony.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_08::Jaki jest udział tak wśród rozstrzygniętych wpisów T w stacji czwartej {
+=Trzy szóste#Sześć wpisów rozstrzygniętych.
+~Trzy ósme#To udział potwierdzonych tak we wszystkich kartach.
+~Dwie ósme#To udział braków.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_09::Ile zgodnych par zaobserwowano wśród pełnych par stacji czwartej {
+=Dwie#C1 i C3 są zgodne.
+~Cztery#To liczba pełnych par.
+~Sześć#To możliwe maksimum po hipotetycznym uzupełnieniu.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_10::Jaka jest różnica udziałów po umownym wyrównaniu składu w stacji piątej {
+=25 punktów procentowych#62,5 minus 37,5.
+~40 punktów procentowych#To różnica surowa.
+~Zero#Różnica nie zanika.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_11::Czy wspólna umowna struktura rozstrzyga przyczynę różnicy {
+=Nie#Pozostaje nierozstrzygnięty kontrast w typach.
+~Tak zawsze#Arytmetyka nie daje przyczynowości.
+~Tak w zbiorze niesparowanym#Brakuje informacji o parach.
+}
+
+::ENDO_02_09_FORM_FORMA_SKLAD_12::Co należy podać przy niejednoznacznym wyniku {
+=Zakres wiedzy oraz niewiadome#To zachowuje granice wniosku.
+~Domysł o intencji#Nie znamy intencji.
+~Automatyczną ocenę formy#Nie rozstrzygnięto poprawności.
+}
