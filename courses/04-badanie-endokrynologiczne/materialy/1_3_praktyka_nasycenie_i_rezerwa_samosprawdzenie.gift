@@ -1,0 +1,71 @@
+::ENDO_FORM_01_03_01_min::Jak działa okienko A, gdy iloczyn przekracza jego kartonik? {
+=Zwraca wartość kartonika#Tak, minimum ogranicza wynik.
+~Zawsze zwraca większy iloczyn#Nie, wtedy nie ma ograniczenia.
+~Zwraca zero#Nie, granica nie jest wyzerowaniem.
+}
+
+::ENDO_FORM_01_03_02_sufit::W przykładzie W jaki jest maksymalny wynik całego modelu? {
+=12#Tak, A przekazuje najwyżej 6, B mnoży przez 2.
+~20#To nominalny kartonik B, nie maksimum osiągalne.
+~24#Nie, A ogranicza z.
+}
+
+::ENDO_FORM_01_03_03_rezerwa::W przykładzie W przy x równym 4 rezerwa końcowa wynosi: {
+=0#Tak, osiągnięto maksimum 12.
+~8#To nominalne miejsce w B.
+~6#Nie, to kartonik A.
+}
+
+::ENDO_FORM_01_03_04_A1::Który blok ogranicza końcowy wzrost w karcie I? {
+=A#Tak, B ma jeszcze miejsce.
+~B#B nie jest pełne.
+~Żaden#Wynik przestaje rosnąć.
+}
+
+::ENDO_FORM_01_03_05_A2::W karcie II po podniesieniu CB z 12 do 16 nowe M wynosi: {
+=16#Tak, A pozwala na większy przekaz.
+~12#Nie, zmieniono ograniczający kartonik.
+~40#To maksymalny przeliczony przekaz A.
+}
+
+::ENDO_FORM_01_03_06_B1::Karty III i IV różnią się gA. Co jest prawdą? {
+=M jest jednakowe#Tak, obie mają CA równe osiem.
+~IV ma dwa razy wyższe M#Nie, mnożnik i sufit różnią się znaczeniem.
+~III ma zawsze większe y#Nie, przy małych wejściach jest odwrotnie.
+}
+
+::ENDO_FORM_01_03_07_B2::Jaki jest przyrost y IV od x równego 3 do 4? {
+=0#Tak, IV jest już ograniczona.
+~12#To początkowy przyrost przed ograniczeniem.
+~24#To wartość y, nie przyrost.
+}
+
+::ENDO_FORM_01_03_08_C1::Czy V i VI mają tę samą funkcję końcową dla wszystkich x? {
+=Tak, oba mają iloczyn 6 i M równe 18#Dobrze, równanie to wykazuje.
+~Nie, bo mają różne z#Różne z nie wykluczają równych y.
+~Tylko dla x równego 0#Nie, funkcje są jednakowe w całej dziedzinie.
+}
+
+::ENDO_FORM_01_03_09_C2::Przy dodatnim gB jak przekształca się mnożenie minimum? {
+=Mnożymy oba argumenty#Tak, zachowujemy ich porządek.
+~Mnożymy jedynie większy argument#Nie, reguła dotyczy obu.
+~Minimum zawsze zmienia się w maksimum#Nie przy dodatnim mnożniku.
+}
+
+::ENDO_FORM_01_03_10_D1::Najwyższy obserwowany wynik w kopercie Z to 15. Co wiemy o M? {
+=M jest co najmniej 15#Tak, ale dokładna wartość nieustalona.
+~M musi być 15#Nie, dalsze wiersze mogą rosnąć.
+~M jest mniejsze od 15#Nie, model już osiągnął 15.
+}
+
+::ENDO_FORM_01_03_11_D2::Czy z przy x równym 2 rozróżnia modele R i S z klucza? {
+=Nie, w obu wynosi 2#Tak, dodatkowe pole nie rozróżnia tych konstrukcji.
+~Tak, w R wynosi 3#Nie, x jest jeszcze mniejsze.
+~Tak, w S wynosi 5#Nie, to jego kartonik.
+}
+
+::ENDO_FORM_01_03_12_granice::Co wolno wnioskować z papierowych kart? {
+=Tylko własności przyjętego modelu#Tak, nie przenosimy liczb na zdrowie.
+~Wartości rzeczywistej regulacji#Nie, karta nie reprezentuje pomiaru.
+~Wskazania do działania klinicznego#Nie, ćwiczenie nie ma takiego celu.
+}

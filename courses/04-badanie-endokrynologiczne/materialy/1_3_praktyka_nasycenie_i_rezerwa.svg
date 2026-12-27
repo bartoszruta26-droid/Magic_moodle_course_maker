@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Kaskada dwóch papierowych okienek</title>
+<desc id="desc">W modelu W A mnoży przez 2 i ma granicę 6, B mnoży przez 2 i ma kartonik 20. Dla x=2 z=4 i y=8; przy x=4 z=6 i y=12. B ma jeszcze 8 miejsc nominalnie, lecz całe wyjście nie może wzrosnąć.</desc>
+<rect width="1000" height="620" fill="#f3f6fa" rx="20"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="40" y="52" font-weight="bold" font-size="30">Nasycenie a rezerwa całej kaskady</text>
+<text x="40" y="83" font-size="20">Przykład W — wyłącznie żetony papierowe</text>
+<rect x="40" y="108" width="920" height="210" rx="14" fill="#dbeafe" stroke="#455e79"/>
+<text x="60" y="140" font-size="23" font-weight="bold">x = 2</text>
+<text x="170" y="140" font-size="23">A: z = 4 z 6</text>
+<rect x="170" y="163" width="260" height="40" rx="5" fill="#fff" stroke="#455e79"/>
+<rect x="170" y="163" width="173.33333333333334" height="40" rx="5" fill="#2563eb"/>
+<text x="170" y="233" font-size="18">Rezerwa A: 2</text>
+<text x="510" y="140" font-size="23">B: y = 8 z 20</text>
+<rect x="510" y="163" width="360" height="40" rx="5" fill="#fff" stroke="#455e79"/>
+<rect x="510" y="163" width="144" height="40" rx="5" fill="#15803d"/>
+<line x1="726" y1="152" x2="726" y2="213" stroke="#172f47" stroke-width="4" stroke-dasharray="6 4"/>
+<text x="510" y="233" font-size="18">Nominalna rezerwa B: 12</text>
+<text x="170" y="283" font-size="22" font-weight="bold">M = 12; końcowa rezerwa = 4</text>
+<rect x="40" y="339" width="920" height="210" rx="14" fill="#dcfce7" stroke="#455e79"/>
+<text x="60" y="371" font-size="23" font-weight="bold">x = 4</text>
+<text x="170" y="371" font-size="23">A: z = 6 z 6</text>
+<rect x="170" y="394" width="260" height="40" rx="5" fill="#fff" stroke="#455e79"/>
+<rect x="170" y="394" width="260" height="40" rx="5" fill="#2563eb"/>
+<text x="170" y="464" font-size="18">Rezerwa A: 0</text>
+<text x="510" y="371" font-size="23">B: y = 12 z 20</text>
+<rect x="510" y="394" width="360" height="40" rx="5" fill="#fff" stroke="#455e79"/>
+<rect x="510" y="394" width="216" height="40" rx="5" fill="#15803d"/>
+<line x1="726" y1="383" x2="726" y2="444" stroke="#172f47" stroke-width="4" stroke-dasharray="6 4"/>
+<text x="510" y="464" font-size="18">Nominalna rezerwa B: 8</text>
+<text x="170" y="514" font-size="22" font-weight="bold">M = 12; końcowa rezerwa = 0</text>
+<text x="40" y="596" font-size="19">Przerywana kreska w B oznacza maksimum osiągalne całej kaskady, nie kartonik B.</text>
+</g>
+</svg>
