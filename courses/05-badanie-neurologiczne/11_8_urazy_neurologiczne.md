@@ -1151,6 +1151,26 @@ Poniższe źródła dobrano z uwzględnieniem wytycznych państwowych, organizac
 - Zalecenia dotyczące operacyjnego odbarczenia rdzenia nie są instrukcją do samodzielnego podejmowania decyzji o zabiegu. Wymagają oceny neurochirurgicznej lub zespołu chirurgii kręgosłupa.
 - Dokumentacja powinna uwzględniać datę obowiązywania lokalnego protokołu, ponieważ wytyczne i standardy mogą ulegać aktualizacji.
 
+## 25. Pracownia informacji po urazie i granic wcześniejszego wyniku
+
+Ćwiczenie obejmuje wyłącznie fikcyjne dokumenty. [NICE NG232, 1.10.8–1.10.9](https://www.nice.org.uk/guidance/ng232/chapter/Recommendations) omawia dostępne zalecenia wypisowe po urazie głowy, kierowane również do osoby sprawującej opiekę, gdy jest to właściwe. [CDC, Signs and symptoms of mild TBI](https://www.cdc.gov/traumatic-brain-injury/signs-symptoms/index.html) zaznacza możliwość wystąpienia objawów z opóźnieniem oraz konieczność niezwłocznej pomocy przy objawach alarmowych. Analiza dokumentu nie stanowi decyzji o wypisie ani oceny bezpieczeństwa opieki w domu. W rzeczywistej sytuacji alarmowej należy natychmiast wezwać odpowiednią pomoc (112/999 w Polsce).
+
+| Karta | Modelowy zapis | Klucz |
+|---|---|---|
+| UN1 | Wcześniejszy wynik opisano bez daty badania. | Nie utożsamiać go z aktualną oceną; ustalić datę i źródło. |
+| UN2 | Osoba zgłasza nową zmianę po sporządzeniu dokumentu wypisowego. | Zachować chronologię; wcześniejszy wynik nie rozstrzyga nowej sytuacji. |
+| UN3 | Podano, że przekazano informacje, ale nie opisano dostępnego formatu. | Zaznaczyć lukę, nie twierdzić, że udowodniono zrozumienie. |
+| UN4 | Opis zawiera relację osoby towarzyszącej przepisaną jako bezpośrednia obserwacja personelu. | Przywrócić źródło oraz rozdzielić oba momenty. |
+| UN5 | W prawdziwej sytuacji po urazie pojawia się narastająca senność, trudność obudzenia lub nowe osłabienie. | Nie czekać na wypełnienie arkusza; niezwłoczna pomoc alarmowa. |
+| UN6 | Informacja o poprzedniej konsultacji jest dostępna, brak danych o obecnym przebiegu. | Nie wnioskować o braku zmian; przekazać ograniczenie właściwemu personelowi. |
+
+### Audyt kompletności dokumentów
+
+W zbiorze 24 kart 18 posiada datę poprzedniej oceny, 15 opis formy komunikatu, a 12 obydwa pola: 75%, 62,5%, 50%. Co najmniej jedno pole: 18 + 15 − 12 = 21/24 (87,5%). Trzy karty bez żadnego. To miary dokumentacji, nie ryzyka pogorszenia po urazie i nie kryteria wypisu. Kursanci uzasadniają każde pole oraz wskazują właściwe ograniczenie.
+
+[H5P — cztery pola informacji po urazie](h5p/11_08_cztery_pola_informacji_po_urazie.h5p): autorska infografika z hotspotami, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją. Alternatywa tekstowa: tabela UN1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane. Niezależna recenzja neurologiczna i ratownicza pozostaje otwarta.
+
+
 ---
 
 **Zasada końcowa:** po urazie najpierw zabezpiecz życie i perfuzję, następnie rozpoznaj lokalizację uszkodzenia, a potem konsekwentnie śledź dynamikę objawów. Prawidłowa ocena neurologiczna jest procesem powtarzalnym, zespołowym i opartym na rzetelnym zapisie – nie jednorazowym testem.
