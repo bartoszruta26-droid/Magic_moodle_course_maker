@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_03_04_FORM_HISTORIA_01::Co oznacza etykieta G lub P w modelu {
+=Drogę zapisu danych#To fikcyjna informacja o kolejności.
+~Stan zdrowia#Nie ma danych medycznych.
+~Wynik badania#Nie wykonujemy badania.
+}
+
+::PULM_03_04_FORM_HISTORIA_02::Q ma przy X dwa G pięć i P trzy. Jaka różnica G minus P {
+=2#Porównujemy tę samą kolumnę.
+~8#To suma wartości.
+~3#Trzy jest wartością P.
+}
+
+::PULM_03_04_FORM_HISTORIA_03::Czy identyczne końce dwóch dróg oznaczają identyczne wszystkie punkty pośrednie {
+=Nie#Q jest kontrprzykładem.
+~Tak#Pośrednie wartości mogą się różnić.
+~Tak gdy są cztery kolumny#Liczba kolumn nie rozstrzyga.
+}
+
+::PULM_03_04_FORM_HISTORIA_04::Jakie nachylenia ma G w R {
+=3,3,3#W tej drodze zmiana Y wynosi trzy na każdy krok.
+~2,2,5#To nachylenia P.
+~0,1,2#To nie jest lista nachyleń G.
+}
+
+::PULM_03_04_FORM_HISTORIA_05::Jaki rozstęp różnic G i P ma S {
+=Zero#Różnice są zerowe.
+~Osiem#Nie wynika z różnic.
+~Cztery#Nie wynika z różnic.
+}
+
+::PULM_03_04_FORM_HISTORIA_06::Czy S ze zmiennymi nachyleniami ma rozdzielone drogi {
+=Nie#Listy G i P są identyczne.
+~Tak zawsze#Nieliniowość i rozdzielenie są różnymi cechami.
+~Tak przy ostatniej pozycji#Ostatnie wartości też są identyczne.
+}
+
+::PULM_03_04_FORM_HISTORIA_07::T kończy P w punkcie 0,1. G zaczyna w 0,0. Czy pełny zapis jest zamknięty {
+=Nie#Y na końcu jest inne.
+~Tak, bo X równe#Zgodność X nie wystarcza.
+~Tak, bo przejście było wspólne#Wspólny punkt przejścia nie zapewnia zamknięcia.
+}
+
+::PULM_03_04_FORM_HISTORIA_08::Jaka jest suma podpisanych pól w U {
+=0#Dodatnie i ujemne pola się równoważą.
+~3#Trzy to nieujemne pole.
+~2#Dwa to największa różnica bezwzględna.
+}
+
+::PULM_03_04_FORM_HISTORIA_09::Czy nieujemne pole U wynosi zero {
+=Nie, wynosi trzy#Po podziale środkowego odcinka suma daje trzy.
+~Tak#Drogi różnią się.
+~Tak, bo suma podpisana zero#Pola podpisane i nieujemne są różne.
+}
+
+::PULM_03_04_FORM_HISTORIA_10::Jaka jest poprawna suma trapezów V {
+=4,5#Środkowy przedział ma długość dwa.
+~3#To wynik z błędną szerokością.
+~0#Różnice nie są wszędzie zerowe.
+}
+
+::PULM_03_04_FORM_HISTORIA_11::W ma nieznane P przy X jeden. Czy wpis jeden jest potwierdzony {
+=Nie, to wariant#Braku nie można uzupełnić jako fakt.
+~Tak, bo daje pole trzy#Prawidłowa arytmetyka nie potwierdza wpisu.
+~Tak, bo inne kolumny są znane#Pozostałe punkty go nie określają.
+}
+
+::PULM_03_04_FORM_HISTORIA_12::W przy wariancie P dwa w brakującej kolumnie ma jakie pole {
+=2#Różnice 0,0,2,0 dają pole dwa.
+~3#To wariant P jeden.
+~0#Dwie różnice trapezów są dodatnie.
+}
