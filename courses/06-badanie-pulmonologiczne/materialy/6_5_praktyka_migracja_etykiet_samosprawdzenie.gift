@@ -1,0 +1,71 @@
+::PULM_FORM_06_05_01_srednia::Trzy karty 14,22,24. Jaka średnia? {
+=20#Suma 60 przez trzy
+~60#To suma
+~14#To jedna karta
+}
+
+::PULM_FORM_06_05_02_transfer::Karta poniżej średniej źródła opuszcza niepustą grupę. Co z jej średnią? {
+=Rośnie#Pozostają wyższe wartości
+~Maleje#Usuwamy wartość niższą
+~Zawsze bez zmian#Tylko równość daje brak zmiany
+}
+
+::PULM_FORM_06_05_03_dwa::x leży pomiędzy niższą średnią B i wyższą A. Przechodzi A do B. Co ze średnimi? {
+=Obie rosną#Poniżej A i powyżej B
+~Obie maleją#To odwrotny warunek
+~Jedna zawsze maleje#Obie mogą rosnąć
+}
+
+::PULM_FORM_06_05_04_ogolna::Czy średnia całego zamkniętego katalogu zmienia się przy samej etykiecie? {
+=Nie#Suma i liczba kart są stałe
+~Tak zawsze#Zmiana grup nie zmienia sumy
+~Musi podwoić się#Nie wynika z transferu
+}
+
+::PULM_FORM_06_05_05_wagi::A ma 2 karty, średnia 23; B ma 4 karty, średnia 8. Jaka średnia ogólna? {
+=13#Suma ważona 78 przez 6
+~15,5#Nieważona średnia średnich
+~31#To suma średnich
+}
+
+::PULM_FORM_06_05_06_rownosc::x równa się średniej A przed jej opuszczeniem. Co z A? {
+=Bez zmian#Usunięcie wartości równej średniej
+~Rośnie ściśle#Nie przy równości
+~Maleje ściśle#Nie przy równości
+}
+
+::PULM_FORM_06_05_07_brak::Z ma znany wynik lecz nieznaną etykietę. Co można policzyć? {
+=Średnią pełnego katalogu#Etykieta nie jest potrzebna do tej średniej
+~Każdą średnią grupy na pewno#Brak członkostwa
+~Nic#Znane wartości pozwalają liczyć całość
+}
+
+::PULM_FORM_06_05_08_kopia::Pojawił się drugi wydruk Y z tym samym ID. Ile nowych obiektów? {
+=Zero#To drugi egzemplarz
+~Jeden#Kopia nie jest nowym obiektem
+~Dwa#Liczba egzemplarzy nie jest liczbą nowych obiektów
+}
+
+::PULM_FORM_06_05_09_zmiana::Jedna karta zmienia wynik i etykietę. Jak analizować? {
+=Rozdzielić oba kontrasty#Podając kolejność i wersję
+~Tylko etykietę#Wartość również się zmieniła
+~Tylko wynik grupy#Może zacierać skład
+}
+
+::PULM_FORM_06_05_10_sciezka::Dwie ścieżki rozkładu dają sumę tej samej różnicy. Czy składniki muszą być równe? {
+=Nie#Wybrana kolejność może zmieniać części
+~Tak zawsze#Całość nie wymusza identyczności składników
+~Suma musi być różna#Obie mają te same punkty końcowe
+}
+
+::PULM_FORM_06_05_11_podzbior::Przenosimy dwa elementy. Jakie x stosujemy w warunku podwójnego wzrostu? {
+=Średnią podzbioru#Z zachowaną liczebnością
+~Ich sumę#Nieporównywalna z pojedynczą średnią
+~Większą wartość#Nie uwzględnia całego transferu
+}
+
+::PULM_FORM_06_05_12_granice::Obie średnie wzrosły po migracji. Co z indywidualnymi wynikami? {
+=Nie wynika automatycznie ich poprawa#Skład grup może się zmienić
+~Wszystkie wzrosły#Nie ma takiej podstawy
+~Wszystkie spadły#Nie ma takiej podstawy
+}

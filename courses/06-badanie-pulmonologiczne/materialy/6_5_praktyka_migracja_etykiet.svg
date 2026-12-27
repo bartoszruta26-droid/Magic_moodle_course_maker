@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="t d">
+<title id="t">Przeniesienie etykiety, zachowany katalog</title>
+<desc id="d">G0 A ma 18,24,30 średnia 24, B ma 4,8,12 średnia 8. G1 A ma 24,30 średnia 27, B ma 4,8,12,18 średnia 10,5. Ogólna średnia 16 bez zmian.</desc>
+<rect width="880" height="450" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Zmiana etykiety, nie wyniku karty</text>
+<rect x="35" y="75" width="390" height="250" rx="12" fill="#dbeafe"/>
+<text x="55" y="111" font-size="23" font-weight="bold">G0 · Przed</text>
+<text x="55" y="153" font-size="20">A: 18, 24, 30</text>
+<text x="55" y="185" font-size="21" font-weight="bold">Średnia A = 24</text>
+<text x="55" y="238" font-size="20">B: 4, 8, 12</text>
+<text x="55" y="270" font-size="21" font-weight="bold">Średnia B = 8</text>
+<rect x="455" y="75" width="390" height="250" rx="12" fill="#dcfce7"/>
+<text x="475" y="111" font-size="23" font-weight="bold">G1 · Po</text>
+<text x="475" y="153" font-size="20">A: 24, 30</text>
+<text x="475" y="185" font-size="21" font-weight="bold">Średnia A = 27</text>
+<text x="475" y="238" font-size="20">B: 4, 8, 12, 18</text>
+<text x="475" y="270" font-size="21" font-weight="bold">Średnia B = 10,5</text>
+<path d="M225 149 C350 145 380 225 455 235" stroke="#b48119" stroke-width="4" fill="none"/>
+<rect x="35" y="345" width="810" height="57" rx="12" fill="#ede9fe"/>
+<text x="55" y="381" font-size="23" font-weight="bold">Całość: 96 / 6 = 16 w obu wersjach</text>
+<text x="35" y="435" font-size="18">Wartości papierowych kart · nie dane kliniczne</text>
+</g>
+</svg>
