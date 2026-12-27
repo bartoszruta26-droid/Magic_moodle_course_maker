@@ -1,55 +1,71 @@
 # 7.1.1. Cel: bezpieczna obsługa pacjenta obcojęzycznego
 
-*Rozdział szczegółowy (podrozdział) tematu 7.1 — Wprowadzenie do języka obcego zawodowego masażysty*
+[Powrót do tematu 7.1](01-wprowadzenie-do-jezyka-obcego-zawodowego-masazysty.md) · [H5P: cztery pola komunikacji](07_01_cztery_pola_komunikacji.h5p)
 
-## Dlaczego to ważne
+> Materiał do recenzji zawodowej, prawnej i językowej. Praca na wymyślonych rozmowach, bez wykonywania masażu, testów albo zbierania danych zdrowotnych. Nie stanowi potwierdzenia kwalifikacji MED.10.
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+## 1. Bezpieczeństwo komunikacji jako cel edukacyjny
 
-## Istota zagadnienia — ujęcie systematyczne
+Najważniejszą funkcją obcego języka nie jest imponowanie biegłością. Jest nią zapewnienie rozmówcy możliwości zrozumienia informacji, zadania pytania, odmowy i wyrażenia własnej preferencji. Osoba może mówić płynnie o sprawach codziennych, ale nie rozumieć specjalistycznego słownictwa. Możliwa jest również sytuacja odwrotna: rozmówca zna fachowe nazwy, lecz ma trudność ze zrozumieniem szybkiego komunikatu lub z odczytaniem formularza. Trudność nie jest dowodem braku kompetencji intelektualnych. Pracownik powinien oceniać jakość przekazu, nie wartość człowieka.
 
-Każdy element tego tematu rozkładamy na cztery warstwy kompetencji:
+W świadczeniach zdrowotnych zrozumiała informacja przed decyzją jest istotna dla zgody; [Rzecznik Praw Pacjenta][1] wyjaśnia znaczenie tego prawa. W tym kursie ćwiczenie językowe nie zastępuje wymogów związanych z rzeczywistym świadczeniem opieki. Nie wyjaśniamy leczenia spoza kompetencji, nie przedstawiamy niezweryfikowanych diagnoz i nie uznajemy odpowiedzi wyuczonej na pamięć za ważną zgodę. Gdy porozumienie nie jest możliwe, należy je zapewnić w odpowiedni sposób przed podjęciem czynności, której nie wyjaśniono. W sytuacji faktycznego nagłego zagrożenia priorytetem jest wezwanie pomocy, a nie zaliczenie dialogu.
 
-1. **Wiedza (dlaczego)** — mechanizmy fizjologiczne i patofizjologiczne, definicje i klasyfikacje zgodne z literaturą akademicką (Załącznik L) oraz terminologią (Załącznik G).
-2. **Umiejętność (jak)** — kolejność czynności, dobór techniki, siły, tempa i czasu; ergonomia dłoni i ciała masażysty; kontrola efektu w trakcie i po zabiegu.
-3. **Bezpieczeństwo (czy wolno)** — kwalifikacja: wskazania, przeciwwskazania bezwzględne i względne (Załącznik D), sygnały alarmowe wymagające pilnej konsultacji lekarskiej (Załącznik E), procedura pierwszej pomocy gdy zawodzi organizm (Załącznik J).
-4. **Etyka i dokumentacja (dla kogo i na piśmie)** — świadoma zgoda, tajemnica zawodowa, RODO, wpis w karcie (Załącznik C); kodeks: prawda, piękno, sprawiedliwość (Załącznik K); granice kompetencji (Załącznik M).
+## 2. Pracownia A. Cztery pola krótkiej rozmowy
 
-## Metodyka postępowania — krok po kroku
+| Pole | Angielski | Polski |
+|---|---|---|
+| Język | Which language would you prefer? | W jakim języku woli Pan/Pani rozmawiać? |
+| Wyjaśnienie | I can explain that in a different way. | Mogę wyjaśnić to inaczej. |
+| Decyzja | You can say no or ask me to stop. | Można odmówić lub poprosić mnie o przerwanie. |
+| Ograniczenie | I do not understand this clearly. Let us arrange language support. | Nie rozumiem tego wystarczająco jasno. Zorganizujmy wsparcie językowe. |
 
-1. Przygotowanie stanowiska i siebie: higiena rąk (I.1/I.2), gotowe środki poślizgowe dobrane do skóry klienta (H), spokój i koncentracja.
-2. Wywiad ukierunkowany na to zagadnienie: chorobę, leki, ostatni zabieg, samopoczucie dnia; sprawdzenie listy przeciwwskazań.
-3. Kwalifikacja i uzgodnienie planu z klientem: cel zabiegu, obszary pracy, sygnał „stop”, przewidywane odczucia.
-4. Wykonanie techniki w prawidłowej kolejności i doborze parametrów (tempo, nacisk, czas), z bieżącą kontrolą reakcji klienta i własnej ergonomii.
-5. Zakończenie: pozycja pozioma 2-3 min, napicie wody, instruktaż domowy w granicach kompetencji.
-6. Dokumentacja karty zabiegu + obserwacje; ewentualne skierowanie (C.11) i wpis do dziennika praktyki.
+Kursant odczytuje zdanie angielskie, podaje polskie znaczenie i wybiera właściwą kartę sytuacji. Nie wymaga się akcentu rodzimego użytkownika języka. Oceniane są komunikatywność, zachowanie intencji, brak obietnic bez podstaw i zdolność do przyznania, że rozmowa wymaga wsparcia. W miarę potrzeb uczestnik może używać wydruku, syntezy mowy lub wersji dużym drukiem; ćwiczenie jest dostępne w obu językach. Nie używa prawdziwych danych osób.
 
-## Scenariusz sytuacyjny (studium przypadku)
+## 3. Pracownia B. Sprawdzenie zrozumienia bez egzaminowania rozmówcy
 
-Do gabinetu zgłasza się osoba z dolegliwościami opisanymi w tym zagadnieniu. Zadanie masażysty: nie zgadywać diagnozy, lecz rzetelnie przeprowadzić kwalifikację. Jeśli obraz zawiera którykolwiek punkt bezwzględny — zabieg odstępujemy, sporządzamy skierowanie i informujemy o powodach spokojnie, bez straszenia. Jeśli przeciwwskazanie jest względne — modyfikujemy technikę, czas i pozycję, dokumentując decyzję. Po zabiegu pytamy o odczucia w skali liczbowej i zapisujemy je: to dane do oceny skuteczności i bezpieczeństwa.
+[AHRQ, Teach-Back][2] opisuje metodę kontroli jasności przekazu: zamiast ograniczać się do pytania zamkniętego, prosi się rozmówcę o wyjaśnienie sensu własnymi słowami. To narzędzie komunikacji, nie test inteligencji i nie dowód prawnej ważności zgody. Jeżeli odpowiedź pokazuje rozbieżność, pracownik przede wszystkim zmienia sposób wyjaśniania. W fikcyjnym przykładzie pracownik powiedział, że można w dowolnym momencie przerwać, a osoba rozumie to jako możliwość przerwania dopiero po określonym czasie. Odpowiedź modelowa: „Perhaps I did not explain this clearly. You can ask me to stop at any time”. Następnie uczymy się ponownie wyjaśnić znaczenie bez nacisku.
 
-## Najczęstsze błędy początkujących
+Kolejny wariant zawiera kartę, gdzie osoba prosi o przedstawienie tego samego tekstu na piśmie. Kursant przekazuje wersję czytelną, pyta o preferowaną formę kontaktu i przyznaje, że napisanie informacji nie gwarantuje jej zrozumienia. W razie potrzeby należy skorzystać z odpowiedniego wsparcia językowego. [NHS England][3] podkreśla potrzebę bezpiecznej organizacji tłumaczenia, uwzględniając prywatność oraz ryzyko nieformalnego tłumaczenia i aplikacji. To zagraniczny przykład organizacyjny, nie przepis obowiązujący w Polsce.
 
-- Pośpiech i pominięcie etapu wywiadu „bo klient stały” — każdy dzień przynosi nowe przeciwwskazania (leki, infekcje, zabiegi stomatologiczne, szczepienia).
-- Praca zbyt dużym naciskiem „im bardziej boli, tym lepiej” — ból nie jest miarą skuteczności; obowiązuje granica komfortu klienta.
-- Brak dokumentacji albo wpis „po godzinach” z pamięci — uchybienie prawne i jakościowe.
-- Wchodzenie w rolę diagnosty/terapeuty chorób systemowych — przekroczenie kompetencji (patrz Załącznik M).
-- Zaniedbanie własnej ergonomii — kontuzja masażysty to realne ryzyko i koszt społeczny zawodu.
+### Sześć kart decyzji
 
-## Pytania utrwalające
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JL1 | Osoba przytakuje, ale nie rozumie zakresu proponowanej usługi. | Nie traktować gestu jako zgody; wyjaśnić i umożliwić pytania. |
+| JL2 | Pracownik nie rozumie słowa opisującego dolegliwość. | Przyznać brak zrozumienia, zorganizować odpowiednie wsparcie. |
+| JL3 | Osoba woli czytać niż słuchać szybko wypowiadanych zdań. | Zaproponować dostępną formę informacji. |
+| JL4 | Towarzysz odpowiada zamiast rozmówcy bez ustalenia jego preferencji. | Zwrócić się do osoby, chronić jej udział i prywatność. |
+| JL5 | Rozmówca mówi „Please stop”, a pracownik próbuje nakłonić go do kontynuacji. | Uszanować sprzeciw; w ćwiczeniu nie wykonujemy żadnej czynności. |
+| JL6 | Pracownik chce wpisać w nieautoryzowaną aplikację dane zdrowotne w celu tłumaczenia. | Nie przekazywać danych; zorganizować dopuszczony poufny sposób komunikacji. |
 
-1. Omów mechanizmy leżące u podstaw: Cel: bezpieczna obsługa pacjenta obcojęzycznego. Co z tego wynika dla techniki masażu?
-2. Wymień przeciwwskazania bezwzględne i względne dotyczące tego zagadnienia oraz swoje postępowanie w razie ich stwierdzenia.
-3. Zaplanuj zabieg dla klienta z tym problemem: pozycja, środki, kolejność technik, czas, kryteria przerwania.
-4. Jak udokumentujesz kwalifikację, zgodę i przebieg? Do którego załącznika odsyłasz?
-5. Czego NIE wolno Ci powiedzieć klientowi o tym stanie zdrowia i jak sformułujesz bezpieczną, życzliwą informację?
+## 4. Pracownia C. Uporządkowanie fikcyjnego zapisu
 
-## Słowniczek minimalny
+W dziesięciu modelowych kartach siedem zawiera wskazaną preferencję językową, sześć wybraną formę kontaktu, cztery oba pola. Oblicz kompletność obu pól: 4/10 = 40%; co najmniej jednego: (7+6−4)/10 = 90%. W jednej karcie brakuje obu. Jest to audyt formularza, nie pomiar biegłości ani zgody. Brak zapisu trzeba odróżnić od sytuacji, w której osoba świadomie nie podała danej informacji. Zadanie nie wymaga podawania własnego pochodzenia czy historii zdrowia.
 
-Terminy kluczowe dla tego podrozdziału znajdziesz w Załączniku G (słownik terminów medycznych i masażowych). Ucz się ich w kontekście zdania, nie listy: „hiperemia czynna po głaskaniu odpływowym”, „spastyczność — techniki hamujące”, „limfangion — drenaż, nie ugniatanie”.
+~~~mermaid
+flowchart TD
+ A[Preferencja języka] --> B[Zrozumiała informacja]
+ B --> C[Możliwość pytania i odmowy]
+ C --> D{Czy sens jest zrozumiały?}
+ D -->|Nie| E[Właściwe wsparcie językowe]
+ E --> B
+ D -->|Tak| F[Odrębne ustalenia zgodne z kompetencjami]
+~~~
 
----
+Alternatywa: najpierw ustal formę komunikacji, potem przekaż informację i pozostaw miejsce na pytania oraz odmowę. Jeśli przekaz jest niejasny, nie zastępuj go domysłem; użyj właściwego wsparcia. Zrozumienie nie jest automatycznie zgodą na czynność.
 
-**Pamiętaj:** prawda — opieraj się na aktualnej wiedzy i nie obiecuj rzeczy spoza kompetencji; piękno — czyń dotyk służbą godną drugiego człowieka; sprawiedliwość — ten sam standard bezpieczeństwa i troski dla każdego klienta, bez względu na cenę usługi, wiek, płeć, pochodzenie czy stan zdrowia.
+## 5. Kryteria i H5P
 
-<!-- subch-v2 -->
+Za sześć kart po dwa punkty, cztery za obliczenia oraz cztery za odróżnienie zrozumienia od zgody i za ochronę poufności. Nie przyznajemy punktów za udawanie biegłości, wymuszanie decyzji albo praktykę manualną. Ćwiczenie można zaliczyć pisemnie, ustnie lub z wykorzystaniem czytnika ekranu. H5P zawiera cztery klikalne pola, grafikę porównawczą, czteroklatkową animację bez zapętlenia oraz trzy pytania z wyjaśnieniami. Alternatywa: powyższa tabela i karty. Pakiet wymaga dostępności bibliotek zadeklarowanych w manifeście; jego działanie w Moodle nie zostało jeszcze sprawdzone.
+
+## Źródła
+
+1. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej][1], PL.
+2. Agency for Healthcare Research and Quality. [Use the Teach-Back Method: Tool 5][2], EN.
+3. NHS England. [Improvement framework: community language translation and interpreting services][3], EN.
+
+[1]: https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta
+[2]: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
+[3]: https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/
+
+Odczyt 27.12.2026. Źródła linkowane, bez reprodukcji. Docelowo 2500–3500 słów podrozdziału; dalsze pogłębienie, niezależna recenzja i pilotaż otwarte.

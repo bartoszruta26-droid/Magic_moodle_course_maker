@@ -1,110 +1,38 @@
 # 7.1. Wprowadzenie do języka obcego zawodowego masażysty
 
-## Wprowadzenie
+> Materiał dydaktyczny do niezależnej recenzji językowej, zawodowej i prawnej. Ćwiczenia odbywają się na fikcyjnych kartach, bez dotyku, rzeczywistych danych zdrowotnych, kwalifikowania do zabiegu lub przyznawania uprawnień. Zaliczenie kursu prywatnego nie jest państwowym potwierdzeniem kwalifikacji MED.10.
 
-Moduł rozwija zawodowy język obcy: słownictwo anatomiczne i masażowe, czytanie dokumentacji i tekstów fachowych, rozmowę z klientem obcojęzycznym oraz przekazywanie informacji z materiałów wizualnych i audiowizualnych.
+## Cele i plan
 
-Temat „7.1. Wprowadzenie do języka obcego zawodowego masażysty” realizuje 10 zagadnień szczegółowych ze spisu treści kursu. Opanowanie ich jest warunkiem zaliczenia modułu i niezbędnym przygotowaniem do części praktycznej egzaminu potwierdzającego kwalifikację MED.10.
+Język zawodowy pomaga wyjaśnić zakres usługi, rozpoznać niezrozumienie, chronić intymność oraz przekazać informację. Człowiek mający trudności językowe może wyrazić swoje zdanie; nie należy mylić barier komunikacyjnych z brakiem zdolności decydowania. W opiece zdrowotnej prawo do zrozumiałej informacji i świadomej zgody przedstawia [Rzecznik Praw Pacjenta][1]. Nie każdy masaż jest świadczeniem zdrowotnym; właściwe obowiązki i zakres czynności wymagają oceny prawnej i zawodowej.
 
-## Cele szczegółowe — po tym temacie uczestnik potrafi:
+| Zagadnienie programu | Cel warsztatu |
+|---|---|
+| 7.1.1 Bezpieczna obsługa | Rozpoznać, kiedy komunikacja jest niewystarczająca |
+| 7.1.2 Wybór języka | Uzgodnić język i sposób komunikowania się |
+| 7.1.3 Wymowa i zrozumienie | Porównać słowa i krótkie komunikaty |
+| 7.1.4 Słownictwo | Stosować wyrażenia w odpowiednim kontekście |
+| 7.1.5 Grzeczność | Formułować pytania bez presji |
+| 7.1.6 Komunikacja niewerbalna | Rozróżniać gest od potwierdzenia zgody |
+| 7.1.7 Różnice kulturowe | Pytać o indywidualne preferencje |
+| 7.1.8 Poufność | Chronić informacje niezależnie od języka |
+| 7.1.9 Tłumacz | Respektować prywatność i potrzebę tłumaczenia |
+| 7.1.10 Etyka | Ujawniać granice biegłości i kompetencji |
 
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **7.1.1 7.1.1. Cel: bezpieczna obsługa pacjenta obcojęzycznego**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **7.1.2 7.1.2. Wybór języka: najczęściej angielski, opcjonalnie niemiecki**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **7.1.3 7.1.3. Podstawy wymowy i zrozumienia**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **7.1.4 7.1.4. Słownictwo kluczowe**.
-- Stosujesz zdobytą wiedzę w planowaniu działania, uwzględniając przeciwwskazania i granice kompetencji — **7.1.5 7.1.5. Zwroty grzecznościowe**.
-- Oceniasz jakość własnego wykonania według check-listy i formułujesz plan doskonalenia — **7.1.6 7.1.6. Komunikacja niewerbalna**.
-- Rozpoznajesz strukturę, mechanizm i kolejność czynności opisanych w tym zagadnieniu — **7.1.7 7.1.7. Szacunek dla różnic kulturowych**.
-- Omawiasz przebieg postępowania krok po kroku, wskazując etapy kluczowe dla bezpieczeństwa klienta — **7.1.8 7.1.8. Poufność w języku obcym**.
-- Wykonujesz ćwiczenie praktyczne w warunkach szkolnych, przestrzegając zasad higieny i ergonomii — **7.1.9 7.1.9. Korzystanie z tłumacza bez naruszania intymności**.
-- Analizujesz przykłady z literatury zawodowej i omawiasz wnioski na forum grupy — **7.1.10 7.1.10. Etyka: nie udawać biegłości, której się nie ma**.
+## Warsztat zbiorczy
 
-## Zagadnienia szczegółowe
+W grupach dwuosobowych porównaj dwa fikcyjne dialogi: pracownik prosi o potwierdzenie, używając trudnych słów, lub wyjaśnia niezrozumiałą informację w innej formie. Wybierz komunikat, który nie wymaga od rozmówcy udawania zrozumienia. Nie rozpoczynamy żadnej czynności manualnej na potrzeby zajęć. W razie rzeczywistego zagrożenia życia lub zdrowia nie odracza się pomocy dla tłumaczenia ćwiczenia; w Polsce dostępny jest numer 112.
 
-### 7.1.1. Cel: bezpieczna obsługa pacjenta obcojęzycznego
+[Podrozdział 7.1.1](02-cel-bezpieczna-obsluga-pacjenta-obcojezycznego.md) zawiera sześć kart i ćwiczenia w dwóch językach. [H5P: cztery pola bezpiecznej komunikacji](07_01_cztery_pola_komunikacji.h5p) łączy klikaną infografikę, krótki animowany schemat i zadania decyzyjne. Tekstowa alternatywa znajduje się w podrozdziale. Import i renderowanie pozostają do sprawdzenia.
 
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
+## Źródła
 
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
+1. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej][1], PL.
+2. AHRQ. [Use the Teach-Back Method: Tool 5][2], EN.
+3. NHS England. [Improvement framework: community language translation and interpreting services][3], EN; przykład organizacyjny, nie polskie przepisy.
 
-### 7.1.2. Wybór języka: najczęściej angielski, opcjonalnie niemiecki
+[1]: https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta
+[2]: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
+[3]: https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/
 
-Komunikacja zawodowa: język prosty (max. 1 nowe pojęcie + wyjaśnienie), aktywne słuchanie (parafraza, pytania otwarte), informacja zwrotna o odczuciach („proszę mówić: za mocno / dobrze”), kulturowa wrażliwość (dotyk, skromność, płeć terapeuty). Bariera językowa: tłumacz/rysunki/piktogramy; w module języka obcego— standardowe frazy zabiegowe PL/EN/DE.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 7.1.3. Podstawy wymowy i zrozumienia
-
-Masaż stawowy (arthrum massage): pracy torebki, więzadeł i mięśni okołostawowych; techniki: głaskanie kierunkowe, rozcieranie okrężne wokół szpary, delikatne trakcje TYLKO po szkoleniu i przy braku przeciwwskazań. Ostry wysięk, gorąca opuchnięty staw = przeciwwskazanie miejscowe. Stawy endoprotezowane: żadnych manipulacji rotacyjnych ponad fizjologiczny zakres, informacja o typie protezy w karcie.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 7.1.4. Słownictwo kluczowe
-
-Masaż stawowy (arthrum massage): pracy torebki, więzadeł i mięśni okołostawowych; techniki: głaskanie kierunkowe, rozcieranie okrężne wokół szpary, delikatne trakcje TYLKO po szkoleniu i przy braku przeciwwskazań. Ostry wysięk, gorąca opuchnięty staw = przeciwwskazanie miejscowe. Stawy endoprotezowane: żadnych manipulacji rotacyjnych ponad fizjologiczny zakres, informacja o typie protezy w karcie.
-
-Dotyk: mechanoreceptory skóry — Merkla (ciśnienie i tekstura, wolna adaptacja), Meissnera (ruch/suwak, szybka adaptacja), Paciniego (wibracja 200–300 Hz), Ruffiniego (rozciąganie, temperatura), wolne zakończenia nerwowe (ból, temperatura, świąd). Osobną kategorię stanowi dotyk afektywny (włókna C-tactile) — optymalnie pobudzany powolnym głaskaniem (~3 cm/s, temperatura zbliżona do skóry), co neurobiologicznie wiąże się z przyjemnością i poczuciem opieki (istotne w pracy z dziećmi, seniorami, osobami samotnymi). Propriocepcja: wrzeciona, narządy Golgiego, receptory torebkowe, błędnik (równowaga). Masaż dostarcza bodźców poprawiających kontrolę motoryczną i obraz ciała (body image) — wykorzystywane w integracji sensorycznej i po amputacjach (wspomaganie terapii lustra).
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 7.1.5. Zwroty grzecznościowe
-
-Zagadnienie realizuje podstawę programową kwalifikacji MED.10 „Wykonywanie masaży”: łączy znajomość anatomii i fizjologii z metodyką postępowania i etyką zawodową. Ćwicz je systematycznie: demonstracja instruktora → praca w parach → autorefleksja wg check-listy (Załącznik F) → powtórka w rytmie 1/3/7/21 dnia.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 7.1.6. Komunikacja niewerbalna
-
-Komunikacja zawodowa: język prosty (max. 1 nowe pojęcie + wyjaśnienie), aktywne słuchanie (parafraza, pytania otwarte), informacja zwrotna o odczuciach („proszę mówić: za mocno / dobrze”), kulturowa wrażliwość (dotyk, skromność, płeć terapeuty). Bariera językowa: tłumacz/rysunki/piktogramy; w module języka obcego— standardowe frazy zabiegowe PL/EN/DE.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 7.1.7. Szacunek dla różnic kulturowych
-
-Refleksoterapia stóp: mapa punktów rzutowych (paliczki— głowa, łuk— narządy klatki/p jamy brzusznej, pięta— miednica). Dowody naukowe wspierają efekt relaksacyjny i przeciwbólowy, NIE „leczenie chorób narządowych” przez nacisk. Bezpieczeństwo: cukrzyca (neuropatia + gojenie!— tylko delikatnie, codzienna kontrola stóp), zakrzepica żył głębokich stopy/łydki— zakaz, owrzodzenia— omijać. Opinie klientów o bóle punktów— zapisywać jako wskaźniki napięcia, nie diagnozy.
-
-Dotyk: mechanoreceptory skóry — Merkla (ciśnienie i tekstura, wolna adaptacja), Meissnera (ruch/suwak, szybka adaptacja), Paciniego (wibracja 200–300 Hz), Ruffiniego (rozciąganie, temperatura), wolne zakończenia nerwowe (ból, temperatura, świąd). Osobną kategorię stanowi dotyk afektywny (włókna C-tactile) — optymalnie pobudzany powolnym głaskaniem (~3 cm/s, temperatura zbliżona do skóry), co neurobiologicznie wiąże się z przyjemnością i poczuciem opieki (istotne w pracy z dziećmi, seniorami, osobami samotnymi). Propriocepcja: wrzeciona, narządy Golgiego, receptory torebkowe, błędnik (równowaga). Masaż dostarcza bodźców poprawiających kontrolę motoryczną i obraz ciała (body image) — wykorzystywane w integracji sensorycznej i po amputacjach (wspomaganie terapii lustra).
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 7.1.8. Poufność w języku obcym
-
-Komunikacja zawodowa: język prosty (max. 1 nowe pojęcie + wyjaśnienie), aktywne słuchanie (parafraza, pytania otwarte), informacja zwrotna o odczuciach („proszę mówić: za mocno / dobrze”), kulturowa wrażliwość (dotyk, skromność, płeć terapeuty). Bariera językowa: tłumacz/rysunki/piktogramy; w module języka obcego— standardowe frazy zabiegowe PL/EN/DE.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 7.1.9. Korzystanie z tłumacza bez naruszania intymności
-
-Ochrona intymności w gabinecie: drzwi zamknięte i zakomunikowane („nikt nie wejdzie”), okrycie całego ciała poza obrabianym rejonem (ręcznik „drzwi” przy pośladku/kolanach), zapowiedź każdej zmiany obszaru pracy, obecność osoby towarzyszącej na żądanie (lub asysty pracownika przy zabiegach wrażliwych), brak zdjęć/rejestracji bez pisemnej zgody z celem i okresem, kulturа słów (nazwy anatomiczne, nie żarty seksualizujące). Grupy szczególnie chronione: małoletni (obecność opiekuna, zasady dotyku „public zone only”), osoby po traumie seksualnej (prawo do zatrzymania, kobieta-terapeutka na żądanie), kultury wrażliwe na nagość. Złamanie zaufania = trauma i odpowiedzialność prawna. Intymność to dar — składany w twoje ręce.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-### 7.1.10. Etyka: nie udawać biegłości, której się nie ma
-
-Granice kompetencji masażysty: oceniasz potrzeby zabiegowe, NIE rozpoznajesz chorób; rekomendujesz konsultację, NIE zmieniasz leczenia; dbasz o autonomię klienta (informowana zgoda, prawo przerwania zabiegu w każdej chwili, obecność osoby towarzyszącej gdy chce). Piękno zawodu: dotyk jako służba— czysty intencyjnie, profesjonalny technicznie, sprawiedliwie dostępny dla każdego niezależnie od ceny usługi.
-
-**Zakres ćwiczeń:** demonstracja → praca w parach → autorefleksja wg check-listy (Załącznik F) → udokumentowanie w karcie zabiegu (Załącznik C).
-
-## Bezpieczeństwo i etyka
-
-- Przed przystąpieniem do działania zweryfikuj występowanie przeciwwskazań (bezwzględnych i względnych) — w razie wątpliwości skonsultuj się z lekarzem kierującym.
-- Działaj wyłącznie w granicach kompetencji masażysty: nie rozpoznajesz chorób, nie stawiasz rozpoznań i nie modyfikujesz zaleceń lekarskich na własną rękę.
-- Stosuj zasady aseptyki i antyseptyki oraz higieny stanowiska pracy zgodnie z procedurami zakładowymi (załącznik I).
-- Szanuj godność, prywatność i autonomię klienta: uzyskaj świadomą zgodę, dbaj o poufność danych i komfort termiczny podczas zabiegu.
-
-## Podsumowanie
-
-Temat 7.1 wiąże wiedzę teoretyczną z praktyką manualną. Regularne powtarzanie materiału, ćwiczenia w parach oraz rzetelna samoocena według check-list (załącznik F) prowadzą do biegłości, która służy realnemu dobru drugiego człowieka — zgodnie z zasadą „primum non nocere”.
-
-**Pytania utrwalające:**
-
-1. Omów zagadnienie: 7.1.1. Cel: bezpieczna obsługa pacjenta obcojęzycznego.
-2. Omów zagadnienie: 7.1.2. Wybór języka: najczęściej angielski, opcjonalnie niemiecki.
-3. Omów zagadnienie: 7.1.3. Podstawy wymowy i zrozumienia.
-4. Omów zagadnienie: 7.1.4. Słownictwo kluczowe.
-
-## Struktura rozdziału
-
-Szczegółowe opracowania zagadnień tego tematu znajdują się w podrozdziałach niniejszej książki (lista po lewej). Rozdział zbiorczy służy powtórce i przeglądowi programu.
-
-<!-- subch-v1 -->
+Odczyt 27.12.2026. Usunięto z rozdziału zbiorczego nieadekwatne szablony technik manualnych, opisy niepotrzebnych czynności i powtórzoną numerację. Pozostałe szczegółowe podrozdziały wymagają osobnego przeglądu.
