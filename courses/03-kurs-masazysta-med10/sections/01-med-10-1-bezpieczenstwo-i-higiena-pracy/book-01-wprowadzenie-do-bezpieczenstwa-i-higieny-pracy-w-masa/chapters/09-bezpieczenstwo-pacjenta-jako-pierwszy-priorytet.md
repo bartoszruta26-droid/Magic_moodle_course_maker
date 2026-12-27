@@ -86,6 +86,32 @@ W przykładzie 12 fikcyjnych zgłoszeń dotyczy dziesięciu odrębnych problemó
 
 Zaliczenie pracowni wymaga rozróżnienia sytuacji i skutku, poprawnej arytmetyki, neutralnego języka oraz wskazania właściwej odpowiedzialności. Nie publikujemy danych o pacjentach. Ochrony nie odkładamy w oczekiwaniu na zakończenie analizy. Zachowany H5P służy powtórzeniu zasad pierwszeństwa bezpieczeństwa, nie klasyfikacji rzeczywistych zdarzeń.
 
+## 9. Pracownia F — zrozumiała informacja przed uzgodnieniem czynności
+
+[RPP: rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta) [7] oraz [RPP: prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych) [8] opisują związek autonomii z rzetelną informacją w ochronie zdrowia. Zakres obowiązujących wymogów zależy od rodzaju świadczenia, osoby i właściwego prawa. W tym kursie nie rozstrzygamy indywidualnych przypadków prawnych i nie uzyskujemy zgody na rzeczywiste zabiegi. Wykorzystujemy fikcyjne instrukcje, aby rozpoznać, czy osoba otrzymała zrozumiałą informację i czy mogła wyrazić swoje stanowisko bez presji.
+
+Na papierowym arkuszu rozdzielamy cztery elementy: informację o celu, informację o granicach metody, możliwość zadawania pytań oraz decyzję osoby. Sama obecność podpisu w formularzu nie dowodzi, że podano wszystkie wymagane informacje w zrozumiałym języku. Uczestnik nie nadaje sobie kompetencji do oceny zdolności konkretnej osoby do podejmowania decyzji, nie prowadzi testów poznawczych, nie wymaga prywatnych danych zdrowotnych. Kiedy stwierdza w modelu brak potwierdzenia określonej okoliczności, zaznacza go zamiast zastępować domysłem.
+
+| Karta | Modelowy opis | Kierunek korekty |
+|---|---|---|
+| BP13 | Informacja o usłudze składa się wyłącznie z niejasnych pojęć. | Redagować czytelne informacje o celu i ograniczeniach, nie obietnice rezultatu. |
+| BP14 | Fikcyjna karta zawiera podpis, ale nie opisuje informacji przekazanych osobie. | Rozróżnić zapis podpisu od potwierdzenia świadomej decyzji. |
+| BP15 | Osoba zgłasza trudność w odczytaniu tekstu. | Rozpoznać potrzebę odpowiedniej formy informacji, nie przypisywać jej ograniczeń poznawczych. |
+
+Porównaj dwa fikcyjne opisy. W pierwszym zaznaczono jedynie „informacja przekazana”, w drugim doprecyzowano jej zakres i możliwość zadania pytań. Nie przesądzaj, że drugi opis dowodzi prawidłowej realizacji każdej procedury. Praktyczne zaliczenie wymaga odróżnienia projektu informacji od dowodu jej przekazania. W rzeczywistej sytuacji osoba ma możliwość odmowy w zakresie przewidzianym prawem, a uczestnik nie podejmuje interwencji poza swoimi uprawnieniami. Przy zagrożeniu zdrowia lub życia pomoc ratunkowa ma pierwszeństwo, bez prób rozstrzygania skomplikowanych kwestii prawnych na miejscu.
+
+## 10. Pracownia G — przekazanie potrzebnej informacji z zachowaniem poufności
+
+[RPP: prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji) [9] odnosi się do ochrony informacji związanych z pacjentem oraz przypadków ich przekazywania przewidzianych prawem. W pracowni nie zbieramy informacji zdrowotnych, nie tworzymy rzeczywistej dokumentacji ani nie przesyłamy danych. Na fikcyjnych kartach odróżniamy cel przekazania od ciekawości odbiorcy i rozstrzygamy tylko, czy proponowany zakres informacji jest związany z zadaniem. Rzeczywista ocena prawna udostępnienia wymaga znajomości okoliczności i uprawnień, których kurs nie nadaje.
+
+| Karta | Modelowy opis | Właściwe rozróżnienie |
+|---|---|---|
+| BP16 | Prowadzący chce publicznie przedstawić prywatny dokument zdrowotny w ramach przykładu. | Użyć przypadku fikcyjnego, bez identyfikatorów. |
+| BP17 | Organizatorem interesuje się osoba postronna, która żąda informacji niezwiązanych z zadaniem. | Nie rozszerzać kręgu odbiorców bez właściwej podstawy. |
+| BP18 | Informacja potrzebna do zapewnienia pilnej pomocy została pominięta z obawy przed rozmową. | W realnym zagrożeniu przekazać uprawnionym służbom niezbędne informacje zgodnie z procedurą. |
+
+Zespoły mają przygotować fikcyjną notatkę, która zawiera tylko informacje niezbędne do wskazanego celu i jasno oznaczone niewiadome. W razie wątpliwości o podstawę udostępnienia wskazują właściwą rolę do konsultacji, zamiast samodzielnie przesądzać zakres praw. Nie wykorzystują historii znajomych, zdjęć ani nagrań. Zaliczenie obejmuje rzetelność źródła, jasną komunikację, właściwe reagowanie na zagrożenie i poszanowanie prywatności. Nie jest uprawnieniem zawodowym. Zachowany animowany H5P pozostaje powtórzeniem zasad bezpieczeństwa, nowe karty służą osobnej analizie tekstu.
+
 ## Źródła
 
 1. MEN. [Technik masażysta (325402), s. 14](https://infozawodowe.men.gov.pl/uploads/pdf/d4decbc34e24617a04566b6331cd5c63.pdf#page=14), PL.
@@ -95,6 +121,10 @@ Zaliczenie pracowni wymaga rozróżnienia sytuacji i skutku, poprawnej arytmetyk
 
 5. WHO. [Patient safety incident reporting and learning systems: technical report and guidance](https://www.who.int/publications/i/item/9789240010338), 2020, EN.
 6. WHO. [Patient safety definitions: materiały szkoleniowe](https://cdn.who.int/media/docs/default-source/patient-safety/curriculum-guide/resources/ps-curr-handouts/course01a_handout_patient-safety-definitions.pdf#page=3), EN.
+
+7. RPP. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL.
+8. RPP. [Prawo do wyrażania zgody na udzielenie świadczeń zdrowotnych](https://www.gov.pl/web/rpp/prawo-do-wyrazania-zgody-na-udzielenie-swiadczen-zdrowotnych), PL.
+9. RPP. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL. Odsyłacze [7–9] odczytano 27.12.2026.
 
 Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji. Grafikę i ćwiczenia opracowano autorsko. Materiał w rozbudowie do minimum 2500 słów; recenzja i pilotaż Moodle pozostają otwarte.
 
