@@ -21,9 +21,24 @@ Komunikacja pozwala ustalić, jakie pytania osoba wnosi do kontaktu z zespołem,
 
 ## 3. Zastosowanie
 
-[Pracownia komunikacji](praktyka.md) zawiera trzy stacje, sześć kart i ćwiczenia z dokumentacji.
+[Pracownia komunikacji](praktyka.md) zawiera sześć stacji, dwanaście kart i ćwiczenia z dokumentacji.
 [Karta prowadzącego](prowadzacy.md) określa kryteria oceny.
 [Multimedia i H5P](media.md) zawierają interaktywną mapę, animację oraz zadania z wyjaśnieniami.
+
+## 4. Rozpoznanie celu rozmowy i sprawdzanie odpowiedzialności
+
+W [NICE NG197](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making-pdf-66142087186885#page=11) [5] wspólne podejmowanie decyzji łączy jasne omówienie możliwości ze zrozumieniem tego, co ważne dla osoby. Uczestnik kursu nie przedstawia opcji leczenia samodzielnie. W modelu rozpoznaje jedynie strukturę rozmowy: pytanie osoby, informacje już przekazane, nieustalone elementy oraz dalszy właściwy kontakt. Na przykład propozycja terminu organizacyjnego nie oznacza samoczynnie uzgodnienia medycznej decyzji. Odpowiedź „nie wiem” jest podstawą do wyjaśnienia, nie do nacisku. Nie mylimy zadania organizacyjnego z klinicznym i nie tworzymy własnych zaleceń.
+
+[AHRQ TeamSTEPPS – Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [6] opisuje sprawdzanie odbioru i sensu przekazywanej informacji między członkami zespołu. Różni się ono celem od teach-back, w którym sprawdzamy czytelność wyjaśnienia dla pacjenta. Otrzymanie pliku lub wiadomości nie potwierdza automatycznie rozumienia jej treści; rozumienie nie musi zaś oznaczać przejęcia odpowiedzialności lub wykonania ustalonego zadania. Na kartach oddzielamy te zdarzenia. W prawdziwej opiece należy używać właściwych kanałów, wyraźnego adresata i zakresu odpowiedniego do sytuacji. Nie kontaktujemy się podczas zajęć z żadną placówką.
+
+| Pojęcie | Pytanie do modelowego komunikatu | Czego nie rozstrzyga |
+|---|---|---|
+| Przekazanie | Czy wiadomość dotarła do właściwego odbiorcy? | Czy odbiorca ją rozumie |
+| Potwierdzenie sensu | Czy odbiorca odtworzył kluczową informację? | Czy zadanie wykonano |
+| Odpowiedzialność | Czy ustalono, kto odpowiada za dalszy krok? | Czy krok faktycznie zakończono |
+| Teach-back | Czy odbiorca zrozumiał wyjaśnienie? | Czy wyraził zgodę na konkretną czynność |
+
+[RPP, prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji) [7] opisuje znaczenie poufności i przewidzianych prawem przypadków przekazywania informacji. W modelowej komunikacji nie uzupełniamy danych zdrowotnych, nie kontaktujemy się z osobami trzecimi i nie wykorzystujemy realnych przykładów. Konkretna podstawa i zakres przekazania w prawdziwej opiece wymagają właściwej oceny. Źródła zagraniczne służą edukacji komunikacyjnej, nie zastępują polskiego prawa.
 
 ## Źródła
 
@@ -31,5 +46,9 @@ Komunikacja pozwala ustalić, jakie pytania osoba wnosi do kontaktu z zespołem,
 2. NICE. [Patient experience in adult NHS services, CG138](https://www.nice.org.uk/guidance/cg138/resources/patient-experience-in-adult-nhs-services-improving-the-experience-of-care-for-people-using-adult-nhs-services-35109517087429#page=15), 1.4.6, 1.5.4, EN.
 3. AHRQ. [Use the Teach-Back Method: Tool 5](https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html), EN.
 4. RPP. [Szacunek w komunikacji. Poradnik dobrej komunikacji](https://www.gov.pl/web/rpp/szacunek-w-komunikacji-poradnik-dobrej-komunikacji), PL.
+
+5. NICE. [Shared decision making NG197](https://www.nice.org.uk/guidance/ng197/resources/shared-decision-making-pdf-66142087186885#page=11), EN.
+6. AHRQ. [Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN.
+7. RPP. [Prawo do tajemnicy informacji](https://www.gov.pl/web/rpp/prawo-do-tajemnicy-informacji), PL.
 
 Odsyłacze zweryfikowane 27.12.2026; bez reprodukcji materiałów źródłowych.
