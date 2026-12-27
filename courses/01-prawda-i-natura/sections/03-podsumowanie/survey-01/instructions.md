@@ -97,6 +97,39 @@ Dokumentacja [Moodle 5.0, Feature removals (MDL-82457)](https://moodledev.io/gen
 
 W sześciu fikcyjnych przypadkach: A1 — stara instrukcja nie gwarantuje obecności modułu; A2 — zmiana modułu nie gwarantuje zachowania właściwości instrumentu; A3 — widoczność zestawienia nie dowodzi pełnej anonimowości; A4 — powtórne wysłanie formularza może oznaczać kolejny rekord, nie kolejną osobę; A5 — brak danych nie jest wynikiem negatywnym; A6 — niedostępność ankiety nie stanowi podstawy do obniżenia oceny za wiedzę. Prowadzący zapisuje właściwą decyzję organizacyjną dla każdej karty i plan testu ze sztucznymi danymi. Nie wymagamy udziału rzeczywistych studentów ani ich deklaracji światopoglądowych. Pozostałe interaktywne materiały H5P sekcji podsumowania zachowują odrębny cel dydaktyczny.
 
+## Warsztat C. Projekt odrębnego Feedback bez pozornej anonimowości
+
+[MoodleDocs 5.3, Feedback FAQ][8] rozróżnia sposób prezentowania odpowiedzi w trybie oznaczonym jako anonimowy od przechowywania identyfikatora zalogowanego użytkownika. Dokumentacja [Viewing Feedback responses][9] przedstawia odrębne widoki zestawień i pojedynczych odpowiedzi, zależne od uprawnień. Dlatego nie wolno obiecywać pełnej anonimowości na podstawie samej nazwy ustawienia albo niewidoczności nazw na jednym ekranie. Potrzebne jest potwierdzenie przez osobę odpowiedzialną za konkretną instalację, również w zakresie eksportu i retencji. Nie wykonujemy testu na prawdziwych danych, nie zmieniamy konfiguracji, nie uruchamiamy otwartego formularza dla gości.
+
+### Propozycja pięciu niezależnych pytań do uzgodnienia
+
+Poniższy projekt nie jest kwestionariuszem COLLES, nie zmienia oceny kursu i nie został zaimportowany. Pytania dotyczą wyłącznie warunków uczenia się. Dla każdej pozycji zamkniętej proponuje się odpowiedzi: „tak”, „częściowo”, „nie”, „nie dotyczy / nie mogę ocenić”. Odpowiedź pozostaje dobrowolna. Treść i konfigurację należy zaakceptować przed użyciem.
+
+| Kod | Pytanie | Cel ewentualnej korekty |
+|---|---|---|
+| F1 | Czy materiały pozwalały odróżnić tekst źródłowy od komentarza? | Ulepszenie odsyłaczy i oznaczeń. |
+| F2 | Czy przykłady ułatwiały analizę przesłanek? | Poprawa kart praktycznych. |
+| F3 | Czy można było wykonać zadania w dostępnej dla siebie formie? | Ulepszenie dostępności. |
+| F4 | Czy zasady zadawania pytań były jasne? | Poprawa instrukcji i moderacji. |
+| F5 | Jaki fragment materiału warto poprawić? (opcjonalne pole tekstowe) | Wskazanie konkretnej bariery bez danych osobowych. |
+
+[W3C WAI – Form Instructions][10] wskazuje potrzebę jasnych instrukcji i opisów kontrolek, także rozpoznawalnych przez czytnik ekranu. Nie zastępujemy etykiet samym placeholderem; wersja docelowa wymaga testu. Unikamy pytań o poglądy religijne i prywatną historię osoby. Odpowiedzi „nie dotyczy” oraz braki raportujemy oddzielnie od odpowiedzi „nie”.
+
+### Sześć przypadków dla prowadzącego
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AN7 | W projekcie pytanie o czytelność ma dwa różne zagadnienia w jednym zdaniu. | Rozdzielić pytania, aby rozpoznać konkretną barierę. |
+| AN8 | Ankietowany pomija opcjonalne pole. | Nie przypisywać opinii; pozostawić brak. |
+| AN9 | Zestawienie ukrywa nazwy, ale administrator może mieć dostęp do identyfikatorów. | Nie obiecywać pełnej anonimowości; zweryfikować role i dane. |
+| AN10 | Informacja o użyciu odpowiedzi widnieje dopiero po wysłaniu. | Zapewnić ją przed wypełnieniem. |
+| AN11 | Komentarz zawiera dane innego uczestnika. | Nie publikować; zachować właściwe zasady ochrony danych. |
+| AN12 | Po edycji pytania połączono odpowiedzi z obu wersji. | Zachować wersje i ocenić porównywalność przed agregacją. |
+
+### Praktyka raportowania
+
+W 16 modelowych odpowiedziach F1 dziewięć to „tak”, trzy „częściowo”, dwie „nie”, jedna „nie dotyczy”, jedna pusta. Odpowiedzi merytoryczne: 14. „Tak” stanowi 9/14 ≈ 64,3% odpowiedzi merytorycznych, a 9/16 = 56,25% wszystkich rekordów. Obie liczby mają odmienne mianowniki. Zapisz osobno informację o jednym braku i jednej odpowiedzi nieadekwatnej do pytania; nie usuwaj ich z historii. To scenariusz do autoryzowanego pilotażu, nie konfiguracja ani wynik ankiety.
+
 ## Źródła techniczne
 
 1. MoodleDocs. Survey activity (Moodle 4.3) [Internet]. [cyt. 24.12.2026]. https://docs.moodle.org/403/en/Survey_activity
@@ -108,5 +141,13 @@ W sześciu fikcyjnych przypadkach: A1 — stara instrukcja nie gwarantuje obecno
 
 6. Moodle Developer Resources. [Moodle 5.0: Feature removals](https://moodledev.io/general/releases/5.0), EN, dostęp 27.12.2026.
 7. MoodleDocs. [Upgrading to Moodle 5.0: Removed plugins](https://docs.moodle.org/500/en/Upgrading_to_Moodle_5.0), EN, dostęp 27.12.2026.
+
+8. MoodleDocs 5.3. [Feedback FAQ][8], EN.
+9. MoodleDocs 5.3. [Viewing Feedback responses][9], EN.
+10. W3C WAI. [Form Instructions][10], EN. Dostęp 27.12.2026.
+
+[8]: https://docs.moodle.org/503/en/Feedback_module_FAQ
+[9]: https://docs.moodle.org/503/en/Viewing_Feedback_responses
+[10]: https://www.w3.org/WAI/tutorials/forms/instructions/
 
 **Warunek gotowości:** konfiguracja aktywności i próba na testowej roli uczestnika w docelowej wersji Moodle pozostają do wykonania. Instrukcja nie potwierdza importu, anonimowości ani uruchomienia ankiety.
