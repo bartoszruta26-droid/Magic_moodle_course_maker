@@ -113,6 +113,37 @@ Po dwa punkty za każdą kartę, cztery za precyzyjny przekaz z zachowaniem źr�
 
 [6]: https://acsearch.acr.org/docs/3097211/Narrative/
 
+## 7. Podstawa kciuka, palce i cele funkcjonalne
+
+W dokumentacji ręki szczególne znaczenie ma jednoznaczne odróżnienie stawu nadgarstkowo-śródręcznego kciuka (CMC-1) od MCP i IP kciuka. Nie opisują tej samej struktury. W [zaleceniach EULAR dotyczących choroby zwyrodnieniowej ręki, aktualizacja 2018][7] uwzględniono m.in. ból, sztywność, ograniczenia funkcjonalne i zmienny przebieg choroby. Wymaga to rozważenia indywidualnych trudności, a nie kierowania się wyłącznie nazwą rozpoznania. [NICE NG226][8] wskazuje, że w odpowiednim kontekście rozpoznanie choroby zwyrodnieniowej opiera się na ocenie klinicznej i zwykle nie wymaga rutynowego obrazowania, z uwzględnieniem ewentualnych nietypowych cech. To brytyjska wytyczna dla właściwych decyzji klinicznych, nie instrukcja samodzielnego diagnozowania ani dobierania badań do pojedynczej dolegliwości.
+
+### Stacja H. Lokalizacja a cel opisany przez osobę
+
+W pierwszej wymyślonej karcie osoba opisuje trudność otwarcia pojemnika, lecz nie podaje miejsca dolegliwości. Druga karta wskazuje hipotetyczny opis CMC-1 bez informacji o znaczeniu zmiany dla funkcji. Trzecia zawiera zgłoszenie dotyczące stawu IP. Prowadzący prosi o przygotowanie krótkiego zapisu z odrębnymi polami: zgłaszana czynność, okolica, strona, rodzaj informacji i znaczenie dla codziennego funkcjonowania. Nie ocenia się prawdziwych osób ani nie prosi o wykonanie bolesnego chwytu. Właściwe pytanie dotyczy priorytetu osoby i luki informacyjnej, nie doboru indywidualnej terapii.
+
+| Pole | Granica wnioskowania |
+|---|---|
+| CMC-1 | Opis określonej okolicy; nie jest nazwą każdego stawu kciuka. |
+| MCP/IP | Inne stawy, wymagające odrębnego oznaczenia w dokumentacji. |
+| Ból i sztywność | Relacje o doświadczeniu; nie dowodzą jednego mechanizmu. |
+| Cel funkcjonalny | Priorytet opisany konkretnie; nie przesądza rozpoznania. |
+
+### Stacja I. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| DN19 | Nazwy CMC-1 i IP zapisano zamiennie. | Odróżnić struktury według aktualnego opisu anatomicznego. |
+| DN20 | Relację o trudności przy otwieraniu pojemnika uznano za rozpoznanie. | Zachować opis czynności bez przypisywania przyczyny. |
+| DN21 | Dwie osoby z podobnym opisem obrazowym zgłaszają odmienne cele. | Traktować cele i obraz jako odrębne informacje. |
+| DN22 | Z wytycznej o rutynowym obrazowaniu wyprowadzono zakaz każdej diagnostyki. | Uwzględnić zakres zalecenia i indywidualny kontekst kliniczny. |
+| DN23 | W opisie pominięto dominującą rękę oraz warunki czynności. | Zachować braki; nie domyślać się odpowiedzi. |
+| DN24 | Zaproponowano wykonanie prób bolesnych na uczestniku kursu. | Nie realizować; użyć kart modelowych. |
+
+Po dwa punkty za każdą kartę, cztery za neutralny zapis celów funkcjonalnych bez rozpoznawania przyczyny. Zachowano dotychczasowe H5P; tekstowe stacje są dostępnym uzupełnieniem.
+
+[7]: https://ard.bmj.com/content/78/1/16
+[8]: https://www.nice.org.uk/guidance/ng226/resources/osteoarthritis-in-over-16s-diagnosis-and-management%20pdf-66143839026373#page=6
+
 ## Źródła
 
 1. OpenStax. [Anatomy and Physiology 2e, 8.2 Bones of the Upper Limb](https://openstax.org/books/anatomy-and-physiology-2e/pages/8-2-bones-of-the-upper-limb), EN; ilustracje u wydawcy, CC BY-NC-SA 4.0 według przedmowy, odsyłacz bez reprodukcji.
@@ -124,4 +155,7 @@ Po dwa punkty za każdą kartę, cztery za precyzyjny przekaz z zachowaniem źr�
 
 6. ACR. [Appropriateness Criteria: Chronic Extremity Joint Pain – Suspected Inflammatory Arthritis, Crystalline Arthritis, or Erosive Osteoarthritis][6], EN, odsyłacz bez reprodukcji.
 
-Odczyt 27.12.2026. Recenzja, dalsze pogłębienie i Moodle otwarte.
+7. Kloppenburg M i wsp. [2018 update of the EULAR recommendations for the management of hand osteoarthritis][7]. Ann Rheum Dis. 2019;78:16–24, EN.
+8. NICE. [NG226: Osteoarthritis in over 16s, diagnosis and management, §1.1][8], EN.
+
+Odczyt 28.12.2026. Recenzja, dalsze pogłębienie i Moodle otwarte.
