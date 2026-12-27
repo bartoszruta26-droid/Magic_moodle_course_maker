@@ -148,6 +148,43 @@ Uczestnik sporządza krótki rejestr: dokument, wersja, zakres, wniosek, informa
 [7]: https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products
 [8]: https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/questions-answers-european-union-framework-traditional-herbal-medicinal-products-including-those-non-european-tradition_en.pdf
 
+## 9. Pracownia F — znacznik jakościowy a dowód skuteczności
+
+W [WHO TRS 1003, Annex 1][9] przedstawiono różne role znaczników w kontroli jakości materiałów roślinnych. Substancja może być wybrana ze względu na udokumentowane działanie terapeutyczne, znaną aktywność farmakologiczną albo przydatność jako charakterystyczny składnik pozwalający opisać lub kontrolować materiał. Nie należy traktować tych kategorii jako równoważnych. Samo oznaczenie charakterystycznego znacznika nie potwierdza wszystkich cech jakości, a wykazanie określonej zawartości substancji nie jest dowodem skuteczności u człowieka. [EMA, Guideline on quality, revision 3][10] omawia również odrębne role znaczników w dokumentacji jakości i trwałości konkretnego produktu. Nie przenosimy kryteriów akceptacji między preparatami ani nie projektujemy procesu wytwarzania.
+
+| Element opisu | Pytanie do dokumentu | Granica wnioskowania |
+|---|---|---|
+| Znacznik identyfikacyjny | Czy podano cel i zakres identyfikacji? | Nie musi sam wystarczać do ustalenia pełnej tożsamości |
+| Znacznik ilościowy | Jakiej substancji i jednostki dotyczy wynik? | Nie jest informacją o dawce terapeutycznej |
+| Udokumentowane działanie składnika | Jakiego rodzaju dane i preparat oceniono? | Nie rozstrzyga działania całego produktu |
+| Trwałość | Z jaką partią i czasem związany jest zapis? | Nie przesądza przyszłej zgodności innej partii |
+
+### Stanowisko F1. Porównanie dwóch deklaracji
+
+Prowadzący daje dwa zupełnie abstrakcyjne wydruki. Pierwszy podaje nazwę znacznika M, jego rolę identyfikacyjną oraz wersję dokumentacji. Drugi zawiera zdanie promocyjne „zawiera M, zatem ma udokumentowaną skuteczność”. W tym modelu nie ma informacji o aktywności farmakologicznej M, dowodach klinicznych ani produkcie finalnym. Kursant zapisuje różnicę między zakresem informacji analitycznej i twierdzeniem o działaniu. Wzorcowy wynik: „Dokument A opisuje znacznik w określonym celu jakościowym. Dokument B formułuje szerszy wniosek, dla którego nie podano odpowiednich dowodów”. Nie wybiera znaczników do realnych testów i nie wykonuje oznaczeń laboratoryjnych.
+
+### Stanowisko F2. Sześć przypadków decyzji o zakresie dokumentu
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZT13 | Substancję charakterystyczną opisano jako jedyną substancję odpowiedzialną za działanie. | Rozdziel funkcję znacznika od danych dotyczących działania. |
+| ZT14 | Wynik dotyczy surowca, w reklamie przypisano go gotowemu preparatowi. | Zachowaj przedmiot raportu; nie przenoś wyniku. |
+| ZT15 | W raporcie oznaczono jeden znacznik, lecz nie podano innych wymaganych danych jakościowych. | Nie ogłaszaj pełnej zgodności na podstawie pojedynczej cechy. |
+| ZT16 | Dwa dokumenty podają procent znacznika, lecz dla odmiennych materiałów. | Ustal przedmiot i mianownik; nie utożsamiaj wartości. |
+| ZT17 | W spisie wymieniono planowane badanie trwałości, bez odczytów. | Oznacz plan, nie potwierdzaj zgodności przyszłej partii. |
+| ZT18 | Konsument chce zastosować produkt o podobnej nazwie zamiast zweryfikowanego leczenia. | Nie potwierdzaj zamienności; odpowiednią ocenę pozostaw lekarzowi lub farmaceucie. |
+
+### Stanowisko F3. Porównanie jednostek i kompletności informacji
+
+W 25 fikcyjnych raportach 18 zawiera jawnie określoną rolę znacznika, 15 zawiera identyfikację materiału odniesienia, 12 obie informacje. Daje to odpowiednio 72%, 60% i 48%. Co najmniej jedno pole: 18 + 15 − 12 = 21/25 (84%). Cztery raporty nie zawierają żadnego z tych pól. To audyt dokumentów, nie oczekiwany poziom jakości produktów, nie wskaźnik bezpieczeństwa i nie miara skuteczności. Uczestnik podaje mianownik oraz rodzaj licznika. Jeżeli w dodatkowym modelu przedstawiono inną liczebność zbioru, nie porównuje samych liczników i nie zastępuje braków oceną pozytywną.
+
+### Stanowisko F4. Zapis granic wniosku
+
+Napisz krótkie podsumowanie odróżniające znacznik, jego oznaczoną rolę, tożsamość badanego materiału oraz brakujące informacje. Jeżeli dokumentacja nie podaje celu analizy, nie zakładaj go na podstawie samej nazwy substancji. Weryfikuj źródła i datę dokumentu bez wytwarzania próbek, sporządzania receptur ani ustalania zakresu akceptacji. Po dwa punkty za każdą kartę, cztery za rachunek i dwa za jasne wskazanie ograniczenia. Dotychczasowy H5P pozostaje powiązany z warsztatem jakościowym; nowe karty stanowią jego rozszerzenie dostępne bez animacji.
+
+[9]: https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/trs1003-annex1-marker-substances-herbal-medicine-quality-control.pdf#page=9
+[10]: https://www.ema.europa.eu/en/documents/scientific-guideline/final-guideline-quality-herbal-medicinal-productstraditional-herbal-medicinal-products-revision-3_en.pdf
+
 ## Bibliografia
 
 1. EMA HMPC. *Good agricultural and collection practice for starting materials of herbal origin*, revision 1. 2025. [Wytyczna](https://www.ema.europa.eu/en/scientific-guidelines/good-agricultural-collection-practice-starting-materials-herbal-origin).
@@ -160,5 +197,8 @@ Uczestnik sporządza krótki rejestr: dokument, wersja, zakres, wniosek, informa
 6. EMA. European Union monographs and list entries. [Materiał](https://www.ema.europa.eu/cs/human-regulatory-overview/herbal-medicinal-products/european-union-monographs-list-entries); wersja strony lokalizowana CS, dostępny opis EN.
 7. EMA. Herbal medicinal products. [Opis ścieżek regulacyjnych](https://www.ema.europa.eu/en/human-regulatory-overview/herbal-medicinal-products), EN.
 8. EMA HMPC. Questions and answers on the European Union framework for traditional herbal medicinal products. Rev. 1, 2023. [Dokument](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/questions-answers-european-union-framework-traditional-herbal-medicinal-products-including-those-non-european-tradition_en.pdf), EN. Pozycje 6–8 sprawdzono 27.12.2026; tylko odsyłacze, nie redystrybucja.
+
+9. WHO. [Guidelines for selecting marker substances of herbal origin for quality control of herbal medicines, TRS 1003 Annex 1](https://www.who.int/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/trs1003-annex1-marker-substances-herbal-medicine-quality-control.pdf#page=9), 2017, EN.
+10. EMA. [Guideline on quality of herbal medicinal products/traditional herbal medicinal products, revision 3](https://www.ema.europa.eu/en/documents/scientific-guideline/final-guideline-quality-herbal-medicinal-productstraditional-herbal-medicinal-products-revision-3_en.pdf), EN. Pozycje 9–10 odczytano 27.12.2026; bez reprodukcji dokumentów.
 
 Źródła 1–4 sprawdzono 24.12.2026. Recenzja farmaceutyczna i kliniczna oraz import Moodle pozostają otwarte.
