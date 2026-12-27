@@ -113,6 +113,46 @@ Na 20 fikcyjnych kart 15 ma jednostkę wieku, 14 datę odniesienia, 11 obydwa po
 W ocenie przyznaj po dwa punkty za sześć kart, cztery za obliczenia oraz dwa za jawne rozróżnienie konwencji. Nie oceniaj dziecka, jego rozwoju lub potrzeb medycznych. Zachowana interaktywna mapa H5P służy powtórzeniu czterech pól; nowe karty stanowią rozszerzenie alternatywy tekstowej. Materiał do recenzji pediatrycznej i rzeczywistego pilotażu Moodle.
 
 
+## E. Wiek i dostęp do informacji — warsztat komunikacji
+
+Wiek jest jednym z elementów porządkowania informacji. Nie powinien stanowić jedynego kryterium wyboru sposobu komunikowania się. Dwoje dzieci z tej samej kategorii wiekowej może potrzebować odmiennego języka, czasu, środowiska lub środków wspomagających. Różnica pomiędzy ekspresją werbalną a rozumieniem nie daje podstaw do automatycznego wniosku o zdolnościach poznawczych. Uczestnik kursu ocenia wyłącznie fikcyjne opisy dostępności, nie bada dzieci.
+
+Zgodnie z [NICE NG204, zalecenia 1.2 i 1.4](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations) [7] komunikacja powinna odpowiadać poziomowi rozumienia, etapowi rozwoju i preferencjom, a osoby młode powinny mieć przestrzeń do wyrażania własnych potrzeb. Wskazówki dotyczą brytyjskiego kontekstu opieki, a nie polskich reguł zgody czy reprezentacji prawnej. Artykuł 12 Konwencji o prawach dziecka [3] stanowi podstawę traktowania poglądów dziecka z uwzględnieniem wieku i dojrzałości. Żaden z tych dokumentów nie uzasadnia wymuszania wypowiedzi ani utożsamiania uczestnictwa z formalną zgodą na świadczenie.
+
+### Stacja E1. Rozdzielanie warstw opisu
+
+W fikcyjnej karcie zapisano: „9 lat, chętnie korzysta z ilustracji, nie odpowiedział na pytanie w grupie”. Uczestnik oddziela kategorię wieku od preferencji i od pojedynczego zdarzenia. W osobnej kolumnie zapisuje, że przyczyna braku odpowiedzi pozostaje nieznana. Niedopuszczalne jest wpisanie do dokumentacji domniemanego poziomu rozwoju na podstawie tych trzech informacji. Zadanie nie polega na ocenianiu dziecka, lecz na kontroli jakości języka dokumentacji. Prowadzący pokazuje dwie możliwe formy zapisu: krótką tabelę oraz zdanie w języku prostym.
+
+| Pole | Dopuszczalny wniosek | Nadinterpretacja |
+|---|---|---|
+| Wiek podany w karcie | Kategoria dla określonej daty | Pełna ocena dojrzałości |
+| Preferowany obraz | Wskazówka dotycząca dostępności | Rozpoznanie zaburzenia |
+| Brak odpowiedzi | Zdarzenie z określonego kontekstu | Brak rozumienia |
+| Pogląd dziecka | Własna perspektywa wymagająca uwzględnienia | Automatyczna zgoda prawna |
+| Głos opiekuna | Odrębne źródło informacji | Zawsze taki sam pogląd jak dziecka |
+
+### Stacja E2. Projekt dwóch równoważnych kart
+
+Uczestnicy przygotowują z neutralnego polecenia edukacyjnego dwie wersje: krótką tekstową i z prostymi symbolami opisanymi również słownie. Cel obu ma pozostać ten sam. Ustalają trzy kryteria: brak złożonych poleceń, możliwość wyboru formy odpowiedzi, możliwość przerwania ćwiczenia. Nie używają ilustracji medycznych wymagających interpretacji ani aplikacji zbierającej dane. Następnie drugi zespół sprawdza jedynie czytelność obu projektów na przygotowanych wydrukach.
+
+### Stacja E3. Sześć przypadków informacyjnych
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| PR13 | Dziecko wybiera rysunek zamiast mowy. | Zapisz preferowaną formę, bez wnioskowania o inteligencji. |
+| PR14 | Opiekun podaje wiek w latach, dokument w miesiącach i na inną datę. | Zachowaj źródło, jednostkę i datę; nie uzgadniaj przez zaokrąglenie. |
+| PR15 | Młoda osoba chce porozmawiać później, bez obecności innych uczestników. | Uwzględnij potrzebę prywatności; zakres i warunki ustala uprawniony personel. |
+| PR16 | Głos dziecka i opis opiekuna są różne. | Zapisz je oddzielnie, nie zastępuj jednego drugim. |
+| PR17 | Karta ma niepełne dane o preferowanym języku. | Oznacz brak; nie wnioskuj z pochodzenia ani nazwiska. |
+| PR18 | Jedna grupa wiekowa otrzymuje wyłącznie materiały tekstowe. | Sprawdź bariery i dostępność alternatywnej formy bez zmiany celu. |
+
+### Stacja E4. Wskaźniki pracy organizacyjnej
+
+Na 24 fikcyjnych kartach edukacyjnych 18 ma opis preferencji komunikacyjnej, 16 ma wskazaną alternatywę, a 12 zawiera oba pola. Wynik: odpowiednio 75%, 66,7% i 50%; co najmniej jedno pole ma 22/24, czyli 91,7%. Dwie karty nie mają żadnego. To miary kompletności formularza, nie pomiar rozwoju. Poprawny rachunek nie przesądza, czy opisana alternatywa jest rzeczywiście dostępna.
+
+Ocenianie: 12 punktów za karty, cztery za konstrukcję dwóch wersji polecenia i cztery za interpretację kompletności. Błędem krytycznym jest utożsamienie wieku z kompetencją lub przymuszanie do odpowiedzi. Pakiet H5P czterech pól zachowano bez zmian; te stacje uzupełniają go tekstowo. Recenzja pediatryczna, prawna i testy dostępności pozostają otwarte.
+
+
 ## Źródła
 
 1. WHO Regional Office for Eastern Mediterranean. [Child and adolescent health in humanitarian settings: operational guide](https://applications.emro.who.int/docs/9789290228172-eng.pdf#page=18), EN; definicje grup dla celu tego dokumentu.
@@ -122,5 +162,7 @@ W ocenie przyznaj po dwa punkty za sześć kart, cztery za obliczenia oraz dwa z
 
 5. AAP. [Corrected Age For Preemies](https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx), EN; rozróżnienie konwencji wieku, nie narzędzie kursowej oceny dziecka.
 6. WHO. [Growth reference data for 5–19 years](https://www.who.int/tools/growth-reference-data-for-5to19-years), EN; zakresy 0–60 i 61–228 miesięcy.
+
+7. NICE. [Babies, children and young people's experience of healthcare (NG204)](https://www.nice.org.uk/guidance/ng204/chapter/Recommendations), EN, 2021; zalecenia 1.2, 1.4; odsyłacz, nie reprodukcja.
 
 Źródła odczytano 27.12.2026. Odsyłacze bez reprodukcji grafik i tabel. Materiał do recenzji klinicznej i pilotażu Moodle.
