@@ -16,6 +16,62 @@ W tradycji chrześcijańskiej prawda nie jest jedynie abstrakcyjną kategorią l
 
 > „Ja jestem drogą i prawdą, i życiem." (J 14, 6)
 
+### 🧭 Trzy rejestry prawdy: poznanie rzeczy, objawienie i świadectwo życia
+
+W zacytowanym zdaniu z Ewangelii Jana 14,6 „prawda” pojawia się w kontekście relacji Syna z Ojcem, a nie jako abstrakcyjna definicja logiczna. W oficjalnym nauczaniu katolickim KKK 2466 odnosi pełnię objawienia prawdy Bożej do Chrystusa, zaś nr 2470 opisuje życie ucznia Chrystusa jako życie zgodne z Jego przykładem. Te twierdzenia trzeba poznawać w ich własnym kontekście. Nie wynikają z nich na przykład wiedza o numerze strony konkretnego podręcznika, nieomylność każdego przekazu człowieka podającego się za chrześcijanina czy uprawnienie do zmuszania innych do przyjęcia przekonania.
+
+Tomasz z Akwinu w *Sumie teologicznej*, I, q. 16, a. 1–2, rozważa prawdę poznania w odniesieniu intelektu do rzeczy. W artykule 5 tej samej kwestii podejmuje inne pytanie, dotyczące prawdy Boga. Rozróżnienie nie stawia obu zagadnień w sprzeczności: w jego ujęciu odmienna relacja intelektu ludzkiego i Bożego do rzeczy ma znaczenie dla sposobu, w jaki mówimy o prawdzie. Artykuł 5 nie jest powtórzeniem słownikowej definicji ludzkiego sądu. Odnosi się do rozważań metafizycznych i teologicznych o Bogu. Aby odtworzyć jego argument, trzeba czytać poszczególne zarzuty, odpowiedź i rozróżnienia, zamiast wyjmować samo słowo „prawda” z kontekstu.
+
+Trzecim rejestrem jest prawdomówność i świadectwo życia. W nr 2468–2469 Katechizm omawia cnotę prawdy w słowach i czynach oraz jej znaczenie dla wzajemnego zaufania. Prawdziwe twierdzenie o przedmiocie może zostać wypowiedziane przez dowolną osobę, niezależnie od jej stosunku do wiary; w ujęciu katolickim świadectwo chrześcijańskie powinno zaś wyrażać zgodność postępowania z prawdą wyznawaną. Nie jest ono prostym testem prawdziwości wszystkich szczegółowych wypowiedzi świadczącego. Człowiek może popełnić pomyłkę, potrzebować dodatkowej wiedzy lub skorygować dotychczasowe zdanie. Nie wolno z pojedynczego błędu w rozumowaniu orzekać o jego godności, wierze lub całości życia.
+
+| Rejestr | Przykładowe pytanie | Rodzaj podstawy |
+|---|---|---|
+| Poznanie rzeczy | Czy karta rzeczywiście ma oznaczenie P? | Treść karty albo inny odpowiedni sprawdzalny ślad. |
+| Objawienie | Jak nauczanie katolickie rozumie prawdę objawioną w Chrystusie? | Tekst biblijny odczytywany w kontekście i oficjalne źródło nauczania. |
+| Świadectwo życia | Czy deklaracja i opisane działanie są w danym przypadku zgodne? | Ustalona treść deklaracji oraz dane o konkretnym działaniu. |
+
+Tabelę traktujemy jako autorską metodę uporządkowania materiału, nie jako definicję dogmatyczną. Każdy rejestr ma własne pytanie i wymaga odpowiedniej podstawy. Kiedy rozważamy cudzy opis katechezy, pytamy także, czy autor relacjonuje pogląd wybranego źródła, czy już proponuje własną interpretację. Takie uściślenie pozwala prowadzić rozmowę między osobami o różnych przekonaniach bez rozstrzygania ich statusu religijnego.
+
+![Trzy rejestry i granica wniosku](prawda-trzy-rejestry.svg)
+
+~~~mermaid
+flowchart TD
+ A[Pytanie o prawdę] --> B[Poznanie rzeczy]
+ A --> C[Objawienie]
+ A --> D[Świadectwo życia]
+ B --> E[Sprawdź zakres podstawy]
+ C --> E
+ D --> E
+~~~
+
+Alternatywa tekstowa: wybierz, czy pytanie dotyczy poznania rzeczy, objawienia czy działania zgodnego z deklaracją, następnie wskaż adekwatną podstawę i granicę wniosku. [Cztery fazy animacji](prawda-trzy-rejestry.gif) i [nieoperacyjny projekt H5P](prawda-trzy-rejestry-storyboard.md) zilustrowano własnymi symbolami i tekstem. Wszystkie zadania można wykonać bez korzystania z grafiki ruchomej.
+
+#### 🧪 Rozwiązany przykład: dwie kartki i trzy pytania
+
+Fikcyjna pracownia przygotowała planszę o konferencji historycznej. Karta informacyjna M podaje, że książka leży na stole Z. Druga plansza N zawiera omówienie J 14,6 i wskazuje KKK 2466 jako podstawę. Redaktor deklaruje, że poprawia wszystkie znane mu pomyłki, ale po publikacji okazuje się, że jego kartka o książce jest nieaktualna.
+
+Rozpatrzmy najpierw sprawę położenia książki. W fikcyjnym modelu źródłem do sprawdzenia tego twierdzenia jest aktualny wykaz umownych miejsc, a nie cytat biblijny. Następnie pytamy o planszę N: treść przekazywanego stanowiska katolickiego sprawdzamy w odpowiednich źródłach, odróżniając cytat od interpretacji autora. Wreszcie rozważamy deklarację redaktora. Z faktu, że wykaz się zmienił, nie wynika jeszcze, czy redaktor wiedział o zmianie. Jeśli po uzyskaniu informacji poprawia zapis, możemy opisać konkretne działanie zgodne z określoną deklaracją, ale nie oceniamy na tej podstawie całości jego życia.
+
+Błędna byłaby odpowiedź: „Ponieważ plansza N zawiera odniesienie do prawd wiary, również położenie książki podane w M jest bezbłędne”. Uzasadnienie takiego wniosku nie dotyczy pytania o położenie. Równie błędne jest odwrotne rozumowanie: „Kartka M była nieaktualna, a zatem nauczanie przytoczone na N jest nieprawdziwe”. Błąd na jednej kartce nie przesądza o treści drugiej. Oceniamy każde twierdzenie zgodnie z jego przedmiotem, a nie w zależności od wrażenia wywołanego przez inne informacje.
+
+#### ✍️ Praca własna
+
+1. **Wybór podstawy.** Na fikcyjnych planszach zapisano: „Karta B jest w kopercie C”, „KKK 2466 omawia prawdę objawioną w Chrystusie” i „Redaktor deklaruje gotowość do sprostowania”. Podaj dla każdej właściwy typ źródła. Wskaż, czego nie da się ustalić ze źródła pozostałych dwóch twierdzeń.
+2. **Przesunięcie zakresu.** Ktoś w wymyślonej rozmowie mówi, że wszystkie zdania na tablicy są prawdziwe, ponieważ autor planszy przytoczył źródło teologiczne. Napisz krótkie wyjaśnienie błędu oraz życzliwe pytanie o podstawę jednego sprawdzalnego zdania o fikcyjnym przedmiocie.
+3. **Zgodność działania.** Fikcyjna postać deklaruje, że będzie wskazywać autora opracowania. Na kartce widnieje pomylony podpis, który po zwróceniu uwagi został poprawiony. Co można powiedzieć o poszczególnych zdarzeniach? Czego nie wiemy o wiedzy i motywacji postaci przed poprawką?
+4. **Własny komentarz.** Przygotuj etykietę pod fikcyjną planszą: pierwsze zdanie relacjonuje stanowisko katolickie, drugie identyfikuje je jako nauczanie przywołanego źródła, trzecie stanowi własną propozycję metody czytania. Oznacz każde z trzech zdań odrębnie. Nie żądaj deklarowania przekonań.
+
+#### ✅ Klucz i rubryka
+
+1. Pierwsze twierdzenie wymaga sprawdzenia stanu koperty. Drugie właściwego fragmentu Katechizmu. Trzecie dokumentacji samej deklaracji, a dopiero odrębne ślady pozwalają rozważyć konkretne działanie. Każde źródło pozostaje ograniczone do własnego zakresu.
+2. Przywołanie źródła teologicznego nie uzasadnia automatycznie faktycznego stanu umownego przedmiotu. Przykładowe pytanie: „Skąd możemy się dowiedzieć, gdzie według aktualnej karty jest B?”.
+3. Wiadomo, że podpis był pomylony i że wprowadzono poprawkę. Nie znamy wcześniejszej wiedzy ani intencji. Można nazwać działanie poprawiające, nie formułując oceny duchowej.
+4. Przykład: „W nauczaniu katolickim pełnia prawdy Bożej objawia się w Chrystusie. Jest to parafraza KKK 2466. W pracowni proponujemy oddzielenie rejestru objawienia od weryfikacji konkretnych informacji”. Ostatnie zdanie stanowi autorską metodę.
+
+Samokontrola: po jednym punkcie za rozpoznanie rejestru i jeden za uzasadnienie granicy w każdym zadaniu (0–8). Wynik służy wyłącznie powtórce rozumowania; bez zmiany formalnego oceniania, bez oceny wiary i bez wymogu opowiadania o własnym życiu.
+
+**Źródła i multimedia:** [KKK 2466–2470, oficjalny tekst EN](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/i_living_in_the_truth.index.html); [Tomasz z Akwinu, Suma teologiczna I, q.16, a.1–2 i 5](https://www.newadvent.org/summa/1016.htm), tłumaczenie EN, tekst filozoficzno-teologiczny. [Timothy Pawl, A Thomistic Account of Truth, Thomistic Institute](https://www.youtube.com/watch?v=6nEnpeA1pig), USA EN, około 2022 wg metadanych; [BibleProject – Polski, Ewangelia Jana część 2](https://www.youtube.com/watch?v=HcDKK8AG0bE), PL, ok. 2018; [Thomistic Epistemology, Aquinas 101](https://podcast.thomisticinstitute.org/videos/thomistic-epistemology-aquinas-101/), USA EN, data nieustalona. Publiczne materiały komentują filozofię albo kontekst biblijny, nie zastępują źródła oficjalnego; metadata sprawdzone, odtworzenia i praw do kopiowania nie potwierdzono. Nie skopiowano żadnego nagrania.
+
 ## Prawda a wolność
 
 Prawda i wolność są nierozerwalnie związane. Poznawanie prawdy nie ogranicza człowieka, lecz go wyzwala. Jak pisał św. Jan Paweł II w encyklice *Veritatis Splendor*:
