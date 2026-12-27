@@ -140,6 +140,35 @@ W dziewięciu polach znajdują się dwa W, cztery N, jedno X i dwa P. Udział p�
 
 Student przygotowuje notatkę z trzema polami: metoda i zakres, dokładny status, ograniczenie wnioskowania. Nie przypisuje samodzielnie przyczyny objawu ani dalszego leczenia. Drugi czytelnik kontroluje sumy i mianowniki. W ocenie zalicza się poprawność opisów, rachunków i bezpieczeństwo. Zachowany animowany H5P dotyczy metadanych raportu, nie zastępuje nowej pracowni.
 
+## 12. Pracownia ósma — przekazanie istotnej korekty bez zacierania historii
+
+[WHO LQSI: Recording, Reporting and Archiving of Results](https://extranet.who.int/lqsi/content/write-sop-recording-reporting-and-archiving-results) [9] dotyczy jakości obiegu wyników i konieczności powiadamiania właściwego odbiorcy o istotnych ograniczeniach lub zmianach raportu. Jest to materiał o organizacji jakości, nie instrukcja wykonywania oznaczeń. W ćwiczeniu nie tworzymy procedury laboratoryjnej, nie zmieniamy autoryzowanych raportów, nie pobieramy materiału i nie podejmujemy decyzji o leczeniu. Przygotowujemy wyłącznie fikcyjną wiadomość do zespołu szkoleniowego.
+
+### 12.1. Różnica między korektą a nową informacją
+
+Fikcyjny dokument K ma wersję pierwszą oznaczoną jako autoryzowana. Wersja druga zawiera informację, że część wcześniejszej interpretacji wymaga ostrożności. Nie określono w niej innego wyniku liczbowego ani nowego celu badania. Zadaniem kursanta jest odróżnić korektę komentarza i statusu od nowej wartości. Nie wolno dopisywać negatywnego lub pozytywnego wyniku tylko dlatego, że zmieniła się wersja dokumentu.
+
+Modelowy przekaz zawiera cztery osobne elementy: wskazanie fikcyjnego identyfikatora, wersję i datę dokumentu, treść istotnej zmiany oraz informację o tym, czego nie ustalono. Jeżeli występuje sprzeczność, oznacza się ją bez rozstrzygania przyczyny. Osoba przekazująca nie staje się autoryzującym pracownikiem laboratorium, a odbiorca nie uzyskuje automatycznie rozpoznania. W rzeczywistej opiece odpowiednią drogę powiadamiania i dalszą ocenę określa właściwa procedura.
+
+### 12.2. Pracownia dziewiąta — potwierdzenie komunikatu
+
+[AHRQ TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [10] opisuje komunikację z informacją zwrotną w celu sprawdzenia zrozumienia. Na papierze porównujemy fikcyjny komunikat nadawcy i parafrazę odbiorcy. Nie przeprowadzamy rzeczywistej rozmowy z pacjentem ani laboratorium. Odbiorca wskazuje, której wersji dotyczy przekaz i które dane są nadal nieustalone, a nadawca potwierdza zgodność lub wyjaśnia różnicę. Potwierdzenie otrzymania wiadomości nie jest równoznaczne z potwierdzeniem wykonania dalszej czynności.
+
+| Karta | Modelowy problem | Kierunek korekty |
+|---|---|---|
+| BM13 | Ograniczenie wiarygodności zamieniono na jednoznaczny wynik ujemny. | Zachować dokładny komunikat i zakres niewiedzy. |
+| BM14 | Odbiorca powtórzył opis ze starszej wersji raportu. | Wskazać właściwą wersję i ponownie uzgodnić informację. |
+| BM15 | Wiadomość wysłano, lecz nie odnotowano odpowiedzi. | Nie utożsamiać wysłania z potwierdzeniem odbioru. |
+| BM16 | Usunięto poprzednią kartę po dodaniu adnotacji. | Zachować historię wersji i nie zmieniać autoryzowanego wyniku. |
+| BM17 | Nadawca przekazał informację o innym identyfikatorze. | W modelu zatrzymać przypisanie danych i wskazać rozbieżność. |
+| BM18 | W modelu pojawiło się ciężkie pogorszenie w trakcie oczekiwania na odpowiedź. | W sytuacji faktycznego zagrożenia natychmiastowa pomoc; nie czekać na potwierdzenie. |
+
+Zadanie końcowe: napisz jednolinijkową notatkę o wersji dokumentu, jedną o zmianie i jedną o potwierdzeniu. Rozróżnij otrzymanie i zrozumienie informacji od wykonania dalszej oceny. W fikcyjnym rejestrze spośród czterech powiadomień trzy mają potwierdzenie odbioru, ale tylko dwa mają zapis zrozumienia aktualnej wersji. Są to 3/4 = 75% oraz 2/4 = 50%. Nie są wskaźnikami zakażeń, jakości realnego laboratorium ani skuteczności leczenia. Ocenie podlegają dokumentacja i jawne ograniczenia; nie dobór leków, procedur laboratoryjnych lub izolacji. 
+
+### 12.3. Rozróżnienie opisów podczas oceny
+
+Prowadzący daje dwa osobne arkusze: treść wersji dokumentu i stan komunikacji. Uczestnik wskazuje, która informacja jest aktualna, nie zmieniając treści raportu. Jeżeli opis sugeruje brak kontaktu, nie oznacza to braku decyzji klinicznej w całym zespole. Nie ustalamy skutków medycznych bez danych. Drugi czytelnik kontroluje trzy rzeczy: czy podano identyfikator modelowy, czy zachowano właściwą wersję, czy potwierdzenie nie jest nadinterpretowane. Przy braku informacji zapisuje się niewiadomą zamiast wypełniać pole domysłem. Ocenę rzeczywistych dokumentów pozostawiamy osobom uprawnionym.
+
 ## Bibliografia
 
 1. Miller JM, et al. IDSA/ASM 2024 Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases. Clin Infect Dis. 2024;ciae104. [IDSA](https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases).
@@ -152,5 +181,8 @@ Student przygotowuje notatkę z trzema polami: metoda i zakres, dokładny status
 
 7. CDC. [Testing and Respiratory Viruses](https://www.cdc.gov/respiratory-viruses/prevention/testing.html), EN.
 8. CDC. [Multiplex Tests to Detect Influenza, SARS-CoV-2, and RSV](https://www.cdc.gov/flu/hcp/testing-methods/flu-covid19-detection.html), EN. Oba odsyłacze odczytano 27.12.2026.
+
+9. WHO. [Laboratory Quality Stepwise Implementation: Recording, Reporting and Archiving of Results](https://extranet.who.int/lqsi/content/write-sop-recording-reporting-and-archiving-results), EN.
+10. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN. Źródła 9–10 odczytano 27.12.2026; nie kopiowano grafik.
 
 Źródła sprawdzone 23.12.2026. Materiały fikcyjne; niezależna recenzja kliniczna i import Moodle pozostają otwarte.
