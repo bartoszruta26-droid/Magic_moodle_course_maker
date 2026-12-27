@@ -211,3 +211,63 @@ Pięć pytań znajduje się w [H5P — wieloznaczność i argument](h5p-03/instr
 - [Critical Thinking Tutorial: Fallacious Reasoning](https://libguides.usask.ca/CriticalThinkingTutorial/HowReasoningFails/Fallacies), University of Saskatchewan Library, Kanada, EN, strona z materiałem wideo; data nagrania nieustalona. Użyj do rozróżnienia błędów rozumowania, nie jako źródła doktrynalnego.
 
 Weryfikacja 26.12.2026 dotyczy stron i dostępnych metadanych/opisów; nie odtwarzano materiałów ani nie potwierdzono licencji pozwalającej na kopiowanie, napisów lub języka mówionego. Nie dołączamy cudzych grafik, wideo, dźwięku ani muzyki. Brak trafnego zweryfikowanego materiału RU/ZH/CZ/SK nie został zastąpiony fikcyjnym adresem. Diagram jest autorski.
+ 
+
+## 11. 🧩 Pracownia wskazania: jedna ilustracja, kilka możliwych znaczeń
+
+W §2 zauważono, że orientacja lub rozmiar przykładowego kwadratu nie musi być składnikiem jego definicji. Rozwińmy ten konkretny problem: jak wyjaśnić znaczenie terminu przez pokazanie zestawu przykładów, jeśli wiele jego cech występuje jednocześnie? Uczestnik potrafi przygotować przykład rozróżniający dwie interpretacje, wskazać to, czego ilustracja nie rozstrzyga, i sformułować wyjaśnienie dostępne także bez obrazu.
+
+W *Dociekaniach filozoficznych* (§28–35) Ludwig Wittgenstein analizuje trudności pojawiające się przy objaśnianiu słowa przez wskazywanie. Wskazanie przedmiotu nie określa samo przez się, czy chodzi o jego barwę, kształt, materiał, liczbę czy inną własność. Zrozumienie roli wyrażenia w użyciu jest tu istotnym składnikiem interpretacji. Nie przedstawiamy tej filozofii jako tożsamej z klasyczną teorią definicji Arystotelesa ani jako katolickiego nauczania. Własne ćwiczenie wykorzystuje tylko problem niejednoznaczności wskazania: odróżnienie pokazanej rzeczy od jej cechy istotnej dla terminu.
+
+### Przykład rozwiązany: fikcyjny wyraz „mep”
+
+Na papierowym zbiorze znajdują się cztery karty. Prowadzący wskazuje A i B, nazywając każdą „mep”, a następnie C i D jako przykłady, które nie należą do zbioru „mep”.
+
+| Karta | Kształt | Wzór | Etykieta |
+|---|---|---|---|
+| A | koło | kropki | mep |
+| B | koło | kropki | mep |
+| C | trójkąt | paski | inna |
+| D | trójkąt | paski | inna |
+
+Interpretacja I: mep oznacza koło. Interpretacja II: mep oznacza kropkowany wzór. Obie pozostają zgodne z tymi czterema kartami. Nawet dodanie stu dalszych kół z kropkami i trójkątów z paskami nie rozdzieli obu interpretacji. Przyczyną jest współwystępowanie cech w pokazanym zbiorze, niekoniecznie problem z zapamiętywaniem terminu. Za każdym razem, kiedy koło się pojawia, pojawiają się kropki. Potrzebny jest inny rodzaj informacji.
+
+Dodajemy kartę E: koło z paskami. Zgodnie z interpretacją I E należy do zbioru, zgodnie z II nie należy. Jeśli prowadzący oznaczy ją jako „mep”, spośród dwóch rozważanych hipotez zachowujemy I. Nie musi to jeszcze rozstrzygać wszystkich możliwych znaczeń. Dodatkowa karta F (trójkąt z kropkami) pozwala sprawdzić przeciwny układ. Jeżeli obie zostaną oznaczone jako „mep”, żadna z dwóch pojedynczych interpretacji nie wystarczy do opisu etykiet. Możliwa jest inna reguła, ale jej treści nie wolno autorowi ćwiczenia dopisać bez wskazania, że to nowa hipoteza.
+
+![Mapa czterech faz porównywania interpretacji](wskazanie-cecha-roznica.svg)
+
+Alt: pierwsze pole zawiera koła w kropki, drugie trójkąty z paskami, trzecie zestawia koło z paskami i trójkąt z kropkami, czwarte oznacza wynik porównania bez rozszerzenia go na niepokazane przypadki. [Oryginalna animacja GIF](wskazanie-cecha-roznica.gif) przedstawia kolejne fazy bez dźwięku; [nieoperacyjny storyboard H5P](wskazanie-cecha-roznica-storyboard.md) określa proponowane interakcje.
+
+```mermaid
+flowchart TD
+ A[Pokaż obiekty] --> B[Wypisz współwystępujące cechy]
+ B --> C[Zaprojektuj przykład różnicujący]
+ C --> D[Porównaj wynik rozważanych interpretacji]
+ D --> E[Opis zakresu i ograniczeń]
+```
+
+Alternatywa: najpierw opisujemy pokazane obiekty, potem ich wspólne cechy; projektujemy kartę, na której cechy nie współwystępują, i porównujemy wyjaśnienia.
+
+### 📝 Cztery zadania samodzielne
+
+**W1. Wskaźnik liczby albo kształtu.** Zbiór „tav” pokazano przez dwie karty z dwoma kwadratami, natomiast zbiór inny przez karty z jednym kołem. Interpretacja I: tav oznacza dwie figury; II: tav oznacza kwadraty. Zbuduj kartę, którą obie interpretacje zakwalifikują odmiennie. Zapisz oczekiwane odpowiedzi według każdej interpretacji i określ, dlaczego przedstawienie więcej takich samych dwuelementowych kwadratów nie rozwiązuje problemu.
+
+**W2. Cecha i relacja.** Na karcie A znajduje się duża litera po lewej i mała po prawej. Na B taki sam układ, lecz inne litery. Obie karty oznaczono „rel”. Karta C ma małą po lewej i dużą po prawej, a karta D ma dwie małe litery. Obie oznaczono „inna”. Dwie hipotezy: rel oznacza obiekt o dużej literze po lewej; rel oznacza obiekt, na którym pierwsza litera jest większa niż druga. Zaproponuj kartę pozwalającą rozdzielić oba znaczenia.
+
+**W3. Różne identyczne przykłady.** Prowadzący wskazał trzy karty opisane podczas zajęć literą K, każda jest prostokątna, zielona i ma trzy otwory. Nie podał kart negatywnych. Wypisz trzy możliwe wyjaśnienia nazwy, a następnie ustal, jakiego zestawu nowych kart potrzeba, aby odróżnić proponowane interpretacje. Zastąp opis zieleni dodatkowym tekstowym oznaczeniem wzoru, by przykład był użyteczny bez rozpoznawania barw.
+
+**W4. Zakres wniosku.** W ćwiczeniu mep osoba A opisuje regułę po zobaczeniu sześciu kart i uważa, że nazwa odnosi się do kształtu. Osoba B wskazuje, że można byłoby zaproponować inne reguły zgodne ze wszystkimi sześcioma wynikami. Przygotuj krótką odpowiedź, która odróżnia interpretację wspartą w porównaniu od pełnego udowodnienia znaczenia w każdym możliwym kontekście. Zaproponuj jedno jawne zdanie definicyjne zamiast dalszego pokazywania kart.
+
+### ✅ Klucz
+
+**W1.** Karta z jednym kwadratem: I nie, II tak; alternatywnie dwa koła: I tak, II nie. Dotychczas wszystkie przykłady łączą właściwość liczby i kształtu, dlatego same kolejne przykłady tego typu nie tworzą rozstrzygającej różnicy.
+
+**W2.** Dwie jednakowo duże litery. Pierwsza interpretacja zostanie spełniona, bo po lewej znajduje się duża litera, druga nie, bo pierwsza nie jest większa od drugiej. Oznaczenie „rel” takiej karty pozwala porównać hipotezy. Nie wystarczy wybrać dwóch nowych liter o tym samym układzie wielkości co A.
+
+**W3.** Wśród hipotez są prostokąt, zieleń i trzy otwory. Można stworzyć kartę prostokątną z tekstową etykietą „inny wzór” i bez otworów, kartę nieprostokątną z etykietą „zielony wzór” oraz kartę nieprostokątną z trzema otworami i oznaczeniem innego wzoru. To odrębne testy cech. W wersji dostępnej każdy kartonik ma trzy jawne pola: kształt, wzór oznaczony tekstowo, liczba otworów. Nie jest konieczny obraz. Bez podanych wyników testów nie przypisujemy etykiet.
+
+**W4.** Wyniki mogą rozróżnić rozważane interpretacje, ale nie są dowodem, że wyczerpaliśmy wszystkie możliwe sposoby użycia słowa. Jawna umowa robocza „w tym ćwiczeniu mep oznacza każdą kartę w kształcie koła, niezależnie od wzoru” pozwala określić dalsze przypadki; jej ustanowienie nie jest odkryciem uniwersalnej natury przedmiotów. 
+
+Rubryka: 0–2 za każde zadanie, jeden punkt za trafny przykład różnicujący lub rozpoznanie jego zakresu, drugi za uzasadnienie. Nie ocenia charakteru ani przekonań uczestników.
+
+**Źródła i multimedia:** [Wittgenstein, *Philosophical Investigations*](https://www.blackwellpublishing.com/content/BPL_Images/Content_store/Sample_Chapter/9780631231271/Wittgenstein.pdf), próbka wydawcy Wiley/Blackwell, §§28–35, EN; [*Philosophische Untersuchungen*](https://www.wittgensteinnachlass.com/en/w-pi/), tekst i materiały archiwalne DE/EN. Materiały komentujące: [The Philosophical Investigations I](https://www.youtube.com/watch?v=7TjOBstC83U), Mark Thorsby, 20.02.2018 EN; [Wittgenstein II](https://www.youtube.com/watch?v=Npnf5eX3TjU), ten sam autor, 27.02.2018 EN; [Full Course on Language, Rules and Meaning](https://www.youtube.com/watch?v=atRIbnw6wII), 2025 według metadanych, EN, autor i region niepotwierdzone, jawnie autorskie stanowisko, nie oficjalne źródło. Zweryfikowano publiczne opisy 27.12.2026, nie nagrania ani licencje. Nie kopiowano materiałów. Ćwiczenie nie dotyczy klasyfikacji osób.
