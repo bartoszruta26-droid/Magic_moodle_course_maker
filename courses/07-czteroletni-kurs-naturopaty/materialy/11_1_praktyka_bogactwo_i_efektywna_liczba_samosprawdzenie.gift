@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_01::Co oznacza bogactwo S {
+=Liczbę reprezentowanych kategorii#S liczy kategorie.
+~Liczbę wszystkich kart#To N.
+~Sumę kwadratów udziałów#To K.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_02::Zbiór A4 B4 C4. Ile wynosi D2 {
+=3#Równomierność trzech kategorii daje D2 trzy.
+~12#To liczebność.
+~1#To wynik jednej kategorii.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_03::Co dzieje się po jednakowym podwojeniu wszystkich liczebności {
+=Udziały i D2 pozostają takie same#Rozkład względny jest ten sam.
+~D2 podwaja się#D2 nie liczy kart.
+~S podwaja się#Nie powstała nowa kategoria.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_04::Jak interpretować D2 około 1,4 przy S trzy {
+=Efektywną liczbę równomiernych kategorii#Miara opisuje koncentrację.
+~Jedną kategorię i fragment drugiej#Kategorie pozostają całkowite.
+~Liczbę kart#To inny przedmiot analizy.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_05::Jaki wzór oznacza K {
+=Suma kwadratów udziałów#To przyjęta koncentracja.
+~Odwrotność sumy kwadratów udziałów#To D2.
+~Liczba kategorii#To S.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_06::Co oznacza większe K przy wspólnym modelu {
+=Większą koncentrację#Koncentracja jest większa.
+~Większą efektywną liczbę#Odwrotność maleje.
+~Więcej kart niezależnie od udziałów#K nie mierzy N.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_07::Podział kategorii A na A1 i A2 bez zmiany figur to {
+=Zmiana klasyfikacji#N nie zmienia się.
+~Dodanie kart#Nie ma nowych kart.
+~Dowód zmiany funkcji#Brak danych o funkcji.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_08::Dwie gabloty mają po dwie kategorie. Czy łącznie zawsze są cztery {
+=Nie, nazwy mogą się powtarzać#Potrzebna jest tożsamość kategorii.
+~Tak zawsze#Nie uwzględnia pokrywania.
+~Nie, zawsze są dwie#To tylko jedna możliwość.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_09::Brak etykiety karty oznacza {
+=Nieznane przyporządkowanie#Karta istnieje, lecz nie znamy kategorii.
+~Nową kategorię figury#Status odczytu to odrębna cecha.
+~Zerową liczebność karty#Karta pozostaje w zbiorze.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_10::Zbiory A5 B3 i C5 D3 mają takie samo D2. Czy są identyczne {
+=Nie, nazwy są różne#D2 nie zawiera nazw.
+~Tak pod każdym względem#Równość dotyczy jednej miary.
+~Tak, ponieważ N jest równe#N nie określa składu.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_11::Co trzeba sprawdzić przed porównaniem dwóch indeksów Simpson {
+=Wzór oraz wspólną klasyfikację i zakres#Nazwa indeksu jest wieloznaczna.
+~Tylko wielkość liczb#Można pomylić K i dopełnienie.
+~Tylko liczbę kart#N nie rozstrzyga wzoru.
+}
+
+::NAT4_11_01_FORM_BOGACTWO_EFEKTYWNA_12::Czy wyższe D2 dowodzi korzystnego działania zbioru {
+=Nie, opisuje rozkład kategorii#Miara nie ocenia funkcji ani zdrowia.
+~Tak w każdym zbiorze#To nie wynika z wzoru.
+~Tak jeśli karta ma nazwę#Nazwa nie dostarcza dowodu funkcji.
+}
