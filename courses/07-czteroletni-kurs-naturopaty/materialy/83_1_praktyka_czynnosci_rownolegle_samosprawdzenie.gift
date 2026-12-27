@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NAT4_83_01_FORM_ROWNOLEGLE_01::Co oznacza U {
+=Liczbę kratek z co najmniej jedną etykietą A lub B#Każda kratka jest liczona raz.
+~Sumę wszystkich etykiet#Suma może zawierać powtórzenie wspólnej kratki.
+~Liczbę wyłącznie wspólnych kratek#Wspólne kratki liczy I.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_02::P ma A i B po trzy oraz I dwa. Jakie ma U {
+=4#Sześć wystąpień pomniejszamy o dwa powtórzenia.
+~6#To suma wystąpień nie pokrycie.
+~2#To współobecność.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_03::Suma A i B może być większa od U kiedy {
+=Istnieje kratka wspólna#Wspólna kratka zwiększa oba marginesy.
+~Nie ma żadnej kratki wspólnej#Bez współobecności suma równa się U.
+~T jest nieznane#Nieznane T nie przesądza współobecności.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_04::Czy T minus U zawsze oznacza odpoczynek {
+=Nie, może obejmować inną etykietę#Definicja nie obejmuje innych kategorii.
+~Tak, zawsze#To wyłącznie brak obu etykiet.
+~Tak, jeśli A i B są równe#Równe marginesy niczego tu nie rozstrzygają.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_05::R ma A cztery, B cztery i I dwa. S ma te same marginesy i I zero. Kto ma większe U {
+=S#S pokrywa osiem kratek a R sześć.
+~R#R ma większą współobecność.
+~Oba takie same#Marginesy są równe, pokrycie nie.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_06::Co oznacza podział wspólnej kratki na dwie połówki {
+=Umowną regułę agregacji#Wynik zależy od konwencji.
+~Zmierzony podział wysiłku#Arkusz nie mierzy wysiłku.
+~Brak obu etykiet#Obie etykiety są obecne.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_07::R w konwencji A główne ma jaką parę A i B {
+=4 i 2#Dwie wspólne przypisania trafiają do A.
+~4 i 4#To obecność, nie wyłączne przypisanie.
+~2 i 4#Druga para odpowiada innej konwencji.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_08::W V jedna kratka ma nieznane A i B. Jakie U jest możliwe {
+=4 lub 5#Nieznana kratka może dodać jedno pokrycie lub nie.
+~Wyłącznie 4#To tylko jedna z możliwości.
+~Wyłącznie 6#Piąta kratka jest zerowa.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_09::Czy U równe pięć dla V identyfikuje uzupełnioną etykietę {
+=Nie#Trzy różne niepuste możliwości dają pięć.
+~Tak, tylko A#Samo B również daje pięć.
+~Tak, wyłącznie obie#Jedna etykieta także wystarczy.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_10::P i Q pokrywają łącznie dziesięć kratek-plansz. Czy opis sześciu wspólnych kolumn może być zgodny {
+=Tak przy potwierdzonej wspólnej osi#Różne jednostki i udokumentowana wspólna numeracja.
+~Nie bo dziesięć musi równać się sześciu#Komórki i kolumny nie są tożsame.
+~Tak bez względu na oś#Oś musi mieć wspólne znaczenie.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_11::W ma siedem wystąpień A i B oraz I dwa. Jakie U {
+=5#Odejmij współobecne powtórzenia.
+~7#To suma obecności.
+~9#Dodanie zwiększa podwójne liczenie.
+}
+
+::NAT4_83_01_FORM_ROWNOLEGLE_12::Co należy zachować przy porównaniu plakatu obecności i przypisania {
+=Konwencję, okno i katalog etykiet#Te metadane definiują wskaźnik.
+~Tylko liczbę największą#Największa liczba nie określa jednostki.
+~Tylko kolor plakatu#Kolor nie zastępuje legendy.
+}
