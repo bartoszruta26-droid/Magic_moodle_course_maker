@@ -42,6 +42,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 2.2.2. Gruczoły
 - 2.2.3. Paznokieć
 
+[Teoria](modul-02/02-02/rozdzial.md) · [Praktyka](modul-02/02-02/praktyka.md) · [Media](modul-02/02-02/media.md) · [H5P](modul-02/02-02/przydatki.h5p)
+
 ### 2.3. Funkcje
 
 - 2.3.1. Bariera i odporność
