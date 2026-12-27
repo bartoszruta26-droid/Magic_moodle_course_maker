@@ -89,6 +89,39 @@ Prowadzący przygotowuje fikcyjne etykiety A i B, o podobnej formie graficznej i
 
 W 24 umownych pozycjach 17 ma kategorię, 15 potwierdzony status, a 12 obie rubryki. Obie: 50%; co najmniej jedna: 20/24 = 83,3%; cztery bez żadnej. Nie jest to dowód zgodności magazynu, jakości produktów ani bezpieczeństwa pacjentów. Po dwa punkty za karty FA1–6, cztery za obliczenia oraz wskazanie ograniczenia. [H5P: mapa statusu produktu](h5p/96_01_mapa_statusu_produktu.h5p) łączy klikalne pola, krótką czteroklatkową animację i trzy zadania z wyjaśnieniami. Alternatywa tekstowa: tabela FA1–6; render i import nieprzetestowane.
 
+## Pracownia V. Druki informacyjne: właściwy dokument, wersja i odbiorca
+
+[Ministerstwo Zdrowia – druki informacyjne][8] rozróżnia charakterystykę produktu leczniczego, ulotkę dla pacjenta i oznakowanie opakowania. Pełnią odmienne funkcje informacyjne, mimo że odnoszą się do tego samego produktu. [URPL – druki informacyjne][9] przedstawia ich ocenę w procedurach rejestracyjnych, zmianach i przedłużaniu ważności pozwolenia. Oryginalny druk informacyjny należy odróżnić od materiału promocyjnego, skróconego opisu w sklepie i własnej notatki. W analizie dokumentu ważne jest również powiązanie właściwej wersji z konkretnym oznaczeniem produktu. Podobieństwo nazwy nie przesądza o tożsamości postaci lub mocy. Uczestnik nie dobiera leków, nie wydaje ich, nie ustala dawek ani nie ocenia indywidualnych interakcji.
+
+### Stacja V.1. Trzy dokumenty fikcyjnego produktu
+
+Prowadzący przekazuje makiety CH-X, U-X i O-X. Pierwsza reprezentuje charakterystykę dla profesjonalistów, druga informację dla pacjenta, trzecia oznakowanie. Karty nie zawierają rzeczywistych nazw, dawek ani danych pozwalających dokonać zakupu produktu. Zadaniem jest wskazanie funkcji, źródła i zakresu dokumentu. Jeżeli nazwy są podobne, ale metryki niezgodne, nie wolno scalić informacji jako jednego druku. Nie przygotowujemy dokumentacji rejestracyjnej na potrzeby faktycznego wprowadzenia leku.
+
+| Dokument | Funkcja w modelu | Czego sam nie przesądza |
+|---|---|---|
+| Charakterystyka | Właściwe informacje o konkretnym produkcie dla profesjonalistów | Indywidualnej kwalifikacji do leczenia |
+| Ulotka | Informacja przeznaczona dla pacjenta | Uprawnienia do samodzielnej zmiany leczenia |
+| Oznakowanie | Identyfikacja produktu i właściwych informacji na opakowaniu | Rozstrzygnięcia rozbieżności dokumentów |
+| Reklama | Twierdzenia autora o produkcie | Zatwierdzenia twierdzeń ani aktualnego statusu |
+
+### Stacja V.2. Sześć kart decyzji dokumentacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| FA7 | Ulotka i charakterystyka mają niezgodne oznaczenia postaci. | Zachować rozbieżność; nie przenosić informacji między nimi. |
+| FA8 | Broszurę marketingową przedstawiono jako druk zatwierdzony przez właściwy organ. | Sprawdzić typ dokumentu i źródło. |
+| FA9 | Oznaczenie produktu zgodne, wersja dokumentu nieustalona. | Nie deklarować aktualności; wskazać potrzebę weryfikacji. |
+| FA10 | Pacjent ma wątpliwość dotyczącą indywidualnego stosowania. | Skierować do farmaceuty lub lekarza, nie zmieniać zaleceń. |
+| FA11 | Wyjaśnienie źródłowe jest niezrozumiałe dla odbiorcy. | Zapewnić możliwość właściwego wyjaśnienia, bez improwizowania informacji. |
+| FA12 | Dokument dotyczący innego produktu użyto do potwierdzenia zgodności. | Oznaczyć brak dopasowania, nie zatwierdzać wpisu. |
+
+### Stacja V.3. Kontrola identyfikowalności źródła
+
+W modelowym rejestrze 18 kart 14 ma wskazane źródło i 11 wersję, 9 obydwa pola. Kompletność obu: 50%, co najmniej jedno: 14 + 11 − 9 = 16/18 (88,9%), brak obu w dwóch kartach. Nie jest to ocena jakości leków ani prawidłowości ich stosowania. Prowadzący ocenia sześć kart i uzasadnienie rachunku, bez prowadzenia obrotu. Istniejący H5P pozostaje powiązany z warsztatem kategorii produktu; nowe stacje stanowią rozszerzenie tekstowe.
+
+[8]: https://www.gov.pl/web/zdrowie/druki-informacyjne
+[9]: https://www.gov.pl/web/urpl/druki-informacyjne
+
 ## 8. Źródła
 
 1. Pacjent.gov.pl. [Jak przechowywać leki](https://pacjent.gov.pl/jak-przechowywac-leki).
@@ -99,5 +132,8 @@ W 24 umownych pozycjach 17 ma kategorię, 15 potwierdzony status, a 12 obie rubr
 5. GIS. [Suplementy diety vs. produkty lecznicze](https://www.gov.pl/web/gis/suplementy-diety-vs-produkty-lecznicze2), PL.
 6. GIS. [Elektroniczny system powiadomień](https://www.gov.pl/web/gis/elektroniczny-system-powiadomien-powiadomienie-o-wprowadzeniu-po-raz-pierwszy-do-obrotu-suplementy-diety-zywnosc-wzbogacana-zywnosc-dla-okreslonych-grup), PL.
 7. URPL. [Jak zgłosić działanie niepożądane](https://www.gov.pl/web/urpl/jak-zglosic-dzialanie-niepozadane2), PL. Odsyłacze odczytano 27.12.2026.
+
+8. Ministerstwo Zdrowia. [Druki informacyjne](https://www.gov.pl/web/zdrowie/druki-informacyjne), PL.
+9. URPL. [Druki informacyjne produktów leczniczych](https://www.gov.pl/web/urpl/druki-informacyjne), PL. Odsyłacze sprawdzono 27.12.2026.
 
 Recenzja farmaceutyczna, weryfikacja aktualnych reguł organizacyjnych i próbny import Moodle pozostają otwarte.
