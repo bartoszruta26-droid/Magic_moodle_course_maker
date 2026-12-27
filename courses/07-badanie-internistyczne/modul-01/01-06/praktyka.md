@@ -77,3 +77,30 @@ Prowadzący przedstawia fikcyjny plan czterech przedmiotów: klamki, krzesła, w
 ## Stacja L. Macierz dwóch warunków
 
 W 40 fikcyjnych rekordach 30 ma jednoznacznie przypisaną odpowiedzialność, 26 ma zapis wykonania, a 22 spełniają obydwa warunki. Tylko odpowiedzialność: 8; tylko zapis wykonania: 4; żaden warunek: 6. Oba warunki obejmują 55% kart. Sformułuj ograniczenie: analizowano kompletność dokumentów, a nie mikrobiologiczną czystość, faktyczną poprawność procedury lub gotowość kliniczną. Wyjaśnij różnicę między brakiem danych a potwierdzoną niezgodnością. Tablica może być wypełniana tekstowo lub w arkuszu. Dotychczasowy H5P pozostaje powiązany; dodatkowe karty nie wymagają odtwarzania animacji.
+
+## Stacja M. Dwa cele rozmowy i trzy źródła dokumentu
+
+Prowadzący przekazuje modelowy formularz, na którym zapisano techniczny cel wizyty: przegląd dostarczonych dokumentów. W drugiej kartce fikcyjna osoba zgłasza dodatkową potrzebę rozmowy, nie opisaną w pierwszej. Zespół tworzy plan pytań w dwóch kolumnach: cel z zapisu organizacyjnego i cel podany przez osobę. Nie uznaje żadnego z tych celów za potwierdzone rozpoznanie. W drugiej części ćwiczenia otrzymuje trzy umowne wykazy: starszą listę preparatów, aktualną relację oraz odrębny zapis wskazujący potrzebę wyjaśnienia. Nie uzgadnia samodzielnie terapii, lecz odnotowuje, jakie informacje wymagają specjalistycznego sprawdzenia.
+
+| Pole | Modelowy zapis |
+|---|---|
+| Oczekiwanie osoby | Własnym językiem opisuje pytanie, bez przypisywania motywów |
+| Cel organizacyjny | Z ustalonego zapisu, wraz z jego zakresem |
+| Dokumenty | Źródło i data; bez automatycznego uznawania wszystkich za aktualne |
+| Rozbieżność | Oddzielna adnotacja, bez wyboru jednej wersji na podstawie domysłu |
+| Dalsza ocena | Ustalona właściwa rola, nie własna decyzja terapeutyczna |
+
+## Stacja N. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| PB25 | Na liście organizacyjnej pominięto pytanie zgłoszone przez osobę. | Zachować pytanie i skierować do właściwego rozmówcy. |
+| PB26 | Osoba nie ma dostępu do wydruku. | Przewidzieć odpowiednią alternatywę, bez uznawania braku dokumentu za brak współpracy. |
+| PB27 | Starszy dokument ma inny zapis niż bieżąca relacja. | Oddzielić źródła, przekazać rozbieżność właściwej roli. |
+| PB28 | Instrukcję dla innego badania przypisano bieżącej wizycie. | Nie przenosić automatycznie instrukcji; wymaga właściwego potwierdzenia. |
+| PB29 | Zadanie wymaga ujawnienia prywatnej listy leków uczestnika. | Zastąpić ją całkowicie fikcyjną listą. |
+| PB30 | Model opisuje ciężkie nagłe pogorszenie przed planowaną wizytą. | W sytuacji faktycznej natychmiast wezwać właściwą pomoc alarmową 112/999. |
+
+## Stacja O. Ocena gotowości dokumentacyjnej
+
+W 30 umownych kartach 22 opisują pytanie osoby, 19 zawiera potwierdzone źródło dokumentu, 16 oba pola. Tylko pytanie: 6; tylko źródło: 3; oba: 16 (53,3%); żadnego: 5. Co najmniej jedno: 25/30 (83,3%). Prowadzący prosi o neutralne podsumowanie i wskazanie ograniczeń. Wynik nie jest oceną gotowości klinicznej ani dowodem, że pozostałe osoby nie mają pytań. H5P pozostaje powiązany z wcześniejszym warsztatem, a karty stanowią jego tekstowe uzupełnienie.

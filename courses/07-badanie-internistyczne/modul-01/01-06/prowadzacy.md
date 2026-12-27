@@ -15,3 +15,7 @@ Po dwa punkty za PB13–18, trzy za rachunki i dwa za prawidłowe wyjaśnienie s
 ## Klucz stacji J–L
 
 Po dwa punkty za PB19–24, cztery za macierz i dwa za ograniczenie interpretacji. Zwróć uwagę na rozróżnienie odpowiedzialności od potwierdzenia wykonania. Nie wydawaj orzeczenia o rzeczywistym przygotowaniu placówki.
+
+## Klucz stacji M–O
+
+Po dwa punkty za PB25–30, cztery za macierz i dwa za rozróżnienie celu osoby i celu organizacyjnego. Ocena odnosi się do modelu, nie do czyjegoś stanu zdrowia lub rzeczywistej farmakoterapii. Nie przeprowadzamy rzeczywistych czynności medycznych.

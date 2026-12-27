@@ -57,6 +57,18 @@ W audycie przygotowania odróżnia się opis planu, przypisanie zadania, zapis j
 [8]: https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html
 [9]: https://www.cdc.gov/infection-control/hcp/core-practices/index.html
 
+## 6. Przygotowanie pytań i materiałów do wizyty
+
+Wizyta internistyczna może mieć wiele celów, a nie wszystkie są widoczne od razu. [AHRQ, Be More Engaged in Your Healthcare][10] zachęca osoby korzystające z opieki do wcześniejszego zapisania pytań oraz przygotowania informacji o historii zdrowia i stosowanych lekach. [AHRQ, Checklist to Prepare Patients for New Appointments][11] wskazuje także znaczenie potrzeb i preferencji osoby oraz właściwej informacji o wsparciu w trakcie wizyty. Deklarowany cel rozmówcy nie powinien być zastępowany automatycznie celem wpisanym wcześniej przez pracownika. Ułożenie listy pytań nie oznacza ustalenia rozpoznania ani uprawnienia do zlecania badań.
+
+Jednocześnie dokumentacja dotycząca leków ma różne źródła. Lista historyczna, relacja o rzeczywistym przyjmowaniu i aktualne zalecenie nie muszą odpowiadać sobie wzajemnie. [NICE NG5][12] omawia rekonsyliację leków jako pracę wymagającą odpowiednich kompetencji i uzgodnienia danych. W tym kursie ćwiczenie dotyczy rozpoznania rozbieżności, bez samodzielnych zmian leczenia. W fikcyjnych materiałach nie umieszczamy nazw rzeczywistych leków ani dawek. Nie jest konieczne przynoszenie do pracowni osobistych dokumentów lub ujawnianie chorób.
+
+Nie zakładamy uniwersalnych instrukcji dotyczących bycia na czczo, przyjmowania leków lub przygotowania do wszystkich badań. Właściwe wskazania należy potwierdzać u odpowiedzialnego zespołu, zależnie od planowanego świadczenia. Jeżeli instrukcja jest sprzeczna lub niepełna, nie uzupełniamy jej domysłem. W nagłym zagrożeniu zdrowia lub życia pomoc alarmowa ma pierwszeństwo przed przygotowaniem dokumentów.
+
+[10]: https://www.ahrq.gov/questions/be-engaged/index.html
+[11]: https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/quality-patient-safety/hais/tools/ambulatory-surgery/safetransitions/safetrans_checklist.pdf#page=1
+[12]: https://www.nice.org.uk/guidance/ng5/chapter/Recommendations
+
 ## Źródła
 
 1. RPP. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL.
@@ -71,5 +83,9 @@ W audycie przygotowania odróżnia się opis planu, przypisanie zadania, zapis j
 
 8. CDC. [Environmental Cleaning Procedures, §4.7](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html), EN, 2024; zawiera ilustracje wyposażenia. Odsyłacz, nie kopia grafiki.
 9. CDC. [Core Infection Prevention and Control Practices](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), EN.
+
+10. AHRQ. [Be More Engaged in Your Healthcare](https://www.ahrq.gov/questions/be-engaged/index.html), EN.
+11. AHRQ. [Checklist to Prepare Patients for New Appointments](https://www.ahrq.gov/sites/default/files/wysiwyg/professionals/quality-patient-safety/hais/tools/ambulatory-surgery/safetransitions/safetrans_checklist.pdf#page=1), EN.
+12. NICE. [NG5 Medicines optimisation](https://www.nice.org.uk/guidance/ng5/chapter/Recommendations), EN.
 
 Odczytano 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
