@@ -86,6 +86,29 @@ Uczestnik dostaje cztery karty oznaczone wyłącznie powyższymi etykietami. Dla
 
 W 30 fikcyjnych kartach 22 zawierają jawnie oznaczony status, 21 datę, 17 obydwa pola: 73,3%, 70%, 56,7%. Co najmniej jedno ma 26/30 (86,7%); cztery nie mają żadnego. To ocena kompletności formularza, nie częstość alergii ani jakość opieki. Wniosek: przy nieustalonym statusie należy zachować niepewność, a nie automatycznie nadawać etykietę ujemną. Oceniaj dwa punkty za każdą kartę, cztery za rachunek i dwa za prawidłowe rozróżnienie statusów. H5P pozostaje powiązany z warsztatem historii; nowe zadania są jego uzupełnieniem tekstowym.
 
+## 7. Pracownia G. Historia reakcji pokarmowej a obraz potrzeb osoby
+
+Ukierunkowany wywiad kliniczny w alergologii wymaga dostosowania do sytuacji i wieku. [NICE CG116](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations) [5] dotyczy oceny podejrzenia alergii pokarmowej u osób poniżej 19 lat. Uwzględnia m.in. wcześniejszy przebieg objawów, okoliczności i zgłaszaną reakcję na dotychczasowe postępowanie. Dokument należy czytać w zakresie wskazanej populacji; nie jest formularzem do samodzielnego rozpoznawania choroby przez kursanta. [EAACI](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/) [1] rozróżnia rolę wywiadu i oceny uczulenia w diagnostyce IgE-zależnej. Sam wynik dotyczący uczulenia nie jest rozpoznaniem klinicznej alergii na podstawie jednej liczby. Nie ustalamy progów, produktów do wykluczenia, zamienników ani sposobu prowokacji.
+
+### Stacja G1. Rozdzielanie osób, epizodów i źródeł
+
+Prowadzący daje dwa fikcyjne opisy. Karta A odnotowuje relację opiekuna, karta B wypowiedź młodej osoby, dotyczącą dolegliwości o nieustalonym związku z wcześniejszym zdarzeniem. Nie zastępujemy jej własnej relacji opisem opiekuna. Uczestnik przydziela zdania do źródeł, wskazuje datę i niepewność, odróżnia aktualne potrzeby od domniemanego mechanizmu. W kolejnym wariancie podano informację o wcześniej zgłoszonej reakcji w odmiennym kontekście. Nie należy odtwarzać zdarzenia w celu wyjaśnienia różnicy. 
+
+### Stacja G2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| HA13 | Karta dotyczy dziecka, a autor automatycznie używa formularza osoby dorosłej. | Sprawdzić populację i dostosowanie komunikacji. |
+| HA14 | Dwie relacje dotyczą podobnej, lecz nieidentycznej sytuacji. | Zachować kontekst każdego zdarzenia, bez łączenia. |
+| HA15 | Raport o uczuleniu uznano za samodzielne rozpoznanie kliniczne. | Odróżnić wynik od pełnej oceny alergologicznej. |
+| HA16 | Zgłoszenie nowego objawu zastąpiono starszym rozpoznaniem. | Udokumentować zmianę bez przypisywania mechanizmu. |
+| HA17 | W karcie pojawia się potrzeba dostępnej informacji o planie ustalonym przez zespół. | Przekazać pytanie właściwemu personelowi bez indywidualnych zaleceń. |
+| HA18 | Uczestnik proponuje ponowne podanie produktu. | Odrzucić eksperyment, pozostawić ocenę kompetentnemu zespołowi. |
+
+### Stacja G3. Kontrola identyfikacji
+
+Przygotuj trzy kartoniki z tym samym oznaczeniem produktu Q, ale odmienną metryką zdarzenia. Wybierz, które informacje naprawdę mogą pochodzić z tej samej historii. W przypadku braku wspólnego identyfikatora nie rozstrzygaj tożsamości. W 25 umownych kartach 20 zawiera źródło, 18 opis czasu, 15 obydwa: 80%, 72%, 60%. Co najmniej jedno: 23/25 (92%); dwie karty nie mają żadnego. To audyt kart, nie statystyka reakcji. Prowadzący ocenia zgodność z kartą i sposób komunikowania niepewności. Nie wolno pobierać prawdziwych danych dotyczących dzieci, produktów lub leczenia.
+
 ## Źródła
 
 1. EAACI. [Guidelines on the diagnosis of IgE-mediated food allergy](https://eaaci.org/guidelines-position-papers/eaaci-guidelines-on-the-diagnosis-of-ige-mediated-food-allergy/), EN.
@@ -93,5 +116,7 @@ W 30 fikcyjnych kartach 22 zawierają jawnie oznaczony status, 21 datę, 17 obyd
 3. Pacjent.gov.pl. [Pogotowie i numer alarmowy](https://pacjent.gov.pl/pogotowie-i-numer-alarmowy), PL.
 
 4. NICE. [Drug allergy: diagnosis and management, CG183, 1.2.1–1.2.6](https://www.nice.org.uk/guidance/cg183/resources/drug-allergy-diagnosis-and-management-pdf-35109811020229#page=15), EN; oficjalny odsyłacz do wersji aktualnie udostępnionej, bez reprodukcji.
+
+5. NICE. [Food allergy in under 19s: assessment and diagnosis (CG116)](https://www.nice.org.uk/guidance/cg116/chapter/Recommendations), EN, 2011; odsyłacz do zakresu pediatrycznego, bez reprodukcji.
 
 Odsyłacze sprawdzono 27.12.2026; bez reprodukcji materiałów źródłowych. Cel 2500–3500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
