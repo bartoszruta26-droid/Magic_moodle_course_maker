@@ -50,6 +50,8 @@ Rekonstrukcja i rozszerzenie zachowanego planu. Kurs dla osób uczących się ba
 - 2.3.2. Termoregulacja
 - 2.3.3. Czucie i świąd
 
+[Teoria](modul-02/02-03/rozdzial.md) · [Praktyka](modul-02/02-03/praktyka.md) · [Media](modul-02/02-03/media.md) · [H5P](modul-02/02-03/funkcje.h5p)
+
 ## Moduł 3. Wywiad dermatologiczny
 
 ### 3.1. Chronologia
