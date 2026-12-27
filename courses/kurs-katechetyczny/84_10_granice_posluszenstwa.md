@@ -116,6 +116,45 @@ Zespół sporządza fikcyjną kartę organizacyjną zawierającą trzy elementy:
 
 Przyznaj po 1 pkt za rozpoznanie błędu, 1 za uzasadnienie i 1 za wskazanie odpowiedniego poziomu pomocy, maks. 18. Zaliczenie nie jest oceną sumienia ani zdolności prowadzenia postępowań ochronnych. Karty nie odgrywają krzywdziciela, osoby krzywdzonej lub rzeczywistego zgłoszenia. H5P pozostaje materiałem o podstawowych pojęciach; nie stanowi narzędzia zbierania informacji o rodzinie.
 
+
+## 5.3. Pracownia E — odpowiedzialność instytucji i bezpieczny obieg informacji
+
+W katechezie o czwartym przykazaniu istotne jest także właściwe rozumienie odpowiedzialności osoby mającej autorytet. KKK 2284–2287 [11] wiąże zgorszenie z prowadzeniem innych do złego działania i wskazuje na szczególną odpowiedzialność wynikającą z zajmowanej pozycji. Nie oznacza to, że każdą różnicę zdań należy nazywać zgorszeniem. Przeciwnie: wychowawca powinien umieć odróżniać racjonalne pytanie, trudność i rzeczywiste naruszenie granic, nie wywierając presji dla zachowania własnego wizerunku.
+
+W polskim porządku prawnym art. 22b–22c ustawy o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich [12] odnosi się do obowiązku standardów ochrony małoletnich u określonych podmiotów, w tym prowadzących działalność religijną z udziałem małoletnich. Standardy dotyczą także odpowiedzialności za interwencje i przyjmowanie informacji. W kursie analizujemy wyłącznie fikcyjny dokument organizacyjny. Aktualne przepisy, ich zastosowanie i procedury właściwe dla rzeczywistej placówki wymagają osobnego sprawdzenia przez kompetentne osoby. Nie wykorzystujemy tej pracowni do pozyskiwania informacji o życiu dzieci, prowadzenia postępowań czy oceniania konkretnej instytucji.
+
+### Stacja E1. Rozdziel funkcje, nie mnożąc odbiorców
+
+Fikcyjna grupa ma cztery role: organizator przygotowuje zasady, prowadzący je wyjaśnia, wyznaczona osoba odpowiada za właściwe przyjęcie zgłoszenia, a niezależny podmiot może zapewnić pomoc w sytuacji, w której problem dotyczy jednej z pierwszych ról. Na papierowym schemacie przypisz każdemu podmiotowi zakres odpowiedzialności. Nie wymyślaj numerów kontaktowych do rzeczywistych osób. Uczestnik nie jest osobą prowadzącą postępowanie wyjaśniające i nie ma obowiązku decydowania o prawdziwości czyjejś relacji.
+
+| Pole projektu | Pytanie do organizatora | Typowy brak |
+|---|---|---|
+| Dostęp do zasad | Czy treść jest czytelna dla różnych grup wiekowych? | Standard dostępny tylko dla dorosłych |
+| Odpowiedzialność | Czy wskazano właściwe osoby i niezależną drogę pomocy? | Wszystkie sprawy kierowane wyłącznie do jednego autorytetu |
+| Prywatność | Czy wiadomo, kto potrzebuje informacji w zakresie swojej roli? | Cała informacja ujawniana całej grupie |
+| Aktualność | Czy zapisano datę kontroli procedury i aktualność kanału kontaktu? | Nie wiadomo, czy kontakt nadal funkcjonuje |
+
+Nie żądamy od uczestników opisania rzeczywistego zgłoszenia. W fikcyjnym modelu porównujemy wyłącznie czytelność i strukturę informacji. Przy faktycznym zgłoszeniu obowiązują właściwe zasady ochrony, konieczna jest niezwłoczna odpowiednia reakcja, a przy bezpośrednim zagrożeniu natychmiastowa pomoc.
+
+### Stacja E2. Sześć przypadków odpowiedzialności dorosłych
+
+| Karta | Modelowy problem | Kierunek oceny |
+|---|---|---|
+| GE1 | Nazwano prawidłowe pytanie o zasadę „gorszeniem grupy”. | Rozdzielić rzeczowe pytanie i zachowanie krzywdzące; nie wykluczać pytającego. |
+| GE2 | Prowadzący informuje, że reputacja wspólnoty jest ważniejsza niż bezpieczeństwo osoby. | Odrzucić takie założenie; ochrona ma pierwszeństwo. |
+| GE3 | Standard jest napisany językiem niezrozumiałym dla najmłodszych. | Uzupełnić dostępną wersję i informację o pomocy. |
+| GE4 | Osoby prowadzące zamieniają się rolami, kontakt pozostał nieaktualny. | Sprawdzić aktualną odpowiedzialność organizatora; nie przekazywać problemu dziecku. |
+| GE5 | Karta szkoleniowa zawiera pole na opis realnego zdarzenia w rodzinie. | Zastąpić je całkowicie fikcyjnym przypadkiem; nie zbierać prywatnych relacji w kursie. |
+| GE6 | W scenariuszu ochronę uzależniono od wcześniejszej konfrontacji. | Nie wymuszać konfrontacji; zapewnić bezpieczny dostęp do właściwej pomocy. |
+
+### Stacja E3. Kontrola jakości opisu
+
+W zbiorze dwunastu modelowych kart dziesięć zawiera aktualną rolę odpowiedzialnej osoby. Z tych dziesięciu osiem zawiera także informację o niezależnej drodze uzyskania pomocy. Otrzymujemy 10/12 = 83,33% kart z pierwszym polem, 8/10 = 80% kart z drugim polem wśród kart spełniających pierwsze kryterium oraz 8/12 = 66,67% kart spełniających oba kryteria. Wyniki nie opisują poziomu bezpieczeństwa rzeczywistej placówki, jakości wychowania ani pobożności uczestników; nie wystarczają do oceny zgodności prawnej standardu. Celem jest wykrycie braków redakcyjnych i wskazanie odpowiedzialności za ich usunięcie.
+
+W dodatkowym zadaniu każdy zespół przygotowuje skróconą wersję modelowego standardu, napisaną prostym językiem. Drugi zespół sprawdza, czy da się z niej odczytać miejsce uzyskania pomocy bez konieczności zwracania się do osoby, której dotyczy problem. Jeśli informacja jest niedostępna, opisuje konkretną barierę, a nie cechę uczestnika. W projekcie odróżniamy dostępność informacji od skuteczności całej procedury: nawet czytelna karta nie dowodzi, że osoby odpowiedzialne zostały właściwie przygotowane. Konieczne są odrębne kontrole organizacyjne, których kursant nie wykonuje na rzeczywistych instytucjach.
+
+Przy ocenie uczestnik uzasadnia każde z sześciu rozwiązań przez wskazanie celu, granicy i odpowiedzialnej roli. Prowadzący pamięta, że poprawność języka nie zastępuje działań ochronnych w rzeczywistej sytuacji. Nie organizujemy próbnych interwencji ani nie wymagamy telefonowania do służb lub ujawniania prywatnych danych.
+
 ## 6. Bibliografia
 
 1. KKK. [The Duties of Family Members](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), 2214–2223, EN.
@@ -131,4 +170,7 @@ Przyznaj po 1 pkt za rozpoznanie błędu, 1 za uzasadnienie i 1 za wskazanie odp
 9. UNICEF. [Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text), EN.
 10. Rzecznik Praw Dziecka. [Telefon Zaufania RPD. Rozmowy z uczniami o wsparciu i sile rozmowy](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 09.12.2026, PL; aktualne informacje o dostępności.
 
-Źródła odczytano 27.12.2026; publiczne odsyłacze bez reprodukcji grafik. Materiał do recenzji i dalszej rozbudowy.
+11. KKK. [Poszanowanie godności osób, 2284–2287](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/ii_respect_for_the_dignity_of_persons.html), EN.
+12. [Ustawa o przeciwdziałaniu zagrożeniom przestępczością na tle seksualnym i ochronie małoletnich, tekst jednolity Dz.U. 2026 poz. 110](https://eli.gov.pl/eli/DU/2026/110/ogl) oraz [tekst, art. 22b–22c](https://eli.gov.pl/api/acts/DU/2026/110/text.pdf#page=10), PL. Sprawdzić ewentualne późniejsze zmiany i właściwy zakres zastosowania przed działaniem w realnej sprawie.
+
+Źródła odczytano 27.12.2026; publiczne odsyłacze bez reprodukcji grafik. Minimum docelowej objętości osiągnięte; materiał do niezależnej recenzji i pilotażu Moodle.
