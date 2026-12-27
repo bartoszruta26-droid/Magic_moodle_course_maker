@@ -58,12 +58,51 @@ Alternatywa: najpierw ustal formę komunikacji, potem przekaż informację i poz
 
 Za sześć kart po dwa punkty, cztery za obliczenia oraz cztery za odróżnienie zrozumienia od zgody i za ochronę poufności. Nie przyznajemy punktów za udawanie biegłości, wymuszanie decyzji albo praktykę manualną. Ćwiczenie można zaliczyć pisemnie, ustnie lub z wykorzystaniem czytnika ekranu. H5P zawiera cztery klikalne pola, grafikę porównawczą, czteroklatkową animację bez zapętlenia oraz trzy pytania z wyjaśnieniami. Alternatywa: powyższa tabela i karty. Pakiet wymaga dostępności bibliotek zadeklarowanych w manifeście; jego działanie w Moodle nie zostało jeszcze sprawdzone.
 
+## 6. Pracownia D. Wsparcie językowe, prywatność i rola osoby bliskiej
+
+W rozmowie z osobą obcojęzyczną obecność członka rodziny może być pomocna, lecz nie wolno automatycznie przypisywać mu funkcji tłumacza, prawa do dostępu do informacji albo samodzielnego decydowania. [Rzecznik Praw Pacjenta – prawo do godności i intymności][4] opisuje znaczenie prywatności i obecności wskazanej osoby bliskiej w opiece zdrowotnej. [RPP – Szacunek w komunikacji][5] przypomina, że pacjent ma prawo nie rozumieć przekazu za pierwszym razem i zadawać dodatkowe pytania. Nie rozstrzygamy w tym kursie szczególnych przypadków prawnych ani zakresu upoważnienia rzeczywistej osoby. W razie potrzeby należy skorzystać z właściwie zorganizowanego wsparcia językowego, zgodnie z prawem i procedurą danej organizacji. W zajęciach nie przyjmujemy prawdziwych osób ani nie przekazujemy danych poza grupą.
+
+### Stacja D1. Krótkie dialogi w trzech rolach
+
+Prowadzący przygotowuje trzy role: fikcyjny rozmówca, osoba odpowiedzialna za przekaz oraz osoba wspierająca tłumaczenie. Uczestnicy ćwiczą wyłącznie na kartach neutralnych informacji, np. godzinie spotkania i sposobie zgłoszenia pytania. Nie odgrywają rzeczywistych badań ani czynności medycznych. Osoba przekazująca informację zwraca się do głównego rozmówcy, nie zastępuje jego decyzji decyzją osoby towarzyszącej.
+
+| Angielski | Polski |
+|---|---|
+| Would you like language support? | Czy chciałby Pan/Pani skorzystać ze wsparcia językowego? |
+| Which way of communicating works best for you? | Jaki sposób komunikacji jest dla Pana/Pani najbardziej odpowiedni? |
+| Would you like to discuss this in private? | Czy chciałby Pan/Pani omówić tę sprawę na osobności? |
+| Please let me know if something is unclear. | Proszę powiedzieć, jeśli coś jest niejasne. |
+| I need to check that information first. | Muszę najpierw sprawdzić tę informację. |
+| You do not have to decide right now. | Nie musi Pan/Pani podejmować decyzji w tej chwili. |
+
+Ostatnie zdanie odnosi się do modelowej rozmowy planowej, nie sytuacji nagłego zagrożenia. Gdy zachodzi realne niebezpieczeństwo, należy niezwłocznie wezwać właściwą pomoc. Nie obiecujemy też, że zawsze możliwe jest przesunięcie wszelkich decyzji klinicznych. Gdy osoba pyta o kwestię przekraczającą kompetencje pracownika, odpowiedzią może być przyznanie potrzeby konsultacji, nie próba doraźnego tłumaczenia niewłaściwych danych.
+
+### Stacja D2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| JL7 | Towarzysz zaczyna tłumaczyć bez ustalenia woli rozmówcy. | Zwróć się do osoby zainteresowanej i ustal właściwą formę wsparcia. |
+| JL8 | Pracownik mówi jedynie do osoby tłumaczącej. | Przywróć udział rozmówcy i zweryfikuj sens przekazu. |
+| JL9 | Wymaga się publicznego uzasadnienia potrzeby tłumacza. | Zapewnij dyskretny sposób zgłoszenia potrzeby. |
+| JL10 | Osoba wspierająca przekazuje inną treść niż zapis w modelu. | Oznacz rozbieżność i wyjaśnij ją; brak podstaw do przyjęcia zgody. |
+| JL11 | Rozmówca zmienia preferowaną formę kontaktu. | Uszanuj zmianę, nie zakładaj obowiązywania wcześniejszego wyboru w każdej sytuacji. |
+| JL12 | W modelu osoba zgłasza ciężkie nagłe pogorszenie i trudność w komunikacji. | W sytuacji faktycznej natychmiast wezwij właściwą pomoc 112/999; nie odraczaj jej dla ćwiczenia. |
+
+### Stacja D3. Zapis neutralnego komunikatu
+
+Uczestnik przygotowuje fikcyjną notatkę: preferowany język, sposób kontaktu, zgłoszona potrzeba wsparcia, potwierdzony zakres informacji i status dalszego uzgodnienia. Nie dokumentuje domniemanej narodowości, niepełnosprawności ani motywacji osoby. Po dwa punkty za sześć kart i cztery za neutralny zapis. Istniejący H5P pozostaje powiązany z warsztatem, a powyższe dialogi stanowią tekstowe rozszerzenie.
+
 ## Źródła
 
 1. Rzecznik Praw Pacjenta. [Rola świadomej zgody i informacji medycznej][1], PL.
 2. Agency for Healthcare Research and Quality. [Use the Teach-Back Method: Tool 5][2], EN.
 3. NHS England. [Improvement framework: community language translation and interpreting services][3], EN.
 
+4. RPP. [Prawo pacjenta do godności i intymności][4], PL.
+5. RPP. [Szacunek w komunikacji. Poradnik dobrej komunikacji][5], PL.
+
+[4]: https://www.gov.pl/web/rpp/prawo-pacjenta-do-godnosci-i-intymnosci--szacunek-ktory-nalezy-sie-kazdemu-pacjentowi
+[5]: https://www.gov.pl/web/rpp/szacunek-w-komunikacji-poradnik-dobrej-komunikacji
 [1]: https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta
 [2]: https://www.ahrq.gov/health-literacy/improve/precautions/tool5.html
 [3]: https://www.england.nhs.uk/long-read/improvement-framework-community-language-translation-and-interpreting-services/
