@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="450" viewBox="0 0 880 450" role="img" aria-labelledby="t d">
+<title id="t">Iloraz odpowiedzi, powrót i ilość</title>
+<desc id="d">M ma ilorazy E 6,6,6; V ma E 8,6,4. Odrębne wartości Z V 8,2,0. Obie koperty po 10 znaczników.</desc>
+<rect width="880" height="450" rx="18" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Trzy miary, trzy odrębne informacje</text>
+<rect x="35" y="75" width="390" height="128" rx="12" fill="#dbeafe"/>
+<text x="55" y="105" font-size="24" font-weight="bold">M · E = 6, 6, 6</text>
+<g fill="#32689a"><rect x="95" y="128" width="60" height="48"/><rect x="195" y="128" width="60" height="48"/><rect x="295" y="128" width="60" height="48"/></g>
+<text x="55" y="194" font-size="17">D = 1, 2, 4</text>
+<rect x="455" y="75" width="390" height="128" rx="12" fill="#fef3c7"/>
+<text x="475" y="105" font-size="24" font-weight="bold">V · E = 8, 6, 4</text>
+<g fill="#b48119"><rect x="515" y="112" width="60" height="64"/><rect x="615" y="128" width="60" height="48"/><rect x="715" y="144" width="60" height="32"/></g>
+<text x="475" y="194" font-size="17">D = 1, 2, 4</text>
+<rect x="35" y="221" width="390" height="128" rx="12" fill="#dcfce7"/>
+<text x="55" y="251" font-size="24" font-weight="bold">V · Z = 8, 2, 0</text>
+<g fill="#268264"><rect x="95" y="258" width="60" height="64"/><rect x="195" y="306" width="60" height="16"/><rect x="295" y="320" width="60" height="2"/></g>
+<text x="55" y="340" font-size="17">Odrębne indeksy Z</text>
+<rect x="455" y="221" width="390" height="128" rx="12" fill="#ede9fe"/>
+<text x="475" y="251" font-size="24" font-weight="bold">N · M i V po 10</text>
+<text x="475" y="293" font-size="20">N jest liczbą znaczników</text>
+<text x="475" y="323" font-size="18">Nie zastępuje E ani Z</text>
+<text x="35" y="405" font-size="19">Fikcyjne liczby papierowe, nie pomiar, nie zalecenie kliniczne.</text>
+</g>
+</svg>

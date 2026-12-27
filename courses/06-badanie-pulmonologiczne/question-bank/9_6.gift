@@ -1,0 +1,71 @@
+::PULM_09_06_01_iloraz::D to 2, S to 10. Jakie E? {
+=5#Dziesięć przez dwa
+~20#To iloczyn
+~8#To różnica
+}
+
+::PULM_09_06_02_stale::S przy D 1,2,4 wynosi 4,8,16. Jakie E? {
+=4,4,4#Stała proporcja
+~4,8,16#To S
+~1,2,4#To D
+}
+
+::PULM_09_06_03_maleje::S rośnie z 8 do 12, D z 1 do 4. Co z E? {
+=Maleje z 8 do 3#Mianownik wzrasta względnie szybciej
+~Rośnie#S rośnie, ale E nie
+~Nie zmienia się#Ilorazy są różne
+}
+
+::PULM_09_06_04_nachylenie::Co odróżnia nachylenie różnicy od S/D? {
+=Używa różnic między punktami#S/D to iloraz pojedynczej pary
+~Jest zawsze równe S/D#Nie przy dowolnej tabeli
+~Używa N#N nie należy do tej definicji
+}
+
+::PULM_09_06_05_zero::D i S wynoszą zero. Jakie E? {
+=Nieokreślone#Nie dzielimy przez zero
+~0#Zero przez zero nie jest wynikiem
+~1#Brak takiej podstawy
+}
+
+::PULM_09_06_06_ilosc::D i S równe w dwóch kartach, N różne. Co z E? {
+=Równe#E opisuje S/D
+~Proporcjonalne do N#N nie wchodzi do E
+~Nieokreślone#D jest znane i dodatnie
+}
+
+::PULM_09_06_07_mianownik::S 16, D 4, N 20. Jakie E? {
+=4#S przez D
+~0,8#S przez N
+~20#To N
+}
+
+::PULM_09_06_08_powrot::Z0 to 8, Z2 to 2. Udział ustąpienia? {
+=0,75#Sześć przez osiem
+~0,25#To pozostała część
+~6#To zmiana bezwzględna
+}
+
+::PULM_09_06_09_rozne::P i Q mają równe E, różne Z2. Co można stwierdzić? {
+=Odrębne cechy mogą się różnić#E nie określa Z
+~Z2 musi być równe#To odrębne dane
+~E nie może być równe#Nie wynika z definicji
+}
+
+::PULM_09_06_10_Z::Brak Z1, znane Z0 oraz Z2. Czy udział końcowy możliwy? {
+=Tak przy dodatnim Z0#Z1 nie należy do definicji
+~Nie zawsze#Znane są potrzebne wartości
+~Zawsze zero#Brak nie jest zerem
+}
+
+::PULM_09_06_11_warunek::Dwa E uzyskano przy różnych D. Co jest potrzebne do porównania w jednym warunku? {
+=S obu kart przy wspólnym D#Jawne porównywalne pary
+~Sama liczba N#Nie określa E
+~Kolor koperty#Nie definiuje warunku
+}
+
+::PULM_09_06_12_granice::Co wnioskujemy o rzeczywistym materiale z papierowych E? {
+=Nic bez dodatkowego uzasadnienia#To umowne karty
+~Jego działanie lecznicze#Nie ma danych medycznych
+~Dokładną sprężystość#E nie jest miarą powrotu
+}
