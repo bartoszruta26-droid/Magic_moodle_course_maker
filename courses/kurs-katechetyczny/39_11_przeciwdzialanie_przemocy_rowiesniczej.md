@@ -118,6 +118,47 @@ Wspólne uzgodnienie zasad może obejmować niewzmacnianie poniżania, okazanie 
 
 Na koniec oceń projekt za sześć uzasadnionych korekt i rozróżnienie odpowiedzialności dziecka oraz osoby dorosłej. W rzeczywistej sytuacji pomoc nie może być uzależniona od wyniku ćwiczenia. Materiał wymaga dostosowania przez osoby odpowiedzialne za ochronę małoletnich, aktualnej weryfikacji prawnej i pedagogicznej przed wdrożeniem.
 
+## 9. Pracownia F — słuchanie potrzeb i weryfikacja poprawy warunków
+
+Ochrona godności wymaga nie tylko zaprojektowania kontaktu, lecz również sprawdzenia, czy zaprojektowana pomoc jest rzeczywiście osiągalna. W poradniku [UNICEF Moldova, Child-friendly feedback and complaint mechanisms in school systems](https://www.unicef.org/moldova/en/documents/child-friendly-feedback-and-complaint-mechanisms-school-systems) [10], którego opis dostępny jest także [po rosyjsku](https://www.unicef.org/moldova/ru/documents/%D0%B4%D1%80%D1%83%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BA-%D0%B4%D0%B5%D1%82%D1%8F%D0%BC-%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC%D1%8B-%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B9-%D1%81%D0%B2%D1%8F%D0%B7%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%87%D0%B8-%D0%B6%D0%B0%D0%BB%D0%BE%D0%B1-%D0%B2-%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%D1%85) [11], zwrócono uwagę na dostosowanie kanałów informacji zwrotnej do wieku oraz dalsze działania po otrzymaniu uwag. W katechezie można wykorzystać tę zasadę do oceny własnego materiału dydaktycznego. Nie oznacza ona automatycznego przeniesienia szkolnej procedury do innego środowiska. Właściwe zgłoszenia i dokumentację ochronną prowadzi organizator zgodnie ze swoimi obowiązkami, nie uczestnicy kursu.
+
+### Stacja F1. Rozpoznanie luki organizacyjnej
+
+Prowadzący przygotowuje zestaw dwunastu modelowych kart opisujących wyłącznie warunki uczestnictwa, bez historii krzywdzenia, bez nazwisk, danych kontaktowych i dostępu do rzeczywistych dokumentów. Uczestnik wybiera dwa przykłady, w których poprawa czytelności informacji mogłaby zmienić dostęp do wsparcia. Następnie zapisuje w tabeli, co wiadomo o projekcie, czego jeszcze nie sprawdzono i kto w fikcyjnym modelu odpowiada za zmianę. Nie ocenia charakteru osób ani nie przypisuje winy. W szczególności nie traktuje prośby o alternatywną formę kontaktu jako dowodu, że doszło do krzywdzenia.
+
+Pierwsza wersja karty pomocy dla grupy A zawiera cztery zdania o zasadach. W grupie B te same zasady zapisano w sześciu zdaniach, ale trzecie zdanie nie wyjaśnia, gdzie znaleźć osobę odpowiedzialną. Nie można uznać dłuższego dokumentu za bardziej dostępny tylko na podstawie liczby słów. Zadanie polega na przygotowaniu poprawionego zdania oraz wyjaśnieniu, w jaki sposób osoba, która nie korzysta ze smartfona, uzyska równoważną informację. W projekcie można uwzględnić prosty druk, odczyt przez odpowiedzialną osobę, czytelne oznaczenia oraz alternatywny format. Nie należy obiecywać konkretnego kontaktu, dopóki organizator go nie potwierdził.
+
+W drugim ćwiczeniu projektant przewidział zbieranie odpowiedzi przy wszystkich uczestnikach. Zmień projekt tak, aby można było dobrowolnie wskazać niezrozumiałe słowo lub brakujący element bez ujawniania osobistych doświadczeń. Wystarczy ocena fikcyjnej karty informacyjnej. Osoba rezygnująca z zadania zachowuje możliwość równoważnej pracy. Nie zbieramy informacji o tym, kto korzystał z pomocy, ani nie próbujemy identyfikować dzieci na podstawie ich wyborów. Argumentem za zmianą organizacyjną jest dostępność, a nie potrzeba uzyskania historii od uczestnika.
+
+### Stacja F2. Od zgłoszonej bariery do sprawdzonej korekty
+
+Rozdział dziewiąty [poradnika WHO dotyczącego profilaktyki przemocy szkolnej](https://iris.who.int/bitstream/handle/10665/324930/9789241515542-eng.pdf#page=63) [12] rozróżnia pomiar wykonanych działań i ocenę ich efektów. Nasz przykład ogranicza się do kontroli fikcyjnych materiałów, bez pomiaru przemocy i bez ankiet dotyczących doświadczeń dzieci.
+
+| Moment audytu | Karty z niezbędną informacją | Liczba ocenionych kart | Wynik |
+|---|---:|---:|---:|
+| Pierwsza wersja | 7 | 12 | 58,3% |
+| Po korekcie | 10 | 12 | 83,3% |
+| Kontrola drugiego formatu | 8 | 12 | 66,7% |
+
+Zadanie rachunkowe: poprawa pierwszego formatu wynosi 25 punktów procentowych, ponieważ porównujemy dokładne ułamki 10/12 oraz 7/12; poprawiono informację w trzech kartach netto. Drugi format nadal ma cztery karty bez niezbędnej informacji. Nie wiadomo, czy te cztery są tymi samymi, które miały braki w pierwszej wersji. Nie wolno ich sumować jako sześciu różnych kart bez sprawdzenia wspólnych identyfikatorów. Ponadto żaden wynik nie mówi, ile dzieci faktycznie uzyskało pomoc. Zanim projekt przyjmie organizator, należy sprawdzić każdy format osobno i potwierdzić usunięcie konkretnych barier.
+
+| Karta | Fikcyjna sytuacja audytowa | Odpowiedź do uzasadnienia |
+|---|---|---|
+| PF1 | Zmieniono projekt PDF, ale stary wydruk nadal leży na stole. | Korekta pliku nie oznacza jeszcze wymiany wszystkich dostępnych wersji. |
+| PF2 | Wskaźnik wzrósł, lecz z audytu usunięto dwie trudne karty. | Porównanie ma zmieniony mianownik; sprawdzić wspólny zakres przed wnioskiem. |
+| PF3 | Na spotkaniu nikt nie złożył uwagi do instrukcji. | Brak uwag nie dowodzi dostępności ani bezpieczeństwa. |
+| PF4 | Wprowadzono nową drogę kontaktu bez wskazania odpowiedzialnego dorosłego. | Sprawdzić obowiązującą procedurę i przypisać odpowiedzialność przed użyciem. |
+| PF5 | Prowadzący chce publicznie odczytać wszystkie odpowiedzi, także prywatne. | Ograniczyć ćwiczenie do fikcyjnych danych i zapewnić właściwą ochronę informacji. |
+| PF6 | Uznano, że pozytywna ocena ćwiczenia pozwala zakończyć rzeczywiste działania ochronne. | Ocena dydaktyczna i odpowiedzialna ochrona to różne zadania; wynik kursu nie przesądza o bezpieczeństwie osoby. |
+
+### Stacja F3. Zamknięcie pętli informacji zwrotnej
+
+Przygotuj trzy neutralne komunikaty organizatora: potwierdzenie pojawienia się uwagi do czytelności materiału, informację o planowanym usprawnieniu i informację o sprawdzonym rezultacie. Różnica pomiędzy nimi musi być widoczna. Pierwszy komunikat nie obiecuje zakończenia pracy, drugi nie przedstawia przyszłego działania jako wykonanego, trzeci wskazuje realne kryterium sprawdzenia poprawionego projektu. W fikcyjnym zadaniu potwierdzenie może dotyczyć wyłącznie karty bez danych osobowych, a nie indywidualnej sprawy ochronnej.
+
+Przykładowy zapis: „W modelowym audycie zauważono niejasne oznaczenie wersji drukowanej. Projekt poprawiono; dwa niezależne odczyty potwierdziły, że numer wersji oraz miejsce wskazania odpowiedzialnej osoby są widoczne”. Dopisz warunek, bez którego nie można uznać projektu za gotowy do zastosowania: aktualny kontakt i procedura muszą zostać sprawdzone przez właściwego organizatora. Jeżeli nadal istnieje luka, odnotuj ją jako nierozwiązaną, nie ukrywaj jej w zbiorczym wyniku. Nie wyznaczaj uczestnikom roli kontrolerów realnych spraw dzieci.
+
+Do oceny stacji przyznaj dwa punkty za rozdzielenie faktu i interpretacji, dwa za zachowanie prywatności, dwa za poprawne obliczenia oraz dwa za wyraźne wskazanie następnego kroku i kompetencji. Odpowiedź wymaga poprawy, jeśli sugeruje przymusowe ujawnianie przeżyć, publiczne osądzanie, odwlekanie ochrony lub jej uzależnienie od pomiaru. Zachowano wcześniejszy H5P jako osobny etap nauki reakcji; stacje F1–F3 uzupełniają go praktyką audytu organizacyjnego.
+
 ## Źródła
 
 1. KKK. [Respect for the Human Person](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_3/i_respect_for_the_human_person.html), 1929–1933, EN.
@@ -132,4 +173,8 @@ Na koniec oceń projekt za sześć uzasadnionych korekt i rozróżnienie odpowie
 8. WHO, UNESCO, UNICEF. [School-based violence prevention: a practical handbook](https://www.who.int/publications/i/item/school-based-violence-prevention-a-practical-handbook), 2019, EN.
 9. WHO, UNESCO, UNICEF. [School-based violence prevention, rozdział 5, pkt 6](https://www.unicef.org/media/58081/file/SCHOOL-BASED%20VIOLENCE%20PREVENTION.pdf#page=47), 2019, EN. Odsyłacz do poradnika, bez powielania grafiki.
 
-Odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Materiał w rozbudowie do minimum 2500 słów, niezależna recenzja i pilotaż Moodle pozostają otwarte.
+10. UNICEF Moldova. [Child-friendly feedback and complaint mechanisms in school systems](https://www.unicef.org/moldova/en/documents/child-friendly-feedback-and-complaint-mechanisms-school-systems), EN, 2026; odsyłacz do poradnika, bez powielania.
+11. UNICEF Moldova. [Rosyjskojęzyczny opis tego samego poradnika](https://www.unicef.org/moldova/ru/documents/%D0%B4%D1%80%D1%83%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BA-%D0%B4%D0%B5%D1%82%D1%8F%D0%BC-%D0%BC%D0%B5%D1%85%D0%B0%D0%BD%D0%B8%D0%B7%D0%BC%D1%8B-%D0%BE%D0%B1%D1%80%D0%B0%D1%82%D0%BD%D0%BE%D0%B9-%D1%81%D0%B2%D1%8F%D0%B7%D0%B8-%D0%B8-%D0%BF%D0%BE%D0%B4%D0%B0%D1%87%D0%B8-%D0%B6%D0%B0%D0%BB%D0%BE%D0%B1-%D0%B2-%D1%88%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D1%85-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0%D1%85), RU, 2026; plik poradnika udostępniony na stronie w języku angielskim.
+12. WHO, UNESCO, UNICEF. [School-based violence prevention, rozdział 9](https://iris.who.int/bitstream/handle/10665/324930/9789241515542-eng.pdf#page=63), EN, 2019; odsyłacz do poradnika, licencja reprodukcji niezweryfikowana.
+
+Odsyłacze odczytano 27.12.2026; bez reprodukcji. Autorska grafika i ćwiczenia. Cel objętości osiągnięty; materiał nadal roboczy, niezależna recenzja i pilotaż Moodle pozostają otwarte.
