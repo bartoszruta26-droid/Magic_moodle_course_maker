@@ -1,0 +1,71 @@
+::NAT4_13_01_OCENA_POSREDNICTWO_01::Mediator w modelu X do M do Y jest czym? {
+=Ogniwem ścieżki pośredniej#M jest elementem zadanej ścieżki.
+~Wariantem porównania przyrostów#To inna funkcja zmiennej.
+~Każdym trzecim zapisem#Trzecia kolumna nie wystarcza.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_02::Moderator Z rozróżnia co? {
+=Warunki różnej zależności X i Y#Porównujemy zależność w wariantach.
+~Zawsze kolejne ogniwo za X#Z nie musi wynikać z X.
+~Wyłącznie poziom początkowy Y#Sam poziom nie rozstrzyga moderacji.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_03::Przyrost A wynosi pięć i przyrost B pięć. Co można stwierdzić na skali punktów? {
+=Przyrosty są równe#Różnica przyrostów to zero.
+~B ma na pewno większy efekt#Nie ma różnicy przyrostów.
+~Musi zachodzić mediacja#Nie znamy ścieżki pośredniej.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_04::M wzrasta o trzy i daje dwa punkty za jednostkę. Jaki przyrost pośredni w grze? {
+=Sześć#Trzy razy dwa daje sześć.
+~Trzy#Trzy jest zmianą M.
+~Dwa#Dwa jest współczynnikiem punktów.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_05::W addytywnym modelu część pośrednia sześć i bezpośrednia jeden. Przyrost całkowity? {
+=Siedem#Jawna reguła dodaje składniki.
+~Sześć#Pominięto część bezpośrednią.
+~Jeden#Pominięto pośrednią.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_06::Obie formuły odtwarzają obserwowane wiersze. Czy to dowód mediacji? {
+=Nie bez uzasadnienia ścieżki#Alternatywne konstrukcje mogą pasować do danych.
+~Tak zawsze#Zgodność nie ustala przyczyny.
+~Tak gdy są trzy kolumny#Liczba kolumn nie rozstrzyga.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_07::Zmienna C wyznacza oddzielnie X i Y. Co opisuje reguła? {
+=Wspólne źródło zapisów#C nie jest następstwem X.
+~Mediację od X przez C#Reguła nie zawiera tej drogi.
+~Moderację bez wyjątków#Nie porównano przyrostów między wariantami.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_08::W A przyrost trzy i w B pięć. Różnica B minus A? {
+=Dwa#Pięć minus trzy to dwa.
+~Osiem#To suma a nie różnica.
+~Minus dwa#Kierunek odejmowania jest podany.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_09::Brakuje Y dla X równego zero w B. Co wiadomo o przyroście B? {
+=Nie został ustalony#Brak składnika różnicy.
+~Na pewno wynosi dziewięć#To jedynie podany poziom Y.
+~Na pewno wynosi zero#Brak wartości nie znaczy zero.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_10::W D Y wyznacza X niezależnie od M. Czy sam zapis M oznacza pośrednictwo? {
+=Nie#W zadanej formule Y nie ma M.
+~Tak zawsze#Trzecia kolumna nie identyfikuje ścieżki.
+~Tak przy dwóch takich samych wierszach#Powtórzenie nie zmienia formuły.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_11::Dlaczego stała dwa nie jest częścią przyrostu? {
+=Występuje w obu wartościach Y#Odejmowanie eliminuje stałą.
+~Zmienia się z X#Stała się nie zmienia.
+~Zawsze jest moderatorem#Nie wybiera wariantu.
+}
+
+::NAT4_13_01_OCENA_POSREDNICTWO_12::Czy wynik papierowego modelu jest dowodem działania medycznego? {
+=Nie#To fikcyjna konstrukcja metodologiczna.
+~Tak gdy liczby są całkowite#Typ liczby nie jest dowodem.
+~Tak jeśli diagram zawiera strzałki#Diagram przedstawia założenia.
+}
