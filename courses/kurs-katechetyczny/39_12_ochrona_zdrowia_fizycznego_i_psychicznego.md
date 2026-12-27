@@ -61,10 +61,47 @@ Zespoły nie odgrywają kryzysu, przemocy ani choroby. W zadaniu każda karta ma
 
 Po dwa punkty za rozpoznanie godności, potrzeb, dostępu do pomocy, ochrony prywatności i granic kompetencji. Próg 8/10 jest dydaktyczny. Wymuszenie zwierzeń, zastąpienie leczenia oraz odroczenie pilnej pomocy wymagają korekty niezależnie od punktacji. Zaliczenie nie jest oceną osobistej wiary lub stanu zdrowia.
 
+
+## 6. Pracownia C — współczucie, odpowiedzialność i głos osoby
+
+Katecheza dotycząca zdrowia nie powinna koncentrować się wyłącznie na zachowaniach jednostki. Jeżeli uczestnik napotyka przeszkodę w korzystaniu ze wsparcia, trzeba również rozważyć, czy sposób zorganizowania zajęć, język komunikacji i dostępne informacje nie tworzą bariery. Dobro wspólnoty nie polega na tym, że wszyscy przyjmują taki sam sposób udziału, ale na zapewnieniu godnych warunków każdej osobie. W [KKK 1503–1509](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html) [4] znajdujemy opis chrześcijańskiej troski o chorych, łączącej rzeczywistą opiekę z modlitwą. Nie oznacza to obietnicy wyleczenia, prawa do oceniania samopoczucia ani możliwości zastąpienia pomocy zdrowotnej czynnościami religijnymi. W tym ćwiczeniu nie odgrywamy sakramentów ani nie organizujemy interwencji wobec realnych osób.
+
+W [Konwencji o prawach dziecka](https://www.ohchr.org/sites/default/files/crc.pdf) [5] art. 12 dotyczy wysłuchania poglądów dziecka stosownie do jego wieku i dojrzałości, a art. 24 dostępu do ochrony zdrowia. Są to normy prawa międzynarodowego, nie rozstrzygnięcia dotyczące konkretnej osoby lub kompetencji katechety. Uczymy się czytać je obok źródeł teologicznych, wyraźnie odróżniając ich status. Obowiązki ochronne organizatora wymagają zastosowania odpowiednich aktualnych przepisów i standardów ochrony małoletnich. Ani prawo do wysłuchania, ani odpowiedzialność dorosłych nie powinny prowadzić do obarczania dziecka obowiązkiem samodzielnego prowadzenia trudnej sprawy zdrowotnej.
+
+### Stacja C1. Od obserwowanej bariery do proponowanej zmiany organizacyjnej
+
+Prowadzący rozdaje trzy karty opisujące fikcyjną wspólnotę, w której opublikowano plan spotkań. Jedna osoba wskazuje trudność z dojazdem, inna nie ma swobodnego dostępu do materiału, trzecia chce odpowiedzieć bez publicznego zabierania głosu. Zespoły nie ustalają przyczyn zdrowotnych, nie pytają o rozpoznania i nie oceniają zaangażowania na podstawie tego, jak często ktoś bywa obecny. W każdej karcie wskazują zmianę organizacyjną należącą do organizatora, sposób konsultacji z osobą oraz granicę niepotrzebnych danych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| OZ7 | Z powodu trudności z dojazdem osoba nie uczestniczy w spotkaniu. | Sprawdzić możliwą dostępną formę udziału, nie przypisywać jej zaniedbania lub winy. |
+| OZ8 | Materiał edukacyjny jest dostępny wyłącznie w postaci ilustracji bez opisu. | Przygotować równoważny tekst; nie wymagać publicznej deklaracji niepełnosprawności. |
+| OZ9 | Padła prośba o spokojny sposób przekazania pytania, lecz prowadzący wymaga wypowiedzi przed grupą. | Dopuścić bezpieczną alternatywę z zachowaniem tego samego celu dydaktycznego. |
+
+### Stacja C2. Właściwa osoba i dostępność informacji o pomocy
+
+[RPD, Telefon Zaufania – informacja z 3.12.2026](https://brpd.gov.pl/2026/12/03/telefon-zaufania-w-listopadzie/) [6] potwierdza, że numer 800 12 12 12 i czat 800121212.pl są przeznaczone dla dzieci i młodzieży. Zewnętrzną informację sprawdzono również w komunikacie z 9.12.2026 [3]. Uczestnicy przygotowują kartę informacyjną o tym, gdzie zwrócić się o właściwe wsparcie. Nie przeprowadzają próbnych połączeń, nie kontaktują się z osobami w kryzysie, nie podają danych osobowych i nie gwarantują efektu rozmowy. W realnej sytuacji bezpośredniego zagrożenia życia lub zdrowia należy natychmiast wezwać odpowiednią pomoc alarmową 112. Kontakt niealarmowy nie zastępuje działań ratunkowych.
+
+| Karta | Modelowa sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| OZ10 | Informacja o pomocy jest ukryta w formularzu wymagającym publicznego zgłoszenia potrzeby. | Zapewnić możliwość dotarcia do właściwego, bezpiecznego kontaktu bez publicznego ujawniania historii. |
+| OZ11 | Organizator obiecuje, że nikomu nie przekaże informacji nawet przy poważnym zagrożeniu. | Nie składać bezwzględnych obietnic poufności; jasno wyjaśnić obowiązki ochronne i właściwy sposób pomocy. |
+| OZ12 | W ulotce wskazano nieaktualny kontakt, ale nie wiadomo, czy został zastąpiony. | Oznaczyć brak aktualnego potwierdzenia, sprawdzić oficjalne źródło przed udostępnieniem. |
+
+### 6.1. Arkusz wspólnej odpowiedzialności
+
+Zamiast liczyć, ile osób ujawniło problemy, organizator może w modelowych ćwiczeniach sprawdzić jakość swojej informacji. W rejestrze 12 fikcyjnych materiałów 9 ma datę ostatniej kontroli, a spośród tych 9 sześć zawiera jasno określonego odbiorcę kontaktu. Wskaźniki: 9/12 = 75% udokumentowanych kontroli; 6/9 = 66,67% określonych odbiorców wśród skontrolowanych; 6/12 = 50% materiałów spełniających oba warunki w całym zbiorze. Brak daty nie dowodzi nieaktualności, ale stanowi lukę. Nie jest to statystyka potrzeb zdrowotnych ani ocena osób. Zadania uczą, jak przyjmować odpowiedzialność za dostępność informacji.
+
+Prowadzący przyznaje po jednym punkcie za rozpoznanie bariery i jej adekwatne rozwiązanie w każdej z sześciu kart, a po jednym za każdy z trzech rachunków. Maksymalnie 15. Nie punktuje zwierzeń, korzystania z opieki, wyboru formy uczestnictwa ani wiary. Błędy dotyczące przemocy, przymusu lub odraczania pomocy omawia niezwłocznie jako kwestie ochronne. Praktyczne działanie w rzeczywistej sprawie prowadzą osoby i służby właściwe dla jej charakteru, nie grupa kursowa.
+
 ## Źródła
 
 1. KKK. [Respect for the Dignity of Persons](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_5/ii_respect_for_the_dignity_of_persons.html), 2288–2289, EN.
 2. WHO. [Mental health of adolescents](https://www.who.int/news-room/fact-sheets/detail/adolescent-mental-health), EN.
 3. RPD. [Telefon Zaufania RPD: rozmowy z uczniami o wsparciu i sile rozmowy](https://brpd.gov.pl/2026/12/09/telefon-zaufania-rpd-rozmowy-z-uczniami-o-wsparciu-i-sile-rozmowy/), 9.12.2026, PL.
+
+4. KKK. [Foundations in the Economy of Salvation](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_two/article_5/i_its_foundations_in_the_economy_of_salvation.html), 1503–1509, EN.
+5. ONZ. [Convention on the Rights of the Child](https://www.ohchr.org/sites/default/files/crc.pdf), art. 12 i 24, EN.
+6. RPD. [Telefon zaufania w listopadzie](https://brpd.gov.pl/2026/12/03/telefon-zaufania-w-listopadzie/), 3.12.2026, PL.
 
 Odsyłacze odczytano 27.12.2026, bez reprodukcji grafik. Materiał w rozbudowie do minimum 2500 słów; niezależna recenzja i pilotaż Moodle pozostają otwarte.
