@@ -36,6 +36,8 @@
 - Granice badania i świadoma zgoda
 - Potrzeby pacjentów wymagających szczególnego wsparcia
 
+[Teoria 1.4](modul-01/01-04/rozdzial.md) · [Praktyka](modul-01/01-04/praktyka.md) · [Karta prowadzącego](modul-01/01-04/prowadzacy.md) · [Multimedia i H5P](modul-01/01-04/media.md)
+
 ### 1.5. Komunikacja z pacjentem
 
 - Budowanie zaufania
