@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
+<title id="title">Papierowe drzewa: zgodność, konflikt i uzupełnienie</title>
+<desc id="desc">W po dodaniu P rozgałęzia się na AB z Q i CD z R, A dostaje S. Po prawej konflikt Q=AB, R=AC: wspólne A, tylko Q B, tylko R C. Dolna plansza pokazuje nieznane R(B), które można uzupełnić 1, uzyskując R ABC zawierające Q AB.</desc>
+<rect width="1000" height="620" rx="20" fill="#f3f6fa"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Historia stempla: jedna zmiana czy kilka?</text>
+<rect x="30" y="65" width="460" height="360" rx="12" fill="#dbeafe" stroke="#455e79"/>
+<text x="50" y="100" font-size="23" font-weight="bold">W: zgodna historia</text>
+<text x="240" y="135" font-size="19">O</text>
+<path d="M250 145V181H140V235M250 181H375V235 M140 235H80V298 M140 235H200V298 M375 235H320V298 M375 235H435V298" fill="none" stroke="#172f47" stroke-width="4"/>
+<text x="265" y="174" font-size="20">+P</text><text x="116" y="223" font-size="20">+Q</text><text x="380" y="223" font-size="20">+R</text>
+<text x="61" y="290" font-size="18">+S</text>
+<g font-size="17" font-weight="bold"><text x="65" y="325">A</text><text x="185" y="325">B</text><text x="305" y="325">C</text><text x="420" y="325">D</text></g>
+<text x="50" y="369" font-size="19">Q = AB; R = CD; S = A</text>
+<text x="50" y="398" font-size="18">Rozłączne lub zagnieżdżone.</text>
+<rect x="510" y="65" width="460" height="360" rx="12" fill="#fef3c7" stroke="#455e79"/>
+<text x="530" y="100" font-size="23" font-weight="bold">B: konflikt idealnego modelu</text>
+<ellipse cx="675" cy="228" rx="115" ry="105" fill="#93c5fd" fill-opacity="0.7" stroke="#1d4ed8" stroke-width="3"/>
+<ellipse cx="805" cy="228" rx="115" ry="105" fill="#fcd34d" fill-opacity="0.7" stroke="#92400e" stroke-width="3"/>
+<text x="595" y="155" font-size="23">Q</text><text x="864" y="155" font-size="23">R</text>
+<text x="617" y="235" font-size="31" font-weight="bold">B</text><text x="725" y="235" font-size="31" font-weight="bold">A</text><text x="833" y="235" font-size="31" font-weight="bold">C</text>
+<text x="565" y="373" font-size="20">Q = AB; R = AC.</text>
+<text x="565" y="401" font-size="18">Wspólne A, osobne B i C.</text>
+<rect x="30" y="445" width="940" height="145" rx="12" fill="#dcfce7" stroke="#455e79"/>
+<text x="50" y="478" font-size="22" font-weight="bold">C: R(B) nieznane — dwa uzupełnienia</text>
+<text x="50" y="516" font-size="20">0 → R = AC: konflikt z Q</text>
+<text x="510" y="516" font-size="20">1 → R = ABC: Q zawiera się w R</text>
+<text x="50" y="559" font-size="20">Uzupełnienie zgodne z modelem nie jest odzyskanym odczytem.</text>
+</g>
+</svg>

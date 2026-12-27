@@ -1,0 +1,71 @@
+::PULM_FORM_07_09_01_korzen::Co oznacza korzeń w modelu? {
+=Umowną kartę początkową bez znaków#Tak, jest to założenie ćwiczenia.
+~Najstarszą obserwowaną kartę A#Nie, A jest kartą końcową.
+~Najbliższy element graficzny#Nie, pozycja nie określa historii.
+}
+
+::PULM_FORM_07_09_02_zbior::Zbiory Q AB i R A mają relację: {
+=Zawieranie#Tak, A należy do AB.
+~Konflikt#Nie, jeden zbiór zawiera drugi.
+~Rozłączność#Nie, oba zawierają A.
+}
+
+::PULM_FORM_07_09_03_rowne::S i T mają ten sam zbiór CD. Czy znamy kolejność przyrostów? {
+=Nie#Obie kolejności dają te same odczyty.
+~Tak, S było wcześniej#Kolejność kolumn nie jest czasem.
+~Tak, T było wcześniej#Nie ma takiej informacji.
+}
+
+::PULM_FORM_07_09_04_obrot::Czy obrót gałęzi na diagramie zmienia wspólne pochodzenie? {
+=Nie#Tak, relacja węzłów pozostaje taka sama.
+~Tak, zamienia chronologię#Nie podano czasu.
+~Tak, dodaje nowy znak#Rysunek nie dodaje znaków.
+}
+
+::PULM_FORM_07_09_05_konflikt::Q obejmuje AB, R obejmuje AC. Co wynika? {
+=Konflikt idealnego modelu#Tak, przecinają się, lecz nie zawierają.
+~Równe zbiory#Nie, B i C są różne.
+~Rozłączne zbiory#Nie, A jest wspólne.
+}
+
+::PULM_FORM_07_09_06_H1::W H1 R dodano niezależnie do A i C. Którą regułę rozluźniono? {
+=Jedno dodanie znaku#Tak, są dwa przyrosty R.
+~Brak utraty#W H1 nic nie tracimy.
+~Jednego korzenia#Korzeń nadal jest jeden.
+}
+
+::PULM_FORM_07_09_07_H2::W H2 dodano R przed rozgałęzieniem i usunięto z B i D. Ile zdarzeń R zapisano? {
+=3#Jedno dodanie i dwie utraty.
+~1#To tylko dodanie, bez utrat.
+~2#Pominięto jedno ze zdarzeń.
+}
+
+::PULM_FORM_07_09_08_prostota::Czy mniej zdarzeń w papierowej hipotezie dowodzi jej prawdziwości? {
+=Nie#To kryterium prostoty, nie dowód.
+~Tak, zawsze#Nie, brakuje informacji o mechanizmach.
+~Tylko gdy druk ma ten sam kolor#Kolor nie rozstrzyga historii.
+}
+
+::PULM_FORM_07_09_09_brak::W C R(B) nieznane. Które uzupełnienie zgodne z idealnym modelem przy pozostałych polach? {
+=1#R jest wtedy ABC i zawiera Q AB.
+~0#R jest AC i przecina Q konfliktowo.
+~Żadne#Istnieje zgodne uzupełnienie.
+}
+
+::PULM_FORM_07_09_10_C5::Gdy R(B) i R(C) są nieznane, ile uzupełnień zgodnych z modelem idealnym? {
+=3#Zgodne są A, AB i ABC.
+~4#AC narusza regułę.
+~1#Zagnieżdżenie dopuszcza trzy wersje.
+}
+
+::PULM_FORM_07_09_11_E::P obecny w A–D, stan E nieznany. Co wolno stwierdzić? {
+=P jest wspólny dla A–D#Tak, E należy pozostawić jako nieznane.
+~P jest wspólny dla wszystkich kart#E może różnić się od znanych kart.
+~P jest nieobecny w E#Brak odczytu nie oznacza zera.
+}
+
+::PULM_FORM_07_09_12_zakres::Co wolno wyjaśniać na podstawie tych kart? {
+=Zgodność umownej historii z przyjętymi regułami#Tak, tylko papierowy model.
+~Wyniki badań osoby#Nie, karty nie reprezentują danych zdrowotnych.
+~Rzeczywiste rozstrzygnięcia kliniczne#Nie, to nie jest narzędzie kliniczne.
+}
