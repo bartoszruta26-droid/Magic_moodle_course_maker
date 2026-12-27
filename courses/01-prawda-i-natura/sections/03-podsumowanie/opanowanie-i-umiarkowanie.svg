@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="540" viewBox="0 0 920 540" role="img" aria-labelledby="title desc">
+<title id="title">Cztery fikcyjne opisy relacji dążenia do wyboru</title>
+<desc id="desc">P: przeciwne dążenie, rozumnie uzasadniony wybór. Q: zgodne dążenie oraz rozumny wybór. R: spokojny wybór błędnego podpisu, spokój nie jest kryterium cnoty. S: poprawny podpis, nie podano dążenia. Nie ma ocen osób.</desc>
+<rect width="920" height="540" rx="18" fill="#f3f6fa"/>
+<text x="34" y="46" font-family="sans-serif" font-size="26" font-weight="bold" fill="#173047">Opanowanie i umiarkowanie · czytanie narracji</text>
+<g font-family="sans-serif" font-size="19" fill="#173047">
+<rect x="28" y="70" width="418" height="205" rx="14" fill="#dbeafe" stroke="#1d4ed8"/>
+<text x="48" y="103" font-weight="bold">P · Przeciwne dążenie</text>
+<rect x="48" y="125" width="164" height="50" rx="6" fill="white" stroke="#1d4ed8"/>
+<text x="65" y="155">własna pochwała</text>
+<rect x="260" y="125" width="163" height="50" rx="6" fill="white" stroke="#1d4ed8"/>
+<text x="272" y="155">rzetelny podpis</text><path d="M228 150 h20 M228 150 l7 -7 M248 150 l-7 7" fill="none" stroke="#173047" stroke-width="2"/>
+<text x="48" y="212">Wybór: rzetelny podpis mimo chęci.</text>
+<text x="48" y="248" font-size="16">Analogia opanowania, nie ocena osoby.</text>
+<rect x="474" y="70" width="418" height="205" rx="14" fill="#dcfce7" stroke="#15803d"/>
+<text x="494" y="103" font-weight="bold">Q · Zgodne dążenie</text>
+<rect x="494" y="125" width="178" height="50" rx="6" fill="white" stroke="#15803d"/>
+<text x="506" y="155">dzielenie uznania</text>
+<path d="M682 150 h27 l-8 -7 m8 7 l-8 7" stroke="#173047" stroke-width="2" fill="none"/>
+<rect x="721" y="125" width="150" height="50" rx="6" fill="white" stroke="#15803d"/><text x="732" y="155">rzetelny podpis</text>
+<text x="494" y="212">Wybór i dążenie zgodne w narracji.</text><text x="494" y="248" font-size="16">Analogia, nie dowód trwałej cnoty.</text>
+<rect x="28" y="291" width="418" height="205" rx="14" fill="#fef3c7" stroke="#92400e"/>
+<text x="48" y="324" font-weight="bold">R · Spokój przy błędnym wyborze</text>
+<rect x="48" y="347" width="374" height="50" rx="6" fill="white" stroke="#92400e"/><text x="62" y="378">Podpis pomija współtwórców.</text>
+<text x="48" y="436">Dobra nie wyznacza sam spokój.</text><text x="48" y="470" font-size="16">Opis nie określa całego charakteru.</text>
+<rect x="474" y="291" width="418" height="205" rx="14" fill="#ede9fe" stroke="#6b21a8"/>
+<text x="494" y="324" font-weight="bold">S · Brak informacji</text>
+<rect x="494" y="347" width="173" height="50" rx="6" fill="white" stroke="#6b21a8"/><text x="508" y="378">rzetelny podpis</text>
+<rect x="705" y="347" width="166" height="50" rx="6" fill="white" stroke="#6b21a8"/><text x="719" y="378">dążenie: ?</text>
+<text x="494" y="436">Nie dopisuj konfliktu ani zgodności.</text><text x="494" y="470" font-size="16">Rozstrzygnięcie wyłącznie w granicach tekstu.</text>
+</g>
+<text x="34" y="522" font-family="sans-serif" font-size="14" fill="#475569">Oryginalna pomoc dydaktyczna. Nie wartościuje ludzi, sumienia ani osobistych uczuć.</text>
+</svg>

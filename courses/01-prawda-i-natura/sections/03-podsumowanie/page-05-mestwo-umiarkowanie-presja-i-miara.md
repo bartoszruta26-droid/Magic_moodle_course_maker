@@ -30,6 +30,66 @@ Nie mylmy umiarkowania z dzieleniem wszystkiego na połowę. Jeżeli jeden rozm�
 
 W codziennej komunikacji człowiek może powstrzymać się od natychmiastowej ostrej odpowiedzi, żeby rozważyć, czy i w jaki sposób należy sprostować błąd. Nie musi przy tym odrzucać słusznego oburzenia. Emocje mogą zwrócić uwagę na niesprawiedliwość, lecz same nie rozstrzygają, jak wyglądała cała sytuacja i co będzie rozumną odpowiedzią. W ćwiczeniach nie diagnozujemy emocji ani nie oceniamy czyjegoś stanu psychicznego. Oceniamy opisane działania i argumentację.
 
+#### 2.2.1. 🧩 Opanowanie i umiarkowanie: konflikt pragnień a ich uporządkowanie
+
+Czy dwa jednakowe wybory zawsze świadczą o takim samym stosunku do dobra, z którego człowiek korzysta? W [Etyce nikomachejskiej VII, 9](https://classics.mit.edu/Aristotle/nicomachaen.7.vii.html), w historycznym przekładzie W. D. Rossa z 1925 r., Arystoteles odróżnia *enkrateia* (opanowanie) od *sophrosyne* (umiarkowania): w jednym przypadku rozumny wybór utrzymuje się mimo pragnienia przeciwnego, w drugim również same pragnienia pozostają uporządkowane względem rozumu. Autor starożytny rozważa te pojęcia ściśle w odniesieniu do określonych przyjemności; zastosowanie do fikcyjnej redakcji jest **autorską analogią**, nie dosłowną definicją jego stanowiska. Nie oceniamy ani nie wymuszamy uczuć i nie utożsamiamy pragnienia z czynem.
+
+Św. Tomasz w [Summa theologiae II-II, q. 155, a. 1 i 4](https://www.newadvent.org/summa/3155.htm) odróżnia sens opanowania jako zachowania rozumnego wyboru przy przeciwnych dążeniach od bardziej harmonijnej dyspozycji umiarkowania. Jest to jego ujęcie filozoficzno-teologiczne. Oficjalna nauka katolicka [KKK 1809](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/i_the_human_virtues.html) mówi o właściwym korzystaniu z dóbr, a [KKK 1767–1770](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_5/ii_passions_and_moral_life.index.html) odróżnia uczucia od moralnego wartościowania. Nie wynika stąd, że siła emocji, spokój lub brak konfliktu pozwalają ocenić świętość czy winę człowieka. Umiarkowanie nie jest obojętnością na dobro; opanowanie nie usprawiedliwia przyjęcia złego celu tylko dlatego, że człowiek umie się go konsekwentnie trzymać.
+
+#### Przykład rozwiązany W: cztery fikcyjne opisy
+
+W opisie wystawy P decyzja o rzetelnym podpisie została podjęta mimo chęci przypisania sobie całego uznania. W Q rzetelny podpis wybrano z przyjemnością dzielenia uznania. W R autor bez wahania przyjął podpis nieoddający pracy współtwórców, uważając to za świetny pomysł. W S widzimy jedynie poprawny podpis, bez opisu motywu.
+
+| Opis | Rozpoznane dobro | Wewnętrzna relacja w narracji | Wniosek ograniczony do opisu |
+|---|---|---|---|
+| P | rzetelne uznanie | sprzeczne pragnienie, właściwy wybór | analogia opanowania |
+| Q | rzetelne uznanie | dążenie zgodne z dobrem | aspekt analogiczny do umiarkowania |
+| R | pominięto rzetelną atrybucję | spokój przy błędnym wyborze | spokój nie jest kryterium cnoty |
+| S | poprawny podpis | nie podano | nie rozstrzygamy relacji pragnień |
+
+P i Q kończą się takim samym napisem, lecz tekst narracji odmiennie określa ich relację do decyzji. R jest kontrprzykładem twierdzenia, że brak konfliktu wystarcza do stwierdzenia dobra. S nie wolno dopisać przeżyć. Żaden opis nie pozwala nadać komuś etykiety charakteru.
+
+![Cztery opisy: przeciwny impuls i właściwy wybór, zgodne dążenie, spokój przy błędnym wyborze, niewiadoma](opanowanie-i-umiarkowanie.svg)
+
+~~~mermaid
+flowchart TD
+ A["Jawna narracja papierowa"] --> B["Co uznano za dobro?"]
+ B --> C["Czy opis podaje stosunek pragnienia do wyboru?"]
+ C -->|Tak| D["Rozróżnij konflikt, zgodność i błędny cel"]
+ C -->|Nie| E["Zachowaj brak informacji"]
+ D --> F["Nie orzekaj o człowieku"]
+ E --> F
+~~~
+
+Alternatywa: najpierw ustalamy rację przytoczoną w materiale, potem relację dążenia do wyboru, jeżeli opis ją zawiera; sprawdzamy także, czy sam cel jest uzasadniony. Brak danych nie jest ani zgodnością, ani konfliktem.
+
+#### 📝 Cztery stacje na papierze
+
+**A. Identyczny gest, dwie relacje.** Dwie fikcyjne karty opisują rezygnację z dekoracyjnej ramki, żeby uwzględnić wszystkich autorów. W A1 narracja mówi o silnej chęci zachowania własnej ozdoby, w A2 o radości z rzetelnej atrybucji. (1) Porównaj wybory. (2) Wskaż różnicę w relacji pragnienia do decyzji. (3) Napisz podpis, który nie orzeka o trwałej cnocie ani wartości postaci.
+
+**B. Pułapka widocznego spokoju.** B1 opisuje pewny siebie wybór nieprawdziwego podpisu, bo ułatwia zdobycie pochwał; B2 opisuje niepokój przy odrzuceniu tego podpisu w trosce o prawdę. (1) Odróżnij dobro od widocznego nastroju. (2) Oceń zdanie „B1 ukazuje umiarkowanie, ponieważ brak wahania”. (3) Wskaż, dlaczego samo napięcie B2 nie rozstrzyga o moralnej wartości osoby.
+
+**C. Pytanie do tekstu, nie do człowieka.** W C1 podano jedynie, że bohater fikcji poprawił zapis. W C2 ujawniono jego wyrażoną w narracji chęć zaniechania poprawki, mimo rozpoznania rzetelności jako dobra. (1) Ustal, czy te opisy dostarczają jednakowych danych. (2) Podaj dwa różne możliwe uzupełnienia C1 i oznacz je jako hipotezy. (3) Ułóż pytanie dotyczące brakującego elementu narracji, bez pytania uczestnika zajęć o prywatne uczucia.
+
+**D. Wierność dobru a upór.** Fikcyjna karta D1 opisuje rezygnację z początkowej decyzji po odkryciu, że jej uzasadnienie było fałszywe. D2 opisuje utrzymanie błędnej decyzji dla satysfakcji z wygrania sporu. (1) Wskaż, czy zmiana wyboru zawsze oznacza brak opanowania. (2) Wybierz, która narracja jest kontrprzykładem utożsamienia stałości z właściwą decyzją. (3) Wyjaśnij różnicę między rozumną korektą a bezrefleksyjną konsekwencją.
+
+#### ✅ Rozwiązania i rubryka
+
+**A:** wspólny jest czyn i deklarowane dobro; A1 obrazuje konflikt, A2 zgodność. Oceniamy opis, nie osoby. **B:** właściwy lub błędny podpis ustalamy z podanej treści, nie z nastroju. Spokojne przyjęcie fałszu nie jest analogią umiarkowania; niepokój nie stanowi dowodu moralnej słabości. **C:** jedynie C2 podaje wyraźnie konflikt z rozpoznanym dobrem. C1 dopuszcza zarówno hipotezę konfliktu, jak i zgodności; żadnej nie potwierdzono. Możliwe pytanie redakcyjne: „Czy opis zawiera informację o relacji dążenia do rozpoznanego dobra?”. **D:** korekta na podstawie prawdy może służyć dobru; D2 pokazuje stałość przy błędnej racji. Nie chodzi o trwanie przy dowolnym stanowisku.
+
+Rubryka informacyjna, bez zmiany oceny kursu: samodzielnie rozróżniam wybór, relację pragnień i dobro; potrzebuję przykładu, jeśli mylę spokój z miarą; wracam do C, jeśli dopisuję brakujące przeżycia. Ćwiczenie nie wymaga osobistego wyznania, oceny sumienia ani praktyk ascetycznych.
+
+#### 🎞️ Interaktywność i lektura
+
+[Interaktywna infografika H5P](opanowanie-i-umiarkowanie.h5p) ma cztery hotspoty, cztery etapy odsłaniania, oryginalną niemą animację GIF 300×160 (cztery klatki po 1,8 sekundy, bez pętli), tekstowy odpowiednik oraz trzy pytania z feedback. Można pominąć GIF i czytać nieruchomą planszę lub opisy. Pakiet treści zgodny z lokalnym wzorcem zweryfikowano statycznie; render i nawigacja klawiaturą w Moodle nie zostały sprawdzone.
+
+Źródła powyżej streszczono własnymi słowami. Arystoteles: przekład Rossa 1925 (publiczna historyczna edycja, [weryfikacja wydania](https://moderntranslationproject.com/aristotle/nicomachean-ethics/ross/book-7/)); Tomasz: angielski przekład Fathers of the English Dominican Province, [drugie wydanie z 1920 r.](https://www.newadvent.org/summa/); KKK: oficjalny tekst z 1992/1997, bez przedruku. Dodatkowe komentarze multimedialne, nie źródła doktryny:
+- [PRUDENCIA Y MODERACIÓN EN ARISTÓTELES](https://www.youtube.com/watch?v=dlj6EwY6SdY), AprendoEnCasaRMurcia, ES, Hiszpania, 2.06.2021, deklarowana CC BY-SA 4.0, tutaj tylko link.
+- [Aristotle's Nicomachean Ethics, book 7](https://www.youtube.com/watch?v=SFIH61eEgus), Gregory B. Sadler, USA, EN, wykład 2011, komentarz o opanowaniu i słabości woli.
+- [Aristotle's Nicomachean Ethics Book VII - Incontinence](https://www.youtube.com/watch?v=qQiquGces8M), Professor Thorsby, EN, ok. 2017, data dzienna niepotwierdzona, komentarz do księgi VII.
+
+Metadane odczytano, nie odtwarzano nagrań. Poza pierwszym odsyłaczem nie potwierdzono licencji; nie kopiujemy materiałów. Uczestnik może wykonać całość ćwiczenia bez korzystania z multimediów.
+
 ### 2.3. Współdziałanie czterech cnót
 
 | Cnota | Pytanie w modelu | Charakterystyczna pomyłka |
