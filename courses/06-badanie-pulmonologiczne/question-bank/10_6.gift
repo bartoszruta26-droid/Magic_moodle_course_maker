@@ -1,0 +1,71 @@
+::P106-01::A0-A1 zachowuje K, ale traci P–B. Co zmienia się w modelu? {
+=Relacja A na granicy#K jest zachowane.
+~Wszystkie powiązania K#K nie zniknęło.
+~Liczba części motywu#Części nadal istnieją.
+}
+
+::P106-02::B1 ma P–Q i P–B, brak Q–R. Jaka jest sytuacja R? {
+=Oddzielne od grupy i podstawy#Nie ma opisanych połączeń R.
+~Połączone z podstawą przez Q#Brak Q–R.
+~Nie istnieje#Oddzielny znak nadal istnieje.
+}
+
+::P106-03::H1 i H2 kończą się identycznie. Czy finał określa kolejność zmian? {
+=Nie#Historia wymaga osobnego zapisu.
+~Tak, najpierw A#To dotyczy tylko H1.
+~Tak, najpierw K#To dotyczy tylko H2.
+}
+
+::P106-04::H3 nie zmienia się na odczytanych kartach. Co wynika? {
+=Nie odnotowano zmiany#Wniosek ogranicza się do kart.
+~Nigdy nic się nie działo#Nie znamy wcześniejszej historii.
+~Najpierw usunięto A#Nie zapisano takiej zmiany.
+}
+
+::P106-05::W C1 W–X2 zanika, T–X1 istnieje. Co to oznacza? {
+=Jedna relacja A pozostała#T–X1 pozostaje.
+~Cała grupa nie ma relacji A#Nie usunięto ostatniego A.
+~Wszystkie relacje K zanikły#K bez zmian.
+}
+
+::P106-06::W którym stanie W nie ma relacji ani z grupą, ani z podstawą? {
+=C2#W C2 brak U–W i W–X2.
+~C1#U–W pozostaje w C1.
+~C0#Oba rodzaje połączeń są w C0.
+}
+
+::P106-07::Co oznacza symbol ? w D1? {
+=Brak zapisu#Stan A nie jest znany.
+~Jawny brak połączenia#Brak relacji oznaczono ∅.
+~Zachowanie połączenia#Nie ustalono tego.
+}
+
+::P106-08::D1 pokazuje sąsiedztwo P i B. Legenda wyłącza kodowanie połączenia. Wniosek? {
+=Nie rozstrzyga A#Sąsiedztwo nie jest relacją A.
+~A istnieje#Nie ma takiego kodowania.
+~A nie istnieje#Nie potwierdzono braku.
+}
+
+::P106-09::D0 ma A, D2 nie, D1 nieznane. Kiedy zaszła zmiana? {
+=Nie można wskazać konkretnego przejścia#D1 nieznane, oba warianty możliwe.
+~Zawsze D0-D1#Nie ustalono D1.
+~Zawsze D1-D2#Nie ustalono D1.
+}
+
+::P106-10::E1 zachowuje K, traci A. Czy dowodzi słabości A? {
+=Nie, to jedynie zapis zmiany#Nie ma pomiarów fizycznych.
+~Tak, za każdym razem#To fikcyjna narracja.
+~Tak, jeśli K istnieje#Zachowanie K nie mierzy A.
+}
+
+::P106-11::Drugi model zaczyna bez A i rozdziela K. Co porównujemy? {
+=Stan i historię osobno#Koniec nie wyznacza historii.
+~Identyczne techniki#Nie ma technik w przykładzie.
+~Rzeczywistą terapię#To papierowa fikcja.
+}
+
+::P106-12::Co oznaczają K i A w zadaniu? {
+=Umowne relacje dwóch typów#Legenda opisuje typ relacji.
+~Wartości siły fizycznej#Nie mierzono sił.
+~Progi kliniczne#Nie są danymi medycznymi.
+}
