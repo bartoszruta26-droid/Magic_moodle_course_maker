@@ -1,0 +1,71 @@
+::PULM_FORM_1_03_ODCINEK_01::P ma y równe 20, Q ma y równe 17 przy x cztery. Co można wywnioskować {
+=P ma wyższy punkt#Porównano wartości punktowe
+~P ma większe nachylenie#Nachylenie wymaga dwóch różnic
+~Q nie ma przyrostu#Brak podstaw
+}
+
+::PULM_FORM_1_03_ODCINEK_02::Do wszystkich y dodano osiem. Co zachowano {
+=Nachylenia odcinków#Różnice są niezmienne
+~Wszystkie wysokości#Wysokości rosną
+~Stosunki każdej pary wysokości#Stosunki zwykle się zmieniają
+}
+
+::PULM_FORM_1_03_ODCINEK_03::Przyrost sześć przy długości trzy daje {
+=Dwa#Dzielimy przyrost przez długość
+~Sześć#To sam przyrost
+~Trzy#To długość
+}
+
+::PULM_FORM_1_03_ODCINEK_04::Odcinki długości jeden i trzy mają nachylenia cztery i dwa. Jaki iloraz łączny {
+=2,5#Suma przyrostów dziesięć przez cztery
+~3#To średnia nieważona
+~6#To suma nachyleń
+}
+
+::PULM_FORM_1_03_ODCINEK_05::Odcinek poziomy przy niezerowej długości ma {
+=Nachylenie zero#Licznik jest zerem
+~Nachylenie nieokreślone#Mianownik nie jest zerem
+~Nachylenie jeden#Nie wynika z danych
+}
+
+::PULM_FORM_1_03_ODCINEK_06::Odwrotne nachylenie odcinka poziomego jest {
+=Nieokreślone#Po zamianie osi mianownik jest zerem
+~Zero#Zero nie jest odwrotnością zera
+~Jeden#Brak podstaw
+}
+
+::PULM_FORM_1_03_ODCINEK_07::Dwie karty mają te same końce. Co zachowane {
+=Nachylenie całego przedziału#Obie różnice końcowe są identyczne
+~Każde nachylenie lokalne#Przebieg wewnętrzny może się różnić
+~Wszystkie punkty pośrednie#Końce ich nie określają
+}
+
+::PULM_FORM_1_03_ODCINEK_08::Po zamianie osi niezerowy iloraz trzy przyjmuje {
+=1/3#Zamieniamy licznik z mianownikiem
+~Trzy#To stary kierunek
+~Dziewięć#Nie mnożymy przez siebie
+}
+
+::PULM_FORM_1_03_ODCINEK_09::Dwa indeksy mają tę samą etykietę y. Czy y wystarcza do odzyskania indeksu {
+=Nie#Brak jednoznacznego przyporządkowania odwrotnego
+~Tak zawsze#Dwa indeksy są możliwe
+~Tak jeśli liczby są dodatnie#Znak niczego tu nie rozstrzyga
+}
+
+::PULM_FORM_1_03_ODCINEK_10::Brakujący punkt ma cztery dopuszczalne wartości. Co zapisać {
+=Wszystkie możliwości#Nie wybieramy bez dodatkowej informacji
+~Średnią jako pewność#Średnia nie jest udokumentowanym wpisem
+~Największą jako pewność#Nie znamy wartości faktycznej
+}
+
+::PULM_FORM_1_03_ODCINEK_11::Dwa końce zachowano, zmieniono punkt pośredni. Co może się zmienić {
+=Nachylenie lokalne#Wewnętrzne różnice mogą się zmienić
+~Różnica końcowa#Końce zachowano
+~Długość całego przedziału#Oś x pozostała niezmienna
+}
+
+::PULM_FORM_1_03_ODCINEK_12::Czego dowodzą wyniki tej pracowni {
+=Własności fikcyjnych tablic#Liczby są tylko indeksami wystawy
+~Stanu układu oddechowego#To nie model kliniczny
+~Wyniku badania#Nie wykonano badań
+}
