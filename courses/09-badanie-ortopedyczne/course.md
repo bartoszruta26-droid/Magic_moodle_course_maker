@@ -33,7 +33,7 @@
    - 2.1.1. Podstawy teoretyczne i anatomia kliniczna
    - 2.1.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.1.3. Przypadek kliniczny, dokumentacja i samoocena
-2.2. Stawy i chrząstka
+2.2. Stawy i chrząstka — [materiał praktyczny](2_2_stawy_i_chrzastka.md), [H5P do pilotażu](h5p/02_02_budowa_funkcja_opis_granica.h5p)
    - 2.2.1. Podstawy teoretyczne i anatomia kliniczna
    - 2.2.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 2.2.3. Przypadek kliniczny, dokumentacja i samoocena
