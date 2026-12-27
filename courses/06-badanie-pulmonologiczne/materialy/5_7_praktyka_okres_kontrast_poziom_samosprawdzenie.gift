@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_05_07_FORM_OKRES_KONTRAST_01::Ile pełnych bloków ab mieści dwanaście pól? {
+=6#Dwanaście podzielone przez dwa.
+~2#Dwa to długość bloku.
+~12#Dwanaście to liczba pól.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_02::Czy większe N wymaga większego D? {
+=Nie#Powtarzalność i różnica etykiet to inne cechy.
+~Tak zawsze#Przykład A i B temu przeczy.
+~Tak przy równej średniej#Średnia także nie rozstrzyga D.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_03::Etykiety a 2 i b 8. Jaka jest D? {
+=6#To różnica b minus a.
+~5#Pięć to średnia przy równych udziałach.
+~10#Dziesięć to suma etykiet.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_04::Dodano dziesięć do obu etykiet. Co pozostaje? {
+=D#Wspólne przesunięcie nie zmienia różnicy.
+~M#Średnia zwiększa się o dziesięć.
+~Obie liczby etykiet#Etykiety są zmienione.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_05::Pasek aaab i dwanaście pól. Ile pełnych bloków? {
+=3#Blok czteropolowy powtarza się trzy razy.
+~4#Cztery to P.
+~9#Dziewięć pól to liczba a.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_06::Dziewięć a o wartości dwa i trzy b o wartości osiem. Jaka jest M? {
+=3,5#Suma czterdzieści dwa podzielona przez dwanaście.
+~5#Nie uwzględnia różnych udziałów.
+~6,5#To średnia przy odwrotnych udziałach.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_07::Czy te same P N D M dowodzą identyczności wszystkich indeksów? {
+=Nie#Przesunięcie cykliczne może zachować cechy.
+~Tak#Q i R są kontrprzykładem.
+~Tak gdy N jest większe od jeden#Liczba powtórzeń nie ujawnia początku cyklu.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_08::Czy sama średnia odtwarza kolejność pól? {
+=Nie#Wiele układów może mieć jedną średnią.
+~Tak gdy są dwie etykiety#Przykład A i B przeczy.
+~Tak gdy liczba pól jest parzysta#Parzystość nie wystarcza.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_09::Brakuje etykiety i obie wartości są obecne. Czy D jest ustalona przy dwóch znanych możliwościach? {
+=Tak w tym modelu#Znane wartości wyznaczają skrajne etykiety.
+~Nie nigdy#W zadaniu obie wartości są znane.
+~Tak i cały wzór jest znany#Brak nadal uniemożliwia ustalenie wzoru.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_10::Jak opisać M dla brakującego pola? {
+=Warunkowo dla obu możliwych etykiet#Warianty zachowują granicę wiedzy.
+~Dopisać oczekiwane b#Regularność to hipoteza.
+~Usunąć brak z protokołu#Brak jest istotną informacją.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_11::Co pozwoli rozróżnić przesunięte cyklicznie paski? {
+=Pełna sekwencja od oznaczonego początku#Zachowuje położenie każdego symbolu.
+~Samo D#Różnica nie zachowuje kolejności.
+~Samo M#Średnia pomija położenie.
+}
+
+::PULM_05_07_FORM_OKRES_KONTRAST_12::Czy to ćwiczenie nadaje się do interpretacji obrazów medycznych? {
+=Nie, to abstrakcyjny model papierowy#Nie ma żadnych danych rzeczywistych.
+~Tak, bez ograniczeń#Nie uczymy procedur medycznych.
+~Tak po pełnej punktacji#Punktacja to samoocena.
+}
