@@ -26,3 +26,22 @@ W modelowych dokumentach jeden opis określa widoczną pulsację, a drugi zaznac
 | KH6 | Zaproponowano sprawdzenie objawów wysiłkiem. | Nie prowokować objawów; analiza modelu. |
 
 Następnie otwórz [H5P](obserwacja.h5p); w razie niedostępności animacji wykorzystaj powyższe karty tekstowe.
+
+## Stacja D. Porównanie dwóch opisów i ich czasu
+
+Karty zawierają wyłącznie fikcyjne zdania. W pierwszej o 9:00 zapisano „pozostawał w pozycji siedzącej”, w drugiej o 10:30 „osoba zgłasza pogorszenie w stosunku do ostatnich dni”. Między zapisami upłynęło 90 minut, ale jest to odstęp między dwiema informacjami, nie czas trwania zgłaszanego objawu. Nie próbujemy odtworzyć trudności ruchem lub wymuszoną zmianą pozycji. Wpisz czas, źródło i ograniczenie każdego opisu, a następnie ułóż je chronologicznie. Karta powinna również oznaczać, czy podano moment początku, czy tylko moment przekazania informacji.
+
+## Stacja E. Przekazanie z ograniczeniem obserwacji
+
+Na podstawie sześciu kart przygotuj zwięzłe przekazanie. W przypadku alarmu należy wskazać natychmiastową pomoc zamiast dążyć do uzupełnienia wszystkich pól. Druga osoba odczytuje usłyszany komunikat i wskazuje, co pozostaje nieznane. Nikt nie odtwarza objawów i nie wykorzystuje danych osobowych.
+
+| Karta | Fikcyjna sytuacja | Zadanie |
+|---|---|---|
+| KH7 | Opis z 9:00 wpisano jako stan o 10:30. | Zachować właściwą godzinę i rozdzielić oba momenty. |
+| KH8 | Relacja „od kilku dni trudniej” stała się dokładną datą początku. | Oznaczyć czas przybliżony bez uzupełniania go z założenia. |
+| KH9 | Kontrast ilustracji jest niewystarczający. | Zaznaczyć ograniczenie źródła, nie ogłaszać normy. |
+| KH10 | Dwa opisy pulsacji zawierają różną terminologię bez wartości pomiarowej. | Zachować oba opisy, bez wyprowadzania liczby. |
+| KH11 | Brak widocznej zmiany barwy, równocześnie model podaje nasilone trudności oddychania. | Nie bagatelizować objawu; w rzeczywistym zagrożeniu 112/999. |
+| KH12 | Odbiorca zamienia „osoba zgłasza” na „zmierzono”. | Poprawić treść i potwierdzić właściwe źródło informacji. |
+
+Przykład neutralnego przekazania: „W modelowym opisie o 9:00 odnotowano pozycję siedzącą. O 10:30 osoba podała trudności w typowych czynnościach od kilku dni. Dokładny początek oraz przyczyna nie są znane, nie podano wyników pomiaru. Potrzebna jest właściwa ocena”. Tego wzoru nie stosuje się zamiast natychmiastowego wezwania pomocy w stanie alarmowym.

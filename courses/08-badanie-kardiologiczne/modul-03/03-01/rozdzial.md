@@ -29,7 +29,24 @@ W modelu A zapisano „autor opisu odnotował widoczną pulsację w okolicy szyi
 | Barwa | Brak porównania z wyglądem wyjściowym. | Nie wyklucza nieprawidłowości. |
 | Żyły szyjne | Charakter pulsacji nieustalony. | Nie wyznacza ciśnienia żylnego. |
 
-Przejdź do trzech stacji oraz sześciu kart w [pracowni](praktyka.md). Zachowaj neutralny język, szanuj intymność, dokumentuj fakty i luki. Nie odkładaj pilnej pomocy dla planowego badania.
+## 3.1.4. Czas, źródło i porównywalność obserwacji
+
+Opis oglądania jest zapisem wybranych informacji w określonym momencie i warunkach, nie oceną całodziennej wydolności organizmu. Obserwacja z chwili spotkania może różnić się od relacji o tym, co działo się przed wizytą. Obie informacje są przydatne, ale nie są zamienne. Wzorcowy zapis podaje datę i przybliżony czas, położenie lub czynność wynikającą z dostępnego opisu, autora obserwacji oraz to, czego nie ustalono. Jeżeli dokument ma datę sporządzenia i osobno datę obserwacji, zachowujemy obydwie; nie opisujemy starszych danych jako aktualnego wyniku.
+
+[AHA](https://www.heart.org/en/health-topics/heart-failure/living-with-heart-failure-and-managing-advanced-hf/physical-changes-to-report-for-heart-failure) [1] zwraca uwagę na nowe lub nasilające się zmiany u osób ze znaną niewydolnością serca. Nawet przy znanym rozpoznaniu nie należy przypisywać każdej nowej dolegliwości tej samej przyczynie. Gdy stan wyjściowy nie jest znany, zapisujemy tę niepewność. Nie wymagamy od osoby wykazania objawu podczas zajęć lub konsultacji, gdy opisała już trudność. W przypadku rzeczywistej nasilonej duszności, nagłego splątania lub innych objawów nagłego zagrożenia nie należy czekać na porównanie dokumentów; trzeba zapewnić pomoc ratunkową.
+
+| Rodzaj informacji | Jak jej nie pomylić z inną |
+|---|---|
+| Obserwacja w określonej chwili | Nie dowodzi, jak wyglądał stan w pozostałej części dnia. |
+| Relacja o typowym funkcjonowaniu | Nie stanowi przeprowadzonego pomiaru wydolności. |
+| Zgłoszenie nowej trudności | Nie jest samo w sobie rozpoznaniem jej przyczyny. |
+| Brak możliwości oceny kolorytu lub pulsacji | Nie stanowi wyniku prawidłowego. |
+
+## 3.1.5. Przekazywanie obserwacji bez nieuprawnionej diagnozy
+
+W systemie TeamSTEPPS AHRQ [SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html) [5] służy uporządkowaniu komunikacji. Na potrzeby ćwiczenia wykorzystujemy uproszczone pola: bieżąca sytuacja, wcześniejszy kontekst, dostępne obserwacje i prośba o właściwą ocenę. Uczestnik nie nadaje rozpoznania ani nie podaje parametrów, których nie otrzymał. Ważny jest również odbiorca wiadomości oraz potwierdzenie, że informacja została zrozumiana. Nie ma potrzeby przekazywać nieistotnych danych prywatnych. W rzeczywistej sytuacji nagłej wezwanie pomocy ma pierwszeństwo przed uzupełnianiem formularza. Zobacz nowe stacje D i E.
+
+Przejdź do pięciu stacji oraz dwunastu kart w [pracowni](praktyka.md). Zachowaj neutralny język, szanuj intymność, dokumentuj fakty i luki. Nie odkładaj pilnej pomocy dla planowego badania.
 
 ## Źródła
 
@@ -37,3 +54,4 @@ Przejdź do trzech stacji oraz sześciu kart w [pracowni](praktyka.md). Zachowaj
 2. NHS. [Shortness of breath](https://www.nhs.uk/symptoms/shortness-of-breath/).
 3. NHS. [Blue or grey skin or lips](https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/).
 4. Stanford Medicine 25. [Neck Vein Examination & Wave Forms](https://stanfordmedicine25.stanford.edu/the25/neck-exam-jugular-venous-pressure-measurement.html).
+5. AHRQ. [Tool: SBAR – TeamSTEPPS](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html), EN, odczyt 27.12.2026.

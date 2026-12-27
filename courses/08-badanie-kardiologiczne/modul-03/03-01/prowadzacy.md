@@ -14,3 +14,7 @@ Cel: student rozdziela obserwację, relację, kontekst i lukę. Nie ocenia zdrow
 | KH6 | Nie wywoływać objawów. |
 
 Po 1 punkcie za rozpoznanie błędu i uzasadnienie, maks. 12. Błędy krytyczne: opóźnianie pomocy, prowokowanie objawów, nieuprawnione rozpoznanie. Punktacja stanowi jedynie dydaktyczną informację zwrotną. Recenzja kliniczna otwarta.
+
+## Stacje D i E – klucz i informacja zwrotna
+
+Oceniaj rozdzielenie czasu zdarzenia od czasu zapisu, zachowanie źródła oraz jasne ograniczenie wniosku. KH7: poprawne dwa czasy; KH8: przybliżony okres; KH9: ocena niemożliwa w danych warunkach; KH10: brak pomiaru, nie wyliczać; KH11: natychmiastowa pomoc w rzeczywistej sytuacji; KH12: korekta rodzaju informacji i potwierdzenie zrozumienia. Po 1 pkt za każdy poprawny element i 1 za uzasadnienie, maks. 12 dodatkowych punktów. Nie zmieniaj kryteriów wcześniej zapisanego ćwiczenia. Błędy alarmowe wymagają omówienia niezależnie od punktacji. Zaliczenie nie jest kwalifikacją do badania pacjenta.
