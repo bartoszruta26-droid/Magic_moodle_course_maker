@@ -982,6 +982,23 @@ Najważniejsze zasady:
 
 Rzetelne badanie nie polega na mechanicznym odtworzeniu listy prób. Polega na dostrzeżeniu zagrożenia, rozumieniu anatomii i fizjologii, uczciwym opisie niepewności oraz wyborze działania, które w danej sytuacji najlepiej chroni życie i zdrowie pacjentki.
 
+### 26.1. Warsztat dokumentacji: czas po porodzie i aktualna zmiana objawu
+
+Na podstawie materiału [CDC Hear Her: objawy alarmowe](https://www.cdc.gov/hearher/maternal-warning-signs/index.html) (EN) i [NICE NG133, zalecenie 1.1.1](https://www.nice.org.uk/guidance/ng133/chapter/Recommendations#symptoms-of-pre-eclampsia) (EN), zweryfikowanych 27.12.2026, odróżnij kontekst ciąży/porodu od czasu wystąpienia objawu i aktualnej sytuacji. CDC kieruje informacje o alarmach również do osób w roku po porodzie. Nie oznacza to, że cały rok jest położniczym połogiem ani że każda dolegliwość ma przyczynę związaną z ciążą. NICE wskazuje potrzebę natychmiastowej konsultacji przy objawach sugerujących stan przedrzucawkowy, m.in. ciężkim bólu głowy i zmianach widzenia. W realnej sytuacji alarmowej nie opóźniaj pomocy dla uzupełnienia formularza; przy zagrożeniu życia 112/999.
+
+| Karta | Fikcyjna informacja | Weryfikacja zapisu |
+|---|---|---|
+| CP1 | Poród 12 dni temu, czas początku nowych dolegliwości nieustalony. | Zapisz dwa odrębne pola; nie zakładaj początku w dniu porodu. |
+| CP2 | Osoba zgłasza nagły ciężki ból głowy po wcześniejszym wypisie. | Poprzedni wypis nie rozstrzyga nowej sytuacji; pilna pomoc. |
+| CP3 | W dokumentacji przedporodowej nie było zaburzeń widzenia, teraz zgłoszono zmianę. | Zachowaj chronologię; wcześniejszy brak objawu nie jest aktualnym wynikiem. |
+| CP4 | Zgłoszenie 5 miesięcy po porodzie. | Zapisz okres od porodu; nie nazywaj go automatycznie połogiem. |
+| CP5 | Wpis zawiera przybliżony czas zgłaszany przez osobę, bez pomiaru. | Oznacz źródło i niepewność czasu, bez fałszywej precyzji. |
+| CP6 | Kontakt z zespołem zaplanowano, nie potwierdzono przyjęcia informacji. | Oddziel plan od faktycznego przekazania; przy alarmie nie czekaj na zapis. |
+
+Przygotuj czteropolową kartę: kontekst ciąży/porodu, początek objawu, zmiana względem poprzedniego zapisu, potwierdzenie komunikacji i odpowiedzialności. Nie wykonujemy badań pacjentki ani nie rozpoznajemy choroby na podstawie tych kart. Kryterium: prawidłowe oznaczenie niepewności, aktualnego alarmu i zakresu odpowiedzialności.
+
+**[Interaktywny H5P do pilotażu](h5p/10_07_cztery_pola_kontekstu_ciazowego.h5p)**: cztery hotspoty, cztery wybierane etapy infografiki, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z objaśnieniem. Alternatywa tekstowa: tabela CP1–6. Pakiet content-only, zależności w manifeście; bez testu Moodle, bez symulacji klinicznego badania. Materiał do recenzji neurologa i położnika.
+
 ## 27. Bibliografia i źródła
 
 Poniższe źródła dobrano z uwzględnieniem wytycznych krajowych i międzynarodowych, organizacji naukowych, publikacji recenzowanych oraz materiałów instytucjonalnych. W razie rozbieżności należy sprawdzić najnowszą wersję dokumentu, lokalny protokół i zakres obowiązujących uprawnień.
