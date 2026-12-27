@@ -56,11 +56,40 @@ Alternatywa tekstowa: godność jest punktem wyjścia, opisujemy zachowanie i po
 
 Ocena dydaktyczna: po dwa punkty za sześć kart i cztery za rachunek wraz z jego ograniczeniem, cztery za komunikat z pracowni A. Nie oceniamy religijności ani prywatnych opowieści dzieci. [Amoris laetitia, 260–267](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html) [4] służy dalszej refleksji nad wychowaniem do odpowiedzialnego korzystania z wolności, nie nad drobiazgowym kontrolowaniem dziecka.
 
+## 6. Pracownia D. Wymagania, które służą osobie
+
+W [Amoris laetitia, 268–271][5] wychowanie do odpowiedzialności rozpatruje się w kontekście rozwoju: napomnienie nie powinno być sposobem na odreagowanie złości dorosłego, a wymaganie powinno pozostawać proporcjonalne i pomagać dojrzewać. To perspektywa moralna, a nie gotowa instrukcja stosowania kar. Nie wyprowadza się z niej prawa dorosłego do naruszania granic, prywatności lub bezpieczeństwa dziecka. W praktyce katechetycznej osoba prowadząca powinna odróżniać treść wymagania od sposobu, w jaki je komunikuje, oraz od czasowych trudności dziecka. Nie ocenia się wartości osoby poprzez stopień podporządkowania.
+
+### Stacja D1. Dwie odpowiedzi na ten sam problem
+
+W fikcyjnej grupie uczestnik nie oddaje w terminie pracy plastycznej. Jeden modelowy dorosły odnosi się do faktu, inni przypisują dziecku złą wolę, chociaż nie znają przyczyny. Kursant zapisuje alternatywną odpowiedź: „Praca nie została jeszcze oddana. Sprawdźmy, czy instrukcja była jasna i czy potrzebujesz pomocy”. W dalszej rozmowie rozważa sposób osiągnięcia celu, można np. umożliwić inną formę wykonania zadania. Nie ma wymogu ujawniania historii rodzinnej przed grupą. W ocenie rozdzielamy odpowiedzialność za zadanie, wsparcie potrzebne do jego realizacji i godność osoby, która pozostaje bezwarunkowa.
+
+### Stacja D2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| GD7 | Prowadzący uznaje każde niezrozumienie polecenia za nieposłuszeństwo. | Ustalić jasność przekazu, nie przypisywać intencji bez podstaw. |
+| GD8 | Za opóźnienie żąda publicznego wyjawienia spraw rodzinnych. | Chronić prywatność; rozmawiać o zadaniu, nie o osobistych sekretach. |
+| GD9 | Wymaganie zostaje podwyższone wyłącznie dlatego, że dorosły jest rozgniewany. | Oddzielić emocję od proporcji wymagania; nie stosować odwetowych działań. |
+| GD10 | Dziecko proponuje rozwiązanie inne niż oczekiwał prowadzący. | Wysłuchać uzasadnienia i sprawdzić, czy realizuje wspólny cel. |
+| GD11 | W klasie dziecko milczy podczas dyskusji. | Nie zmuszać do publicznego wyrażania poglądu; zapewnić możliwość udziału. |
+| GD12 | Uczestnik potrzebuje dłuższego czasu na przeczytanie tekstu. | Zapewnić czas i dostępność bez poniżania, zachować wspólny cel edukacyjny. |
+
+### Stacja D3. Głos dziecka i odpowiedzialność dorosłego
+
+[Komitet Praw Dziecka, komentarz ogólny nr 12][6] rozwija znaczenie art. 12 konwencji, w tym swobodę wypowiedzi dziecka i dostosowanie wysłuchania do sytuacji. W warsztacie kursant tworzy dwa zdania: zaproszenie do przedstawienia dobrowolnej opinii oraz informację, jak zostanie ona uwzględniona. Nie obiecuje akceptacji każdego postulatu, lecz wyjaśnia, że decyzja nie zależy od obowiązku zadowolenia osoby dorosłej. W rzeczywistej sytuacji krzywdy obowiązują właściwe zasady ochrony, nie przymus rozmowy grupowej.
+
+[5]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=84
+[6]: https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=U4S%2BWnIP9Qcpbg%2BBJWa6lI%2FnGkOPNJnxrtOdOLdhGOOzh8J4%2FTtBg4reaHEc3P1z9dtWMNvC7YtLe7EN34Mcyw%3D%3D
+
 ## Źródła
 
 1. Katechizm Kościoła Katolickiego. [Godność osoby ludzkiej, nr 1700](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one.html), EN.
 2. Katechizm Kościoła Katolickiego. [Obowiązki członków rodziny, nr 2221–2223](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_4/iii_the_duties_of_family_members.html), EN.
 3. ONZ/OHCHR. [Convention on the Rights of the Child, art. 2, 3, 5, 12, 19](https://www.ohchr.org/sites/default/files/crc.pdf), EN.
 4. Franciszek. [Amoris laetitia, nr 260–267](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.html), PL.
+
+5. Franciszek. [Amoris laetitia, nr 268–271](https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20160319_amoris-laetitia.pdf#page=84), PL.
+6. Komitet Praw Dziecka ONZ. [General Comment No. 12, The right of the child to be heard](https://docstore.ohchr.org/SelfServices/FilesHandler.ashx?enc=U4S%2BWnIP9Qcpbg%2BBJWa6lI%2FnGkOPNJnxrtOdOLdhGOOzh8J4%2FTtBg4reaHEc3P1z9dtWMNvC7YtLe7EN34Mcyw%3D%3D), 2009, EN.
 
 Odczytano 27.12.2026; odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
