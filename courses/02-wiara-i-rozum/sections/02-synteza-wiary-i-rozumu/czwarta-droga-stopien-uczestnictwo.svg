@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="500" viewBox="0 0 900 500" role="img" aria-labelledby="title desc">
+<title id="title">Czwarta droga — od stopnia do uczestnictwa</title>
+<desc id="desc">Cztery karty: A porównanie 4,6,9; B wspólny wzorzec pomiaru bez sprawstwa; C pytanie o zależne posiadanie doskonałości, przesłanka do uzasadnienia; D analogia nie oznacza identyczności.</desc>
+<rect width="900" height="500" fill="#f3f6fa"/>
+<text x="35" y="46" font-family="sans-serif" font-size="29" font-weight="bold" fill="#172f47">Stopień, wzorzec i uczestnictwo</text>
+<g font-family="sans-serif" fill="#172f47" font-size="20">
+<rect x="30" y="70" width="410" height="170" rx="14" fill="#dbeafe"/>
+<text x="50" y="103" font-weight="bold">A · Porównanie</text>
+<rect x="90" y="178" width="45" height="32" fill="#507fac"/>
+<rect x="180" y="162" width="45" height="48" fill="#507fac"/>
+<rect x="270" y="138" width="45" height="72" fill="#507fac"/>
+<text x="100" y="170">4</text><text x="190" y="154">6</text><text x="280" y="130">9</text>
+<rect x="460" y="70" width="410" height="170" rx="14" fill="#fef3c7"/>
+<text x="480" y="103" font-weight="bold">B · Wzorzec</text>
+<rect x="510" y="134" width="310" height="35" rx="4" fill="#fff" stroke="#516578"/>
+<path d="M530 134v18m32-18v18m32-18v18m32-18v18m32-18v18m32-18v18m32-18v18m32-18v18" stroke="#516578" stroke-width="2"/>
+<text x="480" y="210" font-size="17">Jednostka nie tworzy własności.</text>
+<rect x="30" y="260" width="410" height="170" rx="14" fill="#dcfce7"/>
+<text x="50" y="298" font-weight="bold">C · Uczestnictwo</text>
+<text x="60" y="341">Zależne posiadanie doskonałości?</text>
+<text x="60" y="381" font-size="17">Przesłanka metafizyczna do uzasadnienia.</text>
+<rect x="460" y="260" width="410" height="170" rx="14" fill="#ede9fe"/>
+<text x="480" y="298" font-weight="bold">D · Granica analogii</text>
+<text x="495" y="341">Podobieństwo ≠ identyczność</text>
+<text x="495" y="381" font-size="17">Przykład nie jest dowodem metafizycznym.</text>
+<text x="35" y="476" font-size="17">Autorski diagram dydaktyczny. Nie służy klasyfikacji osób.</text>
+</g>
+</svg>

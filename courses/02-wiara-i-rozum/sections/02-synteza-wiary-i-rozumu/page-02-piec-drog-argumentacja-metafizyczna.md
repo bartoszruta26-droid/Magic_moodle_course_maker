@@ -56,6 +56,76 @@ Mówimy, że jedno wyjaśnienie jest trafniejsze niż inne, jedna czynność jes
 
 Trzeba oddzielić porównywanie wartości od tezy, że porównywalne doskonałości mają jedną ostateczną podstawę. Liczby całkowite można uporządkować, lecz nie mają największego elementu. To przykład obalający ogólnik „każda skala porównawcza musi mieć maksimum”. Nie rozstrzyga samodzielnie argumentu Tomasza, ponieważ dotyczy innego rodzaju własności. Aby wykazać, że czwarta droga działa, trzeba uzasadnić jej szczególną metafizyczną przesłankę o dobru, prawdzie i bycie.
 
+#### 2.4.1. 🔍 Czwarta droga: stopień, przyczyna i uczestnictwo
+
+**Cele uzupełniające.** Po tym warsztacie potrafisz rozróżnić maksimum w skończonym zbiorze, wzorzec służący do rozpoznania właściwości oraz podstawę, dzięki której właściwość miałaby przysługiwać wielu rzeczom. Zdołasz wskazać przesłankę charakterystyczną dla Tomaszowej metafizyki uczestnictwa, nie utożsamiając jej ze zwykłą skalą liczbową. Wszystkie przykłady są fikcyjnymi modelami filozoficznymi, a nie klasyfikacją wartości osób. Nie jest wymagana akceptacja teizmu, ateizmu ani żadnego konkretnego wyznania.
+
+**Trzy różne pytania.** Jeśli w bibliotece stoją trzy regały i jeden ma największą wysokość, możemy ustalić maksimum wysokości w tej grupie. Odpowiedź nie mówi, skąd pochodzi wysokość pozostałych regałów, czy istniał wspólny projekt i czy maksymalnie wysoki regał jest przyczyną właściwości dwóch niższych. Wzorzec metra użyty do porównań z kolei nie powoduje powstania poszczególnych długości. Możemy przyjąć wzorzec niezależnie od tego, kto, kiedy i jak wytworzył dany regał. Pytanie o przyczynowe wyjaśnienie przysługiwania właściwości wymaga innego rodzaju przesłanki.
+
+W metafizycznej interpretacji czwartej drogi stopnie dobra, prawdziwości czy doskonałości odnoszą się do zagadnienia bytu. Nie mamy na myśli każdego mierzalnego parametru. Tomasz w ST I, q. 2, a. 3 posługuje się przykładem ciepła i przywołuje związek maksimum z przyczyną w danym porządku. Nie należy przemilczać tego fragmentu ani zamieniać go w nowoczesne twierdzenie fizyczne. O ile ilustracja może pomagać rozpoznać intencję argumentu, o tyle współczesna rekonstrukcja wymaga wyjaśnienia, dlaczego mowa jest o szczególnych właściwościach bytu, a nie o dowolnych stopniowalnych cechach.
+
+Rozwinięcie idei uczestnictwa znajdziemy w ST I, q. 44, a. 1. Tomasz argumentuje tam, że byty inne niż Bóg nie są samoistnym istnieniem, lecz posiadają istnienie w sposób zależny; odnosi ten wniosek do wcześniejszego rozumowania o prostocie i jedności Boga. Jest to teza metafizyczna, a nie wniosek z porządkowania listy wyników. Odróżnijmy **uczestnictwo** od fizycznego podziału jednego przedmiotu na kawałki: w ujęciu Akwinaty rzecz posiada określoną doskonałość na sposób właściwy jej naturze. Nie jest ona fragmentem Boga. ST I, q. 6, a. 4 wspiera to rozróżnienie: czym innym jest dobroć jako własna doskonałość stworzenia, czym innym pytanie o pierwszą podstawę dobra. Według Tomasza zależność od pierwszej przyczyny nie unieważnia własnej doskonałości stworzenia.
+
+W ST I, q. 4, a. 3 związek podobieństwa w ramach wspólnego gatunku lub rodzaju zostaje odróżniony od podobieństwa analogicznego do pierwszej przyczyny. W q. 6, a. 2 najwyższe dobro nie jest pozycją na jednej skali, na której wszystkie składniki są tego samego rodzaju. Współczesny uczeń powinien dostrzec, że te teksty nie są niezależnymi danymi empirycznymi potwierdzającymi czwartą drogę. Dostarczają kontekstu dla jej interpretacji w systemie Tomasza. Nie można przyjąć całego systemu w przesłankach, a następnie przedstawiać go jako rozstrzygnięcie osiągnięte bez tych przesłanek.
+
+| Element | Pytanie | Ranga w argumentacji |
+|---|---|---|
+| Stopień | Czy rzeczy różnią się pod określonym względem? | Punkt wyjścia |
+| Wzorzec | Jak ustalamy sens porównania? | Relacja poznawcza |
+| Uczestnictwo | Czy posiadana doskonałość jest zależna? | Teza wymagająca uzasadnienia metafizycznego |
+| Pierwsza podstawa | Co wyjaśnia zależne posiadanie doskonałości? | Kierunek wnioskowania |
+| Analogia | Czy podobieństwo oznacza ten sam rodzaj? | Ograniczenie języka |
+
+**Nauczanie katolickie i interpretacja:** KKK 41–43, [oficjalny tekst](https://www.vatican.va/content/catechism/en/part_one/section_one/chapter_one/iv_how_can_we_speak_about_god.html), ujmuje podobieństwo stworzeń do Boga, zarazem zastrzegając transcendencję Boga i ograniczenia ludzkiego sposobu mówienia. Jest to kontekst doktrynalny, nie nakaz akceptowania konkretnej współczesnej rekonstrukcji czwartej drogi jako jedynej możliwej argumentacji filozoficznej. W naszych zadaniach odróżniamy: źródło Tomaszowe, sformułowanie katechizmowe, komentarz interpretatora i własny wniosek uczestnika.
+
+```mermaid
+flowchart LR
+ A["📏 Porównanie stopni"] --> B["Pytanie o szczególną doskonałość"]
+ B --> C["Przesłanka o uczestnictwie — do uzasadnienia"]
+ C --> D["Wniosek o podstawie — w ramach argumentu"]
+ A --> E["Samo maksimum liczbowe nie wystarcza"]
+```
+
+**Tekstowy odpowiednik:** od porównania można przejść do pytania o szczególną doskonałość. Dopiero uzasadniona teza o zależnym jej posiadaniu pozwala rozważyć wniosek o podstawie. Samo maksimum liczb nie ustanawia przyczyny.
+
+![Cztery karty: stopień, wzorzec, uczestnictwo i granica analogii](czwarta-droga-stopien-uczestnictwo.svg)
+
+**Rozwiązany przykład W — trzy eksponaty.** Fikcyjna wystawa zawiera trzy wykonane z kartonu modele figur o wysokości 4, 6 i 9 kratek. Maksimum wynosi 9, a wspólna jednostka pomiaru to kratka. Kurator mówi, że 9-kratkowy model jest przyczyną wysokości pozostałych. Na kartach pochodzenia widnieje jednak: figura A powstała według szablonu S1, B według S2, C według S3. Wniosek kuratora nie wynika ani z wysokości, ani z danych o pochodzeniu. Można zarazem pytać, dlaczego każda figura ma określone własności. To inne pytanie niż wybór największej.
+
+Sporządźmy cztery zdania: (1) zaobserwowano trzy różne wysokości, (2) przyjęto kratkę jako wspólną jednostkę, (3) poszczególne wysokości mogą mieć swoje konkretne uwarunkowania, (4) jeśli rozważamy doskonałość bytu, potrzebna jest dodatkowa przesłanka dotycząca zależnego jej posiadania. Zdanie czwarte nie wynika wprost z pierwszych trzech, a przykład kartonu nie dowodzi metafizyki. Pomaga odróżnić poziomy pytań. Również odrzucenie wniosku kuratora nie obala tezy Tomasza, ponieważ kurator zastąpił tę tezę inną.
+
+**Stacja A — maksimum a podstawa.** Trzy fikcyjne zestawy kart liczą odpowiednio: A 8, B 12, C 15. Każdy ma odrębne oznaczenie wykonawcy. (1) Wskaż lokalne maksimum. (2) Jak zmieniłoby się maksimum po dodaniu zestawu D liczącego 18 kart? (3) Czy z tej zmiany wynika, że D spowodował istnienie poprzednio przygotowanych kart? (4) Sformułuj życzliwy zarzut skierowany do twierdzenia „największy zbiór jest podstawą każdego mniejszego”, bez sugerowania wrogości wobec Tomasza.
+
+**Stacja B — trzy relacje.** W fikcyjnej pracowni dwie kopie wzoru oznaczono jako zgodne z wzorcem K pod jednym względem. Trzecia ma ten sam kontur i inny materiał. Wzorzec K nie jest ich wykonawcą: przygotowano go dopiero do porównań. (1) Wskaż relację poznawczą. (2) Czy różnica materiału wyklucza podobieństwo konturu? (3) Czy zgodność konturu dowodzi tożsamości przedmiotów? (4) W odniesieniu do ST I, q. 4, a. 3 wyjaśnij, dlaczego analogicznego podobieństwa do pierwszej przyczyny nie można traktować jako identyczności gatunkowej z Bogiem.
+
+**Stacja C — przesłanka, której jeszcze nie wykazano.** Fikcyjna karta polemiczna zawiera zdanie „obserwujemy stopnie dobra; każdy stopień musi być matematycznym ułamkiem jakiejś całości; zatem wszelkie stworzenia są kawałkami Boga”. (1) Oddziel obserwację, przesłankę pomostową oraz wniosek. (2) Wskaż, której przesłanki nie zawiera sama obserwacja. (3) Odwołaj się do ST I, q. 6, a. 4 i q. 44, a. 1: czy utożsamienie uczestnictwa z kawałkiem jest trafne? (4) Ułóż alternatywną, warunkową rekonstrukcję argumentu, pozostawiając przesłankę o uczestnictwie do dyskusji.
+
+**Stacja D — uczciwa ocena cudzej interpretacji.** Wymyśleni rozmówcy: Lena mówi, że czwarta droga wymaga przyjęcia określonej metafizyki uczestnictwa; Omar przyjmuje nauczanie KKK, ale pyta o argumentację filozoficzną; Sara uznaje istnienie stopni, lecz kwestionuje zasadę przejścia do pierwszej przyczyny. (1) Odtwórz każdą wypowiedź bez wartościowania osoby. (2) Wskaż, kto rozpoznaje przesłankę, kto oddziela doktrynę i argumentację, kto formułuje zarzut. (3) Zaproponuj Sarze pytanie o przedmiot sporu zamiast nakazu zmiany przekonań. (4) Przygotuj krótkie podsumowanie, które wyjaśnia, dlaczego nikt nie musi deklarować osobistego wyznania wiary lub niewiary w celu wykonania ćwiczenia.
+
+**Klucz z uzasadnieniem.** A: lokalne maksimum wynosi 15, po dodaniu D wynosi 18. Zmiana składu zbioru zmienia maksimum, nie dowodzi przyczynowej zależności między elementami. Można zapytać: „Jakiego rodzaju własności, poza liczbową wielkością, dotyczyć miałaby przesłanka łącząca stopnie z przyczyną?”. To krytyka dokładnego przejścia, nie osoby.
+
+B: K służy porównywaniu; fakt, że powstał później i nie jest wykonawcą, nie odbiera mu tej funkcji. Dwa materiały mogą mieć jednakowy kontur. Podobieństwo w jednym aspekcie nie jest pełną tożsamością. W ST I, q. 4, a. 3 analogia dotyczy podobieństwa, którego nie sprowadza się do wspólnego gatunku. Kartonowe przykłady nie odtwarzają tego metafizycznego stosunku w pełni, lecz pozwalają odróżnić rodzaje porównań.
+
+C: przesłanka matematycznego podziału została dodana do obserwacji i nie wynika z niej. Akwinata nie przedstawia stworzeń jako fizycznych części pierwszej przyczyny. Wersja warunkowa: „Jeśli byty posiadają określone doskonałości w sposób zależny i jeśli ten rodzaj uczestnictwa wymaga pierwszej podstawy, można argumentować w kierunku takiej podstawy”. Jest to dydaktyczna rekonstrukcja, a nie dosłowny tekst Tomasza. Dyskusji podlega zarówno odniesienie pojęcia uczestnictwa do obserwowanych własności, jak i zasada przyczynowa.
+
+D: Lena rozpoznaje znaczenie przesłanki; Omar oddziela dwa sposoby uzasadniania; Sara wskazuje sporne przejście. Wszyscy mogą uczestniczyć w tej samej analizie bez uzgadniania końcowej oceny. Pytanie do Sary: „Czy kwestionujesz zastosowanie pojęcia uczestnictwa do doskonałości, czy zasadę przejścia od zależnego posiadania doskonałości do pierwszej podstawy?”. Odpowiedź na takie pytanie może być otwarta, krytyczna i dobrze uzasadniona. Nie sprawdzamy osobistej religijności.
+
+**Rubryka samooceny:** rozróżniam maksimum i przyczynę; zachowuję różnicę wzorca i podstawy; wskazuję dokładną przesłankę do dyskusji; rozumiem ograniczenia analogii; uczciwie odtwarzam polemikę. Przy każdym kryterium oznacz „potrafię z własnym przykładem”, „potrzebuję jednego przykładu” lub „wracam do tekstu źródłowego”. Nie punktujemy przekonań.
+
+**Interakcja wizualna — NIEOPERACYJNA SPECYFIKACJA H5P**, ponieważ nie zweryfikowano zgodnego bogatego formatu lokalnego (QuestionSet nie zastępuje prezentacji). Zapisano realny autorski [GIF czterech faz](czwarta-droga-stopien-uczestnictwo.gif), cztery klatki po 1,8 s bez pętli, oraz statyczny SVG z opisem. GIF nie zawiera interakcji. Poniższe pięć ekranów jest projektem do późniejszego wdrożenia, nie działającym H5P:
+
+| Ekran | Działanie i feedback |
+|---|---|
+| 1. Stopień | Wybierz 15 jako maksimum w A–C. Poprawnie: to maksimum lokalne; błędnie: ponownie policz karty. |
+| 2. Wzorzec | Wskaż rolę K. Poprawnie: porównanie; błędnie: K nie wykonał kopii. |
+| 3. Uczestnictwo | Oddziel przesłankę metafizyczną od pomiaru. Poprawnie: wymaga osobnego uzasadnienia; błędnie: liczby jej nie dowodzą. |
+| 4. Analogia | Odrzuć utożsamienie podobieństwa z tożsamością. Feedback: cecha wspólna nie jest całą tożsamością. |
+| 5. Wniosek | Zapisz własne pytanie do spornej przesłanki; feedback modelowy z klucza C/D, bez oceny wiary. |
+
+Nawigacja przewidziana również poprzez przyciski klawiaturowe; odbiorca może zrezygnować z animacji i zastosować tabelę oraz pełny klucz. Wszystkie diagramy są autorskie, nie ma muzyki ani reprodukcji cudzych ilustracji. Nie sprawdzano renderu Moodle.
+
+**Źródła uzupełnienia (zweryfikowane odnośniki 27.12.2026):** ST I [q. 4](https://www.newadvent.org/summa/1004.htm), a. 3; [q. 6](https://www.newadvent.org/summa/1006.htm), a. 2 i 4; [q. 44](https://www.newadvent.org/summa/1044.htm), a. 1, przekład angielski dostępny w New Advent. KKK 41–43 jak wyżej. Publiczne multimedia: [Why is the Fourth Way the LEAST Popular of St. Thomas' Five Ways?](https://www.youtube.com/watch?v=ufmYWfGTLus), Thomistic Institute, EN, około 2023; [The Fourth Way: If You're the Tallest, You're Also a Cause!](https://www.youtube.com/watch?v=EJ0RAhsNDJM), Thomistic Institute, EN, około 2023; [El argumento de la participación — materiał o czwartej drodze](https://www.youtube.com/watch?v=0BZmbgadNOk), materiał ES wskazany w [przewodniku Universidad de Navarra 2026–27](https://asignatura.unav.edu/TEODIC-01061-2627.pdf#page=5), autor i data filmu niepotwierdzeni osobno. Są to materiały interpretacyjne, nie rozstrzygnięcie pluralistycznej debaty. Metadane sprawdzono, nie odtwarzano nagrań ani nie potwierdzano licencji i napisów — tylko odsyłacze.
+
 ### Droga piąta: od uporządkowania działania do inteligentnej podstawy
 
 Rzeczy pozbawione poznania działają w sposób regularny, osiągając określone skutki. Tomasz odwołuje się do ukierunkowania działania naturalnego, a nie jedynie do niezwykłych wyjątków. Zadaje pytanie o podstawę porządku, który ukazuje się w działaniu rzeczy. Przechodzi do inteligentnego źródła tego ukierunkowania.
