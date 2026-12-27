@@ -95,6 +95,47 @@ Podsumowanie [NCCIH dotyczące tai chi](https://www.nccih.nih.gov/health/tai-chi
 
 **[H5P — cztery pola krytycznego odczytu programu psychofizycznego](h5p/46_01_cztery_pola_oceny_programu.h5p)**: klikana infografika, cztery wybierane etapy pojęciowe, autorski GIF 4 klatki/3,2 s bez zapętlenia, trzy decyzje z indywidualnym wyjaśnieniem. Alternatywa tekstowa: tabela porównawcza i PS1–6. Pakiet content-only wymaga bibliotek z manifestu; próba importu, dostępności i odtwarzania Moodle pozostaje otwarta. Warunek zaliczenia ćwiczenia to poprawne rozróżnienie programu, populacji, wyniku i granic wniosku, a nie kwalifikowanie ludzi do aktywności.
 
+## 7.2. Pracownia E — grupa porównawcza i brakujące wyniki
+
+[NCCIH: Yoga for Pain: What the Science Says](https://www.nccih.nih.gov/health/providers/digest/yoga-for-pain-science/) [6] omawia m.in. przegląd Cochrane z 2022 r. dotyczący przewlekłego bólu dolnego odcinka pleców. Zestawienie jogi z brakiem ćwiczeń nie jest tym samym co zestawienie z inną aktywnością. Mała różnica średnia nie musi być ważna dla osoby badanej. Nie uzasadnia to zalecenia konkretnego rodzaju ćwiczeń ani rezygnacji z leczenia. W warsztacie oceniamy sposób prezentowania wyników oraz granic wniosku. Nie opisujemy rzeczywistych uczestników, nie wykonujemy ćwiczeń i nie zmieniamy leczenia.
+
+### Stacja E1. Porównanie różnych pytań badawczych
+
+W fikcyjnym przeglądzie zapisano trzy pytania:
+
+| Pytanie | Porównanie | Wynik do podania |
+|---|---|---|
+| A | Program grupowy wobec braku dodatkowego programu | Różnica w ustalonym wyniku po takim samym czasie. |
+| B | Program grupowy wobec innej dostosowanej aktywności | Różnica między dwiema aktywnościami, nie względem bezczynności. |
+| C | Program grupowy dołączony do zwykłej opieki wobec samej opieki | Różnica związana z dodaniem programu w danym modelu. |
+
+Zadanie: uporządkuj trzy zdania reklamowe, w których pomylono punkty odniesienia. „Lepszy niż brak dodatkowego programu” nie oznacza „lepszy niż wszystkie inne zajęcia”. „Skuteczny jako uzupełnienie opieki” nie oznacza „skuteczny zamiast opieki”. „Nie wykazano różnicy” nie oznacza automatycznie udowodnionej równoważności. Podaj jedno pytanie o precyzję oszacowania, jedno o ważność wyniku dla osoby i jedno o możliwość przeniesienia dowodu do innego programu. [Cochrane Handbook, rozdział 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15) [7] przy omawianiu interpretacji wyników wskazuje na znaczenie kontekstu, pewności dowodów i wielkości efektu.
+
+### Stacja E2. Uczestnictwo, brak wyniku i granice modelu
+
+Przyjmij, że 20 fikcyjnych osób przydzielono do programu A, a 20 do porównania B. W grupie A zebrano wynik od 15 osób, z których 12 spełniło umowne kryterium poprawy. W grupie B wynik odnotowano u 18 osób, z których 12 spełniło to samo kryterium. Nie znamy przyczyn braków.
+
+| Pole | A | B |
+|---|---:|---:|
+| Przydzielono | 20 | 20 |
+| Dostępny wynik | 15 | 18 |
+| Umowna poprawa wśród dostępnych | 12 | 12 |
+| Brak wyniku | 5 | 2 |
+| Odsetek poprawy wśród dostępnych | 80,0% | 66,7% |
+
+Jeżeli zaznaczyć dwa skrajne, czysto arytmetyczne scenariusze dotyczące braków (żadna lub wszystkie osoby z brakującym wynikiem osiągnęły kryterium), udział w całej grupie A mieści się między 12/20 = 60% i 17/20 = 85%, a w B między 12/20 = 60% i 14/20 = 70%. To nie są przedziały ufności ani dowód skuteczności; ilustrują jedynie możliwy wpływ braków na prosty odsetek. Nie dopisujemy brakujących danych jako realnych wartości. [Cochrane Handbook, rozdział 8, §8.5](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08) [8] omawia ryzyko błędu związane z brakami, których przyczyny i zależności wymagają analizy.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| PE1 | Program porównano z brakiem ćwiczeń, ale ogłoszono przewagę nad rehabilitacją. | Nie zmieniać komparatora w opisie. |
+| PE2 | Odsetek 80% nazwano wynikiem wszystkich przydzielonych do A. | Wskazać rzeczywisty mianownik oraz braki. |
+| PE3 | Pięć nieobecnych odpowiedzi uznano za potwierdzony brak poprawy. | Brak wyniku nie jest obserwowanym niepowodzeniem. |
+| PE4 | Granice scenariusza 60–85% nazwano przedziałem ufności. | Rozróżnić scenariusze i niepewność statystyczną. |
+| PE5 | Za poprawę funkcji uznano samą obecność na zajęciach. | Odróżnić udział od wyniku funkcjonalnego. |
+| PE6 | Nieznane przyczyny rezygnacji opisano jako brak motywacji. | Nie przypisywać przyczyny bez danych, szanować decyzje. |
+
+Punktuj poprawne rozróżnienie komparatora, mianowników i ograniczeń wniosku. Zachowany H5P utrwala podstawowe pola oceny programu; powyższe zadania rozszerzają krytyczną analizę dowodów. Nie stosujemy obliczeń do decyzji o leczeniu ani o zdolności uczestnika do ćwiczeń.
+
 ## 8. Bibliografia (Vancouver)
 
 1. WHO. Physical activity. [Zalecenia populacyjne](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity).
@@ -103,5 +144,9 @@ Podsumowanie [NCCIH dotyczące tai chi](https://www.nccih.nih.gov/health/tai-chi
 4. NCCIH. Yoga: Effectiveness and Safety. [Ocena dowodów](https://www.nccih.nih.gov/health/yoga-effectiveness-and-safety).
 
 5. NCCIH. [Qigong: What You Need To Know](https://www.nccih.nih.gov/health/qigong-what-you-need-to-know), EN, dostęp 27.12.2026; źródła [2–4] odczytano ponownie. Odsyłacze bez reprodukcji grafik.
+
+6. NCCIH. [Yoga for Pain: What the Science Says](https://www.nccih.nih.gov/health/providers/digest/yoga-for-pain-science/), EN.
+7. Cochrane. [Handbook, rozdział 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15), wersja 6.5.1, EN.
+8. Cochrane. [Handbook, rozdział 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08), EN. Odsyłacze odczytano 27.12.2026; bez reprodukcji materiału.
 
 Materiał programu czteroletniego do niezależnej recenzji klinicznej i próby importu Moodle.
