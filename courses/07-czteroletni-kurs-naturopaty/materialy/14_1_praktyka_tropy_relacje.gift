@@ -1,0 +1,71 @@
+::NATU_FORM_14_01_TROPY_01::Pojemnik K oznacza zestaw kart T w polu obiegu. Jaki kod? {
+~D#W tym polu nie chodzi o sam pojemnik.
+=M#Przechowywanie i nazwa zawartości tworzą tu przyległość.
+~F#Instrukcja nie podaje podobieństwa.
+}
+
+::NATU_FORM_14_01_TROPY_02::K ma zieloną etykietę w inwentarzu pojemników. Jaki kod? {
+=D#Nazwa odnosi się do pojemnika.
+~M#Nie zastępuje nazwy zawartości.
+~S#Nie wskazano zastąpienia części i całości.
+}
+
+::NATU_FORM_14_01_TROPY_03::Katalog nazwany kompasem ułatwia szukanie. Co przeniesiono? {
+~Skalę geograficzną#Skala nie została potwierdzona.
+~Igłę urządzenia#To nie opis urządzenia.
+=Funkcję orientacji#Podano wyłącznie cechę wspólną.
+}
+
+::NATU_FORM_14_01_TROPY_04::Okładka oznacza cały album. Jaki kierunek? {
+~Całość do części#Kierunek został odwrócony.
+~Pojemnik do zawartości#Nie chodzi tu o osobne opakowanie.
+=Część do całości#Instrukcja określa element albumu.
+}
+
+::NATU_FORM_14_01_TROPY_05::Album oznacza wyłącznie okładkę w polu barwy. Jaki kod? {
+=S#Nazwa całości zastępuje część.
+~F#Nie chodzi o podobieństwo.
+~U#Pole wskazuje rozstrzygającą relację.
+}
+
+::NATU_FORM_14_01_TROPY_06::Pudełko niezależne od albumu oznacza jego zawartość. Jaki kod? {
+~S#Definicja wyklucza relację części.
+=M#Przechowywanie nie znaczy integralnej części.
+~F#Nie podano cechy podobieństwa.
+}
+
+::NATU_FORM_14_01_TROPY_07::K jest mostem, lecz bez kontekstu. Jaki zapis? {
+~Zawsze F#Forma zdania nie wystarcza.
+=U z możliwymi odczytaniami#Rodzaj i funkcja obiektu są nieznane.
+~Zawsze D#Może zachodzić przeniesienie.
+}
+
+::NATU_FORM_14_01_TROPY_08::Lista L powtarza niektóre oznaczenia, nazwana lustrem. Poprawny opis? {
+~Powtarza wszystkie#Rozszerza zakres.
+~Tworzy obraz optyczny#Dopisuje niepotwierdzoną cechę.
+=Powtarza niektóre oznaczenia#Zachowuje ograniczony zakres danych.
+}
+
+::NATU_FORM_14_01_TROPY_09::Nowa wersja formularza używa Korony jako nazwy folderu za zawartość. Co sprawdzić przy starej karcie? {
+=Wersję i pole karty#Kontekst wersji rozstrzyga znaczenie.
+~Zawsze wersję najnowszą#Nie znamy daty starej karty.
+~Tylko wielkość litery#Grafia sama nie wystarcza.
+}
+
+::NATU_FORM_14_01_TROPY_10::Notatka mówi zatwierdzono, rejestr potwierdza jedynie sporządzenie opisu. Co zrobić? {
+=Zapisać opis i brak potwierdzenia zatwierdzenia#Treść zdarzenia wymaga osobnego sprawdzenia.
+~Zamienić zatwierdzono na zaakceptowano#Synonim utrzymuje niepotwierdzony fakt.
+~Uznać zatwierdzenie po usunięciu tropu#Zmiana języka nie dowodzi zdarzenia.
+}
+
+::NATU_FORM_14_01_TROPY_11::Czy metonimia koniecznie oznacza fizyczną styczność? {
+~Tak, zawsze dotyk#Nie ogranicza się do kontaktu fizycznego.
+~Tak, zawsze podobieństwo#Podobieństwo jest podstawą innego typu przeniesienia.
+=Nie, może to być jawny związek katalogowy#Przyległość obejmuje związki pojęciowe i sytuacyjne.
+}
+
+::NATU_FORM_14_01_TROPY_12::Który zapis najlepiej chroni granicę interpretacji? {
+~Wyłącznie litera kodu#Nie uzasadnia wniosku.
+=Nazwa, cel, relacja, zakres i niewiadoma#Zachowuje przesłanki i ograniczenie.
+~Dowolny synonim bez kontekstu#Może utracić odniesienie i zakres.
+}
