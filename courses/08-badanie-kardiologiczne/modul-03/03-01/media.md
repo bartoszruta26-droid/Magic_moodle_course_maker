@@ -9,3 +9,4 @@
 - [AHRQ – SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html) – przeanalizuj strukturę przekazania i potwierdzenia zrozumienia w stacji E; nie symuluj badania.
 
 Odsyłacze EN zweryfikowane 27.12.2026. Bez kopiowania obcych filmów i grafik; licencje redystrybucyjne niepotwierdzone. Grafiki H5P własne, bez danych pacjentów.
+- [Pacjent.gov.pl – prawa każdego pacjenta](https://pacjent.gov.pl/prawa-kazdego-pacjenta-bez-dyskryminacji) (PL), [Accessible Information Standard](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/) (EN), [AHRQ Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) (EN) – odsyłacze do stacji F/G, sprawdzone 27.12.2026; bez kopiowania materiałów.

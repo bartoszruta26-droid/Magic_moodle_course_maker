@@ -46,7 +46,36 @@ Opis oglądania jest zapisem wybranych informacji w określonym momencie i warun
 
 W systemie TeamSTEPPS AHRQ [SBAR](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html) [5] służy uporządkowaniu komunikacji. Na potrzeby ćwiczenia wykorzystujemy uproszczone pola: bieżąca sytuacja, wcześniejszy kontekst, dostępne obserwacje i prośba o właściwą ocenę. Uczestnik nie nadaje rozpoznania ani nie podaje parametrów, których nie otrzymał. Ważny jest również odbiorca wiadomości oraz potwierdzenie, że informacja została zrozumiana. Nie ma potrzeby przekazywać nieistotnych danych prywatnych. W rzeczywistej sytuacji nagłej wezwanie pomocy ma pierwszeństwo przed uzupełnianiem formularza. Zobacz nowe stacje D i E.
 
-Przejdź do pięciu stacji oraz dwunastu kart w [pracowni](praktyka.md). Zachowaj neutralny język, szanuj intymność, dokumentuj fakty i luki. Nie odkładaj pilnej pomocy dla planowego badania.
+
+## 3.1.6. Dostępność informacji, granice zgody i sprostowanie zapisu
+
+W oglądaniu klinicznym osoba nie jest obiektem demonstracyjnym. Obecność w placówce, wcześniejsza rozmowa lub zgoda na jeden element postępowania nie stanowią automatycznego upoważnienia do innych działań. W materiałach kursowych nie wykonuje się żadnych oględzin uczestników. W realnej opiece profesjonalista ma obowiązek respektować intymność, godność i właściwy zakres zgody. [Pacjent.gov.pl](https://pacjent.gov.pl/prawa-kazdego-pacjenta-bez-dyskryminacji) [6] opisuje równe prawa pacjentów i respektowanie ich prywatności. Nie należy używać wyglądu osoby jako podstawy do oceny jej wiarygodności, preferencji czy możliwości zrozumienia informacji.
+
+Bariery komunikacyjne mogą zmienić dostępność relacji, ale nie wartość osoby. Jeżeli osoba wskazuje preferowany sposób kontaktu, należy odróżnić tę potrzebę od przypisywanego jej rozpoznania. Brytyjski [Accessible Information Standard](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/) [7] pokazuje organizacyjne znaczenie identyfikowania, zapisywania i aktualizowania potrzeb komunikacyjnych. To przykład dobrego projektowania komunikacji, nie przepis obowiązujący w Polsce. Właściwe uprawnienia do udostępniania informacji wynikają z lokalnych zasad.
+
+| Rodzaj zapisu | Odpowiednia granica |
+|---|---|
+| Osoba preferuje tekst zamiast rozmowy telefonicznej. | Zapisz potrzebę kontaktu, bez przypisywania przyczyny. |
+| Osoba prosi o wyjaśnienie skrótu w dokumentacji. | Przekaż pytanie właściwemu pracownikowi, nie testuj wiedzy osoby. |
+| Osoba zwraca uwagę na niedokładny opis jej wypowiedzi. | Zachowaj źródło sprostowania i właściwą procedurę korekty; nie zacieraj historii wpisu. |
+| Brak danych, czy informacja została odebrana. | Oznacz potwierdzenie jako nieuzyskane; nie utożsamiaj nadania z odebraniem. |
+
+### 3.1.7. Komunikacja zwrotna w modelowym przekazaniu
+
+AHRQ w narzędziu [Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) [8] opisuje zamknięcie pętli komunikacji: odbiorca odtwarza sens wiadomości, nadawca potwierdza lub koryguje. W kursie druga osoba nie ocenia zdrowia pacjenta, lecz zgodność odtworzonego komunikatu z fikcyjną kartą. Przy niezgodności uczestnik uściśla wiadomość, bez dopisywania parametrów. Przy pilnym zagrożeniu w realnej opiece wezwanie pomocy nie zależy od ukończenia ćwiczenia.
+
+```mermaid
+flowchart TD
+ A[Wiadomość modelowa] --> B[Odtworzenie sensu przez odbiorcę]
+ B --> C{Zgodność z treścią?}
+ C -->|Nie| D[Uściślenie informacji]
+ D --> B
+ C -->|Tak| E[Potwierdzenie przekazania]
+```
+
+Alternatywa tekstowa: odbiorca przedstawia własnymi słowami sens wiadomości; nadawca sprawdza jego zgodność z oryginałem i w razie potrzeby koryguje. Potwierdzenie odbioru nie oznacza rozpoznania ani wykonania dalszej czynności.
+
+Przejdź do siedmiu stacji oraz osiemnastu kart w [pracowni](praktyka.md). Zachowaj neutralny język, szanuj intymność, dokumentuj fakty i luki. Nie odkładaj pilnej pomocy dla planowego badania.
 
 ## Źródła
 
@@ -55,3 +84,6 @@ Przejdź do pięciu stacji oraz dwunastu kart w [pracowni](praktyka.md). Zachowa
 3. NHS. [Blue or grey skin or lips](https://www.nhs.uk/symptoms/blue-skin-or-lips-cyanosis/).
 4. Stanford Medicine 25. [Neck Vein Examination & Wave Forms](https://stanfordmedicine25.stanford.edu/the25/neck-exam-jugular-venous-pressure-measurement.html).
 5. AHRQ. [Tool: SBAR – TeamSTEPPS](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html), EN, odczyt 27.12.2026.
+6. Pacjent.gov.pl. [Prawa każdego pacjenta – bez dyskryminacji](https://pacjent.gov.pl/prawa-kazdego-pacjenta-bez-dyskryminacji), PL.
+7. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN.
+8. AHRQ. [Tool: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN. Odsyłacze 6–8 odczytano 27.12.2026.

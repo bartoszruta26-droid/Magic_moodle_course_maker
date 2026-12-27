@@ -2,7 +2,7 @@
 
 [Teoria](rozdzial.md) · [Klucz](prowadzacy.md) · [Media](media.md)
 
-Czas 45 minut. Wyłącznie karty modelowe, bez udziału rzeczywistych pacjentów i bez badań uczestników.
+Czas: dwie sesje po 45 minut (stacje A–E i F–G). Wyłącznie karty modelowe, bez udziału rzeczywistych pacjentów i bez badań uczestników.
 
 ## Stacja A. Obserwacja i relacja
 
@@ -45,3 +45,26 @@ Na podstawie sześciu kart przygotuj zwięzłe przekazanie. W przypadku alarmu n
 | KH12 | Odbiorca zamienia „osoba zgłasza” na „zmierzono”. | Poprawić treść i potwierdzić właściwe źródło informacji. |
 
 Przykład neutralnego przekazania: „W modelowym opisie o 9:00 odnotowano pozycję siedzącą. O 10:30 osoba podała trudności w typowych czynnościach od kilku dni. Dokładny początek oraz przyczyna nie są znane, nie podano wyników pomiaru. Potrzebna jest właściwa ocena”. Tego wzoru nie stosuje się zamiast natychmiastowego wezwania pomocy w stanie alarmowym.
+
+## Stacja F. Zapis preferencji i sprostowania
+
+Uczestnik otrzymuje trzy fikcyjne notatki. W pierwszej wybrana metoda komunikacji została oznaczona jako przyczyna kliniczna, w drugiej wnioskowano zgodę z obecności osoby, w trzeciej zakwestionowany opis zapisano ponownie bez wzmianki o rozbieżności. Zadanie polega na przygotowaniu aneksu, a nie usuwaniu oryginału. Nie wykonujemy żadnych badań ani nie używamy rzeczywistych danych osobowych.
+
+| Karta | Modelowy problem | Zadanie |
+|---|---|---|
+| KH13 | „Woli informację pisaną, zatem ma upośledzenie słuchu”. | Rozdziel preferencję od niepotwierdzonego rozpoznania. |
+| KH14 | Obecność w pomieszczeniu opisana jako zgoda na demonstrację. | Nie wyprowadzać upoważnienia z obecności; ćwiczyć wyłącznie na kartach. |
+| KH15 | Osoba wyjaśnia, że wypowiedź dotyczyła poprzedniego tygodnia, nie dzisiaj. | Przygotować sprostowanie z datą wyjaśnienia i okresem relacji. |
+
+## Stacja G. Domknięcie komunikacji
+
+W modelu A wysłano notatkę, ale brak odpowiedzi; w B odbiorca powtórzył niepełny komunikat; w C potwierdził jego sens, lecz nie podano informacji o dalszym działaniu. Zapisz status każdego etapu oddzielnie. Nie kontaktuj się z rzeczywistymi placówkami i nie imituj procedury ratunkowej.
+
+| Karta | Zapis modelowy | Oczekiwana korekta |
+|---|---|---|
+| KH16 | Wysłano, brak potwierdzenia. | Nie oznaczać jako odebrane; odnotować oczekiwanie. |
+| KH17 | Odbiorca przypisał relację do niewłaściwego źródła. | Zwrócić uwagę na rozbieżność, ponownie sprawdzić zgodność. |
+| KH18 | Potwierdzono sens informacji, brak danych o działaniu. | Oddziel odbiór od wykonania dalszego zadania. |
+
+Dodatkowy rachunek dokumentacyjny: z 10 fikcyjnych komunikatów 9 ma potwierdzenie odebrania, z nich 7 ma potwierdzoną zgodność treści. To 90% odbiorów i 7/9 = 77,78% zgodności wśród odebranych; 7/10 = 70% w całym zbiorze. Brak potwierdzenia nie dowodzi nieodebrania. Wskaźniki odnoszą się wyłącznie do kart, nie do jakości leczenia ani efektywności opieki.
+
