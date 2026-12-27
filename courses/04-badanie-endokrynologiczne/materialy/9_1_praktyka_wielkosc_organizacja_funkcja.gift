@@ -1,0 +1,71 @@
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_01::Co określa L w papierowym modelu? {
+=Liczbę znaków#L jest odrębnym polem.
+~Organizację grup#Grupy zapisuje O.
+~Wszystkie funkcje#Funkcje zapisuje F.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_02::Co zmienia się A1 do A2? {
+=Liczba znaków#L wzrasta z trzech do pięciu.
+~Funkcja tytułu#Tytuł pozostaje.
+~Organizacja G#G pozostaje.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_03::Co zmienia A2 do A3? {
+=Organizacja grup#Dodano grupę H.
+~Liczba znaków#L nadal wynosi pięć.
+~Funkcja podpisu#Podpis pojawia się w A4.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_04::Czy A5 musi mieć trzy funkcje? {
+=Nie, legenda nadal zawiera dwie#Grupy i funkcje to różne pola.
+~Tak, ma trzy grupy#Grupowanie nie rozstrzyga F.
+~Tak, każda grupa zawsze ma osobną funkcję#Brak takiej reguły.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_05::Co daje wspólne L równe sześć dla B1 i B4? {
+=Wspólną liczbę znaków#To jedynie liczba.
+~Identyczny układ#B1 ma jedną grupę, B4 trzy.
+~Identyczne funkcje#B4 ma dodatkowy komentarz.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_06::Czy B5 jest ogólnie lepsza niż B3? {
+=Nie ma podstawy do takiej oceny#Nie określono celu rankingu.
+~Tak, ma więcej znaków#L nie jest oceną całości.
+~Nie, bo ma mniej funkcji#F nie jest samodzielną oceną całości.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_07::Co zmienia się C4 do C5? {
+=O i F, nie L#Zmienia się układ i dochodzi komentarz.
+~Tylko liczba znaków#L pozostaje siedem.
+~Nic#Dwa inne pola się zmieniają.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_08::Czy O było stale G między C1 i C5? {
+=Nie, wersje pośrednie mają G i H#Pełna historia pokazuje zmianę.
+~Tak, końce są zgodne#Identyczne końce nie dowodzą ciągłości.
+~Tak, L końcowe jest większe#L nie rozstrzyga O.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_09::Czy C5 i C6 mają identyczne funkcje? {
+=Nie, komentarz zastąpiono odsyłaczem#Liczba zbioru nie rozstrzyga treści.
+~Tak, obie mają trzy funkcje#Treść się różni.
+~Tak, L jest stałe#L nie rozstrzyga F.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_10::Czy D2 ma potwierdzony układ G i H? {
+=Nie, pole O jest nieznane#Nie wypełniamy brakującego pola.
+~Tak, ma osiem znaków#L nie rozstrzyga O.
+~Tak, ma podpis#F nie rozstrzyga O.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_11::Które pola zmieniają się M1 do M2? {
+=O i F#Dodano grupę oraz funkcję legendy.
+~L tylko#L nadal sześć.
+~Brak zmian#O i F się zmieniły.
+}
+
+::ENDO_FORM_9_01_ORGANIZACJA_20261227_12::Do czego służą fikcyjne plansze? {
+=Do rozróżnienia ilości, organizacji i funkcji#To ćwiczenie terminologiczne.
+~Do oceny biologicznego rozwoju dziecka#Nie posiada danych człowieka.
+~Do wyznaczania norm wzrostu#Nie zawiera norm ani pomiarów.
+}
