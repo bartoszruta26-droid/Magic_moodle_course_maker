@@ -114,6 +114,37 @@ Przygotuj trzyzdaniową notatkę, która umożliwia prześledzenie źródeł. Je
 
 Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie granicy działania. Zachowany pakiet H5P utrwala ogólne pola dokumentacji. Nowy warsztat dotyczy przekazywania informacji; nie jest kwalifikacją do badania ani terapii.
 
+## 7. Pracownia D — identyfikacja dokumentu, wersja i dostępność stanowiska
+
+Bezpieczeństwo wywiadu alergologicznego zaczyna się przed rozmową. Informacja dotycząca właściwej osoby musi pozostawać oddzielona od informacji dotyczącej innej osoby, nawet gdy nazwiska brzmią podobnie lub wizyty odbyły się o zbliżonej porze. [WHO Patient Identification, Patient Safety Solutions](https://www.who.int/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf) [7] wskazuje potrzebę stosowania co najmniej dwóch identyfikatorów w procesach opieki, a numer pokoju nie jest właściwym identyfikatorem. W ćwiczeniu używamy wyłącznie losowych oznaczeń A01, A02 i identyfikatorów kart dydaktycznych, nie prawdziwych danych. Nie tworzymy systemu danych medycznych. W rzeczywistej placówce zasady identyfikacji i dostępu określa odpowiedzialna organizacja; nie wolno improwizować ich na podstawie ćwiczenia.
+
+### Stacja D1. Porównanie wersji i statusu dokumentu
+
+Prowadzący przygotowuje model: karta A01/1 zawiera wcześniejszą relację bez rozstrzygnięcia; A01/2 zawiera późniejszą notatkę z dodatkowym wyjaśnieniem, a A02/1 nie dotyczy tej samej fikcyjnej osoby. Pierwsze zadanie polega na uporządkowaniu wersji bez zamiany notatki historycznej w aktualny status. Drugie: rozpoznać, że podobny wygląd formularza nie potwierdza zgodności identyfikatorów. Trzecie: zaznaczyć, czy nowa informacja została potwierdzona przez właściwego autora, czy tylko zgłoszona. Nie kasujemy historii ani ostrzeżeń na podstawie dokumentu o nieustalonej tożsamości. Wykonanie ćwiczenia na papierze nie uprawnia do zmian w systemie medycznym.
+
+| Pole kontroli | Modelowe pytanie |
+|---|---|
+| Identyfikacja | Czy obie karty dotyczą tej samej fikcyjnej osoby? |
+| Daty | Kiedy zdarzenie zgłoszono i kiedy powstał dokument? |
+| Wersja | Czy późniejsza notatka uzupełnia, czy tylko powtarza wcześniejszą? |
+| Status | Czy informację zweryfikowano, kto ją zapisał i czego nie ustalono? |
+| Odbiorca | Czy przekaz jest ograniczony do osoby odpowiedzialnej i potrzebnego zakresu? |
+
+### Stacja D2. Od zgłoszonej potrzeby do potwierdzenia dostępności
+
+[NHS England – Accessible Information Standard](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/) [8] opisuje sposób rozpoznawania, dokumentowania i ponownej weryfikacji potrzeb informacyjnych i komunikacyjnych. Jest to przykład praktyki organizacyjnej z innego systemu zdrowotnego, nie polska norma prawna. W modelowym stanowisku uczestnik sprawdza, czy sama informacja o przygotowaniu materiału wystarcza do zapewnienia dostępności. Ktoś może chcieć większego druku, komunikatu tekstowego, tłumacza lub więcej czasu; forma powinna wynikać z rozmowy i możliwości osoby, nie z etykiety rozpoznania. Nie przypisujemy ludziom automatycznych preferencji ani nie wymagamy osobistych deklaracji.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AD13 | Dwie podobne karty mają różne identyfikatory. | Rozdzielić dokumenty; właściwa weryfikacja przed przypisaniem. |
+| AD14 | Późniejszy wydruk zawiera nieznaną datę samej obserwacji. | Zachować datę wydruku i niepewność czasu obserwacji. |
+| AD15 | Nową relację zapisano jako potwierdzony status alergii. | Zachować źródło i poziom pewności; właściwy zespół rozstrzyga. |
+| AD16 | W formularzu zaznaczono „dostosowana informacja”, ale brak potwierdzenia. | Ustalić rzeczywistą potrzebę i sprawdzić, czy została spełniona. |
+| AD17 | Uczestnika poproszono o prawdziwy raport alergologiczny do zadania. | Zastąpić syntetycznym dokumentem, bez ujawniania danych. |
+| AD18 | Z powodu braku potwierdzonego dokumentu odroczono pomoc w modelu nagłego zagrożenia. | W realnym alarmie natychmiast wezwać 112/999; identyfikację uzupełnia właściwy zespół. |
+
+W każdej sytuacji przygotuj krótką notatkę o błędzie, jego możliwym wpływie na obieg informacji oraz bezpiecznym sposobie weryfikacji. Punktacja po 1 pkt za prawidłowe rozpoznanie problemu i 1 za uzasadnienie, maks. 12. Błędy związane z pomyleniem osoby lub opóźnianiem pomocy wymagają omówienia niezależnie od punktacji. Zaliczenie nie jest kwalifikacją do pracy klinicznej.
+
 ## Źródła
 
 1. EAACI. [New Clinical Guidelines for the Diagnosis of Immediate-type Food Allergies](https://eaaci.org/news/new-clinical-guidelines-for-the-diagnosis-of-immediate-type-food-allergies-are-launched/), 2023, EN.
@@ -123,5 +154,8 @@ Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie granicy działa
 
 5. NICE. [CG183, Documenting and sharing information with other healthcare professionals](https://www.nice.org.uk/guidance/CG183/documents/drug-allergy-full-guideline2#page=96), EN.
 6. AHRQ. [TeamSTEPPS: Teach-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/teachback.html), EN.
+
+7. WHO. [Patient Identification, Patient Safety Solutions](https://www.who.int/docs/default-source/patient-safety/patient-safety-solutions/ps-solution2-patient-identification.pdf), EN, publikacja 2007.
+8. NHS England. [Accessible Information Standard – implementation guidance](https://www.england.nhs.uk/long-read/accessible-information-standard-implementation-guidance/), EN, przykład organizacyjny, odsyłacz.
 
 Źródła odczytano 27.12.2026. Odsyłacze bez reprodukcji grafik; autorskie ćwiczenie. Materiał w rozbudowie do 2500–3500 słów, niezależna recenzja kliniczna i test Moodle pozostają otwarte.
