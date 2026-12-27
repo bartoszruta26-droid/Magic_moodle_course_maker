@@ -76,6 +76,37 @@ Uzasadnienie badania i optymalizacja dawki mają zapewnić odpowiednią jakość
 
 Kryteria zaliczenia: po 0–2 punkty za właściwe pytanie, protokół, ograniczenia, porównanie, bezpieczeństwo kontrastu i eskalację. Próg 10/12; błąd alarmowy wymaga ponownego ćwiczenia.
 
+## 7. Pracownia C. Wskaźniki ekspozycji i granice interpretacji
+
+W dokumentacji tomografii można spotkać nazwy CTDIvol oraz DLP. [FDA – Radiation Quantities and Units][7] wyjaśnia, że w TK stosuje się odrębne wielkości do charakteryzowania ekspozycji i pracy systemu. [IAEA, omówienie dokumentowania ekspozycji][8] rozróżnia wskaźniki uzyskiwane z aparatury od obliczeń uwzględniających cechy konkretnej osoby. CTDIvol i DLP nie są wynikiem pomiaru indywidualnej dawki narządowej. Nie można przeliczyć samodzielnie jednej liczby na indywidualne ryzyko, ignorując rodzaj badania, rozmiar fantomu odniesienia, cechy pacjenta i metodykę oceny. Nie wykorzystujemy tej pracowni do ustawiania skanera ani dobierania protokołu.
+
+| Pole w modelowym raporcie | Co zachować w dokumentacji | Czego nie rozstrzyga |
+|---|---|---|
+| CTDIvol | Nazwa wskaźnika i jednostka mGy | Indywidualnej dawki narządowej |
+| DLP | Nazwa wskaźnika i jednostka mGy·cm | Indywidualnego ryzyka biologicznego |
+| Zakres badania | Opis serii, jeśli dostępny | Wskazania klinicznego bez dodatkowych danych |
+| Metryka | Źródło i identyfikacja raportu | Poprawności protokołu bez specjalistycznej oceny |
+
+### Stacja C1. Dwie fikcyjne metryki
+
+W dwóch wymyślonych kartach podano symboliczny wskaźnik ekspozycji o różnych jednostkach. Uczestnik ma określić, czy liczby odnoszą się do tej samej wielkości. Jedna karta zawiera wyłącznie DLP, a druga CTDIvol bez pozostałych danych. Nie oblicza się różnicy wartości wyrażonych w różnych jednostkach. Jeśli karta nie podaje informacji o fantomie lub zakresie raportu, należy oznaczyć tę lukę. Nie zastępujemy brakującego wskaźnika wartością z innej dokumentacji. Właściwa ocena zasadności i jakości obrazowania należy do odpowiedniego zespołu.
+
+### Stacja C2. Sześć kart decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| TK7 | CTDIvol zapisano jako indywidualną dawkę w narządzie. | Skorygować typ wielkości i zakres wniosku. |
+| TK8 | DLP porównano bezpośrednio z CTDIvol jako większą liczbę. | Rozróżnić jednostki i rodzaj wskaźnika. |
+| TK9 | Metryka nie zawiera informacji o serii lub zakresie. | Zachować brak; nie usuwać go domysłem. |
+| TK10 | W karcie z niskim wskaźnikiem uznano, że badanie na pewno było diagnostycznie wystarczające. | Odróżnić wskaźnik ekspozycji od jakości i potrzeb klinicznych. |
+| TK11 | Komentarz wykorzystuje pojedynczą liczbę jako osobistą prognozę. | Odrzucić taki wniosek; wymagana właściwa ocena. |
+| TK12 | Realne nagłe ciężkie pogorszenie przed planowym obrazowaniem. | Nie opóźniać pomocy; natychmiast wezwać 112/999 w zagrożeniu. |
+
+[H5P: cztery pola opisu TK](h5p/05_06_cztery_pola_opisu_tk.h5p) — autorska klikana infografika, krótka animacja i trzy pytania decyzyjne. Alternatywa tekstowa: tabela oraz karty TK7–12. Oceniaj dwa punkty za każdą kartę, bez rzeczywistych badań i oceny dawek klinicznych. Render i pilotaż Moodle pozostają otwarte.
+
+[7]: https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/radiation-quantities-and-units
+[8]: https://www.iaea.org/sites/default/files/18/02/rpop-roundtable-d.pdf#page=3
+
 ## Bibliografia
 
 1. U.S. FDA. Computed Tomography (CT). https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/computed-tomography-ct
@@ -84,5 +115,8 @@ Kryteria zaliczenia: po 0–2 punkty za właściwe pytanie, protokół, ogranicz
 4. Raghu G, et al. Idiopathic Pulmonary Fibrosis (an Update) and Progressive Pulmonary Fibrosis in Adults. 2022. https://pmc.ncbi.nlm.nih.gov/articles/PMC9851481/
 5. MacMahon H, et al. Guidelines for Management of Incidental Pulmonary Nodules Detected on CT Images: From the Fleischner Society 2017. https://pubmed.ncbi.nlm.nih.gov/28240562/
 6. American College of Radiology. Manual on Contrast Media [cyt. 24 XII 2026]. https://www.acr.org/clinical-resources/clinical-tools-and-reference/contrast-manual
+
+7. FDA. [Radiation Quantities and Units](https://www.fda.gov/radiation-emitting-products/medical-x-ray-imaging/radiation-quantities-and-units), EN, odczyt 27.12.2026.
+8. IAEA. [Roundtable D – Patient exposure monitoring](https://www.iaea.org/sites/default/files/18/02/rpop-roundtable-d.pdf#page=3), EN, odczyt 27.12.2026.
 
 Status: opracowanie praktyczne; do niezależnej recenzji klinicznej i próbnego importu Moodle. Nie przeprowadzono rzeczywistych badań ani interpretacji obrazów pacjentów.
