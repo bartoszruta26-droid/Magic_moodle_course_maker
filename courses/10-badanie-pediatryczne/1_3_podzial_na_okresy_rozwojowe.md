@@ -73,11 +73,54 @@ Alternatywa tekstowa: sprawdź jednostkę wieku oraz cel i definicję źródła,
 
 [Okresy rozwojowe — wiek, źródło, potrzeby, granice](h5p/01_03_wiek_zrodlo_potrzeba_granica.h5p). Autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy pytania decyzyjne z objaśnieniami. GIF: cztery klatki/3,2 s bez zapętlenia. Autor: opracowanie kursowe z pomocą ChatGPT, 27.12.2026; bez cudzych ilustracji, dźwięku i danych dzieci; osobna publiczna licencja nieustalona. Alternatywa tekstowa: tabele i karty. Pakiet content-only, zależności w manifeście; test dostępności, animacji i importu w Moodle pozostaje otwarty.
 
+## 1.3.4. Pracownia D — data urodzenia, data odniesienia i rodzaje wieku
+
+Wiek chronologiczny opisuje czas od urodzenia do określonego zdarzenia. W pediatrii spotyka się także inne konwencje wieku; przykładem jest wiek skorygowany stosowany w określonych ocenach rozwoju dzieci urodzonych przedwcześnie. [American Academy of Pediatrics, Corrected Age For Preemies](https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx) [5] przedstawia koncepcyjną różnicę między wiekiem od urodzenia a wiekiem uwzględniającym wcześniejsze urodzenie. W tym kursie rozróżniamy wyłącznie nazwy i cel informacji; nie wyznaczamy wieku skorygowanego rzeczywistym dzieciom ani nie porównujemy ich z normami lub kamieniami milowymi. Właściwa interpretacja zależy od zastosowanego standardu i oceny pediatrycznej. Kategorie nie są zamienne, dlatego trzeba unikać przepisywania liczby oznaczonej jedną konwencją do pola drugiej bez odpowiedniego wyjaśnienia.
+
+### Stacja D1. Trzy daty
+
+W modelowym dokumentie A istnieją data urodzenia, data obserwacji i data sporządzenia notatki. W dokumencie B zapisano tylko datę sporządzenia, a wiek w miesiącach. Uczestnik wskazuje, że data sporządzenia może być późniejsza niż data zdarzenia; nie wolno utożsamiać obu chwil. Wiek przy obserwacji i wiek w momencie późniejszej rozmowy również mogą być różne. Przy braku danych nie dokładaj umownej daty w celu wypełnienia rubryki. Przygotuj tabelę z osobnymi polami dla każdej informacji i wyjaśnij, kto w realnej opiece może potwierdzić właściwość dokumentu. Nie pobieramy żadnych rzeczywistych dokumentów dzieci.
+
+| Pole | Co opisuje | Co pozostaje do sprawdzenia |
+|---|---|---|
+| Data urodzenia | Początek wieku chronologicznego | Źródło i zgodność daty |
+| Data odniesienia | Moment, dla którego podano wiek | Czy jest to obserwacja czy późniejsza rozmowa? |
+| Data zapisu | Chwila sporządzenia dokumentu | Nie musi pokrywać się z obserwacją |
+| Jednostka i konwencja | Dni, tygodnie, miesiące lub lata oraz rodzaj wieku | Bez wskazania nie należy porównywać liczb |
+| Cel | Badanie populacyjne, opis rozwojowy lub organizacja wsparcia | Nie wyznacza automatycznie uniwersalnej kategorii |
+
+### Stacja D2. Przejście między kategoriami bez zaokrąglania
+
+[WHO Growth reference data 5–19 years](https://www.who.int/tools/growth-reference-data-for-5to19-years) [6] wyraźnie wskazuje zakres 61–228 miesięcy, uzupełniający standardy 0–60 miesięcy. Jest to zakres konkretnego źródła, nie ogólna granica pediatrii ani potwierdzenie, że każdy wskaźnik jest dostępny dla całego przedziału. W pracowni zaznaczamy na osi liczby 59, 60, 61 i 228 z nazwą jednostki „ukończone miesiące”. Nie używamy wykresów wzrastania ani wartości odniesienia.
+
+Zespół ma przyporządkować cztery fikcyjne etykiety do zakresów opisanych na kartach wydawcy. Model: 59 i 60 należą do zakresu 0–60; 61 i 228 do zakresu 61–228. Zapis 229 nie należy do żadnego z tych dwóch konkretnych zakresów. Jeżeli w innym dokumencie występuje jedynie etykieta „5 lat”, nie znamy liczby ukończonych miesięcy w dacie odniesienia. Nie dopisujemy jej z zaokrąglenia. Rzeczywista ocena wymaga właściwego źródła, wskaźnika i aktualnego protokołu, nie samej umiejętności przydzielenia karty. Prowadzący pozwala wykonać zadanie na osi tekstowej zamiast graficznej.
+
+### Stacja D3. Sześć kart porównania informacji
+
+| Karta | Modelowy zapis | Kierunek rozwiązania |
+|---|---|---|
+| PR7 | Wiek chronologiczny przypisano do pola oznaczonego „skorygowany”. | Rozdzielić konwencje, nie dokonywać obliczenia bez właściwej informacji. |
+| PR8 | Datę zapisu uznano za datę obserwacji. | Zachować odrębne pola; ustalić datę odniesienia. |
+| PR9 | Karta ma 60 miesięcy, a deklaracja przypisuje ją do 61–228. | W modelu skorygować przyporządkowanie do zakresu źródła. |
+| PR10 | Etykieta 5 lat zastępuje dokładny wiek w ukończonych miesiącach. | Oznaczyć ograniczenie; nie zakładać jednej konkretnej liczby miesięcy. |
+| PR11 | Kategoria epidemiologiczna została użyta do wnioskowania o uprawnieniach dziecka. | Nie utożsamiać celu statystycznego z normą prawną. |
+| PR12 | Scenariusz zawiera opis nagłego pogorszenia, lecz brakuje daty urodzenia. | W realnym zagrożeniu natychmiast uzyskać właściwą pomoc alarmową; nie zwlekać dla formularza. |
+
+### Stacja D4. Rachunek kompletności kart
+
+Na 20 fikcyjnych kart 15 ma jednostkę wieku, 14 datę odniesienia, 11 obydwa pola: 75%, 70%, 55%. Co najmniej jedno: 15 + 14 − 11 = 18/20 (90%); dwie nie mają żadnego. Są to miary dokumentacji, nie ocena dzieci. Sama kompletność nie potwierdza prawidłowego wieku. Uczestnik wykazuje, że karta zawierająca obie informacje może nadal używać niewłaściwej konwencji lub źródła. Potrzebne jest także rozpoznanie celu i ograniczenia wniosku.
+
+W ocenie przyznaj po dwa punkty za sześć kart, cztery za obliczenia oraz dwa za jawne rozróżnienie konwencji. Nie oceniaj dziecka, jego rozwoju lub potrzeb medycznych. Zachowana interaktywna mapa H5P służy powtórzeniu czterech pól; nowe karty stanowią rozszerzenie alternatywy tekstowej. Materiał do recenzji pediatrycznej i rzeczywistego pilotażu Moodle.
+
+
 ## Źródła
 
 1. WHO Regional Office for Eastern Mediterranean. [Child and adolescent health in humanitarian settings: operational guide](https://applications.emro.who.int/docs/9789290228172-eng.pdf#page=18), EN; definicje grup dla celu tego dokumentu.
 2. WHO. [Adolescent population, indicator metadata](https://www.who.int/data/gho/indicator-metadata-registry/imr-details/adolescent-population-%28thousands%29), EN; 10–19 lat w metadanych wskaźnika.
 3. UNICEF. [Convention on the Rights of the Child](https://www.unicef.org/child-rights-convention/convention-text), EN, art. 1 i 12.
 4. WHO. [Child growth standards](https://www.who.int/news-room/questions-and-answers/item/child-growth-standards), EN, ogólny zakres 0–5 lat.
+
+5. AAP. [Corrected Age For Preemies](https://www.healthychildren.org/English/ages-stages/baby/preemie/Pages/Corrected-Age-For-Preemies.aspx), EN; rozróżnienie konwencji wieku, nie narzędzie kursowej oceny dziecka.
+6. WHO. [Growth reference data for 5–19 years](https://www.who.int/tools/growth-reference-data-for-5to19-years), EN; zakresy 0–60 i 61–228 miesięcy.
 
 Źródła odczytano 27.12.2026. Odsyłacze bez reprodukcji grafik i tabel. Materiał do recenzji klinicznej i pilotażu Moodle.
