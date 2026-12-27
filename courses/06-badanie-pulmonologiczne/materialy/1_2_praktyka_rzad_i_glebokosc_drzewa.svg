@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520" role="img" aria-labelledby="t d">
+<title id="t">Rząd i głębokość papierowego drzewa</title>
+<desc id="d">A: dwa końce dają dwa w obu konwencjach, połączenie z samotnym końcem S 2 H 3. B: dwa drzewa z równymi rzędami mogą mieć różne liczby końców. C: nieznany fragment oznaczony pytajnikiem. D: grupy zgodnych rzędów nie są węzłami. Tylko fikcyjne papierowe drzewa.</desc>
+<rect width="920" height="520" fill="#eef2f6"/>
+<g font-family="sans-serif" fill="#172f47">
+<text x="35" y="46" font-size="29" font-weight="bold">Dwie reguły, jedno papierowe drzewo</text>
+<text x="35" y="74" font-size="17">S = Strahler • H = Horsfield • model formalny, nie anatomia</text>
+<rect x="30" y="100" width="420" height="180" rx="14" fill="#dbeafe"/>
+<text x="48" y="129" font-size="21" font-weight="bold">A. Nierówne dzieci</text>
+<path d="M215 150 L145 195 M215 150 L305 240 M145 195 L95 240 M145 195 L195 240" stroke="#1e40af" stroke-width="4" fill="none"/>
+<g font-size="17"><text x="225" y="156">2/3</text><text x="100" y="192">2/2</text><text x="71" y="262">1/1</text><text x="178" y="262">1/1</text><text x="285" y="262">1/1</text></g>
+<rect x="470" y="100" width="420" height="180" rx="14" fill="#fef3c7"/>
+<text x="488" y="129" font-size="21" font-weight="bold">B. Rząd nie odtwarza drzewa</text>
+<text x="488" y="166" font-size="18">B2: 6 końców; S/H 3/4</text>
+<text x="488" y="196" font-size="18">B3: 5 końców; S/H 3/4</text>
+<rect x="488" y="218" width="180" height="15" fill="#1e40af"/><rect x="488" y="242" width="150" height="15" fill="#065f46"/>
+<text x="680" y="234" font-size="17">odmienna liczba</text>
+<rect x="30" y="300" width="420" height="190" rx="14" fill="#dcfce7"/>
+<text x="48" y="330" font-size="21" font-weight="bold">C. Niekompletny widok</text>
+<path d="M223 357 L140 400 M223 357 L320 400 M320 400 L280 445 M320 400 L365 445" stroke="#065f46" stroke-width="4" fill="none"/>
+<rect x="113" y="393" width="54" height="40" fill="#fff" stroke="#334155"/><text x="132" y="421" font-size="24">?</text>
+<text x="48" y="470" font-size="17">Znak ? nie jest potwierdzonym końcem.</text>
+<rect x="470" y="300" width="420" height="190" rx="14" fill="#e2e8f0"/>
+<text x="488" y="330" font-size="21" font-weight="bold">D. Węzły a grupy</text>
+<path d="M520 360 V440" stroke="#334155" stroke-width="4"/>
+<circle cx="520" cy="360" r="10" fill="#1e40af"/><circle cx="520" cy="400" r="10" fill="#1e40af"/><circle cx="520" cy="440" r="10" fill="#1e40af"/>
+<text x="540" y="367" font-size="17">S2</text><text x="540" y="407" font-size="17">S2</text><text x="540" y="447" font-size="17">S2</text>
+<text x="615" y="390" font-size="19">3 węzły</text><text x="615" y="423" font-size="19">1 grupa S2</text>
+<text x="488" y="476" font-size="17">Jednostka zmienia histogram, nie drzewo.</text>
+</g></svg>

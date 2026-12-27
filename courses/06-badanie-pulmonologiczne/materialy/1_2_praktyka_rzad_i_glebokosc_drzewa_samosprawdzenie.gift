@@ -1,0 +1,71 @@
+::PULM_FORM_01_02_01_koniec::Każdy jawny koniec pełnego papierowego drzewa ma {
+=S i H po 1#To konwencja początkowa obu metod.
+~S i H po 0#Zero przypisano głębokości korzenia.
+~S i H zależne od długości kreski#Długość nie wchodzi do definicji.
+}
+
+::PULM_FORM_01_02_02_nierowne::W Strahlerze dwa dzieci mają rzędy 2 i 1. Rząd rodzica wynosi {
+=2#Różne rzędy zachowują większy.
+~3#Taką regułę przy podanych H ma Horsfield.
+~1#Nie wybiera się mniejszego.
+}
+
+::PULM_FORM_01_02_03_horsfield::W Horsfieldzie dzieci mają H równe 2 i 1. H rodzica wynosi {
+=3#Zawsze dodajemy jeden do większego.
+~2#Ta odpowiedź odpowiada innej konwencji.
+~1#To H końca.
+}
+
+::PULM_FORM_01_02_04_glebokosc::Korzeń ma H równe 4. Maksymalna droga do potomnego końca liczy {
+=3 krawędzie#H minus jeden.
+~4 krawędzie#Pominięto początkowe H równe jeden.
+~0 krawędzi#Korzeń ma potomne węzły.
+}
+
+::PULM_FORM_01_02_05_rowne::W Strahlerze dwa dzieci mają S równe 2 i 2. S rodzica wynosi {
+=3#Przy jednakowych rzędach dodaj jeden.
+~2#Nie zachowuje się rzędu przy równości.
+~4#Nie sumujemy rzędów.
+}
+
+::PULM_FORM_01_02_06_minimum::Najmniejsza liczba końców pełnego binarnego drzewa o S korzenia równym 3 to {
+=4#Dwa poddrzewa S równe 2, po co najmniej dwa końce.
+~3#To rząd, nie minimalna liczba końców.
+~8#Osiem jest możliwe, nie minimalne.
+}
+
+::PULM_FORM_01_02_07_topologia::B2 i B3 mają jednakowe oba rzędy korzenia, ale odpowiednio sześć i pięć końców. Wniosek? {
+=To dwa różne drzewa#Liczba końców nie może się zmienić przez przemianowanie.
+~To identyczna topologia#Rzędy nie odtwarzają pełnej topologii.
+~Należy dodać brakujący koniec#Nie ma podstaw do zmiany modelu.
+}
+
+::PULM_FORM_01_02_08_brak::J? to miejsce z niewidocznymi dziećmi. Jak potraktować je w pełnym drzewie? {
+=Jako fragment nieustalony#Brak widoczności nie jest potwierdzeniem końca.
+~Jako koniec o rzędzie jeden#To możliwe jedynie w jawnie odrębnym modelu.
+~Jako węzeł rzędu zero#Zero nie oznacza nieznanego rzędu.
+}
+
+::PULM_FORM_01_02_09_wersja::Czam i Cpełne mają oba rzędy korzenia równe 3 i 4. Czy to dowodzi pełności widoku? {
+=Nie#To konkretne podsumowania dwóch wersji o innych końcach.
+~Tak#Rzędy nie kodują wszystkich gałęzi.
+~Tylko jeśli kreski są tej samej długości#Geometria nie jest częścią tej numeracji.
+}
+
+::PULM_FORM_01_02_10_jednostka::W D przeliczono 15 węzłów i 12 grup ciągłych. Co się zmieniło? {
+=Jednostka zliczania#Drzewo i rzędy są zachowane.
+~Usunięto trzy węzły#Grupowanie nie usuwa połączeń.
+~Zmieniło się H wszystkich końców#H końców nadal jeden.
+}
+
+::PULM_FORM_01_02_11_skala::Przy niezmienionych połączeniach podwojono długość kreski V. Jak zmienia się S? {
+=Nie zmienia się#S zależy od rzędów dzieci, nie geometrii.
+~Podwaja się#To nie jest miara długości.
+~Zmniejsza się o jeden#Nie wynika to z reguły.
+}
+
+::PULM_FORM_01_02_12_zakres::Co musi zawierać metryka wartości rzędu? {
+=Konwencję, węzeł i kompletność wersji#Numer bez nich może być niejednoznaczny.
+~Tylko wielkość obrazka#Nie wyznacza rzędu.
+~Wyłącznie liczbę końców#Nie ustala obu rzędów.
+}
