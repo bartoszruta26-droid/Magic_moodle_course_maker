@@ -5885,8 +5885,9 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 - [H5P do pilotażu](h5p/101_07_cztery_pola_zrodla_kanonicznego.h5p)
 
 #### 101.8. Różnorodność form liturgicznych
-- Plik: `101_08_roznorodnosc_form_liturgicznych.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Plik: [101_08_roznorodnosc_form_liturgicznych.md](101_08_roznorodnosc_form_liturgicznych.md)
+- Status: materiał praktyczny w rozbudowie (726 słów treści), do niezależnej recenzji; rekonstrukcja robocza do porównania z oryginałem
+- [H5P do pilotażu](h5p/101_08_cztery_pola_roznorodnosci.h5p)
 
 ### Rozdział 102. Tradycje katolickich Kościołów wschodnich
 - Plik: `102_00_tradycje_katolickich_kosciolow_wschodnich.md`
