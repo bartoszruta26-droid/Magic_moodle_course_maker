@@ -114,6 +114,45 @@ Zadanie dla pary: jedna osoba podaje nazwę miary, druga wskazuje właściwy mia
 
 **[H5P — cztery pola tabeli 2×2](h5p/11_01_cztery_pola_tabeli_2x2.h5p)**: interaktywna infografika TP/FP/FN/TN, cztery wybierane etapy pojęciowe, autorska animacja GIF 4 klatki (3,2 s), trzy pytania z objaśnieniami. Alternatywa tekstowa: tabela modelu A i rozwiązania. Pakiet content-only; sprawdzenie struktury, zapis pliku i odczyt nie zastępują pilotażu w Moodle. Model nie jest walidacją rzeczywistego testu ani narzędziem decyzji klinicznej.
 
+
+## 7.2. Warsztat E – zgodność dwóch metod nie jest trafnością diagnostyczną
+
+W [wytycznych FDA dotyczących raportowania badań testów](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda) [7] szczególnie ważne jest rozróżnienie metody porównawczej od standardu odniesienia. Standard odniesienia służy do ustalenia statusu badanego stanu według uzasadnionych kryteriów; nie należy zakładać, że dowolny starszy test pełni tę funkcję. Jeżeli porównujemy wyłącznie wyniki dwóch metod, można opisać ich zgodność, ale nie wystarczy to do określenia czułości, swoistości ani wartości predykcyjnych wobec nieznanego stanu. Nawet zgodne wyniki mogą być błędne. W przypadku rozbieżności nie można przesądzać, która metoda ma rację, na podstawie wieku technologii albo formatu raportu.
+
+### Stacja E1. Dwie tabele o identycznej zgodności ogólnej
+
+Otrzymujesz dwa całkowicie abstrakcyjne zbiory po 200 par wyników. Metodę A oceniano względem B; **B nie jest ustalonym standardem odniesienia**. W konsekwencji etykiety TP, FP, FN, TN z poprzedniego warsztatu nie pasują do tych danych. Nie wiadomo bowiem, czy wynik B wskazuje właściwy status.
+
+| Zbiór | A+/B+ | A+/B− | A−/B+ | A−/B− |
+|---|---:|---:|---:|---:|
+| E1 | 12 | 2 | 8 | 178 |
+| E2 | 18 | 8 | 2 | 172 |
+
+W obu zbiorach B+ występuje 20 razy, B− 180 razy. A i B są zgodne w 190 z 200 par, czyli w 95%. Natomiast odsetki zgodności warunkowej obliczamy względem B:
+
+| Miara | E1 | E2 |
+|---|---:|---:|
+| Zgodność dodatnia A względem B (PPA) | 12/20 = 60% | 18/20 = 90% |
+| Zgodność ujemna A względem B (NPA) | 178/180 ≈ 98,9% | 172/180 ≈ 95,6% |
+| Zgodność ogólna | 190/200 = 95% | 190/200 = 95% |
+
+Widzimy, że identyczna zgodność ogólna ukrywa różnicę w dwóch kierunkowych miarach. Nie dowodzi to, że E2 posiada większą kliniczną czułość. W modelu E1, jeśli zmienimy kierunek porównania i policzymy zgodność dodatnią B względem A, otrzymamy 12/14 ≈ 85,7%, a nie 60%. Dlatego w raporcie należy jawnie opisać kierunek porównania, liczniki, mianowniki i niepewność estymacji, w tym odpowiednie przedziały ufności. Nie wyliczamy z tej tabeli klinicznej PPV ani NPV.
+
+### Stacja E2. Redakcja fikcyjnego streszczenia badania
+
+Oceń zdanie marketingowe: „Nowy test wykrywa 95% wszystkich przypadków, ponieważ jego wyniki są w 95% zgodne ze starszym testem”. Podkreśl fragment utożsamiający zgodność z trafnością. Napisz wersję neutralną: w danym modelu 190 z 200 par wyników było zgodnych; nie ustalono standardu odniesienia, więc dane nie wykazują czułości wobec stanu X. Następnie zapisz pytania o dobór uczestników, charakter metody porównawczej, wynik nierozstrzygnięty, zakres zastosowania i przedziały ufności. W badaniach nad diagnostyką ważne są także konsekwencje wyniku dla opieki, a nie tylko porównanie rezultatów laboratoryjnych [9].
+
+| Karta | Modelowy problem | Wzorcowy kierunek |
+|---|---|---|
+| ME1 | Porównanie E1 i E2 oparto wyłącznie na 95%. | Pokazać Tabelę PPA/NPA, w obu kierunkach tylko z jasno nazwanym mianownikiem. |
+| ME2 | PPA 60% opisano jako czułość. | Użyć nazwy zgodność dodatnia A względem B; status X nieznany. |
+| ME3 | Zamieniono A i B, lecz pozostawiono 60%. | Przeliczyć mianownik po zamianie: 12/14 ≈ 85,7%. |
+| ME4 | Dwie metody różnią się w dziesięciu parach. | Nie wskazywać automatycznie błędnej metody. |
+| ME5 | W abstrakcyjnym raporcie pominięto wyniki nierozstrzygnięte. | Zapytać, ile ich było, jak potraktowano je w analizie i jaki miały wpływ na mianownik. |
+| ME6 | Osoba chce przełożyć reklamowane 95% na własne rokowanie. | Wyjaśnić ograniczenie zakresu danych i skierować pytanie do właściwego personelu. |
+
+Przyznaj po jednym punkcie za rozpoznanie błędu i uzasadnienie właściwej odpowiedzi. Przy zadaniach liczbowych podaj ułamek i sposób zaokrąglenia. Prowadzący nie zleca rzeczywistej walidacji metod, nie wydaje poleceń dotyczących materiałów biologicznych ani leczenia. Zachowany H5P służy rozumieniu tabel w modelu ze standardem odniesienia; obecna stacja celowo pokazuje odmienną sytuację i nie rozszerza automatycznie interpretacji TP/FP/FN/TN na dane porównawcze.
+
 ## 8. Bibliografia (Vancouver)
 
 1. IDSA; ASM. Guide to Utilization of the Microbiology Laboratory for Diagnosis of Infectious Diseases: 2024 Update. Clin Infect Dis. 2024;ciae104. https://www.idsociety.org/practice-guideline/laboratory-diagnosis-of-infectious-diseases/
@@ -125,5 +164,7 @@ Zadanie dla pary: jedna osoba podaje nazwę miary, druga wskazuje właściwy mia
 
 7. FDA. Statistical Guidance on Reporting Results from Studies Evaluating Diagnostic Tests. 2007. https://www.fda.gov/regulatory-information/search-fda-guidance-documents/statistical-guidance-reporting-results-studies-evaluating-diagnostic-tests-guidance-industry-and-fda
 8. EUCAST. Clinical Breakpoint Tables; v16.1, 2026. https://www.eucast.org/bacteria/clinical-breakpoints-and-interpretation/clinical-breakpoint-tables/
+
+9. WHO. Handbook for guideline development. 2nd ed. Chapter 17: Developing recommendations for diagnostic tests or strategies. https://iris.who.int/bitstream/handle/10665/145714/9789241548960-chap17-eng.pdf
 
 Źródła wcześniejsze sprawdzono 24.12.2026; nowe odsyłacze oraz CDC i EUCAST 27.12.2026. Publiczne linki, bez reprodukcji. Materiał do recenzji oraz próbnego importu Moodle. Nie wykonano żadnych operacji laboratoryjnych na materiale biologicznym.
