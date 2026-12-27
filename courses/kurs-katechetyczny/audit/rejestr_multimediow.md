@@ -137,3 +137,7 @@ Lekcja 2.3 ma trzy filmy ze sprawdzonymi metadanymi; poniżej dolnego celu 10. U
 | KAT-02-06-A01 | [Karta odczytu normy](../assets/02_06_karta_odczytu_normy.svg), autorska ilustracja | Zawiera opis i ma równoważny tok tekstowy w lekcji; nie jest nagraniem. |
 | KAT-02-06-M02 | [Prezentacja reformy księgi VI, 1.06.2021](https://www.youtube.com/watch?v=3hNjfpskjOs), Vatican News, YouTube | Tytuł i kanał potwierdzone 4.12.2026; język włoski wg opisu. [Komunikat i zapis wystąpień](https://press.vatican.va/content/salastampa/en/bollettino/pubblico/2021/06/01/210601e.html) oraz konstytucja tworzą ścieżkę bez odtwarzacza. Materiał z prezentacji, nie akt. Nie sprawdzono playbacku, napisów ani licencji. |
 | KAT-02-06-A02 | [Cztery daty dekretu KEP](../assets/02_06_cztery_daty_dekretu_kep.svg), autorska ilustracja | Daty z Akt KEP nr 31/2019, s. 26–28. Raster Inkscape skontrolowany wizualnie, tytuł i opis w SVG; równoważna tabela w lekcji. Odstępy schematyczne. Nie liczona jako nagranie. |
+
+## Lekcja 85.1 — 27.12.2026
+
+- [H5P: cztery kroki aktywnego słuchania](../h5p/85_01_aktywne_sluchanie.h5p) — autor: opracowanie własne kursu, autorskie grafiki i GIF; tekst alternatywny w lekcji; kontrola struktury i zapisu, renderowanie Moodle otwarte. Licencja repo do potwierdzenia przed publiczną dystrybucją.

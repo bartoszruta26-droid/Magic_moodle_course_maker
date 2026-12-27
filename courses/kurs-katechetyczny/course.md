@@ -5037,7 +5037,7 @@ Program 840 godzin (propozycja dydaktyczna, nie wymóg kanoniczny). Źródła: P
 
 #### 85.1. Aktywne słuchanie
 - Plik: `85_01_aktywne_sluchanie.md`
-- Status: do opracowania; rekonstrukcja robocza do porównania z oryginałem
+- Status: wersja robocza, 597 słów; sześć kart, trzy warsztaty, animowany H5P. Cel 2500–3500; recenzja i Moodle otwarte; rekonstrukcja do porównania z oryginałem. [Materiał](85_01_aktywne_sluchanie.md)
 
 #### 85.2. Komunikacja potrzeb
 - Plik: `85_02_komunikacja_potrzeb.md`
