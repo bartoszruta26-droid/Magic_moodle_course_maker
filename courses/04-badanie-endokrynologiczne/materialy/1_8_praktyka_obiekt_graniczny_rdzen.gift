@@ -1,0 +1,71 @@
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_01::Co oznacza R w ćwiczeniu {
+=Jawnie określony wspólny rdzeń#R to wspólne pola artefaktu.
+~Wszystkie pola lokalne#Pola lokalne należą do L.
+~Wiedzę osób#Nie badamy osób.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_02::Które karty B1 zachowują zgodny rdzeń {
+=X1 i Y1#Cztery wspólne pola pozostają równe.
+~X1 i Y3#Y3 zmienia rodzaj obiektu.
+~Y1 i Y3#Y3 zmienia rodzaj obiektu.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_03::Co jest rozbieżne w Y2 {
+=Wersja#Wersja 2 różni się od 1.
+~ID#ID pozostaje B2.
+~Zakres#Zakres pozostaje T.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_04::Czy zmiana kolejności w U1 i U2 tworzy nowy obiekt {
+=Nie w tym katalogu#Wspólny ID i nazwa są zachowane.
+~Tak zawsze#Zmiana porządku nie tworzy obiektu.
+~Tak jeśli widoki mają różne etykiety#Etykiety są lokalne.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_05::Jak ocenić U3 przy zadeklarowanym wyborze częściowym {
+=Może być kompletnym zapisem wyboru#Zakres widoku jest odrębny od zasobu.
+~C3 przestaje istnieć w repozytorium#C3 nadal występuje we wspólnej kartotece.
+~Ma automatycznie pełny zakres wszystkich kart#Zadeklarowano tylko wybrane karty.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_06::Co oznacza pole B2 obecne w P i Q w modelu D {
+=Wspólną lokalizację odmiennych oznaczeń#Definicje nadal są lokalne.
+~Identyczną definicję P i Q#To nie dowód równoważności.
+~Zanik granicy wspólnej#Wspólny obrys nie znika.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_07::Ile pól pierwotnego obrysu pokrywa L3 {
+=6#Pokrywają się kolumny B i C.
+~9#L3 przesuwa jedną kolumnę.
+~3#Pokrywają się dwie kolumny.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_08::Co oznacza brak N w A1 {
+=Pole poza zakresem A#N należy tylko do typu B.
+~Brak wspólnego rdzenia#Wspólne pola pozostają.
+~Błąd lokalny A#A wymaga M.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_09::Która karta E pomyliła lokalne M ze wspólną wersją {
+=A2#M1 wstawiono zamiast V1.
+~B1#B1 zachowuje V1.
+~B2#B2 zachowuje V1.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_10::Która z kart E ma zgodny rdzeń i brak wymaganej lokalnej informacji {
+=B2#N jest wymagane w typie B i puste.
+~A2#Rdzeń A2 jest rozbieżny.
+~A1#A1 ma wymagane M.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_11::Której relacji brakuje w F3 względem V2 {
+=B–C#F3 zawiera A–B i A–C.
+~A–B#A–B występuje.
+~A–C#A–C występuje.
+}
+
+::ENDO_FORM_01_08_OBIEKT_GRANICZNY_12::Czego nie dowodzi zachowanie rdzenia w fikcyjnej karcie {
+=Rzeczywistej skuteczności współpracy#Nie obserwowano ludzi ani praktyk.
+~Zgodności określonych wspólnych pól#To własność formalna sprawdzalna w tabeli.
+~Możliwości wskazania konkretnej wersji#Wersja należy do jawnego R.
+}
