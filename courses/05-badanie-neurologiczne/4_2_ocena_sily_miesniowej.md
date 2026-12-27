@@ -1413,6 +1413,26 @@ Poniższe źródła stanowią podstawę do dalszej nauki. Należy korzystać z a
 | MG | Myasthenia gravis – miastenia |
 | ROM | Range of Motion – zakres ruchu |
 
+## 29. Warsztat interpretacji zapisu siły i rzeczywistej funkcji
+
+W tej pracowni nie wykonujemy manualnego badania siły ani powtarzanych skurczów na osobach. [UKRI – MRC Muscle Scale](https://www.ukri.org/councils/mrc/facilities-and-resources/find-an-mrc-facility-or-resource/mrc-muscle-scale/) opisuje stopnie siły w odniesieniu do oczekiwanej siły danego mięśnia. Jest to skala porządkowa, nie liniowy pomiar siły w niutonach czy procentach. Różnicy dwóch stopni nie należy utożsamiać z dwukrotną zmianą siły. [WHO ICF](https://www.who.int/docs/default-source/classification/icf/icfbeginnersguide.pdf#page=11) odróżnia funkcje i struktury ciała, czynności oraz uczestnictwo w sytuacjach życiowych, uwzględniając środowisko. Zapis stopnia klinicznego i relacja o codziennym funkcjonowaniu to odrębne informacje.
+
+| Karta | Modelowy zapis | Kierunek rozwiązania |
+|---|---|---|
+| MS1 | W dwóch raportach zapisano stopnie 3 i 4 z różnych ruchów. | Nie porównywać bez ustalenia ruchu, strony i warunków. |
+| MS2 | Zmianę stopnia 2 na 4 nazwano podwojeniem siły. | Skorygować; porządkowe stopnie nie stanowią liniowych jednostek. |
+| MS3 | Brak oceny z powodu przerwania czynności wpisano jako 0. | Oddzielić brak wyniku od ocenionej wartości. |
+| MS4 | W dokumencie zapisano stopień siły, lecz brak danych o funkcji codziennej. | Nie dopisywać samodzielności lub zależności na podstawie stopnia. |
+| MS5 | Dwa dokumenty podają wynik kliniczny oraz relację o czynności z różnymi datami. | Zapisać oba źródła, nie łączyć automatycznie. |
+| MS6 | W modelowej relacji pojawia się nagłe osłabienie ręki. | NICE NG127: nowe nagłe osłabienie może wskazywać na zdarzenie naczyniowe; w realnym zagrożeniu natychmiast wezwać właściwą pomoc. |
+
+### Audyt metadanych
+
+W 16 modelowych kartach siły 12 zawiera stronę, 10 warunki oceny, a 8 obydwie informacje: 75%, 62,5% i 50%. Co najmniej jedno pole: 12+10−8=14/16 (87,5%); dwie karty nie mają żadnego. Liczby opisują dokumenty, nie rozkład siły, a brak pola nie oznacza wyniku prawidłowego. Nie tworzymy wniosków o przebiegu choroby.
+
+[H5P — cztery pola opisu siły](h5p/04_02_cztery_pola_opisu_sily.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją. Alternatywa tekstowa: tabela MS1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane. [NICE NG127, 1.7.1](https://www.nice.org.uk/guidance/ng127/chapter/recommendations-for-adults-aged-over-16) odczytano 27.12.2026. Recenzja neurologiczna i fizjoterapeutyczna otwarta.
+
+
 ---
 
 **Najważniejszy wniosek:** stopień MRC ma znaczenie tylko wtedy, gdy wiadomo, jaki ruch zbadano, w jakiej pozycji, przy jakim zakresie, z jaką stabilizacją i z jakim oporem. Precyzyjny opis ograniczeń jest równie ważny jak sama punktacja.
