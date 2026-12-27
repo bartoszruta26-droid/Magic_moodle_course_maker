@@ -40,11 +40,13 @@ NICE CG178 dla dorosłych z psychozą lub schizofrenią opisuje ocenę wyjściow
 
 | Element | Przykładowa organizacja według CG178 (dorosły) |
 |---|---|
-| Waga, pomiar talii, ciśnienie, tętno | Wyjściowa dokumentacja; masa ciała co tydzień przez pierwszych 6 tygodni, potem w 12. tygodniu, po roku i corocznie |
-| Glukoza lub HbA1c i lipidy | Wyjściowo, kontrola w 12. tygodniu, po roku i corocznie według planu opieki |
+| Masa ciała | Dokumentacja wyjściowa; odczyty co tydzień w pierwszych 6 tygodniach, następnie w 12. tygodniu, po roku i corocznie. |
+| Obwód talii | Odrębny zapis wyjściowy i coroczny. |
+| Tętno i ciśnienie | Odrębny zapis wyjściowy, w 12. tygodniu, po roku i corocznie. |
+| Glukoza na czczo lub HbA1c oraz lipidy | Wyjściowo, kontrola w 12. tygodniu, po roku i corocznie według planu opieki |
 | Prolaktyna | Pomiar wyjściowy, dalsze badania zależnie od objawów i decyzji klinicznej |
 | Odżywianie i aktywność | Wyjściowa ocena, wsparcie uwzględniające możliwości i preferencje |
-| Odpowiedzialność | Zespół specjalistyczny początkowo, przekazanie do POZ udokumentowane |
+| Odpowiedzialność | Zespół specjalistyczny przez co najmniej 12 miesięcy lub do stabilizacji, zależnie od tego, co trwa dłużej; ewentualne przekazanie do POZ w uzgodnionym modelu opieki wspólnej. |
 
 Nie należy przenosić tej tabeli bez zmian na dzieci, młodzież ani wszystkie inne wskazania lekowe. W terapii litem znaczenie mają m.in. czynność nerek, tarczycy, stężenie wapnia i monitorowanie stężenia leku zgodnie z właściwym protokołem [2,5]. Nie obliczamy dawki ani nie modyfikujemy jej według ćwiczenia.
 
@@ -93,11 +95,39 @@ Opis: alarm wymaga interwencji bez oczekiwania na planową konsultację; w pozos
 
 Wypełnij kartę: kod osoby fikcyjnej, data rozpoczęcia terapii, wynik wyjściowy, termin kontroli, uzyskany wynik z jednostką, zmiana, zgłaszane objawy, osoba odpowiedzialna i potwierdzenie kontaktu. Brak wyniku oznacz jako „brak”, nie jako prawidłowy. Zaliczenie: chronologia, jednostki, rachunki, ocena pilności i komunikacja (0–4 za kategorię, próg 16/20). Nierozpoznanie alarmu lub samodzielne zalecanie zmiany leku wymaga powtórzenia zajęć.
 
+## 8. Pracownia D — ciągłość monitorowania i zakres odpowiedzialności
+
+Zgodnie z NICE CG178, 1.3.6.4 i 1.3.6.5 [3], ocena tolerancji leczenia obejmuje obok ogólnego zdrowia fizycznego także obraz funkcjonowania i możliwe nakładanie się działań niepożądanych z objawami psychicznymi. Odpowiedzialność organizacyjna za kontrolę nie jest tym samym co samodzielna interpretacja każdego wyniku. W praktyce nie należy uznawać upływu określonej liczby miesięcy za samoczynne przekazanie opieki. Właściwy model zależy od sytuacji oraz rzeczywistych uzgodnień zespołu. Brytyjskie wytyczne służą tu analizie źródła, nie zastępują polskich zasad organizacji świadczeń ani indywidualnego planu opieki.
+
+### Stanowisko D1. Trzy statusy kontroli
+
+W fikcyjnym formularzu uwzględnij oznaczenia: zaplanowana, potwierdzona wykonana oraz wymaga wyjaśnienia. Data planu nie potwierdza wykonania; wynik bez daty nie pozwala ustalić właściwego okresu odniesienia; odebranie informacji nie jest potwierdzeniem decyzji klinicznej. Dwie karty dotyczą zbliżonych, lecz nieidentycznych elementów kontroli: zapis glikemii i zapis profilu lipidowego. W części formularza użyto ogólnej etykiety „metabolizm”, która maskuje różnicę. Rozdziel pola tak, aby można było zweryfikować status każdego bez domyślania się danych.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| EP1 | Formularz mówi „kontrola wykonana”, lecz zawiera tylko termin. | Nie utożsamiać terminu z wynikiem; potwierdzić źródło dokumentu. |
+| EP2 | Odnotowano pomiar glikemii, brak kontekstu pobrania. | Oznaczyć brak; nie zmieniać etykiety na wynik na czczo. |
+| EP3 | Formularz wypełniono słowem „metabolizm prawidłowy”, bez danych. | Nie da się zweryfikować zakresu; przekazać neutralne pytanie do zespołu. |
+| EP4 | Termin odpowiedzialności zespołu specjalistycznego upłynął, brak uzgodnionego przekazania. | Ustalić rzeczywistą odpowiedzialność, nie oznaczać automatycznie POZ jako przejmującej. |
+| EP5 | Nową dolegliwość przypisano wcześniejszemu rozpoznaniu psychiatrycznemu bez oceny. | Zachować opis nowego objawu; właściwa ocena wymaga uwzględnienia stanu somatycznego. |
+| EP6 | Osoba zgłasza niepokojące zmiany podczas leczenia i obawia się stygmatyzacji. | Przyjąć informację z szacunkiem, zapewnić dostęp do właściwego zespołu; nie modyfikować leków. |
+
+### Stanowisko D2. Licznik dokumentacji
+
+W modelowych 20 kartach zaplanowanych kontroli 15 zawiera wynik, 14 datę pobrania, a 12 obydwa pola: 75%, 70%, 60%. Co najmniej jedno: 15 + 14 − 12 = 17/20 (85%); trzy karty nie mają żadnego. Wyniki mówią o kompletności dokumentów, nie o stanie zdrowia. Prowadzący podaje dodatkowo, że na pięciu kartach występuje brak wyniku; kursant nie może nazwać ich prawidłowymi ani nieprawidłowymi. W rzeczywistej opiece należy ustalić właściwe źródło informacji i odpowiedzialność.
+
+### Stanowisko D3. Przekazanie w sposób wolny od stygmatyzacji
+
+Opracuj dwa zdania do fikcyjnego przekazania: „W modelowym raporcie odnotowano nową relację o zmianie samopoczucia, przy czym nie potwierdzono kontekstu jednego wyniku. Proszę właściwy zespół o ocenę informacji i wyjaśnienie statusu kontroli”. Nie przypisuj osobie intencji ani nie opisuj jej wyłącznie przez dotychczasowe rozpoznanie. W sytuacji faktycznego zagrożenia życia lub zdrowia pierwszeństwo ma odpowiednia natychmiastowa pomoc (112/999), nie kompletowanie arkusza. Zaliczenie stanowią sześć kart po dwa punkty, cztery punkty za rachunki i dwa za neutralny komunikat. Nie jest to kwalifikacja zawodowa.
+
+[H5P — cztery pola ciągłości opieki](h5p/09_09_cztery_pola_monitorowania.h5p): autorska klikana infografika, czteroklatkowa animacja GIF bez zapętlenia, trzy zadania z decyzją. Alternatywa tekstowa: tabela EP1–6. Pakiet wymaga bibliotek z manifestu, renderowanie i import do Moodle nieprzetestowane. Recenzja endokrynologiczna i psychiatryczna pozostaje otwarta.
+
+
 ## Piśmiennictwo
 
 1. NICE. Thyroid disease: assessment and management. NG145, recommendations [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng145/chapter/recommendations
 2. NICE. Depression in adults: treatment and management. NG222 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/ng222/chapter/Recommendations
-3. NICE. Psychosis and schizophrenia in adults: prevention and management. CG178 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/cg178/resources/psychosis-and-schizophrenia-inadults-prevention-and-management-35109758952133
+3. NICE. Psychosis and schizophrenia in adults: prevention and management. CG178 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/cg178/resources/psychosis-and-schizophrenia-in-adults-prevention-andmanagement-pdf-35109758952133#page=16
 4. American Diabetes Association Professional Practice Committee. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027. Diabetes Care. 2027;50(Suppl 1) [Internet]. [cyt. 24.12.2026]. https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes
 5. NICE. Bipolar disorder: assessment and management. CG185 [Internet]. [cyt. 24.12.2026]. https://www.nice.org.uk/guidance/cg185/chapter/recommendations
 6. Petersenn S, et al. Diagnosis and management of prolactin-secreting pituitary adenomas: a Pituitary Society international Consensus Statement. Nat Rev Endocrinol. 2023. doi:10.1038/s41574-023-00886-5. https://www.nature.com/articles/s41574-023-00886-5
