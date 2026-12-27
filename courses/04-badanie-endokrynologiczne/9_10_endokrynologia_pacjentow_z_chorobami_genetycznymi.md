@@ -145,6 +145,40 @@ W drugiej rundzie dwie fikcyjne karty zawierają to samo oznaczenie wariantu, le
 
 [NICE NG43](https://www.nice.org.uk/guidance/NG43) [13] opisuje okres przed przejściem, w jego trakcie i po przekazaniu do usług dla dorosłych. W ćwiczeniu nie zakładamy, że ukończenie danego wieku samo oznacza zakończenie odpowiedzialności dotychczasowego zespołu. Zaznaczamy, czy istnieje potwierdzony odbiorca, czy uczestnik ma dostępną informację o dalszym kontakcie i które elementy pozostają otwarte. W kartach ujmujemy preferencje osoby, bez żądania prywatnych danych genetycznych lub reprodukcyjnych. Źródło zagraniczne służy analizie organizacyjnej, nie stanowi polskiego przepisu. Po dwa punkty za sześć kart, cztery za obliczenia oraz nazwanie ograniczenia. Animowana mapa wcześniejszego warsztatu pozostaje bez zmian; dodatkowe karty tekstowe nie modyfikują jej kryteriów.
 
+## 10. Pracownia F – cel informacji genetycznej i świadoma decyzja
+
+Informacja o wariancie ma znaczenie zależne również od celu, dla którego wykonano test. [MedlinePlus Genetics – zastosowania badań][14] rozróżnia między innymi diagnostykę przy podejrzeniu określonej choroby, ocenę nosicielstwa, badania predykcyjne i przesiew noworodków. Wynik otrzymany w jednym celu nie odpowiada automatycznie na wszystkie pozostałe pytania. W endokrynologii należy zachować odrębność potwierdzenia uwarunkowania genetycznego, oceny aktualnej funkcji gruczołu i planu nadzoru. Nie wybieramy metody badań dla rzeczywistej osoby i nie ustalamy jej ryzyka reprodukcyjnego.
+
+### Stacja F1. Cel i granica wniosku
+
+| Cel w modelowym dokumencie | Co należy rozpoznać | Czego nie wnioskujemy |
+|---|---|---|
+| Diagnostyczny | Pytanie o określone podejrzenie | Że zakres obejmuje wszystkie możliwe zaburzenia |
+| Nosicielstwo | Informacja o określonej zmianie w danym kontekście dziedziczenia | Że osoba na pewno ma chorobę lub każdy krewny ma ten sam wynik |
+| Predykcyjny | Informacja o predyspozycji do określonego stanu | Że stan musi się ujawnić albo występuje już dziś |
+| Przesiewowy | Wstępne wyłanianie osób wymagających dalszej oceny | Że dodatni sygnał zawsze stanowi rozpoznanie |
+
+Zadanie: przy każdej karcie wskaż cel, opisany zakres, status, a następnie jedno pytanie do uprawnionego zespołu. Jeżeli w dokumencie brak celu, wpisz „nie przedstawiono”. [MedlinePlus Genetics – przesiew a diagnostyka][15] jest odsyłaczem edukacyjnym do rozróżnienia, a nie instrukcją wyboru badań w polskim systemie.
+
+### Stacja F2. Sześć kart decyzji komunikacyjnych
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| EG13 | Dokument przesiewowy przedstawiono jako potwierdzone rozpoznanie. | Zachować charakter wyniku i potrzebę właściwej oceny. |
+| EG14 | W modelowej karcie nosicielstwa brakuje informacji o kontekście dziedziczenia. | Nie wnioskować o chorobie osoby ani krewnych; wskazać brak. |
+| EG15 | Raport predykcyjny opisano jako stwierdzenie obecnej niewydolności gruczołu. | Rozdzielić informację genetyczną od aktualnej funkcji hormonalnej. |
+| EG16 | W formularzu brak informacji o ograniczeniach badania. | Oznaczyć brak; nie deklarować, że rozmówca otrzymał pełne wyjaśnienie. |
+| EG17 | Osoba chce odroczyć decyzję wobec niedostatecznie zrozumiałej informacji. | Uszanować decyzję, zaproponować wyjaśnienie przez właściwego specjalistę, nie wywierać presji. |
+| EG18 | Członek rodziny domaga się wyniku innej osoby. | Nie udostępniać danych w ramach ćwiczenia; rozróżnić potrzebę informacji od uprawnienia. |
+
+### Stacja F3. Pytanie i dobrowolność
+
+[MedlinePlus Genetics – informed consent][16] wyjaśnia znaczenie informacji o korzyściach, ograniczeniach i możliwych konsekwencjach przed podjęciem dobrowolnej decyzji. Źródło opisuje ogólne pojęcie w kontekście USA, nie polskie przepisy dotyczące zgody. Uczestnik przygotowuje neutralne pytania, np. „Co dokładnie może ustalić ten test, a czego nie rozstrzygnie?” oraz „Kto wyjaśni ewentualne niejednoznaczne wyniki?”. W modelu nie pobieramy zgody na prawdziwe badania ani nie wyliczamy indywidualnego ryzyka. Przyznaj po dwa punkty za sześć kart i cztery za odrębność celu, ograniczenia, dobrowolności i ochrony danych. Dotychczasowy H5P pozostaje powiązany z warsztatem raportu; dodatkowe ćwiczenie tekstowe pogłębia jego kontekst.
+
+[14]: https://medlineplus.gov/genetics/understanding/testing/uses/
+[15]: https://medlineplus.gov/genetics/understanding/testing/differenttests/
+[16]: https://medlineplus.gov/genetics/understanding/testing/informedconsent/
+
 ## Zaliczenie
 
 Uczestnik oddaje kartę nadzoru, dwa rachunki, opis sześciu scenariuszy i plan przekazania do opieki dorosłych. Kryteria (każde 0–4): rozróżnienie genotypu i fenotypu, jakość danych, bezpieczeństwo, komunikacja i ciągłość opieki. Próg 16/20, obowiązkowo rozpoznanie alarmu E i brak samodzielnego zmieniania terapii.
@@ -166,5 +200,9 @@ Uczestnik oddaje kartę nadzoru, dwa rachunki, opis sześciu scenariuszy i plan 
 
 12. National Library of Medicine. [MedlinePlus Genetics: What are reduced penetrance and variable expressivity?](https://medlineplus.gov/genetics/understanding/inheritance/penetranceexpressivity/), EN.
 13. NICE. [NG43: Transition from children’s to adults’ services](https://www.nice.org.uk/guidance/NG43), EN; odsyłacze sprawdzono 27.12.2026.
+
+14. National Library of Medicine. [Uses of genetic testing](https://medlineplus.gov/genetics/understanding/testing/uses/), EN.
+15. National Library of Medicine. [Screening tests and diagnostic tests](https://medlineplus.gov/genetics/understanding/testing/differenttests/), EN.
+16. National Library of Medicine. [Informed consent](https://medlineplus.gov/genetics/understanding/testing/informedconsent/), EN; odsyłacze 14–16 sprawdzono 27.12.2026.
 
 **Status:** materiał do niezależnej recenzji endokrynologicznej i genetycznej oraz testu importu Moodle.
