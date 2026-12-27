@@ -191,6 +191,27 @@ W niektórych zbiórkach oznacza się kreatyninę w moczu, aby ocenić prawdopod
 
 Wynik kreatyniny należy oceniać wraz z objętością, czasem zbiórki, budową ciała i wcześniejszymi wynikami. Niska kreatynina może wskazywać na niepełną zbiórkę, ale może również wynikać z małej masy mięśniowej. Wysoka wartość nie dowodzi automatycznie, że zebrano materiał prawidłowo.
 
+<a id="kreatyninuria-cztery-pola"></a>
+
+#### 4.5.1. Kreatyninuria: stężenie, ilość, czas i kompletność
+
+Fikcyjny raport zawierający samo stężenie kreatyniny nie pozwala ustalić jej dobowego wydalania. [EFLM 2023, sekcja 5.4.1.3](https://doi.org/10.1515/cclm-2024-0070) omawia zastosowanie kreatyniny w interpretacji pomiarów moczu. [KDIGO 2024, tabela 16](https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=76) wskazuje, że zmienność wydalania kreatyniny może wpływać także na stosunki albuminy i białka do kreatyniny. Nie utożsamiamy kreatyninurii ani stężenia w moczu z eGFR. Nie przyjmujemy jednego kryterium ważności zbiórki dla wszystkich osób.
+
+Na kartach ćwiczeniowych stężenie 6 mmol/l i objętość 1,5 l oznaczają 9 mmol w zebranym materiale. Tylko gdy opisano pełną zbiórkę 24-godzinną, można przedstawiać tę wielkość jako wynik wydalania dobowego, z uwzględnieniem oceny wiarygodności. Wynik liczbowy nie potwierdza kompletności. Brak informacji zachowujemy, nie doszacowujemy pominiętych porcji.
+
+| Karta | Fikcyjny raport | Odczyt |
+|---|---|---|
+| KRE1 | 6 mmol/l, 1,5 l, czas nieznany | 9 mmol w zebranej objętości; brak podstawy do podania mmol/dobę. |
+| KRE2 | 6 mmol/l, 1,5 l, 24 h; zgłoszono pominiętą porcję | 9 mmol w zebranym materiale; wydalanie dobowe niepewne. |
+| KRE3 | 6000 µmol/l, 1,5 l | 6 mmol/l, zatem 9 mmol; zachować jednostkę. |
+| KRE4 | 6 mmol/l bez objętości | Brak podstawy do obliczenia całkowitej ilości. |
+| KRE5 | Wynik podobny do wcześniejszego, ale czas zbiórki nieudokumentowany | Podobieństwo nie potwierdza kompletności. |
+| KRE6 | Niska kreatyninuria przy udokumentowanej małej masie mięśniowej | Nie rozstrzygać kompletności wyłącznie na podstawie wartości. |
+
+**Warsztat:** porównaj karty KRE1 i KRE2. W obu rachunek jest identyczny, lecz ograniczenia dotyczą różnych informacji. Za każde poprawne rozróżnienie przyznaj dwa punkty; dodatkowo dwa za przeliczenie µmol/l na mmol/l. Wysoki wynik nie jest potwierdzeniem pełnej zbiórki, a niski nie dowodzi jej niekompletności. Dane są całkowicie wymyślone, nie są progami diagnostycznymi. W rzeczywistej sytuacji interpretacja należy do właściwego zespołu.
+
+[H5P – cztery pola kreatyninurii](h5p/04_04_cztery_pola_kreatyninurii.h5p): cztery klikalne punkty, cztery slajdy, czteroklatkowy GIF 3,2 s bez zapętlenia oraz trzy pytania z informacją zwrotną. Alternatywą są powyższa tabela i opis rachunku. Pakiet content-only, test renderowania i importu Moodle otwarte. Niezależna recenzja kliniczna pozostaje konieczna.
+
 ### 4.6. Konserwanty i bezpieczeństwo
 
 Konserwant dobiera laboratorium do konkretnego oznaczenia. Niektóre pojemniki zawierają kwas lub inną substancję stabilizującą. Konserwant może być żrący lub toksyczny. Pacjent nie powinien go wylewać, dotykać ani samodzielnie przelewać do innego pojemnika. Pojemnik należy przechowywać poza zasięgiem dzieci i zwierząt, szczelnie zamknięty i zgodnie z instrukcją.

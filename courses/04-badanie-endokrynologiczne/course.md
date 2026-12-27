@@ -523,6 +523,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Metanefryny i normetanefryny w moczu · [Stężenie, wydalanie i stosunek do kreatyniny](4_4_badania_moczu_w_endokrynologii.md#metanefryny-stezenie-a-wydalanie) · [Karta ćwiczeń CSV](materialy/4_4_karta_jednostek_metanefryn.csv)
 - Dobowe wydalanie sodu i potasu
 - Wapń, fosforany i kreatynina w moczu
+- [Cztery pola kreatyninurii](4_4_badania_moczu_w_endokrynologii.md#kreatyninuria-cztery-pola) · [H5P](h5p/04_04_cztery_pola_kreatyninurii.h5p)
 - [CCCR: jednostki i zbiórka](4_4_badania_moczu_w_endokrynologii.md#cccr-jednostki-i-zbiorka) · [Karta ćwiczeń CSV](materialy/4_4_karta_jednostek_cccr.csv)
 - [Fosforany: stężenie a wydalanie frakcyjne](4_4_badania_moczu_w_endokrynologii.md#fosforany-stezenie-a-frakcja) · [Karta ćwiczeń CSV](materialy/4_4_karta_fosforanow_probek_sparowanych.csv)
 - [TRP a TmP/GFR](4_4_badania_moczu_w_endokrynologii.md#trp-tmp-gfr-a-fosfatemia) · [Karta ćwiczeń CSV](materialy/4_4_karta_trp_i_tmp_gfr.csv)
