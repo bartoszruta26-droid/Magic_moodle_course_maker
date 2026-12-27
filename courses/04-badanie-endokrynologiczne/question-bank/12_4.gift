@@ -1,0 +1,71 @@
+::ENDO_12_04_01_warstwa::Co oznacza O w modelu? {
+=Umowny stan oscylatora#O jest oddzielne od widoku
+~Symbol odniesienia#To R
+~Zawsze widok#To Y
+}
+
+::ENDO_12_04_02_identyczne::A-S i A-M mają identyczne Y. Co z O? {
+=Może się różnić#Modele podają odstępy 4 i 5
+~Musi być identyczne#Widok nie rozstrzyga warstwy
+~Musi być zerowe#Nie ma takiej przesłanki
+}
+
+::ENDO_12_04_03_faza::R ma jedynkę na 4, O na 5. Jaka różnica? {
+=1#Pięć minus cztery
+~4#To pozycja R
+~5#To pozycja O
+}
+
+::ENDO_12_04_04_maskowanie::Co definiuje reguła M? {
+=Widok może być przesłonięty mimo odrębnego O#Nie wymaga zmiany O
+~O zawsze przyjmuje R#To nie reguła M
+~Brak O#O nadal istnieje jako osobna warstwa
+}
+
+::ENDO_12_04_05_przejscie::O ma jedynki 5, 9, 12, 15, 19. Jakie odstępy? {
+=4, 3, 3, 4#Różnice kolejnych indeksów
+~4, 4, 4, 4#Pomija przejście
+~5, 9, 12, 15#To pozycje
+}
+
+::ENDO_12_04_06_etykiety::Wszystkim indeksom dodano 2. Co z odstępami? {
+=Bez zmiany#Wspólny składnik się znosi
+~Większe o 2#Zmiana początku nie zmienia różnicy
+~Zero#Nie znika przebieg
+}
+
+::ENDO_12_04_07_alternatywa::O i R mają rozłączne jedynki. C3 pokazuje oba zbiory. Co z liczbą jedynek? {
+=Rośnie w Y względem O#Widok obejmuje dodatkowe znaczniki
+~Musi pozostać taka sama#Nie przy tej regule
+~O zanika#O nie ulega zmianie
+}
+
+::ENDO_12_04_08_wspolne::C4 pokazuje jedynki tylko gdy oba wiersze mają jedynkę. Są rozłączne. Co z Y? {
+=Brak jedynek#Zbiory nie mają części wspólnej
+~Wszystkie O#To inna reguła
+~Zanik oscylatora#Widok nie dowodzi zaniku O
+}
+
+::ENDO_12_04_09_brak::W C5 O na pozycji 5 jest nieznane. Jak zapisać Y przy regule Y równe O? {
+=Nieznane#Brak przenosi się do widoku
+~Zero#Nie mamy takiego odczytu
+~Jeden#Nie wolno domyślać się wzorca
+}
+
+::ENDO_12_04_10_kopia::D4 jest kopią D1 z inną paletą. Czy nowy przebieg? {
+=Nie#To inne przedstawienie tej samej karty
+~Tak#Kolor nie tworzy zdarzenia
+~Nie istnieje D1#Kopia nie usuwa oryginału
+}
+
+::ENDO_12_04_11_zbieznosc::O i R mają równe okresy w krótkim oknie. Czy dowodzi to przyczyny? {
+=Nie#Zbieżność może być zgodna z różnymi mechanizmami
+~Tak zawsze#Brak reguły zależności
+~Wyklucza synchronizację#Nie ma podstawy do wykluczenia
+}
+
+::ENDO_12_04_12_raport::D1 ma znane Y i R, nieznane O. Co podać? {
+=Relację Y do R i brak O#Zachowuje zakres danych
+~Pewny okres O#O jest nieznane
+~Brak wszystkich informacji#Y i R są znane
+}
