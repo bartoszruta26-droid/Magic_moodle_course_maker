@@ -1,0 +1,71 @@
+::ENDO_FORM_01_03_01_zero::Jeśli bieżące e wynosi zero, co daje zadana reguła M po kroku? {
+~Musi wyzerować pamięć#Zero różnicy nie oznacza resetu.
+=Zachowuje poprzednią wartość#Dopisanie zera nie zmienia sumy.
+~Podwaja stan#Reguła dodaje tylko e.
+}
+
+::ENDO_FORM_01_03_02_p::Czy dla P bieżąca liczba wyznacza pole P bez historii? {
+~Nie#P nie zawiera poprzednich odchyleń.
+~Tylko gdy M wynosi zero#M nie jest argumentem tej reguły.
+=Tak#P jest równe bieżącemu e.
+}
+
+::ENDO_FORM_01_03_03_m::M przed krokiem wynosi 5, a e wynosi minus 2. Ile po kroku? {
+=3#Pięć plus minus dwa daje trzy.
+~7#Odjęto ujemną liczbę zamiast ją dodać.
+~Minus 2#To bieżące pole e, nie pamięć.
+}
+
+::ENDO_FORM_01_03_04_poczatek::Dwie listy różnic są identyczne, ale początki M różnią się o 3. Co z pamięcią po dodaniu? {
+~Różnica znika#Nie podano resetu.
+~Różnica zawsze wynosi 0#Początkowy stan ma znaczenie.
+=Różnica pozostaje 3#Dodano identyczne liczby do różnych początków.
+}
+
+::ENDO_FORM_01_03_05_algebra::Dla papierowej karty P r wynosi 10, d wynosi 4. Ile wynosi e w rozwiązaniu? {
+~6#To cała różnica r i d.
+=3#Różnica r i d podzielona na dwa.
+~0#Rozwiązanie P dopuszcza niezerowe e.
+}
+
+::ENDO_FORM_01_03_06_mstar::W punkcie stałym M przy r 10 i d 4 ile wynosi M? {
+=6#Różnica r i d, e w punkcie stałym to zero.
+~0#Niezerowa pamięć może współistnieć z e równym zero.
+~3#To rozwiązanie e karty P.
+}
+
+::ENDO_FORM_01_03_07_stala::Czy algebraiczne rozwiązanie karty P wyznacza numer kroku jego osiągnięcia? {
+=Nie#Karta P nie ma reguły przejścia.
+~Tak, krok drugi#Nie podano takiej iteracji.
+~Tak, zawsze krok pierwszy#Nie ma sekwencji w karcie P.
+}
+
+::ENDO_FORM_01_03_08_j::Dla J r 7 i d 3, M początkowe 1. Jaki jest kolejny i następny stan? {
+~4 potem 4#To reguła M, nie J.
+~1 potem 1#Początek nie jest punktem stałym.
+=7 potem 1#Reguła J wraca po dwóch krokach.
+}
+
+::ENDO_FORM_01_03_09_punkt::Czy sam fakt istnienia punktu stałego J gwarantuje dojście z M początkowego 1? {
+~Tak#Punkt stały nie opisuje każdej drogi.
+=Nie#Przy zadanych liczbach J naprzemiennie przyjmuje 1 i 7.
+~Tylko dlatego, że r jest dodatnie#Znak r nie dowodzi dojścia.
+}
+
+::ENDO_FORM_01_03_10_brak::W D2 M0 2, M3 5, e1 2, brak e0 i e2. Co identyfikujemy? {
+=Sumę brakujących równą 1#Nie ma jednej pary brakujących składników.
+~Oba e równe 1#Dałyby inną końcową sumę.
+~e0 zawsze zero#To tylko jeden wariant.
+}
+
+::ENDO_FORM_01_03_11_reset::Czy jawny reset M pomiędzy krokami można pominąć przy odtwarzaniu sumy? {
+~Tak#Odtworzenie wymaga pełnej zadanej reguły.
+=Nie#Zmienia stan, od którego dodajemy dalsze wartości.
+~Tylko gdy e dodatnie#Znak e nie usuwa resetu.
+}
+
+::ENDO_FORM_01_03_12_zmiana::W D3 d przyjmuje 2 i 5 przy stałym r 8. Czy istnieje wspólne M dla obu punktów stałych? {
+~Tak, zawsze 6#Dla d 5 warunek wymaga 3.
+~Tak, zawsze 0#Pamięć nie jest bieżącą różnicą.
+=Nie#W dwóch niezmiennych kartach punkty wynoszą 6 i 3.
+}

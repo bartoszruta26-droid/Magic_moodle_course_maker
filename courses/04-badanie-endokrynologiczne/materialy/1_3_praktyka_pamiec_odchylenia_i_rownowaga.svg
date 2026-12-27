@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="490" viewBox="0 0 900 490" role="img" aria-labelledby="tit desc">
+<title id="tit">Pamięć odchylenia i punkt stały</title><desc id="desc">W listach 3 minus 1 0 i 1 minus 1 0 bieżące końcowe e wynosi zero, lecz pamięć to 2 i 0. Dla kart r8 d2 równowaga P daje y5 e3, M ma punkt stały M6 y8 e0; J oscyluje między M2 i M10, choć punkt stały wynosi 6.</desc>
+<rect width="900" height="490" fill="#f3f6fa"/>
+<text x="35" y="39" font-size="24" font-weight="bold" font-family="sans-serif" fill="#173047">Ta sama różnica nie wyznacza pamięci</text>
+<g fill="#173047" font-family="sans-serif" font-size="17">
+<rect x="30" y="62" width="410" height="175" rx="14" fill="#dbeafe" stroke="#173047"/>
+<text x="50" y="92" font-weight="bold">A · Dwie papierowe historie</text>
+<text x="53" y="129">e: 3, −1, 0</text><text x="225" y="129">e: 1, −1, 0</text>
+<rect x="50" y="145" width="168" height="43" fill="#fff" stroke="#173047"/><text x="61" y="170">M: 0→3→2→2</text>
+<rect x="225" y="145" width="190" height="43" fill="#fff" stroke="#173047"/><text x="239" y="170">M: 0→1→0→0</text>
+<text x="52" y="210">Bieżące e w końcu: zero w obu.</text>
+<rect x="460" y="62" width="410" height="175" rx="14" fill="#fef3c7" stroke="#173047"/>
+<text x="480" y="92" font-weight="bold">B · Karta algebraiczna P</text>
+<text x="482" y="136">r = 8, d = 2</text>
+<text x="482" y="174">y = 5, e = 3, P = 3</text>
+<text x="482" y="209">Brak sekwencji kroków.</text>
+<rect x="30" y="250" width="410" height="175" rx="14" fill="#dcfce7" stroke="#173047"/>
+<text x="50" y="280" font-weight="bold">C · Punkt stały M</text>
+<text x="52" y="318">M: 2 → 6 → 6</text><text x="52" y="354">y = 8, e = 0 przy M = 6</text>
+<text x="52" y="398">Pamięć niezerowa.</text>
+<rect x="460" y="250" width="410" height="175" rx="14" fill="#e2e8f0" stroke="#173047"/>
+<text x="480" y="280" font-weight="bold">D · Punkt stały ≠ dojście</text>
+<rect x="485" y="302" width="340" height="80" fill="#fff" stroke="#173047"/>
+<line x1="505" y1="342" x2="805" y2="342" stroke="#64748b" stroke-dasharray="6 4"/>
+<polyline points="505,365 605,319 705,365 805,319" fill="none" stroke="#173047" stroke-width="3"/>
+<text x="505" y="379">2</text><text x="605" y="315">10</text><text x="705" y="379">2</text><text x="805" y="315">10</text>
+<text x="482" y="407">J: punkt 6, lecz ciąg 2↔10.</text></g>
+<text x="35" y="461" font-size="15" font-family="sans-serif" fill="#173047">Autorska fikcyjna arytmetyka. Nie jest to model fizjologiczny, techniczny ani kliniczny.</text>
+</svg>
