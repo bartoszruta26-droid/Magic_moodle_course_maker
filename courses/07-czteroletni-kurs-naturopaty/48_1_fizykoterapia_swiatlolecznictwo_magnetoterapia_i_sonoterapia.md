@@ -84,6 +84,31 @@ W fikcyjnej publikacji 50 osób przydzielono do grupy, 42 mają wynik po okresie
 
 [H5P — wyrób, cel, dowód, STOP](h5p/48_01_wyrob_cel_dowod_stop.h5p): autorskie hotspoty, porównanie obrazów, krótki GIF i trzy zadania z decyzją. Tekstowa alternatywa w tabelach i kartach. Oceniane są zakres twierdzenia, poprawność danych i bezpieczeństwo. Test Moodle i niezależna recenzja pozostają otwarte.
 
+## Pracownia V. Komparator i możliwość przypisania efektu
+
+W fizykoterapii porównanie wyniku przed interwencją i po niej nie wystarcza do określenia swoistego działania danej technologii. W tym samym czasie mogą zmieniać się dolegliwości, aktywność, inne świadczenia i oczekiwania. Porównanie z pozorowaną interwencją, zwykłą opieką, inną aktywną metodą lub brakiem dodanej interwencji odpowiada na różne pytania. Nie zakładamy, że każdy komparator jest równoważny. [CONSORT 2025, pozycja 24a](https://www.consort-spirit.org/item24a-interventionandcomparator) [5] podkreśla potrzebę rzetelnego raportowania tego, co rzeczywiście otrzymały grupy. Wytyczna dotyczy jakości raportowania, nie jest dowodem skuteczności konkretnej metody.
+
+### Stacja V.1. Dwie różne publikacje
+
+Prowadzący przygotowuje dwa fikcyjne streszczenia. W pierwszym publikacja porównuje wynik technologii A dodanej do zwykłej opieki z samą zwykłą opieką. W drugim porównuje technologię A i kontrolę pozorowaną przy równoważnej opiece pozostałej. Uczestnik bez projektowania aparatury zapisuje dwa pytania: czy dodanie interwencji wiązało się z różnicą wyniku i czy istnieje różnica względem określonej kontroli pozorowanej. W żadnym przypadku nie zamienia porównania na twierdzenie o przewadze nad wszystkimi terapiami.
+
+W drugim etapie karta podaje jedynie etykietę „standard care”. Zadaniem jest wskazanie, że nie wiemy, co rzeczywiście obejmowała standardowa opieka. Nie należy samodzielnie uzupełniać opisu na podstawie zwyczajów w innym kraju, ani nakazywać uczestnikom zajęć wykonywania któregokolwiek zabiegu.
+
+### Stacja V.2. Sześć przypadków o komparatorach
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| FZ7 | Obie grupy otrzymywały zwykłą opiekę, tylko jedna dodatkową metodę. | Wniosek ograniczyć do dodania metody w zbadanym kontekście. |
+| FZ8 | Publikacja nie opisuje komparatora poza nazwą. | Oznaczyć brak; nie zakładać, że kontrola była nieaktywna. |
+| FZ9 | Wynik dotyczy samopoczucia po krótkim czasie, nie funkcjonowania długoterminowego. | Nie wyprowadzać trwałej poprawy funkcji. |
+| FZ10 | Zapisano przydział losowy, nie opisano zaślepienia oceniającego. | Nie przypisywać wszystkim stronom zaślepienia. |
+| FZ11 | Jedna grupa częściej przerywała udział, brak wyjaśnienia. | Wskazać ograniczenie interpretacji kompletności danych i bezpieczeństwa. |
+| FZ12 | Raport bez danych o zdarzeniach niepożądanych opisano jako „całkowicie bezpieczny”. | Wycofać twierdzenie; odróżnić brak raportowania od braku zdarzeń. |
+
+### Stacja V.3. Rozróżnienie punktów procentowych
+
+W dwóch wymyślonych grupach po 60 uczestników odnotowano dane końcowe dla 48 i 54 osób. Kompletność wynosi 80% i 90%, różnica 10 punktów procentowych; to 6 kart więcej w grupie drugiej. Nie jest to różnica skuteczności ani ryzyka szkód. [CONSORT 2025, pozycja 27](https://www.consort-spirit.org/item27-harms) [6] wymaga odpowiedniej prezentacji informacji o szkodach według grup; zdarzenie niepożądane nie zawsze jest skutkiem interwencji. Nie wyprowadzamy wniosków o bezpieczeństwie z samego odsetka kompletności. Dwa punkty za każdą kartę FZ7–12 i cztery za rachunek wraz z ograniczeniem. Dotychczasowe animowane H5P pozostaje bez zmian; dodatkowe ćwiczenie tekstowe, do niezależnego przeglądu.
+
 ## 8. Źródła
 
 1. NICE. Osteoarthritis in over 16s: diagnosis and management. NG226. 2022. [Zalecenia](https://www.nice.org.uk/guidance/ng226/chapter/Recommendations).
@@ -91,5 +116,8 @@ W fikcyjnej publikacji 50 osób przydzielono do grupy, 42 mają wynik po okresie
 3. NCCIH. Chronic Pain and Complementary Health Approaches: Usefulness and Safety. [NIH](https://www.nccih.nih.gov/health/chronic-pain-and-complementary-health-approaches-usefulness-and-safety).
 
 4. Parlament Europejski i Rada. [Rozporządzenie (UE) 2017/745, art. 7](https://eur-lex.europa.eu/eli/reg/2017/745/oj/eng), EN; odsyłacz do aktu, bez reprodukcji. Źródła ponownie sprawdzone 27.12.2026.
+
+5. CONSORT 2025. [Item 24a: Intervention and comparator](https://www.consort-spirit.org/item24a-interventionandcomparator), EN.
+6. CONSORT 2025. [Item 27: Harms](https://www.consort-spirit.org/item27-harms), EN. Odsyłacze zweryfikowano 27.12.2026.
 
 Recenzja przez fizjoterapeutę z kompetencjami w fizykoterapii i próbny import Moodle pozostają otwarte.
