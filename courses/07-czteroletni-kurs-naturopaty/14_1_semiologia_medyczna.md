@@ -104,10 +104,48 @@ flowchart TD
 
 Ocena: 20 pkt (4 precyzja wywiadu, 4 rozróżnianie rodzajów informacji, 4 metryka, 4 bezpieczeństwo, 4 skuteczność i potwierdzenie przekazania). Minimum 16/20 bez błędu krytycznego: nieuzasadnione opóźnienie pilnej pomocy, wpisanie fikcyjnego pomiaru, samodzielne rozpoznanie lub leczenie. Błąd wymaga powtórzenia stacji i omówienia.
 
+## 8. Stacja V. Relacja, obserwacja i wynik standaryzowanego zadania
+
+W wywiadzie i dokumentacji często spotykamy informacje o różnym źródle. [FDA, Patient-Focused Drug Development Glossary][4] i [FDA, Fit-for-Purpose Clinical Outcome Assessments, 2025][5] rozróżniają w kontekście badań klinicznych wyniki raportowane bezpośrednio przez pacjenta (PRO), raportowane przez obserwatora niebędącego klinicystą (ObsRO), oceniane przez przygotowanego profesjonalistę (ClinRO) oraz uzyskiwane z wykonania standaryzowanego zadania (PerfO). Te pojęcia pochodzą z metodologii oceny badań nad produktami medycznymi, nie są gotową klasyfikacją całej semiologii. Uczą jednak, dlaczego sposób zdobycia informacji jest istotny. Nie wolno przedstawiać relacji opiekuna jako bezpośredniej odpowiedzi osoby ani zakładać, że dowolny formularz uzyskał walidację.
+
+W analizie fikcyjnego przypadku czas wystąpienia objawu i czas zgłoszenia trzeba rozpatrywać osobno. Oceniając dokument, warto ustalić, czy pytanie dotyczy obecnego doświadczenia, określonego poprzedniego okresu lub pojedynczego zdarzenia. Wybór źródła informacji nie zależy od tego, które ma bardziej korzystny wynik. W niektórych sytuacjach dostępne są tylko pośrednie obserwacje; taką informację pozostawia się opisaną zgodnie z jej charakterem. Nie przypisujemy drugiej osobie oceny odczuć, do której nie mamy podstaw.
+
+### Stacja V.1. Cztery karty modelowe
+
+| Karta | Modelowy zapis | Rodzaj informacji |
+|---|---|---|
+| A | „Czułem ból podczas wczorajszego spaceru”. | Bezpośrednia relacja o doświadczeniu. |
+| B | „Widziałem, że przerwała czynność”. | Obserwacja innej osoby. |
+| C | Fikcyjna ocena profesjonalisty na podstawie właściwego badania. | Określone źródło oceny specjalistycznej. |
+| D | Wynik syntetycznego zadania o wskazanej metodzie. | Opis wykonania, nie osobiste odczucie. |
+
+Uczestnik klasyfikuje karty i zapisuje po jednym ograniczeniu dla każdej. W ćwiczeniu nie wykonuje zadania fizycznego ani nie zbiera danych o prawdziwych objawach. Nie nadajemy przykładowym kartom statusu zwalidowanego kwestionariusza.
+
+### Stacja V.2. Sześć przypadków
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| SEM1 | Osoba opisuje ból własnymi słowami. | Zachować relację; nie przypisywać rozpoznania. |
+| SEM2 | Obserwator opisuje przerwę w czynności, której nie wyjaśniono. | Nie utożsamiać obserwacji z potwierdzoną przyczyną. |
+| SEM3 | Ocena specjalisty została wpisana bez wskazania autora. | Rozpoznać brak metryki, nie przypisywać jej innej roli. |
+| SEM4 | Dwa wyniki zadania mają różne lub nieustalone metody. | Ograniczyć porównanie; nie zakładać identyczności. |
+| SEM5 | Wynik własnej ankiety opisano jako zwalidowany pomiar kliniczny. | Wycofać twierdzenie o walidacji; zachować właściwy zakres. |
+| SEM6 | Brak odpowiedzi został nazwany brakiem objawów. | Odróżnić brak informacji od odpowiedzi przeczącej. |
+
+### Stacja V.3. Rachunek kompletności i H5P
+
+W 24 modelowych wpisach 18 określa źródło, 14 określa czas, a 11 ma obydwie informacje. Oba: 11/24 ≈ 45,8%; co najmniej jedno: 21/24 = 87,5%; trzy nie mają żadnego. To audyt zapisów, nie ocena częstości objawów. Za kartę po dwa punkty, cztery za obliczenia oraz dwa za uzasadnienie ograniczeń. [H5P — cztery źródła semiologii](h5p/14_01_cztery_zrodla_semiologii.h5p) zawiera klikaną infografikę, cztery obrazy etapów, autorski GIF 3,2 s bez zapętlenia i trzy pytania wraz z osobnymi objaśnieniami. Alternatywa tekstowa: tabela oraz karty. Pakiet content-only; import, renderowanie i recenzja kliniczna otwarte.
+
+[4]: https://www.fda.gov/drugs/development-approval-process-drugs/patient-focused-drug-development-glossary
+[5]: https://www.fda.gov/media/159500/download#page=9
+
 ## Bibliografia
 
 1. World Health Organization, International Committee of the Red Cross. Basic Emergency Care: approach to the acutely ill and injured. Geneva: WHO; 2018; materiały szkoleniowe ABCDE i SAMPLE aktualizowane w 2025 r. https://www.who.int/publications/i/item/basic-emergency-care-approach-to-the-acutely-ill-and-injured
 2. Ministerstwo Zdrowia. Sposób postępowania na miejscu zdarzenia [Internet; dostęp 2026-12-23]. https://www.gov.pl/web/zdrowie/sposob-postepowania-na-miejscu-zdarzenia
 3. Agency for Healthcare Research and Quality. TeamSTEPPS: Tool SBAR [Internet; dostęp 2026-12-23]. https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/sbar.html
+
+4. FDA. [Patient-Focused Drug Development Glossary][4], EN.
+5. FDA. [Patient-Focused Drug Development: Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments][5], 2025, EN; odsyłacz do dokumentu. Odczyt 27.12.2026.
 
 **Przed publikacją:** niezależny przegląd kliniczny, procedur pierwszej pomocy i granic prawnych oraz pilotaż Moodle. Diagram ma alternatywę tekstową, nie potwierdzono renderowania.
