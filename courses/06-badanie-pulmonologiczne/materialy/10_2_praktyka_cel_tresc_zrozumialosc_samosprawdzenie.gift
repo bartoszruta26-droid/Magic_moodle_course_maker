@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::PULM_10_02_FORM_CEL_TRESC_01::Cel dotyczy działu i numeru. Karta pyta tylko o dział. Co pominięto? {
+=Numer#Numer nie jest reprezentowany.
+~Dział#Dział znajduje się w pytaniach.
+~Obie informacje#Tylko drugi element nie jest obecny.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_02::Czy sześć pytań o jeden element gwarantuje pokrycie trzech elementów celu? {
+=Nie#Liczba pozycji nie zastępuje zakresu.
+~Tak zawsze#Można pominąć dwa elementy.
+~Tak przy jasnej instrukcji#Jasność nie uzupełnia treści.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_03::Polecenie drugi kod jest dwuznaczne. Czyją cechę stwierdzono? {
+=Cechę polecenia#Opis dotyczy tekstu.
+~Brak umiejętności osoby#Nie ma podstaw do oceny osoby.
+~Potrzebę rehabilitacji#To nie jest badanie medyczne.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_04::Jak doprecyzować odczyt numeru? {
+=Wskaż wartość pod nagłówkiem numer#Zachowuje wskazany cel.
+~Wskaż dowolny kod#Pozostaje niejasne.
+~Wybierz ładniejszy symbol#Zmienia cel.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_05::Cel dotyczy dwóch pól, dodatkowe trzy punkty są za szyfr. Co się zmienia? {
+=Punktacja obejmuje dodatkową cechę#Wynik zależy także od szyfru.
+~Cel automatycznie się poszerza#Deklarowany cel pozostaje.
+~Nie ma żadnej różnicy#Ranking może się zmienić.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_06::Wiersz X ma oba pola poprawne i szyfr błędny. Ile punktów dotyczących celu? {
+=2#Są dwa poprawne pola.
+~0#Szyfr nie jest celem.
+~5#To nie wynik obu pól.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_07::Karta G używa czytelnych symboli, ale nie zawiera wersji. Czy odpowiada pełnemu zakresowi? {
+=Nie#Brakuje ważnej treści.
+~Tak dzięki legendzie#Legenda nie uzupełnia wersji.
+~Tak dzięki formie#Forma nie zastępuje informacji.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_08::L i H zawierają te same informacje w różnej formie. Co można potwierdzić? {
+=Zgodność zakresu treści w modelu#To zakres danych w kartach.
+~Identyczne rozumienie przez wszystkie osoby#Nie mamy takiej obserwacji.
+~Pełną walidację#Nie wykazano pełnej trafności.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_09::J i K mają po jednym punkcie za inne pola. Co jest wspólne? {
+=Łączny wynik#Punkty są równe, profile inne.
+~Profil odpowiedzi#Odpowiadają poprawnie na inne pola.
+~Każda odpowiedź#Nie zgadza się każde pole.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_10::Brak odpowiedzi w L. Czy dowodzi nieznajomości numeru? {
+=Nie#Nie znamy przyczyny braku.
+~Tak zawsze#Brak nie jest błędną odpowiedzią.
+~Tak gdy punktacja wynosi zero za pole#Konwencja punktów nie dowodzi przyczyny.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_11::Czy usunięcie zauważonych problemów w W dowodzi pełnej trafności? {
+=Nie#To tylko korekty rozpoznanych problemów.
+~Tak automatycznie#Nadal brakuje innych informacji.
+~Tak gdy karta zawiera wszystkie pola#Pokrycie nie gwarantuje pełnej trafności.
+}
+
+::PULM_10_02_FORM_CEL_TRESC_12::Czy wynik tego ćwiczenia można zastosować do osoby w opiece medycznej? {
+=Nie#To fikcyjna papierowa analogia.
+~Tak po uzyskaniu 12 punktów#Punktacja to samoocena.
+~Tak bez dodatkowych informacji#Nie ma danych medycznych.
+}
