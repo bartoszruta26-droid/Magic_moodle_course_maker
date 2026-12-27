@@ -1,0 +1,71 @@
+::NATU_94_01_ANAT_01::Która grupa ma ogólnie krawędź przystosowaną do odcinania {
+=Siekacze#To typowa cecha siekaczy
+~Kły#Kły mają wyraźny wierzchołek
+~Trzonowe#Trzonowe mają rozwiniętą powierzchnię
+}
+
+::NATU_94_01_ANAT_02::W modelu mlecznym nie występuje grupa {
+=Przedtrzonowych#Model M nie ma grupy przedtrzonowych
+~Siekaczy#M zawiera 8 siekaczy
+~Kłów#M zawiera 4 kły
+}
+
+::NATU_94_01_ANAT_03::Liczba pozycji pełnego modelu stałego wynosi {
+=32#Cztery części po osiem pozycji
+~20#To model mleczny
+~12#To wybiórczy katalog
+}
+
+::NATU_94_01_ANAT_04::Udział siekaczy w modelu M wynosi {
+=40 procent#8 z 20
+~25 procent#To model T
+~50 procent#To katalog
+}
+
+::NATU_94_01_ANAT_05::Udział K w katalogu dwunastu kart wynosi {
+=2/12#Katalog ma dwie ilustracje K
+~4/32#To udział w modelu T
+~2/8#Mianownik katalogu to 12
+}
+
+::NATU_94_01_ANAT_06::Która nazwa wskazuje region {
+=Korzeń#Korzeń to region
+~Zębina#Zębina to tkanka
+~Szkliwo#Szkliwo to tkanka
+}
+
+::NATU_94_01_ANAT_07::Która tkanka pokrywa koronę anatomiczną {
+=Szkliwo#Szkliwo jest warstwą zewnętrzną korony
+~Cement korzeniowy#Cement pokrywa korzeń
+~Więzadło przyzębia#Więzadło należy do otoczenia
+}
+
+::NATU_94_01_ANAT_08::Gdzie w schemacie znajduje się miazga {
+=W przestrzeni wewnętrznej zęba#To struktura wewnętrzna
+~Wyłącznie na powierzchni korony#Powierzchnię korony pokrywa szkliwo
+~Między cementem a kością#Tam znajduje się więzadło przyzębia
+}
+
+::NATU_94_01_ANAT_09::Który widok pokazuje relacje warstw {
+=Y przekrój#W przekroju zapisano warstwy
+~X obrys#X zawiera obrys
+~Z plan wystawy#Z zawiera położenie katalogowe
+}
+
+::NATU_94_01_ANAT_10::Brak podpisu M na Y2 oznacza {
+=Brak etykiety, zakres nieustalony#Rozpoznajemy tylko stan ilustracji
+~Potwierdzony brak miazgi u osoby#To nie wynika z fikcyjnego rysunku
+~Zmianę rodzaju zęba#Typ nie zmienia się automatycznie
+}
+
+::NATU_94_01_ANAT_11::Po odbiciu całej V1 część widoczna po lewej to {
+=P#Identyfikatory zachowujemy po odbiciu
+~L#L znajduje się po prawej
+~Obie równocześnie#Odbicie odwraca kolejność
+}
+
+::NATU_94_01_ANAT_12::Kolejność figur części P od lewej w V2 to {
+=T2 P2 K2 S2#Całe odbicie odwraca kolejność wewnętrzną
+~S2 K2 P2 T2#To kolejność przed odbiciem
+~T1 P1 K1 S1#To identyfikatory części L
+}
