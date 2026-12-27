@@ -102,6 +102,36 @@ W [katechezie Franciszka z 17 czerwca 2015 r.](https://www.vatican.va/content/fr
 
 Ocenie podlegają wyłącznie cechy tekstu: rozróżnienie treści doktrynalnej i przykładu (0–2), prawidłowe oznaczenie źródła (0–2), rozgraniczenie ról (0–2), brak przymusu i przypisywania stanu duchowego (0–2), zrozumiałość i możliwość pracy alternatywnej (0–2). Łącznie 10 punktów, rubryka formacyjna, bez zmiany ocen Moodle. Przykład: tekst z wynikiem 2+2+1+2+1 ma 8/10 punktów, czyli 80%; celem informacji zwrotnej są dwie konkretne poprawki językowe, nie ocena osoby. Grupa może wykonać zadanie bez odgrywania sytuacji żałoby. W przypadku dyskomfortu uczestnik może przerwać lub wybrać analizę tekstu. Nie przedstawiamy tego ćwiczenia jako szkolenia terapeutycznego.
 
+## 11. Pracownia G — nadzieja chrześcijańska i odpowiedzialność za teraźniejszość
+
+W [Spe salvi, nr 35–38](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html) [12] Benedykt XVI omawia działanie i cierpienie w kontekście uczenia się nadziei. Treść nadziei nie jest prostym przewidywaniem określonej daty ani gwarancją, że każda sytuacja ziemska zakończy się tak, jak oczekuje człowiek. Refleksja teologiczna współistnieje z ponoszeniem odpowiedzialności za dzisiejsze dobro innych, ograniczaniem cierpienia i okazywaniem współczucia. Nie jest podstawą do odraczania opieki zdrowotnej, uznawania czyjegoś bólu za nieważny ani nakazu akceptacji krzywdy. Nie oceniamy stanu duchowego osób i nie przekształcamy tej treści w indywidualną poradę dotyczącą końca życia.
+
+### 11.1. Dwie odrębne wypowiedzi
+
+W fikcyjnym materiale katechetycznym pojawiają się dwa zdania. Pierwsze opisuje chrześcijańską nadzieję związaną z wiarą w Chrystusa. Drugie stwierdza, że osobie potrzebującej zapewniono konkretne wsparcie. Uczestnik ustala, do jakiego rodzaju twierdzeń należą oba zdania. W pierwszym przypadku potrzebuje właściwego tekstu teologicznego i wyjaśnienia jego znaczenia. W drugim przypadku potrzebuje potwierdzenia określonej czynności lub odpowiedzialnej osoby. Pierwsze zdanie nie potwierdza wykonania drugiej czynności. Również brak udokumentowanego wsparcia nie jest automatycznie rozstrzygnięciem o wierze osoby. Uczymy się przedstawiać oba zakresy uczciwie i z poszanowaniem godności.
+
+| Karta | Modelowy problem | Kierunek uzasadnienia |
+|---|---|---|
+| ZW19 | Religijną obietnicę nadziei utożsamiono z prognozą kliniczną. | Rozróżnić rodzaj wypowiedzi, nie przewidywać wyniku medycznego. |
+| ZW20 | Troskę o ulgę w cierpieniu uznano za zaprzeczenie sensu nadziei. | Wrócić do treści o współczuciu i ograniczaniu cierpienia; opieka ma odrębną rolę. |
+| ZW21 | W zaproszeniu do rozmowy przypisano osobie potrzebę, której nie wyraziła. | Zapytać o preferencję, nie zastępować jej domysłem. |
+
+## 12. Pracownia H — język eschatologii i granice wiedzy człowieka
+
+[KKK 1020–1022](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12.html) [13] oraz [część o sądzie szczegółowym](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/i_the_particular_judgment.index.html) [14] przedstawiają katolicką naukę dotyczącą życia wiecznego i odniesienia życia człowieka do Chrystusa. Przeczytaj oba fragmenty według numeracji. Wypowiedź doktrynalna o sądzie nie nadaje katechecie kompetencji do wydawania orzeczeń o ostatecznym losie konkretnej osoby. Nie interpretujemy choroby, możliwości komunikacji, obecności sakramentalnej ani reakcji emocjonalnych jako dowodu stanu duchowego. Nie organizujemy zajęć symulujących sąd nad ludźmi lub stan umierania.
+
+| Karta | Modelowy problem | Właściwa korekta |
+|---|---|---|
+| ZW22 | Uczestnik chce określić czyjeś zbawienie z opisu zachowania. | Odróżnić naukę doktrynalną od nieuprawnionego orzeczenia o osobie. |
+| ZW23 | Niejasne pytanie uczestnika uznano za odrzucenie wiary. | Umożliwić objaśnienie pojęcia bez oceny człowieka. |
+| ZW24 | Katechetyczną prelekcję przedstawiono jako wykonaną posługę sakramentalną. | Rozdzielić informację oraz rzeczywistą posługę i uprawnienia. |
+
+### 12.1. Kontrola praktycznej informacji
+
+Przygotuj trzyzdaniowe objaśnienie: treść nauczania katolickiego, granica jego zastosowania do indywidualnego przypadku oraz możliwość dobrowolnego uzyskania dalszej informacji. W modelu ośmiu fikcyjnych odpowiedzi sześć ma właściwy odsyłacz, a cztery z tych sześciu poprawnie wskazują też granicę wniosku. 6/8 = 75%, 4/8 = 50%, 4/6 ≈ 66,7%. Rachunki służą ocenie treści szkoleniowych, nie stanu duchowego ani siły nadziei ludzi. Recenzent wskazuje jeden konkretny błąd do korekty i stosuje neutralny język.
+
+W katechezie o śmierci szczególną wartość ma możliwość wyboru przez uczestnika równoważnej pracy tekstowej. Nie żądamy osobistych świadectw, nie pytamy o stan zdrowia i nie wyprowadzamy wniosków z odmowy odpowiedzi. Przy rzeczywistym zagrożeniu zdrowia lub życia pomoc specjalistyczna ma pierwszeństwo. Zachowany animowany H5P pozostaje powtórzeniem wcześniejszych rozróżnień. Nowe karty nie symulują żadnej posługi ani nie zmieniają wymagań oceniania na platformie.
+
 ## Źródła
 
 1. KKK. [Dying in Christ Jesus](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_11/ii_dying_in_christ_jesus.html), 1005–1014, EN.
@@ -117,5 +147,9 @@ Ocenie podlegają wyłącznie cechy tekstu: rozróżnienie treści doktrynalnej 
 
 10. KKK. [Christian Funerals](https://www.vatican.va/content/catechism/en/part_two/section_two/chapter_four/article_2/christian_funerals.html), 1680, EN.
 11. Franciszek. [Prawo do płaczu](https://www.vatican.va/content/francesco/pl/audiences/2015/documents/papa-francesco_20150617_udienza-generale.html), 17.06.2015, PL.
+
+12. Benedykt XVI. [Spe salvi](https://www.vatican.va/content/benedict-xvi/pl/encyclicals/documents/hf_ben-xvi_enc_20071130_spe-salvi.html), nr 35–38, PL.
+13. KKK. [I Believe in Life Everlasting](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12.html), 1020, EN.
+14. KKK. [The Particular Judgment](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/i_the_particular_judgment.index.html), 1021–1022, EN.
 
 Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja teologiczna i test Moodle otwarte.
