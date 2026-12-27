@@ -14,7 +14,7 @@
    - 1.3.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.3.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.3.3. Przypadek kliniczny, dokumentacja i samoocena
-1.4. Organizacja gabinetu pediatrycznego
+1.4. [Organizacja gabinetu pediatrycznego](1_4_organizacja_gabinetu_pediatrycznego.md) – opracowanie praktyczne, [H5P](h5p/01_04_mapa_gabinetu.h5p), do recenzji
    - 1.4.1. Podstawy teoretyczne i odrębności wieku rozwojowego
    - 1.4.2. Procedura praktyczna, bezpieczeństwo i interpretacja
    - 1.4.3. Przypadek kliniczny, dokumentacja i samoocena
