@@ -149,6 +149,36 @@ W fikcyjnej redakcji szkolnego biuletynu pojawił się niezweryfikowany opis zda
 
 Przygotuj fikcyjną kartę kontroli pięciu istniejących kryteriów; nie wpisujemy rzeczywistych ocen. Model ma 15/20 za temat, 22/30 za refleksję, 16/20 za źródła, 12/15 za strukturę i 11/15 za język. Suma wynosi 76/100. W innym modelu 20/20, 15/30, 18/20, 12/15 i 11/15 również daje 76/100. Równa suma nie przesądza, że prace mają te same mocne strony i potrzeby poprawy. W szczególności nie mierzymy religijności, osobistej otwartości ani gotowości do ujawnienia poufnych informacji. Zespół formułuje objaśnienie dla każdego kryterium, bez zmieniania istniejących wag. Rozbieżności progu poprawkowego i objętości pozostają do uzgodnienia z prowadzącym. Ani modelowa suma, ani dokonane tutaj rachunki nie są wynikami rzeczywistego Moodle. Dotychczasowy H5P pozostaje bez zmian; karty EE7–12 są uzupełnieniem tekstowym. Źródła odczytano 27.12.2026.
 
+## Pracownia III – rzetelność osądu i siła uzasadnienia
+
+W [Katechizmie Kościoła Katolickiego 2477–2479](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_8/iii_offenses_against_truth.html) rozróżnia się pochopny osąd, bezpodstawne ujawnianie cudzych uchybień oraz naruszanie reputacji przez twierdzenia niezgodne z prawdą. Te rozróżnienia można wykorzystać w eseju jako przedmiot analizy moralnej. Nie są one uniwersalną instrukcją rozstrzygania odpowiedzialności prawnej. Nie wynika z nich zakaz zgłaszania realnych niepokojących zdarzeń odpowiednim osobom lub instytucjom; troska o prawdę i ochronę innych wymaga rzetelności w opisie tego, co wiemy, oraz odpowiedniego kanału przekazania. W ćwiczeniu nie rozpatrujemy prawdziwych osób ani nie wymagamy ujawnienia ich historii.
+
+### Stacja A. Jak oddzielić zdanie o zdarzeniu od zdania o zamiarze?
+
+Fikcyjna karta opisuje sytuację, w której redaktor przekazał niezgodną z dokumentem liczbę. Nie wiadomo, czy pomylił się przy przepisywaniu, czy świadomie zmienił wartość. Uczestnik formułuje dwie tezy: pierwszą o sprawdzalnej rozbieżności, drugą o nieustalonym zamiarze. W eseju można argumentować za korektą pierwszego zdania bez przesądzania drugiego. [OpenStax 5.3, Arguments](https://openstax.org/books/introduction-philosophy/pages/5-3-arguments) odróżnia racje przedstawiane na poparcie wniosku od oceny, czy racje rzeczywiście go uzasadniają. Przeanalizuj każdą przesłankę osobno; własnej tezy nie przedstawiaj jako zdania źródła.
+
+| Element | Kontrola argumentu |
+|---|---|
+| Dane | Czy stwierdzenie można sprawdzić w przywołanym fikcyjnym dokumencie? |
+| Wniosek | Czy wykracza poza to, co uzasadniają przesłanki? |
+| Alternatywa | Czy istnieje inne wiarygodne wyjaśnienie zdarzenia? |
+| Działanie | Czy proponowana korekta respektuje prawdę, prywatność i bezpieczeństwo? |
+
+### Stacja B. Sześć kart krytycznej lektury
+
+| Karta | Modelowy problem | Kierunek korekty |
+|---|---|---|
+| EE13 | Autor używa potwierdzonego zdarzenia jako jedynego dowodu cudzych intencji. | Oddziel zdarzenie od nieustalonego zamiaru. |
+| EE14 | W eseju przywołuje krążącą pogłoskę jako udokumentowany fakt. | Wskaż status relacji, niezależne źródło albo jego brak. |
+| EE15 | Ktoś uznaje każdą niekorzystną informację za niedozwoloną. | Rozważ uzasadniony cel i właściwy kanał, nie przesądzaj wszystkich sytuacji. |
+| EE16 | Przy ocenie argumentu zakłada się winę na podstawie przynależności do grupy. | Oceniaj treść przesłanek, odrzuć takie przypisanie. |
+| EE17 | Parafraza KKK zostaje przedstawiona jako polski przepis prawny. | Oznacz rodzaj źródła; odróżnij nauczanie moralne od podstawy prawnej. |
+| EE18 | W modelu istnieje poważne zagrożenie dla innej osoby. | Nie utożsamiaj troski o reputację z zatajeniem zagrożenia; opisz potrzebę właściwego, bezpiecznego zgłoszenia. |
+
+### Stacja C. Próba redakcji
+
+Napisz zdanie pierwotne i poprawione oraz krótkie wyjaśnienie, dlaczego korekta nie zmniejsza rzetelności przekazu. Prowadzący ocenia zgodność z faktami, logiczne ograniczenie wniosku i poszanowanie osób w granicach dotychczasowych kryteriów; nie zmienia wag i nie wymaga ujawnienia życia prywatnego. Karty są ćwiczeniem pomocniczym, nie dodatkowym komponentem oceny. Dotychczasowy H5P pozostaje powiązany z warsztatem, a tabela jest alternatywą tekstową. Oba źródła sprawdzono 27.12.2026 (EN, odsyłacze bez reprodukcji).
+
 ## Uzgodnienia dla prowadzącego (przed publikacją)
 
 | Pole | Rozbieżność lub status | Wymagane uzgodnienie |
