@@ -1,0 +1,71 @@
+::ENDO_FORM_4_12_CENTROWANIE_01::Co oznacza M w modelu? {
+=Średnią dokładnie tej samej pełnej listy#M wyznacza się z X.
+~Dowolne zewnętrzne odniesienie#Zewnętrzne odniesienie to K.
+~Ostatnią resztę#Reszta jest różnicą.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_02::Dlaczego suma R musi wynosić zero? {
+~Ponieważ wszystkie R są zerowe#Reszty mogą mieć różne znaki.
+~Ponieważ pierwotne liczby są niezależne statystycznie#Nie zakładamy losowości.
+=Z definicji średniej obliczonej z tej samej listy#Suma X minus n razy M to zero.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_03::X ma pozycje 2,6,10. K wynosi 4. Jaka suma D? {
+~0#Ta tożsamość dotyczy R.
+=6#D to minus 2,2,6.
+~12#Zsumowano niewłaściwe liczby.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_04::Pełna trójka dokładnych R ma pierwsze dwie wartości minus 3 i 5. Jaka trzecia? {
+=Minus 2#Trzecia kompensuje sumę 2.
+~2#To daje sumę 4.
+~0#Suma nie byłaby zerowa.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_05::Znamy dwa pola R, lecz nie długość pełnej listy. Co wynika? {
+~Trzecie zawsze jest minus sumą dwóch#To wymagałoby pełnej trójki.
+=Pozostały fragment nierozstrzygnięty#Nie znamy zakresu tożsamości.
+~Lista zawsze ma trzy pola#Nie ustalono długości.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_06::Dwie listy różnią się wspólnym dodaniem 10. Ich R przy własnych średnich są jakie? {
+~Każda reszta większa o 10#Średnia też wzrasta o 10.
+~Zawsze wszystkie zero#Nie usuwa to różnic wewnętrznych.
+=Identyczne#Przesunięcie listy i średniej się odejmuje.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_07::Co jest potrzebne, aby w jawnym modelu z pełnych R otrzymać pierwotne X? {
+~Inny dowolny zestaw kart#Nie jest to średnia innej listy.
+~Tylko liczba pól#Liczba pól nie określa poziomu.
+=Własna średnia M tej samej listy#Dodanie M do każdej reszty przywraca wartości.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_08::Sześć reszt względem jednej własnej średniej ma ile algebraicznych stopni swobody? {
+=5#Jedna niezależna równość odejmuje jeden wymiar.
+~6#Jest sześć pól, nie sześć swobodnych.
+~4#Byłoby tak przy dwóch niezależnych relacjach.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_09::Sześć pól podzielono na dwie rozłączne niepuste grupy i wycentrowano oddzielnie. Ile swobodnych współrzędnych? {
+~5#Tyle byłoby przy jednej wspólnej średniej.
+=4#Dwie niezależne równości dla dwóch grup.
+~3#Suma globalna wynika z lokalnych.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_10::Powtórzono równość sumy przez pomnożenie jej obu stron przez dwa. Co się zmienia? {
+~Ubywa jeszcze jeden stopień#Nie wprowadzono niezależnej relacji.
+~Przybywa jeden stopień#Nie usunięto żadnej relacji.
+=Nie zmienia się liczba stopni swobody#To równoważne równanie.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_11::Jedna pierwotna liczba ma własną średnią tej samej listy. Jaka jest jej reszta? {
+~Ta sama liczba#To pierwotna liczba, nie reszta.
+=Zero niezależnie od poziomu#Odejmujemy od niej ją samą.
+~Zawsze jeden#Brak takiej reguły.
+}
+
+::ENDO_FORM_4_12_CENTROWANIE_12::Czy suma R równa zero dowodzi poprawności źródła lub niezależności statystycznej? {
+=Nie, to algebraiczna tożsamość modelu#Wynika z definicji własnej średniej.
+~Tak, zawsze dowodzi poprawności#Nie sprawdzono prawdziwości źródła.
+~Tak, dowodzi niezależności#Nie wprowadzono założeń probabilistycznych.
+}
