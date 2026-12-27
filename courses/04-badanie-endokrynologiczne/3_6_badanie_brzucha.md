@@ -1391,16 +1391,19 @@ Najważniejsze zasady:
 8. Reuben A. Examination of the abdomen. Clinical Liver Disease. 2016;7(6):143–150. doi:10.1002/cld.556. https://doi.org/10.1002/cld.556
 9. Grover SA, Barkun AN, Sackett DL. Does this patient have splenomegaly? JAMA. 1993;270(18):2218–2221. doi:10.1001/jama.270.18.2218.
 10. Barkun AN, Camus M, Green L, Meagher T, Coupal L, De Stempel J, Grover SA. The bedside assessment of splenic enlargement. Am J Med. 1991;91(5):512–518. doi:10.1016/0002-9343(91)90188-4. https://doi.org/10.1016/0002-9343(91)90188-4.
-11. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1). https://diabetesjournals.org/care/issue/49/Supplement_1
+11. American Diabetes Association Professional Practice Committee. Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1). Wydanie wcześniejsze; aktualizacja 2027 zob. [21]. https://diabetesjournals.org/care/issue/49/Supplement_1
 12. European Association for the Study of the Liver. EASL Clinical Practice Guidelines for the management of patients with decompensated cirrhosis. J Hepatol. 2018;69(2):406–460. doi:10.1016/j.jhep.2018.03.024.
 13. European Association for the Study of the Liver. EASL Clinical Practice Guidelines on non-invasive tests for evaluation of liver disease severity and prognosis—2021 update. J Hepatol. 2021;75(3):659–689. doi:10.1016/j.jhep.2021.05.025.
-14. Funder JW, Carey RM, Mantero F, Murad MH, Reincke M, Shibata H, et al. The Management of Primary Aldosteronism: Case Detection, Diagnosis, and Treatment: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2016;101(5):1889–1916. doi:10.1210/jc.2015-4061.
+14. Funder JW, Carey RM, Mantero F, Murad MH, Reincke M, Shibata H, et al. The Management of Primary Aldosteronism: Case Detection, Diagnosis, and Treatment. 2016;101(5):1889–1916. doi:10.1210/jc.2015-4061. Źródło historyczne; aktualne zalecenia 2025 zob. [22].
 15. Fassnacht M, Tsagarakis S, Terzolo M, Tabarin A, Sahdev A, Newell-Price J, et al. European Society of Endocrinology clinical practice guidelines on the management of adrenal incidentalomas, in collaboration with the European Network for the Study of Adrenal Tumors. Eur J Endocrinol. 2023;189(1):G1–G42. doi:10.1093/ejendo/lvad066.
 16. Nieman LK, Biller BMK, Findling JW, Newell-Price J, Savage MO, Stewart PM, et al. The Diagnosis of Cushing's Syndrome: An Endocrine Society Clinical Practice Guideline. J Clin Endocrinol Metab. 2008;93(5):1526–1540. doi:10.1210/jc.2008-0125.
 17. ElSayed NA, Aleppo G, Aroda VR, Bannuru RR, Brown FM, Bruemmer D, et al. 2. Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2026. Diabetes Care. 2026;49(Suppl 1).
 18. European Federation of Societies for Ultrasound in Medicine and Biology. European Course Book, 2nd edition. Chapter 21: Adrenal gland ultrasonography. 2026. https://efsumb.org/wp-content/uploads/2026/02/ECB2nd_ch21-Adrenal_r2026.pdf
 19. Royal College of Emergency Medicine. Advisory statement regarding the management of adults presenting to the Emergency Department who may require an emergency laparotomy. 2024. https://rcem.ac.uk/wp-content/uploads/2024/10/RCEM-Advisory-Statement-regarding-the-management-of-adults-presenting-to-the-Emergency-Department-who-may-require-an-emergency-laparotomy-2-2.pdf
 20. American Association for the Study of Liver Diseases. Practice guidance and educational resources on ascites and complications of cirrhosis. https://www.aasld.org/practice-guidelines
+
+21. American Diabetes Association. [Diagnosis and Classification of Diabetes: Standards of Care in Diabetes—2027](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes), Diabetes Care 2027;50(Suppl 1), EN.
+22. Endocrine Society. [Primary Aldosteronism, aktualizacja 2025](https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2), EN. Nie stosować na podstawie kursu kryteriów kwalifikacji do leczenia ani modyfikacji leków.
 
 **Uwaga bibliograficzna:** wytyczne należy sprawdzać w aktualnej wersji przed wykorzystaniem treści do decyzji klinicznych. W szczególności progi antropometryczne zależą od populacji i przyjętej metody pomiaru, a zalecenia dotyczące wodobrzusza i chorób wątroby mogą być aktualizowane. Bibliografia służy nauczaniu i nie zastępuje lokalnych procedur ani indywidualnej konsultacji specjalistycznej.
 
@@ -1451,3 +1454,29 @@ Uczestnik otrzymuje opis pacjenta z otyłością brzuszną, cukrzycą typu 2, na
 5. przygotować zapis badania bez formułowania niepotwierdzonych rozpoznań.
 
 **Oczekiwany standard:** uczestnik integruje wywiad, pomiary i obserwacje, rozpoznaje zagrożenia, respektuje kompetencje zawodowe i potrafi jasno przekazać informacje zespołowi medycznemu.
+
+## 35. Pracownia dokumentacyjna: porównywalność obwodu i granice wskaźników
+
+Obwód talii i stosunek talii do wzrostu są informacjami pośrednimi, nie rozstrzygają przyczyny zmiany wyglądu brzucha. W [NICE NG246](https://www.nice.org.uk/guidance/ng246/chapter/Identifying-and-assessing-overweight-obesity-and-central-adiposity) podano zakres użycia WHtR jako dodatkowego oszacowania centralnej adipositas u dorosłych z BMI poniżej 35 kg/m². Uczestnik odróżnia możliwość obliczenia liczby od możliwości jej właściwej interpretacji. [ADA 2027, rozdział 2](https://diabetesjournals.org/care/article/50/Supplement_1/S27/173031/2-Diagnosis-and-Classification-of-Diabetes) [21] opisuje odrębne kryteria rozpoznawania i klasyfikowania cukrzycy. Nie można zastąpić ich wyglądem brzucha. Zajęcia na dokumentach całkowicie fikcyjnych, bez pomiarów uczestników, badania i decyzji terapeutycznych.
+
+### 35.1. Stacja A — dwa wyniki a rzeczywista zmiana
+
+| Karta | Dane modelowe | Wniosek |
+|---|---|---|
+| EB1 | W dwóch raportach 80 i 84 cm, niespójny opis metody. | Różnica arytmetyczna 4 cm; rzeczywista zmiana niepotwierdzona. |
+| EB2 | Obwód 85 cm i wzrost 170 cm w fikcyjnej karcie. | 85/170 = 0,50; wynik liczbowy nie jest rozpoznaniem. |
+| EB3 | Obwód 90 cm, wzrost zapisany w innej jednostce jako 1,80 m. | 1,80 m = 180 cm; 90/180 = 0,50. Najpierw uzgodnić jednostki. |
+
+### 35.2. Stacja B — ograniczenia i pilność
+
+| Karta | Opis modelowy | Kierunek rozwiązania |
+|---|---|---|
+| EB4 | Dwa obwody różnią się, brak danych o okolicznościach. | Nie przypisywać zmiany jednemu rodzajowi tkanki. |
+| EB5 | Wskaźnik obliczono bez informacji o zakresie zastosowania. | Przed interpretacją sprawdzić kontekst i wymagania źródła. |
+| EB6 | W scenariuszu nagły silny ból brzucha, a ktoś chce dokończyć pomiary. | W realnym przypadku zapewnić pilną pomoc, przy bezpośrednim zagrożeniu 112/999. |
+
+### 35.3. H5P i kontrola źródeł
+
+[H5P: obwód brzucha — wynik, kontekst i granice](h5p/03_06_obwod_brzucha_kontekst.h5p): cztery interaktywne obszary, obrazy porównawcze, autorski GIF 3,2 s i trzy pytania. Alternatywa tekstowa: tabele EB1–6. Grafiki autorskie, 27.12.2026, bez danych pacjentów. Import i odtwarzanie Moodle otwarte.
+
+Punktacja: po 2 pkt za każdą kartę (poprawne obliczenie lub rozpoznanie luki oraz granica interpretacji), maksymalnie 12. Błędy dotyczące opóźniania pomocy wymagają korekty. Wynik kursu nie uprawnia do badania. Źródła NICE, ADA 2027 i aktualizacja Endocrine Society [22] odczytane 27.12.2026; publiczne odsyłacze bez reprodukcji materiału. Recenzja kliniczna otwarta.

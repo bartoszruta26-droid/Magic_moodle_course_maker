@@ -356,6 +356,7 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Objawy zaburzeń metabolicznych i hormonalnych w obrębie tułowia
 
 ### 3.6. Badanie brzucha
+- [H5P: obwód brzucha — wynik, kontekst i granice](h5p/03_06_obwod_brzucha_kontekst.h5p)
 - Inspekcja kształtu i obrysu brzucha
 - Pomiar obwodu talii
 - Ocena blizn, rozstępów i przepuklin
