@@ -1,0 +1,71 @@
+::ENDO_FORM_3_9_POZYCJA_01::Co oznacza pozycja seryjna w papierowym katalogu? {
+=Indeks elementu w ustalonym szeregu#Indeks jest odrębnym polem.
+~Tożsamość litery#Litera może zmienić pozycję.
+~Stan pamięci człowieka#Nie oceniamy ludzi.
+}
+
+::ENDO_FORM_3_9_POZYCJA_02::Dwanaście znaczników z dwudziestu to jaki odsetek? {
+=60 procent#Podziel licznik przez mianownik.
+~12 procent#Licznik nie jest odsetkiem.
+~20 procent#Okazje są mianownikiem.
+}
+
+::ENDO_FORM_3_9_POZYCJA_03::Czy największy licznik zawsze oznacza największy odsetek? {
+=Nie#Liczba okazji ma znaczenie.
+~Tak#Sprawdź zakres.
+~Tak, nawet przy różnych mianownikach#Różne mianowniki mogą zmienić kolejność.
+}
+
+::ENDO_FORM_3_9_POZYCJA_04::Litera A zajmuje zawsze pierwszą pozycję. Czy oddzielono literę i pozycję? {
+=Nie#Pola współwystępują w każdym wierszu.
+~Tak#Nie wykazano rozdzielenia.
+~Tylko przez zmianę nazwy#Nazwa nie zmienia przypisania.
+}
+
+::ENDO_FORM_3_9_POZYCJA_05::Dwie reguły dają ten sam wzór tabeli. Czy są identycznymi regułami? {
+=Nie musi tak być#Odmienne reguły mogą dawać ten sam wynik.
+~Tak zawsze#Zgodność wyników nie wystarcza.
+~Tak, gdy oba krańce są wyżej#Kształt nie dowodzi mechanizmu.
+}
+
+::ENDO_FORM_3_9_POZYCJA_06::Czy trzecia pozycja zawsze jest środkiem szeregu? {
+=Nie#Rola indeksu zależy od długości.
+~Tak#W trzyznakowym szeregu to koniec.
+~Tak, jeśli ma znacznik#Znacznik nie określa położenia.
+}
+
+::ENDO_FORM_3_9_POZYCJA_07::Co oznacza brak zapisu o znaczniku? {
+=Brak informacji#Nie zastępuj nieznanego pola.
+~Jawna nieobecność#Nieobecność wymaga jawnego wpisu.
+~Jawna obecność#Obecność również.
+}
+
+::ENDO_FORM_3_9_POZYCJA_08::Cztery obecne i jeden nieobecny spośród pięciu jawnych wpisów dają jaki odsetek? {
+=80 procent#Mianownik dotyczy jawnych wpisów.
+~40 procent zawsze#To inny mianownik przy dziesięciu okazjach.
+~5 procent#Nie dziel przez sto bez podstawy.
+}
+
+::ENDO_FORM_3_9_POZYCJA_09::W dziesięciu okazjach cztery obecne, jedna nieobecna i pięć brakujących. Jaki jest możliwy zakres odsetka? {
+=40 do 90 procent#Nieznane pola mogą być obecne lub nieobecne.
+~Zawsze 80 procent#80 procent dotyczy tylko jawnych wpisów.
+~Zawsze 40 procent#40 procent to dolna granica.
+}
+
+::ENDO_FORM_3_9_POZYCJA_10::Czy wysoki początek i niski koniec tworzą koniecznie wzór U? {
+=Nie#Oba krańce muszą być wyżej od wskazanego środka.
+~Tak zawsze#Jeden kraniec nie wystarczy.
+~Tak, jeśli licznik jest całkowity#Typ liczby nie rozstrzyga.
+}
+
+::ENDO_FORM_3_9_POZYCJA_11::Czy fikcyjne odsetki pozycji potwierdzają mechanizm ludzkiej pamięci? {
+=Nie#To wymyślona tabela, nie dane o osobach.
+~Tak#Brak obserwacji ludzi.
+~Tak, gdy wzór jest regularny#Kształt nie dowodzi mechanizmu.
+}
+
+::ENDO_FORM_3_9_POZYCJA_12::Co powinien zawierać samodzielny raport? {
+=Zakres, mianowniki, kształt i ograniczenie#To weryfikowalna informacja o tabeli.
+~Rozpoznanie osoby#Nie oceniamy osób.
+~Automatyczną ocenę pamięci#Model nie jest badaniem.
+}
