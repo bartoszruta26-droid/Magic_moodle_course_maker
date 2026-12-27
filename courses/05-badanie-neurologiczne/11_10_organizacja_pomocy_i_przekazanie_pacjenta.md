@@ -1728,3 +1728,22 @@ Najważniejsze zasady można sprowadzić do pięciu:
 5. **Dokumentacja i komunikacja muszą być spójne.** Zapis powinien pozwalać odtworzyć przebieg działań i odpowiedzialność poszczególnych osób.
 
 Dobra organizacja pomocy nie jest dodatkiem do medycyny. Jest częścią leczenia. Każda informacja przekazana na czas, każde potwierdzone zadanie i każda właściwie przygotowana droga transportu mogą ograniczyć ryzyko nieodwracalnego uszkodzenia układu nerwowego i poprawić szansę pacjenta na odzyskanie sprawności.
+
+## 31. Warsztat: potwierdzenie komunikatu a zakończenie konsultacji
+
+Ćwiczenie na fikcyjnych zapisach, bez rzeczywistych połączeń, transferów ani używania systemów medycznych. [AHRQ TeamSTEPPS, Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) odróżnia wypowiedzenie informacji od jej potwierdzenia przez odbiorcę, a następnie sprawdzenia przez nadawcę, czy zrozumienie jest prawidłowe. W przekazaniu neurologicznym taka kontrola może wskazać rozbieżności metryki czasowej lub odpowiedzialności; nie zastępuje jednak działania w sytuacji alarmowej.
+
+[Dz.U. 2026 poz. 1573](https://eli.gov.pl/eli/DU/2026/1573/ogl), nowelizacja z 25.11.2026 obowiązująca od 1.12.2026, wprowadza m.in. kartę konsultacji i opis konsultacji medycznej w systemie e-Konsylium (§ 68c–68d). Nie należy utożsamiać dokumentu konsultacji z całym procesem przekazania opieki w stanie nagłym. Wypełnienie formularza nie stanowi gwarancji rzeczywistego przejęcia odpowiedzialności.
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| A | Nadano komunikat, brak potwierdzenia odbioru | Nie odnotowuj przejęcia; uzyskaj potwierdzenie zgodnie z pilnością. |
+| B | Odbiorca powtórzył inną godzinę ostatniego znanego stanu | Sprostuj, zachowując źródło i niewiadomą. |
+| C | Odbiorca potwierdził odczyt, nie przyjęcie odpowiedzialności | Rozdziel statusy. |
+| D | Dołączono kartę konsultacji, brak opisu | Nie deklaruj zakończenia konsultacji. |
+| E | Rozbieżne wersje raportu zostały przekazane dalej | Wskaż status dokumentu i istotną rozbieżność, bez samodzielnej zmiany. |
+| F | Napływa informacja o nagłym zagrożeniu, konsultacja niedostępna | Natychmiast uzyskaj właściwą pomoc, nie czekaj na formalności. |
+
+**Stacja 1:** dla A–C przygotuj fikcyjną pętlę potwierdzenia komunikatu, wypisz status każdego kroku. **Stacja 2:** dla D–F odróżnij rodzaj dokumentu, potwierdzony odbiór, przejęcie i priorytet. Nie używaj rzeczywistych danych ani dokumentów.
+
+[H5P: wysłanie, odbiór, powtórzenie i przejęcie](h5p/11_10_wysylka_odbior_powtorzenie.h5p) — hotspoty, porównanie obrazów, autorski GIF, trzy zadania. Alternatywa tekstowa: sześć kart i dwie stacje. Źródła PL/EN sprawdzone 27.12.2026, bez reprodukcji dokumentów. Recenzja kliniczna, prawna i Moodle otwarte; pełny audyt zmian przepisów pozostaje otwarty.

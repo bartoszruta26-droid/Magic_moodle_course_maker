@@ -898,6 +898,7 @@ Konspekt obejmuje systematyczne badanie neurologiczne osoby dorosłej i pacjenta
 - Wskazania do pilnego obrazowania
 
 ### 11.10. Organizacja pomocy i przekazanie pacjenta
+- [Warsztat potwierdzenia komunikatu i H5P](11_10_organizacja_pomocy_i_przekazanie_pacjenta.md#31-warsztat-potwierdzenie-komunikatu-a-zakończenie-konsultacji) — 6 kart, 2 stacje; do recenzji.
 - Priorytety postępowania
 - Kontakt z zespołem ratownictwa i ośrodkiem docelowym
 - Dokumentacja czasu i objawów
