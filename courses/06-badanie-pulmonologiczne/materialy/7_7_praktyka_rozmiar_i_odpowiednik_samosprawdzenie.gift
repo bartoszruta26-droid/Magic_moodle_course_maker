@@ -1,0 +1,71 @@
+::PULM_FORM_07_07_01_pierwiastek::Jaki jest E przy d trzy r cztery k jeden? {
+=Sześć#Pierwiastek z czterech wynosi dwa
+~Dwanaście#Nie mnożymy wprost przez r
+~Trzy#Stosunek nie wynosi jeden
+}
+
+::PULM_FORM_07_07_02_rowne::Czy A2 i A3 mają identyczne wszystkie cechy? {
+=Nie#E jest sześć ale d i r są różne
+~Tak#E nie wyznacza wszystkich pól
+~Nie wiadomo#Wszystkie pola podano
+}
+
+::PULM_FORM_07_07_03_kolejnosc::Jak porównać A2 i A6? {
+=A2 ma mniejsze d i większe E#Trzy wobec osiem oraz sześć wobec cztery
+~A2 ma mniejsze oba#E wynosi sześć i cztery
+~Obie mają E sześć#A6 ma E cztery
+}
+
+::PULM_FORM_07_07_04_skalowanie::Co się stanie z E przy podwojeniu d i stałym r oraz k? {
+=Podwoi się#d występuje liniowo w definicji
+~Wzrośnie czterokrotnie#Nie podnosimy d do kwadratu w E
+~Nie zmieni się#Stosunek pozostaje stały ale d zmienia się
+}
+
+::PULM_FORM_07_07_05_stosunek::Jaka zmiana r/k podwaja E przy stałym d? {
+=Czterokrotna#Pierwiastek podwoi się
+~Dwukrotna#Pierwiastek wzrośnie tylko o czynnik pierwiastka z dwóch
+~Połowiczna#E zmalałoby
+}
+
+::PULM_FORM_07_07_06_kompensacja::Czy B4 ma E identyczne z W1? {
+=Tak#r i k pomnożono tak samo
+~Nie E cztery razy większe#Stosunek jest identyczny
+~Nie E dwa razy większe#Pierwiastek stosunku się nie zmienił
+}
+
+::PULM_FORM_07_07_07_konwencja::Czy w C1 i C2 F może być to samo przy innym E? {
+=Tak#F nie zależy od r w tej fikcyjnej umowie
+~Nie#F i E mają różne definicje
+~Tylko gdy r równe#W C1 i C2 r jest różne
+}
+
+::PULM_FORM_07_07_08_opis::Co jest potrzebne do porównania słowa odpowiednik między X i Y? {
+=Jawna definicja pola#Nazwy i liczby nie wystarczą
+~Wyłącznie d#Nie znamy kryterium odpowiednika
+~Identyczny nagłówek#Nie określa funkcji
+}
+
+::PULM_FORM_07_07_09_d1::Jakie r ma D1 przy d cztery k jeden E osiem? {
+=Cztery#Stosunek E do d podnosimy do kwadratu
+~Dwa#To pierwiastek stosunku
+~Osiem#To E nie r
+}
+
+::PULM_FORM_07_07_10_d3::Jakie k ma D3 przy d sześć r cztery E sześć? {
+=Cztery#Stosunek r/k musi wynosić jeden
+~Jeden#Przy k jeden E wynosiłoby d razy dwa
+~Sześć#To E nie k
+}
+
+::PULM_FORM_07_07_11_brak::Co ustalimy w D4 przy d trzy E sześć i braku r oraz k? {
+=r/k cztery#Nie wyznaczamy oddzielnie r i k
+~r zawsze cztery i k jeden#To tylko jeden wariant
+~Nie ustalimy nic#Stosunek da się obliczyć
+}
+
+::PULM_FORM_07_07_12_granice::Czy samo E sześć w D5 określa d? {
+=Nie#Różne d i stosunki dają ten sam odpowiednik
+~Tak d sześć#To tylko przypadek r/k jeden
+~Tak d trzy#To tylko przypadek r/k cztery
+}

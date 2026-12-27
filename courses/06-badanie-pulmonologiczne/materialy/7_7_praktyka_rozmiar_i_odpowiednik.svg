@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Fikcyjne karty: rozmiar i liczba zastępcza</title>
+<desc id="desc">Cztery panele przedstawiają zgodny d przy różnym E, różny d przy zgodnym E, zmianę r i k zachowującą stosunek oraz dwa możliwe zestawy przy nieznanym r i k. Liczby są wyłącznie bezwymiarowymi kodami papierowymi.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="26" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Odpowiednik nie jest kompletną charakterystyką</text>
+<g font-family="sans-serif" fill="#172f47" font-size="18">
+<rect x="22" y="55" width="410" height="170" rx="14" fill="#dbeafe"/>
+<text x="44" y="86" font-weight="bold">A. To samo d, inne E</text>
+<rect x="50" y="112" width="156" height="78" rx="8" fill="#fff"/><text x="66" y="141">d3, r1, k1</text><text x="66" y="173">E = 3</text>
+<rect x="248" y="112" width="156" height="78" rx="8" fill="#fff"/><text x="264" y="141">d3, r4, k1</text><text x="264" y="173">E = 6</text>
+<rect x="468" y="55" width="410" height="170" rx="14" fill="#fef3c7"/>
+<text x="490" y="86" font-weight="bold">B. Różne d, ten sam E</text>
+<rect x="492" y="112" width="170" height="78" rx="8" fill="#fff"/><text x="504" y="141">d3, r4, k1</text><text x="504" y="173">E = 6</text>
+<rect x="690" y="112" width="162" height="78" rx="8" fill="#fff"/><text x="704" y="141">d6, r1, k1</text><text x="704" y="173">E = 6</text>
+<rect x="22" y="254" width="410" height="170" rx="14" fill="#dcfce7"/>
+<text x="44" y="285" font-weight="bold">C. Zachowany stosunek</text>
+<text x="45" y="325">r4 / k1 = 4</text>
+<text x="45" y="360">r16 / k4 = 4</text>
+<text x="45" y="400" font-size="16">Przy tym samym d również E pozostaje stałe.</text>
+<rect x="468" y="254" width="410" height="170" rx="14" fill="#ede9fe"/>
+<text x="490" y="285" font-weight="bold">D. Brak r oraz k</text>
+<text x="490" y="322">d = 3, E = 6 → r/k = 4</text>
+<text x="490" y="358">Możliwe r4, k1</text><text x="690" y="358">r8, k2</text>
+<text x="490" y="400" font-size="15">Nie ma jednej koniecznej pary.</text>
+</g></svg>
