@@ -1,0 +1,73 @@
+// Samodzielne, nieoceniane samosprawdzenie. Nie jest bankiem egzaminacyjnym.
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_01::Co odwracamy w konwencji splotowej zadania? {
+=Kolejność skrajnych współczynników k#x pozostaje na tych samych pozycjach.
+~Obie listy razem#Podwójne odwrócenie zachowuje pary.
+~Tylko znak wyniku#Znak wyniku nie określa konwencji.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_02::x to 4,2,1 a k to 2,1,0. Ile wynosi K? {
+=10#Iloczyny 8,2,0 dają 10.
+~4#To wynik S.
+~6#To różnica K i S.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_03::Kiedy symetryczna karta k zapewnia równe K i S? {
+=Dla każdej listy x#Odwrócenie nie zmienia współczynników.
+~Tylko dla jednej listy x#Symetria obowiązuje niezależnie od x.
+~Nigdy#W obu konwencjach pary są identyczne.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_04::Czy równość K i S dla jednej listy dowodzi symetrii k? {
+=Nie#Może wynikać z równych skrajnych x.
+~Tak zawsze#Jedna lista nie identyfikuje k.
+~Tak jeśli środek jest różny od zera#Środek nie rozstrzyga tej różnicy.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_05::Co daje jednoczesne odwrócenie obu list przed sumą iloczynów? {
+=Zachowuje pierwotne pary#Zmienia się kolejność par, nie ich skład.
+~Zawsze zmienia znak sumy#Znak nie musi się zmienić.
+~Zawsze daje splot z jednorazowym odwróceniem k#Pary skrajne pozostają pierwotne.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_06::Czy znak zapytania w x oznacza zero? {
+=Nie#Oznacza brak znanej wartości.
+~Tak zawsze#Brak nie jest liczbą.
+~Tak gdy k zawiera zero#Zerowa waga może uniezależnić wynik, nie ustalić x.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_07::x_L jest nieznane, k_L równe zero. Czy K może być wyznaczone? {
+=Tak jeśli pozostałe wartości są znane#Zerowy współczynnik usuwa zależność od x_L.
+~Nie nigdy#Brak może nie wpływać na sumę.
+~Tak ponieważ x_L na pewno wynosi zero#Nie dowodzi to wartości x_L.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_08::Czy środkowy składnik występuje w różnicy K minus S? {
+=Nie, znosi się#Ten sam składnik odejmujemy od siebie.
+~Tak zawsze#W obu sumach jest identyczny.
+~Tak jeśli k_C wynosi jeden#Współczynnik nie zmienia tej własności.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_09::Zmiana środka zwiększyła K i S o osiem. Co stało się z różnicą? {
+=Pozostaje taka sama#Jednakowy przyrost obu sum się znosi.
+~Wzrasta o osiem#Zmiany odejmują się.
+~Wynosi zawsze zero#Stara różnica nie musi być zerowa.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_10::x to 2,4,2 a k to 2,0,1. Czy wynik 6 rozróżnia K i S? {
+=Nie oba są równe#Równe skrajne x dają równy wynik.
+~Tak tylko K#S również wynosi 6.
+~Tak tylko S#K również wynosi 6.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_11::Co najlepiej uzupełnia nieopisany rachunek? {
+=Jawny wzór przypisania współczynników#Konwencja staje się jednoznaczna.
+~Sama nazwa zbioru liczb#Zbiór nie podaje kolejności.
+~Dodatkowy identyczny wynik#Powtórzenie nie definiuje działania.
+}
+
+::NEURO_12_01_FORM_SPLOT_KORELACJA_12::Czy wynik papierowego rachunku pozwala interpretować rzeczywiste badanie? {
+=Nie#To fikcyjne ćwiczenie bez danych i procedur.
+~Tak gdy współczynniki są symetryczne#Symetria nie jest podstawą kliniczną.
+~Tak gdy wartości są całkowite#Rodzaj liczby nie tworzy wyniku badania.
+}
