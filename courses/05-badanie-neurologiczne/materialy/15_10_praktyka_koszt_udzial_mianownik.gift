@@ -1,0 +1,71 @@
+::NEURO_FORM_15_10_MIANOWNIK_01::T wynosi 20, R wynosi 8. P wynosi {
+=12#Odejmujemy rezerwę
+~28#To suma zamiast różnicy
+~8#To rezerwa
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_02::W wynosi 6, P wynosi 8. W/P wynosi {
+=75%#6 przez 8
+~8%#To nie ten iloraz
+~6%#To nie udział
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_03::A wydała 8 z 20, B 5 z 6. Kto ma większy udział {
+=B#5/6 jest większe od 8/20
+~A#A ma większy wydatek lecz mniejszy udział
+~Obie mają równy udział#Ułamki nie są równe
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_04::Czy W/T i W/P można bez opisu porównywać jako ten sam wskaźnik {
+=Nie#Mianowniki mają różne znaczenie
+~Tak zawsze#Nie mają tej samej definicji
+~Tak gdy W jest dodatnie#Dodatni licznik nie rozstrzyga
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_05::T wynosi 20, W wynosi 5, R jest nieznane. Czy znamy W/P {
+=Nie#Nie znamy P
+~Tak 25%#To W/T
+~Tak 50%#To tylko jedna z możliwych wartości
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_06::P wynosi 0 i W wynosi 0. Jaki udział W/P {
+=Nieokreślony#Nie dzielimy przez zero
+~0%#Brak dodatniego mianownika
+~100%#Brak dodatniego mianownika
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_07::P wynosi 10 i W wynosi 0. W/P wynosi {
+=0%#Mianownik dodatni
+~Nieokreślony#Nie dzielimy przez zero w tym przypadku
+~10%#Licznik jest zerem
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_08::Czy brak wydatku sam dowodzi realizacji {
+=Nie#Potrzeba odrębnego pola S
+~Tak zawsze#Liczba nie opisuje realizacji
+~Tak przy dodatnim P#Dostępność puli nie potwierdza realizacji
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_09::Karty 3/4 i 4/16. Średnia udziałów wynosi {
+=50%#Średnia 75 i 25
+~35%#To udział łączny
+~75%#To udział pierwszej karty
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_10::Karty 3/4 i 4/16. Udział łączny wynosi {
+=35%#Suma wydatków 7 przez sumę pul 20
+~50%#To średnia nieważona
+~25%#To udział drugiej karty
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_11::Udział spadł z 80 do 60 procent. Zmiana wynosi {
+=Minus 20 punktów procentowych#Odejmujemy dwa udziały
+~Minus 20 procent względnie#Względna zmiana wynosi minus 25 procent
+~Minus 60 punktów procentowych#Różnica wynosi 20
+}
+
+::NEURO_FORM_15_10_MIANOWNIK_12::P wzrosło z 10 do 12, W nadal 5. Co się zmieniło {
+=Udział spadł, wydatek ten sam#5/12 jest mniejsze od 5/10
+~Wydatek spadł#Licznik nie zmienił się
+~Udział wzrósł#Mianownik wzrósł
+}
