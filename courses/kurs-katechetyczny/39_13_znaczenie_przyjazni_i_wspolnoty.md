@@ -112,6 +112,37 @@ Uczestnik pisze krótką odpowiedź, która odróżnia możliwość rozmowy od o
 
 [6]: https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html
 
+## Warsztat F. Przyjaźń społeczna i odpowiedzialność za wspólne dobro
+
+W [KKK 1913–1917][7] uczestnictwo w dobru wspólnym wiąże się z odpowiedzialnością podejmowaną stosownie do własnego miejsca i roli. Katecheza może ukazywać sens współpracy i służby, ale nie może mierzyć godności osoby liczbą podjętych działań. W [Christus vivit 168–174][8] Franciszek przedstawia społeczne zaangażowanie młodych, w tym inicjatywy solidarności, jako przestrzeń twórczego działania. Przyjaźń społeczna nie ogranicza się do współdziałania osób identycznie myślących; w praktyce można współpracować dla konkretnego dobra, respektując sumienie, odmienność i granice innych. W fikcyjnym projekcie uczestnik uczy się rozpoznawać potrzebę i uzgadniać odpowiedzialność, a nie przejmować kontrolę nad drugim człowiekiem.
+
+### Stacja F1. Plan pomocy bez wyręczania
+
+Wymyślona grupa ma przygotować tekstowy poradnik o dostępności spotkań. Jedna osoba proponuje opracowanie listy barier, druga poprawę czytelności ogłoszenia, trzecia sprawdzenie odsyłaczy. Czwarta nie deklaruje udziału. Prowadzący prosi o zapis trzech różnych rodzajów informacji: propozycji, dobrowolnie przyjętych zadań i faktycznych rezultatów. Nie wpisuje na listę zobowiązań osoby, która jeszcze nie odpowiedziała. Oceniając projekt, nie przypisuje autorowi pomocy automatycznego prawa do rozstrzygania o potrzebach odbiorcy.
+
+| Etap | Pytanie do projektu |
+|---|---|
+| Potrzeba | Na jakiej podstawie rozpoznano kwestię do poprawy? |
+| Propozycja | Czy przedstawia dostępne rozwiązanie bez narzucania? |
+| Odpowiedzialność | Kto dobrowolnie przyjął konkretne zadanie? |
+| Rezultat | Co rzeczywiście opracowano i jak to zweryfikowano? |
+| Informacja zwrotna | Jak można zgłosić problem bez obawy o wykluczenie? |
+
+### Stacja F2. Sześć przypadków decyzji
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| PW19 | Osobie zaproponowano rolę bez pytania, czy chce ją przyjąć. | Odróżnić propozycję od przyjętej odpowiedzialności. |
+| PW20 | Grupę oceniono według kwoty, którą zebrała, pomijając warunki udziału. | Rozróżnić rezultat projektu od godności i intencji osób. |
+| PW21 | Uczestnika wykluczono z dobrowolnej inicjatywy tylko za odmienną opinię. | Ocenić konkretne warunki bez przypisywania winy za różnicę zdań. |
+| PW22 | Obiecane zadanie przedstawiono jako ukończone. | Zaznaczyć rzeczywisty stan i zaplanować weryfikację. |
+| PW23 | Osoba zgłasza barierę, a grupa uznaje ją za niewdzięczną. | Wysłuchać informacji i rozważyć korektę; nie uzależniać pomocy od pochwały. |
+| PW24 | Projekt ma wymagać publicznego opowiadania o własnej trudności. | Zapewnić możliwość udziału bez osobistych zwierzeń. |
+
+### Stacja F3. Rozliczenie projektu, nie osób
+
+W fikcyjnym projekcie zaproponowano 15 zadań; 11 przyjęto, 9 wykonano i sprawdzono. Udział potwierdzonych rezultatów wśród przyjętych zadań: 9/11 ≈ 81,8%. Wśród wszystkich propozycji: 9/15 = 60%. Dwa przyjęte zadania nie są potwierdzone; cztery pozostały propozycjami. Nie wyciągamy z tego wniosku o wierze lub moralności poszczególnych osób. Po dwa punkty za karty PW19–24 i cztery za obliczenia oraz rozróżnienie odpowiedzialności od wartości osoby. Dotychczasowy H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. Franciszek. *Christus vivit*, 25.03.2019, 151–157, PL, odsyłacz powyżej.
@@ -122,5 +153,11 @@ Uczestnik pisze krótką odpowiedź, która odróżnia możliwość rozmowy od o
 5. Franciszek. [Orędzie na Międzynarodowy Dzień Osób Niepełnosprawnych](https://press.vatican.va/content/francesco/pl/messages/pont-messages/2021/documents/papa-francesco_20211120_messaggio-disabilita.html), 20.11.2021, PL.
 
 6. Franciszek. [Fratelli tutti, nr 243–246, 250–252](https://www.vatican.va/content/francesco/pl/encyclicals/documents/papa-francesco_20201003_enciclica-fratelli-tutti.html), PL.
+
+7. KKK. [Responsibility and participation][7], 1913–1917, EN.
+8. Franciszek. [Christus vivit][8], 168–174, PL.
+
+[7]: https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_two/article_2/iii_responsibility_and_participation.html
+[8]: https://www.vatican.va/content/francesco/pl/apost_exhortations/documents/papa-francesco_esortazione-ap_20190325_christus-vivit.html
 
 Odczytano 27.12.2026. Odsyłacze publiczne, bez reprodukcji dokumentów, licencje redystrybucyjne niepotwierdzone. Autorskie grafiki H5P; cel 2500–3500 słów, recenzja teologiczna i pedagogiczna oraz Moodle otwarte.
