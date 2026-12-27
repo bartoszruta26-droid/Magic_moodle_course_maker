@@ -130,6 +130,37 @@ Poniższy projekt nie jest kwestionariuszem COLLES, nie zmienia oceny kursu i ni
 
 W 16 modelowych odpowiedziach F1 dziewięć to „tak”, trzy „częściowo”, dwie „nie”, jedna „nie dotyczy”, jedna pusta. Odpowiedzi merytoryczne: 14. „Tak” stanowi 9/14 ≈ 64,3% odpowiedzi merytorycznych, a 9/16 = 56,25% wszystkich rekordów. Obie liczby mają odmienne mianowniki. Zapisz osobno informację o jednym braku i jednej odpowiedzi nieadekwatnej do pytania; nie usuwaj ich z historii. To scenariusz do autoryzowanego pilotażu, nie konfiguracja ani wynik ankiety.
 
+## Warsztat D. Rozpoznawanie stanu formularza i dostępna informacja zwrotna
+
+W projekcie ewaluacji kursu trzeba rozróżnić gotowość formularza do wypełnienia, jego wysłanie i potwierdzenie odebrania odpowiedzi. [MoodleDocs 5.3 – Feedback settings][11] opisuje między innymi ustawienia dotyczące wielokrotnego wysyłania, komunikatu po zakończeniu i możliwości odsyłania do następnej strony. Nie oznacza to, że każda instalacja udostępnia identyczny zestaw opcji lub że formularz tego kursu został skonfigurowany. [W3C WAI – User Notification][12] podkreśla konieczność zrozumiałego informowania o powodzeniu oraz problemach z wysłaniem formularza. Jasne potwierdzenie wspiera uczestnika, który nie korzysta z typowego widoku graficznego. Nie może jednak zastępować sprawdzenia, czy odpowiedź rzeczywiście została zapisana.
+
+### Pracownia D1. Makiety trzech stanów
+
+Prowadzący przygotowuje trzy karty papierowe, które przedstawiają fikcyjne ekrany. Pierwsza zawiera formularz jeszcze niewysłany, druga komunikat o nieskutecznym przesłaniu, trzecia potwierdzenie odebrania. Praca z kartami nie wymaga uruchamiania Moodle i nie gromadzi danych uczących się. Uczestnicy identyfikują różnicę w stanie i przygotowują komunikat dla każdej karty.
+
+| Stan | Przykładowy komunikat roboczy | Co trzeba później sprawdzić w pilotażu |
+|---|---|---|
+| Przed wysłaniem | Odpowiedź nie została jeszcze przesłana. | Czy stan jest czytelny dla klawiatury i czytnika. |
+| Problem z zapisem | Nie potwierdzono zapisu. Sprawdź komunikat i dostępny sposób pomocy. | Czy system rzeczywiście rozróżnia problem techniczny od błędów pól. |
+| Potwierdzony zapis | Dziękujemy. Odpowiedź została odebrana. | Czy komunikat pojawia się po rzeczywistym zapisie. |
+
+W drugiej rundzie usuwa się wszystkie kolory z makiet. Grupa sprawdza, czy stan nadal daje się rozpoznać na podstawie tekstu. Jeżeli nie, projekt należy poprawić. Nie wolno sugerować, że samo zamknięcie okna usuwa lub wysyła dane. Nie obiecujemy też odtworzenia niewysłanej odpowiedzi bez sprawdzenia funkcji konkretnej instalacji. Wykorzystanie makiet stanowi ćwiczenie edukacyjne, a nie wynik testów dostępności Moodle.
+
+### Pracownia D2. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| AN13 | Stan sukcesu wyróżniono wyłącznie zielonym kolorem. | Uzupełnić jednoznaczny komunikat tekstowy. |
+| AN14 | Błąd formularza opisano jako „Źle”, bez wskazania rozwiązania. | Zaproponować zrozumiały opis i możliwy sposób korekty. |
+| AN15 | Uczestnik otrzymuje podziękowanie, choć zapis nie został potwierdzony. | Nie przedstawiać nieznanego stanu jako powodzenia. |
+| AN16 | Prowadzący wymaga wielokrotnego przesłania po niejasnym komunikacie. | Najpierw ustalić status poprzedniego zapisu i zasady danej aktywności. |
+| AN17 | Powiadomienie o przesłaniu ankiety mylone jest z oceną odpowiedzi. | Wyjaśnić odrębność ewaluacji dydaktycznej i ocen osiągnięć. |
+| AN18 | Z uwagi na trudność użycia formularza ktoś chce wpisać opinię uczestnika za niego. | Zaproponować dostępne wsparcie bez sugerowania odpowiedzi i naruszenia prywatności. |
+
+### Pracownia D3. Sprawdzanie projektu komunikatów
+
+W fikcyjnym teście makiet 15 z 18 komunikatów wskazuje stan, 13 podaje możliwy kolejny krok, a 11 spełnia oba kryteria. Wyniki: 11/18 ≈ 61,1% dla obu kryteriów; (15+13−11)/18 ≈ 94,4% dla co najmniej jednego; jeden komunikat nie spełnia żadnego. Jest to wynik ćwiczenia na wymyślonych danych, nie wynik kontroli serwisu. Prowadzący proponuje korektę brakującego komunikatu i ponawia ocenę makiety, bez zmieniania ocen uczestników. W docelowym pilotażu należy wykorzystać fikcyjne role i odrębną instancję. Nie zastępujemy ankiety punktowanym H5P.
+
 ## Źródła techniczne
 
 1. MoodleDocs. Survey activity (Moodle 4.3) [Internet]. [cyt. 24.12.2026]. https://docs.moodle.org/403/en/Survey_activity
@@ -149,5 +180,11 @@ W 16 modelowych odpowiedziach F1 dziewięć to „tak”, trzy „częściowo”
 [8]: https://docs.moodle.org/503/en/Feedback_module_FAQ
 [9]: https://docs.moodle.org/503/en/Viewing_Feedback_responses
 [10]: https://www.w3.org/WAI/tutorials/forms/instructions/
+
+11. MoodleDocs 5.3. [Feedback settings][11], EN.
+12. W3C WAI. [User Notification][12], EN; przykłady u wydawcy, bez reprodukcji. Dostęp 27.12.2026.
+
+[11]: https://docs.moodle.org/503/en/Feedback_settings
+[12]: https://www.w3.org/WAI/tutorials/forms/notifications/
 
 **Warunek gotowości:** konfiguracja aktywności i próba na testowej roli uczestnika w docelowej wersji Moodle pozostają do wykonania. Instrukcja nie potwierdza importu, anonimowości ani uruchomienia ankiety.
