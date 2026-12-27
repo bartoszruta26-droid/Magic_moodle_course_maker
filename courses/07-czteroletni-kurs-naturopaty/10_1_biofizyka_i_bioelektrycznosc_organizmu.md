@@ -144,6 +144,46 @@ Krok 1: oblicz dla każdego modelu środek zakresu jako (min+max)/2 i amplitudę
 
 Przygotuj podpis dwóch wykresów, trzy obliczenia środka zakresu, trzy rozstępy i dwa przeliczenia jednostek. Drugi czytelnik sprawdza poprawność rachunków i to, czy wyrażono ograniczenia modelu. Zachowany animowany H5P dotyczy aliasingu; niniejsze ćwiczenia są odrębne. Nie podłączamy aparatury do ludzi i nie stosujemy modelowych wielkości jako parametrów klinicznych.
 
+## 8.5. Pracownia H — faza i przesunięcie w czasie
+
+W [OpenStax University Physics 15.1](https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion) [7] przedstawiono model drgań opisany funkcją harmoniczną; sinus i kosinus są powiązane przesunięciem fazowym. Praca na abstrakcyjnych funkcjach pozwala uniknąć mylenia fazy, częstotliwości i amplitudy. Rozpatrujemy wielkości bezwymiarowe, a nie odczyty z organizmu lub aparatury. Nie projektujemy obwodów, nie dobieramy parametrów stymulacji i nie wnioskujemy o stanie człowieka.
+
+Narysuj oś czasu dla jednego modelowego okresu, od 0 do 1 s. Funkcja P(t) = cos(2πt), Q(t) = cos(2πt − π/2) ma to samo tempo powtarzania i tę samą amplitudę. Ponieważ Q(t) = P(t − 0,25), druga funkcja jest przesunięta o ćwierć okresu w prawo. Nie stanowi to modelu opóźnienia przewodnictwa nerwowego. Trzecia funkcja R(t) = cos(4πt) ma okres 0,5 s; nie jest jedynie przesuniętą w fazie wersją P. Wartości dla czterech wybranych czasów są następujące:
+
+| t [s] | P | Q | R |
+|---:|---:|---:|---:|
+| 0 | 1 | 0 | 1 |
+| 0,25 | 0 | 1 | −1 |
+| 0,50 | −1 | 0 | 1 |
+| 0,75 | 0 | −1 | −1 |
+
+Pokaż na rysunku maksimum P w t = 0 i maksimum Q w t = 0,25 s. Podpisz, że przesunięcie określono dla dwóch znanych funkcji, nie dla pomiaru o nieznanej jakości. Cztery wartości nie wyznaczają jednoznacznie przebiegu ciągłego, co omówiono w pracowni D. Jeżeli nie ma wspólnej osi czasu albo punktu odniesienia, nie wolno wyprowadzać z różnic położenia pojedynczych punktów pewnej informacji o przesunięciu fazowym.
+
+## 8.6. Pracownia I — średnia arytmetyczna i średnia kwadratowa
+
+W [OpenStax College Physics, 20.5](https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current) [9] wyjaśniono ogólny sposób wyznaczania RMS przez uśrednianie kwadratów i pierwiastkowanie. Wykorzystujemy wyłącznie tę definicję matematyczną dla skończonych ciągów liczb. W naszym zadaniu nie ma prądu, napięcia, mocy, obwodu ani osoby badanej. Nie stosujemy poznanych wartości jako parametrów medycznych. Dodatkowy odsyłacz do polskojęzycznej wersji podręcznika [10] służy wyjaśnieniu pojęcia wartości skutecznej w fizyce, nie instrukcji eksperymentu.
+
+Rozpatrz trzy umowne ciągi po cztery liczby. RMS obliczamy jako pierwiastek z sumy kwadratów podzielonej przez liczbę elementów. Wszystkie wartości mają tę samą umowną jednostkę.
+
+| Ciąg | Liczby | Średnia arytmetyczna | Średnia kwadratów | RMS |
+|---|---|---:|---:|---:|
+| X | −2, 2, −2, 2 | 0 | 4 | 2 |
+| Y | 0, 0, 0, 0 | 0 | 0 | 0 |
+| Z | 1, 3, 1, 3 | 2 | 5 | √5 ≈ 2,236 |
+
+Zestaw X i Y ma równą średnią, lecz różną średnią kwadratową. Wynik RMS uwzględnia wartości niezależnie od ich znaku, ale nie opisuje samodzielnie uporządkowania kolejnych punktów, ich kontekstu ani częstotliwości. Zapis Z nie jest jedynie odchyleniem względem zera. W żadnym z tych przypadków jedna statystyka nie pozwala wnioskować o zdrowiu.
+
+| Karta | Modelowy błąd | Rozwiązanie |
+|---|---|---|
+| BF13 | P i Q uznano za funkcje o różnej częstotliwości. | Obie mają okres 1 s, różnią się fazą względem wspólnego czasu. |
+| BF14 | R potraktowano jako wyłącznie przesuniętą wersję P. | R ma inny okres. |
+| BF15 | Równa średnia X i Y ma świadczyć o identycznych ciągach. | Porównaj liczby i RMS. |
+| BF16 | RMS ciągu Z utożsamiono z jego średnią. | √5 nie jest równe 2. |
+| BF17 | Statystyka zastępuje znajomość chronologii danych. | Statystyka samego zbioru nie koduje kolejności. |
+| BF18 | Wynik z fikcyjnego ciągu nazwano wynikiem badania. | Oznaczyć model jako umowny, bez interpretacji klinicznej. |
+
+Uczestnik przygotowuje trzy obliczenia RMS i jedno uzasadnienie różnicy fazy. Druga osoba sprawdza rachunki, oznaczenia oraz zakres wniosku. Przyczyny różnic w rzeczywistych sygnałach biologicznych nie są rozpoznawane podczas tego kursowego ćwiczenia.
+
 ## 9. Źródła
 
 1. OpenStax. University Physics Vol. 2. Ohm's Law. https://openstax.org/books/university-physics-volume-2/pages/9-4-ohms-law
@@ -156,5 +196,8 @@ Przygotuj podpis dwóch wykresów, trzy obliczenia środka zakresu, trzy rozstę
 
 7. OpenStax. [University Physics Volume 1: Simple Harmonic Motion](https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion), EN.
 8. BIPM. [SI prefixes](https://www.bipm.org/en/measurement-units/si-prefixes/), EN.
+
+9. OpenStax. [College Physics 2e, 20.5](https://openstax.org/books/college-physics-2e/pages/20-5-alternating-current-versus-direct-current), definicja RMS, EN.
+10. OpenStax. [Fizyka dla szkół wyższych. Tom 2, 15.2](https://openstax.org/books/fizyka-dla-szk%C3%B3%C5%82-wy%C5%BCszych-tom-2/pages/15-2-proste-obwody-pradu-zmiennego), pojęcie wartości skutecznej, PL; oba źródła odczytano 27.12.2026. Wyłącznie odsyłacze, nie instrukcja obwodu.
 
 Dostęp 24.12.2026; nowe odsyłacze odczytano 27.12.2026. Recenzja specjalistyczna i próba importu Moodle pozostają konieczne.
