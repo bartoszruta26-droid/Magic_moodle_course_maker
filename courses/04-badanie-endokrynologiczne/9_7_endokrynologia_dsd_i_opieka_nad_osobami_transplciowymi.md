@@ -140,6 +140,33 @@ Zespół otrzymuje modelową kartę bez rzeczywistej sekwencji genetycznej, nazw
 
 Wzór krótkiego przekazania: „Dokument z określonej daty podaje wykrycie modelowego wariantu o niepewnym znaczeniu. Zakres badania w dostarczonym opisie jest niepełny. Proszę o wyjaśnienie znaczenia wyniku w kontekście konkretnego pytania klinicznego”. Nie przepisujemy prywatnych danych genetycznych ani nie rozstrzygamy leczenia. W pytaniach utrwalających oceniamy wierność raportowi i adekwatność granicy wniosku, po 2 punkty za każdy element. Zaliczenie ćwiczenia nie potwierdza kompetencji do interpretacji badań genetycznych, kwalifikowania do interwencji ani podejmowania decyzji medycznych. 
 
+
+## 8. Pracownia E — ciągłość opieki w czasie zmiany zespołu i decyzji
+
+Przejście między opieką dziecięcą i dorosłą jest procesem, a nie samym przekazaniem jednego dokumentu w dniu urodzin. W zaleceniach [NICE NG43](https://www.nice.org.uk/guidance/ng43) [10] podkreślono planowanie przejścia, uczestnictwo młodej osoby oraz rolę koordynacji. Jest to przykład brytyjskiego modelu organizacyjnego, nie polski przepis. W sytuacji DSD rzeczywiste potrzeby mogą obejmować różne dziedziny medycyny; u osób transpłciowych zakres opieki także zależy od indywidualnych celów. Nie należy z góry przypisywać wszystkim osobom tego samego harmonogramu kontroli, badań lub interwencji.
+
+### Stacja E1. Zamknięcie pętli przekazania
+
+Rozdaj fikcyjny formularz z czterema polami: pytanie osoby, bieżąca odpowiedzialność, planowana odpowiedzialność oraz status potwierdzenia. Uczestnik wskazuje, co wiadomo na podstawie zapisów. Samo wysłanie informacji nie potwierdza jej przyjęcia, a termin konsultacji nie świadczy jeszcze o rozpoczęciu opieki. W modelu uczestnik nie wysyła realnych skierowań i nie ma dostępu do danych pacjenta.
+
+| Karta | Modelowy stan | Rozwiązanie |
+|---|---|---|
+| ED13 | Poprzedni zespół wystawił skierowanie, lecz nie potwierdzono możliwości dalszej konsultacji. | Pytanie do koordynatora o odbiorcę, kontakt i status przyjęcia; nie oznaczać przekazania jako zakończonego. |
+| ED14 | W planie wymieniono dwa zespoły, bez wskazania osoby odpowiedzialnej za kontakt. | Ustalić odpowiedzialność organizacyjną oraz sposób zgłoszenia pytań; nie rozdzielać leczenia samodzielnie. |
+| ED15 | Młoda osoba chce rozumieć notatkę, ale otrzymała wyłącznie skróty. | Zaproponować wyjaśnienie prostym językiem i możliwość zadawania pytań, z zachowaniem lokalnych reguł zgody. |
+
+### Stacja E2. Decyzja nie jest niezmiennym statusem
+
+[GMC: zasady podejmowania decyzji i świadomej zgody](https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent) [11] ujmuje podejmowanie decyzji jako proces rozmowy dostosowanej do osoby. [Zasady dokumentowania decyzji](https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/recording-decisions) [12] pokazują różnicę między formularzem a treścią rozmowy. Odsyłacze służą nauce komunikacji, nie interpretacji obowiązującego w Polsce prawa.
+
+| Karta | Modelowy stan | Rozwiązanie |
+|---|---|---|
+| ED16 | Osoba po poprzedniej konsultacji zgłasza nowe pytania. | Zapisać pytania i umożliwić ponowną rozmowę z właściwym specjalistą, nie odczytywać ich jako automatycznej decyzji. |
+| ED17 | Zmieniło się rozumienie ryzyka, ale zapis nadal brzmi „zgoda kompletna”. | Zaznaczyć potrzebę omówienia nowych informacji przez odpowiedzialny zespół. Nie ustalać ważności zgody samodzielnie. |
+| ED18 | Osoba upoważniła bliskiego do udziału w jednej rozmowie. | Nie rozszerzać samodzielnie zakresu upoważnienia na całą dokumentację lub przyszłe czynności. |
+
+Sprawdzenie: sześć kart po dwa punkty za rozpoznanie statusu i adekwatne przekazanie. Wspólna dyskusja dotyczy odpowiedzialności zarówno za ciągłość opieki, jak i ochronę danych. Odroczenie pilnej pomocy w oczekiwaniu na formalne przekazanie jest błędem krytycznym. Żaden wynik warsztatu nie uprawnia do ustalania rodzaju opieki, prowadzenia badań ani zmiany terapii.
+
 ## Bibliografia
 
 1. Endocrine Society. Congenital Adrenal Hyperplasia Guideline Resources. 2018. https://www.endocrine.org/clinical-practice-guidelines/congenital-adrenal-hyperplasia-guideline-resources
@@ -153,5 +180,9 @@ Wzór krótkiego przekazania: „Dokument z określonej daty podaje wykrycie mod
 
 8. Richards S, Aziz N, Bale S, et al. Standards and guidelines for the interpretation of sequence variants. Genet Med. 2015;17:405–424. https://pmc.ncbi.nlm.nih.gov/articles/PMC4544753/ (EN).
 9. NHGRI. [Variant of Uncertain Significance (VUS)](https://www.genome.gov/genetics-glossary/Variant-of-Uncertain-Significance-VUS), EN. Odczyt obu odsyłaczy 27.12.2026.
+
+10. NICE. Transition from children’s to adults’ services for young people using health or social care services (NG43). https://www.nice.org.uk/guidance/ng43 (EN).
+11. General Medical Council. The seven principles of decision making and consent. https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/the-seven-principles-of-decision-making-and-consent (EN).
+12. General Medical Council. Recording decisions. https://www.gmc-uk.org/professional-standards/the-professional-standards/decision-making-and-consent/recording-decisions (EN). Odsyłacze publiczne sprawdzone 27.12.2026; bez kopiowania obcych materiałów.
 
 Status: materiał praktyczny do niezależnej recenzji klinicznej, weryfikacji aktualnych zasad lokalnych oraz próbnego importu Moodle.
