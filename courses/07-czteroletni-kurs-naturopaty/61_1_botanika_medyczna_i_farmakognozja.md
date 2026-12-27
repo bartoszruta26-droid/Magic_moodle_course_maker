@@ -119,7 +119,74 @@ Zatem jeden dokument zawiera komplet pól, ale nie ma zgodnego identyfikatora (1
 
 Prowadzący ocenia sześć kart po dwa punkty: jeden za poprawne rozpoznanie zakresu informacji, drugi za sformułowanie dalszego kroku dokumentacyjnego bez nieuprawnionej konkluzji. Trzy rachunki po jednym punkcie. Łącznie 15 punktów, nie jest to poświadczenie kompetencji zawodowych. Wszelkie rzeczywiste pytania dotyczące bezpieczeństwa produktu należy kierować do właściwych specjalistów.
 
-## 10. Bibliografia (Vancouver)
+
+## 10. Warsztat F — jakość produktu, status i granice deklaracji
+
+Z dotychczasowych ćwiczeń wynika, że nazwa botaniczna, identyfikowalność partii i wiarygodność dokumentu są pierwszymi poziomami kontroli. Teraz rozpatrujemy inne pytanie: czy konkretny rodzaj dowodu pozwala sformułować określone twierdzenie o produkcie? Nie badamy roślin, nie przygotowujemy preparatów i nie podejmujemy decyzji dotyczących spożywania lub przyjmowania leków. Wszelkie nazwy literowe, dane liczbowe i opisy zastosowań są umowne.
+
+### 10.1. Trzy porządki informacji
+
+Na tablicy tworzymy trzy oddzielne obszary. Pierwszy przedstawia dokumentację jakości, która dotyczy produktu i jego wymagań. Drugi dotyczy ścieżki regulacyjnej użytego w modelu produktu leczniczego. Trzeci dotyczy siły dowodów na określony wynik kliniczny. Unijna dyrektywa 2001/83/WE [7] oraz objaśnienia EMA [3, 4] pozwalają rozróżnić m.in. rejestrację tradycyjnego stosowania, ugruntowane zastosowanie i odrębne ścieżki dopuszczania produktów. Przy rejestracji tradycyjnego stosowania ważne są m.in. udokumentowany okres użycia oraz wystarczające informacje o bezpieczeństwie i wiarygodne uzasadnienie działania wynikające z historii stosowania; nie jest to identyczne z wynikiem badania randomizowanego konkretnego produktu. Wnioski o aktualnej klasyfikacji lub dozwolonych twierdzeniach muszą uwzględniać rzeczywiste dokumenty produktu, właściwe państwo oraz obowiązujące przepisy. W warsztacie nie zastępujemy analizy tych przepisów.
+
+| Materiał | Pytanie, na które może odpowiadać | Czego sam dokument nie rozstrzyga |
+|---|---|---|
+| Monografia jakościowa | Jak zdefiniowano wymagania i metodę kontroli danej substancji? | Czy dany produkt został zakwalifikowany do konkretnego zastosowania klinicznego? |
+| Raport partii | Jaki zakres pomiarów lub kontroli dotyczy tej partii? | Czy produkt przyniesie określoną korzyść danej osobie? |
+| Monografia unijna odnosząca się do surowca i przetworu | Jaki jest zakres omawianych zastosowań i ostrzeżeń? | Czy każde opakowanie z podobną nazwą ma taki sam skład i status? |
+| Wynik badania klinicznego | Jaki rezultat uzyskano w zdefiniowanej grupie i metodzie? | Czy wynik przenosi się na inny produkt, grupę lub wskazanie? |
+| Ulotka konkretnego produktu | Jakie informacje podano dla określonego produktu w danej wersji dokumentu? | Czy można zastosować je do innego produktu? |
+
+Uczestnik konstruuje modelowy indeks dokumentów, w którym każde źródło otrzymuje wiersz z nazwą, właścicielem dokumentu, datą, wersją i zakresem. Nigdy nie oznacza produktu „zatwierdzony” wyłącznie dlatego, że znalazł monografię rośliny. Nie ingeruje w istniejące oficjalne dokumenty ani nie tworzy imitacji certyfikatu lub pozwolenia.
+
+### 10.2. Stacja: przenoszenie dowodów
+
+W fikcyjnym opisie badanie A dotyczyło przygotowanego produktu oznaczonego P, określonej grupy dorosłych i wyniku skali samopoczucia. Reklama produktu Q powołuje się na nazwę gatunku z badania A, ale Q ma inną postać, a nie znamy jego składu. Grupa uzupełnia cztery pola: przedmiot badania, populacja, porównanie i wynik. Następnie tworzy osobny wiersz dla deklaracji o Q. Wykrywa braki identyczności produktu, populacji i wyniku. Nie określa, który produkt jest lepszy ani czy któryś należy stosować.
+
+Drugie ćwiczenie przedstawia dwa dokumenty. Dokument B opisuje tradycyjne stosowanie w określonym celu. Dokument C jest badaniem innego wskazania wg innej definicji wynikowej. Nie można dodawać informacji z B i C tak, jakby stanowiły jeden wynik eksperymentu. W karcie pozostawiamy oryginalną kategorię dowodu. Obecność obu typów dokumentów może być informacją o historii i podstawach badań; wymaga jednak niezależnej oceny przy każdym nowym twierdzeniu.
+
+### 10.3. Stacja: wynik, niepewność i odbiorcy
+
+W abstrakcyjnym badaniu dwóch modeli, bez produktu leczniczego i bez uczestników, 24 spośród 40 kart w grupie P i 18 spośród 40 kart w grupie Q spełniają umowną definicję rezultatu. Nie przypisujemy tych liczb żadnej substancji ani metodzie. Uczestnik sprawdza rachunek:
+
+- P: 24/40 = 60%.
+- Q: 18/40 = 45%.
+- różnica: 60% − 45% = 15 punktów procentowych.
+- iloraz udziałów: 0,60/0,45 = 4/3 ≈ 1,33; nie oznacza to wzrostu o 33 punkty procentowe.
+
+Nie znamy niepewności oszacowania, rodzaju badania, utraty obserwacji, sposobu doboru kart ani znaczenia umownego rezultatu. Zatem nie wypowiadamy się o istotności statystycznej ani znaczeniu klinicznym. Jeśli przekaz ma charakter informacyjny, modelowe liczby pozostają w ćwiczeniu. Nie przenosimy ich do materiałów promujących produkty.
+
+### 10.4. Sześć przypadków kontroli twierdzeń
+
+| Karta | Dane w scenariuszu | Klucz |
+|---|---|---|
+| TF1 | Raport kontroli partii P zawiera kompletną identyfikację. Sprzedawca stwierdza „wyleczy każdą chorobę”. | Raport jakości nie potwierdza takiego twierdzenia; nie powtarzać go. |
+| TF2 | Dokument EMA dotyczy jednego określonego przetworu, a reklama Q powołuje się wyłącznie na ten sam gatunek. | Sprawdzić przedmiot i faktyczne dokumenty; nie zakładać wymienności. |
+| TF3 | Źródło tradycyjnego stosowania opisano jako „badanie randomizowane”. | Skorygować typ dowodu; nie lekceważyć historii stosowania ani nie przypisywać jej innej metodologii. |
+| TF4 | W badaniu analizowano umowną skalę samopoczucia, reklamę opisano jako zapobieganie hospitalizacji. | Wyniki nie są tożsame; żądać odrębnego źródła odpowiedniego do twierdzenia. |
+| TF5 | Uczestnik porównuje 60% i 45%, zapisując przewagę 33 punktów procentowych. | Różnica wynosi 15 punktów, iloraz około 1,33; nie interpretować klinicznie. |
+| TF6 | Fikcyjna osoba już stosuje preparat i inne leki, ale nie jest jasny skład produktu. | Odnotować niepewność i potrzebę konsultacji farmaceutycznej/medycznej; nie proponować zmian leczenia. |
+
+### 10.5. Język odpowiedzialnej informacji
+
+Na końcu stacji przygotuj krótką notę do fikcyjnej redakcji materiału edukacyjnego: „Źródło X opisuje konkretną postać produktu i określony cel. W dostępnych danych nie potwierdzono możliwości przeniesienia wniosku na produkt Q. Nie publikujemy twierdzenia o zapobieganiu chorobie”. Podkreśl, że brak podstawy do wniosku nie stanowi dowodu, iż efekt jest niemożliwy. Wymaga uzupełnienia właściwego rodzaju informacji, a nie zgadywania. Troska o odbiorcę polega na neutralnym przekazywaniu informacji i ochronie przed fałszywą pewnością.
+
+### 10.6. Uczciwa aktualizacja informacji
+
+Fikcyjna recenzja po upływie roku zwraca uwagę, że źródło opisujące produkt Q ma nową wersję. Nie zmieniamy od razu noty dydaktycznej. Porównujemy datę, wersję, właściwy fragment i zakres dokumentu. Jeśli tylko zmieniono układ strony, wniosek może pozostać bez zmian. Jeśli zmieniono definicję zastosowania lub opis ryzyka, trzeba ponownie poddać związane z nim twierdzenia ocenie. Jeśli nowej treści nie można odczytać, zaznaczamy niepewność i nie powołujemy się na wersję, której nie zweryfikowaliśmy.
+
+| Status fikcyjnego źródła | Decyzja redakcyjna |
+|---|---|
+| Aktualne, ten sam zakres | Zachować notę i dopisać datę kontroli. |
+| Aktualne, inny zakres | Oznaczyć rozbieżność i przekazać do recenzji. |
+| Niedostępne | Nie przypisywać treści niewidzianej wersji. |
+| Zastąpione dokumentem innego produktu | Nie łączyć obu źródeł jako dowodu tożsamości. |
+
+Kluczowa jest możliwość odtworzenia uzasadnienia. Uczestnik zapisuje, które zdanie zmieniono, co było jego podstawą, czego nie ustalono i kto w hipotetycznym zespole podejmuje decyzję o publikacji. Nie kontaktujemy się z producentami, nie oceniamy rzeczywistych partii i nie poświadczamy legalności reklam.
+
+**Ocena:** dla każdej karty dwa punkty za poprawne rozdzielenie źródła i zakresu twierdzenia; cztery punkty za obliczenia oraz dwa za neutralny komunikat. Uczestnik nie może uzyskać zaliczenia poprzez proponowanie spożycia, leczenia bądź samodzielnej ekstrakcji. Pracownia nie potwierdza kompetencji farmaceutycznych, klinicznych ani uprawnień regulacyjnych. Przed wykorzystaniem materiału wymagana recenzja specjalistów.
+
+
+## 11. Bibliografia (Vancouver)
 
 1. WHO. Good pharmacopoeial practices: chapter on monographs on herbal medicines. WHO Technical Report Series 1010, annex 7. 2018. https://www.who.int/publications/m/item/trs1010-annex7
 2. WHO. Guidelines for selecting marker substances of herbal origin for quality control of herbal medicines. https://cdn.who.int/media/docs/default-source/medicines/norms-and-standards/guidelines/quality-control/who-guidelines-for-selecting-marker-substances-of-herbal-origin-for-quality-control-of-herbal-medicines.pdf
@@ -128,5 +195,7 @@ Prowadzący ocenia sześć kart po dwa punkty: jeden za poprawne rozpoznanie zak
 5. NCCIH. St. John's wort: usefulness and safety. https://www.nccih.nih.gov/health/st-johns-wort
 
 6. Royal Botanic Gardens, Kew. Plants of the World Online: About WCVP. https://powo.science.kew.org/about-wcvp (EN, odczyt 27.12.2026; publiczny odsyłacz, nie reprodukcja danych ani fotografii).
+
+7. Parlament Europejski i Rada. [Dyrektywa 2001/83/WE](https://eur-lex.europa.eu/eli/dir/2001/83), art. 16a i nast.; [EMA – objaśnienia unijnych ram dla tradycyjnych roślinnych produktów leczniczych](https://www.ema.europa.eu/en/documents/regulatory-procedural-guideline/questions-answers-european-union-framework-traditional-herbal-medicinal-products-including-those-non-european-tradition_en.pdf). EN; odczyt 27.12.2026. Odsyłacze do źródeł, bez reprodukcji dokumentów. Właściwe przepisy i status produktu należy zweryfikować przed zastosowaniem w realnej sprawie.
 
 Źródła podstawowe sprawdzono 24.12.2026; odsyłacze WHO, EMA i Kew ponownie sprawdzono 27.12.2026. Cel objętości tematu: 2500–3500 słów. Materiał do recenzji merytorycznej i próbnego importu Moodle.
