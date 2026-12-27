@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="460" viewBox="0 0 900 460" role="img" aria-labelledby="title desc">
+<title id="title">Punkt ważony i obwiednia na mapie papierowej</title>
+<desc id="desc">Cztery panele przedstawiają kwadratowe miejsca A B C D, punkty P zależne od wag, dwa prostokąty o równym polu 12, oraz dwa warianty obwiedni po brakującym punkcie. Wyłącznie geometria papierowa.</desc>
+<rect width="900" height="460" fill="#f3f6fa"/>
+<text x="26" y="35" font-family="sans-serif" font-size="24" font-weight="bold" fill="#172f47">Punkt P i obszar R — niezależne warstwy</text>
+<g font-family="sans-serif" fill="#172f47" font-size="18">
+<rect x="22" y="55" width="410" height="170" rx="14" fill="#dbeafe"/>
+<text x="44" y="86" font-weight="bold">A. Miejsca i wagi</text>
+<path d="M75 110 H180 V205 H75 Z" fill="#fff" stroke="#172f47" stroke-width="2"/>
+<circle cx="75" cy="205" r="6"/><circle cx="180" cy="205" r="6"/><circle cx="180" cy="110" r="6"/><circle cx="75" cy="110" r="6"/>
+<text x="58" y="219" font-size="15">A</text><text x="184" y="219" font-size="15">B</text><text x="188" y="113" font-size="15">C</text><text x="55" y="113" font-size="15">D</text>
+<text x="220" y="135">Wagi: 3, 3, 1, 1</text><text x="220" y="165">Suma 8</text><text x="220" y="197">P=(3; 1,5)</text>
+<rect x="468" y="55" width="410" height="170" rx="14" fill="#fef3c7"/>
+<text x="490" y="86" font-weight="bold">B. Równe pola, inne brzegi</text>
+<rect x="498" y="153" width="144" height="48" stroke="#172f47" stroke-width="2" fill="#fff"/>
+<rect x="743" y="105" width="72" height="96" stroke="#172f47" stroke-width="2" fill="#fff"/>
+<circle cx="618" cy="177" r="5" fill="#1e40af"/><text x="617" y="169" font-size="14">Q1</text><circle cx="767" cy="129" r="5" fill="#1e40af"/><text x="775" y="130" font-size="14">Q2</text>
+<text x="523" y="218" font-size="14">6×2 = 12</text><text x="745" y="218" font-size="14">3×4 = 12</text>
+<rect x="22" y="254" width="410" height="170" rx="14" fill="#dcfce7"/>
+<text x="44" y="285" font-weight="bold">C. Obwiednia a pełny zbiór</text>
+<rect x="80" y="300" width="105" height="105" fill="#fff" stroke="#172f47" stroke-width="3"/>
+<circle cx="80" cy="300" r="5"/><circle cx="185" cy="300" r="5"/><circle cx="80" cy="405" r="5"/><circle cx="185" cy="405" r="5"/><circle cx="132.5" cy="352.5" r="5" fill="#1e40af"/><circle cx="132.5" cy="387.5" r="5" fill="#1e40af"/>
+<text x="215" y="335">4 wierzchołki</text><text x="215" y="365">6 miejsc</text><text x="215" y="392" font-size="15">Obwiednia nie odtwarza listy.</text>
+<rect x="468" y="254" width="410" height="170" rx="14" fill="#ede9fe"/>
+<text x="490" y="285" font-weight="bold">D. Warianty</text>
+<rect x="510" y="310" width="96" height="96" fill="#fff" stroke="#172f47" stroke-width="2"/><circle cx="582" cy="358" r="6" fill="#1e40af"/><text x="514" y="420" font-size="15">D1: pole 16</text>
+<path d="M735 406 V310 L831 406 Z" fill="#fff" stroke="#172f47" stroke-width="2"/><circle cx="807" cy="358" r="6" fill="#1e40af"/><text x="738" y="420" font-size="15">D2: pole 8</text>
+<text x="618" y="359" font-size="16">P=(3,2)</text>
+</g></svg>

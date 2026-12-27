@@ -1,0 +1,71 @@
+::NEURO_FORM_06_05_01_suma::Jaki jest reprezentant A2? {
+=x 3 oraz y 1,5#Sumy 24 i 12 dzielimy przez 8
+~x 24 oraz y 12#To sumy ważone
+~x 3 oraz y 3#To nieważona średnia położeń
+}
+
+::NEURO_FORM_06_05_02_skala::Co zmienia jednolite podwojenie wszystkich wag? {
+=Sumę wag ale nie reprezentant#Licznik i mianownik podwajają się
+~Wyłącznie współrzędną x#Iloraz się nie zmienił
+~Obwiednię punktów#Miejsca pozostają te same
+}
+
+::NEURO_FORM_06_05_03_rozkad::Czy suma i P jednoznacznie odtwarzają wagi? {
+=Nie#A1 i konstrukcja ułamkowa mają ten sam wynik
+~Tak#Przykład A5 pokazuje tylko różne sumy
+~Tylko w kwadracie zawsze tak#Wersja z wagami ułamkowymi jest kontrprzykładem
+}
+
+::NEURO_FORM_06_05_04_pole::Jakie pole mają B1 B2 i B3? {
+=Wszystkie 12#B3 to trójkąt o podstawie 6 i wysokości 4
+~Wszystkie 24#Nie podzielono pola trójkąta przez dwa
+~B1 ma 6#Pole prostokąta to iloczyn boków
+}
+
+::NEURO_FORM_06_05_05_brzeg::Gdzie Q3 leży względem B3? {
+=Na brzegu#Dwa razy trzy i trzy razy dwa dają 12
+~We wnętrzu#Warunek skośnego boku jest równością
+~Poza#Obie współrzędne spełniają warunek zbioru
+}
+
+::NEURO_FORM_06_05_06_ksztalt::Czy wspólne pole wyznacza przynależność Q1? {
+=Nie#Q1 jest we wnętrzu B1 i poza B3
+~Tak#Pole nie zawiera informacji o kształcie
+~Wystarczy znać liczbę boków#Wymiary i położenie też mają znaczenie
+}
+
+::NEURO_FORM_06_05_07_wierzcholek::Czy E jest wierzchołkiem kwadratowej obwiedni C? {
+=Nie#Leży wewnątrz
+~Tak#Nie każdy wpis jest skrajny
+~Nie wiadomo#Współrzędne podano w całości
+}
+
+::NEURO_FORM_06_05_08_odcinek::Jaką obwiednię ma pięć współliniowych punktów C? {
+=Odcinek o polu zero#Zawiera wszystkie punkty i ma długość cztery
+~Kwadrat o polu cztery#Punkty są współliniowe
+~Pusty obszar#Zero pola nie oznacza pustego zbioru
+}
+
+::NEURO_FORM_06_05_09_utrata::Czy z obwiedni C można ustalić wszystkie punkty? {
+=Nie#Punkty wewnętrzne nie zmieniają obwiedni
+~Tak#Możliwe są różne pełne listy
+~Tak jeżeli pole 36#Pole nie zawiera listy punktów
+}
+
+::NEURO_FORM_06_05_10_wariant::Gdzie znajduje się P względem D1 i D2? {
+=Wewnątrz D1 i poza D2#Kwadrat zawiera P lecz trójkąt nie
+~W obu wewnątrz#W D2 suma współrzędnych przekracza cztery
+~W obu poza#W D1 obie współrzędne mieszczą się między zero i cztery
+}
+
+::NEURO_FORM_06_05_11_qpunkt::Czy Q w D należy do obu obwiedni? {
+=Tak#Q znajduje się we wnętrzu znanego trójkąta
+~Nie#Q spełnia warunki obydwu obszarów
+~Nie da się odpowiedzieć o wariantach#Warunki obu hipotez są jawne
+}
+
+::NEURO_FORM_06_05_12_legenda::Co konieczne do porównania warstw współrzędnych? {
+=Zgodna legenda osi skali i początku#Bez niej liczby mogą oznaczać różne miejsca
+~Jedynie takie samo pole#Pole nie ustala układu
+~Identyczna liczba punktów#Liczebność nie przesądza o współrzędnych
+}
