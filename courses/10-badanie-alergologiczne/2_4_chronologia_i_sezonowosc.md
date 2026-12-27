@@ -139,6 +139,37 @@ Nie utożsamiamy wyniku poniżej progu oznaczonego danym kolorem z wartością z
 
 Spośród 16 fikcyjnych wydruków 11 ma określoną jednostkę, 12 rodzaj pyłku, 9 oba pola. Kompletność obu: 9/16 = 56,25%; co najmniej jednego: 14/16 = 87,5%. Dwa wydruki nie zawierają żadnego z tych pól. Nie obliczamy prawdopodobieństwa wystąpienia dolegliwości. Po dwa punkty za karty CS19–24 i cztery za obliczenia oraz nazwanie ograniczenia. Tekstowa alternatywa uzupełnia istniejące H5P bez zmiany jego pliku.
 
+## 7. Pracownia M — porównywanie sezonów przy zmianie warunków
+
+Opis dwóch sezonów wymaga uwzględnienia nie tylko liczby dni, ale też definicji obserwowanego zdarzenia, warunków i zmian dotyczących opieki. W [wytycznej EMA dotyczącej badań produktów w alergicznym nieżycie nosa i spojówek][10] zwrócono uwagę na wpływ zmieniającej się ekspozycji środowiskowej oraz innych stosowanych produktów na wyniki objawów. Jest to dokument metodologii badań klinicznych, nie instrukcja stosowania leków. [FDA – Patient-Focused Drug Development: Fit-for-Purpose Clinical Outcome Assessments, 2025][11] omawia potrzebę dopasowania okresu, którego dotyczy relacja, do celu i kontekstu pomiaru. Nie przedstawiamy zwykłego dziennika jako zwalidowanego narzędzia. W praktyce rozpoznajemy zarówno różnice warunków, jak i niepełne dane o nich.
+
+### Stacja M1. Dwie fikcyjne serie
+
+W sezonie A opis obejmuje czternaście dni obserwacji w jednym rejonie, a w B czternaście dni spędzonych częściowo w innym miejscu. W drugim zapisie zmienił się również sposób dokumentowania informacji i pojawiła się adnotacja o zmianie ustalenia terapeutycznego, którego szczegółów nie znamy. Uczestnik sporządza macierz porównywalności; nie wnioskuje o skuteczności leczenia ani o przyczynach różnicy. Nie proponuje celowej ekspozycji albo samodzielnej zmiany leczenia w celu wyjaśnienia związku.
+
+| Pole | Co należy rozróżnić |
+|---|---|
+| Okno obserwacji | Zaplanowane i rzeczywiście udokumentowane dni. |
+| Miejsce | Obszary, których dotyczą dane środowiskowe oraz relacja osoby. |
+| Miara | Sposób zgłaszania objawów w obu okresach. |
+| Inne okoliczności | Zmiany w codziennym funkcjonowaniu lub ustaleniach opieki. |
+| Braki | Informacje nieustalone w każdej serii. |
+
+### Stacja N. Sześć przypadków
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| CS25 | Dwa okresy mają po 14 dni, ale odmienną liczbę zapisów. | Porównać zakres i kompletność. |
+| CS26 | W drugim okresie zmieniono sposób raportowania. | Nie utożsamiać miar bez weryfikacji. |
+| CS27 | Zmianę objawów przypisano terapeutycznej decyzji mimo niepełnej historii. | Zachować chronologię, nie przesądzać przyczyny. |
+| CS28 | Osoba zmieniła miejsce pobytu, a użyto tej samej mapy regionalnej. | Odróżnić warunki i obszary. |
+| CS29 | Informacje o innych działaniach są nieznane, lecz wpisano „bez zmian”. | Zachować brak; nie zakładać niezmienności. |
+| CS30 | W modelu pojawiły się ciężkie nagłe zaburzenia oddychania podczas prowadzenia dziennika. | W sytuacji faktycznego zagrożenia natychmiast wezwać pomoc 112/999. |
+
+### Stacja O. Rachunek porównywalności
+
+W 25 fikcyjnych rekordach 19 zawiera informację o okresie, 17 o metodyce, 14 oba pola. Oba: 56%; co najmniej jedno: 22/25 = 88%; trzy nie mają żadnego. To audyt metryki, a nie oszacowanie efektu leczenia czy wpływu poszczególnego alergenu. Po dwa punkty za kartę i cztery za obliczenia oraz nazwanie ograniczenia. H5P pozostaje powiązany z warsztatem, bez zmian.
+
 ## Źródła
 
 1. AAAAI/ACAAI. [Rhinitis 2020: A practice parameter update][1], EN.
@@ -167,4 +198,9 @@ Spośród 16 fikcyjnych wydruków 11 ma określoną jednostkę, 12 rodzaj pyłku
 [8]: https://atmosphere.copernicus.eu/guide-cams-visual-products-our-atmosphere-your-fingertips
 [9]: https://www.aaaai.org/tools-for-the-public/conditions-library/allergies/outdoor-allergens-ttr
 
-Odczyt 27.12.2026. Prognozy linkowane, nie pobierano map. Grafiki i animacja H5P oryginalne, bez danych osób; odrębna licencja publiczna nieustalona.
+10. EMA. [Guideline on Allergic Rhino-Conjunctivitis, zagadnienia metodologiczne][10], EN.
+11. FDA. [Selecting, Developing, or Modifying Fit-for-Purpose Clinical Outcome Assessments][11], 2025, EN.
+[10]: https://www.ema.europa.eu/en/documents/scientific-guideline/guideline-clinical-development-medicinal-products-treatment-allergic-rhino-conjunctivitis_en.pdf#page=7
+[11]: https://www.fda.gov/media/159500/download#page=29
+
+Odczyt 28.12.2026. Prognozy linkowane, nie pobierano map. Grafiki i animacja H5P oryginalne, bez danych osób; odrębna licencja publiczna nieustalona.
