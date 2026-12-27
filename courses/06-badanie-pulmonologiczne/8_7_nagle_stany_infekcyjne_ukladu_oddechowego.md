@@ -95,6 +95,37 @@ Uczestnik sporządza krótki komunikat, zachowując czas, źródło i jawną luk
 
 **[H5P — cztery pola opisu pogorszenia](h5p/08_07_cztery_pola_opisu_pogorszenia.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: tabela i sześć kart. Pakiet content-only, zależności w manifeście; test dostępności, odtwarzania i importu w Moodle pozostaje otwarty. Nie zawiera danych pacjentów.
 
+
+## 8. Pracownia D — niepełna skala i znaczenie kontekstu klinicznego
+
+W [NICE QS110, standard 1](https://www.nice.org.uk/guidance/qs110/chapter/Quality-statement-1-Mortality-risk-assessment) [10] opisano użycie CRB65 lub CURB65 w odpowiednim środowisku po klinicznym rozpoznaniu pozaszpitalnego zapalenia płuc u dorosłych. Wskaźnik ryzyka nie jest samodzielnym testem rozpoznania ani kryterium odpowiedzialności za wybór miejsca opieki bez udziału kompetentnego klinicysty. Pracownia uczy odczytu już sporządzonych fikcyjnych wpisów; nie mierzymy parametrów, nie obliczamy wyniku u rzeczywistej osoby i nie kierujemy jej do określonej formy leczenia na podstawie skali. W realnym przypadku ciężkiej duszności, nagłego zaburzenia świadomości lub bezpośredniego zagrożenia życia należy niezwłocznie wezwać pomoc 112/999.
+
+### Stacja D1. Wynik całkowity, częściowy i nieustalony
+
+W trzech kartach opisano ocenę CRB65 przez fikcyjny zespół. W A podano pełny wynik, w B nie podano jednego wymaganego elementu, a w C nie ustalono nawet pytania klinicznego, któremu miała służyć skala. Uczestnik nie nadaje kategorii ryzyka na podstawie częściowego wyniku. Nie uzupełnia brakującej wartości zerem ani informacją ze starszego dokumentu, jeżeli nie potwierdzono jej aktualności.
+
+| Karta | Dane modelowe | Właściwa informacja |
+|---|---|---|
+| INF7 | Raport z pełnym wynikiem z wcześniejszej wizyty, nowa relacja o pogorszeniu. | Wynik dotyczy poprzedniej oceny, nie aktualnej; priorytet właściwej pomocy. |
+| INF8 | W aktualnej karcie pominięto wymagany parametr. | Brak kompletnego wyniku, nie wpisywać zera. |
+| INF9 | Podano „wynik mały”, nie wskazano nazwy narzędzia. | Nie można ustalić zakresu ani znaczenia liczby. |
+
+Uczestnik przygotowuje modelowy komunikat zawierający nazwę narzędzia, czas, informację o kompletności i nieustaloną kwestię. Niezależnie od punktacji, przy ciężkim pogorszeniu nie wolno wstrzymywać pilnej pomocy w celu uzyskania wszystkich elementów.
+
+### Stacja D2. Od CRB65 do NEWS2 — nie zamieniamy nazw i celów
+
+[NICE NG253 – Evaluating risk](https://www.nice.org.uk/guidance/ng253/chapter/Evaluating-risk) [11] omawia zastosowanie NEWS2 w określonych środowiskach i ocenę z uwzględnieniem klinicznego niepokoju. [Royal College of Physicians – NEWS2](https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/) [12] udostępnia dodatkowy dokument dotyczący między innymi niepełnych parametrów. Nie stosujemy tych systemów zamiennie ani nie oceniamy na ich podstawie prawdziwych osób. W modelu brak sprzętu i nieuzyskanie parametru mimo dostępnego sprzętu są odrębnymi informacjami, które wymagają adekwatnej reakcji właściwego zespołu. Nie zachęcamy do ponawiania pomiarów, jeśli mogłoby to opóźniać pilną pomoc.
+
+| Karta | Fikcyjna sytuacja | Kierunek rozwiązania |
+|---|---|---|
+| INF10 | CRB65 nazwano „NEWS2”, ponieważ oba raporty zawierają liczbę. | Przywrócić właściwe nazwy, nie przeliczać wyniku między narzędziami. |
+| INF11 | Parametru nie uzyskano, ale w zestawieniu nazwano go prawidłowym. | Zachować brak i jego kontekst, zgłosić odpowiedzialnemu zespołowi. |
+| INF12 | Przy nagłym pogorszeniu oczekuje się na pełną tabelę wskaźników. | W realnym zagrożeniu natychmiastowa pomoc, bez zwłoki. |
+
+### Dydaktyczny audyt kompletności
+
+W fikcyjnym rejestrze 16 ocen 12 ma wskazaną nazwę skali, a spośród tych 12 tylko 9 ma podaną kompletność. 12/16 = 75%, 9/12 = 75% i 9/16 = 56,25%. Dwie pierwsze proporcje nie oznaczają tego samego, bo mają różne mianowniki. To model jakości informacji, nie wyniki skal klinicznych, częstość powikłań ani skuteczność opieki. W sześciu kartach oceniaj po jednym punkcie za rozpoznanie luki i uzasadnienie, a w rachunkach za każdy mianownik. Maksymalnie 15. Zachowany H5P utrwala pola opisu pogorszenia, nie kwalifikowanie do leczenia. Recenzja i pilotaż Moodle pozostają otwarte.
+
 ## Bibliografia
 
 1. SCCM/ESICM. Surviving Sepsis Campaign: International Guidelines for Management of Sepsis and Septic Shock 2026. https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026
@@ -107,5 +138,9 @@ Uczestnik sporządza krótki komunikat, zachowując czas, źródło i jawną luk
 
 8. WHO. [Sepsis](https://www.who.int/news-room/fact-sheets/detail/sepsis), EN.
 9. NHS. [Pneumonia](https://www.nhs.uk/conditions/pneumonia/), EN. Odsyłacze odczytano 27.12.2026, bez powielania grafik.
+
+10. NICE. [QS110, Quality statement 1: Mortality risk assessment](https://www.nice.org.uk/guidance/qs110/chapter/Quality-statement-1-Mortality-risk-assessment), aktualizacja 2025, EN.
+11. NICE. [NG253, Evaluating risk](https://www.nice.org.uk/guidance/ng253/chapter/Evaluating-risk), EN.
+12. Royal College of Physicians. [NEWS2, materiały i dodatkowe wskazówki](https://www.rcp.ac.uk/resources/national-early-warning-score-news-2/), EN. Wszystkie odsyłacze odczytano 27.12.2026, bez kopiowania formularzy.
 
 Status: materiał praktyczny do recenzji klinicznej i próbnego importu Moodle. Nie przeprowadzono czynności medycznych.
