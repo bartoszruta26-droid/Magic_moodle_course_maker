@@ -11,3 +11,7 @@ Po dwa punkty za PB7–12, cztery za rachunki i cztery za rozróżnienie zgodno�
 ## Klucz stacji G–I
 
 Po dwa punkty za PB13–18, trzy za rachunki i dwa za prawidłowe wyjaśnienie statusu. Szczególnie omów mylenie odbioru z wykonaniem. Karty są fikcyjne, bez danych pacjentów i bez rzeczywistego kontaktu z placówką. Formę odpowiedzi dostosuj do potrzeb uczestnika, zachowując równoważny cel.
+
+## Klucz stacji J–L
+
+Po dwa punkty za PB19–24, cztery za macierz i dwa za ograniczenie interpretacji. Zwróć uwagę na rozróżnienie odpowiedzialności od potwierdzenia wykonania. Nie wydawaj orzeczenia o rzeczywistym przygotowaniu placówki.

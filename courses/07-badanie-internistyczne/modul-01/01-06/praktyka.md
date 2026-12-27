@@ -58,3 +58,22 @@ Trzy umowne role A, B i C opisano na papierowych kartach. Rola A zgłasza potrze
 ## Stacja I. Trzy statusy i ich mianowniki
 
 W 25 fikcyjnych komunikatach 18 ma potwierdzony odbiór, spośród nich 13 ma także potwierdzone zrozumienie, spośród tych zaś 9 zawiera osobny zapis realizacji. Odbiór: 18/25 = 72%; rozumienie: 13/25 = 52%; realizacja: 9/25 = 36%. Nie oznacza to, że pozostałe działania nie zostały wykonane, jedynie nie potwierdzono ich w dostarczonym zbiorze. Uczestnik przygotowuje podsumowanie, w którym wskazuje mianownik, odróżnia status od oceny bezpieczeństwa oraz nie tworzy domniemanego przekazania odpowiedzialności. Na stronie [AHRQ Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html) odszukaj opis potwierdzenia treści. Nie odtwarzamy rzeczywistych czynności. Istniejące H5P pozostaje powiązane z tematem.
+
+## Stacja J. Mapa zakresu odpowiedzialności
+
+Prowadzący przedstawia fikcyjny plan czterech przedmiotów: klamki, krzesła, wspólnego urządzenia A oraz specjalistycznego urządzenia B. W karcie przypisano zadanie dla dwóch pierwszych, lecz informacja o A jest sprzeczna, a przy B nie podano właściwej procedury. Uczestnik przygotowuje zestawienie: przedmiot, kategoria, przypisana rola, dokument potwierdzający status, luka i adresat wyjaśnienia. Nie dobiera preparatów, technik ani czasów działania. Nie prowadzi faktycznej oceny higienicznej czy dezynfekcji. Zobacz rysunek i opis w [CDC §4.7](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html) (angielski).
+
+## Stacja K. Sześć kart decyzji
+
+| Karta | Dane modelowe | Właściwe rozwiązanie |
+|---|---|---|
+| PB19 | Przedmiot przeniesiono pomiędzy pomieszczeniami; brak informacji o jego statusie. | Rozpoznać lukę w ciągłości zapisu, skierować do odpowiedzialnej roli. |
+| PB20 | Instrukcja przypisana do innego modelu wyrobu. | Nie zastępować właściwej instrukcji przez podobieństwo nazwy. |
+| PB21 | Dwie role sądzą, że zadanie wykona druga. | Odnotować nieuzgodniony podział i potrzebę doprecyzowania. |
+| PB22 | Powierzchnia wygląda na czystą, nie ma potwierdzenia procesu. | Nie utożsamiać wyglądu z dowodem spełnienia procedury. |
+| PB23 | Formularz obejmuje wyłącznie jeden rodzaj wyposażenia, inne pominięto. | Wskazać ograniczony zakres formularza, nie rozszerzać wniosku. |
+| PB24 | W modelu ujawniono uszkodzenie sprzętu przed użyciem. | Nie deklarować gotowości ani samodzielnie naprawiać; zgłosić właściwej roli. |
+
+## Stacja L. Macierz dwóch warunków
+
+W 40 fikcyjnych rekordach 30 ma jednoznacznie przypisaną odpowiedzialność, 26 ma zapis wykonania, a 22 spełniają obydwa warunki. Tylko odpowiedzialność: 8; tylko zapis wykonania: 4; żaden warunek: 6. Oba warunki obejmują 55% kart. Sformułuj ograniczenie: analizowano kompletność dokumentów, a nie mikrobiologiczną czystość, faktyczną poprawność procedury lub gotowość kliniczną. Wyjaśnij różnicę między brakiem danych a potwierdzoną niezgodnością. Tablica może być wypełniana tekstowo lub w arkuszu. Dotychczasowy H5P pozostaje powiązany; dodatkowe karty nie wymagają odtwarzania animacji.

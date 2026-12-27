@@ -48,6 +48,15 @@ W [NHS England, Accessible Information Standard][7] istotny jest praktyczny opis
 [6]: https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html
 [7]: https://www.england.nhs.uk/accessible-information-standard/how-to-meet-the-standard/
 
+## 5. Organizacja odpowiedzialności za wspólne wyposażenie
+
+Wyposażenie gabinetu nie jest jednorodną kategorią. Meble, elementy często dotykane i sprzęt używany w kontakcie z pacjentem mogą wymagać różnych zasad utrzymania. [CDC, Environmental Cleaning Procedures][8] rozróżnia wyposażenie niekrytyczne, często współdzielone, oraz sprzęt wymagający specjalistycznego przygotowania. Wskazuje również potrzebę jednoznacznego przypisania odpowiedzialności pomiędzy personelem klinicznym i osobami zajmującymi się utrzymaniem czystości. [CDC, Core Practices][9] uzależnia organizację czyszczenia od rodzaju kontaktu i zanieczyszczenia. Są to amerykańskie źródła edukacyjne; nie ustanawiają obowiązków prawnych polskiej placówki.
+
+W audycie przygotowania odróżnia się opis planu, przypisanie zadania, zapis jego realizacji oraz rozpoznanie ewentualnej niezgodności. Nie wystarczy ogólne stwierdzenie „gabinet gotowy”, jeśli poszczególne elementy mają różne niepotwierdzone statusy. Nie należy też uznawać przedmiotu za bezpieczny tylko dlatego, że wygląda na czysty. Metody i częstotliwość pracy ustala uprawniony zespół zgodnie z aktualnymi procedurami i instrukcjami producenta. W warsztacie analizujemy wyłącznie dokumenty modelowe, nie stosujemy środków chemicznych ani nie przygotowujemy rzeczywistego sprzętu.
+
+[8]: https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html
+[9]: https://www.cdc.gov/infection-control/hcp/core-practices/index.html
+
 ## Źródła
 
 1. RPP. [Rola świadomej zgody i informacji medycznej](https://www.gov.pl/web/rpp/rola-swiadomej-zgody-i-informacji-medycznej--znaczenie-rzetelnej-wiedzy-dla-bezpieczenstwa-pacjenta), PL.
@@ -59,5 +68,8 @@ W [NHS England, Accessible Information Standard][7] istotny jest praktyczny opis
 
 6. AHRQ. [TeamSTEPPS: Check-Back](https://www.ahrq.gov/teamstepps-program/curriculum/communication/tools/checkback.html), EN; zawiera odsyłacze do przykładów edukacyjnych wideo, bez kopiowania i bez weryfikacji odtwarzania.
 7. NHS England. [Accessible Information Standard: How to meet the standard](https://www.england.nhs.uk/accessible-information-standard/how-to-meet-the-standard/), EN.
+
+8. CDC. [Environmental Cleaning Procedures, §4.7](https://www.cdc.gov/healthcare-associated-infections/hcp/cleaning-global/procedures.html), EN, 2024; zawiera ilustracje wyposażenia. Odsyłacz, nie kopia grafiki.
+9. CDC. [Core Infection Prevention and Control Practices](https://www.cdc.gov/infection-control/hcp/core-practices/index.html), EN.
 
 Odczytano 27.12.2026. Odsyłacze bez reprodukcji dokumentów. Recenzja i pilotaż otwarte.
