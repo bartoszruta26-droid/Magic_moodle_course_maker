@@ -1,0 +1,71 @@
+::WIARA_FORM_01_BOECJUSZ_01::K zachodzi tylko w X a P w X i Y. Co wynika {
+~P pociąga K#Y obala odwrócenie
+~P nie występuje w Y#Y zawiera P
+=K pociąga P w tabeli#X spełnia warunek
+}
+
+::WIARA_FORM_01_BOECJUSZ_02::Który opis obala P we wszystkich opisach {
+=Z bez P#Z jest kontrprzykładem
+~X z P#X spełnia P
+~Y z P#Y spełnia P
+}
+
+::WIARA_FORM_01_BOECJUSZ_03::Brak K w Y przy P świadczy o czym {
+~Nie każde K ma P#Nie pokazano K bez P
+=Nie każde P ma K#P może zachodzić bez zapisu
+~P jest fałszywe#P występuje w Y
+}
+
+::WIARA_FORM_01_BOECJUSZ_04::Co zmienia wykluczenie Z {
+~Historię rzeczywistych osób#To fikcyjna tabela
+=Zakres dopuszczonych opisów#Wnioskujemy lokalnie
+~Treść KKK#Nie zmieniamy nauczania
+}
+
+::WIARA_FORM_01_BOECJUSZ_05::Jeżeli każdy dopuszczony opis zawiera K i K pociąga P co wynika {
+=P w całym zadanym zbiorze#Obie przesłanki mają wspólny zakres
+~Wolność każdej osoby#Nie modelujemy ludzi
+~K jest przyczyną P#Warunek nie oznacza przyczyny
+}
+
+::WIARA_FORM_01_BOECJUSZ_06::Czego dowodzi poprawny opis znaku {
+~Że opis tworzy znak#Nie podano relacji sprawczej
+~Że istnieje jeden dopuszczony opis#Nie wynika jedyność
+=Zgodności w zadanym modelu#Definicja K wymaga P
+}
+
+::WIARA_FORM_01_BOECJUSZ_07::Czym jest karta C zawierająca wszystkie pozycje {
+=Reprezentacją zachowującą numery#Widok nie usuwa indeksów
+~Fizyczną wiecznością#Analogia jest ograniczona
+~Jedną pozycją czasu#Pozycje pozostają odrębne
+}
+
+::WIARA_FORM_01_BOECJUSZ_08::Czym różni się stwierdzenie K pociąga P od P zawsze {
+~Nie ma różnicy#Zakres jest różny
+~Pierwsze dowodzi mechanizmu#Brak reguły sprawczej
+=Pierwsze zawiera warunek#Warunek ogranicza zdanie
+}
+
+::WIARA_FORM_01_BOECJUSZ_09::Który tekst zawiera rozróżnienie konieczności prostej i warunkowej {
+~Własna tabela X Y Z jako źródło epoki#Tabela jest ilustracją
+=Boecjusz księga V proza VI#To historyczny tekst
+~Opis fikcyjnej sali#Sala jest przykładem
+}
+
+::WIARA_FORM_01_BOECJUSZ_10::Co dotyczy KKK 600 {
+~Liczby wierszy w tabeli#Tabela jest niezależnym modelem
+~Pomiaru pamięci#Nie przeprowadzano pomiaru
+=Bożego zamysłu oraz wolnej odpowiedzi w kontekście zbawienia#To nauczanie katolickie
+}
+
+::WIARA_FORM_01_BOECJUSZ_11::Czy model rozwiązuje spór metafizyczny {
+~Tak, bo ma kontrprzykład#Kontrprzykład dotyczy fikcji
+=Nie, ilustruje zakres wnioskowania#Ograniczenie modelu trzeba zachować
+~Tak, bo ma trzy opisy#Liczba opisów nie rozstrzyga
+}
+
+::WIARA_FORM_01_BOECJUSZ_12::Jak przeprowadzić krytykę argumentu {
+=Wskazać konkretną przesłankę i zakres#Analizujemy racje
+~Ocenić wyznanie uczestnika#Nie oceniamy wiary osób
+~Zamienić doktrynę w dane empiryczne#To odrębne rejestry
+}
