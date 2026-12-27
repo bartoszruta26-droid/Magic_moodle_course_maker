@@ -132,6 +132,31 @@ Przygotuj trzyzdaniowe objaśnienie: treść nauczania katolickiego, granica jeg
 
 W katechezie o śmierci szczególną wartość ma możliwość wyboru przez uczestnika równoważnej pracy tekstowej. Nie żądamy osobistych świadectw, nie pytamy o stan zdrowia i nie wyprowadzamy wniosków z odmowy odpowiedzi. Przy rzeczywistym zagrożeniu zdrowia lub życia pomoc specjalistyczna ma pierwszeństwo. Zachowany animowany H5P pozostaje powtórzeniem wcześniejszych rozróżnień. Nowe karty nie symulują żadnej posługi ani nie zmieniają wymagań oceniania na platformie.
 
+## 13. Pracownia I — nadzieja jako cnota, nie miara emocji
+
+[KKK 1817–1821](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html) [15] przedstawia nadzieję jako cnotę teologalną, odnoszącą ludzkie pragnienie szczęścia do życia wiecznego i zaufania obietnicom Chrystusa. W [wersji hiszpańskiej KKK](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html) [16] można porównać te same jednostki numeracji. Nadzieja w tym znaczeniu nie jest psychologiczną skalą nastroju, nie umożliwia przewidywania indywidualnego losu człowieka i nie wymaga wymuszania określonych reakcji emocjonalnych. Nie rozpoznajemy stanu duchowego osoby, która doświadcza zniechęcenia. W razie rzeczywistego kryzysu właściwe wsparcie profesjonalne nie może być zastąpione oceną religijną.
+
+### 13.1. Stacja redakcji planu katechezy
+
+Wymyślona grupa przygotowuje naukę o nadziei chrześcijańskiej w zwyczajnym życiu. Prowadzący wybiera dwa zdania: jedno przedstawia treść katolickiego nauczania, drugie proponuje praktyczny sposób okazania troski. Zadaniem kursanta jest podanie źródła pierwszego zdania i zakresu odpowiedzialności drugiego. Praca nie wymaga modlitwy na głos, osobistego wyznania lub publicznego opowiadania o cierpieniu. Rozmowa o modlitwie jako praktyce wiary powinna umożliwiać uczestnikowi pracę ze źródłem, również wtedy, gdy nie identyfikuje się z treścią wykładu. 
+
+Druga osoba ma wskazać, czy tekst właściwie odróżnia nauczanie religijne od formy aktywności kursowej. Jeśli zadanie zostało przerwane, przyczyna przerwania nie musi być ujawniana grupie. Zaproponuj równoważny sposób odczytania i uporządkowania pojęć. Nie zmieniaj przy tym wymagań dotyczących poprawnego wskazania źródeł.
+
+## 14. Pracownia J — uczynki miłosierdzia w zwyczajnym życiu
+
+W [KKK 2447](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.html) [17] uczynki miłosierdzia odnoszą się do odpowiedzi na duchowe i cielesne potrzeby bliźniego. W zadaniu teologicznym nie obliczamy zasługi i nie uzależniamy pomocy od udziału w zajęciach. Przygotowujemy fikcyjny plan wsparcia informacyjnego: czytelny materiał, możliwość rozmowy za zgodą oraz wskazanie odpowiednich miejsc pomocy. W każdej propozycji oznacz, czy jest to działanie organizacyjne, wyjaśnienie religijne czy pytanie wymagające profesjonalnej oceny.
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| ZW25 | Nadzieję opisano jako wyłącznie chwilowy pozytywny nastrój. | Rozróżnić cnotę teologalną i doświadczenie emocjonalne. |
+| ZW26 | Publiczną modlitwę przedstawiono jako warunek zaliczenia ćwiczenia. | Dopuścić równoważną lekturę źródła, bez wymogu deklaracji. |
+| ZW27 | Z liczby działań wyprowadzono pewny wniosek o czyimś zbawieniu. | Odróżnić opis czynu od osądu ostatecznego losu. |
+| ZW28 | Materialną pomoc uzależniono od akceptacji poglądów prowadzącego. | Nie warunkować troski deklaracją. |
+| ZW29 | Uczestnika proszącego o przerwę nazwano człowiekiem bez nadziei. | Uszanować potrzebę przerwy, nie oceniać stanu duchowego. |
+| ZW30 | Materiał informacyjny uznano za zastępstwo profesjonalnej opieki. | Zachować odrębne zadania i możliwość uzyskania właściwej pomocy. |
+
+Na koniec przygotuj krótkie wyjaśnienie pojęcia nadziei oraz trzy zdania o organizacyjnych formach życzliwej pomocy. Drugi czytelnik kontroluje źródło, brak przymusu, granice kompetencji i czytelność. Jeśli w fikcyjnym modelu z czterech elementów trzy są poprawnie opisane, kompletność wynosi 3/4 = 75%. Nie jest to ocena wiary lub moralności autora. Uczestnik może wykonać korektę tekstu samodzielnie. Zachowany H5P służy powtórzeniu wcześniejszych tematów; nie zastępuje czytania źródła ani nie symuluje żadnego sakramentu.
+
 ## Źródła
 
 1. KKK. [Dying in Christ Jesus](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_11/ii_dying_in_christ_jesus.html), 1005–1014, EN.
@@ -152,4 +177,8 @@ W katechezie o śmierci szczególną wartość ma możliwość wyboru przez ucze
 13. KKK. [I Believe in Life Everlasting](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12.html), 1020, EN.
 14. KKK. [The Particular Judgment](https://www.vatican.va/content/catechism/en/part_one/section_two/chapter_three/article_12/i_the_particular_judgment.index.html), 1021–1022, EN.
 
-Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: materiał w rozbudowie do minimum 2500 słów, niezależna recenzja teologiczna i test Moodle otwarte.
+15. KKK. [The Theological Virtues](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_one/article_7/ii_the_theological_virtues.html), 1817–1821, EN.
+16. KKK. [Las virtudes](https://www.vatican.va/archive/catechism_sp/p3s1c1a7_sp.html), 1817–1821, ES.
+17. KKK. [Love for the Poor](https://www.vatican.va/content/catechism/en/part_three/section_two/chapter_two/article_7/vi_love_for_the_poor.html), 2447, EN.
+
+Dostęp 26.12.2026; nowe odsyłacze sprawdzono 27.12.2026. Odsyłacze bez reprodukcji; ćwiczenia i grafika autorskie. Stan: osiągnięto minimalny cel 2500 słów, niezależna recenzja teologiczna i test Moodle otwarte.
