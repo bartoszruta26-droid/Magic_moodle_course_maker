@@ -1,0 +1,194 @@
+<quiz>
+  <question type="multichoice">
+    <name>
+      <text>1.2 / 1</text>
+    </name>
+    <questiontext>
+      <text>Co można odczytać z opisanej ryciny bez palpacji?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Rysunek dokumentuje rozmieszczenie cech widocznych.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Łuskę na obwodzie</text>
+      <feedback>
+        <text>Trafnie. Rysunek dokumentuje rozmieszczenie cech widocznych.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Spoistość</text>
+      <feedback>
+        <text>Spróbuj ponownie. Rysunek dokumentuje rozmieszczenie cech widocznych.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Ucieplenie</text>
+      <feedback>
+        <text>Spróbuj ponownie. Rysunek dokumentuje rozmieszczenie cech widocznych.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.2 / 2</text>
+    </name>
+    <questiontext>
+      <text>Co oznacza określenie obrączkowaty?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Podobny kształt występuje w różnych chorobach.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Układ przestrzenny</text>
+      <feedback>
+        <text>Trafnie. Podobny kształt występuje w różnych chorobach.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Pewną grzybicę</text>
+      <feedback>
+        <text>Spróbuj ponownie. Podobny kształt występuje w różnych chorobach.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Czas trwania</text>
+      <feedback>
+        <text>Spróbuj ponownie. Podobny kształt występuje w różnych chorobach.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.2 / 3</text>
+    </name>
+    <questiontext>
+      <text>Gdzie wskazać miejsce pobrania łuski przy podejrzeniu grzybicy skóry gładkiej?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Aktywny brzeg dostarcza materiału do badania mikologicznego.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Na aktywnym łuszczącym się brzegu</text>
+      <feedback>
+        <text>Trafnie. Aktywny brzeg dostarcza materiału do badania mikologicznego.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Na zdrowej skórze obok</text>
+      <feedback>
+        <text>Spróbuj ponownie. Aktywny brzeg dostarcza materiału do badania mikologicznego.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>W gładkim centrum</text>
+      <feedback>
+        <text>Spróbuj ponownie. Aktywny brzeg dostarcza materiału do badania mikologicznego.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.2 / 4</text>
+    </name>
+    <questiontext>
+      <text>Na ekranie średnica wynosi 60 pikseli, a wzorzec 10 mm ma 40 pikseli. Ile wynosi średnica w modelu?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Pomnóż 60/40 przez 10 mm.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>15 mm</text>
+      <feedback>
+        <text>Trafnie. Pomnóż 60/40 przez 10 mm.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>6 mm</text>
+      <feedback>
+        <text>Spróbuj ponownie. Pomnóż 60/40 przez 10 mm.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>24 mm</text>
+      <feedback>
+        <text>Spróbuj ponownie. Pomnóż 60/40 przez 10 mm.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.2 / 5</text>
+    </name>
+    <questiontext>
+      <text>Co zrobić z niekalibrowanym zbliżeniem bez skali?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Zmiana kadru może pozorować wzrost.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Zaznaczyć ograniczenie pomiaru</text>
+      <feedback>
+        <text>Trafnie. Zmiana kadru może pozorować wzrost.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Przejąć skalę innego zdjęcia</text>
+      <feedback>
+        <text>Spróbuj ponownie. Zmiana kadru może pozorować wzrost.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Utożsamić piksele z milimetrami</text>
+      <feedback>
+        <text>Spróbuj ponownie. Zmiana kadru może pozorować wzrost.</text>
+      </feedback>
+    </answer>
+  </question>
+  <question type="multichoice">
+    <name>
+      <text>1.2 / 6</text>
+    </name>
+    <questiontext>
+      <text>Po leku wystąpiły gorączka, bolesna wysypka, pęcherze i nadżerki ust. Co najpierw?</text>
+    </questiontext>
+    <generalfeedback>
+      <text>Możliwa ciężka reakcja wymaga natychmiastowej oceny szpitalnej.</text>
+    </generalfeedback>
+    <single>true</single>
+    <shuffleanswers>true</shuffleanswers>
+    <defaultgrade>1</defaultgrade>
+    <answer fraction="100" format="html">
+      <text>Wezwać pomoc ratunkową</text>
+      <feedback>
+        <text>Trafnie. Możliwa ciężka reakcja wymaga natychmiastowej oceny szpitalnej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Dokończyć zdjęcia</text>
+      <feedback>
+        <text>Spróbuj ponownie. Możliwa ciężka reakcja wymaga natychmiastowej oceny szpitalnej.</text>
+      </feedback>
+    </answer>
+    <answer fraction="0" format="html">
+      <text>Poczekać do jutra</text>
+      <feedback>
+        <text>Spróbuj ponownie. Możliwa ciężka reakcja wymaga natychmiastowej oceny szpitalnej.</text>
+      </feedback>
+    </answer>
+  </question>
+</quiz>
