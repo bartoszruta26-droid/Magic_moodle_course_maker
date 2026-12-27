@@ -1,0 +1,71 @@
+::NATU_FORM_33_01_CEL_01::Co oznacza własny cel w grze? {
+=To, co postać zapisała jako ważne#Cel pochodzi z wypowiedzi postaci.
+~Dowolny wskaźnik organizatora#Wskaźnik może dotyczyć innej cechy.
+~Liczbę gotowych obrazków#Produkt nie ustala celu.
+}
+
+::NATU_FORM_33_01_CEL_02::Czy brak podpisu publicznego dowodzi braku udziału? {
+=Nie#Brak publikacji może być wybraną opcją.
+~Tak zawsze#Nie znamy intencji tylko z wyniku.
+~Tak przy prywatnej opinii#Prywatność może należeć do celu.
+}
+
+::NATU_FORM_33_01_CEL_03::Czy przepisanie treści G5 przez pomocnika zmienia jej autorstwo? {
+=Nie automatycznie#W modelu pomocnik przepisuje treść G5.
+~Tak zawsze#Zapis techniczny i autorstwo są odrębne.
+~Nie ma autorstwa#Autorstwo G5 jest podane.
+}
+
+::NATU_FORM_33_01_CEL_04::Który wariant w przykładzie nie daje dowodu własnego wyboru G1? {
+=B#B opisuje decyzję organizatora.
+~A#A podaje wybór G1.
+~C#C podaje wybór G1.
+}
+
+::NATU_FORM_33_01_CEL_05::Co oznacza brak wypowiedzi postaci o znaczeniu? {
+=Nieustalone znaczenie#Informacja nie została podana.
+~Brak zadowolenia#Nie znamy oceny postaci.
+~Potwierdzony sukces#Nie możemy go przypisać.
+}
+
+::NATU_FORM_33_01_CEL_06::Który wariant G6 spełnia trzy pierwotne cechy? {
+=A#A ma własny wybór, bez presji i pisemnie.
+~B#B ma ograniczony czas.
+~C#C ma wspólny wybór.
+}
+
+::NATU_FORM_33_01_CEL_07::Czy po dodaniu warunku prywatności którykolwiek wariant A do D spełnia wszystkie cztery? {
+=Nie#Każdy pomija jedną cechę.
+~Tak A#A przewiduje publiczny podpis.
+~Tak D#D przewiduje formę ustną.
+}
+
+::NATU_FORM_33_01_CEL_08::Czy trzeba wybrać jeden kompromis bez decyzji G6? {
+=Nie#Wybór należy pozostawić otwarty.
+~Tak zawsze#Nie znamy gotowości do kompromisu.
+~Tak najtańszy#Cena nie jest podanym kryterium.
+}
+
+::NATU_FORM_33_01_CEL_09::Czego dotyczy T3 G7 w pierwszym wariancie? {
+=Nowego drugiego podpisu i zachowania prywatności pierwszego#Drugie zadanie zmienia się, pierwszy warunek pozostaje.
+~Publiczności pierwszego podpisu#Pierwszy podpis nadal ma być prywatny.
+~Wyłącznie zmiany całego katalogu#Nie ma informacji o całym katalogu.
+}
+
+::NATU_FORM_33_01_CEL_10::Czy późniejsza zgoda usuwa historię wcześniejszych zapisów? {
+=Nie#Kolejność zdarzeń pozostaje odrębna.
+~Tak#Nie nadpisuj historii.
+~Tak jeżeli produkt jest identyczny#Produkt nie zastępuje kolejności.
+}
+
+::NATU_FORM_33_01_CEL_11::Co można stwierdzić przy nieustalonej decyzji G8? {
+=Brak potwierdzenia decyzji#Nie podano decyzji.
+~Dobrowolną rezygnację#Wymaga osobnego potwierdzenia.
+~Brak możliwości#Brak produktu nie ustala dostępności.
+}
+
+::NATU_FORM_33_01_CEL_12::Czy model papierowy nadaje kod ICF osobie? {
+=Nie#To wyłącznie ćwiczenie edukacyjne.
+~Tak po 12 punktach#Samoocena nie jest klasyfikacją.
+~Tak przy gotowym katalogu#Produkt nie nadaje kodu.
+}
