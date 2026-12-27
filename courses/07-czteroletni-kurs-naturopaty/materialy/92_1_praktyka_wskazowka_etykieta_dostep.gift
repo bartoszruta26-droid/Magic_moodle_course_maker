@@ -1,0 +1,71 @@
+::NATU_FORM_92_01_WSKAZOWKA_01::E i Z są równe. Co potwierdzono {
+=Zgodność zapisów#To własność dwóch pól
+~Przyczynę deklaracji#Nie znamy źródła deklaracji
+~Nadzwyczajny mechanizm#Nie jest to dowód mechanizmu
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_02::Kod a jednoznacznie oznacza R, D jest T. Co wiadomo {
+=Istniała możliwość odczytu pełnej informacji#D dokumentuje dostępność
+~Autor na pewno użył kodu#Nie znamy rzeczywistego użycia
+~Autor na pewno nie użył kodu#Nie znamy rzeczywistego użycia
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_03::Kod b oznacza S albo T. Jaki ma zakres {
+=Dwie możliwe etykiety#Ogranicza zbiór
+~Jedną pewną etykietę#Nie rozstrzyga jednej
+~Brak jakiejkolwiek informacji#Zawęża zbiór
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_04::D ma status U. Co zapisać {
+=Brak rozstrzygnięcia dostępu#U oznacza nieznane
+~Potwierdzony brak dostępu#Do tego potrzebny jest N
+~Potwierdzony odczyt#Do tego potrzebny jest zapis
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_05::D ma status N dla jednego pliku. Co można stwierdzić {
+=Brak dostępu w określonym zakresie#Zakres N jest ograniczony
+~Brak wszystkich możliwych źródeł#To nie wynika z jednego pliku
+~Pewność przyczyny Z#Przyczyna nie została wykazana
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_06::X ma 8/10 zgodności, Y ma 8/10 zgodności. Co wynika {
+=Identyczny wynik globalny#Oba odsetki wynoszą 80 procent
+~Identyczne warunki dostępu#Warunki mogą być różne
+~Identyczne przyczyny#Przyczyn nie ustalono
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_07::W opublikowano po Z. Co wiadomo o wcześniejszej dostępności {
+=Nie wynika ona z późniejszej publikacji#Czas publikacji nie rozstrzyga poprzednich wersji
+~W na pewno była dostępna#Nie znamy wcześniejszego dostępu
+~W na pewno nie istniała wcześniej#Brak kopii nie dowodzi nieistnienia
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_08::Odnaleziono wcześniejszą kopię W bez rejestru dostępu. Co zmieniamy {
+=Wiedzę o istnieniu kopii#Kopia jest nową informacją archiwalną
+~Treść wcześniejszej deklaracji#Nie nadpisujemy Z
+~Status na potwierdzony odczyt#Dostęp nadal nieznany
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_09::Czy potwierdzony dostęp dowodzi świadomego użycia informacji {
+=Nie#Dostęp i użycie są odrębne
+~Tak zawsze#Potrzeba odrębnego dowodu
+~Tak przy zgodności E z Z#Zgodność nie jest dowodem użycia
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_10::Cztery karty mają zgodność, dwie mają pełny kod z T. Czy opis bez wskazówek jest poprawny {
+=Nie#Istniały dostępne wskazówki
+~Tak#Opis pomija W i D
+~Tak jeśli nie zapisano odczytu#Brak odczytu nie usuwa wskazówki
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_11::Nie znamy przyczyny zgodności. Jaki wniosek jest uzasadniony {
+=Przyczyna pozostaje nierozstrzygnięta#Dane nie rozstrzygają mechanizmu
+~Autor oszukiwał#Nie znamy intencji
+~Deklarowany mechanizm potwierdzono#Nie wykazano przyczyny
+}
+
+::NATU_FORM_92_01_WSKAZOWKA_12::Co dowodzą tabele tej pracowni {
+=Własności fikcyjnych zapisów#To abstrakcyjna analiza archiwum
+~Skuteczności bioenergoterapii#Nie przeprowadzano badań
+~Stanu zdrowia uczestnika#Nie użyto danych osób
+}
