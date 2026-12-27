@@ -326,6 +326,8 @@ Konspekt obejmuje zakres badania endokrynologicznego od podstaw fizjologii i wyw
 - Ocena owłosienia według skali Ferrimana–Gallweya
 
 ### 3.4. Badanie głowy i szyi
+
+[H5P – cztery pola opisu zmiany szyi](h5p/03_04_cztery_pola_opisu_zmiany_szyi.h5p)
 - Kształt czaszki i proporcje twarzy
 - Rysy twarzy w akromegalii i zespole Cushinga
 - Ocena jamy ustnej i języka

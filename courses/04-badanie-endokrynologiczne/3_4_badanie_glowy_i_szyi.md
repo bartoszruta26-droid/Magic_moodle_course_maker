@@ -1572,3 +1572,27 @@ Fotografie i nagrania pacjentów można wykorzystywać wyłącznie zgodnie z pra
 ---
 
 **Uwaga końcowa:** rozdział ma charakter dydaktyczny. Nie zastępuje szkolenia praktycznego, nadzoru klinicznego ani aktualnych wytycznych. Nie upoważnia do wykonywania biopsji, laryngoskopii, procedur okulistycznych, badań inwazyjnych ani do podejmowania decyzji diagnostyczno-terapeutycznych poza zakresem kwalifikacji. W każdym przypadku należy uwzględnić stan pacjenta, przepisy prawa polskiego, regulacje właściwe dla zawodu, lokalne procedury i aktualną wiedzę medyczną.
+
+## 30. Warsztat — odróżnienie opisu zmiany w szyi od wyników czynności tarczycy
+
+[NICE NG145](https://www.nice.org.uk/guidance/ng145/chapter/recommendations) [16] wymienia zgłaszane trudności w oddychaniu, połykaniu, zmianę głosu i szybki wzrost guzka jako ważne sygnały, które należy uwzględnić w odpowiedniej ocenie. [American Thyroid Association](https://www.thyroid.org/thyroid-nodules/) [10] zwraca uwagę, że rodzaj guzka nie może być zazwyczaj dokładnie ustalony wyłącznie badaniem fizykalnym i wynikami krwi. Stężenia hormonów i opis anatomiczny odpowiadają na różne pytania. Nie rozpoznajemy nowotworu, nie ustalamy potrzeby biopsji i nie obliczamy prawdopodobieństwa choroby w oparciu o pojedynczą kartę.
+
+### Stacja dokumentacji
+
+W modelu A zapisano, że we wcześniejszej konsultacji opisano guzek, nie ma jednak raportu. W B znajduje się dokument oznaczający wcześniejszą ocenę czynności tarczycy bez opisanej nieprawidłowości. W C osoba zgłasza zmianę głosu i nowe trudności połykania. Zachowaj źródło, datę, rodzaj informacji i istotną niewiedzę. Nie wyciągaj wniosku, że prawidłowy wynik czynnościowy wyklucza zmianę anatomiczną. Nie odtwarzaj objawu przez ucisk szyi, próby z jedzeniem lub piciem ani wysiłek.
+
+[NHS: Goitre](https://www.nhs.uk/conditions/goitre/) [17] opisuje trudności w połykaniu i oddychaniu jako objawy mogące towarzyszyć powiększeniu gruczołu tarczowego. W realnej sytuacji ostrego zagrożenia oddychania należy bezzwłocznie wezwać pomoc 112/999; nie czekać na uzupełnienie historii, nie wykonywać eksperymentów na osobie.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| ES1 | Wynik czynnościowy uznano za pełną ocenę anatomii. | Rozróżnić rodzaj informacji i zakres wniosku. |
+| ES2 | Zgłoszenie guzka przepisano jako potwierdzenie rozpoznania. | Zachować źródło i niepewność. |
+| ES3 | Brak opisu USG zastąpiono własnym wnioskiem. | Pozostawić jawną lukę. |
+| ES4 | Nowej zmiany głosu nie przekazano właściwej osobie. | Zachować czas i przekazać potrzebę odpowiedniej oceny. |
+| ES5 | Ciężką duszność w modelu uznano za powód wykonania dalszej palpacji. | Nie testować; natychmiastowa pomoc w realnym zagrożeniu. |
+| ES6 | Osoba odmawia omawiania prywatnej historii. | Użyć fikcyjnego opisu i szanować prywatność. |
+
+**[H5P — cztery pola opisu zmiany szyi](h5p/03_04_cztery_pola_opisu_zmiany_szyi.h5p)**: autorska klikana infografika, cztery wybierane etapy pojęciowe, trzy decyzje i GIF 4 klatki/3,2 s bez zapętlenia. Alternatywa tekstowa: sześć kart. Pakiet content-only; pilotaż importu, klawiatury i odtwarzania pozostaje otwarty. Wyłącznie fikcyjne dane, recenzja kliniczna otwarta.
+
+16. NICE. [NG145 Thyroid disease: assessment and management](https://www.nice.org.uk/guidance/ng145/chapter/recommendations), EN.
+17. NHS. [Goitre](https://www.nhs.uk/conditions/goitre/), EN. Odsyłacze odczytano 27.12.2026; bez kopiowania grafik.
