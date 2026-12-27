@@ -1,0 +1,71 @@
+::ENDO_FORM_5_6_PIERWSZY_01::T liczy numer pierwszego A od jedynki. Co oznacza BBA? {
+=T wynosi trzy#Pierwsze A jest trzecie.
+~T wynosi dwa#Dwa to wcześniejsze B.
+~T wynosi zero#Nie wystąpiło na pozycji zero.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_02::T większe od trzech oznacza jaki początek? {
+=BBB#Nie ma A w pierwszej trójce.
+~BBA#A na trzeciej pozycji daje T równe trzy.
+~AAA#A występuje już na pierwszej pozycji.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_03::Czy liczba A w pięciu pozycjach jednoznacznie ustala T? {
+=Nie#Pozycja i liczność to różne cechy.
+~Tak zawsze#Różne ciągi mogą mieć tę samą liczność.
+~Tylko gdy liczba jest nieparzysta#Parzystość nie rozstrzyga pozycji.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_04::W modelu niezależnym ze stałym p jaka jest waga następnego A po czterech B? {
+=p#Warunek nie zmienia kolejnej wagi.
+~Cztery razy p#Historia nie skaluje p.
+~Zero#A pozostaje możliwe w modelu.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_05::Własność braku pamięci dotyczy czego? {
+=Pozostałego oczekiwania#Warunkowy rozkład dalszego oczekiwania pozostaje.
+~Usunięcia wcześniejszych znaków#Historia nadal jest zapisana.
+~Gwarancji następnego A#Nie ma gwarancji konkretnego znaku.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_06::Jeśli p wynosi jedną czwartą, jaka jest waga B? {
+=Trzy czwarte#Dwa symbole są dopełnieniami.
+~Jedna czwarta#To waga A.
+~Cztery#Waga jest w przedziale od zera do jedności.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_07::W modelu stałego p zdarzenie T co najwyżej trzy jest dopełnieniem czego? {
+=Trzech B#Brak A na całym odcinku to dopełnienie.
+~Pierwszego A na pozycji trzy#To tylko jedno możliwe wystąpienie.
+~Trzech A#Trzy A nie wyczerpują wystąpień.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_08::Skończony katalog ma jeden A i trzy B, wiadomo o dwóch B. Waga A na trzecim miejscu wynosi ile? {
+=Jedna druga#Pozostały dwie równoważne pozycje A.
+~Jedna czwarta#To wyjściowa waga bez warunku.
+~Zero#Pozycja trzecia pozostaje możliwa.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_09::Czy niezależność przy różnych wagach A wystarcza do jednego rozkładu geometrycznego? {
+=Nie#Wymagana jest także stałość p.
+~Tak zawsze#Różne wagi zmieniają rozkład.
+~Tak, po pierwszym B#Pierwszy B nie zmienia jawnej reguły.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_10::Jeżeli pierwsze trzy pozycje zawierają B, a dalszych nie znamy, co zapisać? {
+=Brak A w widocznej trójce#To jedyna znana informacja.
+~T wynosi cztery#Nie znamy czwartej pozycji.
+~T wynosi zero#Nie obserwowano A na pozycji zero.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_11::Czy jedna widoczna ścieżka BBB dowodzi niezależności? {
+=Nie#Niezależność jest dodatkowym założeniem.
+~Tak#Inne modele dopuszczają ten sam początek.
+~Tak, jeśli jest krótka#Długość nie stanowi dowodu.
+}
+
+::ENDO_FORM_5_6_PIERWSZY_12::Która informacja powinna towarzyszyć obliczonej wadze dalszych B? {
+=Warunek i założenie modelu#Waga zależy od przyjętej konstrukcji.
+~Kliniczny próg#Przykład nie dotyczy kliniki.
+~Gwarancja kolejnej litery#Model nie gwarantuje następnego symbolu.
+}
