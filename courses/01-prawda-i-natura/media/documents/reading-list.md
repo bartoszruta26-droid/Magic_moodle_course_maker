@@ -1,0 +1,58 @@
+# Prawda i Natura – lista lektur i karta krytycznej lektury
+
+[Powrót do opisu kursu](../../course.md)
+
+> Projekt źródłowej listy lektur. Nie rozstrzyga dwóch wariantów sylabusa, wymiaru godzin, punktów ECTS, progów ani wag ocen. Dotychczasowy plik reading-list.pdf jest pustym miejscem na przyszły dokument; niniejsza wersja Markdown zawiera materiał dostępny także przed wygenerowaniem PDF. Nie deklarujemy importu Moodle ani instytucjonalnej recenzji.
+
+## 1. Główne teksty do pracy
+
+Celem lektury jest rozróżnienie wypowiedzi opisowych, zasad moralnych, tez filozoficznych i twierdzeń teologicznych, a nie utożsamianie wszystkich tych kategorii. W bibliografii rozpoznajemy autora, rodzaj tekstu, datę, wersję językową i zakres czytanego fragmentu. W każdym zadaniu wybierz fragment, który rzeczywiście odnosi się do pytania; nie wystarcza sam tytuł publikacji.
+
+| Sekcja | Źródło i fragment | Zadanie czytelnicze |
+|---|---|---|
+| 01. Prawda | Tomasz z Akwinu, *Summa theologiae*, I, q. 16, a. 1–2, [Corpus Thomisticum](https://www.corpusthomisticum.org/sth1015.html), łacina | Wyodrębnij relację poznania do rzeczy oraz odróżnienie prawdy w intelekcie i rzeczach. |
+| 01. Prawo naturalne | [Katechizm Kościoła Katolickiego, 1954–1960](https://www.vatican.va/content/catechism/en/part_three/section_one/chapter_three/article_1/i_the_natural_moral_law.index.html), EN | Rozróżnij zasadę, rozum i zastosowanie w konkretnym przypadku. |
+| 02. Godność | Dykasteria Nauki Wiary, [Dignitas infinita, 1–8](https://www.vatican.va/roman_curia/congregations/cfaith/documents/rc_ddf_doc_20240402_dignitas-infinita_pl.html), 2024, PL | Odróżnij godność ontologiczną od moralnej, społecznej i egzystencjalnej. |
+| 02. Prawa człowieka | [Powszechna Deklaracja Praw Człowieka, preambuła i art. 1](https://www.un.org/about-us/universal-declaration-of-human-rights), 1948, EN | Porównaj znaczenie powszechności godności i status dokumentu ONZ. |
+| 03. Synteza | [Kompendium Katechizmu Kościoła Katolickiego, pytania 363–364, 372–376](https://www.vatican.va/content/dam/wss/archive/compendium_ccc/documents/archive_2005_compendium-ccc_en.html), EN | Zestaw wolność i odpowiedzialność z formacją sądu moralnego; sprawdź wskazane numery w tekście. |
+
+Tomaszowy tekst łaciński i obecna elektroniczna edycja mogą podlegać odmiennym zasadom dotyczącym redystrybucji. Korzystamy z odsyłaczy, nie kopiujemy współczesnych opracowań ani tłumaczeń. Dokumenty watykańskie i ONZ również mają określone warunki publikacji; sam publiczny dostęp nie jest licencją otwartą. Uczestnik może korzystać z wersji językowej, którą rozumie, lecz powinien zaznaczyć jakiego tłumaczenia użył. Oficjalne tłumaczenie nie jest tym samym co samodzielna parafraza.
+
+## 2. Pracownia A: karta odczytu dokumentu
+
+Przeczytaj jeden wskazany fragment i zapisz jego zakres. Następnie przygotuj trzy odrębne notatki: tezę autora, własne wyjaśnienie i pytanie krytyczne. Przy tekście łacińskim zidentyfikuj pojęcie, sprawdź jego użycie w kontekście i nie przypisuj mu współczesnych znaczeń bez uzasadnienia. Jeśli nie znasz języka, odnotuj ograniczenie zamiast podawać niesprawdzone tłumaczenie jako cytat. Uczestnik nie jest zobowiązany do ujawnienia swoich przekonań religijnych.
+
+| Pole | Modelowy zapis |
+|---|---|
+| Identyfikator | Summa theologiae I, q.16, a.1 |
+| Gatunek | Kwestia filozoficzno-teologiczna |
+| Lokalizacja | Artykuł i część argumentacji |
+| Własny wniosek | Odrębnie od tezy źródła |
+| Niepewność | Fragment wymagający tłumaczenia lub konsultacji |
+| Następny krok | Porównanie z właściwym drugim źródłem |
+
+## 3. Pracownia B: sześć kart do analizy
+
+| Karta | Modelowy problem | Kierunek rozwiązania |
+|---|---|---|
+| LR1 | Parafraza została zapisana jako dosłowne słowa autora. | Oddzielić parafrazę, wskazać źródło i nie tworzyć cytatu. |
+| LR2 | Definicji prawdy użyto do potwierdzenia niezweryfikowanej relacji. | Sprawdzić przesłankę faktyczną, nie tylko zasadę. |
+| LR3 | Z faktu, że istnieją różne interpretacje, wywnioskowano dowolność prawdy. | Odróżnić różnorodność interpretacji od istnienia uzasadnionych kryteriów. |
+| LR4 | Uczestnik utożsamia deklarację moralną z obowiązującym prawem krajowym. | Zachować odrębny status dokumentu i zweryfikować właściwy akt prawny. |
+| LR5 | Ocenę postępowania osoby przeniesiono na jej przyrodzoną godność. | Rozdzielić oba poziomy, chronić szacunek dla osoby. |
+| LR6 | Źródło opublikowano w Internecie, więc nazwano je domeną publiczną. | Zweryfikować prawa i odróżnić odsyłacz od reprodukcji. |
+
+## 4. Pracownia C: synteza dwóch źródeł
+
+Przygotuj jednozdaniowy wniosek z każdego źródła, następnie zapisz wspólny punkt i różnicę wynikającą z rodzaju dokumentu. Przykład: katolicka deklaracja teologiczna i dokument ONZ obejmują powszechną godność człowieka, lecz mają inny porządek uzasadnienia, funkcję i status. Nie przedstawiaj ich jako jednego aktu ani nie oceniaj rozmówcy za sam wybór tradycji uzasadnienia.
+
+W 12 umownych notatkach 9 zawiera wskazanie autora i fragmentu, 8 odróżnia własną parafrazę od wypowiedzi źródła, 6 spełnia oba warunki. Oba: 50%; co najmniej jedno: 11/12; żadnego: 1/12. To audyt kart, nie pomiar prawdziwości tez. Po dwa punkty za każdą kartę LR1–6 oraz cztery za syntezę i wskazanie ograniczenia. Ocena warsztatowa nie zmienia zatwierdzanych osobno zasad zaliczenia.
+
+## 5. Odsyłacze do materiałów kursu
+
+- [Czym jest prawda?](../../sections/01-wprowadzenie/page-01-czym-jest-prawda.md)
+- [Prawo naturalne](../../sections/01-wprowadzenie/page-02-prawo-naturalne.md)
+- [Godność człowieka w praktyce](../../sections/02-godnosc-czlowieka/page-01-godnosc-czlowieka-w-praktyce.md)
+- [Synteza i pytania egzystencjalne](../../sections/03-podsumowanie/page-01-synteza-i-pytania-egzystencjalne.md)
+
+Źródła odczytano 27.12.2026. Recenzja filozoficzna i teologiczna pozostaje otwarta.

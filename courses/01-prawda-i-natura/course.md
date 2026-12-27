@@ -87,6 +87,11 @@ Kurs został opracowany zgodnie z następującymi zasadami:
 - **Materiały wideo**: animacje wyjaśniające pojęcia, nagrania z dyskusji
 - **Interaktywne H5P**: ćwiczenia utrwalające wiedzę
 
+
+### Gotowość materiału a możliwość importu technicznego (27.12.2026)
+
+[Lista lektur i karta krytycznej lektury](media/documents/reading-list.md) to źródłowy materiał tekstowy; plik PDF pozostaje pustym miejscem na przyszłą wersję. Odczyt statyczny repozytorium: kursowe `course.yaml` i `sections/01-wprowadzenie/section.yaml` są puste. Loader wymaga metadanych kursu (w tym pełnej i skróconej nazwy) oraz jawnych pozycji aktywności w sekcji. Wbudowany adapter REST nie obsługuje natywnych aktywności Lesson i H5P; jawne wpisanie ich do planu powoduje zatrzymanie przed publikacją. Poprawne pliki lekcji i pakiety H5P nie oznaczają więc automatycznie gotowości eksportu REST. Odrębnie wymagają zbadania ścieżka MBZ oraz autoryzowany import przez interfejs Moodle. Nie wykonano CLI, eksportu, konfiguracji platformy ani importu. Wagi, progi i warianty sylabusa zachowano bez zmian.
+
 ### Kontakt i wsparcie
 
 - **Forum kursu**: miejsce na pytania merytoryczne i dyskusje
