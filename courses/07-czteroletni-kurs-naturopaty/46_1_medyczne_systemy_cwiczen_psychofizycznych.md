@@ -136,6 +136,38 @@ Jeżeli zaznaczyć dwa skrajne, czysto arytmetyczne scenariusze dotyczące brak�
 
 Punktuj poprawne rozróżnienie komparatora, mianowników i ograniczeń wniosku. Zachowany H5P utrwala podstawowe pola oceny programu; powyższe zadania rozszerzają krytyczną analizę dowodów. Nie stosujemy obliczeń do decyzji o leczeniu ani o zdolności uczestnika do ćwiczeń.
 
+
+## 7.3. Pracownia F — różnica średnia, jej niepewność i znaczenie dla uczestnika
+
+[Cochrane Handbook, rozdział 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15) [7] omawia interpretowanie wyników ciągłych w jednostkach użytej skali oraz w odniesieniu do minimalnej ważnej różnicy, jeżeli istnieje wiarygodna wartość dla określonej miary i kontekstu. Statystyczna różnica nie przesądza, czy uczestnik zauważył poprawę istotną dla jego celów. Nie wolno też automatycznie utożsamiać średniego efektu w grupie z odpowiedzią każdej osoby. Warsztat wykorzystuje wyłącznie modelowe skale bez znaczenia klinicznego i nie prowadzi do wyboru terapii.
+
+### Stacja F1. Dwie umowne skale
+
+W badaniu modelowym ocenia się umowny wynik od 0 do 100, w którym większa liczba oznacza korzystniejszy rezultat. Przyjmij wyłącznie dla tej symulacji, że różnica 5 punktów jest użytecznym progiem interpretacyjnym. Nie jest to kliniczny próg dla jogi, tai chi ani jakiejkolwiek choroby. W badaniu A różnica średnich między programem a porównaniem wynosi 3 punkty, z hipotetycznym 95% przedziałem ufności 1–5. W B różnica wynosi 6 punktów, z przedziałem 2–10. W C różnica wynosi 2 punkty, z przedziałem od −3 do 7.
+
+| Model | Różnica średnich | Umowny 95% PU | Ocena wobec progu 5 |
+|---|---:|---|---|
+| A | 3 | 1–5 | Oszacowanie niższe od progu, górna granica do niego sięga. |
+| B | 6 | 2–10 | Oszacowanie wyższe od progu, lecz przedział zawiera mniejsze i większe wartości. |
+| C | 2 | −3–7 | Przedział obejmuje zero i wartości powyżej progu. |
+
+A i B mają przedziały nieobejmujące zera, ale nie jest to wystarczający argument za ważną korzyścią. C nie dowodzi braku efektu; wyniki mają szeroki zakres niepewności. Nie nazywamy A i B równoważnymi na podstawie nakładających się przedziałów. W badaniu rzeczywistym interpretacja wymaga metod statystycznych odpowiednich do projektu, wiarygodnego progu, pewności dowodów, kontekstu klinicznego i uwzględnienia szkód. Nawet wtedy nie jest automatyczną decyzją dla każdego człowieka.
+
+### Stacja F2. Bilans korzyści i brak opisu szkód
+
+W modelu A przedstawiono wynik samopoczucia, bez informacji o sposobie gromadzenia zdarzeń niepożądanych. W B opisano sposób zgłaszania zdarzeń w obu grupach i powody przerwania udziału; nie podano częstotliwości każdego rodzaju zdarzenia. W C podano, że były trzy zgłoszenia, ale nie wiadomo, czy dotyczą jednej czy trzech osób. [CONSORT 2025 – lista kontrolna](https://equator-network.org/reporting-guidelines/consort/consort-checklist.html) [9] wskazuje, że interpretacja powinna odpowiadać wynikom i uwzględniać korzyści oraz szkody, a opis dostarczenia interwencji powinien odpowiadać rzeczywistemu przebiegowi. Lista kontrolna jest narzędziem raportowania, nie certyfikatem jakości dowodu.
+
+| Karta | Modelowy błąd | Klucz |
+|---|---|---|
+| PF1 | Różnica 3 punkty przy progu 5 uznana za pewną ważną korzyść. | Oddzielić oszacowanie, przedział i umowny próg. |
+| PF2 | W modelu C przedział obejmuje zero, więc ogłoszono dowód równoważności. | Brak wykazanej różnicy nie rozstrzyga równoważności. |
+| PF3 | Średnią różnicę przypisano każdej osobie. | Wynik dotyczy porównania grup, a nie indywidualnej reakcji. |
+| PF4 | Z braku raportu o szkodach powstała obietnica bezpieczeństwa. | Sprawdzić metody zbierania danych i odróżnić brak informacji od braku zdarzenia. |
+| PF5 | Liczbę trzech zgłoszeń utożsamiono z trzema osobami. | Rozróżnić zdarzenia od osób i ustalić mianownik. |
+| PF6 | Próg z fikcyjnego badania przeniesiono bez weryfikacji na inny program. | Ustalić właściwą skalę, populację i kontekst. |
+
+Zadania kontrolują umiejętność formułowania wniosku o dowodach, nie kwalifikowanie uczestników do aktywności, wykonywanie ćwiczeń lub leczenie. Zachowany H5P służy powtórzeniu pól krytycznej oceny programu.
+
 ## 8. Bibliografia (Vancouver)
 
 1. WHO. Physical activity. [Zalecenia populacyjne](https://www.who.int/europe/news-room/fact-sheets/item/physical-activity).
@@ -148,5 +180,7 @@ Punktuj poprawne rozróżnienie komparatora, mianowników i ograniczeń wniosku.
 6. NCCIH. [Yoga for Pain: What the Science Says](https://www.nccih.nih.gov/health/providers/digest/yoga-for-pain-science/), EN.
 7. Cochrane. [Handbook, rozdział 15](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-15), wersja 6.5.1, EN.
 8. Cochrane. [Handbook, rozdział 8](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-08), EN. Odsyłacze odczytano 27.12.2026; bez reprodukcji materiału.
+
+9. EQUATOR Network. [CONSORT 2025 checklist](https://equator-network.org/reporting-guidelines/consort/consort-checklist.html), EN. Odczytano 27.12.2026; Cochrane rozdział 15 sprawdzono ponownie. Bez reprodukcji grafik.
 
 Materiał programu czteroletniego do niezależnej recenzji klinicznej i próby importu Moodle.
