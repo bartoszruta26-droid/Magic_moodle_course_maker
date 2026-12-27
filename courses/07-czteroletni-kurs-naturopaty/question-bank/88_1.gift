@@ -1,0 +1,71 @@
+::NATU_88_01_CZAS_01::P1 ma wpisy X w chwilach 2 i 4. Ile pierwszych wpisów dostarcza {
+=Jeden#Pierwszy wpis występuje tylko raz.
+~Dwa#Drugi wpis jest powtórzeniem.
+~Zero#Pierwszy wpis został zapisany.
+}
+
+::NATU_88_01_CZAS_02::Jaki czas T1 wnosi P1 {
+=Dwie kartotury#Pierwszy X przypada w chwili 2.
+~Cztery kartotury#To czas do drugiego wpisu.
+~Sześć kartotur#To cały czas obserwacji T2.
+}
+
+::NATU_88_01_CZAS_03::Jaka jest suma T1 w A {
+=30 kartotur#Dwa plus cztery plus cztery razy po sześć.
+~36 kartotur#36 jest sumą T2.
+~6 kartotur#To czas jednej z kart a nie suma.
+}
+
+::NATU_88_01_CZAS_04::Jaki jest udział F przez N w A {
+=50 procent#Trzy z sześciu kart.
+~0,1 na kartoturę#To tempo pierwszego wpisu.
+~4 przez 36#To tempo wszystkich wpisów.
+}
+
+::NATU_88_01_CZAS_05::Jaki czas T1 wnosi R3 {
+=Jedną kartoturę#Od wejścia w 2 do pierwszego X w 3.
+~Trzy kartotury#Należy odjąć chwilę wejścia.
+~Cztery kartotury#To pełna obserwacja T2.
+}
+
+::NATU_88_01_CZAS_06::Co oznacza zakończenie zapisu R5 w chwili 3 {
+=Brak informacji po chwili 3#Nie obserwowano późniejszych tur.
+~Potwierdzony brak X do chwili 6#Nie istnieje taki zapis.
+~Pierwsze X w chwili 3#Brak wpisu nie jest zdarzeniem X.
+}
+
+::NATU_88_01_CZAS_07::Które karty mają stan X w chwili 6 w C {
+=W1 i W3#W1 wraca do X a W3 pozostaje w X.
+~W1 i W2#W2 zakończyła X w chwili 4.
+~W2 i W4#Obydwie są poza stanem X.
+}
+
+::NATU_88_01_CZAS_08::Jeśli zachował się tylko stan w chwili 6 w C co można ustalić {
+=Udział kart w stanie X w tej chwili#Przekrój pozwala opisać ten moment.
+~Liczbę pierwszych wpisów#Nie znamy historii.
+~Tempo wszystkich wpisów#Nie znamy zdarzeń ani czasów.
+}
+
+::NATU_88_01_CZAS_09::Dlaczego łączne tempo Z2 jest większe od Z1 {
+=Większy udział czasu typu L#Typ L ma wyższe tempo i większą wagę czasu.
+~Wzrost tempa typu K#Tempo K pozostaje 0,1.
+~Wzrost tempa typu L#Tempo L pozostaje 0,4.
+}
+
+::NATU_88_01_CZAS_10::Jaki jest hipotetyczny wskaźnik równych wag w D {
+=0,25 na kartoturę#Średnia 0,1 i 0,4 przy równych wagach.
+~0,22 na kartoturę#To obserwowane tempo Z1.
+~0,28 na kartoturę#To obserwowane tempo Z2.
+}
+
+::NATU_88_01_CZAS_11::Jak zmienia się T1 w Q2 w stosunku do Q1 {
+=Rośnie z 8 do 9#S3 wnosi pełne cztery tury.
+~Maleje z 8 do 7#Usunięcie zdarzenia nie skraca obserwacji.
+~Pozostaje 8#Nie zachowujemy dawnego końca pierwszego wpisu.
+}
+
+::NATU_88_01_CZAS_12::Co oznacza Q2 {
+=Korektę źródłową bez nowego zdarzenia#Poprawiono przypisanie wpisu.
+~Nowy wpis X S3#S3 nie ma własnego X.
+~Nową kartę w zbiorze#N nadal wynosi trzy.
+}
